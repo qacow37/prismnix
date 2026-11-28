@@ -141,10 +141,40 @@
         ```
     */
     mkRawConfigOptions = mod-name: (
+        mkRawConfigOptionsWithDescription
+            mod-name
+            "Settings of `${mod-name}` mod, content of this option is directly converted to the mods config format"
+    );
+
+    /**
+        Creates a config for the settings option of a mod.
+        The option accepts any nix convertable to json.
+        Equivalent to `mkRawConfigOptions`, except that
+        it takes a description for the option as a parameter.
+
+        Compatible with `mkRawConfigFile`.
+
+        # Inputs
+
+        `mod-name`
+
+        : Name of the mod used for the description message.
+
+        `description`
+
+        : Description of the raw config option.
+
+        # Type
+
+        ```
+        mkRawConfigOptionsWithDescription :: String -> String -> options
+        ```
+    */
+    mkRawConfigOptionsWithDescription = mod-name: description: (
         lib.mkOption {
             type = lib.types.json;
             default = {};
-            description = "Settings of `${mod-name}` mod, content of this option is directly converted to the mods config format";
+            description = description;
         }
     );
 
