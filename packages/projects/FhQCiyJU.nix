@@ -106,6 +106,11 @@ let
             "file" = "tornado7mod-6.3.4.jar";
             "hash" = "sha512-Nf0dGPVGxDWyeSbNw8jt+cz6HOCrjAUp5+Uxv0tYI+glq45ItYJdh9pKuiqoB72fRcL66TQdFIU36yWugif8rg==";
         };
+        _5S7soD5e = {
+            "id" = "5S7soD5e";
+            "file" = "tornado7mod-6.3.5.jar";
+            "hash" = "sha512-EaA0CnCDi3/EXGqPAPhhdnvv2Zqow8fg3/PyC0NPxTAr1HRHm8of10528sRk6GB1B3q5i0RWycWspsap9SShRw==";
+        };
     in {
         "i6cgYEGs" = _i6cgYEGs;
         "9mDKpljM" = _9mDKpljM;
@@ -128,8 +133,9 @@ let
         "4EJPOyYn" = _4EJPOyYn;
         "aomvshF5" = _aomvshF5;
         "2NbsYqFW" = _2NbsYqFW;
+        "5S7soD5e" = _5S7soD5e;
         "forge-1.20.1" = _qF00seQS;
-        "neoforge-1.21.1" = _2NbsYqFW;
+        "neoforge-1.21.1" = _5S7soD5e;
         "pkg-1.0.0" = _i6cgYEGs;
         "pkg-2.0.0" = _9mDKpljM;
         "pkg-3.0.0" = _QICnUA9I;
@@ -150,7 +156,8 @@ let
         "pkg-6.3.2" = _4EJPOyYn;
         "pkg-6.3.3" = _aomvshF5;
         "pkg-6.3.4" = _2NbsYqFW;
-        "default" = _2NbsYqFW;
+        "pkg-6.3.5" = _5S7soD5e;
+        "default" = _5S7soD5e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tornado7";

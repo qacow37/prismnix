@@ -866,6 +866,11 @@ let
             "file" = "BandwidthOptimizer-5.10.33.160-neoforge-26.2.jar";
             "hash" = "sha512-urGQ4MmHeUFiIHVxu/iPKuFLAwCtoLm/YlWH/Cw5LsSOzzn1dX5bSXgdHR1WmQsQ0NR6/geE3nm0vqzrQOgdhg==";
         };
+        _nbMQ11Cx = {
+            "id" = "nbMQ11Cx";
+            "file" = "BandwidthOptimizer-5.10.33.160-fabric-26.3.jar";
+            "hash" = "sha512-PC9BYaTIdB7GhIjl2rV7GLH7n6UM/nw41JWMuWzmKjg2P10XEU1dVy/6aQfoxmDrQnvyB9ExgGbn71W9mLM4Uw==";
+        };
     in {
         "ysV5V8I6" = _ysV5V8I6;
         "1dHINxWK" = _1dHINxWK;
@@ -1040,6 +1045,7 @@ let
         "KG3s2O55" = _KG3s2O55;
         "qVKGsHjv" = _qVKGsHjv;
         "PoBm975s" = _PoBm975s;
+        "nbMQ11Cx" = _nbMQ11Cx;
         "forge-1.20.1" = _RWhRbxkq;
         "forge-1.19.2" = _krQvAoTZ;
         "neoforge-1.21.1" = _KG3s2O55;
@@ -1049,6 +1055,7 @@ let
         "fabric-1.21.1" = _Dpgk1QgZ;
         "fabric-26.1.2" = _ZYaRe7T0;
         "fabric-26.2" = _qGi4IAPX;
+        "fabric-26.3" = _nbMQ11Cx;
         "quilt-1.20.1" = _becDKbV3;
         "quilt-1.21.1" = _Dpgk1QgZ;
         "pkg-1.0-SNAPSHOT" = _ysV5V8I6;
@@ -1223,7 +1230,8 @@ let
         "pkg-1.21.1-5.10.33.160-neoforge" = _KG3s2O55;
         "pkg-26.1.2-5.10.33.160-neoforge" = _qVKGsHjv;
         "pkg-26.2-5.10.33.160-neoforge" = _PoBm975s;
-        "default" = _PoBm975s;
+        "pkg-26.3-5.10.33.160-fabric" = _nbMQ11Cx;
+        "default" = _nbMQ11Cx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bandwidthoptimizer";

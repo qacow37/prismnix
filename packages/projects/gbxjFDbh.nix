@@ -111,6 +111,11 @@ let
             "file" = "hunterboard-1.9.0+cobblemon.1.8.1.jar";
             "hash" = "sha512-7mOei6xju3nh6cIGX0dmW66NaFC4qbvK04lDQOBoSCmflv8ilnCBmqCgNhOkrNN4n6uC/JY33edHXq6QvWkvsw==";
         };
+        _trOu51hn = {
+            "id" = "trOu51hn";
+            "file" = "hunterboard-1.9.1+cobblemon.1.8.1.jar";
+            "hash" = "sha512-dyMqEqgQe7hnekjRpPj7wva226K/7FA10DddR906o7v8ZeuQGLP7wU5j8UhHHFGyMLa5UmvNTDx/H1KN6rRBhQ==";
+        };
     in {
         "gCocmNvs" = _gCocmNvs;
         "FbpUfadU" = _FbpUfadU;
@@ -134,7 +139,8 @@ let
         "VTs1uy3U" = _VTs1uy3U;
         "H4khGO1T" = _H4khGO1T;
         "uqMcy1mo" = _uqMcy1mo;
-        "fabric-1.21.1" = _uqMcy1mo;
+        "trOu51hn" = _trOu51hn;
+        "fabric-1.21.1" = _trOu51hn;
         "pkg-1.2.7" = _gCocmNvs;
         "pkg-1.2.8" = _FbpUfadU;
         "pkg-1.2.9" = _i6Yzhikf;
@@ -157,7 +163,8 @@ let
         "pkg-1.8.0" = _VTs1uy3U;
         "pkg-1.8.1" = _H4khGO1T;
         "pkg-1.9.0" = _uqMcy1mo;
-        "default" = _uqMcy1mo;
+        "pkg-1.9.1" = _trOu51hn;
+        "default" = _trOu51hn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tropihunterboard";

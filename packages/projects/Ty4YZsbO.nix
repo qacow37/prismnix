@@ -31,6 +31,11 @@ let
             "file" = "portalmod-1.3.1-forge-1.16.5.jar";
             "hash" = "sha512-m9bEH6sb0bB3IBHxjGeIVhMGHqnkTkvPWajCPDDVsqY2QtsKiEYApFGhLXWOIBKZXxIcaNLkBis4VOEIevyElw==";
         };
+        _YcVUXyjN = {
+            "id" = "YcVUXyjN";
+            "file" = "portalmod-1.3.2-forge-1.16.5.jar";
+            "hash" = "sha512-jJwtmpL34p09NBPeGXVw2J5+oH7+SO3rUY9OCAb8J/z3f7cnF0G7KTufUIKr0QjHi+2sHe1888LmwHaa1gwJVQ==";
+        };
     in {
         "skW5OSh3" = _skW5OSh3;
         "BiITh5LE" = _BiITh5LE;
@@ -38,14 +43,16 @@ let
         "JdlBcPQ7" = _JdlBcPQ7;
         "r0tBdu2d" = _r0tBdu2d;
         "D0lEEjjR" = _D0lEEjjR;
-        "forge-1.16.5" = _D0lEEjjR;
+        "YcVUXyjN" = _YcVUXyjN;
+        "forge-1.16.5" = _YcVUXyjN;
         "pkg-1.0-forge-1.16.5" = _skW5OSh3;
         "pkg-1.1-forge-1.16.5" = _BiITh5LE;
         "pkg-1.1.1-forge-1.16.5" = _bY2G8ZW7;
         "pkg-1.2-forge-1.16.5" = _JdlBcPQ7;
         "pkg-1.3-forge-1.16.5" = _r0tBdu2d;
         "pkg-1.3.1-forge-1.16.5" = _D0lEEjjR;
-        "default" = _D0lEEjjR;
+        "pkg-1.3.2-forge-1.16.5" = _YcVUXyjN;
+        "default" = _YcVUXyjN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "portalmod";

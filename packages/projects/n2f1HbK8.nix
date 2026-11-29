@@ -211,6 +211,16 @@ let
             "file" = "cobblemon_smartphone-neoforge-2.0.2.jar";
             "hash" = "sha512-gOKNhoIyLS15ed9UDM4/iQhUSrOAV0WprvPDCFHu/9Y+s8qPtFW9veBuTtIkoJDOowObFNz6TYwwqnQh4ie4gw==";
         };
+        _ZtNlt5Tf = {
+            "id" = "ZtNlt5Tf";
+            "file" = "cobblemon_smartphone-fabric-2.5.0.jar";
+            "hash" = "sha512-+IRT1e4W1NBhAOsRN7Q2ioUYRHqvyXmKT8sCsm0oY13uWCPklLx9j0+XvRij0JPQ0LJc46ItJQ0+EEwQ+jod5g==";
+        };
+        _k5Gn0mTM = {
+            "id" = "k5Gn0mTM";
+            "file" = "cobblemon_smartphone-neoforge-2.5.0.jar";
+            "hash" = "sha512-8A1vgO/K95F8XXTwpIpSqmqm2tq+3WZfxdhK0BHjTZTq4huHyQpCn1eVwuL1EUB7BJo1BvR6bXAlChDvFyP5ug==";
+        };
     in {
         "Dp6Q2TXn" = _Dp6Q2TXn;
         "xK4705Pf" = _xK4705Pf;
@@ -254,8 +264,10 @@ let
         "JZJWCOmN" = _JZJWCOmN;
         "cTi5BnNq" = _cTi5BnNq;
         "Cnz5Lilf" = _Cnz5Lilf;
-        "fabric-1.21.1" = _cTi5BnNq;
-        "neoforge-1.21.1" = _Cnz5Lilf;
+        "ZtNlt5Tf" = _ZtNlt5Tf;
+        "k5Gn0mTM" = _k5Gn0mTM;
+        "fabric-1.21.1" = _ZtNlt5Tf;
+        "neoforge-1.21.1" = _k5Gn0mTM;
         "pkg-1.0.0" = _Dp6Q2TXn;
         "pkg-1.0.1" = _eXdRTm3d;
         "pkg-1.0.2" = _E0Q6Xnua;
@@ -278,7 +290,8 @@ let
         "pkg-2.0.0" = _fD5tuHtz;
         "pkg-2.0.1" = _JZJWCOmN;
         "pkg-2.0.2" = _Cnz5Lilf;
-        "default" = _Cnz5Lilf;
+        "pkg-2.5.0" = _k5Gn0mTM;
+        "default" = _k5Gn0mTM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-smartphone";

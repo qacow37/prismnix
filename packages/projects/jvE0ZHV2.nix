@@ -341,6 +341,26 @@ let
             "file" = "mcedia-mtv-allinone-versionpack-1.4.8.jar";
             "hash" = "sha512-WNZFb5h29TKpzYILZB8n0zzS/dgpbNBgbkZQ1Qn/2kU7vwZIt/5XYaAcO73Vb51DbWi4yZ5wJ6kl/OD5P+QGGw==";
         };
+        _SMNQfP31 = {
+            "id" = "SMNQfP31";
+            "file" = "mcedia-mtv-plugin-universal-1.4.9.jar";
+            "hash" = "sha512-scBlqLnyu9NzmUr3yrQeth0BJ+JWX4sUdlo8JXW5QwT89MjSrC5MQnWmiNoYM7eWC8lp7kIjkH4WaRHNLBViAA==";
+        };
+        _k5aAdIWp = {
+            "id" = "k5aAdIWp";
+            "file" = "mcedia-mtv-plugin-universal-1.4.9.jar";
+            "hash" = "sha512-scBlqLnyu9NzmUr3yrQeth0BJ+JWX4sUdlo8JXW5QwT89MjSrC5MQnWmiNoYM7eWC8lp7kIjkH4WaRHNLBViAA==";
+        };
+        _zJUEEAbR = {
+            "id" = "zJUEEAbR";
+            "file" = "mcedia-mtv-plugin-universal-1.4.9.jar";
+            "hash" = "sha512-scBlqLnyu9NzmUr3yrQeth0BJ+JWX4sUdlo8JXW5QwT89MjSrC5MQnWmiNoYM7eWC8lp7kIjkH4WaRHNLBViAA==";
+        };
+        _RO0vQ8e1 = {
+            "id" = "RO0vQ8e1";
+            "file" = "mcedia-mtv-allinone-versionpack-1.4.9.jar";
+            "hash" = "sha512-bvkhuUGN64vHZ8uyVkF+fPwOm5t02Q97SzNKfhEHoRVC/lP5bM4Nj3k76QUOuwrnr0XobhWvK/pzEcck0HcLJQ==";
+        };
     in {
         "QIiJIvRw" = _QIiJIvRw;
         "pyCncVEx" = _pyCncVEx;
@@ -410,30 +430,34 @@ let
         "5S1O8pu5" = _5S1O8pu5;
         "FD3EENFg" = _FD3EENFg;
         "zeqKUoca" = _zeqKUoca;
+        "SMNQfP31" = _SMNQfP31;
+        "k5aAdIWp" = _k5aAdIWp;
+        "zJUEEAbR" = _zJUEEAbR;
+        "RO0vQ8e1" = _RO0vQ8e1;
         "fabric-1.21.4" = _KDhAtDPU;
         "fabric-1.21.6" = _26NiX8tH;
         "fabric-1.21.7" = _26NiX8tH;
         "fabric-1.21.5" = _75QU61Et;
-        "fabric-1.21.8" = _zeqKUoca;
+        "fabric-1.21.8" = _RO0vQ8e1;
         "fabric-1.21.1" = _3w329wI4;
         "fabric-1.21.2" = _KDhAtDPU;
         "fabric-1.21.3" = _KDhAtDPU;
         "fabric-1.21.9" = _QW9vsKBY;
         "fabric-1.21.10" = _QW9vsKBY;
-        "fabric-1.21.11" = _zeqKUoca;
-        "fabric-26.1" = _zeqKUoca;
-        "fabric-26.1.1" = _zeqKUoca;
-        "fabric-26.1.2" = _zeqKUoca;
-        "fabric-26.2" = _zeqKUoca;
-        "fabric-26.3" = _zeqKUoca;
-        "folia-1.21.11" = _FD3EENFg;
-        "folia-26.1" = _FD3EENFg;
-        "folia-26.2" = _FD3EENFg;
-        "folia-26.3" = _FD3EENFg;
-        "paper-1.21.11" = _FD3EENFg;
-        "paper-26.1" = _FD3EENFg;
-        "paper-26.2" = _FD3EENFg;
-        "paper-26.3" = _FD3EENFg;
+        "fabric-1.21.11" = _RO0vQ8e1;
+        "fabric-26.1" = _RO0vQ8e1;
+        "fabric-26.1.1" = _RO0vQ8e1;
+        "fabric-26.1.2" = _RO0vQ8e1;
+        "fabric-26.2" = _RO0vQ8e1;
+        "fabric-26.3" = _RO0vQ8e1;
+        "folia-1.21.11" = _zJUEEAbR;
+        "folia-26.1" = _zJUEEAbR;
+        "folia-26.2" = _zJUEEAbR;
+        "folia-26.3" = _zJUEEAbR;
+        "paper-1.21.11" = _zJUEEAbR;
+        "paper-26.1" = _zJUEEAbR;
+        "paper-26.2" = _zJUEEAbR;
+        "paper-26.3" = _zJUEEAbR;
         "pkg-0.1-1.21.4-FAB" = _QIiJIvRw;
         "pkg-0.1-1.21.6-FAB" = _pyCncVEx;
         "pkg-0.1-1.21.7-FAB" = _sPS0KkSR;
@@ -480,7 +504,9 @@ let
         "pkg-1.4.7-versionpack" = _5S1O8pu5;
         "pkg-1.4.8+paper-1.21.11-plus" = _FD3EENFg;
         "pkg-1.4.8-versionpack" = _zeqKUoca;
-        "default" = _zeqKUoca;
+        "pkg-1.4.9+paper-1.21.11-plus" = _zJUEEAbR;
+        "pkg-1.4.9-versionpack" = _RO0vQ8e1;
+        "default" = _RO0vQ8e1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mcedia";

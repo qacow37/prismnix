@@ -436,6 +436,16 @@ let
             "file" = "cp_bop-3.5.7-neoforge-26.3.jar";
             "hash" = "sha512-GVm60fYESf0vaUrwFqvzIRLITp5L8x7Bna5YnS7Hw9Llid53i5GhJXX1UCiL9uroL+yogTzRrjOYKMCxPy07Ag==";
         };
+        _hxB3iUrf = {
+            "id" = "hxB3iUrf";
+            "file" = "cp_bop-3.5.8-fabric-26.3.jar";
+            "hash" = "sha512-PblS3sL7yd9WYuheSHEVplgckQqaI9XJ+hRb+xmPZWD95MblTw7yDc7pMCsHCntIUhAKFBT7GXBlExcEWgIw1A==";
+        };
+        _i3lBlB55 = {
+            "id" = "i3lBlB55";
+            "file" = "cp_bop-3.5.8-neoforge-26.3.jar";
+            "hash" = "sha512-fVDRyqq2Ni8m5G4CQTDqDUIueK66swfapdqOQtJu7m7ERbgaP4nfdIzuuAZ8/QCAg/qtF01qQ+N0ZUy6T+5dDw==";
+        };
     in {
         "CMd1h7U4" = _CMd1h7U4;
         "bfhzcylr" = _bfhzcylr;
@@ -524,6 +534,8 @@ let
         "6thBC9t9" = _6thBC9t9;
         "fzXJKLc6" = _fzXJKLc6;
         "XYvEBbea" = _XYvEBbea;
+        "hxB3iUrf" = _hxB3iUrf;
+        "i3lBlB55" = _i3lBlB55;
         "forge-1.20.1" = _RLe8HZIc;
         "forge-1.19.4" = _V6V61lt5;
         "forge-1.19.2" = _qt8AG6D1;
@@ -544,7 +556,7 @@ let
         "neoforge-26.1.2" = _6thBC9t9;
         "neoforge-26.2" = _vmLQYnRx;
         "neoforge-1.20.1" = _AVR8hMZH;
-        "neoforge-26.3" = _XYvEBbea;
+        "neoforge-26.3" = _i3lBlB55;
         "fabric-26.1" = _v2MKD4fg;
         "fabric-26.1.1" = _v2MKD4fg;
         "fabric-26.1.2" = _v2MKD4fg;
@@ -552,7 +564,7 @@ let
         "fabric-1.21.7" = _wvCwBzAC;
         "fabric-1.21.8" = _wvCwBzAC;
         "fabric-26.2" = _VkjzydNM;
-        "fabric-26.3" = _fzXJKLc6;
+        "fabric-26.3" = _hxB3iUrf;
         "quilt-1.21.6" = _wvCwBzAC;
         "quilt-1.21.7" = _wvCwBzAC;
         "quilt-1.21.8" = _wvCwBzAC;
@@ -560,7 +572,7 @@ let
         "quilt-26.1.1" = _v2MKD4fg;
         "quilt-26.1.2" = _v2MKD4fg;
         "quilt-26.2" = _VkjzydNM;
-        "quilt-26.3" = _fzXJKLc6;
+        "quilt-26.3" = _hxB3iUrf;
         "pkg-1.0.0" = _CMd1h7U4;
         "pkg-2.0.0" = _gk1KvudI;
         "pkg-3.0.0.23" = _EbZmAWNZ;
@@ -597,7 +609,8 @@ let
         "pkg-3.5.5" = _PQbDwJEM;
         "pkg-3.5.6" = _Jk9NfWOe;
         "pkg-3.5.7" = _XYvEBbea;
-        "default" = _XYvEBbea;
+        "pkg-3.5.8" = _i3lBlB55;
+        "default" = _i3lBlB55;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bop-legacy-reborn-croparium";

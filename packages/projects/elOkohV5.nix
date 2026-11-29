@@ -96,6 +96,11 @@ let
             "file" = "persistentgamemodeswitcher-1.0.3.15-fabric.jar";
             "hash" = "sha512-g3vXvzSxtDuC1sMF5f2GeXFn+YLz3HU4/3bkVntETlfdyofEvNQVxEvWRv2mqT/7pwTRVaGWRzKCcqIcniYHgw==";
         };
+        _MPVawtRa = {
+            "id" = "MPVawtRa";
+            "file" = "persistentgamemodeswitcher-mc26.3.x-v1.0.3.16.jar";
+            "hash" = "sha512-+vtVdqqq3IqkVq9TfDD+KtFJPgzwpAo9Tp6lPrzwu22CxyxNu53wTHPKLlzSyNy4iK7LVJFAQfshwr4Gw26acQ==";
+        };
     in {
         "SsRDe7Mi" = _SsRDe7Mi;
         "8b65uUEh" = _8b65uUEh;
@@ -116,6 +121,7 @@ let
         "dA6v8ocV" = _dA6v8ocV;
         "o3rER3CV" = _o3rER3CV;
         "70MlstYZ" = _70MlstYZ;
+        "MPVawtRa" = _MPVawtRa;
         "fabric-1.16" = _SsRDe7Mi;
         "fabric-1.16.1" = _SsRDe7Mi;
         "fabric-1.16.2" = _SsRDe7Mi;
@@ -154,7 +160,7 @@ let
         "fabric-26.1.1" = _dA6v8ocV;
         "fabric-26.1.2" = _dA6v8ocV;
         "fabric-26.2" = _o3rER3CV;
-        "fabric-26.3" = _70MlstYZ;
+        "fabric-26.3" = _MPVawtRa;
         "quilt-1.16" = _SsRDe7Mi;
         "quilt-1.16.1" = _SsRDe7Mi;
         "quilt-1.16.2" = _SsRDe7Mi;
@@ -192,7 +198,8 @@ let
         "pkg-1.0.3.13" = _dA6v8ocV;
         "pkg-1.0.3.14" = _o3rER3CV;
         "pkg-1.0.3.15" = _70MlstYZ;
-        "default" = _70MlstYZ;
+        "pkg-1.0.3.16" = _MPVawtRa;
+        "default" = _MPVawtRa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "persistentgamemodeswitcher";

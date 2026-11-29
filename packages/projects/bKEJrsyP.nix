@@ -106,6 +106,16 @@ let
             "file" = "bitsnpieces-2.0.2.jar";
             "hash" = "sha512-tl3Ckn4Xbm1JDRxhxY2pO2zpbfYK2+CrD/0tyDHxtArFXc/3uBhvBwSkQUmcpw7j7ENShD06pLzl3Ooj1qT62w==";
         };
+        _QYbPhl98 = {
+            "id" = "QYbPhl98";
+            "file" = "bitsnpieces-2.0.3.jar";
+            "hash" = "sha512-pLT+yVQPOnajPk2aY73F96LjeVeY0V3bF/G5K90yJx9b0gckp6e/UigthKdsINyGtz60JAABHiQ8S157XDP+Ag==";
+        };
+        _FQip6IB5 = {
+            "id" = "FQip6IB5";
+            "file" = "bitsnpieces-2.0.4.jar";
+            "hash" = "sha512-lh0Mh8hv1oCTnO4rXvDsvNrSchp8rSh42w1hHQ64RDp0WmuBjH3xJklwM3DMrERht0VEh/MthI70RJD+34xR1w==";
+        };
     in {
         "nH2k0u2X" = _nH2k0u2X;
         "S9UjThrn" = _S9UjThrn;
@@ -128,8 +138,10 @@ let
         "UvBa5qCX" = _UvBa5qCX;
         "iKAOR7cM" = _iKAOR7cM;
         "tnJjsN8s" = _tnJjsN8s;
+        "QYbPhl98" = _QYbPhl98;
+        "FQip6IB5" = _FQip6IB5;
         "fabric-1.21.1" = _cLFuoIxY;
-        "neoforge-1.21.1" = _tnJjsN8s;
+        "neoforge-1.21.1" = _FQip6IB5;
         "pkg-1.0.0" = _S9UjThrn;
         "pkg-1.0.1" = _XHZXOZ1y;
         "pkg-1.0" = _oYPSn1P3;
@@ -147,7 +159,9 @@ let
         "pkg-1.0.7" = _4IOpYYzg;
         "pkg-1.0.7.1" = _iKAOR7cM;
         "pkg-2.0.2" = _tnJjsN8s;
-        "default" = _tnJjsN8s;
+        "pkg-2.0.3" = _QYbPhl98;
+        "pkg-2.0.4" = _FQip6IB5;
+        "default" = _FQip6IB5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bits-n-pieces";

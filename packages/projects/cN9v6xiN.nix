@@ -701,6 +701,11 @@ let
             "file" = "BFMod-CNTR-Project-133.0-(1.21.1-0.9.0.91b)-TC.zip";
             "hash" = "sha512-YzyxeSjXZwajgTjqYi8fTbDHdyx1Z23M+XKShiEZWY006U66xWgdAqCj9RifwOyRzdYZZP3y0OtCyFf/L+auNw==";
         };
+        _4GC9Cf2E = {
+            "id" = "4GC9Cf2E";
+            "file" = "BFMod-CNTR-Project-134.0-(1.21.1-0.9.0.93b)-TC.zip";
+            "hash" = "sha512-l8Xgo5dQq/8DDysjKl5jqyx1eX+ky1gMLKlVUocEkuEH3SzQRcv7kFM04BOYFWleUI1cnjfYst/duUySj3uxdw==";
+        };
     in {
         "kHgc1viG" = _kHgc1viG;
         "Ubtk5LIL" = _Ubtk5LIL;
@@ -842,10 +847,11 @@ let
         "5M5OUxR0" = _5M5OUxR0;
         "iwlpzQGD" = _iwlpzQGD;
         "gYrirVXf" = _gYrirVXf;
+        "4GC9Cf2E" = _4GC9Cf2E;
         "minecraft-1.20.4" = _kHgc1viG;
         "minecraft-1.20.6" = _bsNC1AdE;
         "minecraft-1.21" = _vpVUSdVZ;
-        "minecraft-1.21.1" = _gYrirVXf;
+        "minecraft-1.21.1" = _4GC9Cf2E;
         "pkg-19.2" = _kHgc1viG;
         "pkg-20.0" = _Ubtk5LIL;
         "pkg-21.0" = _LyBy767u;
@@ -986,7 +992,8 @@ let
         "pkg-131.0" = _5M5OUxR0;
         "pkg-132.0" = _iwlpzQGD;
         "pkg-133.0" = _gYrirVXf;
-        "default" = _gYrirVXf;
+        "pkg-134.0" = _4GC9Cf2E;
+        "default" = _4GC9Cf2E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bfmod-cntr-project-tchinese";

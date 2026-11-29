@@ -21,18 +21,25 @@ let
             "file" = "ABB-SGP.zip";
             "hash" = "sha512-klbTwt2RrpHf2mbc9/T1hNJ7RclBU9OLiwqXukjvFCKZD5RDms1HIO31bdLFK2VEc04spqcRuANAbrX9A2uYWw==";
         };
+        _Hi9GVpKy = {
+            "id" = "Hi9GVpKy";
+            "file" = "abb-sgp.zip";
+            "hash" = "sha512-435c4mWG8gHo+Z+3IZM4D+UiCNBdkC6i8CN05ZlIaeSzP5e7XZ0Q0Hr3f5PPcdG0BbVYiXMyZ73/QLz8JPeqBA==";
+        };
     in {
         "IlRVcXQJ" = _IlRVcXQJ;
         "IfZVerwS" = _IfZVerwS;
         "maDw6ZQ3" = _maDw6ZQ3;
         "BeY4NTxg" = _BeY4NTxg;
-        "minecraft-1.20.1" = _BeY4NTxg;
-        "minecraft-1.20.4" = _BeY4NTxg;
+        "Hi9GVpKy" = _Hi9GVpKy;
+        "minecraft-1.20.1" = _Hi9GVpKy;
+        "minecraft-1.20.4" = _Hi9GVpKy;
         "pkg-0.1" = _IlRVcXQJ;
         "pkg-0.2" = _IfZVerwS;
         "pkg-1.0" = _maDw6ZQ3;
         "pkg-1.1" = _BeY4NTxg;
-        "default" = _BeY4NTxg;
+        "pkg-1.2" = _Hi9GVpKy;
+        "default" = _Hi9GVpKy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "abb-sgp-for-mtr4";

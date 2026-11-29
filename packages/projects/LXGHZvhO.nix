@@ -56,6 +56,11 @@ let
             "file" = "sbw_ew_addon-1.1.1+1.21.1.jar";
             "hash" = "sha512-gNasdKRoSN0YJrkzGUhBOKJETrkRHX4r7RyV3WkqUmtTyUJF3H60r+kFX1amZt+AWb55XuhOD0KPc5ujV28TQQ==";
         };
+        _JQQ6sf1v = {
+            "id" = "JQQ6sf1v";
+            "file" = "sbw_ew_addon-1.21.1-neoforge-1.1.1.jar";
+            "hash" = "sha512-iAlX0Ln4oI3iaLMoaoX2i47wGPUVfFHKxrYh1whbwYq01lVzEYKmdqnyOwqo3cVZVvdVLuChtlsK745d4f0jow==";
+        };
     in {
         "6QI37uY3" = _6QI37uY3;
         "B6lptuvA" = _B6lptuvA;
@@ -68,8 +73,9 @@ let
         "XfxixY8T" = _XfxixY8T;
         "SQBh4mVH" = _SQBh4mVH;
         "dFNoJ1RT" = _dFNoJ1RT;
+        "JQQ6sf1v" = _JQQ6sf1v;
         "forge-1.20.1" = _SQBh4mVH;
-        "neoforge-1.21.1" = _dFNoJ1RT;
+        "neoforge-1.21.1" = _JQQ6sf1v;
         "pkg-1.0.0" = _6QI37uY3;
         "pkg-1.0.1" = _B6lptuvA;
         "pkg-1.0.2" = _nQpG4LJu;
@@ -77,7 +83,8 @@ let
         "pkg-1.0.4" = _I6L5CUda;
         "pkg-1.1.0" = _XfxixY8T;
         "pkg-1.1.1" = _dFNoJ1RT;
-        "default" = _dFNoJ1RT;
+        "pkg-1.1.1-special" = _JQQ6sf1v;
+        "default" = _JQQ6sf1v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sbw-electronic-warfare";

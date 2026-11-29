@@ -931,6 +931,11 @@ let
             "file" = "integratedscripting-26.1.2-neoforge-1.1.2.jar";
             "hash" = "sha512-/Wxqo1LhMaFVw1x+wyu2Pg+d6j5r+UD6Ou72EwYCeLXLq+ZXJ1+cnYbYkIcQdMjNPyjGK52YspgVbXYv/50gvQ==";
         };
+        _sOCE2XDT = {
+            "id" = "sOCE2XDT";
+            "file" = "integratedscripting-26.1.2-neoforge-1.1.2-745.jar";
+            "hash" = "sha512-GM5xDUStIW6laQYyTIHkaBaV34U9cNhd4ipYSLdh362C1ewr1uwL2L9oEwA+hJWo+2G5E1WBc0iZOP0sL1iriA==";
+        };
     in {
         "cbEixwaw" = _cbEixwaw;
         "F7rldawn" = _F7rldawn;
@@ -1118,6 +1123,7 @@ let
         "fvpDaLUL" = _fvpDaLUL;
         "mVIkYVIr" = _mVIkYVIr;
         "BdPgPOD4" = _BdPgPOD4;
+        "sOCE2XDT" = _sOCE2XDT;
         "forge-1.19.2" = _IEzhJkHn;
         "forge-1.20.1" = _gd5bSmIH;
         "neoforge-1.20.4" = _hOPzjFrv;
@@ -1128,7 +1134,7 @@ let
         "neoforge-1.21.10" = _DUjgreRx;
         "neoforge-1.21.11" = _nQoivRuE;
         "neoforge-26.1.1" = _JZdt8oM5;
-        "neoforge-26.1.2" = _BdPgPOD4;
+        "neoforge-26.1.2" = _sOCE2XDT;
         "neoforge-26.2" = _WlA54yNY;
         "neoforge-26.3" = _mVIkYVIr;
         "pkg-1.19.2-1.0.0" = _cbEixwaw;
@@ -1317,7 +1323,8 @@ let
         "pkg-1.21.1-1.1.1" = _fvpDaLUL;
         "pkg-26.3-1.0.22-744" = _mVIkYVIr;
         "pkg-26.1.2-1.1.2" = _BdPgPOD4;
-        "default" = _BdPgPOD4;
+        "pkg-26.1.2-1.1.2-745" = _sOCE2XDT;
+        "default" = _sOCE2XDT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-scripting";

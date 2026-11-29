@@ -636,6 +636,11 @@ let
             "file" = "turnbattle-2.1.1.jar";
             "hash" = "sha512-w6Rvby9CRG6DPllUZx9/G7kGznw9QBkgOqznpezCmWi6tjMATNlypC2oExKybzIpkW5sOh3sX0ckywakEKcqhQ==";
         };
+        _gF09aq8C = {
+            "id" = "gF09aq8C";
+            "file" = "turnbattle-2.1.2.jar";
+            "hash" = "sha512-n78OV8u0oigSr5cBGD9RUrrykvrxyQUswvlCLZAGpOhHAq20yAS/n+zxRzmDJ5L872JsiXrOHwC02iJUURJV6A==";
+        };
     in {
         "p3YiWU15" = _p3YiWU15;
         "3ACyHjtD" = _3ACyHjtD;
@@ -764,8 +769,9 @@ let
         "hHIeWDqz" = _hHIeWDqz;
         "dT5DbT7O" = _dT5DbT7O;
         "oXV42PuM" = _oXV42PuM;
+        "gF09aq8C" = _gF09aq8C;
         "fabric-1.20.1" = _nadHIqFG;
-        "fabric-1.21.1" = _oXV42PuM;
+        "fabric-1.21.1" = _gF09aq8C;
         "pkg-1.3.12" = _p3YiWU15;
         "pkg-1.3.15" = _3ACyHjtD;
         "pkg-1.3.16" = _AG8qDeiS;
@@ -889,7 +895,8 @@ let
         "pkg-2.0.32" = _hHIeWDqz;
         "pkg-2.1.0" = _dT5DbT7O;
         "pkg-2.1.1" = _oXV42PuM;
-        "default" = _oXV42PuM;
+        "pkg-2.1.2" = _gF09aq8C;
+        "default" = _gF09aq8C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "soulbound-turnbattle";

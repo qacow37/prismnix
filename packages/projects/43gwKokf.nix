@@ -241,6 +241,41 @@ let
             "file" = "CreateEntityControl-0.6.16.10-6.0.x-fabric-1.20.1.jar";
             "hash" = "sha512-NtmJNJ33MtWX0qQZBm7rcB0kTR+2T8GT/lm9IhOAQxbWsDHlJ7d0CPq6AmspCq1yXrABpIoC0yY55z74sLUiVg==";
         };
+        _Ig8oh41D = {
+            "id" = "Ig8oh41D";
+            "file" = "CreateEntityControl-0.6.16.11-0.5.1i-forge-1.19.2.jar";
+            "hash" = "sha512-PnCBHoTb6B+42Vm+a+rHULGjA9yuhiBYPJD2l++O9gv1KUjNbAroVe5oJ3iCZRXprMrSUsja39aIQt3ZTLikJQ==";
+        };
+        _gpJdlA1h = {
+            "id" = "gpJdlA1h";
+            "file" = "CreateEntityControl-0.6.16.11-0.5.1j-forge-1.20.1.jar";
+            "hash" = "sha512-KiaSqx5c7mhDyj4EtPs7Nax1lxgjC80aNg8onbQq6nkFkzsZbWT/hWWCWpnp5n9tEguY2kW83gOxEPCvHFnf6g==";
+        };
+        _LJDWh3ja = {
+            "id" = "LJDWh3ja";
+            "file" = "CreateEntityControl-0.6.16.11-0.5.1i-fabric-1.19.2.jar";
+            "hash" = "sha512-0jx8VHt9otWOz4FOfaZyboMGfWPL+kINFhJCg8iCnh2QE79JvaFRec+FOEzP/689TjxNGm8m39MlCxRYvTKHeQ==";
+        };
+        _TU9ueeje = {
+            "id" = "TU9ueeje";
+            "file" = "CreateEntityControl-0.6.16.11-6.0.x-fabric-1.20.1.jar";
+            "hash" = "sha512-FSVsDKmV1qt+PUjryJpawbKU+UfsV4t2+SPOcsPqTll/pZW37Ydz7DVItXIu79JQxI9+JfJWeENzd+mkHIoVWw==";
+        };
+        _4KuDQg2c = {
+            "id" = "4KuDQg2c";
+            "file" = "CreateEntityControl-0.6.16.11-6.0-forge-1.20.1.jar";
+            "hash" = "sha512-QpT6EMcuzrgyBtzUUbzkNyvnfKcP4qlebKvzRrp7WH+dmdtfXMcFP2vAsf74D+acq/E5MQjHeJX+KUjty+tzNg==";
+        };
+        _nGYDrCDH = {
+            "id" = "nGYDrCDH";
+            "file" = "CreateEntityControl-0.6.16.11-6.0.x-neoforge-1.21.1.jar";
+            "hash" = "sha512-BrK0Q+foUdLBC8cRvmnaAu6Ihdaf3jcUUGEFOTDw9DEpkIAl3xtW7xj1AOsC6f+fX8WafTT5tjnCWzFWq7WzqQ==";
+        };
+        _JGNwoSgt = {
+            "id" = "JGNwoSgt";
+            "file" = "CreateEntityControl-0.6.16.11-0.5.1h-forge-1.18.2.jar";
+            "hash" = "sha512-KP9NKqE3toCkAYTIUZRWJ62hmJ8oxC5i/tj5DucFv+6F+ADsXiNK7M9oej+ImTanPT8BaLTYkJ/18gn8AMW2rA==";
+        };
     in {
         "ATMxrAWP" = _ATMxrAWP;
         "F5pDlFc8" = _F5pDlFc8;
@@ -290,19 +325,27 @@ let
         "usKlLFIe" = _usKlLFIe;
         "rMIqsbkW" = _rMIqsbkW;
         "Dj9QkmGS" = _Dj9QkmGS;
+        "Ig8oh41D" = _Ig8oh41D;
+        "gpJdlA1h" = _gpJdlA1h;
+        "LJDWh3ja" = _LJDWh3ja;
+        "TU9ueeje" = _TU9ueeje;
+        "4KuDQg2c" = _4KuDQg2c;
+        "nGYDrCDH" = _nGYDrCDH;
+        "JGNwoSgt" = _JGNwoSgt;
         "forge-1.20" = _jOAOrkWV;
-        "forge-1.20.1" = _NJrOhSnJ;
+        "forge-1.20.1" = _4KuDQg2c;
         "forge-1.20.2" = _jOAOrkWV;
         "forge-1.20.3" = _jOAOrkWV;
         "forge-1.20.4" = _jOAOrkWV;
         "forge-1.20.5" = _jOAOrkWV;
         "forge-1.20.6" = _jOAOrkWV;
-        "forge-1.19.2" = _dZwrn78a;
+        "forge-1.19.2" = _Ig8oh41D;
+        "forge-1.18.2" = _JGNwoSgt;
         "neoforge-1.20.1" = _4hm4DUOC;
-        "neoforge-1.21.1" = _usKlLFIe;
+        "neoforge-1.21.1" = _nGYDrCDH;
         "neoforge-1.19.2" = _cnNPZdn1;
-        "fabric-1.20.1" = _Dj9QkmGS;
-        "fabric-1.19.2" = _rMIqsbkW;
+        "fabric-1.20.1" = _TU9ueeje;
+        "fabric-1.19.2" = _LJDWh3ja;
         "pkg-0.1dev" = _ATMxrAWP;
         "pkg-0.2" = _F5pDlFc8;
         "pkg-0.2.2" = _aRKFz7uZ;
@@ -349,7 +392,14 @@ let
         "pkg-1.21.1-0.6.16.10-6.0.x-neoforge" = _usKlLFIe;
         "pkg-1.19.2-0.6.16.10-0.5.1i-fabric" = _rMIqsbkW;
         "pkg-1.20.1-0.6.16.10-6.0.x-fabric" = _Dj9QkmGS;
-        "default" = _Dj9QkmGS;
+        "pkg-1.19.2-0.6.16.11-0.5.1i-forge" = _Ig8oh41D;
+        "pkg-1.20.1-0.6.16.11-0.5.1j-forge" = _gpJdlA1h;
+        "pkg-1.19.2-0.6.16.11-0.5.1i-fabric" = _LJDWh3ja;
+        "pkg-1.20.1-0.6.16.11-6.0.x-fabric" = _TU9ueeje;
+        "pkg-1.20.1-0.6.16.11-6.0-forge" = _4KuDQg2c;
+        "pkg-1.21.1-0.6.16.11-6.0.x-neoforge" = _nGYDrCDH;
+        "pkg-1.18.2-0.6.16.11-0.5.1h-forge" = _JGNwoSgt;
+        "default" = _JGNwoSgt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-entity-control";

@@ -126,6 +126,11 @@ let
             "file" = "keybindsgalore_plus-1.6.2+26.1.jar";
             "hash" = "sha512-Vcf3DldkFQpcZJZnfko8kj9RdpXK8wZrbKD3bvcj77UCorlS1fRlp+zyaiizNo/QD44fPYClP5WxGBFwkR9U2Q==";
         };
+        _qGbGM3y7 = {
+            "id" = "qGbGM3y7";
+            "file" = "keybindsgalore_plus-1.6.3-beta+26.3.jar";
+            "hash" = "sha512-i+UbK/obOBFBnQGuvVaxI4XLoDk5Ox9DfzkkT8b1z1+NyHnBe8QqxPh3kD97tfUmQYylkkVGh1mtwYuvInwIAA==";
+        };
     in {
         "kNRMfMAa" = _kNRMfMAa;
         "feq0A86n" = _feq0A86n;
@@ -152,6 +157,7 @@ let
         "Jg2WpT2u" = _Jg2WpT2u;
         "kpkjK9c8" = _kpkjK9c8;
         "aofmnXch" = _aofmnXch;
+        "qGbGM3y7" = _qGbGM3y7;
         "fabric-1.20" = _Lvuwx6y4;
         "fabric-1.20.1" = _Lvuwx6y4;
         "fabric-1.20.2" = _Hfiug4lW;
@@ -171,11 +177,13 @@ let
         "fabric-26.1" = _aofmnXch;
         "fabric-26.1.1" = _aofmnXch;
         "fabric-26.1.2" = _aofmnXch;
+        "fabric-26.3" = _qGbGM3y7;
         "neoforge-1.21.11" = _8l94HFc4;
         "neoforge-26.2" = _kpkjK9c8;
         "neoforge-26.1" = _aofmnXch;
         "neoforge-26.1.1" = _aofmnXch;
         "neoforge-26.1.2" = _aofmnXch;
+        "neoforge-26.3" = _qGbGM3y7;
         "pkg-1.0.0+1.20.4" = _kNRMfMAa;
         "pkg-1.1.0+1.20.4" = _feq0A86n;
         "pkg-1.1.0+1.21-alpha" = _iauzJgXb;
@@ -201,7 +209,8 @@ let
         "pkg-1.6.2-beta+1.21.1" = _Jg2WpT2u;
         "pkg-1.6.2+26.2" = _kpkjK9c8;
         "pkg-1.6.2+26.1" = _aofmnXch;
-        "default" = _aofmnXch;
+        "pkg-1.6.3-beta+26.3" = _qGbGM3y7;
+        "default" = _qGbGM3y7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keybindsgaloreplus";

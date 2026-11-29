@@ -521,6 +521,61 @@ let
             "file" = "DonutSMP Streamer Utility's 26.3 V10.jar";
             "hash" = "sha512-rIB+9AXLICvRlE+g4ry9NEa3aZhY6BHbw5j/GfP1WQDyUtAulCpnlOYh7tyEdjNIlc9q7AiR8mArO1HVBgXuJg==";
         };
+        _sCQ0N4Tt = {
+            "id" = "sCQ0N4Tt";
+            "file" = "DonutSMP Streamer Utility's 1.21.4 V11.jar";
+            "hash" = "sha512-ceoIUEMJ4SLHooJl1+Ncvu7BpdFtWGZefNH9j+9gx3fnFUv0S0KHxT3ipA3kpNV8OFUbZ726cQq4Z9qoyYtxLQ==";
+        };
+        _mjHnow6i = {
+            "id" = "mjHnow6i";
+            "file" = "DonutSMP Streamer Utility's 1.21.5 V11.jar";
+            "hash" = "sha512-K8DTBSv9LXcTDH8TTkM04mAa25GLeC95WevUuGEeIopv1tq8Vndn89FwB36iqzur4ZHo1vsTAEVkckQqxCPreA==";
+        };
+        _9kWx8cn0 = {
+            "id" = "9kWx8cn0";
+            "file" = "DonutSMP Streamer Utility's 1.21.6 V11.jar";
+            "hash" = "sha512-PtjP/vrSF/lCQ7hf/C7nqDGAiAY9mba15mDsWWhPCDNvnZ6u6/weN+TiBcUlfERdkJn/+YUezdllNwJtysWnCQ==";
+        };
+        _dgEGLE7h = {
+            "id" = "dgEGLE7h";
+            "file" = "DonutSMP Streamer Utility's 1.21.7 V11.jar";
+            "hash" = "sha512-dqmubCL90ikFkljhnHXfcdjyMHocseJKkBJNi5daSR1GYlXsB5owaJhPJ8vPT3WTTaC2CVcTEQDvv2KkByLwIQ==";
+        };
+        _kvNq8IsF = {
+            "id" = "kvNq8IsF";
+            "file" = "DonutSMP Streamer Utility's 1.21.8 V11.jar";
+            "hash" = "sha512-y7+ZSCtCPMX/op+tpK9o55ru/Itk60vQ34uOqbuM4laazWbnMbqDj94iuzeIcftKjRifNL4TuM3sqHVqdXqqfg==";
+        };
+        _Nzo06eTb = {
+            "id" = "Nzo06eTb";
+            "file" = "DonutSMP Streamer Utility's 1.21.9 V11.jar";
+            "hash" = "sha512-ROiYSz7fn4nJr8MHY4kG7ek5aYgpG9hK24DyEXLSNcHB+fzY9fVM+1k5vEjEqRxfPXFf9LL5ki0lq12bX+NbnQ==";
+        };
+        _HpFnFluG = {
+            "id" = "HpFnFluG";
+            "file" = "DonutSMP Streamer Utility's 1.21.10 V11.jar";
+            "hash" = "sha512-K6l3qRtKI/ojThx2A5j3X7TrTb6x22q+LvvrJ1mVdXHNOohZZ3Ga5s46sHjgZqzz4ZA5cS4BX4Zh1klmgSyhog==";
+        };
+        _xA2WZMZf = {
+            "id" = "xA2WZMZf";
+            "file" = "DonutSMP Streamer Utility's 1.21.11 V11.jar";
+            "hash" = "sha512-cSmw1THuh5QVlFQkrZph2JtkiR+lCGsV1zIcbMEJYH2QjWISwC+fVWl1I88dbeOYQ68z24E9IY+xPOz3HNsDrg==";
+        };
+        _Ji5FMkVE = {
+            "id" = "Ji5FMkVE";
+            "file" = "DonutSMP Streamer Utility's 26.1.X V11.jar";
+            "hash" = "sha512-UAs0/BuSJIynouWRal755h9KinudlnoNZiOUF3jE8Ii114sYOj1B8O4RKTLNachXuQt7TS7ZUDn0OUcYjbbASw==";
+        };
+        _8HNlCtAw = {
+            "id" = "8HNlCtAw";
+            "file" = "DonutSMP Streamer Utility's 26.2 V11.jar";
+            "hash" = "sha512-oCAf5Zp4XJeZr3vfc1AuU+F90a3tnpINdb21eZlJhZjYhS57ItopQNu35wcnNeUzEBFRY44DUwpaV60Av0nL7A==";
+        };
+        _rJ2c5dHd = {
+            "id" = "rJ2c5dHd";
+            "file" = "DonutSMP Streamer Utility's 26.3 V11.jar";
+            "hash" = "sha512-ET68RdZIFk4HOsaZ7aG4SDNwIHIHSvdsefix1RcyMWqM2yf1dAO5fsT451LJF7CxgSOLwAhmNPUnWpwZscoT0Q==";
+        };
     in {
         "RRGVjeoU" = _RRGVjeoU;
         "jygcL0rY" = _jygcL0rY;
@@ -626,19 +681,30 @@ let
         "UplZMprG" = _UplZMprG;
         "ITR1oOve" = _ITR1oOve;
         "LHzinbS4" = _LHzinbS4;
-        "fabric-1.21.4" = _xHlwbDhM;
-        "fabric-1.21.5" = _nwE9Ajxv;
-        "fabric-1.21.6" = _yjdJzW1p;
-        "fabric-1.21.7" = _ijED4tBo;
-        "fabric-1.21.8" = _W3kafdN3;
-        "fabric-1.21.9" = _fNbnVMmW;
-        "fabric-1.21.10" = _XERFwxBM;
-        "fabric-1.21.11" = _ITR1oOve;
-        "fabric-26.1" = _JQT2u97i;
-        "fabric-26.1.1" = _pZKoERNi;
-        "fabric-26.2" = _UplZMprG;
-        "fabric-26.3" = _LHzinbS4;
-        "fabric-26.1.2" = _aA9QZZ2Y;
+        "sCQ0N4Tt" = _sCQ0N4Tt;
+        "mjHnow6i" = _mjHnow6i;
+        "9kWx8cn0" = _9kWx8cn0;
+        "dgEGLE7h" = _dgEGLE7h;
+        "kvNq8IsF" = _kvNq8IsF;
+        "Nzo06eTb" = _Nzo06eTb;
+        "HpFnFluG" = _HpFnFluG;
+        "xA2WZMZf" = _xA2WZMZf;
+        "Ji5FMkVE" = _Ji5FMkVE;
+        "8HNlCtAw" = _8HNlCtAw;
+        "rJ2c5dHd" = _rJ2c5dHd;
+        "fabric-1.21.4" = _sCQ0N4Tt;
+        "fabric-1.21.5" = _mjHnow6i;
+        "fabric-1.21.6" = _9kWx8cn0;
+        "fabric-1.21.7" = _dgEGLE7h;
+        "fabric-1.21.8" = _kvNq8IsF;
+        "fabric-1.21.9" = _Nzo06eTb;
+        "fabric-1.21.10" = _HpFnFluG;
+        "fabric-1.21.11" = _xA2WZMZf;
+        "fabric-26.1" = _Ji5FMkVE;
+        "fabric-26.1.1" = _Ji5FMkVE;
+        "fabric-26.2" = _8HNlCtAw;
+        "fabric-26.3" = _rJ2c5dHd;
+        "fabric-26.1.2" = _Ji5FMkVE;
         "pkg-3.0" = _hXdsibeJ;
         "pkg-1.21.4" = _2vY6t23f;
         "pkg-1.21.5" = _9mrYW3kU;
@@ -661,7 +727,8 @@ let
         "pkg-V8" = _sJvcLC2W;
         "pkg-V9" = _ccKhUAjj;
         "pkg-V10" = _LHzinbS4;
-        "default" = _LHzinbS4;
+        "pkg-V11" = _rJ2c5dHd;
+        "default" = _rJ2c5dHd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "donutsmp-streamer-utilitys";

@@ -381,6 +381,11 @@ let
             "file" = "petrolpark-1.21.1-1.5.13.jar";
             "hash" = "sha512-D+w2ge1n7/7aaykbybhtm7yBNo8ZgaYG2DoNsrmYpzBb1iV6gTN0gsIXNnabdg6PWhIcV4kGNBg/fH1tMBRJIw==";
         };
+        _lRQX0OLg = {
+            "id" = "lRQX0OLg";
+            "file" = "petrolpark-1.21.1-1.5.14.jar";
+            "hash" = "sha512-GaPtdCOK4N0SPN5vHibRigkvmbyAB/GvJpVaefbYzYaqHkJGi71Z8Gg0u0BrUbd62IvUCH8YX83CCdfTZ359Pg==";
+        };
     in {
         "m9awExs5" = _m9awExs5;
         "z0ut2cAG" = _z0ut2cAG;
@@ -458,9 +463,10 @@ let
         "oTAOaxiw" = _oTAOaxiw;
         "iOye2uqD" = _iOye2uqD;
         "FhjTY6oq" = _FhjTY6oq;
+        "lRQX0OLg" = _lRQX0OLg;
         "forge-1.20.1" = _IIDzUTjo;
         "neoforge-1.20.1" = _7FNMmjsv;
-        "neoforge-1.21.1" = _FhjTY6oq;
+        "neoforge-1.21.1" = _lRQX0OLg;
         "pkg-1.20.1-1.0.0" = _m9awExs5;
         "pkg-1.20.1-1.0.1" = _z0ut2cAG;
         "pkg-1.20.1-1.0.3" = _GhnOVSwj;
@@ -537,7 +543,8 @@ let
         "pkg-1.21.1-1.5.11" = _oTAOaxiw;
         "pkg-1.21.1-1.5.12" = _iOye2uqD;
         "pkg-1.21.1-1.5.13" = _FhjTY6oq;
-        "default" = _FhjTY6oq;
+        "pkg-1.21.1-1.5.14" = _lRQX0OLg;
+        "default" = _lRQX0OLg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "petrolpark";

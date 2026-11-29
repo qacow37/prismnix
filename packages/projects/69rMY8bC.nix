@@ -3291,6 +3291,26 @@ let
             "file" = "tofucraft-26.3-28.5.0.0.jar";
             "hash" = "sha512-nKyMqLbpFTwa/omVCr2hxbVW8J1JBorE61mZ5Sfr0hmB5q012JDTWMKqwDd6oUrbGNKMpwz5MugxfLS74Oqeqw==";
         };
+        _5DrRJOip = {
+            "id" = "5DrRJOip";
+            "file" = "tofucraft-26.1.2-26.12.1.0.jar";
+            "hash" = "sha512-bLTehK+J5fjaErHKY50OhsdLnxJvDWoC6Gtv2Nu2/DmcqH2aJSUgp6Y2xsxMm06Wy1x0zoqWhgmSdiRdYnmvMg==";
+        };
+        _vufV4CK7 = {
+            "id" = "vufV4CK7";
+            "file" = "tofucraft-26.3-28.5.1.0.jar";
+            "hash" = "sha512-/zUgo5Le1eh1ELnvrmeK7KTP8pelMNLo8Rl7e+8kViOjEDnWhsCNkQtVQHhN3qYEAQa9SgKnn5I7slp5LCPbzQ==";
+        };
+        _474GOhjv = {
+            "id" = "474GOhjv";
+            "file" = "tofucraft-26.1.2-26.12.2.0.jar";
+            "hash" = "sha512-N07B3CvbMh+JYJy91476tV7hjXyD3rbcmKeOGrkjE1QOTo2MxaD2HXZSeyVt7xIO0k5DI2fpdfGOrEv3fTImIg==";
+        };
+        _o3jOrwxP = {
+            "id" = "o3jOrwxP";
+            "file" = "tofucraft-26.3-28.5.2.0.jar";
+            "hash" = "sha512-KNQJBMU3XgyFLMgsZuO8zrwfofiiNbtlMm1gtgSupPSrmC/8FIR2+gnBLPIWThpRmy1w8IKOdd+iVWZ1bWNVwg==";
+        };
     in {
         "OF6fzUdX" = _OF6fzUdX;
         "7txqHZCY" = _7txqHZCY;
@@ -3950,6 +3970,10 @@ let
         "tDASRpmb" = _tDASRpmb;
         "T1UDlyBS" = _T1UDlyBS;
         "DDl1guP6" = _DDl1guP6;
+        "5DrRJOip" = _5DrRJOip;
+        "vufV4CK7" = _vufV4CK7;
+        "474GOhjv" = _474GOhjv;
+        "o3jOrwxP" = _o3jOrwxP;
         "forge-1.19.2" = _eUK2pr22;
         "forge-1.19.3" = _8IRIXH49;
         "forge-1.18.2" = _FgGfLtTy;
@@ -3982,9 +4006,9 @@ let
         "neoforge-26.1-snapshot-7" = _yzcMVyCb;
         "neoforge-26.1" = _IN4yNoCH;
         "neoforge-26.1.1" = _fcCw7QtT;
-        "neoforge-26.1.2" = _tDASRpmb;
+        "neoforge-26.1.2" = _474GOhjv;
         "neoforge-26.2" = _WwusEhqD;
-        "neoforge-26.3" = _DDl1guP6;
+        "neoforge-26.3" = _o3jOrwxP;
         "pkg-2.7.4.2" = _OF6fzUdX;
         "pkg-2.7.4.3" = _7txqHZCY;
         "pkg-2.7.5.0" = _JLOy0FLR;
@@ -4638,7 +4662,11 @@ let
         "pkg-26.1.2-26.12.0.2" = _tDASRpmb;
         "pkg-26.3-28.4.0.1" = _T1UDlyBS;
         "pkg-26.3-28.5.0.0" = _DDl1guP6;
-        "default" = _DDl1guP6;
+        "pkg-26.1.2-26.12.1.0" = _5DrRJOip;
+        "pkg-26.3-28.5.1.0" = _vufV4CK7;
+        "pkg-26.1.2-26.12.2.0" = _474GOhjv;
+        "pkg-26.3-28.5.2.0" = _o3jOrwxP;
+        "default" = _o3jOrwxP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tofucraftreload";

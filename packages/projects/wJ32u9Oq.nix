@@ -251,6 +251,16 @@ let
             "file" = "showbiz-0.5.3-alpha+1.21.1.jar";
             "hash" = "sha512-LPOB3UytkH2ejFCCK9ELZQyvLa0PdKqKeVWoaEg85XJvKrLa0ocVtJmO/3QLY+KQpAtb4O8sN0jbK8BRVURBnA==";
         };
+        _bvEdKrLY = {
+            "id" = "bvEdKrLY";
+            "file" = "showbiz-0.6.0-beta+1.21.1.jar";
+            "hash" = "sha512-PO6dOUXtx9E3VhoHzv92mOISWlIc17JonyF5N5hjIh7H/lH8P+paMkS9SvWsDvRTScSnryFKj6nFkbz+AQjamw==";
+        };
+        _a63mg9gZ = {
+            "id" = "a63mg9gZ";
+            "file" = "showbiz-0.6.0-beta+1.21.1.jar";
+            "hash" = "sha512-PO6dOUXtx9E3VhoHzv92mOISWlIc17JonyF5N5hjIh7H/lH8P+paMkS9SvWsDvRTScSnryFKj6nFkbz+AQjamw==";
+        };
     in {
         "Z6u7ighZ" = _Z6u7ighZ;
         "L6ZYAfvu" = _L6ZYAfvu;
@@ -302,8 +312,10 @@ let
         "xpvfv9o3" = _xpvfv9o3;
         "4LSYFidm" = _4LSYFidm;
         "B0xpEBh0" = _B0xpEBh0;
-        "fabric-1.21.1" = _4LSYFidm;
-        "neoforge-1.21.1" = _B0xpEBh0;
+        "bvEdKrLY" = _bvEdKrLY;
+        "a63mg9gZ" = _a63mg9gZ;
+        "fabric-1.21.1" = _a63mg9gZ;
+        "neoforge-1.21.1" = _bvEdKrLY;
         "pkg-0.1.0-alpha+1.21.1" = _Z6u7ighZ;
         "pkg-0.1.1-alpha+1.21.1" = _L6ZYAfvu;
         "pkg-0.1.2-alpha+1.21.1" = _wCdw6SF8;
@@ -335,7 +347,8 @@ let
         "pkg-0.5.1-alpha+1.21.1" = _jq4QATVX;
         "pkg-0.5.2-alpha+1.21.1" = _xpvfv9o3;
         "pkg-0.5.3-alpha+1.21.1" = _B0xpEBh0;
-        "default" = _B0xpEBh0;
+        "pkg-0.6.0-beta+1.21.1" = _a63mg9gZ;
+        "default" = _a63mg9gZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "showbiz";

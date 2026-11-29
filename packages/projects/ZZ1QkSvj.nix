@@ -211,6 +211,11 @@ let
             "file" = "minerooms-37-version-34.zip";
             "hash" = "sha512-fGyseiqacaotPyKLt2tCKVe+7hQ32Cklb7ZqR187cHFWJ5LPQhrSqUdPtSZdT/3DlxgEmVQ/7Hf+1M0xW3gf3A==";
         };
+        _RVoCyVOw = {
+            "id" = "RVoCyVOw";
+            "file" = "minerooms-37-version-75.zip";
+            "hash" = "sha512-BjzI0teS/Lvz2rJWKruGOj46Dw/JdJOsYuu0mHCLOv5HMZX3jjCCVvQwJITs3+dhmFBV9CPamTIwG6p1xT0kpg==";
+        };
     in {
         "NjsJsBiM" = _NjsJsBiM;
         "znvGbaSW" = _znvGbaSW;
@@ -254,6 +259,7 @@ let
         "8WP0tyrs" = _8WP0tyrs;
         "S7aIkQtx" = _S7aIkQtx;
         "hhRD0xRE" = _hhRD0xRE;
+        "RVoCyVOw" = _RVoCyVOw;
         "minecraft-1.19" = _NjsJsBiM;
         "minecraft-1.19.1" = _NjsJsBiM;
         "minecraft-1.19.2" = _NjsJsBiM;
@@ -277,7 +283,7 @@ let
         "minecraft-1.21.8" = _N8sHmkxy;
         "minecraft-1.21.9" = _W2pRen5F;
         "minecraft-1.21.10" = _W2pRen5F;
-        "minecraft-1.21.11" = _fxz2s8sT;
+        "minecraft-1.21.11" = _RVoCyVOw;
         "minecraft-26.1-snapshot-1" = _luwIeoGJ;
         "minecraft-26.1-snapshot-2" = _np35QAuP;
         "minecraft-26.2-snapshot-3" = _ToPvKCjI;
@@ -349,7 +355,8 @@ let
         "pkg-88-level-0-enhanced" = _8WP0tyrs;
         "pkg-97.1-level-0-enhanced" = _S7aIkQtx;
         "pkg-34-level-37" = _hhRD0xRE;
-        "default" = _hhRD0xRE;
+        "pkg-75-level-37" = _RVoCyVOw;
+        "default" = _RVoCyVOw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minerooms";

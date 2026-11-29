@@ -276,6 +276,11 @@ let
             "file" = "touhou_little_maid_spell-1.9.4.0-forge+mc1.20.1-all.jar";
             "hash" = "sha512-mk1f/u0n/Mko/DN5Jm27pTPMNTNASdwKVh9WAJlQezM14jZipjm1QZjse1J+PqeXr9h5altpPX3w7cat+0NtnA==";
         };
+        _lQuRUn9U = {
+            "id" = "lQuRUn9U";
+            "file" = "touhou_little_maid_spell-1.21.1-1.9.2-neoforge.jar";
+            "hash" = "sha512-NM15djVu2UE5smzLIxwowlyxAeMnhw7ydaAoAtfmImWy26LmuWzOw1lbZ9HE2ybDsoRyeqDzIOkFPA+V/nC9AQ==";
+        };
     in {
         "fp1YVVYp" = _fp1YVVYp;
         "sQgL8RlR" = _sQgL8RlR;
@@ -332,8 +337,9 @@ let
         "kHL8VvJf" = _kHL8VvJf;
         "EgCZ9efj" = _EgCZ9efj;
         "6KPk8dYj" = _6KPk8dYj;
+        "lQuRUn9U" = _lQuRUn9U;
         "forge-1.20.1" = _6KPk8dYj;
-        "neoforge-1.21.1" = _6visWZ3V;
+        "neoforge-1.21.1" = _lQuRUn9U;
         "pkg-1.1.2" = _fp1YVVYp;
         "pkg-1.2.6" = _sQgL8RlR;
         "pkg-1.3.0" = _aqBeJpUO;
@@ -389,7 +395,8 @@ let
         "pkg-1.9.3.1" = _kHL8VvJf;
         "pkg-1.9.3.2" = _EgCZ9efj;
         "pkg-1.9.4.0" = _6KPk8dYj;
-        "default" = _6KPk8dYj;
+        "pkg-1.9.2-neoforge" = _lQuRUn9U;
+        "default" = _lQuRUn9U;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "touhou-little-maid-spell";

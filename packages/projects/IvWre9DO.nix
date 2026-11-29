@@ -76,6 +76,16 @@ let
             "file" = "terrano-fabric-1.6.0.jar";
             "hash" = "sha512-f3vfXnTQUoLA42YmHr8dqYjtBgXFGbeA/HKjOHTtRJfubOGWYXbyb3QYojkasqMx+p+laJl8XskjKiBy63Al8w==";
         };
+        _GH5eWS20 = {
+            "id" = "GH5eWS20";
+            "file" = "terrano-neoforge-1.7.0.jar";
+            "hash" = "sha512-9U7UvC/+seIxSvT76UnID6W4EMJPVQSr63/Co9m/Ls7h2fMjnp3U1gtMMS8FXbv3HSpxwTo/VPZ3p9rQwz0LEA==";
+        };
+        _eupnyqnb = {
+            "id" = "eupnyqnb";
+            "file" = "terrano-fabric-1.7.0.jar";
+            "hash" = "sha512-3IM92dyrC4SyRN4VjflsqtHLOgu6dekb9iMLFyjmN8iPA46RWkGsUXcd2s8PAMstjpj74ZICC2N23Ir3GzKVQg==";
+        };
     in {
         "XUKdTBsR" = _XUKdTBsR;
         "K4CCh2gR" = _K4CCh2gR;
@@ -92,8 +102,10 @@ let
         "pQSmq7Dg" = _pQSmq7Dg;
         "bLKElTTM" = _bLKElTTM;
         "apzCClF1" = _apzCClF1;
-        "neoforge-1.21.1" = _bLKElTTM;
-        "fabric-1.21.1" = _apzCClF1;
+        "GH5eWS20" = _GH5eWS20;
+        "eupnyqnb" = _eupnyqnb;
+        "neoforge-1.21.1" = _GH5eWS20;
+        "fabric-1.21.1" = _eupnyqnb;
         "pkg-1.1.0" = _XUKdTBsR;
         "pkg-1.2.0" = _K4CCh2gR;
         "pkg-1.2.1" = _yglGXKrc;
@@ -106,7 +118,8 @@ let
         "pkg-1.5.0" = _zvwrswLA;
         "pkg-1.5.1" = _pQSmq7Dg;
         "pkg-1.6.0" = _apzCClF1;
-        "default" = _apzCClF1;
+        "pkg-1.7.0" = _eupnyqnb;
+        "default" = _eupnyqnb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "terrano";

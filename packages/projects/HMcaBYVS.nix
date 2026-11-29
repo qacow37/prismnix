@@ -156,6 +156,11 @@ let
             "file" = "CurseOfCurses-26.2.0.jar";
             "hash" = "sha512-Qjms6GHu5tBYeLn4jx503sR9IJ78BnWNSyrqpK1ihqpQj9p9OO9Sk9Y7G59mxC+zY4L/gCNLDCDbqwNnDC44DA==";
         };
+        _WBA9YwOI = {
+            "id" = "WBA9YwOI";
+            "file" = "CurseOfCurses-26.3.0.jar";
+            "hash" = "sha512-hqt41aV6QQTPSEGwCWFc4pNeLqwDODz5G0qsfCzF8EHaLuHaKruFUFLhpJ9hjxQARNIwjshfDIll3qwtv4kqmA==";
+        };
     in {
         "eJKNnblA" = _eJKNnblA;
         "ruHEh2yK" = _ruHEh2yK;
@@ -188,6 +193,7 @@ let
         "P7vwzHsW" = _P7vwzHsW;
         "gqXFBYMx" = _gqXFBYMx;
         "qqGMt8kD" = _qqGMt8kD;
+        "WBA9YwOI" = _WBA9YwOI;
         "forge-1.17.1" = _eJKNnblA;
         "forge-1.18" = _ruHEh2yK;
         "forge-1.18.2" = _esPlDR58;
@@ -220,6 +226,7 @@ let
         "neoforge-26.1.1" = _gqXFBYMx;
         "neoforge-26.1.2" = _gqXFBYMx;
         "neoforge-26.2" = _qqGMt8kD;
+        "neoforge-26.3" = _WBA9YwOI;
         "pkg-1.17.1-2.0.0" = _eJKNnblA;
         "pkg-1.18-3.0.0" = _ruHEh2yK;
         "pkg-1.18.2-3.1.0" = _gfBcuZ1o;
@@ -251,7 +258,8 @@ let
         "pkg-21.11.0" = _P7vwzHsW;
         "pkg-26.1.0" = _gqXFBYMx;
         "pkg-26.2.0" = _qqGMt8kD;
-        "default" = _qqGMt8kD;
+        "pkg-26.3.0" = _WBA9YwOI;
+        "default" = _WBA9YwOI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "curse-of-curses";

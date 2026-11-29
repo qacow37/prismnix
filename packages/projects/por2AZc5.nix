@@ -1081,6 +1081,11 @@ let
             "file" = "SkyblockBuilder-26.1.4.jar";
             "hash" = "sha512-xfBJ3Z5aUHbWOovFf7gl50QQS136g6x26aQAdozpydfFySB+H/vLL9GHoJFk3NN3yPEtlDHu7mu/ZwpbKDC0Fw==";
         };
+        _qNTPrpRa = {
+            "id" = "qNTPrpRa";
+            "file" = "SkyblockBuilder-21.1.38.jar";
+            "hash" = "sha512-sSawxefFPotA9tHO4VG0cdpnNtg4A0vuIfihiksCqUqyYrVmcsQ0OmUf8uAI/0cO6T0HrPASBwNmK3lGbWeu/g==";
+        };
     in {
         "nu5iW9sX" = _nu5iW9sX;
         "8v3Tfv31" = _8v3Tfv31;
@@ -1298,6 +1303,7 @@ let
         "biBIjF2e" = _biBIjF2e;
         "oqrgxC9w" = _oqrgxC9w;
         "eyoR5248" = _eyoR5248;
+        "qNTPrpRa" = _qNTPrpRa;
         "forge-1.17.1" = _7Uc1DFMl;
         "forge-1.18.1" = _vSVNkl33;
         "forge-1.18.2" = _PFU4TaEy;
@@ -1308,7 +1314,7 @@ let
         "forge-1.19.2" = _4OSeAw8H;
         "forge-1.20.1" = _Cf9Mrd4W;
         "neoforge-1.20.1" = _DHc1A6v8;
-        "neoforge-1.21.1" = _NmXF6maO;
+        "neoforge-1.21.1" = _qNTPrpRa;
         "neoforge-26.1.2" = _eyoR5248;
         "pkg-1.17.1-2.0.15" = _nu5iW9sX;
         "pkg-1.17.1-2.0.16" = _8v3Tfv31;
@@ -1526,7 +1532,8 @@ let
         "pkg-26.1.2" = _biBIjF2e;
         "pkg-26.1.3" = _oqrgxC9w;
         "pkg-26.1.4" = _eyoR5248;
-        "default" = _eyoR5248;
+        "pkg-21.1.38" = _qNTPrpRa;
+        "default" = _qNTPrpRa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblock-builder";

@@ -191,6 +191,16 @@ let
             "file" = "gravecore-1.2.6-forge.jar";
             "hash" = "sha512-pRGCNSRVlV1iazFBL/l4YM5PVIOcEEHkjkPFGolKapzvZ8q9adYMSkJw4L7smpjrOyB38NEbYmv3rvApFXj2ag==";
         };
+        _KZNckJYq = {
+            "id" = "KZNckJYq";
+            "file" = "gravecore-1.2.7-fabric.jar";
+            "hash" = "sha512-PhFkoglKjPOREk9Reb2dyVQupImLHkvTkMmE3snj+PJ4iUPGXNQKrUOv92UvjHCVt/s/btqXU53+Zo5XyBv9cA==";
+        };
+        _NaTYClFi = {
+            "id" = "NaTYClFi";
+            "file" = "gravecore-1.2.7-forge.jar";
+            "hash" = "sha512-//ocrTSiIk9YCofwxgyK/SeAjOdnNfKoosTx8IM4M9NiWKQusdv8pZsBqC1B3IoZgq9zsIHxVTe58SaMUO9XRw==";
+        };
     in {
         "d5quDKnj" = _d5quDKnj;
         "hvjdaJdc" = _hvjdaJdc;
@@ -230,8 +240,10 @@ let
         "E6kGZeIB" = _E6kGZeIB;
         "MrkIHiyY" = _MrkIHiyY;
         "b2MmrOHu" = _b2MmrOHu;
-        "fabric-1.20.1" = _MrkIHiyY;
-        "forge-1.20.1" = _b2MmrOHu;
+        "KZNckJYq" = _KZNckJYq;
+        "NaTYClFi" = _NaTYClFi;
+        "fabric-1.20.1" = _KZNckJYq;
+        "forge-1.20.1" = _NaTYClFi;
         "neoforge-1.20.1" = _WIRBnyKa;
         "pkg-1.0.0" = _d5quDKnj;
         "pkg-1.0.1" = _hvjdaJdc;
@@ -255,7 +267,8 @@ let
         "pkg-1.2.4" = _r26Xiq5G;
         "pkg-1.2.5" = _E6kGZeIB;
         "pkg-1.2.6" = _b2MmrOHu;
-        "default" = _b2MmrOHu;
+        "pkg-1.2.7" = _NaTYClFi;
+        "default" = _NaTYClFi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gravestone-core";

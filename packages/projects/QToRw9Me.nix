@@ -31,6 +31,11 @@ let
             "file" = "pause_music_on_pause-3.0.0.jar";
             "hash" = "sha512-G0eqKG0aM4G2r+Qh/VRUY0SwHI62R570nADSSUntWjgJspQDb2DAKbBjUB0jxgmvhmR8IngUVhSMk432H0vsqg==";
         };
+        _pi1JdNKJ = {
+            "id" = "pi1JdNKJ";
+            "file" = "pause_music_on_pause-3.0.1.jar";
+            "hash" = "sha512-Qje8mDa3BoHtF+tdX96BGLEsjlH8s+r/CmjZHaKlv60kWyMJaRWyLHVNc3vye1COgFk6UP430la/YV0hB+1RHQ==";
+        };
     in {
         "s6NCPSIf" = _s6NCPSIf;
         "ff647fO5" = _ff647fO5;
@@ -38,6 +43,7 @@ let
         "RqyBALvT" = _RqyBALvT;
         "55ivzWYo" = _55ivzWYo;
         "z65Jur7Z" = _z65Jur7Z;
+        "pi1JdNKJ" = _pi1JdNKJ;
         "fabric-1.21.6" = _UPFDfpMw;
         "fabric-1.21.7" = _UPFDfpMw;
         "fabric-1.21.8" = _UPFDfpMw;
@@ -47,8 +53,10 @@ let
         "fabric-26.1" = _55ivzWYo;
         "fabric-26.1.1" = _55ivzWYo;
         "fabric-26.1.2" = _55ivzWYo;
-        "fabric-26.2" = _z65Jur7Z;
-        "fabric-26.3" = _z65Jur7Z;
+        "fabric-26.2" = _pi1JdNKJ;
+        "fabric-26.3" = _pi1JdNKJ;
+        "fabric-26.4-pre-1" = _pi1JdNKJ;
+        "fabric-26.4-pre-2" = _pi1JdNKJ;
         "quilt-1.21.6" = _s6NCPSIf;
         "quilt-1.21.7" = _s6NCPSIf;
         "quilt-1.21.8" = _s6NCPSIf;
@@ -63,15 +71,18 @@ let
         "neoforge-26.1" = _55ivzWYo;
         "neoforge-26.1.1" = _55ivzWYo;
         "neoforge-26.1.2" = _55ivzWYo;
-        "neoforge-26.2" = _z65Jur7Z;
-        "neoforge-26.3" = _z65Jur7Z;
+        "neoforge-26.2" = _pi1JdNKJ;
+        "neoforge-26.3" = _pi1JdNKJ;
+        "neoforge-26.4-pre-1" = _pi1JdNKJ;
+        "neoforge-26.4-pre-2" = _pi1JdNKJ;
         "pkg-1.0.0+fabric" = _s6NCPSIf;
         "pkg-1.0.0+neo" = _ff647fO5;
         "pkg-1.0.1+fabric" = _UPFDfpMw;
         "pkg-1.0.1+neo" = _RqyBALvT;
         "pkg-2.0.0" = _55ivzWYo;
         "pkg-3.0.0" = _z65Jur7Z;
-        "default" = _z65Jur7Z;
+        "pkg-3.0.1" = _pi1JdNKJ;
+        "default" = _pi1JdNKJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pause-music-on-pause";

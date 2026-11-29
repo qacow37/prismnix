@@ -71,6 +71,11 @@ let
             "file" = "balanced-crates-2.1-neo1.21.1.jar";
             "hash" = "sha512-dGEpGjPbq/HlxrQX1fSJOPLnh+yGUWxMDcnz41EolKpTNnIn4x7pYOhjrNwwzHJ02p22DgPX4zcliWu/ahuOFA==";
         };
+        _MC2mp6vw = {
+            "id" = "MC2mp6vw";
+            "file" = "balanced-crates-2.1.1-neo1.21.1.jar";
+            "hash" = "sha512-acxjGEcR1UkOkcY8r80NW7gEzAhqYYz1vLEAMtP+ltFL8pezwPo0ruPZHEOsR6Z6+B1k80w976uqtUFZSXsv1w==";
+        };
     in {
         "REgoSahl" = _REgoSahl;
         "bPht1a57" = _bPht1a57;
@@ -86,10 +91,11 @@ let
         "jGqVFnHV" = _jGqVFnHV;
         "hCVg3dqA" = _hCVg3dqA;
         "ocgUkhqo" = _ocgUkhqo;
+        "MC2mp6vw" = _MC2mp6vw;
         "forge-1.19.2" = _REgoSahl;
         "forge-1.19.4" = _bPht1a57;
         "forge-1.20.1" = _omf6W6Wh;
-        "neoforge-1.21.1" = _ocgUkhqo;
+        "neoforge-1.21.1" = _MC2mp6vw;
         "neoforge-1.21.4" = _jfiSLIhc;
         "pkg-1.7.7" = _gnZjEIfx;
         "pkg-1.8.01.21.1" = _MMiF5r7w;
@@ -103,7 +109,8 @@ let
         "pkg-2.0.2" = _jGqVFnHV;
         "pkg-2.0.3" = _hCVg3dqA;
         "pkg-2.1" = _ocgUkhqo;
-        "default" = _ocgUkhqo;
+        "pkg-2.1.1" = _MC2mp6vw;
+        "default" = _MC2mp6vw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "balanced-crates";

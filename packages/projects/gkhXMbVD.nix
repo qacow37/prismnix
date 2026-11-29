@@ -61,6 +61,21 @@ let
             "file" = "twilightteleport-1.0.3+forge1.20.1.jar";
             "hash" = "sha512-pHe9IMvQM9Y88876qsxWTsgDUsOoLmcWjdLk0UmD2uvHrDFH+I8r2FlHPHGDZw3nsZTxVC444El3mTUJ1CKj+Q==";
         };
+        _X5PSBwhB = {
+            "id" = "X5PSBwhB";
+            "file" = "twilightteleport-2.0.0+fabric1.21.1.jar";
+            "hash" = "sha512-jJN53cRH/Gs3LHqe4/UACbOyoC8CQuXNCnZNaeMaceFEBRtuAefVAl2RTq6VaYdVl3d1VDHtq0EtL3A4wk0M1A==";
+        };
+        _90zTl6Rz = {
+            "id" = "90zTl6Rz";
+            "file" = "twilightteleport-2.0.0+forge1.20.1.jar";
+            "hash" = "sha512-l8XG0q1ytllGlIlJPlt20c2V1DBCmApm/HAnWzAzi2Yoe9sdHXDD9OLg5/YZO+y3FuKjzGiv9B3smHUZBoDBeg==";
+        };
+        _s94pmF13 = {
+            "id" = "s94pmF13";
+            "file" = "twilightteleport-2.0.0+neoforge1.21.1.jar";
+            "hash" = "sha512-Y7xb74CaCxPU2Bg4eYQIskJ0DlkWbKKGveVypasSrWs/OClMYLPONszSFYqNBbXy6YcNLMpDHKA/+CZgrb3TlA==";
+        };
     in {
         "jOulQKeF" = _jOulQKeF;
         "awWGmiQB" = _awWGmiQB;
@@ -74,10 +89,13 @@ let
         "4DZMAMEM" = _4DZMAMEM;
         "vfcnbC82" = _vfcnbC82;
         "x4MOMzht" = _x4MOMzht;
-        "fabric-1.21.1" = _S696zIl0;
+        "X5PSBwhB" = _X5PSBwhB;
+        "90zTl6Rz" = _90zTl6Rz;
+        "s94pmF13" = _s94pmF13;
+        "fabric-1.21.1" = _X5PSBwhB;
         "fabric-1.20.1" = _awWGmiQB;
-        "forge-1.20.1" = _x4MOMzht;
-        "neoforge-1.21.1" = _4DZMAMEM;
+        "forge-1.20.1" = _90zTl6Rz;
+        "neoforge-1.21.1" = _s94pmF13;
         "pkg-0.1.0+Fabric1.21.1" = _jOulQKeF;
         "pkg-0.1.1+Fabric1.20.1" = _awWGmiQB;
         "pkg-0.1.1+fabric1.21.1" = _vNsB6KLZ;
@@ -90,7 +108,10 @@ let
         "pkg-1.0.1+neoforge" = _4DZMAMEM;
         "pkg-1.0.2+forge1.20.1" = _vfcnbC82;
         "pkg-1.0.3+forge1.20.1" = _x4MOMzht;
-        "default" = _x4MOMzht;
+        "pkg-2.0.0+fabric1.21.1" = _X5PSBwhB;
+        "pkg-2.0.0+forge1.20.1" = _90zTl6Rz;
+        "pkg-2.0.0+neoforge1.21.1" = _s94pmF13;
+        "default" = _s94pmF13;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "twilightteleport";

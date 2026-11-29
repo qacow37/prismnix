@@ -206,6 +206,11 @@ let
             "file" = "modifiedtornadodamage-0.0.34.jar";
             "hash" = "sha512-h36v3MhBv1iazWAn5gH/utOf6/exMKAhrMod9GAQD42OodtXia5hns7TA3BIZqzRzfaZKb43veHFMnwVqyponQ==";
         };
+        _VTNSOwoC = {
+            "id" = "VTNSOwoC";
+            "file" = "modifiedtornadodamage-0.0.35.jar";
+            "hash" = "sha512-GXkcc5vpLwKZsjEQwY/fc69PPCnOyaRmTUaRRzVi27fdDpKlWVSkoqAgvhNEIJaZ/8zdkk20UyDLB5mUMVjGIg==";
+        };
     in {
         "NqEcMAVz" = _NqEcMAVz;
         "fthXMPzn" = _fthXMPzn;
@@ -248,7 +253,8 @@ let
         "AwGHtofy" = _AwGHtofy;
         "n9Gpf1bV" = _n9Gpf1bV;
         "SL5FSlVC" = _SL5FSlVC;
-        "neoforge-1.21.1" = _SL5FSlVC;
+        "VTNSOwoC" = _VTNSOwoC;
+        "neoforge-1.21.1" = _VTNSOwoC;
         "forge-1.20.1" = _fDDp4YUY;
         "pkg-0.0.2" = _NqEcMAVz;
         "pkg-0.0.3" = _fthXMPzn;
@@ -291,7 +297,8 @@ let
         "pkg-0.0.32" = _AwGHtofy;
         "pkg-0.0.33" = _n9Gpf1bV;
         "pkg-0.0.34" = _SL5FSlVC;
-        "default" = _SL5FSlVC;
+        "pkg-0.0.35" = _VTNSOwoC;
+        "default" = _VTNSOwoC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modified-tornado-damage";

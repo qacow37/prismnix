@@ -206,6 +206,16 @@ let
             "file" = "flavor_immersed_daily-1.21.1-neoforge-2026.11.19.jar";
             "hash" = "sha512-3RNZSpK5WTBDZf+4w/RFvl+fqse8qHUB5zuo9gaQ/fRBzMYH1Erx1xuc/WTGAhpYZuQTEp7vWIlXoA+FAvcH+w==";
         };
+        _z5Iv4QZS = {
+            "id" = "z5Iv4QZS";
+            "file" = "flavor_immersed_daily-1.20.1-forge-2026.11.26.jar";
+            "hash" = "sha512-1MjFDPRSy3BUDtTYyzEr94sax3WKa3Hgww7QYNDMBpScWyKQ3PFlu+iaSFERmxVsyQSTMTJ/0zqGUx+FmnVr5w==";
+        };
+        _xfcsrJjV = {
+            "id" = "xfcsrJjV";
+            "file" = "flavor_immersed_daily-1.21.1-neoforge-2026.11.26.jar";
+            "hash" = "sha512-lGgpCIfpQEFizR4/LzhSeLHs1tEQqTqQUSakIowOW00batZWSNXzv7ZlJJs9nCj5LgaUnHqYguPCdgg+PvpIGg==";
+        };
     in {
         "rAGJbJLU" = _rAGJbJLU;
         "zAVcBhuD" = _zAVcBhuD;
@@ -248,14 +258,16 @@ let
         "zEQK0nJr" = _zEQK0nJr;
         "PkbPLjGg" = _PkbPLjGg;
         "VCGwboIX" = _VCGwboIX;
-        "forge-1.20.1" = _PkbPLjGg;
+        "z5Iv4QZS" = _z5Iv4QZS;
+        "xfcsrJjV" = _xfcsrJjV;
+        "forge-1.20.1" = _z5Iv4QZS;
         "forge-1.21.1" = _GRR4zzkl;
-        "forge-1.20.2" = _PkbPLjGg;
-        "forge-1.20.3" = _PkbPLjGg;
-        "forge-1.20.4" = _PkbPLjGg;
-        "forge-1.20.5" = _PkbPLjGg;
-        "forge-1.20.6" = _PkbPLjGg;
-        "neoforge-1.21.1" = _VCGwboIX;
+        "forge-1.20.2" = _z5Iv4QZS;
+        "forge-1.20.3" = _z5Iv4QZS;
+        "forge-1.20.4" = _z5Iv4QZS;
+        "forge-1.20.5" = _z5Iv4QZS;
+        "forge-1.20.6" = _z5Iv4QZS;
+        "neoforge-1.21.1" = _xfcsrJjV;
         "pkg-1.0.7.1" = _rAGJbJLU;
         "pkg-1.1.0" = _7xQCnBge;
         "pkg-1.1.0.1" = _nsh9w6XY;
@@ -289,7 +301,9 @@ let
         "pkg-1.21.1-neoforge-2026.11.14" = _zEQK0nJr;
         "pkg-1.20.1-forge-2026.11.19" = _PkbPLjGg;
         "pkg-1.21.1-neoforge-2026.11.19" = _VCGwboIX;
-        "default" = _VCGwboIX;
+        "pkg-1.20.1-forge-2026.11.26" = _z5Iv4QZS;
+        "pkg-1.21.1-neoforge-2026.11.26" = _xfcsrJjV;
+        "default" = _xfcsrJjV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flavorimmerseddaily";

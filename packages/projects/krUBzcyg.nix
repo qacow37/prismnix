@@ -681,6 +681,11 @@ let
             "file" = "okcore-26.11.23.1.jar";
             "hash" = "sha512-t+U+oY7LVw5V16mDqp5cIcguB3ldbTF1J6zlLrPRxr9d05T48Tg2BV0oEWsV6Lx++XsTfxrxWfKBk3R/nNaaJQ==";
         };
+        _qhWspcpZ = {
+            "id" = "qhWspcpZ";
+            "file" = "okcore-26.11.27.0.jar";
+            "hash" = "sha512-l4FCdL4gG3l7p+Tdwj2RKBUY9tAh1pdTqvb6nekm8UqYXoMFjMlh1qbPWjYyO04bAtXahdtjEdwpwk2lAPzuXA==";
+        };
     in {
         "8a8doypa" = _8a8doypa;
         "n0PTagCb" = _n0PTagCb;
@@ -818,7 +823,8 @@ let
         "FM8NG3Pz" = _FM8NG3Pz;
         "uZ3ov7g3" = _uZ3ov7g3;
         "gOTox6qk" = _gOTox6qk;
-        "forge-1.7.10" = _gOTox6qk;
+        "qhWspcpZ" = _qhWspcpZ;
+        "forge-1.7.10" = _qhWspcpZ;
         "pkg-1.2.4" = _8a8doypa;
         "pkg-1.2.5" = _n0PTagCb;
         "pkg-1.2.6" = _NS623V7Z;
@@ -955,7 +961,8 @@ let
         "pkg-26.11.22.2" = _FM8NG3Pz;
         "pkg-26.11.23.0" = _uZ3ov7g3;
         "pkg-26.11.23.1" = _gOTox6qk;
-        "default" = _gOTox6qk;
+        "pkg-26.11.27.0" = _qhWspcpZ;
+        "default" = _qhWspcpZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ok-core";

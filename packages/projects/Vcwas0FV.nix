@@ -131,6 +131,11 @@ let
             "file" = "WR Class 360.zip";
             "hash" = "sha512-5DuoqaqNuTxEmqQxxaFtNXro8y82gUx9xquhd6TaPnezB6qcJCLrOOE+FS+6sfPVbaUQFVF69/I2n+7nqQHG9w==";
         };
+        _TYBwdaDH = {
+            "id" = "TYBwdaDH";
+            "file" = "WelshieRail and GRCR Class 378.zip";
+            "hash" = "sha512-jZPhc8MIfbhPFPHJJpACb+FVZtMqPPv7P8mYHXVzKkGVYqgPtqQMm0uz3cmOzLOKRVPO3dTpaxckCwn+aYM6Kw==";
+        };
     in {
         "j3X9ii1D" = _j3X9ii1D;
         "njj1I3W2" = _njj1I3W2;
@@ -158,11 +163,12 @@ let
         "9fXH1pjc" = _9fXH1pjc;
         "gApX4hyK" = _gApX4hyK;
         "3cQQQaP3" = _3cQQQaP3;
+        "TYBwdaDH" = _TYBwdaDH;
         "minecraft-1.19" = _vRrJembv;
         "minecraft-1.19.1" = _vRrJembv;
         "minecraft-1.19.2" = _vRrJembv;
-        "minecraft-1.20.3" = _3cQQQaP3;
-        "minecraft-1.20.4" = _3cQQQaP3;
+        "minecraft-1.20.3" = _TYBwdaDH;
+        "minecraft-1.20.4" = _TYBwdaDH;
         "minecraft-1.20" = _khurdMWr;
         "minecraft-1.20.1" = _khurdMWr;
         "pkg-3" = _j3X9ii1D;
@@ -186,12 +192,12 @@ let
         "pkg-14" = _HZNc9HrG;
         "pkg-15" = _vRrJembv;
         "pkg-16" = _voAAkN8N;
-        "pkg-17" = _UrqwCBKk;
+        "pkg-17" = _TYBwdaDH;
         "pkg-91" = _khurdMWr;
         "pkg-1972" = _9fXH1pjc;
         "pkg-18" = _gApX4hyK;
         "pkg-3602" = _3cQQQaP3;
-        "default" = _3cQQQaP3;
+        "default" = _TYBwdaDH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "welshierail";

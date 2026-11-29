@@ -251,6 +251,11 @@ let
             "file" = "tpatools-1.2.2+mc1.21.jar";
             "hash" = "sha512-BUi3XGyRMf5h60wv1DmENn+Kz5s2eZ4HuRPGPcYuwEEFjtfHNhQwAJW0DpbfxDpurG2n8/q7Cqg+gj1p3baT0Q==";
         };
+        _kE12tDsa = {
+            "id" = "kE12tDsa";
+            "file" = "tpatools-1.2.21+mc1.21.11.jar";
+            "hash" = "sha512-KUo3Jvy9ZmIdGkx+prEnHXdWhVcghgrBzkR1/nfh2ViYFfydTuA+3Eiex7tJ+nYV1t2Td9knWp/9ACNNMbZdmQ==";
+        };
     in {
         "7QZP2e1x" = _7QZP2e1x;
         "nw7Kff4q" = _nw7Kff4q;
@@ -302,6 +307,7 @@ let
         "6VAElrLY" = _6VAElrLY;
         "gmK9lxvx" = _gmK9lxvx;
         "zVo2BxsD" = _zVo2BxsD;
+        "kE12tDsa" = _kE12tDsa;
         "forge-1.20.1" = _MYqh0gPk;
         "forge-1.20.2" = _MYqh0gPk;
         "forge-1.20.3" = _MYqh0gPk;
@@ -351,6 +357,7 @@ let
         "neoforge-1.20.1" = _lLY4oaVZ;
         "neoforge-1.21.1" = _zVo2BxsD;
         "neoforge-1.21" = _zVo2BxsD;
+        "neoforge-1.21.11" = _kE12tDsa;
         "pkg-1.0.1" = _7QZP2e1x;
         "pkg-1.0.2" = _nw7Kff4q;
         "pkg-1.0.3" = _21325TEy;
@@ -397,7 +404,8 @@ let
         "pkg-1.2.2+mc1.21-1.21.1" = _6VAElrLY;
         "pkg-1.2.2+mc1.21.2-1.21.4" = _gmK9lxvx;
         "pkg-1.2.2+mc1.21" = _zVo2BxsD;
-        "default" = _zVo2BxsD;
+        "pkg-1.2.21+mc1.21.11" = _kE12tDsa;
+        "default" = _kE12tDsa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tpatools";

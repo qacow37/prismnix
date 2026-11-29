@@ -426,6 +426,16 @@ let
             "file" = "elemental_wizards_rpg-fabric-3.2.2+1.21.1.jar";
             "hash" = "sha512-WjcvDjwE5hdM2MIq4DJjX14NXwPy3A4i/V8yMo3wpazostxoqKE9BRjiV+lA2GM227mKofQYg0HCnM1+M5wVOw==";
         };
+        _9s4F2FkO = {
+            "id" = "9s4F2FkO";
+            "file" = "elemental_wizards_rpg-fabric-3.2.3+1.21.1.jar";
+            "hash" = "sha512-9srNfU6y85vEq/x0E6nQPYSx4IrMKyw8VqO8bUQTx3h/f5MjYeDiJ1+pFvJ7lyZHkb/vjAbg4y3krQgPuQTouw==";
+        };
+        _5zeXxWQc = {
+            "id" = "5zeXxWQc";
+            "file" = "elemental_wizards_rpg-neoforge-3.2.3+1.21.1.jar";
+            "hash" = "sha512-zvIYI0xSVJWZR+gC04C3bcz/etMDpGr8dG9CWeLoUJP3Ih3Qdcglfgr+F95myM5qI7Z8tchv4D0I/h6bsm0ubg==";
+        };
     in {
         "9GHEda68" = _9GHEda68;
         "Efzh6LGH" = _Efzh6LGH;
@@ -512,10 +522,12 @@ let
         "VZPst7Vu" = _VZPst7Vu;
         "ILCiLArI" = _ILCiLArI;
         "vrk24pVZ" = _vrk24pVZ;
+        "9s4F2FkO" = _9s4F2FkO;
+        "5zeXxWQc" = _5zeXxWQc;
         "fabric-1.20.1" = _4co1Q1sM;
         "fabric-1.21" = _qO8bDTof;
-        "fabric-1.21.1" = _vrk24pVZ;
-        "neoforge-1.21.1" = _ILCiLArI;
+        "fabric-1.21.1" = _9s4F2FkO;
+        "neoforge-1.21.1" = _5zeXxWQc;
         "neoforge-1.20.1" = _HGIWV164;
         "forge-1.20.1" = _HGIWV164;
         "pkg-1.0.0" = _9GHEda68;
@@ -603,7 +615,9 @@ let
         "pkg-3.2.1+1.21.1-neoforge" = _VZPst7Vu;
         "pkg-3.2.2+1.21.1-neoforge" = _ILCiLArI;
         "pkg-3.2.2+1.21.1-fabric" = _vrk24pVZ;
-        "default" = _vrk24pVZ;
+        "pkg-3.2.3+1.21.1-fabric" = _9s4F2FkO;
+        "pkg-3.2.3+1.21.1-neoforge" = _5zeXxWQc;
+        "default" = _5zeXxWQc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elemental-wizards-rpg";

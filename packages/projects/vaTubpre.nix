@@ -31,6 +31,11 @@ let
             "file" = "Tokusatsu Hero Instrumentality Project-Evolution-forge-1.20.1-1.3.0 release.jar";
             "hash" = "sha512-hS3Wfk8ETt+0FoVnlMXIk4hhDDhn9dsB/SiXaLFzi40bUq2l1HgRHL9vDThni2ZUSbNtSdCuzymNM8ea/RhhvQ==";
         };
+        _U3xpF6Tp = {
+            "id" = "U3xpF6Tp";
+            "file" = "Tokusatsu Hero Instrumentality Project-Evolution-1.3.5-all.jar";
+            "hash" = "sha512-o17JCUQR0qMJCzMe30oRiNGDsycn3yl9lE2IJq+otoWotR82ZhIzRiwHjX/ZPwdO+p1pzDm5RsJg8U5NWAsSzQ==";
+        };
     in {
         "FZ9mI9nD" = _FZ9mI9nD;
         "qgFk9CVb" = _qgFk9CVb;
@@ -38,14 +43,16 @@ let
         "IF5gzwhf" = _IF5gzwhf;
         "ipstmi4R" = _ipstmi4R;
         "YX5tdWRi" = _YX5tdWRi;
-        "forge-1.20.1" = _YX5tdWRi;
+        "U3xpF6Tp" = _U3xpF6Tp;
+        "forge-1.20.1" = _U3xpF6Tp;
         "pkg-1.0.0" = _FZ9mI9nD;
         "pkg-1.1.5" = _qgFk9CVb;
         "pkg-1.2.0" = _pXeSfGIF;
         "pkg-1.2.1" = _IF5gzwhf;
         "pkg-1.2.2" = _ipstmi4R;
         "pkg-1.3.0" = _YX5tdWRi;
-        "default" = _YX5tdWRi;
+        "pkg-1.3.5" = _U3xpF6Tp;
+        "default" = _U3xpF6Tp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thip-evo";

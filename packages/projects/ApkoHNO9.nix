@@ -36,6 +36,11 @@ let
             "file" = "createpropulsion-1.1.5.jar";
             "hash" = "sha512-YJbJxcsiAhmgtYtW+f79Y/i3mgln0yZye0IG1i3xgT2nOVauri+luDkWChu1r44JlybRLS2T8Q5fFXvrhbucUg==";
         };
+        _im6InMNC = {
+            "id" = "im6InMNC";
+            "file" = "createpropulsion-2.0.jar";
+            "hash" = "sha512-390+SoZpjeCQH4ffutnNxLJbWCWxXY13uWz/OHsZYA1AwZjEJqTlN0ANOAyM8vTLX0D2ASrCoZgnRjK7zOY97A==";
+        };
     in {
         "eao0moqp" = _eao0moqp;
         "l8Eh8Qa4" = _l8Eh8Qa4;
@@ -44,7 +49,8 @@ let
         "qbgJq3vb" = _qbgJq3vb;
         "hTnJ29I0" = _hTnJ29I0;
         "H13U56dc" = _H13U56dc;
-        "neoforge-1.21.1" = _H13U56dc;
+        "im6InMNC" = _im6InMNC;
+        "neoforge-1.21.1" = _im6InMNC;
         "pkg-1.0.0" = _eao0moqp;
         "pkg-1.0.1" = _l8Eh8Qa4;
         "pkg-1.0.2" = _iDstcFAw;
@@ -52,7 +58,8 @@ let
         "pkg-1.1.0" = _qbgJq3vb;
         "pkg-1.1.4" = _hTnJ29I0;
         "pkg-1.1.5" = _H13U56dc;
-        "default" = _H13U56dc;
+        "pkg-2.0" = _im6InMNC;
+        "default" = _im6InMNC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-propulsion-simulated";

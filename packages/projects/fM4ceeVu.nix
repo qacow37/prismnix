@@ -126,6 +126,11 @@ let
             "file" = "SkyblockUltimaTools-26.2.0.jar";
             "hash" = "sha512-xyCvpKr9quTD8bHNL06pNvpl1THgN3vg8HVGWHrsZ5YMxFgU41EdjIZTU4vp3WXaWVbic02q0bMN1rxJcGpU9A==";
         };
+        _IqIEJU9O = {
+            "id" = "IqIEJU9O";
+            "file" = "SkyblockUltimaTools-26.3.0.jar";
+            "hash" = "sha512-G2+7I8/UztFnV780DmNd4cFB8xiMqaKV4FLWGtQcllNGcLCkZ77pvPUWAZt/4VMruDWjGVpudsGb/yXlU7tJNA==";
+        };
     in {
         "EO3N2Ptf" = _EO3N2Ptf;
         "fwoAmPlu" = _fwoAmPlu;
@@ -152,6 +157,7 @@ let
         "8wi4PYQU" = _8wi4PYQU;
         "1GiWAJaj" = _1GiWAJaj;
         "NPj2ZKn5" = _NPj2ZKn5;
+        "IqIEJU9O" = _IqIEJU9O;
         "forge-1.17.1" = _EO3N2Ptf;
         "forge-1.18" = _fwoAmPlu;
         "forge-1.18.2" = _d9Eh7dtK;
@@ -182,6 +188,7 @@ let
         "neoforge-26.1.1" = _1GiWAJaj;
         "neoforge-26.1.2" = _1GiWAJaj;
         "neoforge-26.2" = _NPj2ZKn5;
+        "neoforge-26.3" = _IqIEJU9O;
         "pkg-1.17.1-2.0.0" = _EO3N2Ptf;
         "pkg-1.18-2.0.0" = _fwoAmPlu;
         "pkg-1.18.2-2.1.0" = _d9Eh7dtK;
@@ -207,7 +214,8 @@ let
         "pkg-26.1.0" = _8wi4PYQU;
         "pkg-26.1.1" = _1GiWAJaj;
         "pkg-26.2.0" = _NPj2ZKn5;
-        "default" = _NPj2ZKn5;
+        "pkg-26.3.0" = _IqIEJU9O;
+        "default" = _IqIEJU9O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblock-ultima-tools";

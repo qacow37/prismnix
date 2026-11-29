@@ -151,6 +151,11 @@ let
             "file" = "aeronauticsdiscovery-2.3.0.jar";
             "hash" = "sha512-QPMfOeHC5UPryld1B02UIuNHaenBGF+SQIU0g7ynkTkK7uDx7lsow62oQToFWNK7mHO4ten1RGrBpmwnJXMv9Q==";
         };
+        _jhg0TABw = {
+            "id" = "jhg0TABw";
+            "file" = "aeronauticsdiscovery-2.4.0.jar";
+            "hash" = "sha512-67VMWecks9APxrvcrbBTcZTHA/b2mhzPaoK5SaZWGsctTQyCGqFQYTDwpaoFXwA15zRtQkQ1SKm9YSKxZLr9Kw==";
+        };
     in {
         "vdWbLbSh" = _vdWbLbSh;
         "79DoUkXg" = _79DoUkXg;
@@ -182,7 +187,8 @@ let
         "MSQIosE2" = _MSQIosE2;
         "bhDula1K" = _bhDula1K;
         "WEugXquh" = _WEugXquh;
-        "neoforge-1.21.1" = _WEugXquh;
+        "jhg0TABw" = _jhg0TABw;
+        "neoforge-1.21.1" = _jhg0TABw;
         "pkg-1.0.0" = _vdWbLbSh;
         "pkg-1.1.0" = _79DoUkXg;
         "pkg-1.2.0" = _Lm3yct1B;
@@ -213,7 +219,8 @@ let
         "pkg-2.1.4" = _MSQIosE2;
         "pkg-2.2.0" = _bhDula1K;
         "pkg-2.3.0" = _WEugXquh;
-        "default" = _WEugXquh;
+        "pkg-2.4.0" = _jhg0TABw;
+        "default" = _jhg0TABw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-aeronautics-discovery";

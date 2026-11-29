@@ -56,6 +56,21 @@ let
             "file" = "HyChatter-1.1.0-26.3+_fabric.jar";
             "hash" = "sha512-Tfd7/snrk4plV3kU5gBPMEWDduUCTE3LtpZJxBZi4LCAjrFtsmsLe550QEiVjUCb/uMlcWBy4e77Yq/zOVKFRw==";
         };
+        _57DSMM7a = {
+            "id" = "57DSMM7a";
+            "file" = "HyChatter-1.1.1-1.8.9_ornithe.jar";
+            "hash" = "sha512-P+NgZvp7OBh7Q7uaBFh2TAB6P4f44D2HY3nY4FRsBjxkkaOdF6DjgXcHVG83rZYEQV7szNcM6wQB1lL6/+6kiA==";
+        };
+        _hebTZo99 = {
+            "id" = "hebTZo99";
+            "file" = "HyChatter-1.1.1-26.2+_fabric.jar";
+            "hash" = "sha512-QYR9JBfbHTnGYwkLIsQdRPFNHChzX4VNGHFK+NTaDN8q7v64sYaaBmA9CUHYkFS59e0AY+qJDYB7rm5yD8/eRQ==";
+        };
+        _EbNBr1hS = {
+            "id" = "EbNBr1hS";
+            "file" = "HyChatter-1.1.1-26.3+_fabric.jar";
+            "hash" = "sha512-3BH6WsghQ1XD0pfMRQAJYPPKY89wtMqLWYNC1H3x08N8QYCvV+7lW7MjW1VgerP9SgLIqfsoIv7StuCgZP0W2Q==";
+        };
     in {
         "aisjYERg" = _aisjYERg;
         "FlqM1GMH" = _FlqM1GMH;
@@ -68,13 +83,16 @@ let
         "1NFc35Sd" = _1NFc35Sd;
         "GwRL3247" = _GwRL3247;
         "W2tvCDwe" = _W2tvCDwe;
-        "fabric-26.2" = _GwRL3247;
+        "57DSMM7a" = _57DSMM7a;
+        "hebTZo99" = _hebTZo99;
+        "EbNBr1hS" = _EbNBr1hS;
+        "fabric-26.2" = _hebTZo99;
         "fabric-26.1.2" = _1NFc35Sd;
         "fabric-26.1.1" = _1NFc35Sd;
         "fabric-26.1" = _1NFc35Sd;
-        "fabric-26.3" = _W2tvCDwe;
+        "fabric-26.3" = _EbNBr1hS;
         "forge-1.8.9" = _FlqM1GMH;
-        "ornithe-1.8.9" = _GZj0Yjd5;
+        "ornithe-1.8.9" = _57DSMM7a;
         "pkg-0.0.0-26.2+_fabric" = _aisjYERg;
         "pkg-1.0.0-1.8.9_forge" = _FlqM1GMH;
         "pkg-1.0.0-1.8.9_ornithe" = _wYS8BCoS;
@@ -86,7 +104,10 @@ let
         "pkg-1.1.0-26.1+" = _1NFc35Sd;
         "pkg-1.1.0-26.2+" = _GwRL3247;
         "pkg-1.1.0-26.3+" = _W2tvCDwe;
-        "default" = _W2tvCDwe;
+        "pkg-1.1.1-1.8.9" = _57DSMM7a;
+        "pkg-1.1.1-26.2+" = _hebTZo99;
+        "pkg-1.1.1-26.3+" = _EbNBr1hS;
+        "default" = _EbNBr1hS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hychatter";

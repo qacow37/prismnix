@@ -31,6 +31,11 @@ let
             "file" = "BaldasProjectionSorcery-2.0.1.5.jar";
             "hash" = "sha512-TGg5r2i9o6Bxyg/RMuRb9eN9U3IS03O7s9RR7HavWDQVHunkZm0vCwM/NKkoCjg8JT7gLB9avuiQ3vQqBS6rfQ==";
         };
+        _IP4BqIJ5 = {
+            "id" = "IP4BqIJ5";
+            "file" = "BaldasProjectionSorcery-2.0.1.7.jar";
+            "hash" = "sha512-8EanG3VTcyQXfWXkTnDZTP6lx7h20aVZL2st0Y4pJ82Mo34sbFKLHqrNugodzmKz66gszV7htFgY4c08zz9xXg==";
+        };
     in {
         "IHhW5C80" = _IHhW5C80;
         "jWAkiE3G" = _jWAkiE3G;
@@ -38,14 +43,16 @@ let
         "zUnKWMaJ" = _zUnKWMaJ;
         "ybESOEgP" = _ybESOEgP;
         "wBCfTaQH" = _wBCfTaQH;
-        "forge-1.20.1" = _wBCfTaQH;
+        "IP4BqIJ5" = _IP4BqIJ5;
+        "forge-1.20.1" = _IP4BqIJ5;
         "pkg-0.01" = _IHhW5C80;
         "pkg-1.0.2" = _jWAkiE3G;
         "pkg-2.0.1.2" = _1mS4BsyN;
         "pkg-2.0.1.3" = _zUnKWMaJ;
         "pkg-2.0.1.4" = _ybESOEgP;
         "pkg-2.0.1.5" = _wBCfTaQH;
-        "default" = _wBCfTaQH;
+        "pkg-2.0.1.7" = _IP4BqIJ5;
+        "default" = _IP4BqIJ5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "projection-sorcery-cursed-fate-addon";

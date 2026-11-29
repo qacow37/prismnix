@@ -76,6 +76,11 @@ let
             "file" = "tconevo-1.12.2-1.1.9.jar";
             "hash" = "sha512-DDOMbwP30YXmzCDPswZCoO5Uw2oEN/2eL69fukdg84+snSvMGvqlmS88fStqXRB5YSQT/KdSIMtq0wxnt/JnZg==";
         };
+        _XdEQTVRF = {
+            "id" = "XdEQTVRF";
+            "file" = "tconevo-1.12.2-1.1.10.jar";
+            "hash" = "sha512-cBXqcbwbiGlHBIcQfjStZBLttZotiuVNuPfyGsAX88C3XjEdWk+VuX77HpB18uMiq+w6tUjB19sav4StqqlNkw==";
+        };
     in {
         "n4TIfnIq" = _n4TIfnIq;
         "o5s699G2" = _o5s699G2;
@@ -92,7 +97,8 @@ let
         "tcFm3f8c" = _tcFm3f8c;
         "hQzawfYl" = _hQzawfYl;
         "sHMgTKfV" = _sHMgTKfV;
-        "forge-1.12.2" = _sHMgTKfV;
+        "XdEQTVRF" = _XdEQTVRF;
+        "forge-1.12.2" = _XdEQTVRF;
         "pkg-1.0.45" = _n4TIfnIq;
         "pkg-1.0.46" = _o5s699G2;
         "pkg-1.0.47" = _dEY6eir0;
@@ -108,7 +114,8 @@ let
         "pkg-1.1.7" = _tcFm3f8c;
         "pkg-1.1.8" = _hQzawfYl;
         "pkg-1.1.9" = _sHMgTKfV;
-        "default" = _sHMgTKfV;
+        "pkg-1.1.10" = _XdEQTVRF;
+        "default" = _XdEQTVRF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tinkers-evolution";

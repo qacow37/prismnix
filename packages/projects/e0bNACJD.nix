@@ -2116,6 +2116,81 @@ let
             "file" = "SereneSeasons-fabric-26.3-26.1.2.0.7.jar";
             "hash" = "sha512-8O+AKrSn2V33aFUQBlbzwPZceVS1IzDX48IkoJADWdjo24lT3eOspSIxpakEKOmSXKyZygGyJIXUrzdkBiAGnA==";
         };
+        _OJY4FhOj = {
+            "id" = "OJY4FhOj";
+            "file" = "SereneSeasons-neoforge-26.3-26.1.2.0.9.jar";
+            "hash" = "sha512-4rukoD7Efz0SNkODz6XdbxiBJ+4amtBuGg2yiFSTLrW7/WBEWswdxY0f5Icht9N93/EEy5OL8eEXg5++PJtQSA==";
+        };
+        _el9Oh5GC = {
+            "id" = "el9Oh5GC";
+            "file" = "SereneSeasons-fabric-26.3-26.1.2.0.9.jar";
+            "hash" = "sha512-fzT0IeiEMA4BfZD6EHueu2p6RMH+zTZ962qmm9DxncuqUI4X5s4t1JRpiZn7GSDFhe5qo3sBsjHRMWYNFyqS/Q==";
+        };
+        _hgdZA0Je = {
+            "id" = "hgdZA0Je";
+            "file" = "SereneSeasons-forge-26.3-26.1.2.0.9.jar";
+            "hash" = "sha512-vj9JRloN3REsYA7Uyk4EMfdaM367NEokwNQ3BcUYcb/FHu4qzg45qT89/y6OqozMyisQXhieXrboAs0bxWT1fg==";
+        };
+        _U9fb5kGq = {
+            "id" = "U9fb5kGq";
+            "file" = "SereneSeasons-neoforge-26.3-26.1.2.0.10.jar";
+            "hash" = "sha512-7Q1vi92jnqOCc9d+/mlh2DqLNvFTYeafmFAIjJqJQhilktzSvh4g+FLA0KhijzrHGYXmtqtQF0Xh5YU01EyXLw==";
+        };
+        _nVGczFif = {
+            "id" = "nVGczFif";
+            "file" = "SereneSeasons-forge-26.3-26.1.2.0.10.jar";
+            "hash" = "sha512-4/VRgSrQuwx0jJJ/XKLKtubt2bMKEBvvD1K+J4zAdCORlRCgEJD86f21rcyP5kXH+RemVds7oC1fszz8lkruTw==";
+        };
+        _mJhHA84o = {
+            "id" = "mJhHA84o";
+            "file" = "SereneSeasons-fabric-26.3-26.1.2.0.10.jar";
+            "hash" = "sha512-VgYYPOuUn0FChzRw2rTQE54kwPug3wZTs4Iq1QmvN2DwGXe4kNY2fzsZymf91z3q4OJpIk50goyHmduZyjI/Tg==";
+        };
+        _er7Ft3ad = {
+            "id" = "er7Ft3ad";
+            "file" = "SereneSeasons-neoforge-26.3-26.1.2.0.11.jar";
+            "hash" = "sha512-H4JbRrV7jGoGgCH1nGrBEi6JBUHjhGwBRZ6XhpHwdPVwpFFnWuH5W+k10XfqPe38+0WZjiiQtKGLoprZW9u/Kw==";
+        };
+        _zpnxVioS = {
+            "id" = "zpnxVioS";
+            "file" = "SereneSeasons-fabric-26.3-26.1.2.0.11.jar";
+            "hash" = "sha512-xP+/4aiwSPviBHVpS1ALdivZu58ucsER8HoIPt/PF9+BHvDiLZpnN1Gxvra91xSdBSdoC6HvXpQ9k79EAJc3AQ==";
+        };
+        _lBFQDnTT = {
+            "id" = "lBFQDnTT";
+            "file" = "SereneSeasons-forge-26.3-26.1.2.0.11.jar";
+            "hash" = "sha512-Mxr/w3dFjCOWFOxYRxYOFFjNUY0nH/dZ8nfF1rhXHro4mQkAQFLc1RT2Vf8uZhbMCpe5AkhBcG82FNdI90mz+g==";
+        };
+        _2w3HOw6L = {
+            "id" = "2w3HOw6L";
+            "file" = "SereneSeasons-neoforge-26.1.2-26.1.2.0.8.jar";
+            "hash" = "sha512-uREdqQNNUo0PTcG5xFEB3jDxZnFVtXHQOR7r7Wd7hL6MC8M+386ctB7rWSa0/O9epeGdNyCIsoGM6RpChokxOA==";
+        };
+        _1rTezsaO = {
+            "id" = "1rTezsaO";
+            "file" = "SereneSeasons-forge-26.1.2-26.1.2.0.8.jar";
+            "hash" = "sha512-mQNWwgj4TMqxUDo166B2bgP4Wt01xYsN3EyvKFKuTuIOP7brVJbD29glKq40vRQoWQV75uwn8iOEURMWI/m8EQ==";
+        };
+        _3QhXaElS = {
+            "id" = "3QhXaElS";
+            "file" = "SereneSeasons-fabric-26.1.2-26.1.2.0.8.jar";
+            "hash" = "sha512-1Fh7Aor8tE1TVZJLeOXQIDrBf+MUbEleTWtrUXIWedJGple9MBkKvwu04xFTarjW8wb24YnMexyPyyztl/qiEQ==";
+        };
+        _YqquLJ6l = {
+            "id" = "YqquLJ6l";
+            "file" = "SereneSeasons-forge-26.3-26.1.2.0.12.jar";
+            "hash" = "sha512-N6pEDCq4mTh0EhNbPFsHIPBW5ecY72QtrKl6MEnhgR9lgnKDL9F00z8HHnPgvWbbF/vQtuObgYfrWZ44CpxZEA==";
+        };
+        _ebrw0hDS = {
+            "id" = "ebrw0hDS";
+            "file" = "SereneSeasons-fabric-26.3-26.1.2.0.12.jar";
+            "hash" = "sha512-ktCaYXAU9KOaW5tPs6bU6KjCjnFLv3qq60h/kFJsFmKIJl5X4kuHqicYSrbec422xlQZChNz8LThEpFN4UXZJQ==";
+        };
+        _whXAI4O3 = {
+            "id" = "whXAI4O3";
+            "file" = "SereneSeasons-neoforge-26.3-26.1.2.0.12.jar";
+            "hash" = "sha512-/lnIh5XiT+YCCwHYnjQfSvM9QzlsmwmHJdyGxG0uL55TCBynh88+3lUGwPT/lKmgckqc8MIdxUBtnJXjC0GGgQ==";
+        };
     in {
         "xsHrTqBJ" = _xsHrTqBJ;
         "5O8ghchg" = _5O8ghchg;
@@ -2540,6 +2615,21 @@ let
         "RLW2r4KA" = _RLW2r4KA;
         "QnvW5HPm" = _QnvW5HPm;
         "V9PxJPuw" = _V9PxJPuw;
+        "OJY4FhOj" = _OJY4FhOj;
+        "el9Oh5GC" = _el9Oh5GC;
+        "hgdZA0Je" = _hgdZA0Je;
+        "U9fb5kGq" = _U9fb5kGq;
+        "nVGczFif" = _nVGczFif;
+        "mJhHA84o" = _mJhHA84o;
+        "er7Ft3ad" = _er7Ft3ad;
+        "zpnxVioS" = _zpnxVioS;
+        "lBFQDnTT" = _lBFQDnTT;
+        "2w3HOw6L" = _2w3HOw6L;
+        "1rTezsaO" = _1rTezsaO;
+        "3QhXaElS" = _3QhXaElS;
+        "YqquLJ6l" = _YqquLJ6l;
+        "ebrw0hDS" = _ebrw0hDS;
+        "whXAI4O3" = _whXAI4O3;
         "forge-1.12.2" = _BMsrDMPq;
         "forge-1.14.4" = _CK57CDbd;
         "forge-1.15.1" = _qhbJmFQc;
@@ -2571,9 +2661,9 @@ let
         "forge-1.21.10" = _u6AwS6Or;
         "forge-1.21.11" = _hhE5jnEN;
         "forge-26.1.1" = _3vjAFp6O;
-        "forge-26.1.2" = _KwznUXnK;
+        "forge-26.1.2" = _1rTezsaO;
         "forge-26.2" = _lBl6tsYm;
-        "forge-26.3" = _RLW2r4KA;
+        "forge-26.3" = _YqquLJ6l;
         "fabric-1.20.4" = _9QwOxxTJ;
         "fabric-1.20.6" = _pXkL38iE;
         "fabric-1.21" = _q8BN28TQ;
@@ -2589,9 +2679,9 @@ let
         "fabric-1.21.10" = _Y0zdqWGx;
         "fabric-1.21.11" = _6GpaVF7N;
         "fabric-26.1.1" = _6vz3W8ar;
-        "fabric-26.1.2" = _kxB8vG5W;
+        "fabric-26.1.2" = _3QhXaElS;
         "fabric-26.2" = _q5mzi8wy;
-        "fabric-26.3" = _V9PxJPuw;
+        "fabric-26.3" = _ebrw0hDS;
         "neoforge-1.20.4" = _xMj5T99Y;
         "neoforge-1.20.6" = _4Rzw7f5s;
         "neoforge-1.21" = _Ga3tXpjj;
@@ -2606,9 +2696,9 @@ let
         "neoforge-1.21.10" = _s5sv0NSL;
         "neoforge-1.21.11" = _eDxStG5h;
         "neoforge-26.1.1" = _ZwWxXUVt;
-        "neoforge-26.1.2" = _atclxQCD;
+        "neoforge-26.1.2" = _2w3HOw6L;
         "neoforge-26.2" = _MZd2wAtJ;
-        "neoforge-26.3" = _QnvW5HPm;
+        "neoforge-26.3" = _whXAI4O3;
         "pkg-1.0.0" = _xsHrTqBJ;
         "pkg-1.1.0" = _5O8ghchg;
         "pkg-1.1.1" = _FrFCBvAO;
@@ -2861,7 +2951,12 @@ let
         "pkg-26.1.2.0.7" = _V9PxJPuw;
         "pkg-10.1.0.8" = _B6nTjh4b;
         "pkg-10.1.0.9" = _pHEgQQUE;
-        "default" = _V9PxJPuw;
+        "pkg-26.1.2.0.9" = _hgdZA0Je;
+        "pkg-26.1.2.0.10" = _mJhHA84o;
+        "pkg-26.1.2.0.11" = _lBFQDnTT;
+        "pkg-26.1.2.0.8" = _3QhXaElS;
+        "pkg-26.1.2.0.12" = _whXAI4O3;
+        "default" = _whXAI4O3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "serene-seasons";

@@ -341,6 +341,11 @@ let
             "file" = "penchant-0.6.2+mc26.2.jar";
             "hash" = "sha512-uyrwOL2RmpoBGwaqEgBezx/MenkPo5IQF5ricLrir46odw7Ivl0XMXNxf1EwahMi13B8dQHHhd81hfN4fRW6pg==";
         };
+        _2tEDbmAo = {
+            "id" = "2tEDbmAo";
+            "file" = "penchant-0.6.2+mc26.4.jar";
+            "hash" = "sha512-J/TecPFsxNfR/SBk7o/Uh0tSrV//W6Gk+xuHs4isw/LMm+YHi74+6soOabhc4Z+uNNdyyi2XSfkVmMXtl+yQuA==";
+        };
     in {
         "KBDiyDPO" = _KBDiyDPO;
         "eHzGQRnH" = _eHzGQRnH;
@@ -410,6 +415,7 @@ let
         "Euul23RR" = _Euul23RR;
         "ctYehhWl" = _ctYehhWl;
         "MsNoVw8A" = _MsNoVw8A;
+        "2tEDbmAo" = _2tEDbmAo;
         "fabric-1.21.11" = _EWQrwnb8;
         "fabric-1.21" = _iajqAiqz;
         "fabric-1.21.1" = _iajqAiqz;
@@ -421,6 +427,7 @@ let
         "fabric-26.3-pre-3" = _ND4fXBxd;
         "fabric-26.3-rc-1" = _ND4fXBxd;
         "fabric-26.3" = _Euul23RR;
+        "fabric-26.4-pre-2" = _2tEDbmAo;
         "neoforge-1.21" = _wcsDwzvg;
         "neoforge-1.21.1" = _wcsDwzvg;
         "neoforge-26.1" = _ctYehhWl;
@@ -494,7 +501,8 @@ let
         "pkg-0.6.2+mc26.3" = _Euul23RR;
         "pkg-0.6.2+mc26.1.2" = _ctYehhWl;
         "pkg-0.6.2+mc26.2" = _MsNoVw8A;
-        "default" = _MsNoVw8A;
+        "pkg-0.6.2+mc26.4" = _2tEDbmAo;
+        "default" = _2tEDbmAo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "penchant";

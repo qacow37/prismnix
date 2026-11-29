@@ -771,6 +771,16 @@ let
             "file" = "affogatocore-26.3.9.jar";
             "hash" = "sha512-neWYFG39G2i5YqCyYfcTjT+1xGHYGnwUcwfj7UyQF1MDDtMzzlwHA2fWL75jE47mOH+kw6DsQH9T3uN7PPeZrg==";
         };
+        _qZGRM9b8 = {
+            "id" = "qZGRM9b8";
+            "file" = "affogatocore-26.3.10.jar";
+            "hash" = "sha512-8dG4UIK4/u+fqY0G258M84dIEP0S4PT3om6zxD+riJ18sZbRbPIJy8VQ88pZF6H0BHDgW6hs3mzvAprEkO4r6A==";
+        };
+        _1UaPKHJ0 = {
+            "id" = "1UaPKHJ0";
+            "file" = "affogatocore-26.3.11.jar";
+            "hash" = "sha512-8mHL7tiF89gHW6bEpghLxd10v/S9w2CnTbJdB9CwrLeaC77DZ8qhRFgDdm0wU8Rcr8k6M3EwariWKldbmdT0EQ==";
+        };
     in {
         "4s2SCddN" = _4s2SCddN;
         "B9cJfscj" = _B9cJfscj;
@@ -926,13 +936,15 @@ let
         "VirQy9Hy" = _VirQy9Hy;
         "22ummmPW" = _22ummmPW;
         "60yNDQTf" = _60yNDQTf;
+        "qZGRM9b8" = _qZGRM9b8;
+        "1UaPKHJ0" = _1UaPKHJ0;
         "fabric-1.20.1" = _SK18c9Dz;
         "fabric-1.21.1" = _cqHgK0Ag;
         "fabric-1.21.11" = _9k93IlF6;
         "fabric-26.1" = _y4epD65K;
         "fabric-26.1.1" = _y4epD65K;
         "fabric-26.1.2" = _y4epD65K;
-        "fabric-26.3" = _60yNDQTf;
+        "fabric-26.3" = _1UaPKHJ0;
         "pkg-1.0.0" = _4s2SCddN;
         "pkg-1.0.1" = _B9cJfscj;
         "pkg-1.1.0" = _phXOHI9W;
@@ -1087,7 +1099,9 @@ let
         "pkg-26.3.7" = _VirQy9Hy;
         "pkg-26.3.8" = _22ummmPW;
         "pkg-26.3.9" = _60yNDQTf;
-        "default" = _60yNDQTf;
+        "pkg-26.3.10" = _qZGRM9b8;
+        "pkg-26.3.11" = _1UaPKHJ0;
+        "default" = _1UaPKHJ0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "affogato-core";

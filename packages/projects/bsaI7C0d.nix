@@ -271,6 +271,16 @@ let
             "file" = "trains_tweaks-fabric-1.21.1-1.2.3.jar";
             "hash" = "sha512-ZV9830X4i5usg/a9gzcR9bUWkFvyAarHpNnsA3g27thDaW9X+CebfRdJYAUKH9bOkt3LZnMpMa6jvxIYGsL/8g==";
         };
+        _goDX6i39 = {
+            "id" = "goDX6i39";
+            "file" = "trains_tweaks-fabric-1.21.1-1.2.4.jar";
+            "hash" = "sha512-OQg0ihYaaFK+R8d2xBeL1G1Z8NbFfSwJbsJnY3PH5SR1srEwrlnvjOw/PKk4GxdrLfz/uwzSSbC+1rwByOTx7w==";
+        };
+        _TTC49exd = {
+            "id" = "TTC49exd";
+            "file" = "trains_tweaks-neoforge-1.21.1-1.2.4.jar";
+            "hash" = "sha512-Uc2QuYtSvhfUuPPTT7WLzEUkoRanTUYbhi4hQJLdw4o//jJetg5tHaJEK8gSS+hhnyeOj5Forl4dfnZ3aWWSww==";
+        };
     in {
         "RL2QVJ22" = _RL2QVJ22;
         "qqpB06Ew" = _qqpB06Ew;
@@ -326,8 +336,10 @@ let
         "cHrhGmzB" = _cHrhGmzB;
         "DiJngtG5" = _DiJngtG5;
         "g00fau64" = _g00fau64;
-        "neoforge-1.21.1" = _DiJngtG5;
-        "fabric-1.21.1" = _g00fau64;
+        "goDX6i39" = _goDX6i39;
+        "TTC49exd" = _TTC49exd;
+        "neoforge-1.21.1" = _TTC49exd;
+        "fabric-1.21.1" = _goDX6i39;
         "quilt-1.21.1" = _uAvhYL74;
         "pkg-0.9.0" = _qqpB06Ew;
         "pkg-0.9.1" = _Q9pCo1wu;
@@ -358,7 +370,8 @@ let
         "pkg-1.2.1" = _NID67ktw;
         "pkg-1.2.2" = _cHrhGmzB;
         "pkg-1.2.3" = _g00fau64;
-        "default" = _g00fau64;
+        "pkg-1.2.4" = _TTC49exd;
+        "default" = _TTC49exd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trains_tweaks";

@@ -171,6 +171,11 @@ let
             "file" = "phonescraft-1.15-neoforge-26.1.2.jar";
             "hash" = "sha512-diDK/0w1L4LQsvP6QetDX9nKIghRCE1qikqKAbaZumA1BB8qw/KO25ZtDwBYyI9v9TrkW3B3mHcO4yC4d/KC7A==";
         };
+        _i3CKRING = {
+            "id" = "i3CKRING";
+            "file" = "phonescraft-1.15-neoforge-26.3.jar";
+            "hash" = "sha512-QR4KnoTS9fkuVfZVTXs3tYeePEWhRpcVSyMK3LygFZu6Jp/bNYc22MnJ1l6gPnZmoNcFm1wuNbayQr9SqbNjiw==";
+        };
     in {
         "uGpQYFEM" = _uGpQYFEM;
         "b4aOnvoS" = _b4aOnvoS;
@@ -206,6 +211,7 @@ let
         "EwJC3W6f" = _EwJC3W6f;
         "HqbK5VIS" = _HqbK5VIS;
         "IL0jRxfX" = _IL0jRxfX;
+        "i3CKRING" = _i3CKRING;
         "forge-1.20.1" = _uJLTW3un;
         "forge-1.21.1" = _EwJC3W6f;
         "neoforge-1.21.1" = _EwJC3W6f;
@@ -219,6 +225,7 @@ let
         "neoforge-1.21.9" = _aE0dNb7a;
         "neoforge-1.21.10" = _aE0dNb7a;
         "neoforge-26.1.2" = _IL0jRxfX;
+        "neoforge-26.3" = _i3CKRING;
         "pkg-1.5" = _b4aOnvoS;
         "pkg-1.6" = _w4oumUgc;
         "pkg-1.7" = _O5kTjMHf;
@@ -231,8 +238,8 @@ let
         "pkg-1.12" = _hkgd7XP7;
         "pkg-1.13" = _aE0dNb7a;
         "pkg-1.14" = _8d24ev3B;
-        "pkg-1.15" = _IL0jRxfX;
-        "default" = _IL0jRxfX;
+        "pkg-1.15" = _i3CKRING;
+        "default" = _i3CKRING;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "phonescraft";

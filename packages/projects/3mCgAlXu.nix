@@ -71,6 +71,11 @@ let
             "file" = "weatherflux-2.0.0-alpha-3.jar";
             "hash" = "sha512-JNxTD/lyAgFNEms+nmPHeiWYbMpf3CFfcSGup5RX9u5ZOsGijkwVJ3DrSlM2LwdhgD79rMRUpYpn44H7XjoynQ==";
         };
+        _ZOnrFRVq = {
+            "id" = "ZOnrFRVq";
+            "file" = "weatherflux-2.0.0-alpha-4.jar";
+            "hash" = "sha512-STJGcC+GbOXsABxltefMzrHVale50mFEr55XiE5crbDFERYBqo1k/ypSuzzo+6ZqefpQn4fEjG+xb8V+BHR1yw==";
+        };
     in {
         "NHsTl6FA" = _NHsTl6FA;
         "WAUD0PEN" = _WAUD0PEN;
@@ -86,8 +91,9 @@ let
         "miU1F7Bt" = _miU1F7Bt;
         "ZDglVVZX" = _ZDglVVZX;
         "tcMY3KyF" = _tcMY3KyF;
+        "ZOnrFRVq" = _ZOnrFRVq;
         "neoforge-1.21.1" = _CsluAmOf;
-        "fabric-1.21.11" = _tcMY3KyF;
+        "fabric-1.21.11" = _ZOnrFRVq;
         "pkg-v1.0.0" = _NHsTl6FA;
         "pkg-v1.1.0" = _WAUD0PEN;
         "pkg-v1.1.1" = _tUdKLfCE;
@@ -102,7 +108,8 @@ let
         "pkg-v2.0.0a1" = _miU1F7Bt;
         "pkg-v2.0.0a2" = _ZDglVVZX;
         "pkg-v2.0.0a3" = _tcMY3KyF;
-        "default" = _tcMY3KyF;
+        "pkg-v2.0.0a4" = _ZOnrFRVq;
+        "default" = _ZOnrFRVq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "weather-flux";

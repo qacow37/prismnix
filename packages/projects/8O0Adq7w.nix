@@ -176,6 +176,16 @@ let
             "file" = "wunderlib-26.400.1.jar";
             "hash" = "sha512-zHMRYMu2U8H57Dh5DUNRYqsrcWUporV14IygS/Ku73Y1WlXntANNWnqxIWNeCJDKbK730H/ng0nhS643M/c0gg==";
         };
+        _fkvLc07H = {
+            "id" = "fkvLc07H";
+            "file" = "wunderlib-26.401.0-fabric.jar";
+            "hash" = "sha512-7EuLTpa5m6P2ra1zBEzxcuWENcurjtwLMSdj17ruuVTfra76PLeBdDK0lm955qMRLI3MRTNpdsAMuk3Wefc4Ow==";
+        };
+        _hFhNVKuc = {
+            "id" = "hFhNVKuc";
+            "file" = "wunderlib-26.303.0-neoforge.jar";
+            "hash" = "sha512-gGU4rdKf3MfM/ehScIYMxYpJyro+lKfIutmEjuHbH831uW7DvGcU3aaOsI7vpeea7QiNjJMAOsSh9Cbxl61jRA==";
+        };
     in {
         "Ql6bYH4v" = _Ql6bYH4v;
         "NWOZ9B7R" = _NWOZ9B7R;
@@ -212,6 +222,8 @@ let
         "iYZCv03E" = _iYZCv03E;
         "oLEMfos8" = _oLEMfos8;
         "8xdkNCBO" = _8xdkNCBO;
+        "fkvLc07H" = _fkvLc07H;
+        "hFhNVKuc" = _hFhNVKuc;
         "fabric-1.21" = _NWOZ9B7R;
         "fabric-1.21.1" = _NWOZ9B7R;
         "fabric-26.1" = _uV1W6Y1E;
@@ -227,6 +239,8 @@ let
         "fabric-1.20" = _190vW5cJ;
         "fabric-1.20.1" = _190vW5cJ;
         "fabric-26.4-snapshot-8" = _8xdkNCBO;
+        "fabric-26.4-pre-2" = _fkvLc07H;
+        "neoforge-26.3" = _hFhNVKuc;
         "pkg-21.0.6" = _Ql6bYH4v;
         "pkg-21.0.8" = _NWOZ9B7R;
         "pkg-26.0.0" = _N6fq9zK4;
@@ -262,7 +276,9 @@ let
         "pkg-26.400.0" = _iYZCv03E;
         "pkg-26.302.0" = _oLEMfos8;
         "pkg-26.400.1" = _8xdkNCBO;
-        "default" = _8xdkNCBO;
+        "pkg-26.401.0" = _fkvLc07H;
+        "pkg-26.303.0-neoforge" = _hFhNVKuc;
+        "default" = _hFhNVKuc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wunderlib";

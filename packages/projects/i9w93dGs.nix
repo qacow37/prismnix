@@ -6,8 +6,14 @@ let
             "file" = "SourceHanSansCN_v1.0_General.zip";
             "hash" = "sha512-ibZaaFB8jcLGVYDJbf89+bPtQPbsJKKFtVJVwJmAS0oWp8Usl7pORTULFMo6NhoHBgcFev8tNKwEMLm1monEnQ==";
         };
+        _RVzahJOg = {
+            "id" = "RVzahJOg";
+            "file" = "SourceHanSansCN_v1.1.0.zip";
+            "hash" = "sha512-aveX4yPwjhyGer2Tu++5OF7/xDCNYxcST9Dq4LbbU3WI3/pTljieH2SMIIk8+cNNsmU1GexfbX0764uRmUj06Q==";
+        };
     in {
         "8tQKzx9i" = _8tQKzx9i;
+        "RVzahJOg" = _RVzahJOg;
         "minecraft-1.6.1" = _8tQKzx9i;
         "minecraft-1.6.2" = _8tQKzx9i;
         "minecraft-1.6.4" = _8tQKzx9i;
@@ -115,8 +121,8 @@ let
         "minecraft-24w19a" = _8tQKzx9i;
         "minecraft-24w19b" = _8tQKzx9i;
         "minecraft-24w20a" = _8tQKzx9i;
-        "minecraft-1.21" = _8tQKzx9i;
-        "minecraft-1.21.1" = _8tQKzx9i;
+        "minecraft-1.21" = _RVzahJOg;
+        "minecraft-1.21.1" = _RVzahJOg;
         "minecraft-24w33a" = _8tQKzx9i;
         "minecraft-24w34a" = _8tQKzx9i;
         "minecraft-24w35a" = _8tQKzx9i;
@@ -127,21 +133,27 @@ let
         "minecraft-24w40a" = _8tQKzx9i;
         "minecraft-1.21.2-pre1" = _8tQKzx9i;
         "minecraft-1.21.2-pre2" = _8tQKzx9i;
-        "minecraft-1.21.2" = _8tQKzx9i;
-        "minecraft-1.21.3" = _8tQKzx9i;
+        "minecraft-1.21.2" = _RVzahJOg;
+        "minecraft-1.21.3" = _RVzahJOg;
         "minecraft-24w44a" = _8tQKzx9i;
         "minecraft-24w45a" = _8tQKzx9i;
         "minecraft-24w46a" = _8tQKzx9i;
-        "minecraft-1.21.4" = _8tQKzx9i;
-        "minecraft-1.21.5" = _8tQKzx9i;
-        "minecraft-1.21.6" = _8tQKzx9i;
-        "minecraft-1.21.7" = _8tQKzx9i;
-        "minecraft-1.21.8" = _8tQKzx9i;
-        "minecraft-1.21.9" = _8tQKzx9i;
-        "minecraft-1.21.10" = _8tQKzx9i;
-        "minecraft-1.21.11" = _8tQKzx9i;
+        "minecraft-1.21.4" = _RVzahJOg;
+        "minecraft-1.21.5" = _RVzahJOg;
+        "minecraft-1.21.6" = _RVzahJOg;
+        "minecraft-1.21.7" = _RVzahJOg;
+        "minecraft-1.21.8" = _RVzahJOg;
+        "minecraft-1.21.9" = _RVzahJOg;
+        "minecraft-1.21.10" = _RVzahJOg;
+        "minecraft-1.21.11" = _RVzahJOg;
+        "minecraft-26.3" = _RVzahJOg;
+        "minecraft-26.2" = _RVzahJOg;
+        "minecraft-26.1.2" = _RVzahJOg;
+        "minecraft-26.1.1" = _RVzahJOg;
+        "minecraft-26.1" = _RVzahJOg;
         "pkg-1.0" = _8tQKzx9i;
-        "default" = _8tQKzx9i;
+        "pkg-1.1.0" = _RVzahJOg;
+        "default" = _RVzahJOg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sourcehansanscn-cn";

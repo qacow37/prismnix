@@ -181,6 +181,36 @@ let
             "file" = "jump-delay-fix-2.0.0-mc1.21.0-1.21.8-neoforge.jar";
             "hash" = "sha512-iixeCc7ybFK/uTLR1+ZjJpCicD62S8mUud64+2VkD8DrzdoU7HvXAIODuGFSToAHclbZv5XaKHo6LyV2BXFpAQ==";
         };
+        _sgaMLBNH = {
+            "id" = "sgaMLBNH";
+            "file" = "jump-delay-fix-2.0.0-mc1.20.5-1.20.6-fabric.jar";
+            "hash" = "sha512-FsKBq9i3LOMbPcU/pMXudelZ3Z9uGrcKaFWEcIGnNsF/n2yXjh1iojIgC0Ml2caVmEZf2cThYliBXnL6X8J0Bw==";
+        };
+        _AJ1FZcDM = {
+            "id" = "AJ1FZcDM";
+            "file" = "jump-delay-fix-2.0.0-mc1.20.5-1.20.6-neoforge.jar";
+            "hash" = "sha512-taq7GQ/X0gn6N4ffiy0wkZsVIxeGpwNru+SqSeUwjioC9sr6P3rR61BIO2Q9j83RhQozA232QTIZ2jiONiLqXg==";
+        };
+        _Hz2H7ra7 = {
+            "id" = "Hz2H7ra7";
+            "file" = "jump-delay-fix-2.0.0-mc1.20.2-1.20.4-fabric.jar";
+            "hash" = "sha512-6wHQcUKxuiK5R0n1fAyCviNDypTV6+w3qOJid3U6kSHueVvKsgkb8Ip8iI3pcBjCMtW2o7Tt/NKgC9lB5kOauA==";
+        };
+        _LQCNJH1R = {
+            "id" = "LQCNJH1R";
+            "file" = "jump-delay-fix-2.0.0-mc1.20.2-1.20.4-neoforge.jar";
+            "hash" = "sha512-DO1ly9x83KBVwinm5ejWJ03CQTqn0nKQZQrBa3xM+sT+wyQLQM/oyv36UjbQO1alhDlyjL6jzHwoNPEviodbYQ==";
+        };
+        _HZ6S65WO = {
+            "id" = "HZ6S65WO";
+            "file" = "jump-delay-fix-2.0.0-mc1.20.0-1.20.1-fabric.jar";
+            "hash" = "sha512-/tC3T1MCgea+yqVNNHAGM4ovTMxjiycDzJ+RmqOjuQW7pGK8iqL3Qq57sZIYUrl2j1jbyWrXu1uiArz4aXxyfg==";
+        };
+        _WIPboJcM = {
+            "id" = "WIPboJcM";
+            "file" = "jump-delay-fix-2.0.0-mc1.20.0-1.20.1-neoforge.jar";
+            "hash" = "sha512-/It+hckYzdAfpPx2l3gMZ0aRtUgY3NIpMe3E56BJ/N+70gYD98TiLUWbjNDKXYxVFsU7K9HpaniHxLwacaNHIQ==";
+        };
     in {
         "vlBd92nP" = _vlBd92nP;
         "3PNyw3Rw" = _3PNyw3Rw;
@@ -218,6 +248,12 @@ let
         "DBMpPOSd" = _DBMpPOSd;
         "scfleYmm" = _scfleYmm;
         "On8jacZx" = _On8jacZx;
+        "sgaMLBNH" = _sgaMLBNH;
+        "AJ1FZcDM" = _AJ1FZcDM;
+        "Hz2H7ra7" = _Hz2H7ra7;
+        "LQCNJH1R" = _LQCNJH1R;
+        "HZ6S65WO" = _HZ6S65WO;
+        "WIPboJcM" = _WIPboJcM;
         "fabric-1.21.9" = _aTArsPTj;
         "fabric-1.21.10" = _aTArsPTj;
         "fabric-1.21.11" = _aTArsPTj;
@@ -235,6 +271,13 @@ let
         "fabric-1.21.2" = _scfleYmm;
         "fabric-1.21.1" = _scfleYmm;
         "fabric-1.21" = _scfleYmm;
+        "fabric-1.20.6" = _sgaMLBNH;
+        "fabric-1.20.5" = _sgaMLBNH;
+        "fabric-1.20.4" = _Hz2H7ra7;
+        "fabric-1.20.3" = _Hz2H7ra7;
+        "fabric-1.20.2" = _Hz2H7ra7;
+        "fabric-1.20.1" = _HZ6S65WO;
+        "fabric-1.20" = _HZ6S65WO;
         "neoforge-1.21.9" = _DBMpPOSd;
         "neoforge-1.21.10" = _DBMpPOSd;
         "neoforge-1.21.11" = _DBMpPOSd;
@@ -252,6 +295,13 @@ let
         "neoforge-1.21.2" = _On8jacZx;
         "neoforge-1.21.1" = _On8jacZx;
         "neoforge-1.21" = _On8jacZx;
+        "neoforge-1.20.6" = _AJ1FZcDM;
+        "neoforge-1.20.5" = _AJ1FZcDM;
+        "neoforge-1.20.4" = _LQCNJH1R;
+        "neoforge-1.20.3" = _LQCNJH1R;
+        "neoforge-1.20.2" = _LQCNJH1R;
+        "neoforge-1.20.1" = _WIPboJcM;
+        "neoforge-1.20" = _WIPboJcM;
         "pkg-1.0.0-fabric" = _vlBd92nP;
         "pkg-1.0.0-neoforge" = _3PNyw3Rw;
         "pkg-1.1.0-fabric" = _RvoP4Nhv;
@@ -288,7 +338,13 @@ let
         "pkg-2.0.0+mc1.21.9-1.21.11.neoforge" = _DBMpPOSd;
         "pkg-2.0.0+mc1.21.0-1.21.8.fabric" = _scfleYmm;
         "pkg-2.0.0+mc1.21.0-1.21.8.neoforge" = _On8jacZx;
-        "default" = _On8jacZx;
+        "pkg-2.0.0+mc1.20.5-1.20.6.fabric" = _sgaMLBNH;
+        "pkg-2.0.0+mc1.20.5-1.20.6.neoforge" = _AJ1FZcDM;
+        "pkg-2.0.0+mc1.20.2-1.20.4.fabric" = _Hz2H7ra7;
+        "pkg-2.0.0+mc1.20.2-1.20.4.neoforge" = _LQCNJH1R;
+        "pkg-2.0.0+mc1.20.0-1.20.1.fabric" = _HZ6S65WO;
+        "pkg-2.0.0+mc1.20.0-1.20.1.neoforge" = _WIPboJcM;
+        "default" = _WIPboJcM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jump-delay-fix";

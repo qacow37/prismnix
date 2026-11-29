@@ -46,6 +46,16 @@ let
             "file" = "nutritionalbalance-26.3-10.0.1.jar";
             "hash" = "sha512-HxmvJMlevH+qx7LuFutA69/lNrwZnfOwh2WIB5pYD4VBiSrntjZ9PiL6YpGjRw4z6JS2UWUqunG7FzJJFaxQ0A==";
         };
+        _noGcJIaK = {
+            "id" = "noGcJIaK";
+            "file" = "nutritionalbalance-26.1-8.0.2.jar";
+            "hash" = "sha512-VQR0wCrcvnikzFIAaQooftK6A/CT+ppmSDAj4eEsyfkOGXVnj6GEjix6NxGs/MWm05bLYXgtBeaS3lIsUpzM2g==";
+        };
+        _DU2S5RgU = {
+            "id" = "DU2S5RgU";
+            "file" = "nutritionalbalance-1.21.1-7.0.4.jar";
+            "hash" = "sha512-FsluFXT0Y+NgboaQ9C87uwgy8XW9uAc4MIKMjv910urR1b3/sB7pHXJS0KgjJwpsCz8XHQTQ1FwcYbDItGHrew==";
+        };
     in {
         "B5fEN0yU" = _B5fEN0yU;
         "tNUgaOzG" = _tNUgaOzG;
@@ -56,10 +66,12 @@ let
         "LYbBySCd" = _LYbBySCd;
         "cva52F2G" = _cva52F2G;
         "7fQjepQL" = _7fQjepQL;
-        "neoforge-1.21.1" = _Sjl3mj3B;
-        "neoforge-26.1" = _Ef1r7FhU;
-        "neoforge-26.1.1" = _Ef1r7FhU;
-        "neoforge-26.1.2" = _Ef1r7FhU;
+        "noGcJIaK" = _noGcJIaK;
+        "DU2S5RgU" = _DU2S5RgU;
+        "neoforge-1.21.1" = _DU2S5RgU;
+        "neoforge-26.1" = _noGcJIaK;
+        "neoforge-26.1.1" = _noGcJIaK;
+        "neoforge-26.1.2" = _noGcJIaK;
         "neoforge-26.2" = _LYbBySCd;
         "neoforge-26.3" = _7fQjepQL;
         "pkg-1.21.1-7.0.0" = _B5fEN0yU;
@@ -71,7 +83,9 @@ let
         "pkg-26.2-9.0.1" = _LYbBySCd;
         "pkg-26.3-10.0.0" = _cva52F2G;
         "pkg-26.3-10.0.1" = _7fQjepQL;
-        "default" = _7fQjepQL;
+        "pkg-26.1-8.0.2" = _noGcJIaK;
+        "pkg-1.21.1-7.0.4" = _DU2S5RgU;
+        "default" = _DU2S5RgU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nutritional-balance";

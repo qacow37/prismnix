@@ -2076,6 +2076,41 @@ let
             "file" = "anvillib-neoforge-1.21.11-2.0.0.jar";
             "hash" = "sha512-J3dENdmNIlRJFLkB1FGpFmkNcHdUNTwh1Df+tXPSjYYb3kRLJZrM/sJmuqx/rmer+5XN8pcts7pQbjq4i9m5VQ==";
         };
+        _mzHs3Bjg = {
+            "id" = "mzHs3Bjg";
+            "file" = "anvillib-neoforge-1.21.8-2.0.1+snapshot.708.jar";
+            "hash" = "sha512-RjAODc00beuT6hVjzN2+DQ/AUE2eJajh7tTXNCPiybTSm2+buX9uskMcfqiUKlXHosoFMSMUiJAT3p7nHXzrFA==";
+        };
+        _vQ2cdwkd = {
+            "id" = "vQ2cdwkd";
+            "file" = "anvillib-neoforge-1.21.1-2.0.1+snapshot.703.jar";
+            "hash" = "sha512-8SL6zWDy/Fa0Cht14McgVXQqUEdj/qqerTx1vzDEvqouKPhCyMZw36fBkobkZqlO3vweM9ANieXYK+PoQwY6cg==";
+        };
+        _v9a3mDan = {
+            "id" = "v9a3mDan";
+            "file" = "anvillib-neoforge-26.2-2.0.1+snapshot.706.jar";
+            "hash" = "sha512-A0xghtFrtVIPFBZ1IZtGmZlY10Y919JHqMt2JCO+8YJn4Sgn4vwVfqRgmsAdgD5KpteozzfTI33m5KpTE8dkGw==";
+        };
+        _6ebs8dO6 = {
+            "id" = "6ebs8dO6";
+            "file" = "anvillib-neoforge-1.21.4-2.0.1+snapshot.704.jar";
+            "hash" = "sha512-OuJODvN0Xd1wTGOmwtKYBfstx0x5z60wHCfuRBu8HNkGlVdZYt6yIGHv4Vub0fu3j1D8o/1uthYmDlkFKEtOhQ==";
+        };
+        _OekI87T8 = {
+            "id" = "OekI87T8";
+            "file" = "anvillib-neoforge-1.21.11-2.0.1+snapshot.707.jar";
+            "hash" = "sha512-CboH9VpSdYv0cWkiif2PXmZJe2r2utbpiWynYn1ihaOZlWopQqjbHwd5CCHWsdb53NALfERwymnZVuNvH0Gzfg==";
+        };
+        _RtAfevgY = {
+            "id" = "RtAfevgY";
+            "file" = "anvillib-neoforge-26.3-2.0.1+snapshot.705.jar";
+            "hash" = "sha512-ghRD3Wg98kGvo4hOcQ/Cn3sW4zN9LbU5yz9M73obXUPEj7oovBimvXQNVHqFaXi0n26RQtV1WgoexYtSQH8HEg==";
+        };
+        _Spczk7lp = {
+            "id" = "Spczk7lp";
+            "file" = "anvillib-neoforge-26.1.2-2.0.1+snapshot.709.jar";
+            "hash" = "sha512-vDyp9XfVCU7ju4RV+WG1H3jkTzpl1E2wQP9ioLKQ/nm43mdCTAgRs+X1V50IcghqlKg7b2bWNltEpN+rGXNQ3Q==";
+        };
     in {
         "W8NIk2gL" = _W8NIk2gL;
         "HK6tLnLt" = _HK6tLnLt;
@@ -2492,21 +2527,28 @@ let
         "ZVmG79Cw" = _ZVmG79Cw;
         "khI3HeO3" = _khI3HeO3;
         "38OmYpA8" = _38OmYpA8;
-        "neoforge-1.21.1" = _OkguPEgj;
+        "mzHs3Bjg" = _mzHs3Bjg;
+        "vQ2cdwkd" = _vQ2cdwkd;
+        "v9a3mDan" = _v9a3mDan;
+        "6ebs8dO6" = _6ebs8dO6;
+        "OekI87T8" = _OekI87T8;
+        "RtAfevgY" = _RtAfevgY;
+        "Spczk7lp" = _Spczk7lp;
+        "neoforge-1.21.1" = _vQ2cdwkd;
         "neoforge-1.21.2" = _c7h1FcRq;
         "neoforge-1.21.3" = _AIHsqUym;
-        "neoforge-1.21.4" = _AiBvEtre;
+        "neoforge-1.21.4" = _6ebs8dO6;
         "neoforge-1.21.5" = _nFIRkguX;
         "neoforge-1.21.6" = _G23gupdA;
         "neoforge-1.21.7" = _JcpjjfgN;
-        "neoforge-1.21.8" = _Y1nSJXet;
+        "neoforge-1.21.8" = _mzHs3Bjg;
         "neoforge-1.21.9" = _MvhKjCCB;
         "neoforge-1.21.10" = _N2m1jtb5;
-        "neoforge-1.21.11" = _38OmYpA8;
+        "neoforge-1.21.11" = _OekI87T8;
         "neoforge-26.1" = _pNlwiTsz;
-        "neoforge-26.1.2" = _YYdTAMCy;
-        "neoforge-26.2" = _khI3HeO3;
-        "neoforge-26.3" = _ZVmG79Cw;
+        "neoforge-26.1.2" = _Spczk7lp;
+        "neoforge-26.2" = _v9a3mDan;
+        "neoforge-26.3" = _RtAfevgY;
         "pkg-2.0.0+snapshot.213" = _W8NIk2gL;
         "pkg-2.0.0+snapshot.214" = _HK6tLnLt;
         "pkg-2.0.0+snapshot.216" = _QKUlY1ZM;
@@ -2914,7 +2956,14 @@ let
         "pkg-2.0.0+snapshot.700" = _RAU0UqUZ;
         "pkg-2.0.0+snapshot.699" = _OVvYeZ4Z;
         "pkg-2.0.0" = _38OmYpA8;
-        "default" = _38OmYpA8;
+        "pkg-2.0.1+snapshot.708" = _mzHs3Bjg;
+        "pkg-2.0.1+snapshot.703" = _vQ2cdwkd;
+        "pkg-2.0.1+snapshot.706" = _v9a3mDan;
+        "pkg-2.0.1+snapshot.704" = _6ebs8dO6;
+        "pkg-2.0.1+snapshot.707" = _OekI87T8;
+        "pkg-2.0.1+snapshot.705" = _RtAfevgY;
+        "pkg-2.0.1+snapshot.709" = _Spczk7lp;
+        "default" = _Spczk7lp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anvil-lib";

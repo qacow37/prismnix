@@ -126,6 +126,16 @@ let
             "file" = "create_ratatouille-1.21.1-1.4.0.jar";
             "hash" = "sha512-TYtaFDDlAB5tBV+Dal3oz7ZFRJbZkkA6BvCS+Q+b3sSFFxxFd8FVG01dY1bzUBO9dqbhTrJ8QGy7Wow5LByc0Q==";
         };
+        _dz4k9N24 = {
+            "id" = "dz4k9N24";
+            "file" = "create_ratatouille-1.21.1-1.4.1.jar";
+            "hash" = "sha512-tGNK54pxa3Wge6iSLo1n7SvfrXpzOUorMlh0c4+nLCWdVemgf3ZSI4nXKCfdr2n3BjAzHOqZnmlOXYq84MUPWA==";
+        };
+        _dqzDG4eF = {
+            "id" = "dqzDG4eF";
+            "file" = "create_ratatouille-1.20.1-1.4.1.jar";
+            "hash" = "sha512-LLJU76NiE4WesNZK8WTXIBIggjU7E4MLBiuwJAE3tzB0bokbcKBwqF3xt75jH1jL3mr0tEoG/c5p+QjL5W0XAA==";
+        };
     in {
         "IA3ymClY" = _IA3ymClY;
         "FwuHN9jZ" = _FwuHN9jZ;
@@ -152,9 +162,16 @@ let
         "4jrYqs37" = _4jrYqs37;
         "Ovv4xLQg" = _Ovv4xLQg;
         "c81IeQl2" = _c81IeQl2;
+        "dz4k9N24" = _dz4k9N24;
+        "dqzDG4eF" = _dqzDG4eF;
         "forge-1.19.2" = _tEnO3Qth;
-        "forge-1.20.1" = _5BLV6OIS;
-        "neoforge-1.21.1" = _c81IeQl2;
+        "forge-1.20.1" = _dqzDG4eF;
+        "forge-1.20.6" = _dqzDG4eF;
+        "forge-1.20.5" = _dqzDG4eF;
+        "forge-1.20.4" = _dqzDG4eF;
+        "forge-1.20.3" = _dqzDG4eF;
+        "forge-1.20.2" = _dqzDG4eF;
+        "neoforge-1.21.1" = _dz4k9N24;
         "pkg-1.0" = _FwuHN9jZ;
         "pkg-1.1" = _xzoBDxeg;
         "pkg-1.2" = _AjLlDTra;
@@ -168,7 +185,8 @@ let
         "pkg-1.3.9" = _4jrYqs37;
         "pkg-1.3.9-2" = _Ovv4xLQg;
         "pkg-1.4.0" = _c81IeQl2;
-        "default" = _c81IeQl2;
+        "pkg-1.4.1" = _dqzDG4eF;
+        "default" = _dqzDG4eF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-ratatouille";

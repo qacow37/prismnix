@@ -21,22 +21,30 @@ let
             "file" = "Dog Sweaters.zip";
             "hash" = "sha512-PTLwZu0uws2Zh8fyeby9GJPo9EZgeLGZ4S5siV5d1WHkE/mKKglsmxNuG1745Zn2WWY36Yw4F7X4u465jyDk0A==";
         };
+        _m3WuYsOP = {
+            "id" = "m3WuYsOP";
+            "file" = "Dog Sweaters.zip";
+            "hash" = "sha512-YOuGuJin2Vc2vWsJ2p2tmRNSBpFsWmpYXNnWGFG6jbYrfUe6I1osTWD7r+1K7PRJUhZf5pQQWEipQbu5/KHl6Q==";
+        };
     in {
         "e8U7OhnE" = _e8U7OhnE;
         "v572X5hM" = _v572X5hM;
         "98oxI7HD" = _98oxI7HD;
         "DFUFGmx4" = _DFUFGmx4;
-        "minecraft-1.21.9" = _DFUFGmx4;
-        "minecraft-1.21.10" = _DFUFGmx4;
-        "minecraft-1.21.11" = _DFUFGmx4;
-        "minecraft-26.1" = _DFUFGmx4;
-        "minecraft-26.1.1" = _DFUFGmx4;
-        "minecraft-26.1.2" = _DFUFGmx4;
-        "minecraft-26.2" = _DFUFGmx4;
+        "m3WuYsOP" = _m3WuYsOP;
+        "minecraft-1.21.9" = _m3WuYsOP;
+        "minecraft-1.21.10" = _m3WuYsOP;
+        "minecraft-1.21.11" = _m3WuYsOP;
+        "minecraft-26.1" = _m3WuYsOP;
+        "minecraft-26.1.1" = _m3WuYsOP;
+        "minecraft-26.1.2" = _m3WuYsOP;
+        "minecraft-26.2" = _m3WuYsOP;
+        "minecraft-26.3" = _m3WuYsOP;
         "pkg-1.21.10" = _v572X5hM;
         "pkg-1.21.11" = _98oxI7HD;
         "pkg-26.2" = _DFUFGmx4;
-        "default" = _DFUFGmx4;
+        "pkg-26.3" = _m3WuYsOP;
+        "default" = _m3WuYsOP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dog-sweaters";

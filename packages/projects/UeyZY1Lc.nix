@@ -196,6 +196,21 @@ let
             "file" = "ChatMod-2.1.7.jar";
             "hash" = "sha512-MkNZ5FnkPO4urPs7xT9VY+GLyBn2WXCayxZqeiGbP0+3VS+QKB7GDnFmJyfLULoTiL5wp4sX/7tJuSiAyMGGNA==";
         };
+        _3YLFVnKW = {
+            "id" = "3YLFVnKW";
+            "file" = "ChatMod-2.1.7.jar";
+            "hash" = "sha512-UOQgs4i6u5Wu3ZtQUQGFhW7lsV5E9uPnMzZsKeKi6uucy/yxQCshJeXIXOoMDjBdltTdVRvLTXaqVjO8pKnZmQ==";
+        };
+        _zQmwKVMD = {
+            "id" = "zQmwKVMD";
+            "file" = "ChatMod-2.1.8.jar";
+            "hash" = "sha512-Xy4heBZM9FkpPFj0cWRFZkdtyFRxR0MsygWGI2fS4c5RaUcv+78LDfxZBbqrZGbkHT6UJ9fa30e3QgRuY3bnzQ==";
+        };
+        _T2U6qetl = {
+            "id" = "T2U6qetl";
+            "file" = "ChatMod-2.1.8.jar";
+            "hash" = "sha512-jvgRfHPbYZSdxaqAJ3HpyUSjlON8d3gEiXGBdKKF9/sxN7nx9XRSY1ty6v7SFXApfCgcA6V8gUg+ZMzMhr99iw==";
+        };
     in {
         "61uS4IAK" = _61uS4IAK;
         "eEHQ0xhS" = _eEHQ0xhS;
@@ -236,6 +251,9 @@ let
         "OkNSrM6B" = _OkNSrM6B;
         "UiZaJg3n" = _UiZaJg3n;
         "WXD51UVk" = _WXD51UVk;
+        "3YLFVnKW" = _3YLFVnKW;
+        "zQmwKVMD" = _zQmwKVMD;
+        "T2U6qetl" = _T2U6qetl;
         "fabric-1.21.5" = _bByeJyQY;
         "fabric-1.21.6" = _yQUdsWLk;
         "fabric-1.21.7" = _yQUdsWLk;
@@ -243,11 +261,13 @@ let
         "fabric-1.21.9" = _AhmtQLor;
         "fabric-1.21.10" = _AhmtQLor;
         "fabric-1.21.11" = _CsQsGxvE;
-        "fabric-26.1" = _WXD51UVk;
-        "fabric-26.1.1" = _WXD51UVk;
-        "fabric-26.1.2" = _WXD51UVk;
-        "fabric-26.2" = _WXD51UVk;
-        "fabric-26.3" = _WXD51UVk;
+        "fabric-26.1" = _zQmwKVMD;
+        "fabric-26.1.1" = _zQmwKVMD;
+        "fabric-26.1.2" = _zQmwKVMD;
+        "fabric-26.2" = _zQmwKVMD;
+        "fabric-26.3" = _zQmwKVMD;
+        "fabric-26.4-pre-2" = _T2U6qetl;
+        "fabric-26.4-pre-1" = _T2U6qetl;
         "pkg-1.0.0" = _61uS4IAK;
         "pkg-1.1" = _XMzLt7Uf;
         "pkg-1.1.1" = _agqyPUJk;
@@ -260,8 +280,9 @@ let
         "pkg-2.1.1" = _6WaMOG9J;
         "pkg-2.1.5" = _E6AzM941;
         "pkg-2.1.6" = _UiZaJg3n;
-        "pkg-2.1.7" = _WXD51UVk;
-        "default" = _WXD51UVk;
+        "pkg-2.1.7" = _3YLFVnKW;
+        "pkg-2.1.8" = _T2U6qetl;
+        "default" = _T2U6qetl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chat-mod";

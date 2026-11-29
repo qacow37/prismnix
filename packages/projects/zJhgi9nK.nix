@@ -1,0 +1,143 @@
+{lib, callPackage, ...}:
+let
+    versions = (let
+        _NAVnU8OO = {
+            "id" = "NAVnU8OO";
+            "file" = "Silver's Iventory Library - v.1.0.zip";
+            "hash" = "sha512-s655x0A1xrAgF0U8yqMhhi8GGU1Qgl1dpFS5AfczBIP9IxC2BfintMehygYwLsxG7gz9uH7DW8iNiA6HzWfOTw==";
+        };
+        _eSs4sEqw = {
+            "id" = "eSs4sEqw";
+            "file" = "Silver's Iventory Library - v.1.1.zip";
+            "hash" = "sha512-ifrYOAHkAp6BRMH+EYR27K1HuyzPRtwo2aq1dkookUB5zLYRQ9K3XjzRzRgNX7vJ49JQFhMDKBThRAymQQlLGw==";
+        };
+        _7a9W8UtI = {
+            "id" = "7a9W8UtI";
+            "file" = "silvers_inventory-library-1.1.jar";
+            "hash" = "sha512-nRR5IqT8xKwl5pf19tpUsJMXNF9v/umZyl45Lkk+Tf6eHWl3lg7dVOcxF7jVvYv5XlCNxqXMaKLYhxDhxSpecg==";
+        };
+        _LMfNUgI4 = {
+            "id" = "LMfNUgI4";
+            "file" = "Silver's Inventory Library - v.1.2.zip";
+            "hash" = "sha512-prSpLtxB5FQOBba3s51rYjvwEVzrmsPNwV1FdIacejU0DDWnskL1YIMPscxbkVabvQxLKw700VDkE60ZVvYv7Q==";
+        };
+        _tgG3Kueo = {
+            "id" = "tgG3Kueo";
+            "file" = "silvers_inventory-library-1.2.jar";
+            "hash" = "sha512-k2FcKGkf/5FBMXDrRR7dBqX5DD1fN/3603dD5u62Y4N657dIcXM7J27f06LYV1ZHHrhDIW8e/Xv+yZ5ToitnzA==";
+        };
+    in {
+        "NAVnU8OO" = _NAVnU8OO;
+        "eSs4sEqw" = _eSs4sEqw;
+        "7a9W8UtI" = _7a9W8UtI;
+        "LMfNUgI4" = _LMfNUgI4;
+        "tgG3Kueo" = _tgG3Kueo;
+        "datapack-1.21.10" = _LMfNUgI4;
+        "datapack-1.21.11" = _LMfNUgI4;
+        "datapack-1.21.5" = _LMfNUgI4;
+        "datapack-1.21.6" = _LMfNUgI4;
+        "datapack-1.21.7" = _LMfNUgI4;
+        "datapack-1.21.8" = _LMfNUgI4;
+        "datapack-1.21.9" = _LMfNUgI4;
+        "datapack-26.1" = _LMfNUgI4;
+        "datapack-26.1.1" = _LMfNUgI4;
+        "datapack-26.1.2" = _LMfNUgI4;
+        "datapack-1.21" = _LMfNUgI4;
+        "datapack-1.21.1" = _LMfNUgI4;
+        "datapack-1.21.2" = _LMfNUgI4;
+        "datapack-1.21.3" = _LMfNUgI4;
+        "datapack-1.21.4" = _LMfNUgI4;
+        "datapack-26.2" = _LMfNUgI4;
+        "datapack-26.3" = _LMfNUgI4;
+        "fabric-1.21" = _tgG3Kueo;
+        "fabric-1.21.1" = _tgG3Kueo;
+        "fabric-1.21.10" = _tgG3Kueo;
+        "fabric-1.21.11" = _tgG3Kueo;
+        "fabric-1.21.2" = _tgG3Kueo;
+        "fabric-1.21.3" = _tgG3Kueo;
+        "fabric-1.21.4" = _tgG3Kueo;
+        "fabric-1.21.5" = _tgG3Kueo;
+        "fabric-1.21.6" = _tgG3Kueo;
+        "fabric-1.21.7" = _tgG3Kueo;
+        "fabric-1.21.8" = _tgG3Kueo;
+        "fabric-1.21.9" = _tgG3Kueo;
+        "fabric-26.1" = _tgG3Kueo;
+        "fabric-26.1.1" = _tgG3Kueo;
+        "fabric-26.1.2" = _tgG3Kueo;
+        "fabric-26.2" = _tgG3Kueo;
+        "fabric-26.3" = _tgG3Kueo;
+        "forge-1.21" = _tgG3Kueo;
+        "forge-1.21.1" = _tgG3Kueo;
+        "forge-1.21.10" = _tgG3Kueo;
+        "forge-1.21.11" = _tgG3Kueo;
+        "forge-1.21.2" = _tgG3Kueo;
+        "forge-1.21.3" = _tgG3Kueo;
+        "forge-1.21.4" = _tgG3Kueo;
+        "forge-1.21.5" = _tgG3Kueo;
+        "forge-1.21.6" = _tgG3Kueo;
+        "forge-1.21.7" = _tgG3Kueo;
+        "forge-1.21.8" = _tgG3Kueo;
+        "forge-1.21.9" = _tgG3Kueo;
+        "forge-26.1" = _tgG3Kueo;
+        "forge-26.1.1" = _tgG3Kueo;
+        "forge-26.1.2" = _tgG3Kueo;
+        "forge-26.2" = _tgG3Kueo;
+        "forge-26.3" = _tgG3Kueo;
+        "neoforge-1.21" = _tgG3Kueo;
+        "neoforge-1.21.1" = _tgG3Kueo;
+        "neoforge-1.21.10" = _tgG3Kueo;
+        "neoforge-1.21.11" = _tgG3Kueo;
+        "neoforge-1.21.2" = _tgG3Kueo;
+        "neoforge-1.21.3" = _tgG3Kueo;
+        "neoforge-1.21.4" = _tgG3Kueo;
+        "neoforge-1.21.5" = _tgG3Kueo;
+        "neoforge-1.21.6" = _tgG3Kueo;
+        "neoforge-1.21.7" = _tgG3Kueo;
+        "neoforge-1.21.8" = _tgG3Kueo;
+        "neoforge-1.21.9" = _tgG3Kueo;
+        "neoforge-26.1" = _tgG3Kueo;
+        "neoforge-26.1.1" = _tgG3Kueo;
+        "neoforge-26.1.2" = _tgG3Kueo;
+        "neoforge-26.2" = _tgG3Kueo;
+        "neoforge-26.3" = _tgG3Kueo;
+        "quilt-1.21" = _tgG3Kueo;
+        "quilt-1.21.1" = _tgG3Kueo;
+        "quilt-1.21.10" = _tgG3Kueo;
+        "quilt-1.21.11" = _tgG3Kueo;
+        "quilt-1.21.2" = _tgG3Kueo;
+        "quilt-1.21.3" = _tgG3Kueo;
+        "quilt-1.21.4" = _tgG3Kueo;
+        "quilt-1.21.5" = _tgG3Kueo;
+        "quilt-1.21.6" = _tgG3Kueo;
+        "quilt-1.21.7" = _tgG3Kueo;
+        "quilt-1.21.8" = _tgG3Kueo;
+        "quilt-1.21.9" = _tgG3Kueo;
+        "quilt-26.1" = _tgG3Kueo;
+        "quilt-26.1.1" = _tgG3Kueo;
+        "quilt-26.1.2" = _tgG3Kueo;
+        "quilt-26.2" = _tgG3Kueo;
+        "quilt-26.3" = _tgG3Kueo;
+        "pkg-1.0" = _NAVnU8OO;
+        "pkg-1.1" = _eSs4sEqw;
+        "pkg-1.1+mod" = _7a9W8UtI;
+        "pkg-1.2" = _LMfNUgI4;
+        "pkg-1.2+mod" = _tgG3Kueo;
+        "default" = _tgG3Kueo;
+    });
+    fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
+        name = "silvers_inventory-library";
+        id = "zJhgi9nK";
+        type = "mod";
+        versions = versions;
+        meta = {
+            license = lib.getLicenseFromSpdxIdOr "LicenseRef-All-Rights-Reserved" {
+                free = false;
+                deprecated = false;
+                redistributable = false;
+                fullName = "LicenseRef-All-Rights-Reserved";
+                shortName = "LicenseRef-All-Rights-Reserved";
+                url = null;
+            };
+        };
+    };
+in callPackage fn {}

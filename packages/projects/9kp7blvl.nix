@@ -156,6 +156,16 @@ let
             "file" = "ConfluenceOtherworld-forge-1.2.11+1.20.1-261025.jar";
             "hash" = "sha512-z8uVbnv/of4PMUdSS0Z94gW/GYqMcyqajs2hH1sTJH/wF2a51tqiUg+RTNk0m0Ody39zqLOKDKs3LhJppOLrTQ==";
         };
+        _RCgvfo2f = {
+            "id" = "RCgvfo2f";
+            "file" = "ConfluenceOtherworld-neoforge-1.2.13+1.21.1-261123.jar";
+            "hash" = "sha512-YnPMVv/vxmj+44WsPfZa5pe6fpZLmwZluuIQVfHRa0ef/BhT6xDnyKVbZaHZRhEPmOTrWf9ez5WD0yCzlKixvQ==";
+        };
+        _wZB8Mqhu = {
+            "id" = "wZB8Mqhu";
+            "file" = "ConfluenceOtherworld-forge-1.2.13+1.20.1-261123.jar";
+            "hash" = "sha512-e0+Q/oy33P0SxAxEKZsJ4dr8lR/2Dsh5HIfodJrsZ+EcXTXk5Pv77dqEgxWlTrVU5PGLdF4RY/hdd9ZfXfgU6A==";
+        };
     in {
         "C9qGAYNj" = _C9qGAYNj;
         "ZFyMaVm2" = _ZFyMaVm2;
@@ -188,8 +198,10 @@ let
         "40G2vna4" = _40G2vna4;
         "OZnrrohP" = _OZnrrohP;
         "i5w7AXH6" = _i5w7AXH6;
-        "neoforge-1.21.1" = _OZnrrohP;
-        "forge-1.20.1" = _i5w7AXH6;
+        "RCgvfo2f" = _RCgvfo2f;
+        "wZB8Mqhu" = _wZB8Mqhu;
+        "neoforge-1.21.1" = _RCgvfo2f;
+        "forge-1.20.1" = _wZB8Mqhu;
         "pkg-1.0.0" = _ZFyMaVm2;
         "pkg-1.0.1" = _sFoCLI8p;
         "pkg-1.0.2" = _evIu0OMo;
@@ -218,7 +230,9 @@ let
         "pkg-1.2.4-260226" = _SvvNcTJh;
         "pkg-1.2.9" = _40G2vna4;
         "pkg-1.2.11" = _i5w7AXH6;
-        "default" = _i5w7AXH6;
+        "pkg-neoforge-1.2.13" = _RCgvfo2f;
+        "pkg-forge-1.2.13" = _wZB8Mqhu;
+        "default" = _wZB8Mqhu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "confluence";

@@ -126,6 +126,16 @@ let
             "file" = "pokebadges-neoforge-2.1.1.jar";
             "hash" = "sha512-00IP3iV+6GPeo4h+7PjVVmEtOhQsNiunND4rW4J8czEIpk2G5ovTl6yq1iErIhO3bgw5YQ+MIdJuwwMJAnJpAg==";
         };
+        _zqNnEOQs = {
+            "id" = "zqNnEOQs";
+            "file" = "pokebadges-fabric-2.1.2.jar";
+            "hash" = "sha512-lTQJmZ1zgTDDfSmmAT5ChZNl4USuZmYiabmzm7tXipUn66GiDQ7FQfCkMMoq/4m1us6OR0idyISn9rNv8ca9XA==";
+        };
+        _MEGOAE4B = {
+            "id" = "MEGOAE4B";
+            "file" = "pokebadges-neoforge-2.1.2.jar";
+            "hash" = "sha512-h81kHwx2KC4Nl4ndpG3PANvAJ6FPHW9C7wYivq28ilfBAi5lKVfLvjVnmqo81XmALBSxLOsL98LaAxoOuZRMmg==";
+        };
     in {
         "ElbqgK4W" = _ElbqgK4W;
         "MBPC17OD" = _MBPC17OD;
@@ -152,8 +162,10 @@ let
         "ydYnDYPQ" = _ydYnDYPQ;
         "MxPimB9j" = _MxPimB9j;
         "iTKXedQr" = _iTKXedQr;
-        "neoforge-1.21.1" = _iTKXedQr;
-        "fabric-1.21.1" = _MxPimB9j;
+        "zqNnEOQs" = _zqNnEOQs;
+        "MEGOAE4B" = _MEGOAE4B;
+        "neoforge-1.21.1" = _MEGOAE4B;
+        "fabric-1.21.1" = _zqNnEOQs;
         "pkg-1.0" = _MBPC17OD;
         "pkg-1.1" = _Aipnqr0H;
         "pkg-1.2" = _UvhrBVVr;
@@ -167,7 +179,8 @@ let
         "pkg-2.0.0" = _r7ocZJ6w;
         "pkg-2.1" = _ydYnDYPQ;
         "pkg-2.1.1" = _iTKXedQr;
-        "default" = _iTKXedQr;
+        "pkg-2.1.2" = _MEGOAE4B;
+        "default" = _MEGOAE4B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pokebadges";

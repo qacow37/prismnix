@@ -1046,6 +1046,31 @@ let
             "file" = "kaleidoscope_cookery-1.7.0.1-fabric+mc26.3.jar";
             "hash" = "sha512-KNUdI9pK80Op6hphs31UNGHxcT/AE9QdPs9t28SfzzgT1/GYz0HPTa+7iygZKDSS2NCGs9pw1Nzv3XWpGaBjwA==";
         };
+        _f8gTK2kC = {
+            "id" = "f8gTK2kC";
+            "file" = "kaleidoscope_cookery-1.7.0.2-fabric+mc1.20.1.jar";
+            "hash" = "sha512-hOi2KqY1DyC4u5dgb4q8rvPBsaavM0SkENkyMkm2sMQNJHKOUtMJ1/GKEvGMOrUL5X7WN+prlsl5ZlSsgMz7/g==";
+        };
+        _WHBpkSgD = {
+            "id" = "WHBpkSgD";
+            "file" = "kaleidoscope_cookery-1.7.0.2-fabric+mc1.21.1.jar";
+            "hash" = "sha512-UCnIkfvIcvp4vSXGQN6MgXkgWO7TBsEHxwYd3xf1x/Gu1nQ+hnP32waG0rbolI9iU7XO1WZcLvsfZ885wtbOFw==";
+        };
+        _ZK6yCyQ7 = {
+            "id" = "ZK6yCyQ7";
+            "file" = "kaleidoscope_cookery-1.7.0.2-fabric+mc26.1.2.jar";
+            "hash" = "sha512-duM+h/v2u1qswlspCAJWHXgpiBew6YeTBAsS5l1e2fAIQio0qPX73+ULnbozgW4Sj7FNkWXUG1pK6XgsIEbhCg==";
+        };
+        _qLJ091Gi = {
+            "id" = "qLJ091Gi";
+            "file" = "kaleidoscope_cookery-1.7.0.2-fabric+mc26.2.jar";
+            "hash" = "sha512-/9Bezp5wB0737UyBR5ZCkhz0P2SFDpuwilgijh1qLZ0UvQ/NPnIiwYVrV3rMheqISq34iKzGZqgjhxAIf2Q6Sw==";
+        };
+        _C4lX9Tqp = {
+            "id" = "C4lX9Tqp";
+            "file" = "kaleidoscope_cookery-1.7.0.2-fabric+mc26.3.jar";
+            "hash" = "sha512-kSrIAHGcV9a4yBaOZbvloP3HB3h949d9AGAB6nt6/l3eTE7f9x0bJ0s+5+i7hLLZLDqE5gOcqW6qwbtsxOh9fQ==";
+        };
     in {
         "Q9RlHo9S" = _Q9RlHo9S;
         "4J1qbJCm" = _4J1qbJCm;
@@ -1256,14 +1281,19 @@ let
         "8KjRDXDf" = _8KjRDXDf;
         "2qjPuLpd" = _2qjPuLpd;
         "VSiEzn8E" = _VSiEzn8E;
-        "fabric-1.21.1" = _vuYU1q1u;
-        "fabric-1.20.1" = _NKyk1Tnb;
+        "f8gTK2kC" = _f8gTK2kC;
+        "WHBpkSgD" = _WHBpkSgD;
+        "ZK6yCyQ7" = _ZK6yCyQ7;
+        "qLJ091Gi" = _qLJ091Gi;
+        "C4lX9Tqp" = _C4lX9Tqp;
+        "fabric-1.21.1" = _WHBpkSgD;
+        "fabric-1.20.1" = _f8gTK2kC;
         "fabric-1.21.11" = _T5QYqq9P;
-        "fabric-26.1" = _8KjRDXDf;
-        "fabric-26.1.1" = _8KjRDXDf;
-        "fabric-26.1.2" = _8KjRDXDf;
-        "fabric-26.2" = _2qjPuLpd;
-        "fabric-26.3" = _VSiEzn8E;
+        "fabric-26.1" = _ZK6yCyQ7;
+        "fabric-26.1.1" = _ZK6yCyQ7;
+        "fabric-26.1.2" = _ZK6yCyQ7;
+        "fabric-26.2" = _qLJ091Gi;
+        "fabric-26.3" = _C4lX9Tqp;
         "pkg-1.1.1-fabric+mc1.21.1" = _Q9RlHo9S;
         "pkg-1.1.1-fabric+mc1.20.1" = _4J1qbJCm;
         "pkg-1.1.1a-fabric+mc1.21.1" = _YR85Iz5R;
@@ -1473,7 +1503,12 @@ let
         "pkg-1.7.0.1-fabric+mc26.1.2" = _8KjRDXDf;
         "pkg-1.7.0.1-fabric+mc26.2" = _2qjPuLpd;
         "pkg-1.7.0.1-fabric+mc26.3" = _VSiEzn8E;
-        "default" = _VSiEzn8E;
+        "pkg-1.7.0.2-fabric+mc1.20.1" = _f8gTK2kC;
+        "pkg-1.7.0.2-fabric+mc1.21.1" = _WHBpkSgD;
+        "pkg-1.7.0.2-fabric+mc26.1.2" = _ZK6yCyQ7;
+        "pkg-1.7.0.2-fabric+mc26.2" = _qLJ091Gi;
+        "pkg-1.7.0.2-fabric+mc26.3" = _C4lX9Tqp;
+        "default" = _C4lX9Tqp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kaleidoscope-cookery-refabricated";

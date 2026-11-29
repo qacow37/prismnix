@@ -141,6 +141,16 @@ let
             "file" = "mountopacity-1.2.6+26.3-fabric.jar";
             "hash" = "sha512-aRjF7CtVLrBD3p+QYVdkcIcnXXy9whhlcfCl8hOA8O2dIPwmEwr0Y26tAyIPq1E918Odh9qrDWNvY3UwYEZV8g==";
         };
+        _GFqGzrrM = {
+            "id" = "GFqGzrrM";
+            "file" = "mountopacity-1.2.7+26.2-fabric.jar";
+            "hash" = "sha512-BOT/BrrF62QuVsq18Sep9wtnKZGEQLDbovRCQKORPHtD7qaGuMJ53Eff2dX3ZxiKjpHYcT2OIqLpPcOkpWgN2g==";
+        };
+        _pls82SmC = {
+            "id" = "pls82SmC";
+            "file" = "mountopacity-1.2.7+26.3-fabric.jar";
+            "hash" = "sha512-whP78IkAWotqEgQyiEV/GtV8oZnr2T2dpHZzkyJBjs/38zL2j8WVMHBmGbnsDVInxpIoIBUm3qkUTi5Yi2nm4A==";
+        };
     in {
         "4VADPsLX" = _4VADPsLX;
         "hQCMATZT" = _hQCMATZT;
@@ -170,6 +180,8 @@ let
         "gmHZZe0a" = _gmHZZe0a;
         "EfcIrlvT" = _EfcIrlvT;
         "S6P7Z8h1" = _S6P7Z8h1;
+        "GFqGzrrM" = _GFqGzrrM;
+        "pls82SmC" = _pls82SmC;
         "fabric-1.20.1" = _iKq22zu4;
         "fabric-1.20.3" = _iKq22zu4;
         "fabric-1.20.4" = _iKq22zu4;
@@ -182,11 +194,11 @@ let
         "fabric-1.21.8" = _DrdccADX;
         "fabric-1.21.10" = _B1vDXG1r;
         "fabric-1.21.11" = _EYaEihhu;
-        "fabric-26.1" = _EfcIrlvT;
-        "fabric-26.1.1" = _EfcIrlvT;
-        "fabric-26.1.2" = _EfcIrlvT;
-        "fabric-26.2" = _EfcIrlvT;
-        "fabric-26.3" = _S6P7Z8h1;
+        "fabric-26.1" = _GFqGzrrM;
+        "fabric-26.1.1" = _GFqGzrrM;
+        "fabric-26.1.2" = _GFqGzrrM;
+        "fabric-26.2" = _GFqGzrrM;
+        "fabric-26.3" = _pls82SmC;
         "neoforge-1.21.1" = _Al7hhcvZ;
         "neoforge-1.21.3" = _HVLs6mrx;
         "neoforge-1.21.4" = _HVLs6mrx;
@@ -208,7 +220,8 @@ let
         "pkg-1.2.5" = _nhoh8MZH;
         "pkg-1.2.3-hotfix.1" = _gmHZZe0a;
         "pkg-1.2.6" = _S6P7Z8h1;
-        "default" = _S6P7Z8h1;
+        "pkg-1.2.7" = _pls82SmC;
+        "default" = _pls82SmC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mountopacity";

@@ -151,6 +151,11 @@ let
             "file" = "enderio_conduit_opt-1.1.7-1.21.1.jar";
             "hash" = "sha512-YJ1QzxON9bMfAYsspA/b3qL6gp9snCU97MReXO7HirMi8GalQ0RLopH1ewISutsnb0r6ecXCi7slHOFpPw3cHQ==";
         };
+        _9ILG2stV = {
+            "id" = "9ILG2stV";
+            "file" = "enderio_conduit_opt-1.0.9-1.20.1.jar";
+            "hash" = "sha512-kwViZ/xH10yEeFCkvjdPY7pHx61cKt+2L5KNl70GrKK/hLpH+7VyKNZ9Ncf3YhhTY2Sj7TZcLphpcwyDYyJJNg==";
+        };
     in {
         "CMIbDlR3" = _CMIbDlR3;
         "I8tHFzlT" = _I8tHFzlT;
@@ -182,9 +187,10 @@ let
         "fKgk9PzO" = _fKgk9PzO;
         "VVSdP5Ty" = _VVSdP5Ty;
         "r86xhg9h" = _r86xhg9h;
+        "9ILG2stV" = _9ILG2stV;
         "neoforge-1.21.1" = _r86xhg9h;
         "neoforge-26.1.2" = _VVSdP5Ty;
-        "forge-1.20.1" = _fKgk9PzO;
+        "forge-1.20.1" = _9ILG2stV;
         "forge-1.12.2" = _X7hBP7po;
         "pkg-1.0.0-1.21.1" = _CMIbDlR3;
         "pkg-1.0.1-1.21.1" = _I8tHFzlT;
@@ -216,7 +222,8 @@ let
         "pkg-1.0.7-1.20.1" = _fKgk9PzO;
         "pkg-1.0.2-26.1.2" = _VVSdP5Ty;
         "pkg-1.1.7-1.21.1" = _r86xhg9h;
-        "default" = _r86xhg9h;
+        "pkg-1.0.9-1.20.1" = _9ILG2stV;
+        "default" = _9ILG2stV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ender-io-conduit-optimizer";

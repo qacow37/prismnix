@@ -31,6 +31,11 @@ let
             "file" = "vanillaweatherplus-3.1.0.jar";
             "hash" = "sha512-ZmHvXey3VCGahTbeWzx7IQH1iwOnqjzLoDOVZwON5gsQOt1mmV90xhaUfyGkWgYbsZuwebA5oY2QDA9Yx1RwPg==";
         };
+        _yByCyGUN = {
+            "id" = "yByCyGUN";
+            "file" = "vanillaweatherplus-4.0.0.jar";
+            "hash" = "sha512-d3q1ffvaqbzoPZQ8+zK+d0CDwexK/xEptONGuGpu/Iow2lQ2im38GuHdtqy5yRxmghib2tmCX/+nPixOUaQUPg==";
+        };
     in {
         "oq9iXxr0" = _oq9iXxr0;
         "JbAmSBRS" = _JbAmSBRS;
@@ -38,14 +43,16 @@ let
         "gFJLUoc2" = _gFJLUoc2;
         "jVDQrBPr" = _jVDQrBPr;
         "OTS72yjT" = _OTS72yjT;
-        "neoforge-1.21.1" = _OTS72yjT;
+        "yByCyGUN" = _yByCyGUN;
+        "neoforge-1.21.1" = _yByCyGUN;
         "pkg-1.0.0" = _oq9iXxr0;
         "pkg-1.0.1" = _JbAmSBRS;
         "pkg-2.0.0" = _OmNsQgvp;
         "pkg-3.0.0" = _gFJLUoc2;
         "pkg-3.0.1" = _jVDQrBPr;
         "pkg-3.1.0" = _OTS72yjT;
-        "default" = _OTS72yjT;
+        "pkg-4.0.0" = _yByCyGUN;
+        "default" = _yByCyGUN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-weather-plus";

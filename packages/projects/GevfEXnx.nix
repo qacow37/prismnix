@@ -326,6 +326,11 @@ let
             "file" = "peterwolfs-realistic-tree-felling-1.1.9+26.2.jar";
             "hash" = "sha512-wD4xHPg1A2fWpyMMcNpVckBwsebCBC09xsDuWApTVPYUcO61uCFiaezx/AJ4+7yT73fOlw0fBbc7viLlXCyR7A==";
         };
+        _jqRDmNYA = {
+            "id" = "jqRDmNYA";
+            "file" = "peterwolfs-realistic-tree-felling-1.1.11.jar";
+            "hash" = "sha512-WXp3l3pdcI0UQxSpnMxTEILfc9gPL1tbInWY/GeZ+xd356VohQvtUB4pX62fdlB3lLREmVoniv8UWO3maFyPmQ==";
+        };
     in {
         "YJymsIqe" = _YJymsIqe;
         "b8UlCU1h" = _b8UlCU1h;
@@ -392,9 +397,10 @@ let
         "Eo1PLvQJ" = _Eo1PLvQJ;
         "qGPsrXvi" = _qGPsrXvi;
         "Heujbeow" = _Heujbeow;
+        "jqRDmNYA" = _jqRDmNYA;
         "fabric-26.2" = _Heujbeow;
         "fabric-1.21.11" = _3y0pY2ji;
-        "fabric-26.3" = _C1TA8uWs;
+        "fabric-26.3" = _jqRDmNYA;
         "fabric-1.21.1" = _zh6gmVUg;
         "fabric-1.20.1" = _Eo1PLvQJ;
         "neoforge-26.2" = _r7okF0gd;
@@ -430,7 +436,8 @@ let
         "pkg-1.1.9+1.21.11" = _YTJCi27A;
         "pkg-1.1.9+1.21.1" = _6j5O8mtw;
         "pkg-1.1.9+1.20.1" = _qGPsrXvi;
-        "default" = _Heujbeow;
+        "pkg-1.1.11" = _jqRDmNYA;
+        "default" = _jqRDmNYA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "peterwolfs-realistic-tree-felling";

@@ -851,6 +851,26 @@ let
             "file" = "vista-1.21.1-5.6.10-neoforge.jar";
             "hash" = "sha512-2Z+RG7L4YuNOCCXCAhTLKwXnWMEYbqh+aZw4bqb1zXkkxUS2A/0vdoicxLdat7A0Twu0FBhUtiyrE++2V+/MGQ==";
         };
+        _Jr8agltd = {
+            "id" = "Jr8agltd";
+            "file" = "vista-1.21.1-5.6.11-fabric.jar";
+            "hash" = "sha512-eQFtBnamAtxMlVvXuzZG/h4ugpjdV/PyrejWsgHNMElNjnMnz0prPOB4AMXXEsT23CMbn03lshk4rqpH7S0KcQ==";
+        };
+        _mhMPueyN = {
+            "id" = "mhMPueyN";
+            "file" = "vista-1.21.1-5.6.11-neoforge.jar";
+            "hash" = "sha512-Cpng3b2SH4/KnhO+ae0RBXAkqTYw34LNqtfuE0c6Q6cLvqNgl6JgScZfj/ZhQ/Szepi7txVKd4YXt01DKJpE3w==";
+        };
+        _XPoiyV7h = {
+            "id" = "XPoiyV7h";
+            "file" = "vista-1.21.1-5.6.12-fabric.jar";
+            "hash" = "sha512-mVgEmBAsGH14V9i0edc2HKAtImT9rFJdIyDSWWJkJBnUxG9iraO1NcheuMObagn9BmB/kBp6x1Jky6a/yYEjLw==";
+        };
+        _SSm9iQek = {
+            "id" = "SSm9iQek";
+            "file" = "vista-1.21.1-5.6.12-neoforge.jar";
+            "hash" = "sha512-dvR3VbDJi8Dgt7jZFGCVxlG7Y+1qyCYK8304V6CgtwkhKKhlQWHmGcub566oex1XnNBgqYN3a2RkjbKPPlzk6w==";
+        };
     in {
         "1Xue2jMa" = _1Xue2jMa;
         "qd1P5p2t" = _qd1P5p2t;
@@ -1022,11 +1042,15 @@ let
         "FQk3Jm4B" = _FQk3Jm4B;
         "lCvqPYPZ" = _lCvqPYPZ;
         "zUyQJTfl" = _zUyQJTfl;
+        "Jr8agltd" = _Jr8agltd;
+        "mhMPueyN" = _mhMPueyN;
+        "XPoiyV7h" = _XPoiyV7h;
+        "SSm9iQek" = _SSm9iQek;
         "fabric-1.21" = _1Xue2jMa;
-        "fabric-1.21.1" = _lCvqPYPZ;
+        "fabric-1.21.1" = _XPoiyV7h;
         "fabric-1.20.1" = _7ApkNrsx;
         "neoforge-1.21" = _qd1P5p2t;
-        "neoforge-1.21.1" = _zUyQJTfl;
+        "neoforge-1.21.1" = _SSm9iQek;
         "forge-1.20.1" = _MlNtZuIX;
         "pkg-1.21-1.0.9" = _qd1P5p2t;
         "pkg-1.21-2.0.1-fabric" = _L6kSJ66O;
@@ -1145,7 +1169,9 @@ let
         "pkg-1.21.1-5.6.8" = _aK3Ti54t;
         "pkg-1.21.1-5.6.9" = _FQk3Jm4B;
         "pkg-1.21.1-5.6.10" = _zUyQJTfl;
-        "default" = _zUyQJTfl;
+        "pkg-1.21.1-5.6.11" = _mhMPueyN;
+        "pkg-1.21.1-5.6.12" = _SSm9iQek;
+        "default" = _SSm9iQek;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vista_tv";

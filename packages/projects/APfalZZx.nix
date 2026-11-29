@@ -31,6 +31,11 @@ let
             "file" = "3D Pokenavs.zip";
             "hash" = "sha512-fc3qmHyelK613qQKoHXKEY1Dzs3C2kuSRNx94zvjk8ZJWbvPZfPiTtoVNCXmnObyLQtp51mtl6Hp5M76Nb/66w==";
         };
+        _5dkStwgi = {
+            "id" = "5dkStwgi";
+            "file" = "3D Pokenavs.zip";
+            "hash" = "sha512-5kR+ZT+68zHThIa+7ykmEKLUPEQHgzzgydWcgLKari2I8w00d4jVQ/Wm7pcfFpChrFuU7WTnEtRudJLfZh5Njg==";
+        };
     in {
         "QzuvP12K" = _QzuvP12K;
         "I0gdX37d" = _I0gdX37d;
@@ -38,16 +43,18 @@ let
         "hqV3eZBd" = _hqV3eZBd;
         "EyL5V85c" = _EyL5V85c;
         "BBbAedf4" = _BBbAedf4;
+        "5dkStwgi" = _5dkStwgi;
         "minecraft-1.20" = _8MDtC9Ai;
         "minecraft-1.20.1" = _8MDtC9Ai;
-        "minecraft-1.21.1" = _BBbAedf4;
-        "minecraft-1.21" = _BBbAedf4;
+        "minecraft-1.21.1" = _5dkStwgi;
+        "minecraft-1.21" = _5dkStwgi;
         "pkg-0.1" = _QzuvP12K;
         "pkg-0.2" = _I0gdX37d;
         "pkg-3.0" = _8MDtC9Ai;
         "pkg-4.0" = _EyL5V85c;
         "pkg-5.0" = _BBbAedf4;
-        "default" = _BBbAedf4;
+        "pkg-5.1" = _5dkStwgi;
+        "default" = _5dkStwgi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-3d-pokenavs";

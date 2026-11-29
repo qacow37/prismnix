@@ -336,6 +336,41 @@ let
             "file" = "CreateLazyTick-2.7.33-6.0.8.1-fabric-1.20.1.jar";
             "hash" = "sha512-ftsh4qw7jv7lDwvlklY7jvL2LPGXZsdy/jFIFQblQGLYFgw+3iVCsq0oS3wQLhLv4D4Q1cvrEQBoReeQ+hQzIg==";
         };
+        _JRjPbljG = {
+            "id" = "JRjPbljG";
+            "file" = "CreateLazyTick-2.7.34-0.5.1.i-forge-1.19.2.jar";
+            "hash" = "sha512-LqxAawTjyo3CJbwGp143hs815+BJWGUwXYdRYFgD/qHiK/kvoYjGD0Ve3UeO14fXNxrbs+Yf/ZHf6sVoERKuoQ==";
+        };
+        _CGkViTrg = {
+            "id" = "CGkViTrg";
+            "file" = "CreateLazyTick-2.7.34-0.5.1.j-forge-1.20.1.jar";
+            "hash" = "sha512-weHF0f9OEMYaGUwx7rFlHz5UVft+R6G12Drgkq0irttpGhNS0qc6i4bmDYYedft63K/EJ7Dmlwyvw+kMZvq5YQ==";
+        };
+        _iH7tWHJh = {
+            "id" = "iH7tWHJh";
+            "file" = "CreateLazyTick-2.7.34-6.0.x-forge-1.20.1.jar";
+            "hash" = "sha512-4+8sveRjXjuqbGsoAOCyVgAEI3l2yG7ZokUS5294P5UR3mN+XdQskLqJv1fu4qF0quEdYLIqOSNryak7MFWidg==";
+        };
+        _g81C1Qjg = {
+            "id" = "g81C1Qjg";
+            "file" = "CreateLazyTick-2.7.34-6.0.10-neoforge-1.21.1.jar";
+            "hash" = "sha512-+Qy/hsOQBW9S3TAqKjRwWl4VjL25ZB8Ocf8taXPCGUsV+bJ66fP2W49S3UwE5xkvcP2TEjEKhOiyenKxnd8ekA==";
+        };
+        _rjTIYzwN = {
+            "id" = "rjTIYzwN";
+            "file" = "CreateLazyTick-2.7.34-6.0.8.1-fabric-1.20.1.jar";
+            "hash" = "sha512-B6RVbp0pvhF9luu4haHIyIdg6fAoeNGG9Um6moqV4GDEX9U7dlQoUUmjlPkMlls4uk8h98johhgChJWHjJgZtQ==";
+        };
+        _eFDFh67v = {
+            "id" = "eFDFh67v";
+            "file" = "CreateLazyTick-2.7.34-0.5.1.i-forge-1.18.2.jar";
+            "hash" = "sha512-LtpAQ6U/XkPcy6toPLhct0SXSuXk4JfxdrCp0d07orUwOvNZe0nMfRqqNfUteMN9xdTxuxtiWdOqACGvObxVzw==";
+        };
+        _yDecS3LA = {
+            "id" = "yDecS3LA";
+            "file" = "CreateLazyTick-2.7.34-0.4-forge-1.17.1.jar";
+            "hash" = "sha512-q+P6J15E/gC+C5zV9diNq/IQC55U+63ydtbhz5IzIGPvK+kbKrW0aR8DJEZBfmHU59dil1VadUW/O4Yr7n03aA==";
+        };
     in {
         "ppbBGK11" = _ppbBGK11;
         "8Evt7Yne" = _8Evt7Yne;
@@ -404,19 +439,28 @@ let
         "LW5yPJ0D" = _LW5yPJ0D;
         "CsnU8RQG" = _CsnU8RQG;
         "F94UbAGZ" = _F94UbAGZ;
+        "JRjPbljG" = _JRjPbljG;
+        "CGkViTrg" = _CGkViTrg;
+        "iH7tWHJh" = _iH7tWHJh;
+        "g81C1Qjg" = _g81C1Qjg;
+        "rjTIYzwN" = _rjTIYzwN;
+        "eFDFh67v" = _eFDFh67v;
+        "yDecS3LA" = _yDecS3LA;
         "forge-1.20" = _ppbBGK11;
-        "forge-1.20.1" = _LW5yPJ0D;
+        "forge-1.20.1" = _iH7tWHJh;
         "forge-1.20.2" = _ppbBGK11;
         "forge-1.20.3" = _ppbBGK11;
         "forge-1.20.4" = _ppbBGK11;
         "forge-1.20.5" = _ppbBGK11;
         "forge-1.20.6" = _ppbBGK11;
-        "forge-1.19.2" = _jJDNkEWJ;
-        "forge-1.21.1" = _CsnU8RQG;
-        "neoforge-1.20.1" = _LW5yPJ0D;
-        "neoforge-1.19.2" = _jJDNkEWJ;
-        "neoforge-1.21.1" = _CsnU8RQG;
-        "fabric-1.20.1" = _F94UbAGZ;
+        "forge-1.19.2" = _JRjPbljG;
+        "forge-1.21.1" = _g81C1Qjg;
+        "forge-1.18.2" = _eFDFh67v;
+        "forge-1.17.1" = _yDecS3LA;
+        "neoforge-1.20.1" = _iH7tWHJh;
+        "neoforge-1.19.2" = _JRjPbljG;
+        "neoforge-1.21.1" = _g81C1Qjg;
+        "fabric-1.20.1" = _rjTIYzwN;
         "pkg-1.0-alpha" = _ppbBGK11;
         "pkg-1.20.1-1.1-6.0.x" = _8Evt7Yne;
         "pkg-1.20.1-1.1-0.5.1.j" = _4SvOh0GE;
@@ -483,7 +527,14 @@ let
         "pkg-1.20.1-2.7.33-6.0.x" = _LW5yPJ0D;
         "pkg-1.21.1-2.7.33-6.0.10" = _CsnU8RQG;
         "pkg-1.20.1-2.7.33-6.0.8.1-fabric" = _F94UbAGZ;
-        "default" = _F94UbAGZ;
+        "pkg-1.19.2-2.7.34-0.5.1.i" = _JRjPbljG;
+        "pkg-1.20.1-2.7.34-0.5.1.j" = _CGkViTrg;
+        "pkg-1.20.1-2.7.34-6.0.x" = _iH7tWHJh;
+        "pkg-1.21.1-2.7.34-6.0.10" = _g81C1Qjg;
+        "pkg-1.20.1-2.7.34-6.0.8.1-fabric" = _rjTIYzwN;
+        "pkg-1.18.2-2.7.34-0.5.1.i" = _eFDFh67v;
+        "pkg-1.17.1-2.7.34-0.4" = _yDecS3LA;
+        "default" = _yDecS3LA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "createlazytick";

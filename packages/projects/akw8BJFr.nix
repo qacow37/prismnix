@@ -206,6 +206,46 @@ let
             "file" = "handson_delight-fabric-1.21.1-1.7.2.jar";
             "hash" = "sha512-i8PtjyhV6LAD3Jue+wB3nGDFBUNpOj7AFaqq9ZUOKr6+yR2KTLD5vEdunrqngWLdjSr5bfgxwd4s9XZch/X73Q==";
         };
+        _TkKtCCCY = {
+            "id" = "TkKtCCCY";
+            "file" = "handson_delight-forge-1.20.1-1.7.1.jar";
+            "hash" = "sha512-IxMX1o8Lb1dAvN46DRkvM48EmVjFNESfGtSUUyGuxMxzG3DDUHJQbI3UD30T3/ENNRJb6qY/dSpuc4PM00FmRA==";
+        };
+        _nB9fTNQr = {
+            "id" = "nB9fTNQr";
+            "file" = "handson_delight-fabric-1.20.1-1.7.1.jar";
+            "hash" = "sha512-I7T4bVVmvjItXqt21D7UfRTb+RGEsuTEzfGUWLvIOVd0kUiP0UpbCNwNAhtlSL4lmbHqnuEZbCmZcJ5h91dSqA==";
+        };
+        _afaHvoyQ = {
+            "id" = "afaHvoyQ";
+            "file" = "handson_delight-neoforge-1.21.1-1.8.0.jar";
+            "hash" = "sha512-lECOdpT1q7e6Q7/HPONn/xKOSvO8Dai6yqhlURa5aA0KsmnG/QQzYMF2cKupTuwizdU8ki8FFbR8DTd4fb1QnQ==";
+        };
+        _rz8TkRye = {
+            "id" = "rz8TkRye";
+            "file" = "handson_delight-fabric-1.21.1-1.8.0.jar";
+            "hash" = "sha512-7G/dNbXxPPXASpF/IdqQ0yo+aqnBFoFJh+yH5ay9U/iD2hjrZgdD/cHcSDEcGTQo7/yb7nbeXBwv2AvYU/8i+Q==";
+        };
+        _xsp2fG5r = {
+            "id" = "xsp2fG5r";
+            "file" = "handson_delight-fabric-1.21.11-1.7.0.jar";
+            "hash" = "sha512-v9AMdAX3Zj4M2rzoNxHdUk+LJhx86pVnHmW1WUljfw5kZTeQz6Gv6nxhzIrazVtSZJreRTii03KgbeWe7it5LA==";
+        };
+        _5Iln1NaP = {
+            "id" = "5Iln1NaP";
+            "file" = "handson_delight-fabric-26.1.2-1.7.0.jar";
+            "hash" = "sha512-XT8C1PXULHLsYJkPAjrn/UQPCc5Q3xJ6FD+9E62CjswUDtAeQFk6z8aM7grvtKVboZdzw+avv8Wx/5VbVQzC1A==";
+        };
+        _n3V4ybDq = {
+            "id" = "n3V4ybDq";
+            "file" = "handson_delight-fabric-26.3-1.7.0.jar";
+            "hash" = "sha512-efHAjN9q1JvL+FpConYm5XCHFNZO5vYEwtWNCelUvGzUyyEm9brxfoxvqs/XclBceugF8gYNf8+QEQBFTWpyxw==";
+        };
+        _7bPMAtcO = {
+            "id" = "7bPMAtcO";
+            "file" = "handson_delight-fabric-26.2-1.7.0.jar";
+            "hash" = "sha512-qngNSNt/2rmihevjSDQcDx89E/WsJUC+kQyt5wtZZEGFOvJeVY0PEGiFFpZsi7xzs3Bb5chSdK5f8QcfZlv09g==";
+        };
     in {
         "sewgt6QD" = _sewgt6QD;
         "UqRnCacs" = _UqRnCacs;
@@ -248,13 +288,22 @@ let
         "GTNNZYMJ" = _GTNNZYMJ;
         "YeyKY46N" = _YeyKY46N;
         "3JMJitzu" = _3JMJitzu;
-        "fabric-1.20.1" = _78pbXS0o;
-        "fabric-1.21.1" = _3JMJitzu;
-        "fabric-26.3" = _WiqUob1F;
-        "fabric-26.1.2" = _tKSgE5fs;
-        "fabric-1.21.11" = _GTNNZYMJ;
-        "forge-1.20.1" = _XOY9cZg2;
-        "neoforge-1.21.1" = _YeyKY46N;
+        "TkKtCCCY" = _TkKtCCCY;
+        "nB9fTNQr" = _nB9fTNQr;
+        "afaHvoyQ" = _afaHvoyQ;
+        "rz8TkRye" = _rz8TkRye;
+        "xsp2fG5r" = _xsp2fG5r;
+        "5Iln1NaP" = _5Iln1NaP;
+        "n3V4ybDq" = _n3V4ybDq;
+        "7bPMAtcO" = _7bPMAtcO;
+        "fabric-1.20.1" = _nB9fTNQr;
+        "fabric-1.21.1" = _rz8TkRye;
+        "fabric-26.3" = _n3V4ybDq;
+        "fabric-26.1.2" = _5Iln1NaP;
+        "fabric-1.21.11" = _xsp2fG5r;
+        "fabric-26.2" = _7bPMAtcO;
+        "forge-1.20.1" = _TkKtCCCY;
+        "neoforge-1.21.1" = _afaHvoyQ;
         "pkg-1.4.0-fabric" = _sewgt6QD;
         "pkg-1.4.0-forge" = _UqRnCacs;
         "pkg-1.4.0+1.21.1-fabric" = _hNFuJdDs;
@@ -296,7 +345,15 @@ let
         "pkg-1.6.4+1.21.11-fabric" = _GTNNZYMJ;
         "pkg-1.7.2+1.21.1-neoforge" = _YeyKY46N;
         "pkg-1.7.2+1.21.1-fabric" = _3JMJitzu;
-        "default" = _3JMJitzu;
+        "pkg-1.7.1-forge" = _TkKtCCCY;
+        "pkg-1.7.1-fabric" = _nB9fTNQr;
+        "pkg-1.8.0+1.21.1-neoforge" = _afaHvoyQ;
+        "pkg-1.8.0+1.21.1-fabric" = _rz8TkRye;
+        "pkg-1.7.0+1.21.11-fabric" = _xsp2fG5r;
+        "pkg-1.7.0+26.1.2-fabric" = _5Iln1NaP;
+        "pkg-1.7.0+26.3-fabric" = _n3V4ybDq;
+        "pkg-1.7.0+26.2-fabric" = _7bPMAtcO;
+        "default" = _7bPMAtcO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "handson-delight";

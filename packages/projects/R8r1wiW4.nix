@@ -61,6 +61,11 @@ let
             "file" = "aero_player_tilt-0.3.1.jar";
             "hash" = "sha512-P3uMrXDiWzgTcbxEoC3Ys0h7V9kOD8Q8Aj38GjsfCEqLwvduzckxh5tN+oVq/quuCjciWM6c74bM4XCaweUMrA==";
         };
+        _ejS5QJiz = {
+            "id" = "ejS5QJiz";
+            "file" = "aero_player_tilt-0.3.2.jar";
+            "hash" = "sha512-JUwZDXQReFOEwxNdN4QzQJmFg75tuaGm2cFeyb1PPwkFN3zJuDPJ/Hb4EkSG3CSh/MjBoAE1Gd7DI2EXxCHNxg==";
+        };
     in {
         "au6flCn3" = _au6flCn3;
         "d3VKqKGh" = _d3VKqKGh;
@@ -74,7 +79,8 @@ let
         "JGkSeZJO" = _JGkSeZJO;
         "zxMwtjXU" = _zxMwtjXU;
         "8Os4kH9H" = _8Os4kH9H;
-        "neoforge-1.21.1" = _8Os4kH9H;
+        "ejS5QJiz" = _ejS5QJiz;
+        "neoforge-1.21.1" = _ejS5QJiz;
         "pkg-0.1" = _au6flCn3;
         "pkg-0.1.1" = _d3VKqKGh;
         "pkg-0.1.2" = _r39lV2ff;
@@ -87,7 +93,8 @@ let
         "pkg-0.2.5" = _JGkSeZJO;
         "pkg-0.3.0" = _zxMwtjXU;
         "pkg-0.3.1" = _8Os4kH9H;
-        "default" = _8Os4kH9H;
+        "pkg-0.3.2" = _ejS5QJiz;
+        "default" = _ejS5QJiz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aero-player-tilt";

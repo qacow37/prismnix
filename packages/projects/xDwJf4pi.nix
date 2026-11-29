@@ -1821,6 +1821,21 @@ let
             "file" = "everlastingabilities-26.3-neoforge-2.5.10-425.jar";
             "hash" = "sha512-mrWOT1aMh83+sPnYInRa8Ulobwl64nPSxz4hu0BgHa3K6W93zP/urFu2Mh2uK3OuU4DGJkLcIyhnbzsczCoqHg==";
         };
+        _QbbhPLYe = {
+            "id" = "QbbhPLYe";
+            "file" = "everlastingabilities-26.1.2-forge-2.5.11-426.jar";
+            "hash" = "sha512-DAgxRM756TsTC5AWVCo759F6f3sTEHXatyD37Ovy+iSz+TlTr/jjIqtgM615K+tug19p3yfAiPNXC9ax02IIag==";
+        };
+        _Kv76893b = {
+            "id" = "Kv76893b";
+            "file" = "everlastingabilities-26.1.2-neoforge-2.5.11-426.jar";
+            "hash" = "sha512-rKQPwO0cXNl+o/IhXCez7St3OzjYYPfE/tVDuhIv20PDHdI6UCXHEtldzzBphXyBShwy5InuFaoh1CQLDu9EyQ==";
+        };
+        _d8fLnJtI = {
+            "id" = "d8fLnJtI";
+            "file" = "everlastingabilities-26.1.2-fabric-2.5.11-426.jar";
+            "hash" = "sha512-Qa+Xeh3MKAK2tK8OzDG0tLbvqgPvtT0ADPuZUZccutTnJt5+M5R/bTN9tTNSaRf0ONZL36cF3l5RXu6Zfqk/lQ==";
+        };
     in {
         "Gg4quYcm" = _Gg4quYcm;
         "PXVn7SKf" = _PXVn7SKf;
@@ -2186,6 +2201,9 @@ let
         "6TiaOor9" = _6TiaOor9;
         "jhVZFJiz" = _jhVZFJiz;
         "T29QzOGb" = _T29QzOGb;
+        "QbbhPLYe" = _QbbhPLYe;
+        "Kv76893b" = _Kv76893b;
+        "d8fLnJtI" = _d8fLnJtI;
         "forge-1.18.2" = _y46Acobe;
         "forge-1.19" = _sorylYtT;
         "forge-1.19.2" = _CxFeKC12;
@@ -2200,7 +2218,7 @@ let
         "forge-1.21.10" = _h2fTaMeC;
         "forge-1.21.11" = _Q6ev8Q1k;
         "forge-26.1.1" = _dDgG3wht;
-        "forge-26.1.2" = _JFvgLlhz;
+        "forge-26.1.2" = _QbbhPLYe;
         "forge-26.2" = _N3ASHsRk;
         "forge-26.3" = _jhVZFJiz;
         "neoforge-1.20.4" = _ZVXrOOhy;
@@ -2213,7 +2231,7 @@ let
         "neoforge-1.21.10" = _dn8PA9eT;
         "neoforge-1.21.11" = _Eu4nBIW1;
         "neoforge-26.1.1" = _DdD4rnUQ;
-        "neoforge-26.1.2" = _2TkGK2Wd;
+        "neoforge-26.1.2" = _Kv76893b;
         "neoforge-26.2" = _gOxXPDr3;
         "neoforge-26.3" = _T29QzOGb;
         "fabric-1.21.1" = _oFSwUmSz;
@@ -2224,7 +2242,7 @@ let
         "fabric-1.21.10" = _bBWgRurb;
         "fabric-1.21.11" = _fDjOFpKT;
         "fabric-26.1.1" = _WtqPhAKB;
-        "fabric-26.1.2" = _F3YQbx2a;
+        "fabric-26.1.2" = _d8fLnJtI;
         "fabric-26.2" = _r4Aq8ezI;
         "fabric-26.3" = _6TiaOor9;
         "quilt-1.21.1" = _oFSwUmSz;
@@ -2235,7 +2253,7 @@ let
         "quilt-1.21.10" = _bBWgRurb;
         "quilt-1.21.11" = _fDjOFpKT;
         "quilt-26.1.1" = _WtqPhAKB;
-        "quilt-26.1.2" = _F3YQbx2a;
+        "quilt-26.1.2" = _d8fLnJtI;
         "quilt-26.2" = _r4Aq8ezI;
         "quilt-26.3" = _6TiaOor9;
         "pkg-1.7.3" = _Gg4quYcm;
@@ -2394,7 +2412,8 @@ let
         "pkg-1.21.1-2.5.7" = _oFSwUmSz;
         "pkg-26.1.2-2.5.11" = _2TkGK2Wd;
         "pkg-26.3-2.5.10-425" = _T29QzOGb;
-        "default" = _T29QzOGb;
+        "pkg-26.1.2-2.5.11-426" = _d8fLnJtI;
+        "default" = _d8fLnJtI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "everlasting-abilities";

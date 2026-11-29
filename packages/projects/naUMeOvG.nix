@@ -146,6 +146,11 @@ let
             "file" = "dye-the-world-3.0.0.jar";
             "hash" = "sha512-PSQzxC1wp4GB4t5pfr58GJy/gwpxfkdFKwmBn6imrATCIEUeaZrQpma1nDG/NDROlOQ1iVDDUylV/KUXx944+g==";
         };
+        _YD6doqgv = {
+            "id" = "YD6doqgv";
+            "file" = "dye-the-world-3.0.1.jar";
+            "hash" = "sha512-HCGWlsMbgW/1Zn2qr7HKJprk1te7Uugr9r23wnkbTvFxgaLv4Hm0wjm795ztg2IDuvjJQWcyGhUYetR06aFjtw==";
+        };
     in {
         "P3a1d3pv" = _P3a1d3pv;
         "Ltcr3wrm" = _Ltcr3wrm;
@@ -176,8 +181,9 @@ let
         "Ptib0AML" = _Ptib0AML;
         "UNSOtowm" = _UNSOtowm;
         "ZqFcpK3H" = _ZqFcpK3H;
+        "YD6doqgv" = _YD6doqgv;
         "forge-1.20.1" = _KE4vMtcA;
-        "neoforge-1.21.1" = _ZqFcpK3H;
+        "neoforge-1.21.1" = _YD6doqgv;
         "pkg-0.0.1-beta" = _P3a1d3pv;
         "pkg-0.0.2-beta" = _Ltcr3wrm;
         "pkg-1.0.0" = _Odu0aWX0;
@@ -207,7 +213,8 @@ let
         "pkg-2.4.0" = _Ptib0AML;
         "pkg-2.5.0" = _UNSOtowm;
         "pkg-3.0.0" = _ZqFcpK3H;
-        "default" = _ZqFcpK3H;
+        "pkg-3.0.1" = _YD6doqgv;
+        "default" = _YD6doqgv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dye-the-world";

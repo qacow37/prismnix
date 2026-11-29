@@ -871,6 +871,51 @@ let
             "file" = "Nameless Trinkets-neoforge-trinkets-26.3-1.1.2.jar";
             "hash" = "sha512-S2ZZQfkYYFTk3VVrrBUz32ADGd0QgTYIuC8VeN5yyUYmyLKDuJTwhMCeoa7RBVpF7Zl6wqDoTmml4ywT1rQzbQ==";
         };
+        _Vstekk3J = {
+            "id" = "Vstekk3J";
+            "file" = "Nameless Trinkets-fabric-26.2-1.4.0-beta.1.jar";
+            "hash" = "sha512-+oITIPEZH0x3gvIepTvv/+uOarLZBo2ZrnxylyOxnxvlYlwOVeJyX117niXfnPAqx3DxKRT5guC8dkck1wOmIg==";
+        };
+        _HvgOEd1j = {
+            "id" = "HvgOEd1j";
+            "file" = "Nameless Trinkets-neoforge-26.2-1.4.0-beta.1.jar";
+            "hash" = "sha512-RCfQ632ly5FBVJ3ZV7XZJsVNdacEExthyhhhtJOuXXgMOBT/jYkxCWkg53Hs107usKcd6epdJdgDbY3sbut6WA==";
+        };
+        _WOb9qEjY = {
+            "id" = "WOb9qEjY";
+            "file" = "Nameless Trinkets-neoforge-trinkets-26.2-1.2.0-beta.1.jar";
+            "hash" = "sha512-FdkOB1ssPdX6dQIiBk43LqUIiyx9DZuoy4K4SS2xXHGUPouQoxzVf+0vj/UrntxeId8VOp5h9x0WBK/igXIoyw==";
+        };
+        _ZPAV9xu4 = {
+            "id" = "ZPAV9xu4";
+            "file" = "Nameless Trinkets-fabric-26.1.2-1.4.0-beta.1.jar";
+            "hash" = "sha512-LVf2SKdtfpFR1LXkZM0DuT17s9doPRlWTbbzyOuUv/HyCgGH/GXN2DqHksfO3ZZmnTRFUV9fwRYW+5iTcNd/Dg==";
+        };
+        _CBnfULdO = {
+            "id" = "CBnfULdO";
+            "file" = "Nameless Trinkets-neoforge-26.1.2-1.4.0-beta.1.jar";
+            "hash" = "sha512-AqYn257NwEt8bqxainaFqr9+DFxMtmyYn46e57miBZaZ5QOvuER+W5WzBpfqm7qmtTUnAaHpKvAm/B7/hKymAQ==";
+        };
+        _hpwDhJq1 = {
+            "id" = "hpwDhJq1";
+            "file" = "Nameless Trinkets-neoforge-trinkets-26.1.2-1.2.0-beta.1.jar";
+            "hash" = "sha512-e+8/LMvnzVQe6Ob19vyME17m+6TTIdpP63/7oLJy0kWCEfeQy27nfAGQ2BoNW5pE2URlxZszxh8JQAdf2jSqeg==";
+        };
+        _PUZJS7ah = {
+            "id" = "PUZJS7ah";
+            "file" = "Nameless Trinkets-fabric-26.3-1.4.0-beta.1.jar";
+            "hash" = "sha512-yLdYStuO0kQpCGEiUNei6fNAPpPgliz7py8Pkdip5LB36B6cv+s4IH3JVZBB2TjuM5lKKyjDQtvMjc2YZIYrHg==";
+        };
+        _rQ4ZTsja = {
+            "id" = "rQ4ZTsja";
+            "file" = "Nameless Trinkets-neoforge-26.3-1.4.0-beta.1.jar";
+            "hash" = "sha512-DJrNEI8MdPNjD+F9jK7s1G0+PDck/lLk15SJV6748xFNXEUGecv+E0CdLL9vBYsVxiNb+5n4C4m32GAMtcF39g==";
+        };
+        _9t3KNz5O = {
+            "id" = "9t3KNz5O";
+            "file" = "Nameless Trinkets-neoforge-trinkets-26.3-1.2.0-beta.1.jar";
+            "hash" = "sha512-Pd+AjAR1lRrrMyHBtrE1xOvG0Ibnp6ZhTlk/QpRnZJtpfC7Im21I87UPmOhBVpbr2gB92m9ZX3Vvd2qA1xC/wg==";
+        };
     in {
         "AlbLz6cC" = _AlbLz6cC;
         "dblHnWe0" = _dblHnWe0;
@@ -1046,6 +1091,15 @@ let
         "j6T3R4RU" = _j6T3R4RU;
         "j7608KGk" = _j7608KGk;
         "E608KKId" = _E608KKId;
+        "Vstekk3J" = _Vstekk3J;
+        "HvgOEd1j" = _HvgOEd1j;
+        "WOb9qEjY" = _WOb9qEjY;
+        "ZPAV9xu4" = _ZPAV9xu4;
+        "CBnfULdO" = _CBnfULdO;
+        "hpwDhJq1" = _hpwDhJq1;
+        "PUZJS7ah" = _PUZJS7ah;
+        "rQ4ZTsja" = _rQ4ZTsja;
+        "9t3KNz5O" = _9t3KNz5O;
         "neoforge-1.21" = _rQeyVpKB;
         "neoforge-1.21.1" = _ePqdra4W;
         "neoforge-1.21.4" = _9j4kbPGb;
@@ -1053,9 +1107,9 @@ let
         "neoforge-1.21.8" = _ICDOdXMn;
         "neoforge-1.21.10" = _8SJkNoHs;
         "neoforge-1.21.11" = _V8DdJ3ow;
-        "neoforge-26.1.2" = _JIEHRSrp;
-        "neoforge-26.2" = _5GA4rJSQ;
-        "neoforge-26.3" = _E608KKId;
+        "neoforge-26.1.2" = _hpwDhJq1;
+        "neoforge-26.2" = _WOb9qEjY;
+        "neoforge-26.3" = _9t3KNz5O;
         "fabric-1.21" = _R397ueu4;
         "fabric-1.21.1" = _uAUhPfPJ;
         "fabric-1.21.4" = _N4iyOePH;
@@ -1063,9 +1117,9 @@ let
         "fabric-1.21.8" = _BvMxpYQT;
         "fabric-1.21.10" = _MWYT3jLT;
         "fabric-1.21.11" = _dIsh9mJC;
-        "fabric-26.1.2" = _YaOU60K0;
-        "fabric-26.2" = _Kf72OXKC;
-        "fabric-26.3" = _j6T3R4RU;
+        "fabric-26.1.2" = _ZPAV9xu4;
+        "fabric-26.2" = _Vstekk3J;
+        "fabric-26.3" = _PUZJS7ah;
         "pkg-1.0.0" = _ICw8dW7k;
         "pkg-1.0.1" = _ePGhIZ3U;
         "pkg-1.0.2" = _96BbSESD;
@@ -1093,7 +1147,9 @@ let
         "pkg-1.3.0" = _skWZVGZ2;
         "pkg-1.3.1" = _5GA4rJSQ;
         "pkg-1.3.2" = _j7608KGk;
-        "default" = _E608KKId;
+        "pkg-1.4.0-beta.1" = _rQ4ZTsja;
+        "pkg-1.2.0-beta.1" = _9t3KNz5O;
+        "default" = _9t3KNz5O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nameless-trinkets";
