@@ -46,6 +46,21 @@ let
             "file" = "Nichirin Katanas v1.0 26.1-snapshot-7.zip";
             "hash" = "sha512-DB0cIhRZNDWzc1ZMvkT0R4vzS2JftcevD/bcE0exOyKkPkmnez9iXwqrSF8RXMHFH3dDOFagcGbpp7STQLGd4Q==";
         };
+        _erdxofoS = {
+            "id" = "erdxofoS";
+            "file" = "Nichirin Katanas v1.0 26.1.2.zip";
+            "hash" = "sha512-IwEYoUf58UpZGc0LXWetBAnXQaTP3jDuRLGLmcs2daH/C9dSsGF7+H6cZbKBbIACZdd+Rv8qYTQjc7L4g5h+Gw==";
+        };
+        _MFkd66nF = {
+            "id" = "MFkd66nF";
+            "file" = "Nichirin Katanas v1.0 26.2.zip";
+            "hash" = "sha512-o6A2VOJis0yQd3qd7pY+8sVztNIA0s27hqCb4ZNA8XlNNstS1QoP7MrZOnGUbF7lhuXnOPUwIbSC5Bx348fVeg==";
+        };
+        _OcA4Dqwy = {
+            "id" = "OcA4Dqwy";
+            "file" = "Nichirin Katanas v1.0 26.3.zip";
+            "hash" = "sha512-LaCDf9j5p8rP7EO5LstNU4zP2uMQalnsHb2MdgPdek1eB2zXwlUs9NAH0jou5O7qBVzEFvS7Bw1DH9TOWto+bA==";
+        };
     in {
         "xja3ItHE" = _xja3ItHE;
         "kF557GjF" = _kF557GjF;
@@ -56,6 +71,9 @@ let
         "dohQ6Vhj" = _dohQ6Vhj;
         "NDsri8Ug" = _NDsri8Ug;
         "YEVWATuR" = _YEVWATuR;
+        "erdxofoS" = _erdxofoS;
+        "MFkd66nF" = _MFkd66nF;
+        "OcA4Dqwy" = _OcA4Dqwy;
         "minecraft-1.21.11" = _xja3ItHE;
         "minecraft-1.21.9" = _kF557GjF;
         "minecraft-1.21.10" = _kF557GjF;
@@ -66,8 +84,11 @@ let
         "minecraft-26.1-snapshot-5" = _dohQ6Vhj;
         "minecraft-26.1-snapshot-6" = _NDsri8Ug;
         "minecraft-26.1-snapshot-7" = _YEVWATuR;
-        "pkg-v1.0" = _YEVWATuR;
-        "default" = _YEVWATuR;
+        "minecraft-26.1.2" = _erdxofoS;
+        "minecraft-26.2" = _MFkd66nF;
+        "minecraft-26.3" = _OcA4Dqwy;
+        "pkg-v1.0" = _OcA4Dqwy;
+        "default" = _OcA4Dqwy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nichirin-katanas";

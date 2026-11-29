@@ -4871,6 +4871,21 @@ let
             "file" = "cyclopscore-26.3-neoforge-1.30.0-1258.jar";
             "hash" = "sha512-B1T8uADCbIx1eCTOxT1RxgG3863UcwAQuRdBG1P/e60akqwj8E8uKsYyOKRiHYn/GC1GAYBW4DPyy2Tx4pYWJg==";
         };
+        _h8t9m1ud = {
+            "id" = "h8t9m1ud";
+            "file" = "cyclopscore-26.1.2-fabric-1.31.6-1259.jar";
+            "hash" = "sha512-ZmAs7qYr4TCR8WmC+phnf1WMQEY12h26FfqXI6i4355ay3ZK19x4bjeir7wXTbfsFyFT0u4Qf0cjjLEnXh4VnQ==";
+        };
+        _foy5m6T1 = {
+            "id" = "foy5m6T1";
+            "file" = "cyclopscore-26.1.2-forge-1.31.6-1259.jar";
+            "hash" = "sha512-xGnE53UWDzu7Ufx96aLcjAl70PRd7lWkXtoeQFoMv+Q4KHBNKG6JyB6LCDArbctwTwEfcswvzcitCIYCVw8iqg==";
+        };
+        _Bs1xmqhA = {
+            "id" = "Bs1xmqhA";
+            "file" = "cyclopscore-26.1.2-neoforge-1.31.6-1259.jar";
+            "hash" = "sha512-KljyfKbteoMuJlkBSn88OFi1zswfaZuz+SO24TGz8w2ZwwmG1uNeLa3tWwf3kO31AlUJAMs6LMo97D+p2qsafw==";
+        };
     in {
         "YGSw94E2" = _YGSw94E2;
         "pWLnmAHh" = _pWLnmAHh;
@@ -5846,6 +5861,9 @@ let
         "t5qpl483" = _t5qpl483;
         "GucM3kTT" = _GucM3kTT;
         "cnWKrKNr" = _cnWKrKNr;
+        "h8t9m1ud" = _h8t9m1ud;
+        "foy5m6T1" = _foy5m6T1;
+        "Bs1xmqhA" = _Bs1xmqhA;
         "forge-1.18.2" = _nTP9IfzD;
         "forge-1.19" = _WTR4UEUT;
         "forge-1.19.2" = _psk3cJFH;
@@ -5861,7 +5879,7 @@ let
         "forge-1.21.11" = _acRoA7FH;
         "forge-26.1" = _ypW43m5h;
         "forge-26.1.1" = _GRqmzMBJ;
-        "forge-26.1.2" = _8C6oE0zi;
+        "forge-26.1.2" = _foy5m6T1;
         "forge-26.2" = _x2BNgACW;
         "forge-26.3" = _GucM3kTT;
         "neoforge-1.20.4" = _YJLuxKTG;
@@ -5875,7 +5893,7 @@ let
         "neoforge-1.21.11" = _JCn5Qil7;
         "neoforge-26.1" = _DQIablwg;
         "neoforge-26.1.1" = _DeFzDyhy;
-        "neoforge-26.1.2" = _k3eSDHiS;
+        "neoforge-26.1.2" = _Bs1xmqhA;
         "neoforge-26.2" = _bD7eR4iR;
         "neoforge-26.3" = _cnWKrKNr;
         "fabric-1.21.1" = _UZeAbIP0;
@@ -5887,7 +5905,7 @@ let
         "fabric-1.21.11" = _g86bbBfU;
         "fabric-26.1" = _NCUfjZHe;
         "fabric-26.1.1" = _XLKTFLfG;
-        "fabric-26.1.2" = _vKklzM88;
+        "fabric-26.1.2" = _h8t9m1ud;
         "fabric-26.2" = _DrLFzBdR;
         "fabric-26.3" = _t5qpl483;
         "quilt-1.21.1" = _UZeAbIP0;
@@ -5899,7 +5917,7 @@ let
         "quilt-1.21.11" = _g86bbBfU;
         "quilt-26.1" = _NCUfjZHe;
         "quilt-26.1.1" = _XLKTFLfG;
-        "quilt-26.1.2" = _vKklzM88;
+        "quilt-26.1.2" = _h8t9m1ud;
         "quilt-26.2" = _DrLFzBdR;
         "quilt-26.3" = _t5qpl483;
         "pkg-1.14.0" = _YGSw94E2;
@@ -6284,7 +6302,8 @@ let
         "pkg-26.1.2-1.31.5-1255" = _4h6NJQE5;
         "pkg-26.1.2-1.31.6" = _k3eSDHiS;
         "pkg-26.3-1.30.0-1258" = _cnWKrKNr;
-        "default" = _cnWKrKNr;
+        "pkg-26.1.2-1.31.6-1259" = _Bs1xmqhA;
+        "default" = _Bs1xmqhA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cyclops-core";

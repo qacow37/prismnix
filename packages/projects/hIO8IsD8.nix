@@ -586,6 +586,11 @@ let
             "file" = "rftoolsbase-fabric-26.3-9.0.3-fabric.jar";
             "hash" = "sha512-3Kyr/fd+kf6/05RF5H3A3xOFE46QfcfjDBbFT2CgBnZ7OiXy6HdTOyizDAfFcB27aAyGlMC6or4NMBfPEAGUuQ==";
         };
+        _QpLb7gIs = {
+            "id" = "QpLb7gIs";
+            "file" = "rftoolsbase-1.21-6.0.13.jar";
+            "hash" = "sha512-jzd6MwH0+wqcSTKaPk63JINXFTlpFK+zJd1qnAGI/YFvS3QIVB7Be7KxpOIcyAL+bxFCoteQey/s661UYtfdNw==";
+        };
     in {
         "gDzgkIrj" = _gDzgkIrj;
         "vCHISJ3h" = _vCHISJ3h;
@@ -704,6 +709,7 @@ let
         "rMQhXhPO" = _rMQhXhPO;
         "4PcPCy2K" = _4PcPCy2K;
         "Hls7LDIs" = _Hls7LDIs;
+        "QpLb7gIs" = _QpLb7gIs;
         "forge-1.14.3" = _gDzgkIrj;
         "forge-1.14.4" = _RwSDXtZc;
         "forge-1.15.2" = _XGna2bBj;
@@ -719,7 +725,7 @@ let
         "forge-1.19.3" = _eVoRfw4X;
         "forge-1.19.4" = _eVoRfw4X;
         "forge-1.20.1" = _kjTCQRFA;
-        "neoforge-1.21.1" = _G0tgKUjF;
+        "neoforge-1.21.1" = _QpLb7gIs;
         "neoforge-26.1.2" = _IGwBSwac;
         "neoforge-26.2" = _3iWj47vc;
         "neoforge-26.3" = _4PcPCy2K;
@@ -843,7 +849,8 @@ let
         "pkg-26.2-8.0.3-fabric" = _rMQhXhPO;
         "pkg-26.3-9.0.3" = _4PcPCy2K;
         "pkg-26.3-9.0.3-fabric" = _Hls7LDIs;
-        "default" = _Hls7LDIs;
+        "pkg-1.21-6.0.13" = _QpLb7gIs;
+        "default" = _QpLb7gIs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rftools-base";

@@ -136,6 +136,11 @@ let
             "file" = "True_POWER-1.21.1-1.3.2.jar";
             "hash" = "sha512-tQVwCorXCeb6UnXc1OKxxJpSkUS0y/ah0ankHoRCdWYSa2dxmPBESTspxLDKQ9kDon6lvHH9hZize7wvrKz4Jw==";
         };
+        _krQP9H8z = {
+            "id" = "krQP9H8z";
+            "file" = "True_POWER-1.21.1-1.3.3.jar";
+            "hash" = "sha512-evdNwlPjNxbeVckrG1VeaMORbQ1U8cHhIa6VVoq9EdxgUTkQIffMOrRFuzzyoHyn3aTBegFcGFM6aP6vNZQVmQ==";
+        };
     in {
         "QqZxDnX4" = _QqZxDnX4;
         "m7amr342" = _m7amr342;
@@ -164,8 +169,9 @@ let
         "WOwB3514" = _WOwB3514;
         "lyR7j4LT" = _lyR7j4LT;
         "iYK2aqxI" = _iYK2aqxI;
+        "krQP9H8z" = _krQP9H8z;
         "forge-1.20.1" = _AnXcYTm6;
-        "neoforge-1.21.1" = _iYK2aqxI;
+        "neoforge-1.21.1" = _krQP9H8z;
         "pkg-1.0.0" = _QqZxDnX4;
         "pkg-1.0.1" = _m7amr342;
         "pkg-1.0.2" = _chWm9CiX;
@@ -188,7 +194,8 @@ let
         "pkg-1.3.0" = _WOwB3514;
         "pkg-1.3.1" = _lyR7j4LT;
         "pkg-1.3.2" = _iYK2aqxI;
-        "default" = _iYK2aqxI;
+        "pkg-1.3.3" = _krQP9H8z;
+        "default" = _krQP9H8z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "true-power";

@@ -101,6 +101,16 @@ let
             "file" = "exposure-space-fabric-1.4.0.jar";
             "hash" = "sha512-FpbAjhg7utvURzr8oTy2YQlZThXpliziYO6O/JnuRR6XxwCqXSfnSXH0NteMQ1s53XKv9TCbRaqEyKLFZhZc6A==";
         };
+        _4wLQSgn3 = {
+            "id" = "4wLQSgn3";
+            "file" = "exposure-space-fabric-1.5.0.jar";
+            "hash" = "sha512-VJiooeVnE4AVtP9fk2hilrZiXLgsTFQBNFHfqm+YobdktGxsi0iKWW+pY61Enlet/+5Oj82gBTbDvD+SebHLSw==";
+        };
+        _XZ2VmwVn = {
+            "id" = "XZ2VmwVn";
+            "file" = "exposure-space-neoforge-1.5.0.jar";
+            "hash" = "sha512-fHe8wa5d6UVxl1RaNLee6kSCqa8MAXuomlugFFqkM6rIr3y0yQbGJUcyVzsGyzjI9zQ9Vz7O2yO6z8Ya8qczDQ==";
+        };
     in {
         "XHZxEPZF" = _XHZxEPZF;
         "aQ2rjugi" = _aQ2rjugi;
@@ -122,8 +132,10 @@ let
         "OurinBTB" = _OurinBTB;
         "lJjz54hX" = _lJjz54hX;
         "kIyGiVYK" = _kIyGiVYK;
-        "fabric-1.21.1" = _kIyGiVYK;
-        "neoforge-1.21.1" = _lJjz54hX;
+        "4wLQSgn3" = _4wLQSgn3;
+        "XZ2VmwVn" = _XZ2VmwVn;
+        "fabric-1.21.1" = _4wLQSgn3;
+        "neoforge-1.21.1" = _XZ2VmwVn;
         "pkg-1.0.0" = _XHZxEPZF;
         "pkg-1.0.1" = _XA79tO1e;
         "pkg-1.0.15" = _dQc9aFKv;
@@ -135,7 +147,8 @@ let
         "pkg-1.2.8" = _wlyMdoGS;
         "pkg-1.3.0" = _OurinBTB;
         "pkg-1.4.0" = _kIyGiVYK;
-        "default" = _kIyGiVYK;
+        "pkg-1.5.0" = _XZ2VmwVn;
+        "default" = _XZ2VmwVn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exposure-space";

@@ -936,6 +936,11 @@ let
             "file" = "moreculling-fabric-26.2-1.8.3.jar";
             "hash" = "sha512-uXhzM/YqNHyNaggjDUNODq5RMKyDRJkU5u15nGQriPGzUtdlqmF3KkFRFZp6o4Ih5fEqptmKe/vV4g3aCJmw6A==";
         };
+        _5puoYTHK = {
+            "id" = "5puoYTHK";
+            "file" = "moreculling-neoforge-26.2-1.8.4.jar";
+            "hash" = "sha512-ErvofLGyvTJGjaWgpwgPsAELVflCvP6NsURtT0BGtQcz6kNCCooIMFHZwTthNhu7EaW05hej7Nd+LG43BBFuAQ==";
+        };
     in {
         "bey0UTtY" = _bey0UTtY;
         "kyoVWOaa" = _kyoVWOaa;
@@ -1124,6 +1129,7 @@ let
         "loquqFkT" = _loquqFkT;
         "617OTfDa" = _617OTfDa;
         "9YFOUmqW" = _9YFOUmqW;
+        "5puoYTHK" = _5puoYTHK;
         "fabric-1.18" = _kyoVWOaa;
         "fabric-1.18.1" = _kyoVWOaa;
         "fabric-1.18.2" = _d2OS47y6;
@@ -1233,7 +1239,7 @@ let
         "neoforge-26.1" = _r6dLgc9r;
         "neoforge-26.1.1" = _r6dLgc9r;
         "neoforge-26.1.2" = _r6dLgc9r;
-        "neoforge-26.2" = _617OTfDa;
+        "neoforge-26.2" = _5puoYTHK;
         "neoforge-26.3" = _CrZ3fy5A;
         "pkg-0.1.0" = _bey0UTtY;
         "pkg-v0.1.2" = _kyoVWOaa;
@@ -1360,7 +1366,8 @@ let
         "pkg-1.8.2" = _Qc7V2eKG;
         "pkg-1.9.2" = _loquqFkT;
         "pkg-1.8.3" = _9YFOUmqW;
-        "default" = _9YFOUmqW;
+        "pkg-1.8.4" = _5puoYTHK;
+        "default" = _5puoYTHK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moreculling";

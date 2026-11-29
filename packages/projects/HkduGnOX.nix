@@ -86,6 +86,21 @@ let
             "file" = "immortal_cultivation_mod-1.6.0.jar";
             "hash" = "sha512-v6AbzvojXKHHmfD5Vj98vpwZgsXp38cDeZByVcycs1dr1vJYgsZ+PaAXW+8gj5Bd/d1oOT4wLZ9UacdB/oMCdQ==";
         };
+        _anC4530r = {
+            "id" = "anC4530r";
+            "file" = "immortal_cultivation_mod-1.6.0-1.20.1.jar";
+            "hash" = "sha512-5jVD71tuWMBnZo6BBsjLl3SjsA6YpXrjZe6JgALffaG6XLPK9jyAWunWmmz4v8tmSNh/72V5uypWyqrcGkAFMg==";
+        };
+        _1ubpv0ZZ = {
+            "id" = "1ubpv0ZZ";
+            "file" = "immortal_cultivation_mod-1.6.1.jar";
+            "hash" = "sha512-ZCfPbcC5M4fmGg3jlFGGQ6dMMsBAWjuyze/igFaaQqCGh1OQGXgzXggcsv91sc+WO4VmEN54gtV70J3oazwkvA==";
+        };
+        _HzbNzMsk = {
+            "id" = "HzbNzMsk";
+            "file" = "immortal_cultivation_mod-1.6.1-1.20.1.jar";
+            "hash" = "sha512-er8E3OCwJ3NVeOVc7N8vpnoOhHomsS8R2UL++xxNGoZE5vjnReV680Qs9Oc99sz9sNNMJ/4Z4KsGJKRkkSqo5A==";
+        };
     in {
         "vLKn3SHW" = _vLKn3SHW;
         "x9tBFMAJ" = _x9tBFMAJ;
@@ -104,8 +119,11 @@ let
         "Vaq2TPl0" = _Vaq2TPl0;
         "hhgyqaa6" = _hhgyqaa6;
         "y85Xie3n" = _y85Xie3n;
-        "neoforge-1.21.1" = _y85Xie3n;
-        "forge-1.20.1" = _Vaq2TPl0;
+        "anC4530r" = _anC4530r;
+        "1ubpv0ZZ" = _1ubpv0ZZ;
+        "HzbNzMsk" = _HzbNzMsk;
+        "neoforge-1.21.1" = _1ubpv0ZZ;
+        "forge-1.20.1" = _HzbNzMsk;
         "pkg-1.0.0" = _vLKn3SHW;
         "pkg-1.1.0" = _x9tBFMAJ;
         "pkg-1.2.0" = _YTwj71wZ;
@@ -116,8 +134,9 @@ let
         "pkg-1.5.2" = _m9bxl49S;
         "pkg-1.5.3" = _eLGatXNB;
         "pkg-1.5.4" = _hhgyqaa6;
-        "pkg-1.6.0" = _y85Xie3n;
-        "default" = _y85Xie3n;
+        "pkg-1.6.0" = _anC4530r;
+        "pkg-1.6.1" = _HzbNzMsk;
+        "default" = _HzbNzMsk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immortal-cultivation-mod";

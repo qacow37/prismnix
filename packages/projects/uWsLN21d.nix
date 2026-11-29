@@ -1036,6 +1036,26 @@ let
             "file" = "better_client-11.1.0.jar";
             "hash" = "sha512-uK5m/guF6pOJrA7HI5RnYX7AGAhUkLuzP0Kyi8dgfv8JKPhGC2pdbnu+l3FVSXzCW5iGjF70nGkRTn9lFcGURA==";
         };
+        _SNX0ssDK = {
+            "id" = "SNX0ssDK";
+            "file" = "better_client-11.2.0.jar";
+            "hash" = "sha512-6No7ju2Y/0PciY+rfam5r06y/UkOatxfFmxWOndQRVxhIfOghb9fWrV3wpU8n3ALQiLPUjKiMy7nlWIXTSXl3w==";
+        };
+        _754XsRvh = {
+            "id" = "754XsRvh";
+            "file" = "better_client-11.2.0.jar";
+            "hash" = "sha512-74KcrOFNNOGMa04ik/9I84fusGFS3NR5+voefa3/rDHFsVBAfIskDfYeHntp5mSt3AzaTXgyHeRSm3f9sVOvkQ==";
+        };
+        _A0uB5i5V = {
+            "id" = "A0uB5i5V";
+            "file" = "better_client-11.2.1.jar";
+            "hash" = "sha512-qHZalhO1ihILjVuKMRYrI/RVDuM8IF0xaXHOjlos6WhJthF6Ebm2kzJlol44U2hICiHUrUfhnt/3MeEK/WXqPg==";
+        };
+        _WwvpkZIw = {
+            "id" = "WwvpkZIw";
+            "file" = "better_client-11.2.1.jar";
+            "hash" = "sha512-9JNTbdToWbZ2O+Zzn65/CwEZ2JFmJKE5+kgBWDtXN6EW1ak4a2soy2vyGiS1cwno3RID6Zmc66HcFclQmyAncA==";
+        };
     in {
         "Yxegxk7B" = _Yxegxk7B;
         "ocRgVzO9" = _ocRgVzO9;
@@ -1244,6 +1264,10 @@ let
         "dF3K7qVR" = _dF3K7qVR;
         "u2sBAcPy" = _u2sBAcPy;
         "q8HqHQ8t" = _q8HqHQ8t;
+        "SNX0ssDK" = _SNX0ssDK;
+        "754XsRvh" = _754XsRvh;
+        "A0uB5i5V" = _A0uB5i5V;
+        "WwvpkZIw" = _WwvpkZIw;
         "neoforge-1.21.1" = _j3igEgCO;
         "neoforge-1.21.5" = _3jEaf9Qp;
         "neoforge-1.21.6" = _WUd9qlUD;
@@ -1256,7 +1280,7 @@ let
         "neoforge-26.1.1" = _6r5vpbXI;
         "neoforge-26.1.2" = _6r5vpbXI;
         "neoforge-26.2" = _xnMPbpm6;
-        "neoforge-26.3" = _q8HqHQ8t;
+        "neoforge-26.3" = _WwvpkZIw;
         "fabric-1.21.1" = _DnYf9RqP;
         "fabric-1.21.5" = _aaKTz4ax;
         "fabric-1.21.6" = _aVc3lyUu;
@@ -1269,7 +1293,7 @@ let
         "fabric-26.1.1" = _gYsXrzSO;
         "fabric-26.1.2" = _gYsXrzSO;
         "fabric-26.2" = _SEvCKJ2i;
-        "fabric-26.3" = _u2sBAcPy;
+        "fabric-26.3" = _A0uB5i5V;
         "pkg-1.0.0+neoforge" = _Yxegxk7B;
         "pkg-1.0.0+fabric" = _ocRgVzO9;
         "pkg-1.0.1+neoforge" = _MKKNEind;
@@ -1475,7 +1499,11 @@ let
         "pkg-11.0.2+neoforge" = _dF3K7qVR;
         "pkg-11.1.0+fabric" = _u2sBAcPy;
         "pkg-11.1.0+neoforge" = _q8HqHQ8t;
-        "default" = _q8HqHQ8t;
+        "pkg-11.2.0+fabric" = _SNX0ssDK;
+        "pkg-11.2.0+neoforge" = _754XsRvh;
+        "pkg-11.2.1+fabric" = _A0uB5i5V;
+        "pkg-11.2.1+neoforge" = _WwvpkZIw;
+        "default" = _WwvpkZIw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-client-enc";

@@ -51,6 +51,11 @@ let
             "file" = "unraveling_spells-1.20.1-1.3.0b.jar";
             "hash" = "sha512-fp/ekTE+WpsiVfWmcnQ5bFjXo0ZuSPrPgtdvaIZ3z9vqbuMFlcxbAVVXuSXf2Z9IdkQzt7DIWDyP00aQnOFyew==";
         };
+        _H5tjttuC = {
+            "id" = "H5tjttuC";
+            "file" = "unraveling_spells-1.21.1-1.3.0b.jar";
+            "hash" = "sha512-FytAC/NMA00G0BdECiUtvp0AMgg/TPQbt7M2IhH8wV8AHsw61jW96IkLLn3RmM0sXcQD2qVs1+tiGdTYQ6xEkA==";
+        };
     in {
         "hvE6WOc8" = _hvE6WOc8;
         "RllHlbCR" = _RllHlbCR;
@@ -62,8 +67,9 @@ let
         "KFL0C2EL" = _KFL0C2EL;
         "C7qoUTkm" = _C7qoUTkm;
         "6oi9ycEl" = _6oi9ycEl;
+        "H5tjttuC" = _H5tjttuC;
         "forge-1.20.1" = _6oi9ycEl;
-        "neoforge-1.21.1" = _KFL0C2EL;
+        "neoforge-1.21.1" = _H5tjttuC;
         "pkg-1.0.1" = _hvE6WOc8;
         "pkg-1.1.0" = _RllHlbCR;
         "pkg-1.1.1" = _G23FGAhw;
@@ -72,8 +78,8 @@ let
         "pkg-1.2.0a" = _AGf1rv08;
         "pkg-1.2.0b" = _KFL0C2EL;
         "pkg-1.3.0a" = _C7qoUTkm;
-        "pkg-1.3.0b" = _6oi9ycEl;
-        "default" = _6oi9ycEl;
+        "pkg-1.3.0b" = _H5tjttuC;
+        "default" = _H5tjttuC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unraveling-the-spells";

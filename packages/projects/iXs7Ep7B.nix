@@ -51,6 +51,16 @@ let
             "file" = "solmaid-1.1.0-1.21.1.jar";
             "hash" = "sha512-Q4kKU/f22sDU9ARCnoN4BqX4LMThSfqD1Lxs1yTotLnFEHuXOfXN2SyY14dMp6Pz9f2N7orBizyzE63nq+OCqQ==";
         };
+        _oa22P5ZL = {
+            "id" = "oa22P5ZL";
+            "file" = "solmaid-1.1.1-1.20.1.jar";
+            "hash" = "sha512-m96gN+ZABB5TjNINhQ6AiqjX8k3Sa/WmZfbCWv9VoH+IspUMkaDu0KBo0XpZw+FDmTNIRszgy0Dn7h/utTY5zw==";
+        };
+        _5ckZXh72 = {
+            "id" = "5ckZXh72";
+            "file" = "solmaid-1.1.1-1.21.1.jar";
+            "hash" = "sha512-uVCG3v6jUdv1lEZDjw6Jv02y3nqFCNJw7j55OTD478H76ZYCMTNDN3jk79MRRhjDifHNaag4CmNFCWJfglXmQw==";
+        };
     in {
         "lmeKHRfk" = _lmeKHRfk;
         "uDOPy3JE" = _uDOPy3JE;
@@ -62,8 +72,10 @@ let
         "y8YF9LbX" = _y8YF9LbX;
         "6DOqpKW2" = _6DOqpKW2;
         "vsl7ajgr" = _vsl7ajgr;
-        "neoforge-1.21.1" = _vsl7ajgr;
-        "forge-1.20.1" = _6DOqpKW2;
+        "oa22P5ZL" = _oa22P5ZL;
+        "5ckZXh72" = _5ckZXh72;
+        "neoforge-1.21.1" = _5ckZXh72;
+        "forge-1.20.1" = _oa22P5ZL;
         "pkg-0.3.0-1.21.1" = _lmeKHRfk;
         "pkg-0.4.0-1.21.1" = _uDOPy3JE;
         "pkg-0.5.0-1.21.1" = _mLhcVbmr;
@@ -71,7 +83,8 @@ let
         "pkg-1.0.0" = _FLbw9WlY;
         "pkg-1.0.1" = _y8YF9LbX;
         "pkg-1.1.0" = _vsl7ajgr;
-        "default" = _vsl7ajgr;
+        "pkg-1.1.1" = _5ckZXh72;
+        "default" = _5ckZXh72;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spice-of-life-maid";

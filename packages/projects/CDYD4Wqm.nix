@@ -146,6 +146,16 @@ let
             "file" = "etreco-1.9.0-forge-1.16.5.jar";
             "hash" = "sha512-KhmqlxQhiOK3OlE0SLm8G2CBftil8cEIVVdzYUDGwi/t1CWqbmvZxeAwLpYhHBtlAtaI1aKs6qo2DESLPSqQhg==";
         };
+        _pJMF0sWO = {
+            "id" = "pJMF0sWO";
+            "file" = "etreco-1.9.1-neoforge-26.3.jar";
+            "hash" = "sha512-Da+Px7PRe5W95crbaNt0B0vp/+K+s8t2eGy0XAoqx0kg9jfhncUMyiOCgobusy0O9g3bQcokwlSNB5RUVNTGYA==";
+        };
+        _ixPMIxpB = {
+            "id" = "ixPMIxpB";
+            "file" = "etreco-1.9.1-forge-1.16.5.jar";
+            "hash" = "sha512-VZS/veAibj4rPqp5Et9IBkZ6IaMhkkDkjgFuxf0Uzne1+TdHd1d89JqVgaG6uW2F9p2jMuMhhA0Jy1e6ut+2lg==";
+        };
     in {
         "ArTu18NC" = _ArTu18NC;
         "WNGvmPEx" = _WNGvmPEx;
@@ -176,9 +186,11 @@ let
         "zaqUWOKJ" = _zaqUWOKJ;
         "FJAscpfW" = _FJAscpfW;
         "jb9kCByB" = _jb9kCByB;
-        "forge-1.16.5" = _jb9kCByB;
+        "pJMF0sWO" = _pJMF0sWO;
+        "ixPMIxpB" = _ixPMIxpB;
+        "forge-1.16.5" = _ixPMIxpB;
         "forge-1.20.1" = _ohT54ShO;
-        "neoforge-26.3" = _FJAscpfW;
+        "neoforge-26.3" = _pJMF0sWO;
         "pkg-1.8.1R" = _ArTu18NC;
         "pkg-1.8.2R" = _WNGvmPEx;
         "pkg-1.8.3B1" = _isBdVSYV;
@@ -205,7 +217,8 @@ let
         "pkg-1.8.75" = _I36XJbMb;
         "pkg-1.8.76" = _zaqUWOKJ;
         "pkg-1.9.0" = _jb9kCByB;
-        "default" = _jb9kCByB;
+        "pkg-1.9.1" = _ixPMIxpB;
+        "default" = _ixPMIxpB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "etr-economy";

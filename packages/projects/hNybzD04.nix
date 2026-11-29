@@ -76,6 +76,11 @@ let
             "file" = "railgun's_redstone_pack_1.2.5+26.1.zip";
             "hash" = "sha512-HjaAkYnd9uvAd8guNsMfn5aa+o0qVrUv8cofF8V3Y8T71+AQYmwyKb6Io7dGSMT6RgaU3fE8F8adQDUqYPcvFw==";
         };
+        _3WHR9PSp = {
+            "id" = "3WHR9PSp";
+            "file" = "railgun's_redstone_pack_1.2.7+26.3.zip";
+            "hash" = "sha512-VsX/DghnkLvutaZjY1U3AkBErTvauwm1C3TFSkBpEWKrohiTsx8t3JlYFlubVJiIlYsReg/7WtvGV2XQIRUP7w==";
+        };
     in {
         "oHWBXqx6" = _oHWBXqx6;
         "ifgPdykB" = _ifgPdykB;
@@ -92,6 +97,7 @@ let
         "chiknu0y" = _chiknu0y;
         "MOFUEynT" = _MOFUEynT;
         "AeHCr4m3" = _AeHCr4m3;
+        "3WHR9PSp" = _3WHR9PSp;
         "minecraft-1.19.4" = _tjiTKHcb;
         "minecraft-1.20" = _gucpwFdW;
         "minecraft-1.20.1" = _gucpwFdW;
@@ -112,6 +118,7 @@ let
         "minecraft-26.1" = _AeHCr4m3;
         "minecraft-26.1.1" = _AeHCr4m3;
         "minecraft-26.1.2" = _AeHCr4m3;
+        "minecraft-26.3" = _3WHR9PSp;
         "pkg-1.0.4" = _oHWBXqx6;
         "pkg-1.0.5" = _ifgPdykB;
         "pkg-1.0.6" = _6E6XCEcz;
@@ -126,7 +133,8 @@ let
         "pkg-1.2.2" = _chiknu0y;
         "pkg-1.2.4" = _MOFUEynT;
         "pkg-1.2.5" = _AeHCr4m3;
-        "default" = _AeHCr4m3;
+        "pkg-1.2.7" = _3WHR9PSp;
+        "default" = _3WHR9PSp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "railguns-redstone-pack";

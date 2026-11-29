@@ -1266,6 +1266,161 @@ let
             "file" = "Saros-Road-Signs-Fabric-1.21.11-4.24.jar";
             "hash" = "sha512-EtaaLYurlBPa1+1RveDLNkwEKvqTMxYqu6letHl2gVP1eOmTkT7mSzW6VnKSjYJ/UFZjDHqBYgDz1MExQPZ4HQ==";
         };
+        _POmUE1a7 = {
+            "id" = "POmUE1a7";
+            "file" = "Saros-Road-Signs-Forge-1.20.1-4.15.jar";
+            "hash" = "sha512-Uc4jqSRtuJvofys7IZ6T5rEWLOExk8F3LTYTgWZZOCTErSDWLoJckAUp3Ij7Ee4iqdVmDNJoft6Z69v0bKxROg==";
+        };
+        _Z23RbC0M = {
+            "id" = "Z23RbC0M";
+            "file" = "Saros-Road-Signs-Forge-1.20.1-4.16.jar";
+            "hash" = "sha512-BBkBAzDy58lZsfKB0NEpjUpwd2Iw1KdA6WeG4tXGzV0y052MTp+U3zTIrC9mkjtr5B2c4Y0FOYLyFYuDHSfuSw==";
+        };
+        _UEHspkKP = {
+            "id" = "UEHspkKP";
+            "file" = "Saros-Road-Signs-Fabric-1.20.1-4.15.jar";
+            "hash" = "sha512-BHKuxHX5Fd7D6l3NBrVdvZcWmgeORkZHcPzhV5fp7A7gpaHkg+oDTl89dsTJtiSSaLjg0in/s8B4DFh+oXmfig==";
+        };
+        _OEqskeV4 = {
+            "id" = "OEqskeV4";
+            "file" = "Saros-Road-Signs-Fabric-1.21.10-4.15.jar";
+            "hash" = "sha512-Gx5wfoWkwqHL3vb5zENzQMON+JCwfYdCSbf+KwDgEnExidMzUuUGKEW8RNeEe1By5qiEf3Cg3yecqOleWsBqmA==";
+        };
+        _wOzqbhFa = {
+            "id" = "wOzqbhFa";
+            "file" = "Saros-Road-Signs-Fabric-1.21.11-4.25.jar";
+            "hash" = "sha512-KohvFvGzo27Bk2YeP3qi8OhmOAzdnCTYH3yZFq9I5D5VbaZ2wTJe9Na7Ihygig7niVtVObnsZ+km7M72DsdGDg==";
+        };
+        _8MQts09n = {
+            "id" = "8MQts09n";
+            "file" = "Saros-Road-Signs-Fabric-26.1-4.15.jar";
+            "hash" = "sha512-ovnqEy8Z3hw/h6Lu9hpcbYk68O3RdvrlVKJLheuqAE2dkeXZpmnEFQhcE9Pt26RGMl6dL+D0oNyKvPAxrY8HEg==";
+        };
+        _53t67KQb = {
+            "id" = "53t67KQb";
+            "file" = "Saros-Road-Signs-Fabric-26.1.1-4.15.jar";
+            "hash" = "sha512-PwLDBfMBBC14+0Ic3NPBagDrWbgCgJCYLEh/6qEE0iPo1O1C+NHraHc4kVA34fKJWsTV5cjEBL11YmkbUBjv2w==";
+        };
+        _Fdo63Fhs = {
+            "id" = "Fdo63Fhs";
+            "file" = "Saros-Road-Signs-Fabric-26.1.2-4.17.jar";
+            "hash" = "sha512-XLyzcUd8JNxOaWlvY3cval0RXqCpa2XQwl1Tn8sgeVsdi/bdkEF060IlHJT3m8QAdcXBwGxm/N4ZnO9P1naXpQ==";
+        };
+        _Gfo0mxv9 = {
+            "id" = "Gfo0mxv9";
+            "file" = "Saros-Road-Signs-Fabric-26.2-4.20.jar";
+            "hash" = "sha512-nZXYcK3pFULNCslsfXdKSIkpwn3V7NPs35NQYjjGRFQvrWq1kidG6YAk4RrBvHAN4UY4zojoKzwMmv08B7yBWg==";
+        };
+        _rPLwd1Wn = {
+            "id" = "rPLwd1Wn";
+            "file" = "Saros-Road-Signs-Fabric-26.3-4.21.jar";
+            "hash" = "sha512-ff4ZA0U8HszrPZwFTLWLGRVS1glMDs/kTjK3Ol2DVSIiBMCcbi7St23MCZ7DqUO6XNRKuhEZ1+MDdw9B9Sfrag==";
+        };
+        _IsU5btJF = {
+            "id" = "IsU5btJF";
+            "file" = "Saros-Road-Signs-Forge-1.20.4-4.12.jar";
+            "hash" = "sha512-j3x0R8NNDa64ROXMfxZD0RacZziB66KkdI5G+q31cAtQAYAqqXG6GVuZutg25RySoEFK3MI3Xde7/3JOUgt0Yg==";
+        };
+        _BtgqkqYz = {
+            "id" = "BtgqkqYz";
+            "file" = "Saros-Road-Signs-Forge-1.20.6-4.12.jar";
+            "hash" = "sha512-v9Bw+qpYYL+BPS4CC6eYHPYkoltQ5oTn2wVM+D4pfdQF/BwCvruQUjpFtnHM/y5rqp9neaRghh8tZaa8OTsSxQ==";
+        };
+        _dYemSeLG = {
+            "id" = "dYemSeLG";
+            "file" = "Saros-Road-Signs-Forge-1.21.1-4.13.10.jar";
+            "hash" = "sha512-FkFRovNRNxtirJR55LGLWbZQFqTuZg+OHcfAQnRlNXGLXFzY3rhPXdnm8+X2V+0Vkdr92zx1k+LLTb+b3GfxVg==";
+        };
+        _ukvVKYvY = {
+            "id" = "ukvVKYvY";
+            "file" = "Saros-Road-Signs-Forge-1.21.10-4.14.jar";
+            "hash" = "sha512-Q6SKfSK9j12RUy81h7TLNWAiGvAd18dsc5GJQ/maQX6RotyU45cyLqoyCG7zW9eUULAU2lyvKyi7RIVB0pKrLA==";
+        };
+        _ON13QbMx = {
+            "id" = "ON13QbMx";
+            "file" = "Saros-Road-Signs-Forge-1.21.11-4.13.jar";
+            "hash" = "sha512-98Sq/IkVD9si8g4n3cZeoH/PU2dc2aA5XVD4Sy/v34IL+f4kS2lx1ZCjhgUqspkNr5qzkLhS7DqJ/aKV05ublg==";
+        };
+        _OGfqCAwr = {
+            "id" = "OGfqCAwr";
+            "file" = "Saros-Road-Signs-Forge-1.21.5-4.12.jar";
+            "hash" = "sha512-pXsv7SYGmuB7VpUcp7o7AAtSsDvVSmSk/nGHTG9a2fiV11X42OnyQbqlTPW4uVGwqVsNy9TFLZSE1ow+GDLsuw==";
+        };
+        _USwDc3dD = {
+            "id" = "USwDc3dD";
+            "file" = "Saros-Road-Signs-Forge-1.21.6-4.12.jar";
+            "hash" = "sha512-mp0DVHKz9vP8iVFcC1G7ZnpgrQm7hwZEl5VqYzvDWqdfYU82Wei7314mpapFLFw0pOXe36OjkqQFMzuwyeN9RQ==";
+        };
+        _4OlnpUbL = {
+            "id" = "4OlnpUbL";
+            "file" = "Saros-Road-Signs-Forge-1.21.7-4.12.jar";
+            "hash" = "sha512-sfdRblOCVacWJJA7ixpFDd6AZjTDm2dYXcmA/d4btJvwywwk97tW3xCXxSap55/VA/Zcmx1DS2ocj9Sa8/tvow==";
+        };
+        _IuNebReq = {
+            "id" = "IuNebReq";
+            "file" = "Saros-Road-Signs-Forge-1.21.8-4.12.jar";
+            "hash" = "sha512-CAJOP+sO2rigNYrV+U81J4ljBRAUOMbZbj3atnnjIODEcxIbMKKqjMqxW6A4XNH5G/Bw01cNv7adcXaXrMe39A==";
+        };
+        _s0hlalk9 = {
+            "id" = "s0hlalk9";
+            "file" = "Saros-Road-Signs-Forge-1.21.9-4.15.jar";
+            "hash" = "sha512-px6lO53CWdBEKSrgXz1vgp94tZQhw7usMfelYnTi8bwMDzTc+yiS6RpLh28JTW7GrT9YN8qseogXpP5MumvIlA==";
+        };
+        _nMZxGZ4H = {
+            "id" = "nMZxGZ4H";
+            "file" = "Saros-Road-Signs-Forge-26.1-4.6.9.jar";
+            "hash" = "sha512-6d2R8rf6JpOQ2vD4MHrucjE2mdY9XhIxCLexbyIb1cdpKD1Nq+fQ6m3KeXcAIcnS+q6r7JOoBuPXU5NswsT7PA==";
+        };
+        _XodaSDUS = {
+            "id" = "XodaSDUS";
+            "file" = "Saros-Road-Signs-Forge-26.1.1-4.6.9.jar";
+            "hash" = "sha512-6d2R8rf6JpOQ2vD4MHrucjE2mdY9XhIxCLexbyIb1cdpKD1Nq+fQ6m3KeXcAIcnS+q6r7JOoBuPXU5NswsT7PA==";
+        };
+        _4por94t9 = {
+            "id" = "4por94t9";
+            "file" = "Saros-Road-Signs-Forge-26.1.2-4.6.9.jar";
+            "hash" = "sha512-6d2R8rf6JpOQ2vD4MHrucjE2mdY9XhIxCLexbyIb1cdpKD1Nq+fQ6m3KeXcAIcnS+q6r7JOoBuPXU5NswsT7PA==";
+        };
+        _T3ADJDWm = {
+            "id" = "T3ADJDWm";
+            "file" = "Saros-Road-Signs-Forge-26.2-4.6.10.jar";
+            "hash" = "sha512-i2sCqiX5QHN3qD8+CyMYGon/jr8mCvuOzkpkF/ZvTuxWqlxuYRi+RsRs6GQZQo6zqPNeRW+jqEIVDH1ANrKxDQ==";
+        };
+        _bMEGHO1y = {
+            "id" = "bMEGHO1y";
+            "file" = "Saros-Road-Signs-Forge-26.3-4.22.jar";
+            "hash" = "sha512-E5L+3b3HdtO/g/mh1KajBCvknZlOI23+HtkJ5ojWOocQP7ERM2Qle3OkVgx1xyaAGhU9M/klbX5cdndZKs/JeQ==";
+        };
+        _px9tceAQ = {
+            "id" = "px9tceAQ";
+            "file" = "Saros-Road-Signs-NeoForge-1.21.1-4.14.11.jar";
+            "hash" = "sha512-+5X9WRl3BB+cv4PG8TF198myxdH62qGq/NySQtZpYYDapUBSvL9960zRZe+i8CkYstpbZXNRAAPOQOiee5avng==";
+        };
+        _pBF1fj2a = {
+            "id" = "pBF1fj2a";
+            "file" = "Saros-Road-Signs-NeoForge-26.1-4.13.jar";
+            "hash" = "sha512-j5fhnq7NN5x0gb54EbJGk0uM8x8g6q4jXflpj8ifnUS9GscP7u/cFY+e4zQrVwGBSfpEpHv0lCA1um3vD80UhQ==";
+        };
+        _KCp6T5Wm = {
+            "id" = "KCp6T5Wm";
+            "file" = "Saros-Road-Signs-NeoForge-26.1.1-4.7.8.jar";
+            "hash" = "sha512-bPxD4PxIzWlNlT1FnUQnLAM8rQzxZpiLUYwgGfGFruZBd3LUVEb2cfwaa4DSljcXAXysglCJ2B+eBu6se4367g==";
+        };
+        _8Vg0tvpu = {
+            "id" = "8Vg0tvpu";
+            "file" = "Saros-Road-Signs-NeoForge-26.1.2-4.7.8.jar";
+            "hash" = "sha512-onzUJ5gnOgMvETcFrskRW2Aq8EOIBxn0jzU8Q8gTcYmX7iVInyLZlgOSwxVoiBlu9a+/ZUpKGgq84xB5BlpmYw==";
+        };
+        _SP4cTzZp = {
+            "id" = "SP4cTzZp";
+            "file" = "Saros-Road-Signs-NeoForge-26.2-4.8.9.jar";
+            "hash" = "sha512-leQUrU/hUY943XU+oceIjZiX8PzYXQwQD7GsYmwl1I5vbl915dKHx/xQYVcX2F5nbR3c2nK5vSSDrN4/tl/uog==";
+        };
+        _ihEs12AX = {
+            "id" = "ihEs12AX";
+            "file" = "Saros-Road-Signs-NeoForge-26.3-4.21.jar";
+            "hash" = "sha512-BkE3/oFAaeYMYe7FiIvFkQ22Jm132mqZTH6bUEf5+p3Y4lDfYVH/3evJA1PtAXVJJPyvwZNvWwAi0s8JUXfZ5A==";
+        };
     in {
         "ZvFGXld5" = _ZvFGXld5;
         "1nd6NRlc" = _1nd6NRlc;
@@ -1520,47 +1675,78 @@ let
         "yFFRBMwD" = _yFFRBMwD;
         "vbDS2xK8" = _vbDS2xK8;
         "Fhtci6bS" = _Fhtci6bS;
+        "POmUE1a7" = _POmUE1a7;
+        "Z23RbC0M" = _Z23RbC0M;
+        "UEHspkKP" = _UEHspkKP;
+        "OEqskeV4" = _OEqskeV4;
+        "wOzqbhFa" = _wOzqbhFa;
+        "8MQts09n" = _8MQts09n;
+        "53t67KQb" = _53t67KQb;
+        "Fdo63Fhs" = _Fdo63Fhs;
+        "Gfo0mxv9" = _Gfo0mxv9;
+        "rPLwd1Wn" = _rPLwd1Wn;
+        "IsU5btJF" = _IsU5btJF;
+        "BtgqkqYz" = _BtgqkqYz;
+        "dYemSeLG" = _dYemSeLG;
+        "ukvVKYvY" = _ukvVKYvY;
+        "ON13QbMx" = _ON13QbMx;
+        "OGfqCAwr" = _OGfqCAwr;
+        "USwDc3dD" = _USwDc3dD;
+        "4OlnpUbL" = _4OlnpUbL;
+        "IuNebReq" = _IuNebReq;
+        "s0hlalk9" = _s0hlalk9;
+        "nMZxGZ4H" = _nMZxGZ4H;
+        "XodaSDUS" = _XodaSDUS;
+        "4por94t9" = _4por94t9;
+        "T3ADJDWm" = _T3ADJDWm;
+        "bMEGHO1y" = _bMEGHO1y;
+        "px9tceAQ" = _px9tceAQ;
+        "pBF1fj2a" = _pBF1fj2a;
+        "KCp6T5Wm" = _KCp6T5Wm;
+        "8Vg0tvpu" = _8Vg0tvpu;
+        "SP4cTzZp" = _SP4cTzZp;
+        "ihEs12AX" = _ihEs12AX;
         "forge-1.16.5" = _ZvFGXld5;
         "forge-1.18.2" = _1nd6NRlc;
         "forge-1.19.2" = _MxG0HgRX;
         "forge-1.19.4" = _SvhydcWS;
-        "forge-1.20.1" = _gD7T9d21;
-        "forge-1.20.4" = _bESREfJ1;
-        "forge-1.20.6" = _n9tdJWT7;
+        "forge-1.20.1" = _Z23RbC0M;
+        "forge-1.20.4" = _IsU5btJF;
+        "forge-1.20.6" = _BtgqkqYz;
         "forge-1.21" = _ncYpNP8S;
-        "forge-1.21.1" = _hDtHlATx;
+        "forge-1.21.1" = _dYemSeLG;
         "forge-1.21.3" = _Rw4BXqY8;
-        "forge-1.21.5" = _fIpTXhhC;
-        "forge-1.21.6" = _MdSmv1iP;
-        "forge-1.21.7" = _UORwpVLc;
-        "forge-1.21.8" = _is3EaqhW;
-        "forge-1.21.9" = _pJOaNQNC;
-        "forge-1.21.10" = _4vRSI6pu;
-        "forge-1.21.11" = _qpAA3Q6D;
-        "forge-26.1" = _trEghnN9;
-        "forge-26.1.1" = _KXTEz9IE;
-        "forge-26.1.2" = _a6NVJvL3;
-        "forge-26.2" = _nSwqE14W;
-        "forge-26.3" = _Dl7NT70G;
+        "forge-1.21.5" = _OGfqCAwr;
+        "forge-1.21.6" = _USwDc3dD;
+        "forge-1.21.7" = _4OlnpUbL;
+        "forge-1.21.8" = _IuNebReq;
+        "forge-1.21.9" = _s0hlalk9;
+        "forge-1.21.10" = _ukvVKYvY;
+        "forge-1.21.11" = _ON13QbMx;
+        "forge-26.1" = _nMZxGZ4H;
+        "forge-26.1.1" = _XodaSDUS;
+        "forge-26.1.2" = _4por94t9;
+        "forge-26.2" = _T3ADJDWm;
+        "forge-26.3" = _bMEGHO1y;
         "fabric-1.19.2" = _HgsryM7a;
-        "fabric-1.20.1" = _vbDS2xK8;
+        "fabric-1.20.1" = _UEHspkKP;
         "fabric-1.21.1" = _S5DKyqfZ;
-        "fabric-26.1" = _wW6CozRK;
-        "fabric-26.1.1" = _s9dE72Lk;
-        "fabric-26.1.2" = _1ny8Sqmx;
-        "fabric-1.21.11" = _Fhtci6bS;
-        "fabric-26.2" = _Ird7JBYq;
-        "fabric-1.21.10" = _yFFRBMwD;
-        "fabric-26.3" = _8mvJtEOG;
+        "fabric-26.1" = _8MQts09n;
+        "fabric-26.1.1" = _53t67KQb;
+        "fabric-26.1.2" = _Fdo63Fhs;
+        "fabric-1.21.11" = _wOzqbhFa;
+        "fabric-26.2" = _Gfo0mxv9;
+        "fabric-1.21.10" = _OEqskeV4;
+        "fabric-26.3" = _rPLwd1Wn;
         "quilt-1.19.2" = _HgsryM7a;
         "quilt-1.20.1" = _MD6ahJhg;
-        "neoforge-1.21.1" = _TjOoASKc;
-        "neoforge-26.1" = _ahNBwIC4;
-        "neoforge-1.20.1" = _gD7T9d21;
-        "neoforge-26.1.1" = _Kh2zjLUp;
-        "neoforge-26.1.2" = _TMhup784;
-        "neoforge-26.2" = _V3YMmFhR;
-        "neoforge-26.3" = _KuOqxNX2;
+        "neoforge-1.21.1" = _px9tceAQ;
+        "neoforge-26.1" = _pBF1fj2a;
+        "neoforge-1.20.1" = _Z23RbC0M;
+        "neoforge-26.1.1" = _KCp6T5Wm;
+        "neoforge-26.1.2" = _8Vg0tvpu;
+        "neoforge-26.2" = _SP4cTzZp;
+        "neoforge-26.3" = _ihEs12AX;
         "pkg-3.2" = _kWtdogzQ;
         "pkg-1.4" = _HgsryM7a;
         "pkg-1.3" = _MD6ahJhg;
@@ -1581,14 +1767,14 @@ let
         "pkg-4.8-neoforge-1.21.1" = _3bXqfQ0O;
         "pkg-4.10" = _hifQNabQ;
         "pkg-4.9-neoforge" = _TMKUrXw3;
-        "pkg-4.12" = _Rw4BXqY8;
+        "pkg-4.12" = _IuNebReq;
         "pkg-4.11" = _is3EaqhW;
         "pkg-4.6.1" = _peg8rd4E;
         "pkg-4.6.2" = _Ey4RI5FQ;
         "pkg-4.9" = _5mOXpTmN;
-        "pkg-4.13" = _tr3F6OQp;
+        "pkg-4.13" = _pBF1fj2a;
         "pkg-4.6.3" = _4yBQfjHm;
-        "pkg-4.16" = _1ny8Sqmx;
+        "pkg-4.16" = _Z23RbC0M;
         "pkg-4.6.4" = _9mlAvc6E;
         "pkg-4.14.1" = _TamvVquo;
         "pkg-4.8.1" = _ULdwpf9U;
@@ -1603,8 +1789,8 @@ let
         "pkg-4.8.2" = _qIEL3Up2;
         "pkg-4.13.3" = _SRA6JG3W;
         "pkg-4.14.3" = _iB1jLJTN;
-        "pkg-4.17" = _AP9UCHgv;
-        "pkg-4.15" = _OGAqeSFS;
+        "pkg-4.17" = _Fdo63Fhs;
+        "pkg-4.15" = _s0hlalk9;
         "pkg-4.18" = _TjRF7Eun;
         "pkg-4.7.3" = _VdM6foOx;
         "pkg-4.8.4" = _cRXpWPXG;
@@ -1621,17 +1807,17 @@ let
         "pkg-4.6.8" = _a6NVJvL3;
         "pkg-4.13.7" = _8KYhMJw5;
         "pkg-4.14.7" = _ujO6OAYY;
-        "pkg-4.20" = _8mvJtEOG;
+        "pkg-4.20" = _Gfo0mxv9;
         "pkg-4.7.5" = _XIzawV5E;
-        "pkg-4.14" = _vbDS2xK8;
-        "pkg-4.21" = _S5DKyqfZ;
+        "pkg-4.14" = _ukvVKYvY;
+        "pkg-4.21" = _ihEs12AX;
         "pkg-4.13.8" = _Uai1h8Gt;
-        "pkg-4.6.9" = _nSwqE14W;
+        "pkg-4.6.9" = _4por94t9;
         "pkg-4.14.8" = _wlrZ1arz;
         "pkg-4.7.6" = _UgFPuGPY;
         "pkg-4.8.7" = _8JczdEsL;
         "pkg-4.14.9" = _PSbCvqMZ;
-        "pkg-4.22" = _niePJ6pg;
+        "pkg-4.22" = _bMEGHO1y;
         "pkg-4.13.9" = _hDtHlATx;
         "pkg-4.14.10" = _TjOoASKc;
         "pkg-4.7.7" = _TMhup784;
@@ -1639,7 +1825,14 @@ let
         "pkg-4.21-forge-26.3" = _Dl7NT70G;
         "pkg-4.23" = _iV9bJu6k;
         "pkg-4.24" = _Fhtci6bS;
-        "default" = _Fhtci6bS;
+        "pkg-4.15-forge-1.20.1" = _POmUE1a7;
+        "pkg-4.25" = _wOzqbhFa;
+        "pkg-4.13.10" = _dYemSeLG;
+        "pkg-4.6.10" = _T3ADJDWm;
+        "pkg-4.14.11" = _px9tceAQ;
+        "pkg-4.7.8" = _8Vg0tvpu;
+        "pkg-4.8.9" = _SP4cTzZp;
+        "default" = _ihEs12AX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-road-signs";

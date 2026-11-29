@@ -376,6 +376,16 @@ let
             "file" = "forcemaster_rpg-fabric-3.2.0+1.21.1.jar";
             "hash" = "sha512-fdCD0Y9lpZgnQLgjJH4kRfSXPKc2vOiwCwOa9A5E2kvc+20XMWUkuI7hzHtWh5CEyXFYSepDhSACJDgleeef8A==";
         };
+        _4D3AhrOL = {
+            "id" = "4D3AhrOL";
+            "file" = "forcemaster_rpg-neoforge-3.2.1+1.21.1.jar";
+            "hash" = "sha512-ZkdzRCmN1tyLHX4/ilamvOLARYLLW31NUhPHOD9AjYmn9KhnemyMKp0xxyOoVnM6i3TdSJXTRlEGrMpGz28KRQ==";
+        };
+        _u4BoKflr = {
+            "id" = "u4BoKflr";
+            "file" = "forcemaster_rpg-fabric-3.2.1+1.21.1.jar";
+            "hash" = "sha512-Jp7h2OKX5sJ+hBs/vnwpRnnTbrvzwoknt1P60wk4JNREc36Qs3mWWVJ9t9v4aiH44kPU3wehL2Ooddwq+3/Lvg==";
+        };
     in {
         "gtmt4nxC" = _gtmt4nxC;
         "ykMKn30A" = _ykMKn30A;
@@ -452,10 +462,12 @@ let
         "SWxqPwyk" = _SWxqPwyk;
         "fyug07lZ" = _fyug07lZ;
         "eyLNRJ4W" = _eyLNRJ4W;
+        "4D3AhrOL" = _4D3AhrOL;
+        "u4BoKflr" = _u4BoKflr;
         "fabric-1.20.1" = _SWxqPwyk;
         "fabric-1.21" = _9cktt524;
-        "fabric-1.21.1" = _eyLNRJ4W;
-        "neoforge-1.21.1" = _fyug07lZ;
+        "fabric-1.21.1" = _u4BoKflr;
+        "neoforge-1.21.1" = _4D3AhrOL;
         "neoforge-1.20.1" = _ZWiNcffz;
         "forge-1.20.1" = _ZWiNcffz;
         "pkg-1.0.0" = _gtmt4nxC;
@@ -533,7 +545,9 @@ let
         "pkg-3.1.2+1.20.1-fabric" = _SWxqPwyk;
         "pkg-3.2.0+1.21.1-neoforge" = _fyug07lZ;
         "pkg-3.2.0+1.21.1-fabric" = _eyLNRJ4W;
-        "default" = _eyLNRJ4W;
+        "pkg-3.2.1+1.21.1-neoforge" = _4D3AhrOL;
+        "pkg-3.2.1+1.21.1-fabric" = _u4BoKflr;
+        "default" = _u4BoKflr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forcemaster-rpg-class";

@@ -131,6 +131,11 @@ let
             "file" = "MoreVanillaLib-21.1.4.jar";
             "hash" = "sha512-ATBLjVKpHmQCPIUVMELK+FmS61JcPbu/6mYfUUM2I4eioT3KsAuCPMU9p02uteleWaG3S1dPbtPxa61rUWVHWQ==";
         };
+        _ovPNc0O3 = {
+            "id" = "ovPNc0O3";
+            "file" = "MoreVanillaLib-26.1.0.jar";
+            "hash" = "sha512-bTJIpIBKdqtGkQnhqgm2BLYtWh44UgRCpLrq+IPlj+BEghiFomyf0x028rFe+Gox4KIJG2lUdGDWbHcmqgh9Xg==";
+        };
     in {
         "QDDV3YoM" = _QDDV3YoM;
         "NqsXE09U" = _NqsXE09U;
@@ -158,6 +163,7 @@ let
         "zfp98FUp" = _zfp98FUp;
         "EUuPKAZ7" = _EUuPKAZ7;
         "omY8QNbP" = _omY8QNbP;
+        "ovPNc0O3" = _ovPNc0O3;
         "forge-1.17.1" = _sPuO70T3;
         "forge-1.18.1" = _byFMk9zA;
         "forge-1.18.2" = _qUj4sutX;
@@ -171,6 +177,7 @@ let
         "forge-1.16.5" = _aUIKAmsY;
         "neoforge-1.20.1" = _S5qO1mTQ;
         "neoforge-1.21.1" = _omY8QNbP;
+        "neoforge-26.1.2" = _ovPNc0O3;
         "pkg-1.17.1-2.0.2" = _QDDV3YoM;
         "pkg-1.17.1-2.0.3" = _NqsXE09U;
         "pkg-1.17.1-2.0.4" = _vJMCQU3f;
@@ -197,7 +204,8 @@ let
         "pkg-21.1.2" = _zfp98FUp;
         "pkg-21.1.3" = _EUuPKAZ7;
         "pkg-21.1.4" = _omY8QNbP;
-        "default" = _omY8QNbP;
+        "pkg-26.1.0" = _ovPNc0O3;
+        "default" = _ovPNc0O3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "morevanillalib";

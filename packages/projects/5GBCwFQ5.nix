@@ -266,6 +266,26 @@ let
             "file" = "taczfixes-3.1.4-forge.jar";
             "hash" = "sha512-Fwa8WCIAnEi/qWdM54l7Es9NWmqBfR/xN1PIP3CTIYjMIzTimWxFLDUIrVmVYgab1yED9GG2vlhqj9Jibl8JPQ==";
         };
+        _5eRxCEqc = {
+            "id" = "5eRxCEqc";
+            "file" = "taczfixes-3.1.5-neoforge.jar";
+            "hash" = "sha512-If72cpd+5bPlub5rWy76WyuX8s3qFj2rMLdInGLO8hQ12CEqtb8rh+CTcr44EqDTBHt/Ebds75OORyxBfH640g==";
+        };
+        _Scq4voSe = {
+            "id" = "Scq4voSe";
+            "file" = "taczfixes-3.1.5-forge.jar";
+            "hash" = "sha512-tYgfUbQCo3xsnaL5Cmeh0m0AEiJXbHgF2TdB38673UOaa/av2cCsbkFnKQ7YOEJfgACeVBzuvKMoBlXfJAOG2w==";
+        };
+        _HBM5XCcM = {
+            "id" = "HBM5XCcM";
+            "file" = "taczfixes-3.1.6-neoforge.jar";
+            "hash" = "sha512-WQugDsaB8UqVkBz4iOCLHdSEtHXH9b6S5ulsZuB+S/DoAtEzVCdYDpjqWvJkYjMrQBe4125XGIVYNOZucwJ9Uw==";
+        };
+        _pXdpIqqS = {
+            "id" = "pXdpIqqS";
+            "file" = "taczfixes-3.1.6-forge.jar";
+            "hash" = "sha512-tjuYAdSOG8mB9jrsIlWzeLXFdgZuNLOcTiVSZrt8typ7Vv4mGHtYxk+BkJfG/iDhHnnzY/Y0SdrnlgjCYGyAqA==";
+        };
     in {
         "BtrXWP7P" = _BtrXWP7P;
         "ec42WyS6" = _ec42WyS6;
@@ -320,8 +340,12 @@ let
         "aZPny9z9" = _aZPny9z9;
         "L8nkJ7FZ" = _L8nkJ7FZ;
         "VFqCv6lm" = _VFqCv6lm;
-        "forge-1.20.1" = _VFqCv6lm;
-        "neoforge-1.21.1" = _L8nkJ7FZ;
+        "5eRxCEqc" = _5eRxCEqc;
+        "Scq4voSe" = _Scq4voSe;
+        "HBM5XCcM" = _HBM5XCcM;
+        "pXdpIqqS" = _pXdpIqqS;
+        "forge-1.20.1" = _pXdpIqqS;
+        "neoforge-1.21.1" = _HBM5XCcM;
         "pkg-2.0.0" = _BtrXWP7P;
         "pkg-1.9.6" = _ec42WyS6;
         "pkg-2.0.0.2" = _B78oudu8;
@@ -370,7 +394,9 @@ let
         "pkg-3.1.4-release" = _yUPkxagp;
         "pkg-3.1.4-hotfix2" = _aZPny9z9;
         "pkg-3.1.4-hotfix3" = _VFqCv6lm;
-        "default" = _VFqCv6lm;
+        "pkg-3.1.5-hotfix1" = _Scq4voSe;
+        "pkg-3.1.6-release" = _pXdpIqqS;
+        "default" = _pXdpIqqS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-fixes";

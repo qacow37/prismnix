@@ -131,6 +131,26 @@ let
             "file" = "assortedworld-neoforge-26.3-11.0.2.jar";
             "hash" = "sha512-QC3f1IexYhql2jOgNokvLy98SbgfjOqz2GSXrU43Uf0YvMWhWZRfVMBu+e8gz77LZloUrdGwEpaNq1coaruJUA==";
         };
+        _bm6PkG1Z = {
+            "id" = "bm6PkG1Z";
+            "file" = "assortedworld-neoforge-26.3-11.1.0.jar";
+            "hash" = "sha512-R/Kg91MRwT1sQuS+X7U7m0mBwbU3yBHL/LvA43CucuSOk7lMuyTRYkU5mvk4ouIZcP8mhCIzODEZAfWgYi7Zeg==";
+        };
+        _9IkGTaAu = {
+            "id" = "9IkGTaAu";
+            "file" = "assortedworld-fabric-26.3-11.1.0.jar";
+            "hash" = "sha512-3zy4a1m/mV8x24t8GWpZuLFjcbCbNloS/p2TMosymUt+xpiumWG6X2vt6NChN0gpe2V4poWVWnRSRBgUBRrOrQ==";
+        };
+        _HkViGsH1 = {
+            "id" = "HkViGsH1";
+            "file" = "assortedworld-neoforge-1.21.1-21.1.1.0.jar";
+            "hash" = "sha512-L0PjWCozeEthE/A4HpRMKA7Hd4hnpli9IYqdn1Zkv3o+y83Rahtfokh/PXwW2WNJKLedYiE0JYgf5cbtPw4a/A==";
+        };
+        _DSXX1eZz = {
+            "id" = "DSXX1eZz";
+            "file" = "assortedworld-fabric-1.21.1-21.1.1.0.jar";
+            "hash" = "sha512-8XkpplgBy3+jPSoNpSY9KmBjiKpx+pdJsD97WnsnwyppsmG8aLYHZ56OISzKZAZ5UFaozspB0yyMEmEtMQnS7w==";
+        };
     in {
         "jWK8N02V" = _jWK8N02V;
         "ysEtfPLB" = _ysEtfPLB;
@@ -158,6 +178,10 @@ let
         "WrpdM0BF" = _WrpdM0BF;
         "vI5stFNQ" = _vI5stFNQ;
         "qYJZeehK" = _qYJZeehK;
+        "bm6PkG1Z" = _bm6PkG1Z;
+        "9IkGTaAu" = _9IkGTaAu;
+        "HkViGsH1" = _HkViGsH1;
+        "DSXX1eZz" = _DSXX1eZz;
         "forge-1.18.2" = _jWK8N02V;
         "forge-1.19.2" = _ysEtfPLB;
         "forge-1.19.3" = _wIhFgMO6;
@@ -167,11 +191,11 @@ let
         "fabric-1.19.4" = _n6TBDg5s;
         "fabric-1.20.1" = _ezDwYWQr;
         "fabric-26.2" = _5a5AEZXO;
-        "fabric-26.3" = _vI5stFNQ;
-        "fabric-1.21.1" = _WrpdM0BF;
+        "fabric-26.3" = _9IkGTaAu;
+        "fabric-1.21.1" = _DSXX1eZz;
         "neoforge-26.2" = _CiQYPv5C;
-        "neoforge-26.3" = _qYJZeehK;
-        "neoforge-1.21.1" = _aYPdioo8;
+        "neoforge-26.3" = _bm6PkG1Z;
+        "neoforge-1.21.1" = _HkViGsH1;
         "pkg-1.18.2-3.0.1" = _jWK8N02V;
         "pkg-1.19.2-4.1.0" = _ysEtfPLB;
         "pkg-1.19.3-5.0.0" = _NjiBpvbT;
@@ -195,7 +219,11 @@ let
         "pkg-21.1.0.0+fabric" = _WrpdM0BF;
         "pkg-11.0.2+fabric" = _vI5stFNQ;
         "pkg-11.0.2+neoforge" = _qYJZeehK;
-        "default" = _qYJZeehK;
+        "pkg-11.1.0+neoforge" = _bm6PkG1Z;
+        "pkg-11.1.0+fabric" = _9IkGTaAu;
+        "pkg-21.1.1.0+neoforge" = _HkViGsH1;
+        "pkg-21.1.1.0+fabric" = _DSXX1eZz;
+        "default" = _DSXX1eZz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "assorted-world";

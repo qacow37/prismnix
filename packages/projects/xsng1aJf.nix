@@ -1611,6 +1611,36 @@ let
             "file" = "Big Globe-6.5.0-MC26.3.jar";
             "hash" = "sha512-d5G5HZYWXTHZDLtl0hj1oedCcNW5qP495EHxxFFDW0/6DsgvktF+FYmovX+S155haailqKAVTTpKld9rSlxAqQ==";
         };
+        _HL3xGked = {
+            "id" = "HL3xGked";
+            "file" = "Big Globe-6.5.1-MC26.1.2.jar";
+            "hash" = "sha512-7b6lQRGZtbcezOox9GROhqL+td5U9LD4W4ZDl7vG/lcKrqDMZcRBEeZbqCCg4/f501fyMM5+6ig9iJFlSBENgw==";
+        };
+        _ogjuMsEC = {
+            "id" = "ogjuMsEC";
+            "file" = "Big Globe-6.5.1-MC26.2.jar";
+            "hash" = "sha512-1MshrFUZH6fmkZtjwCaOaUOSB415LFiaH7f+i4KIenBhSQY99t7nAyJL5/Ogmu0KaFDTH8m4fVViFO1xHedAbg==";
+        };
+        _OJBZztMl = {
+            "id" = "OJBZztMl";
+            "file" = "Big Globe-6.5.1-MC26.3.jar";
+            "hash" = "sha512-94qXp6gyrN0vcJknPeN+0cIAWLpk0Eqn5QG+iGxiSKJVypYFfKplhg0C7MRjQdMcY11Arzo51sgBRV9LMfFGzA==";
+        };
+        _QfQd1jAn = {
+            "id" = "QfQd1jAn";
+            "file" = "Big Globe-6.5.2-MC26.1.2.jar";
+            "hash" = "sha512-/Ptn/3KiLsIgtApRfVfzBox6EBxQncJK2SrlnIBOaD84dkIZouOzMmEk1dej5XbBA+Fc0pDhNwSl0/WICMxxTw==";
+        };
+        _sjZPa2gX = {
+            "id" = "sjZPa2gX";
+            "file" = "Big Globe-6.5.2-MC26.2.jar";
+            "hash" = "sha512-8RwHhiFzBMctMPg3APUSTiwIplxXoNsFUeQwPjyIo2SuS3rfLlcq7A4fRwiTSxJUz+uD0QIAzclMU/Dy3yMxZw==";
+        };
+        _KTABVkrj = {
+            "id" = "KTABVkrj";
+            "file" = "Big Globe-6.5.2-MC26.3.jar";
+            "hash" = "sha512-evd5ch51ETVBCh8OSF8iqPSi9e979IVBPQH26kLCzspMVQNIXm5d1sk5wAVAS0U9s1Hrge8P8MXKe/Mvp08w3Q==";
+        };
     in {
         "lrpDRikk" = _lrpDRikk;
         "vGVBgXDQ" = _vGVBgXDQ;
@@ -1934,6 +1964,12 @@ let
         "UPZES5vc" = _UPZES5vc;
         "BqtaSwID" = _BqtaSwID;
         "18EEwx9v" = _18EEwx9v;
+        "HL3xGked" = _HL3xGked;
+        "ogjuMsEC" = _ogjuMsEC;
+        "OJBZztMl" = _OJBZztMl;
+        "QfQd1jAn" = _QfQd1jAn;
+        "sjZPa2gX" = _sjZPa2gX;
+        "KTABVkrj" = _KTABVkrj;
         "fabric-1.19.2" = _vz2atooR;
         "fabric-1.19.4" = _HNRTFBtq;
         "fabric-1.20" = _PHDI0Kvp;
@@ -1955,11 +1991,11 @@ let
         "fabric-1.21.9" = _5Vhnai39;
         "fabric-1.21.10" = _5Vhnai39;
         "fabric-1.21.11" = _p8duBO44;
-        "fabric-26.1" = _UPZES5vc;
-        "fabric-26.1.1" = _UPZES5vc;
-        "fabric-26.1.2" = _UPZES5vc;
-        "fabric-26.2" = _BqtaSwID;
-        "fabric-26.3" = _18EEwx9v;
+        "fabric-26.1" = _QfQd1jAn;
+        "fabric-26.1.1" = _QfQd1jAn;
+        "fabric-26.1.2" = _QfQd1jAn;
+        "fabric-26.2" = _sjZPa2gX;
+        "fabric-26.3" = _KTABVkrj;
         "pkg-3.0.4" = _lrpDRikk;
         "pkg-3.1.0" = _vGVBgXDQ;
         "pkg-3.1.1" = _C3TyNVRW;
@@ -2037,7 +2073,9 @@ let
         "pkg-6.3.0" = _CIJnUnPT;
         "pkg-6.4.0" = _PHrHD2D4;
         "pkg-6.5.0" = _18EEwx9v;
-        "default" = _18EEwx9v;
+        "pkg-6.5.1" = _OJBZztMl;
+        "pkg-6.5.2" = _KTABVkrj;
+        "default" = _KTABVkrj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "big-globe";

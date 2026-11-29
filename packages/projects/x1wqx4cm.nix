@@ -261,6 +261,11 @@ let
             "file" = "InfuseSMP-2.4.5-beta21.jar";
             "hash" = "sha512-wbVZGj2a7zq+qCroDEsasyGb/RnB7oHziT82tGmMNANLiMqAWmYPm+pMa3FPnGlc+hgu2/cDxKhS65gNXFh6oA==";
         };
+        _1Svtbg29 = {
+            "id" = "1Svtbg29";
+            "file" = "InfuseSMP-2.4.5-beta22.jar";
+            "hash" = "sha512-9OPxTxTlCGfWrFxE20HIgqaFlscmMzgzJIKk0uabqmzQ0p6cHzv/Py7NviHlPiQODws762fZH20lcDTtxlgZZw==";
+        };
     in {
         "IgJYgW0r" = _IgJYgW0r;
         "qXu3cY8x" = _qXu3cY8x;
@@ -314,6 +319,7 @@ let
         "EoBu9ziF" = _EoBu9ziF;
         "r17BqQmQ" = _r17BqQmQ;
         "oeXpOwSY" = _oeXpOwSY;
+        "1Svtbg29" = _1Svtbg29;
         "paper-1.21" = _DbWHs7O2;
         "paper-1.21.1" = _DbWHs7O2;
         "paper-1.21.2" = _DbWHs7O2;
@@ -325,11 +331,11 @@ let
         "paper-1.21.8" = _1TOlA44I;
         "paper-1.21.9" = _1TOlA44I;
         "paper-1.21.10" = _1TOlA44I;
-        "paper-1.21.11" = _oeXpOwSY;
-        "paper-26.1" = _oeXpOwSY;
-        "paper-26.1.1" = _oeXpOwSY;
-        "paper-26.1.2" = _oeXpOwSY;
-        "paper-26.2" = _oeXpOwSY;
+        "paper-1.21.11" = _1Svtbg29;
+        "paper-26.1" = _1Svtbg29;
+        "paper-26.1.1" = _1Svtbg29;
+        "paper-26.1.2" = _1Svtbg29;
+        "paper-26.2" = _1Svtbg29;
         "purpur-1.21" = _DbWHs7O2;
         "purpur-1.21.1" = _DbWHs7O2;
         "purpur-1.21.2" = _DbWHs7O2;
@@ -341,11 +347,11 @@ let
         "purpur-1.21.8" = _1TOlA44I;
         "purpur-1.21.9" = _1TOlA44I;
         "purpur-1.21.10" = _1TOlA44I;
-        "purpur-1.21.11" = _oeXpOwSY;
-        "purpur-26.1" = _oeXpOwSY;
-        "purpur-26.1.1" = _oeXpOwSY;
-        "purpur-26.1.2" = _oeXpOwSY;
-        "purpur-26.2" = _oeXpOwSY;
+        "purpur-1.21.11" = _1Svtbg29;
+        "purpur-26.1" = _1Svtbg29;
+        "purpur-26.1.1" = _1Svtbg29;
+        "purpur-26.1.2" = _1Svtbg29;
+        "purpur-26.2" = _1Svtbg29;
         "pkg-1.2.6" = _IgJYgW0r;
         "pkg-1.3.0" = _qXu3cY8x;
         "pkg-1.4.0" = _oGpuR3b7;
@@ -391,7 +397,8 @@ let
         "pkg-2.4.5-beta19" = _EoBu9ziF;
         "pkg-2.4.5-beta20" = _r17BqQmQ;
         "pkg-2.4.5-beta21" = _oeXpOwSY;
-        "default" = _oeXpOwSY;
+        "pkg-2.4.5-beta22" = _1Svtbg29;
+        "default" = _1Svtbg29;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "infusesmp";

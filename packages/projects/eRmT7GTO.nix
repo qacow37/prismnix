@@ -46,6 +46,11 @@ let
             "file" = "FlashLight-NeoForge-1.0.jar";
             "hash" = "sha512-zEVcIrL1BHIRZet1l0luOUavjz5JYYN8VdBY/Hu+umZ5JuZQUTft90W89HGjyCR58ZINXdGwxjiZ14R19UDkMw==";
         };
+        _9PEtcqrK = {
+            "id" = "9PEtcqrK";
+            "file" = "FlashLight-Fabric-1.16.5-1.1-mc1.16.5.jar";
+            "hash" = "sha512-srQAveLZ54mKzs6BXA7sY+comFZhzjgamlsHLTfd2t0Zod0HsU07qFtMLvlw+zdQd+miU2RPbItg9f6/wRnxKg==";
+        };
     in {
         "8lO6XSsY" = _8lO6XSsY;
         "jwGZzRlt" = _jwGZzRlt;
@@ -56,6 +61,7 @@ let
         "2xFnS1qO" = _2xFnS1qO;
         "5tQZG85U" = _5tQZG85U;
         "KQYDBrtK" = _KQYDBrtK;
+        "9PEtcqrK" = _9PEtcqrK;
         "forge-1.20.1" = _5tQZG85U;
         "forge-1.20.2" = _5tQZG85U;
         "forge-1.20.3" = _5tQZG85U;
@@ -68,6 +74,10 @@ let
         "fabric-1.20.4" = _2xFnS1qO;
         "fabric-1.20.5" = _2xFnS1qO;
         "fabric-1.20.6" = _2xFnS1qO;
+        "fabric-1.16.5" = _9PEtcqrK;
+        "fabric-1.16.4" = _9PEtcqrK;
+        "fabric-1.16.3" = _9PEtcqrK;
+        "fabric-1.16.2" = _9PEtcqrK;
         "neoforge-1.21.1" = _KQYDBrtK;
         "pkg-1.0.2" = _8lO6XSsY;
         "pkg-1.0.3-Beta" = _jwGZzRlt;
@@ -75,7 +85,8 @@ let
         "pkg-1.0.4-BetaTest" = _n6PwTkIK;
         "pkg-1.0.5-BetaTest" = _r5jTkcVv;
         "pkg-1.0" = _KQYDBrtK;
-        "default" = _KQYDBrtK;
+        "pkg-1.1-mc1.16.5" = _9PEtcqrK;
+        "default" = _9PEtcqrK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flashlight-mod";

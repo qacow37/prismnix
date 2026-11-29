@@ -221,6 +221,21 @@ let
             "file" = "moreenchantments-1.6.jar";
             "hash" = "sha512-ZKAv6QLlzTu5qbklZnT1/pVSO3HlsmGKr72r0cqibE/Pj5oBx0G7TsH0N0JoXd7Wc8EPKTlhf7rg+iH5andH4A==";
         };
+        _l6UuWLUt = {
+            "id" = "l6UuWLUt";
+            "file" = "More Enchants 1.7.zip";
+            "hash" = "sha512-XfKRDFkSdhSXtagttvmmjg1YsEQKIIYf0ZtU76cOBUPpW1ROnnzmNmZTPsrNtMDzR74MHxS3PAcu+vg+wfZULw==";
+        };
+        _kaW3vNPI = {
+            "id" = "kaW3vNPI";
+            "file" = "moreenchantments-1.7.jar";
+            "hash" = "sha512-v9cWa1jY0oYvk4PXrwdnlrkGpWYvjGyL600O2nHbdsaV0Pj+i8EQ5mTGUAFO3IhSgro0UHTYdJKAjDvDeLtXWQ==";
+        };
+        _VPJXclAg = {
+            "id" = "VPJXclAg";
+            "file" = "moreenchantments-1.7.jar";
+            "hash" = "sha512-EJIOsMBPehKQQMa7fK1Lr1lmUYSaZFmQAGxNaESIyfCbth/wADx7oYIE/Ea8LbycSMPqNYwf4TWppzPIZmDxWg==";
+        };
     in {
         "JnK6bN3A" = _JnK6bN3A;
         "xBCxhk4U" = _xBCxhk4U;
@@ -266,6 +281,9 @@ let
         "qROPbeDe" = _qROPbeDe;
         "4DuDK1kr" = _4DuDK1kr;
         "6d9kdAsM" = _6d9kdAsM;
+        "l6UuWLUt" = _l6UuWLUt;
+        "kaW3vNPI" = _kaW3vNPI;
+        "VPJXclAg" = _VPJXclAg;
         "datapack-1.21" = _8LJdtZKq;
         "datapack-1.21.1" = _8LJdtZKq;
         "datapack-1.21.2" = _DPSx0EER;
@@ -282,7 +300,7 @@ let
         "datapack-26.1.1" = _zrlmIQTL;
         "datapack-26.1.2" = _zrlmIQTL;
         "datapack-26.2" = _zrlmIQTL;
-        "datapack-26.3" = _qROPbeDe;
+        "datapack-26.3" = _l6UuWLUt;
         "fabric-1.21" = _xkPh2NKR;
         "fabric-1.21.1" = _xkPh2NKR;
         "fabric-1.21.2" = _UyZvMK06;
@@ -299,7 +317,7 @@ let
         "fabric-26.1.1" = _zkZHvjqU;
         "fabric-26.1.2" = _zkZHvjqU;
         "fabric-26.2" = _zkZHvjqU;
-        "fabric-26.3" = _4DuDK1kr;
+        "fabric-26.3" = _kaW3vNPI;
         "forge-1.21" = _xkPh2NKR;
         "forge-1.21.1" = _xkPh2NKR;
         "forge-1.21.2" = _UyZvMK06;
@@ -316,7 +334,7 @@ let
         "forge-26.1.1" = _euADRaBO;
         "forge-26.1.2" = _euADRaBO;
         "forge-26.2" = _euADRaBO;
-        "forge-26.3" = _6d9kdAsM;
+        "forge-26.3" = _VPJXclAg;
         "neoforge-1.21" = _xkPh2NKR;
         "neoforge-1.21.1" = _xkPh2NKR;
         "neoforge-1.21.2" = _UyZvMK06;
@@ -333,7 +351,7 @@ let
         "neoforge-26.1.1" = _euADRaBO;
         "neoforge-26.1.2" = _euADRaBO;
         "neoforge-26.2" = _euADRaBO;
-        "neoforge-26.3" = _6d9kdAsM;
+        "neoforge-26.3" = _VPJXclAg;
         "quilt-1.21" = _xkPh2NKR;
         "quilt-1.21.1" = _xkPh2NKR;
         "quilt-1.21.2" = _UyZvMK06;
@@ -350,7 +368,7 @@ let
         "quilt-26.1.1" = _euADRaBO;
         "quilt-26.1.2" = _euADRaBO;
         "quilt-26.2" = _euADRaBO;
-        "quilt-26.3" = _6d9kdAsM;
+        "quilt-26.3" = _VPJXclAg;
         "pkg-1.0" = _JnK6bN3A;
         "pkg-1.1" = _xBCxhk4U;
         "pkg-1.1+mod" = _6eTYfFlP;
@@ -384,7 +402,9 @@ let
         "pkg-1.5+mod" = _wbhOrymH;
         "pkg-1.6" = _qROPbeDe;
         "pkg-1.6+mod" = _6d9kdAsM;
-        "default" = _6d9kdAsM;
+        "pkg-1.7" = _l6UuWLUt;
+        "pkg-1.7+mod" = _VPJXclAg;
+        "default" = _VPJXclAg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moreenchantments";

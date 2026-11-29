@@ -106,6 +106,11 @@ let
             "file" = "CosmereAviar-1.21.1-21.1.219-0.8.114.jar";
             "hash" = "sha512-TZY393it4D3vqNi8y+YDEHVtMKDVj4G+BtigJA7cCeNPcPzAA6GYtGMbTB/7g+W9sCicxN6WpB5HNmKYyhL/Yg==";
         };
+        _7UQ39Int = {
+            "id" = "7UQ39Int";
+            "file" = "CosmereAviar-1.21.1-21.1.219-0.8.115.jar";
+            "hash" = "sha512-9bVMtVuiPkouvUz7i8LKMx+121MksqSJJloqyjgQ+eeqiLhxGFWDthVLqtbU/kIPMi+RBa6bGmvFSXB/4FN7Wg==";
+        };
     in {
         "bdENDIoO" = _bdENDIoO;
         "l9dE1Y5A" = _l9dE1Y5A;
@@ -128,10 +133,11 @@ let
         "UL0jXe4j" = _UL0jXe4j;
         "MlErbUKE" = _MlErbUKE;
         "8PgvJYLa" = _8PgvJYLa;
+        "7UQ39Int" = _7UQ39Int;
         "forge-1.19.2" = _9S8MkapX;
         "forge-1.20.1" = _MlErbUKE;
         "neoforge-1.20.1" = _MlErbUKE;
-        "neoforge-1.21.1" = _8PgvJYLa;
+        "neoforge-1.21.1" = _7UQ39Int;
         "pkg-0.5.88" = _bdENDIoO;
         "pkg-0.5.89" = _l9dE1Y5A;
         "pkg-0.5.90" = _KEANCjkA;
@@ -153,7 +159,8 @@ let
         "pkg-0.7.112" = _UL0jXe4j;
         "pkg-0.7.113" = _MlErbUKE;
         "pkg-0.8.114" = _8PgvJYLa;
-        "default" = _8PgvJYLa;
+        "pkg-0.8.115" = _7UQ39Int;
+        "default" = _7UQ39Int;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aviar";

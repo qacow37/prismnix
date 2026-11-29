@@ -91,6 +91,11 @@ let
             "file" = "auto-eater-1.5.1.jar";
             "hash" = "sha512-8k/V/MLT31wPrTpCpQnch7f/V7qPCSavapkBvV+y/eJ3f1h8R9763R3ZTOp0XXM0EP2OHG44OrAaMuw8mxTkeQ==";
         };
+        _rtXIFnWA = {
+            "id" = "rtXIFnWA";
+            "file" = "auto-eater-1.6.0.jar";
+            "hash" = "sha512-gxI5bAvjQ8tFbYjgZue567nWV+JQc4VcAnlW8LdslSwHdAicy4lyhGQDWeS/4DJrkUtAco5l7HvRI9T3tyXYyQ==";
+        };
     in {
         "3h1ZQNGy" = _3h1ZQNGy;
         "6OP3JiaE" = _6OP3JiaE;
@@ -110,6 +115,7 @@ let
         "E7MjGhII" = _E7MjGhII;
         "ZDF5Xmo5" = _ZDF5Xmo5;
         "4whLoHbG" = _4whLoHbG;
+        "rtXIFnWA" = _rtXIFnWA;
         "fabric-1.21.4" = _nsvpRK8r;
         "fabric-1.21.3" = _6OP3JiaE;
         "fabric-1.21.5" = _xCUytFVt;
@@ -119,7 +125,7 @@ let
         "fabric-26.1.1" = _kJylQ61n;
         "fabric-26.1.2" = _9gpQBoBu;
         "fabric-26.2" = _E7MjGhII;
-        "fabric-26.3" = _4whLoHbG;
+        "fabric-26.3" = _rtXIFnWA;
         "pkg-1.3.0" = _3h1ZQNGy;
         "pkg-1.3.1" = _AgbhDXtW;
         "pkg-1.3.2" = _wDnEwOym;
@@ -129,7 +135,8 @@ let
         "pkg-1.4.3" = _P7DXq4d7;
         "pkg-1.5.0" = _E7MjGhII;
         "pkg-1.5.1" = _4whLoHbG;
-        "default" = _4whLoHbG;
+        "pkg-1.6.0" = _rtXIFnWA;
+        "default" = _rtXIFnWA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-eater";

@@ -1216,6 +1216,131 @@ let
             "file" = "wizards-of-lua-neoforge-8.1.0-26.3.jar";
             "hash" = "sha512-kphUFKwVHP1/zBILdJDlq6xW2jsk3RITHRutRq2brzNorPq9pcU+cCeBluzxcjQlSM1FGBWFHLXdxUqVeHH56w==";
         };
+        _oT04CrfN = {
+            "id" = "oT04CrfN";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.1.jar";
+            "hash" = "sha512-4tvoTQkhdeICU1uoM4giArsucYzd+AhGSEUEDuJDN3hnPxz7SBK7jjiBDzkQAUlQkedvPos7u+CvIQI09l90Ag==";
+        };
+        _CPPyMar0 = {
+            "id" = "CPPyMar0";
+            "file" = "wizards-of-lua-neoforge-8.1.1-1.21.1.jar";
+            "hash" = "sha512-2hqSOJCT5+YFMm7IQqwHNE0C53Uv2DJntnlF7OnoM7rDZ51JkcqyX7AvyD7TeGa2DTptV4SBQv1/JBe2p9io7w==";
+        };
+        _uduoFpE2 = {
+            "id" = "uduoFpE2";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.2.jar";
+            "hash" = "sha512-5BY3nWss2KanjXaKhBoDTuQSX9QesCOMiSetMT+mvEHsCh7yydQWHOBGiyV6SKaqGNGJRbdMTBYbTDjWgNqHVw==";
+        };
+        _SStMNiMD = {
+            "id" = "SStMNiMD";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.3.jar";
+            "hash" = "sha512-hjooucNXlRb9vsJg0DKkE95VxWSFtekn7wiOOnLE9ufwl6KECgCswq5ifEUe7NNQSXP+DgYhHtibUbAxUMjg8A==";
+        };
+        _I3jIWzqS = {
+            "id" = "I3jIWzqS";
+            "file" = "wizards-of-lua-neoforge-8.1.1-1.21.3.jar";
+            "hash" = "sha512-KypdvZt6ciNL5rlYubDnGXtcpM+pfInAux2cQKmO4gwskHR3x6RRr86OgpvVho10OSeS4kg1JOs4xp5D0Ys27g==";
+        };
+        _r0IHHZ2g = {
+            "id" = "r0IHHZ2g";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.4.jar";
+            "hash" = "sha512-TDOlmWHB96YvRFpO3ucQinunyeIxvSu8sF9Lglb/2UPp/CZhDJG2DPelXN276YAdzCJlul9p5VhnVE4jqC7MGA==";
+        };
+        _1jbewzzy = {
+            "id" = "1jbewzzy";
+            "file" = "wizards-of-lua-neoforge-8.1.1-1.21.4.jar";
+            "hash" = "sha512-9xB+DuRgWL7Ldp5kzbPX17l3KQnUZNE9MPAIv9n8krOKECcr1hG8yo2vTG1AAZVSSqMOMV3tGIIcVD+AS3q8dQ==";
+        };
+        _dG1Jj4TK = {
+            "id" = "dG1Jj4TK";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.5.jar";
+            "hash" = "sha512-zKCgFzvC7ygp6YWmT/1yILzGNkoMPgTo7puo8Dk0z0mdOReDeVxuJf9kXDmkDQURv9iFTP1jmsMmqc3iKVWb9A==";
+        };
+        _SpDaR5Y7 = {
+            "id" = "SpDaR5Y7";
+            "file" = "wizards-of-lua-neoforge-8.1.1-1.21.5.jar";
+            "hash" = "sha512-TFfnfvzcZ1fVAbZN/qLL2mQJC4nInIezGMM89cIUnRkyVIKQO1S7YGkP/lugIH2PrmzEehi9s3yY6BhyeycR2w==";
+        };
+        _DLlw9tBQ = {
+            "id" = "DLlw9tBQ";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.6.jar";
+            "hash" = "sha512-1aA+df9uy8sq4ZdhU3/JtNi2F775Y56g+gnqsGSXavsOLW+qJkYzeZ0uohFeDPt0m/+r7Hu7ZONAmjcHD+iVqQ==";
+        };
+        _6U7uz2Vn = {
+            "id" = "6U7uz2Vn";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.7.jar";
+            "hash" = "sha512-OTZ4xCfiShTAlWh75bMLpOzNpWiYUaucljOwL70Pk032VqBPec/iy6oPYDbkUEqY6ZvUtDyx0ZDhvet4SZDuaQ==";
+        };
+        _ZgBhmkxM = {
+            "id" = "ZgBhmkxM";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.8.jar";
+            "hash" = "sha512-trDghDRabtRXq4THKgzC3bUCUZazEpl32npvtPXdJctI3CpE0k8yM4+JYeP1uyq/Jc0vxsYj+/grVa4zQGEWFw==";
+        };
+        _tRqGA7D3 = {
+            "id" = "tRqGA7D3";
+            "file" = "wizards-of-lua-neoforge-8.1.1-1.21.8.jar";
+            "hash" = "sha512-cCUy3+5+CVLTmbl2OtGvJzXw8iZDQZ613Wwedhq9KnK7FWXk/8PgvVAmLNu/3Fdxk8+tUyfk035ZF+bHS1RvCg==";
+        };
+        _7FNDfBzA = {
+            "id" = "7FNDfBzA";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.9.jar";
+            "hash" = "sha512-LoLE9Xvj+L/BSWtq189a8MnhSi4DYL1EN/yA+hFxtvSrOJTtqn/k8kq+rbr/r/HRSxbDt0cwzeJ532praZbwxg==";
+        };
+        _TbDNMVXc = {
+            "id" = "TbDNMVXc";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.10.jar";
+            "hash" = "sha512-D7smJi1/d4EWvD34oKAakP1+5EHeHQNhVyPA9RG34ETn7CEIeuzqzZ29KjpiC8ithfYSaiL71rtA7rVGB/TKqg==";
+        };
+        _5gUUkahl = {
+            "id" = "5gUUkahl";
+            "file" = "wizards-of-lua-neoforge-8.1.1-1.21.10.jar";
+            "hash" = "sha512-ZHUTONZ8AxpONHf06iRBap620idiCKvUULz4jjDN1UgzQ56TeTwiz9pA9kOtfdw29CxGKz7bqQb/Z9bRybVpQw==";
+        };
+        _d4l0ROK0 = {
+            "id" = "d4l0ROK0";
+            "file" = "wizards-of-lua-fabric-8.1.1-1.21.11.jar";
+            "hash" = "sha512-NaFRQZg43Xcb/FpBXx/Z1I0Q/p1s0P9A7O/BcgARzLfvGRBXmKeOTi0Q+a5u/7FOsxntOwKpV4yENp/bFWwjNw==";
+        };
+        _vsCwxpU9 = {
+            "id" = "vsCwxpU9";
+            "file" = "wizards-of-lua-neoforge-8.1.1-1.21.11.jar";
+            "hash" = "sha512-L0P7Paosm8bslO1gaj1tOopAPwxtqaNt1jhTuTg25kKtQNJgxKrawsUb1jRdjegKT32NB9GHvj4jo4HuA58zBg==";
+        };
+        _Qo2xeZyP = {
+            "id" = "Qo2xeZyP";
+            "file" = "wizards-of-lua-fabric-8.1.1-26.1.1.jar";
+            "hash" = "sha512-7MU4gB6qdNX0/E4GnMHkWicnTU7ds4O0GHYhRgO6USyuidDDptSUU5m/jYGzyowJYN0Qk4+2pB13O1XmerNd1A==";
+        };
+        _9X53bGzP = {
+            "id" = "9X53bGzP";
+            "file" = "wizards-of-lua-fabric-8.1.1-26.1.2.jar";
+            "hash" = "sha512-R4eHN3UpvU7FbUKnvyKfaOTq5Ng1wgkbn2xlapB/uylNLTlBvCbdfkjWokdc0EbsFre6jrjn+hWJBZiaMBTsjQ==";
+        };
+        _J1gJMIHZ = {
+            "id" = "J1gJMIHZ";
+            "file" = "wizards-of-lua-neoforge-8.1.1-26.1.2.jar";
+            "hash" = "sha512-ekuRlpGuqSqaHutllXzBDZ6yl+kpkxhqLi3cTeKW+BTH7EpdByV+kIrC7gohFvG0Pilv7NeXI9anMxEPR9YSvA==";
+        };
+        _taJ0R52U = {
+            "id" = "taJ0R52U";
+            "file" = "wizards-of-lua-fabric-8.1.1-26.2.jar";
+            "hash" = "sha512-odJO8EFAthfCNkdL9KVeCEU8ohKZW6Pe9ZohZbalhjUnAhlgKtdqnsOnKcPpcNbPH5wQVWEQpdztchJvXbG8Tw==";
+        };
+        _gWLUT54M = {
+            "id" = "gWLUT54M";
+            "file" = "wizards-of-lua-neoforge-8.1.1-26.2.jar";
+            "hash" = "sha512-gTI6g5s9j7LbXu/qSjYnGLD1RvBKFuV7pSTxOMbbMo6OXpQ863bStLv2Zw4aJ1k6Kswry4y+ZkZ03KviQ/Hnmw==";
+        };
+        _zwLV6RtY = {
+            "id" = "zwLV6RtY";
+            "file" = "wizards-of-lua-fabric-8.1.1-26.3.jar";
+            "hash" = "sha512-r0qObctfiAxIDvuYWiUdUknxZ9giTPEatqwOYUAglEE8fDwiaQilxA3/4eSV6JeCnZZVkYzNa1Qk0Bt4Pe7N3w==";
+        };
+        _ndH1SyPp = {
+            "id" = "ndH1SyPp";
+            "file" = "wizards-of-lua-neoforge-8.1.1-26.3.jar";
+            "hash" = "sha512-ndHdSQMIxReSuyQpyJIFhZZq/ZHU3JscA8wt4w7QngCZ5+xu2ZF/3KuTKz3UEWUlJgdfIJ0qvchgu5Wj0mP4og==";
+        };
     in {
         "dO2KkJ7U" = _dO2KkJ7U;
         "JNE5ljaO" = _JNE5ljaO;
@@ -1460,31 +1585,56 @@ let
         "OAiVZf9m" = _OAiVZf9m;
         "H68rVega" = _H68rVega;
         "mSDnbgS0" = _mSDnbgS0;
-        "fabric-1.21.1" = _vda1DvY2;
-        "fabric-1.21.2" = _TFlVo6I7;
-        "fabric-1.21.4" = _Neb3Ygbd;
-        "fabric-1.21.8" = _DRzJKZQY;
-        "fabric-1.21.9" = _CaYuBXKu;
-        "fabric-1.21.10" = _9Pv5UoZ7;
-        "fabric-1.21.11" = _MTXqBtlx;
-        "fabric-26.1.2" = _3oGw8ZlH;
-        "fabric-26.2" = _xJq0YYfU;
-        "fabric-26.3" = _H68rVega;
-        "fabric-1.21.3" = _NAw2oPYC;
-        "fabric-1.21.5" = _TYj9aobd;
-        "fabric-1.21.6" = _bC8SPWuN;
-        "fabric-1.21.7" = _dX44e35N;
-        "fabric-26.1.1" = _FvM6kl9N;
-        "neoforge-1.21.1" = _1pQLNk0v;
-        "neoforge-1.21.3" = _QmcUxMY6;
-        "neoforge-1.21.4" = _yYb9WGQZ;
-        "neoforge-1.21.5" = _6ODz6X6t;
-        "neoforge-1.21.8" = _OlEZNpyX;
-        "neoforge-1.21.10" = _bNlEje6p;
-        "neoforge-1.21.11" = _cfCsxCde;
-        "neoforge-26.1.2" = _35RUvSet;
-        "neoforge-26.2" = _OAiVZf9m;
-        "neoforge-26.3" = _mSDnbgS0;
+        "oT04CrfN" = _oT04CrfN;
+        "CPPyMar0" = _CPPyMar0;
+        "uduoFpE2" = _uduoFpE2;
+        "SStMNiMD" = _SStMNiMD;
+        "I3jIWzqS" = _I3jIWzqS;
+        "r0IHHZ2g" = _r0IHHZ2g;
+        "1jbewzzy" = _1jbewzzy;
+        "dG1Jj4TK" = _dG1Jj4TK;
+        "SpDaR5Y7" = _SpDaR5Y7;
+        "DLlw9tBQ" = _DLlw9tBQ;
+        "6U7uz2Vn" = _6U7uz2Vn;
+        "ZgBhmkxM" = _ZgBhmkxM;
+        "tRqGA7D3" = _tRqGA7D3;
+        "7FNDfBzA" = _7FNDfBzA;
+        "TbDNMVXc" = _TbDNMVXc;
+        "5gUUkahl" = _5gUUkahl;
+        "d4l0ROK0" = _d4l0ROK0;
+        "vsCwxpU9" = _vsCwxpU9;
+        "Qo2xeZyP" = _Qo2xeZyP;
+        "9X53bGzP" = _9X53bGzP;
+        "J1gJMIHZ" = _J1gJMIHZ;
+        "taJ0R52U" = _taJ0R52U;
+        "gWLUT54M" = _gWLUT54M;
+        "zwLV6RtY" = _zwLV6RtY;
+        "ndH1SyPp" = _ndH1SyPp;
+        "fabric-1.21.1" = _oT04CrfN;
+        "fabric-1.21.2" = _uduoFpE2;
+        "fabric-1.21.4" = _r0IHHZ2g;
+        "fabric-1.21.8" = _ZgBhmkxM;
+        "fabric-1.21.9" = _7FNDfBzA;
+        "fabric-1.21.10" = _TbDNMVXc;
+        "fabric-1.21.11" = _d4l0ROK0;
+        "fabric-26.1.2" = _9X53bGzP;
+        "fabric-26.2" = _taJ0R52U;
+        "fabric-26.3" = _zwLV6RtY;
+        "fabric-1.21.3" = _SStMNiMD;
+        "fabric-1.21.5" = _dG1Jj4TK;
+        "fabric-1.21.6" = _DLlw9tBQ;
+        "fabric-1.21.7" = _6U7uz2Vn;
+        "fabric-26.1.1" = _Qo2xeZyP;
+        "neoforge-1.21.1" = _CPPyMar0;
+        "neoforge-1.21.3" = _I3jIWzqS;
+        "neoforge-1.21.4" = _1jbewzzy;
+        "neoforge-1.21.5" = _SpDaR5Y7;
+        "neoforge-1.21.8" = _tRqGA7D3;
+        "neoforge-1.21.10" = _5gUUkahl;
+        "neoforge-1.21.11" = _vsCwxpU9;
+        "neoforge-26.1.2" = _J1gJMIHZ;
+        "neoforge-26.2" = _gWLUT54M;
+        "neoforge-26.3" = _ndH1SyPp;
         "pkg-1.0.0-1.21.1" = _dO2KkJ7U;
         "pkg-1.1.0-1.21.1" = _JNE5ljaO;
         "pkg-1.2.0-1.21.1" = _VUr7Dntq;
@@ -1718,7 +1868,22 @@ let
         "pkg-8.1.0-26.1.2" = _35RUvSet;
         "pkg-8.1.0-26.2" = _OAiVZf9m;
         "pkg-8.1.0-26.3" = _mSDnbgS0;
-        "default" = _mSDnbgS0;
+        "pkg-8.1.1-1.21.1" = _CPPyMar0;
+        "pkg-8.1.1-1.21.2" = _uduoFpE2;
+        "pkg-8.1.1-1.21.3" = _I3jIWzqS;
+        "pkg-8.1.1-1.21.4" = _1jbewzzy;
+        "pkg-8.1.1-1.21.5" = _SpDaR5Y7;
+        "pkg-8.1.1-1.21.6" = _DLlw9tBQ;
+        "pkg-8.1.1-1.21.7" = _6U7uz2Vn;
+        "pkg-8.1.1-1.21.8" = _tRqGA7D3;
+        "pkg-8.1.1-1.21.9" = _7FNDfBzA;
+        "pkg-8.1.1-1.21.10" = _5gUUkahl;
+        "pkg-8.1.1-1.21.11" = _vsCwxpU9;
+        "pkg-8.1.1-26.1.1" = _Qo2xeZyP;
+        "pkg-8.1.1-26.1.2" = _J1gJMIHZ;
+        "pkg-8.1.1-26.2" = _gWLUT54M;
+        "pkg-8.1.1-26.3" = _ndH1SyPp;
+        "default" = _ndH1SyPp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wizards-of-lua";

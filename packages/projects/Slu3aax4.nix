@@ -51,6 +51,16 @@ let
             "file" = "nearby-delight-1.6.0.jar";
             "hash" = "sha512-6Z7QD7fEmMPDzHGeYZP0zjQMct+jEaxeD5AE2mPZD7wN47332VTdKJz3UDIabzyavjzuCXzNEwpXq4HTNLL4KA==";
         };
+        _VdpV0HGA = {
+            "id" = "VdpV0HGA";
+            "file" = "nearby-delight-1.6.1.jar";
+            "hash" = "sha512-0QsQ/Ov6ma3d+dixjnSJXbpkfM/6txEkTYaRmZN3krLVm4PWpuE/Y57Y0PjI3wmaUlwCHMxXSYcmo6SIi2gzaA==";
+        };
+        _Aeq9kfZU = {
+            "id" = "Aeq9kfZU";
+            "file" = "nearbydelight-1.6.1.jar";
+            "hash" = "sha512-xYYyOr4v33HOlK8YNH0ajmIMBeopbNcKmyVcI6oWxAQVyL/vHkRSwrQkKBZyNFp48u7cdFjid7ky62Tzc72p4A==";
+        };
     in {
         "YWyTLI8c" = _YWyTLI8c;
         "hhSBnPxV" = _hhSBnPxV;
@@ -62,9 +72,11 @@ let
         "GWZcoNlA" = _GWZcoNlA;
         "9mOspb1N" = _9mOspb1N;
         "7ViAI3b5" = _7ViAI3b5;
-        "neoforge-1.21.1" = _9mOspb1N;
+        "VdpV0HGA" = _VdpV0HGA;
+        "Aeq9kfZU" = _Aeq9kfZU;
+        "neoforge-1.21.1" = _Aeq9kfZU;
         "fabric-26.2" = _UfgGazAv;
-        "fabric-26.3" = _7ViAI3b5;
+        "fabric-26.3" = _VdpV0HGA;
         "pkg-0.0.1" = _YWyTLI8c;
         "pkg-1.0.0" = _hhSBnPxV;
         "pkg-1.1.0" = _tWZONo9Q;
@@ -72,7 +84,8 @@ let
         "pkg-1.4.1" = _Xehnm40p;
         "pkg-1.5.0" = _GWZcoNlA;
         "pkg-1.6.0" = _7ViAI3b5;
-        "default" = _7ViAI3b5;
+        "pkg-1.6.1" = _Aeq9kfZU;
+        "default" = _Aeq9kfZU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nearby-delight";

@@ -341,6 +341,11 @@ let
             "file" = "Hungergames-1.9.0.jar";
             "hash" = "sha512-9uotvehLrU+hQSI+Tr7nFm3LMhu/xZlsSofKhDPbLYx7I+mA63AfXqFWdPLu0TUe0/6SJQu3qWDewhtBgubOxA==";
         };
+        _QMJREUdH = {
+            "id" = "QMJREUdH";
+            "file" = "Hungergames-1.9.1.jar";
+            "hash" = "sha512-IoCgekq9wFPNLqgDwehk5wTX8oqvwjoyrvNwKxZasjJbPOsThW0z1eo2Vu66QU0bXvftssNrCuginyxG3QF3Rg==";
+        };
     in {
         "HxwIa1DY" = _HxwIa1DY;
         "ZeDjJYQ8" = _ZeDjJYQ8;
@@ -410,13 +415,14 @@ let
         "BrvLMzmN" = _BrvLMzmN;
         "3KqD9hKm" = _3KqD9hKm;
         "W5j9OAUl" = _W5j9OAUl;
-        "paper-1.20" = _W5j9OAUl;
-        "paper-1.20.1" = _W5j9OAUl;
-        "paper-1.20.2" = _W5j9OAUl;
-        "paper-1.20.3" = _W5j9OAUl;
-        "paper-1.20.4" = _W5j9OAUl;
-        "paper-1.20.5" = _W5j9OAUl;
-        "paper-1.20.6" = _W5j9OAUl;
+        "QMJREUdH" = _QMJREUdH;
+        "paper-1.20" = _QMJREUdH;
+        "paper-1.20.1" = _QMJREUdH;
+        "paper-1.20.2" = _QMJREUdH;
+        "paper-1.20.3" = _QMJREUdH;
+        "paper-1.20.4" = _QMJREUdH;
+        "paper-1.20.5" = _QMJREUdH;
+        "paper-1.20.6" = _QMJREUdH;
         "paper-1.21" = _W5j9OAUl;
         "paper-1.21.1" = _W5j9OAUl;
         "paper-1.21.2" = _W5j9OAUl;
@@ -429,13 +435,13 @@ let
         "paper-1.21.9" = _W5j9OAUl;
         "paper-1.21.10" = _W5j9OAUl;
         "paper-1.21.11" = _W5j9OAUl;
-        "spigot-1.20" = _W5j9OAUl;
-        "spigot-1.20.1" = _W5j9OAUl;
-        "spigot-1.20.2" = _W5j9OAUl;
-        "spigot-1.20.3" = _W5j9OAUl;
-        "spigot-1.20.4" = _W5j9OAUl;
-        "spigot-1.20.5" = _W5j9OAUl;
-        "spigot-1.20.6" = _W5j9OAUl;
+        "spigot-1.20" = _QMJREUdH;
+        "spigot-1.20.1" = _QMJREUdH;
+        "spigot-1.20.2" = _QMJREUdH;
+        "spigot-1.20.3" = _QMJREUdH;
+        "spigot-1.20.4" = _QMJREUdH;
+        "spigot-1.20.5" = _QMJREUdH;
+        "spigot-1.20.6" = _QMJREUdH;
         "spigot-1.21" = _W5j9OAUl;
         "spigot-1.21.1" = _W5j9OAUl;
         "spigot-1.21.2" = _W5j9OAUl;
@@ -448,13 +454,13 @@ let
         "spigot-1.21.9" = _W5j9OAUl;
         "spigot-1.21.10" = _W5j9OAUl;
         "spigot-1.21.11" = _W5j9OAUl;
-        "purpur-1.20" = _W5j9OAUl;
-        "purpur-1.20.1" = _W5j9OAUl;
-        "purpur-1.20.2" = _W5j9OAUl;
-        "purpur-1.20.3" = _W5j9OAUl;
-        "purpur-1.20.4" = _W5j9OAUl;
-        "purpur-1.20.5" = _W5j9OAUl;
-        "purpur-1.20.6" = _W5j9OAUl;
+        "purpur-1.20" = _QMJREUdH;
+        "purpur-1.20.1" = _QMJREUdH;
+        "purpur-1.20.2" = _QMJREUdH;
+        "purpur-1.20.3" = _QMJREUdH;
+        "purpur-1.20.4" = _QMJREUdH;
+        "purpur-1.20.5" = _QMJREUdH;
+        "purpur-1.20.6" = _QMJREUdH;
         "purpur-1.21" = _W5j9OAUl;
         "purpur-1.21.1" = _W5j9OAUl;
         "purpur-1.21.2" = _W5j9OAUl;
@@ -511,7 +517,8 @@ let
         "pkg-1.8.4" = _BrvLMzmN;
         "pkg-1.8.5" = _3KqD9hKm;
         "pkg-1.9.0" = _W5j9OAUl;
-        "default" = _W5j9OAUl;
+        "pkg-1.9.1" = _QMJREUdH;
+        "default" = _QMJREUdH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hungergames";

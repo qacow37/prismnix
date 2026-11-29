@@ -1166,6 +1166,16 @@ let
             "file" = "cobweb-neoforge-26.1-2.0.0.jar";
             "hash" = "sha512-E9pFSwzd7kI/BeeXLSQR1vp8U52z/TSXCOURhfFJRbf/5eataaJ2e3pRN3NmP8HOldSqZw6+y7h5HOIHgbGWDA==";
         };
+        _Fysja4GO = {
+            "id" = "Fysja4GO";
+            "file" = "cobweb-fabric-26.3-2.0.1.jar";
+            "hash" = "sha512-dLnYgWGOvqb9QvN19o6CgQ3Q2JOMW5/CYVcX86KO536nLPJFwdQhoN66DtEi73zEsxSAcl3h0BS57q8xMq771g==";
+        };
+        _OMB9YuFl = {
+            "id" = "OMB9YuFl";
+            "file" = "cobweb-neoforge-26.3-2.0.1.jar";
+            "hash" = "sha512-/5s3scz/xYaPb6nPqmDQaLmcOAd4xCJoHbzTLxJUh4qnOiCjTNAHJTZj9tw1ls59rhw0kd+iKzVN2nQzlZ4QiQ==";
+        };
     in {
         "vrNDEK4Z" = _vrNDEK4Z;
         "1sO9wpKM" = _1sO9wpKM;
@@ -1400,6 +1410,8 @@ let
         "pBJq4SXI" = _pBJq4SXI;
         "GA6iWufK" = _GA6iWufK;
         "SaV20yrR" = _SaV20yrR;
+        "Fysja4GO" = _Fysja4GO;
+        "OMB9YuFl" = _OMB9YuFl;
         "forge-1.20.4" = _SAJvfTgI;
         "forge-1.20.2" = _pTROWFjL;
         "forge-1.19.4" = _3mcZNUbD;
@@ -1422,7 +1434,7 @@ let
         "neoforge-26.1.1" = _SaV20yrR;
         "neoforge-26.1.2" = _SaV20yrR;
         "neoforge-26.2" = _pBJq4SXI;
-        "neoforge-26.3" = _9vwtbcz6;
+        "neoforge-26.3" = _OMB9YuFl;
         "fabric-1.20.4" = _ufUqvrLu;
         "fabric-1.20.2" = _ih3tq9OA;
         "fabric-1.19.4" = _6VfNmiX8;
@@ -1443,7 +1455,7 @@ let
         "fabric-26.1.1" = _GA6iWufK;
         "fabric-26.1.2" = _GA6iWufK;
         "fabric-26.2" = _k8MUxoFd;
-        "fabric-26.3" = _OGK69LnD;
+        "fabric-26.3" = _Fysja4GO;
         "pkg-0.0.1.0-alpha" = _h64XB9oR;
         "pkg-0.0.1.1-alpha" = _uVVljX3S;
         "pkg-0.0.2.0-alpha" = _eK984SFt;
@@ -1494,7 +1506,8 @@ let
         "pkg-1.3.4" = _Sc3de6sI;
         "pkg-1.4.0" = _6FSSctpt;
         "pkg-2.0.0" = _SaV20yrR;
-        "default" = _SaV20yrR;
+        "pkg-2.0.1" = _OMB9YuFl;
+        "default" = _OMB9YuFl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobweb";

@@ -241,6 +241,16 @@ let
             "file" = "oxidized_fps_counter-2.0.1-26.4-pre-release.1.jar";
             "hash" = "sha512-cZ/p0KD1iVBu8YPkzfP8sByTXIizz6/jYZ/kHTiQC4+lBGFlVb8GUHlEaHZl5zk88ySOPsUK+V3sthARrt2qqA==";
         };
+        _qUJt7CNw = {
+            "id" = "qUJt7CNw";
+            "file" = "oxidized-fps-counter-1.0.0.jar";
+            "hash" = "sha512-jy37aLM3b2OLMfjj8dr3D5jMVS0uxv38OBmzgPxu1Tp6bwz5lx0tjcQMHt3znl6URRYsQ6jZYp7E1dqXxmvUJg==";
+        };
+        _Jdyi5OfS = {
+            "id" = "Jdyi5OfS";
+            "file" = "oxidized_fps_counter-2.1.1-26.4-pre-release.2.jar";
+            "hash" = "sha512-AlEDVqy9fQ6zfHtZBeWuSkAyOabibh2zyRIHtxAvli0At8IskXlUNzweVEUD1MIkYG76K8Kcb2Xdq1a+bgzIeQ==";
+        };
     in {
         "aJFMzs3C" = _aJFMzs3C;
         "XhDriw62" = _XhDriw62;
@@ -290,11 +300,13 @@ let
         "twZc7ldQ" = _twZc7ldQ;
         "bX2Nh4U0" = _bX2Nh4U0;
         "10ffZ6DX" = _10ffZ6DX;
+        "qUJt7CNw" = _qUJt7CNw;
+        "Jdyi5OfS" = _Jdyi5OfS;
         "fabric-1.21.1" = _MHbCTTWG;
         "fabric-1.21.4" = _XhDriw62;
         "fabric-1.21.8" = _rJWtRsrS;
         "fabric-1.21.11" = _geefZca5;
-        "fabric-26.3" = _LwE4umsy;
+        "fabric-26.3" = _qUJt7CNw;
         "fabric-26.2" = _RMB9u5tt;
         "fabric-26.4-snapshot-1" = _Xi60iEfX;
         "fabric-26.1.2" = _nfUDa0ej;
@@ -318,6 +330,7 @@ let
         "fabric-26.4-snapshot-9" = _Xi60iEfX;
         "fabric-26.4-snapshot-10" = _twZc7ldQ;
         "fabric-26.4-pre-1" = _10ffZ6DX;
+        "fabric-26.4-pre-2" = _Jdyi5OfS;
         "neoforge-1.21.1" = _j4PVLQtE;
         "pkg-1.0.0+1.21.1" = _aJFMzs3C;
         "pkg-1.0.0+1.21.4" = _XhDriw62;
@@ -366,7 +379,9 @@ let
         "pkg-2.1.0+26.4-snapshot.10" = _twZc7ldQ;
         "pkg-2.0.1+26.4-pre-release.1" = _bX2Nh4U0;
         "pkg-2.1.0+26.4-pre-release.1" = _10ffZ6DX;
-        "default" = _10ffZ6DX;
+        "pkg-2.1.1+26.3" = _qUJt7CNw;
+        "pkg-2.1.1+26.4-pre-release.2" = _Jdyi5OfS;
+        "default" = _Jdyi5OfS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oxidized-fps-counter";

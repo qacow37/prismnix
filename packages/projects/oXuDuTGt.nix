@@ -61,6 +61,11 @@ let
             "file" = "LOTMC 3.0.0.jar";
             "hash" = "sha512-o7AlDSV0+w0jtqBFefgtyi+5mz+5qzOIz9aVfrMWpwj7fu97827tX9Dbz5josbSc6VGpzMASOSz258V6a7+2dw==";
         };
+        _3AgQFGq2 = {
+            "id" = "3AgQFGq2";
+            "file" = "LOTMC 3.1.0.jar";
+            "hash" = "sha512-xTBniCoZGCbekYuCOwukD+kX8lsdrwlpMfLcwZt56F7/TBYI34OY5Y5W8A7OEOIp7q7JZR2QThdLZb7eTOvgCg==";
+        };
     in {
         "fidpvjDw" = _fidpvjDw;
         "25Nvt2L2" = _25Nvt2L2;
@@ -74,13 +79,14 @@ let
         "7NP8BKq0" = _7NP8BKq0;
         "5iP4Vm38" = _5iP4Vm38;
         "Kf8uQNvk" = _Kf8uQNvk;
+        "3AgQFGq2" = _3AgQFGq2;
         "forge-1.20.1" = _5iP4Vm38;
         "forge-1.20.2" = _39Tzf6Yn;
         "forge-1.20.3" = _39Tzf6Yn;
         "forge-1.20.4" = _39Tzf6Yn;
         "forge-1.20.5" = _39Tzf6Yn;
         "forge-1.20.6" = _39Tzf6Yn;
-        "neoforge-1.21.1" = _Kf8uQNvk;
+        "neoforge-1.21.1" = _3AgQFGq2;
         "pkg-1.0.0-1.20.1" = _fidpvjDw;
         "pkg-0.1-1.20.1" = _39Tzf6Yn;
         "pkg-2.2.1" = _YQzxlKaD;
@@ -91,7 +97,8 @@ let
         "pkg-2.4.0" = _7NP8BKq0;
         "pkg-2.4.6" = _5iP4Vm38;
         "pkg-3.0.0" = _Kf8uQNvk;
-        "default" = _Kf8uQNvk;
+        "pkg-3.1.0" = _3AgQFGq2;
+        "default" = _3AgQFGq2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lotmc";

@@ -46,6 +46,11 @@ let
             "file" = "SlashBlade Mobs-1.21.1-1.0.5.jar";
             "hash" = "sha512-SJPkO/G6La3qBN21bUnFRQofnjQom3r4TiSS+RZPPzk5kMuwAIFdT0b7Bhkq3AGO15ryLhKS0ryk0Wg5/+huLw==";
         };
+        _7Idmrk77 = {
+            "id" = "7Idmrk77";
+            "file" = "SlashBlade Mobs-1.21.1-1.0.6.jar";
+            "hash" = "sha512-6GkyCfFuNy9V11wFs/pHp+yy/AiL9qZrBwsfe3XweG6F8I4BjV+l8759c8T0gMNBYqAsa+HQ1Ho2lXSmop+s1A==";
+        };
     in {
         "1dimgo1Y" = _1dimgo1Y;
         "t9gckcyv" = _t9gckcyv;
@@ -56,8 +61,9 @@ let
         "dP5FhPWF" = _dP5FhPWF;
         "kMtIErIv" = _kMtIErIv;
         "vL3NTPQV" = _vL3NTPQV;
+        "7Idmrk77" = _7Idmrk77;
         "forge-1.20.1" = _kMtIErIv;
-        "neoforge-1.21.1" = _vL3NTPQV;
+        "neoforge-1.21.1" = _7Idmrk77;
         "pkg-1.0.0" = _1dimgo1Y;
         "pkg-1.0.1" = _t9gckcyv;
         "pkg-1.0.2" = _ThT6Q6PS;
@@ -65,7 +71,8 @@ let
         "pkg-1.0.3" = _Zc2KPBYe;
         "pkg-1.0.4" = _kMtIErIv;
         "pkg-1.0.5" = _vL3NTPQV;
-        "default" = _vL3NTPQV;
+        "pkg-1.0.6" = _7Idmrk77;
+        "default" = _7Idmrk77;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "slashblade-mobs";

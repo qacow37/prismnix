@@ -1176,6 +1176,261 @@ let
             "file" = "PvP Essentials [Overlay]-1.13.1-fire.zip";
             "hash" = "sha512-xVvXGSRi1utmjG0QtBs0jsuWzYIz8plSyioP1palVziR4zxmFUciotarkivyeWXeGbM7pPGvMxmJ3F8edMJblA==";
         };
+        _soDVhwxt = {
+            "id" = "soDVhwxt";
+            "file" = "PvP Essentials [Overlay]-1.13.1-fire.zip";
+            "hash" = "sha512-q+jII51GDLBlKkbdOd7dP8CQCkaewV8Wkvoky23GNL5ebKVfl/UpmEFR76oSAoFEAVwViLfRXW3ys4gNW6phPA==";
+        };
+        _RJLfGcAw = {
+            "id" = "RJLfGcAw";
+            "file" = "PvP Essentials [Overlay]-1.13.2-fire.zip";
+            "hash" = "sha512-RObGAugQOk39AIdqkFIFgODLemJRbNnyO/bS2n4TCe3e/VY+0DCJByJGIdrmMDSolLvl+XfhDB0ps3MFIGWXkw==";
+        };
+        _FNkMPlMS = {
+            "id" = "FNkMPlMS";
+            "file" = "PvP Essentials [Overlay]-1.14-fire.zip";
+            "hash" = "sha512-qjdtmBHDZmDQqU0sVrI8F/lb5EWmSfGOF2Vt26nhh3bss7urXQJq9PWyWV/NHjQ3OpUwMnq8lDk1Hc6C0K8N7A==";
+        };
+        _CNuWVuNN = {
+            "id" = "CNuWVuNN";
+            "file" = "PvP Essentials [Overlay]-1.14.1-fire.zip";
+            "hash" = "sha512-GqMKSkw6o/hoRQf/t8S4/Ld7uUA7BtB/YYkv6K+1XB9qsK3Ov8KlhR8BU7yrh6+DVGuCvJnu15pSM2A6R1RgvQ==";
+        };
+        _3DjJiywr = {
+            "id" = "3DjJiywr";
+            "file" = "PvP Essentials [Overlay]-1.14.2-fire.zip";
+            "hash" = "sha512-JCWETp9Ql5CV5BjBT6s+QuRVmXA0l4xxD7XuOjnIp4LUBEqYkGePYZFQHn4R0dQsCAwKGSqqBZ2jvkb2gYQZ4A==";
+        };
+        _ufFUpCws = {
+            "id" = "ufFUpCws";
+            "file" = "PvP Essentials [Overlay]-1.14.3-fire.zip";
+            "hash" = "sha512-KyKk2Z2mjWgHBzGVi8DpsrzxGXQVv9VUt/LgXEmwne4OGxsRfykGAtUesLoNx/Yf5QN4TD2VpgYOWhFek/ZxQg==";
+        };
+        _c7MXOTHb = {
+            "id" = "c7MXOTHb";
+            "file" = "PvP Essentials [Overlay]-1.14.4-fire.zip";
+            "hash" = "sha512-xWqmWIL+baydCb30Yb/L8MHJPjLRvz8ptQAPTcYzrXjvUF67bjWYl+IyTBHzdy5A8HViFH0k5GAMrQRP/LSlzQ==";
+        };
+        _No3GB45C = {
+            "id" = "No3GB45C";
+            "file" = "PvP Essentials [Overlay]-1.15-fire.zip";
+            "hash" = "sha512-WahtLzDblOSU1zmqUxXVIoPr41pM5rH7L8RH1OUF0NqhC4D0Ml/J3J0D80Jut3l//eJ2d2fxoQLUDveBEvnUnw==";
+        };
+        _qyIB3gbA = {
+            "id" = "qyIB3gbA";
+            "file" = "PvP Essentials [Overlay]-1.15.1-fire.zip";
+            "hash" = "sha512-qQBELeT84rx3xq4rgJPvILXYZNe6DZF49wZxYFhNfxOwqCz/tKnYJxdTNAZvcKR6dVTsEOxR099EkOWm/g4vAA==";
+        };
+        _g9HYJAlO = {
+            "id" = "g9HYJAlO";
+            "file" = "PvP Essentials [Overlay]-1.15.2-fire.zip";
+            "hash" = "sha512-qa1g3IjLLaHFGNdFxMW1QSyo3gyWPE+Ptvk8icvpDvJRa4IptF4yhE9daGLQfac+2wouMQGKh1be5UMxkHTn5A==";
+        };
+        _ZY4zz8A4 = {
+            "id" = "ZY4zz8A4";
+            "file" = "PvP Essentials [Overlay]-1.16-fire.zip";
+            "hash" = "sha512-i1iTZabo0oMaUxgtmt4VmSznkVixDEpZVodpa1beqNrbUIaAhczHFWWFtjkR8HW5h8EGCHoAy1qu8zlmfBL2Ug==";
+        };
+        _kwiwKPMN = {
+            "id" = "kwiwKPMN";
+            "file" = "PvP Essentials [Overlay]-1.16.1-fire.zip";
+            "hash" = "sha512-NhNldV2RNP2w0jkakEEA2/b6FrTbD8pwIhQnLLhE3HntNOMfpvk58bGJaEQf6HEPJfDp+YuoItpdJELNkQk6ng==";
+        };
+        _zVC7XVSr = {
+            "id" = "zVC7XVSr";
+            "file" = "PvP Essentials [Overlay]-1.16.2-fire.zip";
+            "hash" = "sha512-2b5qp6aYOWWj8Oi9HS7LGYJOrrr5qzfLXF+Yi/w5Qjx5jz0VKTUxB0uqlOCtVRYCi3wHQOCQB3Y8uTFTPvMylA==";
+        };
+        _KZSFMYY0 = {
+            "id" = "KZSFMYY0";
+            "file" = "PvP Essentials [Overlay]-1.16.3-fire.zip";
+            "hash" = "sha512-P39noZUTqUTalTm8A7EaTUTgAAqOqH/jJFTCl04ceRCD4HsHbwfq+pAVxIm9vAqb/FsQuAcEqPFkz6vLYLsE5g==";
+        };
+        _4oP1cKZW = {
+            "id" = "4oP1cKZW";
+            "file" = "PvP Essentials [Overlay]-1.16.4-fire.zip";
+            "hash" = "sha512-iKSb26vj5pZ0kWPh6fiISQyFSiAaG/SmU7hJnRp/FdheuBc6XFYRehBUXsNIal/szht70bUGNm5U1c/QWR46Ew==";
+        };
+        _Sgfm3Vov = {
+            "id" = "Sgfm3Vov";
+            "file" = "PvP Essentials [Overlay]-1.16.5-fire.zip";
+            "hash" = "sha512-itQgClAAyefV6wnoEJnW+Z+ECwYq19OPmGVm7HcM2C5y0mSv1e2kW8Z3pKHteaTLZA8om2lYfwqJP/zStw6QKA==";
+        };
+        _5CVjaZBQ = {
+            "id" = "5CVjaZBQ";
+            "file" = "PvP Essentials [Overlay]-1.17-fire.zip";
+            "hash" = "sha512-KUpEs5AQXt71DFE9CnRIqjJRqrTmTlzH7UULGndwyoK5UcuE27+/0NexfCuvoB1G8I3yiGgURUW5/xITNHuXcQ==";
+        };
+        _QfF59731 = {
+            "id" = "QfF59731";
+            "file" = "PvP Essentials [Overlay]-1.17.1-fire.zip";
+            "hash" = "sha512-vWJO+De12yNW9pX0pnlb0Ee61lX6Vd8/1d3vE0rp0Bjxs49E1IRVJQObFKJ09JgzgjLdrIMjwfKXevLluHADSA==";
+        };
+        _Vp89haky = {
+            "id" = "Vp89haky";
+            "file" = "PvP Essentials [Overlay]-1.18-fire.zip";
+            "hash" = "sha512-HOSj0IpJpPchhheUh4qQ7KI0zjdZlPJvhV+HKLHerWf2AbqAh6nZiPP/VF+/NX/5pWd4ar1ecIhbjErb0XMOWg==";
+        };
+        _125Z5N32 = {
+            "id" = "125Z5N32";
+            "file" = "PvP Essentials [Overlay]-1.18.1-fire.zip";
+            "hash" = "sha512-KFggAgvPK9gQm1gEsJLM2St5pk6aAgjVLgfdFoHrxAs1H6ijGXgYW0eogMnlQZlZjNuGdn/AVWIF59VclG4MSg==";
+        };
+        _RprVTFDJ = {
+            "id" = "RprVTFDJ";
+            "file" = "PvP Essentials [Overlay]-1.18.2-fire.zip";
+            "hash" = "sha512-FfeyrHJEsusoDf3EBuBCtWyrmxYSVNchALfxwhuesEMCzKh0v40w59jBRxYRlN++Wc8xtVq4aFb9wS66RzEOYg==";
+        };
+        _o2bYd11B = {
+            "id" = "o2bYd11B";
+            "file" = "PvP Essentials [Overlay]-1.19-fire.zip";
+            "hash" = "sha512-tsn7+5gcv8YaA3tnK0uQyR2//+RdrLXSxphQ5k1ZdlDoVlg/6i9BxJE0PpYzU0zkclQL/zd7F34NOpl5TDcLvg==";
+        };
+        _E7mE89aq = {
+            "id" = "E7mE89aq";
+            "file" = "PvP Essentials [Overlay]-1.19.1-fire.zip";
+            "hash" = "sha512-GCrIVZkDXXwkbAdob+nLjeTzWIhGnH07JuHseFQKihRzWvt8Hw/PhXLBaE5S7TKCNOwwC1fs7p/Pjh7AMcWKaA==";
+        };
+        _jlb7SYQM = {
+            "id" = "jlb7SYQM";
+            "file" = "PvP Essentials [Overlay]-1.19.2-fire.zip";
+            "hash" = "sha512-wgao/RyeyE8SsUQdV5T1+NevSQ1sLuY35jio1t/tUy8XPDjGzOk/4XirZkAR8ZpRbcJJQ7dpR8obNatWNQEKxQ==";
+        };
+        _jQjfTbhD = {
+            "id" = "jQjfTbhD";
+            "file" = "PvP Essentials [Overlay]-1.19.3-fire.zip";
+            "hash" = "sha512-Ui16/tH/aZkBbyrbGxx2BkpN5//Y82Qjz3IoYYpCZLmOtrXy9epESGXTWNsiflMyL/6lhU3Ra16yV463cpdxuA==";
+        };
+        _ObmmGdXv = {
+            "id" = "ObmmGdXv";
+            "file" = "PvP Essentials [Overlay]-1.19.4-fire.zip";
+            "hash" = "sha512-tgBY+PBilxmaqifgfPtb0aP3mi4cD3ai+I9YiVxIBsAjRXvGiiPtFMIpgWU71axeuQ1s2w6ISxRMiDgdRBVeXQ==";
+        };
+        _6Io3MMtA = {
+            "id" = "6Io3MMtA";
+            "file" = "PvP Essentials [Overlay]-1.20-fire.zip";
+            "hash" = "sha512-Hx7G3zR8MLV3MzjarNH3jGBGdXTh2tvNarJKKKfE1JjLfP77H9HxvTY7x3mTe2C3PQeKr+JUZxdh34rb2EnRTg==";
+        };
+        _97QZ4gyN = {
+            "id" = "97QZ4gyN";
+            "file" = "PvP Essentials [Overlay]-1.20.1-fire.zip";
+            "hash" = "sha512-Il2cXAlc6FqrTUQpezc3Bi34vUfFKPVG+G2qGVtZCpaaoHE7uncRYnfCHCQs2m4G8OkHizVl4AYj40/1x54aHw==";
+        };
+        _aCEg0kdu = {
+            "id" = "aCEg0kdu";
+            "file" = "PvP Essentials [Overlay]-1.20.2-fire.zip";
+            "hash" = "sha512-JRiXfC5JoxRd2j2jMUJzJSgiS6Mj9HoNL/SiJXSESuhDFxe77Fy9K1yCsL/vzvzA+SlcJY1JFY0Is2yixASosw==";
+        };
+        _n8WsZE0N = {
+            "id" = "n8WsZE0N";
+            "file" = "PvP Essentials [Overlay]-1.20.3-fire.zip";
+            "hash" = "sha512-nmBaTjn70l5RPpjMKeK86i/60qC0tuMMqN8Qw7GFCeSlpMGXVnZ3I+eIFS2zBRYK3RR3NKMOh+P4CEKICvEv6w==";
+        };
+        _SbfLB7lD = {
+            "id" = "SbfLB7lD";
+            "file" = "PvP Essentials [Overlay]-1.20.4-fire.zip";
+            "hash" = "sha512-k0az1HaA4x/CgvoG/8Km0zLNmz30sCQFZ9KqttvrKsnrbSer1/t7GNu1fJ5XtLB1tDT8ymVrkHvtCALNGDh0qg==";
+        };
+        _PCurg493 = {
+            "id" = "PCurg493";
+            "file" = "PvP Essentials [Overlay]-1.20.5-fire.zip";
+            "hash" = "sha512-arRTQWuKcBx6lkrFm9815M2jwGSArl1BUYZXrhx7TQDkopuOs/24lMHtb0zsOm/XqTzvRNaq/gb4Dgjv03g0Jg==";
+        };
+        _uQ4nT28O = {
+            "id" = "uQ4nT28O";
+            "file" = "PvP Essentials [Overlay]-1.20.6-fire.zip";
+            "hash" = "sha512-4L0fMICQwmapZmqErTHSmvvkLdvdwnH9WeFZZN0r/E0zv9sGhLx4S8FFgWdvTVXixhKgdOTHrwzv0VERWATqNw==";
+        };
+        _NBvAfQdl = {
+            "id" = "NBvAfQdl";
+            "file" = "PvP Essentials [Overlay]-1.21-fire.zip";
+            "hash" = "sha512-zjjCeX0m775ZCDccCHBkoDf18je0JEhhwzQLhf5fVsRNZfqfTYijD3eTTK1em7INc5aSjYP8D3SyxlKldv6v1w==";
+        };
+        _yRHMAaCy = {
+            "id" = "yRHMAaCy";
+            "file" = "PvP Essentials [Overlay]-1.21.1-fire.zip";
+            "hash" = "sha512-cdmezj9UsYNjwToK+yvyt1vzZId9MbqpXlfyvWH6teqMQ+GeGkFHGsrF8coCsMLWo2R4/pOK85vuOfW64VshnQ==";
+        };
+        _nBfJ160m = {
+            "id" = "nBfJ160m";
+            "file" = "PvP Essentials [Overlay]-1.21.2-fire.zip";
+            "hash" = "sha512-AdHHWH2a96/JDheqwiivNkKfW8goGSJRxg/PwTpaEivCgeytB8DIF/oTiG9CR85GLv1vYo5QAQpwLvfbJsJrXA==";
+        };
+        _UdZSmhSD = {
+            "id" = "UdZSmhSD";
+            "file" = "PvP Essentials [Overlay]-1.21.3-fire.zip";
+            "hash" = "sha512-rgIdjvqDPCpZcHM7/oAZAjcc0CP45RuGuZLM4SWfEUQ63fuB50pP22GGui+5gf0nHC+FdWSaPiUVTgQecIQuag==";
+        };
+        _wi8rXqw5 = {
+            "id" = "wi8rXqw5";
+            "file" = "PvP Essentials [Overlay]-1.21.4-fire.zip";
+            "hash" = "sha512-/ZtfWn+8OjWSlxGiqbvH4jfoZxEvv5KZYXsSMS0iFruo6f6zgNntFcbU+5Akqktq/CBP8G2EBf3JeulYw6QU2w==";
+        };
+        _z4mFrtRY = {
+            "id" = "z4mFrtRY";
+            "file" = "PvP Essentials [Overlay]-1.21.5-fire.zip";
+            "hash" = "sha512-xU+y8b1mZ7ZJKWrcUrzDP3hYpzArW2PmBP800d6k+vAGXQeUEdbUzfpQ32skK7c4wq1FSgRlGj2iuVJb3oL11A==";
+        };
+        _gx8jojz2 = {
+            "id" = "gx8jojz2";
+            "file" = "PvP Essentials [Overlay]-1.21.6-fire.zip";
+            "hash" = "sha512-veVVCyhuYFwET1H6n0IeMyoDLnc3njmz1v69H40b308zD1nQGCo3P2onvFsQXf8+tVYpAIK2XeSU6CiKyIqa7g==";
+        };
+        _T7Ma1UQO = {
+            "id" = "T7Ma1UQO";
+            "file" = "PvP Essentials [Overlay]-1.21.7-fire.zip";
+            "hash" = "sha512-xGnXdptj0A0KZKUeRKVzVUuzzPpLU4bViopv7t/Iw75BjYc4XXxIIRCUaDgiTQs+cLpiK1i9N9OELQ249L4+BQ==";
+        };
+        _WIkwCKuL = {
+            "id" = "WIkwCKuL";
+            "file" = "PvP Essentials [Overlay]-1.21.8-fire.zip";
+            "hash" = "sha512-uYWWQmNXKysPc12RewXi6S50CUfSo79OmaA3Ehak71syzedSwkIeSTh5400FKxf+LfM8SznZ3b8vj5S0tLS3Ew==";
+        };
+        _dVR7Smk9 = {
+            "id" = "dVR7Smk9";
+            "file" = "PvP Essentials [Overlay]-1.21.9-fire.zip";
+            "hash" = "sha512-nOVN9yCee4y1tSvZMDiY9dXmXPnwdVz9+ptrXX7RxgScFSskFX02WV/tSjKTX6KwSyny3CCsWSlpPQgq0Eoj7w==";
+        };
+        _dn0LPubr = {
+            "id" = "dn0LPubr";
+            "file" = "PvP Essentials [Overlay]-1.21.10-fire.zip";
+            "hash" = "sha512-OpuAxqc6wipde8Boz7cMz1C1AKMDqYHKi5pI7tL7Dk0XpdvvvF6Boj6TAjHOT1Va/ZCjA1iFGqtt82aCBmKhhQ==";
+        };
+        _28EL6MMn = {
+            "id" = "28EL6MMn";
+            "file" = "PvP Essentials [Overlay]-1.21.11-fire.zip";
+            "hash" = "sha512-SRJ3cNZ2Mr0PZfcDyb3yftCxXefuAPO3d0KDuO9ybe9/W9oGshtdb4zKpt3VA0K73mU59eCboc/X9VRYDB6mpw==";
+        };
+        _XLhgviTn = {
+            "id" = "XLhgviTn";
+            "file" = "PvP Essentials [Overlay]-26.1-fire.zip";
+            "hash" = "sha512-X0WL/vtUSN6TpiP/YEUKrJJl05dJF//z82p8RWPeaoNC3LQKIu0P/WO7nvB+qpwr6SxggIWTU54/TY+1K/Gs4Q==";
+        };
+        _FOgySnlo = {
+            "id" = "FOgySnlo";
+            "file" = "PvP Essentials [Overlay]-26.1.1-fire.zip";
+            "hash" = "sha512-D6bMEpdz3krv4FG4NtV//AyAczgnXbjWP7nPLnm84qOKAW6BqLh079z9nlHwabLUimN7orNy+qqCpSyRcodq5g==";
+        };
+        _uQ2HefSG = {
+            "id" = "uQ2HefSG";
+            "file" = "PvP Essentials [Overlay]-26.1.2-fire.zip";
+            "hash" = "sha512-LVYfCaPctmwR0Bo8lsiG5OYFnK2YA+ZTa1L+UUnf5OoADn0RY4hxGl2395fc4Loqo1mcY92Y8PdzB8jjm4lnpQ==";
+        };
+        _spgTiLcQ = {
+            "id" = "spgTiLcQ";
+            "file" = "PvP Essentials [Overlay]-26.2-fire.zip";
+            "hash" = "sha512-4/GdkxyRiTXvFYgHDFUMdZYowmEFDWFJkhi2kahwqzu8CTVD4xS7a5fkv6QB6nqqNmNFMAGKkIf4Kbpapvde7A==";
+        };
+        _UFnQ8nIE = {
+            "id" = "UFnQ8nIE";
+            "file" = "PvP Essentials [Overlay]-26.3-fire.zip";
+            "hash" = "sha512-v01ECzy80vxjWn9hKns1Lg6ti3n5zcN58bWJYj8RccMYyWNGWGVaSpqQbnGJ4Bs2dH/BslaiogI/hVBMsaVMNw==";
+        };
+        _KcHCLS9e = {
+            "id" = "KcHCLS9e";
+            "file" = "PvP Essentials [Overlay]-1.13-fire.zip";
+            "hash" = "sha512-LkpLLIpxIr0iFkSWKLYXly8ZTZp01QEIzg69jjOemkA02eJlvLxgibiNlvavFC6T5epFq28XBDcN905uKk5IJw==";
+        };
     in {
         "1frKeetj" = _1frKeetj;
         "1tPmEvT7" = _1tPmEvT7;
@@ -1412,35 +1667,86 @@ let
         "WPfjVnmD" = _WPfjVnmD;
         "8wSEVu8g" = _8wSEVu8g;
         "NvjZZ5nf" = _NvjZZ5nf;
-        "minecraft-1.16.1" = _chyKBohY;
-        "minecraft-1.16.2" = _EdRMcMDV;
-        "minecraft-1.16.3" = _ZbXtw5nn;
-        "minecraft-1.16.4" = _HJTlCxsp;
-        "minecraft-1.16.5" = _nz6wcS4e;
-        "minecraft-1.17" = _MNZ5iiZM;
-        "minecraft-1.17.1" = _EeNfbo6G;
-        "minecraft-1.18" = _jSz43rsV;
-        "minecraft-1.18.1" = _np6HExdG;
-        "minecraft-1.18.2" = _ts4eMl5h;
-        "minecraft-1.19" = _SCemvPXE;
-        "minecraft-1.19.1" = _Yg0m9N2D;
-        "minecraft-1.19.2" = _ltPgPlHt;
-        "minecraft-1.19.3" = _4chSE9hj;
-        "minecraft-1.19.4" = _wUaNKTNU;
-        "minecraft-1.20" = _7q7pxVHl;
-        "minecraft-1.20.1" = _60320j4D;
-        "minecraft-1.20.2" = _DkPOaKE1;
-        "minecraft-1.20.3" = _54fwKQgk;
-        "minecraft-1.20.4" = _qG4Ei0es;
-        "minecraft-1.20.5" = _toj39amB;
-        "minecraft-1.20.6" = _cKJgluoC;
-        "minecraft-1.21" = _pplDlSfw;
-        "minecraft-1.21.1" = _f43OLUWo;
-        "minecraft-1.21.2" = _ddLWtN6i;
-        "minecraft-1.21.3" = _yXF6eS0X;
-        "minecraft-1.21.4" = _Hvi8LpDx;
-        "minecraft-1.16" = _KFKIOW1K;
-        "minecraft-1.21.5" = _lwV4kgo0;
+        "soDVhwxt" = _soDVhwxt;
+        "RJLfGcAw" = _RJLfGcAw;
+        "FNkMPlMS" = _FNkMPlMS;
+        "CNuWVuNN" = _CNuWVuNN;
+        "3DjJiywr" = _3DjJiywr;
+        "ufFUpCws" = _ufFUpCws;
+        "c7MXOTHb" = _c7MXOTHb;
+        "No3GB45C" = _No3GB45C;
+        "qyIB3gbA" = _qyIB3gbA;
+        "g9HYJAlO" = _g9HYJAlO;
+        "ZY4zz8A4" = _ZY4zz8A4;
+        "kwiwKPMN" = _kwiwKPMN;
+        "zVC7XVSr" = _zVC7XVSr;
+        "KZSFMYY0" = _KZSFMYY0;
+        "4oP1cKZW" = _4oP1cKZW;
+        "Sgfm3Vov" = _Sgfm3Vov;
+        "5CVjaZBQ" = _5CVjaZBQ;
+        "QfF59731" = _QfF59731;
+        "Vp89haky" = _Vp89haky;
+        "125Z5N32" = _125Z5N32;
+        "RprVTFDJ" = _RprVTFDJ;
+        "o2bYd11B" = _o2bYd11B;
+        "E7mE89aq" = _E7mE89aq;
+        "jlb7SYQM" = _jlb7SYQM;
+        "jQjfTbhD" = _jQjfTbhD;
+        "ObmmGdXv" = _ObmmGdXv;
+        "6Io3MMtA" = _6Io3MMtA;
+        "97QZ4gyN" = _97QZ4gyN;
+        "aCEg0kdu" = _aCEg0kdu;
+        "n8WsZE0N" = _n8WsZE0N;
+        "SbfLB7lD" = _SbfLB7lD;
+        "PCurg493" = _PCurg493;
+        "uQ4nT28O" = _uQ4nT28O;
+        "NBvAfQdl" = _NBvAfQdl;
+        "yRHMAaCy" = _yRHMAaCy;
+        "nBfJ160m" = _nBfJ160m;
+        "UdZSmhSD" = _UdZSmhSD;
+        "wi8rXqw5" = _wi8rXqw5;
+        "z4mFrtRY" = _z4mFrtRY;
+        "gx8jojz2" = _gx8jojz2;
+        "T7Ma1UQO" = _T7Ma1UQO;
+        "WIkwCKuL" = _WIkwCKuL;
+        "dVR7Smk9" = _dVR7Smk9;
+        "dn0LPubr" = _dn0LPubr;
+        "28EL6MMn" = _28EL6MMn;
+        "XLhgviTn" = _XLhgviTn;
+        "FOgySnlo" = _FOgySnlo;
+        "uQ2HefSG" = _uQ2HefSG;
+        "spgTiLcQ" = _spgTiLcQ;
+        "UFnQ8nIE" = _UFnQ8nIE;
+        "KcHCLS9e" = _KcHCLS9e;
+        "minecraft-1.16.1" = _kwiwKPMN;
+        "minecraft-1.16.2" = _zVC7XVSr;
+        "minecraft-1.16.3" = _KZSFMYY0;
+        "minecraft-1.16.4" = _4oP1cKZW;
+        "minecraft-1.16.5" = _Sgfm3Vov;
+        "minecraft-1.17" = _5CVjaZBQ;
+        "minecraft-1.17.1" = _QfF59731;
+        "minecraft-1.18" = _Vp89haky;
+        "minecraft-1.18.1" = _125Z5N32;
+        "minecraft-1.18.2" = _RprVTFDJ;
+        "minecraft-1.19" = _o2bYd11B;
+        "minecraft-1.19.1" = _E7mE89aq;
+        "minecraft-1.19.2" = _jlb7SYQM;
+        "minecraft-1.19.3" = _jQjfTbhD;
+        "minecraft-1.19.4" = _ObmmGdXv;
+        "minecraft-1.20" = _6Io3MMtA;
+        "minecraft-1.20.1" = _97QZ4gyN;
+        "minecraft-1.20.2" = _aCEg0kdu;
+        "minecraft-1.20.3" = _n8WsZE0N;
+        "minecraft-1.20.4" = _SbfLB7lD;
+        "minecraft-1.20.5" = _PCurg493;
+        "minecraft-1.20.6" = _uQ4nT28O;
+        "minecraft-1.21" = _NBvAfQdl;
+        "minecraft-1.21.1" = _yRHMAaCy;
+        "minecraft-1.21.2" = _nBfJ160m;
+        "minecraft-1.21.3" = _UdZSmhSD;
+        "minecraft-1.21.4" = _wi8rXqw5;
+        "minecraft-1.16" = _ZY4zz8A4;
+        "minecraft-1.21.5" = _z4mFrtRY;
         "minecraft-24w33a" = _xhgTGqiU;
         "minecraft-24w34a" = _xhgTGqiU;
         "minecraft-24w35a" = _xhgTGqiU;
@@ -1454,23 +1760,23 @@ let
         "minecraft-24w44a" = _xhgTGqiU;
         "minecraft-24w45a" = _xhgTGqiU;
         "minecraft-24w46a" = _xhgTGqiU;
-        "minecraft-1.21.6" = _Y1G73oXC;
-        "minecraft-1.21.7" = _U5qZuIVF;
-        "minecraft-1.21.8" = _bZausGz1;
-        "minecraft-1.21.9" = _uDHaMxWM;
-        "minecraft-1.21.10" = _GxDiBHA2;
-        "minecraft-1.21.11" = _jPQxI695;
-        "minecraft-1.13" = _GEzGPcJU;
-        "minecraft-1.13.1" = _NvjZZ5nf;
-        "minecraft-1.13.2" = _8wSEVu8g;
-        "minecraft-1.14" = _WPfjVnmD;
-        "minecraft-1.14.1" = _W2kWkumJ;
-        "minecraft-1.14.2" = _NIULLSFR;
-        "minecraft-1.14.3" = _6GxcpuyG;
-        "minecraft-1.14.4" = _dZh3sFrt;
-        "minecraft-1.15" = _zg1AtoaG;
-        "minecraft-1.15.1" = _OjbrVjA1;
-        "minecraft-1.15.2" = _cmtra20c;
+        "minecraft-1.21.6" = _gx8jojz2;
+        "minecraft-1.21.7" = _T7Ma1UQO;
+        "minecraft-1.21.8" = _WIkwCKuL;
+        "minecraft-1.21.9" = _dVR7Smk9;
+        "minecraft-1.21.10" = _dn0LPubr;
+        "minecraft-1.21.11" = _28EL6MMn;
+        "minecraft-1.13" = _KcHCLS9e;
+        "minecraft-1.13.1" = _soDVhwxt;
+        "minecraft-1.13.2" = _RJLfGcAw;
+        "minecraft-1.14" = _FNkMPlMS;
+        "minecraft-1.14.1" = _CNuWVuNN;
+        "minecraft-1.14.2" = _3DjJiywr;
+        "minecraft-1.14.3" = _ufFUpCws;
+        "minecraft-1.14.4" = _c7MXOTHb;
+        "minecraft-1.15" = _No3GB45C;
+        "minecraft-1.15.1" = _qyIB3gbA;
+        "minecraft-1.15.2" = _g9HYJAlO;
         "minecraft-22w42a" = _xhgTGqiU;
         "minecraft-22w43a" = _xhgTGqiU;
         "minecraft-22w44a" = _xhgTGqiU;
@@ -1525,13 +1831,13 @@ let
         "minecraft-26.1-rc-1" = _MM0s7LE1;
         "minecraft-26.1-rc-2" = _MM0s7LE1;
         "minecraft-26.1-rc-3" = _MM0s7LE1;
-        "minecraft-26.1" = _zRRqTNy1;
+        "minecraft-26.1" = _XLhgviTn;
         "minecraft-26.1.1-rc-1" = _MM0s7LE1;
-        "minecraft-26.1.1" = _bErZLCRS;
+        "minecraft-26.1.1" = _FOgySnlo;
         "minecraft-26w14a" = _MM0s7LE1;
         "minecraft-26.2-snapshot-1" = _MM0s7LE1;
         "minecraft-26.1.2-rc-1" = _MM0s7LE1;
-        "minecraft-26.1.2" = _qQktTSca;
+        "minecraft-26.1.2" = _uQ2HefSG;
         "minecraft-26.2-snapshot-2" = _MM0s7LE1;
         "minecraft-26.2-snapshot-3" = _MM0s7LE1;
         "minecraft-1.21.5-rc2" = _MM0s7LE1;
@@ -1659,8 +1965,8 @@ let
         "minecraft-26.2-pre-6" = _MM0s7LE1;
         "minecraft-26.2-rc-1" = _MM0s7LE1;
         "minecraft-26.2-rc-2" = _MM0s7LE1;
-        "minecraft-26.2" = _cc3vhVqR;
-        "minecraft-26.3" = _fbVyp7P0;
+        "minecraft-26.2" = _spgTiLcQ;
+        "minecraft-26.3" = _UFnQ8nIE;
         "pkg-1214.0.1" = _1frKeetj;
         "pkg-1214.0.2" = _1tPmEvT7;
         "pkg-1214.0.3" = _nwd9uuZk;
@@ -1781,58 +2087,58 @@ let
         "pkg-1214.11.1.0" = _ubgjAZ94;
         "pkg-1214.11.1.1" = _VdYBlaiu;
         "pkg-1214.12.0.0" = _xhgTGqiU;
-        "pkg-PvP-Essentials-Overlay-1.13" = _GEzGPcJU;
-        "pkg-PvP-Essentials-Overlay-1.13.1" = _NvjZZ5nf;
-        "pkg-PvP-Essentials-Overlay-1.13.2" = _8wSEVu8g;
-        "pkg-PvP-Essentials-Overlay-1.14" = _WPfjVnmD;
-        "pkg-PvP-Essentials-Overlay-1.14.1" = _W2kWkumJ;
-        "pkg-PvP-Essentials-Overlay-1.14.2" = _NIULLSFR;
-        "pkg-PvP-Essentials-Overlay-1.14.3" = _6GxcpuyG;
-        "pkg-PvP-Essentials-Overlay-1.14.4" = _dZh3sFrt;
-        "pkg-PvP-Essentials-Overlay-1.15" = _zg1AtoaG;
-        "pkg-PvP-Essentials-Overlay-1.15.1" = _OjbrVjA1;
-        "pkg-PvP-Essentials-Overlay-1.15.2" = _cmtra20c;
-        "pkg-PvP-Essentials-Overlay-1.16" = _KFKIOW1K;
-        "pkg-PvP-Essentials-Overlay-1.16.1" = _chyKBohY;
-        "pkg-PvP-Essentials-Overlay-1.16.2" = _EdRMcMDV;
-        "pkg-PvP-Essentials-Overlay-1.16.3" = _ZbXtw5nn;
-        "pkg-PvP-Essentials-Overlay-1.16.4" = _HJTlCxsp;
-        "pkg-PvP-Essentials-Overlay-1.16.5" = _nz6wcS4e;
-        "pkg-PvP-Essentials-Overlay-1.17" = _MNZ5iiZM;
-        "pkg-PvP-Essentials-Overlay-1.17.1" = _EeNfbo6G;
-        "pkg-PvP-Essentials-Overlay-1.18" = _jSz43rsV;
-        "pkg-PvP-Essentials-Overlay-1.18.1" = _np6HExdG;
-        "pkg-PvP-Essentials-Overlay-1.18.2" = _ts4eMl5h;
-        "pkg-PvP-Essentials-Overlay-1.19" = _SCemvPXE;
-        "pkg-PvP-Essentials-Overlay-1.19.1" = _Yg0m9N2D;
-        "pkg-PvP-Essentials-Overlay-1.19.2" = _ltPgPlHt;
-        "pkg-PvP-Essentials-Overlay-1.19.3" = _4chSE9hj;
-        "pkg-PvP-Essentials-Overlay-1.19.4" = _wUaNKTNU;
-        "pkg-PvP-Essentials-Overlay-1.20" = _7q7pxVHl;
-        "pkg-PvP-Essentials-Overlay-1.20.1" = _60320j4D;
-        "pkg-PvP-Essentials-Overlay-1.20.2" = _DkPOaKE1;
-        "pkg-PvP-Essentials-Overlay-1.20.3" = _54fwKQgk;
-        "pkg-PvP-Essentials-Overlay-1.20.4" = _qG4Ei0es;
-        "pkg-PvP-Essentials-Overlay-1.20.5" = _toj39amB;
-        "pkg-PvP-Essentials-Overlay-1.20.6" = _cKJgluoC;
-        "pkg-PvP-Essentials-Overlay-1.21" = _pplDlSfw;
-        "pkg-PvP-Essentials-Overlay-1.21.1" = _f43OLUWo;
-        "pkg-PvP-Essentials-Overlay-1.21.2" = _ddLWtN6i;
-        "pkg-PvP-Essentials-Overlay-1.21.3" = _yXF6eS0X;
-        "pkg-PvP-Essentials-Overlay-1.21.4" = _Hvi8LpDx;
-        "pkg-PvP-Essentials-Overlay-1.21.5" = _lwV4kgo0;
-        "pkg-PvP-Essentials-Overlay-1.21.6" = _Y1G73oXC;
-        "pkg-PvP-Essentials-Overlay-1.21.7" = _U5qZuIVF;
-        "pkg-PvP-Essentials-Overlay-1.21.8" = _bZausGz1;
-        "pkg-PvP-Essentials-Overlay-1.21.9" = _uDHaMxWM;
-        "pkg-PvP-Essentials-Overlay-1.21.10" = _GxDiBHA2;
-        "pkg-PvP-Essentials-Overlay-1.21.11" = _jPQxI695;
-        "pkg-PvP-Essentials-Overlay-26.1" = _zRRqTNy1;
-        "pkg-PvP-Essentials-Overlay-26.1.1" = _bErZLCRS;
-        "pkg-PvP-Essentials-Overlay-26.1.2" = _qQktTSca;
-        "pkg-PvP-Essentials-Overlay-26.2" = _cc3vhVqR;
-        "pkg-PvP-Essentials-Overlay-26.3" = _fbVyp7P0;
-        "default" = _NvjZZ5nf;
+        "pkg-PvP-Essentials-Overlay-1.13" = _KcHCLS9e;
+        "pkg-PvP-Essentials-Overlay-1.13.1" = _soDVhwxt;
+        "pkg-PvP-Essentials-Overlay-1.13.2" = _RJLfGcAw;
+        "pkg-PvP-Essentials-Overlay-1.14" = _FNkMPlMS;
+        "pkg-PvP-Essentials-Overlay-1.14.1" = _CNuWVuNN;
+        "pkg-PvP-Essentials-Overlay-1.14.2" = _3DjJiywr;
+        "pkg-PvP-Essentials-Overlay-1.14.3" = _ufFUpCws;
+        "pkg-PvP-Essentials-Overlay-1.14.4" = _c7MXOTHb;
+        "pkg-PvP-Essentials-Overlay-1.15" = _No3GB45C;
+        "pkg-PvP-Essentials-Overlay-1.15.1" = _qyIB3gbA;
+        "pkg-PvP-Essentials-Overlay-1.15.2" = _g9HYJAlO;
+        "pkg-PvP-Essentials-Overlay-1.16" = _ZY4zz8A4;
+        "pkg-PvP-Essentials-Overlay-1.16.1" = _kwiwKPMN;
+        "pkg-PvP-Essentials-Overlay-1.16.2" = _zVC7XVSr;
+        "pkg-PvP-Essentials-Overlay-1.16.3" = _KZSFMYY0;
+        "pkg-PvP-Essentials-Overlay-1.16.4" = _4oP1cKZW;
+        "pkg-PvP-Essentials-Overlay-1.16.5" = _Sgfm3Vov;
+        "pkg-PvP-Essentials-Overlay-1.17" = _5CVjaZBQ;
+        "pkg-PvP-Essentials-Overlay-1.17.1" = _QfF59731;
+        "pkg-PvP-Essentials-Overlay-1.18" = _Vp89haky;
+        "pkg-PvP-Essentials-Overlay-1.18.1" = _125Z5N32;
+        "pkg-PvP-Essentials-Overlay-1.18.2" = _RprVTFDJ;
+        "pkg-PvP-Essentials-Overlay-1.19" = _o2bYd11B;
+        "pkg-PvP-Essentials-Overlay-1.19.1" = _E7mE89aq;
+        "pkg-PvP-Essentials-Overlay-1.19.2" = _jlb7SYQM;
+        "pkg-PvP-Essentials-Overlay-1.19.3" = _jQjfTbhD;
+        "pkg-PvP-Essentials-Overlay-1.19.4" = _ObmmGdXv;
+        "pkg-PvP-Essentials-Overlay-1.20" = _6Io3MMtA;
+        "pkg-PvP-Essentials-Overlay-1.20.1" = _97QZ4gyN;
+        "pkg-PvP-Essentials-Overlay-1.20.2" = _aCEg0kdu;
+        "pkg-PvP-Essentials-Overlay-1.20.3" = _n8WsZE0N;
+        "pkg-PvP-Essentials-Overlay-1.20.4" = _SbfLB7lD;
+        "pkg-PvP-Essentials-Overlay-1.20.5" = _PCurg493;
+        "pkg-PvP-Essentials-Overlay-1.20.6" = _uQ4nT28O;
+        "pkg-PvP-Essentials-Overlay-1.21" = _NBvAfQdl;
+        "pkg-PvP-Essentials-Overlay-1.21.1" = _yRHMAaCy;
+        "pkg-PvP-Essentials-Overlay-1.21.2" = _nBfJ160m;
+        "pkg-PvP-Essentials-Overlay-1.21.3" = _UdZSmhSD;
+        "pkg-PvP-Essentials-Overlay-1.21.4" = _wi8rXqw5;
+        "pkg-PvP-Essentials-Overlay-1.21.5" = _z4mFrtRY;
+        "pkg-PvP-Essentials-Overlay-1.21.6" = _gx8jojz2;
+        "pkg-PvP-Essentials-Overlay-1.21.7" = _T7Ma1UQO;
+        "pkg-PvP-Essentials-Overlay-1.21.8" = _WIkwCKuL;
+        "pkg-PvP-Essentials-Overlay-1.21.9" = _dVR7Smk9;
+        "pkg-PvP-Essentials-Overlay-1.21.10" = _dn0LPubr;
+        "pkg-PvP-Essentials-Overlay-1.21.11" = _28EL6MMn;
+        "pkg-PvP-Essentials-Overlay-26.1" = _XLhgviTn;
+        "pkg-PvP-Essentials-Overlay-26.1.1" = _FOgySnlo;
+        "pkg-PvP-Essentials-Overlay-26.1.2" = _uQ2HefSG;
+        "pkg-PvP-Essentials-Overlay-26.2" = _spgTiLcQ;
+        "pkg-PvP-Essentials-Overlay-26.3" = _UFnQ8nIE;
+        "default" = _KcHCLS9e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pvpessentialsoverlay";

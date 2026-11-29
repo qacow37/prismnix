@@ -171,6 +171,16 @@ let
             "file" = "miku_plushie-neoforge-1.21.1-3.0.0-rc1.jar";
             "hash" = "sha512-4Aw3rZDQeATNBLwUY1JwLwZFJCAFTRtE2kR7JTdUWhCKDOx4LC7Tg2+tuFtA1EQKufAU0tA8W3TBg/CQy2uPCA==";
         };
+        _RipEXBAN = {
+            "id" = "RipEXBAN";
+            "file" = "miku_plushie-fabric-1.21.1-3.0.0.jar";
+            "hash" = "sha512-KnGZ3AOeaeGb9UtM+ZMkT6eZ9PSXpuTMBkceCqcXF22w1abFtPZySdEEYLR26GuygnEcf0lf3Z1QDHBz593yyg==";
+        };
+        _qKoM5cEQ = {
+            "id" = "qKoM5cEQ";
+            "file" = "miku_plushie-neoforge-1.21.1-3.0.0.jar";
+            "hash" = "sha512-FTEQ5BAVJce9sJoTL0rBktyJ9Yh5kbmfIWa3qgyWLAxB0mv1ILaWHUTEwiTUi/7LaLgrWrvhqUbRY63HVYwK5w==";
+        };
     in {
         "mNyusUkM" = _mNyusUkM;
         "ucH8UccF" = _ucH8UccF;
@@ -206,9 +216,11 @@ let
         "Jbgb8ZEY" = _Jbgb8ZEY;
         "pjcaIv89" = _pjcaIv89;
         "iPnDwq64" = _iPnDwq64;
-        "fabric-1.21.1" = _pjcaIv89;
+        "RipEXBAN" = _RipEXBAN;
+        "qKoM5cEQ" = _qKoM5cEQ;
+        "fabric-1.21.1" = _RipEXBAN;
         "fabric-1.20.1" = _SpMweLhu;
-        "neoforge-1.21.1" = _iPnDwq64;
+        "neoforge-1.21.1" = _qKoM5cEQ;
         "forge-1.20.1" = _ob7baHkx;
         "pkg-0.1.0" = _mNyusUkM;
         "pkg-1.0" = _ucH8UccF;
@@ -242,7 +254,9 @@ let
         "pkg-2.0.1-1.21.1" = _Jbgb8ZEY;
         "pkg-fabric-3.0.0-rc1" = _pjcaIv89;
         "pkg-neoforge-3.0.0-rc1" = _iPnDwq64;
-        "default" = _iPnDwq64;
+        "pkg-fabric-3.0.0" = _RipEXBAN;
+        "pkg-neoforge-3.0.0" = _qKoM5cEQ;
+        "default" = _qKoM5cEQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "miku-plushies";

@@ -81,6 +81,11 @@ let
             "file" = "redstone_enchants-2.0.0-mc1.21.1-neoforge.jar";
             "hash" = "sha512-8Bg5YIYyeX5GguLpq0Dxo556LbEy7rqN2GXuZmS9X2dbKc0EPeEH+REJQodVPuv5VmAxjXwUSam8WBZQJpmv6A==";
         };
+        _MwpwsaCy = {
+            "id" = "MwpwsaCy";
+            "file" = "redstone_enchants-2.0.1-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-mpbYpvTyGjBgtGF6eID9QrEUPy+hCaDiqiB7HigphnSJJsiZ6KII+AU9KP1y/0xdpGCRA/M/usl+Fqe4wH/bGg==";
+        };
     in {
         "Vixia97o" = _Vixia97o;
         "V0vEWmEu" = _V0vEWmEu;
@@ -98,12 +103,13 @@ let
         "kWoSGL44" = _kWoSGL44;
         "hIEv7lY1" = _hIEv7lY1;
         "1xeivGEG" = _1xeivGEG;
+        "MwpwsaCy" = _MwpwsaCy;
         "datapack-1.21" = _uwv6xB21;
         "datapack-1.21.1" = _uwv6xB21;
         "fabric-1.21" = _UfSmn5B9;
         "fabric-1.21.1" = _UfSmn5B9;
         "neoforge-1.21" = _UfSmn5B9;
-        "neoforge-1.21.1" = _1xeivGEG;
+        "neoforge-1.21.1" = _MwpwsaCy;
         "neoforge-26.1.2" = _hIEv7lY1;
         "quilt-1.21" = _UfSmn5B9;
         "quilt-1.21.1" = _UfSmn5B9;
@@ -122,7 +128,8 @@ let
         "pkg-1.2.0-mc26.1.2-neoforge" = _kWoSGL44;
         "pkg-1.2.1-mc26.1.2-neoforge" = _hIEv7lY1;
         "pkg-2.0.0-mc1.21.1-neoforge" = _1xeivGEG;
-        "default" = _1xeivGEG;
+        "pkg-2.0.1-mc1.21.1-neoforge" = _MwpwsaCy;
+        "default" = _MwpwsaCy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "redstone-chans-enchantment-expansion";

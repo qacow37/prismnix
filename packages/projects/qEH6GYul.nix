@@ -801,6 +801,21 @@ let
             "file" = "LibX-26.2-8.0.2.jar";
             "hash" = "sha512-DT56akVBqI2SgEsbP4/2aY1EZcNjB1PaWbeslmyDVtOnE/FyOAgzACS/3aIsj4O0vRBlWs2HpeAF6VgPEucjgw==";
         };
+        _t4F81reG = {
+            "id" = "t4F81reG";
+            "file" = "LibX-26.2-8.0.3.jar";
+            "hash" = "sha512-zO4ipNEUzOz09xSh8oFovjpMrPtt1m6NZVihZhYOEZsQyfwk9QfIjvXUsFdCJr4AiX5Lt8MnOvzoVlXaWzigdQ==";
+        };
+        _5iFf8LgZ = {
+            "id" = "5iFf8LgZ";
+            "file" = "LibX-26.1.2-7.0.8.jar";
+            "hash" = "sha512-t2fga8X8zHvp2nDj9Zogl0Zo1Ah3+PY6YEwES3wUR5oY6V+lIHRP7dSknCdhRT7hSWNhGDFPYUmp9VAwD9UUQQ==";
+        };
+        _ECBCddZW = {
+            "id" = "ECBCddZW";
+            "file" = "LibX-26.3-9.0.0.jar";
+            "hash" = "sha512-ZqCVYYacBvT2GmSQo51Hpcq77axMsscBH5UEE1avB6ThqZH2A7i36mk/+0w8p46JFv0Zg1rhNuqitchYpmUDoA==";
+        };
     in {
         "WQD4lKso" = _WQD4lKso;
         "brUo93wx" = _brUo93wx;
@@ -962,6 +977,9 @@ let
         "5Y3QmqNA" = _5Y3QmqNA;
         "bt5Snpn4" = _bt5Snpn4;
         "HyCyUWap" = _HyCyUWap;
+        "t4F81reG" = _t4F81reG;
+        "5iFf8LgZ" = _5iFf8LgZ;
+        "ECBCddZW" = _ECBCddZW;
         "forge-1.17.1" = _GLQWT0n3;
         "forge-1.18" = _f5PzGwxM;
         "forge-1.18.1" = _b97p9Y96;
@@ -976,8 +994,9 @@ let
         "forge-1.19.4" = _Pm4syPSy;
         "forge-1.20.1" = _YHTMDq85;
         "neoforge-1.21.1" = _ADxNEmse;
-        "neoforge-26.1.2" = _bt5Snpn4;
-        "neoforge-26.2" = _HyCyUWap;
+        "neoforge-26.1.2" = _5iFf8LgZ;
+        "neoforge-26.2" = _t4F81reG;
+        "neoforge-26.3" = _ECBCddZW;
         "pkg-1.17.1-2.0.7" = _WQD4lKso;
         "pkg-1.17.1-2.0.8" = _brUo93wx;
         "pkg-1.17.1-2.0.9" = _lfWbLwvn;
@@ -1138,7 +1157,10 @@ let
         "pkg-26.2-8.0.1" = _5Y3QmqNA;
         "pkg-26.1.2-7.0.7" = _bt5Snpn4;
         "pkg-26.2-8.0.2" = _HyCyUWap;
-        "default" = _HyCyUWap;
+        "pkg-26.2-8.0.3" = _t4F81reG;
+        "pkg-26.1.2-7.0.8" = _5iFf8LgZ;
+        "pkg-26.3-9.0.0" = _ECBCddZW;
+        "default" = _ECBCddZW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "libx";

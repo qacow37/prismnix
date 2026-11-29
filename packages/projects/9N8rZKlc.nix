@@ -31,6 +31,11 @@ let
             "file" = "Login-Plugin.jar";
             "hash" = "sha512-6CvxMHIE07Hjcr5ryGmV1OOYCcoYswcPIvaPU/Of4aQCMRLt3mkaW9376SLx/ExNmInV/gIapzzwV6epi3XOKg==";
         };
+        _ctBGX6hq = {
+            "id" = "ctBGX6hq";
+            "file" = "LoginSecurity-1.0.0 (2).jar";
+            "hash" = "sha512-l+4MOIgWIktGrreZMPNZ29ZPtnMplQpjb30PGAcWLUU9XByzkZCU7gPeMIL/o1HM9Otj3LJOekPLO79plRABpw==";
+        };
     in {
         "CppxpJSI" = _CppxpJSI;
         "7AbwBkiC" = _7AbwBkiC;
@@ -38,25 +43,27 @@ let
         "XMiAmyvy" = _XMiAmyvy;
         "rxtvWDcX" = _rxtvWDcX;
         "De3rfRBC" = _De3rfRBC;
-        "paper-1.21.4" = _CppxpJSI;
-        "paper-1.21" = _7AbwBkiC;
-        "paper-1.21.1" = _JXOQ952C;
-        "paper-1.21.2" = _XMiAmyvy;
-        "paper-1.21.3" = _rxtvWDcX;
-        "paper-1.21.5" = _De3rfRBC;
-        "paper-1.21.6" = _De3rfRBC;
-        "paper-1.21.7" = _De3rfRBC;
-        "paper-1.21.8" = _De3rfRBC;
-        "paper-1.21.9" = _De3rfRBC;
-        "paper-1.21.10" = _De3rfRBC;
-        "paper-1.21.11" = _De3rfRBC;
+        "ctBGX6hq" = _ctBGX6hq;
+        "paper-1.21.4" = _ctBGX6hq;
+        "paper-1.21" = _ctBGX6hq;
+        "paper-1.21.1" = _ctBGX6hq;
+        "paper-1.21.2" = _ctBGX6hq;
+        "paper-1.21.3" = _ctBGX6hq;
+        "paper-1.21.5" = _ctBGX6hq;
+        "paper-1.21.6" = _ctBGX6hq;
+        "paper-1.21.7" = _ctBGX6hq;
+        "paper-1.21.8" = _ctBGX6hq;
+        "paper-1.21.9" = _ctBGX6hq;
+        "paper-1.21.10" = _ctBGX6hq;
+        "paper-1.21.11" = _ctBGX6hq;
         "pkg-1.4" = _CppxpJSI;
         "pkg-1.0" = _7AbwBkiC;
         "pkg-1.1" = _JXOQ952C;
         "pkg-1.2" = _XMiAmyvy;
         "pkg-1.3" = _rxtvWDcX;
         "pkg-2" = _De3rfRBC;
-        "default" = _De3rfRBC;
+        "pkg-1.0.1" = _ctBGX6hq;
+        "default" = _ctBGX6hq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "login-security-professional";

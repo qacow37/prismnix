@@ -66,6 +66,11 @@ let
             "file" = "steve-ai-mod-1.8.1.jar";
             "hash" = "sha512-RMBe68OgccMDh+HM0DDIGozeuAv5y4qscmH+qLjsfQ0EQppY1yaQhMxet6W7KlwNxB/ZLP1v4TZnOH18sp463A==";
         };
+        _IJTP61ij = {
+            "id" = "IJTP61ij";
+            "file" = "steve-ai-mod-1.9.0.jar";
+            "hash" = "sha512-XCqR4w/IW9FGtWt6aIbzc8alr3/goH/BJ3rk94267HZRtmUfDBfhrqTt7+H3TEj6o/VHc4NavJxvXRT1XyrlDw==";
+        };
     in {
         "MDXYZCNp" = _MDXYZCNp;
         "tVRmwNi0" = _tVRmwNi0;
@@ -80,6 +85,7 @@ let
         "miyYHjpj" = _miyYHjpj;
         "SSFYPp0w" = _SSFYPp0w;
         "1o8J41If" = _1o8J41If;
+        "IJTP61ij" = _IJTP61ij;
         "forge-1.20.1" = _1o8J41If;
         "forge-1.20.2" = _M6cqIL8p;
         "forge-1.20.3" = _M6cqIL8p;
@@ -87,6 +93,7 @@ let
         "forge-1.20.5" = _M6cqIL8p;
         "forge-1.20.6" = _M6cqIL8p;
         "forge-1.20" = _M6cqIL8p;
+        "forge-26.3" = _IJTP61ij;
         "pkg-1.0.0" = _MDXYZCNp;
         "pkg-1.1.0" = _tVRmwNi0;
         "pkg-1.2.0" = _DEGHvPcd;
@@ -100,7 +107,8 @@ let
         "pkg-1.7.1" = _miyYHjpj;
         "pkg-1.8.0" = _SSFYPp0w;
         "pkg-1.8.1" = _1o8J41If;
-        "default" = _1o8J41If;
+        "pkg-1.9.0" = _IJTP61ij;
+        "default" = _IJTP61ij;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "steve-ai";

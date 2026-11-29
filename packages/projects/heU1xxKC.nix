@@ -51,6 +51,31 @@ let
             "file" = "shovel-to-grass-1.0.0+mc26.3.jar";
             "hash" = "sha512-rz3YHhyyxvyzt22H/JmUoN8EcAE/dRZ7EuZhsQq55c36P6jRbi96rQw4sM3GpSEzqdYBHaxnsFk1n5zb4mw4VQ==";
         };
+        _hcMHXivU = {
+            "id" = "hcMHXivU";
+            "file" = "shovel-to-grass-1.0.1+mc26.1.2.jar";
+            "hash" = "sha512-Av2meX/28u3gx1+6PlMzoyrLkHIHjzjWtS3+yvKGM31rSKkuGfBvpLgok1MgCnxgMQRQaypZZv7LIeMtWYfaUQ==";
+        };
+        _QviWn88n = {
+            "id" = "QviWn88n";
+            "file" = "shovel-to-grass-1.0.1+mc26.2.jar";
+            "hash" = "sha512-M2RgBQeGqVKk6IwPcqHthWHyujDx+ARF0K5yg1cs/3e3Vk3yU/F7nIBOrdG+ZQIJOAzK99W2SLs1Hm+QVIG7xQ==";
+        };
+        _yVSqRcgg = {
+            "id" = "yVSqRcgg";
+            "file" = "shovel-to-grass-1.0.1+mc26.3.jar";
+            "hash" = "sha512-p44kmvXZOkBiU/xZOiaDVb6PolzRVsq7+KzDN7OvNY+iqPbjCF1zaLg/cSgRUcZ+MWxbjGqu5WXw7Iq3OVz4qA==";
+        };
+        _urYLquef = {
+            "id" = "urYLquef";
+            "file" = "shovel-to-grass-1.0.2+mc26.2.jar";
+            "hash" = "sha512-CBu274NenghB+bDF6vwSOPFBuTKhzuWAvlKKZcesE8VxxKfbubjtlN2I8ChUYMBNqxHue+yKUsTcHu3DMVOEew==";
+        };
+        _OVW9v2ee = {
+            "id" = "OVW9v2ee";
+            "file" = "shovel-to-grass-1.0.2+mc26.3.jar";
+            "hash" = "sha512-fZgpjsYEKZ8eslZDbn08+InCMLUnpw5XSPzEwu3w6b4V4NcPTjn0u1P/gG6iM0yAPxzpUGPdhoQytBQ8ODef/Q==";
+        };
     in {
         "x0CpFuVf" = _x0CpFuVf;
         "nlFNNZ0W" = _nlFNNZ0W;
@@ -62,6 +87,11 @@ let
         "wXBjXR3n" = _wXBjXR3n;
         "OmRvybmZ" = _OmRvybmZ;
         "5shHWpgZ" = _5shHWpgZ;
+        "hcMHXivU" = _hcMHXivU;
+        "QviWn88n" = _QviWn88n;
+        "yVSqRcgg" = _yVSqRcgg;
+        "urYLquef" = _urYLquef;
+        "OVW9v2ee" = _OVW9v2ee;
         "fabric-1.21.5" = _x0CpFuVf;
         "fabric-1.21.4" = _nlFNNZ0W;
         "fabric-1.20.1" = _aaVaND69;
@@ -69,13 +99,15 @@ let
         "fabric-1.21.6" = _QK1bUZGF;
         "fabric-1.21.7" = _8fy45OVY;
         "fabric-1.21.8" = _qB46lF0H;
-        "fabric-26.1.2" = _wXBjXR3n;
-        "fabric-26.1.1" = _wXBjXR3n;
-        "fabric-26.1" = _wXBjXR3n;
-        "fabric-26.2" = _OmRvybmZ;
-        "fabric-26.3" = _5shHWpgZ;
+        "fabric-26.1.2" = _hcMHXivU;
+        "fabric-26.1.1" = _hcMHXivU;
+        "fabric-26.1" = _hcMHXivU;
+        "fabric-26.2" = _urYLquef;
+        "fabric-26.3" = _OVW9v2ee;
         "pkg-1.0.0" = _5shHWpgZ;
-        "default" = _5shHWpgZ;
+        "pkg-1.0.1" = _yVSqRcgg;
+        "pkg-1.0.2" = _OVW9v2ee;
+        "default" = _OVW9v2ee;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "path-to-grass+";

@@ -311,6 +311,26 @@ let
             "file" = "HexAutomata-forge-1.20.1-0.3.5.2.jar";
             "hash" = "sha512-dQU6Q25xWjEgXh4prjLT/wwWw1QN9p6sy+oEJFPxY6OTUbv2hsD83Mt6pt8wsOC9SLDM7usScF0xnwOGeT2Tvw==";
         };
+        _PdBJ1ypj = {
+            "id" = "PdBJ1ypj";
+            "file" = "HexAutomata-fabric-1.21.1-0.3.5.3.pre68.jar";
+            "hash" = "sha512-MYtG4Gzp9sD3ykKIDONpveGcKE9d9UYZo/S69WVVc2c4r/NjrWudmNkBXDpI8rgPgQZYX/2KIUKFOT3x2ON2uw==";
+        };
+        _MAQomDJm = {
+            "id" = "MAQomDJm";
+            "file" = "HexAutomata-neoforge-1.21.1-0.3.5.3.pre68.jar";
+            "hash" = "sha512-kKTy57b7IZzzcp9zmdaiiRmyVL2jhyawJWoAs2/1oY7C26MNSZEBfEldNrCpSkfGVCJJmhHbDkQQSJ3ZOLxdXQ==";
+        };
+        _9pdYkfb5 = {
+            "id" = "9pdYkfb5";
+            "file" = "HexAutomata-fabric-1.20.1-0.3.5.3.jar";
+            "hash" = "sha512-kO/lTkBF+xXsbDbXiBteaBVOH10bSN+7QGodcwnXEgnYB0P2JChZC5oyzpxlbdoiqJFJkJq6Q24F3r9WslWnXA==";
+        };
+        _wjOS5tYC = {
+            "id" = "wjOS5tYC";
+            "file" = "HexAutomata-forge-1.20.1-0.3.5.3.jar";
+            "hash" = "sha512-Q7ICqJoUHJYTen134YW+jBblS5ugwG49bP68guJy/slsRqwLLGyTH8SzBAIm2SCsy0085G/b9AUbYHW0ptb6mA==";
+        };
     in {
         "DokFPO3C" = _DokFPO3C;
         "D9aEaTu3" = _D9aEaTu3;
@@ -374,10 +394,14 @@ let
         "HJDE492I" = _HJDE492I;
         "7fi3bOOs" = _7fi3bOOs;
         "ctC1y0cp" = _ctC1y0cp;
-        "fabric-1.20.1" = _7fi3bOOs;
-        "fabric-1.21.1" = _wCPc12q0;
-        "forge-1.20.1" = _ctC1y0cp;
-        "neoforge-1.21.1" = _HJDE492I;
+        "PdBJ1ypj" = _PdBJ1ypj;
+        "MAQomDJm" = _MAQomDJm;
+        "9pdYkfb5" = _9pdYkfb5;
+        "wjOS5tYC" = _wjOS5tYC;
+        "fabric-1.20.1" = _9pdYkfb5;
+        "fabric-1.21.1" = _PdBJ1ypj;
+        "forge-1.20.1" = _wjOS5tYC;
+        "neoforge-1.21.1" = _MAQomDJm;
         "pkg-1.20.1-0.1" = _D9aEaTu3;
         "pkg-1.20.1-0.1.0.1" = _8WL0Inc8;
         "pkg-1.20.1-0.1.1" = _U7g7uNBR;
@@ -403,7 +427,9 @@ let
         "pkg-1.21.1-0.3.5.1.pre64" = _Ywp4qrmc;
         "pkg-1.21.1-0.3.5.2.pre64" = _HJDE492I;
         "pkg-1.20.1-0.3.5.2" = _ctC1y0cp;
-        "default" = _ctC1y0cp;
+        "pkg-1.21.1-0.3.5.3.pre68" = _MAQomDJm;
+        "pkg-1.20.1-0.3.5.3" = _wjOS5tYC;
+        "default" = _wjOS5tYC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hexautomata";

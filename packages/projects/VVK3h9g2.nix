@@ -76,6 +76,46 @@ let
             "file" = "quiver-neoforge-26.3-1.1.0.jar";
             "hash" = "sha512-B4KWdFcg1kryz8p0kf0AB36CsfVWSH259le8xjrfLvnNOp6hClm1b1en3VPHU/seR9NKd/tLdBx0erR6aPxmMg==";
         };
+        _D3XVMNGq = {
+            "id" = "D3XVMNGq";
+            "file" = "quiver-fabric-1.20.1-1.1.0.jar";
+            "hash" = "sha512-Q4CXlU/eEBRdosnFCNJmkSrkfLC0luAjFXRiVbMOZaNbktsOT8TRFhd66FAt8wldROw0zBcsI7gqSdD1fFeddw==";
+        };
+        _SAYJg1rH = {
+            "id" = "SAYJg1rH";
+            "file" = "quiver-fabric-1.21.1-1.1.0.jar";
+            "hash" = "sha512-Y2CRlJGNiGf/xP/gCcMY2Q9BSrS0bCFM+lgKg4zRwizR0DZ8mgDoig7LZiV/uGyhIxv+XA2ZgK7DkZZTVHctRA==";
+        };
+        _ikyYcOiD = {
+            "id" = "ikyYcOiD";
+            "file" = "quiver-forge-1.20.1-1.1.0.jar";
+            "hash" = "sha512-F/nU2ENoYPNTKxdhuziJ0w8SM9nXKC2moz1AAmpMgja/aA7etkLk+Yl0hpbr3q7SxlWo4R/7O6vrTWCKzUvKgA==";
+        };
+        _AxcLNFYb = {
+            "id" = "AxcLNFYb";
+            "file" = "quiver-forge-1.21.1-1.1.0.jar";
+            "hash" = "sha512-bW9hK0rC+X6cBdejqcvKaTVZhTit7nP6MKYD+Xa036BG3GInhN3qMUV5zbcAor9dqFLrdm1vrV4TxC1LhYQw+g==";
+        };
+        _fGs95IyZ = {
+            "id" = "fGs95IyZ";
+            "file" = "quiver-neoforge-1.21.1-1.1.0.jar";
+            "hash" = "sha512-9bGZb1zMipN+RfS09E04oLx6UtA42JDY7QrxzjOFH2Vj1DWZ9BB1kssdFDnMWf2d8lSE3lgaLQgVegk9/53+cQ==";
+        };
+        _RB0FsZhK = {
+            "id" = "RB0FsZhK";
+            "file" = "quiver-fabric-1.21.11-1.1.0.jar";
+            "hash" = "sha512-dXraA9l9sCz++PntJhzufYtwD0pIoLUSAak/flnGjsIUTBLGMwt34wYX0M9ndqUufFGCnkSIQu43dLTnmwrfuw==";
+        };
+        _pYnB5g2b = {
+            "id" = "pYnB5g2b";
+            "file" = "quiver-forge-1.21.11-1.1.0.jar";
+            "hash" = "sha512-bj78qcZCSHUVVU5Ls6fqFbyBUVNpHvSDaelwUrfiEkNdcOsB9vbh7JqPdfz2sgjlNeKKynJfudvmNOFYtJUCZw==";
+        };
+        _ocFvLC6y = {
+            "id" = "ocFvLC6y";
+            "file" = "quiver-neoforge-1.21.11-1.1.0.jar";
+            "hash" = "sha512-qECZmpnJ0h+T8P0Pjbo1Qco76um3vP8zvIupzcAhD4xoKfRCAcI+ODB++SvC5mx1WvUM4vq0YWH48pMrNMog+Q==";
+        };
     in {
         "Mpc9m5W1" = _Mpc9m5W1;
         "i6VIHRCo" = _i6VIHRCo;
@@ -92,24 +132,40 @@ let
         "iiZd1wCt" = _iiZd1wCt;
         "Vw4ztIXo" = _Vw4ztIXo;
         "VFweTJ4g" = _VFweTJ4g;
+        "D3XVMNGq" = _D3XVMNGq;
+        "SAYJg1rH" = _SAYJg1rH;
+        "ikyYcOiD" = _ikyYcOiD;
+        "AxcLNFYb" = _AxcLNFYb;
+        "fGs95IyZ" = _fGs95IyZ;
+        "RB0FsZhK" = _RB0FsZhK;
+        "pYnB5g2b" = _pYnB5g2b;
+        "ocFvLC6y" = _ocFvLC6y;
         "fabric-26.1" = _4bhPUe3L;
         "fabric-26.1.1" = _4bhPUe3L;
         "fabric-26.1.2" = _4bhPUe3L;
         "fabric-26.2" = _fLt1CYGe;
         "fabric-26.3" = _2rVyg0QC;
+        "fabric-1.20.1" = _D3XVMNGq;
+        "fabric-1.21.1" = _SAYJg1rH;
+        "fabric-1.21.11" = _RB0FsZhK;
         "forge-26.1" = _LZxFz2U5;
         "forge-26.1.1" = _LZxFz2U5;
         "forge-26.1.2" = _LZxFz2U5;
         "forge-26.2" = _dsl5xXH4;
         "forge-26.3" = _njsn1xR4;
+        "forge-1.20.1" = _ikyYcOiD;
+        "forge-1.21.1" = _AxcLNFYb;
+        "forge-1.21.11" = _pYnB5g2b;
         "neoforge-26.1" = _iiZd1wCt;
         "neoforge-26.1.1" = _iiZd1wCt;
         "neoforge-26.1.2" = _iiZd1wCt;
         "neoforge-26.2" = _Vw4ztIXo;
         "neoforge-26.3" = _VFweTJ4g;
+        "neoforge-1.21.1" = _fGs95IyZ;
+        "neoforge-1.21.11" = _ocFvLC6y;
         "pkg-1.0.2" = _QPBB94Ic;
-        "pkg-1.1.0" = _VFweTJ4g;
-        "default" = _VFweTJ4g;
+        "pkg-1.1.0" = _ocFvLC6y;
+        "default" = _ocFvLC6y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quivers";

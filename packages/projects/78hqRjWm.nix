@@ -26,19 +26,26 @@ let
             "file" = "hostile_skies-0.2.6.jar";
             "hash" = "sha512-qstg0jkqos82QX1g+Vr9TuM05cTj0KQm39PbHF/wnuASzJQplb2ficZ7CO0Zz5RsRnQxOG6X3IkxmYBKgX2TQw==";
         };
+        _4ksgKq8K = {
+            "id" = "4ksgKq8K";
+            "file" = "hostile_skies-0.3.0.jar";
+            "hash" = "sha512-W/O18+QqA/S2fb2kk5SzYpAp/mEbvtknevqZXxvKXcIs8l7g3YLI7jE6YU62ZKNxzlp4Qcfmq8bqDYQvUHfkAA==";
+        };
     in {
         "8rzacz2n" = _8rzacz2n;
         "LY1dG8e7" = _LY1dG8e7;
         "pTrBnn4H" = _pTrBnn4H;
         "9zWwvoAx" = _9zWwvoAx;
         "HaZ4GxKd" = _HaZ4GxKd;
-        "neoforge-1.21.1" = _HaZ4GxKd;
+        "4ksgKq8K" = _4ksgKq8K;
+        "neoforge-1.21.1" = _4ksgKq8K;
         "pkg-0.1.0" = _8rzacz2n;
         "pkg-0.1.5" = _LY1dG8e7;
         "pkg-0.2.0" = _pTrBnn4H;
         "pkg-0.2.5" = _9zWwvoAx;
         "pkg-0.2.6" = _HaZ4GxKd;
-        "default" = _HaZ4GxKd;
+        "pkg-0.3.0" = _4ksgKq8K;
+        "default" = _4ksgKq8K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-hostile-skies";

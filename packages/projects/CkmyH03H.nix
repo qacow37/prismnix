@@ -41,6 +41,11 @@ let
             "file" = "Drew's Christmas Jukebox v1.2.1.zip";
             "hash" = "sha512-GEYosOPPnKS+BuFMJiAFa35xsNqdLoXjUbhZ14G08mjMsaXcukJk0WVtCp/M443tDPTUAybDoLjmJnNoHbbEpQ==";
         };
+        _KYAR0KaY = {
+            "id" = "KYAR0KaY";
+            "file" = "Drew's Christmas Jukebox v1.3.0.zip";
+            "hash" = "sha512-PUPkFryO6G+2PaebhZA622SfpAq4NnXNPihU9kzLtGoJ8sPRsAAW5h+kIgzRjSNpqFUSG9xcwfEOlVmrWItJOw==";
+        };
     in {
         "yMTP64pI" = _yMTP64pI;
         "zQUm628X" = _zQUm628X;
@@ -50,8 +55,9 @@ let
         "BX3vSUS4" = _BX3vSUS4;
         "GtWfTOA9" = _GtWfTOA9;
         "Wxup0woy" = _Wxup0woy;
-        "minecraft-26.2" = _Wxup0woy;
-        "minecraft-26.3" = _Wxup0woy;
+        "KYAR0KaY" = _KYAR0KaY;
+        "minecraft-26.2" = _KYAR0KaY;
+        "minecraft-26.3" = _KYAR0KaY;
         "pkg-1.0.0-Beta.1" = _yMTP64pI;
         "pkg-1.0.0-beta.2" = _zQUm628X;
         "pkg-1.0.0-beta.3" = _P4nBXMLZ;
@@ -60,7 +66,8 @@ let
         "pkg-1.1.0" = _BX3vSUS4;
         "pkg-1.1.1" = _GtWfTOA9;
         "pkg-1.2.1" = _Wxup0woy;
-        "default" = _Wxup0woy;
+        "pkg-1.3.0" = _KYAR0KaY;
+        "default" = _KYAR0KaY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "drews-christmas-jukebox";

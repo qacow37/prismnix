@@ -206,6 +206,11 @@ let
             "file" = "EpicfightDawnDay-20.15.1.20.1.jar";
             "hash" = "sha512-48nwH+BGESKPMmD2WMB7No3vx6uEFI5mrd/YeK+Cy3YEMCM/s8gdJ1K6QZzm+TC+0wcsnYzLraVavrFbywVmkw==";
         };
+        _YXqpcd14 = {
+            "id" = "YXqpcd14";
+            "file" = "EpicfightDawnDay-20.15.1.20.2.jar";
+            "hash" = "sha512-NhBt5IMJoTFOKz0r+0QX8yQHJkRKFljXbDU78pIgezS20G4oFu58WUDR+lsOxJjShfunMRfOGavOI5UhbqO82Q==";
+        };
     in {
         "ZeSWGQGK" = _ZeSWGQGK;
         "ZSmSgKiP" = _ZSmSgKiP;
@@ -248,7 +253,8 @@ let
         "MedR0IvG" = _MedR0IvG;
         "mL0urgie" = _mL0urgie;
         "I6nJI4lX" = _I6nJI4lX;
-        "forge-1.20.1" = _I6nJI4lX;
+        "YXqpcd14" = _YXqpcd14;
+        "forge-1.20.1" = _YXqpcd14;
         "neoforge-1.21.1" = _kCZCK2dK;
         "pkg-20.14.1.0.0" = _ZeSWGQGK;
         "pkg-20.14.1.1.0" = _ZSmSgKiP;
@@ -291,7 +297,8 @@ let
         "pkg-20.14.1.19.1" = _MedR0IvG;
         "pkg-20.14.1.19.2" = _mL0urgie;
         "pkg-20.15.1.20.1" = _I6nJI4lX;
-        "default" = _I6nJI4lX;
+        "pkg-20.15.1.20.2" = _YXqpcd14;
+        "default" = _YXqpcd14;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "epic-fight-dawn-day";

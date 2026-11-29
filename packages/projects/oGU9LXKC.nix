@@ -111,6 +111,11 @@ let
             "file" = "BlockMeter-21-26.2.jar";
             "hash" = "sha512-rjdqKk5Oon32Cfw2kf7kkm8I9hL/k5aH+hIKovBD3r4d5hWusq1XtaaWoJNhxMAgrwqhlIOijZUbOvD/nza/JQ==";
         };
+        _IgD1rBUY = {
+            "id" = "IgD1rBUY";
+            "file" = "BlockMeter-23-26.3.jar";
+            "hash" = "sha512-dxhxyOgAlwepDhTWXKQBy8xxfkwpP1hEbf6MP7LsJwyqckcehlLivUD3M2YSab2Icf4bLKrfp7ELvgyOlk7Q3A==";
+        };
     in {
         "rqzE7cU2" = _rqzE7cU2;
         "Sp0n5r1E" = _Sp0n5r1E;
@@ -134,6 +139,7 @@ let
         "AOmW58vr" = _AOmW58vr;
         "97uWlRe8" = _97uWlRe8;
         "xpxSmDgO" = _xpxSmDgO;
+        "IgD1rBUY" = _IgD1rBUY;
         "fabric-1.18.2" = _rqzE7cU2;
         "fabric-1.19" = _JEMRlxY2;
         "fabric-1.19.1" = _JEMRlxY2;
@@ -161,6 +167,7 @@ let
         "fabric-26.1.1" = _97uWlRe8;
         "fabric-26.1.2" = _97uWlRe8;
         "fabric-26.2" = _xpxSmDgO;
+        "fabric-26.3" = _IgD1rBUY;
         "pkg-1.6" = _rqzE7cU2;
         "pkg-v1.7.9" = _Sp0n5r1E;
         "pkg-v1.7.10" = _JEMRlxY2;
@@ -183,7 +190,8 @@ let
         "pkg-1.19" = _AOmW58vr;
         "pkg-20" = _97uWlRe8;
         "pkg-22" = _xpxSmDgO;
-        "default" = _xpxSmDgO;
+        "pkg-23" = _IgD1rBUY;
+        "default" = _IgD1rBUY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blockmeter";

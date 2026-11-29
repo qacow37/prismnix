@@ -41,6 +41,16 @@ let
             "file" = "eeeabsmobs-1.0.2-fabric-1.21.11.jar";
             "hash" = "sha512-ltTW9olo4HWzT/v8hC/JW94Aw/vtHDKH/ehviZkukMxI2peDWtBk75b6QVokt00WdVj7a61U0LaTG7hAFjhxDw==";
         };
+        _vPHf3wlq = {
+            "id" = "vPHf3wlq";
+            "file" = "eeeabsmobs-1.21.1-1.0.3-fabric.jar";
+            "hash" = "sha512-zhtQBU0kpzR3kh85AmMkqOxwA2khvZiWm6jlRaOHOaA0qti4e5Tw/9sX9Ra4FRHv08d2omyITP7ltz/U+i+spA==";
+        };
+        _1k5wSTn8 = {
+            "id" = "1k5wSTn8";
+            "file" = "eeeabsmobs-1.21.1-1.0.3-neoforge.jar";
+            "hash" = "sha512-4vGJvyoukG+sI6i3tWKoYISjljXaE0BpzCK9gWg2QJZD4twvfTFYXxVbU4/dy5Il1xri4Tku1zaWBf0UurVD/g==";
+        };
     in {
         "CVRZRaz4" = _CVRZRaz4;
         "1zHeChYo" = _1zHeChYo;
@@ -50,15 +60,18 @@ let
         "VToWSvw2" = _VToWSvw2;
         "i2CRcnB1" = _i2CRcnB1;
         "EBZZcsQP" = _EBZZcsQP;
-        "neoforge-1.21.1" = _i2CRcnB1;
+        "vPHf3wlq" = _vPHf3wlq;
+        "1k5wSTn8" = _1k5wSTn8;
+        "neoforge-1.21.1" = _1k5wSTn8;
         "forge-1.21.1" = _VToWSvw2;
-        "fabric-1.21.1" = _TxLljHmi;
+        "fabric-1.21.1" = _vPHf3wlq;
         "fabric-1.21.11" = _EBZZcsQP;
         "pkg-1.0.0" = _CVRZRaz4;
         "pkg-1.0.1" = _sSmkQpPo;
         "pkg-1.0.2" = _i2CRcnB1;
         "pkg-1.0.2-mc1.21.11" = _EBZZcsQP;
-        "default" = _EBZZcsQP;
+        "pkg-1.0.3" = _1k5wSTn8;
+        "default" = _1k5wSTn8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eeeabs-mobs-unofficial";

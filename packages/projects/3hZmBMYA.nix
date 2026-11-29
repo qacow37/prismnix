@@ -126,6 +126,56 @@ let
             "file" = "immersive_gateways-neoforge-0.0.7.jar";
             "hash" = "sha512-O/XcL25+O7hxPbsLRx3s4gRCI5GncF5iZAZehuL6kmbL5SHZG1PruhnSf57AZAgEHA/2dhdsl7oqednT/Ji0kg==";
         };
+        _tzyItRgl = {
+            "id" = "tzyItRgl";
+            "file" = "immersive_gateways-fabric-0.0.8.jar";
+            "hash" = "sha512-G48BwRL+BlQMSE9fzFLDKI+C4UkTMvGXTpvO1Z1WQnMS2eYcEOtXrVjB4eS4j1Zg2ikt+Ipm16I1Z3p+HZrzuw==";
+        };
+        _oaoAtr1e = {
+            "id" = "oaoAtr1e";
+            "file" = "immersive_gateways-neoforge-0.0.8.jar";
+            "hash" = "sha512-9ey74leKU0RQH0iOlszXKedbztDCaBRymgWS3O3Q4RkbEb3JI3DFMK0n8NWb9kRpAF8qkfBIzeO6xxm/parmaw==";
+        };
+        _KlQPMc2Z = {
+            "id" = "KlQPMc2Z";
+            "file" = "immersive_gateways-fabric-0.0.8.jar";
+            "hash" = "sha512-L9YyOrq/D/Doa/SQIi1lBOnzFxq8P5/mU0014qVe8ZK82tNTsgd0ubtoAsndE77avrTaBnDFKeLHqcev13uZWA==";
+        };
+        _bzXDdLq3 = {
+            "id" = "bzXDdLq3";
+            "file" = "immersive_gateways-neoforge-0.0.8.jar";
+            "hash" = "sha512-8bo4B+CaNPfwTwf6IAOWMoMM6llAZBgllkSB6U6/DHvzfHPRxYXsJqKOOicqCbe5MryoQzHtQ+PsXXQCxotUSw==";
+        };
+        _va5wDEYz = {
+            "id" = "va5wDEYz";
+            "file" = "immersive_gateways-fabric-0.0.8.jar";
+            "hash" = "sha512-amSb4Wecj8LI4g1OqTckZZ876U7ujb37f6ScPwrxypF6v4eVsHiYCHxQIKW5LxAyfzRLSjJs3MTQtc9L7R8hhw==";
+        };
+        _bI40UXjJ = {
+            "id" = "bI40UXjJ";
+            "file" = "immersive_gateways-neoforge-0.0.8.jar";
+            "hash" = "sha512-dy7q33ga1fyRcZd9I9IS3LsGPKO/DHMm8RtH69la2ebwj8YicNFdS1enySZ5E79OAIhtKgmbWxgOS9XWPxKFWg==";
+        };
+        _PftgzEFn = {
+            "id" = "PftgzEFn";
+            "file" = "immersive_gateways-fabric-0.0.8.jar";
+            "hash" = "sha512-Vu0or1jIQCsYLjYY/EzG+urz5yKWQU4luLu6Kz1UCFLxor9m8hPzgbxa5RdoM/Z7VcO1qeA0xsGI+TXEQDxWoA==";
+        };
+        _NqIImR3C = {
+            "id" = "NqIImR3C";
+            "file" = "immersive_gateways-neoforge-0.0.8.jar";
+            "hash" = "sha512-Bx1f6ipLLZClFsluZI82KhS48FUELtMx5SVzlboC80achefrISivaq83cCA6bu6kts/UOPGNe0pHavrSMX/2lA==";
+        };
+        _Tnhtmei6 = {
+            "id" = "Tnhtmei6";
+            "file" = "immersive_gateways-fabric-0.0.8+1.20.1.jar";
+            "hash" = "sha512-pquFZ1dXHuylYCKCBsroRS2uLtxPmXGoChR/4FlhHXB1RgRgNO9nT1v10Jf2NMpNAG/Wt6x8NowgTyIvnn/yGg==";
+        };
+        _FPpCUjSM = {
+            "id" = "FPpCUjSM";
+            "file" = "immersive_gateways-forge-0.0.8+1.20.1.jar";
+            "hash" = "sha512-IgO/PLbSrEBgT8Hqv05nGcSm/MQGXU/9/3k7FcUl4IzJp6rXYtPACO94xPFVXkGlKBJXHedNRbgfF461lYxXQQ==";
+        };
     in {
         "rhKJFfji" = _rhKJFfji;
         "VGGIx7Ab" = _VGGIx7Ab;
@@ -152,14 +202,26 @@ let
         "3BkcqcCx" = _3BkcqcCx;
         "rMqzTLPS" = _rMqzTLPS;
         "fjMvkMWf" = _fjMvkMWf;
-        "fabric-1.20.1" = _E8P1ZZcb;
-        "fabric-1.21.1" = _bPKzMRud;
-        "fabric-26.1.2" = _ia0YeQSV;
-        "fabric-26.2" = _rMqzTLPS;
-        "forge-1.20.1" = _jG6H1IXd;
-        "neoforge-1.21.1" = _E7XWGLib;
-        "neoforge-26.1.2" = _3BkcqcCx;
-        "neoforge-26.2" = _fjMvkMWf;
+        "tzyItRgl" = _tzyItRgl;
+        "oaoAtr1e" = _oaoAtr1e;
+        "KlQPMc2Z" = _KlQPMc2Z;
+        "bzXDdLq3" = _bzXDdLq3;
+        "va5wDEYz" = _va5wDEYz;
+        "bI40UXjJ" = _bI40UXjJ;
+        "PftgzEFn" = _PftgzEFn;
+        "NqIImR3C" = _NqIImR3C;
+        "Tnhtmei6" = _Tnhtmei6;
+        "FPpCUjSM" = _FPpCUjSM;
+        "fabric-1.20.1" = _Tnhtmei6;
+        "fabric-1.21.1" = _PftgzEFn;
+        "fabric-26.1.2" = _va5wDEYz;
+        "fabric-26.2" = _KlQPMc2Z;
+        "fabric-26.3" = _tzyItRgl;
+        "forge-1.20.1" = _FPpCUjSM;
+        "neoforge-1.21.1" = _NqIImR3C;
+        "neoforge-26.1.2" = _bI40UXjJ;
+        "neoforge-26.2" = _bzXDdLq3;
+        "neoforge-26.3" = _oaoAtr1e;
         "pkg-0.0.1+1.20.1" = _VGGIx7Ab;
         "pkg-0.0.2+1.20.1" = _AAgHGWDW;
         "pkg-0.0.3+1.20.1" = _cy1rWzA7;
@@ -172,7 +234,12 @@ let
         "pkg-0.0.7+1.21.1" = _E7XWGLib;
         "pkg-0.0.7+26.1.2" = _3BkcqcCx;
         "pkg-0.0.7+26.2" = _fjMvkMWf;
-        "default" = _fjMvkMWf;
+        "pkg-0.0.8+26.3" = _oaoAtr1e;
+        "pkg-0.0.8+26.2" = _bzXDdLq3;
+        "pkg-0.0.8+26.1.2" = _bI40UXjJ;
+        "pkg-0.0.8+1.21.1" = _NqIImR3C;
+        "pkg-0.0.8+1.20.1" = _FPpCUjSM;
+        "default" = _FPpCUjSM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-gateways";

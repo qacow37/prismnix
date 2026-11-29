@@ -76,6 +76,11 @@ let
             "file" = "betterpipes-1.21.1-3.0.7.jar";
             "hash" = "sha512-5Rqc9GsH159AmRsLpHVpLQJGLq3gALw1NnSjnlYVtib2aZu5JaoDPmMmmLWYfZlmu+8oG03LyrhVnBYNp3IqiA==";
         };
+        _KpibrGfU = {
+            "id" = "KpibrGfU";
+            "file" = "betterpipes-1.21.1-3.1.1.jar";
+            "hash" = "sha512-7EP23NuljkUlzJlB7WoPJ77ADvhKIaqNAaQIrjqPFQJXtzgcnU3IWG1hUbg4Hs9uxR4Rl8303UGy6s5wLBiSRw==";
+        };
     in {
         "hEtv1R73" = _hEtv1R73;
         "CUtfokgF" = _CUtfokgF;
@@ -92,9 +97,10 @@ let
         "5KI6BbTN" = _5KI6BbTN;
         "p0h3zEMA" = _p0h3zEMA;
         "aroEeqbQ" = _aroEeqbQ;
+        "KpibrGfU" = _KpibrGfU;
         "neoforge-1.20.6" = _YZlkrZFW;
         "neoforge-1.21" = _aroEeqbQ;
-        "neoforge-1.21.1" = _aroEeqbQ;
+        "neoforge-1.21.1" = _KpibrGfU;
         "neoforge-1.20.4" = _Kgyk2gPt;
         "neoforge-1.20.1" = _KXhWMITQ;
         "forge-1.20.1" = _KXhWMITQ;
@@ -107,7 +113,8 @@ let
         "pkg-3.0.2" = _5KI6BbTN;
         "pkg-3.0.6" = _p0h3zEMA;
         "pkg-3.0.7" = _aroEeqbQ;
-        "default" = _aroEeqbQ;
+        "pkg-3.1.1" = _KpibrGfU;
+        "default" = _KpibrGfU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-fluid-pipes";

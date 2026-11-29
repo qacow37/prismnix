@@ -186,6 +186,11 @@ let
             "file" = "havenbagspreview-26.2-1.1.2.jar";
             "hash" = "sha512-pdCBuHzXVvDyMd4yk6aNmlG0cAImeqB7UeLsKZLo/2igvmn3FuupFXJdua0IReWeVnb6J96UXvifieDeOg02ng==";
         };
+        _D2nosiH5 = {
+            "id" = "D2nosiH5";
+            "file" = "havenbagspreview-1.1.2-26.3.jar";
+            "hash" = "sha512-XmdXXkydWh+j7dJ7EPJt6VcoaKn5nYk09ALVyC3wy9ymZNPY2CaevobJnq3vBFF7sw2aDtue8TKJQtAqZAnbiQ==";
+        };
     in {
         "oRZ0SY3d" = _oRZ0SY3d;
         "lxAumBNK" = _lxAumBNK;
@@ -224,6 +229,7 @@ let
         "Go3N5I2W" = _Go3N5I2W;
         "cbN2jsrt" = _cbN2jsrt;
         "rUSAg1Yn" = _rUSAg1Yn;
+        "D2nosiH5" = _D2nosiH5;
         "fabric-1.17" = _cbN2jsrt;
         "fabric-1.17.1" = _cbN2jsrt;
         "fabric-1.18" = _tg9yMbkB;
@@ -254,6 +260,7 @@ let
         "fabric-1.21.10" = _D5svBNPF;
         "fabric-1.21.11" = _D5svBNPF;
         "fabric-26.2" = _rUSAg1Yn;
+        "fabric-26.3" = _D2nosiH5;
         "pkg-1.0.0" = _4mFMp5y3;
         "pkg-1.0.0+1.21.2" = _VrJ4rwZE;
         "pkg-1.0.0+1.21.5" = _RJqXIDAd;
@@ -286,7 +293,8 @@ let
         "pkg-1.1.2-fabric-1.20.6" = _Go3N5I2W;
         "pkg-1.1.2-fabric-1.17" = _cbN2jsrt;
         "pkg-1.1.2-fabric-26.2" = _rUSAg1Yn;
-        "default" = _rUSAg1Yn;
+        "pkg-1.1.2-fabric-26.3" = _D2nosiH5;
+        "default" = _D2nosiH5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "havenbagspreview";

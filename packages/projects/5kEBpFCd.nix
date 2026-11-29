@@ -116,6 +116,16 @@ let
             "file" = "mc-paint-1.10.0.jar";
             "hash" = "sha512-ZM9IPyKUAG5rikAnluTmO+gST1bB1sLESVDY/lSzHjUxnUOVWeuBixAPP9iXeRsjtQUSJXwjPRlVP7fhYhoQhA==";
         };
+        _JNcfoJw9 = {
+            "id" = "JNcfoJw9";
+            "file" = "mc_paint_v1.10.1_data_pack.zip";
+            "hash" = "sha512-fAafJVPaUpBovWsuLCKcN0zm0Rs3t+DEHHmTaCsvA7WJ3McPkRcRrA7QzlxaAkc3oQlEoPuQkhKbcYZBRAC90w==";
+        };
+        _z7rehzuC = {
+            "id" = "z7rehzuC";
+            "file" = "mc-paint-1.10.1.jar";
+            "hash" = "sha512-p5khKlcLd190ZSBcwsH0hRV0TOIXrUqXLEx7Dfy1Xy9v9r/i8wCUBDR1arDn40LQEta/Ouk3WtEcmNJ9HJoqtA==";
+        };
     in {
         "kC3Fe5JC" = _kC3Fe5JC;
         "fGnWYx6N" = _fGnWYx6N;
@@ -140,6 +150,8 @@ let
         "CqzGqsyU" = _CqzGqsyU;
         "rwMgPtFU" = _rwMgPtFU;
         "IViAs2f7" = _IViAs2f7;
+        "JNcfoJw9" = _JNcfoJw9;
+        "z7rehzuC" = _z7rehzuC;
         "datapack-1.19.4" = _kC3Fe5JC;
         "datapack-1.20" = _YTHiGrfD;
         "datapack-1.20.1" = _YTHiGrfD;
@@ -160,7 +172,7 @@ let
         "datapack-1.21.10" = _iQKDFzS2;
         "datapack-1.21.11" = _VcFPeEGV;
         "datapack-26.2" = _bKMPxyfC;
-        "datapack-26.3" = _rwMgPtFU;
+        "datapack-26.3" = _JNcfoJw9;
         "fabric-1.21" = _IEuHagxr;
         "fabric-1.21.1" = _IEuHagxr;
         "fabric-1.21.2" = _SvMMxBXe;
@@ -173,7 +185,7 @@ let
         "fabric-1.21.10" = _4JZdQBXN;
         "fabric-1.21.11" = _fy0DZdVj;
         "fabric-26.2" = _CqzGqsyU;
-        "fabric-26.3" = _IViAs2f7;
+        "fabric-26.3" = _z7rehzuC;
         "forge-1.21" = _IEuHagxr;
         "forge-1.21.1" = _IEuHagxr;
         "forge-1.21.2" = _SvMMxBXe;
@@ -186,7 +198,7 @@ let
         "forge-1.21.10" = _4JZdQBXN;
         "forge-1.21.11" = _fy0DZdVj;
         "forge-26.2" = _CqzGqsyU;
-        "forge-26.3" = _IViAs2f7;
+        "forge-26.3" = _z7rehzuC;
         "quilt-1.21" = _IEuHagxr;
         "quilt-1.21.1" = _IEuHagxr;
         "quilt-1.21.2" = _SvMMxBXe;
@@ -199,7 +211,7 @@ let
         "quilt-1.21.10" = _4JZdQBXN;
         "quilt-1.21.11" = _fy0DZdVj;
         "quilt-26.2" = _CqzGqsyU;
-        "quilt-26.3" = _IViAs2f7;
+        "quilt-26.3" = _z7rehzuC;
         "neoforge-1.21.2" = _SvMMxBXe;
         "neoforge-1.21.3" = _SvMMxBXe;
         "neoforge-1.21.4" = _k4n4cZOx;
@@ -210,7 +222,7 @@ let
         "neoforge-1.21.10" = _4JZdQBXN;
         "neoforge-1.21.11" = _fy0DZdVj;
         "neoforge-26.2" = _CqzGqsyU;
-        "neoforge-26.3" = _IViAs2f7;
+        "neoforge-26.3" = _z7rehzuC;
         "minecraft-26.3" = _rwMgPtFU;
         "pkg-0.6" = _kC3Fe5JC;
         "pkg-0.8" = _fGnWYx6N;
@@ -235,7 +247,9 @@ let
         "pkg-1.9.0+mod" = _CqzGqsyU;
         "pkg-1.10.0" = _rwMgPtFU;
         "pkg-1.10.0+mod" = _IViAs2f7;
-        "default" = _IViAs2f7;
+        "pkg-1.10.1" = _JNcfoJw9;
+        "pkg-1.10.1+mod" = _z7rehzuC;
+        "default" = _z7rehzuC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mc-paint";

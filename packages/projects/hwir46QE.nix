@@ -276,6 +276,26 @@ let
             "file" = "GoodMC-Fabric-26.3-6.0.4.1f.jar";
             "hash" = "sha512-wJscqB0k5UMpSy4oiiNoaJgOFzUbuJdicxgs+MO5ia+uEqzJc0l5CIvBETZwy3nife+MzbMvaUcpazuLtYTmTQ==";
         };
+        _cVQCM19l = {
+            "id" = "cVQCM19l";
+            "file" = "GoodMC-NeoForge-26.2-5.0.5.jar";
+            "hash" = "sha512-shBDwy8EK23dWpxq01mwLYYJxLWS3m5TsJTYS00plVFqRT3hgUH40WlOJACOaVtW4FFsypAVJap7byGgGtoaUQ==";
+        };
+        _WgNkHdpI = {
+            "id" = "WgNkHdpI";
+            "file" = "GoodMC-Fabric-26.2-5.0.5f.jar";
+            "hash" = "sha512-CXalhxsS85jH2NvJVE98RbFC6R2soGDI44p8mLY2TrTTY1lvEaFk3/j8f/SwKujb83DnfJ0U8wAfqHyqCqPwEQ==";
+        };
+        _OBLmh9Mn = {
+            "id" = "OBLmh9Mn";
+            "file" = "GoodMC-NeoForge-26.3-6.0.5.jar";
+            "hash" = "sha512-7ULnaeorjomUL1X5XRRjnw/IWqHQVkyQKqu6SxV4c4cDy6fkV/wSNXy4nyvfLliIGho6kTMPHxwE++kof4yH7Q==";
+        };
+        _8RM6MhR9 = {
+            "id" = "8RM6MhR9";
+            "file" = "GoodMC-Fabric-26.3-6.0.5f.jar";
+            "hash" = "sha512-YBlMzTmHxhzN0oNFc4u4Y0JZVSN+7qpIu9dNgNaeyGql7tLeSkrLmMHMKwM+CxJg3BBgwAp7pPxD5Mwjt6RgMA==";
+        };
     in {
         "xWn2Uva0" = _xWn2Uva0;
         "WSgpwSqe" = _WSgpwSqe;
@@ -332,14 +352,18 @@ let
         "t1upGLys" = _t1upGLys;
         "bVQiohcO" = _bVQiohcO;
         "TjX3m0bI" = _TjX3m0bI;
+        "cVQCM19l" = _cVQCM19l;
+        "WgNkHdpI" = _WgNkHdpI;
+        "OBLmh9Mn" = _OBLmh9Mn;
+        "8RM6MhR9" = _8RM6MhR9;
         "forge-1.12.2" = _HQKPAirH;
         "forge-1.20.1" = _VE6Qxfij;
         "neoforge-1.20.1" = _VE6Qxfij;
-        "neoforge-26.2" = _Jwm8qF0T;
-        "neoforge-26.3" = _t1upGLys;
+        "neoforge-26.2" = _cVQCM19l;
+        "neoforge-26.3" = _OBLmh9Mn;
         "fabric-1.20.1" = _G6PTwK23;
-        "fabric-26.2" = _YRgpyHPC;
-        "fabric-26.3" = _TjX3m0bI;
+        "fabric-26.2" = _WgNkHdpI;
+        "fabric-26.3" = _8RM6MhR9;
         "quilt-1.20.1" = _G6PTwK23;
         "pkg-0.1.0" = _xWn2Uva0;
         "pkg-0.1.1" = _WSgpwSqe;
@@ -396,7 +420,11 @@ let
         "pkg-6.0.4" = _t1upGLys;
         "pkg-6.0.4f" = _bVQiohcO;
         "pkg-6.0.4.1f" = _TjX3m0bI;
-        "default" = _TjX3m0bI;
+        "pkg-5.0.5" = _cVQCM19l;
+        "pkg-5.0.5f" = _WgNkHdpI;
+        "pkg-6.0.5" = _OBLmh9Mn;
+        "pkg-6.0.5f" = _8RM6MhR9;
+        "default" = _8RM6MhR9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "goodmc-old-combat";

@@ -406,6 +406,11 @@ let
             "file" = "ninjago_fixfixfixagain.jar";
             "hash" = "sha512-/GRw60kP/tXPrAq7KcKiZ09tsPEa57q6g7KO+L95ZpWaSWKHCjQJgDXTBLtkC5/qBBbdpsnmUUGIPHXJ/W7nHg==";
         };
+        _KJ7O7Smb = {
+            "id" = "KJ7O7Smb";
+            "file" = "ninjago_polish.jar";
+            "hash" = "sha512-GfF/H9plEj1xjTdU7XMo4u7slKmFjVHBIDOR4wwsB4vT/HDwYeTIaffatKe6gQhdRRPgoPDBLb0rHD+Poy0nog==";
+        };
     in {
         "T1SioSO8" = _T1SioSO8;
         "1UaOjujs" = _1UaOjujs;
@@ -488,7 +493,8 @@ let
         "wleLoEqb" = _wleLoEqb;
         "L0RhC2Uc" = _L0RhC2Uc;
         "WcTy4jRz" = _WcTy4jRz;
-        "forge-1.20.1" = _WcTy4jRz;
+        "KJ7O7Smb" = _KJ7O7Smb;
+        "forge-1.20.1" = _KJ7O7Smb;
         "pkg-1" = _T1SioSO8;
         "pkg-2" = _1UaOjujs;
         "pkg-3" = _nkExCMaQ;
@@ -552,7 +558,8 @@ let
         "pkg-18.0.0" = _wleLoEqb;
         "pkg-18.0.1" = _L0RhC2Uc;
         "pkg-18.0.2" = _WcTy4jRz;
-        "default" = _WcTy4jRz;
+        "pkg-18.0.4" = _KJ7O7Smb;
+        "default" = _KJ7O7Smb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ninjago-palladium-addonpack";

@@ -11,9 +11,15 @@ let
             "file" = "LoginMe-1.0.1.jar";
             "hash" = "sha512-B1bNFB7knL5kYrZN2JnqereqcAKKmXRs96siAcrN0Tif7WBaLO3wCvRqw5H8XHupYtXgVqnJVbYRaOnykq+gZA==";
         };
+        _ZSgysxKX = {
+            "id" = "ZSgysxKX";
+            "file" = "LoginMe-2.0.0.jar";
+            "hash" = "sha512-EVDcTO8aAhVEsD3akDNWKbZOzs5oXXPOXxjkiB316SUW7vcy1GMCSIzmao0nr92DHiiKvxhTsnc1KXSAWC+E0g==";
+        };
     in {
         "IzaY0OCN" = _IzaY0OCN;
         "JEUbXjEt" = _JEUbXjEt;
+        "ZSgysxKX" = _ZSgysxKX;
         "paper-1.21" = _JEUbXjEt;
         "paper-1.21.1" = _JEUbXjEt;
         "paper-1.21.2" = _JEUbXjEt;
@@ -26,6 +32,11 @@ let
         "paper-1.21.9" = _JEUbXjEt;
         "paper-1.21.10" = _JEUbXjEt;
         "paper-1.21.11" = _JEUbXjEt;
+        "paper-26.1.2" = _ZSgysxKX;
+        "paper-26.1.1" = _ZSgysxKX;
+        "paper-26.1" = _ZSgysxKX;
+        "paper-26.2" = _ZSgysxKX;
+        "paper-26.3" = _ZSgysxKX;
         "spigot-1.21" = _JEUbXjEt;
         "spigot-1.21.1" = _JEUbXjEt;
         "spigot-1.21.2" = _JEUbXjEt;
@@ -38,6 +49,11 @@ let
         "spigot-1.21.9" = _JEUbXjEt;
         "spigot-1.21.10" = _JEUbXjEt;
         "spigot-1.21.11" = _JEUbXjEt;
+        "spigot-26.1.2" = _ZSgysxKX;
+        "spigot-26.1.1" = _ZSgysxKX;
+        "spigot-26.1" = _ZSgysxKX;
+        "spigot-26.2" = _ZSgysxKX;
+        "spigot-26.3" = _ZSgysxKX;
         "bukkit-1.21" = _JEUbXjEt;
         "bukkit-1.21.1" = _JEUbXjEt;
         "bukkit-1.21.2" = _JEUbXjEt;
@@ -50,6 +66,11 @@ let
         "bukkit-1.21.9" = _JEUbXjEt;
         "bukkit-1.21.10" = _JEUbXjEt;
         "bukkit-1.21.11" = _JEUbXjEt;
+        "bukkit-26.1.2" = _ZSgysxKX;
+        "bukkit-26.1.1" = _ZSgysxKX;
+        "bukkit-26.1" = _ZSgysxKX;
+        "bukkit-26.2" = _ZSgysxKX;
+        "bukkit-26.3" = _ZSgysxKX;
         "bungeecord-1.21" = _JEUbXjEt;
         "bungeecord-1.21.1" = _JEUbXjEt;
         "bungeecord-1.21.2" = _JEUbXjEt;
@@ -62,6 +83,11 @@ let
         "bungeecord-1.21.9" = _JEUbXjEt;
         "bungeecord-1.21.10" = _JEUbXjEt;
         "bungeecord-1.21.11" = _JEUbXjEt;
+        "bungeecord-26.1.2" = _ZSgysxKX;
+        "bungeecord-26.1.1" = _ZSgysxKX;
+        "bungeecord-26.1" = _ZSgysxKX;
+        "bungeecord-26.2" = _ZSgysxKX;
+        "bungeecord-26.3" = _ZSgysxKX;
         "folia-1.21" = _JEUbXjEt;
         "folia-1.21.1" = _JEUbXjEt;
         "folia-1.21.2" = _JEUbXjEt;
@@ -74,6 +100,11 @@ let
         "folia-1.21.9" = _JEUbXjEt;
         "folia-1.21.10" = _JEUbXjEt;
         "folia-1.21.11" = _JEUbXjEt;
+        "folia-26.1.2" = _ZSgysxKX;
+        "folia-26.1.1" = _ZSgysxKX;
+        "folia-26.1" = _ZSgysxKX;
+        "folia-26.2" = _ZSgysxKX;
+        "folia-26.3" = _ZSgysxKX;
         "purpur-1.21" = _JEUbXjEt;
         "purpur-1.21.1" = _JEUbXjEt;
         "purpur-1.21.2" = _JEUbXjEt;
@@ -86,6 +117,11 @@ let
         "purpur-1.21.9" = _JEUbXjEt;
         "purpur-1.21.10" = _JEUbXjEt;
         "purpur-1.21.11" = _JEUbXjEt;
+        "purpur-26.1.2" = _ZSgysxKX;
+        "purpur-26.1.1" = _ZSgysxKX;
+        "purpur-26.1" = _ZSgysxKX;
+        "purpur-26.2" = _ZSgysxKX;
+        "purpur-26.3" = _ZSgysxKX;
         "velocity-1.21" = _JEUbXjEt;
         "velocity-1.21.1" = _JEUbXjEt;
         "velocity-1.21.2" = _JEUbXjEt;
@@ -98,6 +134,11 @@ let
         "velocity-1.21.9" = _JEUbXjEt;
         "velocity-1.21.10" = _JEUbXjEt;
         "velocity-1.21.11" = _JEUbXjEt;
+        "velocity-26.1.2" = _ZSgysxKX;
+        "velocity-26.1.1" = _ZSgysxKX;
+        "velocity-26.1" = _ZSgysxKX;
+        "velocity-26.2" = _ZSgysxKX;
+        "velocity-26.3" = _ZSgysxKX;
         "waterfall-1.21" = _JEUbXjEt;
         "waterfall-1.21.1" = _JEUbXjEt;
         "waterfall-1.21.2" = _JEUbXjEt;
@@ -110,9 +151,15 @@ let
         "waterfall-1.21.9" = _JEUbXjEt;
         "waterfall-1.21.10" = _JEUbXjEt;
         "waterfall-1.21.11" = _JEUbXjEt;
+        "waterfall-26.1.2" = _ZSgysxKX;
+        "waterfall-26.1.1" = _ZSgysxKX;
+        "waterfall-26.1" = _ZSgysxKX;
+        "waterfall-26.2" = _ZSgysxKX;
+        "waterfall-26.3" = _ZSgysxKX;
         "pkg-1.0.0" = _IzaY0OCN;
         "pkg-1.0.1" = _JEUbXjEt;
-        "default" = _JEUbXjEt;
+        "pkg-2.0.0" = _ZSgysxKX;
+        "default" = _ZSgysxKX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "loginme";

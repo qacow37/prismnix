@@ -41,6 +41,11 @@ let
             "file" = "SimpleBackpack-7.2.jar";
             "hash" = "sha512-LuCt2oaT1qrU1WVWC4mH/yKKmaVm1xddpLzxirazk9yeLpJUEfVnXoF4CThok23eB61Tgqt4A47vIJW3U3ctlg==";
         };
+        _ZsGYUThH = {
+            "id" = "ZsGYUThH";
+            "file" = "SimpleBackpack-7.3.1.jar";
+            "hash" = "sha512-jT0nBeosyQE5lMyAFpm/g8Ylxp5SJiiFB+ZfRcM8+TsME61Z1qLE/zuMGZtoQLcSKXhQfeqWrEtZQVkfKBuLdQ==";
+        };
     in {
         "2wVmXWVQ" = _2wVmXWVQ;
         "GrI86e1W" = _GrI86e1W;
@@ -50,6 +55,7 @@ let
         "l0F2Smpg" = _l0F2Smpg;
         "1D9pkCnw" = _1D9pkCnw;
         "wWNMDcHi" = _wWNMDcHi;
+        "ZsGYUThH" = _ZsGYUThH;
         "paper-1.21.8" = _3yEkw6gB;
         "paper-1.20" = _3yEkw6gB;
         "paper-1.20.1" = _3yEkw6gB;
@@ -69,7 +75,7 @@ let
         "paper-1.21.9" = _3yEkw6gB;
         "paper-1.21.10" = _3yEkw6gB;
         "paper-26.2" = _l0F2Smpg;
-        "paper-26.3" = _wWNMDcHi;
+        "paper-26.3" = _ZsGYUThH;
         "bukkit-1.20" = _3yEkw6gB;
         "bukkit-1.20.1" = _3yEkw6gB;
         "bukkit-1.20.2" = _3yEkw6gB;
@@ -127,8 +133,9 @@ let
         "purpur-1.21.9" = _3yEkw6gB;
         "purpur-1.21.10" = _3yEkw6gB;
         "purpur-26.2" = _l0F2Smpg;
-        "purpur-26.3" = _wWNMDcHi;
+        "purpur-26.3" = _ZsGYUThH;
         "folia-26.2" = _l0F2Smpg;
+        "folia-26.3" = _ZsGYUThH;
         "pkg-1.0.0" = _2wVmXWVQ;
         "pkg-2.1.0" = _GrI86e1W;
         "pkg-3.0.0" = _euPfcZ20;
@@ -137,7 +144,8 @@ let
         "pkg-5.0" = _l0F2Smpg;
         "pkg-7.1" = _1D9pkCnw;
         "pkg-7.2" = _wWNMDcHi;
-        "default" = _wWNMDcHi;
+        "pkg-7.3.1" = _ZsGYUThH;
+        "default" = _ZsGYUThH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplebackpack";

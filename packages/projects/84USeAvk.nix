@@ -201,6 +201,16 @@ let
             "file" = "clockwork-0.5.7.1.jar";
             "hash" = "sha512-7dY9QxraO7jKzdg1FpA04Mqrf9suOkZkBOo1S+yxCNYIOuHo2M8TD53HpU1WelNH2K9eIrPmPxpGcYit/hTnBQ==";
         };
+        _P8iDPE61 = {
+            "id" = "P8iDPE61";
+            "file" = "clockwork-0.5.7.2.jar";
+            "hash" = "sha512-1DONpaiYrKaJoCcAfTUxcEn5LRW3uwPHAsuZ1zF28u2JM95NI/3nweWWasey6cpxGOU7etd0jgLBiQ1QQXffoA==";
+        };
+        _59xsEihl = {
+            "id" = "59xsEihl";
+            "file" = "clockwork-0.5.7.2.jar";
+            "hash" = "sha512-CmK3Tw25SwxF/yuqUtMAdNGw2N8sswjvwRDStQqgC+vnxLe/F+q+xnWfaK/Vqh+6HJLx9D8LOjDbP9CMXLDotA==";
+        };
     in {
         "vy3rk7D0" = _vy3rk7D0;
         "8JdnD9wo" = _8JdnD9wo;
@@ -242,12 +252,14 @@ let
         "a9JnVNQz" = _a9JnVNQz;
         "W5Fcwq8K" = _W5Fcwq8K;
         "PPCx7dxb" = _PPCx7dxb;
+        "P8iDPE61" = _P8iDPE61;
+        "59xsEihl" = _59xsEihl;
         "forge-1.18.2" = _vy3rk7D0;
         "forge-1.19.2" = _nFXocypA;
-        "forge-1.20.1" = _PPCx7dxb;
+        "forge-1.20.1" = _59xsEihl;
         "fabric-1.18.2" = _8JdnD9wo;
         "fabric-1.19.2" = _okvheSWL;
-        "fabric-1.20.1" = _W5Fcwq8K;
+        "fabric-1.20.1" = _P8iDPE61;
         "pkg-1.18.2-0.1.16" = _8JdnD9wo;
         "pkg-1.19.2-0.1.16" = _okvheSWL;
         "pkg-1.20.1-0.1.16" = _EvNWNIMY;
@@ -285,7 +297,9 @@ let
         "pkg-1.20.1-forge-0.5.7" = _a9JnVNQz;
         "pkg-1.20.1-fabric-0.5.7.1" = _W5Fcwq8K;
         "pkg-1.20.1-forge-0.5.7.1" = _PPCx7dxb;
-        "default" = _PPCx7dxb;
+        "pkg-1.20.1-fabric-0.5.7.2" = _P8iDPE61;
+        "pkg-1.20.1-forge-0.5.7.2" = _59xsEihl;
+        "default" = _59xsEihl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-clockwork";

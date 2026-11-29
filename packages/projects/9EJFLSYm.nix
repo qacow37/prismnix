@@ -106,6 +106,11 @@ let
             "file" = "CosmereSandmastery-1.21.1-21.1.219-0.8.114.jar";
             "hash" = "sha512-kHe4XGrouyNZSRjA1G+cpz+exbHij1FqXCHBEhaNVEjXXCXM3GFsgSysPVXreAByuyDliyU39ha8Bfotd0zYrg==";
         };
+        _43GTnEYf = {
+            "id" = "43GTnEYf";
+            "file" = "CosmereSandmastery-1.21.1-21.1.219-0.8.115.jar";
+            "hash" = "sha512-1p/Hy32SGrN7zRU9dT0cq3eEs1ZOm8h3FeckgtseeIZE+4Stm3ZjwnlSqb4s11mqGOTRr8iwMgVB0/RsoRHWaA==";
+        };
     in {
         "AR6AMdfx" = _AR6AMdfx;
         "5uuZ4NC1" = _5uuZ4NC1;
@@ -128,10 +133,11 @@ let
         "px88vCCe" = _px88vCCe;
         "wquDnZpS" = _wquDnZpS;
         "7R2gtY90" = _7R2gtY90;
+        "43GTnEYf" = _43GTnEYf;
         "forge-1.19.2" = _tftZF70E;
         "forge-1.20.1" = _wquDnZpS;
         "neoforge-1.20.1" = _wquDnZpS;
-        "neoforge-1.21.1" = _7R2gtY90;
+        "neoforge-1.21.1" = _43GTnEYf;
         "pkg-0.5.88" = _AR6AMdfx;
         "pkg-0.5.89" = _5uuZ4NC1;
         "pkg-0.5.90" = _HKCibYtD;
@@ -153,7 +159,8 @@ let
         "pkg-0.7.112" = _px88vCCe;
         "pkg-0.7.113" = _wquDnZpS;
         "pkg-0.8.114" = _7R2gtY90;
-        "default" = _7R2gtY90;
+        "pkg-0.8.115" = _43GTnEYf;
+        "default" = _43GTnEYf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sandmastery";

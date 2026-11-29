@@ -36,6 +36,11 @@ let
             "file" = "HumanPlayerMobs[1.21.11-4.7].zip";
             "hash" = "sha512-oIGRdF4+sg8AL10LhcLozep+haCttl/dsMmBETWKALVzTlRbmHsPxatRG4UglYGdLcoKQii5qYFSYIGDNegCmQ==";
         };
+        _cGinemte = {
+            "id" = "cGinemte";
+            "file" = "HumanPlayerMobs[1.21.11][4.8.5].zip";
+            "hash" = "sha512-4NttCnWYXtvfKO4B6Y8rjNuMMUXKif6j9XcA+VhkXQ2oYDcqDum1qVCKzAzXACSoGWTTqZI/I7L5I1K1cxEYJQ==";
+        };
     in {
         "cszDiNBe" = _cszDiNBe;
         "zLY9WI0U" = _zLY9WI0U;
@@ -44,24 +49,25 @@ let
         "RuLVMZ30" = _RuLVMZ30;
         "qoGeaRuC" = _qoGeaRuC;
         "OzADnb1q" = _OzADnb1q;
-        "minecraft-1.20" = _OzADnb1q;
-        "minecraft-1.20.1" = _OzADnb1q;
-        "minecraft-1.20.2" = _OzADnb1q;
-        "minecraft-1.20.3" = _OzADnb1q;
-        "minecraft-1.20.4" = _OzADnb1q;
-        "minecraft-1.20.5" = _OzADnb1q;
-        "minecraft-1.20.6" = _OzADnb1q;
-        "minecraft-1.21" = _OzADnb1q;
-        "minecraft-1.21.1" = _OzADnb1q;
-        "minecraft-1.21.2" = _OzADnb1q;
-        "minecraft-1.21.3" = _OzADnb1q;
-        "minecraft-1.21.4" = _OzADnb1q;
-        "minecraft-1.21.5" = _OzADnb1q;
-        "minecraft-1.21.6" = _OzADnb1q;
-        "minecraft-1.21.7" = _OzADnb1q;
-        "minecraft-1.21.8" = _OzADnb1q;
-        "minecraft-1.21.9" = _OzADnb1q;
-        "minecraft-1.21.10" = _OzADnb1q;
+        "cGinemte" = _cGinemte;
+        "minecraft-1.20" = _cGinemte;
+        "minecraft-1.20.1" = _cGinemte;
+        "minecraft-1.20.2" = _cGinemte;
+        "minecraft-1.20.3" = _cGinemte;
+        "minecraft-1.20.4" = _cGinemte;
+        "minecraft-1.20.5" = _cGinemte;
+        "minecraft-1.20.6" = _cGinemte;
+        "minecraft-1.21" = _cGinemte;
+        "minecraft-1.21.1" = _cGinemte;
+        "minecraft-1.21.2" = _cGinemte;
+        "minecraft-1.21.3" = _cGinemte;
+        "minecraft-1.21.4" = _cGinemte;
+        "minecraft-1.21.5" = _cGinemte;
+        "minecraft-1.21.6" = _cGinemte;
+        "minecraft-1.21.7" = _cGinemte;
+        "minecraft-1.21.8" = _cGinemte;
+        "minecraft-1.21.9" = _cGinemte;
+        "minecraft-1.21.10" = _cGinemte;
         "minecraft-23w31a" = _OzADnb1q;
         "minecraft-23w32a" = _OzADnb1q;
         "minecraft-23w33a" = _OzADnb1q;
@@ -107,7 +113,7 @@ let
         "minecraft-24w44a" = _OzADnb1q;
         "minecraft-24w45a" = _OzADnb1q;
         "minecraft-24w46a" = _OzADnb1q;
-        "minecraft-1.21.11" = _OzADnb1q;
+        "minecraft-1.21.11" = _cGinemte;
         "minecraft-1.19" = _qoGeaRuC;
         "minecraft-1.19.1" = _qoGeaRuC;
         "minecraft-1.19.2" = _qoGeaRuC;
@@ -128,7 +134,8 @@ let
         "pkg-4.6" = _RuLVMZ30;
         "pkg-4.7" = _qoGeaRuC;
         "pkg-4.8" = _OzADnb1q;
-        "default" = _OzADnb1q;
+        "pkg-4.8.5" = _cGinemte;
+        "default" = _cGinemte;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "human-player-mobs";

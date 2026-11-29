@@ -46,6 +46,16 @@ let
             "file" = "berries-and-more-26.1-neoforge-1.1.2.jar";
             "hash" = "sha512-8UrO0RF3NmkCvQlCBeg8kPGht3CcldbFo55WK8KV/gSSRy++ZLLtH1JVBjK6u2v2N2lytdUPnmCQOCuH5gV0og==";
         };
+        _lD3u0WI9 = {
+            "id" = "lD3u0WI9";
+            "file" = "berries-and-more-26.2-neoforge-1.1.2.jar";
+            "hash" = "sha512-TyqJIW16xPhgAYI0WqQJ/cr9umdS71N+UX2mGejEzeRuzk6vK6SXDRJGoBGpjO/5GpGAKIayT2IxVKHq6IaLpg==";
+        };
+        _MuX3cM6K = {
+            "id" = "MuX3cM6K";
+            "file" = "berries-and-more-26.3-neoforge-1.1.2.jar";
+            "hash" = "sha512-YUT+WYP/DhP/NC5qwQWZWFE/zZUdE9CLh1Pga4AmdO/Vq5BRWcQAKWBWnWKhvzJnsUyAfLrrsdRTSEIiNFxsOw==";
+        };
     in {
         "9yJgethd" = _9yJgethd;
         "vkzg5H46" = _vkzg5H46;
@@ -56,6 +66,8 @@ let
         "omqSzZY5" = _omqSzZY5;
         "aNjvEqpH" = _aNjvEqpH;
         "p2yr39uS" = _p2yr39uS;
+        "lD3u0WI9" = _lD3u0WI9;
+        "MuX3cM6K" = _MuX3cM6K;
         "forge-1.20.1" = _9yJgethd;
         "neoforge-1.20.4" = _LMfn5IuW;
         "neoforge-1.21" = _oAwUzvJs;
@@ -63,13 +75,15 @@ let
         "neoforge-1.21.3" = _omqSzZY5;
         "neoforge-1.21.11" = _aNjvEqpH;
         "neoforge-26.1" = _p2yr39uS;
+        "neoforge-26.2" = _lD3u0WI9;
+        "neoforge-26.3" = _MuX3cM6K;
         "pkg-1.0.0" = _9yJgethd;
         "pkg-1.0.1" = _vkzg5H46;
         "pkg-1.0.2" = _LMfn5IuW;
         "pkg-1.1.0" = _WcWxbSUR;
         "pkg-1.1.1" = _EsBwuAWY;
-        "pkg-1.1.2" = _p2yr39uS;
-        "default" = _p2yr39uS;
+        "pkg-1.1.2" = _MuX3cM6K;
+        "default" = _MuX3cM6K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "berries-and-more";

@@ -131,6 +131,21 @@ let
             "file" = "Fontrast-1.7.0+26.1-26.3-neoforge.jar";
             "hash" = "sha512-lLX5F9l9kMbOWXkoj9ujKkN/4ZmsWQBAu3DY+Nq4nWSAMWooK4i83w5sHvnNWnmusz+A7rbfoKqgZBZ5dL8Qmg==";
         };
+        _ud3DmdQe = {
+            "id" = "ud3DmdQe";
+            "file" = "Fontrast-1.8.0+26.1-26.3-fabric.jar";
+            "hash" = "sha512-DE6zxi22b1P8/bDfnIlkgrFtS/viMW2mpiObY/JmPwZ8LFKMqdJwMtVsmVReq1w0uGOVKRpIcwnyHCJMsVGBkQ==";
+        };
+        _VzKG6y8T = {
+            "id" = "VzKG6y8T";
+            "file" = "Fontrast-1.8.0+1.21.11-fabric.jar";
+            "hash" = "sha512-X7G8ZgKv8zza93NemqkWPAHy4b98SgVesbAv8sTJ8BlhBYUaTrdJvmawTmi5JUins572JElg4JH9w+kDaseM1Q==";
+        };
+        _ne52IAXl = {
+            "id" = "ne52IAXl";
+            "file" = "Fontrast-1.8.0+26.1-26.3-neoforge.jar";
+            "hash" = "sha512-2WXRpWFUt6fc9uVcVOH6oUGbJKFmSqLVroPRFHG3vCM7RWN8p72V3jN0vEwHHLmfA1Ztmm34cEdF1OGh6Dh1Xw==";
+        };
     in {
         "6tfFWutL" = _6tfFWutL;
         "XmGdNXSK" = _XmGdNXSK;
@@ -158,17 +173,20 @@ let
         "YJF8JaqG" = _YJF8JaqG;
         "ZcrbZbKN" = _ZcrbZbKN;
         "KqiZFPtK" = _KqiZFPtK;
-        "fabric-26.1" = _ZcrbZbKN;
-        "fabric-26.1.1" = _ZcrbZbKN;
-        "fabric-26.1.2" = _ZcrbZbKN;
-        "fabric-26.2" = _ZcrbZbKN;
-        "fabric-26.3" = _ZcrbZbKN;
-        "fabric-1.21.11" = _YJF8JaqG;
-        "neoforge-26.1" = _KqiZFPtK;
-        "neoforge-26.1.1" = _KqiZFPtK;
-        "neoforge-26.1.2" = _KqiZFPtK;
-        "neoforge-26.2" = _KqiZFPtK;
-        "neoforge-26.3" = _KqiZFPtK;
+        "ud3DmdQe" = _ud3DmdQe;
+        "VzKG6y8T" = _VzKG6y8T;
+        "ne52IAXl" = _ne52IAXl;
+        "fabric-26.1" = _ud3DmdQe;
+        "fabric-26.1.1" = _ud3DmdQe;
+        "fabric-26.1.2" = _ud3DmdQe;
+        "fabric-26.2" = _ud3DmdQe;
+        "fabric-26.3" = _ud3DmdQe;
+        "fabric-1.21.11" = _VzKG6y8T;
+        "neoforge-26.1" = _ne52IAXl;
+        "neoforge-26.1.1" = _ne52IAXl;
+        "neoforge-26.1.2" = _ne52IAXl;
+        "neoforge-26.2" = _ne52IAXl;
+        "neoforge-26.3" = _ne52IAXl;
         "pkg-1.0.0" = _XmGdNXSK;
         "pkg-1.0.1" = _MQc9612i;
         "pkg-1.1.0" = _jG4mJ81t;
@@ -180,7 +198,8 @@ let
         "pkg-1.5.0" = _zgNJqk9L;
         "pkg-1.6.0" = _iTsUqtMG;
         "pkg-1.7.0" = _KqiZFPtK;
-        "default" = _KqiZFPtK;
+        "pkg-1.8.0" = _ne52IAXl;
+        "default" = _ne52IAXl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fontrast";

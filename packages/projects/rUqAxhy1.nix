@@ -1311,6 +1311,36 @@ let
             "file" = "damage-engine-1.5.4-Fabric-26.4-snapshot-10.jar";
             "hash" = "sha512-G8Xk7JfITVBzKbbZKpJQvqLYdFu+7wiy5iDCeIAarO/efLdtt7YWnH9i0JIxVXN7EseBPG4UBPLAbfHbxGOLCg==";
         };
+        _m42flrO8 = {
+            "id" = "m42flrO8";
+            "file" = "damage-engine-2.2.4-Fabric-1.21.1.jar";
+            "hash" = "sha512-McAbqjRjsWvfYG7P+UsxIaEWh719JGpky5OSaBGY5lpG7A1b3MCKYAsZMJq6DNU/PFZIg7N03Xnx9WAbh1B0DQ==";
+        };
+        _x5wDrXGw = {
+            "id" = "x5wDrXGw";
+            "file" = "damage-engine-2.2.4-NeoForge-1.21.1.jar";
+            "hash" = "sha512-Pxs61HHfd7sEZ6Dbmv4QwknSqHvjvrZtg0bVbMgnDHX0189s2dc+9x1lG6wetcQD4HUntZsbk+PtMTvUGHMD9w==";
+        };
+        _CMnC0P8Z = {
+            "id" = "CMnC0P8Z";
+            "file" = "damage-engine-2.2.4.1-Fabric-26.1.2.jar";
+            "hash" = "sha512-7Cy1wYe0fViEvLRd6021uM79lCpi2+oWap3oDte+Chbi7rIYyXZUo/U+BAv/U6pQP/NCgGeNET7wJ8m0/Xz6sQ==";
+        };
+        _dKCkQN2N = {
+            "id" = "dKCkQN2N";
+            "file" = "damage-engine-2.2.4.1-NeoForge-26.1.2.jar";
+            "hash" = "sha512-xb1PCpJjjb+J6mphyGD2TjfiqZ/n0QXgTlm1cBTyL3OV6PAjR8pxY+U68f4K8AllIXASjAUfZYgkAFPQgyWLMA==";
+        };
+        _r65fhOLy = {
+            "id" = "r65fhOLy";
+            "file" = "damage-engine-2.2.4.1-Fabric-1.21.1.jar";
+            "hash" = "sha512-88GKI+iZ34CPYp3Bl8cyvMmrmCpsvnSXmW/i7wYXI/3dpKmmqtAEx+71eikYgXPFKzaSoIaU0uVz64sCjSOyZA==";
+        };
+        _Ojs9HnGW = {
+            "id" = "Ojs9HnGW";
+            "file" = "damage-engine-2.2.4.1-NeoForge-1.21.1.jar";
+            "hash" = "sha512-kv/V/CqhrpEZDd0xTWl9vtWxQJyFLsGXn2kfnk+bIFZBoTxvuZW9ozfixxH2dL0YNEWF1vnGB1ZFNg2e3Sy9HQ==";
+        };
     in {
         "YZXjvXuv" = _YZXjvXuv;
         "21HROUAl" = _21HROUAl;
@@ -1574,13 +1604,19 @@ let
         "TfiViacG" = _TfiViacG;
         "y5fClJh2" = _y5fClJh2;
         "8hQ1SAP5" = _8hQ1SAP5;
-        "fabric-1.21.1" = _JMsUovoX;
+        "m42flrO8" = _m42flrO8;
+        "x5wDrXGw" = _x5wDrXGw;
+        "CMnC0P8Z" = _CMnC0P8Z;
+        "dKCkQN2N" = _dKCkQN2N;
+        "r65fhOLy" = _r65fhOLy;
+        "Ojs9HnGW" = _Ojs9HnGW;
+        "fabric-1.21.1" = _r65fhOLy;
         "fabric-1.20.1" = _qp6o1ic9;
-        "fabric-1.21" = _JMsUovoX;
+        "fabric-1.21" = _r65fhOLy;
         "fabric-1.21.11" = _zmIeY8QK;
-        "fabric-26.1" = _pNyxMBxp;
-        "fabric-26.1.1" = _pNyxMBxp;
-        "fabric-26.1.2" = _pNyxMBxp;
+        "fabric-26.1" = _CMnC0P8Z;
+        "fabric-26.1.1" = _CMnC0P8Z;
+        "fabric-26.1.2" = _CMnC0P8Z;
         "fabric-26.2" = _CgmV09mR;
         "fabric-1.21.2" = _45ysiPqX;
         "fabric-1.21.3" = _45ysiPqX;
@@ -1613,24 +1649,24 @@ let
         "forge-1.18" = _EYkj6TCP;
         "forge-1.18.1" = _EYkj6TCP;
         "forge-1.12.2" = _axRPzq7h;
-        "neoforge-1.21.1" = _azprHVjY;
+        "neoforge-1.21.1" = _Ojs9HnGW;
         "neoforge-1.21.2" = _KlzLIpzJ;
         "neoforge-1.21.3" = _KlzLIpzJ;
         "neoforge-1.21.4" = _U1RWYQXT;
         "neoforge-1.21.11" = _vd6TbHTR;
-        "neoforge-26.1" = _XUTcKOZt;
-        "neoforge-26.1.1" = _XUTcKOZt;
-        "neoforge-26.1.2" = _XUTcKOZt;
+        "neoforge-26.1" = _dKCkQN2N;
+        "neoforge-26.1.1" = _dKCkQN2N;
+        "neoforge-26.1.2" = _dKCkQN2N;
         "neoforge-1.21" = _SPe4LyEd;
         "neoforge-26.2" = _TrgR9yNk;
         "neoforge-26.3" = _y5fClJh2;
         "quilt-1.20.1" = _qp6o1ic9;
-        "quilt-1.21" = _JMsUovoX;
-        "quilt-1.21.1" = _JMsUovoX;
+        "quilt-1.21" = _r65fhOLy;
+        "quilt-1.21.1" = _r65fhOLy;
         "quilt-1.21.11" = _zmIeY8QK;
-        "quilt-26.1" = _pNyxMBxp;
-        "quilt-26.1.1" = _pNyxMBxp;
-        "quilt-26.1.2" = _pNyxMBxp;
+        "quilt-26.1" = _CMnC0P8Z;
+        "quilt-26.1.1" = _CMnC0P8Z;
+        "quilt-26.1.2" = _CMnC0P8Z;
         "quilt-1.20" = _qp6o1ic9;
         "quilt-26.2" = _CgmV09mR;
         "quilt-26.3-pre-2" = _izNDtdNU;
@@ -1713,8 +1749,9 @@ let
         "pkg-1.5.3" = _f5Klp7nY;
         "pkg-2.2.3" = _TDltAJ7b;
         "pkg-1.5.4" = _8hQ1SAP5;
-        "pkg-2.2.4" = _XUTcKOZt;
-        "default" = _8hQ1SAP5;
+        "pkg-2.2.4" = _x5wDrXGw;
+        "pkg-2.2.4.1" = _Ojs9HnGW;
+        "default" = _Ojs9HnGW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "damage-engine";

@@ -211,6 +211,26 @@ let
             "file" = "chalk-fabric-26.3-2.0.4.jar";
             "hash" = "sha512-rSX1LXKQTECbno7vlQKt7ADJsptrDRs1nJUIirF7R0TNmAP1VqPV3m2sBTqxzNKhvL8G0zwzqWJ8p9HMC81Z/w==";
         };
+        _KaChwzyu = {
+            "id" = "KaChwzyu";
+            "file" = "chalk-neoforge-1.21.1-2.0.4.jar";
+            "hash" = "sha512-PABBxT8AMcBXR0Yxy47jAVPVyADzD64YQ6f/t7vLdLGKgFvpUoHnCWqS8ZEMyPeCahYCO6p6+9qHyAPKQjt89A==";
+        };
+        _WL15epUU = {
+            "id" = "WL15epUU";
+            "file" = "chalk-fabric-1.21.1-2.0.4.jar";
+            "hash" = "sha512-WRa4J5uLtXqka4pgeDR8KBHmXDTJ5bwTmGJE6CcyZKhu5AxH26q0o9zZ/OkrgYyaBhn0svF4UEF4TxIKu6w58g==";
+        };
+        _J3A7nTUw = {
+            "id" = "J3A7nTUw";
+            "file" = "chalk-neoforge-26.3-2.0.5.jar";
+            "hash" = "sha512-5acxUFv8WNjehTWTbG2DHgyKT++DlNO7uCmBye5FAtuqR7SiCIldau0wyzaoNOLL+9b99GVioLeu3rvjnEF3GA==";
+        };
+        _EVd4u4zO = {
+            "id" = "EVd4u4zO";
+            "file" = "chalk-fabric-26.3-2.0.5.jar";
+            "hash" = "sha512-eZDtH8jTHIzBEgjhBB43hdVDDGLDdXHo2dV5Xw32Y39gwrK8U9Osx8LTuBkjPLvbd6PA0wm1vLE24nvVH0aAHA==";
+        };
     in {
         "H62hdhZn" = _H62hdhZn;
         "sdDk5eB6" = _sdDk5eB6;
@@ -254,6 +274,10 @@ let
         "r1YBZ5bk" = _r1YBZ5bk;
         "rTdzgOiD" = _rTdzgOiD;
         "76TZUD6g" = _76TZUD6g;
+        "KaChwzyu" = _KaChwzyu;
+        "WL15epUU" = _WL15epUU;
+        "J3A7nTUw" = _J3A7nTUw;
+        "EVd4u4zO" = _EVd4u4zO;
         "forge-1.18" = _H62hdhZn;
         "forge-1.18.1" = _H62hdhZn;
         "forge-1.18.2" = _EPyMvw5p;
@@ -263,10 +287,10 @@ let
         "forge-1.20.1" = _egCIyHFr;
         "forge-1.20" = _APioGdM9;
         "neoforge-1.21" = _FO0SZRP2;
-        "neoforge-1.21.1" = _Cw4mfhCD;
-        "neoforge-26.3" = _rTdzgOiD;
-        "fabric-1.21.1" = _ZdYpsiXB;
-        "fabric-26.3" = _76TZUD6g;
+        "neoforge-1.21.1" = _KaChwzyu;
+        "neoforge-26.3" = _J3A7nTUw;
+        "fabric-1.21.1" = _WL15epUU;
+        "fabric-26.3" = _EVd4u4zO;
         "pkg-1.18.2-1.2.1" = _H62hdhZn;
         "pkg-1.16.5-1.2.1" = _sdDk5eB6;
         "pkg-1.3.2" = _Exhgjlip;
@@ -293,8 +317,9 @@ let
         "pkg-2.0.1" = _vZDyLrg9;
         "pkg-2.0.2" = _c9La5ZxO;
         "pkg-2.0.3" = _r1YBZ5bk;
-        "pkg-2.0.4" = _76TZUD6g;
-        "default" = _76TZUD6g;
+        "pkg-2.0.4" = _WL15epUU;
+        "pkg-2.0.5" = _EVd4u4zO;
+        "default" = _EVd4u4zO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chalk-mod";

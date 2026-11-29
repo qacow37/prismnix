@@ -86,6 +86,11 @@ let
             "file" = "core-companion-1.4.29-mc1.21.11.jar";
             "hash" = "sha512-N73O/UmeEl/VN/iZd3IgSvaQTf2R3y+HaDI0RvnH3nUDoyIzF0w4X5xxo6h2QKsmBSwV6Ofj70E62H3HNZmEgg==";
         };
+        _iU20miXS = {
+            "id" = "iU20miXS";
+            "file" = "core-companion-1.4.31-forge-mc1.20.1.jar";
+            "hash" = "sha512-Ul99l2waRPdgXus/o+Vnoa6gWnr6CC4VPN4newyURPt3IkMjU05B0F4fUO3JmwMNhfuzW3BqqSPQbGchX0GP+Q==";
+        };
     in {
         "GNtJIoAM" = _GNtJIoAM;
         "JntwpCFB" = _JntwpCFB;
@@ -104,12 +109,14 @@ let
         "pCCAEfZP" = _pCCAEfZP;
         "aeH13wjZ" = _aeH13wjZ;
         "SJ8pZAjX" = _SJ8pZAjX;
+        "iU20miXS" = _iU20miXS;
         "fabric-1.21.8" = _QnF4TiiA;
         "fabric-1.21.11" = _SJ8pZAjX;
         "fabric-26.3" = _aeH13wjZ;
         "fabric-26.2" = _pCCAEfZP;
         "fabric-1.20.1" = _txqSjprN;
         "fabric-1.21.1" = _XFGhYokv;
+        "forge-1.20.1" = _iU20miXS;
         "pkg-1.0" = _GNtJIoAM;
         "pkg-2.0" = _JntwpCFB;
         "pkg-2.1.0" = _ROxbOmg2;
@@ -119,7 +126,8 @@ let
         "pkg-2.4.6" = _UFUYuMdk;
         "pkg-2.4.7" = _XTCL8c2Y;
         "pkg-1.4.29" = _SJ8pZAjX;
-        "default" = _SJ8pZAjX;
+        "pkg-1.4.31" = _iU20miXS;
+        "default" = _iU20miXS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "core-companion";

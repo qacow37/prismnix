@@ -21,22 +21,30 @@ let
             "file" = "Christmas Elf Golem.zip";
             "hash" = "sha512-rAqIBnV9ywP0akL/10UFnvhGi8IbQmQREo99tFR4Wl7ZcpojjxGH7NpXPosHCmgGOq9J+bXOm8D2nkf3RYBx/w==";
         };
+        _5HCHK1fh = {
+            "id" = "5HCHK1fh";
+            "file" = "Christmas Elf Golem.zip";
+            "hash" = "sha512-nvjGFFJpStc6iUEXELOYWDFiH3ygXabUwwDRlp1Xpp70kOaiqNGGFDZ3V3uj1W6hA0mmr+5EpoofPDgZgIBe+Q==";
+        };
     in {
         "4E4uStZh" = _4E4uStZh;
         "KcPpFxai" = _KcPpFxai;
         "sobOSmcD" = _sobOSmcD;
         "q83wTYxo" = _q83wTYxo;
-        "minecraft-1.21.10" = _q83wTYxo;
-        "minecraft-1.21.9" = _q83wTYxo;
-        "minecraft-1.21.11" = _q83wTYxo;
-        "minecraft-26.1" = _q83wTYxo;
-        "minecraft-26.1.1" = _q83wTYxo;
-        "minecraft-26.1.2" = _q83wTYxo;
-        "minecraft-26.2" = _q83wTYxo;
+        "5HCHK1fh" = _5HCHK1fh;
+        "minecraft-1.21.10" = _5HCHK1fh;
+        "minecraft-1.21.9" = _5HCHK1fh;
+        "minecraft-1.21.11" = _5HCHK1fh;
+        "minecraft-26.1" = _5HCHK1fh;
+        "minecraft-26.1.1" = _5HCHK1fh;
+        "minecraft-26.1.2" = _5HCHK1fh;
+        "minecraft-26.2" = _5HCHK1fh;
+        "minecraft-26.3" = _5HCHK1fh;
         "pkg-1.21.10" = _KcPpFxai;
         "pkg-1.21.11" = _sobOSmcD;
         "pkg-26.2" = _q83wTYxo;
-        "default" = _q83wTYxo;
+        "pkg-26.3" = _5HCHK1fh;
+        "default" = _5HCHK1fh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "christmaselfgolem";

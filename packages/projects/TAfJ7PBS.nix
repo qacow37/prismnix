@@ -291,6 +291,36 @@ let
             "file" = "healthcommand-forge-1.21.10-1.4.2.jar";
             "hash" = "sha512-QQSXzqpq+oYwrtY8mqM/nRaDpePSCNfreOPTEulog5ztmt9mrBm9c3BgiutdTNCH1BxY1ZCHodnkiEZdCC34KQ==";
         };
+        _5E5E5oy5 = {
+            "id" = "5E5E5oy5";
+            "file" = "healthcommand-forge-1.16.5-1.5.0.jar";
+            "hash" = "sha512-ZOK1kicUGv5KIYBv7Zinw4Xavx5CFU2okgsStFvSAXQ9f/rlQuu48WW/RrmCNPEA+qAX1JCbo4+RFPFpFr3vfQ==";
+        };
+        _1amV6krT = {
+            "id" = "1amV6krT";
+            "file" = "healthcommand-fabric-1.16.5-1.5.0.jar";
+            "hash" = "sha512-yVaSCPxFQ6RDY3RHEmexhmTcrL97mPy81EkvlMnDUG9aFoUHKOl46+nhHUMRYGsKnSW5EMfx0MM2GLcxHFOz/Q==";
+        };
+        _8FMIsuJu = {
+            "id" = "8FMIsuJu";
+            "file" = "healthcommand-fabric-1.17.1-1.5.0.jar";
+            "hash" = "sha512-NKjBh/mk9pHlqzFeDhwvdxyZFjpgS0nxjospTC4gzqX7Ju/0VEwgz2sH0U7rrUjMZQPKDVa6fTUXkCWIlTLu1w==";
+        };
+        _3HuREvEh = {
+            "id" = "3HuREvEh";
+            "file" = "healthcommand-forge-1.17.1-1.5.0.jar";
+            "hash" = "sha512-eocMlkEfFV6OqY5CzNxX2+72+8mi8spXbsKH/h/gbP6KMILVhTSEpgEVsaqfIGtbBDOGhctZrpK8gkA97/BFAA==";
+        };
+        _3cxmveMd = {
+            "id" = "3cxmveMd";
+            "file" = "healthcommand-fabric-1.18.2-1.5.0.jar";
+            "hash" = "sha512-5m/KOEKHa4faRXE9gY/i2KWGeT7bkKIonkaFx8661GRvuLqytQGxn/VYlEBixeVQCfjLt5qcy8w5jphZf1QpEg==";
+        };
+        _LWhuaova = {
+            "id" = "LWhuaova";
+            "file" = "healthcommand-forge-1.18.2-1.5.0.jar";
+            "hash" = "sha512-j0PDvjwhtC2s0Ggrj1NR7kBI5Nctun4azgrn2WpHM74ia0ZqEBsLgkafT/dFYRMJDQFuP2e4N3MIkAfGcmunvQ==";
+        };
     in {
         "vTvvzlLV" = _vTvvzlLV;
         "k9lhFJya" = _k9lhFJya;
@@ -350,10 +380,16 @@ let
         "5ahSrIve" = _5ahSrIve;
         "WMDNH5Mo" = _WMDNH5Mo;
         "x98Bh6VP" = _x98Bh6VP;
+        "5E5E5oy5" = _5E5E5oy5;
+        "1amV6krT" = _1amV6krT;
+        "8FMIsuJu" = _8FMIsuJu;
+        "3HuREvEh" = _3HuREvEh;
+        "3cxmveMd" = _3cxmveMd;
+        "LWhuaova" = _LWhuaova;
         "forge-1.18.1" = _XRTlFqRt;
-        "forge-1.18.2" = _F4z0Hn1a;
-        "forge-1.17.1" = _3Ha9aZqV;
-        "forge-1.16.5" = _syRbcIhm;
+        "forge-1.18.2" = _LWhuaova;
+        "forge-1.17.1" = _3HuREvEh;
+        "forge-1.16.5" = _5E5E5oy5;
         "forge-1.19" = _6UYA3811;
         "forge-1.19.1" = _6UYA3811;
         "forge-1.19.2" = _6UYA3811;
@@ -374,14 +410,14 @@ let
         "forge-1.21.8" = _x98Bh6VP;
         "forge-1.21.9" = _x98Bh6VP;
         "forge-1.21.10" = _x98Bh6VP;
-        "fabric-1.17.1" = _kEzqnSw2;
+        "fabric-1.17.1" = _8FMIsuJu;
         "fabric-1.18.1" = _pklQRL8R;
-        "fabric-1.18.2" = _1h68PJNK;
+        "fabric-1.18.2" = _3cxmveMd;
         "fabric-1.19" = _fxgxKpQP;
         "fabric-1.19.1" = _fxgxKpQP;
         "fabric-1.19.2" = _fxgxKpQP;
         "fabric-1.19.3" = _fxgxKpQP;
-        "fabric-1.16.5" = _KJ4Il8eg;
+        "fabric-1.16.5" = _1amV6krT;
         "fabric-1.19.4" = _fxgxKpQP;
         "fabric-1.20" = _McFUnEHI;
         "fabric-1.20.1" = _sC4O9oam;
@@ -467,7 +503,13 @@ let
         "pkg-1.21.10-1.4.2-NeoForge" = _5ahSrIve;
         "pkg-1.21.10-1.4.2-Fabric" = _WMDNH5Mo;
         "pkg-1.21.10-1.4.2-Forge" = _x98Bh6VP;
-        "default" = _x98Bh6VP;
+        "pkg-1.16.5-1.5.0-Forge" = _5E5E5oy5;
+        "pkg-1.16.5-1.5.0-Fabric" = _1amV6krT;
+        "pkg-1.17.1-1.5.0-Fabric" = _8FMIsuJu;
+        "pkg-1.17.1-1.5.0-Forge" = _3HuREvEh;
+        "pkg-1.18.2-1.5.0-Fabric" = _3cxmveMd;
+        "pkg-1.18.2-1.5.0-Forge" = _LWhuaova;
+        "default" = _LWhuaova;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "health-command";

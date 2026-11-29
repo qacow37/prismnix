@@ -156,6 +156,21 @@ let
             "file" = "kielsonsapi-1.4.2-26.2.jar";
             "hash" = "sha512-5LHsFUS4QdAd4qcCpLrUhfgqywgUWACxSQfJI0dSSVSf/8ipxLPW8bNEB/XNlt56GMsNbSiq6grv/PUd89mEEQ==";
         };
+        _D7H3LUC7 = {
+            "id" = "D7H3LUC7";
+            "file" = "kielsonsapi-1.4.3-26.3.jar";
+            "hash" = "sha512-wG+G+Iw1ZQwEC+3yQOiUr5lyoHPqg+t3qr0btXkG6hI9xA3ztwqKrCjC5wfB/F5VcIydNBEqmZaJA/LhPt2Y+A==";
+        };
+        _Ai8QQeKq = {
+            "id" = "Ai8QQeKq";
+            "file" = "kielsonsapi-1.4.3-1.21.11.jar";
+            "hash" = "sha512-mIOsfnmvSIPDHLg7madJ5AAOSc8aqbF69hfp517sP2qfYitrgE9m4cLXkQMZOBH/5vk69L6z5SoEuhwYpqCSUA==";
+        };
+        _WN33YnrG = {
+            "id" = "WN33YnrG";
+            "file" = "kielsonsapi-1.4.3-1.21.1.jar";
+            "hash" = "sha512-WA4WwLOTqcAE32VFb5jiH2bFsvLQYKoFkOawqQJv5BaKnomv9S+igErLjNxBihZnyNnSLkhbEL/7X06zQjE9Yw==";
+        };
     in {
         "Ukrb7tDV" = _Ukrb7tDV;
         "JMFEHd4o" = _JMFEHd4o;
@@ -188,14 +203,18 @@ let
         "itk4Qb5g" = _itk4Qb5g;
         "bFWaFnaB" = _bFWaFnaB;
         "eLGaQkgF" = _eLGaQkgF;
+        "D7H3LUC7" = _D7H3LUC7;
+        "Ai8QQeKq" = _Ai8QQeKq;
+        "WN33YnrG" = _WN33YnrG;
         "fabric-1.21" = _7vUSXA3e;
-        "fabric-1.21.1" = _kSJL7vhK;
+        "fabric-1.21.1" = _WN33YnrG;
         "fabric-1.21.5" = _ZQIvVbNb;
         "fabric-1.21.6" = _ADpfGeZH;
         "fabric-1.21.7" = _ADpfGeZH;
         "fabric-1.21.8" = _ADpfGeZH;
-        "fabric-1.21.11" = _SdYub5aM;
+        "fabric-1.21.11" = _Ai8QQeKq;
         "fabric-26.2" = _eLGaQkgF;
+        "fabric-26.3" = _D7H3LUC7;
         "pkg-0.1" = _Ukrb7tDV;
         "pkg-0.2" = _JMFEHd4o;
         "pkg-0.3" = _ob2aqGwc;
@@ -226,7 +245,8 @@ let
         "pkg-1.4-26.2" = _itk4Qb5g;
         "pkg-1.4.1-26.2" = _bFWaFnaB;
         "pkg-1.4.2-26.2" = _eLGaQkgF;
-        "default" = _eLGaQkgF;
+        "pkg-1.4.3" = _WN33YnrG;
+        "default" = _WN33YnrG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kielsons-api";

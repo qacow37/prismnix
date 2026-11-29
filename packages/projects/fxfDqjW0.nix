@@ -31,6 +31,16 @@ let
             "file" = "realistic-inventory-1.4.1.jar";
             "hash" = "sha512-dRVyQsr2ZSmKw29sVw/zdlBBgWGItq/IGyc/3o0zVbVcBgpzTpl6QRMOL7ACawNUm8JNpcmNagdoo6Av4SyRHQ==";
         };
+        _4vkEG6ee = {
+            "id" = "4vkEG6ee";
+            "file" = "realistic-inventory-1.4.2.jar";
+            "hash" = "sha512-JHiTVFCQ8nR/fAIzlDt4BNHJ8M+L6wRxX7vgMMibH0fWinzZLAfVetnW7xRhNrxXJ0D4CJQ3M3eCY14rphzxRw==";
+        };
+        _eP912aOX = {
+            "id" = "eP912aOX";
+            "file" = "realistic-inventory-1.4.3.jar";
+            "hash" = "sha512-aEhNtdLsKmXQKVh7iaoo+8g/v+Cb9hcpkVRUdPc0++sATZIVQoKUtXKMupX3wNzJ0//1SYrXK/ndmNWWUhFXMw==";
+        };
     in {
         "uj52Gybk" = _uj52Gybk;
         "5RmM92LZ" = _5RmM92LZ;
@@ -38,14 +48,18 @@ let
         "ofOwMRQr" = _ofOwMRQr;
         "mtWE7wom" = _mtWE7wom;
         "O8m5yUc8" = _O8m5yUc8;
-        "fabric-1.20.1" = _O8m5yUc8;
+        "4vkEG6ee" = _4vkEG6ee;
+        "eP912aOX" = _eP912aOX;
+        "fabric-1.20.1" = _eP912aOX;
         "pkg-1.0" = _uj52Gybk;
         "pkg-1.1" = _5RmM92LZ;
         "pkg-1.2" = _UgwZM9Oh;
         "pkg-1.3" = _ofOwMRQr;
         "pkg-1.4" = _mtWE7wom;
         "pkg-1.4.1" = _O8m5yUc8;
-        "default" = _O8m5yUc8;
+        "pkg-1.4.2" = _4vkEG6ee;
+        "pkg-1.4.3" = _eP912aOX;
+        "default" = _eP912aOX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "realistic-inventory";
