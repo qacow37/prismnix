@@ -36,6 +36,11 @@ let
             "file" = "create_mtg-1.2.1-neoforge.jar";
             "hash" = "sha512-SDf54Wkj5oJEnDlUow5E4g5fzqBPNmeFdzWRj3xXM4+vunPafcowLh7dJslzGVMOrfw+AoWVEzplTG5mMif4Dw==";
         };
+        _YmszVTCV = {
+            "id" = "YmszVTCV";
+            "file" = "create_mtg-1.2.2-neoforge.jar";
+            "hash" = "sha512-VIVq6x9ujbnCsU+V27vZiT/insDJZ+3YfliMQt/Tr0m00UU5srESKZ8hVk1bS1tnKYNNblsp2TvvHe/fSaRHAA==";
+        };
     in {
         "whLM7Uto" = _whLM7Uto;
         "plFckqL8" = _plFckqL8;
@@ -44,16 +49,18 @@ let
         "7rS4XxJn" = _7rS4XxJn;
         "wtMg0NNa" = _wtMg0NNa;
         "RuaowhzM" = _RuaowhzM;
+        "YmszVTCV" = _YmszVTCV;
         "forge-1.20.1" = _wtMg0NNa;
         "neoforge-1.20.1" = _wtMg0NNa;
-        "neoforge-1.21.1" = _RuaowhzM;
+        "neoforge-1.21.1" = _YmszVTCV;
         "pkg-1.0.0" = _whLM7Uto;
         "pkg-1.0.1" = _plFckqL8;
         "pkg-1.0.2" = _NhXY8n6J;
         "pkg-1.1.0" = _1iJWTlsS;
         "pkg-1.2.0" = _7rS4XxJn;
         "pkg-1.2.1" = _RuaowhzM;
-        "default" = _RuaowhzM;
+        "pkg-1.2.2" = _YmszVTCV;
+        "default" = _YmszVTCV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-mtg";

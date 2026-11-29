@@ -91,6 +91,11 @@ let
             "file" = "minecraft_th_dimensional_dlc-1.0.0-forge-1.20.1.jar";
             "hash" = "sha512-3DPfDwA8QNrzQkIMOLItJjI3FaFRTXex7DjZzLkJrO9V4k5vgGZNxuux51g+Zw3mL4mlQjtTAsw9y3PlrmRSdw==";
         };
+        _DT66Waq5 = {
+            "id" = "DT66Waq5";
+            "file" = "minecraft_4th_dimensional-1.4.0-neoforge-26.1.2.jar";
+            "hash" = "sha512-jUlEQjfPn8Cj0pO+gA8EndC2lNUMGg/SOcc0JZxuzcN7YXATesqFUID+QJlde4IwyCHcCMNoy5hmiFtXBOfZyQ==";
+        };
     in {
         "Z8mbByKm" = _Z8mbByKm;
         "5zIjTx8m" = _5zIjTx8m;
@@ -110,7 +115,9 @@ let
         "GNaR5r6X" = _GNaR5r6X;
         "UXtS4WaJ" = _UXtS4WaJ;
         "SHKJvkYp" = _SHKJvkYp;
+        "DT66Waq5" = _DT66Waq5;
         "forge-1.20.1" = _SHKJvkYp;
+        "neoforge-26.1.2" = _DT66Waq5;
         "pkg-1.2.1" = _Z8mbByKm;
         "pkg-1.2.4" = _5zIjTx8m;
         "pkg-1.2.6" = _7En1PLYR;
@@ -127,9 +134,9 @@ let
         "pkg-1.3.9.5" = _ooATogWB;
         "pkg-1.4.0" = _DBQueNhC;
         "pkg-1.4.1" = _GNaR5r6X;
-        "pkg-1.4.2" = _UXtS4WaJ;
+        "pkg-1.4.2" = _DT66Waq5;
         "pkg-1.0.0" = _SHKJvkYp;
-        "default" = _SHKJvkYp;
+        "default" = _DT66Waq5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecraft-4th-dimensional";

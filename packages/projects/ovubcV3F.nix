@@ -426,6 +426,11 @@ let
             "file" = "integratedrest-26.3-neoforge-1.1.15-221.jar";
             "hash" = "sha512-s7+bKdYP8uEUlxhFtzCRaUHLm9tX0Zhr1zKLlBY81snAoNIqQI9saNMsJ0E0mG237kmSDyqlHCoTYiPMHIb3+A==";
         };
+        _7CABiVfC = {
+            "id" = "7CABiVfC";
+            "file" = "integratedrest-26.1.2-neoforge-1.1.15-223.jar";
+            "hash" = "sha512-mTNn/WoEpXUBmdjDAze17io24QtezYmvAoNXfbxwx7wfcVtyNaNvaGnaFUkHx47EsYbw/WVYfcDLr9bvCjfAlQ==";
+        };
     in {
         "T4cLoKO5" = _T4cLoKO5;
         "VllEbp8z" = _VllEbp8z;
@@ -512,6 +517,7 @@ let
         "WLugvlZY" = _WLugvlZY;
         "RfhWTq3G" = _RfhWTq3G;
         "vo4tpRyX" = _vo4tpRyX;
+        "7CABiVfC" = _7CABiVfC;
         "forge-1.18.2" = _4D35R7tr;
         "forge-1.19" = _o4VByKVQ;
         "forge-1.19.2" = _E1UdKHZk;
@@ -526,7 +532,7 @@ let
         "neoforge-1.21.10" = _dpxZQQxi;
         "neoforge-1.21.11" = _ggxq6oL4;
         "neoforge-26.1.1" = _w4slQbMF;
-        "neoforge-26.1.2" = _2ojEOHQ2;
+        "neoforge-26.1.2" = _7CABiVfC;
         "neoforge-26.2" = _u5RteJo3;
         "neoforge-26.3" = _vo4tpRyX;
         "pkg-1.1.5" = _T4cLoKO5;
@@ -614,7 +620,8 @@ let
         "pkg-26.3-1.1.15-217" = _WLugvlZY;
         "pkg-26.3-1.1.15-220" = _RfhWTq3G;
         "pkg-26.3-1.1.15-221" = _vo4tpRyX;
-        "default" = _vo4tpRyX;
+        "pkg-26.1.2-1.1.15-223" = _7CABiVfC;
+        "default" = _7CABiVfC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-rest";

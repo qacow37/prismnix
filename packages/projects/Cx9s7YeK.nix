@@ -106,6 +106,16 @@ let
             "file" = "mebahel-creatures-dwarven-1.4.0-fix-fabric-1.20.1.jar";
             "hash" = "sha512-aixB9jcFgz60Ek3Nq+3Z3S5ltEXIvggyzw1OQWGGWs2hhbDm1JcPMiLoWUIaYiK38HqwjzjD/osd0XYVO6aVGw==";
         };
+        _ewYRXvcV = {
+            "id" = "ewYRXvcV";
+            "file" = "mebahel-creatures-dwarven-1.4.1-fabric-1.20.1.jar";
+            "hash" = "sha512-55PmfLOi2jEZJR5SzisigsRj7dUYIAnYkqxyW0AkMs97DDeSlN/845osrOYFiB/2kMwkF8pCw+Oyf9v982Ll6Q==";
+        };
+        _VVkVGyo8 = {
+            "id" = "VVkVGyo8";
+            "file" = "mebahel-creatures-dwarven-1.4.1-fabric-1.21.1.jar";
+            "hash" = "sha512-AKBIYP4fXzUHUdN0vOjKvIbXuOfbDcyWPDulUM9DgYCScv8OXbD5h0zItwbH9XcWgnqqFdBsOVNNK0x4d+LVaw==";
+        };
     in {
         "FidXpiGY" = _FidXpiGY;
         "qizIFGzn" = _qizIFGzn;
@@ -128,22 +138,24 @@ let
         "jJmgiETI" = _jJmgiETI;
         "pYQogR0M" = _pYQogR0M;
         "vKiK3DKk" = _vKiK3DKk;
-        "fabric-1.20" = _vKiK3DKk;
-        "fabric-1.20.1" = _vKiK3DKk;
-        "fabric-1.21" = _jJmgiETI;
-        "fabric-1.21.1" = _jJmgiETI;
-        "forge-1.20" = _vKiK3DKk;
-        "forge-1.20.1" = _vKiK3DKk;
-        "forge-1.21" = _jJmgiETI;
-        "forge-1.21.1" = _jJmgiETI;
-        "neoforge-1.20" = _vKiK3DKk;
-        "neoforge-1.20.1" = _vKiK3DKk;
-        "neoforge-1.21" = _jJmgiETI;
-        "neoforge-1.21.1" = _jJmgiETI;
-        "quilt-1.20" = _vKiK3DKk;
-        "quilt-1.20.1" = _vKiK3DKk;
-        "quilt-1.21" = _jJmgiETI;
-        "quilt-1.21.1" = _jJmgiETI;
+        "ewYRXvcV" = _ewYRXvcV;
+        "VVkVGyo8" = _VVkVGyo8;
+        "fabric-1.20" = _ewYRXvcV;
+        "fabric-1.20.1" = _ewYRXvcV;
+        "fabric-1.21" = _VVkVGyo8;
+        "fabric-1.21.1" = _VVkVGyo8;
+        "forge-1.20" = _ewYRXvcV;
+        "forge-1.20.1" = _ewYRXvcV;
+        "forge-1.21" = _VVkVGyo8;
+        "forge-1.21.1" = _VVkVGyo8;
+        "neoforge-1.20" = _ewYRXvcV;
+        "neoforge-1.20.1" = _ewYRXvcV;
+        "neoforge-1.21" = _VVkVGyo8;
+        "neoforge-1.21.1" = _VVkVGyo8;
+        "quilt-1.20" = _ewYRXvcV;
+        "quilt-1.20.1" = _ewYRXvcV;
+        "quilt-1.21" = _VVkVGyo8;
+        "quilt-1.21.1" = _VVkVGyo8;
         "pkg-1.0.3-fabric-1.20.1" = _FidXpiGY;
         "pkg-1.0.2-fabric-1.21.1" = _qizIFGzn;
         "pkg-1.0.3-fabric-1.21.1" = _47wA8z3m;
@@ -165,7 +177,9 @@ let
         "pkg-1.4.0-fabric-1.21.1" = _jJmgiETI;
         "pkg-1.4.0-fabric-1.20.1" = _pYQogR0M;
         "pkg-1.4.0-fix-fabric-1.20.1" = _vKiK3DKk;
-        "default" = _vKiK3DKk;
+        "pkg-1.4.1-fabric-1.20.1" = _ewYRXvcV;
+        "pkg-1.4.1-fabric-1.21.1" = _VVkVGyo8;
+        "default" = _VVkVGyo8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mebahels-creatures-dwarven-automatons";

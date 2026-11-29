@@ -106,6 +106,16 @@ let
             "file" = "copperoverthrow-1.0.2-neoforge-1.21.1.jar";
             "hash" = "sha512-buBrkSXC00FIx3GsV/+x1q7++HfLCl8c1+SM3JDwcqPKNxUvi9IbXnqDAE4D9dxvIwXKl5w/F0LWwj+nVUUEjw==";
         };
+        _pkIdl0V4 = {
+            "id" = "pkIdl0V4";
+            "file" = "copperoverthrow-1.1.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-Wd9r5iBxWcc/RbbD19AWqXHpEzdH1/+04ygkFut7MpWIzbfw21kdjHyPtwhFfhe2KqwLCFiqyoW3QIPdlr1org==";
+        };
+        _MOoQlbRI = {
+            "id" = "MOoQlbRI";
+            "file" = "copperoverthrow-1.1.0-forge-1.20.1.jar";
+            "hash" = "sha512-5yOvLu4hsgM0YTB8h++q0RyBEf2G4boLOBQbzL94sXd0AHZ0tgBfFQU9+MIzh5C0Qu//a/PK4rp3lLz7TuzSPg==";
+        };
     in {
         "yCzFaRAs" = _yCzFaRAs;
         "a0R51yg8" = _a0R51yg8;
@@ -128,7 +138,11 @@ let
         "Lx2ghhhb" = _Lx2ghhhb;
         "T9UVUUrt" = _T9UVUUrt;
         "Jmw1QRsA" = _Jmw1QRsA;
-        "neoforge-1.21.1" = _Jmw1QRsA;
+        "pkIdl0V4" = _pkIdl0V4;
+        "MOoQlbRI" = _MOoQlbRI;
+        "neoforge-1.21.1" = _pkIdl0V4;
+        "neoforge-1.20.1" = _MOoQlbRI;
+        "forge-1.20.1" = _MOoQlbRI;
         "pkg-copperoverthrow-0.0.1" = _yCzFaRAs;
         "pkg-copperoverthrow-0.0.2" = _a0R51yg8;
         "pkg-copperoverthrow-0.1.1" = _Y3dYLdGk;
@@ -150,7 +164,8 @@ let
         "pkg-copperoverthrow-1.0.0" = _Lx2ghhhb;
         "pkg-copperoverthrow-1.0.1" = _T9UVUUrt;
         "pkg-copperoverthrow-1.0.2" = _Jmw1QRsA;
-        "default" = _Jmw1QRsA;
+        "pkg-copperoverthrow-1.1.0" = _MOoQlbRI;
+        "default" = _MOoQlbRI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "copper-overthrow";

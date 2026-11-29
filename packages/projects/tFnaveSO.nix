@@ -31,6 +31,11 @@ let
             "file" = "护眼大补丸1.19-26.3.zip";
             "hash" = "sha512-3TRKBav/BKqBQJisdpxpKIPV88INc+oIFKehtjXxriU4wyAzg0gWyfZpZyk4hf+fFV76qT+F6UNbw2A7ndhFZg==";
         };
+        _XxXHXHXa = {
+            "id" = "XxXHXHXa";
+            "file" = "护眼大补丸1.19-26.3-基岩修改.zip";
+            "hash" = "sha512-4DpuhdW2RmDj9j5nB7FDMCoVcYV+XutF4Ox0GyO3gS3aHL2UJAiNjva+fUXAaHPKhPe+JEX/jXy+K6IzQ0PMfw==";
+        };
     in {
         "SZSfWucW" = _SZSfWucW;
         "pQgcBYOT" = _pQgcBYOT;
@@ -38,6 +43,7 @@ let
         "SpL4AxDE" = _SpL4AxDE;
         "KOmX2ipI" = _KOmX2ipI;
         "ybbVeYCZ" = _ybbVeYCZ;
+        "XxXHXHXa" = _XxXHXHXa;
         "minecraft-1.21" = _KOmX2ipI;
         "minecraft-1.21.1" = _KOmX2ipI;
         "minecraft-1.21.2-pre1" = _pQgcBYOT;
@@ -58,25 +64,26 @@ let
         "minecraft-1.21.2" = _KOmX2ipI;
         "minecraft-1.21.3" = _KOmX2ipI;
         "minecraft-1.21.4" = _KOmX2ipI;
-        "minecraft-1.21.6" = _KOmX2ipI;
-        "minecraft-1.21.7" = _KOmX2ipI;
-        "minecraft-1.21.8" = _KOmX2ipI;
+        "minecraft-1.21.6" = _XxXHXHXa;
+        "minecraft-1.21.7" = _XxXHXHXa;
+        "minecraft-1.21.8" = _XxXHXHXa;
         "minecraft-1.21.9-pre1" = _SpL4AxDE;
-        "minecraft-1.21.9" = _KOmX2ipI;
-        "minecraft-1.21.10" = _KOmX2ipI;
-        "minecraft-1.21.11" = _KOmX2ipI;
-        "minecraft-26.1" = _ybbVeYCZ;
-        "minecraft-26.1.1" = _ybbVeYCZ;
-        "minecraft-26.1.2" = _ybbVeYCZ;
-        "minecraft-26.2" = _ybbVeYCZ;
-        "minecraft-26.3" = _ybbVeYCZ;
+        "minecraft-1.21.9" = _XxXHXHXa;
+        "minecraft-1.21.10" = _XxXHXHXa;
+        "minecraft-1.21.11" = _XxXHXHXa;
+        "minecraft-26.1" = _XxXHXHXa;
+        "minecraft-26.1.1" = _XxXHXHXa;
+        "minecraft-26.1.2" = _XxXHXHXa;
+        "minecraft-26.2" = _XxXHXHXa;
+        "minecraft-26.3" = _XxXHXHXa;
         "pkg-v2" = _SZSfWucW;
         "pkg-v3b" = _pQgcBYOT;
         "pkg-1.21.5b" = _RWB7Pnxc;
         "pkg-1.21.9" = _SpL4AxDE;
         "pkg-26.2" = _KOmX2ipI;
         "pkg-26.3" = _ybbVeYCZ;
-        "default" = _ybbVeYCZ;
+        "pkg-26.3.261129" = _XxXHXHXa;
+        "default" = _XxXHXHXa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "protect-my-eyes";

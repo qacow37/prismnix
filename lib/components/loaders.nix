@@ -1,5 +1,13 @@
 [
     {
+        "minecraft" = "26.4-pre-2";
+        "fabric" = "0.20.1";
+        "quilt" = "0.31.0-beta.6";
+        "forge" = null;
+        "neoforge" = null;
+        "liteloader" = null;
+    }
+    {
         "minecraft" = "26.4-pre-1";
         "fabric" = "0.20.1";
         "quilt" = "0.31.0-beta.6";
@@ -1388,7 +1396,7 @@
         "fabric" = "0.20.1";
         "quilt" = "0.31.0-beta.6";
         "forge" = "52.1.21";
-        "neoforge" = "21.1.267";
+        "neoforge" = "21.1.268";
         "liteloader" = null;
     }
     {

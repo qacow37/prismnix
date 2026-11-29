@@ -166,6 +166,16 @@ let
             "file" = "BetterTacticalPresentation-2.1.0.jar";
             "hash" = "sha512-rU9E8xg+2OztUcYJZJQDAcfAYhdxYKBEi9SQXF5tnB5nJgb8++esAlUXAJ5yW5E1TWhRgn7DqWDWzlGVuSPjDA==";
         };
+        _r9eSFdtB = {
+            "id" = "r9eSFdtB";
+            "file" = "BetterTacticalPresentation-neoforge-1.0.0.jar";
+            "hash" = "sha512-eYpJ8Rs1rLNxhuHDholRDHp+Rv5VFbmiB0fX2X3RGToE9M6XK/Snud83fY3v1TK0EX6hRngk0xussFYiTa1eEQ==";
+        };
+        _Uwx38pJZ = {
+            "id" = "Uwx38pJZ";
+            "file" = "BetterTacticalPresentation-2.1.1.jar";
+            "hash" = "sha512-g9zm3lB57dlDbTRByUggncLGX415aRIoAWMpIugQfp7ZXWGJIMmniaIcWzJqn5/rivxwpIXf/dtmLesI0rqjOA==";
+        };
     in {
         "lbde5QWN" = _lbde5QWN;
         "ulSiUrud" = _ulSiUrud;
@@ -200,8 +210,11 @@ let
         "Al1Neila" = _Al1Neila;
         "LVzQnGAz" = _LVzQnGAz;
         "qSsnO8Zs" = _qSsnO8Zs;
-        "forge-1.20.1" = _qSsnO8Zs;
-        "pkg-1.0.0" = _lbde5QWN;
+        "r9eSFdtB" = _r9eSFdtB;
+        "Uwx38pJZ" = _Uwx38pJZ;
+        "forge-1.20.1" = _Uwx38pJZ;
+        "neoforge-1.21.1" = _r9eSFdtB;
+        "pkg-1.0.0" = _r9eSFdtB;
         "pkg-1.1.0" = _ulSiUrud;
         "pkg-1.1.1" = _6LU7uN5h;
         "pkg-1.1.2" = _j3kXy7ic;
@@ -234,7 +247,8 @@ let
         "pkg-2.0.1" = _Al1Neila;
         "pkg-2.0.2" = _LVzQnGAz;
         "pkg-2.1.0" = _qSsnO8Zs;
-        "default" = _qSsnO8Zs;
+        "pkg-2.1.1" = _Uwx38pJZ;
+        "default" = _Uwx38pJZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "btpmod";

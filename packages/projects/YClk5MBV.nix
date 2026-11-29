@@ -356,6 +356,11 @@ let
             "file" = "shadows_complexity_swords-3.7.0-forge-1.20.1.jar";
             "hash" = "sha512-QudZdgjjgiCSjSXGg85NdZ+HFsPwY+l1/TJjlxrUho7XgsJMi6OzrGnGDbs55lGEeB1kjfypEf+Oai7SgPihEg==";
         };
+        _d1caKNPX = {
+            "id" = "d1caKNPX";
+            "file" = "shadows_complexity_swords-3.7.1-forge-1.20.1.jar";
+            "hash" = "sha512-FqIr0bTwakYyAFuwAkU/wbxN/SVRchBrhyo9iA1oNrzblEfVKqVUVGJRsRccFTEbvYMmetr8QBJNekVfg1ZgTQ==";
+        };
     in {
         "e15kwKja" = _e15kwKja;
         "6rcscNIc" = _6rcscNIc;
@@ -428,8 +433,9 @@ let
         "BZMPmipN" = _BZMPmipN;
         "4dXhEbVw" = _4dXhEbVw;
         "CMTbWg7u" = _CMTbWg7u;
-        "forge-1.20.1" = _CMTbWg7u;
-        "neoforge-1.20.1" = _CMTbWg7u;
+        "d1caKNPX" = _d1caKNPX;
+        "forge-1.20.1" = _d1caKNPX;
+        "neoforge-1.20.1" = _d1caKNPX;
         "pkg-1.0.0" = _e15kwKja;
         "pkg-1.0.1" = _6rcscNIc;
         "pkg-1.1.0" = _m68aGVU6;
@@ -501,7 +507,8 @@ let
         "pkg-3.6.1" = _BZMPmipN;
         "pkg-3.6.2" = _4dXhEbVw;
         "pkg-3.7.0" = _CMTbWg7u;
-        "default" = _CMTbWg7u;
+        "pkg-3.7.1" = _d1caKNPX;
+        "default" = _d1caKNPX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shadows-complexity-swords";

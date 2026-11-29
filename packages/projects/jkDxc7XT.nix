@@ -86,6 +86,16 @@ let
             "file" = "pondus_inventory_fi-neoforge-0.16-Beta.jar";
             "hash" = "sha512-+kjkmm3Pmhh5erkoBXLVXH/0kDsk1zibNlDjT+EEC6GC4fsXNaXo0UkE8A4SD5rSCZA6gvBbbhA+O5NQls8JMw==";
         };
+        _aBM78opJ = {
+            "id" = "aBM78opJ";
+            "file" = "pondus_inventory_fi-fabric-0.17-Beta.jar";
+            "hash" = "sha512-y/1IaseEXJ5oP/toPmuaUqAq9zMdbErzFHpfKS+muMap5IB3ItI5b/9ePsXs+2bdKSpvhXM3378WbAaU4JmO9w==";
+        };
+        _qSTIVUec = {
+            "id" = "qSTIVUec";
+            "file" = "pondus_inventory_fi-neoforge-0.17-Beta.jar";
+            "hash" = "sha512-5xOKBEHZ85ViwMhbfy2gYSk5y0AdF8M6CCXj5vfznXby+Ab7b48whMHFS55ajEkM8olL6tzoJrHw3f4fbzu9iQ==";
+        };
     in {
         "1vvS98my" = _1vvS98my;
         "XUvfWxYl" = _XUvfWxYl;
@@ -104,7 +114,9 @@ let
         "DUbbDhU1" = _DUbbDhU1;
         "grqyyDkn" = _grqyyDkn;
         "Da0AG775" = _Da0AG775;
-        "neoforge-1.21.1" = _Da0AG775;
+        "aBM78opJ" = _aBM78opJ;
+        "qSTIVUec" = _qSTIVUec;
+        "neoforge-1.21.1" = _qSTIVUec;
         "neoforge-1.21" = _NGX4MzQt;
         "neoforge-1.21.2" = _DUbbDhU1;
         "neoforge-1.21.3" = _DUbbDhU1;
@@ -116,7 +128,7 @@ let
         "neoforge-1.21.9" = _DUbbDhU1;
         "neoforge-1.21.10" = _DUbbDhU1;
         "neoforge-1.21.11" = _DUbbDhU1;
-        "fabric-1.21.1" = _grqyyDkn;
+        "fabric-1.21.1" = _aBM78opJ;
         "pkg-0.1-Alpha" = _1vvS98my;
         "pkg-0.2-Alpha" = _XUvfWxYl;
         "pkg-0.3-Alpha" = _nfvDV1Xb;
@@ -133,7 +145,8 @@ let
         "pkg-0.14-Beta" = _oAar2Vga;
         "pkg-0.15-Beta" = _DUbbDhU1;
         "pkg-0.16-Beta" = _Da0AG775;
-        "default" = _Da0AG775;
+        "pkg-0.17-Beta" = _qSTIVUec;
+        "default" = _qSTIVUec;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pondus-inventory";

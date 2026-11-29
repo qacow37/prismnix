@@ -316,6 +316,11 @@ let
             "file" = "gadgets-and-gizmos-bundled-2.0.4.jar";
             "hash" = "sha512-fUSgsBdnO+Bs8ErkumR1LRTtjQkobNhyCDD5uqfqHbCn9WZEzWBhfT/EU1THMHEfgxLXQ5SLIlgeTSDIDk2vqA==";
         };
+        _KQrGJjCk = {
+            "id" = "KQrGJjCk";
+            "file" = "gadgets-and-gizmos-bundled-2.1.0.jar";
+            "hash" = "sha512-aPUaas2Qu2MC7TbJpFULVuPQC0lioxgShXrYOQISEoDfCIe9gKp9zk1y99dD8Ot/b+0TmFSY+5dnNa2lTKF3cg==";
+        };
     in {
         "4rUiOPkB" = _4rUiOPkB;
         "aTzV5rfX" = _aTzV5rfX;
@@ -380,7 +385,8 @@ let
         "j64Uveca" = _j64Uveca;
         "SeokxTA4" = _SeokxTA4;
         "kisZXTQb" = _kisZXTQb;
-        "neoforge-1.21.1" = _kisZXTQb;
+        "KQrGJjCk" = _KQrGJjCk;
+        "neoforge-1.21.1" = _KQrGJjCk;
         "pkg-0.1.0" = _4rUiOPkB;
         "pkg-0.1.1" = _aTzV5rfX;
         "pkg-0.1.2" = _XVWHgyW4;
@@ -436,7 +442,8 @@ let
         "pkg-2.0.2" = _j64Uveca;
         "pkg-2.0.3" = _SeokxTA4;
         "pkg-2.0.4" = _kisZXTQb;
-        "default" = _kisZXTQb;
+        "pkg-2.1.0" = _KQrGJjCk;
+        "default" = _KQrGJjCk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-aeronautics-gadgets-and-gizmos";

@@ -66,6 +66,11 @@ let
             "file" = "TaTesCustomArmorsAndElytrasV1_11.zip";
             "hash" = "sha512-aKXY818blfx/WRONdG9jWqdjX8AKkRR98mzlVFgSB6eNSskzTFSE7gAcj49BbeDV3m+L9kQ1k87Ux+GYZqqT1w==";
         };
+        _reVhk6Ug = {
+            "id" = "reVhk6Ug";
+            "file" = "TaTesCustomArmorsAndElytrasV1_11.zip";
+            "hash" = "sha512-Z9kLKupPXEluvnWGWgXWcQ9vcNt/EJ9DVtxWudFniQkV+qfyRqOnssgsHTCAMhJksIXeDEQjrGU4MAdb6zjeKw==";
+        };
     in {
         "TM1u9KEA" = _TM1u9KEA;
         "b8X1Ka7q" = _b8X1Ka7q;
@@ -80,6 +85,7 @@ let
         "qvDF0SpV" = _qvDF0SpV;
         "UJjl3MYn" = _UJjl3MYn;
         "VVj4U9aS" = _VVj4U9aS;
+        "reVhk6Ug" = _reVhk6Ug;
         "minecraft-1.18" = _Lsj9IstT;
         "minecraft-1.18.1" = _Lsj9IstT;
         "minecraft-1.18.2" = _Lsj9IstT;
@@ -102,7 +108,7 @@ let
         "minecraft-1.21.4" = _Lsj9IstT;
         "minecraft-1.21.9" = _qvDF0SpV;
         "minecraft-1.21.10" = _qvDF0SpV;
-        "minecraft-1.21.11" = _VVj4U9aS;
+        "minecraft-1.21.11" = _reVhk6Ug;
         "minecraft-1.16.1" = _Lsj9IstT;
         "minecraft-1.16.2" = _Lsj9IstT;
         "minecraft-1.16.3" = _Lsj9IstT;
@@ -110,8 +116,9 @@ let
         "minecraft-1.16.5" = _Lsj9IstT;
         "minecraft-1.17" = _Lsj9IstT;
         "minecraft-1.17.1" = _Lsj9IstT;
-        "minecraft-26.1.2" = _VVj4U9aS;
-        "minecraft-26.2" = _VVj4U9aS;
+        "minecraft-26.1.2" = _reVhk6Ug;
+        "minecraft-26.2" = _reVhk6Ug;
+        "minecraft-26.3" = _reVhk6Ug;
         "pkg-1.1" = _TM1u9KEA;
         "pkg-1.7" = _b8X1Ka7q;
         "pkg-1.8" = _CpiO1WKU;
@@ -125,7 +132,8 @@ let
         "pkg-1.10.2" = _qvDF0SpV;
         "pkg-1.11" = _UJjl3MYn;
         "pkg-1.11.01" = _VVj4U9aS;
-        "default" = _VVj4U9aS;
+        "pkg-1.11.02" = _reVhk6Ug;
+        "default" = _reVhk6Ug;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tates-custom-armors-and-elytras";

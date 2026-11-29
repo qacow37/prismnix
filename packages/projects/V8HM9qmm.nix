@@ -1656,6 +1656,21 @@ let
             "file" = "colossalchests-26.1.2-neoforge-1.9.1-625.jar";
             "hash" = "sha512-6/OGIVKwxz7mHG4332KoZl0fFNL3UzcpQBWFAO99OpBB9QUQSxM9bkHqDJRuCv2UXd9QAwIhCLrucp+FtfXc9g==";
         };
+        _kFb2K5TZ = {
+            "id" = "kFb2K5TZ";
+            "file" = "colossalchests-26.1.2-fabric-1.9.1-626.jar";
+            "hash" = "sha512-+T3Rei0RxzYxUpfa7Z/EhQGMs7u+ig8scPOZ4h8QKwZ/Iz/xL8uTq1R8dHrUA9Oj5ibEDSHCqpnS3u5JFNt8rA==";
+        };
+        _VoBUgtsI = {
+            "id" = "VoBUgtsI";
+            "file" = "colossalchests-26.1.2-forge-1.9.1-626.jar";
+            "hash" = "sha512-E6+ghyg1918hFlDM4aup9yf/18bsKpLAQdai+o8Q4MLo39S88BXnVQRYLDxhAIqBRpDndCyBRSjZTNsPKOY/BA==";
+        };
+        _I6ugsvV3 = {
+            "id" = "I6ugsvV3";
+            "file" = "colossalchests-26.1.2-neoforge-1.9.1-626.jar";
+            "hash" = "sha512-P8EF4qYNOikIucgIAuastscnv7WOE1odRg2DsyNNEETdfsLSz4OMpIAtmnAUSz/LVd6JIfGpdOPLhoVpcT2Azg==";
+        };
     in {
         "Yy9FvquA" = _Yy9FvquA;
         "fFR5HtBN" = _fFR5HtBN;
@@ -1988,6 +2003,9 @@ let
         "PQ8DAvbG" = _PQ8DAvbG;
         "XnvtDrs0" = _XnvtDrs0;
         "2yQ59IID" = _2yQ59IID;
+        "kFb2K5TZ" = _kFb2K5TZ;
+        "VoBUgtsI" = _VoBUgtsI;
+        "I6ugsvV3" = _I6ugsvV3;
         "forge-1.18.2" = _HwfG2N3q;
         "forge-1.19" = _a3RXDOjK;
         "forge-1.19.2" = _aZsCmR0t;
@@ -2001,7 +2019,7 @@ let
         "forge-1.21.10" = _yfXQpmNY;
         "forge-1.21.11" = _2WIIabSw;
         "forge-26.1.1" = _bgEEGtq2;
-        "forge-26.1.2" = _PQ8DAvbG;
+        "forge-26.1.2" = _VoBUgtsI;
         "forge-26.2" = _bRjrWJjK;
         "forge-26.3" = _FjiBRKje;
         "neoforge-1.20.4" = _ZrxDW9Oa;
@@ -2013,7 +2031,7 @@ let
         "neoforge-1.21.10" = _XOm6iG0q;
         "neoforge-1.21.11" = _W9cPLVxE;
         "neoforge-26.1.1" = _kypnC1on;
-        "neoforge-26.1.2" = _2yQ59IID;
+        "neoforge-26.1.2" = _I6ugsvV3;
         "neoforge-26.2" = _UPfQ2omP;
         "neoforge-26.3" = _Y4GP8Auh;
         "fabric-1.21.1" = _EKxWfpxP;
@@ -2023,7 +2041,7 @@ let
         "fabric-1.21.10" = _khShypYw;
         "fabric-1.21.11" = _JD2BySlm;
         "fabric-26.1.1" = _2SQVXWrm;
-        "fabric-26.1.2" = _XnvtDrs0;
+        "fabric-26.1.2" = _kFb2K5TZ;
         "fabric-26.2" = _GszUpjmI;
         "fabric-26.3" = _pqKuD90i;
         "quilt-1.21.1" = _EKxWfpxP;
@@ -2033,7 +2051,7 @@ let
         "quilt-1.21.10" = _khShypYw;
         "quilt-1.21.11" = _JD2BySlm;
         "quilt-26.1.1" = _2SQVXWrm;
-        "quilt-26.1.2" = _XnvtDrs0;
+        "quilt-26.1.2" = _kFb2K5TZ;
         "quilt-26.2" = _GszUpjmI;
         "quilt-26.3" = _pqKuD90i;
         "pkg-1.8.3" = _Yy9FvquA;
@@ -2158,7 +2176,8 @@ let
         "pkg-26.3-1.8.16-322" = _Y4GP8Auh;
         "pkg-26.1.2-1.9.1-20" = _UTUVN5zg;
         "pkg-26.1.2-1.9.1-625" = _2yQ59IID;
-        "default" = _2yQ59IID;
+        "pkg-26.1.2-1.9.1-626" = _I6ugsvV3;
+        "default" = _I6ugsvV3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "colossal-chests";

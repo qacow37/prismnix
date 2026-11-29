@@ -226,6 +226,21 @@ let
             "file" = "SkyCubed-1.10.0-26.3.jar";
             "hash" = "sha512-1PgvVq5TQFDIr0fZAsIn3YCJtdeyL9fhYAvLnMmDqQFJ7/YjqsvwDWJmG0ZiXZqIhhS/In6Z2fT72/3QP9BsCw==";
         };
+        _FM8ITqCm = {
+            "id" = "FM8ITqCm";
+            "file" = "SkyCubed-1.10.1-26.2.jar";
+            "hash" = "sha512-iW7noR3OGMpdbTDiUg3VzeTprHUyikBPj9qbtilJXopF/4YT0JTIrwmcpQ9MoN42L2f+3WtGNWWcXJoNkYoI/Q==";
+        };
+        _we7l08QJ = {
+            "id" = "we7l08QJ";
+            "file" = "SkyCubed-1.10.1-26.3.jar";
+            "hash" = "sha512-RmnuiUa4SSvKp2xXEkgZAo1mCcmwE0GFQEhDVlkchQ1C2e371SoVDym6s+9IBVbIflYHpf0F9nLosVT2orDhMQ==";
+        };
+        _ShOCzqw9 = {
+            "id" = "ShOCzqw9";
+            "file" = "SkyCubed-1.10.1.1-26.2.jar";
+            "hash" = "sha512-ynEY+a/XezeA3Jub5yhtv9nlaPy+fhZEIW6mh0TzJwMNpWu0/ub67LrtZTVjT//kuXGgaYQPngr3lluzBbJ+8g==";
+        };
     in {
         "9yGMJan4" = _9yGMJan4;
         "XP4ju0Kn" = _XP4ju0Kn;
@@ -272,6 +287,9 @@ let
         "wIfd81fo" = _wIfd81fo;
         "QtN3icgC" = _QtN3icgC;
         "F2xSr9Jw" = _F2xSr9Jw;
+        "FM8ITqCm" = _FM8ITqCm;
+        "we7l08QJ" = _we7l08QJ;
+        "ShOCzqw9" = _ShOCzqw9;
         "fabric-1.21.3" = _XP4ju0Kn;
         "fabric-1.21.4" = _veTBOyOx;
         "fabric-1.21.5" = _rNVb9qsz;
@@ -284,8 +302,8 @@ let
         "fabric-26.1" = _wIfd81fo;
         "fabric-26.1.1" = _wIfd81fo;
         "fabric-26.1.2" = _wIfd81fo;
-        "fabric-26.2" = _QtN3icgC;
-        "fabric-26.3" = _F2xSr9Jw;
+        "fabric-26.2" = _ShOCzqw9;
+        "fabric-26.3" = _we7l08QJ;
         "pkg-1.0.0" = _9yGMJan4;
         "pkg-1.0.1" = _XP4ju0Kn;
         "pkg-1.1.0" = _DsZsd9PU;
@@ -325,7 +343,9 @@ let
         "pkg-1.9.1" = _RDJA5TsS;
         "pkg-1.9.2" = _tAXIb1aF;
         "pkg-1.10.0" = _F2xSr9Jw;
-        "default" = _F2xSr9Jw;
+        "pkg-1.10.1" = _we7l08QJ;
+        "pkg-1.10.1.1" = _ShOCzqw9;
+        "default" = _ShOCzqw9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skycubed";

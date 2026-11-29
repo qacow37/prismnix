@@ -1116,6 +1116,16 @@ let
             "file" = "BlockFront-1.21.1-0.9.0.91b-RELEASE.jar";
             "hash" = "sha512-zajZqkp4qTOS+VLGm7KkjEyxtGtv8NNB9EHxQFU9FLe49mA3rX2er52r1DINDqHttu88SZDFaeoSr8xQhglG9w==";
         };
+        _9ym8J01b = {
+            "id" = "9ym8J01b";
+            "file" = "BlockFront-1.21.1-0.9.0.92b-RELEASE.jar";
+            "hash" = "sha512-swajafmBrTsMglwFlGmWlPbAQUhG7rWV7fq0IHBD+iNUEZTMrkNyB0OUyQfSRtC/T1rk3XJys+NWaIM9btrsaQ==";
+        };
+        _InOcBWWX = {
+            "id" = "InOcBWWX";
+            "file" = "BlockFront-1.21.1-0.9.0.93b-RELEASE.jar";
+            "hash" = "sha512-p2346Q2WKlu/jzxqHsAgLHp08qE4hGEDee8hHDoPsFFZECKb6bQZtJKgI7N2Ymzt5uaOxJpAgXItUqYNvf5tsw==";
+        };
     in {
         "8Sq6D8yG" = _8Sq6D8yG;
         "iog9ZURL" = _iog9ZURL;
@@ -1340,13 +1350,15 @@ let
         "7xWioMNV" = _7xWioMNV;
         "8tEvwFEt" = _8tEvwFEt;
         "NxkUstfs" = _NxkUstfs;
+        "9ym8J01b" = _9ym8J01b;
+        "InOcBWWX" = _InOcBWWX;
         "forge-1.19.4" = _ubapOU0W;
         "forge-1.20.1" = _Iamz39kt;
         "forge-1.20" = _Iamz39kt;
         "neoforge-1.20.4" = _YdagCrng;
         "neoforge-1.20.6" = _G6F8bicn;
         "neoforge-1.21" = _iF1BMp4J;
-        "neoforge-1.21.1" = _NxkUstfs;
+        "neoforge-1.21.1" = _InOcBWWX;
         "pkg-0.1.8.6a" = _8Sq6D8yG;
         "pkg-0.1.8.7a" = _iog9ZURL;
         "pkg-0.1.8.8a" = _HKV8OeUo;
@@ -1563,7 +1575,9 @@ let
         "pkg-0.9.0.89b" = _7xWioMNV;
         "pkg-0.9.0.90b" = _8tEvwFEt;
         "pkg-0.9.0.91b" = _NxkUstfs;
-        "default" = _NxkUstfs;
+        "pkg-0.9.0.92b" = _9ym8J01b;
+        "pkg-0.9.0.93b" = _InOcBWWX;
+        "default" = _InOcBWWX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blockfront";

@@ -6,8 +6,14 @@ let
             "file" = "A chest is a block!.zip";
             "hash" = "sha512-oA1jcBT1Mn9TA7aCGvL2kGoohzJHov/GsEsnBpxrizFYsKI/a5Xe7LF+Sy+7n7Zb/Vz3JuwT2s5QjKif4hGZGQ==";
         };
+        _eVcgvOHo = {
+            "id" = "eVcgvOHo";
+            "file" = "Old Chests.zip";
+            "hash" = "sha512-+fxSLX8ZRuvfL+aosVGMMEzX0vwHKvKKltDIcgBbQaNi5abf8EhcZBqdbWmp3PpMWdh6nuzhePJCAkw4QDWtBQ==";
+        };
     in {
         "wWoEQQjK" = _wWoEQQjK;
+        "eVcgvOHo" = _eVcgvOHo;
         "minecraft-1.6.1" = _wWoEQQjK;
         "minecraft-1.6.2" = _wWoEQQjK;
         "minecraft-1.6.4" = _wWoEQQjK;
@@ -115,8 +121,8 @@ let
         "minecraft-24w19a" = _wWoEQQjK;
         "minecraft-24w19b" = _wWoEQQjK;
         "minecraft-24w20a" = _wWoEQQjK;
-        "minecraft-1.21" = _wWoEQQjK;
-        "minecraft-1.21.1" = _wWoEQQjK;
+        "minecraft-1.21" = _eVcgvOHo;
+        "minecraft-1.21.1" = _eVcgvOHo;
         "minecraft-24w33a" = _wWoEQQjK;
         "minecraft-24w34a" = _wWoEQQjK;
         "minecraft-24w35a" = _wWoEQQjK;
@@ -127,21 +133,27 @@ let
         "minecraft-24w40a" = _wWoEQQjK;
         "minecraft-1.21.2-pre1" = _wWoEQQjK;
         "minecraft-1.21.2-pre2" = _wWoEQQjK;
-        "minecraft-1.21.2" = _wWoEQQjK;
-        "minecraft-1.21.3" = _wWoEQQjK;
+        "minecraft-1.21.2" = _eVcgvOHo;
+        "minecraft-1.21.3" = _eVcgvOHo;
         "minecraft-24w44a" = _wWoEQQjK;
         "minecraft-24w45a" = _wWoEQQjK;
         "minecraft-24w46a" = _wWoEQQjK;
-        "minecraft-1.21.4" = _wWoEQQjK;
-        "minecraft-1.21.5" = _wWoEQQjK;
-        "minecraft-1.21.6" = _wWoEQQjK;
-        "minecraft-1.21.7" = _wWoEQQjK;
-        "minecraft-1.21.8" = _wWoEQQjK;
-        "minecraft-1.21.9" = _wWoEQQjK;
-        "minecraft-1.21.10" = _wWoEQQjK;
-        "minecraft-1.21.11" = _wWoEQQjK;
+        "minecraft-1.21.4" = _eVcgvOHo;
+        "minecraft-1.21.5" = _eVcgvOHo;
+        "minecraft-1.21.6" = _eVcgvOHo;
+        "minecraft-1.21.7" = _eVcgvOHo;
+        "minecraft-1.21.8" = _eVcgvOHo;
+        "minecraft-1.21.9" = _eVcgvOHo;
+        "minecraft-1.21.10" = _eVcgvOHo;
+        "minecraft-1.21.11" = _eVcgvOHo;
+        "minecraft-26.3" = _eVcgvOHo;
+        "minecraft-26.2" = _eVcgvOHo;
+        "minecraft-26.1.2" = _eVcgvOHo;
+        "minecraft-26.1.1" = _eVcgvOHo;
+        "minecraft-26.1" = _eVcgvOHo;
         "pkg-Chests.1" = _wWoEQQjK;
-        "default" = _wWoEQQjK;
+        "pkg-2.0" = _eVcgvOHo;
+        "default" = _eVcgvOHo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "a-chest-is-a-block!";

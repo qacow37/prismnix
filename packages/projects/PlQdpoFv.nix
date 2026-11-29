@@ -336,6 +336,11 @@ let
             "file" = "Milkman Datapack V4.3 26.3.zip";
             "hash" = "sha512-7qU72CLEdlGyqmopxZZlJ9IeggiifFXKk5UQckj/GuhvmbmElmn05mDGyKs3bJSDCV3j9St2HwJAi4gnqSHyTA==";
         };
+        _DywgwfLU = {
+            "id" = "DywgwfLU";
+            "file" = "Milkman Datapack V4.4 26.3.zip";
+            "hash" = "sha512-ZeG9A77Dd4tpQ2Gbk2W6XYKXTc/e5rQToT7K+8I5X6T9y4DeyCSZoc4M3HIFlzeiw5C7NJx/1ihUAQfECeGotA==";
+        };
     in {
         "ehRzD6DN" = _ehRzD6DN;
         "BhtXdAct" = _BhtXdAct;
@@ -404,6 +409,7 @@ let
         "a0GpmDgk" = _a0GpmDgk;
         "qpBEaMsX" = _qpBEaMsX;
         "J4LRi0lW" = _J4LRi0lW;
+        "DywgwfLU" = _DywgwfLU;
         "fabric-1.21" = _lSJ723yS;
         "fabric-1.21.1" = _lSJ723yS;
         "fabric-1.21.2" = _jyyqLCQh;
@@ -436,7 +442,7 @@ let
         "datapack-1.21.5" = _FeBvbFCX;
         "datapack-1.21.8" = _PYgc8Ffg;
         "datapack-1.21.11" = _qpBEaMsX;
-        "datapack-26.3" = _J4LRi0lW;
+        "datapack-26.3" = _DywgwfLU;
         "pkg-1.0" = _BhtXdAct;
         "pkg-1.1" = _hOm1dWoX;
         "pkg-1.2" = _rmxU4lvO;
@@ -457,7 +463,8 @@ let
         "pkg-4.1" = _YNE42n3V;
         "pkg-4.2" = _a0GpmDgk;
         "pkg-4.3" = _J4LRi0lW;
-        "default" = _J4LRi0lW;
+        "pkg-4.4" = _DywgwfLU;
+        "default" = _DywgwfLU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wandering-murder";

@@ -26,19 +26,32 @@ let
             "file" = "CobblemonPokeFusion-neoforge-3.5.0.jar";
             "hash" = "sha512-LWd2Dl/Pp8wXilRDcMe8O0zpPrRl7Idg+a8XLykYl1cbwU+pRENpzDDf0iDvyCq10M1X+uiziZQPolXXh04vyA==";
         };
+        _enQKZvhy = {
+            "id" = "enQKZvhy";
+            "file" = "CobblemonPokeFusion-neoforge-3.6.0.jar";
+            "hash" = "sha512-bYTicb26xrO+FYUfPEVqA2DplV3+Al3lwNrNk2ICYQN4ELLhY+8iiruaQyM+NmjlhmwtjOZh8TwdiLxDgYU8xg==";
+        };
+        _uE14SCOL = {
+            "id" = "uE14SCOL";
+            "file" = "CobblemonPokeFusion-3.6.0.jar";
+            "hash" = "sha512-tvvN4SwHSPrM7us+h+POVLCmHt6kYhg1ZHRfoq/5U+gGNaNFdVC5P1fgVwJqnFogXmkisR+lXgRf/gUjPXELPA==";
+        };
     in {
         "SNWNVCbE" = _SNWNVCbE;
         "R9nOAHqk" = _R9nOAHqk;
         "IBArl5Zk" = _IBArl5Zk;
         "Mxuf9113" = _Mxuf9113;
         "J8kOkIZV" = _J8kOkIZV;
-        "fabric-1.21.1" = _Mxuf9113;
-        "neoforge-1.21.1" = _J8kOkIZV;
+        "enQKZvhy" = _enQKZvhy;
+        "uE14SCOL" = _uE14SCOL;
+        "fabric-1.21.1" = _uE14SCOL;
+        "neoforge-1.21.1" = _enQKZvhy;
         "pkg-1.0.0" = _SNWNVCbE;
         "pkg-2.0.0" = _R9nOAHqk;
         "pkg-3.0.0" = _IBArl5Zk;
         "pkg-3.5.0" = _J8kOkIZV;
-        "default" = _J8kOkIZV;
+        "pkg-3.6.0" = _uE14SCOL;
+        "default" = _uE14SCOL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-poke-fusion";

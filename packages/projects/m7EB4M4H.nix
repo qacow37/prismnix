@@ -721,6 +721,96 @@ let
             "file" = "TunnelCraft-quilt-10.3.0-mc26.3-external.jar";
             "hash" = "sha512-+LVM6NC2nR6HMLTCnoVGETmuyKMZ/nmHO+TlM5uuPbd0bv/uK9IkK9ICZTiga/A+8gP6izZdtc1iQaI0228e8Q==";
         };
+        _4YFZlAAW = {
+            "id" = "4YFZlAAW";
+            "file" = "TunnelCraft-fabric-10.3.2-mc1.21.1.jar";
+            "hash" = "sha512-ly9GRyOwKzLBSEfKth4/Z/5T9Tz4YfJSUn7f61djA35gURKeCraVwMwbNYyKk3DBv7AgKMr+gA/LvkutWtVfHg==";
+        };
+        _9ns5z4V5 = {
+            "id" = "9ns5z4V5";
+            "file" = "TunnelCraft-neoforge-10.3.2-mc1.21.1.jar";
+            "hash" = "sha512-VfvyeNeaQKFkAftJan4BXEDbAkSYZr0mj+7tqCcb+hqJaZCpq2B5iqwHkfF7eHUqcvcR6WGc5mpPPYhIa+rGmw==";
+        };
+        _TpGeevh2 = {
+            "id" = "TpGeevh2";
+            "file" = "TunnelCraft-paper-10.3.2-mc1.21.1.jar";
+            "hash" = "sha512-YsWLUbi/ki5F6cfufkTt2rFZH604uF4MplaMQh/kcJuRd4mP2dCpUDORYoL6QXDfvdH8e5t96kGSHEpseN/zsQ==";
+        };
+        _ctxKIkmc = {
+            "id" = "ctxKIkmc";
+            "file" = "TunnelCraft-fabric-10.3.2-mc1.21.11.jar";
+            "hash" = "sha512-dkZ54MAn/dUcu5I7kcw8DYZe/gr7m/OQZRMqbUGz8mQmEYbmsLq/2cz2p9LQDqRZdWmiu21gVGQ8da9sENQeWw==";
+        };
+        _orkNZONN = {
+            "id" = "orkNZONN";
+            "file" = "TunnelCraft-neoforge-10.3.2-mc1.21.11.jar";
+            "hash" = "sha512-tKTTdhgW2YK5+eQc/pEKH0ZFplC9ev5wfRYNyrY5GCLe97tch0UjuF7vYkBMDg/xWydQUuDaYc9aw3ShLlk3Tg==";
+        };
+        _yB9suORl = {
+            "id" = "yB9suORl";
+            "file" = "TunnelCraft-paper-10.3.2-mc1.21.11.jar";
+            "hash" = "sha512-VuC1Brd2AamTfebGrmz0y1yzv2YLiyjNCAAdAenzHVOyLRiD1/unoaHILkLQ3dxRuSEz0hJWJLN3YuEsEb1xng==";
+        };
+        _aP33Xr3k = {
+            "id" = "aP33Xr3k";
+            "file" = "TunnelCraft-fabric-10.3.2-mc26.1.1.jar";
+            "hash" = "sha512-RM34ZZ20dTI3e74Mq60Z8EZHR1nfC9mYpM2V54Tz0JtWfl1VC/YQbcOkq4yjeUi98f074BvlWtoBekWaRrQYVQ==";
+        };
+        _PP68CE0f = {
+            "id" = "PP68CE0f";
+            "file" = "TunnelCraft-neoforge-10.3.2-mc26.1.1.jar";
+            "hash" = "sha512-QMDD3330nAJTCUW19+ATVUQioVUZqI4lzTokIDCkcmCF5/zehTwdVEsGaq7FTv9eRpoGyib2wzq/26cPY83zvw==";
+        };
+        _VEVJVwyS = {
+            "id" = "VEVJVwyS";
+            "file" = "TunnelCraft-paper-10.3.2-mc26.1.1.jar";
+            "hash" = "sha512-1+4muwI0PzqsV8k4DzZae/4e5w14VThTYx6tc6P876C1rgjxMPdcebz4mWWu0JrdkcODUR2j6XYCzZ/FYZ+Wlg==";
+        };
+        _CVhUwSz7 = {
+            "id" = "CVhUwSz7";
+            "file" = "TunnelCraft-fabric-10.3.2-mc26.1.2.jar";
+            "hash" = "sha512-/FxuOp+IM9dp/6jL3NXzI2vhUz9Il+H5waMeiwsb8KPh3WZXKNriytj+Hg3zlQ3sICjmgULRiexdzOewaAAa7A==";
+        };
+        _K4LASNsB = {
+            "id" = "K4LASNsB";
+            "file" = "TunnelCraft-neoforge-10.3.2-mc26.1.2.jar";
+            "hash" = "sha512-AH2aEb/BFPvZtWUR8a8Iq4mOUaDjDAc+yxQypgP4IxLSJhpqf20tWYPvtodCHUkeg1awoSnue7b9RGtzp8ScAg==";
+        };
+        _uh8qNZoU = {
+            "id" = "uh8qNZoU";
+            "file" = "TunnelCraft-fabric-10.3.2-mc26.2.jar";
+            "hash" = "sha512-SDPhXspuXfeDtgcuFGAgDSWj+z0kd7d8MNd1XXanb8aNpFzyCMTyZchHyuFXWIDmHeoWPRAX52u3a0T6lDws0w==";
+        };
+        _V8ADi63w = {
+            "id" = "V8ADi63w";
+            "file" = "TunnelCraft-neoforge-10.3.2-mc26.2.jar";
+            "hash" = "sha512-gvVG7Lu7Q7FqSiVwjLoHpN++dHf3lf7FZ0kBgc7qXYRoViZSYicpsc6l/a2Pdk8c2HsnVkZ5F/aYCnN0NaEr9g==";
+        };
+        _tywkwv5L = {
+            "id" = "tywkwv5L";
+            "file" = "TunnelCraft-fabric-10.3.2-mc26.3.jar";
+            "hash" = "sha512-jDw9iqebUBKHYUay5wtoCbd80tBwqN9MC7Teah1czNrZTx+i2059WvTn5ucRt0zhwiRKqwuYOvq0PgToCu/R3g==";
+        };
+        _jTvRTQBR = {
+            "id" = "jTvRTQBR";
+            "file" = "TunnelCraft-neoforge-10.3.2-mc26.3.jar";
+            "hash" = "sha512-fZA2xEuqJ/BsJvOdr2tX3x1echT3a1CbKYDzxLZODwdfKHdSBvhOZuk0eJkBeTrkJWHf0Pq10v6fUmxxiY+jag==";
+        };
+        _TqaNhhSO = {
+            "id" = "TqaNhhSO";
+            "file" = "TunnelCraft-paper-10.3.2-mc26.3.jar";
+            "hash" = "sha512-oizv1Ca5YcVHJjLc2hSTveRAev5GCrFIRvVU2Lr24/aDr4InJBzxMJog7rti+aBzijFu1aOoEpwYMZgedD0dxg==";
+        };
+        _xFe3wvsN = {
+            "id" = "xFe3wvsN";
+            "file" = "TunnelCraft-forge-10.3.2-mc26.3.jar";
+            "hash" = "sha512-aDUDMTurxuxIB8djIwXKDxf6Mpx0ZeSZrzmT5Z/dcc5r/ezbRk77a3YuVxuvmDvVLMUa1yrq2W+UEnYvS7pMnw==";
+        };
+        _SDEze8Te = {
+            "id" = "SDEze8Te";
+            "file" = "TunnelCraft-quilt-10.3.2-mc26.3.jar";
+            "hash" = "sha512-ZvgjiwCwarxYmQmC2s1de9B6fwQb33U55HiLwfLc0SMyvGaUueOwa18VjwWe87+dvx8M3GAhitqXywWbZwi/WQ==";
+        };
     in {
         "LPajabRq" = _LPajabRq;
         "q32VOULi" = _q32VOULi;
@@ -866,21 +956,39 @@ let
         "tMlCiE0j" = _tMlCiE0j;
         "FNmUBAgn" = _FNmUBAgn;
         "AKG6fQC3" = _AKG6fQC3;
-        "neoforge-1.21.1" = _3U2Ectsq;
+        "4YFZlAAW" = _4YFZlAAW;
+        "9ns5z4V5" = _9ns5z4V5;
+        "TpGeevh2" = _TpGeevh2;
+        "ctxKIkmc" = _ctxKIkmc;
+        "orkNZONN" = _orkNZONN;
+        "yB9suORl" = _yB9suORl;
+        "aP33Xr3k" = _aP33Xr3k;
+        "PP68CE0f" = _PP68CE0f;
+        "VEVJVwyS" = _VEVJVwyS;
+        "CVhUwSz7" = _CVhUwSz7;
+        "K4LASNsB" = _K4LASNsB;
+        "uh8qNZoU" = _uh8qNZoU;
+        "V8ADi63w" = _V8ADi63w;
+        "tywkwv5L" = _tywkwv5L;
+        "jTvRTQBR" = _jTvRTQBR;
+        "TqaNhhSO" = _TqaNhhSO;
+        "xFe3wvsN" = _xFe3wvsN;
+        "SDEze8Te" = _SDEze8Te;
+        "neoforge-1.21.1" = _9ns5z4V5;
         "neoforge-1.21.10" = _elUsfv3y;
-        "neoforge-1.21.11" = _nxw2f10K;
-        "neoforge-26.1.1" = _HXvAQRL4;
-        "neoforge-26.1.2" = _CwPIMH6o;
-        "neoforge-26.2" = _ol0Eky5B;
-        "neoforge-26.3" = _A4pT0ib5;
-        "fabric-1.21.1" = _Tojk1MyR;
+        "neoforge-1.21.11" = _orkNZONN;
+        "neoforge-26.1.1" = _PP68CE0f;
+        "neoforge-26.1.2" = _K4LASNsB;
+        "neoforge-26.2" = _V8ADi63w;
+        "neoforge-26.3" = _jTvRTQBR;
+        "fabric-1.21.1" = _4YFZlAAW;
         "fabric-1.21.10" = _NfA07ldw;
-        "fabric-1.21.11" = _OnxBTX8V;
+        "fabric-1.21.11" = _ctxKIkmc;
         "fabric-26.1" = _vtwbLAEA;
-        "fabric-26.1.1" = _Inmsyfky;
-        "fabric-26.1.2" = _g4meG0Ia;
-        "fabric-26.2" = _ScBdL9Ry;
-        "fabric-26.3" = _VO9CtKfI;
+        "fabric-26.1.1" = _aP33Xr3k;
+        "fabric-26.1.2" = _CVhUwSz7;
+        "fabric-26.2" = _uh8qNZoU;
+        "fabric-26.3" = _tywkwv5L;
         "bukkit-1.21.1" = _YNMwozw6;
         "bukkit-1.21" = _YNMwozw6;
         "bukkit-1.21.2" = _YNMwozw6;
@@ -895,7 +1003,7 @@ let
         "bukkit-1.21.11" = _YNMwozw6;
         "bukkit-26.1.1" = _Zivz3PaS;
         "bukkit-26.1.2" = _gd50KJHS;
-        "paper-1.21.1" = _STU2Mdp7;
+        "paper-1.21.1" = _TpGeevh2;
         "paper-1.21" = _YNMwozw6;
         "paper-1.21.2" = _YNMwozw6;
         "paper-1.21.3" = _YNMwozw6;
@@ -906,11 +1014,11 @@ let
         "paper-1.21.8" = _YNMwozw6;
         "paper-1.21.9" = _YNMwozw6;
         "paper-1.21.10" = _YNMwozw6;
-        "paper-1.21.11" = _Ipv6nlBZ;
-        "paper-26.1.1" = _jxy1bbrn;
-        "paper-26.1.2" = _jxy1bbrn;
-        "paper-26.2" = _jxy1bbrn;
-        "paper-26.3" = _tMlCiE0j;
+        "paper-1.21.11" = _yB9suORl;
+        "paper-26.1.1" = _VEVJVwyS;
+        "paper-26.1.2" = _VEVJVwyS;
+        "paper-26.2" = _VEVJVwyS;
+        "paper-26.3" = _TqaNhhSO;
         "spigot-1.21.1" = _YNMwozw6;
         "spigot-1.21" = _YNMwozw6;
         "spigot-1.21.2" = _YNMwozw6;
@@ -952,8 +1060,8 @@ let
         "folia-1.21.9" = _YNMwozw6;
         "folia-1.21.10" = _YNMwozw6;
         "folia-1.21.11" = _YNMwozw6;
-        "forge-26.3" = _FNmUBAgn;
-        "quilt-26.3" = _AKG6fQC3;
+        "forge-26.3" = _xFe3wvsN;
+        "quilt-26.3" = _SDEze8Te;
         "pkg-4.0.0" = _H4HKH78z;
         "pkg-4.0.3" = _lU9tuynE;
         "pkg-4.0.6" = _gnMhWrkg;
@@ -979,7 +1087,8 @@ let
         "pkg-10.1.0-bannerfix.1" = _SZYY3gmY;
         "pkg-10.2.0" = _FEwf4d0k;
         "pkg-10.3.0" = _AKG6fQC3;
-        "default" = _AKG6fQC3;
+        "pkg-10.3.2" = _SDEze8Te;
+        "default" = _SDEze8Te;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tunnelcraft";

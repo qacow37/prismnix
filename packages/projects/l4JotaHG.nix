@@ -176,6 +176,16 @@ let
             "file" = "extra-bows-fabric-1.2.0-1.20.1.jar";
             "hash" = "sha512-M2lY13sjq7ED8Dykehl1EfXOpJZ7slV4Fc3uiX1HvzC0Vlj9rlXoqa47/ReeU10+MizgEbU7QQ2Z98RSSG7Vow==";
         };
+        _991Eu9sb = {
+            "id" = "991Eu9sb";
+            "file" = "extra-bows-fabric-1.2.0-1.21.1.jar";
+            "hash" = "sha512-L/3uQOPh6LIiMG8MdCKh/xal++z8HMsqV/4ABtKJceZwoxR00SDDyGn14pYyrDexlKi/22uMGTxxpBw0yNmv2Q==";
+        };
+        _j9n7GbBc = {
+            "id" = "j9n7GbBc";
+            "file" = "extra-bows-neoforge-1.2.0-1.21.1.jar";
+            "hash" = "sha512-6Q/3w2DS5PigU4cnt5ddLyEcm5IcjxKBnEk1XtFhvMyt3HgAtjbEBkqj9VwwNXw6aAGTyYjuh0j4C+sHFiuPIA==";
+        };
     in {
         "cAde4Dlz" = _cAde4Dlz;
         "2PzGEhTq" = _2PzGEhTq;
@@ -212,6 +222,8 @@ let
         "CTyeX720" = _CTyeX720;
         "88Ii5qHK" = _88Ii5qHK;
         "4PWclkvd" = _4PWclkvd;
+        "991Eu9sb" = _991Eu9sb;
+        "j9n7GbBc" = _j9n7GbBc;
         "datapack-1.21.9" = _sXhVW7P7;
         "datapack-1.21.10" = _sXhVW7P7;
         "datapack-1.21.11" = _Q1PnY8jf;
@@ -227,13 +239,13 @@ let
         "neoforge-1.21.9" = _nVMJgY2s;
         "neoforge-1.21.10" = _nVMJgY2s;
         "neoforge-1.21" = _pENkFduo;
-        "neoforge-1.21.1" = _RBJYhF43;
+        "neoforge-1.21.1" = _j9n7GbBc;
         "quilt-1.21.9" = _nVMJgY2s;
         "quilt-1.21.10" = _nVMJgY2s;
         "fabric-1.21.9" = _mPEqNLHn;
         "fabric-1.21.10" = _mPEqNLHn;
         "fabric-1.21" = _f0bx5xiI;
-        "fabric-1.21.1" = _81w33cFB;
+        "fabric-1.21.1" = _991Eu9sb;
         "fabric-1.20.1" = _4PWclkvd;
         "pkg-1.0" = _cAde4Dlz;
         "pkg-1.0+mod" = _2PzGEhTq;
@@ -260,8 +272,9 @@ let
         "pkg-1.1.2-forge-mod" = _Y92URaTR;
         "pkg-1.1.3-forge-mod" = _CTyeX720;
         "pkg-1.2.0-forge-mod" = _88Ii5qHK;
-        "pkg-1.2.0-fabric-mod" = _4PWclkvd;
-        "default" = _4PWclkvd;
+        "pkg-1.2.0-fabric-mod" = _991Eu9sb;
+        "pkg-1.2.0-neoforge-mod" = _j9n7GbBc;
+        "default" = _j9n7GbBc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extra-bows";

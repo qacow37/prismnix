@@ -206,6 +206,16 @@ let
             "file" = "selectivebounds-neoforge-1.21.1-0.0.5.jar";
             "hash" = "sha512-AQ9XXnVyd1HhmMV77Y82c8ViDm5pAg1msxpTVOu3ABN2QmB7pIAvzxoh8ZdbhNrSZa0suR0BhERPJUDZ2K8eZQ==";
         };
+        _t6Pmdhyh = {
+            "id" = "t6Pmdhyh";
+            "file" = "selectivebounds-fabric-26.3-0.0.5.jar";
+            "hash" = "sha512-j97PBuafmUznEVD5MvIEwLBzbT4s42aoze7eRNtKi+NXIFX3hjMbwOXlR3WIjJotzAWv7GYaoFO8fVNj3nGQFw==";
+        };
+        _dhdOzCEx = {
+            "id" = "dhdOzCEx";
+            "file" = "selectivebounds-neoforge-26.3-0.0.5.jar";
+            "hash" = "sha512-eArYsm/HlCK4kIzyZpK8HI+WJFXul+BiZxlacJCoPSaZ4vsL4NyiI5cFDq+kE4U6KZun16m0SMU4ohS7uUSasg==";
+        };
     in {
         "g6UxQDL1" = _g6UxQDL1;
         "NTLcLaGk" = _NTLcLaGk;
@@ -248,11 +258,14 @@ let
         "wNQQ9TEa" = _wNQQ9TEa;
         "UaFoMsdx" = _UaFoMsdx;
         "O38x2UUl" = _O38x2UUl;
+        "t6Pmdhyh" = _t6Pmdhyh;
+        "dhdOzCEx" = _dhdOzCEx;
         "fabric-1.20.1" = _yiQYElkH;
         "fabric-1.21.1" = _wNQQ9TEa;
         "fabric-1.21.11" = _emzA7jy1;
         "fabric-26.1.2" = _TIudciQR;
         "fabric-26.2" = _QtQlFCDo;
+        "fabric-26.3" = _t6Pmdhyh;
         "forge-1.20.1" = _SK2T2Xng;
         "forge-1.21.1" = _UaFoMsdx;
         "forge-1.21.11" = _92vyKMIZ;
@@ -260,6 +273,7 @@ let
         "neoforge-1.21.11" = _3npkZLoB;
         "neoforge-26.1.2" = _BU60upnT;
         "neoforge-26.2" = _Zt16ETKH;
+        "neoforge-26.3" = _dhdOzCEx;
         "pkg-0.0.1+1.20.1" = _NTLcLaGk;
         "pkg-0.0.2+1.20.1" = _MMA9MIEv;
         "pkg-0.0.2+1.21.1" = _A10yEQ2y;
@@ -277,7 +291,8 @@ let
         "pkg-0.0.5+26.2" = _Zt16ETKH;
         "pkg-0.0.5+1.21.11" = _3npkZLoB;
         "pkg-0.0.5+1.21.1" = _O38x2UUl;
-        "default" = _O38x2UUl;
+        "pkg-0.0.5+26.3" = _dhdOzCEx;
+        "default" = _dhdOzCEx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "selectivebounds";

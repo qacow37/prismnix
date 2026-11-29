@@ -11,13 +11,20 @@ let
             "file" = "fear_of_sound-3.0.0-all.jar";
             "hash" = "sha512-v9AIH/HA+AHzWlXVgrAn3C19AdnK3TiTEY9GqnYqxbz99E23Jn7hu4HRlfP/1pYEJDz9iV6LCKQWUnNFL7DQLg==";
         };
+        _YxHyjEVb = {
+            "id" = "YxHyjEVb";
+            "file" = "fear_of_sound-3.0.0.jar";
+            "hash" = "sha512-g2Q/OfDjQl5n0D4xABGmnjUrZYiZRakDvJUPGTxYPCYz01cboWkmjiLjrhcI8CBZkPfrdR3c5TuF38/UAcxCzw==";
+        };
     in {
         "95Dls0m3" = _95Dls0m3;
         "FdxJ5C1Y" = _FdxJ5C1Y;
+        "YxHyjEVb" = _YxHyjEVb;
         "forge-1.20.1" = _FdxJ5C1Y;
+        "neoforge-1.21.1" = _YxHyjEVb;
         "pkg-2.1.0" = _95Dls0m3;
-        "pkg-3.0.0" = _FdxJ5C1Y;
-        "default" = _FdxJ5C1Y;
+        "pkg-3.0.0" = _YxHyjEVb;
+        "default" = _YxHyjEVb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fear-of-sound";

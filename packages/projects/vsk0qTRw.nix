@@ -46,6 +46,11 @@ let
             "file" = "tinygates-26.3-8.0.0.jar";
             "hash" = "sha512-/kCJLV6zBy+1B6o4fWVAIuUbGYNphoC2kozncIw+MIlYIkhAwmxy9WCvmnQlkn6ESs50OnC8coNm6wf8eQas4A==";
         };
+        _kFjb5SQt = {
+            "id" = "kFjb5SQt";
+            "file" = "tinygates-26.1-6.0.3.jar";
+            "hash" = "sha512-6rx/s2ThSGJmA2y9JApn5M1AsA/Adkkfsf1TTCBiHu3Zk92X6tCofO1l2GUJ0GyTDlr6rDEODunzFQ550lJR7A==";
+        };
     in {
         "WJTr7Hi4" = _WJTr7Hi4;
         "nZLiv0NX" = _nZLiv0NX;
@@ -56,10 +61,11 @@ let
         "YNakFHsc" = _YNakFHsc;
         "XiFKSsre" = _XiFKSsre;
         "AHfiDHCU" = _AHfiDHCU;
+        "kFjb5SQt" = _kFjb5SQt;
         "neoforge-1.21.1" = _DAfDNSps;
-        "neoforge-26.1" = _YNakFHsc;
-        "neoforge-26.1.1" = _YNakFHsc;
-        "neoforge-26.1.2" = _YNakFHsc;
+        "neoforge-26.1" = _kFjb5SQt;
+        "neoforge-26.1.1" = _kFjb5SQt;
+        "neoforge-26.1.2" = _kFjb5SQt;
         "neoforge-26.2" = _XiFKSsre;
         "neoforge-26.3" = _AHfiDHCU;
         "forge-1.20" = _nZLiv0NX;
@@ -73,7 +79,8 @@ let
         "pkg-26.1-6.0.2" = _YNakFHsc;
         "pkg-26.2-7.0.0" = _XiFKSsre;
         "pkg-26.3-8.0.0" = _AHfiDHCU;
-        "default" = _AHfiDHCU;
+        "pkg-26.1-6.0.3" = _kFjb5SQt;
+        "default" = _kFjb5SQt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tiny-gates";

@@ -46,6 +46,16 @@ let
             "file" = "the-ancient-towns-1.2.1.jar";
             "hash" = "sha512-KIMqd+jyypG7l3+DIWHFPHMdnhvly7gdmwWcL/CqkLtYBIHzbmV9OwtN4MPZhStN4/luWj4MY4cTYrGYp+akNw==";
         };
+        _SjEUrPNb = {
+            "id" = "SjEUrPNb";
+            "file" = "the_ancient_towns_26_3_datapack.zip";
+            "hash" = "sha512-j0eAFxsf1neD8BCr7zcav7a+Z9EL1dXw84Pi92KGmGGlIyeDeCPlQgirW1HHS1zCPOI3nlBeiL3VuxlEq+PZog==";
+        };
+        _DXaOeGt2 = {
+            "id" = "DXaOeGt2";
+            "file" = "the-ancient-towns-1.2.2.jar";
+            "hash" = "sha512-UBDgF4MWlzyNkS8xqN4pGVh/pS2AUIMC08CONrABBP6eDiUTdWMRETTXJV/BXSAoms3+AFo+X8tJGS1j9A6e5Q==";
+        };
     in {
         "Ig9AI8YQ" = _Ig9AI8YQ;
         "QawtXC5q" = _QawtXC5q;
@@ -56,6 +66,8 @@ let
         "WtfmynTJ" = _WtfmynTJ;
         "n1B4D1e9" = _n1B4D1e9;
         "PWS6KstU" = _PWS6KstU;
+        "SjEUrPNb" = _SjEUrPNb;
+        "DXaOeGt2" = _DXaOeGt2;
         "datapack-1.21.9" = _LClf10pG;
         "datapack-1.21.10" = _LClf10pG;
         "datapack-1.21.11" = _LClf10pG;
@@ -78,6 +90,7 @@ let
         "datapack-1.21.6" = _n1B4D1e9;
         "datapack-1.21.7" = _n1B4D1e9;
         "datapack-1.21.8" = _n1B4D1e9;
+        "datapack-26.3" = _SjEUrPNb;
         "fabric-1.21.9" = _WtfmynTJ;
         "fabric-1.21.10" = _WtfmynTJ;
         "fabric-1.21.11" = _WtfmynTJ;
@@ -100,6 +113,7 @@ let
         "fabric-1.21.6" = _PWS6KstU;
         "fabric-1.21.7" = _PWS6KstU;
         "fabric-1.21.8" = _PWS6KstU;
+        "fabric-26.3" = _DXaOeGt2;
         "forge-1.21.9" = _WtfmynTJ;
         "forge-1.21.10" = _WtfmynTJ;
         "forge-1.21.11" = _WtfmynTJ;
@@ -122,6 +136,7 @@ let
         "forge-1.21.6" = _PWS6KstU;
         "forge-1.21.7" = _PWS6KstU;
         "forge-1.21.8" = _PWS6KstU;
+        "forge-26.3" = _DXaOeGt2;
         "neoforge-1.21.9" = _WtfmynTJ;
         "neoforge-1.21.10" = _WtfmynTJ;
         "neoforge-1.21.11" = _WtfmynTJ;
@@ -144,6 +159,7 @@ let
         "neoforge-1.21.6" = _PWS6KstU;
         "neoforge-1.21.7" = _PWS6KstU;
         "neoforge-1.21.8" = _PWS6KstU;
+        "neoforge-26.3" = _DXaOeGt2;
         "quilt-1.21.9" = _WtfmynTJ;
         "quilt-1.21.10" = _WtfmynTJ;
         "quilt-1.21.11" = _WtfmynTJ;
@@ -166,12 +182,14 @@ let
         "quilt-1.21.6" = _PWS6KstU;
         "quilt-1.21.7" = _PWS6KstU;
         "quilt-1.21.8" = _PWS6KstU;
+        "quilt-26.3" = _DXaOeGt2;
         "pkg-1.0" = _Ig9AI8YQ;
         "pkg-1.1" = _I0PjRVUk;
         "pkg-1.2" = _iaak7rGs;
         "pkg-1.2.1" = _n1B4D1e9;
         "pkg-1.2.1+mod" = _PWS6KstU;
-        "default" = _PWS6KstU;
+        "pkg-1.2.2" = _DXaOeGt2;
+        "default" = _DXaOeGt2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-ancient-towns";

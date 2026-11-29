@@ -181,6 +181,21 @@ let
             "file" = "dota-1.5.4-fabric-26.3.jar";
             "hash" = "sha512-V2CCjoVxsZ3ixrdU8f1SJsbowgPyH8dClckF9ht0VyR5KaOfNgnZ3JiEu1+CQiqRHOYUpimSGjJhwubtacgbuw==";
         };
+        _BzEZceAn = {
+            "id" = "BzEZceAn";
+            "file" = "dota-1.6.0-fabric-26.3.jar";
+            "hash" = "sha512-VBYcu86vuKvSazusr7fn16UXXr18EY8jDk9VivtiCZ5Gp3/J3wd88mo6poLyGD6xMvM9LhVaVOJqsl99QPzFOQ==";
+        };
+        _QfgdHfWL = {
+            "id" = "QfgdHfWL";
+            "file" = "dota-1.7.2-fabric-26.3.jar";
+            "hash" = "sha512-kp65Z2WUAFtQwKJjZ/+YyCVYNMCUCxrapAEIkfJ/klzhBPPs6dKLWASdAAQR1hAaUyprSOG1DlPEgtyjGSLpkw==";
+        };
+        _7Pyl7hbn = {
+            "id" = "7Pyl7hbn";
+            "file" = "dota-1.8.6-fabric-26.3.jar";
+            "hash" = "sha512-UioN7ajkemiyZc0kO0ErvRRxt05S4zgPJHmt9M7UDx7m0r0CEZ9wen8JjNQjrrGYYW2vvFSkcyTBdkx/B07oJQ==";
+        };
     in {
         "FxfKCjZL" = _FxfKCjZL;
         "KSkNz46Z" = _KSkNz46Z;
@@ -218,8 +233,11 @@ let
         "O0PNx6cS" = _O0PNx6cS;
         "qnfgaFxg" = _qnfgaFxg;
         "e7zyCVef" = _e7zyCVef;
+        "BzEZceAn" = _BzEZceAn;
+        "QfgdHfWL" = _QfgdHfWL;
+        "7Pyl7hbn" = _7Pyl7hbn;
         "forge-1.20.1" = _IZudskXn;
-        "fabric-26.3" = _e7zyCVef;
+        "fabric-26.3" = _7Pyl7hbn;
         "pkg-0.4.2" = _FxfKCjZL;
         "pkg-0.5.4" = _KSkNz46Z;
         "pkg-0.5.5" = _7ReZEdKN;
@@ -256,7 +274,10 @@ let
         "pkg-1.3.6" = _O0PNx6cS;
         "pkg-1.4.2" = _qnfgaFxg;
         "pkg-1.5.4" = _e7zyCVef;
-        "default" = _e7zyCVef;
+        "pkg-1.6.0" = _BzEZceAn;
+        "pkg-1.7.2" = _QfgdHfWL;
+        "pkg-1.8.6" = _7Pyl7hbn;
+        "default" = _7Pyl7hbn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dota.rg";

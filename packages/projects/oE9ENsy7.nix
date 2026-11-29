@@ -116,6 +116,16 @@ let
             "file" = "mining-quarries-2.0.4.jar";
             "hash" = "sha512-ayy6+K9U03WuhxBJ6yt+DGDYQUQIhQV3u4okEXDuKt6i32UM53whngVu11uvntSW7/tilENX3PGPWyi5jzggWA==";
         };
+        _IHPxiqwJ = {
+            "id" = "IHPxiqwJ";
+            "file" = "Mining Quarries (26.3) [2.0.4].zip";
+            "hash" = "sha512-2Q/HJo78GGc25GF6t9q+JCL1kKibKeAUwauq5JtxzwAHJZWwPGLKgd8Td4eYV10RUEQeyRUs0g3xgjzIDFacYQ==";
+        };
+        _IVHLrJK3 = {
+            "id" = "IVHLrJK3";
+            "file" = "mining-quarries-2.0.4.jar";
+            "hash" = "sha512-y5ZkMweGSNQzbDl4A/NqqGnth3T4F/rNGG3fQs6Y7cfPUjYLI3vUkA8loKu/v83zzwuCSqw3x/VSQnwOF4WA/A==";
+        };
     in {
         "tdvbE6o4" = _tdvbE6o4;
         "sq5lDek7" = _sq5lDek7;
@@ -140,6 +150,8 @@ let
         "oXgNQt2k" = _oXgNQt2k;
         "ylpT2KnB" = _ylpT2KnB;
         "cPDoKns2" = _cPDoKns2;
+        "IHPxiqwJ" = _IHPxiqwJ;
+        "IVHLrJK3" = _IVHLrJK3;
         "datapack-1.21" = _f3EXKPjg;
         "datapack-1.21.1" = _f3EXKPjg;
         "datapack-1.21.2" = _ynzFyuJx;
@@ -156,6 +168,7 @@ let
         "datapack-26.1.1" = _ylpT2KnB;
         "datapack-26.1.2" = _ylpT2KnB;
         "datapack-26.2" = _ylpT2KnB;
+        "datapack-26.3" = _IHPxiqwJ;
         "fabric-1.21" = _qdyl4Lsr;
         "fabric-1.21.1" = _qdyl4Lsr;
         "fabric-1.21.2" = _7Q1L2flL;
@@ -172,6 +185,7 @@ let
         "fabric-26.1.1" = _cPDoKns2;
         "fabric-26.1.2" = _cPDoKns2;
         "fabric-26.2" = _cPDoKns2;
+        "fabric-26.3" = _IVHLrJK3;
         "forge-1.21" = _qdyl4Lsr;
         "forge-1.21.1" = _qdyl4Lsr;
         "forge-1.21.2" = _7Q1L2flL;
@@ -188,6 +202,7 @@ let
         "forge-26.1.1" = _cPDoKns2;
         "forge-26.1.2" = _cPDoKns2;
         "forge-26.2" = _cPDoKns2;
+        "forge-26.3" = _IVHLrJK3;
         "neoforge-1.21" = _qdyl4Lsr;
         "neoforge-1.21.1" = _qdyl4Lsr;
         "neoforge-1.21.2" = _7Q1L2flL;
@@ -204,6 +219,7 @@ let
         "neoforge-26.1.1" = _cPDoKns2;
         "neoforge-26.1.2" = _cPDoKns2;
         "neoforge-26.2" = _cPDoKns2;
+        "neoforge-26.3" = _IVHLrJK3;
         "quilt-1.21" = _qdyl4Lsr;
         "quilt-1.21.1" = _qdyl4Lsr;
         "quilt-1.21.2" = _7Q1L2flL;
@@ -220,6 +236,7 @@ let
         "quilt-26.1.1" = _cPDoKns2;
         "quilt-26.1.2" = _cPDoKns2;
         "quilt-26.2" = _cPDoKns2;
+        "quilt-26.3" = _IVHLrJK3;
         "pkg-1.0.0" = _tdvbE6o4;
         "pkg-1.0.1" = _sq5lDek7;
         "pkg-1.0.1+mod" = _DSGkA8bF;
@@ -237,9 +254,9 @@ let
         "pkg-2.0.2+mod" = _HMzgyvA5;
         "pkg-2.0.3" = _OLMBILFX;
         "pkg-2.0.3+mod" = _oXgNQt2k;
-        "pkg-2.0.4" = _ylpT2KnB;
-        "pkg-2.0.4+mod" = _cPDoKns2;
-        "default" = _cPDoKns2;
+        "pkg-2.0.4" = _IHPxiqwJ;
+        "pkg-2.0.4+mod" = _IVHLrJK3;
+        "default" = _IVHLrJK3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mining-quarries";

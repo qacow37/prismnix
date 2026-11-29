@@ -121,6 +121,11 @@ let
             "file" = "swordsight-1.2.1.jar";
             "hash" = "sha512-THDLZTCdXI2HHwdPlie9TgxSmhRuyPxUPe8gSqvAD3dhLA5FuhGRlFS5u+qspEek8R4urps59IuW89d/ytfvwg==";
         };
+        _WSrJC8E9 = {
+            "id" = "WSrJC8E9";
+            "file" = "swordsight-1.2.1.jar";
+            "hash" = "sha512-2FiGPaut7Mmq6+45oZhsON1GAmUTjyAPZ8TBAgFy4G79JUqYrC6gjJBCWNDRSfFIAJAaeYFh4mWa5Q3PwtioDw==";
+        };
     in {
         "Re72gE4g" = _Re72gE4g;
         "rFgntiHp" = _rFgntiHp;
@@ -146,6 +151,7 @@ let
         "M5uhkcGu" = _M5uhkcGu;
         "Fc1dlTeh" = _Fc1dlTeh;
         "c6anwq0n" = _c6anwq0n;
+        "WSrJC8E9" = _WSrJC8E9;
         "fabric-1.21" = _8ZolZ0uA;
         "fabric-1.21.1" = _8ZolZ0uA;
         "fabric-1.21.2" = _6NvV9trH;
@@ -163,11 +169,13 @@ let
         "fabric-26.1.2" = _e6PZLcVz;
         "fabric-26.2" = _M5uhkcGu;
         "fabric-26.3" = _c6anwq0n;
+        "fabric-26.4-pre-2" = _WSrJC8E9;
+        "fabric-26.4-pre-1" = _WSrJC8E9;
         "pkg-1.0.0" = _yKDzBZ5r;
         "pkg-1.1" = _eWj4KgHf;
         "pkg-1.2" = _Fc1dlTeh;
-        "pkg-1.2.1" = _c6anwq0n;
-        "default" = _c6anwq0n;
+        "pkg-1.2.1" = _WSrJC8E9;
+        "default" = _WSrJC8E9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "swordsight";

@@ -166,6 +166,16 @@ let
             "file" = "NoammAddons-1.3.5-26.3-legit.jar";
             "hash" = "sha512-Lztx+GLTUt7R4EAxUwtF7XTHY0OIiY/4+a1bt0PiQXEasBDxh3m7j1iPB9a2FoqXvrUpHRGFijYh6OBOTY9gzw==";
         };
+        _HljtQTyI = {
+            "id" = "HljtQTyI";
+            "file" = "NoammAddons-1.3.6-26.2-legit.jar";
+            "hash" = "sha512-B7sitYgBsjL9lacWieb6HcY62snFRSaU8V8iStNEqiOy4VA4e+MmyDiyHRF+hA017OZhf44s1/Wgub3wPNZaPA==";
+        };
+        _oacN9uOJ = {
+            "id" = "oacN9uOJ";
+            "file" = "NoammAddons-1.3.6-26.3-legit.jar";
+            "hash" = "sha512-grMUrZNFnHm1P60kSqGhJrQoq/5rDovbRLdeOnWgorEvGJNYYutc4VXkzoniFcP7W5gl4Nr2NtwZh4tCc2TmOw==";
+        };
     in {
         "a1F3PTi7" = _a1F3PTi7;
         "dJj5RMSO" = _dJj5RMSO;
@@ -200,11 +210,13 @@ let
         "JpDWtmtW" = _JpDWtmtW;
         "c7uwQCq7" = _c7uwQCq7;
         "K4zNnKnW" = _K4zNnKnW;
+        "HljtQTyI" = _HljtQTyI;
+        "oacN9uOJ" = _oacN9uOJ;
         "fabric-1.21.11" = _y6jxjjUW;
         "fabric-1.21.10" = _KPk8mQPj;
         "fabric-26.1.2" = _dNfdNJyN;
-        "fabric-26.3" = _K4zNnKnW;
-        "fabric-26.2" = _c7uwQCq7;
+        "fabric-26.3" = _oacN9uOJ;
+        "fabric-26.2" = _HljtQTyI;
         "pkg-1.1.8" = _dJj5RMSO;
         "pkg-1.1.9" = _z6IsvErm;
         "pkg-1.2.0" = _y6jxjjUW;
@@ -223,7 +235,8 @@ let
         "pkg-1.3.3" = _l0x33HYH;
         "pkg-1.3.4" = _JpDWtmtW;
         "pkg-1.3.5" = _K4zNnKnW;
-        "default" = _K4zNnKnW;
+        "pkg-1.3.6" = _oacN9uOJ;
+        "default" = _oacN9uOJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "noammaddons";

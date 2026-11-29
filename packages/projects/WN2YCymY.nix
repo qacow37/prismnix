@@ -201,6 +201,11 @@ let
             "file" = "VanillaAIOTs-21.1.9.jar";
             "hash" = "sha512-z0bxNyz2eDHz3kA93o7NPkbjTTMGxi28zaLEY/gvEPMDN+OGUdS9hQC++sGFaTrzqh+HtfqWGHqssBYKMGd/uQ==";
         };
+        _J2ZEos37 = {
+            "id" = "J2ZEos37";
+            "file" = "VanillaAIOTs-26.1.0.jar";
+            "hash" = "sha512-PPCS9eYQdrdBwtwh4HD28vZNqtNy1Lv+eIG617y4rKCB29lz3I/8Vw3U7BRmp9BC5IdfN7FJW+zlLMt5cJm6ow==";
+        };
     in {
         "pG4Nqggb" = _pG4Nqggb;
         "bORQOebB" = _bORQOebB;
@@ -242,6 +247,7 @@ let
         "TLR9ImvH" = _TLR9ImvH;
         "57O6rXZo" = _57O6rXZo;
         "uSCVaRIq" = _uSCVaRIq;
+        "J2ZEos37" = _J2ZEos37;
         "forge-1.18.1" = _pG4Nqggb;
         "forge-1.18.2" = _IK9L8g6P;
         "forge-1.19" = _yr8m0vVM;
@@ -251,6 +257,7 @@ let
         "forge-1.20.1" = _TLR9ImvH;
         "neoforge-1.20.1" = _JxYuUBEH;
         "neoforge-1.21.1" = _uSCVaRIq;
+        "neoforge-26.1.2" = _J2ZEos37;
         "pkg-1.18.1-1.0.0" = _pG4Nqggb;
         "pkg-1.18.2-1.1.0" = _bORQOebB;
         "pkg-1.18.2-1.1.1" = _4OvQoOuC;
@@ -291,7 +298,8 @@ let
         "pkg-1.20.1-3.0.9" = _TLR9ImvH;
         "pkg-21.1.8" = _57O6rXZo;
         "pkg-21.1.9" = _uSCVaRIq;
-        "default" = _uSCVaRIq;
+        "pkg-26.1.0" = _J2ZEos37;
+        "default" = _J2ZEos37;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-aiots";

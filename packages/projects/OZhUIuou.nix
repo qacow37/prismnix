@@ -46,6 +46,21 @@ let
             "file" = "deployer-0.1.3.jar";
             "hash" = "sha512-zIYd3ySsRW/MHntTrwZ3GjKw8bczh3qY6kgUBIH5g9jwCBGKIsy0x4VwpByiCKKYQShz2H+eVNrNjEr22w+fZA==";
         };
+        _nBYrO4IS = {
+            "id" = "nBYrO4IS";
+            "file" = "deployer-0.1.4.jar";
+            "hash" = "sha512-lrRxJ8k62g3ElnA1Hq1I6K5DltbTool9Myb/3Vb6poJp0xyXfO0dlazjRqTfqS/xfNoY4dusv4KmDMFFt+3wVg==";
+        };
+        _CSl6wOsS = {
+            "id" = "CSl6wOsS";
+            "file" = "deployer-1.0.0.jar";
+            "hash" = "sha512-G3z48bQgN9Na7ZOvhBdWEx+dYvejtyzyU6+SUv6orXFvI1TJm/l1AI88E/Rn/CTub+88Uh46nBhoIp52ovfZyg==";
+        };
+        _zEyRxvp1 = {
+            "id" = "zEyRxvp1";
+            "file" = "deployer-1.0.1.jar";
+            "hash" = "sha512-26IUYIq1v3Aae67h6pQf0cUSbaRYXEmAwTF6pVtxuYCfkiqDhTC19avJFMk9N29sUi/sEktR8Rzv+TXmUaKLDg==";
+        };
     in {
         "WoGx4A2D" = _WoGx4A2D;
         "KZbI3j23" = _KZbI3j23;
@@ -56,7 +71,10 @@ let
         "b3bzHmXC" = _b3bzHmXC;
         "XrLW2FiE" = _XrLW2FiE;
         "ltYnbVvP" = _ltYnbVvP;
-        "neoforge-1.21.1" = _ltYnbVvP;
+        "nBYrO4IS" = _nBYrO4IS;
+        "CSl6wOsS" = _CSl6wOsS;
+        "zEyRxvp1" = _zEyRxvp1;
+        "neoforge-1.21.1" = _zEyRxvp1;
         "pkg-0.0.4" = _WoGx4A2D;
         "pkg-0.0.5" = _KZbI3j23;
         "pkg-0.0.6" = _sOuZJgPW;
@@ -66,7 +84,10 @@ let
         "pkg-0.1.1" = _b3bzHmXC;
         "pkg-0.1.2" = _XrLW2FiE;
         "pkg-0.1.3" = _ltYnbVvP;
-        "default" = _ltYnbVvP;
+        "pkg-0.1.4" = _nBYrO4IS;
+        "pkg-1.0.0" = _CSl6wOsS;
+        "pkg-1.0.1" = _zEyRxvp1;
+        "default" = _zEyRxvp1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deployer";

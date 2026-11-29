@@ -206,6 +206,11 @@ let
             "file" = "integratednbt-26.3-neoforge-1.6.1-91.jar";
             "hash" = "sha512-pxb2InmiLQHUPyOrO7Eb0SrZ46sr2IQaB5BCwNyDVYQVrn5ypSMRy8As/GLaYY4bg2/Evd09qBgS/xlX97pplw==";
         };
+        _GrA729Ek = {
+            "id" = "GrA729Ek";
+            "file" = "integratednbt-26.1.2-neoforge-1.6.4-92.jar";
+            "hash" = "sha512-rap8+6no5zUTa8UWUlcK1fHQF1qYSVNByyKUOSNxD/pg3hkfmxqXyPOAO48Ibp7NE2zpDxjV9PPnHBcoVllMFg==";
+        };
     in {
         "aEOCG6Br" = _aEOCG6Br;
         "zcWO0RPz" = _zcWO0RPz;
@@ -248,10 +253,11 @@ let
         "qUQ7KnV3" = _qUQ7KnV3;
         "dl65da4t" = _dl65da4t;
         "e95ezEFW" = _e95ezEFW;
+        "GrA729Ek" = _GrA729Ek;
         "forge-1.19.2" = _DmYzaZcf;
         "forge-1.20.1" = _F4O12yOE;
         "neoforge-1.21.1" = _wVFIIVqK;
-        "neoforge-26.1.2" = _qIfnA0On;
+        "neoforge-26.1.2" = _GrA729Ek;
         "neoforge-26.2" = _KvQPhgMF;
         "neoforge-26.3" = _e95ezEFW;
         "pkg-1.19.2-1.6.1" = _aEOCG6Br;
@@ -295,7 +301,8 @@ let
         "pkg-26.3-1.6.1-86" = _qUQ7KnV3;
         "pkg-26.3-1.6.1-87" = _dl65da4t;
         "pkg-26.3-1.6.1-91" = _e95ezEFW;
-        "default" = _e95ezEFW;
+        "pkg-26.1.2-1.6.4-92" = _GrA729Ek;
+        "default" = _GrA729Ek;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-nbt";

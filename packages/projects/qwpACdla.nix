@@ -1316,6 +1316,11 @@ let
             "file" = "IntegratedCrafting-1.20.1-1.4.11.jar";
             "hash" = "sha512-LVduLU1GkPNIHxanPGxCvoVLHfNfglr194DN2KGJz0CObXbGWqVg3awW7aZ2b40ZSJLOsfCAq0HE2j7gyul0dw==";
         };
+        _Yy9i36f7 = {
+            "id" = "Yy9i36f7";
+            "file" = "integratedcrafting-26.1.2-neoforge-1.8.2-899.jar";
+            "hash" = "sha512-ckL44+DEEqBPYQCdOb9SEC7F9UUGzRMgn7tPBC0vahsLZd6YrDMNTlHNTxyyVOBtFTAFLmUMwJHQ19ovlY4Eig==";
+        };
     in {
         "fbaeinT1" = _fbaeinT1;
         "TZWaPoLv" = _TZWaPoLv;
@@ -1580,6 +1585,7 @@ let
         "eXy41ggD" = _eXy41ggD;
         "FXgmRX0E" = _FXgmRX0E;
         "f6Fn0R5U" = _f6Fn0R5U;
+        "Yy9i36f7" = _Yy9i36f7;
         "forge-1.18.2" = _TpaFBmZD;
         "forge-1.19" = _SS6MbHkG;
         "forge-1.19.2" = _xaR1wjdV;
@@ -1594,7 +1600,7 @@ let
         "neoforge-1.21.10" = _9M6JtNKM;
         "neoforge-1.21.11" = _TGxcOT4Y;
         "neoforge-26.1.1" = _kTYPbm7M;
-        "neoforge-26.1.2" = _eXy41ggD;
+        "neoforge-26.1.2" = _Yy9i36f7;
         "neoforge-26.2" = _rzCBNzhR;
         "neoforge-26.3" = _FXgmRX0E;
         "pkg-1.0.23" = _fbaeinT1;
@@ -1860,7 +1866,8 @@ let
         "pkg-26.1.2-1.8.2" = _eXy41ggD;
         "pkg-26.3-1.4.7-898" = _FXgmRX0E;
         "pkg-1.20.1-1.4.11" = _f6Fn0R5U;
-        "default" = _f6Fn0R5U;
+        "pkg-26.1.2-1.8.2-899" = _Yy9i36f7;
+        "default" = _Yy9i36f7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-crafting";

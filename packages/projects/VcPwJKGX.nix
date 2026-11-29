@@ -131,6 +131,11 @@ let
             "file" = "create_railway-1.0.jar";
             "hash" = "sha512-978NqwnhDvZpBPn8ouQBiZ7SPhfE3LC+8oLi8Qnk884ecqlBnWMyy7RcwCLOUmN/S8cI0h+TtM/QJ1kUp7GUJQ==";
         };
+        _gcAa6niN = {
+            "id" = "gcAa6niN";
+            "file" = "create_railway_evolution-1.1.jar";
+            "hash" = "sha512-rQJ+hwnHEGpmlXThwhiWEco0oQa2hPhZjOdITHDIUaF/4FexODiIfF5GRCDFNgYCB6AF29RmTbIP2urTVtlMYw==";
+        };
     in {
         "qvK9UxjL" = _qvK9UxjL;
         "OtSGVudb" = _OtSGVudb;
@@ -158,10 +163,11 @@ let
         "FKZaGNay" = _FKZaGNay;
         "MSCQuGlb" = _MSCQuGlb;
         "BMCAeaGl" = _BMCAeaGl;
+        "gcAa6niN" = _gcAa6niN;
         "forge-1.20.1" = _BMCAeaGl;
         "forge-1.19.2" = _MrqSNSzn;
         "forge-1.18.2" = _3kbovKpO;
-        "neoforge-1.21.1" = _MSCQuGlb;
+        "neoforge-1.21.1" = _gcAa6niN;
         "pkg-1.0.0" = _3kbovKpO;
         "pkg-1.0.1" = _oMUyAotx;
         "pkg-1.0.2" = _vXUNt2lq;
@@ -173,7 +179,8 @@ let
         "pkg-1.0.8" = _FKZaGNay;
         "pkg-1.0-1.21.1" = _MSCQuGlb;
         "pkg-1.0-1.20.1" = _BMCAeaGl;
-        "default" = _BMCAeaGl;
+        "pkg-1.1-1.21.1" = _gcAa6niN;
+        "default" = _gcAa6niN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "railway-evolution";

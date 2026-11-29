@@ -176,6 +176,26 @@ let
             "file" = "AutoElytra-1.0.0Fo-26.3.jar";
             "hash" = "sha512-s29zcvkwXze5HuWzTXd9pS79UwXxnGl6kTRZjEA7YtxA2s+ee6koVirRZGe9qzoCE4CneOtcBfqy+CYfCYSukA==";
         };
+        _RjMaFuq5 = {
+            "id" = "RjMaFuq5";
+            "file" = "AE_1.0.0NF_26.3.jar";
+            "hash" = "sha512-1Pk0CzmVxufa6SdSUYf4VHPJcu5Syc4NLIf3Wi5dfyrc5ZTJppGaHI+Cffd/6rjUSUpURHRPnNtk23IgUtXhaw==";
+        };
+        _Egfd1SvE = {
+            "id" = "Egfd1SvE";
+            "file" = "AE_1.0.0NF_26.2.jar";
+            "hash" = "sha512-CfXRo0WZKCvTAY3cWRC4XIaC5tdMbLlxAQymRaAsbjlr1v297iWit7rRIH95Izqp3v3R3qztM7uzffi9vUxpPA==";
+        };
+        _RoKg2UOh = {
+            "id" = "RoKg2UOh";
+            "file" = "AE_1.0.0NF_26.3.jar";
+            "hash" = "sha512-ABsN82rhTx8hW4LJWwKvwhy0y1qAfKPzwuMEojG4L3cl096ZGgAe2siVU8n/kSpJ1OYNXpk153K03VdevgUoFg==";
+        };
+        _F2TIVpI5 = {
+            "id" = "F2TIVpI5";
+            "file" = "AE_1.0.0NF_26.1.x.jar";
+            "hash" = "sha512-d3X5z1s+tcfxgoL7gfgmAev03hXY4BB4etbcWHQX3MlGcb6lC3aECCGnHp3I2BZUqu68dGSNmTRxw1GDlhT3RQ==";
+        };
     in {
         "s9TzGEqI" = _s9TzGEqI;
         "nnPNXN8s" = _nnPNXN8s;
@@ -212,6 +232,10 @@ let
         "mtOhsQV9" = _mtOhsQV9;
         "rpBIXWHu" = _rpBIXWHu;
         "GTBETvdT" = _GTBETvdT;
+        "RjMaFuq5" = _RjMaFuq5;
+        "Egfd1SvE" = _Egfd1SvE;
+        "RoKg2UOh" = _RoKg2UOh;
+        "F2TIVpI5" = _F2TIVpI5;
         "fabric-1.21" = _dZZXB5w8;
         "fabric-1.21.1" = _dZZXB5w8;
         "fabric-1.21.2" = _dZZXB5w8;
@@ -253,6 +277,11 @@ let
         "fabric-26.2" = _mtOhsQV9;
         "fabric-26.3" = _rpBIXWHu;
         "forge-26.3" = _GTBETvdT;
+        "neoforge-26.3" = _RoKg2UOh;
+        "neoforge-26.2" = _Egfd1SvE;
+        "neoforge-26.1.2" = _F2TIVpI5;
+        "neoforge-26.1.1" = _F2TIVpI5;
+        "neoforge-26.1" = _F2TIVpI5;
         "pkg-0.3.3" = _nnPNXN8s;
         "pkg-0.3.4" = _MHM2yBkC;
         "pkg-1.0.1" = _aKUCZp1a;
@@ -280,7 +309,8 @@ let
         "pkg-1.4.2-26.2" = _mtOhsQV9;
         "pkg-1.4.3-26.3" = _rpBIXWHu;
         "pkg-1.0.0Fo" = _GTBETvdT;
-        "default" = _GTBETvdT;
+        "pkg-1.0.0NF" = _F2TIVpI5;
+        "default" = _F2TIVpI5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto_elytra";

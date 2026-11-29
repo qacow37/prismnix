@@ -291,6 +291,21 @@ let
             "file" = "modern-guns-V1.9.3-data.jar";
             "hash" = "sha512-xlu9LMLPaR40Etie0l7bvQBttDu1rZe/ckdu3TDNoajSWBeEUB1gKXH6ThpV1JoUD3+i42HQtDopRcKB0EDVSg==";
         };
+        _Y6OM7nTR = {
+            "id" = "Y6OM7nTR";
+            "file" = "Modern Guns - Resources V1.10.zip";
+            "hash" = "sha512-cfJqvgYg7tG5x1q+lM2gqtE/pYdhUPGfTEhEZ5K9C1SNAUMC5lL0YFPuvs2sCfme+TiKC1zVJX9FrjJ1wrXUCA==";
+        };
+        _GWQ0OfDi = {
+            "id" = "GWQ0OfDi";
+            "file" = "Modern Guns - Data V1.10.zip";
+            "hash" = "sha512-S4D+779+Yr26WnFAAbeik5xxi5WLJAeDM/ZWg4ZVu4HyaQ+7VmUPjh0iJstOVsR3iP3Af1K/67SmKPUNv6tZqw==";
+        };
+        _KT3aZ0IV = {
+            "id" = "KT3aZ0IV";
+            "file" = "modern-guns-V1.10-data.jar";
+            "hash" = "sha512-24G6B1dFbStmgYEt8WB58ugWQphEwQAZt6tlpxJCX+yaw76TQlYlXhDm8nHYw1FQYXy47jVAycAAHpdNuMjdGw==";
+        };
     in {
         "PvcQcUe9" = _PvcQcUe9;
         "1aA473ci" = _1aA473ci;
@@ -350,6 +365,9 @@ let
         "LygtHpHC" = _LygtHpHC;
         "bcKCNJp2" = _bcKCNJp2;
         "RmXgQSyP" = _RmXgQSyP;
+        "Y6OM7nTR" = _Y6OM7nTR;
+        "GWQ0OfDi" = _GWQ0OfDi;
+        "KT3aZ0IV" = _KT3aZ0IV;
         "datapack-1.20.4" = _PvcQcUe9;
         "datapack-1.20.6" = _1aA473ci;
         "datapack-1.21" = _U6RkXKhE;
@@ -366,6 +384,7 @@ let
         "datapack-26.1.1" = _131f9Vxj;
         "datapack-26.1.2" = _131f9Vxj;
         "datapack-26.2" = _bcKCNJp2;
+        "datapack-26.3" = _GWQ0OfDi;
         "fabric-1.21" = _rGOw4eU9;
         "fabric-1.21.1" = _rGOw4eU9;
         "fabric-1.21.4" = _EnSy80ea;
@@ -380,6 +399,7 @@ let
         "fabric-26.1.1" = _D6eB8i7a;
         "fabric-26.1.2" = _D6eB8i7a;
         "fabric-26.2" = _RmXgQSyP;
+        "fabric-26.3" = _KT3aZ0IV;
         "forge-1.21" = _rGOw4eU9;
         "forge-1.21.1" = _rGOw4eU9;
         "forge-1.21.4" = _EnSy80ea;
@@ -394,6 +414,7 @@ let
         "forge-26.1.1" = _D6eB8i7a;
         "forge-26.1.2" = _D6eB8i7a;
         "forge-26.2" = _RmXgQSyP;
+        "forge-26.3" = _KT3aZ0IV;
         "neoforge-1.21" = _rGOw4eU9;
         "neoforge-1.21.1" = _rGOw4eU9;
         "neoforge-1.21.4" = _EnSy80ea;
@@ -408,6 +429,7 @@ let
         "neoforge-26.1.1" = _D6eB8i7a;
         "neoforge-26.1.2" = _D6eB8i7a;
         "neoforge-26.2" = _RmXgQSyP;
+        "neoforge-26.3" = _KT3aZ0IV;
         "quilt-1.21" = _rGOw4eU9;
         "quilt-1.21.1" = _rGOw4eU9;
         "quilt-1.21.4" = _EnSy80ea;
@@ -422,6 +444,7 @@ let
         "quilt-26.1.1" = _D6eB8i7a;
         "quilt-26.1.2" = _D6eB8i7a;
         "quilt-26.2" = _RmXgQSyP;
+        "quilt-26.3" = _KT3aZ0IV;
         "minecraft-1.21.4" = _6Rq7A1Cw;
         "minecraft-1.21.5" = _ezXXcZK5;
         "minecraft-1.21.6" = _l8dVMwq9;
@@ -434,6 +457,7 @@ let
         "minecraft-26.1.1" = _qgne9sdp;
         "minecraft-26.1.2" = _qgne9sdp;
         "minecraft-26.2" = _LygtHpHC;
+        "minecraft-26.3" = _Y6OM7nTR;
         "pkg-V1.0" = _PvcQcUe9;
         "pkg-V1.1" = _1aA473ci;
         "pkg-V1.1.1" = _pfPnRwxo;
@@ -492,7 +516,10 @@ let
         "pkg-V1.9.3-resource" = _LygtHpHC;
         "pkg-V1.9.3-data" = _bcKCNJp2;
         "pkg-V1.9.3-mod" = _RmXgQSyP;
-        "default" = _RmXgQSyP;
+        "pkg-V1.10-resource" = _Y6OM7nTR;
+        "pkg-V1.10-data" = _GWQ0OfDi;
+        "pkg-V1.10-mod" = _KT3aZ0IV;
+        "default" = _KT3aZ0IV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modern-guns";

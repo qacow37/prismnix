@@ -411,6 +411,16 @@ let
             "file" = "wings-26.3-NeoForge-1.1.12.jar";
             "hash" = "sha512-JLS0VFV09iOfXN0tOUcTQtxxJjKrlqG0RX3CoziflyFkSl4ZWIIMKFyW3gya1W6Wl6Mi11JpbmcSKi+t4aKyVg==";
         };
+        _itqH8oC2 = {
+            "id" = "itqH8oC2";
+            "file" = "wings-26.3-NeoForge-1.1.13.jar";
+            "hash" = "sha512-rwvUjSjnWZR4U2tSxPFBKKGhpj9D1Yev2Hm8RJq+OK/W9PPd8EH3Pz58OcxRJXVQoV4NTUW3k0zTnMjz53rBeQ==";
+        };
+        _9PpcjoFn = {
+            "id" = "9PpcjoFn";
+            "file" = "wings-26.3-Fabric-1.1.13.jar";
+            "hash" = "sha512-sYDSJiNqPhvgzQTLI35U5Gg0qkwZJVYR5v2Fv6/W0IvuJxH6Y1Z5LDBd6P5ousSJ9NwI+6xU/9nwgRvOcAKSrg==";
+        };
     in {
         "uMHDrZ6u" = _uMHDrZ6u;
         "Esw1S8W9" = _Esw1S8W9;
@@ -494,6 +504,8 @@ let
         "zWv12QEo" = _zWv12QEo;
         "LHN6SUoK" = _LHN6SUoK;
         "MJQH5KAV" = _MJQH5KAV;
+        "itqH8oC2" = _itqH8oC2;
+        "9PpcjoFn" = _9PpcjoFn;
         "neoforge-1.21.4" = _zImO74Ac;
         "neoforge-1.21.5" = _QWBwaMmJ;
         "neoforge-1.21.6" = _UD6Z9f4E;
@@ -507,7 +519,7 @@ let
         "neoforge-26.1.1" = _ygXpQDEx;
         "neoforge-26.1.2" = _ygXpQDEx;
         "neoforge-26.2" = _j8Jbb7h0;
-        "neoforge-26.3" = _MJQH5KAV;
+        "neoforge-26.3" = _itqH8oC2;
         "forge-1.21.4" = _hFzhwTop;
         "forge-1.20" = _WzAD23kT;
         "forge-1.19.4" = _GRgtyLCb;
@@ -517,7 +529,7 @@ let
         "fabric-26.1.2" = _rM16KJ7Y;
         "fabric-26.2" = _OpFCn9Ez;
         "fabric-26.3-rc-2" = _MQtQIp3n;
-        "fabric-26.3" = _LHN6SUoK;
+        "fabric-26.3" = _9PpcjoFn;
         "pkg-1.0.2" = _Esw1S8W9;
         "pkg-1.0.1" = _Pbi1xPlz;
         "pkg-1.0.3" = _hFzhwTop;
@@ -550,7 +562,8 @@ let
         "pkg-1.1.10" = _R8VetV9s;
         "pkg-1.1.11" = _zWv12QEo;
         "pkg-1.1.12" = _MJQH5KAV;
-        "default" = _MJQH5KAV;
+        "pkg-1.1.13" = _9PpcjoFn;
+        "default" = _9PpcjoFn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lv-wings";

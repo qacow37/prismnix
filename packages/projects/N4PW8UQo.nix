@@ -456,6 +456,121 @@ let
             "file" = "cozys-improved-wolves-2.2.0-forge-1.12.2.jar";
             "hash" = "sha512-Utljcbav+H/fH2AEiFFBdiQ1Evee09aIlHbjRuMrNTifJM59XvfAcIjvSxP+khFoavtVnTlpgGUUB9YHVcEVNA==";
         };
+        _aMnhm17O = {
+            "id" = "aMnhm17O";
+            "file" = "cozys-improved-wolves-2.3-forge-1.12.2.jar";
+            "hash" = "sha512-4NT7M1Ol8Ag45maROlj+CkR46+OrDVDNe8mQukvfDflyKteoAnEOC0GVWYBcV4oX4vxPzb3/vWX9n7GwgLVSOw==";
+        };
+        _DZSoEW7C = {
+            "id" = "DZSoEW7C";
+            "file" = "cozys-improved-wolves-2.3-forge-1.19.2.jar";
+            "hash" = "sha512-rKsT3VbOxLoHK7spXgsLHuOEG5nH+SLW7wP0gNhBD2LZ2J6yoABKei7+4fEeBxGE/KD8Qzo5kaN+relu/ixgYg==";
+        };
+        _faqmF8qj = {
+            "id" = "faqmF8qj";
+            "file" = "cozys-improved-wolves-2.3-forge-1.20.1.jar";
+            "hash" = "sha512-1Du6csGyVqTxzr0HrMWY8ez35YSYPPlPm7YnFHEOMIcgNitOjdFYxPWW9V1eVTupKZKC5Ss1TfbPQA0xL+jFcA==";
+        };
+        _mKvsNCxt = {
+            "id" = "mKvsNCxt";
+            "file" = "cozys-improved-wolves-2.3-forge-1.21.1.jar";
+            "hash" = "sha512-g+voUB5ks17wUVXIgP3JcaT9Q6567/i0qHSQKT6IBAIfScPyC3f2bvfdrPgQpLomTXEcCp9basDxjmfSmE9+TA==";
+        };
+        _6TXp6oZB = {
+            "id" = "6TXp6oZB";
+            "file" = "cozys-improved-wolves-2.3-forge-1.21.11.jar";
+            "hash" = "sha512-ePVVC7+LqK/GneHSRg6khmaFfOhRgVHC23CAzWSqoARcgOSiQEPil+r6Rj4YidADKYyl8hJtwelyO/urhsjrsQ==";
+        };
+        _x2Eilw87 = {
+            "id" = "x2Eilw87";
+            "file" = "cozys-improved-wolves-2.3-forge-26.1.jar";
+            "hash" = "sha512-DJwPvzw1DzetLq6SRPRRgXYHL3y3GRxYUmChd9VQuj8KekEUJaaGs3kgo+A6rnRloSwDH7yXc6usNM7O5NNE0Q==";
+        };
+        _aCJ6fQKx = {
+            "id" = "aCJ6fQKx";
+            "file" = "cozys-improved-wolves-2.3-forge-26.1.2.jar";
+            "hash" = "sha512-BHLPuaIFKK53KK82ghJ92xSq7e728XtFCPTXOHNYY56fQuE2BH59NpHVexH7HfoOvPOdBhKBkOlTf8A3n1jx0w==";
+        };
+        _Ch7lFH8C = {
+            "id" = "Ch7lFH8C";
+            "file" = "cozys-improved-wolves-2.3-forge-26.2.jar";
+            "hash" = "sha512-KYXEfFFDkQ84hnNGWCgk14iJq83TMvEjNvFxDKeuupb3sdW4aDg0qhxeB9nkicpTnNlt7Lu5/sjOENMd6D2oig==";
+        };
+        _HNMEEwVj = {
+            "id" = "HNMEEwVj";
+            "file" = "cozys-improved-wolves-2.3-forge-26.3.jar";
+            "hash" = "sha512-aWx9+ZZrcCQBjuawMe7SI4b9yB6y1Skg3/ZLr8QwchJxBcAqXCnt7CTKzMI+Yr8yIQImMvI7dsxQmm05e8iUTA==";
+        };
+        _lLhCmndV = {
+            "id" = "lLhCmndV";
+            "file" = "cozys-improved-wolves-2.3-fabric-1.19.2.jar";
+            "hash" = "sha512-Qa15QPXvT5d8DPdRDf9hCbIAQ/4CGHmRr4X8GYOoPLDYtY3vdoQuHTgct03yltQr9d5h7AQOsL9IfheKBrxvpw==";
+        };
+        _9y4p2dff = {
+            "id" = "9y4p2dff";
+            "file" = "cozys-improved-wolves-2.3-fabric-1.20.1.jar";
+            "hash" = "sha512-nODMjefBbgHLyRTWQIto6f3F+wtzPKoCeRrz07tc58QUQvH8XDjn7LDVMekh5NLUVqnY/ZSk60lo6SY9eMXSVw==";
+        };
+        _RBlvbF99 = {
+            "id" = "RBlvbF99";
+            "file" = "cozys-improved-wolves-2.3-fabric-1.21.1.jar";
+            "hash" = "sha512-x8aTcwWnD6he8AhOpbWNfIXlEc4LzPoPXy7O/8XmVn3gbps/eOwzQpWkd9ce6TV2Gjl1nCc1wgbpagY7ySRKrQ==";
+        };
+        _Ofx4hApS = {
+            "id" = "Ofx4hApS";
+            "file" = "cozys-improved-wolves-2.3-fabric-1.21.11.jar";
+            "hash" = "sha512-VKvgzMjdkYoFOhKTCvxt2aeugaEehy3g/WyAfaDS/TIqGOhiMcCxzwUjRxXFZeLSZPL464T6lXkKjFefrjQ/PA==";
+        };
+        _ajsfcP40 = {
+            "id" = "ajsfcP40";
+            "file" = "cozys-improved-wolves-2.3-fabric-26.1.jar";
+            "hash" = "sha512-pYTTpRM6NiUPyPberEEo9CLqGPVX9zRJoe/pQJVIpqjafBU6+uEycHO9H5exX0C0sM2y1bSSY1fsAi98hvr0SA==";
+        };
+        _FLIAaXU4 = {
+            "id" = "FLIAaXU4";
+            "file" = "cozys-improved-wolves-2.3-fabric-26.1.2.jar";
+            "hash" = "sha512-LwsBPY2IYLjhKcdr+STSblVEhPVkYhvaDUXzLVWxTmYSRHWHyr2H7ikZkWiIW+Lop+tLABgnArUQdkipSx7XWQ==";
+        };
+        _XYjsRaDA = {
+            "id" = "XYjsRaDA";
+            "file" = "cozys-improved-wolves-2.3-fabric-26.2.jar";
+            "hash" = "sha512-n15kOPz6JgB39oJmCBVN5exPnPOHdWaRr+qgmgVeXysN0xKpvzvaVbuCsmgCFrxj8IgcNvizny/PswtkWrhOFw==";
+        };
+        _b8JKaDw6 = {
+            "id" = "b8JKaDw6";
+            "file" = "cozys-improved-wolves-2.3-fabric-26.3.jar";
+            "hash" = "sha512-IGowSGP07SyjmRlpHTxhcmbEhQvPvjFO4JdiK6mOkUtxcnThFUOg2IXG1Q9syJdLN5nfsFFqJRvzXzzidnVkHw==";
+        };
+        _7t0tF1oB = {
+            "id" = "7t0tF1oB";
+            "file" = "cozys-improved-wolves-2.3-neoforge-1.21.1.jar";
+            "hash" = "sha512-6nXGLm19YRM6MFLEfe/POYvU5H0A8G6OfKMET9IMunkr9sMxnanKe6fd/eROBxB+JUiKz6iP420kjOWxz8eMsg==";
+        };
+        _7lCkhjaY = {
+            "id" = "7lCkhjaY";
+            "file" = "cozys-improved-wolves-2.3-neoforge-1.21.11.jar";
+            "hash" = "sha512-hAiK+bLah9peTsOIiRyUobfCViVk8dPwss13kwV3ElXIfaI950d+HfDi25aXGu3s2us421XIpX4AHZcpCUfrGA==";
+        };
+        _iZtRITC3 = {
+            "id" = "iZtRITC3";
+            "file" = "cozys-improved-wolves-2.3-neoforge-26.1.jar";
+            "hash" = "sha512-801wymvlEUc6sZJsEqYH8IVK6mqkOBBzNPk5ReyVMZ324aJd5DagH7t1HLb0sdeTk/Ge4X3zg62JNKJ/wcOyaw==";
+        };
+        _A4Fwze4H = {
+            "id" = "A4Fwze4H";
+            "file" = "cozys-improved-wolves-2.3-neoforge-26.1.2.jar";
+            "hash" = "sha512-0LZaIx4nFDrb81RGmed8KU64n2ETCH3pLDtRBXil4QOvNNvP8TS3Mrm3URImKr2jSqW0c5EVVI78/7+r3ZuQbQ==";
+        };
+        _qnGRlClK = {
+            "id" = "qnGRlClK";
+            "file" = "cozys-improved-wolves-2.3-neoforge-26.2.jar";
+            "hash" = "sha512-XWWihpf2ktKD9WgWxLmKJyToT8CrCOkcyTvCdTTFsHcNsRue2hltBW8mYXQmN/1Mket70jPN5qgy2qkn1ZcC7g==";
+        };
+        _l1hIZW1a = {
+            "id" = "l1hIZW1a";
+            "file" = "cozys-improved-wolves-2.3-neoforge-26.3.jar";
+            "hash" = "sha512-1h26r+HGO8ksjHPZCZeZR4XZziAOsqryHXSlIuAkGUv/Cc+HmR7EVgL53qLdjZzDtJRuMUEPU475+9IXe/Ml3A==";
+        };
     in {
         "Xhk0NUc1" = _Xhk0NUc1;
         "Vzm0MvVT" = _Vzm0MvVT;
@@ -548,8 +663,31 @@ let
         "3WWIC7Iz" = _3WWIC7Iz;
         "4d2bBcbk" = _4d2bBcbk;
         "zqGuSKiL" = _zqGuSKiL;
-        "fabric-1.20.1" = _lDK2WxeG;
-        "fabric-1.19.2" = _pgP2x0Xz;
+        "aMnhm17O" = _aMnhm17O;
+        "DZSoEW7C" = _DZSoEW7C;
+        "faqmF8qj" = _faqmF8qj;
+        "mKvsNCxt" = _mKvsNCxt;
+        "6TXp6oZB" = _6TXp6oZB;
+        "x2Eilw87" = _x2Eilw87;
+        "aCJ6fQKx" = _aCJ6fQKx;
+        "Ch7lFH8C" = _Ch7lFH8C;
+        "HNMEEwVj" = _HNMEEwVj;
+        "lLhCmndV" = _lLhCmndV;
+        "9y4p2dff" = _9y4p2dff;
+        "RBlvbF99" = _RBlvbF99;
+        "Ofx4hApS" = _Ofx4hApS;
+        "ajsfcP40" = _ajsfcP40;
+        "FLIAaXU4" = _FLIAaXU4;
+        "XYjsRaDA" = _XYjsRaDA;
+        "b8JKaDw6" = _b8JKaDw6;
+        "7t0tF1oB" = _7t0tF1oB;
+        "7lCkhjaY" = _7lCkhjaY;
+        "iZtRITC3" = _iZtRITC3;
+        "A4Fwze4H" = _A4Fwze4H;
+        "qnGRlClK" = _qnGRlClK;
+        "l1hIZW1a" = _l1hIZW1a;
+        "fabric-1.20.1" = _9y4p2dff;
+        "fabric-1.19.2" = _lLhCmndV;
         "fabric-1.20" = _s0zYxzbM;
         "fabric-1.20.6" = _iE99go8A;
         "fabric-1.21.5" = _WfwRhzgO;
@@ -557,15 +695,15 @@ let
         "fabric-1.21.4" = _wx94Mm8i;
         "fabric-1.21" = _NEm7XU83;
         "fabric-1.21.8" = _PjNqSQRD;
-        "fabric-1.21.11" = _OC2mYjGt;
+        "fabric-1.21.11" = _Ofx4hApS;
         "fabric-1.21.10" = _t0YUsKeL;
         "fabric-1.21.9" = _RHsTRbZa;
-        "fabric-1.21.1" = _EqSu3ezV;
-        "fabric-26.3" = _Mpl2fzOl;
-        "fabric-26.2" = _4bU2BbFu;
-        "fabric-26.1" = _oqMVxHvq;
+        "fabric-1.21.1" = _RBlvbF99;
+        "fabric-26.3" = _b8JKaDw6;
+        "fabric-26.2" = _XYjsRaDA;
+        "fabric-26.1" = _ajsfcP40;
         "fabric-26.1.1" = _YCzL66I6;
-        "fabric-26.1.2" = _YCzL66I6;
+        "fabric-26.1.2" = _FLIAaXU4;
         "quilt-1.20.1" = _9Dmpv7fc;
         "quilt-1.19.2" = _noc1X4cc;
         "quilt-1.20" = _s0zYxzbM;
@@ -585,24 +723,24 @@ let
         "quilt-26.1.1" = _YCzL66I6;
         "quilt-26.1.2" = _YCzL66I6;
         "forge-1.21.5" = _87IiSz8H;
-        "forge-1.21.11" = _FESrKKvA;
+        "forge-1.21.11" = _6TXp6oZB;
         "forge-1.21.10" = _NRaDStYw;
-        "forge-1.21.1" = _kdzooGUl;
-        "forge-1.20.1" = _3paAlN08;
-        "forge-1.19.2" = _wNM1Ihjn;
-        "forge-26.3" = _Klf0t4os;
-        "forge-26.2" = _ocdDVwS8;
-        "forge-26.1" = _yhU5wJge;
+        "forge-1.21.1" = _mKvsNCxt;
+        "forge-1.20.1" = _faqmF8qj;
+        "forge-1.19.2" = _DZSoEW7C;
+        "forge-26.3" = _HNMEEwVj;
+        "forge-26.2" = _Ch7lFH8C;
+        "forge-26.1" = _x2Eilw87;
         "forge-26.1.1" = _V3da8D7d;
-        "forge-26.1.2" = _V3da8D7d;
-        "forge-1.12.2" = _zqGuSKiL;
-        "neoforge-26.3" = _4d2bBcbk;
-        "neoforge-26.2" = _3WWIC7Iz;
-        "neoforge-26.1" = _bR1cTBVp;
+        "forge-26.1.2" = _aCJ6fQKx;
+        "forge-1.12.2" = _aMnhm17O;
+        "neoforge-26.3" = _l1hIZW1a;
+        "neoforge-26.2" = _qnGRlClK;
+        "neoforge-26.1" = _iZtRITC3;
         "neoforge-26.1.1" = _l8942aIY;
-        "neoforge-26.1.2" = _l8942aIY;
-        "neoforge-1.21.11" = _c2UYB6qd;
-        "neoforge-1.21.1" = _mwuOUulD;
+        "neoforge-26.1.2" = _A4Fwze4H;
+        "neoforge-1.21.11" = _7lCkhjaY;
+        "neoforge-1.21.1" = _7t0tF1oB;
         "pkg-1.0.0-Fabric-1.20.1" = _Xhk0NUc1;
         "pkg-1.0.0-Fabric-1.19.2" = _Vzm0MvVT;
         "pkg-1.0.0-Fabric-1.20" = _h1bXM9Kp;
@@ -694,7 +832,30 @@ let
         "pkg-2.2.0-Neoforge-26.2" = _3WWIC7Iz;
         "pkg-2.2.0-Neoforge-26.3" = _4d2bBcbk;
         "pkg-2.2.0-Forge-1.12.2" = _zqGuSKiL;
-        "default" = _zqGuSKiL;
+        "pkg-2.3.0-Forge-1.12.2" = _aMnhm17O;
+        "pkg-2.3.0-Forge-1.19.2" = _DZSoEW7C;
+        "pkg-2.3.0-Forge-1.20.1" = _faqmF8qj;
+        "pkg-2.3.0-Forge-1.21.1" = _mKvsNCxt;
+        "pkg-2.3.0-Forge-1.21.11" = _6TXp6oZB;
+        "pkg-2.3.0-Forge-26.1" = _x2Eilw87;
+        "pkg-2.3.0-Forge-26.1.2" = _aCJ6fQKx;
+        "pkg-2.3.0-Forge-26.2" = _Ch7lFH8C;
+        "pkg-2.3.0-Forge-26.3" = _HNMEEwVj;
+        "pkg-2.3.0-Fabric-1.19.2" = _lLhCmndV;
+        "pkg-2.3.0-Fabric-1.20.1" = _9y4p2dff;
+        "pkg-2.3.0-Fabric-1.21.1" = _RBlvbF99;
+        "pkg-2.3.0-Fabric-1.21.11" = _Ofx4hApS;
+        "pkg-2.3.0-Fabric-26.1" = _ajsfcP40;
+        "pkg-2.3.0-Fabric-26.1.2" = _FLIAaXU4;
+        "pkg-2.3.0-Fabric-26.2" = _XYjsRaDA;
+        "pkg-2.3.0-Fabric-26.3" = _b8JKaDw6;
+        "pkg-2.3.0-NeoForge-1.21.1" = _7t0tF1oB;
+        "pkg-2.3.0-NeoForge-1.21.11" = _7lCkhjaY;
+        "pkg-2.3.0-NeoForge-26.1" = _iZtRITC3;
+        "pkg-2.3.0-NeoForge-26.1.2" = _A4Fwze4H;
+        "pkg-2.3.0-NeoForge-26.2" = _qnGRlClK;
+        "pkg-2.3.0-NeoForge-26.3" = _l1hIZW1a;
+        "default" = _l1hIZW1a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cozys-improved-wolves";

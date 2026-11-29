@@ -191,6 +191,56 @@ let
             "file" = "tiny_flowers-fabric-26.3-2.1.0+26.3.jar";
             "hash" = "sha512-p7S/f1I7eWjTH5qOdz+3NTSPDBqBTCqKzyZTornjRr/nrgYO/zsE+yz2qu2scDhoD0HHbKBShBIMCCGYSdR4ug==";
         };
+        _wrekX5z3 = {
+            "id" = "wrekX5z3";
+            "file" = "tiny_flowers-fabric-1.21.1-2.1.1+1.21.1.jar";
+            "hash" = "sha512-0Ol5i5dyM6tp8GPylv3Y44I6Ed8c639OWF0yX09bIkMas0r/4I/Mlp6L/lbXZnEIMN6Q9RJTOZKQxjqpoKZzOw==";
+        };
+        _M7Ib8Vtu = {
+            "id" = "M7Ib8Vtu";
+            "file" = "tiny_flowers-neoforge-1.21.1-2.1.1+1.21.1.jar";
+            "hash" = "sha512-g/My+8RX5Udies3A3B3+efuP5NVJzGA/HwuAg2qik1FzJiquJwl4wz62/eK48dThSAYgFaWflw7q4ZOqbqTeew==";
+        };
+        _aOASp9OU = {
+            "id" = "aOASp9OU";
+            "file" = "tiny_flowers-fabric-1.21.11-2.1.1+1.21.11.jar";
+            "hash" = "sha512-49G3twqc6zUZrO2trZwOMUgDk4jQD7bWKb70cwbM01WrnLKAY/vpDJxktFZtpcyPLgE3lwhQC3KxNTjn8r8T4Q==";
+        };
+        _eVzhDWG7 = {
+            "id" = "eVzhDWG7";
+            "file" = "tiny_flowers-neoforge-1.21.11-2.1.1+1.21.11.jar";
+            "hash" = "sha512-qKkfoa0M3bfjT6ljCm2fKCm5vnS7w9QzMk/6+3vgzabJBw6V2ZBLqHYCsGHrq+ozzvcbOSFV83VG/tvocg5ZFw==";
+        };
+        _O6G6QPvl = {
+            "id" = "O6G6QPvl";
+            "file" = "tiny_flowers-fabric-26.1.2-2.1.1+26.1.2.jar";
+            "hash" = "sha512-HJoV6Q37lw9MD/oBxv6cdu2WFXs2c0nGll8w9+/nejbVDcOZiOcDUVsDypQopAiQgtF+Xga9trJvPjF7RmTFBA==";
+        };
+        _SaofD88u = {
+            "id" = "SaofD88u";
+            "file" = "tiny_flowers-neoforge-26.1.2-2.1.1+26.1.2.jar";
+            "hash" = "sha512-iWkwI5VrQite6EjT4YuDkamuB9s+jJfU8eAOIy7hUwkidNB+QslsTCxk2BFiFOj47bXqRNnPjjbu3z2uz2e5ZQ==";
+        };
+        _ZzY960Ph = {
+            "id" = "ZzY960Ph";
+            "file" = "tiny_flowers-fabric-26.2-2.1.1+26.2.jar";
+            "hash" = "sha512-ghgB/QTtdkRjqoNXox9Ah9lTOiTeQXG3xTc1BBqTnb59wusozH8ac339YaeD2azMyjwrNo/oKuZl3be0MolbPQ==";
+        };
+        _65S0V31W = {
+            "id" = "65S0V31W";
+            "file" = "tiny_flowers-neoforge-26.2-2.1.1+26.2.jar";
+            "hash" = "sha512-+fzyDtW+7RK46sK6yQ77klGQ1qz9iEmKG58IJaetcMXtUKgudQoWZeadzBtRdiYKa3+X8H4xL3Y7kp24ZpAnOQ==";
+        };
+        _NdGWsube = {
+            "id" = "NdGWsube";
+            "file" = "tiny_flowers-fabric-26.3-2.1.1+26.3.jar";
+            "hash" = "sha512-k2UnmhkyusaoadQsE6/8jtiurE9s6B+jxiVDAXRS9u0aq6QOAbE+EiUX3+iEAtrBzQ6RSq81mzAW8YawOwsmWg==";
+        };
+        _OBkXuIF4 = {
+            "id" = "OBkXuIF4";
+            "file" = "tiny_flowers-neoforge-26.3-2.1.1+26.3.jar";
+            "hash" = "sha512-R1BYbZj1q5uaZtjsOE/XknZsLZoW4nF3lQU8GEvvy8A1kga/IXcNRdB8Bndy7TXVGcnrt5tIFBHkXD7q7rXbwA==";
+        };
     in {
         "bNkmc8Wg" = _bNkmc8Wg;
         "I7qwje7e" = _I7qwje7e;
@@ -230,27 +280,37 @@ let
         "Uq0UK6mA" = _Uq0UK6mA;
         "zNfFdcYu" = _zNfFdcYu;
         "3MmVrABN" = _3MmVrABN;
+        "wrekX5z3" = _wrekX5z3;
+        "M7Ib8Vtu" = _M7Ib8Vtu;
+        "aOASp9OU" = _aOASp9OU;
+        "eVzhDWG7" = _eVzhDWG7;
+        "O6G6QPvl" = _O6G6QPvl;
+        "SaofD88u" = _SaofD88u;
+        "ZzY960Ph" = _ZzY960Ph;
+        "65S0V31W" = _65S0V31W;
+        "NdGWsube" = _NdGWsube;
+        "OBkXuIF4" = _OBkXuIF4;
         "fabric-1.21.4" = _pP0hSFkS;
-        "fabric-1.21.1" = _bUhCGgIK;
+        "fabric-1.21.1" = _wrekX5z3;
         "fabric-1.21.5" = _K0TBzmev;
         "fabric-1.21.6" = _wmcT0cxF;
         "fabric-1.21.7" = _wmcT0cxF;
         "fabric-1.21.8" = _wmcT0cxF;
         "fabric-1.21.9" = _pRqh4jqU;
         "fabric-1.21.10" = _pRqh4jqU;
-        "fabric-1.21.11" = _o1G10tul;
+        "fabric-1.21.11" = _aOASp9OU;
         "fabric-26.1" = _ijdYjPIi;
         "fabric-26.1.1" = _ijdYjPIi;
-        "fabric-26.1.2" = _2OCBFbb5;
-        "fabric-26.2" = _BBco5UDY;
-        "fabric-26.3" = _3MmVrABN;
+        "fabric-26.1.2" = _O6G6QPvl;
+        "fabric-26.2" = _ZzY960Ph;
+        "fabric-26.3" = _NdGWsube;
         "neoforge-26.1" = _OkgaolPm;
         "neoforge-26.1.1" = _OkgaolPm;
-        "neoforge-26.1.2" = _g1UTe0BI;
-        "neoforge-26.2" = _Uq0UK6mA;
-        "neoforge-26.3" = _zNfFdcYu;
-        "neoforge-1.21.1" = _WDVl3yUg;
-        "neoforge-1.21.11" = _wbiJNNRD;
+        "neoforge-26.1.2" = _SaofD88u;
+        "neoforge-26.2" = _65S0V31W;
+        "neoforge-26.3" = _OBkXuIF4;
+        "neoforge-1.21.1" = _M7Ib8Vtu;
+        "neoforge-1.21.11" = _eVzhDWG7;
         "pkg-1.0.0+1.21.4" = _bNkmc8Wg;
         "pkg-v1.1.0+1.21.1" = _I7qwje7e;
         "pkg-v1.1.0+1.21.4" = _v93A3i9n;
@@ -289,7 +349,17 @@ let
         "pkg-v2.1.0+26.2-neoforge" = _Uq0UK6mA;
         "pkg-v2.1.0+26.3-neoforge" = _zNfFdcYu;
         "pkg-v2.1.0+26.3-fabric" = _3MmVrABN;
-        "default" = _3MmVrABN;
+        "pkg-v2.1.1+1.21.1-fabric" = _wrekX5z3;
+        "pkg-v2.1.1+1.21.1-neoforge" = _M7Ib8Vtu;
+        "pkg-v2.1.1+1.21.11-fabric" = _aOASp9OU;
+        "pkg-v2.1.1+1.21.11-neoforge" = _eVzhDWG7;
+        "pkg-v2.1.1+26.1.2-fabric" = _O6G6QPvl;
+        "pkg-v2.1.1+26.1.2-neoforge" = _SaofD88u;
+        "pkg-v2.1.1+26.2-fabric" = _ZzY960Ph;
+        "pkg-v2.1.1+26.2-neoforge" = _65S0V31W;
+        "pkg-v2.1.1+26.3-fabric" = _NdGWsube;
+        "pkg-v2.1.1+26.3-neoforge" = _OBkXuIF4;
+        "default" = _OBkXuIF4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tiny-flowers";

@@ -31,6 +31,26 @@ let
             "file" = "compact_additions-2.2.0.jar";
             "hash" = "sha512-TFNWYyN2I2PmBwOuQKY4RD+ERkKJHuJ8oi0XtA73vZjNc0R+2Ki1k4G+xeU4au26EX4+i3lzhSC8CBSjkWnmiw==";
         };
+        _BoNLsEVa = {
+            "id" = "BoNLsEVa";
+            "file" = "compact_additions-2.2.1.jar";
+            "hash" = "sha512-bWlTxg0VDUaLK43SmYu4jUfgjP1FN+/XpMj3yx9gzcUoVupnX3i3/VZsHbbUJkqf4Jt18l84kurTDwAtrHr0eg==";
+        };
+        _13TSG9Yh = {
+            "id" = "13TSG9Yh";
+            "file" = "compact_additions-2.2.2.jar";
+            "hash" = "sha512-E8Ha88Q4YU3BNpGQ6ytGo5/UWAArHtuskpa8fatKVPS8I7thSaq1uJKyL5Wn58gHhweEJGeS9ArlQyYuz81leA==";
+        };
+        _sRzTBDTw = {
+            "id" = "sRzTBDTw";
+            "file" = "compact_additions-2.3.0.jar";
+            "hash" = "sha512-CxKNyLSm5XZB0k7d3tYv+NUuC8ZG5+NpaLT/5+CC7cQycAp7TA0Za6vPt0dB//yCbLrgB/tvvloZpjswwbeMdw==";
+        };
+        _iuPRTPSo = {
+            "id" = "iuPRTPSo";
+            "file" = "compact_additions-2.3.1.jar";
+            "hash" = "sha512-ECsMajh8R5HucaCEbeAMatdpnNGVBDgvAp12Jo49jgHycwrvnDebnezA9xj2yFJ5nM4omAjn4/qmbsB7o7dCCw==";
+        };
     in {
         "9RyUlsgB" = _9RyUlsgB;
         "fyTXJJzK" = _fyTXJJzK;
@@ -38,14 +58,22 @@ let
         "VJZvcr2E" = _VJZvcr2E;
         "qaqzrPjD" = _qaqzrPjD;
         "yKH3U4ut" = _yKH3U4ut;
-        "neoforge-1.21.1" = _yKH3U4ut;
+        "BoNLsEVa" = _BoNLsEVa;
+        "13TSG9Yh" = _13TSG9Yh;
+        "sRzTBDTw" = _sRzTBDTw;
+        "iuPRTPSo" = _iuPRTPSo;
+        "neoforge-1.21.1" = _iuPRTPSo;
         "pkg-1.0.0" = _9RyUlsgB;
         "pkg-1.0.1" = _fyTXJJzK;
         "pkg-1.0.2" = _7yEp6JBZ;
         "pkg-2.0.0" = _VJZvcr2E;
         "pkg-2.1.0" = _qaqzrPjD;
         "pkg-2.2.0" = _yKH3U4ut;
-        "default" = _yKH3U4ut;
+        "pkg-2.2.1" = _BoNLsEVa;
+        "pkg-2.2.2" = _13TSG9Yh;
+        "pkg-2.3.0" = _sRzTBDTw;
+        "pkg-2.3.1" = _iuPRTPSo;
+        "default" = _iuPRTPSo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "compact-additions";

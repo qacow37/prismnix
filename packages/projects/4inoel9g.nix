@@ -156,6 +156,16 @@ let
             "file" = "wcwt-1.3.11.jar";
             "hash" = "sha512-fvn+y1CRxyZbO+UyznAXSN0Iqds4LM5QH8qG2uWA7UicHwcCkUeiX8TDITgJng9iNp/3kYtcFavoReN4ThKmBQ==";
         };
+        _7DfwWpcp = {
+            "id" = "7DfwWpcp";
+            "file" = "wcwt-1.3.12.jar";
+            "hash" = "sha512-H1qYGHYGQyVNsEICwEK+FCAcsZ2QWNov4+exhO4uGie54fPw+EP9UvOEdEUVX2VWIfRzDRxrUqp4ti7RU+z20A==";
+        };
+        _usOAPMPt = {
+            "id" = "usOAPMPt";
+            "file" = "wcwt-26.1.2-0.0.1.jar";
+            "hash" = "sha512-xprPdOBkEAiJNcjcQxzTLGSXlhrSGyj2l8Ex/QKgCmacCO76+DR0/CX8ehI9lxza95cm4nqfBe7X4kVaiI7ALA==";
+        };
     in {
         "UofBperc" = _UofBperc;
         "rQUZb0dK" = _rQUZb0dK;
@@ -188,7 +198,10 @@ let
         "wEtjFnU4" = _wEtjFnU4;
         "CaR5NsCp" = _CaR5NsCp;
         "7ALTIpjQ" = _7ALTIpjQ;
-        "neoforge-1.21.1" = _7ALTIpjQ;
+        "7DfwWpcp" = _7DfwWpcp;
+        "usOAPMPt" = _usOAPMPt;
+        "neoforge-1.21.1" = _7DfwWpcp;
+        "neoforge-26.1.2" = _usOAPMPt;
         "forge-1.20.1" = _CaR5NsCp;
         "pkg-1.1.1" = _UofBperc;
         "pkg-1.1.3" = _rQUZb0dK;
@@ -221,7 +234,9 @@ let
         "pkg-1.3.10" = _wEtjFnU4;
         "pkg-1.20.1.11" = _CaR5NsCp;
         "pkg-1.3.11" = _7ALTIpjQ;
-        "default" = _7ALTIpjQ;
+        "pkg-1.3.12" = _7DfwWpcp;
+        "pkg-26.1.2-0.0.1" = _usOAPMPt;
+        "default" = _usOAPMPt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ae2-wcwt";

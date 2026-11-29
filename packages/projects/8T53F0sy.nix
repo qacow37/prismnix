@@ -416,6 +416,16 @@ let
             "file" = "SlashBladeResharped-2.2.1-1.21.1.jar";
             "hash" = "sha512-uRQQQtRQynbG3KaTNjQwiuM8fJdNKTZODG3ht5bbEzpFk4eA1ngOxzkJomAMf8AoWAINV9ceppCLfbpNjGlfFg==";
         };
+        _uXPc64zC = {
+            "id" = "uXPc64zC";
+            "file" = "SlashBladeResharped-2.2.2-1.21.1.jar";
+            "hash" = "sha512-nK3BF73lPExyeQ1utkAeMsrBugzo60JGE/+TYuLDkRHnNBkdUQWCDxZnefMFHrylmLsWMT+obcecJ2EpOPiwWw==";
+        };
+        _8qQNpXI3 = {
+            "id" = "8qQNpXI3";
+            "file" = "SlashBladeResharped-1.20.1-1.9.67.jar";
+            "hash" = "sha512-uPza9nYRLGSHlCaEQdaJsIRiVHCPdH1sB4E1xaH9QKgGkf9VL+ve1HcpHtao4mFzAcMLUtWlHkSQ/PvLlvJsMA==";
+        };
     in {
         "OsF4onGf" = _OsF4onGf;
         "MY1Yqylu" = _MY1Yqylu;
@@ -500,9 +510,11 @@ let
         "zTMJum3Z" = _zTMJum3Z;
         "SA6IKdsb" = _SA6IKdsb;
         "IEvIPjvJ" = _IEvIPjvJ;
-        "forge-1.20.1" = _pdMMavGH;
-        "neoforge-1.20.1" = _pdMMavGH;
-        "neoforge-1.21.1" = _IEvIPjvJ;
+        "uXPc64zC" = _uXPc64zC;
+        "8qQNpXI3" = _8qQNpXI3;
+        "forge-1.20.1" = _8qQNpXI3;
+        "neoforge-1.20.1" = _8qQNpXI3;
+        "neoforge-1.21.1" = _uXPc64zC;
         "pkg-0.1.4" = _OsF4onGf;
         "pkg-0.4.7" = _MY1Yqylu;
         "pkg-0.5.8" = _Ec7BlYGY;
@@ -581,7 +593,9 @@ let
         "pkg-2.0.8-1.21.1" = _zTMJum3Z;
         "pkg-2.1.9-1.21.1" = _SA6IKdsb;
         "pkg-2.2.1-1.21.1" = _IEvIPjvJ;
-        "default" = _IEvIPjvJ;
+        "pkg-2.2.2-1.21.1" = _uXPc64zC;
+        "pkg-1.9.67" = _8qQNpXI3;
+        "default" = _8qQNpXI3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "slashblade-resharped";

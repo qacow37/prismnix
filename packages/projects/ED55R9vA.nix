@@ -71,6 +71,11 @@ let
             "file" = "bielgg_spells-1.7-2-Hotfix.jar";
             "hash" = "sha512-qF1VQWXybGtts7gNKs3ae58WDIh3bvXxjO5S/89ELXrv2NuevbinEWPkjNXHpwHxh5alCRixu6pFSrBEejKQkA==";
         };
+        _wYVO7Etc = {
+            "id" = "wYVO7Etc";
+            "file" = "bielgg_spells-1.7-2-Hotfix2.jar";
+            "hash" = "sha512-hnJmiOFcjR2BLJmcoqngnj5I+RKSUKPktv3bt9Cot4kSzcoT+AzaX9AyQL8RUIyUwcpxrfaDNjsHNab7pslOiw==";
+        };
     in {
         "CQn6jt4X" = _CQn6jt4X;
         "PtHM9Lh0" = _PtHM9Lh0;
@@ -86,12 +91,13 @@ let
         "YNOzB4mT" = _YNOzB4mT;
         "7J1lYNEA" = _7J1lYNEA;
         "r3PU8u8K" = _r3PU8u8K;
-        "forge-1.20.1" = _r3PU8u8K;
-        "forge-1.20.2" = _r3PU8u8K;
-        "forge-1.20.3" = _r3PU8u8K;
-        "forge-1.20.4" = _r3PU8u8K;
-        "forge-1.20.5" = _r3PU8u8K;
-        "forge-1.20.6" = _r3PU8u8K;
+        "wYVO7Etc" = _wYVO7Etc;
+        "forge-1.20.1" = _wYVO7Etc;
+        "forge-1.20.2" = _wYVO7Etc;
+        "forge-1.20.3" = _wYVO7Etc;
+        "forge-1.20.4" = _wYVO7Etc;
+        "forge-1.20.5" = _wYVO7Etc;
+        "forge-1.20.6" = _wYVO7Etc;
         "pkg-1.1-hotfix" = _CQn6jt4X;
         "pkg-1.2" = _PtHM9Lh0;
         "pkg-1.2-lightweight" = _bwavwmYg;
@@ -106,7 +112,8 @@ let
         "pkg-1.7-1" = _YNOzB4mT;
         "pkg-1.7-2" = _7J1lYNEA;
         "pkg-1.7-2-Hotfix" = _r3PU8u8K;
-        "default" = _r3PU8u8K;
+        "pkg-1.7-2-Hotfix2" = _wYVO7Etc;
+        "default" = _wYVO7Etc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bielggs-spells-addon";

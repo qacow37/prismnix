@@ -21,17 +21,24 @@ let
             "file" = "createphantom-1.0.3.jar";
             "hash" = "sha512-HtQnGG+WMA332a3T4ZHJ4XYQw/noIeHIlY+Fo+tmsGuA7mEQtOecLFzMC0m/jB2ALdODqpmMFqjGgEaP9jNBjw==";
         };
+        _OHDKzGaf = {
+            "id" = "OHDKzGaf";
+            "file" = "createphantom-1.0.4.jar";
+            "hash" = "sha512-OEcwT1I8phKCeNiOQWPoMJkNfCjyA+aVCzRapdWboC3qcBvqnqTAj1c/hAJGevxMqRUAO1OSUL57bcsQnNA1mw==";
+        };
     in {
         "IPo7v81g" = _IPo7v81g;
         "HLDBIKtJ" = _HLDBIKtJ;
         "yzWx1UfX" = _yzWx1UfX;
         "IU6Bklxo" = _IU6Bklxo;
-        "neoforge-1.21.1" = _IU6Bklxo;
+        "OHDKzGaf" = _OHDKzGaf;
+        "neoforge-1.21.1" = _OHDKzGaf;
         "pkg-1.0.0" = _IPo7v81g;
         "pkg-1.0.1" = _HLDBIKtJ;
         "pkg-1.0.2" = _yzWx1UfX;
         "pkg-1.0.3" = _IU6Bklxo;
-        "default" = _IU6Bklxo;
+        "pkg-1.0.4" = _OHDKzGaf;
+        "default" = _OHDKzGaf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "createphantom";

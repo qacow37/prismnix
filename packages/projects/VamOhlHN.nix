@@ -16,10 +16,16 @@ let
             "file" = "totemnull-1.0.0.jar";
             "hash" = "sha512-GkiUut3gYc1B5NMAGsmMZOC9tBOs+ttqY0lhXUWA6hif87/8wNORCNG1lERm/H6/cenrsWqpMeRX6BBK0rmjOQ==";
         };
+        _HfkrVMun = {
+            "id" = "HfkrVMun";
+            "file" = "totemnull-1.0.0-fabric-universal.jar";
+            "hash" = "sha512-2+jVV6O++Xpu8BSkOJOuoqVlzfx05i7qKXEue7iFiyadCqdYaFAQLI/ME7puqNKI2kMS+g+wL1XvfbayIEcSiw==";
+        };
     in {
         "9ExHSCEC" = _9ExHSCEC;
         "ZIHrcuYn" = _ZIHrcuYn;
         "TAQhAbbp" = _TAQhAbbp;
+        "HfkrVMun" = _HfkrVMun;
         "bukkit-1.21" = _TAQhAbbp;
         "bukkit-1.21.1" = _TAQhAbbp;
         "bukkit-1.21.2" = _TAQhAbbp;
@@ -88,10 +94,15 @@ let
         "spigot-26.1" = _TAQhAbbp;
         "spigot-26.1.2" = _TAQhAbbp;
         "spigot-26.1.1" = _TAQhAbbp;
-        "fabric-1.21.11" = _ZIHrcuYn;
+        "fabric-1.21.11" = _HfkrVMun;
+        "fabric-26.3" = _HfkrVMun;
+        "fabric-26.2" = _HfkrVMun;
+        "fabric-26.1.2" = _HfkrVMun;
+        "fabric-26.1.1" = _HfkrVMun;
+        "fabric-26.1" = _HfkrVMun;
         "pkg-1.0.0" = _ZIHrcuYn;
-        "pkg-1.0.1" = _TAQhAbbp;
-        "default" = _TAQhAbbp;
+        "pkg-1.0.1" = _HfkrVMun;
+        "default" = _HfkrVMun;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "totemnull";

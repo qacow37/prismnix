@@ -196,6 +196,11 @@ let
             "file" = "CrazyEnchantments-26.3-b3d45a2.jar";
             "hash" = "sha512-re2e5U7leKOEU3D8V69Kc61AaUT0aQRRurdvvwlVKHQ+E7iwPFHuJbpg/PkEoCoFpVMhxlbLxUI2eCgSFy4isA==";
         };
+        _85vV8W4U = {
+            "id" = "85vV8W4U";
+            "file" = "CrazyEnchantments-2.9.0.jar";
+            "hash" = "sha512-cuxBLyJwBCDk2fbRrnbhRj1E2xi9AbsVYpq4l5BxV/jqQNqclRk+bK7UZ8nPkOaIKqhWoauPOtEv4oLf8KqmCQ==";
+        };
     in {
         "18Q2hPFT" = _18Q2hPFT;
         "zyGr4pRH" = _zyGr4pRH;
@@ -236,6 +241,7 @@ let
         "7khbLQ6S" = _7khbLQ6S;
         "lIRmXa3P" = _lIRmXa3P;
         "QFgPeo62" = _QFgPeo62;
+        "85vV8W4U" = _85vV8W4U;
         "paper-1.19.3" = _18Q2hPFT;
         "paper-1.8.8" = _zyGr4pRH;
         "paper-1.12.2" = _zyGr4pRH;
@@ -259,7 +265,7 @@ let
         "paper-1.21.11" = _1lU5GmKA;
         "paper-26.1.2" = _QUo33hOY;
         "paper-26.2" = _QUo33hOY;
-        "paper-26.3" = _QFgPeo62;
+        "paper-26.3" = _85vV8W4U;
         "purpur-1.19.3" = _18Q2hPFT;
         "purpur-1.19.4" = _MxwwRdej;
         "purpur-1.20.1" = _ISVUzoxI;
@@ -280,7 +286,7 @@ let
         "purpur-1.21.11" = _1lU5GmKA;
         "purpur-26.1.2" = _QUo33hOY;
         "purpur-26.2" = _QUo33hOY;
-        "purpur-26.3" = _QFgPeo62;
+        "purpur-26.3" = _85vV8W4U;
         "spigot-1.8.8" = _zyGr4pRH;
         "spigot-1.12.2" = _zyGr4pRH;
         "spigot-1.16.5" = _zyGr4pRH;
@@ -299,7 +305,7 @@ let
         "folia-1.21.11" = _1lU5GmKA;
         "folia-26.1.2" = _QUo33hOY;
         "folia-26.2" = _QUo33hOY;
-        "folia-26.3" = _QFgPeo62;
+        "folia-26.3" = _85vV8W4U;
         "pkg-1.9.8" = _18Q2hPFT;
         "pkg-1.8.1.1" = _zyGr4pRH;
         "pkg-1.9.8.2" = _jdQGOtjp;
@@ -339,7 +345,8 @@ let
         "pkg-26.3-84ae4f6" = _7khbLQ6S;
         "pkg-26.3-ed9d9ab" = _lIRmXa3P;
         "pkg-26.3-b3d45a2" = _QFgPeo62;
-        "default" = _QFgPeo62;
+        "pkg-2.9.0" = _85vV8W4U;
+        "default" = _85vV8W4U;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crazyenchantments";

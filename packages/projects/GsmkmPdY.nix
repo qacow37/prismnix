@@ -96,6 +96,11 @@ let
             "file" = "aperture_innovations-neoforge-3.0.1.jar";
             "hash" = "sha512-tSkcWhK2wMKc4jgWflYgTomh0HDS4IYL+zETSGbF4w1MGMAnrnjRI3iCma4qctpZ+wBVYE5AiLQvMWY3gTwrOg==";
         };
+        _rp1UlVHC = {
+            "id" = "rp1UlVHC";
+            "file" = "aperture_innovations-neoforge-3.0.2.jar";
+            "hash" = "sha512-6VLX+UkdZCuwerYC1UtjLAQ5RVQUEE44dCX6jUO+BH6vI3P1lSoCEKwBXKZuqQqQohMwLD2MHGCDhng1hO4MUA==";
+        };
     in {
         "SWhiKOQ0" = _SWhiKOQ0;
         "Dd1GvBCp" = _Dd1GvBCp;
@@ -116,8 +121,9 @@ let
         "izlbCbqe" = _izlbCbqe;
         "Z3c17Aan" = _Z3c17Aan;
         "WZlEFPsg" = _WZlEFPsg;
+        "rp1UlVHC" = _rp1UlVHC;
         "forge-1.20.1" = _QFYwiE9W;
-        "neoforge-1.21.1" = _WZlEFPsg;
+        "neoforge-1.21.1" = _rp1UlVHC;
         "pkg-1.0.0" = _Dd1GvBCp;
         "pkg-1.0.1" = _3rs6Y1dy;
         "pkg-1.0.2" = _jji0bVTQ;
@@ -130,7 +136,8 @@ let
         "pkg-2.1.1" = _izlbCbqe;
         "pkg-3.0.0" = _Z3c17Aan;
         "pkg-3.0.1" = _WZlEFPsg;
-        "default" = _WZlEFPsg;
+        "pkg-3.0.2" = _rp1UlVHC;
+        "default" = _rp1UlVHC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aperture-innovations";

@@ -86,6 +86,11 @@ let
             "file" = "AutochefsDelight-1.21.1-Fabric-2.1.1.jar";
             "hash" = "sha512-CTDXYjNEtVZiR22V8bu2i3gvOZNgGHsQgFvfoaJzx+ss3HTwdC//kg6nk2Gk0WLxKGvIklU8TYYNrsWn+p+dNA==";
         };
+        _m2MCBqSQ = {
+            "id" = "m2MCBqSQ";
+            "file" = "AutochefsDelight-mc26.1-Fabric-26.1.0.jar";
+            "hash" = "sha512-721BgJl7Z6owxZsBp4b8iMFUTp1Xc4zaxLBBC6pknRalvB5ssX7em9upxA0eEWr9oo0Gb9xto+nkFtwxwSDsaA==";
+        };
     in {
         "6S95fhW1" = _6S95fhW1;
         "KtYRdZl9" = _KtYRdZl9;
@@ -104,9 +109,15 @@ let
         "5BS53c2x" = _5BS53c2x;
         "ENpbCFK1" = _ENpbCFK1;
         "dRdTDJSJ" = _dRdTDJSJ;
+        "m2MCBqSQ" = _m2MCBqSQ;
         "fabric-1.20" = _HFnCm7ql;
         "fabric-1.20.1" = _HFnCm7ql;
         "fabric-1.21.1" = _dRdTDJSJ;
+        "fabric-26.1.2" = _m2MCBqSQ;
+        "fabric-26.1" = _m2MCBqSQ;
+        "fabric-26.1.1" = _m2MCBqSQ;
+        "fabric-26.2" = _m2MCBqSQ;
+        "fabric-26.3" = _m2MCBqSQ;
         "quilt-1.20" = _HFnCm7ql;
         "quilt-1.20.1" = _HFnCm7ql;
         "quilt-1.21.1" = _dRdTDJSJ;
@@ -133,7 +144,8 @@ let
         "pkg-2.1.0+fabric" = _5BS53c2x;
         "pkg-2.0.3+neoforge" = _ENpbCFK1;
         "pkg-2.1.1+fabric" = _dRdTDJSJ;
-        "default" = _dRdTDJSJ;
+        "pkg-26.1.0+fabric" = _m2MCBqSQ;
+        "default" = _m2MCBqSQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autochefs-delight";

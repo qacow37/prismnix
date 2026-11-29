@@ -96,6 +96,21 @@ let
             "file" = "expanded_weaponry-1.0.3-26.2.jar";
             "hash" = "sha512-CKddIcgYwuG11qVf/a91riLuK3fp/cBr/saj6QareT8IhWsmhnDSLoIOL8onNDjAUxv+Kf2VC0i58XwGzNmyOg==";
         };
+        _ecmWhKB8 = {
+            "id" = "ecmWhKB8";
+            "file" = "expanded_weaponry-1.0.4-26.3.jar";
+            "hash" = "sha512-fEDV+rznVbPVcz/hNg2BXZY0yV5ZaF5wgNBjFY5kEDGdLOfO/kmndmREm3lNByB/6Bq/178s4JeNr/jsWOv/wA==";
+        };
+        _LxJYmgen = {
+            "id" = "LxJYmgen";
+            "file" = "expanded_weaponry-1.0.4-1.21.11.jar";
+            "hash" = "sha512-j7iC9+9bDqYHd4ereP3IVgbigAViB9M6qelJsdnGqCEAtMc7379H55xOi4tbwQYmMaKNZ44FWKmMG+Y0NOUdkQ==";
+        };
+        _sX9JBM8P = {
+            "id" = "sX9JBM8P";
+            "file" = "expanded_weaponry-1.0.4-1.21.1.jar";
+            "hash" = "sha512-B8jyDsQr3hTMOnIYgaOwG+w5LwcCTkLib/18TtcdGuwdixf3VJ0gCJ0O/cZ1qu1r63cRRzcQStVCjkcOwT08tg==";
+        };
     in {
         "McWo3tPM" = _McWo3tPM;
         "l9fZUOLI" = _l9fZUOLI;
@@ -116,14 +131,18 @@ let
         "aReF9Y8c" = _aReF9Y8c;
         "xxq1UwIk" = _xxq1UwIk;
         "T2OxGigF" = _T2OxGigF;
+        "ecmWhKB8" = _ecmWhKB8;
+        "LxJYmgen" = _LxJYmgen;
+        "sX9JBM8P" = _sX9JBM8P;
         "fabric-1.21" = _qoScs50t;
-        "fabric-1.21.1" = _eFJUMZpA;
+        "fabric-1.21.1" = _sX9JBM8P;
         "fabric-1.21.5" = _yzipvtd1;
         "fabric-1.21.6" = _v01pDhmX;
         "fabric-1.21.7" = _v01pDhmX;
         "fabric-1.21.8" = _v01pDhmX;
-        "fabric-1.21.11" = _91zQqaH6;
+        "fabric-1.21.11" = _LxJYmgen;
         "fabric-26.2" = _T2OxGigF;
+        "fabric-26.3" = _ecmWhKB8;
         "pkg-0.1" = _McWo3tPM;
         "pkg-0.2" = _l9fZUOLI;
         "pkg-0.2.1" = _Klm6s8zq;
@@ -143,7 +162,8 @@ let
         "pkg-1.0.1-26.2" = _aReF9Y8c;
         "pkg-1.0.2-26.2" = _xxq1UwIk;
         "pkg-1.0.3-26.2" = _T2OxGigF;
-        "default" = _T2OxGigF;
+        "pkg-1.0.4" = _sX9JBM8P;
+        "default" = _sX9JBM8P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "expanded-weaponry";

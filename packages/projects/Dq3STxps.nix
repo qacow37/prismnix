@@ -551,6 +551,21 @@ let
             "file" = "createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar";
             "hash" = "sha512-cKCJTeA5PJI1uHXC51fR6jGS5OZvtp2Z0ZEI+GcMOB0t+4XeU5PJ6LzM/lRxNHZcgbmhJhxXI97fHaUHhqxb0w==";
         };
+        _cKj25oLu = {
+            "id" = "cKj25oLu";
+            "file" = "createrailwaysnavigator-0.10.1-beta+mc1.20.1-C6-fabric.jar";
+            "hash" = "sha512-kxSjtdVh7Az7IUHocF7WfsPEwocggehgg9hanWtEf7sc/SZnmxnqCzAr3/uR6wjyg4EY/udRE798xxyu04B0tA==";
+        };
+        _nnup2cL8 = {
+            "id" = "nnup2cL8";
+            "file" = "createrailwaysnavigator-0.10.1-beta+mc1.20.1-C6-forge.jar";
+            "hash" = "sha512-OhM4Y1veXWs57We46cEotf/+6JO61hHUuOv+6SC2DpfWC9HsleJ5joeaGFMgaHOgep91s85FOFCKgEkfNpitAQ==";
+        };
+        _yutkbx5l = {
+            "id" = "yutkbx5l";
+            "file" = "createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar";
+            "hash" = "sha512-qDghliVOuexgwuqs3XUZxxXpJSIsT5ONsOutGGRKHn55iwJgXIGhnT2v8uxcY8Dw0Bg2IALNlI+Q9HwH56Ru5Q==";
+        };
     in {
         "wYOJKdp0" = _wYOJKdp0;
         "iRbw2gtu" = _iRbw2gtu;
@@ -662,14 +677,17 @@ let
         "x0rIINJP" = _x0rIINJP;
         "clWHhbZY" = _clWHhbZY;
         "rlsRwxq3" = _rlsRwxq3;
+        "cKj25oLu" = _cKj25oLu;
+        "nnup2cL8" = _nnup2cL8;
+        "yutkbx5l" = _yutkbx5l;
         "forge-1.18.2" = _6HMbIJXI;
         "forge-1.19.2" = _Fdo0t46K;
-        "forge-1.20.1" = _clWHhbZY;
-        "neoforge-1.20.1" = _clWHhbZY;
-        "neoforge-1.21.1" = _rlsRwxq3;
+        "forge-1.20.1" = _nnup2cL8;
+        "neoforge-1.20.1" = _nnup2cL8;
+        "neoforge-1.21.1" = _yutkbx5l;
         "fabric-1.18.2" = _fi7qmck9;
         "fabric-1.19.2" = _a8Np4pb9;
-        "fabric-1.20.1" = _x0rIINJP;
+        "fabric-1.20.1" = _cKj25oLu;
         "pkg-0.1.0-beta-1.18.2" = _wYOJKdp0;
         "pkg-0.2.0-beta-1.18.2" = _iRbw2gtu;
         "pkg-0.3.0-beta-1.18.2" = _x70Kw5JD;
@@ -742,7 +760,10 @@ let
         "pkg-1.21.1-beta-0.9.1-C6" = _hjpv7klQ;
         "pkg-1.20.1-beta-0.10.0-C6" = _clWHhbZY;
         "pkg-1.21.1-beta-0.10.0-C6" = _rlsRwxq3;
-        "default" = _rlsRwxq3;
+        "pkg-0.10.1-beta+1.20.1-C6-fabric" = _cKj25oLu;
+        "pkg-0.10.1-beta+1.20.1-C6-forge" = _nnup2cL8;
+        "pkg-0.10.1-beta+1.21.1-neoforge" = _yutkbx5l;
+        "default" = _yutkbx5l;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-railways-navigator";
