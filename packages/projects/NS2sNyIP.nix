@@ -296,6 +296,26 @@ let
             "file" = "smooth_animations-1.21.1-1.8.0-fabric.jar";
             "hash" = "sha512-uJ3gJR8i+GrACMq8Jjz8tprMVDLPiZ4XZxYrFF2oXMTnbOQrZAPDECnZYxRCUud5DkeKtdlKSWo7WMfcTxdUUQ==";
         };
+        _oNswl7EH = {
+            "id" = "oNswl7EH";
+            "file" = "smooth_animations-1.20.1-1.8.0-fabric.jar";
+            "hash" = "sha512-PGYcuxU9KPuNyB+8mjDo/XGYNnuE/A+YYximK3j3sgHjGZxyNN8N3DI66Nc1OPM7A7kGlVkEgc0xrs2SYA6czA==";
+        };
+        _Tj68Ejj7 = {
+            "id" = "Tj68Ejj7";
+            "file" = "smooth_animations-1.20.1-1.8.0-forge.jar";
+            "hash" = "sha512-MRLlai1/dv75DFFWwKCtuplrQEwA5Y0Ot9mOBK76147Y5qiExPdGIgfO9O85S9uV34Y/zBdEYRBrrGS8RcGvQA==";
+        };
+        _JMt1sUIX = {
+            "id" = "JMt1sUIX";
+            "file" = "smooth_animations-1.21.1-1.8.1-neoforge.jar";
+            "hash" = "sha512-fGCMsTdLscscPgA5CL3Em5UxmcSGA2B0tEeyB4A+uCmgxj2m/j6cI/ZSrV4WeQW/CDii44ohL9rT/9wnTVWSAQ==";
+        };
+        _ViOxKS0i = {
+            "id" = "ViOxKS0i";
+            "file" = "smooth_animations-1.21.1-1.8.1-fabric.jar";
+            "hash" = "sha512-ROTfgLMJi4bYibXBHPUWaYNKOXXLLrEnYB4vbTVi705d0CxGLkaGl8c6QvM7x17BtqrXwfANjcilP0PCM5Nuyw==";
+        };
     in {
         "NDWldsGc" = _NDWldsGc;
         "TBwdZN0Z" = _TBwdZN0Z;
@@ -356,18 +376,22 @@ let
         "ijQYGM9F" = _ijQYGM9F;
         "AScQ9Je1" = _AScQ9Je1;
         "9PW3ic83" = _9PW3ic83;
-        "neoforge-1.21.1" = _AScQ9Je1;
+        "oNswl7EH" = _oNswl7EH;
+        "Tj68Ejj7" = _Tj68Ejj7;
+        "JMt1sUIX" = _JMt1sUIX;
+        "ViOxKS0i" = _ViOxKS0i;
+        "neoforge-1.21.1" = _JMt1sUIX;
         "neoforge-26.1" = _rzabs4gg;
         "neoforge-26.1.1" = _rzabs4gg;
         "neoforge-26.1.2" = _rzabs4gg;
         "neoforge-26.3" = _ijQYGM9F;
-        "fabric-1.21.1" = _9PW3ic83;
-        "fabric-1.20.1" = _3ps79Qxl;
+        "fabric-1.21.1" = _ViOxKS0i;
+        "fabric-1.20.1" = _oNswl7EH;
         "fabric-26.1" = _rTvIc0Oy;
         "fabric-26.1.1" = _rTvIc0Oy;
         "fabric-26.1.2" = _rTvIc0Oy;
         "fabric-26.3" = _FW1w19gg;
-        "forge-1.20.1" = _suyFdw6R;
+        "forge-1.20.1" = _Tj68Ejj7;
         "pkg-1.21.1-1.0.1" = _NDWldsGc;
         "pkg-1.21.1-1.0.2" = _cjMvMkOk;
         "pkg-1.21.1-1.1.0" = _us4nuKq3;
@@ -397,7 +421,9 @@ let
         "pkg-26.1.2-1.8.0" = _rTvIc0Oy;
         "pkg-26.3-1.8.0" = _ijQYGM9F;
         "pkg-1.21.1-1.8.0" = _9PW3ic83;
-        "default" = _9PW3ic83;
+        "pkg-1.20.1-1.8.0" = _Tj68Ejj7;
+        "pkg-1.21.1-1.8.1" = _ViOxKS0i;
+        "default" = _ViOxKS0i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "singleplayer-jitter-fix";

@@ -76,6 +76,11 @@ let
             "file" = "TAMCobblemonBridge-1.3.2.jar";
             "hash" = "sha512-3Riz6O0HzrNtIx2O0kdiGF8AE+UbUGgZzHqo4cwRcvLf8n54qylr0yc2nnLv43zHSl2P3hJJtrufdLcr7C8F+g==";
         };
+        _GzancByU = {
+            "id" = "GzancByU";
+            "file" = "TAMCobblemonBridge-1.4.0.jar";
+            "hash" = "sha512-UdYnbd1xRwyQZUGf0TrWSONPqBzECFxsyl2kmq1G2wSg2lUxdfvISIZxKXJPfcqjY2mK8Kfwi3ESHzwaz4iwEg==";
+        };
     in {
         "muAJYoMx" = _muAJYoMx;
         "kBlnQTPO" = _kBlnQTPO;
@@ -92,21 +97,23 @@ let
         "m5tShMVe" = _m5tShMVe;
         "owG3sjDW" = _owG3sjDW;
         "ZLbGT6SB" = _ZLbGT6SB;
-        "fabric-1.21.1" = _ZLbGT6SB;
-        "fabric-1.21.2" = _ZLbGT6SB;
-        "fabric-1.21.3" = _ZLbGT6SB;
-        "fabric-1.21.4" = _ZLbGT6SB;
-        "fabric-1.21.5" = _ZLbGT6SB;
-        "fabric-1.21.6" = _ZLbGT6SB;
-        "fabric-1.21.7" = _ZLbGT6SB;
-        "fabric-1.21.8" = _ZLbGT6SB;
-        "fabric-1.21.9" = _ZLbGT6SB;
-        "fabric-1.21.10" = _ZLbGT6SB;
-        "fabric-1.21.11" = _ZLbGT6SB;
-        "fabric-26.1" = _ZLbGT6SB;
-        "fabric-26.1.1" = _ZLbGT6SB;
-        "fabric-26.1.2" = _ZLbGT6SB;
-        "fabric-26.2" = _ZLbGT6SB;
+        "GzancByU" = _GzancByU;
+        "fabric-1.21.1" = _GzancByU;
+        "fabric-1.21.2" = _GzancByU;
+        "fabric-1.21.3" = _GzancByU;
+        "fabric-1.21.4" = _GzancByU;
+        "fabric-1.21.5" = _GzancByU;
+        "fabric-1.21.6" = _GzancByU;
+        "fabric-1.21.7" = _GzancByU;
+        "fabric-1.21.8" = _GzancByU;
+        "fabric-1.21.9" = _GzancByU;
+        "fabric-1.21.10" = _GzancByU;
+        "fabric-1.21.11" = _GzancByU;
+        "fabric-26.1" = _GzancByU;
+        "fabric-26.1.1" = _GzancByU;
+        "fabric-26.1.2" = _GzancByU;
+        "fabric-26.2" = _GzancByU;
+        "fabric-26.3" = _GzancByU;
         "pkg-1.0" = _muAJYoMx;
         "pkg-1.21.1" = _IE1Tif3w;
         "pkg-1.2.3+1.21.1" = _jq5k0o9O;
@@ -115,7 +122,8 @@ let
         "pkg-1.3.0+1.21.1" = _m5tShMVe;
         "pkg-1.3.1+1.21.1" = _owG3sjDW;
         "pkg-1.3.2+1.21.1" = _ZLbGT6SB;
-        "default" = _ZLbGT6SB;
+        "pkg-1.4.0+1.21.1" = _GzancByU;
+        "default" = _GzancByU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tam-cobblemon-bridge";

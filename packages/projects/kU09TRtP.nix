@@ -51,6 +51,11 @@ let
             "file" = "archivist-2.1.jar";
             "hash" = "sha512-jQAC9QL31H+EUo/AnZtWobkKCnVbIthDYEac6aV95QsTDaxJPUM4HF/QMub5MQemBXZDo0dssibMlRaXiEsjzw==";
         };
+        _yY4h6g0f = {
+            "id" = "yY4h6g0f";
+            "file" = "archivist-2.1.1.jar";
+            "hash" = "sha512-GAcYzhCNseAUzlBCi5ANRrWw6PlxT3vKIh/cqhLMjEiyLfSmCtTHGv16emVDrt6tu7IjcRxXcRFPzihxY1nx3Q==";
+        };
     in {
         "cI6lQuXT" = _cI6lQuXT;
         "rpJv6uZl" = _rpJv6uZl;
@@ -62,8 +67,9 @@ let
         "hdLAYa59" = _hdLAYa59;
         "Ih1i1cZ7" = _Ih1i1cZ7;
         "m4B10ueC" = _m4B10ueC;
+        "yY4h6g0f" = _yY4h6g0f;
         "forge-1.20.1" = _hdLAYa59;
-        "neoforge-1.21.1" = _m4B10ueC;
+        "neoforge-1.21.1" = _yY4h6g0f;
         "pkg-0.3.3" = _cI6lQuXT;
         "pkg-0.6.0" = _rpJv6uZl;
         "pkg-0.6.1" = _21ZDfjRq;
@@ -74,7 +80,8 @@ let
         "pkg-1.3" = _hdLAYa59;
         "pkg-2.0" = _Ih1i1cZ7;
         "pkg-2.1" = _m4B10ueC;
-        "default" = _m4B10ueC;
+        "pkg-2.11" = _yY4h6g0f;
+        "default" = _yY4h6g0f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "archivist.jar";

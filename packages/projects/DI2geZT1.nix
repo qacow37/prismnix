@@ -201,6 +201,26 @@ let
             "file" = "stepcrafter-fabric-1.21.1-0.1.11.jar";
             "hash" = "sha512-REZHzX9kqiOzg2Xx/hYfMuge6sxp1wS9jS9tI8b+8iovehxcWm+dZwGquO0u/4DIeJ9UgO+NZRlHzcLzQh9juQ==";
         };
+        _ZE88hb2G = {
+            "id" = "ZE88hb2G";
+            "file" = "stepcrafter-neoforge-26.1.2-1.0.6.jar";
+            "hash" = "sha512-Mup+6kS/Uu2O7WhTkKGGQwmRpPGDqAaMjzE9RBON7kpCWvctHJtyYA9UhuFtX6bjJbghTHDjJ068YTEexOYAng==";
+        };
+        _wel6eC7D = {
+            "id" = "wel6eC7D";
+            "file" = "stepcrafter-fabric-26.1.2-1.0.6.jar";
+            "hash" = "sha512-ts4WKx63xuV9p5G7g9Z00jzG8DTkS4onS4bpkAPMFmzN4aHM2ctJ4zRFruc1fOpE+FGgp9unDh3K0CMSsil5Sw==";
+        };
+        _laiz4ZnH = {
+            "id" = "laiz4ZnH";
+            "file" = "stepcrafter-neoforge-1.21.1-0.1.12.jar";
+            "hash" = "sha512-aYjUtBsRsw/FZBbkCyO+YQCrERk4QbyLpt/CQ3kmuUWxmXvrL2DK3NHkGzRVuYzwkCmvejgPbNVAeLYUXEGD3w==";
+        };
+        _xS143D5v = {
+            "id" = "xS143D5v";
+            "file" = "stepcrafter-fabric-1.21.1-0.1.12.jar";
+            "hash" = "sha512-Qc64ZIbnx1m5Q1cZ2hdh6YCJ74JsN0hgEsY3EY9quz2JxFa5D5jE2K50X4cD7POHeLVwufkfM8wAEXFNQ6+Vkw==";
+        };
     in {
         "DG483GUj" = _DG483GUj;
         "Iwg2LAYE" = _Iwg2LAYE;
@@ -242,10 +262,14 @@ let
         "E6prTb1S" = _E6prTb1S;
         "tphTdW7R" = _tphTdW7R;
         "kfkyz1tK" = _kfkyz1tK;
-        "neoforge-1.21.1" = _tphTdW7R;
-        "neoforge-26.1.2" = _vZCbDgcf;
-        "fabric-1.21.1" = _kfkyz1tK;
-        "fabric-26.1.2" = _E6prTb1S;
+        "ZE88hb2G" = _ZE88hb2G;
+        "wel6eC7D" = _wel6eC7D;
+        "laiz4ZnH" = _laiz4ZnH;
+        "xS143D5v" = _xS143D5v;
+        "neoforge-1.21.1" = _laiz4ZnH;
+        "neoforge-26.1.2" = _ZE88hb2G;
+        "fabric-1.21.1" = _xS143D5v;
+        "fabric-26.1.2" = _wel6eC7D;
         "pkg-1.21.1-0.0.1" = _Iwg2LAYE;
         "pkg-1.21.1-0.0.2" = _VlFN1E7d;
         "pkg-1.21.1-0.1.0" = _JNSyZ1Oz;
@@ -264,8 +288,8 @@ let
         "pkg-26.1.2-1.0.3" = _rZJDc4o4;
         "pkg-1.21.1-0.1.10" = _oJsQmF0R;
         "pkg-26.1.2-1.0.4" = _xWG1O7Gx;
-        "pkg-0.0.0" = _kfkyz1tK;
-        "default" = _kfkyz1tK;
+        "pkg-0.0.0" = _xS143D5v;
+        "default" = _xS143D5v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "step-crafter";

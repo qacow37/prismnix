@@ -1091,6 +1091,71 @@ let
             "file" = "voxy-server-side-fabric.jar";
             "hash" = "sha512-+HOMRMaS9aEEeZ2OCgia9stqusfYthYiUIELVkpcQkFHo8yrAk8q7gzDj2NWdBCne508WmnPez/jaerFbdrzbw==";
         };
+        _bEKvzoMK = {
+            "id" = "bEKvzoMK";
+            "file" = "voxy-server-side-paper.jar";
+            "hash" = "sha512-J5Z+yAnXnGrJPEWjJ5mpqRR9XT+U+C7ldAzRMt727XlQFywzW767OUaDJnIYNQ77cfWVGW4b380BcGRSRbS+0g==";
+        };
+        _fXhtq52H = {
+            "id" = "fXhtq52H";
+            "file" = "voxy-server-side-neoforge.jar";
+            "hash" = "sha512-9ZPaliFPKY7sPa0bhhwJp1tI+BRy5j6OiAzKlxm1B8fqJC034mKnjvvX7/fhO+jFZl57F6n5nQTSyv0deMMu0A==";
+        };
+        _tEPdnN35 = {
+            "id" = "tEPdnN35";
+            "file" = "voxy-server-side-fabric.jar";
+            "hash" = "sha512-rmSmwaD/DrA5ECktNSFDgbC8f+C0hKX2tFFgpZTd4MpzcrJoIA6kgfwDe3XCm5xV1mEtMQeeBr+HJWskpVWiHQ==";
+        };
+        _iVQu59b9 = {
+            "id" = "iVQu59b9";
+            "file" = "voxy-server-side-paper.jar";
+            "hash" = "sha512-ZdowasinbvMxInOCTSSMGnPiqMgQwb6yBbi5M5qmDUEfvY7vlS2URoI9TA097v63lPwsMUDKvqn5R66Iw/U2uw==";
+        };
+        _fHY4WWer = {
+            "id" = "fHY4WWer";
+            "file" = "voxy-server-side-neoforge.jar";
+            "hash" = "sha512-NfqUnl36sX/1nnpzYCcQ0tXyV9Vg3gmUKwoTKO6RK6cOEPqjeTWBh08kars0CbFvwpverg0g0Pm5PGvTihxBwg==";
+        };
+        _PmsPzjdl = {
+            "id" = "PmsPzjdl";
+            "file" = "voxy-server-side-fabric.jar";
+            "hash" = "sha512-b4FHCcvm26mydAfeV9fzKiiik6u6Hs0/iz2ktNvcqudOFlZ/suFn7jfisrbdpT8LmuXBuOZeckkT9vKy4xhjtQ==";
+        };
+        _YhPamMY9 = {
+            "id" = "YhPamMY9";
+            "file" = "voxy-server-side-paper.jar";
+            "hash" = "sha512-HY5AngGl/GIx2Hgf5pzg5tNH6kCHGLzM3BZzFxqQkulOchU3ZLVy6poHP2m71RS7jIzcOkkxmm4sUr39Awcj9g==";
+        };
+        _IzvkzbM5 = {
+            "id" = "IzvkzbM5";
+            "file" = "voxy-server-side-neoforge.jar";
+            "hash" = "sha512-m/YLOQFzZtXG4iA2otqmPQw22mzwiw9xkYyRBDUezPEiYBAndrDF0VXQNn6Ia7hNQwOwbEJhGoINLdZUiqGgWg==";
+        };
+        _HBhl7980 = {
+            "id" = "HBhl7980";
+            "file" = "voxy-server-side-fabric.jar";
+            "hash" = "sha512-cvef1hA9uSR9XdNaIpBG17RyyoWBe5+APDqe6MXi5FVGSxhofklidKXUWSQXJXCuk8pgnJhw8Kh5k2idCcJD9w==";
+        };
+        _JqxeuwqH = {
+            "id" = "JqxeuwqH";
+            "file" = "voxy-server-side-paper.jar";
+            "hash" = "sha512-FA+Sefa8CIFF6AoZaAcc+CPF/l8PulnOO5O711m9HXU/eEHPY4wjGMygkrqjIkYEm7hyzgclwM+N2t41h56sdQ==";
+        };
+        _aWGL0CZL = {
+            "id" = "aWGL0CZL";
+            "file" = "voxy-server-side-neoforge.jar";
+            "hash" = "sha512-TKb3RoirO4dkMUVaARDy4lobLP2kRctUUXdYFRVNC3py9WDYBqX7WxcBGTBEXzN+xYOC/1vresNkbnSgyJ5iRg==";
+        };
+        _4DXCBpAJ = {
+            "id" = "4DXCBpAJ";
+            "file" = "voxy-server-side-sponge.jar";
+            "hash" = "sha512-K7nukQxglU29AXUUwZqkc8PmUH9QoppkhhUSg1CfAurxZTN6VL2mBpz9cmmQMkTSWAkAA4uAPLLhnj3qe5Igcg==";
+        };
+        _ETxYoOtv = {
+            "id" = "ETxYoOtv";
+            "file" = "voxy-server-side-fabric.jar";
+            "hash" = "sha512-AIqI9Pu+BnWKQlIvtCsf8AUVVLDXE7AyNhKUvu0uxvoELymUUrZr1wLd2E4VGaG4sBE/5gYhntCHMzLk6rnYzw==";
+        };
     in {
         "FUA8kyHB" = _FUA8kyHB;
         "ts8V6SaQ" = _ts8V6SaQ;
@@ -1310,45 +1375,58 @@ let
         "ZWUKKILu" = _ZWUKKILu;
         "fZjmmtHr" = _fZjmmtHr;
         "VLGr1UfB" = _VLGr1UfB;
-        "fabric-1.21.11" = _6nmcOBKO;
+        "bEKvzoMK" = _bEKvzoMK;
+        "fXhtq52H" = _fXhtq52H;
+        "tEPdnN35" = _tEPdnN35;
+        "iVQu59b9" = _iVQu59b9;
+        "fHY4WWer" = _fHY4WWer;
+        "PmsPzjdl" = _PmsPzjdl;
+        "YhPamMY9" = _YhPamMY9;
+        "IzvkzbM5" = _IzvkzbM5;
+        "HBhl7980" = _HBhl7980;
+        "JqxeuwqH" = _JqxeuwqH;
+        "aWGL0CZL" = _aWGL0CZL;
+        "4DXCBpAJ" = _4DXCBpAJ;
+        "ETxYoOtv" = _ETxYoOtv;
+        "fabric-1.21.11" = _PmsPzjdl;
         "fabric-26.1" = _dfBKgKOB;
         "fabric-26.1.1" = _dfBKgKOB;
         "fabric-26.1.2" = _dfBKgKOB;
-        "fabric-26.2" = _pqUrg1m8;
-        "fabric-1.21.1" = _KCy02ON3;
+        "fabric-26.2" = _HBhl7980;
+        "fabric-1.21.1" = _tEPdnN35;
         "fabric-1.21.10" = _wiIbT6eK;
-        "fabric-26.3" = _VLGr1UfB;
-        "paper-1.21.11" = _WgzwkXEE;
+        "fabric-26.3" = _ETxYoOtv;
+        "paper-1.21.11" = _iVQu59b9;
         "paper-26.1.2" = _H5oSNMZe;
-        "paper-26.2" = _WoF2yZRE;
-        "paper-1.21.1" = _9cFbAizR;
+        "paper-26.2" = _YhPamMY9;
+        "paper-1.21.1" = _bEKvzoMK;
         "paper-1.21.10" = _nbplhCz3;
-        "paper-26.3" = _eJEdGL97;
-        "purpur-1.21.11" = _WgzwkXEE;
+        "paper-26.3" = _JqxeuwqH;
+        "purpur-1.21.11" = _iVQu59b9;
         "purpur-26.1.2" = _H5oSNMZe;
-        "purpur-26.2" = _WoF2yZRE;
-        "purpur-1.21.1" = _9cFbAizR;
+        "purpur-26.2" = _YhPamMY9;
+        "purpur-1.21.1" = _bEKvzoMK;
         "purpur-1.21.10" = _nbplhCz3;
-        "purpur-26.3" = _eJEdGL97;
-        "folia-1.21.11" = _WgzwkXEE;
+        "purpur-26.3" = _JqxeuwqH;
+        "folia-1.21.11" = _iVQu59b9;
         "folia-26.1.2" = _H5oSNMZe;
-        "folia-26.2" = _WoF2yZRE;
+        "folia-26.2" = _YhPamMY9;
         "folia-1.21.10" = _46YXViYK;
-        "folia-26.3" = _eJEdGL97;
-        "neoforge-1.21.1" = _xu1jF2mx;
+        "folia-26.3" = _JqxeuwqH;
+        "neoforge-1.21.1" = _fXhtq52H;
         "neoforge-1.21.10" = _uyg7keBr;
-        "neoforge-1.21.11" = _r9d16U91;
+        "neoforge-1.21.11" = _fHY4WWer;
         "neoforge-26.1" = _ttW4MaPP;
         "neoforge-26.1.1" = _ttW4MaPP;
         "neoforge-26.1.2" = _hFGlytQq;
-        "neoforge-26.2" = _iFyYsbAu;
-        "neoforge-26.3" = _ZWUKKILu;
+        "neoforge-26.2" = _IzvkzbM5;
+        "neoforge-26.3" = _aWGL0CZL;
         "sponge-1.21.1" = _JwiHuNM0;
         "sponge-1.21.10" = _SY6Sll8d;
         "sponge-1.21.11" = _7M4B9qn9;
         "sponge-26.1.2" = _ciRilw3J;
         "sponge-26.2" = _EmlDdb2j;
-        "sponge-26.3" = _fZjmmtHr;
+        "sponge-26.3" = _4DXCBpAJ;
         "pkg-0.2.1" = _ts8V6SaQ;
         "pkg-0.3.0" = _S1TM384w;
         "pkg-0.2.2" = _BWinpqS8;
@@ -1369,7 +1447,8 @@ let
         "pkg-0.22.0" = _YDxQqrUo;
         "pkg-0.21.1" = _dfBKgKOB;
         "pkg-0.23.0" = _VLGr1UfB;
-        "default" = _VLGr1UfB;
+        "pkg-0.24.0" = _ETxYoOtv;
+        "default" = _ETxYoOtv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voxy-server-side";

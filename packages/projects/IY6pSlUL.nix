@@ -31,6 +31,11 @@ let
             "file" = "arlib-1.0.33.jar";
             "hash" = "sha512-2PGDE1AlCIWGGbjV8kWPeG/4Bm8mfGgnQMoYE60Dr+O8yqCwB88PNoJfeUt3w9IUToPzStFPZst7l+gXDn+Fpw==";
         };
+        _XIUPScbz = {
+            "id" = "XIUPScbz";
+            "file" = "arlib-1.0.38.jar";
+            "hash" = "sha512-ZT113SDogh+lqb47qByxh0zI9VfmfJ3CSrR3H3qErOl/MimTEMWIYEwAIbuX/8YCYhbXshEkihtH8US7CFePKg==";
+        };
     in {
         "NvrzU8Ga" = _NvrzU8Ga;
         "TfxZIy5o" = _TfxZIy5o;
@@ -38,15 +43,17 @@ let
         "tbnZBdgE" = _tbnZBdgE;
         "MDE50wbQ" = _MDE50wbQ;
         "J40YrFd1" = _J40YrFd1;
+        "XIUPScbz" = _XIUPScbz;
         "neoforge-1.21" = _J40YrFd1;
-        "neoforge-1.21.1" = _J40YrFd1;
+        "neoforge-1.21.1" = _XIUPScbz;
         "pkg-1.0.7" = _NvrzU8Ga;
         "pkg-1.0.8" = _TfxZIy5o;
         "pkg-1.0.10" = _YuhESXru;
         "pkg-1.0.16" = _tbnZBdgE;
         "pkg-1.0.24" = _MDE50wbQ;
         "pkg-1.0.33" = _J40YrFd1;
-        "default" = _J40YrFd1;
+        "pkg-1.0.38" = _XIUPScbz;
+        "default" = _XIUPScbz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arlib";

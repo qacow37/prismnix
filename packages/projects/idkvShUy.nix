@@ -191,6 +191,11 @@ let
             "file" = "ExtremeReactors2-1.21.1-2.4.9.jar";
             "hash" = "sha512-S5NNRHl1F5aowmMnUX9qMan4opkCOVCUd2jet7nYx3rBBuBwJOC4gQn2X7sT04so19apAmrkJsC48Tp/0LM96g==";
         };
+        _GddTrpmh = {
+            "id" = "GddTrpmh";
+            "file" = "ExtremeReactors2-1.21.1-2.4.28.jar";
+            "hash" = "sha512-NAhPrDWx0BjGX8lxbcPuvI7ozewcjGWMQzl0ms1nsbRHBmxtKZitv0ABLJwgjPRVDeWMl+TyD8mTEyfWpJGVjw==";
+        };
     in {
         "HnaPALbm" = _HnaPALbm;
         "29cP26iq" = _29cP26iq;
@@ -230,6 +235,7 @@ let
         "5A5jbWkI" = _5A5jbWkI;
         "oURqnxrr" = _oURqnxrr;
         "wABJBBTd" = _wABJBBTd;
+        "GddTrpmh" = _GddTrpmh;
         "forge-1.9.4" = _HnaPALbm;
         "forge-1.10.2" = _29cP26iq;
         "forge-1.11.2" = _q6eZgnW3;
@@ -241,7 +247,7 @@ let
         "forge-1.20" = _rnzB7p2Y;
         "forge-1.20.1" = _5A5jbWkI;
         "neoforge-1.21" = _oURqnxrr;
-        "neoforge-1.21.1" = _wABJBBTd;
+        "neoforge-1.21.1" = _GddTrpmh;
         "pkg-1.9.4-0.4.5.13" = _HnaPALbm;
         "pkg-1.10.2-0.4.5.49" = _29cP26iq;
         "pkg-1.11.2-0.4.5.49" = _q6eZgnW3;
@@ -280,7 +286,8 @@ let
         "pkg-1.20.1-2.0.84" = _5A5jbWkI;
         "pkg-1.21-2.4.5" = _oURqnxrr;
         "pkg-1.21.1-2.4.9" = _wABJBBTd;
-        "default" = _wABJBBTd;
+        "pkg-1.21.1-2.4.28" = _GddTrpmh;
+        "default" = _GddTrpmh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extreme-reactors";

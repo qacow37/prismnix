@@ -136,6 +136,11 @@ let
             "file" = "society_trading-1.2.13-1.21.1.jar";
             "hash" = "sha512-xCgM8aTVAVhukZJdJReWSw2fDNOZQFfi5eEn1fNUboqsn/54n10FpYkuKJceRZFVG+CfJUKbUJd2NacZUFgfHg==";
         };
+        _jh6y5Rya = {
+            "id" = "jh6y5Rya";
+            "file" = "society_trading-2.0.0-1.21.1.jar";
+            "hash" = "sha512-DEckwFIMDThDTFW06zgVe8phcS0e+evwRMk/Z6AFROAPcy8zNB4wpQLHzjYjz6eo9Ro+yoVYZHP5SVPskMTyBQ==";
+        };
     in {
         "m8I1OauC" = _m8I1OauC;
         "RYyCVglj" = _RYyCVglj;
@@ -164,8 +169,9 @@ let
         "3Gf6gyTx" = _3Gf6gyTx;
         "HU3fexng" = _HU3fexng;
         "OBvft37I" = _OBvft37I;
+        "jh6y5Rya" = _jh6y5Rya;
         "forge-1.20.1" = _BOAcS2QW;
-        "neoforge-1.21.1" = _OBvft37I;
+        "neoforge-1.21.1" = _jh6y5Rya;
         "pkg-0.4" = _m8I1OauC;
         "pkg-0.5" = _RYyCVglj;
         "pkg-0.7" = _OoPJP5ko;
@@ -193,7 +199,8 @@ let
         "pkg-1.2.11-1.21.1" = _3Gf6gyTx;
         "pkg-1.2.12-1.21.1" = _HU3fexng;
         "pkg-1.2.13-1.21.1" = _OBvft37I;
-        "default" = _OBvft37I;
+        "pkg-2.0.0-1.21.1" = _jh6y5Rya;
+        "default" = _jh6y5Rya;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "society-trading";

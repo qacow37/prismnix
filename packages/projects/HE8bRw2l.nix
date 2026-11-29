@@ -31,6 +31,11 @@ let
             "file" = "NewLogin-4.0.2.jar";
             "hash" = "sha512-WwyLKdp3K4W9x4Td2F4fgquRno4ixgkIG/YK7JSyV7sgqZmygYHsruVPKGMWcADEI9D3DRP2z2OBgkMsrborUQ==";
         };
+        _NnKewKtR = {
+            "id" = "NnKewKtR";
+            "file" = "NewLogin-4.1.0.jar";
+            "hash" = "sha512-VGjjt4/pX2pUmY+npORmCj+ABGHgkpzIRDhoqTesfEs32O5YZj8Z02CctBqjCFog3/he4jOW1QxojT93Ib16RA==";
+        };
     in {
         "BiHUQFpd" = _BiHUQFpd;
         "LkEbVvj4" = _LkEbVvj4;
@@ -38,6 +43,7 @@ let
         "IoIw5Krq" = _IoIw5Krq;
         "8HoHvWlB" = _8HoHvWlB;
         "lqOk72SG" = _lqOk72SG;
+        "NnKewKtR" = _NnKewKtR;
         "paper-1.13" = _BiHUQFpd;
         "paper-1.13.1" = _BiHUQFpd;
         "paper-1.13.2" = _BiHUQFpd;
@@ -54,13 +60,15 @@ let
         "paper-1.21.9" = _lqOk72SG;
         "paper-1.21.10" = _lqOk72SG;
         "paper-1.21.11" = _lqOk72SG;
+        "paper-26.3" = _NnKewKtR;
         "pkg-1.0-SNAPSHOT" = _BiHUQFpd;
         "pkg-2.0" = _LkEbVvj4;
         "pkg-3.0" = _Vxkgl4Cb;
         "pkg-4.0" = _IoIw5Krq;
         "pkg-4.0.1" = _8HoHvWlB;
         "pkg-4.0.2" = _lqOk72SG;
-        "default" = _lqOk72SG;
+        "pkg-4.1.0" = _NnKewKtR;
+        "default" = _NnKewKtR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "newlogin";

@@ -1756,6 +1756,31 @@ let
             "file" = "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar";
             "hash" = "sha512-XNjmexWA/SopxDA0NLGo/zsqx04n8Y68bts2KxxmC2nPCBJpuCBGx0HEKDH/3+78+yPqVYDfyEX722Ceg/k11A==";
         };
+        _6ReWHHMp = {
+            "id" = "6ReWHHMp";
+            "file" = "Oh-The-Biomes-Weve-Gone-Fabric-4.4.3.jar";
+            "hash" = "sha512-fz3bu9j4Hrt9ImNw+susNy7KtSL40LYd28v7CSq2S4T/GDrKkENWtDR3UizSpb6YluU5DFBsYuYAF8tNVJ2UvQ==";
+        };
+        _xtBl6vqh = {
+            "id" = "xtBl6vqh";
+            "file" = "Oh-The-Biomes-Weve-Gone-Forge-4.4.3.jar";
+            "hash" = "sha512-zCXA0We6Cti7mROPvooHb9AB6uLUq7SkpsuV6vnINj76UlasOpEOSrIGhwKnxDDsziKi08AZ/+opsaZLlvhQQg==";
+        };
+        _ltxHda4o = {
+            "id" = "ltxHda4o";
+            "file" = "Oh-The-Biomes-Weve-Gone-NeoForge-4.4.3.jar";
+            "hash" = "sha512-7FM5Z6iUwDjQQzh8Evj9OTRB1b8NtWbqcZ+db90Sq6iS5LI6cTzw4jtYDnbfSdJHUMZs6V0GPoybIBqFDL5nDA==";
+        };
+        _2NxjHBJs = {
+            "id" = "2NxjHBJs";
+            "file" = "Oh-The-Biomes-Weve-Gone-Fabric-1.8.3.jar";
+            "hash" = "sha512-VwxMseVGPeyCezpjFvNy8QFCLaH21tb1P3PqGkeYKP5hQbw6iEy2GukuJO85ySwwB8mYZDmdfHiaxP/VcSaItA==";
+        };
+        _XVIwgA4K = {
+            "id" = "XVIwgA4K";
+            "file" = "Oh-The-Biomes-Weve-Gone-Forge-1.8.3.jar";
+            "hash" = "sha512-l15uFwE4r7gFjejMxNI33Dkid5oNXSbYSdqNZHDv8MeQPvZzc+6uYxwV3uSsvPacSevrUikb5sTecQ32FBmlzg==";
+        };
     in {
         "GOMHoIEb" = _GOMHoIEb;
         "dor3hOko" = _dor3hOko;
@@ -2108,30 +2133,35 @@ let
         "in28sun8" = _in28sun8;
         "Ib0krJI2" = _Ib0krJI2;
         "NRxM0osj" = _NRxM0osj;
-        "fabric-1.20.1" = _mBINzdSD;
+        "6ReWHHMp" = _6ReWHHMp;
+        "xtBl6vqh" = _xtBl6vqh;
+        "ltxHda4o" = _ltxHda4o;
+        "2NxjHBJs" = _2NxjHBJs;
+        "XVIwgA4K" = _XVIwgA4K;
+        "fabric-1.20.1" = _2NxjHBJs;
         "fabric-1.21.1" = _in28sun8;
         "fabric-1.21.4" = _NCZAogvP;
         "fabric-1.21.8" = _A0DMLFFg;
         "fabric-1.21.10" = _wpFIFApW;
-        "fabric-1.21.11" = _LZ6VJTpi;
-        "quilt-1.20.1" = _mBINzdSD;
+        "fabric-1.21.11" = _6ReWHHMp;
+        "quilt-1.20.1" = _2NxjHBJs;
         "quilt-1.21.1" = _in28sun8;
         "quilt-1.21.4" = _NCZAogvP;
         "quilt-1.21.8" = _A0DMLFFg;
         "quilt-1.21.10" = _wpFIFApW;
-        "quilt-1.21.11" = _LZ6VJTpi;
-        "forge-1.20.1" = _rZKvDbdo;
+        "quilt-1.21.11" = _6ReWHHMp;
+        "forge-1.20.1" = _XVIwgA4K;
         "forge-1.21.1" = _Ib0krJI2;
         "forge-1.21.4" = _sgY3p3PH;
         "forge-1.21.8" = _hJOgEaAf;
         "forge-1.21.10" = _jZTihPGp;
-        "forge-1.21.11" = _sOuwECIi;
+        "forge-1.21.11" = _xtBl6vqh;
         "neoforge-1.20.1" = _qj6FvHC7;
         "neoforge-1.21.1" = _NRxM0osj;
         "neoforge-1.21.4" = _zHGiZEVy;
         "neoforge-1.21.8" = _HdcvE7ki;
         "neoforge-1.21.10" = _xEbxZQh1;
-        "neoforge-1.21.11" = _a8TjBm63;
+        "neoforge-1.21.11" = _ltxHda4o;
         "pkg-1.0.0-Beta-Fabric" = _GOMHoIEb;
         "pkg-1.0.0-Beta-Forge" = _dor3hOko;
         "pkg-1.0.1-Beta-Fabric" = _G5c7B5B8;
@@ -2483,7 +2513,12 @@ let
         "pkg-2.6.4-Fabric" = _in28sun8;
         "pkg-2.6.4-Forge" = _Ib0krJI2;
         "pkg-2.6.4-NeoForge" = _NRxM0osj;
-        "default" = _NRxM0osj;
+        "pkg-4.4.3-Fabric" = _6ReWHHMp;
+        "pkg-4.4.3-Forge" = _xtBl6vqh;
+        "pkg-4.4.3-NeoForge" = _ltxHda4o;
+        "pkg-1.8.3-Fabric" = _2NxjHBJs;
+        "pkg-1.8.3-Forge" = _XVIwgA4K;
+        "default" = _XVIwgA4K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oh-the-biomes-weve-gone";

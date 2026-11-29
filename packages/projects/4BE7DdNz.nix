@@ -66,6 +66,21 @@ let
             "file" = "reclaimed_rocks-0.6-1.20.1.jar";
             "hash" = "sha512-EnC6NgCn6N3nqSZtAzHPDPdQXw0FaCMiyM/M6OTMzcVjCXQtAgdlNQozpACLvhcaxSFrwx0dcf5YMCGIzf965Q==";
         };
+        _HPrrXSlK = {
+            "id" = "HPrrXSlK";
+            "file" = "reclaimed_rocks-0.7-1.21.1.jar";
+            "hash" = "sha512-Fv8QIjXmSGCVGqJaCcavlPN9hmMfsACO/GcMjBlbl291UUDe5+V9ZvmvQQ84WR+XGCW3f3AsasP7hiYdyPGrcA==";
+        };
+        _Dap5KI0y = {
+            "id" = "Dap5KI0y";
+            "file" = "reclaimed_rocks-0.7-1.21.1.jar";
+            "hash" = "sha512-6cZJrLjPlyZwTk8aHU2JIv+37agyG23Du4WPhx+q4uKxWkjqeRPwyVgXJpuIpKUAZKMjSMjB4BjF+I6WxXXXIg==";
+        };
+        _GErHZWZt = {
+            "id" = "GErHZWZt";
+            "file" = "reclaimed_rocks-0.7-1.20.1.jar";
+            "hash" = "sha512-ix0h5GYPZ/PaP9F4cJBXFcysdRVDG7HUidLjD06BHTm9vyPsidqfUd8PSc3psa4j1jDD/39HFMP3C405Y222DQ==";
+        };
     in {
         "QKHn0E62" = _QKHn0E62;
         "uaS0O4BX" = _uaS0O4BX;
@@ -80,9 +95,14 @@ let
         "Zr1Owye1" = _Zr1Owye1;
         "JP7aWvv5" = _JP7aWvv5;
         "H042LZxE" = _H042LZxE;
-        "forge-1.20.1" = _H042LZxE;
+        "HPrrXSlK" = _HPrrXSlK;
+        "Dap5KI0y" = _Dap5KI0y;
+        "GErHZWZt" = _GErHZWZt;
+        "forge-1.20.1" = _GErHZWZt;
         "forge-1.20" = _JP7aWvv5;
         "forge-1.19.4" = _Zr1Owye1;
+        "fabric-1.21.1" = _HPrrXSlK;
+        "neoforge-1.21.1" = _Dap5KI0y;
         "pkg-0.1-1.20.1" = _QKHn0E62;
         "pkg-0.2-1.20.1" = _uaS0O4BX;
         "pkg-0.3-1.20.1" = _cEIWv50s;
@@ -96,7 +116,9 @@ let
         "pkg-0.6-1.19.4" = _Zr1Owye1;
         "pkg-0.6-1.20" = _JP7aWvv5;
         "pkg-0.6-1.20.1" = _H042LZxE;
-        "default" = _H042LZxE;
+        "pkg-0.7-1.21.1" = _Dap5KI0y;
+        "pkg-0.7-1.20.1" = _GErHZWZt;
+        "default" = _GErHZWZt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-reclaimed-rocks";

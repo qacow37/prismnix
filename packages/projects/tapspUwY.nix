@@ -181,6 +181,16 @@ let
             "file" = "astral_travel-1.1.4.jar";
             "hash" = "sha512-rF0ErWUC5wgRFbaSfxwAGPY/bpka7XwiyEaHBs2nqHFbHruTyBOLOtV/y1qZDctBziDjOgYIMrEKLY4bNAy6mQ==";
         };
+        _f21ptYxR = {
+            "id" = "f21ptYxR";
+            "file" = "astral travel 1.1.5.zip";
+            "hash" = "sha512-quZVkjBeEcuBGxgBv/RFw7Wkam5omjmxlsbFK9fR6vSI2SXlIVi4yqqpMWvYAYvQPmvmXq/z6mQufT2x5TL2gA==";
+        };
+        _iXqJ2KT7 = {
+            "id" = "iXqJ2KT7";
+            "file" = "astral_travel-1.1.5.jar";
+            "hash" = "sha512-/sJBpyTl4rfbRMGmtptYGoPQAYAwuXFZS22ISTyK3tUvEq6Kec7Rzz5cbb2oGz7Qih3LIBSg97pvwIRsgWyrGQ==";
+        };
     in {
         "igopuh39" = _igopuh39;
         "fGYyi1ut" = _fGYyi1ut;
@@ -218,18 +228,20 @@ let
         "A2T1EpiP" = _A2T1EpiP;
         "ZCvZRwVl" = _ZCvZRwVl;
         "KJQVxiAH" = _KJQVxiAH;
+        "f21ptYxR" = _f21ptYxR;
+        "iXqJ2KT7" = _iXqJ2KT7;
         "datapack-1.21.11" = _Y3Gte3h3;
         "datapack-26.1" = _Y3Gte3h3;
         "datapack-26.1.1" = _Y3Gte3h3;
         "datapack-26.1.2" = _Y3Gte3h3;
         "datapack-26.2" = _Y3Gte3h3;
-        "datapack-26.3" = _ZCvZRwVl;
+        "datapack-26.3" = _f21ptYxR;
         "fabric-1.21.11" = _ZNDswZyk;
         "fabric-26.1" = _ZNDswZyk;
         "fabric-26.1.1" = _ZNDswZyk;
         "fabric-26.1.2" = _ZNDswZyk;
         "fabric-26.2" = _ZNDswZyk;
-        "fabric-26.3" = _KJQVxiAH;
+        "fabric-26.3" = _iXqJ2KT7;
         "quilt-1.21.11" = _ZNDswZyk;
         "quilt-26.1" = _ZNDswZyk;
         "quilt-26.1.1" = _ZNDswZyk;
@@ -272,7 +284,9 @@ let
         "pkg-1.1.3+mod" = _A2T1EpiP;
         "pkg-1.1.4" = _ZCvZRwVl;
         "pkg-1.1.4+mod" = _KJQVxiAH;
-        "default" = _KJQVxiAH;
+        "pkg-1.1.5" = _f21ptYxR;
+        "pkg-1.1.5+mod" = _iXqJ2KT7;
+        "default" = _iXqJ2KT7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "astral_travel";

@@ -216,6 +216,16 @@ let
             "file" = "taa-1.4.6+1.21.1.jar";
             "hash" = "sha512-0/P9BMIZZf6erqkWw1vQ3V1wwAxEI1FmxDl8Nz/bZ8AGeoBCZCXFwB4XXD5SDBjjrkTn1uJBjtv4v2KgyCQLjg==";
         };
+        _fLm8kFSM = {
+            "id" = "fLm8kFSM";
+            "file" = "taa-1.4.7+1.20.1.jar";
+            "hash" = "sha512-v9S68L9rRKefZgzaxU4X7m3kLRU7Yxrd6PcjPldA44gUFpO1uJNXuA/4XFnhr3Bd0OIrzTIUnerjSntpFV/+Jw==";
+        };
+        _6x2P1A4V = {
+            "id" = "6x2P1A4V";
+            "file" = "taa-1.4.7+1.21.1.jar";
+            "hash" = "sha512-P5lsOTKv8betRwW6HmV84MqVzNFdsqml1z18PmPhhgPmsN89lvdJNhtJyDZb2BBv/58xZOemPLhvyK7lxPrM4g==";
+        };
     in {
         "iMbd6mvh" = _iMbd6mvh;
         "oT2hkhNu" = _oT2hkhNu;
@@ -260,8 +270,10 @@ let
         "9Cif2pyZ" = _9Cif2pyZ;
         "MkEWH2cB" = _MkEWH2cB;
         "fdbXwgRS" = _fdbXwgRS;
-        "forge-1.20.1" = _MkEWH2cB;
-        "neoforge-1.21.1" = _fdbXwgRS;
+        "fLm8kFSM" = _fLm8kFSM;
+        "6x2P1A4V" = _6x2P1A4V;
+        "forge-1.20.1" = _fLm8kFSM;
+        "neoforge-1.21.1" = _6x2P1A4V;
         "pkg-1.0.7" = _iMbd6mvh;
         "pkg-1.0.8" = _oT2hkhNu;
         "pkg-1.0.9" = _VCThjO0N;
@@ -304,7 +316,9 @@ let
         "pkg-1.4.4+1.21.1" = _9Cif2pyZ;
         "pkg-1.4.6+1.20.1" = _MkEWH2cB;
         "pkg-1.4.6+1.21.1" = _fdbXwgRS;
-        "default" = _fdbXwgRS;
+        "pkg-1.4.7+1.20.1" = _fLm8kFSM;
+        "pkg-1.4.7+1.21.1" = _6x2P1A4V;
+        "default" = _6x2P1A4V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "taczattributeadd";

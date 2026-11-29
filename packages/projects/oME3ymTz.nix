@@ -71,6 +71,11 @@ let
             "file" = "playabledragons-1.21.1-3.3.0.jar";
             "hash" = "sha512-QMkmSS8bHgdZJBuCQoPa2yQzLp1SO9gK3KuXvQ8RfO1Mbj9sTv/98FFexFhy6ug6xAVcZAdZrJSbYvH2hcrdcg==";
         };
+        _IxKIvlF9 = {
+            "id" = "IxKIvlF9";
+            "file" = "playabledragons-1.21.1-3.5.1.jar";
+            "hash" = "sha512-feldcUaD166dv7McFRDUMwqdiypOadpDTdHpjrBdXawj8dyDZqbaOJNI0AvMWGMqhwVtHoVG2tvmaJsrBIl7qA==";
+        };
     in {
         "OPVLX7cV" = _OPVLX7cV;
         "SJ9G4jVS" = _SJ9G4jVS;
@@ -86,13 +91,14 @@ let
         "kISpSedS" = _kISpSedS;
         "zwl5g8ro" = _zwl5g8ro;
         "sWGBklYs" = _sWGBklYs;
+        "IxKIvlF9" = _IxKIvlF9;
         "forge-1.20.1" = _zwl5g8ro;
         "forge-1.20.6" = _zwl5g8ro;
         "forge-1.20.5" = _zwl5g8ro;
         "forge-1.20.4" = _zwl5g8ro;
         "forge-1.20.3" = _zwl5g8ro;
         "forge-1.20.2" = _zwl5g8ro;
-        "neoforge-1.21.1" = _sWGBklYs;
+        "neoforge-1.21.1" = _IxKIvlF9;
         "pkg-0.7.1" = _OPVLX7cV;
         "pkg-0.7.3" = _SJ9G4jVS;
         "pkg-0.11.0" = _pKRi6WQE;
@@ -105,7 +111,8 @@ let
         "pkg-3.0.0" = _I0HnyFmF;
         "pkg-3.1.0" = _kISpSedS;
         "pkg-3.3.0" = _sWGBklYs;
-        "default" = _sWGBklYs;
+        "pkg-3.5.1" = _IxKIvlF9;
+        "default" = _IxKIvlF9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bodplayabledragons";

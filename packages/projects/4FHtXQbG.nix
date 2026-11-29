@@ -86,6 +86,11 @@ let
             "file" = "biggerenderchest-1.20.1-0.1.1+mc1.20.1.jar";
             "hash" = "sha512-ADiSCOHiFklMibAKmztRkUch/daB3Vigx9qKK0m7G6brGOYNS3PEpUQhhGMC0rE1xbZ4XdbdvOUbXA3iMpMWxA==";
         };
+        _evz486V8 = {
+            "id" = "evz486V8";
+            "file" = "biggerenderchest-1.21-0.1.1+mc1.21.jar";
+            "hash" = "sha512-ZAUG49hvDA7clfOHiFj5LrHoNe1kUXoiC7VfgOpWd0rzynfcful/2awBZZxRfUk3L/u4sKcWT8QwxiZR58azaQ==";
+        };
     in {
         "HisEB7Sr" = _HisEB7Sr;
         "pSrsoA1f" = _pSrsoA1f;
@@ -104,6 +109,7 @@ let
         "oiqyDnEl" = _oiqyDnEl;
         "qqZrjTnO" = _qqZrjTnO;
         "u6OWjJhg" = _u6OWjJhg;
+        "evz486V8" = _evz486V8;
         "fabric-1.21.1" = _SSDWHiip;
         "fabric-1.21.2" = _SSDWHiip;
         "fabric-1.21.3" = _SSDWHiip;
@@ -143,6 +149,7 @@ let
         "fabric-1.16.5" = _WtmiZgKn;
         "fabric-26.2" = _NWkDpIsj;
         "fabric-26.3" = _DfNqOIoc;
+        "fabric-1.21" = _evz486V8;
         "pkg-1.0.0" = _WtmiZgKn;
         "pkg-0.1.0+mc26.2" = _ySlzdWo1;
         "pkg-0.1.0+mc26.3" = _x3a5paes;
@@ -153,7 +160,8 @@ let
         "pkg-0.1.1+mc1.20.6" = _oiqyDnEl;
         "pkg-0.1.1+mc1.20.4" = _qqZrjTnO;
         "pkg-0.1.1+mc1.20.1" = _u6OWjJhg;
-        "default" = _u6OWjJhg;
+        "pkg-0.1.1+mc1.21" = _evz486V8;
+        "default" = _evz486V8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bigger-ender-chest";

@@ -116,6 +116,11 @@ let
             "file" = "True_POWER_of_Maid-1.21.1-1.2.5-hotfix3.jar";
             "hash" = "sha512-YQRYxVFW48wVh67A+q26zol20faD1SzmxmFI74Z9VUGZ3vrtrBJNK3eS/2chmth4v1x0/W/PYi+wdYVjYPV/kw==";
         };
+        _2P4fX6Gg = {
+            "id" = "2P4fX6Gg";
+            "file" = "True_POWER_of_Maid-1.21.1-1.2.6.jar";
+            "hash" = "sha512-mw9Pp9164LgT4ISmIbKTH5In3I27CBnY7g9eUfAG9e2zbkXBvyrxk/P/0feAW5s2IDA4I+bz/HqvNi52kxyryA==";
+        };
     in {
         "Y7lc2Q9g" = _Y7lc2Q9g;
         "HVAochvT" = _HVAochvT;
@@ -140,8 +145,9 @@ let
         "cTFueCZl" = _cTFueCZl;
         "QeeAkVs8" = _QeeAkVs8;
         "jcDjhVtS" = _jcDjhVtS;
+        "2P4fX6Gg" = _2P4fX6Gg;
         "forge-1.20.1" = _kMRN31gy;
-        "neoforge-1.21.1" = _jcDjhVtS;
+        "neoforge-1.21.1" = _2P4fX6Gg;
         "pkg-1.0.0" = _Y7lc2Q9g;
         "pkg-1.0.2" = _HVAochvT;
         "pkg-1.0.3" = _H4SzDF1e;
@@ -163,7 +169,8 @@ let
         "pkg-1.2.5-hotfix1" = _cTFueCZl;
         "pkg-1.2.5-hotfix2" = _QeeAkVs8;
         "pkg-1.2.5-hotfix3" = _jcDjhVtS;
-        "default" = _jcDjhVtS;
+        "pkg-1.2.6" = _2P4fX6Gg;
+        "default" = _2P4fX6Gg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "true-power-of-maid";

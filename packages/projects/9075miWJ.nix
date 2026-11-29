@@ -101,6 +101,11 @@ let
             "file" = "theerror-3.0.1-Port-neoforge-1.21.1.jar";
             "hash" = "sha512-/U3czd/fVjx9RCrO2PtpsEsm+j/XoZjSiR/XJ4XJqYHDWA4ER4jJHjTmlNSoWU5w2/5oGDlJot2PM15o2yzRHA==";
         };
+        _DN0baot2 = {
+            "id" = "DN0baot2";
+            "file" = "theerror-3.0.1-fabric-1.20.1.jar";
+            "hash" = "sha512-VlMM0uQ47AK1YzU+tsHirAgFDt1t8H1TJStgIBLYtJROd3qaEMz3lQG4BD+ywlWdli8IQ68LpUMYXc15/neqFg==";
+        };
     in {
         "gNy7z8SV" = _gNy7z8SV;
         "A2YHfaBH" = _A2YHfaBH;
@@ -122,9 +127,11 @@ let
         "Taq1VOz4" = _Taq1VOz4;
         "5wkcXAt9" = _5wkcXAt9;
         "JWsbP7LC" = _JWsbP7LC;
+        "DN0baot2" = _DN0baot2;
         "forge-1.20.1" = _5wkcXAt9;
         "neoforge-1.21.8" = _pwODaSm3;
         "neoforge-1.21.1" = _JWsbP7LC;
+        "fabric-1.20.1" = _DN0baot2;
         "pkg-1.0.0" = _gNy7z8SV;
         "pkg-2.0.0" = _A2YHfaBH;
         "pkg-2.0" = _fF998vlr;
@@ -141,9 +148,9 @@ let
         "pkg-2.7.1" = _EU4St3Lw;
         "pkg-3.0" = _4QBf0Vcd;
         "pkg-3.0-Port" = _Taq1VOz4;
-        "pkg-3.0.1" = _5wkcXAt9;
+        "pkg-3.0.1" = _DN0baot2;
         "pkg-3.0.1-Port" = _JWsbP7LC;
-        "default" = _JWsbP7LC;
+        "default" = _DN0baot2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-error-(horror)";

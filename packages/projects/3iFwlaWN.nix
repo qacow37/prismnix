@@ -606,6 +606,11 @@ let
             "file" = "smooththirdpersoncamera-mc26.4-pre-1-fabric-2.0.0.jar";
             "hash" = "sha512-Iv2v/d8iSDp2V1I4MWD8BYpXif1WXQnUthXBreFDZjH5Q3AXi5LUI6N/up/GOYcAI2xnHul5uMT/nlVWIBf++g==";
         };
+        _dGnwYo2I = {
+            "id" = "dGnwYo2I";
+            "file" = "smooththirdpersoncamera-mc26.4-pre-2-fabric-2.0.0.jar";
+            "hash" = "sha512-gMsVsTsNNqanikTj4brTAkBFqQQ12QvUsuMz94M4EvwIDuoSYQreRmn87/NjHazOaLS9FQ6EOe+m61n56t611w==";
+        };
     in {
         "k3714PG1" = _k3714PG1;
         "opDiu7JB" = _opDiu7JB;
@@ -728,6 +733,7 @@ let
         "YGZHXGfL" = _YGZHXGfL;
         "9ZXtqrHQ" = _9ZXtqrHQ;
         "BZ5ZgrTw" = _BZ5ZgrTw;
+        "dGnwYo2I" = _dGnwYo2I;
         "fabric-1.19.4" = _max4Sp0A;
         "fabric-1.20" = _Y71D0hug;
         "fabric-1.20.1" = _Y71D0hug;
@@ -791,6 +797,7 @@ let
         "fabric-26.4-snapshot-9" = _YGZHXGfL;
         "fabric-26.4-snapshot-10" = _9ZXtqrHQ;
         "fabric-26.4-pre-1" = _BZ5ZgrTw;
+        "fabric-26.4-pre-2" = _dGnwYo2I;
         "forge-1.21.1" = _TWbaDZqq;
         "forge-1.21.3" = _opDiu7JB;
         "forge-1.21.4" = _opDiu7JB;
@@ -928,7 +935,8 @@ let
         "pkg-26.11.18-mc26.4-snapshot-9" = _YGZHXGfL;
         "pkg-26.11.18-mc26.4-snapshot-10" = _9ZXtqrHQ;
         "pkg-26.11.25-mc26.4-pre-1" = _BZ5ZgrTw;
-        "default" = _BZ5ZgrTw;
+        "pkg-26.11.28-mc26.4-pre-2" = _dGnwYo2I;
+        "default" = _dGnwYo2I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-third-person-camera";

@@ -206,6 +206,11 @@ let
             "file" = "CoordinateOffset-Paper-6.2.0.jar";
             "hash" = "sha512-7cdjm+4oJ/vbydiim0xdtwiwFfQY3VOWkmu4WGysyTY1BruJno1jcDXEJVNLQIjs8GykDKM6hBMxz1lgQZcIyQ==";
         };
+        _HdZhcDJs = {
+            "id" = "HdZhcDJs";
+            "file" = "CoordinateOffset-Paper-6.2.1.jar";
+            "hash" = "sha512-2kew8OgicFc1bwVXHbFK3CM2CRER4OLmsPt/1V8JqXWYTqOboqiIZz/FkCL3RgbO4HP9c/Kuqi3c4vTNAUrfOA==";
+        };
     in {
         "txdBDZBI" = _txdBDZBI;
         "ihnWwDZn" = _ihnWwDZn;
@@ -248,6 +253,7 @@ let
         "fX5eKDAd" = _fX5eKDAd;
         "euyhHhpQ" = _euyhHhpQ;
         "J7rFzjql" = _J7rFzjql;
+        "HdZhcDJs" = _HdZhcDJs;
         "bukkit-1.20.1" = _yNGuSYTR;
         "bukkit-1.19.4" = _yNGuSYTR;
         "bukkit-1.20" = _yNGuSYTR;
@@ -305,9 +311,9 @@ let
         "paper-1.21.11" = _euyhHhpQ;
         "paper-26.1" = _euyhHhpQ;
         "paper-26.1.1" = _euyhHhpQ;
-        "paper-26.1.2" = _J7rFzjql;
-        "paper-26.2" = _J7rFzjql;
-        "paper-26.3" = _J7rFzjql;
+        "paper-26.1.2" = _HdZhcDJs;
+        "paper-26.2" = _HdZhcDJs;
+        "paper-26.3" = _HdZhcDJs;
         "spigot-1.20.1" = _yNGuSYTR;
         "spigot-1.19.4" = _yNGuSYTR;
         "spigot-1.20" = _yNGuSYTR;
@@ -365,9 +371,9 @@ let
         "purpur-1.21.11" = _euyhHhpQ;
         "purpur-26.1" = _euyhHhpQ;
         "purpur-26.1.1" = _euyhHhpQ;
-        "purpur-26.1.2" = _J7rFzjql;
-        "purpur-26.2" = _J7rFzjql;
-        "purpur-26.3" = _J7rFzjql;
+        "purpur-26.1.2" = _HdZhcDJs;
+        "purpur-26.2" = _HdZhcDJs;
+        "purpur-26.3" = _HdZhcDJs;
         "pkg-v2.0.0" = _txdBDZBI;
         "pkg-v2.1.0" = _ihnWwDZn;
         "pkg-v2.1.1" = _ApzYnUwb;
@@ -409,7 +415,8 @@ let
         "pkg-6.1.6" = _fX5eKDAd;
         "pkg-6.1.7" = _euyhHhpQ;
         "pkg-6.2.0" = _J7rFzjql;
-        "default" = _J7rFzjql;
+        "pkg-6.2.1" = _HdZhcDJs;
+        "default" = _HdZhcDJs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coordinateoffset";

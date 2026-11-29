@@ -16,16 +16,27 @@ let
             "file" = "DeadSun-1.3.0-universal.jar";
             "hash" = "sha512-OCD8ZioeXV0en6nH14qWI9CGgUCJ+2KomrRpiCQshm/978h+/+V9WoVMWypdVK40IvU57UC2r9gQou+UOtVk+g==";
         };
+        _UrDNcWgK = {
+            "id" = "UrDNcWgK";
+            "file" = "DeadSun-1.4.0-universal.jar";
+            "hash" = "sha512-VH82qZQI4SeII4c9aFVnCLLaJqw/LrmIlgt1cO6otTJIhVcjiDcdTEZOi0M5rAsGhu+Kroon381o0dGpju7voQ==";
+        };
     in {
         "cycaZlJp" = _cycaZlJp;
         "OIHr8Vgv" = _OIHr8Vgv;
         "X5FSQFPg" = _X5FSQFPg;
-        "fabric-26.2" = _X5FSQFPg;
-        "neoforge-26.2" = _X5FSQFPg;
+        "UrDNcWgK" = _UrDNcWgK;
+        "fabric-26.2" = _UrDNcWgK;
+        "fabric-26.3" = _UrDNcWgK;
+        "fabric-26.1.2" = _UrDNcWgK;
+        "neoforge-26.2" = _UrDNcWgK;
+        "neoforge-26.3" = _UrDNcWgK;
+        "neoforge-26.1.2" = _UrDNcWgK;
         "pkg-1.1.0" = _cycaZlJp;
         "pkg-1.2.0" = _OIHr8Vgv;
         "pkg-1.3.0" = _X5FSQFPg;
-        "default" = _X5FSQFPg;
+        "pkg-1.4.0" = _UrDNcWgK;
+        "default" = _UrDNcWgK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dead-sun-zombie-apocalypse";

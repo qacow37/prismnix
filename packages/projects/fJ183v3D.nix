@@ -96,6 +96,11 @@ let
             "file" = "SSRD-1.8.8-1.21.1.jar";
             "hash" = "sha512-0faP3h+NEEXdf9eRqYO5v9kqrpp7QnwtzVXDH7914zGZyb6W8CHU7ZcULE5CZycHVy+tTsiSBiTsol1FuAQRwA==";
         };
+        _jwAbL8a9 = {
+            "id" = "jwAbL8a9";
+            "file" = "SSRD-2.1.0-1.21.1.jar";
+            "hash" = "sha512-1ABaajJqyOPJy59CMpl9E6rLiLgQCjJobwRtlVWoo634PSYUCxHvYiSeW+aw/1UrrAm6143ATKyFOK9J0s9CvA==";
+        };
     in {
         "Zln1DwJV" = _Zln1DwJV;
         "fUtsd2ok" = _fUtsd2ok;
@@ -116,7 +121,8 @@ let
         "hZfIK5Wl" = _hZfIK5Wl;
         "iZflRKdV" = _iZflRKdV;
         "Zdhm9p2k" = _Zdhm9p2k;
-        "neoforge-1.21.1" = _Zdhm9p2k;
+        "jwAbL8a9" = _jwAbL8a9;
+        "neoforge-1.21.1" = _jwAbL8a9;
         "pkg-0.1" = _Zln1DwJV;
         "pkg-0.2" = _fUtsd2ok;
         "pkg-0.3" = _SQ9q5sG9;
@@ -136,7 +142,8 @@ let
         "pkg-1.8.6" = _hZfIK5Wl;
         "pkg-1.8.7" = _iZflRKdV;
         "pkg-1.8.8" = _Zdhm9p2k;
-        "default" = _Zdhm9p2k;
+        "pkg-2.1.0" = _jwAbL8a9;
+        "default" = _jwAbL8a9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ssrd";

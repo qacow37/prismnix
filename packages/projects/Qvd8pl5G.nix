@@ -386,6 +386,16 @@ let
             "file" = "NuclearCraft-1.21.1-1.3.13.jar";
             "hash" = "sha512-Q7Gf6Tw1L9mewJMg1vpdiDuJUW9j1THN3Jmf4Wp7A4gKtYd5TcOH8s2QGcHOhQIjUpxEDfSbPPYsqz+QIqLalg==";
         };
+        _3cYnS8a7 = {
+            "id" = "3cYnS8a7";
+            "file" = "NuclearCraft-1.20.1-1.2.39.jar";
+            "hash" = "sha512-782I06190b0zv4Ee4L+Z/m02CuBfsk1P99/sTh1CngNMfwoiP0XPKcE8qyzOY60gr9lHoHrTNmUZA/9b4roVuA==";
+        };
+        _YJ7McdOU = {
+            "id" = "YJ7McdOU";
+            "file" = "NuclearCraft-1.21.1-1.3.14.jar";
+            "hash" = "sha512-3AVVO5Dq4o2WK/XCnp58wLwxU9Cg4WcvhCRLzu+lRWwEODCsBd1MliC/Igj9R1bb+gNTikK9Iyld2RCQw4aJMA==";
+        };
     in {
         "nlOVyp4O" = _nlOVyp4O;
         "AjQEZ5w0" = _AjQEZ5w0;
@@ -464,11 +474,13 @@ let
         "kfpD4L8D" = _kfpD4L8D;
         "Mpr8cqqN" = _Mpr8cqqN;
         "Ot57Epa4" = _Ot57Epa4;
+        "3cYnS8a7" = _3cYnS8a7;
+        "YJ7McdOU" = _YJ7McdOU;
         "forge-1.19.2" = _34Tzvpol;
-        "forge-1.20.1" = _oXvTJYiG;
+        "forge-1.20.1" = _3cYnS8a7;
         "forge-1.16.5" = _ekhFvgjM;
-        "neoforge-1.20.1" = _oXvTJYiG;
-        "neoforge-1.21.1" = _Ot57Epa4;
+        "neoforge-1.20.1" = _3cYnS8a7;
+        "neoforge-1.21.1" = _YJ7McdOU;
         "neoforge-26.1.2" = _Mpr8cqqN;
         "pkg-1.0.2" = _nlOVyp4O;
         "pkg-1.0.0-beta.5" = _AjQEZ5w0;
@@ -547,7 +559,9 @@ let
         "pkg-1.3.12" = _kfpD4L8D;
         "pkg-1.4.0-beta" = _Mpr8cqqN;
         "pkg-1.3.13" = _Ot57Epa4;
-        "default" = _Ot57Epa4;
+        "pkg-1.2.39" = _3cYnS8a7;
+        "pkg-1.3.14" = _YJ7McdOU;
+        "default" = _YJ7McdOU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nuclearcraft-neoteric";

@@ -136,6 +136,11 @@ let
             "file" = "MoreUpgrade-forge-1.20.1-1.2.9.jar";
             "hash" = "sha512-7vLTBwHNeVHE9mr9yRT0pVeJBv5zQ6CnK9lyMagP+3YMGWYgKUpFYp8JQ0hV9zQvOpN+X0UEwwY+ikl5/j+RTg==";
         };
+        _K9sl35me = {
+            "id" = "K9sl35me";
+            "file" = "MoreUpgradeTemplate-1.21.1-neoforge-0.5.1-beta1.jar";
+            "hash" = "sha512-OaNd7eLZjWfL9sLS84D7cYZdneKiqbR2KneZOMf3GfNbeKp09IfA6ATWiudXiCk5YCNiTZpEb0iGLI9zPVKJZw==";
+        };
     in {
         "50OyDevj" = _50OyDevj;
         "J5gb7VtM" = _J5gb7VtM;
@@ -164,8 +169,9 @@ let
         "ZbnePEhg" = _ZbnePEhg;
         "5tIHYamt" = _5tIHYamt;
         "lexadMM2" = _lexadMM2;
+        "K9sl35me" = _K9sl35me;
         "forge-1.20.1" = _lexadMM2;
-        "neoforge-1.21.1" = _5tIHYamt;
+        "neoforge-1.21.1" = _K9sl35me;
         "pkg-1.2.6" = _50OyDevj;
         "pkg-0.1.0a" = _J5gb7VtM;
         "pkg-0.1.0b" = _qpJFOVMT;
@@ -192,7 +198,8 @@ let
         "pkg-0.5.0-beta3" = _ZbnePEhg;
         "pkg-0.5.0" = _5tIHYamt;
         "pkg-1.2.9" = _lexadMM2;
-        "default" = _lexadMM2;
+        "pkg-0.5.1-beta-1" = _K9sl35me;
+        "default" = _K9sl35me;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moreupgradetemplate";

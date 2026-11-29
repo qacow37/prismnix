@@ -206,6 +206,11 @@ let
             "file" = "AverageDPS-neo-1.21.1_v1.2.4.jar";
             "hash" = "sha512-ZTwhd0lB2WFeixrt/8tA/wKGeslJbD2E8XBr/lOiBQ1MwJURagHB11A35XvGMZaV4LElwxANiyHlYMmPxaYhGQ==";
         };
+        _uYOPlCrJ = {
+            "id" = "uYOPlCrJ";
+            "file" = "AverageDPS-neo-26.1.2_v1.2.5.jar";
+            "hash" = "sha512-CDkvvvqv+1LuP1fCE/wwOVlcpLtkgmyzYpwFV5WSlpObMFUbkI0ZXrsmudu5p3yn11fm3c3tNJD4xZ7WW1G32g==";
+        };
     in {
         "O2hoaLFK" = _O2hoaLFK;
         "r4lDmUpO" = _r4lDmUpO;
@@ -248,11 +253,12 @@ let
         "BDIT0kVd" = _BDIT0kVd;
         "h9XEI2WM" = _h9XEI2WM;
         "nhz7WrJQ" = _nhz7WrJQ;
+        "uYOPlCrJ" = _uYOPlCrJ;
         "forge-1.20.1" = _h9XEI2WM;
         "neoforge-1.21.1" = _nhz7WrJQ;
-        "neoforge-26.1" = _rpPiwYM2;
-        "neoforge-26.1.1" = _rpPiwYM2;
-        "neoforge-26.1.2" = _CLobeNvY;
+        "neoforge-26.1" = _uYOPlCrJ;
+        "neoforge-26.1.1" = _uYOPlCrJ;
+        "neoforge-26.1.2" = _uYOPlCrJ;
         "neoforge-26.2" = _BDIT0kVd;
         "neoforge-26.3" = _Hrp1wNcj;
         "pkg-1.0.0" = _HfWoo0sD;
@@ -278,7 +284,8 @@ let
         "pkg-1.2.3" = _JnxXTDoL;
         "pkg-1.2.4" = _nhz7WrJQ;
         "pkg-1.0.2" = _BDIT0kVd;
-        "default" = _nhz7WrJQ;
+        "pkg-1.2.5" = _uYOPlCrJ;
+        "default" = _uYOPlCrJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "average-dps";

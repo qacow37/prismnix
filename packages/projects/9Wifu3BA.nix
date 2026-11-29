@@ -201,6 +201,11 @@ let
             "file" = "PartyHud-neo-1.21.1_v2.0.6.jar";
             "hash" = "sha512-JzP0MTidsUgh8sOIhcHZcaK/mat8nHRe+AEZuKWbfq55TtIIcZhxpIPa2Xu5uEkciUujXejnughL/w/35oP+qA==";
         };
+        _6ifMxkzP = {
+            "id" = "6ifMxkzP";
+            "file" = "partyhud-neoforge-26.1.2_v1.4.1.jar";
+            "hash" = "sha512-dFNymcMmH/XAPSsH6M5R684Sjy7Q6i6uphuFPtFBHsA3UvrHqsA3Ot2yOZpjc5JESiEI8pMmtbCIcc4iN0ts/A==";
+        };
     in {
         "F6JXuBRB" = _F6JXuBRB;
         "QBN3xdgR" = _QBN3xdgR;
@@ -242,9 +247,10 @@ let
         "fw88HRC3" = _fw88HRC3;
         "nrjDfF6o" = _nrjDfF6o;
         "3EDkDblB" = _3EDkDblB;
+        "6ifMxkzP" = _6ifMxkzP;
         "forge-1.20.1" = _nrjDfF6o;
         "neoforge-1.21.1" = _3EDkDblB;
-        "neoforge-26.1.2" = _fw88HRC3;
+        "neoforge-26.1.2" = _6ifMxkzP;
         "neoforge-26.1" = _fw88HRC3;
         "neoforge-26.1.1" = _fw88HRC3;
         "pkg-1.0.0" = _jmASOfEQ;
@@ -275,7 +281,8 @@ let
         "pkg-2.0.7" = _MLi62z0g;
         "pkg-1.4" = _fw88HRC3;
         "pkg-2.0.8" = _nrjDfF6o;
-        "default" = _3EDkDblB;
+        "pkg-1.4.1" = _6ifMxkzP;
+        "default" = _6ifMxkzP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "party-hud";

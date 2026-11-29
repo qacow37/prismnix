@@ -96,6 +96,16 @@ let
             "file" = "monumenta-item-dictionary-1.20.4-1.6.3.jar";
             "hash" = "sha512-exH9fB/DbmX2d2MqTuMV59T/Pf2Et7ZJBl9ebx/OOz98t7kFMHlC4kU1l6Dgg5s1wsx1ws/ho3v+Vvk9oHP1lQ==";
         };
+        _nUsyZHNT = {
+            "id" = "nUsyZHNT";
+            "file" = "monumenta-item-dictionary-1.20.4-1.6.5.jar";
+            "hash" = "sha512-QyPG9yoph7FEHk+9zJi1o2T+itHTk/JqjETlE2Lh5BG32MqFb9x72ckR2B+NLGjCbcrcxS3gm+kz3dorqvUqfQ==";
+        };
+        _QMcZATJm = {
+            "id" = "QMcZATJm";
+            "file" = "monumenta-item-dictionary-1.21.1-1.6.5.jar";
+            "hash" = "sha512-uwjKqYPh0hLTN3r328C/U5mAmTYyxK6AQxIITYRyeQiTU4aIv8a0Z/U9NCkKI/s885G9o9YyDt+Ssc3qx/YtDQ==";
+        };
     in {
         "6XzAv2FG" = _6XzAv2FG;
         "hj9iCaak" = _hj9iCaak;
@@ -116,10 +126,12 @@ let
         "O3B76URb" = _O3B76URb;
         "Gr5s2q0H" = _Gr5s2q0H;
         "vFYCrc6V" = _vFYCrc6V;
+        "nUsyZHNT" = _nUsyZHNT;
+        "QMcZATJm" = _QMcZATJm;
         "fabric-1.18.2" = _ZXxGXQtA;
         "fabric-1.19.4" = _q0FxeSM5;
-        "fabric-1.20.4" = _vFYCrc6V;
-        "fabric-1.21.1" = _Gr5s2q0H;
+        "fabric-1.20.4" = _nUsyZHNT;
+        "fabric-1.21.1" = _QMcZATJm;
         "pkg-1.0.0" = _6XzAv2FG;
         "pkg-1.0.1" = _hj9iCaak;
         "pkg-1.1.0" = _mrjxqiR3;
@@ -137,7 +149,8 @@ let
         "pkg-1.6.1" = _qzdjaS1a;
         "pkg-1.6.2" = _O3B76URb;
         "pkg-1.6.3" = _vFYCrc6V;
-        "default" = _vFYCrc6V;
+        "pkg-1.6.5" = _QMcZATJm;
+        "default" = _QMcZATJm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "monumenta-item-dictionary";

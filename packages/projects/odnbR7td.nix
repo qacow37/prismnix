@@ -26,19 +26,27 @@ let
             "file" = "cc_compat-1.3.0.jar";
             "hash" = "sha512-Lgg/dquUOBZvP8uBuoruDPBzMmDW7Bq2Ilk1EXFOT3wzuYEKDU7C2yVPlwUcAzoLKGIoWyVpGQ2tsLhCk16+dA==";
         };
+        _1l2vLd4f = {
+            "id" = "1l2vLd4f";
+            "file" = "cc_compat-2.0.0.jar";
+            "hash" = "sha512-OEiWRwH/tLCGLRAmY/Ma/vwysGszK5DVwCtMYfjbDHWq5SmYU00D9WMHf19B83wofZuGuEZ+fu4QJnFDsAcprg==";
+        };
     in {
         "dpv4oQzB" = _dpv4oQzB;
         "5UMikTzP" = _5UMikTzP;
         "PNL2pPxu" = _PNL2pPxu;
         "4mwrtNNh" = _4mwrtNNh;
         "rmzRFzKw" = _rmzRFzKw;
+        "1l2vLd4f" = _1l2vLd4f;
         "forge-1.20.1" = _rmzRFzKw;
+        "neoforge-1.21.1" = _1l2vLd4f;
         "pkg-1.0.0" = _dpv4oQzB;
         "pkg-1.1.0" = _5UMikTzP;
         "pkg-1.2.0" = _PNL2pPxu;
         "pkg-1.2.1" = _4mwrtNNh;
         "pkg-1.3.0" = _rmzRFzKw;
-        "default" = _rmzRFzKw;
+        "pkg-2.0.0" = _1l2vLd4f;
+        "default" = _1l2vLd4f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "caverns-chasms-ingot-compat";

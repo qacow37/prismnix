@@ -106,6 +106,11 @@ let
             "file" = "SimpleQuarry-1.21.4-21.4.1.jar";
             "hash" = "sha512-oldEloYp+L+sp4mt7PGA14aJ6AYoGMCPb9Qz6cHsBzRldabQrEQ+Y4URVblnJ7Q7s4DoR+6eB5/GQN5JWxK9Rw==";
         };
+        _jpBVLnnq = {
+            "id" = "jpBVLnnq";
+            "file" = "SimpleQuarry-1.21.1-21.1.4.jar";
+            "hash" = "sha512-wRE3H2Rj6bUdU5Pb882yG8caM0hBn47WGxugjaasj9+McqnIik5mG1Ar8HOAXS3r5ICglUlkdVzZ9e3kskjWpw==";
+        };
     in {
         "3EP88uvo" = _3EP88uvo;
         "lZw4LSv5" = _lZw4LSv5;
@@ -128,6 +133,7 @@ let
         "tLDx8Cw8" = _tLDx8Cw8;
         "Drg99G9k" = _Drg99G9k;
         "7odKuRDl" = _7odKuRDl;
+        "jpBVLnnq" = _jpBVLnnq;
         "forge-1.9.4" = _3EP88uvo;
         "forge-1.10.2" = _lZw4LSv5;
         "forge-1.11.2" = _5onuOrSe;
@@ -144,6 +150,7 @@ let
         "neoforge-1.20.1" = _K9CaOXqM;
         "neoforge-1.21" = _Drg99G9k;
         "neoforge-1.21.4" = _7odKuRDl;
+        "neoforge-1.21.1" = _jpBVLnnq;
         "pkg-1.0.0" = _3EP88uvo;
         "pkg-1.0.2" = _lZw4LSv5;
         "pkg-1.0.3" = _5onuOrSe;
@@ -165,7 +172,8 @@ let
         "pkg-20.1.6" = _tLDx8Cw8;
         "pkg-21.0.3" = _Drg99G9k;
         "pkg-21.4.1" = _7odKuRDl;
-        "default" = _7odKuRDl;
+        "pkg-21.1.4" = _jpBVLnnq;
+        "default" = _jpBVLnnq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-quarry";

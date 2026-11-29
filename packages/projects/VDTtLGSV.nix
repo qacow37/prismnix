@@ -101,6 +101,16 @@ let
             "file" = "Beautiful Enchanted Books - MC 26.1.2 - 9.0.0.zip";
             "hash" = "sha512-zR7OsKw6CiTkcuQ4nSLKTuWTQzUWauBBh70Uw2KNb53qyxcryekaXQBcDUoyPRXibDWsb74RI36YHZ09XxS95Q==";
         };
+        _2eP9JVGV = {
+            "id" = "2eP9JVGV";
+            "file" = "Beautiful Enchanted Books - MC 1.20.X - 9.1.0.zip";
+            "hash" = "sha512-lpJJnfqtOkXHv3TqbSitz2xmBlJ2zHehg8weCkU04Nfj0X2W0K15GYjdfIcNmvYnGLcL/+8EQHpkHY2uUtAH5g==";
+        };
+        _QAdKzujJ = {
+            "id" = "QAdKzujJ";
+            "file" = "Beautiful Enchanted Books - MC 1.21.X - 9.1.0.zip";
+            "hash" = "sha512-g5tguOTqFGFl9G8N/3nntoAbGKdu8zY8I25001468Lct0a4pC7fcC6t9nr2zDUdlfP75h4My+pUtdzEkspCpBw==";
+        };
     in {
         "GZ1KpewG" = _GZ1KpewG;
         "CTKIGrqu" = _CTKIGrqu;
@@ -122,29 +132,31 @@ let
         "pLmdqNkj" = _pLmdqNkj;
         "x1o1ZItt" = _x1o1ZItt;
         "qkLHHRk7" = _qkLHHRk7;
+        "2eP9JVGV" = _2eP9JVGV;
+        "QAdKzujJ" = _QAdKzujJ;
         "minecraft-1.16.5" = _GZ1KpewG;
         "minecraft-1.18.2" = _GZ1KpewG;
         "minecraft-1.19.2" = _GZ1KpewG;
         "minecraft-1.19.4" = _GZ1KpewG;
-        "minecraft-1.20" = _pLmdqNkj;
-        "minecraft-1.20.1" = _pLmdqNkj;
-        "minecraft-1.20.2" = _pLmdqNkj;
-        "minecraft-1.20.3" = _pLmdqNkj;
-        "minecraft-1.20.4" = _pLmdqNkj;
-        "minecraft-1.20.5" = _pLmdqNkj;
-        "minecraft-1.20.6" = _pLmdqNkj;
-        "minecraft-1.21" = _x1o1ZItt;
-        "minecraft-1.21.1" = _x1o1ZItt;
-        "minecraft-1.21.4" = _x1o1ZItt;
-        "minecraft-1.21.2" = _x1o1ZItt;
-        "minecraft-1.21.3" = _x1o1ZItt;
-        "minecraft-1.21.5" = _x1o1ZItt;
-        "minecraft-1.21.6" = _x1o1ZItt;
-        "minecraft-1.21.7" = _x1o1ZItt;
-        "minecraft-1.21.8" = _x1o1ZItt;
-        "minecraft-1.21.9" = _x1o1ZItt;
-        "minecraft-1.21.10" = _x1o1ZItt;
-        "minecraft-1.21.11" = _x1o1ZItt;
+        "minecraft-1.20" = _2eP9JVGV;
+        "minecraft-1.20.1" = _2eP9JVGV;
+        "minecraft-1.20.2" = _2eP9JVGV;
+        "minecraft-1.20.3" = _2eP9JVGV;
+        "minecraft-1.20.4" = _2eP9JVGV;
+        "minecraft-1.20.5" = _2eP9JVGV;
+        "minecraft-1.20.6" = _2eP9JVGV;
+        "minecraft-1.21" = _QAdKzujJ;
+        "minecraft-1.21.1" = _QAdKzujJ;
+        "minecraft-1.21.4" = _QAdKzujJ;
+        "minecraft-1.21.2" = _QAdKzujJ;
+        "minecraft-1.21.3" = _QAdKzujJ;
+        "minecraft-1.21.5" = _QAdKzujJ;
+        "minecraft-1.21.6" = _QAdKzujJ;
+        "minecraft-1.21.7" = _QAdKzujJ;
+        "minecraft-1.21.8" = _QAdKzujJ;
+        "minecraft-1.21.9" = _QAdKzujJ;
+        "minecraft-1.21.10" = _QAdKzujJ;
+        "minecraft-1.21.11" = _QAdKzujJ;
         "minecraft-26.1" = _qkLHHRk7;
         "minecraft-26.1.1" = _qkLHHRk7;
         "minecraft-26.1.2" = _qkLHHRk7;
@@ -158,7 +170,8 @@ let
         "pkg-7.0.0" = _3KgiyRtw;
         "pkg-8.0.0" = _AJF36y70;
         "pkg-9.0.0" = _qkLHHRk7;
-        "default" = _qkLHHRk7;
+        "pkg-9.1.0" = _QAdKzujJ;
+        "default" = _QAdKzujJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "beautiful-enchanted-books";

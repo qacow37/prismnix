@@ -31,6 +31,11 @@ let
             "file" = "dev-auth-neo-1.2.0.jar";
             "hash" = "sha512-fL1TijL6ntXUhTtrKMGY+v+X1Ml2BavyjoQ/3T+9rV31CTrLIQw163E1AQhFgwQ/Gg7RQpvy/MYKewPThZzpAA==";
         };
+        _D4ygEk8T = {
+            "id" = "D4ygEk8T";
+            "file" = "dev-auth-neo-1.2.1.jar";
+            "hash" = "sha512-Wn52S90c/i5DCIuS7Hzqt5M4rOLkPwdHB7x/zkGf8m4cjBPihASVY+FlvMCsxu8/F7XU7BxW7HWYonDwOOWwHQ==";
+        };
     in {
         "Zx9B7Kir" = _Zx9B7Kir;
         "6M3yoRHx" = _6M3yoRHx;
@@ -38,6 +43,7 @@ let
         "VCy9sufW" = _VCy9sufW;
         "hRPh3Kwo" = _hRPh3Kwo;
         "y2e1prX5" = _y2e1prX5;
+        "D4ygEk8T" = _D4ygEk8T;
         "fabric-1.21.11" = _yUXOoNHR;
         "fabric-26.1-pre-1" = _VCy9sufW;
         "fabric-26.1" = _VCy9sufW;
@@ -45,14 +51,15 @@ let
         "fabric-26.1.2" = _hRPh3Kwo;
         "fabric-26.2" = _hRPh3Kwo;
         "fabric-26.3-rc-1" = _y2e1prX5;
-        "fabric-26.3" = _y2e1prX5;
+        "fabric-26.3" = _D4ygEk8T;
         "pkg-1.0.0" = _Zx9B7Kir;
         "pkg-1.0.1" = _6M3yoRHx;
         "pkg-1.0.2" = _yUXOoNHR;
         "pkg-1.1.0" = _VCy9sufW;
         "pkg-1.1.1" = _hRPh3Kwo;
         "pkg-1.2.0" = _y2e1prX5;
-        "default" = _y2e1prX5;
+        "pkg-1.2.1" = _D4ygEk8T;
+        "default" = _D4ygEk8T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dev-auth-neo";

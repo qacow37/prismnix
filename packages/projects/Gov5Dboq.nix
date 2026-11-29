@@ -876,6 +876,11 @@ let
             "file" = "Modern-Industrialization-2.5.13.jar";
             "hash" = "sha512-CuIh++1anuuMmtjpf5U6Lfx7MMzlHupwgf2I6Dz5zEDiQZSeoydBfTCPIj6H2z9mBk3blM2S73aDvLAVqAqlBg==";
         };
+        _RlOkEiCK = {
+            "id" = "RlOkEiCK";
+            "file" = "Modern-Industrialization-2.5.14.jar";
+            "hash" = "sha512-q1VrCjw5O2NqzaOH+/yyTmmnWdwg8jMA1EjsitnQyEBWfOIAmlpIqFv+6ZWcop899TxIAvUO6ZNFUPKktQf/Wg==";
+        };
     in {
         "kBojwQ1i" = _kBojwQ1i;
         "RBaDe5i1" = _RBaDe5i1;
@@ -1052,6 +1057,7 @@ let
         "hN58r67E" = _hN58r67E;
         "xGrDqc07" = _xGrDqc07;
         "MGepoMKK" = _MGepoMKK;
+        "RlOkEiCK" = _RlOkEiCK;
         "fabric-1.16.2" = _KMmNxfZV;
         "fabric-1.16.3" = _KMmNxfZV;
         "fabric-1.16.4" = _KMmNxfZV;
@@ -1067,7 +1073,7 @@ let
         "neoforge-1.20.4" = _jMNqVC4g;
         "neoforge-1.20.6" = _B8BFKTIE;
         "neoforge-1.21" = _4O3MHtnp;
-        "neoforge-1.21.1" = _MGepoMKK;
+        "neoforge-1.21.1" = _RlOkEiCK;
         "pkg-0.3.12" = _kBojwQ1i;
         "pkg-0.3.13" = _RBaDe5i1;
         "pkg-0.3.14" = _JbxZWDel;
@@ -1241,7 +1247,8 @@ let
         "pkg-2.5.11" = _hN58r67E;
         "pkg-2.5.12" = _xGrDqc07;
         "pkg-2.5.13" = _MGepoMKK;
-        "default" = _MGepoMKK;
+        "pkg-2.5.14" = _RlOkEiCK;
+        "default" = _RlOkEiCK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modern-industrialization";

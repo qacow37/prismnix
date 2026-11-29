@@ -131,6 +131,11 @@ let
             "file" = "SimplyTools-21.1.3.jar";
             "hash" = "sha512-JMNmzSyoEN0wyrDKUwO1QH95xRAWuqPAUGkBofcPYSTkGP0lUtloN1FMIYZrQNlh0NTswvrPXqm4tbwmTQ0fzw==";
         };
+        _67SCiqU2 = {
+            "id" = "67SCiqU2";
+            "file" = "SimplyTools-26.1.0.jar";
+            "hash" = "sha512-fKp4crTvWtiPn6l+RJhA81lRr/yFZEejkwXLiynLGiP2e31jQZJp/e1kL24xszg+7T0mYC6IRY9uKsvTDWKbUg==";
+        };
     in {
         "5VgMwIh4" = _5VgMwIh4;
         "p2c4Devb" = _p2c4Devb;
@@ -158,6 +163,7 @@ let
         "9izF4PC0" = _9izF4PC0;
         "7bdNoOVX" = _7bdNoOVX;
         "atmziQQo" = _atmziQQo;
+        "67SCiqU2" = _67SCiqU2;
         "forge-1.19" = _OxSnHkMA;
         "forge-1.19.1" = _GhTuAEpj;
         "forge-1.19.2" = _qrcr0s1g;
@@ -165,6 +171,7 @@ let
         "forge-1.20.1" = _WAuDF3CQ;
         "neoforge-1.20.1" = _WAuDF3CQ;
         "neoforge-1.21.1" = _atmziQQo;
+        "neoforge-26.1.2" = _67SCiqU2;
         "pkg-1.19-1.0.1" = _5VgMwIh4;
         "pkg-1.19-1.0.2" = _p2c4Devb;
         "pkg-1.19-1.0.3" = _zfTpfDrt;
@@ -191,7 +198,8 @@ let
         "pkg-21.1.1" = _9izF4PC0;
         "pkg-21.1.2" = _7bdNoOVX;
         "pkg-21.1.3" = _atmziQQo;
-        "default" = _atmziQQo;
+        "pkg-26.1.0" = _67SCiqU2;
+        "default" = _67SCiqU2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simply-tools";

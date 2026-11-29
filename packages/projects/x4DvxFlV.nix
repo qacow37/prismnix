@@ -21,18 +21,32 @@ let
             "file" = "showercore-1.21.1-1.2.0.jar";
             "hash" = "sha512-8vauHSUV3teYsxgQLJAmq60PXvh00IModTVsCse96sLu0dWz7XmrCjTXDY9h8Y7MN/4rIrvU1KnCZH5tQdK/kw==";
         };
+        _BAK8ygP2 = {
+            "id" = "BAK8ygP2";
+            "file" = "showercore-1.20.1-1.2.1.jar";
+            "hash" = "sha512-1/uLn5VckQIIjLmU/G6wVUJd8KSqv3vY3rxL/t3D8MM8a6u8DzHjT5Zr4kJ3BEcd7/Stf3qYMkpGBtWBfO9HBA==";
+        };
+        _UsDmS2R9 = {
+            "id" = "UsDmS2R9";
+            "file" = "showercore-1.21.1-1.2.1.jar";
+            "hash" = "sha512-Y/5P22xYKbuxiMMuuyo/rET3r+WiaIi5dqzOWfTTLInb7eF+9DRcAStgqhFHa0HfsBH7kHP6B+ga2p+58PcnEQ==";
+        };
     in {
         "etYNhoJ9" = _etYNhoJ9;
         "UD68bKi8" = _UD68bKi8;
         "p9EcwS3C" = _p9EcwS3C;
         "AS6icsnj" = _AS6icsnj;
-        "forge-1.20.1" = _p9EcwS3C;
-        "neoforge-1.21.1" = _AS6icsnj;
+        "BAK8ygP2" = _BAK8ygP2;
+        "UsDmS2R9" = _UsDmS2R9;
+        "forge-1.20.1" = _BAK8ygP2;
+        "neoforge-1.21.1" = _UsDmS2R9;
         "pkg-1.20.1-1.1.0" = _etYNhoJ9;
         "pkg-1.21.1-1.1.0" = _UD68bKi8;
         "pkg-1.20.1-1.2.0" = _p9EcwS3C;
         "pkg-1.21.1-1.2.0" = _AS6icsnj;
-        "default" = _AS6icsnj;
+        "pkg-1.20.1-1.2.1" = _BAK8ygP2;
+        "pkg-1.21.1-1.2.1" = _UsDmS2R9;
+        "default" = _UsDmS2R9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "showercore";

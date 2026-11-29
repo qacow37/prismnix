@@ -151,6 +151,11 @@ let
             "file" = "ZeroCore2-1.21.1-2.4.9.jar";
             "hash" = "sha512-lVy/JynwPlOeBpIx0AFfXcx0zs3x1d5RzJQryTl+eJyuDl/ZQaanO8bOEdBGuny2bMoC9vxP1/SPoF/hvQ9YhA==";
         };
+        _M5tJMJmD = {
+            "id" = "M5tJMJmD";
+            "file" = "ZeroCore2-1.21.1-2.4.21.jar";
+            "hash" = "sha512-x8wX7VbsocB0azORUG/yB3R1QEZu/nKF+SF/CNAfMOFA/hwrRXW0UDPGo8SSZ9uMsJn58EEktdcAS/I1IBnrAA==";
+        };
     in {
         "QKkH0VZ5" = _QKkH0VZ5;
         "b0lVl5cf" = _b0lVl5cf;
@@ -182,6 +187,7 @@ let
         "OIzaNrPI" = _OIzaNrPI;
         "nY6guxBr" = _nY6guxBr;
         "6AlNHOWo" = _6AlNHOWo;
+        "M5tJMJmD" = _M5tJMJmD;
         "forge-1.9.4" = _QKkH0VZ5;
         "forge-1.10.2" = _b0lVl5cf;
         "forge-1.11.2" = _wWQH0uER;
@@ -193,7 +199,7 @@ let
         "forge-1.20" = _gDxs7QGz;
         "forge-1.20.1" = _OIzaNrPI;
         "neoforge-1.21" = _nY6guxBr;
-        "neoforge-1.21.1" = _6AlNHOWo;
+        "neoforge-1.21.1" = _M5tJMJmD;
         "pkg-1.9.4-0.0.8.0" = _QKkH0VZ5;
         "pkg-1.10.2-0.1.2.2" = _b0lVl5cf;
         "pkg-1.11.2-0.1.2.2" = _wWQH0uER;
@@ -224,7 +230,8 @@ let
         "pkg-1.20.1-2.1.45" = _OIzaNrPI;
         "pkg-1.21-2.4.1" = _nY6guxBr;
         "pkg-1.21.1-2.4.9" = _6AlNHOWo;
-        "default" = _6AlNHOWo;
+        "pkg-1.21.1-2.4.21" = _M5tJMJmD;
+        "default" = _M5tJMJmD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zerocore";

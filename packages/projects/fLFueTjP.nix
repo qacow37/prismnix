@@ -46,6 +46,16 @@ let
             "file" = "nightvision-mod-1.2.jar";
             "hash" = "sha512-kp3SZCXbHwVM18rkK84Hf8tj6bLbozuhtqxsdsC8HMwE+SPugKYW5knotO+GUqTLUH9mXV8MXIgIoL8DzoFo5g==";
         };
+        _9PWzKP9V = {
+            "id" = "9PWzKP9V";
+            "file" = "nightvision-mod-1.2.1.jar";
+            "hash" = "sha512-icGvhQx52kOX4VYpfr44AG79sCaCfdlZ/9oLQFxnHrkksrKdFOy2Y/7J9lEbOHU23sJb4olP1IWg3hd8lR+I0A==";
+        };
+        _gDxhV1XV = {
+            "id" = "gDxhV1XV";
+            "file" = "nightvision-mod-1.1.1.jar";
+            "hash" = "sha512-Bn5bdw0fDBWqG6ArgpvVbiY1YNBnymFFP16KZPvzr3Q3gLC//TslR+kw5/nAJb13x6HhBDiOk0ebtyOR0OfSzw==";
+        };
     in {
         "89dMIDN9" = _89dMIDN9;
         "ABkgmjFE" = _ABkgmjFE;
@@ -56,6 +66,8 @@ let
         "ZdinvGlL" = _ZdinvGlL;
         "m3KDoobh" = _m3KDoobh;
         "torWzrZX" = _torWzrZX;
+        "9PWzKP9V" = _9PWzKP9V;
+        "gDxhV1XV" = _gDxhV1XV;
         "fabric-1.19" = _ZdinvGlL;
         "fabric-1.19.1" = _ZdinvGlL;
         "fabric-1.20" = _ZdinvGlL;
@@ -69,6 +81,10 @@ let
         "fabric-1.21" = _m3KDoobh;
         "fabric-26.1.2" = _torWzrZX;
         "fabric-26.2" = _torWzrZX;
+        "fabric-26.3" = _9PWzKP9V;
+        "fabric-1.21.11" = _gDxhV1XV;
+        "fabric-1.21.10" = _gDxhV1XV;
+        "fabric-1.21.9" = _gDxhV1XV;
         "forge-1.20" = _ZdinvGlL;
         "forge-1.20.1" = _ZdinvGlL;
         "forge-1.20.2" = _ZdinvGlL;
@@ -82,6 +98,10 @@ let
         "neoforge-1.21" = _m3KDoobh;
         "neoforge-26.1.2" = _torWzrZX;
         "neoforge-26.2" = _torWzrZX;
+        "neoforge-26.3" = _9PWzKP9V;
+        "neoforge-1.21.11" = _gDxhV1XV;
+        "neoforge-1.21.10" = _gDxhV1XV;
+        "neoforge-1.21.9" = _gDxhV1XV;
         "pkg-1.0" = _89dMIDN9;
         "pkg-1.0.1" = _ABkgmjFE;
         "pkg-1.0.2" = _MgPKGOh5;
@@ -91,7 +111,9 @@ let
         "pkg-1.0.6" = _ZdinvGlL;
         "pkg-1.1" = _m3KDoobh;
         "pkg-1.2" = _torWzrZX;
-        "default" = _torWzrZX;
+        "pkg-1.2.1" = _9PWzKP9V;
+        "pkg-1.1.1" = _gDxhV1XV;
+        "default" = _gDxhV1XV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nightvision";

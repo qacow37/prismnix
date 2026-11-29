@@ -281,6 +281,36 @@ let
             "file" = "mebahel-creatures-draugr-2.2.1-fabric-1.20.1.jar";
             "hash" = "sha512-66Wz1oY53buFLlVM0uu/HWDhLdqRapJR9Pc8ixGGb0wejZEsvsNSIYgpnp6Zm1A+ldoF3u+ZCJGKrj9w/uM7Wg==";
         };
+        _NCgqKEpb = {
+            "id" = "NCgqKEpb";
+            "file" = "mebahel-creatures-draugr-3.0.21-fabric-1.21.1.jar";
+            "hash" = "sha512-/pLizLLp6htYJLzfyR8RdQXsRcvjCkEs7cgUTsABPZxRWL3amqMOfN1pVg3TEEhv2jcS41Hfsv52PT9PPdIkXg==";
+        };
+        _JgdHYEAR = {
+            "id" = "JgdHYEAR";
+            "file" = "mebahel-creatures-draugr-3.0.21-fabric-1.20.1.jar";
+            "hash" = "sha512-wIqaOXlwMVHg3FvrhisJUg3n/XJ5T5BcVcSm/S89yNOUuO1zSitoqzYgrO9tKivX1IjABOweTGjzukH3u93vvg==";
+        };
+        _Bdt26prD = {
+            "id" = "Bdt26prD";
+            "file" = "mebahel-creatures-draugr-3.0.22-fabric-1.21.1.jar";
+            "hash" = "sha512-on0fsjnVGZPT1Mov2lSpwwaGkZikLgs8xlWS0N56Ul+hD1I+Dl84vqtwxgWUHTbRCJugdhYTnGYBOEL+fpBLeQ==";
+        };
+        _WJL9vJnd = {
+            "id" = "WJL9vJnd";
+            "file" = "mebahel-creatures-draugr-3.0.22-fabric-1.20.1.jar";
+            "hash" = "sha512-KH0Neewo1mNP5LvynvRtjeXhJKYXC/l60RC1XQ1mJsUCsINH37Z7qbXwjMEcyKgzweFiFw1bjZGzFHTQyUMrWw==";
+        };
+        _1yCpekFh = {
+            "id" = "1yCpekFh";
+            "file" = "mebahel-creatures-draugr-3.0.23-fabric-1.21.1.jar";
+            "hash" = "sha512-/+8Q19zNGpaR0FFl8y9v8BBLpHbK1W3xJw8Wac74uCzH7S2HUR9Db9QxzKKEgwcdDnEcZn9BJOvGK8ULzwilmQ==";
+        };
+        _BH89aaSF = {
+            "id" = "BH89aaSF";
+            "file" = "mebahel-creatures-draugr-3.0.23-fabric-1.20.1.jar";
+            "hash" = "sha512-QBhpOH9lieEsmojzeJpsY92rgXvS2218wJh8+L/Gw0MwuGShatYFoznUWCnEVpRIUr4jlMomdHp+YUQcCjfSNA==";
+        };
     in {
         "mp0mIpSv" = _mp0mIpSv;
         "WofyJ6YI" = _WofyJ6YI;
@@ -338,22 +368,28 @@ let
         "h5tLB3xD" = _h5tLB3xD;
         "aeb62qLL" = _aeb62qLL;
         "HqyIx5jG" = _HqyIx5jG;
-        "fabric-1.20" = _HqyIx5jG;
-        "fabric-1.20.1" = _HqyIx5jG;
-        "fabric-1.21.1" = _aeb62qLL;
-        "fabric-1.21" = _aeb62qLL;
-        "forge-1.20" = _HqyIx5jG;
-        "forge-1.20.1" = _HqyIx5jG;
-        "forge-1.21.1" = _ZCWXuT0p;
-        "forge-1.21" = _ZCWXuT0p;
-        "neoforge-1.20" = _h5tLB3xD;
-        "neoforge-1.20.1" = _h5tLB3xD;
-        "neoforge-1.21.1" = _aeb62qLL;
-        "neoforge-1.21" = _aeb62qLL;
-        "quilt-1.20" = _HqyIx5jG;
-        "quilt-1.20.1" = _HqyIx5jG;
-        "quilt-1.21.1" = _aeb62qLL;
-        "quilt-1.21" = _aeb62qLL;
+        "NCgqKEpb" = _NCgqKEpb;
+        "JgdHYEAR" = _JgdHYEAR;
+        "Bdt26prD" = _Bdt26prD;
+        "WJL9vJnd" = _WJL9vJnd;
+        "1yCpekFh" = _1yCpekFh;
+        "BH89aaSF" = _BH89aaSF;
+        "fabric-1.20" = _BH89aaSF;
+        "fabric-1.20.1" = _BH89aaSF;
+        "fabric-1.21.1" = _1yCpekFh;
+        "fabric-1.21" = _1yCpekFh;
+        "forge-1.20" = _BH89aaSF;
+        "forge-1.20.1" = _BH89aaSF;
+        "forge-1.21.1" = _1yCpekFh;
+        "forge-1.21" = _1yCpekFh;
+        "neoforge-1.20" = _BH89aaSF;
+        "neoforge-1.20.1" = _BH89aaSF;
+        "neoforge-1.21.1" = _1yCpekFh;
+        "neoforge-1.21" = _1yCpekFh;
+        "quilt-1.20" = _BH89aaSF;
+        "quilt-1.20.1" = _BH89aaSF;
+        "quilt-1.21.1" = _1yCpekFh;
+        "quilt-1.21" = _1yCpekFh;
         "pkg-1.0.0" = _mp0mIpSv;
         "pkg-1.1.0" = _WofyJ6YI;
         "pkg-1.2.0-fabric-1.21.1" = _i3qmAWms;
@@ -410,7 +446,13 @@ let
         "pkg-2.2.0-fabric-1.20.1" = _h5tLB3xD;
         "pkg-2.2.1-fabric-1.21.1" = _aeb62qLL;
         "pkg-2.2.1-fabric-1.20.1" = _HqyIx5jG;
-        "default" = _HqyIx5jG;
+        "pkg-3.0.21-fabric-1.21.1" = _NCgqKEpb;
+        "pkg-3.0.21-fabric-1.20.1" = _JgdHYEAR;
+        "pkg-3.0.22-fabric-1.21.1" = _Bdt26prD;
+        "pkg-3.0.22-fabric-1.20.1" = _WJL9vJnd;
+        "pkg-3.0.23-fabric-1.21.1" = _1yCpekFh;
+        "pkg-3.0.23-fabric-1.20.1" = _BH89aaSF;
+        "default" = _BH89aaSF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mebahels-creatures-draugr";

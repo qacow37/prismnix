@@ -86,6 +86,16 @@ let
             "file" = "SimpleAutoSprint-1.0.0-1.21.1.jar";
             "hash" = "sha512-Q+Bge5FO+BjZtW1fYN5vUx7FPoV9VX7Z66/quJ3AbhgElmaYDGhJODfqEIedcNI/S6isHJmiYA3EOIGBpwG6MQ==";
         };
+        _OUw2Uspg = {
+            "id" = "OUw2Uspg";
+            "file" = "SimpleAutoSprint-1.0.1-26.3.jar";
+            "hash" = "sha512-i3uuDAM7jk9SELt5icRheEJL6YsCf+92Hqr3mItonLcuIT1JvIys0NfSP06ac9MrUmhMf9WQyRIeDAdq7EixLw==";
+        };
+        _OVCAlpFI = {
+            "id" = "OVCAlpFI";
+            "file" = "SimpleAutoSprint-1.0.2-1.21.11.jar";
+            "hash" = "sha512-Qkc8e+3lVJkYx2EMRAnoMID6Gj9oKLLt4h5EDGe5wJQ9zDg3FsKm33eX2IOy94yzbaNm98/6sFZ/+EeAfIrp6w==";
+        };
     in {
         "hZwFos15" = _hZwFos15;
         "lxuwEQsb" = _lxuwEQsb;
@@ -104,7 +114,9 @@ let
         "XnrbFlAk" = _XnrbFlAk;
         "gMv4s0ND" = _gMv4s0ND;
         "6RaYn3vD" = _6RaYn3vD;
-        "fabric-1.21.11" = _HO9Fc93P;
+        "OUw2Uspg" = _OUw2Uspg;
+        "OVCAlpFI" = _OVCAlpFI;
+        "fabric-1.21.11" = _OVCAlpFI;
         "fabric-26.2" = _y2KrIuTw;
         "fabric-26.1" = _V5hFnbEr;
         "fabric-26.1.1" = _V5hFnbEr;
@@ -119,6 +131,7 @@ let
         "fabric-1.21.3" = _XnrbFlAk;
         "fabric-1.21.2" = _gMv4s0ND;
         "fabric-1.21.1" = _6RaYn3vD;
+        "fabric-26.3" = _OUw2Uspg;
         "quilt-1.21.11" = _lxuwEQsb;
         "pkg-1.0.0" = _NpidigUt;
         "pkg-1.0.1" = _y2KrIuTw;
@@ -132,7 +145,9 @@ let
         "pkg-1.0.0-1.21.3" = _XnrbFlAk;
         "pkg-1.0.0-1.21.2" = _gMv4s0ND;
         "pkg-1.0.0-1.21.1" = _6RaYn3vD;
-        "default" = _6RaYn3vD;
+        "pkg-1.0.1-26.3" = _OUw2Uspg;
+        "pkg-1.0.2-1.21.11" = _OVCAlpFI;
+        "default" = _OVCAlpFI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-auto-sprint";

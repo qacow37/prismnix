@@ -3491,6 +3491,16 @@ let
             "file" = "modernfix-forge-5.28.8+mc1.20.1.jar";
             "hash" = "sha512-rL6VZ6+AcssZb4F1hDjSUL8Oj8LbK1RddKDh5OvSAje8gLDo8BwZ1jWHB8owCXe1klthdqeTtYzP6vKk3C7NVw==";
         };
+        _bN1zN6sT = {
+            "id" = "bN1zN6sT";
+            "file" = "modernfix-forge-5.28.9+mc1.20.1.jar";
+            "hash" = "sha512-MDDJJMmwWf5xVMBtTGwGHrFSxcVDIHzfHohHdarDSEK4wtJ5q/E+l6B3ooNbhF793HF/EdbxNMmdUzXRIHVAJg==";
+        };
+        _bxqTIGhS = {
+            "id" = "bxqTIGhS";
+            "file" = "modernfix-neoforge-5.28.0+mc1.21.1.jar";
+            "hash" = "sha512-Ng5vEMo8iMZdOleaF5kLuaOFIhN2lI5psHhW9xQAsoOBW3RrfoyEShy1ODCivzT7fU8vBg/aRqg1X0WzoriNkA==";
+        };
     in {
         "YmKitGGB" = _YmKitGGB;
         "bakWifEu" = _bakWifEu;
@@ -4190,12 +4200,14 @@ let
         "PJeJimdc" = _PJeJimdc;
         "WGwPXD1c" = _WGwPXD1c;
         "Jj02bs5k" = _Jj02bs5k;
+        "bN1zN6sT" = _bN1zN6sT;
+        "bxqTIGhS" = _bxqTIGhS;
         "forge-1.16.5" = _Cc0b1kXl;
         "forge-1.18.2" = _Vlkqd178;
         "forge-1.19.2" = _FqoRZlrr;
         "forge-1.19.4" = _NufUMuUS;
         "forge-1.20" = _euvIjfw2;
-        "forge-1.20.1" = _Jj02bs5k;
+        "forge-1.20.1" = _bN1zN6sT;
         "forge-1.16.4" = _Cc0b1kXl;
         "forge-1.20.2" = _6IhNexn2;
         "fabric-1.16.5" = _mDqpjmKe;
@@ -4232,7 +4244,7 @@ let
         "neoforge-1.20.5" = _QXdjmNRb;
         "neoforge-1.20.6" = _g8YTb1tk;
         "neoforge-1.21" = _HFaBErrM;
-        "neoforge-1.21.1" = _ZDZENbHH;
+        "neoforge-1.21.1" = _bxqTIGhS;
         "neoforge-1.21.4" = _xbg7UvQT;
         "neoforge-26.1" = _kVUTFg9G;
         "neoforge-26.1.2" = _J49h1v4I;
@@ -4643,7 +4655,9 @@ let
         "pkg-5.27.93+mc1.20.1" = _PJeJimdc;
         "pkg-5.28.0+mc1.20.1" = _WGwPXD1c;
         "pkg-5.28.8+mc1.20.1" = _Jj02bs5k;
-        "default" = _Jj02bs5k;
+        "pkg-5.28.9+mc1.20.1" = _bN1zN6sT;
+        "pkg-5.28.0+mc1.21.1" = _bxqTIGhS;
+        "default" = _bxqTIGhS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modernfix";

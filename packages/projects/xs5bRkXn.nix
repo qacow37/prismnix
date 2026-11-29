@@ -176,6 +176,21 @@ let
             "file" = "screenshot-manager-enhanced-2.1.0-1.21.11.jar";
             "hash" = "sha512-D+L5T7IzBzHWwbcdJJE1vbPY72kEJtcCijc4v/m6j7QQLlr61pQWgkVP6OBtkbn79YayAvXwOmJgDsTqRYXjaA==";
         };
+        _hhUgoTKD = {
+            "id" = "hhUgoTKD";
+            "file" = "screenshot-manager-enhanced-3.0.0-26.1.2.jar";
+            "hash" = "sha512-hln0dcz6sscc7IIz/I7JIGRnqVQyWIcxpuiow9wNdFSygFiV77UP+F8/5UhVIEedurTH0oh4Trlc+Ee3rjznLA==";
+        };
+        _H22prvSW = {
+            "id" = "H22prvSW";
+            "file" = "screenshot-manager-enhanced-3.0.0-26.2.jar";
+            "hash" = "sha512-coAgoO6e8tA0fSf1O/qopSKGrn6pEVUPqiG+uWeS/cPtogU7PxnoN7Ap1PHoU2GKFf+sz48PcxzZRx6Jt9o/Ng==";
+        };
+        _TwMFqMzl = {
+            "id" = "TwMFqMzl";
+            "file" = "screenshot-manager-enhanced-3.0.0-1.21.11.jar";
+            "hash" = "sha512-cCVNuXnKnYBIKeEM+qgm41GEmvnNWatPPiUSPzubb5PL3IC/oSpdKN/IwSnX1dcBBQeuBu8WmNdhwzZyGhb86w==";
+        };
     in {
         "LfTJUh5v" = _LfTJUh5v;
         "pMOCDrQV" = _pMOCDrQV;
@@ -212,8 +227,11 @@ let
         "Mf2AyYUv" = _Mf2AyYUv;
         "9YNaMdgZ" = _9YNaMdgZ;
         "Z5rJdNGg" = _Z5rJdNGg;
+        "hhUgoTKD" = _hhUgoTKD;
+        "H22prvSW" = _H22prvSW;
+        "TwMFqMzl" = _TwMFqMzl;
         "fabric-1.21.10" = _8e9MekPG;
-        "fabric-1.21.11" = _Z5rJdNGg;
+        "fabric-1.21.11" = _TwMFqMzl;
         "fabric-1.21.8" = _twuEa2GH;
         "fabric-1.21.5" = _Fjqkbc4q;
         "fabric-1.21.4" = _425lwc82;
@@ -221,8 +239,8 @@ let
         "fabric-1.21.1" = _wVBGj1T7;
         "fabric-1.20.5" = _W95ITTJg;
         "fabric-1.20.6" = _W95ITTJg;
-        "fabric-26.1.2" = _Mf2AyYUv;
-        "fabric-26.2" = _9YNaMdgZ;
+        "fabric-26.1.2" = _hhUgoTKD;
+        "fabric-26.2" = _H22prvSW;
         "pkg-1.0.0" = _LfTJUh5v;
         "pkg-1.1.0-1.21.11" = _pMOCDrQV;
         "pkg-1.1.0-1.21.10" = _MLYgFFZe;
@@ -258,7 +276,10 @@ let
         "pkg-v2.1.0+26.1.2" = _Mf2AyYUv;
         "pkg-v2.1.0+26.2" = _9YNaMdgZ;
         "pkg-v2.1.0+1.21.11" = _Z5rJdNGg;
-        "default" = _Z5rJdNGg;
+        "pkg-v3.0.0+26.1.2" = _hhUgoTKD;
+        "pkg-v3.0.0+26.2" = _H22prvSW;
+        "pkg-v3.0.0+1.21.11" = _TwMFqMzl;
+        "default" = _TwMFqMzl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "screenshot-manager-enhanced";

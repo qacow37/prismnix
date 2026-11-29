@@ -86,6 +86,11 @@ let
             "file" = "extra_gauges-2.1.3.jar";
             "hash" = "sha512-O2zAtu8NIihOJFbp3+OfoeymrfbZMmgjftxqEhx1KV7MjXaZf/tSzAbUM2JM2RYdoUSmez+2GXPjXOb/iyEghQ==";
         };
+        _nfiXMLiA = {
+            "id" = "nfiXMLiA";
+            "file" = "extra_gauges-2.2.0.jar";
+            "hash" = "sha512-dsyDssHOSTFNLXiLqllBbQvm7aQbvAtzxtrXRAXy4amm3huL5GCXpPw3Z6wuJkUikFxOMRmF+hlBqqnxqEwZGA==";
+        };
     in {
         "ioWFLqfJ" = _ioWFLqfJ;
         "jU8WnmFW" = _jU8WnmFW;
@@ -104,7 +109,8 @@ let
         "ZbA0Ejq9" = _ZbA0Ejq9;
         "7ogQOYHA" = _7ogQOYHA;
         "xtIBXji9" = _xtIBXji9;
-        "neoforge-1.21.1" = _xtIBXji9;
+        "nfiXMLiA" = _nfiXMLiA;
+        "neoforge-1.21.1" = _nfiXMLiA;
         "forge-1.20.1" = _ZbA0Ejq9;
         "pkg-1.0.0-rc4" = _ioWFLqfJ;
         "pkg-1.1.0-beta" = _kyDON0kP;
@@ -120,7 +126,8 @@ let
         "pkg-2.0.7" = _ZbA0Ejq9;
         "pkg-2.1.2" = _7ogQOYHA;
         "pkg-2.1.3" = _xtIBXji9;
-        "default" = _xtIBXji9;
+        "pkg-2.2.0" = _nfiXMLiA;
+        "default" = _nfiXMLiA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extra-gauges";

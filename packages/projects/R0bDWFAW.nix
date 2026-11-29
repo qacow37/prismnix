@@ -446,6 +446,11 @@ let
             "file" = "touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar";
             "hash" = "sha512-FHvBD1zHFZ7hbEkYeVFVs+Us9rq14J9YjtP+wU+LR7vFEpSLuP7zA0akf+uiaSttviB4HGzB3B0sa5N3qWSbvg==";
         };
+        _OWz8ZVwo = {
+            "id" = "OWz8ZVwo";
+            "file" = "touhoulittlemaid-1.5.4-neoforge+mc1.21.1.jar";
+            "hash" = "sha512-a6zrApv4Yxl3YnuYvZ7peUFOioQ01AodK3mQdUoT3QezCNLyEGUk120H98nS3Uhk/qSvINuIvdDXR8JxWuKffQ==";
+        };
     in {
         "DnOWF7rj" = _DnOWF7rj;
         "LelcRmk9" = _LelcRmk9;
@@ -536,6 +541,7 @@ let
         "Dbjwcs2u" = _Dbjwcs2u;
         "g1SKoGQJ" = _g1SKoGQJ;
         "tXG1TkGx" = _tXG1TkGx;
+        "OWz8ZVwo" = _OWz8ZVwo;
         "forge-1.16.5" = _DnOWF7rj;
         "forge-1.18.2" = _myXNTzCd;
         "forge-1.19.2" = _owv33L2M;
@@ -546,7 +552,7 @@ let
         "forge-1.19" = _owv33L2M;
         "forge-1.19.1" = _owv33L2M;
         "neoforge-1.21" = _sEzEsHRj;
-        "neoforge-1.21.1" = _tXG1TkGx;
+        "neoforge-1.21.1" = _OWz8ZVwo;
         "pkg-1.1.7" = _90Bm5Jv7;
         "pkg-1.1.8" = _shTedfcQ;
         "pkg-1.1.8-hotfix" = _Ddn0DrEw;
@@ -596,7 +602,8 @@ let
         "pkg-1.5.2-neoforge+mc1.21.1" = _Dbjwcs2u;
         "pkg-1.5.3-forge+mc1.20.1" = _g1SKoGQJ;
         "pkg-1.5.3-neoforge+mc1.21.1" = _tXG1TkGx;
-        "default" = _tXG1TkGx;
+        "pkg-1.5.4-neoforge+mc1.21.1" = _OWz8ZVwo;
+        "default" = _OWz8ZVwo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "touhou-little-maid";

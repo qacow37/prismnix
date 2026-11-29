@@ -1,0 +1,136 @@
+{lib, callPackage, ...}:
+let
+    versions = (let
+        _sudnppt5 = {
+            "id" = "sudnppt5";
+            "file" = "Silver's Ray Cast Library - v.1.0.zip";
+            "hash" = "sha512-feT04q08Nd7Z1dWZwqK2aI7RkbfccYCIEECfJS53Eu7Q2SWRzrADvfgfbeRyntE7EKUoBUoW+OE+2DPmKf8VtQ==";
+        };
+        _gZFpj9ie = {
+            "id" = "gZFpj9ie";
+            "file" = "silvers_ray-cast-library-1.0.jar";
+            "hash" = "sha512-e9ZwINLfZm/ysjSZh7HgkcujSaW6hDov+hRGK6euz49IP5NLwEmQVZkxxKluqHBNd31AiUVbW6ITdOzwn2d2Mg==";
+        };
+        _kutQfjyC = {
+            "id" = "kutQfjyC";
+            "file" = "Silver's Ray Cast Library - v.1.1.zip";
+            "hash" = "sha512-VboqT+on8+Jzbsptfb5METqRb/FZGqrK2zjeNCbNM4eRKtgor4nsJWb+un+OB3HADxLPFisQM0SZ4/AXfBlOmA==";
+        };
+        _3zfGcKbL = {
+            "id" = "3zfGcKbL";
+            "file" = "silvers_ray-cast-library-1.1.jar";
+            "hash" = "sha512-tuS+B0lFo871FWfXrSENeOp1O7DG1ZSwq/9MwD0HYoQJLSHkDGwvjv+QPvdvvBkCbUOM81IpQQBH9F4Yik087Q==";
+        };
+    in {
+        "sudnppt5" = _sudnppt5;
+        "gZFpj9ie" = _gZFpj9ie;
+        "kutQfjyC" = _kutQfjyC;
+        "3zfGcKbL" = _3zfGcKbL;
+        "datapack-1.21" = _kutQfjyC;
+        "datapack-1.21.1" = _kutQfjyC;
+        "datapack-1.21.10" = _kutQfjyC;
+        "datapack-1.21.11" = _kutQfjyC;
+        "datapack-1.21.2" = _kutQfjyC;
+        "datapack-1.21.3" = _kutQfjyC;
+        "datapack-1.21.4" = _kutQfjyC;
+        "datapack-1.21.5" = _kutQfjyC;
+        "datapack-1.21.6" = _kutQfjyC;
+        "datapack-1.21.7" = _kutQfjyC;
+        "datapack-1.21.8" = _kutQfjyC;
+        "datapack-1.21.9" = _kutQfjyC;
+        "datapack-26.1" = _kutQfjyC;
+        "datapack-26.1.1" = _kutQfjyC;
+        "datapack-26.1.2" = _kutQfjyC;
+        "datapack-26.2" = _kutQfjyC;
+        "datapack-26.3" = _kutQfjyC;
+        "fabric-1.21" = _3zfGcKbL;
+        "fabric-1.21.1" = _3zfGcKbL;
+        "fabric-1.21.10" = _3zfGcKbL;
+        "fabric-1.21.11" = _3zfGcKbL;
+        "fabric-1.21.2" = _3zfGcKbL;
+        "fabric-1.21.3" = _3zfGcKbL;
+        "fabric-1.21.4" = _3zfGcKbL;
+        "fabric-1.21.5" = _3zfGcKbL;
+        "fabric-1.21.6" = _3zfGcKbL;
+        "fabric-1.21.7" = _3zfGcKbL;
+        "fabric-1.21.8" = _3zfGcKbL;
+        "fabric-1.21.9" = _3zfGcKbL;
+        "fabric-26.1" = _3zfGcKbL;
+        "fabric-26.1.1" = _3zfGcKbL;
+        "fabric-26.1.2" = _3zfGcKbL;
+        "fabric-26.2" = _3zfGcKbL;
+        "fabric-26.3" = _3zfGcKbL;
+        "forge-1.21" = _3zfGcKbL;
+        "forge-1.21.1" = _3zfGcKbL;
+        "forge-1.21.10" = _3zfGcKbL;
+        "forge-1.21.11" = _3zfGcKbL;
+        "forge-1.21.2" = _3zfGcKbL;
+        "forge-1.21.3" = _3zfGcKbL;
+        "forge-1.21.4" = _3zfGcKbL;
+        "forge-1.21.5" = _3zfGcKbL;
+        "forge-1.21.6" = _3zfGcKbL;
+        "forge-1.21.7" = _3zfGcKbL;
+        "forge-1.21.8" = _3zfGcKbL;
+        "forge-1.21.9" = _3zfGcKbL;
+        "forge-26.1" = _3zfGcKbL;
+        "forge-26.1.1" = _3zfGcKbL;
+        "forge-26.1.2" = _3zfGcKbL;
+        "forge-26.2" = _3zfGcKbL;
+        "forge-26.3" = _3zfGcKbL;
+        "neoforge-1.21" = _3zfGcKbL;
+        "neoforge-1.21.1" = _3zfGcKbL;
+        "neoforge-1.21.10" = _3zfGcKbL;
+        "neoforge-1.21.11" = _3zfGcKbL;
+        "neoforge-1.21.2" = _3zfGcKbL;
+        "neoforge-1.21.3" = _3zfGcKbL;
+        "neoforge-1.21.4" = _3zfGcKbL;
+        "neoforge-1.21.5" = _3zfGcKbL;
+        "neoforge-1.21.6" = _3zfGcKbL;
+        "neoforge-1.21.7" = _3zfGcKbL;
+        "neoforge-1.21.8" = _3zfGcKbL;
+        "neoforge-1.21.9" = _3zfGcKbL;
+        "neoforge-26.1" = _3zfGcKbL;
+        "neoforge-26.1.1" = _3zfGcKbL;
+        "neoforge-26.1.2" = _3zfGcKbL;
+        "neoforge-26.2" = _3zfGcKbL;
+        "neoforge-26.3" = _3zfGcKbL;
+        "quilt-1.21" = _3zfGcKbL;
+        "quilt-1.21.1" = _3zfGcKbL;
+        "quilt-1.21.10" = _3zfGcKbL;
+        "quilt-1.21.11" = _3zfGcKbL;
+        "quilt-1.21.2" = _3zfGcKbL;
+        "quilt-1.21.3" = _3zfGcKbL;
+        "quilt-1.21.4" = _3zfGcKbL;
+        "quilt-1.21.5" = _3zfGcKbL;
+        "quilt-1.21.6" = _3zfGcKbL;
+        "quilt-1.21.7" = _3zfGcKbL;
+        "quilt-1.21.8" = _3zfGcKbL;
+        "quilt-1.21.9" = _3zfGcKbL;
+        "quilt-26.1" = _3zfGcKbL;
+        "quilt-26.1.1" = _3zfGcKbL;
+        "quilt-26.1.2" = _3zfGcKbL;
+        "quilt-26.2" = _3zfGcKbL;
+        "quilt-26.3" = _3zfGcKbL;
+        "pkg-1.0" = _sudnppt5;
+        "pkg-1.0+mod" = _gZFpj9ie;
+        "pkg-1.1" = _kutQfjyC;
+        "pkg-1.1+mod" = _3zfGcKbL;
+        "default" = _3zfGcKbL;
+    });
+    fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
+        name = "silvers_ray-cast-library";
+        id = "aayJAD9u";
+        type = "mod";
+        versions = versions;
+        meta = {
+            license = lib.getLicenseFromSpdxIdOr "LicenseRef-All-Rights-Reserved" {
+                free = false;
+                deprecated = false;
+                redistributable = false;
+                fullName = "LicenseRef-All-Rights-Reserved";
+                shortName = "LicenseRef-All-Rights-Reserved";
+                url = null;
+            };
+        };
+    };
+in callPackage fn {}

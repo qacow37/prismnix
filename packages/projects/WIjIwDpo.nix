@@ -541,6 +541,16 @@ let
             "file" = "elementals-fabric-1.21.1-5.1.6.jar";
             "hash" = "sha512-yRMUNI4zASJXXo+ULKobCW9j6qWyWWUw42On/7ByEnIfuX5LIa5nJtCENNvNv/dmrabD3qn8nylW3H3Muwngjg==";
         };
+        _1DXTStTW = {
+            "id" = "1DXTStTW";
+            "file" = "elementals-fabric-1.21.1-5.1.7.jar";
+            "hash" = "sha512-RnuQ7oFLnoh3ofSceY/1LXHMO+rmabie44yKrG1DCFcVvL9L3GPqRAWj3CKU923vzDxYAmA1RTGLeBPrvNmOcg==";
+        };
+        _E9PxuDhQ = {
+            "id" = "E9PxuDhQ";
+            "file" = "elementals-neoforge-1.21.1-5.1.7.jar";
+            "hash" = "sha512-eNjyzLXaPBsumKPEmqgW4BSQ7DTCGXuWfGDziTSmxoABJByupIiyVGhJwVPcq0xn+a7pjj7PMUk54KJafm9Dog==";
+        };
     in {
         "h4UO5BWE" = _h4UO5BWE;
         "DnipEj5q" = _DnipEj5q;
@@ -650,9 +660,11 @@ let
         "XfHO9f29" = _XfHO9f29;
         "8FX9nSGi" = _8FX9nSGi;
         "3PjSR9wu" = _3PjSR9wu;
+        "1DXTStTW" = _1DXTStTW;
+        "E9PxuDhQ" = _E9PxuDhQ;
         "fabric-1.20.1" = _OC2KLhmH;
-        "fabric-1.21.1" = _3PjSR9wu;
-        "neoforge-1.21.1" = _8FX9nSGi;
+        "fabric-1.21.1" = _1DXTStTW;
+        "neoforge-1.21.1" = _E9PxuDhQ;
         "pkg-1.0.0" = _h4UO5BWE;
         "pkg-1.0.1" = _DnipEj5q;
         "pkg-1.0.2" = _QlHjp1bl;
@@ -737,7 +749,8 @@ let
         "pkg-5.0.4" = _O9gtWieB;
         "pkg-5.1.5" = _XfHO9f29;
         "pkg-5.1.6" = _3PjSR9wu;
-        "default" = _3PjSR9wu;
+        "pkg-5.1.7" = _E9PxuDhQ;
+        "default" = _E9PxuDhQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elemental";

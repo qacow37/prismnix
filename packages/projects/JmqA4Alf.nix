@@ -681,6 +681,41 @@ let
             "file" = "litematica-material-hud-1.0.39+1.21.11.jar";
             "hash" = "sha512-dE3FYKcbd0ih9fNXoTWIa5eOR9Eps8CN10++h9oCaZR1etVcPLEyLhoYcvKCs0GUGYosJgGNgz0NnHreIBxiqA==";
         };
+        _NDkiyRIw = {
+            "id" = "NDkiyRIw";
+            "file" = "litematica-material-hud-1.0.40+26.3.jar";
+            "hash" = "sha512-c6LdQOIpVCmRVj23yrHfH/tE0PTk7t2xbb7hFortzGRNj3zwK5h+g6w2UVPmPFUxvAVt1AkUNuHs/QznWv1H7w==";
+        };
+        _JUaKXXvj = {
+            "id" = "JUaKXXvj";
+            "file" = "litematica-material-hud-1.0.41+26.3.jar";
+            "hash" = "sha512-elTfqNi6PJ1y7N1lJCIpJ+hrWJ4Y/GVyLQT5nNFur13qDlJTMTwqeonm7YgGe8mcMiKpU9tY0i1LhN5MGCLwTw==";
+        };
+        _foa1IwyX = {
+            "id" = "foa1IwyX";
+            "file" = "litematica-material-hud-1.0.41+26.2.jar";
+            "hash" = "sha512-lOI1TcfFyeURmgQ2shfrGA2NYkQ/tYpD4yXCCdWqcfhAL7e4iXtbIOWdKpOCYZ30Mb4vJCT+zxEx8EtfyK5rmg==";
+        };
+        _F16zrVPz = {
+            "id" = "F16zrVPz";
+            "file" = "litematica-material-hud-1.0.41+1.21.11.jar";
+            "hash" = "sha512-Mx/5jfMfvC6BHGoQLpstGjrMrdnn/Z6qMYORudAt/ls0AJZ9BaoeWEc1n/ZN6Vf7G/AM8Yn4xg/URdrBZRaLbQ==";
+        };
+        _PyPlecil = {
+            "id" = "PyPlecil";
+            "file" = "litematica-material-hud-1.0.42+26.3.jar";
+            "hash" = "sha512-k1GEIdz8pA0i7IsFvFixlz7e48PiAswD8FjHovemL5e/08g7RWYh7gdoPhEQ4YHNa+YnQgwxsBAlhyFwOo7aQA==";
+        };
+        _3VyKp3c0 = {
+            "id" = "3VyKp3c0";
+            "file" = "litematica-material-hud-1.0.42+26.2.jar";
+            "hash" = "sha512-Pr/3OOP+nbzCvLO0j9F72wzg4/Qs66iIdPk+WGBDZCit5Kc92OFG5F1wLkRnobGyRr2wmDRVMg3e6/4exX4JtA==";
+        };
+        _JoMm5JQC = {
+            "id" = "JoMm5JQC";
+            "file" = "litematica-material-hud-1.0.42+1.21.11.jar";
+            "hash" = "sha512-2o4izs35tGux3ymOvyjtd8VQ5OAdUK0RHxJTh8UZtP/H2TSr5UKABxWMCO3wZo7heKkywZ9CpoSz8dBFjYXXCA==";
+        };
     in {
         "z2IZqkAA" = _z2IZqkAA;
         "WtOCkLpA" = _WtOCkLpA;
@@ -818,12 +853,19 @@ let
         "sktlyqbU" = _sktlyqbU;
         "QmTA0UIz" = _QmTA0UIz;
         "PuGH4lnx" = _PuGH4lnx;
-        "fabric-26.2" = _QmTA0UIz;
-        "fabric-1.21.11" = _PuGH4lnx;
+        "NDkiyRIw" = _NDkiyRIw;
+        "JUaKXXvj" = _JUaKXXvj;
+        "foa1IwyX" = _foa1IwyX;
+        "F16zrVPz" = _F16zrVPz;
+        "PyPlecil" = _PyPlecil;
+        "3VyKp3c0" = _3VyKp3c0;
+        "JoMm5JQC" = _JoMm5JQC;
+        "fabric-26.2" = _3VyKp3c0;
+        "fabric-1.21.11" = _JoMm5JQC;
         "fabric-26.1" = _8wVTpizB;
         "fabric-26.1.1" = _8wVTpizB;
         "fabric-26.1.2" = _8wVTpizB;
-        "fabric-26.3" = _sktlyqbU;
+        "fabric-26.3" = _PyPlecil;
         "pkg-0.0.1+26.2" = _z2IZqkAA;
         "pkg-0.0.2+26.2" = _WtOCkLpA;
         "pkg-0.0.2+1.21.11" = _S45x0GGc;
@@ -960,7 +1002,14 @@ let
         "pkg-1.0.39+26.3" = _sktlyqbU;
         "pkg-1.0.39+26.2" = _QmTA0UIz;
         "pkg-1.0.39+1.21.11" = _PuGH4lnx;
-        "default" = _PuGH4lnx;
+        "pkg-1.0.40+26.3" = _NDkiyRIw;
+        "pkg-1.0.41+26.3" = _JUaKXXvj;
+        "pkg-1.0.41+26.2" = _foa1IwyX;
+        "pkg-1.0.41+1.21.11" = _F16zrVPz;
+        "pkg-1.0.42+26.3" = _PyPlecil;
+        "pkg-1.0.42+26.2" = _3VyKp3c0;
+        "pkg-1.0.42+1.21.11" = _JoMm5JQC;
+        "default" = _JoMm5JQC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "material-hud";

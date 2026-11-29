@@ -96,6 +96,16 @@ let
             "file" = "remnant-3.0.0+1.21.1-fabric.jar";
             "hash" = "sha512-S9QsMOCrO+SLoYxIWPvGWeO5DU+wV7MLL9i+XPyAZHhXCy60gUIhU74w1VGjNYoIcg6DfiYXoWO8QIqHN73z7Q==";
         };
+        _twHaheo4 = {
+            "id" = "twHaheo4";
+            "file" = "remnant-3.0.1+1.21.1-neoforge.jar";
+            "hash" = "sha512-FlrFwWXXYt89qo6ewNqPUVWPrOQqrvyqbUixeFskg5BuJtAcTTyL+KQBjN7Jmo2u5wb3yIRJ5Dm8uK7okOmxKg==";
+        };
+        _wAxa4sml = {
+            "id" = "wAxa4sml";
+            "file" = "remnant-3.0.1+1.21.1-fabric.jar";
+            "hash" = "sha512-qt47qD95chiQycaJFVDlR8LEI7d8XABEOAUmGnnlhEAOhkBy2DY0tRGJV/5YMXmkLwpVeGymQb+ObhavE0sRPQ==";
+        };
     in {
         "SN6KkKel" = _SN6KkKel;
         "CeaZSmw6" = _CeaZSmw6;
@@ -116,6 +126,8 @@ let
         "riu6Ya9T" = _riu6Ya9T;
         "Twla1z8f" = _Twla1z8f;
         "7AYXvK88" = _7AYXvK88;
+        "twHaheo4" = _twHaheo4;
+        "wAxa4sml" = _wAxa4sml;
         "fabric-1.20.1" = _N4r9dXCQ;
         "fabric-1.20.2" = _d2xo9szi;
         "fabric-1.20.3" = _d2xo9szi;
@@ -123,7 +135,7 @@ let
         "fabric-1.20.5" = _d2xo9szi;
         "fabric-1.20.6" = _d2xo9szi;
         "fabric-1.21" = _SxLtM1ih;
-        "fabric-1.21.1" = _7AYXvK88;
+        "fabric-1.21.1" = _wAxa4sml;
         "quilt-1.20.1" = _N4r9dXCQ;
         "quilt-1.20.2" = _d2xo9szi;
         "quilt-1.20.3" = _d2xo9szi;
@@ -134,7 +146,7 @@ let
         "forge-1.20.1" = _riu6Ya9T;
         "neoforge-1.20.1" = _riu6Ya9T;
         "neoforge-1.21" = _QxBv8FQb;
-        "neoforge-1.21.1" = _Twla1z8f;
+        "neoforge-1.21.1" = _twHaheo4;
         "pkg-0.6.5+1.20.1" = _SN6KkKel;
         "pkg-1.0.0-beta.1+1.20.1" = _CeaZSmw6;
         "pkg-1.0.0+1.20.1-fabric" = _nF8fYa4X;
@@ -154,7 +166,9 @@ let
         "pkg-2.0.0+1.20.1-beta.4-forge" = _riu6Ya9T;
         "pkg-3.0.0+1.21.1-neoforge" = _Twla1z8f;
         "pkg-3.0.0+1.21.1-fabric" = _7AYXvK88;
-        "default" = _7AYXvK88;
+        "pkg-3.0.1+1.21.1-neoforge" = _twHaheo4;
+        "pkg-3.0.1+1.21.1-fabric" = _wAxa4sml;
+        "default" = _wAxa4sml;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "opc-directors-cut";

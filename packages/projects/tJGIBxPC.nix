@@ -241,6 +241,11 @@ let
             "file" = "mi-tweaks-1.9.7-1.21.1.jar";
             "hash" = "sha512-LxoufuLZ+UlV5SPS+WS3iG+AI2VQfXBE3jj+ytAb5cgLuZorGrdjkqAafeoF0d908tgirwFKpoodupqxMmFg7Q==";
         };
+        _hs3h4Enw = {
+            "id" = "hs3h4Enw";
+            "file" = "mi-tweaks-1.9.8-1.21.1.jar";
+            "hash" = "sha512-Ja/WvZ7anFTy86Cse52ze26GClMiWpW3VlvgOJqxD0TtpkhEDS5LTmD0WXTpjBYrezUxjfV0QzZ6AnMpOuJvUg==";
+        };
     in {
         "e2s65qrn" = _e2s65qrn;
         "qYgInF9D" = _qYgInF9D;
@@ -290,9 +295,10 @@ let
         "Nm3Lzvre" = _Nm3Lzvre;
         "pE9B1wce" = _pE9B1wce;
         "sh0Epvpp" = _sh0Epvpp;
+        "hs3h4Enw" = _hs3h4Enw;
         "neoforge-1.20.4" = _X2tqhFnG;
         "neoforge-1.21" = _o36NkFhO;
-        "neoforge-1.21.1" = _sh0Epvpp;
+        "neoforge-1.21.1" = _hs3h4Enw;
         "pkg-1.0.0+1.20.4" = _e2s65qrn;
         "pkg-1.0.1+1.20.4" = _qYgInF9D;
         "pkg-1.0.2+1.20.4" = _fpqIm9jk;
@@ -341,7 +347,8 @@ let
         "pkg-1.9.5-1.21.1" = _Nm3Lzvre;
         "pkg-1.9.6-1.21.1" = _pE9B1wce;
         "pkg-1.9.7-1.21.1" = _sh0Epvpp;
-        "default" = _sh0Epvpp;
+        "pkg-1.9.8-1.21.1" = _hs3h4Enw;
+        "default" = _hs3h4Enw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mi-tweaks";

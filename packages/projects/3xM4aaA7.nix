@@ -101,6 +101,11 @@ let
             "file" = "holo-utils-26.3.0.jar";
             "hash" = "sha512-LzAiZQoPosoTO3CaQ70nPSEHF17yB1FNIZtBUd0WIsMo+uimbVWpdPUhLh2AqOpReNKzHJPQTD2GUZ9R+00neQ==";
         };
+        _371rgFWs = {
+            "id" = "371rgFWs";
+            "file" = "holo-utils-26.3.1.jar";
+            "hash" = "sha512-kDT/RGP9X8oe4eTivBIFabRKM3K0xOvpS8wUyfIagtmeZuKad2+6qWxQzVJaqMX67jSTh8pXzVeWcGhPjzzpIw==";
+        };
     in {
         "tKup9P8J" = _tKup9P8J;
         "uxaHnL25" = _uxaHnL25;
@@ -122,6 +127,7 @@ let
         "UwCq34Mo" = _UwCq34Mo;
         "IOKMW0hU" = _IOKMW0hU;
         "FKtEL6ju" = _FKtEL6ju;
+        "371rgFWs" = _371rgFWs;
         "fabric-1.21.4" = _zMMJOHCp;
         "fabric-1.21.5" = _SAbLzFDo;
         "fabric-1.21.6" = _b96cMb3a;
@@ -134,7 +140,7 @@ let
         "fabric-26.1.1" = _OEkVTEDR;
         "fabric-26.1.2" = _OEkVTEDR;
         "fabric-26.2" = _IOKMW0hU;
-        "fabric-26.3" = _FKtEL6ju;
+        "fabric-26.3" = _371rgFWs;
         "pkg-1.2-Lite" = _tKup9P8J;
         "pkg-1.3-Lite" = _uxaHnL25;
         "pkg-1.4-Lite" = _fEopzEFr;
@@ -154,7 +160,8 @@ let
         "pkg-1.7.1-Lite" = _oIsnXoAo;
         "pkg-26.2.0" = _IOKMW0hU;
         "pkg-26.3.0" = _FKtEL6ju;
-        "default" = _FKtEL6ju;
+        "pkg-26.3.1" = _371rgFWs;
+        "default" = _371rgFWs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-fog-+-fullbright";

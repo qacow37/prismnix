@@ -366,6 +366,16 @@ let
             "file" = "little-big-redstone-1.9.14-1.21.1.jar";
             "hash" = "sha512-D5uwEuBxVkJ0eqc33YKK05yl7qTCZAQzacNlZlyDnrMztZYJzvL/wBCDWCFvCLQfdbagYB1m+HmAU1axJAjdLA==";
         };
+        _bhXEoOF9 = {
+            "id" = "bhXEoOF9";
+            "file" = "little-big-redstone-1.9.15-1.21.1.jar";
+            "hash" = "sha512-bRBKyah3Ok+MF1yBuLtbklQZ5+ybt8eXSmnrWxM2n1DGviK3Oy+/EJ++32BQf/Eze8zwGoN5xMdVlIo29GdX6w==";
+        };
+        _Oic8xmDB = {
+            "id" = "Oic8xmDB";
+            "file" = "little-big-redstone-1.9.13-26.1.2.jar";
+            "hash" = "sha512-M+C9AwDNxzvCyRnuMLd0IRC3MnbBSak18HvWmh24KgZMwCdWyaYZi//ir9759hyN/Hh9UNoapZy5dU+cy57Vig==";
+        };
     in {
         "f4LsD9vv" = _f4LsD9vv;
         "l7tIuIAU" = _l7tIuIAU;
@@ -440,8 +450,10 @@ let
         "adNuaO6Y" = _adNuaO6Y;
         "DgXEt7b4" = _DgXEt7b4;
         "zbLE0iKe" = _zbLE0iKe;
-        "neoforge-1.21.1" = _zbLE0iKe;
-        "neoforge-26.1.2" = _DgXEt7b4;
+        "bhXEoOF9" = _bhXEoOF9;
+        "Oic8xmDB" = _Oic8xmDB;
+        "neoforge-1.21.1" = _bhXEoOF9;
+        "neoforge-26.1.2" = _Oic8xmDB;
         "pkg-1.0.0-beta-1.21.1" = _f4LsD9vv;
         "pkg-1.0.1-beta-1.21.1" = _l7tIuIAU;
         "pkg-1.0.2-beta-1.21.1" = _RqJlHgus;
@@ -515,7 +527,9 @@ let
         "pkg-1.9.11-26.1.2" = _adNuaO6Y;
         "pkg-1.9.12-26.1.2" = _DgXEt7b4;
         "pkg-1.9.14-1.21.1" = _zbLE0iKe;
-        "default" = _zbLE0iKe;
+        "pkg-1.9.15-1.21.1" = _bhXEoOF9;
+        "pkg-1.9.13-26.1.2" = _Oic8xmDB;
+        "default" = _Oic8xmDB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "little-big-redstone";

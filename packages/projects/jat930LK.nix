@@ -281,6 +281,16 @@ let
             "file" = "puyu-fabric-1.4.0b.jar";
             "hash" = "sha512-4Kxr2UGU0AZcbJUPgyOnMQ8s3P0aoZ1VJDDWfQBfgjZdVtY1TYEGZBEcj86ha4Ne3NnJcPsl8/BbMN3Y4f5YKg==";
         };
+        _l34gjiWj = {
+            "id" = "l34gjiWj";
+            "file" = "puyu-fabric-1.4.1.jar";
+            "hash" = "sha512-KrH11kDd/JNJL1S9dVVYDVDvfDoSR+RUsbMuGNy6bjTYUlEvcP8BYsa/wb8GH3nl/EYgJgivIot8FA2Qz6JPYQ==";
+        };
+        _mogthkIA = {
+            "id" = "mogthkIA";
+            "file" = "puyu-forge-1.4.1.jar";
+            "hash" = "sha512-1n4i5KZv8LJFk2i5en6jmXGzWE0jlv9rBVxnRF6lLZe6oGGso8DzSY4UlboFX1t7VX9gENfXbyLj710TgW1RsQ==";
+        };
     in {
         "HUoEEhFc" = _HUoEEhFc;
         "wsPXxazy" = _wsPXxazy;
@@ -338,13 +348,15 @@ let
         "HUnXcXbO" = _HUnXcXbO;
         "5ftfgMw1" = _5ftfgMw1;
         "xOSxb9Id" = _xOSxb9Id;
-        "forge-1.20.1" = _HUnXcXbO;
+        "l34gjiWj" = _l34gjiWj;
+        "mogthkIA" = _mogthkIA;
+        "forge-1.20.1" = _mogthkIA;
         "forge-1.20.2" = _HUnXcXbO;
         "forge-1.20.3" = _HUnXcXbO;
         "forge-1.20.4" = _HUnXcXbO;
         "forge-1.20.5" = _HUnXcXbO;
         "forge-1.20.6" = _HUnXcXbO;
-        "fabric-1.20.1" = _xOSxb9Id;
+        "fabric-1.20.1" = _l34gjiWj;
         "fabric-1.20.2" = _xOSxb9Id;
         "fabric-1.20.3" = _xOSxb9Id;
         "fabric-1.20.4" = _xOSxb9Id;
@@ -381,7 +393,8 @@ let
         "pkg-1.2.4-puyu-1.20.1" = _2DDZLBh5;
         "pkg-1.4.0-puyu-1.20.1" = _5ftfgMw1;
         "pkg-1.4.0.b-puyu-1.20.1" = _xOSxb9Id;
-        "default" = _xOSxb9Id;
+        "pkg-1.4.1-puyu-1.20.1" = _mogthkIA;
+        "default" = _mogthkIA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "puyu";

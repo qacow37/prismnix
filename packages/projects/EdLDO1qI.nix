@@ -286,6 +286,11 @@ let
             "file" = "ClassArtifacts-forge-1.20.1_v2.2.3.jar";
             "hash" = "sha512-8/suSXAfYRbSbdvTNwgk0t9putsYv5/wx6ixX9g4dUnhDn2mEtO8aCBTUdFvjHPcfseaGJwXLiV26xjLY0tSvw==";
         };
+        _gN4n0oYk = {
+            "id" = "gN4n0oYk";
+            "file" = "ClassArtifacts-forge-1.20.1_v2.2.4.jar";
+            "hash" = "sha512-xclc14Ik0lDZtuk+Vg/b7A3V7Y1Kfn798mo6kcz2tVyOM+Vy1/stAYUL3nvGJzJGCom20yic/NjGWs5MpD4J0A==";
+        };
     in {
         "qL9zZe2h" = _qL9zZe2h;
         "hvabW3cE" = _hvabW3cE;
@@ -344,7 +349,8 @@ let
         "V4N3tF0V" = _V4N3tF0V;
         "GPBHY48H" = _GPBHY48H;
         "vxmrjuFk" = _vxmrjuFk;
-        "forge-1.20.1" = _vxmrjuFk;
+        "gN4n0oYk" = _gN4n0oYk;
+        "forge-1.20.1" = _gN4n0oYk;
         "forge-1.20.2" = _rR277XnF;
         "forge-1.20.3" = _rR277XnF;
         "forge-1.20.4" = _rR277XnF;
@@ -391,7 +397,8 @@ let
         "pkg-2.2.1" = _V4N3tF0V;
         "pkg-2.2.2" = _GPBHY48H;
         "pkg-2.2.3" = _vxmrjuFk;
-        "default" = _vxmrjuFk;
+        "pkg-2.2.4" = _gN4n0oYk;
+        "default" = _gN4n0oYk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rpg-class-artifacts";

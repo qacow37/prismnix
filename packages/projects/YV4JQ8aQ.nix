@@ -316,6 +316,11 @@ let
             "file" = "city_roads-2.0-fabric-26.3.jar";
             "hash" = "sha512-erlAYNyebuWQH0q9hSnPLaGa5SZAweaudzdmvsnVupe9b2PCpK2LlhGjUG4sOgYfqnU2qIxqEl2YuW2+3tLO6g==";
         };
+        _H0UGge78 = {
+            "id" = "H0UGge78";
+            "file" = "city_roads-2.1-fabric-26.3.jar";
+            "hash" = "sha512-MMbci3jiQ2mD3FtsxlHn3ZW0bdFuiLF7KBjaKCndO+xJwgt5gClwL6tAwDooMVZysCal8wkunoLT4MMDGOCcew==";
+        };
     in {
         "PnRTQcvh" = _PnRTQcvh;
         "xC1rzFe1" = _xC1rzFe1;
@@ -380,6 +385,7 @@ let
         "QUcYonuS" = _QUcYonuS;
         "8Ruy04qV" = _8Ruy04qV;
         "BycdwY0G" = _BycdwY0G;
+        "H0UGge78" = _H0UGge78;
         "neoforge-1.21.1" = _trLcQED6;
         "neoforge-1.21.3" = _pwc3klta;
         "neoforge-1.21.4" = _jKeJyu8A;
@@ -414,7 +420,7 @@ let
         "fabric-26.1.1" = _Qd7Slbk6;
         "fabric-26.1.2" = _Qd7Slbk6;
         "fabric-26.2" = _tgohdDnM;
-        "fabric-26.3" = _BycdwY0G;
+        "fabric-26.3" = _H0UGge78;
         "pkg-0.1" = _PnRTQcvh;
         "pkg-0.2" = _xC1rzFe1;
         "pkg-0.3" = _EKIiigms;
@@ -432,7 +438,8 @@ let
         "pkg-1.5" = _dQLnit45;
         "pkg-1.6" = _mckyD0v7;
         "pkg-2.0" = _BycdwY0G;
-        "default" = _BycdwY0G;
+        "pkg-2.1" = _H0UGge78;
+        "default" = _H0UGge78;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "city-roads";

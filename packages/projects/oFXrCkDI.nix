@@ -761,6 +761,11 @@ let
             "file" = "commoncapabilities-26.3-neoforge-2.11.8-402.jar";
             "hash" = "sha512-8u9/Ov/qWVaqw3bWYqboBiu4wbqDtUqERdsKREYggDfIJWgqmP6sw531Yb1lTfoymE26C0WC1tkwgJCPMf+ZGg==";
         };
+        _4Cmr8fXx = {
+            "id" = "4Cmr8fXx";
+            "file" = "commoncapabilities-26.1.2-neoforge-2.11.8-403.jar";
+            "hash" = "sha512-kcP9ep262UeYN+LMLM2tEIxEpp5AqV8xk5UJ+WoFmCPksNiIKyTlq7cd4oaEcyT0poTeBhE7J9JbmVBgwhZE/Q==";
+        };
     in {
         "v12QARWs" = _v12QARWs;
         "3OcGLGGI" = _3OcGLGGI;
@@ -914,6 +919,7 @@ let
         "Co0o3s29" = _Co0o3s29;
         "fdwxgLdp" = _fdwxgLdp;
         "KhMI9Ius" = _KhMI9Ius;
+        "4Cmr8fXx" = _4Cmr8fXx;
         "forge-1.18.2" = _1NcPejMt;
         "forge-1.19" = _TagTGPCV;
         "forge-1.19.2" = _kCgwp7ya;
@@ -930,7 +936,7 @@ let
         "neoforge-1.21.10" = _KXRNleRP;
         "neoforge-1.21.11" = _FUjBfgN2;
         "neoforge-26.1.1" = _fgDoWs8y;
-        "neoforge-26.1.2" = _JRpGAgAB;
+        "neoforge-26.1.2" = _4Cmr8fXx;
         "neoforge-26.2" = _KOcIalPo;
         "neoforge-26.3" = _KhMI9Ius;
         "pkg-2.8.2" = _v12QARWs;
@@ -1085,7 +1091,8 @@ let
         "pkg-26.3-2.11.8-398" = _Co0o3s29;
         "pkg-26.3-2.11.8-401" = _fdwxgLdp;
         "pkg-26.3-2.11.8-402" = _KhMI9Ius;
-        "default" = _KhMI9Ius;
+        "pkg-26.1.2-2.11.8-403" = _4Cmr8fXx;
+        "default" = _4Cmr8fXx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "common-capabilities";

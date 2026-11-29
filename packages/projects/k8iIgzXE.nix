@@ -2811,6 +2811,11 @@ let
             "file" = "caxton-neoforge-26.3-1.2.0-alpha.3.jar";
             "hash" = "sha512-WNfnF0akNfwHReHWBZ1ye78Pbn1YdTDrFx+pMmSIZFlDJ02HRGjp7/hDZpRpPiNUuN5BaC9MV/2oc0Nqwzx7Mg==";
         };
+        _42eTW09E = {
+            "id" = "42eTW09E";
+            "file" = "caxton-fabric-26.4-pre-2-1.3.0-alpha.1.jar";
+            "hash" = "sha512-5qYs01mkFr42bg57I9QbhjlujufLeFQ5dZ2UYEnByEmhey6OGWM5YmW1P/qPcFbiCB5PLR2L/sEPyk1jR3S/KA==";
+        };
     in {
         "AbbZK6Pg" = _AbbZK6Pg;
         "OyEGDAqF" = _OyEGDAqF;
@@ -3374,6 +3379,7 @@ let
         "9LgiZv6S" = _9LgiZv6S;
         "oWdmFHba" = _oWdmFHba;
         "dHJeicbQ" = _dHJeicbQ;
+        "42eTW09E" = _42eTW09E;
         "fabric-1.19.3-pre1" = _AbbZK6Pg;
         "fabric-1.19.3-pre3" = _OyEGDAqF;
         "fabric-1.19.3" = _u7O1ycNu;
@@ -3426,6 +3432,7 @@ let
         "fabric-26.2" = _wVI9Rvrv;
         "fabric-26.3-rc-1" = _lOy6RSRI;
         "fabric-26.3" = _oWdmFHba;
+        "fabric-26.4-pre-2" = _42eTW09E;
         "forge-1.20.1" = _PgTzb56Y;
         "forge-1.18.2" = _bdAgshUc;
         "forge-1.19.2" = _x9CBDmQn;
@@ -4012,7 +4019,8 @@ let
         "pkg-1.2.0-alpha.2+26.3-NEOFORGE" = _9LgiZv6S;
         "pkg-1.2.0-alpha.3+26.3-FABRIC" = _oWdmFHba;
         "pkg-1.2.0-alpha.3+26.3-NEOFORGE" = _dHJeicbQ;
-        "default" = _dHJeicbQ;
+        "pkg-1.3.0-alpha.1+26.4-pre-2-FABRIC" = _42eTW09E;
+        "default" = _42eTW09E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "caxton";

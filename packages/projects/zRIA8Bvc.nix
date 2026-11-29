@@ -501,6 +501,26 @@ let
             "file" = "nautilus_studio-1.21.1-1.11.1-neoforge.jar";
             "hash" = "sha512-71k8csF2UGXwNsXZ5IX1H+z3YQDo4ZrGwhDXd7XlIukTW/in5vZ8FTbYlZ7cOwrki8DA/EqpZBnrMmXm0JTPRQ==";
         };
+        _WgPLXE0l = {
+            "id" = "WgPLXE0l";
+            "file" = "nautilus-studio-1.21.1-1.12.0-fabric.jar";
+            "hash" = "sha512-oSDhmYCYrNn/khvXIvPSIbndilcvHL+P2X57L37NJb2yclokf3rDlVdz5ev+nRT1S00I3sk5lQZvpk7//m19bA==";
+        };
+        _JaZroD6D = {
+            "id" = "JaZroD6D";
+            "file" = "nautilus-studio-1.21.1-1.12.0-neoforge.jar";
+            "hash" = "sha512-TYODhSV1pq384iez7GiATtHIhg5rYzV+o1RMomRPVzafxb1UdbvsXxxu1nqZPDDMKCtHq50ZRozHWc9K5BqGQA==";
+        };
+        _XDEIEhpS = {
+            "id" = "XDEIEhpS";
+            "file" = "nautilus_studio-26.3-1.16.0-fabric.jar";
+            "hash" = "sha512-tkxHPijjrBPGgX1QoCJPNYVC3oWQK/U8PCHD3m3pScYnwfFDnUT0bZAq5zmgXwGhpkgY6LQKa7JCV7OGYcOBwQ==";
+        };
+        _l4YSTuQm = {
+            "id" = "l4YSTuQm";
+            "file" = "nautilus_studio-26.3-1.16.0-neoforge.jar";
+            "hash" = "sha512-22zAQufPeUyIn23hu2OG36oQ15Kuj8oM4/AMcS0wBchDPSRvDF4mvr0ncjjVaH0fAVRZdnDHKaZ9PwAy1DABSQ==";
+        };
     in {
         "kSFJA0Ti" = _kSFJA0Ti;
         "QIwrdXkH" = _QIwrdXkH;
@@ -602,16 +622,20 @@ let
         "8Vp2Aweb" = _8Vp2Aweb;
         "LpbRIYmH" = _LpbRIYmH;
         "3N6r4Fje" = _3N6r4Fje;
+        "WgPLXE0l" = _WgPLXE0l;
+        "JaZroD6D" = _JaZroD6D;
+        "XDEIEhpS" = _XDEIEhpS;
+        "l4YSTuQm" = _l4YSTuQm;
         "neoforge-1.21.11" = _yh4qekEl;
-        "neoforge-1.21.1" = _3N6r4Fje;
+        "neoforge-1.21.1" = _JaZroD6D;
         "neoforge-26.1.2" = _YbknQR7g;
         "neoforge-26.2" = _M34M1Nwi;
-        "neoforge-26.3" = _IDl9GeKO;
+        "neoforge-26.3" = _l4YSTuQm;
         "fabric-1.21.11" = _66nz1syv;
-        "fabric-1.21.1" = _LpbRIYmH;
+        "fabric-1.21.1" = _WgPLXE0l;
         "fabric-26.1.2" = _glv8b3K0;
         "fabric-26.2" = _dEFwwlqx;
-        "fabric-26.3" = _8qivkRih;
+        "fabric-26.3" = _XDEIEhpS;
         "pkg-1.21.11-1.0.0" = _QIwrdXkH;
         "pkg-1.21.11-1.0.2" = _zHADeoHH;
         "pkg-1.21.1-1.0.2" = _Pxt8OrGf;
@@ -661,7 +685,9 @@ let
         "pkg-26.1.2-1.15.0" = _glv8b3K0;
         "pkg-1.21.1-1.11.0" = _8Vp2Aweb;
         "pkg-1.21.1-1.11.1" = _3N6r4Fje;
-        "default" = _3N6r4Fje;
+        "pkg-1.21.1-1.12.0" = _JaZroD6D;
+        "pkg-26.3-1.16.0" = _l4YSTuQm;
+        "default" = _l4YSTuQm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packs-editor";

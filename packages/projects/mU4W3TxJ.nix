@@ -171,6 +171,26 @@ let
             "file" = "simple-multiplayer-ping-1.21-1.21.1.jar";
             "hash" = "sha512-1L4CBGJ3Te+ZMjNdd0Vs1+bodnlZeqIo/cJdrkNhc5BX5fbFziVed/D5toYYFXbUcKRoUYQ/vnp1cGX0T1wSYg==";
         };
+        _SvR9KWPL = {
+            "id" = "SvR9KWPL";
+            "file" = "simple-multiplayer-ping-1.21-1.21.1.jar";
+            "hash" = "sha512-1L4CBGJ3Te+ZMjNdd0Vs1+bodnlZeqIo/cJdrkNhc5BX5fbFziVed/D5toYYFXbUcKRoUYQ/vnp1cGX0T1wSYg==";
+        };
+        _OjPaumFb = {
+            "id" = "OjPaumFb";
+            "file" = "simple-multiplayer-ping-1.21.2-1.21.4.jar";
+            "hash" = "sha512-WC0esd0d9nJeJdus+sC7nBkOA7rHGkDNR1DL6rnHUKZAaW1on9z+THWqD9RuS71HiuHSU/H9nXw5a8cXCDFs2g==";
+        };
+        _9O9jKLvr = {
+            "id" = "9O9jKLvr";
+            "file" = "simple-multiplayer-ping-1.21.5.jar";
+            "hash" = "sha512-pFzpKrikASURgt/gBnZj1rSUagIBxpbUkiBzZ8CzPN5jFAZitO4EFy4a7dvEZNrWDDPn4hMfjNN5VIdP/8EgcQ==";
+        };
+        _yn64dkBi = {
+            "id" = "yn64dkBi";
+            "file" = "simple-multiplayer-ping-1.21.6-1.21.8.jar";
+            "hash" = "sha512-zzUcIb/ByS++ksL0YDp2ZOAqbqMB5FBlJQIqGoAAA38CSgP04N25SGMIsY/Dj8vbnYED9IZFrQ8pA6fCBD3xEA==";
+        };
     in {
         "bB3YryFW" = _bB3YryFW;
         "KMzZX1X8" = _KMzZX1X8;
@@ -206,18 +226,22 @@ let
         "BXw1qLqr" = _BXw1qLqr;
         "PVD4IMMR" = _PVD4IMMR;
         "hXpKw5na" = _hXpKw5na;
+        "SvR9KWPL" = _SvR9KWPL;
+        "OjPaumFb" = _OjPaumFb;
+        "9O9jKLvr" = _9O9jKLvr;
+        "yn64dkBi" = _yn64dkBi;
         "fabric-1.21.11" = _hXpKw5na;
         "fabric-1.21.9" = _hXpKw5na;
         "fabric-1.21.10" = _hXpKw5na;
-        "fabric-1.21" = _hXpKw5na;
-        "fabric-1.21.1" = _hXpKw5na;
-        "fabric-1.21.2" = _hXpKw5na;
-        "fabric-1.21.3" = _hXpKw5na;
-        "fabric-1.21.4" = _hXpKw5na;
-        "fabric-1.21.5" = _hXpKw5na;
-        "fabric-1.21.6" = _hXpKw5na;
-        "fabric-1.21.7" = _hXpKw5na;
-        "fabric-1.21.8" = _hXpKw5na;
+        "fabric-1.21" = _SvR9KWPL;
+        "fabric-1.21.1" = _SvR9KWPL;
+        "fabric-1.21.2" = _OjPaumFb;
+        "fabric-1.21.3" = _OjPaumFb;
+        "fabric-1.21.4" = _OjPaumFb;
+        "fabric-1.21.5" = _9O9jKLvr;
+        "fabric-1.21.6" = _yn64dkBi;
+        "fabric-1.21.7" = _yn64dkBi;
+        "fabric-1.21.8" = _yn64dkBi;
         "fabric-26.2" = _FMDiNgy3;
         "fabric-26.3" = _BXw1qLqr;
         "pkg-0.1.0" = _bB3YryFW;
@@ -230,8 +254,8 @@ let
         "pkg-1.8.1" = _IVLkd7Vq;
         "pkg-1.9" = _tjEAsY6F;
         "pkg-1.9.1" = _uBWeYsdI;
-        "pkg-2" = _hXpKw5na;
-        "default" = _hXpKw5na;
+        "pkg-2" = _yn64dkBi;
+        "default" = _yn64dkBi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplemultiplayerping";

@@ -216,6 +216,16 @@ let
             "file" = "bards_rpg-fabric-1.2.1-1.21.1.jar";
             "hash" = "sha512-Qjmt6lQlWi3JQYQaqY/KcnXyU3/NV5PzjZgP7P+EQbfIC/CibTRj+pTPsHUExy9E93igpeLV8MyMJix0WaIETw==";
         };
+        _MEzXuDMf = {
+            "id" = "MEzXuDMf";
+            "file" = "bards_rpg-neoforge-1.2.2-1.21.1.jar";
+            "hash" = "sha512-pW6k2EnaEJsB/qVzxo1rQFS2D9Mjio0hsxOhhZOW6VfaARo6BzER30J/AsV7K9acGZ7Ulp9oxeMFCyjhmSBBFg==";
+        };
+        _hE0L37u3 = {
+            "id" = "hE0L37u3";
+            "file" = "bards_rpg-fabric-1.2.2-1.21.1.jar";
+            "hash" = "sha512-fglBc38QDxYkS4JDQsUBEgqb2BdeDriO4pwj3CekqORIk4QGLq5gBnZdTBGyliseNYbQtYBY1FGKKhOULB89Jg==";
+        };
     in {
         "hn42wGhO" = _hn42wGhO;
         "R1c7FdzC" = _R1c7FdzC;
@@ -260,9 +270,11 @@ let
         "kivaxdXU" = _kivaxdXU;
         "3Q5SmKVO" = _3Q5SmKVO;
         "aoOVeEJ4" = _aoOVeEJ4;
-        "fabric-1.21.1" = _aoOVeEJ4;
+        "MEzXuDMf" = _MEzXuDMf;
+        "hE0L37u3" = _hE0L37u3;
+        "fabric-1.21.1" = _hE0L37u3;
         "fabric-1.20.1" = _vGL7d4eM;
-        "neoforge-1.21.1" = _3Q5SmKVO;
+        "neoforge-1.21.1" = _MEzXuDMf;
         "neoforge-1.20.1" = _lnDfmOl5;
         "forge-1.20.1" = _lnDfmOl5;
         "pkg-bards_rpg-fabric-0.1.0-1.21.1" = _hn42wGhO;
@@ -308,7 +320,9 @@ let
         "pkg-1.2.0-1.21.1-fabric" = _kivaxdXU;
         "pkg-1.2.1-1.21.1-neoforge" = _3Q5SmKVO;
         "pkg-1.2.1-1.21.1-fabric" = _aoOVeEJ4;
-        "default" = _aoOVeEJ4;
+        "pkg-1.2.2-1.21.1-neoforge" = _MEzXuDMf;
+        "pkg-1.2.2-1.21.1-fabric" = _hE0L37u3;
+        "default" = _hE0L37u3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bard-more-rpg-classes";

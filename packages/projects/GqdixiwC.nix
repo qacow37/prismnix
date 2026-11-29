@@ -306,6 +306,16 @@ let
             "file" = "tooltrims-2.0.14+tt3.0.x+mc26.1.2.jar";
             "hash" = "sha512-fFTwKCXFtTEuX7ezHzkWyk/oMwb3Jnr8jZo6u3OOnYMASeQABCoJh9zcPO0JDEJr/gL4T/a8mNOIjds/3d7LBg==";
         };
+        _vz2w18Vq = {
+            "id" = "vz2w18Vq";
+            "file" = "tooltrims-2.0.14+tt3.0.x+mc26.2.jar";
+            "hash" = "sha512-H3Qfs6Vj8h6vj+DjGarEaGmd2+hgizubYUnsDN/UUewGVZdFGNUy6BuyWWCWk0iGZfjqbbE0AVfpRGBfe+Rs6A==";
+        };
+        _Lvgg3m0Z = {
+            "id" = "Lvgg3m0Z";
+            "file" = "tooltrims-2.0.14-beta1+tt3.0.x+mc26.4.jar";
+            "hash" = "sha512-U4Np9UNjGT1cHt6M3wS7xPy3b8QDihAxhIguTgx+U2y1FdcrjmYywODNOxSyZlp3K/kAnDi+9QZpB3Mv9v7s1g==";
+        };
     in {
         "WRtppsyl" = _WRtppsyl;
         "dw2LtBRK" = _dw2LtBRK;
@@ -368,6 +378,8 @@ let
         "ngC2i8ma" = _ngC2i8ma;
         "iSfJAEFx" = _iSfJAEFx;
         "BdYTMDVa" = _BdYTMDVa;
+        "vz2w18Vq" = _vz2w18Vq;
+        "Lvgg3m0Z" = _Lvgg3m0Z;
         "fabric-1.20" = _scwcAaKL;
         "fabric-1.20.1" = _scwcAaKL;
         "fabric-1.20.2" = _dw2LtBRK;
@@ -401,9 +413,10 @@ let
         "fabric-26.1.2" = _BdYTMDVa;
         "fabric-26.2-rc-1" = _8XWSNWql;
         "fabric-26.2-rc-2" = _8XWSNWql;
-        "fabric-26.2" = _Hbyk0zuB;
+        "fabric-26.2" = _vz2w18Vq;
         "fabric-26.3-pre-3" = _E4vrX0uJ;
         "fabric-26.3" = _iSfJAEFx;
+        "fabric-26.4-pre-2" = _Lvgg3m0Z;
         "quilt-1.20" = _scwcAaKL;
         "quilt-1.20.1" = _scwcAaKL;
         "quilt-1.20.2" = _dw2LtBRK;
@@ -481,7 +494,9 @@ let
         "pkg-2.0.13+tt3.0.x+mc26.1.2" = _ngC2i8ma;
         "pkg-2.0.14+tt3.0.x+mc26.3" = _iSfJAEFx;
         "pkg-2.0.14+tt3.0.x+mc26.1.2" = _BdYTMDVa;
-        "default" = _BdYTMDVa;
+        "pkg-2.0.14+tt3.0.x+mc26.2" = _vz2w18Vq;
+        "pkg-2.0.14-beta1+tt3.0.x+mc26.4" = _Lvgg3m0Z;
+        "default" = _Lvgg3m0Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tool-trims-mod";

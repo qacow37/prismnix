@@ -136,6 +136,21 @@ let
             "file" = "dynamicwaters-14.0.0-neoforge+1.21.1.jar";
             "hash" = "sha512-wQvwLxwvMPl19CJ0MEdQIYLC+769OXFfPcEKE3AQm57j/IDpO/MLOB4hbCewXSTmuulUTZ33YuG/XkcUU/mISw==";
         };
+        _PqH3SUOJ = {
+            "id" = "PqH3SUOJ";
+            "file" = "dynamicwaters-14.1.0-forge+1.20.1.jar";
+            "hash" = "sha512-lRVGKvpZpHrgLi3WAPCl441bCj2YfXkUhS7vj8g3oAh2T+Zk11DzdEXi95CG1lUw6NHN/O4fX46GULufrm2eBA==";
+        };
+        _4JBAyTIt = {
+            "id" = "4JBAyTIt";
+            "file" = "dynamicwaters-14.1.0-fabric+1.21.1.jar";
+            "hash" = "sha512-J+mXJbMeYjTZllY7wAXDwRGubaN3EGQL3HYibXhJd05R9yX/yNLp/f+P0AOwqoDCeBJplwmdrm0Revsec+JxnA==";
+        };
+        _17rybxlY = {
+            "id" = "17rybxlY";
+            "file" = "dynamicwaters-14.1.0-neoforge+1.21.1.jar";
+            "hash" = "sha512-tf4l8HQ5c26P0SDIvf8f5XzBOeK9mP+AxeYSLCpg9rACXBs42ps0SvG1BksD0QMT6BXAmX4JmWRf8hU83jAj/Q==";
+        };
     in {
         "nJyFMhuX" = _nJyFMhuX;
         "H2g5ig6M" = _H2g5ig6M;
@@ -164,9 +179,12 @@ let
         "OpUkJnEf" = _OpUkJnEf;
         "RIlYz6LQ" = _RIlYz6LQ;
         "26sbIsrg" = _26sbIsrg;
-        "forge-1.20.1" = _OpUkJnEf;
-        "neoforge-1.21.1" = _26sbIsrg;
-        "fabric-1.21.1" = _RIlYz6LQ;
+        "PqH3SUOJ" = _PqH3SUOJ;
+        "4JBAyTIt" = _4JBAyTIt;
+        "17rybxlY" = _17rybxlY;
+        "forge-1.20.1" = _PqH3SUOJ;
+        "neoforge-1.21.1" = _17rybxlY;
+        "fabric-1.21.1" = _4JBAyTIt;
         "pkg-8.0.0" = _nJyFMhuX;
         "pkg-9.0.1" = _H2g5ig6M;
         "pkg-9.1.0" = _Tc6KoKAv;
@@ -188,7 +206,8 @@ let
         "pkg-13.1.0" = _At4uOo4s;
         "pkg-13.1.1" = _r4iJrgbS;
         "pkg-14.0.0" = _26sbIsrg;
-        "default" = _26sbIsrg;
+        "pkg-14.1.0" = _17rybxlY;
+        "default" = _17rybxlY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamic-waters-realistic-flowing-rivers";

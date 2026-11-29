@@ -521,6 +521,56 @@ let
             "file" = "spotify_controller-4.5.1+mc26.3.jar";
             "hash" = "sha512-qWyZyz9oauLvdVSZ/H7t4+XGLMPMA4J6DS5GcQSXKEyDE/HrQSxUZkMJdaqbhYNZKxjw6CorPjSH18cUHWa9nw==";
         };
+        _ghr5mQdW = {
+            "id" = "ghr5mQdW";
+            "file" = "spotify_controller-4.6+mc1.21-1.21.1.jar";
+            "hash" = "sha512-J0SfsaU9uzjIWKxiyM+xzZ6GdnofnSAtEIyoRct9CtVxPRo99gAN2xgAH6ohrmbayjoyfbChn3cti40sGy1NzA==";
+        };
+        _9LLNvHi0 = {
+            "id" = "9LLNvHi0";
+            "file" = "spotify_controller-4.6+mc1.21.11.jar";
+            "hash" = "sha512-EZpXyMl9pLaf4G0iv3tNNtZAGxWMz3kQdqyVw5n2e49OxuTmVlhp48ezaBN4LtMfQMUtPQkJJMMS2d31HoV6AA==";
+        };
+        _6WxJER2S = {
+            "id" = "6WxJER2S";
+            "file" = "spotify_controller-4.6+mc1.21.2-1.21.3.jar";
+            "hash" = "sha512-L8mGEiDr/mWtLicLko1HLE+i3a3A2YpBLpvapeqoQ25XI/xKhefWzpLA6msIfiQCDh3r0aFkPmwhgn4K8jZIPw==";
+        };
+        _nyekXcu8 = {
+            "id" = "nyekXcu8";
+            "file" = "spotify_controller-4.6+mc1.21.4.jar";
+            "hash" = "sha512-gMV2OyJvWIzd+lKzv0f87i4dnUZ/yb/nyRsU3irFpCOKYG9sj2ZZohBJG+9TrNQitSGBRGkEbZM/xxVjoX7IUg==";
+        };
+        _KlcrMIze = {
+            "id" = "KlcrMIze";
+            "file" = "spotify_controller-4.6+mc1.21.5.jar";
+            "hash" = "sha512-44tGEctc/2XIhC9M38e7c135Y77x0CcxgScgJacd3oLUjIR7D08/9FGkiiHoPnwCazU/0PIFbDsxr0E4Iy8NiA==";
+        };
+        _zeNJq0MA = {
+            "id" = "zeNJq0MA";
+            "file" = "spotify_controller-4.6+mc1.21.6-1.21.8.jar";
+            "hash" = "sha512-BDthITaUmicCESFihYMTELwnRcFfMn/vYHAQkEBc8kwTrA5nkssv0UNZ4DeUaZQXcd7Rt6e/xDafA8/Sr14Idw==";
+        };
+        _etrYLHPr = {
+            "id" = "etrYLHPr";
+            "file" = "spotify_controller-4.6+mc1.21.9-1.21.10.jar";
+            "hash" = "sha512-F7jvKQiwF9+szjHTSzPhOcvnhv5GLTIfMjFnuqicGspBXvWzhu0NsxWdA+BoJUdTYTmYju+CixantjexmQN4Ew==";
+        };
+        _rbYUgIbw = {
+            "id" = "rbYUgIbw";
+            "file" = "spotify_controller-4.6+mc26.1-26.1.2.jar";
+            "hash" = "sha512-M4N5+u7q4rMfzepVT3EvEvf6vFWTw+ZuBWzBtXc2WfJLoFBE5V5OXtAQkmhudXuAs780hu/nqeT6/GaWyGrbsw==";
+        };
+        _kJrT6MXg = {
+            "id" = "kJrT6MXg";
+            "file" = "spotify_controller-4.6+mc26.2.jar";
+            "hash" = "sha512-3+Z8kx2OYOvI454s0T323/E9C6ETmQjAhAYRA78TfCZLCxlu4tysAi4de0cdW7Ef4gOBpRTcrJgD6tYZHcFKDA==";
+        };
+        _ITPtfJCb = {
+            "id" = "ITPtfJCb";
+            "file" = "spotify_controller-4.6+mc26.3.jar";
+            "hash" = "sha512-7neuzyJVMhbqotiws5v4SxSmezgfYWYqUIsGoLDf9ppBxJ2E092dj/YGYw+lQmo7ukVoIvuW+reeINjO19tUtA==";
+        };
     in {
         "7uz30HYv" = _7uz30HYv;
         "pZ9w3j6G" = _pZ9w3j6G;
@@ -626,23 +676,33 @@ let
         "vxSYzxnG" = _vxSYzxnG;
         "zKOQewT2" = _zKOQewT2;
         "e77U1WNO" = _e77U1WNO;
-        "fabric-1.21.1" = _VoPvIq24;
-        "fabric-1.21.2" = _7Pc4r0pa;
-        "fabric-1.21.3" = _7Pc4r0pa;
-        "fabric-1.21.4" = _eNkqzoaT;
-        "fabric-1.21.5" = _ootWkYFn;
-        "fabric-1.21" = _VoPvIq24;
-        "fabric-1.21.6" = _A1uvQEYg;
-        "fabric-1.21.7" = _A1uvQEYg;
-        "fabric-1.21.8" = _A1uvQEYg;
-        "fabric-1.21.9" = _YTz7kMPy;
-        "fabric-1.21.10" = _YTz7kMPy;
-        "fabric-1.21.11" = _rrWUhmcd;
-        "fabric-26.1" = _vxSYzxnG;
-        "fabric-26.1.1" = _vxSYzxnG;
-        "fabric-26.1.2" = _vxSYzxnG;
-        "fabric-26.2" = _zKOQewT2;
-        "fabric-26.3" = _e77U1WNO;
+        "ghr5mQdW" = _ghr5mQdW;
+        "9LLNvHi0" = _9LLNvHi0;
+        "6WxJER2S" = _6WxJER2S;
+        "nyekXcu8" = _nyekXcu8;
+        "KlcrMIze" = _KlcrMIze;
+        "zeNJq0MA" = _zeNJq0MA;
+        "etrYLHPr" = _etrYLHPr;
+        "rbYUgIbw" = _rbYUgIbw;
+        "kJrT6MXg" = _kJrT6MXg;
+        "ITPtfJCb" = _ITPtfJCb;
+        "fabric-1.21.1" = _ghr5mQdW;
+        "fabric-1.21.2" = _6WxJER2S;
+        "fabric-1.21.3" = _6WxJER2S;
+        "fabric-1.21.4" = _nyekXcu8;
+        "fabric-1.21.5" = _KlcrMIze;
+        "fabric-1.21" = _ghr5mQdW;
+        "fabric-1.21.6" = _zeNJq0MA;
+        "fabric-1.21.7" = _zeNJq0MA;
+        "fabric-1.21.8" = _zeNJq0MA;
+        "fabric-1.21.9" = _etrYLHPr;
+        "fabric-1.21.10" = _etrYLHPr;
+        "fabric-1.21.11" = _9LLNvHi0;
+        "fabric-26.1" = _rbYUgIbw;
+        "fabric-26.1.1" = _rbYUgIbw;
+        "fabric-26.1.2" = _rbYUgIbw;
+        "fabric-26.2" = _kJrT6MXg;
+        "fabric-26.3" = _ITPtfJCb;
         "pkg-1.0" = _7uz30HYv;
         "pkg-2.0" = _pZ9w3j6G;
         "pkg-2.1" = _VwdOu9ov;
@@ -662,7 +722,8 @@ let
         "pkg-4.4" = _ZmlqNv9q;
         "pkg-4.5" = _hAZBE2nZ;
         "pkg-4.5.1" = _e77U1WNO;
-        "default" = _e77U1WNO;
+        "pkg-4.6" = _ITPtfJCb;
+        "default" = _ITPtfJCb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spotify-controller";

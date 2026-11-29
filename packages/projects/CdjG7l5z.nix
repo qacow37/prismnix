@@ -301,6 +301,21 @@ let
             "file" = "exotic_worlds-1.4.6+mc1.21.1.jar";
             "hash" = "sha512-OjCvoYJcIZs+1Kt3DG40oDvT7yy77BBGhMiutqN+91nrUZJ8xbkkit2RyLGk6jUxCrcXRt4ffnkZKiMBEQeRfg==";
         };
+        _iXQHSRQp = {
+            "id" = "iXQHSRQp";
+            "file" = "exotic_worlds-1.5.5+mc26.3.jar";
+            "hash" = "sha512-U/ptKYiExtRwVGjTsotLuIe0vPdRZTSHxfBDHWxIT/M1Hd7XQp82E7SbJzDaneqL5k5hs/LgOc20WiSFsMO9Eg==";
+        };
+        _zAt1X09B = {
+            "id" = "zAt1X09B";
+            "file" = "exotic_worlds-1.5.5+mc26.2.jar";
+            "hash" = "sha512-2NcFIa0dwbxoAQJoWS41U6otvPEQSd/HBzfXo9jn886BRg9SSNmUQW4PwG8Ul4O//f5A+32jxOJNjQAnmiXwDQ==";
+        };
+        _6AL34ZfV = {
+            "id" = "6AL34ZfV";
+            "file" = "exotic_worlds-1.5.5+mc26.1.2.jar";
+            "hash" = "sha512-FhkwExePCCc1l0rM+WyEz79+c2U/nVDT6yFcbYWMrjRZBcJQA1X5OkZnPtEA5FSvHm+vYCkHG1dU43uCw6VBAw==";
+        };
     in {
         "KaolJ7QC" = _KaolJ7QC;
         "zpV8L06G" = _zpV8L06G;
@@ -362,14 +377,17 @@ let
         "7Mm5YSym" = _7Mm5YSym;
         "QlE1lwfH" = _QlE1lwfH;
         "J0AlHSdN" = _J0AlHSdN;
-        "neoforge-26.2" = _7Mm5YSym;
-        "neoforge-26.1.2" = _QlE1lwfH;
+        "iXQHSRQp" = _iXQHSRQp;
+        "zAt1X09B" = _zAt1X09B;
+        "6AL34ZfV" = _6AL34ZfV;
+        "neoforge-26.2" = _zAt1X09B;
+        "neoforge-26.1.2" = _6AL34ZfV;
         "neoforge-1.21.1" = _J0AlHSdN;
-        "neoforge-26.3" = _bQTa8CLD;
-        "fabric-26.2" = _7Mm5YSym;
-        "fabric-26.1.2" = _QlE1lwfH;
+        "neoforge-26.3" = _iXQHSRQp;
+        "fabric-26.2" = _zAt1X09B;
+        "fabric-26.1.2" = _6AL34ZfV;
         "fabric-1.21.1" = _J0AlHSdN;
-        "fabric-26.3" = _bQTa8CLD;
+        "fabric-26.3" = _iXQHSRQp;
         "pkg-neoforge-0.13.0+mc26.2" = _KaolJ7QC;
         "pkg-fabric-0.13.0+mc26.2" = _zpV8L06G;
         "pkg-neoforge-0.13.0+mc26.1.2" = _CmGx3Ns4;
@@ -430,7 +448,10 @@ let
         "pkg-1.4.6+mc26.2" = _7Mm5YSym;
         "pkg-1.4.6+mc26.1.2" = _QlE1lwfH;
         "pkg-1.4.6+mc1.21.1" = _J0AlHSdN;
-        "default" = _J0AlHSdN;
+        "pkg-1.5.5+mc26.3" = _iXQHSRQp;
+        "pkg-1.5.5+mc26.2" = _zAt1X09B;
+        "pkg-1.5.5+mc26.1.2" = _6AL34ZfV;
+        "default" = _6AL34ZfV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exotic-worlds";

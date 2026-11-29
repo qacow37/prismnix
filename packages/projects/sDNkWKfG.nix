@@ -116,6 +116,21 @@ let
             "file" = "SickSheets_Practice_Bot-1.4.2-mc26.3.jar";
             "hash" = "sha512-35HSW7pVYnYbqcwg8oJM3KRBAsr5vkWF2j+TrLal0sfKdTujsLMf9dda8/8UaYW4V0eYj89g9vBLUrkZ5Ahrsg==";
         };
+        _GjgVwuoJ = {
+            "id" = "GjgVwuoJ";
+            "file" = "SickSheets_Practice_Bot-1.4.3-mc26.1.2.jar";
+            "hash" = "sha512-ydrk/bVZFQhoH7PZh1yucXfSFBJ9X9YCWMxTKyeaWKVzcPC/nqxe+NtLaqBSDuhGhe3OrqKv0HLqJ+t9xRjAyw==";
+        };
+        _MOuV496o = {
+            "id" = "MOuV496o";
+            "file" = "SickSheets_Practice_Bot-1.4.3-mc26.2.jar";
+            "hash" = "sha512-cLv7B4oyOj6ixt01kvCs2eysUCMGFq/cPJacKGzNp72F7pconBrukaTc6QzkefZczO1RMKCaX26oTsp156lhMw==";
+        };
+        _6N0qsLqk = {
+            "id" = "6N0qsLqk";
+            "file" = "SickSheets_Practice_Bot-1.4.3-mc26.3.jar";
+            "hash" = "sha512-ia3bJLmj59Vu13dJyXk2BscMn73ctW3c68hioI1J/WbDrqvpFEEdSbcAl5lG4FVRbDT7x3jOZFnvqOKQecEk8g==";
+        };
     in {
         "lUbUkDVr" = _lUbUkDVr;
         "a3mr0EAF" = _a3mr0EAF;
@@ -140,10 +155,13 @@ let
         "6riSKkPh" = _6riSKkPh;
         "UOZlI1L5" = _UOZlI1L5;
         "jAxL0A4N" = _jAxL0A4N;
+        "GjgVwuoJ" = _GjgVwuoJ;
+        "MOuV496o" = _MOuV496o;
+        "6N0qsLqk" = _6N0qsLqk;
         "fabric-1.21.11" = _a3mr0EAF;
-        "fabric-26.2" = _UOZlI1L5;
-        "fabric-26.1.2" = _6riSKkPh;
-        "fabric-26.3" = _jAxL0A4N;
+        "fabric-26.2" = _MOuV496o;
+        "fabric-26.1.2" = _GjgVwuoJ;
+        "fabric-26.3" = _6N0qsLqk;
         "pkg-1.0.0" = _ehy0vKNd;
         "pkg-2.0.0" = _a3mr0EAF;
         "pkg-1.0.0-26.2" = _mkNVAPbs;
@@ -152,7 +170,8 @@ let
         "pkg-1.3.0" = _fYd9zbTp;
         "pkg-1.4.0" = _5j1zszyD;
         "pkg-1.4.2" = _jAxL0A4N;
-        "default" = _jAxL0A4N;
+        "pkg-1.4.3" = _6N0qsLqk;
+        "default" = _6N0qsLqk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sicksheets-practice-bot";

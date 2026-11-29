@@ -161,6 +161,86 @@ let
             "file" = "Boosted-Brightness-Remastered-Fabric-26.3-1.0.4.jar";
             "hash" = "sha512-SYb5YwckRL+IZsGffJg+0+cm1zO2o3FX5gcwuOgSo3m9hRT+Wpoa1DRrrX2hni3f5Q2qZyeN/lGrr+v8DGVlwQ==";
         };
+        _G0QqwLQf = {
+            "id" = "G0QqwLQf";
+            "file" = "Boosted-Brightness-Remastered-Fabric-1.21.10-1.0.1.jar";
+            "hash" = "sha512-owHDyuYrBQ0OXulJXAsns5ffZXO7RRNSjIG9o/pvS+HbGdA32ZZ223FQCepdWcuM1W1PXgT7CyC57VT78oiWfA==";
+        };
+        _ROtxZJlv = {
+            "id" = "ROtxZJlv";
+            "file" = "Boosted-Brightness-Remastered-Fabric-1.21.11-1.1.1.jar";
+            "hash" = "sha512-f6YV4uiNomRwP33AFtv3GuK1eBrtiuVDcSZYk+0mnqZmW9KfTcjmwbw91w8uJcue2o+XJHElckbW2K/3q3qd2Q==";
+        };
+        _v1k94UAe = {
+            "id" = "v1k94UAe";
+            "file" = "Boosted-Brightness-Remastered-Fabric-26.1-1.1.1.jar";
+            "hash" = "sha512-D/123/D/av/RbRewxJpPi8hIvA0RLbTc8DyVO2NMZ2Jl+sVb0gDEJw+plEVLgFQmkWmOL8wRsXrTos/sOZYk1w==";
+        };
+        _gSb8ImJ1 = {
+            "id" = "gSb8ImJ1";
+            "file" = "Boosted-Brightness-Remastered-Fabric-26.3-1.0.5.jar";
+            "hash" = "sha512-Mv31AcKZSd0AboNhLQnOrXGplC4ygvTWFd+6W8j8GoG2MfmhoiiGX1zUilRoiZfQB8HXPQ01AlX79D3abjuHTg==";
+        };
+        _RRiuShIp = {
+            "id" = "RRiuShIp";
+            "file" = "Boosted-Brightness-Remastered-Forge-1.21.10-1.0.2.jar";
+            "hash" = "sha512-TiFKnUAo96kdTGfwagGm1qtjPZAmpOPDtndg/8+euwSsOJkcsT0oTFvrjnyXuyu+Y9P999DJV2wcK+g1vmBzGA==";
+        };
+        _Gz9bzXoF = {
+            "id" = "Gz9bzXoF";
+            "file" = "Boosted-Brightness-Remastered-Forge-1.21.11-1.0.2.jar";
+            "hash" = "sha512-Qrfk4NkBXJ+DTWzC5FBZgQRy5ukgoiXL5ICDFKvJD36FFINyseLNA5GjF/+CFmthQDm0EDlKqOrPUxfmj+9MFQ==";
+        };
+        _uw5qJdyY = {
+            "id" = "uw5qJdyY";
+            "file" = "Boosted-Brightness-Remastered-Forge-26.1-1.0.1.jar";
+            "hash" = "sha512-Aa99idCIY6/ej8xuHSWDkZlWR1OdVtDfosT2/QQ22lHQ1SSq90v47Y2GuYMPkG/YQoqK1GtRMtANYwHvOZsI9w==";
+        };
+        _TovVpf2C = {
+            "id" = "TovVpf2C";
+            "file" = "Boosted-Brightness-Remastered-Forge-26.1.1-1.0.1.jar";
+            "hash" = "sha512-Dbfnq43pUbiLr4k5igHMQGUkKrvY16ZZVZ2/pWKeeGxNRNPMTwUCCiu3a9EscdEqJYx1fwVSHxRRKXIbGFPsSg==";
+        };
+        _JFhRNTME = {
+            "id" = "JFhRNTME";
+            "file" = "Boosted-Brightness-Remastered-Forge-26.2-1.1.1.jar";
+            "hash" = "sha512-kwgobSKGzvCiLDG1wmWu3rXm6tyeIibxkR3hDQPSbvAhLRXJETwmIUf3q2SSGKRzrwkTI+jOh84D6T7/5kRSeQ==";
+        };
+        _9ieinazA = {
+            "id" = "9ieinazA";
+            "file" = "Boosted-Brightness-Remastered-Forge-26.3-1.3.1.jar";
+            "hash" = "sha512-oAbB5DX+li0rxFxLF5m+mvIn6b/J/d6GrjbDDKuQL82ak+BwzDE4PQHGeZdrS5ZJEJLTA7khr88U2rBABjSyQw==";
+        };
+        _BIsaUgrg = {
+            "id" = "BIsaUgrg";
+            "file" = "Boosted-Brightness-Remastered-NeoForge-1.21.10-1.0.1.jar";
+            "hash" = "sha512-SttFKw3jf5hZf42hIDXCNgJN939Kfy/8Ig8ZfKlrlooiHWbUSwMdMoKkFhHG0B/WzJ/tLByIm+n0ik/1LZhRfA==";
+        };
+        _18UjsZOi = {
+            "id" = "18UjsZOi";
+            "file" = "Boosted-Brightness-Remastered-NeoForge-1.21.11-1.0.1.jar";
+            "hash" = "sha512-KOfcYImKiFu8/oFuOIu4t9JAvEcDPDX4hFYesyIQ8YYYAU8oBNLDqhHxMPtIxv4JHWbP82qS+mDNMF7TVJsOgg==";
+        };
+        _86KUVCUj = {
+            "id" = "86KUVCUj";
+            "file" = "Boosted-Brightness-Remastered-NeoForge-26.1-1.0.1.jar";
+            "hash" = "sha512-5i39wsGhFWj4L0XL4hO1JkjTmLe/BhuV71QG9mb0RtH8D327z5msuouW03P8qmScvXZWxgBsxo02zEd6MXYL7w==";
+        };
+        _NIvuycyr = {
+            "id" = "NIvuycyr";
+            "file" = "Boosted-Brightness-Remastered-NeoForge-26.1.1-1.0.1.jar";
+            "hash" = "sha512-FNqiFiUq8nvPyDe8EdjsMKMyno8hrjth42xUW9SuGNsrySUtIoYH4vRxCqRXyEIWOLZ4Jxu8BvB65xJviTeC4g==";
+        };
+        _PY2SBO8n = {
+            "id" = "PY2SBO8n";
+            "file" = "Boosted-Brightness-Remastered-NeoForge-26.2-1.1.1.jar";
+            "hash" = "sha512-K0iZtzjifvBO7mQW9AYQgiYl2YCnutE9gMOTkGBdVgyaGtC9u9jo2H+nfcpfjR0Fb46dlWfmbCq+e103snGWPA==";
+        };
+        _yqBwDC3r = {
+            "id" = "yqBwDC3r";
+            "file" = "Boosted-Brightness-Remastered-NeoForge-26.3-1.2.1.jar";
+            "hash" = "sha512-Y0aHMfZbQzqO/Ub5y4RgYDqoeRQfdrZPuRt57yKWBDKfF7Xmr8AiBtMG0CxIE1yRHSBdDFf0umpMwMNoHrcUSQ==";
+        };
     in {
         "IUNTm67v" = _IUNTm67v;
         "vYDMEsV3" = _vYDMEsV3;
@@ -194,46 +274,66 @@ let
         "d4scSwA5" = _d4scSwA5;
         "m8qkYj7g" = _m8qkYj7g;
         "yyOiB04O" = _yyOiB04O;
+        "G0QqwLQf" = _G0QqwLQf;
+        "ROtxZJlv" = _ROtxZJlv;
+        "v1k94UAe" = _v1k94UAe;
+        "gSb8ImJ1" = _gSb8ImJ1;
+        "RRiuShIp" = _RRiuShIp;
+        "Gz9bzXoF" = _Gz9bzXoF;
+        "uw5qJdyY" = _uw5qJdyY;
+        "TovVpf2C" = _TovVpf2C;
+        "JFhRNTME" = _JFhRNTME;
+        "9ieinazA" = _9ieinazA;
+        "BIsaUgrg" = _BIsaUgrg;
+        "18UjsZOi" = _18UjsZOi;
+        "86KUVCUj" = _86KUVCUj;
+        "NIvuycyr" = _NIvuycyr;
+        "PY2SBO8n" = _PY2SBO8n;
+        "yqBwDC3r" = _yqBwDC3r;
         "fabric-1.21" = _IUNTm67v;
         "fabric-1.21.1" = _IUNTm67v;
         "fabric-1.21.2" = _IUNTm67v;
         "fabric-1.21.9" = _vYDMEsV3;
-        "fabric-1.21.10" = _vYDMEsV3;
-        "fabric-1.21.11" = _fCbDaa0Z;
-        "fabric-26.1" = _cRjWJ7H3;
+        "fabric-1.21.10" = _G0QqwLQf;
+        "fabric-1.21.11" = _ROtxZJlv;
+        "fabric-26.1" = _v1k94UAe;
         "fabric-26.1.1" = _onF6zUwB;
         "fabric-26.1.2" = _vwHwx707;
         "fabric-26.2" = _stH2Yok6;
-        "fabric-26.3" = _yyOiB04O;
+        "fabric-26.3" = _gSb8ImJ1;
         "forge-1.21.1" = _RXJv8x2Z;
         "forge-1.20.1" = _8piHVj2e;
-        "forge-1.21.10" = _kWrgux0M;
-        "forge-1.21.11" = _ZMERNS2n;
-        "forge-26.1" = _R5g9Cbcy;
-        "forge-26.1.1" = _NV5IAtZP;
+        "forge-1.21.10" = _RRiuShIp;
+        "forge-1.21.11" = _Gz9bzXoF;
+        "forge-26.1" = _uw5qJdyY;
+        "forge-26.1.1" = _TovVpf2C;
         "forge-26.1.2" = _s3JoSQrY;
-        "forge-26.2" = _cIDq2tD0;
-        "forge-26.3" = _m8qkYj7g;
+        "forge-26.2" = _JFhRNTME;
+        "forge-26.3" = _9ieinazA;
         "neoforge-1.20.1" = _8piHVj2e;
         "neoforge-1.21.1" = _9SIcxTb5;
-        "neoforge-1.21.10" = _MAFgCfCY;
-        "neoforge-1.21.11" = _l9wEELh3;
-        "neoforge-26.1" = _Sa4bQLbu;
-        "neoforge-26.1.1" = _Sa4bQLbu;
+        "neoforge-1.21.10" = _BIsaUgrg;
+        "neoforge-1.21.11" = _18UjsZOi;
+        "neoforge-26.1" = _86KUVCUj;
+        "neoforge-26.1.1" = _NIvuycyr;
         "neoforge-26.1.2" = _fdFyB02G;
-        "neoforge-26.2" = _IutNqtpi;
-        "neoforge-26.3" = _d4scSwA5;
+        "neoforge-26.2" = _PY2SBO8n;
+        "neoforge-26.3" = _yqBwDC3r;
         "pkg-1.0" = _fdFyB02G;
         "pkg-1.0.0" = _vwHwx707;
         "pkg-1" = _s3JoSQrY;
         "pkg-1.1" = _cRjWJ7H3;
-        "pkg-1.0.1" = _ZMERNS2n;
-        "pkg-1.0.2" = _2NoZSWMR;
+        "pkg-1.0.1" = _NIvuycyr;
+        "pkg-1.0.2" = _Gz9bzXoF;
         "pkg-1.0.3" = _A1j4lUrT;
         "pkg-1.2" = _d4scSwA5;
         "pkg-1.3-forge-26.3" = _m8qkYj7g;
         "pkg-1.0.4" = _yyOiB04O;
-        "default" = _yyOiB04O;
+        "pkg-1.1.1" = _PY2SBO8n;
+        "pkg-1.0.5" = _gSb8ImJ1;
+        "pkg-1.3.1" = _9ieinazA;
+        "pkg-1.2.1" = _yqBwDC3r;
+        "default" = _yqBwDC3r;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boosted-brightness-remastered";

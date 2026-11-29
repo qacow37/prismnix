@@ -446,6 +446,11 @@ let
             "file" = "youkaishomecoming-2.7.2.jar";
             "hash" = "sha512-/WvtYeFMVd8h7o0zKwdf24W6IAFVCX159vDdQ+8PMBvy7dE6Q6Cmj3l3UMWHJgCi3juE1fpMlsOgRUMlXS8Ehw==";
         };
+        _rbrKrFm5 = {
+            "id" = "rbrKrFm5";
+            "file" = "youkaishomecoming-2.7.3.jar";
+            "hash" = "sha512-2X65rwNxvTC+gpKu2xHNrtJs6gBetfuQ6/K46wILN5f+WRJt+cSlQWMAd1BfiSy7cSG1NLk3B4B7sVSUMfyLFg==";
+        };
     in {
         "dbtRP9yW" = _dbtRP9yW;
         "AO6fwNWQ" = _AO6fwNWQ;
@@ -536,8 +541,9 @@ let
         "Q3HHA1IV" = _Q3HHA1IV;
         "AU7Tsb60" = _AU7Tsb60;
         "MjBWc5wO" = _MjBWc5wO;
-        "forge-1.20.1" = _MjBWc5wO;
-        "neoforge-1.20.1" = _MjBWc5wO;
+        "rbrKrFm5" = _rbrKrFm5;
+        "forge-1.20.1" = _rbrKrFm5;
+        "neoforge-1.20.1" = _rbrKrFm5;
         "neoforge-1.21.1" = _vu5Xy9Dk;
         "pkg-2.1.7" = _dbtRP9yW;
         "pkg-2.2.5" = _AO6fwNWQ;
@@ -626,7 +632,8 @@ let
         "pkg-2.7.0" = _Q3HHA1IV;
         "pkg-2.7.1" = _AU7Tsb60;
         "pkg-2.7.2" = _MjBWc5wO;
-        "default" = _MjBWc5wO;
+        "pkg-2.7.3" = _rbrKrFm5;
+        "default" = _rbrKrFm5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "youkaishomecoming";

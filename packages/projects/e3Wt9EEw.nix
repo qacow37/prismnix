@@ -41,6 +41,16 @@ let
             "file" = "hotbath-1.20.1-4.1.2.jar";
             "hash" = "sha512-Pm05l9x71LCplrrSi68dlb1JQAjGkmyvYCwacjwtxUy5SlNy/MZawvbNNl5tsm3VFyDeG40rOrXtPQjsFONW3w==";
         };
+        _rxUUxaSc = {
+            "id" = "rxUUxaSc";
+            "file" = "hotbath-1.21.1-4.2.0.jar";
+            "hash" = "sha512-J/HOqg7ebbcv6BkiaDqK0CAs6ZBfJrVWdqbnaoRPhcFtrKVoFW2qs9ht6rkIrR6Va71G7ZulH2l0igavPkVIjA==";
+        };
+        _uNFL9sIp = {
+            "id" = "uNFL9sIp";
+            "file" = "hotbath-1.20.1-4.2.0.jar";
+            "hash" = "sha512-ElfgHwDE5OUqltalcBgvVDyh4oTOTh6F8C37pRXq2IKunONW16EAI/ZzDxgG5I50i/685WeAEdZ8+lnS4qrejg==";
+        };
     in {
         "DJoUTzJV" = _DJoUTzJV;
         "uD17sVGH" = _uD17sVGH;
@@ -50,8 +60,10 @@ let
         "ClHJ9dbk" = _ClHJ9dbk;
         "r40uJRV7" = _r40uJRV7;
         "OB295SIM" = _OB295SIM;
-        "forge-1.20.1" = _OB295SIM;
-        "neoforge-1.21.1" = _r40uJRV7;
+        "rxUUxaSc" = _rxUUxaSc;
+        "uNFL9sIp" = _uNFL9sIp;
+        "forge-1.20.1" = _uNFL9sIp;
+        "neoforge-1.21.1" = _rxUUxaSc;
         "pkg-1.20.1-4.0.1" = _DJoUTzJV;
         "pkg-1.21.1-4.0.1" = _uD17sVGH;
         "pkg-1.20.1-4.1.0" = _tm8rGCM7;
@@ -60,7 +72,9 @@ let
         "pkg-1.20.1-4.1.1" = _ClHJ9dbk;
         "pkg-1.21.1-4.1.2" = _r40uJRV7;
         "pkg-1.20.1-4.1.2" = _OB295SIM;
-        "default" = _OB295SIM;
+        "pkg-1.21.1-4.2.0" = _rxUUxaSc;
+        "pkg-1.20.1-4.2.0" = _uNFL9sIp;
+        "default" = _uNFL9sIp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hot-bath";

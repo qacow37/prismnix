@@ -2736,6 +2736,26 @@ let
             "file" = "hodgepodge-2.8.10.jar";
             "hash" = "sha512-PgyOt9CMRSOwO8akC0hSq/lcDUxZCPNswPQwQwwgx3sXtBkj0HrtNdaaYfG/3xxjW9HvArJ2dgafIlC/gybw7w==";
         };
+        _WpJ5FUO9 = {
+            "id" = "WpJ5FUO9";
+            "file" = "hodgepodge-2.8.11.jar";
+            "hash" = "sha512-w7BMwnap3pxwHfjesK8gfUIF7U8WfdzqpcIzefZQE+FZf4n445PJJf5gBJnZfC6RyCZwphdJKwz757GQ1/1hQw==";
+        };
+        _XK9RYjzf = {
+            "id" = "XK9RYjzf";
+            "file" = "hodgepodge-2.8.12.jar";
+            "hash" = "sha512-OepBz29PEbwsMc9ljCoAR3ydya6PvaWlg0sJiq4GndvHIB0c40UUJDxFXuJzaVJtorCKWdDjufYT2qnYo5rCkg==";
+        };
+        _2B1Fapgp = {
+            "id" = "2B1Fapgp";
+            "file" = "hodgepodge-2.8.13.jar";
+            "hash" = "sha512-dW061WuEd3JZ2doo0MYsCh4bR/SYmcAVA4Jh4jOm65znnQ2h+fB8iUOyoImeZRPXl/C0lo/OMYTUzSS0A0cZaw==";
+        };
+        _qcOX7ajV = {
+            "id" = "qcOX7ajV";
+            "file" = "hodgepodge-2.8.14.jar";
+            "hash" = "sha512-oQBR2onJS0KYbUyJQUaCpJ7BJega4cMNMGeVgwmjJdZbxta9nkXtVIhWfIoB0NtyDdp1tv6E+nJvCEYuXHs1mw==";
+        };
     in {
         "hXRM2ICI" = _hXRM2ICI;
         "gLPkAGq1" = _gLPkAGq1;
@@ -3284,7 +3304,11 @@ let
         "iazigGRW" = _iazigGRW;
         "RxVR6r7l" = _RxVR6r7l;
         "hKE7PPiF" = _hKE7PPiF;
-        "forge-1.7.10" = _hKE7PPiF;
+        "WpJ5FUO9" = _WpJ5FUO9;
+        "XK9RYjzf" = _XK9RYjzf;
+        "2B1Fapgp" = _2B1Fapgp;
+        "qcOX7ajV" = _qcOX7ajV;
+        "forge-1.7.10" = _qcOX7ajV;
         "pkg-2.0.1" = _hXRM2ICI;
         "pkg-2.0.2" = _gLPkAGq1;
         "pkg-2.0.3" = _dIGGZkfj;
@@ -3827,7 +3851,11 @@ let
         "pkg-2.8.8" = _iazigGRW;
         "pkg-2.8.9" = _RxVR6r7l;
         "pkg-2.8.10" = _hKE7PPiF;
-        "default" = _hKE7PPiF;
+        "pkg-2.8.11" = _WpJ5FUO9;
+        "pkg-2.8.12" = _XK9RYjzf;
+        "pkg-2.8.13" = _2B1Fapgp;
+        "pkg-2.8.14" = _qcOX7ajV;
+        "default" = _qcOX7ajV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hodgepodge";

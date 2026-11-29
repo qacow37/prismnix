@@ -51,6 +51,11 @@ let
             "file" = "hexic-2.2.0+73904c5.jar";
             "hash" = "sha512-82AjWLdsV/JyY2cya8/dnZBOMhnXt3+oteChAGtIsxmvAdeAjIE9Ru1/PbgMk5nvC2CTyHaXbiBQ3sknuKOkkg==";
         };
+        _WpqPJfB7 = {
+            "id" = "WpqPJfB7";
+            "file" = "hexic-2.2.0+91cff48.jar";
+            "hash" = "sha512-TMVSJBUiKkSYL1BX3trXsS5faUmMP2EeLTYUaSa0LEx9Tf5BN+RCcab4jlpbmqeTD/TEYuLyY9x/0qkXW7bFgQ==";
+        };
     in {
         "AG7hwInN" = _AG7hwInN;
         "ad9yYcib" = _ad9yYcib;
@@ -62,7 +67,8 @@ let
         "8WmsVgHw" = _8WmsVgHw;
         "JkPGdW3S" = _JkPGdW3S;
         "XWbBtcYl" = _XWbBtcYl;
-        "fabric-1.20.1" = _XWbBtcYl;
+        "WpqPJfB7" = _WpqPJfB7;
+        "fabric-1.20.1" = _WpqPJfB7;
         "pkg-1.4.5" = _AG7hwInN;
         "pkg-1.4.6" = _ad9yYcib;
         "pkg-1.4.7-pre.2" = _B0DL1Yf9;
@@ -73,7 +79,8 @@ let
         "pkg-2.2.0+1288b7f" = _8WmsVgHw;
         "pkg-2.2.0+c2d87a9" = _JkPGdW3S;
         "pkg-2.2.0+73904c5" = _XWbBtcYl;
-        "default" = _XWbBtcYl;
+        "pkg-2.2.0+91cff48" = _WpqPJfB7;
+        "default" = _WpqPJfB7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hexic";

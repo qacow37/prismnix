@@ -601,6 +601,46 @@ let
             "file" = "immersive_melodies-0.8.4+1.20.1-forge.jar";
             "hash" = "sha512-ht0iowgrO/6gTPRuJiPcfY20jNbvw6IR3Zz5bDDTmXgtuX62fHZJHiXckOZzsFNqIQxyv1ItcOUvLfVZNtktlw==";
         };
+        _UAGhpvtg = {
+            "id" = "UAGhpvtg";
+            "file" = "immersive_melodies-fabric-0.8.5+26.1.2.jar";
+            "hash" = "sha512-wswlJytsRYp72UHnJLd/G6lcieG9nojtCxreNJNy35IUoenYs3I1S736eROp0f3pC+uXRq0Qh9oxXClbNqWA9Q==";
+        };
+        _XuNKoFdc = {
+            "id" = "XuNKoFdc";
+            "file" = "immersive_melodies-neoforge-0.8.5+26.1.2.jar";
+            "hash" = "sha512-42Ygls19JU2IQhLVQPlvqln5Va9cSNrTE3pv3nw9Xz3RFICcr577XMuuIJPcyyvokXrm3fiCBW2bBDsaNoF4DQ==";
+        };
+        _r9lSCd6Z = {
+            "id" = "r9lSCd6Z";
+            "file" = "immersive_melodies-fabric-0.8.5+26.2.jar";
+            "hash" = "sha512-z2bMIx4Gwp2A2r42RJMkY2wbzCgLm1h9uRDkd6gCevELHgShNc5SB1LGdkW8vnZJbPYRjEHkqa5KQpcX0HrMmg==";
+        };
+        _296BqxWN = {
+            "id" = "296BqxWN";
+            "file" = "immersive_melodies-neoforge-0.8.5+26.2.jar";
+            "hash" = "sha512-wyBa/JBv8TnH/P1X7n36H2xfCKiNmElAQrBxfV0t3Va+zc/kKvBOJLIwFwE3bhrZFmOb3H3VTG5TY0NSKlHCCg==";
+        };
+        _xE7Ydqnx = {
+            "id" = "xE7Ydqnx";
+            "file" = "immersive_melodies-0.8.5+1.20.1-fabric.jar";
+            "hash" = "sha512-geeoxKRGj9wjnxz0BadI9JeYUqI6OnCipS5AFnWsnl/kD3d6PeVT6n4xJZ2sWaotmfPBnPtIB8FkXItHzQLyCw==";
+        };
+        _1MHOd9Qa = {
+            "id" = "1MHOd9Qa";
+            "file" = "immersive_melodies-0.8.5+1.20.1-forge.jar";
+            "hash" = "sha512-aztEg3/MLbLtlWnQeyZqLggX7uhvDUGFUpfm5y06zHR8pHqqfluvgPh68HnBP35ln4Cnv7mp8dSDQTzyKKmtqg==";
+        };
+        _TQAcqImJ = {
+            "id" = "TQAcqImJ";
+            "file" = "immersive_melodies-fabric-0.8.5+1.21.1.jar";
+            "hash" = "sha512-7L7TBBKsC0/XPTUB5KZXcCtmGyUSzQAzg47Tn6gFzwBotYwh0Iu1K5geobkjabb7+FQecMFaR6Kttqhb9aOHmQ==";
+        };
+        _otut4rwX = {
+            "id" = "otut4rwX";
+            "file" = "immersive_melodies-neoforge-0.8.5+1.21.1.jar";
+            "hash" = "sha512-jr7iZ50wO6CCJt6q1m9NKo5AIOPiSw5En/LcxwzbLNw5lQjETOFLHuawDaBD0D1bmJmlgpFPGLDOizRwcduz7w==";
+        };
     in {
         "nZC7PRuA" = _nZC7PRuA;
         "IDjEolhF" = _IDjEolhF;
@@ -722,20 +762,28 @@ let
         "BLjuDDDL" = _BLjuDDDL;
         "PZ9YrO9K" = _PZ9YrO9K;
         "qxcFamzn" = _qxcFamzn;
-        "fabric-1.20.1" = _PZ9YrO9K;
+        "UAGhpvtg" = _UAGhpvtg;
+        "XuNKoFdc" = _XuNKoFdc;
+        "r9lSCd6Z" = _r9lSCd6Z;
+        "296BqxWN" = _296BqxWN;
+        "xE7Ydqnx" = _xE7Ydqnx;
+        "1MHOd9Qa" = _1MHOd9Qa;
+        "TQAcqImJ" = _TQAcqImJ;
+        "otut4rwX" = _otut4rwX;
+        "fabric-1.20.1" = _xE7Ydqnx;
         "fabric-1.19.4" = _2rT4Wzec;
         "fabric-1.18.2" = _4vg3ftle;
         "fabric-1.19.2" = _bi5WeHMA;
-        "fabric-1.21.1" = _qLkdWqkb;
-        "fabric-26.1.2" = _jFguaUem;
-        "fabric-26.2" = _7h65RqZN;
-        "forge-1.20.1" = _qxcFamzn;
+        "fabric-1.21.1" = _TQAcqImJ;
+        "fabric-26.1.2" = _UAGhpvtg;
+        "fabric-26.2" = _r9lSCd6Z;
+        "forge-1.20.1" = _1MHOd9Qa;
         "forge-1.19.4" = _ty29eT32;
         "forge-1.18.2" = _CZVt3wTn;
         "forge-1.19.2" = _YtTU5kjw;
-        "neoforge-1.21.1" = _BLjuDDDL;
-        "neoforge-26.1.2" = _27jXrBDn;
-        "neoforge-26.2" = _fiYWTg0A;
+        "neoforge-1.21.1" = _otut4rwX;
+        "neoforge-26.1.2" = _XuNKoFdc;
+        "neoforge-26.2" = _296BqxWN;
         "pkg-0.0.1+1.20.1" = _IDjEolhF;
         "pkg-0.0.1+1.19.4" = _raWTehDy;
         "pkg-0.0.1+1.18.2" = _7AiOwEZY;
@@ -796,7 +844,11 @@ let
         "pkg-0.8.4+26.2" = _fiYWTg0A;
         "pkg-0.8.4+1.21.1" = _BLjuDDDL;
         "pkg-0.8.4+1.20.1" = _qxcFamzn;
-        "default" = _qxcFamzn;
+        "pkg-0.8.5+26.1.2" = _XuNKoFdc;
+        "pkg-0.8.5+26.2" = _296BqxWN;
+        "pkg-0.8.5+1.20.1" = _1MHOd9Qa;
+        "pkg-0.8.5+1.21.1" = _otut4rwX;
+        "default" = _otut4rwX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-melodies";

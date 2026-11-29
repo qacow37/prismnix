@@ -1781,6 +1781,11 @@ let
             "file" = "Saros-Road-Blocks-Forge-1.20.1-5.16.jar";
             "hash" = "sha512-yX2eDkjQZU/FizhQIFWgOzrtpGbj4d7KfAVgEHsTthzOIWYhPOTI5a79j6WVsCYpm8GcunqR8TYyqFRMVMsfZA==";
         };
+        _axVUSJ2G = {
+            "id" = "axVUSJ2G";
+            "file" = "Saros-Road-Blocks-NeoForge-26.3-5.16.jar";
+            "hash" = "sha512-opP95nS7MXXG0kKjmOrI4HLoxZElfATFSv++OjX/Z3InvF11crgnoEmGAAzCWMaxtDeALUvM9hSx94Qlv94QQA==";
+        };
     in {
         "l75yLEmE" = _l75yLEmE;
         "mnrtlD5N" = _mnrtlD5N;
@@ -2138,6 +2143,7 @@ let
         "o3XQIBLJ" = _o3XQIBLJ;
         "vf6QgDrt" = _vf6QgDrt;
         "3iYnfJbH" = _3iYnfJbH;
+        "axVUSJ2G" = _axVUSJ2G;
         "forge-1.16.5" = _p68yKDZj;
         "forge-1.18.2" = _mnrtlD5N;
         "forge-1.19.2" = _eOkKveWN;
@@ -2181,7 +2187,7 @@ let
         "neoforge-26.1.2" = _Cmz5DcD8;
         "neoforge-1.21.2" = _r1B13hZy;
         "neoforge-26.2" = _z34Xf6Ks;
-        "neoforge-26.3" = _o3XQIBLJ;
+        "neoforge-26.3" = _axVUSJ2G;
         "pkg-2.5" = _slushDBy;
         "pkg-2.6" = _Nyomv9D7;
         "pkg-1.1" = _7E3D5JZ3;
@@ -2292,7 +2298,8 @@ let
         "pkg-5.1.10" = _9QIIMqCk;
         "pkg-5.16-forge-26.3" = _vf6QgDrt;
         "pkg-5.16" = _3iYnfJbH;
-        "default" = _3iYnfJbH;
+        "pkg-5.16-neoforge-26.3" = _axVUSJ2G;
+        "default" = _axVUSJ2G;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-road-blocks";

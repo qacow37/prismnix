@@ -106,6 +106,11 @@ let
             "file" = "CosmereAllomancy-1.21.1-21.1.219-0.8.114.jar";
             "hash" = "sha512-ah0FzKne6+EUBXbfOd2cnWWR4Augzf3q5FHB4md3vJmNfNBfagkHv88YzJ3jPNcC2k/hhXdcjc2S03iHqsMwIA==";
         };
+        _znR3L5Fx = {
+            "id" = "znR3L5Fx";
+            "file" = "CosmereAllomancy-1.21.1-21.1.219-0.8.115.jar";
+            "hash" = "sha512-tTpKRDHt8IqEb9L1NkGOVGSQ/2kdb0oKtkCfMooMEEFPylRm1lrcZa9jwJHxuUOBk1OR+ze/FyGSlo18JpHAQw==";
+        };
     in {
         "1xPvcCV2" = _1xPvcCV2;
         "34QQDwpo" = _34QQDwpo;
@@ -128,10 +133,11 @@ let
         "LwlxawLZ" = _LwlxawLZ;
         "x4kymVoc" = _x4kymVoc;
         "weZXWzCM" = _weZXWzCM;
+        "znR3L5Fx" = _znR3L5Fx;
         "forge-1.19.2" = _YxEVCBNn;
         "forge-1.20.1" = _x4kymVoc;
         "neoforge-1.20.1" = _x4kymVoc;
-        "neoforge-1.21.1" = _weZXWzCM;
+        "neoforge-1.21.1" = _znR3L5Fx;
         "pkg-0.5.88" = _1xPvcCV2;
         "pkg-0.5.89" = _34QQDwpo;
         "pkg-0.5.90" = _WqZ7LD3v;
@@ -153,7 +159,8 @@ let
         "pkg-0.7.112" = _LwlxawLZ;
         "pkg-0.7.113" = _x4kymVoc;
         "pkg-0.8.114" = _weZXWzCM;
-        "default" = _weZXWzCM;
+        "pkg-0.8.115" = _znR3L5Fx;
+        "default" = _znR3L5Fx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "allomancer";

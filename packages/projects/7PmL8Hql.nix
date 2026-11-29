@@ -66,6 +66,16 @@ let
             "file" = "mebahels-api-1.1.6-fabric-1.20.1.jar";
             "hash" = "sha512-n6HE1j7wlT7c1IrW9IzIQR75fLCF1DTr1K15NgKIktnghDXp8nQUGCoZRS//N++6g4Oncu4esrxj4+6Yerf/YA==";
         };
+        _PqFnpgKz = {
+            "id" = "PqFnpgKz";
+            "file" = "mebahels-api-1.2.2-fabric-1.21.1.jar";
+            "hash" = "sha512-RH3M5VM9DwjCp5Z3+5l+pFgTMmBIYi2K4UFFgE/S91Ol8nm/p3kEGkybI+bzStWqZeASVI1BGGPmHehOC1ZrgQ==";
+        };
+        _xbkqyFv8 = {
+            "id" = "xbkqyFv8";
+            "file" = "mebahels-api-1.2.2-fabric-1.20.1.jar";
+            "hash" = "sha512-aRlaFQt7uoSbsxbiLoZV14zNbt6TjOeWDKDTW7gojW9QJ8Uz79mk49iETTzf73RMIMFjE7GNkZ/HmFF3TOcXXQ==";
+        };
     in {
         "nHxZGPV1" = _nHxZGPV1;
         "yKY0VIx0" = _yKY0VIx0;
@@ -80,22 +90,24 @@ let
         "68i49hHc" = _68i49hHc;
         "qcq5voGz" = _qcq5voGz;
         "Aovz66ae" = _Aovz66ae;
-        "fabric-1.20" = _Aovz66ae;
-        "fabric-1.20.1" = _Aovz66ae;
-        "fabric-1.21.1" = _qcq5voGz;
-        "fabric-1.21" = _qcq5voGz;
-        "quilt-1.20" = _Aovz66ae;
-        "quilt-1.20.1" = _Aovz66ae;
-        "quilt-1.21.1" = _qcq5voGz;
-        "quilt-1.21" = _qcq5voGz;
-        "forge-1.20" = _Aovz66ae;
-        "forge-1.20.1" = _Aovz66ae;
-        "forge-1.21.1" = _qcq5voGz;
-        "forge-1.21" = _qcq5voGz;
-        "neoforge-1.20" = _Aovz66ae;
-        "neoforge-1.20.1" = _Aovz66ae;
-        "neoforge-1.21.1" = _qcq5voGz;
-        "neoforge-1.21" = _qcq5voGz;
+        "PqFnpgKz" = _PqFnpgKz;
+        "xbkqyFv8" = _xbkqyFv8;
+        "fabric-1.20" = _xbkqyFv8;
+        "fabric-1.20.1" = _xbkqyFv8;
+        "fabric-1.21.1" = _PqFnpgKz;
+        "fabric-1.21" = _PqFnpgKz;
+        "quilt-1.20" = _xbkqyFv8;
+        "quilt-1.20.1" = _xbkqyFv8;
+        "quilt-1.21.1" = _PqFnpgKz;
+        "quilt-1.21" = _PqFnpgKz;
+        "forge-1.20" = _xbkqyFv8;
+        "forge-1.20.1" = _xbkqyFv8;
+        "forge-1.21.1" = _PqFnpgKz;
+        "forge-1.21" = _PqFnpgKz;
+        "neoforge-1.20" = _xbkqyFv8;
+        "neoforge-1.20.1" = _xbkqyFv8;
+        "neoforge-1.21.1" = _PqFnpgKz;
+        "neoforge-1.21" = _PqFnpgKz;
         "pkg-1.0.13-fabric-1.20.1" = _nHxZGPV1;
         "pkg-1.0.17-fabric-1.20.1" = _yKY0VIx0;
         "pkg-1.0.14-fabric-1.21.1" = _oZTapGg9;
@@ -109,7 +121,9 @@ let
         "pkg-1.1.5-fabric-1.20.1" = _68i49hHc;
         "pkg-1.1.6-fabric-1.21.1" = _qcq5voGz;
         "pkg-1.1.6-fabric-1.20.1" = _Aovz66ae;
-        "default" = _Aovz66ae;
+        "pkg-1.2.2-fabric-1.21.1" = _PqFnpgKz;
+        "pkg-1.2.2-fabric-1.20.1" = _xbkqyFv8;
+        "default" = _xbkqyFv8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mebahels-api";
