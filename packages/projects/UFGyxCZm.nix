@@ -691,6 +691,21 @@ let
             "file" = "colonypathingedition-1.21.1-1.0.5-fix-7.2.jar";
             "hash" = "sha512-PIyLdosOtLEoQcik2salsKFzKtwIUZbBw6MKezMllLc96Z+5rIqz7QeWA1QbCJWh1DJhM5YgBHi3bUr9eOILGQ==";
         };
+        _FaK6ae6P = {
+            "id" = "FaK6ae6P";
+            "file" = "colonypathingedition-1.21.1-1.0.6-BETA-1.jar";
+            "hash" = "sha512-3KgGVtnWpwNY+iW4BiYmYKaZRj5XohJHDEiiyId2pGvGLvGm49gYiwuYWQDzYpxPzCU0yqyY5GggCH3zQSjOeg==";
+        };
+        _LMWK1uw9 = {
+            "id" = "LMWK1uw9";
+            "file" = "colonypathingedition-1.0.6-BETA-1.1.jar";
+            "hash" = "sha512-i8/8CXydvnPfBhxr8Vgx6sGX46GJhZD4kUPtUTojsvglSDpXx56lQXoDgR0JAWkEuEDB+csnEgpggpCATUFutQ==";
+        };
+        _utn76vRd = {
+            "id" = "utn76vRd";
+            "file" = "colonypathingedition-1.21.1-1.0.6-BETA-1.1.jar";
+            "hash" = "sha512-K+llPI8PSM7iXnhFUxpx4ABHMb91y8QaB3aXb1cxG3fljZIczITvDKqCbCTfsmAxH1T6RJZMG96cdHUf+9vAlA==";
+        };
     in {
         "KDxwq6vc" = _KDxwq6vc;
         "1doQqotj" = _1doQqotj;
@@ -830,8 +845,11 @@ let
         "GKiIG58q" = _GKiIG58q;
         "15JFcr3o" = _15JFcr3o;
         "iPZFlJ3o" = _iPZFlJ3o;
-        "forge-1.20.1" = _15JFcr3o;
-        "neoforge-1.21.1" = _iPZFlJ3o;
+        "FaK6ae6P" = _FaK6ae6P;
+        "LMWK1uw9" = _LMWK1uw9;
+        "utn76vRd" = _utn76vRd;
+        "forge-1.20.1" = _LMWK1uw9;
+        "neoforge-1.21.1" = _utn76vRd;
         "pkg-1.0.2" = _KDxwq6vc;
         "pkg-1.0.3" = _1doQqotj;
         "pkg-1.0.4-ALPHA-2.2" = _NN47vWvp;
@@ -917,7 +935,9 @@ let
         "pkg-1.0.5-fix-7" = _O93ThGH7;
         "pkg-1.0.5-fix-7.1" = _GKiIG58q;
         "pkg-1.0.5-fix-7.2" = _iPZFlJ3o;
-        "default" = _iPZFlJ3o;
+        "pkg-1.0.6-BETA-1" = _FaK6ae6P;
+        "pkg-1.0.6-BETA-1.1" = _utn76vRd;
+        "default" = _utn76vRd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pathfinding-edition-for-minecolonies";

@@ -61,6 +61,16 @@ let
             "file" = "deployer-1.0.1.jar";
             "hash" = "sha512-26IUYIq1v3Aae67h6pQf0cUSbaRYXEmAwTF6pVtxuYCfkiqDhTC19avJFMk9N29sUi/sEktR8Rzv+TXmUaKLDg==";
         };
+        _5MX7TpU0 = {
+            "id" = "5MX7TpU0";
+            "file" = "deployer-1.0.2.jar";
+            "hash" = "sha512-k521EJeTdONWwcp5YbVwKd3x02+eb0Ac5n1IH5F19sG6MVSJnxH2X8LHn0+SoS27af34BeQAZD4aCq1iC3BHVg==";
+        };
+        _Ft787w8j = {
+            "id" = "Ft787w8j";
+            "file" = "deployer-1.1.0.jar";
+            "hash" = "sha512-ed6VyoXMsX9iLJyv96Lf3tXfsYRZUwEODp22YqnPmVRdm6CutnoW7iFFRSX9617tiNaDvEJx07IySHApnvT9OQ==";
+        };
     in {
         "WoGx4A2D" = _WoGx4A2D;
         "KZbI3j23" = _KZbI3j23;
@@ -74,7 +84,9 @@ let
         "nBYrO4IS" = _nBYrO4IS;
         "CSl6wOsS" = _CSl6wOsS;
         "zEyRxvp1" = _zEyRxvp1;
-        "neoforge-1.21.1" = _zEyRxvp1;
+        "5MX7TpU0" = _5MX7TpU0;
+        "Ft787w8j" = _Ft787w8j;
+        "neoforge-1.21.1" = _Ft787w8j;
         "pkg-0.0.4" = _WoGx4A2D;
         "pkg-0.0.5" = _KZbI3j23;
         "pkg-0.0.6" = _sOuZJgPW;
@@ -87,7 +99,9 @@ let
         "pkg-0.1.4" = _nBYrO4IS;
         "pkg-1.0.0" = _CSl6wOsS;
         "pkg-1.0.1" = _zEyRxvp1;
-        "default" = _zEyRxvp1;
+        "pkg-1.0.2" = _5MX7TpU0;
+        "pkg-1.1.0" = _Ft787w8j;
+        "default" = _Ft787w8j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deployer";

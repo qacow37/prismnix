@@ -331,6 +331,11 @@ let
             "file" = "Werewolves-26.1.2-2.0.0-alpha.1.jar";
             "hash" = "sha512-wrPO+8reMcTbZ5y2z+/KF1tUEYO2RMHeJwvEu64KvZBysDY5XjqePqrL495UE4WlY61ciPoQ7S9sAohyZ9v5Ww==";
         };
+        _C9HT8ytD = {
+            "id" = "C9HT8ytD";
+            "file" = "Werewolves-26.1.2-2.0.0-alpha.2.jar";
+            "hash" = "sha512-QSR0CKpS9mTRItSJZyoQtzcUGA1zb60AnXFyfftawKOU1/2ihyLiFnzMwhNQhrSYZFhmFYZdnwHfaTKS6/4nTg==";
+        };
     in {
         "PFjs3FbJ" = _PFjs3FbJ;
         "4a6k0AYN" = _4a6k0AYN;
@@ -398,6 +403,7 @@ let
         "zkd687ts" = _zkd687ts;
         "nCpthLs4" = _nCpthLs4;
         "LoRUcXwm" = _LoRUcXwm;
+        "C9HT8ytD" = _C9HT8ytD;
         "forge-1.18.2" = _5roJlEbK;
         "forge-1.19.2" = _MJkboI9N;
         "forge-1.16.5" = _F4fEQiif;
@@ -407,7 +413,7 @@ let
         "neoforge-1.20.4" = _hjuXAKhR;
         "neoforge-1.21" = _nCpthLs4;
         "neoforge-1.21.1" = _zkd687ts;
-        "neoforge-26.1.2" = _LoRUcXwm;
+        "neoforge-26.1.2" = _C9HT8ytD;
         "pkg-1.18.2-0.6.0-beta.1" = _PFjs3FbJ;
         "pkg-1.18.2-1.8-0.6.0-beta.3" = _4a6k0AYN;
         "pkg-1.18.2-0.6.0" = _Kg0UpUkS;
@@ -474,7 +480,8 @@ let
         "pkg-1.21-2.0.3.3" = _zkd687ts;
         "pkg-1.21-2.0.3.4" = _nCpthLs4;
         "pkg-26.1.2-2.0.0-alpha.1" = _LoRUcXwm;
-        "default" = _LoRUcXwm;
+        "pkg-26.1.2-2.0.0-alpha.2" = _C9HT8ytD;
+        "default" = _C9HT8ytD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "werewolves";

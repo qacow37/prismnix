@@ -41,6 +41,11 @@ let
             "file" = "bobo_lib-1.3.1-1.21.1-neoforge.jar";
             "hash" = "sha512-Lpp4w6s287iKoGJgVkeXkeuowq8jZHLNxggPkhttICx51JynydY0ek59YOjLer1Q7lhsEuTznzBTj8MlmyyLmw==";
         };
+        _JN8Figjw = {
+            "id" = "JN8Figjw";
+            "file" = "bobo_lib-1.4-1.21.1-neoforge.jar";
+            "hash" = "sha512-oj603921egPHPaVAXYZtptMEG0W0z85SnjCX8PK2dgSoSxvurMpcR/XYhgTKoey/KywSELRmbBZlCnRMd0mQLw==";
+        };
     in {
         "F4svFIUc" = _F4svFIUc;
         "G9ZoSaOd" = _G9ZoSaOd;
@@ -50,13 +55,14 @@ let
         "lMtmho4B" = _lMtmho4B;
         "hwDpsChW" = _hwDpsChW;
         "IYn3dEWc" = _IYn3dEWc;
+        "JN8Figjw" = _JN8Figjw;
         "forge-1.20" = _hwDpsChW;
         "forge-1.20.1" = _hwDpsChW;
         "forge-1.20.2" = _hwDpsChW;
         "forge-1.20.3" = _hwDpsChW;
         "forge-1.20.4" = _hwDpsChW;
         "forge-1.20.6" = _hwDpsChW;
-        "neoforge-1.21.1" = _IYn3dEWc;
+        "neoforge-1.21.1" = _JN8Figjw;
         "pkg-1.0-1.20.1" = _F4svFIUc;
         "pkg-1.1-1.20.1" = _G9ZoSaOd;
         "pkg-1.1-1.21.1" = _rLITzt4V;
@@ -65,7 +71,8 @@ let
         "pkg-1.3-1.21.1" = _lMtmho4B;
         "pkg-1.3-1.20.1" = _hwDpsChW;
         "pkg-1.3.1-1.21.1" = _IYn3dEWc;
-        "default" = _IYn3dEWc;
+        "pkg-1.4-1.21.1" = _JN8Figjw;
+        "default" = _JN8Figjw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bobo-lib";

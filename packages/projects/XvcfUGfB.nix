@@ -441,6 +441,26 @@ let
             "file" = "eternalstarlight-0.9.1+1.21.1+neoforge.jar";
             "hash" = "sha512-K9fS+8R4s8wrZCb/nP/d+IALRqospaRXD52e0vUNSurcg76gxcQQvybC6eDGzDKWy4rf8jN4eJcmWqLXoa2acQ==";
         };
+        _g7m1EvfS = {
+            "id" = "g7m1EvfS";
+            "file" = "eternalstarlight-0.9.2+1.21.1-fabric.jar";
+            "hash" = "sha512-C/LH/uE8OzZjlj/8gy87J3tZ2sam1m2NdrsSZGjhPxJrcIKo3xwYcgY07T84fNviS+cGEs1tMj/2+YPmUZi3Rg==";
+        };
+        _ZEC9940M = {
+            "id" = "ZEC9940M";
+            "file" = "eternalstarlight-0.9.2+1.21.1-neoforge.jar";
+            "hash" = "sha512-fFZ8V2GoKzwTa/aWFYE8XJHZEA4KgajpAA5CygOBmyBNXjR99+4idwkZAK77VyibgyBOhE5ArrrXoinFsXfY2Q==";
+        };
+        _IEMbUy5a = {
+            "id" = "IEMbUy5a";
+            "file" = "eternalstarlight-0.9.2-hotfix+1.21.1-fabric.jar";
+            "hash" = "sha512-MocjjQ5gYnq7T8eCA0KyHNvwib++J8vOlzA+XwnVQL7pnR49RdUV9dqYUDDNDdwCse5jb99vCeTOOwQrbiOiCA==";
+        };
+        _nKBrKgEI = {
+            "id" = "nKBrKgEI";
+            "file" = "eternalstarlight-0.9.2-hotfix+1.21.1-neoforge.jar";
+            "hash" = "sha512-6D8kvzAfIQOVjOJ1fLo/ez+aTJy8MEKUClBNKH93r4QorMolOmS5K7yJ+qs9eqkkrFv3JYwqmq6KBTQbOzqOmA==";
+        };
     in {
         "gOOCFx1r" = _gOOCFx1r;
         "UtvAq0gl" = _UtvAq0gl;
@@ -530,10 +550,14 @@ let
         "zPYks5bS" = _zPYks5bS;
         "YrQ0s2iT" = _YrQ0s2iT;
         "IyTc0Vvj" = _IyTc0Vvj;
+        "g7m1EvfS" = _g7m1EvfS;
+        "ZEC9940M" = _ZEC9940M;
+        "IEMbUy5a" = _IEMbUy5a;
+        "nKBrKgEI" = _nKBrKgEI;
         "fabric-1.21" = _vniA7VxV;
-        "fabric-1.21.1" = _YrQ0s2iT;
+        "fabric-1.21.1" = _IEMbUy5a;
         "neoforge-1.21" = _1qW50pKg;
-        "neoforge-1.21.1" = _IyTc0Vvj;
+        "neoforge-1.21.1" = _nKBrKgEI;
         "pkg-0.1.0" = _UtvAq0gl;
         "pkg-0.1.1" = _wrj8t0aD;
         "pkg-0.1.2" = _kJ5600cC;
@@ -618,7 +642,11 @@ let
         "pkg-0.9.0+1.21.1+neoforge" = _zPYks5bS;
         "pkg-0.9.1+1.21.1+fabric" = _YrQ0s2iT;
         "pkg-0.9.1+1.21.1+neoforge" = _IyTc0Vvj;
-        "default" = _IyTc0Vvj;
+        "pkg-0.9.2+1.21.1-fabric" = _g7m1EvfS;
+        "pkg-0.9.2+1.21.1-neoforge" = _ZEC9940M;
+        "pkg-0.9.2-hotfix+1.21.1-fabric" = _IEMbUy5a;
+        "pkg-0.9.2-hotfix+1.21.1-neoforge" = _nKBrKgEI;
+        "default" = _nKBrKgEI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eternal-starlight";

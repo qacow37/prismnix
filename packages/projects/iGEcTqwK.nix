@@ -231,6 +231,36 @@ let
             "file" = "fantasticwings-v26.3.1-mc26.3.x+neoforge.jar";
             "hash" = "sha512-qtjR+CgoUQ9g/sPuReC6IMgjCuB8cwK0vkcvsPWtO5DAZ0NaOf2Gu+uUxmjowInULmZ82J1fDZY6GfIhw2aT+A==";
         };
+        _4hYTlFFb = {
+            "id" = "4hYTlFFb";
+            "file" = "fantasticwings-v26.3.2-mc26.3.x+neoforge.jar";
+            "hash" = "sha512-fTrZx2AjbhdG+xVNXZoquQu7vLooXHdALh7XgdYtp3Aw1eOwdy7s9bWMtXkAfYnl0aY8klpUAl93c4UMJmp6dA==";
+        };
+        _zWsKiysz = {
+            "id" = "zWsKiysz";
+            "file" = "fantasticwings-v26.3.2-mc26.3.x+fabric.jar";
+            "hash" = "sha512-kqzQtRUUKvz6jmhcKS41xgIGTMvC/j4slimMmsneyY0pM59uLN6eCZ7jpU+mRKB8ONNJLZKZqwuOTuyXqPoDYg==";
+        };
+        _vCoLRZpI = {
+            "id" = "vCoLRZpI";
+            "file" = "fantasticwings-v26.1.3-mc26.1.x+fabric.jar";
+            "hash" = "sha512-NpukBtJzTenah5l5YRs1VhvF3B1cTKoOyT10rtNGWuRee4oVikDjP/Tax02A8vT/yetA1xSJSs1I7WknlakPZg==";
+        };
+        _oqgbELWw = {
+            "id" = "oqgbELWw";
+            "file" = "fantasticwings-v26.1.3-mc26.1.x+neoforge.jar";
+            "hash" = "sha512-/2TZLg9eK2ddKW9YPJeCSzzpdaO30L4VSElidVW8LnluTz73Q4ufTMTuEgcSVzh4ui9oU2Cz7p0bZDwWx3CnHA==";
+        };
+        _HNhND4dc = {
+            "id" = "HNhND4dc";
+            "file" = "fantasticwings-v21.1.3-mc1.21.1+neoforge.jar";
+            "hash" = "sha512-RlJOrvNvWKlM8T1tAHHza0f17FWrEFFKEGqGCUmdvm8CZaV5s7LtvZ22CVJ/MfaoEixMBRW63I+cwyI7XA2iaQ==";
+        };
+        _Wl2rt2oL = {
+            "id" = "Wl2rt2oL";
+            "file" = "fantasticwings-v21.1.3-mc1.21.1+fabric.jar";
+            "hash" = "sha512-a+FYW0YvimbkcQL3wSCXmBIolTRRbYuWPHGU9Tq5TZveaHPLo4II2W4qLauWXRIPjAaefiTuIJL1YWatcLDmTg==";
+        };
     in {
         "Z6Vfcp4d" = _Z6Vfcp4d;
         "gyaMjMVZ" = _gyaMjMVZ;
@@ -278,33 +308,39 @@ let
         "Qgx2TOmF" = _Qgx2TOmF;
         "yGyRAGa3" = _yGyRAGa3;
         "N97Ch5Lv" = _N97Ch5Lv;
+        "4hYTlFFb" = _4hYTlFFb;
+        "zWsKiysz" = _zWsKiysz;
+        "vCoLRZpI" = _vCoLRZpI;
+        "oqgbELWw" = _oqgbELWw;
+        "HNhND4dc" = _HNhND4dc;
+        "Wl2rt2oL" = _Wl2rt2oL;
         "fabric-1.21.10" = _Z6Vfcp4d;
         "fabric-1.20.4" = _u9lufKqf;
-        "fabric-1.21.1" = _edLa7tJj;
+        "fabric-1.21.1" = _Wl2rt2oL;
         "fabric-1.21.3" = _TQC2TLof;
         "fabric-1.21.4" = _h0iVBoif;
         "fabric-1.21.5" = _2Vc9MsQw;
         "fabric-1.21.8" = _XgD5dRKd;
         "fabric-1.21.11" = _5zJKhkHi;
-        "fabric-26.1" = _pA8wcdq0;
-        "fabric-26.1.1" = _pA8wcdq0;
-        "fabric-26.1.2" = _pA8wcdq0;
+        "fabric-26.1" = _vCoLRZpI;
+        "fabric-26.1.1" = _vCoLRZpI;
+        "fabric-26.1.2" = _vCoLRZpI;
         "fabric-1.20.1" = _aVaN92u8;
         "fabric-26.2" = _xNHD3I9W;
-        "fabric-26.3" = _yGyRAGa3;
+        "fabric-26.3" = _zWsKiysz;
         "neoforge-1.21.10" = _gyaMjMVZ;
         "neoforge-1.20.4" = _zxkx0fxU;
-        "neoforge-1.21.1" = _hX5hYT5c;
+        "neoforge-1.21.1" = _HNhND4dc;
         "neoforge-1.21.3" = _NJ2VCBeK;
         "neoforge-1.21.4" = _CaUj65RW;
         "neoforge-1.21.5" = _3iMEm1hf;
         "neoforge-1.21.8" = _jRSf0Ukl;
         "neoforge-1.21.11" = _UMhjXz8t;
-        "neoforge-26.1" = _8bWRlYKq;
-        "neoforge-26.1.1" = _8bWRlYKq;
-        "neoforge-26.1.2" = _8bWRlYKq;
+        "neoforge-26.1" = _oqgbELWw;
+        "neoforge-26.1.1" = _oqgbELWw;
+        "neoforge-26.1.2" = _oqgbELWw;
         "neoforge-26.2" = _4z1zNjqN;
-        "neoforge-26.3" = _N97Ch5Lv;
+        "neoforge-26.3" = _4hYTlFFb;
         "forge-1.20.4" = _tUq1oX7a;
         "forge-1.20.1" = _Qgx2TOmF;
         "pkg-21.10.0" = _gyaMjMVZ;
@@ -343,7 +379,10 @@ let
         "pkg-26.3.0" = _Ho6D30pC;
         "pkg-20.1.2" = _Qgx2TOmF;
         "pkg-26.3.1" = _N97Ch5Lv;
-        "default" = _N97Ch5Lv;
+        "pkg-26.3.2" = _zWsKiysz;
+        "pkg-26.1.3" = _oqgbELWw;
+        "pkg-21.1.3" = _Wl2rt2oL;
+        "default" = _Wl2rt2oL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fantastic-wings";

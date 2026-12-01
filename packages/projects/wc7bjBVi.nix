@@ -46,6 +46,11 @@ let
             "file" = "fallingtrees-1.10.jar";
             "hash" = "sha512-8S+UfBap6srUuNRZFLkkgDnaG1jxHxGBV+7DDZ8E6PERIHgUvaDw/w3XZVyUgbLirDvFX33YqK2zVLZUnbGh0g==";
         };
+        _3HJjK5CO = {
+            "id" = "3HJjK5CO";
+            "file" = "fallingtrees-1.11.jar";
+            "hash" = "sha512-1zjFGXP4C/cWyUF3pkLyypmG3hWS4P1sZoDJofOryWsSe9IA8wel2MrP6c9BIwlDimWK7e5FXeIIohOri8vo9Q==";
+        };
     in {
         "zVdi3pla" = _zVdi3pla;
         "GCmDmdoj" = _GCmDmdoj;
@@ -56,18 +61,19 @@ let
         "uc5d00BE" = _uc5d00BE;
         "yljdTSy2" = _yljdTSy2;
         "GPvY262v" = _GPvY262v;
+        "3HJjK5CO" = _3HJjK5CO;
         "neoforge-1.21" = _CNK4grvN;
-        "neoforge-1.21.1" = _GPvY262v;
-        "neoforge-1.21.2" = _GPvY262v;
-        "neoforge-1.21.3" = _GPvY262v;
-        "neoforge-1.21.4" = _GPvY262v;
-        "neoforge-1.21.5" = _GPvY262v;
-        "neoforge-1.21.6" = _GPvY262v;
-        "neoforge-1.21.7" = _GPvY262v;
-        "neoforge-1.21.8" = _GPvY262v;
-        "neoforge-1.21.9" = _GPvY262v;
-        "neoforge-1.21.10" = _GPvY262v;
-        "neoforge-1.21.11" = _GPvY262v;
+        "neoforge-1.21.1" = _3HJjK5CO;
+        "neoforge-1.21.2" = _3HJjK5CO;
+        "neoforge-1.21.3" = _3HJjK5CO;
+        "neoforge-1.21.4" = _3HJjK5CO;
+        "neoforge-1.21.5" = _3HJjK5CO;
+        "neoforge-1.21.6" = _3HJjK5CO;
+        "neoforge-1.21.7" = _3HJjK5CO;
+        "neoforge-1.21.8" = _3HJjK5CO;
+        "neoforge-1.21.9" = _3HJjK5CO;
+        "neoforge-1.21.10" = _3HJjK5CO;
+        "neoforge-1.21.11" = _3HJjK5CO;
         "pkg-1.0" = _zVdi3pla;
         "pkg-1.1" = _GCmDmdoj;
         "pkg-1.2" = _NCLtDoq0;
@@ -77,7 +83,8 @@ let
         "pkg-1.8" = _uc5d00BE;
         "pkg-1.9" = _yljdTSy2;
         "pkg-1.10" = _GPvY262v;
-        "default" = _GPvY262v;
+        "pkg-1.11" = _3HJjK5CO;
+        "default" = _3HJjK5CO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "falling-trees-physics";

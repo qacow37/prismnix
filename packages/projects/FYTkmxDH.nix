@@ -121,6 +121,11 @@ let
             "file" = "DenseTrees-26.1.1-13.0.1.jar";
             "hash" = "sha512-m6W0v4v8MpEtll5nDNZtE5HpYa/VG0u9IICR0FDXPr3tARNW9nVkbrdFaY9zpO/LgpHF8KV69CHO1h/Wa0fM5w==";
         };
+        _5NymLw5w = {
+            "id" = "5NymLw5w";
+            "file" = "DenseTrees-26.3-14.0.0.jar";
+            "hash" = "sha512-Qv+ZZRMY7lmxIlRwj8U2vdeKKp6HlObFK73fMHdRLsk2qSxRMsuVb+L925xv3dNyr4ulaRNjLTLw6z/lczty9w==";
+        };
     in {
         "jgO4oVcZ" = _jgO4oVcZ;
         "cDm0GqsJ" = _cDm0GqsJ;
@@ -146,6 +151,7 @@ let
         "OI5sfdMh" = _OI5sfdMh;
         "YdyxZKmj" = _YdyxZKmj;
         "eG52k8GD" = _eG52k8GD;
+        "5NymLw5w" = _5NymLw5w;
         "forge-1.18.2" = _8iYKxJYj;
         "forge-1.19.2" = _yuaSg2Pn;
         "forge-1.19.4" = _i9nFaDBf;
@@ -161,6 +167,7 @@ let
         "neoforge-1.21.8" = _7lqQ4GTE;
         "neoforge-1.21.11" = _OI5sfdMh;
         "neoforge-26.1.1" = _eG52k8GD;
+        "neoforge-26.3" = _5NymLw5w;
         "pkg-1.0.0" = _jgO4oVcZ;
         "pkg-1.1.0" = _cDm0GqsJ;
         "pkg-2.0.0" = _nO6dtvop;
@@ -185,7 +192,8 @@ let
         "pkg-12.0.0" = _OI5sfdMh;
         "pkg-13.0.0" = _YdyxZKmj;
         "pkg-13.0.1" = _eG52k8GD;
-        "default" = _eG52k8GD;
+        "pkg-14.0.0" = _5NymLw5w;
+        "default" = _5NymLw5w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dense-trees";

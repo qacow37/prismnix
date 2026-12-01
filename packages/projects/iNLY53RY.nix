@@ -121,6 +121,21 @@ let
             "file" = "ywzj_vehicle-26.3-0.6.2.1.jar";
             "hash" = "sha512-qDgy9C21eN1XEZ8G5FLrGe8YJhkmVg0Z0SYQ19pmyLOZdOcrF001ALk51l83w6Iei8P5Ml23gq7aCSGg8vGWrg==";
         };
+        _qWQIR286 = {
+            "id" = "qWQIR286";
+            "file" = "ywzj_vehicle-1.20.1-0.6.3.jar";
+            "hash" = "sha512-FE8nacydot4gLFsFbdLu17Qa66Jda63ATNx3N/Pd14T2LiNE9SHD5ec6ii7DhGxIfQkuhws17t2fcoY4U5CgJQ==";
+        };
+        _WQ8dlgiC = {
+            "id" = "WQ8dlgiC";
+            "file" = "ywzj_vehicle-1.21.1-0.6.3.jar";
+            "hash" = "sha512-MAbqsRTwZpvQpU2VWm4+XLF5ytV3kyVpQkXj2sRVc43kPEAiTP7b3ZBkyy36vcSDQ2FuGYz8WYJmtwwDKrb9hA==";
+        };
+        _7Ms7V7e6 = {
+            "id" = "7Ms7V7e6";
+            "file" = "ywzj_vehicle-26.3-0.6.3.jar";
+            "hash" = "sha512-0iBqHOMtn2DThPlIdk8cNCDKWmj56iSi6PkWtbLU0flgA2GIL4arwcvASw3eN64CpnogsX2L24cCdqUIJhuL1g==";
+        };
     in {
         "UqkSQz4X" = _UqkSQz4X;
         "gxdSZcZF" = _gxdSZcZF;
@@ -146,9 +161,12 @@ let
         "DwcqE0Gs" = _DwcqE0Gs;
         "a8cu272N" = _a8cu272N;
         "iRQfyVtt" = _iRQfyVtt;
-        "forge-1.20.1" = _DwcqE0Gs;
-        "neoforge-1.21.1" = _a8cu272N;
-        "neoforge-26.3" = _iRQfyVtt;
+        "qWQIR286" = _qWQIR286;
+        "WQ8dlgiC" = _WQ8dlgiC;
+        "7Ms7V7e6" = _7Ms7V7e6;
+        "forge-1.20.1" = _qWQIR286;
+        "neoforge-1.21.1" = _WQ8dlgiC;
+        "neoforge-26.3" = _7Ms7V7e6;
         "pkg-0.5.3" = _UqkSQz4X;
         "pkg-0.5.4" = _cPq0b2xJ;
         "pkg-0.5.4.2" = _DuuzXggw;
@@ -161,7 +179,8 @@ let
         "pkg-0.6.1" = _uAyE57Lm;
         "pkg-0.6.2" = _FveobEgN;
         "pkg-0.6.2.1" = _iRQfyVtt;
-        "default" = _iRQfyVtt;
+        "pkg-0.6.3" = _7Ms7V7e6;
+        "default" = _7Ms7V7e6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "limitless-vehicle";

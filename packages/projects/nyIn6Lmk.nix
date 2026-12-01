@@ -81,6 +81,11 @@ let
             "file" = "farmers_croptopia-1.21.1-3.2.4.jar";
             "hash" = "sha512-OUHePu7Qr39xipRL0poW+K/Y2a7BBkBcqBw7brg+1KuNWsVgEB35UOuJZyF546g4KrozA/OLK4jgCnjkW0oFzQ==";
         };
+        _6rektJNF = {
+            "id" = "6rektJNF";
+            "file" = "farmers_croptopia-1.21.1-3.2.5.jar";
+            "hash" = "sha512-Q3H5jSQ15/VH+/ucAZLLuTZObmq8OiDy7Xf1QsM09Tyln+Oq5XD0apTrTfjrx/30g9v13wOB0Vu0ijQbVFoSYg==";
+        };
     in {
         "5RLB7LdQ" = _5RLB7LdQ;
         "VcJPiWJO" = _VcJPiWJO;
@@ -98,8 +103,9 @@ let
         "qEMqMnT5" = _qEMqMnT5;
         "7bEZUxEw" = _7bEZUxEw;
         "1FioytCe" = _1FioytCe;
+        "6rektJNF" = _6rektJNF;
         "forge-1.20.1" = _Xo88YLqa;
-        "neoforge-1.21.1" = _1FioytCe;
+        "neoforge-1.21.1" = _6rektJNF;
         "pkg-1.0.0" = _5RLB7LdQ;
         "pkg-1.21.1-1.0.1" = _VcJPiWJO;
         "pkg-1.20.1-1.1.0" = _MrKEZDH7;
@@ -116,7 +122,8 @@ let
         "pkg-1.21.1-3.2.2" = _qEMqMnT5;
         "pkg-1.21.1-3.2.3" = _7bEZUxEw;
         "pkg-1.21.1-3.2.4" = _1FioytCe;
-        "default" = _1FioytCe;
+        "pkg-3.2.5" = _6rektJNF;
+        "default" = _6rektJNF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "farmers-croptopia";

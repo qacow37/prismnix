@@ -66,6 +66,16 @@ let
             "file" = "ketkets-displaycases-0.5.jar";
             "hash" = "sha512-8Y4Is7uGtlD1L9RPRWfk0mOE1zwIV7+L2wWSllzFQLhX7tFwzIwql0CEPwxFwk4F2615lrEM/ssI9a+hJXfV5g==";
         };
+        _x2Ybp5nC = {
+            "id" = "x2Ybp5nC";
+            "file" = "displaycases-v0.6.zip";
+            "hash" = "sha512-JgG+Uue1JSMzcQT7ms8FTYYlJnkwGhCGUjjM0NOarZF1eVZfthDXlTvTo5WYPLyjKzvGxZsQWaZsmgq+sBG89w==";
+        };
+        _DiAt6TM4 = {
+            "id" = "DiAt6TM4";
+            "file" = "displaycases-v0.6+mod.jar";
+            "hash" = "sha512-zoYxMsQaQF8y9925Rn8Y4spQ/7nF0riZTZ4jAveC6NhpTFH2LkFynjfg2tGwBXuvoMnWBueXcvH8SZM/roPrAQ==";
+        };
     in {
         "tXMOHepo" = _tXMOHepo;
         "6fbTJbpp" = _6fbTJbpp;
@@ -80,6 +90,8 @@ let
         "O92BD7Uq" = _O92BD7Uq;
         "QUiPebBk" = _QUiPebBk;
         "C7QFfxqI" = _C7QFfxqI;
+        "x2Ybp5nC" = _x2Ybp5nC;
+        "DiAt6TM4" = _DiAt6TM4;
         "datapack-1.19.4" = _4NbciAZ8;
         "datapack-1.20" = _4NbciAZ8;
         "datapack-1.20.1" = _4NbciAZ8;
@@ -93,7 +105,7 @@ let
         "datapack-26.1.1" = _Daccq9zD;
         "datapack-26.1.2" = _Daccq9zD;
         "datapack-26.2" = _Daccq9zD;
-        "datapack-26.3" = _QUiPebBk;
+        "datapack-26.3" = _x2Ybp5nC;
         "fabric-1.21.9" = _OGZXfymh;
         "fabric-1.21.10" = _OGZXfymh;
         "fabric-1.21.11" = _OGZXfymh;
@@ -101,7 +113,7 @@ let
         "fabric-26.1.1" = _O92BD7Uq;
         "fabric-26.1.2" = _O92BD7Uq;
         "fabric-26.2" = _O92BD7Uq;
-        "fabric-26.3" = _C7QFfxqI;
+        "fabric-26.3" = _DiAt6TM4;
         "forge-1.21.9" = _OGZXfymh;
         "forge-1.21.10" = _OGZXfymh;
         "forge-1.21.11" = _OGZXfymh;
@@ -109,7 +121,7 @@ let
         "forge-26.1.1" = _O92BD7Uq;
         "forge-26.1.2" = _O92BD7Uq;
         "forge-26.2" = _O92BD7Uq;
-        "forge-26.3" = _C7QFfxqI;
+        "forge-26.3" = _DiAt6TM4;
         "neoforge-1.21.9" = _OGZXfymh;
         "neoforge-1.21.10" = _OGZXfymh;
         "neoforge-1.21.11" = _OGZXfymh;
@@ -117,7 +129,7 @@ let
         "neoforge-26.1.1" = _O92BD7Uq;
         "neoforge-26.1.2" = _O92BD7Uq;
         "neoforge-26.2" = _O92BD7Uq;
-        "neoforge-26.3" = _C7QFfxqI;
+        "neoforge-26.3" = _DiAt6TM4;
         "quilt-1.21.9" = _OGZXfymh;
         "quilt-1.21.10" = _OGZXfymh;
         "quilt-1.21.11" = _OGZXfymh;
@@ -125,7 +137,7 @@ let
         "quilt-26.1.1" = _O92BD7Uq;
         "quilt-26.1.2" = _O92BD7Uq;
         "quilt-26.2" = _O92BD7Uq;
-        "quilt-26.3" = _C7QFfxqI;
+        "quilt-26.3" = _DiAt6TM4;
         "pkg-0.7" = _tXMOHepo;
         "pkg-1" = _6fbTJbpp;
         "pkg-1.2" = _4NbciAZ8;
@@ -139,7 +151,9 @@ let
         "pkg-0.4+mod" = _O92BD7Uq;
         "pkg-0.5" = _QUiPebBk;
         "pkg-0.5+mod" = _C7QFfxqI;
-        "default" = _C7QFfxqI;
+        "pkg-0.6" = _x2Ybp5nC;
+        "pkg-0.6+mod" = _DiAt6TM4;
+        "default" = _DiAt6TM4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ketkets-displaycases";

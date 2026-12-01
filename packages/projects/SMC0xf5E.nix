@@ -106,6 +106,26 @@ let
             "file" = "undergroundbeacons-26.1.2-1.2.jar";
             "hash" = "sha512-L8pEp1wxmXJG7QMFrNtvQo62cTSLkWajtu0JdATbyjJDlg8k35WjsYv/s1bs4xIXbxRdmI+lWE5WlC0WgV5hUg==";
         };
+        _PEqRraLk = {
+            "id" = "PEqRraLk";
+            "file" = "undergroundbeacons-1.20.1-1.3.jar";
+            "hash" = "sha512-ypiQIwD63BndFJBk+awax65fCcoRJLujVYqqz8BLEji/tgDKvK7hNGV0MDdZESPmTeRLFo7h5IZkEZX+Yn0H6A==";
+        };
+        _Cm6SE52J = {
+            "id" = "Cm6SE52J";
+            "file" = "undergroundbeacons-1.21.1-1.3.jar";
+            "hash" = "sha512-CSbG/pPIX6xNliZ2o5poz/YSzOlAwcuUVEG04X/R133EAbyv+9HhGFc0Odvuo4nBttCswcyeuOU/leDqDSBsAg==";
+        };
+        _EgAj97A8 = {
+            "id" = "EgAj97A8";
+            "file" = "undergroundbeacons-26.1.2-1.3.jar";
+            "hash" = "sha512-JeE5sdDbZPXyxNGFv9Sq/KtsLuOU9OFV8Avw4ydzukP+IL0UlLRddzJcNfq2QF1UqBrsSq1PIk3StXexPdaglw==";
+        };
+        _AHqpue6q = {
+            "id" = "AHqpue6q";
+            "file" = "undergroundbeacons-26.3.0-1.3.jar";
+            "hash" = "sha512-ZFU9kMJ2k0k3IKgGDgHF4FBicnnnZgBALy05eQm7vau/WvfraOYxxev+POCtCwRajXQMOez7N0nH+fPoUHmldQ==";
+        };
     in {
         "HLQ2SIMB" = _HLQ2SIMB;
         "LHTttXOg" = _LHTttXOg;
@@ -128,9 +148,13 @@ let
         "LaP4i8bw" = _LaP4i8bw;
         "yLVoFQG4" = _yLVoFQG4;
         "ifyu4Zx1" = _ifyu4Zx1;
-        "fabric-1.20.1" = _DtATRoFt;
-        "fabric-1.21" = _Yto2yJry;
-        "fabric-1.21.1" = _Yto2yJry;
+        "PEqRraLk" = _PEqRraLk;
+        "Cm6SE52J" = _Cm6SE52J;
+        "EgAj97A8" = _EgAj97A8;
+        "AHqpue6q" = _AHqpue6q;
+        "fabric-1.20.1" = _PEqRraLk;
+        "fabric-1.21" = _Cm6SE52J;
+        "fabric-1.21.1" = _Cm6SE52J;
         "fabric-1.21.4" = _MbrQK1mp;
         "fabric-1.21.5" = _APR7xtE0;
         "fabric-1.21.6" = _zT0VcB84;
@@ -141,12 +165,12 @@ let
         "fabric-1.21.11" = _hNran2qN;
         "fabric-26.1" = _h1KjxGcJ;
         "fabric-26.1.1" = _YLJVelH7;
-        "fabric-26.1.2" = _ifyu4Zx1;
+        "fabric-26.1.2" = _EgAj97A8;
         "fabric-26.2" = _LaP4i8bw;
-        "fabric-26.3" = _yLVoFQG4;
-        "forge-1.20.1" = _DtATRoFt;
-        "forge-1.21" = _Yto2yJry;
-        "forge-1.21.1" = _Yto2yJry;
+        "fabric-26.3" = _AHqpue6q;
+        "forge-1.20.1" = _PEqRraLk;
+        "forge-1.21" = _Cm6SE52J;
+        "forge-1.21.1" = _Cm6SE52J;
         "forge-1.21.4" = _MbrQK1mp;
         "forge-1.21.5" = _APR7xtE0;
         "forge-1.21.6" = _zT0VcB84;
@@ -157,12 +181,12 @@ let
         "forge-1.21.11" = _hNran2qN;
         "forge-26.1" = _h1KjxGcJ;
         "forge-26.1.1" = _YLJVelH7;
-        "forge-26.1.2" = _ifyu4Zx1;
+        "forge-26.1.2" = _EgAj97A8;
         "forge-26.2" = _LaP4i8bw;
-        "forge-26.3" = _yLVoFQG4;
-        "neoforge-1.20.1" = _DtATRoFt;
-        "neoforge-1.21" = _Yto2yJry;
-        "neoforge-1.21.1" = _Yto2yJry;
+        "forge-26.3" = _AHqpue6q;
+        "neoforge-1.20.1" = _PEqRraLk;
+        "neoforge-1.21" = _Cm6SE52J;
+        "neoforge-1.21.1" = _Cm6SE52J;
         "neoforge-1.21.4" = _MbrQK1mp;
         "neoforge-1.21.5" = _APR7xtE0;
         "neoforge-1.21.6" = _zT0VcB84;
@@ -173,12 +197,12 @@ let
         "neoforge-1.21.11" = _hNran2qN;
         "neoforge-26.1" = _h1KjxGcJ;
         "neoforge-26.1.1" = _YLJVelH7;
-        "neoforge-26.1.2" = _ifyu4Zx1;
+        "neoforge-26.1.2" = _EgAj97A8;
         "neoforge-26.2" = _LaP4i8bw;
-        "neoforge-26.3" = _yLVoFQG4;
-        "quilt-1.20.1" = _DtATRoFt;
-        "quilt-1.21" = _Yto2yJry;
-        "quilt-1.21.1" = _Yto2yJry;
+        "neoforge-26.3" = _AHqpue6q;
+        "quilt-1.20.1" = _PEqRraLk;
+        "quilt-1.21" = _Cm6SE52J;
+        "quilt-1.21.1" = _Cm6SE52J;
         "quilt-1.21.4" = _MbrQK1mp;
         "quilt-1.21.5" = _APR7xtE0;
         "quilt-1.21.6" = _zT0VcB84;
@@ -189,9 +213,9 @@ let
         "quilt-1.21.11" = _hNran2qN;
         "quilt-26.1" = _h1KjxGcJ;
         "quilt-26.1.1" = _YLJVelH7;
-        "quilt-26.1.2" = _ifyu4Zx1;
+        "quilt-26.1.2" = _EgAj97A8;
         "quilt-26.2" = _LaP4i8bw;
-        "quilt-26.3" = _yLVoFQG4;
+        "quilt-26.3" = _AHqpue6q;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _HLQ2SIMB;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _LHTttXOg;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _MbrQK1mp;
@@ -213,7 +237,11 @@ let
         "pkg-26.2.0-1.2-fabric+forge+neo" = _LaP4i8bw;
         "pkg-26.3.0-1.2-fabric+forge+neo" = _yLVoFQG4;
         "pkg-26.1.2-1.2-fabric+forge+neo" = _ifyu4Zx1;
-        "default" = _ifyu4Zx1;
+        "pkg-1.20.1-1.3-fabric+forge+neo" = _PEqRraLk;
+        "pkg-1.21.1-1.3-fabric+forge+neo" = _Cm6SE52J;
+        "pkg-26.1.2-1.3-fabric+forge+neo" = _EgAj97A8;
+        "pkg-26.3.0-1.3-fabric+forge+neo" = _AHqpue6q;
+        "default" = _AHqpue6q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "underground-beacons";

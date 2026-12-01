@@ -76,6 +76,11 @@ let
             "file" = "wardentools-1.1.4_neoforge_1.21.1.jar";
             "hash" = "sha512-1kNqMMuTOcY/osVIaF5hJD04tIFORJX3zcAilEKLa+FqzQZnGLhH1frYyZJGuqeryfpLKD4JwT9/rmRD11hyig==";
         };
+        _DZ7Imy9k = {
+            "id" = "DZ7Imy9k";
+            "file" = "wardentools-1.1.4_forge_1.20.1.jar";
+            "hash" = "sha512-ISvXVvIkzDGNoujeJdXSReg1uaSFPb+djueJMMOBYCGtHnTiwWtLEzje2lcHIjpTcYYCQMoiSUQ35XvkGgsFGw==";
+        };
     in {
         "QRMp7A2e" = _QRMp7A2e;
         "E9p7MJU0" = _E9p7MJU0;
@@ -92,11 +97,13 @@ let
         "9emiKqA2" = _9emiKqA2;
         "3JYwqibr" = _3JYwqibr;
         "w30oDCUY" = _w30oDCUY;
+        "DZ7Imy9k" = _DZ7Imy9k;
         "forge-1.21.1" = _wc0OIWE4;
         "forge-1.21.3" = _IdSpChwS;
         "forge-1.21" = _11I3QzMH;
         "forge-1.20.6" = _7NxtiVe9;
         "forge-1.20.4" = _adiP04jb;
+        "forge-1.20.1" = _DZ7Imy9k;
         "neoforge-1.21.1" = _w30oDCUY;
         "pkg-1.0.1" = _E9p7MJU0;
         "pkg-1.0.2" = _WBdYvK2Q;
@@ -105,8 +112,8 @@ let
         "pkg-1.1.1" = _rJiOCe25;
         "pkg-1.1.2" = _80PRaqMT;
         "pkg-1.1.3" = _9emiKqA2;
-        "pkg-1.1.4" = _w30oDCUY;
-        "default" = _w30oDCUY;
+        "pkg-1.1.4" = _DZ7Imy9k;
+        "default" = _DZ7Imy9k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dive-into-the-abyss";

@@ -2681,6 +2681,26 @@ let
             "file" = "the_bumblezone-7.19.8+26.1.2-neoforge.jar";
             "hash" = "sha512-8SW8SHVwIj1gw77pvf3pBmXeToq+y1Pe8Vwun7ovAq7bVkMKngE1X8BdU2OYiGawcqUv70sCO3T+jBz4tfWfHQ==";
         };
+        _7V9wHMAW = {
+            "id" = "7V9wHMAW";
+            "file" = "the_bumblezone-7.20.1+1.20.1-forge.jar";
+            "hash" = "sha512-Vj2DV/ykt/Yiv7rFM8o4xxuZFWhqX6D9b6vaDM/ZM/avQ7aSpddNIEFLQ+Rvcuwe1OXnElnp0LNaBp1HZdzKqw==";
+        };
+        _1ua5cPpD = {
+            "id" = "1ua5cPpD";
+            "file" = "the_bumblezone-7.20.1+1.21.1-neoforge.jar";
+            "hash" = "sha512-6N9kCNYqrsU/rP12uUmgEFzhPfZvNQOKLeElBB5+lVDueOtmCZtbgmVHeoB5qMWgG99vRltHsBa3eKagRUSVGQ==";
+        };
+        _AMCf0ZjG = {
+            "id" = "AMCf0ZjG";
+            "file" = "the_bumblezone-7.20.2+1.21.1-neoforge.jar";
+            "hash" = "sha512-VEXpKdmotChiwZ2OwXgxdRo2PwK5z1tXwHi/yBR9i9C5MeVJ+7jsOfGO208GQ6lb0wWmaFp5Iv8tnLT5rreiFw==";
+        };
+        _QkcFTV70 = {
+            "id" = "QkcFTV70";
+            "file" = "the_bumblezone-7.19.9+26.1.2-neoforge.jar";
+            "hash" = "sha512-ovGwfyuKs8nTLOllWsa4PFzg98bEENBp/RPSLZnA1knAFrZk9wW7kzlxIhJqzx6x/Ry3HO01sXm98UWQnjpt7A==";
+        };
     in {
         "G53D0Hb1" = _G53D0Hb1;
         "DbEBxSSF" = _DbEBxSSF;
@@ -3218,6 +3238,10 @@ let
         "Myrg46TU" = _Myrg46TU;
         "EJNZu0Dv" = _EJNZu0Dv;
         "ROU6D5Cl" = _ROU6D5Cl;
+        "7V9wHMAW" = _7V9wHMAW;
+        "1ua5cPpD" = _1ua5cPpD;
+        "AMCf0ZjG" = _AMCf0ZjG;
+        "QkcFTV70" = _QkcFTV70;
         "forge-1.16.5" = _zWgjhwUG;
         "forge-1.18.1" = _vZdUFi2H;
         "forge-1.18.2" = _1s5rBT6B;
@@ -3226,14 +3250,14 @@ let
         "forge-1.19.2" = _7fvijmZH;
         "forge-1.19.3" = _vEMKjpxt;
         "forge-1.19.4" = _EfpqsYiV;
-        "forge-1.20.1" = _Myrg46TU;
+        "forge-1.20.1" = _7V9wHMAW;
         "neoforge-1.20.2" = _ON2G3QWD;
         "neoforge-1.20.4" = _XKpg5gnc;
         "neoforge-1.20.1" = _xZQEPRHk;
         "neoforge-1.20.6" = _OaKkhIfs;
         "neoforge-1.21" = _y19jNgxQ;
-        "neoforge-1.21.1" = _EJNZu0Dv;
-        "neoforge-26.1.2" = _ROU6D5Cl;
+        "neoforge-1.21.1" = _AMCf0ZjG;
+        "neoforge-26.1.2" = _QkcFTV70;
         "pkg-1.16.5-2.4.3-forge" = _G53D0Hb1;
         "pkg-1.16.5-2.4.4-forge" = _DbEBxSSF;
         "pkg-1.16.5-2.4.5-forge" = _EEyCaG7X;
@@ -3770,7 +3794,11 @@ let
         "pkg-7.20.0+1.20.1-forge" = _Myrg46TU;
         "pkg-7.20.0+1.21.1-neoforge" = _EJNZu0Dv;
         "pkg-7.19.8+26.1.2-neoforge" = _ROU6D5Cl;
-        "default" = _ROU6D5Cl;
+        "pkg-7.20.1+1.20.1-forge" = _7V9wHMAW;
+        "pkg-7.20.1+1.21.1-neoforge" = _1ua5cPpD;
+        "pkg-7.20.2+1.21.1-neoforge" = _AMCf0ZjG;
+        "pkg-7.19.9+26.1.2-neoforge" = _QkcFTV70;
+        "default" = _QkcFTV70;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-bumblezone";

@@ -151,6 +151,11 @@ let
             "file" = "ForgeEndertech-1.21.1-12.1.6.0-NeoForge-build.1480.jar";
             "hash" = "sha512-wyY80wNor9JO9U4sa8kaHj5PlH+oB/6fki4br9TSTcU+Kvr9vqV1M6bBpTYk/PMUg2X631Wp5EIC7hXrY3mNow==";
         };
+        _aYA0rEHs = {
+            "id" = "aYA0rEHs";
+            "file" = "ForgeEndertech-1.20.1-11.1.12.0-build.2396.jar";
+            "hash" = "sha512-B/Iy4ljFiBlFNPEft9+FZJ1/vIEvKXhwhyq4xFCSUwDRwPwbxJqNE21NLhaqCxYlL6lj2Ytjx9TqjYwJb1B/VQ==";
+        };
     in {
         "YN64I5dY" = _YN64I5dY;
         "yTRaxrqz" = _yTRaxrqz;
@@ -182,13 +187,14 @@ let
         "ZVYWvUbW" = _ZVYWvUbW;
         "3zcgUFDT" = _3zcgUFDT;
         "nw6dQRG6" = _nw6dQRG6;
+        "aYA0rEHs" = _aYA0rEHs;
         "fabric-26.2" = _MTDsjyFM;
         "fabric-26.3" = _G2PeFNvS;
         "neoforge-26.2" = _RkZkT04p;
         "neoforge-1.21.1" = _nw6dQRG6;
         "neoforge-26.3" = _mTMe0ZDJ;
         "forge-26.2" = _mjPDRnkz;
-        "forge-1.20.1" = _fVjtdSoU;
+        "forge-1.20.1" = _aYA0rEHs;
         "forge-26.3" = _qyo8Z72d;
         "pkg-26.2.0.0" = _JGHtLBUf;
         "pkg-12.1.2.2" = _HtpCqEXI;
@@ -206,7 +212,8 @@ let
         "pkg-11.1.11.2" = _fVjtdSoU;
         "pkg-12.1.5.0" = _3zcgUFDT;
         "pkg-12.1.6.0" = _nw6dQRG6;
-        "default" = _nw6dQRG6;
+        "pkg-11.1.12.0" = _aYA0rEHs;
+        "default" = _aYA0rEHs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forgeendertech";

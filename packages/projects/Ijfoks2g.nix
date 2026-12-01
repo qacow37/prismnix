@@ -121,6 +121,46 @@ let
             "file" = "killer-bunny-name-tag-v1.1.0.0-paper.jar";
             "hash" = "sha512-9IrtlLqiOGnqmk1pqgMv5ACHqekdMSysR1pnXnFuljTnxBZ7Ugi79b4fSJ7xoiu+eLIHs7rmpd0cPKW3XCj8zg==";
         };
+        _kHi79h45 = {
+            "id" = "kHi79h45";
+            "file" = "killer-bunny-name-tag-v1.0.0+mc1.21.1.zip";
+            "hash" = "sha512-pzcEm3afme4Ra76evw397dq+unSmAaHmMhhZ9n+iz0PlGhERpQThMEP3GmAwVx5jHziUGwNAUVsPJ/SPJYuV6Q==";
+        };
+        _PQtGbBXp = {
+            "id" = "PQtGbBXp";
+            "file" = "killer-bunny-name-tag-v1.0.0+mc1.21.1.jar";
+            "hash" = "sha512-L+mHLQGePnvNfXAs5QYGdo6VCHdN7Q8+RCp1fikAbOjjxGeqAbbyPsUKxcMuBZuMGN53eslDhW78glPFcySWEg==";
+        };
+        _vfCXUV5L = {
+            "id" = "vfCXUV5L";
+            "file" = "killer-bunny-name-tag-v1.0.0+mc1.20.1.zip";
+            "hash" = "sha512-4acRv/3vmtE0zn81N0IpUJJp9RkUwSTHW73OQi0BbmwDKS9cUq/dV1KtqgggCCEyTUN7styLU6nuIkKE2EtPYQ==";
+        };
+        _vOUIVuE8 = {
+            "id" = "vOUIVuE8";
+            "file" = "killer-bunny-name-tag-v1.0.0+mc1.20.1.jar";
+            "hash" = "sha512-PaoOdbFzhGPBHr9Xcq3lJdAgWJFz73rJs8d4Gq+YVTREtqiho2srfwb8TzHABcSIwgiJk9DkTABctd0kD5JeGQ==";
+        };
+        _AX9KhEkx = {
+            "id" = "AX9KhEkx";
+            "file" = "killer-bunny-name-tag-v1.0.1+mc1.20.1.zip";
+            "hash" = "sha512-REOgeo1U7BVqDkSEMCQVJRqNTfRlUQD38At/4gCvLkRpfJRG2tAIiEmnzDqqYwIcuUtN5GogDZeMbkI1RVisdw==";
+        };
+        _FuOmYURm = {
+            "id" = "FuOmYURm";
+            "file" = "killer-bunny-name-tag-v1.0.1+mc1.20.1.jar";
+            "hash" = "sha512-cr+AJZnJuWzNnsQ8Y4HN+/bWinaYCDjOGBTw+agqADlCNn0EyriZJby+uAsP5AzmhOvUq29iKwlfOvGk6DYr7Q==";
+        };
+        _X88u8wmg = {
+            "id" = "X88u8wmg";
+            "file" = "killer-bunny-name-tag-v1.0.2+mc1.20.1.zip";
+            "hash" = "sha512-R5UnjAnA79ogKQF3N5kh8zb1CcBCr6mSMVmFtPSiRm8CqEVW3WU3nQldMh3TB4qyN6Yu/dKFCJLMnxS8ytjWwA==";
+        };
+        _4bsaU2kP = {
+            "id" = "4bsaU2kP";
+            "file" = "killer-bunny-name-tag-v1.0.2+mc1.20.1.jar";
+            "hash" = "sha512-6LZkgs/5GAWkrEVfp0vMleTHaXEiVOI9l8a8wejCvrnGcIo1w1ihfZciGdx0KzPIIBDEJ0k77pjsoJ6y7Zi92A==";
+        };
     in {
         "Qka20HXb" = _Qka20HXb;
         "2RYwVdDR" = _2RYwVdDR;
@@ -146,6 +186,14 @@ let
         "R4quMAsm" = _R4quMAsm;
         "Ajofog4d" = _Ajofog4d;
         "G11dXEQS" = _G11dXEQS;
+        "kHi79h45" = _kHi79h45;
+        "PQtGbBXp" = _PQtGbBXp;
+        "vfCXUV5L" = _vfCXUV5L;
+        "vOUIVuE8" = _vOUIVuE8;
+        "AX9KhEkx" = _AX9KhEkx;
+        "FuOmYURm" = _FuOmYURm;
+        "X88u8wmg" = _X88u8wmg;
+        "4bsaU2kP" = _4bsaU2kP;
         "datapack-1.21.5" = _Qka20HXb;
         "datapack-1.21.6" = _88bvSE5e;
         "datapack-1.21.7" = _88bvSE5e;
@@ -158,6 +206,8 @@ let
         "datapack-26.1.2" = _88bvSE5e;
         "datapack-26.2" = _88bvSE5e;
         "datapack-26.3" = _R4quMAsm;
+        "datapack-1.21.1" = _kHi79h45;
+        "datapack-1.20.1" = _X88u8wmg;
         "fabric-1.21.5" = _2RYwVdDR;
         "fabric-1.21.6" = _nAmihQpW;
         "fabric-1.21.7" = _nAmihQpW;
@@ -170,6 +220,8 @@ let
         "fabric-26.1.2" = _nAmihQpW;
         "fabric-26.2" = _nAmihQpW;
         "fabric-26.3" = _Ajofog4d;
+        "fabric-1.21.1" = _PQtGbBXp;
+        "fabric-1.20.1" = _4bsaU2kP;
         "forge-1.21.5" = _2RYwVdDR;
         "forge-1.21.6" = _nAmihQpW;
         "forge-1.21.7" = _nAmihQpW;
@@ -182,6 +234,8 @@ let
         "forge-26.1.2" = _nAmihQpW;
         "forge-26.2" = _nAmihQpW;
         "forge-26.3" = _Ajofog4d;
+        "forge-1.21.1" = _PQtGbBXp;
+        "forge-1.20.1" = _4bsaU2kP;
         "neoforge-1.21.5" = _2RYwVdDR;
         "neoforge-1.21.6" = _nAmihQpW;
         "neoforge-1.21.7" = _nAmihQpW;
@@ -194,6 +248,8 @@ let
         "neoforge-26.1.2" = _nAmihQpW;
         "neoforge-26.2" = _nAmihQpW;
         "neoforge-26.3" = _Ajofog4d;
+        "neoforge-1.21.1" = _PQtGbBXp;
+        "neoforge-1.20.1" = _4bsaU2kP;
         "quilt-1.21.5" = _2RYwVdDR;
         "quilt-1.21.6" = _nAmihQpW;
         "quilt-1.21.7" = _nAmihQpW;
@@ -206,6 +262,8 @@ let
         "quilt-26.1.2" = _nAmihQpW;
         "quilt-26.2" = _nAmihQpW;
         "quilt-26.3" = _Ajofog4d;
+        "quilt-1.21.1" = _PQtGbBXp;
+        "quilt-1.20.1" = _4bsaU2kP;
         "paper-26.3" = _G11dXEQS;
         "purpur-26.3" = _G11dXEQS;
         "pkg-v.1.0.0" = _Qka20HXb;
@@ -223,7 +281,15 @@ let
         "pkg-v1.1.0.0" = _R4quMAsm;
         "pkg-v1.1.0.0+mod" = _Ajofog4d;
         "pkg-v1.1.0.0+plugin" = _G11dXEQS;
-        "default" = _G11dXEQS;
+        "pkg-v1.0.0+mc1.21.1" = _kHi79h45;
+        "pkg-v1.0.0+mc1.21.1+mod" = _PQtGbBXp;
+        "pkg-v1.0.0+mc1.20.1" = _vfCXUV5L;
+        "pkg-v1.0.0+mc1.20.1+mod" = _vOUIVuE8;
+        "pkg-v1.0.1+mc1.20.1" = _AX9KhEkx;
+        "pkg-v1.0.1+mc1.20.1+mod" = _FuOmYURm;
+        "pkg-v1.0.2+mc1.20.1" = _X88u8wmg;
+        "pkg-v1.0.2+mc1.20.1+mod" = _4bsaU2kP;
+        "default" = _4bsaU2kP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "killer-bunny-name-tag";

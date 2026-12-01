@@ -71,6 +71,16 @@ let
             "file" = "aquila-1.3.0-1.20.1-complete.jar";
             "hash" = "sha512-xDosdJX2wypDo1Nv0W35gT+nbPNK9F23ePgZYzkbgF/PFTDmsi3rDPx1vAPK94s5QtGr2p42GoEz/bHJer+9MQ==";
         };
+        _kuKfQy5C = {
+            "id" = "kuKfQy5C";
+            "file" = "aquila-1.3.1-1.20.1-complete.jar";
+            "hash" = "sha512-Fh+kUVdcLPdlRiP5i1z39oaJskCl4BUcD7Kkg4m9+3PjyIy/3Dw3RJSS6Eb9oWEyX6dqulb4t88ohyJw82T7LQ==";
+        };
+        _amknYust = {
+            "id" = "amknYust";
+            "file" = "aquila-1.3.1-1.20.1-complete.jar";
+            "hash" = "sha512-FYSK+rszB8pGAcVEs8PkIporClro9EMnfd43N3saAcejBCYpxycLFOeRrj8o7+Il+8vZ84QusVQCRb2nmsF3yQ==";
+        };
     in {
         "aUIJkOrr" = _aUIJkOrr;
         "GAkY9zDg" = _GAkY9zDg;
@@ -86,7 +96,10 @@ let
         "8B1aJqDz" = _8B1aJqDz;
         "vv8xg0pc" = _vv8xg0pc;
         "ODIFOZgo" = _ODIFOZgo;
-        "fabric-1.20.1" = _ODIFOZgo;
+        "kuKfQy5C" = _kuKfQy5C;
+        "amknYust" = _amknYust;
+        "fabric-1.20.1" = _amknYust;
+        "forge-1.20.1" = _kuKfQy5C;
         "pkg-1.0.3-1.20.1" = _aUIJkOrr;
         "pkg-1.1.0-1.20.1" = _GAkY9zDg;
         "pkg-1.1.1-1.20.1" = _JGffjRbJ;
@@ -101,7 +114,8 @@ let
         "pkg-1.2.4-1.20.1-complete" = _8B1aJqDz;
         "pkg-1.2.5-1.20.1-complete" = _vv8xg0pc;
         "pkg-1.3.0-1.20.1-complete" = _ODIFOZgo;
-        "default" = _ODIFOZgo;
+        "pkg-1.3.1-1.20.1-complete" = _amknYust;
+        "default" = _amknYust;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aquila-complete-edition";

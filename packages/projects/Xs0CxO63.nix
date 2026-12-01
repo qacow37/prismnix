@@ -16,15 +16,22 @@ let
             "file" = "The_Broken_Script_2.0.5_RU_1.0.jar";
             "hash" = "sha512-JxNfqcaQHkSXLVt7zVKgQJB83IDhFFAqXoI/FZVCV7F9OeuvXGkK4ulYRuLBLqanQIakKsGd6Sx+H/glj+O6dw==";
         };
+        _52ShV5oQ = {
+            "id" = "52ShV5oQ";
+            "file" = "The_Broken_Script_2.0.5-hotfix_RU_v4.jar";
+            "hash" = "sha512-0I4Zx3/I8BCl2iqeu/ucepKyHwIrs7gmeWQimfC1IcvE7R07TvKfYFTIuzSDDoYM3ZHqan+2+D2LUHkrKCQymg==";
+        };
     in {
         "HGA52ZhC" = _HGA52ZhC;
         "eYYOkKQE" = _eYYOkKQE;
         "aFMZoPCC" = _aFMZoPCC;
-        "neoforge-1.21.1" = _aFMZoPCC;
+        "52ShV5oQ" = _52ShV5oQ;
+        "neoforge-1.21.1" = _52ShV5oQ;
         "pkg-1.10.1" = _HGA52ZhC;
         "pkg-2.0.4-hotfix" = _eYYOkKQE;
         "pkg-2.0.5" = _aFMZoPCC;
-        "default" = _aFMZoPCC;
+        "pkg-2.0.5-hotfix" = _52ShV5oQ;
+        "default" = _52ShV5oQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the_broken_script_ru";

@@ -56,6 +56,11 @@ let
             "file" = "F3 CHANGER 1.0-26.3.jar";
             "hash" = "sha512-hvM6oFdXGpb7gyG6NR5eF5KtqbriPFxLOxy2jLerzdsdNnIx2UfjCI5dbTnl3NUgLyvJpwa0dK9Gf74zzC2uxw==";
         };
+        _IfGGVM8V = {
+            "id" = "IfGGVM8V";
+            "file" = "F3 CHANGER 1.0-26.4-pre-2.jar";
+            "hash" = "sha512-b5hm78eKp9MhvUAjim2y7w+iG8DvE/BNBXhil5nYcwQIevonO7mb6gS+FvnFB1RVwwsc6S2NdQTS+p/WQInwQw==";
+        };
     in {
         "U3YYluyb" = _U3YYluyb;
         "aaeuklhx" = _aaeuklhx;
@@ -68,6 +73,7 @@ let
         "Wc9iZUWj" = _Wc9iZUWj;
         "ASEYIy19" = _ASEYIy19;
         "ka2DWcN7" = _ka2DWcN7;
+        "IfGGVM8V" = _IfGGVM8V;
         "fabric-1.21.10" = _Zo4eL8K3;
         "fabric-1.21.8" = _aaeuklhx;
         "fabric-1.21.7" = _Zmw6PrTx;
@@ -79,6 +85,8 @@ let
         "fabric-26.1.2" = _Wc9iZUWj;
         "fabric-26.2" = _ASEYIy19;
         "fabric-26.3" = _ka2DWcN7;
+        "fabric-26.4-pre-2" = _IfGGVM8V;
+        "fabric-26.4-pre-1" = _IfGGVM8V;
         "pkg-1.0-1.21.10" = _U3YYluyb;
         "pkg-1.0-1.21.8" = _aaeuklhx;
         "pkg-1.0-1.21.7" = _Zmw6PrTx;
@@ -89,7 +97,8 @@ let
         "pkg-26.1" = _Wc9iZUWj;
         "pkg-26.2" = _ASEYIy19;
         "pkg-26.3" = _ka2DWcN7;
-        "default" = _ka2DWcN7;
+        "pkg-26.4" = _IfGGVM8V;
+        "default" = _IfGGVM8V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "f3-changer";

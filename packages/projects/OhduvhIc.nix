@@ -821,6 +821,51 @@ let
             "file" = "veinminer-neoforge-2.14.0+1.21.1.jar";
             "hash" = "sha512-BjzVQPM6cIQoVWnaaF628uL4h27yahjGCZi2FjAGy/NBeIGF+LR6KWzROsg1mITENcjygwQ5NQ17mBMP1ki8MA==";
         };
+        _br3NnBxO = {
+            "id" = "br3NnBxO";
+            "file" = "veinminer-paper-2.14.1.jar";
+            "hash" = "sha512-yYDciIBUjOtQxbYEZrJtegZH1W1cKiCMSatnsxWnct/7ht6a2+l+rqqllHGMYwwOQJajF5hjkRw/GHKvQihXsw==";
+        };
+        _drjxSKGX = {
+            "id" = "drjxSKGX";
+            "file" = "veinminer-fabric-2.14.1.jar";
+            "hash" = "sha512-Zmm2zOJq+6Z4y9lejpNk7+VzOuUkvmdzvWvBqzfNQAucUjUQ33v4WfewM84O6UqxG0eFwQHtvy5JWmbaWYZI6g==";
+        };
+        _6LP7NYWv = {
+            "id" = "6LP7NYWv";
+            "file" = "veinminer-neoforge-2.14.1.jar";
+            "hash" = "sha512-JwmgBdSiDDFENa3PfI2vkgFcXGUzUQTrkgmzXCWTonDU5eUKXJwHEd4fypa3r2vBvdf3WrWth8R+B3kfePr86g==";
+        };
+        _U7kXnGq2 = {
+            "id" = "U7kXnGq2";
+            "file" = "veinminer-paper-2.14.1+1.21.11.jar";
+            "hash" = "sha512-/Y2yz0A1W6dpgoY39p4OAk/hkMjqOcj/e4KJdLum/Kqz6pxNddBwx63mCiFlLEA/k3b91ijsgDir+M/0m8TXVg==";
+        };
+        _jTdTY2wI = {
+            "id" = "jTdTY2wI";
+            "file" = "veinminer-fabric-2.14.1+1.21.11.jar";
+            "hash" = "sha512-VAJe9WXKOY9uBtIFdHlNvRdLiZMsyD6QAN+e+MmdN3w+YsmGAbz3lgtZG58hP2vg/wA+yABYVD0yZxyLrFbP9A==";
+        };
+        _9bNCQXWw = {
+            "id" = "9bNCQXWw";
+            "file" = "veinminer-neoforge-2.14.1+1.21.11.jar";
+            "hash" = "sha512-JU3AjbEkUSl1oNrPrTmzXpPA++XC8pxNSvO+QL2JmVTYFYwG6VXw8ZfuRYdjRKddN5ER0XpAJJ6uS12KwK92Ew==";
+        };
+        _KlCAEdXi = {
+            "id" = "KlCAEdXi";
+            "file" = "veinminer-paper-2.14.1+1.21.1.jar";
+            "hash" = "sha512-KF3xbwx8vaFhq6eZdOgFTIddgAdviQD17LSy1rToMq6fwaT9D80aSjWneBYaRJ1OlP/DsmzGfNTDcWHF8a58lA==";
+        };
+        _54SOuTss = {
+            "id" = "54SOuTss";
+            "file" = "veinminer-fabric-2.14.1+1.21.1.jar";
+            "hash" = "sha512-udFC+nGdSyYeLbHssTIBfD3xmHTR87X6fdWFZQf2U1BMDSrqT9b6EAYShdJHhmeUwu2feZNCMwOgF026OMz8Rw==";
+        };
+        _hVrwHlYt = {
+            "id" = "hVrwHlYt";
+            "file" = "veinminer-neoforge-2.14.1+1.21.1.jar";
+            "hash" = "sha512-NEX0yVRB8uVjhBdsk6fAqE/L/RsfD0Eu9BWBrcsA2xZp2zd5DHqf5k+A4ltTKiDMVR3B4ccvdLfA5lkhWjQccw==";
+        };
     in {
         "v1Jzhmu1" = _v1Jzhmu1;
         "1Lck8EFo" = _1Lck8EFo;
@@ -986,6 +1031,15 @@ let
         "Z8A4D49o" = _Z8A4D49o;
         "i10ZSl93" = _i10ZSl93;
         "KXXinkMl" = _KXXinkMl;
+        "br3NnBxO" = _br3NnBxO;
+        "drjxSKGX" = _drjxSKGX;
+        "6LP7NYWv" = _6LP7NYWv;
+        "U7kXnGq2" = _U7kXnGq2;
+        "jTdTY2wI" = _jTdTY2wI;
+        "9bNCQXWw" = _9bNCQXWw;
+        "KlCAEdXi" = _KlCAEdXi;
+        "54SOuTss" = _54SOuTss;
+        "hVrwHlYt" = _hVrwHlYt;
         "datapack-1.17" = _1Lck8EFo;
         "datapack-1.17.1" = _1Lck8EFo;
         "datapack-1.18" = _1Lck8EFo;
@@ -1036,7 +1090,7 @@ let
         "fabric-1.20.5" = _CsqTkaOk;
         "fabric-1.20.6" = _CsqTkaOk;
         "fabric-1.21" = _1NZqjOaM;
-        "fabric-1.21.1" = _i10ZSl93;
+        "fabric-1.21.1" = _54SOuTss;
         "fabric-1.21.2" = _VDHlG2JK;
         "fabric-1.21.3" = _VDHlG2JK;
         "fabric-1.21.4" = _VDHlG2JK;
@@ -1046,12 +1100,12 @@ let
         "fabric-1.21.8" = _lCVEKyxE;
         "fabric-1.21.9" = _lCVEKyxE;
         "fabric-1.21.10" = _lCVEKyxE;
-        "fabric-1.21.11" = _kK73K8ff;
+        "fabric-1.21.11" = _jTdTY2wI;
         "fabric-26.1" = _h4Z7xAL0;
         "fabric-26.1.1" = _h4Z7xAL0;
         "fabric-26.1.2" = _h4Z7xAL0;
         "fabric-26.2" = _InpIvPQ1;
-        "fabric-26.3" = _T4so6NOu;
+        "fabric-26.3" = _drjxSKGX;
         "forge-1.17" = _XmveddzV;
         "forge-1.17.1" = _XmveddzV;
         "forge-1.18" = _XmveddzV;
@@ -1085,7 +1139,7 @@ let
         "quilt-1.20.5" = _CsqTkaOk;
         "quilt-1.20.6" = _CsqTkaOk;
         "quilt-1.21" = _1NZqjOaM;
-        "quilt-1.21.1" = _i10ZSl93;
+        "quilt-1.21.1" = _54SOuTss;
         "quilt-1.21.2" = _VDHlG2JK;
         "quilt-1.21.3" = _VDHlG2JK;
         "quilt-1.21.4" = _VDHlG2JK;
@@ -1095,12 +1149,12 @@ let
         "quilt-1.21.8" = _lCVEKyxE;
         "quilt-1.21.9" = _lCVEKyxE;
         "quilt-1.21.10" = _lCVEKyxE;
-        "quilt-1.21.11" = _kK73K8ff;
+        "quilt-1.21.11" = _jTdTY2wI;
         "quilt-26.1" = _h4Z7xAL0;
         "quilt-26.1.1" = _h4Z7xAL0;
         "quilt-26.1.2" = _h4Z7xAL0;
         "quilt-26.2" = _InpIvPQ1;
-        "quilt-26.3" = _T4so6NOu;
+        "quilt-26.3" = _drjxSKGX;
         "bukkit-1.20.2" = _KpfjqRyd;
         "paper-1.20.2" = _1GsfXkQh;
         "paper-1.17" = _1GsfXkQh;
@@ -1120,7 +1174,7 @@ let
         "paper-1.20.5" = _xyKcAltm;
         "paper-1.20.6" = _xyKcAltm;
         "paper-1.21" = _xyKcAltm;
-        "paper-1.21.1" = _Z8A4D49o;
+        "paper-1.21.1" = _KlCAEdXi;
         "paper-1.21.2" = _xyKcAltm;
         "paper-1.21.3" = _xyKcAltm;
         "paper-1.21.4" = _xyKcAltm;
@@ -1130,12 +1184,12 @@ let
         "paper-1.21.8" = _xyKcAltm;
         "paper-1.21.9" = _xyKcAltm;
         "paper-1.21.10" = _xyKcAltm;
-        "paper-1.21.11" = _I6msEzb6;
-        "paper-26.1" = _UQv4T001;
-        "paper-26.1.1" = _UQv4T001;
-        "paper-26.1.2" = _UQv4T001;
-        "paper-26.2" = _UQv4T001;
-        "paper-26.3" = _UQv4T001;
+        "paper-1.21.11" = _U7kXnGq2;
+        "paper-26.1" = _br3NnBxO;
+        "paper-26.1.1" = _br3NnBxO;
+        "paper-26.1.2" = _br3NnBxO;
+        "paper-26.2" = _br3NnBxO;
+        "paper-26.3" = _br3NnBxO;
         "purpur-1.20.2" = _1GsfXkQh;
         "purpur-1.17" = _1GsfXkQh;
         "purpur-1.17.1" = _1GsfXkQh;
@@ -1154,7 +1208,7 @@ let
         "purpur-1.20.5" = _xyKcAltm;
         "purpur-1.20.6" = _xyKcAltm;
         "purpur-1.21" = _xyKcAltm;
-        "purpur-1.21.1" = _Z8A4D49o;
+        "purpur-1.21.1" = _KlCAEdXi;
         "purpur-1.21.2" = _xyKcAltm;
         "purpur-1.21.3" = _xyKcAltm;
         "purpur-1.21.4" = _xyKcAltm;
@@ -1164,12 +1218,12 @@ let
         "purpur-1.21.8" = _xyKcAltm;
         "purpur-1.21.9" = _xyKcAltm;
         "purpur-1.21.10" = _xyKcAltm;
-        "purpur-1.21.11" = _I6msEzb6;
-        "purpur-26.1" = _UQv4T001;
-        "purpur-26.1.1" = _UQv4T001;
-        "purpur-26.1.2" = _UQv4T001;
-        "purpur-26.2" = _UQv4T001;
-        "purpur-26.3" = _UQv4T001;
+        "purpur-1.21.11" = _U7kXnGq2;
+        "purpur-26.1" = _br3NnBxO;
+        "purpur-26.1.1" = _br3NnBxO;
+        "purpur-26.1.2" = _br3NnBxO;
+        "purpur-26.2" = _br3NnBxO;
+        "purpur-26.3" = _br3NnBxO;
         "spigot-1.20.2" = _KpfjqRyd;
         "folia-1.17" = _1GsfXkQh;
         "folia-1.17.1" = _1GsfXkQh;
@@ -1189,7 +1243,7 @@ let
         "folia-1.20.5" = _xyKcAltm;
         "folia-1.20.6" = _xyKcAltm;
         "folia-1.21" = _xyKcAltm;
-        "folia-1.21.1" = _Z8A4D49o;
+        "folia-1.21.1" = _KlCAEdXi;
         "folia-1.21.2" = _xyKcAltm;
         "folia-1.21.3" = _xyKcAltm;
         "folia-1.21.4" = _xyKcAltm;
@@ -1199,19 +1253,19 @@ let
         "folia-1.21.8" = _xyKcAltm;
         "folia-1.21.9" = _xyKcAltm;
         "folia-1.21.10" = _xyKcAltm;
-        "folia-1.21.11" = _I6msEzb6;
-        "folia-26.1" = _UQv4T001;
-        "folia-26.1.1" = _UQv4T001;
-        "folia-26.1.2" = _UQv4T001;
-        "folia-26.2" = _UQv4T001;
-        "folia-26.3" = _UQv4T001;
+        "folia-1.21.11" = _U7kXnGq2;
+        "folia-26.1" = _br3NnBxO;
+        "folia-26.1.1" = _br3NnBxO;
+        "folia-26.1.2" = _br3NnBxO;
+        "folia-26.2" = _br3NnBxO;
+        "folia-26.3" = _br3NnBxO;
         "neoforge-26.1" = _7GhgEsTA;
         "neoforge-26.1.1" = _7GhgEsTA;
         "neoforge-26.1.2" = _7GhgEsTA;
-        "neoforge-1.21.11" = _ozaRn8U2;
-        "neoforge-1.21.1" = _KXXinkMl;
+        "neoforge-1.21.11" = _9bNCQXWw;
+        "neoforge-1.21.1" = _hVrwHlYt;
         "neoforge-26.2" = _bOPIAGfo;
-        "neoforge-26.3" = _bTG2mwVh;
+        "neoforge-26.3" = _6LP7NYWv;
         "pkg-1.0.0" = _v1Jzhmu1;
         "pkg-1.1.0" = _1Lck8EFo;
         "pkg-1.1.0+mod" = _XmveddzV;
@@ -1297,7 +1351,8 @@ let
         "pkg-2.13.0" = _liGezmwr;
         "pkg-2.13.1" = _AzscfDS5;
         "pkg-2.14.0" = _KXXinkMl;
-        "default" = _KXXinkMl;
+        "pkg-2.14.1" = _hVrwHlYt;
+        "default" = _hVrwHlYt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "veinminer";

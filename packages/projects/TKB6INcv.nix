@@ -276,6 +276,11 @@ let
             "file" = "ars_nouveau-1.21.1-5.13.5.jar";
             "hash" = "sha512-vpzBPJurGAhgXvW7K4oyqKO7oWkJTjZNiq0MX6/rioPsq7ywoNuis4BuDTCQFywc8diXktgUrC/p0HAY1ERcSQ==";
         };
+        _QdnXYimH = {
+            "id" = "QdnXYimH";
+            "file" = "ars_nouveau-1.21.1-5.14.0.jar";
+            "hash" = "sha512-sLN4oReM0znwJ4zOI1KpUDAHOFEO+zBwuckc099CCUj9NffGoN/sWTfLHzloC/dEsZNpKAVOEwy5nsZwxzv2Kg==";
+        };
     in {
         "ZIvC7pei" = _ZIvC7pei;
         "pqgQeR8N" = _pqgQeR8N;
@@ -332,14 +337,15 @@ let
         "yWDnir1o" = _yWDnir1o;
         "CHw9k5Va" = _CHw9k5Va;
         "ALmdjtiq" = _ALmdjtiq;
+        "QdnXYimH" = _QdnXYimH;
         "forge-1.20.1" = _Hw2aD01e;
         "forge-1.19.2" = _bm2MrJeJ;
         "forge-1.19.3" = _zVcbr1HC;
         "forge-1.19.4" = _zVcbr1HC;
         "forge-1.18.2" = _ffFSfxZE;
         "neoforge-1.20.1" = _Hw2aD01e;
-        "neoforge-1.21.1" = _ALmdjtiq;
-        "neoforge-1.21" = _ALmdjtiq;
+        "neoforge-1.21.1" = _QdnXYimH;
+        "neoforge-1.21" = _QdnXYimH;
         "pkg-4.2.4" = _ZIvC7pei;
         "pkg-ars_nouveau-1.19.2-3.17.11" = _pqgQeR8N;
         "pkg-ars_nouveau-1.19.2-3.17.12" = _zVcbr1HC;
@@ -395,7 +401,8 @@ let
         "pkg-5.13.3" = _yWDnir1o;
         "pkg-5.13.4" = _CHw9k5Va;
         "pkg-5.13.5" = _ALmdjtiq;
-        "default" = _ALmdjtiq;
+        "pkg-5.14.0" = _QdnXYimH;
+        "default" = _QdnXYimH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ars-nouveau";

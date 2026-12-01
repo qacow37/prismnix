@@ -101,6 +101,16 @@ let
             "file" = "terracliff-2.0.2-26.3-neo.jar";
             "hash" = "sha512-is4R50TIN/dJVXop3kRr5vNkFzuq6x1c+XPDCmUk16p9HQG6FN5Jmq+J+y8tWB6DQBm32n40cHwYHysGJ4KV9g==";
         };
+        _q3ilA5BL = {
+            "id" = "q3ilA5BL";
+            "file" = "terracliff-2.0.3-26.3-fab.jar";
+            "hash" = "sha512-Mchjk+E6YtlcT7HQX9eY3uQNo2Bri2AaUxAyYmf0yZjRdhhyUiD6ftBF4WMCPqMvX9y4MCv8J4T1e76Iche3Lw==";
+        };
+        _SDGggOxV = {
+            "id" = "SDGggOxV";
+            "file" = "terracliff-2.0.3-26.3-neo.jar";
+            "hash" = "sha512-MjC2FhDWSaWxXmDrp0mCe0pssFUNO32QQNBOJ8nN4AtJLaymcV7v7VrQevB55l1SSrOu0LnLexxDiZb5NE+Idw==";
+        };
     in {
         "aWTY6a9h" = _aWTY6a9h;
         "3yuT8B6A" = _3yuT8B6A;
@@ -122,12 +132,14 @@ let
         "h77KQeDR" = _h77KQeDR;
         "OvcFU3yO" = _OvcFU3yO;
         "8xjycqoN" = _8xjycqoN;
+        "q3ilA5BL" = _q3ilA5BL;
+        "SDGggOxV" = _SDGggOxV;
         "neoforge-1.21.11" = _ne9MOEsM;
         "neoforge-1.20.1" = _sO1sqAeZ;
         "neoforge-1.21.1" = _RKvNZjXg;
         "neoforge-26.1.2" = _du2mdhdL;
         "neoforge-26.2" = _n5GglPpx;
-        "neoforge-26.3" = _8xjycqoN;
+        "neoforge-26.3" = _SDGggOxV;
         "forge-1.20.1" = _sO1sqAeZ;
         "forge-1.21.1" = _j4TUK5gO;
         "fabric-1.20.1" = _1Euntggh;
@@ -135,12 +147,13 @@ let
         "fabric-1.21.11" = _T6R7x5bf;
         "fabric-26.1.2" = _wiw7a6l7;
         "fabric-26.2" = _2wP6WpPV;
-        "fabric-26.3" = _OvcFU3yO;
+        "fabric-26.3" = _q3ilA5BL;
         "pkg-1.0.0" = _fTNbZoCa;
         "pkg-2.0.0" = _n5GglPpx;
         "pkg-2.0.1" = _h77KQeDR;
         "pkg-2.0.2" = _8xjycqoN;
-        "default" = _8xjycqoN;
+        "pkg-2.0.3" = _SDGggOxV;
+        "default" = _SDGggOxV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "terracliff";

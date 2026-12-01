@@ -21,16 +21,23 @@ let
             "file" = "shape-shifter-curse-fabric-1.10.0-sinytra-connector.jar";
             "hash" = "sha512-VO6IWBTcjkatAWfapwFbrZpB+lLzDSC4Q2p8fPxbWfHXkAXsCJosf/7uz3198kmX+DNl3NA9HcV+rDX/vkL4Vg==";
         };
+        _LXzD09Xl = {
+            "id" = "LXzD09Xl";
+            "file" = "shape-shifter-curse-fabric-1.10.1-sinytra-connector.jar";
+            "hash" = "sha512-4B1PpxYAgcSR02kHZn8MsK+2eSph3tnc6QF17+XRFp4yk2dVRRvEemKuRZnGyQpAoxAE6coP6oFm35ZUFfVOKQ==";
+        };
     in {
         "WZtdsrM1" = _WZtdsrM1;
         "kGEtBG9f" = _kGEtBG9f;
         "d3mqzKal" = _d3mqzKal;
         "LMJUS62A" = _LMJUS62A;
-        "fabric-1.20.1" = _LMJUS62A;
+        "LXzD09Xl" = _LXzD09Xl;
+        "fabric-1.20.1" = _LXzD09Xl;
         "pkg-1.9.1" = _WZtdsrM1;
         "pkg-1.9.2-sinytra-connector" = _kGEtBG9f;
         "pkg-1.10.0-sinytra-connector" = _LMJUS62A;
-        "default" = _LMJUS62A;
+        "pkg-1.10.1-sinytra-connector" = _LXzD09Xl;
+        "default" = _LXzD09Xl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shape-shifter-curse-sinytra-connector-compatible-version";

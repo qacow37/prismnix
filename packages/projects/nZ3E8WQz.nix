@@ -756,6 +756,56 @@ let
             "file" = "CrashPatch-2.3.0+26.3.jar";
             "hash" = "sha512-+RG31zVrZWyN0nvrsybMyP+q8b88IOLbUCsiSUKWN5FGqs+2FbmQxl11Ck7PcEECjLMWMT2eQNh+nlfcyRBJ8g==";
         };
+        _c0kCJrfw = {
+            "id" = "c0kCJrfw";
+            "file" = "CrashPatch-2.3.1+1.8.9.jar";
+            "hash" = "sha512-XbgTTa9n+K1Ql/0RQ4GZOyeQ5U/cSOfrDIkkHdc7IJ0rGefK1G1PbXP3ONuPfw+ZEnU+BNeqoZpqJI+CMUxmAA==";
+        };
+        _Rr7qqW3q = {
+            "id" = "Rr7qqW3q";
+            "file" = "CrashPatch-2.3.1+1.21.1.jar";
+            "hash" = "sha512-dVnOVw2xiwfA2XFy0eRbgrBobiFNAtHupAD0R5lpMO2O9gbSLmt8aXvDveRKsRRzYMe0EmZBzVbqMGHtfILUOQ==";
+        };
+        _u8zXzDbi = {
+            "id" = "u8zXzDbi";
+            "file" = "CrashPatch-2.3.1+1.21.4.jar";
+            "hash" = "sha512-V3KQXX5lgSPdAC7Q7yZNrdxzgOxf3LUZuIbJrGsR9dX0vRfermzZ5DKHJAkp9xH1+xxYzaALPociF4sGnFnhYw==";
+        };
+        _wQ4tzIjV = {
+            "id" = "wQ4tzIjV";
+            "file" = "CrashPatch-2.3.1+1.21.5.jar";
+            "hash" = "sha512-Jjv0W60OPH5IEOSKruf/bsWs1n2jfhOwGtzaOHQJ44EYu/7t/XlZVpsaLa/JKR+LN0B3rO7M3usGOWqWkUkZJQ==";
+        };
+        _y2B0oOMt = {
+            "id" = "y2B0oOMt";
+            "file" = "CrashPatch-2.3.1+1.21.8.jar";
+            "hash" = "sha512-eIUvoMr0geXffFtbgtSxsp7GKmptUsvj163zNB2hNZE972ftyQB90Oci8TsyzHXS84vxU77UIsT4rYLbalvbZw==";
+        };
+        _HDAAyzWB = {
+            "id" = "HDAAyzWB";
+            "file" = "CrashPatch-2.3.1+1.21.10.jar";
+            "hash" = "sha512-WAK+c9wFen986Rf2vIK2ZJq1pI1i0jMloAYVAfiF7ICzLEPvRsjFsRJ6vkNONYDDnNz/QAdWykwMZ70y1lN7jA==";
+        };
+        _qrmkdOFi = {
+            "id" = "qrmkdOFi";
+            "file" = "CrashPatch-2.3.1+1.21.11.jar";
+            "hash" = "sha512-m+AJQp9kZamx/2zFkltNty465k0g8xrp8OO252PKMMq2OTXoS/5g80iIEyZ2yeRS+Q6YpcNxtA+jyzIsQjt79g==";
+        };
+        _PM3NJPUz = {
+            "id" = "PM3NJPUz";
+            "file" = "CrashPatch-2.3.1+26.1.2.jar";
+            "hash" = "sha512-KHT8kl1v0S1wtxTNTOlUtegc5RJ0Hx10tmw9jBfne7bh4rsg4FLOMCAtByYxKEYCrOgqtJkrPMjn+QLq9PT74A==";
+        };
+        _scKsAmad = {
+            "id" = "scKsAmad";
+            "file" = "CrashPatch-2.3.1+26.2.jar";
+            "hash" = "sha512-H/pkJwyEw1H4vibhpNQ+TYNQza6g5TOxYNVDVBqBWOTzVcseOroskOrQtQ+TEnYksbI5bzQV4gr1rk2DpBO04A==";
+        };
+        _n0uiygOk = {
+            "id" = "n0uiygOk";
+            "file" = "CrashPatch-2.3.1+26.3.jar";
+            "hash" = "sha512-spdVKG+1Y6tIIZ0hiWtPCVmGhJuBdRCHSGS1oKIoRAiShb/oFM17FCurYGSR4jhn1QeeGCC5D/dlr2mI0PKIrQ==";
+        };
     in {
         "5zsfIeMF" = _5zsfIeMF;
         "waoORuvp" = _waoORuvp;
@@ -908,19 +958,29 @@ let
         "xSWU5wKt" = _xSWU5wKt;
         "SqKB1RLq" = _SqKB1RLq;
         "d2RUuB1f" = _d2RUuB1f;
+        "c0kCJrfw" = _c0kCJrfw;
+        "Rr7qqW3q" = _Rr7qqW3q;
+        "u8zXzDbi" = _u8zXzDbi;
+        "wQ4tzIjV" = _wQ4tzIjV;
+        "y2B0oOMt" = _y2B0oOMt;
+        "HDAAyzWB" = _HDAAyzWB;
+        "qrmkdOFi" = _qrmkdOFi;
+        "PM3NJPUz" = _PM3NJPUz;
+        "scKsAmad" = _scKsAmad;
+        "n0uiygOk" = _n0uiygOk;
         "forge-1.8.9" = _qDhse9AS;
-        "fabric-26.1" = _xSWU5wKt;
-        "fabric-26.1.1" = _xSWU5wKt;
-        "fabric-26.1.2" = _xSWU5wKt;
-        "fabric-1.21.1" = _JAcQS8Bt;
-        "fabric-1.21.4" = _CC6YsY1q;
-        "fabric-1.21.5" = _J7YYIXR2;
-        "fabric-1.21.8" = _S5Wu8LA4;
-        "fabric-1.21.10" = _kJ6EU3eA;
-        "fabric-1.21.11" = _J2sDOyFx;
-        "fabric-26.2" = _SqKB1RLq;
-        "fabric-26.3" = _d2RUuB1f;
-        "ornithe-1.8.9" = _tBnC9Yyv;
+        "fabric-26.1" = _PM3NJPUz;
+        "fabric-26.1.1" = _PM3NJPUz;
+        "fabric-26.1.2" = _PM3NJPUz;
+        "fabric-1.21.1" = _Rr7qqW3q;
+        "fabric-1.21.4" = _u8zXzDbi;
+        "fabric-1.21.5" = _wQ4tzIjV;
+        "fabric-1.21.8" = _y2B0oOMt;
+        "fabric-1.21.10" = _HDAAyzWB;
+        "fabric-1.21.11" = _qrmkdOFi;
+        "fabric-26.2" = _scKsAmad;
+        "fabric-26.3" = _n0uiygOk;
+        "ornithe-1.8.9" = _c0kCJrfw;
         "pkg-v2.0.0" = _5zsfIeMF;
         "pkg-v2.0.1" = _waoORuvp;
         "pkg-v2.0.2" = _qDhse9AS;
@@ -941,7 +1001,8 @@ let
         "pkg-v2.2.4" = _MUgD1iRg;
         "pkg-v2.2.5" = _QT1ZXvxC;
         "pkg-v2.3.0" = _d2RUuB1f;
-        "default" = _d2RUuB1f;
+        "pkg-v2.3.1" = _n0uiygOk;
+        "default" = _n0uiygOk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crashpatch";

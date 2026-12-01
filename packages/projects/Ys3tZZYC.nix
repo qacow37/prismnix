@@ -41,6 +41,11 @@ let
             "file" = "cheesus-1.3-1.21.1.jar";
             "hash" = "sha512-l2igukX8Wb8TV7S8v7aI6RcIYBItsjDjUjHuXsUhlTh9isBzzrgXIe4Lsid84cV39hKzSPbhdJU08Wfbel8zXw==";
         };
+        _o8KX9RA0 = {
+            "id" = "o8KX9RA0";
+            "file" = "cheesus-1.3-1.21.1.jar";
+            "hash" = "sha512-+7+s1/o1tgNYmVPBnrequY+cnD81nyQtXfPIXyYtSw4DznYNPUCJHXwxGVqqhGQsF7kY8x34Rgdc8ZJN5es7Kw==";
+        };
     in {
         "OOr4nTcR" = _OOr4nTcR;
         "blHAoCYz" = _blHAoCYz;
@@ -50,8 +55,9 @@ let
         "MpD1vxBv" = _MpD1vxBv;
         "Z1TmoWRS" = _Z1TmoWRS;
         "dibnmZGF" = _dibnmZGF;
+        "o8KX9RA0" = _o8KX9RA0;
         "forge-1.20.1" = _MpD1vxBv;
-        "neoforge-1.21.1" = _dibnmZGF;
+        "neoforge-1.21.1" = _o8KX9RA0;
         "pkg-1.2.1-alpha-1.20.1" = _OOr4nTcR;
         "pkg-1.0.0-1.20.1" = _blHAoCYz;
         "pkg-1.1.0-1.20.1" = _t8EkI9vo;
@@ -60,7 +66,8 @@ let
         "pkg-1.2.2-1.20.1" = _MpD1vxBv;
         "pkg-1.2.2" = _Z1TmoWRS;
         "pkg-1.3" = _dibnmZGF;
-        "default" = _dibnmZGF;
+        "pkg-1.3.1" = _o8KX9RA0;
+        "default" = _o8KX9RA0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cheesus";

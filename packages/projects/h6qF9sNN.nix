@@ -36,6 +36,11 @@ let
             "file" = "overlay-mod-2.0.0.jar";
             "hash" = "sha512-p5h0ob/cKGlDVBZeuHn18rZ+C+uA8yyk06shm7scFQva2z9CX7XjcidriiWRNnsJqTPRtWOnWQKvb76AaIx8uA==";
         };
+        _KO2qAUTo = {
+            "id" = "KO2qAUTo";
+            "file" = "overlay-mod-3.0.0.jar";
+            "hash" = "sha512-AyCFQZnpiLQJeV00Jyygd67s1SWC+Wex7I+QER2a4/rqvGPB+F0wfoCRZFO9sEylGRkXpYCvjpaZkT3Jn4dxPA==";
+        };
     in {
         "KVcWStLA" = _KVcWStLA;
         "DJjCcVlv" = _DJjCcVlv;
@@ -44,10 +49,12 @@ let
         "AIR17pXI" = _AIR17pXI;
         "vZCy9Cgo" = _vZCy9Cgo;
         "FVDGELMO" = _FVDGELMO;
+        "KO2qAUTo" = _KO2qAUTo;
         "fabric-1.21.1" = _Fo88eFgk;
         "fabric-1.21.4" = _vZCy9Cgo;
         "fabric-1.21.5" = _vZCy9Cgo;
         "fabric-26.2" = _FVDGELMO;
+        "fabric-26.3" = _KO2qAUTo;
         "pkg-1.0.0" = _KVcWStLA;
         "pkg-1.1.2" = _DJjCcVlv;
         "pkg-1.3.1" = _jioi3Wtq;
@@ -55,7 +62,8 @@ let
         "pkg-1.4.0" = _AIR17pXI;
         "pkg-1.4.1" = _vZCy9Cgo;
         "pkg-2.0.0" = _FVDGELMO;
-        "default" = _FVDGELMO;
+        "pkg-3.0.0" = _KO2qAUTo;
+        "default" = _KO2qAUTo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "overlay-mod";

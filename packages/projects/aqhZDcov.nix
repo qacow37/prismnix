@@ -76,6 +76,11 @@ let
             "file" = "shape-shifter-curse-fabric-1.10.0.jar";
             "hash" = "sha512-224jI2hp1DdgaKPVjvYs4vndLKydITC2HQC5MzE2dST6MeznDvZIyG/PbG0n4Z1U9O4yblBFBx1g5apjYf9AGw==";
         };
+        _rvuDnw9V = {
+            "id" = "rvuDnw9V";
+            "file" = "shape-shifter-curse-fabric-1.10.1.jar";
+            "hash" = "sha512-HCJNWCPw2weRqnL+r551dESRGf101KI5SlK8ONze88hZMZXm9UQm/eYg0E5J4KHQeWqfWsA9iedYNSHHdNGTQA==";
+        };
     in {
         "hGto2V9q" = _hGto2V9q;
         "tkkkfg03" = _tkkkfg03;
@@ -92,7 +97,8 @@ let
         "52YrQBKA" = _52YrQBKA;
         "dc9lFGMr" = _dc9lFGMr;
         "x3i6Uppi" = _x3i6Uppi;
-        "fabric-1.20.1" = _x3i6Uppi;
+        "rvuDnw9V" = _rvuDnw9V;
+        "fabric-1.20.1" = _rvuDnw9V;
         "pkg-1.0.7" = _hGto2V9q;
         "pkg-1.0.71" = _tkkkfg03;
         "pkg-1.0.72" = _cWDpZasG;
@@ -108,7 +114,8 @@ let
         "pkg-1.9.2" = _52YrQBKA;
         "pkg-1.10.0-beta" = _dc9lFGMr;
         "pkg-1.10.0" = _x3i6Uppi;
-        "default" = _x3i6Uppi;
+        "pkg-1.10.1" = _rvuDnw9V;
+        "default" = _rvuDnw9V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shape-shifter-curse";

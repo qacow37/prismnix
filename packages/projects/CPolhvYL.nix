@@ -41,6 +41,11 @@ let
             "file" = "ntrials-2.0.0-HOTFIX.jar";
             "hash" = "sha512-yJN7xt6wYviSE2XJCBLrxFE5mzyQE/0oLo/OzFt/x0a7EZisScGET/qrnQeXfMM98QiugST7KaUQ4D5a37N/ng==";
         };
+        _sknZ2REZ = {
+            "id" = "sknZ2REZ";
+            "file" = "ntrials-3.0.0.jar";
+            "hash" = "sha512-ThVKrRGoHf5Uf6ZLrXQMrHIlNfoDO9OqkvQewow+lLhm5Az1PUSNvMgAW2Rr0J0Hn6EKjnj4leUoQtfkCP9q5A==";
+        };
     in {
         "rmzQQkUP" = _rmzQQkUP;
         "Bj8q7wCC" = _Bj8q7wCC;
@@ -50,7 +55,8 @@ let
         "BhAJOd96" = _BhAJOd96;
         "5XNNLdZa" = _5XNNLdZa;
         "qrhqB3S2" = _qrhqB3S2;
-        "forge-1.20.1" = _qrhqB3S2;
+        "sknZ2REZ" = _sknZ2REZ;
+        "forge-1.20.1" = _sknZ2REZ;
         "pkg-1.4.0" = _rmzQQkUP;
         "pkg-1.5.0" = _Bj8q7wCC;
         "pkg-1.6.0" = _ABWbIbqo;
@@ -59,7 +65,8 @@ let
         "pkg-1.8.0" = _BhAJOd96;
         "pkg-2.0.0" = _5XNNLdZa;
         "pkg-2.0.0-HOTFIX" = _qrhqB3S2;
-        "default" = _qrhqB3S2;
+        "pkg-3.0.0" = _sknZ2REZ;
+        "default" = _sknZ2REZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ntrials";

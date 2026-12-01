@@ -31,6 +31,21 @@ let
             "file" = "createmobeggs-fabric-2.0.2.jar";
             "hash" = "sha512-aI3KPkAwZhMIEo1PTa1kQSqYI5ozoVHN81/SuT0exhuOgmAx9pQwCQBMlvQ0i5AJmvuglN2KurFTIvPgENns0g==";
         };
+        _PGc1iag7 = {
+            "id" = "PGc1iag7";
+            "file" = "createmobeggs-fabric-2.1.0.jar";
+            "hash" = "sha512-LDOFBDTf4Nel8oMhpR0BDzVZQxQm0TFjHa/WZDdRZ9MZrG5PXqv8oWRaSLCUk7aEU419KppCiHU7GLhiMl/gRw==";
+        };
+        _RGNIMWPr = {
+            "id" = "RGNIMWPr";
+            "file" = "createmobeggs-forge-2.1.0.jar";
+            "hash" = "sha512-CpkKUh+Th+/mOXPvJwC8Fk1oIPhbmbzNcL3qpAgGyz4zK1wd1jisHqWIwb4a95D5dkn4AvuC0NEZX+wCcynJig==";
+        };
+        _dBFdRb1a = {
+            "id" = "dBFdRb1a";
+            "file" = "createmobeggs-neoforge-2.1.0.jar";
+            "hash" = "sha512-q8Kdkpkt3lub0+NCj5PRm3Qh+t5p8UZ1wTc43yfFa7J3rqOWfTFzlCo9ILp7PDmdsisphxkoRQFLZFEWTTs9PA==";
+        };
     in {
         "rjfIZ58q" = _rjfIZ58q;
         "tJllOYh9" = _tJllOYh9;
@@ -38,12 +53,17 @@ let
         "xnOeFAI2" = _xnOeFAI2;
         "jiyrMTrw" = _jiyrMTrw;
         "SiZnxFUw" = _SiZnxFUw;
-        "fabric-1.20.1" = _SiZnxFUw;
-        "forge-1.20.1" = _jiyrMTrw;
+        "PGc1iag7" = _PGc1iag7;
+        "RGNIMWPr" = _RGNIMWPr;
+        "dBFdRb1a" = _dBFdRb1a;
+        "fabric-1.20.1" = _PGc1iag7;
+        "forge-1.20.1" = _RGNIMWPr;
+        "neoforge-1.21.1" = _dBFdRb1a;
         "pkg-2.0.0" = _tJllOYh9;
         "pkg-2.0.1" = _xnOeFAI2;
         "pkg-2.0.2" = _SiZnxFUw;
-        "default" = _SiZnxFUw;
+        "pkg-2.1.0" = _dBFdRb1a;
+        "default" = _dBFdRb1a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-mob-eggs";

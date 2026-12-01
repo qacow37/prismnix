@@ -91,6 +91,11 @@ let
             "file" = "pmweathercm1-1.1.7.jar";
             "hash" = "sha512-nRqgjD5peAojw/Fgo/on5Y8FRmU0uRb6hph7W7YBQNsTz8R7vFQ4v6ziooT99lKlRL6GQ1wNATR1S7qGmubJ8A==";
         };
+        _vMGCi05f = {
+            "id" = "vMGCi05f";
+            "file" = "pmweathercm1-1.1.8.jar";
+            "hash" = "sha512-rYqTH2h5eq+hWFLFoNBWDP+YkmjETgr7BpNZFPO0grsN5nk0aOGSnHnhjbsA3M2nO0uSn6jyf0+fBOQTeMSLAw==";
+        };
     in {
         "i0deSxz3" = _i0deSxz3;
         "U9QsT5m7" = _U9QsT5m7;
@@ -110,7 +115,8 @@ let
         "W8orkVhm" = _W8orkVhm;
         "aipowzKQ" = _aipowzKQ;
         "WLWN6G7u" = _WLWN6G7u;
-        "neoforge-1.21.1" = _WLWN6G7u;
+        "vMGCi05f" = _vMGCi05f;
+        "neoforge-1.21.1" = _vMGCi05f;
         "pkg-1.0.0" = _i0deSxz3;
         "pkg-1.0.1" = _U9QsT5m7;
         "pkg-1.0.2" = _Szg4efMe;
@@ -129,7 +135,8 @@ let
         "pkg-1.1.5" = _W8orkVhm;
         "pkg-1.1.6" = _aipowzKQ;
         "pkg-1.1.7" = _WLWN6G7u;
-        "default" = _WLWN6G7u;
+        "pkg-1.1.8" = _vMGCi05f;
+        "default" = _vMGCi05f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pmweathercm1";

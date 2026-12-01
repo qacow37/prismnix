@@ -396,6 +396,16 @@ let
             "file" = "homesteads-3.0.0-for-neoforge-1.21.10.jar";
             "hash" = "sha512-EAtBQGvLl3O8SJRyLXP/N8GflOFrT23e4Sfp1zIqZgG0Pr90eWI4n+jEwbb0iH1UMpWo3oXppISCeOPmPaD0ZQ==";
         };
+        _i7vYfoCr = {
+            "id" = "i7vYfoCr";
+            "file" = "homesteads-3.0.0-for-fabric-26.1.1.jar";
+            "hash" = "sha512-VFd8zLMAvbh211Yt/f/Zcb0oXLRxCkm+9TyfRvK0DFkEMbO3DF8BQL6Le+tDcBbkhvBixpQ0E/3DxL/VeafQeg==";
+        };
+        _tN0yVQlO = {
+            "id" = "tN0yVQlO";
+            "file" = "homesteads-3.0.0-for-fabric-26.1.jar";
+            "hash" = "sha512-+S6vUODis1xe9bbZ+SyW1VzynGi66tRtoUF+bgoE2/htXTuLJ6zwam6q/8VWyOK52KLqWOkybQafsEa6Bm6Eww==";
+        };
     in {
         "MGqMdIzV" = _MGqMdIzV;
         "kTr4cdgj" = _kTr4cdgj;
@@ -476,6 +486,8 @@ let
         "D2Id3cvT" = _D2Id3cvT;
         "Z8xtlRqM" = _Z8xtlRqM;
         "pCstxthf" = _pCstxthf;
+        "i7vYfoCr" = _i7vYfoCr;
+        "tN0yVQlO" = _tN0yVQlO;
         "forge-1.20.1" = _TPgdBHFI;
         "forge-1.20.4" = _EgxY8wiZ;
         "forge-1.18.2" = _Z8xtlRqM;
@@ -500,8 +512,8 @@ let
         "fabric-1.21.9" = _GDDUUFEX;
         "fabric-1.21.10" = _DLTSRrRG;
         "fabric-1.21.11" = _4rMJ8ixK;
-        "fabric-26.1" = _3OHxCtoi;
-        "fabric-26.1.1" = _v7DdSNDx;
+        "fabric-26.1" = _tN0yVQlO;
+        "fabric-26.1.1" = _i7vYfoCr;
         "fabric-26.1.2" = _SpGpkOPh;
         "fabric-26.2" = _MrjsgJwR;
         "fabric-26.3" = _xYCdL31w;
@@ -518,8 +530,8 @@ let
         "pkg-2.0.1" = _frhpGFWE;
         "pkg-2.0.2" = _f5JC3TEH;
         "pkg-2.0.3" = _nVy350zS;
-        "pkg-3.0.0" = _pCstxthf;
-        "default" = _pCstxthf;
+        "pkg-3.0.0" = _tN0yVQlO;
+        "default" = _tN0yVQlO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "homesteads";

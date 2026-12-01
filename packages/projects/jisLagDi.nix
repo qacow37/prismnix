@@ -536,6 +536,31 @@ let
             "file" = "stasis-1.4.1-1.21.11.jar";
             "hash" = "sha512-gQqkXXSTUgU5lG6M6u7aI5TNiZ30u6/zjkVc8jvvf6+A5b/a3GC4BJ6q1l60Agok8kqo4l6DVy2sbe0Tqx2Gug==";
         };
+        _88Gt4zFv = {
+            "id" = "88Gt4zFv";
+            "file" = "stasis-1.5.0-26.2.jar";
+            "hash" = "sha512-RKrJPT0HNB9Mwq6mupasfliThLmzU76eur+vr0cobk/q6rhOu686K6WeiHKr4WzfeQcD8eZFI9L/w4NoLqKgUQ==";
+        };
+        _2OdSatT1 = {
+            "id" = "2OdSatT1";
+            "file" = "stasis-1.5.0-26.3.jar";
+            "hash" = "sha512-trM4y2VjHNLRWTkQn1ednY/k2rA28CuQWl2O4dr+lBe2TgNj2B1eSDHAARZwu/kt2xGqg+PVPm8Y1YhAFyMUaQ==";
+        };
+        _o9ob5LfP = {
+            "id" = "o9ob5LfP";
+            "file" = "stasis-1.5.0-1.20.1.jar";
+            "hash" = "sha512-y2v8ZdALYSEcEGfvuHzqhKvqu8mPNtkjfGA4+F0VnmDkpK/rr+zu4ohN+S7DEOxDZxajEMoKFy1Oydv18RErPQ==";
+        };
+        _KgZXZhWX = {
+            "id" = "KgZXZhWX";
+            "file" = "stasis-1.5.0-1.21.1.jar";
+            "hash" = "sha512-nWdR1J8foeoQ0Rus1Culh6aa3M2mT0L16zeZUsVZAbn5DMGoLVrDuiYxzAsNgDONXwdO95BQOXKZ+GOQKZTnnw==";
+        };
+        _nEm6o3xC = {
+            "id" = "nEm6o3xC";
+            "file" = "stasis-1.5.0-1.21.11.jar";
+            "hash" = "sha512-imUi/IXHKfhm68GLrxqLg2dIhf46l3kTXCX2076qHLqAESNK3nLHHSrq+2jwpMJ9XtwWjgu6sCH9JQNZojw7dQ==";
+        };
     in {
         "vMQtDBZx" = _vMQtDBZx;
         "ZbrRz25T" = _ZbrRz25T;
@@ -644,11 +669,16 @@ let
         "WrKXlEyh" = _WrKXlEyh;
         "nbDC5EaL" = _nbDC5EaL;
         "H5g8Im46" = _H5g8Im46;
-        "fabric-1.21.1" = _nbDC5EaL;
-        "fabric-1.20.1" = _WrKXlEyh;
-        "fabric-1.21.11" = _H5g8Im46;
-        "fabric-26.2" = _DvUCbfo9;
-        "fabric-26.3" = _xLmgOMz6;
+        "88Gt4zFv" = _88Gt4zFv;
+        "2OdSatT1" = _2OdSatT1;
+        "o9ob5LfP" = _o9ob5LfP;
+        "KgZXZhWX" = _KgZXZhWX;
+        "nEm6o3xC" = _nEm6o3xC;
+        "fabric-1.21.1" = _KgZXZhWX;
+        "fabric-1.20.1" = _o9ob5LfP;
+        "fabric-1.21.11" = _nEm6o3xC;
+        "fabric-26.2" = _88Gt4zFv;
+        "fabric-26.3" = _2OdSatT1;
         "pkg-1.0.0" = _vMQtDBZx;
         "pkg-1.0.1" = _ZbrRz25T;
         "pkg-1.0.2" = _MHhCEOFW;
@@ -678,7 +708,8 @@ let
         "pkg-1.3.9" = _klSETcbe;
         "pkg-1.4.0" = _kLQO5uGQ;
         "pkg-1.4.1" = _H5g8Im46;
-        "default" = _H5g8Im46;
+        "pkg-1.5.0" = _nEm6o3xC;
+        "default" = _nEm6o3xC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stasis-paradox";

@@ -46,6 +46,16 @@ let
             "file" = "[TaCZ 1.20 + LR0.4.3]42Labs ver 0.26.3.zip";
             "hash" = "sha512-7AtLi0Og+5FignTxk+FhiqYz7hw8LBlMrHO4Y6JgFpywwKPz6ztV//gRG73OLDMyLKfBDyz3xvtv7xAmKZmVxg==";
         };
+        _MFXCrnCy = {
+            "id" = "MFXCrnCy";
+            "file" = "[TaCZ 1.20 + LR0.4.3]42Labs ver 0.26.4.zip";
+            "hash" = "sha512-M8VPz+xXwvwxLOXQ8Zu0Ce1SLaIkfpicyniXKx5CpQPjYfUs9+lUgLclSbTq2Km7vHbkIzwyQJW+5gehbMnhLw==";
+        };
+        _KflxevaP = {
+            "id" = "KflxevaP";
+            "file" = "[TaCZ1.20 +ARC+LR0.4.1]42Labs 0.26.4hotfix.zip";
+            "hash" = "sha512-BkjDXktAcngU26Nphwbf+HJ67WAzgMWGVEtaiuadVGZpsJi/IH9cmYc8G4j3GQH2AI2vTZaQ/DuFUOw3GV5fMg==";
+        };
     in {
         "YyTSAvwD" = _YyTSAvwD;
         "jY4tMpv3" = _jY4tMpv3;
@@ -56,7 +66,9 @@ let
         "8vujHZxq" = _8vujHZxq;
         "ara6QboN" = _ara6QboN;
         "qWnDifpv" = _qWnDifpv;
-        "datapack-1.20.1" = _qWnDifpv;
+        "MFXCrnCy" = _MFXCrnCy;
+        "KflxevaP" = _KflxevaP;
+        "datapack-1.20.1" = _KflxevaP;
         "minecraft-1.20.1" = _qWnDifpv;
         "pkg-0.24" = _YyTSAvwD;
         "pkg-0.24.1" = _jY4tMpv3;
@@ -67,7 +79,9 @@ let
         "pkg-0.26" = _8vujHZxq;
         "pkg-0.26.1" = _ara6QboN;
         "pkg-0.26.3" = _qWnDifpv;
-        "default" = _qWnDifpv;
+        "pkg-0.26.4" = _MFXCrnCy;
+        "pkg-0.26.4hotfix" = _KflxevaP;
+        "default" = _KflxevaP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "42labs-gunpack";

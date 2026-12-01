@@ -21,17 +21,24 @@ let
             "file" = "vestalihy-2.5.3.jar";
             "hash" = "sha512-Xp19XF1ZhsqDiNKy4O6xEinZzWIVSsldG4hkJJbpoLiSV+lf+wC0MAUxudUWzlH02UY5qlLOlqZQz/bKNF7Ezw==";
         };
+        _ojB6MAJT = {
+            "id" = "ojB6MAJT";
+            "file" = "vestalihy-2.6.0-all.jar";
+            "hash" = "sha512-3SwhDVaZy8tcYsKHzPpoj3QKTps6ZrAhC0FYNLZXAGG1vkiXKf+Mpd0mVyStwzl3x22860nXztRyMdGBMKzerg==";
+        };
     in {
         "dpxUM2Br" = _dpxUM2Br;
         "TWqCQkLh" = _TWqCQkLh;
         "OTWuTsjp" = _OTWuTsjp;
         "g1PiIfJk" = _g1PiIfJk;
-        "neoforge-1.21.1" = _g1PiIfJk;
+        "ojB6MAJT" = _ojB6MAJT;
+        "neoforge-1.21.1" = _ojB6MAJT;
         "pkg-2.0.0" = _dpxUM2Br;
         "pkg-2.5.0" = _TWqCQkLh;
         "pkg-2.5.2" = _OTWuTsjp;
         "pkg-2.5.3" = _g1PiIfJk;
-        "default" = _g1PiIfJk;
+        "pkg-2.6.0" = _ojB6MAJT;
+        "default" = _ojB6MAJT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vestalihy";

@@ -131,6 +131,16 @@ let
             "file" = "superior-smelting-v1.3.1.jar";
             "hash" = "sha512-Qdf4wACyqlyOwtpuIHuYSsUm/EivsEPbTicQ6ab1BJE5SVXg9nljZ5wEUyNU3VPzct3PKyyCrKFe9H/3Fg8C8w==";
         };
+        _eqcME78t = {
+            "id" = "eqcME78t";
+            "file" = "superiorsmelting-v1.3.2.zip";
+            "hash" = "sha512-af49Gs9ndvT9uEL4deuak513D1cvsChrBPtmH8tqj1DsZPDufdS1CH/Rr4h0zK2Gw9RIO215bHzoPiUeTd/C/Q==";
+        };
+        _4aiEiRAO = {
+            "id" = "4aiEiRAO";
+            "file" = "superior-smelting-v1.3.2.jar";
+            "hash" = "sha512-u6vbo8hWW0MDujYM0JPzk/sGACL5RSZXFtlt/kHb4TAdmtllccb287HYI3uTRaQmVnGCWFSmpNbCu4OKFwjfBA==";
+        };
     in {
         "18R2juVA" = _18R2juVA;
         "27iSPSwu" = _27iSPSwu;
@@ -158,6 +168,8 @@ let
         "S3NyPt3B" = _S3NyPt3B;
         "Cd9Ct2l6" = _Cd9Ct2l6;
         "ArE6eU85" = _ArE6eU85;
+        "eqcME78t" = _eqcME78t;
+        "4aiEiRAO" = _4aiEiRAO;
         "datapack-1.21" = _OYc2z2vR;
         "datapack-1.21.1" = _OYc2z2vR;
         "datapack-1.21.2" = _OYc2z2vR;
@@ -187,7 +199,7 @@ let
         "datapack-26.1.1" = _OYc2z2vR;
         "datapack-26.1.2" = _OYc2z2vR;
         "datapack-26.2" = _OYc2z2vR;
-        "datapack-26.3" = _Cd9Ct2l6;
+        "datapack-26.3" = _eqcME78t;
         "fabric-1.21" = _IKVrfPF0;
         "fabric-1.21.1" = _IKVrfPF0;
         "fabric-1.21.2" = _IKVrfPF0;
@@ -217,7 +229,7 @@ let
         "fabric-26.1.1" = _IKVrfPF0;
         "fabric-26.1.2" = _IKVrfPF0;
         "fabric-26.2" = _IKVrfPF0;
-        "fabric-26.3" = _ArE6eU85;
+        "fabric-26.3" = _4aiEiRAO;
         "forge-1.21" = _IKVrfPF0;
         "forge-1.21.1" = _IKVrfPF0;
         "forge-1.21.2" = _IKVrfPF0;
@@ -247,7 +259,7 @@ let
         "forge-26.1.1" = _IKVrfPF0;
         "forge-26.1.2" = _IKVrfPF0;
         "forge-26.2" = _IKVrfPF0;
-        "forge-26.3" = _ArE6eU85;
+        "forge-26.3" = _4aiEiRAO;
         "neoforge-1.21" = _IKVrfPF0;
         "neoforge-1.21.1" = _IKVrfPF0;
         "neoforge-1.21.2" = _IKVrfPF0;
@@ -277,7 +289,7 @@ let
         "neoforge-26.1.1" = _IKVrfPF0;
         "neoforge-26.1.2" = _IKVrfPF0;
         "neoforge-26.2" = _IKVrfPF0;
-        "neoforge-26.3" = _ArE6eU85;
+        "neoforge-26.3" = _4aiEiRAO;
         "quilt-1.21" = _IKVrfPF0;
         "quilt-1.21.1" = _IKVrfPF0;
         "quilt-1.21.2" = _IKVrfPF0;
@@ -307,7 +319,7 @@ let
         "quilt-26.1.1" = _IKVrfPF0;
         "quilt-26.1.2" = _IKVrfPF0;
         "quilt-26.2" = _IKVrfPF0;
-        "quilt-26.3" = _ArE6eU85;
+        "quilt-26.3" = _4aiEiRAO;
         "pkg-1.0.0" = _18R2juVA;
         "pkg-1.0.0+mod" = _27iSPSwu;
         "pkg-1.1.0" = _ENCzk9pS;
@@ -334,7 +346,9 @@ let
         "pkg-v1.3+mod" = _S3NyPt3B;
         "pkg-v1.3.1" = _Cd9Ct2l6;
         "pkg-v1.3.1+mod" = _ArE6eU85;
-        "default" = _ArE6eU85;
+        "pkg-v1.3.2" = _eqcME78t;
+        "pkg-v1.3.2+mod" = _4aiEiRAO;
+        "default" = _4aiEiRAO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "superior-smelting";

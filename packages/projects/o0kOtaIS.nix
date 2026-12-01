@@ -1021,6 +1021,21 @@ let
             "file" = "afterburner-0.3.13+1.21.1-neoforge.jar";
             "hash" = "sha512-8IR/9cc+b2fCqXTnuTHcXjfhpPQYPVX3IaWhyW4KnmKQTe/1uIV1t7kA6bIRgPLGzRc+RwrbnInU9TNy96o7Jg==";
         };
+        _mDQlIEig = {
+            "id" = "mDQlIEig";
+            "file" = "afterburner-0.3.14+1.21.1-fabric.jar";
+            "hash" = "sha512-SMg/9jPi+k7pw0q+rcTnNYvsNy2qjQzU+zNGo4w0TWxABsreTafgGYVEyJGHFCumc75FgsYryOLzt0HYLmIMDQ==";
+        };
+        _paJM3dqu = {
+            "id" = "paJM3dqu";
+            "file" = "afterburner-0.3.14+1.21.1-forge.jar";
+            "hash" = "sha512-DxCRNGd3gguPIomZrjup9msnG3WHF1T+xy09H/hy94OEvmrbnvxyjEjMBltjAC4ERPW9Yaung2T2nMOdtxWFGQ==";
+        };
+        _cR00f7bk = {
+            "id" = "cR00f7bk";
+            "file" = "afterburner-0.3.14+1.21.1-neoforge.jar";
+            "hash" = "sha512-G6apJplvnmBNMzIZ7tAdUimlTLKLPPWUWXCaIAo5M1ye0xjH1Ct0Acn1uO62s70pZmFipeW4ApGWGEtcwK+WLw==";
+        };
     in {
         "4B2bZUcN" = _4B2bZUcN;
         "RFyaLxlU" = _RFyaLxlU;
@@ -1226,7 +1241,10 @@ let
         "6klHcUzM" = _6klHcUzM;
         "e0pFMDjd" = _e0pFMDjd;
         "65I0AlL5" = _65I0AlL5;
-        "fabric-1.21.1" = _6klHcUzM;
+        "mDQlIEig" = _mDQlIEig;
+        "paJM3dqu" = _paJM3dqu;
+        "cR00f7bk" = _cR00f7bk;
+        "fabric-1.21.1" = _mDQlIEig;
         "fabric-1.21.2" = _4B2bZUcN;
         "fabric-1.21.3" = _4B2bZUcN;
         "fabric-1.21.4" = _4B2bZUcN;
@@ -1238,7 +1256,7 @@ let
         "fabric-1.21.10" = _4B2bZUcN;
         "fabric-1.21.11" = _lbXJQR7f;
         "fabric-26.3" = _T4k8JAkm;
-        "forge-1.21.1" = _e0pFMDjd;
+        "forge-1.21.1" = _paJM3dqu;
         "forge-26.3" = _ReDfUrcW;
         "forge-1.21.11" = _KUFg6j8b;
         "forge-26.2" = _3mpzIdPk;
@@ -1248,7 +1266,7 @@ let
         "forge-1.21.5" = _GyvBsFB2;
         "forge-1.21.4" = _GVBzMxmJ;
         "forge-1.21.3" = _DZWmoN1J;
-        "neoforge-1.21.1" = _65I0AlL5;
+        "neoforge-1.21.1" = _cR00f7bk;
         "neoforge-26.3" = _JQ92aaZB;
         "neoforge-1.21.11" = _AZ2H9Uvb;
         "pkg-1.0.0" = _4B2bZUcN;
@@ -1342,7 +1360,8 @@ let
         "pkg-0.3.13+26.3" = _ReDfUrcW;
         "pkg-0.3.12+1.21.11" = _AZ2H9Uvb;
         "pkg-0.3.13+1.21.1" = _65I0AlL5;
-        "default" = _65I0AlL5;
+        "pkg-0.3.14+1.21.1" = _cR00f7bk;
+        "default" = _cR00f7bk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litephysics";

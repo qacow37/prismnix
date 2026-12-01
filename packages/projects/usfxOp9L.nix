@@ -171,6 +171,16 @@ let
             "file" = "aaron-1.21.1-1.23.0-build.46.jar";
             "hash" = "sha512-06wVTP1ySTa7qDHinkz2UGhTMS545wFHBXdh7vyj2iB62WlvfvLtSXMBUXAUwdjzS5fjqTiBSnH0/FR8WEXO4g==";
         };
+        _TE1wCl0J = {
+            "id" = "TE1wCl0J";
+            "file" = "aaron-1.21.1-1.24.0-build.50.jar";
+            "hash" = "sha512-oUwfuLK6fgdzYPrckxqPdA8hzyW5G8/0VchPZhNB1yLWEG/c5IT2TMEeNrphWtzUwu8T+3fcSS3VhelIp5QBZQ==";
+        };
+        _N6LMneA4 = {
+            "id" = "N6LMneA4";
+            "file" = "aaron-1.21.1-1.24.1-build.54.jar";
+            "hash" = "sha512-7bq+Kwj3f7RfQZOwljYgmIUfA/frOQBNV7gqUspCYDUoEzssVYfUN6B3w7S/tvFqcUIV2y2NXZmVPBT5oqKAXg==";
+        };
     in {
         "6iNDEEJo" = _6iNDEEJo;
         "e9xUXL5C" = _e9xUXL5C;
@@ -206,7 +216,9 @@ let
         "SvGP7sfZ" = _SvGP7sfZ;
         "VsaBbH9Z" = _VsaBbH9Z;
         "a6zvLKUZ" = _a6zvLKUZ;
-        "neoforge-1.21.1" = _a6zvLKUZ;
+        "TE1wCl0J" = _TE1wCl0J;
+        "N6LMneA4" = _N6LMneA4;
+        "neoforge-1.21.1" = _N6LMneA4;
         "neoforge-26.1" = _Md3iAL0H;
         "forge-1.20.1" = _SvGP7sfZ;
         "pkg-1.0.0" = _6iNDEEJo;
@@ -243,7 +255,9 @@ let
         "pkg-1.20.1-build.17" = _SvGP7sfZ;
         "pkg-1.22.0-build.44" = _VsaBbH9Z;
         "pkg-1.23.0-build.46" = _a6zvLKUZ;
-        "default" = _a6zvLKUZ;
+        "pkg-1.24.0-build.50" = _TE1wCl0J;
+        "pkg-1.24.1-build.54" = _N6LMneA4;
+        "default" = _N6LMneA4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aaron";

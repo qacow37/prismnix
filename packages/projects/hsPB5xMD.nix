@@ -451,6 +451,16 @@ let
             "file" = "immersive-hotbar-1.3.0+26.4-SNAPSHOT-6.jar";
             "hash" = "sha512-wmSrVPgtkBYpBdTk+BpmLjeUi6/DdMuv3+X/z/CqQxliSwYeQyQMEGzq/3IS5ZKAWS9pEqOFIFgwN1AtbD5nWw==";
         };
+        _FQbm3Xjt = {
+            "id" = "FQbm3Xjt";
+            "file" = "immersive-hotbar-1.4.0.alpha.1-26.3.jar";
+            "hash" = "sha512-cezu5W9tjUiWh63Bzo/gSjuazLEM1MrSgyaP8moY6cvstD8KD++b/NN747DVihfbJqKr9W1GKJ5Wvfd/I0j50g==";
+        };
+        _5XGrKRVx = {
+            "id" = "5XGrKRVx";
+            "file" = "immersive-hotbar-1.4.0.alpha.1-26.2.jar";
+            "hash" = "sha512-O/8EgzfTM39kycHwBR/ZKOQLCPWDmZeWu85sqGwZg8nROB+OH9LcBi7FRzqZ5x3zUcptIpcjADsYggccWMBv1A==";
+        };
     in {
         "tR5V3ad8" = _tR5V3ad8;
         "Ju847al0" = _Ju847al0;
@@ -542,6 +552,8 @@ let
         "E1rcT0ZS" = _E1rcT0ZS;
         "K8iMHaiW" = _K8iMHaiW;
         "RDvu7k6j" = _RDvu7k6j;
+        "FQbm3Xjt" = _FQbm3Xjt;
+        "5XGrKRVx" = _5XGrKRVx;
         "fabric-1.21" = _CceGtpUe;
         "fabric-1.21.1" = _CceGtpUe;
         "fabric-1.21.2" = _vMcGPeXH;
@@ -565,8 +577,8 @@ let
         "fabric-26.1" = _1Gv83AI2;
         "fabric-26.1.1" = _X6YQoiLq;
         "fabric-26.1.2" = _X6YQoiLq;
-        "fabric-26.2" = _E1rcT0ZS;
-        "fabric-26.3" = _K8iMHaiW;
+        "fabric-26.2" = _5XGrKRVx;
+        "fabric-26.3" = _FQbm3Xjt;
         "fabric-26.4-snapshot-2" = _xVNruKtZ;
         "fabric-26.4-snapshot-3" = _SmfFDMWN;
         "fabric-26.4-snapshot-5" = _NfI6heCP;
@@ -674,7 +686,9 @@ let
         "pkg-1.3.0-26.2" = _E1rcT0ZS;
         "pkg-1.3.0-26.3" = _K8iMHaiW;
         "pkg-1.3.0+26.4-SNAPSHOT-6" = _RDvu7k6j;
-        "default" = _RDvu7k6j;
+        "pkg-1.4.0.alpha.1-26.3" = _FQbm3Xjt;
+        "pkg-1.4.0.alpha.1-26.2" = _5XGrKRVx;
+        "default" = _5XGrKRVx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-hotbar";

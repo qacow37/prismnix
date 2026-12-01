@@ -316,6 +316,11 @@ let
             "file" = "exotic_worlds-1.5.5+mc26.1.2.jar";
             "hash" = "sha512-FhkwExePCCc1l0rM+WyEz79+c2U/nVDT6yFcbYWMrjRZBcJQA1X5OkZnPtEA5FSvHm+vYCkHG1dU43uCw6VBAw==";
         };
+        _BH9XbxvJ = {
+            "id" = "BH9XbxvJ";
+            "file" = "exotic_worlds-1.5.5+mc1.21.1.jar";
+            "hash" = "sha512-Ii367g17BmkjzZDTpSsMq4934rLF/Ou2mg3LXLsN/h3o+3bLdGYk5ajWRQcFz/TVk5juil7bjZH0gU6uqWEQ5A==";
+        };
     in {
         "KaolJ7QC" = _KaolJ7QC;
         "zpV8L06G" = _zpV8L06G;
@@ -380,13 +385,14 @@ let
         "iXQHSRQp" = _iXQHSRQp;
         "zAt1X09B" = _zAt1X09B;
         "6AL34ZfV" = _6AL34ZfV;
+        "BH9XbxvJ" = _BH9XbxvJ;
         "neoforge-26.2" = _zAt1X09B;
         "neoforge-26.1.2" = _6AL34ZfV;
-        "neoforge-1.21.1" = _J0AlHSdN;
+        "neoforge-1.21.1" = _BH9XbxvJ;
         "neoforge-26.3" = _iXQHSRQp;
         "fabric-26.2" = _zAt1X09B;
         "fabric-26.1.2" = _6AL34ZfV;
-        "fabric-1.21.1" = _J0AlHSdN;
+        "fabric-1.21.1" = _BH9XbxvJ;
         "fabric-26.3" = _iXQHSRQp;
         "pkg-neoforge-0.13.0+mc26.2" = _KaolJ7QC;
         "pkg-fabric-0.13.0+mc26.2" = _zpV8L06G;
@@ -451,7 +457,8 @@ let
         "pkg-1.5.5+mc26.3" = _iXQHSRQp;
         "pkg-1.5.5+mc26.2" = _zAt1X09B;
         "pkg-1.5.5+mc26.1.2" = _6AL34ZfV;
-        "default" = _6AL34ZfV;
+        "pkg-1.5.5+mc1.21.1" = _BH9XbxvJ;
+        "default" = _BH9XbxvJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exotic-worlds";

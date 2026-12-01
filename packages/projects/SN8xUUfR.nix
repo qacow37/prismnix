@@ -181,6 +181,11 @@ let
             "file" = "AdPother-1.21.1-9.1.16.0-NeoForge-build.1480.jar";
             "hash" = "sha512-3f1LYD8GKfCv2z9LdmKBLQ7Fsbo5To6IDqJRrJvN0+tlQR6xSs2o7gcOYYo82Wj6ki8VLX8uh34qZ1Fp7mn8yQ==";
         };
+        _Z1CuTmmT = {
+            "id" = "Z1CuTmmT";
+            "file" = "AdPother-1.20.1-8.1.54.0-build.2396.jar";
+            "hash" = "sha512-o0b8PtGmw/LgWTexISboU1eTlKZeRlKdq1GfCg2DgWxabyysrF9MR/YgPMaR75bgL1fb4rPUNTByV4BY+aZI3g==";
+        };
     in {
         "OhXpN84v" = _OhXpN84v;
         "D2L4WQIM" = _D2L4WQIM;
@@ -218,10 +223,11 @@ let
         "g4Zuw1Lj" = _g4Zuw1Lj;
         "Hh4gO7aq" = _Hh4gO7aq;
         "IINqICSZ" = _IINqICSZ;
+        "Z1CuTmmT" = _Z1CuTmmT;
         "fabric-26.2" = _s7kB7wTY;
         "fabric-26.3" = _bzioWbum;
         "forge-26.2" = _CNQgjjJV;
-        "forge-1.20.1" = _g4Zuw1Lj;
+        "forge-1.20.1" = _Z1CuTmmT;
         "forge-26.3" = _INyAnCyF;
         "neoforge-26.2" = _WfD0R3Lx;
         "neoforge-1.21.1" = _IINqICSZ;
@@ -249,7 +255,8 @@ let
         "pkg-8.1.53.0" = _g4Zuw1Lj;
         "pkg-9.1.15.0" = _Hh4gO7aq;
         "pkg-9.1.16.0" = _IINqICSZ;
-        "default" = _IINqICSZ;
+        "pkg-8.1.54.0" = _Z1CuTmmT;
+        "default" = _Z1CuTmmT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pollution-of-the-realms";

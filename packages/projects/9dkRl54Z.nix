@@ -51,6 +51,11 @@ let
             "file" = "URLCustomDiscs-v2.7.2-1.21-1.21.8.jar";
             "hash" = "sha512-SPd7nhbl/B5H+WwU512SZMoPji8+eibNqEyf7S+2oiVUPLygwhk2Fwp3bjnP4tv6+FvTPzAQIXXEoT1VXUEPPA==";
         };
+        _rc2oybk8 = {
+            "id" = "rc2oybk8";
+            "file" = "URLCustomDiscs-3.0.0.jar";
+            "hash" = "sha512-MMOQx2opzjwHzwFo9ricbB3pSZuqBg9srg/7bv4FHHykDD5XINgR2hiUmjYzrp2ryrBLbsHTvz6eMAqWPnH2pg==";
+        };
     in {
         "zpGZ4NPB" = _zpGZ4NPB;
         "3iGnhaOe" = _3iGnhaOe;
@@ -62,6 +67,7 @@ let
         "uQg0TwuD" = _uQg0TwuD;
         "SKiJiVep" = _SKiJiVep;
         "OOVxcdpM" = _OOVxcdpM;
+        "rc2oybk8" = _rc2oybk8;
         "spigot-1.21" = _OOVxcdpM;
         "spigot-1.21.1" = _OOVxcdpM;
         "spigot-1.21.2" = _OOVxcdpM;
@@ -106,10 +112,11 @@ let
         "paper-1.21.9" = _OOVxcdpM;
         "paper-1.21.10" = _OOVxcdpM;
         "paper-1.21.11" = _OOVxcdpM;
-        "paper-26.1" = _OOVxcdpM;
-        "paper-26.1.1" = _OOVxcdpM;
-        "paper-26.1.2" = _OOVxcdpM;
-        "paper-26.2" = _OOVxcdpM;
+        "paper-26.1" = _rc2oybk8;
+        "paper-26.1.1" = _rc2oybk8;
+        "paper-26.1.2" = _rc2oybk8;
+        "paper-26.2" = _rc2oybk8;
+        "paper-26.3" = _rc2oybk8;
         "purpur-1.21" = _OOVxcdpM;
         "purpur-1.21.1" = _OOVxcdpM;
         "purpur-1.21.2" = _OOVxcdpM;
@@ -122,10 +129,11 @@ let
         "purpur-1.21.9" = _OOVxcdpM;
         "purpur-1.21.10" = _OOVxcdpM;
         "purpur-1.21.11" = _OOVxcdpM;
-        "purpur-26.1" = _OOVxcdpM;
-        "purpur-26.1.1" = _OOVxcdpM;
-        "purpur-26.1.2" = _OOVxcdpM;
-        "purpur-26.2" = _OOVxcdpM;
+        "purpur-26.1" = _rc2oybk8;
+        "purpur-26.1.1" = _rc2oybk8;
+        "purpur-26.1.2" = _rc2oybk8;
+        "purpur-26.2" = _rc2oybk8;
+        "purpur-26.3" = _rc2oybk8;
         "pkg-1.0.0" = _zpGZ4NPB;
         "pkg-1.0.1" = _3iGnhaOe;
         "pkg-1.0.2" = _1eDhXSiE;
@@ -136,7 +144,8 @@ let
         "pkg-2.7.0" = _uQg0TwuD;
         "pkg-2.7.1" = _SKiJiVep;
         "pkg-2.7.2" = _OOVxcdpM;
-        "default" = _OOVxcdpM;
+        "pkg-3.0.0" = _rc2oybk8;
+        "default" = _rc2oybk8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "url-custom-discs";

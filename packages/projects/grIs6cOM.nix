@@ -501,6 +501,11 @@ let
             "file" = "homestead-6.0.0.1.jar";
             "hash" = "sha512-kQAXHqk56qU0sjEsHaF70fzOaDfmy40D20TLIA0rUlg9tfcYTWyeQIitNHLB4eaXSFwrB0Br5M3GRXkgP3ZRwA==";
         };
+        _gm8aj4pg = {
+            "id" = "gm8aj4pg";
+            "file" = "homestead-6.1.0.0.jar";
+            "hash" = "sha512-n2wmomXbPYczuwb2olcS5hg1k0vNNY6iR1P8z+7gZ6pkMu1EMSroaJWcNt94XK8+C+hHa/p1cZvI6oGNH42InQ==";
+        };
     in {
         "sJTcqK0K" = _sJTcqK0K;
         "z8JGZHad" = _z8JGZHad;
@@ -602,6 +607,7 @@ let
         "q9eOliEr" = _q9eOliEr;
         "Lf7RFDJE" = _Lf7RFDJE;
         "WFgNXall" = _WFgNXall;
+        "gm8aj4pg" = _gm8aj4pg;
         "bukkit-1.21" = _kCeU1Eyo;
         "bukkit-1.21.1" = _kCeU1Eyo;
         "bukkit-1.21.2" = _kCeU1Eyo;
@@ -626,11 +632,11 @@ let
         "paper-1.21.9" = _YoYDvG0y;
         "paper-1.21.10" = _kB6urxZJ;
         "paper-1.21.11" = _kB6urxZJ;
-        "paper-26.1" = _WFgNXall;
-        "paper-26.1.1" = _WFgNXall;
-        "paper-26.1.2" = _WFgNXall;
-        "paper-26.2" = _WFgNXall;
-        "paper-26.3" = _WFgNXall;
+        "paper-26.1" = _gm8aj4pg;
+        "paper-26.1.1" = _gm8aj4pg;
+        "paper-26.1.2" = _gm8aj4pg;
+        "paper-26.2" = _gm8aj4pg;
+        "paper-26.3" = _gm8aj4pg;
         "purpur-1.21" = _kCeU1Eyo;
         "purpur-1.21.1" = _kCeU1Eyo;
         "purpur-1.21.2" = _kCeU1Eyo;
@@ -643,11 +649,11 @@ let
         "purpur-1.21.9" = _YoYDvG0y;
         "purpur-1.21.10" = _kB6urxZJ;
         "purpur-1.21.11" = _kB6urxZJ;
-        "purpur-26.1" = _WFgNXall;
-        "purpur-26.1.1" = _WFgNXall;
-        "purpur-26.1.2" = _WFgNXall;
-        "purpur-26.2" = _WFgNXall;
-        "purpur-26.3" = _WFgNXall;
+        "purpur-26.1" = _gm8aj4pg;
+        "purpur-26.1.1" = _gm8aj4pg;
+        "purpur-26.1.2" = _gm8aj4pg;
+        "purpur-26.2" = _gm8aj4pg;
+        "purpur-26.3" = _gm8aj4pg;
         "spigot-1.21" = _kCeU1Eyo;
         "spigot-1.21.1" = _kCeU1Eyo;
         "spigot-1.21.2" = _kCeU1Eyo;
@@ -660,19 +666,19 @@ let
         "spigot-1.21.9" = _YoYDvG0y;
         "spigot-1.21.10" = _kB6urxZJ;
         "spigot-1.21.11" = _kB6urxZJ;
-        "spigot-26.1" = _WFgNXall;
-        "spigot-26.1.1" = _WFgNXall;
-        "spigot-26.1.2" = _WFgNXall;
-        "spigot-26.2" = _WFgNXall;
-        "spigot-26.3" = _WFgNXall;
+        "spigot-26.1" = _gm8aj4pg;
+        "spigot-26.1.1" = _gm8aj4pg;
+        "spigot-26.1.2" = _gm8aj4pg;
+        "spigot-26.2" = _gm8aj4pg;
+        "spigot-26.3" = _gm8aj4pg;
         "folia-1.21.9" = _YoYDvG0y;
         "folia-1.21.10" = _kB6urxZJ;
         "folia-1.21.11" = _kB6urxZJ;
-        "folia-26.1" = _WFgNXall;
-        "folia-26.1.1" = _WFgNXall;
-        "folia-26.1.2" = _WFgNXall;
-        "folia-26.2" = _WFgNXall;
-        "folia-26.3" = _WFgNXall;
+        "folia-26.1" = _gm8aj4pg;
+        "folia-26.1.1" = _gm8aj4pg;
+        "folia-26.1.2" = _gm8aj4pg;
+        "folia-26.2" = _gm8aj4pg;
+        "folia-26.3" = _gm8aj4pg;
         "pkg-1.0.0" = _sJTcqK0K;
         "pkg-1.1.0" = _z8JGZHad;
         "pkg-1.1.1" = _apfE3z50;
@@ -773,7 +779,8 @@ let
         "pkg-6.0.0.0-rc-1" = _q9eOliEr;
         "pkg-6.0.0.0" = _Lf7RFDJE;
         "pkg-6.0.0.1" = _WFgNXall;
-        "default" = _WFgNXall;
+        "pkg-6.1.0.0" = _gm8aj4pg;
+        "default" = _gm8aj4pg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "homestead-plugin";

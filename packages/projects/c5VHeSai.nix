@@ -6,8 +6,14 @@ let
             "file" = "XPBottleOptimizer-1.21.X.jar";
             "hash" = "sha512-7gsLZRC12fJX+EM0AS+Dr5uEBRxwi1M32QV8Uwk9DbcaoBhFf7Gd0THwgF7tvu0pvwKnXOpb0aaJtqp9g4+NSQ==";
         };
+        _o6ixCwZ2 = {
+            "id" = "o6ixCwZ2";
+            "file" = "XPBottleOptimizer-26.X.jar";
+            "hash" = "sha512-spqeIFspTE0RLXw95zHFq/bYY1qmDKGLr+SWNkTZ0W3ee4SD7KIh0jeC3iiShGTIVZjJ9NYkMMqYQF/M4uH+nQ==";
+        };
     in {
         "VCQKPhrF" = _VCQKPhrF;
+        "o6ixCwZ2" = _o6ixCwZ2;
         "fabric-1.21" = _VCQKPhrF;
         "fabric-1.21.1" = _VCQKPhrF;
         "fabric-1.21.2" = _VCQKPhrF;
@@ -20,8 +26,14 @@ let
         "fabric-1.21.9" = _VCQKPhrF;
         "fabric-1.21.10" = _VCQKPhrF;
         "fabric-1.21.11" = _VCQKPhrF;
+        "fabric-26.3" = _o6ixCwZ2;
+        "fabric-26.2" = _o6ixCwZ2;
+        "fabric-26.1.2" = _o6ixCwZ2;
+        "fabric-26.1.1" = _o6ixCwZ2;
+        "fabric-26.1" = _o6ixCwZ2;
         "pkg-1.0.0+1.21.X" = _VCQKPhrF;
-        "default" = _VCQKPhrF;
+        "pkg-26.X" = _o6ixCwZ2;
+        "default" = _o6ixCwZ2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xp-bottle-optimizer";

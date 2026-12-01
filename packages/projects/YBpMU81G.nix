@@ -591,6 +591,11 @@ let
             "file" = "永爱之刃削弱mc1.20.1-1.7.jar";
             "hash" = "sha512-sUTSqvmPvyo5WjXFx5v2TAQ2zbCCiwyHnPa7h0Ubx4K1wA1pUGa6a8So4FUnxJyHXQ2Z0GC51DxToj90623v3w==";
         };
+        _osMsfjzD = {
+            "id" = "osMsfjzD";
+            "file" = "永爱之刃削弱mc1.20.1-1.7fix.jar";
+            "hash" = "sha512-kqcauLnw5bLdWKlseNICbqNJQ4S39TnKFwkVIUamhmGfhSZsTkpH5NHE9wDBTfEezVBFf+ApCRontgUejonVcQ==";
+        };
     in {
         "XsJXttS9" = _XsJXttS9;
         "JarAjNnt" = _JarAjNnt;
@@ -710,6 +715,7 @@ let
         "IZzNJ603" = _IZzNJ603;
         "ceivg5DH" = _ceivg5DH;
         "Yby952l8" = _Yby952l8;
+        "osMsfjzD" = _osMsfjzD;
         "forge-1.7.10" = _JarAjNnt;
         "forge-1.8.9" = _dcJK9d2D;
         "forge-1.9.4" = _fzLMUPKp;
@@ -723,7 +729,7 @@ let
         "forge-1.18.2" = _bkeLqumB;
         "forge-1.19.2" = _IJWd9Irz;
         "forge-1.19.4" = _Mblm9WCk;
-        "forge-1.20.1" = _Yby952l8;
+        "forge-1.20.1" = _osMsfjzD;
         "forge-1.20.6" = _u1e49s4Z;
         "forge-1.11.2" = _15t6A3L7;
         "forge-1.21" = _eVBBxvDE;
@@ -851,7 +857,8 @@ let
         "pkg-1.0.0fix2" = _yCBOva9D;
         "pkg-1.6weakened" = _ceivg5DH;
         "pkg-1.7weakened" = _Yby952l8;
-        "default" = _Yby952l8;
+        "pkg-1.7weakened-fix" = _osMsfjzD;
+        "default" = _osMsfjzD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forever-love-sword";

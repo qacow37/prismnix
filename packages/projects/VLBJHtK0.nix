@@ -106,6 +106,16 @@ let
             "file" = "enchantmenttransfer-neoforge-26.3-0.0.8.jar";
             "hash" = "sha512-WGhf4Nq12i9HpANSXDEwwcUzGYvFrgYWTspYei6rz4UabEBOc/IKYFtuinm2dYQ2g1/1+iKRNw0NRmfEikpgOg==";
         };
+        _FCi08GTq = {
+            "id" = "FCi08GTq";
+            "file" = "enchantmenttransfer-fabric-1.20.1-0.0.8.jar";
+            "hash" = "sha512-gJGRXHn5rRoYJfnRYJo43AUDB88LZeStKb9Rhdcdxe511i/PlgU2mj0zacRzcpSDiMOMocBTj3TvSlINPZRIjw==";
+        };
+        _YtVpDEnS = {
+            "id" = "YtVpDEnS";
+            "file" = "enchantmenttransfer-forge-1.20.1-0.0.8.jar";
+            "hash" = "sha512-betMJiLiHhEmBsz33adz5EWuZqNOO2U20cNBUVcJ0gj9w72tAQ53SGWDy80AKZozZ9czjhOL9oT/yovs+ke14g==";
+        };
     in {
         "FL3LK1x8" = _FL3LK1x8;
         "KpK6A6nq" = _KpK6A6nq;
@@ -128,14 +138,16 @@ let
         "63lJCXvt" = _63lJCXvt;
         "BT0W6DcB" = _BT0W6DcB;
         "NdBIDoC9" = _NdBIDoC9;
-        "fabric-1.20.1" = _FL3LK1x8;
+        "FCi08GTq" = _FCi08GTq;
+        "YtVpDEnS" = _YtVpDEnS;
+        "fabric-1.20.1" = _FCi08GTq;
         "fabric-1.21.1" = _hNaa9SZB;
         "fabric-1.21.10" = _vb6bsagC;
         "fabric-1.21.11" = _ILspvHTO;
         "fabric-26.1.2" = _Z5a3Ib8V;
         "fabric-26.2" = _qphhRJGp;
         "fabric-26.3" = _63lJCXvt;
-        "forge-1.20.1" = _KpK6A6nq;
+        "forge-1.20.1" = _YtVpDEnS;
         "forge-1.21" = _NMGGBJ1J;
         "forge-1.21.1" = _oC9VRWLb;
         "forge-1.21.10" = _8rY4MmPY;
@@ -168,7 +180,9 @@ let
         "pkg-0.0.8+fabric-26.3" = _63lJCXvt;
         "pkg-0.0.8+forge-26.3" = _BT0W6DcB;
         "pkg-0.0.8+neoforge-26.3" = _NdBIDoC9;
-        "default" = _NdBIDoC9;
+        "pkg-0.0.8+fabric-1.20.1" = _FCi08GTq;
+        "pkg-0.0.8+forge-1.20.1" = _YtVpDEnS;
+        "default" = _YtVpDEnS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-transfer";

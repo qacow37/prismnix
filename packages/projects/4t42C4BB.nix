@@ -116,6 +116,11 @@ let
             "file" = "new-frontier-craft-1.2.0.jar";
             "hash" = "sha512-jtvPRDtBZmn2YmlQr6rZ8tOnzIw/rab1nl/PE7TvgFVINS/gDjTEtZ7y0ggigZtTnFEbeHyTWHTnQerXsgn9ZA==";
         };
+        _pYQlMwNU = {
+            "id" = "pYQlMwNU";
+            "file" = "new-frontier-craft-1.3.0.jar";
+            "hash" = "sha512-qgY4e/geRqHsKT28h4X+ArIFc3Er6e8sRxqO0DfWNpVARJQSuVqOxAgzlrfstwEWnLQhYDyqfekBIhNmOVHWLQ==";
+        };
     in {
         "9b3voxtX" = _9b3voxtX;
         "kTjyh3NW" = _kTjyh3NW;
@@ -140,8 +145,9 @@ let
         "j41AvWWy" = _j41AvWWy;
         "WjQtw4HM" = _WjQtw4HM;
         "bQOYkxBL" = _bQOYkxBL;
-        "babric-b1.7.3" = _bQOYkxBL;
-        "fabric-b1.7.3" = _bQOYkxBL;
+        "pYQlMwNU" = _pYQlMwNU;
+        "babric-b1.7.3" = _pYQlMwNU;
+        "fabric-b1.7.3" = _pYQlMwNU;
         "pkg-0.1.0" = _9b3voxtX;
         "pkg-0.2.0" = _kTjyh3NW;
         "pkg-0.3.0" = _aNGeRVhy;
@@ -165,7 +171,8 @@ let
         "pkg-1.1.2" = _j41AvWWy;
         "pkg-1.1.3" = _WjQtw4HM;
         "pkg-1.2.0" = _bQOYkxBL;
-        "default" = _bQOYkxBL;
+        "pkg-1.3.0" = _pYQlMwNU;
+        "default" = _pYQlMwNU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "new-frontier-craft";

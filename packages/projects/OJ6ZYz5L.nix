@@ -156,6 +156,26 @@ let
             "file" = "loot_journal-neoforge-1.21.1-6.2.2.jar";
             "hash" = "sha512-2mvge+vh8vOCQlaKSeEwIMTL6tjlY9AtUQYRDOO8NFJcI4jOR9NrR3243MdmGvw4+p6yQ8xCxTc3xTHgtRicdw==";
         };
+        _8RwdvfU4 = {
+            "id" = "8RwdvfU4";
+            "file" = "loot_journal-7.0.0+1.20.1-fabric.jar";
+            "hash" = "sha512-HKOAJd3mXHvh6Vf0JGXTsJvIe9sEujIcoa5YM88p7Hn1X34hLT54vbSsaS+h2k+3B+LMSCZu5R5e9aeAkIma/g==";
+        };
+        _jrJ8pcms = {
+            "id" = "jrJ8pcms";
+            "file" = "loot_journal-7.0.0+1.20.1-forge.jar";
+            "hash" = "sha512-Hi1iplmZPL4uNm8COW+K2QJ++BVZW+cHPyIFvRCstMf9wN66MNzV/u+UCLUuraGobPKRK/rQMzCyfZsewGKc2g==";
+        };
+        _zcpI4V9l = {
+            "id" = "zcpI4V9l";
+            "file" = "loot_journal-7.0.0+1.21.1-fabric.jar";
+            "hash" = "sha512-6Fe9zKMRqZzrPQ66JR0kYapF5XU6nHoqFA3HxbI2w5MBmyUVtRvP07M8hvXQCE2beMjrEU0BYhPgSP3g6gPetw==";
+        };
+        _uA1XggqX = {
+            "id" = "uA1XggqX";
+            "file" = "loot_journal-7.0.0+1.21.1-neoforge.jar";
+            "hash" = "sha512-3nueZRL+0zB8x+qvN+SzmRrMzT5/7lSXaR+WtLiFnSmi/j1F/eTWnAZ95aIn+BiqVn3SrsiGTkZZx42n3Bcw8A==";
+        };
     in {
         "syV3TvuC" = _syV3TvuC;
         "AUvLs2Ti" = _AUvLs2Ti;
@@ -188,14 +208,18 @@ let
         "DNQSB9mM" = _DNQSB9mM;
         "CFr3cEbB" = _CFr3cEbB;
         "zyIMDDzM" = _zyIMDDzM;
-        "fabric-1.20.1" = _4odXN4Xt;
+        "8RwdvfU4" = _8RwdvfU4;
+        "jrJ8pcms" = _jrJ8pcms;
+        "zcpI4V9l" = _zcpI4V9l;
+        "uA1XggqX" = _uA1XggqX;
+        "fabric-1.20.1" = _8RwdvfU4;
         "fabric-1.21.11" = _XshmkVOh;
         "fabric-26.1" = _IU2OucKD;
         "fabric-26.1.1" = _IU2OucKD;
         "fabric-26.1.2" = _IU2OucKD;
-        "fabric-1.21.1" = _CFr3cEbB;
-        "forge-1.20.1" = _DNQSB9mM;
-        "neoforge-1.21.1" = _zyIMDDzM;
+        "fabric-1.21.1" = _zcpI4V9l;
+        "forge-1.20.1" = _jrJ8pcms;
+        "neoforge-1.21.1" = _uA1XggqX;
         "neoforge-1.21.11" = _v7HPd1yZ;
         "neoforge-26.1" = _WGDhm1uj;
         "neoforge-26.1.1" = _WGDhm1uj;
@@ -218,7 +242,8 @@ let
         "pkg-6.2.0" = _pq4DDknp;
         "pkg-6.2.1" = _tkx0bPOi;
         "pkg-6.2.2" = _zyIMDDzM;
-        "default" = _zyIMDDzM;
+        "pkg-7.0.0" = _uA1XggqX;
+        "default" = _uA1XggqX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "loot-journal";

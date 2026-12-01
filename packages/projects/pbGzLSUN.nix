@@ -171,6 +171,11 @@ let
             "file" = "TPA-forge-1.20.1-2.1.1.jar";
             "hash" = "sha512-HjgSFiMXonNfMWG8ab6VTPRpyZl0CWPr+ocTKmOMS6WqcSTLectwA09KxOo4GP12EocR51rbS5LMELswR26jZQ==";
         };
+        _PgeWLce2 = {
+            "id" = "PgeWLce2";
+            "file" = "tpa-neoforge-1.21.1-2.1.0.jar";
+            "hash" = "sha512-AdYNBROVYmZIaK2vlXtlA12IgRsozU69R8ShXplXrd1Jdtb8maAj9E7kWAmrb2p4wARl3xCN0WM10L+rzlXx+w==";
+        };
     in {
         "HlPlDCns" = _HlPlDCns;
         "U1mJmXX5" = _U1mJmXX5;
@@ -206,13 +211,14 @@ let
         "WdtTRb6m" = _WdtTRb6m;
         "Pb8gd31t" = _Pb8gd31t;
         "boGEAVFP" = _boGEAVFP;
+        "PgeWLce2" = _PgeWLce2;
         "forge-1.20.1" = _boGEAVFP;
         "forge-1.19.2" = _C4oW0Hrz;
         "forge-1.20.4" = _bwdEkIt2;
         "forge-1.20.2" = _boGEAVFP;
         "forge-1.20.3" = _boGEAVFP;
         "neoforge-1.20.4" = _bwdEkIt2;
-        "neoforge-1.21.1" = _Pb8gd31t;
+        "neoforge-1.21.1" = _PgeWLce2;
         "neoforge-1.21.2" = _Pb8gd31t;
         "neoforge-1.21.3" = _Pb8gd31t;
         "neoforge-1.21.4" = _K7BLhSZ1;
@@ -242,7 +248,8 @@ let
         "pkg-1.7.5" = _WdtTRb6m;
         "pkg-2.0.0" = _Pb8gd31t;
         "pkg-2.1.1" = _boGEAVFP;
-        "default" = _boGEAVFP;
+        "pkg-2.1.0" = _PgeWLce2;
+        "default" = _PgeWLce2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-tpa";

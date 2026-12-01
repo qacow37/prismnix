@@ -101,6 +101,16 @@ let
             "file" = "refinedwirelessupgrades-fabric-1.21.1-2.1.3.jar";
             "hash" = "sha512-VOUBpZ6csGZZL062dDFx3ssbcSZ1rFZPDhUJdXJnQGryDMZCoQ5vFZYqMZvNDnoor/AFJobbNu439J4Zw3h0+Q==";
         };
+        _heUSfl2f = {
+            "id" = "heUSfl2f";
+            "file" = "refinedwirelessupgrades-neoforge-26.1.2-3.0.2.jar";
+            "hash" = "sha512-nAGS8lRBfjvxvEQJT3Y5gXg2DmOVMcTFp33cCM/X79FyDBoYcZ4hoRamoBGQ1a8S5dBbB/Pzbe/zy1QDulrPCw==";
+        };
+        _u5UHksmF = {
+            "id" = "u5UHksmF";
+            "file" = "refinedwirelessupgrades-fabric-26.1.2-3.0.2.jar";
+            "hash" = "sha512-4X0HMkaMt29Qqv0HUBAtIqlaDYwy5PGDJIq8NpLqwSyn2250NrXSrpldS1yJbUriJQe80+un66iwPOfb5BsqgA==";
+        };
     in {
         "znh9R1iV" = _znh9R1iV;
         "3f0YXrt9" = _3f0YXrt9;
@@ -122,23 +132,25 @@ let
         "8PxZ95RS" = _8PxZ95RS;
         "a0eLLuGg" = _a0eLLuGg;
         "jS1sSUa5" = _jS1sSUa5;
+        "heUSfl2f" = _heUSfl2f;
+        "u5UHksmF" = _u5UHksmF;
         "forge-1.20.1" = _aKncGrVU;
         "neoforge-1.21.1" = _a0eLLuGg;
-        "neoforge-26.1.2" = _JxEZJJyM;
+        "neoforge-26.1.2" = _heUSfl2f;
         "fabric-1.21.1" = _jS1sSUa5;
-        "fabric-26.1.2" = _8PxZ95RS;
+        "fabric-26.1.2" = _u5UHksmF;
         "pkg-1.20.1-1.2" = _znh9R1iV;
         "pkg-1.20.1-1.3" = _3f0YXrt9;
         "pkg-1.20.1-1.3.1" = _vm9Exg2l;
         "pkg-1.20.1-1.3.2" = _sAGnNHMG;
         "pkg-1.20.1-1.4.0" = _aKncGrVU;
         "pkg-1.21.1-2.0.0" = _Mgs1FWLS;
-        "pkg-0.0.0" = _hfglzilt;
+        "pkg-0.0.0" = _u5UHksmF;
         "pkg-1.21.1-2.1.1" = _vRJnlRQE;
         "pkg-1.21.1-2.1.2" = _JDKac0zG;
         "pkg-26.1.2-3.0.1" = _8PxZ95RS;
         "pkg-1.21.1-2.1.3" = _jS1sSUa5;
-        "default" = _jS1sSUa5;
+        "default" = _u5UHksmF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rs-insert-export-upgrade";
