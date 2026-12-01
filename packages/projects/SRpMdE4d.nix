@@ -4716,6 +4716,146 @@ let
             "file" = "dungeontrain-0.2094.0.jar";
             "hash" = "sha512-NovQ0cdzaV1NFRoidJCDXWGCjftuB7dFarhUY6qNJ6r7j/U5OxtKbH0eMZpJs3mr1X2Z1ga5d4wsWGVtTpzQ2g==";
         };
+        _2yuxOZxm = {
+            "id" = "2yuxOZxm";
+            "file" = "dungeontrain-0.2098.0.jar";
+            "hash" = "sha512-SDiVQ54AfVOPsnYjtnlAZDZzZts4/T3Qh/JBEvJ6cCylnwwYXwyE7AbF87xIqOtLrY6f2kToOItzZdO5zhFeDg==";
+        };
+        _u0ZsWxeP = {
+            "id" = "u0ZsWxeP";
+            "file" = "dungeontrain-0.2105.0.jar";
+            "hash" = "sha512-XWlFhv1DaFrt56KicI8yQol3cXQAQ9ks7eCExrDBQM7GhQLD/YlDUUIIiwHNCRBH0YfW7UlBT22ImX6Pg4UAjQ==";
+        };
+        _ObqJ0PjY = {
+            "id" = "ObqJ0PjY";
+            "file" = "dungeontrain-0.2108.0.jar";
+            "hash" = "sha512-XN4FAE+Y+kIdGBDPxUCtdKnu7fh2ki1rwGS/t6cMmya3Sct3akYRbt829ZtpMOxzXiLVUSr0DQ+AGIuJzzMkSw==";
+        };
+        _SvPzlb9Z = {
+            "id" = "SvPzlb9Z";
+            "file" = "dungeontrain-0.2110.0.jar";
+            "hash" = "sha512-nxid0saTmWC/9wh4QJFCEBnLC7kq/LrqD1OHPu+B1pNwZ/XBbZx8tg6z+32zDuUkDsEm2IaVwv9ajwm+/Whuiw==";
+        };
+        _fiefZXS0 = {
+            "id" = "fiefZXS0";
+            "file" = "dungeontrain-0.2114.0.jar";
+            "hash" = "sha512-KfzPwrGotZyg2f65pQJli518AjYoFKKp1uimedfGHhLoTyqRZlHMcWynQVrZsCCUB7KnrsBJNoVlczLs9KVoMw==";
+        };
+        _4yjRxloc = {
+            "id" = "4yjRxloc";
+            "file" = "dungeontrain-0.2118.0.jar";
+            "hash" = "sha512-Lfo6hWjQHCwJUIVm4Si+vLAoKfcxT0U+XVaJi/kR/Ey7YZBlhAfSk4d0deOi8yzehs11H5D0Z0M2c/5AfKDWuQ==";
+        };
+        _kHZDbtva = {
+            "id" = "kHZDbtva";
+            "file" = "dungeontrain-0.2122.0.jar";
+            "hash" = "sha512-oZ3WYbQJJNPMEzLRGRZv8AR1TQjZbu91VJluM6QjVncfBNCE70tmM9E4GbCfaPSsaIslPEXYIXPjA7Xe1hdOEA==";
+        };
+        _eVM9JLyz = {
+            "id" = "eVM9JLyz";
+            "file" = "dungeontrain-0.2126.0.jar";
+            "hash" = "sha512-WzkTYEGqXR8/nUGO+RV8v8+fannYmtCSxE7lnRj5etut3pAKNwbaHgr6TcfTrMW8o6DEiZKE1YoqfnF/uNOsBQ==";
+        };
+        _VX2pw2MF = {
+            "id" = "VX2pw2MF";
+            "file" = "dungeontrain-0.2129.0.jar";
+            "hash" = "sha512-7WvRPtRRwxtRxMMVY19tUUf1BRSaFgxQPNX8PWITsquRceIj53eyfWqXQBVtjjHdTQOxrBotXWCxIUEsepkLJA==";
+        };
+        _PEdXvITA = {
+            "id" = "PEdXvITA";
+            "file" = "dungeontrain-0.2132.0.jar";
+            "hash" = "sha512-RqZX7NNb1fmxGo2czsTs5UG+K0eK94YMt4UFJJFMdodvfsMuQTor+rACyyP83dnCr2ESwZDwIjr7SIvOAxCVqA==";
+        };
+        _JOeVR14H = {
+            "id" = "JOeVR14H";
+            "file" = "dungeontrain-0.2139.0.jar";
+            "hash" = "sha512-Iahv6yxoetUht4/j8c9doqrnOwdH9e0BOEuqCnMiY8osr4zs4qIgHPPkJpCVXYQJRldaoJJiT+6NuGAgOwggAA==";
+        };
+        _RvNIme3E = {
+            "id" = "RvNIme3E";
+            "file" = "dungeontrain-0.2141.0.jar";
+            "hash" = "sha512-PvqDoXxYQGz3S4nC/4nALBg58YXfNvkEU4GdybPd3guftQgC1T7NrFgHKzBYTv+Sc/IoZiq04IpCUm6X3244Mw==";
+        };
+        _4ORoSorl = {
+            "id" = "4ORoSorl";
+            "file" = "dungeontrain-0.2147.0.jar";
+            "hash" = "sha512-ddi0GLICeTf4shFgIwpDkS4X1vKfrYzWqebArUyFLX/iEFtoenwqeCQJirWkhtuWiaGlqZQ+NKtmx45v4Flm8A==";
+        };
+        _xhaKFmeG = {
+            "id" = "xhaKFmeG";
+            "file" = "dungeontrain-0.2149.0.jar";
+            "hash" = "sha512-Dh4NTphJSgwk/4U1eQgmIOHjoBuVC4svI+1pFSWSveV7VvzK79TQ+7x9CFOFudODuCEa1nxyvBBTBT70EfKP5w==";
+        };
+        _XAUqHzDt = {
+            "id" = "XAUqHzDt";
+            "file" = "dungeontrain-0.2151.0.jar";
+            "hash" = "sha512-3P9Q6Bc8KwSo2HiVgiHBhiLeThqg9JCdppb6jEmeJxuf59xiI5ijPpCvzfOxXy09/mJX9nE5FElxenE5HbXidg==";
+        };
+        _C3YDIvHI = {
+            "id" = "C3YDIvHI";
+            "file" = "dungeontrain-0.2152.0.jar";
+            "hash" = "sha512-3SU3wuKEcalt1H7dYJVaOq0OzeZZkZfNL/unon6cSyCuhu5urq8jynBh1khnFZWhK+WMjZ7W2r9+N1LFGQwEtA==";
+        };
+        _shYt1Aqx = {
+            "id" = "shYt1Aqx";
+            "file" = "dungeontrain-0.2154.0.jar";
+            "hash" = "sha512-erNNaZ6puDTUlhOUR/O43PTKj6jCFk0FW4ypDq/Mb1JT1HBgmDQLywiG8e4sMT/9CqOgZys/yLqt4fUaOqBtPQ==";
+        };
+        _FxnHmD32 = {
+            "id" = "FxnHmD32";
+            "file" = "dungeontrain-0.2155.0.jar";
+            "hash" = "sha512-TfgmxXsiw7owqlDJJVDmnNgJ+6QH2ih6c5qKtV4RFNQDiVk/YioNEr7CnQifJUU5Tcv49lXcLzWt0ls0EWWvNw==";
+        };
+        _HZcaG57R = {
+            "id" = "HZcaG57R";
+            "file" = "dungeontrain-0.2156.0.jar";
+            "hash" = "sha512-TNfryCnITGuOr/Bfc2KDp77eKVL5rVFyFB3R2KlC6bketBS6nWkNvRKuiCtd+SQv3pG533NAX7k/3oykb7voSw==";
+        };
+        _wKzMJVYf = {
+            "id" = "wKzMJVYf";
+            "file" = "dungeontrain-0.2157.0.jar";
+            "hash" = "sha512-lZou3cWvbmIuJ2Hwl+hdXPY2W+X4hC7M7FGfymNKomKhztfBRziQuUsNIcfWPYf9soEMr4sDJPT6GlrHVWjaVA==";
+        };
+        _PMjUX7hF = {
+            "id" = "PMjUX7hF";
+            "file" = "dungeontrain-0.2160.0.jar";
+            "hash" = "sha512-9fm7EdpzjlC4Poi3CvXY366XK2sYE3i3PWjdCcHMd04Vz0RrpB4s4Ij+7qA0DIWVspKx4YIGyY3H8mA2d906Hw==";
+        };
+        _LaHw5nHl = {
+            "id" = "LaHw5nHl";
+            "file" = "dungeontrain-0.2162.0.jar";
+            "hash" = "sha512-VcbsU3U6HH01t1n1v1meudVE87rOUkxeQALRES/T1U6kDNKnNwRbKeDVe8zx8h9agkQ2QNfsV5zzRPeyCJDPSg==";
+        };
+        _9E1wjDq1 = {
+            "id" = "9E1wjDq1";
+            "file" = "dungeontrain-0.2163.0.jar";
+            "hash" = "sha512-5aVq2CgjFlIuCd5DNoNHDRaaNS25amAarIc2dLmWcBc2yDIgvZ0uVtPva7aQEoLvPNW//koEYh1uNhRhM19spQ==";
+        };
+        _8HG2GtmL = {
+            "id" = "8HG2GtmL";
+            "file" = "dungeontrain-0.2166.0.jar";
+            "hash" = "sha512-TWW/pOlNfVBrWyklZZeZr42g/8pr7F4R2YNDQ3ZbhSvbeqjjG8bi3TCbidCKF2874+eUR6G274/l4pNcIFQgsg==";
+        };
+        _zccB1W8J = {
+            "id" = "zccB1W8J";
+            "file" = "dungeontrain-0.2171.0.jar";
+            "hash" = "sha512-vQ791gXkFBqY5SrYa/7kbbTccb8PHDPDUzVMyc1/fhkBb5AZ4bjzvIYhWB4w+Qrlkm74jMibN+FDRRlJjjD+Mw==";
+        };
+        _pa6KyLWY = {
+            "id" = "pa6KyLWY";
+            "file" = "dungeontrain-0.2174.0.jar";
+            "hash" = "sha512-iWTWxgpQ4S8qMgLXHHFFhQRuaWsOXFEOUZocStJCrwZi1N24yZ7qTH+Jr+f1wFF0UcLAjiQhIGG2RZ9QWQ3TcA==";
+        };
+        _BEIKw2hb = {
+            "id" = "BEIKw2hb";
+            "file" = "dungeontrain-0.2178.0.jar";
+            "hash" = "sha512-z9GirFsq48xFRAXWkFhseJy/MM6nGpkf0wCU3hmgULnb262Nl5IhQytY3jDa8ECQa5QDUAtQT/GQ3jHpneAYsQ==";
+        };
+        _3rNgUOxH = {
+            "id" = "3rNgUOxH";
+            "file" = "dungeontrain-0.2179.0.jar";
+            "hash" = "sha512-nXcxvEikrTaHA9VBEUW8UYi2LxZQomr1tUDfuwQn5HsW5AAUyQXlokV5nAkhNZeECfk1P1qrj/tn8VY09hBKWw==";
+        };
     in {
         "aayJdrv5" = _aayJdrv5;
         "bnexSrS2" = _bnexSrS2;
@@ -5660,13 +5800,41 @@ let
         "jUjmAvZB" = _jUjmAvZB;
         "YYxHnNvp" = _YYxHnNvp;
         "WoIrfGZp" = _WoIrfGZp;
+        "2yuxOZxm" = _2yuxOZxm;
+        "u0ZsWxeP" = _u0ZsWxeP;
+        "ObqJ0PjY" = _ObqJ0PjY;
+        "SvPzlb9Z" = _SvPzlb9Z;
+        "fiefZXS0" = _fiefZXS0;
+        "4yjRxloc" = _4yjRxloc;
+        "kHZDbtva" = _kHZDbtva;
+        "eVM9JLyz" = _eVM9JLyz;
+        "VX2pw2MF" = _VX2pw2MF;
+        "PEdXvITA" = _PEdXvITA;
+        "JOeVR14H" = _JOeVR14H;
+        "RvNIme3E" = _RvNIme3E;
+        "4ORoSorl" = _4ORoSorl;
+        "xhaKFmeG" = _xhaKFmeG;
+        "XAUqHzDt" = _XAUqHzDt;
+        "C3YDIvHI" = _C3YDIvHI;
+        "shYt1Aqx" = _shYt1Aqx;
+        "FxnHmD32" = _FxnHmD32;
+        "HZcaG57R" = _HZcaG57R;
+        "wKzMJVYf" = _wKzMJVYf;
+        "PMjUX7hF" = _PMjUX7hF;
+        "LaHw5nHl" = _LaHw5nHl;
+        "9E1wjDq1" = _9E1wjDq1;
+        "8HG2GtmL" = _8HG2GtmL;
+        "zccB1W8J" = _zccB1W8J;
+        "pa6KyLWY" = _pa6KyLWY;
+        "BEIKw2hb" = _BEIKw2hb;
+        "3rNgUOxH" = _3rNgUOxH;
         "forge-1.20.1" = _gf1Z1Nna;
         "forge-1.20.2" = _aayJdrv5;
         "forge-1.20.3" = _aayJdrv5;
         "forge-1.20.4" = _aayJdrv5;
         "forge-1.20.5" = _aayJdrv5;
         "forge-1.20.6" = _aayJdrv5;
-        "neoforge-1.21.1" = _WoIrfGZp;
+        "neoforge-1.21.1" = _3rNgUOxH;
         "pkg-0.72.0" = _aayJdrv5;
         "pkg-v0.72.1" = _bnexSrS2;
         "pkg-v0.73.2" = _dr45kFNn;
@@ -6604,7 +6772,35 @@ let
         "pkg-v0.2087.0" = _jUjmAvZB;
         "pkg-v0.2093.0" = _YYxHnNvp;
         "pkg-v0.2094.0" = _WoIrfGZp;
-        "default" = _WoIrfGZp;
+        "pkg-v0.2098.0" = _2yuxOZxm;
+        "pkg-v0.2105.0" = _u0ZsWxeP;
+        "pkg-v0.2108.0" = _ObqJ0PjY;
+        "pkg-v0.2110.0" = _SvPzlb9Z;
+        "pkg-v0.2114.0" = _fiefZXS0;
+        "pkg-v0.2118.0" = _4yjRxloc;
+        "pkg-v0.2122.0" = _kHZDbtva;
+        "pkg-v0.2126.0" = _eVM9JLyz;
+        "pkg-v0.2129.0" = _VX2pw2MF;
+        "pkg-v0.2132.0" = _PEdXvITA;
+        "pkg-v0.2139.0" = _JOeVR14H;
+        "pkg-v0.2141.0" = _RvNIme3E;
+        "pkg-v0.2147.0" = _4ORoSorl;
+        "pkg-v0.2149.0" = _xhaKFmeG;
+        "pkg-v0.2151.0" = _XAUqHzDt;
+        "pkg-v0.2152.0" = _C3YDIvHI;
+        "pkg-v0.2154.0" = _shYt1Aqx;
+        "pkg-v0.2155.0" = _FxnHmD32;
+        "pkg-v0.2156.0" = _HZcaG57R;
+        "pkg-v0.2157.0" = _wKzMJVYf;
+        "pkg-v0.2160.0" = _PMjUX7hF;
+        "pkg-v0.2162.0" = _LaHw5nHl;
+        "pkg-v0.2163.0" = _9E1wjDq1;
+        "pkg-v0.2166.0" = _8HG2GtmL;
+        "pkg-v0.2171.0" = _zccB1W8J;
+        "pkg-v0.2174.0" = _pa6KyLWY;
+        "pkg-v0.2178.0" = _BEIKw2hb;
+        "pkg-v0.2179.0" = _3rNgUOxH;
+        "default" = _3rNgUOxH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dungeon-train";

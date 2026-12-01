@@ -26,19 +26,26 @@ let
             "file" = "tradeworks-1.0.7.jar";
             "hash" = "sha512-m/eY8lWXNRWhEEkZVM/msKli46dBob5jHxHfgdzAzYa30fRCHBRDg9FSvG9lf2BM0kMJNSTS2C3TE+ZHqkfXTg==";
         };
+        _wfvWwBks = {
+            "id" = "wfvWwBks";
+            "file" = "tradeworks-1.0.8.jar";
+            "hash" = "sha512-wWyZ9xx1q7d/l7x+jnLRVbce19mL25V60wln9y1AaoDxZdnJZxnGP/DzjpxLmWMTdFmA/qhDmqlBB0MJGArCNg==";
+        };
     in {
         "fTgduQiV" = _fTgduQiV;
         "ljTiy9hQ" = _ljTiy9hQ;
         "ZzZU3gZb" = _ZzZU3gZb;
         "KiTtrQS2" = _KiTtrQS2;
         "zdkVXpwz" = _zdkVXpwz;
-        "neoforge-1.21.1" = _zdkVXpwz;
+        "wfvWwBks" = _wfvWwBks;
+        "neoforge-1.21.1" = _wfvWwBks;
         "forge-1.20.1" = _KiTtrQS2;
         "pkg-1.0.0" = _fTgduQiV;
         "pkg-1.0.4" = _ljTiy9hQ;
         "pkg-1.0.6" = _KiTtrQS2;
         "pkg-1.0.7" = _zdkVXpwz;
-        "default" = _zdkVXpwz;
+        "pkg-1.0.8" = _wfvWwBks;
+        "default" = _wfvWwBks;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tradeworks";

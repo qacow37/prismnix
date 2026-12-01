@@ -351,6 +351,86 @@ let
             "file" = "deathlogplus-neoforge-26.3-1.1.1.jar";
             "hash" = "sha512-XpCFSHrK77lKasG46tPDxx7ENoQDmYaGDcR8qx0F6I0SbgAhoAyCGYEdPxsf6EB3MFg7KZSnWFFCgmouaSjpbQ==";
         };
+        _boPsHiKl = {
+            "id" = "boPsHiKl";
+            "file" = "deathlogplus-fabric-1.19.2-1.2.0.jar";
+            "hash" = "sha512-QuxlrTeJV2e0JI685hydR+SUaFGGKJtXVABgotjvdaruw5gi+BmcSW4y3OWEMO0ytWtZbdlOBpiDoTfz5rmCCQ==";
+        };
+        _nKM5um0Z = {
+            "id" = "nKM5um0Z";
+            "file" = "deathlogplus-fabric-1.20.1-1.2.0.jar";
+            "hash" = "sha512-zBCzvXUVkGbd3GfpBIecWDeJgh0/mZ1PoxdTjK7Dx0dF4wrMSbCBPPTw61qiGqgcK1wr27vSe4AI5lmvLcigpw==";
+        };
+        _XvyozCYd = {
+            "id" = "XvyozCYd";
+            "file" = "deathlogplus-fabric-1.21.1-1.2.0.jar";
+            "hash" = "sha512-CGw37IjqVHKWB8snwT/iVOLrOgfN5gfQHfbU9vth4nJzsdMJ0SRydCd61VUf/LR4n0WpgyAppad5ulNvcPrAwg==";
+        };
+        _gthzhrwa = {
+            "id" = "gthzhrwa";
+            "file" = "deathlogplus-fabric-1.21.11-1.2.0.jar";
+            "hash" = "sha512-wRcq7m0chTF1u0MlXRmgHV98FhuPd6ZWYdlhCpF9FyQ+YFqwU8wGyc5bxSV4Pwx3lGYT3yTDCfks/j2fkgMClg==";
+        };
+        _3gbrK27F = {
+            "id" = "3gbrK27F";
+            "file" = "deathlogplus-fabric-26.1.2-1.2.0.jar";
+            "hash" = "sha512-W94KECNCqpaXA3EMSvrlFl29IebQf+JmCTh4XFVdQZTNvKCp9lSU4+Dbs3zEHMgH04kpy8nrIa9Qf5pHTgdX2w==";
+        };
+        _1KiH05XT = {
+            "id" = "1KiH05XT";
+            "file" = "deathlogplus-fabric-26.2-1.2.0.jar";
+            "hash" = "sha512-K/Eu/W6aMsinPFzul53JfQ411jbgAqB9RJaM4jPPr1Kl2ADghsYPxL2b3crDWeSce5tsDnPV8F9z7mFvqpxqVw==";
+        };
+        _Dxf6bHyF = {
+            "id" = "Dxf6bHyF";
+            "file" = "deathlogplus-fabric-26.3-1.2.0.jar";
+            "hash" = "sha512-MBihBi7EdJeElqw29g0gp3Y7cVgBwxiNzhVMKor8CHZbqYk5SMMQPFsmVa2ETnYtnzH29IpgDnpt3DN6bK0J2w==";
+        };
+        _KaorkZhJ = {
+            "id" = "KaorkZhJ";
+            "file" = "deathlogplus-forge-1.19.2-1.2.0.jar";
+            "hash" = "sha512-a+uMnGsu38Q1yKoDAKQ/4IreWR2JVW+kRBR3e1taqUUL5ESgrRiJHPP0QzHMipaLs5Nmo36f2lwhl6WNIQCRng==";
+        };
+        _HBmcWqZq = {
+            "id" = "HBmcWqZq";
+            "file" = "deathlogplus-forge-1.20.1-1.2.0.jar";
+            "hash" = "sha512-2SlVeeUr2wUAXq2dzxIwm4dRy5szb+4zxq10cp5IuSiqxunEQfOxod8JoHuqX9MBbO3Y/0ISaVTDNbz4u/Xh5g==";
+        };
+        _3XbFyGai = {
+            "id" = "3XbFyGai";
+            "file" = "deathlogplus-forge-1.21.1-1.2.0.jar";
+            "hash" = "sha512-4+VxhIQgRKH6XRNmg+V3QdHwkuSroKkBbPPwT29hVyP0J4x2wY0d1q7F/9RIQBefazjFvRxUC/GfJRXMUVfVnQ==";
+        };
+        _lQNDDCw9 = {
+            "id" = "lQNDDCw9";
+            "file" = "deathlogplus-forge-1.21.11-1.2.0.jar";
+            "hash" = "sha512-KEkGzFaF1W8hhdnBJJJJ1swWeHRnUC3HS+9lvSVjLvM95ra/DLSyFsWCaLl7WbAvcGY+5w8I/NvKUN4bUXsciQ==";
+        };
+        _tLP3G6jF = {
+            "id" = "tLP3G6jF";
+            "file" = "deathlogplus-neoforge-1.21.1-1.2.0.jar";
+            "hash" = "sha512-6LZSvwhUGlUsTIREoxDG7yoFzAPKivN6dbzNBsjd2S+TUn9U7AsF+Bef5LckQ5pN1qzOwCt2eFx14V1tiQlClA==";
+        };
+        _OOYGd1kn = {
+            "id" = "OOYGd1kn";
+            "file" = "deathlogplus-neoforge-1.21.11-1.2.0.jar";
+            "hash" = "sha512-3Xf0fan0FFo2uGzsxvdRy/FE7iEOKV7WOd0sBeaHk7sDr/XVYaVUXCZbHZdbKy5NLobLFgnC2b2U2rc0q86GxA==";
+        };
+        _ykXG4lhT = {
+            "id" = "ykXG4lhT";
+            "file" = "deathlogplus-neoforge-26.1.2-1.2.0.jar";
+            "hash" = "sha512-/3ecS7IunKwipyvTDznJy0ETgBtoFr5MSpZ8xjMxlYMpiRsNiQF/A6BmFONyBW4oms1nxBtbVE/MTX/0zH0dmA==";
+        };
+        _ogjJoDvQ = {
+            "id" = "ogjJoDvQ";
+            "file" = "deathlogplus-neoforge-26.2-1.2.0.jar";
+            "hash" = "sha512-P7zcnlYkalAN3oju53xYPoEIARtttZLISwEazORET/9NyO8pe/7LBPXMl4woPDErr9nxz5IIHKEa1EgTE08QOA==";
+        };
+        _dlYoU3UN = {
+            "id" = "dlYoU3UN";
+            "file" = "deathlogplus-neoforge-26.3-1.2.0.jar";
+            "hash" = "sha512-9FEDipwr//8u+50it2lWA1Tf/seUZHRM4d8zHB+Ex2mW7FHMo3cFx6EaFAUarkizdFM5kKroQYGEexBO50ekWA==";
+        };
     in {
         "Bbd27z3t" = _Bbd27z3t;
         "ddqM1Huw" = _ddqM1Huw;
@@ -422,32 +502,49 @@ let
         "58Fg0OTU" = _58Fg0OTU;
         "TIzzshs5" = _TIzzshs5;
         "r56Yorvp" = _r56Yorvp;
-        "neoforge-1.21.1" = _Dh2PuXhd;
-        "neoforge-1.21.11" = _c6PFX1dd;
+        "boPsHiKl" = _boPsHiKl;
+        "nKM5um0Z" = _nKM5um0Z;
+        "XvyozCYd" = _XvyozCYd;
+        "gthzhrwa" = _gthzhrwa;
+        "3gbrK27F" = _3gbrK27F;
+        "1KiH05XT" = _1KiH05XT;
+        "Dxf6bHyF" = _Dxf6bHyF;
+        "KaorkZhJ" = _KaorkZhJ;
+        "HBmcWqZq" = _HBmcWqZq;
+        "3XbFyGai" = _3XbFyGai;
+        "lQNDDCw9" = _lQNDDCw9;
+        "tLP3G6jF" = _tLP3G6jF;
+        "OOYGd1kn" = _OOYGd1kn;
+        "ykXG4lhT" = _ykXG4lhT;
+        "ogjJoDvQ" = _ogjJoDvQ;
+        "dlYoU3UN" = _dlYoU3UN;
+        "neoforge-1.21.1" = _tLP3G6jF;
+        "neoforge-1.21.11" = _OOYGd1kn;
         "neoforge-26.1" = _GSOA1OcW;
-        "neoforge-26.1.2" = _58Fg0OTU;
+        "neoforge-26.1.2" = _ykXG4lhT;
         "neoforge-26.1.1" = _5NqxovYr;
-        "neoforge-26.2" = _TIzzshs5;
-        "neoforge-26.3" = _r56Yorvp;
-        "forge-1.20.1" = _Vl6gJ38x;
-        "forge-1.19.2" = _RhBvVMHf;
-        "forge-1.21.1" = _peZOXWc9;
-        "forge-1.21.11" = _ZrvMxfCS;
-        "fabric-1.20.1" = _Y5o6KXGL;
-        "fabric-1.21.1" = _FsX32yJ7;
-        "fabric-1.21.11" = _8JjHW3kQ;
+        "neoforge-26.2" = _ogjJoDvQ;
+        "neoforge-26.3" = _dlYoU3UN;
+        "forge-1.20.1" = _HBmcWqZq;
+        "forge-1.19.2" = _KaorkZhJ;
+        "forge-1.21.1" = _3XbFyGai;
+        "forge-1.21.11" = _lQNDDCw9;
+        "fabric-1.20.1" = _nKM5um0Z;
+        "fabric-1.21.1" = _XvyozCYd;
+        "fabric-1.21.11" = _gthzhrwa;
         "fabric-26.1" = _8wvl0Hfv;
         "fabric-26.1.1" = _fYihT0uG;
-        "fabric-26.1.2" = _pLSOBHPk;
-        "fabric-26.2" = _MhvlKQy0;
-        "fabric-1.19.2" = _yFrCCFdS;
-        "fabric-26.3" = _ZEIQWktq;
+        "fabric-26.1.2" = _3gbrK27F;
+        "fabric-26.2" = _1KiH05XT;
+        "fabric-1.19.2" = _boPsHiKl;
+        "fabric-26.3" = _Dxf6bHyF;
         "pkg-1.0.0" = _FvjUTdta;
         "pkg-1.0.1" = _if3L3e7U;
         "pkg-1.0.2" = _qjBM7n4A;
         "pkg-1.1.0" = _SLqIJADt;
         "pkg-1.1.1" = _r56Yorvp;
-        "default" = _r56Yorvp;
+        "pkg-1.2.0" = _dlYoU3UN;
+        "default" = _dlYoU3UN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deathlogplus";

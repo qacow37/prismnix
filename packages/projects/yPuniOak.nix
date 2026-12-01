@@ -106,6 +106,16 @@ let
             "file" = "goety_ladder-1.2.2-bete.jar";
             "hash" = "sha512-sd+qpYU7yPMJzxzXMBKBKG9wgLcEcsFK+hEdI4+C2EjHPcqVoz3HNe1t3NA6N2mTRCIAKAwdKwzmiPaIK1aquA==";
         };
+        _yWrIRFg4 = {
+            "id" = "yWrIRFg4";
+            "file" = "goety_ladder-1.2.3.jar";
+            "hash" = "sha512-Njeh8iVswAJezD/o+vS7H9hN7u428OrUYbV/4lenCK/FiWKzRVL0BahoxXADg2VwEsuKgKlHkFGrw+j2LFnkiA==";
+        };
+        _V1u2j44w = {
+            "id" = "V1u2j44w";
+            "file" = "goety_ladder-1.2.3-fix.jar";
+            "hash" = "sha512-u4Uqg3tb8ICDGIm/xPnnc9m3emnX9CkmEG5IbiFxGgnPK/4V3ipCkYgFL7YPm00PWXhSshqhIPu8urLyilNdfg==";
+        };
     in {
         "picoUHcB" = _picoUHcB;
         "IO69FqqU" = _IO69FqqU;
@@ -128,12 +138,14 @@ let
         "hTayUE6t" = _hTayUE6t;
         "RSt1u5A1" = _RSt1u5A1;
         "BNYJSG7P" = _BNYJSG7P;
-        "forge-1.20.1" = _BNYJSG7P;
-        "forge-1.20.2" = _BNYJSG7P;
-        "forge-1.20.3" = _BNYJSG7P;
-        "forge-1.20.4" = _BNYJSG7P;
-        "forge-1.20.5" = _BNYJSG7P;
-        "forge-1.20.6" = _BNYJSG7P;
+        "yWrIRFg4" = _yWrIRFg4;
+        "V1u2j44w" = _V1u2j44w;
+        "forge-1.20.1" = _V1u2j44w;
+        "forge-1.20.2" = _V1u2j44w;
+        "forge-1.20.3" = _V1u2j44w;
+        "forge-1.20.4" = _V1u2j44w;
+        "forge-1.20.5" = _V1u2j44w;
+        "forge-1.20.6" = _V1u2j44w;
         "pkg-1.0.0" = _picoUHcB;
         "pkg-1.0.1" = _6R42sFCj;
         "pkg-1.1.2" = _O2o1Stqq;
@@ -149,7 +161,9 @@ let
         "pkg-1.2.1" = _hTayUE6t;
         "pkg-1.2.1-fix" = _RSt1u5A1;
         "pkg-1.2.2Bete" = _BNYJSG7P;
-        "default" = _BNYJSG7P;
+        "pkg-1.2.3beta" = _yWrIRFg4;
+        "pkg-1.2.3-fix" = _V1u2j44w;
+        "default" = _V1u2j44w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "goetyladder";

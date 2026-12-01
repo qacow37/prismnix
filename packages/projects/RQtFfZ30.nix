@@ -136,6 +136,11 @@ let
             "file" = "DynamicSkins+mc1.20.1-2.1.1-api.jar";
             "hash" = "sha512-KXeHNXCrBKL/dQVZ9XB++w7XonHUBd713S9ZNk3EeKl5ya/lkYrL4eBtivnOMnLbCNh8tdMnzI7EKRf6csYr6Q==";
         };
+        _DPqW6wzk = {
+            "id" = "DPqW6wzk";
+            "file" = "DynamicSkins+mc1.20.1-1.3.4-beta.jar";
+            "hash" = "sha512-Z1YGCYD3Zx0wau8IDAs4lwiAFzIYfLZBtFQGoT2eUoOaYkCCqPqKocIuTLMuW9d0GISWP2kJsgOO1sHdEbX2rA==";
+        };
     in {
         "VlJlqSNi" = _VlJlqSNi;
         "qvHoRWfn" = _qvHoRWfn;
@@ -164,7 +169,8 @@ let
         "qojMT1jX" = _qojMT1jX;
         "EbL1pDMZ" = _EbL1pDMZ;
         "HMKWagyc" = _HMKWagyc;
-        "fabric-1.20.1" = _ZINa1g06;
+        "DPqW6wzk" = _DPqW6wzk;
+        "fabric-1.20.1" = _DPqW6wzk;
         "fabric-1.21" = _vY6I1G0c;
         "fabric-1.21.1" = _vY6I1G0c;
         "forge-1.20.1" = _HMKWagyc;
@@ -194,7 +200,8 @@ let
         "pkg-1.3.7-1024px" = _qojMT1jX;
         "pkg-1.3.8-1024px" = _EbL1pDMZ;
         "pkg-v2.1.1+API" = _HMKWagyc;
-        "default" = _HMKWagyc;
+        "pkg-1.3.4-beta" = _DPqW6wzk;
+        "default" = _DPqW6wzk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamicskins";

@@ -6,8 +6,14 @@ let
             "file" = "SilentWitherSpawn.zip";
             "hash" = "sha512-3BS/kdyy5EYI6XMKn8HW1lfYfQkyluV5QVAqQWCvo6ckAY5Lk8jTBW8dju6ZzOdlGfWxJ8YhMOjm9WEgFdwGJw==";
         };
+        _xNtpijbY = {
+            "id" = "xNtpijbY";
+            "file" = "SilentWitherSpawn.zip";
+            "hash" = "sha512-+eoqWZmXH1RLF+LMbzg6q62mBRHlEPDYAmEmt+d/E2XZxQwKnEZSwKEggx6oayB9wnrZQ+eK5uHFl2STFUtjVA==";
+        };
     in {
         "tviqrDVJ" = _tviqrDVJ;
+        "xNtpijbY" = _xNtpijbY;
         "minecraft-1.20" = _tviqrDVJ;
         "minecraft-1.20.1" = _tviqrDVJ;
         "minecraft-1.20.2" = _tviqrDVJ;
@@ -24,11 +30,16 @@ let
         "minecraft-1.21.6" = _tviqrDVJ;
         "minecraft-1.21.7" = _tviqrDVJ;
         "minecraft-1.21.8" = _tviqrDVJ;
-        "minecraft-1.21.9" = _tviqrDVJ;
-        "minecraft-1.21.10" = _tviqrDVJ;
-        "minecraft-1.21.11" = _tviqrDVJ;
+        "minecraft-1.21.9" = _xNtpijbY;
+        "minecraft-1.21.10" = _xNtpijbY;
+        "minecraft-1.21.11" = _xNtpijbY;
+        "minecraft-26.1.2" = _xNtpijbY;
+        "minecraft-26.1" = _xNtpijbY;
+        "minecraft-26.2" = _xNtpijbY;
+        "minecraft-26.3" = _xNtpijbY;
         "pkg-1.0.0" = _tviqrDVJ;
-        "default" = _tviqrDVJ;
+        "pkg-1.1.0" = _xNtpijbY;
+        "default" = _xNtpijbY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silent-wither-spawn";

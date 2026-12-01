@@ -321,6 +321,16 @@ let
             "file" = "fightorflight-neoforge-0.11.3.jar";
             "hash" = "sha512-hqXpj4d2g+CoArZGm/HNoQUrcLRH6Zn5rrXXNIyNLZCl9zdQRXeEsGuMV0JnIZPAMfujwTDw5crwGGYl4/qJkw==";
         };
+        _5naP3DEQ = {
+            "id" = "5naP3DEQ";
+            "file" = "fightorflight-fabric-0.11.4.jar";
+            "hash" = "sha512-tMV785hL5vsrj47kWMEGlyFYEDVsFH1b/MwQo6KzJCEqor/sEbPjq97H0hajhYs5TmpkGM0vZa5WmdoTNSX9JQ==";
+        };
+        _JjFTNeja = {
+            "id" = "JjFTNeja";
+            "file" = "fightorflight-neoforge-0.11.4.jar";
+            "hash" = "sha512-zUUblk5VEsdqSFuJEQ2G/t50QKNMjn0Vk+Mm5Fhr9+DQ+kD/Jr+fxxYxTHSQ+Mya18Vi/qvk2YxY/EiYZMmeyQ==";
+        };
     in {
         "JidVVB3f" = _JidVVB3f;
         "su6K4djv" = _su6K4djv;
@@ -386,10 +396,12 @@ let
         "dwBg5eDv" = _dwBg5eDv;
         "FALL8mct" = _FALL8mct;
         "OfILyck1" = _OfILyck1;
+        "5naP3DEQ" = _5naP3DEQ;
+        "JjFTNeja" = _JjFTNeja;
         "forge-1.20.1" = _9rQX5kHn;
         "fabric-1.20.1" = _MIF2Smpa;
-        "fabric-1.21.1" = _FALL8mct;
-        "neoforge-1.21.1" = _OfILyck1;
+        "fabric-1.21.1" = _5naP3DEQ;
+        "neoforge-1.21.1" = _JjFTNeja;
         "pkg-0.6.1" = _su6K4djv;
         "pkg-0.7.0" = _5wwtw23y;
         "pkg-0.7.1" = _wlAzpQIe;
@@ -423,7 +435,9 @@ let
         "pkg-0.11.2F" = _bY4nLlQ7;
         "pkg-0.11.2NF" = _dwBg5eDv;
         "pkg-0.11.3" = _OfILyck1;
-        "default" = _OfILyck1;
+        "pkg-0.11.4F" = _5naP3DEQ;
+        "pkg-0.11.4NF" = _JjFTNeja;
+        "default" = _JjFTNeja;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-fight-or-flight-reborn";

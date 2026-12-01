@@ -781,6 +781,36 @@ let
             "file" = "affogatocore-26.3.11.jar";
             "hash" = "sha512-8mHL7tiF89gHW6bEpghLxd10v/S9w2CnTbJdB9CwrLeaC77DZ8qhRFgDdm0wU8Rcr8k6M3EwariWKldbmdT0EQ==";
         };
+        _RCXuaSai = {
+            "id" = "RCXuaSai";
+            "file" = "affogatocore-26.3.12.jar";
+            "hash" = "sha512-MZWN9XHgNj08+biOwUT+UP7w+fTkrsOnI2tQhWc0O4Z1TZIXYmB8Y7xYCj6xKpHzDrviRubCc8IBjvYJveTcpQ==";
+        };
+        _jCHUaKAd = {
+            "id" = "jCHUaKAd";
+            "file" = "affogatocore-26.3.13.jar";
+            "hash" = "sha512-wDy85ercvx3YhrPyXiaiDJnNC4a2u554pue2FjdVHaFn8xtjr7iMa9VonV+INveAjqI23Dt9BuAJKGBHCkIw6w==";
+        };
+        _NMtzyH3v = {
+            "id" = "NMtzyH3v";
+            "file" = "affogatocore-26.3.14.jar";
+            "hash" = "sha512-EaibYzITTexkOdp27LamBGzRNm2WYZkBqf0u2O7Zv6b4u5WCx4h35Jb7puAG6HzHCb6XnpD5uj/n3F2lKePikQ==";
+        };
+        _KaJjr5sm = {
+            "id" = "KaJjr5sm";
+            "file" = "affogatocore-26.3.15.jar";
+            "hash" = "sha512-5udRB4So+61T0T2oGychvTrmJItUa9enPBRp7NU72EjNsRrN2XkF0Y33ph7VZ61AALHh7dpo+5QWV40+c5x0/w==";
+        };
+        _4stEGxjP = {
+            "id" = "4stEGxjP";
+            "file" = "affogatocore-26.3.16.jar";
+            "hash" = "sha512-cadzJzds2Wg2ewuRAMr61ABAQKP3vwjyWW8CS5vitf2XejVqeQbAoW2ybbX/s2Y1Vi4y6bNuZacNd/x9RGo6SQ==";
+        };
+        _mEIK1o0h = {
+            "id" = "mEIK1o0h";
+            "file" = "affogatocore-26.3.17.jar";
+            "hash" = "sha512-jprSfWIjDDe1lDFeC5S64irOlnJJPY1s38dpAzoBOPll/Z6/mCUV7nhcMfBpJLqFoLaK3eYNOEZfx/BtLRdkjg==";
+        };
     in {
         "4s2SCddN" = _4s2SCddN;
         "B9cJfscj" = _B9cJfscj;
@@ -938,13 +968,19 @@ let
         "60yNDQTf" = _60yNDQTf;
         "qZGRM9b8" = _qZGRM9b8;
         "1UaPKHJ0" = _1UaPKHJ0;
+        "RCXuaSai" = _RCXuaSai;
+        "jCHUaKAd" = _jCHUaKAd;
+        "NMtzyH3v" = _NMtzyH3v;
+        "KaJjr5sm" = _KaJjr5sm;
+        "4stEGxjP" = _4stEGxjP;
+        "mEIK1o0h" = _mEIK1o0h;
         "fabric-1.20.1" = _SK18c9Dz;
         "fabric-1.21.1" = _cqHgK0Ag;
         "fabric-1.21.11" = _9k93IlF6;
         "fabric-26.1" = _y4epD65K;
         "fabric-26.1.1" = _y4epD65K;
         "fabric-26.1.2" = _y4epD65K;
-        "fabric-26.3" = _1UaPKHJ0;
+        "fabric-26.3" = _mEIK1o0h;
         "pkg-1.0.0" = _4s2SCddN;
         "pkg-1.0.1" = _B9cJfscj;
         "pkg-1.1.0" = _phXOHI9W;
@@ -1101,7 +1137,13 @@ let
         "pkg-26.3.9" = _60yNDQTf;
         "pkg-26.3.10" = _qZGRM9b8;
         "pkg-26.3.11" = _1UaPKHJ0;
-        "default" = _1UaPKHJ0;
+        "pkg-26.3.12" = _RCXuaSai;
+        "pkg-26.3.13" = _jCHUaKAd;
+        "pkg-26.3.14" = _NMtzyH3v;
+        "pkg-26.3.15" = _KaJjr5sm;
+        "pkg-26.3.16" = _4stEGxjP;
+        "pkg-26.3.17" = _mEIK1o0h;
+        "default" = _mEIK1o0h;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "affogato-core";

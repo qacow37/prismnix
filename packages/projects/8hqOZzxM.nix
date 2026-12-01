@@ -321,6 +321,16 @@ let
             "file" = "berserker_rpg-neoforge-3.2.0+1.21.1.jar";
             "hash" = "sha512-PP7miuFBIeF3Brvq9q+luCeK1NH9imeKQHW7B+nYSq5eZzkLykEOmQMpLeXgZRWb2UGY1UifWlNNItU6p8eaag==";
         };
+        _W5IDK0rr = {
+            "id" = "W5IDK0rr";
+            "file" = "berserker_rpg-neoforge-3.2.1+1.21.1.jar";
+            "hash" = "sha512-XwJBuEGi63mPooC38e3JxbX5LDNztKIrbRiK3Xn84/ycvq3FeCUfj8eJl7VXV1wU+Q3y/TzBWkL+DJmuM9QwqQ==";
+        };
+        _ktypGNup = {
+            "id" = "ktypGNup";
+            "file" = "berserker_rpg-fabric-3.2.1+1.21.1.jar";
+            "hash" = "sha512-w8T2VmBWW1dWeWcuLp02aNEOxNJuKwwOWdolA5QhTFTOgnE6IuwCi+EFOKfmETHTVoGG7ZoEDKT9WArjD1kA6Q==";
+        };
     in {
         "3qLRxhmd" = _3qLRxhmd;
         "jNJA4u0D" = _jNJA4u0D;
@@ -386,10 +396,12 @@ let
         "DeYZTc2f" = _DeYZTc2f;
         "SjMxa30Y" = _SjMxa30Y;
         "val86kc4" = _val86kc4;
+        "W5IDK0rr" = _W5IDK0rr;
+        "ktypGNup" = _ktypGNup;
         "fabric-1.20.1" = _DeYZTc2f;
         "fabric-1.21" = _KUh5rcud;
-        "fabric-1.21.1" = _SjMxa30Y;
-        "neoforge-1.21.1" = _val86kc4;
+        "fabric-1.21.1" = _ktypGNup;
+        "neoforge-1.21.1" = _W5IDK0rr;
         "neoforge-1.20.1" = _KLPh1gAF;
         "forge-1.20.1" = _KLPh1gAF;
         "pkg-1.0.0" = _3qLRxhmd;
@@ -456,7 +468,9 @@ let
         "pkg-3.1.3+1.20.1-fabric" = _DeYZTc2f;
         "pkg-3.2.0+1.21.1-fabric" = _SjMxa30Y;
         "pkg-3.2.0+1.21.1-neoforge" = _val86kc4;
-        "default" = _val86kc4;
+        "pkg-3.2.1+1.21.1-neoforge" = _W5IDK0rr;
+        "pkg-3.2.1+1.21.1-fabric" = _ktypGNup;
+        "default" = _ktypGNup;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "berserker-rpg-class";

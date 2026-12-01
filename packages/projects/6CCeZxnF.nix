@@ -341,6 +341,16 @@ let
             "file" = "hotwire-0.9.6.3-beta+mc26.1-26.3.jar";
             "hash" = "sha512-2QFxUZ0cXwEz5b0SslVxxby81euefTKDF8YZaM0i7cA+tIIduDcLgHMk89RJckIpGY6PALT+eJOl2cjgE5WQtQ==";
         };
+        _pevxtXdJ = {
+            "id" = "pevxtXdJ";
+            "file" = "hotwire-0.9.7-beta+mc1.21.1-1.21.11.jar";
+            "hash" = "sha512-gzNXBg9muJztJ1DBE+a0/s/vxj6q77+X983A/vZRcMEJINe7+sluMmmQ+CzX1FVNYr8fHqI4/QQzHRaiWOjoyw==";
+        };
+        _dzKi0Piv = {
+            "id" = "dzKi0Piv";
+            "file" = "hotwire-0.9.7-beta+mc26.1-26.3.jar";
+            "hash" = "sha512-vjrMzweTso4J6qV9Y6zqO9/rJ/iE+5ljy4q9GXEuT68mUhgwtyFYkoYNvGb+eTV2U8exq1B7nZMlz9A2I7AGGQ==";
+        };
     in {
         "L9LHR2yH" = _L9LHR2yH;
         "AJ8dEP0W" = _AJ8dEP0W;
@@ -410,17 +420,19 @@ let
         "kAQAIHfa" = _kAQAIHfa;
         "gHnWZw01" = _gHnWZw01;
         "6tB7SRLA" = _6tB7SRLA;
-        "fabric-26.2" = _6tB7SRLA;
-        "fabric-26.3" = _6tB7SRLA;
-        "fabric-26.1" = _6tB7SRLA;
-        "fabric-26.1.1" = _6tB7SRLA;
-        "fabric-26.1.2" = _6tB7SRLA;
-        "fabric-1.21.11" = _gHnWZw01;
-        "fabric-1.21.10" = _gHnWZw01;
-        "fabric-1.21.8" = _gHnWZw01;
-        "fabric-1.21.5" = _gHnWZw01;
-        "fabric-1.21.4" = _gHnWZw01;
-        "fabric-1.21.1" = _gHnWZw01;
+        "pevxtXdJ" = _pevxtXdJ;
+        "dzKi0Piv" = _dzKi0Piv;
+        "fabric-26.2" = _dzKi0Piv;
+        "fabric-26.3" = _dzKi0Piv;
+        "fabric-26.1" = _dzKi0Piv;
+        "fabric-26.1.1" = _dzKi0Piv;
+        "fabric-26.1.2" = _dzKi0Piv;
+        "fabric-1.21.11" = _pevxtXdJ;
+        "fabric-1.21.10" = _pevxtXdJ;
+        "fabric-1.21.8" = _pevxtXdJ;
+        "fabric-1.21.5" = _pevxtXdJ;
+        "fabric-1.21.4" = _pevxtXdJ;
+        "fabric-1.21.1" = _pevxtXdJ;
         "fabric-1.21.2" = _JmrLeulW;
         "fabric-1.21.3" = _JmrLeulW;
         "fabric-1.21.6" = _JmrLeulW;
@@ -480,7 +492,9 @@ let
         "pkg-0.9.6.2-beta+mc26.1-26.3" = _kAQAIHfa;
         "pkg-0.9.6.3-beta+mc1.21.1-1.21.11" = _gHnWZw01;
         "pkg-0.9.6.3-beta+mc26.1-26.3" = _6tB7SRLA;
-        "default" = _6tB7SRLA;
+        "pkg-0.9.7-beta+mc1.21.1-1.21.11" = _pevxtXdJ;
+        "pkg-0.9.7-beta+mc26.1-26.3" = _dzKi0Piv;
+        "default" = _dzKi0Piv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "irenehotwire";

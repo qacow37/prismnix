@@ -301,6 +301,11 @@ let
             "file" = "mahoutsukai-1.21.1-v1.36.31.jar";
             "hash" = "sha512-DE87yCPWga2csAiV00jStBQgHE05fKOqZCe0W40rNp4LrowfNUqVQeQgXa21jEkgPTVw4kM9dyw+7xInvIv6Wg==";
         };
+        _fo4JkQFe = {
+            "id" = "fo4JkQFe";
+            "file" = "mahoutsukai-26.1.2-v1.36.37.jar";
+            "hash" = "sha512-q8+3uv+5Er4dai2PfdAfXzLBkE8AmU0RX9brf2WLE1TZjVMNfbo+0B8Zl5WB2p16ntPK7LfB2CRTcze/bsUbFA==";
+        };
     in {
         "wYw40dPb" = _wYw40dPb;
         "VTyEYc8z" = _VTyEYc8z;
@@ -362,6 +367,7 @@ let
         "50K7jcpR" = _50K7jcpR;
         "oefeHh9w" = _oefeHh9w;
         "GrYWbBFj" = _GrYWbBFj;
+        "fo4JkQFe" = _fo4JkQFe;
         "forge-1.18.2" = _W0K3QjOi;
         "forge-1.17.1" = _VTyEYc8z;
         "forge-1.16.5" = _mEPCKMdV;
@@ -377,7 +383,7 @@ let
         "neoforge-1.21" = _nQ1eUjfc;
         "neoforge-1.21.1" = _GrYWbBFj;
         "neoforge-1.20.1" = _iP9fAEwX;
-        "neoforge-26.1.2" = _oefeHh9w;
+        "neoforge-26.1.2" = _fo4JkQFe;
         "pkg-1.18.2-v1.34.14" = _wYw40dPb;
         "pkg-1.17.1-v1.33.3" = _VTyEYc8z;
         "pkg-1.16.5-v1.34.13" = _CLwD3uSD;
@@ -437,7 +443,8 @@ let
         "pkg-1.36.33" = _50K7jcpR;
         "pkg-1.36.36" = _oefeHh9w;
         "pkg-1.36.31" = _GrYWbBFj;
-        "default" = _GrYWbBFj;
+        "pkg-1.36.37" = _fo4JkQFe;
+        "default" = _fo4JkQFe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mahou-tsukai";

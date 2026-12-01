@@ -41,6 +41,26 @@ let
             "file" = "slate-crafting-neoforge-1.21.1-1.2.1.jar";
             "hash" = "sha512-vcBfitXII95UtL6oM1d6CiQCMKPvQOjEl3544/yMUjBPNgZrTCp62/4YAeA4cWRNvuRbGqjYMmmn2ehe5EocQw==";
         };
+        _ihAntxh5 = {
+            "id" = "ihAntxh5";
+            "file" = "slate-quests-neoforge-1.21.1-1.3.0.jar";
+            "hash" = "sha512-0AwtlDq6YLTAy21zi/6lwSVxroFAvPQs8oOFVGWSo+pkPXmOwQ8gqFJUAf2JHW9EnVE6c61v/B54AUUaYbJbDQ==";
+        };
+        _GIWPiTYJ = {
+            "id" = "GIWPiTYJ";
+            "file" = "slate-quests-forge-1.20.1-1.3.0.jar";
+            "hash" = "sha512-/2FMODevTKEOjKbQws3m/go8k2rhuBEuVWRnxtW5nYDQvZjANr2mjKUW/ZoafolagLQcRoqRo/YEyO0IXnU8Jw==";
+        };
+        _kaczfvNE = {
+            "id" = "kaczfvNE";
+            "file" = "slate-quests-fabric-1.21.1-1.3.0.jar";
+            "hash" = "sha512-ff1KMcSI891EG5mTYFXmhy0LzP3vp6qmZ+s/2VVbZidMt9OiqnnOnJd1fSr1/+caiKu8vu3esCR6vEwyUbB4nA==";
+        };
+        _I2847ay1 = {
+            "id" = "I2847ay1";
+            "file" = "slate-quests-fabric-1.20.1-1.3.0.jar";
+            "hash" = "sha512-J0+AqN9zTsCUVW+4uSL3KiHVfxK5uUsw3k7FE6d/SwULW+iCuhvry7Q6j9NlrYjpMfZo4QsObVSQwf/N/6pQ8w==";
+        };
     in {
         "6yZtxmx6" = _6yZtxmx6;
         "PGm1p1Fb" = _PGm1p1Fb;
@@ -50,15 +70,20 @@ let
         "LLmBEzPP" = _LLmBEzPP;
         "jbLveAXe" = _jbLveAXe;
         "JhYn2Sjt" = _JhYn2Sjt;
-        "fabric-1.20.1" = _IrYfCy8v;
-        "fabric-1.21.1" = _LLmBEzPP;
-        "forge-1.20.1" = _jbLveAXe;
-        "neoforge-1.21.1" = _JhYn2Sjt;
+        "ihAntxh5" = _ihAntxh5;
+        "GIWPiTYJ" = _GIWPiTYJ;
+        "kaczfvNE" = _kaczfvNE;
+        "I2847ay1" = _I2847ay1;
+        "fabric-1.20.1" = _I2847ay1;
+        "fabric-1.21.1" = _kaczfvNE;
+        "forge-1.20.1" = _GIWPiTYJ;
+        "neoforge-1.21.1" = _ihAntxh5;
         "pkg-1.1.24+slate.1.1.0" = _PGm1p1Fb;
         "pkg-1.1.24+1.20.1+forge" = _sr9KGnmL;
         "pkg-1.1.24+1.21.1+neoforge" = _f8MjAKGI;
         "pkg-slate.1.2.1" = _JhYn2Sjt;
-        "default" = _JhYn2Sjt;
+        "pkg-1.3.0" = _I2847ay1;
+        "default" = _I2847ay1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "slate-crafting";

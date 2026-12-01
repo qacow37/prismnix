@@ -281,6 +281,11 @@ let
             "file" = "signalindustries-0.31.3.jar";
             "hash" = "sha512-i81YihnL7OlPNOT2XwMDfuswPHDu6o6bMgtucHaAN8151G4TPEs6xnhBVcYmgBfrhpQmzahq0SxoL1LUDzfSTg==";
         };
+        _H8RvSQQj = {
+            "id" = "H8RvSQQj";
+            "file" = "signalindustries-0.31.4.jar";
+            "hash" = "sha512-3521RlJxYcO97jx7RXq5xxTJnywqvviu1s0s9g5XApto+yuPNDdoWNdj5Qpk/9dVrB8BENha8LKmFjmFPmkOjg==";
+        };
     in {
         "QN7DEPtE" = _QN7DEPtE;
         "j3busrHX" = _j3busrHX;
@@ -338,7 +343,8 @@ let
         "VwAefx33" = _VwAefx33;
         "VjOKreab" = _VjOKreab;
         "VF2EHu3e" = _VF2EHu3e;
-        "bta-babric-b1.7.3" = _VF2EHu3e;
+        "H8RvSQQj" = _H8RvSQQj;
+        "bta-babric-b1.7.3" = _H8RvSQQj;
         "pkg-0.3.2" = _QN7DEPtE;
         "pkg-0.4.0" = _j3busrHX;
         "pkg-0.5.0" = _5Au8fcC2;
@@ -395,7 +401,8 @@ let
         "pkg-0.31.1" = _VwAefx33;
         "pkg-0.31.2" = _VjOKreab;
         "pkg-0.31.3" = _VF2EHu3e;
-        "default" = _VF2EHu3e;
+        "pkg-0.31.4" = _H8RvSQQj;
+        "default" = _H8RvSQQj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "signal-industries";

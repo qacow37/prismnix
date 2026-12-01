@@ -131,6 +131,71 @@ let
             "file" = "heartistica-mc26.3-fabric-1.0.1.jar";
             "hash" = "sha512-ka7HncqcAVQbMI0JioX+whToiEkXcjnLEJTTm3BQxUMe3bPTxZCjd4HY0TCCFmb1MJJzU0pL70SbEKPIJvbk9A==";
         };
+        _sDFya6KM = {
+            "id" = "sDFya6KM";
+            "file" = "heartistica-mc1.19.2-fabric-1.0.2.jar";
+            "hash" = "sha512-gDUMe7Wt7tGoU7jcuZPySMv356XWHwyW4phE02EeMrzNV5aYes2fKhFXb8XcLFFIiSa9tkEOFr2XUCRLdOimig==";
+        };
+        _KsPZg47w = {
+            "id" = "KsPZg47w";
+            "file" = "heartistica-mc1.20.1-fabric-1.0.2.jar";
+            "hash" = "sha512-zXu2+2Cj7XF58rojGYMgtjpUSFLYQMx3zZjLRDSjc0U2e9Ye1Hdp+e96nLchhYVlH+fqD9HXOqVjwFhApoiaYw==";
+        };
+        _FdbnmfMB = {
+            "id" = "FdbnmfMB";
+            "file" = "heartistica-mc1.20.6-fabric-1.0.2.jar";
+            "hash" = "sha512-YesUzxyLOGKs/nl8BPYP2g9zYa+x5YpHRgSWV2TA+HF3R/AmAh+yBz0Mvo8b9u6loPKMsmL1OWcDo869wT/TsA==";
+        };
+        _vbR2II6I = {
+            "id" = "vbR2II6I";
+            "file" = "heartistica-mc1.21.1-fabric-1.0.2.jar";
+            "hash" = "sha512-9lltajKHOwqQxlDpp1BGYjE5KmLWm1x96RquN/K5Njkua0dRxKYVgcrGLffi6bcB+eMu245+yEKun51M4nQEIA==";
+        };
+        _BvdnhJGa = {
+            "id" = "BvdnhJGa";
+            "file" = "heartistica-mc1.21.2-1.21.4-fabric-1.0.2.jar";
+            "hash" = "sha512-Wa7i0Gpnuqr3Mz+7hanuIE6NyzxthoBC/JN13fSiD/4SE47ebNMcMuZlSP6xLwfHnIOyGMZxFA0Ag1sR/rMvcA==";
+        };
+        _pTMt8Xay = {
+            "id" = "pTMt8Xay";
+            "file" = "heartistica-mc1.21.5-fabric-1.0.2.jar";
+            "hash" = "sha512-ra2L6oL5mBWyg2y4S9YlhkX/SQ3UA5ziOFfTYyiPvdR4yF78LJlYoEVZ0nIHgZ9GneoFB6EOnT0GzG4DsxCIeg==";
+        };
+        _mSKevQbx = {
+            "id" = "mSKevQbx";
+            "file" = "heartistica-mc1.21.6-fabric-1.0.2.jar";
+            "hash" = "sha512-WV/ROq4lX1LEhOiInzd31XHaAZ0+KtKloLjze9NXxpn17SBj/p+I4ofD07FpcJnY59CPikgZvfwjpOT3omtJhg==";
+        };
+        _DVnXm2aF = {
+            "id" = "DVnXm2aF";
+            "file" = "heartistica-mc1.21.8-fabric-1.0.2.jar";
+            "hash" = "sha512-mOlVrhVhKM8T9f1mHJaYL8kDiYdraAxcQFLIkb602iA5njzFFNhTYPRrFBEhmQqYkynlN/LGU4w268K6qH9KWg==";
+        };
+        _xcxZ1xyK = {
+            "id" = "xcxZ1xyK";
+            "file" = "heartistica-mc1.21.10-fabric-1.0.2.jar";
+            "hash" = "sha512-Po3KlQtoVzsssqKd78oEXYSJCEyfJaKTXZxv4t9+v0cd+On1D3adgo0W+uB1kN/8JRIKIRWxnpVcKK458qvmJw==";
+        };
+        _lX0TEUiP = {
+            "id" = "lX0TEUiP";
+            "file" = "heartistica-mc1.21.11-fabric-1.0.2.jar";
+            "hash" = "sha512-WMHIRJx4Pph842Oxy/K4ZOXUAee/yLs47vn4LAiNTxCPoENGJAFzLyQJd3HlLzsy1t1bg01q5yLnM2Xyu7pjIg==";
+        };
+        _V4iOYjis = {
+            "id" = "V4iOYjis";
+            "file" = "heartistica-mc26.1.2-fabric-1.0.2.jar";
+            "hash" = "sha512-PYwSI8DbEfNud0U8xc3f/u+40w1M/AaJwHPNzpYoE6GpnX5yiyu+nFSDcrvJZaiYk6Pd6RYWxfMZGCbBh30Vdw==";
+        };
+        _HM8IdpGQ = {
+            "id" = "HM8IdpGQ";
+            "file" = "heartistica-mc26.2-fabric-1.0.2.jar";
+            "hash" = "sha512-+lifHagnom2x7iiN0mXmXB7ajloabknnQ2inw+KxQcQd/j8N/FkxygsSf5sxpU1zPxz0NSfdLgYM6JRywnhYbA==";
+        };
+        _maf2kWyW = {
+            "id" = "maf2kWyW";
+            "file" = "heartistica-mc26.3-fabric-1.0.2.jar";
+            "hash" = "sha512-t68nFPY7CJSzcOCW7A0lorPl+hOJzpogAI/FQma+dHCPLm0TJ+toepNBEIsegWUchVmE0zLEBOxbtiGGtyIfDw==";
+        };
     in {
         "ZNAKNm4U" = _ZNAKNm4U;
         "6CgoTXAt" = _6CgoTXAt;
@@ -158,24 +223,38 @@ let
         "S79CVfVl" = _S79CVfVl;
         "4zi8YwEW" = _4zi8YwEW;
         "SpaUmqNp" = _SpaUmqNp;
-        "fabric-1.19.2" = _NHHsTO37;
-        "fabric-1.20.1" = _1VAXN0d9;
-        "fabric-1.20.6" = _IGVkSs0w;
-        "fabric-1.21.1" = _AYw2HHnu;
-        "fabric-1.21.2" = _REVYem38;
-        "fabric-1.21.3" = _REVYem38;
-        "fabric-1.21.4" = _REVYem38;
-        "fabric-1.21.5" = _ELhlCI6Z;
-        "fabric-1.21.6" = _BFenmGaa;
-        "fabric-1.21.8" = _UVnZudZ0;
-        "fabric-1.21.10" = _592LctI4;
-        "fabric-1.21.11" = _7e9UhEl0;
-        "fabric-26.1.2" = _S79CVfVl;
-        "fabric-26.2" = _4zi8YwEW;
-        "fabric-26.3" = _SpaUmqNp;
+        "sDFya6KM" = _sDFya6KM;
+        "KsPZg47w" = _KsPZg47w;
+        "FdbnmfMB" = _FdbnmfMB;
+        "vbR2II6I" = _vbR2II6I;
+        "BvdnhJGa" = _BvdnhJGa;
+        "pTMt8Xay" = _pTMt8Xay;
+        "mSKevQbx" = _mSKevQbx;
+        "DVnXm2aF" = _DVnXm2aF;
+        "xcxZ1xyK" = _xcxZ1xyK;
+        "lX0TEUiP" = _lX0TEUiP;
+        "V4iOYjis" = _V4iOYjis;
+        "HM8IdpGQ" = _HM8IdpGQ;
+        "maf2kWyW" = _maf2kWyW;
+        "fabric-1.19.2" = _sDFya6KM;
+        "fabric-1.20.1" = _KsPZg47w;
+        "fabric-1.20.6" = _FdbnmfMB;
+        "fabric-1.21.1" = _vbR2II6I;
+        "fabric-1.21.2" = _BvdnhJGa;
+        "fabric-1.21.3" = _BvdnhJGa;
+        "fabric-1.21.4" = _BvdnhJGa;
+        "fabric-1.21.5" = _pTMt8Xay;
+        "fabric-1.21.6" = _mSKevQbx;
+        "fabric-1.21.8" = _DVnXm2aF;
+        "fabric-1.21.10" = _xcxZ1xyK;
+        "fabric-1.21.11" = _lX0TEUiP;
+        "fabric-26.1.2" = _V4iOYjis;
+        "fabric-26.2" = _HM8IdpGQ;
+        "fabric-26.3" = _maf2kWyW;
         "pkg-1.0.0" = _bGkGZ2Zg;
         "pkg-1.0.1" = _SpaUmqNp;
-        "default" = _SpaUmqNp;
+        "pkg-1.0.2" = _maf2kWyW;
+        "default" = _maf2kWyW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "heartistica";

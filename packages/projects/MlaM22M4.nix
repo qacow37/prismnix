@@ -196,6 +196,16 @@ let
             "file" = "netherite-plus-mod-3.0.2.jar";
             "hash" = "sha512-KMAulrfW2YpSNtJzSbVDrrZ5w9XXFGh2yXEqzqIuFxJm+AMv1rbBrLApReChYwEmmLCRMkfGvsuKHZGyBI3c4g==";
         };
+        _PCp3w9Jn = {
+            "id" = "PCp3w9Jn";
+            "file" = "netherite-plus-mod-3.0.3.jar";
+            "hash" = "sha512-AEgRvnK8tidNn2nSA7/HnzjnFl9NUZCibq+YvhBNbSSotvWx1hPMmYwVxS4bfosLMAUgxmKQEOz+kfIJxnMBtw==";
+        };
+        _uiqgHCxg = {
+            "id" = "uiqgHCxg";
+            "file" = "netherite-plus-mod-3.0.4.jar";
+            "hash" = "sha512-ZWBDxYS+FxQ/UwMmjDCBfJMz8j/8tW2LnODwFByFPB5wFUzmxbT3c3Hu2XOOta687QIGOQKrPfFBeCOpnDZ4AA==";
+        };
     in {
         "YVrw0jvx" = _YVrw0jvx;
         "vHeYW3aw" = _vHeYW3aw;
@@ -236,18 +246,20 @@ let
         "kfCfbHKy" = _kfCfbHKy;
         "r1ZUtciL" = _r1ZUtciL;
         "m0UhLopd" = _m0UhLopd;
+        "PCp3w9Jn" = _PCp3w9Jn;
+        "uiqgHCxg" = _uiqgHCxg;
         "fabric-1.16.2" = _YVrw0jvx;
         "fabric-1.16.3" = _vHeYW3aw;
         "fabric-1.16.4" = _yMiCdBX2;
         "fabric-1.16.5" = _yMiCdBX2;
-        "fabric-26.3" = _m0UhLopd;
+        "fabric-26.3" = _uiqgHCxg;
         "forge-1.16.4" = _sc16TqKx;
         "forge-1.16.5" = _sc16TqKx;
         "quilt-1.19" = _nkuM1QhC;
         "quilt-1.19.1" = _nkuM1QhC;
         "quilt-1.19.4" = _hUIxw06H;
         "quilt-1.20.1" = _8x3c2cPT;
-        "quilt-26.3" = _m0UhLopd;
+        "quilt-26.3" = _uiqgHCxg;
         "pkg-v1.0.0" = _YVrw0jvx;
         "pkg-1.1.0" = _vHeYW3aw;
         "pkg-1.3.8-1.16.5 - Fabric" = _8asMSQY5;
@@ -287,7 +299,9 @@ let
         "pkg-3.0.0" = _kfCfbHKy;
         "pkg-3.0.1" = _r1ZUtciL;
         "pkg-3.0.2" = _m0UhLopd;
-        "default" = _m0UhLopd;
+        "pkg-3.0.3" = _PCp3w9Jn;
+        "pkg-3.0.4" = _uiqgHCxg;
+        "default" = _uiqgHCxg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "netherite-plus-mod";

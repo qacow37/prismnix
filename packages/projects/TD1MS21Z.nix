@@ -26,19 +26,26 @@ let
             "file" = "astronautics-0.2.2.jar";
             "hash" = "sha512-d7P+rbYT9RbCtk/W2VasdIIShgDjBLKj7S5bcu+lnjYDqBAP3E8GBVnVGui53loBI10MiOMBbwnUPHUNs//t1Q==";
         };
+        _yUKgdR5V = {
+            "id" = "yUKgdR5V";
+            "file" = "astronautics-0.3.jar";
+            "hash" = "sha512-ITLgTQQ2MFXh4jQuNSfawhjp+JsoH9My42xvCG0vaiuAzBUlb/+QE33/UCfxWRZu9Vol6M4jtFJvcEtT9pka6w==";
+        };
     in {
         "MNs2V08r" = _MNs2V08r;
         "8esUcn67" = _8esUcn67;
         "4HW2Mj1G" = _4HW2Mj1G;
         "Pgo2uaky" = _Pgo2uaky;
         "zRMIlGwx" = _zRMIlGwx;
-        "neoforge-1.21.1" = _zRMIlGwx;
+        "yUKgdR5V" = _yUKgdR5V;
+        "neoforge-1.21.1" = _yUKgdR5V;
         "pkg-0.1" = _MNs2V08r;
         "pkg-0.1.1" = _8esUcn67;
         "pkg-0.2" = _4HW2Mj1G;
         "pkg-0.2.1" = _Pgo2uaky;
         "pkg-0.2.2" = _zRMIlGwx;
-        "default" = _zRMIlGwx;
+        "pkg-0.3" = _yUKgdR5V;
+        "default" = _yUKgdR5V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "astronautics";

@@ -71,6 +71,16 @@ let
             "file" = "cobbletwoclient-2.2.33.jar";
             "hash" = "sha512-SH8SAzUq4uuNn1MJiQV3+1yhXWKPPOjd7/dJyV7oOwtgOWFmIWQyTOQzGCq1umbAGRYLVeCP5fcmb7U257W0SQ==";
         };
+        _4Zksk5Df = {
+            "id" = "4Zksk5Df";
+            "file" = "cobbletwoclient-2.2.40.jar";
+            "hash" = "sha512-HVnLH6LkOUJsPuQhwRpHsux9pOvDFJPw2lBYcG9Sducl1rMt2U5Y61CydkHNubLg4puluGrlM6YWwDvUN3T2tQ==";
+        };
+        _um0PhrvI = {
+            "id" = "um0PhrvI";
+            "file" = "cobbletwoclient-2.2.41.jar";
+            "hash" = "sha512-pwuBgQMMi2nOGoq79NSQ/nb2BhQ/C8lshA/beS9BvwTzZ4eRTB8ppTM/BgMNIc4Y6wLLfx6c/KGwW1ZkBibKdA==";
+        };
     in {
         "XOi0Vixp" = _XOi0Vixp;
         "DOEddPtd" = _DOEddPtd;
@@ -86,7 +96,9 @@ let
         "iNVQv9l0" = _iNVQv9l0;
         "98KpANYm" = _98KpANYm;
         "CLHmAXI7" = _CLHmAXI7;
-        "fabric-1.21.1" = _CLHmAXI7;
+        "4Zksk5Df" = _4Zksk5Df;
+        "um0PhrvI" = _um0PhrvI;
+        "fabric-1.21.1" = _um0PhrvI;
         "fabric-1.21.11" = _i1FQ17Dt;
         "fabric-1.21.10" = _i1FQ17Dt;
         "fabric-1.21.9" = _i1FQ17Dt;
@@ -110,7 +122,9 @@ let
         "pkg-2.2.26" = _iNVQv9l0;
         "pkg-2.2.28" = _98KpANYm;
         "pkg-2.2.33" = _CLHmAXI7;
-        "default" = _CLHmAXI7;
+        "pkg-2.2.40" = _4Zksk5Df;
+        "pkg-2.2.41" = _um0PhrvI;
+        "default" = _um0PhrvI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobbletwoclient";

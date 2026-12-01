@@ -156,6 +156,21 @@ let
             "file" = "HypixelSimpleChat-1.11.1.jar";
             "hash" = "sha512-eMZ4LwiXIkzt9unDwySA7sCL5zrU4iJH2FHuWWZ8mHezhDehECTW1m9cSY3h0P9IY+m+bIYCX+SEynGCSDFeIg==";
         };
+        _CSCtTVRC = {
+            "id" = "CSCtTVRC";
+            "file" = "SkyblockSimpleChat-1.13.jar";
+            "hash" = "sha512-9vPsvodKAMlHCjn7zsABLbFkxUqxV3W/NZL1VUvheCLnyHnX0EjtXcSNWK/KtGtIMZNQNZ32Z54Ww4IG8IvXWg==";
+        };
+        _d9BJOD3A = {
+            "id" = "d9BJOD3A";
+            "file" = "SkyblockSimpleChat-1.13-mc26.1.2.jar";
+            "hash" = "sha512-+PhJZCWHBmSJroyk3B6SP8VQqEPHLaDUss9rjmSC/QRFGLEB90TZRGZohqM/w2tKKjaCIh2jkOnBCJfK67lo7Q==";
+        };
+        _d8udZtXU = {
+            "id" = "d8udZtXU";
+            "file" = "SkyblockSimpleChat-1.14.jar";
+            "hash" = "sha512-RFox1q1yQdDuwRLKE9/6DnfvRrtI+WdsJFt7FLu7O/kV5PoSWU/Kyg/qotIXNNlxKH89abkA1Polj0mH7tVtZg==";
+        };
     in {
         "5fiY3VZ2" = _5fiY3VZ2;
         "7a0AOkOs" = _7a0AOkOs;
@@ -188,6 +203,9 @@ let
         "RMh6DlHL" = _RMh6DlHL;
         "Ouhy4BSg" = _Ouhy4BSg;
         "cPSzvcuZ" = _cPSzvcuZ;
+        "CSCtTVRC" = _CSCtTVRC;
+        "d9BJOD3A" = _d9BJOD3A;
+        "d8udZtXU" = _d8udZtXU;
         "fabric-1.21" = _kdI5hA2H;
         "fabric-1.21.1" = _kdI5hA2H;
         "fabric-1.21.2" = _kdI5hA2H;
@@ -202,9 +220,9 @@ let
         "fabric-1.21.11" = _kdI5hA2H;
         "fabric-26.1" = _Ouhy4BSg;
         "fabric-26.1.1" = _Ouhy4BSg;
-        "fabric-26.1.2" = _Ouhy4BSg;
-        "fabric-26.2" = _cPSzvcuZ;
-        "fabric-26.3" = _cPSzvcuZ;
+        "fabric-26.1.2" = _d9BJOD3A;
+        "fabric-26.2" = _d8udZtXU;
+        "fabric-26.3" = _d8udZtXU;
         "pkg-1.1.1" = _5fiY3VZ2;
         "pkg-1.1.2" = _7a0AOkOs;
         "pkg-1.2.1" = _FlnSCKE6;
@@ -235,7 +253,10 @@ let
         "pkg-1.9.9" = _RMh6DlHL;
         "pkg-1.10" = _Ouhy4BSg;
         "pkg-1.11.1" = _cPSzvcuZ;
-        "default" = _cPSzvcuZ;
+        "pkg-1.13" = _CSCtTVRC;
+        "pkg-1.13-26.1.2" = _d9BJOD3A;
+        "pkg-1.14" = _d8udZtXU;
+        "default" = _d8udZtXU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hypixelsimplechat";

@@ -86,6 +86,16 @@ let
             "file" = "the_backwoods-1.8.0-neoforge-26.1.2.jar";
             "hash" = "sha512-zHuA+49mflDnNJRk0BFsrA+3SI6oWbAEHMoApo60Nb2CMzlH/4GQyhF+VWC/jgLtuVwClnxbEUyk5fAZUSisyw==";
         };
+        _EjQDvn7J = {
+            "id" = "EjQDvn7J";
+            "file" = "the_backwoods-1.8.1-neoforge-26.1.2.jar";
+            "hash" = "sha512-QLI8P4pA2ANP0X6tD8EXF69t7HJa5WDe75MeqjGe6tJe/1R9U1o7UKq7CB0ICVURBz/T8W2aVTS8L5meCztX0w==";
+        };
+        _iHCBIAkJ = {
+            "id" = "iHCBIAkJ";
+            "file" = "the_backwoods-1.8.1-neoforge-1.21.1.jar";
+            "hash" = "sha512-fRpJSGvO2zbRbRE4+Mr4zDkbsVaxHANvWMSmH3tZCkb2u2i/CwQVmAYim3MpzPqlwHktV3nwa0KQjM1HuapiEw==";
+        };
     in {
         "WBeWkMnP" = _WBeWkMnP;
         "f0Rqp6pu" = _f0Rqp6pu;
@@ -104,9 +114,11 @@ let
         "fpHqAaAq" = _fpHqAaAq;
         "8Kdhf2cx" = _8Kdhf2cx;
         "tzXYdcda" = _tzXYdcda;
-        "neoforge-1.21.1" = _8Kdhf2cx;
+        "EjQDvn7J" = _EjQDvn7J;
+        "iHCBIAkJ" = _iHCBIAkJ;
+        "neoforge-1.21.1" = _iHCBIAkJ;
         "neoforge-1.21.8" = _EovjYmnA;
-        "neoforge-26.1.2" = _tzXYdcda;
+        "neoforge-26.1.2" = _EjQDvn7J;
         "forge-1.20.1" = _MC4nEJjm;
         "pkg-1.0.0" = _WBeWkMnP;
         "pkg-1.1.0" = _f0Rqp6pu;
@@ -120,7 +132,8 @@ let
         "pkg-1.6.0" = _ta7RWxg4;
         "pkg-1.7.0" = _fpHqAaAq;
         "pkg-1.8.0" = _tzXYdcda;
-        "default" = _tzXYdcda;
+        "pkg-1.8.1" = _iHCBIAkJ;
+        "default" = _iHCBIAkJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "backwoods";

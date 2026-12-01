@@ -111,6 +111,16 @@ let
             "file" = "CosmereHemalurgy-1.21.1-21.1.219-0.8.115.jar";
             "hash" = "sha512-s5cYsKJpIyQFPGML+Rpm2N6h0iKw/wTf2/G5TZyQwBhWY0S36sSvvQSEpQ7Vo2aHdvGKeJYMem/TP5I4ZdVe2g==";
         };
+        _sfIOZTAp = {
+            "id" = "sfIOZTAp";
+            "file" = "CosmereHemalurgy-1.21.1-21.1.219-0.8.116.jar";
+            "hash" = "sha512-SvxHtIDKkvbjdimSWyanlyI7Ug7k2EyQHtGuJDYh+nmW5HHZD99u/OoCcQX6WjVIu+tIUnTIQta27AtwXODf5A==";
+        };
+        _9RFNGJlQ = {
+            "id" = "9RFNGJlQ";
+            "file" = "CosmereHemalurgy-1.21.1-21.1.219-0.8.117.jar";
+            "hash" = "sha512-+PI3d19SeiQ4uYg5QrNxDshoP9kRmKg6kfRdmOcuhngLVuj+9//JW0MfhZdllQPqf/vKK8bZEugXW0XYVfxqlw==";
+        };
     in {
         "gOnAeXwX" = _gOnAeXwX;
         "qa0SGDaL" = _qa0SGDaL;
@@ -134,10 +144,12 @@ let
         "z4kAwuXI" = _z4kAwuXI;
         "pRsZF3Xu" = _pRsZF3Xu;
         "Xw4V8OOw" = _Xw4V8OOw;
+        "sfIOZTAp" = _sfIOZTAp;
+        "9RFNGJlQ" = _9RFNGJlQ;
         "forge-1.19.2" = _4oDRCCrG;
         "forge-1.20.1" = _z4kAwuXI;
         "neoforge-1.20.1" = _z4kAwuXI;
-        "neoforge-1.21.1" = _Xw4V8OOw;
+        "neoforge-1.21.1" = _9RFNGJlQ;
         "pkg-0.5.88" = _gOnAeXwX;
         "pkg-0.5.89" = _qa0SGDaL;
         "pkg-0.5.90" = _Pk1cjBzH;
@@ -160,7 +172,9 @@ let
         "pkg-0.7.113" = _z4kAwuXI;
         "pkg-0.8.114" = _pRsZF3Xu;
         "pkg-0.8.115" = _Xw4V8OOw;
-        "default" = _Xw4V8OOw;
+        "pkg-0.8.116" = _sfIOZTAp;
+        "pkg-0.8.117" = _9RFNGJlQ;
+        "default" = _9RFNGJlQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hemalurgy";

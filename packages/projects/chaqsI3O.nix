@@ -71,6 +71,16 @@ let
             "file" = "potted-farms-1.1.2.jar";
             "hash" = "sha512-eiZjskNTNq8jY/ZdTMSsrQZgznubdaM64v2S0taDy/zba7QZfc1tXfM/3s01bgs1a5hDCMQUXDkAsMpjPQxh/Q==";
         };
+        _kUgPERMp = {
+            "id" = "kUgPERMp";
+            "file" = "Potted Farms (26.3) [1.1.3].zip";
+            "hash" = "sha512-ClUDeIxJxCWd7O4yYcGHBKphusPr5pwuGlb9t4T8ZkccI972esOIrISYerDCEplOZqDygHeVB174XRnXOGAEUw==";
+        };
+        _TwndVTPq = {
+            "id" = "TwndVTPq";
+            "file" = "potted-farms-1.1.3.jar";
+            "hash" = "sha512-KGDHJpmyIP8l99yP9TG7FRHVFo/Ye//USNXbNwISSX/D2Y4KqOJsQm3eg2CNJ/ljzMTGsxK40Qnb6Eyo0VU7cw==";
+        };
     in {
         "jTW4WwUZ" = _jTW4WwUZ;
         "zGCoRGxD" = _zGCoRGxD;
@@ -86,6 +96,8 @@ let
         "qQdIcbA6" = _qQdIcbA6;
         "dQLIT3U8" = _dQLIT3U8;
         "fnswGpgd" = _fnswGpgd;
+        "kUgPERMp" = _kUgPERMp;
+        "TwndVTPq" = _TwndVTPq;
         "datapack-1.21" = _3CfErEBP;
         "datapack-1.21.1" = _3CfErEBP;
         "datapack-1.21.2" = _3dGYWuRo;
@@ -102,6 +114,7 @@ let
         "datapack-26.1.1" = _dQLIT3U8;
         "datapack-26.1.2" = _dQLIT3U8;
         "datapack-26.2" = _dQLIT3U8;
+        "datapack-26.3" = _kUgPERMp;
         "fabric-1.21" = _qD3s0rx1;
         "fabric-1.21.1" = _qD3s0rx1;
         "fabric-1.21.2" = _qQdIcbA6;
@@ -118,6 +131,7 @@ let
         "fabric-26.1.1" = _fnswGpgd;
         "fabric-26.1.2" = _fnswGpgd;
         "fabric-26.2" = _fnswGpgd;
+        "fabric-26.3" = _TwndVTPq;
         "forge-1.21" = _qD3s0rx1;
         "forge-1.21.1" = _qD3s0rx1;
         "forge-1.21.2" = _qQdIcbA6;
@@ -134,6 +148,7 @@ let
         "forge-26.1.1" = _fnswGpgd;
         "forge-26.1.2" = _fnswGpgd;
         "forge-26.2" = _fnswGpgd;
+        "forge-26.3" = _TwndVTPq;
         "neoforge-1.21" = _qD3s0rx1;
         "neoforge-1.21.1" = _qD3s0rx1;
         "neoforge-1.21.2" = _qQdIcbA6;
@@ -150,6 +165,7 @@ let
         "neoforge-26.1.1" = _fnswGpgd;
         "neoforge-26.1.2" = _fnswGpgd;
         "neoforge-26.2" = _fnswGpgd;
+        "neoforge-26.3" = _TwndVTPq;
         "quilt-1.21" = _qD3s0rx1;
         "quilt-1.21.1" = _qD3s0rx1;
         "quilt-1.21.2" = _qQdIcbA6;
@@ -166,6 +182,7 @@ let
         "quilt-26.1.1" = _fnswGpgd;
         "quilt-26.1.2" = _fnswGpgd;
         "quilt-26.2" = _fnswGpgd;
+        "quilt-26.3" = _TwndVTPq;
         "pkg-1.0.0" = _jTW4WwUZ;
         "pkg-1.0.0+mod" = _zGCoRGxD;
         "pkg-1.0.1" = _wO6s20AN;
@@ -178,7 +195,9 @@ let
         "pkg-1.1.1+mod" = _7pbNMw2R;
         "pkg-1.1.2" = _dQLIT3U8;
         "pkg-1.1.2+mod" = _fnswGpgd;
-        "default" = _fnswGpgd;
+        "pkg-1.1.3" = _kUgPERMp;
+        "pkg-1.1.3+mod" = _TwndVTPq;
+        "default" = _TwndVTPq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "potted-farms";

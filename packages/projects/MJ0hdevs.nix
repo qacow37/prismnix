@@ -361,6 +361,21 @@ let
             "file" = "sophisticatedstoragecreateintegration-1.20.1-0.1.27.251.jar";
             "hash" = "sha512-ZC1D3gEn8rs0IIF711M8aPZD7n3ic2zNRq8sbHYEKT+bwuJlGF4hLS6UOa98X+JHKJZ6uYJMoW5YqGw7FsTF5A==";
         };
+        _rxHO5hgu = {
+            "id" = "rxHO5hgu";
+            "file" = "sophisticatedstoragecreateintegration-1.20.1-0.1.28.259.jar";
+            "hash" = "sha512-ZjSYBzB0ninnf+uAPgeEuaG/oHnVO8vj695MDjO4sBzCLzVmmtyeyeZ4MX/0tieB2HUAkJ5duFwXL2xG7PRmvQ==";
+        };
+        _5zj70a5y = {
+            "id" = "5zj70a5y";
+            "file" = "sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar";
+            "hash" = "sha512-LeH5bfj+meZAbl8uvNRvbhpxKNWYkn+CwhbwUcfEGIxVV9LMs1n7nQny+cNP5b8r1GbIqs2WprTvKoqk32zXNQ==";
+        };
+        _sER8pvs8 = {
+            "id" = "sER8pvs8";
+            "file" = "sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar";
+            "hash" = "sha512-CYpXfiR77RjDwKZIFN8ya2DXfNFwbSgZbjVtHiFwmG5IlmWH0XQWSoscJTpXMQ/UyHOiNQ7ZkGEKMg29y+lvkw==";
+        };
     in {
         "1bxTAqWb" = _1bxTAqWb;
         "kwHGIrIM" = _kwHGIrIM;
@@ -434,8 +449,11 @@ let
         "xePmjcI1" = _xePmjcI1;
         "joMt4DLO" = _joMt4DLO;
         "rhWQa2ae" = _rhWQa2ae;
-        "neoforge-1.21.1" = _joMt4DLO;
-        "neoforge-1.20.1" = _rhWQa2ae;
+        "rxHO5hgu" = _rxHO5hgu;
+        "5zj70a5y" = _5zj70a5y;
+        "sER8pvs8" = _sER8pvs8;
+        "neoforge-1.21.1" = _5zj70a5y;
+        "neoforge-1.20.1" = _sER8pvs8;
         "neoforge-1.21.5" = _JP5VZHQf;
         "neoforge-26.1" = _uA4H431O;
         "neoforge-26.1.1" = _uA4H431O;
@@ -445,7 +463,7 @@ let
         "neoforge-1.21.4" = _z5s8yrad;
         "neoforge-26.2" = _PiBH2Lqy;
         "neoforge-1.21.10" = _WdP3wDkw;
-        "forge-1.20.1" = _rhWQa2ae;
+        "forge-1.20.1" = _sER8pvs8;
         "pkg-1.21.1-0.1.0.3" = _1bxTAqWb;
         "pkg-1.21.1-0.1.1.4" = _kwHGIrIM;
         "pkg-1.21.1-0.1.1.5" = _ZD0RTQAJ;
@@ -517,7 +535,10 @@ let
         "pkg-1.21.1-0.1.23.246" = _xePmjcI1;
         "pkg-1.21.1-0.1.24.252" = _joMt4DLO;
         "pkg-1.20.1-0.1.27.251" = _rhWQa2ae;
-        "default" = _rhWQa2ae;
+        "pkg-1.20.1-0.1.28.259" = _rxHO5hgu;
+        "pkg-1.21.1-0.1.25.260" = _5zj70a5y;
+        "pkg-1.20.1-0.1.29.261" = _sER8pvs8;
+        "default" = _sER8pvs8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-storage-create-integration";

@@ -31,6 +31,36 @@ let
             "file" = "cc_compat-2.0.0.jar";
             "hash" = "sha512-OEiWRwH/tLCGLRAmY/Ma/vwysGszK5DVwCtMYfjbDHWq5SmYU00D9WMHf19B83wofZuGuEZ+fu4QJnFDsAcprg==";
         };
+        _4OSIvJLv = {
+            "id" = "4OSIvJLv";
+            "file" = "cc_compat-1.4.0.jar";
+            "hash" = "sha512-RJ3TpaqMqVd5mdkQ/brCJIFg8JydsxwFZLGwJ22DjGX54vCNyGPAbCGFdTAvkQHofQDFRMRqpGG1xGYA2k5NOg==";
+        };
+        _VdgVkS2r = {
+            "id" = "VdgVkS2r";
+            "file" = "cc_compat-2.0.1.jar";
+            "hash" = "sha512-KO7sH2iNyyF0+yD6w0A1SAtUL9ZQK2jvCqsgxtzj/UqKmXK58CpltFXoPagouHV72z6FWb60P01ItvBvZvbMEQ==";
+        };
+        _TzpNg3aL = {
+            "id" = "TzpNg3aL";
+            "file" = "cc_compat-1.4.1.jar";
+            "hash" = "sha512-phkY6uSjtZTP3lU9I0Fsr4hU48ecD0cEYpWRUfAZGWKzj5vIUsCRSSKuD0w4G3cl5OAFVLy87NcUQpTobu4OVg==";
+        };
+        _fZiRZ9Kl = {
+            "id" = "fZiRZ9Kl";
+            "file" = "cc_compat-1.4.1a.jar";
+            "hash" = "sha512-Ypr02DLiMS9oLQVrUGqPISYQU84HsBufXAqURTDAsCd+FjqgenRgxdoH7gC02QWYV2gj7QWjNBRzoZEiil3n+g==";
+        };
+        _lyFf2AUT = {
+            "id" = "lyFf2AUT";
+            "file" = "cc_compat-1.4.2.jar";
+            "hash" = "sha512-GmKosnTcOEQ6jgR4/b/DhfvnhlHv9z5XPeYQHBlH6aRqgYgDw9UnD6APFtIjcsXug6w8yzHNED1kqjCbIlBkKA==";
+        };
+        _gGFi2s3u = {
+            "id" = "gGFi2s3u";
+            "file" = "cc_compat-2.0.2.jar";
+            "hash" = "sha512-HM5+VsHdrHDcqJjkWb5cTjMcFIhse0tYDCYGfwIeo6srGJ3hIb/2Ef9Zldq61gYmpXK1RibR2APx6x82qYI3Ig==";
+        };
     in {
         "dpv4oQzB" = _dpv4oQzB;
         "5UMikTzP" = _5UMikTzP;
@@ -38,15 +68,27 @@ let
         "4mwrtNNh" = _4mwrtNNh;
         "rmzRFzKw" = _rmzRFzKw;
         "1l2vLd4f" = _1l2vLd4f;
-        "forge-1.20.1" = _rmzRFzKw;
-        "neoforge-1.21.1" = _1l2vLd4f;
+        "4OSIvJLv" = _4OSIvJLv;
+        "VdgVkS2r" = _VdgVkS2r;
+        "TzpNg3aL" = _TzpNg3aL;
+        "fZiRZ9Kl" = _fZiRZ9Kl;
+        "lyFf2AUT" = _lyFf2AUT;
+        "gGFi2s3u" = _gGFi2s3u;
+        "forge-1.20.1" = _lyFf2AUT;
+        "neoforge-1.21.1" = _gGFi2s3u;
         "pkg-1.0.0" = _dpv4oQzB;
         "pkg-1.1.0" = _5UMikTzP;
         "pkg-1.2.0" = _PNL2pPxu;
         "pkg-1.2.1" = _4mwrtNNh;
         "pkg-1.3.0" = _rmzRFzKw;
         "pkg-2.0.0" = _1l2vLd4f;
-        "default" = _1l2vLd4f;
+        "pkg-1.4.0" = _4OSIvJLv;
+        "pkg-2.0.1" = _VdgVkS2r;
+        "pkg-1.4.1" = _TzpNg3aL;
+        "pkg-1.4.1a" = _fZiRZ9Kl;
+        "pkg-1.4.2" = _lyFf2AUT;
+        "pkg-2.0.2" = _gGFi2s3u;
+        "default" = _gGFi2s3u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "caverns-chasms-ingot-compat";

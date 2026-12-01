@@ -296,6 +296,171 @@ let
             "file" = "keyboard-wizard-community-edition-neoforge-26.3-1.1.1.jar";
             "hash" = "sha512-aWhID0IB8ZUhhkM8lv0Ar4lPvgQH4eJlwJEVN8OqJek12ZMoFFeMGQ1Qyl1AeFoamZYbBm4hitLDaVDrDsdVzQ==";
         };
+        _P1i0xfHo = {
+            "id" = "P1i0xfHo";
+            "file" = "keyboard-wizard-community-edition-fabric-1.20-1.1.2.jar";
+            "hash" = "sha512-JYTQEwbYdBORBdQzRikhxXMHhHDkzM0U7A80Vr5m7tcySOzNtnz7dCSQs7mICC0AF37JBLmdReW+8JWtkEpxog==";
+        };
+        _lrN4QBxn = {
+            "id" = "lrN4QBxn";
+            "file" = "keyboard-wizard-community-edition-fabric-1.20.1-1.1.2.jar";
+            "hash" = "sha512-qOs7cZKORrkKmaKlqDLai7CfwcHp4b9+ZaixF1tOJ3xsLS/B/fAOzwpq7ZZkK6+rO+lTjswZuUVPPoyLd/Fijg==";
+        };
+        _ZG6PQGs6 = {
+            "id" = "ZG6PQGs6";
+            "file" = "keyboard-wizard-community-edition-fabric-1.20.2-1.1.2.jar";
+            "hash" = "sha512-MZsSM5NNPn2IFm1ba6JKFmX3IFzpQsQaBa7zM1JQjor79naZVVp8kIz1zb4EIHgzXFe+1p/ZQoRsNVXBA6is1A==";
+        };
+        _t6WZgQtL = {
+            "id" = "t6WZgQtL";
+            "file" = "keyboard-wizard-community-edition-fabric-1.20.3-1.1.2.jar";
+            "hash" = "sha512-G4LYbRGk3hyuarVAlYt8JjR5FsQQQ1WA4FOaqW/1biYKeI0uXRO+S4L/aroHJR5Fo8B5nf4w6hX5X9S2r86YDQ==";
+        };
+        _tpGoUhhQ = {
+            "id" = "tpGoUhhQ";
+            "file" = "keyboard-wizard-community-edition-fabric-1.20.4-1.1.2.jar";
+            "hash" = "sha512-xkmrag0fxshIQNXJZdBfxJ1XvL9Zj8ySlrYuecxxxcaiqmP127W5pwVAsT10sNQ5aZD7/kXblvmO3E8UhGwlHw==";
+        };
+        _M0cE9cD4 = {
+            "id" = "M0cE9cD4";
+            "file" = "keyboard-wizard-community-edition-fabric-1.20.5-1.1.2.jar";
+            "hash" = "sha512-wv9wxX7VBPXQfAMOCvYv/ERmvdmktjoGXeQsn18TshvywMYCkW6pAUW1HoO+Ir6FfZ/WZBGJ+vyJZ32UbaPA8g==";
+        };
+        _R63a7LgA = {
+            "id" = "R63a7LgA";
+            "file" = "keyboard-wizard-community-edition-fabric-1.20.6-1.1.2.jar";
+            "hash" = "sha512-Zc0q+EjlBemLIaRF+PLUodkez3e6kHyWuxUo7IlgxLzyljen+CxncpJzHJIWcp2J7UOfu3HP54I0c7E1wJR5SQ==";
+        };
+        _eeycbXhV = {
+            "id" = "eeycbXhV";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21-1.1.2.jar";
+            "hash" = "sha512-s4U/1jR1YWfGrpXzhg13OwgXT2c7ftGkQIwKBSrSrPa4fO/MLdVcVMYSxli66oll4o578g7P7LwocsEYCDvNiw==";
+        };
+        _ULUfGoK4 = {
+            "id" = "ULUfGoK4";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.1-1.1.2.jar";
+            "hash" = "sha512-KxkxoEDVeaVT3EzGFl9+X9DTpHJ9UfYHq3Rk/hOekKjO0T4DDlNWr0wWpdrVWXCGpaJA6ePqlpPUpiLWMfGQ1w==";
+        };
+        _HZl6V7jZ = {
+            "id" = "HZl6V7jZ";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.10-1.1.2.jar";
+            "hash" = "sha512-0ncF9PeRIfsA1czpkMhvyVbZIAXC6GPKum7/24wn0rX8PAbxUk0+hyraNADJtBxx81hRVoauxBvIE3dIK8YfPg==";
+        };
+        _bUuTUnFy = {
+            "id" = "bUuTUnFy";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.11-1.1.2.jar";
+            "hash" = "sha512-E5Eg8ER3Dq78uw7gqEkIy2KSAL0Ym5vZ7dzrx/ewbxKuoqHDgBlpD4jxXx4TMdS7XAebzAfYcjG3VOuZLKOwGQ==";
+        };
+        _tZKOIjgM = {
+            "id" = "tZKOIjgM";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.2-1.1.2.jar";
+            "hash" = "sha512-rxD4TVWK2QfwIOpTuS0mGwqcXOyy2jiGz3z4j9TCXNedCISjeANlyoxykd9f0TKsV7JDdjQKQVZH8JpavXs4mA==";
+        };
+        _9Pumwn5N = {
+            "id" = "9Pumwn5N";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.3-1.1.2.jar";
+            "hash" = "sha512-THHLP5CDX8SFb3Zkb31Vuw6c0jCu6YxP/rY4mSQ5nCqQNpubSFweMqyquD4bK0P6cabuchRfYaDlpOs0Mb8vIw==";
+        };
+        _4eu1KfPQ = {
+            "id" = "4eu1KfPQ";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.4-1.1.2.jar";
+            "hash" = "sha512-7coEEbRd3IjQEof9tw+KQGS2n625hFA3HMOMRHtMs+6jNivqLejGmCru23iwn40333g+kSlCkT4wsBIJkNuQTg==";
+        };
+        _REFnZFc6 = {
+            "id" = "REFnZFc6";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.5-1.1.2.jar";
+            "hash" = "sha512-AYMajZKjbGK5ib1Ng0eflYrDx40Ug2jjXDOqc5ctTT34CcEKfy9aWt7LkAS6g1FxS3HlafxFk5okr6D35XRpiA==";
+        };
+        _3XyL80th = {
+            "id" = "3XyL80th";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.6-1.1.2.jar";
+            "hash" = "sha512-7a11LRwU8vh2pfGz9kDLojShuAJ2/zACXImLb6Ll6DbGnQA6mW7D2lULkjRsBwB18tJKs+xS6mzZidsYz8WldQ==";
+        };
+        _q1AefOMO = {
+            "id" = "q1AefOMO";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.7-1.1.2.jar";
+            "hash" = "sha512-h5e4YjPnh10SnAFXQHYpJYorMuRPPeZ21f2VoY8QH94JQ0dfI9uJ01RJbZWUXJOlROHBLSerJNUCKQCsvTKiMw==";
+        };
+        _9uW08mhg = {
+            "id" = "9uW08mhg";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.8-1.1.2.jar";
+            "hash" = "sha512-2DztjXVOs9slAzi4hpYTfOxpbgaeN/NuvP5jgTRfy9nVn3TlO5g3Bh7DUmwQX16YkmzoDJSQz49YriwwELQ9IA==";
+        };
+        _vOk8DsVv = {
+            "id" = "vOk8DsVv";
+            "file" = "keyboard-wizard-community-edition-fabric-1.21.9-1.1.2.jar";
+            "hash" = "sha512-eswIKWoxQzPNk2u9Ib2XetUxqcgaHz6X+GDtrmd1BoQGuLzUOwaJdLwyOJ+BeDQjN41fJaLMtInUNv6wquJNnA==";
+        };
+        _L4KrJ6hr = {
+            "id" = "L4KrJ6hr";
+            "file" = "keyboard-wizard-community-edition-fabric-26.1-1.1.2.jar";
+            "hash" = "sha512-JCGpsFY5/0yzk5TC291ckK4r0aj2Id8NwumKh9vAgb/0Et3ksLLiYpuT3S9Qk6nHTbTwS3Q2Oh0WyxLqtvyr7Q==";
+        };
+        _CvmDQDLQ = {
+            "id" = "CvmDQDLQ";
+            "file" = "keyboard-wizard-community-edition-fabric-26.1.1-1.1.2.jar";
+            "hash" = "sha512-ja1e7CPZ3zz6zJfNu2WZPwAHB477XgRQv/VZr3z8M5C/msU/Hrhy6zEDebfGbzUfvIT2jVN0N6FG/OSy3/OS9A==";
+        };
+        _kxO06wqy = {
+            "id" = "kxO06wqy";
+            "file" = "keyboard-wizard-community-edition-fabric-26.1.2-1.1.2.jar";
+            "hash" = "sha512-KyPZBcKlXqYzwuKDzNDOl/AOYNy8D5mozHn+caIEaAXlW5EpTn2btaHuBJRZeB0hiwhBukdwUF//+SXJcKHEig==";
+        };
+        _402eVTDX = {
+            "id" = "402eVTDX";
+            "file" = "keyboard-wizard-community-edition-fabric-26.2-1.1.2.jar";
+            "hash" = "sha512-jFWDn9C7xavrIxZPI4zNpaN6oTmCLP4D5RRfKfzvlj6xbM0WdUNCY5NSXuBdmzXfGdpcvQTynWOAYJorvZ4BKw==";
+        };
+        _pkYenjG2 = {
+            "id" = "pkYenjG2";
+            "file" = "keyboard-wizard-community-edition-fabric-26.3-1.1.2.jar";
+            "hash" = "sha512-UVsbfmoAYcPAQgOoe4Uk0eL4cdKUbDy652ETyR0FfhzlqZCCRD6OFZpTm6Uj2lctj/z5oH9Ic5PxUvG7MmaylQ==";
+        };
+        _MdOpvWrk = {
+            "id" = "MdOpvWrk";
+            "file" = "keyboard-wizard-community-edition-forge-1.12.2-1.1.2.jar";
+            "hash" = "sha512-ogl15d29ZlgJDCEm4CiZkQcYBH0TuVkEAvvWqo/2rnmsFNiNijDKXJ6IYr8T3B9qLoIKlPrdPhaXmyezbRZOGQ==";
+        };
+        _KTtKB3tF = {
+            "id" = "KTtKB3tF";
+            "file" = "keyboard-wizard-community-edition-forge-1.16.5-1.1.2.jar";
+            "hash" = "sha512-0liYDb72QyS/VJfV93VWVDiDVEsVReWAyTonEwMqmiX3eTCyPn7Sf5ZNCj6u3T1JfQCimveXEcHTVmlgTbOA8Q==";
+        };
+        _naLQjGJt = {
+            "id" = "naLQjGJt";
+            "file" = "keyboard-wizard-community-edition-forge-1.18.2-1.1.2.jar";
+            "hash" = "sha512-PO6/u1C1i829Nx756qEYWnQqyVLrRZ71QwJXxG3hGjiMgc+Tbl5HOpE5a2vfwtbZKQvw73nN2Ej0+vzg9qOJYA==";
+        };
+        _a0vg5gFv = {
+            "id" = "a0vg5gFv";
+            "file" = "keyboard-wizard-community-edition-forge-1.20.1-1.1.2.jar";
+            "hash" = "sha512-x5JiD3MDcPm9AO3YKh/exMs79AqqbsABmem+p4L/G7kcRg9OU02ekjzvWZ31aUXKLMVFEm+Chhrr/EcU9+dNmg==";
+        };
+        _kmzlgQfb = {
+            "id" = "kmzlgQfb";
+            "file" = "keyboard-wizard-community-edition-neoforge-1.21.1-1.1.2.jar";
+            "hash" = "sha512-5EZasodp6KXj9rfDM1KytmpAcZ7adYP2L19TEG96XypAN774Cj7m84a1z8+Lw5A0BO+d3TYYemxUIQYhFhOhCg==";
+        };
+        _pkrBYWjF = {
+            "id" = "pkrBYWjF";
+            "file" = "keyboard-wizard-community-edition-neoforge-1.21.4-1.1.2.jar";
+            "hash" = "sha512-Lt2Ax3kUaRTgUYBykdh3so0yJ+c4Y1wKXfplrJaT7DeZ27EINpeMHA2ps8ewNgaVG6PDHL4znQ6H1eeNvCpFpg==";
+        };
+        _G32LTL3x = {
+            "id" = "G32LTL3x";
+            "file" = "keyboard-wizard-community-edition-neoforge-26.1.2-1.1.2.jar";
+            "hash" = "sha512-SSIbjkFB59q/eyvuNaHG3jjrEya1TVmDfjdyHZNwxOww/Ci5g3tkev3Kd8IVIHTxqxEx50MI57sqqyw10eiUBg==";
+        };
+        _GIxl3NBU = {
+            "id" = "GIxl3NBU";
+            "file" = "keyboard-wizard-community-edition-neoforge-26.2-1.1.2.jar";
+            "hash" = "sha512-wgvwHiNlorMn+eE6JX9Y1Us38RNrrWsjMlqSbDJCLjfiKzlM8ybJPkc2WhHvof54zUi4iiRoe59BIucPY9Aigg==";
+        };
+        _A7vBa8ES = {
+            "id" = "A7vBa8ES";
+            "file" = "keyboard-wizard-community-edition-neoforge-26.3-1.1.2.jar";
+            "hash" = "sha512-68/JvIhTIdp0rO7p6ijT7d64fPLd+FPPDpJWUSv8FbI62/Sp/EsSKPnlsbK4LMPz8K7AsqjX3K0JOrbWH80AeA==";
+        };
     in {
         "kRUWkZBU" = _kRUWkZBU;
         "YCk2gFVS" = _YCk2gFVS;
@@ -356,50 +521,84 @@ let
         "A5kQKukI" = _A5kQKukI;
         "I2urC3gI" = _I2urC3gI;
         "miGcmvox" = _miGcmvox;
-        "forge-1.20.1" = _r9q5AoGD;
-        "forge-1.18.2" = _UOlKLKgP;
-        "forge-1.16.5" = _wgVX93NE;
-        "forge-1.12.2" = _W5HBw9U1;
-        "neoforge-1.21.1" = _hCynVZd3;
-        "neoforge-26.1.2" = _A5kQKukI;
-        "neoforge-26.2" = _I2urC3gI;
-        "neoforge-26.3" = _miGcmvox;
-        "neoforge-1.21.4" = _tt9QcQr4;
-        "fabric-26.1.2" = _COkahAFf;
-        "fabric-1.20.1" = _1t9LzUS4;
-        "fabric-26.2" = _nwp2FpSR;
-        "fabric-1.21.1" = _lSpAwce3;
+        "P1i0xfHo" = _P1i0xfHo;
+        "lrN4QBxn" = _lrN4QBxn;
+        "ZG6PQGs6" = _ZG6PQGs6;
+        "t6WZgQtL" = _t6WZgQtL;
+        "tpGoUhhQ" = _tpGoUhhQ;
+        "M0cE9cD4" = _M0cE9cD4;
+        "R63a7LgA" = _R63a7LgA;
+        "eeycbXhV" = _eeycbXhV;
+        "ULUfGoK4" = _ULUfGoK4;
+        "HZl6V7jZ" = _HZl6V7jZ;
+        "bUuTUnFy" = _bUuTUnFy;
+        "tZKOIjgM" = _tZKOIjgM;
+        "9Pumwn5N" = _9Pumwn5N;
+        "4eu1KfPQ" = _4eu1KfPQ;
+        "REFnZFc6" = _REFnZFc6;
+        "3XyL80th" = _3XyL80th;
+        "q1AefOMO" = _q1AefOMO;
+        "9uW08mhg" = _9uW08mhg;
+        "vOk8DsVv" = _vOk8DsVv;
+        "L4KrJ6hr" = _L4KrJ6hr;
+        "CvmDQDLQ" = _CvmDQDLQ;
+        "kxO06wqy" = _kxO06wqy;
+        "402eVTDX" = _402eVTDX;
+        "pkYenjG2" = _pkYenjG2;
+        "MdOpvWrk" = _MdOpvWrk;
+        "KTtKB3tF" = _KTtKB3tF;
+        "naLQjGJt" = _naLQjGJt;
+        "a0vg5gFv" = _a0vg5gFv;
+        "kmzlgQfb" = _kmzlgQfb;
+        "pkrBYWjF" = _pkrBYWjF;
+        "G32LTL3x" = _G32LTL3x;
+        "GIxl3NBU" = _GIxl3NBU;
+        "A7vBa8ES" = _A7vBa8ES;
+        "forge-1.20.1" = _a0vg5gFv;
+        "forge-1.18.2" = _naLQjGJt;
+        "forge-1.16.5" = _KTtKB3tF;
+        "forge-1.12.2" = _MdOpvWrk;
+        "neoforge-1.21.1" = _kmzlgQfb;
+        "neoforge-26.1.2" = _G32LTL3x;
+        "neoforge-26.2" = _GIxl3NBU;
+        "neoforge-26.3" = _A7vBa8ES;
+        "neoforge-1.21.4" = _pkrBYWjF;
+        "fabric-26.1.2" = _kxO06wqy;
+        "fabric-1.20.1" = _lrN4QBxn;
+        "fabric-26.2" = _402eVTDX;
+        "fabric-1.21.1" = _ULUfGoK4;
         "fabric-26.3-snapshot-1" = _DDQE28On;
         "fabric-26.3-snapshot-2" = _DDQE28On;
         "fabric-26.3-snapshot-3" = _DDQE28On;
         "fabric-26.3-snapshot-4" = _DDQE28On;
         "fabric-26.3-snapshot-5" = _DDQE28On;
-        "fabric-26.3" = _JtCmmGDP;
-        "fabric-1.20" = _Ac5clyJH;
-        "fabric-1.20.2" = _o8whd7RU;
-        "fabric-1.20.3" = _vQybnb3z;
-        "fabric-1.20.4" = _7FowsE5t;
-        "fabric-1.20.5" = _JDbtRcmj;
-        "fabric-1.20.6" = _yPnJ5TzB;
-        "fabric-1.21" = _vpbdu2RF;
-        "fabric-1.21.10" = _JaJ36bt1;
-        "fabric-1.21.11" = _g5WKh5tL;
-        "fabric-1.21.2" = _3MHaceIM;
-        "fabric-1.21.3" = _zDiaw9xs;
-        "fabric-1.21.4" = _gIlVFuQO;
-        "fabric-1.21.5" = _kwRNFVw0;
-        "fabric-1.21.6" = _u4Turl0g;
-        "fabric-1.21.7" = _VG2mRaXh;
-        "fabric-1.21.8" = _BLXSNOJh;
-        "fabric-1.21.9" = _Rxd46pRS;
-        "fabric-26.1" = _QNg2ksbH;
-        "fabric-26.1.1" = _2kL3nZzW;
+        "fabric-26.3" = _pkYenjG2;
+        "fabric-1.20" = _P1i0xfHo;
+        "fabric-1.20.2" = _ZG6PQGs6;
+        "fabric-1.20.3" = _t6WZgQtL;
+        "fabric-1.20.4" = _tpGoUhhQ;
+        "fabric-1.20.5" = _M0cE9cD4;
+        "fabric-1.20.6" = _R63a7LgA;
+        "fabric-1.21" = _eeycbXhV;
+        "fabric-1.21.10" = _HZl6V7jZ;
+        "fabric-1.21.11" = _bUuTUnFy;
+        "fabric-1.21.2" = _tZKOIjgM;
+        "fabric-1.21.3" = _9Pumwn5N;
+        "fabric-1.21.4" = _4eu1KfPQ;
+        "fabric-1.21.5" = _REFnZFc6;
+        "fabric-1.21.6" = _3XyL80th;
+        "fabric-1.21.7" = _q1AefOMO;
+        "fabric-1.21.8" = _9uW08mhg;
+        "fabric-1.21.9" = _vOk8DsVv;
+        "fabric-26.1" = _L4KrJ6hr;
+        "fabric-26.1.1" = _CvmDQDLQ;
         "pkg-1.0.0" = _nti7tzsH;
         "pkg-1.0.1" = _1q4Ef89s;
         "pkg-1.0.2" = _h3Fu6jBF;
         "pkg-1.1.0" = _5DGIuxw7;
         "pkg-1.1.1" = _miGcmvox;
-        "default" = _miGcmvox;
+        "pkg-1.1.2" = _A7vBa8ES;
+        "default" = _A7vBa8ES;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keyboard-wizard-ce";

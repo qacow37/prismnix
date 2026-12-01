@@ -76,6 +76,11 @@ let
             "file" = "backslots-1.1.5.jar";
             "hash" = "sha512-nfmMOq0DQSgg4s9lNKxHWWaXmDvr8ybc7pAXP3SwqOFdFrSbTpFOcmIVKi0rRX+MSGjf6T8/u40bu5RZQpFAOw==";
         };
+        _VwRlsAiT = {
+            "id" = "VwRlsAiT";
+            "file" = "backslots-1.2.1.jar";
+            "hash" = "sha512-xs5rtwCVoWC+kXcXqKFq/RbwoRTkz9qTvCIyJJZIuGJ6qnuutnA+bAYB2LI+R4ngbEhIHLqyHWS67JHL+Rrlwg==";
+        };
     in {
         "f57iH8dE" = _f57iH8dE;
         "ydinNBCD" = _ydinNBCD;
@@ -92,7 +97,8 @@ let
         "jjtTGexo" = _jjtTGexo;
         "QNgmb4nx" = _QNgmb4nx;
         "lqWtMoaR" = _lqWtMoaR;
-        "neoforge-1.21.1" = _lqWtMoaR;
+        "VwRlsAiT" = _VwRlsAiT;
+        "neoforge-1.21.1" = _VwRlsAiT;
         "pkg-1.0.0" = _f57iH8dE;
         "pkg-1.0.1" = _ydinNBCD;
         "pkg-1.0.2" = _YPK8TlrK;
@@ -108,7 +114,8 @@ let
         "pkg-1.1.3" = _jjtTGexo;
         "pkg-1.1.4" = _QNgmb4nx;
         "pkg-1.1.5" = _lqWtMoaR;
-        "default" = _lqWtMoaR;
+        "pkg-1.2.1" = _VwRlsAiT;
+        "default" = _VwRlsAiT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "back-slots";

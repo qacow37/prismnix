@@ -71,6 +71,41 @@ let
             "file" = "fnaf_universe_fanverse - HALLOWEEN FIX.jar";
             "hash" = "sha512-eCTk+s352XSyjD4INTKrLKC/zBjIS82hpuw+f8blTOk+sww7dLZ5rArMuw7cx+2VC49ftLRNphwuwdcueifH4A==";
         };
+        _MyZVZovn = {
+            "id" = "MyZVZovn";
+            "file" = "fnaf_universe_fanverse-1.16.5 WINTER.jar";
+            "hash" = "sha512-usLAgw/fQUWqL5q1xfV7TSDhp0qzalLvLIcL8VHSQQkKgNFyrqatzw69xG9zEBIPze5nU/H1fN41YZil5tMFtg==";
+        };
+        _KEegV50a = {
+            "id" = "KEegV50a";
+            "file" = "fnaf_universe_fanverse-1.18.2 WINTER.jar";
+            "hash" = "sha512-WO8dTT/BwgnntT/h+qCo21ZmUurx3/OUrgVHkq5+7l8Djkh8kxzaSkKzsYILjROiesfhRf/bVVfISotiLuSi7w==";
+        };
+        _6ChV7Zuu = {
+            "id" = "6ChV7Zuu";
+            "file" = "fnaf_universe_fanverse-1.19.2 WINTER.jar";
+            "hash" = "sha512-Yhux9efbYbShAvpZXz3EI9+eyv2h1dh84PJlK6C+N70FEDXdds5QT3G2eiTSKSRgMQBKCAdTuulf9fMUkAHdbg==";
+        };
+        _Eda4p66l = {
+            "id" = "Eda4p66l";
+            "file" = "fnaf_universe_fanverse-1.19.4 WINTER.jar";
+            "hash" = "sha512-xRuv1LR5Sth2m6ny1517DtFw/1hqTlw5CI8yLEM1NrtDHdPPbDkn0GXsmTmt/VeQkYJ6e/zg45Ga7QTKL84nFw==";
+        };
+        _ZIvNqPZG = {
+            "id" = "ZIvNqPZG";
+            "file" = "fnaf_universe_fanverse-1.20.1 WINTER.jar";
+            "hash" = "sha512-61brRnWfrkyNzqJ7TH/lYU9osISHfzG8Ea7oMN1rzLp7uEbhSqWAFn9XkD2ns7t8ONalV7GaKJopzLpjsZT5rw==";
+        };
+        _puKAgK9Q = {
+            "id" = "puKAgK9Q";
+            "file" = "fnaf_universe_fanverse-1.21.1-neoforge WINTER.jar";
+            "hash" = "sha512-mnzdlO4uHG2Ma+t6jpHJy3C+mG9XJuOlwXc3hOEG/WvnoPwAEiQC9FI7Y6t7shqNudG2AyuYH8lAaBrONIrY7Q==";
+        };
+        _eIa9I60e = {
+            "id" = "eIa9I60e";
+            "file" = "fnaf_universe_fanverse-fabric-1.21.1 WINTER.jar";
+            "hash" = "sha512-TqWhUetSc9bnRJ/vSuk2v3DeeZgkqO5mIURsuZ2q2ysWaW9GK8/2SEkADaYWDvTpQapJWTrxjNDru/vyGG0AVw==";
+        };
     in {
         "XjOqPWma" = _XjOqPWma;
         "eUBCi8LE" = _eUBCi8LE;
@@ -86,12 +121,22 @@ let
         "o0MdarfV" = _o0MdarfV;
         "jxk31gyW" = _jxk31gyW;
         "8JPYqKpi" = _8JPYqKpi;
-        "forge-1.18.2" = _HVcqZeBA;
-        "forge-1.19.2" = _6cSC1PGs;
-        "forge-1.19.4" = _DpUJChi1;
-        "forge-1.20.1" = _8JPYqKpi;
-        "pkg-1.0.0" = _8JPYqKpi;
-        "default" = _8JPYqKpi;
+        "MyZVZovn" = _MyZVZovn;
+        "KEegV50a" = _KEegV50a;
+        "6ChV7Zuu" = _6ChV7Zuu;
+        "Eda4p66l" = _Eda4p66l;
+        "ZIvNqPZG" = _ZIvNqPZG;
+        "puKAgK9Q" = _puKAgK9Q;
+        "eIa9I60e" = _eIa9I60e;
+        "forge-1.18.2" = _KEegV50a;
+        "forge-1.19.2" = _6ChV7Zuu;
+        "forge-1.19.4" = _Eda4p66l;
+        "forge-1.20.1" = _ZIvNqPZG;
+        "forge-1.16.5" = _MyZVZovn;
+        "neoforge-1.21.1" = _puKAgK9Q;
+        "fabric-1.21.1" = _eIa9I60e;
+        "pkg-1.0.0" = _eIa9I60e;
+        "default" = _eIa9I60e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fnafs-universe-fanverse";

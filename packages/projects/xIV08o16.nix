@@ -231,6 +231,11 @@ let
             "file" = "PlayerDataSyncReloaded-Fabric-26.12-Alpha.3.jar";
             "hash" = "sha512-BuNy2JqZdgQaN1nR836ybrbxvJdgPvw5oVLIS+vF2NEWVFet6r0MSo9/M9kwjoMKnOMyKG/fkJa6QWrFqJj6nw==";
         };
+        _nXPmfHfW = {
+            "id" = "nXPmfHfW";
+            "file" = "PlayerDataSyncReloaded-Fabric-26.12-Alpha.4.jar";
+            "hash" = "sha512-hP42+QDW6kBQqjirX5HSnMNput5YOkhIEs+QV3j6DrhG3rqUPg8FXdROCAecOdifp16JHmdAr9GT3R9+fdJc4Q==";
+        };
     in {
         "WVXiTuFe" = _WVXiTuFe;
         "YnsKOSH6" = _YnsKOSH6;
@@ -278,6 +283,7 @@ let
         "bs8t9SXH" = _bs8t9SXH;
         "cdrAYNsI" = _cdrAYNsI;
         "21vyne9s" = _21vyne9s;
+        "nXPmfHfW" = _nXPmfHfW;
         "bukkit-1.20" = _bs8t9SXH;
         "bukkit-1.20.1" = _bs8t9SXH;
         "bukkit-1.20.2" = _bs8t9SXH;
@@ -654,7 +660,7 @@ let
         "folia-26.2" = _c4FBSeeY;
         "folia-26.3" = _c4FBSeeY;
         "fabric-1.20" = _XCyLFlBS;
-        "fabric-1.20.1" = _21vyne9s;
+        "fabric-1.20.1" = _nXPmfHfW;
         "fabric-1.20.2" = _o1HTjPHe;
         "fabric-1.20.3" = _o1HTjPHe;
         "fabric-1.20.4" = _o1HTjPHe;
@@ -664,18 +670,18 @@ let
         "fabric-1.21.1" = _o1HTjPHe;
         "fabric-1.21.2" = _o1HTjPHe;
         "fabric-1.21.3" = _o1HTjPHe;
-        "fabric-1.21.4" = _21vyne9s;
+        "fabric-1.21.4" = _nXPmfHfW;
         "fabric-1.21.5" = _o1HTjPHe;
         "fabric-1.21.6" = _o1HTjPHe;
         "fabric-1.21.7" = _o1HTjPHe;
         "fabric-1.21.8" = _o1HTjPHe;
         "fabric-1.21.9" = _o1HTjPHe;
         "fabric-1.21.10" = _o1HTjPHe;
-        "fabric-1.21.11" = _o1HTjPHe;
-        "fabric-26.1" = _21vyne9s;
-        "fabric-26.1.1" = _21vyne9s;
-        "fabric-26.1.2" = _21vyne9s;
-        "fabric-26.2" = _21vyne9s;
+        "fabric-1.21.11" = _nXPmfHfW;
+        "fabric-26.1" = _nXPmfHfW;
+        "fabric-26.1.1" = _nXPmfHfW;
+        "fabric-26.1.2" = _nXPmfHfW;
+        "fabric-26.2" = _nXPmfHfW;
         "forge-1.20" = _XCyLFlBS;
         "forge-1.20.1" = _XCyLFlBS;
         "forge-1.20.2" = _XCyLFlBS;
@@ -760,7 +766,8 @@ let
         "pkg-26.12-Alpha.1" = _RaX3IK4D;
         "pkg-26.12-Alpha.2" = _o1HTjPHe;
         "pkg-26.12-Alpha.3" = _21vyne9s;
-        "default" = _21vyne9s;
+        "pkg-26.12-Alpha.4" = _nXPmfHfW;
+        "default" = _nXPmfHfW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "playerdatasync";

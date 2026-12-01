@@ -576,6 +576,56 @@ let
             "file" = "chattweaks-1.2.4+26.3.jar";
             "hash" = "sha512-1n0yZKThN18PXcTyWMuAgvTpuILevnQiaZiUhALUs638CHEvCAMMsTqBI8LuKYawAO4+zWty054DlVB62wSbUg==";
         };
+        _Nfd8FDMk = {
+            "id" = "Nfd8FDMk";
+            "file" = "chattweaks-1.2.5+1.8.9.jar";
+            "hash" = "sha512-S+7+9Cv7zyPZyrZWlN3HXMwLFyXgKGTifSY78t87yHdCmCYPLHMBuwR2tcB6qDj+WFLlPZWk/OB8PublWvaUFg==";
+        };
+        _PxtJtuFG = {
+            "id" = "PxtJtuFG";
+            "file" = "chattweaks-1.2.5+1.21.1.jar";
+            "hash" = "sha512-K9noYxIwWeTfTjjGL7iXhbKoeb/JoRSlwoJrcuJS9ahjPRTI7KSG4bYX0wg2xsGy32GYm3NV65tbt15Q6365uA==";
+        };
+        _OOyBNNtO = {
+            "id" = "OOyBNNtO";
+            "file" = "chattweaks-1.2.5+1.21.4.jar";
+            "hash" = "sha512-YcHYP60rFVOh2h/33v+6bknFZp3zKE6fM1Sj+NH01WezmGiGIs7M7gAJzVIAeAdB0RbdRWZAnFDvEixtYscs4Q==";
+        };
+        _nvxGAa4P = {
+            "id" = "nvxGAa4P";
+            "file" = "chattweaks-1.2.5+1.21.5.jar";
+            "hash" = "sha512-6ungrkB8FxJhtfsGyh/F5KIjiHbmHfLXyRl5mZRVmaA+elbAzoWulqK6QkJlgQlXhb1cAifDJ+aA04AU+jm3tQ==";
+        };
+        _EdmkF87T = {
+            "id" = "EdmkF87T";
+            "file" = "chattweaks-1.2.5+1.21.8.jar";
+            "hash" = "sha512-PrjxhVyCQO6kc6l387jywXnc2bO50ful31TbuxtqdsRzkbqouE17egdpBsuOGLYlPRA/lKwmD1qFiG50RHSw9w==";
+        };
+        _l5xdq8oG = {
+            "id" = "l5xdq8oG";
+            "file" = "chattweaks-1.2.5+1.21.10.jar";
+            "hash" = "sha512-Qu9A8xbgn/LpUXlXKCLAOqDQFw9q5A2RAdyu0Qh+CQYmfrXOd4kbn/2gGVkeiifdQ4w8rICqP8OtUeab0Hdp7w==";
+        };
+        _AM54K2mX = {
+            "id" = "AM54K2mX";
+            "file" = "chattweaks-1.2.5+1.21.11.jar";
+            "hash" = "sha512-qokoN49pLpPm89Y/d5DULgqKR8x3NOKke7v5alZJnMrJP3zcSBUMZ1qda5T9K3JB/DT+2gVIcxpmohdoUGY6Tg==";
+        };
+        _AGSbGinM = {
+            "id" = "AGSbGinM";
+            "file" = "chattweaks-1.2.5+26.1.jar";
+            "hash" = "sha512-xc+1LRTIPa8Y/P/8DnkqDzMLr4OgUc1bFScMN4PD2eE4MznsaljyfnBQdm2Emd3fkTzIN9wh48S67KwQrr0StQ==";
+        };
+        _MDmrUugw = {
+            "id" = "MDmrUugw";
+            "file" = "chattweaks-1.2.5+26.2.jar";
+            "hash" = "sha512-rEvs1ouMBPAvaIGLB5YzntVkKVe2febxJAsogUkW+iwC1+8Yoas+wR27i2PlHTdxoQgPI4EXHHGzfr8k0D0i/g==";
+        };
+        _vi3qz5HH = {
+            "id" = "vi3qz5HH";
+            "file" = "chattweaks-1.2.5+26.3.jar";
+            "hash" = "sha512-G9uiKQapBE5JnGL7xXxmmOXgp/Grc+wCU3CSiIHXs+KRbfgxQ5W7NhMJbJ7++GlIXYj2tq+RRLtlG2k30xLDtw==";
+        };
     in {
         "B5MBUjXQ" = _B5MBUjXQ;
         "n5kG8VLG" = _n5kG8VLG;
@@ -692,18 +742,28 @@ let
         "jEYy55CJ" = _jEYy55CJ;
         "K3w2F1N1" = _K3w2F1N1;
         "T88iZvE2" = _T88iZvE2;
-        "fabric-26.1" = _jEYy55CJ;
-        "fabric-26.1.1" = _jEYy55CJ;
-        "fabric-26.1.2" = _jEYy55CJ;
-        "fabric-1.21.1" = _n4WOch6Z;
-        "fabric-1.21.4" = _Htr4RsuY;
-        "fabric-1.21.5" = _kCY2JgYi;
-        "fabric-1.21.8" = _AgBcR6aA;
-        "fabric-1.21.10" = _vTUNsMCa;
-        "fabric-1.21.11" = _360hYztL;
-        "fabric-26.2" = _K3w2F1N1;
-        "fabric-26.3" = _T88iZvE2;
-        "ornithe-1.8.9" = _VauQj0h5;
+        "Nfd8FDMk" = _Nfd8FDMk;
+        "PxtJtuFG" = _PxtJtuFG;
+        "OOyBNNtO" = _OOyBNNtO;
+        "nvxGAa4P" = _nvxGAa4P;
+        "EdmkF87T" = _EdmkF87T;
+        "l5xdq8oG" = _l5xdq8oG;
+        "AM54K2mX" = _AM54K2mX;
+        "AGSbGinM" = _AGSbGinM;
+        "MDmrUugw" = _MDmrUugw;
+        "vi3qz5HH" = _vi3qz5HH;
+        "fabric-26.1" = _AGSbGinM;
+        "fabric-26.1.1" = _AGSbGinM;
+        "fabric-26.1.2" = _AGSbGinM;
+        "fabric-1.21.1" = _PxtJtuFG;
+        "fabric-1.21.4" = _OOyBNNtO;
+        "fabric-1.21.5" = _nvxGAa4P;
+        "fabric-1.21.8" = _EdmkF87T;
+        "fabric-1.21.10" = _l5xdq8oG;
+        "fabric-1.21.11" = _AM54K2mX;
+        "fabric-26.2" = _MDmrUugw;
+        "fabric-26.3" = _vi3qz5HH;
+        "ornithe-1.8.9" = _Nfd8FDMk;
         "pkg-v1.0.0-alpha.1" = _B5MBUjXQ;
         "pkg-1.0.0+1.21.1" = _n5kG8VLG;
         "pkg-1.0.0+1.21.4" = _9CXKNxv4;
@@ -745,7 +805,8 @@ let
         "pkg-v1.2.2" = _uV8mdzas;
         "pkg-v1.2.3" = _wDGjg6w9;
         "pkg-v1.2.4" = _T88iZvE2;
-        "default" = _T88iZvE2;
+        "pkg-v1.2.5" = _vi3qz5HH;
+        "default" = _vi3qz5HH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chattweaks";

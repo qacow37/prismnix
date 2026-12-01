@@ -66,6 +66,11 @@ let
             "file" = "better_end_sky-0.3.1+26.3.jar";
             "hash" = "sha512-qvUlpIZIXTHKhVEBDg59MeHGHhcaLJ01PepQGZ01fmJFihhRL0ooWji7Vc4YDql32tPWbVpLSKFTsenkqEvMSA==";
         };
+        _Ap05DMcf = {
+            "id" = "Ap05DMcf";
+            "file" = "better_end_sky-0.3.2+26.3.jar";
+            "hash" = "sha512-0LXICqw6aREwUYCDplFU6MsmUQHQsbegVXkPtwY3ckoUqGJbrOMH1yWbSo1CvayknRk/sMQOTs/MHKkBPyettg==";
+        };
     in {
         "OjE8vpNz" = _OjE8vpNz;
         "kQHj7yT2" = _kQHj7yT2;
@@ -80,6 +85,7 @@ let
         "O1CbhMWd" = _O1CbhMWd;
         "prsuniV7" = _prsuniV7;
         "bX8vnkfe" = _bX8vnkfe;
+        "Ap05DMcf" = _Ap05DMcf;
         "fabric-1.19" = _dabcJfJV;
         "fabric-1.18.2" = _kQHj7yT2;
         "fabric-1.19.1" = _dabcJfJV;
@@ -102,7 +108,7 @@ let
         "fabric-26.1.1" = _O1CbhMWd;
         "fabric-26.1.2" = _O1CbhMWd;
         "fabric-26.2" = _prsuniV7;
-        "fabric-26.3" = _bX8vnkfe;
+        "fabric-26.3" = _Ap05DMcf;
         "quilt-1.19" = _dabcJfJV;
         "quilt-1.18.2" = _kQHj7yT2;
         "quilt-1.19.1" = _dabcJfJV;
@@ -115,7 +121,7 @@ let
         "quilt-1.20.3" = _7Hl03yPV;
         "quilt-1.20.4" = _7Hl03yPV;
         "neoforge-26.2" = _prsuniV7;
-        "neoforge-26.3" = _bX8vnkfe;
+        "neoforge-26.3" = _Ap05DMcf;
         "pkg-0.1.0" = _OjE8vpNz;
         "pkg-0.0.1" = _kQHj7yT2;
         "pkg-0.1.1" = _dabcJfJV;
@@ -129,7 +135,8 @@ let
         "pkg-0.3.0+26.1" = _O1CbhMWd;
         "pkg-0.3.1+26.2" = _prsuniV7;
         "pkg-0.3.1+26.3" = _bX8vnkfe;
-        "default" = _bX8vnkfe;
+        "pkg-0.3.2+26.3" = _Ap05DMcf;
+        "default" = _Ap05DMcf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-end-sky";

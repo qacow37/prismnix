@@ -341,6 +341,21 @@ let
             "file" = "Skysoft-0.1.32-mc26.3.jar";
             "hash" = "sha512-3koVyMwILjGz8nMEXDsl+LMZTQL5jDKQnRhbmyIHQ7PJlfHU7wyggVkcCflgS1ky4TpapC4OgEPNuTCobhdJFg==";
         };
+        _xWcmzK2F = {
+            "id" = "xWcmzK2F";
+            "file" = "Skysoft-0.1.33-mc26.1.jar";
+            "hash" = "sha512-vHiGqWmXFJzw2U2sDCPD7xiO+jFb4mConXp2K11LkNrpgPgDsoNrHh91pgF7VCFbsFcTRZFpy/a6CZ8kTPocYA==";
+        };
+        _KximIepD = {
+            "id" = "KximIepD";
+            "file" = "Skysoft-0.1.33-mc26.2.jar";
+            "hash" = "sha512-zmzsir3vPjXvStfq4i/BvQURPEhuRFYzx/fRqPHW63X+0ohuSzjaNNgkCtgLvk8Z6ZK45+c9DVZhyysfvPR5sw==";
+        };
+        _9SGu3krk = {
+            "id" = "9SGu3krk";
+            "file" = "Skysoft-0.1.33-mc26.3.jar";
+            "hash" = "sha512-IH75uq+6TnuV7ZDmptTaVX6LWY8iQBEIIXA2FGIBgXXanJeDKZYQ6eM3xi/NCFYFnyBI0CxgBz/ORT6c4PFrKg==";
+        };
     in {
         "8fTqahgC" = _8fTqahgC;
         "WnZNYpKT" = _WnZNYpKT;
@@ -410,11 +425,14 @@ let
         "LgtzMzSV" = _LgtzMzSV;
         "myfVDhgY" = _myfVDhgY;
         "7lhxM0jp" = _7lhxM0jp;
-        "fabric-26.1" = _LgtzMzSV;
-        "fabric-26.1.1" = _LgtzMzSV;
-        "fabric-26.1.2" = _LgtzMzSV;
-        "fabric-26.2" = _myfVDhgY;
-        "fabric-26.3" = _7lhxM0jp;
+        "xWcmzK2F" = _xWcmzK2F;
+        "KximIepD" = _KximIepD;
+        "9SGu3krk" = _9SGu3krk;
+        "fabric-26.1" = _xWcmzK2F;
+        "fabric-26.1.1" = _xWcmzK2F;
+        "fabric-26.1.2" = _xWcmzK2F;
+        "fabric-26.2" = _KximIepD;
+        "fabric-26.3" = _9SGu3krk;
         "pkg-0.1.0" = _WnZNYpKT;
         "pkg-0.1.1" = _tKNpKqpA;
         "pkg-0.1.2" = _RjXNLDZJ;
@@ -448,7 +466,8 @@ let
         "pkg-0.1.30" = _Wp8TuLsW;
         "pkg-0.1.31" = _KrfXUNTt;
         "pkg-0.1.32" = _7lhxM0jp;
-        "default" = _7lhxM0jp;
+        "pkg-0.1.33" = _9SGu3krk;
+        "default" = _9SGu3krk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skysoft";

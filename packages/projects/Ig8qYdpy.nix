@@ -71,6 +71,51 @@ let
             "file" = "KuvaLich-forge-1.20.1-2.8.2.jar";
             "hash" = "sha512-6AAnQTgHy5fNGUiWDa1KLcUNuH6rRf1FRi6A9UBPp+Ptj4C9nYJvvGW5CEW15/QsU7h2aOiGh3A8r1v18OlVTw==";
         };
+        _gVa88p4G = {
+            "id" = "gVa88p4G";
+            "file" = "KuvaLich-1.12.2-2.9.0.jar";
+            "hash" = "sha512-srBJbPntHi8loBTQDE6Qki2fKaYMDFX1/OV1n8r+S5EP8fq3j9Q3r3etVb86cA7PJ9Npb/Lx5ZH4RSo7itwj9Q==";
+        };
+        _Bpdx8LiF = {
+            "id" = "Bpdx8LiF";
+            "file" = "KuvaLich-fabric-1.20.1-2.9.0.jar";
+            "hash" = "sha512-o8vPAeSKTKH1uHHWxK0AKKB5+a90BTfd/mvrW1VVCylsb+JVmSNk9CBs7Bkt9ldKpj4ih2D434r3fF0Oy57BDQ==";
+        };
+        _Di8dacu0 = {
+            "id" = "Di8dacu0";
+            "file" = "KuvaLich-forge-1.20.1-2.9.0.jar";
+            "hash" = "sha512-S1Is93sr+prAwW20+OpBY+oF9wZ7FUIlqo0lJaQmTjXcUIH6s6pqt9PV8z8g/QSoal2CkHlfIjPBvJOcXosYvQ==";
+        };
+        _EZWzD2D1 = {
+            "id" = "EZWzD2D1";
+            "file" = "KuvaLich-fabric-1.21.1-2.9.0.jar";
+            "hash" = "sha512-fr5kc1p5v0XxcgVGBEm/HZHgi6Z7tqqFMBNZnVJ+6LSqzJgVkf5xvo7hR3kwBfyCMYFGVzobsTOCta4+etWPRg==";
+        };
+        _jbCpXQk3 = {
+            "id" = "jbCpXQk3";
+            "file" = "KuvaLich-neoforge-1.21.1-2.9.0.jar";
+            "hash" = "sha512-IcUQIwIyKHB/jnI+wiWbuukHvxzuwcxGoJEqIsMJorkB6IQtKzQQsaeI2ePspAa4jp9w0E+ErItTgUKkqt7Tnw==";
+        };
+        _noW3jT6E = {
+            "id" = "noW3jT6E";
+            "file" = "KuvaLich-neoforge-1.21.1-2.9.1.jar";
+            "hash" = "sha512-5RTTErXuUIF0utSOw4FahgQpYtuB2cFD7qjql+XRqWia654N9wJIzEF67u44nujEzXcMn7TpLk6HBMv0adWybA==";
+        };
+        _2MlVlsaG = {
+            "id" = "2MlVlsaG";
+            "file" = "KuvaLich-fabric-1.21.1-2.9.1.jar";
+            "hash" = "sha512-ZCC9qKGXWYRke1E6tei70E6qP+ptJNjSwkaYSui1IJfLp86F9I1e5A5Ke8VovNB0uH+vSE0J4GaIhMXV/b0eDg==";
+        };
+        _J2DA0res = {
+            "id" = "J2DA0res";
+            "file" = "KuvaLich-forge-1.20.1-2.9.1.jar";
+            "hash" = "sha512-gOLU94gwbFEB8piwiBaKMGc/HNPv4rcmZNdkCSeiKt6RNceRS4FU6dewZNXrzpFDP8rBgHQAqoy9DdBjay9rQA==";
+        };
+        _kzyJTKi1 = {
+            "id" = "kzyJTKi1";
+            "file" = "KuvaLich-fabric-1.20.1-2.9.1.jar";
+            "hash" = "sha512-fSJrKouEIt2t9uY6RS8nOOXOHh7dhnUWF3+aXtz3c3Dcj9W2Jw03oPe8A3fHxIQ4QHvq+GzCOocb9d54LNwVEw==";
+        };
     in {
         "p35pAe67" = _p35pAe67;
         "UVT4xnOg" = _UVT4xnOg;
@@ -86,8 +131,20 @@ let
         "VCnM1awV" = _VCnM1awV;
         "zPJ7umCu" = _zPJ7umCu;
         "6qRX94ph" = _6qRX94ph;
-        "forge-1.20.1" = _6qRX94ph;
-        "forge-1.12.2" = _UVT4xnOg;
+        "gVa88p4G" = _gVa88p4G;
+        "Bpdx8LiF" = _Bpdx8LiF;
+        "Di8dacu0" = _Di8dacu0;
+        "EZWzD2D1" = _EZWzD2D1;
+        "jbCpXQk3" = _jbCpXQk3;
+        "noW3jT6E" = _noW3jT6E;
+        "2MlVlsaG" = _2MlVlsaG;
+        "J2DA0res" = _J2DA0res;
+        "kzyJTKi1" = _kzyJTKi1;
+        "forge-1.20.1" = _J2DA0res;
+        "forge-1.12.2" = _gVa88p4G;
+        "fabric-1.20.1" = _kzyJTKi1;
+        "fabric-1.21.1" = _2MlVlsaG;
+        "neoforge-1.21.1" = _noW3jT6E;
         "pkg-2.0.0" = _UVT4xnOg;
         "pkg-2.1.0" = _tcYfvwla;
         "pkg-2.1.1" = _UItB5Yqv;
@@ -101,7 +158,9 @@ let
         "pkg-2.8.0" = _VCnM1awV;
         "pkg-2.8.1" = _zPJ7umCu;
         "pkg-2.8.2" = _6qRX94ph;
-        "default" = _6qRX94ph;
+        "pkg-2.9.0" = _jbCpXQk3;
+        "pkg-2.9.1" = _kzyJTKi1;
+        "default" = _kzyJTKi1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kuvalich";

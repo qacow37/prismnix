@@ -476,6 +476,11 @@ let
             "file" = "ZombifiedPlayer-2.0.1-NeoForge-mc1.21.1.jar";
             "hash" = "sha512-0modA3ykOqk07mOqUhxr5O+M4DbyOJjxdYB75GRziyxU56NXjG6jWMlDwqr2iS8lAuk6V6QjJ0j5y/rAQf2yjg==";
         };
+        _fSLNyO4G = {
+            "id" = "fSLNyO4G";
+            "file" = "ZombifiedPlayer-2.0.1-Forge-mc1.19.2.jar";
+            "hash" = "sha512-kizNjgYx2EH9u1nQHteU1GweuO33IXWePc2JduOPCOMZiIlLIIHgBtvg2jiVWOj5j1SBqwr46dDGCuxM4Dk69w==";
+        };
     in {
         "dk55DMgF" = _dk55DMgF;
         "maYQUijY" = _maYQUijY;
@@ -572,6 +577,7 @@ let
         "lUpffS0S" = _lUpffS0S;
         "oqAcYUKf" = _oqAcYUKf;
         "s6zrMsmT" = _s6zrMsmT;
+        "fSLNyO4G" = _fSLNyO4G;
         "fabric-1.21" = _oqAcYUKf;
         "fabric-1.21.1" = _oqAcYUKf;
         "fabric-1.20" = _2nWXD5V7;
@@ -592,7 +598,7 @@ let
         "fabric-26.2" = _eu68XI1l;
         "fabric-26.3" = _ABRjWQd4;
         "forge-1.20.1" = _eeYrGTmt;
-        "forge-1.19.2" = _Txh5rIQc;
+        "forge-1.19.2" = _fSLNyO4G;
         "neoforge-1.21" = _s6zrMsmT;
         "neoforge-1.21.1" = _s6zrMsmT;
         "neoforge-1.21.3" = _TfR4NWtv;
@@ -704,7 +710,8 @@ let
         "pkg-2.0.0-Fabric-mc26.1" = _lUpffS0S;
         "pkg-2.0.1-Fabric-mc1.21.1" = _oqAcYUKf;
         "pkg-2.0.1-NeoForge-mc1.21.1" = _s6zrMsmT;
-        "default" = _s6zrMsmT;
+        "pkg-2.0.1-Forge-mc1.19.2" = _fSLNyO4G;
+        "default" = _fSLNyO4G;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombified-player";

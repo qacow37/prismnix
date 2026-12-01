@@ -761,6 +761,86 @@ let
             "file" = "rftoolsdim-1.21-12.0.4.jar";
             "hash" = "sha512-BgV38dfEhfEsYdw17C3qaG6FXZLAYRT0xQbjT9sDme8s1uf3t+kumgmGL7kDXPjQjxM47IfBFkoAGFX0a94lDg==";
         };
+        _LMgNoxZo = {
+            "id" = "LMgNoxZo";
+            "file" = "rftoolsdim-1.20-11.1.0.jar";
+            "hash" = "sha512-prU2QcxY/x4eqChuCxkST8pyLVXw3b50YbiuaoPbn5Ck0BmREK9yqPGw2ZZlxuvheTDigsl8JtRYy3AyGl7E9g==";
+        };
+        _2EaC35Uq = {
+            "id" = "2EaC35Uq";
+            "file" = "rftoolsdim-1.21-12.1.0.jar";
+            "hash" = "sha512-UteBgw+T85G/a6o8mvUeaDdBh5mjJyH7nYpNiq58dQMBGRc8J48ob0NAOuVvC8XVhCpo2fS8W4MHKHDEaWRBfg==";
+        };
+        _RJ58LOHu = {
+            "id" = "RJ58LOHu";
+            "file" = "rftoolsdim-26.1.2-13.0.0.jar";
+            "hash" = "sha512-Ixs/mxHJgpJ/mac3p/gWwmhmvBkib/X6cVp7JKJwyXqsLfdqR42JJLKNpnrq/oEzzpuhldSlEiGiKhtu0p+SBQ==";
+        };
+        _IHLb7Lta = {
+            "id" = "IHLb7Lta";
+            "file" = "rftoolsdim-fabric-26.1.2-13.0.0-fabric.jar";
+            "hash" = "sha512-fwH8iPdNSZ0UTB5BdVH1+EeogS6djGx2iFPyiJ/CmcIegPRQSDEp1VFAZs/XYlx0xCQtLJGWfE7Gma5ixvELGw==";
+        };
+        _D4vkMng3 = {
+            "id" = "D4vkMng3";
+            "file" = "rftoolsdim-26.2-14.0.0.jar";
+            "hash" = "sha512-ivtz+K2Fvrs+cs8unccR8/5kxrW1PPk8ms+BpQ6koEzOTjRDl1xPDCso6z8GJkA4nNK26eyEkbum+PIOST31RA==";
+        };
+        _HCejjio4 = {
+            "id" = "HCejjio4";
+            "file" = "rftoolsdim-fabric-26.2-14.0.0-fabric.jar";
+            "hash" = "sha512-i8SBNMW1LAz7UEfv2ItQfdyvrffxr1QXB0wY02JfU7ez4LhIZwJZEjL5ZW8DNZrylJxWJFtO7rKfyYDhid6yUw==";
+        };
+        _8FjNNwMs = {
+            "id" = "8FjNNwMs";
+            "file" = "rftoolsdim-26.3-15.0.0.jar";
+            "hash" = "sha512-9nbFULZ/pfeQJL2583977I7LSnXqxoOliPAST2+1E2Ez/reVifM+w74rEkMb4lfPZklr/OAyF5Xxteh+hNAgJQ==";
+        };
+        _OkH6FyNb = {
+            "id" = "OkH6FyNb";
+            "file" = "rftoolsdim-fabric-26.3-15.0.0-fabric.jar";
+            "hash" = "sha512-zcFUNzVJo2gR3F5pmTLGZrl7rNGKgbTiSbP3h7Li9J+b1yOyWmC93GTENPPpD1VVXwpqZey3eMoVzo3KSpFnuQ==";
+        };
+        _awvK64d7 = {
+            "id" = "awvK64d7";
+            "file" = "rftoolsdim-1.20-11.1.1.jar";
+            "hash" = "sha512-EryX1oM9lyAGnAgXVPOUT7Uyv68Ld/JqdCRA0WmnEGjtJkBfaLedXysTTkQUKeOHIK6gng3Ze+aGwQ7OYVy2Ng==";
+        };
+        _hVNwerEK = {
+            "id" = "hVNwerEK";
+            "file" = "rftoolsdim-1.21-12.1.1.jar";
+            "hash" = "sha512-6Mz/50dOdZfVzZYSF74PhI1lDqRojrQS0MmjPlf/+KKwx4FUWkuj2mxW/kwimYjJe5cTMSBCdaAJ6CsxlmwJKg==";
+        };
+        _RjaRcecS = {
+            "id" = "RjaRcecS";
+            "file" = "rftoolsdim-26.1.2-13.0.1.jar";
+            "hash" = "sha512-0nYFF+80kE+1H9+GPnC/1yygfa3oPNUCnWYHxTrCB3IX97HbVEZ8uqkqU33oxSdm3jF+u7rgdSGkZcT5CIUixg==";
+        };
+        _4u4gzZyO = {
+            "id" = "4u4gzZyO";
+            "file" = "rftoolsdim-fabric-26.1.2-13.0.1-fabric.jar";
+            "hash" = "sha512-hephpqsOrzros5lnv+0wq9prrPlZI8M27s76qHKuc1kFQeiCBf+c8GtEiO7XEXMeW8gPVR8Oq5yXbQFlyuxo9Q==";
+        };
+        _ZtSM1fMr = {
+            "id" = "ZtSM1fMr";
+            "file" = "rftoolsdim-26.2-14.0.1.jar";
+            "hash" = "sha512-lMvMMAikjU8yMk9Cw5UiYl0l+SF1Fz+FJCX7y1ypigCAvVwIm/46v7Ae9STqWs6emclWokNBEH4Lfcv3pU0N5Q==";
+        };
+        _IL2SakUG = {
+            "id" = "IL2SakUG";
+            "file" = "rftoolsdim-fabric-26.2-14.0.1-fabric.jar";
+            "hash" = "sha512-CzIOnFnyu1ujgX3acoC03khShwzeqfLYHjNu3TTvtbwXIBVb7e+1G9WF9hR8VznMQMBhKxRyH8BlUFRyAIExzw==";
+        };
+        _8CzTSyt5 = {
+            "id" = "8CzTSyt5";
+            "file" = "rftoolsdim-26.3-15.0.1.jar";
+            "hash" = "sha512-YDvASFLY9ByA9PzVAQG1BjWmupIHLNeYVJ9+tNzsKiqKGRs+rSfsRnFzCyZMphGnFeXSVfnoY9SAsRX0rK1slw==";
+        };
+        _Rgj8EAO1 = {
+            "id" = "Rgj8EAO1";
+            "file" = "rftoolsdim-fabric-26.3-15.0.1-fabric.jar";
+            "hash" = "sha512-T/2jOljA89vcnLujDAb/8YYJiyBtneUUe9P4S+U7V8L9iaqHugrXZBsCYRbSHT55Oyo2dWFQWxUuGqIk7FOWDA==";
+        };
     in {
         "OWChLWQZ" = _OWChLWQZ;
         "Zv4i0o7h" = _Zv4i0o7h;
@@ -914,6 +994,22 @@ let
         "6FkzLPvJ" = _6FkzLPvJ;
         "dv3MV75w" = _dv3MV75w;
         "40u98jc1" = _40u98jc1;
+        "LMgNoxZo" = _LMgNoxZo;
+        "2EaC35Uq" = _2EaC35Uq;
+        "RJ58LOHu" = _RJ58LOHu;
+        "IHLb7Lta" = _IHLb7Lta;
+        "D4vkMng3" = _D4vkMng3;
+        "HCejjio4" = _HCejjio4;
+        "8FjNNwMs" = _8FjNNwMs;
+        "OkH6FyNb" = _OkH6FyNb;
+        "awvK64d7" = _awvK64d7;
+        "hVNwerEK" = _hVNwerEK;
+        "RjaRcecS" = _RjaRcecS;
+        "4u4gzZyO" = _4u4gzZyO;
+        "ZtSM1fMr" = _ZtSM1fMr;
+        "IL2SakUG" = _IL2SakUG;
+        "8CzTSyt5" = _8CzTSyt5;
+        "Rgj8EAO1" = _Rgj8EAO1;
         "forge-1.8.9" = _QlPCFHjP;
         "forge-1.9" = _XvneCeI2;
         "forge-1.9.4" = _2uHmWGXU;
@@ -931,8 +1027,14 @@ let
         "forge-1.19.2" = _qhBZfxT2;
         "forge-1.19.3" = _cQi9SnrN;
         "forge-1.19.4" = _sFln5pzA;
-        "forge-1.20.1" = _dv3MV75w;
-        "neoforge-1.21.1" = _40u98jc1;
+        "forge-1.20.1" = _awvK64d7;
+        "neoforge-1.21.1" = _hVNwerEK;
+        "neoforge-26.1.2" = _RjaRcecS;
+        "neoforge-26.2" = _ZtSM1fMr;
+        "neoforge-26.3" = _8CzTSyt5;
+        "fabric-26.1.2" = _4u4gzZyO;
+        "fabric-26.2" = _IL2SakUG;
+        "fabric-26.3" = _Rgj8EAO1;
         "pkg-1.8.9-4.20beta11" = _OWChLWQZ;
         "pkg-1.8.9-4.20beta12" = _Zv4i0o7h;
         "pkg-1.8.9-4.20beta13" = _457ntuoM;
@@ -1085,7 +1187,23 @@ let
         "pkg-1.21-12.0.3" = _6FkzLPvJ;
         "pkg-1.20-11.0.11" = _dv3MV75w;
         "pkg-1.21-12.0.4" = _40u98jc1;
-        "default" = _40u98jc1;
+        "pkg-1.20-11.1.0" = _LMgNoxZo;
+        "pkg-1.21-12.1.0" = _2EaC35Uq;
+        "pkg-26.1.2-13.0.0" = _RJ58LOHu;
+        "pkg-26.1.2-13.0.0-fabric" = _IHLb7Lta;
+        "pkg-26.2-14.0.0" = _D4vkMng3;
+        "pkg-26.2-14.0.0-fabric" = _HCejjio4;
+        "pkg-26.3-15.0.0" = _8FjNNwMs;
+        "pkg-26.3-15.0.0-fabric" = _OkH6FyNb;
+        "pkg-1.20-11.1.1" = _awvK64d7;
+        "pkg-1.21-12.1.1" = _hVNwerEK;
+        "pkg-26.1.2-13.0.1" = _RjaRcecS;
+        "pkg-26.1.2-13.0.1-fabric" = _4u4gzZyO;
+        "pkg-26.2-14.0.1" = _ZtSM1fMr;
+        "pkg-26.2-14.0.1-fabric" = _IL2SakUG;
+        "pkg-26.3-15.0.1" = _8CzTSyt5;
+        "pkg-26.3-15.0.1-fabric" = _Rgj8EAO1;
+        "default" = _Rgj8EAO1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rftools-dimensions";

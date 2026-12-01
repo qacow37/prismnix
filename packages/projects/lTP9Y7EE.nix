@@ -301,6 +301,11 @@ let
             "file" = "moreberryuses-2.0.1-for-forge-1.17.1.jar";
             "hash" = "sha512-wMTsEeA4lbsGqtbfe68tMXT9P8G9zX51Vam9rp/fmscxR1os+8xsycbjmN6Gkf3kpXSG0FI03JzR5hRFG2M0kw==";
         };
+        _6T804hYX = {
+            "id" = "6T804hYX";
+            "file" = "more_berry_uses-2.0.1-for-forge-1.19.2.jar";
+            "hash" = "sha512-zU0ozNazyHUdz2z5ZWKpVy5xMge+O1Iu/JaR/YEPTPknKNOSOyBVxiYwuSYjrvgbUN/FCGVXpY0VAj0m1lgaDA==";
+        };
     in {
         "FLNZnWe3" = _FLNZnWe3;
         "5FwDgCLj" = _5FwDgCLj;
@@ -362,6 +367,7 @@ let
         "pj2eaZ7L" = _pj2eaZ7L;
         "gXRMoL7e" = _gXRMoL7e;
         "WFdzV8Mi" = _WFdzV8Mi;
+        "6T804hYX" = _6T804hYX;
         "fabric-1.21.7" = _uiYkLxMI;
         "fabric-1.21.5" = _4PH2No7z;
         "fabric-1.21.8" = _DScDzxpU;
@@ -400,13 +406,14 @@ let
         "forge-1.14.4" = _pj2eaZ7L;
         "forge-1.15.2" = _gXRMoL7e;
         "forge-1.17.1" = _WFdzV8Mi;
+        "forge-1.19.2" = _6T804hYX;
         "pkg-1.0.0" = _vRX9l9Em;
         "pkg-1.0.1" = _XPBSnQB5;
         "pkg-1.0.2" = _iqgqk5WR;
         "pkg-1.0.3" = _JfTcPhGM;
         "pkg-2.0.0" = _sEWLmfbg;
-        "pkg-2.0.1" = _WFdzV8Mi;
-        "default" = _WFdzV8Mi;
+        "pkg-2.0.1" = _6T804hYX;
+        "default" = _6T804hYX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mbu-more-berry-uses!";

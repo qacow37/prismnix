@@ -5896,6 +5896,11 @@ let
             "file" = "journeymap-paper-26.1.2-6.0.11.jar";
             "hash" = "sha512-dEWGtjPwGZ/56yKWZuvXADa7QtdfpJlIZQ/gcLCQdvWi/sIKZeSOQWyQeOc1SZ507uA7vliR1gDF94bbRWsevQ==";
         };
+        _5DV1i9AV = {
+            "id" = "5DV1i9AV";
+            "file" = "journeymap-1.7.10-5.2.24-unlimited.jar";
+            "hash" = "sha512-2gCo3CD9RIKAu98uNyt/VtQW5t81JFbQbAdLOpxCaFfB+teaDDRJwx6HEFw2rVU8pP5u/00veKfu0q8GsmBKLQ==";
+        };
     in {
         "fAg6IGvo" = _fAg6IGvo;
         "D4uv64fX" = _D4uv64fX;
@@ -7076,6 +7081,7 @@ let
         "7Sao3fxv" = _7Sao3fxv;
         "cqDPsxtT" = _cqDPsxtT;
         "4Bx3NU0A" = _4Bx3NU0A;
+        "5DV1i9AV" = _5DV1i9AV;
         "fabric-1.18.2" = _WY3WPcG7;
         "fabric-1.19" = _pdMy4OAK;
         "fabric-1.19.1" = _GWk9Bj6f;
@@ -7143,7 +7149,7 @@ let
         "forge-1.19.1" = _xlotG9gg;
         "forge-1.19.2" = _aSblGSXj;
         "forge-1.12.2" = _GUpK5Wek;
-        "forge-1.7.10" = _zOsjzncf;
+        "forge-1.7.10" = _5DV1i9AV;
         "forge-1.19.3" = _MhpdJNp8;
         "forge-1.19.4" = _syjw6N8M;
         "forge-1.20" = _ouWjawqz;
@@ -8363,7 +8369,8 @@ let
         "pkg-26.1.2-6.0.11+forge" = _7Sao3fxv;
         "pkg-26.1.2-6.0.11+neoforge" = _cqDPsxtT;
         "pkg-26.1.2-6.0.11+paper" = _4Bx3NU0A;
-        "default" = _4Bx3NU0A;
+        "pkg-5.2.24" = _5DV1i9AV;
+        "default" = _5DV1i9AV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "journeymap";

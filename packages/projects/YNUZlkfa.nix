@@ -91,6 +91,16 @@ let
             "file" = "faster_skeletons-neoforge-1.3.0-26.1.2.jar";
             "hash" = "sha512-mbcHZgu/R8eRqVrrHPZUetiwa14jj39NzlBmS2beVd65SUVg0gO8Q+/pmg+bDIulhRrNOvLuHd0gLH67hVNcfA==";
         };
+        _TKp2Frzz = {
+            "id" = "TKp2Frzz";
+            "file" = "faster_skeletons-fabric-1.3.0-26.3.jar";
+            "hash" = "sha512-4b4J7w0mZpgaOGBP2ARkE2TZWDfWKperOZ/MWUYE6xc+MwtL56GNDJaCIzhNa4kzgm09E1OxQrMyBazrjJqRCg==";
+        };
+        _UmA2OId2 = {
+            "id" = "UmA2OId2";
+            "file" = "faster_skeletons-neoforge-1.3.0-26.3.jar";
+            "hash" = "sha512-/QG4b93oZTkfzdMYsEGyGpE0Kp+JBTqZ+Q+nDwFgQDf83mMXpBGUBcTLxrL2cnBHTN1G9ravOYhCybgmDrnbyw==";
+        };
     in {
         "Ul96I1NA" = _Ul96I1NA;
         "k7kG5gH0" = _k7kG5gH0;
@@ -110,6 +120,8 @@ let
         "ljlJSauD" = _ljlJSauD;
         "W0bwudas" = _W0bwudas;
         "xWvD209y" = _xWvD209y;
+        "TKp2Frzz" = _TKp2Frzz;
+        "UmA2OId2" = _UmA2OId2;
         "fabric-1.19" = _Wa8x6ffm;
         "fabric-1.19.1" = _Wa8x6ffm;
         "fabric-1.19.2" = _Wa8x6ffm;
@@ -139,6 +151,7 @@ let
         "fabric-1.21.11" = _j394L42E;
         "fabric-26.2" = _IpqqP2f0;
         "fabric-26.1.2" = _W0bwudas;
+        "fabric-26.3" = _TKp2Frzz;
         "forge-1.20.1" = _zF4IBb8V;
         "forge-1.20.2" = _zF4IBb8V;
         "forge-1.20.3" = _zF4IBb8V;
@@ -159,11 +172,12 @@ let
         "neoforge-1.21" = _hMamXKCa;
         "neoforge-26.2" = _ljlJSauD;
         "neoforge-26.1.2" = _xWvD209y;
+        "neoforge-26.3" = _UmA2OId2;
         "pkg-1.0.0" = _73wiZLaw;
         "pkg-1.1.0" = _KjjnvS7f;
         "pkg-1.2.0" = _kXBnEv8X;
-        "pkg-1.3.0" = _xWvD209y;
-        "default" = _xWvD209y;
+        "pkg-1.3.0" = _UmA2OId2;
+        "default" = _UmA2OId2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "faster-skeletons";

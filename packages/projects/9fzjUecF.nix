@@ -871,6 +871,71 @@ let
             "file" = "BandwidthOptimizer-5.10.33.160-fabric-26.3.jar";
             "hash" = "sha512-PC9BYaTIdB7GhIjl2rV7GLH7n6UM/nw41JWMuWzmKjg2P10XEU1dVy/6aQfoxmDrQnvyB9ExgGbn71W9mLM4Uw==";
         };
+        _UjqKykK3 = {
+            "id" = "UjqKykK3";
+            "file" = "BandwidthOptimizer-5.10.33.160-forge-1.18.2.jar";
+            "hash" = "sha512-p0pk0kNigkH7YRf4MZrdo891834pRctIMbAYQzIIbTjMCEtq3SILY6a4fKZLqT8ElBgYCOy0VpCqpKQ5NrQMOQ==";
+        };
+        _IeHfGvGB = {
+            "id" = "IeHfGvGB";
+            "file" = "BandwidthOptimizer-5.10.33.161-fabric-1.20.1.jar";
+            "hash" = "sha512-GdlnhBWDyJlE2IDosbzut/CWW5XIZ5PoS5IiDQuh99skCHqcUO3EiTsN1WHeR6k0zNhEAKLGMAhFAkiwxV204A==";
+        };
+        _IguzSr3p = {
+            "id" = "IguzSr3p";
+            "file" = "BandwidthOptimizer-5.10.33.161-fabric-1.21.1.jar";
+            "hash" = "sha512-/qWy4Hj882HbBZnH1rUG4WMa3vkUH8pUXDqmQ9WeeS/wq5YPbCzkfstb6tWrXLx1PnzV+nnGIIrybzJdMXKlfA==";
+        };
+        _l5tEmqp6 = {
+            "id" = "l5tEmqp6";
+            "file" = "BandwidthOptimizer-5.10.33.161-fabric-26.1.2.jar";
+            "hash" = "sha512-1X21TIzksjeguwKY3oX/50Q82/DWMcRyB5W+cL823pbvCKTRDzwZYs7ibQKkG+EKaxtDVEZChpyjt6BCV4h7PA==";
+        };
+        _3lKuIhQn = {
+            "id" = "3lKuIhQn";
+            "file" = "BandwidthOptimizer-5.10.33.161-fabric-26.2.jar";
+            "hash" = "sha512-GElZpqJch3tlE8oQ4Cm6pNvko5afHb6bVHg3paiv1flVOQKNzWIJwPkUHENvS38lN0ZGm7qCg5HETlkSN5QizA==";
+        };
+        _cjoeaTuU = {
+            "id" = "cjoeaTuU";
+            "file" = "BandwidthOptimizer-5.10.33.161-fabric-26.3.jar";
+            "hash" = "sha512-r7beSR40Njw84RGdFzHNfdmuM3XxG5wf5rg74nd79FspmUIwoZaPJmq+eG51RoRRbrPw/fZh603Wz4FWAFeFtA==";
+        };
+        _g9kcuflL = {
+            "id" = "g9kcuflL";
+            "file" = "BandwidthOptimizer-5.10.33.161-forge-1.18.2.jar";
+            "hash" = "sha512-bphLi1vNZMnuoMsTMD6btmaZ0HvgDQpKLSzkPLNr6iGoe6z/rbxJUvNwlZJ+ijyahbo7AR/f7g5toAsQ/MqZxQ==";
+        };
+        _R2aVpTVT = {
+            "id" = "R2aVpTVT";
+            "file" = "BandwidthOptimizer-5.10.33.161-forge-1.19.2.jar";
+            "hash" = "sha512-i+a052BpoGhVfpEtyFNAHpbUTuzasxAXorQTyiX+OvbxCqCqxp2bu4V7eweLamEaOcD/1i9UKoDVI7m6AocR6Q==";
+        };
+        _FEgeQmmb = {
+            "id" = "FEgeQmmb";
+            "file" = "BandwidthOptimizer-5.10.33.161-forge-1.20.1.jar";
+            "hash" = "sha512-fLRxXrz4MS/YkhSAozRQPHRcrZGT10/N4qQfKiWuYkRf+sBPMPX7PdZAWWV0YbAoCakhn2+Ub+lLIBZDG0ZazA==";
+        };
+        _BPNi5KR4 = {
+            "id" = "BPNi5KR4";
+            "file" = "BandwidthOptimizer-5.10.33.161-neoforge-1.21.1.jar";
+            "hash" = "sha512-qPl0OFXznaPdbBaIR86o6MoUTC/YW2YlxLg/IeFEdskLbwsGQp1aMSqxd89qcDYR6NfWWrC2kxzvf11eiZpcHQ==";
+        };
+        _DQXlIeXa = {
+            "id" = "DQXlIeXa";
+            "file" = "BandwidthOptimizer-5.10.33.161-neoforge-26.1.2.jar";
+            "hash" = "sha512-Btgm1HzWIZvt20Yp6Y0byCGQgMzXh4d5OZDNFUNc3ks9YLgdvT5exl5hKfzHtNlxenYllS8k36kD7CiXjV2nog==";
+        };
+        _6D19aZJZ = {
+            "id" = "6D19aZJZ";
+            "file" = "BandwidthOptimizer-5.10.33.161-neoforge-26.2.jar";
+            "hash" = "sha512-f/7YhHw3USm2Nmms7O7y+Q5ivGB0e3a+NZDyq2EB/raF5FjLNBldrxoz+OakFAyNva8gNDzOGlRYOAeS95bWtQ==";
+        };
+        _OWBH2aUM = {
+            "id" = "OWBH2aUM";
+            "file" = "BandwidthOptimizer-5.10.33.161-neoforge-26.3.jar";
+            "hash" = "sha512-kYFGRtHrHgfUzjyykjYRB+upbAxWBcdKKviIJEjv90ulpH4DiCXAHWZr5KYIlBX2XXL9oKZF/WPr0Q8mzCC1hg==";
+        };
     in {
         "ysV5V8I6" = _ysV5V8I6;
         "1dHINxWK" = _1dHINxWK;
@@ -1046,18 +1111,33 @@ let
         "qVKGsHjv" = _qVKGsHjv;
         "PoBm975s" = _PoBm975s;
         "nbMQ11Cx" = _nbMQ11Cx;
-        "forge-1.20.1" = _RWhRbxkq;
-        "forge-1.19.2" = _krQvAoTZ;
-        "neoforge-1.21.1" = _KG3s2O55;
-        "neoforge-26.1.2" = _qVKGsHjv;
-        "neoforge-26.2" = _PoBm975s;
-        "fabric-1.20.1" = _becDKbV3;
-        "fabric-1.21.1" = _Dpgk1QgZ;
-        "fabric-26.1.2" = _ZYaRe7T0;
-        "fabric-26.2" = _qGi4IAPX;
-        "fabric-26.3" = _nbMQ11Cx;
-        "quilt-1.20.1" = _becDKbV3;
-        "quilt-1.21.1" = _Dpgk1QgZ;
+        "UjqKykK3" = _UjqKykK3;
+        "IeHfGvGB" = _IeHfGvGB;
+        "IguzSr3p" = _IguzSr3p;
+        "l5tEmqp6" = _l5tEmqp6;
+        "3lKuIhQn" = _3lKuIhQn;
+        "cjoeaTuU" = _cjoeaTuU;
+        "g9kcuflL" = _g9kcuflL;
+        "R2aVpTVT" = _R2aVpTVT;
+        "FEgeQmmb" = _FEgeQmmb;
+        "BPNi5KR4" = _BPNi5KR4;
+        "DQXlIeXa" = _DQXlIeXa;
+        "6D19aZJZ" = _6D19aZJZ;
+        "OWBH2aUM" = _OWBH2aUM;
+        "forge-1.20.1" = _FEgeQmmb;
+        "forge-1.19.2" = _R2aVpTVT;
+        "forge-1.18.2" = _g9kcuflL;
+        "neoforge-1.21.1" = _BPNi5KR4;
+        "neoforge-26.1.2" = _DQXlIeXa;
+        "neoforge-26.2" = _6D19aZJZ;
+        "neoforge-26.3" = _OWBH2aUM;
+        "fabric-1.20.1" = _IeHfGvGB;
+        "fabric-1.21.1" = _IguzSr3p;
+        "fabric-26.1.2" = _l5tEmqp6;
+        "fabric-26.2" = _3lKuIhQn;
+        "fabric-26.3" = _cjoeaTuU;
+        "quilt-1.20.1" = _IeHfGvGB;
+        "quilt-1.21.1" = _IguzSr3p;
         "pkg-1.0-SNAPSHOT" = _ysV5V8I6;
         "pkg-1.20.1-1.0-release" = _1dHINxWK;
         "pkg-1.20.1-1.1-release" = _SuMIFFVh;
@@ -1231,7 +1311,20 @@ let
         "pkg-26.1.2-5.10.33.160-neoforge" = _qVKGsHjv;
         "pkg-26.2-5.10.33.160-neoforge" = _PoBm975s;
         "pkg-26.3-5.10.33.160-fabric" = _nbMQ11Cx;
-        "default" = _nbMQ11Cx;
+        "pkg-1.18.2-5.10.33.160-forge" = _UjqKykK3;
+        "pkg-1.20.1-5.10.33.161-fabric" = _IeHfGvGB;
+        "pkg-1.21.1-5.10.33.161-fabric" = _IguzSr3p;
+        "pkg-26.1.2-5.10.33.161-fabric" = _l5tEmqp6;
+        "pkg-26.2-5.10.33.161-fabric" = _3lKuIhQn;
+        "pkg-26.3-5.10.33.161-fabric" = _cjoeaTuU;
+        "pkg-1.18.2-5.10.33.161-forge" = _g9kcuflL;
+        "pkg-1.19.2-5.10.33.161-forge" = _R2aVpTVT;
+        "pkg-1.20.1-5.10.33.161-forge" = _FEgeQmmb;
+        "pkg-1.21.1-5.10.33.161-neoforge" = _BPNi5KR4;
+        "pkg-26.1.2-5.10.33.161-neoforge" = _DQXlIeXa;
+        "pkg-26.2-5.10.33.161-neoforge" = _6D19aZJZ;
+        "pkg-26.3-5.10.33.161-neoforge" = _OWBH2aUM;
+        "default" = _OWBH2aUM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bandwidthoptimizer";

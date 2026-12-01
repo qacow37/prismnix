@@ -66,6 +66,16 @@ let
             "file" = "hybrid_aquatic_starcatcher_compat-0.6.3.jar";
             "hash" = "sha512-97k7bhZW3T/UQhhh7CVbdM1GvCo2tZ2Y7A+f9N15uaY9CuQ+FdUxHwVcBF9MI0pHTZG2rx/WMdpoJr6ITz2u3A==";
         };
+        _EGSyAxsU = {
+            "id" = "EGSyAxsU";
+            "file" = "hybrid_aquatic_starcatcher_compat-0.6.4.jar";
+            "hash" = "sha512-0VenRTjMByxlIbX9wBHC/+cNUoc9LuouOrvRjBIWjfefwwk27fo5vkuRVLPGXFAbyILVIvtvRZcTe7bnS7WDow==";
+        };
+        _TnI5dOlG = {
+            "id" = "TnI5dOlG";
+            "file" = "hybrid_aquatic_starcatcher_compat-0.6.5.jar";
+            "hash" = "sha512-HnSGnnVBuona0rXm3pjpF0rQGJS4be3v88GxMNoG98Vi8tr7ZUhy4xVgPRUXde9za+uH87eEc2nMy3T9I/qF5Q==";
+        };
     in {
         "IsR4VCfz" = _IsR4VCfz;
         "nh6x0AhP" = _nh6x0AhP;
@@ -80,7 +90,9 @@ let
         "dx5fbOBU" = _dx5fbOBU;
         "Vv3qN0xt" = _Vv3qN0xt;
         "q2eXOCoH" = _q2eXOCoH;
-        "neoforge-1.21.1" = _q2eXOCoH;
+        "EGSyAxsU" = _EGSyAxsU;
+        "TnI5dOlG" = _TnI5dOlG;
+        "neoforge-1.21.1" = _TnI5dOlG;
         "pkg-0.1" = _IsR4VCfz;
         "pkg-0.1.1" = _nh6x0AhP;
         "pkg-0.1.2" = _CRWZVoMo;
@@ -94,7 +106,9 @@ let
         "pkg-0.6.1" = _dx5fbOBU;
         "pkg-0.6.2" = _Vv3qN0xt;
         "pkg-0.6.3" = _q2eXOCoH;
-        "default" = _q2eXOCoH;
+        "pkg-0.6.4" = _EGSyAxsU;
+        "pkg-0.6.5" = _TnI5dOlG;
+        "default" = _TnI5dOlG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hybrid-aquatic-starcatcher-compatibility";

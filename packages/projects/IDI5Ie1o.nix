@@ -3311,6 +3311,16 @@ let
             "file" = "Roundabout-forge-1.20.1-3.7.4.jar";
             "hash" = "sha512-tJzRa6CUKRIQ24mk48c15UtiIPD07wiVMRXxeGnlaNsQbyL84cp7BR0AbIIHl1UaPE1QBKYLNR1sOZqy19ZY6A==";
         };
+        _C51Riu9O = {
+            "id" = "C51Riu9O";
+            "file" = "Roundabout-fabric-1.20.1-3.7.5.jar";
+            "hash" = "sha512-ao4m7fnfFxfPAqjJYu8IsPhfZcIwyWDepUjBQtcpi8lzsJjY6+1JzJYLFTMCIvCfoqTay6XvIyOzE+0O7c+CnA==";
+        };
+        _WZ9G4lUl = {
+            "id" = "WZ9G4lUl";
+            "file" = "Roundabout-forge-1.20.1-3.7.5.jar";
+            "hash" = "sha512-UHbCsnPbg6IrBhfsGPtrkVF2l87kd4RcndoBLwUR829clahcb0VwtMad+vlDC+bvZkVuttXTOAqODwx9RzlWXw==";
+        };
     in {
         "IBC5eZVT" = _IBC5eZVT;
         "hu49wVYJ" = _hu49wVYJ;
@@ -3974,8 +3984,10 @@ let
         "fNMFQiTD" = _fNMFQiTD;
         "w9nQJIU7" = _w9nQJIU7;
         "tOrspMAb" = _tOrspMAb;
-        "fabric-1.20.1" = _fNMFQiTD;
-        "forge-1.20.1" = _tOrspMAb;
+        "C51Riu9O" = _C51Riu9O;
+        "WZ9G4lUl" = _WZ9G4lUl;
+        "fabric-1.20.1" = _C51Riu9O;
+        "forge-1.20.1" = _WZ9G4lUl;
         "forge-1.20.2" = _f749OaVt;
         "forge-1.20.3" = _f749OaVt;
         "forge-1.20.4" = _f749OaVt;
@@ -4319,7 +4331,8 @@ let
         "pkg-3.7.2" = _BE9L5gx3;
         "pkg-3.7.3" = _wSI77cxo;
         "pkg-3.7.4" = _tOrspMAb;
-        "default" = _tOrspMAb;
+        "pkg-3.7.5" = _WZ9G4lUl;
+        "default" = _WZ9G4lUl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "roundabout_the_jojo_mod";

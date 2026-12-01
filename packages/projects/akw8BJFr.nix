@@ -246,6 +246,11 @@ let
             "file" = "handson_delight-fabric-26.2-1.7.0.jar";
             "hash" = "sha512-qngNSNt/2rmihevjSDQcDx89E/WsJUC+kQyt5wtZZEGFOvJeVY0PEGiFFpZsi7xzs3Bb5chSdK5f8QcfZlv09g==";
         };
+        _MabNziFe = {
+            "id" = "MabNziFe";
+            "file" = "handson_delight-fabric-1.21.1-1.8.1.jar";
+            "hash" = "sha512-oGdTfTUXXXf/VYnBoRfTFtR2btzsEIYBiYNODL4wClQfPTCpQ0rKPorjbpXTNaAGo+d/Y3b0TGDQgtDYARSNrw==";
+        };
     in {
         "sewgt6QD" = _sewgt6QD;
         "UqRnCacs" = _UqRnCacs;
@@ -296,8 +301,9 @@ let
         "5Iln1NaP" = _5Iln1NaP;
         "n3V4ybDq" = _n3V4ybDq;
         "7bPMAtcO" = _7bPMAtcO;
+        "MabNziFe" = _MabNziFe;
         "fabric-1.20.1" = _nB9fTNQr;
-        "fabric-1.21.1" = _rz8TkRye;
+        "fabric-1.21.1" = _MabNziFe;
         "fabric-26.3" = _n3V4ybDq;
         "fabric-26.1.2" = _5Iln1NaP;
         "fabric-1.21.11" = _xsp2fG5r;
@@ -353,7 +359,8 @@ let
         "pkg-1.7.0+26.1.2-fabric" = _5Iln1NaP;
         "pkg-1.7.0+26.3-fabric" = _n3V4ybDq;
         "pkg-1.7.0+26.2-fabric" = _7bPMAtcO;
-        "default" = _7bPMAtcO;
+        "pkg-1.8.1+1.21.1-fabric" = _MabNziFe;
+        "default" = _MabNziFe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "handson-delight";

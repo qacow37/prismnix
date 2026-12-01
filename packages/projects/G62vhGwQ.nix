@@ -76,6 +76,11 @@ let
             "file" = "JJBA-RipplesOfThePast-1.16.5-0.2.2.3b.jar";
             "hash" = "sha512-OWDtb3y/k7T9r8GTC1d4/v0PirGulEbpGWSJvxgYUZhCnxz/7VMzyH0CFx1BGN49pNPwzPxT/vWi+y1LT535/g==";
         };
+        _ZzMcUyMm = {
+            "id" = "ZzMcUyMm";
+            "file" = "ROTP-NeoForge-1.21.1-0.4.jar";
+            "hash" = "sha512-08H6Muji0mKhjN33p8sBrh/qMEoQpRbG35J8Z+1FefzuDjQYGj2zv2IOTDRUYZvcXkudD1yIHVo0c7zHTzC+aw==";
+        };
     in {
         "rxg2QUNJ" = _rxg2QUNJ;
         "YB0oI1XY" = _YB0oI1XY;
@@ -92,7 +97,9 @@ let
         "kaB12r0z" = _kaB12r0z;
         "bMuR0gZP" = _bMuR0gZP;
         "utWexrQ6" = _utWexrQ6;
+        "ZzMcUyMm" = _ZzMcUyMm;
         "forge-1.16.5" = _utWexrQ6;
+        "neoforge-1.21.1" = _ZzMcUyMm;
         "pkg-0.2.1" = _rxg2QUNJ;
         "pkg-0.2.2-pre3" = _YB0oI1XY;
         "pkg-0.2.2-pre4" = _VzKhdzjk;
@@ -104,7 +111,8 @@ let
         "pkg-0.2.2.2" = _kaB12r0z;
         "pkg-0.2.2.3" = _bMuR0gZP;
         "pkg-0.2.2.3b" = _utWexrQ6;
-        "default" = _utWexrQ6;
+        "pkg-0.4" = _ZzMcUyMm;
+        "default" = _ZzMcUyMm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ripples-of-the-past";

@@ -491,6 +491,11 @@ let
             "file" = "FruitfulFun-mc26.1-NeoForge-26.1.1.jar";
             "hash" = "sha512-a914ebyCa/yNCrcOCLMT/4PoXLscu3Qx/0GP5DGvd93dFFDU03GB6ToB5jD1t9zwEzWqe9vA3v872Ff4GdW3iQ==";
         };
+        _9EzrRsaC = {
+            "id" = "9EzrRsaC";
+            "file" = "FruitfulFun-mc26.1-Fabric-26.1.3.jar";
+            "hash" = "sha512-FJfHiXz7TwWMnI5NCQwL3qHqI8dnvADYtW85GiTSqiam9lcxE/taB36bRaQgoCFJbxNmmpkJcPDsaUnaB3h+9w==";
+        };
     in {
         "fejYVb4a" = _fejYVb4a;
         "LhQegrF4" = _LhQegrF4;
@@ -590,16 +595,17 @@ let
         "XxJ1NJLx" = _XxJ1NJLx;
         "gPVW7K9E" = _gPVW7K9E;
         "FGL0pypF" = _FGL0pypF;
+        "9EzrRsaC" = _9EzrRsaC;
         "fabric-1.20" = _Rgsxb6pc;
         "fabric-1.20.1" = _Rgsxb6pc;
-        "fabric-26.1" = _gPVW7K9E;
-        "fabric-26.1.1" = _gPVW7K9E;
-        "fabric-26.1.2" = _gPVW7K9E;
+        "fabric-26.1" = _9EzrRsaC;
+        "fabric-26.1.1" = _9EzrRsaC;
+        "fabric-26.1.2" = _9EzrRsaC;
         "quilt-1.20" = _Rgsxb6pc;
         "quilt-1.20.1" = _Rgsxb6pc;
-        "quilt-26.1" = _gPVW7K9E;
-        "quilt-26.1.1" = _gPVW7K9E;
-        "quilt-26.1.2" = _gPVW7K9E;
+        "quilt-26.1" = _9EzrRsaC;
+        "quilt-26.1.1" = _9EzrRsaC;
+        "quilt-26.1.2" = _9EzrRsaC;
         "forge-1.20" = _MZdQ8XD4;
         "forge-1.20.1" = _MZdQ8XD4;
         "forge-1.19.2" = _xT4z9NDE;
@@ -695,7 +701,8 @@ let
         "pkg-26.1.0+fabric" = _XxJ1NJLx;
         "pkg-26.1.1+fabric" = _gPVW7K9E;
         "pkg-26.1.1+neoforge" = _FGL0pypF;
-        "default" = _FGL0pypF;
+        "pkg-26.1.3+fabric" = _9EzrRsaC;
+        "default" = _9EzrRsaC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fruitful-fun";

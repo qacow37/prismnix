@@ -186,6 +186,11 @@ let
             "file" = "aaron-mod-3.1.1+26.2.jar";
             "hash" = "sha512-fu+TB4BkU0eC5xCiEU2GcrKbgWvRlUwaCGnca3XvI0+QbtiAWYkgx0v9lW6E0/ahItoAWNuK6UNJZM7dhJRlCA==";
         };
+        _CRPhv4f5 = {
+            "id" = "CRPhv4f5";
+            "file" = "aaron-mod-3.2.0+26.3.jar";
+            "hash" = "sha512-QXQHyxm0oTbE9WiNq0dw/J13hw+n+jJ5e73RdvUIjMg4V90yy792hB/HUrjriEiFWrFHDzPc8s3pjvM0M3imGQ==";
+        };
     in {
         "e2j9xExK" = _e2j9xExK;
         "tykY6qoq" = _tykY6qoq;
@@ -224,6 +229,7 @@ let
         "Ka0HzLug" = _Ka0HzLug;
         "cwFiZZhd" = _cwFiZZhd;
         "vayZwBbH" = _vayZwBbH;
+        "CRPhv4f5" = _CRPhv4f5;
         "fabric-1.19.4" = _JRAuyTos;
         "fabric-1.20" = _JtYP2npd;
         "fabric-1.20.1" = _JtYP2npd;
@@ -248,6 +254,7 @@ let
         "fabric-26.1.1" = _Ka0HzLug;
         "fabric-26.1.2" = _Ka0HzLug;
         "fabric-26.2" = _vayZwBbH;
+        "fabric-26.3" = _CRPhv4f5;
         "pkg-1.0.0" = _e2j9xExK;
         "pkg-1.0.1" = _tykY6qoq;
         "pkg-1.0.2" = _JRAuyTos;
@@ -284,7 +291,8 @@ let
         "pkg-3.0.1+26.1.2" = _Ka0HzLug;
         "pkg-3.1.0+26.2" = _cwFiZZhd;
         "pkg-3.1.1+26.2" = _vayZwBbH;
-        "default" = _vayZwBbH;
+        "pkg-3.2.0+26.3" = _CRPhv4f5;
+        "default" = _CRPhv4f5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aaron-mod";

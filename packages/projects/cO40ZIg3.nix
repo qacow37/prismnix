@@ -271,6 +271,16 @@ let
             "file" = "functionalstorage-26.1.2-1.6.5.jar";
             "hash" = "sha512-e0GSgIoXNG6gVIIglrB5pCgzEw1aLoxdjUwxDBnt5XS/f9wUhcKOEycps8IMP6sfN4eJsvIWyQIEFTmxcfLVjg==";
         };
+        _zkAGcabs = {
+            "id" = "zkAGcabs";
+            "file" = "functionalstorage-26.1.2-1.6.5.jar";
+            "hash" = "sha512-NQf/HFnrMIFrUYX5sNF35gdzkZRHcswHQBOlctlzvIW28h9hV4eKk2IyJpO+uw9I0qaeRympVecW3JzgALwi5w==";
+        };
+        _l17SiLUw = {
+            "id" = "l17SiLUw";
+            "file" = "functionalstorage-26.1.2-1.6.6.jar";
+            "hash" = "sha512-VY16OeMHl14fX4QmnF1lXZxyGCNWw20O5M+UvzgRoaxE65fZlboIzFhXrlSWDyEKCkoeBnW6LORyc9e34OWqoQ==";
+        };
     in {
         "JyXiAfsS" = _JyXiAfsS;
         "L35pqNW9" = _L35pqNW9;
@@ -326,12 +336,14 @@ let
         "8oT46urW" = _8oT46urW;
         "1WVNxD4h" = _1WVNxD4h;
         "pQA9KEny" = _pQA9KEny;
+        "zkAGcabs" = _zkAGcabs;
+        "l17SiLUw" = _l17SiLUw;
         "forge-1.19.2" = _mMaCsAzp;
         "forge-1.20.1" = _XJ0p2eID;
         "forge-1.19.4" = _yAAkXsNv;
         "neoforge-1.21" = _FWnouoF2;
         "neoforge-1.21.1" = _FWnouoF2;
-        "neoforge-26.1.2" = _pQA9KEny;
+        "neoforge-26.1.2" = _l17SiLUw;
         "pkg-1.19.2-1.1.4" = _JyXiAfsS;
         "pkg-1.20.1-1.2.0c" = _L35pqNW9;
         "pkg-1.20.1-1.2.1" = _ucJtV3uE;
@@ -385,7 +397,8 @@ let
         "pkg-26.1-1.6.3" = _8oT46urW;
         "pkg-26.1-1.6.4" = _1WVNxD4h;
         "pkg-26.1-1.6.5a" = _pQA9KEny;
-        "default" = _pQA9KEny;
+        "pkg-26.1-1.6.6" = _l17SiLUw;
+        "default" = _l17SiLUw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "functional-storage";

@@ -386,6 +386,11 @@ let
             "file" = "GameInfo-26.3-Fabric-26.3.20.jar";
             "hash" = "sha512-Scwjg8k2iRiSXOnINhbPW9LReS9sTCFPCo76i2PKfCLU/DIqmDz4CpTicrEPlXwGEiJ/R4ly4Vef9TLF/Lmbsg==";
         };
+        _fylT8rMd = {
+            "id" = "fylT8rMd";
+            "file" = "GameInfo-26.3-26.3.21-Fabric.jar";
+            "hash" = "sha512-uC6Rzej6cMsmSxtero500NYuXp1xZaMfVouX0d1kDxw6hyArEEqn08rsQjbyh7rLEgjweGvD5r5BrMSsQ0wZPw==";
+        };
     in {
         "1XogJU6n" = _1XogJU6n;
         "rWh0tzft" = _rWh0tzft;
@@ -464,6 +469,7 @@ let
         "7ov133vY" = _7ov133vY;
         "Ex176iDC" = _Ex176iDC;
         "MPUsYkEI" = _MPUsYkEI;
+        "fylT8rMd" = _fylT8rMd;
         "fabric-26.2" = _gyNlUCy4;
         "fabric-26.3-snapshot-4" = _a12zl6L8;
         "fabric-26.3-snapshot-1" = _5BpsTI2A;
@@ -484,7 +490,7 @@ let
         "fabric-26.3-rc-1" = _BxvtaI55;
         "fabric-26.3-rc-2" = _gbFR6xbr;
         "fabric-26.3-rc-3" = _TRnJTfDW;
-        "fabric-26.3" = _MPUsYkEI;
+        "fabric-26.3" = _fylT8rMd;
         "fabric-26.4-snapshot-1" = _eCy5KQG7;
         "fabric-26.4-snapshot-2" = _udjIg3xU;
         "fabric-26.4-snapshot-3" = _ePt1UI0z;
@@ -572,7 +578,8 @@ let
         "pkg-v26.3.11" = _7ov133vY;
         "pkg-v26.3.11.1" = _Ex176iDC;
         "pkg-v26.3.20" = _MPUsYkEI;
-        "default" = _MPUsYkEI;
+        "pkg-v26.3.21-Fabric" = _fylT8rMd;
+        "default" = _fylT8rMd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gameinfo";

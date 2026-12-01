@@ -701,6 +701,46 @@ let
             "file" = "boss_checklist-fabric-5.3.2.jar";
             "hash" = "sha512-e5OEy0lUjEDAskzWIOre/+KT5t7Vd9vFvUsGsWlabBQ6vE+1x0kFYaj+4H5+/YOsCG4cmV217Dr3gjuHqFQDNA==";
         };
+        _NxgVR0J6 = {
+            "id" = "NxgVR0J6";
+            "file" = "boss_checklist-fabric-5.4.0+1.21.1.jar";
+            "hash" = "sha512-/hbtHndiNLkmcif2anBoNe8hES0l6+zM/1rv293f8Lz2qqdQeTFcbZO6xn7oi41edkN+Ego8lvqAAyPa9ObFRA==";
+        };
+        _90nMdOfJ = {
+            "id" = "90nMdOfJ";
+            "file" = "boss_checklist-fabric-5.4.0+26.1.2.jar";
+            "hash" = "sha512-4UVQBl2QPvaHMH70TEg0utxw/pi0yJ1xCXLr0bLycUBMNHm83rYsFb6n/R1wamvnWEE4unngtFrTAZD8oX5A0Q==";
+        };
+        _iRrVr3gy = {
+            "id" = "iRrVr3gy";
+            "file" = "boss_checklist-fabric-5.4.0+26.2.jar";
+            "hash" = "sha512-JplEArR2fZEzvcy+Ih7YGezb5botbRsAxCd9oEmNYYXOxEYsF9S7S+RkqSNfpTatdERjrUnvY126Q4zZG2gLkQ==";
+        };
+        _TikFt3Qm = {
+            "id" = "TikFt3Qm";
+            "file" = "boss_checklist-fabric-5.4.0+26.3.jar";
+            "hash" = "sha512-fZ51OG07RVp3WjADtUDJ7dvM/mrKVAZeDq+yOEvH2NK8+ImfsX7XMXLdQbhahD1CTzIe2PiQVb1N9BhGRk5+LQ==";
+        };
+        _uLMcV8n5 = {
+            "id" = "uLMcV8n5";
+            "file" = "boss_checklist-neoforge-5.4.0+1.21.1.jar";
+            "hash" = "sha512-JoqQ1ep32qa7ipQJ0whJ4v1GFxCbc7u0KMLIl9eXbHyIK7R+U8q6ppXV+yOyOwE+KHiIsEYamw/rkjLYZteUbQ==";
+        };
+        _j8k9DY4d = {
+            "id" = "j8k9DY4d";
+            "file" = "boss_checklist-neoforge-5.4.0+26.1.2.jar";
+            "hash" = "sha512-5JLAZmEuywvD+/dHiV7BaqqCtUD+bghiuGOzB8gDel0Cyd+xaPlERWr8cIrH9L/cu48fDvrxUGIXwm0UsiaNaw==";
+        };
+        _CQAzLp8j = {
+            "id" = "CQAzLp8j";
+            "file" = "boss_checklist-neoforge-5.4.0+26.2.jar";
+            "hash" = "sha512-BVrpjgDKRpjCC0BJZsTgpwdhNHkbOqKQNpxKn7S67RHaB+Y0KBUjHKWXm1K/IFVPQLIC/oNNwpBLi2rSV1XlJg==";
+        };
+        _FB2ShtUT = {
+            "id" = "FB2ShtUT";
+            "file" = "boss_checklist-neoforge-5.4.0+26.3.jar";
+            "hash" = "sha512-i/uBSaYgyQBMijRmxu1b5XihEqoaCMk6htoLQz4MyUmGJxjMhgsa3xwpDIUIRkBCRHKhspyCqiAYYXILLsztXQ==";
+        };
     in {
         "ZvWv49Oe" = _ZvWv49Oe;
         "fc8W1Mmr" = _fc8W1Mmr;
@@ -842,22 +882,35 @@ let
         "HHkbPPrr" = _HHkbPPrr;
         "nyFzb1HZ" = _nyFzb1HZ;
         "ljLvHH6O" = _ljLvHH6O;
-        "neoforge-1.21.1" = _nyFzb1HZ;
+        "NxgVR0J6" = _NxgVR0J6;
+        "90nMdOfJ" = _90nMdOfJ;
+        "iRrVr3gy" = _iRrVr3gy;
+        "TikFt3Qm" = _TikFt3Qm;
+        "uLMcV8n5" = _uLMcV8n5;
+        "j8k9DY4d" = _j8k9DY4d;
+        "CQAzLp8j" = _CQAzLp8j;
+        "FB2ShtUT" = _FB2ShtUT;
+        "neoforge-1.21.1" = _uLMcV8n5;
         "neoforge-1.20.4" = _NWcOHBLV;
         "neoforge-1.21.4" = _RNB44Q7s;
         "neoforge-1.21.5" = _Cwbf5HJC;
+        "neoforge-26.1.2" = _j8k9DY4d;
+        "neoforge-26.1.1" = _j8k9DY4d;
+        "neoforge-26.1" = _j8k9DY4d;
+        "neoforge-26.2" = _CQAzLp8j;
+        "neoforge-26.3" = _FB2ShtUT;
         "forge-1.20.1" = _EdmO2QdY;
         "forge-1.20" = _EdmO2QdY;
         "fabric-1.20.1" = _dgD2ZHzq;
-        "fabric-1.21.1" = _ljLvHH6O;
+        "fabric-1.21.1" = _NxgVR0J6;
         "fabric-1.21.4" = _9Nkm7SxC;
         "fabric-1.21.5" = _9Au5UzvG;
         "fabric-1.21.11" = _AqNTEaYo;
-        "fabric-26.1" = _PVVKLvqF;
-        "fabric-26.1.1" = _PVVKLvqF;
-        "fabric-26.1.2" = _PVVKLvqF;
-        "fabric-26.2" = _gxBMaQLs;
-        "fabric-26.3" = _HHkbPPrr;
+        "fabric-26.1" = _90nMdOfJ;
+        "fabric-26.1.1" = _90nMdOfJ;
+        "fabric-26.1.2" = _90nMdOfJ;
+        "fabric-26.2" = _iRrVr3gy;
+        "fabric-26.3" = _TikFt3Qm;
         "pkg-1.1.0" = _ZvWv49Oe;
         "pkg-1.2.0" = _Yg2Xntkm;
         "pkg-1.3.0" = _WpFOKRH1;
@@ -903,7 +956,8 @@ let
         "pkg-5.3.0" = _Jo0llFg1;
         "pkg-5.3.1" = _HHkbPPrr;
         "pkg-5.3.2" = _ljLvHH6O;
-        "default" = _ljLvHH6O;
+        "pkg-5.4.0" = _FB2ShtUT;
+        "default" = _FB2ShtUT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boss-checklist";

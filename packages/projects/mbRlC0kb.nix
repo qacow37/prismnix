@@ -141,6 +141,16 @@ let
             "file" = "Backpacks26.3.12-DP.zip";
             "hash" = "sha512-rXmQH2+UdBKO+M5tXKTFfmKqOpYv59CZ6yDoO/ewHFGSaB8u7zqVV8kFcBKM/oiec2V/TTNpybCdJ7Mf9zbcfA==";
         };
+        _Lrn64lpe = {
+            "id" = "Lrn64lpe";
+            "file" = "Backpacks26.3.13-Resources.zip";
+            "hash" = "sha512-IeV2PGcwgA63zs7XOpK4Jw4t/aSLXAIT5VG/mWydVkD6lf802hyCRoD7GkiSop6j1R2nE887N5hLhaKYG6SBWA==";
+        };
+        _MuNlKxjP = {
+            "id" = "MuNlKxjP";
+            "file" = "Backpacks26.3.13-DP.zip";
+            "hash" = "sha512-4tbRu8uctUkUkin4byWGFemRvBQZIzc8Bz4RLP/WHuZeUaWqYN6/RzJsHqZsaQeTw+b7CSiAUYya4UT7FDTxvQ==";
+        };
     in {
         "9pI4YoWi" = _9pI4YoWi;
         "lQxLmHpU" = _lQxLmHpU;
@@ -170,6 +180,8 @@ let
         "OyzrycUx" = _OyzrycUx;
         "ZNMFk6ES" = _ZNMFk6ES;
         "GdIxkOg2" = _GdIxkOg2;
+        "Lrn64lpe" = _Lrn64lpe;
+        "MuNlKxjP" = _MuNlKxjP;
         "datapack-1.21.5" = _yTcAdldj;
         "datapack-1.21.6" = _yTcAdldj;
         "datapack-1.21.7" = _yTcAdldj;
@@ -212,7 +224,9 @@ let
         "datapack-26.2-pre-3" = _sX01WpuG;
         "datapack-26.2" = _M0G9b64C;
         "datapack-26.3-snapshot-10" = _OtQFBIs7;
-        "datapack-26.3" = _GdIxkOg2;
+        "datapack-26.3" = _MuNlKxjP;
+        "datapack-26.4-pre-2" = _MuNlKxjP;
+        "datapack-26.4-pre-1" = _MuNlKxjP;
         "minecraft-1.21.4" = _iCJqk3wQ;
         "minecraft-1.21.5" = _iCJqk3wQ;
         "minecraft-1.21.6" = _iCJqk3wQ;
@@ -240,7 +254,9 @@ let
         "minecraft-26.2-pre-2" = _Xyeitler;
         "minecraft-26.2" = _M8BX2dE4;
         "minecraft-26.3-snapshot-10" = _iMxguBZb;
-        "minecraft-26.3" = _ZNMFk6ES;
+        "minecraft-26.3" = _Lrn64lpe;
+        "minecraft-26.4-pre-2" = _Lrn64lpe;
+        "minecraft-26.4-pre-1" = _Lrn64lpe;
         "paper-26.1" = _o8TwoPsW;
         "paper-26.1.1" = _o8TwoPsW;
         "paper-26.1.2" = _o8TwoPsW;
@@ -271,7 +287,9 @@ let
         "pkg-26.3-f1-RequiredResources" = _OyzrycUx;
         "pkg-26.3.12-RequiredResources" = _ZNMFk6ES;
         "pkg-26.3.12" = _GdIxkOg2;
-        "default" = _GdIxkOg2;
+        "pkg-26.3.13-RequiredResources" = _Lrn64lpe;
+        "pkg-26.3.13" = _MuNlKxjP;
+        "default" = _MuNlKxjP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "backpacksdp";

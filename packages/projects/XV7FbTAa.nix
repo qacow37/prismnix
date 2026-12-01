@@ -41,6 +41,16 @@ let
             "file" = "ender-tendril-26.1-neoforge-1.8.0.jar";
             "hash" = "sha512-CFNGAxa018GTOz6KK0myFT62sL9Mlka0/mYZiLhXLoXjX4sIrmwc8FIo3UjWT/nNSIhxyAwxwdk97Jqcc5Zj4Q==";
         };
+        _WkH2in06 = {
+            "id" = "WkH2in06";
+            "file" = "ender-tendril-26.2-neoforge-1.8.0.jar";
+            "hash" = "sha512-96NbdPyHinzTKWrtO4dKGgJeMOLTS4VYMOWC9fEgfPaQgTRzo3ZOtc44d7ZSdTbHywNLE2Y/WBPoLnRClkMQgg==";
+        };
+        _Rm6HGRlL = {
+            "id" = "Rm6HGRlL";
+            "file" = "ender-tendril-26.3-neoforge-1.8.0.jar";
+            "hash" = "sha512-ztuxyF5/s/I2+hEaMqjoA/v8IaNwNLMbVBxMp6MRdBNNTE0ZIWtwoB7Lh7S5NTfgGA4dLr+jHqeuusg4EiXlIA==";
+        };
     in {
         "knYczHG2" = _knYczHG2;
         "NPtov9ku" = _NPtov9ku;
@@ -50,6 +60,8 @@ let
         "7LUDA46T" = _7LUDA46T;
         "rZhQtfGl" = _rZhQtfGl;
         "ywtFZHWF" = _ywtFZHWF;
+        "WkH2in06" = _WkH2in06;
+        "Rm6HGRlL" = _Rm6HGRlL;
         "forge-1.19.4" = _knYczHG2;
         "forge-1.20.1" = _NPtov9ku;
         "neoforge-1.21" = _7WRgoRm2;
@@ -59,10 +71,12 @@ let
         "neoforge-1.21.10" = _7LUDA46T;
         "neoforge-1.21.11" = _rZhQtfGl;
         "neoforge-26.1" = _ywtFZHWF;
+        "neoforge-26.2" = _WkH2in06;
+        "neoforge-26.3" = _Rm6HGRlL;
         "pkg-1.6.1" = _NPtov9ku;
         "pkg-1.7.0" = _7WRgoRm2;
-        "pkg-1.8.0" = _ywtFZHWF;
-        "default" = _ywtFZHWF;
+        "pkg-1.8.0" = _Rm6HGRlL;
+        "default" = _Rm6HGRlL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ender-tendril";

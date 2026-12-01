@@ -966,6 +966,66 @@ let
             "file" = "spatial-gui-1.12.0-hotfix+26.3-fabric.jar";
             "hash" = "sha512-NrOEXt2CuTN4PCRbDo8z5I9VW2HFYtRvxHfpGlPL4JfVI8eeUcwyHJTSRUqTMILgLLF4/gKIEeENsot8Eqw59g==";
         };
+        _8t5pJ3e8 = {
+            "id" = "8t5pJ3e8";
+            "file" = "spatial-gui-1.13.0+1.20.1-fabric.jar";
+            "hash" = "sha512-3GJzv1qAU6vXvvDwoH2JuN9KQlbUyc5GJxsTB11G0F0iXKTj9Vkx3rDCeV0DlPolxQr5OcSeEnhIhcHmydur4A==";
+        };
+        _BbFsYger = {
+            "id" = "BbFsYger";
+            "file" = "spatial-gui-1.13.0+1.20.1-forge.jar";
+            "hash" = "sha512-CEPBOZoVV+zqVdt19Qb1pq7+sUrGad5N+dTBqwUx9o/0a9TWTT5s6XfKb19JTfK7NzIejkqiJ4flch5aNn3lTQ==";
+        };
+        _A7V0YuCF = {
+            "id" = "A7V0YuCF";
+            "file" = "spatial-gui-1.13.0+1.21.1-fabric.jar";
+            "hash" = "sha512-XWmVdrMKdXPqZx8PDrOtNflI0wEc11AmJ9Nq1kA5FFOlOPremgt9NGnmvUybxpTv1Xan3bKliC76IRHn+EXgOA==";
+        };
+        _S2aItgQ2 = {
+            "id" = "S2aItgQ2";
+            "file" = "spatial-gui-1.13.0+1.21.11-neoforge.jar";
+            "hash" = "sha512-6+UWtsmipOhjrtUZ84A4rkHz+axAXLPBnXRRfrAtlXA+KIpQeuuuleIWMiwMI8DITlE7l4Hx6VdcTcF0mbMnsQ==";
+        };
+        _G6OV5wD1 = {
+            "id" = "G6OV5wD1";
+            "file" = "spatial-gui-1.13.0+26.1.2-neoforge.jar";
+            "hash" = "sha512-xEAwk5vv28ZqlRxzBy/jKu37kUM0EQLYKLd8/le5XhuofMszpmQlymnjhbdaRN7iAp4Ce/AFCflaH+B+LG2gVg==";
+        };
+        _VaYYsvx4 = {
+            "id" = "VaYYsvx4";
+            "file" = "spatial-gui-1.13.0+1.21.11-fabric.jar";
+            "hash" = "sha512-gWuHl+/07wk1agJV+B0g5wCYkKyBPcBnEhYf0U/4LQiDKZUaIW6tPfdOQR+hor0Paij/FB0kE8TZ7vNIuzI8Ow==";
+        };
+        _sDMCHtQc = {
+            "id" = "sDMCHtQc";
+            "file" = "spatial-gui-1.13.0+26.1.2-fabric.jar";
+            "hash" = "sha512-oQkGo4lFJrYczMUR7UNBhXXB74AxrXymYuix/xQURM8xizcsecAwlFwLfZFsf69yzapDOCDy9XjsJ7CGgAwVXQ==";
+        };
+        _uWcUmnz4 = {
+            "id" = "uWcUmnz4";
+            "file" = "spatial-gui-1.13.0+26.3-neoforge.jar";
+            "hash" = "sha512-KM/Cj9X/0jUAMzk6E9gq0DUa5ty0vQ3tp7F8PbDcCEZqy+SwqeE5RQUy0GOM6l/yN5aDPxnngdpHFQaxgs66DQ==";
+        };
+        _KH9IFM5r = {
+            "id" = "KH9IFM5r";
+            "file" = "spatial-gui-1.13.0+26.3-fabric.jar";
+            "hash" = "sha512-mmrhyl6xsZ/JiUC6IHE08lTY/+7VTBbVmTVeoem/l8/VA5zgEoaq+sISSQ9kzJ4bAuF+elT5MHzITyEcMutAxA==";
+        };
+        _g74A0to5 = {
+            "id" = "g74A0to5";
+            "file" = "spatial-gui-1.13.0+26.2-neoforge.jar";
+            "hash" = "sha512-C/B60FiBLkpZ5RaZF+48rXFdlIdKMNq9VzvUTC+cXYQWdwSI0djXnIiT8TU5D1xz2p3uK7C/MrZ0nudKyQfNjw==";
+        };
+        _jhXU8kCo = {
+            "id" = "jhXU8kCo";
+            "file" = "spatial-gui-1.13.0+26.2-fabric.jar";
+            "hash" = "sha512-Mn6xoT5y41fbI+SxXuuClaJPMi2bSrFY0ByX3EMBQttix1Xx6pTS/nlIlhscwDdvnhEEXgO5pP87u29apnNxXw==";
+        };
+        _jBbhxWNx = {
+            "id" = "jBbhxWNx";
+            "file" = "spatial-gui-1.13.0+1.21.1-neoforge.jar";
+            "hash" = "sha512-PxTLVPRMe+Pe/bzsbim3RTvxxMW7umIUeYKdlKx4tPLmxRQzjV5W3lVWKhPh5EQ+At1iYYoduWGYqGl7J0dFIQ==";
+        };
     in {
         "hF7deDTk" = _hF7deDTk;
         "6youUZul" = _6youUZul;
@@ -1160,22 +1220,34 @@ let
         "nIqFmWSF" = _nIqFmWSF;
         "GSZzclSw" = _GSZzclSw;
         "ftH16uMQ" = _ftH16uMQ;
-        "fabric-26.2" = _DLj0XwKk;
-        "fabric-26.3" = _ftH16uMQ;
-        "fabric-1.21.1" = _sbLvqUbZ;
-        "fabric-1.21.11" = _qG5vRPV0;
-        "fabric-26.1" = _GSZzclSw;
-        "fabric-26.1.1" = _GSZzclSw;
-        "fabric-26.1.2" = _GSZzclSw;
-        "fabric-1.20.1" = _RfBTAJI3;
-        "neoforge-26.2" = _OfxbVqQH;
-        "neoforge-26.3" = _8GkVBa4d;
-        "neoforge-1.21.1" = _NyZDdbS0;
-        "neoforge-1.21.11" = _5F49QiWJ;
-        "neoforge-26.1" = _kBf40fNh;
-        "neoforge-26.1.1" = _kBf40fNh;
-        "neoforge-26.1.2" = _kBf40fNh;
-        "forge-1.20.1" = _nIqFmWSF;
+        "8t5pJ3e8" = _8t5pJ3e8;
+        "BbFsYger" = _BbFsYger;
+        "A7V0YuCF" = _A7V0YuCF;
+        "S2aItgQ2" = _S2aItgQ2;
+        "G6OV5wD1" = _G6OV5wD1;
+        "VaYYsvx4" = _VaYYsvx4;
+        "sDMCHtQc" = _sDMCHtQc;
+        "uWcUmnz4" = _uWcUmnz4;
+        "KH9IFM5r" = _KH9IFM5r;
+        "g74A0to5" = _g74A0to5;
+        "jhXU8kCo" = _jhXU8kCo;
+        "jBbhxWNx" = _jBbhxWNx;
+        "fabric-26.2" = _jhXU8kCo;
+        "fabric-26.3" = _KH9IFM5r;
+        "fabric-1.21.1" = _A7V0YuCF;
+        "fabric-1.21.11" = _VaYYsvx4;
+        "fabric-26.1" = _sDMCHtQc;
+        "fabric-26.1.1" = _sDMCHtQc;
+        "fabric-26.1.2" = _sDMCHtQc;
+        "fabric-1.20.1" = _8t5pJ3e8;
+        "neoforge-26.2" = _g74A0to5;
+        "neoforge-26.3" = _uWcUmnz4;
+        "neoforge-1.21.1" = _jBbhxWNx;
+        "neoforge-1.21.11" = _S2aItgQ2;
+        "neoforge-26.1" = _G6OV5wD1;
+        "neoforge-26.1.1" = _G6OV5wD1;
+        "neoforge-26.1.2" = _G6OV5wD1;
+        "forge-1.20.1" = _BbFsYger;
         "pkg-0.1" = _hF7deDTk;
         "pkg-1.1-26.2" = _6youUZul;
         "pkg-1.1-26.3" = _RzfMv7Hn;
@@ -1368,7 +1440,19 @@ let
         "pkg-1.12.0-hotfix-forge+1.20.1" = _nIqFmWSF;
         "pkg-1.12.0-hotfix-fabric+26.1.x" = _GSZzclSw;
         "pkg-1.12.0-hotfix-fabric+26.3" = _ftH16uMQ;
-        "default" = _ftH16uMQ;
+        "pkg-1.13.0-fabric+1.20.1" = _8t5pJ3e8;
+        "pkg-1.13.0-forge+1.20.1" = _BbFsYger;
+        "pkg-1.13.0-fabric+1.21.1" = _A7V0YuCF;
+        "pkg-1.13.0-neoforge+1.21.11" = _S2aItgQ2;
+        "pkg-1.13.0-neoforge+26.1.x" = _G6OV5wD1;
+        "pkg-1.13.0-fabric+1.21.11" = _VaYYsvx4;
+        "pkg-1.13.0-fabric+26.1.x" = _sDMCHtQc;
+        "pkg-1.13.0-neoforge+26.3" = _uWcUmnz4;
+        "pkg-1.13.0-fabric+26.3" = _KH9IFM5r;
+        "pkg-1.13.0-neoforge+26.2" = _g74A0to5;
+        "pkg-1.13.0-fabric+26.2" = _jhXU8kCo;
+        "pkg-1.13.0-neoforge+1.21.1" = _jBbhxWNx;
+        "default" = _jBbhxWNx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spatial-gui";

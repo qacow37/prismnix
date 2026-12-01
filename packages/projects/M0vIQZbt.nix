@@ -371,6 +371,11 @@ let
             "file" = "VestigesOfThePresent 1.21.1-1.7.8.jar";
             "hash" = "sha512-ds6gQQ/+uvBLOsQ/cjscm0qMVv06BqNTL7mzGrKaMn1SBU4//5VvuRf1z5JhqkYcq1VIcx71hAWesDfPnKRTkQ==";
         };
+        _57FDjLGn = {
+            "id" = "57FDjLGn";
+            "file" = "VestigesOfThePresent 1.21.1-1.8.0.jar";
+            "hash" = "sha512-qlSJx5KZuF4Jvgy64VjOak3nNVY+PdOjbsOd4jtLh9yvZMqmxvmt3I2n37TpTnwt0xFlBlmsL1DlXSQ3+pdFXg==";
+        };
     in {
         "tHVihDVw" = _tHVihDVw;
         "C4EL305V" = _C4EL305V;
@@ -446,12 +451,13 @@ let
         "wQMgzYIm" = _wQMgzYIm;
         "voQ8xfRh" = _voQ8xfRh;
         "olc4raVG" = _olc4raVG;
+        "57FDjLGn" = _57FDjLGn;
         "forge-1.19.2" = _RhBRXAsI;
         "forge-1.20.1" = _voQ8xfRh;
         "forge-1.21.1" = _Nvxk90Ru;
         "neoforge-1.20.1" = _voQ8xfRh;
         "neoforge-1.19.2" = _RhBRXAsI;
-        "neoforge-1.21.1" = _olc4raVG;
+        "neoforge-1.21.1" = _57FDjLGn;
         "pkg-1.0.2" = _tHVihDVw;
         "pkg-1.0.3" = _C4EL305V;
         "pkg-1.0.4" = _9VxHNFdQ;
@@ -515,7 +521,8 @@ let
         "pkg-1.7.5" = _Nvxk90Ru;
         "pkg-1.7.6" = _wQMgzYIm;
         "pkg-1.7.8" = _olc4raVG;
-        "default" = _olc4raVG;
+        "pkg-1.8.0" = _57FDjLGn;
+        "default" = _57FDjLGn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vestiges-of-the-present";

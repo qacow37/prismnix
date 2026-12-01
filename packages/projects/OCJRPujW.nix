@@ -691,6 +691,16 @@ let
             "file" = "relics-1.21.1-0.12.11.jar";
             "hash" = "sha512-eb6LNGVa5VkElBIGQd/MSOzuiGwhAhQ0jQiVcl0aY0EJ4kQNpy1uBOR45lfQ5qR6coaFZkMgXHnMa/RGymVHTw==";
         };
+        _NSe4Jm3Z = {
+            "id" = "NSe4Jm3Z";
+            "file" = "relics-1.21.1-0.12.12.jar";
+            "hash" = "sha512-RAzdkuNR9j69kivRbF/iWEu9KdRgApPJEaoKGI2mLA2iilcUyquq1YRdbFJyywZLbeHZcyWPkNEXu4kFNsM+kA==";
+        };
+        _T5GaOUso = {
+            "id" = "T5GaOUso";
+            "file" = "relics-1.21.1-0.12.13.jar";
+            "hash" = "sha512-dUN5ONwSbYofGX8WPXvXIRX2AbIF3tq3BmbB7wTnIC/6M1/Fphr/E/6atdscIVnzvd90gCf18xgyCYiPL97zYA==";
+        };
     in {
         "psh9x2ZQ" = _psh9x2ZQ;
         "HcQTfLF9" = _HcQTfLF9;
@@ -830,13 +840,15 @@ let
         "CWPAvFMI" = _CWPAvFMI;
         "GPIrZGug" = _GPIrZGug;
         "vbHeJsI4" = _vbHeJsI4;
+        "NSe4Jm3Z" = _NSe4Jm3Z;
+        "T5GaOUso" = _T5GaOUso;
         "forge-1.16.5" = _psh9x2ZQ;
         "forge-1.18.2" = _Ln7wYx09;
         "forge-1.19.2" = _rhA5wLg4;
         "forge-1.20.1" = _C7tM1LJR;
         "neoforge-1.20.1" = _C7tM1LJR;
         "neoforge-1.21" = _gq0ROsSL;
-        "neoforge-1.21.1" = _vbHeJsI4;
+        "neoforge-1.21.1" = _T5GaOUso;
         "pkg-0.3.4.4" = _psh9x2ZQ;
         "pkg-0.4.1.3" = _HcQTfLF9;
         "pkg-0.4.1.4" = _PEEueusU;
@@ -972,7 +984,9 @@ let
         "pkg-0.12.9" = _CWPAvFMI;
         "pkg-0.12.10" = _GPIrZGug;
         "pkg-0.12.11" = _vbHeJsI4;
-        "default" = _vbHeJsI4;
+        "pkg-0.12.12" = _NSe4Jm3Z;
+        "pkg-0.12.13" = _T5GaOUso;
+        "default" = _T5GaOUso;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "relics-mod";

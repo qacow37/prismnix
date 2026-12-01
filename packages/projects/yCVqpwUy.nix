@@ -906,6 +906,11 @@ let
             "file" = "Nova-0.25.0-alpha.9+MC-26.3.jar";
             "hash" = "sha512-0FDk5S+li/sSYF6o3tLRG5zHHk8Ekd9Lyntnzril2QD5am/i9e7HQH4Yo8Y5Gf8QFHFzwb3nZBP8rS31L/arFA==";
         };
+        _qISyBkBh = {
+            "id" = "qISyBkBh";
+            "file" = "Nova-0.25.0-alpha.10+MC-26.3.jar";
+            "hash" = "sha512-fkmmbeJXVQQiafRD8holwWKqYDJZLYTAu6YGx5mEmzF0Bpt7/cNv4IX0okQngD5DFqk4LKT/CUOLBfK69yOSYA==";
+        };
     in {
         "XQUzOp1N" = _XQUzOp1N;
         "quYhJv5u" = _quYhJv5u;
@@ -1088,6 +1093,7 @@ let
         "exIlSt2T" = _exIlSt2T;
         "U8I64YcF" = _U8I64YcF;
         "Rc8p5ips" = _Rc8p5ips;
+        "qISyBkBh" = _qISyBkBh;
         "paper-1.19.3" = _XQUzOp1N;
         "paper-1.19.4" = _oqVN6JSD;
         "paper-1.20" = _YJsDfOn9;
@@ -1107,7 +1113,7 @@ let
         "paper-26.1.2" = _5GcXzCBb;
         "paper-26.2-rc-2" = _yZRfILpl;
         "paper-26.2" = _I0MMDtD5;
-        "paper-26.3" = _Rc8p5ips;
+        "paper-26.3" = _qISyBkBh;
         "purpur-1.19.3" = _XQUzOp1N;
         "purpur-1.19.4" = _oqVN6JSD;
         "purpur-1.20" = _YJsDfOn9;
@@ -1127,7 +1133,7 @@ let
         "purpur-26.1.2" = _5GcXzCBb;
         "purpur-26.2-rc-2" = _yZRfILpl;
         "purpur-26.2" = _I0MMDtD5;
-        "purpur-26.3" = _Rc8p5ips;
+        "purpur-26.3" = _qISyBkBh;
         "spigot-1.19.3" = _XQUzOp1N;
         "spigot-1.19.4" = _oqVN6JSD;
         "spigot-1.20" = _YJsDfOn9;
@@ -1313,7 +1319,8 @@ let
         "pkg-0.25.0-alpha.7" = _exIlSt2T;
         "pkg-0.25.0-alpha.8" = _U8I64YcF;
         "pkg-0.25.0-alpha.9" = _Rc8p5ips;
-        "default" = _Rc8p5ips;
+        "pkg-0.25.0-alpha.10" = _qISyBkBh;
+        "default" = _qISyBkBh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nova-framework";

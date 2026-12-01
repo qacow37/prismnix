@@ -211,6 +211,11 @@ let
             "file" = "Particle-Snow-1.4.4-26.3.jar";
             "hash" = "sha512-A/xMLtZ390l0BkQ7hhyr8TZ0v1a18wU5+PdWuikTxDVd3GCFKem1FNRdyBFcfhjMSWYPsMoX6Vhgd9438ijW0w==";
         };
+        _QS0r8Y6n = {
+            "id" = "QS0r8Y6n";
+            "file" = "cinematic-snowstorm-1.4.4-1.21.9-10.jar";
+            "hash" = "sha512-VyVAnKlT7F6LVwphsE7JtShIE0LVNwCTODPLPCdBAl76GT+wlt0FIIIY7gtziMronpGh3OCp05RjmGGmEz7Jsw==";
+        };
     in {
         "PFEwkRqB" = _PFEwkRqB;
         "rKcf0Qor" = _rKcf0Qor;
@@ -254,6 +259,7 @@ let
         "lEPS0Dtu" = _lEPS0Dtu;
         "lCvy1QQK" = _lCvy1QQK;
         "NAhzUsDX" = _NAhzUsDX;
+        "QS0r8Y6n" = _QS0r8Y6n;
         "fabric-1.20.1" = _juMFJjHH;
         "fabric-1.20.2" = _BdR5ZjtS;
         "fabric-1.20.3" = _zcXhb3vT;
@@ -269,8 +275,8 @@ let
         "fabric-1.21.6" = _eA5pC2YK;
         "fabric-1.21.7" = _eA5pC2YK;
         "fabric-1.21.8" = _eA5pC2YK;
-        "fabric-1.21.9" = _zyaiQheL;
-        "fabric-1.21.10" = _zyaiQheL;
+        "fabric-1.21.9" = _QS0r8Y6n;
+        "fabric-1.21.10" = _QS0r8Y6n;
         "fabric-26.1" = _lEPS0Dtu;
         "fabric-26.2" = _lCvy1QQK;
         "fabric-26.3" = _NAhzUsDX;
@@ -286,8 +292,8 @@ let
         "pkg-1.3.2" = _IWsEyXt7;
         "pkg-1.4.0" = _doDXcMo9;
         "pkg-1.4.1" = _dvcRz8dz;
-        "pkg-1.4.4" = _NAhzUsDX;
-        "default" = _NAhzUsDX;
+        "pkg-1.4.4" = _QS0r8Y6n;
+        "default" = _QS0r8Y6n;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "particle-snow";

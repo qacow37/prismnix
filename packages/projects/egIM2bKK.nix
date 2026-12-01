@@ -621,6 +621,16 @@ let
             "file" = "mob-ai-tweaks-1.11.3-1.20.1.jar";
             "hash" = "sha512-HDsCDssiZINGVHuLJ+2dG82ZXCHqtlbIJ46KSZWWZPtjPCQhdJAupZQTfw13GUoXz31CrMN6ICiI559/eYQgmA==";
         };
+        _92u8vyvM = {
+            "id" = "92u8vyvM";
+            "file" = "mob-ai-tweaks-1.11.4-1.20.1.jar";
+            "hash" = "sha512-jrgpzOW89rQSMo5rS/aJWuP5KafQm/FW5JD4z78Q5b+0jKgQkQ4VwPwgDj7UQo/7d7BuGU+EyyU326unyiGqKg==";
+        };
+        _cWgkAjoK = {
+            "id" = "cWgkAjoK";
+            "file" = "mob-ai-tweaks-1.11.7-1.21.1.jar";
+            "hash" = "sha512-b/2HZPE1thjabUIOO4fcJ6YHnWF0BGefFoI6uRaq/IqY0bNQZfKWy7rbSkZwKHGFFLQjssahGnvoyWx+uyYJkQ==";
+        };
     in {
         "giK3RDkv" = _giK3RDkv;
         "1yZQHN4P" = _1yZQHN4P;
@@ -746,9 +756,11 @@ let
         "Z4y75qox" = _Z4y75qox;
         "IXxyhHRL" = _IXxyhHRL;
         "veo7FD7D" = _veo7FD7D;
-        "fabric-1.20.1" = _veo7FD7D;
-        "fabric-1.21" = _IXxyhHRL;
-        "fabric-1.21.1" = _IXxyhHRL;
+        "92u8vyvM" = _92u8vyvM;
+        "cWgkAjoK" = _cWgkAjoK;
+        "fabric-1.20.1" = _92u8vyvM;
+        "fabric-1.21" = _cWgkAjoK;
+        "fabric-1.21.1" = _cWgkAjoK;
         "fabric-1.21.5" = _4ZPLEs5X;
         "fabric-1.19.4" = _ZhA8XEYm;
         "fabric-1.20.4" = _lh0clZQL;
@@ -758,12 +770,12 @@ let
         "fabric-1.21.10" = _jJPKKIyb;
         "fabric-1.21.11" = _bFb56Zw2;
         "fabric-26.2" = _CExkBTN8;
-        "forge-1.20.1" = _veo7FD7D;
-        "forge-1.21" = _IXxyhHRL;
-        "forge-1.21.1" = _IXxyhHRL;
-        "neoforge-1.20.1" = _veo7FD7D;
-        "neoforge-1.21" = _IXxyhHRL;
-        "neoforge-1.21.1" = _IXxyhHRL;
+        "forge-1.20.1" = _92u8vyvM;
+        "forge-1.21" = _cWgkAjoK;
+        "forge-1.21.1" = _cWgkAjoK;
+        "neoforge-1.20.1" = _92u8vyvM;
+        "neoforge-1.21" = _cWgkAjoK;
+        "neoforge-1.21.1" = _cWgkAjoK;
         "pkg-1.3.5" = _1yZQHN4P;
         "pkg-1.3.6" = _DxiQEwZo;
         "pkg-1.3.7" = _7efEk5cq;
@@ -813,10 +825,11 @@ let
         "pkg-1.11.2" = _DeB67UKt;
         "pkg-1.11.3" = _veo7FD7D;
         "pkg-1.11.0-beta" = _CExkBTN8;
-        "pkg-1.11.4" = _fD88jOSJ;
+        "pkg-1.11.4" = _92u8vyvM;
         "pkg-1.11.5" = _Z4y75qox;
         "pkg-1.11.6" = _IXxyhHRL;
-        "default" = _veo7FD7D;
+        "pkg-1.11.7" = _cWgkAjoK;
+        "default" = _cWgkAjoK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-ai-tweaks";

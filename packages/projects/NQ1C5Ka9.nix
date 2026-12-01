@@ -31,6 +31,11 @@ let
             "file" = "Cuffed-1.21.1-1.0.2-neoforge.jar";
             "hash" = "sha512-JPtErYW94z47Krwdf479aKlG2TqIPkFqNtC4s+oKBO3Mhu3pHmMmgHhws+m3tEPBVLxkuHEeMm5PaMSlfuzVNA==";
         };
+        _A4h3V9Ws = {
+            "id" = "A4h3V9Ws";
+            "file" = "Cuffed-1.21.1-1.1.0-neoforge.jar";
+            "hash" = "sha512-dyRQk9XNddzvFrWyt8PPaYAzfSP6b3RJF7z2NjWAf601/mVKx0+2GD2LsSAZ1AqkghUunnZYI/NtTTdeaLakgw==";
+        };
     in {
         "Sz35yFbA" = _Sz35yFbA;
         "rKk6T82f" = _rKk6T82f;
@@ -38,14 +43,16 @@ let
         "lQKHTsDW" = _lQKHTsDW;
         "AoKdVFzl" = _AoKdVFzl;
         "WRSqhFzp" = _WRSqhFzp;
-        "neoforge-1.21.1" = _WRSqhFzp;
+        "A4h3V9Ws" = _A4h3V9Ws;
+        "neoforge-1.21.1" = _A4h3V9Ws;
         "pkg-1.3.14" = _Sz35yFbA;
         "pkg-1.3.15" = _rKk6T82f;
         "pkg-1.3.16" = _1Q0Oe0kl;
         "pkg-1.0.0" = _lQKHTsDW;
         "pkg-1.0.1" = _AoKdVFzl;
         "pkg-1.0.2" = _WRSqhFzp;
-        "default" = _WRSqhFzp;
+        "pkg-1.1.0" = _A4h3V9Ws;
+        "default" = _A4h3V9Ws;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cuffed-ported";

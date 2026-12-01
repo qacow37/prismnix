@@ -91,6 +91,11 @@ let
             "file" = "bettercrosshairindicator-1.2.jar";
             "hash" = "sha512-8IbZ8KAFtWN0iOdZLP5jD6BDnxwxnXd3x0NVq/sMG+qufR0XY/k7C6oN5hAzXbEps8BPQe7RpjqD5O1vsDZeTA==";
         };
+        _2fhUWDLA = {
+            "id" = "2fhUWDLA";
+            "file" = "bettercrosshairindicator-1.2.jar";
+            "hash" = "sha512-CvwLHKAW/MQayjAJjL24a4hdjZ+9dU3hJBy8asUspf7e6DXOVE1IP2op/By/DzvgHNrG+cefZgQQ1q29l3BfXQ==";
+        };
     in {
         "vOl8tVu4" = _vOl8tVu4;
         "DT1L8myO" = _DT1L8myO;
@@ -110,6 +115,7 @@ let
         "7uFfLqEd" = _7uFfLqEd;
         "vzMg7SKH" = _vzMg7SKH;
         "nw8WRWYj" = _nw8WRWYj;
+        "2fhUWDLA" = _2fhUWDLA;
         "fabric-1.21.4" = _vOl8tVu4;
         "fabric-1.21.3" = _DT1L8myO;
         "fabric-1.21.1" = _7f828BZr;
@@ -123,13 +129,15 @@ let
         "fabric-1.21.8" = _Fi2rGcz3;
         "fabric-1.21.10" = _XPNvogHe;
         "fabric-1.21.11" = _7uFfLqEd;
-        "fabric-26.1.2" = _Q2FMP481;
+        "fabric-26.1.2" = _2fhUWDLA;
         "fabric-26.2" = _vzMg7SKH;
         "fabric-26.3" = _nw8WRWYj;
+        "fabric-26.1.1" = _2fhUWDLA;
+        "fabric-26.1" = _2fhUWDLA;
         "pkg-1.0" = _PD50v2yG;
         "pkg-1.1" = _Q2FMP481;
-        "pkg-1.2" = _nw8WRWYj;
-        "default" = _nw8WRWYj;
+        "pkg-1.2" = _2fhUWDLA;
+        "default" = _2fhUWDLA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bettercrosshairindicator";

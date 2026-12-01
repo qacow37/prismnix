@@ -121,6 +121,21 @@ let
             "file" = "SnowySpirits-0.7.0-26.3.jar";
             "hash" = "sha512-D4JYw38RxGeeRQ7a6IOIYc9ATnae0znCCPpwxsABuuLEe3xmL+jBwPg+zegukBFmtdBy/2lbP3aR9BBSbBF4Kg==";
         };
+        _1jSVA1JI = {
+            "id" = "1jSVA1JI";
+            "file" = "SnowySpirits-0.7.1-26.3.jar";
+            "hash" = "sha512-x6BHflKy/qoHMLT0VArMDM0eVch4x5BI2/Ca/OtBZG4zk4dmxZav4GrIkE1l5th3c7y01fFU9l/RmmYP0Dz8fQ==";
+        };
+        _Lk3FnOXM = {
+            "id" = "Lk3FnOXM";
+            "file" = "SnowySpirits-0.7.1-26.1.jar";
+            "hash" = "sha512-+emeyeG0H8wsg1FeRbG96zklfgUCcIJCB4ZJpLv+z2VXf36rfMdKUuAqCGdYYt51WjPqbnTM97AUDuLgRA6fLQ==";
+        };
+        _7LSuxnJt = {
+            "id" = "7LSuxnJt";
+            "file" = "SnowySpirits-0.7.1-26.2.jar";
+            "hash" = "sha512-7jZhPKd750wwaJg9MqbxwMUwpCsVAy7BpZ91syGRHee5fkf28SzXzgbkZ2Ep+oWyv/ym+YwqN4spsAC+d2UIzA==";
+        };
     in {
         "mZLcebPX" = _mZLcebPX;
         "xODNJAoc" = _xODNJAoc;
@@ -146,14 +161,17 @@ let
         "1k5IInWi" = _1k5IInWi;
         "yPQJPI6n" = _yPQJPI6n;
         "MBC1eUES" = _MBC1eUES;
+        "1jSVA1JI" = _1jSVA1JI;
+        "Lk3FnOXM" = _Lk3FnOXM;
+        "7LSuxnJt" = _7LSuxnJt;
         "fabric-1.21.10" = _n5PDbYSc;
         "fabric-1.21.8" = _KMTagbsV;
         "fabric-1.21.11" = _TLnPqhE0;
-        "fabric-26.1" = _yPQJPI6n;
-        "fabric-26.1.1" = _yPQJPI6n;
-        "fabric-26.1.2" = _yPQJPI6n;
-        "fabric-26.2" = _1k5IInWi;
-        "fabric-26.3" = _MBC1eUES;
+        "fabric-26.1" = _Lk3FnOXM;
+        "fabric-26.1.1" = _Lk3FnOXM;
+        "fabric-26.1.2" = _Lk3FnOXM;
+        "fabric-26.2" = _7LSuxnJt;
+        "fabric-26.3" = _1jSVA1JI;
         "pkg-0.2.1" = _xODNJAoc;
         "pkg-0.3.0" = _KMTagbsV;
         "pkg-0.4.0" = _BjYtbUcm;
@@ -165,7 +183,8 @@ let
         "pkg-0.6.1" = _f4W4BgRg;
         "pkg-0.6.2" = _qfR9qKbY;
         "pkg-0.7.0" = _MBC1eUES;
-        "default" = _MBC1eUES;
+        "pkg-0.7.1" = _7LSuxnJt;
+        "default" = _7LSuxnJt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snowy-spirits";

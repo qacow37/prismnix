@@ -41,6 +41,11 @@ let
             "file" = "apertureprops-ALPHA-1.2.jar";
             "hash" = "sha512-Gr36LNnDi28eVoLH30QyUStcZa6FJEIhJy8YpMnrKWR67qE3FVSgIbBd4/pLpgH1bSkwjnFf3xKN/UN4M3Iu6g==";
         };
+        _FvvfoeBq = {
+            "id" = "FvvfoeBq";
+            "file" = "apertureprops-1.2.1.jar";
+            "hash" = "sha512-bOeaNfCJhMxrRuOuLvxs6GPYd2z+sfXrTAOfzU98XlPfDDea85Xs6UEVGM0TwTbuWGno18jTioNxJDHBvIPKeg==";
+        };
     in {
         "uhYC5WJJ" = _uhYC5WJJ;
         "qnJo4ENt" = _qnJo4ENt;
@@ -50,7 +55,8 @@ let
         "V6cqzeub" = _V6cqzeub;
         "IHAN7b16" = _IHAN7b16;
         "hmgSJ9Kb" = _hmgSJ9Kb;
-        "forge-1.16.5" = _hmgSJ9Kb;
+        "FvvfoeBq" = _FvvfoeBq;
+        "forge-1.16.5" = _FvvfoeBq;
         "pkg-1.0.1" = _uhYC5WJJ;
         "pkg-1.0.2" = _qnJo4ENt;
         "pkg-1.0.3" = _oVzrUCs4;
@@ -59,7 +65,8 @@ let
         "pkg-1.1.1" = _V6cqzeub;
         "pkg-1.1.2" = _IHAN7b16;
         "pkg-1.2" = _hmgSJ9Kb;
-        "default" = _hmgSJ9Kb;
+        "pkg-1.2.1" = _FvvfoeBq;
+        "default" = _FvvfoeBq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apertureprops";
