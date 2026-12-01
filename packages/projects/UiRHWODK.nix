@@ -91,6 +91,11 @@ let
             "file" = "handson_furniture-fabric-26.2-1.2.1.jar";
             "hash" = "sha512-5III57UaZMk5RV1bYMQ460Rcc+i6VFwWFpF60dY8nnWtAW5o8NnIandJlRW/AEYtGEqaAMeZcYNxxBd69MBxTg==";
         };
+        _NYIC7sES = {
+            "id" = "NYIC7sES";
+            "file" = "handson_furniture-fabric-1.21.1-1.2.2.jar";
+            "hash" = "sha512-acunUHX7lKMtlSERgUDzKkf0Cr9aV4DeGTozAddk7tEgu/OdL+2Vz4xgDN8jP5GZdbxcAxldsjMY28j2EhgYpA==";
+        };
     in {
         "7d2qpcyM" = _7d2qpcyM;
         "oFGdlDZq" = _oFGdlDZq;
@@ -110,8 +115,9 @@ let
         "oS3UbSBO" = _oS3UbSBO;
         "feyqqtKJ" = _feyqqtKJ;
         "L342uQNp" = _L342uQNp;
+        "NYIC7sES" = _NYIC7sES;
         "fabric-1.20.1" = _bH2NR1hI;
-        "fabric-1.21.1" = _GddT60RJ;
+        "fabric-1.21.1" = _NYIC7sES;
         "fabric-1.21.11" = _fn2nhIU2;
         "fabric-26.1.2" = _oS3UbSBO;
         "fabric-26.2" = _L342uQNp;
@@ -138,7 +144,8 @@ let
         "pkg-1.2.1+26.1.2-fabric" = _oS3UbSBO;
         "pkg-1.2.1+26.2-neoforge" = _feyqqtKJ;
         "pkg-1.2.1+26.2-fabric" = _L342uQNp;
-        "default" = _L342uQNp;
+        "pkg-1.2.2+1.21.1-fabric" = _NYIC7sES;
+        "default" = _NYIC7sES;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "handson-furniture";

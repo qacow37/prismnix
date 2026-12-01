@@ -1316,6 +1316,16 @@ let
             "file" = "biology-dictionary-1.5.0-beta-mc26.3-fabric.jar";
             "hash" = "sha512-HI9IVLMOSCwzwUOHagBA7avKE6hSG7QDSG8o/mBJL5/dpL3iIt5N8nywfsnGdEw9SxZC1/WbKIxuQXZArisgYA==";
         };
+        _Sjr4RBVL = {
+            "id" = "Sjr4RBVL";
+            "file" = "biology-dictionary-1.5.0-beta2-mc1.20.1-forge.jar";
+            "hash" = "sha512-JtVIKrQxY0TujlmN6EFBgwtnbIX0I4bUARMJeP0S8e3VFdOV1dBzfVsVHmyaDSoXfqXNIUAWs4QhWl8phPd32g==";
+        };
+        _41mraJEM = {
+            "id" = "41mraJEM";
+            "file" = "biology-dictionary-1.5.0-beta2-mc1.20.1-fabric.jar";
+            "hash" = "sha512-ZbP+SI62wlVShxYJoOC2lzrrVdo9rwJCZD3VPEDSWobn/ECYmsGwggHVLoWxLqcWyJoXSCCrragnfCyT1yTIOA==";
+        };
     in {
         "rmNEHubR" = _rmNEHubR;
         "jV70aY6h" = _jV70aY6h;
@@ -1580,9 +1590,11 @@ let
         "EPKmSKjp" = _EPKmSKjp;
         "4Aj4hW5N" = _4Aj4hW5N;
         "cE7rxSgZ" = _cE7rxSgZ;
+        "Sjr4RBVL" = _Sjr4RBVL;
+        "41mraJEM" = _41mraJEM;
         "fabric-1.21.11" = _2KZu3N2P;
         "fabric-1.21.1" = _2Z4JSiPj;
-        "fabric-1.20.1" = _IUhHziFt;
+        "fabric-1.20.1" = _41mraJEM;
         "fabric-26.1.2" = _fup4Y0hF;
         "fabric-26.2" = _EPKmSKjp;
         "fabric-26.3" = _cE7rxSgZ;
@@ -1591,7 +1603,7 @@ let
         "neoforge-26.1.2" = _aJGuhIDG;
         "neoforge-26.2" = _eCU3evfd;
         "neoforge-26.3" = _4Aj4hW5N;
-        "forge-1.20.1" = _VYLXZS2F;
+        "forge-1.20.1" = _Sjr4RBVL;
         "pkg-0.5.0" = _rmNEHubR;
         "pkg-0.5.1" = _jV70aY6h;
         "pkg-v0.5.2-mc1.21.11-fabric" = _unBC7Fcq;
@@ -1855,7 +1867,9 @@ let
         "pkg-v1.5.0-beta-mc26.2-fabric" = _EPKmSKjp;
         "pkg-v1.5.0-beta-mc26.3-neoforge" = _4Aj4hW5N;
         "pkg-v1.5.0-beta-mc26.3-fabric" = _cE7rxSgZ;
-        "default" = _cE7rxSgZ;
+        "pkg-v1.5.0-beta2-mc1.20.1-forge" = _Sjr4RBVL;
+        "pkg-v1.5.0-beta2-mc1.20.1-fabric" = _41mraJEM;
+        "default" = _41mraJEM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biology-dictionary";

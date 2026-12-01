@@ -61,6 +61,11 @@ let
             "file" = "tdwcm-0.2.2.jar";
             "hash" = "sha512-G6pNSiuuy7MNNh++bKJletgC+/ZD/+enRE30QEWS6W5mcJ2Rexolez8R8FtpsxmN83sIh0xQuogTi/jYqNYhrQ==";
         };
+        _BjqBlQ4s = {
+            "id" = "BjqBlQ4s";
+            "file" = "tdwcm-0.3.0.jar";
+            "hash" = "sha512-jp42hOorME3KflATZe89BgF/p8r9l1FItZZiLa4MWHncfMmJwNfkYMu+3eAzjVJWiubBvRithHdQ4h7ocUAEYg==";
+        };
     in {
         "lx4nbTep" = _lx4nbTep;
         "KXeO02uD" = _KXeO02uD;
@@ -74,7 +79,8 @@ let
         "KgJuIFK5" = _KgJuIFK5;
         "xpTvgljr" = _xpTvgljr;
         "hhpA8CIv" = _hhpA8CIv;
-        "neoforge-1.21.1" = _hhpA8CIv;
+        "BjqBlQ4s" = _BjqBlQ4s;
+        "neoforge-1.21.1" = _BjqBlQ4s;
         "pkg-0.1.0-Christmas-Alpha" = _lx4nbTep;
         "pkg-0.1.1" = _KXeO02uD;
         "pkg-0.1.2" = _8wwSKVbc;
@@ -87,7 +93,8 @@ let
         "pkg-0.2.0" = _KgJuIFK5;
         "pkg-0.2.1" = _xpTvgljr;
         "pkg-0.2.2" = _hhpA8CIv;
-        "default" = _hhpA8CIv;
+        "pkg-0.3.0" = _BjqBlQ4s;
+        "default" = _BjqBlQ4s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-doctor-who-client-mod";

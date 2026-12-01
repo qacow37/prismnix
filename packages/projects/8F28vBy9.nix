@@ -41,6 +41,16 @@ let
             "file" = "zombiegamereborn-2.1.0-neoforge-1.21.1.jar";
             "hash" = "sha512-t0DjSoHUWL7JRyaIzOHHC7BDmm2P03zGJN28APJSIeuh9b7lDBNoAOJw1ngtjKoiKp9AwmeNBrUiabpl6aGuzg==";
         };
+        _THQrE653 = {
+            "id" = "THQrE653";
+            "file" = "zombiegamereborn-2.1.1.jar";
+            "hash" = "sha512-JmOadhFLH5QFEvERM6gyfvFtmuDuQKS8Ng5QT2QyApfx2WyC9jgk/K5EewHzptVcFVEaFRU4Zd9SZL3drRdLUg==";
+        };
+        _MFharKxB = {
+            "id" = "MFharKxB";
+            "file" = "zombiegamereborn-2.1.1-neoforge-1.21.1.jar";
+            "hash" = "sha512-zgTLj14iSm2Vf9lZJafNmBCtCGdpkReCGEQU6qD+eoJRULF/lAD6trx0mz+1tds+NwzVPNBvUQ5Mhrtsfk2fxQ==";
+        };
     in {
         "dJaRUBAg" = _dJaRUBAg;
         "hOLa1vW1" = _hOLa1vW1;
@@ -50,13 +60,15 @@ let
         "VjF1FdmE" = _VjF1FdmE;
         "S8eHZ6ij" = _S8eHZ6ij;
         "dQFiguB6" = _dQFiguB6;
-        "forge-1.20.1" = _S8eHZ6ij;
+        "THQrE653" = _THQrE653;
+        "MFharKxB" = _MFharKxB;
+        "forge-1.20.1" = _THQrE653;
         "forge-1.20.2" = _6wxX4p2Z;
         "forge-1.20.3" = _6wxX4p2Z;
         "forge-1.20.4" = _6wxX4p2Z;
         "forge-1.20.5" = _6wxX4p2Z;
         "forge-1.20.6" = _6wxX4p2Z;
-        "neoforge-1.21.1" = _dQFiguB6;
+        "neoforge-1.21.1" = _MFharKxB;
         "pkg-1.0" = _dJaRUBAg;
         "pkg-1.1.1" = _hOLa1vW1;
         "pkg-1.2" = _hoSmgwLQ;
@@ -64,7 +76,8 @@ let
         "pkg-1.4" = _1MDrbin9;
         "pkg-2.0.1" = _VjF1FdmE;
         "pkg-2.1.0" = _dQFiguB6;
-        "default" = _dQFiguB6;
+        "pkg-2.1.1" = _MFharKxB;
+        "default" = _MFharKxB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombiegamereborn";

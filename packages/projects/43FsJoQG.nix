@@ -16,10 +16,16 @@ let
             "file" = "SethomeMC-1.1.0.jar";
             "hash" = "sha512-9SkKMfPC/0sy6+rGvgvU1qOadA6TGLYunsLQGgXx31D3WDm60O0QYT0JuLbfv1RWnRbD1s/VyFcfYnyMu2qlpQ==";
         };
+        _dpT7utYw = {
+            "id" = "dpT7utYw";
+            "file" = "EasyHomes-1.1.0.jar";
+            "hash" = "sha512-gOGEPCdyQsQVG6eD+2KUWDEKtsqgUrOJoJXK3lisiDBd8m4kEs5++3pbyDp6CHhL98GPQ0fNL3v1s79WNV+fPg==";
+        };
     in {
         "P8UT0eAe" = _P8UT0eAe;
         "sk6uaDs2" = _sk6uaDs2;
         "hNkzbshn" = _hNkzbshn;
+        "dpT7utYw" = _dpT7utYw;
         "paper-1.20" = _P8UT0eAe;
         "paper-1.20.1" = _P8UT0eAe;
         "paper-1.20.2" = _P8UT0eAe;
@@ -39,6 +45,7 @@ let
         "paper-1.21.9" = _hNkzbshn;
         "paper-1.21.10" = _hNkzbshn;
         "paper-1.21.11" = _hNkzbshn;
+        "paper-26.3" = _dpT7utYw;
         "spigot-1.20" = _P8UT0eAe;
         "spigot-1.20.1" = _P8UT0eAe;
         "spigot-1.20.2" = _P8UT0eAe;
@@ -58,10 +65,12 @@ let
         "spigot-1.21.9" = _sk6uaDs2;
         "spigot-1.21.10" = _sk6uaDs2;
         "spigot-1.21.11" = _sk6uaDs2;
+        "spigot-26.3" = _dpT7utYw;
         "pkg-1.0.0" = _P8UT0eAe;
         "pkg-1.0.1" = _sk6uaDs2;
         "pkg-1.1.0" = _hNkzbshn;
-        "default" = _hNkzbshn;
+        "pkg-1.1.1" = _dpT7utYw;
+        "default" = _dpT7utYw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sethomecommand";

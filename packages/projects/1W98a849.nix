@@ -2366,6 +2366,11 @@ let
             "file" = "mca-neoforge-7.8.0-beta.1+1.21.1.jar";
             "hash" = "sha512-uXHYa9i2fYYEcUYrUlxsRdFmdj1EOObedTmh87Fgbq9n3+r4V6yqrCkhnok9dYN38tCKUbmb5ru32e490A6VZQ==";
         };
+        _QeDTvhOl = {
+            "id" = "QeDTvhOl";
+            "file" = "minecraft-comes-alive-7.7.2+1.20.1-universal.jar";
+            "hash" = "sha512-1udrYS92Cxv1JcERAljvoCQyHSqth/dcfl94zJuUax59aJenRK9xdwZ0NO8Nf0T3gyNFB7QZSywBPrrGGxEveA==";
+        };
     in {
         "aqcbztJd" = _aqcbztJd;
         "prtCjUrW" = _prtCjUrW;
@@ -2840,6 +2845,7 @@ let
         "yzxFObLC" = _yzxFObLC;
         "nTBQoIi5" = _nTBQoIi5;
         "ZvtiqhuE" = _ZvtiqhuE;
+        "QeDTvhOl" = _QeDTvhOl;
         "fabric-1.16.5" = _tOWiRgB0;
         "fabric-1.18" = _RcMlGr8y;
         "fabric-1.18.1" = _DBpmXguI;
@@ -2851,7 +2857,7 @@ let
         "fabric-1.19.3" = _tkR6qR1X;
         "fabric-1.19.4" = _Q4AfoVjD;
         "fabric-1.20" = _upXuBQat;
-        "fabric-1.20.1" = _XBEkQGTd;
+        "fabric-1.20.1" = _QeDTvhOl;
         "fabric-1.20.2" = _hdsVDaKM;
         "fabric-1.20.4" = _54EsniQz;
         "fabric-1.21.1" = _nTBQoIi5;
@@ -2869,7 +2875,7 @@ let
         "forge-1.19.3" = _tkR6qR1X;
         "forge-1.19.4" = _Q4AfoVjD;
         "forge-1.20" = _upXuBQat;
-        "forge-1.20.1" = _XBEkQGTd;
+        "forge-1.20.1" = _QeDTvhOl;
         "forge-1.20.2" = _hdsVDaKM;
         "quilt-1.18.2" = _K7Eeh4xE;
         "quilt-1.19" = _BwUZyjSv;
@@ -3251,7 +3257,8 @@ let
         "pkg-8.2.0-beta.1+26.1.2" = _vtf3hJDf;
         "pkg-8.2.0-beta.1+26.3" = _yzxFObLC;
         "pkg-7.8.0-beta.1+1.21.1" = _ZvtiqhuE;
-        "default" = _ZvtiqhuE;
+        "pkg-7.7.2+1.20.1" = _QeDTvhOl;
+        "default" = _QeDTvhOl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecraft-comes-alive-reborn";

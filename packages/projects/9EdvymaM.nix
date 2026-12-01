@@ -106,6 +106,11 @@ let
             "file" = "Danny Phantom Addonpack 1.20.jar";
             "hash" = "sha512-4TbQ5f2RuVn9Ifkm5kf4ruAZAGfwCVuFklDKsLbOkwx5cdAoynhCU3EQMowhYXq/4ihP+fIv0KXtYUKulEiYig==";
         };
+        _UTVrV57Z = {
+            "id" = "UTVrV57Z";
+            "file" = "Danny Phantom Addonpack 1.20.jar";
+            "hash" = "sha512-qvi63Fy81TR2XNOznioawlG/d/0caNoZOFqOCqFxBgFbqI3ByNriMJSU+k1S3yQy/h8aTncG6TtQu2ddJwMLyA==";
+        };
     in {
         "zMpcLeKy" = _zMpcLeKy;
         "ToPWUX9W" = _ToPWUX9W;
@@ -128,9 +133,10 @@ let
         "v3IVAlAc" = _v3IVAlAc;
         "NOaXPyYL" = _NOaXPyYL;
         "yRiQCKe4" = _yRiQCKe4;
+        "UTVrV57Z" = _UTVrV57Z;
         "datapack-1.20.1" = _XKKkDzjo;
-        "fabric-1.20.1" = _yRiQCKe4;
-        "forge-1.20.1" = _yRiQCKe4;
+        "fabric-1.20.1" = _UTVrV57Z;
+        "forge-1.20.1" = _UTVrV57Z;
         "quilt-1.20.1" = _ExJxbjqO;
         "pkg-1.0.0" = _zMpcLeKy;
         "pkg-1.0.1" = _ToPWUX9W;
@@ -150,7 +156,8 @@ let
         "pkg-1.0.12" = _v3IVAlAc;
         "pkg-1.0.13" = _NOaXPyYL;
         "pkg-1.0.14" = _yRiQCKe4;
-        "default" = _yRiQCKe4;
+        "pkg-1.0.15" = _UTVrV57Z;
+        "default" = _UTVrV57Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ghostlys-danny-phantom-heropack";

@@ -391,6 +391,16 @@ let
             "file" = "Chat Reporting Helper.zip";
             "hash" = "sha512-oVMHDe4klFxeSxBoL1BJmySjfhDB3OD3V1KT2oWJMxFknwAn07h9S4K8X9s/5qUkRknbF1uNsyebSCD54L1f6A==";
         };
+        _zaZz0NEO = {
+            "id" = "zaZz0NEO";
+            "file" = "Chat Reporting Helper.zip";
+            "hash" = "sha512-HCF5C62tqb0Zy0xqlb4UB607QSfeepYHRI3MXAuQdCXsVuE8F9nMco4QWH+X/RlpIm+1L6ell5TJlCOITac4Gg==";
+        };
+        _ffA5QMKH = {
+            "id" = "ffA5QMKH";
+            "file" = "ChatReportingHelper.zip";
+            "hash" = "sha512-eIc+CbrJ7FLXstGcIqSxryU1THsfbTVdmhOHRo45nfHLbZ9C19hWkImzdgV2LWaxnYLf2XNFbC/nmT37InNgBQ==";
+        };
     in {
         "JXC01pGv" = _JXC01pGv;
         "CqQiUzNM" = _CqQiUzNM;
@@ -470,6 +480,8 @@ let
         "sHZmUYG3" = _sHZmUYG3;
         "fEeReREe" = _fEeReREe;
         "lUxEuNbH" = _lUxEuNbH;
+        "zaZz0NEO" = _zaZz0NEO;
+        "ffA5QMKH" = _ffA5QMKH;
         "minecraft-1.19.4" = _NCVUlRX8;
         "minecraft-1.20-pre1" = _fbSsMgUv;
         "minecraft-1.20-pre2" = _fbSsMgUv;
@@ -489,28 +501,28 @@ let
         "minecraft-1.20.2-pre3" = _F8O2jslS;
         "minecraft-1.20.2-pre4" = _F8O2jslS;
         "minecraft-1.20.2-rc2" = _7zxgLdb2;
-        "minecraft-1.20.2" = _lUxEuNbH;
-        "minecraft-1.20.3" = _lUxEuNbH;
-        "minecraft-1.20.4" = _lUxEuNbH;
-        "minecraft-1.20.5" = _lUxEuNbH;
-        "minecraft-1.20.6" = _lUxEuNbH;
-        "minecraft-1.21" = _lUxEuNbH;
-        "minecraft-1.21.1" = _lUxEuNbH;
-        "minecraft-1.21.2" = _lUxEuNbH;
-        "minecraft-1.21.3" = _lUxEuNbH;
-        "minecraft-1.21.4" = _lUxEuNbH;
-        "minecraft-1.21.5" = _lUxEuNbH;
-        "minecraft-1.21.6" = _lUxEuNbH;
-        "minecraft-1.21.7" = _lUxEuNbH;
-        "minecraft-1.21.8" = _lUxEuNbH;
-        "minecraft-1.21.9" = _lUxEuNbH;
-        "minecraft-1.21.10" = _lUxEuNbH;
-        "minecraft-1.21.11" = _lUxEuNbH;
-        "minecraft-26.1" = _lUxEuNbH;
-        "minecraft-26.1.1" = _lUxEuNbH;
-        "minecraft-26.1.2" = _lUxEuNbH;
-        "minecraft-26.2" = _lUxEuNbH;
-        "minecraft-26.3" = _lUxEuNbH;
+        "minecraft-1.20.2" = _ffA5QMKH;
+        "minecraft-1.20.3" = _ffA5QMKH;
+        "minecraft-1.20.4" = _ffA5QMKH;
+        "minecraft-1.20.5" = _ffA5QMKH;
+        "minecraft-1.20.6" = _ffA5QMKH;
+        "minecraft-1.21" = _ffA5QMKH;
+        "minecraft-1.21.1" = _ffA5QMKH;
+        "minecraft-1.21.2" = _ffA5QMKH;
+        "minecraft-1.21.3" = _ffA5QMKH;
+        "minecraft-1.21.4" = _ffA5QMKH;
+        "minecraft-1.21.5" = _ffA5QMKH;
+        "minecraft-1.21.6" = _ffA5QMKH;
+        "minecraft-1.21.7" = _ffA5QMKH;
+        "minecraft-1.21.8" = _ffA5QMKH;
+        "minecraft-1.21.9" = _ffA5QMKH;
+        "minecraft-1.21.10" = _ffA5QMKH;
+        "minecraft-1.21.11" = _ffA5QMKH;
+        "minecraft-26.1" = _ffA5QMKH;
+        "minecraft-26.1.1" = _ffA5QMKH;
+        "minecraft-26.1.2" = _ffA5QMKH;
+        "minecraft-26.2" = _ffA5QMKH;
+        "minecraft-26.3" = _ffA5QMKH;
         "pkg-1.0" = _JXC01pGv;
         "pkg-1.1" = _CqQiUzNM;
         "pkg-2.0" = _LoxAg64O;
@@ -589,7 +601,9 @@ let
         "pkg-6.1" = _sHZmUYG3;
         "pkg-6.2" = _fEeReREe;
         "pkg-7.0" = _lUxEuNbH;
-        "default" = _lUxEuNbH;
+        "pkg-7.0.1" = _zaZz0NEO;
+        "pkg-7.0.3" = _ffA5QMKH;
+        "default" = _ffA5QMKH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chat-reporting-helper";

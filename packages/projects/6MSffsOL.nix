@@ -536,6 +536,16 @@ let
             "file" = "moonlightcore-neoforge-26.1.2.15-beta.jar";
             "hash" = "sha512-5DTUCb5ymLm1on7wkFS8in2KJMeki+L+fQm4kLZuAjwh8YQ3/g2IXxrwxyddhMMQILGUnSgWFlDgfp22w16NMA==";
         };
+        _fxEXU6CA = {
+            "id" = "fxEXU6CA";
+            "file" = "moonlightcore-fabric-26.1.2.16-beta.jar";
+            "hash" = "sha512-dK9b9KQWIXiah7n1z+lzXebJyGwlxWM7Cb93sCx4TM+6IQbH0WVtQqOGageuENIfqe/lM/IS9tpF4ChXehFmag==";
+        };
+        _PnPzR4TS = {
+            "id" = "PnPzR4TS";
+            "file" = "moonlightcore-neoforge-26.1.2.16-beta.jar";
+            "hash" = "sha512-8WvSVWAU9HP1yC13Y17FoDXSOCNJkSqBkhLxSJlBcQ+f86WmIehLZPUfujoeOs0mv+SZJUPuNlXW3GziMeZSdg==";
+        };
     in {
         "s35TdV2r" = _s35TdV2r;
         "vd5m6gMD" = _vd5m6gMD;
@@ -644,15 +654,17 @@ let
         "yyj3KiO7" = _yyj3KiO7;
         "xKWOa1sv" = _xKWOa1sv;
         "38TqZ8Cf" = _38TqZ8Cf;
+        "fxEXU6CA" = _fxEXU6CA;
+        "PnPzR4TS" = _PnPzR4TS;
         "fabric-1.21.1" = _zaMiHPWG;
         "fabric-1.20.1" = _vFtxy6fp;
-        "fabric-26.1" = _xKWOa1sv;
-        "fabric-26.1.1" = _xKWOa1sv;
-        "fabric-26.1.2" = _xKWOa1sv;
+        "fabric-26.1" = _fxEXU6CA;
+        "fabric-26.1.1" = _fxEXU6CA;
+        "fabric-26.1.2" = _fxEXU6CA;
         "neoforge-1.21.1" = _GHGyBrj9;
-        "neoforge-26.1" = _38TqZ8Cf;
-        "neoforge-26.1.1" = _38TqZ8Cf;
-        "neoforge-26.1.2" = _38TqZ8Cf;
+        "neoforge-26.1" = _PnPzR4TS;
+        "neoforge-26.1.1" = _PnPzR4TS;
+        "neoforge-26.1.2" = _PnPzR4TS;
         "forge-1.20.1" = _uNpshtH1;
         "pkg-1.21.1-2.1.0" = _vd5m6gMD;
         "pkg-1.21.1-2.1.6" = _iCmHqm3c;
@@ -710,7 +722,8 @@ let
         "pkg-26.1.2.13-beta" = _lASq8cq5;
         "pkg-26.1.2.14-beta" = _yyj3KiO7;
         "pkg-26.1.2.15-beta" = _38TqZ8Cf;
-        "default" = _38TqZ8Cf;
+        "pkg-26.1.2.16-beta" = _PnPzR4TS;
+        "default" = _PnPzR4TS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wgc-moonlight-core";

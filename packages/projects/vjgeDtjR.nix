@@ -171,6 +171,16 @@ let
             "file" = "timescalelib-1.3.1-all.jar";
             "hash" = "sha512-LnLtnGndV8TaQfUCAPia40mNzXfxRSX5Kxqb/pOAtu1jMDoHiR8pOz1BPbPVJbrtQAHHj5G1/wrJacIG2lbiFQ==";
         };
+        _gTD37bvA = {
+            "id" = "gTD37bvA";
+            "file" = "timescalelib-1.3.2.jar";
+            "hash" = "sha512-M7Q551YWE+sD3W2NBPjhkiDHOyOSyOfOKpQTHteyhKoZyplPPu4nI6gQPfo3/m4XMwH8ugfBwU8yrl1V1SnOBA==";
+        };
+        _o5RUjE4X = {
+            "id" = "o5RUjE4X";
+            "file" = "timescalelib-1.3.2-all.jar";
+            "hash" = "sha512-gA+3PPoPl28Ovvzsn9SaX3m880BF7o0cHmNlOx3tyjBn7bnTzHAvpfoVN1yxsab2fqEcVn13Q1qltSgCBvz0UA==";
+        };
     in {
         "gAo60fOD" = _gAo60fOD;
         "KaCjAMkx" = _KaCjAMkx;
@@ -206,10 +216,12 @@ let
         "OXilqj7Q" = _OXilqj7Q;
         "HNgTXeBu" = _HNgTXeBu;
         "6QL8bYRu" = _6QL8bYRu;
-        "neoforge-1.21.1" = _HNgTXeBu;
+        "gTD37bvA" = _gTD37bvA;
+        "o5RUjE4X" = _o5RUjE4X;
+        "neoforge-1.21.1" = _gTD37bvA;
         "neoforge-1.21.11" = _UneoYKaK;
-        "neoforge-1.20.1" = _6QL8bYRu;
-        "forge-1.20.1" = _6QL8bYRu;
+        "neoforge-1.20.1" = _o5RUjE4X;
+        "forge-1.20.1" = _o5RUjE4X;
         "pkg-1.0.0" = _KaCjAMkx;
         "pkg-1.0.1" = _M3ZI5gz3;
         "pkg-1.0.2" = _lcvgziZn;
@@ -227,7 +239,8 @@ let
         "pkg-1.2.10" = _HjWdXdWr;
         "pkg-1.3.0" = _OXilqj7Q;
         "pkg-1.3.1" = _6QL8bYRu;
-        "default" = _6QL8bYRu;
+        "pkg-1.3.2" = _o5RUjE4X;
+        "default" = _o5RUjE4X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "timescalelib";

@@ -126,6 +126,11 @@ let
             "file" = "retrostorage-3.4.1.jar";
             "hash" = "sha512-SbnF67ohWhkXOafQofFDoDG13WVtjoLn3NcSwgNZzPD/5bERvYlRbULqNtQAZFGAiVQWoY+0Xatvwh/F/mvfaA==";
         };
+        _sNtjweUo = {
+            "id" = "sNtjweUo";
+            "file" = "retrostorage-3.2.6+stapi.jar";
+            "hash" = "sha512-JbD3BtR/ATUIG9uizKDJONWgbtAbpij1I2anvNNa2oC8hBOFBvTRv4mrnrEqolEY500IU5LV56wCLQT8SoVhAA==";
+        };
     in {
         "raxg1RJf" = _raxg1RJf;
         "sgv2Aukt" = _sgv2Aukt;
@@ -152,9 +157,10 @@ let
         "WZkRzuLp" = _WZkRzuLp;
         "6Hje8s3Y" = _6Hje8s3Y;
         "ppA2OEBA" = _ppA2OEBA;
+        "sNtjweUo" = _sNtjweUo;
         "bta-babric-b1.7.3" = _ppA2OEBA;
-        "babric-b1.7.3" = _3rKqxhk4;
-        "fabric-b1.7.3" = _3rKqxhk4;
+        "babric-b1.7.3" = _sNtjweUo;
+        "fabric-b1.7.3" = _sNtjweUo;
         "pkg-2.1.4" = _raxg1RJf;
         "pkg-2.1.5" = _sgv2Aukt;
         "pkg-2.1.6" = _LYzwwzFm;
@@ -180,7 +186,8 @@ let
         "pkg-3.3.3" = _WZkRzuLp;
         "pkg-3.4.0" = _6Hje8s3Y;
         "pkg-3.4.1" = _ppA2OEBA;
-        "default" = _ppA2OEBA;
+        "pkg-3.2.6+stapi" = _sNtjweUo;
+        "default" = _sNtjweUo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "retrostorage";

@@ -31,6 +31,11 @@ let
             "file" = "mekanismneutronactivator-1.21.1-1.0.0.jar";
             "hash" = "sha512-0qNK6K23KcMItOALhuaDtePMBWBQAohLxpPOT99XAfoPGnYGx3Ih592ZceS6Nfhe7jsXWtLQ43NhDHxJK85yvQ==";
         };
+        _xpn2Fua5 = {
+            "id" = "xpn2Fua5";
+            "file" = "mekanismneutronactivator-1.21.1-1.1.0.jar";
+            "hash" = "sha512-p0uO1JFbC/Jr4XOTCIOpWuZEiyy7nbjHe3DLalhuMEmKEZ5VmNrT18cjdgNGQC26S5vgYwJrZn0d/NzzxxnB2A==";
+        };
     in {
         "uVrxRZba" = _uVrxRZba;
         "N9LFbUjn" = _N9LFbUjn;
@@ -38,16 +43,18 @@ let
         "F9Yba0sm" = _F9Yba0sm;
         "9NwicDA4" = _9NwicDA4;
         "CgTxg5DK" = _CgTxg5DK;
+        "xpn2Fua5" = _xpn2Fua5;
         "forge-1.18.2" = _uVrxRZba;
         "forge-1.20.1" = _9NwicDA4;
-        "neoforge-1.21.1" = _CgTxg5DK;
+        "neoforge-1.21.1" = _xpn2Fua5;
         "pkg-1.2.3" = _uVrxRZba;
         "pkg-1.20.1-1.0.0" = _N9LFbUjn;
         "pkg-1.20.1-1.0.1" = _A8ZPnDAS;
         "pkg-1.20.1-1.1.0" = _F9Yba0sm;
         "pkg-1.20.1-1.3.0" = _9NwicDA4;
         "pkg-1.21.1-1.0.0" = _CgTxg5DK;
-        "default" = _CgTxg5DK;
+        "pkg-1.21.1-1.1.0" = _xpn2Fua5;
+        "default" = _xpn2Fua5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mekanism-neutron-activator";

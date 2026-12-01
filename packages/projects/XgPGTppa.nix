@@ -61,6 +61,11 @@ let
             "file" = "The God v1.2.1(1.20.1).jar";
             "hash" = "sha512-xCKjmDLyUiw6gd3u5CdOtn+gIrRYbCYhKqJ4eDVQrBaHiYlIcHza4iKSzy1mXAGUKCYFJSz7UA0MwqtSCC4gfg==";
         };
+        _3p7rrmW2 = {
+            "id" = "3p7rrmW2";
+            "file" = "The-God-Legacy-1.0.0.jar";
+            "hash" = "sha512-saWQs1CljZw79kigGHGy+XRlS7Obf8AjWD37fdqYLFSS9j6FIOL7L509x/DHmex+8dLFSbhuUnIc/eyDChekAw==";
+        };
     in {
         "oO4IrOlm" = _oO4IrOlm;
         "mDUIs3LJ" = _mDUIs3LJ;
@@ -74,16 +79,19 @@ let
         "SZBYz7xw" = _SZBYz7xw;
         "LwADPk4b" = _LwADPk4b;
         "9RrwwyR2" = _9RrwwyR2;
+        "3p7rrmW2" = _3p7rrmW2;
         "forge-1.19.2" = _SZBYz7xw;
         "forge-1.19.4" = _LwADPk4b;
         "forge-1.20.1" = _9RrwwyR2;
+        "neoforge-1.21.1" = _3p7rrmW2;
         "pkg-1.0" = _oO4IrOlm;
         "pkg-1.1.0" = _mDUIs3LJ;
         "pkg-1.1.1" = _5OgOzmRk;
         "pkg-1.1.2" = _4jRXLA0J;
         "pkg-1.2.0" = _YbkuOrKb;
         "pkg-1.2.1" = _9RrwwyR2;
-        "default" = _9RrwwyR2;
+        "pkg-1.0.0" = _3p7rrmW2;
+        "default" = _3p7rrmW2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-god";

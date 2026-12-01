@@ -311,6 +311,11 @@ let
             "file" = "ArmoredArms-v1.2.4-1.20.1-f+neof-release.jar";
             "hash" = "sha512-E+RtuHqXURw1wpON4hdjn6r8JRiC7NjmnwFDDBSIanp2FjsCmWd1rGTqEqgusE8yZlKKLB0g+9fIO6tb5MFBvg==";
         };
+        _mxvDY3wV = {
+            "id" = "mxvDY3wV";
+            "file" = "ArmoredArms-v1.2.5-1.20.1-f+neof-release.jar";
+            "hash" = "sha512-+IjBOg3PRVw/6CNIXbUuG5CZamo9S08SUni6/NjOO6Fn5OuY3BWEV+weYOD2RAsLKcS+GcoSTsL+MuIz0LGauw==";
+        };
     in {
         "IVHlEvti" = _IVHlEvti;
         "lLtPAKy3" = _lLtPAKy3;
@@ -374,10 +379,11 @@ let
         "FwWs1S6N" = _FwWs1S6N;
         "9vGmAQ3J" = _9vGmAQ3J;
         "qCF4KD0R" = _qCF4KD0R;
+        "mxvDY3wV" = _mxvDY3wV;
         "forge-1.12.2" = _8VYH9ww6;
         "forge-1.7.10" = _C5vY6pFe;
-        "forge-1.20.1" = _qCF4KD0R;
-        "neoforge-1.20.1" = _qCF4KD0R;
+        "forge-1.20.1" = _mxvDY3wV;
+        "neoforge-1.20.1" = _mxvDY3wV;
         "neoforge-1.21.1" = _9vGmAQ3J;
         "pkg-v1.2.0-release" = _IVHlEvti;
         "pkg-v1.2.1-release" = _lLtPAKy3;
@@ -441,7 +447,8 @@ let
         "pkg-v1.1.0-1.21.1-neoforge-release" = _FwWs1S6N;
         "pkg-v1.1.1-1.21.1-neoforge-release" = _9vGmAQ3J;
         "pkg-v1.2.4-1.20.1-f+neof-release" = _qCF4KD0R;
-        "default" = _qCF4KD0R;
+        "pkg-v1.2.5-1.20.1-f+neof-release" = _mxvDY3wV;
+        "default" = _mxvDY3wV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armored-arms";

@@ -41,6 +41,11 @@ let
             "file" = "ars_sable-1.21.1-1.3.0.jar";
             "hash" = "sha512-76d+A+dBLYOoRzEuJ/YW48oX7gHOcTh1OQwpWID1G3UaBYdidTohUFwXARKrniOo2ihWXhgAHjeX9f7Jbdt2fw==";
         };
+        _gkI8tyW1 = {
+            "id" = "gkI8tyW1";
+            "file" = "ars_sable-1.21.1-1.3.1.jar";
+            "hash" = "sha512-gz+3N4guz7t+o9Xpznhd3UES8iOQ65uYJ/fvIldBBX3P0Piusmc6Eh5LRNA7S8TFjgiYr+g/NmMxfysMwiki8g==";
+        };
     in {
         "g0qNDrzq" = _g0qNDrzq;
         "WWDh3QyK" = _WWDh3QyK;
@@ -50,8 +55,9 @@ let
         "Dfd7emSI" = _Dfd7emSI;
         "Hs4Th70Z" = _Hs4Th70Z;
         "WtlMfM2T" = _WtlMfM2T;
-        "neoforge-1.21.1" = _WtlMfM2T;
-        "neoforge-1.21" = _WtlMfM2T;
+        "gkI8tyW1" = _gkI8tyW1;
+        "neoforge-1.21.1" = _gkI8tyW1;
+        "neoforge-1.21" = _gkI8tyW1;
         "pkg-1.1.0" = _g0qNDrzq;
         "pkg-1.1.1" = _WWDh3QyK;
         "pkg-1.1.2" = _zGMfKGIU;
@@ -60,7 +66,8 @@ let
         "pkg-1.2.0" = _Dfd7emSI;
         "pkg-1.2.1" = _Hs4Th70Z;
         "pkg-1.3.0" = _WtlMfM2T;
-        "default" = _WtlMfM2T;
+        "pkg-1.3.1" = _gkI8tyW1;
+        "default" = _gkI8tyW1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ars-sable";

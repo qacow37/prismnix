@@ -101,6 +101,16 @@ let
             "file" = "ManaitaMTK-1.7.4.jar";
             "hash" = "sha512-UDWITipsw9uoxXOBTMfbMxAzIXiPZRRVS4Qh2aH91l0Qt8MFy7sQx06SthwvPpYArJfaw/VnMWplEC65oFGV0g==";
         };
+        _g8iysKSZ = {
+            "id" = "g8iysKSZ";
+            "file" = "ManaitaMTK-1.8.0.jar";
+            "hash" = "sha512-BOEwYp3BNNJbqGQ6agf6uFOZ5FDwFHhYezFpEmj4GCricRBLXgffA4IGW2p1tvPi3mUEesd2y45lEzUHCvssPw==";
+        };
+        _MBFQDRyp = {
+            "id" = "MBFQDRyp";
+            "file" = "ManaitaMTK-1.8.1.jar";
+            "hash" = "sha512-BTPASzJhkDat+1BZjEJVAHNEUg8P7Q1P6hND84J6spNdZwU53krNdAcmQNZai0cyTFwQu5OoBdaGTvt2VFvo0A==";
+        };
     in {
         "l0TP7OUx" = _l0TP7OUx;
         "2uyP7MQ1" = _2uyP7MQ1;
@@ -122,7 +132,9 @@ let
         "kgLseT27" = _kgLseT27;
         "HqGpaSfC" = _HqGpaSfC;
         "h6zTrlIB" = _h6zTrlIB;
-        "forge-1.20.1" = _h6zTrlIB;
+        "g8iysKSZ" = _g8iysKSZ;
+        "MBFQDRyp" = _MBFQDRyp;
+        "forge-1.20.1" = _MBFQDRyp;
         "pkg-1.0.0" = _l0TP7OUx;
         "pkg-1.1.0" = _2uyP7MQ1;
         "pkg-1.2.0" = _b7IAgvc1;
@@ -143,7 +155,9 @@ let
         "pkg-1.7.2" = _kgLseT27;
         "pkg-1.7.3" = _HqGpaSfC;
         "pkg-1.7.4" = _h6zTrlIB;
-        "default" = _h6zTrlIB;
+        "pkg-1.8.0" = _g8iysKSZ;
+        "pkg-1.8.1" = _MBFQDRyp;
+        "default" = _MBFQDRyp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "manaitamtk";

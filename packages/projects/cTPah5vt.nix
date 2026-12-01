@@ -81,6 +81,11 @@ let
             "file" = "SSC_Xu_Addon-SSC-1.10.0-1.7.0.jar";
             "hash" = "sha512-0UxLDNTLrOaCe0JUaPW2ITv7uM6IIj6WmZuDReM77X4i4DEYFeTzXfRCTyAA8/deBelEdrA9jE3nooclbut0DQ==";
         };
+        _t53bcbgZ = {
+            "id" = "t53bcbgZ";
+            "file" = "SSC_Xu_Addon-SSC-1.10.1-1.7.1.jar";
+            "hash" = "sha512-3Epq2G6mb1MLuHJ4gO7NUoCw6tu17I9NZW4ycw4b04b+DamrGHfOlCGL8l0BBaC/f7K4oYeeVfvZglSezaG7tQ==";
+        };
     in {
         "1Q8RssCd" = _1Q8RssCd;
         "IS4846jw" = _IS4846jw;
@@ -98,7 +103,8 @@ let
         "mnJm8SBH" = _mnJm8SBH;
         "haHLhg44" = _haHLhg44;
         "eGSeeN8I" = _eGSeeN8I;
-        "fabric-1.20.1" = _eGSeeN8I;
+        "t53bcbgZ" = _t53bcbgZ;
+        "fabric-1.20.1" = _t53bcbgZ;
         "pkg-1.0.0" = _1Q8RssCd;
         "pkg-1.1.0" = _IS4846jw;
         "pkg-1.2.0" = _WdR6oQs7;
@@ -115,7 +121,8 @@ let
         "pkg-1.6.2" = _mnJm8SBH;
         "pkg-1.6.3" = _haHLhg44;
         "pkg-1.7.0" = _eGSeeN8I;
-        "default" = _eGSeeN8I;
+        "pkg-1.7.1" = _t53bcbgZ;
+        "default" = _t53bcbgZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ssc-xu-addon";

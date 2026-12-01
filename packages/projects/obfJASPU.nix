@@ -621,6 +621,56 @@ let
             "file" = "polycrosshair-2.0.11+26.3.jar";
             "hash" = "sha512-u4zf9DoIybtj/+qWt35yqNymBuKHM93CLe5K9YDDuGQm0VUQGskWQIQRozsMHnd7u5eTEYPdC8yEafONPXPZEA==";
         };
+        _RwaMCxiT = {
+            "id" = "RwaMCxiT";
+            "file" = "polycrosshair-2.0.12+1.8.9.jar";
+            "hash" = "sha512-J++ngC06/i8D3lyXcnT+Q7nMo2SbYV7wb1irWbOo1p21i42Jq6wKwqwAhl2FS8k8UziMf385VHGn/JnzkT34FQ==";
+        };
+        _HeQRd8Ou = {
+            "id" = "HeQRd8Ou";
+            "file" = "polycrosshair-2.0.12+1.21.1.jar";
+            "hash" = "sha512-iVSk08VzXnzUNkw+X+mWT4CzF65zOCaJBOEytYKBDoIv6+KFfbaSZ3geQf/dNwJ6WhMbjkm5ddqtiC/hESvPoQ==";
+        };
+        _4xQ9Oovb = {
+            "id" = "4xQ9Oovb";
+            "file" = "polycrosshair-2.0.12+1.21.4.jar";
+            "hash" = "sha512-O38fSOYAwfr5quk98kYdXb7W1ESnRlpcPaeJ58Y3zw9jJRlY7yTfFpi4dPoAaTj6bVYiLtr7UfjTqvMVDHeaNA==";
+        };
+        _FPQQ8pep = {
+            "id" = "FPQQ8pep";
+            "file" = "polycrosshair-2.0.12+1.21.5.jar";
+            "hash" = "sha512-y0pY2H+rwv5Moghxeta9QoMkGQcA3CZRIKNeh2iHksmrAPmuOWmkqzRdO73llUWVNp3kWtejkAbUHdcl6wvXvA==";
+        };
+        _2A9SBGAP = {
+            "id" = "2A9SBGAP";
+            "file" = "polycrosshair-2.0.12+1.21.8.jar";
+            "hash" = "sha512-d+A6O2IRu7VYPyidRCGxco3i0ZrYPYdO3JMlODCKBErlPFsYTn2Pp7tE7ba8E000MCyRPoYnU9AlqFU0tVqSbw==";
+        };
+        _TK0mVNFR = {
+            "id" = "TK0mVNFR";
+            "file" = "polycrosshair-2.0.12+1.21.10.jar";
+            "hash" = "sha512-otJ+kcfRE+mxuVktllcmvTTYJJ5DW7Q0aE3/Q/zR0dPexHfjxkwJgVptUF3MZR0R9Ov/KPtY6msbbJaz97RQng==";
+        };
+        _gdYyimEF = {
+            "id" = "gdYyimEF";
+            "file" = "polycrosshair-2.0.12+1.21.11.jar";
+            "hash" = "sha512-ENSw6naG1da6IiOkOC5vDbF4C+uftIltfzagjLWMFTywRNmq4QIDZe9BHgMPg3RzL5KbnvK1noUQPcNkomhHZA==";
+        };
+        _mbDGBdpS = {
+            "id" = "mbDGBdpS";
+            "file" = "polycrosshair-2.0.12+26.1.jar";
+            "hash" = "sha512-pBT1aWUsdLlBkFSeDLGhvzSyWyAh0hnYzkf//ftrLewRpqohCfvtMJg3yt4uJndZTgCoel4Y+npkFKJYB/aQJQ==";
+        };
+        _dH2yRH2K = {
+            "id" = "dH2yRH2K";
+            "file" = "polycrosshair-2.0.12+26.2.jar";
+            "hash" = "sha512-S7GkUmB+ojd6fsgTbr3B0h9JdbdyzYbQJai4UYnVk5a36r/Ly7JxYGYAbGbYSrixShrXROTe2r8LZqJ9mOGwiQ==";
+        };
+        _KeGPMqOl = {
+            "id" = "KeGPMqOl";
+            "file" = "polycrosshair-2.0.12+26.3.jar";
+            "hash" = "sha512-7254E6cxExpRwBifroltLZTay5qRqM59RA+i3I9agTRZwtH1JXerxcvqAjjjcuIaW1bYq6hEZ50HhtfuXWkoww==";
+        };
     in {
         "yNxr8rf8" = _yNxr8rf8;
         "eKTAGQb5" = _eKTAGQb5;
@@ -746,20 +796,30 @@ let
         "FubfYuon" = _FubfYuon;
         "L6Pb4H6c" = _L6Pb4H6c;
         "juQnEpMb" = _juQnEpMb;
+        "RwaMCxiT" = _RwaMCxiT;
+        "HeQRd8Ou" = _HeQRd8Ou;
+        "4xQ9Oovb" = _4xQ9Oovb;
+        "FPQQ8pep" = _FPQQ8pep;
+        "2A9SBGAP" = _2A9SBGAP;
+        "TK0mVNFR" = _TK0mVNFR;
+        "gdYyimEF" = _gdYyimEF;
+        "mbDGBdpS" = _mbDGBdpS;
+        "dH2yRH2K" = _dH2yRH2K;
+        "KeGPMqOl" = _KeGPMqOl;
         "forge-1.8.9" = _RzbXCuUy;
-        "ornithe-1.8.9" = _nxbHHPnf;
-        "fabric-1.21" = _BFY55O8V;
-        "fabric-1.21.1" = _BFY55O8V;
-        "fabric-1.21.4" = _vTBwRj95;
-        "fabric-1.21.5" = _9bjnarkr;
-        "fabric-1.21.8" = _qzp4XHsQ;
-        "fabric-1.21.10" = _rBkZ9yPv;
-        "fabric-1.21.11" = _DgEX9HLS;
-        "fabric-26.1" = _FubfYuon;
-        "fabric-26.1.1" = _FubfYuon;
-        "fabric-26.1.2" = _FubfYuon;
-        "fabric-26.2" = _L6Pb4H6c;
-        "fabric-26.3" = _juQnEpMb;
+        "ornithe-1.8.9" = _RwaMCxiT;
+        "fabric-1.21" = _HeQRd8Ou;
+        "fabric-1.21.1" = _HeQRd8Ou;
+        "fabric-1.21.4" = _4xQ9Oovb;
+        "fabric-1.21.5" = _FPQQ8pep;
+        "fabric-1.21.8" = _2A9SBGAP;
+        "fabric-1.21.10" = _TK0mVNFR;
+        "fabric-1.21.11" = _gdYyimEF;
+        "fabric-26.1" = _mbDGBdpS;
+        "fabric-26.1.1" = _mbDGBdpS;
+        "fabric-26.1.2" = _mbDGBdpS;
+        "fabric-26.2" = _dH2yRH2K;
+        "fabric-26.3" = _KeGPMqOl;
         "pkg-v1.0.0" = _yNxr8rf8;
         "pkg-v1.0.1" = _eKTAGQb5;
         "pkg-v1.0.2" = _6tbFAXox;
@@ -776,7 +836,8 @@ let
         "pkg-v2.0.9" = _dJOF2bdJ;
         "pkg-v2.0.10" = _CjMzJqS5;
         "pkg-v2.0.11" = _juQnEpMb;
-        "default" = _juQnEpMb;
+        "pkg-v2.0.12" = _KeGPMqOl;
+        "default" = _KeGPMqOl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crosshair";

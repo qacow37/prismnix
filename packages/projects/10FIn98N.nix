@@ -186,6 +186,91 @@ let
             "file" = "Skullduv's Keystrokes 1.3.0 - Minecraft 26.3.jar";
             "hash" = "sha512-wB89Nz7QunP9N6vdLbP8Soh9sBGziHr576uHZ2wpu6k+/asP79GvkqXbwYdjr+LL2/NHF6+x2DMsCEBvk608Rg==";
         };
+        _UTqg6D3j = {
+            "id" = "UTqg6D3j";
+            "file" = "skullduv-keystroke-mc1.21-1.4.0.jar";
+            "hash" = "sha512-Ofvkhqm3JbkB/uta7kLIH2h06Qi3CIpEtCl66bu99SW9HX4Vv9WBCJU+QfKhzoldO9cUMR0wxyvKGiHm7KUJEw==";
+        };
+        _WVMAsKpJ = {
+            "id" = "WVMAsKpJ";
+            "file" = "skullduv-keystroke-mc1.21.1-1.4.0.jar";
+            "hash" = "sha512-jAEhtO5uIivm1KSahk3tW4Fim4FEQHofHoQIlht+JUa4x/dWE6C41TgHUIwjE8jilCQ0VYQ/ekJf51dTZiQmZg==";
+        };
+        _hNJ6p3dJ = {
+            "id" = "hNJ6p3dJ";
+            "file" = "skullduv-keystroke-mc1.21.2-1.4.0.jar";
+            "hash" = "sha512-6G9qkaWjkZehma9dXpVeUsUtzLYwLql8ADrXK6kZ45sFss/jMUf0/3KAQmF4nBS+piB2v1X8PtnR84xJppL2FQ==";
+        };
+        _7mhRZMuw = {
+            "id" = "7mhRZMuw";
+            "file" = "skullduv-keystroke-mc1.21.3-1.4.0.jar";
+            "hash" = "sha512-o/vQ8qKnU4jcDD4ZmhZ5VQKf9EudFF+tRtw4wPmd8KJ4C5WbbHOH5iewR5rHr1M6tEJ+09pN83Od1C97fcEOfQ==";
+        };
+        _n02k6bk3 = {
+            "id" = "n02k6bk3";
+            "file" = "skullduv-keystroke-mc1.21.4-1.4.0.jar";
+            "hash" = "sha512-3e5rdLcyI93BBgzXddXWU4vjd53Y6tVUJkU712VutDkOSA1l3VmJ4u7666s0dIxRVm6ZvR1tA/H1Tt4bPc1i5w==";
+        };
+        _nhNL8Aeq = {
+            "id" = "nhNL8Aeq";
+            "file" = "skullduv-keystroke-mc1.21.5-1.4.0.jar";
+            "hash" = "sha512-a/Ntt0PIRYD+Bj2UQfsrkMJYdPQc42ql+cZbscsOEn/KnjhEJHd4aj2jx2kva04IzhvvoWwdZ7RHX9kdM4NCiQ==";
+        };
+        _GpL7PMBv = {
+            "id" = "GpL7PMBv";
+            "file" = "skullduv-keystroke-mc1.21.6-1.4.0.jar";
+            "hash" = "sha512-+4+oeRpaengUfytPp+1iUfwE4QJfo1SEEAmv/5OaXYFlAzlrWFSXBqlk6vkAqUv1vh7RKDEGG3ZkwJIq9Py33g==";
+        };
+        _wrM1A6YG = {
+            "id" = "wrM1A6YG";
+            "file" = "skullduv-keystroke-mc1.21.7-1.4.0.jar";
+            "hash" = "sha512-6gD7ddeus/yxiGF05IJk4OG4fT1MkhLUA7Ly2vvGjA03myarpxDrH/p/uW9MbV4vs4ZRd1zWX3wKXuDEEIxsCw==";
+        };
+        _R0HPv87p = {
+            "id" = "R0HPv87p";
+            "file" = "skullduv-keystroke-mc1.21.8-1.4.0.jar";
+            "hash" = "sha512-kNCDr/s/CHe44ioPr7PVL+fxqQJWtheKFbVFOyMyUCKd0ZyLusPDJT/l6u+YiOSmiG8N783H0JmlvVgQ/7oJSg==";
+        };
+        _9qpoewwD = {
+            "id" = "9qpoewwD";
+            "file" = "skullduv-keystroke-mc1.21.9-1.4.0.jar";
+            "hash" = "sha512-wpVe+oeL4Cl/zCK/osV04l27pOHjdIE+LSi6V1txUVpZKq1ytzOa3DGXRZPhST/vM9Ny08CbdK3ziG0pAx9wjQ==";
+        };
+        _9U6LWyRs = {
+            "id" = "9U6LWyRs";
+            "file" = "skullduv-keystroke-mc1.21.10-1.4.0.jar";
+            "hash" = "sha512-o9O129mZ4+g8/3gWuRmG9UBc21JAE16iA77YxIBJ4gmgvQFEWWrjIKfWFkrHfmGl906v4/prIFFjxjr+6v03Xg==";
+        };
+        _KrtnuXgq = {
+            "id" = "KrtnuXgq";
+            "file" = "skullduv-keystroke-mc1.21.11-1.4.0.jar";
+            "hash" = "sha512-wRD2cItWAt1eBp9FqGCxciN/eYGGRDFUaKeOcVJihn5jcO8ocfOD9+lhGHIl9TVlZjGu7CB0see4ES8LXv/01A==";
+        };
+        _W2dOXh3V = {
+            "id" = "W2dOXh3V";
+            "file" = "skullduv-keystroke-mc26.1-1.4.0.jar";
+            "hash" = "sha512-U+dz+8b2u0we4smd2Bg5Jub9VwG4BEMhO0nBtYgRKEKeG0m2PPVQiCvdg2FBDpC6rPfv0PJCTxD/G0NVR4RDGQ==";
+        };
+        _Zyb47wHO = {
+            "id" = "Zyb47wHO";
+            "file" = "skullduv-keystroke-mc26.1.1-1.4.0.jar";
+            "hash" = "sha512-X5RZlMasYkcu0IbuhzeeZJ4M66zMoq0g0vaZqn0/pzYVJn802ekJxb6hzrbU1ILm/OjzUoZu92UFtmql6X+cVQ==";
+        };
+        _wRCFjkWE = {
+            "id" = "wRCFjkWE";
+            "file" = "skullduv-keystroke-mc26.1.2-1.4.0.jar";
+            "hash" = "sha512-1T+Z10g197u8a+mo0HG+N5tUx0T1aThcXVgOJLwcqhFA/6rpsUIKhmZ+K5yk8tAt3w9GU66PtSkVzLDDaUGhSw==";
+        };
+        _YcZtyB5X = {
+            "id" = "YcZtyB5X";
+            "file" = "skullduv-keystroke-mc26.2-1.4.0.jar";
+            "hash" = "sha512-LYffd459bT//7HvTtEH3Q7LBlWSBD/VLCQgOoarF3aLfmeBea2LKWb5fxpRtCGSJPGs2K1PD++DsObPzAT55kQ==";
+        };
+        _MbsrZh0t = {
+            "id" = "MbsrZh0t";
+            "file" = "skullduv-keystroke-mc26.3-1.4.0.jar";
+            "hash" = "sha512-i+KwrPcklxDVbecA/cTaAPf3ctop9RDjubvoSjB9jbKTVCWQ2tZq9cAxcdA3t8PF2fqe2f539lT3IBce1ZqXBQ==";
+        };
     in {
         "JfjcuXsg" = _JfjcuXsg;
         "l8ECFRvb" = _l8ECFRvb;
@@ -224,30 +309,48 @@ let
         "US2ZqV3m" = _US2ZqV3m;
         "4A6O02NG" = _4A6O02NG;
         "zbPxSDbl" = _zbPxSDbl;
-        "fabric-1.21.11" = _5QFom2W7;
-        "fabric-26.1.2" = _oPxWzpww;
-        "fabric-26.1.1" = _usooDMT5;
-        "fabric-1.21" = _4tQBnB3a;
-        "fabric-1.21.1" = _dJNZ50Nw;
-        "fabric-1.21.2" = _CWXUnF8x;
-        "fabric-1.21.3" = _cXkSRWAo;
-        "fabric-1.21.4" = _8NgD93Ca;
-        "fabric-1.21.5" = _A8jBlY9a;
-        "fabric-1.21.6" = _qY6IR9AL;
-        "fabric-1.21.7" = _vGFPpqYw;
-        "fabric-1.21.8" = _IyFRFxiF;
-        "fabric-1.21.9" = _Gtcu2Oo0;
-        "fabric-1.21.10" = _1bMpUFZT;
-        "fabric-26.1" = _yeXToeMB;
-        "fabric-26.2" = _US2ZqV3m;
-        "fabric-26.3" = _zbPxSDbl;
+        "UTqg6D3j" = _UTqg6D3j;
+        "WVMAsKpJ" = _WVMAsKpJ;
+        "hNJ6p3dJ" = _hNJ6p3dJ;
+        "7mhRZMuw" = _7mhRZMuw;
+        "n02k6bk3" = _n02k6bk3;
+        "nhNL8Aeq" = _nhNL8Aeq;
+        "GpL7PMBv" = _GpL7PMBv;
+        "wrM1A6YG" = _wrM1A6YG;
+        "R0HPv87p" = _R0HPv87p;
+        "9qpoewwD" = _9qpoewwD;
+        "9U6LWyRs" = _9U6LWyRs;
+        "KrtnuXgq" = _KrtnuXgq;
+        "W2dOXh3V" = _W2dOXh3V;
+        "Zyb47wHO" = _Zyb47wHO;
+        "wRCFjkWE" = _wRCFjkWE;
+        "YcZtyB5X" = _YcZtyB5X;
+        "MbsrZh0t" = _MbsrZh0t;
+        "fabric-1.21.11" = _KrtnuXgq;
+        "fabric-26.1.2" = _wRCFjkWE;
+        "fabric-26.1.1" = _Zyb47wHO;
+        "fabric-1.21" = _UTqg6D3j;
+        "fabric-1.21.1" = _WVMAsKpJ;
+        "fabric-1.21.2" = _hNJ6p3dJ;
+        "fabric-1.21.3" = _7mhRZMuw;
+        "fabric-1.21.4" = _n02k6bk3;
+        "fabric-1.21.5" = _nhNL8Aeq;
+        "fabric-1.21.6" = _GpL7PMBv;
+        "fabric-1.21.7" = _wrM1A6YG;
+        "fabric-1.21.8" = _R0HPv87p;
+        "fabric-1.21.9" = _9qpoewwD;
+        "fabric-1.21.10" = _9U6LWyRs;
+        "fabric-26.1" = _W2dOXh3V;
+        "fabric-26.2" = _YcZtyB5X;
+        "fabric-26.3" = _MbsrZh0t;
         "pkg-1.0.0" = _l8ECFRvb;
         "pkg-1.1.0" = _PJNpvGYa;
         "pkg-1.0" = _yyFTU3tW;
         "pkg-1.2.0" = _W1DOUXYY;
         "pkg-1.3.0" = _4A6O02NG;
         "pkg-1.3.1" = _zbPxSDbl;
-        "default" = _zbPxSDbl;
+        "pkg-1.4.0" = _MbsrZh0t;
+        "default" = _MbsrZh0t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skullduvs-keystrokes";

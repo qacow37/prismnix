@@ -176,6 +176,11 @@ let
             "file" = "collapsible-game-rules-1.0.48+26.3.jar";
             "hash" = "sha512-zD4WZp9XUg7awcpgsMroIz1wGE9SOECjwqiK7MYTztc+m8Weay80HL5zRFjmxtwpli1MutWyUvDtI7CsTyNhug==";
         };
+        _pV3KEeNf = {
+            "id" = "pV3KEeNf";
+            "file" = "collapsible-game-rules-1.0.49+26.3.jar";
+            "hash" = "sha512-WQqpoLTVWpeuMxUDuzYxz9jm6JQPUXfKVf3BPJq3U2lGj/cOpsBUl6UyzJ8gYmQ1pqkG5C7Opb2Wkd7j7585ow==";
+        };
     in {
         "4g8AKlqE" = _4g8AKlqE;
         "iQxRpuWh" = _iQxRpuWh;
@@ -212,6 +217,7 @@ let
         "o9oPwMeC" = _o9oPwMeC;
         "fuNtH8o4" = _fuNtH8o4;
         "CdGPiCav" = _CdGPiCav;
+        "pV3KEeNf" = _pV3KEeNf;
         "fabric-26.1-snapshot-1" = _iQxRpuWh;
         "fabric-26.1-snapshot-2" = _iQxRpuWh;
         "fabric-26.1-snapshot-3" = _iQxRpuWh;
@@ -247,9 +253,9 @@ let
         "fabric-26.2-pre-6" = _uVyHPvbo;
         "fabric-26.2-rc-1" = _uVyHPvbo;
         "fabric-26.2-rc-2" = _uVyHPvbo;
-        "fabric-26.2" = _CdGPiCav;
+        "fabric-26.2" = _pV3KEeNf;
         "fabric-26.2-snapshot-1" = _uVyHPvbo;
-        "fabric-26.3" = _CdGPiCav;
+        "fabric-26.3" = _pV3KEeNf;
         "fabric-26.4-snapshot-1" = _uVyHPvbo;
         "pkg-1.0.0+build.7" = _4g8AKlqE;
         "pkg-1.0.0+build.8" = _iQxRpuWh;
@@ -286,7 +292,8 @@ let
         "pkg-1.0.46+26.3" = _o9oPwMeC;
         "pkg-1.0.47+26.3" = _fuNtH8o4;
         "pkg-1.0.48+26.3" = _CdGPiCav;
-        "default" = _CdGPiCav;
+        "pkg-1.0.49+26.3" = _pV3KEeNf;
+        "default" = _pV3KEeNf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "collapsible-gamerules";

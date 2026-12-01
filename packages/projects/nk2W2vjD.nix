@@ -381,6 +381,11 @@ let
             "file" = "Gexpress-1.9.4.jar";
             "hash" = "sha512-wnRcHvLq2g8nDGtHEFM2SSHrMz9MBdBRxS5qB9caBnl4dEXclq4gpGXP3wBuq9kIU5pepUiXvVcYmG4Xaf8YmQ==";
         };
+        _6jjJFaJ8 = {
+            "id" = "6jjJFaJ8";
+            "file" = "Gexpress-1.9.5.jar";
+            "hash" = "sha512-MA4gs+2Y1adSjoMAoGVSH7DXdnE7GPtpPYBim+WnhGGvpegYtgYSdRIrunJ3rmkOQ8eNmiu9UYLwgSTgPOrPtg==";
+        };
     in {
         "qzKqFqFe" = _qzKqFqFe;
         "wdVjMkaR" = _wdVjMkaR;
@@ -458,7 +463,8 @@ let
         "ZxF2PTtj" = _ZxF2PTtj;
         "pW4QfwFR" = _pW4QfwFR;
         "3eFCMwxQ" = _3eFCMwxQ;
-        "fabric-1.21.1" = _3eFCMwxQ;
+        "6jjJFaJ8" = _6jjJFaJ8;
+        "fabric-1.21.1" = _6jjJFaJ8;
         "pkg-1.0.0" = _qzKqFqFe;
         "pkg-1.1.0" = _wdVjMkaR;
         "pkg-1.2.0" = _QFnchUZ3;
@@ -535,7 +541,8 @@ let
         "pkg-1.9.2" = _ZxF2PTtj;
         "pkg-1.9.3" = _pW4QfwFR;
         "pkg-1.9.4" = _3eFCMwxQ;
-        "default" = _3eFCMwxQ;
+        "pkg-1.9.5" = _6jjJFaJ8;
+        "default" = _6jjJFaJ8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gexpress";

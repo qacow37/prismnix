@@ -61,6 +61,11 @@ let
             "file" = "Bare Bones 3D Tools (v 1.5.1).zip";
             "hash" = "sha512-NhwRsHW50ZeQg6MoArwd5l5AyIw03NUJqjtdlKMmvThc9KR+QNyvxGTlLm69Is0e1s0RgKucDUOxGfAuKiebdA==";
         };
+        _j6NuBQlR = {
+            "id" = "j6NuBQlR";
+            "file" = "Bare Bones 3D Tools (v 1.5.2).zip";
+            "hash" = "sha512-Lahsst5ukv2tkzbFCc8mYWFc9852bIB2cxESfbtDy6EFMW76fB+hfIoO9f+XodNPpKgzwIcLtLSw1sd2Qlc7PQ==";
+        };
     in {
         "12EbY84y" = _12EbY84y;
         "bPF72q0y" = _bPF72q0y;
@@ -74,18 +79,19 @@ let
         "FPs9AGtq" = _FPs9AGtq;
         "VukAfewG" = _VukAfewG;
         "yyiLWxwW" = _yyiLWxwW;
-        "minecraft-1.21.6" = _yyiLWxwW;
-        "minecraft-1.21.7" = _yyiLWxwW;
-        "minecraft-1.21.8" = _yyiLWxwW;
-        "minecraft-1.21.9" = _yyiLWxwW;
-        "minecraft-1.21.10" = _yyiLWxwW;
-        "minecraft-1.21.11" = _yyiLWxwW;
-        "minecraft-26.1" = _yyiLWxwW;
-        "minecraft-26.1.1" = _yyiLWxwW;
-        "minecraft-26.1.2" = _yyiLWxwW;
-        "minecraft-26.2" = _yyiLWxwW;
-        "minecraft-1.21.5" = _yyiLWxwW;
-        "minecraft-26.3" = _yyiLWxwW;
+        "j6NuBQlR" = _j6NuBQlR;
+        "minecraft-1.21.6" = _j6NuBQlR;
+        "minecraft-1.21.7" = _j6NuBQlR;
+        "minecraft-1.21.8" = _j6NuBQlR;
+        "minecraft-1.21.9" = _j6NuBQlR;
+        "minecraft-1.21.10" = _j6NuBQlR;
+        "minecraft-1.21.11" = _j6NuBQlR;
+        "minecraft-26.1" = _j6NuBQlR;
+        "minecraft-26.1.1" = _j6NuBQlR;
+        "minecraft-26.1.2" = _j6NuBQlR;
+        "minecraft-26.2" = _j6NuBQlR;
+        "minecraft-1.21.5" = _j6NuBQlR;
+        "minecraft-26.3" = _j6NuBQlR;
         "pkg-1.0" = _12EbY84y;
         "pkg-1.1.1" = _bPF72q0y;
         "pkg-1.1.2" = _FBS0NvyT;
@@ -98,7 +104,8 @@ let
         "pkg-1.4.1" = _FPs9AGtq;
         "pkg-1.4.2" = _VukAfewG;
         "pkg-1.5.1" = _yyiLWxwW;
-        "default" = _yyiLWxwW;
+        "pkg-1.5.2" = _j6NuBQlR;
+        "default" = _j6NuBQlR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bare-bones-3d-tools";

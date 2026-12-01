@@ -31,6 +31,16 @@ let
             "file" = "create_blaze_burner_fuels-1.0.2-neoforge-1.21.1.jar";
             "hash" = "sha512-DQUOwuxRzEE38xsY0Zvmubz46CwR5zlfu50GFmlOtwsaG5UGtAnDt69URlKek9r5nEOHZWykS2levoZvq5QZ4Q==";
         };
+        _15CGyeHo = {
+            "id" = "15CGyeHo";
+            "file" = "create_blaze_burner_fuels-1.0.3-forge-1.20.1.jar";
+            "hash" = "sha512-lztSV3PIhslJmFjdXC3DPUQIDN3MdcCWDAksh4X1L2Ak0mmW2hdzseGRh4lWeb7G3SUq6o8rtphnTiXtmR83fA==";
+        };
+        _ANSLqvOI = {
+            "id" = "ANSLqvOI";
+            "file" = "create_blaze_burner_fuels-1.0.3-neoforge-1.21.1.jar";
+            "hash" = "sha512-30/Q1RDvBsStvYQmZ/Hg4OTPaYMn8l7DJQNGxJTX6WUiO0NJIJ4Pi/yFmcFVZfjyYcoIdp/5+7B7OpjjSpnOCg==";
+        };
     in {
         "nlV9bgA4" = _nlV9bgA4;
         "NOoL6Cpg" = _NOoL6Cpg;
@@ -38,16 +48,19 @@ let
         "xNnytKFP" = _xNnytKFP;
         "WqEEjcbT" = _WqEEjcbT;
         "5Lq5c5Tl" = _5Lq5c5Tl;
-        "forge-1.20" = _WqEEjcbT;
-        "forge-1.20.1" = _WqEEjcbT;
-        "neoforge-1.20" = _WqEEjcbT;
-        "neoforge-1.20.1" = _WqEEjcbT;
-        "neoforge-1.21" = _5Lq5c5Tl;
-        "neoforge-1.21.1" = _5Lq5c5Tl;
+        "15CGyeHo" = _15CGyeHo;
+        "ANSLqvOI" = _ANSLqvOI;
+        "forge-1.20" = _15CGyeHo;
+        "forge-1.20.1" = _15CGyeHo;
+        "neoforge-1.20" = _15CGyeHo;
+        "neoforge-1.20.1" = _15CGyeHo;
+        "neoforge-1.21" = _ANSLqvOI;
+        "neoforge-1.21.1" = _ANSLqvOI;
         "pkg-1.0.0" = _NOoL6Cpg;
         "pkg-1.0.1" = _xNnytKFP;
         "pkg-1.0.2" = _5Lq5c5Tl;
-        "default" = _5Lq5c5Tl;
+        "pkg-1.0.3" = _ANSLqvOI;
+        "default" = _ANSLqvOI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-blaze-burner-fuels";

@@ -71,6 +71,11 @@ let
             "file" = "fov360-1.2.4.jar";
             "hash" = "sha512-vkB0ojrIQTJYvyy9L2FYb0vKbOOjmrlJK6vGWF+IOKkdTTgLFfYeg0YURAyOtXZ4APMoR384WV6wYIot8Uo7SQ==";
         };
+        _2kxXxkMK = {
+            "id" = "2kxXxkMK";
+            "file" = "fov360-1.2.4+1.21.1.jar";
+            "hash" = "sha512-OJVqug6grTKOuyUR+FKeRJyr5s/vxL4K4kBqt/1D8FK0LhNWzw5hrrzC0Q24vgiOAbCrY3ObmUKnhonvYRBJjQ==";
+        };
     in {
         "rGHCslOX" = _rGHCslOX;
         "x0zPSbJH" = _x0zPSbJH;
@@ -86,9 +91,10 @@ let
         "ELqieHSA" = _ELqieHSA;
         "Sepg8kPu" = _Sepg8kPu;
         "wKHBcGjB" = _wKHBcGjB;
+        "2kxXxkMK" = _2kxXxkMK;
         "fabric-1.21.10" = _rGHCslOX;
         "fabric-1.21.11" = _x0zPSbJH;
-        "fabric-1.21.1" = _XYTrZeUM;
+        "fabric-1.21.1" = _2kxXxkMK;
         "fabric-26.1.1" = _E22UtHv5;
         "fabric-26.2" = _enPWoiXc;
         "fabric-26.3" = _wKHBcGjB;
@@ -98,8 +104,8 @@ let
         "pkg-1.2.0" = _h99BCyFz;
         "pkg-1.2.1" = _ELqieHSA;
         "pkg-1.2.3" = _Sepg8kPu;
-        "pkg-1.2.4" = _wKHBcGjB;
-        "default" = _wKHBcGjB;
+        "pkg-1.2.4" = _2kxXxkMK;
+        "default" = _2kxXxkMK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "360-fov";

@@ -146,6 +146,26 @@ let
             "file" = "tacz-mesh-loader-fabric-1.21.1-0.2.1-hotfix2.jar";
             "hash" = "sha512-YHvMQP5Y4Pd5pviLRNYWS6+rVmOELeuWsc0TLKwa6jyOswu2ngl6QNo89XT+PM79Qk4/QyPYt8PUReWx7++Q9A==";
         };
+        _qUJpc38c = {
+            "id" = "qUJpc38c";
+            "file" = "tacz-mesh-loader-forge-1.20.1-0.3.0.jar";
+            "hash" = "sha512-ktveZ0XV4t9yesuP03UxH5MI7MBmoKJSJBzkLA0g+NPSvxGN13G88rj2mqk/ypYWTXuA9Y6keR4Au5hphjelYw==";
+        };
+        _tLxdBxzB = {
+            "id" = "tLxdBxzB";
+            "file" = "tacz-mesh-loader-fabric-1.20.1-0.3.0.jar";
+            "hash" = "sha512-ruRpH/zsHleTQmO3ULJhTPk32r3m6Ch6/GvRm2C8oRf1h4qUeTzSieeYVKCy/fmq1OgSNKeqaQ2Qr3vFkecK+A==";
+        };
+        _br1MuS1v = {
+            "id" = "br1MuS1v";
+            "file" = "tacz-mesh-loader-neoforge-1.21.1-0.3.0.jar";
+            "hash" = "sha512-BS08HCLwe/6FAju6OPBsp4W3kUE6wiD3qhFBfGdLM4qZsZXEkqg8K+BBhoOko8EX/y6TJdXoe7EjhQJs4HrZeg==";
+        };
+        _aRVufJ2X = {
+            "id" = "aRVufJ2X";
+            "file" = "tacz-mesh-loader-fabric-1.21.1-0.3.0.jar";
+            "hash" = "sha512-rzQ1R6zVRnLQJWGLQOV1rpPjJmzc+tq32L53ifZqkLDuoh3CXB6DQq68Bc5ucXsLwvQux7dB10l86Q9gnezFFw==";
+        };
     in {
         "96zPunJ9" = _96zPunJ9;
         "b9p8tyiC" = _b9p8tyiC;
@@ -176,10 +196,14 @@ let
         "LqwLfxyO" = _LqwLfxyO;
         "HKzQsnEq" = _HKzQsnEq;
         "rffv7FdR" = _rffv7FdR;
-        "forge-1.20.1" = _LqwLfxyO;
-        "fabric-1.20.1" = _OWglyPef;
-        "fabric-1.21.1" = _rffv7FdR;
-        "neoforge-1.21.1" = _HKzQsnEq;
+        "qUJpc38c" = _qUJpc38c;
+        "tLxdBxzB" = _tLxdBxzB;
+        "br1MuS1v" = _br1MuS1v;
+        "aRVufJ2X" = _aRVufJ2X;
+        "forge-1.20.1" = _qUJpc38c;
+        "fabric-1.20.1" = _tLxdBxzB;
+        "fabric-1.21.1" = _aRVufJ2X;
+        "neoforge-1.21.1" = _br1MuS1v;
         "pkg-0.1.5" = _EB8G9mbd;
         "pkg-0.1.6" = _zbZz3VtT;
         "pkg-0.1.7" = _wsIljAdE;
@@ -189,7 +213,8 @@ let
         "pkg-0.2.1" = _r2uZcx29;
         "pkg-0.2.1-hotfix" = _LqwLfxyO;
         "pkg-0.2.1-hotfix2" = _rffv7FdR;
-        "default" = _rffv7FdR;
+        "pkg-0.3.0" = _aRVufJ2X;
+        "default" = _aRVufJ2X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-mesh-loader";

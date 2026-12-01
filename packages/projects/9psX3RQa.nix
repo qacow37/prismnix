@@ -331,6 +331,11 @@ let
             "file" = "rooms-26.1.2-4.1.0.jar";
             "hash" = "sha512-JbZpV0qC3mRJjqLrBNN0I0Db2ihnnBlh8El2HdIFjFeDu3tHyy+L3Otj3FtC5VUJktjn9cEIT9EedoHoxQp6zw==";
         };
+        _9UhpR6Uu = {
+            "id" = "9UhpR6Uu";
+            "file" = "rooms-26.1.2-4.2.0.jar";
+            "hash" = "sha512-ZWvks0TseOUg3ew8jSSG07jB16iGr4yncHmZUaIH7zVJVgsysn8RsFarOulwKdtoCxXehsXSGDVjRrjzhu272Q==";
+        };
     in {
         "8DYuGG23" = _8DYuGG23;
         "n7DKwvCu" = _n7DKwvCu;
@@ -398,14 +403,15 @@ let
         "76Ve4dHq" = _76Ve4dHq;
         "JOtTSoaJ" = _JOtTSoaJ;
         "j6xaEP15" = _j6xaEP15;
+        "9UhpR6Uu" = _9UhpR6Uu;
         "neoforge-1.21.1" = _AmmgoPEf;
         "neoforge-1.21.2" = _8DYuGG23;
         "neoforge-1.21.3" = _8DYuGG23;
         "neoforge-1.21.4" = _8DYuGG23;
         "neoforge-1.21" = _AmmgoPEf;
-        "neoforge-26.1" = _j6xaEP15;
-        "neoforge-26.1.1" = _j6xaEP15;
-        "neoforge-26.1.2" = _j6xaEP15;
+        "neoforge-26.1" = _9UhpR6Uu;
+        "neoforge-26.1.1" = _9UhpR6Uu;
+        "neoforge-26.1.2" = _9UhpR6Uu;
         "pkg-2.0.1" = _8DYuGG23;
         "pkg-1.21.1-2.0.1" = _n7DKwvCu;
         "pkg-1.21.1-2.2.1" = _wQqA7OTF;
@@ -464,7 +470,8 @@ let
         "pkg-26.1.2-4.0.21" = _76Ve4dHq;
         "pkg-26.1.2-4.0.22" = _JOtTSoaJ;
         "pkg-26.1.2-4.1.0" = _j6xaEP15;
-        "default" = _j6xaEP15;
+        "pkg-26.1.2-4.2.0" = _9UhpR6Uu;
+        "default" = _9UhpR6Uu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "roomopolis";

@@ -121,6 +121,16 @@ let
             "file" = "SmoothBoot+26.1-1.0.0.jar";
             "hash" = "sha512-dQ5L1nZCWa1J6zn1wDANTYqKuFxbbHMAz40vAQNkRnVyBdA84eATLDoUKpZ4HTX8pLXzy/ZC99ceGLYoZ6kA1A==";
         };
+        _Wh4aqwqX = {
+            "id" = "Wh4aqwqX";
+            "file" = "SmoothBoot+26.2-1.0.0.jar";
+            "hash" = "sha512-zRoueguSb+BDUga5gHzK1ATwD9u6ifJqtRjbLRCY2g3vH/5vXlon/BT/TEU7tcNxQVYOXnOsuRnkp5poBVGsmw==";
+        };
+        _eSPIwm60 = {
+            "id" = "eSPIwm60";
+            "file" = "SmoothBoot+26.3-1.0.0.jar";
+            "hash" = "sha512-gquMzAkziuF46ZDy6OCKEzkAF6xx1M0Gkd6il9SQdzQs+mkbOoQxPifNEA/2ONWu/WJ3G8EJGJoBHH/WPo6UcA==";
+        };
     in {
         "t9nlpa0M" = _t9nlpa0M;
         "sBnRFhuJ" = _sBnRFhuJ;
@@ -146,6 +156,8 @@ let
         "dByl1L2X" = _dByl1L2X;
         "gqFyBDHt" = _gqFyBDHt;
         "wXbLGWpM" = _wXbLGWpM;
+        "Wh4aqwqX" = _Wh4aqwqX;
+        "eSPIwm60" = _eSPIwm60;
         "fabric-1.20" = _t9nlpa0M;
         "fabric-1.20.1" = _t9nlpa0M;
         "fabric-1.21" = _sBnRFhuJ;
@@ -159,6 +171,8 @@ let
         "fabric-1.21.10" = _alMFY4cw;
         "fabric-1.21.11" = _gqFyBDHt;
         "fabric-26.1" = _wXbLGWpM;
+        "fabric-26.2" = _Wh4aqwqX;
+        "fabric-26.3" = _eSPIwm60;
         "neoforge-1.21" = _717SN7LP;
         "neoforge-1.21.1" = _717SN7LP;
         "neoforge-1.21.2" = _Fmp0cxFH;
@@ -181,8 +195,8 @@ let
         "forge-1.21.8" = _5xjAc5ch;
         "forge-1.21.9" = _dByl1L2X;
         "forge-1.21.10" = _dByl1L2X;
-        "pkg-1.0.0" = _wXbLGWpM;
-        "default" = _wXbLGWpM;
+        "pkg-1.0.0" = _eSPIwm60;
+        "default" = _eSPIwm60;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-boot";

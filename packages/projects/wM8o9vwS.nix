@@ -796,6 +796,76 @@ let
             "file" = "Box Client 26.3 v3.0.8.jar";
             "hash" = "sha512-6FTVMDVpl0ZLgSMOIoFaEsFWQ/90gqZ9fgf3bCQUNjpzrp0bWUv1ycj37txk7Axi3NgDVfG5KjBfOwQxOzJC3Q==";
         };
+        _zkjZ5omD = {
+            "id" = "zkjZ5omD";
+            "file" = "Box Client 1.19.2 v3.0.9.jar";
+            "hash" = "sha512-huGIa/dAuiF0SFAPe8igrgrp1hpMPM3S47Ref1ANyNJdHshIqsCEUnYLQN4B5lPPYTeretkEgtFaDSNczaM9NQ==";
+        };
+        _lUgUEu5E = {
+            "id" = "lUgUEu5E";
+            "file" = "Box Client 1.19.4 v3.0.9.jar";
+            "hash" = "sha512-DVTkR/0Bu07IZeMea7HeWC4SFibGGM86GgV09JWkeoswbmXdStrP6dvExvs+Af/vLpFebkma/zOuzRTj5hJP0Q==";
+        };
+        _kJDFH8tO = {
+            "id" = "kJDFH8tO";
+            "file" = "Box Client 1.20.1 v3.0.9.jar";
+            "hash" = "sha512-4tqjzRaLHAMSqRsfAgEV8djqWmHjGmaAcPQ1C7IImwAwC8vQ5pOrw8Dhydw4w1qp9ZB101I+fcTfssZMbnG5bg==";
+        };
+        _mZR7lifX = {
+            "id" = "mZR7lifX";
+            "file" = "Box Client 1.20.4 v3.0.9.jar";
+            "hash" = "sha512-NC6bnwX4vgfFGD/mU5f89n2/G4zA7VvvGffzn3NrMkQAZfbSu0V16VpBoofVLHI3eOiYcd9lnyQV05GXtTGBZw==";
+        };
+        _VLHxixY8 = {
+            "id" = "VLHxixY8";
+            "file" = "Box Client 1.20.6 v3.0.9.jar";
+            "hash" = "sha512-mopoGUbY5RmTzQlgg+z5WshPAWxHxEsgKhrv9J8kQl8BJ0idYYKh+zYYJGdlO3SgT3I3TRmbZCdtB7U/H9DkLg==";
+        };
+        _Cc0cWsn1 = {
+            "id" = "Cc0cWsn1";
+            "file" = "Box Client 1.21.1 v3.0.9.jar";
+            "hash" = "sha512-PGZtHAEhqUfYZBn4eICKfZnh6Yxc60I4PvX93A4rdLPz6B03Y+4yKhusRcMJ5F/myVPLd7LzlLfEgYcMok/obQ==";
+        };
+        _OIPhPwqy = {
+            "id" = "OIPhPwqy";
+            "file" = "Box Client 1.21.4 v3.0.9.jar";
+            "hash" = "sha512-vNHzNo3rYN++67/I4l0WCg5ca2dLkNM8h20bkVNk7YRsHWIGWo62j+zip5jKz30RKgRrLCh7IWVwnfcKUcpWTg==";
+        };
+        _iCd1vHFS = {
+            "id" = "iCd1vHFS";
+            "file" = "Box Client 1.21.5 v3.0.9.jar";
+            "hash" = "sha512-zhSbwAyS+c/MYZrCwalP1NIrOd1/o8svLQOLuG27IUHq0KGJH1o2j4uLeDsV2eEi6iS6dGhaYwGd9z0s1gM3NQ==";
+        };
+        _klnVhfFU = {
+            "id" = "klnVhfFU";
+            "file" = "Box Client 1.21.8 v3.0.9.jar";
+            "hash" = "sha512-xmWjZa1BLS04GPgPG18IUsMLoNIVvhDR834okDsOMn+uo99+xWkxz7KpHMcBCk0lRjlApxCtbJxug1VU1/WLJA==";
+        };
+        _eZQumXpB = {
+            "id" = "eZQumXpB";
+            "file" = "Box Client 1.21.10 v3.0.9.jar";
+            "hash" = "sha512-y6vYQ2sDVdZd/gN4yc8zp9+IzsdnmoOfpLINxiBnYxaJXLp/aDh065RtYgGOx2r58aIM9MmO5nDeGb2zNdkXiA==";
+        };
+        _dr5aJqKg = {
+            "id" = "dr5aJqKg";
+            "file" = "Box Client 1.21.11 v3.0.9.jar";
+            "hash" = "sha512-leDHdvFZ8n9DLfJ6eFl/4Izm3C1sirW9oEUudaOXRvBJhjKBBPkh/Gxuxw20e3vsX6EzmSp50Wd19R99oqnCAg==";
+        };
+        _g4FSve2i = {
+            "id" = "g4FSve2i";
+            "file" = "Box Client 26.1.2 v3.0.9.jar";
+            "hash" = "sha512-/5L+/Ncife6OcaXf2/wY+kFf9JWseQkeEyDO+LEXvoLdStZIGC485FajdLnoFG+FopyjMGH9vQFJoH2tfg3tOw==";
+        };
+        _UMAUy9iq = {
+            "id" = "UMAUy9iq";
+            "file" = "Box Client 26.2 v3.0.9.jar";
+            "hash" = "sha512-W5gV5t6FgMEwlkMedheMF6QufM0z9N9/U5c8mMDb+8sc3rPUaspqUrKXyZxvhinrwuhSOLQGocHiF/PnIB48+A==";
+        };
+        _aCilePUt = {
+            "id" = "aCilePUt";
+            "file" = "Box Client 26.3 v3.0.9.jar";
+            "hash" = "sha512-8bHgH1hH0ZgOoMlMml6415UUHoZ3KK78nX38D8ISscSk8r78ewDoCjXwFUFTNzX/eTe2ENI72J1Zmx1+kO4eDw==";
+        };
     in {
         "yvmQpEeI" = _yvmQpEeI;
         "6eTekayv" = _6eTekayv;
@@ -956,32 +1026,46 @@ let
         "Q2EwggXo" = _Q2EwggXo;
         "91pSQSWK" = _91pSQSWK;
         "j7GTyFrY" = _j7GTyFrY;
-        "fabric-1.20.1" = _5XTSewKe;
-        "fabric-1.20.2" = _5F43UX5W;
-        "fabric-1.20.3" = _5F43UX5W;
-        "fabric-1.20.4" = _5F43UX5W;
-        "fabric-1.20.5" = _8J8pLW6I;
-        "fabric-1.20.6" = _8J8pLW6I;
-        "fabric-1.19.2" = _duL8pwQW;
-        "fabric-1.21.9" = _zRMENUxC;
-        "fabric-1.21.10" = _zRMENUxC;
-        "fabric-1.21.11" = _2nF7yGnV;
-        "fabric-1.21" = _PxHEw6db;
-        "fabric-1.21.1" = _PxHEw6db;
-        "fabric-1.21.2" = _Xn3YkPLd;
-        "fabric-1.21.3" = _Xn3YkPLd;
-        "fabric-1.21.4" = _Xn3YkPLd;
-        "fabric-1.21.5" = _m6bEIkNB;
-        "fabric-1.19.3" = _x8n0wJdg;
-        "fabric-1.19.4" = _x8n0wJdg;
-        "fabric-1.21.6" = _AWG6gRs0;
-        "fabric-1.21.7" = _AWG6gRs0;
-        "fabric-1.21.8" = _AWG6gRs0;
-        "fabric-26.1" = _Q2EwggXo;
-        "fabric-26.1.1" = _Q2EwggXo;
-        "fabric-26.1.2" = _Q2EwggXo;
-        "fabric-26.2" = _91pSQSWK;
-        "fabric-26.3" = _j7GTyFrY;
+        "zkjZ5omD" = _zkjZ5omD;
+        "lUgUEu5E" = _lUgUEu5E;
+        "kJDFH8tO" = _kJDFH8tO;
+        "mZR7lifX" = _mZR7lifX;
+        "VLHxixY8" = _VLHxixY8;
+        "Cc0cWsn1" = _Cc0cWsn1;
+        "OIPhPwqy" = _OIPhPwqy;
+        "iCd1vHFS" = _iCd1vHFS;
+        "klnVhfFU" = _klnVhfFU;
+        "eZQumXpB" = _eZQumXpB;
+        "dr5aJqKg" = _dr5aJqKg;
+        "g4FSve2i" = _g4FSve2i;
+        "UMAUy9iq" = _UMAUy9iq;
+        "aCilePUt" = _aCilePUt;
+        "fabric-1.20.1" = _kJDFH8tO;
+        "fabric-1.20.2" = _mZR7lifX;
+        "fabric-1.20.3" = _mZR7lifX;
+        "fabric-1.20.4" = _mZR7lifX;
+        "fabric-1.20.5" = _VLHxixY8;
+        "fabric-1.20.6" = _VLHxixY8;
+        "fabric-1.19.2" = _zkjZ5omD;
+        "fabric-1.21.9" = _eZQumXpB;
+        "fabric-1.21.10" = _eZQumXpB;
+        "fabric-1.21.11" = _dr5aJqKg;
+        "fabric-1.21" = _Cc0cWsn1;
+        "fabric-1.21.1" = _Cc0cWsn1;
+        "fabric-1.21.2" = _OIPhPwqy;
+        "fabric-1.21.3" = _OIPhPwqy;
+        "fabric-1.21.4" = _OIPhPwqy;
+        "fabric-1.21.5" = _iCd1vHFS;
+        "fabric-1.19.3" = _lUgUEu5E;
+        "fabric-1.19.4" = _lUgUEu5E;
+        "fabric-1.21.6" = _klnVhfFU;
+        "fabric-1.21.7" = _klnVhfFU;
+        "fabric-1.21.8" = _klnVhfFU;
+        "fabric-26.1" = _g4FSve2i;
+        "fabric-26.1.1" = _g4FSve2i;
+        "fabric-26.1.2" = _g4FSve2i;
+        "fabric-26.2" = _UMAUy9iq;
+        "fabric-26.3" = _aCilePUt;
         "pkg-1.17.0" = _6npT8G6Y;
         "pkg-1.23.0" = _5RfwXQR8;
         "pkg-v2" = _TgXgFPno;
@@ -994,7 +1078,8 @@ let
         "pkg-3.0.6" = _uSbbu9hY;
         "pkg-3.0.7" = _7t8z2GND;
         "pkg-3.0.8" = _j7GTyFrY;
-        "default" = _j7GTyFrY;
+        "pkg-3.0.9" = _aCilePUt;
+        "default" = _aCilePUt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boxclient";

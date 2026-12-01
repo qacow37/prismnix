@@ -6,11 +6,18 @@ let
             "file" = "FrostClient-1.0.jar";
             "hash" = "sha512-/caXhswyAth3iJjwtdxMGOsVqOwMpwNuIBdbksx1IP9l2SQa4qrO3pIjU9jpriHhlR8iyeg9q1yoqqEWcPAqPQ==";
         };
+        _FLdEB4dv = {
+            "id" = "FLdEB4dv";
+            "file" = "frostclient-1.5.0.jar";
+            "hash" = "sha512-49iuTCsaE0UeW7d3b8KNzFKFxJWmXfymaShScMDV26ZjlsaAiDyYhdlz0XHx7RTXqZhk00DuswFsvOuxP7aFZg==";
+        };
     in {
         "3aXxUDUz" = _3aXxUDUz;
-        "forge-1.8.9" = _3aXxUDUz;
+        "FLdEB4dv" = _FLdEB4dv;
+        "forge-1.8.9" = _FLdEB4dv;
         "pkg-1.0" = _3aXxUDUz;
-        "default" = _3aXxUDUz;
+        "pkg-1.5.0" = _FLdEB4dv;
+        "default" = _FLdEB4dv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "frost";

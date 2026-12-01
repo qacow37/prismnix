@@ -126,6 +126,26 @@ let
             "file" = "flashbackturbo-0.6.2+26.3.jar";
             "hash" = "sha512-mQUuKUScp51QyqR+uw1IC7sjf3BGSqcuQDP5UGqd1eDQF15JOjkTM7Iv+WfrRGfhw0NqCi7OiWhtPiK8imjKFA==";
         };
+        _AXy7WHxM = {
+            "id" = "AXy7WHxM";
+            "file" = "flashbackturbo-0.6.3+26.3.jar";
+            "hash" = "sha512-005JIURjtXNszf+QWCU0sJzyINpEwIhgYV/7BaFntXgGmWO7b+sFxnujVT+J5MiHKmcNYud7Rppdr7Kn4swu/w==";
+        };
+        _T7MJwWUI = {
+            "id" = "T7MJwWUI";
+            "file" = "flashbackturbo-0.6.3+26.2.jar";
+            "hash" = "sha512-NXcUtJR8YH9noXSDnDYPRUTiEFcm9pph6BluokNgzUQwXOgQdLBDVcGDG1A3XnoweHKCBzWGyQL3nSka/z7mFA==";
+        };
+        _ZqCsnEtd = {
+            "id" = "ZqCsnEtd";
+            "file" = "flashbackturbo-0.6.3+26.1.jar";
+            "hash" = "sha512-izTb17+mlB3PeDW6T6BeaSvEZ8/1U/BBo2heyH2Jmdrmp3NMGE6ifSvB7my8b08UVtpw0TlPGiqo5hpSM6Cvgw==";
+        };
+        _kboh5pYC = {
+            "id" = "kboh5pYC";
+            "file" = "flashbackturbo-0.6.3.jar";
+            "hash" = "sha512-ffIxgeYBiwg7qZz1n7G28ZmSZQgPdfenoOszTK4Xv8xURYHQ9MFjM+KkLzxax1ZON0jPMPIeXeJ0dOaBDcNfAA==";
+        };
     in {
         "af67oAn9" = _af67oAn9;
         "bwaNy4x0" = _bwaNy4x0;
@@ -152,14 +172,18 @@ let
         "4Yx6Cwxt" = _4Yx6Cwxt;
         "GiLHaUeJ" = _GiLHaUeJ;
         "6eBy58C2" = _6eBy58C2;
-        "fabric-1.21.9" = _7VghS0yh;
-        "fabric-1.21.10" = _7VghS0yh;
-        "fabric-1.21.11" = _7VghS0yh;
-        "fabric-26.1" = _4Yx6Cwxt;
-        "fabric-26.1.1" = _4Yx6Cwxt;
-        "fabric-26.1.2" = _4Yx6Cwxt;
-        "fabric-26.2" = _GiLHaUeJ;
-        "fabric-26.3" = _6eBy58C2;
+        "AXy7WHxM" = _AXy7WHxM;
+        "T7MJwWUI" = _T7MJwWUI;
+        "ZqCsnEtd" = _ZqCsnEtd;
+        "kboh5pYC" = _kboh5pYC;
+        "fabric-1.21.9" = _kboh5pYC;
+        "fabric-1.21.10" = _kboh5pYC;
+        "fabric-1.21.11" = _kboh5pYC;
+        "fabric-26.1" = _ZqCsnEtd;
+        "fabric-26.1.1" = _ZqCsnEtd;
+        "fabric-26.1.2" = _ZqCsnEtd;
+        "fabric-26.2" = _T7MJwWUI;
+        "fabric-26.3" = _AXy7WHxM;
         "pkg-0.2.0" = _af67oAn9;
         "pkg-0.2.0+26.1" = _bwaNy4x0;
         "pkg-0.2.1" = _J2GOqYF5;
@@ -185,7 +209,11 @@ let
         "pkg-0.6.1+26.1" = _4Yx6Cwxt;
         "pkg-0.6.2+26.2" = _GiLHaUeJ;
         "pkg-0.6.2+26.3" = _6eBy58C2;
-        "default" = _6eBy58C2;
+        "pkg-0.6.3+26.3" = _AXy7WHxM;
+        "pkg-0.6.3+26.2" = _T7MJwWUI;
+        "pkg-0.6.3+26.1" = _ZqCsnEtd;
+        "pkg-0.6.3" = _kboh5pYC;
+        "default" = _kboh5pYC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flashbackturbo";

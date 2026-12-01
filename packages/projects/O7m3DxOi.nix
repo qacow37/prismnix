@@ -306,6 +306,21 @@ let
             "file" = "magicmoon-1.9-mc26.3-fabric.jar";
             "hash" = "sha512-erGyqLaHM6H7Okdtw7WxmOHXMv1FXbofqB5Pqqn82zmogbP+ILgMxJN6YMulyNMvcWpDNnXkftK3Bo8VVXf10w==";
         };
+        _oQf91lY5 = {
+            "id" = "oQf91lY5";
+            "file" = "MagicMoon-2.0-mc1.21.1-fabric.jar";
+            "hash" = "sha512-cJWDkKZNLY8577at9kimNOzWpUFdiJv4ti+JIgQLF2CIROSxe1wXhy8pgUC4K/UzfYT+Xcx7W+QEtfTobsoWWw==";
+        };
+        _W64wv7rO = {
+            "id" = "W64wv7rO";
+            "file" = "magicmoon-2.0-mc26.1.2-fabric.jar";
+            "hash" = "sha512-toCqrbJtx2X5RV7l0kiWaTL+7hVZGifPwVV1inTyNjYRo2RjOD4bLK6vJwx6AXlZ2wuhUY/jURTCLWK6RxCfQQ==";
+        };
+        _rKgOhU8N = {
+            "id" = "rKgOhU8N";
+            "file" = "magicmoon-2.0-mc26.3-fabric.jar";
+            "hash" = "sha512-twQKBPwbcThI/DC5zFy+3BcrJcG+Kjogs6IWI274NDDdViNKMX507kwZlxfHAStBEfHQ8cYmMP+fAalHwp+VvQ==";
+        };
     in {
         "LeEbcKg2" = _LeEbcKg2;
         "vg8WW7P7" = _vg8WW7P7;
@@ -368,18 +383,21 @@ let
         "yoWZ6F69" = _yoWZ6F69;
         "X2Igyz0U" = _X2Igyz0U;
         "zU2yy7bM" = _zU2yy7bM;
+        "oQf91lY5" = _oQf91lY5;
+        "W64wv7rO" = _W64wv7rO;
+        "rKgOhU8N" = _rKgOhU8N;
         "fabric-1.19.2" = _E95Vr0Qy;
         "fabric-1.20.1" = _ggp2NRIj;
         "fabric-1.20.5" = _idSWydVV;
         "fabric-1.20.6" = _idSWydVV;
         "fabric-1.21" = _3NG4JLm4;
         "fabric-1.21.11" = _cx9Wy1ij;
-        "fabric-1.21.1" = _yoWZ6F69;
+        "fabric-1.21.1" = _oQf91lY5;
         "fabric-26.1" = _BH3D16mX;
         "fabric-26.1.1" = _BH3D16mX;
         "fabric-26.2" = _FoeFFfYM;
-        "fabric-26.3" = _zU2yy7bM;
-        "fabric-26.1.2" = _X2Igyz0U;
+        "fabric-26.3" = _rKgOhU8N;
+        "fabric-26.1.2" = _W64wv7rO;
         "neoforge-26.3" = _WZZlgvh8;
         "pkg-1.0.2" = _AayW2tzE;
         "pkg-1.0.3" = _rH2BwQcY;
@@ -422,7 +440,10 @@ let
         "pkg-1.9-mc1.21.1-fabric" = _yoWZ6F69;
         "pkg-1.9-mc26.1.2-fabric" = _X2Igyz0U;
         "pkg-1.9-mc26.3-fabric" = _zU2yy7bM;
-        "default" = _zU2yy7bM;
+        "pkg-2.0-mc1.21.1-fabric" = _oQf91lY5;
+        "pkg-2.0-mc26.1.2-fabric" = _W64wv7rO;
+        "pkg-2.0-mc26.3-fabric" = _rKgOhU8N;
+        "default" = _rKgOhU8N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "magic-moon";

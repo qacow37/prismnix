@@ -36,6 +36,21 @@ let
             "file" = "aetherpunk-1.0.3.jar";
             "hash" = "sha512-1ginCQ7jNf4PJu13vDIGfhGAVBYf7bmzFqeFI76SQRWQsPBgjmaNGsqiwZoMyRvAuobCdbMFj1hnglgwZZcgLw==";
         };
+        _pktejZLP = {
+            "id" = "pktejZLP";
+            "file" = "aetherpunk-1.0.4.jar";
+            "hash" = "sha512-+Z/A/RkuVn0ODCdA5X1JGIl8nrp0l/oDtJAAAPfKnknzOPzQiaI2GTgXuM1PzNm65fp08rfihll9XkbDIFFPow==";
+        };
+        _xZkjckRv = {
+            "id" = "xZkjckRv";
+            "file" = "aetherpunk-1.0.5.jar";
+            "hash" = "sha512-kyoOMumpisCXAuci0F7XIIth3/cHVBWkJNSvo45dGcnykCqKutGTkr60cypCSwP55lCCNo/Wqap8JeUg3sTOgg==";
+        };
+        _ZEkR9nJ9 = {
+            "id" = "ZEkR9nJ9";
+            "file" = "aetherpunk-1.0.6.jar";
+            "hash" = "sha512-v0vQ2cNalDaf9iFUkkZTMKv6WeSGzd7r6RtZl2sVe1B5bYbenosdbeKuXR/CQDc9WDaRdwuwVJScJL6gXkWAIg==";
+        };
     in {
         "LHsadVMB" = _LHsadVMB;
         "zLodN3Ti" = _zLodN3Ti;
@@ -44,12 +59,15 @@ let
         "l9hyYypw" = _l9hyYypw;
         "tSDSjR5F" = _tSDSjR5F;
         "uYDOYleD" = _uYDOYleD;
-        "fabric-1.20.1" = _uYDOYleD;
-        "fabric-1.20.2" = _uYDOYleD;
-        "fabric-1.20.3" = _uYDOYleD;
-        "fabric-1.20.4" = _uYDOYleD;
-        "fabric-1.20.5" = _uYDOYleD;
-        "fabric-1.20.6" = _uYDOYleD;
+        "pktejZLP" = _pktejZLP;
+        "xZkjckRv" = _xZkjckRv;
+        "ZEkR9nJ9" = _ZEkR9nJ9;
+        "fabric-1.20.1" = _ZEkR9nJ9;
+        "fabric-1.20.2" = _ZEkR9nJ9;
+        "fabric-1.20.3" = _ZEkR9nJ9;
+        "fabric-1.20.4" = _ZEkR9nJ9;
+        "fabric-1.20.5" = _ZEkR9nJ9;
+        "fabric-1.20.6" = _ZEkR9nJ9;
         "pkg-0.1-1.20.1" = _LHsadVMB;
         "pkg-0.4-1.20.1" = _zLodN3Ti;
         "pkg-0.6-1.20.1" = _17QHHm0A;
@@ -57,7 +75,10 @@ let
         "pkg-1.0.1" = _l9hyYypw;
         "pkg-1.0.2" = _tSDSjR5F;
         "pkg-1.0.3" = _uYDOYleD;
-        "default" = _uYDOYleD;
+        "pkg-1.0.4" = _pktejZLP;
+        "pkg-1.0.5" = _xZkjckRv;
+        "pkg-1.0.6" = _ZEkR9nJ9;
+        "default" = _ZEkR9nJ9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aetherpunkmod";

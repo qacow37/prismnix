@@ -291,6 +291,36 @@ let
             "file" = "tiered_backpacks-fabric-1.0.21+26.1.2.jar";
             "hash" = "sha512-RGYDJn14VJVmSPtoj7YOjIyv7djnA/b7GN97ZKva4ctzQBzoqB1g2TAK/0zcEouq9Sqh5C1667TU+cLtVmD4Lw==";
         };
+        _MwpDhHPj = {
+            "id" = "MwpDhHPj";
+            "file" = "tiered_backpacks-neoforge-1.0.22+26.3.jar";
+            "hash" = "sha512-rJ0zVqDhOhwphzsE4BS+Wiv8Z1HF3eLe3e1SRepgbqv9RdyiBB9ozQW42p9mFYQHWKNINnmqBiIs632nzdNWiQ==";
+        };
+        _R4rAqK6d = {
+            "id" = "R4rAqK6d";
+            "file" = "tiered_backpacks-neoforge-1.0.22+26.2.jar";
+            "hash" = "sha512-SXOhoLKwS9BBhrstnGC4QXZ/p2HlCr58JgsKmgTtEsPN24V3L8WKK43yIF8DrwwkWbCINP9J3Ay5Xr/ya7fC8w==";
+        };
+        _XmVZ46Pi = {
+            "id" = "XmVZ46Pi";
+            "file" = "tiered_backpacks-fabric-1.0.22+26.2.jar";
+            "hash" = "sha512-tD/cdSfudnlirWV8Y2P1Hp9PfeyPpEh1UXfXuys2NV+i9d2U+OZsCJ5mIwqd6NzE0TAgxtJ0DneDEvqatVwmlw==";
+        };
+        _cE7dcCeP = {
+            "id" = "cE7dcCeP";
+            "file" = "tiered_backpacks-fabric-1.0.22+26.1.2.jar";
+            "hash" = "sha512-zWoWZSYVpcabv5yNTMP3HuqaT710JhYs/pnRn9I3ip6RQ4HB7bYHCjmw1LBodMurfXcMQF1aA7dJVNuVN4qcZw==";
+        };
+        _k50iPLOf = {
+            "id" = "k50iPLOf";
+            "file" = "tiered_backpacks-neoforge-1.0.22+26.1.2.jar";
+            "hash" = "sha512-2LI4/R26BM6ob5gmTDMLFFgxy4PyJYTescZFTjr+DP2pchhzuE871v7JHiQcyi2IWjA3HAhKLWCBd6lRPlmkgA==";
+        };
+        _y4reBmK0 = {
+            "id" = "y4reBmK0";
+            "file" = "tiered_backpacks-fabric-1.0.22+26.3.jar";
+            "hash" = "sha512-TCYn2NkIkzbte7DT3Sx3pBhdE50b3A/Vi9LsquoZSXnw3XPwF8x0+EZua108owNDH1FTattpNR5CW6l1P6KphA==";
+        };
     in {
         "1WDMiPtI" = _1WDMiPtI;
         "ePT1NNI9" = _ePT1NNI9;
@@ -350,20 +380,26 @@ let
         "bn8OTjsp" = _bn8OTjsp;
         "rUcDCks7" = _rUcDCks7;
         "9DXitKZc" = _9DXitKZc;
+        "MwpDhHPj" = _MwpDhHPj;
+        "R4rAqK6d" = _R4rAqK6d;
+        "XmVZ46Pi" = _XmVZ46Pi;
+        "cE7dcCeP" = _cE7dcCeP;
+        "k50iPLOf" = _k50iPLOf;
+        "y4reBmK0" = _y4reBmK0;
         "fabric-1.21.10" = _P6fRKFO8;
         "fabric-1.21.11" = _PRu39d3I;
-        "fabric-26.1" = _9DXitKZc;
-        "fabric-26.1.1" = _9DXitKZc;
-        "fabric-26.1.2" = _9DXitKZc;
-        "fabric-26.2" = _rUcDCks7;
-        "fabric-26.3" = _Fh8qqxFD;
+        "fabric-26.1" = _cE7dcCeP;
+        "fabric-26.1.1" = _cE7dcCeP;
+        "fabric-26.1.2" = _cE7dcCeP;
+        "fabric-26.2" = _XmVZ46Pi;
+        "fabric-26.3" = _y4reBmK0;
         "neoforge-1.21.10" = _6WnUCiSI;
         "neoforge-1.21.11" = _ZZa8agDQ;
-        "neoforge-26.1" = _bun95o6w;
-        "neoforge-26.1.1" = _bun95o6w;
-        "neoforge-26.1.2" = _bun95o6w;
-        "neoforge-26.2" = _EFvoQshE;
-        "neoforge-26.3" = _bn8OTjsp;
+        "neoforge-26.1" = _k50iPLOf;
+        "neoforge-26.1.1" = _k50iPLOf;
+        "neoforge-26.1.2" = _k50iPLOf;
+        "neoforge-26.2" = _R4rAqK6d;
+        "neoforge-26.3" = _MwpDhHPj;
         "pkg-1.0.0+1.21.10" = _1WDMiPtI;
         "pkg-1.0.1+1.21.10" = _ePT1NNI9;
         "pkg-1.0.2+1.21.10" = _yuHSuaUy;
@@ -415,7 +451,10 @@ let
         "pkg-1.0.21+26.2" = _rUcDCks7;
         "pkg-1.0.21+26.1.2" = _9DXitKZc;
         "pkg-1.0.21+26.3" = _bn8OTjsp;
-        "default" = _9DXitKZc;
+        "pkg-1.0.22+26.3" = _y4reBmK0;
+        "pkg-1.0.22+26.2" = _XmVZ46Pi;
+        "pkg-1.0.22+26.1.2" = _k50iPLOf;
+        "default" = _y4reBmK0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tiered-backpacks";

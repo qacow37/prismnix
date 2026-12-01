@@ -581,6 +581,11 @@ let
             "file" = "bren-0.9.9c-26.3.jar";
             "hash" = "sha512-1D8iHUHNMN18DC/g/XZ83LvV+ZtuGo77N1zQOdxBlqz/NSOb6OeU3uRFNK17WWJ1qcSQQ4JAN4gkPx60iHfnoQ==";
         };
+        _BjM8nCk5 = {
+            "id" = "BjM8nCk5";
+            "file" = "bren-0.9.9e-26.3.jar";
+            "hash" = "sha512-DHs2XfrjkDZDz6hmiLgIzVCJKWZUGHlhtvNE3g8v2DTPftZHtYembClHA1L6hI1oUVD73dt+U5tZjWVFZ91V2Q==";
+        };
     in {
         "BWkGAIYG" = _BWkGAIYG;
         "xPglOk91" = _xPglOk91;
@@ -698,6 +703,7 @@ let
         "t9Uxw59g" = _t9Uxw59g;
         "12WvIdzH" = _12WvIdzH;
         "KZ2WjZN0" = _KZ2WjZN0;
+        "BjM8nCk5" = _BjM8nCk5;
         "fabric-1.20.1" = _Zjfqunb2;
         "fabric-1.20.4" = _XSGqaALu;
         "fabric-1.21" = _FOGJimIS;
@@ -741,7 +747,7 @@ let
         "fabric-26.2-pre-6" = _w5sU67km;
         "fabric-26.2" = _oy1fvBwX;
         "fabric-26.3-snapshot-1" = _5xR6btBF;
-        "fabric-26.3" = _KZ2WjZN0;
+        "fabric-26.3" = _BjM8nCk5;
         "pkg-0.4.1-1.20.1" = _BWkGAIYG;
         "pkg-0.4.1-1.20.4" = _xPglOk91;
         "pkg-0.5.1-1.21.1" = _K60mDZwb;
@@ -856,7 +862,8 @@ let
         "pkg-0.9.9a-26.3" = _t9Uxw59g;
         "pkg-0.9.9b-26.3" = _12WvIdzH;
         "pkg-0.9.9c-26.3" = _KZ2WjZN0;
-        "default" = _KZ2WjZN0;
+        "pkg-0.9.9e-26.3" = _BjM8nCk5;
+        "default" = _BjM8nCk5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bren-bin-fork";

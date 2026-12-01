@@ -986,6 +986,16 @@ let
             "file" = "reeses-sodium-options-fabric-2.2.7-beta.1+mc1.21.1.jar";
             "hash" = "sha512-VTSUDmgxEsQckQg3w6oTgOxIUqlzfiV+biAZqlhrIvekXxbSC3P67tErMSgxBPAl9hU716s23ODeUOfNcpaWsA==";
         };
+        _XbFGPqfP = {
+            "id" = "XbFGPqfP";
+            "file" = "reeses-sodium-options-neoforge-2.2.7-beta.2+mc1.21.1.jar";
+            "hash" = "sha512-mpwHNwLV0mtOlvcz2j70Ea0wETevcFWQQUcCV8HQY0bjkzN85R2MGDr9BcZd2rTEkwtrHyyVclA+IsU9ylMYsw==";
+        };
+        _SivZumFF = {
+            "id" = "SivZumFF";
+            "file" = "reeses-sodium-options-fabric-2.2.7-beta.2+mc1.21.1.jar";
+            "hash" = "sha512-UdoIQY+xRge3S0ELYc7iZi1t/ZjwfnzAE5zHtTVHcq72qY1TFa9il9BOaxtxh02Zw2pA+8XYQDzZfqMDkjdqmw==";
+        };
     in {
         "NnnqdOEa" = _NnnqdOEa;
         "Az2ilx7c" = _Az2ilx7c;
@@ -1184,6 +1194,8 @@ let
         "582QD7bU" = _582QD7bU;
         "x1qZNOsZ" = _x1qZNOsZ;
         "SNHwNQcl" = _SNHwNQcl;
+        "XbFGPqfP" = _XbFGPqfP;
+        "SivZumFF" = _SivZumFF;
         "fabric-1.17" = _2ZjwMMUs;
         "fabric-1.17.1" = _g7GMB1UL;
         "fabric-1.16.5" = _Em4mC86n;
@@ -1210,7 +1222,7 @@ let
         "fabric-1.20.5" = _eVQOh2ku;
         "fabric-1.20.6" = _eVQOh2ku;
         "fabric-1.21" = _KoUrx3jJ;
-        "fabric-1.21.1" = _SNHwNQcl;
+        "fabric-1.21.1" = _SivZumFF;
         "fabric-1.21.2" = _KoUrx3jJ;
         "fabric-1.21.3" = _KoUrx3jJ;
         "fabric-1.21.4" = _KoUrx3jJ;
@@ -1241,7 +1253,7 @@ let
         "quilt-1.21.10" = _nUGhyPwZ;
         "quilt-1.21.11" = _yIgAFMna;
         "neoforge-1.21" = _xAiCe6w8;
-        "neoforge-1.21.1" = _x1qZNOsZ;
+        "neoforge-1.21.1" = _XbFGPqfP;
         "neoforge-1.21.2" = _xAiCe6w8;
         "neoforge-1.21.3" = _xAiCe6w8;
         "neoforge-1.21.4" = _xAiCe6w8;
@@ -1454,7 +1466,9 @@ let
         "pkg-mc1.21.11-2.2.6-beta.3+fabric" = _582QD7bU;
         "pkg-mc1.21.1-2.2.7-beta.1+neoforge" = _x1qZNOsZ;
         "pkg-mc1.21.1-2.2.7-beta.1+fabric" = _SNHwNQcl;
-        "default" = _SNHwNQcl;
+        "pkg-mc1.21.1-2.2.7-beta.2+neoforge" = _XbFGPqfP;
+        "pkg-mc1.21.1-2.2.7-beta.2+fabric" = _SivZumFF;
+        "default" = _SivZumFF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reeses-sodium-options";

@@ -191,6 +191,16 @@ let
             "file" = "bookoffamiliars-neoforge-26.1.2-2.2.2.jar";
             "hash" = "sha512-ijo82wlu4sNKyQDqXyOIghkT3K9YqkN4UFxFuxV28O80izNpkNp55cjay70VPizBj5WSTSv2B9E56qQ0y7gaPA==";
         };
+        _9xPB6Pzs = {
+            "id" = "9xPB6Pzs";
+            "file" = "bookoffamiliars-forge-1.20.1-2.2.3.jar";
+            "hash" = "sha512-7jVqrb9zyudtZSA6+ijJQ+qTaw4PMgKh3wEQTxZb+rR/cEYdGBDW8Q9WGOPA2P4bom0EiQ+Zu14vrRp4sCpueQ==";
+        };
+        _xFegjsuc = {
+            "id" = "xFegjsuc";
+            "file" = "bookoffamiliars-neoforge-1.21.1-2.2.3.jar";
+            "hash" = "sha512-+B0S7tq/vg+oj+SEoBDmNszjVc/dTno5O+XI9cIbGaQNOO+p1/LuVzooJdOee1OonjaDrgOgwACOBjqjenLbjQ==";
+        };
     in {
         "uv5veu1f" = _uv5veu1f;
         "ZkbQ8EnT" = _ZkbQ8EnT;
@@ -230,9 +240,11 @@ let
         "xN2I5a75" = _xN2I5a75;
         "s4CcL4sj" = _s4CcL4sj;
         "N1ELEN8V" = _N1ELEN8V;
-        "neoforge-1.21.1" = _s4CcL4sj;
+        "9xPB6Pzs" = _9xPB6Pzs;
+        "xFegjsuc" = _xFegjsuc;
+        "neoforge-1.21.1" = _xFegjsuc;
         "neoforge-26.1.2" = _N1ELEN8V;
-        "forge-1.20.1" = _yaIzmlzs;
+        "forge-1.20.1" = _9xPB6Pzs;
         "forge-1.21.1" = _xN2I5a75;
         "pkg-1.0.0" = _uv5veu1f;
         "pkg-26.1.2-1.0.0" = _ZkbQ8EnT;
@@ -271,7 +283,9 @@ let
         "pkg-forge-1.21.1-2.2.2" = _xN2I5a75;
         "pkg-neoforge-1.21.1-2.2.2" = _s4CcL4sj;
         "pkg-neoforge-26.1.2-2.2.2" = _N1ELEN8V;
-        "default" = _N1ELEN8V;
+        "pkg-forge-1.20.1-2.2.3" = _9xPB6Pzs;
+        "pkg-neoforge-1.21.1-2.2.3" = _xFegjsuc;
+        "default" = _xFegjsuc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "book-of-familiars";

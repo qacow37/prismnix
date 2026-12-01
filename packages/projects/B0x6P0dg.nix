@@ -346,6 +346,11 @@ let
             "file" = "embellish-chat-3.8.1+26.3.jar";
             "hash" = "sha512-sfHvKdDO7PqEP3VzEULKaVudS1BDssy5+FcpW/m6/+Aq+YQMfaL+T7GKqLTxK/Q0IJ9sSk5w/HVA9pO+D5bP1g==";
         };
+        _1dCCF76j = {
+            "id" = "1dCCF76j";
+            "file" = "embellish-chat-3.8.1.jar";
+            "hash" = "sha512-DvLdO4Hm6tndx2LPkWIYnbgfoYXJ6DbV6NBoIx9ltAamQNeQ/LJzI3ln9xNp8o/EuV/44xgcO5lMMHI/AUhYMw==";
+        };
     in {
         "CilDuD2z" = _CilDuD2z;
         "7GRF96iI" = _7GRF96iI;
@@ -416,6 +421,7 @@ let
         "6IsRnWIA" = _6IsRnWIA;
         "zn89vIaq" = _zn89vIaq;
         "S3ErilnC" = _S3ErilnC;
+        "1dCCF76j" = _1dCCF76j;
         "fabric-1.21.11" = _wQTc7FLS;
         "fabric-1.21.9" = _JZG3dahz;
         "fabric-1.21.10" = _JZG3dahz;
@@ -463,6 +469,8 @@ let
         "fabric-26.3-pre-1" = _OVutlU7M;
         "fabric-26.3-pre-2" = _OVutlU7M;
         "fabric-26.3" = _S3ErilnC;
+        "fabric-26.4-pre-2" = _1dCCF76j;
+        "fabric-26.4-pre-1" = _1dCCF76j;
         "pkg-3.0.0" = _7GRF96iI;
         "pkg-3.0.1" = _79CshTPe;
         "pkg-3.1.0" = _Ih87SNo1;
@@ -519,7 +527,8 @@ let
         "pkg-3.8.1+26.1" = _6IsRnWIA;
         "pkg-3.8.1+26.2" = _zn89vIaq;
         "pkg-3.8.1+26.3" = _S3ErilnC;
-        "default" = _S3ErilnC;
+        "pkg-3.8.1+26.4-beta1" = _1dCCF76j;
+        "default" = _1dCCF76j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "embellish-chat";

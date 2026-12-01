@@ -1791,6 +1791,11 @@ let
             "file" = "physics-mod-3.2.6-mc-26.3-fabric.jar";
             "hash" = "sha512-gxxpKebQbe2JmZE2VA+11cmizOfC9nY4Zkb1McvjfNNQ6Xl/R1K0OXR70yNN+TYyGBG+IWIWNunEccBrrL4HmA==";
         };
+        _jat4zmqY = {
+            "id" = "jat4zmqY";
+            "file" = "physics-mod-3.2.6-mc-26.4-pre-2-fabric.jar";
+            "hash" = "sha512-lqpLDwsMXSsJQFpVorJtawyM17Td3+9ZAUI0wNA/xo+UVypiMelgoAx8okCFfUVWQvL+reeHl5wD49JL1HgN/g==";
+        };
     in {
         "qBCMrSKV" = _qBCMrSKV;
         "hXAUGz57" = _hXAUGz57;
@@ -2150,6 +2155,7 @@ let
         "2mMxIeg7" = _2mMxIeg7;
         "U0ygexb6" = _U0ygexb6;
         "5P0PGMuE" = _5P0PGMuE;
+        "jat4zmqY" = _jat4zmqY;
         "fabric-1.18.2" = _tfJjgLZC;
         "fabric-1.16.5" = _zrY7WNa3;
         "fabric-1.19" = _H8zkqjX7;
@@ -2247,6 +2253,7 @@ let
         "fabric-26.4-snapshot-7" = _uwdP5Uid;
         "fabric-26.4-snapshot-8" = _R9776XnS;
         "fabric-26.4-snapshot-10" = _oHRIEWRG;
+        "fabric-26.4-pre-2" = _jat4zmqY;
         "quilt-1.18.2" = _tfJjgLZC;
         "quilt-1.16.5" = _zrY7WNa3;
         "quilt-1.19" = _H8zkqjX7;
@@ -2342,6 +2349,7 @@ let
         "quilt-26.4-snapshot-7" = _uwdP5Uid;
         "quilt-26.4-snapshot-8" = _R9776XnS;
         "quilt-26.4-snapshot-10" = _oHRIEWRG;
+        "quilt-26.4-pre-2" = _jat4zmqY;
         "forge-1.18.2" = _pvae8vlw;
         "forge-1.17.1" = _aqDyN46T;
         "forge-1.16.5" = _1jiaF34y;
@@ -2483,8 +2491,8 @@ let
         "pkg-3.0.34" = _ZhWEOiAq;
         "pkg-3.2.5" = _oHRIEWRG;
         "pkg-3.0.35" = _iVnZdLtE;
-        "pkg-3.2.6" = _5P0PGMuE;
-        "default" = _5P0PGMuE;
+        "pkg-3.2.6" = _jat4zmqY;
+        "default" = _jat4zmqY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "physicsmod";

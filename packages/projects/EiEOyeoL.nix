@@ -371,6 +371,21 @@ let
             "file" = "JeiTweaker-forge-1.20.1-8.0.6.jar";
             "hash" = "sha512-lV6LijC//CXdeFN+YzABD//EOBVhTKpfjTPV3YphNDvpqqtbNkzB/yjdYBXr55FQ5jDo2ySlKy8wi0ydVAKDvg==";
         };
+        _MUda51nN = {
+            "id" = "MUda51nN";
+            "file" = "jeitweaker-fabric-1.21.1-21.1.7.jar";
+            "hash" = "sha512-MUQyYo5+a8rpBP2XKSBDVDzu/hlDw48L5hjLQiIu6eZAgA4ICOFJiws3o6tSz/rC/6ar9uyz1BixHzA2D8fDuA==";
+        };
+        _YIc2My5o = {
+            "id" = "YIc2My5o";
+            "file" = "jeitweaker-fabric-1.21.1-21.1.8.jar";
+            "hash" = "sha512-Zc+1VvOh6bNFNJso8y9aS/Wfml0fXxTYEOft/WaL83GzAv17/ixTtqOFsepUjzGSq+0sG3tk2/45pBRMRGasfw==";
+        };
+        _L3ZLeuJM = {
+            "id" = "L3ZLeuJM";
+            "file" = "JeiTweaker-neoforge-1.21.1-21.1.8.jar";
+            "hash" = "sha512-uLcVUnGTityoPf1MSE9rhv9YpxNwEZxUKz6k7D0dMhtYOrt/bIoN+LbhCf/4Tb5+Z7KRur6t8+VFF6Rn07Jm7Q==";
+        };
     in {
         "B7vxYpS6" = _B7vxYpS6;
         "V5Lx5xjD" = _V5Lx5xjD;
@@ -446,6 +461,9 @@ let
         "6HaqtxxH" = _6HaqtxxH;
         "JWqzxRNG" = _JWqzxRNG;
         "BTMxPqmn" = _BTMxPqmn;
+        "MUda51nN" = _MUda51nN;
+        "YIc2My5o" = _YIc2My5o;
+        "L3ZLeuJM" = _L3ZLeuJM;
         "forge-1.15.2" = _xn82KdyS;
         "forge-1.14.4" = _sbaK1ENn;
         "forge-1.16.1" = _OudfmmnY;
@@ -460,6 +478,8 @@ let
         "forge-1.20.1" = _BTMxPqmn;
         "fabric-1.19.2" = _D6ubPcx8;
         "fabric-1.20.1" = _JWqzxRNG;
+        "fabric-1.21.1" = _YIc2My5o;
+        "neoforge-1.21.1" = _L3ZLeuJM;
         "pkg-1.0.0" = _V5Lx5xjD;
         "pkg-1.0.1" = _sbaK1ENn;
         "pkg-1.0.1.2" = _OudfmmnY;
@@ -522,7 +542,9 @@ let
         "pkg-8.0.4" = _wanQpMzR;
         "pkg-8.0.5" = _6HaqtxxH;
         "pkg-8.0.6" = _BTMxPqmn;
-        "default" = _BTMxPqmn;
+        "pkg-21.1.7" = _MUda51nN;
+        "pkg-21.1.8" = _L3ZLeuJM;
+        "default" = _L3ZLeuJM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jeitweaker";

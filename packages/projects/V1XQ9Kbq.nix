@@ -291,6 +291,11 @@ let
             "file" = "ceilingtorch-26.3-1.34.jar";
             "hash" = "sha512-M/49vEK7C1CkngcG0XUPtrcp78+zFSykrqKf1F+ZSZGtjXyPx77JWgUvjIvwOLlJS5M+No7qooqAtjKdNInOfw==";
         };
+        _8ETzTcJX = {
+            "id" = "8ETzTcJX";
+            "file" = "ceilingtorch-26.3-1.34.1.jar";
+            "hash" = "sha512-dAcvI5OSsEtFUAXS8eZR/dIWrt5b5L8cFxmY5pBZocA23TiYsA58qiFoaXh+HfM3QSXeDNmbFBUqRUlqls3C5Q==";
+        };
     in {
         "n3inKVA8" = _n3inKVA8;
         "hjQnV7R6" = _hjQnV7R6;
@@ -350,6 +355,7 @@ let
         "G1u0SEIm" = _G1u0SEIm;
         "r9zIFR6y" = _r9zIFR6y;
         "sqmtt4Bi" = _sqmtt4Bi;
+        "8ETzTcJX" = _8ETzTcJX;
         "forge-1.12.2" = _n3inKVA8;
         "forge-1.14.4" = _hjQnV7R6;
         "forge-1.15.2" = _1Mm9wxgh;
@@ -380,7 +386,7 @@ let
         "neoforge-26.1.1" = _jbVD7OdB;
         "neoforge-26.1.2" = _G1u0SEIm;
         "neoforge-26.2" = _r9zIFR6y;
-        "neoforge-26.3" = _sqmtt4Bi;
+        "neoforge-26.3" = _8ETzTcJX;
         "pkg-v1.3.1" = _n3inKVA8;
         "pkg-v1.8" = _hjQnV7R6;
         "pkg-v1.13" = _1Mm9wxgh;
@@ -401,7 +407,8 @@ let
         "pkg-v1.32.1" = _5g6JI9wo;
         "pkg-v1.33" = _jbVD7OdB;
         "pkg-v1.34" = _sqmtt4Bi;
-        "default" = _sqmtt4Bi;
+        "pkg-v1.34.1" = _8ETzTcJX;
+        "default" = _8ETzTcJX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ceiling-torch";

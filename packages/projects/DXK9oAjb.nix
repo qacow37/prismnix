@@ -96,6 +96,16 @@ let
             "file" = "thedragonlib-26.1.2-1.5.0-neo.jar";
             "hash" = "sha512-wQplF/vnKbZC8obzvBlPI65sliBWpitYYvooC5wUnIMv+17dwNun4a1+Ylgo3CpeOc6RrYQ4y/c6LJ8LXXnZsA==";
         };
+        _IdtClfNp = {
+            "id" = "IdtClfNp";
+            "file" = "thedragonlib-26.2-1.2.0-neo.jar";
+            "hash" = "sha512-7n2JM0eOE/McVcrn828kKv1A5mmFGgl5Ftt5rZWyC52n8TaIu5+lgj0rSDRHdg5AZZ1S/870aJ+HCv4u0fa+aA==";
+        };
+        _RQt1TKAW = {
+            "id" = "RQt1TKAW";
+            "file" = "thedragonlib-26.3-1.2.0-neo.jar";
+            "hash" = "sha512-YKaFU8SN8m/H0z9kfjFqxNyv6/Q7Kng2/g0zh5P7gatkY7h8jZuNw+EkjPOETehUyE5sPqXNrUB/DLWZBbsbGA==";
+        };
     in {
         "PVqRbt60" = _PVqRbt60;
         "9osEM7Hp" = _9osEM7Hp;
@@ -116,6 +126,8 @@ let
         "i48uwZeA" = _i48uwZeA;
         "LeW21mUZ" = _LeW21mUZ;
         "CfXwNlhJ" = _CfXwNlhJ;
+        "IdtClfNp" = _IdtClfNp;
+        "RQt1TKAW" = _RQt1TKAW;
         "forge-1.16.3" = _PVqRbt60;
         "forge-1.16.4" = _PVqRbt60;
         "forge-1.16.5" = _PVqRbt60;
@@ -126,8 +138,8 @@ let
         "forge-1.19.2" = _iaDirWlJ;
         "forge-26.1.2" = _1dcF1jzr;
         "neoforge-26.1.2" = _CfXwNlhJ;
-        "neoforge-26.2" = _anrB8iL2;
-        "neoforge-26.3" = _i48uwZeA;
+        "neoforge-26.2" = _IdtClfNp;
+        "neoforge-26.3" = _RQt1TKAW;
         "neoforge-1.21.1" = _LeW21mUZ;
         "pkg-1.16.3-1.1.0" = _PVqRbt60;
         "pkg-1.18.1-1.0.0" = _9osEM7Hp;
@@ -144,7 +156,8 @@ let
         "pkg-1.21.1-1.2.1" = _x1XPpRI2;
         "pkg-1.21.1-1.3.0" = _LeW21mUZ;
         "pkg-1.5.0" = _CfXwNlhJ;
-        "default" = _CfXwNlhJ;
+        "pkg-1.2.0" = _RQt1TKAW;
+        "default" = _RQt1TKAW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thedragonlib";

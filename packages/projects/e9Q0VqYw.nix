@@ -76,6 +76,11 @@ let
             "file" = "MWE-4.10.jar";
             "hash" = "sha512-0Ki+MZx7tz2TQRWfLrQjUvCFyQ5+qHRMmNu+h4UvoGEd9h9inFiB+Wgnorj9eZ8cZn0CO/L+6sMFQPvVCfXkdg==";
         };
+        _BmJyRipD = {
+            "id" = "BmJyRipD";
+            "file" = "MWE-4.11.jar";
+            "hash" = "sha512-Uar1aMT+2C5xXCvkiLwkcWWZwQXy3B1uUQIbHiUZO2I32jryMrvy3+TojH58wEJ9av4Sr5bkW7erGbNfjCBjZg==";
+        };
     in {
         "6XOsJ6hY" = _6XOsJ6hY;
         "YtBbGhst" = _YtBbGhst;
@@ -92,7 +97,8 @@ let
         "5f9QMJ7y" = _5f9QMJ7y;
         "SzGWpipq" = _SzGWpipq;
         "7NWXswhd" = _7NWXswhd;
-        "forge-1.8.9" = _7NWXswhd;
+        "BmJyRipD" = _BmJyRipD;
+        "forge-1.8.9" = _BmJyRipD;
         "pkg-4.0" = _6XOsJ6hY;
         "pkg-4.1" = _YtBbGhst;
         "pkg-4.2" = _l2RpWJ01;
@@ -108,7 +114,8 @@ let
         "pkg-4.8.3" = _5f9QMJ7y;
         "pkg-4.9" = _SzGWpipq;
         "pkg-4.10" = _7NWXswhd;
-        "default" = _7NWXswhd;
+        "pkg-4.11" = _BmJyRipD;
+        "default" = _BmJyRipD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mwe";

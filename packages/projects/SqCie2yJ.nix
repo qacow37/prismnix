@@ -76,6 +76,11 @@ let
             "file" = "AdFinders-1.21.1-10.1.4.0-NeoForge-build.1161.jar";
             "hash" = "sha512-R4ww8R26aniB7Q7hPIufJHQL1dnfweVCcKALQesTSfxh+D+iBowqP/gZBzjEAQ4J07F1VkY+R3Uw++11TOlmeg==";
         };
+        _qlsajz7W = {
+            "id" = "qlsajz7W";
+            "file" = "AdFinders-1.20.1-9.1.16.0-build.2396.jar";
+            "hash" = "sha512-D12l8VrBGPmau5BQZoR6iVJG6updIUpvwnkDKRKnFKPFDUA6V/WTBNUBAB67f9pcWmNSz0qUdnWeDUJBhG1mEQ==";
+        };
     in {
         "fCQXbF1m" = _fCQXbF1m;
         "bKHfraYK" = _bKHfraYK;
@@ -92,13 +97,14 @@ let
         "3FxoKzGg" = _3FxoKzGg;
         "uc2Vxg9V" = _uc2Vxg9V;
         "Y8IKqZWT" = _Y8IKqZWT;
+        "qlsajz7W" = _qlsajz7W;
         "fabric-26.2" = _jOxxVxDD;
         "fabric-26.3" = _SKYla4S9;
         "neoforge-26.2" = _m0AJbIhS;
         "neoforge-1.21.1" = _Y8IKqZWT;
         "neoforge-26.3" = _3FxoKzGg;
         "forge-26.2" = _fl9yhRQO;
-        "forge-1.20.1" = _VwJpzt0Q;
+        "forge-1.20.1" = _qlsajz7W;
         "forge-26.3" = _uc2Vxg9V;
         "pkg-26.2.0.0" = _vgNesPDx;
         "pkg-10.1.1.1" = _zXQPJLEA;
@@ -109,7 +115,8 @@ let
         "pkg-26.2.0.1" = _m0AJbIhS;
         "pkg-26.3.0.0" = _uc2Vxg9V;
         "pkg-10.1.4.0" = _Y8IKqZWT;
-        "default" = _Y8IKqZWT;
+        "pkg-9.1.16.0" = _qlsajz7W;
+        "default" = _qlsajz7W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-finders";

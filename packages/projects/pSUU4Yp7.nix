@@ -96,6 +96,36 @@ let
             "file" = "MobileNetworks-4.5.0-fabric-1.21.1.jar";
             "hash" = "sha512-16bj8DHUFj52Cv1qG7Y8dBvB/Vydl6OY4Cd2GSVOauPoHNfY1y7B/vhHS/61FQLx4Istc3HOvqNz/hBQI1UaQQ==";
         };
+        _XkBB6LMo = {
+            "id" = "XkBB6LMo";
+            "file" = "MobileNetworks-4.5.1-neoforge-1.21.1.jar";
+            "hash" = "sha512-zMrHicKKvMipxYNJBJvbk8NFy7hgL+W4CjWIJPd/lRuXI7m/00sN2RYCwG+wJ0TJTi+cYLa1R7XpOTFbRjstew==";
+        };
+        _R50g9JIC = {
+            "id" = "R50g9JIC";
+            "file" = "MobileNetworks-4.5.1-forge-1.20.1.jar";
+            "hash" = "sha512-JIKjYU3d5PTl9bQ35Uc7CBp+a4AnDN/SGFyAT9n9/JCX3/jZypUH7iduvmg/Tt0L1hsoPVlNyrKAuRUUWOJUVw==";
+        };
+        _h2rxk8GU = {
+            "id" = "h2rxk8GU";
+            "file" = "MobileNetworks-4.5.1-neoforge-1.20.1.jar";
+            "hash" = "sha512-1tAHN1n1AYBvF4/4R/yn9tISJAtqa3WfREeE4El6LCXOwDRxxWGLheJfl8BFUqEsukFRmbGTQSzCoLIDK3hOfw==";
+        };
+        _qCAzFQLb = {
+            "id" = "qCAzFQLb";
+            "file" = "MobileNetworks-4.5.1-fabric-1.21.1.jar";
+            "hash" = "sha512-x5sqzE0KOyDZwZCgJCCbfDc+GorXOC3gHUobFIN7VSz69zVuSCUfpwyQlVqbReZQ5FkCCefpQubtFdl51KO1qw==";
+        };
+        _VLrRN1mB = {
+            "id" = "VLrRN1mB";
+            "file" = "MobileNetworks-4.5.1-fabric-1.20.1.jar";
+            "hash" = "sha512-asOZPzSkRGKeXYl6/6w0+UNwlX3i9Q3saW90HrMvwiNNa7MQ4aGxKkQcHuihUK9S6h5ziiPgvV7O39y5YmyKcg==";
+        };
+        _S5i9K32Y = {
+            "id" = "S5i9K32Y";
+            "file" = "MobileNetworks-4.5.1-fabric-1.19.2.jar";
+            "hash" = "sha512-ui9tbGV4PFWUG275KiEtcHbRjNT3chSCy49/MJA5J0UOuGE3g5JxlxLmmgt4sjCUNRsl9txoCYCv5+5vg2vZHg==";
+        };
     in {
         "OguYQH1o" = _OguYQH1o;
         "uvJWLvrr" = _uvJWLvrr;
@@ -116,11 +146,18 @@ let
         "RGa2S8J3" = _RGa2S8J3;
         "hPuiSJcA" = _hPuiSJcA;
         "Rqm8NXP0" = _Rqm8NXP0;
-        "neoforge-1.21.1" = _DYebkn4n;
-        "neoforge-1.20.1" = _GJkSpwKz;
-        "forge-1.20.1" = _RGa2S8J3;
-        "fabric-1.20.1" = _hPuiSJcA;
-        "fabric-1.21.1" = _Rqm8NXP0;
+        "XkBB6LMo" = _XkBB6LMo;
+        "R50g9JIC" = _R50g9JIC;
+        "h2rxk8GU" = _h2rxk8GU;
+        "qCAzFQLb" = _qCAzFQLb;
+        "VLrRN1mB" = _VLrRN1mB;
+        "S5i9K32Y" = _S5i9K32Y;
+        "neoforge-1.21.1" = _XkBB6LMo;
+        "neoforge-1.20.1" = _h2rxk8GU;
+        "forge-1.20.1" = _R50g9JIC;
+        "fabric-1.20.1" = _VLrRN1mB;
+        "fabric-1.21.1" = _qCAzFQLb;
+        "fabric-1.19.2" = _S5i9K32Y;
         "pkg-1.0.1" = _OguYQH1o;
         "pkg-2.0.1" = _uvJWLvrr;
         "pkg-2.0.2" = _VJRYkRlN;
@@ -135,7 +172,8 @@ let
         "pkg-4.1.0" = _gS5aIRsu;
         "pkg-4.2.0" = _fsZihaP8;
         "pkg-4.5.0" = _Rqm8NXP0;
-        "default" = _Rqm8NXP0;
+        "pkg-4.5.1" = _S5i9K32Y;
+        "default" = _S5i9K32Y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mobile-networks";

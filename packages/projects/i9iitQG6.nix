@@ -66,6 +66,11 @@ let
             "file" = "radiocraft-neoforge-1.21.1-1.13.1.jar";
             "hash" = "sha512-LhpP5b3vTTlX4WyK8668f/KAvcoTKqAz40q+tiIAH/q2B4X/1yYaP4ZqCLusldJLXbDS2YpDzM9ud/T11PabXg==";
         };
+        _2GHRVBhN = {
+            "id" = "2GHRVBhN";
+            "file" = "radiocraft-neoforge-1.21.1-1.14.0.jar";
+            "hash" = "sha512-LSFhCEN5mI+nDa+u5CxiTz3QirgPbyHoqcRwLCKs/JchGA+NucaPe5Q/+94vFlekYuLHyUnOeodbP/1VJmeO1A==";
+        };
     in {
         "NWqqhrAG" = _NWqqhrAG;
         "U2Mk46ve" = _U2Mk46ve;
@@ -80,7 +85,8 @@ let
         "lywZsGZT" = _lywZsGZT;
         "n764bXlv" = _n764bXlv;
         "WTO5pC3U" = _WTO5pC3U;
-        "neoforge-1.21.1" = _WTO5pC3U;
+        "2GHRVBhN" = _2GHRVBhN;
+        "neoforge-1.21.1" = _2GHRVBhN;
         "neoforge-1.21.2" = _4FVoG5Wv;
         "neoforge-1.21.3" = _4FVoG5Wv;
         "neoforge-1.21.4" = _4FVoG5Wv;
@@ -109,7 +115,8 @@ let
         "pkg-1.12.0" = _lywZsGZT;
         "pkg-1.13.0" = _n764bXlv;
         "pkg-1.13.1" = _WTO5pC3U;
-        "default" = _WTO5pC3U;
+        "pkg-1.14.0" = _2GHRVBhN;
+        "default" = _2GHRVBhN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "radiocraft";

@@ -176,6 +176,16 @@ let
             "file" = "MITE-Equilibrium-Fabric-1.1.0.920261101_Beta.jar";
             "hash" = "sha512-TLKUHfM9OQdPFdUh/xhTo9Qc7B7ILeTkTk33jvqYDmR/CyOBd++915+/iHsnXkgc379clOrz1bF0nGIK0NVWAA==";
         };
+        _wV3JsZoT = {
+            "id" = "wV3JsZoT";
+            "file" = "MITE-Equilibrium-Fabric-1.2.0.120261201_Beta.jar";
+            "hash" = "sha512-1UzPus6NP305q5D6ASspJTfsbb71ufAfe517sHaqTJVP4xv8Yue0Iw6+fcWlZKBs4BwneMf3PnW/yc4QHV6gMg==";
+        };
+        _f71mltKO = {
+            "id" = "f71mltKO";
+            "file" = "MITE-Equilibrium-NeoForge-1.2.0.120261201_Beta.jar";
+            "hash" = "sha512-JaaUn+k1ZLFYXPdmZSKk0UBZ2OaiBxOxutk5W67505QlHN8FXn+gsKlAFUO6WtnmDWsH19xyAKbPeu80TaALug==";
+        };
     in {
         "84SD9xEi" = _84SD9xEi;
         "ZO3VkpHe" = _ZO3VkpHe;
@@ -212,9 +222,11 @@ let
         "3mKDUXkj" = _3mKDUXkj;
         "cERKNLiI" = _cERKNLiI;
         "IWlx9Gg3" = _IWlx9Gg3;
+        "wV3JsZoT" = _wV3JsZoT;
+        "f71mltKO" = _f71mltKO;
         "fabric-1.21" = _q62W3ywN;
-        "fabric-1.21.1" = _IWlx9Gg3;
-        "neoforge-1.21.1" = _cERKNLiI;
+        "fabric-1.21.1" = _wV3JsZoT;
+        "neoforge-1.21.1" = _f71mltKO;
         "pkg-1.0.1" = _84SD9xEi;
         "pkg-1.0.2" = _ZO3VkpHe;
         "pkg-1.0.3" = _CheKilU9;
@@ -250,7 +262,9 @@ let
         "pkg-v1.1.0.820261001-NeoForge" = _3mKDUXkj;
         "pkg-v1.1.0.920261101-NeoForge" = _cERKNLiI;
         "pkg-v1.1.0.920261101-Fabric" = _IWlx9Gg3;
-        "default" = _IWlx9Gg3;
+        "pkg-v1.2.0.120261201-Fabric" = _wV3JsZoT;
+        "pkg-v1.2.0.120261201-NeoForge" = _f71mltKO;
+        "default" = _f71mltKO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "miteequilibrium";

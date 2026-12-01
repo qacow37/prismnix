@@ -96,6 +96,16 @@ let
             "file" = "CosmereTools-1.21.1-21.1.219-0.8.115.jar";
             "hash" = "sha512-hEc0GoE5hdLLH78cl04m4FRXkHB3Tgw7nBuWA9Yu6AuO8kGARXBvQv/bNCQV+EjPspPLyobsSMrqOoe6hkpS7A==";
         };
+        _tgA6wZhD = {
+            "id" = "tgA6wZhD";
+            "file" = "CosmereTools-1.21.1-21.1.219-0.8.116.jar";
+            "hash" = "sha512-SrFgV0DNVZfS4j8frO0rtKaiyb8Vce1Vmo0QcHLciXHhzFvjnCHij10e2JrypGhWFFiHmQW38xjMX5Om7Cc3Ow==";
+        };
+        _PHkU0lnz = {
+            "id" = "PHkU0lnz";
+            "file" = "CosmereTools-1.21.1-21.1.219-0.8.117.jar";
+            "hash" = "sha512-EhDlFVFp7Bxc79d4Xn4fBOa59rX/QckQLwRKWSbWbq0M8bpdC9NnnKXT82Ku1N85KRIe4IhNltKXHhv6COZ6fg==";
+        };
     in {
         "Fe4dEOpC" = _Fe4dEOpC;
         "My5a0rug" = _My5a0rug;
@@ -116,10 +126,12 @@ let
         "w8eepJMC" = _w8eepJMC;
         "kd9hv1Cl" = _kd9hv1Cl;
         "qPTxwMYq" = _qPTxwMYq;
+        "tgA6wZhD" = _tgA6wZhD;
+        "PHkU0lnz" = _PHkU0lnz;
         "forge-1.19.2" = _9d6BfPGM;
         "forge-1.20.1" = _w8eepJMC;
         "neoforge-1.20.1" = _w8eepJMC;
-        "neoforge-1.21.1" = _qPTxwMYq;
+        "neoforge-1.21.1" = _PHkU0lnz;
         "pkg-0.5.92" = _Fe4dEOpC;
         "pkg-0.5.94" = _My5a0rug;
         "pkg-0.7.95" = _l7F6Qk2r;
@@ -139,7 +151,9 @@ let
         "pkg-0.7.113" = _w8eepJMC;
         "pkg-0.8.114" = _kd9hv1Cl;
         "pkg-0.8.115" = _qPTxwMYq;
-        "default" = _qPTxwMYq;
+        "pkg-0.8.116" = _tgA6wZhD;
+        "pkg-0.8.117" = _PHkU0lnz;
+        "default" = _PHkU0lnz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cosmere-tools";

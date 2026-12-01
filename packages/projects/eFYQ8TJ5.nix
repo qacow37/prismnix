@@ -101,6 +101,26 @@ let
             "file" = "hitboxesplus-1.3.1+26.3.jar";
             "hash" = "sha512-zt5AP1easXFSexkdKW2jwHiXfD0+2Dxs8X1SSaXXB4dXICja2cHbegs4NjZ0fP5F1p8deRMuCSq/oQnzKo9nnA==";
         };
+        _XpA92xoS = {
+            "id" = "XpA92xoS";
+            "file" = "hitboxesplus-1.4.0+1.21.11.jar";
+            "hash" = "sha512-Fnswge2384OKBdNDektvJel1fWuakVocFMc08XHry0Qu72ZcPTEsfSDcGbusSonrA/YCzVKTBBX9QtJcGNt62w==";
+        };
+        _pLgVOoWh = {
+            "id" = "pLgVOoWh";
+            "file" = "hitboxesplus-1.4.0+26.1.jar";
+            "hash" = "sha512-spvBLdfqReJHAXhDZdIVSDxX49ohBBuJDAIj1cHrsA7K5BIFD7cgSYwJj2REA6ukFBnkixiAkDEgL6XxVV1BmQ==";
+        };
+        _Tz37MBQe = {
+            "id" = "Tz37MBQe";
+            "file" = "hitboxesplus-1.4.0+26.2.jar";
+            "hash" = "sha512-RpGggDBfJtBo+y7iwmuLy3Jn9llptq/ZTeTSkYFEA3RcWzmrbrqGn1KXYmTYjRR6R4TATtfcrNL8/V5Scg+Sag==";
+        };
+        _zyrb3mMg = {
+            "id" = "zyrb3mMg";
+            "file" = "hitboxesplus-1.4.0+26.3.jar";
+            "hash" = "sha512-Q9aDKB1jclfSXFHYVv5EA71M/ua3EplcxjOv2OJPr9pkImTXZdvjAWTpOurzF8pPn3jA09jKbGck+3HKvLOFtQ==";
+        };
     in {
         "Uu25zg36" = _Uu25zg36;
         "G7LwDexC" = _G7LwDexC;
@@ -122,12 +142,16 @@ let
         "gj7QqT21" = _gj7QqT21;
         "GbAqVWGs" = _GbAqVWGs;
         "9mt8bQLh" = _9mt8bQLh;
-        "fabric-1.21.11" = _b2uuj94p;
-        "fabric-26.1" = _gj7QqT21;
-        "fabric-26.1.1" = _gj7QqT21;
-        "fabric-26.1.2" = _gj7QqT21;
-        "fabric-26.2" = _GbAqVWGs;
-        "fabric-26.3" = _9mt8bQLh;
+        "XpA92xoS" = _XpA92xoS;
+        "pLgVOoWh" = _pLgVOoWh;
+        "Tz37MBQe" = _Tz37MBQe;
+        "zyrb3mMg" = _zyrb3mMg;
+        "fabric-1.21.11" = _XpA92xoS;
+        "fabric-26.1" = _pLgVOoWh;
+        "fabric-26.1.1" = _pLgVOoWh;
+        "fabric-26.1.2" = _pLgVOoWh;
+        "fabric-26.2" = _Tz37MBQe;
+        "fabric-26.3" = _zyrb3mMg;
         "pkg-1.21.11-Outdated" = _vZ6vqKxQ;
         "pkg-26.1-Outdated" = _G7LwDexC;
         "pkg-26.1.1-Outdated" = _CZi2KGFC;
@@ -146,7 +170,11 @@ let
         "pkg-1.3.1+26.1.x" = _gj7QqT21;
         "pkg-1.3.1+26.2" = _GbAqVWGs;
         "pkg-1.3.1+26.3" = _9mt8bQLh;
-        "default" = _9mt8bQLh;
+        "pkg-1.4.0+1.21.11" = _XpA92xoS;
+        "pkg-1.4.0+26.1.x" = _pLgVOoWh;
+        "pkg-1.4.0+26.2" = _Tz37MBQe;
+        "pkg-1.4.0+26.3" = _zyrb3mMg;
+        "default" = _zyrb3mMg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hitbox+";

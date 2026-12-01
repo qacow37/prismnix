@@ -256,6 +256,16 @@ let
             "file" = "Cobblemon AFP 2.0.1-1.21.1-NeoForge.jar";
             "hash" = "sha512-HOrTj1IImNEIEX1Hcca7Yf52FCoLk2k1rxn93foSeFjY8RnKonxm488IbwZpJ/V/aKaZaVrYsev8ck/jlFP77A==";
         };
+        _gzbzVgfi = {
+            "id" = "gzbzVgfi";
+            "file" = "Cobblemon AFP 2.0.2-1.21.1-Fabric.jar";
+            "hash" = "sha512-5zEq4AvzGg1BZAzfgJcUDjVRfwx/JsJ3Uy5s2K+iXIlcH0VEhrVQM9J8lBG6h4f5RrqX5IMwvKpkERlT/DJg0g==";
+        };
+        _pRxOzEHv = {
+            "id" = "pRxOzEHv";
+            "file" = "Cobblemon AFP 2.0.2-1.21.1-NeoForge.jar";
+            "hash" = "sha512-/BDIGIXoqBQqdPYt6eQEK94cnWD9BZtJG5U1dJUJ66VkGKM1nFBwQIelt1fKTrWpFrCUFPfGmXWE02/Bcv3YHA==";
+        };
     in {
         "QXtUDDxw" = _QXtUDDxw;
         "vpCpBSGf" = _vpCpBSGf;
@@ -308,14 +318,16 @@ let
         "CIQg9AgQ" = _CIQg9AgQ;
         "pjNRFdQl" = _pjNRFdQl;
         "jNkaEA11" = _jNkaEA11;
+        "gzbzVgfi" = _gzbzVgfi;
+        "pRxOzEHv" = _pRxOzEHv;
         "datapack-1.19.2" = _uu00feFk;
         "datapack-1.20.1" = _qE3ZkYNE;
         "fabric-1.20.1" = _t8eKNo6X;
-        "fabric-1.21.1" = _pjNRFdQl;
+        "fabric-1.21.1" = _gzbzVgfi;
         "forge-1.20.1" = _rc6SmSHa;
-        "forge-1.21.1" = _jNkaEA11;
+        "forge-1.21.1" = _pRxOzEHv;
         "neoforge-1.20.1" = _rc6SmSHa;
-        "neoforge-1.21.1" = _jNkaEA11;
+        "neoforge-1.21.1" = _pRxOzEHv;
         "pkg-1.0" = _QXtUDDxw;
         "pkg-1.1" = _vpCpBSGf;
         "pkg-1.1.5" = _lcD6lbWT;
@@ -349,7 +361,9 @@ let
         "pkg-2.0.0" = _CIQg9AgQ;
         "pkg-2.0.1F" = _pjNRFdQl;
         "pkg-2.0.1NF" = _jNkaEA11;
-        "default" = _jNkaEA11;
+        "pkg-2.0.2F" = _gzbzVgfi;
+        "pkg-2.0.2NF" = _pRxOzEHv;
+        "default" = _pRxOzEHv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-alatias-fakemon-pack";

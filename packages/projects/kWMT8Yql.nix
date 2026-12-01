@@ -151,6 +151,31 @@ let
             "file" = "simpleskinswapper-0.12.0-26.3.jar";
             "hash" = "sha512-Pq7cnjUfuRZoMkJZrbrX3fiNny2RKbENz29xjH4iXPRvZW0xOm/5/PM+oXvYyTLE5EHGQrmEWUBiFqbOGC7BiQ==";
         };
+        _iiYH3hg2 = {
+            "id" = "iiYH3hg2";
+            "file" = "simpleskinswapper-0.13.0-1.21.11.jar";
+            "hash" = "sha512-M7iE6sFqPiuQ3j3i2zTVIlSeaUmy4SWDaB2V66qRPGr0GL3scwiqj3dJeI2vzOMCKcPKOlTYZ7RwBSpYHUuCIg==";
+        };
+        _NK8EruHN = {
+            "id" = "NK8EruHN";
+            "file" = "simpleskinswapper-0.13.0-26.1.2.jar";
+            "hash" = "sha512-tZxfymwwty5m7gbZ80Siqyfp9lfk8X8Gbm2Mjsvl1pgK/KBfsFvMlGMlmDS3ZHsBvhe6NPti4jyKdOYy7VMuiw==";
+        };
+        _hnVWdTkm = {
+            "id" = "hnVWdTkm";
+            "file" = "simpleskinswapper-0.13.0-26.2.jar";
+            "hash" = "sha512-koaO2U/RPf2l3gkCFLO2k4Pge2vdZUpcm+C29mW52HVQo7ebLeV/9fH8fTwGp4JdY03BDTq+sGH3RT2o+c5Okg==";
+        };
+        _D3VDPzgd = {
+            "id" = "D3VDPzgd";
+            "file" = "simpleskinswapper-0.13.0-26.3.jar";
+            "hash" = "sha512-EL3Gk8o8oYLIWXCA+E3mf9cHU2hGktAirvRH9hDLUptSXy40N1t8exszqcTEDkdLgi6gSRsEOP4jWUkJg7BIdw==";
+        };
+        _POzIgfFq = {
+            "id" = "POzIgfFq";
+            "file" = "simpleskinswapper-0.13.0-26.4.jar";
+            "hash" = "sha512-2Xve9WkYNKKpvZPZAxB/uxTJQLsj9w+3/7IO6tvaA/OkrudNg+f01ZHvG4shL7fLGgDgtqNOWx1FX+EwEZIwlA==";
+        };
     in {
         "9F9D86RH" = _9F9D86RH;
         "dZcNPq6F" = _dZcNPq6F;
@@ -182,16 +207,22 @@ let
         "FV81YBs8" = _FV81YBs8;
         "QwliDQD0" = _QwliDQD0;
         "NFqr0RHS" = _NFqr0RHS;
+        "iiYH3hg2" = _iiYH3hg2;
+        "NK8EruHN" = _NK8EruHN;
+        "hnVWdTkm" = _hnVWdTkm;
+        "D3VDPzgd" = _D3VDPzgd;
+        "POzIgfFq" = _POzIgfFq;
         "fabric-1.21.8" = _RBn13U5p;
-        "fabric-1.21.11" = _BER3hIkV;
-        "fabric-26.1" = _FV81YBs8;
-        "fabric-26.1.1" = _FV81YBs8;
-        "fabric-26.1.2" = _FV81YBs8;
+        "fabric-1.21.11" = _iiYH3hg2;
+        "fabric-26.1" = _NK8EruHN;
+        "fabric-26.1.1" = _NK8EruHN;
+        "fabric-26.1.2" = _NK8EruHN;
         "fabric-26.2-rc-2" = _p6sZD8hz;
-        "fabric-26.2" = _QwliDQD0;
+        "fabric-26.2" = _hnVWdTkm;
         "fabric-26.3-snapshot-9" = _N53PFzCR;
         "fabric-26.3-rc-3" = _y3KYlVhz;
-        "fabric-26.3" = _NFqr0RHS;
+        "fabric-26.3" = _D3VDPzgd;
+        "fabric-26.4-pre-2" = _POzIgfFq;
         "pkg-0.1.0" = _9F9D86RH;
         "pkg-0.2.0" = _dZcNPq6F;
         "pkg-0.3.0" = _kpKbOiwn;
@@ -222,7 +253,12 @@ let
         "pkg-0.12.0-26.1.2" = _FV81YBs8;
         "pkg-0.12.0-26.2" = _QwliDQD0;
         "pkg-0.12.0-26.3" = _NFqr0RHS;
-        "default" = _NFqr0RHS;
+        "pkg-0.13.0-1.21.11" = _iiYH3hg2;
+        "pkg-0.13.0-26.1.2" = _NK8EruHN;
+        "pkg-0.13.0-26.2" = _hnVWdTkm;
+        "pkg-0.13.0-26.3" = _D3VDPzgd;
+        "pkg-0.13.0-26.4" = _POzIgfFq;
+        "default" = _POzIgfFq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simpleskinswapper";

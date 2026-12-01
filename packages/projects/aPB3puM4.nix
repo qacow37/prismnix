@@ -171,6 +171,11 @@ let
             "file" = "goeticlegacy-0.6.2-all.jar";
             "hash" = "sha512-FONzqrhVSa6/jB8hlw1UdQIMNRthh/TeYjBAzZaDvn8t6rzthxY8vDJO9trjIuSTXhMBEZCE3yGf0ANcDC/lFw==";
         };
+        _2KBXn2Av = {
+            "id" = "2KBXn2Av";
+            "file" = "goeticlegacy-0.6.2fix1-all.jar";
+            "hash" = "sha512-sBMIANlMr3WcxR46OMV3AY1114vhbhXsR7yfBTVOYwX0U1vhbpxHqctq5wi2gjl8W3NsAfepB5i5aQlAlFyQ0g==";
+        };
     in {
         "6NsrAqsg" = _6NsrAqsg;
         "SUiHNgBZ" = _SUiHNgBZ;
@@ -206,7 +211,8 @@ let
         "S8qWoFgO" = _S8qWoFgO;
         "vkHeh1cb" = _vkHeh1cb;
         "NztKWPPF" = _NztKWPPF;
-        "forge-1.20.1" = _NztKWPPF;
+        "2KBXn2Av" = _2KBXn2Av;
+        "forge-1.20.1" = _2KBXn2Av;
         "pkg-0.1.0-alpha" = _6NsrAqsg;
         "pkg-0.1.1-early-release" = _SUiHNgBZ;
         "pkg-0.1.2-early-release" = _AEoJfEKZ;
@@ -241,7 +247,8 @@ let
         "pkg-0.6.1" = _S8qWoFgO;
         "pkg-0.6.1-fix1" = _vkHeh1cb;
         "pkg-0.6.2" = _NztKWPPF;
-        "default" = _NztKWPPF;
+        "pkg-0.6.2fix1" = _2KBXn2Av;
+        "default" = _2KBXn2Av;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "goetic-legacy";

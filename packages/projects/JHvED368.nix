@@ -41,6 +41,16 @@ let
             "file" = "ballisticmissile-6.5.0.jar";
             "hash" = "sha512-f+EMk3oUMoHWjP3z8NnMziLDdatQ9v64C65MH9zlTsJgXp4n5CO358g8mQra6pgDtEKDp+6ySoBjh23jfHeUPQ==";
         };
+        _xE5LnBbI = {
+            "id" = "xE5LnBbI";
+            "file" = "ballisticmissile-neoforge-1.21.1-6.5.1.jar";
+            "hash" = "sha512-rL9AfQ38JwAu3IlztLrVbm4jYkY+h4oszva5U371zKBegGP6ebUsZU8AKabRmWisDMh2B+HaPZH9UoLBBkTCrg==";
+        };
+        _eXCkBS7I = {
+            "id" = "eXCkBS7I";
+            "file" = "ballisticmissile-6.5.1.jar";
+            "hash" = "sha512-2zVZiC7qTkpdruvvDvYPLf93FaN7KVHHa540VOxKtlgLSeKqdhDVbdYhfRTtrLU992sxfDqAd0nLSYK6TwYCdg==";
+        };
     in {
         "6nNqMyr9" = _6nNqMyr9;
         "4WNrxvX0" = _4WNrxvX0;
@@ -50,12 +60,15 @@ let
         "p0RCx81X" = _p0RCx81X;
         "EASVOvPT" = _EASVOvPT;
         "JVebS1gB" = _JVebS1gB;
-        "forge-1.20.1" = _JVebS1gB;
+        "xE5LnBbI" = _xE5LnBbI;
+        "eXCkBS7I" = _eXCkBS7I;
+        "forge-1.20.1" = _eXCkBS7I;
         "forge-1.20.2" = _4WNrxvX0;
         "forge-1.20.3" = _4WNrxvX0;
         "forge-1.20.4" = _4WNrxvX0;
         "forge-1.20.5" = _4WNrxvX0;
         "forge-1.20.6" = _4WNrxvX0;
+        "neoforge-1.21.1" = _xE5LnBbI;
         "pkg-1.0.0" = _6nNqMyr9;
         "pkg-2.0.0" = _4WNrxvX0;
         "pkg-3.0.0" = _eoqMEnrO;
@@ -64,7 +77,8 @@ let
         "pkg-5.0.0" = _p0RCx81X;
         "pkg-6.0.0" = _EASVOvPT;
         "pkg-6.5.0" = _JVebS1gB;
-        "default" = _JVebS1gB;
+        "pkg-6.5.1" = _eXCkBS7I;
+        "default" = _eXCkBS7I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ballistic-missile-mod";

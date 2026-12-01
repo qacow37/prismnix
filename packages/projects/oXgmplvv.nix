@@ -446,6 +446,16 @@ let
             "file" = "DoggyTalentsNext-1.20.1-1.19.2.jar";
             "hash" = "sha512-Thiee/oxEFoVPi0wzI6rLDnaQr+Uf4DdChD+vG3m4Xaw7cJ4x+OdAqWBaECNUdbPYnccjPa59Dx3NNkHbZHxqw==";
         };
+        _q5rkuGXe = {
+            "id" = "q5rkuGXe";
+            "file" = "DoggyTalentsNext-1.21.1-1.19.3.jar";
+            "hash" = "sha512-8Ki1vfWfwDr3NB13rzmYegJMRd8e1AaSwFH9xXGybsIJPV7Oo0CJZwu2L9SvhLbt1Fktduhcw45wm6TGmeYCVg==";
+        };
+        _J4yUhlEw = {
+            "id" = "J4yUhlEw";
+            "file" = "DoggyTalentsNext-1.20.1-1.19.3.jar";
+            "hash" = "sha512-744YDMKvtcEDUTqRDsLid6xdbndGtx/lEcPdX0JFNXR7HT/mKIOOtFPgXbhxn8g/vDMsReC3thM1/bJsIBGmbw==";
+        };
     in {
         "CtMY2FRi" = _CtMY2FRi;
         "bzwxw3Mm" = _bzwxw3Mm;
@@ -536,10 +546,12 @@ let
         "zm04EBJK" = _zm04EBJK;
         "BZP3FCDc" = _BZP3FCDc;
         "c4k8mnFD" = _c4k8mnFD;
-        "forge-1.20.1" = _c4k8mnFD;
+        "q5rkuGXe" = _q5rkuGXe;
+        "J4yUhlEw" = _J4yUhlEw;
+        "forge-1.20.1" = _J4yUhlEw;
         "forge-1.19.2" = _eavaasr6;
         "forge-1.18.2" = _s7FUpCNJ;
-        "forge-1.20" = _c4k8mnFD;
+        "forge-1.20" = _J4yUhlEw;
         "forge-1.20.2" = _gElalwuY;
         "fabric-1.20" = _kppF1yGv;
         "fabric-1.20.1" = _kppF1yGv;
@@ -549,8 +561,8 @@ let
         "fabric-1.21.5" = _fM6jsoKi;
         "fabric-1.21.10" = _xiOU9UEU;
         "neoforge-1.20.6" = _F8l5T5RX;
-        "neoforge-1.21" = _BZP3FCDc;
-        "neoforge-1.21.1" = _BZP3FCDc;
+        "neoforge-1.21" = _q5rkuGXe;
+        "neoforge-1.21.1" = _q5rkuGXe;
         "neoforge-1.20" = _bnoAnrbz;
         "neoforge-1.20.1" = _bnoAnrbz;
         "neoforge-1.21.9" = _QBPGz3no;
@@ -588,7 +600,8 @@ let
         "pkg-1.19.0" = _HqnbVXiN;
         "pkg-1.19.1" = _zm04EBJK;
         "pkg-1.19.2" = _c4k8mnFD;
-        "default" = _c4k8mnFD;
+        "pkg-1.19.3" = _J4yUhlEw;
+        "default" = _J4yUhlEw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "doggy-talents-next";

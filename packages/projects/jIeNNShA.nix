@@ -201,6 +201,16 @@ let
             "file" = "dyeaddons-0.5.1+26.3.jar";
             "hash" = "sha512-TxZYe2LYqQCiNQueByA/g61vyeVXn8Er1pitiyaeEWAk2TOds6oOWuPij/MJowKSRbTA4p0uQ7ADJ4ofHnwjlw==";
         };
+        _Y4d9UsgI = {
+            "id" = "Y4d9UsgI";
+            "file" = "dyeaddons-0.5.2+26.2.jar";
+            "hash" = "sha512-k37oAIeM6Abw2ik449bBfJBgEljhwePURsZIDzPFdSefjy5LuhRuowDXftoovPpdNgT2qowXfKu7oMWQE369nA==";
+        };
+        _uixSHBhY = {
+            "id" = "uixSHBhY";
+            "file" = "dyeaddons-0.5.2+26.3.jar";
+            "hash" = "sha512-GFyfhvPVQchvUoC8taEKidPSG2axfKMwEZAL5tBnCJeqi3gjconflX2RyBmyKG6MZowqa4KYGB8IBlbMUk92tg==";
+        };
     in {
         "uGS9UJ6y" = _uGS9UJ6y;
         "WpdgSR5T" = _WpdgSR5T;
@@ -242,10 +252,12 @@ let
         "8rasprwl" = _8rasprwl;
         "mqGX2yDr" = _mqGX2yDr;
         "SNebmTUe" = _SNebmTUe;
+        "Y4d9UsgI" = _Y4d9UsgI;
+        "uixSHBhY" = _uixSHBhY;
         "fabric-26.1.2" = _8rasprwl;
-        "fabric-26.2" = _mqGX2yDr;
+        "fabric-26.2" = _Y4d9UsgI;
         "fabric-1.21.11" = _Lqy90uXO;
-        "fabric-26.3" = _SNebmTUe;
+        "fabric-26.3" = _uixSHBhY;
         "pkg-0.0.1" = _uGS9UJ6y;
         "pkg-0.0.2" = _WpdgSR5T;
         "pkg-0.0.3" = _iSUtNKBW;
@@ -286,7 +298,9 @@ let
         "pkg-0.5.1+26.1.2" = _8rasprwl;
         "pkg-0.5.1+26.2" = _mqGX2yDr;
         "pkg-0.5.1+26.3" = _SNebmTUe;
-        "default" = _SNebmTUe;
+        "pkg-0.5.2+26.2" = _Y4d9UsgI;
+        "pkg-0.5.2+26.3" = _uixSHBhY;
+        "default" = _uixSHBhY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dyeaddons";

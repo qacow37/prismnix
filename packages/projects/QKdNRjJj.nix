@@ -141,6 +141,11 @@ let
             "file" = "Pepeland Pack v1.13.7.zip";
             "hash" = "sha512-Lo6W5Dnct5P7nC6kXjhHm/YmTAAx1gg02hbiO8tY5F4YlxLrMcIqmSwihpjPgN9ZxlKwL4KF3doEUvZ2dxe+gA==";
         };
+        _Lf8SGdOn = {
+            "id" = "Lf8SGdOn";
+            "file" = "Pepeland Pack v1.14.zip";
+            "hash" = "sha512-d8E3mPe8JShhNii2D2HzvbdA6UhUMMsL1KNg1e8vbnn5ZxC+egMohwR3eZ/1UCikPxb69UHHsvmd5SaZGMkViw==";
+        };
     in {
         "GvxbqH8W" = _GvxbqH8W;
         "YCdvb4Zd" = _YCdvb4Zd;
@@ -170,11 +175,18 @@ let
         "rEY7lAzr" = _rEY7lAzr;
         "dlawLS7y" = _dlawLS7y;
         "SnzanyVE" = _SnzanyVE;
+        "Lf8SGdOn" = _Lf8SGdOn;
         "minecraft-1.20.1" = _Z9L9ZhtK;
         "minecraft-1.21.3" = _x8SnTLOH;
         "minecraft-1.21.2" = _x8SnTLOH;
         "minecraft-1.21.8" = _SnzanyVE;
         "minecraft-1.21.7" = _SnzanyVE;
+        "minecraft-1.21.11" = _Lf8SGdOn;
+        "minecraft-26.1" = _Lf8SGdOn;
+        "minecraft-26.1.1" = _Lf8SGdOn;
+        "minecraft-26.1.2" = _Lf8SGdOn;
+        "minecraft-26.2" = _Lf8SGdOn;
+        "minecraft-26.3" = _Lf8SGdOn;
         "pkg-1.9.0" = _GvxbqH8W;
         "pkg-1.10.0" = _YCdvb4Zd;
         "pkg-1.10.1" = _KQ5eJthL;
@@ -203,7 +215,8 @@ let
         "pkg-1.13.5" = _rEY7lAzr;
         "pkg-1.13.6" = _dlawLS7y;
         "pkg-1.13.7" = _SnzanyVE;
-        "default" = _SnzanyVE;
+        "pkg-1.14" = _Lf8SGdOn;
+        "default" = _Lf8SGdOn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pepelandrp";

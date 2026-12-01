@@ -496,6 +496,16 @@ let
             "file" = "bigger-stack-size-v2.7.0-paper.jar";
             "hash" = "sha512-O1yMiO5Ek6A0cY/lJ6XPuXtaBkCkjCLxjagITe91TUWm3kii0puhgDfCU4q7PSZWTV21fO01Nd7v6yF1t1EueA==";
         };
+        _wr9S5bYM = {
+            "id" = "wr9S5bYM";
+            "file" = "bigger-stack-size-v1.0.0+mc1.21.1.zip";
+            "hash" = "sha512-VGiU1DtDvygoaaSvXkGb6DNxb9/ZkNY6/DUq5/HqV0Of7j4dfoi6duAUkzq9AcE4hiUL4/Fd2/XbVsYg+HVrDA==";
+        };
+        _NXMc4zqD = {
+            "id" = "NXMc4zqD";
+            "file" = "bigger-stack-size-v1.0.0+mc1.21.1.jar";
+            "hash" = "sha512-vLJd/frO65d9np+W8L+S0tKA4XfR7ZQKN21vth1qbBPLoEA3sNn7JWPJyBGc00R3BgDgfYkltOV7nqZ6pkLldQ==";
+        };
     in {
         "frw4rxa7" = _frw4rxa7;
         "qGyDFeuh" = _qGyDFeuh;
@@ -596,10 +606,12 @@ let
         "7CQJhkW5" = _7CQJhkW5;
         "ajPzVNFK" = _ajPzVNFK;
         "qSQxH9pY" = _qSQxH9pY;
+        "wr9S5bYM" = _wr9S5bYM;
+        "NXMc4zqD" = _NXMc4zqD;
         "datapack-1.20.5" = _frw4rxa7;
         "datapack-1.20.6" = _frw4rxa7;
         "datapack-1.21" = _hnghQp9d;
-        "datapack-1.21.1" = _hnghQp9d;
+        "datapack-1.21.1" = _wr9S5bYM;
         "datapack-1.21.2" = _hnghQp9d;
         "datapack-1.21.3" = _hnghQp9d;
         "datapack-1.21.4" = _hnghQp9d;
@@ -619,7 +631,7 @@ let
         "fabric-1.20.5" = _qGyDFeuh;
         "fabric-1.20.6" = _qGyDFeuh;
         "fabric-1.21" = _8gTzrJKk;
-        "fabric-1.21.1" = _8gTzrJKk;
+        "fabric-1.21.1" = _NXMc4zqD;
         "fabric-1.21.2" = _8gTzrJKk;
         "fabric-1.21.3" = _8gTzrJKk;
         "fabric-1.21.4" = _8gTzrJKk;
@@ -639,7 +651,7 @@ let
         "forge-1.20.5" = _qGyDFeuh;
         "forge-1.20.6" = _qGyDFeuh;
         "forge-1.21" = _8gTzrJKk;
-        "forge-1.21.1" = _8gTzrJKk;
+        "forge-1.21.1" = _NXMc4zqD;
         "forge-1.21.2" = _8gTzrJKk;
         "forge-1.21.3" = _8gTzrJKk;
         "forge-1.21.4" = _8gTzrJKk;
@@ -659,7 +671,7 @@ let
         "quilt-1.20.5" = _qGyDFeuh;
         "quilt-1.20.6" = _qGyDFeuh;
         "quilt-1.21" = _8gTzrJKk;
-        "quilt-1.21.1" = _8gTzrJKk;
+        "quilt-1.21.1" = _NXMc4zqD;
         "quilt-1.21.2" = _8gTzrJKk;
         "quilt-1.21.3" = _8gTzrJKk;
         "quilt-1.21.4" = _8gTzrJKk;
@@ -677,7 +689,7 @@ let
         "quilt-26.2" = _ajPzVNFK;
         "quilt-26.3" = _ajPzVNFK;
         "neoforge-1.21" = _8gTzrJKk;
-        "neoforge-1.21.1" = _8gTzrJKk;
+        "neoforge-1.21.1" = _NXMc4zqD;
         "neoforge-1.21.2" = _8gTzrJKk;
         "neoforge-1.21.3" = _8gTzrJKk;
         "neoforge-1.21.4" = _8gTzrJKk;
@@ -795,7 +807,9 @@ let
         "pkg-v2.7.0" = _7CQJhkW5;
         "pkg-v2.7.0+mod" = _ajPzVNFK;
         "pkg-v2.7.0+plugin" = _qSQxH9pY;
-        "default" = _qSQxH9pY;
+        "pkg-v1.0.0+mc1.21.1" = _wr9S5bYM;
+        "pkg-v1.0.0+mc1.21.1+mod" = _NXMc4zqD;
+        "default" = _NXMc4zqD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bigger-stack-size";

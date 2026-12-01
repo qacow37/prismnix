@@ -176,6 +176,11 @@ let
             "file" = "originstweaks-1.19.1.jar";
             "hash" = "sha512-EjJVYp/031BpSBRnDsG+xAgiHx7AQmk5YE1k9FonC3+auBsgyBaXlbW7N0FhvQWER8rqt/DM8Z6BVL7QCPH6tA==";
         };
+        _7pfnpwJC = {
+            "id" = "7pfnpwJC";
+            "file" = "originstweaks-1.19.2.jar";
+            "hash" = "sha512-mwue48MQXbE5cT19ZXwD24TzvS6Y8DmfIYz+leTjkyDIS3Y1c+zmZmizb6PC9GUVe6gcDQgIWZ14fXB8B2UGUg==";
+        };
     in {
         "fYjGh1iJ" = _fYjGh1iJ;
         "1xTmlkvu" = _1xTmlkvu;
@@ -212,6 +217,7 @@ let
         "mYyWFgM2" = _mYyWFgM2;
         "UnzcevAN" = _UnzcevAN;
         "P89RLA9v" = _P89RLA9v;
+        "7pfnpwJC" = _7pfnpwJC;
         "fabric-1.18.2" = _MCgT94hU;
         "fabric-1.19" = _RZEV4Fl3;
         "fabric-1.19.3" = _RZEV4Fl3;
@@ -223,7 +229,7 @@ let
         "fabric-1.20.2" = _mYyWFgM2;
         "fabric-1.20.3" = _mYyWFgM2;
         "fabric-1.20.4" = _mYyWFgM2;
-        "fabric-1.21.1" = _P89RLA9v;
+        "fabric-1.21.1" = _7pfnpwJC;
         "quilt-1.19" = _3LzUmZgW;
         "quilt-1.19.1" = _3LzUmZgW;
         "quilt-1.19.2" = _3LzUmZgW;
@@ -266,7 +272,8 @@ let
         "pkg-1.18.3" = _mYyWFgM2;
         "pkg-1.19.0" = _UnzcevAN;
         "pkg-1.19.1" = _P89RLA9v;
-        "default" = _P89RLA9v;
+        "pkg-1.19.2" = _7pfnpwJC;
+        "default" = _7pfnpwJC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "originstweaks";

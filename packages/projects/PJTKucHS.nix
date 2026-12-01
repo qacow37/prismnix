@@ -106,6 +106,31 @@ let
             "file" = "expanded-brewery-26.2.jar";
             "hash" = "sha512-rxTBEWVmw+HlPHCeZFEMek4kpreW7BTrDZQ5BuDllty5se4/epreDyAqwl3oVTgNZec2TVN6J8k80WzIGVFkag==";
         };
+        _6r3QgdKT = {
+            "id" = "6r3QgdKT";
+            "file" = "Expanded-Brewery-fabric.jar";
+            "hash" = "sha512-MpS28hNVN6Oy+uqFt/o0mYf4/Xir8qcj4puZiv6kvsqxAtRheuaJI/Wu4e3eIldzOnoae9bOdnmA7Hgu0t3knA==";
+        };
+        _gCaDlAXb = {
+            "id" = "gCaDlAXb";
+            "file" = "Expanded-Brewery-forge.jar";
+            "hash" = "sha512-bnsy2eBSRn9/RjlRpPoF6B1ghbO1K83IEwBE2ol0Zpwffes8a2l9oFBFGSu/KAb3zU3WovZr51fAQ91plqRGqw==";
+        };
+        _v6zVlB6U = {
+            "id" = "v6zVlB6U";
+            "file" = "Expanded-Brewery-neoforge.jar";
+            "hash" = "sha512-BiAf87zZzYPiECdt1pgzkE6PETjxIE0SlzZGb7kTQOLWZwIMjLxZjxrV7Ov64Lkj/sBnyoNmVmBkglTv9rVF1g==";
+        };
+        _QYI13tBc = {
+            "id" = "QYI13tBc";
+            "file" = "Expanded-Brewery-paper.jar";
+            "hash" = "sha512-X32eu1hjlaKWb7MkGTkO+fym8zDeu14BelDnYexs0fL1CyZKkH+MiW027lyFT7uSvlNZiAPcwtTxTRr/PiUXYg==";
+        };
+        _xRJjJTev = {
+            "id" = "xRJjJTev";
+            "file" = "Expanded-Brewery-sponge.jar";
+            "hash" = "sha512-v+J3IkwJNE+rvVQzF6fy3NK55IeoHVOlGHAkxygXB3Sdt5Wh7pulrw21/uP0QQEaPfNz4SczIegpTuu32EOt+A==";
+        };
     in {
         "Y4wBrxjU" = _Y4wBrxjU;
         "4I8nrGhA" = _4I8nrGhA;
@@ -128,21 +153,33 @@ let
         "ojAQN3Iu" = _ojAQN3Iu;
         "3xJMcdiX" = _3xJMcdiX;
         "HXHFXTl6" = _HXHFXTl6;
+        "6r3QgdKT" = _6r3QgdKT;
+        "gCaDlAXb" = _gCaDlAXb;
+        "v6zVlB6U" = _v6zVlB6U;
+        "QYI13tBc" = _QYI13tBc;
+        "xRJjJTev" = _xRJjJTev;
         "fabric-1.21.11" = _RFsBwqzg;
         "fabric-26.1.1" = _cgEmKNgK;
         "fabric-26.1.2" = _cgEmKNgK;
         "fabric-26.2" = _HXHFXTl6;
+        "fabric-26.3" = _6r3QgdKT;
         "quilt-1.21.11" = _RFsBwqzg;
         "quilt-26.1.1" = _cgEmKNgK;
         "quilt-26.1.2" = _cgEmKNgK;
         "quilt-26.2" = _HXHFXTl6;
+        "quilt-26.3" = _6r3QgdKT;
         "forge-1.21.11" = _qXLJ9KV2;
         "forge-26.1.1" = _1NieDAQw;
+        "forge-26.3" = _gCaDlAXb;
         "neoforge-1.21.11" = _mWyasbO8;
         "neoforge-26.1.1" = _pSMxApvc;
+        "neoforge-26.3" = _v6zVlB6U;
         "sponge-1.21.11" = _ojAQN3Iu;
         "sponge-26.1.1" = _3xJMcdiX;
         "sponge-26.1.2" = _3xJMcdiX;
+        "sponge-26.3" = _xRJjJTev;
+        "folia-26.3" = _QYI13tBc;
+        "paper-26.3" = _QYI13tBc;
         "pkg-1.0" = _Y4wBrxjU;
         "pkg-1.1" = _4I8nrGhA;
         "pkg-1.2" = _WniIIAvv;
@@ -155,7 +192,8 @@ let
         "pkg-1.9" = _1i1TKe1R;
         "pkg-2.0" = _3xJMcdiX;
         "pkg-2.1" = _HXHFXTl6;
-        "default" = _HXHFXTl6;
+        "pkg-3.0.0" = _xRJjJTev;
+        "default" = _xRJjJTev;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "expandedbrewery";

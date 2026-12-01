@@ -36,6 +36,16 @@ let
             "file" = "dcrapi-1.0.0.jar";
             "hash" = "sha512-CK9vHIp4PJakIPmGg0T38XsZDG7RgDNk8zBr4WfnYuX91Uwy3iq+5PeL0aOHRDFwYX3GFSoXTAt9jYuDWX2vzA==";
         };
+        _GoiLtuQe = {
+            "id" = "GoiLtuQe";
+            "file" = "dcrapi-0.2.1.jar";
+            "hash" = "sha512-obNI3VY6jhpkSqbmF86BTnaGAuzZDU9/5UDo5RH37xdP/DrlVrnyK/ZMLxuKRmkRJQiIEblHkbl5eJsS6/fkig==";
+        };
+        _VxOGH2rj = {
+            "id" = "VxOGH2rj";
+            "file" = "dcrapi-0.2.1-1.20.1Fabric.jar";
+            "hash" = "sha512-XU4ouPcr6XCg96BkKat/GLmHAbMOL2C32OT50ytZKR3v4+gKNz8ZfJ7QMrNZSPndEGKtns0LlW/lTuF4iRBXYA==";
+        };
     in {
         "Wr9mjR44" = _Wr9mjR44;
         "IVBlS8l0" = _IVBlS8l0;
@@ -44,8 +54,10 @@ let
         "Ogqekx1g" = _Ogqekx1g;
         "MfOYg9tA" = _MfOYg9tA;
         "nPcI07t4" = _nPcI07t4;
-        "forge-1.20.1" = _Ogqekx1g;
-        "fabric-1.20.1" = _MfOYg9tA;
+        "GoiLtuQe" = _GoiLtuQe;
+        "VxOGH2rj" = _VxOGH2rj;
+        "forge-1.20.1" = _GoiLtuQe;
+        "fabric-1.20.1" = _VxOGH2rj;
         "neoforge-1.21.1" = _nPcI07t4;
         "pkg-0.1.0" = _Wr9mjR44;
         "pkg-0.1.1" = _IVBlS8l0;
@@ -54,7 +66,9 @@ let
         "pkg-0.2.0" = _Ogqekx1g;
         "pkg-0.2.0-1.20.1Fabric" = _MfOYg9tA;
         "pkg-1.0.0" = _nPcI07t4;
-        "default" = _nPcI07t4;
+        "pkg-0.2.1" = _GoiLtuQe;
+        "pkg-0.2.1-1.20.1Fabric" = _VxOGH2rj;
+        "default" = _VxOGH2rj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dc-render-api";

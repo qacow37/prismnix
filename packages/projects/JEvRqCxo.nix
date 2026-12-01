@@ -36,6 +36,16 @@ let
             "file" = "notenoughfakepixel-1.2.5.jar";
             "hash" = "sha512-dDWcv/VLCsYz7AZiAKSrULg3/IzOuxEJN2bUhPAjjAJzKPXT0yEYoFAh+MBdaEYP4DGfbj0R2t43tQB2BbScAg==";
         };
+        _u7cHGAVz = {
+            "id" = "u7cHGAVz";
+            "file" = "[1.21.1] fabric-notenoughfakepixel-1.2.6-dev.1.jar";
+            "hash" = "sha512-LkgEvNUxB6NEouQFoblsaGLU1LYM5+Oj2kwWm9iJW8vxZqT73M5pZ+OrcFEcrjsyMVper9yBXOibqNr7nc0Bjg==";
+        };
+        _6lyhWCzk = {
+            "id" = "6lyhWCzk";
+            "file" = "[1.21.10] fabric-notenoughfakepixel-1.2.6-dev.1.jar";
+            "hash" = "sha512-nsoIeWVlodyedapcPtAMxh0JcVdMPp4iaQvASUpV5sgL8pjLOig0R+NRko0NWmpnjedu749+1Zjh+spr+lFiiQ==";
+        };
     in {
         "lHnrzeip" = _lHnrzeip;
         "v9bnkalF" = _v9bnkalF;
@@ -44,7 +54,11 @@ let
         "UXm6xKN4" = _UXm6xKN4;
         "kc0nzDJO" = _kc0nzDJO;
         "hLKiK5lo" = _hLKiK5lo;
+        "u7cHGAVz" = _u7cHGAVz;
+        "6lyhWCzk" = _6lyhWCzk;
         "forge-1.8.9" = _hLKiK5lo;
+        "fabric-1.21.1" = _u7cHGAVz;
+        "fabric-1.21.10" = _6lyhWCzk;
         "pkg-1.0.2" = _lHnrzeip;
         "pkg-1.1.0" = _v9bnkalF;
         "pkg-1.2.1" = _opZZry16;
@@ -52,7 +66,8 @@ let
         "pkg-1.2.4" = _UXm6xKN4;
         "pkg-1.2.5-BETA" = _kc0nzDJO;
         "pkg-1.2.5" = _hLKiK5lo;
-        "default" = _hLKiK5lo;
+        "pkg-1.2.6-dev" = _6lyhWCzk;
+        "default" = _6lyhWCzk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "not-enough-fakepixel";

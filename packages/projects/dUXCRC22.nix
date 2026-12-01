@@ -91,6 +91,11 @@ let
             "file" = "Auction-House-Cobb-1.8.4.jar";
             "hash" = "sha512-EQk7IZvFxmwOUnOsgmgmWmGMSNbDzEGFmVkQZff57cH1jl08zCy+d44XMbAmfdIrha42yMICCTHNap8+RA+DNg==";
         };
+        _EorX1zmW = {
+            "id" = "EorX1zmW";
+            "file" = "Auction-House-Cobb-1.9.jar";
+            "hash" = "sha512-SDLtmvSWyazfk1N0Al4X1Br9AC38hMKjig1Yujra89rzPlDZjQ7ialGpyckxMtfTrSboRSrjjmjKN3Q/db/o4g==";
+        };
     in {
         "RBTxjsPD" = _RBTxjsPD;
         "J7rBBxrc" = _J7rBBxrc;
@@ -110,7 +115,8 @@ let
         "DaYchXaq" = _DaYchXaq;
         "xaByju5T" = _xaByju5T;
         "Ok4yNsco" = _Ok4yNsco;
-        "fabric-1.21.1" = _Ok4yNsco;
+        "EorX1zmW" = _EorX1zmW;
+        "fabric-1.21.1" = _EorX1zmW;
         "pkg-1.0" = _RBTxjsPD;
         "pkg-1.1" = _J7rBBxrc;
         "pkg-1.2" = _wUMdc4PY;
@@ -129,7 +135,8 @@ let
         "pkg-1.8.2" = _DaYchXaq;
         "pkg-1.8.3" = _xaByju5T;
         "pkg-1.8.4" = _Ok4yNsco;
-        "default" = _Ok4yNsco;
+        "pkg-1.9" = _EorX1zmW;
+        "default" = _EorX1zmW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auction-house-cobb";

@@ -136,6 +136,16 @@ let
             "file" = "jcraft-additions-fabric-1.3.1.jar";
             "hash" = "sha512-vRO7dIvMca8dRRkMQ9jhSPkhcUCi4tKEVi/sNA7yqCU6w637DLlpolJEKjDd3AxsUo/xy+gSGkx3M8CcWdKndA==";
         };
+        _zZm3ZAYw = {
+            "id" = "zZm3ZAYw";
+            "file" = "jcraft-additions-fabric-1.3.2.jar";
+            "hash" = "sha512-SDh84dMr/IH1lL59BycJI2DwhT5+MWp88CBj7uL+N5Qzmk+gVlBIAYaSP+Mj2kVAhQFV+IFZdSULxdcKgNoFqQ==";
+        };
+        _QjVcKS4c = {
+            "id" = "QjVcKS4c";
+            "file" = "jcraft-additions-forge-1.3.2.jar";
+            "hash" = "sha512-D6gZxBYfzkxg80bkyXLSBBaKwBlSgS0dVCAyWIWincsWXkWJ9+GHb553FAM/9PwdS5OoONG3Q2AcG0xfz/x2Gw==";
+        };
     in {
         "uwcq8FSt" = _uwcq8FSt;
         "hT2sL3nd" = _hT2sL3nd;
@@ -164,8 +174,10 @@ let
         "XrvZnvwv" = _XrvZnvwv;
         "seymNOoL" = _seymNOoL;
         "AdUmpiro" = _AdUmpiro;
-        "forge-1.20.1" = _seymNOoL;
-        "fabric-1.20.1" = _AdUmpiro;
+        "zZm3ZAYw" = _zZm3ZAYw;
+        "QjVcKS4c" = _QjVcKS4c;
+        "forge-1.20.1" = _QjVcKS4c;
+        "fabric-1.20.1" = _zZm3ZAYw;
         "pkg-1.0.0" = _hT2sL3nd;
         "pkg-1.0.1" = _bIZIZt5S;
         "pkg-1.0.2" = _VwWOjEOH;
@@ -181,7 +193,8 @@ let
         "pkg-1.2.2" = _scJ7h9FF;
         "pkg-1.2.3" = _XrvZnvwv;
         "pkg-1.3.1" = _AdUmpiro;
-        "default" = _AdUmpiro;
+        "pkg-1.3.2" = _QjVcKS4c;
+        "default" = _QjVcKS4c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jcraft-additions";
