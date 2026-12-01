@@ -2466,6 +2466,26 @@ let
             "file" = "litematica-fabric-26.3-0.29.1.jar";
             "hash" = "sha512-RajUaEY6+5ez/HLvoWgCStaeZw539UVez1iFg0NKF4ezJ5Xt9SNlecMsgosChz77OaSAjKoIu7rx2LawkLFgww==";
         };
+        _GonKJCVX = {
+            "id" = "GonKJCVX";
+            "file" = "litematica-fabric-1.21.11-0.26.17.jar";
+            "hash" = "sha512-f/V5dBIAcnoXZb0WLU+NTEJs6TXu3t3XIGuaK5XjuOe+vDMIerBy//a0TwKsTvqOALpEvh3E93+O9iQl8o1HNA==";
+        };
+        _aH9GKnoY = {
+            "id" = "aH9GKnoY";
+            "file" = "litematica-fabric-26.1.2-0.27.15.jar";
+            "hash" = "sha512-dQeqe1zwH+KximbmlbozX1rvw433LQHLJo/JXFhc0KcNT+AjtwQ1GnL1xnxzLptaqPDhs+f8yZDQkpV0tdRhUA==";
+        };
+        _6SxL1vUL = {
+            "id" = "6SxL1vUL";
+            "file" = "litematica-fabric-26.2-0.28.9.jar";
+            "hash" = "sha512-5IjAlExFcyvYSRbxSHZGD6G5caaBed1XyM3PFF72G1KahXJXjNkMRS+WBSrfoGveCz/Yslo87V5oBrCD0Ne4wg==";
+        };
+        _wY6SgUwn = {
+            "id" = "wY6SgUwn";
+            "file" = "litematica-fabric-26.3-0.29.2.jar";
+            "hash" = "sha512-X/FzEQbbX1gOzNOnbUsjXaeIdWb03D3ueWXeDBG68/YIbxhibYBpxCz/TCkMQlLPi+zbbooHc7NnI1oHJNx/ZQ==";
+        };
     in {
         "JGl47jWP" = _JGl47jWP;
         "gYbp92ti" = _gYbp92ti;
@@ -2960,6 +2980,10 @@ let
         "CuniXtbo" = _CuniXtbo;
         "fEqsesPK" = _fEqsesPK;
         "ZqV316KY" = _ZqV316KY;
+        "GonKJCVX" = _GonKJCVX;
+        "aH9GKnoY" = _aH9GKnoY;
+        "6SxL1vUL" = _6SxL1vUL;
+        "wY6SgUwn" = _wY6SgUwn;
         "liteloader-1.12" = _q9Igz9e9;
         "liteloader-1.12.2" = _XS3VIQDt;
         "liteloader-1.12.1" = _w7gIqB54;
@@ -3029,17 +3053,17 @@ let
         "fabric-1.20.3" = _RfB4COWa;
         "fabric-1.21.5" = _f9S0ZzGY;
         "fabric-1.20.5" = _h226Yxd4;
-        "fabric-1.21.11" = _mengBR9D;
-        "fabric-26.1" = _w8P6TokG;
-        "fabric-26.1.1" = _w8P6TokG;
-        "fabric-26.1.2" = _w8P6TokG;
-        "fabric-26.2" = _CuniXtbo;
+        "fabric-1.21.11" = _GonKJCVX;
+        "fabric-26.1" = _aH9GKnoY;
+        "fabric-26.1.1" = _aH9GKnoY;
+        "fabric-26.1.2" = _aH9GKnoY;
+        "fabric-26.2" = _6SxL1vUL;
         "fabric-1.21.9" = _c91sTAlP;
         "fabric-1.21.10" = _c91sTAlP;
         "fabric-1.21.6" = _GJMDd9Zq;
         "fabric-1.21.7" = _GJMDd9Zq;
         "fabric-1.21.8" = _GJMDd9Zq;
-        "fabric-26.3" = _ZqV316KY;
+        "fabric-26.3" = _wY6SgUwn;
         "forge-1.12.2" = _puzJfE7s;
         "forge-1.16.5" = _4KPFnWo3;
         "ornithe-1.12.2" = _iqj6EsbG;
@@ -3531,7 +3555,11 @@ let
         "pkg-0.28.8" = _CuniXtbo;
         "pkg-0.29.0" = _fEqsesPK;
         "pkg-0.29.1" = _ZqV316KY;
-        "default" = _ZqV316KY;
+        "pkg-0.26.17" = _GonKJCVX;
+        "pkg-0.27.15" = _aH9GKnoY;
+        "pkg-0.28.9" = _6SxL1vUL;
+        "pkg-0.29.2" = _wY6SgUwn;
+        "default" = _wY6SgUwn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematica";

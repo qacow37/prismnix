@@ -61,6 +61,21 @@ let
             "file" = "create_station_essentials-neoforge-1.1.2.jar";
             "hash" = "sha512-1pI58HiJNDhEzy2n2/H+MIr+Zb8de/neKlXx7Nf3Hnd6FcLj3U5KP7V8d9gG9ILaqp52BEyHFXS/hYiR9kpQEQ==";
         };
+        _6f3JF13h = {
+            "id" = "6f3JF13h";
+            "file" = "create_station_essentials-neoforge-1.1.3.jar";
+            "hash" = "sha512-ZFfdGA8XkuGZv4vnaNaL/YSQX+WnNo5R7CWxWp6ZWzmo65Ro2IOvWDjkuOPMMbUQyfhpWvpCjsXOD4Ph1dqHxg==";
+        };
+        _4oIMjgvw = {
+            "id" = "4oIMjgvw";
+            "file" = "create_station_essentials-forge-1.1.3-C6.jar";
+            "hash" = "sha512-O5ZCx6Jnw6s+A8R07V7yFlsEe79cmxgA4FI0r5Dbhy86wgSWMKeOWpG8QMexD5yajvggbYg3st0rRdqXCloCuA==";
+        };
+        _4mpMVssG = {
+            "id" = "4mpMVssG";
+            "file" = "create_station_essentials-fabric-1.1.3-C6.jar";
+            "hash" = "sha512-VgTwjEmsDl8zbaN5llkAFKK/7ctZTi7c7vigavhy/WG7kmYxNx8YFpohLRiPhfaR0WiF7J8Rnz/3LVo+8YYbnA==";
+        };
     in {
         "7S8uttT8" = _7S8uttT8;
         "iaEmWTKl" = _iaEmWTKl;
@@ -74,10 +89,13 @@ let
         "bhgZbJHy" = _bhgZbJHy;
         "DKk19PBo" = _DKk19PBo;
         "Vbx3K181" = _Vbx3K181;
-        "fabric-1.20.1" = _bhgZbJHy;
-        "forge-1.20.1" = _DKk19PBo;
-        "neoforge-1.20.1" = _DKk19PBo;
-        "neoforge-1.21.1" = _Vbx3K181;
+        "6f3JF13h" = _6f3JF13h;
+        "4oIMjgvw" = _4oIMjgvw;
+        "4mpMVssG" = _4mpMVssG;
+        "fabric-1.20.1" = _4mpMVssG;
+        "forge-1.20.1" = _4oIMjgvw;
+        "neoforge-1.20.1" = _4oIMjgvw;
+        "neoforge-1.21.1" = _6f3JF13h;
         "pkg-1.0.0-C6" = _iaEmWTKl;
         "pkg-1.0.0" = _eByOBySn;
         "pkg-1.1.0-C6" = _M47jiKJa;
@@ -86,7 +104,9 @@ let
         "pkg-1.1.1" = _ZaxYtWAU;
         "pkg-1.1.2-C6" = _DKk19PBo;
         "pkg-1.1.2" = _Vbx3K181;
-        "default" = _Vbx3K181;
+        "pkg-1.1.3" = _6f3JF13h;
+        "pkg-1.1.3-C6" = _4mpMVssG;
+        "default" = _4mpMVssG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-station-essentials";

@@ -541,6 +541,56 @@ let
             "file" = "polytime-1.3.4+26.3.jar";
             "hash" = "sha512-7/D7ItiOU9UL2aZsmjdmXW/DMeoxCvFdosyaD17uX+SpVNPfqXKG8Q/JIBU7p3BpO/QxHD0FHpJDUzenOsYBZg==";
         };
+        _bmtMI7Yn = {
+            "id" = "bmtMI7Yn";
+            "file" = "polytime-1.3.5+1.8.9.jar";
+            "hash" = "sha512-mJI44FWKqYLclZGxd+NmNIxKgpy61bc82vFatG0QrSRuK5+uCSZ1ma/vg6IBNyCU4q0cOVckIuTU9h0FCkbNZQ==";
+        };
+        _UjM6m7wE = {
+            "id" = "UjM6m7wE";
+            "file" = "polytime-1.3.5+1.21.1.jar";
+            "hash" = "sha512-llK+XvIiUWx3giCNLofI8mouWcVp8wy1/XDdhCmMWasSJOFG+oiBlNa1e9XyFp3+1C9GTC9LK7mRFgLEA1/a9Q==";
+        };
+        _HtnfHWNX = {
+            "id" = "HtnfHWNX";
+            "file" = "polytime-1.3.5+1.21.4.jar";
+            "hash" = "sha512-uPD9A1kiLoOcvxDMfKBj2rpA51kuKFaQMtvx0I4bLZNIjdpGcSIIuyNan4bqWQ3ZFCBbMZfFCV9ey9gcvMWMDA==";
+        };
+        _SiRGRXVg = {
+            "id" = "SiRGRXVg";
+            "file" = "polytime-1.3.5+1.21.5.jar";
+            "hash" = "sha512-p1ltzRK4ZEdvaH4Lh0ELWJJJIFR2xjH4gBW0hB4s3OwAZuSBLRgNVGa2NgItgyxUdUHVJJIVcdItdHObn+LSzA==";
+        };
+        _EGuBneOC = {
+            "id" = "EGuBneOC";
+            "file" = "polytime-1.3.5+1.21.8.jar";
+            "hash" = "sha512-gAgCnO902GLwzGsCNuhM/iyJABn+M97eCeIGPW3RjAXSIxRmuVR7sqqXaw2gZdzsRo+Pp9lyAkgBtQbVHw6CMg==";
+        };
+        _UDxXZz8M = {
+            "id" = "UDxXZz8M";
+            "file" = "polytime-1.3.5+1.21.10.jar";
+            "hash" = "sha512-RTdKDCyI/GfsC+KvGe1yjts3I/ohUJxzdz5WZ0pa+ewDUXExLMIKP75l+ArLKU7OKhZPj9UjuXtTQZ+aWJ+pDw==";
+        };
+        _N6YiS5d1 = {
+            "id" = "N6YiS5d1";
+            "file" = "polytime-1.3.5+1.21.11.jar";
+            "hash" = "sha512-S/OMZHNY+Vy3K2ROpvzbdcOg1J3s7SePKqUiJUkXkwqxYPzfrAhdvmYQsCcFoioEKI2UYK4psXZzuFLhKjkKkQ==";
+        };
+        _HqgThcUK = {
+            "id" = "HqgThcUK";
+            "file" = "polytime-1.3.5+26.1.jar";
+            "hash" = "sha512-COx64V3E4wLxA9sc3pEyMsnH8yuHoIu8L0BnyDRbgc3NftWWg89Dg6VSQNSBgjbCGIW2hQNKDEB6Pk9kcAC2IA==";
+        };
+        _RQ2Mr9WI = {
+            "id" = "RQ2Mr9WI";
+            "file" = "polytime-1.3.5+26.2.jar";
+            "hash" = "sha512-1VMCpDVeKQQdTITYFRnuLfOF0Hchix8zcCsX7YjKBhVcHjd7P8OGb+p42HMdi2uq+WZPqWcFFqlPYFBrkk85cg==";
+        };
+        _XrJ1WF4I = {
+            "id" = "XrJ1WF4I";
+            "file" = "polytime-1.3.5+26.3.jar";
+            "hash" = "sha512-beQoK9HcHlFpQnLGFvqtQzc+iGQvuXHMhuepQPQ0uLB1y+Cn2Sy0kG0qzvW9r1CnP1r4qIkjbcW31MxwJ0YgVA==";
+        };
     in {
         "7eFxBnuh" = _7eFxBnuh;
         "jyV5zKKf" = _jyV5zKKf;
@@ -650,20 +700,30 @@ let
         "tz5REQuw" = _tz5REQuw;
         "HsXPQ3EF" = _HsXPQ3EF;
         "kOX85Kyz" = _kOX85Kyz;
+        "bmtMI7Yn" = _bmtMI7Yn;
+        "UjM6m7wE" = _UjM6m7wE;
+        "HtnfHWNX" = _HtnfHWNX;
+        "SiRGRXVg" = _SiRGRXVg;
+        "EGuBneOC" = _EGuBneOC;
+        "UDxXZz8M" = _UDxXZz8M;
+        "N6YiS5d1" = _N6YiS5d1;
+        "HqgThcUK" = _HqgThcUK;
+        "RQ2Mr9WI" = _RQ2Mr9WI;
+        "XrJ1WF4I" = _XrJ1WF4I;
         "forge-1.8.9" = _n5yBVXbc;
         "forge-1.12.2" = _yHHdSjbb;
-        "fabric-1.21.1" = _ryPfei4S;
-        "fabric-1.21.4" = _hpI1UJSX;
-        "fabric-1.21.5" = _K6mdhfEC;
-        "fabric-1.21.8" = _avGtuD9p;
-        "fabric-1.21.10" = _112csXKk;
-        "fabric-1.21.11" = _m7Ysf8jy;
-        "fabric-26.1" = _tz5REQuw;
-        "fabric-26.1.1" = _tz5REQuw;
-        "fabric-26.1.2" = _tz5REQuw;
-        "fabric-26.2" = _HsXPQ3EF;
-        "fabric-26.3" = _kOX85Kyz;
-        "ornithe-1.8.9" = _hY0TFU60;
+        "fabric-1.21.1" = _UjM6m7wE;
+        "fabric-1.21.4" = _HtnfHWNX;
+        "fabric-1.21.5" = _SiRGRXVg;
+        "fabric-1.21.8" = _EGuBneOC;
+        "fabric-1.21.10" = _UDxXZz8M;
+        "fabric-1.21.11" = _N6YiS5d1;
+        "fabric-26.1" = _HqgThcUK;
+        "fabric-26.1.1" = _HqgThcUK;
+        "fabric-26.1.2" = _HqgThcUK;
+        "fabric-26.2" = _RQ2Mr9WI;
+        "fabric-26.3" = _XrJ1WF4I;
+        "ornithe-1.8.9" = _bmtMI7Yn;
         "pkg-v1.0.0" = _jyV5zKKf;
         "pkg-v1.0.1" = _LxJawQVw;
         "pkg-v1.0.2" = _yHHdSjbb;
@@ -679,7 +739,8 @@ let
         "pkg-v1.3.2" = _5N0Ny8xD;
         "pkg-v1.3.3" = _gg2SteOh;
         "pkg-v1.3.4" = _kOX85Kyz;
-        "default" = _kOX85Kyz;
+        "pkg-v1.3.5" = _XrJ1WF4I;
+        "default" = _XrJ1WF4I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polytime";

@@ -1046,6 +1046,11 @@ let
             "file" = "Kobolds-4.0.2.jar";
             "hash" = "sha512-1uvMustTGeJ1HzLFnOFS0u7f1CCJyLtuINcBDalvApC5OPtBFPw2MW7KfQyOOnzn2SCXOF5ztyljobsYNlQDWQ==";
         };
+        _jVrbzr5J = {
+            "id" = "jVrbzr5J";
+            "file" = "Kobolds-4.0.3.jar";
+            "hash" = "sha512-Wr5wuErRS7c9cNFxXVOuiobXHRfKyfKU9g4x7SPMTUVvU3cF02AZv1m1uXlFFNHOcF3lPfq/vzOMXQw95mEPdQ==";
+        };
     in {
         "OZtXi3vX" = _OZtXi3vX;
         "u9a6yuhK" = _u9a6yuhK;
@@ -1256,13 +1261,14 @@ let
         "g1afAer5" = _g1afAer5;
         "kCXMvrK7" = _kCXMvrK7;
         "TiHomHFQ" = _TiHomHFQ;
+        "jVrbzr5J" = _jVrbzr5J;
         "forge-1.16.5" = _Emwox2lP;
         "forge-1.17.1" = _WQmyyh48;
         "forge-1.18.2" = _LI7tRbfG;
         "forge-1.19.2" = _Sfk53dSn;
         "forge-1.19.4" = _uOip5DIK;
         "forge-1.20.1" = _ZPkbHxUq;
-        "neoforge-1.21.1" = _TiHomHFQ;
+        "neoforge-1.21.1" = _jVrbzr5J;
         "neoforge-1.21.2" = _EON13hjX;
         "neoforge-1.21.3" = _EON13hjX;
         "neoforge-1.21.4" = _U7AJhJ3F;
@@ -1478,7 +1484,8 @@ let
         "pkg-4.0.1" = _g1afAer5;
         "pkg-4.1.1" = _kCXMvrK7;
         "pkg-4.0.2" = _TiHomHFQ;
-        "default" = _TiHomHFQ;
+        "pkg-4.0.3" = _jVrbzr5J;
+        "default" = _jVrbzr5J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kobolds";

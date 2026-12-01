@@ -36,6 +36,11 @@ let
             "file" = "crab_city_facilities-1.0.8-forge-1.20.1.jar";
             "hash" = "sha512-S85pqGD6HpBty5xtECMIVacEhaipAMl9tLfbm3XVdSwZrj4nPOXTtmirVmhU9MlXfwR6VuEcRYwS2Ydv0Sx2+Q==";
         };
+        _Bx89GkPH = {
+            "id" = "Bx89GkPH";
+            "file" = "crab_city_facilities-1.0.8-neoforge-1.21.1.jar";
+            "hash" = "sha512-XbMomASLfp+Gg8FMaJ1MsBo6UtwYxgaUJacGnMBmy13lFkbsmDgE4K+HHujt4XGGiwEtYKtcFok2IefiR8Sxmg==";
+        };
     in {
         "qdBfUOxw" = _qdBfUOxw;
         "hzsmTDQl" = _hzsmTDQl;
@@ -44,8 +49,9 @@ let
         "4OLKNbXS" = _4OLKNbXS;
         "Jazbrucm" = _Jazbrucm;
         "L9tUZaBu" = _L9tUZaBu;
+        "Bx89GkPH" = _Bx89GkPH;
         "forge-1.20.1" = _L9tUZaBu;
-        "neoforge-1.21.1" = _hzsmTDQl;
+        "neoforge-1.21.1" = _Bx89GkPH;
         "fabric-1.19.2" = _26G5zUeX;
         "fabric-1.20.1" = _Jazbrucm;
         "fabric-1.20.2" = _Jazbrucm;
@@ -55,8 +61,8 @@ let
         "pkg-0.0.1" = _26G5zUeX;
         "pkg-1.0.6" = _EY1dQupM;
         "pkg-1.0.7" = _Jazbrucm;
-        "pkg-1.0.8" = _L9tUZaBu;
-        "default" = _L9tUZaBu;
+        "pkg-1.0.8" = _Bx89GkPH;
+        "default" = _Bx89GkPH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crab-city-facilities";

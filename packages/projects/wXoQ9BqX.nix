@@ -51,6 +51,36 @@ let
             "file" = "gtbcs_spell_lib-3.0.0-1.20.1.jar";
             "hash" = "sha512-NdE8OxfZT8yfuE1tyYLKpTBwoY4Y4rwMks68VpcNKR0b88Xm/kFcwcaltDAYKt3f62McKRy/4NupAs/AIVYx9Q==";
         };
+        _HSWttpyQ = {
+            "id" = "HSWttpyQ";
+            "file" = "gtbcs_spell_lib-3.1.0-1.21.1.jar";
+            "hash" = "sha512-e60Pbt6EIFuhekFji2TrS1gIXoZqpdvhiTBfB2g9dW17wbLzlWjCn2mSw7wUds2B8meOXYoYgre4C7i4S9CpcQ==";
+        };
+        _FAXk3NUL = {
+            "id" = "FAXk3NUL";
+            "file" = "gtbcs_spell_lib-3.1.0-1.20.1.jar";
+            "hash" = "sha512-Spg5UFDpr1BjfUKxUXocplLXyincxlSLHY1KerNcUxX2WfULjhnxHdYi3VaoXtnoKdVtk6M9DoHlclphc8Hfgg==";
+        };
+        _YqerY6Am = {
+            "id" = "YqerY6Am";
+            "file" = "gtbcs_spell_lib-3.1.1-1.21.1.jar";
+            "hash" = "sha512-ZtoOlVO9EvEEZQBlhKx1w3Qw/MNjwb7x9xwp2C1UImoMXNUCAwSaTweujp0VayFcpksHONmYaFomy+CGQSiQdQ==";
+        };
+        _sPvFM89i = {
+            "id" = "sPvFM89i";
+            "file" = "gtbcs_spell_lib-3.1.1-1.20.1.jar";
+            "hash" = "sha512-2WMZ+Pb229FAQ11/JkWgRKO8jAjGET4xKlbd+3INTW8sx/tyrHhnANdsthoG/2Ale7HbRmOCzF2+8VVy7b+umg==";
+        };
+        _ItMHzDAN = {
+            "id" = "ItMHzDAN";
+            "file" = "gtbcs_spell_lib-3.1.2-1.21.1.jar";
+            "hash" = "sha512-9xtv5iHqZI4xJ370pchar4OlkATYb8Llk5lPSG8L2/xjKY6Ti+Fc3AHhZGOG5wQOJXKX7zznDWtra7/OK+726A==";
+        };
+        _MUi5KbuV = {
+            "id" = "MUi5KbuV";
+            "file" = "gtbcs_spell_lib-3.1.2-1.20.1.jar";
+            "hash" = "sha512-gWn0llHkQdX8MbtZsm3iE650C8XMKdiq98hTQWaLzEP0GP9macLEaJ4PPQHwfvlWMY+twWvY1x0O18JYu5tBag==";
+        };
     in {
         "hjx28Epa" = _hjx28Epa;
         "EQcgyjoL" = _EQcgyjoL;
@@ -62,8 +92,14 @@ let
         "wacolmKQ" = _wacolmKQ;
         "fkuZvxro" = _fkuZvxro;
         "yMqEVaJJ" = _yMqEVaJJ;
-        "forge-1.20.1" = _yMqEVaJJ;
-        "neoforge-1.21.1" = _fkuZvxro;
+        "HSWttpyQ" = _HSWttpyQ;
+        "FAXk3NUL" = _FAXk3NUL;
+        "YqerY6Am" = _YqerY6Am;
+        "sPvFM89i" = _sPvFM89i;
+        "ItMHzDAN" = _ItMHzDAN;
+        "MUi5KbuV" = _MUi5KbuV;
+        "forge-1.20.1" = _MUi5KbuV;
+        "neoforge-1.21.1" = _ItMHzDAN;
         "pkg-1.6.0-1.20.1" = _hjx28Epa;
         "pkg-1.6.0-1.21.1" = _EQcgyjoL;
         "pkg-2.0.0-1.21.1" = _XwbzgvSC;
@@ -74,7 +110,13 @@ let
         "pkg-2.2.0-1.20.1" = _wacolmKQ;
         "pkg-3.0.0-1.21.1" = _fkuZvxro;
         "pkg-3.0.0-1.20.1" = _yMqEVaJJ;
-        "default" = _yMqEVaJJ;
+        "pkg-3.1.0-1.21.1" = _HSWttpyQ;
+        "pkg-3.1.0-1.20.1" = _FAXk3NUL;
+        "pkg-3.1.1-1.21.1" = _YqerY6Am;
+        "pkg-3.1.1-1.20.1" = _sPvFM89i;
+        "pkg-3.1.2-1.21.1" = _ItMHzDAN;
+        "pkg-3.1.2-1.20.1" = _MUi5KbuV;
+        "default" = _MUi5KbuV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gtbcs-spelllib";

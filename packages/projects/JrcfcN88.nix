@@ -456,6 +456,16 @@ let
             "file" = "tcc-1.5.0+1.21.1.jar";
             "hash" = "sha512-Om1t8bqKQI5Xtux4pKnLFnOpgs/WVLitD6xbxHAHeV96apy4Pw89cj3NWJbUOcBJ0cblMN5zJAHOwuRzt+PjGw==";
         };
+        _caniSyrW = {
+            "id" = "caniSyrW";
+            "file" = "tcc-1.5.5+1.20.1.jar";
+            "hash" = "sha512-xmVZY9ux3k/tJQtpmxBQKjR3+1gmApWx3CtdqMskqQj/OvkZhUR2QPYewy/v62JDbdiUUl7O9jDUkwpH3u9SvQ==";
+        };
+        _bUseyRDl = {
+            "id" = "bUseyRDl";
+            "file" = "tcc-1.5.5+1.21.1.jar";
+            "hash" = "sha512-YOtA4i4JQDC3G8gkiKHPzoF9yQnbepP/aMJLZWkLBM5/J4qo5VyescC+TuD5J2mMhfmQxBjxDohfFEANr61mNQ==";
+        };
     in {
         "ex6ht5ox" = _ex6ht5ox;
         "i2FfW8mz" = _i2FfW8mz;
@@ -548,8 +558,10 @@ let
         "bmeDSWwN" = _bmeDSWwN;
         "yzjgEQ0I" = _yzjgEQ0I;
         "lYJCldpf" = _lYJCldpf;
-        "forge-1.20.1" = _yzjgEQ0I;
-        "neoforge-1.21.1" = _lYJCldpf;
+        "caniSyrW" = _caniSyrW;
+        "bUseyRDl" = _bUseyRDl;
+        "forge-1.20.1" = _caniSyrW;
+        "neoforge-1.21.1" = _bUseyRDl;
         "pkg-1.0.8" = _i2FfW8mz;
         "pkg-1.0.9" = _gK9beQxL;
         "pkg-1.1.0" = _Ragx92mS;
@@ -639,7 +651,9 @@ let
         "pkg-1.4.21-hotfix+1.21.1" = _bmeDSWwN;
         "pkg-1.5.0" = _yzjgEQ0I;
         "pkg-1.5.0+1.21.1" = _lYJCldpf;
-        "default" = _lYJCldpf;
+        "pkg-1.5.5+1.20.1" = _caniSyrW;
+        "pkg-1.5.5+1.21.1" = _bUseyRDl;
+        "default" = _bUseyRDl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "taczcurios";

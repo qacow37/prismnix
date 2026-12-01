@@ -116,6 +116,21 @@ let
             "file" = "skin-weathering-1.2.7-1.21.1.jar";
             "hash" = "sha512-/F/GYCBI/CgRxw0E5XLxZDsnj0ryonY4MBKJnsTpBlb4z9bMedZ3LmP8bpBOCnQOmrqNxCU0IP5wMwVaR9+p8Q==";
         };
+        _LwrfUsVa = {
+            "id" = "LwrfUsVa";
+            "file" = "skin-weathering-neoforge-1.2.7-1.21.1-neoforge.jar";
+            "hash" = "sha512-ZJla19oZkfRtLig8tRPpZ/ZlU83e/N8Z4cKM8sUX9dSXLm19T5afAtJeAWAg6Hhc5RBLJpDxp0cLYCaQN1mK2w==";
+        };
+        _eQenzRl4 = {
+            "id" = "eQenzRl4";
+            "file" = "skin-weathering-1.2.7-1.21.1.jar";
+            "hash" = "sha512-2LDP4tf2Y6DHHavb4E/62lJc+TaGEbJ2G80KrMQIPEK8Rkij0ZuXD1YW1QLMI272kzPbA7b2L3cHuc3XWTwSkg==";
+        };
+        _O3GPgk3B = {
+            "id" = "O3GPgk3B";
+            "file" = "skin-weathering-1.2.7-26.2.jar";
+            "hash" = "sha512-ZO+RJlf/+H/SukJrK1uyGxny8J1j7LP/b5vVy7PjGyg2gkTL56qSlZExswjgasdOCGPwfhHc6MOh3HVLYd0pVQ==";
+        };
     in {
         "p3GgiRi4" = _p3GgiRi4;
         "l4LLao7x" = _l4LLao7x;
@@ -140,10 +155,13 @@ let
         "Pj9gZMsw" = _Pj9gZMsw;
         "pQmHbTbD" = _pQmHbTbD;
         "szo5sAdM" = _szo5sAdM;
+        "LwrfUsVa" = _LwrfUsVa;
+        "eQenzRl4" = _eQenzRl4;
+        "O3GPgk3B" = _O3GPgk3B;
         "fabric-1.20.1" = _zBr7hiN3;
-        "fabric-1.21.1" = _szo5sAdM;
-        "fabric-26.2" = _pQmHbTbD;
-        "neoforge-1.21.1" = _L1fyVBGz;
+        "fabric-1.21.1" = _eQenzRl4;
+        "fabric-26.2" = _O3GPgk3B;
+        "neoforge-1.21.1" = _LwrfUsVa;
         "neoforge-1.20.1" = _o3O4M87r;
         "forge-1.20.1" = _9dwa9CO9;
         "pkg-1.0.0" = _p3GgiRi4;
@@ -157,7 +175,8 @@ let
         "pkg-1.2.2" = _o3O4M87r;
         "pkg-26.2" = _pQmHbTbD;
         "pkg-1.2.7-1.21.1" = _szo5sAdM;
-        "default" = _szo5sAdM;
+        "pkg-1.2.7" = _O3GPgk3B;
+        "default" = _O3GPgk3B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adaptive-skin-weathering";

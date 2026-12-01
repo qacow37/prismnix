@@ -86,6 +86,21 @@ let
             "file" = "ubiutils-1.21.11+3.0.jar";
             "hash" = "sha512-YeUtWh1m67S6/QbgcJ1G0p9KxNt23k1Jjf1m0WPUvGpn5K5ADR46MSLopGZ8MrAT0HCX1FiBGuIi6KTXAQdMiw==";
         };
+        _24RdLsxe = {
+            "id" = "24RdLsxe";
+            "file" = "ubiutils-1.21.10+3.0.jar";
+            "hash" = "sha512-pr0vT0FZ1yt7P59bi0gN9odm/FXY6Cf3LhuBDZFcA1SvmUKFHdOrddZ2o1jeImJIwe2OzleYxudTfT5bNnzjYQ==";
+        };
+        _i3Vaw5QV = {
+            "id" = "i3Vaw5QV";
+            "file" = "ubiutils-1.21.9+3.0.jar";
+            "hash" = "sha512-g7gKVjQ3Ul6I49Tf1Y0XXLQEpgX7OHWrTrlTi4T030NoIHZDYLbu3Ql1AnqfEImQIqQzeB5fWQxHXR1MBbf/Tw==";
+        };
+        _1gCKjHQX = {
+            "id" = "1gCKjHQX";
+            "file" = "ubiutils-1.21.8+3.0.jar";
+            "hash" = "sha512-RDAwlL+6zhzJlI6fKBNIY9r7+wYaii1KoPv/ESUXwGZTR1czotou83csMgeqby7+FKpkD8fqr6c8gxRLTSgVQg==";
+        };
     in {
         "sGAIcIi2" = _sGAIcIi2;
         "zxUsRfTH" = _zxUsRfTH;
@@ -104,18 +119,21 @@ let
         "PKZIGsEE" = _PKZIGsEE;
         "vvMZwofi" = _vvMZwofi;
         "e1DUMA7m" = _e1DUMA7m;
+        "24RdLsxe" = _24RdLsxe;
+        "i3Vaw5QV" = _i3Vaw5QV;
+        "1gCKjHQX" = _1gCKjHQX;
         "fabric-1.21.4" = _Bzzsju2s;
         "fabric-1.21.5" = _UmdUYIKq;
         "fabric-1.21.3" = _EHarohPg;
-        "fabric-1.21.10" = _VVbTOB9q;
+        "fabric-1.21.10" = _24RdLsxe;
         "fabric-1.21.11" = _e1DUMA7m;
         "fabric-1.21.2" = _jcZTGqMi;
         "fabric-1.21.1" = _OnTLoi8E;
         "fabric-1.21" = _HIgu9Nhz;
         "fabric-1.21.6" = _uCjSjUQW;
         "fabric-1.21.7" = _rBHuLWKq;
-        "fabric-1.21.8" = _C4t2EP0I;
-        "fabric-1.21.9" = _8NECfURQ;
+        "fabric-1.21.8" = _1gCKjHQX;
+        "fabric-1.21.9" = _i3Vaw5QV;
         "fabric-26.2" = _PKZIGsEE;
         "fabric-26.1.2" = _vvMZwofi;
         "fabric-26.1.1" = _vvMZwofi;
@@ -137,7 +155,10 @@ let
         "pkg-3.0" = _PKZIGsEE;
         "pkg-3.0+26.1.x" = _vvMZwofi;
         "pkg-3.0+1.21.11" = _e1DUMA7m;
-        "default" = _e1DUMA7m;
+        "pkg-3.0+1.21.10" = _24RdLsxe;
+        "pkg-3.0+1.21.9" = _i3Vaw5QV;
+        "pkg-3.0+1.21.8" = _1gCKjHQX;
+        "default" = _1gCKjHQX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ubi-utils";

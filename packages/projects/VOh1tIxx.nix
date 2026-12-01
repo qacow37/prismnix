@@ -26,21 +26,35 @@ let
             "file" = "luncheon-meat-s-delight-1.0.5-Forge-1.20.1.jar";
             "hash" = "sha512-PSFYAI7euwNX/SQCTVkK1NNsUWG4T35jP0ueMqk2jbweTqN8H0ZuMVGcVfFzOfoFRkEljt18PNdEtKsrcQXZSw==";
         };
+        _AOjroOMT = {
+            "id" = "AOjroOMT";
+            "file" = "luncheon-meat-s-delight-1.0.7-forge.jar";
+            "hash" = "sha512-UvQQAFvXlrUwj9v0R2MiVZf3EtcBs1NVSeiUvd9sSVZB/PQHOOFV+8kCr5voDx3Aj2WtR33ovQFawWZntO6+cw==";
+        };
+        _WB10ysC1 = {
+            "id" = "WB10ysC1";
+            "file" = "luncheon-meat-s-delight-1.0.7-neoforge-1.21.1.jar";
+            "hash" = "sha512-iSrPu+iSiqytgcL31q0MKIf6wWxdrm3g/Rce/TOUVOmCeadV63CQmameyDFsiqRx1Az/IKJslX+0bWwAsAba7Q==";
+        };
     in {
         "ebbKE1kO" = _ebbKE1kO;
         "jCOc0XdL" = _jCOc0XdL;
         "7NxOvY20" = _7NxOvY20;
         "JaD9P0xq" = _JaD9P0xq;
         "pcmlIQdG" = _pcmlIQdG;
-        "forge-1.20.1" = _pcmlIQdG;
+        "AOjroOMT" = _AOjroOMT;
+        "WB10ysC1" = _WB10ysC1;
+        "forge-1.20.1" = _AOjroOMT;
         "fabric-1.20.1" = _jCOc0XdL;
-        "neoforge-1.21.1" = _JaD9P0xq;
+        "neoforge-1.21.1" = _WB10ysC1;
         "pkg-1.20.1-1.0.3" = _ebbKE1kO;
         "pkg-1.0.1" = _jCOc0XdL;
         "pkg-1.20.1-1.0.4" = _7NxOvY20;
         "pkg-1.21.1-1.0.6" = _JaD9P0xq;
         "pkg-1.20.1-1.0.5" = _pcmlIQdG;
-        "default" = _pcmlIQdG;
+        "pkg-1.20.1-1.0.7" = _AOjroOMT;
+        "pkg-1.21.1-1.0.7" = _WB10ysC1;
+        "default" = _WB10ysC1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "luncheon-meat-s-delight";

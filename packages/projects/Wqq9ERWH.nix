@@ -376,6 +376,51 @@ let
             "file" = "MinigamesMod-1.3.2+mc-26.3.jar";
             "hash" = "sha512-8KSy2kvgJbXsCAk90wN1d0SnvGrLLnnkzpK0noNfYRhlMwjPde5eUpL0peOoY950iuFawWBAR8CSu/Ud/ouvxA==";
         };
+        _oHVa5tAU = {
+            "id" = "oHVa5tAU";
+            "file" = "MinigamesMod-1.3.3+mc-1.21.jar";
+            "hash" = "sha512-1El/y188w+7St4croazyxrpQmx3NKcOVDLI4RiqgRpGVFyxpED2ZVXXSC0zo+D8NJzLTl6Yj/2RQH/e5dfuwHg==";
+        };
+        _hCCLg2c7 = {
+            "id" = "hCCLg2c7";
+            "file" = "MinigamesMod-1.3.3+mc-1.21.2.jar";
+            "hash" = "sha512-+t4FZjbSg/496voPv9BbYk6jTng37DyG+NDiASlGnFaR+zgiWCHxVEc56YfS0GAwFupz/6Fvk7iLDzsYc46fuw==";
+        };
+        _EC52seuw = {
+            "id" = "EC52seuw";
+            "file" = "MinigamesMod-1.3.3+mc-1.21.5.jar";
+            "hash" = "sha512-bEeg5LRV68h1Y0HrijXnTJ04eyy8qkWdqcgQRSTzCDDO2TriP6Jqg+WVHD7OirlmRZErGLsHb95kXDOLBBdbRg==";
+        };
+        _uPnV1Cbl = {
+            "id" = "uPnV1Cbl";
+            "file" = "MinigamesMod-1.3.3+mc-1.21.6.jar";
+            "hash" = "sha512-Bx/KlUcbbF0v0XRydeXDKTRL481qKW82VxZcz4mU2mmigBfGMViBw4LPRU07EFPhCYf5qOjVbhTAQJKm0j60Cg==";
+        };
+        _vKFmMzHr = {
+            "id" = "vKFmMzHr";
+            "file" = "MinigamesMod-1.3.3+mc-1.21.9.jar";
+            "hash" = "sha512-WgkZU8hk1reGfSgWbjDjctGQQWQmMew0kIAEeG/f87XBwkyElh+Dr+xgp1BOfUor9Ymm6+/4/PUJZmrRaWh9/w==";
+        };
+        _CzLWxIv9 = {
+            "id" = "CzLWxIv9";
+            "file" = "MinigamesMod-1.3.3+mc-1.21.11.jar";
+            "hash" = "sha512-ru9gYtSX8yu3V7RB0YS0NAQAC2fDe2fhxdoTSPSCwkuBK9SZ1PLvihSjVUXsUz9ZoR3c+Lctff9YkBZNJV1npg==";
+        };
+        _4VGoBx0N = {
+            "id" = "4VGoBx0N";
+            "file" = "MinigamesMod-1.3.3+mc-26.1.jar";
+            "hash" = "sha512-q88p5OshgCSHKFuCCi8i6+dzlInTC4gS65ATCRNqX+0kaAk37LlTRWXfTAIssYZ1GABKccrxEvICaCnGASXZmw==";
+        };
+        _R3VmOQ3r = {
+            "id" = "R3VmOQ3r";
+            "file" = "MinigamesMod-1.3.3+mc-26.2.jar";
+            "hash" = "sha512-BzZLZhTlu614EQ/l9JhpyBX1HJeVtexZiEHD7w25FqG8ZFvS6940oni1kYDtLKqqygLbTrzHttLuPUbusShQBA==";
+        };
+        _Zn5P7wUJ = {
+            "id" = "Zn5P7wUJ";
+            "file" = "MinigamesMod-1.3.3+mc-26.3.jar";
+            "hash" = "sha512-qOozUVKa0wmiZOr9ujQBFzbT1cPu1p9YJR7U4kyzMszRNEFJTOBdQHThuTDVty4TkMBIpgvbpPRVS+1LJzoIoA==";
+        };
     in {
         "2xtZCqNC" = _2xtZCqNC;
         "kSVwHLzw" = _kSVwHLzw;
@@ -452,23 +497,32 @@ let
         "OfYl8uu9" = _OfYl8uu9;
         "JQMbA9QK" = _JQMbA9QK;
         "KmyfVpyt" = _KmyfVpyt;
-        "fabric-1.21" = _mFgdsN0P;
-        "fabric-1.21.1" = _mFgdsN0P;
-        "fabric-1.21.2" = _HUScnA1G;
-        "fabric-1.21.3" = _HUScnA1G;
-        "fabric-1.21.4" = _HUScnA1G;
-        "fabric-1.21.5" = _42XQTikG;
-        "fabric-1.21.6" = _C7buiQ73;
-        "fabric-1.21.7" = _C7buiQ73;
-        "fabric-1.21.8" = _C7buiQ73;
-        "fabric-1.21.9" = _yRnLA7wS;
-        "fabric-1.21.10" = _yRnLA7wS;
-        "fabric-1.21.11" = _l7EZtfju;
-        "fabric-26.1" = _pfedzoXH;
-        "fabric-26.1.1" = _pfedzoXH;
-        "fabric-26.1.2" = _pfedzoXH;
-        "fabric-26.2" = _OfYl8uu9;
-        "fabric-26.3" = _KmyfVpyt;
+        "oHVa5tAU" = _oHVa5tAU;
+        "hCCLg2c7" = _hCCLg2c7;
+        "EC52seuw" = _EC52seuw;
+        "uPnV1Cbl" = _uPnV1Cbl;
+        "vKFmMzHr" = _vKFmMzHr;
+        "CzLWxIv9" = _CzLWxIv9;
+        "4VGoBx0N" = _4VGoBx0N;
+        "R3VmOQ3r" = _R3VmOQ3r;
+        "Zn5P7wUJ" = _Zn5P7wUJ;
+        "fabric-1.21" = _oHVa5tAU;
+        "fabric-1.21.1" = _oHVa5tAU;
+        "fabric-1.21.2" = _hCCLg2c7;
+        "fabric-1.21.3" = _hCCLg2c7;
+        "fabric-1.21.4" = _hCCLg2c7;
+        "fabric-1.21.5" = _EC52seuw;
+        "fabric-1.21.6" = _uPnV1Cbl;
+        "fabric-1.21.7" = _uPnV1Cbl;
+        "fabric-1.21.8" = _uPnV1Cbl;
+        "fabric-1.21.9" = _vKFmMzHr;
+        "fabric-1.21.10" = _vKFmMzHr;
+        "fabric-1.21.11" = _CzLWxIv9;
+        "fabric-26.1" = _4VGoBx0N;
+        "fabric-26.1.1" = _4VGoBx0N;
+        "fabric-26.1.2" = _4VGoBx0N;
+        "fabric-26.2" = _R3VmOQ3r;
+        "fabric-26.3" = _Zn5P7wUJ;
         "pkg-1.0.0+mc-1.21" = _2xtZCqNC;
         "pkg-1.0.0+mc-1.21.2" = _kSVwHLzw;
         "pkg-1.0.0+mc-1.21.5" = _G1q8Coa6;
@@ -543,7 +597,16 @@ let
         "pkg-1.3.1+mc-26.2" = _OfYl8uu9;
         "pkg-1.3.1+mc-26.3" = _JQMbA9QK;
         "pkg-1.3.2+mc-26.3" = _KmyfVpyt;
-        "default" = _KmyfVpyt;
+        "pkg-1.3.3+mc-1.21" = _oHVa5tAU;
+        "pkg-1.3.3+mc-1.21.2" = _hCCLg2c7;
+        "pkg-1.3.3+mc-1.21.5" = _EC52seuw;
+        "pkg-1.3.3+mc-1.21.6" = _uPnV1Cbl;
+        "pkg-1.3.3+mc-1.21.9" = _vKFmMzHr;
+        "pkg-1.3.3+mc-1.21.11" = _CzLWxIv9;
+        "pkg-1.3.3+mc-26.1" = _4VGoBx0N;
+        "pkg-1.3.3+mc-26.2" = _R3VmOQ3r;
+        "pkg-1.3.3+mc-26.3" = _Zn5P7wUJ;
+        "default" = _Zn5P7wUJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minigamesmod";

@@ -291,6 +291,11 @@ let
             "file" = "puyu-forge-1.4.1.jar";
             "hash" = "sha512-1n4i5KZv8LJFk2i5en6jmXGzWE0jlv9rBVxnRF6lLZe6oGGso8DzSY4UlboFX1t7VX9gENfXbyLj710TgW1RsQ==";
         };
+        _G6rq6x9U = {
+            "id" = "G6rq6x9U";
+            "file" = "puyu-neoforge-1.4.1.jar";
+            "hash" = "sha512-oX7vKdyACLlBNjV5OVJN0uL6eO176QoRYNbCr+O7o1NdXF7y11N4GRZsTcNq20yRzRjBj1jLEJ3AL4pXcpTDeQ==";
+        };
     in {
         "HUoEEhFc" = _HUoEEhFc;
         "wsPXxazy" = _wsPXxazy;
@@ -350,6 +355,7 @@ let
         "xOSxb9Id" = _xOSxb9Id;
         "l34gjiWj" = _l34gjiWj;
         "mogthkIA" = _mogthkIA;
+        "G6rq6x9U" = _G6rq6x9U;
         "forge-1.20.1" = _mogthkIA;
         "forge-1.20.2" = _HUnXcXbO;
         "forge-1.20.3" = _HUnXcXbO;
@@ -368,6 +374,7 @@ let
         "neoforge-1.20.4" = _HUnXcXbO;
         "neoforge-1.20.5" = _HUnXcXbO;
         "neoforge-1.20.6" = _HUnXcXbO;
+        "neoforge-1.21.1" = _G6rq6x9U;
         "pkg-1.0.4-template-1.20.1" = _HUoEEhFc;
         "pkg-1.0.5-template-1.20.1" = _wsPXxazy;
         "pkg-1.0.6-puyu-1.20.1" = _WtwoHkqK;
@@ -394,7 +401,8 @@ let
         "pkg-1.4.0-puyu-1.20.1" = _5ftfgMw1;
         "pkg-1.4.0.b-puyu-1.20.1" = _xOSxb9Id;
         "pkg-1.4.1-puyu-1.20.1" = _mogthkIA;
-        "default" = _mogthkIA;
+        "pkg-1.4.1-puyu-1.21.1" = _G6rq6x9U;
+        "default" = _G6rq6x9U;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "puyu";

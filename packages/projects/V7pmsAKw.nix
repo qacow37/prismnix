@@ -231,6 +231,11 @@ let
             "file" = "LittleFrames_NEOFORGE_v1.4.8_mc1.21.1.jar";
             "hash" = "sha512-bfNuhiBVI9jL0/qhbOYpd1Bn5jrKE/SeSn1stQ9LzkDt5emLM+fEF+W3OGLlpxsZLwSxt5JbrjSBWaD+cJKbEQ==";
         };
+        _Av0T0Njr = {
+            "id" = "Av0T0Njr";
+            "file" = "LittleFrames_NEOFORGE_v1.5.0_mc1.21.1.jar";
+            "hash" = "sha512-LlBRdDvoY9c7WcE+bnwZJfVpwgwnwM/2ywIHDZty96JHHUlQdPIDgX7S3cLMvnJ0YhWXQfnhe/Q6IJ372Elgnw==";
+        };
     in {
         "s1CM9Dt2" = _s1CM9Dt2;
         "KbqwsEgg" = _KbqwsEgg;
@@ -278,6 +283,7 @@ let
         "iR6cfWCv" = _iR6cfWCv;
         "Un8C1jJN" = _Un8C1jJN;
         "I8ZQS6iJ" = _I8ZQS6iJ;
+        "Av0T0Njr" = _Av0T0Njr;
         "forge-1.19.2" = _lrCWfNqn;
         "forge-1.19.3" = _LM0nwSOb;
         "forge-1.19.4" = _kfvL6OCJ;
@@ -288,7 +294,7 @@ let
         "neoforge-1.20.1" = _OWv4KS3N;
         "neoforge-1.19.2" = _lrCWfNqn;
         "neoforge-1.21" = _oad8wToQ;
-        "neoforge-1.21.1" = _I8ZQS6iJ;
+        "neoforge-1.21.1" = _Av0T0Njr;
         "pkg-1.1.9" = _KbqwsEgg;
         "pkg-1.1.10" = _oiEkqsue;
         "pkg-1.1.11" = _nuaScjxq;
@@ -322,7 +328,8 @@ let
         "pkg-1.4.6" = _iR6cfWCv;
         "pkg-1.4.7" = _Un8C1jJN;
         "pkg-1.4.8" = _I8ZQS6iJ;
-        "default" = _I8ZQS6iJ;
+        "pkg-1.5.0" = _Av0T0Njr;
+        "default" = _Av0T0Njr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "littlepictureframes";

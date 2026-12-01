@@ -1026,6 +1026,21 @@ let
             "file" = "insanesurvivaloverhaul-5.16.8.0.jar";
             "hash" = "sha512-QU0aIThfhYsa+0CUbOBHwrjIWlQho16tz4K+lpn3K3qFBtOq9QylOgMLiY5OdaRItjt8bicLdDRDwoxZrjidZg==";
         };
+        _GQlMSiey = {
+            "id" = "GQlMSiey";
+            "file" = "insanesurvivaloverhaul-5.16.9.0.jar";
+            "hash" = "sha512-CjMCuA7UGm0/OyPPpVMD7rOxFLjtCeVtosr27HmhR1nFvLYcq+2i+vYRpqnnvkN58Ig9d2bglIGpt08gjYaBnA==";
+        };
+        _RXyFiIFE = {
+            "id" = "RXyFiIFE";
+            "file" = "insanesurvivaloverhaul-5.16.9.1.jar";
+            "hash" = "sha512-107MqkjhhtBw9zM5FuXhGfnADMx+E+KW34rvg9AJPOGadENtGrLHzJmUCMvdssUy9QN9h/1Tzuaaxt2QcKpoeg==";
+        };
+        _rRtO9CQo = {
+            "id" = "rRtO9CQo";
+            "file" = "insanesurvivaloverhaul-5.16.10.0.jar";
+            "hash" = "sha512-U2s6MeM28pqrzp4TelwDJAuxwCM/35cU+BV2kejZALuzufmi5/rosMvQ0A7X59utHyfnHOImR5l8q0rO/jr0SA==";
+        };
     in {
         "SzffhwC1" = _SzffhwC1;
         "pfzWiFvb" = _pfzWiFvb;
@@ -1232,13 +1247,16 @@ let
         "1m0aNXbg" = _1m0aNXbg;
         "lFn5iwUH" = _lFn5iwUH;
         "Kg1durd2" = _Kg1durd2;
+        "GQlMSiey" = _GQlMSiey;
+        "RXyFiIFE" = _RXyFiIFE;
+        "rRtO9CQo" = _rRtO9CQo;
         "forge-1.18.2" = _SzffhwC1;
         "forge-1.19.4" = _pfzWiFvb;
         "forge-1.20.1" = _VbQyyeJv;
         "forge-1.19.2" = _kpc80kKK;
         "forge-1.12.2" = _MCHmu8jt;
         "neoforge-1.20.1" = _WelTMcOS;
-        "neoforge-1.21.1" = _Kg1durd2;
+        "neoforge-1.21.1" = _rRtO9CQo;
         "pkg-2.12.12" = _SzffhwC1;
         "pkg-2.15.0" = _pfzWiFvb;
         "pkg-3.7.1" = _PPvtsUVs;
@@ -1438,7 +1456,10 @@ let
         "pkg-5.16.6.0-beta" = _1m0aNXbg;
         "pkg-5.16.7.0-beta" = _lFn5iwUH;
         "pkg-5.16.8.0" = _Kg1durd2;
-        "default" = _Kg1durd2;
+        "pkg-5.16.9.0" = _GQlMSiey;
+        "pkg-5.16.9.1" = _RXyFiIFE;
+        "pkg-5.16.10.0" = _rRtO9CQo;
+        "default" = _rRtO9CQo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iguanatweaks-reborn";

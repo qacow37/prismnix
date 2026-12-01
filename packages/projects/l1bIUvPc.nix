@@ -71,6 +71,11 @@ let
             "file" = "tacz_morelevel-1.4.4.jar";
             "hash" = "sha512-hLkUwDQqG/zqoMZcGYopEj19mL7i6lB2D+4g6EhDmvEuuU9q3/xnSxGpG1ipC0FOD7krbWhyPjUbgLyGc+xOGw==";
         };
+        _rAU0RIAz = {
+            "id" = "rAU0RIAz";
+            "file" = "[Tacz1.2.0]tacz_morelevel-1.4.9.jar";
+            "hash" = "sha512-Ab6ZrgVTBhEef/wJuqeHaCgxqpiKEGL+7LAjY7oB+WN7XXnpuMcR5yPbW4H1gB3GrzKfQOYbk4c6U4jbQw4C4g==";
+        };
     in {
         "XfRGg0qk" = _XfRGg0qk;
         "6MlLeWEs" = _6MlLeWEs;
@@ -86,7 +91,8 @@ let
         "haHZWcTZ" = _haHZWcTZ;
         "mqydKDDv" = _mqydKDDv;
         "YfrEre75" = _YfrEre75;
-        "forge-1.20.1" = _YfrEre75;
+        "rAU0RIAz" = _rAU0RIAz;
+        "forge-1.20.1" = _rAU0RIAz;
         "pkg-1.0.0" = _XfRGg0qk;
         "pkg-1.1.0" = _6MlLeWEs;
         "pkg-1.2.2" = _YpXwxwz6;
@@ -101,7 +107,8 @@ let
         "pkg-1.4.2" = _haHZWcTZ;
         "pkg-1.4.3pre" = _mqydKDDv;
         "pkg-1.4.4" = _YfrEre75;
-        "default" = _YfrEre75;
+        "pkg-1.4.9beta" = _rAU0RIAz;
+        "default" = _rAU0RIAz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz_more_level";

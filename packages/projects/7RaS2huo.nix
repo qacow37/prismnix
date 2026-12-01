@@ -61,6 +61,11 @@ let
             "file" = "HeadDrop-Free-26.5.jar";
             "hash" = "sha512-5/O4FwRXvdXXR4j9ZnJFzflO310URBn0+gi1xW45hRvu53AO3+o6Fn5z3ZyHpfOcSqIsisHZ/rOgYCtT/nzFbA==";
         };
+        _Zxhz51pW = {
+            "id" = "Zxhz51pW";
+            "file" = "HeadDrop-Free-26.6.jar";
+            "hash" = "sha512-I5IpOUtaGLd51HwhwEGn0XV3DzvhM7wt5zzoIE6T5nTD2pXhY58mCbNw/Id9VQs66qrH75CDfh6dyW5/tiR+WQ==";
+        };
     in {
         "o7yqFKuY" = _o7yqFKuY;
         "zZyLgWHR" = _zZyLgWHR;
@@ -74,6 +79,7 @@ let
         "Hcce48zs" = _Hcce48zs;
         "LzyZHV6u" = _LzyZHV6u;
         "t69Mj9qg" = _t69Mj9qg;
+        "Zxhz51pW" = _Zxhz51pW;
         "folia-1.21" = _t69Mj9qg;
         "folia-1.21.1" = _t69Mj9qg;
         "folia-1.21.2" = _t69Mj9qg;
@@ -88,9 +94,9 @@ let
         "folia-1.21.9" = _t69Mj9qg;
         "folia-1.21.10" = _t69Mj9qg;
         "folia-1.21.11" = _t69Mj9qg;
-        "folia-1.13" = _LzyZHV6u;
-        "folia-1.13.1" = _LzyZHV6u;
-        "folia-1.13.2" = _LzyZHV6u;
+        "folia-1.13" = _Zxhz51pW;
+        "folia-1.13.1" = _Zxhz51pW;
+        "folia-1.13.2" = _Zxhz51pW;
         "folia-26.1" = _t69Mj9qg;
         "folia-26.1.1" = _t69Mj9qg;
         "folia-26.1.2" = _t69Mj9qg;
@@ -138,9 +144,9 @@ let
         "paper-1.21.9" = _t69Mj9qg;
         "paper-1.21.10" = _t69Mj9qg;
         "paper-1.21.11" = _t69Mj9qg;
-        "paper-1.13" = _LzyZHV6u;
-        "paper-1.13.1" = _LzyZHV6u;
-        "paper-1.13.2" = _LzyZHV6u;
+        "paper-1.13" = _Zxhz51pW;
+        "paper-1.13.1" = _Zxhz51pW;
+        "paper-1.13.2" = _Zxhz51pW;
         "paper-26.1" = _t69Mj9qg;
         "paper-26.1.1" = _t69Mj9qg;
         "paper-26.1.2" = _t69Mj9qg;
@@ -188,9 +194,9 @@ let
         "purpur-1.21.9" = _t69Mj9qg;
         "purpur-1.21.10" = _t69Mj9qg;
         "purpur-1.21.11" = _t69Mj9qg;
-        "purpur-1.13" = _Hcce48zs;
-        "purpur-1.13.1" = _Hcce48zs;
-        "purpur-1.13.2" = _Hcce48zs;
+        "purpur-1.13" = _Zxhz51pW;
+        "purpur-1.13.1" = _Zxhz51pW;
+        "purpur-1.13.2" = _Zxhz51pW;
         "purpur-26.1" = _t69Mj9qg;
         "purpur-26.1.1" = _t69Mj9qg;
         "purpur-26.1.2" = _t69Mj9qg;
@@ -298,7 +304,8 @@ let
         "pkg-26.3" = _Hcce48zs;
         "pkg-26.4" = _LzyZHV6u;
         "pkg-26.5" = _t69Mj9qg;
-        "default" = _t69Mj9qg;
+        "pkg-26.6" = _Zxhz51pW;
+        "default" = _Zxhz51pW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "headdrop";

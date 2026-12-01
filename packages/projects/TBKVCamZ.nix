@@ -81,6 +81,11 @@ let
             "file" = "MCCinema-2.5.2-all.jar";
             "hash" = "sha512-brb5OqMgjLaXoy8R4+PnbiKKT7j12yc4rxv1Lk2uhdtehIOXhyG4nL56KzZHGE0M1XCagTiFxPyGntR6HiAw8w==";
         };
+        _ZYA6yK4B = {
+            "id" = "ZYA6yK4B";
+            "file" = "MCCinema-2.5.3-all.jar";
+            "hash" = "sha512-M4g4towqzk1oafHt3zQdi2gqVgK1k1qh0NKFS4mkkCWF4RHq9NxfQqQ0H068K3kGMIwbFKmFDVjBpBkBcybxgg==";
+        };
     in {
         "BUHtUZyk" = _BUHtUZyk;
         "EX44DrO0" = _EX44DrO0;
@@ -98,6 +103,7 @@ let
         "LwKMNlIp" = _LwKMNlIp;
         "YRx0qzG8" = _YRx0qzG8;
         "VTwKJd9W" = _VTwKJd9W;
+        "ZYA6yK4B" = _ZYA6yK4B;
         "paper-1.21" = _LwdPxhG2;
         "paper-1.21.1" = _LwdPxhG2;
         "paper-1.21.2" = _LwdPxhG2;
@@ -113,8 +119,8 @@ let
         "paper-26.1" = _ZcoAi4WT;
         "paper-26.1.1" = _ZcoAi4WT;
         "paper-26.1.2" = _ZcoAi4WT;
-        "paper-26.2" = _VTwKJd9W;
-        "paper-26.3" = _VTwKJd9W;
+        "paper-26.2" = _ZYA6yK4B;
+        "paper-26.3" = _ZYA6yK4B;
         "pkg-2.0.0" = _BUHtUZyk;
         "pkg-2.0.1" = _EX44DrO0;
         "pkg-2.1.0" = _rXIpPLQT;
@@ -131,7 +137,8 @@ let
         "pkg-2.5.0" = _LwKMNlIp;
         "pkg-2.5.1" = _YRx0qzG8;
         "pkg-2.5.2" = _VTwKJd9W;
-        "default" = _VTwKJd9W;
+        "pkg-2.5.3" = _ZYA6yK4B;
+        "default" = _ZYA6yK4B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mccinema";

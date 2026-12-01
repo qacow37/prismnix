@@ -941,6 +941,11 @@ let
             "file" = "moreculling-neoforge-26.2-1.8.4.jar";
             "hash" = "sha512-ErvofLGyvTJGjaWgpwgPsAELVflCvP6NsURtT0BGtQcz6kNCCooIMFHZwTthNhu7EaW05hej7Nd+LG43BBFuAQ==";
         };
+        _raGdCS1A = {
+            "id" = "raGdCS1A";
+            "file" = "moreculling-fabric-26.2-1.8.4.jar";
+            "hash" = "sha512-pJaQg312qOXOcV5y8BH2QoUDVToVHNX6qVHsNWO7pfrSG0RcE058+WWxJwfKk2Q5yPdgEXZMZ728TAnGbmwG0Q==";
+        };
     in {
         "bey0UTtY" = _bey0UTtY;
         "kyoVWOaa" = _kyoVWOaa;
@@ -1130,6 +1135,7 @@ let
         "617OTfDa" = _617OTfDa;
         "9YFOUmqW" = _9YFOUmqW;
         "5puoYTHK" = _5puoYTHK;
+        "raGdCS1A" = _raGdCS1A;
         "fabric-1.18" = _kyoVWOaa;
         "fabric-1.18.1" = _kyoVWOaa;
         "fabric-1.18.2" = _d2OS47y6;
@@ -1192,7 +1198,7 @@ let
         "fabric-26.1" = _hS47fcKO;
         "fabric-26.1.1" = _hS47fcKO;
         "fabric-26.1.2" = _hS47fcKO;
-        "fabric-26.2" = _9YFOUmqW;
+        "fabric-26.2" = _raGdCS1A;
         "fabric-26.3" = _loquqFkT;
         "quilt-1.19" = _dMVy7Ytv;
         "quilt-1.18.2" = _d2OS47y6;
@@ -1222,7 +1228,7 @@ let
         "quilt-26.1" = _hS47fcKO;
         "quilt-26.1.1" = _hS47fcKO;
         "quilt-26.1.2" = _hS47fcKO;
-        "quilt-26.2" = _9YFOUmqW;
+        "quilt-26.2" = _raGdCS1A;
         "quilt-26.3" = _loquqFkT;
         "neoforge-1.21.1" = _ucyxnpWe;
         "neoforge-1.21" = _ucyxnpWe;
@@ -1366,8 +1372,8 @@ let
         "pkg-1.8.2" = _Qc7V2eKG;
         "pkg-1.9.2" = _loquqFkT;
         "pkg-1.8.3" = _9YFOUmqW;
-        "pkg-1.8.4" = _5puoYTHK;
-        "default" = _5puoYTHK;
+        "pkg-1.8.4" = _raGdCS1A;
+        "default" = _raGdCS1A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moreculling";

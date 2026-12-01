@@ -246,6 +246,21 @@ let
             "file" = "bazaarutils-0.6.2-beta.4+mc26.1.2.jar";
             "hash" = "sha512-JQIw2zcECMedcfIVBCeT4exNk0p2TfzLWgLydY5PlPj0jDNVy5csQfNz8IIACWnvmL3KdEIm1ZRHX1IfPH8vqA==";
         };
+        _7GSbZq90 = {
+            "id" = "7GSbZq90";
+            "file" = "bazaarutils-0.6.2-beta.5+mc26.2.jar";
+            "hash" = "sha512-5elFlfpsW7EnCmTnz5IR41n9xXK6DnKM9bn/HhhxM3f2CnxINdp/3KyqfvbcixY8HOOXt7uJmk5fAtFPZ7pILw==";
+        };
+        _zFT8Edfg = {
+            "id" = "zFT8Edfg";
+            "file" = "bazaarutils-0.6.2-beta.5+mc26.1.2.jar";
+            "hash" = "sha512-vV2cBwyR65A8hAexxleKAZH4Y5JlMi8OTH0b7ciNhICKLPF/Qwse5M8eTo62f9S7zUXUs/ZoDwvS9xR4tsNqlg==";
+        };
+        _IXV0vB17 = {
+            "id" = "IXV0vB17";
+            "file" = "bazaarutils-0.6.2-beta.5+mc26.3.jar";
+            "hash" = "sha512-VlibPxVX27Po1o/x+UE7MdKwQhvK8B1WnbzZXDD9wGGfhR+Q5hsYoiztXVG5xYKs0MZ+/Lu4quD2Z+pIq/5w5Q==";
+        };
     in {
         "S21wk70v" = _S21wk70v;
         "rCfCRGG6" = _rCfCRGG6;
@@ -296,6 +311,9 @@ let
         "H11xhaL3" = _H11xhaL3;
         "LwxxXJfK" = _LwxxXJfK;
         "Mc0Norpy" = _Mc0Norpy;
+        "7GSbZq90" = _7GSbZq90;
+        "zFT8Edfg" = _zFT8Edfg;
+        "IXV0vB17" = _IXV0vB17;
         "fabric-1.21.4" = _GKnWzgAf;
         "fabric-1.21.5" = _wyK1xngk;
         "fabric-1.21.6" = _S5YMVNMD;
@@ -303,8 +321,9 @@ let
         "fabric-1.21.8" = _S4C0m7aU;
         "fabric-1.21.10" = _H11xhaL3;
         "fabric-1.21.11" = _SFCB6Okz;
-        "fabric-26.2" = _LwxxXJfK;
-        "fabric-26.1.2" = _Mc0Norpy;
+        "fabric-26.2" = _7GSbZq90;
+        "fabric-26.1.2" = _zFT8Edfg;
+        "fabric-26.3" = _IXV0vB17;
         "pkg-0.0.0-beta+mc1.21.4" = _S21wk70v;
         "pkg-0.0.1-beta+mc1.21.4" = _rCfCRGG6;
         "pkg-0.0.2-beta+mc1.21.4" = _v90rHywt;
@@ -354,7 +373,10 @@ let
         "pkg-0.6.2-beta.4+mc1.21.10" = _H11xhaL3;
         "pkg-0.6.2-beta.4+mc26.2" = _LwxxXJfK;
         "pkg-0.6.2-beta.4+mc26.1.2" = _Mc0Norpy;
-        "default" = _Mc0Norpy;
+        "pkg-0.6.2-beta.5+mc26.2" = _7GSbZq90;
+        "pkg-0.6.2-beta.5+mc26.1.2" = _zFT8Edfg;
+        "pkg-0.6.2-beta.5+mc26.3" = _IXV0vB17;
+        "default" = _IXV0vB17;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bazaar-utils";

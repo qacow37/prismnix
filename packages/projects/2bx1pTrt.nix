@@ -146,6 +146,11 @@ let
             "file" = "beyondvanilla-1.2.7.jar";
             "hash" = "sha512-hv8iUS3I38p4GjOe98MVxiDfj9A0CuW0Tymqy4nJl3PTG2FaA39Wdmp1cOkUbTaEqqV+TnCP/lmzvk/32CkgPQ==";
         };
+        _swojeavQ = {
+            "id" = "swojeavQ";
+            "file" = "beyondvanilla-1.2.8.jar";
+            "hash" = "sha512-uxZrSvNMociLyXmnfgMV0YbErLJ9bvKZm1Sn1e7CYbyAO1qImtifHXhzhhyfT+r6v14BT5F76tPqz6XQVCFeNA==";
+        };
     in {
         "JNlSKL6S" = _JNlSKL6S;
         "GDTg4b64" = _GDTg4b64;
@@ -176,9 +181,10 @@ let
         "dBI72U9G" = _dBI72U9G;
         "KaUF00MZ" = _KaUF00MZ;
         "gklBNN7r" = _gklBNN7r;
+        "swojeavQ" = _swojeavQ;
         "fabric-1.21.11" = _ZmBR1rxC;
         "fabric-26.1.2" = _oVidfp0V;
-        "fabric-26.2" = _gklBNN7r;
+        "fabric-26.2" = _swojeavQ;
         "pkg-A-1.0.0" = _JNlSKL6S;
         "pkg-A-1.0.1" = _GDTg4b64;
         "pkg-A-1.0.2" = _DNlfSoHF;
@@ -208,7 +214,8 @@ let
         "pkg-PRE2.1_1.2.7" = _dBI72U9G;
         "pkg-PRE2.2_1.2.7" = _KaUF00MZ;
         "pkg-1.2.7" = _gklBNN7r;
-        "default" = _gklBNN7r;
+        "pkg-1.2.8" = _swojeavQ;
+        "default" = _swojeavQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "beyond_vanilla";

@@ -5771,6 +5771,56 @@ let
             "file" = "sophisticatedstorage-1.20.1-1.5.23.2248.jar";
             "hash" = "sha512-uJ40DEDyHVV38MxHG9ROyUHKZZOP/IOWTV4/vScF+P/e+r/GJKFxaey7IWnedrclH2Qyd00wnbh7FDYtqW3z/w==";
         };
+        _dvigLUsh = {
+            "id" = "dvigLUsh";
+            "file" = "sophisticatedstorage-26.3-1.5.136.2249.jar";
+            "hash" = "sha512-3kxUEg98UAYH23mwpDcySn79sfWZDaQcg+DV0TMcDBBivCXdTjgr/fDNfnfL+cLimCvcYctwXF3cLVbphEwOeA==";
+        };
+        _O8bknr8y = {
+            "id" = "O8bknr8y";
+            "file" = "sophisticatedstorage-26.2-1.5.135.2250.jar";
+            "hash" = "sha512-KeAImInW3Xzp5SZMI3ZMJR34k6E3VOdxrgsQoAVUuafAmPu1dxkjQilaVApdSY0jh9UeFv93fmkZWrIhRi26Ig==";
+        };
+        _AM4MTyxk = {
+            "id" = "AM4MTyxk";
+            "file" = "sophisticatedstorage-26.1.2-1.5.135.2251.jar";
+            "hash" = "sha512-Up6WLIoyUq6ytlKnvojg0PaP3bqZzEAEGcxinCNAGSauufUZsDYxaUAjY5s7X/R+PZAaek/bPrpAi4wNso78BA==";
+        };
+        _dVzCIvxQ = {
+            "id" = "dVzCIvxQ";
+            "file" = "sophisticatedstorage-1.20.1-1.5.24.2252.jar";
+            "hash" = "sha512-0jH2IuPeR7lH4VVVwcEnfGlzqNiZfoOpv8a7nuv/coM089HqQOiKkZFdfN33/lpbUbl1865xyqA/lgnbY32XEw==";
+        };
+        _UgwmsXAf = {
+            "id" = "UgwmsXAf";
+            "file" = "sophisticatedstorage-1.21.1-1.6.23.2253.jar";
+            "hash" = "sha512-iEM4Jp1k4X9j7zc2M/oQCQiuhiWLpeSz9v+Ye+pQ+t3iQUqnyjtYXXi7CMkOPxGxNxdDIuJRMzrRJ6ZY7zO3fg==";
+        };
+        _rqxjQ7Xa = {
+            "id" = "rqxjQ7Xa";
+            "file" = "sophisticatedstorage-26.2-1.5.136.2258.jar";
+            "hash" = "sha512-vHjGQcJ1V3YxIqj7+Iz/OXryHs7bhHVPbQyUC3y/T7mTBi92FGDWaSkSIH9qb82ydwymd60iHrcf9BndpHGv8A==";
+        };
+        _gWgzCKqJ = {
+            "id" = "gWgzCKqJ";
+            "file" = "sophisticatedstorage-26.1.2-1.5.136.2255.jar";
+            "hash" = "sha512-JptHgUtdhdPOiz6YcXN9u3Ipt/XQX0bRxubl3F2KUSmQ4RLIwzaA0P8eLJ9Gd43liRv74S3FuNoMlIUVbdoeUA==";
+        };
+        _pvCYPOBR = {
+            "id" = "pvCYPOBR";
+            "file" = "sophisticatedstorage-26.3-1.5.137.2257.jar";
+            "hash" = "sha512-jxu+SxuWxQJhKdDm7YKIVKKiLhm/XZasK20c7qNyszn6NK1elOxidXnuLMym41122VoNkgsTNvfh7P6eoldYQg==";
+        };
+        _iEMYkZ1b = {
+            "id" = "iEMYkZ1b";
+            "file" = "sophisticatedstorage-1.20.1-1.5.25.2254.jar";
+            "hash" = "sha512-E0WmRbLHui/jGMPsxV6HvO4obxZ2Kz6gP7VHHBXn4GXj2qq5PXbqYzto3OkSWg7fUUmQNYPW0oHc6Z6xc9FD5w==";
+        };
+        _Nvhhh8x5 = {
+            "id" = "Nvhhh8x5";
+            "file" = "sophisticatedstorage-1.21.1-1.6.24.2256.jar";
+            "hash" = "sha512-HK9o9zf0ctWnhPhFf11N9x9VIyL11l7YwriX3cx3ylFojyQ2wpb55s5lg2rrar2rEhmdAlZgaJ6aHErbMYVWdg==";
+        };
     in {
         "DPn8eRTh" = _DPn8eRTh;
         "RXe8DxOX" = _RXe8DxOX;
@@ -6926,9 +6976,19 @@ let
         "CJtW97v4" = _CJtW97v4;
         "LpU1yDLJ" = _LpU1yDLJ;
         "HkN8yBHE" = _HkN8yBHE;
+        "dvigLUsh" = _dvigLUsh;
+        "O8bknr8y" = _O8bknr8y;
+        "AM4MTyxk" = _AM4MTyxk;
+        "dVzCIvxQ" = _dVzCIvxQ;
+        "UgwmsXAf" = _UgwmsXAf;
+        "rqxjQ7Xa" = _rqxjQ7Xa;
+        "gWgzCKqJ" = _gWgzCKqJ;
+        "pvCYPOBR" = _pvCYPOBR;
+        "iEMYkZ1b" = _iEMYkZ1b;
+        "Nvhhh8x5" = _Nvhhh8x5;
         "neoforge-1.21" = _E1mq466c;
-        "neoforge-1.21.1" = _LpU1yDLJ;
-        "neoforge-1.20.1" = _HkN8yBHE;
+        "neoforge-1.21.1" = _Nvhhh8x5;
+        "neoforge-1.20.1" = _iEMYkZ1b;
         "neoforge-1.21.4" = _L7NhuTP0;
         "neoforge-1.21.5" = _tAgTEfUZ;
         "neoforge-1.21.8" = _sikhnpwK;
@@ -6936,10 +6996,10 @@ let
         "neoforge-1.21.11" = _Y6cTQFva;
         "neoforge-26.1" = _WXpGSu2r;
         "neoforge-26.1.1" = _WXpGSu2r;
-        "neoforge-26.1.2" = _uKuFopxu;
-        "neoforge-26.2" = _TSnq6KyX;
-        "neoforge-26.3" = _CJtW97v4;
-        "forge-1.20.1" = _HkN8yBHE;
+        "neoforge-26.1.2" = _gWgzCKqJ;
+        "neoforge-26.2" = _rqxjQ7Xa;
+        "neoforge-26.3" = _pvCYPOBR;
+        "forge-1.20.1" = _iEMYkZ1b;
         "forge-1.18.2" = _6JKSnOXi;
         "forge-1.19.2" = _CaDoXF6o;
         "pkg-1.21-0.10.35.862" = _DPn8eRTh;
@@ -8095,7 +8155,17 @@ let
         "pkg-26.3-1.5.135.2247" = _CJtW97v4;
         "pkg-1.21.1-1.6.22.2244" = _LpU1yDLJ;
         "pkg-1.20.1-1.5.23.2248" = _HkN8yBHE;
-        "default" = _HkN8yBHE;
+        "pkg-26.3-1.5.136.2249" = _dvigLUsh;
+        "pkg-26.2-1.5.135.2250" = _O8bknr8y;
+        "pkg-26.1.2-1.5.135.2251" = _AM4MTyxk;
+        "pkg-1.20.1-1.5.24.2252" = _dVzCIvxQ;
+        "pkg-1.21.1-1.6.23.2253" = _UgwmsXAf;
+        "pkg-26.2-1.5.136.2258" = _rqxjQ7Xa;
+        "pkg-26.1.2-1.5.136.2255" = _gWgzCKqJ;
+        "pkg-26.3-1.5.137.2257" = _pvCYPOBR;
+        "pkg-1.20.1-1.5.25.2254" = _iEMYkZ1b;
+        "pkg-1.21.1-1.6.24.2256" = _Nvhhh8x5;
+        "default" = _Nvhhh8x5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-storage";

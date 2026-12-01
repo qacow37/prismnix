@@ -51,6 +51,11 @@ let
             "file" = "awerials-pack-editor-mc26.3-1.45.7.jar";
             "hash" = "sha512-nw+da734+M0b/jAkweThJJG8wI40fU20H3AkwSEX9EEDlfby4IWThXESYGEfKBAAOkcmBEv/ugyChTKuRN49vg==";
         };
+        _wnneRfT1 = {
+            "id" = "wnneRfT1";
+            "file" = "awerials-pack-editor-mc26.3-1.45.7.jar";
+            "hash" = "sha512-nw+da734+M0b/jAkweThJJG8wI40fU20H3AkwSEX9EEDlfby4IWThXESYGEfKBAAOkcmBEv/ugyChTKuRN49vg==";
+        };
     in {
         "BAmH3Foa" = _BAmH3Foa;
         "WSCXDQ0Z" = _WSCXDQ0Z;
@@ -62,6 +67,7 @@ let
         "gi6Jio8F" = _gi6Jio8F;
         "pBUaNGfy" = _pBUaNGfy;
         "IIJDZUnl" = _IIJDZUnl;
+        "wnneRfT1" = _wnneRfT1;
         "fabric-1.21" = _BAmH3Foa;
         "fabric-1.21.1" = _BAmH3Foa;
         "fabric-1.21.2" = _WSCXDQ0Z;
@@ -75,10 +81,10 @@ let
         "fabric-1.21.9" = _UYJP4qrb;
         "fabric-1.21.11" = _QU48qGhV;
         "fabric-26.2" = _gi6Jio8F;
-        "fabric-26.3" = _IIJDZUnl;
+        "fabric-26.3" = _wnneRfT1;
         "pkg-1.45.0" = _pBUaNGfy;
-        "pkg-1.45.7" = _IIJDZUnl;
-        "default" = _IIJDZUnl;
+        "pkg-1.45.7" = _wnneRfT1;
+        "default" = _wnneRfT1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ape";

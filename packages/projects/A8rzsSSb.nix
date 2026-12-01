@@ -1261,6 +1261,16 @@ let
             "file" = "Mini-boss Boss Bars 1.20.1 1.0.180.jar";
             "hash" = "sha512-iEfaccOGFOcZuFvxD51K/ItpqykPOZi0xGAZVy8iNp2pFT23LJDGWeyOJ5V/6bnkKZWTAQ2S2Nlp/LHObEls7A==";
         };
+        _FjfpFAtG = {
+            "id" = "FjfpFAtG";
+            "file" = "Mini-boss Boss Bars 1.21.1 1.0.38.zip";
+            "hash" = "sha512-Z57Zdl7vAzagXDBTMl+Bi5bCP8Cnw/9hhJ2hecFP5egAuZH5Pmf/VV9SaXrlG0mwG1yN2sxFexISOu31raBMQQ==";
+        };
+        _fYKIm9OQ = {
+            "id" = "fYKIm9OQ";
+            "file" = "Mini-boss Boss Bars 1.21.1 1.0.38.jar";
+            "hash" = "sha512-YxUGC6z07nGw7ocfLiyatnjM5xil8FlYuZ6GS+SBCCtVJJxt6YYmmf/IQeOK6QnaCTGuIS8WnFp4y1qEKtC5tg==";
+        };
     in {
         "r3AnSt4Q" = _r3AnSt4Q;
         "ErXtzrSI" = _ErXtzrSI;
@@ -1514,18 +1524,20 @@ let
         "iX83H8Om" = _iX83H8Om;
         "lbj1cuOl" = _lbj1cuOl;
         "R4oCCWSR" = _R4oCCWSR;
+        "FjfpFAtG" = _FjfpFAtG;
+        "fYKIm9OQ" = _fYKIm9OQ;
         "forge-1.20.1" = _R4oCCWSR;
-        "forge-1.21" = _lbj1cuOl;
-        "forge-1.21.1" = _lbj1cuOl;
+        "forge-1.21" = _fYKIm9OQ;
+        "forge-1.21.1" = _fYKIm9OQ;
         "neoforge-1.20.1" = _R4oCCWSR;
-        "neoforge-1.21" = _lbj1cuOl;
-        "neoforge-1.21.1" = _lbj1cuOl;
-        "datapack-1.21" = _iX83H8Om;
-        "datapack-1.21.1" = _iX83H8Om;
-        "fabric-1.21" = _lbj1cuOl;
-        "fabric-1.21.1" = _lbj1cuOl;
-        "quilt-1.21" = _lbj1cuOl;
-        "quilt-1.21.1" = _lbj1cuOl;
+        "neoforge-1.21" = _fYKIm9OQ;
+        "neoforge-1.21.1" = _fYKIm9OQ;
+        "datapack-1.21" = _FjfpFAtG;
+        "datapack-1.21.1" = _FjfpFAtG;
+        "fabric-1.21" = _fYKIm9OQ;
+        "fabric-1.21.1" = _fYKIm9OQ;
+        "quilt-1.21" = _fYKIm9OQ;
+        "quilt-1.21.1" = _fYKIm9OQ;
         "pkg-1.0.0" = _ncFPTY3L;
         "pkg-1.0.1" = _aP5beT8w;
         "pkg-1.0.2" = _IIlhcUNs;
@@ -1564,7 +1576,7 @@ let
         "pkg-1.0.35" = _nWBFaslG;
         "pkg-1.0.36" = _nmMNy3a4;
         "pkg-1.0.37" = _lbj1cuOl;
-        "pkg-1.0.38" = _7HFs0mVk;
+        "pkg-1.0.38" = _fYKIm9OQ;
         "pkg-1.0.39" = _3VxVg1oX;
         "pkg-1.0.40" = _VNnFgOQs;
         "pkg-1.0.41" = _ArSyD7nP;
@@ -1702,7 +1714,7 @@ let
         "pkg-1.0.178" = _DrFIX5nk;
         "pkg-1.0.179" = _UhWdVX5I;
         "pkg-1.0.180" = _R4oCCWSR;
-        "default" = _R4oCCWSR;
+        "default" = _fYKIm9OQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mini-boss-boss-bars";

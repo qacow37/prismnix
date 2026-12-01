@@ -226,6 +226,11 @@ let
             "file" = "rarity-system-forge-2.1.5.jar";
             "hash" = "sha512-KZDvlLT858TKhZdP4n+vjeuBbcZDzIZ2oHcpRsi8U7j8cx5r+v6BIhQ+RD2nDgvzUKaLpgl+td/+/GUmE+Z7kg==";
         };
+        _v791jtOG = {
+            "id" = "v791jtOG";
+            "file" = "RaritySystem-forge-1.20.1_v2.1.6.jar";
+            "hash" = "sha512-OnYfbv3aAIvaaUu7Nw/8360zY+CrJshUyMhvxWmH7Yb9ychR5X9HZt3IDvfb01pPGGD9j7BFNTbgOeHqP2DpGw==";
+        };
     in {
         "5QvVieqe" = _5QvVieqe;
         "8A4NuPDd" = _8A4NuPDd;
@@ -272,7 +277,8 @@ let
         "205mkXmo" = _205mkXmo;
         "2OAfHW6d" = _2OAfHW6d;
         "OAYLXIyA" = _OAYLXIyA;
-        "forge-1.20.1" = _OAYLXIyA;
+        "v791jtOG" = _v791jtOG;
+        "forge-1.20.1" = _v791jtOG;
         "forge-1.20.2" = _Sphr3Tgp;
         "forge-1.20.3" = _Sphr3Tgp;
         "forge-1.20.4" = _Sphr3Tgp;
@@ -314,7 +320,8 @@ let
         "pkg-2.1.3" = _205mkXmo;
         "pkg-2.1.4" = _2OAfHW6d;
         "pkg-2.1.5" = _OAYLXIyA;
-        "default" = _OAYLXIyA;
+        "pkg-2.1.6" = _v791jtOG;
+        "default" = _v791jtOG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "epic-rpg-rarity-system";

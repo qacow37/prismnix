@@ -111,6 +111,16 @@ let
             "file" = "superbwarfare-1.20.1-0.8.9.2-08a12e7fa2.jar";
             "hash" = "sha512-m84IXnZlx9GEG64PW3q8TNj87CSb1JzmGpGiAHNi9iMwGI4ihRT+Lip3gom9n0ytIJHbH4wDUDwJlCSn/PrTZg==";
         };
+        _mkV0ojlH = {
+            "id" = "mkV0ojlH";
+            "file" = "superbwarfare-1.20.1-0.8.9.2-65cae792c0.jar";
+            "hash" = "sha512-KpJkQlF1+WvtB16lSGS0mmhUVPyfNGJwjFP/euckb4LXyX7aB/RxHCkB36oDJQg2hKXXdhqIXPZzGtlG13IVOA==";
+        };
+        _eHuVpkdf = {
+            "id" = "eHuVpkdf";
+            "file" = "superbwarfare-1.21.1-0.8.9.2.jar";
+            "hash" = "sha512-2394c/KXBFssNQsaRAmAip7Z3UtfNHwrDmZgKfiSNTEoj57LsiPqzpXUW+xcwL+xcuc9CkPnCalaqvB7UNONZA==";
+        };
     in {
         "HoCLN0XL" = _HoCLN0XL;
         "uQHhrRQG" = _uQHhrRQG;
@@ -134,8 +144,10 @@ let
         "c53ASf7G" = _c53ASf7G;
         "OsEZFHcH" = _OsEZFHcH;
         "3D1viv8g" = _3D1viv8g;
-        "fabric-1.21.1" = _OsEZFHcH;
-        "fabric-1.20.1" = _3D1viv8g;
+        "mkV0ojlH" = _mkV0ojlH;
+        "eHuVpkdf" = _eHuVpkdf;
+        "fabric-1.21.1" = _eHuVpkdf;
+        "fabric-1.20.1" = _mkV0ojlH;
         "pkg-1.21.1-0.8.8-alfa1" = _HoCLN0XL;
         "pkg-1.21.1-0.8.8-alfa2" = _uQHhrRQG;
         "pkg-1.21.1-0.8.8-alfa3" = _KNIHlQid;
@@ -158,7 +170,9 @@ let
         "pkg-1.20-0.8.9.2" = _c53ASf7G;
         "pkg-1.21.1-0.8.9.2" = _OsEZFHcH;
         "pkg-1.20.1-0.8.9.2-hotfix1" = _3D1viv8g;
-        "default" = _3D1viv8g;
+        "pkg-1.20.1-0.8.9.2-final" = _mkV0ojlH;
+        "pkg-1.21.1-0.8.9.2-final" = _eHuVpkdf;
+        "default" = _eHuVpkdf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "superb-warfare-refabricated";

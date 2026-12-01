@@ -381,6 +381,21 @@ let
             "file" = "enhancedai-4.3.4.0.jar";
             "hash" = "sha512-qNm2kDjW0Wg8Co0XX8GccCxFIwXVtitUdAKHAP9wA1fAnYft1AI78ytE3QxbZvyRgOfLXZi3lwWRv6As8ONIsg==";
         };
+        _RMgG06dk = {
+            "id" = "RMgG06dk";
+            "file" = "enhancedai-4.3.5.0.jar";
+            "hash" = "sha512-1zb6xfOfOkvDVrohtJrMjs1cDuwhzt033NPhx+0c7ioPhxgwQHMNINtdf3PAtMKIpCvdfKhlsMzK6QdYpkfDQg==";
+        };
+        _w6tlRLOg = {
+            "id" = "w6tlRLOg";
+            "file" = "enhancedai-4.3.5.1.jar";
+            "hash" = "sha512-f9x1oAdtHBnokmPRhMoA+HqgFls2PGYWclIO2mQeRBkeUxMrhMHUMpOK7bfeUIb650pQjnowfSBxMzINWnD9ig==";
+        };
+        _vBKN1OeT = {
+            "id" = "vBKN1OeT";
+            "file" = "enhancedai-4.3.6.0.jar";
+            "hash" = "sha512-kh3Q0OHMr+N8LEo4s6ccmQhOCi3qhG7NdOPqZRX0u6q0zSSMIec046kkWuonrkqy81x6PQOJEvbjIItPawUmbA==";
+        };
     in {
         "zRP6PBHS" = _zRP6PBHS;
         "yoUplQnB" = _yoUplQnB;
@@ -458,13 +473,16 @@ let
         "dwbyIM2a" = _dwbyIM2a;
         "zO2T7t2r" = _zO2T7t2r;
         "dkfsh2iB" = _dkfsh2iB;
+        "RMgG06dk" = _RMgG06dk;
+        "w6tlRLOg" = _w6tlRLOg;
+        "vBKN1OeT" = _vBKN1OeT;
         "forge-1.18.2" = _zRP6PBHS;
         "forge-1.19.2" = _yoUplQnB;
         "forge-1.20.1" = _FNZd08F4;
         "forge-1.20" = _X6qXUJQf;
         "neoforge-1.20" = _X6qXUJQf;
         "neoforge-1.20.1" = _IkY3PBuf;
-        "neoforge-1.21.1" = _dkfsh2iB;
+        "neoforge-1.21.1" = _vBKN1OeT;
         "pkg-1.6.10" = _zRP6PBHS;
         "pkg-1.8.5" = _yoUplQnB;
         "pkg-2.0.5" = _Swy0t5Wq;
@@ -540,7 +558,10 @@ let
         "pkg-4.3.3.0" = _dwbyIM2a;
         "pkg-4.3.3.1" = _zO2T7t2r;
         "pkg-4.3.4.0" = _dkfsh2iB;
-        "default" = _dkfsh2iB;
+        "pkg-4.3.5.0" = _RMgG06dk;
+        "pkg-4.3.5.1" = _w6tlRLOg;
+        "pkg-4.3.6.0" = _vBKN1OeT;
+        "default" = _vBKN1OeT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhanced-ai";

@@ -41,6 +41,11 @@ let
             "file" = "HostileNeuralNetworks-1.21.1-6.6.0.jar";
             "hash" = "sha512-oL+fifxc6U6ln1vIALXN0btSJks2w0GlUa1KEXUrS0yYvYVFfDtHRYsmmSV7Epq2bDeswi32R4a2VXzi1WfeZA==";
         };
+        _XIFDse4L = {
+            "id" = "XIFDse4L";
+            "file" = "HostileNeuralNetworks-26.1.2-7.1.0.jar";
+            "hash" = "sha512-01fKaa2JppGnZwn66J5nJGtvJ1UYK2Crkj8wSLRFXDWg1UACBcA+qGQHXmme2DAxJEmPlFp617wDcEmRWsg1oA==";
+        };
     in {
         "UTI2Al4F" = _UTI2Al4F;
         "6ByGTKSc" = _6ByGTKSc;
@@ -50,8 +55,9 @@ let
         "ikdLP02G" = _ikdLP02G;
         "KaeR2HQK" = _KaeR2HQK;
         "F14X6OWs" = _F14X6OWs;
+        "XIFDse4L" = _XIFDse4L;
         "neoforge-1.21.1" = _F14X6OWs;
-        "neoforge-26.1.2" = _KaeR2HQK;
+        "neoforge-26.1.2" = _XIFDse4L;
         "forge-1.20.1" = _6ByGTKSc;
         "pkg-1.21.1-6.4.0" = _UTI2Al4F;
         "pkg-5.3.3" = _6ByGTKSc;
@@ -61,7 +67,8 @@ let
         "pkg-1.21.1-6.5.1" = _ikdLP02G;
         "pkg-26.1.2-7.0.0" = _KaeR2HQK;
         "pkg-1.21.1-6.6.0" = _F14X6OWs;
-        "default" = _F14X6OWs;
+        "pkg-26.1.2-7.1.0" = _XIFDse4L;
+        "default" = _XIFDse4L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hostile-neural-networks";

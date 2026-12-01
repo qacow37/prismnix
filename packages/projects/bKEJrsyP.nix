@@ -116,6 +116,21 @@ let
             "file" = "bitsnpieces-2.0.4.jar";
             "hash" = "sha512-lh0Mh8hv1oCTnO4rXvDsvNrSchp8rSh42w1hHQ64RDp0WmuBjH3xJklwM3DMrERht0VEh/MthI70RJD+34xR1w==";
         };
+        _lhHXJRfr = {
+            "id" = "lhHXJRfr";
+            "file" = "bitsnpieces-2.0.5.jar";
+            "hash" = "sha512-QA/MSmdVu+2eHtMiSwTWIpdVz0635F6EdR0B+kgrtaURTzmw/nKUqLSQtu1O06xJzq60CQIb1hJWzQDBDCENtw==";
+        };
+        _uMrlicqD = {
+            "id" = "uMrlicqD";
+            "file" = "bitsnpieces-2.0.5.1.jar";
+            "hash" = "sha512-k6tthYzhvnRvJ7/5HQ1GDncgUceiiI+Y3NRM8+DkxTRiuRJhm2yweUgDSCWVJZl4gJvZZzqqLXBYL9G05mKBog==";
+        };
+        _J4adHjKR = {
+            "id" = "J4adHjKR";
+            "file" = "bitsnpieces-2.0.6.jar";
+            "hash" = "sha512-7pynv0UrUG3BfpOGUp+HR6PFVasSQMs1aGYG+IZw7wAoIP0I2qsNsY7lbnaMq6FBBwk5NGcimwPIZdEyBMOC3Q==";
+        };
     in {
         "nH2k0u2X" = _nH2k0u2X;
         "S9UjThrn" = _S9UjThrn;
@@ -140,8 +155,11 @@ let
         "tnJjsN8s" = _tnJjsN8s;
         "QYbPhl98" = _QYbPhl98;
         "FQip6IB5" = _FQip6IB5;
+        "lhHXJRfr" = _lhHXJRfr;
+        "uMrlicqD" = _uMrlicqD;
+        "J4adHjKR" = _J4adHjKR;
         "fabric-1.21.1" = _cLFuoIxY;
-        "neoforge-1.21.1" = _FQip6IB5;
+        "neoforge-1.21.1" = _J4adHjKR;
         "pkg-1.0.0" = _S9UjThrn;
         "pkg-1.0.1" = _XHZXOZ1y;
         "pkg-1.0" = _oYPSn1P3;
@@ -161,7 +179,10 @@ let
         "pkg-2.0.2" = _tnJjsN8s;
         "pkg-2.0.3" = _QYbPhl98;
         "pkg-2.0.4" = _FQip6IB5;
-        "default" = _FQip6IB5;
+        "pkg-2.0.5" = _lhHXJRfr;
+        "pkg-2.0.5.1" = _uMrlicqD;
+        "pkg-2.0.6" = _J4adHjKR;
+        "default" = _J4adHjKR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bits-n-pieces";

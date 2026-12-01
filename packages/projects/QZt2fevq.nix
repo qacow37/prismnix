@@ -1056,6 +1056,41 @@ let
             "file" = "natural-temperature-1.2.4-FABRIC-MC-26.3.jar";
             "hash" = "sha512-qOAor4r/oYNP9gZuO5AilHsBnniJuKtt+22JMOqmQvWbJNiLAjjflIhDfieyarqn9olr6yJq0mJqcNITWJ55ng==";
         };
+        _RHHb1MnO = {
+            "id" = "RHHb1MnO";
+            "file" = "natural-temperature-1.2.6-FABRIC-MC-1.20.1.jar";
+            "hash" = "sha512-wQ7GR56UEfEPiT5a7OLqBSiPG3boxW1nm8zro23jETUGY+rHoLejnST7Gwzm+bRrmZU51j/CS9izJJl4C3yD/Q==";
+        };
+        _UEBlPQkc = {
+            "id" = "UEBlPQkc";
+            "file" = "natural-temperature-1.2.6-FABRIC-MC-1.21.1-5.jar";
+            "hash" = "sha512-+Vuuq1LvRzK0IcwUVMgk47N/nl4fwdvgh2r13QrhxPbVXzHGulyr2ktCOIGcURAKeul2POqfE1bL/almpgocvQ==";
+        };
+        _6i5Z18ou = {
+            "id" = "6i5Z18ou";
+            "file" = "natural-temperature-1.2.6-FABRIC-MC-1.21.6.jar";
+            "hash" = "sha512-EbYiHN5E5G1++p3WqWj4oRp0vGECy/y+W+RbDOBuPaZxo1eBBgGPR3zKjSQeFdDuqOdpVdoJKqTcl/znjW/KFw==";
+        };
+        _zFBLgLSq = {
+            "id" = "zFBLgLSq";
+            "file" = "natural-temperature-1.2.6-FABRIC-MC-26.1.X.jar";
+            "hash" = "sha512-iQ0W4hepitOP3F+kFtReQbQ55R6P3ygTReZ7HlGTt18aKw+ZbOjsmtLy5IVIj4Q68uKsXEpR2/QIvjRcMzaWYQ==";
+        };
+        _Dm2ffCpy = {
+            "id" = "Dm2ffCpy";
+            "file" = "natural-temperature-1.2.6-FABRIC-MC-26.3.jar";
+            "hash" = "sha512-eseZKcEgsM2uARkvKR+msITuGApWjdww2foSI9JggJ4Ud9NlRjKHhS/tspiOK/YoDSeszRWMBZoK7ZCricOtqQ==";
+        };
+        _rUGFoz5V = {
+            "id" = "rUGFoz5V";
+            "file" = "naturaltemperature-1.2.6-NEOFORGE-MC-1.21.1.jar";
+            "hash" = "sha512-vOHZqEJXbtduEwOi6FJojnNYkDo4005zyJlJLCoDKLEsiQNGLw6VB+RxuB8EscwJ3gZ5AKokdl+ngJl3JFCEwg==";
+        };
+        _4KJpaYx2 = {
+            "id" = "4KJpaYx2";
+            "file" = "naturaltemperature-1.2.6-FORGE-MC-1.20.1.jar";
+            "hash" = "sha512-vAo/SiI9KFZW5A9vP11MKGJDz0zPxMRkOizMMnc1WA53orwwR4pu/77C4c+YH70dT/nJiIYGt682xJkrv2BO8w==";
+        };
     in {
         "tydxrdhC" = _tydxrdhC;
         "NojYw1ze" = _NojYw1ze;
@@ -1268,32 +1303,39 @@ let
         "ur3XZ0ZX" = _ur3XZ0ZX;
         "C0aSCEFM" = _C0aSCEFM;
         "DeZRRXXG" = _DeZRRXXG;
-        "fabric-1.21.4" = _WQsN4bUk;
-        "fabric-1.21.5" = _WQsN4bUk;
-        "fabric-1.20.1" = _MDRED6nf;
-        "fabric-1.21.1" = _WQsN4bUk;
-        "fabric-1.21.6" = _ur3XZ0ZX;
-        "fabric-1.21.7" = _ur3XZ0ZX;
-        "fabric-1.21.8" = _ur3XZ0ZX;
-        "fabric-1.21.9" = _ur3XZ0ZX;
-        "fabric-1.21.10" = _ur3XZ0ZX;
-        "fabric-1.21.2" = _WQsN4bUk;
-        "fabric-1.21.3" = _WQsN4bUk;
-        "fabric-1.20.2" = _MDRED6nf;
-        "fabric-1.20.3" = _MDRED6nf;
-        "fabric-1.20.4" = _MDRED6nf;
-        "fabric-1.20.5" = _MDRED6nf;
-        "fabric-1.20.6" = _MDRED6nf;
-        "fabric-1.21.11" = _ur3XZ0ZX;
-        "fabric-26.1" = _C0aSCEFM;
-        "fabric-26.1.1" = _C0aSCEFM;
-        "fabric-26.1.2" = _C0aSCEFM;
-        "fabric-26.2" = _C0aSCEFM;
-        "fabric-26.3" = _DeZRRXXG;
+        "RHHb1MnO" = _RHHb1MnO;
+        "UEBlPQkc" = _UEBlPQkc;
+        "6i5Z18ou" = _6i5Z18ou;
+        "zFBLgLSq" = _zFBLgLSq;
+        "Dm2ffCpy" = _Dm2ffCpy;
+        "rUGFoz5V" = _rUGFoz5V;
+        "4KJpaYx2" = _4KJpaYx2;
+        "fabric-1.21.4" = _UEBlPQkc;
+        "fabric-1.21.5" = _UEBlPQkc;
+        "fabric-1.20.1" = _RHHb1MnO;
+        "fabric-1.21.1" = _UEBlPQkc;
+        "fabric-1.21.6" = _6i5Z18ou;
+        "fabric-1.21.7" = _6i5Z18ou;
+        "fabric-1.21.8" = _6i5Z18ou;
+        "fabric-1.21.9" = _6i5Z18ou;
+        "fabric-1.21.10" = _6i5Z18ou;
+        "fabric-1.21.2" = _UEBlPQkc;
+        "fabric-1.21.3" = _UEBlPQkc;
+        "fabric-1.20.2" = _RHHb1MnO;
+        "fabric-1.20.3" = _RHHb1MnO;
+        "fabric-1.20.4" = _RHHb1MnO;
+        "fabric-1.20.5" = _RHHb1MnO;
+        "fabric-1.20.6" = _RHHb1MnO;
+        "fabric-1.21.11" = _6i5Z18ou;
+        "fabric-26.1" = _zFBLgLSq;
+        "fabric-26.1.1" = _zFBLgLSq;
+        "fabric-26.1.2" = _zFBLgLSq;
+        "fabric-26.2" = _zFBLgLSq;
+        "fabric-26.3" = _Dm2ffCpy;
         "neoforge-1.21.4" = _DqAmCBa6;
         "neoforge-1.21.5" = _IDSyG1Is;
-        "neoforge-1.20.1" = _U2fjt272;
-        "neoforge-1.21.1" = _8VhkEMUe;
+        "neoforge-1.20.1" = _4KJpaYx2;
+        "neoforge-1.21.1" = _rUGFoz5V;
         "neoforge-1.21.6" = _3KlfVcOO;
         "neoforge-1.21.7" = _3KlfVcOO;
         "neoforge-1.21.8" = _3KlfVcOO;
@@ -1305,7 +1347,7 @@ let
         "neoforge-26.1" = _GfOPouXj;
         "neoforge-26.1.1" = _GfOPouXj;
         "neoforge-26.1.2" = _GfOPouXj;
-        "forge-1.20.1" = _U2fjt272;
+        "forge-1.20.1" = _4KJpaYx2;
         "forge-1.21.1" = _RFeyaZ2S;
         "pkg-1.0.3" = _RFeyaZ2S;
         "pkg-1.0.4" = _o8hhPcDc;
@@ -1348,7 +1390,8 @@ let
         "pkg-1.2.3" = _U2fjt272;
         "pkg-1.2.3.1" = _8VhkEMUe;
         "pkg-1.2.4" = _DeZRRXXG;
-        "default" = _DeZRRXXG;
+        "pkg-1.2.6" = _4KJpaYx2;
+        "default" = _4KJpaYx2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "natural-temperature";

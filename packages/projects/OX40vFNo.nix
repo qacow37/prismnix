@@ -111,6 +111,16 @@ let
             "file" = "CosmereFeruchemy-1.21.1-21.1.219-0.8.115.jar";
             "hash" = "sha512-MmKKSibftuu51F1cdgKO8VCb3i9MzeNwMf8JEfjW2YNjJI5S+MGyvFmvIF4+QB8k+Ipy+9ItuyFIgxkBFw7mvw==";
         };
+        _t6IyYDVs = {
+            "id" = "t6IyYDVs";
+            "file" = "CosmereFeruchemy-1.21.1-21.1.219-0.8.116.jar";
+            "hash" = "sha512-Mh4gtpBzfuSklI5AqYLXxgFBKcCJ2Jadpq0dfxyn94i3GWFXqHK5o0LyCxHU6160YOnJrmC25EOQMNLPyH2GrA==";
+        };
+        _Zn6xP2C0 = {
+            "id" = "Zn6xP2C0";
+            "file" = "CosmereFeruchemy-1.21.1-21.1.219-0.8.117.jar";
+            "hash" = "sha512-eIs4BdWs6O9TH/uI2MDrCY0bPQjEHsveXH9DQLI1wqGnNCKm1THp4uW1BDbIvs8d8cve1KDP/0Q1yt3sgkee9Q==";
+        };
     in {
         "Z13XCjbV" = _Z13XCjbV;
         "cKA14U0c" = _cKA14U0c;
@@ -134,10 +144,12 @@ let
         "JffgEYAG" = _JffgEYAG;
         "gt5KqQAe" = _gt5KqQAe;
         "6O6Ozbcv" = _6O6Ozbcv;
+        "t6IyYDVs" = _t6IyYDVs;
+        "Zn6xP2C0" = _Zn6xP2C0;
         "forge-1.19.2" = _2P1aInnl;
         "forge-1.20.1" = _JffgEYAG;
         "neoforge-1.20.1" = _JffgEYAG;
-        "neoforge-1.21.1" = _6O6Ozbcv;
+        "neoforge-1.21.1" = _Zn6xP2C0;
         "pkg-0.5.88" = _Z13XCjbV;
         "pkg-0.5.89" = _cKA14U0c;
         "pkg-0.5.90" = _arfZruIX;
@@ -160,7 +172,9 @@ let
         "pkg-0.7.113" = _JffgEYAG;
         "pkg-0.8.114" = _gt5KqQAe;
         "pkg-0.8.115" = _6O6Ozbcv;
-        "default" = _6O6Ozbcv;
+        "pkg-0.8.116" = _t6IyYDVs;
+        "pkg-0.8.117" = _Zn6xP2C0;
+        "default" = _Zn6xP2C0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "feruchemy";

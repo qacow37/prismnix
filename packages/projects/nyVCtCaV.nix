@@ -31,6 +31,11 @@ let
             "file" = "kaleidoscope_sauce-0.2.0.jar";
             "hash" = "sha512-I4vXf+6QsrXYq6IWDX1NJbVLHy7d6TpKTJ9jvfGJN2uwIziJxilnTZzrtxjY4jH2XAdb01n7ldbPd7nq21GWVA==";
         };
+        _tgujlRWb = {
+            "id" = "tgujlRWb";
+            "file" = "kaleidoscope_sauce-0.2.1.jar";
+            "hash" = "sha512-lE3HKc0QfZoJ8lRFtDMIz/OpYrCMVhnf9rZa5O/V74PaItNlQXVji8AirPPdnhRF/hyP6VivmqP+9vm2aG6uSw==";
+        };
     in {
         "9SYGx8xO" = _9SYGx8xO;
         "ElD7HBJ4" = _ElD7HBJ4;
@@ -38,14 +43,16 @@ let
         "s61RyoSp" = _s61RyoSp;
         "Q6HNKvkL" = _Q6HNKvkL;
         "J7MeKr7i" = _J7MeKr7i;
-        "forge-1.20.1" = _J7MeKr7i;
+        "tgujlRWb" = _tgujlRWb;
+        "forge-1.20.1" = _tgujlRWb;
         "pkg-0.0.5" = _9SYGx8xO;
         "pkg-0.0.6" = _ElD7HBJ4;
         "pkg-0.1.0" = _VHYQdaQD;
         "pkg-0.1.1" = _s61RyoSp;
         "pkg-0.1.2" = _Q6HNKvkL;
         "pkg-0.2.0" = _J7MeKr7i;
-        "default" = _J7MeKr7i;
+        "pkg-0.2.1" = _tgujlRWb;
+        "default" = _tgujlRWb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kaleidoscope-sauce";

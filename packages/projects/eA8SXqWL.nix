@@ -3941,6 +3941,26 @@ let
             "file" = "the_bumblezone-7.19.8+26.1.2-fabric.jar";
             "hash" = "sha512-k8INHdfjOr9KFcLEmUG5jchBuesRS12gT94j9T6Af/awUMQ8IglhbflpsORG0iyupB+GNzYUMVc/oFxufTo3pg==";
         };
+        _PgRWKquP = {
+            "id" = "PgRWKquP";
+            "file" = "the_bumblezone-7.20.1+1.20.1-fabric.jar";
+            "hash" = "sha512-TGf34+j29AfgnPOT/cOkVka/M/ObmF4nMrB12wDtCJAkKSKHnI3aSIQ5AFtiPNa+UkotzVoqXP5Iyrp5D/kKig==";
+        };
+        _6ilt6OjP = {
+            "id" = "6ilt6OjP";
+            "file" = "the_bumblezone-7.20.1+1.21.1-fabric.jar";
+            "hash" = "sha512-jMtcQdeOqEIainYfv7NvUvMWiVeRUTWtrUzTIfykdG+PHtwwfWx2ArZaA73voCGWRugPukkhIJtTy+YHkFRygg==";
+        };
+        _KQ5HUOM8 = {
+            "id" = "KQ5HUOM8";
+            "file" = "the_bumblezone-7.20.2+1.21.1-fabric.jar";
+            "hash" = "sha512-Q0UxiSc8ScDKF3SO5ucTI7fViUfzoDPwtJRe2GUEHVZcJZQb4ylGaA/lrc7vdYntook1+maYn2aVwXuvDpnJCQ==";
+        };
+        _jRZ7qpUq = {
+            "id" = "jRZ7qpUq";
+            "file" = "the_bumblezone-7.19.9+26.1.2-fabric.jar";
+            "hash" = "sha512-/TwqSH/62PyTX8dMzbWu88L3b8pZnTi9qcZPQ7jhBxBPtWQIBiCZ4EzktGj6VQ7OkPVxgKJlq2BifPx+tocWlw==";
+        };
     in {
         "k5yXwDGg" = _k5yXwDGg;
         "cXpmfcoN" = _cXpmfcoN;
@@ -4730,6 +4750,10 @@ let
         "WFpvSQj2" = _WFpvSQj2;
         "pC2QOBeS" = _pC2QOBeS;
         "ZVxDnnlP" = _ZVxDnnlP;
+        "PgRWKquP" = _PgRWKquP;
+        "6ilt6OjP" = _6ilt6OjP;
+        "KQ5HUOM8" = _KQ5HUOM8;
+        "jRZ7qpUq" = _jRZ7qpUq;
         "fabric-1.16.5" = _CSuPyeXQ;
         "fabric-1.17" = _ueSWlQem;
         "fabric-1.17.1" = _ueSWlQem;
@@ -4739,13 +4763,13 @@ let
         "fabric-1.19.2" = _KXHxdzIU;
         "fabric-1.19.3" = _bcdB4eUA;
         "fabric-1.19.4" = _zf1CsIoC;
-        "fabric-1.20.1" = _WFpvSQj2;
+        "fabric-1.20.1" = _PgRWKquP;
         "fabric-1.20.2" = _a7CZ7d03;
         "fabric-1.20.4" = _gjUvv7GC;
         "fabric-1.20.6" = _mJ1VmNMI;
         "fabric-1.21" = _IARmxdUv;
-        "fabric-1.21.1" = _pC2QOBeS;
-        "fabric-26.1.2" = _ZVxDnnlP;
+        "fabric-1.21.1" = _KQ5HUOM8;
+        "fabric-26.1.2" = _jRZ7qpUq;
         "forge-1.18" = _9VYPxpQi;
         "quilt-1.19" = _3vhAfMJo;
         "quilt-1.19.1" = _jFeZ3xG2;
@@ -5536,7 +5560,11 @@ let
         "pkg-7.20.0+1.20.1-fabric" = _WFpvSQj2;
         "pkg-7.20.0+1.21.1-fabric" = _pC2QOBeS;
         "pkg-7.19.8+26.1.2-fabric" = _ZVxDnnlP;
-        "default" = _ZVxDnnlP;
+        "pkg-7.20.1+1.20.1-fabric" = _PgRWKquP;
+        "pkg-7.20.1+1.21.1-fabric" = _6ilt6OjP;
+        "pkg-7.20.2+1.21.1-fabric" = _KQ5HUOM8;
+        "pkg-7.19.9+26.1.2-fabric" = _jRZ7qpUq;
+        "default" = _jRZ7qpUq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-bumblezone-fabric";

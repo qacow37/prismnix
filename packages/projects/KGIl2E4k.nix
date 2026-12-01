@@ -196,6 +196,26 @@ let
             "file" = "decocraft_nature-1.0.7-1.21.1-fabric.jar";
             "hash" = "sha512-8oo3ngeG6YbVnJLceHI+I+HKCwIR9XDfERSh07BTM/XMBtuzXruuusrqBpXJyFcyf4e0SV75WsXkzy2kB4TMrw==";
         };
+        _QhGAnKYE = {
+            "id" = "QhGAnKYE";
+            "file" = "decocraft-nature-1.0.4.2-1.17.1.jar";
+            "hash" = "sha512-IJI2bBohu2KNUkY6bZLLYS9I3cZtJigOnhMQO+4L1uunmkQZsX6l921gquYIS9brTYzPB5b6XcAcc/iNzcIbeA==";
+        };
+        _kHYpJuaz = {
+            "id" = "kHYpJuaz";
+            "file" = "decocraft-nature-1.0.4.2-1.18.2.jar";
+            "hash" = "sha512-0ZoGgxvHt/JPpTc7D9v6FhR9F9RxjvK3qQevv+RExEQ5W3QcAPsq+CKtNclnqrJpfSElfz1F7ZzUQvHL+d0jgw==";
+        };
+        _ejXJlCyF = {
+            "id" = "ejXJlCyF";
+            "file" = "decocraft-nature-1.0.4.2-1.19.2.jar";
+            "hash" = "sha512-OK0DxSqKxzgtsAFvAIpdUIZIMYLSSgoCvoPqUoIyRrsBl8c7cefYPbjqoXV6tZDYL/6R+3dWkGP35LQGkmGd3w==";
+        };
+        _CzDSfie3 = {
+            "id" = "CzDSfie3";
+            "file" = "decocraft-nature-1.0.4.2-1.19.4.jar";
+            "hash" = "sha512-k55yTzcDoyT+b6QNyW35I6C4tuHpOSjXXvkwh91sjAxMmJxCCsaOTyGzpUvsd0h1lRrS8Kk5nWCiN99OSV86vw==";
+        };
     in {
         "e8Mjyqoz" = _e8Mjyqoz;
         "eHMb1HXQ" = _eHMb1HXQ;
@@ -236,14 +256,18 @@ let
         "IxmzmSdl" = _IxmzmSdl;
         "gHdfTnBT" = _gHdfTnBT;
         "5N9pn9ov" = _5N9pn9ov;
+        "QhGAnKYE" = _QhGAnKYE;
+        "kHYpJuaz" = _kHYpJuaz;
+        "ejXJlCyF" = _ejXJlCyF;
+        "CzDSfie3" = _CzDSfie3;
         "fabric-1.20.1" = _iRvG0MFS;
         "fabric-1.21.1" = _5N9pn9ov;
         "fabric-1.21.11" = _IxmzmSdl;
-        "forge-1.17.1" = _idOCSLBl;
-        "forge-1.18.2" = _mODkeIXw;
-        "forge-1.19.2" = _mdlRSW4f;
+        "forge-1.17.1" = _QhGAnKYE;
+        "forge-1.18.2" = _kHYpJuaz;
+        "forge-1.19.2" = _ejXJlCyF;
         "forge-1.19.3" = _9lBr0TD6;
-        "forge-1.19.4" = _6SM2Td6m;
+        "forge-1.19.4" = _CzDSfie3;
         "forge-1.20.1" = _lDxsv5Nu;
         "forge-1.20.2" = _lDxsv5Nu;
         "forge-1.20.3" = _lDxsv5Nu;
@@ -289,7 +313,11 @@ let
         "pkg-decocraft-nature-1.0.7-1.21.11-f" = _IxmzmSdl;
         "pkg-decocraft_nature-1.0.7-1.21.1-ne" = _gHdfTnBT;
         "pkg-decocraft_nature-1.0.7-1.21.1-fa" = _5N9pn9ov;
-        "default" = _5N9pn9ov;
+        "pkg-decocraft-nature-1.0.4.2-1.17.1" = _QhGAnKYE;
+        "pkg-decocraft-nature-1.0.4.2-1.18.2" = _kHYpJuaz;
+        "pkg-decocraft-nature-1.0.4.2-1.19.2" = _ejXJlCyF;
+        "pkg-decocraft-nature-1.0.4.2-1.19.4" = _CzDSfie3;
+        "default" = _CzDSfie3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deconature";

@@ -391,6 +391,11 @@ let
             "file" = "dmc_improvements-5.0.8-neoforge-26.3.jar";
             "hash" = "sha512-BMlI8KC1iXQAv5D23Rb1nNuPIA1wuOYIv7NINmPKQlk6TcUZh39YR/TgR6a5KZK8ERIR2pVtIfz8NYkiY4Y43Q==";
         };
+        _FER7Gnvc = {
+            "id" = "FER7Gnvc";
+            "file" = "dmc_improvements-5.0.9-neoforge-26.3.jar";
+            "hash" = "sha512-AbnbijsxtqqmtoQ/qkZphzSusA8T0wxWnr6druco8fl3HjKlSJMbT3ZYEHZCnNXNYfH6Ym4Wz/XihSfOgVvN0w==";
+        };
     in {
         "suWUoGhj" = _suWUoGhj;
         "gJN8EwCU" = _gJN8EwCU;
@@ -470,11 +475,12 @@ let
         "CrHILJ7w" = _CrHILJ7w;
         "XT7yjXnG" = _XT7yjXnG;
         "M1eFatX6" = _M1eFatX6;
+        "FER7Gnvc" = _FER7Gnvc;
         "neoforge-1.21.1" = _GiJ5k73U;
         "neoforge-1.21.4" = _RVZaPCZF;
         "neoforge-1.21.8" = _tVyLsm1v;
         "neoforge-26.1.2" = _U6N9KF6z;
-        "neoforge-26.3" = _M1eFatX6;
+        "neoforge-26.3" = _FER7Gnvc;
         "forge-1.20.1" = _fzbmjTPR;
         "pkg-1.0.1" = _suWUoGhj;
         "pkg-1.1.0" = _gJN8EwCU;
@@ -554,7 +560,8 @@ let
         "pkg-5.0.6" = _CrHILJ7w;
         "pkg-5.0.7" = _XT7yjXnG;
         "pkg-5.0.8" = _M1eFatX6;
-        "default" = _M1eFatX6;
+        "pkg-5.0.9" = _FER7Gnvc;
+        "default" = _FER7Gnvc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dmc-improvements";

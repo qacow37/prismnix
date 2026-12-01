@@ -226,6 +226,36 @@ let
             "file" = "taa-1.4.7+1.21.1.jar";
             "hash" = "sha512-P5lsOTKv8betRwW6HmV84MqVzNFdsqml1z18PmPhhgPmsN89lvdJNhtJyDZb2BBv/58xZOemPLhvyK7lxPrM4g==";
         };
+        _awSbakQ9 = {
+            "id" = "awSbakQ9";
+            "file" = "taa-1.4.7fix+1.20.1.jar";
+            "hash" = "sha512-nHNU5n6F+th7oN1FE2ZL12GzkZNL+kKm1pRIGgR4ckHZX7aF6fbkB82X6/FhtzrsNv62TYy0fU92RCi24G4Abg==";
+        };
+        _w2APLrIu = {
+            "id" = "w2APLrIu";
+            "file" = "taa-1.4.7fix+1.21.1.jar";
+            "hash" = "sha512-rnIjujKh3XIKJBoMDVG8OqKJi9JZ2c5W8oFr7G268uZ8ZKpWmeZ36XxP77dBYFiYCn2yrbHjav6bMkrS9X3sAw==";
+        };
+        _10Z4voss = {
+            "id" = "10Z4voss";
+            "file" = "taa-1.4.7fix2+1.20.1.jar";
+            "hash" = "sha512-1WyyekMladE/vLbzfLs/MXaS/MlZrKkyGiWF2sQMCsnp1+f8O7s0WE6RyQyV6xvgkYmrPt2SKv9E4di390gqXQ==";
+        };
+        _dH7BCy9L = {
+            "id" = "dH7BCy9L";
+            "file" = "taa-1.4.7fix2+1.21.1.jar";
+            "hash" = "sha512-z9X8UZ/Cew/oFd5z106zNbE5doTflxiftiWgQB2V/YsMNf+MqEjwnX9hngI3To48ZGLlpoDpeWcLsIFHWs8RQQ==";
+        };
+        _yjegVHQr = {
+            "id" = "yjegVHQr";
+            "file" = "taa-1.4.8+1.20.1.jar";
+            "hash" = "sha512-oU3ULVwVrLdnbvVobvzdosKmteKy9OMu3vofKYtb7KDaqePH15lYHwo0WrldikZI8GwiBMe0PgpxmX/gRWuEpQ==";
+        };
+        _aezGnXRb = {
+            "id" = "aezGnXRb";
+            "file" = "taa-1.4.8+1.21.1.jar";
+            "hash" = "sha512-0UiNfJf++qOBEegOFAu4zRvgjMXE9hAW9GGpa+mhy8NgorFBKJklqI2yliunXYo0P3d77vAtKj+Kr+9WXRRJCA==";
+        };
     in {
         "iMbd6mvh" = _iMbd6mvh;
         "oT2hkhNu" = _oT2hkhNu;
@@ -272,8 +302,14 @@ let
         "fdbXwgRS" = _fdbXwgRS;
         "fLm8kFSM" = _fLm8kFSM;
         "6x2P1A4V" = _6x2P1A4V;
-        "forge-1.20.1" = _fLm8kFSM;
-        "neoforge-1.21.1" = _6x2P1A4V;
+        "awSbakQ9" = _awSbakQ9;
+        "w2APLrIu" = _w2APLrIu;
+        "10Z4voss" = _10Z4voss;
+        "dH7BCy9L" = _dH7BCy9L;
+        "yjegVHQr" = _yjegVHQr;
+        "aezGnXRb" = _aezGnXRb;
+        "forge-1.20.1" = _yjegVHQr;
+        "neoforge-1.21.1" = _aezGnXRb;
         "pkg-1.0.7" = _iMbd6mvh;
         "pkg-1.0.8" = _oT2hkhNu;
         "pkg-1.0.9" = _VCThjO0N;
@@ -318,7 +354,13 @@ let
         "pkg-1.4.6+1.21.1" = _fdbXwgRS;
         "pkg-1.4.7+1.20.1" = _fLm8kFSM;
         "pkg-1.4.7+1.21.1" = _6x2P1A4V;
-        "default" = _6x2P1A4V;
+        "pkg-1.4.7fix+1.20.1" = _awSbakQ9;
+        "pkg-1.4.7fix+1.21.1" = _w2APLrIu;
+        "pkg-1.4.7fix2+1.20.1" = _10Z4voss;
+        "pkg-1.4.7fix2+1.21.1" = _dH7BCy9L;
+        "pkg-1.4.8+1.20.1" = _yjegVHQr;
+        "pkg-1.4.8+1.21.1" = _aezGnXRb;
+        "default" = _aezGnXRb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "taczattributeadd";

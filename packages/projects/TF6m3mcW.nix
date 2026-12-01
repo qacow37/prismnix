@@ -81,6 +81,11 @@ let
             "file" = "TransitManager-2.0.0-beta.2+mc1.20.4.jar";
             "hash" = "sha512-/MjRaQ5+9yyT6y/APvccy2ZTFjfeEPqkFydJTHi5JUrt+KMKYiwboguUxrZH5YmX5nmL8l4Yf0FEP9pGvlmk/Q==";
         };
+        _M9MCUvkk = {
+            "id" = "M9MCUvkk";
+            "file" = "TransitManager-2.0.0-beta.3+mc1.20.4.jar";
+            "hash" = "sha512-8PNoxRrZc5GK5TzWphK7FyhXZz6fxB6cUX/Cn/OlkyvHGXQ5bqnecImgNWTSr2KA0UW3VJikaERvtAcrGaiOQQ==";
+        };
     in {
         "sWM42b50" = _sWM42b50;
         "TSpY2niS" = _TSpY2niS;
@@ -98,6 +103,7 @@ let
         "Hi7jLVdK" = _Hi7jLVdK;
         "tBbZ0zvO" = _tBbZ0zvO;
         "MkDG9saZ" = _MkDG9saZ;
+        "M9MCUvkk" = _M9MCUvkk;
         "fabric-1.19.2" = _CKPnhVDq;
         "fabric-1.19.3" = _eEy82ReG;
         "fabric-1.19.4" = _Hi7jLVdK;
@@ -108,7 +114,10 @@ let
         "fabric-1.18.2" = _n27paECS;
         "fabric-1.19" = _CKPnhVDq;
         "fabric-1.19.1" = _CKPnhVDq;
-        "fabric-1.20.4" = _MkDG9saZ;
+        "fabric-1.20.4" = _M9MCUvkk;
+        "fabric-1.20.3" = _M9MCUvkk;
+        "fabric-1.20.2" = _M9MCUvkk;
+        "fabric-1.20.1" = _M9MCUvkk;
         "pkg-1.19.2-1.0.0" = _sWM42b50;
         "pkg-1.19.3-1.0.0" = _TSpY2niS;
         "pkg-1.1.0+mc1.19.2" = _s1ysu8D8;
@@ -125,7 +134,8 @@ let
         "pkg-1.3.1+mc1.19.4" = _Hi7jLVdK;
         "pkg-2.0.0-beta.1+mc1.20.4" = _tBbZ0zvO;
         "pkg-2.0.0-beta.2+mc1.20.4" = _MkDG9saZ;
-        "default" = _MkDG9saZ;
+        "pkg-2.0.0-beta.3" = _M9MCUvkk;
+        "default" = _M9MCUvkk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "transitmanager";

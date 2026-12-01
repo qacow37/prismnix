@@ -921,6 +921,36 @@ let
             "file" = "music-and-melody-26.3-r1.0.1-fabric.jar";
             "hash" = "sha512-PEZGM9DlNfOn3wm3VZVBuUITu9MRr+Gwm0uU4taMnYpSY2jY1YXribNK7BVRGhUkaIKyeeEqW5qcH2d9262PrA==";
         };
+        _X7bnbyLD = {
+            "id" = "X7bnbyLD";
+            "file" = "music-and-melody-26.1-r7.6-neoforge.jar";
+            "hash" = "sha512-JmYhJEuMNYV7d1lyjgAlfnmQEPPnUbOs8nb9Z31QFIGoajrjFo5c5N7tOmYWcGn4gy6Ae4k3RscQqtRxL610Ag==";
+        };
+        _5LL8r690 = {
+            "id" = "5LL8r690";
+            "file" = "music-and-melody-26.1-r7.6-fabric.jar";
+            "hash" = "sha512-9eHmcG/kf8AxDthTE2DDIDdtWSMuQ+pVrWz2vAxA2V5l6M0f2T9G1mkt9UTT76fAXRJUtucqEIuanh5iPg3Wyg==";
+        };
+        _b0cT1PiW = {
+            "id" = "b0cT1PiW";
+            "file" = "music-and-melody-26.2-r2.6-neoforge.jar";
+            "hash" = "sha512-3JqIi5SnvUQurq8qAWpq+1EnPHvUuZSbE0fPxfbF4tx05lIRW1TwqFA8A1TvnjSfdzPNRtN4X9aKR7g9aUEB0Q==";
+        };
+        _x6Tgo2q8 = {
+            "id" = "x6Tgo2q8";
+            "file" = "music-and-melody-26.2-r2.6-fabric.jar";
+            "hash" = "sha512-h5G2SRHAa18LV8yoVRMgkSDn2qv7Ct/EWdCjYO0KdR62uq4FQpKSLEhfgONblihOzVCMa4hi2nWs+vxDr2IZBQ==";
+        };
+        _fCyDWS4M = {
+            "id" = "fCyDWS4M";
+            "file" = "music-and-melody-26.3-r1.1-neoforge.jar";
+            "hash" = "sha512-+CibQBmxCy5V6puq6jhU/iYHwrms/lbWa92/dLdVB/Ixg+QW/ek+fS9Zzf5GYhsAu/fIcF1NGJPBNMdAZfFH7g==";
+        };
+        _byEVbwU6 = {
+            "id" = "byEVbwU6";
+            "file" = "music-and-melody-26.3-r1.1-fabric.jar";
+            "hash" = "sha512-LblbWsiAAGJRTaEVfev2uep7951Fk93GqCYKsT147YrbE9rq+EpY7vQKE6hMt1jLxflMezsCn3qbLR89lZQIzQ==";
+        };
     in {
         "hRElxDBw" = _hRElxDBw;
         "SwvKDDqW" = _SwvKDDqW;
@@ -1106,22 +1136,28 @@ let
         "7e1Icv4u" = _7e1Icv4u;
         "GuJGqCCk" = _GuJGqCCk;
         "b55FMLm0" = _b55FMLm0;
-        "neoforge-26.1" = _ws8unf1z;
-        "neoforge-26.1.1" = _ws8unf1z;
-        "neoforge-26.1.2" = _ws8unf1z;
+        "X7bnbyLD" = _X7bnbyLD;
+        "5LL8r690" = _5LL8r690;
+        "b0cT1PiW" = _b0cT1PiW;
+        "x6Tgo2q8" = _x6Tgo2q8;
+        "fCyDWS4M" = _fCyDWS4M;
+        "byEVbwU6" = _byEVbwU6;
+        "neoforge-26.1" = _X7bnbyLD;
+        "neoforge-26.1.1" = _X7bnbyLD;
+        "neoforge-26.1.2" = _X7bnbyLD;
         "neoforge-1.21" = _rRfCdGZd;
         "neoforge-1.21.1" = _rRfCdGZd;
         "neoforge-1.21.11" = _GJc8e1iH;
-        "neoforge-26.2" = _4bFzgftA;
-        "neoforge-26.3" = _GuJGqCCk;
-        "fabric-26.1" = _w8ooIQEd;
-        "fabric-26.1.1" = _w8ooIQEd;
-        "fabric-26.1.2" = _w8ooIQEd;
+        "neoforge-26.2" = _b0cT1PiW;
+        "neoforge-26.3" = _fCyDWS4M;
+        "fabric-26.1" = _5LL8r690;
+        "fabric-26.1.1" = _5LL8r690;
+        "fabric-26.1.2" = _5LL8r690;
         "fabric-1.21" = _IxJTUZOR;
         "fabric-1.21.1" = _IxJTUZOR;
         "fabric-1.21.11" = _H9vBUPDC;
-        "fabric-26.2" = _jwEW5cgb;
-        "fabric-26.3" = _b55FMLm0;
+        "fabric-26.2" = _x6Tgo2q8;
+        "fabric-26.3" = _byEVbwU6;
         "pkg-26.1-r1.0-neoforge" = _hRElxDBw;
         "pkg-26.1-r1.0-fabric" = _SwvKDDqW;
         "pkg-26.1-r2.0-neoforge" = _OeW3VFY0;
@@ -1306,7 +1342,13 @@ let
         "pkg-26.3-r1.0-fabric" = _7e1Icv4u;
         "pkg-26.3-r1.0.1-neoforge" = _GuJGqCCk;
         "pkg-26.3-r1.0.1-fabric" = _b55FMLm0;
-        "default" = _b55FMLm0;
+        "pkg-26.1-r7.6-neoforge" = _X7bnbyLD;
+        "pkg-26.1-r7.6-fabric" = _5LL8r690;
+        "pkg-26.2-r2.6-neoforge" = _b0cT1PiW;
+        "pkg-26.2-r2.6-fabric" = _x6Tgo2q8;
+        "pkg-26.3-r1.1-neoforge" = _fCyDWS4M;
+        "pkg-26.3-r1.1-fabric" = _byEVbwU6;
+        "default" = _byEVbwU6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "music-and-melody";

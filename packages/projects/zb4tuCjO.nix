@@ -156,6 +156,31 @@ let
             "file" = "Saturation.zip";
             "hash" = "sha512-yLr71eQVmsjxraL2FFq9h+D1IG5S9IvszQZlj078ZWHVwcxUZGGHIY8N7lhO7LCQ11dvBFMnoOMhZClxs33koQ==";
         };
+        _14loKoXq = {
+            "id" = "14loKoXq";
+            "file" = "Saturation.zip";
+            "hash" = "sha512-AVtitC8qqsg6snHDzEij1Oj5UDMOw15NFdNjwHij6u5iluM6/DcjdOs9raK9KnBrFX+NOCbfyCyi6CzEXH5/LA==";
+        };
+        _W5JLR8AI = {
+            "id" = "W5JLR8AI";
+            "file" = "Saturation.zip";
+            "hash" = "sha512-Al5t8FptlCQytPM289etqlF7IQhbueoT5hgK25pW/WrR0AIQVoznxO2siifCkdtMjN7rTHf3Ulu2hZTyJYpqow==";
+        };
+        _XtUHqyLu = {
+            "id" = "XtUHqyLu";
+            "file" = "Saturation.zip";
+            "hash" = "sha512-QFgiOwNP1tHSMbZDXj5iy4zixeMDtquCWwA35O5bZw+jgu02RhMmQc21ExBGxaZBp0ANpuNd/TJ7RN6zqIQcYg==";
+        };
+        _Esvaj4YT = {
+            "id" = "Esvaj4YT";
+            "file" = "Saturation.zip";
+            "hash" = "sha512-otXUCVUpttSok0G9zx3NEjIxuNKvpL8hU3+ZVZT6WIigi/fLWs6Ma6VefRzIZAjqajc1LukDJnTjI2OsSjNr7w==";
+        };
+        _tut8m0X6 = {
+            "id" = "tut8m0X6";
+            "file" = "Saturation.zip";
+            "hash" = "sha512-3/74jakqAf+X1ttGqI5LXtCIWomefsLnQiY+NV1/IK5gdnxXtM0IZ1JTl0ApLkwV6cEigq/sXRC70ruZ1ZEqIw==";
+        };
     in {
         "MSwTpFDS" = _MSwTpFDS;
         "5sIfMhh2" = _5sIfMhh2;
@@ -188,6 +213,11 @@ let
         "Ykvp1265" = _Ykvp1265;
         "B6NUrZQA" = _B6NUrZQA;
         "rsTxDerG" = _rsTxDerG;
+        "14loKoXq" = _14loKoXq;
+        "W5JLR8AI" = _W5JLR8AI;
+        "XtUHqyLu" = _XtUHqyLu;
+        "Esvaj4YT" = _Esvaj4YT;
+        "tut8m0X6" = _tut8m0X6;
         "minecraft-1.12" = _wXAiPh5x;
         "minecraft-1.12.1" = _wXAiPh5x;
         "minecraft-1.12.2" = _wXAiPh5x;
@@ -261,6 +291,11 @@ let
         "minecraft-26.4-snapshot-4" = _Ykvp1265;
         "minecraft-26.4-snapshot-5" = _B6NUrZQA;
         "minecraft-26.4-snapshot-6" = _rsTxDerG;
+        "minecraft-26.4-snapshot-9" = _14loKoXq;
+        "minecraft-26.4-snapshot-10" = _W5JLR8AI;
+        "minecraft-26.4-pre-1" = _XtUHqyLu;
+        "minecraft-26.4-pre-2" = _Esvaj4YT;
+        "minecraft-26.4-pre-3" = _tut8m0X6;
         "pkg-1.0" = _MSwTpFDS;
         "pkg-1.1" = _5sIfMhh2;
         "pkg-1.2" = _5KARh8Wg;
@@ -292,7 +327,12 @@ let
         "pkg-26.4-snapshot-4" = _Ykvp1265;
         "pkg-26.4-snapshot-5" = _B6NUrZQA;
         "pkg-26.4-snapshot-6" = _rsTxDerG;
-        "default" = _rsTxDerG;
+        "pkg-26.4-snapshot-9" = _14loKoXq;
+        "pkg-26.4-snapshot-10" = _W5JLR8AI;
+        "pkg-26.4-pre-1" = _XtUHqyLu;
+        "pkg-26.4-pre-2" = _Esvaj4YT;
+        "pkg-26.4-pre-3" = _tut8m0X6;
+        "default" = _tut8m0X6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saturation++";

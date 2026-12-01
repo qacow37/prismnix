@@ -156,6 +156,16 @@ let
             "file" = "GoldEconomy-2.1.1.jar";
             "hash" = "sha512-SMnIe37suM9Q0s4xnCTHQcYTcrn0umKI9FsKKpkWoP3d4dDfFJBh/wYtW4GXRmlJoI6YTI5RUbWV3uFcbVghug==";
         };
+        _G0eFmEoG = {
+            "id" = "G0eFmEoG";
+            "file" = "GoldEconomy-2.1.3.jar";
+            "hash" = "sha512-MrKdb6QhRcaPpiRF4y53jtRruJMa/TMqFPhctQJKYhoYh2mqhE9dbZinDdyqMRfLHnHBKFV6OXe45lS2odoXzw==";
+        };
+        _YAnnNiiH = {
+            "id" = "YAnnNiiH";
+            "file" = "GoldEconomy-2.1.3.jar";
+            "hash" = "sha512-MrKdb6QhRcaPpiRF4y53jtRruJMa/TMqFPhctQJKYhoYh2mqhE9dbZinDdyqMRfLHnHBKFV6OXe45lS2odoXzw==";
+        };
     in {
         "PaUUkpTQ" = _PaUUkpTQ;
         "buemy1tv" = _buemy1tv;
@@ -188,6 +198,8 @@ let
         "NT4teKHB" = _NT4teKHB;
         "6PcKRq2Y" = _6PcKRq2Y;
         "xidnSL9O" = _xidnSL9O;
+        "G0eFmEoG" = _G0eFmEoG;
+        "YAnnNiiH" = _YAnnNiiH;
         "paper-1.18" = _fY19ZgUN;
         "paper-1.18.1" = _fY19ZgUN;
         "paper-1.18.2" = _fY19ZgUN;
@@ -214,12 +226,12 @@ let
         "paper-1.21.8" = _fY19ZgUN;
         "paper-1.21.9" = _fY19ZgUN;
         "paper-1.21.10" = _fY19ZgUN;
-        "paper-1.21.11" = _xidnSL9O;
-        "paper-26.1" = _xidnSL9O;
-        "paper-26.1.1" = _xidnSL9O;
-        "paper-26.1.2" = _xidnSL9O;
-        "paper-26.2" = _xidnSL9O;
-        "paper-26.3" = _xidnSL9O;
+        "paper-1.21.11" = _YAnnNiiH;
+        "paper-26.1" = _YAnnNiiH;
+        "paper-26.1.1" = _YAnnNiiH;
+        "paper-26.1.2" = _YAnnNiiH;
+        "paper-26.2" = _YAnnNiiH;
+        "paper-26.3" = _YAnnNiiH;
         "purpur-1.18" = _fY19ZgUN;
         "purpur-1.18.1" = _fY19ZgUN;
         "purpur-1.18.2" = _fY19ZgUN;
@@ -246,12 +258,12 @@ let
         "purpur-1.21.8" = _fY19ZgUN;
         "purpur-1.21.9" = _fY19ZgUN;
         "purpur-1.21.10" = _fY19ZgUN;
-        "purpur-1.21.11" = _xidnSL9O;
-        "purpur-26.1" = _xidnSL9O;
-        "purpur-26.1.1" = _xidnSL9O;
-        "purpur-26.1.2" = _xidnSL9O;
-        "purpur-26.2" = _xidnSL9O;
-        "purpur-26.3" = _xidnSL9O;
+        "purpur-1.21.11" = _YAnnNiiH;
+        "purpur-26.1" = _YAnnNiiH;
+        "purpur-26.1.1" = _YAnnNiiH;
+        "purpur-26.1.2" = _YAnnNiiH;
+        "purpur-26.2" = _YAnnNiiH;
+        "purpur-26.3" = _YAnnNiiH;
         "spigot-1.18" = _fY19ZgUN;
         "spigot-1.18.1" = _fY19ZgUN;
         "spigot-1.18.2" = _fY19ZgUN;
@@ -283,12 +295,12 @@ let
         "spigot-26.1.1" = _fY19ZgUN;
         "spigot-26.1.2" = _fY19ZgUN;
         "spigot-26.2" = _fY19ZgUN;
-        "folia-1.21.11" = _xidnSL9O;
-        "folia-26.1" = _xidnSL9O;
-        "folia-26.1.1" = _xidnSL9O;
-        "folia-26.1.2" = _xidnSL9O;
-        "folia-26.2" = _xidnSL9O;
-        "folia-26.3" = _xidnSL9O;
+        "folia-1.21.11" = _YAnnNiiH;
+        "folia-26.1" = _YAnnNiiH;
+        "folia-26.1.1" = _YAnnNiiH;
+        "folia-26.1.2" = _YAnnNiiH;
+        "folia-26.2" = _YAnnNiiH;
+        "folia-26.3" = _YAnnNiiH;
         "pkg-1.5" = _PaUUkpTQ;
         "pkg-1.5.1" = _buemy1tv;
         "pkg-1.5.2" = _3pU0JkQd;
@@ -320,7 +332,8 @@ let
         "pkg-2.0.0" = _NT4teKHB;
         "pkg-2.1.0" = _6PcKRq2Y;
         "pkg-2.1.1" = _xidnSL9O;
-        "default" = _xidnSL9O;
+        "pkg-2.1.3" = _YAnnNiiH;
+        "default" = _YAnnNiiH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thegoldeconomy";

@@ -206,6 +206,36 @@ let
             "file" = "wilderflowers-1.2.0+26.3-neoforge.jar";
             "hash" = "sha512-bRdVoIVKGMFvHoJ1ZsB8cEtRosDPqjyJgZdk2VB/UQFTug9ss1UQzNyNGQdGkvQmMq7DDXe6AiTJf0zaNg5wsw==";
         };
+        _QWkkXSbv = {
+            "id" = "QWkkXSbv";
+            "file" = "wilderflowers-1.3.0+1.21.1-fabric.jar";
+            "hash" = "sha512-Rhy5sS44yd7cq5TnO+2YNjceuljX2DN7SJ5sUmiTj5cIhJGHwrXhLutVb9cSxz/jcRuBpkWkhyFhfnXRiSdeVw==";
+        };
+        _Poq7UJhp = {
+            "id" = "Poq7UJhp";
+            "file" = "wilderflowers-1.3.0+1.21.1-neoforge.jar";
+            "hash" = "sha512-T/Y6Dk7mXYfGQxxiTaClDFjDkO/S+/8oyzos6Pm/H0VujPQCRg+bugFWpY9I8OFI19kiJkdLN2MCCbDsMapW2w==";
+        };
+        _p69Y4DOk = {
+            "id" = "p69Y4DOk";
+            "file" = "wilderflowers-1.3.0+26.1.2-fabric.jar";
+            "hash" = "sha512-WBrL/bwZ6ObSEHuJUk+4+F/eT8GQbe40DRzj3/oFJjcE+P0y8k6ijJZuFLXv/ATjCt8JiIKVAOaXQ0KMHORZBg==";
+        };
+        _EZxMusEm = {
+            "id" = "EZxMusEm";
+            "file" = "wilderflowers-1.3.0+26.1.2-neoforge.jar";
+            "hash" = "sha512-kiJ3GOb6NXFbJKh5CWINnr1UU5QdzKzKXC4EDyLDHm9R0TgLV/KloEGivzT539yKg/v786L4J8cbYBf9ELyIUA==";
+        };
+        _PK7OPNUp = {
+            "id" = "PK7OPNUp";
+            "file" = "wilderflowers-1.3.0+26.3-fabric.jar";
+            "hash" = "sha512-zJWowc3XR9LQhJhnIbVQeKwj6XN6+dsBiAh0oG2kF74wTDRWb6id5T+rNojiFGqsUQC4hgKtGvceR9EgmIAEfQ==";
+        };
+        _ncsRolXM = {
+            "id" = "ncsRolXM";
+            "file" = "wilderflowers-1.3.0+26.3-neoforge.jar";
+            "hash" = "sha512-4TeKFixeSuYo5ig4pepJklkGPyDSpKg1F6EBWjTi8tSchdnIo6AMuc+Cos3IKOBq0VRmRY6BeD1Mo9IXwHIENg==";
+        };
     in {
         "yUWTwENz" = _yUWTwENz;
         "8aYgMj5g" = _8aYgMj5g;
@@ -248,22 +278,28 @@ let
         "d6xHhmC2" = _d6xHhmC2;
         "O0841ZHq" = _O0841ZHq;
         "O5dJEkAZ" = _O5dJEkAZ;
+        "QWkkXSbv" = _QWkkXSbv;
+        "Poq7UJhp" = _Poq7UJhp;
+        "p69Y4DOk" = _p69Y4DOk;
+        "EZxMusEm" = _EZxMusEm;
+        "PK7OPNUp" = _PK7OPNUp;
+        "ncsRolXM" = _ncsRolXM;
         "forge-1.20.1" = _ckMiX7UM;
         "forge-1.19.2" = _8aYgMj5g;
         "neoforge-1.20.1" = _ckMiX7UM;
-        "neoforge-1.21.1" = _yWhjRH1D;
+        "neoforge-1.21.1" = _Poq7UJhp;
         "neoforge-1.21.10" = _IPKatUk8;
         "neoforge-1.21.9" = _IPKatUk8;
         "neoforge-1.21" = _lLvqNv3H;
         "neoforge-1.21.11" = _jlK15XQO;
         "neoforge-26.1" = _HZHFbw3I;
         "neoforge-26.1.1" = _HZHFbw3I;
-        "neoforge-26.1.2" = _d6xHhmC2;
-        "neoforge-26.2" = _d6xHhmC2;
-        "neoforge-26.3" = _O5dJEkAZ;
+        "neoforge-26.1.2" = _EZxMusEm;
+        "neoforge-26.2" = _EZxMusEm;
+        "neoforge-26.3" = _ncsRolXM;
         "fabric-1.20.1" = _FKFRsvZF;
         "fabric-1.21" = _oZwwEqaj;
-        "fabric-1.21.1" = _sVBmpMni;
+        "fabric-1.21.1" = _QWkkXSbv;
         "fabric-1.21.9" = _CnriYlNB;
         "fabric-1.21.10" = _CnriYlNB;
         "fabric-25w46a" = _oymvmhap;
@@ -287,11 +323,11 @@ let
         "fabric-26.1-rc-3" = _phDXjyRx;
         "fabric-26.1" = _coR2UYtc;
         "fabric-26.1.1" = _coR2UYtc;
-        "fabric-26.1.2" = _dP6U3aJ3;
+        "fabric-26.1.2" = _p69Y4DOk;
         "fabric-26.2-rc-1" = _coR2UYtc;
         "fabric-26.2-rc-2" = _coR2UYtc;
-        "fabric-26.2" = _dP6U3aJ3;
-        "fabric-26.3" = _O0841ZHq;
+        "fabric-26.2" = _p69Y4DOk;
+        "fabric-26.3" = _PK7OPNUp;
         "pkg-1.0.0+1.20.1-forge" = _yUWTwENz;
         "pkg-1.0.0+1.19.2-forge" = _8aYgMj5g;
         "pkg-1.0.0+1.20.1-fabric" = _8LSeauEV;
@@ -333,7 +369,13 @@ let
         "pkg-1.2.0+26.1.2-neoforge" = _d6xHhmC2;
         "pkg-1.2.0+26.3-fabric" = _O0841ZHq;
         "pkg-1.2.0+26.3-neoforge" = _O5dJEkAZ;
-        "default" = _O5dJEkAZ;
+        "pkg-1.3.0+1.21.1-fabric" = _QWkkXSbv;
+        "pkg-1.3.0+1.21.1-neoforge" = _Poq7UJhp;
+        "pkg-1.3.0+26.1.2-fabric" = _p69Y4DOk;
+        "pkg-1.3.0+26.1.2-neoforge" = _EZxMusEm;
+        "pkg-1.3.0+26.3-fabric" = _PK7OPNUp;
+        "pkg-1.3.0+26.3-neoforge" = _ncsRolXM;
+        "default" = _ncsRolXM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wilder-flowers";

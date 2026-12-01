@@ -426,6 +426,11 @@ let
             "file" = "titanium-26.1.2-4.0.18.jar";
             "hash" = "sha512-0I6FBY3HQ6Dnq0AuHF16pnV9eKWfr79OPhTMIaIEtVxyEZFkojT25/eMLKJtgARvIqnmCUHGM+axPVu7fqjkCQ==";
         };
+        _fsFYHbBa = {
+            "id" = "fsFYHbBa";
+            "file" = "titanium-1.21-4.0.57.jar";
+            "hash" = "sha512-RfcEFXN6qdqcfVxZdcAgwEGlSfMRL7fEVHcs6vnec4mByiQkOHNBZP3pLtRRBLd/ccKpPLnIOJMtHy8+SGlDwg==";
+        };
     in {
         "C671K5PG" = _C671K5PG;
         "f8zZ2kK5" = _f8zZ2kK5;
@@ -512,13 +517,14 @@ let
         "rPEGFqrv" = _rPEGFqrv;
         "ipoFMkfv" = _ipoFMkfv;
         "GNVaITfB" = _GNVaITfB;
+        "fsFYHbBa" = _fsFYHbBa;
         "forge-1.19.2" = _C671K5PG;
         "forge-1.18.2" = _f8zZ2kK5;
         "forge-1.14.4" = _pJxuKoTg;
         "forge-1.16.5" = _U2ihcjtm;
         "forge-1.20.1" = _Hiz07O4L;
-        "neoforge-1.21" = _ipoFMkfv;
-        "neoforge-1.21.1" = _ipoFMkfv;
+        "neoforge-1.21" = _fsFYHbBa;
+        "neoforge-1.21.1" = _fsFYHbBa;
         "neoforge-26.1.2" = _GNVaITfB;
         "pkg-3.7.3" = _C671K5PG;
         "pkg-3.5.9" = _f8zZ2kK5;
@@ -605,7 +611,8 @@ let
         "pkg-1.21-4.0.53" = _rPEGFqrv;
         "pkg-1.21-4.0.56" = _ipoFMkfv;
         "pkg-26.1.2-4.0.18" = _GNVaITfB;
-        "default" = _GNVaITfB;
+        "pkg-1.21-4.0.57" = _fsFYHbBa;
+        "default" = _fsFYHbBa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "titanium";

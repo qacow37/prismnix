@@ -26,12 +26,18 @@ let
             "file" = "elytraindicators-0.2.0+26.2.jar";
             "hash" = "sha512-ey650t1d5EOfKGPbqNf5dur1DpJCfvnwYwb0gv9PNYGCQMdwCDlN6K4F5laqu8tJthZOJGXXboLRHj6BtG1EyA==";
         };
+        _VpqRq1kt = {
+            "id" = "VpqRq1kt";
+            "file" = "ElytraIndicators-0.2.0+26.3.jar";
+            "hash" = "sha512-aD96FAeBk6fUHOQ2Qjl4IzM7mjGWgzKvutxNcxDUnXNuBK33gzhzku6xSYJgfYs0rek8My1hRFx2LHzBIQVopQ==";
+        };
     in {
         "kG6RF7yM" = _kG6RF7yM;
         "GhuxT9UO" = _GhuxT9UO;
         "YXjCTDzn" = _YXjCTDzn;
         "tpx0lkBZ" = _tpx0lkBZ;
         "6NxNbHWm" = _6NxNbHWm;
+        "VpqRq1kt" = _VpqRq1kt;
         "fabric-1.21.8" = _GhuxT9UO;
         "fabric-1.21.9" = _YXjCTDzn;
         "fabric-1.21.10" = _YXjCTDzn;
@@ -40,12 +46,14 @@ let
         "fabric-26.1.1" = _tpx0lkBZ;
         "fabric-26.1.2" = _tpx0lkBZ;
         "fabric-26.2" = _6NxNbHWm;
+        "fabric-26.3" = _VpqRq1kt;
         "pkg-0.1.0+1.21.8" = _kG6RF7yM;
         "pkg-0.2.0+1.21.8" = _GhuxT9UO;
         "pkg-0.2.0+1.21.9" = _YXjCTDzn;
         "pkg-0.2.0+26.1" = _tpx0lkBZ;
         "pkg-0.2.0+26.2" = _6NxNbHWm;
-        "default" = _6NxNbHWm;
+        "pkg-0.2.0+26.3" = _VpqRq1kt;
+        "default" = _VpqRq1kt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-indicators";

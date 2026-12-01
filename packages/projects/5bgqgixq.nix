@@ -56,6 +56,11 @@ let
             "file" = "emi_create_schematics-1.1.0.jar";
             "hash" = "sha512-wlxcCndZ1DeQx4UxXjlL+BsGTHl3W9AyeE1FiKzTr8433U5Dvk0tuHlWG5t4UyRbf595tf/EAzOpcDyP8Ab4aA==";
         };
+        _hGVRaiQ5 = {
+            "id" = "hGVRaiQ5";
+            "file" = "emi_create_schematics-1.1.1.jar";
+            "hash" = "sha512-vHHmv72P/lutkDgwLcwVXfX+JWARzB7Fok13AV7ITr5GzSnUNv8iJ+uU38BNwo66NYqlCrglz/WlZBycaWnw8g==";
+        };
     in {
         "5Yry0o9f" = _5Yry0o9f;
         "y7hFgDPp" = _y7hFgDPp;
@@ -68,6 +73,7 @@ let
         "lTjSdvox" = _lTjSdvox;
         "2NUcJSCw" = _2NUcJSCw;
         "opyfkMHl" = _opyfkMHl;
+        "hGVRaiQ5" = _hGVRaiQ5;
         "forge-1.19.2" = _5Yry0o9f;
         "forge-1.19.3" = _5Yry0o9f;
         "forge-1.19.4" = _5Yry0o9f;
@@ -80,7 +86,7 @@ let
         "fabric-1.20.1" = _gWlEw051;
         "fabric-1.19.2" = _2PJ6uyUh;
         "neoforge-1.21" = _XhimCTHT;
-        "neoforge-1.21.1" = _opyfkMHl;
+        "neoforge-1.21.1" = _hGVRaiQ5;
         "neoforge-1.21.2" = _lTjSdvox;
         "neoforge-1.21.3" = _lTjSdvox;
         "neoforge-1.21.4" = _lTjSdvox;
@@ -96,7 +102,8 @@ let
         "pkg-1.0.3" = _lTjSdvox;
         "pkg-1.0.4" = _2NUcJSCw;
         "pkg-1.1.0" = _opyfkMHl;
-        "default" = _opyfkMHl;
+        "pkg-1.1.1" = _hGVRaiQ5;
+        "default" = _hGVRaiQ5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "emi-create-schematics";

@@ -66,6 +66,11 @@ let
             "file" = "enhanced_ore_variety-1.21.1-fabric-3.0.0.jar";
             "hash" = "sha512-mJwB1RMpYz319lUDLS2UJ388QfySKh9hve0aR8UgSRAUPdL7CzS9i1C7YhNNzinQJO8sl42ma4pBDvqppqYP5g==";
         };
+        _HNxR6VTx = {
+            "id" = "HNxR6VTx";
+            "file" = "enhanced_ore_variety-26.1.2-fabric-3.0.0.jar";
+            "hash" = "sha512-ecFafZywoZbjoZ39aoThppqld9LPehR4IAvpDup44+PTVpL+RxyTBPewAjxVE2k9puVp8bQqKZJN+bjHl+TaKg==";
+        };
     in {
         "QrLeYDTQ" = _QrLeYDTQ;
         "SztFJjGb" = _SztFJjGb;
@@ -80,6 +85,7 @@ let
         "acGwONuk" = _acGwONuk;
         "OkfTwElG" = _OkfTwElG;
         "jrFXsxGk" = _jrFXsxGk;
+        "HNxR6VTx" = _HNxR6VTx;
         "forge-1.20.1" = _9lwBt78K;
         "neoforge-1.21.1" = _IebvE9hK;
         "neoforge-26.1.2" = _F4cQsthi;
@@ -88,6 +94,7 @@ let
         "fabric-1.20.1" = _OkfTwElG;
         "fabric-1.21" = _jrFXsxGk;
         "fabric-1.21.1" = _jrFXsxGk;
+        "fabric-26.1.2" = _HNxR6VTx;
         "pkg-1.20.1-1.0.0" = _QrLeYDTQ;
         "pkg-1.1.0" = _SztFJjGb;
         "pkg-2.0.0" = _5pct11qx;
@@ -101,7 +108,8 @@ let
         "pkg-26.3-neoforge-3.0.0" = _acGwONuk;
         "pkg-1.20.1-fabric-3.0.0" = _OkfTwElG;
         "pkg-1.21.1-fabric-3.0.0" = _jrFXsxGk;
-        "default" = _jrFXsxGk;
+        "pkg-26.1.2-fabric-3.0.0" = _HNxR6VTx;
+        "default" = _HNxR6VTx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mar-mars-enhanced-ore-variety";

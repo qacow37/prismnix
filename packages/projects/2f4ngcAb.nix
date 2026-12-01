@@ -36,6 +36,21 @@ let
             "file" = "createportalintegration-neoforge-0.0.2+1.21.1.jar";
             "hash" = "sha512-upsHnE+z9TMXD4XFuQ1dBsJloGUysYg+wyE07dRYH0PWojWOr6t4mjHfKfjrhgcSg1XSJ7jwemwHmhUpcDDBsg==";
         };
+        _GU7opZp1 = {
+            "id" = "GU7opZp1";
+            "file" = "createportalintegration-fabric-0.0.3+1.20.1.jar";
+            "hash" = "sha512-ArR3P/AWtuh4xbnSwMv8dM4bFoR3acx2yKPKcxrHQoQuPHqH/GXJTSMcU0sm9c28I6xTA+jbN4o9C+vZi4eWcQ==";
+        };
+        _OIUa2Zfq = {
+            "id" = "OIUa2Zfq";
+            "file" = "createportalintegration-forge-0.0.3+1.20.1.jar";
+            "hash" = "sha512-O8Qh6CF9hfToEFDrH/FVEVex5eLKW3cAtnHqYTRWA7l8X2WUaIvlgHZ3i4AEz87/lAfHoL9/JHxISXEF0ekYyg==";
+        };
+        _8KkLAqoh = {
+            "id" = "8KkLAqoh";
+            "file" = "createportalintegration-neoforge-0.0.3+1.21.1.jar";
+            "hash" = "sha512-NfVKV7tMaIbJ7UgwKsExGHVgqrUb13KrI6Kj8QRwILaVPjLzRY164ngia8RgGffTW1Y2PzV2VwmLggN4q9R2tw==";
+        };
     in {
         "guTFScXT" = _guTFScXT;
         "RBSI5Y9l" = _RBSI5Y9l;
@@ -44,15 +59,20 @@ let
         "HCJ1xhSS" = _HCJ1xhSS;
         "CftsqPN8" = _CftsqPN8;
         "9aYZ3m1j" = _9aYZ3m1j;
-        "fabric-1.20.1" = _HCJ1xhSS;
-        "forge-1.20.1" = _CftsqPN8;
-        "neoforge-1.20.1" = _CftsqPN8;
-        "neoforge-1.21.1" = _9aYZ3m1j;
+        "GU7opZp1" = _GU7opZp1;
+        "OIUa2Zfq" = _OIUa2Zfq;
+        "8KkLAqoh" = _8KkLAqoh;
+        "fabric-1.20.1" = _GU7opZp1;
+        "forge-1.20.1" = _OIUa2Zfq;
+        "neoforge-1.20.1" = _OIUa2Zfq;
+        "neoforge-1.21.1" = _8KkLAqoh;
         "pkg-0.0.1+0.5+1.20.1" = _RBSI5Y9l;
         "pkg-0.0.1+6.0+1.20.1" = _KDuwHprL;
         "pkg-0.0.2+6.0+1.20.1" = _CftsqPN8;
         "pkg-0.0.2+1.21.1" = _9aYZ3m1j;
-        "default" = _9aYZ3m1j;
+        "pkg-0.0.3+1.20.1" = _OIUa2Zfq;
+        "pkg-0.0.3+1.21.1" = _8KkLAqoh;
+        "default" = _8KkLAqoh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "createportalintegration";

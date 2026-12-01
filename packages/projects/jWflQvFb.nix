@@ -91,6 +91,11 @@ let
             "file" = "thoriumreactors-1.20.1-0.2r.jar";
             "hash" = "sha512-bXAV4J8sU6nBMUc9VZrAIXqpf5OjG0h4eyet6C8tpVwwlLE4975eP6Dm2ZDxcd/OGcPJA8VU7pwo0kejFEaMog==";
         };
+        _SYc2Hhd5 = {
+            "id" = "SYc2Hhd5";
+            "file" = "thoriumreactors-1.20.1-0.2.1r.jar";
+            "hash" = "sha512-glnTHvYOPJcegGbM2dkQeJ63OMNLderjx9ZPigSW+FZIaCKjOkg6PjcV7TodL8pH9Mo37T8HtW/1GXPVs5+v4A==";
+        };
     in {
         "Tow3ojrx" = _Tow3ojrx;
         "OdUevwiu" = _OdUevwiu;
@@ -110,8 +115,9 @@ let
         "GwsMZfaY" = _GwsMZfaY;
         "1nVbhKea" = _1nVbhKea;
         "2qoH0dJq" = _2qoH0dJq;
+        "SYc2Hhd5" = _SYc2Hhd5;
         "forge-1.19.2" = _iMUBFFP6;
-        "forge-1.20.1" = _2qoH0dJq;
+        "forge-1.20.1" = _SYc2Hhd5;
         "neoforge-1.20.1" = _1nVbhKea;
         "pkg-0.1b" = _Tow3ojrx;
         "pkg-0.1.1b" = _8xUKwzHp;
@@ -124,7 +130,8 @@ let
         "pkg-0.1.7b" = _GwsMZfaY;
         "pkg-0.1.7.1b" = _1nVbhKea;
         "pkg-0.2r" = _2qoH0dJq;
-        "default" = _2qoH0dJq;
+        "pkg-0.2.1r" = _SYc2Hhd5;
+        "default" = _SYc2Hhd5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thorium-reactors";

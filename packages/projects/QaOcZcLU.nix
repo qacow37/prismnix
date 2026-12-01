@@ -101,6 +101,11 @@ let
             "file" = "flashback_neoforge_fixed-1.0.21.jar";
             "hash" = "sha512-aKsPSS2Vc+DwpA38t3UzPGpbLfuIYDg/mbUO/0lSRrzKDbSul4vt06eSzUoBMDtZSl3VYMTZPWx3gE/WPW6ARA==";
         };
+        _CoFWaho0 = {
+            "id" = "CoFWaho0";
+            "file" = "flashback_neoforge_fixed-1.0.22.jar";
+            "hash" = "sha512-vKbUlam0msNpXSMFvmhO1YuGG+LYWHbkadePs3b6zHQ2hJftTxLRCAnZxJamUHTbx+W8+JGovwWoUDYIbs+2Gg==";
+        };
     in {
         "1jyfM86i" = _1jyfM86i;
         "jkKEMN2l" = _jkKEMN2l;
@@ -122,7 +127,8 @@ let
         "Fglj63ER" = _Fglj63ER;
         "T1EQzJb7" = _T1EQzJb7;
         "riCakw9a" = _riCakw9a;
-        "neoforge-1.21.1" = _riCakw9a;
+        "CoFWaho0" = _CoFWaho0;
+        "neoforge-1.21.1" = _CoFWaho0;
         "pkg-1.0.0" = _1jyfM86i;
         "pkg-1.0.1" = _jkKEMN2l;
         "pkg-1.0.2" = _QscqR2CN;
@@ -143,7 +149,8 @@ let
         "pkg-1.0.19" = _Fglj63ER;
         "pkg-1.0.20" = _T1EQzJb7;
         "pkg-1.0.21" = _riCakw9a;
-        "default" = _riCakw9a;
+        "pkg-1.0.22" = _CoFWaho0;
+        "default" = _CoFWaho0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flashback-neoforge-fixed";

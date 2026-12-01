@@ -131,6 +131,16 @@ let
             "file" = "ocelotsignmod-1.0.2-26.1.2-Fabric.jar";
             "hash" = "sha512-v+/FBIidD11Db79h3xOxRz4CRrAyepctr1kOUxNRzMN+NtCEbIzeLHsd6w8UDxiuchg0FxduEbf6N/RgCWzPWQ==";
         };
+        _5FUxobyv = {
+            "id" = "5FUxobyv";
+            "file" = "ocelotsignmod-1.0.2-26.2-Fabric.jar";
+            "hash" = "sha512-FYNNRTrYKh9j8cDeRrM6NOC2Ed2QuXNbAxw+axLynrCRPmX8lFoZCRNFCfsDYRIRkw71iwM5NXhvk8keE/eQYQ==";
+        };
+        _ZpZdlW9P = {
+            "id" = "ZpZdlW9P";
+            "file" = "ocelotsignmod-1.0.2-26.3-Fabric.jar";
+            "hash" = "sha512-kwsqc4yufkfRAB+fzrkQXFUcfOpcDgUjW60/vN6E8MifoqJysgSd3oDLmYS6+GHuBijMpe6kRVfOYKBlipn9Xw==";
+        };
     in {
         "2hbx3fOY" = _2hbx3fOY;
         "KudoJ4eY" = _KudoJ4eY;
@@ -158,6 +168,8 @@ let
         "VDFAWKaV" = _VDFAWKaV;
         "FQkIP4df" = _FQkIP4df;
         "s11YYKlO" = _s11YYKlO;
+        "5FUxobyv" = _5FUxobyv;
+        "ZpZdlW9P" = _ZpZdlW9P;
         "fabric-1.20.1" = _5WMFzoLz;
         "fabric-1.20.4" = _PIFt8D6K;
         "fabric-1.21.1" = _NK3aAUMx;
@@ -167,6 +179,8 @@ let
         "fabric-26.1.2" = _s11YYKlO;
         "fabric-1.21.11" = _FQkIP4df;
         "fabric-1.19.4" = _FYhLkKUz;
+        "fabric-26.2" = _5FUxobyv;
+        "fabric-26.3" = _ZpZdlW9P;
         "pkg-1.0.0-beta.1+mc1.20.1" = _2hbx3fOY;
         "pkg-1.0.0-beta.1+mc1.20.4" = _KudoJ4eY;
         "pkg-1.0.0-beta.1+mc1.21.1" = _UAVKq07T;
@@ -193,7 +207,9 @@ let
         "pkg-1.0.2+mc1.21.8" = _VDFAWKaV;
         "pkg-1.0.2+mc1.21.11" = _FQkIP4df;
         "pkg-1.0.2+mc26.1.2" = _s11YYKlO;
-        "default" = _s11YYKlO;
+        "pkg-1.0.2+mc26.2" = _5FUxobyv;
+        "pkg-1.0.2+mc26.3" = _ZpZdlW9P;
+        "default" = _ZpZdlW9P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ocelotsignmod";

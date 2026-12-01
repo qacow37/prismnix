@@ -96,6 +96,11 @@ let
             "file" = "BetterAFK-2.11.0.jar";
             "hash" = "sha512-OfjQ7xs3ihJqwuEpDQkUh483TU1lvsCdu1C+OPE1NXv4MxgFGYy+GB9CEk/DVIA21EF7HGN35z6oljNLb0cG6w==";
         };
+        _PvRNnLiw = {
+            "id" = "PvRNnLiw";
+            "file" = "BetterAFK-2.12.0.jar";
+            "hash" = "sha512-wOqGEmJpaiwldCcT9CKXS8nQ1E56Yu41eSrO2qzGWLlqPhtpXnF0gWn0xBP0yVEfov+4kgHozUNNe1IDu0esPw==";
+        };
     in {
         "iMF6aTa2" = _iMF6aTa2;
         "xjnrwTaL" = _xjnrwTaL;
@@ -116,6 +121,7 @@ let
         "kFkV6e4X" = _kFkV6e4X;
         "nHM4E3XS" = _nHM4E3XS;
         "NJA7XMKt" = _NJA7XMKt;
+        "PvRNnLiw" = _PvRNnLiw;
         "bukkit-1.21.1" = _ZIPpoJN5;
         "bukkit-1.21.2" = _ZIPpoJN5;
         "bukkit-1.21.3" = _ZIPpoJN5;
@@ -130,11 +136,11 @@ let
         "paper-1.21" = _ZIPpoJN5;
         "paper-1.21.10" = _ZIPpoJN5;
         "paper-1.21.11" = _ZIPpoJN5;
-        "paper-26.3" = _NJA7XMKt;
-        "paper-26.1" = _NJA7XMKt;
-        "paper-26.1.1" = _NJA7XMKt;
-        "paper-26.1.2" = _NJA7XMKt;
-        "paper-26.2" = _NJA7XMKt;
+        "paper-26.3" = _PvRNnLiw;
+        "paper-26.1" = _PvRNnLiw;
+        "paper-26.1.1" = _PvRNnLiw;
+        "paper-26.1.2" = _PvRNnLiw;
+        "paper-26.2" = _PvRNnLiw;
         "purpur-1.21.1" = _ZIPpoJN5;
         "purpur-1.21.2" = _ZIPpoJN5;
         "purpur-1.21.3" = _ZIPpoJN5;
@@ -142,11 +148,11 @@ let
         "purpur-1.21" = _ZIPpoJN5;
         "purpur-1.21.10" = _ZIPpoJN5;
         "purpur-1.21.11" = _ZIPpoJN5;
-        "purpur-26.3" = _NJA7XMKt;
-        "purpur-26.1" = _NJA7XMKt;
-        "purpur-26.1.1" = _NJA7XMKt;
-        "purpur-26.1.2" = _NJA7XMKt;
-        "purpur-26.2" = _NJA7XMKt;
+        "purpur-26.3" = _PvRNnLiw;
+        "purpur-26.1" = _PvRNnLiw;
+        "purpur-26.1.1" = _PvRNnLiw;
+        "purpur-26.1.2" = _PvRNnLiw;
+        "purpur-26.2" = _PvRNnLiw;
         "spigot-1.21.1" = _ZIPpoJN5;
         "spigot-1.21.2" = _ZIPpoJN5;
         "spigot-1.21.3" = _ZIPpoJN5;
@@ -154,11 +160,11 @@ let
         "spigot-1.21" = _ZIPpoJN5;
         "spigot-1.21.10" = _ZIPpoJN5;
         "spigot-1.21.11" = _ZIPpoJN5;
-        "folia-26.1" = _NJA7XMKt;
-        "folia-26.1.1" = _NJA7XMKt;
-        "folia-26.1.2" = _NJA7XMKt;
-        "folia-26.2" = _NJA7XMKt;
-        "folia-26.3" = _NJA7XMKt;
+        "folia-26.1" = _PvRNnLiw;
+        "folia-26.1.1" = _PvRNnLiw;
+        "folia-26.1.2" = _PvRNnLiw;
+        "folia-26.2" = _PvRNnLiw;
+        "folia-26.3" = _PvRNnLiw;
         "pkg-1.0" = _iMF6aTa2;
         "pkg-b2.0" = _xjnrwTaL;
         "pkg-2.0" = _iS1xIvgV;
@@ -178,7 +184,8 @@ let
         "pkg-2.9.2" = _kFkV6e4X;
         "pkg-2.10.0" = _nHM4E3XS;
         "pkg-2.11.0" = _NJA7XMKt;
-        "default" = _NJA7XMKt;
+        "pkg-2.12.0" = _PvRNnLiw;
+        "default" = _PvRNnLiw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterafk";

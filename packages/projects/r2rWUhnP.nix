@@ -196,6 +196,11 @@ let
             "file" = "AdChimneys-1.21.1-11.1.15.0-NeoForge-build.1399.jar";
             "hash" = "sha512-9az8WLMlCWeajAkVDp/Cck1bb/gzKydmhnya6LV98Jl92CgIY5y+4UYEvPc//FcMFOyrj3S/cqPlQI+HLu2PqA==";
         };
+        _zGemnbDu = {
+            "id" = "zGemnbDu";
+            "file" = "AdChimneys-1.20.1-10.1.36.0-build.2396.jar";
+            "hash" = "sha512-PVDI07Kyip20oI9bMgVGVxfdOV0yoZdj4MHZHocaaFTryFKuqG1wHkYrba1bhYth4Ex/745zeWZMNZxCxypDEw==";
+        };
     in {
         "jvhEHBRv" = _jvhEHBRv;
         "DKAG5gSO" = _DKAG5gSO;
@@ -236,10 +241,11 @@ let
         "nGGi74WL" = _nGGi74WL;
         "cbTISzb8" = _cbTISzb8;
         "PVk4x3AZ" = _PVk4x3AZ;
+        "zGemnbDu" = _zGemnbDu;
         "fabric-26.2" = _OZURCoPq;
         "fabric-26.3" = _VpcvOCw3;
         "forge-26.2" = _wsGyIcEm;
-        "forge-1.20.1" = _cbTISzb8;
+        "forge-1.20.1" = _zGemnbDu;
         "forge-26.3" = _syoulFH7;
         "neoforge-26.2" = _CsaAlyxc;
         "neoforge-1.21.1" = _PVk4x3AZ;
@@ -268,7 +274,8 @@ let
         "pkg-26.3.0.2" = _nGGi74WL;
         "pkg-10.1.35.0" = _cbTISzb8;
         "pkg-11.1.15.0" = _PVk4x3AZ;
-        "default" = _PVk4x3AZ;
+        "pkg-10.1.36.0" = _zGemnbDu;
+        "default" = _zGemnbDu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-chimneys";

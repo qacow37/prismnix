@@ -176,6 +176,16 @@ let
             "file" = "ketkets-player-shops-4.7.jar";
             "hash" = "sha512-lTJVCC6qo4Wc36YuC4FXo7R1/5PQP3MYhs2n6ceVoQfwalLF6/KFwwONCY21nTKTuUOxD7nvHvKoBFZo7qvwbQ==";
         };
+        _Gb06C7p2 = {
+            "id" = "Gb06C7p2";
+            "file" = "playershops-v4.8.zip";
+            "hash" = "sha512-Ob8oLTjnLXYGfyeBzXnG+JTwgL5jKq+5qrQv6cq07td8ogN5IHrwogv4LRQ/EMXMiY032ZEdPfk6p45ptHUkWQ==";
+        };
+        _c4E8toRQ = {
+            "id" = "c4E8toRQ";
+            "file" = "playershops-v4.8+mod.jar";
+            "hash" = "sha512-98m5jXjOspikIaKn3BTAoSD9fCwCRRBQy7PJ7mipoJ/wPo7je5N1hAlS/FpUos9ByLtlvyrt8lphLE+5a81R1A==";
+        };
     in {
         "w1LHMWrt" = _w1LHMWrt;
         "r90WTEjC" = _r90WTEjC;
@@ -212,6 +222,8 @@ let
         "4are1fKw" = _4are1fKw;
         "oBR8QLdW" = _oBR8QLdW;
         "9axIJBvQ" = _9axIJBvQ;
+        "Gb06C7p2" = _Gb06C7p2;
+        "c4E8toRQ" = _c4E8toRQ;
         "datapack-1.19.4" = _r90WTEjC;
         "datapack-1.20" = _r90WTEjC;
         "datapack-1.20.1" = _r90WTEjC;
@@ -233,7 +245,7 @@ let
         "datapack-26.1.1" = _6EILA1ly;
         "datapack-26.1.2" = _6EILA1ly;
         "datapack-26.2" = _6EILA1ly;
-        "datapack-26.3" = _oBR8QLdW;
+        "datapack-26.3" = _Gb06C7p2;
         "fabric-1.20.3" = _TChv3yei;
         "fabric-1.20.4" = _TChv3yei;
         "fabric-1.21" = _bRazYGU6;
@@ -251,7 +263,7 @@ let
         "fabric-26.1.1" = _4are1fKw;
         "fabric-26.1.2" = _4are1fKw;
         "fabric-26.2" = _4are1fKw;
-        "fabric-26.3" = _9axIJBvQ;
+        "fabric-26.3" = _c4E8toRQ;
         "forge-1.20.3" = _TChv3yei;
         "forge-1.20.4" = _TChv3yei;
         "forge-1.21" = _bRazYGU6;
@@ -269,7 +281,7 @@ let
         "forge-26.1.1" = _4are1fKw;
         "forge-26.1.2" = _4are1fKw;
         "forge-26.2" = _4are1fKw;
-        "forge-26.3" = _9axIJBvQ;
+        "forge-26.3" = _c4E8toRQ;
         "quilt-1.20.3" = _TChv3yei;
         "quilt-1.20.4" = _TChv3yei;
         "quilt-1.21" = _bRazYGU6;
@@ -287,7 +299,7 @@ let
         "quilt-26.1.1" = _4are1fKw;
         "quilt-26.1.2" = _4are1fKw;
         "quilt-26.2" = _4are1fKw;
-        "quilt-26.3" = _9axIJBvQ;
+        "quilt-26.3" = _c4E8toRQ;
         "neoforge-1.21.3" = _oLl9VJPd;
         "neoforge-1.21.4" = _oLl9VJPd;
         "neoforge-1.21.2" = _oLl9VJPd;
@@ -302,7 +314,7 @@ let
         "neoforge-26.1.1" = _4are1fKw;
         "neoforge-26.1.2" = _4are1fKw;
         "neoforge-26.2" = _4are1fKw;
-        "neoforge-26.3" = _9axIJBvQ;
+        "neoforge-26.3" = _c4E8toRQ;
         "pkg-v0.2" = _w1LHMWrt;
         "pkg-0.5" = _r90WTEjC;
         "pkg-1" = _3ERC6kpI;
@@ -337,7 +349,9 @@ let
         "pkg-4.6+mod" = _4are1fKw;
         "pkg-4.7" = _oBR8QLdW;
         "pkg-4.7+mod" = _9axIJBvQ;
-        "default" = _9axIJBvQ;
+        "pkg-4.8" = _Gb06C7p2;
+        "pkg-4.8+mod" = _c4E8toRQ;
+        "default" = _c4E8toRQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ketkets-player-shops";

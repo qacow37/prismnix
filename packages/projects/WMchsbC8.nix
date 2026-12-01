@@ -116,6 +116,11 @@ let
             "file" = "hextrapats-1.10.1+1.20.1.jar";
             "hash" = "sha512-509puS8JcjqSEkAQN3yDuI+i1NxKDwr88rHv5NZgZvFtuKwVsbVpvtRNiN652tJGmjpP/8wRRkJzPjYxJQC9EQ==";
         };
+        _RNm0EG5M = {
+            "id" = "RNm0EG5M";
+            "file" = "hextrapats-1.10.2+1.20.1.jar";
+            "hash" = "sha512-BuTtex7sz5dos/hcAdJss86we8DbYyYj7UMHx2FVJLwKxeffr+rXJhLneHkNmJH1sAULZhoMrHlxWL/Vcht4Tw==";
+        };
     in {
         "3hnahca1" = _3hnahca1;
         "ocDpGvGz" = _ocDpGvGz;
@@ -140,7 +145,8 @@ let
         "6Ii3jN4n" = _6Ii3jN4n;
         "H6GZVOoQ" = _H6GZVOoQ;
         "hxnnSdGk" = _hxnnSdGk;
-        "fabric-1.20.1" = _hxnnSdGk;
+        "RNm0EG5M" = _RNm0EG5M;
+        "fabric-1.20.1" = _RNm0EG5M;
         "pkg-1.0.0" = _3hnahca1;
         "pkg-1.0.1" = _ocDpGvGz;
         "pkg-1.0.2" = _Tcv0eeQA;
@@ -164,7 +170,8 @@ let
         "pkg-1.9.1+1.20.1" = _6Ii3jN4n;
         "pkg-1.10.0" = _H6GZVOoQ;
         "pkg-1.10.1" = _hxnnSdGk;
-        "default" = _hxnnSdGk;
+        "pkg-1.10.2" = _RNm0EG5M;
+        "default" = _RNm0EG5M;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hextra-patterns";
