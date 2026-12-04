@@ -146,6 +146,11 @@ let
             "file" = "survival_reimagined-neoforge-1.4.0.jar";
             "hash" = "sha512-nWbiKB/y2G1897WJIzajgO1YTizHplr1wBxZUqVE4SX/ENkeqSsCRwZnJ5fJaNPLbKVDxRuyBhKVuEKlLO5isg==";
         };
+        _SC3cWrNh = {
+            "id" = "SC3cWrNh";
+            "file" = "survival-reimagined-neoforge-1.4.1.jar";
+            "hash" = "sha512-ms4jZJCUg+KeEfIY0LWqrxuz8ApDxfS2uxqD7nwW7X6nyxVBv982m83myewla1Ae/qWSSteazSu+lJboK+iO3Q==";
+        };
     in {
         "LSdAO3ZV" = _LSdAO3ZV;
         "qQW7ucRU" = _qQW7ucRU;
@@ -176,7 +181,8 @@ let
         "7xfnM7zh" = _7xfnM7zh;
         "kpZn438N" = _kpZn438N;
         "JDzOxYRI" = _JDzOxYRI;
-        "neoforge-1.21.1" = _JDzOxYRI;
+        "SC3cWrNh" = _SC3cWrNh;
+        "neoforge-1.21.1" = _SC3cWrNh;
         "pkg-1.0.0" = _LSdAO3ZV;
         "pkg-1.1.0" = _qQW7ucRU;
         "pkg-1.1.1" = _sZuRuV8H;
@@ -206,7 +212,8 @@ let
         "pkg-1.3.7" = _7xfnM7zh;
         "pkg-1.3.8" = _kpZn438N;
         "pkg-1.4.0" = _JDzOxYRI;
-        "default" = _JDzOxYRI;
+        "pkg-1.4.1" = _SC3cWrNh;
+        "default" = _SC3cWrNh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "survival-reimagined";

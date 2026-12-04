@@ -56,6 +56,11 @@ let
             "file" = "§6Helpful PvP Pack.zip";
             "hash" = "sha512-ZtJ5ZpzHG6GKt6gmKLRyZewZQ9KQKk1VU2k1g9qRmw6+84oUI3I7vC0HJPSrVHoHwL71b23pvlKDsODoo7wchw==";
         };
+        _ir1p26h3 = {
+            "id" = "ir1p26h3";
+            "file" = "§6Helpful PvP Pack.zip";
+            "hash" = "sha512-3hrsf2wljX1vjWL6ZhOZ0tvTYNpcw4C2zLUV1t9UpCgmttFmFho3JZL4LdrwzyF7zcbhZHQ8RqizlVKFhhEjFg==";
+        };
     in {
         "Ci2VLeF4" = _Ci2VLeF4;
         "QtMM809T" = _QtMM809T;
@@ -68,6 +73,7 @@ let
         "CuOQC30T" = _CuOQC30T;
         "XFHX77j9" = _XFHX77j9;
         "Aat6i1fx" = _Aat6i1fx;
+        "ir1p26h3" = _ir1p26h3;
         "minecraft-1.21" = _mnWM1TqS;
         "minecraft-1.21.1" = _mnWM1TqS;
         "minecraft-1.21.2" = _mnWM1TqS;
@@ -78,12 +84,12 @@ let
         "minecraft-1.21.7" = _mnWM1TqS;
         "minecraft-1.21.8" = _mnWM1TqS;
         "minecraft-1.21.10" = _Aat6i1fx;
-        "minecraft-1.21.11" = _Aat6i1fx;
-        "minecraft-26.1" = _Aat6i1fx;
-        "minecraft-26.1.1" = _Aat6i1fx;
-        "minecraft-26.1.2" = _Aat6i1fx;
-        "minecraft-26.2" = _Aat6i1fx;
-        "minecraft-26.3" = _Aat6i1fx;
+        "minecraft-1.21.11" = _ir1p26h3;
+        "minecraft-26.1" = _ir1p26h3;
+        "minecraft-26.1.1" = _ir1p26h3;
+        "minecraft-26.1.2" = _ir1p26h3;
+        "minecraft-26.2" = _ir1p26h3;
+        "minecraft-26.3" = _ir1p26h3;
         "pkg-1.0" = _Ci2VLeF4;
         "pkg-1.1" = _QtMM809T;
         "pkg-1.2" = _KoLSnDMs;
@@ -95,7 +101,8 @@ let
         "pkg-3.1" = _CuOQC30T;
         "pkg-3.2" = _XFHX77j9;
         "pkg-3.3" = _Aat6i1fx;
-        "default" = _Aat6i1fx;
+        "pkg-3.4" = _ir1p26h3;
+        "default" = _ir1p26h3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "helpful-pvp-pack";

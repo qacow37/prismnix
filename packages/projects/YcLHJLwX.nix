@@ -141,6 +141,11 @@ let
             "file" = "MineSmooth 12.0.2.zip";
             "hash" = "sha512-kbBLxeL1zPjm+LNCoI4ABwJ2qj93lyNhA3C6ipGzezjRFaoB8t2YDM5fy2/ymkOCyzVIEThuXG1Vd88a2pBmsg==";
         };
+        _NY00b5Ec = {
+            "id" = "NY00b5Ec";
+            "file" = "MineSmooth 13-0-1.zip";
+            "hash" = "sha512-6ndarWVFLJoF2xzIVF11rn4c5vI8kiaG4AYoc8FoiBOBeDNpmCn0vofc3h+gqGWxnfmk6gkkJ7yLScGN9hXPKA==";
+        };
     in {
         "v4H5syVO" = _v4H5syVO;
         "4ZFWDnY9" = _4ZFWDnY9;
@@ -170,6 +175,7 @@ let
         "bzWTCjPG" = _bzWTCjPG;
         "PHGCFWYb" = _PHGCFWYb;
         "8TmLf52i" = _8TmLf52i;
+        "NY00b5Ec" = _NY00b5Ec;
         "minecraft-1.20" = _UGDzHOaT;
         "minecraft-1.20.1" = _bzWTCjPG;
         "minecraft-1.20.2" = _bzWTCjPG;
@@ -186,13 +192,14 @@ let
         "minecraft-1.21.6" = _8TmLf52i;
         "minecraft-1.21.7" = _8TmLf52i;
         "minecraft-1.21.8" = _8TmLf52i;
-        "minecraft-1.21.9" = _8TmLf52i;
-        "minecraft-1.21.10" = _8TmLf52i;
-        "minecraft-1.21.11" = _8TmLf52i;
-        "minecraft-26.1" = _8TmLf52i;
-        "minecraft-26.1.1" = _8TmLf52i;
-        "minecraft-26.1.2" = _8TmLf52i;
-        "minecraft-26.2" = _8TmLf52i;
+        "minecraft-1.21.9" = _NY00b5Ec;
+        "minecraft-1.21.10" = _NY00b5Ec;
+        "minecraft-1.21.11" = _NY00b5Ec;
+        "minecraft-26.1" = _NY00b5Ec;
+        "minecraft-26.1.1" = _NY00b5Ec;
+        "minecraft-26.1.2" = _NY00b5Ec;
+        "minecraft-26.2" = _NY00b5Ec;
+        "minecraft-26.3" = _NY00b5Ec;
         "pkg-3.1.0" = _v4H5syVO;
         "pkg-3.2.1" = _4ZFWDnY9;
         "pkg-4.0.0" = _ggk9q14M;
@@ -221,7 +228,8 @@ let
         "pkg-11.4.0" = _bzWTCjPG;
         "pkg-11.5.0" = _PHGCFWYb;
         "pkg-12.0.2" = _8TmLf52i;
-        "default" = _8TmLf52i;
+        "pkg-13.0.1" = _NY00b5Ec;
+        "default" = _NY00b5Ec;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minesmooth";

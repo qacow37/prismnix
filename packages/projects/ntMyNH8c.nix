@@ -181,6 +181,11 @@ let
             "file" = "mysterious_mountain_lib-1.3.16-1.21.1.jar";
             "hash" = "sha512-p8B+8inbuhKD3uE+VbzcwbbXcitcwoVn4YTVFREHuEi2wL6LUuwlPaG1UtIF137HPz5w2pFkH56thG8/qyxfqQ==";
         };
+        _XkHBE04V = {
+            "id" = "XkHBE04V";
+            "file" = "mysterious_mountain_lib-1.7.0-1.20.1.jar";
+            "hash" = "sha512-EDPb5MjZ8WimDJ0oBAakHdH+UKin22tvkrDvDcsX8VIdCyspjnswOQVs7FR9HVV575q3kI3kkIrsVduRc3miuQ==";
+        };
     in {
         "GyPssEtz" = _GyPssEtz;
         "QkDvf41g" = _QkDvf41g;
@@ -218,18 +223,19 @@ let
         "m0IYPVS4" = _m0IYPVS4;
         "o49zOLis" = _o49zOLis;
         "UZbuAxuL" = _UZbuAxuL;
+        "XkHBE04V" = _XkHBE04V;
         "forge-1.18.1" = _GyPssEtz;
         "forge-1.18.2" = _GaGnrERz;
         "forge-1.19" = _Oe3zPknB;
         "forge-1.19.2" = _Oe3zPknB;
         "forge-1.19.4" = _ogsJmO1N;
         "forge-1.20" = _nB8NuTIO;
-        "forge-1.20.1" = _m0IYPVS4;
+        "forge-1.20.1" = _XkHBE04V;
         "forge-1.20.2" = _nB8NuTIO;
         "forge-1.20.3" = _nB8NuTIO;
         "forge-1.20.4" = _nB8NuTIO;
         "forge-1.12.2" = _ZStoHRGc;
-        "neoforge-1.20.1" = _m0IYPVS4;
+        "neoforge-1.20.1" = _XkHBE04V;
         "neoforge-1.21" = _nMutXpoK;
         "neoforge-1.21.1" = _UZbuAxuL;
         "pkg-1.0.0-1.18.1" = _GyPssEtz;
@@ -268,7 +274,8 @@ let
         "pkg-1.6.34-1.20.1" = _m0IYPVS4;
         "pkg-1.2.15-1.21.1" = _o49zOLis;
         "pkg-1.3.16-1.21.1" = _UZbuAxuL;
-        "default" = _UZbuAxuL;
+        "pkg-1.7.0-1.20.1" = _XkHBE04V;
+        "default" = _XkHBE04V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mmlib";

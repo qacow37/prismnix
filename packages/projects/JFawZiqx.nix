@@ -271,6 +271,61 @@ let
             "file" = "Bedrock Stuff V1.12.2 Update 19.1.jar";
             "hash" = "sha512-e2uM8KPBs/fyca9Cx+ZBzrh7zArTNscvgi2RixHKCNF2w3ozympzQUjJ0KA33rYsnDXPRkvPnkG1MdfsGxfBRg==";
         };
+        _C8hQVua5 = {
+            "id" = "C8hQVua5";
+            "file" = "Bedrock Stuff V1.18.2 (Forge) Update 20.jar";
+            "hash" = "sha512-TfnJTKy4J2LVDIWhVbz17yy2aTw37otWv93YxgNsGqy8BjKMCcjI9cpDT7FdLgjcFOu7jQHmIutJeqTglDtrZA==";
+        };
+        _MK8NR3aK = {
+            "id" = "MK8NR3aK";
+            "file" = "Bedrock Stuff V1.19.2 (Forge) Update 20.jar";
+            "hash" = "sha512-mqqXIVKDFxyO9LT2GYB7r26JIJ7rZjp0OFHJSb46om54udjMKeL8t91DI7Awm7GtI3nmX4liVEMEUDsCKlfBog==";
+        };
+        _wecSHgc5 = {
+            "id" = "wecSHgc5";
+            "file" = "Bedrock Stuff V1.20.1 (Forge) Update 20.jar";
+            "hash" = "sha512-WrhCQHHqVryED9gmk1gAnkFiQrWo3WkdMoKcPhyLGmoXkqQ6x1GEphexZPulk9lhUmVLowb9WGMOHcJKWZdOTw==";
+        };
+        _HpL2X7Cs = {
+            "id" = "HpL2X7Cs";
+            "file" = "Bedrock Stuff V1.21.1 (NeoForge) Update 20.jar";
+            "hash" = "sha512-G3cdK41SmskLjY3e3QUV+VRFZVIfjbbp62QYWXsT9Tq3nmCPG96wfoswA0FG8tjMf57cOs4ZmQbOYt0wz7X4jg==";
+        };
+        _4BQiN5CO = {
+            "id" = "4BQiN5CO";
+            "file" = "Bedrock Stuff V1.21.1 (Fabric) Update 20 (Lite).jar";
+            "hash" = "sha512-EgsKUfTBHt7FO6dpDXbaSrXxzqv1G/AdyyR7jybweQd2Cll7S1nOkNbtONK6qfd8zSb9zZXzsnKR1Inkc6RKLw==";
+        };
+        _6LsGqvfJ = {
+            "id" = "6LsGqvfJ";
+            "file" = "Bedrock Stuff V1.21.8 (NeoForge) Update 20.jar";
+            "hash" = "sha512-c7OKAhfo3SxVMsXRKGlOgJwOG1y2mPsIXfuZK+RipMUl1xr7h2HDmAheIvVi4PnVjupBE2f6j1+Wkru0zlU0fw==";
+        };
+        _WFFvSdEN = {
+            "id" = "WFFvSdEN";
+            "file" = "Bedrock Stuff V1.21.8 (Fabric) Update 20 (Lite).jar";
+            "hash" = "sha512-qgjpwPK/XGb43khegDbpcBqkEHZwHOmyYAgV+M5Clau9r7DAnKy91DTk0owrQmRN91SIOE+TcUkFIoUxfRBZWw==";
+        };
+        _q5kL5RwT = {
+            "id" = "q5kL5RwT";
+            "file" = "Bedrock Stuff V26.1.2 (NeoForge) Update 20.jar";
+            "hash" = "sha512-TS9nNUuzUXc4HYsVn9qZ2cYxywEhsl/Qw/fJCljqz8mc6EKAuqXFUnRV5eX6UcTZ/L23cyERvAa3SYMZAuOKGQ==";
+        };
+        _mSXcZORe = {
+            "id" = "mSXcZORe";
+            "file" = "Bedrock Stuff V26.3 (NeoForge) Update 20.jar";
+            "hash" = "sha512-OxR0mO2Jk+meu+CfAy9GLcFtvYs9cMXKNPFfWXV9es7ZdUY6+2mr8ZIyzcY7HPDv3bbodVXZBkGdFbM/3Ua5og==";
+        };
+        _FL7dfWvu = {
+            "id" = "FL7dfWvu";
+            "file" = "Bedrock Stuff V26.3 (Fabric) (Lite) Update 20.jar";
+            "hash" = "sha512-uVHxltVqeFBPCrSXhh13+aER7M9Mv9jWzBYmAbomN0ALx61RxBU08G1pJ/whsCzAm3fY5pdMgkldnLb2iwjrQw==";
+        };
+        _qOAHAINj = {
+            "id" = "qOAHAINj";
+            "file" = "Bedrock Stuff V1.12.2 Update 20.jar";
+            "hash" = "sha512-7kgt/eS3ahevYfuMmfNFeXRTVcAEwjFvMOnXfHLBEWilvVpWObiow9hwaxFZgsQ5hhlGYbNSb7ZFjzRj/4x2Ow==";
+        };
     in {
         "u1GUaUup" = _u1GUaUup;
         "MIi3ogov" = _MIi3ogov;
@@ -326,26 +381,40 @@ let
         "M6X1yuLn" = _M6X1yuLn;
         "EDCYuxWt" = _EDCYuxWt;
         "uEkwSu2y" = _uEkwSu2y;
-        "forge-1.12.2" = _uEkwSu2y;
+        "C8hQVua5" = _C8hQVua5;
+        "MK8NR3aK" = _MK8NR3aK;
+        "wecSHgc5" = _wecSHgc5;
+        "HpL2X7Cs" = _HpL2X7Cs;
+        "4BQiN5CO" = _4BQiN5CO;
+        "6LsGqvfJ" = _6LsGqvfJ;
+        "WFFvSdEN" = _WFFvSdEN;
+        "q5kL5RwT" = _q5kL5RwT;
+        "mSXcZORe" = _mSXcZORe;
+        "FL7dfWvu" = _FL7dfWvu;
+        "qOAHAINj" = _qOAHAINj;
+        "forge-1.12.2" = _qOAHAINj;
         "forge-1.16.5" = _MIi3ogov;
         "forge-1.17.1" = _nXrFxZFU;
-        "forge-1.18.2" = _L51JftEq;
-        "forge-1.19.2" = _GjPKG5fV;
-        "forge-1.20.1" = _sHFoRRHW;
+        "forge-1.18.2" = _C8hQVua5;
+        "forge-1.19.2" = _MK8NR3aK;
+        "forge-1.20.1" = _wecSHgc5;
         "fabric-1.18.2" = _wAheEufo;
         "fabric-1.19.2" = _6vBlOUoI;
         "fabric-1.20.1" = _349ZmsAq;
-        "fabric-1.21.8" = _EL5h3iLV;
+        "fabric-1.21.8" = _WFFvSdEN;
         "fabric-26.1.2" = _Bu8KidmT;
         "fabric-26.2" = _M6X1yuLn;
+        "fabric-1.21.1" = _4BQiN5CO;
+        "fabric-26.3" = _FL7dfWvu;
         "neoforge-1.20.1" = _j2yVAuEK;
         "neoforge-1.20.4" = _A2RBwXEd;
         "neoforge-1.20.6" = _6pKI3oup;
-        "neoforge-1.21.1" = _7YnHeXDp;
+        "neoforge-1.21.1" = _HpL2X7Cs;
         "neoforge-1.21.4" = _IJ3mbnAx;
         "neoforge-1.21.5" = _WJ9htfoL;
-        "neoforge-1.21.8" = _2uEIejti;
-        "neoforge-26.1.2" = _HDLBHggG;
+        "neoforge-1.21.8" = _6LsGqvfJ;
+        "neoforge-26.1.2" = _q5kL5RwT;
+        "neoforge-26.3" = _mSXcZORe;
         "pkg-17.1" = _j9NUpNkr;
         "pkg-16.0" = _WJ9htfoL;
         "pkg-12.0" = _nXrFxZFU;
@@ -363,7 +432,9 @@ let
         "pkg-19.0" = _M6X1yuLn;
         "pkg-19.0_22" = _EDCYuxWt;
         "pkg-19.1_25" = _uEkwSu2y;
-        "default" = _uEkwSu2y;
+        "pkg-20.0" = _FL7dfWvu;
+        "pkg-20.0_15" = _qOAHAINj;
+        "default" = _qOAHAINj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bedrock-stuff";

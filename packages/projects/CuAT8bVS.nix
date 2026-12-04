@@ -101,6 +101,11 @@ let
             "file" = "pipesnphysics-3.2.1.jar";
             "hash" = "sha512-YJYjWcN/B8LPgrGFOHFKgYh7rDUBOQU4cxgES5sydfJvYNYXuJJxRyDhcUKb5mNZIbnHciWhLqVQxgiIixQDOw==";
         };
+        _rzgAI8or = {
+            "id" = "rzgAI8or";
+            "file" = "pipesnphysics-3.3.0.jar";
+            "hash" = "sha512-QblqTE5ACgrTi9W9Jh659I9DR5pgxpJPYKMNJKbDxNpu273N6A/FqO7yhL/90k4ANH1xqsYLrdoVDAAjh+hkAw==";
+        };
     in {
         "NQKVSy7P" = _NQKVSy7P;
         "PRfKXGg7" = _PRfKXGg7;
@@ -122,7 +127,8 @@ let
         "FdXICQHQ" = _FdXICQHQ;
         "C4cTTHQR" = _C4cTTHQR;
         "kH90vhqN" = _kH90vhqN;
-        "neoforge-1.21.1" = _kH90vhqN;
+        "rzgAI8or" = _rzgAI8or;
+        "neoforge-1.21.1" = _rzgAI8or;
         "pkg-0.1.0" = _NQKVSy7P;
         "pkg-0.3.0" = _PRfKXGg7;
         "pkg-1.0.0" = _FNnyZhxg;
@@ -143,7 +149,8 @@ let
         "pkg-3.1.1" = _FdXICQHQ;
         "pkg-3.2.0" = _C4cTTHQR;
         "pkg-3.2.1" = _kH90vhqN;
-        "default" = _kH90vhqN;
+        "pkg-3.3.0" = _rzgAI8or;
+        "default" = _rzgAI8or;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-pipes-n-physics";

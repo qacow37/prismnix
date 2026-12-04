@@ -291,6 +291,11 @@ let
             "file" = "ClassArtifacts-forge-1.20.1_v2.2.4.jar";
             "hash" = "sha512-xclc14Ik0lDZtuk+Vg/b7A3V7Y1Kfn798mo6kcz2tVyOM+Vy1/stAYUL3nvGJzJGCom20yic/NjGWs5MpD4J0A==";
         };
+        _B60csijp = {
+            "id" = "B60csijp";
+            "file" = "ClassArtifacts-neo-1.21.1_v1.0.0.jar";
+            "hash" = "sha512-V7UQI4Iyi/NkAV+WkLeWDL3cPUNqYd0dAlR0dHbRIeXcQksQDpj6TTGb9FfnUicUYf3YpIBufgtdCHmL9vlSWQ==";
+        };
     in {
         "qL9zZe2h" = _qL9zZe2h;
         "hvabW3cE" = _hvabW3cE;
@@ -350,13 +355,15 @@ let
         "GPBHY48H" = _GPBHY48H;
         "vxmrjuFk" = _vxmrjuFk;
         "gN4n0oYk" = _gN4n0oYk;
+        "B60csijp" = _B60csijp;
         "forge-1.20.1" = _gN4n0oYk;
         "forge-1.20.2" = _rR277XnF;
         "forge-1.20.3" = _rR277XnF;
         "forge-1.20.4" = _rR277XnF;
         "forge-1.20.5" = _rR277XnF;
         "forge-1.20.6" = _rR277XnF;
-        "pkg-1.0.0" = _qL9zZe2h;
+        "neoforge-1.21.1" = _B60csijp;
+        "pkg-1.0.0" = _B60csijp;
         "pkg-1.0.1" = _hvabW3cE;
         "pkg-1.0.2" = _ZjXqPCCX;
         "pkg-1.0.3" = _pslGwgbX;
@@ -398,7 +405,7 @@ let
         "pkg-2.2.2" = _GPBHY48H;
         "pkg-2.2.3" = _vxmrjuFk;
         "pkg-2.2.4" = _gN4n0oYk;
-        "default" = _gN4n0oYk;
+        "default" = _B60csijp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rpg-class-artifacts";

@@ -331,6 +331,11 @@ let
             "file" = "gadgets-and-gizmos-bundled-2.1.2.jar";
             "hash" = "sha512-bnY76jz6OBz9e1yV0NV/LF/6zNZR3X6OS0NYpz1cny1ivqRnMDpgLpMa0/iT79iTBYhq1cZXCzhI0hgj02mYoQ==";
         };
+        _CODdfp5P = {
+            "id" = "CODdfp5P";
+            "file" = "gadgets-and-gizmos-bundled-2.1.3.jar";
+            "hash" = "sha512-F8fxXNystIGGhuaAbOCDB+g0/C2va5DfsAIPK+KzDJgUCZV0oHsqiUrK2uqM4a1VzvA3sXTm/4CnwJaZy2DRHw==";
+        };
     in {
         "4rUiOPkB" = _4rUiOPkB;
         "aTzV5rfX" = _aTzV5rfX;
@@ -398,7 +403,8 @@ let
         "KQrGJjCk" = _KQrGJjCk;
         "b6S73bJj" = _b6S73bJj;
         "YVyuFiaK" = _YVyuFiaK;
-        "neoforge-1.21.1" = _YVyuFiaK;
+        "CODdfp5P" = _CODdfp5P;
+        "neoforge-1.21.1" = _CODdfp5P;
         "pkg-0.1.0" = _4rUiOPkB;
         "pkg-0.1.1" = _aTzV5rfX;
         "pkg-0.1.2" = _XVWHgyW4;
@@ -457,7 +463,8 @@ let
         "pkg-2.1.0" = _KQrGJjCk;
         "pkg-2.1.1" = _b6S73bJj;
         "pkg-2.1.2" = _YVyuFiaK;
-        "default" = _YVyuFiaK;
+        "pkg-2.1.3" = _CODdfp5P;
+        "default" = _CODdfp5P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-aeronautics-gadgets-and-gizmos";

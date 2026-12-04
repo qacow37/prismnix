@@ -226,6 +226,41 @@ let
             "file" = "mobspawncontroller-neoforge-1.21.1-1.4.2.jar";
             "hash" = "sha512-jyQ5CfBjFbPub1diy1bXNgVETtJkuvyl9JpxWkgYLSp5TgDcsNGU3rek1RcNoqm3Txn0MjWh+up3Ph6MBgY03A==";
         };
+        _k0iLDYdh = {
+            "id" = "k0iLDYdh";
+            "file" = "mobspawncontroller-neoforge-26.1.2-1.4.2.jar";
+            "hash" = "sha512-hMYAP/aK/Uj6ed5lUN21Gl+ddxDWpqNt6CIdeQFuhPY2CKy2lCTtTPR3YYjq9LjhcFbYShv50b3kpTaSlg/amg==";
+        };
+        _kz8G4T1d = {
+            "id" = "kz8G4T1d";
+            "file" = "mobspawncontroller-fabric-26.1.2-1.4.3.jar";
+            "hash" = "sha512-qaYer1jbf5dbFLMa1qznFXtUwiKpICW0x9qSUlNsUN4WK2bd4fg6wHmjo0TflVLGFIUbW5+U9OwpIfZqG7csmA==";
+        };
+        _bRchaiqR = {
+            "id" = "bRchaiqR";
+            "file" = "mobspawncontroller-neoforge-26.1.2-1.4.3.jar";
+            "hash" = "sha512-V7AE3E2lDWFTlpaXt0s3WlJSuzqtcwp1eH/CqpYkQZz+qckPGEL0tq1VYb3bFV5VSCeF6twjMn+3S+OvtHn+WQ==";
+        };
+        _ChgxHo60 = {
+            "id" = "ChgxHo60";
+            "file" = "mobspawncontroller-fabric-1.21.1-1.4.3.jar";
+            "hash" = "sha512-0aLHaP4rHUjOkeuJR2a7OvVztgnbfsBcbaQz7nrVeU6BbP4xueAyrqRWhwfZn5ZdDA2hmkyu0QRTxPbXoLOIBg==";
+        };
+        _AnpGp2DJ = {
+            "id" = "AnpGp2DJ";
+            "file" = "mobspawncontroller-neoforge-1.21.1-1.4.3.jar";
+            "hash" = "sha512-Vv+kovczGUB7BgFnFY5zoU8I4SH/czfSor9OwtOFdk/VkXH0POGHVLXhGY9qncuEx3vu0hX/bm3E0nf9TyZhPg==";
+        };
+        _C5FFglFp = {
+            "id" = "C5FFglFp";
+            "file" = "mobspawncontroller-fabric-1.20.1-1.4.3.jar";
+            "hash" = "sha512-AvjJahJyjDSmPjlCV26FAG8NuWpJehIWUUYgt+eJxf8lGXJDahqQfOavGAIr6WY2CHlsGYxtX6EkR1/aEyLsxA==";
+        };
+        _3qwJSAHG = {
+            "id" = "3qwJSAHG";
+            "file" = "mobspawncontroller-forge-1.20.1-1.4.3.jar";
+            "hash" = "sha512-iuwejgIaKPGS9Al0yDZM/2iq5s621ChPM+BvJVwvUkoLVflQrKhN5fRP3Aa8vxQ4sDOmJ0Oe/q3Zuoq7JXgnuA==";
+        };
     in {
         "n3dWgS5e" = _n3dWgS5e;
         "lvCwAXgQ" = _lvCwAXgQ;
@@ -272,10 +307,19 @@ let
         "hIGarrTS" = _hIGarrTS;
         "ZJXIEEVn" = _ZJXIEEVn;
         "HXOFxPtg" = _HXOFxPtg;
-        "forge-1.20.1" = _hIGarrTS;
-        "fabric-1.21.1" = _ZJXIEEVn;
-        "fabric-1.20.1" = _OsK6Q2OF;
-        "neoforge-1.21.1" = _HXOFxPtg;
+        "k0iLDYdh" = _k0iLDYdh;
+        "kz8G4T1d" = _kz8G4T1d;
+        "bRchaiqR" = _bRchaiqR;
+        "ChgxHo60" = _ChgxHo60;
+        "AnpGp2DJ" = _AnpGp2DJ;
+        "C5FFglFp" = _C5FFglFp;
+        "3qwJSAHG" = _3qwJSAHG;
+        "forge-1.20.1" = _3qwJSAHG;
+        "fabric-1.21.1" = _ChgxHo60;
+        "fabric-1.20.1" = _C5FFglFp;
+        "fabric-26.1.2" = _kz8G4T1d;
+        "neoforge-1.21.1" = _AnpGp2DJ;
+        "neoforge-26.1.2" = _bRchaiqR;
         "pkg-1.0" = _n3dWgS5e;
         "pkg-1.0.1" = _po6JWNlg;
         "pkg-1.0.2" = _cmanGGhe;
@@ -287,8 +331,9 @@ let
         "pkg-1.3.0" = _vlhmVjib;
         "pkg-1.4.0" = _fovb5UMh;
         "pkg-1.4.1" = _PWe7X911;
-        "pkg-1.4.2" = _HXOFxPtg;
-        "default" = _HXOFxPtg;
+        "pkg-1.4.2" = _k0iLDYdh;
+        "pkg-1.4.3" = _3qwJSAHG;
+        "default" = _3qwJSAHG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mobspawncontroller";

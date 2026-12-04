@@ -56,6 +56,16 @@ let
             "file" = "3D_Food v1.11.zip";
             "hash" = "sha512-M3qiKKAA45sPNWDM2YhbG91ZuJL0DKya7+sXYkX3zgH+UEfC90SisCdQlBaZ+P+qXLD4mo9EmmNdmg/miMZtag==";
         };
+        _cgKHlRxg = {
+            "id" = "cgKHlRxg";
+            "file" = "3D_Food v1.12.zip";
+            "hash" = "sha512-byMo7Vc+CZfNhs+MuC4pgneyGKulCcGNLmSrME4fu9NEh5/h15Lj4iL18cXh2DYrJtZ/nCL4bFuG0sQXD9b+Pg==";
+        };
+        _8AkDwrpS = {
+            "id" = "8AkDwrpS";
+            "file" = "3D_Food v1.12.2.zip";
+            "hash" = "sha512-qdcsbp75FuQ4uVP8NYwgov7MYyUQk+GNU3LFvY7tfxyAQKDHNfiV70DOM74Y7InV91WSZHCwF+LIuObS0LT5iw==";
+        };
     in {
         "RDqXH4RK" = _RDqXH4RK;
         "Zec52hjU" = _Zec52hjU;
@@ -68,13 +78,15 @@ let
         "9i95yH5E" = _9i95yH5E;
         "3un2XLCJ" = _3un2XLCJ;
         "eFwpVHyS" = _eFwpVHyS;
-        "minecraft-1.21.5" = _eFwpVHyS;
-        "minecraft-1.21.6" = _eFwpVHyS;
-        "minecraft-1.21.7" = _eFwpVHyS;
-        "minecraft-1.21.8" = _eFwpVHyS;
-        "minecraft-1.21.9" = _eFwpVHyS;
-        "minecraft-1.21.10" = _eFwpVHyS;
-        "minecraft-1.21.11" = _eFwpVHyS;
+        "cgKHlRxg" = _cgKHlRxg;
+        "8AkDwrpS" = _8AkDwrpS;
+        "minecraft-1.21.5" = _8AkDwrpS;
+        "minecraft-1.21.6" = _8AkDwrpS;
+        "minecraft-1.21.7" = _8AkDwrpS;
+        "minecraft-1.21.8" = _8AkDwrpS;
+        "minecraft-1.21.9" = _8AkDwrpS;
+        "minecraft-1.21.10" = _8AkDwrpS;
+        "minecraft-1.21.11" = _8AkDwrpS;
         "minecraft-1.20" = _F2hExqhF;
         "minecraft-1.20.1" = _F2hExqhF;
         "minecraft-23w31a" = _F2hExqhF;
@@ -131,12 +143,12 @@ let
         "minecraft-24w44a" = _F2hExqhF;
         "minecraft-24w45a" = _F2hExqhF;
         "minecraft-24w46a" = _F2hExqhF;
-        "minecraft-1.21.4" = _eFwpVHyS;
-        "minecraft-26.1" = _eFwpVHyS;
-        "minecraft-26.1.1" = _eFwpVHyS;
-        "minecraft-26.1.2" = _eFwpVHyS;
-        "minecraft-26.3" = _eFwpVHyS;
-        "minecraft-26.2" = _eFwpVHyS;
+        "minecraft-1.21.4" = _8AkDwrpS;
+        "minecraft-26.1" = _8AkDwrpS;
+        "minecraft-26.1.1" = _8AkDwrpS;
+        "minecraft-26.1.2" = _8AkDwrpS;
+        "minecraft-26.3" = _8AkDwrpS;
+        "minecraft-26.2" = _8AkDwrpS;
         "pkg-1.1" = _RDqXH4RK;
         "pkg-1.2" = _Zec52hjU;
         "pkg-1.3" = _EwQeSxCO;
@@ -148,7 +160,9 @@ let
         "pkg-1.9" = _9i95yH5E;
         "pkg-1.10" = _3un2XLCJ;
         "pkg-1.11" = _eFwpVHyS;
-        "default" = _eFwpVHyS;
+        "pkg-1.12" = _cgKHlRxg;
+        "pkg-1.12.2" = _8AkDwrpS;
+        "default" = _8AkDwrpS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "3d-foods";

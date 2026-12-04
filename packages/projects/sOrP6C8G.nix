@@ -91,6 +91,16 @@ let
             "file" = "auto-harvest-1.1.0.jar";
             "hash" = "sha512-3hSOCWEL5YtZvEPqwknUzLvPa2u0/3vo/fr+4PaVwrcWcP0y66jkTO+snHXfiFySKhtbXl4Ai8P8KdHa8tsM/Q==";
         };
+        _9KHAWmYZ = {
+            "id" = "9KHAWmYZ";
+            "file" = "Auto Harvest (26.3) [1.1.0].zip";
+            "hash" = "sha512-8EobwQej1VGACAi4HNMd1VkKcKEwEBCT0/0+CDnUdZOA2GRpmbjCAqzFL94g1R2jKbl5ckmwmT8lJ6s0bBaTow==";
+        };
+        _wcZyTxBQ = {
+            "id" = "wcZyTxBQ";
+            "file" = "auto-harvest-1.1.0.jar";
+            "hash" = "sha512-VQaQO+I/+4p75qATzafA6cRdWqlX9pOGX1LRtIqqBDkAV4ajHNlaqdKmKgNBn6JLKzl6Bwp29WD42Z7inxlOKA==";
+        };
     in {
         "caTjmNWM" = _caTjmNWM;
         "A2IjotWx" = _A2IjotWx;
@@ -110,6 +120,8 @@ let
         "F6gyyjmC" = _F6gyyjmC;
         "BHo4UEuR" = _BHo4UEuR;
         "FAQeRqe5" = _FAQeRqe5;
+        "9KHAWmYZ" = _9KHAWmYZ;
+        "wcZyTxBQ" = _wcZyTxBQ;
         "datapack-1.21" = _BHo4UEuR;
         "datapack-1.21.1" = _BHo4UEuR;
         "datapack-1.21.2" = _BHo4UEuR;
@@ -128,6 +140,7 @@ let
         "datapack-26.2" = _s1C8WLBo;
         "datapack-1.20.3" = _JIj9zesA;
         "datapack-1.20.4" = _JIj9zesA;
+        "datapack-26.3" = _9KHAWmYZ;
         "fabric-1.21" = _FAQeRqe5;
         "fabric-1.21.1" = _FAQeRqe5;
         "fabric-1.21.2" = _FAQeRqe5;
@@ -146,6 +159,7 @@ let
         "fabric-26.2" = _F6gyyjmC;
         "fabric-1.20.3" = _jhjGvIZM;
         "fabric-1.20.4" = _jhjGvIZM;
+        "fabric-26.3" = _wcZyTxBQ;
         "forge-1.21" = _FAQeRqe5;
         "forge-1.21.1" = _FAQeRqe5;
         "forge-1.21.2" = _FAQeRqe5;
@@ -164,6 +178,7 @@ let
         "forge-26.2" = _F6gyyjmC;
         "forge-1.20.3" = _jhjGvIZM;
         "forge-1.20.4" = _jhjGvIZM;
+        "forge-26.3" = _wcZyTxBQ;
         "neoforge-1.21" = _FAQeRqe5;
         "neoforge-1.21.1" = _FAQeRqe5;
         "neoforge-1.21.2" = _FAQeRqe5;
@@ -182,6 +197,7 @@ let
         "neoforge-26.2" = _F6gyyjmC;
         "neoforge-1.20.3" = _jhjGvIZM;
         "neoforge-1.20.4" = _jhjGvIZM;
+        "neoforge-26.3" = _wcZyTxBQ;
         "quilt-1.21" = _FAQeRqe5;
         "quilt-1.21.1" = _FAQeRqe5;
         "quilt-1.21.2" = _FAQeRqe5;
@@ -200,6 +216,7 @@ let
         "quilt-26.2" = _F6gyyjmC;
         "quilt-1.20.3" = _jhjGvIZM;
         "quilt-1.20.4" = _jhjGvIZM;
+        "quilt-26.3" = _wcZyTxBQ;
         "pkg-1.0.0" = _caTjmNWM;
         "pkg-1.0.0+mod" = _A2IjotWx;
         "pkg-1.0.1" = _SnDAoyD2;
@@ -208,9 +225,9 @@ let
         "pkg-1.0.2+mod" = _PMPPvvbb;
         "pkg-1.0.3" = _JIj9zesA;
         "pkg-1.0.3+mod" = _jhjGvIZM;
-        "pkg-1.1.0" = _BHo4UEuR;
-        "pkg-1.1.0+mod" = _FAQeRqe5;
-        "default" = _FAQeRqe5;
+        "pkg-1.1.0" = _9KHAWmYZ;
+        "pkg-1.1.0+mod" = _wcZyTxBQ;
+        "default" = _wcZyTxBQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-harvest";

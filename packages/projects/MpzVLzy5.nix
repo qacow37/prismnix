@@ -436,6 +436,11 @@ let
             "file" = "better-nether-26.303.0-neoforge.jar";
             "hash" = "sha512-zp0reY/fjG1fKvYFTl8cHVW9mJJxJuh3BHZSsUsaDLFRYRRtpn4ebSqvh8Uz0kxsEGM9cPOiFmcw2QUjyi1JvQ==";
         };
+        _RdWEpSow = {
+            "id" = "RdWEpSow";
+            "file" = "better-nether-26.401.1-fabric.jar";
+            "hash" = "sha512-rqe/3dg8YbX3Hkc0uhpw5G6J5Ru/8OnszARKRbWkHZknqLMtFMzKeliPcb1B3JHVLkrqmZeTPvgvj2QslTIUJg==";
+        };
     in {
         "sPFMoqd5" = _sPFMoqd5;
         "MaTuYgp1" = _MaTuYgp1;
@@ -524,6 +529,7 @@ let
         "4lp61AI8" = _4lp61AI8;
         "Zz15KQb3" = _Zz15KQb3;
         "dBTzwsDt" = _dBTzwsDt;
+        "RdWEpSow" = _RdWEpSow;
         "fabric-1.19" = _aVzW3Afg;
         "fabric-1.19.1" = _aVzW3Afg;
         "fabric-1.19.2" = _aVzW3Afg;
@@ -547,6 +553,7 @@ let
         "fabric-26.3" = _josAMKGC;
         "fabric-26.4-snapshot-8" = _4lp61AI8;
         "fabric-26.4-pre-2" = _Zz15KQb3;
+        "fabric-26.4-pre-3" = _RdWEpSow;
         "neoforge-26.3" = _dBTzwsDt;
         "pkg-7.1.1" = _sPFMoqd5;
         "pkg-7.1.2" = _MaTuYgp1;
@@ -635,7 +642,8 @@ let
         "pkg-26.400.1" = _4lp61AI8;
         "pkg-26.401.0" = _Zz15KQb3;
         "pkg-26.303.0-neoforge" = _dBTzwsDt;
-        "default" = _dBTzwsDt;
+        "pkg-26.401.1" = _RdWEpSow;
+        "default" = _RdWEpSow;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betternether";

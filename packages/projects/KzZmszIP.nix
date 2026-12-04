@@ -261,6 +261,21 @@ let
             "file" = "viltrumiteflight-1.6.9-neoforge-1.21.1.jar";
             "hash" = "sha512-QETE08rOiHRf4oefrcvllIZW8UJXxF4GHA0azi1929J5h4iOD9onImsDWef3M6SgmXBHRVGsoQoOdbuy1ExvnQ==";
         };
+        _Kk9GGEyL = {
+            "id" = "Kk9GGEyL";
+            "file" = "viltrumiteflight-1.6.10-fabric-1.20.1.jar";
+            "hash" = "sha512-TjXJcY9MIQHsPCNALt1+CpWOQEOYJw8LQps2l+WiFiAYuTSMQxux4JIcsXlpWDqmLPjsKJAx5MjHAaQmjUEHKw==";
+        };
+        _sLMwzeCn = {
+            "id" = "sLMwzeCn";
+            "file" = "viltrumiteflight-1.6.10-forge-1.20.1.jar";
+            "hash" = "sha512-vzPtbs1FNWnrzLx+J0CTJwxH5WJ80/xbTJfYgCr39aKyfdi6sUmcI+guOlxrxyi+96DfjGmrQ+DiNMpMYEUl+w==";
+        };
+        _Ez2zkplL = {
+            "id" = "Ez2zkplL";
+            "file" = "viltrumiteflight-1.6.10-neoforge-1.21.1.jar";
+            "hash" = "sha512-q6y2wDmR+nNpGpnxdVKIFu0l/DzcXUe328m2IxFcpxGccoG8ghNxBc4UM0XB45z0nlyHEDGNZSDV7kyyZtnZWQ==";
+        };
     in {
         "g31uRtso" = _g31uRtso;
         "PYJ78cK4" = _PYJ78cK4;
@@ -314,9 +329,12 @@ let
         "nx6yGkJN" = _nx6yGkJN;
         "AgTiB0I2" = _AgTiB0I2;
         "EvNa0vxs" = _EvNa0vxs;
-        "fabric-1.20.1" = _nx6yGkJN;
-        "forge-1.20.1" = _AgTiB0I2;
-        "neoforge-1.21.1" = _EvNa0vxs;
+        "Kk9GGEyL" = _Kk9GGEyL;
+        "sLMwzeCn" = _sLMwzeCn;
+        "Ez2zkplL" = _Ez2zkplL;
+        "fabric-1.20.1" = _Kk9GGEyL;
+        "forge-1.20.1" = _sLMwzeCn;
+        "neoforge-1.21.1" = _Ez2zkplL;
         "pkg-1.0.0" = _g31uRtso;
         "pkg-1.0.1" = _PYJ78cK4;
         "pkg-1.0.2" = _buxXpTpz;
@@ -353,7 +371,8 @@ let
         "pkg-1.6.7" = _LEBYXAYz;
         "pkg-1.6.8" = _30QAC2uE;
         "pkg-1.6.9" = _EvNa0vxs;
-        "default" = _EvNa0vxs;
+        "pkg-1.6.10" = _Ez2zkplL;
+        "default" = _Ez2zkplL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "viltrumite-flight";

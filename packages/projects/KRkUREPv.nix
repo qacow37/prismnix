@@ -21,17 +21,24 @@ let
             "file" = "PolyZoom-1.0.3.jar";
             "hash" = "sha512-V51uDFgb0wpQ3wFkqqNNRPT+RbnTfx87e8jRbHHaHXiRyrO8zkR7Zikq6L7kXUcS5nvKt+sp2KA1Lbof7oaFNA==";
         };
+        _575JOMpG = {
+            "id" = "575JOMpG";
+            "file" = "PolyZoom-1.0.4.jar";
+            "hash" = "sha512-RRVZ9T5Mfl7AYXOs7Yfrqn1unqMvyfnkKnQEuKRRt7oYF+WgQVBfawnp2X2T9fcbKDDhXZDw0hdk2kQFWsHyMg==";
+        };
     in {
         "3wdJWObK" = _3wdJWObK;
         "CecT6haB" = _CecT6haB;
         "QIrZJ9f7" = _QIrZJ9f7;
         "K8JEvM6g" = _K8JEvM6g;
-        "ornithe-1.8.9" = _K8JEvM6g;
+        "575JOMpG" = _575JOMpG;
+        "ornithe-1.8.9" = _575JOMpG;
         "pkg-1.0.0" = _3wdJWObK;
         "pkg-1.0.1" = _CecT6haB;
         "pkg-1.0.2" = _QIrZJ9f7;
         "pkg-1.0.3" = _K8JEvM6g;
-        "default" = _K8JEvM6g;
+        "pkg-1.0.4" = _575JOMpG;
+        "default" = _575JOMpG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polyzoom";

@@ -241,6 +241,16 @@ let
             "file" = "xenaddons-1.5.0-mc26.3.jar";
             "hash" = "sha512-wiH8pC084hcYDY9llWzTRoaxhZ8k3TdPjSr+pIIQMJWnzVFHQgOsFGJyAW01ls4UcjsCYZWPeIs2RSHlOezQDg==";
         };
+        _4nLx5Q51 = {
+            "id" = "4nLx5Q51";
+            "file" = "xenaddons-1.5.1-mc26.2.jar";
+            "hash" = "sha512-yxyPpiRdcz9MjZYD/iHKeKVaot+VmdT3uM0cUYeQcCOJdf8EkK5ZQZhcFpDL7qmKF/RSWYkK7tSu5KUS7reWAQ==";
+        };
+        _MxhJ1NsU = {
+            "id" = "MxhJ1NsU";
+            "file" = "xenaddons-1.5.1-mc26.3.jar";
+            "hash" = "sha512-CxUBtd9cF62ez1TKWg517UL8Io6LAjA9YgdDYyDai4GaKCo+uUv7mK4rODmSCqESBTB5i1eCnpzzIS+NW9KKFQ==";
+        };
     in {
         "WIzpdIKW" = _WIzpdIKW;
         "v7qSWM1x" = _v7qSWM1x;
@@ -290,11 +300,13 @@ let
         "3E4wuA4w" = _3E4wuA4w;
         "tdj1vObc" = _tdj1vObc;
         "xLnfqQRF" = _xLnfqQRF;
+        "4nLx5Q51" = _4nLx5Q51;
+        "MxhJ1NsU" = _MxhJ1NsU;
         "fabric-1.21.10" = _fdx1R5Kh;
         "fabric-1.21.11" = _EYYtqDc9;
         "fabric-26.1.2" = _3E4wuA4w;
-        "fabric-26.2" = _tdj1vObc;
-        "fabric-26.3" = _xLnfqQRF;
+        "fabric-26.2" = _4nLx5Q51;
+        "fabric-26.3" = _MxhJ1NsU;
         "pkg-1.0.0" = _WIzpdIKW;
         "pkg-1.1.0" = _v7qSWM1x;
         "pkg-1.2.0" = _KYXSSubg;
@@ -339,7 +351,8 @@ let
         "pkg-1.4.10" = _idfEyGXS;
         "pkg-1.4.11" = _caPNPMQI;
         "pkg-1.5.0" = _xLnfqQRF;
-        "default" = _xLnfqQRF;
+        "pkg-1.5.1" = _MxhJ1NsU;
+        "default" = _MxhJ1NsU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xenaddons";

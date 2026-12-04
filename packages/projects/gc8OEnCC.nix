@@ -481,6 +481,11 @@ let
             "file" = "better-end-26.303.0-neoforge.jar";
             "hash" = "sha512-8lTdMjqmYn7U5Tui/BAMBvKRZllfvOAVZDcDaqd0QqHEzTgR9791Ipb7YMQCWIVsJXkSJlz+P8Lmq/bxjQ35JQ==";
         };
+        _aYdz50yT = {
+            "id" = "aYdz50yT";
+            "file" = "better-end-26.401.1-fabric.jar";
+            "hash" = "sha512-hE6qe9DjdIMgtvYFAuNfIovu0GQDVlrRq4zCk4rTK/TjdgIxGL1Bgfrbtt7PUA1pqvbCimVIqDQyCUoQ20ua2g==";
+        };
     in {
         "hJMQDYuT" = _hJMQDYuT;
         "ANsvdFr8" = _ANsvdFr8;
@@ -578,6 +583,7 @@ let
         "EsQdKUS9" = _EsQdKUS9;
         "6RKXKMBx" = _6RKXKMBx;
         "TvxsP4o0" = _TvxsP4o0;
+        "aYdz50yT" = _aYdz50yT;
         "fabric-1.19" = _F3omRrtz;
         "fabric-1.19.1" = _F3omRrtz;
         "fabric-1.19.2" = _F3omRrtz;
@@ -600,6 +606,7 @@ let
         "fabric-26.3" = _Go0dQ8pN;
         "fabric-26.4-snapshot-8" = _EsQdKUS9;
         "fabric-26.4-pre-2" = _6RKXKMBx;
+        "fabric-26.4-pre-3" = _aYdz50yT;
         "neoforge-26.3" = _TvxsP4o0;
         "pkg-2.1.1" = _hJMQDYuT;
         "pkg-2.1.2" = _ANsvdFr8;
@@ -695,7 +702,8 @@ let
         "pkg-26.400.1" = _EsQdKUS9;
         "pkg-26.401.0" = _6RKXKMBx;
         "pkg-26.303.0-neoforge" = _TvxsP4o0;
-        "default" = _TvxsP4o0;
+        "pkg-26.401.1" = _aYdz50yT;
+        "default" = _aYdz50yT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterend";

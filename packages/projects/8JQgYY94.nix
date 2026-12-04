@@ -206,6 +206,11 @@ let
             "file" = "TerraformGenerator-28.1.1.jar";
             "hash" = "sha512-+bMYrTjjPJAFQDz5Scvlol0gKVMe/L7NPLlGTW8vWA7vKDnBSY9O4VICI87Q8SDlc2Sks9lnoPIsUzXbI8C25w==";
         };
+        _5zWfgDR7 = {
+            "id" = "5zWfgDR7";
+            "file" = "TerraformGenerator-28.1.2.jar";
+            "hash" = "sha512-bcYQiQLVBLLXOa9+F2ADCWVTJotHI+h0WVmouhavSmazYZb11MoYr8Ba25JoWe2xlDlvJMZG25AqndxNKdlxZg==";
+        };
     in {
         "fLUUNJGS" = _fLUUNJGS;
         "IDHAZvUE" = _IDHAZvUE;
@@ -248,6 +253,7 @@ let
         "wUHLGiJ4" = _wUHLGiJ4;
         "GgKBUf9C" = _GgKBUf9C;
         "Q1Wj21z3" = _Q1Wj21z3;
+        "5zWfgDR7" = _5zWfgDR7;
         "paper-1.18.2" = _N082Kn0X;
         "paper-1.19.4" = _N082Kn0X;
         "paper-1.20" = _N082Kn0X;
@@ -269,13 +275,13 @@ let
         "paper-1.21.7" = _N082Kn0X;
         "paper-1.21.8" = _N082Kn0X;
         "paper-1.21.9" = _N082Kn0X;
-        "paper-1.21.10" = _Q1Wj21z3;
-        "paper-1.21.11" = _Q1Wj21z3;
-        "paper-26.1" = _Q1Wj21z3;
-        "paper-26.1.1" = _Q1Wj21z3;
-        "paper-26.1.2" = _Q1Wj21z3;
-        "paper-26.2" = _Q1Wj21z3;
-        "paper-26.3" = _Q1Wj21z3;
+        "paper-1.21.10" = _5zWfgDR7;
+        "paper-1.21.11" = _5zWfgDR7;
+        "paper-26.1" = _5zWfgDR7;
+        "paper-26.1.1" = _5zWfgDR7;
+        "paper-26.1.2" = _5zWfgDR7;
+        "paper-26.2" = _5zWfgDR7;
+        "paper-26.3" = _5zWfgDR7;
         "spigot-1.18.2" = _N082Kn0X;
         "spigot-1.19.4" = _N082Kn0X;
         "spigot-1.20" = _N082Kn0X;
@@ -297,13 +303,13 @@ let
         "spigot-1.21.7" = _N082Kn0X;
         "spigot-1.21.8" = _N082Kn0X;
         "spigot-1.21.9" = _N082Kn0X;
-        "spigot-1.21.10" = _Q1Wj21z3;
-        "spigot-1.21.11" = _Q1Wj21z3;
-        "spigot-26.1" = _Q1Wj21z3;
-        "spigot-26.1.1" = _Q1Wj21z3;
-        "spigot-26.1.2" = _Q1Wj21z3;
-        "spigot-26.2" = _Q1Wj21z3;
-        "spigot-26.3" = _Q1Wj21z3;
+        "spigot-1.21.10" = _5zWfgDR7;
+        "spigot-1.21.11" = _5zWfgDR7;
+        "spigot-26.1" = _5zWfgDR7;
+        "spigot-26.1.1" = _5zWfgDR7;
+        "spigot-26.1.2" = _5zWfgDR7;
+        "spigot-26.2" = _5zWfgDR7;
+        "spigot-26.3" = _5zWfgDR7;
         "purpur-1.18" = _YwK17sJ8;
         "purpur-1.18.1" = _YwK17sJ8;
         "purpur-1.18.2" = _wunkXxmF;
@@ -330,12 +336,12 @@ let
         "purpur-26.1" = _rBqVUgFS;
         "purpur-26.1.1" = _rBqVUgFS;
         "purpur-26.1.2" = _rBqVUgFS;
-        "folia-1.21.10" = _Q1Wj21z3;
-        "folia-1.21.11" = _Q1Wj21z3;
-        "folia-26.1" = _Q1Wj21z3;
-        "folia-26.1.1" = _Q1Wj21z3;
-        "folia-26.1.2" = _Q1Wj21z3;
-        "folia-26.2" = _Q1Wj21z3;
+        "folia-1.21.10" = _5zWfgDR7;
+        "folia-1.21.11" = _5zWfgDR7;
+        "folia-26.1" = _5zWfgDR7;
+        "folia-26.1.1" = _5zWfgDR7;
+        "folia-26.1.2" = _5zWfgDR7;
+        "folia-26.2" = _5zWfgDR7;
         "folia-1.18.2" = _N082Kn0X;
         "folia-1.19.4" = _N082Kn0X;
         "folia-1.20" = _N082Kn0X;
@@ -355,7 +361,7 @@ let
         "folia-1.21.7" = _N082Kn0X;
         "folia-1.21.8" = _N082Kn0X;
         "folia-1.21.9" = _N082Kn0X;
-        "folia-26.3" = _Q1Wj21z3;
+        "folia-26.3" = _5zWfgDR7;
         "pkg-19.0.0" = _fLUUNJGS;
         "pkg-19.1.0" = _IDHAZvUE;
         "pkg-19.1.1" = _YwK17sJ8;
@@ -397,7 +403,8 @@ let
         "pkg-28.0.2" = _wUHLGiJ4;
         "pkg-28.1.0" = _GgKBUf9C;
         "pkg-28.1.1" = _Q1Wj21z3;
-        "default" = _Q1Wj21z3;
+        "pkg-28.1.2" = _5zWfgDR7;
+        "default" = _5zWfgDR7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "terraformgenerator";

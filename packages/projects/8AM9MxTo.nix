@@ -96,6 +96,11 @@ let
             "file" = "bmcmod-26.2-Beta2-1.21.1-NeoForge.jar";
             "hash" = "sha512-kQFyML3OjmEj2LZENmX7sZG3dU3YyFwk66fiMDiXCfbDa2/r9IO21ydr9hKz4kZdP8t6+iiIKs01b4wzJp34IA==";
         };
+        _GPeeMcc7 = {
+            "id" = "GPeeMcc7";
+            "file" = "bmcmod-26.2-1.21.1-NeoForge.jar";
+            "hash" = "sha512-RXks7kKmCvN8DX91CfdCsRUZMm58yw1xUIYOKNBkwL7wITuPIompt1QLqA3G3LcvsBLizVDu5tsPuxmBCtE8gQ==";
+        };
     in {
         "4q1wAnLE" = _4q1wAnLE;
         "IA1ZTCs0" = _IA1ZTCs0;
@@ -116,8 +121,9 @@ let
         "sNZvtdD6" = _sNZvtdD6;
         "BHpPQpj8" = _BHpPQpj8;
         "5YiwMVTU" = _5YiwMVTU;
+        "GPeeMcc7" = _GPeeMcc7;
         "forge-1.20.1" = _1oWTSlBn;
-        "neoforge-1.21.1" = _5YiwMVTU;
+        "neoforge-1.21.1" = _GPeeMcc7;
         "pkg-1.0Alpha" = _4q1wAnLE;
         "pkg-1.0Beta-1" = _IA1ZTCs0;
         "pkg-1.0" = _HmbZT04M;
@@ -137,7 +143,8 @@ let
         "pkg-26.1.7" = _sNZvtdD6;
         "pkg-26.2-Beta1" = _BHpPQpj8;
         "pkg-26.2-Beta2" = _5YiwMVTU;
-        "default" = _5YiwMVTU;
+        "pkg-26.2" = _GPeeMcc7;
+        "default" = _GPeeMcc7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bmcmod";

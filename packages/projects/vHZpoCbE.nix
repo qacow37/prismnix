@@ -241,6 +241,26 @@ let
             "file" = "ascendant_arcana-neoforge-0.14-SNAPSHOT-2.jar";
             "hash" = "sha512-IZ+/WQflTKbY0GRE3OrW5vdo3P3GbDUB1hLKp9UUmza8ECmXYOFAX75no5LZkyf92i5FhEz0S5djFblFRfDiQw==";
         };
+        _2J4idMwN = {
+            "id" = "2J4idMwN";
+            "file" = "ascendant_arcana-fabric-0.14-SNAPSHOT-3.jar";
+            "hash" = "sha512-FAwNlTRnVfcW+APDYlKhLkOvp6uOfEL3SokWC8JMlPJg4M7ahYD5KuXdVUaJr2iVm6NkriYxKEEQvi+8URXr4g==";
+        };
+        _wS5Bj26T = {
+            "id" = "wS5Bj26T";
+            "file" = "ascendant_arcana-neoforge-0.14-SNAPSHOT-3.jar";
+            "hash" = "sha512-2g/NqXCQqAAa7CazYzav+PyimWP0BrZwoAq3d5AC3V633Af+BcQi2ryxb0BSPEuIslMGPLL2Y6Tx76niMhSTVg==";
+        };
+        _yc3Cr1Ji = {
+            "id" = "yc3Cr1Ji";
+            "file" = "ascendant_arcana-fabric-0.14-SNAPSHOT-4.jar";
+            "hash" = "sha512-WJUqseqQUZJL+NoagnwIGm3uXm2D8VqoMVXeZfm0gbNtn+zjfyfddceFUwSof2MKJV0v68WpTFfINNmHKZlQUw==";
+        };
+        _xH3d9Hjx = {
+            "id" = "xH3d9Hjx";
+            "file" = "ascendant_arcana-neoforge-0.14-SNAPSHOT-4.jar";
+            "hash" = "sha512-/ai6WzVau5e6w//KaFailX6h9eYOn5x4tLeUAqCNkzWjqjDRwCnMuPVzAC/jXrX25jhM1pl4fpbCbM2AgVyh1A==";
+        };
     in {
         "5QvRrcDo" = _5QvRrcDo;
         "kLJooZuN" = _kLJooZuN;
@@ -290,10 +310,14 @@ let
         "8aTfdx52" = _8aTfdx52;
         "w47948XI" = _w47948XI;
         "SGbXxxzX" = _SGbXxxzX;
+        "2J4idMwN" = _2J4idMwN;
+        "wS5Bj26T" = _wS5Bj26T;
+        "yc3Cr1Ji" = _yc3Cr1Ji;
+        "xH3d9Hjx" = _xH3d9Hjx;
         "fabric-1.20.1" = _9KUSvDEZ;
-        "fabric-1.21.1" = _w47948XI;
+        "fabric-1.21.1" = _yc3Cr1Ji;
         "forge-1.20.1" = _GlkakL0n;
-        "neoforge-1.21.1" = _SGbXxxzX;
+        "neoforge-1.21.1" = _xH3d9Hjx;
         "pkg-0.8" = _5QvRrcDo;
         "pkg-0.8.1" = _kLJooZuN;
         "pkg-0.8.2" = _zBh9QXIx;
@@ -322,7 +346,9 @@ let
         "pkg-0.13.6" = _9KUSvDEZ;
         "pkg-0.14-SNAPSHOT-1" = _8aTfdx52;
         "pkg-0.14-SNAPSHOT-2" = _SGbXxxzX;
-        "default" = _SGbXxxzX;
+        "pkg-0.14-SNAPSHOT-3" = _wS5Bj26T;
+        "pkg-0.14-SNAPSHOT-4" = _xH3d9Hjx;
+        "default" = _xH3d9Hjx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ascendant-arcana";

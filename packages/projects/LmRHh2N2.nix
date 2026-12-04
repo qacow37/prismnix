@@ -11,15 +11,29 @@ let
             "file" = "create-caverns-and-chasms-silver-compatibility-1.0.jar";
             "hash" = "sha512-Npa6gXYEHvyFJtAVX0WGvrwFkGYFbJBPklcG/nJLuM4NbXq9+8Hf5d0jli7+IcTA0Y5uoqahFLWzSvn6v/OKxg==";
         };
+        _wjI0Y68t = {
+            "id" = "wjI0Y68t";
+            "file" = "create-caverns-and-chasms-silver-compatibility_v1.0_1.21.1.zip";
+            "hash" = "sha512-ymOXTaByap4Nk+U29tPUe2agQX+OyDeljxg2E5uta+GwtH68Bda3MG+D7qCg+ZSe9LR6OS6Bbc+N/62ukVd4hw==";
+        };
+        _sOvZIkqA = {
+            "id" = "sOvZIkqA";
+            "file" = "create-caverns-and-chasms-silver-compatibility-1.0.jar";
+            "hash" = "sha512-Ft4uln4xzZuhb08mjTCIYskrLs5rgStCq0VnJXVhh6BSE5iF9R7qbST3bvQjWOoME7uiT8E3S8SheM/xYsVVIA==";
+        };
     in {
         "wnMuUw5y" = _wnMuUw5y;
         "bqdqAZm9" = _bqdqAZm9;
+        "wjI0Y68t" = _wjI0Y68t;
+        "sOvZIkqA" = _sOvZIkqA;
         "datapack-1.20.1" = _wnMuUw5y;
+        "datapack-1.21.1" = _wjI0Y68t;
         "forge-1.20.1" = _bqdqAZm9;
         "neoforge-1.20.1" = _bqdqAZm9;
-        "pkg-1.0" = _wnMuUw5y;
-        "pkg-1.0+mod" = _bqdqAZm9;
-        "default" = _bqdqAZm9;
+        "neoforge-1.21.1" = _sOvZIkqA;
+        "pkg-1.0" = _wjI0Y68t;
+        "pkg-1.0+mod" = _sOvZIkqA;
+        "default" = _sOvZIkqA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-caverns-and-chasms-silver-compatibility";

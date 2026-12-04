@@ -191,6 +191,11 @@ let
             "file" = "kaleidoscope_world_liquor-1.2.0-forge+mc1.20.1-all.jar";
             "hash" = "sha512-QujGxGAtwPZLa0Y/hU1vVg99qBwhb7IueryEoOn5ACAVFOAoNeL9jf4bAH+I6GXrZlEpMhY6tupv+TCuZnTs9w==";
         };
+        _aUPIRrev = {
+            "id" = "aUPIRrev";
+            "file" = "kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1-fix.jar";
+            "hash" = "sha512-kbvYcHzg8IIvxrr0DvaD4VVs323xF0UZvALSoDosbiP4N/LKJv7TzAbQ89mns/CgBXCPm7R0twgx8z1ZWGCZOA==";
+        };
     in {
         "WR8zsUnm" = _WR8zsUnm;
         "bOcB7MuV" = _bOcB7MuV;
@@ -230,8 +235,9 @@ let
         "tBV1PGKj" = _tBV1PGKj;
         "zotnLCuH" = _zotnLCuH;
         "NcYrrgXY" = _NcYrrgXY;
+        "aUPIRrev" = _aUPIRrev;
         "forge-1.20.1" = _NcYrrgXY;
-        "neoforge-1.21.1" = _zotnLCuH;
+        "neoforge-1.21.1" = _aUPIRrev;
         "neoforge-26.1.2" = _L56bTHhu;
         "pkg-1.0.0" = _WR8zsUnm;
         "pkg-1.0.1-Fix" = _bOcB7MuV;
@@ -269,7 +275,8 @@ let
         "pkg-1.1.12-neoforge+1.21.1" = _tBV1PGKj;
         "pkg-1.2.0-neoforge+1.21.1" = _zotnLCuH;
         "pkg-1.2.0-forge+mc1.20.1" = _NcYrrgXY;
-        "default" = _NcYrrgXY;
+        "pkg-1.2.0-neoforge+1.21.1-fix" = _aUPIRrev;
+        "default" = _aUPIRrev;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kaleidoscope-world-liquor";

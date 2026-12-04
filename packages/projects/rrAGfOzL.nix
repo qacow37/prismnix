@@ -121,6 +121,16 @@ let
             "file" = "settlement-roads-2.1.1.jar";
             "hash" = "sha512-zgbLHyJzIDubiJyXJcrojvyZNS+23vX9i8ZcIaSv5fokJWUQBoz5/tMQMVhFu/3AW8zLvPM4rmD8YMr5uldsDQ==";
         };
+        _3fFKC1V3 = {
+            "id" = "3fFKC1V3";
+            "file" = "Settlement Roads v3.0.0-beta.1-26.1.2-fabric.jar";
+            "hash" = "sha512-kdVMYLB7Bn9Utg9dPx9hdE9PhjeSGTaEmANxna9MQscEOUdtm9drxm6RyGRC/g4cHhPRqkLa5zDYMYu5P69Pxg==";
+        };
+        _iq5ERsmO = {
+            "id" = "iq5ERsmO";
+            "file" = "Settlement Roads v3.0.0-beta.1-26.1.2-neoforge.jar";
+            "hash" = "sha512-Uy7MhVggsN2Mq/KgCoW9SiAqjxYTnTa66L/5XDOCuKcPoPh0D2pQ7c9ukd1nMfQ7xldwvr5IzFdRXY0YEfesbw==";
+        };
     in {
         "3so9zqMX" = _3so9zqMX;
         "1ZzLxH2n" = _1ZzLxH2n;
@@ -146,6 +156,8 @@ let
         "oW7JBdfc" = _oW7JBdfc;
         "EZ7uL9fO" = _EZ7uL9fO;
         "L8uUmnZn" = _L8uUmnZn;
+        "3fFKC1V3" = _3fFKC1V3;
+        "iq5ERsmO" = _iq5ERsmO;
         "fabric-1.21.3" = _1ZzLxH2n;
         "fabric-1.21.1" = _8yhAuxxD;
         "fabric-1.20.1" = _75PRg4QH;
@@ -153,7 +165,9 @@ let
         "fabric-1.21.5" = _oW7JBdfc;
         "fabric-1.21.9" = _L8uUmnZn;
         "fabric-1.21.10" = _L8uUmnZn;
+        "fabric-26.1.2" = _3fFKC1V3;
         "neoforge-1.21.1" = _EZ7uL9fO;
+        "neoforge-26.1.2" = _iq5ERsmO;
         "forge-1.20.1" = _xlp35kjA;
         "pkg-0.1.0" = _3so9zqMX;
         "pkg-0.2.0" = _bgMpBC1u;
@@ -164,7 +178,8 @@ let
         "pkg-2.0.0" = _uES2tAJA;
         "pkg-2.0.1" = _EZ7uL9fO;
         "pkg-2.1.1" = _L8uUmnZn;
-        "default" = _L8uUmnZn;
+        "pkg-3.0.0-beta.1" = _iq5ERsmO;
+        "default" = _iq5ERsmO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "countereds-settlement-roads";

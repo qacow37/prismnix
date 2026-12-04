@@ -256,6 +256,11 @@ let
             "file" = "jujutsu_improve-2.0.7.8.jar";
             "hash" = "sha512-uJ/7mNvG3LALd4Q5W0jZQsCmsFjY6lEyKoGQ7CJ9jhfRgm/gMeAZ1N1tMfvsb3S86WOD0wWhTkOMadQzdUFQOg==";
         };
+        _l2Yij2WF = {
+            "id" = "l2Yij2WF";
+            "file" = "jujutsu_improve-2.0.7.10.jar";
+            "hash" = "sha512-sfXdTdZJjld0PE6GBos02bM3VxHwjChdIT2X7qMPWqSq+unH31O2D7B9E1Xwk/HjfjTZ7WVrG5JhGmrOlW77WA==";
+        };
     in {
         "Y4VVzJuZ" = _Y4VVzJuZ;
         "quVkBVmp" = _quVkBVmp;
@@ -308,7 +313,8 @@ let
         "CYXKy3I6" = _CYXKy3I6;
         "HUbii8zG" = _HUbii8zG;
         "7kcawSZG" = _7kcawSZG;
-        "forge-1.20.1" = _7kcawSZG;
+        "l2Yij2WF" = _l2Yij2WF;
+        "forge-1.20.1" = _l2Yij2WF;
         "pkg-1.5" = _Y4VVzJuZ;
         "pkg-1.5all" = _quVkBVmp;
         "pkg-1.5.2all" = _WUYCjPRa;
@@ -360,7 +366,8 @@ let
         "pkg-2.0.7.5" = _CYXKy3I6;
         "pkg-2.0.7.6" = _HUbii8zG;
         "pkg-2.0.7.8" = _7kcawSZG;
-        "default" = _7kcawSZG;
+        "pkg-2.0.7.10" = _l2Yij2WF;
+        "default" = _l2Yij2WF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jujutsucraft-improve";

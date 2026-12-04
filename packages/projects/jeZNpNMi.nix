@@ -1426,6 +1426,16 @@ let
             "file" = "ExtraBiomes-fabric-v3.20.0-beta-2-1.20.2.jar";
             "hash" = "sha512-MEs9gO2wXpq7iHItDSvohj9o5Qy1Xvt9nGWm1PQjfqyXPkHRs/Ap7xHi7cM0SRLzW93fLismur3w61D+nf7vDg==";
         };
+        _ojprMVQH = {
+            "id" = "ojprMVQH";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-2-1.20.1.jar";
+            "hash" = "sha512-Z+OvGbJS9/kOwOkxkj246HHhtvrSpx21fbN9raEae/zPuPTQfn66qEZ7AeNzTwvhTPhd2arJRiC6FTdpiqbOYA==";
+        };
+        _XRLIa5ZS = {
+            "id" = "XRLIa5ZS";
+            "file" = "ExtraBiomes-forge-v3.20.0-beta-2-1.20.1.jar";
+            "hash" = "sha512-zk6oZrItEu+ycdypcrd39S4bTgC66M25rorYqBqfhBicXG0UcFq5Kl4YNotIER36TnFU5H37NmKl+VgG/BUoiA==";
+        };
     in {
         "oP4TnWxb" = _oP4TnWxb;
         "C8yp10tx" = _C8yp10tx;
@@ -1712,9 +1722,11 @@ let
         "ObxXgY4T" = _ObxXgY4T;
         "jYbb3i10" = _jYbb3i10;
         "sFEA2aTs" = _sFEA2aTs;
-        "forge-1.20.1" = _7is4lQNS;
+        "ojprMVQH" = _ojprMVQH;
+        "XRLIa5ZS" = _XRLIa5ZS;
+        "forge-1.20.1" = _XRLIa5ZS;
         "forge-1.20.2" = _ObxXgY4T;
-        "fabric-1.20.1" = _yM4BwQba;
+        "fabric-1.20.1" = _ojprMVQH;
         "fabric-1.20.2" = _sFEA2aTs;
         "fabric-1.20.4" = _VY9xBiYC;
         "fabric-1.21.1" = _CvEojeJ5;
@@ -1757,8 +1769,8 @@ let
         "pkg-3.10.0-beta-12" = _AduM75Zh;
         "pkg-3.10.0" = _hlFDkK7h;
         "pkg-3.20.0-beta-1" = _rlus69Hj;
-        "pkg-3.20.0-beta-2" = _sFEA2aTs;
-        "default" = _sFEA2aTs;
+        "pkg-3.20.0-beta-2" = _XRLIa5ZS;
+        "default" = _XRLIa5ZS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extrabiome";

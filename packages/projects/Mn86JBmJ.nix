@@ -41,6 +41,11 @@ let
             "file" = "simple-hud-utilities-2.6.2.jar";
             "hash" = "sha512-qXXj2x+xvEZza/mDDRRQUDNdXU9Wqrzbnd1wYl/lMzo0dhZwarqr/ULPG7qhrabPH1DfYOGNsWZF19tCbRdWzA==";
         };
+        _xKVTkpvZ = {
+            "id" = "xKVTkpvZ";
+            "file" = "simple-hud-utilities-3.0.0.jar";
+            "hash" = "sha512-dSFASUid9UK16/XsP7IAWy3z4XreEal3q+az5vCXoMGKn2R9BhDhrhTcHD5wCb0rY9t+KPGhURdfLcOHizb+0Q==";
+        };
     in {
         "BExTTd5H" = _BExTTd5H;
         "3diFPAur" = _3diFPAur;
@@ -50,6 +55,7 @@ let
         "CVUpkNPM" = _CVUpkNPM;
         "Le7UjKW5" = _Le7UjKW5;
         "1HILon5w" = _1HILon5w;
+        "xKVTkpvZ" = _xKVTkpvZ;
         "fabric-1.18.2" = _BExTTd5H;
         "fabric-1.19" = _yJSyAEqd;
         "fabric-1.19.1" = _yJSyAEqd;
@@ -58,6 +64,7 @@ let
         "fabric-1.20.1" = _CVUpkNPM;
         "fabric-1.20.4" = _Le7UjKW5;
         "fabric-1.20.6" = _1HILon5w;
+        "fabric-26.3" = _xKVTkpvZ;
         "pkg-2.4.0" = _BExTTd5H;
         "pkg-2.5.0" = _3diFPAur;
         "pkg-2.5.1" = _dt9mHbUq;
@@ -66,7 +73,8 @@ let
         "pkg-2.6.0" = _CVUpkNPM;
         "pkg-2.6.1" = _Le7UjKW5;
         "pkg-2.6.2" = _1HILon5w;
-        "default" = _1HILon5w;
+        "pkg-3.0.0" = _xKVTkpvZ;
+        "default" = _xKVTkpvZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-hud-utilities";

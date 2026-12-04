@@ -891,6 +891,36 @@ let
             "file" = "worldmap-1.4.15-beta-mc26.2.jar";
             "hash" = "sha512-sXLRo4RUdO3wKbpkpbBdnweH7z35vLVW2CmzX2/BqrtCUNZqly6foIwJNjDV4wGTogDLRNuI8DfSdq7bqNRFeA==";
         };
+        _xmZI150k = {
+            "id" = "xmZI150k";
+            "file" = "worldmap-1.4.20-beta-mc26.1.2.jar";
+            "hash" = "sha512-y9qa/9W75+FE78OX0PMup5SReqTGKs41agda66e8p8UO5osTImDo91L6rSIB23iGSf31aSvfZNoyAjU2NtZAxw==";
+        };
+        _K1Ycljce = {
+            "id" = "K1Ycljce";
+            "file" = "worldmap-1.4.20-beta-mc26.3.jar";
+            "hash" = "sha512-xPqMnOmlRZU41q6Oe0xeEOBCAHUfVQeJykiIG1X3ikajySc8Dn2oxzn/FeWZ2/ckmCfeVxB4jPaaKyO07ENpdw==";
+        };
+        _nOg46fzk = {
+            "id" = "nOg46fzk";
+            "file" = "worldmap-1.4.20-beta-mc26.2.jar";
+            "hash" = "sha512-03ny05N9xuSYyD6IWb9YuSUc/UcZygEG3yarCXLISU8qmiXRGaBXOb+SAZN6gtLYRcU2HqwRmM8T0RMHiP/dHQ==";
+        };
+        _f6Fml4Vz = {
+            "id" = "f6Fml4Vz";
+            "file" = "worldmap-1.5.0-mc26.1.2.jar";
+            "hash" = "sha512-R0Tga7QPLeS4vhN5/shD++QGA+eeo3U+ZN5M2EWcVd4nmMIGJPmMVmljrPlMdZKRC5zSO1EDX1d8RvawyHAV9w==";
+        };
+        _Ubdce7WW = {
+            "id" = "Ubdce7WW";
+            "file" = "worldmap-1.5.0-mc26.2.jar";
+            "hash" = "sha512-P6fRLzr97QGKJeC5x+FraOb9CoCEDiIf7jcxJmyPX+qeX/uiL36rNn4SWO0gqH3KuyGNP1nScfD6VL92TOTrLA==";
+        };
+        _rEQr1cDq = {
+            "id" = "rEQr1cDq";
+            "file" = "worldmap-1.5.0-mc26.3.jar";
+            "hash" = "sha512-aoWJ7vg/6yH0p1+ypLPRj6zKXu/5PJPk+m3f8NxvuPrUDdADy3t2WhCfAUA+JqbaIBZAtc05r0KA3NdQH+AcmQ==";
+        };
     in {
         "RoYuIAyD" = _RoYuIAyD;
         "K6NDA3DM" = _K6NDA3DM;
@@ -1070,9 +1100,15 @@ let
         "LUTukMxx" = _LUTukMxx;
         "9uKAjNxb" = _9uKAjNxb;
         "X84t3g3y" = _X84t3g3y;
-        "fabric-26.1.2" = _9uKAjNxb;
-        "fabric-26.2" = _X84t3g3y;
-        "fabric-26.3" = _LUTukMxx;
+        "xmZI150k" = _xmZI150k;
+        "K1Ycljce" = _K1Ycljce;
+        "nOg46fzk" = _nOg46fzk;
+        "f6Fml4Vz" = _f6Fml4Vz;
+        "Ubdce7WW" = _Ubdce7WW;
+        "rEQr1cDq" = _rEQr1cDq;
+        "fabric-26.1.2" = _f6Fml4Vz;
+        "fabric-26.2" = _Ubdce7WW;
+        "fabric-26.3" = _rEQr1cDq;
         "pkg-1.1.11" = _RoYuIAyD;
         "pkg-1.1.13" = _K6NDA3DM;
         "pkg-v1.1.16" = _y5eBWYJk;
@@ -1250,7 +1286,13 @@ let
         "pkg-1.4.15-beta-mc26.3" = _LUTukMxx;
         "pkg-1.4.15-beta-mc26.1.2" = _9uKAjNxb;
         "pkg-1.4.15-beta-mc26.2" = _X84t3g3y;
-        "default" = _X84t3g3y;
+        "pkg-1.4.20-beta-mc26.1.2" = _xmZI150k;
+        "pkg-1.4.20-beta-mc26.3" = _K1Ycljce;
+        "pkg-1.4.20-beta-mc26.2" = _nOg46fzk;
+        "pkg-1.5.0-mc26.1.2" = _f6Fml4Vz;
+        "pkg-1.5.0-mc26.2" = _Ubdce7WW;
+        "pkg-1.5.0-mc26.3" = _rEQr1cDq;
+        "default" = _rEQr1cDq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wmap";

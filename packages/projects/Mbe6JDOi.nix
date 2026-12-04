@@ -96,6 +96,26 @@ let
             "file" = "modularpokeballs-neoforge-3.1.0.jar";
             "hash" = "sha512-R9uC/63KCaYX5NsrmuumrvLK0n7tHS6eQhEzqzHWkt+ToJ2ZVTvNfTRkqdkz8m3ym6v78NgQzu4Cn/MhS8RPEQ==";
         };
+        _VpAAgLqx = {
+            "id" = "VpAAgLqx";
+            "file" = "modularpokeballs-neoforge-4.0.0.jar";
+            "hash" = "sha512-w9GalFVOaUJs+caQHgJOiLHDR2Ekk/TNhICP3BKa1O/v04cPDA9LOQjv2h1VBvFs//kiQd3/tx987uDfWIPIFA==";
+        };
+        _Iq8y78iX = {
+            "id" = "Iq8y78iX";
+            "file" = "modularpokeballs-fabric-4.0.0.jar";
+            "hash" = "sha512-Tx1v7fPpgwF2/ejKwuNw8naMBfz7S3KM6TAcLrOM75BzSgsoAHPhdWKmutt7i5uyXqRngLjLWjL7Xqy/AgH6Cw==";
+        };
+        _79jpTBlJ = {
+            "id" = "79jpTBlJ";
+            "file" = "modularpokeballs-neoforge-4.0.1.jar";
+            "hash" = "sha512-ll0EjBkcszpAtSQdYzVAoNLviAaY+fLiFjcR3wH4wFt4Raoqms9vsCSVMpWRXQ1Ba14TVZEJw3j3OHHtgfeNiQ==";
+        };
+        _ap63vAVH = {
+            "id" = "ap63vAVH";
+            "file" = "modularpokeballs-fabric-4.0.1.jar";
+            "hash" = "sha512-8RluMsDzaW898BnI1X07+bx5hyNuvsYce/gStALBieVLktgWY2+20U2S6RonUrgSrKGaVVPOfgnanm/u+KcUDA==";
+        };
     in {
         "b4uXkxKA" = _b4uXkxKA;
         "gAhuJhJy" = _gAhuJhJy;
@@ -116,8 +136,12 @@ let
         "UFpvEbcR" = _UFpvEbcR;
         "FWEFdJQB" = _FWEFdJQB;
         "wD4OD15m" = _wD4OD15m;
-        "neoforge-1.21.1" = _wD4OD15m;
-        "fabric-1.21.1" = _FWEFdJQB;
+        "VpAAgLqx" = _VpAAgLqx;
+        "Iq8y78iX" = _Iq8y78iX;
+        "79jpTBlJ" = _79jpTBlJ;
+        "ap63vAVH" = _ap63vAVH;
+        "neoforge-1.21.1" = _79jpTBlJ;
+        "fabric-1.21.1" = _ap63vAVH;
         "pkg-1.0.0" = _b4uXkxKA;
         "pkg-1.1.0" = _gAhuJhJy;
         "pkg-1.2.0" = _1oZzCEu8;
@@ -133,7 +157,9 @@ let
         "pkg-2.0.8" = _v2oudYSP;
         "pkg-3.0.0" = _UFpvEbcR;
         "pkg-3.1.0" = _wD4OD15m;
-        "default" = _wD4OD15m;
+        "pkg-4.0.0" = _Iq8y78iX;
+        "pkg-4.0.1" = _ap63vAVH;
+        "default" = _ap63vAVH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-modular-poke-balls";

@@ -111,6 +111,11 @@ let
             "file" = "MChallenge-135.jar";
             "hash" = "sha512-kUVc5eVVsS1fAusPPAYV0DZ7ydILkpHuEKlSNY2DZFVqR0s6C2Bh3AgG/DRBu/iyGs5m2nCa/K5x+acGdlnCSA==";
         };
+        _vXH05nHM = {
+            "id" = "vXH05nHM";
+            "file" = "MChallenge-136.jar";
+            "hash" = "sha512-fnZTI0B7/ub8yVegFgin4qBUcKp2wMQeXfAdjieaL4KqQkeHoEvObgxQpos+FYxxV2uzSLdYW8A1gEJNPREHwQ==";
+        };
     in {
         "T2Vjrtb3" = _T2Vjrtb3;
         "ENHyrnZ3" = _ENHyrnZ3;
@@ -134,6 +139,7 @@ let
         "MepyIzQc" = _MepyIzQc;
         "u7tm8bUE" = _u7tm8bUE;
         "VN233sNi" = _VN233sNi;
+        "vXH05nHM" = _vXH05nHM;
         "paper-1.18" = _21J8VcrS;
         "paper-1.18.1" = _21J8VcrS;
         "paper-1.18.2" = _21J8VcrS;
@@ -158,11 +164,11 @@ let
         "paper-1.21.6" = _Buup0tbR;
         "paper-1.21.7" = _Buup0tbR;
         "paper-1.21.8" = _Buup0tbR;
-        "paper-26.1" = _VN233sNi;
-        "paper-26.1.1" = _VN233sNi;
-        "paper-26.1.2" = _VN233sNi;
-        "paper-26.2" = _VN233sNi;
-        "paper-26.3" = _VN233sNi;
+        "paper-26.1" = _vXH05nHM;
+        "paper-26.1.1" = _vXH05nHM;
+        "paper-26.1.2" = _vXH05nHM;
+        "paper-26.2" = _vXH05nHM;
+        "paper-26.3" = _vXH05nHM;
         "purpur-1.18" = _21J8VcrS;
         "purpur-1.18.1" = _21J8VcrS;
         "purpur-1.18.2" = _21J8VcrS;
@@ -187,11 +193,11 @@ let
         "purpur-1.21.6" = _Buup0tbR;
         "purpur-1.21.7" = _Buup0tbR;
         "purpur-1.21.8" = _Buup0tbR;
-        "purpur-26.1" = _VN233sNi;
-        "purpur-26.1.1" = _VN233sNi;
-        "purpur-26.1.2" = _VN233sNi;
-        "purpur-26.2" = _VN233sNi;
-        "purpur-26.3" = _VN233sNi;
+        "purpur-26.1" = _vXH05nHM;
+        "purpur-26.1.1" = _vXH05nHM;
+        "purpur-26.1.2" = _vXH05nHM;
+        "purpur-26.2" = _vXH05nHM;
+        "purpur-26.3" = _vXH05nHM;
         "pkg-113" = _T2Vjrtb3;
         "pkg-114" = _ENHyrnZ3;
         "pkg-115" = _21J8VcrS;
@@ -214,7 +220,8 @@ let
         "pkg-133" = _MepyIzQc;
         "pkg-134" = _u7tm8bUE;
         "pkg-135" = _VN233sNi;
-        "default" = _VN233sNi;
+        "pkg-136" = _vXH05nHM;
+        "default" = _vXH05nHM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "challenge";

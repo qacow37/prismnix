@@ -41,6 +41,16 @@ let
             "file" = "KoopasCritters_1.20.1Forge_V0.5.jar";
             "hash" = "sha512-efIJClB96cqBXLNmXMLEnMvoBVTwyjhA70nXWqTZq3O9clTBst+ME4h7AXMWX7oIa3LB68n6VwGvvHQFo/IPqA==";
         };
+        _3XUvUL1L = {
+            "id" = "3XUvUL1L";
+            "file" = "Koopa'sCritters_1.20.1Forge_V1.5.1.jar";
+            "hash" = "sha512-RqfG1ax9UlleAFMcnfzgmZulDk9BfBHD6jDNK2igOwwIZhV/BO2XNy2PCKCcE71CIskil64DtGlSpB0GY2cBEg==";
+        };
+        _zFyLo3a7 = {
+            "id" = "zFyLo3a7";
+            "file" = "Koopa'sCritters_1.21.1Neoforge_V1.5.1.jar";
+            "hash" = "sha512-/+wKwfkIYQ50NOgv8B9pTnCPkWY+zdfKizHyBb8RPjYOaB0Q/HFJk9OGj7RtkwYN5n1S/GBTnR+URtYJF/LIGw==";
+        };
     in {
         "UAxzPkTy" = _UAxzPkTy;
         "18u1Z1p0" = _18u1Z1p0;
@@ -50,13 +60,16 @@ let
         "z31H9afZ" = _z31H9afZ;
         "50pMHuAW" = _50pMHuAW;
         "sMQVjcZ5" = _sMQVjcZ5;
-        "forge-1.20.1" = _sMQVjcZ5;
-        "neoforge-1.21.1" = _50pMHuAW;
+        "3XUvUL1L" = _3XUvUL1L;
+        "zFyLo3a7" = _zFyLo3a7;
+        "forge-1.20.1" = _3XUvUL1L;
+        "neoforge-1.21.1" = _zFyLo3a7;
         "pkg-0.4" = _18u1Z1p0;
         "pkg-0.4.1" = _bp60g3Yw;
         "pkg-0.4.2" = _z31H9afZ;
         "pkg-0.5" = _sMQVjcZ5;
-        "default" = _sMQVjcZ5;
+        "pkg-0.5.1" = _zFyLo3a7;
+        "default" = _zFyLo3a7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "koopas-critters";

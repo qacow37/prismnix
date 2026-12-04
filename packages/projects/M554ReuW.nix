@@ -211,6 +211,11 @@ let
             "file" = "PixelTweaks-3.0.8.jar";
             "hash" = "sha512-osi4bscVMBBV6C1g4y8iS4DXN0VHaEkaVs4Z0UnQK4OruIxbQ28iHAk6XCVhJmZEyCxBsEdTZAI1FXzuY3Okgg==";
         };
+        _tfPakbwP = {
+            "id" = "tfPakbwP";
+            "file" = "PixelTweaks-3.0.10.jar";
+            "hash" = "sha512-hnX/aXJH91kp60M44kf8cS5HCpD/IgfgPy8qhUHGcVrhN0n+UsDAjJ2nmxMbUXP89MJ/L056mgPzeWF5MXb4Pw==";
+        };
     in {
         "jndrQeq6" = _jndrQeq6;
         "Kn2wz65O" = _Kn2wz65O;
@@ -254,9 +259,10 @@ let
         "aIe6sxTz" = _aIe6sxTz;
         "MeCNI0Dt" = _MeCNI0Dt;
         "jZwMrKUg" = _jZwMrKUg;
+        "tfPakbwP" = _tfPakbwP;
         "forge-1.16.5" = _hqX4vj5i;
         "forge-1.20.2" = _Ek10QrZH;
-        "neoforge-1.21.1" = _jZwMrKUg;
+        "neoforge-1.21.1" = _tfPakbwP;
         "pkg-1.3" = _jndrQeq6;
         "pkg-1.3.1" = _Kn2wz65O;
         "pkg-1.3.2" = _5Lh0cEBF;
@@ -299,7 +305,8 @@ let
         "pkg-3.0.6" = _aIe6sxTz;
         "pkg-3.0.7" = _MeCNI0Dt;
         "pkg-3.0.8" = _jZwMrKUg;
-        "default" = _jZwMrKUg;
+        "pkg-3.0.10" = _tfPakbwP;
+        "default" = _tfPakbwP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pixeltweaks";

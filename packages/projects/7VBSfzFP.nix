@@ -381,6 +381,26 @@ let
             "file" = "umapyoi-1.4.12-1.21.1.jar";
             "hash" = "sha512-dH+igMcJIeSbkvOC9FMCrfLPhRvr9DPzq/qU/mROqYJvongV7TRkyIyRJNTs99+6XDf0K9RiF1iXKamM8lKN1A==";
         };
+        _Lz7gNjI5 = {
+            "id" = "Lz7gNjI5";
+            "file" = "umapyoi-1.13.0-1.21.1.jar";
+            "hash" = "sha512-09pBbYdSO4r3oTpZHEVWsYh/MQujyvN7E7acNBXjY3R725lgVY7zRvD1/7r0ufRM9wFQWAtss9vz016vj4/JnA==";
+        };
+        _H1jQa3yJ = {
+            "id" = "H1jQa3yJ";
+            "file" = "umapyoi-1.13.0-1.20.1.jar";
+            "hash" = "sha512-TN1/rAcQWFsWbRiviZj8wsAw4rDpp7cPIL4N5RbSsrnJARSyd9zKcPc5d+LjeridS9BRL8embMUE8qoSXQ8x/g==";
+        };
+        _RE52Sgsl = {
+            "id" = "RE52Sgsl";
+            "file" = "umapyoi-1.13.1-1.20.1.jar";
+            "hash" = "sha512-NwwXpSyxoDmur673c/WV38rw7+4aExFsyF15nEyLIb5hj+VutTKKWldkC4lKBzsHA2zUpWxBNO8aS4j1T5/YDg==";
+        };
+        _VCaRGwQR = {
+            "id" = "VCaRGwQR";
+            "file" = "umapyoi-1.13.1-1.21.1.jar";
+            "hash" = "sha512-OCO0Snmvr0VCRHlw7oUO9ZOB0M8aQU8nP9IVz8OnolO4IRC9qGnxuAr5IFK/1oogFBWoVDaYk8rq5YN7X8pnWg==";
+        };
     in {
         "RXWq1p4z" = _RXWq1p4z;
         "X93iwVwy" = _X93iwVwy;
@@ -458,14 +478,18 @@ let
         "tPupNkdu" = _tPupNkdu;
         "9vNmKSM6" = _9vNmKSM6;
         "SNnrutfb" = _SNnrutfb;
+        "Lz7gNjI5" = _Lz7gNjI5;
+        "H1jQa3yJ" = _H1jQa3yJ;
+        "RE52Sgsl" = _RE52Sgsl;
+        "VCaRGwQR" = _VCaRGwQR;
         "forge-1.18.2" = _P8plEOSC;
         "forge-1.20" = _5usn9o8L;
-        "forge-1.20.1" = _tPupNkdu;
+        "forge-1.20.1" = _RE52Sgsl;
         "forge-1.20.2" = _jGpQW1O9;
-        "neoforge-1.20.1" = _tPupNkdu;
+        "neoforge-1.20.1" = _RE52Sgsl;
         "neoforge-1.20" = _LjZSmUnA;
         "neoforge-1.21" = _XBOBlHrO;
-        "neoforge-1.21.1" = _SNnrutfb;
+        "neoforge-1.21.1" = _VCaRGwQR;
         "pkg-1.0.18-1.18.2" = _RXWq1p4z;
         "pkg-0.2.15-1.20" = _X93iwVwy;
         "pkg-1.1.20-1.18.2" = _YrJUstUx;
@@ -542,7 +566,11 @@ let
         "pkg-1.12.73-1.20.1" = _tPupNkdu;
         "pkg-1.4.11-1.21.1" = _9vNmKSM6;
         "pkg-1.4.12-1.21.1" = _SNnrutfb;
-        "default" = _SNnrutfb;
+        "pkg-1.13.0-1.21.1" = _Lz7gNjI5;
+        "pkg-1.13.0-1.20.1" = _H1jQa3yJ;
+        "pkg-1.13.1-1.20.1" = _RE52Sgsl;
+        "pkg-1.13.1-1.21.1" = _VCaRGwQR;
+        "default" = _VCaRGwQR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "umapyoi";

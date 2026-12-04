@@ -141,6 +141,21 @@ let
             "file" = "ArbitraryDelight-v1.2.1-NeoForge-1.21.1.jar";
             "hash" = "sha512-pf5qCdTOD+R5qbtrpdtnf57R3i/htHemh4tkSHsJ7KEPf5ctibdcktdhibs7SpoPm6F3hu+vN/ah+5fB1UGhsQ==";
         };
+        _J0uNQJFx = {
+            "id" = "J0uNQJFx";
+            "file" = "arbitrarydelight-forge-1.20.1-1.2.2.jar";
+            "hash" = "sha512-b3ZVVWP7zGHTRXZJnchdV41zuXnavaO6ZZAvFs3I90baaDV0JJ+btkOZe1rWcsJ5+kd7YzX5j+kNynzXTSISWw==";
+        };
+        _MxD1yp9E = {
+            "id" = "MxD1yp9E";
+            "file" = "arbitrarydelight-fabric-1.20.1-1.2.2.jar";
+            "hash" = "sha512-MW0lJMloR/AtIY/2xyHCgo4OO3vuTdaN7YJOJVC9mksaLIrqzYjdl/m+lgHK+EPckQL+vO3OfPBvdw//PQP7ww==";
+        };
+        _BwM3LH8G = {
+            "id" = "BwM3LH8G";
+            "file" = "arbitrarydelight-neoforge-1.21.1-1.2.2.jar";
+            "hash" = "sha512-lVnAHQlb7OhdKUZ45HcaPDcs1f4m5Q9gQwGs0MRULlJqyod6HCGelcWim0JrlohO/2bW9R95wuL1FT38LGNesA==";
+        };
     in {
         "l3iw9jUQ" = _l3iw9jUQ;
         "tJ6qleAI" = _tJ6qleAI;
@@ -170,9 +185,12 @@ let
         "YcrJRkdO" = _YcrJRkdO;
         "RFR7dbDn" = _RFR7dbDn;
         "M3FuTMlN" = _M3FuTMlN;
-        "neoforge-1.21.1" = _M3FuTMlN;
-        "forge-1.20.1" = _YcrJRkdO;
-        "fabric-1.20.1" = _RFR7dbDn;
+        "J0uNQJFx" = _J0uNQJFx;
+        "MxD1yp9E" = _MxD1yp9E;
+        "BwM3LH8G" = _BwM3LH8G;
+        "neoforge-1.21.1" = _BwM3LH8G;
+        "forge-1.20.1" = _J0uNQJFx;
+        "fabric-1.20.1" = _MxD1yp9E;
         "pkg-0.1.0" = _l3iw9jUQ;
         "pkg-0.2.0" = _tJ6qleAI;
         "pkg-0.3.0" = _Ml4Bc5Ra;
@@ -191,7 +209,8 @@ let
         "pkg-1.1.0" = _m8DXLNNV;
         "pkg-1.2.0" = _Vv4H3BjO;
         "pkg-1.2.1" = _M3FuTMlN;
-        "default" = _M3FuTMlN;
+        "pkg-1.2.2" = _BwM3LH8G;
+        "default" = _BwM3LH8G;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arbitrary-delight";

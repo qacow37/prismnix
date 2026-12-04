@@ -291,6 +291,16 @@ let
             "file" = "apocalypse_ends-R-1.0.0.0.jar";
             "hash" = "sha512-0NVXMPZKhbp1R2CW9/2Gl9WHgnFsT3lfVGuaS9Zu3J2rYsGBJko6XUMIfdcr7kjWY5hw7y2ElAS9lRCahfjSHA==";
         };
+        _TQLdqpeJ = {
+            "id" = "TQLdqpeJ";
+            "file" = "apocalypse_ends-R-1.0.1.0.jar";
+            "hash" = "sha512-qgBQjTaVw/eHHKv2QN4bRzU2duUS0dNTvcvtxEB/eZHF1MewzdczGZP8N80xJKRwfIrWpyq8cBlTQaYTic6MPA==";
+        };
+        _kO1ughi6 = {
+            "id" = "kO1ughi6";
+            "file" = "apocalypse_ends-R-1.0.1.0.jar";
+            "hash" = "sha512-liNf2O/s0LvYzC78E2AasUZ782p6ZHmovu5brfmV1uqQujnNNmeIvMRKRhLDSZfDgw2HlnGiJHScTLgaM3Yw4Q==";
+        };
     in {
         "dWuJ0jGJ" = _dWuJ0jGJ;
         "aKUCe1Rh" = _aKUCe1Rh;
@@ -350,8 +360,10 @@ let
         "icBm3Tjc" = _icBm3Tjc;
         "wpkJpMVL" = _wpkJpMVL;
         "4YhM0pRh" = _4YhM0pRh;
-        "forge-1.20.1" = _wpkJpMVL;
-        "neoforge-1.21.1" = _4YhM0pRh;
+        "TQLdqpeJ" = _TQLdqpeJ;
+        "kO1ughi6" = _kO1ughi6;
+        "forge-1.20.1" = _TQLdqpeJ;
+        "neoforge-1.21.1" = _kO1ughi6;
         "neoforge-1.21.2" = _2s568kbx;
         "neoforge-1.21.3" = _2s568kbx;
         "neoforge-1.21.4" = _2s568kbx;
@@ -417,7 +429,8 @@ let
         "pkg-4.0.0.4" = _WrWn6ZXw;
         "pkg-4.0.1.0" = _icBm3Tjc;
         "pkg-R1.0.0.0" = _4YhM0pRh;
-        "default" = _4YhM0pRh;
+        "pkg-R-1.0.1.0" = _kO1ughi6;
+        "default" = _kO1ughi6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apocalypse_end";

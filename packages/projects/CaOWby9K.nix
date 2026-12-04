@@ -251,6 +251,26 @@ let
             "file" = "MythsAndLegends-neoforge-1.9.0.jar";
             "hash" = "sha512-muBGMuGEROcKjX/63XysffO+OCj/cAfsJKEyOBeJoJ6mpVQaf35/BpBEUdYFEUV988jk5yBb0XWB9J32KDbQew==";
         };
+        _ITE5KLDq = {
+            "id" = "ITE5KLDq";
+            "file" = "MythsAndLegends-mc1.21.1-fabric-2.0.0.jar";
+            "hash" = "sha512-0q2rNvxVXMQn+HltI4FgYarbvm0AZGYV3M3LEdYj5Pggwm9vmcKR7dN69vNoC0/pcAr6wWrSTZJBTmVJsxo3fw==";
+        };
+        _75OjIJqi = {
+            "id" = "75OjIJqi";
+            "file" = "MythsAndLegends-mc1.21.1-neoforge-2.0.0.jar";
+            "hash" = "sha512-TCRByiPRx4rdNcACcaCG1jg9zLF8pKxZbafmJx1eCPiUInDiS84V2ZojcbyPfGphHqo0BFBn2c2h7eywjcMRgA==";
+        };
+        _9QMCCte1 = {
+            "id" = "9QMCCte1";
+            "file" = "MythsAndLegends-mc1.20.1-fabric-2.0.0.jar";
+            "hash" = "sha512-R6dAx4jzSZLOh5o//Dw6D5iEjKvJHcWTjBJDJfotycxFwLOoa/+cMEYs1W+evsKPG87eP2ZiPBQcl9PoI4UEqA==";
+        };
+        _WElbd22F = {
+            "id" = "WElbd22F";
+            "file" = "MythsAndLegends-mc1.20.1-forge-2.0.0.jar";
+            "hash" = "sha512-cEKVg8qx+JFSaIS0954TuJMtFiIfvIfkhFZcb4qgKr6SgY8GpDAfVLeoG6WJnSxpFelHxiezN8cNAgwodtmb4Q==";
+        };
     in {
         "l8nODhUo" = _l8nODhUo;
         "xsrYVSJW" = _xsrYVSJW;
@@ -302,10 +322,14 @@ let
         "ii04Faab" = _ii04Faab;
         "eg83qtSQ" = _eg83qtSQ;
         "IsIw5iAW" = _IsIw5iAW;
-        "fabric-1.20.1" = _NfmD6cUw;
-        "fabric-1.21.1" = _eg83qtSQ;
-        "forge-1.20.1" = _KL20XELF;
-        "neoforge-1.21.1" = _IsIw5iAW;
+        "ITE5KLDq" = _ITE5KLDq;
+        "75OjIJqi" = _75OjIJqi;
+        "9QMCCte1" = _9QMCCte1;
+        "WElbd22F" = _WElbd22F;
+        "fabric-1.20.1" = _9QMCCte1;
+        "fabric-1.21.1" = _ITE5KLDq;
+        "forge-1.20.1" = _WElbd22F;
+        "neoforge-1.21.1" = _75OjIJqi;
         "pkg-1.2-SNAPSHOT" = _l8nODhUo;
         "pkg-1.2.1-SNAPSHOT-HOTFIX" = _xsrYVSJW;
         "pkg-1.3.1-SNAPSHOT" = _ZLzeLZ5r;
@@ -340,7 +364,8 @@ let
         "pkg-1.8.2" = _Ai1RgTjV;
         "pkg-1.8.3" = _ii04Faab;
         "pkg-1.9.0" = _IsIw5iAW;
-        "default" = _IsIw5iAW;
+        "pkg-2.0.0" = _WElbd22F;
+        "default" = _WElbd22F;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-myths-and-legends-sidemod";

@@ -731,6 +731,11 @@ let
             "file" = "chest_item-26.3-1.1.9.5.jar";
             "hash" = "sha512-pTX9JwolgpeiFE2CAOerPInfQkRkHQpzyjQ6+dHgWN4LDKZFB8rjQ4WHwpLxZ433XMH9coD9gyfYU0X2DVOR6Q==";
         };
+        _9sDC6rfz = {
+            "id" = "9sDC6rfz";
+            "file" = "chest_item-26.3-1.2.0.0.jar";
+            "hash" = "sha512-bImbPBPWngrFv7HQBXil6A3ReU1LpexVprEKHziKI7MqhKz1wMNA4NQyslmHEXfydeQij/r1i4HuJ4HtjgIMoA==";
+        };
     in {
         "LIsW1Mc1" = _LIsW1Mc1;
         "urkySUfB" = _urkySUfB;
@@ -878,6 +883,7 @@ let
         "jbVrsiIg" = _jbVrsiIg;
         "V6VgpqNT" = _V6VgpqNT;
         "VIkoXW2z" = _VIkoXW2z;
+        "9sDC6rfz" = _9sDC6rfz;
         "neoforge-1.21.8" = _3zhHkAg7;
         "neoforge-1.21.9" = _FBzlt86P;
         "neoforge-1.21.10" = _FBzlt86P;
@@ -889,7 +895,7 @@ let
         "neoforge-26.1.1" = _Z5Tvt1FH;
         "neoforge-26.1.2" = _adIqegwd;
         "neoforge-26.2" = _KmjeOUvi;
-        "neoforge-26.3" = _VIkoXW2z;
+        "neoforge-26.3" = _9sDC6rfz;
         "pkg-1.0.0.0" = _LIsW1Mc1;
         "pkg-1.0.0.3" = _urkySUfB;
         "pkg-1.0.0.8" = _TeWPzUr2;
@@ -1034,7 +1040,8 @@ let
         "pkg-26.3-1.1.9.0" = _jbVrsiIg;
         "pkg-1.21.1-1.3.2.1" = _V6VgpqNT;
         "pkg-26.3-1.1.9.5" = _VIkoXW2z;
-        "default" = _VIkoXW2z;
+        "pkg-26.3-1.2.0.0" = _9sDC6rfz;
+        "default" = _9sDC6rfz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chest-curio-items";

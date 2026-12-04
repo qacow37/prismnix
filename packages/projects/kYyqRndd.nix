@@ -11,16 +11,30 @@ let
             "file" = "create-valhelsia-compatibility-1.0.jar";
             "hash" = "sha512-feCboYhOSDeOpVdXKSD6H4n/QwvHScJ9RzJsF2hPjNbRuPIxY3+l/aCXrmn+Z0kgEi+XxRLeFxbfxYp+InfWRA==";
         };
+        _CBpmWYGF = {
+            "id" = "CBpmWYGF";
+            "file" = "create-valhelsia-compatibility_v1.0_1.21.1.zip";
+            "hash" = "sha512-3g5wNrGWFrsJPwr8/mb22qLXi8WQrUYi52IZYx6WmjurJxjkUwrQ5ms5f1IrEd879ToyCqdHnXGStGxmVuWzUw==";
+        };
+        _pnHXK5no = {
+            "id" = "pnHXK5no";
+            "file" = "create-valhelsia-compatibility-1.0.jar";
+            "hash" = "sha512-dyjxv/eLlhi8GL/g1hXejOy+kcD9ft0OSryOuD3y1xuC9dGj4hAi9jRacCFSZASVSV0umv2wJ6HPilwQ1pWQmQ==";
+        };
     in {
         "Hirrp4de" = _Hirrp4de;
         "olllqwev" = _olllqwev;
+        "CBpmWYGF" = _CBpmWYGF;
+        "pnHXK5no" = _pnHXK5no;
         "datapack-1.19.2" = _Hirrp4de;
         "datapack-1.20.1" = _Hirrp4de;
+        "datapack-1.21.1" = _CBpmWYGF;
         "forge-1.19.2" = _olllqwev;
         "forge-1.20.1" = _olllqwev;
-        "pkg-1.0" = _Hirrp4de;
-        "pkg-1.0+mod" = _olllqwev;
-        "default" = _olllqwev;
+        "neoforge-1.21.1" = _pnHXK5no;
+        "pkg-1.0" = _CBpmWYGF;
+        "pkg-1.0+mod" = _pnHXK5no;
+        "default" = _pnHXK5no;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-valhelsia-compatibility";

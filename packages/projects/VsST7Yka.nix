@@ -266,6 +266,21 @@ let
             "file" = "waypointer-1.15.0-mc26.3.jar";
             "hash" = "sha512-Q+zdkOqtshQwM7TnR1WZn2Ty3izfWSAV0ajwgknyI5ndCTtW78gPHaOupJkQf7I2jXUnKAm5qDyhuEzBf8IE7g==";
         };
+        _jhevtg68 = {
+            "id" = "jhevtg68";
+            "file" = "waypointer-1.15.1-mc26.1.2.jar";
+            "hash" = "sha512-71cAC5lmuU1JWQvHWhktU0Fu0I7UoSmkJX/xonyCIWtf9B/6njEICPMSN5cAmyfROdJArqT1B5JolWdUNNelxw==";
+        };
+        _Pj5Kup7g = {
+            "id" = "Pj5Kup7g";
+            "file" = "waypointer-1.15.1-mc26.2.jar";
+            "hash" = "sha512-CtX7zB4JhzCUpyIzi53JSiS4YOB8xO7zUnejZm1tvoqQ6J7yg70lDZxtSnS2ZwzdzVNEF1pLBPsCBOBxJ7X9oQ==";
+        };
+        _6ElHvJz0 = {
+            "id" = "6ElHvJz0";
+            "file" = "waypointer-1.15.1-mc26.3.jar";
+            "hash" = "sha512-mX6+/OIZ+Z4oRJOFV7mk6WQo9nZl8eP3Qax1hzmyJ/4JLWv/0Bn4QO72yoN7Vobzvsu+q5tfXn9U46ywX7MAkw==";
+        };
     in {
         "TKEwE9Qc" = _TKEwE9Qc;
         "XomjnAIb" = _XomjnAIb;
@@ -320,12 +335,15 @@ let
         "JVIcjTHU" = _JVIcjTHU;
         "5LC6T0Mp" = _5LC6T0Mp;
         "Td0EEgSJ" = _Td0EEgSJ;
+        "jhevtg68" = _jhevtg68;
+        "Pj5Kup7g" = _Pj5Kup7g;
+        "6ElHvJz0" = _6ElHvJz0;
         "fabric-1.21.11" = _b4gSJ5d9;
-        "fabric-26.1" = _JVIcjTHU;
-        "fabric-26.1.1" = _JVIcjTHU;
-        "fabric-26.1.2" = _JVIcjTHU;
-        "fabric-26.2" = _5LC6T0Mp;
-        "fabric-26.3" = _Td0EEgSJ;
+        "fabric-26.1" = _jhevtg68;
+        "fabric-26.1.1" = _jhevtg68;
+        "fabric-26.1.2" = _jhevtg68;
+        "fabric-26.2" = _Pj5Kup7g;
+        "fabric-26.3" = _6ElHvJz0;
         "pkg-1.0.0" = _TKEwE9Qc;
         "pkg-1.1.0" = _XomjnAIb;
         "pkg-1.2.0" = _CvjtNF8R;
@@ -358,7 +376,8 @@ let
         "pkg-1.13.0" = _5MNcOaj2;
         "pkg-1.14.0" = _Qf5TDSzI;
         "pkg-1.15.0" = _Td0EEgSJ;
-        "default" = _Td0EEgSJ;
+        "pkg-1.15.1" = _6ElHvJz0;
+        "default" = _6ElHvJz0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "waypointer";

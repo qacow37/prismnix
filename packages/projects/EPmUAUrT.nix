@@ -26,12 +26,18 @@ let
             "file" = "lightningKill-3.0.jar";
             "hash" = "sha512-Ewf4No1HpVUNgq+vhAuIEBTb8poIfGCAms3tb8jWakzWXQeFGGOn7NJa/ThF/hwe0nkz9j+yyuevLCLK8A+J0Q==";
         };
+        _sUthGlXX = {
+            "id" = "sUthGlXX";
+            "file" = "lightningKill-3.1.jar";
+            "hash" = "sha512-TfZrs18oBaEq+zsYmnqcO9jn7VD0P1C/U/Bq5CIN1nXzEGdaM3p8/QibJtjVxdrnB9fYsOVcaN6Kmt3egUrBjw==";
+        };
     in {
         "5JNdPRo8" = _5JNdPRo8;
         "B2oRWtX2" = _B2oRWtX2;
         "robHmMmA" = _robHmMmA;
         "NgyKiLFy" = _NgyKiLFy;
         "yua81Km3" = _yua81Km3;
+        "sUthGlXX" = _sUthGlXX;
         "bukkit-1.20" = _5JNdPRo8;
         "bukkit-1.20.1" = _5JNdPRo8;
         "bukkit-1.20.2" = _5JNdPRo8;
@@ -54,6 +60,7 @@ let
         "bukkit-26.1" = _yua81Km3;
         "bukkit-26.1.1" = _yua81Km3;
         "bukkit-26.1.2" = _yua81Km3;
+        "bukkit-26.2" = _sUthGlXX;
         "paper-1.20" = _5JNdPRo8;
         "paper-1.20.1" = _5JNdPRo8;
         "paper-1.20.2" = _5JNdPRo8;
@@ -76,6 +83,7 @@ let
         "paper-26.1" = _yua81Km3;
         "paper-26.1.1" = _yua81Km3;
         "paper-26.1.2" = _yua81Km3;
+        "paper-26.2" = _sUthGlXX;
         "spigot-1.20" = _5JNdPRo8;
         "spigot-1.20.1" = _5JNdPRo8;
         "spigot-1.20.2" = _5JNdPRo8;
@@ -98,12 +106,14 @@ let
         "spigot-26.1" = _yua81Km3;
         "spigot-26.1.1" = _yua81Km3;
         "spigot-26.1.2" = _yua81Km3;
+        "spigot-26.2" = _sUthGlXX;
         "pkg-1.0" = _5JNdPRo8;
         "pkg-1.1" = _B2oRWtX2;
         "pkg-2.0" = _robHmMmA;
         "pkg-2.1" = _NgyKiLFy;
         "pkg-3.0" = _yua81Km3;
-        "default" = _yua81Km3;
+        "pkg-3.1" = _sUthGlXX;
+        "default" = _sUthGlXX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lightning-effect";

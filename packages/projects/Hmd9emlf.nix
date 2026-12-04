@@ -16,15 +16,22 @@ let
             "file" = "LegacyWaveyCapes-1.0.2.jar";
             "hash" = "sha512-/cqMAqMzt3Bv6EiqLPwMwuQ9ch/fEeqza+2hswTqa1M5RVry3hAD18gLsQAkz8CrQDXnqtube664v+IuHWnQAw==";
         };
+        _hUdkyzlL = {
+            "id" = "hUdkyzlL";
+            "file" = "LegacyWaveyCapes-1.0.3.jar";
+            "hash" = "sha512-ctrCMgy8T6ouWKabtL7Hlx8OFXF+BuCN3eYgBQ2yfAQfYzxPLCLhDJPo4uvquJQm8hVUKAB7HKlULVb4tub2Ug==";
+        };
     in {
         "9hfQyfjJ" = _9hfQyfjJ;
         "SGUMDDh1" = _SGUMDDh1;
         "DEhu6KjB" = _DEhu6KjB;
-        "ornithe-1.8.9" = _DEhu6KjB;
+        "hUdkyzlL" = _hUdkyzlL;
+        "ornithe-1.8.9" = _hUdkyzlL;
         "pkg-1.0.0" = _9hfQyfjJ;
         "pkg-1.0.1" = _SGUMDDh1;
         "pkg-1.0.2" = _DEhu6KjB;
-        "default" = _DEhu6KjB;
+        "pkg-v1.0.3" = _hUdkyzlL;
+        "default" = _hUdkyzlL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "legacywaveycapes";

@@ -151,6 +151,26 @@ let
             "file" = "Backpacks26.3.13-DP.zip";
             "hash" = "sha512-4tbRu8uctUkUkin4byWGFemRvBQZIzc8Bz4RLP/WHuZeUaWqYN6/RzJsHqZsaQeTw+b7CSiAUYya4UT7FDTxvQ==";
         };
+        _CctqyyMJ = {
+            "id" = "CctqyyMJ";
+            "file" = "Backpacks26.4-Resources.zip";
+            "hash" = "sha512-qLbE9FND/3CbK/XvwutGEc+UA0yJiDc4Dfm+sbtEr2gYYaAVYm52t5RWQkfo4Pq4iPT573YXOuXTQsBO+UMNJw==";
+        };
+        _vAgoZiOv = {
+            "id" = "vAgoZiOv";
+            "file" = "Backpacks26.4-DP.zip";
+            "hash" = "sha512-wcCF7C7AGTC/zJCNCtOQgrpSwsgpENv86gOCZemXWIcsXSo9EEnLbODbqPhUvjiXOT63YVtGH8/LCbQcELB8gQ==";
+        };
+        _45zkWEpB = {
+            "id" = "45zkWEpB";
+            "file" = "backpacksdp-26.2.jar";
+            "hash" = "sha512-RhPc7ZqUPqkL3G7xCc+7YloyCaSjQc9FJxDsoaLGshmWcQl4ZbsJYgLeNE2/BOLEIhORzAKMxHsS5o7N4q3KHQ==";
+        };
+        _tlGpn7Nx = {
+            "id" = "tlGpn7Nx";
+            "file" = "backpacksdp-26.4.jar";
+            "hash" = "sha512-0VRrg1ABEM0dQKGWwoFml84LWIqvCtsFlBcxCrZrVr5KGSPaK4SKSL8wWpLAtGwtDQxxjeobSe1ldgRt4H4coA==";
+        };
     in {
         "9pI4YoWi" = _9pI4YoWi;
         "lQxLmHpU" = _lQxLmHpU;
@@ -182,6 +202,10 @@ let
         "GdIxkOg2" = _GdIxkOg2;
         "Lrn64lpe" = _Lrn64lpe;
         "MuNlKxjP" = _MuNlKxjP;
+        "CctqyyMJ" = _CctqyyMJ;
+        "vAgoZiOv" = _vAgoZiOv;
+        "45zkWEpB" = _45zkWEpB;
+        "tlGpn7Nx" = _tlGpn7Nx;
         "datapack-1.21.5" = _yTcAdldj;
         "datapack-1.21.6" = _yTcAdldj;
         "datapack-1.21.7" = _yTcAdldj;
@@ -225,8 +249,10 @@ let
         "datapack-26.2" = _M0G9b64C;
         "datapack-26.3-snapshot-10" = _OtQFBIs7;
         "datapack-26.3" = _MuNlKxjP;
-        "datapack-26.4-pre-2" = _MuNlKxjP;
-        "datapack-26.4-pre-1" = _MuNlKxjP;
+        "datapack-26.4-pre-2" = _vAgoZiOv;
+        "datapack-26.4-pre-1" = _vAgoZiOv;
+        "datapack-26.4-rc-1" = _vAgoZiOv;
+        "datapack-26.4-pre-3" = _vAgoZiOv;
         "minecraft-1.21.4" = _iCJqk3wQ;
         "minecraft-1.21.5" = _iCJqk3wQ;
         "minecraft-1.21.6" = _iCJqk3wQ;
@@ -255,11 +281,49 @@ let
         "minecraft-26.2" = _M8BX2dE4;
         "minecraft-26.3-snapshot-10" = _iMxguBZb;
         "minecraft-26.3" = _Lrn64lpe;
-        "minecraft-26.4-pre-2" = _Lrn64lpe;
-        "minecraft-26.4-pre-1" = _Lrn64lpe;
+        "minecraft-26.4-pre-2" = _CctqyyMJ;
+        "minecraft-26.4-pre-1" = _CctqyyMJ;
+        "minecraft-26.4-pre-3" = _CctqyyMJ;
+        "minecraft-26.4-rc-1" = _CctqyyMJ;
         "paper-26.1" = _o8TwoPsW;
         "paper-26.1.1" = _o8TwoPsW;
         "paper-26.1.2" = _o8TwoPsW;
+        "fabric-26.1" = _45zkWEpB;
+        "fabric-26.1.1" = _45zkWEpB;
+        "fabric-26.1.2" = _45zkWEpB;
+        "fabric-26.2" = _45zkWEpB;
+        "fabric-26.4-rc-1" = _tlGpn7Nx;
+        "fabric-26.4-pre-3" = _tlGpn7Nx;
+        "fabric-26.4-pre-2" = _tlGpn7Nx;
+        "fabric-26.4-pre-1" = _tlGpn7Nx;
+        "fabric-26.3" = _tlGpn7Nx;
+        "forge-26.1" = _45zkWEpB;
+        "forge-26.1.1" = _45zkWEpB;
+        "forge-26.1.2" = _45zkWEpB;
+        "forge-26.2" = _45zkWEpB;
+        "forge-26.4-rc-1" = _tlGpn7Nx;
+        "forge-26.4-pre-3" = _tlGpn7Nx;
+        "forge-26.4-pre-2" = _tlGpn7Nx;
+        "forge-26.4-pre-1" = _tlGpn7Nx;
+        "forge-26.3" = _tlGpn7Nx;
+        "neoforge-26.1" = _45zkWEpB;
+        "neoforge-26.1.1" = _45zkWEpB;
+        "neoforge-26.1.2" = _45zkWEpB;
+        "neoforge-26.2" = _45zkWEpB;
+        "neoforge-26.4-rc-1" = _tlGpn7Nx;
+        "neoforge-26.4-pre-3" = _tlGpn7Nx;
+        "neoforge-26.4-pre-2" = _tlGpn7Nx;
+        "neoforge-26.4-pre-1" = _tlGpn7Nx;
+        "neoforge-26.3" = _tlGpn7Nx;
+        "quilt-26.1" = _45zkWEpB;
+        "quilt-26.1.1" = _45zkWEpB;
+        "quilt-26.1.2" = _45zkWEpB;
+        "quilt-26.2" = _45zkWEpB;
+        "quilt-26.4-rc-1" = _tlGpn7Nx;
+        "quilt-26.4-pre-3" = _tlGpn7Nx;
+        "quilt-26.4-pre-2" = _tlGpn7Nx;
+        "quilt-26.4-pre-1" = _tlGpn7Nx;
+        "quilt-26.3" = _tlGpn7Nx;
         "pkg-25.11" = _9pI4YoWi;
         "pkg-25.12" = _lQxLmHpU;
         "pkg-0.12" = _wR5wLAXo;
@@ -289,7 +353,11 @@ let
         "pkg-26.3.12" = _GdIxkOg2;
         "pkg-26.3.13-RequiredResources" = _Lrn64lpe;
         "pkg-26.3.13" = _MuNlKxjP;
-        "default" = _MuNlKxjP;
+        "pkg-26.4-RequiredResources" = _CctqyyMJ;
+        "pkg-26.4" = _vAgoZiOv;
+        "pkg-26.2+mod" = _45zkWEpB;
+        "pkg-26.4+mod" = _tlGpn7Nx;
+        "default" = _tlGpn7Nx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "backpacksdp";

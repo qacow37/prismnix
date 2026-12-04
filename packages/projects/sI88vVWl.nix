@@ -146,6 +146,26 @@ let
             "file" = "asymmetricbattles-fabric-1.5.1+1.21.1.jar";
             "hash" = "sha512-ktEsNQpzj8HpejpoOhoUqyNfQ0rqsJ9sp2rIDdb+9/czN4HVJy3tL4OyxahRuhoeBbiVLYyStraIJAJyVqOpuA==";
         };
+        _xu0KYx2J = {
+            "id" = "xu0KYx2J";
+            "file" = "asymmetricbattles-neoforge-1.5.2+1.21.1.jar";
+            "hash" = "sha512-wKu0uyu5Wg5iqhkV5aJuaiRabZEQkSIgcAar5fSewwj6tRlXAVVIo5qcD05czzcWXi9jiXqu1zW6G5l2tlQTBg==";
+        };
+        _13lvyDsa = {
+            "id" = "13lvyDsa";
+            "file" = "asymmetricbattles-fabric-1.5.2+1.21.1.jar";
+            "hash" = "sha512-XMFnvjAB6ecP3psIUgOPaDNqt61E7p1Zntuqr5Y8T7O+gGEbcvdfXdeInRZZTJ4NArvQ9Wcb3j4jkmmKmZXwxg==";
+        };
+        _WVqZfEKv = {
+            "id" = "WVqZfEKv";
+            "file" = "asymmetricbattles-fabric-1.5.3+1.21.1.jar";
+            "hash" = "sha512-upL17PfDuW/iHpfNiWk/PVaO852OFpQbw0Hy/5qKMu6HWoO6hl+mgYI1fnFQfLdOHtItrp9YlFgSeYlapJ4bWg==";
+        };
+        _1fba7Imb = {
+            "id" = "1fba7Imb";
+            "file" = "asymmetricbattles-neoforge-1.5.3+1.21.1.jar";
+            "hash" = "sha512-NHUTRQbBw9uOIYH/1ObgmCaQs70FEKzR/yIfegb0SLJ2VeiTghQv8qsruus7vQw2EEIWUU5hT3ce+Lf+dMHuWA==";
+        };
     in {
         "aBTbXzql" = _aBTbXzql;
         "zVxAFs2z" = _zVxAFs2z;
@@ -176,8 +196,12 @@ let
         "hEkcu2gd" = _hEkcu2gd;
         "qmacUjHK" = _qmacUjHK;
         "nZsCTzA4" = _nZsCTzA4;
-        "fabric-1.21.1" = _nZsCTzA4;
-        "neoforge-1.21.1" = _qmacUjHK;
+        "xu0KYx2J" = _xu0KYx2J;
+        "13lvyDsa" = _13lvyDsa;
+        "WVqZfEKv" = _WVqZfEKv;
+        "1fba7Imb" = _1fba7Imb;
+        "fabric-1.21.1" = _WVqZfEKv;
+        "neoforge-1.21.1" = _1fba7Imb;
         "pkg-1.0.0+1.21.1" = _zVxAFs2z;
         "pkg-1.1.0+1.21.1" = _wrKMeWD8;
         "pkg-1.2.0+1.21.1" = _VjMs0qhA;
@@ -193,7 +217,9 @@ let
         "pkg-1.4.4+1.21.1" = _sKlBadYU;
         "pkg-1.5.0+1.21.1" = _hEkcu2gd;
         "pkg-1.5.1+1.21.1" = _nZsCTzA4;
-        "default" = _nZsCTzA4;
+        "pkg-1.5.2+1.21.1" = _13lvyDsa;
+        "pkg-1.5.3+1.21.1" = _1fba7Imb;
+        "default" = _1fba7Imb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "asymmetric-battles-api";

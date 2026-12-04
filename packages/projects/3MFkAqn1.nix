@@ -51,6 +51,16 @@ let
             "file" = "silkfortuneswitch-v1.4+mod.jar";
             "hash" = "sha512-6V7Y6vx3xwvVgqTgfgJ7K1M6RiAZ8XOIFTFcxrAHdnWHH8JRl1jEumF/5PUVHNLr350SXN5TS1Ge6rspc5CVEw==";
         };
+        _f9Mbzhbc = {
+            "id" = "f9Mbzhbc";
+            "file" = "silkfortuneswitch-v1.5.zip";
+            "hash" = "sha512-uzWDTbp8lDJWn8hkyqSM6Hy2Q1bBIOm4aXkkUCVnbleFyaPRbcozF3vA9enRre5hc25Ea5Ka98RDS5cvvlC6WQ==";
+        };
+        _YlpwVNzj = {
+            "id" = "YlpwVNzj";
+            "file" = "ketkets-silk-fortune-switch-1.5.jar";
+            "hash" = "sha512-c2Pptm+JIF9/ML1PV5yDySg/XXktzuE1BUmtp7Fv5oqdJpbOoA2atNcD5Ol7D+3dNZ4PQoQdX/Joyc59ZEOjog==";
+        };
     in {
         "YicWGrcd" = _YicWGrcd;
         "GyQpQvi0" = _GyQpQvi0;
@@ -62,6 +72,8 @@ let
         "vljiO0Lk" = _vljiO0Lk;
         "GeaeZiDx" = _GeaeZiDx;
         "hVCxv2dY" = _hVCxv2dY;
+        "f9Mbzhbc" = _f9Mbzhbc;
+        "YlpwVNzj" = _YlpwVNzj;
         "datapack-1.21.9" = _fX70gxtr;
         "datapack-1.21.10" = _fX70gxtr;
         "datapack-1.21.11" = _fX70gxtr;
@@ -69,7 +81,7 @@ let
         "datapack-26.1.1" = _fX70gxtr;
         "datapack-26.1.2" = _fX70gxtr;
         "datapack-26.2" = _fX70gxtr;
-        "datapack-26.3" = _GeaeZiDx;
+        "datapack-26.3" = _f9Mbzhbc;
         "fabric-1.21.9" = _vljiO0Lk;
         "fabric-1.21.10" = _vljiO0Lk;
         "fabric-1.21.11" = _vljiO0Lk;
@@ -77,7 +89,7 @@ let
         "fabric-26.1.1" = _vljiO0Lk;
         "fabric-26.1.2" = _vljiO0Lk;
         "fabric-26.2" = _vljiO0Lk;
-        "fabric-26.3" = _hVCxv2dY;
+        "fabric-26.3" = _YlpwVNzj;
         "forge-1.21.9" = _vljiO0Lk;
         "forge-1.21.10" = _vljiO0Lk;
         "forge-1.21.11" = _vljiO0Lk;
@@ -85,7 +97,7 @@ let
         "forge-26.1.1" = _vljiO0Lk;
         "forge-26.1.2" = _vljiO0Lk;
         "forge-26.2" = _vljiO0Lk;
-        "forge-26.3" = _hVCxv2dY;
+        "forge-26.3" = _YlpwVNzj;
         "neoforge-1.21.9" = _vljiO0Lk;
         "neoforge-1.21.10" = _vljiO0Lk;
         "neoforge-1.21.11" = _vljiO0Lk;
@@ -93,7 +105,7 @@ let
         "neoforge-26.1.1" = _vljiO0Lk;
         "neoforge-26.1.2" = _vljiO0Lk;
         "neoforge-26.2" = _vljiO0Lk;
-        "neoforge-26.3" = _hVCxv2dY;
+        "neoforge-26.3" = _YlpwVNzj;
         "quilt-1.21.9" = _vljiO0Lk;
         "quilt-1.21.10" = _vljiO0Lk;
         "quilt-1.21.11" = _vljiO0Lk;
@@ -101,7 +113,7 @@ let
         "quilt-26.1.1" = _vljiO0Lk;
         "quilt-26.1.2" = _vljiO0Lk;
         "quilt-26.2" = _vljiO0Lk;
-        "quilt-26.3" = _hVCxv2dY;
+        "quilt-26.3" = _YlpwVNzj;
         "pkg-0.1" = _YicWGrcd;
         "pkg-0.1+mod" = _GyQpQvi0;
         "pkg-26.1" = _u8yxrv69;
@@ -112,7 +124,9 @@ let
         "pkg-1.3+mod" = _vljiO0Lk;
         "pkg-1.4" = _GeaeZiDx;
         "pkg-1.4+mod" = _hVCxv2dY;
-        "default" = _hVCxv2dY;
+        "pkg-1.5" = _f9Mbzhbc;
+        "pkg-1.5+mod" = _YlpwVNzj;
+        "default" = _YlpwVNzj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ketkets-silk-fortune-switch";

@@ -81,6 +81,26 @@ let
             "file" = "create-stuff-additions1.21.1_v2.1.4b.jar";
             "hash" = "sha512-dc2KCi+JizWZyyZ8JsAmkeU/jKj2xsTxbRqC24/qRJSYjxY1Wcw6i0cWg9W1I1O6Bl3viEan/yBzvd9C5otefQ==";
         };
+        _jsZVY2a0 = {
+            "id" = "jsZVY2a0";
+            "file" = "create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar";
+            "hash" = "sha512-ozKDYYqFuzklbVVN5+uuYj7PPAAk+Unrd/I0N47H7Fvt1XOzPlW7Sk/523GKLT0k8XlRDSBjJHCHqYF4spwGtg==";
+        };
+        _OVWuXdC3 = {
+            "id" = "OVWuXdC3";
+            "file" = "create-stuff-additions_forge-1.20.1_v2.1.5a.jar";
+            "hash" = "sha512-9YmT2TMzxUmyjkgcDaC8k9UQYNsoCKh+8YmCvAsAspe8k8T0HppJe+JKpJcejRrPIn7Qa86NTfCwC3bAgDlYyw==";
+        };
+        _1umOyOsp = {
+            "id" = "1umOyOsp";
+            "file" = "create-stuff-additions_fabric-1.20.1_v2.1.5a.jar";
+            "hash" = "sha512-37MTuXt2uHNGVpSbhunHPz6/VCMvHYIHGEDiZhpqnnaa00uzU2CrnPjDGw63E7BrLTf1o5dCnbmLQHkBgGvKnQ==";
+        };
+        _GvkWGvjB = {
+            "id" = "GvkWGvjB";
+            "file" = "create-stuff-additions_fabric-1.20.1_2.1.5b.jar";
+            "hash" = "sha512-UghYejNa3oTd0j9pqogL82OUn85FMkQdc1bu58nqF6TcHYMGPQqOIq7+xET4upgfMSDzU3DraFTmRpPLF1Hzkw==";
+        };
     in {
         "ukpL99OR" = _ukpL99OR;
         "GoGShOGW" = _GoGShOGW;
@@ -98,14 +118,19 @@ let
         "2RuRqjfk" = _2RuRqjfk;
         "5xWzE6Yk" = _5xWzE6Yk;
         "gMWQ1LX9" = _gMWQ1LX9;
+        "jsZVY2a0" = _jsZVY2a0;
+        "OVWuXdC3" = _OVWuXdC3;
+        "1umOyOsp" = _1umOyOsp;
+        "GvkWGvjB" = _GvkWGvjB;
         "forge-1.18.2" = _ukpL99OR;
         "forge-1.19.2" = _GoGShOGW;
-        "forge-1.20.1" = _uzmWSzyy;
-        "neoforge-1.21.1" = _gMWQ1LX9;
+        "forge-1.20.1" = _OVWuXdC3;
+        "neoforge-1.21.1" = _jsZVY2a0;
         "neoforge-1.21.2" = _r1ark55O;
         "neoforge-1.21.3" = _r1ark55O;
         "neoforge-1.21.4" = _r1ark55O;
         "neoforge-1.21.5" = _r1ark55O;
+        "fabric-1.20.1" = _GvkWGvjB;
         "pkg-2.0.4." = _BZVJs8ty;
         "pkg-2.0.6" = _ZceUwJIl;
         "pkg-2.0.7" = _hi5g6pVw;
@@ -118,7 +143,9 @@ let
         "pkg-2.1.3" = _2RuRqjfk;
         "pkg-2.1.4.a" = _5xWzE6Yk;
         "pkg-2.1.4.b" = _gMWQ1LX9;
-        "default" = _gMWQ1LX9;
+        "pkg-2.1.5.a" = _1umOyOsp;
+        "pkg-2.1.5.b" = _GvkWGvjB;
+        "default" = _GvkWGvjB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-stuff-additions";

@@ -96,6 +96,16 @@ let
             "file" = "pocket-dimension-pepsi-1.1.1.jar";
             "hash" = "sha512-NRtZlYXeyBlSQtQDU4uEArUj7/TGZob5LVHUW3c1i6gMDOyANza34gkYyZ48L8V2MKHY1R5wX5B5/Q9a+i5Whw==";
         };
+        _ncMutwJ0 = {
+            "id" = "ncMutwJ0";
+            "file" = "Pocket Dimension (26.3) [1.1.1].zip";
+            "hash" = "sha512-t2LmFoRK+6ZrHL8mwJIv89Tnkn9r1w05jsvlgfMrzQDMSRAyMCT8IsLO6Tx+bndjqQPsCM6TPcRDd+zuz7mxkg==";
+        };
+        _t9yiDYF2 = {
+            "id" = "t9yiDYF2";
+            "file" = "pocket-dimension-pepsi-1.1.1.jar";
+            "hash" = "sha512-ZGAUjNIgclWCULXHaN/w6krRG7AAP0BuE1eYb+frCA/9LdgUgTD1wIoxS9BF+htQJB0/rZu2LgQtiFqMekelDw==";
+        };
     in {
         "3qeh3pqg" = _3qeh3pqg;
         "uRqSQlvj" = _uRqSQlvj;
@@ -116,6 +126,8 @@ let
         "PoDUzjUe" = _PoDUzjUe;
         "5B5W5Pxq" = _5B5W5Pxq;
         "SqNXOD7s" = _SqNXOD7s;
+        "ncMutwJ0" = _ncMutwJ0;
+        "t9yiDYF2" = _t9yiDYF2;
         "datapack-1.21.2" = _j4XAYqwh;
         "datapack-1.21.3" = _j4XAYqwh;
         "datapack-1.21.4" = _j4XAYqwh;
@@ -130,6 +142,7 @@ let
         "datapack-26.1.1" = _5B5W5Pxq;
         "datapack-26.1.2" = _5B5W5Pxq;
         "datapack-26.2" = _5B5W5Pxq;
+        "datapack-26.3" = _ncMutwJ0;
         "fabric-1.21.2" = _xgKGJfCQ;
         "fabric-1.21.3" = _xgKGJfCQ;
         "fabric-1.21.4" = _xgKGJfCQ;
@@ -144,6 +157,7 @@ let
         "fabric-26.1.1" = _SqNXOD7s;
         "fabric-26.1.2" = _SqNXOD7s;
         "fabric-26.2" = _SqNXOD7s;
+        "fabric-26.3" = _t9yiDYF2;
         "forge-1.21.2" = _xgKGJfCQ;
         "forge-1.21.3" = _xgKGJfCQ;
         "forge-1.21.4" = _xgKGJfCQ;
@@ -158,6 +172,7 @@ let
         "forge-26.1.1" = _SqNXOD7s;
         "forge-26.1.2" = _SqNXOD7s;
         "forge-26.2" = _SqNXOD7s;
+        "forge-26.3" = _t9yiDYF2;
         "neoforge-1.21.2" = _xgKGJfCQ;
         "neoforge-1.21.3" = _xgKGJfCQ;
         "neoforge-1.21.4" = _xgKGJfCQ;
@@ -172,6 +187,7 @@ let
         "neoforge-26.1.1" = _SqNXOD7s;
         "neoforge-26.1.2" = _SqNXOD7s;
         "neoforge-26.2" = _SqNXOD7s;
+        "neoforge-26.3" = _t9yiDYF2;
         "quilt-1.21.2" = _xgKGJfCQ;
         "quilt-1.21.3" = _xgKGJfCQ;
         "quilt-1.21.4" = _xgKGJfCQ;
@@ -186,6 +202,7 @@ let
         "quilt-26.1.1" = _SqNXOD7s;
         "quilt-26.1.2" = _SqNXOD7s;
         "quilt-26.2" = _SqNXOD7s;
+        "quilt-26.3" = _t9yiDYF2;
         "pkg-1.0.0" = _3qeh3pqg;
         "pkg-1.0.1" = _uRqSQlvj;
         "pkg-1.0.2" = _rj2G8E5R;
@@ -201,9 +218,9 @@ let
         "pkg-1.0.7+mod" = _OAG4kqdT;
         "pkg-1.1.0" = _LWl9bW70;
         "pkg-1.1.0+mod" = _PoDUzjUe;
-        "pkg-1.1.1" = _5B5W5Pxq;
-        "pkg-1.1.1+mod" = _SqNXOD7s;
-        "default" = _SqNXOD7s;
+        "pkg-1.1.1" = _ncMutwJ0;
+        "pkg-1.1.1+mod" = _t9yiDYF2;
+        "default" = _t9yiDYF2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pocket-dimension-pepsi";

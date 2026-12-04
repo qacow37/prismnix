@@ -401,6 +401,11 @@ let
             "file" = "Glassential-renewed-26.3-5.2.1.jar";
             "hash" = "sha512-by1rdIv2zLQjM7CVIeH5OYDoAiMsSkh9GVZYRcfciIUXleByylmtj/teLl6xWd3oEEVtiGZRQz3bNSHG55xyRA==";
         };
+        _zDAEz0a0 = {
+            "id" = "zDAEz0a0";
+            "file" = "Glassential-renewed-1.21.1-3.4.8.jar";
+            "hash" = "sha512-vVi3/alaGsKLSAXsO89/XvbedtOh9WJP3NLen/7CggzdwjivoxkgglxVb2a2MBnG70/GxgwRt02NgVMMs7ePGA==";
+        };
     in {
         "999aBDxl" = _999aBDxl;
         "oyr3KRJM" = _oyr3KRJM;
@@ -482,6 +487,7 @@ let
         "ul7oqB1K" = _ul7oqB1K;
         "mcSrIznp" = _mcSrIznp;
         "wiA9jbUy" = _wiA9jbUy;
+        "zDAEz0a0" = _zDAEz0a0;
         "forge-1.20.1" = _OUSroj0z;
         "forge-1.20.2" = _oyr3KRJM;
         "forge-1.20.4" = _nvLUkd4o;
@@ -492,7 +498,7 @@ let
         "fabric-1.21.5" = _zbGKzIRO;
         "neoforge-1.20.4" = _F1b4Ctnp;
         "neoforge-1.21" = _a8mcBLIN;
-        "neoforge-1.21.1" = _knYwchce;
+        "neoforge-1.21.1" = _zDAEz0a0;
         "neoforge-1.21.4" = _ZdmKqZ7M;
         "neoforge-1.21.5" = _M8rfyaP3;
         "neoforge-1.21.11" = _qK8To6Uo;
@@ -550,7 +556,8 @@ let
         "pkg-5.1.2" = _ul7oqB1K;
         "pkg-5.2.0" = _mcSrIznp;
         "pkg-5.2.1" = _wiA9jbUy;
-        "default" = _wiA9jbUy;
+        "pkg-3.4.8" = _zDAEz0a0;
+        "default" = _zDAEz0a0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glassential-renewed";

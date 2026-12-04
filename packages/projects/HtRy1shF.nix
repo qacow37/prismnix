@@ -231,6 +231,16 @@ let
             "file" = "cobblemon-expeditions-neoforge-1.8.2.jar";
             "hash" = "sha512-MKlRzxQ4I9jl12uk7+9HSEImsoD1pagYsL9glMx8oEafMLA/6hEXVpetTsOMyUaVwpaOXYYSgqcmL01ngBWnkg==";
         };
+        _bSu8UbvT = {
+            "id" = "bSu8UbvT";
+            "file" = "cobblemon-expeditions-neoforge-1.8.3.jar";
+            "hash" = "sha512-ASidwmYwOAbuct0VQZFUMVedZgEjE4mr25a2GivWok+TyMkcRHX5RvcNtkvu3WiTdGNx4hLo6ZlAZGtECUKHYA==";
+        };
+        _OPSmK7uE = {
+            "id" = "OPSmK7uE";
+            "file" = "cobblemon-expeditions-fabric-1.8.3.jar";
+            "hash" = "sha512-Akibigznp1YT0oEPrwxcRE8Hq6l/NXdNd7PlB4YqKxc7a675Gv0+25xzunLQBKhvm/F+rXJJgNKuaWBrnkoS8Q==";
+        };
     in {
         "F6rxbQ22" = _F6rxbQ22;
         "4NaBgLzj" = _4NaBgLzj;
@@ -278,8 +288,10 @@ let
         "eAESQDCn" = _eAESQDCn;
         "qTi5HUVz" = _qTi5HUVz;
         "97Lp4gL3" = _97Lp4gL3;
-        "fabric-1.21.1" = _qTi5HUVz;
-        "neoforge-1.21.1" = _97Lp4gL3;
+        "bSu8UbvT" = _bSu8UbvT;
+        "OPSmK7uE" = _OPSmK7uE;
+        "fabric-1.21.1" = _OPSmK7uE;
+        "neoforge-1.21.1" = _bSu8UbvT;
         "pkg-0.9.2" = _F6rxbQ22;
         "pkg-1.0.0" = _4NaBgLzj;
         "pkg-1.0.1" = _P2ZZuj2A;
@@ -307,7 +319,8 @@ let
         "pkg-1.8.0" = _ePVdtbz0;
         "pkg-1.8.1" = _eAESQDCn;
         "pkg-1.8.2" = _97Lp4gL3;
-        "default" = _97Lp4gL3;
+        "pkg-1.8.3" = _OPSmK7uE;
+        "default" = _OPSmK7uE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon_expeditions";

@@ -231,6 +231,11 @@ let
             "file" = "ServerUtilities-2.5.8.jar";
             "hash" = "sha512-ABAnseP8DhswP2ZkNo0/f5Fcf/nZrlunMh3pzn9y89Ac74iFaI3Ok+k/AP9W0eUVEwzwDw1Deuvx7MqF05xeAw==";
         };
+        _Vd2ygUBy = {
+            "id" = "Vd2ygUBy";
+            "file" = "ServerUtilities-2.5.9.jar";
+            "hash" = "sha512-eW8M7duEpRikau2ZLOOTwdfhCZKXeOpliSx/drvfnbZTJnRS4ZJ2GJnxqPg7kGX4QyqwwGLBwvTgPDkYcNEw5w==";
+        };
     in {
         "l8iw7Nnn" = _l8iw7Nnn;
         "w9kPQAcH" = _w9kPQAcH;
@@ -278,7 +283,8 @@ let
         "OXbB0GCM" = _OXbB0GCM;
         "CWmwnRhT" = _CWmwnRhT;
         "kv0zYLVL" = _kv0zYLVL;
-        "forge-1.7.10" = _kv0zYLVL;
+        "Vd2ygUBy" = _Vd2ygUBy;
+        "forge-1.7.10" = _Vd2ygUBy;
         "pkg-2.2.29" = _l8iw7Nnn;
         "pkg-2.2.31" = _w9kPQAcH;
         "pkg-2.2.32" = _8EtlWKvx;
@@ -325,7 +331,8 @@ let
         "pkg-2.5.6" = _OXbB0GCM;
         "pkg-2.5.7" = _CWmwnRhT;
         "pkg-2.5.8" = _kv0zYLVL;
-        "default" = _kv0zYLVL;
+        "pkg-2.5.9" = _Vd2ygUBy;
+        "default" = _Vd2ygUBy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "serverutilities-gtnh";

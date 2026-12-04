@@ -371,6 +371,46 @@ let
             "file" = "CreateLazyTick-2.7.34-0.4-forge-1.17.1.jar";
             "hash" = "sha512-q+P6J15E/gC+C5zV9diNq/IQC55U+63ydtbhz5IzIGPvK+kbKrW0aR8DJEZBfmHU59dil1VadUW/O4Yr7n03aA==";
         };
+        _y1g9xoGb = {
+            "id" = "y1g9xoGb";
+            "file" = "CreateLazyTick-2.7.35-0.4-forge-1.17.1.jar";
+            "hash" = "sha512-w4rxZyoGMme42C4u7I0JLsTPqwRPAhgtE8xyWv3ZJGvW6m1pWxPeEIlNIqVHivCroOXg9W2DwwChIoF1dPVfHg==";
+        };
+        _ZvLuZBFZ = {
+            "id" = "ZvLuZBFZ";
+            "file" = "CreateLazyTick-2.7.35-0.5.1.i-forge-1.18.2.jar";
+            "hash" = "sha512-C3GxBAV3Ckpn7CKGRJmRB2OtkhOG1EuqLAxKxETbBnX7iP6vNUOXgsYAnPLDPqPcIf1bOa9QvDYfO2RgXlywfw==";
+        };
+        _AsRY5uR3 = {
+            "id" = "AsRY5uR3";
+            "file" = "CreateLazyTick-2.7.35-0.5.1.i-forge-1.19.2.jar";
+            "hash" = "sha512-TqfaYAMK6PlfPEeyGryFTaC9Y8vOXQVKvO3WD1+nTLTq5C/c7paQ6G7lpv9faXMiFujI8P5gggV3gsCzIdAjag==";
+        };
+        _JC04mbXR = {
+            "id" = "JC04mbXR";
+            "file" = "CreateLazyTick-2.7.35-0.5.1.j-forge-1.20.1.jar";
+            "hash" = "sha512-0aGs49JKQBr6f3kB6ig+ewBD1t9E3xXLXjxIu1GLvwCFh399NNV4dOAlXaG4lxRAKuKqA5V8vH3+Bjd1vEiv0g==";
+        };
+        _ccctuBSY = {
+            "id" = "ccctuBSY";
+            "file" = "CreateLazyTick-2.7.35-6.0.x-forge-1.20.1.jar";
+            "hash" = "sha512-i5ZLG8O5n+3ZjkIJ3MHzjouJn7BFm9L28Y4CcDXpD/PAWpIj4MGFbs1RpbLMn0f6wuPAZCVcu6F5bsEo55jdWw==";
+        };
+        _3IO9CZSD = {
+            "id" = "3IO9CZSD";
+            "file" = "CreateLazyTick-2.7.35-6.0.10-neoforge-1.21.1.jar";
+            "hash" = "sha512-Ol6zdDCA/oxGmGnobUKFKl+ITO9nGLqCcmGPgf5v8sxF+pu2nZp5Dj233bv2H+HPtplUEfqub6S71D7QmgMm9Q==";
+        };
+        _YJvCfKRV = {
+            "id" = "YJvCfKRV";
+            "file" = "CreateLazyTick-2.7.35-0.5.1.i-fabric-1.19.2.jar";
+            "hash" = "sha512-gD+QpdEOZJrfdEumy8d3B/ZXupimBBG/CbJuQgPf922Upjm61DGvafX0BMNZCJeZbw3If6INLtRHu90Tt0de5g==";
+        };
+        _5ffaEw1h = {
+            "id" = "5ffaEw1h";
+            "file" = "CreateLazyTick-2.7.35-6.0.8.1-fabric-1.20.1.jar";
+            "hash" = "sha512-POX6kmQ60eCg0wDw5r1m69eCE8m6G0niS8jwRnd4akd9C8TtBvFiMzPsSpH7JTkRjdZZP9byO7KFvZBkXiL1pA==";
+        };
     in {
         "ppbBGK11" = _ppbBGK11;
         "8Evt7Yne" = _8Evt7Yne;
@@ -446,21 +486,30 @@ let
         "rjTIYzwN" = _rjTIYzwN;
         "eFDFh67v" = _eFDFh67v;
         "yDecS3LA" = _yDecS3LA;
+        "y1g9xoGb" = _y1g9xoGb;
+        "ZvLuZBFZ" = _ZvLuZBFZ;
+        "AsRY5uR3" = _AsRY5uR3;
+        "JC04mbXR" = _JC04mbXR;
+        "ccctuBSY" = _ccctuBSY;
+        "3IO9CZSD" = _3IO9CZSD;
+        "YJvCfKRV" = _YJvCfKRV;
+        "5ffaEw1h" = _5ffaEw1h;
         "forge-1.20" = _ppbBGK11;
-        "forge-1.20.1" = _iH7tWHJh;
+        "forge-1.20.1" = _ccctuBSY;
         "forge-1.20.2" = _ppbBGK11;
         "forge-1.20.3" = _ppbBGK11;
         "forge-1.20.4" = _ppbBGK11;
         "forge-1.20.5" = _ppbBGK11;
         "forge-1.20.6" = _ppbBGK11;
-        "forge-1.19.2" = _JRjPbljG;
-        "forge-1.21.1" = _g81C1Qjg;
-        "forge-1.18.2" = _eFDFh67v;
-        "forge-1.17.1" = _yDecS3LA;
-        "neoforge-1.20.1" = _iH7tWHJh;
-        "neoforge-1.19.2" = _JRjPbljG;
-        "neoforge-1.21.1" = _g81C1Qjg;
-        "fabric-1.20.1" = _rjTIYzwN;
+        "forge-1.19.2" = _AsRY5uR3;
+        "forge-1.21.1" = _3IO9CZSD;
+        "forge-1.18.2" = _ZvLuZBFZ;
+        "forge-1.17.1" = _y1g9xoGb;
+        "neoforge-1.20.1" = _ccctuBSY;
+        "neoforge-1.19.2" = _AsRY5uR3;
+        "neoforge-1.21.1" = _3IO9CZSD;
+        "fabric-1.20.1" = _5ffaEw1h;
+        "fabric-1.19.2" = _YJvCfKRV;
         "pkg-1.0-alpha" = _ppbBGK11;
         "pkg-1.20.1-1.1-6.0.x" = _8Evt7Yne;
         "pkg-1.20.1-1.1-0.5.1.j" = _4SvOh0GE;
@@ -534,7 +583,15 @@ let
         "pkg-1.20.1-2.7.34-6.0.8.1-fabric" = _rjTIYzwN;
         "pkg-1.18.2-2.7.34-0.5.1.i" = _eFDFh67v;
         "pkg-1.17.1-2.7.34-0.4" = _yDecS3LA;
-        "default" = _yDecS3LA;
+        "pkg-1.17.1-2.7.35-0.4" = _y1g9xoGb;
+        "pkg-1.18.2-2.7.35-0.5.1.i" = _ZvLuZBFZ;
+        "pkg-1.19.2-2.7.35-0.5.1.i" = _AsRY5uR3;
+        "pkg-1.20.1-2.7.35-0.5.1.j" = _JC04mbXR;
+        "pkg-1.20.1-2.7.35-6.0.x" = _ccctuBSY;
+        "pkg-1.21.1-2.7.35-6.0.10" = _3IO9CZSD;
+        "pkg-1.19.2-2.7.35-0.5.1.i-fabric" = _YJvCfKRV;
+        "pkg-1.20.1-2.7.35-6.0.8.1-fabric" = _5ffaEw1h;
+        "default" = _5ffaEw1h;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "createlazytick";

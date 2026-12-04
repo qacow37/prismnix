@@ -251,6 +251,26 @@ let
             "file" = "catskinc-forge_1.20.1-4.1.1.jar";
             "hash" = "sha512-QTXPGWhMGA79s+8s9nW7mfa+nIctd5J7dmCT9j/gJFAm7OcuJjuS/jxP0csarOFacVZm2IShZdBeKIhojUPA+g==";
         };
+        _dboD0Hbv = {
+            "id" = "dboD0Hbv";
+            "file" = "catskinc-fabric_1.20.1-4.1.2.jar";
+            "hash" = "sha512-MhoPJ7G++7x0/C+Wdb3B6qpVdcokQjxxg5r0BNiSyrS6YQtMKXNsxyueIxfpeIbQ4nrqqSHeROXkcEC9DOYTig==";
+        };
+        _QAMODDwv = {
+            "id" = "QAMODDwv";
+            "file" = "catskinc-forge_1.20.1-4.1.2.jar";
+            "hash" = "sha512-kNFs2O7nplFfvw1j+bXpFvOGWOxdTOSDM51P7+hTUMBsYxvGSPGopSlOXf9bxs0g9ugU8HllD6syqWVQVxar4A==";
+        };
+        _cbKXmOKE = {
+            "id" = "cbKXmOKE";
+            "file" = "catskinc-fabric_1.21.1-4.1.2.jar";
+            "hash" = "sha512-o2CW+SnHq0d+cKd2j8kNOL+Bt1EHTgaKg+pPJG6ezIZ6OQhyXfUrLw6KqqN+KE+wJzbQfwAOEEGe262QgjWIUg==";
+        };
+        _sB6xVXSg = {
+            "id" = "sB6xVXSg";
+            "file" = "catskinc-neoforge_1.21.1-4.1.2.jar";
+            "hash" = "sha512-yshy0Ah+AjQanyGa7iMBWXMhEQo3evr1p+ZjhAUhOTVg7gfLDy+UENhXwMaXVvxJMU+xVKti1CJGTXEnitwOkQ==";
+        };
     in {
         "XoMyMowV" = _XoMyMowV;
         "vpHCS4f5" = _vpHCS4f5;
@@ -302,11 +322,15 @@ let
         "xZ4fXAjE" = _xZ4fXAjE;
         "vwXYf1Mz" = _vwXYf1Mz;
         "uy6b5tz8" = _uy6b5tz8;
-        "fabric-1.20.1" = _vwXYf1Mz;
-        "fabric-1.21.1" = _Pskave11;
+        "dboD0Hbv" = _dboD0Hbv;
+        "QAMODDwv" = _QAMODDwv;
+        "cbKXmOKE" = _cbKXmOKE;
+        "sB6xVXSg" = _sB6xVXSg;
+        "fabric-1.20.1" = _dboD0Hbv;
+        "fabric-1.21.1" = _cbKXmOKE;
         "fabric-26.1.2" = _DClWSVzc;
-        "forge-1.20.1" = _uy6b5tz8;
-        "neoforge-1.21.1" = _xZ4fXAjE;
+        "forge-1.20.1" = _QAMODDwv;
+        "neoforge-1.21.1" = _sB6xVXSg;
         "neoforge-1.20.1" = _6Cqp1dBi;
         "neoforge-26.1.2" = _CqeUGlzJ;
         "pkg-1.0.3-FB" = _XoMyMowV;
@@ -331,7 +355,10 @@ let
         "pkg-4.1.0+neoforge" = _xZ4fXAjE;
         "pkg-4.1.1+fabric" = _vwXYf1Mz;
         "pkg-4.1.1+forge" = _uy6b5tz8;
-        "default" = _uy6b5tz8;
+        "pkg-4.1.2+fabric" = _cbKXmOKE;
+        "pkg-4.1.2+forge" = _QAMODDwv;
+        "pkg-4.1.2+neoforge" = _sB6xVXSg;
+        "default" = _sB6xVXSg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "catskinc";

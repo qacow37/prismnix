@@ -1131,6 +1131,21 @@ let
             "file" = "Safra-neoforge-26.3-3.3.jar";
             "hash" = "sha512-Pshpqrn5pPHFp6c7nkLK4F2m8pb9sOOYpJ+aZR0A4exdzcTN9+aULSZMMTGfticV2yOO7IRd7w8HC74Ej9DjeQ==";
         };
+        _czBTJHQq = {
+            "id" = "czBTJHQq";
+            "file" = "Safra-forge-26.3-3.3.jar";
+            "hash" = "sha512-suO+TxhKAZGu2sKyaeWuv04T4sWsiUTzxLjTyMqYqf41ddC3iaz4z37cqLrMHayDrpuIDDf0CzzsrC+GinaHpg==";
+        };
+        _LGVfbTWo = {
+            "id" = "LGVfbTWo";
+            "file" = "Safra-forge-1.20.1-3.3.jar";
+            "hash" = "sha512-uaqEy0UoEsBqsXXhOEwNxoT8kHV1CWR8HPiuBpeD5APhCe63qtE6vxwvCbEyBt2QyuNvqhZVfVeyo96S+UIPcQ==";
+        };
+        _PXDy9AhX = {
+            "id" = "PXDy9AhX";
+            "file" = "Safra-forge-1.21.1-3.3.jar";
+            "hash" = "sha512-jQNNuIG6yeEY41yWs+DCxZUi43+8/H8eNJ9SkpYDu4NX6xuGWRMlYffq9tjvKWe9W9UZYfXD9wnFENSat7nErA==";
+        };
     in {
         "GwnaEaJ4" = _GwnaEaJ4;
         "OZvU4X1N" = _OZvU4X1N;
@@ -1358,6 +1373,9 @@ let
         "om8UaSTW" = _om8UaSTW;
         "5SXyO7ae" = _5SXyO7ae;
         "KKueZFkk" = _KKueZFkk;
+        "czBTJHQq" = _czBTJHQq;
+        "LGVfbTWo" = _LGVfbTWo;
+        "PXDy9AhX" = _PXDy9AhX;
         "fabric-26.1" = _g2SWzVpV;
         "fabric-1.21.11" = _nGMSZTMe;
         "fabric-26.1.1" = _3L9cpNNS;
@@ -1402,7 +1420,7 @@ let
         "forge-26.1.1" = _AyC5doki;
         "forge-26.1.2" = _KMUeeUvk;
         "forge-1.21.11" = _NlkQaR3Z;
-        "forge-1.20.1" = _hAa7VcFU;
+        "forge-1.20.1" = _LGVfbTWo;
         "forge-1.20.2" = _EbjzdfOe;
         "forge-1.20.3" = _Yrf74HJF;
         "forge-1.20.4" = _8j7tjfiA;
@@ -1412,7 +1430,7 @@ let
         "forge-1.21.9" = _u3fMN74D;
         "forge-1.21.8" = _UMUPWv2u;
         "forge-26.2" = _xN7PG04U;
-        "forge-1.21.1" = _Nxtl4KO3;
+        "forge-1.21.1" = _PXDy9AhX;
         "forge-1.21" = _v3l6IUnT;
         "forge-1.21.10" = _UQ2eyQgm;
         "forge-1.21.5" = _pHNoCXlO;
@@ -1434,7 +1452,7 @@ let
         "forge-1.17.1" = _7BeLLuzS;
         "forge-1.16.5" = _zGjuQeFM;
         "forge-1.16.4" = _rn1m2sLC;
-        "forge-26.3" = _nDOo9UjN;
+        "forge-26.3" = _czBTJHQq;
         "neoforge-26.1" = _SoWSAT6Q;
         "neoforge-1.21.11" = _f3MWX4Jg;
         "neoforge-26.1.2" = _TxSX9IyQ;
@@ -1463,8 +1481,8 @@ let
         "pkg-2.6" = _B0eWzgd2;
         "pkg-3.0" = _zGjuQeFM;
         "pkg-3.2" = _om8UaSTW;
-        "pkg-3.3" = _KKueZFkk;
-        "default" = _KKueZFkk;
+        "pkg-3.3" = _PXDy9AhX;
+        "default" = _PXDy9AhX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "safra";

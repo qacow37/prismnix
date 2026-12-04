@@ -176,6 +176,26 @@ let
             "file" = "cutter-v3.0.0-paper.jar";
             "hash" = "sha512-oKIiEUjtywX7orzPzyXNpkqmNwzWixfuXMoyyBz/bupcayxeqa+NHW8M0to1ygEFhD4trqO0SSDQ5lZLe88Cig==";
         };
+        _XgAMvMnJ = {
+            "id" = "XgAMvMnJ";
+            "file" = "universal-cutter-v1.0.0+mc1.21.1.zip";
+            "hash" = "sha512-n89Dg/Lz3bB8+6xNpwtshMT4+UPcrZTk+FIXIJOa+QBVvW2/k2RwflUiO+w6es3N8C4mW81C1nrG/hZ0DAHRJQ==";
+        };
+        _j5aPIDYw = {
+            "id" = "j5aPIDYw";
+            "file" = "cutter-v1.0.0+mc1.21.1.jar";
+            "hash" = "sha512-l2L0ahSAbvG8iWKmI0Ja1RytB9IF9wBkfFnJW+Q9LLGKC6o30bwrYw5YAmOpnX9LLIlYp1UPLZA+Hqfp5JoWrA==";
+        };
+        _3UZAYWEd = {
+            "id" = "3UZAYWEd";
+            "file" = "universal-cutter-v1.0.0+mc1.20.1.zip";
+            "hash" = "sha512-7SrfvDTdXcKQ6NA5o2RJ3AEEcsjx3IyurqgC34k+T/DO1QuREWiK2PqI6SZc+t0W4/5OaGSJF8AxwWzRmvlycQ==";
+        };
+        _gymWYmdM = {
+            "id" = "gymWYmdM";
+            "file" = "cutter-v1.0.0+mc1.20.1.jar";
+            "hash" = "sha512-CkyL4umxKahY/HdfBlXykIBwzk24NAVX87iQTPP5uygNcJAJfnTucQ+4cb62ZSU4ESdB3nXML8avFXCXmkjVdQ==";
+        };
     in {
         "Do49kXe1" = _Do49kXe1;
         "bWcg8eUz" = _bWcg8eUz;
@@ -212,8 +232,12 @@ let
         "72zuDSB3" = _72zuDSB3;
         "qe3ysSoV" = _qe3ysSoV;
         "Bftk2N2H" = _Bftk2N2H;
+        "XgAMvMnJ" = _XgAMvMnJ;
+        "j5aPIDYw" = _j5aPIDYw;
+        "3UZAYWEd" = _3UZAYWEd;
+        "gymWYmdM" = _gymWYmdM;
         "datapack-1.21" = _MoMQYkmn;
-        "datapack-1.21.1" = _MoMQYkmn;
+        "datapack-1.21.1" = _XgAMvMnJ;
         "datapack-1.21.2" = _MoMQYkmn;
         "datapack-1.21.3" = _MoMQYkmn;
         "datapack-1.21.6" = _1Fakrj2g;
@@ -227,8 +251,9 @@ let
         "datapack-26.1.2" = _72zuDSB3;
         "datapack-26.2" = _72zuDSB3;
         "datapack-26.3" = _72zuDSB3;
+        "datapack-1.20.1" = _3UZAYWEd;
         "fabric-1.21" = _N8OIw06w;
-        "fabric-1.21.1" = _N8OIw06w;
+        "fabric-1.21.1" = _j5aPIDYw;
         "fabric-1.21.2" = _N8OIw06w;
         "fabric-1.21.3" = _N8OIw06w;
         "fabric-1.21.6" = _pFy6FUBT;
@@ -242,8 +267,9 @@ let
         "fabric-26.1.2" = _qe3ysSoV;
         "fabric-26.2" = _qe3ysSoV;
         "fabric-26.3" = _qe3ysSoV;
+        "fabric-1.20.1" = _gymWYmdM;
         "forge-1.21" = _N8OIw06w;
-        "forge-1.21.1" = _N8OIw06w;
+        "forge-1.21.1" = _j5aPIDYw;
         "forge-1.21.2" = _N8OIw06w;
         "forge-1.21.3" = _N8OIw06w;
         "forge-1.21.6" = _pFy6FUBT;
@@ -257,8 +283,9 @@ let
         "forge-26.1.2" = _qe3ysSoV;
         "forge-26.2" = _qe3ysSoV;
         "forge-26.3" = _qe3ysSoV;
+        "forge-1.20.1" = _gymWYmdM;
         "quilt-1.21" = _N8OIw06w;
-        "quilt-1.21.1" = _N8OIw06w;
+        "quilt-1.21.1" = _j5aPIDYw;
         "quilt-1.21.2" = _N8OIw06w;
         "quilt-1.21.3" = _N8OIw06w;
         "quilt-1.21.6" = _pFy6FUBT;
@@ -272,8 +299,9 @@ let
         "quilt-26.1.2" = _qe3ysSoV;
         "quilt-26.2" = _qe3ysSoV;
         "quilt-26.3" = _qe3ysSoV;
+        "quilt-1.20.1" = _gymWYmdM;
         "neoforge-1.21" = _N8OIw06w;
-        "neoforge-1.21.1" = _N8OIw06w;
+        "neoforge-1.21.1" = _j5aPIDYw;
         "neoforge-1.21.2" = _N8OIw06w;
         "neoforge-1.21.3" = _N8OIw06w;
         "neoforge-1.21.6" = _pFy6FUBT;
@@ -287,6 +315,7 @@ let
         "neoforge-26.1.2" = _qe3ysSoV;
         "neoforge-26.2" = _qe3ysSoV;
         "neoforge-26.3" = _qe3ysSoV;
+        "neoforge-1.20.1" = _gymWYmdM;
         "paper-26.3" = _Bftk2N2H;
         "paper-26.2" = _Bftk2N2H;
         "paper-26.1.2" = _Bftk2N2H;
@@ -330,7 +359,11 @@ let
         "pkg-v3.0.0" = _72zuDSB3;
         "pkg-v3.0.0+mod" = _qe3ysSoV;
         "pkg-v3.0.0+plugin" = _Bftk2N2H;
-        "default" = _Bftk2N2H;
+        "pkg-v1.0.0+mc1.21.1" = _XgAMvMnJ;
+        "pkg-v1.0.0+mc1.21.1+mod" = _j5aPIDYw;
+        "pkg-v1.0.0+mc1.20.1" = _3UZAYWEd;
+        "pkg-v1.0.0+mc1.20.1+mod" = _gymWYmdM;
+        "default" = _gymWYmdM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cutter";

@@ -396,6 +396,26 @@ let
             "file" = "enhancedai-4.3.6.0.jar";
             "hash" = "sha512-kh3Q0OHMr+N8LEo4s6ccmQhOCi3qhG7NdOPqZRX0u6q0zSSMIec046kkWuonrkqy81x6PQOJEvbjIItPawUmbA==";
         };
+        _7cDuH8lM = {
+            "id" = "7cDuH8lM";
+            "file" = "enhancedai-4.3.6.1.jar";
+            "hash" = "sha512-jhOMCX34E1mW6QGx3laYNNV3YJjR9tY18JSdMavXduSIgGuPaAlF3Jw9s3DKrUTe2cHcTUa+Px6sUWYWq6hsFw==";
+        };
+        _u6HPvCq3 = {
+            "id" = "u6HPvCq3";
+            "file" = "enhancedai-4.3.7.0.jar";
+            "hash" = "sha512-s2qs/R3aj0MIxpUDWsdIquqKnafFli69jpoyq8pgA4brxGDz7p/hVYnnjxAeGT7T70iIaKbP6wWawzYdVBfBqg==";
+        };
+        _ytKu6es4 = {
+            "id" = "ytKu6es4";
+            "file" = "enhancedai-4.3.7.1.jar";
+            "hash" = "sha512-+GyufEmN8edQS9idjJ0yeiuylwuFbHZKxaeLqIYnryUFTQ0TqgSS4VeBwiCadpfm2t3/n56cEnWgYTySSbVI0g==";
+        };
+        _E9VLNOJ7 = {
+            "id" = "E9VLNOJ7";
+            "file" = "enhancedai-4.3.8.1.jar";
+            "hash" = "sha512-BAoIK5mTLbaDN5GoYgxo6hJuNwdMBo7RvV7ZPiTSUmiQmvb4RIFn6wiXbFOlfhxK7egjYdr5l0HIBijYERwxrg==";
+        };
     in {
         "zRP6PBHS" = _zRP6PBHS;
         "yoUplQnB" = _yoUplQnB;
@@ -476,13 +496,17 @@ let
         "RMgG06dk" = _RMgG06dk;
         "w6tlRLOg" = _w6tlRLOg;
         "vBKN1OeT" = _vBKN1OeT;
+        "7cDuH8lM" = _7cDuH8lM;
+        "u6HPvCq3" = _u6HPvCq3;
+        "ytKu6es4" = _ytKu6es4;
+        "E9VLNOJ7" = _E9VLNOJ7;
         "forge-1.18.2" = _zRP6PBHS;
         "forge-1.19.2" = _yoUplQnB;
         "forge-1.20.1" = _FNZd08F4;
         "forge-1.20" = _X6qXUJQf;
         "neoforge-1.20" = _X6qXUJQf;
         "neoforge-1.20.1" = _IkY3PBuf;
-        "neoforge-1.21.1" = _vBKN1OeT;
+        "neoforge-1.21.1" = _E9VLNOJ7;
         "pkg-1.6.10" = _zRP6PBHS;
         "pkg-1.8.5" = _yoUplQnB;
         "pkg-2.0.5" = _Swy0t5Wq;
@@ -561,7 +585,11 @@ let
         "pkg-4.3.5.0" = _RMgG06dk;
         "pkg-4.3.5.1" = _w6tlRLOg;
         "pkg-4.3.6.0" = _vBKN1OeT;
-        "default" = _vBKN1OeT;
+        "pkg-4.3.6.1" = _7cDuH8lM;
+        "pkg-4.3.7.0" = _u6HPvCq3;
+        "pkg-4.3.7.1" = _ytKu6es4;
+        "pkg-4.3.8.1" = _E9VLNOJ7;
+        "default" = _E9VLNOJ7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhanced-ai";

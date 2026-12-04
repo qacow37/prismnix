@@ -31,6 +31,11 @@ let
             "file" = "Farcrs Better Dirt - Modded Compat.zip";
             "hash" = "sha512-PhWiYd59+4Ty+LEDwg56NRmImQ4W39BZivcXsEWFzWVmigSQX7mT/SyUcFIkOgbTgo4JyMYHxUVOxKz5cDdMhA==";
         };
+        _5trvJpm8 = {
+            "id" = "5trvJpm8";
+            "file" = "Farcrs Better Dirt - Modded Compat.zip";
+            "hash" = "sha512-CTfv6Z+8sauzJMSoZE9sh302nf24LqzT44ynIzkaqJDZc3aA/l7vHpUCgqMJtX/8KTxHeaO1P42/04NYjmPhjA==";
+        };
     in {
         "QU9Zjpwk" = _QU9Zjpwk;
         "iUMlLKr6" = _iUMlLKr6;
@@ -38,16 +43,18 @@ let
         "fLJil5Rz" = _fLJil5Rz;
         "NHp5U1ki" = _NHp5U1ki;
         "8OSOePmc" = _8OSOePmc;
-        "minecraft-1.20.1" = _8OSOePmc;
-        "minecraft-1.21.1" = _NHp5U1ki;
-        "minecraft-1.20" = _8OSOePmc;
+        "5trvJpm8" = _5trvJpm8;
+        "minecraft-1.20.1" = _5trvJpm8;
+        "minecraft-1.21.1" = _5trvJpm8;
+        "minecraft-1.20" = _5trvJpm8;
         "pkg-1.0" = _QU9Zjpwk;
         "pkg-1.01" = _iUMlLKr6;
         "pkg-1.02" = _jwLfZUqu;
         "pkg-1.03" = _fLJil5Rz;
         "pkg-1.04" = _NHp5U1ki;
         "pkg-1.05" = _8OSOePmc;
-        "default" = _8OSOePmc;
+        "pkg-1.1" = _5trvJpm8;
+        "default" = _5trvJpm8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "farcrs-better-dirt-modded-compat";
