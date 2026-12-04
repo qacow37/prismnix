@@ -66,6 +66,16 @@ let
             "file" = "mutationcraft-legacy-neoforge-1.1-1.21.1.jar";
             "hash" = "sha512-JZsPRMrvxOorBWdzE7q69F00Ss5mryP0xYVY8iEFmJ2tFMQwhsAEL4dHZhlXTRBtJKeWG6B6tiolNAephfNRug==";
         };
+        _XZQn3oYH = {
+            "id" = "XZQn3oYH";
+            "file" = "mutationcraft-legacy-forge-1.2-1.20.1.jar";
+            "hash" = "sha512-8YAWhzr1jBeJIOINzg1tOORS2FV1PkH/vmi8Q8UEviKNyHid4acuxlJiKtm4dqha3HhjYXzsTnxSpfcgG91rYA==";
+        };
+        _q0U3ckrX = {
+            "id" = "q0U3ckrX";
+            "file" = "mutationcraft-legacy-neoforge-1.2-1.21.1.jar";
+            "hash" = "sha512-tQGy9O6LZiMdR/v2gxAeIBANL2rIkx3T6nHYXVHzYzbF3nFF8iYQeLm0FHjswnqAg9hg8jfcb/cY0ogeiOLmTQ==";
+        };
     in {
         "6aeEz0gY" = _6aeEz0gY;
         "H1oBrdLa" = _H1oBrdLa;
@@ -80,17 +90,20 @@ let
         "ILUQzbVb" = _ILUQzbVb;
         "lswDfPou" = _lswDfPou;
         "W9aovG7d" = _W9aovG7d;
+        "XZQn3oYH" = _XZQn3oYH;
+        "q0U3ckrX" = _q0U3ckrX;
         "forge-1.18.2" = _SqfhJwh6;
         "forge-1.19.2" = _ILUQzbVb;
         "forge-1.19.4" = _v4gnoH18;
-        "forge-1.20.1" = _lswDfPou;
-        "neoforge-1.21.1" = _W9aovG7d;
+        "forge-1.20.1" = _XZQn3oYH;
+        "neoforge-1.21.1" = _q0U3ckrX;
         "pkg-1.0.3" = _YBC0sD3u;
         "pkg-1.0.4" = _ygnK9LqL;
         "pkg-1.0.5" = _v4gnoH18;
         "pkg-1.0.6" = _ILUQzbVb;
         "pkg-1.1" = _W9aovG7d;
-        "default" = _W9aovG7d;
+        "pkg-1.2" = _q0U3ckrX;
+        "default" = _q0U3ckrX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mutationcraft-rematch";

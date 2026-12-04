@@ -186,6 +186,11 @@ let
             "file" = "slashblade-finale-blade-sanctum-2.9.4-hotfix3-26.1.2-fabric.jar";
             "hash" = "sha512-hT3ckpjZZen6VB7KyVHa++a1sXHf4fBGo58r6DSfb7jvygAJ8ZJXow2N4XemYE0uHUswbUYksd7Uvu3fmRRxuQ==";
         };
+        _oJAZyJNy = {
+            "id" = "oJAZyJNy";
+            "file" = "slashblade：finale-blade-sanctum-2.9.4-hotfix4-1.20.1-forge.jar";
+            "hash" = "sha512-0ruoQnki9XdWTX/Vil+Nm14yEuIyEWWPxA+tJnStULeaS2Vz50qaUYGDwzjaRhbTDXzzi2ojIofKlOvBc0ywCQ==";
+        };
     in {
         "iuHpLWqf" = _iuHpLWqf;
         "ReMWKtvV" = _ReMWKtvV;
@@ -224,7 +229,8 @@ let
         "sZOYnWQ9" = _sZOYnWQ9;
         "1tqFawR3" = _1tqFawR3;
         "SN7IS0MD" = _SN7IS0MD;
-        "forge-1.20.1" = _sZOYnWQ9;
+        "oJAZyJNy" = _oJAZyJNy;
+        "forge-1.20.1" = _oJAZyJNy;
         "neoforge-1.21.1" = _1tqFawR3;
         "fabric-26.1.2" = _SN7IS0MD;
         "pkg-2.0.1-hotfix" = _iuHpLWqf;
@@ -264,7 +270,8 @@ let
         "pkg-2.9.4-hotfix3-1.20.1-forge" = _sZOYnWQ9;
         "pkg-2.9.4-hotfix3-1.21.1-neoforge" = _1tqFawR3;
         "pkg-2.9.4-hotfix3-26.1.2-fabric" = _SN7IS0MD;
-        "default" = _SN7IS0MD;
+        "pkg-2.9.4-hotfix4-1.20.1-forge" = _oJAZyJNy;
+        "default" = _oJAZyJNy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "annihilationbladeex";

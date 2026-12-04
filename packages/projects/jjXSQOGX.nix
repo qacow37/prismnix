@@ -411,6 +411,11 @@ let
             "file" = "Veinmine-26.3-1.4.2.2-universal.jar";
             "hash" = "sha512-QVp8NGohpdnDWzywga9VDYLnf/u52RgmCC3dl9gC80g024nhow70QfDaVIPV9beMtDJ+VeKfCbHgjhsCgz97Qg==";
         };
+        _OOaeTBKR = {
+            "id" = "OOaeTBKR";
+            "file" = "Veinmine-fabric-26.4-pre-3-1.5.0-alpha.5.jar";
+            "hash" = "sha512-UYYCnK/gMVImHKYiykwLQxTPYF+fIbxTiaKeCrzfXYElka7j/6tl1R2mOlU+ipGShh5svNPxmyIZ/v8oFWOgHA==";
+        };
     in {
         "2tvryleG" = _2tvryleG;
         "xz192nbO" = _xz192nbO;
@@ -494,6 +499,7 @@ let
         "Ijbxb8aA" = _Ijbxb8aA;
         "9m7oRarn" = _9m7oRarn;
         "1nBOBbDF" = _1nBOBbDF;
+        "OOaeTBKR" = _OOaeTBKR;
         "fabric-1.21.4" = _mzEL5YZ0;
         "fabric-1.21.5" = _kVLh0GKg;
         "fabric-1.21.6" = _gGW7eTCp;
@@ -520,6 +526,7 @@ let
         "fabric-26.3-snapshot-9" = _VGKKRWnA;
         "fabric-26.3" = _1nBOBbDF;
         "fabric-26.4-pre-1" = _Ijbxb8aA;
+        "fabric-26.4-pre-3" = _OOaeTBKR;
         "neoforge-26.1-snapshot-2" = _9EvBfX23;
         "neoforge-26.1-snapshot-6" = _s1R2jVEw;
         "neoforge-26.1-snapshot-11" = _7NnzbCZs;
@@ -580,7 +587,8 @@ let
         "pkg-1.5.0-alpha.3" = _Ijbxb8aA;
         "pkg-1.4.1.2" = _9m7oRarn;
         "pkg-1.4.2.2" = _1nBOBbDF;
-        "default" = _1nBOBbDF;
+        "pkg-1.5.0-alpha.5" = _OOaeTBKR;
+        "default" = _OOaeTBKR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "veinmine";

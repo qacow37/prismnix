@@ -1141,6 +1141,11 @@ let
             "file" = "BetterCraftables_v8.1.0-pre.2_mc26.3-26.4snap9.zip";
             "hash" = "sha512-h/caawUWlhj+dTzSPVJsGC1JRDLhmOgddDpj8IQr7ZX/hhNIRB2sjfBYsEDNtcxCExbmVBWm/7qIUWwk7x/Oiw==";
         };
+        _JG5fFe4c = {
+            "id" = "JG5fFe4c";
+            "file" = "BetterCraftables_v8.1.0-rc.1_mc26.3-26.4rc1.zip";
+            "hash" = "sha512-xYsYwKpCc5Held1Mw7IvcC/GJkc1edkQQWwCYlNBKNBHV0Pm2fT/4C6M9oNvTqQnztvnwWNEo+x1bgJrQZzBSg==";
+        };
     in {
         "8dyWXSld" = _8dyWXSld;
         "zp2cl57n" = _zp2cl57n;
@@ -1370,6 +1375,7 @@ let
         "JQv1gvzc" = _JQv1gvzc;
         "YxdIqob5" = _YxdIqob5;
         "MmqMR0HT" = _MmqMR0HT;
+        "JG5fFe4c" = _JG5fFe4c;
         "datapack-1.19" = _8dyWXSld;
         "datapack-1.19.1" = _8dyWXSld;
         "datapack-1.19.2" = _8dyWXSld;
@@ -1601,17 +1607,21 @@ let
         "datapack-26.3-rc-1" = _ENalpFwf;
         "datapack-26.3-rc-2" = _ENalpFwf;
         "datapack-26.3-rc-3" = _ENalpFwf;
-        "datapack-26.3" = _MmqMR0HT;
+        "datapack-26.3" = _JG5fFe4c;
         "datapack-26.4-snapshot-1" = _JQv1gvzc;
         "datapack-26.4-snapshot-2" = _JQv1gvzc;
         "datapack-26.4-snapshot-3" = _JQv1gvzc;
-        "datapack-26.4-snapshot-4" = _MmqMR0HT;
-        "datapack-26.4-snapshot-5" = _MmqMR0HT;
-        "datapack-26.4-snapshot-6" = _MmqMR0HT;
-        "datapack-26.4-snapshot-7" = _MmqMR0HT;
-        "datapack-26.4-snapshot-8" = _MmqMR0HT;
-        "datapack-26.4-snapshot-9" = _MmqMR0HT;
-        "datapack-26.4-snapshot-10" = _MmqMR0HT;
+        "datapack-26.4-snapshot-4" = _JG5fFe4c;
+        "datapack-26.4-snapshot-5" = _JG5fFe4c;
+        "datapack-26.4-snapshot-6" = _JG5fFe4c;
+        "datapack-26.4-snapshot-7" = _JG5fFe4c;
+        "datapack-26.4-snapshot-8" = _JG5fFe4c;
+        "datapack-26.4-snapshot-9" = _JG5fFe4c;
+        "datapack-26.4-snapshot-10" = _JG5fFe4c;
+        "datapack-26.4-pre-1" = _JG5fFe4c;
+        "datapack-26.4-pre-2" = _JG5fFe4c;
+        "datapack-26.4-pre-3" = _JG5fFe4c;
+        "datapack-26.4-rc-1" = _JG5fFe4c;
         "fabric-1.20" = _gzNwrXUg;
         "fabric-1.20.1" = _gzNwrXUg;
         "fabric-1.20.2" = _52SzIfTy;
@@ -1914,7 +1924,8 @@ let
         "pkg-v8.1.0-beta.5" = _JQv1gvzc;
         "pkg-v8.1.0-pre.1" = _YxdIqob5;
         "pkg-v8.1.0-pre.2" = _MmqMR0HT;
-        "default" = _MmqMR0HT;
+        "pkg-v8.1.0-rc.1" = _JG5fFe4c;
+        "default" = _JG5fFe4c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-craftables";

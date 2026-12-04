@@ -651,6 +651,46 @@ let
             "file" = "bbs-cml-3.0-beta-9-26.3.jar";
             "hash" = "sha512-O3LIKZjh205epb2v21uSpE1eXqmm5+EZcodfEGua9FBlKEOpdZVyMsOgvKSd4uZ4EYb09rAwzlyS86494x0n4Q==";
         };
+        _tqXJIOFD = {
+            "id" = "tqXJIOFD";
+            "file" = "bbs-cml-3.0-beta-10-1.20.1.jar";
+            "hash" = "sha512-m4iXxq8kWhVKvdv+5kvB/IDWL/uKhyexvcAEvYcaFTeMyU0m2qlJOszGbj/v1yC6E9S9g33vu2+fIU8DYy57Ug==";
+        };
+        _uYfiCAiV = {
+            "id" = "uYfiCAiV";
+            "file" = "bbs-cml-3.0-beta-10-1.20.4.jar";
+            "hash" = "sha512-7bYvTy4SgC9Tb32elrMY1YgkhLRIlVUTEsPbsChl453XymaVJMcIt4KEykqAZw0kjyuqKnORFcj+2y3NwfU8JA==";
+        };
+        _Qsj3pACb = {
+            "id" = "Qsj3pACb";
+            "file" = "bbs-cml-3.0-beta-10-1.21.1.jar";
+            "hash" = "sha512-fDCCyBMYIL9JJJxMXcSia9WwrYkorJ3wEIy6FPFOmfiUX6HA4GXeOraXwhWVVUzzjPOMWTbZL9aEPED17kQOSQ==";
+        };
+        _6cAqKFLW = {
+            "id" = "6cAqKFLW";
+            "file" = "bbs-cml-3.0-beta-10-1.21.4.jar";
+            "hash" = "sha512-rKG7twJkPm31NsuvRckvVCXRlk5nD05YFexOvLfEbkpmGB/RN7WPYvR+aDr2fTJrfAIOYteDKDO755XICDgRnw==";
+        };
+        _eIPn7RYB = {
+            "id" = "eIPn7RYB";
+            "file" = "bbs-cml-3.0-beta-10-1.21.11.jar";
+            "hash" = "sha512-oQm8+LD908ZphXa9wJQcOsHnCu0Lp1P27EWejqnMexRbhC3PlTZ2Rp+5FQtfvg8C4OGBIsa5AkBY8nzP60TKhw==";
+        };
+        _M6NcRM9V = {
+            "id" = "M6NcRM9V";
+            "file" = "bbs-cml-3.0-beta-10-26.1.2.jar";
+            "hash" = "sha512-6iZtCETBoqQ3x/HLD0C/AB7ag88BzDCzB7xq2mYDDSp13QmunpaJ+W/DVWaA6P7MWiTM+EecgNap6Rav7mnHRA==";
+        };
+        _e6gTZJzY = {
+            "id" = "e6gTZJzY";
+            "file" = "bbs-cml-3.0-beta-10-26.2.jar";
+            "hash" = "sha512-ASv4ORMlM5qb0t1er8XcIyPmo1l6rBYByZ28w1pVi9lOHCZORshTp8sQBwEAL7SdmiHPxUhqGMeOCPwKJU2CMQ==";
+        };
+        _BbJoAjvl = {
+            "id" = "BbJoAjvl";
+            "file" = "bbs-cml-3.0-beta-10-26.3.jar";
+            "hash" = "sha512-/54OYlGJiR8cchtGZ8Wd8shzBinwjH8GJhbSIl34HFnsY3ok2KHsgcBnLfgGu+saZ4bmKg1QOX/inR4wMbjBTg==";
+        };
     in {
         "xTK5ppCm" = _xTK5ppCm;
         "5EgRT0LB" = _5EgRT0LB;
@@ -782,21 +822,29 @@ let
         "EO67jvSy" = _EO67jvSy;
         "lm9zQULi" = _lm9zQULi;
         "5fPN4iTy" = _5fPN4iTy;
-        "fabric-1.20.1" = _VGqmqdPO;
-        "fabric-1.20.4" = _ZesEHa2X;
-        "fabric-1.21.1" = _BBX0o9MY;
-        "fabric-1.21.4" = _OWsnC9v5;
-        "fabric-1.21.11" = _DaerSpbT;
-        "fabric-26.1" = _EO67jvSy;
-        "fabric-26.1.1" = _EO67jvSy;
-        "fabric-26.1.2" = _EO67jvSy;
-        "fabric-26.2" = _lm9zQULi;
-        "fabric-26.3" = _5fPN4iTy;
-        "forge-1.20.1" = _VGqmqdPO;
-        "neoforge-1.21.1" = _BBX0o9MY;
-        "neoforge-26.1" = _EO67jvSy;
-        "neoforge-26.1.1" = _EO67jvSy;
-        "neoforge-26.1.2" = _EO67jvSy;
+        "tqXJIOFD" = _tqXJIOFD;
+        "uYfiCAiV" = _uYfiCAiV;
+        "Qsj3pACb" = _Qsj3pACb;
+        "6cAqKFLW" = _6cAqKFLW;
+        "eIPn7RYB" = _eIPn7RYB;
+        "M6NcRM9V" = _M6NcRM9V;
+        "e6gTZJzY" = _e6gTZJzY;
+        "BbJoAjvl" = _BbJoAjvl;
+        "fabric-1.20.1" = _tqXJIOFD;
+        "fabric-1.20.4" = _uYfiCAiV;
+        "fabric-1.21.1" = _Qsj3pACb;
+        "fabric-1.21.4" = _6cAqKFLW;
+        "fabric-1.21.11" = _eIPn7RYB;
+        "fabric-26.1" = _M6NcRM9V;
+        "fabric-26.1.1" = _M6NcRM9V;
+        "fabric-26.1.2" = _M6NcRM9V;
+        "fabric-26.2" = _e6gTZJzY;
+        "fabric-26.3" = _BbJoAjvl;
+        "forge-1.20.1" = _tqXJIOFD;
+        "neoforge-1.21.1" = _Qsj3pACb;
+        "neoforge-26.1" = _M6NcRM9V;
+        "neoforge-26.1.1" = _M6NcRM9V;
+        "neoforge-26.1.2" = _M6NcRM9V;
         "pkg-1.6.21-1.20.1" = _xTK5ppCm;
         "pkg-1.6.21-1.20.4" = _5EgRT0LB;
         "pkg-1.6.21-beta-1-1.21.1" = _QzcaoSTr;
@@ -927,7 +975,15 @@ let
         "pkg-3.0-beta-9-26.1" = _EO67jvSy;
         "pkg-3.0-beta-9-26.2" = _lm9zQULi;
         "pkg-3.0-beta-9-26.3" = _5fPN4iTy;
-        "default" = _5fPN4iTy;
+        "pkg-3.0-beta-10-1.20.1" = _tqXJIOFD;
+        "pkg-3.0-beta-10-1.20.4" = _uYfiCAiV;
+        "pkg-3.0-beta-10-1.21.1" = _Qsj3pACb;
+        "pkg-3.0-beta-10-1.21.4" = _6cAqKFLW;
+        "pkg-3.0-beta-10-1.21.11" = _eIPn7RYB;
+        "pkg-3.0-beta-10-26.1.2" = _M6NcRM9V;
+        "pkg-3.0-beta-10-26.2" = _e6gTZJzY;
+        "pkg-3.0-beta-10-26.3" = _BbJoAjvl;
+        "default" = _BbJoAjvl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bbs-cml-edition";

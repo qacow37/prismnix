@@ -61,6 +61,11 @@ let
             "file" = "nearbydelight-1.6.1.jar";
             "hash" = "sha512-xYYyOr4v33HOlK8YNH0ajmIMBeopbNcKmyVcI6oWxAQVyL/vHkRSwrQkKBZyNFp48u7cdFjid7ky62Tzc72p4A==";
         };
+        _3N1WOB8N = {
+            "id" = "3N1WOB8N";
+            "file" = "nearbydelight-1.7.0.jar";
+            "hash" = "sha512-dGO6AdFkZszvQY2KR1qMMugMOz66NKt36HXQL6yeS9/4AtZPAk6878E2e/05MzGB6HFGPpEhE/NoVxadAsj8vA==";
+        };
     in {
         "YWyTLI8c" = _YWyTLI8c;
         "hhSBnPxV" = _hhSBnPxV;
@@ -74,7 +79,8 @@ let
         "7ViAI3b5" = _7ViAI3b5;
         "VdpV0HGA" = _VdpV0HGA;
         "Aeq9kfZU" = _Aeq9kfZU;
-        "neoforge-1.21.1" = _Aeq9kfZU;
+        "3N1WOB8N" = _3N1WOB8N;
+        "neoforge-1.21.1" = _3N1WOB8N;
         "fabric-26.2" = _UfgGazAv;
         "fabric-26.3" = _VdpV0HGA;
         "pkg-0.0.1" = _YWyTLI8c;
@@ -85,7 +91,8 @@ let
         "pkg-1.5.0" = _GWZcoNlA;
         "pkg-1.6.0" = _7ViAI3b5;
         "pkg-1.6.1" = _Aeq9kfZU;
-        "default" = _Aeq9kfZU;
+        "pkg-1.7.0" = _3N1WOB8N;
+        "default" = _3N1WOB8N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nearby-delight";

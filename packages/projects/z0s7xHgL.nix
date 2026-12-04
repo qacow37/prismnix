@@ -96,6 +96,16 @@ let
             "file" = "leash-fences-v1.2.0.0-paper.jar";
             "hash" = "sha512-MAJQuXQ0pKRP68cTXAk6bduH214qTmDJqITr49qVq/jYsnjdbmXqslnYzbgznandCsY6Y9hTsHTzT0BgdStPIg==";
         };
+        _rgI5MAtB = {
+            "id" = "rgI5MAtB";
+            "file" = "leash-fences-v1.0.0+mc1.21.1.zip";
+            "hash" = "sha512-SbvdvB97aRa7ydq6QdHn3oVe0ixRwJlBE9I7WTV8eO/Xov8YqwE0Y0U7qPwrY9qMJ7Wxb9HYzDgM6fGgYrYMXw==";
+        };
+        _xQ7u2FbR = {
+            "id" = "xQ7u2FbR";
+            "file" = "leash-fences-v1.0.0+mc1.21.1.jar";
+            "hash" = "sha512-FKvk48bkwL+gehpEdJCKCA4oHz2l8fVRb/sEclMjVkkGfig4X1c9hvsENvtwRV6Pbyta43qrCGElUPumi8Wesg==";
+        };
     in {
         "apJO4uhS" = _apJO4uhS;
         "U7e27dwA" = _U7e27dwA;
@@ -116,6 +126,8 @@ let
         "EBayZI6C" = _EBayZI6C;
         "3Bje8UY5" = _3Bje8UY5;
         "TRDk49jN" = _TRDk49jN;
+        "rgI5MAtB" = _rgI5MAtB;
+        "xQ7u2FbR" = _xQ7u2FbR;
         "datapack-1.21.8" = _TDvggLZT;
         "datapack-1.21.9" = _TDvggLZT;
         "datapack-1.21.10" = _TDvggLZT;
@@ -127,6 +139,7 @@ let
         "datapack-26.1.2" = _TDvggLZT;
         "datapack-26.2" = _TDvggLZT;
         "datapack-26.3" = _EBayZI6C;
+        "datapack-1.21.1" = _rgI5MAtB;
         "fabric-1.21.8" = _J8iDnp95;
         "fabric-1.21.9" = _J8iDnp95;
         "fabric-1.21.10" = _J8iDnp95;
@@ -138,6 +151,7 @@ let
         "fabric-26.1.2" = _J8iDnp95;
         "fabric-26.2" = _J8iDnp95;
         "fabric-26.3" = _3Bje8UY5;
+        "fabric-1.21.1" = _xQ7u2FbR;
         "forge-1.21.8" = _J8iDnp95;
         "forge-1.21.9" = _J8iDnp95;
         "forge-1.21.10" = _J8iDnp95;
@@ -149,6 +163,7 @@ let
         "forge-26.1.2" = _J8iDnp95;
         "forge-26.2" = _J8iDnp95;
         "forge-26.3" = _3Bje8UY5;
+        "forge-1.21.1" = _xQ7u2FbR;
         "neoforge-1.21.8" = _J8iDnp95;
         "neoforge-1.21.9" = _J8iDnp95;
         "neoforge-1.21.10" = _J8iDnp95;
@@ -160,6 +175,7 @@ let
         "neoforge-26.1.2" = _J8iDnp95;
         "neoforge-26.2" = _J8iDnp95;
         "neoforge-26.3" = _3Bje8UY5;
+        "neoforge-1.21.1" = _xQ7u2FbR;
         "quilt-1.21.8" = _J8iDnp95;
         "quilt-1.21.9" = _J8iDnp95;
         "quilt-1.21.10" = _J8iDnp95;
@@ -171,6 +187,7 @@ let
         "quilt-26.1.2" = _J8iDnp95;
         "quilt-26.2" = _J8iDnp95;
         "quilt-26.3" = _3Bje8UY5;
+        "quilt-1.21.1" = _xQ7u2FbR;
         "paper-26.3" = _TRDk49jN;
         "purpur-26.3" = _TRDk49jN;
         "pkg-v1.0.0" = _N9HA8tMl;
@@ -188,7 +205,9 @@ let
         "pkg-v1.2.0.0" = _EBayZI6C;
         "pkg-v1.2.0.0+mod" = _3Bje8UY5;
         "pkg-v1.2.0.0+plugin" = _TRDk49jN;
-        "default" = _TRDk49jN;
+        "pkg-v1.0.0+mc1.21.1" = _rgI5MAtB;
+        "pkg-v1.0.0+mc1.21.1+mod" = _xQ7u2FbR;
+        "default" = _xQ7u2FbR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "leash-fences";

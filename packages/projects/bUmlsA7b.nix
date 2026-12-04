@@ -676,6 +676,11 @@ let
             "file" = "BetterUnpackables_v5.1.0-pre.2_mc26.3-26.4snap9.zip";
             "hash" = "sha512-1X6M+SaWgw29Y+3N5fHZuF255LuCQQ7WYBORwj62+yKwySc/vpfQtktmzNuqhv/yZ8eQdOlnj+7urtnCIgz5cA==";
         };
+        _tSLnuJ3v = {
+            "id" = "tSLnuJ3v";
+            "file" = "BetterUnpackables_v5.1.0-rc.1_mc26.3-26.4rc1.zip";
+            "hash" = "sha512-BSqpnDIHGlJOmWo0/Mb5147meaO/1tCjgZtdzD1/pgdbZC571PiWviquOw3dQttta70gozurJp5dkVn5g5bPww==";
+        };
     in {
         "niaxbXcl" = _niaxbXcl;
         "2N9ex882" = _2N9ex882;
@@ -812,6 +817,7 @@ let
         "VBP9QAMA" = _VBP9QAMA;
         "Y6lO2zno" = _Y6lO2zno;
         "tPCtRsRv" = _tPCtRsRv;
+        "tSLnuJ3v" = _tSLnuJ3v;
         "datapack-1.21.2-pre1" = _niaxbXcl;
         "datapack-1.21.2-pre2" = _niaxbXcl;
         "datapack-1.21.2-pre3" = _niaxbXcl;
@@ -949,17 +955,21 @@ let
         "datapack-26.3-rc-1" = _Bw1AAKEE;
         "datapack-26.3-rc-2" = _Bw1AAKEE;
         "datapack-26.3-rc-3" = _Bw1AAKEE;
-        "datapack-26.3" = _tPCtRsRv;
+        "datapack-26.3" = _tSLnuJ3v;
         "datapack-26.4-snapshot-1" = _xUk1ZhTQ;
         "datapack-26.4-snapshot-2" = _xUk1ZhTQ;
         "datapack-26.4-snapshot-3" = _xUk1ZhTQ;
         "datapack-26.4-snapshot-4" = _xUk1ZhTQ;
         "datapack-26.4-snapshot-5" = _dnm7wh5W;
         "datapack-26.4-snapshot-6" = _edBMkVoY;
-        "datapack-26.4-snapshot-7" = _tPCtRsRv;
-        "datapack-26.4-snapshot-8" = _tPCtRsRv;
-        "datapack-26.4-snapshot-9" = _tPCtRsRv;
-        "datapack-26.4-snapshot-10" = _tPCtRsRv;
+        "datapack-26.4-snapshot-7" = _tSLnuJ3v;
+        "datapack-26.4-snapshot-8" = _tSLnuJ3v;
+        "datapack-26.4-snapshot-9" = _tSLnuJ3v;
+        "datapack-26.4-snapshot-10" = _tSLnuJ3v;
+        "datapack-26.4-pre-1" = _tSLnuJ3v;
+        "datapack-26.4-pre-2" = _tSLnuJ3v;
+        "datapack-26.4-pre-3" = _tSLnuJ3v;
+        "datapack-26.4-rc-1" = _tSLnuJ3v;
         "fabric-1.21.2-pre1" = _2N9ex882;
         "fabric-1.21.2-pre2" = _2N9ex882;
         "fabric-1.21.2-pre3" = _2N9ex882;
@@ -1156,7 +1166,8 @@ let
         "pkg-v5.1.0-beta.8" = _VBP9QAMA;
         "pkg-v5.1.0-pre.1" = _Y6lO2zno;
         "pkg-v5.1.0-pre.2" = _tPCtRsRv;
-        "default" = _tPCtRsRv;
+        "pkg-v5.1.0-rc.1" = _tSLnuJ3v;
+        "default" = _tSLnuJ3v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-unpackables";

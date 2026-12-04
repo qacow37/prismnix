@@ -686,6 +686,11 @@ let
             "file" = "SillyEatables_v5.1.0-pre.1_mc26.3-26.4pre1.zip";
             "hash" = "sha512-JDh9rSpwMSgsZQrK/0mYy9zYzMt2xDuG39aLLf/bTLTnwB+KeG+FA13WzWrxsXEIBbIItsSn+sqj8zifVg9HmA==";
         };
+        _9axj8WAB = {
+            "id" = "9axj8WAB";
+            "file" = "SillyEatables_v5.1.0-rc.1_mc26.3-26.4rc1.zip";
+            "hash" = "sha512-d38HhzqHMmE+0IaYTETXfwgOyMVeDoRSHr8zllt59xkouZXVcVEjwz16TBeHqmigKhjk93j3P8ONem0T1Kx/ew==";
+        };
     in {
         "rHohm5Zt" = _rHohm5Zt;
         "aC37Awjc" = _aC37Awjc;
@@ -824,6 +829,7 @@ let
         "z6rgjE3Z" = _z6rgjE3Z;
         "VAqWXLot" = _VAqWXLot;
         "va4seGSJ" = _va4seGSJ;
+        "9axj8WAB" = _9axj8WAB;
         "datapack-24w13a" = _aC37Awjc;
         "datapack-24w14a" = _aC37Awjc;
         "datapack-1.20.5-pre1" = _wB9zYdFT;
@@ -992,18 +998,21 @@ let
         "datapack-26.3-rc-1" = _YwsbXsN1;
         "datapack-26.3-rc-2" = _YwsbXsN1;
         "datapack-26.3-rc-3" = _YwsbXsN1;
-        "datapack-26.3" = _va4seGSJ;
-        "datapack-26.4-snapshot-1" = _va4seGSJ;
-        "datapack-26.4-snapshot-2" = _va4seGSJ;
-        "datapack-26.4-snapshot-3" = _va4seGSJ;
-        "datapack-26.4-snapshot-4" = _va4seGSJ;
-        "datapack-26.4-snapshot-5" = _va4seGSJ;
-        "datapack-26.4-snapshot-6" = _va4seGSJ;
-        "datapack-26.4-snapshot-7" = _va4seGSJ;
-        "datapack-26.4-snapshot-8" = _va4seGSJ;
-        "datapack-26.4-snapshot-9" = _va4seGSJ;
-        "datapack-26.4-snapshot-10" = _va4seGSJ;
-        "datapack-26.4-pre-1" = _va4seGSJ;
+        "datapack-26.3" = _9axj8WAB;
+        "datapack-26.4-snapshot-1" = _9axj8WAB;
+        "datapack-26.4-snapshot-2" = _9axj8WAB;
+        "datapack-26.4-snapshot-3" = _9axj8WAB;
+        "datapack-26.4-snapshot-4" = _9axj8WAB;
+        "datapack-26.4-snapshot-5" = _9axj8WAB;
+        "datapack-26.4-snapshot-6" = _9axj8WAB;
+        "datapack-26.4-snapshot-7" = _9axj8WAB;
+        "datapack-26.4-snapshot-8" = _9axj8WAB;
+        "datapack-26.4-snapshot-9" = _9axj8WAB;
+        "datapack-26.4-snapshot-10" = _9axj8WAB;
+        "datapack-26.4-pre-1" = _9axj8WAB;
+        "datapack-26.4-pre-2" = _9axj8WAB;
+        "datapack-26.4-pre-3" = _9axj8WAB;
+        "datapack-26.4-rc-1" = _9axj8WAB;
         "fabric-1.20.5" = _dUNUGIMw;
         "fabric-1.20.6-rc1" = _tjF7Nvw5;
         "fabric-1.20.6" = _dUNUGIMw;
@@ -1205,7 +1214,8 @@ let
         "pkg-v5.0.0" = _z6rgjE3Z;
         "pkg-v5.0.0+mod" = _VAqWXLot;
         "pkg-v5.1.0-pre.1" = _va4seGSJ;
-        "default" = _va4seGSJ;
+        "pkg-v5.1.0-rc.1" = _9axj8WAB;
+        "default" = _9axj8WAB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silly-eatables";

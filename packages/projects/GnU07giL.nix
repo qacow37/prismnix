@@ -286,6 +286,11 @@ let
             "file" = "reliquified_artifacts-1.21.1-1.0.12.jar";
             "hash" = "sha512-1Nqa3HjRcLotp79QNO/X9uuzgYFURgcliF3QAV5iX2N3Kl0TqsA4ZYNaPrzWRn4LcXhppdUGFMhkk8ICx5ADug==";
         };
+        _UlTxdDJO = {
+            "id" = "UlTxdDJO";
+            "file" = "reliquified_artifacts-1.21.1-1.0.13.jar";
+            "hash" = "sha512-T3UflupPrVoynbVzuciJIU5wqV7wsNxOaGfnSKzvVbIY//94P9sMotoG8fljlR3r9MaggOPoVrmfkjqGooP2cA==";
+        };
     in {
         "1Ue1cjqj" = _1Ue1cjqj;
         "PRw8ha69" = _PRw8ha69;
@@ -344,8 +349,9 @@ let
         "CWLAjuRn" = _CWLAjuRn;
         "EqVDtT0I" = _EqVDtT0I;
         "vr1wj5X8" = _vr1wj5X8;
+        "UlTxdDJO" = _UlTxdDJO;
         "neoforge-1.21" = _RjDi7tua;
-        "neoforge-1.21.1" = _vr1wj5X8;
+        "neoforge-1.21.1" = _UlTxdDJO;
         "neoforge-1.20" = _j86oHaOi;
         "neoforge-1.20.1" = _j86oHaOi;
         "neoforge-1.21.2" = _xY2KsIsi;
@@ -404,7 +410,8 @@ let
         "pkg-1.0.10" = _CWLAjuRn;
         "pkg-1.0.11" = _EqVDtT0I;
         "pkg-1.0.12" = _vr1wj5X8;
-        "default" = _vr1wj5X8;
+        "pkg-1.0.13" = _UlTxdDJO;
+        "default" = _UlTxdDJO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reliquified-artifacts";

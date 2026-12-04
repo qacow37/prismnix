@@ -691,6 +691,16 @@ let
             "file" = "naraka-neoforge-26.3-1.1.6.jar";
             "hash" = "sha512-/IfFQhrtWaXWnIFI2ZaPfYvgF8wVBsxhy+xLOtxjkJ32Mhf3v0o8s+p3Po2Ao92+d0Sr46p/mNX7iiyy0Dn/ow==";
         };
+        _eAX0mqwj = {
+            "id" = "eAX0mqwj";
+            "file" = "naraka-neoforge-26.1.2-1.1.6.jar";
+            "hash" = "sha512-TC+zfhgIP1Bdcbsfk3yJxXEjuMhJ1Dh6x4fir5UEGkqv8zjxZ8D2knecDtOGk09bAOI7nQ9cXH1rm78duwb3aA==";
+        };
+        _kwoREFZu = {
+            "id" = "kwoREFZu";
+            "file" = "naraka-fabric-26.1.2-1.1.6.jar";
+            "hash" = "sha512-eSfQsGMIlYnjOLHMUeuttXjH6ALAH6GX4OnaOe130Eiatt2nh/m/5kxP2trAI5NU8uV119UuOEwMc5uRFm05mQ==";
+        };
     in {
         "lzGNmAyp" = _lzGNmAyp;
         "HcOAzYFB" = _HcOAzYFB;
@@ -830,6 +840,8 @@ let
         "uUj6LEBw" = _uUj6LEBw;
         "btG71i5t" = _btG71i5t;
         "HVaiF9LJ" = _HVaiF9LJ;
+        "eAX0mqwj" = _eAX0mqwj;
+        "kwoREFZu" = _kwoREFZu;
         "neoforge-1.21.5" = _rvEUY8LW;
         "neoforge-1.21.9" = _VZJOLAx2;
         "neoforge-1.21.10" = _P8MTkoAg;
@@ -837,7 +849,7 @@ let
         "neoforge-1.21.1" = _l6i7w0CO;
         "neoforge-1.21.11" = _YNGgfxcR;
         "neoforge-26.2" = _kLgJYKix;
-        "neoforge-26.1.2" = _1FaDw88k;
+        "neoforge-26.1.2" = _eAX0mqwj;
         "neoforge-26.3" = _HVaiF9LJ;
         "fabric-1.21.5" = _i9m6RL2s;
         "fabric-1.21.9" = _p7k1YSKF;
@@ -847,7 +859,7 @@ let
         "fabric-1.21.11" = _AqD2rbwu;
         "fabric-26.2" = _9mrxUQBT;
         "fabric-1.20.1" = _BcVEUNdc;
-        "fabric-26.1.2" = _fwF2rdoW;
+        "fabric-26.1.2" = _kwoREFZu;
         "fabric-26.3" = _btG71i5t;
         "forge-1.20.1" = _UDOSNmIz;
         "pkg-0.1-alpha" = _rvEUY8LW;
@@ -930,7 +942,9 @@ let
         "pkg-neoforge-26.3-1.1.5" = _uUj6LEBw;
         "pkg-fabric-26.3-1.1.6" = _btG71i5t;
         "pkg-neoforge-26.3-1.1.6" = _HVaiF9LJ;
-        "default" = _HVaiF9LJ;
+        "pkg-neoforge-26.1.2-1.1.6" = _eAX0mqwj;
+        "pkg-fabric-26.1.2-1.1.6" = _kwoREFZu;
+        "default" = _kwoREFZu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "naraka";

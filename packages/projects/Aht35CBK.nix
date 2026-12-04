@@ -31,6 +31,51 @@ let
             "file" = "scalingdifficulty-1.1.1+1.21.1.jar";
             "hash" = "sha512-J3/YAhoBcbl2Ll9v+EESKfAsdGIrFmPI9j2E+xRynLea0gTTSn3UBk3ttxCEmp/yV4KQjEevDuEoapTbXhALoQ==";
         };
+        _L3KLdyfg = {
+            "id" = "L3KLdyfg";
+            "file" = "scalingdifficulty-1.1.2+1.21.2.jar";
+            "hash" = "sha512-uK4+fzcyyyciSgar0jhYhcOF1vFHjatFkeSxa97pbEWmj0gOBPhKXQoAp+BUZkDlKlJT+r+0KFvMpYaeZ32PsA==";
+        };
+        _FfZ2JgnN = {
+            "id" = "FfZ2JgnN";
+            "file" = "scalingdifficulty-1.1.2+1.21.3.jar";
+            "hash" = "sha512-eOSvNAtQ2CeOcVbvWrVVquKVURPXIGpOydpFBWtwUiMfdi571sgSIjz4PYnvZCsn7Sjxa/bEcs1XqWWmQ6///w==";
+        };
+        _OSbcB0J9 = {
+            "id" = "OSbcB0J9";
+            "file" = "scalingdifficulty-1.1.2+1.21.4.jar";
+            "hash" = "sha512-DUMShDP5GhoZvijpbAGwGf1v0yUPTWZjEy8kVwL0gYhSau9EePDkNTMsHN38msatxpLs9pPjXczEBYPKfkXFXA==";
+        };
+        _DIWEuUEQ = {
+            "id" = "DIWEuUEQ";
+            "file" = "scalingdifficulty-1.1.2+1.21.5.jar";
+            "hash" = "sha512-o06X0Tz/jh31r3Z4mJZ4w53190psHxNcArc6JVEIRfKEeBRGyBevF6e05w79nFY+R2N0mSslDFdAymyaZpZZTg==";
+        };
+        _atN7x70R = {
+            "id" = "atN7x70R";
+            "file" = "scalingdifficulty-1.1.2+1.21.6.jar";
+            "hash" = "sha512-zoS0r/vuT8cukkzAQgKKW0ySyN3D5qEZsOXGPzOXke2X05drElK3dA8K/E7LxbKlksiBRu3223RGlsbMLT95oA==";
+        };
+        _YX9ln6qx = {
+            "id" = "YX9ln6qx";
+            "file" = "scalingdifficulty-1.1.2+1.21.7.jar";
+            "hash" = "sha512-nJNW3TJm9v3s1wY10cOOnIo3oCxvr1u1HoGCpbuLr1gvwhDzBlVQ07kG/dHQfQSCrJqYAzLAakKSWewwPmvl6A==";
+        };
+        _8xdiGHyF = {
+            "id" = "8xdiGHyF";
+            "file" = "scalingdifficulty-1.1.2+1.21.8.jar";
+            "hash" = "sha512-x1zg51zA3DjUebv+WHxSxtQv0KEMv0JJLgplPNoX4pfEKa5JbzK7WyPJ2gS6yXgO+btetFFZXFt73fM1fEzj4w==";
+        };
+        _NaHMOyne = {
+            "id" = "NaHMOyne";
+            "file" = "scalingdifficulty-1.1.2+1.21.9.jar";
+            "hash" = "sha512-I9WZ0HjaJl7MkowAADIzscuSR144QoF6pus2abztX8cDxgov7TQCqHTtnRC81ny+ujCjjL1oiQA3wz6lPpEfJw==";
+        };
+        _WzeCzk9X = {
+            "id" = "WzeCzk9X";
+            "file" = "scalingdifficulty-1.1.2+1.21.10.jar";
+            "hash" = "sha512-H7X4zuCccinWQxElOfrnQ/VF2AaSu0MI0xD1bVvd12UrEaT13vBNBRUexZj6kbNhTltKU9VPtT9kiGRherXdDw==";
+        };
     in {
         "w7K448Gh" = _w7K448Gh;
         "imOwIoxi" = _imOwIoxi;
@@ -38,14 +83,41 @@ let
         "p8nY72Rj" = _p8nY72Rj;
         "tgftzsM0" = _tgftzsM0;
         "Prpy6fPS" = _Prpy6fPS;
+        "L3KLdyfg" = _L3KLdyfg;
+        "FfZ2JgnN" = _FfZ2JgnN;
+        "OSbcB0J9" = _OSbcB0J9;
+        "DIWEuUEQ" = _DIWEuUEQ;
+        "atN7x70R" = _atN7x70R;
+        "YX9ln6qx" = _YX9ln6qx;
+        "8xdiGHyF" = _8xdiGHyF;
+        "NaHMOyne" = _NaHMOyne;
+        "WzeCzk9X" = _WzeCzk9X;
         "neoforge-1.21.1" = _Prpy6fPS;
+        "neoforge-1.21.2" = _L3KLdyfg;
+        "neoforge-1.21.3" = _FfZ2JgnN;
+        "neoforge-1.21.4" = _OSbcB0J9;
+        "neoforge-1.21.5" = _DIWEuUEQ;
+        "neoforge-1.21.6" = _atN7x70R;
+        "neoforge-1.21.7" = _YX9ln6qx;
+        "neoforge-1.21.8" = _8xdiGHyF;
+        "neoforge-1.21.9" = _NaHMOyne;
+        "neoforge-1.21.10" = _WzeCzk9X;
         "pkg-1.0.0+1.21.1" = _w7K448Gh;
         "pkg-1.0.1+1.21.1" = _imOwIoxi;
         "pkg-1.0.2+1.21.1" = _XnWTNcmy;
         "pkg-1.0.3+1.21.1" = _p8nY72Rj;
         "pkg-1.1.0+1.21.1" = _tgftzsM0;
         "pkg-1.1.1+1.21.1" = _Prpy6fPS;
-        "default" = _Prpy6fPS;
+        "pkg-1.1.2+1.21.2" = _L3KLdyfg;
+        "pkg-1.1.2+1.21.3" = _FfZ2JgnN;
+        "pkg-1.1.2+1.21.4" = _OSbcB0J9;
+        "pkg-1.1.2+1.21.5" = _DIWEuUEQ;
+        "pkg-1.1.2+1.21.6" = _atN7x70R;
+        "pkg-1.1.2+1.21.7" = _YX9ln6qx;
+        "pkg-1.1.2+1.21.8" = _8xdiGHyF;
+        "pkg-1.1.2+1.21.9" = _NaHMOyne;
+        "pkg-1.1.2+1.21.10" = _WzeCzk9X;
+        "default" = _WzeCzk9X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scalingdifficulty";

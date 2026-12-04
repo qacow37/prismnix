@@ -66,6 +66,11 @@ let
             "file" = "Sweaters-26.1.2-0.4.0.jar";
             "hash" = "sha512-y+wLxWXL2m94tbc3EBN8l8Zmze+e6S7NoGX63bEyKQSZxwwPDIJ1x8RWuv2u8eDbtZDh44+2Uyx1/mekIHlUjA==";
         };
+        _R9faivtM = {
+            "id" = "R9faivtM";
+            "file" = "Sweaters-26.3-0.4.1.jar";
+            "hash" = "sha512-A3LG6AFRDoVSd5DtAaASogb+Z/98/BnDcSctzHKffuWUz9zP2P7mG44g4DJppqYqUDywuJtE72eGzexk590/Vg==";
+        };
     in {
         "a8ENRf1L" = _a8ENRf1L;
         "FRZ7Tl40" = _FRZ7Tl40;
@@ -80,6 +85,7 @@ let
         "vriEmkR0" = _vriEmkR0;
         "nL5X1BZW" = _nL5X1BZW;
         "qkIv2T1u" = _qkIv2T1u;
+        "R9faivtM" = _R9faivtM;
         "forge-1.18.2" = _a8ENRf1L;
         "forge-1.19.2" = _FRZ7Tl40;
         "forge-1.20" = _HixPvhHK;
@@ -93,6 +99,7 @@ let
         "neoforge-1.21.8" = _vriEmkR0;
         "neoforge-1.21.11" = _nL5X1BZW;
         "neoforge-26.1.2" = _qkIv2T1u;
+        "neoforge-26.3" = _R9faivtM;
         "pkg-0.1.0" = _hPUHRBan;
         "pkg-0.1.1" = _paGgUnyc;
         "pkg-0.2.0" = _b1nSnj9C;
@@ -100,7 +107,8 @@ let
         "pkg-0.2.2" = _vriEmkR0;
         "pkg-0.3.0" = _nL5X1BZW;
         "pkg-0.4.0" = _qkIv2T1u;
-        "default" = _qkIv2T1u;
+        "pkg-0.4.1" = _R9faivtM;
+        "default" = _R9faivtM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sweaters";

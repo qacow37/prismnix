@@ -201,6 +201,11 @@ let
             "file" = "Tip4ServVelocity-2.0-release.jar";
             "hash" = "sha512-pdGux4IZtkUW6y2/gzOX8UYdPEwQ/95W15uLogDT67esQMauwQmgikR1u5TBi0dBswv4wcFv8DV2R7tW79ZKcg==";
         };
+        _ID61xZc0 = {
+            "id" = "ID61xZc0";
+            "file" = "[FORGE] Tip4Serv-1.20.1 2.0-SNAPSHOT.jar";
+            "hash" = "sha512-P2qo6rey0OQ4s6mKwEUhCElvwSx0x9PeOke8mfMbnmoPMS/aZeFEq08SrBXoqpeHtM1Wwy6jN3qHWSY6wQIG8w==";
+        };
     in {
         "VftqGYTf" = _VftqGYTf;
         "RMDJvhHZ" = _RMDJvhHZ;
@@ -242,6 +247,7 @@ let
         "UvYjDtmT" = _UvYjDtmT;
         "DSH6yQSM" = _DSH6yQSM;
         "E7U2Px7V" = _E7U2Px7V;
+        "ID61xZc0" = _ID61xZc0;
         "bukkit-1.13" = _DSH6yQSM;
         "bukkit-1.13.1" = _DSH6yQSM;
         "bukkit-1.13.2" = _DSH6yQSM;
@@ -487,7 +493,7 @@ let
         "forge-1.18.1" = _SOQySmS5;
         "forge-1.18" = _YzkgdVwW;
         "forge-1.20.6" = _C95E2Jh2;
-        "forge-1.20.1" = _ecel8fH0;
+        "forge-1.20.1" = _ID61xZc0;
         "forge-1.20" = _Shrq9z1P;
         "forge-1.20.2" = _7RGkovQg;
         "forge-1.21.4" = _FFRs2kui;
@@ -882,11 +888,11 @@ let
         "pkg-1.0-RELEASE" = _szcPvZHL;
         "pkg-1.0.0" = _ZJC43nBz;
         "pkg-1.3.0" = _jmBBq3Fn;
-        "pkg-2.0-SNAPSHOT" = _FFRs2kui;
+        "pkg-2.0-SNAPSHOT" = _ID61xZc0;
         "pkg-2.0-RELEASE" = _E7U2Px7V;
         "pkg-2.0.0" = _uUQX4ldA;
         "pkg-1.4.0" = _DSH6yQSM;
-        "default" = _E7U2Px7V;
+        "default" = _ID61xZc0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tip4serv";

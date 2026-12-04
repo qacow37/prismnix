@@ -31,6 +31,16 @@ let
             "file" = "spartanweapons-neoforge-1.1.0+26.3.jar";
             "hash" = "sha512-Z11UkasZWeymGtIT9bQCl6o6ctBM64VDwcHBg33Fv6HuKgU+dOiZ/22zFMNwqwef3it6Od0Ymo9vJ5+IFY1ovA==";
         };
+        _c2xhf6LC = {
+            "id" = "c2xhf6LC";
+            "file" = "spartanweapons-fabric-1.1.1+26.3.jar";
+            "hash" = "sha512-xNA4NFMxfhDaV5iXxJFik8VXgWGZ3Y5cVZbWfR8o64db1jOOBQckcGWyaGVo6qhYqPpI+eM3Ghl3WAizQCTpIQ==";
+        };
+        _XBrJEwhv = {
+            "id" = "XBrJEwhv";
+            "file" = "spartanweapons-neoforge-1.1.1+26.3.jar";
+            "hash" = "sha512-SmLWoPr/6TWGshSkqR/jw6grP4F1uR+FqVC/Als7iwVBpnM9OPJFbvUwDXxYa5IVy3lQNAZ7lHTg4fo2z8cqvQ==";
+        };
     in {
         "4cLsB9aS" = _4cLsB9aS;
         "sU9kroDS" = _sU9kroDS;
@@ -38,16 +48,20 @@ let
         "tnT5Wdgy" = _tnT5Wdgy;
         "a7zDRjCt" = _a7zDRjCt;
         "4WurukkP" = _4WurukkP;
+        "c2xhf6LC" = _c2xhf6LC;
+        "XBrJEwhv" = _XBrJEwhv;
         "fabric-1.21.1" = _tnT5Wdgy;
-        "fabric-26.3" = _a7zDRjCt;
-        "neoforge-26.3" = _4WurukkP;
+        "fabric-26.3" = _c2xhf6LC;
+        "neoforge-26.3" = _XBrJEwhv;
         "pkg-1.0.0" = _4cLsB9aS;
         "pkg-1.0.1+1.21.1" = _sU9kroDS;
         "pkg-1.0.2+1.21.1" = _oNAHlEYN;
         "pkg-1.0.3+1.21.1" = _tnT5Wdgy;
         "pkg-1.1.0+26.3-fabric" = _a7zDRjCt;
         "pkg-1.1.0+26.3-neoforge" = _4WurukkP;
-        "default" = _4WurukkP;
+        "pkg-1.1.1+26.3-fabric" = _c2xhf6LC;
+        "pkg-1.1.1+26.3-neoforge" = _XBrJEwhv;
+        "default" = _XBrJEwhv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spartanweapons";

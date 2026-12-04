@@ -56,6 +56,11 @@ let
             "file" = "Better Bushy Leaves 5.0.zip";
             "hash" = "sha512-k9tcadydOdS+lF0YST5GTj4PQ1XxOYO1cBaJuBsgKQwr+hDagPtXH1nU+4t9UvLZrNlZs/uEhrIdUrOGysweHQ==";
         };
+        _OQo5aGXu = {
+            "id" = "OQo5aGXu";
+            "file" = "Better Bushy Leaves 5.1.zip";
+            "hash" = "sha512-hc3plpEwoO5NHbh3sNNxoGVd5XMvlxzjMESMR+azpyh5fwAv2YGDctX2ADUlrfairJo7mMmONiC+7YUlGZggKw==";
+        };
     in {
         "6ojziWBi" = _6ojziWBi;
         "NjJuBOXl" = _NjJuBOXl;
@@ -68,6 +73,7 @@ let
         "Rspr1Jy5" = _Rspr1Jy5;
         "f86NZCUA" = _f86NZCUA;
         "U8tatTbW" = _U8tatTbW;
+        "OQo5aGXu" = _OQo5aGXu;
         "minecraft-1.20.5" = _f86NZCUA;
         "minecraft-1.20.6" = _f86NZCUA;
         "minecraft-1.21" = _f86NZCUA;
@@ -89,14 +95,19 @@ let
         "minecraft-1.21.6" = _f86NZCUA;
         "minecraft-1.21.7" = _f86NZCUA;
         "minecraft-1.21.11" = _U8tatTbW;
-        "minecraft-26.1" = _U8tatTbW;
+        "minecraft-26.1" = _OQo5aGXu;
+        "minecraft-26.3" = _OQo5aGXu;
+        "minecraft-26.2" = _OQo5aGXu;
+        "minecraft-26.1.2" = _OQo5aGXu;
+        "minecraft-26.1.1" = _OQo5aGXu;
         "pkg-1.0" = _MiXutcgK;
         "pkg-2.0" = _Qfi4cLz0;
         "pkg-3.0" = _tg7pUnTX;
         "pkg-4.0" = _Rspr1Jy5;
         "pkg-4.1" = _f86NZCUA;
         "pkg-5.0" = _U8tatTbW;
-        "default" = _U8tatTbW;
+        "pkg-5.1" = _OQo5aGXu;
+        "default" = _OQo5aGXu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-busy-leaves";

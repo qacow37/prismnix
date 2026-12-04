@@ -71,6 +71,11 @@ let
             "file" = "wskinloader-1.6.2.jar";
             "hash" = "sha512-VBPXT9PqTsEuIJ5qbqv44GG8VhhdvuYQI6li98A4k0tZQiwl6hkMeLaCrVY0kH9UZrV0ZLrgTMREKu7XOSZwYQ==";
         };
+        _RONk3yrB = {
+            "id" = "RONk3yrB";
+            "file" = "wskinloader-1.7.0.jar";
+            "hash" = "sha512-GS7m5o5JDQRltnkbRPn1SoEEbNd1Z1YukrTvYc3Q89y6TYqTV8xgAiB7t7oejc0foYollxFei92vFiaP9lEExg==";
+        };
     in {
         "XjEgo9NR" = _XjEgo9NR;
         "rUtBNSj9" = _rUtBNSj9;
@@ -86,12 +91,13 @@ let
         "dIwrWXH9" = _dIwrWXH9;
         "p9x2r4mT" = _p9x2r4mT;
         "zemvouz4" = _zemvouz4;
+        "RONk3yrB" = _RONk3yrB;
         "fabric-26.1" = _Jazg8wuB;
         "fabric-26.1.1" = _Jazg8wuB;
         "fabric-1.21.11" = _rUtBNSj9;
         "fabric-26.1.2" = _Jazg8wuB;
         "fabric-26.2" = _Sri3zCc5;
-        "fabric-26.3" = _VCeoxb6P;
+        "fabric-26.3" = _RONk3yrB;
         "fabric-1.16.5" = _VvZdM2dM;
         "fabric-1.18.2" = _bU9JXLSv;
         "fabric-1.19.4" = _dIwrWXH9;
@@ -106,7 +112,8 @@ let
         "pkg-1.6.0" = _ctLBk4r7;
         "pkg-1.6.1" = _9ZuCA0SM;
         "pkg-1.6.2" = _zemvouz4;
-        "default" = _zemvouz4;
+        "pkg-1.7.0" = _RONk3yrB;
+        "default" = _RONk3yrB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wskinloader";

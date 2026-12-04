@@ -496,6 +496,11 @@ let
             "file" = "ForceCraft-26.1.2-7.0.9.jar";
             "hash" = "sha512-Vg4QXAe0r6L3E6hVn3Dz28S6FdgI+bGtrhf7Tm9GGk7hnLVrBxq3Dp+mOLFR1OQK1X03QkbaIftG4xumYKK8wA==";
         };
+        _LXus7Vzw = {
+            "id" = "LXus7Vzw";
+            "file" = "ForceCraft-26.3-9.0.1.jar";
+            "hash" = "sha512-D26Dy3IYszgHxvYieNTQuVUepAOvc8oVIfUAMA6Uey5/nPFg8V9FI4INj+4+x3rhjer+w1Uv14fgtRPfX/kDxg==";
+        };
     in {
         "lCPw4gpe" = _lCPw4gpe;
         "OgKrbWBJ" = _OgKrbWBJ;
@@ -596,6 +601,7 @@ let
         "UD82d6MF" = _UD82d6MF;
         "LAs4jQBe" = _LAs4jQBe;
         "yR2FTiX5" = _yR2FTiX5;
+        "LXus7Vzw" = _LXus7Vzw;
         "forge-1.16.5" = _7pfQIMtA;
         "forge-1.18.1" = _OgKrbWBJ;
         "forge-1.18.2" = _jmZvatVf;
@@ -609,7 +615,7 @@ let
         "neoforge-1.20.4" = _LTvXlApO;
         "neoforge-1.21.1" = _roWfi5Si;
         "neoforge-26.1.2" = _yR2FTiX5;
-        "neoforge-26.3" = _8wzBcdKf;
+        "neoforge-26.3" = _LXus7Vzw;
         "pkg-1.0.8.4" = _lCPw4gpe;
         "pkg-2.1.2" = _OgKrbWBJ;
         "pkg-2.2.0" = _behK4YhZ;
@@ -706,7 +712,8 @@ let
         "pkg-7.0.7" = _UD82d6MF;
         "pkg-7.0.8" = _LAs4jQBe;
         "pkg-7.0.9" = _yR2FTiX5;
-        "default" = _yR2FTiX5;
+        "pkg-9.0.1" = _LXus7Vzw;
+        "default" = _LXus7Vzw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forcecraft";

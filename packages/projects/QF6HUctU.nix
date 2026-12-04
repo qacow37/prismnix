@@ -71,6 +71,21 @@ let
             "file" = "melodix-3.1.1.jar";
             "hash" = "sha512-U4Os7MVmz+mrt9VDuWZK+mBCv9n/mILYUEi0sFgmVYtH81eMLNPx6+Hw9+c61GQmuqG0oanQojPpJvBijWJtwQ==";
         };
+        _Xjjpkbao = {
+            "id" = "Xjjpkbao";
+            "file" = "melodix-3.2.0.jar";
+            "hash" = "sha512-vT7B16AVEscZZUgYj1l9jArlNNpYtsekLnvoJGU8rLWNHdaDzytczhG1m2OeIlSLb6RSjunOZnwa0krbyqNRbg==";
+        };
+        _a92RWHc2 = {
+            "id" = "a92RWHc2";
+            "file" = "melodix-3.2.0.jar";
+            "hash" = "sha512-8ysrKxh0qAE9OLY9A9PFET3jUX+bUKA0VfEJGkZBGs/tD1GwXE8kpSfhy62iBQ3hQV83QNNr13faLhl4TBDr1g==";
+        };
+        _44wKthAI = {
+            "id" = "44wKthAI";
+            "file" = "melodix-3.2.0.jar";
+            "hash" = "sha512-vT7B16AVEscZZUgYj1l9jArlNNpYtsekLnvoJGU8rLWNHdaDzytczhG1m2OeIlSLb6RSjunOZnwa0krbyqNRbg==";
+        };
     in {
         "BSPzIgqC" = _BSPzIgqC;
         "3PuQTbJ4" = _3PuQTbJ4;
@@ -86,12 +101,15 @@ let
         "HxTUaxt1" = _HxTUaxt1;
         "1uZ3Hx13" = _1uZ3Hx13;
         "ztCnzzx5" = _ztCnzzx5;
+        "Xjjpkbao" = _Xjjpkbao;
+        "a92RWHc2" = _a92RWHc2;
+        "44wKthAI" = _44wKthAI;
         "fabric-26.1" = _z9LaJD5w;
         "fabric-26.1.1" = _z9LaJD5w;
         "fabric-26.1.2" = _tv03qDdN;
         "fabric-1.21.11" = _ztCnzzx5;
-        "fabric-26.2" = _1uZ3Hx13;
-        "fabric-26.3" = _HxTUaxt1;
+        "fabric-26.2" = _a92RWHc2;
+        "fabric-26.3" = _44wKthAI;
         "pkg-0.9.1" = _BSPzIgqC;
         "pkg-0.9.2" = _3PuQTbJ4;
         "pkg-1.0.0" = _lLgih7aU;
@@ -101,7 +119,8 @@ let
         "pkg-3.0.0" = _BPJOm3O0;
         "pkg-3.1.0" = _TxWkAZRj;
         "pkg-3.1.1" = _ztCnzzx5;
-        "default" = _ztCnzzx5;
+        "pkg-3.2.0" = _44wKthAI;
+        "default" = _44wKthAI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "imac2007-music-player";

@@ -836,6 +836,56 @@ let
             "file" = "chatting-3.2.7+26.3.jar";
             "hash" = "sha512-NwcyANFwt0Q5fLKDmDTaNy1cMtvURevnXoxDsvxNMaSYHuvEYlZ9NUJWFo1XV1SBHRzeKD4QpPOV4Hht6cfz7w==";
         };
+        _nna6mwUl = {
+            "id" = "nna6mwUl";
+            "file" = "chatting-3.2.8+1.8.9.jar";
+            "hash" = "sha512-NaQ0A4LYEQRA2VgX4K7u6O7b/XTb7zxKS2tDs4yhgtAkdQ4DakV2c//eu3pZ9HWPTKjFoyXUhLNZOXmx0QpZng==";
+        };
+        _nwHSnowX = {
+            "id" = "nwHSnowX";
+            "file" = "chatting-3.2.8+1.21.1.jar";
+            "hash" = "sha512-u9OoV/PBDXi4vy6BhPUAKxgtEz4NyrsxP2UC8XsMOGRwz2CvVmykKgmkhyRj+n9ddz7MV+icc7cCwtx+bVx0rw==";
+        };
+        _UzrP1wZh = {
+            "id" = "UzrP1wZh";
+            "file" = "chatting-3.2.8+1.21.4.jar";
+            "hash" = "sha512-P94MjJMcIN0w8G9mKwTEL3dlFKi5lujSY6uj0K3tGmCrJ/A7/8D82wASqV0ccU9A1xo21D9h2IocfNVvbed2yw==";
+        };
+        _3drhrpRb = {
+            "id" = "3drhrpRb";
+            "file" = "chatting-3.2.8+1.21.5.jar";
+            "hash" = "sha512-niAyaglyfD2qChStUlbvJbIckv8EQS6iLvgUsl1ocGWqYPrhc9nG74tgAKTP/b2STQtm3Y9qCyN1gx3vFKIQSg==";
+        };
+        _h0zjjZqm = {
+            "id" = "h0zjjZqm";
+            "file" = "chatting-3.2.8+1.21.8.jar";
+            "hash" = "sha512-JZS0sp5dTJUygN+v5QDR6KmO69S0yK3GvhPGkpPqfnHUK88rG4tRqLivF+nWiMCEQJuVRm2X+W09Bl9Or1bpiw==";
+        };
+        _knNfk0Wu = {
+            "id" = "knNfk0Wu";
+            "file" = "chatting-3.2.8+1.21.10.jar";
+            "hash" = "sha512-tc2N3fOUeBmiK3b8tNHuvOQhLHuTv6m8doHziDzI+zWgA3STqJxIVbtXbKlIMUURuz7vBpjfXQ0qfkQISAhaSg==";
+        };
+        _D1lQ0gDr = {
+            "id" = "D1lQ0gDr";
+            "file" = "chatting-3.2.8+1.21.11.jar";
+            "hash" = "sha512-TLMkW0use2mtWsrReEJu+WmJS9Om2oKVSy0PlJfzhvZ2PIJ70xaCWfN37Y/kCAxRIVMiGRSsBDL3dHlyZzRynw==";
+        };
+        _joa3qrJm = {
+            "id" = "joa3qrJm";
+            "file" = "chatting-3.2.8+26.1.jar";
+            "hash" = "sha512-TeezWGxGZoVvot/Plot3pHBdW638NuqDrNoM7PAxYo/cMc3zIgsMgw1thcnLDs9hTpV/BOIaIVokpaMukpeipg==";
+        };
+        _YrXvzlI2 = {
+            "id" = "YrXvzlI2";
+            "file" = "chatting-3.2.8+26.2.jar";
+            "hash" = "sha512-pdwNsUcZVY8Mtyreo9rLQt1SEb2tGmCj/MxfRSbREAHgsMslMDC1NR45vMLB7d0k/+2u9tUtqNs9D5ovuLnfEw==";
+        };
+        _xCWOdQ4Y = {
+            "id" = "xCWOdQ4Y";
+            "file" = "chatting-3.2.8+26.3.jar";
+            "hash" = "sha512-wRrQYejxNYOgnUaluJjEin2cRQWX0FpyhBl/o4FZdGFScztzmA49OS1FO7rXs1D4+/PR5oaWMWZ8k1OXQx4b3w==";
+        };
     in {
         "GQANlg7p" = _GQANlg7p;
         "ZV8EECKb" = _ZV8EECKb;
@@ -1004,19 +1054,29 @@ let
         "7SAVQYHz" = _7SAVQYHz;
         "HpqE427y" = _HpqE427y;
         "S8Gybkhm" = _S8Gybkhm;
+        "nna6mwUl" = _nna6mwUl;
+        "nwHSnowX" = _nwHSnowX;
+        "UzrP1wZh" = _UzrP1wZh;
+        "3drhrpRb" = _3drhrpRb;
+        "h0zjjZqm" = _h0zjjZqm;
+        "knNfk0Wu" = _knNfk0Wu;
+        "D1lQ0gDr" = _D1lQ0gDr;
+        "joa3qrJm" = _joa3qrJm;
+        "YrXvzlI2" = _YrXvzlI2;
+        "xCWOdQ4Y" = _xCWOdQ4Y;
         "forge-1.8.9" = _TaaTviAI;
-        "fabric-26.1" = _7SAVQYHz;
-        "fabric-26.1.1" = _7SAVQYHz;
-        "fabric-26.1.2" = _7SAVQYHz;
-        "fabric-26.2" = _HpqE427y;
-        "fabric-1.21.11" = _TInwqzbf;
-        "fabric-1.21.5" = _lC8w6JVh;
-        "fabric-1.21.1" = _IR7ik5Qd;
-        "fabric-1.21.8" = _O7Aowg4g;
-        "fabric-1.21.4" = _EWVS4IlP;
-        "fabric-1.21.10" = _xVBE5HDn;
-        "fabric-26.3" = _S8Gybkhm;
-        "ornithe-1.8.9" = _OIzhj2nD;
+        "fabric-26.1" = _joa3qrJm;
+        "fabric-26.1.1" = _joa3qrJm;
+        "fabric-26.1.2" = _joa3qrJm;
+        "fabric-26.2" = _YrXvzlI2;
+        "fabric-1.21.11" = _D1lQ0gDr;
+        "fabric-1.21.5" = _3drhrpRb;
+        "fabric-1.21.1" = _nwHSnowX;
+        "fabric-1.21.8" = _h0zjjZqm;
+        "fabric-1.21.4" = _UzrP1wZh;
+        "fabric-1.21.10" = _knNfk0Wu;
+        "fabric-26.3" = _xCWOdQ4Y;
+        "ornithe-1.8.9" = _nna6mwUl;
         "pkg-v1.4.1" = _GQANlg7p;
         "pkg-v1.4.2-beta5" = _ZV8EECKb;
         "pkg-v1.5.0" = _50K2uokr;
@@ -1045,7 +1105,8 @@ let
         "pkg-v3.2.5" = _aH0keTNv;
         "pkg-v3.2.6" = _8Jk0ArWd;
         "pkg-v3.2.7" = _S8Gybkhm;
-        "default" = _S8Gybkhm;
+        "pkg-v3.2.8" = _xCWOdQ4Y;
+        "default" = _xCWOdQ4Y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chatting";

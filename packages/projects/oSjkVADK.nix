@@ -441,6 +441,31 @@ let
             "file" = "ChatReworked-neoforge-1.21.1-1.3.5.jar";
             "hash" = "sha512-OUSKnkr4n32r7diLiaGYvXQbiLKNxi2YHs4E8FxtmvNrmJIWOHAp9+RNDKCTvGeMrc/ooidZpLIW+P4oq++/iQ==";
         };
+        _85oBeUMx = {
+            "id" = "85oBeUMx";
+            "file" = "ChatReworked-fabric-1.20.1-1.3.6.jar";
+            "hash" = "sha512-tH9HWNZmjwQ6c4PpXhPfWo0GMMwIgOloacUZDxGigXoTPKa88FnFi7M/4zJSgNEOuXfBKqP7SnGkQaqQ6qCLgQ==";
+        };
+        _rf9dVoqF = {
+            "id" = "rf9dVoqF";
+            "file" = "ChatReworked-forge-1.20.1-1.3.6.jar";
+            "hash" = "sha512-4X+LdNBb4ROghheeOh8sx1fgwjyoHd4Pr+NQzXz4rrdrNYTY+23xJYTLlAnKkuf23qsZsZFr4lyvbJQxtzexOg==";
+        };
+        _czy3smQL = {
+            "id" = "czy3smQL";
+            "file" = "ChatReworked-fabric-1.21.1-1.3.6.jar";
+            "hash" = "sha512-QYwRSUTPKm4JseYqQVu7Rve0xGyhfTFan4lub5K4l3hAFD4jtshTLEIkLkMgHGhgo8Ge47/c1tWGSJ/ESZYP/g==";
+        };
+        _WlRq3KEx = {
+            "id" = "WlRq3KEx";
+            "file" = "ChatReworked-forge-1.21.1-1.3.6.jar";
+            "hash" = "sha512-T0m8WRp2HlIbeXsvxFOAOOyb3glpEA9YlsowBcTR1sC1y+wuRWgipFfuIlG5cj+GFcldRipDk8iELy6j1BOu4w==";
+        };
+        _hN9tRc3Z = {
+            "id" = "hN9tRc3Z";
+            "file" = "ChatReworked-neoforge-1.21.1-1.3.6.jar";
+            "hash" = "sha512-7hh4sWLTa7a15eWZL4UsYsc3RFPuSWRcj1eF1tc0Q44Zvo35FwUbtRu6mT2bfJdRHE3qUWgkreIcQ5UWH90l1g==";
+        };
     in {
         "sghf1PFJ" = _sghf1PFJ;
         "PT1Fonj8" = _PT1Fonj8;
@@ -530,11 +555,16 @@ let
         "gner7UpT" = _gner7UpT;
         "pYJ2mGNH" = _pYJ2mGNH;
         "6y6Z5Pcf" = _6y6Z5Pcf;
-        "fabric-1.20.1" = _huzTI050;
-        "fabric-1.21.1" = _gner7UpT;
-        "forge-1.20.1" = _Y1Nwwqnm;
-        "forge-1.21.1" = _pYJ2mGNH;
-        "neoforge-1.21.1" = _6y6Z5Pcf;
+        "85oBeUMx" = _85oBeUMx;
+        "rf9dVoqF" = _rf9dVoqF;
+        "czy3smQL" = _czy3smQL;
+        "WlRq3KEx" = _WlRq3KEx;
+        "hN9tRc3Z" = _hN9tRc3Z;
+        "fabric-1.20.1" = _85oBeUMx;
+        "fabric-1.21.1" = _czy3smQL;
+        "forge-1.20.1" = _rf9dVoqF;
+        "forge-1.21.1" = _WlRq3KEx;
+        "neoforge-1.21.1" = _hN9tRc3Z;
         "pkg-1.0.0" = _4GHvf6il;
         "pkg-1.0.0-r2" = _vbJCPvh1;
         "pkg-1.1.0" = _HQICars8;
@@ -553,7 +583,8 @@ let
         "pkg-1.3.3" = _YQsnwL9J;
         "pkg-1.3.4" = _LJw5akIi;
         "pkg-1.3.5" = _6y6Z5Pcf;
-        "default" = _6y6Z5Pcf;
+        "pkg-1.3.6" = _hN9tRc3Z;
+        "default" = _hN9tRc3Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chat-reworked";

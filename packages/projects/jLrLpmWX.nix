@@ -506,6 +506,16 @@ let
             "file" = "crystal_tools-26.3.0.0-beta1.jar";
             "hash" = "sha512-W8rQWYuFHG0cv3EuIP1WyNM4WPhZez6szxgjX6a2uqYDYM08KS82xpvtttM3i3Go5s/hq7dz4wUYJ81BQooEtg==";
         };
+        _wPTwi7El = {
+            "id" = "wPTwi7El";
+            "file" = "crystal_tools-26.3.0.0-beta2.jar";
+            "hash" = "sha512-mTemufwdrWBVyM8RF24+XfRw7FJcV1EQ+DgOpMLngNkqRtzhRoIupbd11wwsmO6QG+KelFm95CpepTcbp42dJA==";
+        };
+        _vh0g9Syb = {
+            "id" = "vh0g9Syb";
+            "file" = "crystal_tools-26.3.0.0.jar";
+            "hash" = "sha512-7fHRq2iCcdeprfx5xsHOzq7zJGnIJzU7ht+a+DjuOulGxUEXr3eH9eUqlnyJtp5VWUrCxvV0UpuEwybkEuISxg==";
+        };
     in {
         "GlwyaThi" = _GlwyaThi;
         "ASv9gg34" = _ASv9gg34;
@@ -608,6 +618,8 @@ let
         "7KgCIllb" = _7KgCIllb;
         "t5s5ltIt" = _t5s5ltIt;
         "ZyrKBrRx" = _ZyrKBrRx;
+        "wPTwi7El" = _wPTwi7El;
+        "vh0g9Syb" = _vh0g9Syb;
         "forge-1.19.2" = _IVJgC0uJ;
         "forge-1.20.1" = _nGXMjrON;
         "forge-1.20" = _40Ir0NjF;
@@ -630,7 +642,7 @@ let
         "neoforge-26.1.1" = _Qw10JG1h;
         "neoforge-26.1.2" = _Qw10JG1h;
         "neoforge-26.2" = _7KgCIllb;
-        "neoforge-26.3" = _ZyrKBrRx;
+        "neoforge-26.3" = _vh0g9Syb;
         "pkg-1.4.1" = _GlwyaThi;
         "pkg-1.4.2-beta" = _ASv9gg34;
         "pkg-1.4.2" = _eGIyyIY4;
@@ -732,7 +744,9 @@ let
         "pkg-26.2.0.3" = _7KgCIllb;
         "pkg-26.3.0.0-alpha1" = _t5s5ltIt;
         "pkg-26.3.0.0-beta1" = _ZyrKBrRx;
-        "default" = _ZyrKBrRx;
+        "pkg-26.3.0.0-beta2" = _wPTwi7El;
+        "pkg-26.3.0.0" = _vh0g9Syb;
+        "default" = _vh0g9Syb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crystal-tools";

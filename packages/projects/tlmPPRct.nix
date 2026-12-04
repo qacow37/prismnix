@@ -31,6 +31,11 @@ let
             "file" = "createfirefightingadd-0.2.9-beta.jar";
             "hash" = "sha512-IcsVsOCo6qPPy28bIOyhJxoGqFRflvqJIhWtEUa44kWBX9kXFLEuAR/pei5e9JJFRWTaPY2bB+idCtLIm/V8Aw==";
         };
+        _2Fbea4yn = {
+            "id" = "2Fbea4yn";
+            "file" = "createfirefightingadd-0.3.0-release.jar";
+            "hash" = "sha512-c6cuC8KADOSIDJYBmi1/vMlbSPDIu3mBXt3WuBXAkUhwM79IeD6tCPmPmL5Ub+6Z6x5+CT1ZJLzX4FW9IkAt9w==";
+        };
     in {
         "S0HrjOdG" = _S0HrjOdG;
         "s0eGgxnc" = _s0eGgxnc;
@@ -38,14 +43,16 @@ let
         "nRSRtbX2" = _nRSRtbX2;
         "VUWldTDN" = _VUWldTDN;
         "tow8U2e7" = _tow8U2e7;
-        "neoforge-1.21.1" = _tow8U2e7;
+        "2Fbea4yn" = _2Fbea4yn;
+        "neoforge-1.21.1" = _2Fbea4yn;
         "pkg-0.1.9-beta" = _S0HrjOdG;
         "pkg-0.2.1-beta" = _s0eGgxnc;
         "pkg-0.2.3-beta" = _YFgJxrNf;
         "pkg-0.2.5-beta-fix2" = _nRSRtbX2;
         "pkg-0.2.7-beta" = _VUWldTDN;
         "pkg-0.2.9-beta" = _tow8U2e7;
-        "default" = _tow8U2e7;
+        "pkg-0.3.0-release" = _2Fbea4yn;
+        "default" = _2Fbea4yn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-firefighting-additions";

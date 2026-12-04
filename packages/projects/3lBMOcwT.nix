@@ -101,6 +101,16 @@ let
             "file" = "Barnyardbuddies_1.20.1Forge_V0.7.jar";
             "hash" = "sha512-vUlxzOidCUOV/O+dnAJ3VxhKSzRF9s6oEH96awddhxXN11ZVO6HFgdkUS83reOjIDpkc++sXjNl8iKsKu/C4xg==";
         };
+        _ZF6BVoZ5 = {
+            "id" = "ZF6BVoZ5";
+            "file" = "BarnyardBuddies_1.20.1_V0.7.1.jar";
+            "hash" = "sha512-/6fpEvJhg5w0pphUCcyPcyDCSxkmcvPmAPgUnWNAPlunj/aW4SF8SZfvv+l8cDzt5YmmeLO8lKTB2g6zKsni/g==";
+        };
+        _QMA7QDRN = {
+            "id" = "QMA7QDRN";
+            "file" = "BarnyardBuddies_1.21.1_V0.7.1.jar";
+            "hash" = "sha512-57kwZOQ59qfSPIJSXCY0xnwKLNfRLOFMWrA7xYp25tuIR0zu4hse/fg+tyz4maI/ZIlzQixK33sgjje+s5aoVA==";
+        };
     in {
         "CGxejfpR" = _CGxejfpR;
         "RzkFWHdw" = _RzkFWHdw;
@@ -122,8 +132,10 @@ let
         "bZM7o2nn" = _bZM7o2nn;
         "H920O6Si" = _H920O6Si;
         "xBxmdnMa" = _xBxmdnMa;
-        "forge-1.20.1" = _xBxmdnMa;
-        "neoforge-1.21.1" = _H920O6Si;
+        "ZF6BVoZ5" = _ZF6BVoZ5;
+        "QMA7QDRN" = _QMA7QDRN;
+        "forge-1.20.1" = _ZF6BVoZ5;
+        "neoforge-1.21.1" = _QMA7QDRN;
         "pkg-0.3.3" = _RzkFWHdw;
         "pkg-0.4" = _vyxrvJTc;
         "pkg-0.4.1" = _2MkXq0vg;
@@ -135,7 +147,8 @@ let
         "pkg-0.6.4" = _xTGD3hEZ;
         "pkg-0.6..4" = _bZM7o2nn;
         "pkg-0.7" = _xBxmdnMa;
-        "default" = _xBxmdnMa;
+        "pkg-0.7.1" = _QMA7QDRN;
+        "default" = _QMA7QDRN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "barnyard-buddies";

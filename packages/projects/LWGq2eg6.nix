@@ -56,6 +56,11 @@ let
             "file" = "Icon Xaero's 1.22.zip";
             "hash" = "sha512-mLFTQ5KN+49Cty7qyzULOIwXgdD2aKdOedw2Xo94BRXAcyISYfwQUdv4yhUW1/K8wR5F9K4yM2mioeP+TnHKPQ==";
         };
+        _y70XcN85 = {
+            "id" = "y70XcN85";
+            "file" = "Icon Xaero's 1.23.zip";
+            "hash" = "sha512-CL32CzOi0+V0LfqIdQ/bsPOrdfVGr2BWgpat0n3SjR3xmH/XoiBJAX2b5B8MCLzPF4fLQKxSB8Fhn0tCbuSY9g==";
+        };
     in {
         "sc6w86wr" = _sc6w86wr;
         "9knIQ7Z4" = _9knIQ7Z4;
@@ -68,6 +73,7 @@ let
         "FM1psiwn" = _FM1psiwn;
         "gOX3ZiSy" = _gOX3ZiSy;
         "OC90EEmJ" = _OC90EEmJ;
+        "y70XcN85" = _y70XcN85;
         "minecraft-1.16.5" = _OC90EEmJ;
         "minecraft-1.17" = _OC90EEmJ;
         "minecraft-1.17.1" = _OC90EEmJ;
@@ -76,23 +82,23 @@ let
         "minecraft-1.18.2" = _OC90EEmJ;
         "minecraft-1.19" = _OC90EEmJ;
         "minecraft-1.19.1" = _OC90EEmJ;
-        "minecraft-1.19.2" = _OC90EEmJ;
-        "minecraft-1.19.3" = _OC90EEmJ;
-        "minecraft-1.19.4" = _OC90EEmJ;
-        "minecraft-1.20" = _OC90EEmJ;
-        "minecraft-1.20.1" = _OC90EEmJ;
-        "minecraft-1.20.2" = _OC90EEmJ;
-        "minecraft-1.20.3" = _OC90EEmJ;
-        "minecraft-1.20.4" = _OC90EEmJ;
-        "minecraft-1.20.5" = _OC90EEmJ;
-        "minecraft-1.20.6" = _OC90EEmJ;
-        "minecraft-1.21" = _OC90EEmJ;
-        "minecraft-1.21.1" = _OC90EEmJ;
-        "minecraft-1.21.2" = _OC90EEmJ;
-        "minecraft-1.21.3" = _OC90EEmJ;
-        "minecraft-1.21.4" = _OC90EEmJ;
-        "minecraft-1.21.5" = _OC90EEmJ;
-        "minecraft-1.21.6" = _OC90EEmJ;
+        "minecraft-1.19.2" = _y70XcN85;
+        "minecraft-1.19.3" = _y70XcN85;
+        "minecraft-1.19.4" = _y70XcN85;
+        "minecraft-1.20" = _y70XcN85;
+        "minecraft-1.20.1" = _y70XcN85;
+        "minecraft-1.20.2" = _y70XcN85;
+        "minecraft-1.20.3" = _y70XcN85;
+        "minecraft-1.20.4" = _y70XcN85;
+        "minecraft-1.20.5" = _y70XcN85;
+        "minecraft-1.20.6" = _y70XcN85;
+        "minecraft-1.21" = _y70XcN85;
+        "minecraft-1.21.1" = _y70XcN85;
+        "minecraft-1.21.2" = _y70XcN85;
+        "minecraft-1.21.3" = _y70XcN85;
+        "minecraft-1.21.4" = _y70XcN85;
+        "minecraft-1.21.5" = _y70XcN85;
+        "minecraft-1.21.6" = _y70XcN85;
         "minecraft-1.6.1" = _OC90EEmJ;
         "minecraft-1.6.2" = _OC90EEmJ;
         "minecraft-1.6.4" = _OC90EEmJ;
@@ -195,11 +201,11 @@ let
         "minecraft-24w44a" = _OC90EEmJ;
         "minecraft-24w45a" = _OC90EEmJ;
         "minecraft-24w46a" = _OC90EEmJ;
-        "minecraft-1.21.7" = _OC90EEmJ;
-        "minecraft-1.21.8" = _OC90EEmJ;
-        "minecraft-1.21.9" = _OC90EEmJ;
-        "minecraft-1.21.10" = _OC90EEmJ;
-        "minecraft-1.21.11" = _OC90EEmJ;
+        "minecraft-1.21.7" = _y70XcN85;
+        "minecraft-1.21.8" = _y70XcN85;
+        "minecraft-1.21.9" = _y70XcN85;
+        "minecraft-1.21.10" = _y70XcN85;
+        "minecraft-1.21.11" = _y70XcN85;
         "pkg-1.12" = _sc6w86wr;
         "pkg-1.13" = _9knIQ7Z4;
         "pkg-1.14" = _NfqRe01R;
@@ -211,7 +217,8 @@ let
         "pkg-1.2b" = _FM1psiwn;
         "pkg-1.21" = _gOX3ZiSy;
         "pkg-1.22" = _OC90EEmJ;
-        "default" = _OC90EEmJ;
+        "pkg-1.23" = _y70XcN85;
+        "default" = _y70XcN85;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "icon-xaeros";

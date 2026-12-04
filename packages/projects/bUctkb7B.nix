@@ -311,6 +311,26 @@ let
             "file" = "mmcr-neoforge-mc1.21.1-0.2.1.jar";
             "hash" = "sha512-Si3jV0AGGdJ03Zrlebd/eAvlijk5GHslqX8H730qXqI5ViIZYgcecoGZa+MC+J6bY5WCGBlpp0km3eOVxkT9aw==";
         };
+        _dnis8BVu = {
+            "id" = "dnis8BVu";
+            "file" = "mmcr-neoforge-mc26.1.2-0.2.2.jar";
+            "hash" = "sha512-wbTDmA8y/2rKJRAJkLzCffa9BnA94VMCU6BqJIYSdPwEIhyleyQs20aLa58aPkGGJbOUvxAWfsdjDMEv/7kSfA==";
+        };
+        _dK06vaE6 = {
+            "id" = "dK06vaE6";
+            "file" = "mmcr-neoforge-mc1.21.1-0.2.2.jar";
+            "hash" = "sha512-RzEnuVYyezJdxRvVzkG/mHKriXlVnApk8MlIrESXaUFxyGGp/q3paFw0LB3xA1wqLqjXnqwjvcq1MArGUmNWxg==";
+        };
+        _SVgeWmVM = {
+            "id" = "SVgeWmVM";
+            "file" = "mmcr-neoforge-mc26.1.2-0.2.3.jar";
+            "hash" = "sha512-g/fPFS6bZ6baQeDpmjjZfzkUR8ZSKr6/tOVfnyJxRMDfdwAtZFbiJlUma1peIvewgIUZVswWTT/P2dh/7sE32A==";
+        };
+        _qxkCvW2d = {
+            "id" = "qxkCvW2d";
+            "file" = "mmcr-neoforge-mc1.21.1-0.2.3.jar";
+            "hash" = "sha512-GjMKYGhsCBoLSefcpx3Gd4BGzXUbCwNAHbzLhvGrKxm7QFQE7mmZyA5PFa3W/OAIMv8v0+tzxJd4zi0qySh4/A==";
+        };
     in {
         "amIF6orc" = _amIF6orc;
         "OreDduA4" = _OreDduA4;
@@ -374,8 +394,12 @@ let
         "iH6koeER" = _iH6koeER;
         "DvnFKJBS" = _DvnFKJBS;
         "SBA0cyQT" = _SBA0cyQT;
-        "neoforge-26.1.2" = _DvnFKJBS;
-        "neoforge-1.21.1" = _SBA0cyQT;
+        "dnis8BVu" = _dnis8BVu;
+        "dK06vaE6" = _dK06vaE6;
+        "SVgeWmVM" = _SVgeWmVM;
+        "qxkCvW2d" = _qxkCvW2d;
+        "neoforge-26.1.2" = _SVgeWmVM;
+        "neoforge-1.21.1" = _qxkCvW2d;
         "pkg-0.0.0+dev-a75aded" = _amIF6orc;
         "pkg-0.0.0+dev-029b30c4" = _OreDduA4;
         "pkg-0.0.0+dev-e252e388" = _8OyQd9LL;
@@ -438,7 +462,11 @@ let
         "pkg-1.21.1-0.2.0+dev-66e78db90" = _iH6koeER;
         "pkg-26.1.2-0.2.1" = _DvnFKJBS;
         "pkg-1.21.1-0.2.1" = _SBA0cyQT;
-        "default" = _SBA0cyQT;
+        "pkg-26.1.2-0.2.2" = _dnis8BVu;
+        "pkg-1.21.1-0.2.2" = _dK06vaE6;
+        "pkg-26.1.2-0.2.3" = _SVgeWmVM;
+        "pkg-1.21.1-0.2.3" = _qxkCvW2d;
+        "default" = _qxkCvW2d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modular-machinery-community-refoxed";

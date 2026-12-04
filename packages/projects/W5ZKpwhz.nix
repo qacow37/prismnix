@@ -141,6 +141,16 @@ let
             "file" = "FoxNap-0.3.1-0-26.1-all.jar";
             "hash" = "sha512-YJCddCXX4O3ivXml75doT0ElScPuf5mwVujh+tCcH3CobQg9H1O/KQXrccmNuIsPfBQk7XGWO4jpwJ+tZsk5kA==";
         };
+        _y0dquhsq = {
+            "id" = "y0dquhsq";
+            "file" = "FoxNap-0.3.2-2-f44d6af1-26.1-all.jar";
+            "hash" = "sha512-yvbpLl53bb1GfHddkbifm4Wp8oi5ig1kNo5nzFxXEGw+93Wr2u2MvSHWZI0h1ZRQneRMrXID8j44rQi3fusm7Q==";
+        };
+        _pIOLhQb3 = {
+            "id" = "pIOLhQb3";
+            "file" = "FoxNap-0.3.2-0-26.4-all.jar";
+            "hash" = "sha512-2riQT8pMK8/c5FRIWY46buD5c/4nEjpyJPINH8jXMggDtfRZW+/UxtEUYrUVSlWIAKj4PZfvU8AaWn8cS0YRtA==";
+        };
     in {
         "Otmt9F7J" = _Otmt9F7J;
         "Pvx0b4RT" = _Pvx0b4RT;
@@ -170,6 +180,8 @@ let
         "HtjpZOjV" = _HtjpZOjV;
         "6ZJXzJoA" = _6ZJXzJoA;
         "uyYKhuHh" = _uyYKhuHh;
+        "y0dquhsq" = _y0dquhsq;
+        "pIOLhQb3" = _pIOLhQb3;
         "fabric-1.19" = _h0dEun25;
         "fabric-1.19.1" = _lJtMo7ez;
         "fabric-1.19.2" = _lJtMo7ez;
@@ -196,10 +208,13 @@ let
         "fabric-1.21.9" = _5QQyZPhN;
         "fabric-1.21.10" = _5QQyZPhN;
         "fabric-1.21.11" = _HtjpZOjV;
-        "fabric-26.1" = _uyYKhuHh;
-        "fabric-26.1.1" = _uyYKhuHh;
-        "fabric-26.1.2" = _uyYKhuHh;
-        "fabric-26.2" = _uyYKhuHh;
+        "fabric-26.1" = _y0dquhsq;
+        "fabric-26.1.1" = _y0dquhsq;
+        "fabric-26.1.2" = _y0dquhsq;
+        "fabric-26.2" = _y0dquhsq;
+        "fabric-26.3" = _y0dquhsq;
+        "fabric-26.4-rc-1" = _pIOLhQb3;
+        "fabric-26.4-pre-3" = _pIOLhQb3;
         "quilt-1.19" = _h0dEun25;
         "quilt-1.19.1" = _lJtMo7ez;
         "quilt-1.19.2" = _lJtMo7ez;
@@ -254,7 +269,9 @@ let
         "pkg-0.2.3-1.21.11" = _HtjpZOjV;
         "pkg-0.3.0-0-26.1" = _6ZJXzJoA;
         "pkg-0.3.1-0-26.1" = _uyYKhuHh;
-        "default" = _uyYKhuHh;
+        "pkg-0.3.2-2-f44d6af1-26.1" = _y0dquhsq;
+        "pkg-0.3.2-0-26.4" = _pIOLhQb3;
+        "default" = _pIOLhQb3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "foxnap";

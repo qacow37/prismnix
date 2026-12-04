@@ -151,6 +151,11 @@ let
             "file" = "createmetalwork-neoforge-1.21.1-3.1.0.jar";
             "hash" = "sha512-3x15bPSba8nhQ4doxyxX+QQouValYEZ6D8PPGQcBH3DKrkFSFkU3Qklk5zCT/iAdh8/JIIs8/JXPTKkm9zQLLA==";
         };
+        _d5XvnvRF = {
+            "id" = "d5XvnvRF";
+            "file" = "createmetalwork-neoforge-1.21.1-3.2.0.jar";
+            "hash" = "sha512-bAkDEgUlV3lyHYy0Ei78Yj0F7jvOuNq6soadAM2plqZJ8TUxf5rR628HcmXyUYr1dT38p2Ar+A1sB7xkhsisvA==";
+        };
     in {
         "Q39Xuu8g" = _Q39Xuu8g;
         "u1ifO7vF" = _u1ifO7vF;
@@ -182,11 +187,12 @@ let
         "cQiPf5no" = _cQiPf5no;
         "jImnSYtO" = _jImnSYtO;
         "pOXSlxMI" = _pOXSlxMI;
+        "d5XvnvRF" = _d5XvnvRF;
         "fabric-1.20.1" = _fo004jZj;
         "forge-1.19.2" = _oHgAdWId;
         "forge-1.20.1" = _15Nm7Iuz;
         "neoforge-1.20.1" = _15Nm7Iuz;
-        "neoforge-1.21.1" = _pOXSlxMI;
+        "neoforge-1.21.1" = _d5XvnvRF;
         "pkg-1.0.0" = _Q39Xuu8g;
         "pkg-1.0.1" = _u1ifO7vF;
         "pkg-1.0.2" = _k51NOCqD;
@@ -203,7 +209,8 @@ let
         "pkg-2.0.0" = _cQiPf5no;
         "pkg-3.0.0" = _jImnSYtO;
         "pkg-3.1.0" = _pOXSlxMI;
-        "default" = _pOXSlxMI;
+        "pkg-3.2.0" = _d5XvnvRF;
+        "default" = _d5XvnvRF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-metalwork";

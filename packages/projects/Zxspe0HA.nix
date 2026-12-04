@@ -131,6 +131,16 @@ let
             "file" = "progressivebosses-5.0.1.0-alpha.jar";
             "hash" = "sha512-VvfPO1w1+Np0ztjL/kvluR+IqXkNeRJBKufVIvejIePXipjya/jNIEv8vSQOdHX+hCsQq03DJTRUppFLji9EZQ==";
         };
+        _RAAbMY6Z = {
+            "id" = "RAAbMY6Z";
+            "file" = "progressivebosses-6.0.0.0-alpha.jar";
+            "hash" = "sha512-iRNpSlmsOagP9OS1UphnO1y263khI4J6xmrmipuhxXBaIJayPUHYm713rC+EvVA4bNK6seFjvtp52AjkEqKvrA==";
+        };
+        _kkb2WMdc = {
+            "id" = "kkb2WMdc";
+            "file" = "progressivebosses-5.0.1.1-alpha.jar";
+            "hash" = "sha512-GncpWmTpj/VeS8PR85QEHee/cJ237EUHd61uBGv5pp+AODx8YXfgXubksli29W8lT9dek8+kN12itjoydtb8gA==";
+        };
     in {
         "XRJkbAKh" = _XRJkbAKh;
         "LORKjZKw" = _LORKjZKw;
@@ -158,13 +168,16 @@ let
         "o8ufxeW1" = _o8ufxeW1;
         "nd6Zv3a9" = _nd6Zv3a9;
         "1uJpW9qJ" = _1uJpW9qJ;
+        "RAAbMY6Z" = _RAAbMY6Z;
+        "kkb2WMdc" = _kkb2WMdc;
         "forge-1.18.2" = _OEbonNxC;
         "forge-1.19.2" = _LORKjZKw;
         "forge-1.19.4" = _xInaMZRR;
         "forge-1.20.1" = _swYJ1CxT;
         "forge-1.20" = _WULIzBrf;
         "neoforge-1.20.1" = _krcOmp2Z;
-        "neoforge-1.21.1" = _1uJpW9qJ;
+        "neoforge-1.21.1" = _kkb2WMdc;
+        "neoforge-26.1.2" = _RAAbMY6Z;
         "pkg-3.6.6" = _XRJkbAKh;
         "pkg-3.7.5" = _LORKjZKw;
         "pkg-3.8.3" = _UUy29z3Q;
@@ -189,7 +202,9 @@ let
         "pkg-5.0.0.3-alpha" = _o8ufxeW1;
         "pkg-5.0.0.4-alpha" = _nd6Zv3a9;
         "pkg-5.0.1.0-alpha" = _1uJpW9qJ;
-        "default" = _1uJpW9qJ;
+        "pkg-6.0.0.0-alpha" = _RAAbMY6Z;
+        "pkg-5.0.1.1-alpha" = _kkb2WMdc;
+        "default" = _kkb2WMdc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "progressive-bosses";

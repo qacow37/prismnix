@@ -156,6 +156,21 @@ let
             "file" = "pipe-guns-V1.2.9-data.jar";
             "hash" = "sha512-uJGDa1Y96MBOqfLzxa2tRxPs0YqrbfbNqPlgvbe2K8N0ATekqIy0ZpG/ijPXFqZ+ad3VNCtD5Uj5c9gE2Svfjw==";
         };
+        _1Qi9FxwA = {
+            "id" = "1Qi9FxwA";
+            "file" = "Pipe Guns - Resources V1.2.10.zip";
+            "hash" = "sha512-LUGCwQZzWXaUbs8t1bgzKN87KOXOG8BC3oonE6P1sNf5WGxGcj0uIa9/fkfgQfbPVU2FLF2W3aWl+Sky3POgYw==";
+        };
+        _Xo5TMgVb = {
+            "id" = "Xo5TMgVb";
+            "file" = "Pipe Guns - Data V1.2.10.zip";
+            "hash" = "sha512-N41tqf3+FxQ575twkZvqx6aqyg64r4caIac8pdvmqsaSvox7cCnuII+YhXIX6nnMXnDNpEkan4XjJIZgaq+jfg==";
+        };
+        _FiCrdSMi = {
+            "id" = "FiCrdSMi";
+            "file" = "pipe-guns-V1.2.10-data.jar";
+            "hash" = "sha512-FjhtHflyufzfZb+4fAh/bJwNV8kT3NezmVzcE8NC1kFGtDVMTIa27JnKWab1JaHYxg9jKnA/SrPGVGRDwNp6Ig==";
+        };
     in {
         "ObG9tEjT" = _ObG9tEjT;
         "VujKUTcF" = _VujKUTcF;
@@ -188,6 +203,9 @@ let
         "dWnRjHG5" = _dWnRjHG5;
         "FAfN2yet" = _FAfN2yet;
         "AdGHt7LG" = _AdGHt7LG;
+        "1Qi9FxwA" = _1Qi9FxwA;
+        "Xo5TMgVb" = _Xo5TMgVb;
+        "FiCrdSMi" = _FiCrdSMi;
         "datapack-1.20.4" = _ObG9tEjT;
         "datapack-1.20.6" = _VujKUTcF;
         "datapack-1.21" = _YweGW2zw;
@@ -203,6 +221,7 @@ let
         "datapack-26.1" = _AGnBANeN;
         "datapack-26.1.1" = _AGnBANeN;
         "datapack-26.2" = _FAfN2yet;
+        "datapack-26.3" = _Xo5TMgVb;
         "fabric-1.21" = _m7NCvaFR;
         "fabric-1.21.1" = _m7NCvaFR;
         "fabric-1.21.4" = _6uyzm3i2;
@@ -216,6 +235,7 @@ let
         "fabric-26.1" = _TZiVnz9F;
         "fabric-26.1.1" = _TZiVnz9F;
         "fabric-26.2" = _AdGHt7LG;
+        "fabric-26.3" = _FiCrdSMi;
         "forge-1.21" = _m7NCvaFR;
         "forge-1.21.1" = _m7NCvaFR;
         "forge-1.21.4" = _6uyzm3i2;
@@ -229,6 +249,7 @@ let
         "forge-26.1" = _TZiVnz9F;
         "forge-26.1.1" = _TZiVnz9F;
         "forge-26.2" = _AdGHt7LG;
+        "forge-26.3" = _FiCrdSMi;
         "neoforge-1.21" = _m7NCvaFR;
         "neoforge-1.21.1" = _m7NCvaFR;
         "neoforge-1.21.4" = _6uyzm3i2;
@@ -242,6 +263,7 @@ let
         "neoforge-26.1" = _TZiVnz9F;
         "neoforge-26.1.1" = _TZiVnz9F;
         "neoforge-26.2" = _AdGHt7LG;
+        "neoforge-26.3" = _FiCrdSMi;
         "quilt-1.21" = _m7NCvaFR;
         "quilt-1.21.1" = _m7NCvaFR;
         "quilt-1.21.4" = _6uyzm3i2;
@@ -255,6 +277,7 @@ let
         "quilt-26.1" = _TZiVnz9F;
         "quilt-26.1.1" = _TZiVnz9F;
         "quilt-26.2" = _AdGHt7LG;
+        "quilt-26.3" = _FiCrdSMi;
         "minecraft-1.21.4" = _3EsZBDz2;
         "minecraft-1.21.5" = _8QCVt5mX;
         "minecraft-1.21.6" = _cPQyp8LH;
@@ -266,6 +289,7 @@ let
         "minecraft-26.1" = _VlguXzzg;
         "minecraft-26.1.1" = _VlguXzzg;
         "minecraft-26.2" = _dWnRjHG5;
+        "minecraft-26.3" = _1Qi9FxwA;
         "pkg-V1.0" = _ObG9tEjT;
         "pkg-V1.1" = _VujKUTcF;
         "pkg-V1.1.1" = _PFILcRjy;
@@ -297,7 +321,10 @@ let
         "pkg-V1.2.9-resource" = _dWnRjHG5;
         "pkg-V1.2.9-data" = _FAfN2yet;
         "pkg-V1.2.9-mod" = _AdGHt7LG;
-        "default" = _AdGHt7LG;
+        "pkg-V1.2.10-resource" = _1Qi9FxwA;
+        "pkg-V1.2.10-data" = _Xo5TMgVb;
+        "pkg-V1.2.10-mod" = _FiCrdSMi;
+        "default" = _FiCrdSMi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pipe-guns";

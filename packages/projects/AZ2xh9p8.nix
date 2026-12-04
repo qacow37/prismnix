@@ -16,15 +16,22 @@ let
             "file" = "cobblepokestop-fabric-1.21.1-2.0.1.jar";
             "hash" = "sha512-HMVSo4mH5ycdT51dn7R8TNMoKNHQ7rfZHAZ+io4vKp1YwRUjjv9+to95wKH+sOEOXYFqB/v6m0lh0zDIdb6Q2w==";
         };
+        _SvnWhJo7 = {
+            "id" = "SvnWhJo7";
+            "file" = "cobblepokestop-3.0.0.jar";
+            "hash" = "sha512-8V3z8c2B8xGZMVkknQktGry2nfdNGwjufjWoqxLKR3NNjTMxXrsJjumFA9U22AXkmE/Nd70LQX6440T5iRPTmA==";
+        };
     in {
         "aENG18zR" = _aENG18zR;
         "vxdsMagg" = _vxdsMagg;
         "uOHjQQGD" = _uOHjQQGD;
-        "fabric-1.21.1" = _uOHjQQGD;
+        "SvnWhJo7" = _SvnWhJo7;
+        "fabric-1.21.1" = _SvnWhJo7;
         "pkg-1.0.0" = _aENG18zR;
         "pkg-2.0.0" = _vxdsMagg;
         "pkg-2.0.1" = _uOHjQQGD;
-        "default" = _uOHjQQGD;
+        "pkg-3.0.0" = _SvnWhJo7;
+        "default" = _SvnWhJo7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-pokestop";

@@ -46,6 +46,16 @@ let
             "file" = "liteminer-extra-shapes-1.0.0.jar";
             "hash" = "sha512-Cp5Fi3BWolLHrPctp7CZw6hMBQShc4IL6XGosvVZ04RU7IP9o5/q41lmA1QYmepQN0cFFzKe86Kyx0LyLQFL3w==";
         };
+        _8IUg6RaA = {
+            "id" = "8IUg6RaA";
+            "file" = "liteminer-extra-shapes-1.3.1+26.3.jar";
+            "hash" = "sha512-zeWyVSWcIAxyQZ85Q85BemHxt+ZhA9tZVSTXiiCGAao8aQfH5m56+ZsCIW7Z3+0AfT8nxyWTAEl3pvHrhiPTSw==";
+        };
+        _WRBXvB75 = {
+            "id" = "WRBXvB75";
+            "file" = "liteminer-extra-shapes-1.3.1+1.20.1.jar";
+            "hash" = "sha512-ST7gJgDRR5xPdVAZ+myBOMtKNDFoiHA71GTRYkfZyy83n2eZb22xywjvhdepIvCr2KpQdXlTVoNbUExPelzk6w==";
+        };
     in {
         "AIKTzRHT" = _AIKTzRHT;
         "5ehIBrVn" = _5ehIBrVn;
@@ -56,12 +66,15 @@ let
         "I7N4OI86" = _I7N4OI86;
         "excdgMgu" = _excdgMgu;
         "GNAmoaDg" = _GNAmoaDg;
+        "8IUg6RaA" = _8IUg6RaA;
+        "WRBXvB75" = _WRBXvB75;
         "fabric-1.21.11" = _I7N4OI86;
         "fabric-26.1" = _6JpKqRtI;
         "fabric-26.1.2" = _J4q5gcLH;
         "fabric-26.2" = _excdgMgu;
+        "fabric-26.3" = _8IUg6RaA;
         "neoforge-26.1.2" = _qNJSxQWM;
-        "forge-1.20.1" = _GNAmoaDg;
+        "forge-1.20.1" = _WRBXvB75;
         "pkg-1.0.0+1.21.11" = _AIKTzRHT;
         "pkg-1.1.0+1.21.11" = _5ehIBrVn;
         "pkg-1.2.0+26.1" = _6JpKqRtI;
@@ -70,7 +83,9 @@ let
         "pkg-1.2.1+1.21.11" = _I7N4OI86;
         "pkg-1.3.0+26.2" = _excdgMgu;
         "pkg-1.0.0+1.20.1" = _GNAmoaDg;
-        "default" = _GNAmoaDg;
+        "pkg-1.3.1+26.3" = _8IUg6RaA;
+        "pkg-1.3.1+1.20.1" = _WRBXvB75;
+        "default" = _WRBXvB75;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "liteminer-extra-shapes";

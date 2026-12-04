@@ -226,6 +226,16 @@ let
             "file" = "SimpleEco-Fabric-3.2-Enhanced+26.3.jar";
             "hash" = "sha512-dwsnetEbszM+AyFju/La4OK6+aNh3JuvmyzM8iA+4LY06XC9+tKQhF8EVhjzaQ2qwMF6l6uPUb9TBfliG35CAA==";
         };
+        _H8z0Q3vX = {
+            "id" = "H8z0Q3vX";
+            "file" = "SimpleEco-Paper-3.2-Enhanced+26.2.jar";
+            "hash" = "sha512-adu/ULXP81grjCfPicNplSoFPGqeblnDB4t3uxWfxoUD/MWYNQq1+ga8TH9fT48xgcc6Jt6SBRyCXPD+Vh5U6A==";
+        };
+        _Eq4fhmm6 = {
+            "id" = "Eq4fhmm6";
+            "file" = "SimpleEco-Paper-3.2-Enhanced+26.3.jar";
+            "hash" = "sha512-VpD1rpHvzFHcf0m5HZpUNHvisCY/F002rhzh0bXWOX9CsXZ7Cl+WtOdyOETngd93rdXAFgLTAftJbvSRWoetzQ==";
+        };
     in {
         "Pakky68P" = _Pakky68P;
         "FoMDgoKr" = _FoMDgoKr;
@@ -272,6 +282,8 @@ let
         "zIPgc0Do" = _zIPgc0Do;
         "Vdnq1Pzx" = _Vdnq1Pzx;
         "JRlgG1n0" = _JRlgG1n0;
+        "H8z0Q3vX" = _H8z0Q3vX;
+        "Eq4fhmm6" = _Eq4fhmm6;
         "fabric-1.21.11" = _owyL6iZU;
         "fabric-26.2" = _Vdnq1Pzx;
         "fabric-26.1.2" = _iyqCJ9Vv;
@@ -290,8 +302,8 @@ let
         "paper-1.21.9" = _CydJsSal;
         "paper-1.21.10" = _CydJsSal;
         "paper-1.21.11" = _CydJsSal;
-        "paper-26.2" = _aTZBvmHy;
-        "paper-26.3" = _zIPgc0Do;
+        "paper-26.2" = _H8z0Q3vX;
+        "paper-26.3" = _Eq4fhmm6;
         "spigot-1.21" = _2Hsv4nHC;
         "spigot-1.21.1" = _2Hsv4nHC;
         "spigot-1.21.2" = _2Hsv4nHC;
@@ -323,8 +335,8 @@ let
         "bukkit-1.21.11" = _CydJsSal;
         "bukkit-26.2" = _aTZBvmHy;
         "bukkit-26.3" = _zIPgc0Do;
-        "purpur-26.2" = _aTZBvmHy;
-        "purpur-26.3" = _zIPgc0Do;
+        "purpur-26.2" = _H8z0Q3vX;
+        "purpur-26.3" = _Eq4fhmm6;
         "pkg-1.0-SNAPSHOT" = _Pakky68P;
         "pkg-1.5.0" = _FoMDgoKr;
         "pkg-1.6.0" = _y7GwlszJ;
@@ -366,7 +378,9 @@ let
         "pkg-3.2-enhanced+26.3-bukkit" = _zIPgc0Do;
         "pkg-3.2-enhanced+26.2-fabric" = _Vdnq1Pzx;
         "pkg-3.2-enhanced+26.3-fabric" = _JRlgG1n0;
-        "default" = _JRlgG1n0;
+        "pkg-3.2-enhanced-paper+26.2" = _H8z0Q3vX;
+        "pkg-3.2-enhanced-paper+26.3" = _Eq4fhmm6;
+        "default" = _Eq4fhmm6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-eco";

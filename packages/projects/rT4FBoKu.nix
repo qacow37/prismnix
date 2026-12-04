@@ -36,6 +36,21 @@ let
             "file" = "mob_drops_recipes_end-merged-1.21.1-2.1.0.jar";
             "hash" = "sha512-dV5OdJjcnitu3+sHZTZyYpFqjfa/QfJA9PNRFk+0VB2kw5gcyskOruonfqQlaLzxnUlNgphANuk6It87O9J9Xg==";
         };
+        _QJIw1D04 = {
+            "id" = "QJIw1D04";
+            "file" = "mob_drops_recipes_end-merged-1.20.1-2.2.0.jar";
+            "hash" = "sha512-4cjkkQnKA5PDzeKqgFe3jvv/tWBlM+9EAWmppMczGyF5M9swAUko4q8dYVGPJAUAIl02EOPncBTKNas8Frfnmg==";
+        };
+        _hHu6aCf6 = {
+            "id" = "hHu6aCf6";
+            "file" = "mob_drops_recipes_end-merged-1.21.1-2.2.0.jar";
+            "hash" = "sha512-0/YmjyuKpwM4t2KT478SdxZ9ZRmFXdXJWWyfSLQoZb9LdyMUMGPy88yY3nQoc+dnphfEokwYE6jZTpZgWkpo8A==";
+        };
+        _z1XDNHgs = {
+            "id" = "z1XDNHgs";
+            "file" = "mob_drops_recipes_end-merged-26.1.2-2.2.0.jar";
+            "hash" = "sha512-gh44nutx21gp85Cw6FBjEMPdSU/6i4Q2m3kO7f2SXUZQj8GVRpqisXUUHU5Rsy1rtN+afYHEcnF422s4gHwM8w==";
+        };
     in {
         "XwR7nyUo" = _XwR7nyUo;
         "9LJn8C4M" = _9LJn8C4M;
@@ -44,23 +59,29 @@ let
         "gWAXQfdJ" = _gWAXQfdJ;
         "2ZQ0gXEI" = _2ZQ0gXEI;
         "wwTwaok5" = _wwTwaok5;
-        "fabric-1.20" = _XwR7nyUo;
-        "fabric-1.20.1" = _9LJn8C4M;
+        "QJIw1D04" = _QJIw1D04;
+        "hHu6aCf6" = _hHu6aCf6;
+        "z1XDNHgs" = _z1XDNHgs;
+        "fabric-1.20" = _QJIw1D04;
+        "fabric-1.20.1" = _QJIw1D04;
         "fabric-1.20.2" = _tFAA16Yj;
         "fabric-1.20.4" = _gWAXQfdJ;
-        "fabric-1.21" = _wwTwaok5;
-        "fabric-1.21.1" = _wwTwaok5;
-        "forge-1.20" = _XwR7nyUo;
-        "forge-1.20.1" = _9LJn8C4M;
+        "fabric-1.21" = _hHu6aCf6;
+        "fabric-1.21.1" = _hHu6aCf6;
+        "fabric-26.1.2" = _z1XDNHgs;
+        "forge-1.20" = _QJIw1D04;
+        "forge-1.20.1" = _QJIw1D04;
         "forge-1.20.2" = _tFAA16Yj;
         "forge-1.20.4" = _gWAXQfdJ;
         "forge-1.21.1" = _2ZQ0gXEI;
         "neoforge-1.20.4" = _ub371UAw;
-        "neoforge-1.21" = _wwTwaok5;
-        "neoforge-1.21.1" = _wwTwaok5;
+        "neoforge-1.21" = _hHu6aCf6;
+        "neoforge-1.21.1" = _hHu6aCf6;
+        "neoforge-26.1.2" = _z1XDNHgs;
         "pkg-1.0.1" = _gWAXQfdJ;
         "pkg-2.1.0" = _wwTwaok5;
-        "default" = _wwTwaok5;
+        "pkg-2.2.0" = _z1XDNHgs;
+        "default" = _z1XDNHgs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-drops-recipes-end";

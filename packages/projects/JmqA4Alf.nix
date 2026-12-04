@@ -731,6 +731,21 @@ let
             "file" = "litematica-material-hud-1.0.43+1.21.11.jar";
             "hash" = "sha512-mQcu+Y7Btpgmg4wznpyy+hdYzprQVsgna8BzxqMculO2JjX3jX7/0A8yggcSCU7MlUrNZjVDIUo+jxEA8XbXbQ==";
         };
+        _GftZFrg7 = {
+            "id" = "GftZFrg7";
+            "file" = "litematica-material-hud-1.0.44+26.3.jar";
+            "hash" = "sha512-xV9cyU/nYMnWRT2Bb8lzlHbS0kkl4xigD2lZ8PXYimvAPrQGmigycmNVTN4ltWhYcKWc922x332wAX+tTFin2w==";
+        };
+        _ms8IZEzU = {
+            "id" = "ms8IZEzU";
+            "file" = "litematica-material-hud-1.0.44+26.2.jar";
+            "hash" = "sha512-8YLGeTGFl2X1bwj+CAJer0gVP1r1UeQEvEe+ChxyE+KptExotfExx55saV6duCP2eMTgcTgvs4KbJx0WtyeKHA==";
+        };
+        _A7VYjvSg = {
+            "id" = "A7VYjvSg";
+            "file" = "litematica-material-hud-1.0.44+1.21.11.jar";
+            "hash" = "sha512-pv9YGTcsKCLaBqZQn+eFK718a3We+FggV1BdN5EVkcQma3UYZDOA88mw6aqpuLu/rmSGSDHQAdkZnqcOoLkXcw==";
+        };
     in {
         "z2IZqkAA" = _z2IZqkAA;
         "WtOCkLpA" = _WtOCkLpA;
@@ -878,12 +893,15 @@ let
         "A2wvgRAU" = _A2wvgRAU;
         "sUtx5dqB" = _sUtx5dqB;
         "Aj7CWFvU" = _Aj7CWFvU;
-        "fabric-26.2" = _sUtx5dqB;
-        "fabric-1.21.11" = _Aj7CWFvU;
+        "GftZFrg7" = _GftZFrg7;
+        "ms8IZEzU" = _ms8IZEzU;
+        "A7VYjvSg" = _A7VYjvSg;
+        "fabric-26.2" = _ms8IZEzU;
+        "fabric-1.21.11" = _A7VYjvSg;
         "fabric-26.1" = _8wVTpizB;
         "fabric-26.1.1" = _8wVTpizB;
         "fabric-26.1.2" = _8wVTpizB;
-        "fabric-26.3" = _A2wvgRAU;
+        "fabric-26.3" = _GftZFrg7;
         "pkg-0.0.1+26.2" = _z2IZqkAA;
         "pkg-0.0.2+26.2" = _WtOCkLpA;
         "pkg-0.0.2+1.21.11" = _S45x0GGc;
@@ -1030,7 +1048,10 @@ let
         "pkg-1.0.43+26.3" = _A2wvgRAU;
         "pkg-1.0.43+26.2" = _sUtx5dqB;
         "pkg-1.0.43+1.21.11" = _Aj7CWFvU;
-        "default" = _Aj7CWFvU;
+        "pkg-1.0.44+26.3" = _GftZFrg7;
+        "pkg-1.0.44+26.2" = _ms8IZEzU;
+        "pkg-1.0.44+1.21.11" = _A7VYjvSg;
+        "default" = _A7VYjvSg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "material-hud";

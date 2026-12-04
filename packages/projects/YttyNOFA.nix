@@ -276,6 +276,21 @@ let
             "file" = "culturaldelights-1.21.1-0.19.8.2-refabricated.jar";
             "hash" = "sha512-IM+Oc5JSyY+GvmqyLHC0tSdQTu2RcrV77c0v+Cz+xPrJQb3YEiP7FFfMNGHUw6ynZN1kkw+yrE0rqn0vWO3w9w==";
         };
+        _Ltmimis8 = {
+            "id" = "Ltmimis8";
+            "file" = "culturaldelights-26.1.2-0.19.8.5-refabricated.jar";
+            "hash" = "sha512-f+sn1xY4xV9b3TkhhBZjEa0Rr/maP1IwdhV/IKyqmzGgTCX2246UFPMk5xI5+6i6wTmKtzoTTBeGXpC2GsR5Gg==";
+        };
+        _cASFTYyr = {
+            "id" = "cASFTYyr";
+            "file" = "culturaldelights-26.2-0.19.8.5-refabricated.jar";
+            "hash" = "sha512-Np4q/McoixqmlAab3jmEbX2L+Rq3LD9JiZK/GP6+JBhgtVrKzfaly0gKc3x/3oCXvaRB4dSVR6nOA+KcdJLSSQ==";
+        };
+        _6FuNH4o1 = {
+            "id" = "6FuNH4o1";
+            "file" = "culturaldelights-26.3-0.19.8.5-refabricated.jar";
+            "hash" = "sha512-saHZF5uuvOCzNRINkmOqIyWS9x6hp5DFD5lRWcsGAqQESQIvjWIkD7mue+/VMjJTNddF4bNhuJWdS20qSAJVvg==";
+        };
     in {
         "A2laWLxk" = _A2laWLxk;
         "9Wc5BtzF" = _9Wc5BtzF;
@@ -332,13 +347,16 @@ let
         "ynofEXqN" = _ynofEXqN;
         "Tm0VloHM" = _Tm0VloHM;
         "mRrCRNLb" = _mRrCRNLb;
+        "Ltmimis8" = _Ltmimis8;
+        "cASFTYyr" = _cASFTYyr;
+        "6FuNH4o1" = _6FuNH4o1;
         "forge-1.19.2" = _40ceKCvJ;
         "forge-1.20.1" = _mO8IB07o;
         "neoforge-1.21.1" = _LYCtSz7r;
         "fabric-1.21.1" = _mRrCRNLb;
-        "fabric-26.1.2" = _enN2dwjR;
-        "fabric-26.2" = _ynofEXqN;
-        "fabric-26.3" = _Tm0VloHM;
+        "fabric-26.1.2" = _Ltmimis8;
+        "fabric-26.2" = _cASFTYyr;
+        "fabric-26.3" = _6FuNH4o1;
         "pkg-0.15.4" = _A2laWLxk;
         "pkg-0.15.5" = _9Wc5BtzF;
         "pkg-0.16.1" = _BSgCMI6X;
@@ -390,7 +408,10 @@ let
         "pkg-0.19.8.4-26.2-refabricated" = _ynofEXqN;
         "pkg-0.19.8.4-26.3-refabricated" = _Tm0VloHM;
         "pkg-0.19.8.2-refabricated-1.21.1" = _mRrCRNLb;
-        "default" = _mRrCRNLb;
+        "pkg-0.19.8.5-26.1.2-refabricated" = _Ltmimis8;
+        "pkg-0.19.8.5-26.2-refabricated" = _cASFTYyr;
+        "pkg-0.19.8.5-26.3-refabricated" = _6FuNH4o1;
+        "default" = _6FuNH4o1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cultural-delights";

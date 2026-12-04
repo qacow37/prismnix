@@ -241,6 +241,16 @@ let
             "file" = "Mega eeveelution and fusion 1.8.2.zip";
             "hash" = "sha512-eTovO+OtCFaJt3bH9WtBLDSIQWGEPyLklWE1aYF5gJC/YoTOSOJa7/28OIjn0AnsT9hOLxoDcugrNrUABB4Ebw==";
         };
+        _gHRg0Wto = {
+            "id" = "gHRg0Wto";
+            "file" = "Mega eeveelution and fusion(1.8.2) GEB.jar";
+            "hash" = "sha512-j9cqgUEXSwdzW965OJ/MKF2d7oY5LpWNAgJJguOm5jcnTNALAhSmGnnCid9RzJP08BckEC36IyisRRt7hfStdQ==";
+        };
+        _xRyq3pyA = {
+            "id" = "xRyq3pyA";
+            "file" = "Mega eeveelution and fusion 1.8.2 - GEB.zip";
+            "hash" = "sha512-07YnV7TAi8F+9LnZvACRAzwo50YMXYWqlanx8SxwwVWIfqAF6Jfjlq/aLh6cKJh86q0tMOxxLbcUZ07ndZy+JA==";
+        };
     in {
         "z9TKsPqB" = _z9TKsPqB;
         "IqFJ0p7R" = _IqFJ0p7R;
@@ -290,10 +300,12 @@ let
         "F2g8xqcf" = _F2g8xqcf;
         "1SqpwQ2K" = _1SqpwQ2K;
         "mja7abOp" = _mja7abOp;
-        "minecraft-1.21.1" = _mja7abOp;
-        "datapack-1.21.1" = _mja7abOp;
-        "fabric-1.21.1" = _1SqpwQ2K;
-        "neoforge-1.21.1" = _1SqpwQ2K;
+        "gHRg0Wto" = _gHRg0Wto;
+        "xRyq3pyA" = _xRyq3pyA;
+        "minecraft-1.21.1" = _xRyq3pyA;
+        "datapack-1.21.1" = _xRyq3pyA;
+        "fabric-1.21.1" = _gHRg0Wto;
+        "neoforge-1.21.1" = _gHRg0Wto;
         "pkg-1" = _z9TKsPqB;
         "pkg-1.2" = _IqFJ0p7R;
         "pkg-1.3" = _kHrroyeB;
@@ -329,7 +341,8 @@ let
         "pkg-2.2.1" = _axIzpDUW;
         "pkg-2.3" = _F2g8xqcf;
         "pkg-2.3.1" = _mja7abOp;
-        "default" = _mja7abOp;
+        "pkg-2.4.0" = _xRyq3pyA;
+        "default" = _xRyq3pyA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mega-eeveelution";

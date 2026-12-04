@@ -131,6 +131,11 @@ let
             "file" = "blocky-outline-1.1.8-hydro.jar";
             "hash" = "sha512-7GkpX77yhvNseZ7BQXxeWzytsCaQm35OM9xaf0yGWMDFLY7APXXFev5eUu5bOZzT/MAXasas6NicLtRiQcV10g==";
         };
+        _2WC8FiWn = {
+            "id" = "2WC8FiWn";
+            "file" = "blocky-outline-1.1.8-argon.jar";
+            "hash" = "sha512-Opp07vvRCj5pBc0B/uZG741J5YEPVFsJfnoKtS+SHJznIZpGPDNz+7w5gbfSPxnR4Osi3zNLWM8WvDDlRdUJEQ==";
+        };
     in {
         "4Pydq01j" = _4Pydq01j;
         "CYFLzhCc" = _CYFLzhCc;
@@ -158,6 +163,7 @@ let
         "x8b4Fnow" = _x8b4Fnow;
         "8lG2FFj0" = _8lG2FFj0;
         "VKf6todN" = _VKf6todN;
+        "2WC8FiWn" = _2WC8FiWn;
         "fabric-1.21.11" = _8lG2FFj0;
         "fabric-1.21.2" = _GhzBu5ds;
         "fabric-1.21.3" = _GhzBu5ds;
@@ -177,9 +183,9 @@ let
         "fabric-1.20.6" = _BVvJ3Yiq;
         "fabric-1.21" = _GhzBu5ds;
         "fabric-1.21.1" = _GhzBu5ds;
-        "fabric-26.1" = _VKf6todN;
-        "fabric-26.1.1" = _VKf6todN;
-        "fabric-26.1.2" = _VKf6todN;
+        "fabric-26.1" = _2WC8FiWn;
+        "fabric-26.1.1" = _2WC8FiWn;
+        "fabric-26.1.2" = _2WC8FiWn;
         "fabric-1.19" = _ii1gAdCh;
         "fabric-1.19.1" = _ii1gAdCh;
         "fabric-1.19.2" = _ii1gAdCh;
@@ -210,7 +216,8 @@ let
         "pkg-1.1.7-hydro" = _x8b4Fnow;
         "pkg-1.1.7-argon" = _8lG2FFj0;
         "pkg-1.1.8-hydro" = _VKf6todN;
-        "default" = _VKf6todN;
+        "pkg-1.1.8-argon" = _2WC8FiWn;
+        "default" = _2WC8FiWn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blocky-outline";

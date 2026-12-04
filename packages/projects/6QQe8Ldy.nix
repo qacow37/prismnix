@@ -2761,6 +2761,26 @@ let
             "file" = "hodgepodge-2.8.15.jar";
             "hash" = "sha512-QGXN8C6de+ROI9i7r97Jdo90W2ehp6op1ljCbt5Topqbjdv8l4+Umk5JyWqeLypgCYB/gtnWojP0ITBPW4PwIg==";
         };
+        _8cCWf7Ao = {
+            "id" = "8cCWf7Ao";
+            "file" = "hodgepodge-2.8.16.jar";
+            "hash" = "sha512-w4hYRT49amV5lQRXfGsLpQLYerKRgwZQEDLhgr84JJpoESqCSVeM2wnAShxVehnLZ5xGJxZs5smAmtxfeGPSpQ==";
+        };
+        _7vIgYbyC = {
+            "id" = "7vIgYbyC";
+            "file" = "hodgepodge-2.8.17.jar";
+            "hash" = "sha512-A0cOyyPjbM79zFL6xDWOyc0MS+Gk3e5JD9OoDXa8i7nrFw2jRQBJDHgNX/CKXr/OgwYVUKCQnEsPibfbAQg9dw==";
+        };
+        _NKVmcVWJ = {
+            "id" = "NKVmcVWJ";
+            "file" = "hodgepodge-2.8.18.jar";
+            "hash" = "sha512-QMPdZv9GO99nKFwjUpQcvbJwfsPeU7Ioj8rehqJzh7nXOEYzKehzzlYhmoSQWVkLt9+oP7MMfoGba0fndcNXhw==";
+        };
+        _nbVnctmw = {
+            "id" = "nbVnctmw";
+            "file" = "hodgepodge-2.8.19.jar";
+            "hash" = "sha512-bfFohIN8OyQoEb1RFm53J2xXwIie/rbYr0kpl0IhpLvtG1GWG6/vXylQSvGbDrK0UIxuJ3eQFpMVUEbbtanUWQ==";
+        };
     in {
         "hXRM2ICI" = _hXRM2ICI;
         "gLPkAGq1" = _gLPkAGq1;
@@ -3314,7 +3334,11 @@ let
         "2B1Fapgp" = _2B1Fapgp;
         "qcOX7ajV" = _qcOX7ajV;
         "vKeJXyof" = _vKeJXyof;
-        "forge-1.7.10" = _vKeJXyof;
+        "8cCWf7Ao" = _8cCWf7Ao;
+        "7vIgYbyC" = _7vIgYbyC;
+        "NKVmcVWJ" = _NKVmcVWJ;
+        "nbVnctmw" = _nbVnctmw;
+        "forge-1.7.10" = _nbVnctmw;
         "pkg-2.0.1" = _hXRM2ICI;
         "pkg-2.0.2" = _gLPkAGq1;
         "pkg-2.0.3" = _dIGGZkfj;
@@ -3862,7 +3886,11 @@ let
         "pkg-2.8.13" = _2B1Fapgp;
         "pkg-2.8.14" = _qcOX7ajV;
         "pkg-2.8.15" = _vKeJXyof;
-        "default" = _vKeJXyof;
+        "pkg-2.8.16" = _8cCWf7Ao;
+        "pkg-2.8.17" = _7vIgYbyC;
+        "pkg-2.8.18" = _NKVmcVWJ;
+        "pkg-2.8.19" = _nbVnctmw;
+        "default" = _nbVnctmw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hodgepodge";

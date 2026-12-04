@@ -641,6 +641,21 @@ let
             "file" = "transmog-fabric-1.8.1+26.2.jar";
             "hash" = "sha512-SsicpnWbYkqZqUt205SUwX45A1qLVh5+0h/qTvsq81J64mgQ9l6RA5uahffXTdDThGOp4/h9ZyjQqcJov4rpSQ==";
         };
+        _HVYV4k8Z = {
+            "id" = "HVYV4k8Z";
+            "file" = "transmog-fabric-1.8.1+26.3.jar";
+            "hash" = "sha512-Jh7EiYcpMfH91z2V+y822cE/Wvmhe6EWTCPCCM1kg9A8IIv5NFydHqPBeKjOnLo6+4bca7Q3J8I2O7gwD5aOzw==";
+        };
+        _sWkEubjN = {
+            "id" = "sWkEubjN";
+            "file" = "transmog-forge-1.8.1+26.3.jar";
+            "hash" = "sha512-LZ7vaIl4n7nbvt1VZ9t0LJ2IDJB0epyLQ3Dmxz+ZEe4E4pkAnCqU1COJsJOJURA19LjNfWA5J/x3tldCLrt7qQ==";
+        };
+        _m44FVSiu = {
+            "id" = "m44FVSiu";
+            "file" = "transmog-neoforge-1.8.1+26.3.jar";
+            "hash" = "sha512-PiDF7wC9xAIqMnIIJY27xji1A/zlvJccbeUPR3X6LpqDKqyR0PZ+4zHaSH1sd41w0DJrKuI+kj+yrt++1AMTCA==";
+        };
     in {
         "yKCc365L" = _yKCc365L;
         "aF78R4o9" = _aF78R4o9;
@@ -770,6 +785,9 @@ let
         "fbOlDHaz" = _fbOlDHaz;
         "JPRhSVqy" = _JPRhSVqy;
         "tkCBxHGW" = _tkCBxHGW;
+        "HVYV4k8Z" = _HVYV4k8Z;
+        "sWkEubjN" = _sWkEubjN;
+        "m44FVSiu" = _m44FVSiu;
         "fabric-1.19.4" = _9d0w47Mi;
         "fabric-1.19.2" = _aKA5yNds;
         "fabric-1.18.2" = _XUMb4DWn;
@@ -790,6 +808,7 @@ let
         "fabric-26.1.1" = _y7lIJ1rw;
         "fabric-26.1.2" = _y7lIJ1rw;
         "fabric-26.2" = _tkCBxHGW;
+        "fabric-26.3" = _HVYV4k8Z;
         "forge-1.19.4" = _5Tvw1FI7;
         "forge-1.19.2" = _kEVK2G9s;
         "forge-1.18.2" = _zzpyOwF7;
@@ -810,6 +829,7 @@ let
         "forge-26.1.1" = _kLrnIrmr;
         "forge-26.1.2" = _kLrnIrmr;
         "forge-26.2" = _fbOlDHaz;
+        "forge-26.3" = _sWkEubjN;
         "quilt-1.19.4" = _eUXCBRmg;
         "quilt-1.19.2" = _wOYVrUXx;
         "quilt-1.18.2" = _vKMrsPwr;
@@ -830,6 +850,7 @@ let
         "neoforge-26.1.1" = _XARWL6p2;
         "neoforge-26.1.2" = _XARWL6p2;
         "neoforge-26.2" = _JPRhSVqy;
+        "neoforge-26.3" = _m44FVSiu;
         "pkg-fabric-1.0.0+1.19.4" = _yKCc365L;
         "pkg-forge-1.0.0+1.19.4" = _aF78R4o9;
         "pkg-quilt-1.0.0+1.19.4" = _ifgFMpIb;
@@ -952,7 +973,10 @@ let
         "pkg-forge-1.8.1+26.2" = _fbOlDHaz;
         "pkg-neoforge-1.8.1+26.2" = _JPRhSVqy;
         "pkg-fabric-1.8.1+26.2" = _tkCBxHGW;
-        "default" = _tkCBxHGW;
+        "pkg-fabric-1.8.1+26.3" = _HVYV4k8Z;
+        "pkg-forge-1.8.1+26.3" = _sWkEubjN;
+        "pkg-neoforge-1.8.1+26.3" = _m44FVSiu;
+        "default" = _m44FVSiu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "transmog";

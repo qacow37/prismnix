@@ -6,8 +6,32 @@ let
             "file" = "JJkTools.zip";
             "hash" = "sha512-p9Vv9CSNtGFIG70k6qY2qCZEgo5erzoDSg0TwmnqXwfg/PAMaBeBUPjnf/30t5zxMQdF0itv46e1GgbRP5HbCQ==";
         };
+        _emAfxS08 = {
+            "id" = "emAfxS08";
+            "file" = "JJK_Pack_26.3.zip";
+            "hash" = "sha512-Kyvy3QGus2rIcCQrdMCy7yUPnl2Pw/pVAUnR9L5u053rjkqy7F17HDv1okzqULerEl2k7glGRSHE1zOptb5NRw==";
+        };
+        _h5TfQ80d = {
+            "id" = "h5TfQ80d";
+            "file" = "JJK_Pack_26.2.zip";
+            "hash" = "sha512-cmGqG6ScA8cWOv8mx9QQlNWQUUb6x0f1UnW7jxfHuXVUsGeO0ol3GQ0y3kiVNPthX6wgrvthaYtYJMYMqzeVVQ==";
+        };
+        _BwoJblSV = {
+            "id" = "BwoJblSV";
+            "file" = "JJK_Pack-26.1.zip";
+            "hash" = "sha512-GkS6+rBFiSCfcSo7/YKThss1EKCbqJo//TgoBX81h9hkWqwlqd33/so0yCXCzji7fjQzuCR7pdG04tI55QoqQg==";
+        };
+        _VJHYyCuU = {
+            "id" = "VJHYyCuU";
+            "file" = "JJK_Pack-1.21.11.zip";
+            "hash" = "sha512-m9FT3u2kK0c53pLj2uukt6mUx0mnbgFVoye3nlR13IbW4w92R56Dd/18AJHLmDe9cRiNRG6xfcGEqN41GliCKA==";
+        };
     in {
         "fbLlrCZ7" = _fbLlrCZ7;
+        "emAfxS08" = _emAfxS08;
+        "h5TfQ80d" = _h5TfQ80d;
+        "BwoJblSV" = _BwoJblSV;
+        "VJHYyCuU" = _VJHYyCuU;
         "minecraft-1.0" = _fbLlrCZ7;
         "minecraft-1.1" = _fbLlrCZ7;
         "minecraft-1.2.1" = _fbLlrCZ7;
@@ -105,13 +129,18 @@ let
         "minecraft-1.21.8" = _fbLlrCZ7;
         "minecraft-1.21.9" = _fbLlrCZ7;
         "minecraft-1.21.10" = _fbLlrCZ7;
-        "minecraft-1.21.11" = _fbLlrCZ7;
-        "minecraft-26.1" = _fbLlrCZ7;
-        "minecraft-26.1.1" = _fbLlrCZ7;
-        "minecraft-26.1.2" = _fbLlrCZ7;
-        "minecraft-26.2" = _fbLlrCZ7;
+        "minecraft-1.21.11" = _VJHYyCuU;
+        "minecraft-26.1" = _BwoJblSV;
+        "minecraft-26.1.1" = _BwoJblSV;
+        "minecraft-26.1.2" = _BwoJblSV;
+        "minecraft-26.2" = _h5TfQ80d;
+        "minecraft-26.3" = _emAfxS08;
         "pkg-v1.0.0" = _fbLlrCZ7;
-        "default" = _fbLlrCZ7;
+        "pkg-26.3" = _emAfxS08;
+        "pkg-26.2" = _h5TfQ80d;
+        "pkg-26.1" = _BwoJblSV;
+        "pkg-1.21.11" = _VJHYyCuU;
+        "default" = _VJHYyCuU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jjk-pack";

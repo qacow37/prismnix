@@ -236,6 +236,16 @@ let
             "file" = "enchanteds_sodium_options-1.4.1+0.9.2-mc26.3-neoforge.jar";
             "hash" = "sha512-hWapuiTwK5PInubsi4ZD2muaVe7NNCgufixg36udwl48cfB/wiJTVvFhhvZeb0KyiFQeG3Xo23LWHlp+9Ei10A==";
         };
+        _FFXpt4qc = {
+            "id" = "FFXpt4qc";
+            "file" = "enchanteds_sodium_options-1.4.2+0.9.3-mc26.3-fabric.jar";
+            "hash" = "sha512-WW7coEZ1FR96zZCFhWMnGjQCRgauJhu/0DYyDRcayXOW0tMpo2q6RrjqbP3VBE6DlZZGtCXxCrTtKiooPRMhNg==";
+        };
+        _mcWehCGK = {
+            "id" = "mcWehCGK";
+            "file" = "enchanteds_sodium_options-1.4.2+0.9.3-mc26.3-neoforge.jar";
+            "hash" = "sha512-mSJoU56U5IF4bvfya0ad9YqSCjyK1pmHBXT0wO72d3mcxUZfBoyTlz/CgmCf3yFmaOfzZBpSDLQWTxYPNPwcVw==";
+        };
     in {
         "bKzuaJ5J" = _bKzuaJ5J;
         "xEOX2vjc" = _xEOX2vjc;
@@ -284,17 +294,19 @@ let
         "2GOfFHH4" = _2GOfFHH4;
         "KZ5UQDJP" = _KZ5UQDJP;
         "eTLfn2bf" = _eTLfn2bf;
+        "FFXpt4qc" = _FFXpt4qc;
+        "mcWehCGK" = _mcWehCGK;
         "fabric-1.21.11" = _HYeHw7Mp;
         "fabric-26.1" = _ZbVIBVly;
         "fabric-26.1.1" = _ekqQU9By;
         "fabric-26.1.2" = _hmDGflt3;
         "fabric-26.2" = _9TLLcOm2;
-        "fabric-26.3" = _KZ5UQDJP;
+        "fabric-26.3" = _FFXpt4qc;
         "neoforge-1.21.11" = _yzDr7Q4v;
         "neoforge-26.1.1" = _ss1z3dAC;
         "neoforge-26.1.2" = _P658agD2;
         "neoforge-26.2" = _B5WCbaQ7;
-        "neoforge-26.3" = _eTLfn2bf;
+        "neoforge-26.3" = _mcWehCGK;
         "pkg-1.0+1.21.11" = _xEOX2vjc;
         "pkg-1.0.1+1.21.11-fabric" = _fq38A04Z;
         "pkg-1.0.1+1.21.11-neoforge" = _Lkk0xGpi;
@@ -341,7 +353,9 @@ let
         "pkg-1.4.0+0.9.2-mc26.3-neoforge" = _2GOfFHH4;
         "pkg-1.4.1+0.9.2-mc26.3-fabric" = _KZ5UQDJP;
         "pkg-1.4.1+0.9.2-mc26.3-neoforge" = _eTLfn2bf;
-        "default" = _eTLfn2bf;
+        "pkg-1.4.2+0.9.3-mc26.3-fabric" = _FFXpt4qc;
+        "pkg-1.4.2+0.9.3-mc26.3-neoforge" = _mcWehCGK;
+        "default" = _mcWehCGK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchanteds-sodium-options";

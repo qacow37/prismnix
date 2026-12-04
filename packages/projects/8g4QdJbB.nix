@@ -86,6 +86,16 @@ let
             "file" = "ReVespera VXPT 1.1.1 (Chocapic13 shader edit).zip";
             "hash" = "sha512-SYeBWlWx9pxHWJWJEhXLEKkbrzMz0qBqKtWw3ePdQHj8uvOFHjPtPdB4wmUK/CF53NyyOJYxEr/Zn6+rsdIKjA==";
         };
+        _GLHZZ30w = {
+            "id" = "GLHZZ30w";
+            "file" = "ReVespera VXPT 1.2.0 beta (Chocapic13 shader edit).zip";
+            "hash" = "sha512-OzcYxZPSY2uMsbPWavbH6HxefOyVjZiNBRgIDLQdNi0NpI6EtOAJ6tNYAHbs9gIQUyBQSBvPhUv+cjMEG0zlfw==";
+        };
+        _1xQ1V3xy = {
+            "id" = "1xQ1V3xy";
+            "file" = "ReVespera VXPT 1.2.0 (Chocapic13 shader edit).zip";
+            "hash" = "sha512-1dAd0DpBEtmwGu8XwHiZE4Tx55nvPXc6VEnKZKIpLeFfCfTU/CirhgXiFzui1UIrWQtdk0B9WJqRTp31zFnmnQ==";
+        };
     in {
         "6Xs7eWrI" = _6Xs7eWrI;
         "myh9USO6" = _myh9USO6;
@@ -104,15 +114,17 @@ let
         "vgjfnOWi" = _vgjfnOWi;
         "45Bps2kh" = _45Bps2kh;
         "liTfe3nv" = _liTfe3nv;
-        "iris-1.21.8" = _liTfe3nv;
-        "iris-1.21.9" = _liTfe3nv;
-        "iris-1.21.10" = _liTfe3nv;
-        "iris-1.21.11" = _liTfe3nv;
-        "iris-26.1" = _liTfe3nv;
-        "iris-26.1.1" = _liTfe3nv;
-        "iris-26.1.2" = _liTfe3nv;
-        "iris-26.2" = _liTfe3nv;
-        "iris-26.3" = _liTfe3nv;
+        "GLHZZ30w" = _GLHZZ30w;
+        "1xQ1V3xy" = _1xQ1V3xy;
+        "iris-1.21.8" = _1xQ1V3xy;
+        "iris-1.21.9" = _1xQ1V3xy;
+        "iris-1.21.10" = _1xQ1V3xy;
+        "iris-1.21.11" = _1xQ1V3xy;
+        "iris-26.1" = _1xQ1V3xy;
+        "iris-26.1.1" = _1xQ1V3xy;
+        "iris-26.1.2" = _1xQ1V3xy;
+        "iris-26.2" = _1xQ1V3xy;
+        "iris-26.3" = _1xQ1V3xy;
         "iris-1.21.5" = _jXpnkNgi;
         "iris-1.21.6" = _jXpnkNgi;
         "iris-1.21.7" = _jXpnkNgi;
@@ -142,7 +154,8 @@ let
         "pkg-1.0.6" = _vgjfnOWi;
         "pkg-1.1.0" = _45Bps2kh;
         "pkg-1.1.1" = _liTfe3nv;
-        "default" = _liTfe3nv;
+        "pkg-1.2.0" = _1xQ1V3xy;
+        "default" = _1xQ1V3xy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "revesperashader";

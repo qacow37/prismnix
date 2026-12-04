@@ -186,6 +186,11 @@ let
             "file" = "wunderlib-26.303.0-neoforge.jar";
             "hash" = "sha512-gGU4rdKf3MfM/ehScIYMxYpJyro+lKfIutmEjuHbH831uW7DvGcU3aaOsI7vpeea7QiNjJMAOsSh9Cbxl61jRA==";
         };
+        _kK9qetbJ = {
+            "id" = "kK9qetbJ";
+            "file" = "wunderlib-26.401.1-fabric.jar";
+            "hash" = "sha512-W5udgGL0fXU0oNp0RtU4YmuyB4URObI7sihUVjz2QWtpZv30OccBSQpvAVgT4uduC1eBDsBF4MLJGJjDVhaguw==";
+        };
     in {
         "Ql6bYH4v" = _Ql6bYH4v;
         "NWOZ9B7R" = _NWOZ9B7R;
@@ -224,6 +229,7 @@ let
         "8xdkNCBO" = _8xdkNCBO;
         "fkvLc07H" = _fkvLc07H;
         "hFhNVKuc" = _hFhNVKuc;
+        "kK9qetbJ" = _kK9qetbJ;
         "fabric-1.21" = _NWOZ9B7R;
         "fabric-1.21.1" = _NWOZ9B7R;
         "fabric-26.1" = _uV1W6Y1E;
@@ -240,6 +246,7 @@ let
         "fabric-1.20.1" = _190vW5cJ;
         "fabric-26.4-snapshot-8" = _8xdkNCBO;
         "fabric-26.4-pre-2" = _fkvLc07H;
+        "fabric-26.4-pre-3" = _kK9qetbJ;
         "neoforge-26.3" = _hFhNVKuc;
         "pkg-21.0.6" = _Ql6bYH4v;
         "pkg-21.0.8" = _NWOZ9B7R;
@@ -278,7 +285,8 @@ let
         "pkg-26.400.1" = _8xdkNCBO;
         "pkg-26.401.0" = _fkvLc07H;
         "pkg-26.303.0-neoforge" = _hFhNVKuc;
-        "default" = _hFhNVKuc;
+        "pkg-26.401.1" = _kK9qetbJ;
+        "default" = _kK9qetbJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wunderlib";

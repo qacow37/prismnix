@@ -396,6 +396,11 @@ let
             "file" = "FSang18's Heroes v12.5.7.jar";
             "hash" = "sha512-SVCwiJ7r8U5z6WtsmxVVjLMt302GI2RGEazB7UvQfe0+l4odooSntqZJ3ig8ikR4loKQpCGvRTiWeKPB3jzxSA==";
         };
+        _N6iOtmnO = {
+            "id" = "N6iOtmnO";
+            "file" = "FSang18's Heroes v12.5.8.jar";
+            "hash" = "sha512-RXY8cK/JJNvqAltSAWV0FKZd1uIJmBZ2tK+9c81kMYOL0ld+CH1K+tZLh7HcEr+0S84eF2ZVW5UuaeBoouSPJQ==";
+        };
     in {
         "2zVRSAHD" = _2zVRSAHD;
         "qKUKmDU0" = _qKUKmDU0;
@@ -476,8 +481,9 @@ let
         "1NmA9g5Z" = _1NmA9g5Z;
         "p7LgYiSN" = _p7LgYiSN;
         "fF2aMb9x" = _fF2aMb9x;
+        "N6iOtmnO" = _N6iOtmnO;
         "datapack-1.20.1" = _KIHcDRUL;
-        "forge-1.20.1" = _fF2aMb9x;
+        "forge-1.20.1" = _N6iOtmnO;
         "neoforge-1.20.1" = _jWK2A8cd;
         "fabric-1.20.1" = _6V5EVObG;
         "pkg-1.0" = _2zVRSAHD;
@@ -559,7 +565,8 @@ let
         "pkg-12.5.5" = _1NmA9g5Z;
         "pkg-12.5.6" = _p7LgYiSN;
         "pkg-12.5.7" = _fF2aMb9x;
-        "default" = _fF2aMb9x;
+        "pkg-12.5.8" = _N6iOtmnO;
+        "default" = _N6iOtmnO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fsang18s-heropack";

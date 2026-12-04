@@ -236,6 +236,26 @@ let
             "file" = "cobblemon-trainers-2.1.0.jar";
             "hash" = "sha512-f3cO7Axsvy2yntsnmdeSti0ykRqKZAkFPUzLQoFAin+tOhYyCJb+7DPha6ZNiIYvgRLP0U8hcZCzntSyjvZApw==";
         };
+        _COTSwfrV = {
+            "id" = "COTSwfrV";
+            "file" = "cobblemon-trainers-2.2.0.jar";
+            "hash" = "sha512-FyELPKRJdxreLaAhaWWkChlV8ZWyRfY7J193S3NVTcb9RDYwy9As+T5OGs4gbqX2JcKEozf5f3upBQYrwGBrcg==";
+        };
+        _yoIMNrS3 = {
+            "id" = "yoIMNrS3";
+            "file" = "cobblemon-trainers-neoforge-2.2.0.jar";
+            "hash" = "sha512-fwQlAmWse84JhvodlaIbkwEnyy1DIC5hVMcgJY58HU+1MrQhIqxsr9KQ+xu+7vGzb9lExrGOCgFKmmu7wCAl5A==";
+        };
+        _VLcjZeE9 = {
+            "id" = "VLcjZeE9";
+            "file" = "cobblemon-trainers-neoforge-2.2.1.jar";
+            "hash" = "sha512-Rj8D+At2beXRjW6Ymf9+5F/W2HxsLl7nCd27FXdXbxltnVjvsKcOLlDB4AjkuvQa/eoy8t7GP2cOLXUCq4VUcA==";
+        };
+        _POXFF8Oz = {
+            "id" = "POXFF8Oz";
+            "file" = "cobblemon-trainers-2.2.1.jar";
+            "hash" = "sha512-bd5h+3reu6oMvvfOOmZjCrthmwJB3i5p6sszy/6zGzuMoTa8zVrrStER9uAk1pMIfvDJV/aVk/Es1Ut14Ix6xw==";
+        };
     in {
         "GNOUCeEI" = _GNOUCeEI;
         "9zW5iRiE" = _9zW5iRiE;
@@ -284,8 +304,12 @@ let
         "QscKQcCP" = _QscKQcCP;
         "JLsuYnnD" = _JLsuYnnD;
         "VdBmQT6H" = _VdBmQT6H;
-        "fabric-1.21.1" = _VdBmQT6H;
-        "neoforge-1.21.1" = _JLsuYnnD;
+        "COTSwfrV" = _COTSwfrV;
+        "yoIMNrS3" = _yoIMNrS3;
+        "VLcjZeE9" = _VLcjZeE9;
+        "POXFF8Oz" = _POXFF8Oz;
+        "fabric-1.21.1" = _POXFF8Oz;
+        "neoforge-1.21.1" = _VLcjZeE9;
         "pkg-0.1.0" = _GNOUCeEI;
         "pkg-0.1.1" = _9zW5iRiE;
         "pkg-0.2.0" = _HDfAFzOa;
@@ -333,7 +357,11 @@ let
         "pkg-2.0.1-fabric" = _QscKQcCP;
         "pkg-2.1.0-neoforge" = _JLsuYnnD;
         "pkg-2.1.0-fabric" = _VdBmQT6H;
-        "default" = _VdBmQT6H;
+        "pkg-2.2.0-fabric" = _COTSwfrV;
+        "pkg-2.2.0-neoforge" = _yoIMNrS3;
+        "pkg-2.2.1-neoforge" = _VLcjZeE9;
+        "pkg-2.2.1-fabric" = _POXFF8Oz;
+        "default" = _POXFF8Oz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-trainers-rerebleue";

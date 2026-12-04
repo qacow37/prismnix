@@ -31,6 +31,26 @@ let
             "file" = "tacz_eo-1.2.1+1.20.1-forge.jar";
             "hash" = "sha512-Zt4NUL3ge93FYCxlIM0ZPn9kMqUGnzHMUSVtMFasg/Apgx5aiGxjloFgcBWtGE7tqj6Np0hgRxl0TrQS2jRxQw==";
         };
+        _iaMd1ByP = {
+            "id" = "iaMd1ByP";
+            "file" = "tacz_eo-1.4.0+1.21.1-neoforge.jar";
+            "hash" = "sha512-ceNJ6HyMwXaSSntaeUVH71ustKW/R3tPjCcgzVcMtt8/0gLHKngbbydqRQTILtOtXOBm9YM+EUth9+ZAq/tHfA==";
+        };
+        _7BFhuRWG = {
+            "id" = "7BFhuRWG";
+            "file" = "tacz_eo-1.4.0+1.20.1-forge.jar";
+            "hash" = "sha512-Zgdtw7wjV8EfvPlYW7wpCTsNo0P6crAtgS5EZOsL3X7O4ZoaNOI8BbPxKIwrIYMeVW48zxhkNbQEG6F0tjdT+g==";
+        };
+        _E5t6Dx4s = {
+            "id" = "E5t6Dx4s";
+            "file" = "tacz_eo-1.5.0+1.20.1-forge.jar";
+            "hash" = "sha512-dzsIh7K6MuQ2LFfm38S6yGvEkLf7mGfrZRRjvOJU85i8Mk78pq1b8HSW/oMsGIHHGcCNilpxldKswqOfCdvKGQ==";
+        };
+        _EUb3k1P2 = {
+            "id" = "EUb3k1P2";
+            "file" = "tacz_eo-1.5.0+1.21.1-neoforge.jar";
+            "hash" = "sha512-MMsCYydEJ0FjmzGvuvKYYcKzPBGlfQX5RqR+mwgTA1NbXzTD79FAYZV4tHBvAWtJWy6HYIHwYCz4ktbBvmptLQ==";
+        };
     in {
         "2GSvs9bz" = _2GSvs9bz;
         "JtJWH7Mr" = _JtJWH7Mr;
@@ -38,13 +58,22 @@ let
         "gYiL4Gib" = _gYiL4Gib;
         "QvdRUkih" = _QvdRUkih;
         "qA5GL21p" = _qA5GL21p;
-        "forge-1.20.1" = _qA5GL21p;
+        "iaMd1ByP" = _iaMd1ByP;
+        "7BFhuRWG" = _7BFhuRWG;
+        "E5t6Dx4s" = _E5t6Dx4s;
+        "EUb3k1P2" = _EUb3k1P2;
+        "forge-1.20.1" = _E5t6Dx4s;
+        "neoforge-1.21.1" = _EUb3k1P2;
         "pkg-1.0.4" = _2GSvs9bz;
         "pkg-1.0.5" = _JtJWH7Mr;
         "pkg-1.1.0" = _ILhzLEmy;
         "pkg-1.2.0" = _gYiL4Gib;
         "pkg-1.2.1" = _qA5GL21p;
-        "default" = _qA5GL21p;
+        "pkg-1.4.0+1.21.1-neoforge" = _iaMd1ByP;
+        "pkg-1.4.0+1.20.1-forge" = _7BFhuRWG;
+        "pkg-1.5.0+1.20.1-forge" = _E5t6Dx4s;
+        "pkg-1.5.0+1.21.1-neoforge" = _EUb3k1P2;
+        "default" = _EUb3k1P2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "taczeo";

@@ -4896,6 +4896,11 @@ let
             "file" = "Legacy4J-1.21.10-1.9.1-fabric.jar";
             "hash" = "sha512-dC2Lb8CXzzxPSaqRCPymlDeXsr8OzWqnli/wx5fIAlnIjP8cZZDVVRugdyEwsGfSZiu5AhH9BgTcWQQs7Xjzlg==";
         };
+        _sZ2BVvNI = {
+            "id" = "sZ2BVvNI";
+            "file" = "Legacy4J-0.1.0+mc1.12.2-srg.jar";
+            "hash" = "sha512-HX01RpIx/PA2M7l+o+rxOOrS1YTQpy3G+oHZP3IUlKoH5fk6tNMv5z1OGWUa7fqZuUlCtShQpueFNvFLL73BmA==";
+        };
     in {
         "Hyw4zI5j" = _Hyw4zI5j;
         "VNfdnPV4" = _VNfdnPV4;
@@ -5876,6 +5881,7 @@ let
         "YzQ4w1wK" = _YzQ4w1wK;
         "XrxyjoN5" = _XrxyjoN5;
         "j4A4tFQc" = _j4A4tFQc;
+        "sZ2BVvNI" = _sZ2BVvNI;
         "fabric-1.20.2" = _g5k8HxhV;
         "fabric-1.20.4" = _XTiLhedS;
         "fabric-1.20.6" = _pYNzEFBA;
@@ -5925,6 +5931,7 @@ let
         "forge-1.21.10" = _XrxyjoN5;
         "forge-1.21.11" = _svECmvBc;
         "forge-26.1.2" = _KGXxEORs;
+        "forge-1.12.2" = _sZ2BVvNI;
         "neoforge-1.20.4" = _xD4yxERR;
         "neoforge-1.20.6" = _SbCF3eMw;
         "neoforge-1.21" = _3Lmjs9he;
@@ -6920,7 +6927,8 @@ let
         "pkg-1.21.10-1.9.1-neoforge" = _YzQ4w1wK;
         "pkg-1.21.10-1.9.1-forge" = _XrxyjoN5;
         "pkg-1.21.10-1.9.1-fabric" = _j4A4tFQc;
-        "default" = _j4A4tFQc;
+        "pkg-0.1.0-evergreen" = _sZ2BVvNI;
+        "default" = _sZ2BVvNI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "legacy4j";

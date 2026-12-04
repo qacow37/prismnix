@@ -5696,6 +5696,966 @@ let
             "file" = "JustQuests-plugin-spigot-26.1-0.6.1.jar";
             "hash" = "sha512-+Bx9LnWMHmWtX6XJr/yAUCFss+OQCPHIA5onljoG+UYCMETWInUCQj+F9Tv0L1tAIpyfBR3fS9T1ANwvI45NNQ==";
         };
+        _dYmjeEtk = {
+            "id" = "dYmjeEtk";
+            "file" = "JustQuests-fabric-1.18.2-0.6.2.jar";
+            "hash" = "sha512-Uc8wUa5RwhKqOeu/DbezrafWJEiON+Qa2es+C0fINsy/zVMxyFTUNTGm+LVFf1hVM2n5l01OLTQb6tIgcwZjdg==";
+        };
+        _rwlF97XG = {
+            "id" = "rwlF97XG";
+            "file" = "JustQuests-fabric-1.19.2-0.6.2.jar";
+            "hash" = "sha512-hJh1Zk54POHQzKQVhqihag50CYjhYe3T6XXDXXUuhmpnw/WZBKDhdhvDAMOnjE191Ahj0spHFHvbLxqwY5rhyA==";
+        };
+        _m1Q5hahJ = {
+            "id" = "m1Q5hahJ";
+            "file" = "JustQuests-fabric-1.19.4-0.6.2.jar";
+            "hash" = "sha512-Q5cHb7Kgx/uF3kuYn3XhFJp3oTSxyFF4y2SNFKSsvJw2ACzZPd5fGocKBn2+lhPGye/bIhsa1sCr0gPQYKvaNA==";
+        };
+        _lq6p3YQN = {
+            "id" = "lq6p3YQN";
+            "file" = "JustQuests-fabric-1.20.1-0.6.2.jar";
+            "hash" = "sha512-ZZbM/LemOUMKqMVRyNuujXlkvXg9O3+WKsjihJkGlsfyZWm2Gn4Ah9n2xQJ/W1tl/53p7rVD3ICAUp0S4OEfJQ==";
+        };
+        _dIHKxuCo = {
+            "id" = "dIHKxuCo";
+            "file" = "JustQuests-fabric-1.20.4-0.6.2.jar";
+            "hash" = "sha512-p3x+vMST6+kDmyVHEEDgTHVHuTBLAn20ry8BW4qx6O/u2qKlzbbhzAyrNSWB1jaLCPQ5cEKhjG/KbOsuSWhN5g==";
+        };
+        _nNwXFBLL = {
+            "id" = "nNwXFBLL";
+            "file" = "JustQuests-fabric-1.20.6-0.6.2.jar";
+            "hash" = "sha512-RJ5FCDyZxKg50QudN3J/bovhsywpi71vGbWg5LUN11ePeq1+/oIJ8ajms1xHQWcBPtYSz+uLdIf9YYEzn6aybQ==";
+        };
+        _gYwZmLX6 = {
+            "id" = "gYwZmLX6";
+            "file" = "JustQuests-fabric-1.21.1-0.6.2.jar";
+            "hash" = "sha512-dGro6PItdkUt1it6o+BmVBurn5MiRb00ubW4VApQgH+i5sqoB6z5+0VDDzwvV97C7RsDxnLWzOikre509o8HAQ==";
+        };
+        _3z77hLR2 = {
+            "id" = "3z77hLR2";
+            "file" = "JustQuests-fabric-1.21.10-0.6.2.jar";
+            "hash" = "sha512-IDqwSYtHNOk279j5p4nnLBySA1ZgvyrN3IBs7lcHVHTZILCU8paybniPqsqr/LQ2MFIYof9ytoXERv3ByTst9Q==";
+        };
+        _tuRF6U8q = {
+            "id" = "tuRF6U8q";
+            "file" = "JustQuests-fabric-1.21.11-0.6.2.jar";
+            "hash" = "sha512-d6Eet7nUC7CEgneJPt0Ie9C8GaWJzZ5g59yJkqorWOIjAE++3OdyskN+S3mA2Yl7yiO2hCiTa76qlE0U0rW7Pw==";
+        };
+        _vUd21fVN = {
+            "id" = "vUd21fVN";
+            "file" = "JustQuests-fabric-1.21.2-0.6.2.jar";
+            "hash" = "sha512-cEOOQyJUVJ+B3rVjzKSpwlV8oHeK3QIbavVpe9mm4g3OmcmNw5okLhvAkxNxSn560cNQrUExZwjUAQuX4xo7kQ==";
+        };
+        _hRo7ZZqd = {
+            "id" = "hRo7ZZqd";
+            "file" = "JustQuests-fabric-1.21.3-0.6.2.jar";
+            "hash" = "sha512-NR9qUavTIy6HPhipp2Y/FUpJRMeRWRmRGe+CMmiCHxCJped04N04G54FrsuqMxTKME7QTsCBNt/f5ypBOrujPg==";
+        };
+        _EQu4K0Pr = {
+            "id" = "EQu4K0Pr";
+            "file" = "JustQuests-fabric-1.21.4-0.6.2.jar";
+            "hash" = "sha512-URbJ1wSqQOJK5kVWFf0psE6zjvg+HRRBUSv8dTK/YkCflWuxO2iDmJMDrKffatGWoYhgM6/fOIOP2rVS+VIqHw==";
+        };
+        _phttct5R = {
+            "id" = "phttct5R";
+            "file" = "JustQuests-fabric-1.21.5-0.6.2.jar";
+            "hash" = "sha512-5kSwn4AvOX/UctpEOezbeK/EYQh1jyI0nSkcld5pFgotRHrjZmi7SD/+KAbXhhBCKmNeXW9Mk8gulii9jFAK/g==";
+        };
+        _zsO4sHHd = {
+            "id" = "zsO4sHHd";
+            "file" = "JustQuests-fabric-1.21.6-0.6.2.jar";
+            "hash" = "sha512-b+TQbkHP5DW0WcCsKSl6Jxm/Vd/QCy7hXcjhQnEbRlXIXAWF0teVoqRBA/0tEk+o7/v+qqGjroVLWoxGca6r1w==";
+        };
+        _EgXOHkVm = {
+            "id" = "EgXOHkVm";
+            "file" = "JustQuests-fabric-1.21.7-0.6.2.jar";
+            "hash" = "sha512-ibqvXn4F1QZU/ppGjeyUYE83nFBWAEw/dKBdsICeQeXsohjb4I/H52E/2TSjrW5fa2fXbBW/YxS8ZcrBlKSrOA==";
+        };
+        _mDsn89L1 = {
+            "id" = "mDsn89L1";
+            "file" = "JustQuests-fabric-1.21.8-0.6.2.jar";
+            "hash" = "sha512-vhhMaf7wdUjNM5g3o3dj9l0Ab9FnWWbpbP7lfcPvv8V31IvnjBoWScKtYF9EBhbqjfgaPOUEu7wYVBwsDBURJQ==";
+        };
+        _eFFmqIm1 = {
+            "id" = "eFFmqIm1";
+            "file" = "JustQuests-fabric-1.21.9-0.6.2.jar";
+            "hash" = "sha512-DNK7GBeXvoB6RYs8520aC8x5nvhPXOxNG1LEVCwB8t40+CYP+jYf+SbEjTdj3G//yUHCiQU/ZPyh/pCxQraDfQ==";
+        };
+        _P2E7GRey = {
+            "id" = "P2E7GRey";
+            "file" = "JustQuests-fabric-1.21-0.6.2.jar";
+            "hash" = "sha512-znOLjJyj0OxXcH7eSDj0xZzBRniK3SexQXcWxcZc+OehTdR8br3IiUIvxMaRAi1XQdfiK4UvqfFMG2orLV+8/Q==";
+        };
+        _Jp0XRYGE = {
+            "id" = "Jp0XRYGE";
+            "file" = "JustQuests-fabric-26.1.1-0.6.2.jar";
+            "hash" = "sha512-E/sVGpIoXiH4n1fRrcK0/zqyDXTZNOeHOoBRvkwqWpehoQJnd8MgGqeiuqEuOYaMOwyhQ9D5J9ksW/SIzOIoAQ==";
+        };
+        _s8LtQnAj = {
+            "id" = "s8LtQnAj";
+            "file" = "JustQuests-fabric-26.1.2-0.6.2.jar";
+            "hash" = "sha512-Asd1yxXZK+GYXwl8GEIQdSxegI67ff0OFucVqW75ZLgA5bDJpWHBqoUoI7LlIeBT7fQWhlTKUaWysskTTcoPGw==";
+        };
+        _OpJrAiRT = {
+            "id" = "OpJrAiRT";
+            "file" = "JustQuests-fabric-26.1-0.6.2.jar";
+            "hash" = "sha512-HtNsj4+Uuc/h7XXH9e1X8IkH96ezpffC6dCJ3/c72GXIYwnm0Hy90uHeKaxRjKtNqAPiiqAUPyLzXfvVyijc2Q==";
+        };
+        _ROWLM1o0 = {
+            "id" = "ROWLM1o0";
+            "file" = "JustQuests-fabric-26.2-0.6.2.jar";
+            "hash" = "sha512-CTUlG2KyUQYyGURQeMwfMahx7UQaM5N0617SaRjSDOhHoqxV1yV1VufYUObBuf1hQTwuktiYVyuaDARoa2we7Q==";
+        };
+        _AwXkWQNt = {
+            "id" = "AwXkWQNt";
+            "file" = "JustQuests-fabric-26.3-0.6.2.jar";
+            "hash" = "sha512-Vv0GPkPhBBbepA4v/OikX7j+/wtR2cVL4/GlC1TPb3B9jqlASCf8rFor2vIpSp0RUs1TGFs1JFcZf3L3tq7Bpg==";
+        };
+        _edIDtaaF = {
+            "id" = "edIDtaaF";
+            "file" = "JustQuests-forge-1.18.2-0.6.2.jar";
+            "hash" = "sha512-fBjjXrFfCHOCS4rTHBeef9hqdkjUK9BTCwJ67KuMJZNZEXM+/kWYEjdpK+8nk93mGNGmiOJPzUOwaWxWNm7DuQ==";
+        };
+        _dBetVzLE = {
+            "id" = "dBetVzLE";
+            "file" = "JustQuests-forge-1.19.2-0.6.2.jar";
+            "hash" = "sha512-tAB2yzYC8nM5aZ+YaK4fkGyO/FY67hskIpiUWFJXor+6hYJLh/Q8KuxN7rq5JnW5yacmnJOHbN7HEMlujdkS0w==";
+        };
+        _L7bM4mwe = {
+            "id" = "L7bM4mwe";
+            "file" = "JustQuests-forge-1.19.4-0.6.2.jar";
+            "hash" = "sha512-66CCCrI2S+uwMf51eT/a9QTrd/T2cKAdAPnLsqv1KgIZU5TZ4AL3blPgnrOYyVm5WeZo/FKPU/1+3UFLbF01cw==";
+        };
+        _d0F8zUCs = {
+            "id" = "d0F8zUCs";
+            "file" = "JustQuests-forge-1.20.1-0.6.2.jar";
+            "hash" = "sha512-5MexKeL8dBkmMGSi1lVEpBazQfNHUgUQTDg1rrR9liosWmtQBC79d6VPlvLc/nMFAiwPIqTI7AjnpJoCv18AWQ==";
+        };
+        _xbXjOwk0 = {
+            "id" = "xbXjOwk0";
+            "file" = "JustQuests-neoforge-1.20.4-0.6.2.jar";
+            "hash" = "sha512-tuXampfccRi9YmKxxDVpzU8UwEMisrapsQNUwSz+TwIEsSIW+GnLsrEcvbzWF2pPLYSpIIMi/tu+PTurHoMTpw==";
+        };
+        _jrlQZMiC = {
+            "id" = "jrlQZMiC";
+            "file" = "JustQuests-neoforge-1.20.6-0.6.2.jar";
+            "hash" = "sha512-B7dOUxve/ZVPtrQOvUOP6EK7lGLYPSQ2wW5ye/WZiI4wqnexSNzFqcVjgHaZZgaiSD/eeHuQ4yB0FGA1ZP3FQQ==";
+        };
+        _Cagkk9jM = {
+            "id" = "Cagkk9jM";
+            "file" = "JustQuests-neoforge-1.21.1-0.6.2.jar";
+            "hash" = "sha512-D/E7OhF8W5xzk80Q9TPbAK7DDQ/r6i7+Kwlhriof0bJK3BbqPIb9jrtT8vvrNe0h+6xkvE9RtJUy4PcvwmpTyw==";
+        };
+        _KRYeao9Z = {
+            "id" = "KRYeao9Z";
+            "file" = "JustQuests-neoforge-1.21.10-0.6.2.jar";
+            "hash" = "sha512-6awHwC5O1YnKPsWZ86WS4VyP86WlwunHjK22QY31u1tY2afSGzvNRkhh1/g8K59MtrWZZeeafFwuH1UkcT0vEg==";
+        };
+        _Gw4s8Ijn = {
+            "id" = "Gw4s8Ijn";
+            "file" = "JustQuests-neoforge-1.21.11-0.6.2.jar";
+            "hash" = "sha512-zpzm0epwWzfcC3hFr951xOFDGD23ykFU1/5Npdz+QgqIrhj2c8oTSoXZFZxGo16MvUNbFOvoLV3KnjUTSYYeIA==";
+        };
+        _redQSkB4 = {
+            "id" = "redQSkB4";
+            "file" = "JustQuests-neoforge-1.21.2-0.6.2.jar";
+            "hash" = "sha512-y/Cvik5p7kMRF9rbjWGI9p9PcoqvBLye/DoZRAIdXnz7ke2A2OyCquTrLWgiqJpyYlt3NXJYJ/WN36Zy9xF+ow==";
+        };
+        _DpQJYShK = {
+            "id" = "DpQJYShK";
+            "file" = "JustQuests-neoforge-1.21.3-0.6.2.jar";
+            "hash" = "sha512-S/EBUmwIb2+WE7/0dCv76XFRVdDeuQkFprRwyI0t6nF9nn9m4tmRbJ4+GJihYveSHCeUImGX+f3QM4bgTmgOog==";
+        };
+        _9cBfm3em = {
+            "id" = "9cBfm3em";
+            "file" = "JustQuests-neoforge-1.21.4-0.6.2.jar";
+            "hash" = "sha512-W0MSwQAdfkAmswRXWV+pzI/HvPBQXxxajHTUwaPA70qdZsxanHeERUMfaX3FxkarMZqMwAn4H6pcEdPPjPN2UA==";
+        };
+        _B1PTvcEV = {
+            "id" = "B1PTvcEV";
+            "file" = "JustQuests-neoforge-1.21.5-0.6.2.jar";
+            "hash" = "sha512-jHIDPmU2cprtKoqiBVra2CX3yLIgnslPK5cux4nJpOgZm0qX8oWgC2jtW+A0sOetunfg5mUB506V++IkImGxSg==";
+        };
+        _AEjsCnFL = {
+            "id" = "AEjsCnFL";
+            "file" = "JustQuests-neoforge-1.21.6-0.6.2.jar";
+            "hash" = "sha512-F9Bwvifa6e4IO5eP4OX/uctDbnMetl/7Tn8jXfXg7w3xMhRMCcfY7BB6WX3/U0S0eba9JdL5Y1CqqZYjP59/pQ==";
+        };
+        _eTTxPOaQ = {
+            "id" = "eTTxPOaQ";
+            "file" = "JustQuests-neoforge-1.21.7-0.6.2.jar";
+            "hash" = "sha512-7s2xU8zZsH8AbSokpOV6n9phiKYNWis5icWnSsU7ouZ4DsySX6PqCUB/cXtgHR4FmU429YDV/dYwebtKtU1IcA==";
+        };
+        _eTdENq84 = {
+            "id" = "eTdENq84";
+            "file" = "JustQuests-neoforge-1.21.8-0.6.2.jar";
+            "hash" = "sha512-UeoVkhWEMgmVCKX/vo8pZg+hSHBDBilnfv23biyMfn8hjk76wZP9gG4+sooS33Jo1Us3Y5e28Bzz96DS6b4gog==";
+        };
+        _50DHuHpS = {
+            "id" = "50DHuHpS";
+            "file" = "JustQuests-neoforge-1.21.9-0.6.2.jar";
+            "hash" = "sha512-BuAuCnGijTZj7x5SsGvx0lH7O5QOYGbvXNZoqZy+Pe18MCznGlPL0krBmzArmGDdEq4eFxYrDfml8zGyhIzcVA==";
+        };
+        _UzvIakA8 = {
+            "id" = "UzvIakA8";
+            "file" = "JustQuests-neoforge-1.21-0.6.2.jar";
+            "hash" = "sha512-zaq+WlNANkz0PQpwTraXbbYu5q+Wtn4WtUsofDYh5PufwIzrEsSb5LZ3q94vuBKG0EHWH52U3QZpvoZEps2bzw==";
+        };
+        _lpaVcjJD = {
+            "id" = "lpaVcjJD";
+            "file" = "JustQuests-neoforge-26.1.2-0.6.2.jar";
+            "hash" = "sha512-h9iwH8ZLfl2Ur/UaSo8K1pNG2vM6B8RBDwavD50HiUTbnqBYcOhOc4dJcUIJzUENR/vrTuQr8yrUSpHsgjp9Ug==";
+        };
+        _SpqursNy = {
+            "id" = "SpqursNy";
+            "file" = "JustQuests-neoforge-26.2-0.6.2.jar";
+            "hash" = "sha512-FzIeJRNhixyiRQu+koGh0GV1lOGv3WTx77Sv6JoAoCvcU8m2ti1UuOwYeQzaelp0TOTaYazxeyUwAopB1SWhZw==";
+        };
+        _hkqNtsBE = {
+            "id" = "hkqNtsBE";
+            "file" = "JustQuests-plugin-bukkit-1.19-0.6.2.jar";
+            "hash" = "sha512-0jdU8s6QlwVmOFFL9iMGqs6sEXDxv25HSxz4X1tGUh5GuoFSK8qIzXYftz6y+o71Jwhkqxa1BfFb/541u157Jg==";
+        };
+        _tPqFAUjB = {
+            "id" = "tPqFAUjB";
+            "file" = "JustQuests-plugin-bukkit-1.21-0.6.2.jar";
+            "hash" = "sha512-sPAnL3WoHu6AFo+PSem0+SgiTe4R3lW1GkgzMXa+MbPWZedbOBOl/l/f7+5yrEk2zIIeJoi6W5HOhT+lbDjjIQ==";
+        };
+        _lzVULrzE = {
+            "id" = "lzVULrzE";
+            "file" = "JustQuests-plugin-bukkit-26.1-0.6.2.jar";
+            "hash" = "sha512-NXslKTAhXybo0V4xdKpYkJnQndek2Qgda0AYyeRNvXAQm+tLFLOfDoZ3uZsW3dd+SqZzLdXs0sfrqytL8E4/gQ==";
+        };
+        _mtO44lAW = {
+            "id" = "mtO44lAW";
+            "file" = "JustQuests-plugin-folia-1.19-0.6.2.jar";
+            "hash" = "sha512-QPAJQyuUoMXULZJCp/oprXmHeKFyTTtPMzKgwhMq0JfykCNwUOngaflCJr6vje7bcE6hKl2/6G/PKRNc019UFg==";
+        };
+        _qc79df7s = {
+            "id" = "qc79df7s";
+            "file" = "JustQuests-plugin-folia-1.21-0.6.2.jar";
+            "hash" = "sha512-l8WE/atDrQmcQopaPr6rjK4w/UmA2ajpOf9dDAXKlkFSaReovpa+pYUS6Ni6XuVgrfSGLgumHK3GyG31fuRQzg==";
+        };
+        _OpOioPYE = {
+            "id" = "OpOioPYE";
+            "file" = "JustQuests-plugin-folia-26.1-0.6.2.jar";
+            "hash" = "sha512-uDZ5vlo9aHzuJcAr7PIDHkMoENcTwkNEQf11rY/vM/SLBZTYgoH3fzOBMGoFF7g+zGo48uxEXxDSEdVQdZXwVw==";
+        };
+        _chdZ9m2C = {
+            "id" = "chdZ9m2C";
+            "file" = "JustQuests-plugin-leaf-1.19-0.6.2.jar";
+            "hash" = "sha512-HnOzKFWzw6KAKcehrgUfBAwA8Zjjhxsmo7yPW2Y7IZawmvFvqmH8Oba0xGRa7yWwYKXcINdTFU28JK45vtZiQA==";
+        };
+        _WTZrj4fG = {
+            "id" = "WTZrj4fG";
+            "file" = "JustQuests-plugin-leaf-1.21-0.6.2.jar";
+            "hash" = "sha512-Cl6nX9IFOlct0xO6oGrRjS0eaa5FYJfHWiaPSqMmmXxSZ4L/N4h4S829zS1ZNLwQFFP/CzYtKYZcM/s5+hB1gQ==";
+        };
+        _ySuSrcgi = {
+            "id" = "ySuSrcgi";
+            "file" = "JustQuests-plugin-leaf-26.1-0.6.2.jar";
+            "hash" = "sha512-iruWCWtSpUsL+Oklg/xwyEbaYLhvf1i/gSr/IYLvtDR8xiFmuoPy1Yj8kzoyc/OL/0GlNGHjdMxNoUrYSQGwbQ==";
+        };
+        _FcoWrItF = {
+            "id" = "FcoWrItF";
+            "file" = "JustQuests-plugin-leaves-1.19-0.6.2.jar";
+            "hash" = "sha512-w8JPfSniEXWewdu/SUrChHlzqCRxV6dNt5hu3CnHpQdkb/fn3TZ6VEkzhFsqqm1wH/bGQRW+v9Sa0AQDRZBrGQ==";
+        };
+        _CyeVBLkD = {
+            "id" = "CyeVBLkD";
+            "file" = "JustQuests-plugin-leaves-1.21-0.6.2.jar";
+            "hash" = "sha512-6sWqnyrGCeIdhx//G+4oRvyGgBh7p2KrfzBo95DjXLiLlRVHQsWwOkx72yk/bl5yDb/AUWaV2QPV5W1H6nQ3QA==";
+        };
+        _USt4ZdQT = {
+            "id" = "USt4ZdQT";
+            "file" = "JustQuests-plugin-leaves-26.1-0.6.2.jar";
+            "hash" = "sha512-nfkM2TLdajl7fs9v03GAj7iYaCfE6GncS52FCD8b7SMY4goFH4iCe59G0xvgaU+iO1cBhdDbFDCsySdF93p87A==";
+        };
+        _z2e3SglS = {
+            "id" = "z2e3SglS";
+            "file" = "JustQuests-plugin-paper-1.19-0.6.2.jar";
+            "hash" = "sha512-uksE5aJG9zy+YkWnU9HXaBCbGJIcOsYXLNgiUwDNty7EnrwNoyQo7dAITaGWMDZIkdRmqKRc2j+z/5gJTdNpoQ==";
+        };
+        _II2TLPP5 = {
+            "id" = "II2TLPP5";
+            "file" = "JustQuests-plugin-paper-1.21-0.6.2.jar";
+            "hash" = "sha512-1IahxfR41W4W02pIUjWZCYqKLhZNJA9rssXZ98NhszOCb2YAyC7XSRdOHd4slv/SRYGSQpPPgFz805e1IHPmmw==";
+        };
+        _dRd4ybzc = {
+            "id" = "dRd4ybzc";
+            "file" = "JustQuests-plugin-paper-26.1-0.6.2.jar";
+            "hash" = "sha512-WjM2oKBgwrjAlRqhqJCrpuWfPdYedrvK3Fe9iK7RhMkEM7EvvAyy/ee1rAprc56Wn5qieMrh34xqIwGqPDj7sQ==";
+        };
+        _Vi34BQZZ = {
+            "id" = "Vi34BQZZ";
+            "file" = "JustQuests-plugin-purpur-1.19-0.6.2.jar";
+            "hash" = "sha512-rohSRNGhL/P5A8H4LilPRBBTf/KW9XPg4okOOm37jH1ebzFoTBLXING+f0Mjw0W+7/fLgRa4UoiP31CXBJfErw==";
+        };
+        _ufzbzerv = {
+            "id" = "ufzbzerv";
+            "file" = "JustQuests-plugin-purpur-1.21-0.6.2.jar";
+            "hash" = "sha512-En9z6IO4+4BorFEFa3xp/q3meJF6Hm+klBt1L4dKmPJV53KhoLkCzwYo8ma8WzQLAOfza4AsAontdAlk8FmJVw==";
+        };
+        _ECNJ8pEG = {
+            "id" = "ECNJ8pEG";
+            "file" = "JustQuests-plugin-purpur-26.1-0.6.2.jar";
+            "hash" = "sha512-Ga0+Wf4po4PCcqmgboIZSxwN5kUV56JCkOMk3VCnvVAkMw/kQ2c9rEH1+7Vv0fOu+psoqSacJ5ZFGxDD0Y19OQ==";
+        };
+        _5BcMvHRD = {
+            "id" = "5BcMvHRD";
+            "file" = "JustQuests-plugin-spigot-1.19-0.6.2.jar";
+            "hash" = "sha512-7Ku/H+ksOXARgODnwOLRDMLwUUwGLboiKMBc5ZfO33lTKwy/pYoE1ULb989jubqniZsgQRLrtPCN7r5ze0vgmw==";
+        };
+        _RlY8MnG0 = {
+            "id" = "RlY8MnG0";
+            "file" = "JustQuests-plugin-spigot-1.21-0.6.2.jar";
+            "hash" = "sha512-FwPj6qVXZW+phGqMUxzyCwVYMEC0+CPWzA+mQTXR8qcWyjahqruMpQI9MBLClgjN5FgPdTkUSmJTo61DeWwTNQ==";
+        };
+        _ps1HBjaA = {
+            "id" = "ps1HBjaA";
+            "file" = "JustQuests-plugin-spigot-26.1-0.6.2.jar";
+            "hash" = "sha512-o6dGxvA9tap/uWjHUPgoARHhHigpo8TuxeXPGnD6kZaiPpxwq2biVSQ3wNETHY8M/OdYj+bSyDhfAwDND6oSgg==";
+        };
+        _bnaGHHNd = {
+            "id" = "bnaGHHNd";
+            "file" = "JustQuests-fabric-1.18.2-0.6.3.jar";
+            "hash" = "sha512-dMdBZgnBrjjIy7z4mylLz+fmPoKqlg/QmGhQgyI5DcOMSwntiuWOieVrJNWQBmu3abqkNFEl6s6bQ6Tv9f+IUA==";
+        };
+        _515MVwCt = {
+            "id" = "515MVwCt";
+            "file" = "JustQuests-fabric-1.19.2-0.6.3.jar";
+            "hash" = "sha512-/2tzTLdBX6WnWFFohn80zrh7YK1QC0njo3cc7uY9DQw0rExKkXy3kL6DIDxtXCXnu4q0qmfddIT0134LMOlnkw==";
+        };
+        _5Yju4MAY = {
+            "id" = "5Yju4MAY";
+            "file" = "JustQuests-fabric-1.19.4-0.6.3.jar";
+            "hash" = "sha512-EN6Y1t7Q/aSKRCva6e9gFkUmZOV5vs13GwZvcajjaXOOOMmFqraHjHiPApQEzS9/tLWpiZ7D7uvTDYrUKQSynw==";
+        };
+        _rZwfHQmy = {
+            "id" = "rZwfHQmy";
+            "file" = "JustQuests-fabric-1.20.1-0.6.3.jar";
+            "hash" = "sha512-74k324UERFTSkIuFXVR5QOsyEAPWygl5amzACCfxR5SgwXv00OCFsStvy1F7fr3N2eaREHPjWse/me++iRuNAg==";
+        };
+        _9fKqmgso = {
+            "id" = "9fKqmgso";
+            "file" = "JustQuests-fabric-1.20.4-0.6.3.jar";
+            "hash" = "sha512-DGeNJ7TPlrHO2SLx98puapdr2N7lzhcYzSnXvmKkvAaU7NieggFGGe0WDE5GjBhqYUyapNmWMWGYpRye/J+baQ==";
+        };
+        _YskaWShc = {
+            "id" = "YskaWShc";
+            "file" = "JustQuests-fabric-1.20.6-0.6.3.jar";
+            "hash" = "sha512-3l58lIxewX5hF/Vmq6CeCP94HF5eUixZD7qciw718+n2xab5vE6ujDNWFCqYwXJxrGyRfYzrgfext5f7BnZ/vA==";
+        };
+        _7b6vp0nm = {
+            "id" = "7b6vp0nm";
+            "file" = "JustQuests-fabric-1.21.1-0.6.3.jar";
+            "hash" = "sha512-qJTA2i3LAO3UpWm7NcdzpOU28EZDiuc2wx1pjyydazAZGpco4uFupyuaJDD5kirs2T1oaX9obExfgg7r6eYDFA==";
+        };
+        _eZOB3Bc4 = {
+            "id" = "eZOB3Bc4";
+            "file" = "JustQuests-fabric-1.21.10-0.6.3.jar";
+            "hash" = "sha512-tOYbPZ3+x3UD5jHzyuGNMxoN5NdEujpWtgSMmE8Ia3+Wo+mtQMfjKcHfMa8RZ2XTA13Z2Her6UwytehutBhk9g==";
+        };
+        _2aqB95qF = {
+            "id" = "2aqB95qF";
+            "file" = "JustQuests-fabric-1.21.11-0.6.3.jar";
+            "hash" = "sha512-295O3WaQ2fwyflgtdM1cWKzX2I1bFsr7NRB2eGgSj0jvTssCLBfRrroePIq/X1iZFJvWLoD7ErPMXEKTqAEbEA==";
+        };
+        _kgOMs7Ik = {
+            "id" = "kgOMs7Ik";
+            "file" = "JustQuests-fabric-1.21.2-0.6.3.jar";
+            "hash" = "sha512-vgsvHduBMfn28nzlY5BvXFf26zkndoWcpyS+Lp4Fme00dWhDXTjYW/95b7FSNiVXNPdV1D6yb+/hn+ld+vjiIA==";
+        };
+        _dWBjdwNT = {
+            "id" = "dWBjdwNT";
+            "file" = "JustQuests-fabric-1.21.3-0.6.3.jar";
+            "hash" = "sha512-RKRh7XAQJhmk4RLcEkS3VIRaJINWAPsjHRM0sdqIcV9qyi05R6jH03IM+4CHc3EvKwIoDIDfaxMWWQn7p268Bg==";
+        };
+        _7Eyetxny = {
+            "id" = "7Eyetxny";
+            "file" = "JustQuests-fabric-1.21.4-0.6.3.jar";
+            "hash" = "sha512-Iz0To0DQzjuzgDoKrJwGU4exn8VzlRlZ1wmLoB6IX3H1Vvf0wV7/x/8tsnl4xKuyRfTKPHIVYWZxZXlYWKJGaw==";
+        };
+        _LxbGOLFx = {
+            "id" = "LxbGOLFx";
+            "file" = "JustQuests-fabric-1.21.5-0.6.3.jar";
+            "hash" = "sha512-8OPKnrwhViCoMTmG6M2MRXpYszHYlMdLUU50GYSj+VmaH7tOkkl6kDWuUG6URBWzUBcvyrq7Oo0r3ulCnRehZw==";
+        };
+        _1xrmsAr1 = {
+            "id" = "1xrmsAr1";
+            "file" = "JustQuests-fabric-1.21.6-0.6.3.jar";
+            "hash" = "sha512-rQcfLUZiYOwCuaWhGFZpPKIpmIFDf6k7od39XN/4l385Xyz1V29+GBpOFMWSkiE14KOmlRYvrCaGLeFJpwEKbw==";
+        };
+        _f3v0ezUw = {
+            "id" = "f3v0ezUw";
+            "file" = "JustQuests-fabric-1.21.7-0.6.3.jar";
+            "hash" = "sha512-VXO5W+jDn865ifx2xaa+1C1YCY7Z61CmS+las87hBmG+lxv0AnA/QIh/WBxj6m+4zFfnPHtDV3O+WsPOlF+TGQ==";
+        };
+        _72SrLEkX = {
+            "id" = "72SrLEkX";
+            "file" = "JustQuests-fabric-1.21.8-0.6.3.jar";
+            "hash" = "sha512-oF4WUyc8OCMAcJI2VhQTCeu+Uuj8iHXPr+M63rhRJu5lCsJN89fgyxLxI829AbdAqkJQuzn5hR6TvihqaIcefQ==";
+        };
+        _YXNBkeB8 = {
+            "id" = "YXNBkeB8";
+            "file" = "JustQuests-fabric-1.21.9-0.6.3.jar";
+            "hash" = "sha512-AQ+rgK//BOmxv3f8jIidmb2geS32mzfjNkF+7uxE1nq49dVpXk0KrdvHHnz8J4U7PeA9jEvR+uc4EfgTQ8Y6Cw==";
+        };
+        _bpLFpulJ = {
+            "id" = "bpLFpulJ";
+            "file" = "JustQuests-fabric-1.21-0.6.3.jar";
+            "hash" = "sha512-qssgzOB9P29tYV5hHYlr1nS1xrIpmUPHM0LRKjcEW6P+jCy3Jw3K7B+LeHDy1kEbOQYUej0Qe5n0NlTypvUIYg==";
+        };
+        _yFA4pkhL = {
+            "id" = "yFA4pkhL";
+            "file" = "JustQuests-fabric-26.1.1-0.6.3.jar";
+            "hash" = "sha512-ARRiYSJ+Hp8zfkoI72VLDEewJ014l1o6F91NPE9Hpyxg6WJwLl9bSsQeNMpWJY8kp+U7hYHTR4jCOP3M5r1fMA==";
+        };
+        _LisRml0X = {
+            "id" = "LisRml0X";
+            "file" = "JustQuests-fabric-26.1.2-0.6.3.jar";
+            "hash" = "sha512-cYqtxNqiV2GxqdjKqtHPy+/xJlt/6BeFqTM/12KnN/988FQ4j1hKeJ5rUx7CYzuVaXQu6jmwGxQTmbR7yChTXA==";
+        };
+        _LIlvtkCs = {
+            "id" = "LIlvtkCs";
+            "file" = "JustQuests-fabric-26.1-0.6.3.jar";
+            "hash" = "sha512-+F4dC3N1rG5luo4LfdnuP8zuXUMDNnXANZkuAZCuqSuJRgjWRWpP6CakDJhMndOGFrcVli0u2pkaqhXD9PNrlw==";
+        };
+        _VoM2jJnj = {
+            "id" = "VoM2jJnj";
+            "file" = "JustQuests-fabric-26.2-0.6.3.jar";
+            "hash" = "sha512-WKTJen9MzBBvSsq5bnVH0nkvDHHD1Qeiga8EaE5e56/ALAGrj83gffYAt/Ne5QlDyQ/THJ6zNGOp4pAN/qx+NQ==";
+        };
+        _ZDtaKFnb = {
+            "id" = "ZDtaKFnb";
+            "file" = "JustQuests-fabric-26.3-0.6.3.jar";
+            "hash" = "sha512-EZbp2SSysfvJSgSHiY86WVoslob+sY2WoNt17S9QEywZRaLj8fLoIclBp2yXyysBI2Zkej1ld6/zgxRaCNYX3Q==";
+        };
+        _yeBnyB3C = {
+            "id" = "yeBnyB3C";
+            "file" = "JustQuests-forge-1.18.2-0.6.3.jar";
+            "hash" = "sha512-awWJT/fXfnCelRUCiP3PbN1e98C3cj8RAK1Ys+50rUrrIgzpxui+4lexNOq1IEDUjFG61b+DkXLqwj7FcCz1Zg==";
+        };
+        _pUWYakbT = {
+            "id" = "pUWYakbT";
+            "file" = "JustQuests-forge-1.19.2-0.6.3.jar";
+            "hash" = "sha512-SBKUGkSIYFBsutASd04o8XqsOh5+FMCxu5gyZ9zJx08gdHy9NSHAbCnlV6J0Md2KvTYV4KrP5IVDeoGnkJBDBw==";
+        };
+        _uJ58r10L = {
+            "id" = "uJ58r10L";
+            "file" = "JustQuests-forge-1.19.4-0.6.3.jar";
+            "hash" = "sha512-x2tqdAP36QWLMIUTZBmf4+Y57erf5TOV2j4RYH9RUZObD6SMa1770oDVeLEAnY7zTPu4UP6RdjAhmwTYk9LAjw==";
+        };
+        _ozBRvJCN = {
+            "id" = "ozBRvJCN";
+            "file" = "JustQuests-forge-1.20.1-0.6.3.jar";
+            "hash" = "sha512-cawmn1C9i2lI1v7rYNTmzNPygm9yfYIHktCdjM1YT0gzaXPl6BXP+kbu81OPJMw3ZlmJIseucjrIPCg4hwufjA==";
+        };
+        _KiGzuitx = {
+            "id" = "KiGzuitx";
+            "file" = "JustQuests-neoforge-1.20.4-0.6.3.jar";
+            "hash" = "sha512-qTRdnd6h72c/5Nw5eh2JxFPiUkb9sjc4CQjmz+zvSoFO1b0ihmin4MIZhSGRnFf0m+TPrethJ/cQpzBBoHuylw==";
+        };
+        _Itq699oo = {
+            "id" = "Itq699oo";
+            "file" = "JustQuests-neoforge-1.20.6-0.6.3.jar";
+            "hash" = "sha512-vK4aU9MYTYgw+e7ZmeOLPnnjckWeOq5n9IJHfvX+V4kLt6r7zEVGL5T45mlztDUnMyYViCeDNjtdyZDmGSRu+A==";
+        };
+        _NCuacRJk = {
+            "id" = "NCuacRJk";
+            "file" = "JustQuests-neoforge-1.21.1-0.6.3.jar";
+            "hash" = "sha512-aLHyIloqiUiExYpssmYxPzvmnwn8fGCD2Ul79YJVKzEgqXB8QZbcydKB/elINoeaGgDaB/ESidSAEIu0kjbi+Q==";
+        };
+        _lOoBUNdl = {
+            "id" = "lOoBUNdl";
+            "file" = "JustQuests-neoforge-1.21.10-0.6.3.jar";
+            "hash" = "sha512-9SGcmmqc0Tvx1gI2JPVQtZMNzOUfgXKtCcysDP2+n53xvvf005Ll/YMJYMuT2d3A3yZS8t7Ktdudxyfdzlw//w==";
+        };
+        _D9mqqWdO = {
+            "id" = "D9mqqWdO";
+            "file" = "JustQuests-neoforge-1.21.11-0.6.3.jar";
+            "hash" = "sha512-/i218456xzCmZ0w+6CcN/5zUsw1QrciXwtInNJqDLMLq43T1wMOtTs3FGexi0ubd77xpj/y/KpQ8zgf7tmNtJg==";
+        };
+        _4ATUCyxi = {
+            "id" = "4ATUCyxi";
+            "file" = "JustQuests-neoforge-1.21.2-0.6.3.jar";
+            "hash" = "sha512-Uyp2N96AE4wqeOlulXbx48R0cdtZb7lJlxUj6pFRO5X7jxRFie/FawTuYbP42fT3sipdLpFtrgsnbOYwpXqFbg==";
+        };
+        _GdBYTcQW = {
+            "id" = "GdBYTcQW";
+            "file" = "JustQuests-neoforge-1.21.3-0.6.3.jar";
+            "hash" = "sha512-kMGBypBeLs6eyVW/dYm4hkijhB15rxiAi5+GP1NV+7PZKtmA5UgrzLHwhqU2gIKetPiwwCGGZKcQ7MnU1rVVXA==";
+        };
+        _WZE7XTtg = {
+            "id" = "WZE7XTtg";
+            "file" = "JustQuests-neoforge-1.21.4-0.6.3.jar";
+            "hash" = "sha512-XxDab/EgL3e4y2inogtsuZInqEaE1rJSeoR4wGpSF6qj3K1dLFzSzCXJY3xqe1sD6WQ0UxEE7vuSoYiosOjB9g==";
+        };
+        _DAuAJsFr = {
+            "id" = "DAuAJsFr";
+            "file" = "JustQuests-neoforge-1.21.5-0.6.3.jar";
+            "hash" = "sha512-vc0ykYNeBU2R94wkUYwRra51YRbRQtmjQ0PMDJpoV0GfqxfcKWC7HSJZb1Q1nuKntEYprmVKaaj13hVW9KO6iQ==";
+        };
+        _GIePmGDB = {
+            "id" = "GIePmGDB";
+            "file" = "JustQuests-neoforge-1.21.6-0.6.3.jar";
+            "hash" = "sha512-JFXoYX412DVL+rY8+k9mLecxV6udrEAD9fv3/FCXeR4hO4kQ50VN+9zMHbvBAWSnzACXq8U4+lsqSXc2lHUOxw==";
+        };
+        _VZj1qWVQ = {
+            "id" = "VZj1qWVQ";
+            "file" = "JustQuests-neoforge-1.21.7-0.6.3.jar";
+            "hash" = "sha512-q/dE8pX16xte393fKkr/uEFpXLZMBK9mQv1CyF5M6W78cJ2/jqpTUvkvEa/NErIjd6PDBE5rteiipNXOHkFH0w==";
+        };
+        _7CdteEu4 = {
+            "id" = "7CdteEu4";
+            "file" = "JustQuests-neoforge-1.21.8-0.6.3.jar";
+            "hash" = "sha512-xFUSkNvATgFkaFmN1wyz1UFnTNHk5Xi7aphTUfCEalMqoG6kw4jix9BwFuzXjP4m15u67jxLDDENdmml86Zf1w==";
+        };
+        _kNZz1SEk = {
+            "id" = "kNZz1SEk";
+            "file" = "JustQuests-neoforge-1.21.9-0.6.3.jar";
+            "hash" = "sha512-hK0eMJRkIn+8XHiO9C7YaxTlqU3rzrtFwjYznJE7Z4e2bqa1hnwmKuW4a8JBiNnA4gFdBspACDgRWJxQ2QCLXQ==";
+        };
+        _I8aesAqP = {
+            "id" = "I8aesAqP";
+            "file" = "JustQuests-neoforge-1.21-0.6.3.jar";
+            "hash" = "sha512-U1TdPnkGGfEmIwoNS4nvz9A6sXCbtbI1fECX00uzh4lD3+BaSckOJQdLoh8G0MKlFgwELkwxHnbyWxesIYoy0Q==";
+        };
+        _ZCEsIsgW = {
+            "id" = "ZCEsIsgW";
+            "file" = "JustQuests-neoforge-26.1.2-0.6.3.jar";
+            "hash" = "sha512-2XFF+di5+LOb2BrfywxMjguLc6w+dSOan1VCQg6mZKd03IEHuh1o4zeEpHKa/FJSvfzrn1T3Nh7NM79tEPXcPg==";
+        };
+        _bbKM4DLi = {
+            "id" = "bbKM4DLi";
+            "file" = "JustQuests-neoforge-26.2-0.6.3.jar";
+            "hash" = "sha512-y1hULE9f5n9XT1AQKNxe7a7RbygjgHSYgI4yHVhnHdMwzSEUQAnXv7qYaqWo5CNuk3kQBPrCUJ9kya8xFF/pCw==";
+        };
+        _NqO2q0s9 = {
+            "id" = "NqO2q0s9";
+            "file" = "JustQuests-plugin-bukkit-1.19-0.6.3.jar";
+            "hash" = "sha512-nc6Epxrp6uQ7wdptzSB+EIQV+eZc7aC/rqMqJL53jnA2XaNma+ioFqy04t7pnnswUkQsgNukIlAVflPvVQ9u1Q==";
+        };
+        _Qd6Dfxji = {
+            "id" = "Qd6Dfxji";
+            "file" = "JustQuests-plugin-bukkit-1.21-0.6.3.jar";
+            "hash" = "sha512-oXMewDzTj0nDQ+XjMMjuWqhc57jvVRJU7/kxscXN+UIBUTXS1gvAHYXG3dvZ555S9pm2hGi4ypD/OBaDtnegcg==";
+        };
+        _et2FJGyy = {
+            "id" = "et2FJGyy";
+            "file" = "JustQuests-plugin-bukkit-26.1-0.6.3.jar";
+            "hash" = "sha512-bAxujRddWw9ebiDIh7VpuQxviJYo7hHXIRs4rHCnCao/GbnYm3GFQQOAlmverE/OdEQe59YAh0hdjIW8UZ/R8w==";
+        };
+        _oqFjr6Sf = {
+            "id" = "oqFjr6Sf";
+            "file" = "JustQuests-plugin-folia-1.19-0.6.3.jar";
+            "hash" = "sha512-EXZswFn3cfFjmUv+IJ2VtnerNYuMTZU8zMuRUBhg0MWfnNDiB9EaP6GYFd8Pb85bstZm8gB/iULFIGqFtG+Qtg==";
+        };
+        _yGJp8LvC = {
+            "id" = "yGJp8LvC";
+            "file" = "JustQuests-plugin-folia-1.21-0.6.3.jar";
+            "hash" = "sha512-3HEyamnHy/8YdoT5sri1ky0jvacMq/xz2TdQh5etzFgh2tgt9JoSOvfqGL1E+Mb+7rRfmX2so9LKncgJmBeAUQ==";
+        };
+        _kgCzILjR = {
+            "id" = "kgCzILjR";
+            "file" = "JustQuests-plugin-folia-26.1-0.6.3.jar";
+            "hash" = "sha512-S6sh454pjjgIdUNBdgW1g+wACpJFBKezkdi6BcdOYVbSxgULl5OEeI1GxkP2WzP23M4gRjPzw8pS2dPJNk7Vjg==";
+        };
+        _NbKe0vi1 = {
+            "id" = "NbKe0vi1";
+            "file" = "JustQuests-plugin-leaf-1.19-0.6.3.jar";
+            "hash" = "sha512-gKFF2nV4xA0tgkefqVemTfCl3ZRKzhp2qbvUikxC5e7T3IGquEc+XsGEnnZ9Sue8eC94TX8Ve6wq3wx0eKmgXw==";
+        };
+        _UTssULnd = {
+            "id" = "UTssULnd";
+            "file" = "JustQuests-plugin-leaf-1.21-0.6.3.jar";
+            "hash" = "sha512-fNk+KVmXJZVLbz+WHtq+0pLZjljpS2TeuOa0uAC+CPRV8iidR224YnVIk13pXUkNHs2vw5zIb1TL8ENo7G9ZjA==";
+        };
+        _SeV3Tyjq = {
+            "id" = "SeV3Tyjq";
+            "file" = "JustQuests-plugin-leaf-26.1-0.6.3.jar";
+            "hash" = "sha512-JHavIdseCOZXeNw/f4KfEocGFyKTxKM0pf5gM6VI6GtYh8Tsz/699s8LI9ygqpQosobajtvUAzUR+uHZwM5r6A==";
+        };
+        _6xAQOFNg = {
+            "id" = "6xAQOFNg";
+            "file" = "JustQuests-plugin-leaves-1.19-0.6.3.jar";
+            "hash" = "sha512-5PqXWUMz86tNZAwnjKp9k7G68jzwJOn4rUunwqm7swipYbAn+hbYrLrAcSMJGxiCXedOCRYcaElY2FfKaZUaww==";
+        };
+        _qU6E8hMq = {
+            "id" = "qU6E8hMq";
+            "file" = "JustQuests-plugin-leaves-1.21-0.6.3.jar";
+            "hash" = "sha512-twlp1dX1hW8WW0HbflZ1GIT7emwf6Hozb+hwynrvnV851CZOMgMNfEqOuawo819B1d6sBt5Qq5AcGFP0eUmfCQ==";
+        };
+        _qbV1hY2C = {
+            "id" = "qbV1hY2C";
+            "file" = "JustQuests-plugin-leaves-26.1-0.6.3.jar";
+            "hash" = "sha512-Q3UcK04jacvJ6A3vVMr41xqjO0utyJ3gBP9cLsm3f4gKG1xzUtphheWd+2V0JurpSMsUxw9wcnFUFIeGv0S5tA==";
+        };
+        _UzSeGxxq = {
+            "id" = "UzSeGxxq";
+            "file" = "JustQuests-plugin-paper-1.19-0.6.3.jar";
+            "hash" = "sha512-dZVWzQ2gd7MsiRQ3tiJYzfIlWklryeKIw4+fbHXlPIuB1L++0Na3aOnnkk3418WG5TwgeK9Cz+0nDl+2Wr2UQA==";
+        };
+        _QVoduwgb = {
+            "id" = "QVoduwgb";
+            "file" = "JustQuests-plugin-paper-1.21-0.6.3.jar";
+            "hash" = "sha512-x7ildYlIEI34DFTD6f1PRegQVf5Y3POxsMQVx409769eByXv9yQfEd8A7u8lkk43ExNxMHDA1bHIE1AKFL5KOA==";
+        };
+        _2tjyGJw6 = {
+            "id" = "2tjyGJw6";
+            "file" = "JustQuests-plugin-paper-26.1-0.6.3.jar";
+            "hash" = "sha512-T+hJfgH0SQ8s/9uf7udB9JXsvqb40HiWtgzGXd//EI5ZqDcSZtJan7wsIsrKMgMYtdcGF9+DtqPJunsv+S1kUA==";
+        };
+        _Ug1nrQ6v = {
+            "id" = "Ug1nrQ6v";
+            "file" = "JustQuests-plugin-purpur-1.19-0.6.3.jar";
+            "hash" = "sha512-pSkp9KL1aMHf7dgVvd5adUAdUCRLMexbieUQ1nGU+rBeFSaD4h/HwL+oRkCsbFj+4G7WzOhR/z4aVHy6iKytOg==";
+        };
+        _zbGEXBnt = {
+            "id" = "zbGEXBnt";
+            "file" = "JustQuests-plugin-purpur-1.21-0.6.3.jar";
+            "hash" = "sha512-+qKjQU4VynGbjEomxMNwx5YJJLVLKJg2ZwdqbQBpUQmDkzC+ST1cJZ+6c/JXIlD5pTHHE57ftGUNQCM75Pzq5Q==";
+        };
+        _hZ8FI2cw = {
+            "id" = "hZ8FI2cw";
+            "file" = "JustQuests-plugin-purpur-26.1-0.6.3.jar";
+            "hash" = "sha512-Mjd75/4Azw8veje9oN0sb0xIn+ddgV5BfkxrbEjl/W6foFqBAbswjSquNd5D5lUe0hZuDqLNvHQLXeor7Wk6FQ==";
+        };
+        _T1vRwBuK = {
+            "id" = "T1vRwBuK";
+            "file" = "JustQuests-plugin-spigot-1.19-0.6.3.jar";
+            "hash" = "sha512-DHLXP73Tkdha5w2drivO3Lp/m8bSc1PAIDWdXiTXPnXohLc5rDzzuL5hboisB9mHeZj7CxunJm56BUDj7XAhzQ==";
+        };
+        _spEyEz0U = {
+            "id" = "spEyEz0U";
+            "file" = "JustQuests-plugin-spigot-1.21-0.6.3.jar";
+            "hash" = "sha512-eSfkyoBwDQNzPkJII0vW/TNT3SdED13ghV1xMnCkV4MalpMgmpofj4sp8TAM1HekNzua3CDdD8GsNM0Q9mUJLA==";
+        };
+        _6F2BHWBg = {
+            "id" = "6F2BHWBg";
+            "file" = "JustQuests-plugin-spigot-26.1-0.6.3.jar";
+            "hash" = "sha512-W+39jgwXsIuew/mXLSzNtN/+94BnyttAlyasODQGWO7K4h5zC981bEQQ6QQPPaHcr4g8FL0zYlO7ToLFN+UsBg==";
+        };
+        _41m63HNP = {
+            "id" = "41m63HNP";
+            "file" = "JustQuests-fabric-1.18.2-0.6.4.jar";
+            "hash" = "sha512-Jp1b6xGHQveEMzXHd0vZmgHLib2hwvg43lyA/zemCLYOYPdGtLO+ONp0vO1o1BBZjr8TcZ0yS4U9m7xz4GdKEg==";
+        };
+        _eyHZoM18 = {
+            "id" = "eyHZoM18";
+            "file" = "JustQuests-fabric-1.19.2-0.6.4.jar";
+            "hash" = "sha512-oqwfsI4RSV5TQywCNgvY165X4D3Qh38DfYl6YKizbuR5+050W8M3cKrythBe/h6lCxgrR8UQgOswqgYCLFERxA==";
+        };
+        _FFABymrV = {
+            "id" = "FFABymrV";
+            "file" = "JustQuests-fabric-1.19.4-0.6.4.jar";
+            "hash" = "sha512-WeS8Czy3yrqkbD8QgmnAcdS4yQOBGFy2NNofjUx1Bg68VTwZaFXzA4rjXK4MLCh60WbcQxDdGeGeHXuq0JStNw==";
+        };
+        _vpTQaLl3 = {
+            "id" = "vpTQaLl3";
+            "file" = "JustQuests-fabric-1.20.1-0.6.4.jar";
+            "hash" = "sha512-QPrNkXNKFR40y2KIfPnfAD9vjrgU0YLSdj1Svor2YCK8wtQyI4Qczc2d7Ib4P6hJ4SGhbWoxI/vtY2Lm0eJd5A==";
+        };
+        _ohQqtXU3 = {
+            "id" = "ohQqtXU3";
+            "file" = "JustQuests-fabric-1.20.4-0.6.4.jar";
+            "hash" = "sha512-IO7pZESUWqgj6B5wdqwbA9Cr9JN/yg2UZKqNFPLXL18OpNJPMFXHQR5RQorNBNp2KhPT9p0VdElkCnyog86cqg==";
+        };
+        _McHZWZYn = {
+            "id" = "McHZWZYn";
+            "file" = "JustQuests-fabric-1.20.6-0.6.4.jar";
+            "hash" = "sha512-XycnNvx6VWBPsxBYX+Qr1u023WJEqECY8W6tM+nOUy2e0DCbYYAaWewtg5iuqGlFmEpMxJnVIeVfKnXk+AiBtw==";
+        };
+        _RsfaDdjj = {
+            "id" = "RsfaDdjj";
+            "file" = "JustQuests-fabric-1.21.1-0.6.4.jar";
+            "hash" = "sha512-nepQ+L7d+FMDcdZEqNgsmnzVby/sKDaiSOQutQ+6VJHtmbnF8Pz15/66miQ//EekBK1WWRj8z8eMBNWo9jQGQw==";
+        };
+        _SVjiPTyT = {
+            "id" = "SVjiPTyT";
+            "file" = "JustQuests-fabric-1.21.10-0.6.4.jar";
+            "hash" = "sha512-YsItFn2jIBe/RbZw8WeQfw/Li3xi7sI0076HGIPswvgwhKdwTN3VQ3mA+hKurBEFMvP/y1BKILHI6XZKMwumOw==";
+        };
+        _R6a9hvX8 = {
+            "id" = "R6a9hvX8";
+            "file" = "JustQuests-fabric-1.21.11-0.6.4.jar";
+            "hash" = "sha512-up/ShhUww5+yb4oXabfaXyuPMbEAl0ggA8kqqEY0VKGN+LhhoGI2KdAT5oQa8iUWt1x7POpr1pD0jvR3yOMvXw==";
+        };
+        _pd869M1l = {
+            "id" = "pd869M1l";
+            "file" = "JustQuests-fabric-1.21.2-0.6.4.jar";
+            "hash" = "sha512-90O2qUQkD6wU/vBK89YuYn4+Oti+v6P9/ch+7t7USUuZNPjIwYjEkutcTenbzFv3gTi+JkK75KFjGGi2Bqo2kQ==";
+        };
+        _1dfCWSfK = {
+            "id" = "1dfCWSfK";
+            "file" = "JustQuests-fabric-1.21.3-0.6.4.jar";
+            "hash" = "sha512-3Bmc94dvLB1UFuujgNrWvlCnqLhf/QFQLigF03YOBeZ9msQ/JWm3DCeaF8Sk6J8OGpCQfXXLBy4QxFUnTkfrEw==";
+        };
+        _U5fbRir8 = {
+            "id" = "U5fbRir8";
+            "file" = "JustQuests-fabric-1.21.4-0.6.4.jar";
+            "hash" = "sha512-GmVGl+xiV5Uon75bK1pNu0vRCp++gsEV04r2dEWOqiGlgyRcVYyXBlUrf+abhGVmHL5FWygNgSPYosbQitX+3Q==";
+        };
+        _Ctq1Nux8 = {
+            "id" = "Ctq1Nux8";
+            "file" = "JustQuests-fabric-1.21.5-0.6.4.jar";
+            "hash" = "sha512-9xt1RoD1yxlTnGzS0pLOLTaXBfU+CUbMU8j1/SAOWhiPbPTerPayprvZRhZEY9L1xF8cLx8ZnShx0szh/8CAWw==";
+        };
+        _W2kFrgqx = {
+            "id" = "W2kFrgqx";
+            "file" = "JustQuests-fabric-1.21.6-0.6.4.jar";
+            "hash" = "sha512-lmw/lddT3zegK9mEKkj6k7h70YStaX/9PYsv0VQ/eY7CYMKmjFE0tVIqvCRrcGTOWfyRZb+2XzHMzgQTXZ00gQ==";
+        };
+        _wb3g2RUi = {
+            "id" = "wb3g2RUi";
+            "file" = "JustQuests-fabric-1.21.7-0.6.4.jar";
+            "hash" = "sha512-BxJLEdu8lewQ7srsDVMIA5T5W2xD/+CG43HwJuAZfOUQr427CxBK4tEnkBRH1/CalhhrAFB6N380HcuGtt0K6A==";
+        };
+        _bW0wClEm = {
+            "id" = "bW0wClEm";
+            "file" = "JustQuests-fabric-1.21.8-0.6.4.jar";
+            "hash" = "sha512-/MCS3ymu4qVXHycsrafe6blIPpguFK2BbivWRZZHsd5Juoia7GdLhtF1cvQLRGQGyd+XqNLVM8vs5F0Kz1UDdQ==";
+        };
+        _NGlFSYV0 = {
+            "id" = "NGlFSYV0";
+            "file" = "JustQuests-fabric-1.21.9-0.6.4.jar";
+            "hash" = "sha512-AHDKzw+jxE5eYFco7bNsrmmjYWbUVp2wSQcqUc9NnpCxfFu/h39nCn0S6Fxo9EdfhiInI+BsbTxQ0s+Od0iALg==";
+        };
+        _m0FTdWd6 = {
+            "id" = "m0FTdWd6";
+            "file" = "JustQuests-fabric-1.21-0.6.4.jar";
+            "hash" = "sha512-TCg7hxATg67RAvtuAj5u6xSTifj55F2NWyNF69DbYBBleVbSgiMDRo9A3EeZotyfCLJlf9X79VLfmnSVvNMG6w==";
+        };
+        _FSH8QPs1 = {
+            "id" = "FSH8QPs1";
+            "file" = "JustQuests-fabric-26.1.1-0.6.4.jar";
+            "hash" = "sha512-2MD0PbUdFSOZNvqeyCjO2NanMXpUFLpc3RL3nAq65HqlJ4v9l2Pby0F/RyINfyuuVONwSgL/5D9O5opyj3/Mhg==";
+        };
+        _2HzgDyew = {
+            "id" = "2HzgDyew";
+            "file" = "JustQuests-fabric-26.1.2-0.6.4.jar";
+            "hash" = "sha512-gyPKae4UQdzYguLWJQaW2m/aq87wPnFsKVD5u9zoN/mE6fakLqpWEG8afNKZ3+XGHZLafciW2KnvkFL484wP0w==";
+        };
+        _X09fl6Ge = {
+            "id" = "X09fl6Ge";
+            "file" = "JustQuests-fabric-26.1-0.6.4.jar";
+            "hash" = "sha512-cc9AWNwFIocMvmyfqNgowQWAHDy/UbL2crP3I4TWLx1zV3eP1EY4L4EDugkWRpb/KmoBZg1RI0PDPvonAGAq4A==";
+        };
+        _KcXQ6h6A = {
+            "id" = "KcXQ6h6A";
+            "file" = "JustQuests-fabric-26.2-0.6.4.jar";
+            "hash" = "sha512-pEHrwzQDK3zF82VTUINFSPk/fqIS1P6NLfT5I0JL9h71fr8pZSX8L98NVwi+pCgT2yDG0ILzVRvnZSl/vWE6sg==";
+        };
+        _sW9EjNv8 = {
+            "id" = "sW9EjNv8";
+            "file" = "JustQuests-fabric-26.3-0.6.4.jar";
+            "hash" = "sha512-N+22ByxV0orHCTN7TlciRx3woINCRDXwdRCCIdZkeq6UdpBNykc8IRPLPPcsHFIwI5rns0Az7TfV6Srnw9o9Zg==";
+        };
+        _t0YBYR9z = {
+            "id" = "t0YBYR9z";
+            "file" = "JustQuests-forge-1.18.2-0.6.4.jar";
+            "hash" = "sha512-4rh9aawQ4+ms5Cs9peE/NupVL4GalLETt9ki8R6eMnc0FREsYoF9gFo1QClUA5K450ijwaHV53MQh9L3hQZJ+A==";
+        };
+        _iQMT6nYD = {
+            "id" = "iQMT6nYD";
+            "file" = "JustQuests-forge-1.19.2-0.6.4.jar";
+            "hash" = "sha512-G3EdC1eycdPd/1P/l6PYPYkJRLrqB/1UtQAaJV0ceXF04DE9A2mmjRfVEPKkl0u+ZQR9SdnrHxpnF3YK2i2ueg==";
+        };
+        _YcXEaeMt = {
+            "id" = "YcXEaeMt";
+            "file" = "JustQuests-forge-1.19.4-0.6.4.jar";
+            "hash" = "sha512-JEwbdU6UblSM+wZNCQAK1vc04/FiIHcXj6h3ptGNyjlp61RHyNQ5zekoMW/pwhoIWmyLtzRS3kain9/+RivmBQ==";
+        };
+        _ZTVT1tO8 = {
+            "id" = "ZTVT1tO8";
+            "file" = "JustQuests-forge-1.20.1-0.6.4.jar";
+            "hash" = "sha512-stdAjvj1qfzHUlO5HxiaC+mAfv/XNJR95M7qKQ6xrIqONK40IhzZLB0qMmImFH2+08aZhZtGAkKVfoN/7csfnw==";
+        };
+        _j2lc7dy8 = {
+            "id" = "j2lc7dy8";
+            "file" = "JustQuests-neoforge-1.20.4-0.6.4.jar";
+            "hash" = "sha512-czO9S2EghIOYFcO0q22uLHdbLN47zCW8d/mRxmMBsGFyvIgGe/dlQoMBEYGrxwEUugUz47YR2WVstzYIXBqvmw==";
+        };
+        _mYctjsJ8 = {
+            "id" = "mYctjsJ8";
+            "file" = "JustQuests-neoforge-1.20.6-0.6.4.jar";
+            "hash" = "sha512-txhk7Xcnxj96gjSEGMP5mhjp5USvvt7KOPT/TLJFOm32JSDZI59c7IPn00pVQbJk82/rZj5cmpH+pFSbIGiZZg==";
+        };
+        _dXVgt7HM = {
+            "id" = "dXVgt7HM";
+            "file" = "JustQuests-neoforge-1.21.1-0.6.4.jar";
+            "hash" = "sha512-ppy8l2Zq31jSh90up6Zl7tTURkrtsxG6iIJgMeB9wj8EAwgJF+tk24qqKv11AsjaLMQU98utVkQCiwuSr+ZSQQ==";
+        };
+        _4LBHeS3Q = {
+            "id" = "4LBHeS3Q";
+            "file" = "JustQuests-neoforge-1.21.10-0.6.4.jar";
+            "hash" = "sha512-lzued5wLk9D/gXL0EmLMIRQs6KA7O+T9fbIhyJRgVZ7tMlcsa+9XzAb9y860jSmbfpPjMJSOtRa6GB5UsLR4JQ==";
+        };
+        _pEHzm4cS = {
+            "id" = "pEHzm4cS";
+            "file" = "JustQuests-neoforge-1.21.11-0.6.4.jar";
+            "hash" = "sha512-sGbKaKy/kxdYHDccrIWvUq33Kx+aZxvNt27bBa6QpLT5rnrsrFyAVgrMmpo+VBLqxRKRWf9UQsDc0VjPjSv6uw==";
+        };
+        _dsCvCxlJ = {
+            "id" = "dsCvCxlJ";
+            "file" = "JustQuests-neoforge-1.21.2-0.6.4.jar";
+            "hash" = "sha512-b+/G82qcJ1aAlSazR4EyUlDZRpx8udNhemcLCSHioU7yT+lVbCl9Ezr9wZihC9uNrRL/yq4D2HtFF5deXg4Itg==";
+        };
+        _yvCfqyaC = {
+            "id" = "yvCfqyaC";
+            "file" = "JustQuests-neoforge-1.21.3-0.6.4.jar";
+            "hash" = "sha512-jyjWt6beMpU/1NVxY6t2GuSnlsQ4105WUqsQVC41OmuBfc2vkT2nB7j/clDoENxZbcbI1OgYlhpc+G5tL6PO6A==";
+        };
+        _1jJKHf3V = {
+            "id" = "1jJKHf3V";
+            "file" = "JustQuests-neoforge-1.21.4-0.6.4.jar";
+            "hash" = "sha512-dXNqmEo7RK2bGgeAXsS4ii2NekA7hE7OAFKrAIWFmAFl6Upb9puzozaFR15dM0w5hfTc4A3Wn9rLUtRPzFaxMA==";
+        };
+        _dBvZzkUp = {
+            "id" = "dBvZzkUp";
+            "file" = "JustQuests-neoforge-1.21.5-0.6.4.jar";
+            "hash" = "sha512-OtL40G96P2xOJbiLh87oLfOY0SrP6uMhjuMMvQPPl1h+xwHHCPSSX/8VNfKXn1CHQ6Q9LXeOEZdnU2qIajAzlA==";
+        };
+        _TQYdZtMl = {
+            "id" = "TQYdZtMl";
+            "file" = "JustQuests-neoforge-1.21.6-0.6.4.jar";
+            "hash" = "sha512-OAcwTcSKy8t3jUPQJ5roDM3WXNuvHijezBge8Ow1Hl2ZSrq2PonhvY+9JCNmWbnL4v4qcK7OGxzXclP14CWVRg==";
+        };
+        _DaCPIPc5 = {
+            "id" = "DaCPIPc5";
+            "file" = "JustQuests-neoforge-1.21.7-0.6.4.jar";
+            "hash" = "sha512-OmxT8X87lPcVPrRSr2Xq+myxS4axP3cappj0rPxizuAO7F3CEQd/32O2X9EP8XwBydQwueSPb5hbpjHFBuvIdA==";
+        };
+        _iaPMcvLF = {
+            "id" = "iaPMcvLF";
+            "file" = "JustQuests-neoforge-1.21.8-0.6.4.jar";
+            "hash" = "sha512-aJ8QUg0dqjjrfm3DyUWU+GfXo+B8EenzhXdRma8RnGQSfsudx9V4eqRYrhgrtuRGp+7n1KMORvEVXggO+CbQWw==";
+        };
+        _LPhAUDwF = {
+            "id" = "LPhAUDwF";
+            "file" = "JustQuests-neoforge-1.21.9-0.6.4.jar";
+            "hash" = "sha512-xuKIxSM5hS3jqTABCuJEXAtTdyRuOaDWmDLlUk5sKeQKoIG5yHu3S113fmCe6X9xvUzxjacNSEkUEHJ2DoCCvQ==";
+        };
+        _BeaQUjKn = {
+            "id" = "BeaQUjKn";
+            "file" = "JustQuests-neoforge-1.21-0.6.4.jar";
+            "hash" = "sha512-imgsVW/axr0gSIuQqcAlhuMyp8fwcj2gQd3aF9cI8yw+gBJJndHCfJdyMLzZlVHvkeqbDcXFMQVNGVXN1RTahw==";
+        };
+        _E3RuMK1P = {
+            "id" = "E3RuMK1P";
+            "file" = "JustQuests-neoforge-26.1.2-0.6.4.jar";
+            "hash" = "sha512-yEzkTE/6bgAQ4kVUDAaFuW7JcPEcRB9jU2HVHip4eChXOWw4gQdQD6ljPxAludzVswdu1pQtYguT6Bw4J0YStQ==";
+        };
+        _iTJpRRkT = {
+            "id" = "iTJpRRkT";
+            "file" = "JustQuests-neoforge-26.2-0.6.4.jar";
+            "hash" = "sha512-pw5UEAiHzyvRFif/wc62TWQ947CfDxfquNUaRZdSnyzGW9+UGDNzncPZxWyWsyYwiSreS7iFsTMGFmyMv2FzIg==";
+        };
+        _8Y9h94bx = {
+            "id" = "8Y9h94bx";
+            "file" = "JustQuests-plugin-bukkit-1.19-0.6.4.jar";
+            "hash" = "sha512-LPQBUU1EwjEmDg4iOX8o+oDLO6tGox8K+42EFaGgOadrGPCPUC4VqbErXyXgmeDVtnPVT07LKWOpJ8ro5e1GJQ==";
+        };
+        _lZPd0XRM = {
+            "id" = "lZPd0XRM";
+            "file" = "JustQuests-plugin-bukkit-1.21-0.6.4.jar";
+            "hash" = "sha512-imWWCe97j9rU4rYFAjLhsAW4fWuT4uS43NoyGlkvvn9SRboy2xECW5Om7MLvySQ2IcOHlvBp3yVEyrcGZbB8Qw==";
+        };
+        _FhwK20pG = {
+            "id" = "FhwK20pG";
+            "file" = "JustQuests-plugin-bukkit-26.1-0.6.4.jar";
+            "hash" = "sha512-moE+Gu21VDtTEwqpZY5pqXbePWUXUxVIiGlV/Q8XrP2x8McU/KukfIRYXG+TTxTmR3gWEiti9clXI9ws4+NlBQ==";
+        };
+        _m0LM30Fo = {
+            "id" = "m0LM30Fo";
+            "file" = "JustQuests-plugin-folia-1.19-0.6.4.jar";
+            "hash" = "sha512-gl791FgCNhaiw4dMjLMk889PLWZKyBQ6WefbQ39duJeOv9f2FeYIs7snUNoWv3XiuTlLZ1m9+/YVQNfUp/Rk/Q==";
+        };
+        _lnVDTpJz = {
+            "id" = "lnVDTpJz";
+            "file" = "JustQuests-plugin-folia-1.21-0.6.4.jar";
+            "hash" = "sha512-zIowy6cSoO9XilWCZZQ4UCQpjK2NoyMKUqgctaPCsw9m7va+jOkh++u0G+ZkBb0qqxeNuLgcryRvyjrHxfkIfw==";
+        };
+        _ESqMUWSp = {
+            "id" = "ESqMUWSp";
+            "file" = "JustQuests-plugin-folia-26.1-0.6.4.jar";
+            "hash" = "sha512-O4jvEc38DJb/VchSTi7CSlnaYN2SUZgiUG76PTmS39PIqXa5PDHqDYG6sebmItRY/3pDvqWwJxxfnG8EPTrN0Q==";
+        };
+        _AtwT3jmg = {
+            "id" = "AtwT3jmg";
+            "file" = "JustQuests-plugin-leaf-1.19-0.6.4.jar";
+            "hash" = "sha512-KVqk2CpLfGOeRdWywgjdclcCrcjRaC+VxrmT6uz3DgWpQYxNR2LGgoP5/W511qTMsnv5nJS++f8UUl1BlqxmpQ==";
+        };
+        _vK2CMw1P = {
+            "id" = "vK2CMw1P";
+            "file" = "JustQuests-plugin-leaf-1.21-0.6.4.jar";
+            "hash" = "sha512-cFwhCKgUCd8VwCQ+TSfsrSyVxBZLtn4gc5DzhRkaBQSinAe3tJ0EAgfc0pePpCcZfJJQTTxCzxBTMh6t7eziDA==";
+        };
+        _IGi4DeDa = {
+            "id" = "IGi4DeDa";
+            "file" = "JustQuests-plugin-leaf-26.1-0.6.4.jar";
+            "hash" = "sha512-nKx2SR40NSLhdb9udfakU0HeFGUvMNqTXDWTtmui2cJQG9dPJY76eRSe3IzsYupC51GFxGmqGfCcKOjUTOAULA==";
+        };
+        _6sEslCWv = {
+            "id" = "6sEslCWv";
+            "file" = "JustQuests-plugin-leaves-1.19-0.6.4.jar";
+            "hash" = "sha512-DrcJY/CXjyyAiCxh0QrU4vFfDmN3KdrtJ2Q/JQig7VytT+yS8iOJZ3+BWCmwCM/S00ttCGuPzv7Ontrh2g4Ypw==";
+        };
+        _9PcK0XHb = {
+            "id" = "9PcK0XHb";
+            "file" = "JustQuests-plugin-leaves-1.21-0.6.4.jar";
+            "hash" = "sha512-D+pQ6XAFcIE8fLqYcSXmoOwC93Y5JhnY5ZfGnzVK9rz9Ikkp93jro09Yblq69Y5VqIQmVLseULo8UdiLUWpwxA==";
+        };
+        _FDgaU25i = {
+            "id" = "FDgaU25i";
+            "file" = "JustQuests-plugin-leaves-26.1-0.6.4.jar";
+            "hash" = "sha512-fcUpFD8DwCpcu7YKSxGBsGSibk5rnUAHbEkh5SbUquR8SGyY0SPeUmavjMAYZsevtR+UkPPWIkzCVlNrBR080A==";
+        };
+        _JIn3P2sB = {
+            "id" = "JIn3P2sB";
+            "file" = "JustQuests-plugin-paper-1.19-0.6.4.jar";
+            "hash" = "sha512-e56Zmofl46IZ12JoIS+wF+13peuAyJS4Tu8Whfc50s6G7Zbc4/CXi2sPf8FjZgvIbwB8tiUsLYmKTlzgx9moUQ==";
+        };
+        _kuuqQvWQ = {
+            "id" = "kuuqQvWQ";
+            "file" = "JustQuests-plugin-paper-1.21-0.6.4.jar";
+            "hash" = "sha512-Yi4XNLpCYmWZMIUbh1te2Dz9OlCWiNY6jtwZBQCsec63AIEHRkU4i7BnC8zhw24xD9RTYMc2v1ctCVMZoaD9+w==";
+        };
+        _PEFiNW9G = {
+            "id" = "PEFiNW9G";
+            "file" = "JustQuests-plugin-paper-26.1-0.6.4.jar";
+            "hash" = "sha512-4YwxgFHwaJ9fOoDq8p5qMlwSIovqFVQjALw7Ui+oQZYUfgktAlQ7s18RbNQrZahH1Ptd2soOKo9PiQBcQRW8lA==";
+        };
+        _2EbJ5WIV = {
+            "id" = "2EbJ5WIV";
+            "file" = "JustQuests-plugin-purpur-1.19-0.6.4.jar";
+            "hash" = "sha512-OCnfB1ZWKQpBxIINUDok+Rtp4lG+MRqx7v32QPmvOo2I2dZJV4K7Aq+hVZce/IPvkj4klbwEuCmZDupohBVxSQ==";
+        };
+        _a8poAT41 = {
+            "id" = "a8poAT41";
+            "file" = "JustQuests-plugin-purpur-1.21-0.6.4.jar";
+            "hash" = "sha512-kvuuh6y9AGf4xkrH4bSCbBzgA3Asu/FY39uRkgs2jnFhOmTF9Vq7xCJTc86nG+nRXKwT5xMa/Qy3PFC4jsFf5w==";
+        };
+        _8OhDYTvI = {
+            "id" = "8OhDYTvI";
+            "file" = "JustQuests-plugin-purpur-26.1-0.6.4.jar";
+            "hash" = "sha512-MKemz1TakVvEGW1K70rOJPLjDWh1HqY7Puvy1Mew/xEZOvIGa6cYKvJDnJPpd/x3zj+GfrsNJY4B6dyqVqbu7A==";
+        };
+        _V7DQhUau = {
+            "id" = "V7DQhUau";
+            "file" = "JustQuests-plugin-spigot-1.19-0.6.4.jar";
+            "hash" = "sha512-8p2I/boW8Dcs7sY+2mBOWuxW1VQQylJPTyy6+grL2kWDLTNkuTH+L0JvF7ylCYHmUgzFFmlSHHMlF95P6LyfRg==";
+        };
+        _Jc6nbzRo = {
+            "id" = "Jc6nbzRo";
+            "file" = "JustQuests-plugin-spigot-1.21-0.6.4.jar";
+            "hash" = "sha512-/eQMaZeOU2K8BjKsfad8wG53VZB9qEEr1bgcrJyHQJfu+RZG6JDnBdVCmJwlzt7dikv64D5M2nWWy+MTAOn7gQ==";
+        };
+        _H8bfoN28 = {
+            "id" = "H8bfoN28";
+            "file" = "JustQuests-plugin-spigot-26.1-0.6.4.jar";
+            "hash" = "sha512-jFV2q2r0a7xCtB3T4aCbzPBk6Xr2beFnU4MBiosCN1AIa51lUfyA7OkJc84sIe9c5f7J6KhWCdYJBIPnB23inQ==";
+        };
     in {
         "fxlYFjf5" = _fxlYFjf5;
         "yWSiBWAK" = _yWSiBWAK;
@@ -6836,194 +7796,386 @@ let
         "e3wIhka2" = _e3wIhka2;
         "BUmPqKjN" = _BUmPqKjN;
         "yPjq8RGq" = _yPjq8RGq;
-        "neoforge-1.21.1" = _xTdaxAgs;
-        "neoforge-1.21" = _xZI2fM14;
-        "neoforge-1.21.2" = _XYXqi80T;
-        "neoforge-1.21.3" = _BOUvtqgt;
-        "neoforge-1.21.4" = _CasiGJ59;
-        "neoforge-1.21.5" = _VLSrqmk7;
-        "neoforge-1.21.10" = _jfJnADWd;
-        "neoforge-1.21.6" = _JW4ZDKas;
-        "neoforge-1.21.7" = _fQfg1qif;
-        "neoforge-1.21.8" = _K0r23X0N;
-        "neoforge-1.21.9" = _GJiwwsvC;
-        "neoforge-1.20.4" = _WCAHo4U2;
-        "neoforge-1.20.6" = _2cJSiZfb;
-        "neoforge-1.21.11" = _2PzvKOgk;
-        "neoforge-26.1.2" = _XnvVOxDt;
-        "neoforge-26.2" = _P6TNGTVr;
-        "fabric-1.18.2" = _jd1wUX9U;
-        "fabric-1.19.2" = _ZMb1KEGv;
-        "fabric-1.19.4" = _k6zMPMXQ;
-        "fabric-1.20.1" = _6OngxbcQ;
-        "fabric-1.20.4" = _2AfyoozE;
-        "fabric-1.20.6" = _8SKrAcZC;
-        "fabric-1.21.1" = _DxfSTKzw;
-        "fabric-1.21.10" = _2zg06M20;
-        "fabric-1.21.2" = _2d9uybGt;
-        "fabric-1.21.3" = _hQQpqRn0;
-        "fabric-1.21.4" = _C4VfNapf;
-        "fabric-1.21.5" = _s60wAW4M;
-        "fabric-1.21.6" = _EPWPaa5M;
-        "fabric-1.21.7" = _XnzofoMe;
-        "fabric-1.21.8" = _mEHZrhZk;
-        "fabric-1.21.9" = _W6p4US4N;
-        "fabric-1.21" = _ACsis8Mt;
-        "fabric-1.21.11" = _7jec3ors;
-        "fabric-26.1.1" = _evnLOQ1j;
-        "fabric-26.1.2" = _cFj3x3HS;
-        "fabric-26.1" = _1hrYHEWs;
-        "fabric-26.2" = _obOdRDeS;
-        "fabric-26.3" = _s1CdWSvz;
-        "forge-1.18.2" = _eucZBgZd;
-        "forge-1.19.2" = _CTlJGrft;
-        "forge-1.19.4" = _SgfLDs7Z;
-        "forge-1.20.1" = _no1F3vt5;
-        "paper-1.19" = _eOkJcMW2;
-        "paper-1.19.1" = _eOkJcMW2;
-        "paper-1.19.2" = _eOkJcMW2;
-        "paper-1.19.3" = _eOkJcMW2;
-        "paper-1.19.4" = _eOkJcMW2;
-        "paper-1.20" = _eOkJcMW2;
-        "paper-1.20.1" = _eOkJcMW2;
-        "paper-1.20.2" = _eOkJcMW2;
-        "paper-1.20.3" = _eOkJcMW2;
-        "paper-1.20.4" = _eOkJcMW2;
-        "paper-1.20.5" = _eOkJcMW2;
-        "paper-1.20.6" = _eOkJcMW2;
-        "paper-1.21" = _mqCAaj9I;
-        "paper-1.21.1" = _mqCAaj9I;
-        "paper-1.21.2" = _mqCAaj9I;
-        "paper-1.21.3" = _mqCAaj9I;
-        "paper-1.21.4" = _mqCAaj9I;
-        "paper-1.21.5" = _mqCAaj9I;
-        "paper-1.21.6" = _mqCAaj9I;
-        "paper-1.21.7" = _mqCAaj9I;
-        "paper-1.21.8" = _mqCAaj9I;
-        "paper-1.21.9" = _mqCAaj9I;
-        "paper-1.21.10" = _mqCAaj9I;
-        "paper-1.21.11" = _mqCAaj9I;
-        "paper-26.1" = _9AZiD2ec;
-        "paper-26.1.1" = _9AZiD2ec;
-        "paper-26.1.2" = _9AZiD2ec;
-        "paper-26.2" = _9AZiD2ec;
-        "paper-26.3" = _9AZiD2ec;
-        "purpur-1.19" = _W5QVZkRJ;
-        "purpur-1.19.1" = _W5QVZkRJ;
-        "purpur-1.19.2" = _W5QVZkRJ;
-        "purpur-1.19.3" = _W5QVZkRJ;
-        "purpur-1.19.4" = _W5QVZkRJ;
-        "purpur-1.20" = _W5QVZkRJ;
-        "purpur-1.20.1" = _W5QVZkRJ;
-        "purpur-1.20.2" = _W5QVZkRJ;
-        "purpur-1.20.3" = _W5QVZkRJ;
-        "purpur-1.20.4" = _W5QVZkRJ;
-        "purpur-1.20.5" = _W5QVZkRJ;
-        "purpur-1.20.6" = _W5QVZkRJ;
-        "purpur-1.21" = _qd9bLFko;
-        "purpur-1.21.1" = _qd9bLFko;
-        "purpur-1.21.2" = _qd9bLFko;
-        "purpur-1.21.3" = _qd9bLFko;
-        "purpur-1.21.4" = _qd9bLFko;
-        "purpur-1.21.5" = _qd9bLFko;
-        "purpur-1.21.6" = _qd9bLFko;
-        "purpur-1.21.7" = _qd9bLFko;
-        "purpur-1.21.8" = _qd9bLFko;
-        "purpur-1.21.9" = _qd9bLFko;
-        "purpur-1.21.10" = _qd9bLFko;
-        "purpur-1.21.11" = _qd9bLFko;
-        "purpur-26.1" = _oVEDmdnm;
-        "purpur-26.1.1" = _oVEDmdnm;
-        "purpur-26.1.2" = _oVEDmdnm;
-        "purpur-26.2" = _oVEDmdnm;
-        "purpur-26.3" = _oVEDmdnm;
-        "spigot-1.19" = _e3wIhka2;
-        "spigot-1.19.1" = _e3wIhka2;
-        "spigot-1.19.2" = _e3wIhka2;
-        "spigot-1.19.3" = _e3wIhka2;
-        "spigot-1.19.4" = _e3wIhka2;
-        "spigot-1.20" = _e3wIhka2;
-        "spigot-1.20.1" = _e3wIhka2;
-        "spigot-1.20.2" = _e3wIhka2;
-        "spigot-1.20.3" = _e3wIhka2;
-        "spigot-1.20.4" = _e3wIhka2;
-        "spigot-1.20.5" = _e3wIhka2;
-        "spigot-1.20.6" = _e3wIhka2;
-        "spigot-1.21" = _BUmPqKjN;
-        "spigot-1.21.1" = _BUmPqKjN;
-        "spigot-1.21.2" = _BUmPqKjN;
-        "spigot-1.21.3" = _BUmPqKjN;
-        "spigot-1.21.4" = _BUmPqKjN;
-        "spigot-1.21.5" = _BUmPqKjN;
-        "spigot-1.21.6" = _BUmPqKjN;
-        "spigot-1.21.7" = _BUmPqKjN;
-        "spigot-1.21.8" = _BUmPqKjN;
-        "spigot-1.21.9" = _BUmPqKjN;
-        "spigot-1.21.10" = _BUmPqKjN;
-        "spigot-1.21.11" = _BUmPqKjN;
-        "spigot-26.1" = _yPjq8RGq;
-        "spigot-26.1.1" = _yPjq8RGq;
-        "spigot-26.1.2" = _yPjq8RGq;
-        "spigot-26.2" = _yPjq8RGq;
-        "spigot-26.3" = _yPjq8RGq;
-        "bukkit-1.19" = _k6ehq3Fs;
-        "bukkit-1.19.1" = _k6ehq3Fs;
-        "bukkit-1.19.2" = _k6ehq3Fs;
-        "bukkit-1.19.3" = _k6ehq3Fs;
-        "bukkit-1.19.4" = _k6ehq3Fs;
-        "bukkit-1.20" = _k6ehq3Fs;
-        "bukkit-1.20.1" = _k6ehq3Fs;
-        "bukkit-1.20.2" = _k6ehq3Fs;
-        "bukkit-1.20.3" = _k6ehq3Fs;
-        "bukkit-1.20.4" = _k6ehq3Fs;
-        "bukkit-1.20.5" = _k6ehq3Fs;
-        "bukkit-1.20.6" = _k6ehq3Fs;
-        "bukkit-1.21" = _T9GjUweZ;
-        "bukkit-1.21.1" = _T9GjUweZ;
-        "bukkit-1.21.2" = _T9GjUweZ;
-        "bukkit-1.21.3" = _T9GjUweZ;
-        "bukkit-1.21.4" = _T9GjUweZ;
-        "bukkit-1.21.5" = _T9GjUweZ;
-        "bukkit-1.21.6" = _T9GjUweZ;
-        "bukkit-1.21.7" = _T9GjUweZ;
-        "bukkit-1.21.8" = _T9GjUweZ;
-        "bukkit-1.21.9" = _T9GjUweZ;
-        "bukkit-1.21.10" = _T9GjUweZ;
-        "bukkit-1.21.11" = _T9GjUweZ;
-        "bukkit-26.1" = _2aG10CmD;
-        "bukkit-26.1.1" = _2aG10CmD;
-        "bukkit-26.1.2" = _2aG10CmD;
-        "bukkit-26.2" = _2aG10CmD;
-        "bukkit-26.3" = _2aG10CmD;
-        "folia-1.19" = _x41gDpqh;
-        "folia-1.19.1" = _x41gDpqh;
-        "folia-1.19.2" = _x41gDpqh;
-        "folia-1.19.3" = _x41gDpqh;
-        "folia-1.19.4" = _x41gDpqh;
-        "folia-1.20" = _x41gDpqh;
-        "folia-1.20.1" = _x41gDpqh;
-        "folia-1.20.2" = _x41gDpqh;
-        "folia-1.20.3" = _x41gDpqh;
-        "folia-1.20.4" = _x41gDpqh;
-        "folia-1.20.5" = _x41gDpqh;
-        "folia-1.20.6" = _x41gDpqh;
-        "folia-1.21" = _4wrpMA69;
-        "folia-1.21.1" = _4wrpMA69;
-        "folia-1.21.2" = _4wrpMA69;
-        "folia-1.21.3" = _4wrpMA69;
-        "folia-1.21.4" = _4wrpMA69;
-        "folia-1.21.5" = _4wrpMA69;
-        "folia-1.21.6" = _4wrpMA69;
-        "folia-1.21.7" = _4wrpMA69;
-        "folia-1.21.8" = _4wrpMA69;
-        "folia-1.21.9" = _4wrpMA69;
-        "folia-1.21.10" = _4wrpMA69;
-        "folia-1.21.11" = _4wrpMA69;
-        "folia-26.1" = _BAdF3zET;
-        "folia-26.1.1" = _BAdF3zET;
-        "folia-26.1.2" = _BAdF3zET;
-        "folia-26.2" = _BAdF3zET;
-        "folia-26.3" = _BAdF3zET;
+        "dYmjeEtk" = _dYmjeEtk;
+        "rwlF97XG" = _rwlF97XG;
+        "m1Q5hahJ" = _m1Q5hahJ;
+        "lq6p3YQN" = _lq6p3YQN;
+        "dIHKxuCo" = _dIHKxuCo;
+        "nNwXFBLL" = _nNwXFBLL;
+        "gYwZmLX6" = _gYwZmLX6;
+        "3z77hLR2" = _3z77hLR2;
+        "tuRF6U8q" = _tuRF6U8q;
+        "vUd21fVN" = _vUd21fVN;
+        "hRo7ZZqd" = _hRo7ZZqd;
+        "EQu4K0Pr" = _EQu4K0Pr;
+        "phttct5R" = _phttct5R;
+        "zsO4sHHd" = _zsO4sHHd;
+        "EgXOHkVm" = _EgXOHkVm;
+        "mDsn89L1" = _mDsn89L1;
+        "eFFmqIm1" = _eFFmqIm1;
+        "P2E7GRey" = _P2E7GRey;
+        "Jp0XRYGE" = _Jp0XRYGE;
+        "s8LtQnAj" = _s8LtQnAj;
+        "OpJrAiRT" = _OpJrAiRT;
+        "ROWLM1o0" = _ROWLM1o0;
+        "AwXkWQNt" = _AwXkWQNt;
+        "edIDtaaF" = _edIDtaaF;
+        "dBetVzLE" = _dBetVzLE;
+        "L7bM4mwe" = _L7bM4mwe;
+        "d0F8zUCs" = _d0F8zUCs;
+        "xbXjOwk0" = _xbXjOwk0;
+        "jrlQZMiC" = _jrlQZMiC;
+        "Cagkk9jM" = _Cagkk9jM;
+        "KRYeao9Z" = _KRYeao9Z;
+        "Gw4s8Ijn" = _Gw4s8Ijn;
+        "redQSkB4" = _redQSkB4;
+        "DpQJYShK" = _DpQJYShK;
+        "9cBfm3em" = _9cBfm3em;
+        "B1PTvcEV" = _B1PTvcEV;
+        "AEjsCnFL" = _AEjsCnFL;
+        "eTTxPOaQ" = _eTTxPOaQ;
+        "eTdENq84" = _eTdENq84;
+        "50DHuHpS" = _50DHuHpS;
+        "UzvIakA8" = _UzvIakA8;
+        "lpaVcjJD" = _lpaVcjJD;
+        "SpqursNy" = _SpqursNy;
+        "hkqNtsBE" = _hkqNtsBE;
+        "tPqFAUjB" = _tPqFAUjB;
+        "lzVULrzE" = _lzVULrzE;
+        "mtO44lAW" = _mtO44lAW;
+        "qc79df7s" = _qc79df7s;
+        "OpOioPYE" = _OpOioPYE;
+        "chdZ9m2C" = _chdZ9m2C;
+        "WTZrj4fG" = _WTZrj4fG;
+        "ySuSrcgi" = _ySuSrcgi;
+        "FcoWrItF" = _FcoWrItF;
+        "CyeVBLkD" = _CyeVBLkD;
+        "USt4ZdQT" = _USt4ZdQT;
+        "z2e3SglS" = _z2e3SglS;
+        "II2TLPP5" = _II2TLPP5;
+        "dRd4ybzc" = _dRd4ybzc;
+        "Vi34BQZZ" = _Vi34BQZZ;
+        "ufzbzerv" = _ufzbzerv;
+        "ECNJ8pEG" = _ECNJ8pEG;
+        "5BcMvHRD" = _5BcMvHRD;
+        "RlY8MnG0" = _RlY8MnG0;
+        "ps1HBjaA" = _ps1HBjaA;
+        "bnaGHHNd" = _bnaGHHNd;
+        "515MVwCt" = _515MVwCt;
+        "5Yju4MAY" = _5Yju4MAY;
+        "rZwfHQmy" = _rZwfHQmy;
+        "9fKqmgso" = _9fKqmgso;
+        "YskaWShc" = _YskaWShc;
+        "7b6vp0nm" = _7b6vp0nm;
+        "eZOB3Bc4" = _eZOB3Bc4;
+        "2aqB95qF" = _2aqB95qF;
+        "kgOMs7Ik" = _kgOMs7Ik;
+        "dWBjdwNT" = _dWBjdwNT;
+        "7Eyetxny" = _7Eyetxny;
+        "LxbGOLFx" = _LxbGOLFx;
+        "1xrmsAr1" = _1xrmsAr1;
+        "f3v0ezUw" = _f3v0ezUw;
+        "72SrLEkX" = _72SrLEkX;
+        "YXNBkeB8" = _YXNBkeB8;
+        "bpLFpulJ" = _bpLFpulJ;
+        "yFA4pkhL" = _yFA4pkhL;
+        "LisRml0X" = _LisRml0X;
+        "LIlvtkCs" = _LIlvtkCs;
+        "VoM2jJnj" = _VoM2jJnj;
+        "ZDtaKFnb" = _ZDtaKFnb;
+        "yeBnyB3C" = _yeBnyB3C;
+        "pUWYakbT" = _pUWYakbT;
+        "uJ58r10L" = _uJ58r10L;
+        "ozBRvJCN" = _ozBRvJCN;
+        "KiGzuitx" = _KiGzuitx;
+        "Itq699oo" = _Itq699oo;
+        "NCuacRJk" = _NCuacRJk;
+        "lOoBUNdl" = _lOoBUNdl;
+        "D9mqqWdO" = _D9mqqWdO;
+        "4ATUCyxi" = _4ATUCyxi;
+        "GdBYTcQW" = _GdBYTcQW;
+        "WZE7XTtg" = _WZE7XTtg;
+        "DAuAJsFr" = _DAuAJsFr;
+        "GIePmGDB" = _GIePmGDB;
+        "VZj1qWVQ" = _VZj1qWVQ;
+        "7CdteEu4" = _7CdteEu4;
+        "kNZz1SEk" = _kNZz1SEk;
+        "I8aesAqP" = _I8aesAqP;
+        "ZCEsIsgW" = _ZCEsIsgW;
+        "bbKM4DLi" = _bbKM4DLi;
+        "NqO2q0s9" = _NqO2q0s9;
+        "Qd6Dfxji" = _Qd6Dfxji;
+        "et2FJGyy" = _et2FJGyy;
+        "oqFjr6Sf" = _oqFjr6Sf;
+        "yGJp8LvC" = _yGJp8LvC;
+        "kgCzILjR" = _kgCzILjR;
+        "NbKe0vi1" = _NbKe0vi1;
+        "UTssULnd" = _UTssULnd;
+        "SeV3Tyjq" = _SeV3Tyjq;
+        "6xAQOFNg" = _6xAQOFNg;
+        "qU6E8hMq" = _qU6E8hMq;
+        "qbV1hY2C" = _qbV1hY2C;
+        "UzSeGxxq" = _UzSeGxxq;
+        "QVoduwgb" = _QVoduwgb;
+        "2tjyGJw6" = _2tjyGJw6;
+        "Ug1nrQ6v" = _Ug1nrQ6v;
+        "zbGEXBnt" = _zbGEXBnt;
+        "hZ8FI2cw" = _hZ8FI2cw;
+        "T1vRwBuK" = _T1vRwBuK;
+        "spEyEz0U" = _spEyEz0U;
+        "6F2BHWBg" = _6F2BHWBg;
+        "41m63HNP" = _41m63HNP;
+        "eyHZoM18" = _eyHZoM18;
+        "FFABymrV" = _FFABymrV;
+        "vpTQaLl3" = _vpTQaLl3;
+        "ohQqtXU3" = _ohQqtXU3;
+        "McHZWZYn" = _McHZWZYn;
+        "RsfaDdjj" = _RsfaDdjj;
+        "SVjiPTyT" = _SVjiPTyT;
+        "R6a9hvX8" = _R6a9hvX8;
+        "pd869M1l" = _pd869M1l;
+        "1dfCWSfK" = _1dfCWSfK;
+        "U5fbRir8" = _U5fbRir8;
+        "Ctq1Nux8" = _Ctq1Nux8;
+        "W2kFrgqx" = _W2kFrgqx;
+        "wb3g2RUi" = _wb3g2RUi;
+        "bW0wClEm" = _bW0wClEm;
+        "NGlFSYV0" = _NGlFSYV0;
+        "m0FTdWd6" = _m0FTdWd6;
+        "FSH8QPs1" = _FSH8QPs1;
+        "2HzgDyew" = _2HzgDyew;
+        "X09fl6Ge" = _X09fl6Ge;
+        "KcXQ6h6A" = _KcXQ6h6A;
+        "sW9EjNv8" = _sW9EjNv8;
+        "t0YBYR9z" = _t0YBYR9z;
+        "iQMT6nYD" = _iQMT6nYD;
+        "YcXEaeMt" = _YcXEaeMt;
+        "ZTVT1tO8" = _ZTVT1tO8;
+        "j2lc7dy8" = _j2lc7dy8;
+        "mYctjsJ8" = _mYctjsJ8;
+        "dXVgt7HM" = _dXVgt7HM;
+        "4LBHeS3Q" = _4LBHeS3Q;
+        "pEHzm4cS" = _pEHzm4cS;
+        "dsCvCxlJ" = _dsCvCxlJ;
+        "yvCfqyaC" = _yvCfqyaC;
+        "1jJKHf3V" = _1jJKHf3V;
+        "dBvZzkUp" = _dBvZzkUp;
+        "TQYdZtMl" = _TQYdZtMl;
+        "DaCPIPc5" = _DaCPIPc5;
+        "iaPMcvLF" = _iaPMcvLF;
+        "LPhAUDwF" = _LPhAUDwF;
+        "BeaQUjKn" = _BeaQUjKn;
+        "E3RuMK1P" = _E3RuMK1P;
+        "iTJpRRkT" = _iTJpRRkT;
+        "8Y9h94bx" = _8Y9h94bx;
+        "lZPd0XRM" = _lZPd0XRM;
+        "FhwK20pG" = _FhwK20pG;
+        "m0LM30Fo" = _m0LM30Fo;
+        "lnVDTpJz" = _lnVDTpJz;
+        "ESqMUWSp" = _ESqMUWSp;
+        "AtwT3jmg" = _AtwT3jmg;
+        "vK2CMw1P" = _vK2CMw1P;
+        "IGi4DeDa" = _IGi4DeDa;
+        "6sEslCWv" = _6sEslCWv;
+        "9PcK0XHb" = _9PcK0XHb;
+        "FDgaU25i" = _FDgaU25i;
+        "JIn3P2sB" = _JIn3P2sB;
+        "kuuqQvWQ" = _kuuqQvWQ;
+        "PEFiNW9G" = _PEFiNW9G;
+        "2EbJ5WIV" = _2EbJ5WIV;
+        "a8poAT41" = _a8poAT41;
+        "8OhDYTvI" = _8OhDYTvI;
+        "V7DQhUau" = _V7DQhUau;
+        "Jc6nbzRo" = _Jc6nbzRo;
+        "H8bfoN28" = _H8bfoN28;
+        "neoforge-1.21.1" = _dXVgt7HM;
+        "neoforge-1.21" = _BeaQUjKn;
+        "neoforge-1.21.2" = _dsCvCxlJ;
+        "neoforge-1.21.3" = _yvCfqyaC;
+        "neoforge-1.21.4" = _1jJKHf3V;
+        "neoforge-1.21.5" = _dBvZzkUp;
+        "neoforge-1.21.10" = _4LBHeS3Q;
+        "neoforge-1.21.6" = _TQYdZtMl;
+        "neoforge-1.21.7" = _DaCPIPc5;
+        "neoforge-1.21.8" = _iaPMcvLF;
+        "neoforge-1.21.9" = _LPhAUDwF;
+        "neoforge-1.20.4" = _j2lc7dy8;
+        "neoforge-1.20.6" = _mYctjsJ8;
+        "neoforge-1.21.11" = _pEHzm4cS;
+        "neoforge-26.1.2" = _E3RuMK1P;
+        "neoforge-26.2" = _iTJpRRkT;
+        "fabric-1.18.2" = _41m63HNP;
+        "fabric-1.19.2" = _eyHZoM18;
+        "fabric-1.19.4" = _FFABymrV;
+        "fabric-1.20.1" = _vpTQaLl3;
+        "fabric-1.20.4" = _ohQqtXU3;
+        "fabric-1.20.6" = _McHZWZYn;
+        "fabric-1.21.1" = _RsfaDdjj;
+        "fabric-1.21.10" = _SVjiPTyT;
+        "fabric-1.21.2" = _pd869M1l;
+        "fabric-1.21.3" = _1dfCWSfK;
+        "fabric-1.21.4" = _U5fbRir8;
+        "fabric-1.21.5" = _Ctq1Nux8;
+        "fabric-1.21.6" = _W2kFrgqx;
+        "fabric-1.21.7" = _wb3g2RUi;
+        "fabric-1.21.8" = _bW0wClEm;
+        "fabric-1.21.9" = _NGlFSYV0;
+        "fabric-1.21" = _m0FTdWd6;
+        "fabric-1.21.11" = _R6a9hvX8;
+        "fabric-26.1.1" = _FSH8QPs1;
+        "fabric-26.1.2" = _2HzgDyew;
+        "fabric-26.1" = _X09fl6Ge;
+        "fabric-26.2" = _KcXQ6h6A;
+        "fabric-26.3" = _sW9EjNv8;
+        "forge-1.18.2" = _t0YBYR9z;
+        "forge-1.19.2" = _iQMT6nYD;
+        "forge-1.19.4" = _YcXEaeMt;
+        "forge-1.20.1" = _ZTVT1tO8;
+        "paper-1.19" = _JIn3P2sB;
+        "paper-1.19.1" = _JIn3P2sB;
+        "paper-1.19.2" = _JIn3P2sB;
+        "paper-1.19.3" = _JIn3P2sB;
+        "paper-1.19.4" = _JIn3P2sB;
+        "paper-1.20" = _JIn3P2sB;
+        "paper-1.20.1" = _JIn3P2sB;
+        "paper-1.20.2" = _JIn3P2sB;
+        "paper-1.20.3" = _JIn3P2sB;
+        "paper-1.20.4" = _JIn3P2sB;
+        "paper-1.20.5" = _JIn3P2sB;
+        "paper-1.20.6" = _JIn3P2sB;
+        "paper-1.21" = _kuuqQvWQ;
+        "paper-1.21.1" = _kuuqQvWQ;
+        "paper-1.21.2" = _kuuqQvWQ;
+        "paper-1.21.3" = _kuuqQvWQ;
+        "paper-1.21.4" = _kuuqQvWQ;
+        "paper-1.21.5" = _kuuqQvWQ;
+        "paper-1.21.6" = _kuuqQvWQ;
+        "paper-1.21.7" = _kuuqQvWQ;
+        "paper-1.21.8" = _kuuqQvWQ;
+        "paper-1.21.9" = _kuuqQvWQ;
+        "paper-1.21.10" = _kuuqQvWQ;
+        "paper-1.21.11" = _kuuqQvWQ;
+        "paper-26.1" = _PEFiNW9G;
+        "paper-26.1.1" = _PEFiNW9G;
+        "paper-26.1.2" = _PEFiNW9G;
+        "paper-26.2" = _PEFiNW9G;
+        "paper-26.3" = _PEFiNW9G;
+        "purpur-1.19" = _2EbJ5WIV;
+        "purpur-1.19.1" = _2EbJ5WIV;
+        "purpur-1.19.2" = _2EbJ5WIV;
+        "purpur-1.19.3" = _2EbJ5WIV;
+        "purpur-1.19.4" = _2EbJ5WIV;
+        "purpur-1.20" = _2EbJ5WIV;
+        "purpur-1.20.1" = _2EbJ5WIV;
+        "purpur-1.20.2" = _2EbJ5WIV;
+        "purpur-1.20.3" = _2EbJ5WIV;
+        "purpur-1.20.4" = _2EbJ5WIV;
+        "purpur-1.20.5" = _2EbJ5WIV;
+        "purpur-1.20.6" = _2EbJ5WIV;
+        "purpur-1.21" = _a8poAT41;
+        "purpur-1.21.1" = _a8poAT41;
+        "purpur-1.21.2" = _a8poAT41;
+        "purpur-1.21.3" = _a8poAT41;
+        "purpur-1.21.4" = _a8poAT41;
+        "purpur-1.21.5" = _a8poAT41;
+        "purpur-1.21.6" = _a8poAT41;
+        "purpur-1.21.7" = _a8poAT41;
+        "purpur-1.21.8" = _a8poAT41;
+        "purpur-1.21.9" = _a8poAT41;
+        "purpur-1.21.10" = _a8poAT41;
+        "purpur-1.21.11" = _a8poAT41;
+        "purpur-26.1" = _8OhDYTvI;
+        "purpur-26.1.1" = _8OhDYTvI;
+        "purpur-26.1.2" = _8OhDYTvI;
+        "purpur-26.2" = _8OhDYTvI;
+        "purpur-26.3" = _8OhDYTvI;
+        "spigot-1.19" = _V7DQhUau;
+        "spigot-1.19.1" = _V7DQhUau;
+        "spigot-1.19.2" = _V7DQhUau;
+        "spigot-1.19.3" = _V7DQhUau;
+        "spigot-1.19.4" = _V7DQhUau;
+        "spigot-1.20" = _V7DQhUau;
+        "spigot-1.20.1" = _V7DQhUau;
+        "spigot-1.20.2" = _V7DQhUau;
+        "spigot-1.20.3" = _V7DQhUau;
+        "spigot-1.20.4" = _V7DQhUau;
+        "spigot-1.20.5" = _V7DQhUau;
+        "spigot-1.20.6" = _V7DQhUau;
+        "spigot-1.21" = _Jc6nbzRo;
+        "spigot-1.21.1" = _Jc6nbzRo;
+        "spigot-1.21.2" = _Jc6nbzRo;
+        "spigot-1.21.3" = _Jc6nbzRo;
+        "spigot-1.21.4" = _Jc6nbzRo;
+        "spigot-1.21.5" = _Jc6nbzRo;
+        "spigot-1.21.6" = _Jc6nbzRo;
+        "spigot-1.21.7" = _Jc6nbzRo;
+        "spigot-1.21.8" = _Jc6nbzRo;
+        "spigot-1.21.9" = _Jc6nbzRo;
+        "spigot-1.21.10" = _Jc6nbzRo;
+        "spigot-1.21.11" = _Jc6nbzRo;
+        "spigot-26.1" = _H8bfoN28;
+        "spigot-26.1.1" = _H8bfoN28;
+        "spigot-26.1.2" = _H8bfoN28;
+        "spigot-26.2" = _H8bfoN28;
+        "spigot-26.3" = _H8bfoN28;
+        "bukkit-1.19" = _8Y9h94bx;
+        "bukkit-1.19.1" = _8Y9h94bx;
+        "bukkit-1.19.2" = _8Y9h94bx;
+        "bukkit-1.19.3" = _8Y9h94bx;
+        "bukkit-1.19.4" = _8Y9h94bx;
+        "bukkit-1.20" = _8Y9h94bx;
+        "bukkit-1.20.1" = _8Y9h94bx;
+        "bukkit-1.20.2" = _8Y9h94bx;
+        "bukkit-1.20.3" = _8Y9h94bx;
+        "bukkit-1.20.4" = _8Y9h94bx;
+        "bukkit-1.20.5" = _8Y9h94bx;
+        "bukkit-1.20.6" = _8Y9h94bx;
+        "bukkit-1.21" = _lZPd0XRM;
+        "bukkit-1.21.1" = _lZPd0XRM;
+        "bukkit-1.21.2" = _lZPd0XRM;
+        "bukkit-1.21.3" = _lZPd0XRM;
+        "bukkit-1.21.4" = _lZPd0XRM;
+        "bukkit-1.21.5" = _lZPd0XRM;
+        "bukkit-1.21.6" = _lZPd0XRM;
+        "bukkit-1.21.7" = _lZPd0XRM;
+        "bukkit-1.21.8" = _lZPd0XRM;
+        "bukkit-1.21.9" = _lZPd0XRM;
+        "bukkit-1.21.10" = _lZPd0XRM;
+        "bukkit-1.21.11" = _lZPd0XRM;
+        "bukkit-26.1" = _FhwK20pG;
+        "bukkit-26.1.1" = _FhwK20pG;
+        "bukkit-26.1.2" = _FhwK20pG;
+        "bukkit-26.2" = _FhwK20pG;
+        "bukkit-26.3" = _FhwK20pG;
+        "folia-1.19" = _m0LM30Fo;
+        "folia-1.19.1" = _m0LM30Fo;
+        "folia-1.19.2" = _m0LM30Fo;
+        "folia-1.19.3" = _m0LM30Fo;
+        "folia-1.19.4" = _m0LM30Fo;
+        "folia-1.20" = _m0LM30Fo;
+        "folia-1.20.1" = _m0LM30Fo;
+        "folia-1.20.2" = _m0LM30Fo;
+        "folia-1.20.3" = _m0LM30Fo;
+        "folia-1.20.4" = _m0LM30Fo;
+        "folia-1.20.5" = _m0LM30Fo;
+        "folia-1.20.6" = _m0LM30Fo;
+        "folia-1.21" = _lnVDTpJz;
+        "folia-1.21.1" = _lnVDTpJz;
+        "folia-1.21.2" = _lnVDTpJz;
+        "folia-1.21.3" = _lnVDTpJz;
+        "folia-1.21.4" = _lnVDTpJz;
+        "folia-1.21.5" = _lnVDTpJz;
+        "folia-1.21.6" = _lnVDTpJz;
+        "folia-1.21.7" = _lnVDTpJz;
+        "folia-1.21.8" = _lnVDTpJz;
+        "folia-1.21.9" = _lnVDTpJz;
+        "folia-1.21.10" = _lnVDTpJz;
+        "folia-1.21.11" = _lnVDTpJz;
+        "folia-26.1" = _ESqMUWSp;
+        "folia-26.1.1" = _ESqMUWSp;
+        "folia-26.1.2" = _ESqMUWSp;
+        "folia-26.2" = _ESqMUWSp;
+        "folia-26.3" = _ESqMUWSp;
         "pkg-0.1.0" = _fxlYFjf5;
         "pkg-0.1.1" = _yWSiBWAK;
         "pkg-0.1.2" = _N78hkQa7;
@@ -8162,7 +9314,199 @@ let
         "pkg-plugin-spigot-1.19-0.6.1" = _e3wIhka2;
         "pkg-plugin-spigot-1.21-0.6.1" = _BUmPqKjN;
         "pkg-plugin-spigot-26.1-0.6.1" = _yPjq8RGq;
-        "default" = _yPjq8RGq;
+        "pkg-fabric-1.18.2-0.6.2" = _dYmjeEtk;
+        "pkg-fabric-1.19.2-0.6.2" = _rwlF97XG;
+        "pkg-fabric-1.19.4-0.6.2" = _m1Q5hahJ;
+        "pkg-fabric-1.20.1-0.6.2" = _lq6p3YQN;
+        "pkg-fabric-1.20.4-0.6.2" = _dIHKxuCo;
+        "pkg-fabric-1.20.6-0.6.2" = _nNwXFBLL;
+        "pkg-fabric-1.21.1-0.6.2" = _gYwZmLX6;
+        "pkg-fabric-1.21.10-0.6.2" = _3z77hLR2;
+        "pkg-fabric-1.21.11-0.6.2" = _tuRF6U8q;
+        "pkg-fabric-1.21.2-0.6.2" = _vUd21fVN;
+        "pkg-fabric-1.21.3-0.6.2" = _hRo7ZZqd;
+        "pkg-fabric-1.21.4-0.6.2" = _EQu4K0Pr;
+        "pkg-fabric-1.21.5-0.6.2" = _phttct5R;
+        "pkg-fabric-1.21.6-0.6.2" = _zsO4sHHd;
+        "pkg-fabric-1.21.7-0.6.2" = _EgXOHkVm;
+        "pkg-fabric-1.21.8-0.6.2" = _mDsn89L1;
+        "pkg-fabric-1.21.9-0.6.2" = _eFFmqIm1;
+        "pkg-fabric-1.21-0.6.2" = _P2E7GRey;
+        "pkg-fabric-26.1.1-0.6.2" = _Jp0XRYGE;
+        "pkg-fabric-26.1.2-0.6.2" = _s8LtQnAj;
+        "pkg-fabric-26.1-0.6.2" = _OpJrAiRT;
+        "pkg-fabric-26.2-0.6.2" = _ROWLM1o0;
+        "pkg-fabric-26.3-0.6.2" = _AwXkWQNt;
+        "pkg-forge-1.18.2-0.6.2" = _edIDtaaF;
+        "pkg-forge-1.19.2-0.6.2" = _dBetVzLE;
+        "pkg-forge-1.19.4-0.6.2" = _L7bM4mwe;
+        "pkg-forge-1.20.1-0.6.2" = _d0F8zUCs;
+        "pkg-neoforge-1.20.4-0.6.2" = _xbXjOwk0;
+        "pkg-neoforge-1.20.6-0.6.2" = _jrlQZMiC;
+        "pkg-neoforge-1.21.1-0.6.2" = _Cagkk9jM;
+        "pkg-neoforge-1.21.10-0.6.2" = _KRYeao9Z;
+        "pkg-neoforge-1.21.11-0.6.2" = _Gw4s8Ijn;
+        "pkg-neoforge-1.21.2-0.6.2" = _redQSkB4;
+        "pkg-neoforge-1.21.3-0.6.2" = _DpQJYShK;
+        "pkg-neoforge-1.21.4-0.6.2" = _9cBfm3em;
+        "pkg-neoforge-1.21.5-0.6.2" = _B1PTvcEV;
+        "pkg-neoforge-1.21.6-0.6.2" = _AEjsCnFL;
+        "pkg-neoforge-1.21.7-0.6.2" = _eTTxPOaQ;
+        "pkg-neoforge-1.21.8-0.6.2" = _eTdENq84;
+        "pkg-neoforge-1.21.9-0.6.2" = _50DHuHpS;
+        "pkg-neoforge-1.21-0.6.2" = _UzvIakA8;
+        "pkg-neoforge-26.1.2-0.6.2" = _lpaVcjJD;
+        "pkg-neoforge-26.2-0.6.2" = _SpqursNy;
+        "pkg-plugin-bukkit-1.19-0.6.2" = _hkqNtsBE;
+        "pkg-plugin-bukkit-1.21-0.6.2" = _tPqFAUjB;
+        "pkg-plugin-bukkit-26.1-0.6.2" = _lzVULrzE;
+        "pkg-plugin-folia-1.19-0.6.2" = _mtO44lAW;
+        "pkg-plugin-folia-1.21-0.6.2" = _qc79df7s;
+        "pkg-plugin-folia-26.1-0.6.2" = _OpOioPYE;
+        "pkg-plugin-leaf-1.19-0.6.2" = _chdZ9m2C;
+        "pkg-plugin-leaf-1.21-0.6.2" = _WTZrj4fG;
+        "pkg-plugin-leaf-26.1-0.6.2" = _ySuSrcgi;
+        "pkg-plugin-leaves-1.19-0.6.2" = _FcoWrItF;
+        "pkg-plugin-leaves-1.21-0.6.2" = _CyeVBLkD;
+        "pkg-plugin-leaves-26.1-0.6.2" = _USt4ZdQT;
+        "pkg-plugin-paper-1.19-0.6.2" = _z2e3SglS;
+        "pkg-plugin-paper-1.21-0.6.2" = _II2TLPP5;
+        "pkg-plugin-paper-26.1-0.6.2" = _dRd4ybzc;
+        "pkg-plugin-purpur-1.19-0.6.2" = _Vi34BQZZ;
+        "pkg-plugin-purpur-1.21-0.6.2" = _ufzbzerv;
+        "pkg-plugin-purpur-26.1-0.6.2" = _ECNJ8pEG;
+        "pkg-plugin-spigot-1.19-0.6.2" = _5BcMvHRD;
+        "pkg-plugin-spigot-1.21-0.6.2" = _RlY8MnG0;
+        "pkg-plugin-spigot-26.1-0.6.2" = _ps1HBjaA;
+        "pkg-fabric-1.18.2-0.6.3" = _bnaGHHNd;
+        "pkg-fabric-1.19.2-0.6.3" = _515MVwCt;
+        "pkg-fabric-1.19.4-0.6.3" = _5Yju4MAY;
+        "pkg-fabric-1.20.1-0.6.3" = _rZwfHQmy;
+        "pkg-fabric-1.20.4-0.6.3" = _9fKqmgso;
+        "pkg-fabric-1.20.6-0.6.3" = _YskaWShc;
+        "pkg-fabric-1.21.1-0.6.3" = _7b6vp0nm;
+        "pkg-fabric-1.21.10-0.6.3" = _eZOB3Bc4;
+        "pkg-fabric-1.21.11-0.6.3" = _2aqB95qF;
+        "pkg-fabric-1.21.2-0.6.3" = _kgOMs7Ik;
+        "pkg-fabric-1.21.3-0.6.3" = _dWBjdwNT;
+        "pkg-fabric-1.21.4-0.6.3" = _7Eyetxny;
+        "pkg-fabric-1.21.5-0.6.3" = _LxbGOLFx;
+        "pkg-fabric-1.21.6-0.6.3" = _1xrmsAr1;
+        "pkg-fabric-1.21.7-0.6.3" = _f3v0ezUw;
+        "pkg-fabric-1.21.8-0.6.3" = _72SrLEkX;
+        "pkg-fabric-1.21.9-0.6.3" = _YXNBkeB8;
+        "pkg-fabric-1.21-0.6.3" = _bpLFpulJ;
+        "pkg-fabric-26.1.1-0.6.3" = _yFA4pkhL;
+        "pkg-fabric-26.1.2-0.6.3" = _LisRml0X;
+        "pkg-fabric-26.1-0.6.3" = _LIlvtkCs;
+        "pkg-fabric-26.2-0.6.3" = _VoM2jJnj;
+        "pkg-fabric-26.3-0.6.3" = _ZDtaKFnb;
+        "pkg-forge-1.18.2-0.6.3" = _yeBnyB3C;
+        "pkg-forge-1.19.2-0.6.3" = _pUWYakbT;
+        "pkg-forge-1.19.4-0.6.3" = _uJ58r10L;
+        "pkg-forge-1.20.1-0.6.3" = _ozBRvJCN;
+        "pkg-neoforge-1.20.4-0.6.3" = _KiGzuitx;
+        "pkg-neoforge-1.20.6-0.6.3" = _Itq699oo;
+        "pkg-neoforge-1.21.1-0.6.3" = _NCuacRJk;
+        "pkg-neoforge-1.21.10-0.6.3" = _lOoBUNdl;
+        "pkg-neoforge-1.21.11-0.6.3" = _D9mqqWdO;
+        "pkg-neoforge-1.21.2-0.6.3" = _4ATUCyxi;
+        "pkg-neoforge-1.21.3-0.6.3" = _GdBYTcQW;
+        "pkg-neoforge-1.21.4-0.6.3" = _WZE7XTtg;
+        "pkg-neoforge-1.21.5-0.6.3" = _DAuAJsFr;
+        "pkg-neoforge-1.21.6-0.6.3" = _GIePmGDB;
+        "pkg-neoforge-1.21.7-0.6.3" = _VZj1qWVQ;
+        "pkg-neoforge-1.21.8-0.6.3" = _7CdteEu4;
+        "pkg-neoforge-1.21.9-0.6.3" = _kNZz1SEk;
+        "pkg-neoforge-1.21-0.6.3" = _I8aesAqP;
+        "pkg-neoforge-26.1.2-0.6.3" = _ZCEsIsgW;
+        "pkg-neoforge-26.2-0.6.3" = _bbKM4DLi;
+        "pkg-plugin-bukkit-1.19-0.6.3" = _NqO2q0s9;
+        "pkg-plugin-bukkit-1.21-0.6.3" = _Qd6Dfxji;
+        "pkg-plugin-bukkit-26.1-0.6.3" = _et2FJGyy;
+        "pkg-plugin-folia-1.19-0.6.3" = _oqFjr6Sf;
+        "pkg-plugin-folia-1.21-0.6.3" = _yGJp8LvC;
+        "pkg-plugin-folia-26.1-0.6.3" = _kgCzILjR;
+        "pkg-plugin-leaf-1.19-0.6.3" = _NbKe0vi1;
+        "pkg-plugin-leaf-1.21-0.6.3" = _UTssULnd;
+        "pkg-plugin-leaf-26.1-0.6.3" = _SeV3Tyjq;
+        "pkg-plugin-leaves-1.19-0.6.3" = _6xAQOFNg;
+        "pkg-plugin-leaves-1.21-0.6.3" = _qU6E8hMq;
+        "pkg-plugin-leaves-26.1-0.6.3" = _qbV1hY2C;
+        "pkg-plugin-paper-1.19-0.6.3" = _UzSeGxxq;
+        "pkg-plugin-paper-1.21-0.6.3" = _QVoduwgb;
+        "pkg-plugin-paper-26.1-0.6.3" = _2tjyGJw6;
+        "pkg-plugin-purpur-1.19-0.6.3" = _Ug1nrQ6v;
+        "pkg-plugin-purpur-1.21-0.6.3" = _zbGEXBnt;
+        "pkg-plugin-purpur-26.1-0.6.3" = _hZ8FI2cw;
+        "pkg-plugin-spigot-1.19-0.6.3" = _T1vRwBuK;
+        "pkg-plugin-spigot-1.21-0.6.3" = _spEyEz0U;
+        "pkg-plugin-spigot-26.1-0.6.3" = _6F2BHWBg;
+        "pkg-fabric-1.18.2-0.6.4" = _41m63HNP;
+        "pkg-fabric-1.19.2-0.6.4" = _eyHZoM18;
+        "pkg-fabric-1.19.4-0.6.4" = _FFABymrV;
+        "pkg-fabric-1.20.1-0.6.4" = _vpTQaLl3;
+        "pkg-fabric-1.20.4-0.6.4" = _ohQqtXU3;
+        "pkg-fabric-1.20.6-0.6.4" = _McHZWZYn;
+        "pkg-fabric-1.21.1-0.6.4" = _RsfaDdjj;
+        "pkg-fabric-1.21.10-0.6.4" = _SVjiPTyT;
+        "pkg-fabric-1.21.11-0.6.4" = _R6a9hvX8;
+        "pkg-fabric-1.21.2-0.6.4" = _pd869M1l;
+        "pkg-fabric-1.21.3-0.6.4" = _1dfCWSfK;
+        "pkg-fabric-1.21.4-0.6.4" = _U5fbRir8;
+        "pkg-fabric-1.21.5-0.6.4" = _Ctq1Nux8;
+        "pkg-fabric-1.21.6-0.6.4" = _W2kFrgqx;
+        "pkg-fabric-1.21.7-0.6.4" = _wb3g2RUi;
+        "pkg-fabric-1.21.8-0.6.4" = _bW0wClEm;
+        "pkg-fabric-1.21.9-0.6.4" = _NGlFSYV0;
+        "pkg-fabric-1.21-0.6.4" = _m0FTdWd6;
+        "pkg-fabric-26.1.1-0.6.4" = _FSH8QPs1;
+        "pkg-fabric-26.1.2-0.6.4" = _2HzgDyew;
+        "pkg-fabric-26.1-0.6.4" = _X09fl6Ge;
+        "pkg-fabric-26.2-0.6.4" = _KcXQ6h6A;
+        "pkg-fabric-26.3-0.6.4" = _sW9EjNv8;
+        "pkg-forge-1.18.2-0.6.4" = _t0YBYR9z;
+        "pkg-forge-1.19.2-0.6.4" = _iQMT6nYD;
+        "pkg-forge-1.19.4-0.6.4" = _YcXEaeMt;
+        "pkg-forge-1.20.1-0.6.4" = _ZTVT1tO8;
+        "pkg-neoforge-1.20.4-0.6.4" = _j2lc7dy8;
+        "pkg-neoforge-1.20.6-0.6.4" = _mYctjsJ8;
+        "pkg-neoforge-1.21.1-0.6.4" = _dXVgt7HM;
+        "pkg-neoforge-1.21.10-0.6.4" = _4LBHeS3Q;
+        "pkg-neoforge-1.21.11-0.6.4" = _pEHzm4cS;
+        "pkg-neoforge-1.21.2-0.6.4" = _dsCvCxlJ;
+        "pkg-neoforge-1.21.3-0.6.4" = _yvCfqyaC;
+        "pkg-neoforge-1.21.4-0.6.4" = _1jJKHf3V;
+        "pkg-neoforge-1.21.5-0.6.4" = _dBvZzkUp;
+        "pkg-neoforge-1.21.6-0.6.4" = _TQYdZtMl;
+        "pkg-neoforge-1.21.7-0.6.4" = _DaCPIPc5;
+        "pkg-neoforge-1.21.8-0.6.4" = _iaPMcvLF;
+        "pkg-neoforge-1.21.9-0.6.4" = _LPhAUDwF;
+        "pkg-neoforge-1.21-0.6.4" = _BeaQUjKn;
+        "pkg-neoforge-26.1.2-0.6.4" = _E3RuMK1P;
+        "pkg-neoforge-26.2-0.6.4" = _iTJpRRkT;
+        "pkg-plugin-bukkit-1.19-0.6.4" = _8Y9h94bx;
+        "pkg-plugin-bukkit-1.21-0.6.4" = _lZPd0XRM;
+        "pkg-plugin-bukkit-26.1-0.6.4" = _FhwK20pG;
+        "pkg-plugin-folia-1.19-0.6.4" = _m0LM30Fo;
+        "pkg-plugin-folia-1.21-0.6.4" = _lnVDTpJz;
+        "pkg-plugin-folia-26.1-0.6.4" = _ESqMUWSp;
+        "pkg-plugin-leaf-1.19-0.6.4" = _AtwT3jmg;
+        "pkg-plugin-leaf-1.21-0.6.4" = _vK2CMw1P;
+        "pkg-plugin-leaf-26.1-0.6.4" = _IGi4DeDa;
+        "pkg-plugin-leaves-1.19-0.6.4" = _6sEslCWv;
+        "pkg-plugin-leaves-1.21-0.6.4" = _9PcK0XHb;
+        "pkg-plugin-leaves-26.1-0.6.4" = _FDgaU25i;
+        "pkg-plugin-paper-1.19-0.6.4" = _JIn3P2sB;
+        "pkg-plugin-paper-1.21-0.6.4" = _kuuqQvWQ;
+        "pkg-plugin-paper-26.1-0.6.4" = _PEFiNW9G;
+        "pkg-plugin-purpur-1.19-0.6.4" = _2EbJ5WIV;
+        "pkg-plugin-purpur-1.21-0.6.4" = _a8poAT41;
+        "pkg-plugin-purpur-26.1-0.6.4" = _8OhDYTvI;
+        "pkg-plugin-spigot-1.19-0.6.4" = _V7DQhUau;
+        "pkg-plugin-spigot-1.21-0.6.4" = _Jc6nbzRo;
+        "pkg-plugin-spigot-26.1-0.6.4" = _H8bfoN28;
+        "default" = _H8bfoN28;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "justquests";

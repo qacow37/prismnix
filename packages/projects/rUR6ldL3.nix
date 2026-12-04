@@ -201,6 +201,11 @@ let
             "file" = "marioverse-1.21.1-1.12.2-neoforge-all.jar";
             "hash" = "sha512-GQ8C3ZSQwRkvMC0FrPi+7mS2RdowLbR2kyVytrbN3D4IyFKM58MR/VFX+zYTCpElXGCNldWTRav4x/iDTfc22A==";
         };
+        _2tgSsycW = {
+            "id" = "2tgSsycW";
+            "file" = "marioverse-1.21.1-1.12.3-neoforge-all.jar";
+            "hash" = "sha512-a/GBxcVNY4sZXIbMxYk7n6uJW+2XLekGQYQEBK/pi6fxwufhaRmfDcvnt4rRX4WpePNMbiRq2bG6h7kJZAZo9w==";
+        };
     in {
         "Gu2hzgeN" = _Gu2hzgeN;
         "5SwwExox" = _5SwwExox;
@@ -242,7 +247,8 @@ let
         "yapJwEtZ" = _yapJwEtZ;
         "HxwNhblG" = _HxwNhblG;
         "cDDL5pXA" = _cDDL5pXA;
-        "neoforge-1.21.1" = _cDDL5pXA;
+        "2tgSsycW" = _2tgSsycW;
+        "neoforge-1.21.1" = _2tgSsycW;
         "pkg-1.0.0" = _Gu2hzgeN;
         "pkg-1.0.1" = _5SwwExox;
         "pkg-1.0.2" = _WAzK6POl;
@@ -283,7 +289,8 @@ let
         "pkg-1.12.0" = _yapJwEtZ;
         "pkg-1.12.1" = _HxwNhblG;
         "pkg-1.12.2" = _cDDL5pXA;
-        "default" = _cDDL5pXA;
+        "pkg-1.12.3" = _2tgSsycW;
+        "default" = _2tgSsycW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "marioverse";

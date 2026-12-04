@@ -51,6 +51,21 @@ let
             "file" = "ballisticmissile-6.5.1.jar";
             "hash" = "sha512-2zVZiC7qTkpdruvvDvYPLf93FaN7KVHHa540VOxKtlgLSeKqdhDVbdYhfRTtrLU992sxfDqAd0nLSYK6TwYCdg==";
         };
+        _UgaS1UPQ = {
+            "id" = "UgaS1UPQ";
+            "file" = "ballisticmissile-6.5.2.jar";
+            "hash" = "sha512-im5XGSLYjmWxu/dNcaiRpl2dnKWugXWxFKfSjRngyFuNNaq+9B/0Jn5wq+UWgNMubUtNReXzct8JSJhIya+ZoQ==";
+        };
+        _1cAr7RIT = {
+            "id" = "1cAr7RIT";
+            "file" = "ballisticmissile-neoforge-1.21.1-6.5.2.jar";
+            "hash" = "sha512-W+cQJi4ak/qoDyFDLZ+xRD9fZETGxQLI62VIBW1NaDESNJ1mmzCVGigdq1D/aClIbQVkM6tt2eAG7kkM2ZWM9Q==";
+        };
+        _LxvQQHnx = {
+            "id" = "LxvQQHnx";
+            "file" = "ballisticmissile-fabric-1.20.1-6.5.2.jar";
+            "hash" = "sha512-myjWArnjc+4THIy3w66AP84pvzlrT726g2PpIg88q+qXTspNIWk287up6H0BSuCcgf+dN3qKGII18AwFqxfCvQ==";
+        };
     in {
         "6nNqMyr9" = _6nNqMyr9;
         "4WNrxvX0" = _4WNrxvX0;
@@ -62,13 +77,17 @@ let
         "JVebS1gB" = _JVebS1gB;
         "xE5LnBbI" = _xE5LnBbI;
         "eXCkBS7I" = _eXCkBS7I;
-        "forge-1.20.1" = _eXCkBS7I;
+        "UgaS1UPQ" = _UgaS1UPQ;
+        "1cAr7RIT" = _1cAr7RIT;
+        "LxvQQHnx" = _LxvQQHnx;
+        "forge-1.20.1" = _UgaS1UPQ;
         "forge-1.20.2" = _4WNrxvX0;
         "forge-1.20.3" = _4WNrxvX0;
         "forge-1.20.4" = _4WNrxvX0;
         "forge-1.20.5" = _4WNrxvX0;
         "forge-1.20.6" = _4WNrxvX0;
-        "neoforge-1.21.1" = _xE5LnBbI;
+        "neoforge-1.21.1" = _1cAr7RIT;
+        "fabric-1.20.1" = _LxvQQHnx;
         "pkg-1.0.0" = _6nNqMyr9;
         "pkg-2.0.0" = _4WNrxvX0;
         "pkg-3.0.0" = _eoqMEnrO;
@@ -78,7 +97,8 @@ let
         "pkg-6.0.0" = _EASVOvPT;
         "pkg-6.5.0" = _JVebS1gB;
         "pkg-6.5.1" = _eXCkBS7I;
-        "default" = _eXCkBS7I;
+        "pkg-6.5.2" = _LxvQQHnx;
+        "default" = _LxvQQHnx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ballistic-missile-mod";

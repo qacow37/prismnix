@@ -116,6 +116,11 @@ let
             "file" = "create_fantasizing-1.21.1-1.2.1.jar";
             "hash" = "sha512-SNtnrQCWDggt+ThHtT6lmiS7rpRGq2Np6ntOhZ/33yPP/GUAfCJnZPWsSH06ZYY30CjChcbGt5sL3MJElxGc3A==";
         };
+        _lJEqLIYS = {
+            "id" = "lJEqLIYS";
+            "file" = "create_fantasizing-1.21.1-1.2.1-hotfix.jar";
+            "hash" = "sha512-9rx1cMmZUEhHf9x+AU+7Y9YWZqbgT5yHgPom9EPe8mPHNQcgmhMvuAoc+YzbQQlUweFOb3KOLU6BIt9u8XT0tQ==";
+        };
     in {
         "ZVG2rSXm" = _ZVG2rSXm;
         "nllx8KCD" = _nllx8KCD;
@@ -140,7 +145,18 @@ let
         "S0sTkapb" = _S0sTkapb;
         "xaayBxRe" = _xaayBxRe;
         "K7O1CgV2" = _K7O1CgV2;
-        "neoforge-1.21.1" = _K7O1CgV2;
+        "lJEqLIYS" = _lJEqLIYS;
+        "neoforge-1.21.1" = _lJEqLIYS;
+        "neoforge-1.21.11" = _lJEqLIYS;
+        "neoforge-1.21.10" = _lJEqLIYS;
+        "neoforge-1.21.9" = _lJEqLIYS;
+        "neoforge-1.21.8" = _lJEqLIYS;
+        "neoforge-1.21.7" = _lJEqLIYS;
+        "neoforge-1.21.6" = _lJEqLIYS;
+        "neoforge-1.21.5" = _lJEqLIYS;
+        "neoforge-1.21.4" = _lJEqLIYS;
+        "neoforge-1.21.3" = _lJEqLIYS;
+        "neoforge-1.21.2" = _lJEqLIYS;
         "forge-1.20.1" = _BesuB5Pw;
         "pkg-1.0.0-1.21.1" = _ZVG2rSXm;
         "pkg-1.0.0-1.20.1" = _nllx8KCD;
@@ -164,7 +180,8 @@ let
         "pkg-1.2.0-beta2-1.21.1" = _S0sTkapb;
         "pkg-1.2.0-beta3-1.21.1" = _xaayBxRe;
         "pkg-1.2.1-1.21.1" = _K7O1CgV2;
-        "default" = _K7O1CgV2;
+        "pkg-1.2.1-hotfix-1.21.1" = _lJEqLIYS;
+        "default" = _lJEqLIYS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fantasizing-again";

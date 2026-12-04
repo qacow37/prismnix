@@ -56,6 +56,11 @@ let
             "file" = "Vibrant Fog.zip";
             "hash" = "sha512-C4tJHncMW1M/lcNN77gLe0YIzcdTIDCIIhMvdtuf6VfO1RjC1aqvnBrGFfy4WElMBsPhAv87sXhyzA4dYWf64g==";
         };
+        _BpWBXCqh = {
+            "id" = "BpWBXCqh";
+            "file" = "Vibrant Fog.zip";
+            "hash" = "sha512-1HB9IhcD76vN7SWwlK4Skp11bl7xvLIvfEG1xVvofSzYD9WPg6Q/TZbzHnQSLIN9q1dS/qDmvqh68QZLH43fZg==";
+        };
     in {
         "pTfXPjYF" = _pTfXPjYF;
         "OiTb32t0" = _OiTb32t0;
@@ -68,6 +73,7 @@ let
         "V7fdcDMc" = _V7fdcDMc;
         "nR7e5kMQ" = _nR7e5kMQ;
         "Q1EvleaK" = _Q1EvleaK;
+        "BpWBXCqh" = _BpWBXCqh;
         "minecraft-1.21" = _LrpgB6oa;
         "minecraft-1.21.1" = _LrpgB6oa;
         "minecraft-1.21.4" = _LrpgB6oa;
@@ -82,9 +88,9 @@ let
         "minecraft-1.21.11" = _V7fdcDMc;
         "minecraft-26.1" = _V7fdcDMc;
         "minecraft-26.1.1" = _V7fdcDMc;
-        "minecraft-26.1.2" = _V7fdcDMc;
-        "minecraft-26.2" = _nR7e5kMQ;
-        "minecraft-26.3" = _Q1EvleaK;
+        "minecraft-26.1.2" = _BpWBXCqh;
+        "minecraft-26.2" = _BpWBXCqh;
+        "minecraft-26.3" = _BpWBXCqh;
         "pkg-1.21.1" = _pTfXPjYF;
         "pkg-1.21.4" = _OiTb32t0;
         "pkg-1.21.5" = _ElLMfHr8;
@@ -96,7 +102,8 @@ let
         "pkg-26.2-1.2" = _V7fdcDMc;
         "pkg-26.2-1.3" = _nR7e5kMQ;
         "pkg-2.0-26.3" = _Q1EvleaK;
-        "default" = _Q1EvleaK;
+        "pkg-26.3-2.1" = _BpWBXCqh;
+        "default" = _BpWBXCqh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vibrant-fog";

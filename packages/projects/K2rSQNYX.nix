@@ -96,6 +96,11 @@ let
             "file" = "tkvm_enemies-4.3.1hf.jar";
             "hash" = "sha512-HwsaTLhwJU5HlgSOL8H5kP8dMCzBC8CQliqgCap/ZcC3Cu10fmWZjaaXPL2nNWMnR+jfQllxRROQHwiARKYjDQ==";
         };
+        _UOR2eAh0 = {
+            "id" = "UOR2eAh0";
+            "file" = "tkvm_enemies-4.4.jar";
+            "hash" = "sha512-RBQgDpeGQEKUBPxYr4rOgmsTJsMDeTqX3ybjSYPrNEeGzSQGqtx88w8lpEjr4vUk3jkvUeQR2+cePY6x66LNog==";
+        };
     in {
         "428jmhec" = _428jmhec;
         "QJVLEaAb" = _QJVLEaAb;
@@ -116,12 +121,13 @@ let
         "2sjaG5oS" = _2sjaG5oS;
         "RnIQCnnG" = _RnIQCnnG;
         "md9yURzC" = _md9yURzC;
-        "forge-1.20.1" = _md9yURzC;
-        "forge-1.20.2" = _md9yURzC;
-        "forge-1.20.3" = _md9yURzC;
-        "forge-1.20.4" = _md9yURzC;
-        "forge-1.20.5" = _md9yURzC;
-        "forge-1.20.6" = _md9yURzC;
+        "UOR2eAh0" = _UOR2eAh0;
+        "forge-1.20.1" = _UOR2eAh0;
+        "forge-1.20.2" = _UOR2eAh0;
+        "forge-1.20.3" = _UOR2eAh0;
+        "forge-1.20.4" = _UOR2eAh0;
+        "forge-1.20.5" = _UOR2eAh0;
+        "forge-1.20.6" = _UOR2eAh0;
         "pkg-1.0.0" = _428jmhec;
         "pkg-2.0.0" = _QJVLEaAb;
         "pkg-2.0.1" = _pr5QxxB5;
@@ -141,7 +147,8 @@ let
         "pkg-4.2" = _2sjaG5oS;
         "pkg-4.3" = _RnIQCnnG;
         "pkg-4.3.1hf" = _md9yURzC;
-        "default" = _md9yURzC;
+        "pkg-4.4" = _UOR2eAh0;
+        "default" = _UOR2eAh0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tkvms-enemies";

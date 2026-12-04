@@ -321,6 +321,16 @@ let
             "file" = "pmwrain_addon-1.7.3.jar";
             "hash" = "sha512-A6U5rNMq+3tb9IAKXss9CZhMxqI6qz2CYvj2/Q4nanZFc4hZ3IKyEuDGfebMLpPZdKzVP5kiYxcZ7NqvJepbwg==";
         };
+        _tkubDofD = {
+            "id" = "tkubDofD";
+            "file" = "pmwrain_addon-1.7.4.jar";
+            "hash" = "sha512-L9g8JOK6fZfFK/l8WWy3lNAPNFO7NH4DOWdRusASXq3i5JjxfiwoT5ct1y/Mrn5ELVvQDGeHLLrAsbAZu6Qk3g==";
+        };
+        _zdv5QP56 = {
+            "id" = "zdv5QP56";
+            "file" = "pmwrain_addon-1.7.5.jar";
+            "hash" = "sha512-IjVT4DvutPBBrj2nosGs7wui4iGtCaw7Q7J1I4yqp4zg3xbOP8Mw9zLYaHABzKoxugSzpO3sXuDEX2zlElVZew==";
+        };
     in {
         "yGGeBoLu" = _yGGeBoLu;
         "2h7Tn8cS" = _2h7Tn8cS;
@@ -386,7 +396,9 @@ let
         "JSnj542C" = _JSnj542C;
         "MaTaTJX4" = _MaTaTJX4;
         "kSq7yvLa" = _kSq7yvLa;
-        "neoforge-1.21.1" = _kSq7yvLa;
+        "tkubDofD" = _tkubDofD;
+        "zdv5QP56" = _zdv5QP56;
+        "neoforge-1.21.1" = _zdv5QP56;
         "forge-1.20.1" = _qxDgq7Kh;
         "pkg-0.1.0-a" = _yGGeBoLu;
         "pkg-0.2.21b" = _2h7Tn8cS;
@@ -452,7 +464,9 @@ let
         "pkg-1.7.1" = _JSnj542C;
         "pkg-1.7.2" = _MaTaTJX4;
         "pkg-1.7.3" = _kSq7yvLa;
-        "default" = _kSq7yvLa;
+        "pkg-1.7.4" = _tkubDofD;
+        "pkg-1.7.5" = _zdv5QP56;
+        "default" = _zdv5QP56;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pmw-advanced-observatory";

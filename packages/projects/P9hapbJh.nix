@@ -46,6 +46,11 @@ let
             "file" = "Waystones-1.0.8-pre1.21.5.jar";
             "hash" = "sha512-5iOBLhJ2WXTnayElE6UxBLWgaxCIQd2888aCxY75u/RmeEgiFuWueCa9vp5UHBmiPbZ+f4XRPFO8jf602k4IrA==";
         };
+        _eycmWo1H = {
+            "id" = "eycmWo1H";
+            "file" = "Waystones-1.0.9.jar";
+            "hash" = "sha512-cVlndQKqWFPQ9/B8GA5azmQ4rlcylBj1xGaRn2PBpdVVi1RaOMjQRefse/39/72kBV0TEIRETRzOMAGyjANZIA==";
+        };
     in {
         "7s62nXL0" = _7s62nXL0;
         "1mOLBsMT" = _1mOLBsMT;
@@ -56,6 +61,7 @@ let
         "OYTIrUyY" = _OYTIrUyY;
         "R4xFvJlU" = _R4xFvJlU;
         "fGfG40o4" = _fGfG40o4;
+        "eycmWo1H" = _eycmWo1H;
         "bukkit-1.19.4" = _1mOLBsMT;
         "bukkit-1.20" = _1mOLBsMT;
         "bukkit-1.20.1" = _1mOLBsMT;
@@ -91,6 +97,7 @@ let
         "paper-1.21.9" = _R4xFvJlU;
         "paper-1.21.10" = _R4xFvJlU;
         "paper-1.21.11" = _R4xFvJlU;
+        "paper-26.3" = _eycmWo1H;
         "purpur-1.19.4" = _1mOLBsMT;
         "purpur-1.20" = _fGfG40o4;
         "purpur-1.20.1" = _fGfG40o4;
@@ -137,7 +144,8 @@ let
         "pkg-1.0.6" = _7RNqKQAo;
         "pkg-1.0.7" = _OYTIrUyY;
         "pkg-1.0.8" = _fGfG40o4;
-        "default" = _fGfG40o4;
+        "pkg-1.0.9" = _eycmWo1H;
+        "default" = _eycmWo1H;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "teawaystones";

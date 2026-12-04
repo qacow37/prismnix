@@ -111,6 +111,11 @@ let
             "file" = "warp_pipes-1.21.1-3.3.0-neoforge-all.jar";
             "hash" = "sha512-O9qAYUtJ3aLiEsJypL1/sdOqItg8emyJYM56qbH+6mmO4lQ2LgmU8Gp4yc1VL4qsTJ22hUT5Jbo41jtjK75wCQ==";
         };
+        _j8IuWdA7 = {
+            "id" = "j8IuWdA7";
+            "file" = "warp_pipes-1.21.1-3.3.1-neoforge-all.jar";
+            "hash" = "sha512-X6cTWtLjWtISLulTg6futFjYSEikIma9XCAZcFMrJXULEFlanT6xig9Aq+D2KjHPYs5dDHLpNN7W/8YzDHIa/A==";
+        };
     in {
         "HREp2H8E" = _HREp2H8E;
         "NrrgwcGn" = _NrrgwcGn;
@@ -134,13 +139,14 @@ let
         "GvVJ8WsP" = _GvVJ8WsP;
         "Z1u7LN6E" = _Z1u7LN6E;
         "PnxsQFKt" = _PnxsQFKt;
+        "j8IuWdA7" = _j8IuWdA7;
         "forge-1.19.2" = _qaonwPZn;
         "forge-1.20.1" = _u90J8otF;
         "neoforge-1.20.1" = _u90J8otF;
         "neoforge-1.20.4" = _lSrXfMuR;
         "neoforge-1.20.6" = _pWT3zLB2;
         "neoforge-1.21" = _FaexbLej;
-        "neoforge-1.21.1" = _PnxsQFKt;
+        "neoforge-1.21.1" = _j8IuWdA7;
         "pkg-1.0" = _NrrgwcGn;
         "pkg-2.0" = _8VHblS5G;
         "pkg-2.1.0" = _baTUoQaU;
@@ -158,7 +164,8 @@ let
         "pkg-3.2.0" = _GvVJ8WsP;
         "pkg-3.2.1" = _Z1u7LN6E;
         "pkg-3.3.0" = _PnxsQFKt;
-        "default" = _PnxsQFKt;
+        "pkg-3.3.1" = _j8IuWdA7;
+        "default" = _j8IuWdA7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wenxins-warp-pipes";
