@@ -161,6 +161,16 @@ let
             "file" = "JourneyMap-Teams-fabric-26.3-1.3.1.jar";
             "hash" = "sha512-B1sOZ2LDZ8VsoUkZjlRa+TDqtXfelSF8H10R15oiwyM8cEF5KrYBkFLKTEuO5YWNqIF/fI6QKva4GH9f5ZvZBA==";
         };
+        _FmK8wXsi = {
+            "id" = "FmK8wXsi";
+            "file" = "JourneyMap-Teams-fabric-1.20.1-1.3.1.jar";
+            "hash" = "sha512-Fktdb1RQLxqDQu21kBcoa9wDdGXDexHBtUy961S8+G1VEZnqa83qWscFJpfBbCfJ6dJQ9rSTsIykM+2Hdb+m3g==";
+        };
+        _1cpYfZfI = {
+            "id" = "1cpYfZfI";
+            "file" = "JourneyMap-Teams-forge-1.20.1-1.3.1.jar";
+            "hash" = "sha512-lRe9SWrj9DvibIVIyQEBUz5dANlyXhZnCqW8AwhMfBHwYWF35dLMDhOmMQ04CG8f1JpfQ4rUdMC8raR4CUftbw==";
+        };
     in {
         "68688tyf" = _68688tyf;
         "xl4bszuY" = _xl4bszuY;
@@ -194,20 +204,22 @@ let
         "juhrE1dV" = _juhrE1dV;
         "lYP8N7ON" = _lYP8N7ON;
         "HbikVO9e" = _HbikVO9e;
+        "FmK8wXsi" = _FmK8wXsi;
+        "1cpYfZfI" = _1cpYfZfI;
         "fabric-1.19.2" = _68688tyf;
-        "fabric-1.20.1" = _GcXPpPpp;
+        "fabric-1.20.1" = _FmK8wXsi;
         "fabric-26.1.2" = _Qn9lQs3g;
         "fabric-1.21.1" = _3qeXrfug;
         "fabric-26.2" = _hfUjzXdr;
         "fabric-26.3" = _HbikVO9e;
         "quilt-1.19.2" = _68688tyf;
-        "quilt-1.20.1" = _GcXPpPpp;
+        "quilt-1.20.1" = _FmK8wXsi;
         "quilt-26.1.2" = _Qn9lQs3g;
         "quilt-1.21.1" = _3qeXrfug;
         "quilt-26.2" = _hfUjzXdr;
         "quilt-26.3" = _HbikVO9e;
         "forge-1.19.2" = _xl4bszuY;
-        "forge-1.20.1" = _muDDSJmq;
+        "forge-1.20.1" = _1cpYfZfI;
         "forge-26.1.2" = _oQpDv3wC;
         "forge-1.21.1" = _UHJdVbfm;
         "forge-26.2" = _YoOPELk0;
@@ -247,7 +259,9 @@ let
         "pkg-26.3-1.3.1+neoforge" = _juhrE1dV;
         "pkg-26.3-1.3.1+paper" = _lYP8N7ON;
         "pkg-26.3-1.3.1+fabric" = _HbikVO9e;
-        "default" = _HbikVO9e;
+        "pkg-1.20.1-1.3.1+fabric" = _FmK8wXsi;
+        "pkg-1.20.1-1.3.1+forge" = _1cpYfZfI;
+        "default" = _1cpYfZfI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "journeymap-teams";

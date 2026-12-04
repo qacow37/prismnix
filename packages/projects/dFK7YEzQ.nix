@@ -121,6 +121,11 @@ let
             "file" = "Recipes For Create-1.2.1.jar";
             "hash" = "sha512-NsL9rmUEqSU77t/IIAEydpCuaDrZkjb1+B6e87FYNKTGwYmUVzXqL80FTDZu7ms7oDxY+25cjlEKO3IRRQU0hg==";
         };
+        _oAKZY0Qc = {
+            "id" = "oAKZY0Qc";
+            "file" = "Recipes For Create-1.2.2.jar";
+            "hash" = "sha512-zd8shVw+0vLx8axoq3Q+pZwU2IqNcsalICA+GsJ1JLs03MQe36fyoe/0U8CfKoMzHXr+faRS4HJacg02FPmOEA==";
+        };
     in {
         "m7HANe9n" = _m7HANe9n;
         "E1tyaeMt" = _E1tyaeMt;
@@ -146,15 +151,16 @@ let
         "JckPJitT" = _JckPJitT;
         "JtyLaYET" = _JtyLaYET;
         "y9cQ5oJM" = _y9cQ5oJM;
-        "forge-1.20.1" = _y9cQ5oJM;
-        "forge-1.19.2" = _y9cQ5oJM;
-        "forge-1.21.1" = _y9cQ5oJM;
-        "fabric-1.19.2" = _y9cQ5oJM;
-        "fabric-1.20.1" = _y9cQ5oJM;
-        "fabric-1.21.1" = _y9cQ5oJM;
-        "neoforge-1.19.2" = _y9cQ5oJM;
-        "neoforge-1.20.1" = _y9cQ5oJM;
-        "neoforge-1.21.1" = _y9cQ5oJM;
+        "oAKZY0Qc" = _oAKZY0Qc;
+        "forge-1.20.1" = _oAKZY0Qc;
+        "forge-1.19.2" = _oAKZY0Qc;
+        "forge-1.21.1" = _oAKZY0Qc;
+        "fabric-1.19.2" = _oAKZY0Qc;
+        "fabric-1.20.1" = _oAKZY0Qc;
+        "fabric-1.21.1" = _oAKZY0Qc;
+        "neoforge-1.19.2" = _oAKZY0Qc;
+        "neoforge-1.20.1" = _oAKZY0Qc;
+        "neoforge-1.21.1" = _oAKZY0Qc;
         "pkg-0.3.0" = _m7HANe9n;
         "pkg-0.3.1" = _E1tyaeMt;
         "pkg-0.4.0" = _70LOnTxv;
@@ -171,7 +177,8 @@ let
         "pkg-1.1.5" = _JckPJitT;
         "pkg-1.2" = _JtyLaYET;
         "pkg-1.2.1" = _y9cQ5oJM;
-        "default" = _y9cQ5oJM;
+        "pkg-1.2.2" = _oAKZY0Qc;
+        "default" = _oAKZY0Qc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crafting-recipes-for-create";

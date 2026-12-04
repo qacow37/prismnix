@@ -886,6 +886,16 @@ let
             "file" = "ViaFabric-0.4.22+193-1.14-1.21.jar";
             "hash" = "sha512-FemXVK95hizrPUxIz5KXV+/1MWrqsEV9kDLnVz6DHSOO2QHpRGNQ1QhcCWOtKCrZWHQiVwuAGRF7h1/Xv84PHA==";
         };
+        _qGU2FbJV = {
+            "id" = "qGU2FbJV";
+            "file" = "ViaFabric-0.4.22+195-26.x.jar";
+            "hash" = "sha512-v2UU8E41VCUoYz15rzMCZfvQzBdGqyhtTla/Z4yyrDEzwzKD9TYVjRpkQxzau9euiQ/MEIqhGW/PilEHTlXpCw==";
+        };
+        _NL8tla8m = {
+            "id" = "NL8tla8m";
+            "file" = "ViaFabric-0.4.22+194-26.x.jar";
+            "hash" = "sha512-qQDRwaHvt3oSmA+PObGyGnsDry4nrsYqSi1qCdEy9URE5WTEM04rwk39n9A4HnoGLnRjWSia/DeTAWvBq9MwGg==";
+        };
     in {
         "Czu1J2go" = _Czu1J2go;
         "45dNsrNu" = _45dNsrNu;
@@ -1064,6 +1074,8 @@ let
         "NaoNm4Po" = _NaoNm4Po;
         "v8vYZxLX" = _v8vYZxLX;
         "p3016cJs" = _p3016cJs;
+        "qGU2FbJV" = _qGU2FbJV;
+        "NL8tla8m" = _NL8tla8m;
         "fabric-1.8.9" = _jIfyL2G3;
         "fabric-1.14.4" = _p3016cJs;
         "fabric-1.15.2" = _p3016cJs;
@@ -1109,11 +1121,11 @@ let
         "fabric-1.21.9" = _nWGb09E0;
         "fabric-1.21.10" = _kdVGOJPv;
         "fabric-1.21.11" = _p3016cJs;
-        "fabric-26.1" = _v8vYZxLX;
-        "fabric-26.1.1" = _v8vYZxLX;
-        "fabric-26.1.2" = _v8vYZxLX;
-        "fabric-26.2" = _v8vYZxLX;
-        "fabric-26.3" = _v8vYZxLX;
+        "fabric-26.1" = _NL8tla8m;
+        "fabric-26.1.1" = _NL8tla8m;
+        "fabric-26.1.2" = _NL8tla8m;
+        "fabric-26.2" = _NL8tla8m;
+        "fabric-26.3" = _NL8tla8m;
         "pkg-0.4.6+273-main" = _Czu1J2go;
         "pkg-0.4.7+1-main" = _45dNsrNu;
         "pkg-0.4.7+3-main" = _mi2wL9gn;
@@ -1290,7 +1302,9 @@ let
         "pkg-0.4.22+191-26.x" = _NaoNm4Po;
         "pkg-0.4.22+192-26.x" = _v8vYZxLX;
         "pkg-0.4.22+193-1.14-1.21" = _p3016cJs;
-        "default" = _p3016cJs;
+        "pkg-0.4.22+195-26.x" = _qGU2FbJV;
+        "pkg-0.4.22+194-26.x" = _NL8tla8m;
+        "default" = _NL8tla8m;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "viafabric";

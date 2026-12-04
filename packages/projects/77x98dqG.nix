@@ -1271,6 +1271,66 @@ let
             "file" = "bitsandbalance-fabric-26.3-2.5.9.jar";
             "hash" = "sha512-ovXhugSkzkQf6m8BwTggst80mBmnkA1SZogsnkS9hdibXwJ1hYJ46/C/Xo9jUXvqTtDb6VOFviVbfsGc5jGWPw==";
         };
+        _kveCfh8q = {
+            "id" = "kveCfh8q";
+            "file" = "bitsandbalance-fabric-1.21.1-2.5.10.jar";
+            "hash" = "sha512-kg1nlC6li3b10WLyNLwZIucxC0Hx9vCplKikCnwMVye16Jpk0TT/EBvWFskTD8VJ8JBPOsGaRQnmvDCzoFyWow==";
+        };
+        _pb9cmmHF = {
+            "id" = "pb9cmmHF";
+            "file" = "bitsandbalance-neoforge-1.21.1-2.5.10.jar";
+            "hash" = "sha512-XTH6yi9c5r6IDVX6va8tFerHmIeYOCO0efjyJGzms2DJQCggGUarooiDMBpB6pAHcYcr1DGkfDxlzzqwC6mzZg==";
+        };
+        _EIGdnIpv = {
+            "id" = "EIGdnIpv";
+            "file" = "bitsandbalance-fabric-1.21.11-2.5.10.jar";
+            "hash" = "sha512-bAT+4WrEj1W5lRs1IXs1mOWKc9R3oGq8p2exsAVG7HduDNmUKGeVesmhwwUI2rC2+tzONIGkIqlLb9Frxt6ojg==";
+        };
+        _1ZbCxb9M = {
+            "id" = "1ZbCxb9M";
+            "file" = "bitsandbalance-fabric-26.1-2.5.10.jar";
+            "hash" = "sha512-wyW5KEALoeDnnFUVGR3I6QZ51CZ0MxVc4RUiUxh85yw9P8r3Bh13HqEz+xbvx8Pm+aBJUHuMlW9cYMPEPSxh1Q==";
+        };
+        _QfrZoEKd = {
+            "id" = "QfrZoEKd";
+            "file" = "bitsandbalance-fabric-26.2-2.5.10.jar";
+            "hash" = "sha512-HdIkQITx/K+ylXxMTv5cce2DZvdGioGTML64FRApreLK9EItqGsF1djTpGmyNfbTkAeyp8tV8cHrNLoKfo3qvA==";
+        };
+        _JtZDGOPT = {
+            "id" = "JtZDGOPT";
+            "file" = "bitsandbalance-fabric-26.3-2.5.10.jar";
+            "hash" = "sha512-BBSEasqqIZQCIdw692Xq7q8YzP6coXn24dv0h6N0x9PL1KiWRIcbNEx5jel31+MrAvEkCtphxDE7tEnDQObLMw==";
+        };
+        _jQNHloha = {
+            "id" = "jQNHloha";
+            "file" = "bitsandbalance-fabric-1.21.1-2.5.11.jar";
+            "hash" = "sha512-ujdRnlymqqDi7gFU9vTA7MQAHryskWEVmi8C0pigOpQjkoQBaA+gFbk/C90R+gQCLbhHEObwhLHZRYz0MojfSA==";
+        };
+        _gWf88ZHg = {
+            "id" = "gWf88ZHg";
+            "file" = "bitsandbalance-neoforge-1.21.1-2.5.11.jar";
+            "hash" = "sha512-MhUx7fpy8iLbF9EZNxU6tFNyVSXxv9Ju1AcemRKY2vwwO7bh1bGf8SrUVa84535UepOvwduRtMue3hJApum7Jg==";
+        };
+        _dWEYVEnb = {
+            "id" = "dWEYVEnb";
+            "file" = "bitsandbalance-fabric-1.21.11-2.5.11.jar";
+            "hash" = "sha512-8QgvY0Q/N54tyc2+hiHWKYazCFuYzbpmG0M9YV0vYPLcveuZhDP3GBMg+kiXJBTMe6PYeoWv9M5KHTEaQhc+Zg==";
+        };
+        _MiKYVjs8 = {
+            "id" = "MiKYVjs8";
+            "file" = "bitsandbalance-fabric-26.1-2.5.11.jar";
+            "hash" = "sha512-8ghPuebbHmrvohkjNhacC5hlyw39nI7kExWePNfyA9NyBkz1BrzwguFbRsxucftTp/UFvpbjSKb5xEncJdAdKg==";
+        };
+        _hwTrEB6Z = {
+            "id" = "hwTrEB6Z";
+            "file" = "bitsandbalance-fabric-26.2-2.5.11.jar";
+            "hash" = "sha512-eDVe3dYrr9+yUymCyFp1cdcC3/oHcNt797u0ZE1UJFFCtrKdiH7Nssg8BnH2HAVSjJJA2Glr6jKdz8W87MPqpg==";
+        };
+        _IK2jac9x = {
+            "id" = "IK2jac9x";
+            "file" = "bitsandbalance-fabric-26.3-2.5.11.jar";
+            "hash" = "sha512-6lBk11NIAvA9mBm/fmNBRP5lStnt4Q5nzlMvaEru71N1wVka2bIsxLcoE/BJFA9yVTWjj3Ig48A6VxvmYeYQBQ==";
+        };
     in {
         "Ux4Cdpnj" = _Ux4Cdpnj;
         "H9A6hHo6" = _H9A6hHo6;
@@ -1526,18 +1586,30 @@ let
         "n1iMRNNY" = _n1iMRNNY;
         "678d9bzH" = _678d9bzH;
         "HtdoE19d" = _HtdoE19d;
-        "neoforge-1.21.1" = _27PYjR79;
+        "kveCfh8q" = _kveCfh8q;
+        "pb9cmmHF" = _pb9cmmHF;
+        "EIGdnIpv" = _EIGdnIpv;
+        "1ZbCxb9M" = _1ZbCxb9M;
+        "QfrZoEKd" = _QfrZoEKd;
+        "JtZDGOPT" = _JtZDGOPT;
+        "jQNHloha" = _jQNHloha;
+        "gWf88ZHg" = _gWf88ZHg;
+        "dWEYVEnb" = _dWEYVEnb;
+        "MiKYVjs8" = _MiKYVjs8;
+        "hwTrEB6Z" = _hwTrEB6Z;
+        "IK2jac9x" = _IK2jac9x;
+        "neoforge-1.21.1" = _gWf88ZHg;
         "neoforge-1.21" = _agmhP4EM;
         "neoforge-1.21.10" = _ElH29yCz;
         "neoforge-1.21.11" = _rd1trU4R;
         "fabric-1.21.10" = _9Y8rvirV;
-        "fabric-1.21.11" = _2lWmwWuc;
-        "fabric-26.1" = _n1iMRNNY;
-        "fabric-26.1.1" = _n1iMRNNY;
-        "fabric-26.1.2" = _n1iMRNNY;
-        "fabric-1.21.1" = _2fuyqYGz;
-        "fabric-26.2" = _678d9bzH;
-        "fabric-26.3" = _HtdoE19d;
+        "fabric-1.21.11" = _dWEYVEnb;
+        "fabric-26.1" = _MiKYVjs8;
+        "fabric-26.1.1" = _MiKYVjs8;
+        "fabric-26.1.2" = _MiKYVjs8;
+        "fabric-1.21.1" = _jQNHloha;
+        "fabric-26.2" = _hwTrEB6Z;
+        "fabric-26.3" = _IK2jac9x;
         "pkg-1.0" = _Ux4Cdpnj;
         "pkg-1.0.2" = _H9A6hHo6;
         "pkg-1.1.0" = _ZN4fkzXc;
@@ -1618,7 +1690,9 @@ let
         "pkg-2.5.7" = _ImzgIiq2;
         "pkg-2.5.8" = _MjnutG0p;
         "pkg-2.5.9" = _HtdoE19d;
-        "default" = _HtdoE19d;
+        "pkg-2.5.10" = _JtZDGOPT;
+        "pkg-2.5.11" = _IK2jac9x;
+        "default" = _IK2jac9x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bits-and-balance";

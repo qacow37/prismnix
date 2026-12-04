@@ -206,6 +206,21 @@ let
             "file" = "MFDP_1_12_9_26_3.zip";
             "hash" = "sha512-Jl8yOvHsNxCH0EI/5n6hZLu19YvgPkCx1+g5viXqeCswj2+NYlEuNIV7sIvo+mw2nM4lJdZt+ZCh15h37ZgoNQ==";
         };
+        _9Ht6kb4E = {
+            "id" = "9Ht6kb4E";
+            "file" = "matcha-flavoured-1.12.10.jar";
+            "hash" = "sha512-XJWmtI3BYzQev1P/T9z7XdSZ0usb52kxaZetRE87PP15gtQMl2B6enRkW/JJj5nsTogV77OHygAP3jhXnJc1cw==";
+        };
+        _Yj0KPMtq = {
+            "id" = "Yj0KPMtq";
+            "file" = "MFRP_1_12_10_26_3.zip";
+            "hash" = "sha512-lnwnrO6e7tZZazsxBQmCrJ63Y8VdpFNZ/hUjEgcQc+pmBm3USB+Ae4O1rABusiNHSJmhy/P3+PDyOpyLbD96og==";
+        };
+        _hOTmOyW0 = {
+            "id" = "hOTmOyW0";
+            "file" = "MFDP_1_12_10_26_3.zip";
+            "hash" = "sha512-JqVAgKsTH8sfmhwXC7DYkg20RZYCGsbXZUd1r8X/3IZi1wcyXiQUCLSqd0dIouS+FyKmScH+cKxkTWseSsCdyw==";
+        };
     in {
         "HRgbUUqY" = _HRgbUUqY;
         "gnV7BvcI" = _gnV7BvcI;
@@ -248,19 +263,22 @@ let
         "iGP26eHl" = _iGP26eHl;
         "4jN424Lk" = _4jN424Lk;
         "OyIxsD8l" = _OyIxsD8l;
+        "9Ht6kb4E" = _9Ht6kb4E;
+        "Yj0KPMtq" = _Yj0KPMtq;
+        "hOTmOyW0" = _hOTmOyW0;
         "datapack-26.1.2" = _gnV7BvcI;
         "datapack-26.2" = _cwZ158UI;
-        "datapack-26.3" = _OyIxsD8l;
+        "datapack-26.3" = _hOTmOyW0;
         "minecraft-26.2" = _WRkL802v;
-        "minecraft-26.3" = _4jN424Lk;
+        "minecraft-26.3" = _Yj0KPMtq;
         "fabric-26.2" = _6P1xrjpb;
-        "fabric-26.3" = _iGP26eHl;
+        "fabric-26.3" = _9Ht6kb4E;
         "forge-26.2" = _6P1xrjpb;
-        "forge-26.3" = _iGP26eHl;
+        "forge-26.3" = _9Ht6kb4E;
         "neoforge-26.2" = _6P1xrjpb;
-        "neoforge-26.3" = _iGP26eHl;
+        "neoforge-26.3" = _9Ht6kb4E;
         "quilt-26.2" = _6P1xrjpb;
-        "quilt-26.3" = _iGP26eHl;
+        "quilt-26.3" = _9Ht6kb4E;
         "pkg-v0.2-alpha" = _HRgbUUqY;
         "pkg-v0.3-alpha" = _gnV7BvcI;
         "pkg-0.4-alpha" = _Cvo2E277;
@@ -297,7 +315,10 @@ let
         "pkg-1.12.9+mod" = _iGP26eHl;
         "pkg-1.12.9+rp" = _4jN424Lk;
         "pkg-1.12.9+dp" = _OyIxsD8l;
-        "default" = _OyIxsD8l;
+        "pkg-1.12.10+mod" = _9Ht6kb4E;
+        "pkg-1.12.10+rp" = _Yj0KPMtq;
+        "pkg-1.12.10+dp" = _hOTmOyW0;
+        "default" = _hOTmOyW0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "matcha-flavoured";

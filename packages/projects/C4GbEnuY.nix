@@ -561,6 +561,11 @@ let
             "file" = "seedmapper-2.38.1.jar";
             "hash" = "sha512-U9V3ITSVcfubb9oe55u6oVM6j1Bieoej1Tjt9NbXaxWCtvW0LhGJVOQl/7+FrO9bVwub5LjETJEk+KsNVS13Ww==";
         };
+        _Lf0RbQ7m = {
+            "id" = "Lf0RbQ7m";
+            "file" = "seedmapper-2.39.0.jar";
+            "hash" = "sha512-OYWzOXOUdmJMcHsc36A4GiD4FQplD24V67CNMx1x7v/uXaxVz0SfmXE2Tn1N/xUNh2/NpPLxdcnseYMOD7CJQw==";
+        };
     in {
         "GsumSdui" = _GsumSdui;
         "L6ZiHxuc" = _L6ZiHxuc;
@@ -674,6 +679,7 @@ let
         "O3iXRMwT" = _O3iXRMwT;
         "bI7Evokm" = _bI7Evokm;
         "YvH0CuAZ" = _YvH0CuAZ;
+        "Lf0RbQ7m" = _Lf0RbQ7m;
         "fabric-1.16.5" = _L6ZiHxuc;
         "fabric-1.17" = _twWBrkHB;
         "fabric-1.17.1" = _WImYLpxQ;
@@ -709,7 +715,7 @@ let
         "fabric-26.1.1" = _yWldA3a6;
         "fabric-26.1.2" = _yWldA3a6;
         "fabric-26.2" = _qpvA34lm;
-        "fabric-26.3" = _YvH0CuAZ;
+        "fabric-26.3" = _Lf0RbQ7m;
         "pkg-b1.0" = _GsumSdui;
         "pkg-b1.1" = _L6ZiHxuc;
         "pkg-b1.2" = _q0SjkGlJ;
@@ -822,7 +828,8 @@ let
         "pkg-2.37.0" = _O3iXRMwT;
         "pkg-2.38.0" = _bI7Evokm;
         "pkg-2.38.1" = _YvH0CuAZ;
-        "default" = _YvH0CuAZ;
+        "pkg-2.39.0" = _Lf0RbQ7m;
+        "default" = _Lf0RbQ7m;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seedmapper";

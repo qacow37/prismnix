@@ -161,6 +161,11 @@ let
             "file" = "matcha-flavoured-fabric-1.12.9-r.2+mc26.3.jar";
             "hash" = "sha512-qgGlrW5kHaV3y6EEDOdL0xBYM1N7bdldD7wwlyy5GwZhZbHERbw7j+mmsnuw2XxEhMPIAtxAKCRzze5HRcb6mQ==";
         };
+        _vRuuxQQ9 = {
+            "id" = "vRuuxQQ9";
+            "file" = "matcha-flavoured-fabric-1.12.10-r.1+mc26.3.jar";
+            "hash" = "sha512-BQ2UVcLdFXjyzhzyZJzlTVAFPpxRg5g69p2XiMupLURnpohdPYrPOnAdYUFk+lUnfP/9vUb/jI4lXZyI4CspUg==";
+        };
     in {
         "fVWQixPI" = _fVWQixPI;
         "Ou4bwjLW" = _Ou4bwjLW;
@@ -194,8 +199,9 @@ let
         "MlYh46qI" = _MlYh46qI;
         "L8hH8eDJ" = _L8hH8eDJ;
         "L85xdx1S" = _L85xdx1S;
+        "vRuuxQQ9" = _vRuuxQQ9;
         "fabric-26.2" = _MlYh46qI;
-        "fabric-26.3" = _L85xdx1S;
+        "fabric-26.3" = _vRuuxQQ9;
         "pkg-1.1.2-r.2+mc26.2" = _fVWQixPI;
         "pkg-1.1.2-r.3+mc26.2" = _Ou4bwjLW;
         "pkg-1.1.2-r.4+mc26.2" = _DDaaVjeR;
@@ -228,7 +234,8 @@ let
         "pkg-1.12.9-r.1+mc26.2" = _MlYh46qI;
         "pkg-1.12.9-r.1+mc26.3" = _L8hH8eDJ;
         "pkg-1.12.9-r.2+mc26.3" = _L85xdx1S;
-        "default" = _L85xdx1S;
+        "pkg-1.12.10-r.1+mc26.3" = _vRuuxQQ9;
+        "default" = _vRuuxQQ9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "matcha-flavoured-fabric";

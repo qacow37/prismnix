@@ -71,6 +71,26 @@ let
             "file" = "worldplaytimereborn-1.2.6+26.3-neoforge.jar";
             "hash" = "sha512-ANPlqTUo45of5K5XzViP7uuzyjjjHJ1wHYD2+05koZBeB5Y7OJy9y97LX/rrIcuymcrF+YJwa4bH2qZvjz4zWw==";
         };
+        _OSIKpkbW = {
+            "id" = "OSIKpkbW";
+            "file" = "worldplaytimereborn-1.2.6+1.21.1-fabric.jar";
+            "hash" = "sha512-EH3n7WyR132QgT9vXGDx6bST9pebRIxbTdGRImY12KRGVe6BmDkmirayw8M9e8Q1Yelt3SXzk10/7keT/jnS+A==";
+        };
+        _xsUXcCdK = {
+            "id" = "xsUXcCdK";
+            "file" = "worldplaytimereborn-1.2.6+1.21.1-neoforge.jar";
+            "hash" = "sha512-muCe9mM8tyBiDg4iZPIfSIh6E65yNBLwt5iJCRRxMLFBQXfym67vCrVKo7oKB3U7RUkU9ZIpYtJVo28PT8NJuA==";
+        };
+        _cW5akddY = {
+            "id" = "cW5akddY";
+            "file" = "worldplaytimereborn-1.2.6+1.20.1-fabric.jar";
+            "hash" = "sha512-u91I2qH8SXAuXn7EAi3KY2KkkXEAldYU06GPualyOL1rvYTiG69032YFX38AxElVUynr+JzxQpLu24KQoeqDQw==";
+        };
+        _sVJ0NTBU = {
+            "id" = "sVJ0NTBU";
+            "file" = "worldplaytimereborn-1.2.6+1.20.1-forge.jar";
+            "hash" = "sha512-FrSNimTTQEhu2U57cB9VObk0BEKWsr330++IK0BhqUw5uuDdD5XNKGZRXupvIfKCKlxzndshic0TdHXffkRVSQ==";
+        };
     in {
         "z8j0pIKF" = _z8j0pIKF;
         "tzdJcRUh" = _tzdJcRUh;
@@ -86,21 +106,31 @@ let
         "GKRvltX2" = _GKRvltX2;
         "XfhYCqgX" = _XfhYCqgX;
         "xtrnx9Pb" = _xtrnx9Pb;
+        "OSIKpkbW" = _OSIKpkbW;
+        "xsUXcCdK" = _xsUXcCdK;
+        "cW5akddY" = _cW5akddY;
+        "sVJ0NTBU" = _sVJ0NTBU;
         "fabric-1.21.11" = _g91HCVP5;
         "fabric-26.1.2" = _BPPFCFdk;
         "fabric-26.2" = _HWpqpkOX;
         "fabric-26.3" = _XfhYCqgX;
+        "fabric-1.21.1" = _OSIKpkbW;
+        "fabric-1.20.1" = _cW5akddY;
         "quilt-1.21.11" = _g91HCVP5;
         "quilt-26.1.2" = _BPPFCFdk;
         "quilt-26.2" = _HWpqpkOX;
         "quilt-26.3" = _XfhYCqgX;
+        "quilt-1.21.1" = _OSIKpkbW;
+        "quilt-1.20.1" = _cW5akddY;
         "neoforge-1.21.11" = _pCCWv0uY;
         "neoforge-26.1.2" = _tQW0zeLb;
         "neoforge-26.2" = _GKRvltX2;
         "neoforge-26.3" = _xtrnx9Pb;
+        "neoforge-1.21.1" = _xsUXcCdK;
+        "forge-1.20.1" = _sVJ0NTBU;
         "pkg-1.2.5" = _ZbaiBOYU;
-        "pkg-1.2.6" = _xtrnx9Pb;
-        "default" = _xtrnx9Pb;
+        "pkg-1.2.6" = _sVJ0NTBU;
+        "default" = _sVJ0NTBU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "world-play-time-reborn";

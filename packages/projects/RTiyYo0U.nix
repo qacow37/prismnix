@@ -171,6 +171,26 @@ let
             "file" = "maid_restaurant-0.5.3-1.20.1.jar";
             "hash" = "sha512-1+bkJhXNlNKDF4aMY4YBVe5vzfQoyUkQp0tTnuIfqzP01pWzd7qFo538LEmP9BsNFTkHldtQtGbptkI+DDZjew==";
         };
+        _XXirP1nP = {
+            "id" = "XXirP1nP";
+            "file" = "maid_restaurant-0.5.4-1.21.1.jar";
+            "hash" = "sha512-dvlhLov7XiS8BxRa0uqBgSn/ZuOZ9XMiNV5xILQxRopTAzjg1h2soeHtQcFByg0Ym0YMMW/mEO29HHka5ar8Sg==";
+        };
+        _pOs7erjC = {
+            "id" = "pOs7erjC";
+            "file" = "maid_restaurant-0.5.4-1.20.1.jar";
+            "hash" = "sha512-SfVVL42wztdhCiHGMlANuRxYWCZ6xnjKaZuM+lJHt2YkHOZw2CXFsUcHaZaP/7opiV72wIozv2ADMBZuxlexWA==";
+        };
+        _bCA36d5q = {
+            "id" = "bCA36d5q";
+            "file" = "maid_restaurant-0.5.5-1.21.1.jar";
+            "hash" = "sha512-kQB0pnDha0nJYYnDi3DV0q7B7+b6PJJ+wJDwuos+c2CcyX1YFkCqnVsfBQ8dtfdZkh/4gjq3lHNn3zfoLINyrQ==";
+        };
+        _KbXYeUch = {
+            "id" = "KbXYeUch";
+            "file" = "maid_restaurant-0.5.5-1.20.1.jar";
+            "hash" = "sha512-50PNWvdTpqfLpnEKwFsWCNkqp7f/D3/FWXZkk5ybNsDVP1a3AE4hVxj5S93M3T1uRT/Q7C70W+6yUJ5qgYSGbA==";
+        };
     in {
         "Onqxmq8A" = _Onqxmq8A;
         "FpgiLYUi" = _FpgiLYUi;
@@ -206,8 +226,12 @@ let
         "CoM0md4E" = _CoM0md4E;
         "kBgsTtDT" = _kBgsTtDT;
         "ulNB2vli" = _ulNB2vli;
-        "neoforge-1.21.1" = _kBgsTtDT;
-        "forge-1.20.1" = _ulNB2vli;
+        "XXirP1nP" = _XXirP1nP;
+        "pOs7erjC" = _pOs7erjC;
+        "bCA36d5q" = _bCA36d5q;
+        "KbXYeUch" = _KbXYeUch;
+        "neoforge-1.21.1" = _bCA36d5q;
+        "forge-1.20.1" = _KbXYeUch;
         "pkg-0.1.3" = _Onqxmq8A;
         "pkg-0.1.4" = _T7493pID;
         "pkg-0.1.5" = _qVUMH83G;
@@ -227,7 +251,9 @@ let
         "pkg-0.5.1" = _9A4RZuZo;
         "pkg-0.5.2" = _CoM0md4E;
         "pkg-0.5.3" = _ulNB2vli;
-        "default" = _ulNB2vli;
+        "pkg-0.5.4" = _pOs7erjC;
+        "pkg-0.5.5" = _KbXYeUch;
+        "default" = _KbXYeUch;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "maid-restaurant";

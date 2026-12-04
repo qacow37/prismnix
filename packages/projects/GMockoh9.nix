@@ -706,6 +706,11 @@ let
             "file" = "geode_mania-21.1.22-neoforge-1.21.1.jar";
             "hash" = "sha512-M6MzhxNPokVfda3/cYa9A/Hyj+SeaYfQ2O6kJodKLUPlZSzxKufBDnWAezzQh4FrKtU8C2xoTXjwM7QUo3bFTw==";
         };
+        _faX6Jfzh = {
+            "id" = "faX6Jfzh";
+            "file" = "geode_mania-21.1.23-neoforge-1.21.1.jar";
+            "hash" = "sha512-5ARP4iNWAt1XrOxFxy0cefdIZyJYG0CpzxBI9cX5MDomUAzpDnIh85VCj3C2i08TsIZm+kbYzKb1aTzB3Nbs6w==";
+        };
     in {
         "aH8Nln99" = _aH8Nln99;
         "1P1KEwLd" = _1P1KEwLd;
@@ -848,8 +853,9 @@ let
         "SIVk7a9e" = _SIVk7a9e;
         "VXYPSWuG" = _VXYPSWuG;
         "ZqeWAlMI" = _ZqeWAlMI;
+        "faX6Jfzh" = _faX6Jfzh;
         "forge-1.20.1" = _vqrJknUJ;
-        "neoforge-1.21.1" = _ZqeWAlMI;
+        "neoforge-1.21.1" = _faX6Jfzh;
         "pkg-1.3.5" = _aH8Nln99;
         "pkg-1.3.5.1" = _1P1KEwLd;
         "pkg-1.3.5.2" = _59XInbGY;
@@ -991,7 +997,8 @@ let
         "pkg-21.1.21.4" = _SIVk7a9e;
         "pkg-21.1.21.5" = _VXYPSWuG;
         "pkg-21.1.22" = _ZqeWAlMI;
-        "default" = _ZqeWAlMI;
+        "pkg-21.1.23" = _faX6Jfzh;
+        "default" = _faX6Jfzh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "geode-mania";

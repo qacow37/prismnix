@@ -401,6 +401,16 @@ let
             "file" = "jojo-stone-block-crusaders-5.1.jar";
             "hash" = "sha512-RMIaIAPxwx9NoUgYgpMmNsrCo6/Ia6iYJJj/9PB2dNdW7o78lfP/KlTBIeYOEj7rwQ5j6LHz/ZuSLz20tyuo4g==";
         };
+        _SVWMBtnb = {
+            "id" = "SVWMBtnb";
+            "file" = "jjba - stone block crusader.zip";
+            "hash" = "sha512-f6LxsedKQGTe7Zppa61YCqYifbUuBB/Zli5haQH0XbvWvOkGm1ObnjKJCE0WiWuWv4RW6c201caVJDYVsoKB/Q==";
+        };
+        _6Kzrqx2a = {
+            "id" = "6Kzrqx2a";
+            "file" = "jojo-stone-block-crusaders-5.15.jar";
+            "hash" = "sha512-Q1wIqWrSnuQFq0a2qbFm0tyzA4yWU0fH0Bpe44pbMzyq0bXeWAykaiYCZA2LP8szIPxtIcYqkzdOJCahPPvELA==";
+        };
     in {
         "410QTbrl" = _410QTbrl;
         "j93xmKLe" = _j93xmKLe;
@@ -482,11 +492,13 @@ let
         "yuHGoWfL" = _yuHGoWfL;
         "BJM7pMB0" = _BJM7pMB0;
         "76M20neB" = _76M20neB;
-        "datapack-1.21.11" = _BJM7pMB0;
-        "fabric-1.21.11" = _76M20neB;
-        "forge-1.21.11" = _76M20neB;
-        "neoforge-1.21.11" = _76M20neB;
-        "quilt-1.21.11" = _76M20neB;
+        "SVWMBtnb" = _SVWMBtnb;
+        "6Kzrqx2a" = _6Kzrqx2a;
+        "datapack-1.21.11" = _SVWMBtnb;
+        "fabric-1.21.11" = _6Kzrqx2a;
+        "forge-1.21.11" = _6Kzrqx2a;
+        "neoforge-1.21.11" = _6Kzrqx2a;
+        "quilt-1.21.11" = _6Kzrqx2a;
         "pkg-0.1" = _j93xmKLe;
         "pkg-0.2" = _2DuEOX1q;
         "pkg-0.3" = _8uwXWAiI;
@@ -558,7 +570,9 @@ let
         "pkg-5.0+mod" = _yuHGoWfL;
         "pkg-5.1" = _BJM7pMB0;
         "pkg-5.1+mod" = _76M20neB;
-        "default" = _76M20neB;
+        "pkg-5.15" = _SVWMBtnb;
+        "pkg-5.15+mod" = _6Kzrqx2a;
+        "default" = _6Kzrqx2a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jojo-stone-block-crusaders";

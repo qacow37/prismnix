@@ -1011,6 +1011,11 @@ let
             "file" = "eslium-4.9.0-alpha+26.4-pre-2.jar";
             "hash" = "sha512-xFB0gV0ec+Cd5+nV7P0iIM4ZFQ2Yxw5RHPB1MDky3nKVVn2zk2xn5fIxUnKpUE1qL/fUPk9AqBoPuzeVuYoGPA==";
         };
+        _j070BTUG = {
+            "id" = "j070BTUG";
+            "file" = "eslium-4.9.0-alpha+26.4-pre-3.jar";
+            "hash" = "sha512-jwQ8HMyWppYl42sWMPqQ6ukkKwTjPFEwxecQGwUpXCqphnPa5pLpssOad0VubiOVe9W6Crf9Vm4gf8UedpUoYA==";
+        };
     in {
         "hMlp9vbD" = _hMlp9vbD;
         "Ki5T6AaR" = _Ki5T6AaR;
@@ -1214,6 +1219,7 @@ let
         "nRbyuI3o" = _nRbyuI3o;
         "4h5DB5E1" = _4h5DB5E1;
         "RrcsZ5mf" = _RrcsZ5mf;
+        "j070BTUG" = _j070BTUG;
         "fabric-1.21.5" = _fJFoxRMJ;
         "fabric-1.21" = _R0ewsR6V;
         "fabric-1.21.1" = _R0ewsR6V;
@@ -1253,6 +1259,7 @@ let
         "fabric-26.4-snapshot-10" = _nRbyuI3o;
         "fabric-26.4-pre-1" = _4h5DB5E1;
         "fabric-26.4-pre-2" = _RrcsZ5mf;
+        "fabric-26.4-pre-3" = _j070BTUG;
         "quilt-1.21" = _R0ewsR6V;
         "quilt-1.21.1" = _R0ewsR6V;
         "quilt-1.21.2" = _nUUkPaj9;
@@ -1292,6 +1299,7 @@ let
         "quilt-26.4-snapshot-10" = _nRbyuI3o;
         "quilt-26.4-pre-1" = _4h5DB5E1;
         "quilt-26.4-pre-2" = _RrcsZ5mf;
+        "quilt-26.4-pre-3" = _j070BTUG;
         "forge-26.1" = _cfqKVJgI;
         "forge-26.1.1" = _cfqKVJgI;
         "forge-26.1.2" = _cfqKVJgI;
@@ -1318,6 +1326,7 @@ let
         "forge-26.4-snapshot-10" = _nRbyuI3o;
         "forge-26.4-pre-1" = _4h5DB5E1;
         "forge-26.4-pre-2" = _RrcsZ5mf;
+        "forge-26.4-pre-3" = _j070BTUG;
         "neoforge-26.1" = _cfqKVJgI;
         "neoforge-26.1.1" = _cfqKVJgI;
         "neoforge-26.1.2" = _cfqKVJgI;
@@ -1344,6 +1353,7 @@ let
         "neoforge-26.4-snapshot-10" = _nRbyuI3o;
         "neoforge-26.4-pre-1" = _4h5DB5E1;
         "neoforge-26.4-pre-2" = _RrcsZ5mf;
+        "neoforge-26.4-pre-3" = _j070BTUG;
         "pkg-0.0.0" = _hMlp9vbD;
         "pkg-0.1.0" = _Ki5T6AaR;
         "pkg-0.2.0" = _Glu3LsG3;
@@ -1396,8 +1406,8 @@ let
         "pkg-4.7.0-alpha" = _ecTh5fEM;
         "pkg-4.7.1-alpha" = _QpmdGbPU;
         "pkg-4.8.0-alpha" = _9Pn2MNBt;
-        "pkg-4.9.0-alpha" = _RrcsZ5mf;
-        "default" = _RrcsZ5mf;
+        "pkg-4.9.0-alpha" = _j070BTUG;
+        "default" = _j070BTUG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eslium";

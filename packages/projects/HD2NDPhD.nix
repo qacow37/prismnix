@@ -16,11 +16,23 @@ let
             "file" = "NPV-1.2.0.jar";
             "hash" = "sha512-4bZffJE6tJDgE3bmbwI4casm9pzzofPm+g4O3oH03ZHnJnHSYB3WcuSxJnmv5qJ9Oyg2EEmpPx+1AN18QC1Q5A==";
         };
+        _zCgJjMLd = {
+            "id" = "zCgJjMLd";
+            "file" = "NoPocketVehicles-1.3.0.jar";
+            "hash" = "sha512-sUTRkzFiW9dPWqyIf9fww7AU59B12E1jF2VWiv4VBkhN7lCoveCSQhAcyjHJ+1Dq5wy4MDonB1PEtI2IOr1oXw==";
+        };
+        _TVEZRrMq = {
+            "id" = "TVEZRrMq";
+            "file" = "NoPocketVehicles-1.4.0.jar";
+            "hash" = "sha512-jurui5pjMffSGpv5CYE56+X9ZPO50jyJqDfCC835QVMVEom5Ng2FCGylJYZSEB2WBCEPD+pOuHnwkcvxvkBwPg==";
+        };
     in {
         "bbNP7Nkd" = _bbNP7Nkd;
         "5B5RwVy6" = _5B5RwVy6;
         "Ufx9OVy8" = _Ufx9OVy8;
-        "forge-1.20.1" = _Ufx9OVy8;
+        "zCgJjMLd" = _zCgJjMLd;
+        "TVEZRrMq" = _TVEZRrMq;
+        "forge-1.20.1" = _TVEZRrMq;
         "forge-1.20.2" = _Ufx9OVy8;
         "forge-1.20.3" = _Ufx9OVy8;
         "forge-1.20.4" = _Ufx9OVy8;
@@ -45,7 +57,9 @@ let
         "pkg-1.0.0" = _bbNP7Nkd;
         "pkg-1.1.0" = _5B5RwVy6;
         "pkg-1.2.0" = _Ufx9OVy8;
-        "default" = _Ufx9OVy8;
+        "pkg-1.3.0" = _zCgJjMLd;
+        "pkg-1.4.0" = _TVEZRrMq;
+        "default" = _TVEZRrMq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sbw-no-pocket-vehicles";

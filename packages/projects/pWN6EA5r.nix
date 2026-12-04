@@ -166,6 +166,16 @@ let
             "file" = "higher-enchants-1.0.2+mc26.3.jar";
             "hash" = "sha512-2yJrrWnNFkIU4ZOBMn52U4M0wm04A0op9YG0aU3W1I7JC51a7ffg+9/nD+bAb7sVYclq3BR+rRu6a/ICharNkQ==";
         };
+        _v4LuNIdu = {
+            "id" = "v4LuNIdu";
+            "file" = "higher_enchants-1.0.0.jar";
+            "hash" = "sha512-wGCZiCivB7LWGsa0HSRpSz5MCHTnVbjpFEWW01t4Mj+pvO3ukwQ+O1rBWGgIHAkP1s5UVHxldSPyXAJ3fDgBbA==";
+        };
+        _jGqFXwLC = {
+            "id" = "jGqFXwLC";
+            "file" = "higher_enchants-1.0.0.jar";
+            "hash" = "sha512-GM7KrrSd/fGqD94yHf1st2Bz6Za81y6UFvo/O32nhkpgYHmXxDurImyGUnBh3t+ztx8iTyw5VX25TDfNcNZpZA==";
+        };
     in {
         "sE0fbi1W" = _sE0fbi1W;
         "MlSa4tYA" = _MlSa4tYA;
@@ -200,6 +210,8 @@ let
         "KJNsSMPd" = _KJNsSMPd;
         "DhuAVCKK" = _DhuAVCKK;
         "3kYIuiIY" = _3kYIuiIY;
+        "v4LuNIdu" = _v4LuNIdu;
+        "jGqFXwLC" = _jGqFXwLC;
         "fabric-1.21.1" = _E2DDxfOJ;
         "fabric-1.21.2" = _cFdJZHlR;
         "fabric-1.21.3" = _fPXfk3mg;
@@ -216,6 +228,8 @@ let
         "fabric-26.1.2" = _KJNsSMPd;
         "fabric-26.2" = _DhuAVCKK;
         "fabric-26.3" = _3kYIuiIY;
+        "neoforge-26.3" = _v4LuNIdu;
+        "forge-26.3" = _jGqFXwLC;
         "pkg-1.0.0" = _sE0fbi1W;
         "pkg-1.0.1+1.21.1" = _MlSa4tYA;
         "pkg-1.0.1+1.21.2" = _p1VfZuY5;
@@ -249,7 +263,9 @@ let
         "pkg-1.0.2+26.1.2" = _KJNsSMPd;
         "pkg-1.0.2+26.2" = _DhuAVCKK;
         "pkg-1.0.2+26.3" = _3kYIuiIY;
-        "default" = _3kYIuiIY;
+        "pkg-1.0.0-neoforge" = _v4LuNIdu;
+        "pkg-1.0.0-forge" = _jGqFXwLC;
+        "default" = _jGqFXwLC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "higher-enchants";

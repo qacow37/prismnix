@@ -541,6 +541,56 @@ let
             "file" = "BTA-forge-1.0.0-beta.2+1.20.4.jar";
             "hash" = "sha512-KecYO6hb01teGO8Gow4Np+lbiS9PMPfy1wFSPj8BkR174ypzAqdex7UGKvjvg81MjJx6wnnnKr7JmBSzGEp0Vg==";
         };
+        _kTEfm1XV = {
+            "id" = "kTEfm1XV";
+            "file" = "BTA-fabric-1.0.0-beta.3+1.18.2.jar";
+            "hash" = "sha512-jSLcNI6axcdwGnty7iO9htdKITJEJ1V4S93pJIG7swPMkjXDXTXcLNUJoXKpd81EkmM6ZQtRorf+bROReHAYnw==";
+        };
+        _mmGUlypr = {
+            "id" = "mmGUlypr";
+            "file" = "BTA-fabric-1.0.0-beta.3+1.19.2.jar";
+            "hash" = "sha512-N95FOAQN1VCgPRs1kQJ7VvsA1vQXk4XxL/ezSk66bPULmnMHtWdr3ZlATpdcj3WCfNguSqERC3WNvQW2ESlULQ==";
+        };
+        _Hk2tpNIP = {
+            "id" = "Hk2tpNIP";
+            "file" = "BTA-fabric-1.0.0-beta.3+1.19.4.jar";
+            "hash" = "sha512-iVabESnQhgcIoOIrgzZG4dQ8HweCBEiglhkYCZH/819cHd82MHIbxw9mPGYtDvM9HN+gVnBFvZov5MrKoi0Spw==";
+        };
+        _eZbzuQL6 = {
+            "id" = "eZbzuQL6";
+            "file" = "BTA-fabric-1.0.0-beta.3+1.20.1.jar";
+            "hash" = "sha512-P5aytpX+FupMKDfIiUELHegyBJGkc4SqGbdctN82F5XKboSLRUDwjJ+RU1PHYDsghqXKCtajUvbQkVasnXDxbg==";
+        };
+        _WwEwIpLb = {
+            "id" = "WwEwIpLb";
+            "file" = "BTA-fabric-1.0.0-beta.3+1.20.4.jar";
+            "hash" = "sha512-zOaKJ+FL/c5q158ofPHUi3YlSo7y93Wo2DdQtKg1RMDZYGJNjTyt2AtTTA5gKy8wzO6Vt2d+4qT8Ks8c4d+PJw==";
+        };
+        _n2jvZZcX = {
+            "id" = "n2jvZZcX";
+            "file" = "BTA-forge-1.0.0-beta.3+1.18.2.jar";
+            "hash" = "sha512-K92ueET7J/+OhS7enOpVcnW5B+JoLgCERouSK6xLoJZkXnhDRi359XzmPGozbLL8alk0PdrokXf5IYWHlB/omw==";
+        };
+        _ALakkOZS = {
+            "id" = "ALakkOZS";
+            "file" = "BTA-forge-1.0.0-beta.3+1.19.2.jar";
+            "hash" = "sha512-W6CqOpD3dioEJ9GTr7bO7AFLfaKsAaW2z5TepNLl6ck+rJ0gpijq7iwPSKLKQE5snx3AQt8rBdjvjfAS0G1Smw==";
+        };
+        _W5CPdfIl = {
+            "id" = "W5CPdfIl";
+            "file" = "BTA-forge-1.0.0-beta.3+1.19.4.jar";
+            "hash" = "sha512-k5Fb4ko2eivKRefkKnnra2fhwaEwgG1NOtErLnquLht6cA96/7rToFWM9Gvc4aq1Ws+JZRj1wLEY9rFivju9Tg==";
+        };
+        _5qXzvF1j = {
+            "id" = "5qXzvF1j";
+            "file" = "BTA-forge-1.0.0-beta.3+1.20.1.jar";
+            "hash" = "sha512-LREGlqA7Q27HZ1z6A28eeEA5KU3SpVu6KZCy8LHOJ4Tp1g9x9o/2ucGF6Bt7qnvBv89toBtuFX5V+X+81GNCcw==";
+        };
+        _LIPaYfXb = {
+            "id" = "LIPaYfXb";
+            "file" = "BTA-forge-1.0.0-beta.3+1.20.4.jar";
+            "hash" = "sha512-k2fBL5MdmDTm9+LYvcVl6fHRgldRszI0YImOxQZIkqurQC+DCQlrQtdn5KJQZ3qQAzzh9x9vURq4TGdvy7pgOQ==";
+        };
     in {
         "va619q1G" = _va619q1G;
         "o1jvxEG6" = _o1jvxEG6;
@@ -650,20 +700,30 @@ let
         "Q1qK4nnR" = _Q1qK4nnR;
         "VVwk1hD0" = _VVwk1hD0;
         "uFYnydGx" = _uFYnydGx;
+        "kTEfm1XV" = _kTEfm1XV;
+        "mmGUlypr" = _mmGUlypr;
+        "Hk2tpNIP" = _Hk2tpNIP;
+        "eZbzuQL6" = _eZbzuQL6;
+        "WwEwIpLb" = _WwEwIpLb;
+        "n2jvZZcX" = _n2jvZZcX;
+        "ALakkOZS" = _ALakkOZS;
+        "W5CPdfIl" = _W5CPdfIl;
+        "5qXzvF1j" = _5qXzvF1j;
+        "LIPaYfXb" = _LIPaYfXb;
         "fabric-1.16.5" = _eft1BsVg;
         "fabric-1.17.1" = _UeI7wOaY;
-        "fabric-1.18.2" = _3reoKtf1;
-        "fabric-1.19.2" = _bTg0tQZE;
-        "fabric-1.19.4" = _DcHBsFel;
-        "fabric-1.20.1" = _HqWPwQXP;
-        "fabric-1.20.4" = _nPPZz0Yr;
+        "fabric-1.18.2" = _kTEfm1XV;
+        "fabric-1.19.2" = _mmGUlypr;
+        "fabric-1.19.4" = _Hk2tpNIP;
+        "fabric-1.20.1" = _eZbzuQL6;
+        "fabric-1.20.4" = _WwEwIpLb;
         "forge-1.16.5" = _n3BG8ry6;
         "forge-1.17.1" = _LGcuU3LC;
-        "forge-1.18.2" = _JLJ8zJ53;
-        "forge-1.19.2" = _nxCQOYhW;
-        "forge-1.19.4" = _Q1qK4nnR;
-        "forge-1.20.1" = _VVwk1hD0;
-        "forge-1.20.4" = _uFYnydGx;
+        "forge-1.18.2" = _n2jvZZcX;
+        "forge-1.19.2" = _ALakkOZS;
+        "forge-1.19.4" = _W5CPdfIl;
+        "forge-1.20.1" = _5qXzvF1j;
+        "forge-1.20.4" = _LIPaYfXb;
         "pkg-1.0.0-alpha.1" = _SifK6AY4;
         "pkg-1.0.0-alpha.2" = _tA58E4lS;
         "pkg-1.0.0-alpha.3" = _rr9Mxg0i;
@@ -674,7 +734,8 @@ let
         "pkg-1.0.0-alpha.9" = _QBaLLzvZ;
         "pkg-1.0.0-beta.1" = _6rFEDMKg;
         "pkg-1.0.0-beta.2" = _uFYnydGx;
-        "default" = _uFYnydGx;
+        "pkg-1.0.0-beta.3" = _LIPaYfXb;
+        "default" = _LIPaYfXb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bta";

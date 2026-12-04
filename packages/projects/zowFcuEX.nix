@@ -21,25 +21,32 @@ let
             "file" = "Hold My Tasty Items 1.21.9-26.2.zip";
             "hash" = "sha512-d8PmXiz1oLilBrM798N45y02UFjiqizfnc5rpTR8Q5+AdozWTVT1kB0QTjW+VKkX9fXEqwsXT2nHmYjjzPPV5A==";
         };
+        _I1z1Exjt = {
+            "id" = "I1z1Exjt";
+            "file" = "Hold My Tasty Items 1.21.9-26.3.zip";
+            "hash" = "sha512-aVyuP/p9dDkJBUpEChbsHrWUO6hRZ4oKYm4tC12WGsBGU1Bub7uq/m6vLMM6rt7Aciqhud38UVVwSZ+jpL8uEA==";
+        };
     in {
         "8If47jXi" = _8If47jXi;
         "jS6aKM4x" = _jS6aKM4x;
         "9gnNoUJA" = _9gnNoUJA;
         "iYt7G449" = _iYt7G449;
+        "I1z1Exjt" = _I1z1Exjt;
         "minecraft-1.21.4" = _8If47jXi;
         "minecraft-1.21.5" = _8If47jXi;
         "minecraft-1.21.6" = _8If47jXi;
         "minecraft-1.21.7" = _8If47jXi;
         "minecraft-1.21.8" = _8If47jXi;
-        "minecraft-1.21.9" = _iYt7G449;
-        "minecraft-1.21.10" = _iYt7G449;
-        "minecraft-1.21.11" = _iYt7G449;
-        "minecraft-26.1" = _iYt7G449;
-        "minecraft-26.1.1" = _iYt7G449;
-        "minecraft-26.1.2" = _iYt7G449;
-        "minecraft-26.2" = _iYt7G449;
-        "pkg-1.0" = _iYt7G449;
-        "default" = _iYt7G449;
+        "minecraft-1.21.9" = _I1z1Exjt;
+        "minecraft-1.21.10" = _I1z1Exjt;
+        "minecraft-1.21.11" = _I1z1Exjt;
+        "minecraft-26.1" = _I1z1Exjt;
+        "minecraft-26.1.1" = _I1z1Exjt;
+        "minecraft-26.1.2" = _I1z1Exjt;
+        "minecraft-26.2" = _I1z1Exjt;
+        "minecraft-26.3" = _I1z1Exjt;
+        "pkg-1.0" = _I1z1Exjt;
+        "default" = _I1z1Exjt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hold-my-tasty-items";

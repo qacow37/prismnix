@@ -91,6 +91,11 @@ let
             "file" = "createbionics-2.5.2.jar";
             "hash" = "sha512-wpZdmgCiOEcFs511B67okXvM/PINJTFanKbD2CgsUQFEDKdq+f2aeaflxlbNZl4pzhZ9C2MKosiTliMTJdDItg==";
         };
+        _wYmKaaKa = {
+            "id" = "wYmKaaKa";
+            "file" = "createbionics-2.5.3.jar";
+            "hash" = "sha512-qLeHRM/EfzJr4UT3pSPwrtYnxDqv6n8RDl5i8fSMgfioi3WefJJ7pSv1YWQa/kQ3Vbuvy17ad3msd2AUc8nwwQ==";
+        };
     in {
         "UvPwciIi" = _UvPwciIi;
         "u1ZtKMyp" = _u1ZtKMyp;
@@ -110,7 +115,8 @@ let
         "fG2UIEqS" = _fG2UIEqS;
         "mOBzxRXc" = _mOBzxRXc;
         "ON4xQo2O" = _ON4xQo2O;
-        "neoforge-1.21.1" = _ON4xQo2O;
+        "wYmKaaKa" = _wYmKaaKa;
+        "neoforge-1.21.1" = _wYmKaaKa;
         "pkg-1.0.0" = _UvPwciIi;
         "pkg-1.0.5" = _u1ZtKMyp;
         "pkg-1.0.5b" = _CQ4S177k;
@@ -129,7 +135,8 @@ let
         "pkg-2.5.0" = _fG2UIEqS;
         "pkg-2.5.1" = _mOBzxRXc;
         "pkg-2.5.2" = _ON4xQo2O;
-        "default" = _ON4xQo2O;
+        "pkg-2.5.3" = _wYmKaaKa;
+        "default" = _wYmKaaKa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-bionics";

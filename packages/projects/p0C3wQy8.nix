@@ -41,6 +41,11 @@ let
             "file" = "superb_block_bundle_-1.6.0.jar";
             "hash" = "sha512-kxXm2yKRrGOtk5btf4eB7s65k7QUX2dNZTkLQbNwFc7u54WgU8HCAPR4tROJiTPawWPR3DR50RtilmXGQUHWVQ==";
         };
+        _My2ZbKHr = {
+            "id" = "My2ZbKHr";
+            "file" = "superb_block_bundle_-1.7-neoforge-1.21.1.jar";
+            "hash" = "sha512-8eYVbGRcIJqIbMK6ngOAcKjRN7/uQV/KJEpDVhTC3pm6fe4OEuj5qSRtOUkV6GgvoX9ZOVdl+HjNjeNfHmh1fA==";
+        };
     in {
         "wrQDV2Jd" = _wrQDV2Jd;
         "HU5VcSs2" = _HU5VcSs2;
@@ -50,7 +55,8 @@ let
         "2jaxd6ox" = _2jaxd6ox;
         "u1h0JsVA" = _u1h0JsVA;
         "M6yVKB7R" = _M6yVKB7R;
-        "neoforge-1.21.1" = _M6yVKB7R;
+        "My2ZbKHr" = _My2ZbKHr;
+        "neoforge-1.21.1" = _My2ZbKHr;
         "pkg-1.0.0" = _wrQDV2Jd;
         "pkg-1.0.1" = _HU5VcSs2;
         "pkg-1.5.0" = _4n0elZHJ;
@@ -59,7 +65,8 @@ let
         "pkg-1.5.6" = _2jaxd6ox;
         "pkg-1.5.7" = _u1h0JsVA;
         "pkg-1.6" = _M6yVKB7R;
-        "default" = _M6yVKB7R;
+        "pkg-1.7" = _My2ZbKHr;
+        "default" = _My2ZbKHr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "superb-warfare-block-expansion";

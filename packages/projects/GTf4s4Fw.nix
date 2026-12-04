@@ -111,6 +111,11 @@ let
             "file" = "Even Better Enchanted Books v2.4 1.21.9-21.6.2.zip";
             "hash" = "sha512-IyjKcTE/VwskPOZCyFM+YsT7M3L7hxeVvYRnGuyHxh4KaAsacWKigbNSAb1WQo/i7OCGFNKb8+mjpYGYeNBzrw==";
         };
+        _X4cZJE3R = {
+            "id" = "X4cZJE3R";
+            "file" = "Even Better Enchanted Books v2.4 1.21.9-26.3.zip";
+            "hash" = "sha512-4ofYzq7KV0eXF07/rmZUmqZFZcACTSEfzACMN2JlVtRzoGyHHOMFedBbMwY2l7Q+/Ud43yDfmLBWxpawisfVOQ==";
+        };
     in {
         "75KkRKwQ" = _75KkRKwQ;
         "wR5sJUbs" = _wR5sJUbs;
@@ -134,6 +139,7 @@ let
         "4ZYYN6zd" = _4ZYYN6zd;
         "ZfONPCn1" = _ZfONPCn1;
         "H9PCvDEI" = _H9PCvDEI;
+        "X4cZJE3R" = _X4cZJE3R;
         "minecraft-1.17" = _MswpPx2m;
         "minecraft-1.17.1" = _MswpPx2m;
         "minecraft-1.18" = _MswpPx2m;
@@ -201,18 +207,19 @@ let
         "minecraft-1.21.6" = _JmQQ57VH;
         "minecraft-1.21.7" = _JmQQ57VH;
         "minecraft-1.21.8" = _JmQQ57VH;
-        "minecraft-1.21.9" = _H9PCvDEI;
-        "minecraft-1.21.10" = _H9PCvDEI;
+        "minecraft-1.21.9" = _X4cZJE3R;
+        "minecraft-1.21.10" = _X4cZJE3R;
         "minecraft-25w41a" = _owoD7Z3r;
         "minecraft-25w42a" = _owoD7Z3r;
         "minecraft-25w43a" = _owoD7Z3r;
         "minecraft-25w44a" = _owoD7Z3r;
         "minecraft-25w45a" = _owoD7Z3r;
-        "minecraft-1.21.11" = _H9PCvDEI;
-        "minecraft-26.1" = _H9PCvDEI;
-        "minecraft-26.1.1" = _H9PCvDEI;
-        "minecraft-26.1.2" = _H9PCvDEI;
-        "minecraft-26.2" = _H9PCvDEI;
+        "minecraft-1.21.11" = _X4cZJE3R;
+        "minecraft-26.1" = _X4cZJE3R;
+        "minecraft-26.1.1" = _X4cZJE3R;
+        "minecraft-26.1.2" = _X4cZJE3R;
+        "minecraft-26.2" = _X4cZJE3R;
+        "minecraft-26.3" = _X4cZJE3R;
         "pkg-1.2" = _bO3bzuuZ;
         "pkg-2.0" = _MswpPx2m;
         "pkg-2.1" = _LwgLTwJF;
@@ -220,8 +227,8 @@ let
         "pkg-2.2.1" = _WfeRhtiG;
         "pkg-2.2.2" = _7ARHFRZx;
         "pkg-2.3" = _JmQQ57VH;
-        "pkg-2.4" = _H9PCvDEI;
-        "default" = _H9PCvDEI;
+        "pkg-2.4" = _X4cZJE3R;
+        "default" = _X4cZJE3R;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "even-better-enchanted-books";

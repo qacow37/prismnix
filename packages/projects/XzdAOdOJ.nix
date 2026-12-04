@@ -31,6 +31,16 @@ let
             "file" = "stamina-1.0.4.jar";
             "hash" = "sha512-GLAaf8XL+E9yHDBKClM3nclrEbkvg39FXCKyhAHvNViwrX7K4reHfSrDStUUojKtjOOXMnaO9PdRz24sOwuR9Q==";
         };
+        _wTjzeiuB = {
+            "id" = "wTjzeiuB";
+            "file" = "stamina-fabric-1.1.0+26.3.jar";
+            "hash" = "sha512-aiZYIS842yOiFXMd9wN18fDqZnQD+IDZIgse5JHojj4T4XrEQi79EkZ13rdu2crQMmUArjxzjnlImBkQmyU5ow==";
+        };
+        _6baSMdf5 = {
+            "id" = "6baSMdf5";
+            "file" = "stamina-neoforge-1.1.0+26.3.jar";
+            "hash" = "sha512-P9+ml1eAxlzgg8Q0u6YpRtpmOn8IuwupKnQDB4jMhHUTnLG6s6yy7kQfcAObCmqErnQu+7H313sqLY1HQCQ5SA==";
+        };
     in {
         "ob2kSiVv" = _ob2kSiVv;
         "McQphWzh" = _McQphWzh;
@@ -38,15 +48,21 @@ let
         "u4mYNwu8" = _u4mYNwu8;
         "AWcVTU91" = _AWcVTU91;
         "Z25CdhJO" = _Z25CdhJO;
+        "wTjzeiuB" = _wTjzeiuB;
+        "6baSMdf5" = _6baSMdf5;
         "fabric-1.20.1" = _ob2kSiVv;
         "fabric-1.21.1" = _Z25CdhJO;
+        "fabric-26.3" = _wTjzeiuB;
+        "neoforge-26.3" = _6baSMdf5;
         "pkg-1.0.0" = _ob2kSiVv;
         "pkg-1.0.0+1.21.1" = _McQphWzh;
         "pkg-1.0.1+1.21.1" = _Wkd64cUQ;
         "pkg-1.0.2+1.21.1" = _u4mYNwu8;
         "pkg-1.0.3+1.21.1" = _AWcVTU91;
         "pkg-1.0.4+1.21.1" = _Z25CdhJO;
-        "default" = _Z25CdhJO;
+        "pkg-1.1.0+26.3-fabric" = _wTjzeiuB;
+        "pkg-1.1.0+26.3-neoforge" = _6baSMdf5;
+        "default" = _6baSMdf5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "staminaz";

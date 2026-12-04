@@ -211,6 +211,86 @@ let
             "file" = "cropgrowthhud-neoforge-26.3-1.1.1.jar";
             "hash" = "sha512-iQ25K8gsToX/bJJS11Mk7U8IwZytc9ANgoKwOOY6MZh7aaNEyuHxjo3t0LnN6S7/FJY/Lau+pzt0VnTpvde1bQ==";
         };
+        _FM36uxdT = {
+            "id" = "FM36uxdT";
+            "file" = "cropgrowthhud-fabric-1.19.2-1.2.0.jar";
+            "hash" = "sha512-2MBOTDOo2wqA5ckSYbf6mgX396w7dlozH/1o3u8IRK8I9rS9N/7Q6Cwrhi5gaifNvN7yRVh0FDlTJzegWSZaYA==";
+        };
+        _4KBOcW2O = {
+            "id" = "4KBOcW2O";
+            "file" = "cropgrowthhud-fabric-1.20.1-1.2.0.jar";
+            "hash" = "sha512-IVFlymMNAsVIDSm9pcbgZm9ZOGLQpRmFj+wY9Xiq+NiVmZpDtO6jvi65y4tzYnEtkOCVA7LSt8ep1htDqtmXYg==";
+        };
+        _Brdy0YVZ = {
+            "id" = "Brdy0YVZ";
+            "file" = "cropgrowthhud-fabric-1.21.1-1.2.0.jar";
+            "hash" = "sha512-IF10n6PPW+om7aisdUxxFT5XTVosUcAjqda009a7gJugFwcZzmS/vkQLTNxbDyBggT+fRo0ShM4sffeohh7Q6g==";
+        };
+        _uFd4EmGW = {
+            "id" = "uFd4EmGW";
+            "file" = "cropgrowthhud-fabric-1.21.11-1.2.0.jar";
+            "hash" = "sha512-CnahoV1MyLX5FUbztK8a6Cve/0mYzbYgQ9Ca5KpiNy4b3jJBLg6OZk3jkncioB3394qVFIUWy9y/h27LX0uO4A==";
+        };
+        _IYnWx0l9 = {
+            "id" = "IYnWx0l9";
+            "file" = "cropgrowthhud-fabric-26.1.2-1.2.0.jar";
+            "hash" = "sha512-m8hvjhI5+ljRzM6pn3Fb3HQQE3t8MIg14AUyN0LNJA/T/aHxdWqqwAqp00ZxL/NTg59eV5q7ZEqEMVEXM+fykA==";
+        };
+        _lBET84an = {
+            "id" = "lBET84an";
+            "file" = "cropgrowthhud-fabric-26.2-1.2.0.jar";
+            "hash" = "sha512-LVqlXmbqvaCaFGF3jYQvTzSBg25X1qiMV6iXSDVAB6kLo4HDjMQA68sHLHLkkr6ECRdXql3pp8LNJh0y2C1d5g==";
+        };
+        _ZcFlzZxd = {
+            "id" = "ZcFlzZxd";
+            "file" = "cropgrowthhud-fabric-26.3-1.2.0.jar";
+            "hash" = "sha512-hOn4yOrzVudQRQ0Oy+5pXXUFDnaaUtgcS1N11rdFgq0tqyXz/Dgx6cQ/HOdqOSvbKBIvqRcMJymBYea2qplImw==";
+        };
+        _KK8aQaE4 = {
+            "id" = "KK8aQaE4";
+            "file" = "cropgrowthhud-forge-1.19.2-1.2.0.jar";
+            "hash" = "sha512-etiifuoSc8U/lqUQUpnAu50UknYZI3ibRlKz5zr3/ZWpHwlTJw2KUcDvklpGT3UHvkgOtmUX9+gIRuKo42cWXA==";
+        };
+        _GyjXeSyM = {
+            "id" = "GyjXeSyM";
+            "file" = "cropgrowthhud-forge-1.20.1-1.2.0.jar";
+            "hash" = "sha512-twIlaO4cUFRvj70j+q3PsRHvgOvTsf1125APKCisqZhaPNnpTdfUi/S6MGegYJtJU5NH5y0SQTbrxcHEsaMjpA==";
+        };
+        _talPkdBO = {
+            "id" = "talPkdBO";
+            "file" = "cropgrowthhud-forge-1.21.1-1.2.0.jar";
+            "hash" = "sha512-WPanMin6CRfUi0h6tTcJr7TmkuQx33XGeEk/rIfadW4e8Jlr5pE93Hpwm06xv9KDcNEEfpkx4YM/X2VYelxXKg==";
+        };
+        _v4gjNHW9 = {
+            "id" = "v4gjNHW9";
+            "file" = "cropgrowthhud-forge-1.21.11-1.2.0.jar";
+            "hash" = "sha512-y/xlCYhRD5tVGqFOiF4TGLm2crprHg/QvQLh5QR9RBJx8SthTwFcyLRwEvAzOufHDmYl6284QDZt70IEFsTlQw==";
+        };
+        _YsLG0g3U = {
+            "id" = "YsLG0g3U";
+            "file" = "cropgrowthhud-neoforge-1.21.1-1.2.0.jar";
+            "hash" = "sha512-VeVu2GqXSQomYPkt+06vCtXmKhBHPjcrJt+u2pOk7vggfj21fLjAJiDtA5mbr2Nj9BhPAozUDKkXVcoVjNt6eA==";
+        };
+        _EOjVpXnj = {
+            "id" = "EOjVpXnj";
+            "file" = "cropgrowthhud-neoforge-1.21.11-1.2.0.jar";
+            "hash" = "sha512-jZ+qfY87MMusg1Vy0jcGCkmmXf6xhAUkBCDzu4Oo7Jb9Tb8+yCqt8w1Kr2SnIda763eOKVLFF2APVDHCiuLVLw==";
+        };
+        _AFSxak6b = {
+            "id" = "AFSxak6b";
+            "file" = "cropgrowthhud-neoforge-26.1.2-1.2.0.jar";
+            "hash" = "sha512-GxsOE4f0AFSERWwGo+G3OiwsVEz5D8u1UFhyIwAh+DJRsY2q4nwHl/tuDnPd83HQkLMNjP0Abt82y435AdpviQ==";
+        };
+        _XtwbmAvQ = {
+            "id" = "XtwbmAvQ";
+            "file" = "cropgrowthhud-neoforge-26.2-1.2.0.jar";
+            "hash" = "sha512-MGPJ+LuvU704U3Xt1DVj9knwV3IuB7bf3qZv0SH00w/uUtCHvHrdIkTdjXGzYN3x8FiLxaDZtQHNQcDIcdDOyg==";
+        };
+        _6I4WuqKP = {
+            "id" = "6I4WuqKP";
+            "file" = "cropgrowthhud-neoforge-26.3-1.2.0.jar";
+            "hash" = "sha512-lEpgFYsvZrysFKymY0++oHvkTK+g9DxQtE40PYVK7wJY/FiN6X1JcFn76tUrdE3xBDoeq4J2wzu0Z7ZV2G7mBw==";
+        };
     in {
         "U6XVj4Hy" = _U6XVj4Hy;
         "Zqs67PUp" = _Zqs67PUp;
@@ -254,28 +334,45 @@ let
         "ZkfiYPvg" = _ZkfiYPvg;
         "iM2yHFST" = _iM2yHFST;
         "FPSOmhY5" = _FPSOmhY5;
-        "fabric-1.20.1" = _nhv3zPub;
-        "fabric-1.21.1" = _rtWRgi07;
-        "fabric-1.21.11" = _AIs4rkeg;
+        "FM36uxdT" = _FM36uxdT;
+        "4KBOcW2O" = _4KBOcW2O;
+        "Brdy0YVZ" = _Brdy0YVZ;
+        "uFd4EmGW" = _uFd4EmGW;
+        "IYnWx0l9" = _IYnWx0l9;
+        "lBET84an" = _lBET84an;
+        "ZcFlzZxd" = _ZcFlzZxd;
+        "KK8aQaE4" = _KK8aQaE4;
+        "GyjXeSyM" = _GyjXeSyM;
+        "talPkdBO" = _talPkdBO;
+        "v4gjNHW9" = _v4gjNHW9;
+        "YsLG0g3U" = _YsLG0g3U;
+        "EOjVpXnj" = _EOjVpXnj;
+        "AFSxak6b" = _AFSxak6b;
+        "XtwbmAvQ" = _XtwbmAvQ;
+        "6I4WuqKP" = _6I4WuqKP;
+        "fabric-1.20.1" = _4KBOcW2O;
+        "fabric-1.21.1" = _Brdy0YVZ;
+        "fabric-1.21.11" = _uFd4EmGW;
         "fabric-26.1" = _fRKG6kaf;
-        "fabric-26.1.2" = _mYTbFBug;
-        "fabric-1.19.2" = _MkWetJ8f;
-        "fabric-26.2" = _KMKq8inA;
-        "fabric-26.3" = _OwgQhYUn;
-        "forge-1.20.1" = _4zpA11lr;
-        "forge-1.19.2" = _9MZIaDOR;
-        "forge-1.21.1" = _YhXl4tJ9;
-        "forge-1.21.11" = _d3hCsgPw;
-        "neoforge-1.21.1" = _NLygKJmM;
-        "neoforge-1.21.11" = _aY46sKFR;
+        "fabric-26.1.2" = _IYnWx0l9;
+        "fabric-1.19.2" = _FM36uxdT;
+        "fabric-26.2" = _lBET84an;
+        "fabric-26.3" = _ZcFlzZxd;
+        "forge-1.20.1" = _GyjXeSyM;
+        "forge-1.19.2" = _KK8aQaE4;
+        "forge-1.21.1" = _talPkdBO;
+        "forge-1.21.11" = _v4gjNHW9;
+        "neoforge-1.21.1" = _YsLG0g3U;
+        "neoforge-1.21.11" = _EOjVpXnj;
         "neoforge-26.1" = _RPRMV1s1;
-        "neoforge-26.1.2" = _ZkfiYPvg;
-        "neoforge-26.2" = _iM2yHFST;
-        "neoforge-26.3" = _FPSOmhY5;
+        "neoforge-26.1.2" = _AFSxak6b;
+        "neoforge-26.2" = _XtwbmAvQ;
+        "neoforge-26.3" = _6I4WuqKP;
         "pkg-1.0.0" = _hywWT8EL;
         "pkg-1.1.0" = _teVJWjEx;
         "pkg-1.1.1" = _FPSOmhY5;
-        "default" = _FPSOmhY5;
+        "pkg-1.2.0" = _6I4WuqKP;
+        "default" = _6I4WuqKP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cropgrowthhud";

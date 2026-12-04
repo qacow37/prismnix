@@ -281,6 +281,16 @@ let
             "file" = "createfood-fabric-1.21.1-3.1.0.jar";
             "hash" = "sha512-xWP5yWW5WTgClS+DQr17UCQrIhew4E3igc1dh/PtS6ZpvgFGc+s+yxad1LaEYSLhiv3I+bNKUDjNJ3siJUPQ3g==";
         };
+        _aBqOySNZ = {
+            "id" = "aBqOySNZ";
+            "file" = "createfood-fabric-1.21.1-3.2.0.jar";
+            "hash" = "sha512-MWd0u7DlbOMaiIpenJbNLc5LY4999oia9kPQOyFoCB0i5IQ1qeqYVVJMMAQBiz9aHNM9pqz4t7DhuwtEgCCfsA==";
+        };
+        _EiBkEYIv = {
+            "id" = "EiBkEYIv";
+            "file" = "createfood-neoforge-1.21.1-3.2.0.jar";
+            "hash" = "sha512-vZaW7FwA12VnE0tLzOCQUlcSI9aKCoaigKil37SaiLbBBz4+pnEwGxcOKj2yywsuHVDsKKdFyXf2w4rm8Xu7JA==";
+        };
     in {
         "6YSR1wBu" = _6YSR1wBu;
         "O3g1mdRZ" = _O3g1mdRZ;
@@ -338,11 +348,13 @@ let
         "uaxLGKon" = _uaxLGKon;
         "ceXg6dlq" = _ceXg6dlq;
         "WrD02ZmS" = _WrD02ZmS;
+        "aBqOySNZ" = _aBqOySNZ;
+        "EiBkEYIv" = _EiBkEYIv;
         "fabric-1.20.1" = _WvPgVfPl;
-        "fabric-1.21.1" = _WrD02ZmS;
+        "fabric-1.21.1" = _aBqOySNZ;
         "forge-1.20.1" = _xUypaq2u;
         "neoforge-1.20.1" = _wzfyAIgJ;
-        "neoforge-1.21.1" = _ceXg6dlq;
+        "neoforge-1.21.1" = _EiBkEYIv;
         "pkg-1.0.1" = _6YSR1wBu;
         "pkg-1.0.2" = _O3g1mdRZ;
         "pkg-1.0.3" = _15ZztRHQ;
@@ -387,7 +399,8 @@ let
         "pkg-2.7.1" = _CnuisYs3;
         "pkg-3.0.0" = _uaxLGKon;
         "pkg-3.1.0" = _WrD02ZmS;
-        "default" = _WrD02ZmS;
+        "pkg-3.2.0" = _EiBkEYIv;
+        "default" = _EiBkEYIv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-food";

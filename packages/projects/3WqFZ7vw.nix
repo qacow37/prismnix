@@ -56,6 +56,11 @@ let
             "file" = "immortalers_delight-1.21.1-neoforge-1.0.10.jar";
             "hash" = "sha512-a6BRTmCmDn8oRGfYTejiy1fMZJ8b+XfjV75onQqMhAor5PDyG7Hm+shTMzkf7PbONIFmMK/qU72SY9BHtFd+ow==";
         };
+        _ciH1Qguz = {
+            "id" = "ciH1Qguz";
+            "file" = "immortalers_delight-1.20.1-forge-1.2.4.jar";
+            "hash" = "sha512-4uFUJ0elcEZ26XtEhJwg+8Xe82VDBhGU5jNBQLor+kUj6yWuvjPVlKrnrIZwMAd03o0X2ZyZS4cyG8AU+PN3EQ==";
+        };
     in {
         "N6hQhUVV" = _N6hQhUVV;
         "NgFomXHR" = _NgFomXHR;
@@ -68,7 +73,8 @@ let
         "SfiMJRKt" = _SfiMJRKt;
         "CbKC5phN" = _CbKC5phN;
         "ltU8uWgl" = _ltU8uWgl;
-        "forge-1.20.1" = _VsELWAFi;
+        "ciH1Qguz" = _ciH1Qguz;
+        "forge-1.20.1" = _ciH1Qguz;
         "forge-1.20.2" = _Aqqp1Nrv;
         "forge-1.20.3" = _Aqqp1Nrv;
         "forge-1.20.4" = _Aqqp1Nrv;
@@ -84,7 +90,8 @@ let
         "pkg-1.21.1-neoforge-1.0.7" = _SfiMJRKt;
         "pkg-1.21.1-neoforge-1.0.8" = _CbKC5phN;
         "pkg-1.21.1-neoforge-1.0.10" = _ltU8uWgl;
-        "default" = _ltU8uWgl;
+        "pkg-1.20.1-forge-1.2.4" = _ciH1Qguz;
+        "default" = _ciH1Qguz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immortalers-delight";

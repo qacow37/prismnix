@@ -471,6 +471,21 @@ let
             "file" = "rfu-1.21.0+26.1.jar";
             "hash" = "sha512-eKvv2emHbCkWDMhjvoiRGwug+6lTL/n6tBnNjkcOYXIcttnclREQYSqfI1Bj2Ccl1OSoLKp6QaotSAn6aiW/dg==";
         };
+        _1MAbPsSH = {
+            "id" = "1MAbPsSH";
+            "file" = "rfu-1.21.1+26.2.jar";
+            "hash" = "sha512-euzQ5IuaigBeuUtFHJ5nt15M/e/6JOzaCge1uAYh28hcTm9FcsPYHXxrZJ1lP0l9aL4g4gJL2e7qyGO18+uw1g==";
+        };
+        _18vE4XJe = {
+            "id" = "18vE4XJe";
+            "file" = "rfu-1.21.1+26.3.jar";
+            "hash" = "sha512-3uuX0SMdGlMgSKCLFlLzrGY1jf4lTV4nwcieOzltypcO9dq6x2SvptDKfeKOlvJW8GtH/u0k2p3keYDUnvI35g==";
+        };
+        _5eS05azg = {
+            "id" = "5eS05azg";
+            "file" = "rfu-1.21.1+26.1.jar";
+            "hash" = "sha512-lIWUM46U1Em7t+SKwYL24ePKnugFSLfNO5ne9TWxdcN0u3hOUhxB/HNYf6HHOFVQt6Jgmb7NYYNqFJ8eGZY5ng==";
+        };
     in {
         "pU5tdl36" = _pU5tdl36;
         "6tq6uQUx" = _6tq6uQUx;
@@ -566,13 +581,16 @@ let
         "DLvgiEdp" = _DLvgiEdp;
         "rpCb3i0G" = _rpCb3i0G;
         "4A6AurbG" = _4A6AurbG;
+        "1MAbPsSH" = _1MAbPsSH;
+        "18vE4XJe" = _18vE4XJe;
+        "5eS05azg" = _5eS05azg;
         "fabric-1.21.10" = _W3ekuZAe;
         "fabric-1.21.11" = _sz8cWSsA;
-        "fabric-26.1" = _4A6AurbG;
-        "fabric-26.1.1" = _4A6AurbG;
-        "fabric-26.1.2" = _4A6AurbG;
-        "fabric-26.2" = _rpCb3i0G;
-        "fabric-26.3" = _DLvgiEdp;
+        "fabric-26.1" = _5eS05azg;
+        "fabric-26.1.1" = _5eS05azg;
+        "fabric-26.1.2" = _5eS05azg;
+        "fabric-26.2" = _1MAbPsSH;
+        "fabric-26.3" = _18vE4XJe;
         "pkg-1.0.0+1.21.10" = _pU5tdl36;
         "pkg-1.0.0+1.21.11" = _6tq6uQUx;
         "pkg-1.1.0+1.21.10" = _i9gzjSss;
@@ -667,7 +685,10 @@ let
         "pkg-1.21.0+26.3" = _DLvgiEdp;
         "pkg-1.21.0+26.2" = _rpCb3i0G;
         "pkg-1.21.0+26.1" = _4A6AurbG;
-        "default" = _4A6AurbG;
+        "pkg-1.21.1+26.2" = _1MAbPsSH;
+        "pkg-1.21.1+26.3" = _18vE4XJe;
+        "pkg-1.21.1+26.1" = _5eS05azg;
+        "default" = _5eS05azg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rfu";

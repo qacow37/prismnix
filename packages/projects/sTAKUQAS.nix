@@ -56,6 +56,26 @@ let
             "file" = "keepsneak-2.0.0.jar";
             "hash" = "sha512-utONOjVMmxAKh54BTneDd/pCh9qYhj9TNKGTnKgrvmr9vy2QHT0PtHHFRf2SnXk30I/Qd2r3F+FU+FMLxcmGxw==";
         };
+        _jnrrqPfW = {
+            "id" = "jnrrqPfW";
+            "file" = "keepsneak-2.0.1.jar";
+            "hash" = "sha512-1XUbN3YMOhwRX3ai8N5yWcXWsVYMJHGkh2+6XjHdTVv/DeV2/RSUAI/FRelU7U0MZoa69ZFCTSvsFuuUwBGFlg==";
+        };
+        _W8JMYP9p = {
+            "id" = "W8JMYP9p";
+            "file" = "keepsneak-2.0.1.jar";
+            "hash" = "sha512-lFFmhIp3CnO9sUs25TkDCRDuxB11g8qYvZU+ko0O6DAtuE8USmzhnbhTlWGg82L31ByZr7sXvhsCIhOPsbRDRg==";
+        };
+        _MtTYQqXI = {
+            "id" = "MtTYQqXI";
+            "file" = "keepsneak-2.0.1.jar";
+            "hash" = "sha512-j/7LkpHNaMZ44RRtosc94oe798GIV7Ht5ldV2jIVb3dXg7me8OHca6LhYAHoxXlpKrd8C9XIJKcf0fPxCwwVGA==";
+        };
+        _qGG8pH1A = {
+            "id" = "qGG8pH1A";
+            "file" = "keepsneak-2.0.1.jar";
+            "hash" = "sha512-d3tl5Lvhq6V3TVfwSAzsrcxCAf1NB0vTIU3S3/Hpk1vbiUqfRRZ/xGZN5cuYwyHLgU9nqONEejkDCZlmAW0OnQ==";
+        };
     in {
         "MWqZmovx" = _MWqZmovx;
         "otC8Ww6k" = _otC8Ww6k;
@@ -68,16 +88,21 @@ let
         "3d2Fvo9Y" = _3d2Fvo9Y;
         "1kheAO34" = _1kheAO34;
         "QhnvQEAR" = _QhnvQEAR;
-        "fabric-1.21.11" = _FylU4ldt;
-        "fabric-26.1" = _3d2Fvo9Y;
-        "fabric-26.1.1" = _3d2Fvo9Y;
-        "fabric-26.1.2" = _3d2Fvo9Y;
-        "fabric-26.2" = _1kheAO34;
-        "fabric-26.3" = _QhnvQEAR;
+        "jnrrqPfW" = _jnrrqPfW;
+        "W8JMYP9p" = _W8JMYP9p;
+        "MtTYQqXI" = _MtTYQqXI;
+        "qGG8pH1A" = _qGG8pH1A;
+        "fabric-1.21.11" = _jnrrqPfW;
+        "fabric-26.1" = _W8JMYP9p;
+        "fabric-26.1.1" = _W8JMYP9p;
+        "fabric-26.1.2" = _W8JMYP9p;
+        "fabric-26.2" = _MtTYQqXI;
+        "fabric-26.3" = _qGG8pH1A;
         "pkg-1.0.0" = _d8RPBDg3;
         "pkg-1.1.0" = _KGBQRvNS;
         "pkg-2.0.0" = _QhnvQEAR;
-        "default" = _QhnvQEAR;
+        "pkg-2.0.1" = _qGG8pH1A;
+        "default" = _qGG8pH1A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keepsneak";

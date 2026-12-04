@@ -121,6 +121,11 @@ let
             "file" = "stamina-2.1.0.1.jar";
             "hash" = "sha512-V70vubhicmB9rawtpvXqBVMZ3FeMaV0yB9Z4kIe6uako/b5+qtVpcWQWSymKIfq3XK9nfZisArRFEB7klg5ZVg==";
         };
+        _DHYh0wGN = {
+            "id" = "DHYh0wGN";
+            "file" = "stamina-3.0.1.1-beta.jar";
+            "hash" = "sha512-8MBmYMY2XldHpk03sJVCp+JSsfUtf12mzUXtw6tfTb6ekirIxfIH/XmIYoh7HrzztvnfQgnurxUdLSgTSWmsxg==";
+        };
     in {
         "UoHUXj6G" = _UoHUXj6G;
         "cB5TOmOP" = _cB5TOmOP;
@@ -146,6 +151,7 @@ let
         "92KuIKB8" = _92KuIKB8;
         "gNyUVQvc" = _gNyUVQvc;
         "S8r3oTnz" = _S8r3oTnz;
+        "DHYh0wGN" = _DHYh0wGN;
         "forge-1.20.1" = _v2mP2L5i;
         "forge-1.20.2" = _ZqOL9ooU;
         "forge-1.20.3" = _ZqOL9ooU;
@@ -154,7 +160,7 @@ let
         "forge-1.20.6" = _ZqOL9ooU;
         "neoforge-1.20.1" = _UoHUXj6G;
         "neoforge-1.21.1" = _S8r3oTnz;
-        "neoforge-26.1.2" = _gNyUVQvc;
+        "neoforge-26.1.2" = _DHYh0wGN;
         "pkg-1.1.2" = _UoHUXj6G;
         "pkg-1.2.0" = _cB5TOmOP;
         "pkg-1.2.1" = _iGhsCB3z;
@@ -178,7 +184,8 @@ let
         "pkg-2.1.0.0" = _92KuIKB8;
         "pkg-3.0.1.0-beta" = _gNyUVQvc;
         "pkg-2.1.0.1" = _S8r3oTnz;
-        "default" = _S8r3oTnz;
+        "pkg-3.0.1.1-beta" = _DHYh0wGN;
+        "default" = _DHYh0wGN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "insane-stamina";

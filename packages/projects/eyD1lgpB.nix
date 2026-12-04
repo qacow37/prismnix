@@ -81,6 +81,21 @@ let
             "file" = "HyLobby-1.0.5-26.3+_fabric.jar";
             "hash" = "sha512-QfV7l8dqKKQ+Z/TvyycDNHUJh2mK7gCm2+Nb9YBDdpotZPR5QL93OvwNPs73JieCENL4qT/6zA+gTqdB1f3ihQ==";
         };
+        _4NOhaJES = {
+            "id" = "4NOhaJES";
+            "file" = "HyLobby-1.0.6-1.8.9_ornithe.jar";
+            "hash" = "sha512-93J/+IcUcuwCzdJPRMfZLowlHGOUUttAw5e2udLv14r3fsFxiJ3AhRVhlyxpm8uib2vxlD9sCOHu2Nx0WYUdxQ==";
+        };
+        _bwcKkT9o = {
+            "id" = "bwcKkT9o";
+            "file" = "HyLobby-1.0.6-26.2+_fabric.jar";
+            "hash" = "sha512-4ARE4EopfeaYPj6P41uxWGPeF2WDvEUfmXOepE5rtE526Sh2UlWvRM6vd4o6t09cMNwlZNt/uYIfSPYy/u3m1g==";
+        };
+        _YuuaiIIc = {
+            "id" = "YuuaiIIc";
+            "file" = "HyLobby-1.0.6-26.3+_fabric.jar";
+            "hash" = "sha512-5kBi3gYWA+2CeNi3DFp6ju6czjMPKLdX4ZlfkZBoOQMAoJTC/kVifzL2OzDs8W+6KNIdttC9/S8uN470vvrI4Q==";
+        };
     in {
         "4gWDYR3T" = _4gWDYR3T;
         "7qAfMKaf" = _7qAfMKaf;
@@ -98,13 +113,16 @@ let
         "U3qZk7EJ" = _U3qZk7EJ;
         "a2J8hNIZ" = _a2J8hNIZ;
         "svfnNalZ" = _svfnNalZ;
-        "fabric-26.2" = _a2J8hNIZ;
+        "4NOhaJES" = _4NOhaJES;
+        "bwcKkT9o" = _bwcKkT9o;
+        "YuuaiIIc" = _YuuaiIIc;
+        "fabric-26.2" = _bwcKkT9o;
         "fabric-26.1.2" = _ZpyZjhRx;
         "fabric-26.1.1" = _ZpyZjhRx;
         "fabric-26.1" = _ZpyZjhRx;
-        "fabric-26.3" = _svfnNalZ;
+        "fabric-26.3" = _YuuaiIIc;
         "forge-1.8.9" = _7qAfMKaf;
-        "ornithe-1.8.9" = _U3qZk7EJ;
+        "ornithe-1.8.9" = _4NOhaJES;
         "pkg-0.0.0-26.2+_fabric" = _4gWDYR3T;
         "pkg-1.0.0-1.8.9_forge" = _7qAfMKaf;
         "pkg-1.0.0-1.8.9_ornithe" = _aIx3Ou0e;
@@ -121,7 +139,10 @@ let
         "pkg-1.0.5-1.8.9" = _U3qZk7EJ;
         "pkg-1.0.5-26.2+" = _a2J8hNIZ;
         "pkg-1.0.5-26.3+" = _svfnNalZ;
-        "default" = _svfnNalZ;
+        "pkg-1.0.6-1.8.9" = _4NOhaJES;
+        "pkg-1.0.6-26.2+" = _bwcKkT9o;
+        "pkg-1.0.6-26.3+" = _YuuaiIIc;
+        "default" = _YuuaiIIc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hylobby";

@@ -106,6 +106,11 @@ let
             "file" = "fnaf_universe_fanverse-fabric-1.21.1 WINTER.jar";
             "hash" = "sha512-TqWhUetSc9bnRJ/vSuk2v3DeeZgkqO5mIURsuZ2q2ysWaW9GK8/2SEkADaYWDvTpQapJWTrxjNDru/vyGG0AVw==";
         };
+        _ixM0A38j = {
+            "id" = "ixM0A38j";
+            "file" = "fnaf_universe_fanverse-1.21.1-neoforge WINTER.jar";
+            "hash" = "sha512-0kV47YHkf9NbvaclwjiYawFwIYWmfjVlCD2eILFSWg0/C6I6dvOohpKkqayuxoAJfuGWnUQn02LEQVBTQu16tQ==";
+        };
     in {
         "XjOqPWma" = _XjOqPWma;
         "eUBCi8LE" = _eUBCi8LE;
@@ -128,15 +133,16 @@ let
         "ZIvNqPZG" = _ZIvNqPZG;
         "puKAgK9Q" = _puKAgK9Q;
         "eIa9I60e" = _eIa9I60e;
+        "ixM0A38j" = _ixM0A38j;
         "forge-1.18.2" = _KEegV50a;
         "forge-1.19.2" = _6ChV7Zuu;
         "forge-1.19.4" = _Eda4p66l;
         "forge-1.20.1" = _ZIvNqPZG;
         "forge-1.16.5" = _MyZVZovn;
-        "neoforge-1.21.1" = _puKAgK9Q;
+        "neoforge-1.21.1" = _ixM0A38j;
         "fabric-1.21.1" = _eIa9I60e;
-        "pkg-1.0.0" = _eIa9I60e;
-        "default" = _eIa9I60e;
+        "pkg-1.0.0" = _ixM0A38j;
+        "default" = _ixM0A38j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fnafs-universe-fanverse";

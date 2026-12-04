@@ -116,6 +116,11 @@ let
             "file" = "nohunger-2.1.1.0.jar";
             "hash" = "sha512-Wf6Gfz1stB18FxvJ5RwmU12p3gyi2FVhIP9baFWcWkGtSDAuDqxe8ICy8AlaWWICfyRpLxdz/ys+ZSJXwHtwWw==";
         };
+        _PgTfFTWQ = {
+            "id" = "PgTfFTWQ";
+            "file" = "nohunger-3.0.1.0-beta.jar";
+            "hash" = "sha512-vCshFr+SUtIv0oTjSQiGGrdTXcHMfQ02ylNDLLx4LSSlWOXBt7D+7MfomreJFAfMwfrK7f+200YLv5GN6Xf9WQ==";
+        };
     in {
         "klYjiIOI" = _klYjiIOI;
         "JvNOVLLQ" = _JvNOVLLQ;
@@ -140,6 +145,7 @@ let
         "CkSEuYpY" = _CkSEuYpY;
         "zVGMJ0Yk" = _zVGMJ0Yk;
         "Cj9rLOS3" = _Cj9rLOS3;
+        "PgTfFTWQ" = _PgTfFTWQ;
         "forge-1.20.1" = _s48a6BHo;
         "forge-1.20.2" = _Klr8p62h;
         "forge-1.20.3" = _Klr8p62h;
@@ -147,7 +153,7 @@ let
         "forge-1.20.5" = _Klr8p62h;
         "forge-1.20.6" = _Klr8p62h;
         "neoforge-1.21.1" = _Cj9rLOS3;
-        "neoforge-26.1.2" = _zVGMJ0Yk;
+        "neoforge-26.1.2" = _PgTfFTWQ;
         "pkg-1.1.0" = _klYjiIOI;
         "pkg-1.1.1" = _JvNOVLLQ;
         "pkg-1.1.2" = _Klr8p62h;
@@ -171,7 +177,8 @@ let
         "pkg-2.1.0.1" = _CkSEuYpY;
         "pkg-3.0.0.1-beta" = _zVGMJ0Yk;
         "pkg-2.1.1.0" = _Cj9rLOS3;
-        "default" = _Cj9rLOS3;
+        "pkg-3.0.1.0-beta" = _PgTfFTWQ;
+        "default" = _PgTfFTWQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-hunger";

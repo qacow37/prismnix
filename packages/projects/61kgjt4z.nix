@@ -66,6 +66,11 @@ let
             "file" = "HammerMicroblocks-1.21-21.0.2.jar";
             "hash" = "sha512-INkUq5Vk1eoqt2rVfDyl/TyM3QgVFG0pVK1eIaiXitFmSaXb1n0yWfbvOnj5wprV0rtjxRJcRMlMQficZLkAoA==";
         };
+        _hh84DNcf = {
+            "id" = "hh84DNcf";
+            "file" = "HammerMicroblocks-1.21.1-21.1.3.jar";
+            "hash" = "sha512-yICniDs320A0cb3qRA8ylONnuoPpJyh4bYuft9aMtlBMjpVSyjmyxnM+XZefeZg4y3za8QtW2JHq6SOwti1FkA==";
+        };
     in {
         "ZG7DGirB" = _ZG7DGirB;
         "HKyNLJvg" = _HKyNLJvg;
@@ -80,10 +85,11 @@ let
         "jrl6ElZz" = _jrl6ElZz;
         "DI42kw0b" = _DI42kw0b;
         "jx53LalF" = _jx53LalF;
+        "hh84DNcf" = _hh84DNcf;
         "forge-1.20.1" = _DI42kw0b;
         "neoforge-1.20.1" = _DI42kw0b;
         "neoforge-1.21" = _jx53LalF;
-        "neoforge-1.21.1" = _jx53LalF;
+        "neoforge-1.21.1" = _hh84DNcf;
         "pkg-20.1.1" = _ZG7DGirB;
         "pkg-20.1.2" = _HKyNLJvg;
         "pkg-20.1.4" = _mqjG7ajK;
@@ -97,7 +103,8 @@ let
         "pkg-21.0.0" = _jrl6ElZz;
         "pkg-20.1.13" = _DI42kw0b;
         "pkg-21.0.2" = _jx53LalF;
-        "default" = _jx53LalF;
+        "pkg-21.1.3" = _hh84DNcf;
+        "default" = _hh84DNcf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hammer-microblocks";

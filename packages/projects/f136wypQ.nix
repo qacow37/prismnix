@@ -31,6 +31,11 @@ let
             "file" = "ShadowCrates-2.3.jar";
             "hash" = "sha512-zf4Pm3oYXT69riJuddnXrVSCVPzM5ghqaPRSsGnhTLIC6CNRoJb95l2loSa1SqARROhI07JpwQS+Skq5XMAnLA==";
         };
+        _aroIABXM = {
+            "id" = "aroIABXM";
+            "file" = "ShadowCrates-2.4.jar";
+            "hash" = "sha512-ANr96Wy8o3LNzZLAX4pNB2l+i1RGWE+8rz+1C8Ew02nmS7qIdJdmwlNnTV2Lps1eCP3ER2HfbbGsZL/8dNuZWQ==";
+        };
     in {
         "puuKOmo5" = _puuKOmo5;
         "N7ujqFnc" = _N7ujqFnc;
@@ -38,16 +43,26 @@ let
         "ukm4eY2c" = _ukm4eY2c;
         "cFi3PDBL" = _cFi3PDBL;
         "kma0bh77" = _kma0bh77;
-        "fabric-1.21" = _kma0bh77;
-        "fabric-1.21.1" = _kma0bh77;
-        "fabric-1.21.2" = _kma0bh77;
-        "fabric-1.21.3" = _kma0bh77;
+        "aroIABXM" = _aroIABXM;
+        "fabric-1.21" = _aroIABXM;
+        "fabric-1.21.1" = _aroIABXM;
+        "fabric-1.21.2" = _aroIABXM;
+        "fabric-1.21.3" = _aroIABXM;
+        "fabric-1.21.11" = _aroIABXM;
+        "fabric-1.21.10" = _aroIABXM;
+        "fabric-1.21.9" = _aroIABXM;
+        "fabric-1.21.8" = _aroIABXM;
+        "fabric-1.21.7" = _aroIABXM;
+        "fabric-1.21.6" = _aroIABXM;
+        "fabric-1.21.5" = _aroIABXM;
+        "fabric-1.21.4" = _aroIABXM;
         "pkg-1.0" = _N7ujqFnc;
         "pkg-2.0" = _6i5oSygI;
         "pkg-2.1" = _ukm4eY2c;
         "pkg-2.2" = _cFi3PDBL;
         "pkg-2.3" = _kma0bh77;
-        "default" = _kma0bh77;
+        "pkg-2.4" = _aroIABXM;
+        "default" = _aroIABXM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shadowcrates";

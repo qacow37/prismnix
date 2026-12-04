@@ -46,6 +46,11 @@ let
             "file" = "AltarLegendaryWH-1.4.3.jar";
             "hash" = "sha512-Pfh116s00M8cScyatK4Ixcb0KJtVLMFdoQmRLWq7gMxwOIattUbzJHx+tTWGGFvCgNFOqAqFUiAAp0Ji4Hcd0g==";
         };
+        _L8jcwUs5 = {
+            "id" = "L8jcwUs5";
+            "file" = "AltarLegendaryWH-1.5.7.jar";
+            "hash" = "sha512-l9iY6pkXOuOTonEuIbJEmmED3kNI9SeXPfLxUi6dn1qUGJUp/l+e8+JWLoj2YgthslDRD+MpV/8peYi9Yx66GQ==";
+        };
     in {
         "qvbG4AXj" = _qvbG4AXj;
         "nEq6N9TP" = _nEq6N9TP;
@@ -56,7 +61,8 @@ let
         "Vvoykk1P" = _Vvoykk1P;
         "3ruig81w" = _3ruig81w;
         "4oCPrLdc" = _4oCPrLdc;
-        "paper-1.21.11" = _4oCPrLdc;
+        "L8jcwUs5" = _L8jcwUs5;
+        "paper-1.21.11" = _L8jcwUs5;
         "paper-1.21" = _4oCPrLdc;
         "paper-1.21.1" = _4oCPrLdc;
         "paper-1.21.2" = _4oCPrLdc;
@@ -68,12 +74,12 @@ let
         "paper-1.21.8" = _4oCPrLdc;
         "paper-1.21.9" = _4oCPrLdc;
         "paper-1.21.10" = _4oCPrLdc;
-        "paper-26.1" = _4oCPrLdc;
-        "paper-26.1.1" = _4oCPrLdc;
-        "paper-26.1.2" = _4oCPrLdc;
-        "paper-26.2" = _4oCPrLdc;
-        "paper-26.3" = _4oCPrLdc;
-        "purpur-1.21.11" = _4oCPrLdc;
+        "paper-26.1" = _L8jcwUs5;
+        "paper-26.1.1" = _L8jcwUs5;
+        "paper-26.1.2" = _L8jcwUs5;
+        "paper-26.2" = _L8jcwUs5;
+        "paper-26.3" = _L8jcwUs5;
+        "purpur-1.21.11" = _L8jcwUs5;
         "purpur-1.21" = _4oCPrLdc;
         "purpur-1.21.1" = _4oCPrLdc;
         "purpur-1.21.2" = _4oCPrLdc;
@@ -85,11 +91,11 @@ let
         "purpur-1.21.8" = _4oCPrLdc;
         "purpur-1.21.9" = _4oCPrLdc;
         "purpur-1.21.10" = _4oCPrLdc;
-        "purpur-26.1" = _4oCPrLdc;
-        "purpur-26.1.1" = _4oCPrLdc;
-        "purpur-26.1.2" = _4oCPrLdc;
-        "purpur-26.2" = _4oCPrLdc;
-        "purpur-26.3" = _4oCPrLdc;
+        "purpur-26.1" = _L8jcwUs5;
+        "purpur-26.1.1" = _L8jcwUs5;
+        "purpur-26.1.2" = _L8jcwUs5;
+        "purpur-26.2" = _L8jcwUs5;
+        "purpur-26.3" = _L8jcwUs5;
         "bukkit-1.21" = _4oCPrLdc;
         "bukkit-1.21.1" = _4oCPrLdc;
         "bukkit-1.21.2" = _4oCPrLdc;
@@ -101,12 +107,12 @@ let
         "bukkit-1.21.8" = _4oCPrLdc;
         "bukkit-1.21.9" = _4oCPrLdc;
         "bukkit-1.21.10" = _4oCPrLdc;
-        "bukkit-1.21.11" = _4oCPrLdc;
-        "bukkit-26.1" = _4oCPrLdc;
-        "bukkit-26.1.1" = _4oCPrLdc;
-        "bukkit-26.1.2" = _4oCPrLdc;
-        "bukkit-26.2" = _4oCPrLdc;
-        "bukkit-26.3" = _4oCPrLdc;
+        "bukkit-1.21.11" = _L8jcwUs5;
+        "bukkit-26.1" = _L8jcwUs5;
+        "bukkit-26.1.1" = _L8jcwUs5;
+        "bukkit-26.1.2" = _L8jcwUs5;
+        "bukkit-26.2" = _L8jcwUs5;
+        "bukkit-26.3" = _L8jcwUs5;
         "spigot-1.21" = _4oCPrLdc;
         "spigot-1.21.1" = _4oCPrLdc;
         "spigot-1.21.2" = _4oCPrLdc;
@@ -118,12 +124,12 @@ let
         "spigot-1.21.8" = _4oCPrLdc;
         "spigot-1.21.9" = _4oCPrLdc;
         "spigot-1.21.10" = _4oCPrLdc;
-        "spigot-1.21.11" = _4oCPrLdc;
-        "spigot-26.1" = _4oCPrLdc;
-        "spigot-26.1.1" = _4oCPrLdc;
-        "spigot-26.1.2" = _4oCPrLdc;
-        "spigot-26.2" = _4oCPrLdc;
-        "spigot-26.3" = _4oCPrLdc;
+        "spigot-1.21.11" = _L8jcwUs5;
+        "spigot-26.1" = _L8jcwUs5;
+        "spigot-26.1.1" = _L8jcwUs5;
+        "spigot-26.1.2" = _L8jcwUs5;
+        "spigot-26.2" = _L8jcwUs5;
+        "spigot-26.3" = _L8jcwUs5;
         "pkg-AltarLegendaryWH-1.0" = _qvbG4AXj;
         "pkg-AltarLegendaryWH-1.1" = _nEq6N9TP;
         "pkg-AltarLegendaryWH-1.2" = _Mh2C71HG;
@@ -133,7 +139,8 @@ let
         "pkg-AltarLegendaryWH-1.4.1" = _Vvoykk1P;
         "pkg-AltarLegendaryWH-1.4.2" = _3ruig81w;
         "pkg-AltarLegendaryWH-1.4.3" = _4oCPrLdc;
-        "default" = _4oCPrLdc;
+        "pkg-1.5.7" = _L8jcwUs5;
+        "default" = _L8jcwUs5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "altarlegendarywh";

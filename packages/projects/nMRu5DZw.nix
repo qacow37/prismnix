@@ -201,6 +201,31 @@ let
             "file" = "shape-shifter-curse-unofficial-1.10.0.65+26.2.jar";
             "hash" = "sha512-JknAWO9bK8fzSq3YgOmLIvHN8iWSrdA68fTNUVGlSwCNDfKQdVfh0Ves/zRl/Gwg8FUUy4d+Q63LUZwumGbx0A==";
         };
+        _n1Ct9W27 = {
+            "id" = "n1Ct9W27";
+            "file" = "shape-shifter-curse-unofficial-1.10.1.0+1.21.1.jar";
+            "hash" = "sha512-iU9/0skjbUQTSnnvyTf16mET5zFQUWOePcthp/N6RB2U0P1HhMH1vf6O4PkbqlHZBTCxK8SAwQD3U9FwMMnKew==";
+        };
+        _pOOEL4vg = {
+            "id" = "pOOEL4vg";
+            "file" = "shape-shifter-curse-unofficial-1.10.1.0+1.21.11.jar";
+            "hash" = "sha512-BFw+eVgecbrkenseN72IndhoQFZM5sTDjKbfhyQG0LxMh/Ey2c8uO4UdKaxq8ORjkVudwv4AofZk+eBVNG4ImA==";
+        };
+        _COMmgOti = {
+            "id" = "COMmgOti";
+            "file" = "shape-shifter-curse-unofficial-1.10.1.0+26.1.2.jar";
+            "hash" = "sha512-qF5wf5Nb8MgB6PIZWT36OTiUDVt/yXM+Lzf1DAfyQCoTJp9N87WrUUq/BSfA2tatJnJQH9MWtilt/0Oot6OQUw==";
+        };
+        _fChHtucG = {
+            "id" = "fChHtucG";
+            "file" = "shape-shifter-curse-unofficial-1.10.1.0+26.2.jar";
+            "hash" = "sha512-4F7uhesdLlIMPhz95RqIqqDZWaEeqE9Z+zSEigH5XCImYVa2BkP3/HHDtX/CR0RuJLs2MQOzhIT+jqKaKPRkpA==";
+        };
+        _Vj1UasTC = {
+            "id" = "Vj1UasTC";
+            "file" = "shape-shifter-curse-unofficial-1.10.1.0+26.3.jar";
+            "hash" = "sha512-stc6h4hVa9Eqr2dO7FHlqP26T+mfZmTzCiFyhBdghF96/ueb+xfod8ULyBwH0C08PWk0g6tal+3Md0xcKqklJg==";
+        };
     in {
         "u0SjxCE4" = _u0SjxCE4;
         "xnRbuHZi" = _xnRbuHZi;
@@ -242,18 +267,23 @@ let
         "nGeb2SjC" = _nGeb2SjC;
         "vY7iqb5o" = _vY7iqb5o;
         "FIEZ9kSc" = _FIEZ9kSc;
-        "fabric-1.21.1" = _nGeb2SjC;
-        "fabric-1.21.11" = _CW1zZgLX;
-        "fabric-26.1" = _vY7iqb5o;
-        "fabric-26.1.1" = _vY7iqb5o;
-        "fabric-26.1.2" = _vY7iqb5o;
-        "fabric-26.2" = _FIEZ9kSc;
-        "fabric-26.3" = _bfzylezz;
-        "neoforge-1.21.1" = _nGeb2SjC;
-        "neoforge-26.1.2" = _vY7iqb5o;
-        "neoforge-26.1.1" = _vY7iqb5o;
-        "neoforge-26.1" = _vY7iqb5o;
-        "neoforge-26.2" = _FIEZ9kSc;
+        "n1Ct9W27" = _n1Ct9W27;
+        "pOOEL4vg" = _pOOEL4vg;
+        "COMmgOti" = _COMmgOti;
+        "fChHtucG" = _fChHtucG;
+        "Vj1UasTC" = _Vj1UasTC;
+        "fabric-1.21.1" = _n1Ct9W27;
+        "fabric-1.21.11" = _pOOEL4vg;
+        "fabric-26.1" = _COMmgOti;
+        "fabric-26.1.1" = _COMmgOti;
+        "fabric-26.1.2" = _COMmgOti;
+        "fabric-26.2" = _fChHtucG;
+        "fabric-26.3" = _Vj1UasTC;
+        "neoforge-1.21.1" = _n1Ct9W27;
+        "neoforge-26.1.2" = _COMmgOti;
+        "neoforge-26.1.1" = _COMmgOti;
+        "neoforge-26.1" = _COMmgOti;
+        "neoforge-26.2" = _fChHtucG;
         "pkg-1.9.0-dev+build.1+mc.1.21.1" = _u0SjxCE4;
         "pkg-1.9.0-dev+build.2+mc.1.21.1" = _xnRbuHZi;
         "pkg-1.9.0-dev+build.3+mc.1.21.1" = _fvAKh47V;
@@ -294,7 +324,12 @@ let
         "pkg-1.10.0.57+1.21.1" = _nGeb2SjC;
         "pkg-1.10.0.62+26.1.2" = _vY7iqb5o;
         "pkg-1.10.0.65+26.2" = _FIEZ9kSc;
-        "default" = _FIEZ9kSc;
+        "pkg-1.10.1.0+1.21.1" = _n1Ct9W27;
+        "pkg-1.10.1.0+1.21.11" = _pOOEL4vg;
+        "pkg-1.10.1.0+26.1.2" = _COMmgOti;
+        "pkg-1.10.1.0+26.2" = _fChHtucG;
+        "pkg-1.10.1.0+26.3" = _Vj1UasTC;
+        "default" = _Vj1UasTC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shape-shifter-curse-unofficial-port";

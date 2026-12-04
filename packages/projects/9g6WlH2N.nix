@@ -76,6 +76,11 @@ let
             "file" = "HammerMultipart-1.21-21.0.2.jar";
             "hash" = "sha512-4ur3yEc0sFd/t6FyWSGtxaIHBNGEoqghtxKtUHEPspVIvorkHsiZ7tvjNQhLyo8WshWU5GQcEcg5/swvHchwgg==";
         };
+        _OYqVgFbY = {
+            "id" = "OYqVgFbY";
+            "file" = "HammerMultipart-1.21.1-21.1.3.jar";
+            "hash" = "sha512-qHwxOLFjOpdOno44OobT519WUT+6YtCxl/LMTtOl2Kf1uhNIon8jYsbOPagi5eIqscktigF9eO2A/q40xaimQg==";
+        };
     in {
         "nGIgUwvQ" = _nGIgUwvQ;
         "lHtxOazu" = _lHtxOazu;
@@ -92,10 +97,11 @@ let
         "RdtdsOvT" = _RdtdsOvT;
         "CPfazzgm" = _CPfazzgm;
         "4aiili6P" = _4aiili6P;
+        "OYqVgFbY" = _OYqVgFbY;
         "forge-1.20.1" = _eebl9MiU;
         "neoforge-1.20.1" = _eebl9MiU;
         "neoforge-1.21" = _4aiili6P;
-        "neoforge-1.21.1" = _CPfazzgm;
+        "neoforge-1.21.1" = _OYqVgFbY;
         "pkg-20.1.6" = _nGIgUwvQ;
         "pkg-20.1.7" = _lHtxOazu;
         "pkg-20.1.8" = _hcdpDque;
@@ -111,7 +117,8 @@ let
         "pkg-21.0.0" = _RdtdsOvT;
         "pkg-21.0.1" = _CPfazzgm;
         "pkg-21.0.2" = _4aiili6P;
-        "default" = _4aiili6P;
+        "pkg-21.1.3" = _OYqVgFbY;
+        "default" = _OYqVgFbY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hammer-multipart";

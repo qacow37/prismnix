@@ -1601,6 +1601,16 @@ let
             "file" = "AsyncParticles-20.1.4.8+1.20.1.jar";
             "hash" = "sha512-DWrJ5bwkcflfLdFrA7AiA8LzGI969tLdiFiqC1CDPRNCMPOFjDZ1zwq351v28vbcqevZiRD7+Qy3AYEVx2HCJg==";
         };
+        _gWJP3hPx = {
+            "id" = "gWJP3hPx";
+            "file" = "AsyncParticles-26.3.2.4+26.3.jar";
+            "hash" = "sha512-9rFxsISpjK9ILaaZ6VJbeXF2vDUzmtlGhT6xaD6AvZHnnJ0eooGxP51vzzGzADpWNv1VzSZ3TJs2anvhDZVW6Q==";
+        };
+        _KhmNxiZr = {
+            "id" = "KhmNxiZr";
+            "file" = "AsyncParticles-26.2.2.14+26.2.jar";
+            "hash" = "sha512-aAzzAb5Ky3snRFsibv2GI8ifO2EXzgvx08+P2RKIZy4JkY/USTgNVoy4xzW//E4mYaT4uX0f/5VROV3ThyrUmw==";
+        };
     in {
         "GzezCLf9" = _GzezCLf9;
         "HaBZAlE0" = _HaBZAlE0;
@@ -1922,6 +1932,8 @@ let
         "ATfQxLJh" = _ATfQxLJh;
         "3Svh1w9H" = _3Svh1w9H;
         "DtGEOczq" = _DtGEOczq;
+        "gWJP3hPx" = _gWJP3hPx;
+        "KhmNxiZr" = _KhmNxiZr;
         "fabric-1.20.1" = _DtGEOczq;
         "fabric-1.21" = _NhjwLSEy;
         "fabric-1.21.1" = _3Svh1w9H;
@@ -1936,10 +1948,10 @@ let
         "fabric-26.1" = _2WUsFSIm;
         "fabric-26.1.1" = _2WUsFSIm;
         "fabric-26.1.2" = _2WUsFSIm;
-        "fabric-26.2" = _ye1PFY8h;
+        "fabric-26.2" = _KhmNxiZr;
         "fabric-26.3-snapshot-7" = _SnE4O1Sk;
         "fabric-26.3-rc-3" = _FmbchDVp;
-        "fabric-26.3" = _bbeY1LI1;
+        "fabric-26.3" = _gWJP3hPx;
         "forge-1.20.1" = _DtGEOczq;
         "neoforge-1.21" = _NhjwLSEy;
         "neoforge-1.21.1" = _3Svh1w9H;
@@ -1955,8 +1967,8 @@ let
         "neoforge-26.1" = _2WUsFSIm;
         "neoforge-26.1.1" = _2WUsFSIm;
         "neoforge-26.1.2" = _2WUsFSIm;
-        "neoforge-26.2" = _ye1PFY8h;
-        "neoforge-26.3" = _bbeY1LI1;
+        "neoforge-26.2" = _KhmNxiZr;
+        "neoforge-26.3" = _gWJP3hPx;
         "pkg-1.5.6+1.20.1" = _GzezCLf9;
         "pkg-1.6.2+1.20.1" = _HaBZAlE0;
         "pkg-1.7.0+1.20.1-beta.1" = _Yn192rt0;
@@ -2277,7 +2289,9 @@ let
         "pkg-21.11.2.8" = _ATfQxLJh;
         "pkg-21.1.4.14" = _3Svh1w9H;
         "pkg-20.1.4.8" = _DtGEOczq;
-        "default" = _DtGEOczq;
+        "pkg-26.3.2.4" = _gWJP3hPx;
+        "pkg-26.2.2.14" = _KhmNxiZr;
+        "default" = _KhmNxiZr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "asyncparticles";

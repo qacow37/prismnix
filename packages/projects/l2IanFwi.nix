@@ -36,6 +36,11 @@ let
             "file" = "simplecorpse-1.21.1-1.9.0.jar";
             "hash" = "sha512-xUM5stUWUdLPb0iKfGNkgcev/Hl7RsSzp1kjMdVXlgDHAbikUvVrwI8JznTfiGxlD4b7Fx6C5kQvab4WEKn5Uw==";
         };
+        _SvVoXyMO = {
+            "id" = "SvVoXyMO";
+            "file" = "simplecorpse-1.21.1-1.9.1.jar";
+            "hash" = "sha512-aNSUGKYbsVotRWbqYxQmEJj/14AoBuofoHa8LFDnVmE6mkWS7HcGlT11D6m+0yne7Xow0zY0nUbrT0ddBMKUqw==";
+        };
     in {
         "Fcn2kDWu" = _Fcn2kDWu;
         "6ezQLtIG" = _6ezQLtIG;
@@ -44,7 +49,8 @@ let
         "Ha68FFYr" = _Ha68FFYr;
         "XDLbbcbt" = _XDLbbcbt;
         "hAduGNLP" = _hAduGNLP;
-        "neoforge-1.21.1" = _hAduGNLP;
+        "SvVoXyMO" = _SvVoXyMO;
+        "neoforge-1.21.1" = _SvVoXyMO;
         "forge-1.20.1" = _6ezQLtIG;
         "pkg-1.6.0" = _Fcn2kDWu;
         "pkg-1.5.0" = _6ezQLtIG;
@@ -53,7 +59,8 @@ let
         "pkg-1.7.2" = _Ha68FFYr;
         "pkg-1.8.0" = _XDLbbcbt;
         "pkg-1.9.0" = _hAduGNLP;
-        "default" = _hAduGNLP;
+        "pkg-1.9.1" = _SvVoXyMO;
+        "default" = _SvVoXyMO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-corpse";

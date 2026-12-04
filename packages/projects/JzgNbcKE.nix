@@ -281,6 +281,11 @@ let
             "file" = "mythsandlegends-1.1.0.jar";
             "hash" = "sha512-WDieFIgTm5Gstt7EjfjEQp/JOtbkYKAy2Es3aaC/6ryOkwtsslPye3060H06k0yDzHgVGgbO0yHYZWswpFXRPA==";
         };
+        _253k2NLm = {
+            "id" = "253k2NLm";
+            "file" = "mythsandlegends-1.1.0.jar";
+            "hash" = "sha512-KHnUh4DMYH+gN+bDsDKs4DjryJJvyO7tI/MEplyWYy8rKP9hKpkNGwiCxnMB6Umi8LasG1gS9g5clWs8bhA6sg==";
+        };
     in {
         "hdmLNmwA" = _hdmLNmwA;
         "dRDs7kbh" = _dRDs7kbh;
@@ -338,10 +343,11 @@ let
         "J9qH2IC8" = _J9qH2IC8;
         "BdYLfbs2" = _BdYLfbs2;
         "iSzid89U" = _iSzid89U;
+        "253k2NLm" = _253k2NLm;
         "forge-1.21.1" = _2P7zF9WL;
         "forge-1.21.2" = _2P7zF9WL;
         "forge-1.21.3" = _2P7zF9WL;
-        "forge-1.20.1" = _J9qH2IC8;
+        "forge-1.20.1" = _253k2NLm;
         "forge-1.21.4" = _1CJdxdaQ;
         "neoforge-1.21" = _gLiTJksI;
         "neoforge-1.21.1" = _iSzid89U;
@@ -377,8 +383,8 @@ let
         "pkg-1.0.7" = _2NH5jBAD;
         "pkg-1.0.8" = _WMTtDEK1;
         "pkg-1.0.9" = _BdYLfbs2;
-        "pkg-1.1.0" = _iSzid89U;
-        "default" = _iSzid89U;
+        "pkg-1.1.0" = _253k2NLm;
+        "default" = _253k2NLm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "myths-and-legends";

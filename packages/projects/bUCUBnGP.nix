@@ -201,6 +201,46 @@ let
             "file" = "keystrokes-overlay-lua-2026.11.30.11+mc26.2.1b08d35d.jar";
             "hash" = "sha512-JMpkwVs8EcnCADTtpqKBeb/f3glOtkTaFLoA6fKAg8sCTEPUoKJYb0iXgO2eYUB+5w8wBgYtRU37yNQklaEceA==";
         };
+        _3rZVnl2B = {
+            "id" = "3rZVnl2B";
+            "file" = "keystrokes-overlay-lua-2026.12.02.3+mc1.20.1.0df439b8.jar";
+            "hash" = "sha512-wV6g7BnpL9JCBb75TVjYdHnrGG77rxGuaIjaLTqqG3lqtZGkwaw4k5ZgurHvylbmYyd6yfHph9V9i9KtL9QsjA==";
+        };
+        _XHb9tMnO = {
+            "id" = "XHb9tMnO";
+            "file" = "keystrokes-overlay-lua-2026.12.02.3+mc1.21.1.0df439b8.jar";
+            "hash" = "sha512-9/fq8HpwrErR/1iOKr7Wfi8hM34+ZcWUit1IhKoic9Q+XTEkUYiT46YsYwQowaPZmR67bQSKmZFCBVtXFKaddw==";
+        };
+        _zBzWrjTR = {
+            "id" = "zBzWrjTR";
+            "file" = "keystrokes-overlay-lua-2026.12.02.3+mc1.21.11.0df439b8.jar";
+            "hash" = "sha512-93fxdaLaOlj1afbFDkXmSXIVp9QrBIK6bpqxUa5dk/8GgSWuNBCINwJNcrNp/afDaPpUjjqQRleitvO5Oh28Kw==";
+        };
+        _jC7bwdPT = {
+            "id" = "jC7bwdPT";
+            "file" = "keystrokes-overlay-lua-2026.12.02.3+mc26.3.0df439b8.jar";
+            "hash" = "sha512-RmoTeqThseGPHmogDPouqKqz83jaEwv6gqxDYtkFAAzReFupBIACvHNjpGTdETFLFFtfrXHXzWG1cyqpI09Kng==";
+        };
+        _XJax9ors = {
+            "id" = "XJax9ors";
+            "file" = "keystrokes-overlay-lua-2026.12.02.0+mc1.20.1.5af15194.jar";
+            "hash" = "sha512-4cKAi+cKuxD+Czd7IfArqZoZpUXhi2q5y85UyuPcICvt6istJ0yZaDIwpSwhRdSR2MicbEMYeKixLgvwyg3Emw==";
+        };
+        _fTidnEN8 = {
+            "id" = "fTidnEN8";
+            "file" = "keystrokes-overlay-lua-2026.12.02.0+mc1.21.1.5af15194.jar";
+            "hash" = "sha512-yTQ5X2CGewku4pKY7Abkuw2L8ZRqB1V6uoQbBObyLBtBjnxipI/kkfE2n+EEL4ZvbAVFMYONctZcZh6TRMX6pw==";
+        };
+        _CiJ62BRy = {
+            "id" = "CiJ62BRy";
+            "file" = "keystrokes-overlay-lua-2026.12.02.0+mc1.21.11.5af15194.jar";
+            "hash" = "sha512-BhEoePFnee5fjMWJYb6LTq15Y/mQz+AsPSEBVCEB7gsAac/evcj9mY+k29SECK+beLNVkWIq8rqre5AHVOLo2A==";
+        };
+        _2DfFLS3P = {
+            "id" = "2DfFLS3P";
+            "file" = "keystrokes-overlay-lua-2026.12.02.0+mc26.3.5af15194.jar";
+            "hash" = "sha512-MWyv9FNyHQlYIa00cDDeeRW3eBOacKbfTIY5aD7orDaxsVdLiSqVnL+VhOx4BDnQg2n9n2NRRjrfBrpILDIJkw==";
+        };
     in {
         "VFOqFz5k" = _VFOqFz5k;
         "3Yqcghi8" = _3Yqcghi8;
@@ -242,15 +282,23 @@ let
         "Gjbvysx2" = _Gjbvysx2;
         "wL4cl33V" = _wL4cl33V;
         "uU23stTH" = _uU23stTH;
-        "fabric-1.20" = _lqvkyGOk;
-        "fabric-1.20.1" = _lqvkyGOk;
+        "3rZVnl2B" = _3rZVnl2B;
+        "XHb9tMnO" = _XHb9tMnO;
+        "zBzWrjTR" = _zBzWrjTR;
+        "jC7bwdPT" = _jC7bwdPT;
+        "XJax9ors" = _XJax9ors;
+        "fTidnEN8" = _fTidnEN8;
+        "CiJ62BRy" = _CiJ62BRy;
+        "2DfFLS3P" = _2DfFLS3P;
+        "fabric-1.20" = _XJax9ors;
+        "fabric-1.20.1" = _XJax9ors;
         "fabric-1.20.2" = _ZLHr7Ktw;
         "fabric-1.20.3" = _ZLHr7Ktw;
         "fabric-1.20.4" = _ZLHr7Ktw;
         "fabric-1.20.5" = _Hdr05Mvr;
         "fabric-1.20.6" = _Hdr05Mvr;
-        "fabric-1.21" = _6lKLyGci;
-        "fabric-1.21.1" = _6lKLyGci;
+        "fabric-1.21" = _fTidnEN8;
+        "fabric-1.21.1" = _fTidnEN8;
         "fabric-1.21.2" = _r97rBuLF;
         "fabric-1.21.3" = _r97rBuLF;
         "fabric-1.21.4" = _r97rBuLF;
@@ -260,10 +308,10 @@ let
         "fabric-1.21.8" = _BnT1CT7f;
         "fabric-1.21.9" = _ZkQMVkcl;
         "fabric-1.21.10" = _ZkQMVkcl;
-        "fabric-1.21.11" = _K4V3DjDy;
+        "fabric-1.21.11" = _CiJ62BRy;
         "fabric-1.19.4" = _F6KMaEeB;
         "fabric-26.2" = _uU23stTH;
-        "fabric-26.3" = _wL4cl33V;
+        "fabric-26.3" = _2DfFLS3P;
         "fabric-26.1" = _Gjbvysx2;
         "fabric-26.1.1" = _Gjbvysx2;
         "fabric-26.1.2" = _Gjbvysx2;
@@ -307,7 +355,15 @@ let
         "pkg-2026.11.30.11+mc26.1.2.1b08d35d" = _Gjbvysx2;
         "pkg-2026.11.30.11+mc26.3.1b08d35d" = _wL4cl33V;
         "pkg-2026.11.30.11+mc26.2.1b08d35d" = _uU23stTH;
-        "default" = _uU23stTH;
+        "pkg-2026.12.02.3+mc1.20.1.0df439b8" = _3rZVnl2B;
+        "pkg-2026.12.02.3+mc1.21.1.0df439b8" = _XHb9tMnO;
+        "pkg-2026.12.02.3+mc1.21.11.0df439b8" = _zBzWrjTR;
+        "pkg-2026.12.02.3+mc26.3.0df439b8" = _jC7bwdPT;
+        "pkg-2026.12.02.0+mc1.20.1.5af15194" = _XJax9ors;
+        "pkg-2026.12.02.0+mc1.21.1.5af15194" = _fTidnEN8;
+        "pkg-2026.12.02.0+mc1.21.11.5af15194" = _CiJ62BRy;
+        "pkg-2026.12.02.0+mc26.3.5af15194" = _2DfFLS3P;
+        "default" = _2DfFLS3P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keystrokes-overlay-lua";

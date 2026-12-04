@@ -11,14 +11,21 @@ let
             "file" = "Elytra Slot-1.1.0.jar";
             "hash" = "sha512-5TlDjsLjHpXiNcONqwdK6Xn4RPAiKm1+fILcgRBk2hAuP6ZoTiFmmZ23KokZgCk0sQHZ54K6RaHrk+X8+4gTuQ==";
         };
+        _6M0HpkvW = {
+            "id" = "6M0HpkvW";
+            "file" = "Elytra Slot-1.2.0.jar";
+            "hash" = "sha512-JsUonvsMrT98cwmdbqevNc0E0y/1Qd3fgi7ZHv+HCY9nCXmnBMsH+1AHMdIfbs3BDzTaH1dEl8QUo9e2EKEoIg==";
+        };
     in {
         "r3icYMHb" = _r3icYMHb;
         "V4QPu9Ib" = _V4QPu9Ib;
+        "6M0HpkvW" = _6M0HpkvW;
         "fabric-26.2" = _r3icYMHb;
-        "fabric-26.3" = _V4QPu9Ib;
+        "fabric-26.3" = _6M0HpkvW;
         "pkg-1.0.8" = _r3icYMHb;
         "pkg-1.1.0" = _V4QPu9Ib;
-        "default" = _V4QPu9Ib;
+        "pkg-1.2.0" = _6M0HpkvW;
+        "default" = _6M0HpkvW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-slot-cafekad";

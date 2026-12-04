@@ -51,6 +51,16 @@ let
             "file" = "os-cobblemon-library-fabric-1.7.0.jar";
             "hash" = "sha512-3BCj/xXIF6RmaiI7XhwMPKYWxOG9Bl7zxrsftyddtPi4FwkqPjRd4mC0A37NMdkEno6DvC7MRIdO3JTZBvh34w==";
         };
+        _sXVuSpGi = {
+            "id" = "sXVuSpGi";
+            "file" = "os-cobblemon-library-fabric-1.7.1.jar";
+            "hash" = "sha512-JJk2mPyF4R7Py8rXuUAVSQ/lCubj7eEX8s8AqYTcyQbsg1wYcaqB7NoKzSF/2kHL5gCjZQxXWuhW4Tj1fVi0XA==";
+        };
+        _tpaR4hgi = {
+            "id" = "tpaR4hgi";
+            "file" = "os-cobblemon-library-neoforge-1.7.1.jar";
+            "hash" = "sha512-3phCvBhxDmhuyzA6i/7NLjRJD0P8t/zTHQX+DWMB0lSFBm/xBcWDkX5ZuqFFyij/Kmi2UPCCA0ZmrwA1N7znQA==";
+        };
     in {
         "Mw8dsaDr" = _Mw8dsaDr;
         "PXW1AZbp" = _PXW1AZbp;
@@ -62,14 +72,17 @@ let
         "pVOH3yBd" = _pVOH3yBd;
         "kd5BEcWM" = _kd5BEcWM;
         "UcsY0CbN" = _UcsY0CbN;
-        "fabric-1.21.1" = _UcsY0CbN;
-        "neoforge-1.21.1" = _kd5BEcWM;
+        "sXVuSpGi" = _sXVuSpGi;
+        "tpaR4hgi" = _tpaR4hgi;
+        "fabric-1.21.1" = _sXVuSpGi;
+        "neoforge-1.21.1" = _tpaR4hgi;
         "pkg-1.0.1" = _PXW1AZbp;
         "pkg-1.1.0" = _NyxSmEDq;
         "pkg-1.5.2" = _MI9B7bpq;
         "pkg-1.6.0" = _pVOH3yBd;
         "pkg-1.7.0" = _UcsY0CbN;
-        "default" = _UcsY0CbN;
+        "pkg-1.7.1" = _tpaR4hgi;
+        "default" = _tpaR4hgi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "os-cobblemon-library";

@@ -121,6 +121,11 @@ let
             "file" = "mrqxs_Slashblade_Core-1.21.1-1.7.0.jar";
             "hash" = "sha512-13HmIhSNYQisIAs4MJZHAkKHptWxmcHIA8mgxxM87XksfBnjsV+7dYRsJ3gqp5uMZ+XV/YK75Ax5S6tb8o54eQ==";
         };
+        _fLS1CFdA = {
+            "id" = "fLS1CFdA";
+            "file" = "mrqxs_Slashblade_Core-1.20.1-1.4.1-hotfix1.jar";
+            "hash" = "sha512-DduaDZpBCJ1BI/bBoz/kA3MZJIea+IMZWsRz+Zbk28TDLyutZwfQS1ghfhUB4LiEivTX7fKn2YS5FZQdQHd2Lg==";
+        };
     in {
         "qx0JLlQO" = _qx0JLlQO;
         "1FKfO086" = _1FKfO086;
@@ -146,7 +151,8 @@ let
         "CMOoMnYg" = _CMOoMnYg;
         "89eicIbc" = _89eicIbc;
         "oM6Ebnih" = _oM6Ebnih;
-        "forge-1.20.1" = _dPmiLWGP;
+        "fLS1CFdA" = _fLS1CFdA;
+        "forge-1.20.1" = _fLS1CFdA;
         "neoforge-1.21.1" = _oM6Ebnih;
         "pkg-1.0.0" = _qx0JLlQO;
         "pkg-1.1.0" = _1FKfO086;
@@ -171,7 +177,8 @@ let
         "pkg-1.5.2-hotfix1" = _CMOoMnYg;
         "pkg-1.6.0" = _89eicIbc;
         "pkg-1.7.0" = _oM6Ebnih;
-        "default" = _oM6Ebnih;
+        "pkg-1.4.1-hotfix1" = _fLS1CFdA;
+        "default" = _fLS1CFdA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mrqx`s-slashblade-core";

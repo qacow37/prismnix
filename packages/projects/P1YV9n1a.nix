@@ -71,6 +71,16 @@ let
             "file" = "UAP-1.1.14-1.20.1.jar";
             "hash" = "sha512-/j85HaWJWP0C0KB8P67Gy4C/hbRWWLiSE4ztlX5GHviZ5lJ8x7kH8u2RzRpbdNOCJ1Ro+H+Brvd4y1f/W0FoFw==";
         };
+        _e4OpQOLd = {
+            "id" = "e4OpQOLd";
+            "file" = "UAP-1.1.16-1.20.1.jar";
+            "hash" = "sha512-DHPYfylKf/N8i995dAjU0BF3M2nc0e6WVl0uaoookCYmkQPj99euC/aqcSMLXaKj26LfygBzuCIKyv8yYYbEDw==";
+        };
+        _s3FpmyoD = {
+            "id" = "s3FpmyoD";
+            "file" = "UAP-1.1.16-1.21.1.jar";
+            "hash" = "sha512-XsAfoGl+DunNpqkE11uUwRIrQvzzpvwpmzm82etsAmkkzxGgYzVfh0TPxdEJcD7MZtLcuvUf4xnC7Hz2PZGfkw==";
+        };
     in {
         "zQlENWz0" = _zQlENWz0;
         "OdA7OKo6" = _OdA7OKo6;
@@ -86,9 +96,13 @@ let
         "a0i1ylyj" = _a0i1ylyj;
         "YsDIwB25" = _YsDIwB25;
         "ydhj1xx0" = _ydhj1xx0;
-        "forge-1.20.1" = _ydhj1xx0;
-        "neoforge-1.20.1" = _YsDIwB25;
-        "fabric-1.20.1" = _ydhj1xx0;
+        "e4OpQOLd" = _e4OpQOLd;
+        "s3FpmyoD" = _s3FpmyoD;
+        "forge-1.20.1" = _e4OpQOLd;
+        "neoforge-1.20.1" = _e4OpQOLd;
+        "neoforge-1.21.1" = _s3FpmyoD;
+        "fabric-1.20.1" = _e4OpQOLd;
+        "fabric-1.21.1" = _s3FpmyoD;
         "pkg-1.0.2" = _zQlENWz0;
         "pkg-1.0.1" = _OdA7OKo6;
         "pkg-1.0.3" = _Ztpwct2x;
@@ -103,7 +117,9 @@ let
         "pkg-1.1.12-1.20.1" = _a0i1ylyj;
         "pkg-1.1.13-1.20.1" = _YsDIwB25;
         "pkg-1.1.14-1.20.1" = _ydhj1xx0;
-        "default" = _ydhj1xx0;
+        "pkg-1.1.16-1.20.1" = _e4OpQOLd;
+        "pkg-1.1.16-1.21.1" = _s3FpmyoD;
+        "default" = _s3FpmyoD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "umapyoi-addon";

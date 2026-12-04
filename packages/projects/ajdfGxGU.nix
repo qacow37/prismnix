@@ -181,6 +181,11 @@ let
             "file" = "visiblebarriers-26.3-2.0.30.jar";
             "hash" = "sha512-7N3mF3I603DaqXs5uNUk65Dm8fr21Vd7oVg3qAbcyp1iXcH2JGw6WZs1JvR0XV5rLvwOEp5PL+ZsQ/p9fWjv0A==";
         };
+        _Pq20T5hQ = {
+            "id" = "Pq20T5hQ";
+            "file" = "visiblebarriers-26.3-2.0.31.jar";
+            "hash" = "sha512-cLvZ1rNiSKjwuw7lo5wr9Rv1r2TbowL2NC+I6QgYtL9BWghNDFdmP+SJ8Mj6+s16a54mkF2xrBKY9rEQ+5VJ8Q==";
+        };
     in {
         "5c37qJtp" = _5c37qJtp;
         "OEo8FFen" = _OEo8FFen;
@@ -218,6 +223,7 @@ let
         "sq04ihMX" = _sq04ihMX;
         "J7ZoX7S1" = _J7ZoX7S1;
         "mbUBWiu4" = _mbUBWiu4;
+        "Pq20T5hQ" = _Pq20T5hQ;
         "fabric-1.18.2" = _OEo8FFen;
         "fabric-1.19" = _RJm6uNix;
         "fabric-1.19.1" = _RJm6uNix;
@@ -243,7 +249,7 @@ let
         "fabric-26.1.1" = _JVtGlRDD;
         "fabric-26.1.2" = _JVtGlRDD;
         "fabric-26.2" = _XRP44g5A;
-        "fabric-26.3" = _mbUBWiu4;
+        "fabric-26.3" = _Pq20T5hQ;
         "quilt-1.18.2" = _OEo8FFen;
         "quilt-1.19" = _RJm6uNix;
         "quilt-1.19.1" = _RJm6uNix;
@@ -268,7 +274,7 @@ let
         "quilt-26.1.1" = _JVtGlRDD;
         "quilt-26.1.2" = _JVtGlRDD;
         "quilt-26.2" = _XRP44g5A;
-        "quilt-26.3" = _mbUBWiu4;
+        "quilt-26.3" = _Pq20T5hQ;
         "pkg-1.4.1" = _5c37qJtp;
         "pkg-1.5.0" = _OEo8FFen;
         "pkg-1.5.1" = _k38HZYL9;
@@ -302,7 +308,8 @@ let
         "pkg-2.0.27" = _sq04ihMX;
         "pkg-2.0.29" = _J7ZoX7S1;
         "pkg-2.0.30" = _mbUBWiu4;
-        "default" = _mbUBWiu4;
+        "pkg-2.0.31" = _Pq20T5hQ;
+        "default" = _Pq20T5hQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "visiblebarriers";

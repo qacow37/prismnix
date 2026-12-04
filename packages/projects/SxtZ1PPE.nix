@@ -316,6 +316,26 @@ let
             "file" = "craft-spawn-eggs-v2.4.0.0-paper.jar";
             "hash" = "sha512-tIS3H7KhbfqjuILsLCFK9Z1VN58PVnsMGJQE3L5TUZAjq3AT3ESzZ4RyTKUgferwglN4kbLvIKVmo4Gin4uQPg==";
         };
+        _xiTinfHM = {
+            "id" = "xiTinfHM";
+            "file" = "craft-spawn-eggs-v1.0.0+mc1.21.1.zip";
+            "hash" = "sha512-yPK/QYLcCa/R67oLtdfpbIQnto07S8abJDl0U9cWFcUGJk90aFipRrwBPxUUj+8d9PJM6TIm5jZygb2HkiOSKA==";
+        };
+        _gFSZZUvg = {
+            "id" = "gFSZZUvg";
+            "file" = "craft-spawn-eggs-v1.0.0+mc1.21.1.jar";
+            "hash" = "sha512-J0vrV5VWon1fe23BKHEDzqMHzM9fY8lREOE6N9/cFue8CH+fvmI3naJBrD+3GIzOfka0LG4AaB4nl04HnsrCMg==";
+        };
+        _1hkx8nud = {
+            "id" = "1hkx8nud";
+            "file" = "craft-spawn-eggs-v1.0.0+mc1.20.1.zip";
+            "hash" = "sha512-yeIyZHZy55oxww2pMrPyXwl5FLcM33L37AnxXMJCfBxHMiYZbK/yfoNyPCJ2kku593nqNYpKLwhhTQQFXmmfdA==";
+        };
+        _JRZYnOas = {
+            "id" = "JRZYnOas";
+            "file" = "craft-spawn-eggs-v1.0.0+mc1.20.1.jar";
+            "hash" = "sha512-2Or603oXTGAFHR35KZ5bCNqpGrB4tYSZLhrN8bEqrwzrZO9AmNP1o8V99nxojApISfcwDnwxn7NQcizlGx1JFQ==";
+        };
     in {
         "d7sVz4GM" = _d7sVz4GM;
         "2H59o7JP" = _2H59o7JP;
@@ -380,11 +400,15 @@ let
         "beOUrRHn" = _beOUrRHn;
         "ptELUh04" = _ptELUh04;
         "UMmAJtRQ" = _UMmAJtRQ;
+        "xiTinfHM" = _xiTinfHM;
+        "gFSZZUvg" = _gFSZZUvg;
+        "1hkx8nud" = _1hkx8nud;
+        "JRZYnOas" = _JRZYnOas;
         "datapack-1.20.4" = _YjE7bi7B;
         "datapack-1.20.5" = _iweK11G2;
         "datapack-1.20.6" = _iweK11G2;
         "datapack-1.21" = _XkX4xcMb;
-        "datapack-1.21.1" = _XkX4xcMb;
+        "datapack-1.21.1" = _xiTinfHM;
         "datapack-1.21.2" = _QMhAKA3t;
         "datapack-1.21.3" = _QMhAKA3t;
         "datapack-1.21.4" = _aSfhcuDt;
@@ -400,11 +424,12 @@ let
         "datapack-26.1.2" = _xzPuJPPc;
         "datapack-26.2" = _xzPuJPPc;
         "datapack-26.3" = _beOUrRHn;
+        "datapack-1.20.1" = _1hkx8nud;
         "fabric-1.20.4" = _JR4cClP9;
         "fabric-1.20.5" = _m3DmpX6K;
         "fabric-1.20.6" = _m3DmpX6K;
         "fabric-1.21" = _cULeCu6J;
-        "fabric-1.21.1" = _cULeCu6J;
+        "fabric-1.21.1" = _gFSZZUvg;
         "fabric-1.21.2" = _yfNDE5BC;
         "fabric-1.21.3" = _yfNDE5BC;
         "fabric-1.21.4" = _6u9bkKZt;
@@ -420,11 +445,12 @@ let
         "fabric-26.1.2" = _la5KIudK;
         "fabric-26.2" = _la5KIudK;
         "fabric-26.3" = _ptELUh04;
+        "fabric-1.20.1" = _JRZYnOas;
         "forge-1.20.4" = _JR4cClP9;
         "forge-1.20.5" = _m3DmpX6K;
         "forge-1.20.6" = _m3DmpX6K;
         "forge-1.21" = _cULeCu6J;
-        "forge-1.21.1" = _cULeCu6J;
+        "forge-1.21.1" = _gFSZZUvg;
         "forge-1.21.2" = _yfNDE5BC;
         "forge-1.21.3" = _yfNDE5BC;
         "forge-1.21.4" = _6u9bkKZt;
@@ -440,11 +466,12 @@ let
         "forge-26.1.2" = _la5KIudK;
         "forge-26.2" = _la5KIudK;
         "forge-26.3" = _ptELUh04;
+        "forge-1.20.1" = _JRZYnOas;
         "quilt-1.20.4" = _JR4cClP9;
         "quilt-1.20.5" = _m3DmpX6K;
         "quilt-1.20.6" = _m3DmpX6K;
         "quilt-1.21" = _cULeCu6J;
-        "quilt-1.21.1" = _cULeCu6J;
+        "quilt-1.21.1" = _gFSZZUvg;
         "quilt-1.21.2" = _yfNDE5BC;
         "quilt-1.21.3" = _yfNDE5BC;
         "quilt-1.21.4" = _6u9bkKZt;
@@ -460,8 +487,9 @@ let
         "quilt-26.1.2" = _la5KIudK;
         "quilt-26.2" = _la5KIudK;
         "quilt-26.3" = _ptELUh04;
+        "quilt-1.20.1" = _JRZYnOas;
         "neoforge-1.21" = _cULeCu6J;
-        "neoforge-1.21.1" = _cULeCu6J;
+        "neoforge-1.21.1" = _gFSZZUvg;
         "neoforge-1.21.2" = _yfNDE5BC;
         "neoforge-1.21.3" = _yfNDE5BC;
         "neoforge-1.21.4" = _6u9bkKZt;
@@ -477,6 +505,7 @@ let
         "neoforge-26.1.2" = _la5KIudK;
         "neoforge-26.2" = _la5KIudK;
         "neoforge-26.3" = _ptELUh04;
+        "neoforge-1.20.1" = _JRZYnOas;
         "paper-26.3" = _UMmAJtRQ;
         "purpur-26.3" = _UMmAJtRQ;
         "pkg-v.1.0.0" = _BNGI2oYT;
@@ -528,7 +557,11 @@ let
         "pkg-v2.4.0.0" = _beOUrRHn;
         "pkg-v2.4.0.0+mod" = _ptELUh04;
         "pkg-v2.4.0.0+plugin" = _UMmAJtRQ;
-        "default" = _UMmAJtRQ;
+        "pkg-v1.0.0+mc1.21.1" = _xiTinfHM;
+        "pkg-v1.0.0+mc1.21.1+mod" = _gFSZZUvg;
+        "pkg-v1.0.0+mc1.20.1" = _1hkx8nud;
+        "pkg-v1.0.0+mc1.20.1+mod" = _JRZYnOas;
+        "default" = _JRZYnOas;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craft-spawn-eggs";

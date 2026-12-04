@@ -176,6 +176,11 @@ let
             "file" = "CustomPortals-4.0.1+26.2.jar";
             "hash" = "sha512-vYvJw3Shld9OV1l9KAbTu2SPGRGitO5y5XzaaiFgd25ZbM2rh0sinUiccZz2gyzVaSssbm5ksyHjHq7PISvbjA==";
         };
+        _ajGIdU6a = {
+            "id" = "ajGIdU6a";
+            "file" = "CustomPortals-4.1.0+26.3.jar";
+            "hash" = "sha512-hlWdlGlk2OGahJuQ1RzHI3hwgwF51Lcy6c5Aj8/0oV7lIV+bG0eph/d9YoeAFPcb60ZzvJUlS6vFrKtNhSqnGQ==";
+        };
     in {
         "yDpjcFAV" = _yDpjcFAV;
         "HS74QU7p" = _HS74QU7p;
@@ -212,6 +217,7 @@ let
         "4KxcvEpi" = _4KxcvEpi;
         "TPlalLmt" = _TPlalLmt;
         "gHkDVQJe" = _gHkDVQJe;
+        "ajGIdU6a" = _ajGIdU6a;
         "fabric-1.16" = _yDpjcFAV;
         "fabric-1.16.1" = _yDpjcFAV;
         "fabric-1.16.2" = _yDpjcFAV;
@@ -249,6 +255,7 @@ let
         "fabric-1.21.11" = _iRHI0P4r;
         "fabric-26.1.2" = _TPlalLmt;
         "fabric-26.2" = _gHkDVQJe;
+        "fabric-26.3" = _ajGIdU6a;
         "pkg-1.4.2" = _yDpjcFAV;
         "pkg-2.1.0" = _HS74QU7p;
         "pkg-3.0.1" = _2ucfpYoI;
@@ -277,7 +284,8 @@ let
         "pkg-3.4.3" = _4KxcvEpi;
         "pkg-4.0.0" = _TPlalLmt;
         "pkg-4.0.1" = _gHkDVQJe;
-        "default" = _gHkDVQJe;
+        "pkg-4.1.0" = _ajGIdU6a;
+        "default" = _ajGIdU6a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-portals";

@@ -81,6 +81,11 @@ let
             "file" = "graveht-0.6.0.jar";
             "hash" = "sha512-G4t0mE6KVogWwmfTrP0QqVAk6xrizf8UaosmSQWLExKeNgYyrw8LvK2IHGR6tAbC6K5EfNMJTKFk+3EaGmZpPg==";
         };
+        _sETPY46e = {
+            "id" = "sETPY46e";
+            "file" = "graveht-0.6.1.jar";
+            "hash" = "sha512-5IW2jqfaTuoslsh1TxyhEKzqzcQtLYqUqpoixXprvlzOvTtw3pE6yReie3Ywc4ltizhWY11Q2nM81nPmFLxHVA==";
+        };
     in {
         "IlMqnnX5" = _IlMqnnX5;
         "h3Whlrmy" = _h3Whlrmy;
@@ -98,8 +103,9 @@ let
         "ww9oEGEx" = _ww9oEGEx;
         "HXngTClx" = _HXngTClx;
         "tQuc2WpB" = _tQuc2WpB;
+        "sETPY46e" = _sETPY46e;
         "fabric-1.20.1" = _cjL4iDnY;
-        "forge-1.20.1" = _tQuc2WpB;
+        "forge-1.20.1" = _sETPY46e;
         "neoforge-1.20.1" = _KMWRUYSW;
         "pkg-0.1.0" = _h3Whlrmy;
         "pkg-0.1.1" = _vpkgnq3q;
@@ -112,7 +118,8 @@ let
         "pkg-0.5.0" = _ww9oEGEx;
         "pkg-0.5.1" = _HXngTClx;
         "pkg-0.6.0" = _tQuc2WpB;
-        "default" = _tQuc2WpB;
+        "pkg-0.6.1" = _sETPY46e;
+        "default" = _sETPY46e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gravestone-herotime";

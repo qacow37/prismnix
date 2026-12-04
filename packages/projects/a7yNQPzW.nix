@@ -671,6 +671,31 @@ let
             "file" = "projectexpansion-1.21.1-2.0.0.jar";
             "hash" = "sha512-fmw2ygCYbfwQm+ooLd5kj8m36CDkJAY/yooQ1W8TcwXgcpuCsVAJABphgTEhzyuGa8OI8B1M1gXqfAjr9sykQw==";
         };
+        _I63a7kkh = {
+            "id" = "I63a7kkh";
+            "file" = "projectexpansion-1.16.5-2.0.1.jar";
+            "hash" = "sha512-htzmqRYRNLoLRtFy+ruI5X+GIk5eTPuKtjuGTS+B595+eFnnZ/uva2wBe/7eBOIIK/k+QAezJQoFDwmOYRXEFA==";
+        };
+        _GgVpp2qm = {
+            "id" = "GgVpp2qm";
+            "file" = "projectexpansion-1.18.2-2.0.1.jar";
+            "hash" = "sha512-a8ZC8o7RqHyWgXWngqGPVoCF9bNRx4+OSbFVX2AV2MIm85KqP4mOR3oaf8bHJYohnW/FDaNig0qbrHvSggD/2w==";
+        };
+        _b05N1nk8 = {
+            "id" = "b05N1nk8";
+            "file" = "projectexpansion-1.19.2-2.0.1.jar";
+            "hash" = "sha512-1tplwdtYF8OhvOHd4uI4Pm+UifEDDtFmntv56DUgE0SKZa81Eh5eYVw5N+uTokhgahlxG8SpyX4OkJ/JdaaJkA==";
+        };
+        _b5UTHkn6 = {
+            "id" = "b5UTHkn6";
+            "file" = "projectexpansion-1.20.1-2.0.1.jar";
+            "hash" = "sha512-zLgMrK4j/t8Bp53J2wBKW2YDJ5/jl5Cn9Ls9kmNwAqf3jBxnhO/+J3XqWMLC5lm9/wVagdGJdQZz8hj0qYFRbg==";
+        };
+        _1s4psqCj = {
+            "id" = "1s4psqCj";
+            "file" = "projectexpansion-1.21.1-2.0.1.jar";
+            "hash" = "sha512-g9WeaqyeYoWxCV2jYh6QsKyQwZT+cqOj7+m1tqm/SNusI02p3t6HDYGq2pjtMepKqF0SWCzeNNzZvlMFoEJyBw==";
+        };
     in {
         "rUfWjOr3" = _rUfWjOr3;
         "fsSXzcTC" = _fsSXzcTC;
@@ -806,12 +831,17 @@ let
         "gbqEfEAw" = _gbqEfEAw;
         "jP7CqU7T" = _jP7CqU7T;
         "1tZ6jLZC" = _1tZ6jLZC;
-        "forge-1.16" = _pCXqV5nx;
-        "forge-1.16.1" = _pCXqV5nx;
-        "forge-1.16.2" = _pCXqV5nx;
-        "forge-1.16.3" = _pCXqV5nx;
-        "forge-1.16.4" = _pCXqV5nx;
-        "forge-1.16.5" = _pCXqV5nx;
+        "I63a7kkh" = _I63a7kkh;
+        "GgVpp2qm" = _GgVpp2qm;
+        "b05N1nk8" = _b05N1nk8;
+        "b5UTHkn6" = _b5UTHkn6;
+        "1s4psqCj" = _1s4psqCj;
+        "forge-1.16" = _I63a7kkh;
+        "forge-1.16.1" = _I63a7kkh;
+        "forge-1.16.2" = _I63a7kkh;
+        "forge-1.16.3" = _I63a7kkh;
+        "forge-1.16.4" = _I63a7kkh;
+        "forge-1.16.5" = _I63a7kkh;
         "forge-1.15" = _zzuo8L3N;
         "forge-1.15.1" = _zzuo8L3N;
         "forge-1.15.2" = _zzuo8L3N;
@@ -820,10 +850,10 @@ let
         "forge-1.14.2" = _c6eI9Ebc;
         "forge-1.14.3" = _c6eI9Ebc;
         "forge-1.14.4" = _c6eI9Ebc;
-        "forge-1.18.2" = _ot3w9GM3;
-        "forge-1.19.2" = _gbqEfEAw;
-        "forge-1.20.1" = _jP7CqU7T;
-        "neoforge-1.21.1" = _1tZ6jLZC;
+        "forge-1.18.2" = _GgVpp2qm;
+        "forge-1.19.2" = _b05N1nk8;
+        "forge-1.20.1" = _b5UTHkn6;
+        "neoforge-1.21.1" = _1s4psqCj;
         "pkg-1.0.0" = _rUfWjOr3;
         "pkg-1.0.1" = _fsSXzcTC;
         "pkg-1.0.2" = _2Gnq90Iw;
@@ -958,7 +988,12 @@ let
         "pkg-1.19.2-2.0.0" = _gbqEfEAw;
         "pkg-1.20.1-2.0.0" = _jP7CqU7T;
         "pkg-1.21.1-2.0.0" = _1tZ6jLZC;
-        "default" = _1tZ6jLZC;
+        "pkg-1.16.5-2.0.1" = _I63a7kkh;
+        "pkg-1.18.2-2.0.1" = _GgVpp2qm;
+        "pkg-1.19.2-2.0.1" = _b05N1nk8;
+        "pkg-1.20.1-2.0.1" = _b5UTHkn6;
+        "pkg-1.21.1-2.0.1" = _1s4psqCj;
+        "default" = _1s4psqCj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "project-expansion";

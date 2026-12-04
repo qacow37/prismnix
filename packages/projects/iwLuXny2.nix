@@ -131,6 +131,11 @@ let
             "file" = "cozycafe-2.9-1.21.1.jar";
             "hash" = "sha512-BZTCxZ7O21J3nN1HuoFW1NU7gNWu8hxsLxKb1e+L6jm/Hs2xXflw4/JoceiCZXkDHuEiSryQYEUHza+tTs3FCA==";
         };
+        _jHhdQTmZ = {
+            "id" = "jHhdQTmZ";
+            "file" = "cozycafe-2.10-1.21.1.jar";
+            "hash" = "sha512-RDp1FG+5FCtACg5+jX73A8FrJHEY7D9PeSNXqqpwZR4L3Jkn8/y62TXr+AAoLxSHHyW1k5VNM/pUdFa3tO7Zmw==";
+        };
     in {
         "jze2fePg" = _jze2fePg;
         "3Vkooecv" = _3Vkooecv;
@@ -158,8 +163,9 @@ let
         "Bi585HOh" = _Bi585HOh;
         "sa8eUwnv" = _sa8eUwnv;
         "adDm1XC1" = _adDm1XC1;
+        "jHhdQTmZ" = _jHhdQTmZ;
         "forge-1.20.1" = _Fa2RZlGd;
-        "neoforge-1.21.1" = _adDm1XC1;
+        "neoforge-1.21.1" = _jHhdQTmZ;
         "neoforge-1.20.1" = _sa8eUwnv;
         "pkg-1.0" = _jze2fePg;
         "pkg-1.1" = _3Vkooecv;
@@ -187,7 +193,8 @@ let
         "pkg-2.7-1.21.1" = _Bi585HOh;
         "pkg-2.8-1.21.1" = _sa8eUwnv;
         "pkg-2.9-1.21.1" = _adDm1XC1;
-        "default" = _adDm1XC1;
+        "pkg-2.10-1.21.1" = _jHhdQTmZ;
+        "default" = _jHhdQTmZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cozycafe";

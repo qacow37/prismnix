@@ -266,6 +266,11 @@ let
             "file" = "craft-engine-bukkit-plugin-26.11.jar";
             "hash" = "sha512-yiJlRw+OdUtpIYCMql0ADe3N0P6KGOFsAlxW521Nv4b2pBfJAdyx52nB9HsvoNnr0AZjuyi0knxT+/xFdk7ipw==";
         };
+        _jIzwqrN6 = {
+            "id" = "jIzwqrN6";
+            "file" = "craft-engine-geyser-extension-26.11.jar";
+            "hash" = "sha512-vj9cuI3gyXrh6j2REwkcR7xTIHBq0ONRxCz+7iUFz69XWARfAW4heqwt9CqXj/3CW5o+nOfAA52F1ji81TO0Lw==";
+        };
     in {
         "XOmPceqX" = _XOmPceqX;
         "OktNyJzh" = _OktNyJzh;
@@ -320,6 +325,7 @@ let
         "kdXqPU2z" = _kdXqPU2z;
         "L1AtPEWP" = _L1AtPEWP;
         "dyqwKICH" = _dyqwKICH;
+        "jIzwqrN6" = _jIzwqrN6;
         "folia-1.20" = _L1AtPEWP;
         "folia-1.20.1" = _L1AtPEWP;
         "folia-1.20.2" = _L1AtPEWP;
@@ -402,6 +408,30 @@ let
         "bukkit-26.1.2" = _dyqwKICH;
         "bukkit-26.2" = _dyqwKICH;
         "bukkit-26.3" = _dyqwKICH;
+        "geyser-26.3" = _jIzwqrN6;
+        "geyser-26.2" = _jIzwqrN6;
+        "geyser-26.1.2" = _jIzwqrN6;
+        "geyser-26.1.1" = _jIzwqrN6;
+        "geyser-26.1" = _jIzwqrN6;
+        "geyser-1.21.11" = _jIzwqrN6;
+        "geyser-1.21.5" = _jIzwqrN6;
+        "geyser-1.20.6" = _jIzwqrN6;
+        "geyser-1.20" = _jIzwqrN6;
+        "geyser-1.20.5" = _jIzwqrN6;
+        "geyser-1.21.10" = _jIzwqrN6;
+        "geyser-1.21.4" = _jIzwqrN6;
+        "geyser-1.21.9" = _jIzwqrN6;
+        "geyser-1.21.3" = _jIzwqrN6;
+        "geyser-1.20.4" = _jIzwqrN6;
+        "geyser-1.20.3" = _jIzwqrN6;
+        "geyser-1.21.2" = _jIzwqrN6;
+        "geyser-1.21.8" = _jIzwqrN6;
+        "geyser-1.21.7" = _jIzwqrN6;
+        "geyser-1.21.1" = _jIzwqrN6;
+        "geyser-1.20.2" = _jIzwqrN6;
+        "geyser-1.20.1" = _jIzwqrN6;
+        "geyser-1.21" = _jIzwqrN6;
+        "geyser-1.21.6" = _jIzwqrN6;
         "pkg-0.0.48" = _XOmPceqX;
         "pkg-0.0.49" = _OktNyJzh;
         "pkg-0.0.50" = _i72l4oUX;
@@ -443,8 +473,8 @@ let
         "pkg-26.9" = _UoMOLYlE;
         "pkg-26.9.1" = _prX5nH7G;
         "pkg-26.9.2" = _kdXqPU2z;
-        "pkg-26.11" = _dyqwKICH;
-        "default" = _dyqwKICH;
+        "pkg-26.11" = _jIzwqrN6;
+        "default" = _jIzwqrN6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftengine";
