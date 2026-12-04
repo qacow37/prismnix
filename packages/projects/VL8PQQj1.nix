@@ -26,12 +26,18 @@ let
             "file" = "whostoppedthemusic-1.2.0.jar";
             "hash" = "sha512-TFSpXTSH58f5B49bmBQd2Ap1hPkHwikwExaO/1xcfm9d7Y2CPD2HeHQySew5HbHkovaC0HonIz1G8y02d0HZxw==";
         };
+        _jbaVwhLC = {
+            "id" = "jbaVwhLC";
+            "file" = "whostoppedthemusic-1.3.0.jar";
+            "hash" = "sha512-X/fD6N2AdCfxm4bgtFKcbnH07XTbiq/IN7ojGMvGi4t1fSmRwSpEPnQKbRZI7TsxKB2oEVgF1kwtyI2bqmFhSQ==";
+        };
     in {
         "QHN2vc9e" = _QHN2vc9e;
         "B9FywhnW" = _B9FywhnW;
         "3KTSeAhl" = _3KTSeAhl;
         "MEQVMOQ0" = _MEQVMOQ0;
         "HgYTuuSA" = _HgYTuuSA;
+        "jbaVwhLC" = _jbaVwhLC;
         "fabric-1.21" = _QHN2vc9e;
         "fabric-1.21.1" = _QHN2vc9e;
         "fabric-1.21.2" = _QHN2vc9e;
@@ -44,9 +50,11 @@ let
         "fabric-1.21.9" = _QHN2vc9e;
         "fabric-1.21.10" = _QHN2vc9e;
         "fabric-1.21.11" = _QHN2vc9e;
-        "fabric-26.1.2" = _B9FywhnW;
-        "fabric-26.2" = _MEQVMOQ0;
-        "fabric-26.3" = _HgYTuuSA;
+        "fabric-26.1.2" = _jbaVwhLC;
+        "fabric-26.2" = _jbaVwhLC;
+        "fabric-26.3" = _jbaVwhLC;
+        "fabric-26.1" = _jbaVwhLC;
+        "fabric-26.1.1" = _jbaVwhLC;
         "neoforge-1.21" = _QHN2vc9e;
         "neoforge-1.21.1" = _QHN2vc9e;
         "neoforge-1.21.2" = _QHN2vc9e;
@@ -59,12 +67,18 @@ let
         "neoforge-1.21.9" = _QHN2vc9e;
         "neoforge-1.21.10" = _QHN2vc9e;
         "neoforge-1.21.11" = _QHN2vc9e;
+        "neoforge-26.1" = _jbaVwhLC;
+        "neoforge-26.3" = _jbaVwhLC;
+        "neoforge-26.2" = _jbaVwhLC;
+        "neoforge-26.1.2" = _jbaVwhLC;
+        "neoforge-26.1.1" = _jbaVwhLC;
         "pkg-1.0.0" = _QHN2vc9e;
         "pkg-1.1.1" = _B9FywhnW;
         "pkg-1.1.2" = _3KTSeAhl;
         "pkg-1.1.3" = _MEQVMOQ0;
         "pkg-1.2.0" = _HgYTuuSA;
-        "default" = _HgYTuuSA;
+        "pkg-1.3.0" = _jbaVwhLC;
+        "default" = _jbaVwhLC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "whostoppedthemusic";

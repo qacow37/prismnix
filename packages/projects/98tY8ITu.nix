@@ -286,6 +286,26 @@ let
             "file" = "first-steps-26x-3.00.jar";
             "hash" = "sha512-/cAnC/p++cY7VIYAAPDBAC+88ry6jRmSxDf0QB3TSZDkrTjZjdzWLbB1U7inkxNELkcR4cqgIOU8/bkTVscCqw==";
         };
+        _nBGiluSb = {
+            "id" = "nBGiluSb";
+            "file" = "first-steps-4.00.jar";
+            "hash" = "sha512-B1zakm67Zu5Vy/yL0a1svK7LlOZPZSMD4B2i74cx/pqeO1n7aUsS/xnan7YKi6JYZ7nlgoAnTGeYcko351RGrQ==";
+        };
+        _NuTpZ2c4 = {
+            "id" = "NuTpZ2c4";
+            "file" = "first-steps-4.00.jar";
+            "hash" = "sha512-XnKNHJkzxJrgoD3WRTZ45P6xWe3O7ddAdBqQntwhptS0y5agfsL8IcW0wTpull4n+4WP0aZ1//K4Oeqt5dLd8Q==";
+        };
+        _11sMezhG = {
+            "id" = "11sMezhG";
+            "file" = "firststeps-forge-1.20-4.00.jar";
+            "hash" = "sha512-6CybHYjRY13AiK+GcLn/k6LZDLhf+uNL4AcvY43ohJGRs1x6iqjnX7qKpV4opHDkh51/cjxCex/lvEpvYyZChQ==";
+        };
+        _WEyZzj9h = {
+            "id" = "WEyZzj9h";
+            "file" = "first-steps-26x-4.00.jar";
+            "hash" = "sha512-dTJ3glHXlOaYjD0ZHnyPkTMLLiUAB5bU9els16MEWwLMcnFjHGnjWukMlWlKWL6ph/R6kVus9j8lt9j6yNDl3A==";
+        };
     in {
         "aUmXKtjQ" = _aUmXKtjQ;
         "JV7GwuNz" = _JV7GwuNz;
@@ -344,21 +364,25 @@ let
         "s5HWazDB" = _s5HWazDB;
         "aJmrGrbC" = _aJmrGrbC;
         "i6T9bHja" = _i6T9bHja;
+        "nBGiluSb" = _nBGiluSb;
+        "NuTpZ2c4" = _NuTpZ2c4;
+        "11sMezhG" = _11sMezhG;
+        "WEyZzj9h" = _WEyZzj9h;
         "fabric-1.21" = _Osupe7AD;
         "fabric-1.21.1" = _Osupe7AD;
         "fabric-1.21.2" = _zzaGMzKG;
         "fabric-1.21.3" = _zzaGMzKG;
         "fabric-1.21.4" = _zzaGMzKG;
         "fabric-1.21.5" = _zzaGMzKG;
-        "fabric-1.21.6" = _pKMwAscd;
-        "fabric-1.21.7" = _pKMwAscd;
-        "fabric-1.21.8" = _pKMwAscd;
-        "fabric-1.21.9" = _pKMwAscd;
-        "fabric-1.21.10" = _pKMwAscd;
-        "fabric-1.21.11" = _s5HWazDB;
-        "fabric-26.1" = _i6T9bHja;
-        "fabric-26.1.1" = _i6T9bHja;
-        "fabric-26.1.2" = _i6T9bHja;
+        "fabric-1.21.6" = _nBGiluSb;
+        "fabric-1.21.7" = _nBGiluSb;
+        "fabric-1.21.8" = _nBGiluSb;
+        "fabric-1.21.9" = _nBGiluSb;
+        "fabric-1.21.10" = _nBGiluSb;
+        "fabric-1.21.11" = _NuTpZ2c4;
+        "fabric-26.1" = _WEyZzj9h;
+        "fabric-26.1.1" = _WEyZzj9h;
+        "fabric-26.1.2" = _WEyZzj9h;
         "fabric-1.20" = _ycENOck4;
         "fabric-1.20.1" = _ycENOck4;
         "fabric-1.20.2" = _ycENOck4;
@@ -400,7 +424,7 @@ let
         "fabric-26.2-pre-6" = _Jl5nAwRn;
         "fabric-26.2-rc-1" = _Jl5nAwRn;
         "fabric-26.2-rc-2" = _Jl5nAwRn;
-        "fabric-26.2" = _i6T9bHja;
+        "fabric-26.2" = _WEyZzj9h;
         "fabric-26.3-snapshot-1" = _EvmT36so;
         "fabric-26.3-snapshot-2" = _EvmT36so;
         "fabric-26.3-snapshot-3" = _EvmT36so;
@@ -411,7 +435,7 @@ let
         "fabric-26.3-snapshot-8" = _EvmT36so;
         "fabric-26.3-snapshot-9" = _EvmT36so;
         "fabric-26.3-snapshot-10" = _EvmT36so;
-        "fabric-26.3" = _i6T9bHja;
+        "fabric-26.3" = _WEyZzj9h;
         "fabric-26.4-snapshot-1" = _i6T9bHja;
         "fabric-26.4-snapshot-2" = _i6T9bHja;
         "fabric-26.4-pre-1" = _i6T9bHja;
@@ -423,12 +447,14 @@ let
         "fabric-26.4-snapshot-5" = _i6T9bHja;
         "fabric-26.4-snapshot-4" = _i6T9bHja;
         "fabric-26.4-snapshot-3" = _i6T9bHja;
-        "forge-1.20.1" = _aJmrGrbC;
-        "forge-1.20.2" = _aJmrGrbC;
-        "forge-1.20.3" = _aJmrGrbC;
-        "forge-1.20.4" = _aJmrGrbC;
-        "forge-1.20" = _aJmrGrbC;
+        "fabric-26.4-pre-3" = _WEyZzj9h;
+        "forge-1.20.1" = _11sMezhG;
+        "forge-1.20.2" = _11sMezhG;
+        "forge-1.20.3" = _11sMezhG;
+        "forge-1.20.4" = _11sMezhG;
+        "forge-1.20" = _11sMezhG;
         "forge-1.20.5" = _oBaH5iAs;
+        "forge-1.20.6" = _11sMezhG;
         "neoforge-1.20.1" = _o54DbCYu;
         "neoforge-1.20.2" = _o54DbCYu;
         "neoforge-1.20.3" = _o54DbCYu;
@@ -464,7 +490,8 @@ let
         "pkg-2.25" = _EvmT36so;
         "pkg-2.30" = _EfkdaaQ6;
         "pkg-3.00" = _i6T9bHja;
-        "default" = _i6T9bHja;
+        "pkg-4.00" = _WEyZzj9h;
+        "default" = _WEyZzj9h;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "first-step-mod";

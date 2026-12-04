@@ -141,6 +141,26 @@ let
             "file" = "tacz_turrets-neoforge-4.4.1-1.21.1.jar";
             "hash" = "sha512-OvAT1oND1mYKs6sPSq81dbtuFz/x8Sqevla7GoTkH9r2mGzRN99VpKDQvfraGwLTVHNxy0KxeFa6MRv2Gq0trg==";
         };
+        _g9aRxGlM = {
+            "id" = "g9aRxGlM";
+            "file" = "tacz_turrets-forge-4.5.0-1.20.1.jar";
+            "hash" = "sha512-CQVkYYcRa/MiUwfLbWEIlwvF9ZXDQJAkSBYkDbGKTXYMn1C8bltZspoClaQhNxfoBMFHCi7LU4Cen3Bq8DEAbA==";
+        };
+        _E3gZmVV7 = {
+            "id" = "E3gZmVV7";
+            "file" = "tacz_turrets-neoforge-4.5.0-1.21.1.jar";
+            "hash" = "sha512-Du0k9eDjENlNv3dMECcRNH/qdCXd6PndS0V5fH0hBJaISy8+TszBr7DziiECVjD1Aka2QCWJ3e7r4/3bI0dSaA==";
+        };
+        _bO3dSfCz = {
+            "id" = "bO3dSfCz";
+            "file" = "tacz_turrets-forge-4.6.0-1.20.1.jar";
+            "hash" = "sha512-xgTIW2T6zA4y15x7GpXd0ct289ZL9rloCewBoZbmjLNVL7JJ+lra3oCTgYwtjouHjttUlpqV9EJyirW4NGlADw==";
+        };
+        _iITI0HqJ = {
+            "id" = "iITI0HqJ";
+            "file" = "tacz_turrets-neoforge-4.6.0-1.21.1.jar";
+            "hash" = "sha512-lUFDEKF/6ZVlg2aEigXT3WhnoIhYZz0GxF2qI7SCueWpXOwsFQ2ErJDRLa25UxEZ3CHlMVIE6B0XcN5t+hUMnQ==";
+        };
     in {
         "Jr7OcD41" = _Jr7OcD41;
         "IyYOU04x" = _IyYOU04x;
@@ -170,13 +190,17 @@ let
         "vHWDIMtn" = _vHWDIMtn;
         "dHiOlCy0" = _dHiOlCy0;
         "twlB19oV" = _twlB19oV;
-        "forge-1.20.1" = _dHiOlCy0;
+        "g9aRxGlM" = _g9aRxGlM;
+        "E3gZmVV7" = _E3gZmVV7;
+        "bO3dSfCz" = _bO3dSfCz;
+        "iITI0HqJ" = _iITI0HqJ;
+        "forge-1.20.1" = _bO3dSfCz;
         "forge-1.20.2" = _tFuhu3A1;
         "forge-1.20.3" = _tFuhu3A1;
         "forge-1.20.4" = _tFuhu3A1;
         "forge-1.20.5" = _tFuhu3A1;
         "forge-1.20.6" = _tFuhu3A1;
-        "neoforge-1.21.1" = _twlB19oV;
+        "neoforge-1.21.1" = _iITI0HqJ;
         "pkg-1.0.0" = _Jr7OcD41;
         "pkg-1.0.1" = _IyYOU04x;
         "pkg-1.0.2" = _Dov1O8kL;
@@ -194,7 +218,9 @@ let
         "pkg-4.3.1" = _DgXCIKil;
         "pkg-4.4.0" = _vHWDIMtn;
         "pkg-4.4.1" = _twlB19oV;
-        "default" = _twlB19oV;
+        "pkg-4.5.0" = _E3gZmVV7;
+        "pkg-4.6.0" = _iITI0HqJ;
+        "default" = _iITI0HqJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-turrets";

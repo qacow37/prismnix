@@ -851,6 +851,21 @@ let
             "file" = "waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1.jar";
             "hash" = "sha512-CyNGp8zQfnx48CQ/F3g2aPDSg40MDWMxq107ME3OzhHolGfzdaePXFyaBPfPku7uRMhHakHWdtQ4RlYUew1GbA==";
         };
+        _6bQRPda5 = {
+            "id" = "6bQRPda5";
+            "file" = "waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.2.jar";
+            "hash" = "sha512-7LYp40hcFLZaE87PCbj64sZ9TQWhjmf4vSBIhj0iWO80lvRIWS9ZzPC+UlIKVICjoQJwxYh5rn47Hsz9OeOGFg==";
+        };
+        _k9CuyOlM = {
+            "id" = "k9CuyOlM";
+            "file" = "waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar";
+            "hash" = "sha512-2cszlqCjMxfYYiohQl6FoleSSSRX7dbzgjUJSwsgoxD+B8/ZDqNoMHuJfWaE5eqsJoi+a81ffppC0buCnMC9NQ==";
+        };
+        _HVsIUeRZ = {
+            "id" = "HVsIUeRZ";
+            "file" = "waterframes-FORGE-mc1.20.1-v3.0.0-alpha.2.jar";
+            "hash" = "sha512-LLa/PRTaY61CpwOECVE5Oyd4nOCRy12ZsXljbK6iW7wUf7JhFt+icQ4vZQ03TujZPDP0Qcr0zs9LDCXl2oHQug==";
+        };
     in {
         "HG7dJiVF" = _HG7dJiVF;
         "g4Fn2mpW" = _g4Fn2mpW;
@@ -1022,15 +1037,18 @@ let
         "e2ivSMRA" = _e2ivSMRA;
         "3q7i6sG3" = _3q7i6sG3;
         "x4NIeL4U" = _x4NIeL4U;
+        "6bQRPda5" = _6bQRPda5;
+        "k9CuyOlM" = _k9CuyOlM;
+        "HVsIUeRZ" = _HVsIUeRZ;
         "forge-1.18.2" = _NJOd2ZT1;
-        "forge-1.20.1" = _e2ivSMRA;
+        "forge-1.20.1" = _HVsIUeRZ;
         "forge-1.19.2" = _xUNWOHUA;
         "neoforge-1.20.1" = _xOk9ExQQ;
-        "neoforge-1.21.1" = _3q7i6sG3;
+        "neoforge-1.21.1" = _k9CuyOlM;
         "neoforge-1.21.4" = _2FWvdJeH;
         "neoforge-1.21.5" = _MdLXtzXS;
         "fabric-1.20.1" = _arCNnrup;
-        "fabric-1.21.1" = _x4NIeL4U;
+        "fabric-1.21.1" = _6bQRPda5;
         "fabric-1.21.5" = _TEeONfYV;
         "fabric-1.21.8" = _NZ7DzgQG;
         "pkg-1.18.2-2.0.0-beta1" = _HG7dJiVF;
@@ -1200,7 +1218,10 @@ let
         "pkg-FORGE-mc1.20.1-v2.2.0-beta.6" = _e2ivSMRA;
         "pkg-NEOFORGE-mc1.21.1-v3.0.0-alpha.1" = _3q7i6sG3;
         "pkg-FABRIC-mc1.21.1-v3.0.0-alpha.1" = _x4NIeL4U;
-        "default" = _x4NIeL4U;
+        "pkg-FABRIC-mc1.21.1-v3.0.0-alpha.2" = _6bQRPda5;
+        "pkg-NEOFORGE-mc1.21.1-v3.0.0-alpha.2" = _k9CuyOlM;
+        "pkg-FORGE-mc1.20.1-v3.0.0-alpha.2" = _HVsIUeRZ;
+        "default" = _HVsIUeRZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "waterframes";

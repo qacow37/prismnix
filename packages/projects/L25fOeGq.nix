@@ -476,6 +476,21 @@ let
             "file" = "customizableelytra-fabric-2.2.9+26.2.jar";
             "hash" = "sha512-MJCohIei2viGyqAW+WWTOjPQ/xeM0TeRSf+xlm3WnP3D7ByorNU3RB4OlPHXFqSlYOke0ZmS2JiGqp4YVl3xdg==";
         };
+        _3DdOMOW4 = {
+            "id" = "3DdOMOW4";
+            "file" = "customizableelytra-fabric-2.2.10+26.3.jar";
+            "hash" = "sha512-REDvBP7CtPvjABoXnI9tqt+AE2yhBz/EI2VZX1TRMnRcBseD/+8QlWIvDa4XnCU/zsZwo4p0AzsGnanCswwigw==";
+        };
+        _N2ARVXJ8 = {
+            "id" = "N2ARVXJ8";
+            "file" = "customizableelytra-forge-2.2.10+26.3.jar";
+            "hash" = "sha512-7sT87Y3gZ6ZQ9/8zxuu+H4gseZuXLOO94+pYeZmgOuqMqOmyprx/aD8IepsjdtRDGkZLLKy4jp+jiizW/0rvUQ==";
+        };
+        _O9GIbZ5z = {
+            "id" = "O9GIbZ5z";
+            "file" = "customizableelytra-neoforge-2.2.10+26.3.jar";
+            "hash" = "sha512-JHYg1gaPB9m8z5a0T+BKTw1vES7v+Gz9oFWhRu3C/+6/OvmtlLsgWc8gTT+RMTKLbNfwNI053XPX0PCdXcBeNA==";
+        };
     in {
         "WqS8jX7m" = _WqS8jX7m;
         "pqpsxm6U" = _pqpsxm6U;
@@ -572,6 +587,9 @@ let
         "nwSUFfUz" = _nwSUFfUz;
         "MOWZS93M" = _MOWZS93M;
         "r68B1m5G" = _r68B1m5G;
+        "3DdOMOW4" = _3DdOMOW4;
+        "N2ARVXJ8" = _N2ARVXJ8;
+        "O9GIbZ5z" = _O9GIbZ5z;
         "forge-1.16.4" = _WqS8jX7m;
         "forge-1.16.5" = _WqS8jX7m;
         "forge-1.17.1" = _pqpsxm6U;
@@ -598,6 +616,7 @@ let
         "forge-26.1.1" = _ianWcyjB;
         "forge-26.1.2" = _ianWcyjB;
         "forge-26.2" = _nwSUFfUz;
+        "forge-26.3" = _N2ARVXJ8;
         "fabric-1.18" = _Clggjxjn;
         "fabric-1.18.1" = _Clggjxjn;
         "fabric-1.18.2" = _Clggjxjn;
@@ -624,6 +643,7 @@ let
         "fabric-26.1.1" = _WHSqizTm;
         "fabric-26.1.2" = _WHSqizTm;
         "fabric-26.2" = _r68B1m5G;
+        "fabric-26.3" = _3DdOMOW4;
         "quilt-1.20" = _GWVuDW31;
         "quilt-1.20.1" = _GWVuDW31;
         "neoforge-1.20.2" = _LnDOkvb7;
@@ -641,6 +661,7 @@ let
         "neoforge-26.1.1" = _4UhgWUyU;
         "neoforge-26.1.2" = _4UhgWUyU;
         "neoforge-26.2" = _MOWZS93M;
+        "neoforge-26.3" = _O9GIbZ5z;
         "pkg-forge-1.6.1-1.16.4" = _WqS8jX7m;
         "pkg-forge-1.6.2-1.17.1" = _pqpsxm6U;
         "pkg-forge-1.6.6-1.18.2" = _aFyarNVu;
@@ -736,7 +757,10 @@ let
         "pkg-forge-2.2.9+26.2" = _nwSUFfUz;
         "pkg-neoforge-2.2.9+26.2" = _MOWZS93M;
         "pkg-fabric-2.2.9+26.2" = _r68B1m5G;
-        "default" = _r68B1m5G;
+        "pkg-fabric-2.2.10+26.3" = _3DdOMOW4;
+        "pkg-forge-2.2.10+26.3" = _N2ARVXJ8;
+        "pkg-neoforge-2.2.10+26.3" = _O9GIbZ5z;
+        "default" = _O9GIbZ5z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "customizable-elytra";

@@ -7751,6 +7751,26 @@ let
             "file" = "azurelib-neo-26.3-4.1.11.jar";
             "hash" = "sha512-jcrLAblVpxZX8omSZgSXCLYLIGtNfVKLFmSWQ8i9jD8ZtmOoNt2Nd/o6sQ0ERUuVrDb2JfCdnMC7Ibz0oByDog==";
         };
+        _kcDbT4Kf = {
+            "id" = "kcDbT4Kf";
+            "file" = "azurelib-neo-26.1.2-4.1.0.jar";
+            "hash" = "sha512-oLpxr1MTnUtJlkZVQ6IKjQg+D7Rg+19MaAUR2r4o0fFLBIvire0GXVKPONfuSHeM59mudPl2W6JJs5qfCRJ6SQ==";
+        };
+        _OswJ8q4R = {
+            "id" = "OswJ8q4R";
+            "file" = "azurelib-fabric-26.1.2-4.1.0.jar";
+            "hash" = "sha512-9/2OcFvc8UZM+uzyKfjW84IBugRf2I3iWwIGyLN5YSHCSepfG1/2dxh0X05c+YmBWdlFuRUZJM9hG0smzOwwvg==";
+        };
+        _FRQ1cJMY = {
+            "id" = "FRQ1cJMY";
+            "file" = "azurelib-fabric-26.1.2-4.1.1.jar";
+            "hash" = "sha512-YwtxpQCNI9JXdT8fWnVi3g7gRubwilAFms9JrOK3tNqi4tNsmnCd4PTIMny9P8V4VDrzaqiNWAW7imQngDIxwg==";
+        };
+        _S8RmLs5a = {
+            "id" = "S8RmLs5a";
+            "file" = "azurelib-neo-26.1.2-4.1.1.jar";
+            "hash" = "sha512-LayEdn/72rDUHfao2ZB5dp0oeRhCNLxtK32N/jiyLbPFTyHYLXa618nyRCaKDNtOs6mhAPR45CsnUcEOzdVFFg==";
+        };
     in {
         "LDZFNjki" = _LDZFNjki;
         "CgVj70jh" = _CgVj70jh;
@@ -9302,6 +9322,10 @@ let
         "Rle4Qf52" = _Rle4Qf52;
         "LFhBlyqJ" = _LFhBlyqJ;
         "nYNI1bdP" = _nYNI1bdP;
+        "kcDbT4Kf" = _kcDbT4Kf;
+        "OswJ8q4R" = _OswJ8q4R;
+        "FRQ1cJMY" = _FRQ1cJMY;
+        "S8RmLs5a" = _S8RmLs5a;
         "fabric-1.19.3" = _K4Xvektd;
         "fabric-1.19.2" = _taRtjO4z;
         "fabric-1.19.4" = _BeVP4sAJ;
@@ -9324,7 +9348,7 @@ let
         "fabric-1.15.2" = _m8neyxyz;
         "fabric-26.2" = _m9DsesH7;
         "fabric-26.3" = _LFhBlyqJ;
-        "fabric-26.1.2" = _qsmQ6h5w;
+        "fabric-26.1.2" = _FRQ1cJMY;
         "quilt-1.19.3" = _K4Xvektd;
         "quilt-1.19.2" = _taRtjO4z;
         "quilt-1.19.4" = _QsdEfOQ9;
@@ -9362,7 +9386,7 @@ let
         "neoforge-1.21.1" = _Rle4Qf52;
         "neoforge-26.2" = _UHARQf74;
         "neoforge-26.3" = _nYNI1bdP;
-        "neoforge-26.1.2" = _jNzQty6R;
+        "neoforge-26.1.2" = _S8RmLs5a;
         "babric-b1.7.3" = _f9CF2bn6;
         "ornithe-b1.7.3" = _BzNL18t8;
         "pkg-1.0.0" = _a5McIVrF;
@@ -9658,11 +9682,11 @@ let
         "pkg-4.0.6" = _UHARQf74;
         "pkg-1.1.0" = _6ao3TRkW;
         "pkg-3.3.0" = _C4vlMpLN;
-        "pkg-4.1.0" = _zEvVhCEo;
+        "pkg-4.1.0" = _OswJ8q4R;
         "pkg-1.1.1" = _7N3wPjpG;
         "pkg-1.1.2" = _E26ljzuK;
         "pkg-3.3.1" = _Ttvv236U;
-        "pkg-4.1.1" = _7T9nklyi;
+        "pkg-4.1.1" = _S8RmLs5a;
         "pkg-1.1.3" = _A71UBBYK;
         "pkg-3.3.2" = _CTO66r2R;
         "pkg-4.1.2" = _zmZqU1us;
@@ -9691,7 +9715,7 @@ let
         "pkg-1.1.11" = _Ayctl98F;
         "pkg-3.3.10" = _4J687ClM;
         "pkg-4.1.11" = _nYNI1bdP;
-        "default" = _nYNI1bdP;
+        "default" = _S8RmLs5a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "azurelib";

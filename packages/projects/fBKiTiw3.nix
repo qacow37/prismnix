@@ -46,6 +46,11 @@ let
             "file" = "createrelicsplus-1.5.2.jar";
             "hash" = "sha512-LCT7UfABtIfVUKJPn8Y2exY6HK41HqhjXKOcLCbQXL0MqFmljC3drbYoAXtRoqmuIl2SKKyZ90QeL/m9Tv8qnQ==";
         };
+        _McnOjbuR = {
+            "id" = "McnOjbuR";
+            "file" = "createrelicsplus-1.6.0.jar";
+            "hash" = "sha512-jBgL0ZWSGSe4EgL1Daf0UljoptmUEfpqIdLfVcf0SIycd4gbLO/WQeopB0AhCFB2emndoI9g1sML9P3oTbv2hg==";
+        };
     in {
         "qXI4k7hA" = _qXI4k7hA;
         "BiWQ4FJb" = _BiWQ4FJb;
@@ -56,7 +61,8 @@ let
         "pBEYrlSz" = _pBEYrlSz;
         "RNgtDPBI" = _RNgtDPBI;
         "OE2A0KVn" = _OE2A0KVn;
-        "neoforge-1.21.1" = _OE2A0KVn;
+        "McnOjbuR" = _McnOjbuR;
+        "neoforge-1.21.1" = _McnOjbuR;
         "pkg-1.0.0" = _qXI4k7hA;
         "pkg-1.1.0" = _BiWQ4FJb;
         "pkg-1.1.1" = _o6PjSURk;
@@ -66,7 +72,8 @@ let
         "pkg-1.5.0" = _pBEYrlSz;
         "pkg-1.5.1" = _RNgtDPBI;
         "pkg-1.5.2" = _OE2A0KVn;
-        "default" = _OE2A0KVn;
+        "pkg-1.6.0" = _McnOjbuR;
+        "default" = _McnOjbuR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-relics-plus";

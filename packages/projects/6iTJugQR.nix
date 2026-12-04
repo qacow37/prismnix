@@ -1346,6 +1346,26 @@ let
             "file" = "amendments-1.21-2.3.2-fabric.jar";
             "hash" = "sha512-Pe9Jcc/v4f7LYu31XWDlh4Bx9EZ5KgTFH0DpM3jrGpUPmlphSwCdfxtTWzoFECND9PCCd6Sw1Z+mhXGAXt6x2A==";
         };
+        _MS1a6sh1 = {
+            "id" = "MS1a6sh1";
+            "file" = "amendments-1.21-2.3.3-neoforge.jar";
+            "hash" = "sha512-LsX3IfluC5EeCdjBAn6/BHo/JLbccZFGlpuIq7Fg32k2UBZ637SpmE38wsEKdK9J8j2u/wQl0f8+1TigiSWuzg==";
+        };
+        _SGtMiBnn = {
+            "id" = "SGtMiBnn";
+            "file" = "amendments-1.21-2.3.3-fabric.jar";
+            "hash" = "sha512-CmNdgKwY/QskB71Vp0Z8PbmbnbgATOOlLJZXKHzMct44W7ljuzMbBa1F/O7Xy59C5t6xvYThncFWieNEl++Dzg==";
+        };
+        _t6t9faTW = {
+            "id" = "t6t9faTW";
+            "file" = "amendments-1.21-2.3.4-fabric.jar";
+            "hash" = "sha512-4ePvgiyx+iYoD9TaiMvrABaTTozr1YUl4gjKzoV9WOB3emNfWSdeWRuJvLAihIIXTraMX6WkaIc0Ui6z+U0udA==";
+        };
+        _7Co35kkH = {
+            "id" = "7Co35kkH";
+            "file" = "amendments-1.21-2.3.4-neoforge.jar";
+            "hash" = "sha512-Na8o9S+co0S0CA+9O3CSHi3c65xliJK2UTmdmKOBqpbAn9EceBCCNR0VuvQmXgyr7K6m53P6uj+AJ9ePgG0NAw==";
+        };
     in {
         "piHq4eFz" = _piHq4eFz;
         "fRPMs6Kn" = _fRPMs6Kn;
@@ -1616,6 +1636,10 @@ let
         "LVgUciFY" = _LVgUciFY;
         "N34MGPWN" = _N34MGPWN;
         "M3JxqUwv" = _M3JxqUwv;
+        "MS1a6sh1" = _MS1a6sh1;
+        "SGtMiBnn" = _SGtMiBnn;
+        "t6t9faTW" = _t6t9faTW;
+        "7Co35kkH" = _7Co35kkH;
         "forge-1.20" = _piHq4eFz;
         "forge-1.20.1" = _nJORWvdh;
         "forge-1.20.2" = _piHq4eFz;
@@ -1623,10 +1647,10 @@ let
         "forge-1.20.4" = _piHq4eFz;
         "fabric-1.20.1" = _Rk9Vg3PM;
         "fabric-1.21" = _4XziKHCP;
-        "fabric-1.21.1" = _M3JxqUwv;
+        "fabric-1.21.1" = _t6t9faTW;
         "fabric-26.1.2" = _z9vhnQJm;
         "neoforge-1.21" = _8xf6Wpxs;
-        "neoforge-1.21.1" = _N34MGPWN;
+        "neoforge-1.21.1" = _7Co35kkH;
         "neoforge-26.1.2" = _J9nmCaMC;
         "pkg-1.20-1.0.6" = _piHq4eFz;
         "pkg-1.20-1.0.7" = _El6SZ8Ko;
@@ -1784,7 +1808,9 @@ let
         "pkg-26.1.2-3.1.0" = _z9vhnQJm;
         "pkg-1.21-2.3.1" = _LVgUciFY;
         "pkg-1.21-2.3.2" = _M3JxqUwv;
-        "default" = _M3JxqUwv;
+        "pkg-1.21-2.3.3" = _SGtMiBnn;
+        "pkg-1.21-2.3.4" = _7Co35kkH;
+        "default" = _7Co35kkH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "amendments";

@@ -231,6 +231,11 @@ let
             "file" = "BLAST-neoforge-1.14-26.2.jar";
             "hash" = "sha512-lrHFFoIoI3Gp1hH9/8nbxYi/P950/uKKnNsKbjS1K4E8+aX4+GGlVCzuRDP59lFYfi2I/wVtwjy1m96Vyb8XQA==";
         };
+        _KW7CjTOp = {
+            "id" = "KW7CjTOp";
+            "file" = "BLAST-fabric-1.14.1-26.3.jar";
+            "hash" = "sha512-us1tKiwtPFW3DT1InXMfXb9GqJCQYgtHAGIsLZZtwyeRiQ/GOrndtOkG2pTfH1cPZCKSXF+Il5haHwnN84a8NQ==";
+        };
     in {
         "4vi59LgI" = _4vi59LgI;
         "pSmVu2ni" = _pSmVu2ni;
@@ -278,6 +283,7 @@ let
         "mlLn4vSd" = _mlLn4vSd;
         "dPNIO9HH" = _dPNIO9HH;
         "YhiOcDsa" = _YhiOcDsa;
+        "KW7CjTOp" = _KW7CjTOp;
         "fabric-1.20.1" = _ojB3W9Gs;
         "fabric-1.14.4" = _j8wupN18;
         "fabric-1.15.1" = _r0xueyn0;
@@ -307,7 +313,7 @@ let
         "fabric-26.1" = _qf3ut26E;
         "fabric-26.1.2" = _qf3ut26E;
         "fabric-26.2" = _mlLn4vSd;
-        "fabric-26.3" = _dPNIO9HH;
+        "fabric-26.3" = _KW7CjTOp;
         "quilt-1.20.1" = _ojB3W9Gs;
         "quilt-1.19.2" = _vRxBeYJI;
         "quilt-1.21.1" = _EAEEXEF7;
@@ -370,7 +376,8 @@ let
         "pkg-1.14-26.1" = _33toGYmb;
         "pkg-1.14-26.2" = _YhiOcDsa;
         "pkg-1.14-26.3" = _dPNIO9HH;
-        "default" = _YhiOcDsa;
+        "pkg-1.14.1-26.3" = _KW7CjTOp;
+        "default" = _KW7CjTOp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blast";

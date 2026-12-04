@@ -666,6 +666,36 @@ let
             "file" = "turnbattle-2.1.7.jar";
             "hash" = "sha512-rCj6LC6V8K863So/oPR1pJzhZJGLNx+nLt0mtcZNBtGcArVGubomrIxboWrl3tTqeFq0t+11jNMpR4UJqwCS1A==";
         };
+        _s9ubteLU = {
+            "id" = "s9ubteLU";
+            "file" = "turnbattle-2.1.8.jar";
+            "hash" = "sha512-FwDl717JG9Ueh71Vbz4GW3lf8CPXHLe2wDz/7G7b2E4aUhQzjIaBgmcmXSfnTi8Pc+QX/8ogdncxctmac3AZbg==";
+        };
+        _Nnj6Bj8D = {
+            "id" = "Nnj6Bj8D";
+            "file" = "turnbattle-2.1.9.jar";
+            "hash" = "sha512-5FDJ2jZ4J6sDDMuqGEqaL2Pe1xELnTgzI5LlymU8RkJBacxBx/YRaiAnuwBwYu6+rOrKJXnKp84hSfHqkSVnKQ==";
+        };
+        _10kLgQBn = {
+            "id" = "10kLgQBn";
+            "file" = "turnbattle-2.1.10.jar";
+            "hash" = "sha512-Ua7l1UABmb58dJcc5JzKNCrj/CRQ6zY2oIdGwWmh/LyjZr5sXPvrpC0HjzV0NlL6sRi8QBg/uMzNVjLfUaUUIA==";
+        };
+        _nygIik9A = {
+            "id" = "nygIik9A";
+            "file" = "turnbattle-2.1.11.jar";
+            "hash" = "sha512-2e6nn3ayAgHjcG1HAVKwHCLrvTpM9HubWAXLTQejx2hdmtiul4eWFkCdxZ/fmYwb6LqaOTxfb6Aj5RJvgA2nbg==";
+        };
+        _elyfNv3r = {
+            "id" = "elyfNv3r";
+            "file" = "turnbattle-2.1.12.jar";
+            "hash" = "sha512-BdCqLzIHOak7gh2UYh9ABzt7dqQ0fJEteLG0Oubd3B12pZ0Sx7ulyOXOR4qIrT3ag02iQqyd24vuki2MKAtYhQ==";
+        };
+        _QLwzHxvu = {
+            "id" = "QLwzHxvu";
+            "file" = "turnbattle-2.1.13.jar";
+            "hash" = "sha512-RFdLEDIiYor/+GHK/NrBRYzrccjlJ1jM3DF03L8mYAc/tHVbq3/K/Iet7YRuhbezCzC/BdS/BqhKv6XO98dGlQ==";
+        };
     in {
         "p3YiWU15" = _p3YiWU15;
         "3ACyHjtD" = _3ACyHjtD;
@@ -800,8 +830,14 @@ let
         "x1V3hh5d" = _x1V3hh5d;
         "k4fXzUpx" = _k4fXzUpx;
         "6kkEYgPJ" = _6kkEYgPJ;
+        "s9ubteLU" = _s9ubteLU;
+        "Nnj6Bj8D" = _Nnj6Bj8D;
+        "10kLgQBn" = _10kLgQBn;
+        "nygIik9A" = _nygIik9A;
+        "elyfNv3r" = _elyfNv3r;
+        "QLwzHxvu" = _QLwzHxvu;
         "fabric-1.20.1" = _nadHIqFG;
-        "fabric-1.21.1" = _6kkEYgPJ;
+        "fabric-1.21.1" = _QLwzHxvu;
         "pkg-1.3.12" = _p3YiWU15;
         "pkg-1.3.15" = _3ACyHjtD;
         "pkg-1.3.16" = _AG8qDeiS;
@@ -931,7 +967,13 @@ let
         "pkg-2.1.5" = _x1V3hh5d;
         "pkg-2.1.6" = _k4fXzUpx;
         "pkg-2.1.7" = _6kkEYgPJ;
-        "default" = _6kkEYgPJ;
+        "pkg-2.1.8" = _s9ubteLU;
+        "pkg-2.1.9" = _Nnj6Bj8D;
+        "pkg-2.1.10" = _10kLgQBn;
+        "pkg-2.1.11" = _nygIik9A;
+        "pkg-2.1.12" = _elyfNv3r;
+        "pkg-2.1.13" = _QLwzHxvu;
+        "default" = _QLwzHxvu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "soulbound-turnbattle";

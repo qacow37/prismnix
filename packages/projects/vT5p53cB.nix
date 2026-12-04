@@ -396,6 +396,11 @@ let
             "file" = "catalyst-all-3.2.0.jar";
             "hash" = "sha512-Fg5leRHbE5onDBCAJP/vVhXRUuMBQCuNL49TIR+vfXpLRtgA57zr9i3LnkVk8IS/cSafKhSptZonN6pZ8QVeiQ==";
         };
+        _2Z9SHc0K = {
+            "id" = "2Z9SHc0K";
+            "file" = "catalyst-all-3.2.1.jar";
+            "hash" = "sha512-lA42j92Vam+SoAac52/a12P187Zkgyl3v65nvMVdyhM/Sv7usotjf0RIBpbJLlcEDpnHXllAAy9ijc2BZ18Whg==";
+        };
     in {
         "1ZYagGZM" = _1ZYagGZM;
         "mTpsxVtL" = _mTpsxVtL;
@@ -476,7 +481,8 @@ let
         "fp73tcgV" = _fp73tcgV;
         "tTvJNby0" = _tTvJNby0;
         "BsclKaLK" = _BsclKaLK;
-        "bta-babric-b1.7.3" = _BsclKaLK;
+        "2Z9SHc0K" = _2Z9SHc0K;
+        "bta-babric-b1.7.3" = _2Z9SHc0K;
         "babric-b1.7.3" = _4dKMkJpd;
         "fabric-b1.7.3" = _4dKMkJpd;
         "pkg-1.3.6" = _1ZYagGZM;
@@ -558,7 +564,8 @@ let
         "pkg-3.1.5" = _fp73tcgV;
         "pkg-3.1.6" = _tTvJNby0;
         "pkg-3.2.0" = _BsclKaLK;
-        "default" = _BsclKaLK;
+        "pkg-3.2.1" = _2Z9SHc0K;
+        "default" = _2Z9SHc0K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "catalyst";

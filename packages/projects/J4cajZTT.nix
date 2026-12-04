@@ -201,6 +201,11 @@ let
             "file" = "ModernArch v4.11.1 [26.3 - 26.4] [128x].zip";
             "hash" = "sha512-jVF8MDOwzXbELw53vPPcg5kVr8zlWsX/1ndk6BeFPh+6gc8BVEkV+vv27KxUG/dfd2VKIwdMVL6BEqYX5mYSZw==";
         };
+        _oGkXIMXY = {
+            "id" = "oGkXIMXY";
+            "file" = "ModernArch v4.13.1 [26.3 - 26.4] [128x].zip";
+            "hash" = "sha512-QcJ3oGJFQw6x2dCzIqTPiHPHmZbsx/iqgtfKMI5G8LtOAU4wmU9hiMYPnA7k+6Lnql3QdasbYCHtIqmaNt0PYQ==";
+        };
     in {
         "DcSMbwcH" = _DcSMbwcH;
         "xGSxlsJm" = _xGSxlsJm;
@@ -242,6 +247,7 @@ let
         "Z4WywPyy" = _Z4WywPyy;
         "V7mMLusx" = _V7mMLusx;
         "JEeKnMoP" = _JEeKnMoP;
+        "oGkXIMXY" = _oGkXIMXY;
         "minecraft-1.20.3" = _35IyPTHL;
         "minecraft-1.20.4" = _35IyPTHL;
         "minecraft-1.20.5" = _35IyPTHL;
@@ -262,7 +268,8 @@ let
         "minecraft-26.1.1" = _noJHxn6d;
         "minecraft-26.1.2" = _noJHxn6d;
         "minecraft-26.2" = _V7mMLusx;
-        "minecraft-26.3" = _JEeKnMoP;
+        "minecraft-26.3" = _oGkXIMXY;
+        "minecraft-26.4-pre-3" = _oGkXIMXY;
         "pkg-1" = _DcSMbwcH;
         "pkg-2" = _xGSxlsJm;
         "pkg-3" = _ltmShkrN;
@@ -302,7 +309,8 @@ let
         "pkg-4.5.2" = _Z4WywPyy;
         "pkg-4.7.2" = _V7mMLusx;
         "pkg-4.11.1" = _JEeKnMoP;
-        "default" = _JEeKnMoP;
+        "pkg-4.13.1" = _oGkXIMXY;
+        "default" = _oGkXIMXY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modernarch";

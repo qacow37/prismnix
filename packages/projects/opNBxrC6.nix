@@ -156,6 +156,16 @@ let
             "file" = "Extended-Storage-26.1.2-1.3.4.jar";
             "hash" = "sha512-xKSeKtnE1UiG71RghDwpp8DOurdOkbsa5v4debQgZgzRI3ngTpCeO+IvUkcXTGvlfZGB6qtNEuYrWEsAuBa8Ww==";
         };
+        _dctl4GaK = {
+            "id" = "dctl4GaK";
+            "file" = "Extended-Storage-26.1.2-1.3.4b.jar";
+            "hash" = "sha512-LM59QRU81oBXADcptJIyw3l1W7jZGtk4VacVOxgtLPeF7asltBrN0XyWZNZ3KYVitlfQW0lQfJCoLtheKhzXmg==";
+        };
+        _RhztwASR = {
+            "id" = "RhztwASR";
+            "file" = "Extended-Storage-1.21.1-1.3.4b.jar";
+            "hash" = "sha512-MG4Vc+uzAxmj+hiG17MUxsZE2z5gwOX3fAD2pKJRhel6B2eyAATsquHbFkWS0d7o7ifbVMpvFjuCbaA/Nqc6wA==";
+        };
     in {
         "Xj9Bo4Vu" = _Xj9Bo4Vu;
         "sWh3lqFi" = _sWh3lqFi;
@@ -188,12 +198,14 @@ let
         "kumjhGuu" = _kumjhGuu;
         "RxjPP2Hy" = _RxjPP2Hy;
         "uwL5etof" = _uwL5etof;
+        "dctl4GaK" = _dctl4GaK;
+        "RhztwASR" = _RhztwASR;
         "forge-1.20.1" = _kumjhGuu;
-        "neoforge-1.21.1" = _RxjPP2Hy;
-        "neoforge-26.1" = _uwL5etof;
-        "neoforge-26.1.1" = _uwL5etof;
-        "neoforge-26.1.2" = _uwL5etof;
-        "neoforge-26.2" = _uwL5etof;
+        "neoforge-1.21.1" = _RhztwASR;
+        "neoforge-26.1" = _dctl4GaK;
+        "neoforge-26.1.1" = _dctl4GaK;
+        "neoforge-26.1.2" = _dctl4GaK;
+        "neoforge-26.2" = _dctl4GaK;
         "fabric-1.20.1" = _OSOGhf2d;
         "pkg-1.1.0" = _Xj9Bo4Vu;
         "pkg-1.1.1" = _sWh3lqFi;
@@ -208,7 +220,8 @@ let
         "pkg-1.3.2" = _lvYeBsci;
         "pkg-1.3.3" = _qMCsr247;
         "pkg-1.3.4" = _uwL5etof;
-        "default" = _uwL5etof;
+        "pkg-1.3.4b" = _RhztwASR;
+        "default" = _RhztwASR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extended-storage";

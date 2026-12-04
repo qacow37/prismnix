@@ -51,6 +51,11 @@ let
             "file" = "createportalintegration-neoforge-0.0.3+1.21.1.jar";
             "hash" = "sha512-NfVKV7tMaIbJ7UgwKsExGHVgqrUb13KrI6Kj8QRwILaVPjLzRY164ngia8RgGffTW1Y2PzV2VwmLggN4q9R2tw==";
         };
+        _zfivym9L = {
+            "id" = "zfivym9L";
+            "file" = "createportalintegration-neoforge-0.0.3+hotfix+1.21.1.jar";
+            "hash" = "sha512-wBnydJ4QaipRcVWZdQhf1fj22KsMToMajIaCa9oEqi/8htNHYAfTjpI4zPI1p6RlbYM6RecbKX0Cx91E9RGT7A==";
+        };
     in {
         "guTFScXT" = _guTFScXT;
         "RBSI5Y9l" = _RBSI5Y9l;
@@ -62,17 +67,19 @@ let
         "GU7opZp1" = _GU7opZp1;
         "OIUa2Zfq" = _OIUa2Zfq;
         "8KkLAqoh" = _8KkLAqoh;
+        "zfivym9L" = _zfivym9L;
         "fabric-1.20.1" = _GU7opZp1;
         "forge-1.20.1" = _OIUa2Zfq;
         "neoforge-1.20.1" = _OIUa2Zfq;
-        "neoforge-1.21.1" = _8KkLAqoh;
+        "neoforge-1.21.1" = _zfivym9L;
         "pkg-0.0.1+0.5+1.20.1" = _RBSI5Y9l;
         "pkg-0.0.1+6.0+1.20.1" = _KDuwHprL;
         "pkg-0.0.2+6.0+1.20.1" = _CftsqPN8;
         "pkg-0.0.2+1.21.1" = _9aYZ3m1j;
         "pkg-0.0.3+1.20.1" = _OIUa2Zfq;
         "pkg-0.0.3+1.21.1" = _8KkLAqoh;
-        "default" = _8KkLAqoh;
+        "pkg-0.0.3+hotfix+1.21.1" = _zfivym9L;
+        "default" = _zfivym9L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "createportalintegration";

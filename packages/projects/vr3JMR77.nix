@@ -1,0 +1,64 @@
+{lib, callPackage, ...}:
+let
+    versions = (let
+        _xCuIXSAe = {
+            "id" = "xCuIXSAe";
+            "file" = "CobblemonQoLSuite-fabric-cobblemon-qol-suite-fabric-2.0.jar";
+            "hash" = "sha512-pKgJX9MCmquZHutsnSBGFUeRPpEwqT34PwxWCngLOuRV27ho6J4xRL14a81rtfbk7Kozapld6bj+NJ1bfo8dqQ==";
+        };
+        _EmbF5CD3 = {
+            "id" = "EmbF5CD3";
+            "file" = "CobblemonQoLSuite-neoforge-cobblemon-qol-suite-neoforge-2.0.jar";
+            "hash" = "sha512-U/MzUQruFy8ySlxur6OQ9P/W6JE7bGqaDCK5Jb4N07EBT4SvEEzkXAy2Wq6Ctu95vG864bJPbIDR2f5GBwJZRg==";
+        };
+        _7xKvmOEN = {
+            "id" = "7xKvmOEN";
+            "file" = "cobblemon-qol-suite-neoforge-2.7.2.jar";
+            "hash" = "sha512-TP2G7bVajtzdNKhB6c9z6S4rvSL0PyaBEzxpLzn4XS61LYGkcBics/02IultD36UenkOY+dAg1yvjsWZZcCV9w==";
+        };
+        _USUVRuIq = {
+            "id" = "USUVRuIq";
+            "file" = "cobblemon-qol-suite-fabric-2.7.2.jar";
+            "hash" = "sha512-GqckIjmjoqUq48ObOuL/ROpL/SFkKSL0ifk9ky/lnfBjzlaZejl1bZoVRSoKjtAQUNWFfL6kSUSlkf8HvO2wNg==";
+        };
+        _lpV0tg4J = {
+            "id" = "lpV0tg4J";
+            "file" = "cobblemon-qol-suite-fabric-2.8.jar";
+            "hash" = "sha512-pwK3FBVNWIFEgoU5A9jaNaVJC1ne0gtzUMnECclJUaQb6/VbqzL23yXTKlumGtjdpx5yfVjY0wNSgx3A0XBvYg==";
+        };
+        _hOeGWVME = {
+            "id" = "hOeGWVME";
+            "file" = "cobblemon-qol-suite-neoforge-2.8.jar";
+            "hash" = "sha512-fcbtpMTFNBeggPAaAbgbyu7UQmLdD4CE2FwAnYslEbpj4Ufk8VkMLN/ZSDics+DwrxWH+0Dx1Z37shKlpeQyUQ==";
+        };
+    in {
+        "xCuIXSAe" = _xCuIXSAe;
+        "EmbF5CD3" = _EmbF5CD3;
+        "7xKvmOEN" = _7xKvmOEN;
+        "USUVRuIq" = _USUVRuIq;
+        "lpV0tg4J" = _lpV0tg4J;
+        "hOeGWVME" = _hOeGWVME;
+        "fabric-1.21.1" = _lpV0tg4J;
+        "neoforge-1.21.1" = _hOeGWVME;
+        "pkg-2.0" = _EmbF5CD3;
+        "pkg-2.7.2" = _USUVRuIq;
+        "pkg-2.8" = _hOeGWVME;
+        "default" = _hOeGWVME;
+    });
+    fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
+        name = "cobblemon-qol-suite";
+        id = "vr3JMR77";
+        type = "mod";
+        versions = versions;
+        meta = {
+            license = lib.getLicenseFromSpdxIdOr "LicenseRef-All-Rights-Reserved" {
+                free = false;
+                deprecated = false;
+                redistributable = false;
+                fullName = "LicenseRef-All-Rights-Reserved";
+                shortName = "LicenseRef-All-Rights-Reserved";
+                url = null;
+            };
+        };
+    };
+in callPackage fn {}

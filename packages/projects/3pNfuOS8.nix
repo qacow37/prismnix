@@ -56,6 +56,26 @@ let
             "file" = "xaeros-optimal-beacons-add-on-1.3.1.jar";
             "hash" = "sha512-bBmtShj18C7sIRjxF6NejDZPYLQUsEFEDQlY2PJ8LZeEfQz+TIMOYyHwWWIemrWdlNANKPSy84WK2KzSryOllw==";
         };
+        _JHT5pAKb = {
+            "id" = "JHT5pAKb";
+            "file" = "xaeros-optimal-beacons-add-on-1.4.0.jar";
+            "hash" = "sha512-KPrGUFPZT3XYb4oqGZssnOyKb/nlTzltW4SOb/RknrRLQ5Plw0c/VjTywPGW7l2jroIh7gg3ojyS6my+XvhZdA==";
+        };
+        _P1JMPfFn = {
+            "id" = "P1JMPfFn";
+            "file" = "xaeros-optimal-beacons-add-on-1.4.0.jar";
+            "hash" = "sha512-z9QAEyDv58fOm2pDXQGuMJf1wzGesJiyFcch/tMmx/sGuL+8bN82CHBOt8DyR2E7n1IONnYsoE5qZaADxJRRzA==";
+        };
+        _biFahBlA = {
+            "id" = "biFahBlA";
+            "file" = "xaeros-optimal-beacons-add-on-1.4.0.jar";
+            "hash" = "sha512-nsLMm6g2uQvj7A/82QW+f58HXPO657nS3Ditj0nVV9OUwQ3pCebwYbU1HsKy8nzQRiZB4e5l58s3gIPA7czE/A==";
+        };
+        _hMPrHuSX = {
+            "id" = "hMPrHuSX";
+            "file" = "xaeros-optimal-beacons-add-on-1.4.0.jar";
+            "hash" = "sha512-GPT6t2X+C1Md5FL79CV4r1Dz13bcfk7eVExFQ6ZygjkYChw74lQsECOvN8ExldQt3ko+rDsfOrRvm7Scd0QcRg==";
+        };
     in {
         "BaII9vEq" = _BaII9vEq;
         "RsrPT4IY" = _RsrPT4IY;
@@ -68,16 +88,21 @@ let
         "CNICvq5u" = _CNICvq5u;
         "oC3FJSAV" = _oC3FJSAV;
         "yyFMrO9R" = _yyFMrO9R;
-        "fabric-1.21.11" = _CNICvq5u;
-        "fabric-26.1.2" = _yyFMrO9R;
-        "fabric-26.2" = _oC3FJSAV;
-        "fabric-26.3" = _KdsPAK6J;
+        "JHT5pAKb" = _JHT5pAKb;
+        "P1JMPfFn" = _P1JMPfFn;
+        "biFahBlA" = _biFahBlA;
+        "hMPrHuSX" = _hMPrHuSX;
+        "fabric-1.21.11" = _biFahBlA;
+        "fabric-26.1.2" = _hMPrHuSX;
+        "fabric-26.2" = _P1JMPfFn;
+        "fabric-26.3" = _JHT5pAKb;
         "pkg-1.0.0" = _BaII9vEq;
         "pkg-1.1.0" = _RsrPT4IY;
         "pkg-1.2.0" = _axhYZWML;
         "pkg-1.3.0" = _8fu06fpZ;
         "pkg-1.3.1" = _yyFMrO9R;
-        "default" = _yyFMrO9R;
+        "pkg-1.4.0" = _hMPrHuSX;
+        "default" = _hMPrHuSX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaeros-optimal-beacons-add-on";

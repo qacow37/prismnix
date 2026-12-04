@@ -571,6 +571,11 @@ let
             "file" = "Moonrise-Fabric-1.3.0-alpha.6+7896ec4.jar";
             "hash" = "sha512-xhlzKvDze+gOzOU3AKlxbAIVBmlDztROY1+0/aERt7W5hQFOMlv7IsSWsy6rNfQs7Y65/95El/o7keS/b67vvg==";
         };
+        _z72oFJ83 = {
+            "id" = "z72oFJ83";
+            "file" = "Moonrise-Fabric-1.3.0-alpha.7+6d632cf.jar";
+            "hash" = "sha512-HLkliwpe7zJL9ONv5zNgruejuclE4FB+YsHsPa/A/un5RJBPEGStu/t3XKTu2PRX7Pfa3y1DOoyHPBpp2bExoQ==";
+        };
     in {
         "VG2n7Ykt" = _VG2n7Ykt;
         "yP5U377b" = _yP5U377b;
@@ -686,6 +691,7 @@ let
         "mhbFU1lJ" = _mhbFU1lJ;
         "bxyWrbP7" = _bxyWrbP7;
         "UnYazrQV" = _UnYazrQV;
+        "z72oFJ83" = _z72oFJ83;
         "neoforge-1.21" = _eIaUXSTm;
         "neoforge-1.21.1" = _eIaUXSTm;
         "neoforge-1.21.3" = _BYjUlOhG;
@@ -723,6 +729,7 @@ let
         "fabric-26.4-snapshot-7" = _mhbFU1lJ;
         "fabric-26.4-snapshot-10" = _bxyWrbP7;
         "fabric-26.4-pre-2" = _UnYazrQV;
+        "fabric-26.4-rc-1" = _z72oFJ83;
         "pkg-0.1.0-beta.1+98e8a08" = _yP5U377b;
         "pkg-0.1.0-beta.2+44f8058" = _Kxy5mXbm;
         "pkg-0.1.0-beta.3+23eddfe" = _jy6zRgXD;
@@ -783,7 +790,8 @@ let
         "pkg-1.3.0-alpha.4+6316eb6" = _mhbFU1lJ;
         "pkg-1.3.0-alpha.5+b8db084" = _bxyWrbP7;
         "pkg-1.3.0-alpha.6+7896ec4" = _UnYazrQV;
-        "default" = _UnYazrQV;
+        "pkg-1.3.0-alpha.7+6d632cf" = _z72oFJ83;
+        "default" = _z72oFJ83;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moonrise-opt";

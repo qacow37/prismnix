@@ -746,6 +746,11 @@ let
             "file" = "neovitae-1.21.1-1.1.54.jar";
             "hash" = "sha512-czMp0z/ieOb5WEHtk6BoUA9XdRU8DbMv+OOdp3X+Z9JkNNu+KfaqEAGGnaicmMIUjJvOjOOiovxJNZDf21J22w==";
         };
+        _ckeiAoVH = {
+            "id" = "ckeiAoVH";
+            "file" = "neovitae-26.1.2-1.1.55.jar";
+            "hash" = "sha512-bWmeyBa+ARkk5XiM5uIqi+prjMcASfrnfU8ExyLPOcoX3UJouARykjUMA+nq7uyi+5w3zSNDkPs+q9taTWyVmw==";
+        };
     in {
         "BiznzMYW" = _BiznzMYW;
         "LnPRMiPL" = _LnPRMiPL;
@@ -896,8 +901,9 @@ let
         "nNG1ZJad" = _nNG1ZJad;
         "p8oCWX4s" = _p8oCWX4s;
         "AMCHcyqH" = _AMCHcyqH;
+        "ckeiAoVH" = _ckeiAoVH;
         "neoforge-1.21.1" = _AMCHcyqH;
-        "neoforge-26.1.2" = _p8oCWX4s;
+        "neoforge-26.1.2" = _ckeiAoVH;
         "pkg-3.4.0-2-beta" = _BiznzMYW;
         "pkg-1.21.1-1.0.0" = _LnPRMiPL;
         "pkg-1.21.1-1.0.1" = _ZB23S51J;
@@ -1041,7 +1047,8 @@ let
         "pkg-26.1.2-1.1.53" = _nNG1ZJad;
         "pkg-26.1.2-1.1.54" = _p8oCWX4s;
         "pkg-1.21.1-1.1.54" = _AMCHcyqH;
-        "default" = _AMCHcyqH;
+        "pkg-26.1.2-1.1.55" = _ckeiAoVH;
+        "default" = _ckeiAoVH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neovitae";

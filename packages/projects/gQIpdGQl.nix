@@ -86,6 +86,16 @@ let
             "file" = "fancy-door-anim-1.4.1.jar";
             "hash" = "sha512-HXegMUD0egGPiUES3nL8VBWwnN9/dEzHW8qErvA2FHsNVdLvON/Ox6AqSGDxMGVfZYoBJgkDq4PeaJnCybMjZA==";
         };
+        _edndyLAk = {
+            "id" = "edndyLAk";
+            "file" = "fancy-door-anim-1.4.2.jar";
+            "hash" = "sha512-qau/h3tYyVTkotwfCHya04OtZwIqsoHGGXoVWC0lXpGdyYFlJ9HaZyjUMtMPmXd4b4V5Y4hwyFPdkhO2vTrEiQ==";
+        };
+        _j6nqpF3v = {
+            "id" = "j6nqpF3v";
+            "file" = "fancy-door-anim-1.0.3.jar";
+            "hash" = "sha512-FHHkAG+MsUHRm3Shoy+tvwxa52BB21ko5yFxXuJNUYQgebxi4xY/xossGF4W1b9sBAkWnnCtFuz12CXK+hT22A==";
+        };
     in {
         "D2NEZcqV" = _D2NEZcqV;
         "TGS4Fitd" = _TGS4Fitd;
@@ -104,6 +114,8 @@ let
         "4fTVTEAu" = _4fTVTEAu;
         "Q11qUDQG" = _Q11qUDQG;
         "mgDZtwPB" = _mgDZtwPB;
+        "edndyLAk" = _edndyLAk;
+        "j6nqpF3v" = _j6nqpF3v;
         "fabric-1.21.8" = _V3a7HCMh;
         "fabric-1.21.9" = _mliMZrvq;
         "fabric-1.21.10" = _mliMZrvq;
@@ -116,8 +128,8 @@ let
         "fabric-1.20.4" = _6l8LYo9v;
         "fabric-1.20.5" = _6l8LYo9v;
         "fabric-1.20.6" = _6l8LYo9v;
-        "fabric-1.21" = _zdszacvQ;
-        "fabric-1.21.1" = _zdszacvQ;
+        "fabric-1.21" = _j6nqpF3v;
+        "fabric-1.21.1" = _j6nqpF3v;
         "fabric-1.21.2" = _zECpo3wY;
         "fabric-1.21.3" = _zECpo3wY;
         "fabric-1.21.11" = _M94l8q0Q;
@@ -125,6 +137,7 @@ let
         "fabric-26.1.1" = _4fTVTEAu;
         "fabric-26.1.2" = _4fTVTEAu;
         "fabric-26.2" = _mgDZtwPB;
+        "fabric-26.3" = _edndyLAk;
         "pkg-1.0" = _TGS4Fitd;
         "pkg-1.1.0" = _cy0TZ85X;
         "pkg-1.1.1" = _mliMZrvq;
@@ -134,7 +147,9 @@ let
         "pkg-1.3.0" = _M94l8q0Q;
         "pkg-1.4.0" = _Q11qUDQG;
         "pkg-1.4.1" = _mgDZtwPB;
-        "default" = _mgDZtwPB;
+        "pkg-1.4.2" = _edndyLAk;
+        "pkg-1.0.3.1" = _j6nqpF3v;
+        "default" = _j6nqpF3v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancy-door-animations";

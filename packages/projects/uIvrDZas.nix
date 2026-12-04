@@ -551,6 +551,31 @@ let
             "file" = "solstice-1.9.7-alpha+26.3.jar";
             "hash" = "sha512-vd3aYYyH+GI3nN2IeXL8etT5s1TyZ3usRb1pl5Zr4cq/bljg1bSPfwTAGNCmDoe//8i38DTUtn91mZRct+9RZw==";
         };
+        _FeN2Ovqo = {
+            "id" = "FeN2Ovqo";
+            "file" = "solstice-1.9.7+26.2.jar";
+            "hash" = "sha512-Qe/NjsXXY5meFRqUdKotpSYhw88y3Nj+RiQGv8FJADn0n4gltoNGaidX1o8h6WiCCt3C1FMx0I50Vodrvt4gvg==";
+        };
+        _jMcJsiU3 = {
+            "id" = "jMcJsiU3";
+            "file" = "solstice-1.9.7+1.21.1.jar";
+            "hash" = "sha512-u0o7ousexsPIVDRhPnOiMRD5B0vzwqcml1Gr1nZljd6Pb6LNkBFpIvA5wagZeYFH8zIcjBiC2IUySId2y3XNGg==";
+        };
+        _QmlMnUXg = {
+            "id" = "QmlMnUXg";
+            "file" = "solstice-1.9.7+1.21.4.jar";
+            "hash" = "sha512-glls3GyK4Up7we2Y0thfJHrIcAXrTtIHcWXEtL5K6A1urcJgMX/+xROVs+Brp/KnzL9iT8UfaC6HBkXSctn2Ig==";
+        };
+        _uFXTRxur = {
+            "id" = "uFXTRxur";
+            "file" = "solstice-1.9.7+1.21.11.jar";
+            "hash" = "sha512-88ruHaVSLnEw+pcOL+3wX38Ec+iLeKdZSohUoeEhE0uXbTpS13AohV8jW8xSPzdgR1TZAzmMixUA+lJhT/o2Jg==";
+        };
+        _BGAB8mZF = {
+            "id" = "BGAB8mZF";
+            "file" = "solstice-1.9.7+26.3.jar";
+            "hash" = "sha512-qv3Vgg39YWDGlX/y3/nrEunZEOPUVNRkDRxB7JOiZeO+BfB0rXsBIY6uf6aQJvvfAYxIPc0TRb75CVO5ZSoNCQ==";
+        };
     in {
         "BoB9ZHX5" = _BoB9ZHX5;
         "IgxIu7Kf" = _IgxIu7Kf;
@@ -662,12 +687,17 @@ let
         "FRDUIRBY" = _FRDUIRBY;
         "RaSW0e1N" = _RaSW0e1N;
         "ms5IWDJq" = _ms5IWDJq;
+        "FeN2Ovqo" = _FeN2Ovqo;
+        "jMcJsiU3" = _jMcJsiU3;
+        "QmlMnUXg" = _QmlMnUXg;
+        "uFXTRxur" = _uFXTRxur;
+        "BGAB8mZF" = _BGAB8mZF;
         "fabric-1.20.1" = _YDZbarHM;
-        "fabric-1.21.1" = _FRDUIRBY;
-        "fabric-1.21.4" = _bE5XOMid;
-        "fabric-1.21.11" = _RaSW0e1N;
-        "fabric-26.2" = _28T9xpT8;
-        "fabric-26.3" = _ms5IWDJq;
+        "fabric-1.21.1" = _jMcJsiU3;
+        "fabric-1.21.4" = _QmlMnUXg;
+        "fabric-1.21.11" = _uFXTRxur;
+        "fabric-26.2" = _FeN2Ovqo;
+        "fabric-26.3" = _BGAB8mZF;
         "forge-1.20.1" = _Z1ORYeVP;
         "neoforge-1.21.1" = _ZJ3dZJKV;
         "neoforge-1.21.4" = _pfFQTmJj;
@@ -764,7 +794,12 @@ let
         "pkg-1.9.7-alpha+1.21.11" = _RaSW0e1N;
         "pkg-1.9.7-alpha+1.21.1" = _FRDUIRBY;
         "pkg-1.9.7-alpha+26.3" = _ms5IWDJq;
-        "default" = _ms5IWDJq;
+        "pkg-1.9.7+26.2" = _FeN2Ovqo;
+        "pkg-1.9.7+1.21.1" = _jMcJsiU3;
+        "pkg-1.9.7+1.21.4" = _QmlMnUXg;
+        "pkg-1.9.7+1.21.11" = _uFXTRxur;
+        "pkg-1.9.7+26.3" = _BGAB8mZF;
+        "default" = _BGAB8mZF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "solstice-essentials";

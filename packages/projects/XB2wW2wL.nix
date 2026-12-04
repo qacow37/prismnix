@@ -16,10 +16,22 @@ let
             "file" = "Simply Fixed Doors v1.1 (1.21.9+).zip";
             "hash" = "sha512-1rNbWOGi8xyfikDShntTNan0y2L7Wk4ODxUvPzrFS1XkfNA9T92SbzDT7yUOmi1vBxxe9qL6LrTvulB0enZaIw==";
         };
+        _dgRXei7r = {
+            "id" = "dgRXei7r";
+            "file" = "Simply Fixed Doors v1.2 (1.21.9+).zip";
+            "hash" = "sha512-RAiAsqZUgzUuF7VQ7cOjzeAq0EJiX4jh8rikKopXV2pkE0xf49g1zu5x3GtxDUgMIrkHtuTcudfRTKFqVgOzjw==";
+        };
+        _FbO38FVg = {
+            "id" = "FbO38FVg";
+            "file" = "Simply Fixed Doors v1.2.1 (1.21.9+).zip";
+            "hash" = "sha512-TI3dPpZ0jvPb3DZiI5kGMSLEnLAoinij94iFKbfRpwvN5c086BTa8/HviqXLFlYEtlkA/GDmo9OAW3i6DZzg/g==";
+        };
     in {
         "dO0dh9y0" = _dO0dh9y0;
         "hM7VmzM9" = _hM7VmzM9;
         "yNNsa25K" = _yNNsa25K;
+        "dgRXei7r" = _dgRXei7r;
+        "FbO38FVg" = _FbO38FVg;
         "minecraft-1.20.2" = _dO0dh9y0;
         "minecraft-23w42a" = _dO0dh9y0;
         "minecraft-23w43a" = _dO0dh9y0;
@@ -74,16 +86,19 @@ let
         "minecraft-1.21.6" = _dO0dh9y0;
         "minecraft-1.21.7" = _dO0dh9y0;
         "minecraft-1.21.8" = _dO0dh9y0;
-        "minecraft-1.21.9" = _yNNsa25K;
-        "minecraft-1.21.10" = _yNNsa25K;
-        "minecraft-1.21.11" = _yNNsa25K;
-        "minecraft-26.1" = _yNNsa25K;
-        "minecraft-26.1.1" = _yNNsa25K;
-        "minecraft-26.1.2" = _yNNsa25K;
-        "minecraft-26.2" = _yNNsa25K;
+        "minecraft-1.21.9" = _FbO38FVg;
+        "minecraft-1.21.10" = _FbO38FVg;
+        "minecraft-1.21.11" = _FbO38FVg;
+        "minecraft-26.1" = _FbO38FVg;
+        "minecraft-26.1.1" = _FbO38FVg;
+        "minecraft-26.1.2" = _FbO38FVg;
+        "minecraft-26.2" = _FbO38FVg;
+        "minecraft-26.3" = _FbO38FVg;
         "pkg-1" = _hM7VmzM9;
         "pkg-1.1" = _yNNsa25K;
-        "default" = _yNNsa25K;
+        "pkg-1.2" = _dgRXei7r;
+        "pkg-1.2.1" = _FbO38FVg;
+        "default" = _FbO38FVg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simply-fixed-doors";

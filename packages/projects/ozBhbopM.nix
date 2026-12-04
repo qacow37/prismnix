@@ -56,6 +56,11 @@ let
             "file" = "theemporium-lunarobservatorysetpatch-forge-1.20.1.jar";
             "hash" = "sha512-dxydkUUgLIGkj90IXBOYIHdKm4C5zs2E2DDWRgmrYFgZg7gYVtcR0naAEgJ4hg8JeB3HmvSlTgQNUeH2y3nT+Q==";
         };
+        _ViuXf7FU = {
+            "id" = "ViuXf7FU";
+            "file" = "theemporium-1.0.0-neoforge-26.3.jar";
+            "hash" = "sha512-LZG7RcQ31PqfjLVW8YXocK5N9ZcUluU0CB/CLIEbnlwv4HwBe8CsolpQmyvblxeVa1X9PB5MxW+E3vjV8GLBRw==";
+        };
     in {
         "KfLLkaWJ" = _KfLLkaWJ;
         "8N3uwggm" = _8N3uwggm;
@@ -68,11 +73,13 @@ let
         "pI4Oqujm" = _pI4Oqujm;
         "iECn2Omq" = _iECn2Omq;
         "YNg0fe61" = _YNg0fe61;
+        "ViuXf7FU" = _ViuXf7FU;
         "forge-1.16.5" = _KfLLkaWJ;
         "forge-1.18.2" = _8N3uwggm;
         "forge-1.20.1" = _YNg0fe61;
         "neoforge-1.21.1" = _iECn2Omq;
-        "pkg-1.0.0" = _iECn2Omq;
+        "neoforge-26.3" = _ViuXf7FU;
+        "pkg-1.0.0" = _ViuXf7FU;
         "pkg-2" = _jwHZCtYI;
         "pkg-2.5" = _RT7XuiNt;
         "pkg-2.6" = _3XuD6zJP;
@@ -81,7 +88,7 @@ let
         "pkg-2.9" = _tkJpFley;
         "pkg-3.0" = _pI4Oqujm;
         "pkg-3.1" = _YNg0fe61;
-        "default" = _YNg0fe61;
+        "default" = _ViuXf7FU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "theemporium";

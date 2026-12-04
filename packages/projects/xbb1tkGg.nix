@@ -106,6 +106,11 @@ let
             "file" = "HubExtend-1.2.80.jar";
             "hash" = "sha512-Da44ZjIWQO0KXn0CEGLSNV4ns7AIfRxRkSYgAqWYzr3i9UxC7Uk3PbYTMWZdXQQ0Gaq2LVuZQVBHBR0XXMirBw==";
         };
+        _4ir6lH6x = {
+            "id" = "4ir6lH6x";
+            "file" = "HubExtend-1.2.81.jar";
+            "hash" = "sha512-PoxDTd1Yw6fBRZeC5dgFN1WCuT0EvH/ZyTOfVI2mq6/WH6FirXmkPFj2L9/gIiLKUlMK1IXcFh7WkKDh3JL2qg==";
+        };
     in {
         "R2sX9SpV" = _R2sX9SpV;
         "fzLs5HUa" = _fzLs5HUa;
@@ -128,7 +133,8 @@ let
         "6DdupAel" = _6DdupAel;
         "vcQ3Vmjo" = _vcQ3Vmjo;
         "uRx7qt01" = _uRx7qt01;
-        "fabric-1.21.1" = _uRx7qt01;
+        "4ir6lH6x" = _4ir6lH6x;
+        "fabric-1.21.1" = _4ir6lH6x;
         "pkg-1.0-SNAPSHOT" = _weXIeX8l;
         "pkg-1.16" = _fzLs5HUa;
         "pkg-1.1.92" = _JagFV9l7;
@@ -147,7 +153,8 @@ let
         "pkg-1.2.74" = _6DdupAel;
         "pkg-1.2.25" = _vcQ3Vmjo;
         "pkg-1.2.80" = _uRx7qt01;
-        "default" = _uRx7qt01;
+        "pkg-1.2.81" = _4ir6lH6x;
+        "default" = _4ir6lH6x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hubextended";

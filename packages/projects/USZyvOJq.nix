@@ -726,6 +726,26 @@ let
             "file" = "insanelib-2.5.3.1.jar";
             "hash" = "sha512-6P0n7c5jInTA75FaDq1/RrgsxOC6J2N8hmsbDu7bEIVJGvUsRNsawEFIVcxfsxRAi2c/fsnU8z/2A3uUhOitWg==";
         };
+        _EROWCv01 = {
+            "id" = "EROWCv01";
+            "file" = "insanelib-2.5.5.0.jar";
+            "hash" = "sha512-IOe/ELJoiPn3wUX+pteSKcPkSHE30PbpNE1fshS2QAv9BYp7z9I6lb+AhBA4/Aawnb7MPu4stT1c+M/WbB5Vvw==";
+        };
+        _K6lI7308 = {
+            "id" = "K6lI7308";
+            "file" = "insanelib-2.5.6.0.jar";
+            "hash" = "sha512-NK1NMo6aq9Bav+e8eqVBOw7TlJdmWdLj4HBgKAXWgJ+dtPFnrFg2clvLhBqP73/31cDR10QpnYilVk6QeeO4Ig==";
+        };
+        _NSW3j8Mi = {
+            "id" = "NSW3j8Mi";
+            "file" = "insanelib-3.1.0.0-beta.jar";
+            "hash" = "sha512-xMvwsLa4eHgGFQH76X7Yod2yQwCViaxJGOeYCH7SMiIvH2S+7UlnuYNZG3yPt6S7qG1vMfh6ii7dmcQhLIJerw==";
+        };
+        _n4JgSyrZ = {
+            "id" = "n4JgSyrZ";
+            "file" = "insanelib-3.1.0.1-beta.jar";
+            "hash" = "sha512-2AmaT1n3gXOlnqWJpBON2GNeIz7YiAolorNixAIwLzWDjKtBVkAm1X50n6jP69npabFSyBilG/KOPuCGBZo50w==";
+        };
     in {
         "24MVTO59" = _24MVTO59;
         "UZWZIc1c" = _UZWZIc1c;
@@ -872,13 +892,17 @@ let
         "AtEnLz5c" = _AtEnLz5c;
         "ufw0Tq5H" = _ufw0Tq5H;
         "Fn6IMkqV" = _Fn6IMkqV;
+        "EROWCv01" = _EROWCv01;
+        "K6lI7308" = _K6lI7308;
+        "NSW3j8Mi" = _NSW3j8Mi;
+        "n4JgSyrZ" = _n4JgSyrZ;
         "forge-1.18.2" = _24MVTO59;
         "forge-1.19.2" = _UZWZIc1c;
         "forge-1.19.4" = _i1Z3Iifr;
         "forge-1.20.1" = _azl3fnxF;
         "neoforge-1.20.1" = _5oermGyM;
-        "neoforge-1.21.1" = _Fn6IMkqV;
-        "neoforge-26.1.2" = _Amzuav8X;
+        "neoforge-1.21.1" = _K6lI7308;
+        "neoforge-26.1.2" = _n4JgSyrZ;
         "pkg-1.5.1" = _24MVTO59;
         "pkg-1.7.5" = _UZWZIc1c;
         "pkg-1.9.2" = _i1Z3Iifr;
@@ -1022,7 +1046,11 @@ let
         "pkg-2.5.2.0" = _hoMj9Vqj;
         "pkg-2.5.3.0" = _ufw0Tq5H;
         "pkg-2.5.3.1" = _Fn6IMkqV;
-        "default" = _Fn6IMkqV;
+        "pkg-2.5.5.0" = _EROWCv01;
+        "pkg-2.5.6.0" = _K6lI7308;
+        "pkg-3.1.0.0-beta" = _NSW3j8Mi;
+        "pkg-3.1.0.1-beta" = _n4JgSyrZ;
+        "default" = _n4JgSyrZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "insanelib";

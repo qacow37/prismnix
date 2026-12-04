@@ -61,6 +61,11 @@ let
             "file" = "playershells-26.1.2-1.0.0.jar";
             "hash" = "sha512-AZojfuZQrUlX0Hn1WtbY1bQ6upqP1nFGAUWIIfWL0e2MFMDWeSNFU5IG4mOdNwmy1w3JsA1vFKEh9Ht4tXLh2Q==";
         };
+        _QYhMMNWv = {
+            "id" = "QYhMMNWv";
+            "file" = "playershells-26.1.2-1.0.1.jar";
+            "hash" = "sha512-eR8mcB4d5xHs0r0iT/VTqKBw4NbHPcnlW+c2bjNabgYxm4gBr695x/FzIew9ToxurfqPe1OU8+PxU7XHs/S/pA==";
+        };
     in {
         "ltSoxlEu" = _ltSoxlEu;
         "8yLrg9RN" = _8yLrg9RN;
@@ -74,9 +79,10 @@ let
         "j8QHRUgG" = _j8QHRUgG;
         "tr1E1gFZ" = _tr1E1gFZ;
         "oAFfnynr" = _oAFfnynr;
+        "QYhMMNWv" = _QYhMMNWv;
         "neoforge-1.21.1" = _tr1E1gFZ;
         "neoforge-1.20.1" = _Jv1shIrY;
-        "neoforge-26.1.2" = _oAFfnynr;
+        "neoforge-26.1.2" = _QYhMMNWv;
         "pkg-1.21.1-0.0.1" = _ltSoxlEu;
         "pkg-1.21.1-0.0.2" = _8yLrg9RN;
         "pkg-1.21.1-0.0.3" = _drlzbl85;
@@ -89,7 +95,8 @@ let
         "pkg-1.21.1-0.0.10" = _j8QHRUgG;
         "pkg-1.21.1-0.0.11" = _tr1E1gFZ;
         "pkg-26.1.2-1.0.0" = _oAFfnynr;
-        "default" = _oAFfnynr;
+        "pkg-26.1.2-1.0.1" = _QYhMMNWv;
+        "default" = _QYhMMNWv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "player-shells";

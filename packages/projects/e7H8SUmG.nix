@@ -2146,6 +2146,106 @@ let
             "file" = "vanilla-outsider-better-dogs-5.0.69+26.3.jar";
             "hash" = "sha512-6+KMZD4P0u0/c7xoGQVRx03bZNUXvCGXYt3O4ScZg/1RIS9dHpO/t/7SFN15KYc/lX7gv42zWyTwQ7QFAWCrRQ==";
         };
+        _61DOU6eN = {
+            "id" = "61DOU6eN";
+            "file" = "better-dogs-1.0.65+1.20.1-fabric.jar";
+            "hash" = "sha512-/Fi16afrHbuwh+Vs1aC51wR8frOLfB3DeWkBxMnGEXku+R4UqgFzdGLF7ZwtbWafW0kXTThBao2agaLPCtgpoA==";
+        };
+        _YFWg8Ela = {
+            "id" = "YFWg8Ela";
+            "file" = "better-dogs-1.0.65+1.20.1-neoforge.jar";
+            "hash" = "sha512-bG6Mz374l9wC5u+/eaG8fZ42rLKN3XaGpyJBVoI5Ir2MvYv6TwaOKLGQzRj+hcTlQwfYohJwxVs6yX07RP9K0Q==";
+        };
+        _lg1C3F2W = {
+            "id" = "lg1C3F2W";
+            "file" = "better-dogs-1.0.63+1.21.1-fabric.jar";
+            "hash" = "sha512-ckFK+LMCFMqwm5xcWEb83EdtV9t4+BaULYSTxXguIrUNnRAwRoBNzVM4SogmvirXhOkMdp7Bad1mF9OaS+sWUA==";
+        };
+        _CGSA6XUn = {
+            "id" = "CGSA6XUn";
+            "file" = "better-dogs-1.0.63+1.21.1-neoforge.jar";
+            "hash" = "sha512-0H8L6njXluMjxnt1iSpHRjeyjxpn7jjwcnoyn1KkDS4s+Jul6gdEm+LDQw5lynGQzpMVWFfJVmb7ww0fwEqoog==";
+        };
+        _Cw4eE1x6 = {
+            "id" = "Cw4eE1x6";
+            "file" = "better-dogs-1.0.66+1.21.11-fabric.jar";
+            "hash" = "sha512-UdDg3IPbZ3N9/iI3WcEafin/SotdZMqf9gtUC9jckf5gkfbOavBjOdfL7+RB5x1pmk480vzI+yCMY9qY7PwzyQ==";
+        };
+        _rRmiPm01 = {
+            "id" = "rRmiPm01";
+            "file" = "better-dogs-1.0.66+1.21.11-neoforge.jar";
+            "hash" = "sha512-TZexFNemVDmTRzQ/vfDBFHTcNS6iqdBfJ5Yl7rARvLNmipf8LIakTxAvii76JRzvhTyRD2huynul3HfvKWkO0A==";
+        };
+        _7LQCzNM8 = {
+            "id" = "7LQCzNM8";
+            "file" = "vanilla-outsider-better-dogs-5.7.7+26.1.2-fabric.jar";
+            "hash" = "sha512-kNmZVdn4ttLB0J0TNCNjuCLbo8+CtxbIUBSiyUxFjNRzcSUu5JD/QzPAjamnIMDCf5SidVqG+KHZS0NA6Ap52g==";
+        };
+        _TYHsST38 = {
+            "id" = "TYHsST38";
+            "file" = "vanilla-outsider-better-dogs-5.7.7+26.1.2-neoforge.jar";
+            "hash" = "sha512-ohuMkxJBkCfgv8F9o+GMs78fPSeWXTMZ24qJP6AiY4eyCYpWoVL116ke5dgjLh9NHtKQVYt99bMiWxXeIdjIVA==";
+        };
+        _BMDjJnTr = {
+            "id" = "BMDjJnTr";
+            "file" = "vanilla-outsider-better-dogs-4.24.69+26.2.jar";
+            "hash" = "sha512-S2EyXkFtPR43heSSWoZrKOtGZD8xmPEWUXbATGOf6vU3016td3UCe+1Rv3SxrMCmeekM8lDjNtHAlBC1l9s2Lw==";
+        };
+        _V4Llyc7E = {
+            "id" = "V4Llyc7E";
+            "file" = "vanilla-outsider-better-dogs-5.0.70+26.3.jar";
+            "hash" = "sha512-z5VUwuTjSmfN7kRrBmH3RnWEeoiAIaH/oIVT/eLyAriCN92ObjB0SF0u9QKL8L+V9TukkHXQKz0Im7EoNjZ2mg==";
+        };
+        _TaOeULvO = {
+            "id" = "TaOeULvO";
+            "file" = "better-dogs-1.0.66+1.20.1-fabric.jar";
+            "hash" = "sha512-OSlZCB8JciMlcJF+MgY3jNbcagFkiwO3C3Ns53gNaWXLt0oCM8thg/pxPsIYCVeF9mtTEVUxn2LLG/+Z+yFFUQ==";
+        };
+        _6fTLBUEC = {
+            "id" = "6fTLBUEC";
+            "file" = "better-dogs-1.0.66+1.20.1-neoforge.jar";
+            "hash" = "sha512-BlRGa0zFXNebTvOIevZ681vg+a5yMzzsMug4kZhTYmofK033hnbINuLccgBZOecLnNDDYNMUfwjncItryyygtQ==";
+        };
+        _Wzat1XRi = {
+            "id" = "Wzat1XRi";
+            "file" = "better-dogs-1.0.64+1.21.1-fabric.jar";
+            "hash" = "sha512-HfLlLqdZ+jqvSxFAHTQ23O2t4QlosVD/hjICZkEWjkyH9py56/suEnGpI4eunNx6b1+bbPdHhtjLHoThlXZHNA==";
+        };
+        _qzlXAC3p = {
+            "id" = "qzlXAC3p";
+            "file" = "better-dogs-1.0.64+1.21.1-neoforge.jar";
+            "hash" = "sha512-IIOtRsskynkiwRpSSXdq59UOS9u7VCvV+q+tsN/1ElKaYhdsSEOmZJ3ClxXIuZgBgnFu0DTnTed2iLOjShgTdQ==";
+        };
+        _oVHSnn6H = {
+            "id" = "oVHSnn6H";
+            "file" = "better-dogs-1.0.67+1.21.11-fabric.jar";
+            "hash" = "sha512-9xnrh/bR7ty6td+/fKW8VZvCfEMqL/YRqvlA5vyiH9AiX4H4T5yp/vxZUvsbYdZLT+qMteCo3B5YYo8g8ZLYuQ==";
+        };
+        _KObW6Rd8 = {
+            "id" = "KObW6Rd8";
+            "file" = "better-dogs-1.0.67+1.21.11-neoforge.jar";
+            "hash" = "sha512-bUWeKjKwui8mXNw1EI8mZLw3bnas6ANZlvJP97A3oc5z6ZYJa3NbCqXYa72rlPoCYg5/h3QENNyxLvtDDIjonQ==";
+        };
+        _p22xiU0h = {
+            "id" = "p22xiU0h";
+            "file" = "vanilla-outsider-better-dogs-5.7.8+26.1.2-fabric.jar";
+            "hash" = "sha512-Y/+Bv6eVzj1kykeeEMlW/hsotIGM5HI1tpVUireIIvz5usaPSOXrcSDoQTc5yynEEgY5HdQ+/Ax70M1WazYzSg==";
+        };
+        _4HCO4LxP = {
+            "id" = "4HCO4LxP";
+            "file" = "vanilla-outsider-better-dogs-5.7.8+26.1.2-neoforge.jar";
+            "hash" = "sha512-Xbqph1WFzBQCw18w835tpKOprqUyUtIMfmX29viyU4JdVxV4OHvINJCAoAaWTdPy5SIxqJejxg6hhlZdNHowBA==";
+        };
+        _l1ESnlEc = {
+            "id" = "l1ESnlEc";
+            "file" = "vanilla-outsider-better-dogs-4.24.70+26.2.jar";
+            "hash" = "sha512-yfk1gerEXUmSIdutRQRh4M98ECJvAXSxvtu7wKGVdr5DCwHCd58+N/nWAkoW4Tk5HFGRjL3ylTaAK3JttILojw==";
+        };
+        _XKkyvPu9 = {
+            "id" = "XKkyvPu9";
+            "file" = "vanilla-outsider-better-dogs-5.0.71+26.3.jar";
+            "hash" = "sha512-Z7nS5mj8j/P0sLISEH6pwInXQqv75q/1QGlrTtLiKdu4QNx2WxW51WyFYik64vY+AnbQrcU6/15Q+0WEPV2rng==";
+        };
     in {
         "XhmOq1aJ" = _XhmOq1aJ;
         "bImKrldf" = _bImKrldf;
@@ -2576,6 +2676,26 @@ let
         "b1OyJJUc" = _b1OyJJUc;
         "BR2fCPYt" = _BR2fCPYt;
         "OQ4pHZNJ" = _OQ4pHZNJ;
+        "61DOU6eN" = _61DOU6eN;
+        "YFWg8Ela" = _YFWg8Ela;
+        "lg1C3F2W" = _lg1C3F2W;
+        "CGSA6XUn" = _CGSA6XUn;
+        "Cw4eE1x6" = _Cw4eE1x6;
+        "rRmiPm01" = _rRmiPm01;
+        "7LQCzNM8" = _7LQCzNM8;
+        "TYHsST38" = _TYHsST38;
+        "BMDjJnTr" = _BMDjJnTr;
+        "V4Llyc7E" = _V4Llyc7E;
+        "TaOeULvO" = _TaOeULvO;
+        "6fTLBUEC" = _6fTLBUEC;
+        "Wzat1XRi" = _Wzat1XRi;
+        "qzlXAC3p" = _qzlXAC3p;
+        "oVHSnn6H" = _oVHSnn6H;
+        "KObW6Rd8" = _KObW6Rd8;
+        "p22xiU0h" = _p22xiU0h;
+        "4HCO4LxP" = _4HCO4LxP;
+        "l1ESnlEc" = _l1ESnlEc;
+        "XKkyvPu9" = _XKkyvPu9;
         "fabric-26.1-snapshot-1" = _3EHRPCH5;
         "fabric-26.1-snapshot-2" = _3EHRPCH5;
         "fabric-26.1-snapshot-3" = _3EHRPCH5;
@@ -2595,13 +2715,13 @@ let
         "fabric-26.1-rc-3" = _3EHRPCH5;
         "fabric-26.1" = _h8vbMLF4;
         "fabric-26.1.1" = _jHDEVqKv;
-        "fabric-26.1.2" = _5DXeQckX;
+        "fabric-26.1.2" = _p22xiU0h;
         "fabric-26.2-rc-2" = _9KXhZ5Ne;
-        "fabric-26.2" = _BR2fCPYt;
-        "fabric-1.20.1" = _JebGT49y;
-        "fabric-1.21.1" = _UU6ezMLI;
+        "fabric-26.2" = _l1ESnlEc;
+        "fabric-1.20.1" = _TaOeULvO;
+        "fabric-1.21.1" = _Wzat1XRi;
         "fabric-1.21" = _N2dDuFW4;
-        "fabric-1.21.11" = _xhGUJeg0;
+        "fabric-1.21.11" = _oVHSnn6H;
         "fabric-26.3-snapshot-1" = _P62SGoWM;
         "fabric-26.3-snapshot-2" = _P62SGoWM;
         "fabric-26.3-snapshot-3" = _P62SGoWM;
@@ -2614,12 +2734,12 @@ let
         "fabric-26.3-snapshot-10" = _P62SGoWM;
         "fabric-26.3-pre-1" = _P62SGoWM;
         "fabric-26.3-pre-2" = _P62SGoWM;
-        "fabric-26.3" = _OQ4pHZNJ;
-        "forge-1.20.1" = _gYZPTERG;
-        "neoforge-1.20.1" = _gYZPTERG;
-        "neoforge-1.21.1" = _SuJqNTgg;
-        "neoforge-1.21.11" = _4pIaKHTz;
-        "neoforge-26.1.2" = _b1OyJJUc;
+        "fabric-26.3" = _XKkyvPu9;
+        "forge-1.20.1" = _6fTLBUEC;
+        "neoforge-1.20.1" = _6fTLBUEC;
+        "neoforge-1.21.1" = _qzlXAC3p;
+        "neoforge-1.21.11" = _KObW6Rd8;
+        "neoforge-26.1.2" = _4HCO4LxP;
         "pkg-1.7.6-26.1" = _XhmOq1aJ;
         "pkg-1.8.7-26.1" = _bImKrldf;
         "pkg-3.1.4" = _2Ru85Nzk;
@@ -2996,7 +3116,19 @@ let
         "pkg-5.7.6+26.1.2" = _b1OyJJUc;
         "pkg-4.24.68+26.2" = _BR2fCPYt;
         "pkg-5.0.69+26.3" = _OQ4pHZNJ;
-        "default" = _OQ4pHZNJ;
+        "pkg-1.0.65+1.20.1" = _YFWg8Ela;
+        "pkg-1.0.63+1.21.1" = _CGSA6XUn;
+        "pkg-1.0.66+1.21.11" = _rRmiPm01;
+        "pkg-5.7.7+26.1.2" = _TYHsST38;
+        "pkg-4.24.69+26.2" = _BMDjJnTr;
+        "pkg-5.0.70+26.3" = _V4Llyc7E;
+        "pkg-1.0.66+1.20.1" = _6fTLBUEC;
+        "pkg-1.0.64+1.21.1" = _qzlXAC3p;
+        "pkg-1.0.67+1.21.11" = _KObW6Rd8;
+        "pkg-5.7.8+26.1.2" = _4HCO4LxP;
+        "pkg-4.24.70+26.2" = _l1ESnlEc;
+        "pkg-5.0.71+26.3" = _XKkyvPu9;
+        "default" = _XKkyvPu9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-outsider-better-dogs";

@@ -46,6 +46,16 @@ let
             "file" = "dcrapi-0.2.1-1.20.1Fabric.jar";
             "hash" = "sha512-XU4ouPcr6XCg96BkKat/GLmHAbMOL2C32OT50ytZKR3v4+gKNz8ZfJ7QMrNZSPndEGKtns0LlW/lTuF4iRBXYA==";
         };
+        _VnRhqRYR = {
+            "id" = "VnRhqRYR";
+            "file" = "dcrapi-0.2.2-1.20.1Fabric.jar";
+            "hash" = "sha512-i4dRkeh2bVSmVdW+/jiyFpc4fD4dbcnF+krl2KrV/vhktDX3YOOPHZgKCMIX+y6XdjjLSZtZAMqZE+2732RxKQ==";
+        };
+        _G7BDe94b = {
+            "id" = "G7BDe94b";
+            "file" = "dcrapi-0.2.2.jar";
+            "hash" = "sha512-5lbAgWPEaYkuDmwh9ejCfUqZirMBaN3/wQyOXXH5WK4lgTNxzUjb1R0cv+02TBsMBnzwZ4jAt59sDNAglnl7QA==";
+        };
     in {
         "Wr9mjR44" = _Wr9mjR44;
         "IVBlS8l0" = _IVBlS8l0;
@@ -56,8 +66,10 @@ let
         "nPcI07t4" = _nPcI07t4;
         "GoiLtuQe" = _GoiLtuQe;
         "VxOGH2rj" = _VxOGH2rj;
-        "forge-1.20.1" = _GoiLtuQe;
-        "fabric-1.20.1" = _VxOGH2rj;
+        "VnRhqRYR" = _VnRhqRYR;
+        "G7BDe94b" = _G7BDe94b;
+        "forge-1.20.1" = _G7BDe94b;
+        "fabric-1.20.1" = _VnRhqRYR;
         "neoforge-1.21.1" = _nPcI07t4;
         "pkg-0.1.0" = _Wr9mjR44;
         "pkg-0.1.1" = _IVBlS8l0;
@@ -68,7 +80,9 @@ let
         "pkg-1.0.0" = _nPcI07t4;
         "pkg-0.2.1" = _GoiLtuQe;
         "pkg-0.2.1-1.20.1Fabric" = _VxOGH2rj;
-        "default" = _VxOGH2rj;
+        "pkg-0.2.2-1.20.1Fabric" = _VnRhqRYR;
+        "pkg-0.2.2" = _G7BDe94b;
+        "default" = _G7BDe94b;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dc-render-api";

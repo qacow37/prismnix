@@ -596,6 +596,51 @@ let
             "file" = "Cardboard-26.1.2.jar";
             "hash" = "sha512-62/Gyn9W6Cwa0836EyQatE0etqSGbrpG/EbOGGvSfSLLr4aUrGwQzxdiOf+rfjT/oJOZANQfrzZhXP3PphKPHQ==";
         };
+        _WrjxzXnk = {
+            "id" = "WrjxzXnk";
+            "file" = "Cardboard-26.1.2.jar";
+            "hash" = "sha512-H8ZoKuSozp8GyUSHODedso5j5PkmKuhjNUGHftFTVQGyOubZxoE1P6s/1eFRqghhfrESfuATbpa9OgDet/NndQ==";
+        };
+        _jtvBfwL8 = {
+            "id" = "jtvBfwL8";
+            "file" = "Cardboard-26.1.2.jar";
+            "hash" = "sha512-DCfYAptFO9XrBWgBUNZA8SvPOYkjGOfjMkFhtgYSD7IFnp11jxBgDeiW6gxzVz3jCuQoxzhA095GYp+LDr7muA==";
+        };
+        _c5n8OjmY = {
+            "id" = "c5n8OjmY";
+            "file" = "Cardboard-26.1.2.jar";
+            "hash" = "sha512-NNaaUCeTZTJ7QNzpDNn14yVIunr1zxU/z2MU9IWKCcPd8JzLSHF4mhibPXXk/1b5eLGwH9sASWbRUBvQzBFHUA==";
+        };
+        _EQRjSqw4 = {
+            "id" = "EQRjSqw4";
+            "file" = "Cardboard-26.1.2.jar";
+            "hash" = "sha512-Kjj6+PRXKiVEwH52JkbaWC/o7VyO82hm5t88RB+D3e1QlHNoaA89wKuFUX5aatsyi4PszgbcuzT/0REBbLu5Ww==";
+        };
+        _Idyr9afN = {
+            "id" = "Idyr9afN";
+            "file" = "Cardboard-26.1.2.jar";
+            "hash" = "sha512-I2mPsDooAdUbflgvMb3KX+KfjpGpFwn82kOfq5RXirYifdlPIUPQe9AFY4GZqd1Uinf3oNpfr7zTNXkrpih7Iw==";
+        };
+        _CLCqsaBI = {
+            "id" = "CLCqsaBI";
+            "file" = "Cardboard-26.1.2.jar";
+            "hash" = "sha512-W7AV7F2F95HoVCm5XQycychCxlYArnKiT1UpYZyUkRdhivQRiS0y9zu6rN9X0wgsZ90QDoX/Stx35+x7cMKt0A==";
+        };
+        _dY6G8IdK = {
+            "id" = "dY6G8IdK";
+            "file" = "Cardboard-26.1.2.jar";
+            "hash" = "sha512-jPHgmEZsnVXdfpj2ahxDtcjSoPXIfWFKSxGgasYRmKsIfWVDAKY6kqa2mUUFgWv876j2Kw8Up1mtNkHHuKoldw==";
+        };
+        _beTXPVuf = {
+            "id" = "beTXPVuf";
+            "file" = "Cardboard-26.1.2.jar";
+            "hash" = "sha512-D6CyfNe0Pugc5SHTRsZJ9CD2AIqh8lKLEbJjABH2aAAoUlDn2qfHGNe3JfDi2QCzwCtxGheKZqLw9fGpxfpluA==";
+        };
+        _KWHgIuP1 = {
+            "id" = "KWHgIuP1";
+            "file" = "Cardboard-26.1.2.jar";
+            "hash" = "sha512-5UNjwpZvzLgcqRgOOkRgbhoL171LB2XDCwrKFlc/+EbwiTQ+jqgAYopZ4xtT2nwPY4kYKVnad9H/jgVdFlVCvA==";
+        };
     in {
         "he36ipj2" = _he36ipj2;
         "1gdKw1n0" = _1gdKw1n0;
@@ -716,6 +761,15 @@ let
         "rrbj0ApU" = _rrbj0ApU;
         "bdR8CLgE" = _bdR8CLgE;
         "B9t4Ud4S" = _B9t4Ud4S;
+        "WrjxzXnk" = _WrjxzXnk;
+        "jtvBfwL8" = _jtvBfwL8;
+        "c5n8OjmY" = _c5n8OjmY;
+        "EQRjSqw4" = _EQRjSqw4;
+        "Idyr9afN" = _Idyr9afN;
+        "CLCqsaBI" = _CLCqsaBI;
+        "dY6G8IdK" = _dY6G8IdK;
+        "beTXPVuf" = _beTXPVuf;
+        "KWHgIuP1" = _KWHgIuP1;
         "fabric-1.16.4" = _BXtLtSm6;
         "fabric-1.16.5" = _BXtLtSm6;
         "fabric-1.17.1" = _T6heHzY2;
@@ -737,7 +791,7 @@ let
         "fabric-1.21.11" = _DAoifce4;
         "fabric-26.1" = _choOJjCw;
         "fabric-26.1.1" = _choOJjCw;
-        "fabric-26.1.2" = _B9t4Ud4S;
+        "fabric-26.1.2" = _KWHgIuP1;
         "pkg-#139" = _he36ipj2;
         "pkg-153" = _1gdKw1n0;
         "pkg-162" = _BXtLtSm6;
@@ -857,7 +911,16 @@ let
         "pkg-26.1-14" = _rrbj0ApU;
         "pkg-26.1-15" = _bdR8CLgE;
         "pkg-26.1-16" = _B9t4Ud4S;
-        "default" = _B9t4Ud4S;
+        "pkg-26.1-17" = _WrjxzXnk;
+        "pkg-26.1-18" = _jtvBfwL8;
+        "pkg-26.1-19" = _c5n8OjmY;
+        "pkg-26.1-20" = _EQRjSqw4;
+        "pkg-26.1-21" = _Idyr9afN;
+        "pkg-26.1-22" = _CLCqsaBI;
+        "pkg-26.1-23" = _dY6G8IdK;
+        "pkg-26.1-24" = _beTXPVuf;
+        "pkg-26.1-25" = _KWHgIuP1;
+        "default" = _KWHgIuP1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cardboard";

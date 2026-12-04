@@ -611,6 +611,16 @@ let
             "file" = "smooththirdpersoncamera-mc26.4-pre-2-fabric-2.0.0.jar";
             "hash" = "sha512-gMsVsTsNNqanikTj4brTAkBFqQQ12QvUsuMz94M4EvwIDuoSYQreRmn87/NjHazOaLS9FQ6EOe+m61n56t611w==";
         };
+        _2KXYw12S = {
+            "id" = "2KXYw12S";
+            "file" = "smooththirdpersoncamera-mc26.4-pre-3-fabric-2.0.0.jar";
+            "hash" = "sha512-pBUI76ysFlEvlp5pXqDxvsOG/1C5IEfSmKT+nWVMZcdrFJkpbx+c76Dh00YobaAk2vL90TsAtHRC1uWvyyBTbg==";
+        };
+        _Fcr2jWuj = {
+            "id" = "Fcr2jWuj";
+            "file" = "smooththirdpersoncamera-mc26.4-rc-1-fabric-2.0.0.jar";
+            "hash" = "sha512-8M4SM43ySyQ9UcXS+3DxhcckYDDBlTIw3OYmNU3DpWF34liJ5pdJSlXR7Rzj3ExrveEmsBGOn2wJGdK1MO4ToA==";
+        };
     in {
         "k3714PG1" = _k3714PG1;
         "opDiu7JB" = _opDiu7JB;
@@ -734,6 +744,8 @@ let
         "9ZXtqrHQ" = _9ZXtqrHQ;
         "BZ5ZgrTw" = _BZ5ZgrTw;
         "dGnwYo2I" = _dGnwYo2I;
+        "2KXYw12S" = _2KXYw12S;
+        "Fcr2jWuj" = _Fcr2jWuj;
         "fabric-1.19.4" = _max4Sp0A;
         "fabric-1.20" = _Y71D0hug;
         "fabric-1.20.1" = _Y71D0hug;
@@ -798,6 +810,8 @@ let
         "fabric-26.4-snapshot-10" = _9ZXtqrHQ;
         "fabric-26.4-pre-1" = _BZ5ZgrTw;
         "fabric-26.4-pre-2" = _dGnwYo2I;
+        "fabric-26.4-pre-3" = _2KXYw12S;
+        "fabric-26.4-rc-1" = _Fcr2jWuj;
         "forge-1.21.1" = _TWbaDZqq;
         "forge-1.21.3" = _opDiu7JB;
         "forge-1.21.4" = _opDiu7JB;
@@ -936,7 +950,9 @@ let
         "pkg-26.11.18-mc26.4-snapshot-10" = _9ZXtqrHQ;
         "pkg-26.11.25-mc26.4-pre-1" = _BZ5ZgrTw;
         "pkg-26.11.28-mc26.4-pre-2" = _dGnwYo2I;
-        "default" = _dGnwYo2I;
+        "pkg-26.12.02-mc26.4-pre-3" = _2KXYw12S;
+        "pkg-26.12.04-mc26.4-rc-1" = _Fcr2jWuj;
+        "default" = _Fcr2jWuj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-third-person-camera";

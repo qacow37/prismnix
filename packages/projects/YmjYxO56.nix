@@ -116,6 +116,21 @@ let
             "file" = "copperoverthrow-1.1.0-forge-1.20.1.jar";
             "hash" = "sha512-5yOvLu4hsgM0YTB8h++q0RyBEf2G4boLOBQbzL94sXd0AHZ0tgBfFQU9+MIzh5C0Qu//a/PK4rp3lLz7TuzSPg==";
         };
+        _HCnjPj24 = {
+            "id" = "HCnjPj24";
+            "file" = "copperoverthrow-1.1.1-forge-1.20.1.jar";
+            "hash" = "sha512-ptZsK9XUAO0AMRBEoRztvM9Cfgkq7UJxdgAsDs8z8xEudTdAtOv+GEDAYfqHB+fJM7QBemwZWq7JCDDMSEF9Yw==";
+        };
+        _K3RDSMRE = {
+            "id" = "K3RDSMRE";
+            "file" = "copperoverthrow-1.1.1-neoforge-1.21.1.jar";
+            "hash" = "sha512-3QIJ2q3/AEWT5h3udEow3OGHJO0+bWLxvC0kW0Owia9PbNgwTvuJC29WWkEf9r/LbIab+2qAxeEre23TCWkCjQ==";
+        };
+        _RCsl09OP = {
+            "id" = "RCsl09OP";
+            "file" = "copperoverthrow-1.1.2-forge-1.20.1.jar";
+            "hash" = "sha512-dXX7H1/RdfJLVuVAEF5rQr5p+oSxoJcVoQVd2r3RKM1PTAVg0czTw86WtF7+KNwQ1spKLuzQfBFhvaYV4mwUvw==";
+        };
     in {
         "yCzFaRAs" = _yCzFaRAs;
         "a0R51yg8" = _a0R51yg8;
@@ -140,9 +155,12 @@ let
         "Jmw1QRsA" = _Jmw1QRsA;
         "pkIdl0V4" = _pkIdl0V4;
         "MOoQlbRI" = _MOoQlbRI;
-        "neoforge-1.21.1" = _pkIdl0V4;
-        "neoforge-1.20.1" = _MOoQlbRI;
-        "forge-1.20.1" = _MOoQlbRI;
+        "HCnjPj24" = _HCnjPj24;
+        "K3RDSMRE" = _K3RDSMRE;
+        "RCsl09OP" = _RCsl09OP;
+        "neoforge-1.21.1" = _K3RDSMRE;
+        "neoforge-1.20.1" = _RCsl09OP;
+        "forge-1.20.1" = _RCsl09OP;
         "pkg-copperoverthrow-0.0.1" = _yCzFaRAs;
         "pkg-copperoverthrow-0.0.2" = _a0R51yg8;
         "pkg-copperoverthrow-0.1.1" = _Y3dYLdGk;
@@ -165,7 +183,9 @@ let
         "pkg-copperoverthrow-1.0.1" = _T9UVUUrt;
         "pkg-copperoverthrow-1.0.2" = _Jmw1QRsA;
         "pkg-copperoverthrow-1.1.0" = _MOoQlbRI;
-        "default" = _MOoQlbRI;
+        "pkg-copperoverthrow-1.1.1" = _K3RDSMRE;
+        "pkg-copperoverthrow-1.1.2" = _RCsl09OP;
+        "default" = _RCsl09OP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "copper-overthrow";

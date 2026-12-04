@@ -51,6 +51,11 @@ let
             "file" = "Painted Pixels Pack 26.3 M15.zip";
             "hash" = "sha512-ie1qbY+ckk6jTdZbPbkv1uAl1dLK0NczNVLcuDLe3Y2y5nvExrFGObv78Rle3SeJnSFC1xnCLgm2Kyxr0cqF9w==";
         };
+        _6J2KPos6 = {
+            "id" = "6J2KPos6";
+            "file" = "Painted Pixels Pack 26.3 M16.zip";
+            "hash" = "sha512-36AZ8UjbG8sQPMruTZAN9WClBSttBjjR+1w9CHNuL2loEmtxLt7pWVrsO1sHmtKmkXBRhrR9vG5YPdFIbuOFIw==";
+        };
     in {
         "MIbCVUpr" = _MIbCVUpr;
         "E1QFg2mI" = _E1QFg2mI;
@@ -62,13 +67,14 @@ let
         "KIFk01iA" = _KIFk01iA;
         "dQrBSw7H" = _dQrBSw7H;
         "wQpRAf1Q" = _wQpRAf1Q;
+        "6J2KPos6" = _6J2KPos6;
         "minecraft-1.21.10" = _E1QFg2mI;
         "minecraft-1.21.11" = _Cclkoylj;
         "minecraft-26.1" = _IxLHTpov;
         "minecraft-26.1.1" = _IxLHTpov;
         "minecraft-26.1.2" = _IxLHTpov;
         "minecraft-26.2" = _dQrBSw7H;
-        "minecraft-26.3" = _wQpRAf1Q;
+        "minecraft-26.3" = _6J2KPos6;
         "pkg-2" = _MIbCVUpr;
         "pkg-3" = _E1QFg2mI;
         "pkg-4" = _Cclkoylj;
@@ -79,7 +85,8 @@ let
         "pkg-12" = _KIFk01iA;
         "pkg-13" = _dQrBSw7H;
         "pkg-15" = _wQpRAf1Q;
-        "default" = _wQpRAf1Q;
+        "pkg-16" = _6J2KPos6;
+        "default" = _6J2KPos6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "painted-pixels-pack";

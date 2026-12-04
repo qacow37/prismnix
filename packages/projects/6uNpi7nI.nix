@@ -26,20 +26,28 @@ let
             "file" = "areaeffectcloud3d-2.0.0.0.jar";
             "hash" = "sha512-GUyPydG2vcImMSWsy3WjmkkE0tpP83NAI4rvkI3p3xJkhrcwAWHhVeatHSBCE4jUHBiIbj2vwC8PUh1Bdz1PcA==";
         };
+        _jlvbmkc1 = {
+            "id" = "jlvbmkc1";
+            "file" = "areaeffectcloud3d-3.0.0.0.jar";
+            "hash" = "sha512-D2UBjDGuZymbSuhnvLe8cQxR+D8pKM3keaU7L3GIAyNw3AJ4EHL5cRmkKX0wlw0XMrzb9pTyHkigiddcKAlxAQ==";
+        };
     in {
         "DJzO7X7a" = _DJzO7X7a;
         "KVmacarg" = _KVmacarg;
         "EO7otpRz" = _EO7otpRz;
         "QevoTLB5" = _QevoTLB5;
         "SGQigNAv" = _SGQigNAv;
+        "jlvbmkc1" = _jlvbmkc1;
         "forge-1.20.1" = _QevoTLB5;
         "neoforge-1.21.1" = _SGQigNAv;
+        "neoforge-26.1.2" = _jlvbmkc1;
         "pkg-1.0.0" = _DJzO7X7a;
         "pkg-1.0.1" = _KVmacarg;
         "pkg-1.0.3" = _EO7otpRz;
         "pkg-1.0.4" = _QevoTLB5;
         "pkg-2.0.0.0" = _SGQigNAv;
-        "default" = _SGQigNAv;
+        "pkg-3.0.0.0" = _jlvbmkc1;
+        "default" = _jlvbmkc1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "area-effect-clouds-3d";

@@ -276,6 +276,11 @@ let
             "file" = "morerelics-1.8.0-1.20.1.jar";
             "hash" = "sha512-sgxoVfOg8JListnto3WcS7slqlBzrQ3J5KSDiWQqgPVNhOwf2XdEiD9ffoqI5X2m/PxC0l0G4xenVsqtyhEyQA==";
         };
+        _vRi1nvmE = {
+            "id" = "vRi1nvmE";
+            "file" = "morerelics-1.8.0-forRelics-0.12.13-1.0-1.21.1.jar";
+            "hash" = "sha512-fEjK5DNNUslN5PlK8TPudeFO71mmPK5he8tuf6i1pb9XTwdKsF/P3ptHqBFGkIhXv7TnA+npP1KzlOgx6Q7yuA==";
+        };
     in {
         "XpnRxUFv" = _XpnRxUFv;
         "wvSO9JIj" = _wvSO9JIj;
@@ -332,7 +337,8 @@ let
         "vFU5WdGv" = _vFU5WdGv;
         "N51REAWP" = _N51REAWP;
         "chrDqI1c" = _chrDqI1c;
-        "neoforge-1.21.1" = _N51REAWP;
+        "vRi1nvmE" = _vRi1nvmE;
+        "neoforge-1.21.1" = _vRi1nvmE;
         "forge-1.20.1" = _chrDqI1c;
         "pkg-1.0.0" = _XpnRxUFv;
         "pkg-1.0.1" = _wvSO9JIj;
@@ -365,7 +371,8 @@ let
         "pkg-1.7.7" = _d70gIvfg;
         "pkg-1.7.7-forRelics-0.12.8-1.0" = _vFU5WdGv;
         "pkg-1.8.0" = _chrDqI1c;
-        "default" = _chrDqI1c;
+        "pkg-1.8.0-forRelics-0.12.13-1.0" = _vRi1nvmE;
+        "default" = _vRi1nvmE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-relics";

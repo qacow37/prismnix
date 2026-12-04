@@ -186,6 +186,11 @@ let
             "file" = "Prime's HD Textures [32x].zip";
             "hash" = "sha512-cAUjZeuT6wWypogh6Qp1dsuk4n+xrJKN6aNe66bczAk/2H4zuVfRzRPl2lAUljVfaqoIfm8YP7KHKnPLJmDPyw==";
         };
+        _c7mCctg7 = {
+            "id" = "c7mCctg7";
+            "file" = "Prime's HD Textures [32x].zip";
+            "hash" = "sha512-OHcadZgc5oLCbUT6ZdVV13qCrBhtGuFaOo+ngOILkm8AJuq7zeY8lwB+JpmcobLC6M6NKNI1qmiP4hkW3T1yxQ==";
+        };
     in {
         "uKnl7TVp" = _uKnl7TVp;
         "u9LHEBqe" = _u9LHEBqe;
@@ -224,6 +229,7 @@ let
         "iYo8i1vv" = _iYo8i1vv;
         "LQnBLD4p" = _LQnBLD4p;
         "3iVASGJL" = _3iVASGJL;
+        "c7mCctg7" = _c7mCctg7;
         "minecraft-1.19.4" = _uKnl7TVp;
         "minecraft-1.20" = _HuWc2fPZ;
         "minecraft-1.20.1" = _HuWc2fPZ;
@@ -242,7 +248,7 @@ let
         "minecraft-26.1.1" = _EsWA4V43;
         "minecraft-26.1.2" = _EsWA4V43;
         "minecraft-26.2" = _iYo8i1vv;
-        "minecraft-26.3" = _3iVASGJL;
+        "minecraft-26.3" = _c7mCctg7;
         "pkg-0.28" = _uKnl7TVp;
         "pkg-0.29" = _u9LHEBqe;
         "pkg-0.30" = _ytnc8aMZ;
@@ -280,7 +286,8 @@ let
         "pkg-56.2" = _iYo8i1vv;
         "pkg-57" = _LQnBLD4p;
         "pkg-58" = _3iVASGJL;
-        "default" = _3iVASGJL;
+        "pkg-59" = _c7mCctg7;
+        "default" = _c7mCctg7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "primes-hd-textures";

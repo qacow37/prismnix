@@ -341,6 +341,11 @@ let
             "file" = "pehkui-rebuilt-fabric-3.9.0+26.4-pre-2.jar";
             "hash" = "sha512-qej4EGF63jiDHqTcOJU/juugPdcv1b4GcW95FUAJWkb7Lf//VNGSG3cB+NT/7YUcZb/UrDlDu1HB+p1eInFABQ==";
         };
+        _jiyn2s4Z = {
+            "id" = "jiyn2s4Z";
+            "file" = "pehkui-rebuilt-fabric-3.9.0+26.4-pre-3.jar";
+            "hash" = "sha512-Yn1daiXU9O5uT2VV9Yxk+FEN0mmdlZ8nkCSqJdq1AjTfMYP5AOLVTAwO1x6yIk0PpwvjratUEvY4HMmXm4IWRQ==";
+        };
     in {
         "8jAPmdu0" = _8jAPmdu0;
         "ZvqEKuNn" = _ZvqEKuNn;
@@ -410,6 +415,7 @@ let
         "sfIV3SBs" = _sfIV3SBs;
         "SuRm5xal" = _SuRm5xal;
         "vUZEUfl2" = _vUZEUfl2;
+        "jiyn2s4Z" = _jiyn2s4Z;
         "fabric-1.21.1" = _G1SwMCtV;
         "fabric-1.21.2" = _eYjpf8Om;
         "fabric-1.21.3" = _eYjpf8Om;
@@ -433,7 +439,8 @@ let
         "fabric-26.4-snapshot-10" = _SuRm5xal;
         "fabric-26.4-pre-1" = _SuRm5xal;
         "fabric-26.4-snapshot-9" = _SuRm5xal;
-        "fabric-26.4-pre-2" = _vUZEUfl2;
+        "fabric-26.4-pre-2" = _jiyn2s4Z;
+        "fabric-26.4-pre-3" = _jiyn2s4Z;
         "neoforge-1.21" = _pQdozoO0;
         "neoforge-1.21.1" = _pQdozoO0;
         "neoforge-1.21.2" = _dDZolaKH;
@@ -505,7 +512,8 @@ let
         "pkg-3.9.0+26.4-snapshot-10" = _sfIV3SBs;
         "pkg-3.9.0+26.4-pre-1" = _SuRm5xal;
         "pkg-3.9.0+26.4-pre-2" = _vUZEUfl2;
-        "default" = _vUZEUfl2;
+        "pkg-3.9.0+26.4-pre-3" = _jiyn2s4Z;
+        "default" = _jiyn2s4Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pehkui-rebuilt";

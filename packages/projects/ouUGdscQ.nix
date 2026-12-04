@@ -131,6 +131,11 @@ let
             "file" = "§6§lLumin §b16x.zip";
             "hash" = "sha512-2ADFQeXyam8wo85HHbJHcnD8EPBuC1hIeCg0hUwqK+XqGlpwifuiWTu+s2kkAd8a+pOBcTVyoLoXbDQ3mpFStg==";
         };
+        _zlYdMkLm = {
+            "id" = "zlYdMkLm";
+            "file" = "§6§lLumin §b16x.zip";
+            "hash" = "sha512-0yAdIYn40unsVDmIVUBFcahxLAv3qngKA4aaBNM1m4YBZpD4uo7gklX+3KdbTqkxYp4jVJu8ZFsLhoNt2YPHmQ==";
+        };
     in {
         "4XZVtCnZ" = _4XZVtCnZ;
         "SQcanWP4" = _SQcanWP4;
@@ -158,6 +163,7 @@ let
         "NaRUtbDW" = _NaRUtbDW;
         "smiz9prr" = _smiz9prr;
         "ECIaQzxW" = _ECIaQzxW;
+        "zlYdMkLm" = _zlYdMkLm;
         "minecraft-1.21.5" = _ECIaQzxW;
         "minecraft-1.21" = _Vv2M8YBA;
         "minecraft-1.21.1" = _Vv2M8YBA;
@@ -263,11 +269,11 @@ let
         "minecraft-24w44a" = _ECIaQzxW;
         "minecraft-24w45a" = _ECIaQzxW;
         "minecraft-24w46a" = _ECIaQzxW;
-        "minecraft-26.1" = _ECIaQzxW;
-        "minecraft-26.1.1" = _ECIaQzxW;
-        "minecraft-26.1.2" = _ECIaQzxW;
-        "minecraft-26.2" = _ECIaQzxW;
-        "minecraft-26.3" = _ECIaQzxW;
+        "minecraft-26.1" = _zlYdMkLm;
+        "minecraft-26.1.1" = _zlYdMkLm;
+        "minecraft-26.1.2" = _zlYdMkLm;
+        "minecraft-26.2" = _zlYdMkLm;
+        "minecraft-26.3" = _zlYdMkLm;
         "pkg-1.0" = _4XZVtCnZ;
         "pkg-1.1" = _SQcanWP4;
         "pkg-1.2" = _pqLdkxxx;
@@ -294,7 +300,8 @@ let
         "pkg-2.0" = _NaRUtbDW;
         "pkg-2.1" = _smiz9prr;
         "pkg-2.2" = _ECIaQzxW;
-        "default" = _ECIaQzxW;
+        "pkg-2.2.1" = _zlYdMkLm;
+        "default" = _zlYdMkLm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lumin16x";

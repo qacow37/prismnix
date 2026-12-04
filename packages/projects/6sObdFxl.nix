@@ -166,6 +166,16 @@ let
             "file" = "zps-1.21.1-2.7.0.jar";
             "hash" = "sha512-L1tY1gVZIlWNJHTJ/mtmdgusT+czA6yAsU4bn3NlCcpvNZisJ18MJ8+scRkMTLUZHx7NodI2FqxHttgJshtc6A==";
         };
+        _ooZZyTKU = {
+            "id" = "ooZZyTKU";
+            "file" = "zps-1.20.1-2.7.1.jar";
+            "hash" = "sha512-9x5bCgj0QVJGv/pVy/1UXHHOzmyQuL2waDMbaCwTwiXzXyrBFFFR8eVC2MWIPr0Ttw4Syt603hWfhCGh/9iuTg==";
+        };
+        _ohokxJLB = {
+            "id" = "ohokxJLB";
+            "file" = "zps-1.21.1-2.7.1.jar";
+            "hash" = "sha512-5P0elMCNTO5XtvCB8hDtukAcMiG4TLcAeQwaQh1TMmF4wE8qexboDFvNauN7grrj10jT7D5zq6kxw+vSx3FYnQ==";
+        };
     in {
         "rdhL2nml" = _rdhL2nml;
         "6W49NXj6" = _6W49NXj6;
@@ -200,8 +210,10 @@ let
         "myaXWuwR" = _myaXWuwR;
         "5GdUc4qX" = _5GdUc4qX;
         "RC53LX1m" = _RC53LX1m;
-        "forge-1.20.1" = _5GdUc4qX;
-        "neoforge-1.21.1" = _RC53LX1m;
+        "ooZZyTKU" = _ooZZyTKU;
+        "ohokxJLB" = _ohokxJLB;
+        "forge-1.20.1" = _ooZZyTKU;
+        "neoforge-1.21.1" = _ohokxJLB;
         "pkg-1.20.1-1.0.2" = _rdhL2nml;
         "pkg-1.21.1-1.0.2" = _6W49NXj6;
         "pkg-1.20.1-1.0.3" = _AyUauyAp;
@@ -235,7 +247,9 @@ let
         "pkg-1.21.1-2.6.4" = _myaXWuwR;
         "pkg-1.20.1-2.7.0" = _5GdUc4qX;
         "pkg-1.21.1-2.7.0" = _RC53LX1m;
-        "default" = _RC53LX1m;
+        "pkg-1.20.1-2.7.1" = _ooZZyTKU;
+        "pkg-1.21.1-2.7.1" = _ohokxJLB;
+        "default" = _ohokxJLB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zps";

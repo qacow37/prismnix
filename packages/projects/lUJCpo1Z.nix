@@ -246,6 +246,26 @@ let
             "file" = "Throwing-Disc-Backport-1.1.0.2-1.20.4-fabric.jar";
             "hash" = "sha512-pjbnU6ggWKb/8rpdvMxbOFQjMGUHOlCS3iz1MO4thy+Tu5RH8746W7NkkMr0cTVCVewPVQLU/DlokYOsBB+zKg==";
         };
+        _k4tLGazM = {
+            "id" = "k4tLGazM";
+            "file" = "Throwing-Disc-Backport-1.2.0.0-1.19.2-forge.jar";
+            "hash" = "sha512-wqluGOvvD87FMjxDh1AQi4QYGjuBRfRFE2FR5XBMLw09lfwSX7KQAOpKw+KNKzfYBzXySjQlDn7YC4ulMYljiA==";
+        };
+        _CGfaKsGz = {
+            "id" = "CGfaKsGz";
+            "file" = "Throwing-Disc-Backport-1.2.0.0-1.18.2-forge.jar";
+            "hash" = "sha512-Z5+Esca44JnhPftvzHersNb+8N7qMEOBBswZT0siUQnciPs8R1pfLcXoY35+wcoZo+sg0XLEoCI3kmR9pSusiw==";
+        };
+        _zm2j5HSW = {
+            "id" = "zm2j5HSW";
+            "file" = "Throwing-Disc-Backport-1.2.0.0-1.19.2-fabric.jar";
+            "hash" = "sha512-oYUHc6zhN21rlEpemSZDLhiuNNa55F9mSdwlVG0weNjGSKFDh22o3zz1U29630UCNEad79K2ZagjLy2U5KVJWg==";
+        };
+        _EzxUzRI5 = {
+            "id" = "EzxUzRI5";
+            "file" = "Throwing-Disc-Backport-1.2.0.0-1.18.2-fabric.jar";
+            "hash" = "sha512-+792onqCBniiz2S6usYEOAAwYnqfjur2RKnn5pdZBi9P4zebhF5zZmru1LPk3uQpuICgMMShGVEGfMoCkU7jLA==";
+        };
     in {
         "M5mSmsm5" = _M5mSmsm5;
         "TrKjcxgU" = _TrKjcxgU;
@@ -296,6 +316,10 @@ let
         "rvd9AqCz" = _rvd9AqCz;
         "WzaoN7ek" = _WzaoN7ek;
         "Fm5xxUrw" = _Fm5xxUrw;
+        "k4tLGazM" = _k4tLGazM;
+        "CGfaKsGz" = _CGfaKsGz;
+        "zm2j5HSW" = _zm2j5HSW;
+        "EzxUzRI5" = _EzxUzRI5;
         "fabric-1.20.1" = _8M0bPJzz;
         "fabric-1.21.1" = _2gIpoKVf;
         "fabric-1.21.4" = _QQo02cC8;
@@ -306,6 +330,8 @@ let
         "fabric-26.3" = _XCK43BhE;
         "fabric-1.16.5" = _9pveqvel;
         "fabric-1.20.4" = _Fm5xxUrw;
+        "fabric-1.19.2" = _zm2j5HSW;
+        "fabric-1.18.2" = _EzxUzRI5;
         "neoforge-1.20.1" = _2CiOHDQs;
         "neoforge-1.21.1" = _JyL06tCJ;
         "neoforge-1.21.4" = _zI6eWrc2;
@@ -319,6 +345,8 @@ let
         "forge-1.12.2" = _WSBBhkBc;
         "forge-1.16.5" = _AMuDn0X5;
         "forge-1.20.4" = _rvd9AqCz;
+        "forge-1.19.2" = _k4tLGazM;
+        "forge-1.18.2" = _CGfaKsGz;
         "pkg-0.0.0.1" = _M5mSmsm5;
         "pkg-1.0.0.0" = _TrKjcxgU;
         "pkg-1.0.0.1" = _8KSjDrDC;
@@ -327,7 +355,8 @@ let
         "pkg-1.1.0.1" = _8pV4QmAu;
         "pkg-1.1.0.2" = _Fm5xxUrw;
         "pkg-1.1.0.2-1.16.5-forge" = _AMuDn0X5;
-        "default" = _Fm5xxUrw;
+        "pkg-1.2.0.0" = _EzxUzRI5;
+        "default" = _EzxUzRI5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "throwing-disc-backport";

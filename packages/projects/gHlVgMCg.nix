@@ -76,6 +76,11 @@ let
             "file" = "animalsplus-1.2.6-26.2.jar";
             "hash" = "sha512-Y8CFEJp/SaSJQtpq+/ZsjAlyv0/1NEXiSvjA/ypcKtlh6zpW96ch1tvUCJqJOFE7zdiP1PRBFjrvbz/w9L35fw==";
         };
+        _nYrU21FF = {
+            "id" = "nYrU21FF";
+            "file" = "Fabric-Animals-1.2.6_for_mc-26.3.jar";
+            "hash" = "sha512-It0Fv3l8Jq5n8o5OmE3zjvxKM2igo+fVvXluFuH7BJq0VhdQp57MGsO2B7j+TCp9H9PtQL82XiA83DL19FxokQ==";
+        };
     in {
         "MtLaWU97" = _MtLaWU97;
         "bbEGLWvx" = _bbEGLWvx;
@@ -92,6 +97,7 @@ let
         "2UsdVgVu" = _2UsdVgVu;
         "bpdh2ixG" = _bpdh2ixG;
         "zq2iIlIo" = _zq2iIlIo;
+        "nYrU21FF" = _nYrU21FF;
         "fabric-1.21.5" = _wO4qCSy8;
         "fabric-1.21.6" = _UD6wLmGF;
         "fabric-1.21.7" = _UD6wLmGF;
@@ -103,6 +109,7 @@ let
         "fabric-26.1.1" = _bpdh2ixG;
         "fabric-26.1.2" = _bpdh2ixG;
         "fabric-26.2" = _zq2iIlIo;
+        "fabric-26.3" = _nYrU21FF;
         "pkg-1.2.3" = _MtLaWU97;
         "pkg-1.2.3-1.21.6" = _bbEGLWvx;
         "pkg-1.2.3-1.21.7" = _ZoTLjXXI;
@@ -118,7 +125,8 @@ let
         "pkg-1.2.6-1.21.9-11" = _2UsdVgVu;
         "pkg-1.2.6-26.1-26.1.2" = _bpdh2ixG;
         "pkg-1.2.6-26.2" = _zq2iIlIo;
-        "default" = _zq2iIlIo;
+        "pkg-1.2.6-26.3" = _nYrU21FF;
+        "default" = _nYrU21FF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animals-plus";

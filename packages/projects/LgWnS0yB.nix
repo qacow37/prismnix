@@ -31,6 +31,11 @@ let
             "file" = "variantvanillablocks-1.3.7.jar";
             "hash" = "sha512-cWcs2XmKV9Dlg3bUn9mPg41H/luHhaGVcOwWhYvCAdFB6+e1KLV8ipVSUT1D/ovEZa9vPlA60T9JpJnI1k6VTw==";
         };
+        _griSq93y = {
+            "id" = "griSq93y";
+            "file" = "variantvanillablocks-2.3.0.jar";
+            "hash" = "sha512-QvORgCpJcdXi9St8DeCv0VjSl6xizLzEULwi49k/sYnFrvVyImrhGidbJHN1VKQ6KimtniKdCZeAwS0zKTpeag==";
+        };
     in {
         "bP2DMS0W" = _bP2DMS0W;
         "lMPjtAb7" = _lMPjtAb7;
@@ -38,12 +43,15 @@ let
         "moKtZYFu" = _moKtZYFu;
         "GtA4fgwm" = _GtA4fgwm;
         "xj3gAOlf" = _xj3gAOlf;
+        "griSq93y" = _griSq93y;
         "fabric-1.20" = _GtA4fgwm;
         "fabric-1.20.1" = _GtA4fgwm;
         "fabric-1.19.2" = _lMPjtAb7;
         "fabric-1.20.2" = _xj3gAOlf;
         "fabric-1.20.3" = _xj3gAOlf;
         "fabric-1.20.4" = _xj3gAOlf;
+        "fabric-1.21.1" = _griSq93y;
+        "fabric-1.21" = _griSq93y;
         "quilt-1.19.2" = _lMPjtAb7;
         "quilt-1.20" = _GtA4fgwm;
         "quilt-1.20.1" = _GtA4fgwm;
@@ -52,7 +60,8 @@ let
         "pkg-1.3.6" = _41nMCXWM;
         "pkg-1.3.7" = _xj3gAOlf;
         "pkg-1.3.8" = _GtA4fgwm;
-        "default" = _xj3gAOlf;
+        "pkg-2.3" = _griSq93y;
+        "default" = _griSq93y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "variant-vanilla-blocks";

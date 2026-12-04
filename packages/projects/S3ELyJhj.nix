@@ -1326,6 +1326,76 @@ let
             "file" = "biology-dictionary-1.5.0-beta2-mc1.20.1-fabric.jar";
             "hash" = "sha512-ZbP+SI62wlVShxYJoOC2lzrrVdo9rwJCZD3VPEDSWobn/ECYmsGwggHVLoWxLqcWyJoXSCCrragnfCyT1yTIOA==";
         };
+        _wH9K8gVY = {
+            "id" = "wH9K8gVY";
+            "file" = "biology-dictionary-1.5.0-beta2-mc1.19.2-forge.jar";
+            "hash" = "sha512-pD0SR2e38TvY1WnwryjuVY2FLeOyYCK0GLrXjzx0axfBdWKv6RxVys+jDOsxo4jjQNE0UK73+aF26MoQCeUxHg==";
+        };
+        _UxopmLHG = {
+            "id" = "UxopmLHG";
+            "file" = "biology-dictionary-1.5.0-beta2-mc1.19.2-fabric.jar";
+            "hash" = "sha512-ZKJCs/5ga9Xg8ZD1AJGoCnaJ5DvZLtR4gPJZ8t57JHMPhhU2L+7OZN0/HSzlao5wnisM+RjoBOdxARrIytKoNQ==";
+        };
+        _sVXbwxok = {
+            "id" = "sVXbwxok";
+            "file" = "biology-dictionary-1.5.1-mc26.3-neoforge.jar";
+            "hash" = "sha512-Fmmca1jOCy5nG3g0+80OvwYWZGSA676djqlwCNqQr3/dE0Y8iuWb9sVfRb8drrjIh9USRMR4q91rwunfnQBQhg==";
+        };
+        _tJz5WsC5 = {
+            "id" = "tJz5WsC5";
+            "file" = "biology-dictionary-1.5.1-mc26.3-fabric.jar";
+            "hash" = "sha512-CjmbqsQ9L6ZkSrVSO2O8fO7dSNOiy0wmKSE7dkOjq9nGmRVjlbUjpjDgbZYlnDCp3znZKQupKzu5rUHYrcQk0Q==";
+        };
+        _aAZAsgXL = {
+            "id" = "aAZAsgXL";
+            "file" = "biology-dictionary-1.5.1-mc26.2-neoforge.jar";
+            "hash" = "sha512-SmoYaSfooqSTihpO/eTJeNI1EKLPbHXkvO18cR3c4/Y8RNQ1xXPaRPFLM/ndXr6tZw5udBGhrFncbJTGx6yToQ==";
+        };
+        _pZBEmuVP = {
+            "id" = "pZBEmuVP";
+            "file" = "biology-dictionary-1.5.1-mc26.2-fabric.jar";
+            "hash" = "sha512-B0Q9+4fODerFt4JtH/QQzyVMfw7hKXO+ykPXOb5a8fnGmmVAWRsFf6P3BuwWctxI7g1ebMaem892bX86ZBm1fQ==";
+        };
+        _NQs40D2w = {
+            "id" = "NQs40D2w";
+            "file" = "biology-dictionary-1.5.1-mc26.1.2-neoforge.jar";
+            "hash" = "sha512-GCLJaGBuARDyhEMUYpHhTcia1UF77676xYCcpUKQ8gc2twzi8RIaXO0OCJqyKdHotQ9UxKNZBkpFkbw+RVwH4g==";
+        };
+        _LS4VXtJy = {
+            "id" = "LS4VXtJy";
+            "file" = "biology-dictionary-1.5.1-mc26.1.2-fabric.jar";
+            "hash" = "sha512-nod35the8mzYDRy9xKTbHFXe8Q+15cyKFVJxhY3apBAmbCoiOao0GlqgrWM41mMS8V9CGsPxc5VzzECaX4sFnw==";
+        };
+        _DYobIhsv = {
+            "id" = "DYobIhsv";
+            "file" = "biology-dictionary-1.5.1-mc1.21.11-neoforge.jar";
+            "hash" = "sha512-ofo82FCegopjwPlUeno5Am+2AiTuCzw8vg+ZU3e+IHsM6zCApe7wG14bb2D5hZdSzeTCgIN2xcTZ/17TosdHqg==";
+        };
+        _qVtRBoWF = {
+            "id" = "qVtRBoWF";
+            "file" = "biology-dictionary-1.5.1-mc1.21.11-fabric.jar";
+            "hash" = "sha512-SvmP8K71jMn/7hSXEObzXZzV0bbSNgQIS77zzu4/sSTjTGr4aQInSAtDVs9amLTwxSQ/fWn9VwaA5wnSPPYtKA==";
+        };
+        _JS6VDyKB = {
+            "id" = "JS6VDyKB";
+            "file" = "biology-dictionary-1.5.1-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-IDD1yY2JWBKbOdJcvXAiUNLCfz5v60I+Bc8WfpLJZuLt6JzH3wmob7ujk4eO0zKx97ZpqQM+w5LlfIi+gm9bLA==";
+        };
+        _2bSnxi6S = {
+            "id" = "2bSnxi6S";
+            "file" = "biology-dictionary-1.5.1-mc1.21.1-fabric.jar";
+            "hash" = "sha512-+NhBM56PCbtS38p8Xs7L70q2jihnNKD/9GueuLSKXzFkZaO5CvgyZMDgfc3Bk7AOKpG3fW4jq7hO7TMrx12tzQ==";
+        };
+        _Ru1HAmgt = {
+            "id" = "Ru1HAmgt";
+            "file" = "biology-dictionary-1.5.1-mc1.20.1-forge.jar";
+            "hash" = "sha512-p7VZzsgQYyYuXeejgtODoxfmoEnYW5C9aIR628FR0tE8mPVnK1jcKhkGU3G43y+6ryuv+IZ5SvIt+3ATzEiU0w==";
+        };
+        _BI84MfHR = {
+            "id" = "BI84MfHR";
+            "file" = "biology-dictionary-1.5.1-mc1.20.1-fabric.jar";
+            "hash" = "sha512-J8V5C+2zjVINfAlvU+IZ95lQDK5VESQ1UcwKtAv/VvXoztu2i0zpQ1rX0oEGMJloXZ/rhMt+B99Fn8PboRoovQ==";
+        };
     in {
         "rmNEHubR" = _rmNEHubR;
         "jV70aY6h" = _jV70aY6h;
@@ -1592,18 +1662,34 @@ let
         "cE7rxSgZ" = _cE7rxSgZ;
         "Sjr4RBVL" = _Sjr4RBVL;
         "41mraJEM" = _41mraJEM;
-        "fabric-1.21.11" = _2KZu3N2P;
-        "fabric-1.21.1" = _2Z4JSiPj;
-        "fabric-1.20.1" = _41mraJEM;
-        "fabric-26.1.2" = _fup4Y0hF;
-        "fabric-26.2" = _EPKmSKjp;
-        "fabric-26.3" = _cE7rxSgZ;
-        "neoforge-1.21.11" = _cdpJS99k;
-        "neoforge-1.21.1" = _lWylTLvf;
-        "neoforge-26.1.2" = _aJGuhIDG;
-        "neoforge-26.2" = _eCU3evfd;
-        "neoforge-26.3" = _4Aj4hW5N;
-        "forge-1.20.1" = _Sjr4RBVL;
+        "wH9K8gVY" = _wH9K8gVY;
+        "UxopmLHG" = _UxopmLHG;
+        "sVXbwxok" = _sVXbwxok;
+        "tJz5WsC5" = _tJz5WsC5;
+        "aAZAsgXL" = _aAZAsgXL;
+        "pZBEmuVP" = _pZBEmuVP;
+        "NQs40D2w" = _NQs40D2w;
+        "LS4VXtJy" = _LS4VXtJy;
+        "DYobIhsv" = _DYobIhsv;
+        "qVtRBoWF" = _qVtRBoWF;
+        "JS6VDyKB" = _JS6VDyKB;
+        "2bSnxi6S" = _2bSnxi6S;
+        "Ru1HAmgt" = _Ru1HAmgt;
+        "BI84MfHR" = _BI84MfHR;
+        "fabric-1.21.11" = _qVtRBoWF;
+        "fabric-1.21.1" = _2bSnxi6S;
+        "fabric-1.20.1" = _BI84MfHR;
+        "fabric-26.1.2" = _LS4VXtJy;
+        "fabric-26.2" = _pZBEmuVP;
+        "fabric-26.3" = _tJz5WsC5;
+        "fabric-1.19.2" = _UxopmLHG;
+        "neoforge-1.21.11" = _DYobIhsv;
+        "neoforge-1.21.1" = _JS6VDyKB;
+        "neoforge-26.1.2" = _NQs40D2w;
+        "neoforge-26.2" = _aAZAsgXL;
+        "neoforge-26.3" = _sVXbwxok;
+        "forge-1.20.1" = _Ru1HAmgt;
+        "forge-1.19.2" = _wH9K8gVY;
         "pkg-0.5.0" = _rmNEHubR;
         "pkg-0.5.1" = _jV70aY6h;
         "pkg-v0.5.2-mc1.21.11-fabric" = _unBC7Fcq;
@@ -1869,7 +1955,21 @@ let
         "pkg-v1.5.0-beta-mc26.3-fabric" = _cE7rxSgZ;
         "pkg-v1.5.0-beta2-mc1.20.1-forge" = _Sjr4RBVL;
         "pkg-v1.5.0-beta2-mc1.20.1-fabric" = _41mraJEM;
-        "default" = _41mraJEM;
+        "pkg-v1.5.0-beta2-mc1.19.2-forge" = _wH9K8gVY;
+        "pkg-v1.5.0-beta2-mc1.19.2-fabric" = _UxopmLHG;
+        "pkg-v1.5.1-mc26.3-neoforge" = _sVXbwxok;
+        "pkg-v1.5.1-mc26.3-fabric" = _tJz5WsC5;
+        "pkg-v1.5.1-mc26.2-neoforge" = _aAZAsgXL;
+        "pkg-v1.5.1-mc26.2-fabric" = _pZBEmuVP;
+        "pkg-v1.5.1-mc26.1.2-neoforge" = _NQs40D2w;
+        "pkg-v1.5.1-mc26.1.2-fabric" = _LS4VXtJy;
+        "pkg-v1.5.1-mc1.21.11-neoforge" = _DYobIhsv;
+        "pkg-v1.5.1-mc1.21.11-fabric" = _qVtRBoWF;
+        "pkg-v1.5.1-mc1.21.1-neoforge" = _JS6VDyKB;
+        "pkg-v1.5.1-mc1.21.1-fabric" = _2bSnxi6S;
+        "pkg-v1.5.1-mc1.20.1-forge" = _Ru1HAmgt;
+        "pkg-v1.5.1-mc1.20.1-fabric" = _BI84MfHR;
+        "default" = _BI84MfHR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biology-dictionary";

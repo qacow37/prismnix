@@ -266,6 +266,36 @@ let
             "file" = "vanilla-outsider-true-sleep-1.3.30+26.3.jar";
             "hash" = "sha512-n+7SfkaXYxsRjcef7Hh6h969qpRczCWVTtxeHltoXMzMnzB3djUboZC/Va3RmHejAdYI7gDeT7sXSLSjJX0Brg==";
         };
+        _5QRmqlzc = {
+            "id" = "5QRmqlzc";
+            "file" = "vanilla-outsider-true-sleep-1.0.3+1.20.1.jar";
+            "hash" = "sha512-Rl4Z6rZZVxxpR/7dSKd7oS6xn8A5S4szXJ++r6lZdD0HE0LsO4fYCzjy73oNgV9GClUCnHoiaDrPcWn6iUn1MQ==";
+        };
+        _mKyD99us = {
+            "id" = "mKyD99us";
+            "file" = "vanilla-outsider-true-sleep-1.0.3+1.21.1.jar";
+            "hash" = "sha512-VBelwwrk8R/WWCim7riB2MNhXsVefXHnIUS1qlKCY6cZPctGZDZeaNUxSt/Lcq68ddJgUxIr+CUKrI7bTreAgw==";
+        };
+        _VD1xtYon = {
+            "id" = "VD1xtYon";
+            "file" = "vanilla-outsider-true-sleep-1.0.3+1.21.11.jar";
+            "hash" = "sha512-6b8AB3Uw/2lo9VY+erRDh0Uwlj01iXJQfLXbGz3F37pQiCccSyE9erNAdQNFmQW2IsDrR7T/Ww4KE0JIN6g7cQ==";
+        };
+        _7I067gYk = {
+            "id" = "7I067gYk";
+            "file" = "vanilla-outsider-true-sleep-1.3.34+26.1.2.jar";
+            "hash" = "sha512-C8w2nfMgVYzDw/7KzsmZ2IRGYC1VdAxTAkq2zD0H0CIta8zznYMPSniYBtR+QKZs5l0uu7rSjzSApvOIfNd16Q==";
+        };
+        _qG5VJY65 = {
+            "id" = "qG5VJY65";
+            "file" = "vanilla-outsider-true-sleep-1.3.34+26.2.jar";
+            "hash" = "sha512-gO/4RjXOXcV+YSs/QIzuzBAiGAEbKnmXxlTGvLGYnM/GpdK1Am3bSvUtmyEVFasEyAM6Fu9kQ9ETi3eApTezPg==";
+        };
+        _qDUBN7jL = {
+            "id" = "qDUBN7jL";
+            "file" = "vanilla-outsider-true-sleep-1.3.31+26.3.jar";
+            "hash" = "sha512-HZvO+Kh9UuANtdyQXAPElRQ8PCDV/Cw/uY6f86pwlUXNdd6wiKzKJxYeXYWpeZVn+eDjo275W3QAFp1b/ujjCA==";
+        };
     in {
         "Jc9G1YZM" = _Jc9G1YZM;
         "pwQznJRY" = _pwQznJRY;
@@ -320,6 +350,12 @@ let
         "LxaNWOCC" = _LxaNWOCC;
         "7FuxWRA7" = _7FuxWRA7;
         "hJ4AClUx" = _hJ4AClUx;
+        "5QRmqlzc" = _5QRmqlzc;
+        "mKyD99us" = _mKyD99us;
+        "VD1xtYon" = _VD1xtYon;
+        "7I067gYk" = _7I067gYk;
+        "qG5VJY65" = _qG5VJY65;
+        "qDUBN7jL" = _qDUBN7jL;
         "fabric-26.1-snapshot-1" = _qgOhLOaZ;
         "fabric-26.1-snapshot-2" = _qgOhLOaZ;
         "fabric-26.1-snapshot-3" = _qgOhLOaZ;
@@ -339,14 +375,14 @@ let
         "fabric-26.1-rc-3" = _qgOhLOaZ;
         "fabric-26.1" = _Q5YbKXvb;
         "fabric-26.1.1" = _qgOhLOaZ;
-        "fabric-26.1.2" = _LxaNWOCC;
+        "fabric-26.1.2" = _7I067gYk;
         "fabric-26.2-snapshot-2" = _qgOhLOaZ;
         "fabric-26.2-snapshot-3" = _qgOhLOaZ;
         "fabric-26.2-snapshot-4" = _qgOhLOaZ;
         "fabric-26.2-snapshot-5" = _qgOhLOaZ;
         "fabric-26.2-rc-1" = _nk7jl99r;
         "fabric-26.2-rc-2" = _ohy2dwKK;
-        "fabric-26.2" = _7FuxWRA7;
+        "fabric-26.2" = _qG5VJY65;
         "fabric-26.3-snapshot-1" = _flxZKhqQ;
         "fabric-26.3-snapshot-2" = _flxZKhqQ;
         "fabric-26.3-snapshot-3" = _flxZKhqQ;
@@ -359,10 +395,10 @@ let
         "fabric-26.3-snapshot-10" = _flxZKhqQ;
         "fabric-26.3-pre-1" = _flxZKhqQ;
         "fabric-26.3-pre-2" = _flxZKhqQ;
-        "fabric-26.3" = _hJ4AClUx;
-        "fabric-1.20.1" = _fyk72j8P;
-        "fabric-1.21.1" = _7QbLJ5Z8;
-        "fabric-1.21.11" = _cN9fyTQX;
+        "fabric-26.3" = _qDUBN7jL;
+        "fabric-1.20.1" = _5QRmqlzc;
+        "fabric-1.21.1" = _mKyD99us;
+        "fabric-1.21.11" = _VD1xtYon;
         "pkg-1.0.0-26.1" = _Jc9G1YZM;
         "pkg-1.0.2-26.1" = _pwQznJRY;
         "pkg-1.1.4-26.1" = _JLtwWPuA;
@@ -416,7 +452,13 @@ let
         "pkg-1.3.33+26.1.2" = _LxaNWOCC;
         "pkg-1.3.33+26.2" = _7FuxWRA7;
         "pkg-1.3.30+26.3" = _hJ4AClUx;
-        "default" = _hJ4AClUx;
+        "pkg-1.0.3+1.20.1" = _5QRmqlzc;
+        "pkg-1.0.3+1.21.1" = _mKyD99us;
+        "pkg-1.0.3+1.21.11" = _VD1xtYon;
+        "pkg-1.3.34+26.1.2" = _7I067gYk;
+        "pkg-1.3.34+26.2" = _qG5VJY65;
+        "pkg-1.3.31+26.3" = _qDUBN7jL;
+        "default" = _qDUBN7jL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-outsider-true-sleep";

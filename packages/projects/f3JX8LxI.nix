@@ -36,6 +36,11 @@ let
             "file" = "createadvancedoptimization-1.6.jar";
             "hash" = "sha512-cEGpkoqRHE/QxAJu8i7+iuSsSgVxskdhCZPMwPX5UweMHH4Vo59y1ZElTM5Al5GIOTnfr2yAjLec5sUy3ob2oA==";
         };
+        _TlOsFsDD = {
+            "id" = "TlOsFsDD";
+            "file" = "createadvancedoptimization-1.7.jar";
+            "hash" = "sha512-Wjw0FbSgADB5wUIL5EdusnlBvBQfwdpbQ9rbUqOXsThC2sXKe4eXpkXtkOtFFPj+4AGIxCBgJzniH6n2ZZpGWA==";
+        };
     in {
         "C4fLdXJF" = _C4fLdXJF;
         "uxRa9PDe" = _uxRa9PDe;
@@ -44,7 +49,8 @@ let
         "E7HYe1YY" = _E7HYe1YY;
         "wBkaAnjm" = _wBkaAnjm;
         "s6GYZHaW" = _s6GYZHaW;
-        "neoforge-1.21.1" = _s6GYZHaW;
+        "TlOsFsDD" = _TlOsFsDD;
+        "neoforge-1.21.1" = _TlOsFsDD;
         "pkg-1.0" = _C4fLdXJF;
         "pkg-1.1" = _uxRa9PDe;
         "pkg-1.2" = _Z5l7iRCH;
@@ -52,7 +58,8 @@ let
         "pkg-1.4" = _E7HYe1YY;
         "pkg-1.5" = _wBkaAnjm;
         "pkg-1.6" = _s6GYZHaW;
-        "default" = _s6GYZHaW;
+        "pkg-1.7" = _TlOsFsDD;
+        "default" = _TlOsFsDD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-advanced-optimization";

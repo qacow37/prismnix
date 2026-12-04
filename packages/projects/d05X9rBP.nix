@@ -46,6 +46,16 @@ let
             "file" = "Champs Moves & Abilities Changes 1.51.jar";
             "hash" = "sha512-Ez12W2P1wG/GGSOYs1P10DGOxOObhXU0FZFWDkeK0ppPQ2dbwQ5Sr0rhlvzYlPDqKsmaHJSxVaXCBC0TKBL/CQ==";
         };
+        _us17Fvo7 = {
+            "id" = "us17Fvo7";
+            "file" = "Champs Moves & Abilities 1.6 M-D.zip";
+            "hash" = "sha512-YDaP1Ic0abvUD3l/dYSRxoBSUnPEVptPVi3PFGZRYm9fviFzl4kdmdtPRePDQzdAUAzjgXM85Yxvoo7L402uQw==";
+        };
+        _6bUEV8I0 = {
+            "id" = "6bUEV8I0";
+            "file" = "Champs Moves & Abilities 1.6 M-D.jar";
+            "hash" = "sha512-Aezm/PgHiCzabG6x0wF7f1ZB7AEl96bii5Zbs8EcidAA6CqZJeyD9m2GJhWoIOSFJPMTTi6I0Ys+o2+9uauOew==";
+        };
     in {
         "B5iNfbeO" = _B5iNfbeO;
         "EHkq6Zdv" = _EHkq6Zdv;
@@ -56,16 +66,19 @@ let
         "JiEDGpt5" = _JiEDGpt5;
         "dBRUQ6cj" = _dBRUQ6cj;
         "9krv5XIb" = _9krv5XIb;
-        "datapack-1.21.1" = _dBRUQ6cj;
-        "datapack-1.21" = _dBRUQ6cj;
-        "fabric-1.21.1" = _9krv5XIb;
-        "neoforge-1.21.1" = _9krv5XIb;
+        "us17Fvo7" = _us17Fvo7;
+        "6bUEV8I0" = _6bUEV8I0;
+        "datapack-1.21.1" = _us17Fvo7;
+        "datapack-1.21" = _us17Fvo7;
+        "fabric-1.21.1" = _6bUEV8I0;
+        "neoforge-1.21.1" = _6bUEV8I0;
         "pkg-1.0" = _B5iNfbeO;
         "pkg-1.3" = _X8bIT6w1;
         "pkg-1.4" = _zMHWjnGE;
         "pkg-1.5" = _JiEDGpt5;
         "pkg-1.51" = _9krv5XIb;
-        "default" = _9krv5XIb;
+        "pkg-1.6" = _6bUEV8I0;
+        "default" = _6bUEV8I0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-updated-champions-abilitiesmoves";

@@ -226,6 +226,11 @@ let
             "file" = "Oreganized 5.4.5+mc1.21.1.jar";
             "hash" = "sha512-29znlP1XfXC98jHGnQcXMf8jTIKe6/AcKwbsNhJ2A+70p38nVqVf8crgWFjb1tGIk7qdxpddhFxCiXK8h9Tv+w==";
         };
+        _yeVz1zeu = {
+            "id" = "yeVz1zeu";
+            "file" = "Oreganized 5.5.0+mc1.21.1.jar";
+            "hash" = "sha512-6saczzeIST1BsWnY0VJmnUCj8rFwCIl9N2/5SDrclFCuoamceEaILAi0oVAWdUOw3a1S9wy06Pxpj/gg4Tqc8A==";
+        };
     in {
         "Vmi2uxmr" = _Vmi2uxmr;
         "bdCZi0ca" = _bdCZi0ca;
@@ -272,6 +277,7 @@ let
         "j5le0lEL" = _j5le0lEL;
         "1qsISO2E" = _1qsISO2E;
         "ZDlOH0rD" = _ZDlOH0rD;
+        "yeVz1zeu" = _yeVz1zeu;
         "forge-1.18.2" = _xgburf97;
         "forge-1.19.2" = _8mxk6Cye;
         "forge-1.20" = _lkBhpYKn;
@@ -283,7 +289,7 @@ let
         "forge-1.20.6" = _lkBhpYKn;
         "fabric-1.20.1" = _9KLOnNlG;
         "quilt-1.20.1" = _9KLOnNlG;
-        "neoforge-1.21.1" = _ZDlOH0rD;
+        "neoforge-1.21.1" = _yeVz1zeu;
         "pkg-2.0.0-1.18.2" = _Vmi2uxmr;
         "pkg-2.0.0" = _bdCZi0ca;
         "pkg-2.0.1-1.19.2" = _xQV5lcRV;
@@ -328,7 +334,8 @@ let
         "pkg-5.4.3" = _j5le0lEL;
         "pkg-5.4.4" = _1qsISO2E;
         "pkg-5.4.5" = _ZDlOH0rD;
-        "default" = _ZDlOH0rD;
+        "pkg-5.5.0" = _yeVz1zeu;
+        "default" = _yeVz1zeu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oreganized";

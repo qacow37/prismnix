@@ -71,6 +71,21 @@ let
             "file" = "enhanced_ore_variety-26.1.2-fabric-3.0.0.jar";
             "hash" = "sha512-ecFafZywoZbjoZ39aoThppqld9LPehR4IAvpDup44+PTVpL+RxyTBPewAjxVE2k9puVp8bQqKZJN+bjHl+TaKg==";
         };
+        _Mdjj4zkK = {
+            "id" = "Mdjj4zkK";
+            "file" = "enhanced_ore_variety-26.1.2-fabric-3.0.1.jar";
+            "hash" = "sha512-rK0K2HLhobRZEbv5bqQ738im7QRCqfH4dRAFisPrYQ6M9pTyiup4O1ruCKMuJi310wCR/4U/LYnWqeNsP9A4kg==";
+        };
+        _i4M1B7bB = {
+            "id" = "i4M1B7bB";
+            "file" = "enhanced_ore_variety-26.2-fabric-3.0.0.jar";
+            "hash" = "sha512-cCN1dHWuEYqISq3vVjljpJFK/dRD06+dEQ6tuGVAE9TgGgkVB/4sjQHdsK0AnIYtGNNMw9GJfK5AwhztQhEqoA==";
+        };
+        _4Y3y6Dd1 = {
+            "id" = "4Y3y6Dd1";
+            "file" = "enhanced_ore_variety-26.3-fabric-3.0.0.jar";
+            "hash" = "sha512-7BEhjmpSFAa78dKEJKZMWJRvug1wDCt0Dbzvd5hz6JJ458aBWDwRz9Mzp+UheQ1R0VIr37kHTsNOFvBtVrTWSw==";
+        };
     in {
         "QrLeYDTQ" = _QrLeYDTQ;
         "SztFJjGb" = _SztFJjGb;
@@ -86,6 +101,9 @@ let
         "OkfTwElG" = _OkfTwElG;
         "jrFXsxGk" = _jrFXsxGk;
         "HNxR6VTx" = _HNxR6VTx;
+        "Mdjj4zkK" = _Mdjj4zkK;
+        "i4M1B7bB" = _i4M1B7bB;
+        "4Y3y6Dd1" = _4Y3y6Dd1;
         "forge-1.20.1" = _9lwBt78K;
         "neoforge-1.21.1" = _IebvE9hK;
         "neoforge-26.1.2" = _F4cQsthi;
@@ -94,7 +112,9 @@ let
         "fabric-1.20.1" = _OkfTwElG;
         "fabric-1.21" = _jrFXsxGk;
         "fabric-1.21.1" = _jrFXsxGk;
-        "fabric-26.1.2" = _HNxR6VTx;
+        "fabric-26.1.2" = _Mdjj4zkK;
+        "fabric-26.2" = _i4M1B7bB;
+        "fabric-26.3" = _4Y3y6Dd1;
         "pkg-1.20.1-1.0.0" = _QrLeYDTQ;
         "pkg-1.1.0" = _SztFJjGb;
         "pkg-2.0.0" = _5pct11qx;
@@ -109,7 +129,10 @@ let
         "pkg-1.20.1-fabric-3.0.0" = _OkfTwElG;
         "pkg-1.21.1-fabric-3.0.0" = _jrFXsxGk;
         "pkg-26.1.2-fabric-3.0.0" = _HNxR6VTx;
-        "default" = _HNxR6VTx;
+        "pkg-26.1.2-fabric-3.0.1" = _Mdjj4zkK;
+        "pkg-26.2-fabric-3.0.0" = _i4M1B7bB;
+        "pkg-26.3-fabric-3.0.0" = _4Y3y6Dd1;
+        "default" = _4Y3y6Dd1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mar-mars-enhanced-ore-variety";

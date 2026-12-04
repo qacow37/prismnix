@@ -56,6 +56,11 @@ let
             "file" = "EngineeredSchematics-1.12.2-1.0.9-beta.jar";
             "hash" = "sha512-5ps5OwlTah3gi5/gsIsCxzaZ8o5YiUMfnpYmTCeQkoqYHZmJIfMZbXkpD4/ycYtXJKjUAnIlXO5JEf3RpNHGhw==";
         };
+        _ULyQ9vYB = {
+            "id" = "ULyQ9vYB";
+            "file" = "EngineeredSchematics-1.3.jar";
+            "hash" = "sha512-auAHkZUoW/RvdlmDGPN/v41GBASJBhwhvYbBxF7mocrAKJNl755HQP7Sj4jSO9pXKgxKXNZzhmN7Kcp04J4G7g==";
+        };
     in {
         "cDxmmTAs" = _cDxmmTAs;
         "wvf1jtQm" = _wvf1jtQm;
@@ -68,10 +73,11 @@ let
         "GcTWh1Fm" = _GcTWh1Fm;
         "qLB02VDS" = _qLB02VDS;
         "FEz495JG" = _FEz495JG;
+        "ULyQ9vYB" = _ULyQ9vYB;
         "neoforge-1.20.4" = _Yi59aM93;
         "neoforge-1.20.1" = _srYNGPNB;
         "neoforge-1.21.1" = _qLB02VDS;
-        "forge-1.20.1" = _GcTWh1Fm;
+        "forge-1.20.1" = _ULyQ9vYB;
         "forge-1.12.2" = _FEz495JG;
         "pkg-1.0.0" = _cDxmmTAs;
         "pkg-1.0.1" = _wvf1jtQm;
@@ -84,7 +90,8 @@ let
         "pkg-1.2.4" = _GcTWh1Fm;
         "pkg-2.0" = _qLB02VDS;
         "pkg-1.0.9" = _FEz495JG;
-        "default" = _FEz495JG;
+        "pkg-1.3" = _ULyQ9vYB;
+        "default" = _ULyQ9vYB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "engineered-schematics";

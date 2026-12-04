@@ -71,6 +71,16 @@ let
             "file" = "shieldsplus-2.3.1.0.jar";
             "hash" = "sha512-ObCdAW+ro2w29uT+YzG0j9FPyTUmv3YBHRhQNXQJjcjpR9+9OYQwMi5+YYLVLDFGFO9RMywFd7KLdLvJrVcjkQ==";
         };
+        _kW83llEU = {
+            "id" = "kW83llEU";
+            "file" = "shieldsplus-2.3.1.1.jar";
+            "hash" = "sha512-lY4APh9arReHmXArpF4tXjwQO67QILpt5ilPPRYGKmIoWDK4ADL6qo6xdUDNA17pPSEEqcrRpAmxvrgSy4+vQw==";
+        };
+        _Pb90ydPQ = {
+            "id" = "Pb90ydPQ";
+            "file" = "shieldsplus-2.3.1.3.jar";
+            "hash" = "sha512-m4AMh3w6DfrMsu+YNmfRitHIeMgnL1sU98ImnU+Y+o3ekuYe8vfcR4Qk7/fleL1JoLc6W1PvNmI1cKEWh2VOqQ==";
+        };
     in {
         "k9URshxg" = _k9URshxg;
         "CMAG1FiN" = _CMAG1FiN;
@@ -86,8 +96,10 @@ let
         "CwNtK0C3" = _CwNtK0C3;
         "IIPp9Dgu" = _IIPp9Dgu;
         "7p3KNIhi" = _7p3KNIhi;
+        "kW83llEU" = _kW83llEU;
+        "Pb90ydPQ" = _Pb90ydPQ;
         "forge-1.20.1" = _oyYWcZLy;
-        "neoforge-1.21.1" = _7p3KNIhi;
+        "neoforge-1.21.1" = _Pb90ydPQ;
         "pkg-1.11.8" = _k9URshxg;
         "pkg-1.11.9" = _CMAG1FiN;
         "pkg-1.12.0" = _oyYWcZLy;
@@ -102,7 +114,9 @@ let
         "pkg-2.3.0.1" = _CwNtK0C3;
         "pkg-2.3.0.2" = _IIPp9Dgu;
         "pkg-2.3.1.0" = _7p3KNIhi;
-        "default" = _7p3KNIhi;
+        "pkg-2.3.1.1" = _kW83llEU;
+        "pkg-2.3.1.3" = _Pb90ydPQ;
+        "default" = _Pb90ydPQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shieldsplus";

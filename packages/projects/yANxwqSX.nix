@@ -1046,6 +1046,11 @@ let
             "file" = "filament-1.8.12+26.3.jar";
             "hash" = "sha512-RC2tnK4PtsSvkeyCldVjl9dxWMiWBZpgkDO0OErH8RxyXaBf3QTVCIrkVralZqrfuBhqOWK028TzNfMuX0QY8w==";
         };
+        _BT1aHM5K = {
+            "id" = "BT1aHM5K";
+            "file" = "filament-1.8.13+26.3.jar";
+            "hash" = "sha512-m3tY6r7S0AHDdlo54pp3diZvT84pGRai5/ekVY8PRQc6Bkz/GIvqoTL7fUMpBcrXcA3gxgi4pr2Ey7/q2ls4Zw==";
+        };
     in {
         "4jfqfDQL" = _4jfqfDQL;
         "pPLg7OV7" = _pPLg7OV7;
@@ -1256,6 +1261,7 @@ let
         "hx9B6uTQ" = _hx9B6uTQ;
         "66G6ixmY" = _66G6ixmY;
         "xA09FGIg" = _xA09FGIg;
+        "BT1aHM5K" = _BT1aHM5K;
         "fabric-1.20.4" = _jpecue9O;
         "fabric-1.20.1" = _xMPBiklG;
         "fabric-1.20.6" = _Ahf6WiKI;
@@ -1283,7 +1289,7 @@ let
         "fabric-26.1.1" = _AbmuCE3d;
         "fabric-26.1.2" = _AbmuCE3d;
         "fabric-26.2" = _AbmuCE3d;
-        "fabric-26.3" = _xA09FGIg;
+        "fabric-26.3" = _BT1aHM5K;
         "pkg-0.3.2+1.20.4" = _4jfqfDQL;
         "pkg-0.3.2+1.20.1" = _pPLg7OV7;
         "pkg-0.3.3+1.20.4" = _AaLeoWTg;
@@ -1493,7 +1499,8 @@ let
         "pkg-1.8.5+26.3" = _hx9B6uTQ;
         "pkg-1.8.5-hotfix.1+26.3" = _66G6ixmY;
         "pkg-1.8.12+26.3" = _xA09FGIg;
-        "default" = _xA09FGIg;
+        "pkg-1.8.13+26.3" = _BT1aHM5K;
+        "default" = _BT1aHM5K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "filament";

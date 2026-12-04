@@ -56,6 +56,16 @@ let
             "file" = "backbone-neoforge-1.2.3.jar";
             "hash" = "sha512-vQFzKb1DQ/24lYTHCeTGXJkj1BZ+IpNbntQkjbPkP5KcPoo9J2eXOK+U8o3Q77D+otBrM+xpJ0wpburUuIhvmQ==";
         };
+        _BPJTsXQ8 = {
+            "id" = "BPJTsXQ8";
+            "file" = "backbone-fabric-1.2.5.jar";
+            "hash" = "sha512-9drrYymOkMXhqZhpN7lOtHZ+yMhiR/3es+OpMNmdAW28kivr+FQ6cwzcAdwUWY/rH9bqIS63TCwQdc1EU+YE/g==";
+        };
+        _MBHIc7UB = {
+            "id" = "MBHIc7UB";
+            "file" = "backbone-neoforge-1.2.5.jar";
+            "hash" = "sha512-AmwhZMXhC1yA9Y4jqb3S0xIEBoga2j3XHikYloALkWrv1Jiy1Zv7SgzUbB2hzAET9j7TVeGKaw+rvpYUyN5nWw==";
+        };
     in {
         "wGcRtd1k" = _wGcRtd1k;
         "OdIptyiZ" = _OdIptyiZ;
@@ -68,14 +78,16 @@ let
         "PSr1xEwS" = _PSr1xEwS;
         "sQMGaOaQ" = _sQMGaOaQ;
         "PLihP7TD" = _PLihP7TD;
-        "fabric-1.21.1" = _PSr1xEwS;
-        "fabric-1.21.2" = _PSr1xEwS;
-        "fabric-1.21.3" = _PSr1xEwS;
-        "fabric-1.21.4" = _PSr1xEwS;
-        "neoforge-1.21.1" = _PLihP7TD;
-        "neoforge-1.21.2" = _PLihP7TD;
-        "neoforge-1.21.3" = _PLihP7TD;
-        "neoforge-1.21.4" = _PLihP7TD;
+        "BPJTsXQ8" = _BPJTsXQ8;
+        "MBHIc7UB" = _MBHIc7UB;
+        "fabric-1.21.1" = _BPJTsXQ8;
+        "fabric-1.21.2" = _BPJTsXQ8;
+        "fabric-1.21.3" = _BPJTsXQ8;
+        "fabric-1.21.4" = _BPJTsXQ8;
+        "neoforge-1.21.1" = _MBHIc7UB;
+        "neoforge-1.21.2" = _MBHIc7UB;
+        "neoforge-1.21.3" = _MBHIc7UB;
+        "neoforge-1.21.4" = _MBHIc7UB;
         "pkg-1.0-1.21-fabric" = _wGcRtd1k;
         "pkg-1.0-1.21-neo" = _OdIptyiZ;
         "pkg-1.1-1.21-fabric" = _Ly6vIHjM;
@@ -87,7 +99,9 @@ let
         "pkg-1.2.2-1.21-fabric" = _PSr1xEwS;
         "pkg-1.2.2-1.21-neo" = _sQMGaOaQ;
         "pkg-1.2.3-1.21-neo" = _PLihP7TD;
-        "default" = _PLihP7TD;
+        "pkg-1.2.5-1.21-fabric" = _BPJTsXQ8;
+        "pkg-1.2.5-1.21-neo" = _MBHIc7UB;
+        "default" = _MBHIc7UB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "backbone";

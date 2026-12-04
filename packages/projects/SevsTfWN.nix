@@ -56,6 +56,11 @@ let
             "file" = "glintcolorizer-3.0.4+1.8.9.jar";
             "hash" = "sha512-TzPPAxuMNPN+uYKJdRnwYi7AVid3plFvM0ZEcLYNDEzYNSe6w9DloW1pH/8huRn2IEayejey0blDmPNzXKhMLA==";
         };
+        _lNClbgsO = {
+            "id" = "lNClbgsO";
+            "file" = "glintcolorizer-3.0.5+1.8.9.jar";
+            "hash" = "sha512-yD/pOXe8hSF27jzNTvXu/CaKNFFhWBCdC35M9HlxRL9tkqcdGnVSBm+Rmms3KwSiITfbxgAOK1lSjaYgo0yXfA==";
+        };
     in {
         "Vhepxcqj" = _Vhepxcqj;
         "DnXdUxSe" = _DnXdUxSe;
@@ -68,9 +73,10 @@ let
         "xR6O9ZuX" = _xR6O9ZuX;
         "YRSGH5FH" = _YRSGH5FH;
         "UpXvKHG4" = _UpXvKHG4;
+        "lNClbgsO" = _lNClbgsO;
         "forge-1.8.9" = _i2vyXyRv;
         "forge-1.12.2" = _h6we3nZT;
-        "ornithe-1.8.9" = _UpXvKHG4;
+        "ornithe-1.8.9" = _lNClbgsO;
         "pkg-v1.0.1" = _DnXdUxSe;
         "pkg-v1.0.2" = _h6we3nZT;
         "pkg-v2.0.0" = _UkWDIZMQ;
@@ -80,7 +86,8 @@ let
         "pkg-v3.0.2" = _xR6O9ZuX;
         "pkg-v3.0.3" = _YRSGH5FH;
         "pkg-v3.0.4" = _UpXvKHG4;
-        "default" = _UpXvKHG4;
+        "pkg-v3.0.5" = _lNClbgsO;
+        "default" = _lNClbgsO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glintcolorizer";

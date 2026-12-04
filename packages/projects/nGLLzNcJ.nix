@@ -1051,6 +1051,11 @@ let
             "file" = "customrecipe-1.5.4+26.3.jar";
             "hash" = "sha512-jjWKptPySW45zHKvhx9eT3y1W6W8wRp0UuRjtgPSuDDIQhcnHTzRx4hFdO3lucD4Qg4A199PTuCXjIXLBkD9Og==";
         };
+        _wC5NJgOb = {
+            "id" = "wC5NJgOb";
+            "file" = "customrecipe-1.5.5+1.16.5.jar";
+            "hash" = "sha512-1qEtIMwnHKQ9O2tgLlJERfhSXyA+RVeFFApHwAlemepYRPxZgnspxQCv3Ob6Mn04V4dvb4tGaE5NbuaCrqHE7w==";
+        };
     in {
         "HhpxWPBJ" = _HhpxWPBJ;
         "Wxiz6GOU" = _Wxiz6GOU;
@@ -1262,6 +1267,7 @@ let
         "PwLNfA4u" = _PwLNfA4u;
         "R4Y9ROPC" = _R4Y9ROPC;
         "8JFElUz9" = _8JFElUz9;
+        "wC5NJgOb" = _wC5NJgOb;
         "fabric-1.21.11" = _rMzHskZT;
         "fabric-1.21.1" = _7DmHVmxP;
         "fabric-1.20.1" = _Zni9BfvV;
@@ -1275,7 +1281,7 @@ let
         "forge-1.20.1" = _AceVf0Yt;
         "forge-1.19.2" = _oFOY3ZM6;
         "forge-1.18.2" = _bQG0RJNL;
-        "forge-1.16.5" = _v2YiMv8M;
+        "forge-1.16.5" = _wC5NJgOb;
         "neoforge-1.21.1" = _iO8LivqE;
         "neoforge-1.21.11" = _wMekBmzh;
         "neoforge-26.3" = _8JFElUz9;
@@ -1491,7 +1497,8 @@ let
         "pkg-1.5.4-26.1.2-(NeoForge)" = _PwLNfA4u;
         "pkg-1.5.4-26.2-(NeoForge)" = _R4Y9ROPC;
         "pkg-1.5.4-26.3-(NeoForge)" = _8JFElUz9;
-        "default" = _8JFElUz9;
+        "pkg-1.5.5-1.16.5-(Forge)" = _wC5NJgOb;
+        "default" = _wC5NJgOb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "recipescreator";

@@ -1,0 +1,52 @@
+{lib, callPackage, ...}:
+let
+    versions = (let
+        _fEVV4PBX = {
+            "id" = "fEVV4PBX";
+            "file" = "iaf_effectslib-forge-1.20.1-1.0.0.jar";
+            "hash" = "sha512-eqMN8UmmAPuXlU5VjKaIxZx2pfFrFPGnyLcLAcklxS7159Z3l7fuUX9f9iBsEKs/buvbsYcpLxpWiEaBmVrh+A==";
+        };
+        _eegQKYKQ = {
+            "id" = "eegQKYKQ";
+            "file" = "iafel-forge-1.20.1-1.0.1.jar";
+            "hash" = "sha512-6NM4spc7uVTuOZltv8i9sbOG0sSua4wGU3etS3Yf4pqm2K736y8w3Zz+0LgPrqN6eFs3yXd1KUSDu50Rus6rkA==";
+        };
+        _6aHkAJUg = {
+            "id" = "6aHkAJUg";
+            "file" = "iafel-neoforge-1.21.1-1.0.1.jar";
+            "hash" = "sha512-Yj8BeBB6fhX2MgnSvtO/dEiInTYhkRb/zw0rzvVcniDbqPvyPWuCE1SxBtEqxE2t7ySeJUhitngW0ihejwtYPg==";
+        };
+        _qzpzXu25 = {
+            "id" = "qzpzXu25";
+            "file" = "iafel-fabric-1.21.1-1.0.1.jar";
+            "hash" = "sha512-au+Us359sgATLat+vzWIPobl1DMM7moerBhp40JB/o4IW6Pt0+DMrQMyefsIInbWgzwXkpBQrn5pGIJfK/XTBg==";
+        };
+    in {
+        "fEVV4PBX" = _fEVV4PBX;
+        "eegQKYKQ" = _eegQKYKQ;
+        "6aHkAJUg" = _6aHkAJUg;
+        "qzpzXu25" = _qzpzXu25;
+        "forge-1.20.1" = _eegQKYKQ;
+        "neoforge-1.21.1" = _6aHkAJUg;
+        "fabric-1.21.1" = _qzpzXu25;
+        "pkg-1.0.0" = _fEVV4PBX;
+        "pkg-1.0.1" = _qzpzXu25;
+        "default" = _qzpzXu25;
+    });
+    fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
+        name = "iafel";
+        id = "pfg3H4MO";
+        type = "mod";
+        versions = versions;
+        meta = {
+            license = lib.getLicenseFromSpdxIdOr "LicenseRef-My-license" {
+                free = false;
+                deprecated = false;
+                redistributable = false;
+                fullName = "LicenseRef-My-license";
+                shortName = "LicenseRef-My-license";
+                url = "https://donne431.github.io/license.html";
+            };
+        };
+    };
+in callPackage fn {}

@@ -676,6 +676,16 @@ let
             "file" = "useless-reptile-0.15.0+26.3.jar";
             "hash" = "sha512-JAUsqqlvdg+yv2C1p4mSegcjBLbos5w+QcDyEtYvZE+5b3UTtuWqU9YbHP0Wtn9t3/ahGSXDf3IXkALAGvctGQ==";
         };
+        _1eEpfc1w = {
+            "id" = "1eEpfc1w";
+            "file" = "useless-reptile-0.15.1+26.1.2.jar";
+            "hash" = "sha512-Yn2UtynFNOfxzF4Ecps2Gc5TX+D3ViEp0+J1P+6sTaajycfH+og7393a0TR4Ww13dykFXYHdtkATAo1sLwX1qg==";
+        };
+        _LVUf0pJF = {
+            "id" = "LVUf0pJF";
+            "file" = "useless-reptile-0.15.1+26.3.jar";
+            "hash" = "sha512-ewblhgd3CyhYUa/BKJjigig6TxQ9fUbRyEKa9pzAEDZYXYee7yR8yWbs3Fb0EbmtuLpZ0Dd02ChK3hG6XIWvcA==";
+        };
     in {
         "4eaOxuh0" = _4eaOxuh0;
         "t60ZvxNk" = _t60ZvxNk;
@@ -812,6 +822,8 @@ let
         "iZWK9bmg" = _iZWK9bmg;
         "eYLSdDsU" = _eYLSdDsU;
         "BnhKyJFO" = _BnhKyJFO;
+        "1eEpfc1w" = _1eEpfc1w;
+        "LVUf0pJF" = _LVUf0pJF;
         "fabric-1.19.2" = _RXjiSNPs;
         "fabric-22w43a" = _OzNTeRf6;
         "fabric-22w45a" = _h8NFeMCI;
@@ -831,11 +843,11 @@ let
         "fabric-1.21.7" = _rE8lD5RK;
         "fabric-1.21.8" = _rE8lD5RK;
         "fabric-1.21.11" = _jGGPMBUS;
-        "fabric-26.1" = _eYLSdDsU;
-        "fabric-26.1.1" = _eYLSdDsU;
-        "fabric-26.1.2" = _eYLSdDsU;
+        "fabric-26.1" = _1eEpfc1w;
+        "fabric-26.1.1" = _1eEpfc1w;
+        "fabric-26.1.2" = _1eEpfc1w;
         "fabric-26.2" = _VFNShszQ;
-        "fabric-26.3" = _BnhKyJFO;
+        "fabric-26.3" = _LVUf0pJF;
         "pkg-0.1.0" = _4eaOxuh0;
         "pkg-0.1.1" = _t60ZvxNk;
         "pkg-0.1.2" = _6nxmqEiR;
@@ -971,7 +983,9 @@ let
         "pkg-0.14.3-26.3" = _iZWK9bmg;
         "pkg-0.15.0+26.1.2" = _eYLSdDsU;
         "pkg-0.15.0+26.3" = _BnhKyJFO;
-        "default" = _BnhKyJFO;
+        "pkg-0.15.1+26.1.2" = _1eEpfc1w;
+        "pkg-0.15.1+26.3" = _LVUf0pJF;
+        "default" = _LVUf0pJF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "useless-reptile";

@@ -86,6 +86,16 @@ let
             "file" = "ShadowedHearts-neoforge-2.0.0-alpha.jar";
             "hash" = "sha512-gOOKOY/eG0UAHfevWLyoN3jeQvffpxuIiwxlsPnGkbLB87slonrElMXEOBsd/pJActxyf2QkW8xbif63Be7m1w==";
         };
+        _fmMBys4v = {
+            "id" = "fmMBys4v";
+            "file" = "ShadowedHearts-neoforge-2.0.1.jar";
+            "hash" = "sha512-qsndPoUftrhyLmy9/K1ZyJvg2VDPS28Xq1u1gT+d6+6e34yfQX7Tk2Xb6axsaYBpvG+PE8hsSbw8Zw+MHydqrw==";
+        };
+        _ZMceM85r = {
+            "id" = "ZMceM85r";
+            "file" = "ShadowedHearts-fabric-2.0.1.jar";
+            "hash" = "sha512-JltDk9c3SsMWWWwTLDZKoQINIx3MuVOrSg8b7sN4Ev+ZAfS6Csu9leZEy6xClrSPouNMj9NKP+J6ZYXCahE/xA==";
+        };
     in {
         "dPqmO9OQ" = _dPqmO9OQ;
         "TXelSkql" = _TXelSkql;
@@ -104,8 +114,10 @@ let
         "tFIJNLak" = _tFIJNLak;
         "Mzub8iHb" = _Mzub8iHb;
         "32U14zQn" = _32U14zQn;
-        "neoforge-1.21.1" = _32U14zQn;
-        "fabric-1.21.1" = _Mzub8iHb;
+        "fmMBys4v" = _fmMBys4v;
+        "ZMceM85r" = _ZMceM85r;
+        "neoforge-1.21.1" = _fmMBys4v;
+        "fabric-1.21.1" = _ZMceM85r;
         "pkg-1.0-SNAPSHOT-NeoForge" = _dPqmO9OQ;
         "pkg-1.0-SNAPSHOT-Fabric" = _TXelSkql;
         "pkg-1.0.2-SNAPSHOT" = _1n0mpQaK;
@@ -116,7 +128,8 @@ let
         "pkg-1.0.6-SNAPSHOT" = _sEkMUBpz;
         "pkg-1.0.6-Hotfix-SNAPSHOT" = _tFIJNLak;
         "pkg-2.0.0" = _32U14zQn;
-        "default" = _32U14zQn;
+        "pkg-2.0.1" = _ZMceM85r;
+        "default" = _ZMceM85r;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-shadowedhearts";

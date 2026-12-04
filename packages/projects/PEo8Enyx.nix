@@ -91,6 +91,21 @@ let
             "file" = "chems-guns-V1.1.6-data.jar";
             "hash" = "sha512-MuTCXa6VSHAcpdVI/gFDqyKKBsWAP6GcdvqIM1Vc8ohiKMGM1l1JQ7k33QEbbRBw3MVGJQJxKDd8hii0CGYAKg==";
         };
+        _D5DL4but = {
+            "id" = "D5DL4but";
+            "file" = "Chems Guns - Resources V1.1.7.zip";
+            "hash" = "sha512-90YYdcKAWKNxYCcciiUMCQPX3d/QyGjqU0xVARBoGgyjorJEmsMgonCclEh2uZlaqdOXd5cEJslMC0XsJtDMhA==";
+        };
+        _SKNJZH7Y = {
+            "id" = "SKNJZH7Y";
+            "file" = "Chems Guns - Data V1.1.7.zip";
+            "hash" = "sha512-ihE6Vsr7Crfx3MyGGU2YQaawpz/Gm27k514HW2nizayf+K+nBtVwikbqJi7s9EYedTsoaeBkUlnWoSeyX9BAXg==";
+        };
+        _pJ1S0Xcc = {
+            "id" = "pJ1S0Xcc";
+            "file" = "chems-guns-V1.1.7-data.jar";
+            "hash" = "sha512-X8ZdfHxLBiCDr6huzOrlyrMvQGN9hjKeKG410WpgojGB1sEjHAHjOCIlaRXhorQ92lplXWozcPkrXtUyR8tUpQ==";
+        };
     in {
         "jRPfoLwZ" = _jRPfoLwZ;
         "rGgcDko1" = _rGgcDko1;
@@ -110,42 +125,51 @@ let
         "HMuhAOpx" = _HMuhAOpx;
         "sW7OESxk" = _sW7OESxk;
         "gCjbHOIy" = _gCjbHOIy;
+        "D5DL4but" = _D5DL4but;
+        "SKNJZH7Y" = _SKNJZH7Y;
+        "pJ1S0Xcc" = _pJ1S0Xcc;
         "minecraft-1.21.9" = _jRPfoLwZ;
         "minecraft-1.21.10" = _jRPfoLwZ;
         "minecraft-1.21.11" = _mP3lIvtz;
         "minecraft-26.1" = _7P5rZlhK;
         "minecraft-26.1.1" = _7P5rZlhK;
         "minecraft-26.2" = _HMuhAOpx;
+        "minecraft-26.3" = _D5DL4but;
         "datapack-1.21.9" = _rGgcDko1;
         "datapack-1.21.10" = _rGgcDko1;
         "datapack-1.21.11" = _viMFGqop;
         "datapack-26.1" = _gUAonfZh;
         "datapack-26.1.1" = _gUAonfZh;
         "datapack-26.2" = _sW7OESxk;
+        "datapack-26.3" = _SKNJZH7Y;
         "fabric-1.21.9" = _suERLDBC;
         "fabric-1.21.10" = _suERLDBC;
         "fabric-1.21.11" = _rmtnRTfT;
         "fabric-26.1" = _EO5I1pTd;
         "fabric-26.1.1" = _EO5I1pTd;
         "fabric-26.2" = _gCjbHOIy;
+        "fabric-26.3" = _pJ1S0Xcc;
         "forge-1.21.9" = _suERLDBC;
         "forge-1.21.10" = _suERLDBC;
         "forge-1.21.11" = _rmtnRTfT;
         "forge-26.1" = _EO5I1pTd;
         "forge-26.1.1" = _EO5I1pTd;
         "forge-26.2" = _gCjbHOIy;
+        "forge-26.3" = _pJ1S0Xcc;
         "neoforge-1.21.9" = _suERLDBC;
         "neoforge-1.21.10" = _suERLDBC;
         "neoforge-1.21.11" = _rmtnRTfT;
         "neoforge-26.1" = _EO5I1pTd;
         "neoforge-26.1.1" = _EO5I1pTd;
         "neoforge-26.2" = _gCjbHOIy;
+        "neoforge-26.3" = _pJ1S0Xcc;
         "quilt-1.21.9" = _suERLDBC;
         "quilt-1.21.10" = _suERLDBC;
         "quilt-1.21.11" = _rmtnRTfT;
         "quilt-26.1" = _EO5I1pTd;
         "quilt-26.1.1" = _EO5I1pTd;
         "quilt-26.2" = _gCjbHOIy;
+        "quilt-26.3" = _pJ1S0Xcc;
         "pkg-V1.1.1-resource" = _jRPfoLwZ;
         "pkg-V1.1.1-data" = _rGgcDko1;
         "pkg-V1.1.1-mod" = _suERLDBC;
@@ -164,7 +188,10 @@ let
         "pkg-V1.1.6-resource" = _HMuhAOpx;
         "pkg-V1.1.6-data" = _sW7OESxk;
         "pkg-V1.1.6-mod" = _gCjbHOIy;
-        "default" = _gCjbHOIy;
+        "pkg-V1.1.7-resource" = _D5DL4but;
+        "pkg-V1.1.7-data" = _SKNJZH7Y;
+        "pkg-V1.1.7-mod" = _pJ1S0Xcc;
+        "default" = _pJ1S0Xcc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chems-guns";

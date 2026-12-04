@@ -11,9 +11,15 @@ let
             "file" = "PowergemsPackV3HQ.zip";
             "hash" = "sha512-GGmKr4LJPrqDUZ8nXYTirhTreWInsfRsrr4RM/U5yyexTeugPUAqS6yKH00JGdYnF/QVP8RPnKSUlYFQk41c0g==";
         };
+        _4pzRNfSz = {
+            "id" = "4pzRNfSz";
+            "file" = "PowergemsPackV3HQ-26.3.zip";
+            "hash" = "sha512-7sa7DojiSiqHTBHkWS6WIZ4jd0NC311Ow005p9irs//b0faK1iHkqo689aBzqa7ecQhFxVcoZMZbsKitfSmpWA==";
+        };
     in {
         "rmZ3jv7L" = _rmZ3jv7L;
         "ZntEZpQ4" = _ZntEZpQ4;
+        "4pzRNfSz" = _4pzRNfSz;
         "minecraft-1.21.4" = _rmZ3jv7L;
         "minecraft-1.21.5" = _rmZ3jv7L;
         "minecraft-1.21.6" = _rmZ3jv7L;
@@ -30,9 +36,12 @@ let
         "minecraft-1.20.6" = _ZntEZpQ4;
         "minecraft-1.21" = _ZntEZpQ4;
         "minecraft-1.21.1" = _ZntEZpQ4;
+        "minecraft-26.3" = _4pzRNfSz;
+        "minecraft-26.2" = _4pzRNfSz;
         "pkg-3-1.21.4V" = _rmZ3jv7L;
         "pkg-3" = _ZntEZpQ4;
-        "default" = _ZntEZpQ4;
+        "pkg-26.3" = _4pzRNfSz;
+        "default" = _4pzRNfSz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pg-hq-rp";

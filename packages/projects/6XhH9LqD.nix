@@ -1711,6 +1711,16 @@ let
             "file" = "CrowdControl-Paper+26.3-4.7.0.jar";
             "hash" = "sha512-cHS0HRdhcozr9p5Rmb794LwNqmDHYt8aq4Z7gPOY9ELaBMxckcDr7ETKSQC5S80oq6Wja5Cvgpfc58mZobB8dg==";
         };
+        _mXaQEU2g = {
+            "id" = "mXaQEU2g";
+            "file" = "CrowdControl-Fabric+26.3-4.7.1.jar";
+            "hash" = "sha512-s7Q7oH9AUeyRI8MTpGlTWjhO0XBpBpqsK17k9uRSOWBh8V5C+l7brLfZpLdG6M/JfD8iiOASppGhexl1XHae9Q==";
+        };
+        _DxqW7xe9 = {
+            "id" = "DxqW7xe9";
+            "file" = "CrowdControl-NeoForge+26.3-4.7.1.jar";
+            "hash" = "sha512-CPTcRJQVVty+BnFlWLYy7oTm29FbJMnlDtBxG7SnDNqo2VZsithiP3mUa6wWZgarNet/LE40c3zqlnAbrRu1sw==";
+        };
     in {
         "igBbiAq7" = _igBbiAq7;
         "gkyXnBxr" = _gkyXnBxr;
@@ -2054,6 +2064,8 @@ let
         "MqLiuhV6" = _MqLiuhV6;
         "COQ4ubEv" = _COQ4ubEv;
         "88cR5goi" = _88cR5goi;
+        "mXaQEU2g" = _mXaQEU2g;
+        "DxqW7xe9" = _DxqW7xe9;
         "paper-1.17" = _igBbiAq7;
         "paper-1.17.1" = _igBbiAq7;
         "paper-1.18" = _igBbiAq7;
@@ -2161,7 +2173,7 @@ let
         "fabric-26w14a" = _yj6Uiq0k;
         "fabric-26.2-rc-2" = _hMvzHqUf;
         "fabric-26.2" = _vmEsAeND;
-        "fabric-26.3" = _COQ4ubEv;
+        "fabric-26.3" = _mXaQEU2g;
         "quilt-1.19.3" = _WJEqW0RK;
         "quilt-1.19.4" = _CO4Rq7Br;
         "quilt-23w13a_or_b" = _rvZcuciU;
@@ -2196,7 +2208,7 @@ let
         "quilt-26w14a" = _yj6Uiq0k;
         "quilt-26.2-rc-2" = _hMvzHqUf;
         "quilt-26.2" = _vmEsAeND;
-        "quilt-26.3" = _COQ4ubEv;
+        "quilt-26.3" = _mXaQEU2g;
         "folia-1.20.6" = _93OFINeP;
         "folia-1.21" = _93OFINeP;
         "folia-1.21.1" = _93OFINeP;
@@ -2233,7 +2245,7 @@ let
         "neoforge-26.1.2" = _TifiTTWZ;
         "neoforge-26.2-rc-2" = _YgbW0ipg;
         "neoforge-26.2" = _ebFbSDWk;
-        "neoforge-26.3" = _MqLiuhV6;
+        "neoforge-26.3" = _DxqW7xe9;
         "neoforge-1.21" = _PkqXxc3M;
         "pkg-3.2.5+paper" = _igBbiAq7;
         "pkg-3.2.5+sponge7" = _gkyXnBxr;
@@ -2570,7 +2582,9 @@ let
         "pkg-4.7.0+neoforge-26.3" = _MqLiuhV6;
         "pkg-4.7.0+fabric-26.3" = _COQ4ubEv;
         "pkg-4.7.0+paper-26.3" = _88cR5goi;
-        "default" = _88cR5goi;
+        "pkg-4.7.1+fabric-26.3" = _mXaQEU2g;
+        "pkg-4.7.1+neoforge-26.3" = _DxqW7xe9;
+        "default" = _DxqW7xe9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crowdcontrol";

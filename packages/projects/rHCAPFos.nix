@@ -116,6 +116,16 @@ let
             "file" = "dcc-0.2.6-1.20.1Fabric.jar";
             "hash" = "sha512-57uG6fiafH0vOS8yA+mUVjka677jgfrwfJ4yc8eGFoNXVlT0maPxFhmoMw/QQPyhEhnC9Y8JSZaqPRh5d5uYpA==";
         };
+        _NvMyCy1f = {
+            "id" = "NvMyCy1f";
+            "file" = "dcc-0.2.7-1.20.1Fabric.jar";
+            "hash" = "sha512-uI1eTNpQiuXTPoZf1Hz4VLK5n5eqO+YsjdeGi3+f5ul/Yr+Qhcl/oSdHC6bot9vI3COzgftM4Pba+XU+5wqF+Q==";
+        };
+        _3OqGJtaf = {
+            "id" = "3OqGJtaf";
+            "file" = "dcc-0.2.7.jar";
+            "hash" = "sha512-TWoKFNA++OuHGdOCOPKJQ/Bf+wgNXFce18IDJKMTOTGVlHIr+qHbPzyUqHfNRJ9iw/Lv04YLY5vCxDMeaARPpg==";
+        };
     in {
         "IoE2wuMP" = _IoE2wuMP;
         "SVzTd5rI" = _SVzTd5rI;
@@ -140,8 +150,10 @@ let
         "hWkmzJjy" = _hWkmzJjy;
         "9mbDwVnC" = _9mbDwVnC;
         "4Ecf9EuV" = _4Ecf9EuV;
-        "forge-1.20.1" = _9mbDwVnC;
-        "fabric-1.20.1" = _4Ecf9EuV;
+        "NvMyCy1f" = _NvMyCy1f;
+        "3OqGJtaf" = _3OqGJtaf;
+        "forge-1.20.1" = _3OqGJtaf;
+        "fabric-1.20.1" = _NvMyCy1f;
         "neoforge-1.21.1" = _UAITE79c;
         "pkg-0.2.0-rc-3" = _IoE2wuMP;
         "pkg-0.2.0" = _SVzTd5rI;
@@ -166,7 +178,9 @@ let
         "pkg-1.0.7-1.20.1Fabric" = _hWkmzJjy;
         "pkg-0.2.6" = _9mbDwVnC;
         "pkg-0.2.6-1.20.1Fabric" = _4Ecf9EuV;
-        "default" = _4Ecf9EuV;
+        "pkg-0.2.7-1.20.1Fabric" = _NvMyCy1f;
+        "pkg-0.2.7" = _3OqGJtaf;
+        "default" = _3OqGJtaf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dragon-curse-chronicles";

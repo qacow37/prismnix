@@ -336,6 +336,36 @@ let
             "file" = "NotEnoughTrials-26.2-v6.0.jar";
             "hash" = "sha512-Auca80gcLLgzbms/pcHgGF2UISA7hiRYab+B6oUBQtruVDRsPd1ezKuGfQ0pNBEhMYB7gGCDtoZcbzN4EN1JKQ==";
         };
+        _pBGFxL5f = {
+            "id" = "pBGFxL5f";
+            "file" = "NotEnoughTrials-1.21-v7.0-Neoforge.jar";
+            "hash" = "sha512-yOWOngAbU+SMWB9o4/rMoRHJMI6dwu6oaj5v651B62RZn5O3uj6x9t6VvjrNMJW5s5CY7qSHHhLjH5qSnMBC6A==";
+        };
+        _I74HLPDu = {
+            "id" = "I74HLPDu";
+            "file" = "NotEnoughTrials-26.2-v7.0.jar";
+            "hash" = "sha512-1s3RfY64bDp1Icg0oqN/EKxqZ4t+EMqLB7V8ey0advnjroiXcTcWIB+Y8kPsKTQXNVCih9sDJy4mHBLzz7q9WQ==";
+        };
+        _k6OTi2aL = {
+            "id" = "k6OTi2aL";
+            "file" = "NotEnoughTrials-26.3-v7.0.jar";
+            "hash" = "sha512-J8jMqC1FHjQBVNMsLOaW6ZD/70lVuiIkl6ZreaustWewt28QXZ7YnO8MvIKRYk4/3jGATNRN/JSAENyGubSAwQ==";
+        };
+        _kiR6EEUO = {
+            "id" = "kiR6EEUO";
+            "file" = "NotEnoughTrials-26.2-v7.0.zip";
+            "hash" = "sha512-+ModBpWPNKjl8EGmHlu2phK7fDqTISecn2lcuga5CQk+gfFB1XjMKwzd1cqBhM8eVmNkbUE5lEpDvDFkSb6rAg==";
+        };
+        _B2NA1HbE = {
+            "id" = "B2NA1HbE";
+            "file" = "NotEnoughTrials-26.3-v7.0.zip";
+            "hash" = "sha512-aGp3WE4/WrvMs4hpBIm2uP9Qqaz8yygIdFLM1j8UVqbX9AWCKwO805+5gTczNJYb2iDcTcibKreqNzkFeKJHIw==";
+        };
+        _YXrXQ5N9 = {
+            "id" = "YXrXQ5N9";
+            "file" = "NotEnoughTrials-1.21-v7.1-Neoforge.jar";
+            "hash" = "sha512-tjHDXANfQaOX2sZ/ChRGll9pYIKAyXai4mOPSs+e3WYS1u0fVrmCfxlkrObc2uPHvyIntnUSfF20/kS+7VKE+w==";
+        };
     in {
         "eMVmkSVJ" = _eMVmkSVJ;
         "bNhqfMiq" = _bNhqfMiq;
@@ -404,6 +434,12 @@ let
         "1GYUvXgP" = _1GYUvXgP;
         "GoGLZr00" = _GoGLZr00;
         "TmoVW2PN" = _TmoVW2PN;
+        "pBGFxL5f" = _pBGFxL5f;
+        "I74HLPDu" = _I74HLPDu;
+        "k6OTi2aL" = _k6OTi2aL;
+        "kiR6EEUO" = _kiR6EEUO;
+        "B2NA1HbE" = _B2NA1HbE;
+        "YXrXQ5N9" = _YXrXQ5N9;
         "fabric-1.21" = _bgM4iDKA;
         "fabric-1.21.1" = _bgM4iDKA;
         "fabric-1.21.2" = _6IuNZTwi;
@@ -419,7 +455,8 @@ let
         "fabric-26.1" = _GoGLZr00;
         "fabric-26.1.1" = _GoGLZr00;
         "fabric-26.1.2" = _GoGLZr00;
-        "fabric-26.2" = _TmoVW2PN;
+        "fabric-26.2" = _I74HLPDu;
+        "fabric-26.3" = _k6OTi2aL;
         "forge-1.21" = _bgM4iDKA;
         "forge-1.21.1" = _bgM4iDKA;
         "forge-1.21.2" = _6IuNZTwi;
@@ -435,7 +472,8 @@ let
         "forge-26.1" = _GoGLZr00;
         "forge-26.1.1" = _GoGLZr00;
         "forge-26.1.2" = _GoGLZr00;
-        "forge-26.2" = _TmoVW2PN;
+        "forge-26.2" = _I74HLPDu;
+        "forge-26.3" = _k6OTi2aL;
         "datapack-1.21" = _ACSoD0ac;
         "datapack-1.21.1" = _ACSoD0ac;
         "datapack-1.21.2" = _tdk9dQyQ;
@@ -448,8 +486,10 @@ let
         "datapack-1.21.9" = _bF2E2Ofe;
         "datapack-1.21.10" = _bF2E2Ofe;
         "datapack-1.21.11" = _h762rFXU;
-        "neoforge-1.21" = _8k3cwiQv;
-        "neoforge-1.21.1" = _8k3cwiQv;
+        "datapack-26.2" = _kiR6EEUO;
+        "datapack-26.3" = _B2NA1HbE;
+        "neoforge-1.21" = _YXrXQ5N9;
+        "neoforge-1.21.1" = _YXrXQ5N9;
         "neoforge-1.21.2" = _6IuNZTwi;
         "neoforge-1.21.3" = _6IuNZTwi;
         "neoforge-1.21.4" = _uCCGGY14;
@@ -463,7 +503,8 @@ let
         "neoforge-26.1" = _GoGLZr00;
         "neoforge-26.1.1" = _GoGLZr00;
         "neoforge-26.1.2" = _GoGLZr00;
-        "neoforge-26.2" = _TmoVW2PN;
+        "neoforge-26.2" = _I74HLPDu;
+        "neoforge-26.3" = _k6OTi2aL;
         "pkg-1.0" = _bNhqfMiq;
         "pkg-1.1" = _ryI7CEdQ;
         "pkg-2.0" = _tDa35wOu;
@@ -480,7 +521,9 @@ let
         "pkg-5.1" = _oWnEZsrx;
         "pkg-6.4" = _8k3cwiQv;
         "pkg-6.0" = _TmoVW2PN;
-        "default" = _TmoVW2PN;
+        "pkg-7.0" = _B2NA1HbE;
+        "pkg-7.1" = _YXrXQ5N9;
+        "default" = _YXrXQ5N9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "not-enough-trials";

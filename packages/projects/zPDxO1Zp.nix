@@ -16,15 +16,22 @@ let
             "file" = "waila_smallships-1.3.0+1.20.1.jar";
             "hash" = "sha512-GJzIDuF940DE+OhF67zZmqMVLiNrdvTo4sjiMfgIBALxhodDCKK3DTWhtNWMOYkJMI3cL+tbJW691x2YB9Ks/A==";
         };
+        _6rgMe7jn = {
+            "id" = "6rgMe7jn";
+            "file" = "waila_smallships-1.3.1+1.20.1.jar";
+            "hash" = "sha512-QjI7d094mO9ECqevaEU9dHu5KcLt3mMBjTui5ZR4Ve2ztYKcdybtJhrkttPPpAkQB7dZISnJyTWYdPC16E2iQQ==";
+        };
     in {
         "s3VWlEkS" = _s3VWlEkS;
         "RCLYR16W" = _RCLYR16W;
         "k5EuoFz7" = _k5EuoFz7;
-        "fabric-1.20.1" = _k5EuoFz7;
+        "6rgMe7jn" = _6rgMe7jn;
+        "fabric-1.20.1" = _6rgMe7jn;
         "pkg-1.1.1+1.20.1" = _s3VWlEkS;
         "pkg-1.2.0+1.20.1" = _RCLYR16W;
         "pkg-1.3.0+1.20.1" = _k5EuoFz7;
-        "default" = _k5EuoFz7;
+        "pkg-1.3.1+1.20.1" = _6rgMe7jn;
+        "default" = _6rgMe7jn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wthit-small-ships-plugin";

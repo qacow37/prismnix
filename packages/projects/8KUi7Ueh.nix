@@ -81,6 +81,11 @@ let
             "file" = "cobbletwoclient-2.2.41.jar";
             "hash" = "sha512-pwuBgQMMi2nOGoq79NSQ/nb2BhQ/C8lshA/beS9BvwTzZ4eRTB8ppTM/BgMNIc4Y6wLLfx6c/KGwW1ZkBibKdA==";
         };
+        _fe8PbUek = {
+            "id" = "fe8PbUek";
+            "file" = "cobbletwoclient-2.2.42.jar";
+            "hash" = "sha512-fGjWjn7NLtATTLiopsuLUjpKAU+7xMCXmd3K33G6dalkCkbUiIv5iXH76lVD0GlcPmXRzMUAhpzLEd9UOoZuZg==";
+        };
     in {
         "XOi0Vixp" = _XOi0Vixp;
         "DOEddPtd" = _DOEddPtd;
@@ -98,7 +103,8 @@ let
         "CLHmAXI7" = _CLHmAXI7;
         "4Zksk5Df" = _4Zksk5Df;
         "um0PhrvI" = _um0PhrvI;
-        "fabric-1.21.1" = _um0PhrvI;
+        "fe8PbUek" = _fe8PbUek;
+        "fabric-1.21.1" = _fe8PbUek;
         "fabric-1.21.11" = _i1FQ17Dt;
         "fabric-1.21.10" = _i1FQ17Dt;
         "fabric-1.21.9" = _i1FQ17Dt;
@@ -124,7 +130,8 @@ let
         "pkg-2.2.33" = _CLHmAXI7;
         "pkg-2.2.40" = _4Zksk5Df;
         "pkg-2.2.41" = _um0PhrvI;
-        "default" = _um0PhrvI;
+        "pkg-2.2.42" = _fe8PbUek;
+        "default" = _fe8PbUek;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobbletwoclient";

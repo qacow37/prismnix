@@ -26,20 +26,33 @@ let
             "file" = "create_ore_excavation_plus-0.2.5-1.21.1.jar";
             "hash" = "sha512-UYG7fTAd60pHxuR1uVTWYXfo/Vxpju/aQXlImo0OWkfYD3l3S5Zs0OpzASIN1Z40xbtIA79HPmx1ZcMU0K0nfg==";
         };
+        _UYgM1TdB = {
+            "id" = "UYgM1TdB";
+            "file" = "create_ore_excavation_plus-0.2.4-1.20.1.jar";
+            "hash" = "sha512-WRPbBIMLkMI1GqvQtg+76H+gmaZI738Vux9m1pbD+P4DJGVd0vsr/vDMS6PRWgUyjMc/D0db8125bh0Csu9hHg==";
+        };
+        _J10l1eK6 = {
+            "id" = "J10l1eK6";
+            "file" = "create_ore_excavation_plus-0.2.6-1.21.1.jar";
+            "hash" = "sha512-9uDvXz+anlELlEY5Q6jG5lihLBTdou6Ka6kRl3sYKrnFHyiUv6z5wxF46qcPCuATCClwW0nhG9C6o34R3CqWIg==";
+        };
     in {
         "iPuCVArN" = _iPuCVArN;
         "Jyxa7Fut" = _Jyxa7Fut;
         "WHvecoEX" = _WHvecoEX;
         "EVp4poFf" = _EVp4poFf;
         "mevrMbVX" = _mevrMbVX;
+        "UYgM1TdB" = _UYgM1TdB;
+        "J10l1eK6" = _J10l1eK6;
         "forge-1.18.2" = _iPuCVArN;
         "forge-1.19.2" = _Jyxa7Fut;
-        "forge-1.20.1" = _WHvecoEX;
-        "neoforge-1.21.1" = _mevrMbVX;
+        "forge-1.20.1" = _UYgM1TdB;
+        "neoforge-1.21.1" = _J10l1eK6;
         "pkg-0.2.3" = _WHvecoEX;
-        "pkg-0.2.4" = _EVp4poFf;
+        "pkg-0.2.4" = _UYgM1TdB;
         "pkg-0.2.5" = _mevrMbVX;
-        "default" = _mevrMbVX;
+        "pkg-0.2.6" = _J10l1eK6;
+        "default" = _J10l1eK6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-ore-excavation-plus";

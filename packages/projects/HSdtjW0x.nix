@@ -41,6 +41,16 @@ let
             "file" = "pillagersplus-6.0.7-forge-1.20.1.jar";
             "hash" = "sha512-CtH0y/oabbaHe65GHV/qFI6MXhvH69/FepGW2xQhGzxDtttnay9k2xFYHoz4tgAHO7auysYwC3P7FJPpp2/zsw==";
         };
+        _KOf9WiRz = {
+            "id" = "KOf9WiRz";
+            "file" = "pillagersplus-6.0.7-fabric-1.21.1.jar";
+            "hash" = "sha512-eg43sQI7FtIFUxyEzIn5qoizxCWxY/2B5SsWzj/ARYs5x/V3/fcrKlEaFpOnrXptrK7jEmtGQr4wiQAF2UeuPw==";
+        };
+        _TV0E9R3y = {
+            "id" = "TV0E9R3y";
+            "file" = "pillagersplus-6.0.7-fabric-1.21.1.jar";
+            "hash" = "sha512-eg43sQI7FtIFUxyEzIn5qoizxCWxY/2B5SsWzj/ARYs5x/V3/fcrKlEaFpOnrXptrK7jEmtGQr4wiQAF2UeuPw==";
+        };
     in {
         "U3esjD8f" = _U3esjD8f;
         "Js7zOhdP" = _Js7zOhdP;
@@ -50,7 +60,10 @@ let
         "obO1jiKa" = _obO1jiKa;
         "VCuWobn8" = _VCuWobn8;
         "nuJZ4bxl" = _nuJZ4bxl;
+        "KOf9WiRz" = _KOf9WiRz;
+        "TV0E9R3y" = _TV0E9R3y;
         "forge-1.20.1" = _nuJZ4bxl;
+        "fabric-1.21.1" = _TV0E9R3y;
         "pkg-1.0.0" = _U3esjD8f;
         "pkg-4.0.1" = _Js7zOhdP;
         "pkg-6.0.2" = _qm8wGlGX;
@@ -58,8 +71,8 @@ let
         "pkg-6.0.4" = _30jDMDK8;
         "pkg-6.0.5" = _obO1jiKa;
         "pkg-6.0.6" = _VCuWobn8;
-        "pkg-6.0.7" = _nuJZ4bxl;
-        "default" = _nuJZ4bxl;
+        "pkg-6.0.7" = _TV0E9R3y;
+        "default" = _TV0E9R3y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pillagersplus";

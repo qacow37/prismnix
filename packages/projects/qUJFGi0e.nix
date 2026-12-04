@@ -96,6 +96,16 @@ let
             "file" = "gemini_live_lib-2.4.1-forge+1.20.1.jar";
             "hash" = "sha512-ipRFquZQcFA/vqFbB9qpTqM6LmwChGNfDPIx1L/yiPEULMoRk/dyxE9KqIbT5q5sKEYuO5kRDoZxfWUFk120zA==";
         };
+        _oGTdxY4J = {
+            "id" = "oGTdxY4J";
+            "file" = "gemini_live_lib-2.5.0-neoforge+1.21.1.jar";
+            "hash" = "sha512-Snx2DCFPx3HHCt9yO2qMCgfNNDNSwwwJM1UzbYLT2jrPT8HgIhKJ1JeGTE4IOx+c08L1N3dt1GGjZWM30wHdYg==";
+        };
+        _DvC51T7N = {
+            "id" = "DvC51T7N";
+            "file" = "gemini_live_lib-2.5.0-forge+1.20.1.jar";
+            "hash" = "sha512-ACrcijo8Yo6uIhbxb2QN7rWfxnsrfVPT0fwrT81hPmH3Btl22m2RoUmWBk2Mh/fKUpgSH3J8Z3p3CvdbOSqv/Q==";
+        };
     in {
         "eLzVStrC" = _eLzVStrC;
         "FT0tHaDD" = _FT0tHaDD;
@@ -116,8 +126,10 @@ let
         "uiEdwcsv" = _uiEdwcsv;
         "ZDW5WRjD" = _ZDW5WRjD;
         "7hyMPeQG" = _7hyMPeQG;
-        "neoforge-1.21.1" = _ZDW5WRjD;
-        "forge-1.20.1" = _7hyMPeQG;
+        "oGTdxY4J" = _oGTdxY4J;
+        "DvC51T7N" = _DvC51T7N;
+        "neoforge-1.21.1" = _oGTdxY4J;
+        "forge-1.20.1" = _DvC51T7N;
         "pkg-2.0.1" = _FT0tHaDD;
         "pkg-2.1.1" = _uhtyDOWW;
         "pkg-2.2.0-neoforge+1.21.1-SNAPSHOT" = _6IoeOmnD;
@@ -132,7 +144,9 @@ let
         "pkg-2.3.4-forge+1.20.1" = _uiEdwcsv;
         "pkg-2.4.1-neoforge+1.21.1" = _ZDW5WRjD;
         "pkg-2.4.1-forge+1.20.1" = _7hyMPeQG;
-        "default" = _7hyMPeQG;
+        "pkg-2.5.0-neoforge+1.21.1" = _oGTdxY4J;
+        "pkg-2.5.0-forge+1.20.1" = _DvC51T7N;
+        "default" = _DvC51T7N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gemini_live_lib";

@@ -116,6 +116,26 @@ let
             "file" = "lock-end-datapack-4.0.0.zip";
             "hash" = "sha512-PDT1qURbrSI71tiqmSKDKiYCY3c+o78kcrcPg1tZ6LVqo2skhjNp8LF/GhODLYYbU+8B2h+Zh8u+0fK6cUGoEQ==";
         };
+        _RdTHNP3p = {
+            "id" = "RdTHNP3p";
+            "file" = "lock-end-4.1.0.jar";
+            "hash" = "sha512-/rKI7xXRHCunoYc68PMSqHqfGiCE7ADa0UVfu30p9jjI6+tFF+5MwyO6ScEsyphVPw1DSgUPAv/xNi5AOMlG6Q==";
+        };
+        _vZQbY6iW = {
+            "id" = "vZQbY6iW";
+            "file" = "lock-end-fabric-4.1.0.jar";
+            "hash" = "sha512-ET0j7+9zh7jWw8WCeCLi0yNx0UW59MXBUJE9j9CoAGBo+5ll0Q/Au0fWbgDJidbPE30fE+jE+5nRWdbEltSaHg==";
+        };
+        _RgmO0xVK = {
+            "id" = "RgmO0xVK";
+            "file" = "lock-end-neoforge-4.1.0.jar";
+            "hash" = "sha512-QOUCFWJPzj4Rkn1CygDzjNIKzX4KM30cbfjc4CE/6dYmFCwWY0TVb2p4Fwu3fxQ30kBZyswg5IHbgMd7maU6EA==";
+        };
+        _p5ZEtzHd = {
+            "id" = "p5ZEtzHd";
+            "file" = "lock-end-datapack-4.1.0.zip";
+            "hash" = "sha512-RA0AM0/TVq/UIg6RvBgy7oKYnUSaXnT+hTDavztakKT8Dpr8SMa6ORq1+u08/lCFW2EDWq10utXVHfgTwQH9wQ==";
+        };
     in {
         "icsb9Zlf" = _icsb9Zlf;
         "WyE5swss" = _WyE5swss;
@@ -140,6 +160,10 @@ let
         "rhJwNLkQ" = _rhJwNLkQ;
         "GOkaUhF8" = _GOkaUhF8;
         "MD1BJJrL" = _MD1BJJrL;
+        "RdTHNP3p" = _RdTHNP3p;
+        "vZQbY6iW" = _vZQbY6iW;
+        "RgmO0xVK" = _RgmO0xVK;
+        "p5ZEtzHd" = _p5ZEtzHd;
         "bukkit-1.20" = _icsb9Zlf;
         "bukkit-1.20.1" = _icsb9Zlf;
         "bukkit-1.20.2" = _icsb9Zlf;
@@ -186,7 +210,7 @@ let
         "paper-26.1.2" = _2epWi8bB;
         "paper-26.2-rc-2" = _WyE5swss;
         "paper-26.2" = _J132mAO8;
-        "paper-26.3" = _wo0IOIYf;
+        "paper-26.3" = _RdTHNP3p;
         "purpur-1.20" = _icsb9Zlf;
         "purpur-1.20.1" = _icsb9Zlf;
         "purpur-1.20.2" = _icsb9Zlf;
@@ -210,7 +234,7 @@ let
         "purpur-26.1.2" = _2epWi8bB;
         "purpur-26.2-rc-2" = _WyE5swss;
         "purpur-26.2" = _J132mAO8;
-        "purpur-26.3" = _wo0IOIYf;
+        "purpur-26.3" = _RdTHNP3p;
         "spigot-1.20" = _icsb9Zlf;
         "spigot-1.20.1" = _icsb9Zlf;
         "spigot-1.20.2" = _icsb9Zlf;
@@ -238,10 +262,10 @@ let
         "folia-26.1.2" = _2epWi8bB;
         "folia-26.2-rc-2" = _WyE5swss;
         "folia-26.2" = _yA1aDxEp;
-        "folia-26.3" = _wo0IOIYf;
-        "fabric-26.3" = _rhJwNLkQ;
-        "datapack-26.3" = _MD1BJJrL;
-        "neoforge-26.3" = _GOkaUhF8;
+        "folia-26.3" = _RdTHNP3p;
+        "fabric-26.3" = _vZQbY6iW;
+        "datapack-26.3" = _p5ZEtzHd;
+        "neoforge-26.3" = _RgmO0xVK;
         "pkg-1.0.0" = _icsb9Zlf;
         "pkg-1.1.0" = _WyE5swss;
         "pkg-1.2" = _kHKBs3qa;
@@ -257,7 +281,8 @@ let
         "pkg-3.0.2" = _kOFXaeN2;
         "pkg-3.1.0" = _EvRoxK4g;
         "pkg-4.0.0" = _MD1BJJrL;
-        "default" = _MD1BJJrL;
+        "pkg-4.1.0" = _p5ZEtzHd;
+        "default" = _p5ZEtzHd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lock-end";

@@ -121,6 +121,16 @@ let
             "file" = "goety_spillage-1.20-1.4.8.jar";
             "hash" = "sha512-mB90OpYxmqHh0cibi4hqBtzOZ7ZHDdQrL5flgh+lfT30QoHGzdYUT8FezIfyLYqNBY46/U4jFfQaNCcw1PCtaQ==";
         };
+        _q180DgY6 = {
+            "id" = "q180DgY6";
+            "file" = "goety_spillage-1.20-1.4.9.jar";
+            "hash" = "sha512-9ZvCGkmdtz8DbJnjqviFwxIiot9zXQIMCXwly1ZyLERm3fiEGSFlugiq+AOk8tJrt/QxDvbF/xH1EVJyrdAq2A==";
+        };
+        _sP1Ltr7O = {
+            "id" = "sP1Ltr7O";
+            "file" = "goety_spillage-1.20-1.4.10.jar";
+            "hash" = "sha512-HZO94IVSOGOArD/5UClT3+cFh6n2XJCFHGdrpGXywsgtVfK0Le4b+YcXa7IRD+fNSRpBEDBF05aMcgN3N8SoOQ==";
+        };
     in {
         "uf4PNh5p" = _uf4PNh5p;
         "xAlk6oAE" = _xAlk6oAE;
@@ -146,15 +156,17 @@ let
         "qZssoRny" = _qZssoRny;
         "p363aaqe" = _p363aaqe;
         "gGE7L0Ox" = _gGE7L0Ox;
+        "q180DgY6" = _q180DgY6;
+        "sP1Ltr7O" = _sP1Ltr7O;
         "forge-1.19.2" = _eNINqU4N;
-        "forge-1.20.1" = _gGE7L0Ox;
+        "forge-1.20.1" = _sP1Ltr7O;
         "forge-1.20" = _qLcI2ERk;
         "forge-1.20.2" = _qLcI2ERk;
         "forge-1.20.3" = _qLcI2ERk;
         "forge-1.20.4" = _qLcI2ERk;
         "forge-1.20.5" = _qLcI2ERk;
         "forge-1.20.6" = _qLcI2ERk;
-        "neoforge-1.20.1" = _gGE7L0Ox;
+        "neoforge-1.20.1" = _sP1Ltr7O;
         "neoforge-1.20" = _qLcI2ERk;
         "neoforge-1.20.2" = _qLcI2ERk;
         "neoforge-1.20.3" = _qLcI2ERk;
@@ -185,7 +197,9 @@ let
         "pkg-1.20-1.4.6" = _qZssoRny;
         "pkg-1.20-1.4.7" = _p363aaqe;
         "pkg-1.20-1.4.8" = _gGE7L0Ox;
-        "default" = _gGE7L0Ox;
+        "pkg-1.20-1.4.9" = _q180DgY6;
+        "pkg-1.20-1.4.10" = _sP1Ltr7O;
+        "default" = _sP1Ltr7O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "goety-spillage";

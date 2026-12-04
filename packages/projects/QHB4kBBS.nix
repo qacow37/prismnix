@@ -286,6 +286,16 @@ let
             "file" = "touhou_little_maid_spell-1.21.1-1.9.3-alpha.1-neoforge.jar";
             "hash" = "sha512-nErehyYCoIyWa+P6qmHI+gXx3yfG5+MdLyH9bKQHX0FFV9AK1XJ2OF+20d/IfSKx8eD6CJSzR1Nw4LaJQO7Stw==";
         };
+        _abvQj4EC = {
+            "id" = "abvQj4EC";
+            "file" = "touhou_little_maid_spell-1.9.4.1-forge+mc1.20.1-all.jar";
+            "hash" = "sha512-ykfxD7Vu8rhMCthyrRv9w86RusyiihTqvjWmjrLP05bcVhrOvVtgiLccj+oTFo+mS3Ly0MCMAu+4WIWk8yqBuQ==";
+        };
+        _NPDEeuCc = {
+            "id" = "NPDEeuCc";
+            "file" = "touhou_little_maid_spell-1.9.4.2-forge+mc1.20.1-all.jar";
+            "hash" = "sha512-eV0zGVZtPlvHaNfHuIWGA1RYmiYqgYNVjJvzgmRY+34t3cDJ3PwiWUZdOu3BMPg9PGgm57XjTHDef7nxh5MESQ==";
+        };
     in {
         "fp1YVVYp" = _fp1YVVYp;
         "sQgL8RlR" = _sQgL8RlR;
@@ -344,7 +354,9 @@ let
         "6KPk8dYj" = _6KPk8dYj;
         "lQuRUn9U" = _lQuRUn9U;
         "jdEbkWt1" = _jdEbkWt1;
-        "forge-1.20.1" = _6KPk8dYj;
+        "abvQj4EC" = _abvQj4EC;
+        "NPDEeuCc" = _NPDEeuCc;
+        "forge-1.20.1" = _NPDEeuCc;
         "neoforge-1.21.1" = _jdEbkWt1;
         "pkg-1.1.2" = _fp1YVVYp;
         "pkg-1.2.6" = _sQgL8RlR;
@@ -403,7 +415,9 @@ let
         "pkg-1.9.4.0" = _6KPk8dYj;
         "pkg-1.9.2-neoforge" = _lQuRUn9U;
         "pkg-1.9.3-alpha.1-neoforge" = _jdEbkWt1;
-        "default" = _jdEbkWt1;
+        "pkg-1.9.4.1" = _abvQj4EC;
+        "pkg-1.9.4.2" = _NPDEeuCc;
+        "default" = _NPDEeuCc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "touhou-little-maid-spell";

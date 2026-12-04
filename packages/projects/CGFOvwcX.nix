@@ -231,6 +231,11 @@ let
             "file" = "Enhanced Discoveries Language Pack 3.0.2.zip";
             "hash" = "sha512-YYUOl58od/vKdY6Ch8kiyCKc0U1odYKqnW9mT81AEQnS5eRUuKcqiPZoeK/nxU6wCVodbJa34KutWJifyt9JHA==";
         };
+        _mxlvBnMK = {
+            "id" = "mxlvBnMK";
+            "file" = "Enhanced Discoveries Language Pack 3.0.4.zip";
+            "hash" = "sha512-+CJDM0Lmdl9V/V8mr2/hBn4MEUJovNcWM4DMAm5x4GiAw2cxxxVUV53AxBSw6sFiKllAiPXCcEPPhERLBRyiGw==";
+        };
     in {
         "mz6ZrhrF" = _mz6ZrhrF;
         "JpDft9Fj" = _JpDft9Fj;
@@ -278,6 +283,7 @@ let
         "wPKlyNn1" = _wPKlyNn1;
         "cDbyJp3I" = _cDbyJp3I;
         "RsF6oUpG" = _RsF6oUpG;
+        "mxlvBnMK" = _mxlvBnMK;
         "minecraft-1.20.4" = _2MC0yO1x;
         "minecraft-1.20.5" = _2MC0yO1x;
         "minecraft-1.20.6" = _2MC0yO1x;
@@ -297,7 +303,7 @@ let
         "minecraft-26.2" = _BItBGCl9;
         "minecraft-26.3-rc-1" = _QtNYrx7M;
         "minecraft-26.3-rc-2" = _QtNYrx7M;
-        "minecraft-26.3" = _RsF6oUpG;
+        "minecraft-26.3" = _mxlvBnMK;
         "pkg-1.0" = _mz6ZrhrF;
         "pkg-1.1" = _JpDft9Fj;
         "pkg-1.2" = _iGNuUijV;
@@ -344,7 +350,8 @@ let
         "pkg-3.0.0-beta1" = _wPKlyNn1;
         "pkg-3.0.0" = _cDbyJp3I;
         "pkg-3.0.2" = _RsF6oUpG;
-        "default" = _RsF6oUpG;
+        "pkg-3.0.4" = _mxlvBnMK;
+        "default" = _mxlvBnMK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bacaped-language-pack";

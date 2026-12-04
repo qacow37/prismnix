@@ -31,6 +31,16 @@ let
             "file" = "piratesdoom-fabric-1.21.1-2.0.1.jar";
             "hash" = "sha512-uWMge35mWMY4frf6PRtEi5irURkegBYq+G4zfU6Q8gDDJ9tu2mosCF2RtMUDn3SJiwnA5TMc685f3THyRszM5A==";
         };
+        _mD03pQNs = {
+            "id" = "mD03pQNs";
+            "file" = "piratesdoom-fabric-1.21.1-2.0.2.jar";
+            "hash" = "sha512-CJf5VdeBeyIfs98wtdcakRLMe8xaHGLmiDkr2pxHXnzmL/OTIiv2Kgg3+2iTtdTwpnxw8W2Foa1dxk5hCqEONQ==";
+        };
+        _bCAVhQrz = {
+            "id" = "bCAVhQrz";
+            "file" = "piratesdoom-neoforge-1.21.1-2.0.2.jar";
+            "hash" = "sha512-uuIRK0GzGwYKJE1T0g2WFsK5sKYgOppttnNFIaF/fTBIw7xh0zWH8xNfqCl4HTgMQTUy8/hRtgP6iaddF3EjDQ==";
+        };
     in {
         "3VTWdUcs" = _3VTWdUcs;
         "LP33GBvC" = _LP33GBvC;
@@ -38,14 +48,17 @@ let
         "cIiVn8Vj" = _cIiVn8Vj;
         "QOQNRUU5" = _QOQNRUU5;
         "O7LfJjqv" = _O7LfJjqv;
+        "mD03pQNs" = _mD03pQNs;
+        "bCAVhQrz" = _bCAVhQrz;
         "fabric-1.20.1" = _3VTWdUcs;
-        "fabric-1.21.1" = _O7LfJjqv;
+        "fabric-1.21.1" = _mD03pQNs;
         "forge-1.20.1" = _LP33GBvC;
-        "neoforge-1.21.1" = _QOQNRUU5;
+        "neoforge-1.21.1" = _bCAVhQrz;
         "pkg-1.0.0" = _LP33GBvC;
         "pkg-2.0.0" = _cIiVn8Vj;
         "pkg-2.0.1" = _O7LfJjqv;
-        "default" = _O7LfJjqv;
+        "pkg-2.0.2" = _bCAVhQrz;
+        "default" = _bCAVhQrz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pirates-doom";
