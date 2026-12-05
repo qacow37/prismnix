@@ -226,6 +226,16 @@ let
             "file" = "shape-shifter-curse-unofficial-1.10.1.0+26.3.jar";
             "hash" = "sha512-stc6h4hVa9Eqr2dO7FHlqP26T+mfZmTzCiFyhBdghF96/ueb+xfod8ULyBwH0C08PWk0g6tal+3Md0xcKqklJg==";
         };
+        _3T1nyM4K = {
+            "id" = "3T1nyM4K";
+            "file" = "shape-shifter-curse-unofficial-1.10.1.1+26.2.jar";
+            "hash" = "sha512-N4U4Gq8uaWBFonkaGXUIAJi1sHRJTpB02pfjLAdY9CH5FbZXKWkakKDDz5W8PbO5H4U2SzoD90aLsYo87IlbDQ==";
+        };
+        _NHNyVO6L = {
+            "id" = "NHNyVO6L";
+            "file" = "shape-shifter-curse-unofficial-1.10.1.1+26.3.jar";
+            "hash" = "sha512-6Esld/sqvEB7AiQ3/G3LSU0X84ygEM4x43Xg0TCu7a0jSIg+njzii8YVDyuJuy8ghwJmttmQrSbT42o4VCzmqA==";
+        };
     in {
         "u0SjxCE4" = _u0SjxCE4;
         "xnRbuHZi" = _xnRbuHZi;
@@ -272,18 +282,20 @@ let
         "COMmgOti" = _COMmgOti;
         "fChHtucG" = _fChHtucG;
         "Vj1UasTC" = _Vj1UasTC;
+        "3T1nyM4K" = _3T1nyM4K;
+        "NHNyVO6L" = _NHNyVO6L;
         "fabric-1.21.1" = _n1Ct9W27;
         "fabric-1.21.11" = _pOOEL4vg;
         "fabric-26.1" = _COMmgOti;
         "fabric-26.1.1" = _COMmgOti;
         "fabric-26.1.2" = _COMmgOti;
-        "fabric-26.2" = _fChHtucG;
-        "fabric-26.3" = _Vj1UasTC;
+        "fabric-26.2" = _3T1nyM4K;
+        "fabric-26.3" = _NHNyVO6L;
         "neoforge-1.21.1" = _n1Ct9W27;
         "neoforge-26.1.2" = _COMmgOti;
         "neoforge-26.1.1" = _COMmgOti;
         "neoforge-26.1" = _COMmgOti;
-        "neoforge-26.2" = _fChHtucG;
+        "neoforge-26.2" = _3T1nyM4K;
         "pkg-1.9.0-dev+build.1+mc.1.21.1" = _u0SjxCE4;
         "pkg-1.9.0-dev+build.2+mc.1.21.1" = _xnRbuHZi;
         "pkg-1.9.0-dev+build.3+mc.1.21.1" = _fvAKh47V;
@@ -329,7 +341,9 @@ let
         "pkg-1.10.1.0+26.1.2" = _COMmgOti;
         "pkg-1.10.1.0+26.2" = _fChHtucG;
         "pkg-1.10.1.0+26.3" = _Vj1UasTC;
-        "default" = _Vj1UasTC;
+        "pkg-1.10.1.1+26.2" = _3T1nyM4K;
+        "pkg-1.10.1.1+26.3" = _NHNyVO6L;
+        "default" = _NHNyVO6L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shape-shifter-curse-unofficial-port";

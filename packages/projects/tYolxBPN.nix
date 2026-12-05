@@ -181,6 +181,21 @@ let
             "file" = "origins-1.53.0.jar";
             "hash" = "sha512-nxSX2TXbVINPmv6ianXEBYIhu8zsvQwf9ofZakoXrPDdZJ7VfoJBKeX/CqkwvqjtshY7QBIRd8VuHiD+Q3lQ/w==";
         };
+        _bzozJ8BV = {
+            "id" = "bzozJ8BV";
+            "file" = "origins-1.55.0.jar";
+            "hash" = "sha512-4RW8aGPKJm4eWqJLYrwYSPMLoyUMgwtlUY/kw2piPloy4MR3crtLkCfTICq/x6/vloQxZ73uKbnwHHmvRXBsdA==";
+        };
+        _E6KsrMjI = {
+            "id" = "E6KsrMjI";
+            "file" = "origins-1.55.0.jar";
+            "hash" = "sha512-Ii+oxtqb9NTau37zpYkfPUJK3qFj74h27JPNQXgvVvmzD/BUgz0EOhA5fv6TIFy5kd+IhnhokHH+mNthJwgvhQ==";
+        };
+        _Nnni5V8w = {
+            "id" = "Nnni5V8w";
+            "file" = "origins-1.55.0.jar";
+            "hash" = "sha512-QLm/GEH/SPOXhE/MmoVwlz0aRslIBKb6Iuy6pUE6ZcseO48C5fgRuHwes1Z73RHNaYLHfAdlFWB1wv0AKm/uuw==";
+        };
     in {
         "4JSQQYgB" = _4JSQQYgB;
         "RPeLtDva" = _RPeLtDva;
@@ -218,9 +233,12 @@ let
         "DrDNWNTb" = _DrDNWNTb;
         "57OGBpe5" = _57OGBpe5;
         "MZZaxgv3" = _MZZaxgv3;
-        "fabric-1.20.1" = _DrDNWNTb;
-        "fabric-1.21.1" = _57OGBpe5;
-        "neoforge-1.21.1" = _MZZaxgv3;
+        "bzozJ8BV" = _bzozJ8BV;
+        "E6KsrMjI" = _E6KsrMjI;
+        "Nnni5V8w" = _Nnni5V8w;
+        "fabric-1.20.1" = _bzozJ8BV;
+        "fabric-1.21.1" = _E6KsrMjI;
+        "neoforge-1.21.1" = _Nnni5V8w;
         "pkg-1.6.0" = _raQoiABb;
         "pkg-1.10.0" = _Y46UUtlx;
         "pkg-1.33.0" = _Rd7TSLQ8;
@@ -233,7 +251,8 @@ let
         "pkg-1.49.0" = _FQEvanTQ;
         "pkg-1.52.0" = _dFrPRXFk;
         "pkg-1.53.0" = _MZZaxgv3;
-        "default" = _MZZaxgv3;
+        "pkg-1.55.0" = _Nnni5V8w;
+        "default" = _Nnni5V8w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "overgrowns-origins";

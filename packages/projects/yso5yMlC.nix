@@ -311,6 +311,16 @@ let
             "file" = "SkyCofl-2.0.1-Fabric-26.2.jar";
             "hash" = "sha512-+VMN/PbV8O27uFn92XPtIdOXxoJ+aaAxth8wHSjju6qyYKw3DQVNyqjNbs9mj3RsqJzUDNBV2NsNqpJKmiV/Aw==";
         };
+        _guqnijCZ = {
+            "id" = "guqnijCZ";
+            "file" = "SkyCofl-2.0.2-Fabric-26.2.jar";
+            "hash" = "sha512-f/DUA/frAfyxHx41/iM66b44TZ2ac/6yvWTYCqXa7yn1dxo5YmqynYNh8iqK5sI//yYcVh4on/Gr4TCn8WtUDA==";
+        };
+        _osFrD9X2 = {
+            "id" = "osFrD9X2";
+            "file" = "SkyCofl-2.0.2-Fabric-26.3.jar";
+            "hash" = "sha512-8N3tJsWPpLtAQxe8R6FFE2vOWyM0xECQ6basKOznlW4dCaP1ku3BmD5zhS0KDUcp/U0wPl88P4NuComl+Ou5yA==";
+        };
     in {
         "2G4lIGE4" = _2G4lIGE4;
         "tjfBX0Gk" = _tjfBX0Gk;
@@ -374,6 +384,8 @@ let
         "jsSggpgW" = _jsSggpgW;
         "bq40AuzS" = _bq40AuzS;
         "aPyDh3z5" = _aPyDh3z5;
+        "guqnijCZ" = _guqnijCZ;
+        "osFrD9X2" = _osFrD9X2;
         "fabric-1.21.10" = _ArO5BGIS;
         "fabric-1.21.5" = _4mZQxzzy;
         "fabric-1.21.8" = _v2jcUyjE;
@@ -382,8 +394,8 @@ let
         "fabric-26.1" = _2Ibp5Voi;
         "fabric-26.1.2" = _bq40AuzS;
         "fabric-26.1.1" = _EsFzkzBK;
-        "fabric-26.2" = _aPyDh3z5;
-        "fabric-26.3" = _jsSggpgW;
+        "fabric-26.2" = _guqnijCZ;
+        "fabric-26.3" = _osFrD9X2;
         "forge-1.8.9" = _zUODh032;
         "neoforge-1.8.9" = _d1rGVnz6;
         "pkg-1.7.8" = _FfJ3fmse;
@@ -434,7 +446,9 @@ let
         "pkg-2.0.1_Fabric_26.3" = _jsSggpgW;
         "pkg-2.0.1_Fabric_26.1.2" = _bq40AuzS;
         "pkg-2.0.1_Fabric_26.2" = _aPyDh3z5;
-        "default" = _aPyDh3z5;
+        "pkg-2.0.2_Fabric_26.2" = _guqnijCZ;
+        "pkg-2.0.2_Fabric_26.3" = _osFrD9X2;
+        "default" = _osFrD9X2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skycofl";

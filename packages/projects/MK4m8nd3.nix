@@ -136,6 +136,11 @@ let
             "file" = "zonis_anime_weapons-1.0.0.jar";
             "hash" = "sha512-87c176+Z9dHNWGkwVHZF+impcb2zPg4R2G6IEJWzSZDibw5+klJumYl7DSPAW6oJu6fNptI6kcPmqnA77bJo5w==";
         };
+        _eejMHqCH = {
+            "id" = "eejMHqCH";
+            "file" = "zoni_mod-4.1.10-forge-1.20.1.jar";
+            "hash" = "sha512-rkjUXqLU0ROPLnqIqbmC0X6iYC4Pd9WzuJuQN/8KETk8x7e8hzhjhYaGtDbWXYZ33oR1gqr/hjSCoOhJUaTFJA==";
+        };
     in {
         "IJ6UiswY" = _IJ6UiswY;
         "aH85tKDX" = _aH85tKDX;
@@ -164,9 +169,10 @@ let
         "ni7D4r8M" = _ni7D4r8M;
         "IzFSIoqv" = _IzFSIoqv;
         "5Ii73DjY" = _5Ii73DjY;
+        "eejMHqCH" = _eejMHqCH;
         "forge-1.16.5" = _IJ6UiswY;
         "forge-1.18.2" = _aH85tKDX;
-        "forge-1.20.1" = _IzFSIoqv;
+        "forge-1.20.1" = _eejMHqCH;
         "neoforge-1.21.1" = _5Ii73DjY;
         "pkg-1.2.4" = _IJ6UiswY;
         "pkg-1.0" = _aH85tKDX;
@@ -195,7 +201,8 @@ let
         "pkg-4.1.8" = _ni7D4r8M;
         "pkg-4.1.9" = _IzFSIoqv;
         "pkg-1.0.0" = _5Ii73DjY;
-        "default" = _5Ii73DjY;
+        "pkg-4.1.10" = _eejMHqCH;
+        "default" = _eejMHqCH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zonis-anime-weapons";

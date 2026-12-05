@@ -316,6 +316,11 @@ let
             "file" = "benched-1.2.2-neoforge-mc26.3.jar";
             "hash" = "sha512-9ENPItlRjxy1TydxmLOO4tjvmFExDCgozpRxg5WG32Wvj15ukT2nz52ypLQfml8W9zZ1jTqx6MVTGmqHvJFt7w==";
         };
+        _cjf2pbyC = {
+            "id" = "cjf2pbyC";
+            "file" = "benched-1.2.2-forge-mc26.3.jar";
+            "hash" = "sha512-GtlX5QW/qITUsNKLKhGKYHvLnW7P3xOKKltktpQWaYWhzoSeD0SGeY+Z8hxuRKm252OGWOQPgbzmOeLvjOK/VQ==";
+        };
     in {
         "wRkyeTGp" = _wRkyeTGp;
         "RGTgVTvB" = _RGTgVTvB;
@@ -380,6 +385,7 @@ let
         "5Ug9sv73" = _5Ug9sv73;
         "yYTTDhtC" = _yYTTDhtC;
         "Cd5MESXU" = _Cd5MESXU;
+        "cjf2pbyC" = _cjf2pbyC;
         "forge-1.12" = _o5BglVFl;
         "forge-1.12.1" = _o5BglVFl;
         "forge-1.12.2" = _o5BglVFl;
@@ -430,6 +436,7 @@ let
         "forge-26.1.1" = _zJFNtHWs;
         "forge-26.1.2" = _zJFNtHWs;
         "forge-26.2" = _sFOmp43E;
+        "forge-26.3" = _cjf2pbyC;
         "neoforge-1.12" = _o5BglVFl;
         "neoforge-1.12.1" = _o5BglVFl;
         "neoforge-1.12.2" = _o5BglVFl;
@@ -601,7 +608,8 @@ let
         "pkg-1.2.2a-neoforge-mc26.2" = _5Ug9sv73;
         "pkg-1.2.2-fabric-mc26.3" = _yYTTDhtC;
         "pkg-1.2.2-neoforge-mc26.3" = _Cd5MESXU;
-        "default" = _Cd5MESXU;
+        "pkg-1.2.2-forge-mc26.3" = _cjf2pbyC;
+        "default" = _cjf2pbyC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "benched";

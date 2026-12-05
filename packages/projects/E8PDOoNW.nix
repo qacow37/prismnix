@@ -116,6 +116,16 @@ let
             "file" = "FlamefragsWeaponOverlay26.x.zip";
             "hash" = "sha512-Q1hjftUgXK3Zm7qbP1vuLY0hp4D7reZDKXgckDo+r/huyfFAfbX46iC9QmoAC1iDI5SdqS5+1HGyR/ow2Sq3Nw==";
         };
+        _ZKKwPFC1 = {
+            "id" = "ZKKwPFC1";
+            "file" = "FlamefragsWeaponOverlay1.21.x.zip";
+            "hash" = "sha512-sMCeQqdCWBTt6LK4GUv5eY49R7OE8ONDMZozq71sZMXNezT/DKUJFMrLsOQ3JMZxCZERiQJXIX2HKTJ1FzAZkg==";
+        };
+        _PCk5zX08 = {
+            "id" = "PCk5zX08";
+            "file" = "FlamefragsWeaponoverlay26.x.zip";
+            "hash" = "sha512-MruRVMdMs6kRxZSFvitMGbzIRK2xvKMqAmPz5wFM73cCW5LBcF68UP6JPRS9SzZ9Odfn0yW1L7K4e1W1G2hySg==";
+        };
     in {
         "uiwyf5zb" = _uiwyf5zb;
         "ddwdkbSU" = _ddwdkbSU;
@@ -140,15 +150,17 @@ let
         "ukhiK40l" = _ukhiK40l;
         "yxX4XhtE" = _yxX4XhtE;
         "SqbecqqP" = _SqbecqqP;
+        "ZKKwPFC1" = _ZKKwPFC1;
+        "PCk5zX08" = _PCk5zX08;
         "minecraft-1.21.4" = _FCRyYJf2;
-        "minecraft-1.21.5" = _yxX4XhtE;
-        "minecraft-1.21.6" = _yxX4XhtE;
-        "minecraft-1.21.7" = _yxX4XhtE;
-        "minecraft-1.21.8" = _yxX4XhtE;
-        "minecraft-1.21.9" = _yxX4XhtE;
-        "minecraft-1.21.10" = _yxX4XhtE;
-        "minecraft-1.21.11" = _yxX4XhtE;
-        "minecraft-26.1" = _SqbecqqP;
+        "minecraft-1.21.5" = _ZKKwPFC1;
+        "minecraft-1.21.6" = _ZKKwPFC1;
+        "minecraft-1.21.7" = _ZKKwPFC1;
+        "minecraft-1.21.8" = _ZKKwPFC1;
+        "minecraft-1.21.9" = _ZKKwPFC1;
+        "minecraft-1.21.10" = _ZKKwPFC1;
+        "minecraft-1.21.11" = _ZKKwPFC1;
+        "minecraft-26.1" = _PCk5zX08;
         "minecraft-1.21" = _FCRyYJf2;
         "minecraft-1.21.1" = _FCRyYJf2;
         "minecraft-24w33a" = _FCRyYJf2;
@@ -166,9 +178,10 @@ let
         "minecraft-24w44a" = _FCRyYJf2;
         "minecraft-24w45a" = _FCRyYJf2;
         "minecraft-24w46a" = _FCRyYJf2;
-        "minecraft-26.1.1" = _SqbecqqP;
-        "minecraft-26.1.2" = _SqbecqqP;
-        "minecraft-26.2" = _SqbecqqP;
+        "minecraft-26.1.1" = _PCk5zX08;
+        "minecraft-26.1.2" = _PCk5zX08;
+        "minecraft-26.2" = _PCk5zX08;
+        "minecraft-26.3" = _PCk5zX08;
         "pkg-1.0" = _bYJzglhu;
         "pkg-2.0" = _9v5pW8PN;
         "pkg-v2.0" = _rkUgyEzN;
@@ -178,7 +191,8 @@ let
         "pkg-v4.1" = _YAbGXtTj;
         "pkg-v4.2" = _ukhiK40l;
         "pkg-v5.0" = _SqbecqqP;
-        "default" = _SqbecqqP;
+        "pkg-v5.1" = _PCk5zX08;
+        "default" = _PCk5zX08;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flamefrags-weapon-overlay";

@@ -1471,6 +1471,61 @@ let
             "file" = "cookingforblockheads-neoforge-1.21.1-21.1.25.jar";
             "hash" = "sha512-RuZmGJ8xIFGahKWD9k6p0yVePToaXOpxVU3ZkU4PuHDXqYlnsw4Rf5ZOBFIB8gNpPjYOucGKhmPdceKxpP9xtA==";
         };
+        _eSmZcLWW = {
+            "id" = "eSmZcLWW";
+            "file" = "cookingforblockheads-neoforge-26.3-26.3.0.4.jar";
+            "hash" = "sha512-FZKmHFyjFep42COPaY1nyjInzqgE0RXubyvnYGq7gumHGkbsfa9HpPXjmUiuyI/ZMvNzna6uQ0O57ShnLoZhmQ==";
+        };
+        _7yd3ioem = {
+            "id" = "7yd3ioem";
+            "file" = "cookingforblockheads-fabric-26.3-26.3.0.4.jar";
+            "hash" = "sha512-t6toWwePtZtqPIx6Rt9x8PhTndLlBzf/hMxY2LSuohhY6JsxdZuhPPvowO2i5KVcOUqsbZt2EKuey3bDsJbCKw==";
+        };
+        _kwme0Brg = {
+            "id" = "kwme0Brg";
+            "file" = "cookingforblockheads-neoforge-1.21.1-21.1.26.jar";
+            "hash" = "sha512-PtHJ3D2goAssvtZx+JNfGP6OzuU/oNfx5HZlymXZkdT23aGmv/7TddLX69x/CYLj9rrF1WwkOmJCiWQIb/xlSA==";
+        };
+        _XhMuHJNc = {
+            "id" = "XhMuHJNc";
+            "file" = "cookingforblockheads-fabric-1.21.1-21.1.26.jar";
+            "hash" = "sha512-uxZ5TBQPj+HfFsyvKHPfT5UnaqL5JJFzxh43mUR6CRb0h4nAyF6E/aVPAN+4t6Mub1Bt+plJOuG8beXg9AstPg==";
+        };
+        _yjGpYDKC = {
+            "id" = "yjGpYDKC";
+            "file" = "cookingforblockheads-forge-1.21.1-21.1.26.jar";
+            "hash" = "sha512-JhnMGbYomYuGqD6tQ8p4Zmw0hQytP81V0U6hJUQYKTPAU9azbSRRhqC8RdLtK5NwMcIwMHhrAX+QJifs/yk+OA==";
+        };
+        _5Yk2KfIq = {
+            "id" = "5Yk2KfIq";
+            "file" = "cookingforblockheads-fabric-26.1.2-26.1.2.8.jar";
+            "hash" = "sha512-bu9dgTb6HMAhTvcr+HPSFA/sGXG9MzoYRoP6/qvfOJC2+B+KSFEUhgwrLV70XBm6AzF7YaIo0JwSWU4wbts92A==";
+        };
+        _RW5riyYJ = {
+            "id" = "RW5riyYJ";
+            "file" = "cookingforblockheads-neoforge-26.1.2-26.1.2.8.jar";
+            "hash" = "sha512-zVpAQ2pdpU/kYqDYEigOSu38SnYSDmrE5NswzQsPkVzvGbR/GXpPZFgxwfWjGsclzN3Vx1zz4g7Cf2WSB0vfMg==";
+        };
+        _TYDAFm7r = {
+            "id" = "TYDAFm7r";
+            "file" = "cookingforblockheads-fabric-1.20.1-16.0.17.jar";
+            "hash" = "sha512-ZfDGc00cCb5rDxCKX7wfOo647wUd4WkC3NYJ3qiGIt2NppAfp/Q3cC8PQHrdT/xnz+2rj1YOTqvbWqkH+zbInQ==";
+        };
+        _TnEc2M44 = {
+            "id" = "TnEc2M44";
+            "file" = "cookingforblockheads-forge-1.20.1-16.0.17.jar";
+            "hash" = "sha512-YukX8CRg6xlNG6Ce0MqR8KMr8uuPX+lX9AxPf6zaxwooT2axiuwLK7Mrj8tklp/2+Emcw6OnlMIq8Y4jg5QhNQ==";
+        };
+        _K5ilzY20 = {
+            "id" = "K5ilzY20";
+            "file" = "cookingforblockheads-fabric-26.2-26.2.0.8.jar";
+            "hash" = "sha512-uVSzE643YF0qgOl1fd/arZQtFJiEvChxcBSybv6Figf5ML42kciIzvC4qsgJWgzZOXySlRXpeV/fBdvRyhzZ7g==";
+        };
+        _Bf4mky5K = {
+            "id" = "Bf4mky5K";
+            "file" = "cookingforblockheads-neoforge-26.2-26.2.0.8.jar";
+            "hash" = "sha512-zKUghL8BCwwi3eIfgY6tkhypDyu0Fx+7MFqiM9EtNUnKZEdriQ/wA0/GDIXC7dlTpMEhoADNs3lTjxhK7peiTQ==";
+        };
     in {
         "30Rf3OVG" = _30Rf3OVG;
         "VFJwjAIW" = _VFJwjAIW;
@@ -1766,6 +1821,17 @@ let
         "WtsiwTPT" = _WtsiwTPT;
         "156RMWIs" = _156RMWIs;
         "ZjiYlt4A" = _ZjiYlt4A;
+        "eSmZcLWW" = _eSmZcLWW;
+        "7yd3ioem" = _7yd3ioem;
+        "kwme0Brg" = _kwme0Brg;
+        "XhMuHJNc" = _XhMuHJNc;
+        "yjGpYDKC" = _yjGpYDKC;
+        "5Yk2KfIq" = _5Yk2KfIq;
+        "RW5riyYJ" = _RW5riyYJ;
+        "TYDAFm7r" = _TYDAFm7r;
+        "TnEc2M44" = _TnEc2M44;
+        "K5ilzY20" = _K5ilzY20;
+        "Bf4mky5K" = _Bf4mky5K;
         "forge-1.19" = _tj2r8UFF;
         "forge-1.19.1" = _tj2r8UFF;
         "forge-1.18.2" = _XPhxXLsP;
@@ -1774,13 +1840,13 @@ let
         "forge-1.18.1" = _XPhxXLsP;
         "forge-1.19.3" = _x3nr3NXZ;
         "forge-1.19.4" = _xCmfDNeV;
-        "forge-1.20" = _lEJdI6NU;
-        "forge-1.20.1" = _lEJdI6NU;
+        "forge-1.20" = _TnEc2M44;
+        "forge-1.20.1" = _TnEc2M44;
         "forge-1.20.2" = _p7nhHIVG;
         "forge-1.20.4" = _4DO36LW3;
         "forge-1.20.6" = _C3M1yDSR;
         "forge-1.21" = _H421aNPF;
-        "forge-1.21.1" = _156RMWIs;
+        "forge-1.21.1" = _yjGpYDKC;
         "forge-1.21.4" = _SKpwnKy4;
         "forge-1.21.5" = _Su9c7Z8I;
         "forge-1.21.6" = _ntenCE01;
@@ -1796,13 +1862,13 @@ let
         "fabric-1.18.1" = _IDDuWBtK;
         "fabric-1.19.3" = _HL3wdUKC;
         "fabric-1.19.4" = _TqIZXjFt;
-        "fabric-1.20" = _vo4XUDd1;
-        "fabric-1.20.1" = _vo4XUDd1;
+        "fabric-1.20" = _TYDAFm7r;
+        "fabric-1.20.1" = _TYDAFm7r;
         "fabric-1.20.2" = _xSz0Wig5;
         "fabric-1.20.4" = _j6eQaRYQ;
         "fabric-1.20.6" = _QtGOeG6s;
         "fabric-1.21" = _O6E1qlSM;
-        "fabric-1.21.1" = _WtsiwTPT;
+        "fabric-1.21.1" = _XhMuHJNc;
         "fabric-1.21.2" = _QVOmheT4;
         "fabric-1.21.3" = _QVOmheT4;
         "fabric-1.21.4" = _r1jRZ5xt;
@@ -1814,14 +1880,14 @@ let
         "fabric-1.21.10" = _STMwFWIj;
         "fabric-1.21.11" = _5Ykn1jsb;
         "fabric-26.1.1" = _N6xKbNE7;
-        "fabric-26.1.2" = _dlM8vX41;
-        "fabric-26.2" = _5BNOzfAU;
-        "fabric-26.3" = _5A3qIEwT;
+        "fabric-26.1.2" = _5Yk2KfIq;
+        "fabric-26.2" = _K5ilzY20;
+        "fabric-26.3" = _7yd3ioem;
         "neoforge-1.20.2" = _YJ4WsFrH;
         "neoforge-1.20.4" = _lwCok51k;
         "neoforge-1.20.6" = _1iw2Ip4J;
         "neoforge-1.21" = _1jvI3u3e;
-        "neoforge-1.21.1" = _ZjiYlt4A;
+        "neoforge-1.21.1" = _kwme0Brg;
         "neoforge-1.21.2" = _U3k5nqoB;
         "neoforge-1.21.3" = _U3k5nqoB;
         "neoforge-1.21.4" = _T1Fgy1Mk;
@@ -1834,9 +1900,9 @@ let
         "neoforge-1.21.11" = _vmS7g5mF;
         "neoforge-26.1" = _SgTVv8v1;
         "neoforge-26.1.1" = _JwYD2kZ3;
-        "neoforge-26.1.2" = _znqHvVWs;
-        "neoforge-26.2" = _3WgYvikN;
-        "neoforge-26.3" = _JecFMvK9;
+        "neoforge-26.1.2" = _RW5riyYJ;
+        "neoforge-26.2" = _Bf4mky5K;
+        "neoforge-26.3" = _eSmZcLWW;
         "pkg-13.0.0+forge-1.19" = _30Rf3OVG;
         "pkg-13.1.0+fabric-1.19" = _VFJwjAIW;
         "pkg-13.1.0+forge-1.19" = _8WX88qqx;
@@ -2131,7 +2197,18 @@ let
         "pkg-21.1.25+fabric-1.21.1" = _WtsiwTPT;
         "pkg-21.1.25+forge-1.21.1" = _156RMWIs;
         "pkg-21.1.25+neoforge-1.21.1" = _ZjiYlt4A;
-        "default" = _ZjiYlt4A;
+        "pkg-26.3.0.4+neoforge-26.3" = _eSmZcLWW;
+        "pkg-26.3.0.4+fabric-26.3" = _7yd3ioem;
+        "pkg-21.1.26+neoforge-1.21.1" = _kwme0Brg;
+        "pkg-21.1.26+fabric-1.21.1" = _XhMuHJNc;
+        "pkg-21.1.26+forge-1.21.1" = _yjGpYDKC;
+        "pkg-26.1.2.8+fabric-26.1.2" = _5Yk2KfIq;
+        "pkg-26.1.2.8+neoforge-26.1.2" = _RW5riyYJ;
+        "pkg-16.0.17+fabric-1.20.1" = _TYDAFm7r;
+        "pkg-16.0.17+forge-1.20.1" = _TnEc2M44;
+        "pkg-26.2.0.8+fabric-26.2" = _K5ilzY20;
+        "pkg-26.2.0.8+neoforge-26.2" = _Bf4mky5K;
+        "default" = _Bf4mky5K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cooking-for-blockheads";

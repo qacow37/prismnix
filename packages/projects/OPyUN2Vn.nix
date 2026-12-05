@@ -61,6 +61,11 @@ let
             "file" = "thinair-1.11.jar";
             "hash" = "sha512-RurcmJeEthnjbv6SuypWz683TsfMXn95cRaF9ldzjlz/vu6TKyoAehi5KBfPXG6WjMhaSVXLpY44DyxJCvseHg==";
         };
+        _rAAaHkOG = {
+            "id" = "rAAaHkOG";
+            "file" = "thinair-1.12.jar";
+            "hash" = "sha512-FZbTdXGzVG5jUaxBSfDub8NugVqmm75Aqq27yzNjtS2jUj2o6uoe+QhbAzXWOvXsXxLn01YrTZDfesm/PZVj8w==";
+        };
     in {
         "Y4PcH1YU" = _Y4PcH1YU;
         "ZkxJC5Gs" = _ZkxJC5Gs;
@@ -74,7 +79,8 @@ let
         "Y1B5dxfb" = _Y1B5dxfb;
         "H336szfE" = _H336szfE;
         "K55DOQMO" = _K55DOQMO;
-        "neoforge-1.21.1" = _K55DOQMO;
+        "rAAaHkOG" = _rAAaHkOG;
+        "neoforge-1.21.1" = _rAAaHkOG;
         "pkg-1.0.0" = _Y4PcH1YU;
         "pkg-1.0.1" = _ZkxJC5Gs;
         "pkg-1.0.2" = _XY0ZNAsI;
@@ -87,7 +93,8 @@ let
         "pkg-1.0.9" = _Y1B5dxfb;
         "pkg-1.10" = _H336szfE;
         "pkg-1.11" = _K55DOQMO;
-        "default" = _K55DOQMO;
+        "pkg-1.12" = _rAAaHkOG;
+        "default" = _rAAaHkOG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thinair-relived";

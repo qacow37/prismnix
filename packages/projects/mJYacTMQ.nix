@@ -61,6 +61,16 @@ let
             "file" = "cobblemon-pokesnacks-controls-neoforge-2.2.1.jar";
             "hash" = "sha512-1Soerr2x7Z0E1wQIczM24CwAju/MilgituPuev7ggqTEZ0HCGAm2Ps1ZuREX0FtE3gcaEoezdnOeyMa+xczXGQ==";
         };
+        _yO9QlU3j = {
+            "id" = "yO9QlU3j";
+            "file" = "cobblemon-pokesnacks-controls-fabric-2.3.jar";
+            "hash" = "sha512-aDa3ORvvLVxzyXVgVsYKamLuDBcGAXY0a1N9s0MLT30UZs9JZC3HuM5TGvp7k1y575fBFaQhMK0T69YAmyKGKw==";
+        };
+        _iO53AtcV = {
+            "id" = "iO53AtcV";
+            "file" = "cobblemon-pokesnacks-controls-neoforge-2.3.jar";
+            "hash" = "sha512-ntx22w/mIXv7fAriZ7blwuREbn5DMG+5KF2xMXL4hhx2tpVXzvmqVHAuaEEcpbbK6U+fRFl5p7hR1ptofuE99A==";
+        };
     in {
         "bzToIC4l" = _bzToIC4l;
         "Mv5RrMNu" = _Mv5RrMNu;
@@ -74,15 +84,18 @@ let
         "PDwfpIm5" = _PDwfpIm5;
         "Qy1oZKZL" = _Qy1oZKZL;
         "DxKREA3Q" = _DxKREA3Q;
-        "fabric-1.21.1" = _Qy1oZKZL;
-        "neoforge-1.21.1" = _DxKREA3Q;
+        "yO9QlU3j" = _yO9QlU3j;
+        "iO53AtcV" = _iO53AtcV;
+        "fabric-1.21.1" = _yO9QlU3j;
+        "neoforge-1.21.1" = _iO53AtcV;
         "pkg-1.1" = _Mv5RrMNu;
         "pkg-1.2" = _ex7ZZ6GQ;
         "pkg-1.2.1" = _qQJzbCjQ;
         "pkg-2.0" = _8boZaRee;
         "pkg-2.1" = _PDwfpIm5;
         "pkg-2.2.1" = _DxKREA3Q;
-        "default" = _DxKREA3Q;
+        "pkg-2.3" = _iO53AtcV;
+        "default" = _iO53AtcV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pokesnacks-controls";

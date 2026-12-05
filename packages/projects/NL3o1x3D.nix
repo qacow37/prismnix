@@ -81,6 +81,11 @@ let
             "file" = "ChangedSynergy-m1.20.1-v1.1.5-Beta.3-all.jar";
             "hash" = "sha512-hAj78tDaj7hZK04+ioQ8ZuFlqaoTE+UtU7jbVSm/NNDU5A3svOGpf/9fMAm1co5QgzZbTzmCisM/FbGC8xlnkw==";
         };
+        _nSVUOp8a = {
+            "id" = "nSVUOp8a";
+            "file" = "ChangedSynergy-m1.20.1-v1.1.5-Beta.3-hotfix.1-all.jar";
+            "hash" = "sha512-CdgOSfw+6S5Rou0BXIyCYOhz0FkOZgLMMzYftQk9veEMp/XirznJfmKdKloILvFnhzI4Y3qLM58TvY1Lzt1JIQ==";
+        };
     in {
         "HTAulTvh" = _HTAulTvh;
         "H7gbKAit" = _H7gbKAit;
@@ -98,7 +103,8 @@ let
         "Q6vsM47v" = _Q6vsM47v;
         "Zs3FHd32" = _Zs3FHd32;
         "e5TH6Ios" = _e5TH6Ios;
-        "forge-1.20.1" = _e5TH6Ios;
+        "nSVUOp8a" = _nSVUOp8a;
+        "forge-1.20.1" = _nSVUOp8a;
         "pkg-0.1.0-beta.1" = _HTAulTvh;
         "pkg-0.1.0-beta.2" = _H7gbKAit;
         "pkg-0.1.0-beta.3" = _Y3pE56LR;
@@ -115,7 +121,8 @@ let
         "pkg-1.1.5-Beta.2-hotfix.1" = _Q6vsM47v;
         "pkg-1.1.5-Beta.2-hotfix.2" = _Zs3FHd32;
         "pkg-1.1.5-Beta.3" = _e5TH6Ios;
-        "default" = _e5TH6Ios;
+        "pkg-1.1.5-Beta.3-hotfix.1" = _nSVUOp8a;
+        "default" = _nSVUOp8a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "changed-synergy";

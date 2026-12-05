@@ -1351,6 +1351,11 @@ let
             "file" = "trashcans-1.1.2a-neoforge-mc26.3.jar";
             "hash" = "sha512-DeA+LczCy+/U6teqmjl8fE/PNS+/Z+pvg+/nYiCBbBOJi49hMYdT3b1U/rq25w/Zpe815N150XQrVYLMxvegTg==";
         };
+        _N1NoQYzt = {
+            "id" = "N1NoQYzt";
+            "file" = "trashcans-1.1.2-forge-mc26.3.jar";
+            "hash" = "sha512-WWRsI2kVowipaNdMO51y8z6S0cVNZQjJCEZN6qp5GjxCGrxtpmzNrop+kSNFLApwUU85weINdAsFAYvcLYBpRg==";
+        };
     in {
         "PUD2DMNz" = _PUD2DMNz;
         "hcpzisaN" = _hcpzisaN;
@@ -1622,6 +1627,7 @@ let
         "4mlLvKIo" = _4mlLvKIo;
         "ZSccY4aS" = _ZSccY4aS;
         "yiqBCJrl" = _yiqBCJrl;
+        "N1NoQYzt" = _N1NoQYzt;
         "forge-1.12" = _2zoAbNrx;
         "forge-1.12.1" = _2zoAbNrx;
         "forge-1.12.2" = _2zoAbNrx;
@@ -1672,6 +1678,7 @@ let
         "forge-26.1.1" = _mcOPkFMf;
         "forge-26.1.2" = _mcOPkFMf;
         "forge-26.2" = _JjSOA8gC;
+        "forge-26.3" = _N1NoQYzt;
         "fabric-1.18" = _Awl4fByo;
         "fabric-1.18.1" = _Awl4fByo;
         "fabric-1.18.2" = _Awl4fByo;
@@ -2049,7 +2056,8 @@ let
         "pkg-1.1.2a-neoforge-mc26.1" = _4mlLvKIo;
         "pkg-1.1.2a-neoforge-mc26.2" = _ZSccY4aS;
         "pkg-1.1.2a-neoforge-mc26.3" = _yiqBCJrl;
-        "default" = _yiqBCJrl;
+        "pkg-1.1.2-forge-mc26.3" = _N1NoQYzt;
+        "default" = _N1NoQYzt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trash-cans";

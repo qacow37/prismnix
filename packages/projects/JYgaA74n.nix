@@ -981,6 +981,16 @@ let
             "file" = "Crystalcraft Unlimited Shinies 1.21.1 Neoforge.jar";
             "hash" = "sha512-rgVi6dqy3jkIGzTZsXOucYj1aG+PcxHdp43OQKD8JwsL7NB87J3za0hAVe2M4pT7fVeYCTguiqpVzwrV2rDqFw==";
         };
+        _5VbkYoUS = {
+            "id" = "5VbkYoUS";
+            "file" = "Crystalcraft Unlimited 1.20.1 Potassium and Lithium Update.jar";
+            "hash" = "sha512-+GjVVTS5gkhh+CwolVPx9HBnwz/sun0Ay0oRrNoQLvSyORX5Xiqb20uSTrDGX5LSAU4yUApLxrlYkcyxp9P9dw==";
+        };
+        _ltEckNLq = {
+            "id" = "ltEckNLq";
+            "file" = "Crystalcraft 1.21.1 Potassium and Lithium Update.jar";
+            "hash" = "sha512-Qp3aQ7rMp+s0BgrZLPM7Fh44tXMTgDdTqAR6yMuctaAJetH58to2i4Y33brys0pqZETu+VwvVFj+vruOHtohfQ==";
+        };
     in {
         "uN1umENg" = _uN1umENg;
         "1lvxw6uu" = _1lvxw6uu;
@@ -1178,24 +1188,26 @@ let
         "HXiw3Rkb" = _HXiw3Rkb;
         "cpM2PeDQ" = _cpM2PeDQ;
         "oOhdAxDe" = _oOhdAxDe;
-        "forge-1.20.1" = _cpM2PeDQ;
+        "5VbkYoUS" = _5VbkYoUS;
+        "ltEckNLq" = _ltEckNLq;
+        "forge-1.20.1" = _5VbkYoUS;
         "forge-1.19.2" = _KzJTAhYg;
         "forge-1.19.4" = _GHqac9X6;
         "forge-1.16.5" = _chOXbOPd;
         "forge-1.18.2" = _32duyigE;
         "neoforge-1.20.4" = _BmgRD6YF;
         "neoforge-1.20.6" = _G3d1B5h3;
-        "neoforge-1.21.1" = _oOhdAxDe;
+        "neoforge-1.21.1" = _ltEckNLq;
         "neoforge-1.21.4" = _v1oFoeis;
         "neoforge-1.21.5" = _HI1QuREa;
         "neoforge-1.21.8" = _YCxHtRtR;
         "neoforge-26.1.2" = _sA3OdQQr;
         "fabric-1.21.8" = _2aHPz8ze;
         "pkg-1.0.0" = _Pm6CjbxU;
-        "pkg-1.21.1" = _oOhdAxDe;
+        "pkg-1.21.1" = _ltEckNLq;
         "pkg-1.21.8" = _2aHPz8ze;
-        "pkg-1.20.1" = _cpM2PeDQ;
-        "default" = _oOhdAxDe;
+        "pkg-1.20.1" = _5VbkYoUS;
+        "default" = _ltEckNLq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crystalcraft-unlimited";

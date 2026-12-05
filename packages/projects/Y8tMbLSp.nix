@@ -41,6 +41,16 @@ let
             "file" = "cobblemon_xp_overhaul-fabric-2.0.jar";
             "hash" = "sha512-fNC6l9S9Pv5CuenUtIrOs55xAhD5ZRfQD2RrzcBpMF1Bk/Uj/6SLl7O7FYA87O5F2Y4dEfzQ3lon0SGD7bl6YA==";
         };
+        _LSWAGSxI = {
+            "id" = "LSWAGSxI";
+            "file" = "cobblemon_xp_overhaul-neoforge-2.3.jar";
+            "hash" = "sha512-uDM5JTNwkxgAZ0ls3wfksSetDdzM7XqdjXkl51C1zYkTEswQ8K9imq9DcTtrMekK0O0lo32YFnaokV0JuJ8uzg==";
+        };
+        _KYeucN5b = {
+            "id" = "KYeucN5b";
+            "file" = "cobblemon_xp_overhaul-fabric-2.3.jar";
+            "hash" = "sha512-vLUMuFxnYq5qXDgcpwTbOzhvHdz0clNpznEjOBCnmCeAln3C5F+KYEt/hduXSltd/wUlUzU6udRGIwAYM/hmWg==";
+        };
     in {
         "nlZZWJfI" = _nlZZWJfI;
         "uOqGM7JI" = _uOqGM7JI;
@@ -50,13 +60,16 @@ let
         "m0Jrz0jP" = _m0Jrz0jP;
         "wBz7bkcS" = _wBz7bkcS;
         "9lbjHTm1" = _9lbjHTm1;
-        "fabric-1.21.1" = _9lbjHTm1;
-        "neoforge-1.21.1" = _wBz7bkcS;
+        "LSWAGSxI" = _LSWAGSxI;
+        "KYeucN5b" = _KYeucN5b;
+        "fabric-1.21.1" = _KYeucN5b;
+        "neoforge-1.21.1" = _LSWAGSxI;
         "pkg-1.0.0" = _uOqGM7JI;
         "pkg-1.1" = _VAAXEDbs;
         "pkg-1.2" = _m0Jrz0jP;
         "pkg-2.0" = _9lbjHTm1;
-        "default" = _9lbjHTm1;
+        "pkg-2.3" = _KYeucN5b;
+        "default" = _KYeucN5b;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-xp-overhaul";

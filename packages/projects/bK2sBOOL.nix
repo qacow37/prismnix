@@ -341,6 +341,51 @@ let
             "file" = "beyond-and-more-4.1.0-mc26.3-fabric.jar";
             "hash" = "sha512-jFc8tr5A0PT05rNPfRfyiKAYOHwjfbvC0okMVhrRVa8QbTdQ59NyPdGqzRYJ/eVRy+GTMc9HgxXyymsX8Senkw==";
         };
+        _RkFPsoHc = {
+            "id" = "RkFPsoHc";
+            "file" = "beyond-and-more-4.2.0-mc26.3-neoforge.jar";
+            "hash" = "sha512-OEtJHMC1VS0wHg4tx1FRYDRnbe3+pjkW9H73E1U/NyzQKgcyIrbv3nq4ylJmYN/+N4eZlhfOd97qpHQg8y6j0w==";
+        };
+        _PJ2qcyHu = {
+            "id" = "PJ2qcyHu";
+            "file" = "beyond-and-more-4.2.0-mc26.3-forge.jar";
+            "hash" = "sha512-IYWaay29z5ljFN882qVUYskAmscYpONvodJaJgSSPqZDzeFlljkG+IXw9fnwozeWdaStbqtM10lDTVV8mfE0WA==";
+        };
+        _wmNpjxGH = {
+            "id" = "wmNpjxGH";
+            "file" = "beyond-and-more-4.2.0-mc26.3-fabric.jar";
+            "hash" = "sha512-zrg0LYSqeB//6hoZb8HFFB3jy71xXpnG7w/1j0xJ+mnsnzzcjaIRRXZK2qhIfBZCuo9ZhepuFo6W0an/GFMIVw==";
+        };
+        _T9kPX2Dr = {
+            "id" = "T9kPX2Dr";
+            "file" = "beyond-and-more-4.2.0-mc26.2-fabric.jar";
+            "hash" = "sha512-AFFs5uQOw09npR86ekKzGqFpUC2WflPhsVbAj92PyOS5GrvC7cB8HkDqKsPkX9h4aCVi5ct6oOynY1Zd2oRjBQ==";
+        };
+        _HH4EjOV7 = {
+            "id" = "HH4EjOV7";
+            "file" = "beyond-and-more-4.2.0-mc26.2-neoforge.jar";
+            "hash" = "sha512-N7TOVLwMjU2ca7eO4BktyM0csaOelIlGHrvV5heZ10z4LK7nxmka/CvP3R5ohrmH2VXPTNQRJA3Flq0SgmXpXA==";
+        };
+        _609A2WqS = {
+            "id" = "609A2WqS";
+            "file" = "beyond-and-more-4.2.0-mc26.2-forge.jar";
+            "hash" = "sha512-U6T4dwiwneiEojtgqtieBCzYRIvbQ6c0PIy1gmyAAcA5yenG/99GCUfHtNr90qK/J191LiHwfWKglUmwwiLRKQ==";
+        };
+        _oDnLbm17 = {
+            "id" = "oDnLbm17";
+            "file" = "beyond-and-more-4.2.0-mc26.1.2-fabric.jar";
+            "hash" = "sha512-q1iE/zKkOUfDEc3tbivowF/lCKwgJRwyX1ohsk9RWSCV8U9mkfELnzvK9EV6qjWMMVihgnL2ZOVG4kgG+L4OMw==";
+        };
+        _qT2b6gTV = {
+            "id" = "qT2b6gTV";
+            "file" = "beyond-and-more-4.2.0-mc26.1.2-neoforge.jar";
+            "hash" = "sha512-CJ2vGmoOA73623CWahBh1AeQfyi6KUYR6R8qS5JnjPb8+T6AxmQjB++J9MWINyC8FyalKsh7LU1ceFVLLnO5VQ==";
+        };
+        _RDFfhmto = {
+            "id" = "RDFfhmto";
+            "file" = "beyond-and-more-4.2.0-mc26.1.2-forge.jar";
+            "hash" = "sha512-0RDbxXb4xg3y2u1sSOAFk674PH26z3UPqUe5cvvm1G2ZtCDW4zqV3x0t/ZuzkXqDWCCt33Y2q4ONREtq3OarmQ==";
+        };
     in {
         "bXtg3WQd" = _bXtg3WQd;
         "BnkjfcZm" = _BnkjfcZm;
@@ -410,22 +455,31 @@ let
         "eJ6MmlHq" = _eJ6MmlHq;
         "ususCiG8" = _ususCiG8;
         "RxIPP3fB" = _RxIPP3fB;
+        "RkFPsoHc" = _RkFPsoHc;
+        "PJ2qcyHu" = _PJ2qcyHu;
+        "wmNpjxGH" = _wmNpjxGH;
+        "T9kPX2Dr" = _T9kPX2Dr;
+        "HH4EjOV7" = _HH4EjOV7;
+        "609A2WqS" = _609A2WqS;
+        "oDnLbm17" = _oDnLbm17;
+        "qT2b6gTV" = _qT2b6gTV;
+        "RDFfhmto" = _RDFfhmto;
         "forge-1.19.2" = _bXtg3WQd;
         "forge-1.19.4" = _Bv7KYHmJ;
         "forge-1.20.1" = _Ig2pWC0E;
-        "forge-26.1.2" = _aR4EYFUt;
+        "forge-26.1.2" = _RDFfhmto;
         "forge-1.21.1" = _7yF8xJYl;
-        "forge-26.2" = _L05Tm3tx;
-        "forge-26.3" = _ususCiG8;
+        "forge-26.2" = _609A2WqS;
+        "forge-26.3" = _PJ2qcyHu;
         "neoforge-1.21.1" = _3cbUr1c4;
         "neoforge-1.21.8" = _m8MY69vl;
-        "neoforge-26.1.2" = _qrqcvWwf;
-        "neoforge-26.2" = _zQ2TLfnE;
-        "neoforge-26.3" = _eJ6MmlHq;
-        "fabric-26.1.2" = _ahhxunQS;
+        "neoforge-26.1.2" = _qT2b6gTV;
+        "neoforge-26.2" = _HH4EjOV7;
+        "neoforge-26.3" = _RkFPsoHc;
+        "fabric-26.1.2" = _oDnLbm17;
         "fabric-1.21.1" = _pjrCtzwt;
-        "fabric-26.2" = _vTSoyhbY;
-        "fabric-26.3" = _RxIPP3fB;
+        "fabric-26.2" = _T9kPX2Dr;
+        "fabric-26.3" = _wmNpjxGH;
         "pkg-1.0.31.19.2" = _bXtg3WQd;
         "pkg-1.1.01.19.41" = _BnkjfcZm;
         "pkg-1.1.01.19.42" = _Bv7KYHmJ;
@@ -454,7 +508,8 @@ let
         "pkg-4.0.9" = _TLH6q6Z3;
         "pkg-4.0.10" = _jPSurUjO;
         "pkg-4.1.0" = _RxIPP3fB;
-        "default" = _RxIPP3fB;
+        "pkg-4.2.0" = _RDFfhmto;
+        "default" = _RDFfhmto;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "beyond-and-more";
