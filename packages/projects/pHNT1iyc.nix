@@ -631,6 +631,11 @@ let
             "file" = "tesseract-api-neoforge-1.13.7-26.1.2.jar";
             "hash" = "sha512-VwVzRXWi/HsjebN1f5WA2U9esXIcwqVLELgZ+iHMqA8Y6tysVsCyApbF5gt6QDkI1xXpFSQh7pmKLnWBWvvW6g==";
         };
+        _VFuVFQIE = {
+            "id" = "VFuVFQIE";
+            "file" = "tesseract-api-neoforge-1.12.24-1.21.1.jar";
+            "hash" = "sha512-NWgqUvlS3tcU2a5HKr5zXpC5A6niU4tHxNdlTvzBBhEX33Xd6y4uOLj1tgnQzzkVP2wNvw3TdNg2+2qyKgu9QA==";
+        };
     in {
         "xpdG2QyQ" = _xpdG2QyQ;
         "gYeIx7qd" = _gYeIx7qd;
@@ -758,9 +763,10 @@ let
         "NiDPBnaQ" = _NiDPBnaQ;
         "9C8kj9IH" = _9C8kj9IH;
         "aeFXpWO3" = _aeFXpWO3;
+        "VFuVFQIE" = _VFuVFQIE;
         "neoforge-1.20.4" = _EAkN36Zh;
         "neoforge-1.21" = _XrSPqBjK;
-        "neoforge-1.21.1" = _9C8kj9IH;
+        "neoforge-1.21.1" = _VFuVFQIE;
         "neoforge-26.1.2" = _aeFXpWO3;
         "pkg-1.0.0+1.20.4" = _xpdG2QyQ;
         "pkg-1.0.1+1.20.4" = _gYeIx7qd;
@@ -888,7 +894,8 @@ let
         "pkg-1.12.22-1.21.1" = _NiDPBnaQ;
         "pkg-1.12.23-1.21.1" = _9C8kj9IH;
         "pkg-1.13.7-26.1.2" = _aeFXpWO3;
-        "default" = _aeFXpWO3;
+        "pkg-1.12.24-1.21.1" = _VFuVFQIE;
+        "default" = _VFuVFQIE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tesseract-api";

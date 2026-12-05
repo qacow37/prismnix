@@ -56,6 +56,11 @@ let
             "file" = "powerborne-heroes-1.20.1-0.6.0.jar";
             "hash" = "sha512-LX0OgkN7GRGsdULebLrp6wQf+O4y6enuYqogRtzP/yrOuo/sg7pUzGMrNFEkCsBDdKsYc87Wa1mY8xlhH+xeAQ==";
         };
+        _bF8fJizM = {
+            "id" = "bF8fJizM";
+            "file" = "powerborne-heroes-1.20.1-0.6.1.jar";
+            "hash" = "sha512-SwuEv+3QatVlw0MjfEM2j3+sn6pbG6Lvm6Dv3gaP0fY51vE//a6376LocaEsHSpVjsld0qFvXypLdVFIibfdAA==";
+        };
     in {
         "ZWraLPJw" = _ZWraLPJw;
         "RlmaAOAI" = _RlmaAOAI;
@@ -68,8 +73,9 @@ let
         "EVnEYKwz" = _EVnEYKwz;
         "QkGoO0vJ" = _QkGoO0vJ;
         "w7ypa9fW" = _w7ypa9fW;
-        "fabric-1.20.1" = _w7ypa9fW;
-        "forge-1.20.1" = _w7ypa9fW;
+        "bF8fJizM" = _bF8fJizM;
+        "fabric-1.20.1" = _bF8fJizM;
+        "forge-1.20.1" = _bF8fJizM;
         "pkg-0.1.0" = _ZWraLPJw;
         "pkg-0.1.1" = _RlmaAOAI;
         "pkg-0.2.0" = _QVbvjt00;
@@ -81,7 +87,8 @@ let
         "pkg-0.5.0" = _EVnEYKwz;
         "pkg-0.5.1" = _QkGoO0vJ;
         "pkg-0.6.0" = _w7ypa9fW;
-        "default" = _w7ypa9fW;
+        "pkg-0.6.1" = _bF8fJizM;
+        "default" = _bF8fJizM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "powerborne-heroes";

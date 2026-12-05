@@ -736,6 +736,26 @@ let
             "file" = "dgh-1.3.4.1-NeoForge-1.21.1.jar";
             "hash" = "sha512-pb9WIRVfZM4qvZua+Y5rg9BiPYcioAlSRyF0FmNxemLrxAwGU7JPQMuR2nIBxkVxg1RpAFlg828nfaE6/OpA9g==";
         };
+        _6Qo1f9Vf = {
+            "id" = "6Qo1f9Vf";
+            "file" = "dgh-1.3.4.2-Forge-1.20.1.jar";
+            "hash" = "sha512-Cuq9d8/Kmd5nz8sctFOpSAp8BQbEGW9Z30BynHg+mys9lS5Xvq48sMrh5VIldKYu3oVL0PstMJuq8OwVMtZcCw==";
+        };
+        _JRek4Ptu = {
+            "id" = "JRek4Ptu";
+            "file" = "dgh-1.3.4.2-NeoForge-1.21.1.jar";
+            "hash" = "sha512-VifkyDtpipT5Dhxbmk9vvPF2P2m4WfIuqFJE5SHGt68IDTZvvEKwgjhJajzwtodawvEbDu8kYCEhjzi6nJLyGw==";
+        };
+        _MylU3tyh = {
+            "id" = "MylU3tyh";
+            "file" = "dgh-1.3.4.3-Forge-1.20.1.jar";
+            "hash" = "sha512-l/xOX82+l79PZ1DbsiElr4cGk3vS0mR3K85ULhbENHX+vTEZcYgDYDzejmgVv+jjsv7zw3MXXNz6/b7n1p3CFQ==";
+        };
+        _zrJFORlc = {
+            "id" = "zrJFORlc";
+            "file" = "dgh-1.3.4.3-NeoForge-1.21.1.jar";
+            "hash" = "sha512-sfM7isFoN1tZdKOv1aeX5wkcoDKJpnrKhi7c55D20azr1BSW5EhDqTT/wvBbmMJ35XEgi2Y3ec55Rw74I/xXKA==";
+        };
     in {
         "Hpw4y5MG" = _Hpw4y5MG;
         "lG219ypA" = _lG219ypA;
@@ -884,9 +904,13 @@ let
         "cTbqQf28" = _cTbqQf28;
         "zn48vFgC" = _zn48vFgC;
         "PHU4VmCN" = _PHU4VmCN;
-        "forge-1.20.1" = _zn48vFgC;
+        "6Qo1f9Vf" = _6Qo1f9Vf;
+        "JRek4Ptu" = _JRek4Ptu;
+        "MylU3tyh" = _MylU3tyh;
+        "zrJFORlc" = _zrJFORlc;
+        "forge-1.20.1" = _MylU3tyh;
         "neoforge-1.20.6" = _LAzqgoQp;
-        "neoforge-1.21.1" = _PHU4VmCN;
+        "neoforge-1.21.1" = _zrJFORlc;
         "neoforge-1.21.11" = _AUiHAhuh;
         "pkg-1.1.0-Forge-1.20.1" = _Hpw4y5MG;
         "pkg-1.1.0-NeoForge-1.20.6" = _lG219ypA;
@@ -1034,7 +1058,11 @@ let
         "pkg-1.3.3.19-NeoForge-1.21.1" = _cTbqQf28;
         "pkg-1.3.4.1-Forge-1.20.1" = _zn48vFgC;
         "pkg-1.3.4.1-NeoForge-1.21.1" = _PHU4VmCN;
-        "default" = _PHU4VmCN;
+        "pkg-1.3.4.2-Forge-1.20.1" = _6Qo1f9Vf;
+        "pkg-1.3.4.2-NeoForge-1.21.1" = _JRek4Ptu;
+        "pkg-1.3.4.3-Forge-1.20.1" = _MylU3tyh;
+        "pkg-1.3.4.3-NeoForge-1.21.1" = _zrJFORlc;
+        "default" = _zrJFORlc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dont-get-hurt";

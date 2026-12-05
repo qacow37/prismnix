@@ -241,6 +241,16 @@ let
             "file" = "Decorativeterracottalattices 26.2 - v1.0 - NeoForge.jar";
             "hash" = "sha512-AJ8Bn3Y0hjEHlSKF9ur/K+nJxmFunwgeBFbNUdvPTNzJ+3K8dldAPcDIIB6t5Cyr30gNSmKMpe8IeWuipPA+QQ==";
         };
+        _shc3WXxK = {
+            "id" = "shc3WXxK";
+            "file" = "Decorativeterracottalattices 26.3 - v1.0 - Forge.jar";
+            "hash" = "sha512-DwIzdQzswqbLb1uT34NkXKtHNudvhJ6Vf6Jj1P+lBiS/kcyBl/1wKEhmywDm0hW0YDCnvJk1n2/jQtZGb4a5Og==";
+        };
+        _SmoMRPrr = {
+            "id" = "SmoMRPrr";
+            "file" = "Decorativeterracottalattices 26.3 - v1.0 - NeoForge.jar";
+            "hash" = "sha512-MRZxTRcmivv1VriSHarL5EsTTzFT8FUkMuqeqRe4C4/OMSgAmrCcL6CJdS681XP9X1TF0pI6M75fn+eJAegrTw==";
+        };
     in {
         "TxobvoCs" = _TxobvoCs;
         "qpBW5Lck" = _qpBW5Lck;
@@ -290,6 +300,8 @@ let
         "7MvyolF4" = _7MvyolF4;
         "e2ULOxjd" = _e2ULOxjd;
         "3a2inqcE" = _3a2inqcE;
+        "shc3WXxK" = _shc3WXxK;
+        "SmoMRPrr" = _SmoMRPrr;
         "forge-1.18" = _pCXgl7Mp;
         "forge-1.18.2" = _xPULcgJw;
         "forge-1.19" = _XavxAMdM;
@@ -312,6 +324,7 @@ let
         "forge-1.21.10" = _VWlIC30N;
         "forge-26.1.2" = _aQBQLAdn;
         "forge-26.2" = _e2ULOxjd;
+        "forge-26.3" = _shc3WXxK;
         "neoforge-1.20.4" = _m3kkSbau;
         "neoforge-1.20.6" = _hNdTg11l;
         "neoforge-1.21" = _WsDkAnjh;
@@ -325,9 +338,10 @@ let
         "neoforge-1.21.10" = _j7S7xu94;
         "neoforge-26.1.2" = _7MvyolF4;
         "neoforge-26.2" = _3a2inqcE;
-        "pkg-1.0" = _3a2inqcE;
+        "neoforge-26.3" = _SmoMRPrr;
+        "pkg-1.0" = _SmoMRPrr;
         "pkg-1.2" = _Zwy1NTIc;
-        "default" = _3a2inqcE;
+        "default" = _SmoMRPrr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "decorative-terracotta-lattices";

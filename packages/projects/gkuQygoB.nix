@@ -126,6 +126,16 @@ let
             "file" = "call-your-parrot-v2.2.0.0-paper.jar";
             "hash" = "sha512-t4FGjfA+hti5rZtc0YHZ0qk/2a7lO2vuAraR3YT6M+TSR1WiO+c34ZfLt99OhfLxFgn7NcOn994IsVaANzQw3w==";
         };
+        _yjBQ0U1D = {
+            "id" = "yjBQ0U1D";
+            "file" = "call-your-parrot-v2.0.0+mc1.21.1.zip";
+            "hash" = "sha512-iWXkiSg5v/SRxs5PDzvMcrqSBF/unYhYzXvHjTwrCqEUnO14ShEOKbGld7x1CqwB2RVIwkRD3mq7EhgMkEDzpA==";
+        };
+        _niK82D50 = {
+            "id" = "niK82D50";
+            "file" = "call-your-parrot-v2.0.0+mc1.21.1.jar";
+            "hash" = "sha512-AcQZHkbC/4bI18Q7xcDLnAenFOI0+ob5bzb9NboxjuC5w7pB+7ZU5Rh3befE29sVzSom1aulqFNiaXIlGtYyZw==";
+        };
     in {
         "KCtMojdC" = _KCtMojdC;
         "UcQP5Ukj" = _UcQP5Ukj;
@@ -152,8 +162,10 @@ let
         "DwGafq3k" = _DwGafq3k;
         "rdFFEWka" = _rdFFEWka;
         "MRrTptd9" = _MRrTptd9;
+        "yjBQ0U1D" = _yjBQ0U1D;
+        "niK82D50" = _niK82D50;
         "datapack-1.21" = _sPtkdGfk;
-        "datapack-1.21.1" = _sPtkdGfk;
+        "datapack-1.21.1" = _yjBQ0U1D;
         "datapack-1.21.2" = _sPtkdGfk;
         "datapack-1.21.3" = _sPtkdGfk;
         "datapack-1.21.4" = _sPtkdGfk;
@@ -170,7 +182,7 @@ let
         "datapack-26.2" = _bF4FuiIb;
         "datapack-26.3" = _DwGafq3k;
         "fabric-1.21" = _cu4uWK8K;
-        "fabric-1.21.1" = _cu4uWK8K;
+        "fabric-1.21.1" = _niK82D50;
         "fabric-1.21.2" = _cu4uWK8K;
         "fabric-1.21.3" = _cu4uWK8K;
         "fabric-1.21.4" = _cu4uWK8K;
@@ -187,7 +199,7 @@ let
         "fabric-26.2" = _V7dR0psK;
         "fabric-26.3" = _rdFFEWka;
         "forge-1.21" = _cu4uWK8K;
-        "forge-1.21.1" = _cu4uWK8K;
+        "forge-1.21.1" = _niK82D50;
         "forge-1.21.2" = _cu4uWK8K;
         "forge-1.21.3" = _cu4uWK8K;
         "forge-1.21.4" = _cu4uWK8K;
@@ -204,7 +216,7 @@ let
         "forge-26.2" = _V7dR0psK;
         "forge-26.3" = _rdFFEWka;
         "neoforge-1.21" = _cu4uWK8K;
-        "neoforge-1.21.1" = _cu4uWK8K;
+        "neoforge-1.21.1" = _niK82D50;
         "neoforge-1.21.2" = _cu4uWK8K;
         "neoforge-1.21.3" = _cu4uWK8K;
         "neoforge-1.21.4" = _cu4uWK8K;
@@ -221,7 +233,7 @@ let
         "neoforge-26.2" = _V7dR0psK;
         "neoforge-26.3" = _rdFFEWka;
         "quilt-1.21" = _cu4uWK8K;
-        "quilt-1.21.1" = _cu4uWK8K;
+        "quilt-1.21.1" = _niK82D50;
         "quilt-1.21.2" = _cu4uWK8K;
         "quilt-1.21.3" = _cu4uWK8K;
         "quilt-1.21.4" = _cu4uWK8K;
@@ -262,7 +274,9 @@ let
         "pkg-v2.2.0.0" = _DwGafq3k;
         "pkg-v2.2.0.0+mod" = _rdFFEWka;
         "pkg-v2.2.0.0+plugin" = _MRrTptd9;
-        "default" = _MRrTptd9;
+        "pkg-v2.0.0+mc1.21.1" = _yjBQ0U1D;
+        "pkg-v2.0.0+mc1.21.1+mod" = _niK82D50;
+        "default" = _niK82D50;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "call-your-parrot";

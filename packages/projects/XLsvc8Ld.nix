@@ -56,6 +56,11 @@ let
             "file" = "irons_spells_js-1.20.1-6.5-3.16-r3-release.jar";
             "hash" = "sha512-JL2gbuyvrRUKgLhJKkmqRi/wb8xxf4Of/OcW4FS8G46UYet1ASEPmYRWpc45DDIDrNcQ9lZ3g/En8WMwlPxTbA==";
         };
+        _coQkTR2I = {
+            "id" = "coQkTR2I";
+            "file" = "irons_spells_js-7.2-3.16-r2.jar";
+            "hash" = "sha512-Hedh/WOGvF6tEnrR9T8GGtlDcGaD2bDU9muPfJpFGk83+mZ9KXicTBqXsFxq+KWrJV7lMhX3dPOOHh7wnB9qYw==";
+        };
     in {
         "35xeMiIJ" = _35xeMiIJ;
         "yvKJ5z0t" = _yvKJ5z0t;
@@ -68,11 +73,12 @@ let
         "U9BPd9EF" = _U9BPd9EF;
         "KOrCYjLn" = _KOrCYjLn;
         "tW0HiAWr" = _tW0HiAWr;
+        "coQkTR2I" = _coQkTR2I;
         "forge-1.19.2" = _35xeMiIJ;
         "forge-1.20.1" = _tW0HiAWr;
         "neoforge-1.19.2" = _35xeMiIJ;
         "neoforge-1.20.1" = _oHqJQOEa;
-        "neoforge-1.21.1" = _MwVqA1ov;
+        "neoforge-1.21.1" = _coQkTR2I;
         "pkg-3.0.0" = _35xeMiIJ;
         "pkg-3.1.0" = _yvKJ5z0t;
         "pkg-3.1.1" = _oHqJQOEa;
@@ -84,7 +90,8 @@ let
         "pkg-6.5-3.16-r1" = _U9BPd9EF;
         "pkg-6.5-3.16-r2" = _KOrCYjLn;
         "pkg-6.5-3.16-r3" = _tW0HiAWr;
-        "default" = _tW0HiAWr;
+        "pkg-7.2-3.16-r2" = _coQkTR2I;
+        "default" = _coQkTR2I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "isskjs";

@@ -896,6 +896,11 @@ let
             "file" = "scarecrowsterritory-1.1.12a-forge-mc1.12.jar";
             "hash" = "sha512-Lmrk21AlMC0nNNnOlzu9iTmYTORB5/het9awiC0Q0/qDiuRkUGABGNCCdz/fK7lRKCFqyNYhkuArDkBp92CANg==";
         };
+        _QIdizEba = {
+            "id" = "QIdizEba";
+            "file" = "scarecrowsterritory-1.1.12-forge-mc26.3.jar";
+            "hash" = "sha512-K4L9RV7+z4ujHitYZWUYLYxRaSTpvmDba9UquvrUJDzj7pBOtRzyS3FxIjL5TuA6FrUClY1OaycSouF8sPdDVQ==";
+        };
     in {
         "Z5DNRkzf" = _Z5DNRkzf;
         "IcYFC1FW" = _IcYFC1FW;
@@ -1076,6 +1081,7 @@ let
         "7EsRj4ot" = _7EsRj4ot;
         "JAzQ9516" = _JAzQ9516;
         "CzH8r8X8" = _CzH8r8X8;
+        "QIdizEba" = _QIdizEba;
         "forge-1.12" = _CzH8r8X8;
         "forge-1.12.1" = _CzH8r8X8;
         "forge-1.12.2" = _CzH8r8X8;
@@ -1126,6 +1132,7 @@ let
         "forge-26.1.1" = _crXU7dlO;
         "forge-26.1.2" = _crXU7dlO;
         "forge-26.2" = _mJIoSCxY;
+        "forge-26.3" = _QIdizEba;
         "fabric-1.18" = _Dw5LtgH1;
         "fabric-1.18.1" = _Dw5LtgH1;
         "fabric-1.18.2" = _Dw5LtgH1;
@@ -1413,7 +1420,8 @@ let
         "pkg-1.1.12-neoforge-mc26.2" = _7EsRj4ot;
         "pkg-1.1.12-neoforge-mc26.3" = _JAzQ9516;
         "pkg-1.1.12a-forge-mc1.12" = _CzH8r8X8;
-        "default" = _CzH8r8X8;
+        "pkg-1.1.12-forge-mc26.3" = _QIdizEba;
+        "default" = _QIdizEba;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scarecrows-territory";

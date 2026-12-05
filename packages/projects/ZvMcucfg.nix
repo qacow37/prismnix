@@ -46,6 +46,11 @@ let
             "file" = "Leah's Resource Library v1.4.1-hotfix1.zip";
             "hash" = "sha512-7QoT0sI6ljI82DC0DBb3TzPwhjQjTnFrOzw8xcZ4AtX6ap9yqtTQIZ05IdhUGgSmsJdjCV9hloFEM+WqnwsZLg==";
         };
+        _XAaji2p4 = {
+            "id" = "XAaji2p4";
+            "file" = "Leah's Resource Library v1.4.2.zip";
+            "hash" = "sha512-6VBPfbx9nqh6ol5dMb8wpqJXArgyszULd3LLKBd3XhNG2piZzrXuWYMRPIBpQJO3/98bSmSebc4lWXmyuj1nTQ==";
+        };
     in {
         "1vSh90QA" = _1vSh90QA;
         "VKoaMhVS" = _VKoaMhVS;
@@ -56,15 +61,16 @@ let
         "kHc2NDVo" = _kHc2NDVo;
         "euaSfTD1" = _euaSfTD1;
         "yoUKoUxN" = _yoUKoUxN;
-        "minecraft-1.16.5" = _yoUKoUxN;
-        "minecraft-1.17.1" = _yoUKoUxN;
-        "minecraft-1.18.2" = _yoUKoUxN;
-        "minecraft-1.19.2" = _yoUKoUxN;
-        "minecraft-1.19.4" = _yoUKoUxN;
-        "minecraft-1.20.1" = _yoUKoUxN;
-        "minecraft-1.20.4" = _yoUKoUxN;
-        "minecraft-1.21.1" = _yoUKoUxN;
-        "minecraft-1.21.4" = _yoUKoUxN;
+        "XAaji2p4" = _XAaji2p4;
+        "minecraft-1.16.5" = _XAaji2p4;
+        "minecraft-1.17.1" = _XAaji2p4;
+        "minecraft-1.18.2" = _XAaji2p4;
+        "minecraft-1.19.2" = _XAaji2p4;
+        "minecraft-1.19.4" = _XAaji2p4;
+        "minecraft-1.20.1" = _XAaji2p4;
+        "minecraft-1.20.4" = _XAaji2p4;
+        "minecraft-1.21.1" = _XAaji2p4;
+        "minecraft-1.21.4" = _XAaji2p4;
         "pkg-v1.0.0" = _1vSh90QA;
         "pkg-v1.1.0" = _VKoaMhVS;
         "pkg-v1.2.0" = _sn7qfvax;
@@ -74,7 +80,8 @@ let
         "pkg-v1.4.0" = _kHc2NDVo;
         "pkg-v1.4.1" = _euaSfTD1;
         "pkg-v1.4.1-hotfix1" = _yoUKoUxN;
-        "default" = _yoUKoUxN;
+        "pkg-v1.4.2" = _XAaji2p4;
+        "default" = _XAaji2p4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "leahs-resource-library";

@@ -476,6 +476,11 @@ let
             "file" = "silent-gear-26.3-neoforge-4.4.0.jar";
             "hash" = "sha512-OvE3RIKrCh9fAGJ3kAJMg+3SR79O9idrqM1lAkhNrMOONbVz6VZQLBePdHyDUlvOi2t7pDIl6LwqZRRzHOqOhg==";
         };
+        _Q604ANWy = {
+            "id" = "Q604ANWy";
+            "file" = "silent-gear-1.21.1-neoforge-4.2.2.jar";
+            "hash" = "sha512-MUYT8zejCfP678SHck04t+EH8B4AtLim6A30Cxw/Lrz9W8lh0P4SphsZHZH6AY0yRFBNizbtZGMMhJSb1RUC4Q==";
+        };
     in {
         "I444dSdt" = _I444dSdt;
         "FKArUzOk" = _FKArUzOk;
@@ -572,6 +577,7 @@ let
         "l3gGqewB" = _l3gGqewB;
         "qipOxnsB" = _qipOxnsB;
         "ewXi7Ejf" = _ewXi7Ejf;
+        "Q604ANWy" = _Q604ANWy;
         "forge-1.19.4" = _FKArUzOk;
         "forge-1.20.1" = _2Chvw4VA;
         "forge-1.20" = _MacSMl0V;
@@ -587,8 +593,8 @@ let
         "forge-1.19.2" = _4T9KJGkB;
         "forge-1.19.3" = _ezjY1zWy;
         "neoforge-1.20.4" = _VLh0vht2;
-        "neoforge-1.21" = _VRVOMdub;
-        "neoforge-1.21.1" = _VRVOMdub;
+        "neoforge-1.21" = _Q604ANWy;
+        "neoforge-1.21.1" = _Q604ANWy;
         "neoforge-1.21.11" = _z1vNLzsJ;
         "neoforge-26.1" = _pfdWqD3i;
         "neoforge-26.1.1" = _pfdWqD3i;
@@ -674,12 +680,12 @@ let
         "pkg-4.2.0" = _EQUMeyyF;
         "pkg-4.2.1" = _oxncNKk9;
         "pkg-4.2.1.1" = _VRVOMdub;
-        "pkg-4.2.2" = _VicSdfKy;
+        "pkg-4.2.2" = _Q604ANWy;
         "pkg-4.2.3" = _eG4f2c3T;
         "pkg-4.3.0" = _l3gGqewB;
         "pkg-4.3.1" = _qipOxnsB;
         "pkg-4.4.0" = _ewXi7Ejf;
-        "default" = _ewXi7Ejf;
+        "default" = _Q604ANWy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silent-gear";

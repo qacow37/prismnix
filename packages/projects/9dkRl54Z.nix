@@ -66,6 +66,36 @@ let
             "file" = "URLCustomDiscs-3.0.2.jar";
             "hash" = "sha512-H61oboAB189gHTYHkgwaLlUS1Ifm1LgFBDZzzZ7ZCrk8+FxLennUXXqqDCuxH/nYv3bu9w5a1/RMEHmibSPh6Q==";
         };
+        _G5E6iBb4 = {
+            "id" = "G5E6iBb4";
+            "file" = "URLCustomDiscs-fabric-1.0.0+26.1.2.jar";
+            "hash" = "sha512-YnY8q5K4mmVeAFowqOLPhHPtL0DJvtuNeSpwLbT4rkNRQCxVuN3xhgtx789bYFq23BtfTJSpxJEJQc9ZUF0ANg==";
+        };
+        _GSdtoQto = {
+            "id" = "GSdtoQto";
+            "file" = "URLCustomDiscs-fabric-1.0.0+26.2.jar";
+            "hash" = "sha512-EA5gr1gGEXhT92v/uqRIcz1RBlrxRSw35YXqsn2sGerDD843PEK9dHdYQ39p729m59e0iYG3Qcza0bqH6xmnQA==";
+        };
+        _HAOkolMt = {
+            "id" = "HAOkolMt";
+            "file" = "URLCustomDiscs-fabric-1.0.0+26.3.jar";
+            "hash" = "sha512-K3HzlpGc2S8YcpM373EPl+78zI5v3XE0slO6obMx92L0YQX9njGLWWHSmk5v4GZaJ5wNhJ8SN6DfltF7I4BjFQ==";
+        };
+        _Sfejw2Mr = {
+            "id" = "Sfejw2Mr";
+            "file" = "URLCustomDiscs-neoforge-1.0.0+26.1.2.jar";
+            "hash" = "sha512-b2CsbKQ+Ggi7vV9xsJ31OhrbffgaONJazf9w0v0Tbk6mALiTGcyLnSt3Xn+XHd5m0+jBoI+L18DAhy9VrNwdSg==";
+        };
+        _KCCs4DQj = {
+            "id" = "KCCs4DQj";
+            "file" = "URLCustomDiscs-neoforge-1.0.0+26.2.jar";
+            "hash" = "sha512-wt+9ctdzJkTPaw7Qj1Dg8FlzQwy9lTmVUh7man069L+lwwpdTeNAYTfe7t+KHEBvQ55loQhS7r92yI/1jgLSsA==";
+        };
+        _EDZEnJ9t = {
+            "id" = "EDZEnJ9t";
+            "file" = "URLCustomDiscs-neoforge-1.0.0+26.3.jar";
+            "hash" = "sha512-op6JmYGdPAgTWHmh9I8QoD6wbunX2CLt8TonRPYmX6HEj5Yrsz/jOo98gJQkR68lg8yTDRNaxUF9Jtvek+FjIA==";
+        };
     in {
         "zpGZ4NPB" = _zpGZ4NPB;
         "3iGnhaOe" = _3iGnhaOe;
@@ -80,6 +110,12 @@ let
         "rc2oybk8" = _rc2oybk8;
         "It1c7eIi" = _It1c7eIi;
         "ASn1n2QE" = _ASn1n2QE;
+        "G5E6iBb4" = _G5E6iBb4;
+        "GSdtoQto" = _GSdtoQto;
+        "HAOkolMt" = _HAOkolMt;
+        "Sfejw2Mr" = _Sfejw2Mr;
+        "KCCs4DQj" = _KCCs4DQj;
+        "EDZEnJ9t" = _EDZEnJ9t;
         "spigot-1.21" = _OOVxcdpM;
         "spigot-1.21.1" = _OOVxcdpM;
         "spigot-1.21.2" = _OOVxcdpM;
@@ -146,6 +182,12 @@ let
         "purpur-26.1.2" = _ASn1n2QE;
         "purpur-26.2" = _ASn1n2QE;
         "purpur-26.3" = _ASn1n2QE;
+        "fabric-26.1.2" = _G5E6iBb4;
+        "fabric-26.2" = _GSdtoQto;
+        "fabric-26.3" = _HAOkolMt;
+        "neoforge-26.1.2" = _Sfejw2Mr;
+        "neoforge-26.2" = _KCCs4DQj;
+        "neoforge-26.3" = _EDZEnJ9t;
         "pkg-1.0.0" = _zpGZ4NPB;
         "pkg-1.0.1" = _3iGnhaOe;
         "pkg-1.0.2" = _1eDhXSiE;
@@ -159,7 +201,13 @@ let
         "pkg-3.0.0" = _rc2oybk8;
         "pkg-3.0.1" = _It1c7eIi;
         "pkg-3.0.2" = _ASn1n2QE;
-        "default" = _ASn1n2QE;
+        "pkg-mod-1.0.0+26.1.2-fabric" = _G5E6iBb4;
+        "pkg-mod-1.0.0+26.2-fabric" = _GSdtoQto;
+        "pkg-mod-1.0.0+26.3-fabric" = _HAOkolMt;
+        "pkg-mod-1.0.0+26.1.2-neoforge" = _Sfejw2Mr;
+        "pkg-mod-1.0.0+26.2-neoforge" = _KCCs4DQj;
+        "pkg-mod-1.0.0+26.3-neoforge" = _EDZEnJ9t;
+        "default" = _EDZEnJ9t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "url-custom-discs";

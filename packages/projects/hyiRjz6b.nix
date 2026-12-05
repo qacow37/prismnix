@@ -26,19 +26,48 @@ let
             "file" = "draggletailutils-2.3.1.jar";
             "hash" = "sha512-50ZFYuxyQud4TwGTywL/XI/aIjB+Bo8S3HTD4DFlpGIengiUc9FRJcreKjV99bHHWyTdrwtlMjCJsfZdEzcGBw==";
         };
+        _krgXZoyv = {
+            "id" = "krgXZoyv";
+            "file" = "draggletailutils-2.4-1.20.1.jar";
+            "hash" = "sha512-FIOWq5epqIpVhvj8zYYz7zLFBN9EpLSmAcILfE3ifEfcPqCa49cJ8krjfiPZXzz6ew+M/losr5dZhisXM5MTAA==";
+        };
+        _GZhjO4Id = {
+            "id" = "GZhjO4Id";
+            "file" = "draggletailutils-2.4-1.21.1.jar";
+            "hash" = "sha512-MrIAxYmgzUV8yRrTef//zbuLRDFRJPxTu9MFkJ7QXYlbKjUJKOL2oYkT27slCWlSy4H89tiVqzBbA2HP/nlUig==";
+        };
+        _ZVBHs0Jv = {
+            "id" = "ZVBHs0Jv";
+            "file" = "draggletailutils-2.4.1-1.21.1.jar";
+            "hash" = "sha512-kAahCxkL1WGn8iuJqWWo3KIGb4P2yWZGgY9VpIyUEaoR5s0CcmL+3pX1ZDipN0KnXJyKjZSyCweP8SqL15NAQw==";
+        };
+        _RRdSypz4 = {
+            "id" = "RRdSypz4";
+            "file" = "draggletailutils-2.4.1-1.20.1.jar";
+            "hash" = "sha512-QawP6OrmPU46/cyWqweFGxg65kaSaqWceq/AOIubZViiVo3oYqoqDXC3ubXd1EOjsrjgbwIJ6HkQRYfRBPInrA==";
+        };
     in {
         "11K1cxN3" = _11K1cxN3;
         "hrx5lbQA" = _hrx5lbQA;
         "5jMr84uP" = _5jMr84uP;
         "GqgRWEWB" = _GqgRWEWB;
         "LyUM95sp" = _LyUM95sp;
-        "forge-1.20.1" = _LyUM95sp;
+        "krgXZoyv" = _krgXZoyv;
+        "GZhjO4Id" = _GZhjO4Id;
+        "ZVBHs0Jv" = _ZVBHs0Jv;
+        "RRdSypz4" = _RRdSypz4;
+        "forge-1.20.1" = _RRdSypz4;
+        "neoforge-1.21.1" = _ZVBHs0Jv;
         "pkg-1.4.1" = _11K1cxN3;
         "pkg-1.5" = _hrx5lbQA;
         "pkg-2.2.1" = _5jMr84uP;
         "pkg-2.3" = _GqgRWEWB;
         "pkg-2.3.1" = _LyUM95sp;
-        "default" = _LyUM95sp;
+        "pkg-2.4-1.20.1" = _krgXZoyv;
+        "pkg-2.4-1.21.1" = _GZhjO4Id;
+        "pkg-2.4.1" = _ZVBHs0Jv;
+        "pkg-2.4.1-1.20.1" = _RRdSypz4;
+        "default" = _RRdSypz4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "draggle-tail-utils";

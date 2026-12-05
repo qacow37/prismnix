@@ -171,6 +171,51 @@ let
             "file" = "bettercaravans-neoforge-26.3-1.3.0.jar";
             "hash" = "sha512-VpcjI6OJ2SFkeWUWG629N59nt8eJfbDoWpEKHdSzfrhtVTSCr+bO61vXEoB6MlBIlvh2XeUh+ii6ivZyNq5elA==";
         };
+        _LrONUWmy = {
+            "id" = "LrONUWmy";
+            "file" = "bettercaravans-forge-1.19.2-1.3.1.jar";
+            "hash" = "sha512-KAPexpy3mBWxa3ZT6VWtG+GegRKwoj4B+X8o4ghFqGKZYRphXvi6lqRFT8XoynSI5PTn7EYpvrzEvObV5ATyjw==";
+        };
+        _INojEeoz = {
+            "id" = "INojEeoz";
+            "file" = "bettercaravans-forge-1.20.1-1.3.1.jar";
+            "hash" = "sha512-WgWDsM+2JKF7sQnwrlZxEU3gPiW1QLhiofo3cM23NUaWIK91isVPH0BdK50AnAAyevrrJVsVE3TbY6HxgKZu6A==";
+        };
+        _L8g4vypA = {
+            "id" = "L8g4vypA";
+            "file" = "bettercaravans-forge-1.21.1-1.3.1.jar";
+            "hash" = "sha512-9BAnsxQ4Y7hMuArrF6UI2mTLdoT+zpFVez+6Hyl83VVCKhamZuZwBV3H7T3aQlh7kwZI9egminnGJlfGwDDSBQ==";
+        };
+        _XpgCjF51 = {
+            "id" = "XpgCjF51";
+            "file" = "bettercaravans-forge-1.21.11-1.3.1.jar";
+            "hash" = "sha512-scOLUXBGLntbupJVAWHXMk85YmPUwFVv8QlqZ84sFV+jLZ8TDEwg49SW2qEVtcBVtHuVSYrjvSTsfhXZoC3vyA==";
+        };
+        _lpCnacHh = {
+            "id" = "lpCnacHh";
+            "file" = "bettercaravans-neoforge-1.21.1-1.3.1.jar";
+            "hash" = "sha512-jD9UjTMSoVTNc8BOMUzBUf4BSY4OV9rG8Khy/PXcVJ1LBal7EZVmCS5qnYwqhh2MLu/2d33RaOjqUHRJiVW6SA==";
+        };
+        _btlqTnE6 = {
+            "id" = "btlqTnE6";
+            "file" = "bettercaravans-neoforge-1.21.11-1.3.1.jar";
+            "hash" = "sha512-njIhl/Aqcgq+fYgA6VsFwdmwKE9+buCyij+Kfolq2+wA6XtZOcBN6/FBFkoeVZBuy426eo2s0UaTOVUpiFCA5A==";
+        };
+        _WWEUTcX6 = {
+            "id" = "WWEUTcX6";
+            "file" = "bettercaravans-neoforge-26.1.2-1.3.1.jar";
+            "hash" = "sha512-5w6m07CJX1sRFEneoi1/VSuptGam2YVfNB5d6U4jbwCeV5v08FgKIyD1HN9hkQxsUJ620z/QqyL9XRhx5dQDhw==";
+        };
+        _CSMMX3Pw = {
+            "id" = "CSMMX3Pw";
+            "file" = "bettercaravans-neoforge-26.2-1.3.1.jar";
+            "hash" = "sha512-ijO7mOGwVgp3v1cy5CY/h2Wgz7272akQT7topZMMIx2zrHODa7qkubzIg/pUk2yrAx3UfDIDFpPCjCRkXD3mPA==";
+        };
+        _5lQxxPii = {
+            "id" = "5lQxxPii";
+            "file" = "bettercaravans-neoforge-26.3-1.3.1.jar";
+            "hash" = "sha512-cl3OyNxz7ZnBcZS+urmfgzp50XsRr7Ecc59MmWyXYqPD16hIBGcfndba895cQM4s2l5dWbZVzyRVZ2387sWfvQ==";
+        };
     in {
         "SplWoTSG" = _SplWoTSG;
         "EUMATzRv" = _EUMATzRv;
@@ -206,16 +251,25 @@ let
         "cLITX2Qr" = _cLITX2Qr;
         "lwrsphHk" = _lwrsphHk;
         "qpkcykwY" = _qpkcykwY;
-        "forge-1.20.1" = _ZDZ77uhm;
-        "forge-1.19.2" = _Qj3kL6uQ;
-        "forge-1.21.1" = _hESoQXHn;
-        "forge-1.21.11" = _3t0UAQc1;
-        "neoforge-1.21.1" = _3ejsvb4j;
+        "LrONUWmy" = _LrONUWmy;
+        "INojEeoz" = _INojEeoz;
+        "L8g4vypA" = _L8g4vypA;
+        "XpgCjF51" = _XpgCjF51;
+        "lpCnacHh" = _lpCnacHh;
+        "btlqTnE6" = _btlqTnE6;
+        "WWEUTcX6" = _WWEUTcX6;
+        "CSMMX3Pw" = _CSMMX3Pw;
+        "5lQxxPii" = _5lQxxPii;
+        "forge-1.20.1" = _INojEeoz;
+        "forge-1.19.2" = _LrONUWmy;
+        "forge-1.21.1" = _L8g4vypA;
+        "forge-1.21.11" = _XpgCjF51;
+        "neoforge-1.21.1" = _lpCnacHh;
         "neoforge-26.1" = _FkoWtj2Z;
-        "neoforge-26.1.2" = _cLITX2Qr;
-        "neoforge-26.2" = _lwrsphHk;
-        "neoforge-26.3" = _qpkcykwY;
-        "neoforge-1.21.11" = _5NDoSz8L;
+        "neoforge-26.1.2" = _WWEUTcX6;
+        "neoforge-26.2" = _CSMMX3Pw;
+        "neoforge-26.3" = _5lQxxPii;
+        "neoforge-1.21.11" = _btlqTnE6;
         "pkg-1.0.0" = _EUMATzRv;
         "pkg-1.0.1" = _aFWH0jlH;
         "pkg-1.0.2" = _g6jpqqMM;
@@ -223,7 +277,8 @@ let
         "pkg-1.1.0" = _WSjkjsk6;
         "pkg-1.1.2" = _O48pKUQB;
         "pkg-1.3.0" = _qpkcykwY;
-        "default" = _qpkcykwY;
+        "pkg-1.3.1" = _5lQxxPii;
+        "default" = _5lQxxPii;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-caravans";

@@ -81,6 +81,11 @@ let
             "file" = "Pastoral Beta 1.6.3.zip";
             "hash" = "sha512-gld5UcxXRAJ3/3HjmaWY4xLjTClM+ZHO4270pnLRC4+B4fPtIw5Eqprn3YRj4MqJqiAFbXz/drz8xls5Kjpa9A==";
         };
+        _6W31UG4I = {
+            "id" = "6W31UG4I";
+            "file" = "Pastoral Beta 1.6.4.zip";
+            "hash" = "sha512-h8HP+YG81OoX1zMcmP2e7L3+BpulxSddMtIqCWgVMAzYk94dtdjZiUaDLekyyIgyln/rvAwuhJq9mZAzuBAsAg==";
+        };
     in {
         "ZYvX4mS8" = _ZYvX4mS8;
         "GDubzRPj" = _GDubzRPj;
@@ -98,16 +103,17 @@ let
         "1augT9Md" = _1augT9Md;
         "m8wyJb2S" = _m8wyJb2S;
         "w8PQ1AoQ" = _w8PQ1AoQ;
-        "minecraft-26.1.2" = _w8PQ1AoQ;
+        "6W31UG4I" = _6W31UG4I;
+        "minecraft-26.1.2" = _6W31UG4I;
         "minecraft-1.21.9" = _fAD4007N;
         "minecraft-1.21.10" = _fAD4007N;
-        "minecraft-1.21.11" = _w8PQ1AoQ;
-        "minecraft-26.1" = _w8PQ1AoQ;
-        "minecraft-26.1.1" = _w8PQ1AoQ;
-        "minecraft-26.2" = _w8PQ1AoQ;
-        "minecraft-1.20.1" = _w8PQ1AoQ;
-        "minecraft-1.21.1" = _w8PQ1AoQ;
-        "minecraft-26.3" = _w8PQ1AoQ;
+        "minecraft-1.21.11" = _6W31UG4I;
+        "minecraft-26.1" = _6W31UG4I;
+        "minecraft-26.1.1" = _6W31UG4I;
+        "minecraft-26.2" = _6W31UG4I;
+        "minecraft-1.20.1" = _6W31UG4I;
+        "minecraft-1.21.1" = _6W31UG4I;
+        "minecraft-26.3" = _6W31UG4I;
         "pkg-Beta1.0" = _ZYvX4mS8;
         "pkg-Beta1.1" = _GDubzRPj;
         "pkg-Beta1.2" = _VlcoOFWK;
@@ -123,7 +129,8 @@ let
         "pkg-Beta1.5.8" = _1augT9Md;
         "pkg-Beta1.6.0" = _m8wyJb2S;
         "pkg-Beta1.6.3" = _w8PQ1AoQ;
-        "default" = _w8PQ1AoQ;
+        "pkg-Beta1.6.4" = _6W31UG4I;
+        "default" = _6W31UG4I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pastoral";

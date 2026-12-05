@@ -61,6 +61,26 @@ let
             "file" = "enchant_enhancement-1.1.0.jar";
             "hash" = "sha512-QjeQiMAz9Y0g9/dfH+RSXTvcLNa4YZnXEfsy+DYKj/sBTBoiBB+yLFU9VMYaSjB7FMO25BjvZxEnhxBXWYDrkA==";
         };
+        _oqQDnjrf = {
+            "id" = "oqQDnjrf";
+            "file" = "enchant-enhancement-1.2.0-forge-1.20.1.jar";
+            "hash" = "sha512-Mx4IK3yXIM0FdzVNv8vDGigpirpoett+NVzBdTknUzznl11kD+30F/Qq2pFWWBbijxdglnwV2u7wL7gTGZ8T3A==";
+        };
+        _3FUmU0p7 = {
+            "id" = "3FUmU0p7";
+            "file" = "enchant-enhancement-1.2.0-fabric-1.20.1.jar";
+            "hash" = "sha512-PIyOeQWsPdwPfi3Q1LBcNq1X1Y8OSRMauJhvUh4VkZul79naxamcPjqJMFFtBMZNRVNdxudijQaapnXX3wfMNQ==";
+        };
+        _GsH5ruoz = {
+            "id" = "GsH5ruoz";
+            "file" = "enchant-enhancement-1.2.0-fabric-1.21.1.jar";
+            "hash" = "sha512-WCdgUt0fjrwXtxyCqPmAUJwfAuuVqzlyAGJ7+kDRai+vDaJJI0WJvYN3+etyiqX2JZvFjA+kBwW5SgsZWfcXFQ==";
+        };
+        _NCGQjHA5 = {
+            "id" = "NCGQjHA5";
+            "file" = "enchant-enhancement-1.2.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-lj6SwSrNxL/Kn7glPnSoFMEjSBOO+zmisgPSNYqmEGwAvt3qamCvA6lC0042zwLHlh/tbXxzGIytaFVg/ecP5Q==";
+        };
     in {
         "xSPsd5ia" = _xSPsd5ia;
         "SbREAaJv" = _SbREAaJv;
@@ -74,15 +94,20 @@ let
         "g7iWouIl" = _g7iWouIl;
         "v4oswp8G" = _v4oswp8G;
         "vZb9Ooq4" = _vZb9Ooq4;
-        "fabric-1.21" = _v4oswp8G;
-        "fabric-1.21.1" = _v4oswp8G;
-        "fabric-1.21.2" = _v4oswp8G;
-        "fabric-1.21.3" = _v4oswp8G;
-        "fabric-1.20.1" = _lurhWpmO;
-        "fabric-1.20.2" = _lurhWpmO;
-        "fabric-1.20.3" = _lurhWpmO;
-        "fabric-1.20.4" = _lurhWpmO;
-        "neoforge-1.21.1" = _vZb9Ooq4;
+        "oqQDnjrf" = _oqQDnjrf;
+        "3FUmU0p7" = _3FUmU0p7;
+        "GsH5ruoz" = _GsH5ruoz;
+        "NCGQjHA5" = _NCGQjHA5;
+        "fabric-1.21" = _GsH5ruoz;
+        "fabric-1.21.1" = _GsH5ruoz;
+        "fabric-1.21.2" = _GsH5ruoz;
+        "fabric-1.21.3" = _GsH5ruoz;
+        "fabric-1.20.1" = _3FUmU0p7;
+        "fabric-1.20.2" = _3FUmU0p7;
+        "fabric-1.20.3" = _3FUmU0p7;
+        "fabric-1.20.4" = _3FUmU0p7;
+        "neoforge-1.21.1" = _NCGQjHA5;
+        "forge-1.20.1" = _oqQDnjrf;
         "pkg-1.0.0" = _xSPsd5ia;
         "pkg-1.0.1" = _SbREAaJv;
         "pkg-1.0.2" = _an61A6ba;
@@ -91,7 +116,8 @@ let
         "pkg-1.0.5" = _lurhWpmO;
         "pkg-1.0.6" = _g7iWouIl;
         "pkg-1.1.0" = _vZb9Ooq4;
-        "default" = _vZb9Ooq4;
+        "pkg-1.2.0" = _NCGQjHA5;
+        "default" = _NCGQjHA5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchant-enhancemen";

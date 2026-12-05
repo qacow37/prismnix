@@ -2721,6 +2721,11 @@ let
             "file" = "rechiseled-1.2.6b-forge-mc1.12.jar";
             "hash" = "sha512-B7YtlMasgLf0Zy81xUeuIuPSTQU3ur0Oq5RfhzhR+iMKdOnftAv7fPwBwJtGloPKaf3SQbRr49ztrmjkwr221g==";
         };
+        _SmadenpB = {
+            "id" = "SmadenpB";
+            "file" = "rechiseled-1.2.6-forge-mc26.3.jar";
+            "hash" = "sha512-jGcCDj8m5cI7mQG12PdkW+yqU1jyE/qdCHejy4rc/SeQdFCKsDWzwuQiNs5IJCyesJV4bkueLBkIKfFEEsbVXw==";
+        };
     in {
         "NvotoSeA" = _NvotoSeA;
         "fSsZbkCM" = _fSsZbkCM;
@@ -3266,6 +3271,7 @@ let
         "63RbtVZs" = _63RbtVZs;
         "cCU7v3Cm" = _cCU7v3Cm;
         "N1sa6jMo" = _N1sa6jMo;
+        "SmadenpB" = _SmadenpB;
         "forge-1.12" = _N1sa6jMo;
         "forge-1.12.1" = _N1sa6jMo;
         "forge-1.12.2" = _N1sa6jMo;
@@ -3316,6 +3322,7 @@ let
         "forge-26.1.1" = _A5oBpT0L;
         "forge-26.1.2" = _A5oBpT0L;
         "forge-26.2" = _tKxSA6zX;
+        "forge-26.3" = _SmadenpB;
         "fabric-1.19.4" = _PuK9OAyQ;
         "fabric-1.18" = _OEAXYdep;
         "fabric-1.18.1" = _OEAXYdep;
@@ -3966,7 +3973,8 @@ let
         "pkg-1.2.6a-neoforge-mc26.3" = _63RbtVZs;
         "pkg-1.2.6a-forge-mc1.12" = _cCU7v3Cm;
         "pkg-1.2.6b-forge-mc1.12" = _N1sa6jMo;
-        "default" = _N1sa6jMo;
+        "pkg-1.2.6-forge-mc26.3" = _SmadenpB;
+        "default" = _SmadenpB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rechiseled";

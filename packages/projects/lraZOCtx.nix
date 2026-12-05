@@ -246,6 +246,11 @@ let
             "file" = "plantsvszombies-1.10.6-neoforge-1.21.1.jar";
             "hash" = "sha512-TzMGPDYxB0+y3QrdZBNFk7UVFMhKbPvwv/Ztjew6ekglvwD3uY2U6PMyGpLd4NkHkfW06NzBoIf2SsZCUl5T+A==";
         };
+        _SQexbZ1c = {
+            "id" = "SQexbZ1c";
+            "file" = "plantsvszombies-1.10.7-neoforge-1.21.1.jar";
+            "hash" = "sha512-I7GBm6ag7r1cs8TmcZW7uXOgNn2It1pBk8jlfPKT/qiQr/YrSLX2xhXU78yMBvbGqzO2W11SWdDIleC7PYAW3A==";
+        };
     in {
         "kAHLJQ5t" = _kAHLJQ5t;
         "zpztllqi" = _zpztllqi;
@@ -296,7 +301,8 @@ let
         "cFQLa2JL" = _cFQLa2JL;
         "rAc1g2Rt" = _rAc1g2Rt;
         "a0F9ad7A" = _a0F9ad7A;
-        "neoforge-1.21.1" = _a0F9ad7A;
+        "SQexbZ1c" = _SQexbZ1c;
+        "neoforge-1.21.1" = _SQexbZ1c;
         "pkg-1.3.3" = _kAHLJQ5t;
         "pkg-1.4.1" = _zpztllqi;
         "pkg-1.4.4" = _amp9us5f;
@@ -344,7 +350,8 @@ let
         "pkg-1.10.4" = _cFQLa2JL;
         "pkg-1.10.5" = _rAc1g2Rt;
         "pkg-1.10.6" = _a0F9ad7A;
-        "default" = _a0F9ad7A;
+        "pkg-1.10.7" = _SQexbZ1c;
+        "default" = _SQexbZ1c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "plants-vs-zombies-mythling";

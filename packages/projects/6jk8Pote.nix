@@ -261,6 +261,16 @@ let
             "file" = "roadweaver-fabric-2.3.2-1.20.1.jar";
             "hash" = "sha512-KICz/X80aeEThmBy7J/SIPUCWOUJ+JU1+qIlcSDm5kn8UTd9l1MFO1J+6zm1VOeMnK1RfL70G5fyYS+BfHtTRw==";
         };
+        _ccYaxMnP = {
+            "id" = "ccYaxMnP";
+            "file" = "roadweaver-fabric-2.3.4-26.3.jar";
+            "hash" = "sha512-EbzaTDxxGi4EWf21L4Eo9o8Fuomdm1bUkXcJMJ3hmh4TmQn2npw5Ujj5f0+LFelhpDCISo1Ty8hP+R9Zm0ff8A==";
+        };
+        _iiQis51i = {
+            "id" = "iiQis51i";
+            "file" = "roadweaver-neoforge-2.3.4-26.3.jar";
+            "hash" = "sha512-5ZKk06noowSr25NZVonFimnzz5cojIFdY5Te5AcYJd5kv0sO4Bxj2NEZnRml2Erdpl+0C85s92bYXgSatTCDvQ==";
+        };
     in {
         "trEadzuf" = _trEadzuf;
         "MtlGK715" = _MtlGK715;
@@ -314,12 +324,16 @@ let
         "D1y11uNH" = _D1y11uNH;
         "P3MGw68X" = _P3MGw68X;
         "mDAgdi2W" = _mDAgdi2W;
+        "ccYaxMnP" = _ccYaxMnP;
+        "iiQis51i" = _iiQis51i;
         "forge-1.20.1" = _P3MGw68X;
         "fabric-1.20.1" = _mDAgdi2W;
         "fabric-1.21.1" = _zeuoLu1S;
         "fabric-1.21.11" = _7Z1QvgqG;
+        "fabric-26.3" = _ccYaxMnP;
         "neoforge-1.21.1" = _D1y11uNH;
         "neoforge-1.21.11" = _ct7GA9nn;
+        "neoforge-26.3" = _iiQis51i;
         "pkg-2.0.0-1.20.1-beta" = _MtlGK715;
         "pkg-2.0.1-1.20.1-beta" = _seEG0V4q;
         "pkg-2.0.2-1.20.1" = _rEVudBZ4;
@@ -346,7 +360,8 @@ let
         "pkg-2.3.1-1.21.1-hotfix" = _rUmD6cZc;
         "pkg-2.3.2-1.21.1" = _D1y11uNH;
         "pkg-2.3.2-1.20.1" = _mDAgdi2W;
-        "default" = _mDAgdi2W;
+        "pkg-2.3.4-26.3" = _iiQis51i;
+        "default" = _iiQis51i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "roadweaver";

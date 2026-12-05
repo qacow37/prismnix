@@ -36,6 +36,11 @@ let
             "file" = "create-confectionery1.20.1_v1.1.3.jar";
             "hash" = "sha512-wWHeSPqpRy2K4N1tJB75PAhU/15O9pZKnIeQ3JQ3WXzonh5aSpBZTb2pdPtJ0qg3IMx6B0xZKajfAFfkML5ZbA==";
         };
+        _Fx16cMin = {
+            "id" = "Fx16cMin";
+            "file" = "create-confectionery_fabric-1.20.1_v1.1.3b.jar.jar";
+            "hash" = "sha512-3fV4M37VaCPJmLQBwpFpUeKyHdHpdJpVfCIwWV15niLJMkBP7uy+90ZpVsGBpdss6Cm5K7yldCzRy6+RJxpsOw==";
+        };
     in {
         "rMCmTwR8" = _rMCmTwR8;
         "rLTtWIfx" = _rLTtWIfx;
@@ -44,6 +49,7 @@ let
         "m9KI739R" = _m9KI739R;
         "ndnETBEN" = _ndnETBEN;
         "3AaYpdLZ" = _3AaYpdLZ;
+        "Fx16cMin" = _Fx16cMin;
         "forge-1.20.1" = _3AaYpdLZ;
         "forge-1.19.2" = _rLTtWIfx;
         "forge-1.18.2" = _uZ6EYiBk;
@@ -52,12 +58,13 @@ let
         "neoforge-1.21.3" = _m9KI739R;
         "neoforge-1.21.4" = _m9KI739R;
         "neoforge-1.21.5" = _m9KI739R;
+        "fabric-1.20.1" = _Fx16cMin;
         "pkg-1.1.0" = _Ah20eoBQ;
         "pkg-1.0.9" = _uZ6EYiBk;
         "pkg-1.1.2" = _m9KI739R;
         "pkg-1.1.3.b" = _ndnETBEN;
-        "pkg-1.1.3" = _3AaYpdLZ;
-        "default" = _3AaYpdLZ;
+        "pkg-1.1.3" = _Fx16cMin;
+        "default" = _Fx16cMin;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-confectionery";

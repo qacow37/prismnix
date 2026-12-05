@@ -256,6 +256,16 @@ let
             "file" = "AnimatedFramesPL-1.6.jar";
             "hash" = "sha512-bijZ4RHmfv57RrLcDAfTT4q89k2I03v7PtcfFfvM9arTlFFUgyK40qtAYgqLlYnKOpjj5iZ0HkAYshSQcJKdBA==";
         };
+        _UpP75xy3 = {
+            "id" = "UpP75xy3";
+            "file" = "[AF]AnimatedFrames-1.8.1-fabric-1.20.1.jar";
+            "hash" = "sha512-0aUKtpUnLScamHw25NjahXf9OHihYVvyhBMDOVmNEhACcu8xqGOFG7p2fmcNbxjhNMNE6OHo7j0IAOUmz0EJCw==";
+        };
+        _Y3k86tde = {
+            "id" = "Y3k86tde";
+            "file" = "[AF]AnimatedFrames-1.8.1-forge-1.20.1.jar";
+            "hash" = "sha512-Pnxzjj2PXeCSZoh4odfpVhcMfkAsBxfJ1N1gyFV6mR4YMOR6+7lcfs+0+mLqpJpF0TdNvRP3et8jxKEKXIceiA==";
+        };
     in {
         "pyjAReqF" = _pyjAReqF;
         "Sbdq0qGk" = _Sbdq0qGk;
@@ -308,7 +318,9 @@ let
         "6y7sG2Lm" = _6y7sG2Lm;
         "WB2yG2lL" = _WB2yG2lL;
         "DkFGQP6C" = _DkFGQP6C;
-        "forge-1.20.1" = _ob71GqeS;
+        "UpP75xy3" = _UpP75xy3;
+        "Y3k86tde" = _Y3k86tde;
+        "forge-1.20.1" = _Y3k86tde;
         "bukkit-1.20.1" = _DkFGQP6C;
         "bukkit-1.21" = _DkFGQP6C;
         "bukkit-1.21.1" = _DkFGQP6C;
@@ -348,7 +360,7 @@ let
         "neoforge-26.2" = _fSAlhDY0;
         "neoforge-26.3" = _WB2yG2lL;
         "fabric-1.21" = _w5xFnU9d;
-        "fabric-1.20.1" = _DSXxbquH;
+        "fabric-1.20.1" = _UpP75xy3;
         "fabric-1.21.1" = _w5xFnU9d;
         "fabric-1.21.4" = _a9jrr7x5;
         "fabric-1.21.11" = _ExxaPpWO;
@@ -368,7 +380,8 @@ let
         "pkg-1.6.2" = _KSuKOkZI;
         "pkg-1.7" = _xjNwWHuC;
         "pkg-1.8" = _WB2yG2lL;
-        "default" = _DkFGQP6C;
+        "pkg-1.8.1" = _Y3k86tde;
+        "default" = _Y3k86tde;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animated-frames";

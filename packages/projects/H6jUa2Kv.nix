@@ -176,6 +176,16 @@ let
             "file" = "Decorativeconcretelattices 26.2 - v1.0 - NeoForge.jar";
             "hash" = "sha512-0pep5ylaqYQzSk4IF1KvCzelel5yMqpnnSQbPjWg6J/mHbon4rnTnVZv/2faOpaVTXEyhAwxpoODifRySxECfw==";
         };
+        _m40axbJ3 = {
+            "id" = "m40axbJ3";
+            "file" = "Decorativeconcretelattices 26.3 - v1.0 - Forge.jar";
+            "hash" = "sha512-ApOdo2fhB1I7KwL5lPGc0DvlBsUHVRLD3GDN6XM4ElDK4a8LiQf2qX9N1mHDQ1OJcDIMZtNjML6mN4n5pkiBfQ==";
+        };
+        _XQZP34oZ = {
+            "id" = "XQZP34oZ";
+            "file" = "Decorativeconcretelattices 26.3 - v1.0 - NeoForge.jar";
+            "hash" = "sha512-vPLXO4ExZ2a8GH+Lf2gQuW+Hf2SzT5tGoa6c61dqj9z5Eo5SJrVnuOEtfnnHwN8wuWXjmf5INKaKAXyHd76qHg==";
+        };
     in {
         "ufrs8MT3" = _ufrs8MT3;
         "bcgo4BqD" = _bcgo4BqD;
@@ -212,6 +222,8 @@ let
         "e9deJM6L" = _e9deJM6L;
         "FYkEuhOA" = _FYkEuhOA;
         "zxYkqhJQ" = _zxYkqhJQ;
+        "m40axbJ3" = _m40axbJ3;
+        "XQZP34oZ" = _XQZP34oZ;
         "forge-1.18" = _ufrs8MT3;
         "forge-1.18.2" = _bcgo4BqD;
         "forge-1.19" = _DkyKC0Uw;
@@ -234,6 +246,7 @@ let
         "forge-1.21.10" = _qyxl8A1g;
         "forge-26.1.2" = _qBfEZl8U;
         "forge-26.2" = _FYkEuhOA;
+        "forge-26.3" = _m40axbJ3;
         "neoforge-1.20.4" = _21lRGhwg;
         "neoforge-1.20.6" = _ZQV1mjlz;
         "neoforge-1.21" = _noT1lCpW;
@@ -247,9 +260,10 @@ let
         "neoforge-1.21.10" = _yj3d6rsp;
         "neoforge-26.1.2" = _e9deJM6L;
         "neoforge-26.2" = _zxYkqhJQ;
-        "pkg-1.0" = _zxYkqhJQ;
+        "neoforge-26.3" = _XQZP34oZ;
+        "pkg-1.0" = _XQZP34oZ;
         "pkg-1.0-26.1.2" = _e9deJM6L;
-        "default" = _zxYkqhJQ;
+        "default" = _XQZP34oZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "decorative-concrete-lattices";

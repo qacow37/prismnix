@@ -1,0 +1,45 @@
+{lib, callPackage, ...}:
+let
+    versions = (let
+        _fdFpNlGO = {
+            "id" = "fdFpNlGO";
+            "file" = "mma-1.9.2+mc1.20.4.jar";
+            "hash" = "sha512-WpdrvXtw1hjbsubANWu/DQ4d8eo0fWhsU5x4UyMKcoYMzlibz/vSrd051coEqaKBqRQRrYyyIxR5puakCv45Ig==";
+        };
+        _sKzSf1X4 = {
+            "id" = "sKzSf1X4";
+            "file" = "mma-1.9.3+mc1.20.4.jar";
+            "hash" = "sha512-wZKH7Yg2onD7cvRO23MiIZz8gEvq/a7cu94PSpXLcms2+sv9sfqxNZKFC42/Q5Y4BIJNkg5bxyxNfqFOEAAMyg==";
+        };
+        _ZvmMMJeb = {
+            "id" = "ZvmMMJeb";
+            "file" = "mma-1.9.4+mc1.20.4.jar";
+            "hash" = "sha512-4q9SpA6GoCuTXwXtT0UE1/9cZpa2bNESnUEm9ZjtWiIag4H6v9/MIKpLktth1l53L9chpNz8zrYZvlDEjG4dcA==";
+        };
+    in {
+        "fdFpNlGO" = _fdFpNlGO;
+        "sKzSf1X4" = _sKzSf1X4;
+        "ZvmMMJeb" = _ZvmMMJeb;
+        "fabric-1.20.4" = _ZvmMMJeb;
+        "pkg-1.9.2+mc1.20.4" = _fdFpNlGO;
+        "pkg-1.9.3+mc1.20.4" = _sKzSf1X4;
+        "pkg-1.9.4+mc1.20.4" = _ZvmMMJeb;
+        "default" = _ZvmMMJeb;
+    });
+    fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
+        name = "mma";
+        id = "LOnFvju0";
+        type = "mod";
+        versions = versions;
+        meta = {
+            license = lib.getLicenseFromSpdxIdOr "GPL-3.0-or-later" {
+                free = false;
+                deprecated = false;
+                redistributable = false;
+                fullName = "GNU General Public License v3.0 or later";
+                shortName = "GPL-3.0-or-later";
+                url = null;
+            };
+        };
+    };
+in callPackage fn {}

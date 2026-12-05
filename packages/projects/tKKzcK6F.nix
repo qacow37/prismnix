@@ -236,6 +236,11 @@ let
             "file" = "bigger_fish-1.2.5+26.3-fabric.jar";
             "hash" = "sha512-HZrktqYR3YAWuGJc/YafTP1aY6N6ZnsAQ8SSkunEzzatJw3DPt9lrXacJvtclM+dDnkkjIYvNqJHIxZB2k4exA==";
         };
+        _F5JdhiJv = {
+            "id" = "F5JdhiJv";
+            "file" = "bigger_fish-1.2.6+26.4-rc-1-fabric.jar";
+            "hash" = "sha512-hHXJ44t3i3/5/3xnEO4QOeI/Lwn/LevSJvFA1tyvt5MkzChC/K2pEunKdMdwSOSdavNZLe8DB4GQa3dhksyciw==";
+        };
     in {
         "86O0NSNP" = _86O0NSNP;
         "hmBY3PoW" = _hmBY3PoW;
@@ -284,6 +289,7 @@ let
         "DhBA9oWw" = _DhBA9oWw;
         "7PWuAVPr" = _7PWuAVPr;
         "rKZMexr2" = _rKZMexr2;
+        "F5JdhiJv" = _F5JdhiJv;
         "fabric-1.21.5" = _h37IAbHT;
         "fabric-1.21.1" = _LtzW5wcl;
         "fabric-1.21.6" = _tUTyt1jM;
@@ -310,6 +316,7 @@ let
         "fabric-26.3-rc-2" = _DhBA9oWw;
         "fabric-26.3-rc-3" = _DhBA9oWw;
         "fabric-26.3" = _rKZMexr2;
+        "fabric-26.4-rc-1" = _F5JdhiJv;
         "neoforge-1.21.5" = _hmBY3PoW;
         "neoforge-1.21.1" = _7PWuAVPr;
         "neoforge-26.1" = _wnM5r2fW;
@@ -361,7 +368,8 @@ let
         "pkg-1.2.4+26.3-rc-1-fabric" = _DhBA9oWw;
         "pkg-1.2.5+1.21.1-neoforge" = _7PWuAVPr;
         "pkg-1.2.5+26.3-fabric" = _rKZMexr2;
-        "default" = _rKZMexr2;
+        "pkg-1.2.6+26.4-rc-1-fabric" = _F5JdhiJv;
+        "default" = _F5JdhiJv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "always-a-bigger-fish";

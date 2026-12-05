@@ -491,6 +491,16 @@ let
             "file" = "call-your-horse-v2.2.2-paper.jar";
             "hash" = "sha512-OXT9SlzTvqY8YgrLfO8yjOLlwafrZ8H/y8oGkUUg7I6oD6YndJR2eUqzpTYjjVxJkC5bb2KKNVwRoTBs776NDQ==";
         };
+        _qYjv6wLm = {
+            "id" = "qYjv6wLm";
+            "file" = "call-your-horse-v2.0.0+mc1.21.1.zip";
+            "hash" = "sha512-BBSEjvZHt4bapynoWkdFvIaMI+d5EbkXxsJ1U0uKqZqpRFRamqsHIAebyYRZ4aGSp6mNmLZmnTckG48Lc2L/Gw==";
+        };
+        _aj0MKyr9 = {
+            "id" = "aj0MKyr9";
+            "file" = "call-your-horse-v2.0.0+mc1.21.1.jar";
+            "hash" = "sha512-LuJq+KbQ/gn+ql3083WwSGheCK10PXWzE9xCXO30nuTovtZAxd7N2d+KlO2E5rrrCzR93XCX3iDNzgRv3sm2xQ==";
+        };
     in {
         "GSmATwMj" = _GSmATwMj;
         "LVIw5I2Z" = _LVIw5I2Z;
@@ -590,8 +600,10 @@ let
         "ih9SYAI1" = _ih9SYAI1;
         "81TTLy34" = _81TTLy34;
         "5WC2U5Pd" = _5WC2U5Pd;
+        "qYjv6wLm" = _qYjv6wLm;
+        "aj0MKyr9" = _aj0MKyr9;
         "datapack-1.21" = _7WkvBNJq;
-        "datapack-1.21.1" = _7WkvBNJq;
+        "datapack-1.21.1" = _qYjv6wLm;
         "datapack-1.21.2" = _7WkvBNJq;
         "datapack-1.21.3" = _7WkvBNJq;
         "datapack-1.21.4" = _7WkvBNJq;
@@ -608,7 +620,7 @@ let
         "datapack-26.2" = _ih9SYAI1;
         "datapack-26.3" = _ih9SYAI1;
         "fabric-1.21" = _8McTlamo;
-        "fabric-1.21.1" = _8McTlamo;
+        "fabric-1.21.1" = _aj0MKyr9;
         "fabric-1.21.2" = _8McTlamo;
         "fabric-1.21.3" = _8McTlamo;
         "fabric-1.21.4" = _8McTlamo;
@@ -625,7 +637,7 @@ let
         "fabric-26.2" = _81TTLy34;
         "fabric-26.3" = _81TTLy34;
         "forge-1.21" = _8McTlamo;
-        "forge-1.21.1" = _8McTlamo;
+        "forge-1.21.1" = _aj0MKyr9;
         "forge-1.21.2" = _8McTlamo;
         "forge-1.21.3" = _8McTlamo;
         "forge-1.21.4" = _8McTlamo;
@@ -642,7 +654,7 @@ let
         "forge-26.2" = _81TTLy34;
         "forge-26.3" = _81TTLy34;
         "neoforge-1.21" = _8McTlamo;
-        "neoforge-1.21.1" = _8McTlamo;
+        "neoforge-1.21.1" = _aj0MKyr9;
         "neoforge-1.21.2" = _8McTlamo;
         "neoforge-1.21.3" = _8McTlamo;
         "neoforge-1.21.4" = _8McTlamo;
@@ -659,7 +671,7 @@ let
         "neoforge-26.2" = _81TTLy34;
         "neoforge-26.3" = _81TTLy34;
         "quilt-1.21" = _8McTlamo;
-        "quilt-1.21.1" = _8McTlamo;
+        "quilt-1.21.1" = _aj0MKyr9;
         "quilt-1.21.2" = _8McTlamo;
         "quilt-1.21.3" = _8McTlamo;
         "quilt-1.21.4" = _8McTlamo;
@@ -777,7 +789,9 @@ let
         "pkg-v2.2.2" = _ih9SYAI1;
         "pkg-v2.2.2+mod" = _81TTLy34;
         "pkg-v2.2.2+plugin" = _5WC2U5Pd;
-        "default" = _5WC2U5Pd;
+        "pkg-v2.0.0+mc1.21.1" = _qYjv6wLm;
+        "pkg-v2.0.0+mc1.21.1+mod" = _aj0MKyr9;
+        "default" = _aj0MKyr9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "call-your-horse";

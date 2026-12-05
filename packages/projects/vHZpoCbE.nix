@@ -261,6 +261,16 @@ let
             "file" = "ascendant_arcana-neoforge-0.14-SNAPSHOT-4.jar";
             "hash" = "sha512-/ai6WzVau5e6w//KaFailX6h9eYOn5x4tLeUAqCNkzWjqjDRwCnMuPVzAC/jXrX25jhM1pl4fpbCbM2AgVyh1A==";
         };
+        _rm2bUlqw = {
+            "id" = "rm2bUlqw";
+            "file" = "ascendant_arcana-neoforge-0.14-SNAPSHOT-5.jar";
+            "hash" = "sha512-+ZCf68aPWmQAlIJIxSVoQHMi3AVjnkQGKP2iuiOc6JTmt11TOXJ4BIFXInJWXd38yjsGwCoyqwan59N/Bfvsdg==";
+        };
+        _BOH7n6w7 = {
+            "id" = "BOH7n6w7";
+            "file" = "ascendant_arcana-fabric-0.14-SNAPSHOT-5.jar";
+            "hash" = "sha512-XK4hsXqADAf5KCuXnphYiHnWuxiLqxEv+TxVao8Zs29Tdx3VcS5XnXOv9Ytr9DUCM6Jo4sIHvL45Y0HlcOngqQ==";
+        };
     in {
         "5QvRrcDo" = _5QvRrcDo;
         "kLJooZuN" = _kLJooZuN;
@@ -314,10 +324,12 @@ let
         "wS5Bj26T" = _wS5Bj26T;
         "yc3Cr1Ji" = _yc3Cr1Ji;
         "xH3d9Hjx" = _xH3d9Hjx;
+        "rm2bUlqw" = _rm2bUlqw;
+        "BOH7n6w7" = _BOH7n6w7;
         "fabric-1.20.1" = _9KUSvDEZ;
-        "fabric-1.21.1" = _yc3Cr1Ji;
+        "fabric-1.21.1" = _BOH7n6w7;
         "forge-1.20.1" = _GlkakL0n;
-        "neoforge-1.21.1" = _xH3d9Hjx;
+        "neoforge-1.21.1" = _rm2bUlqw;
         "pkg-0.8" = _5QvRrcDo;
         "pkg-0.8.1" = _kLJooZuN;
         "pkg-0.8.2" = _zBh9QXIx;
@@ -348,7 +360,8 @@ let
         "pkg-0.14-SNAPSHOT-2" = _SGbXxxzX;
         "pkg-0.14-SNAPSHOT-3" = _wS5Bj26T;
         "pkg-0.14-SNAPSHOT-4" = _xH3d9Hjx;
-        "default" = _xH3d9Hjx;
+        "pkg-0.14-SNAPSHOT-5" = _BOH7n6w7;
+        "default" = _BOH7n6w7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ascendant-arcana";

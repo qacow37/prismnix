@@ -26,23 +26,31 @@ let
             "file" = "fpsboost.zip";
             "hash" = "sha512-xW7F7Hs/O5QhZmCcZclDj5cQnkHWFvHJ4v7cdyhWpYTjTRx7nSWSgDwJz3U476kv9WLDQSp81v30bfQOUtwxwA==";
         };
+        _T5vCNXzF = {
+            "id" = "T5vCNXzF";
+            "file" = "fpsboost.zip";
+            "hash" = "sha512-xW7F7Hs/O5QhZmCcZclDj5cQnkHWFvHJ4v7cdyhWpYTjTRx7nSWSgDwJz3U476kv9WLDQSp81v30bfQOUtwxwA==";
+        };
     in {
         "DHLBSiLE" = _DHLBSiLE;
         "ACy3zcFP" = _ACy3zcFP;
         "MJe0ALeD" = _MJe0ALeD;
         "h0JmhbJl" = _h0JmhbJl;
         "uYhwR8cj" = _uYhwR8cj;
-        "minecraft-1.21.11" = _uYhwR8cj;
-        "minecraft-26.1" = _uYhwR8cj;
-        "minecraft-26.1.1" = _uYhwR8cj;
-        "minecraft-26.1.2" = _uYhwR8cj;
-        "minecraft-26.2" = _uYhwR8cj;
+        "T5vCNXzF" = _T5vCNXzF;
+        "minecraft-1.21.11" = _T5vCNXzF;
+        "minecraft-26.1" = _T5vCNXzF;
+        "minecraft-26.1.1" = _T5vCNXzF;
+        "minecraft-26.1.2" = _T5vCNXzF;
+        "minecraft-26.2" = _T5vCNXzF;
+        "minecraft-26.3" = _T5vCNXzF;
         "pkg-0.1-beta" = _DHLBSiLE;
         "pkg-0.2-Beta" = _ACy3zcFP;
         "pkg-0.5-Beta" = _MJe0ALeD;
         "pkg-0.6-Beta" = _h0JmhbJl;
         "pkg-0.7-Beta" = _uYhwR8cj;
-        "default" = _uYhwR8cj;
+        "pkg-0.7.1" = _T5vCNXzF;
+        "default" = _T5vCNXzF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fps-boost-kulustur";
