@@ -31,6 +31,11 @@ let
             "file" = "gauged_wires-2.0.0.jar";
             "hash" = "sha512-Oc/3KF10HFLVCfDAO6raKyRh6s/hRwdwANEuB1nxBGxaDotzpCHyo2xNIyq8fZMR+Aqf6APGydS3RH/+ceDvRQ==";
         };
+        _jnMrR4sf = {
+            "id" = "jnMrR4sf";
+            "file" = "gauged_wires-2.1.0.jar";
+            "hash" = "sha512-5cg+sGE+pZQqb65p65zHFQ7HW2Hu0j+KF1EACb2C2A3wpr6ViO4wGJmEGP162NEJl2WepPjIUPJg6ESXeFLpVA==";
+        };
     in {
         "qpXmkNtv" = _qpXmkNtv;
         "Jl6nHvLw" = _Jl6nHvLw;
@@ -38,7 +43,8 @@ let
         "EbNSBYRd" = _EbNSBYRd;
         "f1ywSCNc" = _f1ywSCNc;
         "354okuSR" = _354okuSR;
-        "neoforge-1.21.1" = _354okuSR;
+        "jnMrR4sf" = _jnMrR4sf;
+        "neoforge-1.21.1" = _jnMrR4sf;
         "neoforge-1.20.1" = _EbNSBYRd;
         "pkg-1.0.0" = _qpXmkNtv;
         "pkg-1.0.2" = _Jl6nHvLw;
@@ -46,7 +52,8 @@ let
         "pkg-1.0.4" = _EbNSBYRd;
         "pkg-1.0.6a" = _f1ywSCNc;
         "pkg-2.0.0" = _354okuSR;
-        "default" = _354okuSR;
+        "pkg-2.1.0" = _jnMrR4sf;
+        "default" = _jnMrR4sf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gauged-a-wire-addon";

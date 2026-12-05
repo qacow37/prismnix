@@ -96,6 +96,11 @@ let
             "file" = "phantomfall-1.3.3+mc26.3.jar";
             "hash" = "sha512-ZToE4mDeuGePAJX0f4BuUut6BTwFaV3jzp2gaiJvqkKuYthi5fMhexWO6cFExdwXLbIn4padS6n2mYqdWFiqrA==";
         };
+        _JSpstG73 = {
+            "id" = "JSpstG73";
+            "file" = "phantasmicflight-1.3.4+mc26.3.jar";
+            "hash" = "sha512-SqqHDbEMf/aOYgYfCutPD39YlEjX4BAwJil5jcIZHzCOq9ff0wdcGHclGmMAG7ZVw1WKefS5muKQplGQAARVFQ==";
+        };
     in {
         "Gax2yCzO" = _Gax2yCzO;
         "85yy5MUq" = _85yy5MUq;
@@ -116,6 +121,7 @@ let
         "IHNj8y6a" = _IHNj8y6a;
         "lkiP8oRV" = _lkiP8oRV;
         "tnRMuleH" = _tnRMuleH;
+        "JSpstG73" = _JSpstG73;
         "fabric-1.21.1" = _IHNj8y6a;
         "fabric-1.21.6" = _E5oJ3Io0;
         "fabric-1.21.7" = _E5oJ3Io0;
@@ -136,7 +142,8 @@ let
         "fabric-26.2-rc-2" = _lkiP8oRV;
         "fabric-26.2" = _lkiP8oRV;
         "fabric-26.3-rc-3" = _tnRMuleH;
-        "fabric-26.3" = _tnRMuleH;
+        "fabric-26.3" = _JSpstG73;
+        "fabric-26.4-rc-1" = _JSpstG73;
         "pkg-1.0.0" = _Gax2yCzO;
         "pkg-1.0.1" = _85yy5MUq;
         "pkg-1.1.0" = _QA75tH8G;
@@ -156,7 +163,8 @@ let
         "pkg-1.3.3+mc1.21.1" = _IHNj8y6a;
         "pkg-1.3.3+mc26.2" = _lkiP8oRV;
         "pkg-1.3.3+mc26.3" = _tnRMuleH;
-        "default" = _tnRMuleH;
+        "pkg-1.3.4+mc26.3" = _JSpstG73;
+        "default" = _JSpstG73;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "phantasmic-flight";

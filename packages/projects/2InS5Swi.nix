@@ -701,6 +701,16 @@ let
             "file" = "naraka-fabric-26.1.2-1.1.6.jar";
             "hash" = "sha512-eSfQsGMIlYnjOLHMUeuttXjH6ALAH6GX4OnaOe130Eiatt2nh/m/5kxP2trAI5NU8uV119UuOEwMc5uRFm05mQ==";
         };
+        _kWtSTEY3 = {
+            "id" = "kWtSTEY3";
+            "file" = "naraka-neoforge-1.21.1-1.1.6.jar";
+            "hash" = "sha512-e5a8MwCxIELYqli3LSa+a8weUSYoKEmipKhRBh1aHgpTngiXfgB+dgQVyKUyBunFBa895wiQK+p00L3G+5CkBw==";
+        };
+        _kN9oqUJE = {
+            "id" = "kN9oqUJE";
+            "file" = "naraka-fabric-1.21.1-1.1.6.jar";
+            "hash" = "sha512-wMws8SO/C5B2gMf/XKEF0iBZn4QGkOAMxHTcNmI7rLTVq29VQqTciZucID8LJiXRvsmzEdw3ZLlmBqs5mNJoJw==";
+        };
     in {
         "lzGNmAyp" = _lzGNmAyp;
         "HcOAzYFB" = _HcOAzYFB;
@@ -842,11 +852,13 @@ let
         "HVaiF9LJ" = _HVaiF9LJ;
         "eAX0mqwj" = _eAX0mqwj;
         "kwoREFZu" = _kwoREFZu;
+        "kWtSTEY3" = _kWtSTEY3;
+        "kN9oqUJE" = _kN9oqUJE;
         "neoforge-1.21.5" = _rvEUY8LW;
         "neoforge-1.21.9" = _VZJOLAx2;
         "neoforge-1.21.10" = _P8MTkoAg;
         "neoforge-1.21" = _hVWWLWfY;
-        "neoforge-1.21.1" = _l6i7w0CO;
+        "neoforge-1.21.1" = _kWtSTEY3;
         "neoforge-1.21.11" = _YNGgfxcR;
         "neoforge-26.2" = _kLgJYKix;
         "neoforge-26.1.2" = _eAX0mqwj;
@@ -855,7 +867,7 @@ let
         "fabric-1.21.9" = _p7k1YSKF;
         "fabric-1.21.10" = _pNMPNPJW;
         "fabric-1.21" = _KDW55HTa;
-        "fabric-1.21.1" = _9zPeg9f3;
+        "fabric-1.21.1" = _kN9oqUJE;
         "fabric-1.21.11" = _AqD2rbwu;
         "fabric-26.2" = _9mrxUQBT;
         "fabric-1.20.1" = _BcVEUNdc;
@@ -944,7 +956,9 @@ let
         "pkg-neoforge-26.3-1.1.6" = _HVaiF9LJ;
         "pkg-neoforge-26.1.2-1.1.6" = _eAX0mqwj;
         "pkg-fabric-26.1.2-1.1.6" = _kwoREFZu;
-        "default" = _kwoREFZu;
+        "pkg-neoforge-1.21.1-1.1.6" = _kWtSTEY3;
+        "pkg-fabric-1.21.1-1.1.6" = _kN9oqUJE;
+        "default" = _kN9oqUJE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "naraka";

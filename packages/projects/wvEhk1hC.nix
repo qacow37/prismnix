@@ -51,6 +51,11 @@ let
             "file" = "Border-4.8.5.jar";
             "hash" = "sha512-6dryIskMfYcL2Pd4NnDivHx58XzMWFEC3/mILlwWOcvkg5PRmcTMNikBzb3MxZTmwz9hmftisHHBvH0trYHWmg==";
         };
+        _hzDPJDxT = {
+            "id" = "hzDPJDxT";
+            "file" = "Border-4.9.0.jar";
+            "hash" = "sha512-MORhjVi9MSEF7tHL+deZgf29lxxxy6ZYRw152SFDtTV0A6z4N8ky6BZhXc4wCq8dPIVXwDlP9TuuSZhuBd7i2w==";
+        };
     in {
         "ixvX445Y" = _ixvX445Y;
         "JtZbzRU1" = _JtZbzRU1;
@@ -62,6 +67,7 @@ let
         "5qXbSxWL" = _5qXbSxWL;
         "Md24ogqD" = _Md24ogqD;
         "uldOepWg" = _uldOepWg;
+        "hzDPJDxT" = _hzDPJDxT;
         "paper-1.20" = _ixvX445Y;
         "paper-1.20.1" = _ixvX445Y;
         "paper-1.20.2" = _ixvX445Y;
@@ -69,19 +75,19 @@ let
         "paper-1.20.4" = _ixvX445Y;
         "paper-1.21.3" = _5qXbSxWL;
         "paper-1.21.4" = _5qXbSxWL;
-        "paper-1.21.5" = _uldOepWg;
+        "paper-1.21.5" = _hzDPJDxT;
         "paper-1.21" = _5qXbSxWL;
         "paper-1.21.1" = _5qXbSxWL;
         "paper-1.21.2" = _5qXbSxWL;
-        "paper-1.21.10" = _uldOepWg;
-        "paper-1.21.11" = _uldOepWg;
-        "paper-1.21.6" = _uldOepWg;
-        "paper-1.21.7" = _uldOepWg;
-        "paper-1.21.8" = _uldOepWg;
-        "paper-1.21.9" = _uldOepWg;
-        "paper-26.1" = _uldOepWg;
-        "paper-26.1.1" = _uldOepWg;
-        "paper-26.1.2" = _uldOepWg;
+        "paper-1.21.10" = _hzDPJDxT;
+        "paper-1.21.11" = _hzDPJDxT;
+        "paper-1.21.6" = _hzDPJDxT;
+        "paper-1.21.7" = _hzDPJDxT;
+        "paper-1.21.8" = _hzDPJDxT;
+        "paper-1.21.9" = _hzDPJDxT;
+        "paper-26.1" = _hzDPJDxT;
+        "paper-26.1.1" = _hzDPJDxT;
+        "paper-26.1.2" = _hzDPJDxT;
         "paper-26.2" = _uldOepWg;
         "paper-26.3" = _uldOepWg;
         "spigot-1.20" = _ixvX445Y;
@@ -89,16 +95,16 @@ let
         "spigot-1.20.2" = _ixvX445Y;
         "spigot-1.20.3" = _ixvX445Y;
         "spigot-1.20.4" = _ixvX445Y;
-        "spigot-1.21.10" = _uldOepWg;
-        "spigot-1.21.11" = _uldOepWg;
-        "spigot-1.21.5" = _uldOepWg;
-        "spigot-1.21.6" = _uldOepWg;
-        "spigot-1.21.7" = _uldOepWg;
-        "spigot-1.21.8" = _uldOepWg;
-        "spigot-1.21.9" = _uldOepWg;
-        "spigot-26.1" = _uldOepWg;
-        "spigot-26.1.1" = _uldOepWg;
-        "spigot-26.1.2" = _uldOepWg;
+        "spigot-1.21.10" = _hzDPJDxT;
+        "spigot-1.21.11" = _hzDPJDxT;
+        "spigot-1.21.5" = _hzDPJDxT;
+        "spigot-1.21.6" = _hzDPJDxT;
+        "spigot-1.21.7" = _hzDPJDxT;
+        "spigot-1.21.8" = _hzDPJDxT;
+        "spigot-1.21.9" = _hzDPJDxT;
+        "spigot-26.1" = _hzDPJDxT;
+        "spigot-26.1.1" = _hzDPJDxT;
+        "spigot-26.1.2" = _hzDPJDxT;
         "spigot-26.2" = _uldOepWg;
         "spigot-26.3" = _uldOepWg;
         "purpur-1.21.10" = _Md24ogqD;
@@ -126,7 +132,8 @@ let
         "pkg-4.8.2" = _5qXbSxWL;
         "pkg-4.8.3" = _Md24ogqD;
         "pkg-4.8.5" = _uldOepWg;
-        "default" = _uldOepWg;
+        "pkg-4.9.0" = _hzDPJDxT;
+        "default" = _hzDPJDxT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "border";

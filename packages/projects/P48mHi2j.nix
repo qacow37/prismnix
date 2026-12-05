@@ -781,6 +781,16 @@ let
             "file" = "JAOPCA-26.1.2-6.0.3.4.jar";
             "hash" = "sha512-g8SLDyXT3/5DrY3tn0MWZONly0X95Kzi5je51rqO9Wf6Ao30d75pSNpjKJZEzzOZzHpwMvHWfA2eJkoTGfPhMA==";
         };
+        _hiHu7gRH = {
+            "id" = "hiHu7gRH";
+            "file" = "JAOPCA-1.21.1-5.0.16.26.jar";
+            "hash" = "sha512-B5rpBshfbdNgpH4sl+dQ1PXM6DKrmDrK9ZW2DDg2XEpRbrqHXjWmkPXin+QYozNdATbFit0kR0xBI+WHMeUMLg==";
+        };
+        _jNgSMcYQ = {
+            "id" = "jNgSMcYQ";
+            "file" = "JAOPCA-26.1.2-6.0.4.5.jar";
+            "hash" = "sha512-JQ10SNp8VS3LhlexHdZZgiupB5Slgmpj7ezvXLyZAnSzSmhyZe+E7ZVSJhDk3aKeBXs1GQ6mySdaXYbHD1qYcA==";
+        };
     in {
         "rAX9T1mU" = _rAX9T1mU;
         "XcAgSBhc" = _XcAgSBhc;
@@ -938,6 +948,8 @@ let
         "wJJuyWoD" = _wJJuyWoD;
         "uOcaf7z7" = _uOcaf7z7;
         "4xeeueFc" = _4xeeueFc;
+        "hiHu7gRH" = _hiHu7gRH;
+        "jNgSMcYQ" = _jNgSMcYQ;
         "forge-1.12.2" = _TwNNnwOp;
         "forge-1.16.5" = _ftO6nC1p;
         "forge-1.18.2" = _Gr5y6Ecn;
@@ -947,8 +959,8 @@ let
         "neoforge-1.20.1" = _4uVDNMWX;
         "neoforge-1.20.4" = _1k84EQVY;
         "neoforge-1.21" = _Zee1WVxN;
-        "neoforge-1.21.1" = _uOcaf7z7;
-        "neoforge-26.1.2" = _4xeeueFc;
+        "neoforge-1.21.1" = _hiHu7gRH;
+        "neoforge-26.1.2" = _jNgSMcYQ;
         "pkg-1.12.2-2.3.9.19" = _rAX9T1mU;
         "pkg-1.16.5-3.4.4.32" = _XcAgSBhc;
         "pkg-1.18.2-4.1.17.38" = _cPUnq2Y6;
@@ -1105,7 +1117,9 @@ let
         "pkg-26.1.2-6.0.3.3" = _wJJuyWoD;
         "pkg-1.21.1-5.0.15.25" = _uOcaf7z7;
         "pkg-26.1.2-6.0.3.4" = _4xeeueFc;
-        "default" = _4xeeueFc;
+        "pkg-1.21.1-5.0.16.26" = _hiHu7gRH;
+        "pkg-26.1.2-6.0.4.5" = _jNgSMcYQ;
+        "default" = _jNgSMcYQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jaopca";

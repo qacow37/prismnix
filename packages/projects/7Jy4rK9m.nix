@@ -171,6 +171,11 @@ let
             "file" = "aces_spell_utils-1.2.7.5-1.21.1.jar";
             "hash" = "sha512-tSEnPKlQDK7nm1uKcar6yizusRDb6OXM3ptfXIDDaDi89zCIejWwMMhkUhaW+6U5071nYvaegsTufhJwf4yFrw==";
         };
+        _2D9bdan6 = {
+            "id" = "2D9bdan6";
+            "file" = "aces_spell_utils-1.1.1-1.20.1.jar";
+            "hash" = "sha512-MCbIhuH7xwNVOl2zJUxwQ36mdgYx1Pwho+LuFzCN/jyK6yEeOVaDEb80WKMwzV1kzNdyYz+82K6zquZyBr4wRw==";
+        };
     in {
         "YSaTuXeQ" = _YSaTuXeQ;
         "a60L5Xdg" = _a60L5Xdg;
@@ -206,8 +211,9 @@ let
         "82QZQsSI" = _82QZQsSI;
         "1UVDd67n" = _1UVDd67n;
         "TqHb6wO4" = _TqHb6wO4;
+        "2D9bdan6" = _2D9bdan6;
         "neoforge-1.21.1" = _TqHb6wO4;
-        "forge-1.20.1" = _1UVDd67n;
+        "forge-1.20.1" = _2D9bdan6;
         "pkg-1.1.6-1.21.1" = _YSaTuXeQ;
         "pkg-1.1.7-1.21.1" = _a60L5Xdg;
         "pkg-1.1.8-1.21.1" = _kWFNXo7x;
@@ -242,7 +248,8 @@ let
         "pkg-1.0.0-1.20.1" = _82QZQsSI;
         "pkg-1.1.0-1.20.1" = _1UVDd67n;
         "pkg-1.2.7.5-1.21.1" = _TqHb6wO4;
-        "default" = _TqHb6wO4;
+        "pkg-1.1.1-1.20.1" = _2D9bdan6;
+        "default" = _2D9bdan6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aces-spell-utils";

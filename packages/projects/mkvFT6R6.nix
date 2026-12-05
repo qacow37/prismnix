@@ -131,6 +131,11 @@ let
             "file" = "sol2f-26.1+5.0.0.jar";
             "hash" = "sha512-1a8w6JINzpTZP5iK97JIE6iEgNpnVgAsz5ehcuYhjsaxrVXovzCci9oixMi9tQUWKGkRpDoH2Ju6MERmBQXUiA==";
         };
+        _z7GYvzJv = {
+            "id" = "z7GYvzJv";
+            "file" = "sol2f-26.3+5.0.0.jar";
+            "hash" = "sha512-FzHePu1uVwQisj/uwbdM8M1vyzwytFCMMgmJKYP2f9p+y/1hqxGiYbIJQu31KNsgStnBCw7CodTaw+GAc/5Wiw==";
+        };
     in {
         "Q0eAwYxH" = _Q0eAwYxH;
         "YJGkkZsy" = _YJGkkZsy;
@@ -158,6 +163,7 @@ let
         "i76Fir8w" = _i76Fir8w;
         "EeuaOivf" = _EeuaOivf;
         "yraidOuh" = _yraidOuh;
+        "z7GYvzJv" = _z7GYvzJv;
         "fabric-1.20.1" = _QLLixKlN;
         "fabric-1.20.2" = _znUXXiZu;
         "fabric-1.20.3" = _znUXXiZu;
@@ -167,6 +173,7 @@ let
         "fabric-26.1.2" = _yraidOuh;
         "fabric-26.1.1" = _yraidOuh;
         "fabric-26.1" = _yraidOuh;
+        "fabric-26.3" = _z7GYvzJv;
         "pkg-0.0.1-beta" = _Q0eAwYxH;
         "pkg-0.1.2" = _YJGkkZsy;
         "pkg-0.2.0" = _8SRTPXJd;
@@ -193,7 +200,8 @@ let
         "pkg-3.3.0" = _i76Fir8w;
         "pkg-4.0.0-Alpha.dev1" = _EeuaOivf;
         "pkg-26.1+5.0.0" = _yraidOuh;
-        "default" = _yraidOuh;
+        "pkg-26.3+5.0.0" = _z7GYvzJv;
+        "default" = _z7GYvzJv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sol2f";

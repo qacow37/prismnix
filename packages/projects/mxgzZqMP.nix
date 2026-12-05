@@ -91,6 +91,16 @@ let
             "file" = "lhb_stats-1.15.0.jar";
             "hash" = "sha512-GQilWt7InAeL1gGKrthvkTH4q6+/WjyIMftC4TmpMY8lx5rzCbI5ADewR6t2BRV/ZcJSxa2QYVWuqH4+b7H03w==";
         };
+        _IDDbrcK8 = {
+            "id" = "IDDbrcK8";
+            "file" = "lhb_stats-1.16.0.jar";
+            "hash" = "sha512-eceQyjWm4ZDYOrG9P9Nbx8U2hrhBsWh3pZI98BUksXf3h1J/au//EimyltA3f3ZHSW2RtaYNDIH6k4PiTZaKNw==";
+        };
+        _nSOG26VT = {
+            "id" = "nSOG26VT";
+            "file" = "lhb_stats-1.17.0.jar";
+            "hash" = "sha512-sdDf42PC33BNnJDY9dC9ep0tnXPzFF1huk0PMlmar0JjlbUasEbAfGaNDco1KT0F/GMYitVLOnlenMfPCL/Iwg==";
+        };
     in {
         "2zJ9u2VM" = _2zJ9u2VM;
         "ZmDxEszm" = _ZmDxEszm;
@@ -110,6 +120,8 @@ let
         "Inw3zeAK" = _Inw3zeAK;
         "uszTkhOk" = _uszTkhOk;
         "DBadxptY" = _DBadxptY;
+        "IDDbrcK8" = _IDDbrcK8;
+        "nSOG26VT" = _nSOG26VT;
         "fabric-1.19.3" = _2zJ9u2VM;
         "fabric-1.20" = _ZmDxEszm;
         "fabric-1.20.1" = _Mos8FtDV;
@@ -134,6 +146,8 @@ let
         "fabric-26.1" = _DBadxptY;
         "fabric-26.1.1" = _DBadxptY;
         "fabric-26.1.2" = _DBadxptY;
+        "fabric-26.2" = _IDDbrcK8;
+        "fabric-26.3" = _nSOG26VT;
         "pkg-1.2.0" = _2zJ9u2VM;
         "pkg-1.5.0" = _ZmDxEszm;
         "pkg-1.6.0" = _Mos8FtDV;
@@ -152,7 +166,9 @@ let
         "pkg-1.13" = _Inw3zeAK;
         "pkg-1.14" = _uszTkhOk;
         "pkg-1.15" = _DBadxptY;
-        "default" = _DBadxptY;
+        "pkg-1.16" = _IDDbrcK8;
+        "pkg-1.17" = _nSOG26VT;
+        "default" = _nSOG26VT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "playertracking";

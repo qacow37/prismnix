@@ -136,6 +136,11 @@ let
             "file" = "StarWarsExpansionv4.2.0.jar";
             "hash" = "sha512-WbH1W7e2lVowVQl3tgWt9KH3+stfImtPObNAZkZ5ZCd2JveGZ1rMOqaVexfWbraLkyi/jUbNVYNS3YRn5Mlrmw==";
         };
+        _j0k3jGpq = {
+            "id" = "j0k3jGpq";
+            "file" = "StarWarsExpansionv4.3.0.jar";
+            "hash" = "sha512-ya6O7XUPig7mruUr80kJ5QWXxM7f8QaQkrjMUbQGrnZfzZzozEhvlzoCZCExc/1MrUyakAQBUM36/d3wRFg+pg==";
+        };
     in {
         "jT71zwW0" = _jT71zwW0;
         "LEYOWy3p" = _LEYOWy3p;
@@ -164,7 +169,8 @@ let
         "2FRBxZ4l" = _2FRBxZ4l;
         "1FB0WSzY" = _1FB0WSzY;
         "3Mv0QYyp" = _3Mv0QYyp;
-        "forge-1.20.1" = _3Mv0QYyp;
+        "j0k3jGpq" = _j0k3jGpq;
+        "forge-1.20.1" = _j0k3jGpq;
         "pkg-1.0.0" = _jT71zwW0;
         "pkg-1.1.0" = _LEYOWy3p;
         "pkg-1.2.0" = _WWTUQ1ve;
@@ -192,7 +198,8 @@ let
         "pkg-4.0.0" = _2FRBxZ4l;
         "pkg-4.1.0" = _1FB0WSzY;
         "pkg-4.2.0" = _3Mv0QYyp;
-        "default" = _3Mv0QYyp;
+        "pkg-4.3.0" = _j0k3jGpq;
+        "default" = _j0k3jGpq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "star-wars-expansion";

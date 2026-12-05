@@ -96,6 +96,36 @@ let
             "file" = "stardew_fishing-fabric-26.2-3.8-fabric.jar";
             "hash" = "sha512-FGUCFb8dnV2ZfKtNHUjfVo5Ru2lnEY/tQByJb92PCXipn13//cZSWU0RutBtGvyKW3YOOS4ZmTLbE4QOVeZqow==";
         };
+        _hNfkOdKq = {
+            "id" = "hNfkOdKq";
+            "file" = "stardew_fishing-fabric-1.20.1-3.9.1-fabric.jar";
+            "hash" = "sha512-tP4NWqQQ1VR34TST2kDww6TfEcC96hbVCghi0eKLY9+O4lfvObmnQLmG9w/kNOxyXZn0qQNrd3iVsTw1sQNw5w==";
+        };
+        _7WwPYET0 = {
+            "id" = "7WwPYET0";
+            "file" = "stardew_fishing-fabric-1.21.1-3.8.1-fabric.jar";
+            "hash" = "sha512-nP7FNYDYBfYH9RkjpSNKHnDAsrLFQVaCEep6THGTZAH5xcOwRXOej3nfepn8Z0NZdsB6GFNtTT4D+hZtwdstwA==";
+        };
+        _siqzfTYF = {
+            "id" = "siqzfTYF";
+            "file" = "stardew_fishing-fabric-1.21.11-3.8.1-fabric.jar";
+            "hash" = "sha512-UEUMbWhv7len5+3Gql0gtEqOFoy8sANAOVFA8W7koP9mQYv2Z0GnamoKVM8sRc3fLLDEyRYztVdFjYe9x4demA==";
+        };
+        _6on3Fn1J = {
+            "id" = "6on3Fn1J";
+            "file" = "stardew_fishing-fabric-26.1.2-3.8.1-fabric.jar";
+            "hash" = "sha512-qN7wqzja0jBUgZWG9q73HSvBOWc1OP80Fn/r7S7ojEdzqtf25dpg+khAHkk6xcNXDKYDoD7Of/JztMdRs+HhcQ==";
+        };
+        _vdl2oAS8 = {
+            "id" = "vdl2oAS8";
+            "file" = "stardew_fishing-fabric-26.2-3.8.1-fabric.jar";
+            "hash" = "sha512-jtHQrLKB6yLTp88udzeTTwt3WGVY1bxvICka4hUeX7P0Ukcq8x1OplRnXvJArNXIPCFqd6s5aPWf10CtR34IcA==";
+        };
+        _d94xU6XH = {
+            "id" = "d94xU6XH";
+            "file" = "stardew_fishing-fabric-26.3-3.8.1-fabric.jar";
+            "hash" = "sha512-RrOtE2q3CYpOffMkC0XKxQTfl8xYAPb5i3NlSeYeCt48mul+ovaJ7+6wFpk6UOEnncBGmJhu1jEE94q1/R8ZDw==";
+        };
     in {
         "AYiWG3wn" = _AYiWG3wn;
         "XQeekL5O" = _XQeekL5O;
@@ -116,14 +146,21 @@ let
         "G8upiAmg" = _G8upiAmg;
         "aJRGyUqg" = _aJRGyUqg;
         "XsJDEYZb" = _XsJDEYZb;
-        "fabric-1.20.1" = _Beg8s2Yc;
+        "hNfkOdKq" = _hNfkOdKq;
+        "7WwPYET0" = _7WwPYET0;
+        "siqzfTYF" = _siqzfTYF;
+        "6on3Fn1J" = _6on3Fn1J;
+        "vdl2oAS8" = _vdl2oAS8;
+        "d94xU6XH" = _d94xU6XH;
+        "fabric-1.20.1" = _hNfkOdKq;
         "fabric-1.20.2" = _HWz0cRcl;
         "fabric-1.20.3" = _HWz0cRcl;
         "fabric-1.20.4" = _zBLq2IU0;
-        "fabric-26.1.2" = _aJRGyUqg;
-        "fabric-26.2" = _XsJDEYZb;
-        "fabric-1.21.11" = _G8upiAmg;
-        "fabric-1.21.1" = _a61kAyHY;
+        "fabric-26.1.2" = _6on3Fn1J;
+        "fabric-26.2" = _vdl2oAS8;
+        "fabric-1.21.11" = _siqzfTYF;
+        "fabric-1.21.1" = _7WwPYET0;
+        "fabric-26.3" = _d94xU6XH;
         "pkg-1.0.0" = _AYiWG3wn;
         "pkg-1.3" = _XQeekL5O;
         "pkg-1.3.1" = _HWz0cRcl;
@@ -132,7 +169,9 @@ let
         "pkg-3.7-fix-fabric" = _Se7YToHy;
         "pkg-3.9-fabric" = _Beg8s2Yc;
         "pkg-3.8-fabric" = _XsJDEYZb;
-        "default" = _XsJDEYZb;
+        "pkg-3.9.1-fabric" = _hNfkOdKq;
+        "pkg-3.8.1-fabric" = _d94xU6XH;
+        "default" = _d94xU6XH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stardew-fishing-fabric";

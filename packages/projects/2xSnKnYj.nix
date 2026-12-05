@@ -171,6 +171,16 @@ let
             "file" = "invisible-player-name-v3.1.2-paper.jar";
             "hash" = "sha512-rYCV4VaYFItkIg7Vs8UafSsM3+eg1qYo5Hy5egrRoX0S5+oCw+4J+8f6b4gRPsUlIWF0ZYUlBVNcS+ZOm8ZEEg==";
         };
+        _dJKzSsYP = {
+            "id" = "dJKzSsYP";
+            "file" = "invisible-player-name-v4.0.0+mc1.21.1.zip";
+            "hash" = "sha512-aexvIwk7FBS9FECjLBXH7JNANJKD9b4LyqW6RWaxEGKIOqajPXhHRDaMT/CbT8322wvDBK6YD6Yu7y4Jh0WKaA==";
+        };
+        _QFKSVOjD = {
+            "id" = "QFKSVOjD";
+            "file" = "invisible-player-name-v4.0.0+mc1.21.1.jar";
+            "hash" = "sha512-B6y7GOrFVHCUdiv7+HYRveRYMIQml2mvpgag6J7y8YYG/8jtRilea5cOYMo266oe9E7Hk1RLQ7D+FlUQzCcY2g==";
+        };
     in {
         "2I866NCN" = _2I866NCN;
         "vOJkzGAz" = _vOJkzGAz;
@@ -206,10 +216,12 @@ let
         "QNpLTVID" = _QNpLTVID;
         "skhEMBqz" = _skhEMBqz;
         "OQahB6t3" = _OQahB6t3;
+        "dJKzSsYP" = _dJKzSsYP;
+        "QFKSVOjD" = _QFKSVOjD;
         "datapack-1.20.5" = _2I866NCN;
         "datapack-1.20.6" = _2I866NCN;
         "datapack-1.21" = _yQtnkLS7;
-        "datapack-1.21.1" = _yQtnkLS7;
+        "datapack-1.21.1" = _dJKzSsYP;
         "datapack-1.21.2" = _yQtnkLS7;
         "datapack-1.21.3" = _yQtnkLS7;
         "datapack-1.21.4" = _yQtnkLS7;
@@ -228,7 +240,7 @@ let
         "fabric-1.20.5" = _vOJkzGAz;
         "fabric-1.20.6" = _vOJkzGAz;
         "fabric-1.21" = _msbkUl0u;
-        "fabric-1.21.1" = _msbkUl0u;
+        "fabric-1.21.1" = _QFKSVOjD;
         "fabric-1.21.2" = _msbkUl0u;
         "fabric-1.21.3" = _msbkUl0u;
         "fabric-1.21.4" = _msbkUl0u;
@@ -247,7 +259,7 @@ let
         "forge-1.20.5" = _vOJkzGAz;
         "forge-1.20.6" = _vOJkzGAz;
         "forge-1.21" = _msbkUl0u;
-        "forge-1.21.1" = _msbkUl0u;
+        "forge-1.21.1" = _QFKSVOjD;
         "forge-1.21.2" = _msbkUl0u;
         "forge-1.21.3" = _msbkUl0u;
         "forge-1.21.4" = _msbkUl0u;
@@ -266,7 +278,7 @@ let
         "quilt-1.20.5" = _vOJkzGAz;
         "quilt-1.20.6" = _vOJkzGAz;
         "quilt-1.21" = _msbkUl0u;
-        "quilt-1.21.1" = _msbkUl0u;
+        "quilt-1.21.1" = _QFKSVOjD;
         "quilt-1.21.2" = _msbkUl0u;
         "quilt-1.21.3" = _msbkUl0u;
         "quilt-1.21.4" = _msbkUl0u;
@@ -283,7 +295,7 @@ let
         "quilt-26.2" = _skhEMBqz;
         "quilt-26.3" = _skhEMBqz;
         "neoforge-1.21" = _msbkUl0u;
-        "neoforge-1.21.1" = _msbkUl0u;
+        "neoforge-1.21.1" = _QFKSVOjD;
         "neoforge-1.21.2" = _msbkUl0u;
         "neoforge-1.21.3" = _msbkUl0u;
         "neoforge-1.21.4" = _msbkUl0u;
@@ -342,7 +354,9 @@ let
         "pkg-v3.1.2" = _QNpLTVID;
         "pkg-v3.1.2+mod" = _skhEMBqz;
         "pkg-v3.1.2+plugin" = _OQahB6t3;
-        "default" = _OQahB6t3;
+        "pkg-v4.0.0+mc1.21.1" = _dJKzSsYP;
+        "pkg-v4.0.0+mc1.21.1+mod" = _QFKSVOjD;
+        "default" = _QFKSVOjD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "invisible-player-name";

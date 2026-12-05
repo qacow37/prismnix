@@ -641,6 +641,11 @@ let
             "file" = "litematica-printer-dev529.jar";
             "hash" = "sha512-2biyAR4I8lz/b2ZBez8bklJc7+f1d2p4xFv8XMuoHMTRH0Hs3LGUoMZvEJ5IjuWB+ePKXb2oOclyWD9jTS6I8A==";
         };
+        _7m0QAsFP = {
+            "id" = "7m0QAsFP";
+            "file" = "litematica-printer-Hana-r1.jar";
+            "hash" = "sha512-uaFo0i+T8BMGaQSJUQp4+TCvQXQAQOdte+T3TfFyqK7by1ah79Nx8rFgUi9zrDBtWVdMTSOMK9/Y7irpBgrfEA==";
+        };
     in {
         "iM0YFug1" = _iM0YFug1;
         "jcUSgzrI" = _jcUSgzrI;
@@ -770,6 +775,7 @@ let
         "GtvLDM5d" = _GtvLDM5d;
         "4cYl17K3" = _4cYl17K3;
         "pv7UumMY" = _pv7UumMY;
+        "7m0QAsFP" = _7m0QAsFP;
         "fabric-1.18.2" = _RFucyDlp;
         "fabric-1.19.4" = _RFucyDlp;
         "fabric-1.20.1" = _RFucyDlp;
@@ -787,12 +793,12 @@ let
         "fabric-1.21.8" = _RFucyDlp;
         "fabric-1.21.9" = _RFucyDlp;
         "fabric-1.21.10" = _RFucyDlp;
-        "fabric-1.21.11" = _pv7UumMY;
-        "fabric-26.1" = _pv7UumMY;
-        "fabric-26.1.1" = _pv7UumMY;
-        "fabric-26.1.2" = _pv7UumMY;
-        "fabric-26.2" = _pv7UumMY;
-        "fabric-26.3" = _pv7UumMY;
+        "fabric-1.21.11" = _7m0QAsFP;
+        "fabric-26.1" = _7m0QAsFP;
+        "fabric-26.1.1" = _7m0QAsFP;
+        "fabric-26.1.2" = _7m0QAsFP;
+        "fabric-26.2" = _7m0QAsFP;
+        "fabric-26.3" = _7m0QAsFP;
         "pkg-0.7.2.1-Hana-dev348" = _iM0YFug1;
         "pkg-0.7.2.1-Hana-beta21" = _jcUSgzrI;
         "pkg-0.7.2.1-Hana-dev377" = _QyyT6C7K;
@@ -921,7 +927,8 @@ let
         "pkg-Hana-Beta30" = _GtvLDM5d;
         "pkg-Hana-Dev528" = _4cYl17K3;
         "pkg-Hana-Dev529" = _pv7UumMY;
-        "default" = _pv7UumMY;
+        "pkg-Hana-r1" = _7m0QAsFP;
+        "default" = _7m0QAsFP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematica-printer-hana";

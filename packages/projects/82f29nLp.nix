@@ -321,6 +321,11 @@ let
             "file" = "madoku-craft-core-26.3-1.4.2-V1.jar";
             "hash" = "sha512-QIjWFsvmpYhf6g49ye2BN6bfuXFH/809zwF4iKT4RJihVIzW+4CiEMQkzSKVDWrJWFnDVBzJvZ9HrPLZOFaoKA==";
         };
+        _25mgNAM3 = {
+            "id" = "25mgNAM3";
+            "file" = "madoku-craft-core-26.3-1.4.3-V1.jar";
+            "hash" = "sha512-CEXdiMM9OrtF2UY3P0m9my9rds4wA1aKmMPgTTQ61w+yT+07CHOkqd7AxySLJraxAf/zbJyJ6jVPz5QCkVYZrA==";
+        };
     in {
         "eMHtpPkf" = _eMHtpPkf;
         "z3gsOXFw" = _z3gsOXFw;
@@ -386,12 +391,13 @@ let
         "XdoIE7aX" = _XdoIE7aX;
         "g0RKrTNL" = _g0RKrTNL;
         "mvaDr2sf" = _mvaDr2sf;
+        "25mgNAM3" = _25mgNAM3;
         "fabric-1.21.11" = _Nfc69ySL;
         "fabric-1.21.1" = _p9IvL5CW;
         "fabric-26.1" = _lKdj77Br;
         "fabric-26.1.2" = _mGxDG3IX;
         "fabric-26.2" = _eRpjC94j;
-        "fabric-26.3" = _mvaDr2sf;
+        "fabric-26.3" = _25mgNAM3;
         "pkg-1.0.0" = _eMHtpPkf;
         "pkg-1.0.1" = _z3gsOXFw;
         "pkg-1.0.2" = _RqlxzEiH;
@@ -447,7 +453,8 @@ let
         "pkg-26.3-1.4.0-V1" = _XdoIE7aX;
         "pkg-26.3-1.4.1-V1" = _g0RKrTNL;
         "pkg-26.3-1.4.2-V1" = _mvaDr2sf;
-        "default" = _mvaDr2sf;
+        "pkg-26.3-1.4.3-V1" = _25mgNAM3;
+        "default" = _25mgNAM3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "madoku-craft-core";

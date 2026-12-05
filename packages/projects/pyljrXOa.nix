@@ -786,6 +786,66 @@ let
             "file" = "diegesis-fabric-26.3-1.0.0-beta.21.jar";
             "hash" = "sha512-sZRGgD9axLPoLFl7IVhg9gFGIEIVZjNbwNlMsCYL8eL6D6Bnsb9YJBM5L2jIoWr2zVV6azOjviUhEkZgwokaFQ==";
         };
+        _zUrDWhLm = {
+            "id" = "zUrDWhLm";
+            "file" = "diegesis-forge-1.20.1-1.0.0-beta.22.jar";
+            "hash" = "sha512-53YpTS7Li2HBPK1/PM7HMvaFd+jBMpEiWWEMKhXKcZz1IK46y7xpkvwbOEatJWxCDRFRWxmzCfFsf4sI0IV4Ug==";
+        };
+        _WybUHlkr = {
+            "id" = "WybUHlkr";
+            "file" = "diegesis-fabric-1.20.1-1.0.0-beta.22.jar";
+            "hash" = "sha512-FtvX0eHYPUXwZUT8v0IRrHCSWza1emToUf8xybiNK6wEImGu9e8t6RmDfQ02Uw8lwmK1ZpA41pSrxaDuf/oxYA==";
+        };
+        _R6bIM7wE = {
+            "id" = "R6bIM7wE";
+            "file" = "diegesis-neoforge-1.21.1-1.0.0-beta.22.jar";
+            "hash" = "sha512-cPoJe8vQqZNEWrM0a2svXKbPK0iZa9baUEvlq3X2URg7psiV4OeOPK1D9yxr442FBoTISwxwwkemYMfy2UMxdQ==";
+        };
+        _LzsXfkYi = {
+            "id" = "LzsXfkYi";
+            "file" = "diegesis-fabric-1.21.1-1.0.0-beta.22.jar";
+            "hash" = "sha512-JbKSxbsIkeYh0n5THLCovh4Ip/GrORz7ChL27LRBQqTvXdUrl/SwppZ4HXCHVk3ImBwr6dZ4QYPk3zmCcGqscQ==";
+        };
+        _GeYAKi1O = {
+            "id" = "GeYAKi1O";
+            "file" = "diegesis-neoforge-1.21.11-1.0.0-beta.22.jar";
+            "hash" = "sha512-AXCu4k+dAUewDxa9SxBzpziHr/86vZWW+N0I2nwM/C9zKcCKH+qo6/JbwuuEpdn32CRmLOFc4ow2zCi4uBYj3w==";
+        };
+        _3pcszcJ2 = {
+            "id" = "3pcszcJ2";
+            "file" = "diegesis-fabric-1.21.11-1.0.0-beta.22.jar";
+            "hash" = "sha512-vtyShE957jo4oPyKJ+LKpGJ+K3JxNRcylkbZsSDgsqJgRMt30t/p6d24U04XlgieCuftqRaFYesEALTdbpcFNg==";
+        };
+        _4ZxhTu34 = {
+            "id" = "4ZxhTu34";
+            "file" = "diegesis-neoforge-26.1.2-1.0.0-beta.22.jar";
+            "hash" = "sha512-addHSF0Nu5Uj5NxXzFtq9WKWvyeExW/oqS8gKIeYoJqFFT4ro6kAy0KHDoivNSgwBKfhHf1Z1SUDnSd0cvnGWQ==";
+        };
+        _ucUglxRg = {
+            "id" = "ucUglxRg";
+            "file" = "diegesis-fabric-26.1.2-1.0.0-beta.22.jar";
+            "hash" = "sha512-jjm5NCZH4tOOoT5s3aMOKnu2FUq9/RubjMHBXyQ6QpEZUOVoftNKKtQ7JJk1f2dUJQkN0XSOeAPKwxuuT4EleA==";
+        };
+        _B64Jvnr8 = {
+            "id" = "B64Jvnr8";
+            "file" = "diegesis-neoforge-26.2-1.0.0-beta.22.jar";
+            "hash" = "sha512-2FPQuO+5wkldUW0et0dOzyiAjjadWc8GmBAeDeqFn9f4C68AwCiILz2v/DPeRkzFUr3FXoX4CO7NbROQitJr/A==";
+        };
+        _gWienY1U = {
+            "id" = "gWienY1U";
+            "file" = "diegesis-fabric-26.2-1.0.0-beta.22.jar";
+            "hash" = "sha512-xm3pVtHMDXZx6ivJ9YrqVVJ6yhT9eUAk8gWUF2bWEskvbCV05lZ+MKi0CPZvdpkyEduZlL6BJwG2lQ4rUgvaXQ==";
+        };
+        _ceb4aleg = {
+            "id" = "ceb4aleg";
+            "file" = "diegesis-neoforge-26.3-1.0.0-beta.22.jar";
+            "hash" = "sha512-PGyLqAsmL1+bGn3h2qAohlOr2IK4H4Yp26SRMGyLVdD4QMscC/MwrEL5LuBNa4CEEzglFY0iaEMnYmYxGbCVng==";
+        };
+        _A8xTqFND = {
+            "id" = "A8xTqFND";
+            "file" = "diegesis-fabric-26.3-1.0.0-beta.22.jar";
+            "hash" = "sha512-Ho3/2LnSo2Oo2B9qC3IBeZCgCqze/AoQEokFU/1kQ/FcMwqsUBxZBcDbbBRFjvCaUClpkrbxtFROAFL7EwLogQ==";
+        };
     in {
         "6JXKpNpM" = _6JXKpNpM;
         "TeHzPI3A" = _TeHzPI3A;
@@ -944,18 +1004,30 @@ let
         "lWVEXl44" = _lWVEXl44;
         "bUWf48p0" = _bUWf48p0;
         "VtVWUzAJ" = _VtVWUzAJ;
-        "fabric-1.20.1" = _wIXBdbs4;
-        "fabric-1.21.1" = _NuOFtmuW;
-        "fabric-26.3" = _VtVWUzAJ;
-        "fabric-1.21.11" = _KUuMOYde;
-        "fabric-26.1.2" = _8v31XBfB;
-        "fabric-26.2" = _lWVEXl44;
-        "forge-1.20.1" = _40kmjYC9;
-        "neoforge-1.21.1" = _BmVVo8me;
-        "neoforge-1.21.11" = _HYUecm0b;
-        "neoforge-26.1.2" = _jvaEfyBw;
-        "neoforge-26.2" = _4du5p6CJ;
-        "neoforge-26.3" = _bUWf48p0;
+        "zUrDWhLm" = _zUrDWhLm;
+        "WybUHlkr" = _WybUHlkr;
+        "R6bIM7wE" = _R6bIM7wE;
+        "LzsXfkYi" = _LzsXfkYi;
+        "GeYAKi1O" = _GeYAKi1O;
+        "3pcszcJ2" = _3pcszcJ2;
+        "4ZxhTu34" = _4ZxhTu34;
+        "ucUglxRg" = _ucUglxRg;
+        "B64Jvnr8" = _B64Jvnr8;
+        "gWienY1U" = _gWienY1U;
+        "ceb4aleg" = _ceb4aleg;
+        "A8xTqFND" = _A8xTqFND;
+        "fabric-1.20.1" = _WybUHlkr;
+        "fabric-1.21.1" = _LzsXfkYi;
+        "fabric-26.3" = _A8xTqFND;
+        "fabric-1.21.11" = _3pcszcJ2;
+        "fabric-26.1.2" = _ucUglxRg;
+        "fabric-26.2" = _gWienY1U;
+        "forge-1.20.1" = _zUrDWhLm;
+        "neoforge-1.21.1" = _R6bIM7wE;
+        "neoforge-1.21.11" = _GeYAKi1O;
+        "neoforge-26.1.2" = _4ZxhTu34;
+        "neoforge-26.2" = _B64Jvnr8;
+        "neoforge-26.3" = _ceb4aleg;
         "pkg-1.0.0-beta.8-fabric" = _6JXKpNpM;
         "pkg-1.0.0-beta.8-forge" = _TeHzPI3A;
         "pkg-1.0.0-beta.8+1.21.1-fabric" = _O8v5ZZBh;
@@ -1113,7 +1185,19 @@ let
         "pkg-1.0.0-beta.21+26.2-fabric" = _lWVEXl44;
         "pkg-1.0.0-beta.21+26.3-neoforge" = _bUWf48p0;
         "pkg-1.0.0-beta.21+26.3-fabric" = _VtVWUzAJ;
-        "default" = _VtVWUzAJ;
+        "pkg-1.0.0-beta.22-forge" = _zUrDWhLm;
+        "pkg-1.0.0-beta.22-fabric" = _WybUHlkr;
+        "pkg-1.0.0-beta.22+1.21.1-neoforge" = _R6bIM7wE;
+        "pkg-1.0.0-beta.22+1.21.1-fabric" = _LzsXfkYi;
+        "pkg-1.0.0-beta.22+1.21.11-neoforge" = _GeYAKi1O;
+        "pkg-1.0.0-beta.22+1.21.11-fabric" = _3pcszcJ2;
+        "pkg-1.0.0-beta.22+26.1.2-neoforge" = _4ZxhTu34;
+        "pkg-1.0.0-beta.22+26.1.2-fabric" = _ucUglxRg;
+        "pkg-1.0.0-beta.22+26.2-neoforge" = _B64Jvnr8;
+        "pkg-1.0.0-beta.22+26.2-fabric" = _gWienY1U;
+        "pkg-1.0.0-beta.22+26.3-neoforge" = _ceb4aleg;
+        "pkg-1.0.0-beta.22+26.3-fabric" = _A8xTqFND;
+        "default" = _A8xTqFND;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "diegesis-api";

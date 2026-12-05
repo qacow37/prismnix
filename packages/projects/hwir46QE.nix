@@ -296,6 +296,11 @@ let
             "file" = "GoodMC-Fabric-26.3-6.0.5f.jar";
             "hash" = "sha512-YBlMzTmHxhzN0oNFc4u4Y0JZVSN+7qpIu9dNgNaeyGql7tLeSkrLmMHMKwM+CxJg3BBgwAp7pPxD5Mwjt6RgMA==";
         };
+        _IOZl7TUn = {
+            "id" = "IOZl7TUn";
+            "file" = "GoodMC-Forge-1.20.1-2.1.3.jar";
+            "hash" = "sha512-RKHnGbhqkcP1a67Bm6cSfmBafoVk4IYUR27t7doaEgTgqTmfR31OXwL4BH2IoPqNsGqNrd7/raZ8lBLgw5S4PQ==";
+        };
     in {
         "xWn2Uva0" = _xWn2Uva0;
         "WSgpwSqe" = _WSgpwSqe;
@@ -356,9 +361,10 @@ let
         "WgNkHdpI" = _WgNkHdpI;
         "OBLmh9Mn" = _OBLmh9Mn;
         "8RM6MhR9" = _8RM6MhR9;
+        "IOZl7TUn" = _IOZl7TUn;
         "forge-1.12.2" = _HQKPAirH;
-        "forge-1.20.1" = _VE6Qxfij;
-        "neoforge-1.20.1" = _VE6Qxfij;
+        "forge-1.20.1" = _IOZl7TUn;
+        "neoforge-1.20.1" = _IOZl7TUn;
         "neoforge-26.2" = _cVQCM19l;
         "neoforge-26.3" = _OBLmh9Mn;
         "fabric-1.20.1" = _G6PTwK23;
@@ -424,7 +430,8 @@ let
         "pkg-5.0.5f" = _WgNkHdpI;
         "pkg-6.0.5" = _OBLmh9Mn;
         "pkg-6.0.5f" = _8RM6MhR9;
-        "default" = _8RM6MhR9;
+        "pkg-2.1.3" = _IOZl7TUn;
+        "default" = _IOZl7TUn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "goodmc-old-combat";

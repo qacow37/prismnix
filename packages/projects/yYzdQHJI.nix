@@ -3271,6 +3271,11 @@ let
             "file" = "integrateddynamics-26.1.2-neoforge-1.37.1-2455.jar";
             "hash" = "sha512-Xqvq9jgZLaaTcOcIWNyos+pyGcLhlc1F+e5Se8jx23WZnDQqKDWOFHDQ9lNKZ8YPr3N0SnlkuPZ2zAeBrKlDeg==";
         };
+        _taLRNheW = {
+            "id" = "taLRNheW";
+            "file" = "integrateddynamics-1.21.1-neoforge-1.39.1-2458.jar";
+            "hash" = "sha512-5zbpN7WFLKKa18E13YXjraHZWa6ZZC88QfrO+8HM5lcua14p0mLqv9TlD4UVdjmSfocfA9uHkg+hjHZkBnM1rQ==";
+        };
     in {
         "uoNGqKEf" = _uoNGqKEf;
         "RkIdm3Q5" = _RkIdm3Q5;
@@ -3926,6 +3931,7 @@ let
         "GhOcJc5U" = _GhOcJc5U;
         "UWD7Gtbo" = _UWD7Gtbo;
         "tjlMrCqW" = _tjlMrCqW;
+        "taLRNheW" = _taLRNheW;
         "forge-1.18.2" = _orW9jQa8;
         "forge-1.19" = _kRsde6xp;
         "forge-1.19.2" = _a7CDzUAl;
@@ -3934,7 +3940,7 @@ let
         "forge-1.20.1" = _mr4VKfPw;
         "neoforge-1.20.4" = _6VcBjsah;
         "neoforge-1.21" = _b8YCMqOp;
-        "neoforge-1.21.1" = _qimtbFIe;
+        "neoforge-1.21.1" = _taLRNheW;
         "neoforge-1.21.4" = _aKovvXY3;
         "neoforge-1.21.7" = _2928lRsl;
         "neoforge-1.21.8" = _JjQKiD4L;
@@ -4597,7 +4603,8 @@ let
         "pkg-26.1.2-1.37.1" = _GhOcJc5U;
         "pkg-26.3-1.33.4-2454" = _UWD7Gtbo;
         "pkg-26.1.2-1.37.1-2455" = _tjlMrCqW;
-        "default" = _tjlMrCqW;
+        "pkg-1.21.1-1.39.1-2458" = _taLRNheW;
+        "default" = _taLRNheW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-dynamics";

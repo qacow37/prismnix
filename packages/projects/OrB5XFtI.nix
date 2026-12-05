@@ -826,6 +826,11 @@ let
             "file" = "CustomMachinery-neoforge-1.21.1-0.10.78.jar";
             "hash" = "sha512-apMdcHeimy8gT4icTXo7TRBvw4D78FyRxhI4PWsbCfcVG3IT/qQ5GSxiPRxwv2sMsnBiRHmjSPDYD18lSM7ngw==";
         };
+        _dJ5OUcf6 = {
+            "id" = "dJ5OUcf6";
+            "file" = "CustomMachinery-neoforge-1.21.1-0.10.79.jar";
+            "hash" = "sha512-xPbfllv94HSU+A6vC/GD+oyw4e3GatMr4kSo4imSh17J96WrAhX75rI7EEYAS88aQs6VTryzGMXZOXGvAD6u5A==";
+        };
     in {
         "5Z9zNa5p" = _5Z9zNa5p;
         "UX3IQtLz" = _UX3IQtLz;
@@ -992,12 +997,13 @@ let
         "yAfcEbug" = _yAfcEbug;
         "r7U49Pjk" = _r7U49Pjk;
         "Aib9euX8" = _Aib9euX8;
+        "dJ5OUcf6" = _dJ5OUcf6;
         "forge-1.18.2" = _rMreUzEa;
         "forge-1.19.2" = _xyUH9p0p;
         "fabric-1.18.2" = _KFZamGKx;
         "fabric-1.19.2" = _Cnrk4fz0;
         "neoforge-1.21" = _CK9aNyfU;
-        "neoforge-1.21.1" = _Aib9euX8;
+        "neoforge-1.21.1" = _dJ5OUcf6;
         "pkg-0.6.4" = _5Z9zNa5p;
         "pkg-1.18.2-0.6.5" = _UX3IQtLz;
         "pkg-1.18.2-0.6.6" = _2O1tLbqk;
@@ -1124,7 +1130,8 @@ let
         "pkg-1.21.1-0.10.76" = _yAfcEbug;
         "pkg-1.21.1-0.10.77" = _r7U49Pjk;
         "pkg-1.21.1-0.10.78" = _Aib9euX8;
-        "default" = _Aib9euX8;
+        "pkg-1.21.1-0.10.79" = _dJ5OUcf6;
+        "default" = _dJ5OUcf6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-machinery";

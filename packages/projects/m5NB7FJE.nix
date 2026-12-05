@@ -226,6 +226,11 @@ let
             "file" = "polydex-1.11.0+26.3-rc-1.jar";
             "hash" = "sha512-aWCX+njsuDZcp+rwLSXUG2aX+EO1BbeBVYm6xD/Fts7bpTqIpi/Ao2uLKEhis/5G+q+M1wNjBZ6U9c4wDLBn/A==";
         };
+        _RMaxKduT = {
+            "id" = "RMaxKduT";
+            "file" = "polydex-1.12.0+26.4-rc-1.jar";
+            "hash" = "sha512-d60cZtchb2XPbrn02nABZJ+50Swzzd6duP2/VtNc3FK1QRl+u7mFPr1jiySS6BxZyijRAHto3j9E9z7v+Iy08Q==";
+        };
     in {
         "QU3ZPyie" = _QU3ZPyie;
         "Uboahezf" = _Uboahezf;
@@ -272,6 +277,7 @@ let
         "nJfwsPHL" = _nJfwsPHL;
         "wqzSxvmz" = _wqzSxvmz;
         "hUejnkI9" = _hUejnkI9;
+        "RMaxKduT" = _RMaxKduT;
         "fabric-1.18.1" = _BfN58MTQ;
         "fabric-1.18.2" = _ueU91TVD;
         "fabric-1.19-rc2" = _ONMS73uG;
@@ -317,6 +323,7 @@ let
         "fabric-26.2" = _wqzSxvmz;
         "fabric-26.3-rc-1" = _hUejnkI9;
         "fabric-26.3" = _hUejnkI9;
+        "fabric-26.4-rc-1" = _RMaxKduT;
         "quilt-1.18.2" = _ueU91TVD;
         "quilt-1.19-rc2" = _ONMS73uG;
         "quilt-1.19" = _aZjqomaV;
@@ -397,7 +404,8 @@ let
         "pkg-1.9.3+26.1.2" = _nJfwsPHL;
         "pkg-1.10.0+26.2-rc-2" = _wqzSxvmz;
         "pkg-1.11.0+26.3-rc-1" = _hUejnkI9;
-        "default" = _hUejnkI9;
+        "pkg-1.12.0+26.4-rc-1" = _RMaxKduT;
+        "default" = _RMaxKduT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polydex";

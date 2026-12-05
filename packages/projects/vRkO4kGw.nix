@@ -1761,6 +1761,11 @@ let
             "file" = "Saros-Money-Mod-Fabric-26.2-4.4.8.jar";
             "hash" = "sha512-27yOsHCAT0ArL1MgPHKWaLDvubnT1YklQ+MslFeUYN+IoAMydDpIO6BpD/G4sYyJ3PsgOGv1msds19CIXc+USQ==";
         };
+        _UVqBvE4L = {
+            "id" = "UVqBvE4L";
+            "file" = "Saros-Money-Mod-Forge-1.16.5-3.9.3.jar";
+            "hash" = "sha512-PKRyO9JrhXh8vFF9bg6IK3fnziZUfEkDk0cKVDt6/S+aPtAd3kBQjGp0HhtvJY81htf/xD/wn8EWy4VOyH2gUw==";
+        };
     in {
         "NyoxzR7E" = _NyoxzR7E;
         "7XWyr56E" = _7XWyr56E;
@@ -2114,8 +2119,9 @@ let
         "brJ2eLAK" = _brJ2eLAK;
         "xcO7Nicq" = _xcO7Nicq;
         "vHUJyD65" = _vHUJyD65;
+        "UVqBvE4L" = _UVqBvE4L;
         "forge-1.12.2" = _6bjSCCl8;
-        "forge-1.16.5" = _mGi7B4Dp;
+        "forge-1.16.5" = _UVqBvE4L;
         "forge-1.18.2" = _d6t8omOg;
         "forge-1.19.2" = _RIg9mCZv;
         "forge-1.19.4" = _WZCDdLuv;
@@ -2279,7 +2285,8 @@ let
         "pkg-4.4.11" = _xcO7Nicq;
         "pkg-3.6.7" = _P2mVOEUe;
         "pkg-3.8.8" = _brJ2eLAK;
-        "default" = _vHUJyD65;
+        "pkg-3.9.3" = _UVqBvE4L;
+        "default" = _UVqBvE4L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-money";

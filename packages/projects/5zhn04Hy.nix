@@ -191,6 +191,11 @@ let
             "file" = "Opticores-v1.1.3.0+26.x-alpha.1-fabric.jar";
             "hash" = "sha512-a7/QptIfQHUwMww6aHjx0hJjvmEgZLBvDPl/EIgj0Jr1+FMEUAG7aTWKmeZZ97zQylB+cnYoNcmsjNSqPkpq2g==";
         };
+        _EalvuRNs = {
+            "id" = "EalvuRNs";
+            "file" = "Opticores-v1.1.3.0+26.x-alpha.2-fabric.jar";
+            "hash" = "sha512-QHLa/XLQg1N6N5TkhmeS9z7oRz306vWiFu+ljsc8rmhW7VJf3PRcma2fy9mkL7gCqptxJHjGD3k2RLOEW1OJEA==";
+        };
     in {
         "ASCVXdTN" = _ASCVXdTN;
         "xt4XTsZc" = _xt4XTsZc;
@@ -230,6 +235,7 @@ let
         "XEugpX02" = _XEugpX02;
         "UHj4fKuw" = _UHj4fKuw;
         "UnZ2q3kB" = _UnZ2q3kB;
+        "EalvuRNs" = _EalvuRNs;
         "neoforge-1.21.1" = _sdoLjZoP;
         "neoforge-1.21.2" = _sdoLjZoP;
         "neoforge-1.21.3" = _sdoLjZoP;
@@ -273,11 +279,11 @@ let
         "fabric-1.21.9" = _tpXamHyq;
         "fabric-1.21.10" = _tpXamHyq;
         "fabric-1.21.11" = _tpXamHyq;
-        "fabric-26.1" = _UnZ2q3kB;
-        "fabric-26.1.1" = _UnZ2q3kB;
-        "fabric-26.1.2" = _UnZ2q3kB;
-        "fabric-26.2" = _UnZ2q3kB;
-        "fabric-26.3" = _UnZ2q3kB;
+        "fabric-26.1" = _EalvuRNs;
+        "fabric-26.1.1" = _EalvuRNs;
+        "fabric-26.1.2" = _EalvuRNs;
+        "fabric-26.2" = _EalvuRNs;
+        "fabric-26.3" = _EalvuRNs;
         "fabric-1.20.1" = _79B2RlvL;
         "fabric-1.20.2" = _79B2RlvL;
         "fabric-1.20.3" = _79B2RlvL;
@@ -310,7 +316,8 @@ let
         "pkg-v1.1.2.1+26.x" = _XEugpX02;
         "pkg-v1.1.2.2+26.x-fabric" = _UHj4fKuw;
         "pkg-v1.1.3.0+26.x-alpha.1-fabric" = _UnZ2q3kB;
-        "default" = _UnZ2q3kB;
+        "pkg-v1.1.3.0+26.x-alpha.2-fabric" = _EalvuRNs;
+        "default" = _EalvuRNs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "opticores";

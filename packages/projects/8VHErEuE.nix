@@ -26,19 +26,26 @@ let
             "file" = "ypfundamentals-1.1.7.1.jar";
             "hash" = "sha512-mm0pYqjrj9TNuZ4e4WT9PdNdsdKbNOLNnUh9dWQvWfK4knpP7yZT62OLTGPHM9x96rYEmGSHj5cSqL8NdWgrnw==";
         };
+        _xlQaJwZS = {
+            "id" = "xlQaJwZS";
+            "file" = "ypfundamentals-1.1.8.jar";
+            "hash" = "sha512-4C6iNnDUVxH+MkilM+yqA4NK55sipMHi8XNZFUXY1ipC+Uvx86AdxsuofhgWw4qcUsGXzwTfnvIcdsQAo7uqlA==";
+        };
     in {
         "tR7KlcaT" = _tR7KlcaT;
         "nCuJIGT8" = _nCuJIGT8;
         "Zyj7X5Nt" = _Zyj7X5Nt;
         "PpDGHa8B" = _PpDGHa8B;
         "ZesFD8Ja" = _ZesFD8Ja;
-        "neoforge-1.21.1" = _ZesFD8Ja;
+        "xlQaJwZS" = _xlQaJwZS;
+        "neoforge-1.21.1" = _xlQaJwZS;
         "pkg-1.1.4" = _tR7KlcaT;
         "pkg-1.1.5" = _nCuJIGT8;
         "pkg-1.1.6" = _Zyj7X5Nt;
         "pkg-1.1.7" = _PpDGHa8B;
         "pkg-1.1.7.1" = _ZesFD8Ja;
-        "default" = _ZesFD8Ja;
+        "pkg-1.1.8" = _xlQaJwZS;
+        "default" = _xlQaJwZS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fundamental-principles-irons-spells-addon";
