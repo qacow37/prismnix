@@ -91,6 +91,31 @@ let
             "file" = "onechunkblocks-fabric-1.21.4.jar";
             "hash" = "sha512-zQX+9oWaRvrPuEgNxwHHDOpLHzLOebuEcW2MvA7VOByDomqLnjnP4CvnYLtrkWE37vq7YCIh42Hsh0DcVs+TdQ==";
         };
+        _YvWm01N9 = {
+            "id" = "YvWm01N9";
+            "file" = "onechunkblocks-1.0.9+fabric-26.1.jar";
+            "hash" = "sha512-nJFS3zvRSghIUp0mFcVhRWHrM2CJ8IYnzWzDFQ7pai2Pqlh8M7GM/3TmXVXeGUJ6RcaALd3oFearM3O82t4Z9Q==";
+        };
+        _xx0Z2haM = {
+            "id" = "xx0Z2haM";
+            "file" = "onechunkblocks-1.0.9+fabric-26.1.1.jar";
+            "hash" = "sha512-Sl3vqRkLyqU2F6o+K7pZ80oJsyhwpSVRTEMUZj9V2CPRCQQJU+LUfZmu+OVnrCHqXNQRkrTNnEYEOZ+J9g52aw==";
+        };
+        _xtzUA0Wp = {
+            "id" = "xtzUA0Wp";
+            "file" = "onechunkblocks-1.0.9+fabric-26.1.2.jar";
+            "hash" = "sha512-zKdJD8y4uyfE9/HkH1ftqeDAABJ/FVbwC3SoctehuCoeJEcfZ7umJSa/BD7ApQ2SPl7rhKVGY+5xCfqSsdpsDA==";
+        };
+        _hOJN4Ov3 = {
+            "id" = "hOJN4Ov3";
+            "file" = "onechunkblocks-1.0.9+fabric-26.2.jar";
+            "hash" = "sha512-MvvMJjK4lV5GjX9hFBn9qbDVW0hmctCrmlfLGVYrJN6p6ZiPD/bQulifHgRCbtTcaC1pBBNmqtVcbitB/ptE2Q==";
+        };
+        _k9safYXW = {
+            "id" = "k9safYXW";
+            "file" = "onechunkblocks-1.0.9+fabric-26.3.jar";
+            "hash" = "sha512-Xsuf6uoS4z0zkbVmKcPUUYcCubuy7TlX0TbocAfaXvAaI8nLJ8zSyJ5F+D7zCQIsip034Z/aFUMcNS1SL1HWUA==";
+        };
     in {
         "YiyBSku0" = _YiyBSku0;
         "PxSvDLMd" = _PxSvDLMd;
@@ -110,6 +135,11 @@ let
         "iIoxL1z5" = _iIoxL1z5;
         "NVCnriz0" = _NVCnriz0;
         "3dtD9NKR" = _3dtD9NKR;
+        "YvWm01N9" = _YvWm01N9;
+        "xx0Z2haM" = _xx0Z2haM;
+        "xtzUA0Wp" = _xtzUA0Wp;
+        "hOJN4Ov3" = _hOJN4Ov3;
+        "k9safYXW" = _k9safYXW;
         "fabric-1.21.11" = _4W84cWuw;
         "fabric-1.16.5" = _HLz2KXq5;
         "fabric-1.17.1" = _49AJnN29;
@@ -120,6 +150,11 @@ let
         "fabric-1.20.6" = _iIoxL1z5;
         "fabric-1.21.1" = _NVCnriz0;
         "fabric-1.21.4" = _3dtD9NKR;
+        "fabric-26.1" = _YvWm01N9;
+        "fabric-26.1.1" = _xx0Z2haM;
+        "fabric-26.1.2" = _xtzUA0Wp;
+        "fabric-26.2" = _hOJN4Ov3;
+        "fabric-26.3" = _k9safYXW;
         "pkg-1.0.0" = _YiyBSku0;
         "pkg-1.0.2" = _PxSvDLMd;
         "pkg-1.0.3" = _LZzm1B2y;
@@ -138,7 +173,12 @@ let
         "pkg-1.0.9+1.20.6" = _iIoxL1z5;
         "pkg-1.0.9+1.21.1" = _NVCnriz0;
         "pkg-1.0.9+1.21.4" = _3dtD9NKR;
-        "default" = _3dtD9NKR;
+        "pkg-1.0.9+fabric-26.1" = _YvWm01N9;
+        "pkg-1.0.9+fabric-26.1.1" = _xx0Z2haM;
+        "pkg-1.0.9+fabric-26.1.2" = _xtzUA0Wp;
+        "pkg-1.0.9+fabric-26.2" = _hOJN4Ov3;
+        "pkg-1.0.9+fabric-26.3" = _k9safYXW;
+        "default" = _k9safYXW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "one-chunk-blocks";

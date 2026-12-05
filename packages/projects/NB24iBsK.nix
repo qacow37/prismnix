@@ -316,6 +316,26 @@ let
             "file" = "ppe_essentials-fabric-26.1.2-26.3-1.10.0.jar";
             "hash" = "sha512-hrnCaU7/nrhPCygWd4ykqzO3quuwd2GAO27HNBurLl1N2XJwjYEV4SolpXz56BNk5wZaUmF401q1mxhEsvlD5Q==";
         };
+        _E3vO6xA8 = {
+            "id" = "E3vO6xA8";
+            "file" = "ppe_essentials-neoforge-1.21.1-1.10.1.jar";
+            "hash" = "sha512-XDgXeMeIyj3RcHW+jm/Qe5uvh2gVx25Ffoo/c+V4ZVEKXPbXJ/6a1rgtnBdbY5sVPcF1vlvHKsV6XeqFvgo6hw==";
+        };
+        _TOwoR7xi = {
+            "id" = "TOwoR7xi";
+            "file" = "ppe_essentials-fabric-1.21.1-1.10.1.jar";
+            "hash" = "sha512-WvOabo7xAj/U4zgB03EMGCPCgcyZuUGICJDkcPAPsRY2P9oErfXr7K+hLstpzmsgPtVcE1Kd82s95pF5IkhGBg==";
+        };
+        _ihTqLzKg = {
+            "id" = "ihTqLzKg";
+            "file" = "ppe_essentials-neoforge-26.1.2-26.3-1.10.1.jar";
+            "hash" = "sha512-bEFIWfp0UCbc2K3YcY6Dpr5c6aSSKVB7i5Ddc4bx0GRsZS78Ip8Kyp56uBJqth+kS6DsY7qXTHI0I/plho3+Rg==";
+        };
+        _ul6opuY0 = {
+            "id" = "ul6opuY0";
+            "file" = "ppe_essentials-fabric-26.1.2-26.3-1.10.1.jar";
+            "hash" = "sha512-LqumyoSLpxEcVkzG5+yvbeP/F8mt+JKD/yt7V9B1GyEEVFmWN0Iq+KQT2aa+WEH5lSIPCoDhH7iQcVMgwxHOTA==";
+        };
     in {
         "AkJvxj2P" = _AkJvxj2P;
         "JTrWQVCX" = _JTrWQVCX;
@@ -380,16 +400,20 @@ let
         "rHZGtTO8" = _rHZGtTO8;
         "Ut3uaZkV" = _Ut3uaZkV;
         "uGCoFjaK" = _uGCoFjaK;
-        "neoforge-1.21.1" = _BKZZvqMS;
+        "E3vO6xA8" = _E3vO6xA8;
+        "TOwoR7xi" = _TOwoR7xi;
+        "ihTqLzKg" = _ihTqLzKg;
+        "ul6opuY0" = _ul6opuY0;
+        "neoforge-1.21.1" = _E3vO6xA8;
         "neoforge-1.21.11" = _y5NNlexO;
-        "neoforge-26.1.2" = _Ut3uaZkV;
-        "neoforge-26.3" = _Ut3uaZkV;
-        "neoforge-26.2" = _Ut3uaZkV;
-        "fabric-1.21.1" = _rHZGtTO8;
+        "neoforge-26.1.2" = _ihTqLzKg;
+        "neoforge-26.3" = _ihTqLzKg;
+        "neoforge-26.2" = _ihTqLzKg;
+        "fabric-1.21.1" = _TOwoR7xi;
         "fabric-1.21.11" = _nKUt0QF1;
-        "fabric-26.1.2" = _uGCoFjaK;
-        "fabric-26.3" = _uGCoFjaK;
-        "fabric-26.2" = _uGCoFjaK;
+        "fabric-26.1.2" = _ul6opuY0;
+        "fabric-26.3" = _ul6opuY0;
+        "fabric-26.2" = _ul6opuY0;
         "pkg-1.1.1" = _AkJvxj2P;
         "pkg-1.2.0" = _zhMooA9o;
         "pkg-1.3.0" = _Die48EnF;
@@ -404,7 +428,8 @@ let
         "pkg-1.9.1" = _qCBla6SP;
         "pkg-1.9.2" = _zHvKiqMi;
         "pkg-1.10.0" = _uGCoFjaK;
-        "default" = _uGCoFjaK;
+        "pkg-1.10.1" = _ul6opuY0;
+        "default" = _ul6opuY0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ppe-essentials";

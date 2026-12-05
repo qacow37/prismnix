@@ -26,21 +26,29 @@ let
             "file" = "RainbowChristmas-1.0.2+1.21.1.jar";
             "hash" = "sha512-Uma+qZeDzYwzzYcCgyTSqwsPHBMi7fVhh01eeXlt0euBc5FWXjKPtzrLTN3kggocRnI2nDpnJ8M9ohWjE4Ww/g==";
         };
+        _u0Fbbfee = {
+            "id" = "u0Fbbfee";
+            "file" = "RainbowChristmas-1.1.0+26.1.jar";
+            "hash" = "sha512-Od/YIwgN+zfZwUv4RFkaDVVmxn3wDbIaYNVn7skkqC72MGc7a9Ck0OnJENpE7Z4uggHBDUDME9T+xIf788swvg==";
+        };
     in {
         "uB2yBSDB" = _uB2yBSDB;
         "z76FWqLr" = _z76FWqLr;
         "Vn0gntW7" = _Vn0gntW7;
         "vkXOAyId" = _vkXOAyId;
         "sv49zrhJ" = _sv49zrhJ;
+        "u0Fbbfee" = _u0Fbbfee;
         "fabric-1.20.1" = _vkXOAyId;
         "fabric-1.21.4" = _Vn0gntW7;
         "fabric-1.21.1" = _sv49zrhJ;
+        "fabric-26.1.2" = _u0Fbbfee;
         "pkg-1.0.0" = _uB2yBSDB;
         "pkg-1.0.1+1.21.4" = _z76FWqLr;
         "pkg-1.0.2+1.21.4" = _Vn0gntW7;
         "pkg-1.0.2+1.20.1" = _vkXOAyId;
         "pkg-1.0.2+1.21.1" = _sv49zrhJ;
-        "default" = _sv49zrhJ;
+        "pkg-1.1.0+26.1" = _u0Fbbfee;
+        "default" = _u0Fbbfee;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rainbow-christmas";

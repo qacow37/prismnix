@@ -311,6 +311,41 @@ let
             "file" = "footsteps-trail 1.5.5 26.3-neoforge.jar";
             "hash" = "sha512-15NvPpCBzwNy0u4asXaAWS4cdhS7L9Wdm8nc5IzsC44k4cPXZgTL0NExj3gtvpg3Rcna52olDzssebRyWa7r2w==";
         };
+        _gjzmtxYK = {
+            "id" = "gjzmtxYK";
+            "file" = "footsteps-trail 1.5.6 1.12.2-forge.jar";
+            "hash" = "sha512-rvZtd3MiZrISp2rVHb+haTKDoY4WeThxVUVJkUnufTjW9QTbjUmC9iCHDRDyhGsafmGXacojhxCwf8xhIjoyNw==";
+        };
+        _yLa6Tdk9 = {
+            "id" = "yLa6Tdk9";
+            "file" = "footsteps-trail 1.5.6 1.20.1-fabric.jar";
+            "hash" = "sha512-eQf0CJqcQjdHPbSxjfXZJfwQZBPPlwrCZdMGf31JZFEg8HpdqRh0UYhSnozAxVH7K3g4arVbPpkYGJobIKo7aA==";
+        };
+        _fdu1iXXR = {
+            "id" = "fdu1iXXR";
+            "file" = "footsteps-trail 1.5.6 1.20.1-forge.jar";
+            "hash" = "sha512-dFqaRcxbZEimnMWWQ1PBgmEYD+lFSxdfem8PkWdhi40Q+cad184Z7V+VBwBXYHzE0HyCJl6rPgC1gIIvqEDhWA==";
+        };
+        _cZWbcaHq = {
+            "id" = "cZWbcaHq";
+            "file" = "footsteps-trail 1.5.6 1.21.1-fabric.jar";
+            "hash" = "sha512-uD28pWp3iE/QVeOdYAUCjVpZTt8LSnf8SC6lkFKIRJZD/VtkpTQVv4ZCp5Es7rJOqodjX0cZV0ew/1yKiPAvZA==";
+        };
+        _Pa2DiPOT = {
+            "id" = "Pa2DiPOT";
+            "file" = "footsteps-trail 1.5.6 1.21.1-neoforge.jar";
+            "hash" = "sha512-QN6i464+G7V7tqUqfOPQ+s2o0U6g5PBTBQzepqKsjJdefZrssn+pWM1Q9ilH/M6wRfbDS1tAJVF53RAPbz0bMw==";
+        };
+        _W9Jm4UYO = {
+            "id" = "W9Jm4UYO";
+            "file" = "footsteps-trail 1.5.6 26.3-fabric.jar";
+            "hash" = "sha512-IJgSguqSMehiUoU+efJFn6AYklJ/3P9blpVwgkI6T/aR1GEu9xzJG5XPFgQPYaoKesaS6J8BKqPHgWQgs1+n1w==";
+        };
+        _h6BRPNWb = {
+            "id" = "h6BRPNWb";
+            "file" = "footsteps-trail 1.5.6 26.3-neoforge.jar";
+            "hash" = "sha512-fF1jafMcnsolWYBn6xDVlAj78ywYItDjY24RziHUsd/a/IbucxroaDYbvX1UzO3ZPKKietRz0HexxhG2r9Jisw==";
+        };
     in {
         "9hus7yGh" = _9hus7yGh;
         "zp59p3oa" = _zp59p3oa;
@@ -374,7 +409,14 @@ let
         "ZdnqMmmZ" = _ZdnqMmmZ;
         "TgPOnnK2" = _TgPOnnK2;
         "SMkZys4g" = _SMkZys4g;
-        "fabric-1.20.1" = _Dy6Kqgcd;
+        "gjzmtxYK" = _gjzmtxYK;
+        "yLa6Tdk9" = _yLa6Tdk9;
+        "fdu1iXXR" = _fdu1iXXR;
+        "cZWbcaHq" = _cZWbcaHq;
+        "Pa2DiPOT" = _Pa2DiPOT;
+        "W9Jm4UYO" = _W9Jm4UYO;
+        "h6BRPNWb" = _h6BRPNWb;
+        "fabric-1.20.1" = _yLa6Tdk9;
         "fabric-1.20.2" = _SL2qbEuI;
         "fabric-1.20.3" = _SL2qbEuI;
         "fabric-1.20.4" = _SL2qbEuI;
@@ -386,11 +428,11 @@ let
         "fabric-1.19.4" = _LOSN6uAD;
         "fabric-26.1.2" = _B6cAqmLL;
         "fabric-26.2" = _ObxDHknu;
-        "fabric-26.3" = _TgPOnnK2;
-        "fabric-1.21.1" = _a7uo3GxJ;
-        "forge-1.20.1" = _C0q2qf3C;
+        "fabric-26.3" = _W9Jm4UYO;
+        "fabric-1.21.1" = _cZWbcaHq;
+        "forge-1.20.1" = _fdu1iXXR;
         "forge-1.21.11" = _jy3bzWGf;
-        "forge-1.12.2" = _qmVzY4vv;
+        "forge-1.12.2" = _gjzmtxYK;
         "forge-1.20.2" = _Lzk7DQbh;
         "forge-1.20.3" = _Lzk7DQbh;
         "forge-1.20.4" = _Lzk7DQbh;
@@ -399,8 +441,8 @@ let
         "forge-26.1.2" = _9cp9jg9O;
         "forge-26.2" = _XVewL2Ww;
         "neoforge-26.2" = _wUJV8iRN;
-        "neoforge-26.3" = _SMkZys4g;
-        "neoforge-1.21.1" = _ZdnqMmmZ;
+        "neoforge-26.3" = _h6BRPNWb;
+        "neoforge-1.21.1" = _Pa2DiPOT;
         "pkg-1.0.0" = _6k5LikxM;
         "pkg-1.1.0" = _CGNvUxBT;
         "pkg-1.2.0" = _vauNkNA3;
@@ -431,7 +473,14 @@ let
         "pkg-1.5.5+1.21.1-neoforge" = _ZdnqMmmZ;
         "pkg-1.5.5+26.3-fabric" = _TgPOnnK2;
         "pkg-1.5.5+26.3-neoforge" = _SMkZys4g;
-        "default" = _SMkZys4g;
+        "pkg-1.5.6+1.12.2-forge" = _gjzmtxYK;
+        "pkg-1.5.6+1.20.1-fabric" = _yLa6Tdk9;
+        "pkg-1.5.6+1.20.1-forge" = _fdu1iXXR;
+        "pkg-1.5.6+1.21.1-fabric" = _cZWbcaHq;
+        "pkg-1.5.6+1.21.1-neoforge" = _Pa2DiPOT;
+        "pkg-1.5.6+26.3-fabric" = _W9Jm4UYO;
+        "pkg-1.5.6+26.3-neoforge" = _h6BRPNWb;
+        "default" = _h6BRPNWb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "footsteps-trail";

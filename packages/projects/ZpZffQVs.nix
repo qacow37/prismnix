@@ -266,6 +266,16 @@ let
             "file" = "rosegoldequipment-neoforge-26.2-1.11.0.jar";
             "hash" = "sha512-ipg0iq+isRnRhp3vqa3cSUMzE3MotMlS24mvvLsbROFrDmEzOg9XIDvASjan9nUb0rzubMZGN/x5QBfFggikDg==";
         };
+        _MTq5Zzkf = {
+            "id" = "MTq5Zzkf";
+            "file" = "rosegoldequipment-neoforge-26.1-1.11.0.jar";
+            "hash" = "sha512-ND9YCLJRztA0Cdw1yME26Al7WRADSRDcoDlmd0AuVPjc1V5azTnnBjAQ+jO82ZmpL2sl4+jtiKWkzLFPtQMZLQ==";
+        };
+        _QsDlCbIn = {
+            "id" = "QsDlCbIn";
+            "file" = "rosegoldequipment-fabric-26.3-1.11.0.jar";
+            "hash" = "sha512-flqkeDha66CbZjChjAGYzEYhzu/Gyl3zG9k9Mn81NZzczVdBrgtvAEEHgqa810EBX9McR0rZPCpSoVv0sVthSw==";
+        };
     in {
         "EmjDGQDc" = _EmjDGQDc;
         "sqYxoxu9" = _sqYxoxu9;
@@ -320,6 +330,8 @@ let
         "cWc4FHdP" = _cWc4FHdP;
         "PhYCbQFr" = _PhYCbQFr;
         "RSaDKvII" = _RSaDKvII;
+        "MTq5Zzkf" = _MTq5Zzkf;
+        "QsDlCbIn" = _QsDlCbIn;
         "fabric-1.20" = _uswiNwoW;
         "fabric-1.20.1" = _uswiNwoW;
         "fabric-1.21" = _XZMlToRo;
@@ -330,7 +342,7 @@ let
         "fabric-1.21.9" = _LLEI8jcf;
         "fabric-1.21.10" = _LLEI8jcf;
         "fabric-1.21.11" = _6XT656hw;
-        "fabric-26.3" = _KZzdP8Hf;
+        "fabric-26.3" = _QsDlCbIn;
         "fabric-26.1.2" = _L1puyFwI;
         "fabric-26.2" = _VmWvGAzW;
         "neoforge-1.21" = _a1qbn1Fo;
@@ -341,9 +353,11 @@ let
         "neoforge-1.21.8" = _O8BtkiBe;
         "neoforge-1.21.9" = _O8BtkiBe;
         "neoforge-1.21.10" = _O8BtkiBe;
-        "neoforge-26.1.2" = _kXaWtdlU;
+        "neoforge-26.1.2" = _MTq5Zzkf;
         "neoforge-26.2" = _RSaDKvII;
         "neoforge-26.3" = _PhYCbQFr;
+        "neoforge-26.1.1" = _MTq5Zzkf;
+        "neoforge-26.1" = _MTq5Zzkf;
         "forge-1.20" = _2Lkp0yEw;
         "forge-1.20.1" = _2Lkp0yEw;
         "pkg-1.0" = _EmjDGQDc;
@@ -373,8 +387,8 @@ let
         "pkg-1.8.1" = _NOfemtcD;
         "pkg-1.8.9" = _LLEI8jcf;
         "pkg-1.10.0" = _cWc4FHdP;
-        "pkg-1.11.0" = _RSaDKvII;
-        "default" = _RSaDKvII;
+        "pkg-1.11.0" = _QsDlCbIn;
+        "default" = _QsDlCbIn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rose-gold-equipment";

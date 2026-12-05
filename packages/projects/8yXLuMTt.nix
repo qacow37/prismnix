@@ -131,6 +131,21 @@ let
             "file" = "litematica-easy-place-fix-plus-1.0.22+1.21.11.jar";
             "hash" = "sha512-HU25ma0u+ZBtvysNt2YYRW6nlY5w2YP7uUBEg8PMJYWbPj2KPHqjnQxTMj3Yc7L1AvszIKTrwVa97rqeUrziHw==";
         };
+        _SKAIPtVJ = {
+            "id" = "SKAIPtVJ";
+            "file" = "litematica-easy-place-fix-plus-1.0.23+26.3.jar";
+            "hash" = "sha512-tVU9VDeFfRTr2L41EmFaSkAZifzpozNe+VBwhBRvP4Gyp3u4yA5G42Z2nV8dIArL4v8GB3n4EbIRDwtNNYgMCQ==";
+        };
+        _tmmsq3Kh = {
+            "id" = "tmmsq3Kh";
+            "file" = "litematica-easy-place-fix-plus-1.0.23+26.2.jar";
+            "hash" = "sha512-deqgAO44vi7FTZDWyL6Qql/mz2X2pwZ1TDEtyiOGi1M1f7CbvtKGnHEHgqdNTTgBlzZqJRXqyz/MdjvPhTeVtw==";
+        };
+        _M5IjJAv8 = {
+            "id" = "M5IjJAv8";
+            "file" = "litematica-easy-place-fix-plus-1.0.23+1.21.11.jar";
+            "hash" = "sha512-7keSYw7faXQPLaMcqTHF8fsQ68Qt1u0bdOD+1OS5AwjHuBwltBJykVYzVY7Swu6vfYRFAvzF/yyE09dOmLeDeg==";
+        };
     in {
         "XQm1wGPV" = _XQm1wGPV;
         "mzQ6OnHm" = _mzQ6OnHm;
@@ -158,9 +173,12 @@ let
         "EzzTTtqg" = _EzzTTtqg;
         "HRXzROh2" = _HRXzROh2;
         "D0PBF6pB" = _D0PBF6pB;
-        "fabric-26.2" = _HRXzROh2;
-        "fabric-26.3" = _EzzTTtqg;
-        "fabric-1.21.11" = _D0PBF6pB;
+        "SKAIPtVJ" = _SKAIPtVJ;
+        "tmmsq3Kh" = _tmmsq3Kh;
+        "M5IjJAv8" = _M5IjJAv8;
+        "fabric-26.2" = _tmmsq3Kh;
+        "fabric-26.3" = _SKAIPtVJ;
+        "fabric-1.21.11" = _M5IjJAv8;
         "pkg-1.0+26.2" = _XQm1wGPV;
         "pkg-1.0.1+26.2" = _mzQ6OnHm;
         "pkg-1.0.2+26.2" = _lHaKi0AG;
@@ -187,7 +205,10 @@ let
         "pkg-1.0.22+26.3" = _EzzTTtqg;
         "pkg-1.0.22+26.2" = _HRXzROh2;
         "pkg-1.0.22+1.21.11" = _D0PBF6pB;
-        "default" = _D0PBF6pB;
+        "pkg-1.0.23+26.3" = _SKAIPtVJ;
+        "pkg-1.0.23+26.2" = _tmmsq3Kh;
+        "pkg-1.0.23+1.21.11" = _M5IjJAv8;
+        "default" = _M5IjJAv8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easyplacefixplus";

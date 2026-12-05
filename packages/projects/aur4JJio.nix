@@ -86,6 +86,26 @@ let
             "file" = "creeperconfetti-fabric-26.1.2-5.0.0.jar";
             "hash" = "sha512-IUWuNjMER1/3PALXjpVKBl3QHD7rPVXX9BAmKgfAa1BQ/sEz5W/jWP66QH1gpzJba5c4jAr9x+tAjl9a24nOGA==";
         };
+        _UgEnutUT = {
+            "id" = "UgEnutUT";
+            "file" = "creeperconfetti-fabric-26.1.2-5.0.2.jar";
+            "hash" = "sha512-qjNbLLl/HseUjufAJIXFykzUGboYIB5x3Ko97iLNl+r0afbPY9p8YAAJai4Ehyt0g2c7xn6grLuFSP/4E5qOwA==";
+        };
+        _T2BrJLw5 = {
+            "id" = "T2BrJLw5";
+            "file" = "creeperconfetti-neoforge-26.1.2-5.0.2.jar";
+            "hash" = "sha512-ILU/hz8t4zGuDYDjZyzvjB0n5A0ixy+n1N/uToNOnsCLC/D/Y2Bb+zzDyX1doQcfoF6qY6mZJOUdswG5auXRtw==";
+        };
+        _nqRqe74z = {
+            "id" = "nqRqe74z";
+            "file" = "creeperconfetti-fabric-26.2-5.1.0.jar";
+            "hash" = "sha512-nrPlHgpqlK2DpBs4GreIgzWDtRcM/q7MS9fnDiaMSAsBXBKRrRXJqcn/PHDq7vlLaRP5fvnZAJEZ9NqEhxQgqg==";
+        };
+        _9d60wONC = {
+            "id" = "9d60wONC";
+            "file" = "creeperconfetti-neoforge-26.2-5.1.0.jar";
+            "hash" = "sha512-nBemc1+J9x8UMz9woo4go32zwsGLNxk5+r31yBqnVWIgOFkdjJWVIwsiQSucUUVh7oHBUR4nsXbfBsyUt+SrAw==";
+        };
     in {
         "ALJ9hjmz" = _ALJ9hjmz;
         "bEhLBtC2" = _bEhLBtC2;
@@ -104,6 +124,10 @@ let
         "2gJUJx7V" = _2gJUJx7V;
         "xwv9DXfX" = _xwv9DXfX;
         "jmDBEZTz" = _jmDBEZTz;
+        "UgEnutUT" = _UgEnutUT;
+        "T2BrJLw5" = _T2BrJLw5;
+        "nqRqe74z" = _nqRqe74z;
+        "9d60wONC" = _9d60wONC;
         "forge-1.18.2" = _ALJ9hjmz;
         "forge-1.17.1" = _bEhLBtC2;
         "forge-1.16.5" = _v7vgtTVP;
@@ -119,8 +143,10 @@ let
         "forge-1.7.10" = _RBGtUCyk;
         "forge-1.19.2" = _2DG2nztl;
         "forge-1.19.3" = _2gJUJx7V;
-        "neoforge-26.1.2" = _xwv9DXfX;
-        "fabric-26.1.2" = _jmDBEZTz;
+        "neoforge-26.1.2" = _T2BrJLw5;
+        "neoforge-26.2" = _9d60wONC;
+        "fabric-26.1.2" = _UgEnutUT;
+        "fabric-26.2" = _nqRqe74z;
         "pkg-3.11" = _ALJ9hjmz;
         "pkg-3.9" = _bEhLBtC2;
         "pkg-3.7" = _v7vgtTVP;
@@ -136,7 +162,11 @@ let
         "pkg-4.0" = _2DG2nztl;
         "pkg-4.1" = _2gJUJx7V;
         "pkg-5.0.0" = _jmDBEZTz;
-        "default" = _jmDBEZTz;
+        "pkg-5.0.2-fabric" = _UgEnutUT;
+        "pkg-5.0.2-neoforge" = _T2BrJLw5;
+        "pkg-5.1.0-fabric" = _nqRqe74z;
+        "pkg-5.1.0-neoforge" = _9d60wONC;
+        "default" = _9d60wONC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "creeper-confetti";

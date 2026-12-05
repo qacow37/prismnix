@@ -26,24 +26,31 @@ let
             "file" = "DeadSun-1.4.1-universal.jar";
             "hash" = "sha512-HnD2W2iKvuz+6dA/1R862pVAiSidFBirNiaQHFLhFVowGSZygixipPTqbMHk/bsgOg/T2LhOttHs//Bt2xmrrg==";
         };
+        _RmK9oaiC = {
+            "id" = "RmK9oaiC";
+            "file" = "DeadSun-1.5.0-universal.jar";
+            "hash" = "sha512-pRICRyo4DhFcIg0Fk2dmxEBIF0uHcQMy4dr0Nt+5MjNvF3mSnr72G9IFPmsea2K4aWauXJB5m2HoLN67o498+Q==";
+        };
     in {
         "cycaZlJp" = _cycaZlJp;
         "OIHr8Vgv" = _OIHr8Vgv;
         "X5FSQFPg" = _X5FSQFPg;
         "UrDNcWgK" = _UrDNcWgK;
         "Q70OAqHb" = _Q70OAqHb;
-        "fabric-26.2" = _Q70OAqHb;
-        "fabric-26.3" = _Q70OAqHb;
-        "fabric-26.1.2" = _Q70OAqHb;
-        "neoforge-26.2" = _Q70OAqHb;
-        "neoforge-26.3" = _Q70OAqHb;
-        "neoforge-26.1.2" = _Q70OAqHb;
+        "RmK9oaiC" = _RmK9oaiC;
+        "fabric-26.2" = _RmK9oaiC;
+        "fabric-26.3" = _RmK9oaiC;
+        "fabric-26.1.2" = _RmK9oaiC;
+        "neoforge-26.2" = _RmK9oaiC;
+        "neoforge-26.3" = _RmK9oaiC;
+        "neoforge-26.1.2" = _RmK9oaiC;
         "pkg-1.1.0" = _cycaZlJp;
         "pkg-1.2.0" = _OIHr8Vgv;
         "pkg-1.3.0" = _X5FSQFPg;
         "pkg-1.4.0" = _UrDNcWgK;
         "pkg-1.4.1" = _Q70OAqHb;
-        "default" = _Q70OAqHb;
+        "pkg-1.5.0" = _RmK9oaiC;
+        "default" = _RmK9oaiC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dead-sun-zombie-apocalypse";

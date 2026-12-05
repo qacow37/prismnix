@@ -3341,6 +3341,26 @@ let
             "file" = "Roundabout-forge-1.20.1-3.7.7.jar";
             "hash" = "sha512-ilUa0uVhSc4Qoxbg+SLfhHU7TLtAWfNuL48JhN0RfRYOxYGvQV20n/frOtlhY9YK9KC7MguR/JpABx9mXoUx2w==";
         };
+        _zFU88vD3 = {
+            "id" = "zFU88vD3";
+            "file" = "Roundabout-fabric-1.20.1-3.7.8.jar";
+            "hash" = "sha512-Hxh8W0AhgTZRVy8WkkqYls3l0/DSxO+F/ytst43QA/JOwAoJs534L0FK4ES0SWXWtx9owtwqALV9DB8bvEQZtg==";
+        };
+        _qaDGaQnM = {
+            "id" = "qaDGaQnM";
+            "file" = "Roundabout-forge-1.20.1-3.7.8.jar";
+            "hash" = "sha512-eyVW1/gZaizMqN65sUbGZr3aosELdhQh0BShGsUP1RwjVouN8kZtQWle03qaPqTr4jslhoOv948y/GNJgfBfbA==";
+        };
+        _C84g7b7L = {
+            "id" = "C84g7b7L";
+            "file" = "Roundabout-fabric-1.20.1-3.7.9.jar";
+            "hash" = "sha512-+knHKor/9eP9xDahQfKW9hg4u1ezKysz/Ex+KdSZC3el9hh1Tilef9xnYtbSeTRZk0Z10IxTNsj6aeJGzQ/Zvw==";
+        };
+        _F8RUELD7 = {
+            "id" = "F8RUELD7";
+            "file" = "Roundabout-forge-1.20.1-3.7.9.jar";
+            "hash" = "sha512-k8OKCuDSDT0yAjhcGvltqJquTvVYLIcSSPseZwr/TpB9uOsYvCxb1udwuCoaB/DO+YmCJFbdCsOncunDxQMadA==";
+        };
     in {
         "IBC5eZVT" = _IBC5eZVT;
         "hu49wVYJ" = _hu49wVYJ;
@@ -4010,8 +4030,12 @@ let
         "2ubXyZ4Q" = _2ubXyZ4Q;
         "YPo1AkBR" = _YPo1AkBR;
         "CtFuNVeh" = _CtFuNVeh;
-        "fabric-1.20.1" = _YPo1AkBR;
-        "forge-1.20.1" = _CtFuNVeh;
+        "zFU88vD3" = _zFU88vD3;
+        "qaDGaQnM" = _qaDGaQnM;
+        "C84g7b7L" = _C84g7b7L;
+        "F8RUELD7" = _F8RUELD7;
+        "fabric-1.20.1" = _C84g7b7L;
+        "forge-1.20.1" = _F8RUELD7;
         "forge-1.20.2" = _f749OaVt;
         "forge-1.20.3" = _f749OaVt;
         "forge-1.20.4" = _f749OaVt;
@@ -4358,7 +4382,9 @@ let
         "pkg-3.7.5" = _WZ9G4lUl;
         "pkg-3.7.6" = _2ubXyZ4Q;
         "pkg-3.7.7" = _CtFuNVeh;
-        "default" = _CtFuNVeh;
+        "pkg-3.7.8" = _qaDGaQnM;
+        "pkg-3.7.9" = _F8RUELD7;
+        "default" = _F8RUELD7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "roundabout_the_jojo_mod";

@@ -391,6 +391,21 @@ let
             "file" = "guardvillagers-5.0.0-26.3.0.jar";
             "hash" = "sha512-OELW5qhe9HxKwmyTAqrmBH96Vypnv43YZl2POgZO0lJJVX0U1PnebG4fHeUREbdiAiW9CvO3c82znQPEtcLY9Q==";
         };
+        _3G7fXdVB = {
+            "id" = "3G7fXdVB";
+            "file" = "guardvillagers-5.0.1-26.3.0.jar";
+            "hash" = "sha512-B6jG7nrNozqNyjEVoyfJKfjXPGFL3Pvw+Tx3JCJotmJaxl9UfG/EjqDwzCcesfx7aqnF08BdePcbRKW74XrukQ==";
+        };
+        _MOpy8RE8 = {
+            "id" = "MOpy8RE8";
+            "file" = "guardvillagers-1.20.1-1.6.20.jar";
+            "hash" = "sha512-PFphpdEuGG2/nudsI6sSPkJbzqCCjwTBsHzaMbFTaIryaykiqCdt0MJR88QBnqynFdWRkBqAg345wUX8XYqnmg==";
+        };
+        _zRqiO7Nj = {
+            "id" = "zRqiO7Nj";
+            "file" = "guardvillagers-2.4.13-1.21.1.jar";
+            "hash" = "sha512-zcHNkh8pHodBMDJO6O3yI7uO6hjII5lVaIxVoWHPTtqyc3B/naTIUukqF5Pkgphn3lrVZLAouPOAu4rZGSm7vw==";
+        };
     in {
         "pBMhXHpy" = _pBMhXHpy;
         "FDyptF3C" = _FDyptF3C;
@@ -470,13 +485,16 @@ let
         "JyXugpy2" = _JyXugpy2;
         "Ps38kmGN" = _Ps38kmGN;
         "ERmvcx9l" = _ERmvcx9l;
+        "3G7fXdVB" = _3G7fXdVB;
+        "MOpy8RE8" = _MOpy8RE8;
+        "zRqiO7Nj" = _zRqiO7Nj;
         "forge-1.19" = _pBMhXHpy;
         "forge-1.19.1" = _pBMhXHpy;
         "forge-1.19.2" = _ZXYzy1iR;
         "forge-1.19.3" = _tgvSxMbz;
         "forge-1.19.4" = _cwxNfyOe;
         "forge-1.20" = _d6rBM4Cg;
-        "forge-1.20.1" = _zCzBkn3R;
+        "forge-1.20.1" = _MOpy8RE8;
         "forge-1.20.2" = _e2O5TKqU;
         "forge-1.18.2" = _MUAGK1gz;
         "forge-1.16.5" = _7XuY8OQc;
@@ -484,14 +502,14 @@ let
         "neoforge-1.20.2" = _HaGxOuRA;
         "neoforge-1.20.4" = _wXjGQwVf;
         "neoforge-1.20.5" = _kKMVQLRQ;
-        "neoforge-1.20.1" = _zCzBkn3R;
+        "neoforge-1.20.1" = _MOpy8RE8;
         "neoforge-1.21" = _DuHKrjPX;
-        "neoforge-1.21.1" = _JyXugpy2;
+        "neoforge-1.21.1" = _zRqiO7Nj;
         "neoforge-26.1" = _FIHOh4yU;
         "neoforge-26.1.1" = _FIHOh4yU;
         "neoforge-26.1.2" = _i6QBWBEQ;
         "neoforge-26.2" = _Ps38kmGN;
-        "neoforge-26.3" = _ERmvcx9l;
+        "neoforge-26.3" = _3G7fXdVB;
         "pkg-1.5.1" = _pBMhXHpy;
         "pkg-1.5.2" = _FDyptF3C;
         "pkg-1.5.3" = _h74EaSxg;
@@ -568,7 +586,10 @@ let
         "pkg-2.4.12" = _JyXugpy2;
         "pkg-4.0.4" = _Ps38kmGN;
         "pkg-5.0.0" = _ERmvcx9l;
-        "default" = _ERmvcx9l;
+        "pkg-5.0.1" = _3G7fXdVB;
+        "pkg-1.6.20" = _MOpy8RE8;
+        "pkg-2.4.13" = _zRqiO7Nj;
+        "default" = _zRqiO7Nj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "guard-villagers";

@@ -76,6 +76,11 @@ let
             "file" = "drinkingflask-4.0.5+mc26.3.jar";
             "hash" = "sha512-uFQm7LXdxR0K+NALg5EtCqwo+s59UPTC7WttTrIUZ4VVhbzCc1T6Xba3eT7qINkITlYKfCW1B9bVvTnbUNuwZw==";
         };
+        _HV39wa47 = {
+            "id" = "HV39wa47";
+            "file" = "drinkingflask-4.0.5+mc26.4.jar";
+            "hash" = "sha512-JrvNriODpdDIjztU4kFTrvj4Ug6DquPU1VDWfjHjj4vMLPV7dKcd4P1xCo16MhusmUapNQy1dI/eV7QaMF1yTA==";
+        };
     in {
         "VP61l4BL" = _VP61l4BL;
         "UpbdpZmh" = _UpbdpZmh;
@@ -92,6 +97,7 @@ let
         "6zwdjp0m" = _6zwdjp0m;
         "1utvEsn3" = _1utvEsn3;
         "KiJ9nnOx" = _KiJ9nnOx;
+        "HV39wa47" = _HV39wa47;
         "fabric-1.20.1" = _9e0fxjiR;
         "fabric-1.20.2" = _9e0fxjiR;
         "fabric-1.20.3" = _9e0fxjiR;
@@ -112,6 +118,7 @@ let
         "fabric-26.2" = _1utvEsn3;
         "fabric-26.3-rc-3" = _KiJ9nnOx;
         "fabric-26.3" = _KiJ9nnOx;
+        "fabric-26.4-rc-1" = _HV39wa47;
         "quilt-1.20.1" = _9e0fxjiR;
         "quilt-1.20.2" = _9e0fxjiR;
         "quilt-1.20.3" = _9e0fxjiR;
@@ -131,7 +138,8 @@ let
         "pkg-4.0.5+mc26.1" = _6zwdjp0m;
         "pkg-4.0.5+mc26.2" = _1utvEsn3;
         "pkg-4.0.5+mc26.3" = _KiJ9nnOx;
-        "default" = _KiJ9nnOx;
+        "pkg-4.0.5+mc26.4" = _HV39wa47;
+        "default" = _HV39wa47;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "drinking-flask";

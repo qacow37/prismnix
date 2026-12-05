@@ -506,6 +506,11 @@ let
             "file" = "tcc-1.5.7-1.21.1.jar";
             "hash" = "sha512-Xm2Jv7cgvVc7b/Mg9oXHllfsKU1BZ391ThgUuQz/AvwLqKSD6mxT6VViM5UsXtXYWLBohQcsb6CTERI4K+QguQ==";
         };
+        _pfFTAB3U = {
+            "id" = "pfFTAB3U";
+            "file" = "tcc-1.5.7fix-1.20.1.jar";
+            "hash" = "sha512-4Ik3u1A/QBmR/TxIlrft4i3f/7BzDd5sgJVeSjiyvHJOCPKhe8AhloHZdhnL7qIpa45GS7N7NcsN1YN9y8Qc7w==";
+        };
     in {
         "ex6ht5ox" = _ex6ht5ox;
         "i2FfW8mz" = _i2FfW8mz;
@@ -608,7 +613,8 @@ let
         "Unmm31zg" = _Unmm31zg;
         "oTuP3xyB" = _oTuP3xyB;
         "MsiQrtJp" = _MsiQrtJp;
-        "forge-1.20.1" = _oTuP3xyB;
+        "pfFTAB3U" = _pfFTAB3U;
+        "forge-1.20.1" = _pfFTAB3U;
         "neoforge-1.21.1" = _MsiQrtJp;
         "pkg-1.0.8" = _i2FfW8mz;
         "pkg-1.0.9" = _gK9beQxL;
@@ -709,7 +715,8 @@ let
         "pkg-1.5.6hotfix-1.21.1" = _Unmm31zg;
         "pkg-1.5.7-1.20.1" = _oTuP3xyB;
         "pkg-1.5.7-1.21.1" = _MsiQrtJp;
-        "default" = _MsiQrtJp;
+        "pkg-1.5.7fix-1.20.1" = _pfFTAB3U;
+        "default" = _pfFTAB3U;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "taczcurios";

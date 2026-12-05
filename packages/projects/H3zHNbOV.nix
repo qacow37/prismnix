@@ -66,6 +66,21 @@ let
             "file" = "ProtectedArea-1.1.0.jar";
             "hash" = "sha512-mrA1WCGX/ynTiBfojTJbTJU0fuiKu3hObeYYzTmOeOHbNEXHz1aiHbXjdAWQUzTalUQXU99gFcVibndJEFTwYA==";
         };
+        _wmUAVUXv = {
+            "id" = "wmUAVUXv";
+            "file" = "ProtectedArea-fabric-1.21.1-1.1.1.jar";
+            "hash" = "sha512-EkF9fouRN8HMkCSkvBtUr2i//C0VGsYcvOdBMCt4qowakASjURWrkx5Z72832Y75wOQdOqVp5QCfzgQhOFupiw==";
+        };
+        _YnNlBhbc = {
+            "id" = "YnNlBhbc";
+            "file" = "ProtectedArea-neoforge-1.21.1-1.1.1.jar";
+            "hash" = "sha512-lFgcX1x2nMC1iScvEModUrcD7MW4mrFfYr+WczToF+SHfrUyszJrHleQTEYfSmoqaiIEKeT2l9VCDRjQB/9aQA==";
+        };
+        _1N0VO9Nt = {
+            "id" = "1N0VO9Nt";
+            "file" = "ProtectedArea-forge-1.21.1-1.1.1.jar";
+            "hash" = "sha512-f1vIYWBo87b+4U0ulGBxHQ4sTai+T6E9TNCgt0HwF6I6WxWnBXUIRejlRWy6t1OTElCxdd9Zg7qmEJtm2XKivQ==";
+        };
     in {
         "xTe75d4w" = _xTe75d4w;
         "gaiS56uE" = _gaiS56uE;
@@ -80,8 +95,11 @@ let
         "K8YCdRod" = _K8YCdRod;
         "923dwsKE" = _923dwsKE;
         "nxGEBRNH" = _nxGEBRNH;
-        "fabric-1.21" = _nxGEBRNH;
-        "fabric-1.21.1" = _nxGEBRNH;
+        "wmUAVUXv" = _wmUAVUXv;
+        "YnNlBhbc" = _YnNlBhbc;
+        "1N0VO9Nt" = _1N0VO9Nt;
+        "fabric-1.21" = _wmUAVUXv;
+        "fabric-1.21.1" = _wmUAVUXv;
         "fabric-1.21.2" = _xTe75d4w;
         "fabric-1.21.3" = _xTe75d4w;
         "fabric-1.21.4" = _xTe75d4w;
@@ -92,6 +110,9 @@ let
         "fabric-1.21.9" = _xTe75d4w;
         "fabric-1.21.10" = _xTe75d4w;
         "fabric-1.21.11" = _xTe75d4w;
+        "neoforge-1.21.1" = _YnNlBhbc;
+        "forge-1.21.1" = _1N0VO9Nt;
+        "forge-1.21" = _1N0VO9Nt;
         "pkg-1.0.1" = _gaiS56uE;
         "pkg-1.0.2" = _c9uhqXvO;
         "pkg-1.0.3" = _MgROcG1I;
@@ -101,7 +122,10 @@ let
         "pkg-1.0.8" = _K8YCdRod;
         "pkg-1.0.9" = _923dwsKE;
         "pkg-1.1.0" = _nxGEBRNH;
-        "default" = _nxGEBRNH;
+        "pkg-1.1.1-fabric" = _wmUAVUXv;
+        "pkg-1.1.1-neoforge" = _YnNlBhbc;
+        "pkg-1.1.1-forge" = _1N0VO9Nt;
+        "default" = _1N0VO9Nt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "protectedarea";

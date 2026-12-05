@@ -681,6 +681,16 @@ let
             "file" = "Satsu_iron_man_addon-3.12.0.jar";
             "hash" = "sha512-nYQNk7SPceh0w9yPS3S6vZ81Mf7M1PeB6zvAHqCXKn9q0kEMhcctrVYMVwCD0MvZkW3fs6t1djkMfsc+WATN5w==";
         };
+        _NhSKnsVJ = {
+            "id" = "NhSKnsVJ";
+            "file" = "Satsu_iron_man_addon-3.13.0.jar";
+            "hash" = "sha512-DJaOIpag5YQtArYpa4jrMX2lv6HErziW0LAr2k/8pi2L2qqn+WeHELJezv/0yfb9pXjv97PTCELv8qmjrUzNrA==";
+        };
+        _hnuDm2rw = {
+            "id" = "hnuDm2rw";
+            "file" = "Satsu_iron_man_addon-3.13.1.jar";
+            "hash" = "sha512-YmCcN4TBwseibVu8mOFPAHUDG3vufiaHaFrVdNd3/Eu0FflmvJqe56H6p2TmFiwls2pM0IiVmbhk+xkzJ6MWnw==";
+        };
     in {
         "x4Pwhgad" = _x4Pwhgad;
         "iWS5WdPk" = _iWS5WdPk;
@@ -818,8 +828,10 @@ let
         "pMmg4HNi" = _pMmg4HNi;
         "DwzXAGwo" = _DwzXAGwo;
         "DzUWhNh5" = _DzUWhNh5;
+        "NhSKnsVJ" = _NhSKnsVJ;
+        "hnuDm2rw" = _hnuDm2rw;
         "fabric-1.20.1" = _6PqTi057;
-        "forge-1.20.1" = _DzUWhNh5;
+        "forge-1.20.1" = _hnuDm2rw;
         "pkg-2.0.0" = _x4Pwhgad;
         "pkg-2.2.3" = _iWS5WdPk;
         "pkg-2.2.4" = _gS9d08ps;
@@ -912,7 +924,9 @@ let
         "pkg-3.11.0" = _pMmg4HNi;
         "pkg-3.11.2" = _DwzXAGwo;
         "pkg-3.12.0" = _DzUWhNh5;
-        "default" = _DzUWhNh5;
+        "pkg-3.13.0" = _NhSKnsVJ;
+        "pkg-3.13.1" = _hnuDm2rw;
+        "default" = _hnuDm2rw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "satsu-iron-man-addon";

@@ -121,6 +121,66 @@ let
             "file" = "Hyrule_Terrors-fabric-2.4.1-1.20.1.jar";
             "hash" = "sha512-4TUkzC7zS+mK1FG9JhMrKHQqurrshDgnNfVbGWf0s5ZfN8Kar3k0UZZl4Df4s3LnLKn/XnU9uBkAA9DZoHfxdA==";
         };
+        _XV5dRphi = {
+            "id" = "XV5dRphi";
+            "file" = "Hyrule_Terrors-fabric-2.5.0-1.21.1.jar";
+            "hash" = "sha512-869gd1IcuwIhELDRQlkx7wh0rz5bf68C2ZtgB8qn5sWO5440gw/zszp464yyLGqiF1mCLoSveEECdeb96SLVZw==";
+        };
+        _z2JE6Nqo = {
+            "id" = "z2JE6Nqo";
+            "file" = "Hyrule_Terrors-neoforge-2.5.0-1.21.1.jar";
+            "hash" = "sha512-RH2+pHUAoVtQFLfjSR5atx6gP6gvNWYWawJydRyw1VlmqZyQR+N+zZijsB893EEaNL9HaTiK+1aoaS74xOmwRQ==";
+        };
+        _NFXCZz2J = {
+            "id" = "NFXCZz2J";
+            "file" = "Hyrule_Terrors-forge-2.5.0-1.20.1.jar";
+            "hash" = "sha512-/sOo9/enZtUxe1aU/WbmhMP4pSSiuXEpaGzmSC5soQNrI1G5sdnSzaq81oeugmNV7KJ6qh7kp58Eu27QacxTNw==";
+        };
+        _Pkq2O6je = {
+            "id" = "Pkq2O6je";
+            "file" = "Hyrule_Terrors-fabric-2.5.0-1.20.1.jar";
+            "hash" = "sha512-oZgndwOObaCDPAP5KS4tZROV7XpN4+6BtWOyN55H/vZBE4hTr+LELvzIxeq95jbTCSmurtyKjo3ZW7i0ioDZcA==";
+        };
+        _cAhaMSTm = {
+            "id" = "cAhaMSTm";
+            "file" = "Hyrule_Terrors-neoforge-2.6.0-1.21.1.jar";
+            "hash" = "sha512-CNczOnNqS2ZsjAFBY9Icv1MKaAvi5r+gzSEQJhxqFJPeF/T3Hw1EGKqXPRaBYBym+myRbbZXXO4OT2kAUKMiUw==";
+        };
+        _WfNWiw58 = {
+            "id" = "WfNWiw58";
+            "file" = "Hyrule_Terrors-fabric-2.6.0-1.21.1.jar";
+            "hash" = "sha512-lXGnGiwsTJ2pTD5EeCmuhNLWeSUib+pH/D7xJ00RvmMD6x4FNNLjNoED1gJMdOvribmJoEcVt7lN9wI/zxnTrA==";
+        };
+        _F1B6us4d = {
+            "id" = "F1B6us4d";
+            "file" = "Hyrule_Terrors-forge-2.6.0-1.20.1.jar";
+            "hash" = "sha512-gb1OTt8GXuZ1UukwXA7cV/qnzv4c/iTjy4s7/qjC+8rXy//aB6leVjU8ckdzbKuHQ+e2iqjvCPru84RoiLEysA==";
+        };
+        _yY78cLBA = {
+            "id" = "yY78cLBA";
+            "file" = "Hyrule_Terrors-fabric-2.6.0-1.20.1.jar";
+            "hash" = "sha512-lLd9BTdmCPwWSf8pkKj0DK4Nf4MQ3wm+bECtx40x8/buXFPYvvoBrVQjd5xMXHCaxzZHQZahNXgSr9xSpZ5ZTg==";
+        };
+        _mVulHW5J = {
+            "id" = "mVulHW5J";
+            "file" = "Hyrule_Terrors-fabric-2.7.0-1.21.1.jar";
+            "hash" = "sha512-7t5TpPodfTIChvCCm/QU1/4zGkUtQf89CFZTCSrz40kWVYKUblrNHUkrQGPcfSM0mmqpCyBKJ+f4Ei3CDcSPMw==";
+        };
+        _GLLMZLJQ = {
+            "id" = "GLLMZLJQ";
+            "file" = "Hyrule_Terrors-neoforge-2.7.0-1.21.1.jar";
+            "hash" = "sha512-9aNzeh3m6GsF2VlWYPSluzZQ9ZzIw2oPcNHgRDuxNxzqduMmWGRkVuRiEQWKI0pXsZj+LkVf8VNlwgPac8PrgA==";
+        };
+        _hn0Y94vh = {
+            "id" = "hn0Y94vh";
+            "file" = "Hyrule_Terrors-fabric-2.7.0-1.20.1.jar";
+            "hash" = "sha512-L5NYCiysDENPQgLnAxJMxMRzYG6r8uvt6WCGQIUarcKMT9+IJuTzmv4cmj1m4kEmwFKLbdo2IEKx2OxeaOxDjQ==";
+        };
+        _oU682g6Y = {
+            "id" = "oU682g6Y";
+            "file" = "Hyrule_Terrors-forge-2.7.0-1.20.1.jar";
+            "hash" = "sha512-Hwf7e2zBGYpfhMlWBN26VMhmZIECFCQPsbWHfBh7BGJ76ha/yhg41BfLE4s/HEB3UEGidB8CuZs/p5CY0cly1w==";
+        };
     in {
         "8GqAhEjW" = _8GqAhEjW;
         "vYHe4DRk" = _vYHe4DRk;
@@ -146,10 +206,22 @@ let
         "R3B83w5L" = _R3B83w5L;
         "MVolb9YH" = _MVolb9YH;
         "pYUTw5tE" = _pYUTw5tE;
-        "forge-1.20.1" = _MVolb9YH;
-        "fabric-1.20.1" = _pYUTw5tE;
-        "fabric-1.21.1" = _R3B83w5L;
-        "neoforge-1.21.1" = _Gg5kwfcU;
+        "XV5dRphi" = _XV5dRphi;
+        "z2JE6Nqo" = _z2JE6Nqo;
+        "NFXCZz2J" = _NFXCZz2J;
+        "Pkq2O6je" = _Pkq2O6je;
+        "cAhaMSTm" = _cAhaMSTm;
+        "WfNWiw58" = _WfNWiw58;
+        "F1B6us4d" = _F1B6us4d;
+        "yY78cLBA" = _yY78cLBA;
+        "mVulHW5J" = _mVulHW5J;
+        "GLLMZLJQ" = _GLLMZLJQ;
+        "hn0Y94vh" = _hn0Y94vh;
+        "oU682g6Y" = _oU682g6Y;
+        "forge-1.20.1" = _oU682g6Y;
+        "fabric-1.20.1" = _hn0Y94vh;
+        "fabric-1.21.1" = _mVulHW5J;
+        "neoforge-1.21.1" = _GLLMZLJQ;
         "pkg-1.1.0" = _vYHe4DRk;
         "pkg-1.2.2-1.21.1" = _x1zPzuVt;
         "pkg-2.0.2" = _TApBkIls;
@@ -162,7 +234,13 @@ let
         "pkg-2.4.0-1.20.1" = _kZC0znEt;
         "pkg-2.4.0-1.21.1" = _R3B83w5L;
         "pkg-2.4.1-1.20.1" = _pYUTw5tE;
-        "default" = _pYUTw5tE;
+        "pkg-2.5.0-1.21.1" = _z2JE6Nqo;
+        "pkg-2.5.0-1.20.1" = _Pkq2O6je;
+        "pkg-2.6.0-1.21.1" = _WfNWiw58;
+        "pkg-2.6.0-1.20.1" = _yY78cLBA;
+        "pkg-2.7.0-1.21.1" = _GLLMZLJQ;
+        "pkg-2.7.0-1.20.1" = _oU682g6Y;
+        "default" = _oU682g6Y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zelda-hyrule-terrors";

@@ -186,6 +186,16 @@ let
             "file" = "jeioptimizer-1.20.1-1.2.7-15.74.jar";
             "hash" = "sha512-SZnJ1WRTsidputhFmXXprlkGIoMy/wf4BZDUpEULuR6nJ/FDvLYm67AQvtZ2EU98s3xxNAjUuJ3EUBLFE3nRhw==";
         };
+        _jrHdjmQb = {
+            "id" = "jrHdjmQb";
+            "file" = "jeioptimizer-1.20.1-1.2.8-15.75.jar";
+            "hash" = "sha512-wmIEzBG1InBdcvjb83EdR64IOi66zOPsVkeqEO//wy/pfPvCqfGdKjkui2IaWi16tsDUW+xxx2S+VsilufEK7Q==";
+        };
+        _EaulIFkA = {
+            "id" = "EaulIFkA";
+            "file" = "jeioptimizer-1.21.1-1.2.3-19.76.jar";
+            "hash" = "sha512-Zdz8DFWW7AGlLL3EJ3h48q2uO6Chtcxl0FFqvKCu1/n0e3FyrcwSQGz3dslwfs68MYuMZ2pOO76X2t9Gdm/o5A==";
+        };
     in {
         "8k3kBEEo" = _8k3kBEEo;
         "mPpTZV2A" = _mPpTZV2A;
@@ -224,9 +234,11 @@ let
         "V3MuLbfs" = _V3MuLbfs;
         "HFOqw2yP" = _HFOqw2yP;
         "Z6EnYmFu" = _Z6EnYmFu;
-        "forge-1.20.1" = _Z6EnYmFu;
+        "jrHdjmQb" = _jrHdjmQb;
+        "EaulIFkA" = _EaulIFkA;
+        "forge-1.20.1" = _jrHdjmQb;
         "forge-1.19.2" = _arosikmi;
-        "neoforge-1.21.1" = _bcRknsDO;
+        "neoforge-1.21.1" = _EaulIFkA;
         "neoforge-26.1.2" = _V3MuLbfs;
         "neoforge-26.2" = _HFOqw2yP;
         "pkg-1.0.1" = _8k3kBEEo;
@@ -262,7 +274,9 @@ let
         "pkg-1.2.2-29.53" = _V3MuLbfs;
         "pkg-1.2.1-30.48" = _HFOqw2yP;
         "pkg-1.2.7-15.74" = _Z6EnYmFu;
-        "default" = _Z6EnYmFu;
+        "pkg-1.2.8-15.75" = _jrHdjmQb;
+        "pkg-1.2.3-19.76" = _EaulIFkA;
+        "default" = _EaulIFkA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jeioptimizer";

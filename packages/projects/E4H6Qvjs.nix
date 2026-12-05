@@ -16,17 +16,25 @@ let
             "file" = "irregular_chef-1.20.1-3.0.0-all.jar";
             "hash" = "sha512-HxLv7BZ10dPZ5Cg/IOJFFLAJuzUYrWCTs+ihnmc0GuWYW61i5beoiesOEWdzSYLeK524guw78br4EIlawpWryA==";
         };
+        _419kHYxO = {
+            "id" = "419kHYxO";
+            "file" = "irregular_chef-1.21.1-4.0.0.jar";
+            "hash" = "sha512-20uE1bMPop6t0D76bkOd6qjnRxDSkmCD2mcro1tv3cN+Gy2X18prpKYlGIqNKm9/CQdjFL7SPiWz7ngr7GFBnw==";
+        };
     in {
         "Tb49TN9x" = _Tb49TN9x;
         "urrEFltz" = _urrEFltz;
         "smnImrfx" = _smnImrfx;
+        "419kHYxO" = _419kHYxO;
         "forge-1.16.5" = _Tb49TN9x;
         "forge-1.19.2" = _urrEFltz;
         "forge-1.20.1" = _smnImrfx;
+        "neoforge-1.21.1" = _419kHYxO;
         "pkg-1.0.1" = _Tb49TN9x;
         "pkg-2.0.0" = _urrEFltz;
         "pkg-3.0.0" = _smnImrfx;
-        "default" = _smnImrfx;
+        "pkg-4.0.0" = _419kHYxO;
+        "default" = _419kHYxO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "irregular-chef";

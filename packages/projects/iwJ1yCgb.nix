@@ -371,6 +371,16 @@ let
             "file" = "Decorativecovers 26.2 - v1.0 - NeoForge.jar";
             "hash" = "sha512-NXztcT2YNbSJ2vI3StLr0qaFay75fJYtvnSwVjljfLvJ+9cuMAZ8o8pmqrw0Bs/GiuXPK3v0v9AF5G21M/D8hg==";
         };
+        _QW0N77TF = {
+            "id" = "QW0N77TF";
+            "file" = "Decorativecovers 26.3 - v1.0 - Forge.jar";
+            "hash" = "sha512-KDaWKDkBfiaXZbJqi8BZE/xNQMKCglUypo31SaPg78o2yNF9MpvjTnSbJQu/l5GvJ0ato/Icz2NIOeDjDc2juA==";
+        };
+        _R3ukEIn3 = {
+            "id" = "R3ukEIn3";
+            "file" = "Decorativecovers 26.3 - v1.0 - NeoForge.jar";
+            "hash" = "sha512-tk/6jdf4C+o8JNLUozuL/c7EsOK74i1AT2lyuCqFTkgyUfEK3WKp3E06Ln5MbnEwgaB+XS+yxTmI1fDfX16ucw==";
+        };
     in {
         "I9AszTGc" = _I9AszTGc;
         "Xj2zR8Hl" = _Xj2zR8Hl;
@@ -446,6 +456,8 @@ let
         "FuIMhgLA" = _FuIMhgLA;
         "MvezY6aq" = _MvezY6aq;
         "ZJXrYT0f" = _ZJXrYT0f;
+        "QW0N77TF" = _QW0N77TF;
+        "R3ukEIn3" = _R3ukEIn3;
         "forge-1.18" = _q9AYJWn0;
         "forge-1.18.2" = _jm5qjsYz;
         "forge-1.19" = _AxFMSokl;
@@ -468,6 +480,7 @@ let
         "forge-1.21.10" = _WAQxNJLy;
         "forge-26.1.2" = _yYF3nnTr;
         "forge-26.2" = _MvezY6aq;
+        "forge-26.3" = _QW0N77TF;
         "neoforge-1.20.4" = _NmeZOYf3;
         "neoforge-1.20.6" = _4OV9BwPs;
         "neoforge-1.21" = _uizpXTMC;
@@ -481,12 +494,13 @@ let
         "neoforge-1.21.10" = _Qdksh7Wt;
         "neoforge-26.1.2" = _FuIMhgLA;
         "neoforge-26.2" = _ZJXrYT0f;
-        "pkg-1.0" = _ZJXrYT0f;
+        "neoforge-26.3" = _R3ukEIn3;
+        "pkg-1.0" = _R3ukEIn3;
         "pkg-1.1" = _cPnfFRXK;
         "pkg-1.2" = _NIKDxkbf;
         "pkg-1.4" = _12z1H0S8;
         "pkg-1.3" = _1HLT7VLY;
-        "default" = _ZJXrYT0f;
+        "default" = _R3ukEIn3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "decorative-covers";

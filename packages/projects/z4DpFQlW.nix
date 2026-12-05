@@ -416,6 +416,16 @@ let
             "file" = "Decorative Pavers 26.2 - v1.0 NeoForge.jar";
             "hash" = "sha512-dIHTjJYq1gbtbY0sLKTfsQZhLVX9umxXLlfJmO6aEWVV6ZFUFrkztk91l96qtgjLsCxqVZylSdz5GlnKkOYN/w==";
         };
+        _IMufH4eb = {
+            "id" = "IMufH4eb";
+            "file" = "Decorativepavers 26.3 -1.0-Forge.jar";
+            "hash" = "sha512-vse/fGk/ipqMjgBKZ+7/7n4GEoB3n7DriGbAb79LeSk7WtGfIroZWt2piRn1YPdpgkNCGa8/smN7e66VA6dz3w==";
+        };
+        _jNStB92T = {
+            "id" = "jNStB92T";
+            "file" = "Decorative Pavers 26.3 - v1.0 NeoForge.jar";
+            "hash" = "sha512-BoK6l+mIh1zHYJOaUD6EYGVMA9uwliRO7bGGtQVK7kGW0u6Hx+9yV0n0Vv3RJcsnL1IcJb4xymkH1/WHO0nsuA==";
+        };
     in {
         "q120Vuf5" = _q120Vuf5;
         "PAwdZmbO" = _PAwdZmbO;
@@ -500,6 +510,8 @@ let
         "Afl4Lj2O" = _Afl4Lj2O;
         "QbPdM99h" = _QbPdM99h;
         "incP1lVe" = _incP1lVe;
+        "IMufH4eb" = _IMufH4eb;
+        "jNStB92T" = _jNStB92T;
         "forge-1.18" = _x06zGrhh;
         "forge-1.18.2" = _dIDAdSiw;
         "forge-1.19" = _GBPr0RUp;
@@ -522,6 +534,7 @@ let
         "forge-1.21.10" = _qPZDmXAF;
         "forge-26.1.2" = _nLZnAbAu;
         "forge-26.2" = _QbPdM99h;
+        "forge-26.3" = _IMufH4eb;
         "neoforge-1.20.4" = _lLUkW2r9;
         "neoforge-1.20.6" = _y0worRP5;
         "neoforge-1.21" = _ffvekWWD;
@@ -536,15 +549,16 @@ let
         "neoforge-1.21.10" = _51vIb20n;
         "neoforge-26.1.2" = _Afl4Lj2O;
         "neoforge-26.2" = _incP1lVe;
+        "neoforge-26.3" = _jNStB92T;
         "pkg-1.2" = _efkDaw8A;
         "pkg-1.3" = _PjUPRZ9j;
         "pkg-1.4" = _KNUvb42z;
         "pkg-1.5" = _6kEhQV1W;
-        "pkg-1.0" = _incP1lVe;
+        "pkg-1.0" = _jNStB92T;
         "pkg-1.6" = _nAG6eGVg;
         "pkg-1.1" = _xk9AJtkp;
         "pkg-1.8" = _6RNc0aE3;
-        "default" = _incP1lVe;
+        "default" = _jNStB92T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "decorative-pavers";

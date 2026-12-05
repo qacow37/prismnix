@@ -101,6 +101,16 @@ let
             "file" = "CrazyAuctions-26.1.2-f6e007a.jar";
             "hash" = "sha512-D1X5dFROhhtMBFFnHC0d/345LqXvnR8YWcB5JGeesDFumbmItldakTtRDUjocRCBHlvcC3yoXI4lhpOjJMQrug==";
         };
+        _uf4dWVj0 = {
+            "id" = "uf4dWVj0";
+            "file" = "CrazyAuctions-26.1.2-1185ab0.jar";
+            "hash" = "sha512-8K0oDIx3exKaLA8obUXrZKc0HVfuR8ujBMWd0gACBUTnmmS6MznFw/tHo2rkfuxKKG5YogD4VfI2LtXo7zxiZA==";
+        };
+        _Dte27gNs = {
+            "id" = "Dte27gNs";
+            "file" = "CrazyAuctions-26.1.2-722b786.jar";
+            "hash" = "sha512-HiH9WbKF+jGtGg6Qny1TrYFIiE0ybL5UmSNWMlc52yTBOJRn5bFoMepr/5xyS/qD83reDiJLBjPwrmowRLHI9w==";
+        };
     in {
         "A4Dw8iV4" = _A4Dw8iV4;
         "nNvkwlD4" = _nNvkwlD4;
@@ -122,6 +132,8 @@ let
         "hXsyFqyZ" = _hXsyFqyZ;
         "lKVxi7UE" = _lKVxi7UE;
         "iFnIal8K" = _iFnIal8K;
+        "uf4dWVj0" = _uf4dWVj0;
+        "Dte27gNs" = _Dte27gNs;
         "paper-1.8.8" = _A4Dw8iV4;
         "paper-1.12.2" = _A4Dw8iV4;
         "paper-1.16.5" = _A4Dw8iV4;
@@ -143,8 +155,8 @@ let
         "paper-1.21.11" = _OU6J79i3;
         "paper-26.1" = _OU6J79i3;
         "paper-26.1.1" = _OU6J79i3;
-        "paper-26.1.2" = _iFnIal8K;
-        "paper-26.2" = _iFnIal8K;
+        "paper-26.1.2" = _Dte27gNs;
+        "paper-26.2" = _Dte27gNs;
         "purpur-1.8.8" = _A4Dw8iV4;
         "purpur-1.12.2" = _A4Dw8iV4;
         "purpur-1.16.5" = _A4Dw8iV4;
@@ -166,8 +178,8 @@ let
         "purpur-1.21.11" = _OU6J79i3;
         "purpur-26.1" = _OU6J79i3;
         "purpur-26.1.1" = _OU6J79i3;
-        "purpur-26.1.2" = _iFnIal8K;
-        "purpur-26.2" = _iFnIal8K;
+        "purpur-26.1.2" = _Dte27gNs;
+        "purpur-26.2" = _Dte27gNs;
         "spigot-1.8.8" = _A4Dw8iV4;
         "spigot-1.12.2" = _A4Dw8iV4;
         "spigot-1.16.5" = _A4Dw8iV4;
@@ -186,8 +198,8 @@ let
         "folia-1.21.11" = _OU6J79i3;
         "folia-26.1" = _OU6J79i3;
         "folia-26.1.1" = _OU6J79i3;
-        "folia-26.1.2" = _iFnIal8K;
-        "folia-26.2" = _iFnIal8K;
+        "folia-26.1.2" = _Dte27gNs;
+        "folia-26.2" = _Dte27gNs;
         "pkg-1.2.19" = _A4Dw8iV4;
         "pkg-1.3" = _nNvkwlD4;
         "pkg-1.3.1" = _tGViaNsG;
@@ -208,7 +220,9 @@ let
         "pkg-26.1.2-d9cd8f6" = _hXsyFqyZ;
         "pkg-26.1.2-5bc69bb" = _lKVxi7UE;
         "pkg-26.1.2-f6e007a" = _iFnIal8K;
-        "default" = _iFnIal8K;
+        "pkg-26.1.2-1185ab0" = _uf4dWVj0;
+        "pkg-26.1.2-722b786" = _Dte27gNs;
+        "default" = _Dte27gNs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crazyauctions";

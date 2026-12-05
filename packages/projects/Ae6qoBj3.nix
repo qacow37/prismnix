@@ -616,6 +616,16 @@ let
             "file" = "frostiful-fabric-3.2.0+26.1.x.jar";
             "hash" = "sha512-f3ociu62IEHyYoxU8zgZdTNc4zqF5sXDtLYsM5z68dMY9rBVvw7j77Bu+S6y4XrwAqs0s5WMcyGcozNUDyAMMw==";
         };
+        _10gclCNi = {
+            "id" = "10gclCNi";
+            "file" = "frostiful-2.4.0+1.21.1-neoforge.jar";
+            "hash" = "sha512-+iEkrk6wE31UFszLPe2J36SXucwvfX4RKb0ZMrN0cqUsrsZS79MtfmZI+/qkqlCucDfrSUFk7ssmlgFr2339Bw==";
+        };
+        _vN7Ms0sO = {
+            "id" = "vN7Ms0sO";
+            "file" = "frostiful-2.4.0+1.21.1.jar";
+            "hash" = "sha512-3fKhdqdubKNZhGz4kUfDkY+fUa5QORF8wDpVj/1uK8LNm437ndnqAF90/SRBIUIQhf6zqrW8GV6ikk/HLD5lSQ==";
+        };
     in {
         "8iy3K48a" = _8iy3K48a;
         "aWoprtM0" = _aWoprtM0;
@@ -740,6 +750,8 @@ let
         "91owdSpE" = _91owdSpE;
         "Y4nAvv77" = _Y4nAvv77;
         "HhRGyHP0" = _HhRGyHP0;
+        "10gclCNi" = _10gclCNi;
+        "vN7Ms0sO" = _vN7Ms0sO;
         "fabric-1.19.2" = _1KyzJTWq;
         "fabric-1.19.4" = _y5dLU5lV;
         "fabric-1.20" = _RjfSgmLe;
@@ -748,7 +760,7 @@ let
         "fabric-1.20.4" = _jRBAvW8X;
         "fabric-1.21" = _4Fr1WkWJ;
         "fabric-1.21.1-rc1" = _Gp6EzP25;
-        "fabric-1.21.1" = _C3SQgts5;
+        "fabric-1.21.1" = _vN7Ms0sO;
         "fabric-1.21.2" = _Zp5Yejo8;
         "fabric-1.21.3" = _Zp5Yejo8;
         "fabric-1.21.4" = _UPqBB1I8;
@@ -770,7 +782,7 @@ let
         "quilt-1.20.4" = _jRBAvW8X;
         "quilt-1.21" = _4Fr1WkWJ;
         "quilt-1.21.1-rc1" = _Gp6EzP25;
-        "quilt-1.21.1" = _C3SQgts5;
+        "quilt-1.21.1" = _vN7Ms0sO;
         "quilt-1.21.2" = _Zp5Yejo8;
         "quilt-1.21.3" = _Zp5Yejo8;
         "quilt-1.21.4" = _UPqBB1I8;
@@ -784,7 +796,7 @@ let
         "quilt-26.1" = _HhRGyHP0;
         "quilt-26.1.1" = _HhRGyHP0;
         "quilt-26.1.2" = _HhRGyHP0;
-        "neoforge-1.21.1" = _p6QunhUe;
+        "neoforge-1.21.1" = _10gclCNi;
         "neoforge-26.1" = _Y4nAvv77;
         "neoforge-26.1.1" = _Y4nAvv77;
         "neoforge-26.1.2" = _Y4nAvv77;
@@ -904,7 +916,9 @@ let
         "pkg-3.1.0+26.1.x" = _1gUzJM1F;
         "pkg-3.1.1+26.1.x" = _91owdSpE;
         "pkg-3.2.0+26.1.x" = _HhRGyHP0;
-        "default" = _HhRGyHP0;
+        "pkg-2.4.0+1.21.1-neoforge" = _10gclCNi;
+        "pkg-2.4.0+1.21.1" = _vN7Ms0sO;
+        "default" = _vN7Ms0sO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "frostiful";

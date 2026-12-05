@@ -301,6 +301,16 @@ let
             "file" = "mako-2.3.5-fabric.jar";
             "hash" = "sha512-cIhfgAzPSnUtTPOV8XL5qIevWzkWmQMfVWFaUA9ciOOirFJ+HtwBA0AiVMyVqtP5PPp8dpSs5em5g9r0LcJ0Ow==";
         };
+        _raURr0VU = {
+            "id" = "raURr0VU";
+            "file" = "mako-2.3.6-neoforge-26.3.jar";
+            "hash" = "sha512-aoaJSaY2HP9gPSDkTYJb+f0qxroyDnO2yGQimyhVgU/XDchd8TiBOQobXrkuNj9TLdeZ3Lt/4sxKRJ19rjof/Q==";
+        };
+        _3XwkY2gU = {
+            "id" = "3XwkY2gU";
+            "file" = "mako-2.3.6-fabric.jar";
+            "hash" = "sha512-U9g6y1lqFhoFNG/f0nfmdkiIeaAqzkN4i+56KnOVRiYHs3XVKylK84CvyV+ftm8Xi/fBLL7Y5xQpYZ/7GOkZzw==";
+        };
     in {
         "vNavANqL" = _vNavANqL;
         "soM6d8Gf" = _soM6d8Gf;
@@ -362,6 +372,8 @@ let
         "84I04K7E" = _84I04K7E;
         "5O6oL9yo" = _5O6oL9yo;
         "ntp4BEkO" = _ntp4BEkO;
+        "raURr0VU" = _raURr0VU;
+        "3XwkY2gU" = _3XwkY2gU;
         "neoforge-1.21.1" = _jzhmWkXJ;
         "neoforge-1.21.2" = _jzhmWkXJ;
         "neoforge-1.21.3" = _jzhmWkXJ;
@@ -377,13 +389,14 @@ let
         "neoforge-26.1" = _7TUH3cGQ;
         "neoforge-26.1.1" = _7TUH3cGQ;
         "neoforge-26.1.2" = _5O6oL9yo;
+        "neoforge-26.3" = _raURr0VU;
         "fabric-1.21.8" = _C40M7mzz;
         "fabric-1.21.9" = _C40M7mzz;
         "fabric-1.21.10" = _C40M7mzz;
         "fabric-1.21.11" = _C40M7mzz;
         "fabric-26.1.2" = _ntp4BEkO;
         "fabric-26.2" = _ntp4BEkO;
-        "fabric-26.3" = _ntp4BEkO;
+        "fabric-26.3" = _3XwkY2gU;
         "pkg-1.0.1" = _vNavANqL;
         "pkg-1.0.2" = _soM6d8Gf;
         "pkg-1.0.3" = _YBLPfieN;
@@ -435,7 +448,8 @@ let
         "pkg-2.3.3" = _s4vD7JPs;
         "pkg-2.3.4" = _84I04K7E;
         "pkg-2.3.5" = _ntp4BEkO;
-        "default" = _ntp4BEkO;
+        "pkg-2.3.6" = _3XwkY2gU;
+        "default" = _3XwkY2gU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mako-mermaids-mod";

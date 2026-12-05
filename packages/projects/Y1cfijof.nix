@@ -31,6 +31,11 @@ let
             "file" = "simurail-0.1.5+mc1.21.1.jar";
             "hash" = "sha512-T5Jl+gOHKZ63j5JdUL3iuh+kV9oT9HvxcARLBotsBErMxwZ/+A2dAPP8P0Br7+ucpqUlWmmY+5HMJXgLTKNKAQ==";
         };
+        _GfiO23Qd = {
+            "id" = "GfiO23Qd";
+            "file" = "simurail-0.1.6+mc1.21.1.jar";
+            "hash" = "sha512-YdjUnyUEbYRFO9pRmWXGtZFr6UITvrH0eHokByyqSo4j6rq/VpPJso3tNlHp7wfyGh/Gx6GA3XuIHI2tdbZhPw==";
+        };
     in {
         "qSUkP0Zm" = _qSUkP0Zm;
         "ecIWrCq0" = _ecIWrCq0;
@@ -38,14 +43,16 @@ let
         "v9ZhGX07" = _v9ZhGX07;
         "FxqnnYs6" = _FxqnnYs6;
         "zNecxnNK" = _zNecxnNK;
-        "neoforge-1.21.1" = _zNecxnNK;
+        "GfiO23Qd" = _GfiO23Qd;
+        "neoforge-1.21.1" = _GfiO23Qd;
         "pkg-0.1.0+mc1.21.1" = _qSUkP0Zm;
         "pkg-0.1.1+mc1.21.1" = _ecIWrCq0;
         "pkg-0.1.2+mc1.21.1" = _mmL8Gnkl;
         "pkg-0.1.3+mc1.21.1" = _v9ZhGX07;
         "pkg-0.1.4+mc1.21.1" = _FxqnnYs6;
         "pkg-0.1.5+mc1.21.1" = _zNecxnNK;
-        "default" = _zNecxnNK;
+        "pkg-0.1.6+mc1.21.1" = _GfiO23Qd;
+        "default" = _GfiO23Qd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-simurail";

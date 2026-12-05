@@ -41,6 +41,11 @@ let
             "file" = "apple-enchant-1.0.0.jar";
             "hash" = "sha512-dOpelbLG04C2ZP0ZcJW3Q1xuKwjClvTIw51Qq4EF0QUFtpHycvI4R4fA4mFtG4eM/VIKbGohdol+huA/N05d3w==";
         };
+        _H0cHAqh3 = {
+            "id" = "H0cHAqh3";
+            "file" = "apple-enchant-1.2.0+26.3.jar";
+            "hash" = "sha512-SJalWqQBmOv51YIt0a/wuu95Tyas+OE+4e31+zrwIxPKFMn3G0ne16Sc/TFGNFmPOt/CbDtxuUT5q1sCx6EGMg==";
+        };
     in {
         "MFQTWDNi" = _MFQTWDNi;
         "LHLf9cHp" = _LHLf9cHp;
@@ -50,6 +55,7 @@ let
         "WQxwDRsx" = _WQxwDRsx;
         "70LBlZ47" = _70LBlZ47;
         "DJABPBgh" = _DJABPBgh;
+        "H0cHAqh3" = _H0cHAqh3;
         "datapack-1.20.5" = _MFQTWDNi;
         "datapack-1.20.6" = _MFQTWDNi;
         "datapack-1.21" = _LHLf9cHp;
@@ -86,6 +92,7 @@ let
         "fabric-1.21.3" = _70LBlZ47;
         "fabric-1.20.5" = _DJABPBgh;
         "fabric-1.20.6" = _DJABPBgh;
+        "fabric-26.3" = _H0cHAqh3;
         "forge-1.21.4" = _D2IcciCl;
         "forge-1.21.5" = _WQxwDRsx;
         "forge-1.21.6" = _WQxwDRsx;
@@ -148,7 +155,8 @@ let
         "pkg-1.1+mod" = _WQxwDRsx;
         "pkg-1.0.1+mod" = _70LBlZ47;
         "pkg-1.0.0+mod" = _DJABPBgh;
-        "default" = _DJABPBgh;
+        "pkg-1.2.0+26.3" = _H0cHAqh3;
+        "default" = _H0cHAqh3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apple-enchant";

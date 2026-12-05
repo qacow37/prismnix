@@ -36,6 +36,21 @@ let
             "file" = "shieldnparry-1.2.A.jar";
             "hash" = "sha512-erzczVUrvZphNpGTqflGIVnnD21woNLBuRIrMvT8+8w7e4kZ869MizhbpGUnV3BOAfEGQxGz2bABDeatNc3NIw==";
         };
+        _kkaUyB4w = {
+            "id" = "kkaUyB4w";
+            "file" = "shieldnparry-1.3.B.jar";
+            "hash" = "sha512-POsbAVa7M6g/SW4e34PJ6LFSpis2dof8OShdPwEyBi/K5WamlLJk52kIhJFwcrvK/pcWFmmDMDEyO2lWfUttCw==";
+        };
+        _qhTUtdr7 = {
+            "id" = "qhTUtdr7";
+            "file" = "shieldnparry-1.3.A.jar";
+            "hash" = "sha512-Mc2q8DVlAKQ37jBxT+YgTIScNjFNR7D1B1m7ZFjOcrMAHHs+ZQN4ZT9uEIYxX9tc6FD1WvQYmHItl2Wq6x/dBg==";
+        };
+        _6gfKl8MB = {
+            "id" = "6gfKl8MB";
+            "file" = "shieldnparry-1.3.C.jar";
+            "hash" = "sha512-EMHt5q8WfrlLcKmEEaQLwT48y5TB81fqYv6bHCpN5nij/XGOGz+TdiBK2OnysTgdEMYX2WvJXZNaLmCHp+bMBA==";
+        };
     in {
         "pQ0Vmxhz" = _pQ0Vmxhz;
         "SFIRtmkF" = _SFIRtmkF;
@@ -44,8 +59,12 @@ let
         "2ZFDDkS1" = _2ZFDDkS1;
         "vz6Yf6Dj" = _vz6Yf6Dj;
         "5t5cTCVi" = _5t5cTCVi;
-        "neoforge-1.21.1" = _5t5cTCVi;
-        "neoforge-26.1.2" = _vz6Yf6Dj;
+        "kkaUyB4w" = _kkaUyB4w;
+        "qhTUtdr7" = _qhTUtdr7;
+        "6gfKl8MB" = _6gfKl8MB;
+        "neoforge-1.21.1" = _qhTUtdr7;
+        "neoforge-26.1.2" = _kkaUyB4w;
+        "forge-1.20.1" = _6gfKl8MB;
         "pkg-0.9.5" = _pQ0Vmxhz;
         "pkg-1.0.0" = _SFIRtmkF;
         "pkg-1.0.1" = _wnXXkWYH;
@@ -53,7 +72,10 @@ let
         "pkg-1.1.1" = _2ZFDDkS1;
         "pkg-1.2.B" = _vz6Yf6Dj;
         "pkg-1.2.A" = _5t5cTCVi;
-        "default" = _5t5cTCVi;
+        "pkg-1.3.B" = _kkaUyB4w;
+        "pkg-1.3.A" = _qhTUtdr7;
+        "pkg-1.3.C" = _6gfKl8MB;
+        "default" = _6gfKl8MB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shield-n-parry";

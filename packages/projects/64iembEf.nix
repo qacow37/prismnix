@@ -41,6 +41,16 @@ let
             "file" = "wispminigames-1.0.0.jar";
             "hash" = "sha512-zyFmJfzuYAmfYCvYA4+OY/TOc+OZpstxOqFrJbt1V5UrvdOZOVq7P+jTLLB8gOQqVunCsz60pAbZeJQcKQm7qA==";
         };
+        _9L7nUUhA = {
+            "id" = "9L7nUUhA";
+            "file" = "wispminigames-2.0.0.jar";
+            "hash" = "sha512-4KEPZhqdVXZvcIZRxaQkSXBI8RQGSMhz4jNO3mnq9ZTAPD9Xgjdcnv6F9QKX8si2p360mfq9/vsDt/eJFt0law==";
+        };
+        _uhafNKUl = {
+            "id" = "uhafNKUl";
+            "file" = "wispminigames-2.0.5.jar";
+            "hash" = "sha512-Jh7qkA8eLqyc/A9EFJQSIforFS4ZThnArBRslvmwTG4QOLJ2Efdq7ogGwqcbXi+0AT2osYl7INtpdwKiepeedw==";
+        };
     in {
         "60cl7Lib" = _60cl7Lib;
         "w31rsUdH" = _w31rsUdH;
@@ -50,9 +60,12 @@ let
         "hGJ2Z2Pa" = _hGJ2Z2Pa;
         "UGI9feUV" = _UGI9feUV;
         "LMklQCRX" = _LMklQCRX;
+        "9L7nUUhA" = _9L7nUUhA;
+        "uhafNKUl" = _uhafNKUl;
         "fabric-26.1.1" = _LMklQCRX;
         "fabric-26.1.2" = _LMklQCRX;
         "fabric-26.1" = _LMklQCRX;
+        "fabric-26.3" = _uhafNKUl;
         "pkg-0.1.0" = _60cl7Lib;
         "pkg-0.1.1" = _GuTu2NHN;
         "pkg-0.1.2" = _pKpBOT2B;
@@ -60,7 +73,9 @@ let
         "pkg-0.3" = _hGJ2Z2Pa;
         "pkg-0.3.1" = _UGI9feUV;
         "pkg-1.0.0" = _LMklQCRX;
-        "default" = _LMklQCRX;
+        "pkg-2.0.0" = _9L7nUUhA;
+        "pkg-2.0.5" = _uhafNKUl;
+        "default" = _uhafNKUl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wisp-minigames";

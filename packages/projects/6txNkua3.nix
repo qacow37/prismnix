@@ -876,6 +876,46 @@ let
             "file" = "immersive_paintings-neoforge-26.2-0.8.1.jar";
             "hash" = "sha512-Deu1JgVbb1bd1TTj93CE9STvebcWCS9eoExzJUiByaudjbUOfOe9sNng4JaqFezeau1CjkVJRehQnsOuJium3A==";
         };
+        _aCL5hprl = {
+            "id" = "aCL5hprl";
+            "file" = "immersive_paintings-fabric-26.3-0.8.2.jar";
+            "hash" = "sha512-xOtXirBGPK3A8K0cn/sxji1taJ/o+V0bjc1TOJbhVthjbJCO4IeCR8kSqKo/oLCYahDCQKVUrdQj+x7bN9pwGA==";
+        };
+        _OPFnRzhS = {
+            "id" = "OPFnRzhS";
+            "file" = "immersive_paintings-neoforge-26.3-0.8.2.jar";
+            "hash" = "sha512-+d6nMn0JE4Y2P68lYHakv3haxhlpolwVYUWJaUQC86oGgA9dLMyUDnoIvgs519VeYVMyHwksQ4RkEogzWULbHg==";
+        };
+        _1vmfWh4E = {
+            "id" = "1vmfWh4E";
+            "file" = "immersive_paintings-fabric-26.1.2-0.8.2.jar";
+            "hash" = "sha512-LVI4eW4Pu00DVhuK6ICA3pYavJib0mIdtwospJF6ggLjCpo0jzNDKnGcaHh3ys82ejugk58vDH1o15eCJp6omA==";
+        };
+        _PViRJVWC = {
+            "id" = "PViRJVWC";
+            "file" = "immersive_paintings-neoforge-26.1.2-0.8.2.jar";
+            "hash" = "sha512-wCaXIIrddmN55Epit54stWcJqmhNaQ04dSbnzSn1ER8W5T4Nml6sXArixpBkGPSqYkVGkoI+Yo/9Vo96ZDHpkw==";
+        };
+        _TNhRih9c = {
+            "id" = "TNhRih9c";
+            "file" = "immersive_paintings-fabric-26.2-0.8.2.jar";
+            "hash" = "sha512-EmxBJQxCrpNXIEBQylwiLt/ZxcNrOO8m2hmUT9+nLp+zrBtyYs5s3uXUu863kV2EpJVKLHHjzqQx+veNvLYHAw==";
+        };
+        _b3hU29o8 = {
+            "id" = "b3hU29o8";
+            "file" = "immersive_paintings-neoforge-26.2-0.8.2.jar";
+            "hash" = "sha512-tGP42T+DdtdDYJ57QhDyh8KMrYyrew+Vkd/1x3+BUfiZZn5cfKVIWNrI7a9LXc3kJI5jPTN27Fm1Q+Z3wBx5UQ==";
+        };
+        _G1z9Wynj = {
+            "id" = "G1z9Wynj";
+            "file" = "immersive_paintings-fabric-1.21.1-0.8.2.jar";
+            "hash" = "sha512-yDnZES/C9XMOXQU0+o+GhVjEo84QcinL5G0CuhutgD19LC7bvSrJOutd+lsBL4GNHC+5iMnOfGGzZBTvbkHVhg==";
+        };
+        _8fksg6yl = {
+            "id" = "8fksg6yl";
+            "file" = "immersive_paintings-neoforge-1.21.1-0.8.2.jar";
+            "hash" = "sha512-fczMlz/8Aco6NPlK1nKY+23873ZmvMI78bV2yz/gc9gXr88FlGXgrs20feDotGCDFHDyEaEbN1uHGdzafK4QRg==";
+        };
     in {
         "Gx9xqUNM" = _Gx9xqUNM;
         "Js1LsVaJ" = _Js1LsVaJ;
@@ -1052,6 +1092,14 @@ let
         "xpmqQkFw" = _xpmqQkFw;
         "OONWgzmS" = _OONWgzmS;
         "279exrgj" = _279exrgj;
+        "aCL5hprl" = _aCL5hprl;
+        "OPFnRzhS" = _OPFnRzhS;
+        "1vmfWh4E" = _1vmfWh4E;
+        "PViRJVWC" = _PViRJVWC;
+        "TNhRih9c" = _TNhRih9c;
+        "b3hU29o8" = _b3hU29o8;
+        "G1z9Wynj" = _G1z9Wynj;
+        "8fksg6yl" = _8fksg6yl;
         "fabric-1.16.5" = _P7MkmKte;
         "fabric-1.18.2" = _Yd3sb0nE;
         "fabric-1.19.2" = _sIfgYkdd;
@@ -1059,10 +1107,11 @@ let
         "fabric-1.19.4" = _Hdo9r049;
         "fabric-1.20" = _GtTDsdv5;
         "fabric-1.20.1" = _TOHB3jQz;
-        "fabric-1.21.1" = _qHjWW4Nx;
-        "fabric-26.1.2" = _bwSyT3nJ;
+        "fabric-1.21.1" = _G1z9Wynj;
+        "fabric-26.1.2" = _1vmfWh4E;
         "fabric-1.21.11" = _U5w9P7aR;
-        "fabric-26.2" = _OONWgzmS;
+        "fabric-26.2" = _TNhRih9c;
+        "fabric-26.3" = _aCL5hprl;
         "forge-1.16.5" = _stOcwdwe;
         "forge-1.18.2" = _ud1QWauc;
         "forge-1.19.2" = _KD522cBS;
@@ -1070,10 +1119,11 @@ let
         "forge-1.19.4" = _OAv1frEB;
         "forge-1.20" = _cUPcxPZ8;
         "forge-1.20.1" = _DYpJU8lA;
-        "neoforge-1.21.1" = _N6FSewpt;
-        "neoforge-26.1.2" = _xpmqQkFw;
+        "neoforge-1.21.1" = _8fksg6yl;
+        "neoforge-26.1.2" = _PViRJVWC;
         "neoforge-1.21.11" = _N5cQ39oI;
-        "neoforge-26.2" = _279exrgj;
+        "neoforge-26.2" = _b3hU29o8;
+        "neoforge-26.3" = _OPFnRzhS;
         "pkg-0.3.0+1.16.5" = _Js1LsVaJ;
         "pkg-0.3.0+1.18.2" = _YjLnRKfG;
         "pkg-0.3.0+1.19.2" = _jAYe2YiL;
@@ -1161,7 +1211,11 @@ let
         "pkg-0.8.1+1.21.1" = _N6FSewpt;
         "pkg-0.8.1+26.1.2" = _xpmqQkFw;
         "pkg-0.8.1+26.2" = _279exrgj;
-        "default" = _279exrgj;
+        "pkg-0.8.2+26.3" = _OPFnRzhS;
+        "pkg-0.8.2+26.1.2" = _PViRJVWC;
+        "pkg-0.8.2+26.2" = _b3hU29o8;
+        "pkg-0.8.2+1.21.1" = _8fksg6yl;
+        "default" = _8fksg6yl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-paintings";

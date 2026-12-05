@@ -526,6 +526,191 @@ let
             "file" = "decorativelattices 26.2 - 1.0 NeoForge.jar";
             "hash" = "sha512-jadwPksrrsM2Vbs+cFz1nd5RPVi+DJjQ2aBMBQnXY6O/ke/geQV6UAzOZB7WmHUR7oKnhZvdfi/g/VW6CUx9nQ==";
         };
+        _rD0WXxT3 = {
+            "id" = "rD0WXxT3";
+            "file" = "Decorativelattices 1.18.0 - 1.10 Forge.jar";
+            "hash" = "sha512-Ta8D5M6Why0nGKNrnaBdzWYkS9Ze1eg8XsKpS3TN2nAzXrV2QvMbkxsCwTjGJnqzPSx5skrSY3LAVJoca0kdKA==";
+        };
+        _q1O8NIZ8 = {
+            "id" = "q1O8NIZ8";
+            "file" = "Decorativelattices 1.18.2 - 1.10 Forge.jar";
+            "hash" = "sha512-G0qZ1axpbOKd7Q2DmrtHgFOfeH8Vwm8LRlGRCLEkPlA0AxfnbV3uo2qEuTGeIZB/GJ/4jlR1GcvkwNOucGJAVA==";
+        };
+        _q56epWtL = {
+            "id" = "q56epWtL";
+            "file" = "Decorativelattices 1.19.0 - 1.10 Forge.jar";
+            "hash" = "sha512-jSB35MAvVALO16yxPsL6iTLTKmKrKTjJ4LC5Lkwd4BTuXRJqWKU46W8scEj8/NM/J4dIRAvUL2lWSPVZDLW4uw==";
+        };
+        _zeGJ4Inn = {
+            "id" = "zeGJ4Inn";
+            "file" = "Decorativelattices 1.19.1 - 1.10 Forge.jar";
+            "hash" = "sha512-Utc8PjaVC0ebsWbcKOkziainAIZCARDvDLhwYheCSm1jXDU3Lh9KbH5HN4728H9MNRG5CqNpNUMO4J14X6eZ2g==";
+        };
+        _1NCJUuDN = {
+            "id" = "1NCJUuDN";
+            "file" = "Decorativelattices 1.19.2 - 1.10 Forge.jar";
+            "hash" = "sha512-7CqqpCzXT+AfeGxy0bdsMOfCtac3kkSSZtbSsd3/NyNVu71i2+b96YXXlNlYJ8r5DIkY5pEkSexCGHi4rnPKKg==";
+        };
+        _ePZQaQYp = {
+            "id" = "ePZQaQYp";
+            "file" = "Decorativelattices 1.19.3 - 1.10 Forge.jar";
+            "hash" = "sha512-/d47tmqT4krH0Imls84x2565RDkb7egxjzY8P3dB06whrHPiVz5+xBFI1BjstL+M8QHxkpHAFCN4NnDJOLhOvA==";
+        };
+        _rKubmNmx = {
+            "id" = "rKubmNmx";
+            "file" = "Decorativelattices 1.20.0 - 1.10 Forge.jar";
+            "hash" = "sha512-ZQsa6J876AX+QGOxr9HFd27QxlHD50yI6j6dvyD02touINfjsr9YeTUeh2Pn8KPAvyaedBqLcGURgBhAptPrBA==";
+        };
+        _y5Opqb9x = {
+            "id" = "y5Opqb9x";
+            "file" = "Decorativelattices 1.20.1 - 1.10 Forge.jar";
+            "hash" = "sha512-emwoGg+yvw1SnbsL1FRGPm0O8JMu9dk1/AqUNyh37vOpmSiVvQVhw1JFOg90ZEaJRz55WEOJsTCZ1Hdy6SpSKw==";
+        };
+        _Gtn0nA49 = {
+            "id" = "Gtn0nA49";
+            "file" = "Decorativelattices 1.20.2 - 1.10 Forge.jar";
+            "hash" = "sha512-+/qu6WbxlRE9GzzOI2r1vpveCsTJ5ZZ0gw/ARW8jlNusjsGdkkHPV3sWCXOpOl7Wn77vGgR7iazxzg/beZSleA==";
+        };
+        _u29pY7h1 = {
+            "id" = "u29pY7h1";
+            "file" = "Decorativelattices 1.20.4 - 1.10 Forge.jar";
+            "hash" = "sha512-YXS0WpbUXxHbi8INmeB/dnLH3iBcJMEz2ooAagj7QpUJ+0Myidl3Xhjv79k8vNN84QkQNjqfob50SKssBDAoOw==";
+        };
+        _4ADDZFdP = {
+            "id" = "4ADDZFdP";
+            "file" = "Decorativelattices 1.20.6 - 1.6 Forge.jar";
+            "hash" = "sha512-a0ZX1+463zJlfzYwXSSrknFgoR0t26MV7BawDYAOokvSH3X43dx0LzELjP0HRUh9ni06+gqJH8fx5ObkXRfjdA==";
+        };
+        _Fu54EK7s = {
+            "id" = "Fu54EK7s";
+            "file" = "Decorativelattices 1.21 - 1.2 Forge.jar";
+            "hash" = "sha512-RhGMZZBb4T/BB9rHy65W4Njx75l/QbhcvdQq7HPKEN/FyCDRzGxMSw6KiJefl/aeaKBCCHL7NNIY5js+ZxP5aA==";
+        };
+        _X2sABS78 = {
+            "id" = "X2sABS78";
+            "file" = "Decorativelattices 1.21.1 - 1.2 Forge.jar";
+            "hash" = "sha512-Dj1m5Sol5pHUraNZ6CUcMfeEDU6BV1BuqlwH6Pj+SCdp71IO3ybXWwDFBrUsTnUOGzeS2dK9fyuK9Lij5Nu46g==";
+        };
+        _RVsfIVwS = {
+            "id" = "RVsfIVwS";
+            "file" = "Decorativelattices 1.21.3 - 1.1 Forge.jar";
+            "hash" = "sha512-DpfZIpsPAdLzTDGYTr5efkWd53JSe66UH4jhZbzeWKnyG2pMkLMn8BrOtvFndoXRYpcm3bsfnJBgumP1WPs1dg==";
+        };
+        _278MFaOq = {
+            "id" = "278MFaOq";
+            "file" = "Decorativelattices 1.21.4 - 1.1 Forge.jar";
+            "hash" = "sha512-mEwYm9j4LSGmjUrOCbEjqxPr/GvGS77p9zugJLsMcGTCY+CePwxIqFiVyWGK6vblxT6hs0YwNMMobtMg2Y/zTw==";
+        };
+        _woEJ56im = {
+            "id" = "woEJ56im";
+            "file" = "Decorativelattices 1.21.5 - 1.1 Forge.jar";
+            "hash" = "sha512-8VtKUM1+0uIooVnUmBMuTUcGPftR094a4ur8NuhLNnlT5vsNd3rtyTR8/m8P2DxLJGPkWKW41eYwv+i+tHi3rw==";
+        };
+        _VXWvq0CW = {
+            "id" = "VXWvq0CW";
+            "file" = "Decorativelattices 1.21.6 - 1.1 Forge.jar";
+            "hash" = "sha512-FbUbgvWLmbuWYHNog4b+iIdFewrWmfZyySfYcyXM/bx1tcpzpN4ssXKXQ497VenzAro0C7QLQa7IT+7nvKqreQ==";
+        };
+        _GQBppuM1 = {
+            "id" = "GQBppuM1";
+            "file" = "Decorativelattices 1.21.7 - 1.1 Forge.jar";
+            "hash" = "sha512-eK1e0sVKajeyYVZ31XSPXIgt11xCcjE1Lk7+Qeg+SlsQKl3Wa4Vth/1q+xPqWMB5zhTbB5t3Lmji0fN0ISdWWg==";
+        };
+        _OslFomf3 = {
+            "id" = "OslFomf3";
+            "file" = "Decorativelattices 1.21.8 - 1.1 Forge.jar";
+            "hash" = "sha512-0gQyAdDadQpWaPQybfmHDewkRyd+W+MMosWpQ6dl0cFi2kPuAwLlDg9d8p2olPUZLmkcbmh61+zqWtKjmaWeOA==";
+        };
+        _Ilykbhhx = {
+            "id" = "Ilykbhhx";
+            "file" = "Decorativelattices 1.21.10 - 1.1 Forge.jar";
+            "hash" = "sha512-s1inSqrKezXDGCtlcAhv7hIPKuCz4onuqIw70Y3agiWA/osTeXv9Y+2CJwIdSkcbrxLDhD3vH2gQa2M+K/nZZw==";
+        };
+        _3bXD9Myu = {
+            "id" = "3bXD9Myu";
+            "file" = "Decorativelattices 26.1.2 - 1.1 Forge.jar";
+            "hash" = "sha512-gJZG9VvZXCqTbDGGt0O65ZR54THIH0CdOi5A0HS+IwnlomDUmvLeiL4R8i6cqipgRWBsxpHUQeAJtVGYc6BKQg==";
+        };
+        _TcqTlG2A = {
+            "id" = "TcqTlG2A";
+            "file" = "Decorativelattices 26.2 - 1.1 Forge.jar";
+            "hash" = "sha512-8K9uzjVOn/7sqkiBFV5q6HHu3I6cjdxJgU7nKEiXjFp8BEjn9ttLUAM4Y/U2B+oDKi8h0/ALzox+pPj22FaoWQ==";
+        };
+        _xJ6CFa1d = {
+            "id" = "xJ6CFa1d";
+            "file" = "Decorativelattices 26.3 - 1.0 Forge.jar";
+            "hash" = "sha512-HIAxItfzRe+ggLz4nvzWJOr/k1LuRCUNy88M+1btFLsiWdkdPaPbSWe7SGRy1QrQWBX6a/jCakwESiQLDor2Iw==";
+        };
+        _N5LxVEVg = {
+            "id" = "N5LxVEVg";
+            "file" = "Decorativelattices 1.20.4 - 1.2 NeoForge.jar";
+            "hash" = "sha512-pLstptwWKoOJmIGdNmRUPeQ4jzj8KMNqZLqf/nDN9VBgru4ApyDN6Dr4moKsbjEU3FyfwJXM5KYq6ZJhld0Kdw==";
+        };
+        _obkcfvsR = {
+            "id" = "obkcfvsR";
+            "file" = "Decorativelattices 1.20.6 - 1.2 NeoForge.jar";
+            "hash" = "sha512-j9FRI4U9g6mVrjTsiXXP23zVMdh8t16oyM8N3JVhoCKS2hCsl7KRLsgORWVttiAr2P8Qyts06O+0WJVVmH/PDg==";
+        };
+        _Oq8RadqY = {
+            "id" = "Oq8RadqY";
+            "file" = "Decorativelattices 1.21 - 1.2 NeoForge.jar";
+            "hash" = "sha512-mOTzVampaW3P6mJslbszls9Dulb34+5Oa/dn1CWHPlZf8vbZehdAhqV8xZOV1GiTNbVtnMH9cIva7bc7x/KsBA==";
+        };
+        _zcon4drM = {
+            "id" = "zcon4drM";
+            "file" = "Decorativelattices 1.21.1 - 1.2 NeoForge.jar";
+            "hash" = "sha512-87pyTpZEJKwqXXE+WRh6052UlF1Bj18wdwjEUFPuipNIvhzKfG5jnMZHU1MkT+3Kovn9bmnOeUy7V+CPh47Nvg==";
+        };
+        _o3yXhjRW = {
+            "id" = "o3yXhjRW";
+            "file" = "Decorativelattices 1.21.3 - 1.1 NeoForge.jar";
+            "hash" = "sha512-Z31eWdclmEom8G/cSZQeMUVCyz2H+oJyIdPhfoIwZZHyBnIBMClqXdGDbWZU5UIaIY3MCrgFOCrrxO2WQmAUOQ==";
+        };
+        _axEZxVCS = {
+            "id" = "axEZxVCS";
+            "file" = "Decorativelattices 1.21.4 - 1.1 NeoForge.jar";
+            "hash" = "sha512-zUVNacdw94xSVPVedhTF/CVTcFGuRaAdNf1gCTHAfzML2aVQJxa5AyW1FM98fhrXaC15C/K6+/r8slXCsfXvGA==";
+        };
+        _HAG4aAzI = {
+            "id" = "HAG4aAzI";
+            "file" = "Decorativelattices 1.21.5 - 1.1 NeoForge.jar";
+            "hash" = "sha512-0nPJbcWE0GWt6VDP3cRtvpQZTCpG9SNf4RAOTV97CrCCyTRh+tcyA7kDQH3gXIt+uyFTNTeoiEQOXDtHfRvCDw==";
+        };
+        _ZzHcieXk = {
+            "id" = "ZzHcieXk";
+            "file" = "Decorativelattices 1.21.6 - 1.1 NeoForge.jar";
+            "hash" = "sha512-Zy3UboojSNlYaDIZTG4ZPIpfgsJwES3W5drl1YjsTIxwAS1qnPz5sOVclYPX/eXlKflxImYPM8V321BHrqTNXg==";
+        };
+        _6KpbgTpH = {
+            "id" = "6KpbgTpH";
+            "file" = "decorativelattices 1.21.7 - 1.1 NeoForge.jar";
+            "hash" = "sha512-Wj6sP932N+4fB1EqdyQiS1EsL0L2y9SBDV1TcUVhs8Yz/skgMepkDHAcjcrsNDd7oUEa78QceY+DusIkU9WdPQ==";
+        };
+        _fouAnmJH = {
+            "id" = "fouAnmJH";
+            "file" = "Decorativelattices 1.21.8 - 1.1 NeoForge.jar";
+            "hash" = "sha512-Baal1Y6DqfjwGOiPHVb6NKxkirxX+OeIYoBirH3tS8GV/eVNlclz2nnsfbxtgAvgOSLkGfzLsRSbY5GrffXBVQ==";
+        };
+        _E2RGIDLY = {
+            "id" = "E2RGIDLY";
+            "file" = "Decorativelattices 1.21.10 - 1.1 NeoForge.jar";
+            "hash" = "sha512-4C/uxJIVUltnx2FvEhUtpIf1b+odcIEiN9DUlm6LuJFN14Y0LsZeqbKxXx1PcqqPngSWUYlEwG6GmfsKHfHwYw==";
+        };
+        _iyvDJHmV = {
+            "id" = "iyvDJHmV";
+            "file" = "Decorativelattices 26.1.2 - 1.1 NeoForge.jar";
+            "hash" = "sha512-yttv5ojZaPKxZa0cC85zcShaR1HJibDj+ezAsy/IGeQ/c7cfxM/vqp+Qc1GtfyK8fz0uJ+ybLlORACsSBnj/2Q==";
+        };
+        _xT3tbQdS = {
+            "id" = "xT3tbQdS";
+            "file" = "Decorativelattices 26.2 - 1.1 NeoForge.jar";
+            "hash" = "sha512-AonrfKJ5d8vdbal5fri7jkPpIGBQ+CDahFHhUDDIVIfSnMK9qdx6Lh5lWBluXzLEF2taf05E7hWJ6o54piRucw==";
+        };
+        _T5ZOGdmO = {
+            "id" = "T5ZOGdmO";
+            "file" = "Decorativelattices 26.3 - 1.0 NeoForge.jar";
+            "hash" = "sha512-8IlJ1qsl5eyuKdLJynoxt6rFKp5B6xlBuZ0lVmUW45P4cBMWIDP9QdL9UAXGmSLYnaYG8S/wr20/v1v4WL7dVg==";
+        };
     in {
         "DvufjmVg" = _DvufjmVg;
         "Un7j6O5I" = _Un7j6O5I;
@@ -632,51 +817,92 @@ let
         "w7SQ9I8E" = _w7SQ9I8E;
         "bPHo65zw" = _bPHo65zw;
         "La6fhS0p" = _La6fhS0p;
-        "forge-1.18" = _3qGu5IAe;
-        "forge-1.18.2" = _vKxb1fro;
-        "forge-1.19" = _5zjuh6UR;
-        "forge-1.19.1" = _17XTqzOE;
-        "forge-1.19.2" = _wopGnCKP;
-        "forge-1.19.3" = _hDu2opLq;
-        "forge-1.20" = _yoPQD5Xo;
-        "forge-1.20.1" = _qskstoz6;
-        "forge-1.20.2" = _vGyt27T6;
-        "forge-1.20.4" = _8YRJ86Nf;
-        "forge-1.20.6" = _ZRaJD3gJ;
-        "forge-1.21" = _Ejc0n69c;
-        "forge-1.21.1" = _Oq8Q11oi;
-        "forge-1.21.3" = _62QmmXK8;
-        "forge-1.21.4" = _qwNwVcbn;
-        "forge-1.21.5" = _ZiuaJFCc;
-        "forge-1.21.6" = _z87jmS2H;
-        "forge-1.21.7" = _WHyQh98M;
-        "forge-1.21.8" = _SWWBpUVJ;
-        "forge-1.21.10" = _DOf7orqp;
-        "forge-26.1.2" = _w7SQ9I8E;
-        "forge-26.2" = _bPHo65zw;
-        "neoforge-1.20.4" = _v864yfrB;
-        "neoforge-1.20.6" = _9dCzTSBx;
-        "neoforge-1.21" = _BQkOYXRW;
-        "neoforge-1.21.1" = _cqzu47BZ;
-        "neoforge-1.21.3" = _WCEir3SQ;
-        "neoforge-1.21.4" = _I8XpfEYQ;
-        "neoforge-1.21.5" = _qhI37Kxm;
-        "neoforge-1.21.6" = _GN0xYckT;
-        "neoforge-1.21.7" = _I8tD5fu0;
-        "neoforge-1.21.8" = _XrZ7WNMW;
-        "neoforge-1.21.10" = _ygqqYz40;
-        "neoforge-26.1.2" = _rknjTpde;
-        "neoforge-26.2" = _La6fhS0p;
+        "rD0WXxT3" = _rD0WXxT3;
+        "q1O8NIZ8" = _q1O8NIZ8;
+        "q56epWtL" = _q56epWtL;
+        "zeGJ4Inn" = _zeGJ4Inn;
+        "1NCJUuDN" = _1NCJUuDN;
+        "ePZQaQYp" = _ePZQaQYp;
+        "rKubmNmx" = _rKubmNmx;
+        "y5Opqb9x" = _y5Opqb9x;
+        "Gtn0nA49" = _Gtn0nA49;
+        "u29pY7h1" = _u29pY7h1;
+        "4ADDZFdP" = _4ADDZFdP;
+        "Fu54EK7s" = _Fu54EK7s;
+        "X2sABS78" = _X2sABS78;
+        "RVsfIVwS" = _RVsfIVwS;
+        "278MFaOq" = _278MFaOq;
+        "woEJ56im" = _woEJ56im;
+        "VXWvq0CW" = _VXWvq0CW;
+        "GQBppuM1" = _GQBppuM1;
+        "OslFomf3" = _OslFomf3;
+        "Ilykbhhx" = _Ilykbhhx;
+        "3bXD9Myu" = _3bXD9Myu;
+        "TcqTlG2A" = _TcqTlG2A;
+        "xJ6CFa1d" = _xJ6CFa1d;
+        "N5LxVEVg" = _N5LxVEVg;
+        "obkcfvsR" = _obkcfvsR;
+        "Oq8RadqY" = _Oq8RadqY;
+        "zcon4drM" = _zcon4drM;
+        "o3yXhjRW" = _o3yXhjRW;
+        "axEZxVCS" = _axEZxVCS;
+        "HAG4aAzI" = _HAG4aAzI;
+        "ZzHcieXk" = _ZzHcieXk;
+        "6KpbgTpH" = _6KpbgTpH;
+        "fouAnmJH" = _fouAnmJH;
+        "E2RGIDLY" = _E2RGIDLY;
+        "iyvDJHmV" = _iyvDJHmV;
+        "xT3tbQdS" = _xT3tbQdS;
+        "T5ZOGdmO" = _T5ZOGdmO;
+        "forge-1.18" = _rD0WXxT3;
+        "forge-1.18.2" = _q1O8NIZ8;
+        "forge-1.19" = _q56epWtL;
+        "forge-1.19.1" = _zeGJ4Inn;
+        "forge-1.19.2" = _1NCJUuDN;
+        "forge-1.19.3" = _ePZQaQYp;
+        "forge-1.20" = _rKubmNmx;
+        "forge-1.20.1" = _y5Opqb9x;
+        "forge-1.20.2" = _Gtn0nA49;
+        "forge-1.20.4" = _u29pY7h1;
+        "forge-1.20.6" = _4ADDZFdP;
+        "forge-1.21" = _Fu54EK7s;
+        "forge-1.21.1" = _X2sABS78;
+        "forge-1.21.3" = _RVsfIVwS;
+        "forge-1.21.4" = _278MFaOq;
+        "forge-1.21.5" = _woEJ56im;
+        "forge-1.21.6" = _VXWvq0CW;
+        "forge-1.21.7" = _GQBppuM1;
+        "forge-1.21.8" = _OslFomf3;
+        "forge-1.21.10" = _Ilykbhhx;
+        "forge-26.1.2" = _3bXD9Myu;
+        "forge-26.2" = _TcqTlG2A;
+        "forge-26.3" = _xJ6CFa1d;
+        "neoforge-1.20.4" = _N5LxVEVg;
+        "neoforge-1.20.6" = _obkcfvsR;
+        "neoforge-1.21" = _Oq8RadqY;
+        "neoforge-1.21.1" = _zcon4drM;
+        "neoforge-1.21.3" = _o3yXhjRW;
+        "neoforge-1.21.4" = _axEZxVCS;
+        "neoforge-1.21.5" = _HAG4aAzI;
+        "neoforge-1.21.6" = _ZzHcieXk;
+        "neoforge-1.21.7" = _6KpbgTpH;
+        "neoforge-1.21.8" = _fouAnmJH;
+        "neoforge-1.21.10" = _E2RGIDLY;
+        "neoforge-26.1.2" = _iyvDJHmV;
+        "neoforge-26.2" = _xT3tbQdS;
+        "neoforge-26.3" = _T5ZOGdmO;
         "pkg-1.3" = _MzshYnlo;
         "pkg-1.4" = _vsndI2eb;
         "pkg-1.6" = _2mvpKMJK;
         "pkg-1.7" = _nwMehMtK;
-        "pkg-1.0" = _La6fhS0p;
+        "pkg-1.0" = _T5ZOGdmO;
         "pkg-1.8" = _crV387Bc;
         "pkg-1.9" = _8YRJ86Nf;
-        "pkg-1.2" = _ZRaJD3gJ;
-        "pkg-1.1" = _ygqqYz40;
-        "default" = _La6fhS0p;
+        "pkg-1.2" = _zcon4drM;
+        "pkg-1.1" = _xT3tbQdS;
+        "pkg-1.10" = _u29pY7h1;
+        "pkg-1.16" = _4ADDZFdP;
+        "default" = _T5ZOGdmO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "decorative-lattices";

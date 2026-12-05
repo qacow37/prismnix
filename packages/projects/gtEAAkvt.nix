@@ -606,6 +606,16 @@ let
             "file" = "Decorativewoodenlattices 26.2 - v1.0 - NeoForge.jar";
             "hash" = "sha512-sqJU3L4L0GOSTmanD+f616tyPm6rFna6x8kURJl4Mh71DdMyjm671Eh/93jKZP5au4t4u/8VnSZPVtjKZaVffg==";
         };
+        _P4n6Gun7 = {
+            "id" = "P4n6Gun7";
+            "file" = "Decorativewoodenlattices 26.3 - v1.0 - Forge.jar";
+            "hash" = "sha512-Ze4gtAG8yiWVwIvFUCFKOhy5GwAYpQH5a9HOlDaC+OHyP9cXa7xi7FzlD+4raN8+8tRFxKRZGwEOLB07ds4llQ==";
+        };
+        _1fjm4mgd = {
+            "id" = "1fjm4mgd";
+            "file" = "Decorativewoodenlattices 26.3 - v1.0 - NeoForge.jar";
+            "hash" = "sha512-vM2t4n6RapQSPFuUnQF9Nm3Cv0W0t6wzAGC65Qy0BKS75xAz55SJ/zWHeAPQXh6gy0UVMlpdm0MYWB08sFNgGg==";
+        };
     in {
         "tHlaSIBE" = _tHlaSIBE;
         "fNQUSTxZ" = _fNQUSTxZ;
@@ -728,6 +738,8 @@ let
         "Ofgfx33e" = _Ofgfx33e;
         "c5Ar80fb" = _c5Ar80fb;
         "py3748nc" = _py3748nc;
+        "P4n6Gun7" = _P4n6Gun7;
+        "1fjm4mgd" = _1fjm4mgd;
         "forge-1.18" = _O7j1aBwf;
         "forge-1.18.2" = _wTADZqAp;
         "forge-1.19" = _WlIzXNi8;
@@ -750,6 +762,7 @@ let
         "forge-1.21.10" = _3Vd64Lkx;
         "forge-26.1.2" = _pOdwvFjB;
         "forge-26.2" = _c5Ar80fb;
+        "forge-26.3" = _P4n6Gun7;
         "neoforge-1.20.4" = _NNpyK2sU;
         "neoforge-1.20.6" = _dMbex5qd;
         "neoforge-1.21" = _rz9Uk9lT;
@@ -763,7 +776,8 @@ let
         "neoforge-1.21.10" = _k7BbSrPD;
         "neoforge-26.1.2" = _Ofgfx33e;
         "neoforge-26.2" = _py3748nc;
-        "pkg-1.0" = _py3748nc;
+        "neoforge-26.3" = _1fjm4mgd;
+        "pkg-1.0" = _1fjm4mgd;
         "pkg-1.1" = _GTVk4zwy;
         "pkg-1.2" = _KGu9qiLA;
         "pkg-1.3" = _3izt4G2G;
@@ -771,7 +785,7 @@ let
         "pkg-1.5" = _ChT9I4AU;
         "pkg-1.6" = _ngvfGQC9;
         "pkg-1.8" = _UZRQYl9f;
-        "default" = _py3748nc;
+        "default" = _1fjm4mgd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "decorative-wooden-lattices";
