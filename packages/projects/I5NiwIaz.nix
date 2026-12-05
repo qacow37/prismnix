@@ -31,6 +31,36 @@ let
             "file" = "NoShade+ (OwnVerse Edition) 1.20-26x v.05.zip";
             "hash" = "sha512-61rz/o434XLnF76abIb/Nb95IlZw4LPHBIxstqkTJ7GGZVt9QpNR732l8B2DrNPeqHhFpRHJPVf90URfZMzQYw==";
         };
+        _xIxNK1JV = {
+            "id" = "xIxNK1JV";
+            "file" = "NoShadePlus-Minecraft-1.21.1 v.06.zip";
+            "hash" = "sha512-5AaoMcq7QlyIxGx3/L2Kgcuc8nkxvD/nIcJUkYHAjMbrxK/DG/75gGTXbkSQbTKAelK2Hr324GP4T4tyrV38hA==";
+        };
+        _BINaofUQ = {
+            "id" = "BINaofUQ";
+            "file" = "NoShadePlus-Minecraft-1.21.4.zip";
+            "hash" = "sha512-rtkGtpNUoscW4Wkn029Y1WfSokXm2+lXtilGrfF6WFsq2FQ7DdT+R9CSJpPqCQXyb7LqufL2It8l8/EaIhAT+Q==";
+        };
+        _Ly1khxtc = {
+            "id" = "Ly1khxtc";
+            "file" = "NoShadePlus-Minecraft-1.21.5 v.06.zip";
+            "hash" = "sha512-4YE/T399oE9G9pbuuT1veXPhEQqwlIsoNfRlz/UZM7kMQaOrGlo5vhpRaaiNBh14acRMBGa2xp1T2oDqlNoWMg==";
+        };
+        _43S3ZdQZ = {
+            "id" = "43S3ZdQZ";
+            "file" = "NoShadePlus-Minecraft-1.21.8 v.06.zip";
+            "hash" = "sha512-/dWNl1FtJ0wuuFY7wov40VI1iGWeCbqrGruC5I/Lthq4kGTrFIW8Vx/qyIeF5zzYVU/wvsDRpz4Gtvpa7BXWKw==";
+        };
+        _hH78nkLX = {
+            "id" = "hH78nkLX";
+            "file" = "NoShadePlus-Minecraft-1.21.11 v.06.zip";
+            "hash" = "sha512-/TCGbIqSiyS/1EpBHGs8iYKKFbbBs8tDD/bVm9vMvJ4nFkdeNMu67q4dw+VsT0hiWd68niYP7IdjYjRYEQeRMQ==";
+        };
+        _cXrdRQNW = {
+            "id" = "cXrdRQNW";
+            "file" = "NoShadePlus-Minecraft-26.1.1 v.06.zip";
+            "hash" = "sha512-eH6MeyeO36gWsTc1txhphN5AZFTf7EJvAZ5pkseWYOt8/nNXOc5YefgElZXBZ5ZqZ8GZ/EKY3qIxpbp5PSObNQ==";
+        };
     in {
         "aK3Ao3nx" = _aK3Ao3nx;
         "oSCfrFeL" = _oSCfrFeL;
@@ -38,6 +68,12 @@ let
         "nByw6S3T" = _nByw6S3T;
         "HCdHqPba" = _HCdHqPba;
         "L5Hs25FH" = _L5Hs25FH;
+        "xIxNK1JV" = _xIxNK1JV;
+        "BINaofUQ" = _BINaofUQ;
+        "Ly1khxtc" = _Ly1khxtc;
+        "43S3ZdQZ" = _43S3ZdQZ;
+        "hH78nkLX" = _hH78nkLX;
+        "cXrdRQNW" = _cXrdRQNW;
         "minecraft-1.20" = _L5Hs25FH;
         "minecraft-1.20.1" = _L5Hs25FH;
         "minecraft-1.20.2" = _L5Hs25FH;
@@ -45,21 +81,21 @@ let
         "minecraft-1.20.4" = _L5Hs25FH;
         "minecraft-1.20.5" = _L5Hs25FH;
         "minecraft-1.20.6" = _L5Hs25FH;
-        "minecraft-1.21" = _L5Hs25FH;
-        "minecraft-1.21.1" = _L5Hs25FH;
+        "minecraft-1.21" = _xIxNK1JV;
+        "minecraft-1.21.1" = _xIxNK1JV;
         "minecraft-1.21.2" = _L5Hs25FH;
         "minecraft-1.21.3" = _L5Hs25FH;
         "minecraft-24w44a" = _L5Hs25FH;
         "minecraft-24w45a" = _L5Hs25FH;
         "minecraft-24w46a" = _L5Hs25FH;
-        "minecraft-1.21.4" = _L5Hs25FH;
-        "minecraft-1.21.5" = _L5Hs25FH;
+        "minecraft-1.21.4" = _BINaofUQ;
+        "minecraft-1.21.5" = _Ly1khxtc;
         "minecraft-1.21.6" = _L5Hs25FH;
-        "minecraft-1.21.7" = _L5Hs25FH;
-        "minecraft-1.21.8" = _L5Hs25FH;
+        "minecraft-1.21.7" = _43S3ZdQZ;
+        "minecraft-1.21.8" = _43S3ZdQZ;
         "minecraft-1.21.9" = _L5Hs25FH;
         "minecraft-1.21.10" = _L5Hs25FH;
-        "minecraft-1.21.11" = _L5Hs25FH;
+        "minecraft-1.21.11" = _hH78nkLX;
         "minecraft-24w33a" = _L5Hs25FH;
         "minecraft-24w34a" = _L5Hs25FH;
         "minecraft-24w35a" = _L5Hs25FH;
@@ -87,13 +123,13 @@ let
         "minecraft-26.1-rc-1" = _A1BPQZsL;
         "minecraft-26.1-rc-2" = _A1BPQZsL;
         "minecraft-26.1-rc-3" = _A1BPQZsL;
-        "minecraft-26.1" = _L5Hs25FH;
+        "minecraft-26.1" = _cXrdRQNW;
         "minecraft-26.1.1-rc-1" = _A1BPQZsL;
-        "minecraft-26.1.1" = _L5Hs25FH;
+        "minecraft-26.1.1" = _cXrdRQNW;
         "minecraft-26w14a" = _HCdHqPba;
         "minecraft-26.2-snapshot-1" = _HCdHqPba;
         "minecraft-26.1.2-rc-1" = _A1BPQZsL;
-        "minecraft-26.1.2" = _L5Hs25FH;
+        "minecraft-26.1.2" = _cXrdRQNW;
         "minecraft-26.2-snapshot-2" = _HCdHqPba;
         "minecraft-26.2-snapshot-3" = _HCdHqPba;
         "minecraft-26.2-snapshot-4" = _HCdHqPba;
@@ -172,7 +208,13 @@ let
         "pkg-v.03" = _nByw6S3T;
         "pkg-v.04" = _HCdHqPba;
         "pkg-v.05-(OwnVerse-Edition)" = _L5Hs25FH;
-        "default" = _L5Hs25FH;
+        "pkg-v.06-1.21.1" = _xIxNK1JV;
+        "pkg-v.06-1.21.4" = _BINaofUQ;
+        "pkg-v.06-1.21.5" = _Ly1khxtc;
+        "pkg-v.06-1.21.8" = _43S3ZdQZ;
+        "pkg-v.06-1.21.11" = _hH78nkLX;
+        "pkg-v.06-26.1.1" = _cXrdRQNW;
+        "default" = _cXrdRQNW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-shade-+-fps-boost";

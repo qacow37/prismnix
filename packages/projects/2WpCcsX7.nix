@@ -151,6 +151,11 @@ let
             "file" = "hysk_tooltips-2.2.0F-1.20.1+forge.jar";
             "hash" = "sha512-LXh/mfmEAVGd0j+8jKwi+IejVKLxsx0z3zCrztXdKs2lTcKOhyg8q+S76fkhGQCnEuMe7JeEpbBHjc7ohaq/Cw==";
         };
+        _2dPuzY6t = {
+            "id" = "2dPuzY6t";
+            "file" = "hysk_tooltips-2.2.0S+1.21.1+neoforge.jar";
+            "hash" = "sha512-eigisRJP1hh1n9aspv8b27Lezfr2PyMkW+2gCMazSR5R0UhNYs48zHmQdG5rWvYepfboqm4pRF4gDq6lg40Tng==";
+        };
     in {
         "HGnVv7Ak" = _HGnVv7Ak;
         "EyQUMAXD" = _EyQUMAXD;
@@ -182,6 +187,7 @@ let
         "aQT964TV" = _aQT964TV;
         "XEuP98eA" = _XEuP98eA;
         "d0jyypfW" = _d0jyypfW;
+        "2dPuzY6t" = _2dPuzY6t;
         "fabric-1.21.11" = _YAplAiYi;
         "fabric-1.21.10" = _qSlLo0zv;
         "fabric-1.21.9" = _fTSultJ8;
@@ -193,7 +199,7 @@ let
         "fabric-26.2" = _t5J8WOEg;
         "fabric-26.3" = _XEuP98eA;
         "forge-1.20.1" = _d0jyypfW;
-        "neoforge-1.21.1" = _aQT964TV;
+        "neoforge-1.21.1" = _2dPuzY6t;
         "pkg-1.0.2" = _HGnVv7Ak;
         "pkg-1.0.3" = _EyQUMAXD;
         "pkg-1.0.4" = _SJ2OhMtB;
@@ -224,7 +230,8 @@ let
         "pkg-2.2.0" = _aQT964TV;
         "pkg-2.2.0+26.3" = _XEuP98eA;
         "pkg-2.2.0F-1.20.1+forge" = _d0jyypfW;
-        "default" = _d0jyypfW;
+        "pkg-2.2.0S" = _2dPuzY6t;
+        "default" = _2dPuzY6t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hysk-tooltips";

@@ -631,6 +631,11 @@ let
             "file" = "antixray-neoforge-1.4.17+26.3-all.jar";
             "hash" = "sha512-jt+g2DMmWuF0Innad0GGx5F8a03hsv1NWIphidIWSSIASbtj3I4aa8L6EHy4mj2+g4dBnw3slWZztiHjbsz6Tw==";
         };
+        _BWAMHF9n = {
+            "id" = "BWAMHF9n";
+            "file" = "antixray-fabric-1.4.17+26.4-rc-1.jar";
+            "hash" = "sha512-z3xTbRarNqzpf4ncedV+UTH0wyj7XLPEif034y90FDS5/XjbjbQPeUH1zdD3jfkpteQ6W87810L5L4ONopfpSA==";
+        };
     in {
         "sDpRud8H" = _sDpRud8H;
         "rbkHv5Pp" = _rbkHv5Pp;
@@ -758,6 +763,7 @@ let
         "AU5FnTTj" = _AU5FnTTj;
         "WpA0sbt9" = _WpA0sbt9;
         "pz4FyHTt" = _pz4FyHTt;
+        "BWAMHF9n" = _BWAMHF9n;
         "fabric-1.17" = _EQCo3Df0;
         "fabric-1.17.1" = _EQCo3Df0;
         "fabric-1.16.5" = _RI3CvrQa;
@@ -815,6 +821,7 @@ let
         "fabric-26.2-rc-2" = _AK313N9m;
         "fabric-26.2" = _o7CvEVep;
         "fabric-26.3" = _AU5FnTTj;
+        "fabric-26.4-rc-1" = _BWAMHF9n;
         "forge-1.18" = _BXWR3yn8;
         "forge-1.18.1" = _BXWR3yn8;
         "forge-1.18.2" = _tR9T8qrt;
@@ -865,6 +872,7 @@ let
         "quilt-26.2-rc-2" = _AK313N9m;
         "quilt-26.2" = _o7CvEVep;
         "quilt-26.3" = _AU5FnTTj;
+        "quilt-26.4-rc-1" = _BWAMHF9n;
         "neoforge-1.20.6" = _rMeoWwJK;
         "neoforge-1.20.4" = _IVxZW0NC;
         "neoforge-1.21" = _XgQWQ2Hj;
@@ -976,7 +984,8 @@ let
         "pkg-fabric-1.4.17+26.3" = _AU5FnTTj;
         "pkg-neoforge-1.4.17+26.1.2" = _WpA0sbt9;
         "pkg-neoforge-1.4.17+26.3" = _pz4FyHTt;
-        "default" = _pz4FyHTt;
+        "pkg-fabric-1.4.17+26.4-rc-1" = _BWAMHF9n;
+        "default" = _BWAMHF9n;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anti-xray";

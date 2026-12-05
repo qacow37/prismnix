@@ -101,6 +101,11 @@ let
             "file" = "gentlyholds-1.2.3+mc26.1.2.jar";
             "hash" = "sha512-RonmhofmUR7X55O4Z+fZIXMBGrfVCal7L1ZvhiMGhq444H9O2gwNOjKDwxsOTQP9bDUnYbWJuuhQZpeO4uFVdw==";
         };
+        _ZarE9VbN = {
+            "id" = "ZarE9VbN";
+            "file" = "gentlyholds-1.2.3+mc26.4.jar";
+            "hash" = "sha512-nlXRxrdjWEmj6Ok72c9uLc/jwZSCLxA5sKKaVrxalQLmWnnd+C7HXiMIbnjkHcYPKVClu/DUJCbahJJ1E3T3VA==";
+        };
     in {
         "uP24cZtr" = _uP24cZtr;
         "RR1sLnm8" = _RR1sLnm8;
@@ -122,6 +127,7 @@ let
         "rb52PdLM" = _rb52PdLM;
         "jTZAUxLw" = _jTZAUxLw;
         "kl6CRETI" = _kl6CRETI;
+        "ZarE9VbN" = _ZarE9VbN;
         "fabric-1.20.1" = _uP24cZtr;
         "fabric-1.21.1" = _WoE0YBDG;
         "fabric-1.21.6" = _5XlFCFdg;
@@ -141,6 +147,7 @@ let
         "fabric-26.2" = _jTZAUxLw;
         "fabric-26.3-rc-2" = _rb52PdLM;
         "fabric-26.3" = _rb52PdLM;
+        "fabric-26.4-rc-1" = _ZarE9VbN;
         "quilt-1.20.1" = _uP24cZtr;
         "quilt-1.21.1" = _RR1sLnm8;
         "pkg-1.0.0+mc1.20.1" = _uP24cZtr;
@@ -163,7 +170,8 @@ let
         "pkg-1.2.3+mc26.3" = _rb52PdLM;
         "pkg-1.2.3+mc26.2" = _jTZAUxLw;
         "pkg-1.2.3+mc26.1.2" = _kl6CRETI;
-        "default" = _kl6CRETI;
+        "pkg-1.2.3+mc26.4" = _ZarE9VbN;
+        "default" = _ZarE9VbN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gently-holds";

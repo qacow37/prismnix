@@ -236,6 +236,11 @@ let
             "file" = "spicedcider-5.0.1.jar";
             "hash" = "sha512-M92aa+IdqelrmQNofWk6g7y9618VX9sesi3DwIFEu77yiqyMpiM+N0khxhtJGPAb0m80zUP/qB65YFPm36cSCg==";
         };
+        _s38OpPNe = {
+            "id" = "s38OpPNe";
+            "file" = "spicedcider-5.1.0.jar";
+            "hash" = "sha512-ewOBZleanTTh5zxdUdXlruD8/bmms+vqXu6H9ogl5sHBFKh0MAhlxhRfXQxGfFfKW/FPSEr4BVayHPHU3POZgA==";
+        };
     in {
         "ctkV4nrf" = _ctkV4nrf;
         "6E34WZj5" = _6E34WZj5;
@@ -284,7 +289,8 @@ let
         "vBSoWedV" = _vBSoWedV;
         "j03QOgau" = _j03QOgau;
         "9h1cyC67" = _9h1cyC67;
-        "neoforge-1.21.1" = _9h1cyC67;
+        "s38OpPNe" = _s38OpPNe;
+        "neoforge-1.21.1" = _s38OpPNe;
         "pkg-1.0.0" = _ctkV4nrf;
         "pkg-1.1.0+1.21.1" = _6E34WZj5;
         "pkg-1.1.1+1.21.1" = _ZWUToOof;
@@ -328,7 +334,8 @@ let
         "pkg-4.0.0+1.21.1" = _vBSoWedV;
         "pkg-5.0.0+1.21.1" = _j03QOgau;
         "pkg-5.0.1+1.21.1" = _9h1cyC67;
-        "default" = _9h1cyC67;
+        "pkg-5.1.0+1.21.1" = _s38OpPNe;
+        "default" = _s38OpPNe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cider-core";

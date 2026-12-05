@@ -221,6 +221,16 @@ let
             "file" = "kaleidoscope_chinesefood-1.2.0-1.20.1-all.jar";
             "hash" = "sha512-1GmhwwpLIvykR0Ev4TqyWPPC+e3BEJBUf7zlzPlAI2weWfN2ql+YDy6a0f2bo4hk428Cc7zQ8/BiUqUqW8h0tA==";
         };
+        _jSzfsaBB = {
+            "id" = "jSzfsaBB";
+            "file" = "kaleidoscope_chinesefood-1.2.1-1.20.1-all.jar";
+            "hash" = "sha512-Hse+Ndb8gcPxlpvRr10b0Vni7O6i+/5vhTJGMXC9jI7Dq7vOeQckunE98RUqSxlZoqwdqE1iNu9Hd+pIuUa5LA==";
+        };
+        _KLD8lOTr = {
+            "id" = "KLD8lOTr";
+            "file" = "kaleidoscope_chinesefood-1.2.1-neoforge+1.21.1.jar";
+            "hash" = "sha512-O7YIpCslXCnvsnQsfriJ39iAqj5fGYE4caIleWO6HZSDs+3WjLf97Q7jijUR8VYgNNZoUFHlvba9t2BhkAgG2w==";
+        };
     in {
         "LEBtFHIZ" = _LEBtFHIZ;
         "7NKxcMWF" = _7NKxcMWF;
@@ -266,8 +276,10 @@ let
         "hFfTIf8r" = _hFfTIf8r;
         "AD4E1rZ6" = _AD4E1rZ6;
         "tYeQAVbW" = _tYeQAVbW;
-        "forge-1.20.1" = _tYeQAVbW;
-        "neoforge-1.21.1" = _AD4E1rZ6;
+        "jSzfsaBB" = _jSzfsaBB;
+        "KLD8lOTr" = _KLD8lOTr;
+        "forge-1.20.1" = _jSzfsaBB;
+        "neoforge-1.21.1" = _KLD8lOTr;
         "pkg-1.0.1-BETA-1.20.1" = _LEBtFHIZ;
         "pkg-1.0.2-BETA-1.20.1" = _7NKxcMWF;
         "pkg-1.0.1-BETA-neoforge+1.21.1" = _SUYOBtIU;
@@ -312,7 +324,9 @@ let
         "pkg-1.1.16-neoforge+1.21.1" = _hFfTIf8r;
         "pkg-1.2.0-neoforge+1.21.1" = _AD4E1rZ6;
         "pkg-1.2.0-1.20.1" = _tYeQAVbW;
-        "default" = _tYeQAVbW;
+        "pkg-1.2.1-1.20.1" = _jSzfsaBB;
+        "pkg-1.2.1-neoforge+1.21.1" = _KLD8lOTr;
+        "default" = _KLD8lOTr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kaleidoscopechinesefood";

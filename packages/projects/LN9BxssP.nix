@@ -331,6 +331,11 @@ let
             "file" = "supermartijn642configlib-1.1.8a-fabric-mc26.3.jar";
             "hash" = "sha512-u2DCnUCe0nSfekoIssa5XBEBkZFIKKVK7X7UvneTYrWouhP4cbcrbbshBZrjl6sVYduOg6qYgXPrY64A02m/Aw==";
         };
+        _q9mq1IDs = {
+            "id" = "q9mq1IDs";
+            "file" = "supermartijn642configlib-1.1.8-forge-mc26.3.jar";
+            "hash" = "sha512-ARqnDF1wobXf7z+UL1BMXn8EGcgrkhypFHUJUxH+Gz9bdGepPfO01yfHxLmYIwx23jBHIxpjorEUCulCcwcp4g==";
+        };
     in {
         "IODfugHm" = _IODfugHm;
         "weSCXEK2" = _weSCXEK2;
@@ -398,6 +403,7 @@ let
         "aX2tCZWA" = _aX2tCZWA;
         "iInTTGso" = _iInTTGso;
         "eYcALOr1" = _eYcALOr1;
+        "q9mq1IDs" = _q9mq1IDs;
         "forge-1.12" = _IJL4TGRd;
         "forge-1.12.1" = _IJL4TGRd;
         "forge-1.12.2" = _IJL4TGRd;
@@ -448,6 +454,7 @@ let
         "forge-26.1.1" = _DsOjg1J5;
         "forge-26.1.2" = _DsOjg1J5;
         "forge-26.2" = _1WLS20zA;
+        "forge-26.3" = _q9mq1IDs;
         "fabric-1.18" = _YYWuaEEi;
         "fabric-1.18.1" = _YYWuaEEi;
         "fabric-1.18.2" = _YYWuaEEi;
@@ -628,7 +635,8 @@ let
         "pkg-1.1.8a-fabric-mc26.1" = _aX2tCZWA;
         "pkg-1.1.8a-fabric-mc26.2" = _iInTTGso;
         "pkg-1.1.8a-fabric-mc26.3" = _eYcALOr1;
-        "default" = _eYcALOr1;
+        "pkg-1.1.8-forge-mc26.3" = _q9mq1IDs;
+        "default" = _q9mq1IDs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "supermartijn642s-config-lib";

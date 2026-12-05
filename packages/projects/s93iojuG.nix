@@ -341,6 +341,16 @@ let
             "file" = "ConquestReforged-forge-1.20.1-1.7.0.jar";
             "hash" = "sha512-XrFWOkTtrKoYxbIql4Ge7hc8GfrguQr+LIRpHZdTNQZP/TLctnzYg4UD/NogX9mC9eEDZfC+QfFSV1p6BCcZDg==";
         };
+        _WdpT5thD = {
+            "id" = "WdpT5thD";
+            "file" = "ConquestReforged-fabric-1.21.1-1.7.0.jar";
+            "hash" = "sha512-C/JgqLmD0EHLB/tl2tMhpKLPjC4HBu+aJmaHTIhZt6lrR6tWEXMuhBtM/IYhQYFxCVngeJS1aKoQsoWqbXcMMQ==";
+        };
+        _Pxjx5XLk = {
+            "id" = "Pxjx5XLk";
+            "file" = "ConquestReforged-neoforge-1.21.1-1.7.0.jar";
+            "hash" = "sha512-9Vu4j1jfWzahtKLpX1sch6RHX2JuhKCYlpD5bsBzb05EUNuM2XMxaMxbCMumqUhYeOJXK+KiCo7lttGjF+c2rg==";
+        };
     in {
         "r3McPTXg" = _r3McPTXg;
         "DJzAQEJR" = _DJzAQEJR;
@@ -410,6 +420,8 @@ let
         "AaPETHNU" = _AaPETHNU;
         "ig3yxqkP" = _ig3yxqkP;
         "dpfs1fNi" = _dpfs1fNi;
+        "WdpT5thD" = _WdpT5thD;
+        "Pxjx5XLk" = _Pxjx5XLk;
         "forge-1.18.2" = _r3McPTXg;
         "forge-1.10.2" = _eGiFfxs4;
         "forge-1.12.2" = _6pTzZPph;
@@ -418,6 +430,8 @@ let
         "forge-1.20.1" = _dpfs1fNi;
         "fabric-1.19.2" = _J1W8579i;
         "fabric-1.20.1" = _ig3yxqkP;
+        "fabric-1.21.1" = _WdpT5thD;
+        "neoforge-1.21.1" = _Pxjx5XLk;
         "pkg-7.0.4" = _r3McPTXg;
         "pkg-1.0.2" = _DJzAQEJR;
         "pkg-1.0.3" = _J1W8579i;
@@ -457,8 +471,8 @@ let
         "pkg-1.6.0" = _KkysRwHv;
         "pkg-1.6.1" = _tkXlWdze;
         "pkg-1.6.2" = _AaPETHNU;
-        "pkg-1.7.0" = _dpfs1fNi;
-        "default" = _dpfs1fNi;
+        "pkg-1.7.0" = _Pxjx5XLk;
+        "default" = _Pxjx5XLk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "conquest-reforged";

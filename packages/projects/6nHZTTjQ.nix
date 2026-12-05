@@ -1016,6 +1016,11 @@ let
             "file" = "wormhole-1.1.17-neoforge-mc26.3.jar";
             "hash" = "sha512-mWnSmLeonsmOwLdS8hOBR/u4yL3a92E/bopUX89jtKmA54CD8AS8S9Pim9H5XgVOJI2f1qw7lUZlw8yEoU+H1g==";
         };
+        _qsbzg9KH = {
+            "id" = "qsbzg9KH";
+            "file" = "wormhole-1.1.17-forge-mc26.3.jar";
+            "hash" = "sha512-nW3QNSNF0FuLk/FbAXPAlMx+4lTrjbwR/P+RiXLCUefwKc7KfLaZe86+5744CjwGwND7zAiHl2CDoeZuwoZNJw==";
+        };
     in {
         "2LfScc80" = _2LfScc80;
         "ntlwKqse" = _ntlwKqse;
@@ -1220,6 +1225,7 @@ let
         "lwRxXe5V" = _lwRxXe5V;
         "EBxuaAmZ" = _EBxuaAmZ;
         "I6UXj8L6" = _I6UXj8L6;
+        "qsbzg9KH" = _qsbzg9KH;
         "forge-1.12" = _u8Hue0QR;
         "forge-1.12.1" = _u8Hue0QR;
         "forge-1.12.2" = _u8Hue0QR;
@@ -1270,6 +1276,7 @@ let
         "forge-26.1.1" = _5zGbhZbH;
         "forge-26.1.2" = _5zGbhZbH;
         "forge-26.2" = _vBBMJMmB;
+        "forge-26.3" = _qsbzg9KH;
         "fabric-1.18" = _QeT7KnjS;
         "fabric-1.18.1" = _QeT7KnjS;
         "fabric-1.18.2" = _QeT7KnjS;
@@ -1582,7 +1589,8 @@ let
         "pkg-1.1.17a-neoforge-mc26.2" = _lwRxXe5V;
         "pkg-1.1.17-fabric-mc26.3" = _EBxuaAmZ;
         "pkg-1.1.17-neoforge-mc26.3" = _I6UXj8L6;
-        "default" = _I6UXj8L6;
+        "pkg-1.1.17-forge-mc26.3" = _qsbzg9KH;
+        "default" = _qsbzg9KH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wormhole";

@@ -381,6 +381,46 @@ let
             "file" = "torosautoattack-1.21.10+1.1.jar";
             "hash" = "sha512-dhkJulDfEreoliyAXiSzJjHHAj2AnXlg/VpBAQBzKJkzIYPt3ZOpKtOfuImJFdGwVCWhu/XmUnbORIWNezizbg==";
         };
+        _z9XvgNEu = {
+            "id" = "z9XvgNEu";
+            "file" = "torosautoattack-26.3+1.5.jar";
+            "hash" = "sha512-QCcxqBEDJvlsj+ZPkcsuYuyXC/8eyDYr8r4SxYkedtnJM077pz6aod2S0G4dH/D1HhEPnDe7A3cyA1GyOAdzMw==";
+        };
+        _ftcnnCQY = {
+            "id" = "ftcnnCQY";
+            "file" = "torosautoattack-26.2+1.5.jar";
+            "hash" = "sha512-Rkzlpcrcxi5K/VuX/TSU6q1UmoOZNEh8MzPmgwuUzRsDKFoKowROl4+4ViSbv/nOxJNErpfvvvuSXt0SX/Ddxw==";
+        };
+        _8p9VqyWK = {
+            "id" = "8p9VqyWK";
+            "file" = "torosautoattack-26.1.2+1.5.jar";
+            "hash" = "sha512-KRRNbxo5Q5KtLsenju+nHwgSxzH1Mij98sMHZyeD5TnFUqNvbrBgsGFe7URu5sBxBBb/GqfQ3ltfKJF9lMJnCA==";
+        };
+        _pwCB3fNk = {
+            "id" = "pwCB3fNk";
+            "file" = "torosautoattack-1.21.11+1.5.jar";
+            "hash" = "sha512-jaZP46eBTDyv9ZDA96l/MgLrBek13YYXSBJLXFaKXwE6qd6ZjMq98GhvnaEj4/ZDGiQR3PgjT9Daepy3vW1lwA==";
+        };
+        _b5H5Rssv = {
+            "id" = "b5H5Rssv";
+            "file" = "torosautoattack-1.21.8+1.2.jar";
+            "hash" = "sha512-NH7RzPD7vrqIv+DbNDh7Ce7vCy7lastKRKK7np95vLXIjHSO/nKvwxzi6HLPZr20h7cYY2cUC+LKu8Aba0qUAA==";
+        };
+        _WM11tNDm = {
+            "id" = "WM11tNDm";
+            "file" = "torosautoattack-1.21.1+1.9.jar";
+            "hash" = "sha512-xMG04pztPmb6SEvNVGHk/Are2LePx62T0ISIxkRfCfQo6hTCRojqxCoCFrD0aq2oDmFzhUFlx9IjP6y2ZvNzzg==";
+        };
+        _hee0oTIt = {
+            "id" = "hee0oTIt";
+            "file" = "torosautoattack-1.21.10+1.2.jar";
+            "hash" = "sha512-0DIc2bmMb7szU+QQsCqiP3+k3LyJ/7j1Z3nR/792Fh6Iu1+xXOGxGVlKm4BKQXYNGfA8/XmY/RJ1WwjvJ38WCQ==";
+        };
+        _8le839o9 = {
+            "id" = "8le839o9";
+            "file" = "torosautoattack-1.20.1+1.5.jar";
+            "hash" = "sha512-VqO3aMxO/xlydwbqqY5lCK/ZNl2FRu4iUOOCIQlhcZd/a98B4qnIbWmvGXChDhYDy/ewYjkOLEH+dwJ88awVQw==";
+        };
     in {
         "S8AU5Gkc" = _S8AU5Gkc;
         "NP6Vtxry" = _NP6Vtxry;
@@ -458,28 +498,36 @@ let
         "czv1Ln4P" = _czv1Ln4P;
         "mA0BJDJ4" = _mA0BJDJ4;
         "jbQyQFYF" = _jbQyQFYF;
+        "z9XvgNEu" = _z9XvgNEu;
+        "ftcnnCQY" = _ftcnnCQY;
+        "8p9VqyWK" = _8p9VqyWK;
+        "pwCB3fNk" = _pwCB3fNk;
+        "b5H5Rssv" = _b5H5Rssv;
+        "WM11tNDm" = _WM11tNDm;
+        "hee0oTIt" = _hee0oTIt;
+        "8le839o9" = _8le839o9;
         "fabric-1.20.4" = _AucCPbzm;
         "fabric-1.18.2" = _B0kZae0Z;
         "fabric-1.19.4" = _uoImynC0;
         "fabric-1.20.5" = _O3aJ3y9G;
         "fabric-1.19.2" = _cUmRc1Oz;
         "fabric-1.20.6" = _yjDixptw;
-        "fabric-1.20.1" = _czv1Ln4P;
+        "fabric-1.20.1" = _8le839o9;
         "fabric-1.21" = _Mb17W9dV;
-        "fabric-1.21.1" = _NxRdMUOZ;
+        "fabric-1.21.1" = _WM11tNDm;
         "fabric-1.21.3" = _f3jgc2Bn;
         "fabric-1.21.4" = _zGbNo4YN;
         "fabric-1.21.5" = _LK2PVAgg;
         "fabric-1.21.6" = _aQtyPMVO;
         "fabric-1.21.7" = _2oGyAx4i;
-        "fabric-1.21.8" = _mA0BJDJ4;
+        "fabric-1.21.8" = _b5H5Rssv;
         "fabric-1.21.9" = _BKx0mpxd;
-        "fabric-1.21.10" = _jbQyQFYF;
-        "fabric-1.21.11" = _TwRvla2H;
+        "fabric-1.21.10" = _hee0oTIt;
+        "fabric-1.21.11" = _pwCB3fNk;
         "fabric-26.1.1" = _8dPzmfvC;
-        "fabric-26.1.2" = _xbn1xKxB;
-        "fabric-26.2" = _WWv9fvv8;
-        "fabric-26.3" = _iM1HltXC;
+        "fabric-26.1.2" = _8p9VqyWK;
+        "fabric-26.2" = _ftcnnCQY;
+        "fabric-26.3" = _z9XvgNEu;
         "pkg-1.0" = _A7qeZWfF;
         "pkg-1.1" = _f3jgc2Bn;
         "pkg-1.2" = _mftHM0Xq;
@@ -517,7 +565,15 @@ let
         "pkg-1.20.1+1.4" = _czv1Ln4P;
         "pkg-1.21.8+1.1" = _mA0BJDJ4;
         "pkg-1.21.10+1.1" = _jbQyQFYF;
-        "default" = _jbQyQFYF;
+        "pkg-26.3+1.5" = _z9XvgNEu;
+        "pkg-26.2+1.5" = _ftcnnCQY;
+        "pkg-26.1.2+1.5" = _8p9VqyWK;
+        "pkg-1.21.11+1.5" = _pwCB3fNk;
+        "pkg-1.21.8+1.2" = _b5H5Rssv;
+        "pkg-1.21.1+1.9" = _WM11tNDm;
+        "pkg-1.21.10+1.2" = _hee0oTIt;
+        "pkg-1.20.1+1.5" = _8le839o9;
+        "default" = _8le839o9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "toros-auto-attack";

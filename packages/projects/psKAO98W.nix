@@ -2116,6 +2116,11 @@ let
             "file" = "oregrowth-1.2.0-neoforge-mc26.3.jar";
             "hash" = "sha512-tuO6M0wmLAymS/vYEYLhVK08JOZLPEEcb94Vjen1WQ/pYYh6t0XgbHBKyQ6DUbSlmXK3BcI8Zo6bKV2xQkeHlg==";
         };
+        _RBXiyw9O = {
+            "id" = "RBXiyw9O";
+            "file" = "oregrowth-1.2.0-forge-mc26.3.jar";
+            "hash" = "sha512-8jprEBho277fqgygRX5PY5hB6O/o37dEHPjSmVaAE8cQ/EwxcvblvSRdy37g327oWaSUxFNbbxJ8N8WsC9CF2g==";
+        };
     in {
         "Hqr9BiR3" = _Hqr9BiR3;
         "d1q2lpzM" = _d1q2lpzM;
@@ -2540,6 +2545,7 @@ let
         "2AGAh3wx" = _2AGAh3wx;
         "BBv19PHC" = _BBv19PHC;
         "QKJZWUj2" = _QKJZWUj2;
+        "RBXiyw9O" = _RBXiyw9O;
         "forge-1.18" = _Ptr0ePab;
         "forge-1.18.1" = _Ptr0ePab;
         "forge-1.18.2" = _Ptr0ePab;
@@ -2571,6 +2577,7 @@ let
         "forge-26.1.1" = _UFNwNV0C;
         "forge-26.1.2" = _UFNwNV0C;
         "forge-26.2" = _RBOAvEFi;
+        "forge-26.3" = _RBXiyw9O;
         "neoforge-1.18" = _Z947pZWI;
         "neoforge-1.18.1" = _Z947pZWI;
         "neoforge-1.18.2" = _Z947pZWI;
@@ -3084,7 +3091,8 @@ let
         "pkg-1.2.0a-neoforge-mc26.2" = _2AGAh3wx;
         "pkg-1.2.0-fabric-mc26.3" = _BBv19PHC;
         "pkg-1.2.0-neoforge-mc26.3" = _QKJZWUj2;
-        "default" = _QKJZWUj2;
+        "pkg-1.2.0-forge-mc26.3" = _RBXiyw9O;
+        "default" = _RBXiyw9O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ore-growth";

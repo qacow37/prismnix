@@ -526,6 +526,11 @@ let
             "file" = "lava-boats-1.6.0+26.3-neoforge.jar";
             "hash" = "sha512-huqOID7t1C9ZLmfEE/u5+gWUhwYiq61nayvEMIb2ADS6k5C1lMA07CtkTXKZL6E6vTMfqjAH60P1FqdVqP9LEw==";
         };
+        _9B7ClXnL = {
+            "id" = "9B7ClXnL";
+            "file" = "lava-boats-1.7.1+1.21.11.jar";
+            "hash" = "sha512-pva/FVyxwILI/j2L60pOAT6xkroz6fnA748M3bmWfJUoqs6jxJz+/td7aAy6CZa9ik882Z6c33LHM7TYjciE9A==";
+        };
     in {
         "G82PgWMW" = _G82PgWMW;
         "bCrTmmy7" = _bCrTmmy7;
@@ -632,6 +637,7 @@ let
         "o4XiEX9F" = _o4XiEX9F;
         "dOx0BN2y" = _dOx0BN2y;
         "6olJAe0J" = _6olJAe0J;
+        "9B7ClXnL" = _9B7ClXnL;
         "forge-1.21.2" = _G82PgWMW;
         "forge-1.21.3" = _RGPAWpn2;
         "forge-1.21.4" = _r91MkCMB;
@@ -672,7 +678,7 @@ let
         "fabric-1.20.6" = _jcYLjrdL;
         "fabric-1.21" = _Z35UIAKP;
         "fabric-1.21.1" = _Z35UIAKP;
-        "fabric-1.21.11" = _J6i7SOVK;
+        "fabric-1.21.11" = _9B7ClXnL;
         "fabric-1.21.2" = _YDgZcJqX;
         "fabric-1.21.3" = _YDgZcJqX;
         "fabric-1.21.4" = _YDgZcJqX;
@@ -728,7 +734,7 @@ let
         "quilt-1.20.6" = _jcYLjrdL;
         "quilt-1.21" = _Z35UIAKP;
         "quilt-1.21.1" = _Z35UIAKP;
-        "quilt-1.21.11" = _J6i7SOVK;
+        "quilt-1.21.11" = _9B7ClXnL;
         "quilt-1.21.2" = _YDgZcJqX;
         "quilt-1.21.3" = _YDgZcJqX;
         "quilt-1.21.4" = _YDgZcJqX;
@@ -843,7 +849,8 @@ let
         "pkg-1.6.0+26.2-neoforge" = _o4XiEX9F;
         "pkg-1.6.0+26.3" = _dOx0BN2y;
         "pkg-1.6.0+26.3-neoforge" = _6olJAe0J;
-        "default" = _6olJAe0J;
+        "pkg-1.7.1+1.21.11" = _9B7ClXnL;
+        "default" = _9B7ClXnL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lava-boats";

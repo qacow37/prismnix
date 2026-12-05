@@ -31,6 +31,16 @@ let
             "file" = "ArdaGrass-1.3.1-1.21.1.jar";
             "hash" = "sha512-ueQD5Q/JGvxD7zNoZfnZ4JalNl/DgEtslNYmUhN+qRj5tuK19/3xqSxSI9XSp+a88ZKhLpR2TfImMlgJNEx5cg==";
         };
+        _sR0MNiKS = {
+            "id" = "sR0MNiKS";
+            "file" = "ArdaGrass-1.3.2-1.21.1.jar";
+            "hash" = "sha512-uXOt5/fZQmFbTUdsd6Zb8namCc2p/2vVyi8JMyFaP1l80KbVh29Vwt6R065oxrxySQfEKmzP08orImgqB8pH8A==";
+        };
+        _h9edmsZu = {
+            "id" = "h9edmsZu";
+            "file" = "ArdaGrass-1.3.3-1.21.1.jar";
+            "hash" = "sha512-LlXed+yzWIbJOrFMTrsiuMqEx1sP1GHiwj1gvxBC1d2UP+pdhydovyIQ+h1Py2qPozH++oG24AIilDQKMJSY8A==";
+        };
     in {
         "fnk0S4Dz" = _fnk0S4Dz;
         "MmweO0dO" = _MmweO0dO;
@@ -38,16 +48,20 @@ let
         "SmrYq3hi" = _SmrYq3hi;
         "DGVejJe0" = _DGVejJe0;
         "lvkXxoUF" = _lvkXxoUF;
+        "sR0MNiKS" = _sR0MNiKS;
+        "h9edmsZu" = _h9edmsZu;
         "fabric-1.19.2" = _fnk0S4Dz;
         "fabric-1.20.1" = _SmrYq3hi;
-        "fabric-1.21.1" = _lvkXxoUF;
+        "fabric-1.21.1" = _h9edmsZu;
         "pkg-1.0" = _fnk0S4Dz;
         "pkg-1.0-1.20.1" = _MmweO0dO;
         "pkg-1.1-1.20.1" = _6F692rd9;
         "pkg-1.2-1.20.1" = _SmrYq3hi;
         "pkg-1.3-1.21.1" = _DGVejJe0;
         "pkg-1.3.1-1.21.1" = _lvkXxoUF;
-        "default" = _lvkXxoUF;
+        "pkg-1.3.2-1.21.1" = _sR0MNiKS;
+        "pkg-1.3.3-1.21.1" = _h9edmsZu;
+        "default" = _h9edmsZu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ardagrass";

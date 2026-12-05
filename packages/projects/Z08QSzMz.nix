@@ -321,6 +321,16 @@ let
             "file" = "Decorativerailings 26.2 - v1.0 - NeoForge.jar";
             "hash" = "sha512-/WSIjvu/kuvM01gi/NehgWsilrmRrkAUGje06ZMBxSJZXeNkIknmGLTV0dVIeVDUUPy5/aJpeWVQBgl6veY9VA==";
         };
+        _UbolAZjQ = {
+            "id" = "UbolAZjQ";
+            "file" = "Decorativerailings 26.3 - v1.0 - Forge.jar";
+            "hash" = "sha512-W1VatoftUgwFFl+6jJYxAedmodisT00ORFAYQkMWUlDoj4eTMOTrdFOOv+/eadV8X+0yQ7UDbwBLN77zMddz9A==";
+        };
+        _pBj5JiX6 = {
+            "id" = "pBj5JiX6";
+            "file" = "Decorativerailings 26.3 - v1.0 - NeoForge.jar";
+            "hash" = "sha512-w5sbt0UUOtD6PCqjwo7CCXOSzeANJYDVBikN1JnR3kfbOhzCHiZFc5hbxKpFKgbQpB7GkSi4bg715v5SocXlKg==";
+        };
     in {
         "PoIJEOzH" = _PoIJEOzH;
         "9ePSpLxZ" = _9ePSpLxZ;
@@ -386,6 +396,8 @@ let
         "b4XoX6xx" = _b4XoX6xx;
         "4UT3AEDo" = _4UT3AEDo;
         "NkTzUFo1" = _NkTzUFo1;
+        "UbolAZjQ" = _UbolAZjQ;
+        "pBj5JiX6" = _pBj5JiX6;
         "forge-1.18" = _Dtynsu3D;
         "forge-1.18.2" = _rY5BlVlI;
         "forge-1.19" = _rJP36l8G;
@@ -408,6 +420,7 @@ let
         "forge-1.21.10" = _FKQHlbHg;
         "forge-26.1.2" = _w6ii96Pi;
         "forge-26.2" = _4UT3AEDo;
+        "forge-26.3" = _UbolAZjQ;
         "neoforge-1.20.4" = _dmPKyBo1;
         "neoforge-1.20.6" = _K7dUfaoS;
         "neoforge-1.21" = _exQfHXEZ;
@@ -421,11 +434,12 @@ let
         "neoforge-1.21.10" = _sKJwbHSd;
         "neoforge-26.1.2" = _b4XoX6xx;
         "neoforge-26.2" = _NkTzUFo1;
-        "pkg-1.0" = _NkTzUFo1;
+        "neoforge-26.3" = _pBj5JiX6;
+        "pkg-1.0" = _pBj5JiX6;
         "pkg-1.1" = _FsmrKf4Y;
         "pkg-1.3" = _LXnvy9tv;
         "pkg-1.2" = _33gEWoQN;
-        "default" = _NkTzUFo1;
+        "default" = _pBj5JiX6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "decorative-railings";

@@ -116,6 +116,16 @@ let
             "file" = "stellara-fabric-1.21.1-0.1.5.1.jar";
             "hash" = "sha512-wQD/6zoERlrtPPh++35S/1yZpN5aXa6pg6+LNy/aTQBEulf2moiPeGxO+me6D/vF8Yi4QbnxmzPqB4DVUelaOw==";
         };
+        _BTzRMwHi = {
+            "id" = "BTzRMwHi";
+            "file" = "stellara-fabric-26.3-0.1.5.1.jar";
+            "hash" = "sha512-nHP4Mu9f5Jssim0dV8DhVv6hKF2M2JPpaKrzyR3XyynCUnUeFk2fJWQtGVNVBGTkxNSAOWkhsStgzDAvMlAOYQ==";
+        };
+        _Wdv1dDvJ = {
+            "id" = "Wdv1dDvJ";
+            "file" = "stellara-neoforge-26.3-0.1.5.1.jar";
+            "hash" = "sha512-bzCsrSHeWACpGwUbYoxqymlolHI5eFAbSA6ofzPtJxrDQmKNEmXuS6SZDbke6rZdTUAHVvAGksI7/DpIvGlRCg==";
+        };
     in {
         "1S0r5p1I" = _1S0r5p1I;
         "ELr0zc5s" = _ELr0zc5s;
@@ -140,22 +150,24 @@ let
         "4k4d1Uk1" = _4k4d1Uk1;
         "rBCCTlgf" = _rBCCTlgf;
         "h7VQndFk" = _h7VQndFk;
+        "BTzRMwHi" = _BTzRMwHi;
+        "Wdv1dDvJ" = _Wdv1dDvJ;
         "fabric-1.20.1" = _jOWa2CcU;
         "fabric-1.21.1" = _h7VQndFk;
         "fabric-26.1.2" = _gSGakSGm;
-        "fabric-26.3" = _L0tjvlcU;
+        "fabric-26.3" = _BTzRMwHi;
         "forge-1.20.1" = _xOKN9qM9;
         "neoforge-1.21.1" = _rBCCTlgf;
         "neoforge-26.1.2" = _H2OElMrV;
-        "neoforge-26.3" = _BjMPCgif;
+        "neoforge-26.3" = _Wdv1dDvJ;
         "pkg-0.1" = _ELr0zc5s;
         "pkg-0.1.1" = _wjYslHtx;
         "pkg-0.1.2" = _Jrwgu7Au;
         "pkg-0.1.3" = _rFaTGIeQ;
         "pkg-0.1.4" = _yKK2LUos;
         "pkg-0.1.5" = _rBCCTlgf;
-        "pkg-0.1.5.1" = _h7VQndFk;
-        "default" = _h7VQndFk;
+        "pkg-0.1.5.1" = _Wdv1dDvJ;
+        "default" = _Wdv1dDvJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stellara";

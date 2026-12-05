@@ -621,6 +621,16 @@ let
             "file" = "boss-results-1.0.61.jar";
             "hash" = "sha512-VwLO0dYDNMRG1/SX/NtMBy8weWgmioOg48QWTufhwNq4hr+JoK+86sfWb+ZYFzrvgTXzVq10tJmTYCnAUfHRdA==";
         };
+        _ja05Xml2 = {
+            "id" = "ja05Xml2";
+            "file" = "Boss Results 1.21(.1) v1.0.62.zip";
+            "hash" = "sha512-YjrDTEvmxNu0yyczscWL1ZE3XCai/tHBCQW4iNgTnkCQ+ngLqrFt1njuxmKdWT/3bk2KbprYWj7mriF7QG3VYQ==";
+        };
+        _k4gujgDa = {
+            "id" = "k4gujgDa";
+            "file" = "boss-results-1.0.62.jar";
+            "hash" = "sha512-sAu7/YPWSqqh/vMsY/Svg3+XLfnlqs8AmN38JTrB0JFWF0ZxgdWXNfgAVitcGmAXVkhXx4sDlAQrQt7I+cIk/w==";
+        };
     in {
         "l9ZEwkWh" = _l9ZEwkWh;
         "4EsvU82r" = _4EsvU82r;
@@ -746,16 +756,18 @@ let
         "xWiStnh5" = _xWiStnh5;
         "rDIJpYt9" = _rDIJpYt9;
         "DMPq8IUu" = _DMPq8IUu;
-        "datapack-1.21" = _rDIJpYt9;
-        "datapack-1.21.1" = _rDIJpYt9;
-        "fabric-1.21" = _DMPq8IUu;
-        "fabric-1.21.1" = _DMPq8IUu;
-        "forge-1.21" = _DMPq8IUu;
-        "forge-1.21.1" = _DMPq8IUu;
-        "neoforge-1.21" = _DMPq8IUu;
-        "neoforge-1.21.1" = _DMPq8IUu;
-        "quilt-1.21" = _DMPq8IUu;
-        "quilt-1.21.1" = _DMPq8IUu;
+        "ja05Xml2" = _ja05Xml2;
+        "k4gujgDa" = _k4gujgDa;
+        "datapack-1.21" = _ja05Xml2;
+        "datapack-1.21.1" = _ja05Xml2;
+        "fabric-1.21" = _k4gujgDa;
+        "fabric-1.21.1" = _k4gujgDa;
+        "forge-1.21" = _k4gujgDa;
+        "forge-1.21.1" = _k4gujgDa;
+        "neoforge-1.21" = _k4gujgDa;
+        "neoforge-1.21.1" = _k4gujgDa;
+        "quilt-1.21" = _k4gujgDa;
+        "quilt-1.21.1" = _k4gujgDa;
         "pkg-1.0.0" = _l9ZEwkWh;
         "pkg-1.0.0+mod" = _4EsvU82r;
         "pkg-1.0.1" = _vlWJctNZ;
@@ -880,7 +892,9 @@ let
         "pkg-1.0.60+mod" = _xWiStnh5;
         "pkg-1.0.61" = _rDIJpYt9;
         "pkg-1.0.61+mod" = _DMPq8IUu;
-        "default" = _DMPq8IUu;
+        "pkg-1.0.62" = _ja05Xml2;
+        "pkg-1.0.62+mod" = _k4gujgDa;
+        "default" = _k4gujgDa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boss-results";

@@ -431,6 +431,21 @@ let
             "file" = "PickleTweaks-26.1.2-10.0.1.jar";
             "hash" = "sha512-m9lqPVXiGOthqV2gZebzq/9OC9xx4PvP8v+8ZTCfJY99oUbgrVrYWqBGKCxodr9U9t1Veh1oyf25xijHQv4BZA==";
         };
+        _8qiyiQcr = {
+            "id" = "8qiyiQcr";
+            "file" = "PickleTweaks-1.20.1-8.0.7.jar";
+            "hash" = "sha512-oeXA5R1Bbg9pR0cyx+UIBmB7Ux1CiVfCsZ/eRdctiFIU9yoZIU5Gt85jAwLIfJtCTpPNIEtYtVd3Tc7EzufSxQ==";
+        };
+        _63emhITS = {
+            "id" = "63emhITS";
+            "file" = "PickleTweaks-1.21.1-9.0.8.jar";
+            "hash" = "sha512-e6JJSpzRZoU1vver3mgOwUwei/C+aVw/BbWxwVttsGk+x245OGOC8mwqKiNPpI9I61P7bwt1SRRD0nW7SuNhig==";
+        };
+        _sPVoOxLJ = {
+            "id" = "sPVoOxLJ";
+            "file" = "PickleTweaks-26.1.2-10.0.2.jar";
+            "hash" = "sha512-0ocpeHZELWyOK7tlpDGazEjnpYH+Lq9NWcT/VQLvpf3y2CAwEVpY4hVRJG0b+yzNQ5zXdCcCowBl8aobO74hgg==";
+        };
     in {
         "1PVM6OIL" = _1PVM6OIL;
         "6pPgoNub" = _6pPgoNub;
@@ -518,6 +533,9 @@ let
         "pFjsKGQZ" = _pFjsKGQZ;
         "9XVSWNdE" = _9XVSWNdE;
         "f0yyB2t6" = _f0yyB2t6;
+        "8qiyiQcr" = _8qiyiQcr;
+        "63emhITS" = _63emhITS;
+        "sPVoOxLJ" = _sPVoOxLJ;
         "forge-1.7.10" = _dAtmv24x;
         "forge-1.12" = _az2FKXcZ;
         "forge-1.12.2" = _DDowRN8b;
@@ -535,10 +553,10 @@ let
         "forge-1.19.3" = _dj5fRL9t;
         "forge-1.19.4" = _EcNV0f4u;
         "forge-1.20" = _UIoKVm4v;
-        "forge-1.20.1" = _Gl4bgevd;
-        "neoforge-1.21" = _pFjsKGQZ;
-        "neoforge-1.21.1" = _pFjsKGQZ;
-        "neoforge-26.1.2" = _f0yyB2t6;
+        "forge-1.20.1" = _8qiyiQcr;
+        "neoforge-1.21" = _63emhITS;
+        "neoforge-1.21.1" = _63emhITS;
+        "neoforge-26.1.2" = _sPVoOxLJ;
         "pkg-1.0.0" = _1PVM6OIL;
         "pkg-1.1.0" = _6pPgoNub;
         "pkg-1.2.0" = _iXFkOBOU;
@@ -625,7 +643,10 @@ let
         "pkg-9.0.7" = _pFjsKGQZ;
         "pkg-10.0.0" = _9XVSWNdE;
         "pkg-10.0.1" = _f0yyB2t6;
-        "default" = _f0yyB2t6;
+        "pkg-8.0.7" = _8qiyiQcr;
+        "pkg-9.0.8" = _63emhITS;
+        "pkg-10.0.2" = _sPVoOxLJ;
+        "default" = _sPVoOxLJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pickle-tweaks";

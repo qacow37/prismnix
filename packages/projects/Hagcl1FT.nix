@@ -991,6 +991,21 @@ let
             "file" = "neepmeat-0.38.0-beta+1.20.1.jar";
             "hash" = "sha512-4vPVbwneYMRymNoL7aeeU37cimX/QfVEfejduFzDfd2/mrFPPoWo2KONOVG9X0rHHbpKtvv6YPp7E3SWxZ1TYw==";
         };
+        _x8d6Xg2m = {
+            "id" = "x8d6Xg2m";
+            "file" = "neepmeat-0.38.1-beta+1.20.1.jar";
+            "hash" = "sha512-LFHgoTYh3pNsZbsUhuvBrAx/lO4PL+ENrVBSs/jde6AjidJNR01NVKeGUaOCqqL4QKUfT3EpA2Gw4q3ctwY/Ug==";
+        };
+        _Mu4kxu0h = {
+            "id" = "Mu4kxu0h";
+            "file" = "neepmeat-0.38.2-beta+1.20.1.jar";
+            "hash" = "sha512-2GhO//7ja+fBb+2U7aSQ4hAcaAPnTD1ryREDGoOtHEn5ViMwy/9pCwEFUBh2ESL2Db0/qbRvixgZtbD6JjHNVg==";
+        };
+        _GCiKcjVU = {
+            "id" = "GCiKcjVU";
+            "file" = "neepmeat-0.38.3-beta+1.20.1.jar";
+            "hash" = "sha512-cXElcMglkgubsTz5l8E9sS3/zapgRYXwpNrcn+S2/gjYJt3ElJbjhHcq8s/bBWKDcdJmQkl2PhXr7THKTg630Q==";
+        };
     in {
         "3WOS1rbl" = _3WOS1rbl;
         "Zjxitfdn" = _Zjxitfdn;
@@ -1190,11 +1205,14 @@ let
         "CaVSXmAY" = _CaVSXmAY;
         "OkKj2wi8" = _OkKj2wi8;
         "xCsku3pQ" = _xCsku3pQ;
+        "x8d6Xg2m" = _x8d6Xg2m;
+        "Mu4kxu0h" = _Mu4kxu0h;
+        "GCiKcjVU" = _GCiKcjVU;
         "fabric-1.18.2" = _UpyGZDDx;
         "fabric-1.18" = _UpyGZDDx;
         "fabric-1.18.1" = _UpyGZDDx;
         "fabric-1.19.2" = _hSGx9Rdv;
-        "fabric-1.20.1" = _xCsku3pQ;
+        "fabric-1.20.1" = _GCiKcjVU;
         "pkg-0.1.1-alpha" = _3WOS1rbl;
         "pkg-0.1.2-alpha" = _Zjxitfdn;
         "pkg-0.1.3-alpha" = _H1P8DYew;
@@ -1393,7 +1411,10 @@ let
         "pkg-0.37.2-beta+1.20.1" = _CaVSXmAY;
         "pkg-0.37.3-beta+1.20.1" = _OkKj2wi8;
         "pkg-0.38.0-beta+1.20.1" = _xCsku3pQ;
-        "default" = _xCsku3pQ;
+        "pkg-0.38.1-beta+1.20.1" = _x8d6Xg2m;
+        "pkg-0.38.2-beta+1.20.1" = _Mu4kxu0h;
+        "pkg-0.38.3-beta+1.20.1" = _GCiKcjVU;
+        "default" = _GCiKcjVU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neepmeat";

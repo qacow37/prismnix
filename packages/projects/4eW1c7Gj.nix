@@ -461,6 +461,16 @@ let
             "file" = "witcher-class-mod-neoforge-3.2.1+1.21.1.jar";
             "hash" = "sha512-rXF4KwdyJffBFry+Eo3Ddy2h/WnhMGwLhBjrQaTcO5GvcuTFXcPOmcZYBqwvTEZLCzzkH0bXOOdO9p5e1uAYkA==";
         };
+        _2R1RipuS = {
+            "id" = "2R1RipuS";
+            "file" = "witcher-class-mod-neoforge-3.2.2+1.21.1.jar";
+            "hash" = "sha512-Y2N8aQR8SFkOtbZcUE4BgjofbxJKW8HyERgj1c2NTx+8iied6aiX+mwgGfczrDmKfVfhGFCac0Wy/TD5l+1JSQ==";
+        };
+        _qLOzS2MF = {
+            "id" = "qLOzS2MF";
+            "file" = "witcher-class-mod-fabric-3.2.2+1.21.1.jar";
+            "hash" = "sha512-zeXMp8FR3mUDaSC+Vctp0DOPrV8RPuiOFCUqkpcp5uM7q6gQmEu8lfX9RexTTdsMad7+4yyUZBeUL0FEczwExQ==";
+        };
     in {
         "F2SCKGhY" = _F2SCKGhY;
         "L8d1o3MR" = _L8d1o3MR;
@@ -554,10 +564,12 @@ let
         "pVb3lEeJ" = _pVb3lEeJ;
         "oiQhCyph" = _oiQhCyph;
         "9MBYACOg" = _9MBYACOg;
+        "2R1RipuS" = _2R1RipuS;
+        "qLOzS2MF" = _qLOzS2MF;
         "fabric-1.20.1" = _yhPAjKN2;
         "fabric-1.21" = _1ekqs6RW;
-        "fabric-1.21.1" = _oiQhCyph;
-        "neoforge-1.21.1" = _9MBYACOg;
+        "fabric-1.21.1" = _qLOzS2MF;
+        "neoforge-1.21.1" = _2R1RipuS;
         "neoforge-1.20.1" = _pVb3lEeJ;
         "forge-1.20.1" = _pVb3lEeJ;
         "pkg-1.0.0" = _F2SCKGhY;
@@ -652,7 +664,9 @@ let
         "pkg-3.1.5+1.20.1-forge" = _pVb3lEeJ;
         "pkg-3.2.1+1.21.1-fabric" = _oiQhCyph;
         "pkg-3.2.1+1.21.1-neoforge" = _9MBYACOg;
-        "default" = _9MBYACOg;
+        "pkg-3.2.2+1.21.1-neoforge" = _2R1RipuS;
+        "pkg-3.2.2+1.21.1-fabric" = _qLOzS2MF;
+        "default" = _qLOzS2MF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "witcher-rpg-class";

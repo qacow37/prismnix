@@ -116,6 +116,11 @@ let
             "file" = "BetterTimber-4.10.0.jar";
             "hash" = "sha512-/iuiLUZezGPi387pJwE/w770ioz0x+73annZGdI/weWYI0qw4H/EvReyrdRYd3UjwIa37bMibIr7hOfz9AK5/Q==";
         };
+        _ERG8PXPr = {
+            "id" = "ERG8PXPr";
+            "file" = "BetterTimber-4.11.0.jar";
+            "hash" = "sha512-3j8UpOe4+Qjivj5YOz35hOYmTb6pAHoUBiar8Qu8x/GiQVnWUHm1LJOSXgvOXPfUEtbSJjMARRiPyX29afTD9g==";
+        };
     in {
         "cs7UPg24" = _cs7UPg24;
         "Vz2artvo" = _Vz2artvo;
@@ -140,6 +145,7 @@ let
         "WBX5YCPI" = _WBX5YCPI;
         "bam6YeRi" = _bam6YeRi;
         "hs5wtBXc" = _hs5wtBXc;
+        "ERG8PXPr" = _ERG8PXPr;
         "bukkit-1.21.3" = _Pqy6Sl2F;
         "bukkit-1.21.1" = _Pqy6Sl2F;
         "bukkit-1.21.2" = _Pqy6Sl2F;
@@ -154,11 +160,11 @@ let
         "paper-1.21" = _Pqy6Sl2F;
         "paper-1.21.10" = _Pqy6Sl2F;
         "paper-1.21.11" = _Pqy6Sl2F;
-        "paper-26.3" = _hs5wtBXc;
-        "paper-26.1" = _hs5wtBXc;
-        "paper-26.1.1" = _hs5wtBXc;
-        "paper-26.1.2" = _hs5wtBXc;
-        "paper-26.2" = _hs5wtBXc;
+        "paper-26.3" = _ERG8PXPr;
+        "paper-26.1" = _ERG8PXPr;
+        "paper-26.1.1" = _ERG8PXPr;
+        "paper-26.1.2" = _ERG8PXPr;
+        "paper-26.2" = _ERG8PXPr;
         "spigot-1.21.3" = _Pqy6Sl2F;
         "spigot-1.21.1" = _Pqy6Sl2F;
         "spigot-1.21.2" = _Pqy6Sl2F;
@@ -173,16 +179,16 @@ let
         "purpur-1.21" = _Pqy6Sl2F;
         "purpur-1.21.10" = _Pqy6Sl2F;
         "purpur-1.21.11" = _Pqy6Sl2F;
-        "purpur-26.3" = _hs5wtBXc;
-        "purpur-26.1" = _hs5wtBXc;
-        "purpur-26.1.1" = _hs5wtBXc;
-        "purpur-26.1.2" = _hs5wtBXc;
-        "purpur-26.2" = _hs5wtBXc;
-        "folia-26.1" = _hs5wtBXc;
-        "folia-26.1.1" = _hs5wtBXc;
-        "folia-26.1.2" = _hs5wtBXc;
-        "folia-26.2" = _hs5wtBXc;
-        "folia-26.3" = _hs5wtBXc;
+        "purpur-26.3" = _ERG8PXPr;
+        "purpur-26.1" = _ERG8PXPr;
+        "purpur-26.1.1" = _ERG8PXPr;
+        "purpur-26.1.2" = _ERG8PXPr;
+        "purpur-26.2" = _ERG8PXPr;
+        "folia-26.1" = _ERG8PXPr;
+        "folia-26.1.1" = _ERG8PXPr;
+        "folia-26.1.2" = _ERG8PXPr;
+        "folia-26.2" = _ERG8PXPr;
+        "folia-26.3" = _ERG8PXPr;
         "pkg-1.0" = _cs7UPg24;
         "pkg-1.1" = _Vz2artvo;
         "pkg-2.0" = _WFeLxDSD;
@@ -206,7 +212,8 @@ let
         "pkg-4.9.0" = _WBX5YCPI;
         "pkg-4.9.1" = _bam6YeRi;
         "pkg-4.10.0" = _hs5wtBXc;
-        "default" = _hs5wtBXc;
+        "pkg-4.11.0" = _ERG8PXPr;
+        "default" = _ERG8PXPr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bettertimber";

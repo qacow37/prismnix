@@ -136,6 +136,21 @@ let
             "file" = "HyBedWars-1.2.2-26.3+_fabric.jar";
             "hash" = "sha512-pYiucvpCLRdyo+2/KYu66sQKiUOcrq9nHKSnKx4gw/uetGwcmkrF/UvpB2xUN/gp75G2IJekw5I4reRtI7aZNA==";
         };
+        _eoLUgreR = {
+            "id" = "eoLUgreR";
+            "file" = "HyBedWars-1.2.3-1.8.9_ornithe.jar";
+            "hash" = "sha512-Ieo/OC5gWdTQ7KqmpMK+/FqsEMZR/37FL2Z4cAreW3NyVfvKtSe2/qWwNgwTlK6nergAwxOX5DwbFzGcVDN0bA==";
+        };
+        _nz263kDo = {
+            "id" = "nz263kDo";
+            "file" = "HyBedWars-1.2.3-26.2+_fabric.jar";
+            "hash" = "sha512-HjyGUxP3J8yZ8o4nx95w9/onbmcGUAqDvDWSRRrMdPXbCSUYVsBzv27jewPwoa2p5LecoHMNqlKei8u6D3myWQ==";
+        };
+        _jYNduqZO = {
+            "id" = "jYNduqZO";
+            "file" = "HyBedWars-1.2.3-26.3+_fabric.jar";
+            "hash" = "sha512-YBQwY+HFDa3UobYF6c/n0sAkwSt+1GtZLsToFOaH3nwtoJ0ZdhG/xkyMJL5OE8HHPSMX2/B0mXQvG5pmVEArTA==";
+        };
     in {
         "aFUdJLPj" = _aFUdJLPj;
         "Z5g2Ek4q" = _Z5g2Ek4q;
@@ -164,13 +179,16 @@ let
         "PjRjTMxH" = _PjRjTMxH;
         "jxT2k687" = _jxT2k687;
         "cjsmHKQ3" = _cjsmHKQ3;
-        "fabric-26.2" = _jxT2k687;
+        "eoLUgreR" = _eoLUgreR;
+        "nz263kDo" = _nz263kDo;
+        "jYNduqZO" = _jYNduqZO;
+        "fabric-26.2" = _nz263kDo;
         "fabric-26.1.2" = _mCeoDd8L;
         "fabric-26.1.1" = _mCeoDd8L;
         "fabric-26.1" = _mCeoDd8L;
-        "fabric-26.3" = _cjsmHKQ3;
+        "fabric-26.3" = _jYNduqZO;
         "forge-1.8.9" = _8QsQuwwq;
-        "ornithe-1.8.9" = _PjRjTMxH;
+        "ornithe-1.8.9" = _eoLUgreR;
         "pkg-0.0.0-26.2+_fabric" = _aFUdJLPj;
         "pkg-1.0.0-1.8.9_forge" = _Z5g2Ek4q;
         "pkg-1.0.0-1.8.9_ornithe" = _jM4n7sBL;
@@ -198,7 +216,10 @@ let
         "pkg-1.2.2-1.8.9" = _PjRjTMxH;
         "pkg-1.2.2-26.2+" = _jxT2k687;
         "pkg-1.2.2-26.3+" = _cjsmHKQ3;
-        "default" = _cjsmHKQ3;
+        "pkg-1.2.3-1.8.9" = _eoLUgreR;
+        "pkg-1.2.3-26.2+" = _nz263kDo;
+        "pkg-1.2.3-26.3+" = _jYNduqZO;
+        "default" = _jYNduqZO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hybedwars";

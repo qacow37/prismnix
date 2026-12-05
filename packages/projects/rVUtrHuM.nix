@@ -371,6 +371,16 @@ let
             "file" = "spear-backport-forge-1.5.2-1.20.1.jar";
             "hash" = "sha512-nGQRbKOyR6gKr7LIxC0CyCENGe3tqj/kbNYoXHHNskBSBAZ90Cpmpcs/LeD8mfdzpqtMcgLXe+rrOZwtb60S0A==";
         };
+        _eDVIsmSG = {
+            "id" = "eDVIsmSG";
+            "file" = "spear-backport-fabric-1.6.0-1.20.1.jar";
+            "hash" = "sha512-If/Xd3MTADm2qlUnr8vpqKyypL8fOqlauUzwasBKJlzgfjGJsw4vKTjm3ZacDVXDpxpxo9E/WfBnZezrURx48A==";
+        };
+        _FiTvojTZ = {
+            "id" = "FiTvojTZ";
+            "file" = "spear-backport-forge-1.6.0-1.20.1.jar";
+            "hash" = "sha512-W+D6JOV59KfO88PuWr3/NF7Fb/+Fp6aiLl7U73ulZUplqAK4N17NtUJaPrfZ6rLU0TA+MmHKrWph55Q2BD7YYA==";
+        };
     in {
         "vstXWr5f" = _vstXWr5f;
         "q8U84prg" = _q8U84prg;
@@ -446,9 +456,11 @@ let
         "c9MmFf2E" = _c9MmFf2E;
         "qaREbUIb" = _qaREbUIb;
         "3ZAKnN2q" = _3ZAKnN2q;
+        "eDVIsmSG" = _eDVIsmSG;
+        "FiTvojTZ" = _FiTvojTZ;
         "fabric-1.21" = _gaCjtiZC;
         "fabric-1.21.1" = _pBxqKUpa;
-        "fabric-1.20.1" = _qaREbUIb;
+        "fabric-1.20.1" = _eDVIsmSG;
         "fabric-1.21.8" = _TCZ7VVNT;
         "fabric-1.21.10" = _bwlA6ACr;
         "neoforge-1.21" = _gaCjtiZC;
@@ -457,7 +469,7 @@ let
         "neoforge-1.21.10" = _lwX0dRE0;
         "forge-1.21" = _gaCjtiZC;
         "forge-1.21.1" = _gaCjtiZC;
-        "forge-1.20.1" = _3ZAKnN2q;
+        "forge-1.20.1" = _FiTvojTZ;
         "pkg-1.0.0" = _wlGhzm2t;
         "pkg-1.0.1" = _lwX0dRE0;
         "pkg-1.1.0" = _s90FvWsd;
@@ -471,7 +483,7 @@ let
         "pkg-1.4.3" = _Nwn6i4bN;
         "pkg-1.5.0" = _1e0M8R3T;
         "pkg-1.1.0-beta" = _BUp5nnyU;
-        "pkg-1.6.0" = _kqCKnqD9;
+        "pkg-1.6.0" = _FiTvojTZ;
         "pkg-1.2.0-beta" = _YZdPGcGs;
         "pkg-1.6.1" = _kcF69CE4;
         "pkg-1.7.0" = _Lfxva8Xq;
@@ -493,7 +505,7 @@ let
         "pkg-1.4.7" = _maGyr2Ki;
         "pkg-1.5.1" = _c9MmFf2E;
         "pkg-1.5.2" = _3ZAKnN2q;
-        "default" = _3ZAKnN2q;
+        "default" = _FiTvojTZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "backported-spears";

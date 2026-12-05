@@ -26,12 +26,18 @@ let
             "file" = "creativeinv-1.1.0+mc26.1.2.jar";
             "hash" = "sha512-17SI8fEdVorhOyaD+h5UMFsVyIS6ze4uQn9+tmZ5ogXyMUniz4xFV3JGopbTcTZyhltCLlgEtOwyYIObY9HoxA==";
         };
+        _PzbtwTRc = {
+            "id" = "PzbtwTRc";
+            "file" = "creativeinv-1.1.0+mc26.4.jar";
+            "hash" = "sha512-CaT9HIvom2PDEwJHnXBr7tG9jkUQ2Br3THJBGWY0s39O9yIbXv3sqvKjqJfkSxr4eCgbOb9l/oxcD4TmN6GrAQ==";
+        };
     in {
         "j6XLPqRD" = _j6XLPqRD;
         "p2cqDBM7" = _p2cqDBM7;
         "NJJhsBbc" = _NJJhsBbc;
         "rMeWSRie" = _rMeWSRie;
         "KNTasHXg" = _KNTasHXg;
+        "PzbtwTRc" = _PzbtwTRc;
         "fabric-1.21.11" = _p2cqDBM7;
         "fabric-26.1-snapshot-1" = _NJJhsBbc;
         "fabric-26.1-snapshot-2" = _NJJhsBbc;
@@ -56,12 +62,14 @@ let
         "fabric-1.21" = _rMeWSRie;
         "fabric-1.21.1" = _rMeWSRie;
         "fabric-26.2" = _KNTasHXg;
+        "fabric-26.4-rc-1" = _PzbtwTRc;
         "pkg-1.0.0+mc1.21.11" = _j6XLPqRD;
         "pkg-1.0.1+mc1.21.11" = _p2cqDBM7;
         "pkg-1.0.1+mc26.1-snapshot-7" = _NJJhsBbc;
         "pkg-1.0.1+mc1.21.1" = _rMeWSRie;
         "pkg-1.1.0+mc26.1.2" = _KNTasHXg;
-        "default" = _KNTasHXg;
+        "pkg-1.1.0+mc26.4" = _PzbtwTRc;
+        "default" = _PzbtwTRc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "creative-inv";

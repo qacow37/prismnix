@@ -71,6 +71,16 @@ let
             "file" = "InfinityTotem-1.0.0+26.3.jar";
             "hash" = "sha512-oRXH8Y3xfE6i00ZY5m7X/zzdzQwIcfZ/uCgZS+p3izQbGQrdinDTP5QBAg7BYEN+QuTI/qIIEjTFOSOU8PjmeQ==";
         };
+        _KEsS0j5D = {
+            "id" = "KEsS0j5D";
+            "file" = "InfinityTotem-1.0.0+26.3.jar";
+            "hash" = "sha512-nF8AHgpdFL0stBipnhtzgbccuulhAdZqakKEn2KFI23XiGDTAk4GuNMxzJyGl/enq+kdl0tguyPzJAR7ycy3Lg==";
+        };
+        _eKdLK1SS = {
+            "id" = "eKdLK1SS";
+            "file" = "InfinityTotem-1.0.0+26.3.jar";
+            "hash" = "sha512-Vuz7DYcG/fzJgANBHWlLZks9VhQtM4Bzz7CaV5cekZYWVl9h0BSm6bRm9qKUuP2CXRgFGsaqNsBsvoF5HmLDTw==";
+        };
     in {
         "tn4hwWa7" = _tn4hwWa7;
         "afQ80N33" = _afQ80N33;
@@ -86,6 +96,8 @@ let
         "7bm1PAbe" = _7bm1PAbe;
         "bm8tNSfx" = _bm8tNSfx;
         "1ykkHfd8" = _1ykkHfd8;
+        "KEsS0j5D" = _KEsS0j5D;
+        "eKdLK1SS" = _eKdLK1SS;
         "fabric-1.20.1" = _tn4hwWa7;
         "fabric-1.21" = _afQ80N33;
         "fabric-1.21.1" = _hhDM4dax;
@@ -99,9 +111,11 @@ let
         "forge-1.21.5" = _ECP3FbpF;
         "forge-1.19.2" = _AsYaO89Z;
         "forge-1.18.2" = _rMwVYDYU;
+        "forge-26.3" = _KEsS0j5D;
         "neoforge-1.21.1" = _bm8tNSfx;
-        "pkg-1.0.0" = _1ykkHfd8;
-        "default" = _1ykkHfd8;
+        "neoforge-26.3" = _eKdLK1SS;
+        "pkg-1.0.0" = _eKdLK1SS;
+        "default" = _eKdLK1SS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "infinitytotem";

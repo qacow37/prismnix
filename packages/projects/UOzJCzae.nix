@@ -71,6 +71,11 @@ let
             "file" = "vwoops-8.0.0+1.21.11.jar";
             "hash" = "sha512-N03aQSJyb4m+uAfYMKMJrm4S1x2TEcCko+a+NfaDvIhhx+/d19TFvq5tHp2nmXo1W/gyWfgfjcWf2DgZHF0PQQ==";
         };
+        _Y76RSm6S = {
+            "id" = "Y76RSm6S";
+            "file" = "vwoops-1.0.0+26.4-pre-2.jar";
+            "hash" = "sha512-O/N+8FVUN/AGQS+JYNfuz+iIE2hGVV43gzKRPDHgQaLWanbcBZP1zeoeeWtwB+XcwcIUv05Ma+vua0Y2T1SvWQ==";
+        };
     in {
         "XdhmlZi4" = _XdhmlZi4;
         "can13vsQ" = _can13vsQ;
@@ -86,6 +91,7 @@ let
         "cwH7mVgg" = _cwH7mVgg;
         "fsciTdCo" = _fsciTdCo;
         "mS7WZfOZ" = _mS7WZfOZ;
+        "Y76RSm6S" = _Y76RSm6S;
         "fabric-1.19.3" = _XdhmlZi4;
         "fabric-1.19.4" = _can13vsQ;
         "fabric-1.20" = _ziyeBX74;
@@ -104,6 +110,7 @@ let
         "fabric-1.21.9" = _fsciTdCo;
         "fabric-1.21.10" = _fsciTdCo;
         "fabric-1.21.11" = _mS7WZfOZ;
+        "fabric-26.4-pre-2" = _Y76RSm6S;
         "pkg-1.0.0" = _XdhmlZi4;
         "pkg-1.0.0+fabric-mc1.19.4" = _can13vsQ;
         "pkg-1.0.0+fabric-mc1.20" = _ziyeBX74;
@@ -118,7 +125,8 @@ let
         "pkg-7.1.0+1.21.10" = _cwH7mVgg;
         "pkg-7.1.1+1.21.10" = _fsciTdCo;
         "pkg-8.0.0+1.21.11" = _mS7WZfOZ;
-        "default" = _mS7WZfOZ;
+        "pkg-1.0.0+26.4-pre-2" = _Y76RSm6S;
+        "default" = _Y76RSm6S;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vwoops";

@@ -176,6 +176,16 @@ let
             "file" = "Decorativefences 26.2 - v1.0 - NeoForge.jar";
             "hash" = "sha512-LrhhqWk0+yrih42li+gUbU1q8w2ICE7Oz9B1vEfLR6Kw4G1dtxE/6lq9xSJWJC6wn7ucIZTaGJtZNkBpDS1K3Q==";
         };
+        _bjqGLs7F = {
+            "id" = "bjqGLs7F";
+            "file" = "Decorativefences 26.3 - v1.0 - Forge.jar";
+            "hash" = "sha512-+/1dkmilm/dw/+GQK3C8e1Gq0EjyJqGr8FiT6fZ9oCg1ybhvmTV6fhpOhlIwJnmgSk46WT8Rnwsvummp89Wggw==";
+        };
+        _tsoMthTS = {
+            "id" = "tsoMthTS";
+            "file" = "Decorativefences 26.3 - v1.0 - NeoForge.jar";
+            "hash" = "sha512-8zV3tyicwlPUVrSdUZTTjVUjd8OUCTFN374ryWRmsqkGFSv0XLt1JoAyc6zGknY+rVStpess5cb5Wf9laet4yw==";
+        };
     in {
         "sBOHpETw" = _sBOHpETw;
         "Cmh0X2PS" = _Cmh0X2PS;
@@ -212,6 +222,8 @@ let
         "sq802MXa" = _sq802MXa;
         "kpaWOETf" = _kpaWOETf;
         "BOhk1nwJ" = _BOhk1nwJ;
+        "bjqGLs7F" = _bjqGLs7F;
+        "tsoMthTS" = _tsoMthTS;
         "forge-1.18" = _sBOHpETw;
         "forge-1.18.2" = _Cmh0X2PS;
         "forge-1.19" = _4DyfZFJ3;
@@ -234,6 +246,7 @@ let
         "forge-1.21.10" = _cLykfi2l;
         "forge-26.1.2" = _aqveAr9O;
         "forge-26.2" = _kpaWOETf;
+        "forge-26.3" = _bjqGLs7F;
         "neoforge-1.20.4" = _KArmI4Si;
         "neoforge-1.20.6" = _dlSBggm1;
         "neoforge-1.21" = _eEHE8oNB;
@@ -247,8 +260,9 @@ let
         "neoforge-1.21.10" = _VfokUCeY;
         "neoforge-26.1.2" = _sq802MXa;
         "neoforge-26.2" = _BOhk1nwJ;
-        "pkg-1.0" = _BOhk1nwJ;
-        "default" = _BOhk1nwJ;
+        "neoforge-26.3" = _tsoMthTS;
+        "pkg-1.0" = _tsoMthTS;
+        "default" = _tsoMthTS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "decorative-fences";

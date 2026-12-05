@@ -126,6 +126,11 @@ let
             "file" = "buddycards-1.21.1-5.2.1.jar";
             "hash" = "sha512-9R7SijJ8P4px/WYqyyNFl4WBAxl9vkjyJnJxezVN230NinvU2jAzeTlSQzS2TwqluyQTQVr0txWXdZQTFQsfAQ==";
         };
+        _cKjNvMym = {
+            "id" = "cKjNvMym";
+            "file" = "buddycards-1.21.1-5.2.2.jar";
+            "hash" = "sha512-mwjtTZPkf+DBe13Dcek7SAvtxe+vyxzomsOSkhOlZYnja7AMe7O4axrR6zlvVl17H7YMPYzBnsRaNn1vTkLkEw==";
+        };
     in {
         "rCGuEz0m" = _rCGuEz0m;
         "AGnjDghZ" = _AGnjDghZ;
@@ -152,9 +157,10 @@ let
         "9AP7T4Kt" = _9AP7T4Kt;
         "d0jn9afV" = _d0jn9afV;
         "2ZjItK3A" = _2ZjItK3A;
+        "cKjNvMym" = _cKjNvMym;
         "forge-1.18.2" = _rgqOKcma;
         "forge-1.20.1" = _lrc00XyF;
-        "neoforge-1.21.1" = _2ZjItK3A;
+        "neoforge-1.21.1" = _cKjNvMym;
         "pkg-1.18.2-3.2.1" = _rCGuEz0m;
         "pkg-1.18.2-3.3.0" = _AGnjDghZ;
         "pkg-1.18.2-3.3.1" = _dTqGW4AJ;
@@ -180,7 +186,8 @@ let
         "pkg-1.21.1-5.1.1" = _9AP7T4Kt;
         "pkg-1.21.1-5.2.0" = _d0jn9afV;
         "pkg-1.21.1-5.2.1" = _2ZjItK3A;
-        "default" = _2ZjItK3A;
+        "pkg-1.21.1-5.2.2" = _cKjNvMym;
+        "default" = _cKjNvMym;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "buddycards";

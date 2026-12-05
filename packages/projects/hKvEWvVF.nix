@@ -136,6 +136,16 @@ let
             "file" = "call-your-dog-v2.2.0.0-paper.jar";
             "hash" = "sha512-a2vrii4MFPQ7gczN8ZdigreGQyuuLkSk1v6Na+rN2Y4p+4jHkmXfngHBh29ZdcauKf1V6Ol5tfkESW+bZM5bnQ==";
         };
+        _KX0nYwuw = {
+            "id" = "KX0nYwuw";
+            "file" = "call-your-dog-v2.0.0+mc1.21.1.zip";
+            "hash" = "sha512-3/u0dK8TMLYN6ER3DIQWtmphXwpIG7Y4vJbmFbXqripGBRNevaRyPNHpDSWXXMNAaYFSBYusHxcVcCUrXqgnVg==";
+        };
+        _pT2fUuKl = {
+            "id" = "pT2fUuKl";
+            "file" = "call-your-dog-v2.0.0+mc1.21.1.jar";
+            "hash" = "sha512-kvGr6o2pKEArQ7z+iSnyfwnS4i9sblbsijmdCaAYqhXQiw2ziksEfFsQNOhDM5WvjZggfHGC2PddY92pkkJQ0g==";
+        };
     in {
         "r8FOGf5d" = _r8FOGf5d;
         "4iQxCPNi" = _4iQxCPNi;
@@ -164,8 +174,10 @@ let
         "KyMWqYAE" = _KyMWqYAE;
         "QiPknpMv" = _QiPknpMv;
         "X2AHKY0R" = _X2AHKY0R;
+        "KX0nYwuw" = _KX0nYwuw;
+        "pT2fUuKl" = _pT2fUuKl;
         "datapack-1.21" = _n2emqnsC;
-        "datapack-1.21.1" = _n2emqnsC;
+        "datapack-1.21.1" = _KX0nYwuw;
         "datapack-1.21.2" = _n2emqnsC;
         "datapack-1.21.3" = _n2emqnsC;
         "datapack-1.21.4" = _n2emqnsC;
@@ -182,7 +194,7 @@ let
         "datapack-26.2" = _HSvprRlk;
         "datapack-26.3" = _KyMWqYAE;
         "fabric-1.21" = _B7fsq46Y;
-        "fabric-1.21.1" = _B7fsq46Y;
+        "fabric-1.21.1" = _pT2fUuKl;
         "fabric-1.21.2" = _B7fsq46Y;
         "fabric-1.21.3" = _B7fsq46Y;
         "fabric-1.21.4" = _B7fsq46Y;
@@ -199,7 +211,7 @@ let
         "fabric-26.2" = _n4s4PUBj;
         "fabric-26.3" = _QiPknpMv;
         "forge-1.21" = _B7fsq46Y;
-        "forge-1.21.1" = _B7fsq46Y;
+        "forge-1.21.1" = _pT2fUuKl;
         "forge-1.21.2" = _B7fsq46Y;
         "forge-1.21.3" = _B7fsq46Y;
         "forge-1.21.4" = _B7fsq46Y;
@@ -216,7 +228,7 @@ let
         "forge-26.2" = _n4s4PUBj;
         "forge-26.3" = _QiPknpMv;
         "neoforge-1.21" = _B7fsq46Y;
-        "neoforge-1.21.1" = _B7fsq46Y;
+        "neoforge-1.21.1" = _pT2fUuKl;
         "neoforge-1.21.2" = _B7fsq46Y;
         "neoforge-1.21.3" = _B7fsq46Y;
         "neoforge-1.21.4" = _B7fsq46Y;
@@ -233,7 +245,7 @@ let
         "neoforge-26.2" = _n4s4PUBj;
         "neoforge-26.3" = _QiPknpMv;
         "quilt-1.21" = _B7fsq46Y;
-        "quilt-1.21.1" = _B7fsq46Y;
+        "quilt-1.21.1" = _pT2fUuKl;
         "quilt-1.21.2" = _B7fsq46Y;
         "quilt-1.21.3" = _B7fsq46Y;
         "quilt-1.21.4" = _B7fsq46Y;
@@ -272,7 +284,9 @@ let
         "pkg-v2.2.0.0" = _KyMWqYAE;
         "pkg-v2.2.0.0+mod" = _QiPknpMv;
         "pkg-v2.2.0.0+plugin" = _X2AHKY0R;
-        "default" = _X2AHKY0R;
+        "pkg-v2.0.0+mc1.21.1" = _KX0nYwuw;
+        "pkg-v2.0.0+mc1.21.1+mod" = _pT2fUuKl;
+        "default" = _pT2fUuKl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "call-your-dog";

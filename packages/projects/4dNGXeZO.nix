@@ -351,6 +351,21 @@ let
             "file" = "HyInfo-3.3.1-26.3+_fabric.jar";
             "hash" = "sha512-5p++jaZO01ZYKmPgZOVQDcyuPm4cVvsejd4ycjyZoU7FsFod8IiyFve1Xww+zBQdxkpz+K/8uGc0H2MXbsB42w==";
         };
+        _xo53eIeA = {
+            "id" = "xo53eIeA";
+            "file" = "HyInfo-3.3.2-1.8.9_ornithe.jar";
+            "hash" = "sha512-4rmwYy9p1ET7OynDK8mlRwKlzDAZeAsBGothObllWnfwqo5RjwCQvRGfMHfx395fZvQH+/GYtjURWSkTPxyOhA==";
+        };
+        _UMx6E3tC = {
+            "id" = "UMx6E3tC";
+            "file" = "HyInfo-3.3.2-26.2+_fabric.jar";
+            "hash" = "sha512-mfdgX0b8hj2DaWxg3U7ItrYgYSKMydjzEwVlUU8YlLKc/aCYMzLtn1Nn1iZ2IjBbltG1ksFp+htHrJuhPY01aw==";
+        };
+        _8trkaGVL = {
+            "id" = "8trkaGVL";
+            "file" = "HyInfo-3.3.2-26.3+_fabric.jar";
+            "hash" = "sha512-+MxaJWeIt9ewitE6AQqFdPwSr7yMCvm5LpgSVOXC+mGObt1LYhq6csxcjLnz05/sqP+dIKSvDdXK1eSpTs+bgQ==";
+        };
     in {
         "XURNFfTd" = _XURNFfTd;
         "69x46XJZ" = _69x46XJZ;
@@ -422,14 +437,17 @@ let
         "vAGlnqcb" = _vAGlnqcb;
         "5TMdllJ4" = _5TMdllJ4;
         "LoHtRjrS" = _LoHtRjrS;
+        "xo53eIeA" = _xo53eIeA;
+        "UMx6E3tC" = _UMx6E3tC;
+        "8trkaGVL" = _8trkaGVL;
         "forge-1.8.9" = _U2Hu2vfL;
         "fabric-26.1" = _FLHWxNao;
         "fabric-26.1.1" = _FLHWxNao;
         "fabric-26.1.2" = _FLHWxNao;
-        "fabric-26.2" = _5TMdllJ4;
+        "fabric-26.2" = _UMx6E3tC;
         "fabric-1.21.11" = _Vyth571z;
-        "fabric-26.3" = _LoHtRjrS;
-        "ornithe-1.8.9" = _vAGlnqcb;
+        "fabric-26.3" = _8trkaGVL;
+        "ornithe-1.8.9" = _xo53eIeA;
         "pkg-1.0.0-1.8.9" = _XURNFfTd;
         "pkg-1.0.0-26.1+" = _69x46XJZ;
         "pkg-1.0.0-26.2+" = _sdqwfaxf;
@@ -500,7 +518,10 @@ let
         "pkg-3.3.1-1.8.9" = _vAGlnqcb;
         "pkg-3.3.1-26.2+" = _5TMdllJ4;
         "pkg-3.3.1-26.3+" = _LoHtRjrS;
-        "default" = _LoHtRjrS;
+        "pkg-3.3.2-1.8.9" = _xo53eIeA;
+        "pkg-3.3.2-26.2+" = _UMx6E3tC;
+        "pkg-3.3.2-26.3+" = _8trkaGVL;
+        "default" = _8trkaGVL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hymod";

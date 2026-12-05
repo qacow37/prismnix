@@ -291,6 +291,56 @@ let
             "file" = "RecurrentComplexVolts-1.12.2-2.0.1.4.jar";
             "hash" = "sha512-yQNKqcGxoICigNWU9rauVW6rstDMw3Hh2SVQ8OLZvPX6/uhPEp0CzL31UQ8FQpZrMduI+oz6v5BozcsiEKuKDg==";
         };
+        _DY4Qo1cT = {
+            "id" = "DY4Qo1cT";
+            "file" = "RecurrentComplexVolts-1.20.1-0.7.3.2.jar";
+            "hash" = "sha512-NbLyz7JVfGw0HVthcGqjWqyJlrmQ3Np+SGwJ/nQOISkDNlr8GtZDlG7+cGzvL3svhAcmWTQ7cv9Y7+eoYvN8Jg==";
+        };
+        _1fVPXQRy = {
+            "id" = "1fVPXQRy";
+            "file" = "RecurrentComplexVolts-1.21.1-0.7.3.2.jar";
+            "hash" = "sha512-DxbSVH98/8MJWBv5n6vPfKer/W1OQUbEofR/mxD/fFvF/r42++V4489uzi1iYU53UeaLplDN4pGyW8D/vWC6bg==";
+        };
+        _1wcmDmf6 = {
+            "id" = "1wcmDmf6";
+            "file" = "RecurrentComplexVolts-26.1.2-0.7.3.2.jar";
+            "hash" = "sha512-3kUAH/iJU0mscmU81kqTtkUFRD/Vt1+SY9Rxv1mOSLRBIc815pKMApsZt8j9MIEaQATroYKP7IEGzrlM/WH4ow==";
+        };
+        _X8WcBOVQ = {
+            "id" = "X8WcBOVQ";
+            "file" = "RecurrentComplexVolts-26.2-0.7.3.2.jar";
+            "hash" = "sha512-vH1jq45QdMnTnmH2lyev2BrhxFod9b/WLHbU8uhjb4XI9LgVXBxHvmmFS3g5nZrCpgatLJWUG75Oht6QZgRIxQ==";
+        };
+        _gN7x1Tbf = {
+            "id" = "gN7x1Tbf";
+            "file" = "RecurrentComplexVolts-26.3-0.7.3.2.jar";
+            "hash" = "sha512-OGk3afEfae0zpXuCEchfnry8pfkdHRYvjQcN5b6XtVdemx5fJBA8aUYaWsC2dISq0qAeR3aVDRmuZ/ik+69DPA==";
+        };
+        _1ANJZYza = {
+            "id" = "1ANJZYza";
+            "file" = "RecurrentComplexVolts-Fabric-1.20.1-0.7.3.2.jar";
+            "hash" = "sha512-nv1Z/Ct/EsD9xxpADT89mjnF/bLStDnTITee4n3bLOZQaT8ygTyMcx2dhWcbNf9HySAusgq3mUJkXjuIXQKfCg==";
+        };
+        _wVeOzoB9 = {
+            "id" = "wVeOzoB9";
+            "file" = "RecurrentComplexVolts-Fabric-1.21.1-0.7.3.2.jar";
+            "hash" = "sha512-jZXLuY2THDJH0yHE/9fbWaDEX/X0TPT0eTuaI2pjNL9qgndhH3l0XuIGHGjxUKT00O3OWDRle1H/89ndjF9CAw==";
+        };
+        _7YQYwLed = {
+            "id" = "7YQYwLed";
+            "file" = "RecurrentComplexVolts-Fabric-26.1.2-0.7.3.2.jar";
+            "hash" = "sha512-dT7uTj3OxnJeHS/XWOdemStk86c3bo+yi7nWyxSlj8b3v+0We/2wr0nnFJVO5YN68BmH+3ydcvAPk5e6UTN7SA==";
+        };
+        _pu7LyBwY = {
+            "id" = "pu7LyBwY";
+            "file" = "RecurrentComplexVolts-Fabric-26.2-0.7.3.2.jar";
+            "hash" = "sha512-t1w8wXClQGmgYUerc7LnwES3W91XZsIT7tp5//Yv6wnIg+fJn53aU+SK74+MdPrJewv+YMI/EI2k1jWB8EgE+w==";
+        };
+        _IJOpIkHP = {
+            "id" = "IJOpIkHP";
+            "file" = "RecurrentComplexVolts-Fabric-26.3-0.7.3.2.jar";
+            "hash" = "sha512-qqV2muhXThrBMWmsSLL7AFP3R9sRI0sUJRHbhHcTSks8FD6Fa/OREFhNGc4xy5GcScWz3uMV+2xALhsck8Imlw==";
+        };
     in {
         "ryrMcxGi" = _ryrMcxGi;
         "UK1dTNXH" = _UK1dTNXH;
@@ -350,35 +400,45 @@ let
         "kLG17IkE" = _kLG17IkE;
         "UL08lI7p" = _UL08lI7p;
         "aSofBD0H" = _aSofBD0H;
-        "forge-1.20.1" = _FLJMn3oy;
-        "forge-1.20.2" = _FLJMn3oy;
-        "forge-1.20.3" = _FLJMn3oy;
-        "forge-1.20.4" = _FLJMn3oy;
-        "forge-1.20.5" = _FLJMn3oy;
-        "forge-1.20.6" = _FLJMn3oy;
+        "DY4Qo1cT" = _DY4Qo1cT;
+        "1fVPXQRy" = _1fVPXQRy;
+        "1wcmDmf6" = _1wcmDmf6;
+        "X8WcBOVQ" = _X8WcBOVQ;
+        "gN7x1Tbf" = _gN7x1Tbf;
+        "1ANJZYza" = _1ANJZYza;
+        "wVeOzoB9" = _wVeOzoB9;
+        "7YQYwLed" = _7YQYwLed;
+        "pu7LyBwY" = _pu7LyBwY;
+        "IJOpIkHP" = _IJOpIkHP;
+        "forge-1.20.1" = _DY4Qo1cT;
+        "forge-1.20.2" = _DY4Qo1cT;
+        "forge-1.20.3" = _DY4Qo1cT;
+        "forge-1.20.4" = _DY4Qo1cT;
+        "forge-1.20.5" = _DY4Qo1cT;
+        "forge-1.20.6" = _DY4Qo1cT;
         "forge-1.12" = _aSofBD0H;
         "forge-1.12.1" = _aSofBD0H;
         "forge-1.12.2" = _aSofBD0H;
-        "forge-1.20" = _FLJMn3oy;
-        "neoforge-1.21.1" = _wuQ1vWhy;
-        "neoforge-26.1" = _ClgmrKqD;
-        "neoforge-26.1.1" = _ClgmrKqD;
-        "neoforge-26.1.2" = _ClgmrKqD;
-        "neoforge-26.2" = _jFu9AtbP;
-        "neoforge-26.3" = _knBPdrOY;
+        "forge-1.20" = _DY4Qo1cT;
+        "neoforge-1.21.1" = _1fVPXQRy;
+        "neoforge-26.1" = _1wcmDmf6;
+        "neoforge-26.1.1" = _1wcmDmf6;
+        "neoforge-26.1.2" = _1wcmDmf6;
+        "neoforge-26.2" = _X8WcBOVQ;
+        "neoforge-26.3" = _gN7x1Tbf;
         "fabric-1.20" = _bbI4oqDF;
-        "fabric-1.20.1" = _bbI4oqDF;
+        "fabric-1.20.1" = _1ANJZYza;
         "fabric-1.20.2" = _bbI4oqDF;
         "fabric-1.20.3" = _bbI4oqDF;
         "fabric-1.20.4" = _bbI4oqDF;
         "fabric-1.20.5" = _bbI4oqDF;
         "fabric-1.20.6" = _bbI4oqDF;
-        "fabric-1.21.1" = _smevTsPL;
-        "fabric-26.1" = _5fvnUWMh;
-        "fabric-26.1.1" = _5fvnUWMh;
-        "fabric-26.1.2" = _5fvnUWMh;
-        "fabric-26.2" = _zlAxJjx4;
-        "fabric-26.3" = _QFaWHH4P;
+        "fabric-1.21.1" = _wVeOzoB9;
+        "fabric-26.1" = _7YQYwLed;
+        "fabric-26.1.1" = _7YQYwLed;
+        "fabric-26.1.2" = _7YQYwLed;
+        "fabric-26.2" = _pu7LyBwY;
+        "fabric-26.3" = _IJOpIkHP;
         "pkg-0.1.0.0" = _ryrMcxGi;
         "pkg-2.0.0.3" = _UK1dTNXH;
         "pkg-0.2.0.0" = _7Ufw1xQK;
@@ -406,7 +466,8 @@ let
         "pkg-2.0.1.2" = _kLG17IkE;
         "pkg-2.0.1.3" = _UL08lI7p;
         "pkg-2.0.1.4" = _aSofBD0H;
-        "default" = _aSofBD0H;
+        "pkg-0.7.3.2" = _IJOpIkHP;
+        "default" = _IJOpIkHP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "recurrent-complex-volts";

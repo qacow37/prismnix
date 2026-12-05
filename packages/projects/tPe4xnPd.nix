@@ -466,6 +466,11 @@ let
             "file" = "formations-1.0.4-neoforge-mc26.3.jar";
             "hash" = "sha512-T6BqnvUHlSgKSFYiWrMtgzY1ZSma8fCJw3IGmPEjDXXVzjzG9uHHTF5mqjFmkf10J2KytEsEfSUoFZsBaBKBpw==";
         };
+        _uCIRlW9B = {
+            "id" = "uCIRlW9B";
+            "file" = "formations-1.0.4-forge-mc26.3.jar";
+            "hash" = "sha512-m9BuBeH408RGve+5i/wB4UIK3X9kV7VOrJIgYr7A1ZLQy1uhvw/c9vGXpKTBEtQZbyrwN0EodGoBVj6/u7/y+g==";
+        };
     in {
         "OU8EgFIL" = _OU8EgFIL;
         "rtujuEvM" = _rtujuEvM;
@@ -560,6 +565,7 @@ let
         "A7R4W42g" = _A7R4W42g;
         "Ci7Ii1nY" = _Ci7Ii1nY;
         "WVoUF8Uf" = _WVoUF8Uf;
+        "uCIRlW9B" = _uCIRlW9B;
         "fabric-1.20" = _FbtyN8OC;
         "fabric-1.20.1" = _FbtyN8OC;
         "fabric-1.20.2" = _FbtyN8OC;
@@ -637,6 +643,7 @@ let
         "forge-26.1.1" = _J7bpazG9;
         "forge-26.1.2" = _J7bpazG9;
         "forge-26.2" = _J2pVaK4x;
+        "forge-26.3" = _uCIRlW9B;
         "neoforge-1.20" = _IbKWDpII;
         "neoforge-1.20.1" = _IbKWDpII;
         "neoforge-1.20.2" = _IbKWDpII;
@@ -756,7 +763,8 @@ let
         "pkg-1.0.4a-neoforge-mc26.2" = _A7R4W42g;
         "pkg-1.0.4-fabric-mc26.3" = _Ci7Ii1nY;
         "pkg-1.0.4-neoforge-mc26.3" = _WVoUF8Uf;
-        "default" = _WVoUF8Uf;
+        "pkg-1.0.4-forge-mc26.3" = _uCIRlW9B;
+        "default" = _uCIRlW9B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "formations";

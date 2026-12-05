@@ -11,14 +11,26 @@ let
             "file" = "keybind-view-1.1.jar";
             "hash" = "sha512-E9DDcrAXZy9Dg72TXYcg7AyIQiCuc3nMKZjkDbUgPXEvbHFUbCPVRLwe2/vLXacwFGxKQahAvg6MGIR+0AghWA==";
         };
+        _NLLBPzhO = {
+            "id" = "NLLBPzhO";
+            "file" = "keybind-viewer-1.2.0.jar";
+            "hash" = "sha512-n3Lih0NuzDDUV9hf7OmnbEbQFyQG4LR7mRZASp+vSlQhq4322a5L1LViT/PbJ6SvBpzeBX1AUDV/RtCjyKF1KA==";
+        };
     in {
         "6SgFqhY6" = _6SgFqhY6;
         "dXkmrnVC" = _dXkmrnVC;
+        "NLLBPzhO" = _NLLBPzhO;
         "fabric-1.21.8" = _6SgFqhY6;
         "fabric-1.21.11" = _dXkmrnVC;
+        "fabric-26.3" = _NLLBPzhO;
+        "fabric-26.2" = _NLLBPzhO;
+        "fabric-26.1.2" = _NLLBPzhO;
+        "fabric-26.1.1" = _NLLBPzhO;
+        "fabric-26.1" = _NLLBPzhO;
         "pkg-1.0" = _6SgFqhY6;
         "pkg-1.1" = _dXkmrnVC;
-        "default" = _dXkmrnVC;
+        "pkg-1.2.0" = _NLLBPzhO;
+        "default" = _NLLBPzhO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keybind-viewer";

@@ -6296,6 +6296,11 @@ let
             "file" = "supermartijn642corelib-1.1.26c-neoforge-mc1.21.5.jar";
             "hash" = "sha512-l2S/tc9DDP9Tqp9PfNM3d7AxD/UnbMm1ypyjurBhsOGKxiIBOrdVWlbcOJP4t6fH/uhkD+JghRdt9wc4i3ryGw==";
         };
+        _mQIJwEEP = {
+            "id" = "mQIJwEEP";
+            "file" = "supermartijn642corelib-1.1.26-forge-mc26.3.jar";
+            "hash" = "sha512-prVyPZ/4SBHCIbK7v+nAmLKvsLa/WjzbTty5KQxRDOKj1I5RI0IlDQhbNSDYDSWyO5+ZrLKH7xMSI/WUf5SlDg==";
+        };
     in {
         "aRdrikdw" = _aRdrikdw;
         "xJtY1AFz" = _xJtY1AFz;
@@ -7556,6 +7561,7 @@ let
         "LmcKlK8h" = _LmcKlK8h;
         "VOXt0lid" = _VOXt0lid;
         "MkHEtxEA" = _MkHEtxEA;
+        "mQIJwEEP" = _mQIJwEEP;
         "forge-1.12" = _zVMyntfG;
         "forge-1.12.1" = _zVMyntfG;
         "forge-1.12.2" = _zVMyntfG;
@@ -7606,6 +7612,7 @@ let
         "forge-26.1.1" = _Ugj87Pgl;
         "forge-26.1.2" = _Ugj87Pgl;
         "forge-26.2" = _boArmUkA;
+        "forge-26.3" = _mQIJwEEP;
         "fabric-1.18" = _SM32KM5T;
         "fabric-1.18.1" = _SM32KM5T;
         "fabric-1.18.2" = _SM32KM5T;
@@ -8966,7 +8973,8 @@ let
         "pkg-1.1.26b-neoforge-mc1.21.3" = _LmcKlK8h;
         "pkg-1.1.26b-neoforge-mc1.21.4" = _VOXt0lid;
         "pkg-1.1.26c-neoforge-mc1.21.5" = _MkHEtxEA;
-        "default" = _MkHEtxEA;
+        "pkg-1.1.26-forge-mc26.3" = _mQIJwEEP;
+        "default" = _mQIJwEEP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "supermartijn642s-core-lib";

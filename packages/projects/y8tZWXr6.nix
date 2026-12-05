@@ -776,6 +776,11 @@ let
             "file" = "HCsCR-2.1.15-beta.2+26.4-fabric.jar";
             "hash" = "sha512-2wQd1ErnrN/5cQAtg2VQF+di2N5ag0Pa8AWD1EVo5tKXGaFVvT/rOducnvv5Grlm2n1q0pcpO1OGQZKvHXOj7Q==";
         };
+        _nkcBQCYn = {
+            "id" = "nkcBQCYn";
+            "file" = "HCsCR-2.1.15-rc.1+26.4-fabric.jar";
+            "hash" = "sha512-OuBMlJsk05CH+q1C6Fg5XwE4/f+XANR3I2JdmQoSBU3Srtr+aR0dzVnnnjmZ0ELfx/W0rCZw4KGB22PJnbIsLA==";
+        };
     in {
         "8bLzPHTt" = _8bLzPHTt;
         "mzCoc0b2" = _mzCoc0b2;
@@ -932,6 +937,7 @@ let
         "7rLplN8e" = _7rLplN8e;
         "cuu6CfWT" = _cuu6CfWT;
         "G5vMjxLA" = _G5vMjxLA;
+        "nkcBQCYn" = _nkcBQCYn;
         "fabric-1.16.5" = _PpPFnEiL;
         "fabric-1.17.1" = _yaBNa21S;
         "fabric-1.18.2" = _CeJxoCFz;
@@ -963,6 +969,8 @@ let
         "fabric-26.4-snapshot-9" = _7rLplN8e;
         "fabric-26.4-pre-1" = _cuu6CfWT;
         "fabric-26.4-pre-2" = _G5vMjxLA;
+        "fabric-26.4-rc-1" = _nkcBQCYn;
+        "fabric-26.4-pre-3" = _nkcBQCYn;
         "forge-1.16.5" = _H2a2OFWH;
         "forge-1.17.1" = _v7ZjkUp9;
         "forge-1.18.2" = _PFhW7Z6X;
@@ -1027,6 +1035,8 @@ let
         "quilt-26.4-snapshot-9" = _7rLplN8e;
         "quilt-26.4-pre-1" = _cuu6CfWT;
         "quilt-26.4-pre-2" = _G5vMjxLA;
+        "quilt-26.4-rc-1" = _nkcBQCYn;
+        "quilt-26.4-pre-3" = _nkcBQCYn;
         "pkg-2.1.4+1.16.5-fabric" = _8bLzPHTt;
         "pkg-2.1.4+1.16.5-forge" = _mzCoc0b2;
         "pkg-2.1.4+1.17.1-fabric" = _U4ZCtNtd;
@@ -1182,7 +1192,8 @@ let
         "pkg-2.1.15-alpha.5+26.4-fabric" = _7rLplN8e;
         "pkg-2.1.15-beta.1+26.4-fabric" = _cuu6CfWT;
         "pkg-2.1.15-beta.2+26.4-fabric" = _G5vMjxLA;
-        "default" = _G5vMjxLA;
+        "pkg-2.1.15-rc.1+26.4-fabric" = _nkcBQCYn;
+        "default" = _nkcBQCYn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hcscr";

@@ -1281,6 +1281,11 @@ let
             "file" = "entangled-1.3.21a-neoforge-mc26.3.jar";
             "hash" = "sha512-GwvVnJ4zoJTI5Yq2I/8Ptjnpz0iKXRMIxhiYEj12u3xF5Sf/2JtK7Z/HosSwJ31CC4a2PQoV+TRBiauzCBKMLA==";
         };
+        _hcfbFFZr = {
+            "id" = "hcfbFFZr";
+            "file" = "entangled-1.3.21-forge-mc26.3.jar";
+            "hash" = "sha512-UUwSYSoW3ncOLeL/lkSL1X4YHUOu2IajbOVeLWEEAY1duZU6rcFv4ZYVZZyp2g2WzpwKHjc5BxrjrXXFf0g41A==";
+        };
     in {
         "UtcGiC3e" = _UtcGiC3e;
         "LkV31QjU" = _LkV31QjU;
@@ -1538,6 +1543,7 @@ let
         "QBigFszW" = _QBigFszW;
         "RBQvhMLU" = _RBQvhMLU;
         "Q90bzliX" = _Q90bzliX;
+        "hcfbFFZr" = _hcfbFFZr;
         "forge-1.12" = _lKJLkDvY;
         "forge-1.12.1" = _lKJLkDvY;
         "forge-1.12.2" = _lKJLkDvY;
@@ -1588,6 +1594,7 @@ let
         "forge-26.1.1" = _6zoWdSN6;
         "forge-26.1.2" = _6zoWdSN6;
         "forge-26.2" = _QBigFszW;
+        "forge-26.3" = _hcfbFFZr;
         "fabric-1.18" = _4NKcD5c1;
         "fabric-1.18.1" = _4NKcD5c1;
         "fabric-1.18.2" = _4NKcD5c1;
@@ -1952,7 +1959,8 @@ let
         "pkg-1.3.21a-forge-mc26.2" = _QBigFszW;
         "pkg-1.3.21b-neoforge-mc26.2" = _RBQvhMLU;
         "pkg-1.3.21a-neoforge-mc26.3" = _Q90bzliX;
-        "default" = _Q90bzliX;
+        "pkg-1.3.21-forge-mc26.3" = _hcfbFFZr;
+        "default" = _hcfbFFZr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "entangled";

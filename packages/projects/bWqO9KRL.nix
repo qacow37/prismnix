@@ -106,6 +106,11 @@ let
             "file" = "Padoru-26.1-12.0.0.jar";
             "hash" = "sha512-YXETq/zdGCW0/03XmHQ0V2xcx1IgYVwwNmMv/NE0kQf8V6a7r0gRB7RAlV2Z24oO06zjT8h4T5OEVgXCPIegIg==";
         };
+        _PpeTOWlz = {
+            "id" = "PpeTOWlz";
+            "file" = "Padoru-26.3-13.0.0.jar";
+            "hash" = "sha512-3S096lB6ODjqhgJ9y8cY7aNLtlF6+QqbQlyYcgsOSH2FIgFFOUVWQvrnDfnz4kGH3uGMiv9hf6GZurzX8LvkzQ==";
+        };
     in {
         "lRhZxU7p" = _lRhZxU7p;
         "GdM3jD2Y" = _GdM3jD2Y;
@@ -128,6 +133,7 @@ let
         "SQtYb1cp" = _SQtYb1cp;
         "1GfHcjCj" = _1GfHcjCj;
         "joiAGhRP" = _joiAGhRP;
+        "PpeTOWlz" = _PpeTOWlz;
         "forge-1.18.1" = _lRhZxU7p;
         "forge-1.18.2" = _lRhZxU7p;
         "forge-1.17.1" = _GdM3jD2Y;
@@ -147,6 +153,7 @@ let
         "neoforge-1.21.10" = _SQtYb1cp;
         "neoforge-1.21.11" = _1GfHcjCj;
         "neoforge-26.1" = _joiAGhRP;
+        "neoforge-26.3" = _PpeTOWlz;
         "pkg-1.0.3.3" = _lRhZxU7p;
         "pkg-1.0.3.2" = _GdM3jD2Y;
         "pkg-1.0.3.1" = _KzT0gPQS;
@@ -167,7 +174,8 @@ let
         "pkg-10.0.0" = _SQtYb1cp;
         "pkg-11.0.0" = _1GfHcjCj;
         "pkg-12.0.0" = _joiAGhRP;
-        "default" = _joiAGhRP;
+        "pkg-13.0.0" = _PpeTOWlz;
+        "default" = _PpeTOWlz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "padoru";

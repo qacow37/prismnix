@@ -201,6 +201,16 @@ let
             "file" = "catchindicator-neoforge-3.1.1.jar";
             "hash" = "sha512-Fapus6wHLj03BqCQtmn7nd2zKAxIMwhtL/BqM92zwirXmLItmLyc8x72guJFUMNAsTYKhA7BTPAZOlRoCud6uQ==";
         };
+        _IlRBH9Aj = {
+            "id" = "IlRBH9Aj";
+            "file" = "catchindicator-fabric-3.2.jar";
+            "hash" = "sha512-Dt0CNvEMX8R+kF003EwYPjAnNDMuAdbFWntQATX9XsPq2s6TQA6JvRkd6cYyr0RpK8SOLnzNupskdH0owNCzpA==";
+        };
+        _H1WS0eLT = {
+            "id" = "H1WS0eLT";
+            "file" = "catchindicator-neoforge-3.2.jar";
+            "hash" = "sha512-7VJ9l7+hW6Smrm0co6uyLWRlA5llKiiWRnEQYtFHZKRZ8lxAi2bLhUkE+Wvem9pIGP5eciszi4iGdNuEr020Jw==";
+        };
     in {
         "LfcKe77a" = _LfcKe77a;
         "dwrFpbgf" = _dwrFpbgf;
@@ -242,8 +252,10 @@ let
         "grnhsDPS" = _grnhsDPS;
         "FET2GmZK" = _FET2GmZK;
         "NS8rKDli" = _NS8rKDli;
-        "neoforge-1.21.1" = _NS8rKDli;
-        "fabric-1.21.1" = _FET2GmZK;
+        "IlRBH9Aj" = _IlRBH9Aj;
+        "H1WS0eLT" = _H1WS0eLT;
+        "neoforge-1.21.1" = _H1WS0eLT;
+        "fabric-1.21.1" = _IlRBH9Aj;
         "pkg-1.0" = _dwrFpbgf;
         "pkg-1.1" = _8AYiVbA6;
         "pkg-1.2" = _vy2p12Ej;
@@ -265,7 +277,8 @@ let
         "pkg-2.1.1" = _IDXRIUav;
         "pkg-3.0" = _grnhsDPS;
         "pkg-3.1.1" = _NS8rKDli;
-        "default" = _NS8rKDli;
+        "pkg-3.2" = _H1WS0eLT;
+        "default" = _H1WS0eLT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "catch-indicator";

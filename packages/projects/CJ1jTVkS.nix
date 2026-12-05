@@ -41,6 +41,16 @@ let
             "file" = "map4image-0.2.1+1.21.2-1.21.5.jar";
             "hash" = "sha512-dv02JDZMVvDV4R33S7JnSQ/CyGTpyaTxTUarvreujTDnxgugNdiL/WaemUlBxm0yV0aI1TYBV4K2+bRm9KIvLg==";
         };
+        _7slODlQW = {
+            "id" = "7slODlQW";
+            "file" = "map4image-[26.1, 26.2]-0.3.0.jar";
+            "hash" = "sha512-yrBkGPLB5T5y4aecVfj826gCmq6nNe4/HBXVw8cYUTLE1osd/grS+BkyTMwquUM/Q90GjtlEQiSN4RdIPYtdyA==";
+        };
+        _x7RALt7L = {
+            "id" = "x7RALt7L";
+            "file" = "map4image-[26.3]-0.3.0.jar";
+            "hash" = "sha512-grLKK3booRYrDUimGfmm+Eb0wrFdyaytwjzM/XnKfMBnHriVmXtr8kbEmX1ZXi4QVACaX+Ceu+2ZdQr7fLw9qA==";
+        };
     in {
         "GiBX0Vvd" = _GiBX0Vvd;
         "WWkVw3UQ" = _WWkVw3UQ;
@@ -50,6 +60,8 @@ let
         "YStocySF" = _YStocySF;
         "XheWjFKy" = _XheWjFKy;
         "h54Y0nnp" = _h54Y0nnp;
+        "7slODlQW" = _7slODlQW;
+        "x7RALt7L" = _x7RALt7L;
         "neoforge-1.21.5" = _h54Y0nnp;
         "neoforge-1.21.2" = _h54Y0nnp;
         "neoforge-1.21.3" = _h54Y0nnp;
@@ -58,12 +70,18 @@ let
         "neoforge-1.20.6" = _XheWjFKy;
         "neoforge-1.21" = _XheWjFKy;
         "neoforge-1.21.1" = _XheWjFKy;
+        "neoforge-26.1" = _7slODlQW;
+        "neoforge-26.1.1" = _7slODlQW;
+        "neoforge-26.1.2" = _7slODlQW;
+        "neoforge-26.2" = _7slODlQW;
+        "neoforge-26.3" = _x7RALt7L;
         "pkg-0.1.0" = _WWkVw3UQ;
         "pkg-0.1.1" = _RPQDsWP3;
         "pkg-0.1.2" = _MFkaMTYB;
         "pkg-0.2.0" = _YStocySF;
         "pkg-0.2.1" = _h54Y0nnp;
-        "default" = _h54Y0nnp;
+        "pkg-0.3.0" = _x7RALt7L;
+        "default" = _x7RALt7L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "map4image";

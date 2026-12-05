@@ -116,6 +116,11 @@ let
             "file" = "adaptive_nemesis-1.0.18.jar";
             "hash" = "sha512-TiBzrbDPNipC4PkK0b/dFE5pM03UlL3Wl/CC7cyLf1RBDYQF1lii3ApH7+aWsY7KjKd9+2zLE5aTFj8ytY3M2g==";
         };
+        _cLo1QJxQ = {
+            "id" = "cLo1QJxQ";
+            "file" = "adaptive_nemesis-1.1.0.jar";
+            "hash" = "sha512-Bpdw2lE7ZTSRsk4DYmpJxfr0msc475V07lPxQrWn/bS5o+IQ1ZZ5CKgyb5HmYdtbS/AUGIYPX21kX5aOK14BNA==";
+        };
     in {
         "UbgyVwXH" = _UbgyVwXH;
         "xW4Ae6zO" = _xW4Ae6zO;
@@ -140,7 +145,8 @@ let
         "i2tgbkLO" = _i2tgbkLO;
         "GxX7Lotn" = _GxX7Lotn;
         "pDy2CP9r" = _pDy2CP9r;
-        "neoforge-1.21.1" = _pDy2CP9r;
+        "cLo1QJxQ" = _cLo1QJxQ;
+        "neoforge-1.21.1" = _cLo1QJxQ;
         "forge-1.20.1" = _GxX7Lotn;
         "forge-1.20.2" = _i2tgbkLO;
         "forge-1.20.3" = _i2tgbkLO;
@@ -168,7 +174,8 @@ let
         "pkg-1.0.16" = _6Gl5KWVj;
         "pkg-1.0.17" = _i2tgbkLO;
         "pkg-1.0.18" = _pDy2CP9r;
-        "default" = _pDy2CP9r;
+        "pkg-1.1.0" = _cLo1QJxQ;
+        "default" = _cLo1QJxQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anadaptive-nemesis";

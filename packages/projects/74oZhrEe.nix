@@ -156,6 +156,16 @@ let
             "file" = "trmt-0.6-26.3-neoforge.jar";
             "hash" = "sha512-av0xispwPXFOwdlZ0EUjgbwDsdf+pW2nxGs3fcORProreOwYisllBT/DNdIpBcUiCxSj4ioBopi3oQacsOiOsg==";
         };
+        _gSxziOCL = {
+            "id" = "gSxziOCL";
+            "file" = "trmt-0.6-26.2-fabric.jar";
+            "hash" = "sha512-GJ5bbBHSqDxIU9N7u2ydFSIUYtZJzHYzsParVhb/ql53lfeSApCVr8pGjrsdtvzxD5wAbkhOqvYK5AUiCC7uZg==";
+        };
+        _Rmwy3tH8 = {
+            "id" = "Rmwy3tH8";
+            "file" = "trmt-0.6-26.2-neoforge.jar";
+            "hash" = "sha512-5x5OYfIxbDKkllxB5dNsbBxQvPWsiIMOTPEpEyA4VzvPwD1k14gv/Od/L2clKQRwtRcGT2+95TSGAwaEyu8ezA==";
+        };
     in {
         "P8Rjc4GE" = _P8Rjc4GE;
         "iWMrJR7H" = _iWMrJR7H;
@@ -188,6 +198,8 @@ let
         "3Q9aovGi" = _3Q9aovGi;
         "tg3tywQ2" = _tg3tywQ2;
         "rIjybqzu" = _rIjybqzu;
+        "gSxziOCL" = _gSxziOCL;
+        "Rmwy3tH8" = _Rmwy3tH8;
         "fabric-1.20.1" = _Im3UA5ab;
         "fabric-1.19.2" = _iWMrJR7H;
         "fabric-1.20" = _Im3UA5ab;
@@ -201,6 +213,7 @@ let
         "fabric-26.1.1" = _xsWOx4dz;
         "fabric-26.1.2" = _xsWOx4dz;
         "fabric-26.3" = _tg3tywQ2;
+        "fabric-26.2" = _gSxziOCL;
         "forge-1.21.1" = _Qmfjlm9o;
         "forge-1.21.11" = _IsuW4fIB;
         "forge-1.20.1" = _i4tsaWkQ;
@@ -210,6 +223,7 @@ let
         "neoforge-26.1.2" = _3Q9aovGi;
         "neoforge-26.1.1" = _3Q9aovGi;
         "neoforge-26.3" = _rIjybqzu;
+        "neoforge-26.2" = _Rmwy3tH8;
         "pkg-0.2-1.20.1" = _P8Rjc4GE;
         "pkg-0.4-1.19.2" = _iWMrJR7H;
         "pkg-0.4-1.20+1.20.1" = _q9KHDcoE;
@@ -241,7 +255,9 @@ let
         "pkg-0.6-26.1-neoforge" = _3Q9aovGi;
         "pkg-0.6-26.3-fabric" = _tg3tywQ2;
         "pkg-0.6-26.3-neoforge" = _rIjybqzu;
-        "default" = _rIjybqzu;
+        "pkg-0.6-26.2-fabric" = _gSxziOCL;
+        "pkg-0.6-26.2-neoforge" = _Rmwy3tH8;
+        "default" = _Rmwy3tH8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-roads-more-travelled";

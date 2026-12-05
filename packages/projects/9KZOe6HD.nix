@@ -2346,6 +2346,11 @@ let
             "file" = "movingelevators-1.4.13-neoforge-mc26.3.jar";
             "hash" = "sha512-+yg14j2a+H6re3/2daiG/ex92MwRrUxbyOgbbTSSeBSi1EyHXhLSSyb3R0CiigPf/Y5t+1Ju3z9M5oIpQM6B6Q==";
         };
+        _1WXUVivy = {
+            "id" = "1WXUVivy";
+            "file" = "movingelevators-1.4.13-forge-mc26.3.jar";
+            "hash" = "sha512-XgyQ4BvcdNkTeJ61Nv+C0QHv/mjf0Vourr7kvtPTAWOegKm3/AAlYbEdqPo+s8A/JorkdyCIzxMeOc0DGiZ6XQ==";
+        };
     in {
         "VXWwBiXr" = _VXWwBiXr;
         "mSBnbC3K" = _mSBnbC3K;
@@ -2816,6 +2821,7 @@ let
         "cVLjo99j" = _cVLjo99j;
         "sQf9JrqT" = _sQf9JrqT;
         "KippqYa1" = _KippqYa1;
+        "1WXUVivy" = _1WXUVivy;
         "forge-1.12" = _jerpBQ3N;
         "forge-1.12.1" = _jerpBQ3N;
         "forge-1.12.2" = _jerpBQ3N;
@@ -2866,6 +2872,7 @@ let
         "forge-26.1.1" = _7VKO6WQT;
         "forge-26.1.2" = _7VKO6WQT;
         "forge-26.2" = _ZxmuqChE;
+        "forge-26.3" = _1WXUVivy;
         "fabric-1.18" = _Iszzyy3j;
         "fabric-1.18.1" = _Iszzyy3j;
         "fabric-1.18.2" = _Iszzyy3j;
@@ -3440,7 +3447,8 @@ let
         "pkg-1.4.13-neoforge-mc26.1" = _cVLjo99j;
         "pkg-1.4.13-neoforge-mc26.2" = _sQf9JrqT;
         "pkg-1.4.13-neoforge-mc26.3" = _KippqYa1;
-        "default" = _KippqYa1;
+        "pkg-1.4.13-forge-mc26.3" = _1WXUVivy;
+        "default" = _1WXUVivy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moving-elevators";

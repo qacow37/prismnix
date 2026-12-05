@@ -226,6 +226,16 @@ let
             "file" = "teyvatdelight-1.2.0-forge-1.20.1.jar";
             "hash" = "sha512-0Xv1SEwxkMC9a8+EP+wGu7DlcJaTErqUs/QeBxPDtNy0akeh8ZAPkl/t94In839U7QgUaqezhZIzecN+bcAyXw==";
         };
+        _MRsnvFds = {
+            "id" = "MRsnvFds";
+            "file" = "teyvatdelight-1.2.1.jar";
+            "hash" = "sha512-JpC1gfW/T2xOF3hPjWAV9a9nChExfN/L79G0bg1NcE7x6j5vpbdJa7uc/382vEboOjIk/RyZqHQhDxAE5MR9pQ==";
+        };
+        _x2z3H2CK = {
+            "id" = "x2z3H2CK";
+            "file" = "teyvatdelight-1.2.2-forge-1.20.1.jar";
+            "hash" = "sha512-N4KGe6qhwrQwMThO7mV+JNKIR6e4+LesEXcWdV6uZdeg/+7dYik3d1KGrCx1pm+B5eSkkFKaFJyD94he4FJOzA==";
+        };
     in {
         "tUazDlBr" = _tUazDlBr;
         "cqjyEGw6" = _cqjyEGw6;
@@ -272,13 +282,15 @@ let
         "Py72hYIx" = _Py72hYIx;
         "DLXBJDIa" = _DLXBJDIa;
         "MaJT3vSI" = _MaJT3vSI;
-        "neoforge-1.21.1" = _DLXBJDIa;
-        "forge-1.20.1" = _MaJT3vSI;
-        "forge-1.20.2" = _MaJT3vSI;
-        "forge-1.20.3" = _MaJT3vSI;
-        "forge-1.20.4" = _MaJT3vSI;
-        "forge-1.20.5" = _MaJT3vSI;
-        "forge-1.20.6" = _MaJT3vSI;
+        "MRsnvFds" = _MRsnvFds;
+        "x2z3H2CK" = _x2z3H2CK;
+        "neoforge-1.21.1" = _MRsnvFds;
+        "forge-1.20.1" = _x2z3H2CK;
+        "forge-1.20.2" = _x2z3H2CK;
+        "forge-1.20.3" = _x2z3H2CK;
+        "forge-1.20.4" = _x2z3H2CK;
+        "forge-1.20.5" = _x2z3H2CK;
+        "forge-1.20.6" = _x2z3H2CK;
         "pkg-0.1.0" = _tUazDlBr;
         "pkg-0.2.0" = _cqjyEGw6;
         "pkg-0.2.1-forge" = _1tmy1hBh;
@@ -322,7 +334,9 @@ let
         "pkg-1.1.16-forge-1.20.1" = _Py72hYIx;
         "pkg-1.2.0" = _DLXBJDIa;
         "pkg-1.2.0-forge-1.20.1" = _MaJT3vSI;
-        "default" = _MaJT3vSI;
+        "pkg-1.2.1" = _MRsnvFds;
+        "pkg-1.2.2-forge-1.20.1" = _x2z3H2CK;
+        "default" = _x2z3H2CK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "teyvats-delight";

@@ -111,6 +111,11 @@ let
             "file" = "Simple Harvesting 26.4-Snapshot-3.0.1.jar";
             "hash" = "sha512-cDtVs+Gn5RBaRHJ6ep4hhDSoE4idJW8pss6xVQeifyFq6ZasI37m81/Nw+mTJcYU73AoFEIPfB3QUfYwyQhrUA==";
         };
+        _gRIgiDlw = {
+            "id" = "gRIgiDlw";
+            "file" = "Simple Harvesting 26.3-3.0.2.jar";
+            "hash" = "sha512-+lX9ECFNgAc8oSXY9PMy5VeqFAr/AOpLJdKxSSCJAU3vALNl8YOpzWwQQUES4e6X+f+Iix1x7lzZRFi3zIO3Vg==";
+        };
     in {
         "8V3Ps48k" = _8V3Ps48k;
         "GutbZdQN" = _GutbZdQN;
@@ -134,6 +139,7 @@ let
         "KMneRkQ1" = _KMneRkQ1;
         "A6KSBXfF" = _A6KSBXfF;
         "FXeHrBdW" = _FXeHrBdW;
+        "gRIgiDlw" = _gRIgiDlw;
         "fabric-1.21.8" = _hLL3THOK;
         "fabric-1.21.5" = _hLL3THOK;
         "fabric-1.21.6" = _hLL3THOK;
@@ -150,7 +156,7 @@ let
         "fabric-26.1.1" = _OGzHN4iU;
         "fabric-26.1.2" = _OGzHN4iU;
         "fabric-26.2" = _KMneRkQ1;
-        "fabric-26.3" = _A6KSBXfF;
+        "fabric-26.3" = _gRIgiDlw;
         "fabric-26.4-snapshot-6" = _FXeHrBdW;
         "fabric-26.4-snapshot-7" = _FXeHrBdW;
         "forge-1.21.1" = _GutbZdQN;
@@ -166,7 +172,8 @@ let
         "pkg-2.2" = _xwlmANvl;
         "pkg-3.0.0" = _OVeV2WPO;
         "pkg-3.0.1" = _FXeHrBdW;
-        "default" = _FXeHrBdW;
+        "pkg-3.0.2" = _gRIgiDlw;
+        "default" = _gRIgiDlw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-harvesting";

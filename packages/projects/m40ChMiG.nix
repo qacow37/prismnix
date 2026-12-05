@@ -81,6 +81,11 @@ let
             "file" = "armorrack-2.0.1+mc26.1.2.jar";
             "hash" = "sha512-yWD1/XryInjfyX6OhUm4Qa7FlW35SSA7paJ579LErRNo0bmH4zYzVYp0Qhd31roGVeypT7Vo0Z+OrzzPOFA2Iw==";
         };
+        _M8FHNj8n = {
+            "id" = "M8FHNj8n";
+            "file" = "armorrack-2.0.1+mc26.4.jar";
+            "hash" = "sha512-TgnRtLNcR160WvmM/G/L88/bUghHk30Pb7BdTyLV10lkq3RojC7AriTKVB8rNRCySh8lIA9xrvZ1ohCcYE24Lg==";
+        };
     in {
         "RrgQaSep" = _RrgQaSep;
         "O4W9RVhA" = _O4W9RVhA;
@@ -98,6 +103,7 @@ let
         "2UFocwas" = _2UFocwas;
         "k0Nvr2W7" = _k0Nvr2W7;
         "tYDcdHsa" = _tYDcdHsa;
+        "M8FHNj8n" = _M8FHNj8n;
         "fabric-1.20.1" = _GDSehvqa;
         "fabric-1.20.2" = _xKJapuvj;
         "fabric-1.20.3" = _xKJapuvj;
@@ -118,6 +124,7 @@ let
         "fabric-26.2" = _2UFocwas;
         "fabric-26.3-rc-3" = _k0Nvr2W7;
         "fabric-26.3" = _k0Nvr2W7;
+        "fabric-26.4-rc-1" = _M8FHNj8n;
         "quilt-1.20.1" = _GDSehvqa;
         "quilt-1.21" = _mn8SHA7h;
         "quilt-1.21.1" = _mn8SHA7h;
@@ -137,7 +144,8 @@ let
         "pkg-2.0.1+mc26.2" = _2UFocwas;
         "pkg-2.0.1+mc26.3" = _k0Nvr2W7;
         "pkg-2.0.1+mc26.1.2" = _tYDcdHsa;
-        "default" = _tYDcdHsa;
+        "pkg-2.0.1+mc26.4" = _M8FHNj8n;
+        "default" = _M8FHNj8n;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-rack";

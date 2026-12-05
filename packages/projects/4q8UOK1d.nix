@@ -1121,6 +1121,16 @@ let
             "file" = "SubtleEffects-neoforge-26.3-1.15.3.jar";
             "hash" = "sha512-L50Vq49hWCHEInQ6h3Vj/LWFFhAxPTd01sukZO9hFkffu4y/pAYpHTQRNiLokaVs4h8gllJpFDqC15NpXZDnEw==";
         };
+        _ypVmqhwr = {
+            "id" = "ypVmqhwr";
+            "file" = "SubtleEffects-fabric-1.20.1-1.15.3.jar";
+            "hash" = "sha512-zsqP9VHlm0dmcE3dEFIgc2nSXqh7LThljK/W2tBZ74dfB1R6ncnHCyA7EbH8mVInTN1WRh+rQo2f0h+CJ3sY8A==";
+        };
+        _XoK8RRXu = {
+            "id" = "XoK8RRXu";
+            "file" = "SubtleEffects-forge-1.20.1-1.15.3.jar";
+            "hash" = "sha512-zAsrzhuXwEm74/4Lue9tuqpHZQTrvBJXV1BKcrBYs/RR5Xi45qhXSSnhlQks5F7k9WBuAx2JVrsiv9dH8Usw+Q==";
+        };
     in {
         "1d1qmFKW" = _1d1qmFKW;
         "obE8lj6k" = _obE8lj6k;
@@ -1346,9 +1356,11 @@ let
         "HwY2376j" = _HwY2376j;
         "igsrd43g" = _igsrd43g;
         "jrMOBGI0" = _jrMOBGI0;
+        "ypVmqhwr" = _ypVmqhwr;
+        "XoK8RRXu" = _XoK8RRXu;
         "fabric-1.21.1" = _MYSPMJrC;
         "fabric-1.21" = _wFxfk79O;
-        "fabric-1.20.1" = _FmVsUs6v;
+        "fabric-1.20.1" = _ypVmqhwr;
         "fabric-1.21.3" = _VEFw2Lvl;
         "fabric-1.21.4" = _NA1rBYFJ;
         "fabric-1.21.5" = _MAYK89xN;
@@ -1377,7 +1389,7 @@ let
         "neoforge-26.1.2" = _epwZuEkx;
         "neoforge-26.2" = _HwY2376j;
         "neoforge-26.3" = _jrMOBGI0;
-        "forge-1.20.1" = _Ztgv9kkz;
+        "forge-1.20.1" = _XoK8RRXu;
         "pkg-1.0.0" = _obE8lj6k;
         "pkg-1.1.0" = _oBfxhEG5;
         "pkg-1.1.1" = _v9K9krBQ;
@@ -1418,8 +1430,8 @@ let
         "pkg-1.15.1-hotfix.1" = _Ztgv9kkz;
         "pkg-1.15.2" = _jgLfCrS1;
         "pkg-1.15.2-hotfix.1" = _w4f4zz6I;
-        "pkg-1.15.3" = _jrMOBGI0;
-        "default" = _jrMOBGI0;
+        "pkg-1.15.3" = _XoK8RRXu;
+        "default" = _XoK8RRXu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "subtle-effects";

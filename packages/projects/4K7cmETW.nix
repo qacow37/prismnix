@@ -291,6 +291,11 @@ let
             "file" = "cloche-26.1.2-2.4.7.jar";
             "hash" = "sha512-II/PjXotfZRt2FmtOxWMLvcao/BcaZ1QbKU/vWTVLzoPX2oSJzRMBd9GWjkErA1QJArF/1RzANnbQ7K8kAeRUA==";
         };
+        _OBQnJoV7 = {
+            "id" = "OBQnJoV7";
+            "file" = "cloche-26.1.2-2.4.8.jar";
+            "hash" = "sha512-GnuFZDYKqkCdotNlRldoqNGeiyTu90NdEdYngOAmRY0CzBVPBYVooeHJ+DXWhQDjk4jCIp8wIpzkNfkj5SM5aQ==";
+        };
     in {
         "1cmhogTB" = _1cmhogTB;
         "2cDMXHc2" = _2cDMXHc2;
@@ -350,6 +355,7 @@ let
         "ki7IOPuH" = _ki7IOPuH;
         "t3BEXXZQ" = _t3BEXXZQ;
         "zTFISeH6" = _zTFISeH6;
+        "OBQnJoV7" = _OBQnJoV7;
         "neoforge-1.21" = _VbJLdv0U;
         "neoforge-1.21.1" = _VbJLdv0U;
         "neoforge-1.21.6" = _DKIm3MTj;
@@ -357,7 +363,7 @@ let
         "neoforge-1.21.11" = _bauUY07D;
         "neoforge-26.1" = _biVI2H6h;
         "neoforge-26.1.1" = _biVI2H6h;
-        "neoforge-26.1.2" = _zTFISeH6;
+        "neoforge-26.1.2" = _OBQnJoV7;
         "pkg-1.0.0" = _1cmhogTB;
         "pkg-1.21.1-1.0.0" = _hv6thdoE;
         "pkg-1.21.1-1.0.2" = _iqlJMj72;
@@ -403,7 +409,8 @@ let
         "pkg-26.1.2-2.4.5" = _ki7IOPuH;
         "pkg-26.1.2-2.4.6" = _t3BEXXZQ;
         "pkg-26.1.2-2.4.7" = _zTFISeH6;
-        "default" = _zTFISeH6;
+        "pkg-26.1.2-2.4.8" = _OBQnJoV7;
+        "default" = _OBQnJoV7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bbl-cloche";
