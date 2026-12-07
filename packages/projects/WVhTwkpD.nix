@@ -31,6 +31,16 @@ let
             "file" = "xbob-2.0.0+26.1.2.jar";
             "hash" = "sha512-pz+kXwzcs0u6P4HdKplay0omUp/5FOxHWSUf1/WbbzdQHYcnw4eFCvC1pv7urWSNZWR+T1/PvMkFgEjSELZ6kg==";
         };
+        _hPMr3JIt = {
+            "id" = "hPMr3JIt";
+            "file" = "xbob-Fabric-2.0.0fix+26.1.2.jar";
+            "hash" = "sha512-DaKiC0cnlYQxhZ2a8+GQgVXcuTfG3tPzOVuQxP+Oq1FgCu63aqSmMdr9uTPtVERx5E4Zglv90V42BdCaZU1abA==";
+        };
+        _62FiCrAk = {
+            "id" = "62FiCrAk";
+            "file" = "xbob-Fabric-2.0.0+26.3.jar";
+            "hash" = "sha512-SpCmst8Gm/PKoa0ggrieKT70AdqSRo4M+ifBoYovpx1IuCgYzRML3hbSai+SFXeSl6si8Tl2bPlUWqq+Y3yDXg==";
+        };
     in {
         "b8c3aegv" = _b8c3aegv;
         "cOJljnBA" = _cOJljnBA;
@@ -38,16 +48,21 @@ let
         "7kTirQTf" = _7kTirQTf;
         "IvKRMwBz" = _IvKRMwBz;
         "tpEBjNle" = _tpEBjNle;
+        "hPMr3JIt" = _hPMr3JIt;
+        "62FiCrAk" = _62FiCrAk;
         "neoforge-1.21.1" = _IvKRMwBz;
         "fabric-1.21.1" = _7kTirQTf;
-        "fabric-26.1.2" = _tpEBjNle;
+        "fabric-26.1.2" = _hPMr3JIt;
+        "fabric-26.3" = _62FiCrAk;
         "pkg-neoforge-1.9" = _b8c3aegv;
         "pkg-fabric-1.9" = _cOJljnBA;
         "pkg-Neoforge-1.9fix" = _2DcaKOWq;
         "pkg-Fabric-1.9fix" = _7kTirQTf;
         "pkg-Neoforge-1.9.1" = _IvKRMwBz;
         "pkg-2.0.0+26.1.2" = _tpEBjNle;
-        "default" = _tpEBjNle;
+        "pkg-2.0.0fix+26.1.2" = _hPMr3JIt;
+        "pkg-2.0.0+26.3" = _62FiCrAk;
+        "default" = _62FiCrAk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crosshairbobbingmod";

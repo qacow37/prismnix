@@ -71,6 +71,11 @@ let
             "file" = "CobblePCEnhanced-1.7.5.jar";
             "hash" = "sha512-yM5aewfoAqkwhELaTzW9gA9Vcup+5W/PzWkxPr7Rlurqgk/Zj4fQBgWKZjyKb/6jgYRo8Q6N8MvcdpVM+0d8Gw==";
         };
+        _4oqPaZDU = {
+            "id" = "4oqPaZDU";
+            "file" = "CobblePCEnhanced-1.7.6.jar";
+            "hash" = "sha512-A3Y+X1UzWM5govWDhPfrbW6e3/X5ykK171SsO2Tso8li68bk7pa2vjZUnEGnLSEdjWPW8P2VIK8mBxSm7pCBXg==";
+        };
     in {
         "Wa0MuXHK" = _Wa0MuXHK;
         "n10FOGz8" = _n10FOGz8;
@@ -86,7 +91,8 @@ let
         "U25IwyZp" = _U25IwyZp;
         "xRfJlbEb" = _xRfJlbEb;
         "AA5NYI95" = _AA5NYI95;
-        "fabric-1.21.1" = _AA5NYI95;
+        "4oqPaZDU" = _4oqPaZDU;
+        "fabric-1.21.1" = _4oqPaZDU;
         "pkg-1.0.0" = _Wa0MuXHK;
         "pkg-1.1.0" = _n10FOGz8;
         "pkg-1.2.0" = _qOdkN0Lk;
@@ -101,7 +107,8 @@ let
         "pkg-1.7.3" = _U25IwyZp;
         "pkg-1.7.4" = _xRfJlbEb;
         "pkg-1.7.5" = _AA5NYI95;
-        "default" = _AA5NYI95;
+        "pkg-1.7.6" = _4oqPaZDU;
+        "default" = _4oqPaZDU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblepcenhanced";

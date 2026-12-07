@@ -101,6 +101,11 @@ let
             "file" = "spartan_weaponry_unofficial-1.2.4-1.21.1.jar";
             "hash" = "sha512-Bw43cirWZNbM128gCr9ejGTUAa9Rqnni+uTooBb7PEtlXCzCxE7xHYP2GPWWM8GYiZH2KXRtwOjVBIbfnLCYXA==";
         };
+        _ThakIVuK = {
+            "id" = "ThakIVuK";
+            "file" = "spartan_weaponry_unofficial-1.0.9-26.1.2.jar";
+            "hash" = "sha512-TweyUiDB+tonnNihzAsMvYzT1t08jzoHD6hfHUGnr7oFeHpgPcNn5871Jd+0eEvW94CA4+jqWEXw8Z5NftHM4A==";
+        };
     in {
         "TehHaJfe" = _TehHaJfe;
         "OrPyDNYQ" = _OrPyDNYQ;
@@ -122,8 +127,10 @@ let
         "I7KW38kf" = _I7KW38kf;
         "ygaWB8ji" = _ygaWB8ji;
         "oAeYGjm9" = _oAeYGjm9;
+        "ThakIVuK" = _ThakIVuK;
         "neoforge-1.21.1" = _oAeYGjm9;
         "neoforge-26.1" = _j0Bs65aa;
+        "neoforge-26.1.2" = _ThakIVuK;
         "pkg-1.0.0" = _TehHaJfe;
         "pkg-1.21.1-1.0.1" = _OrPyDNYQ;
         "pkg-1.21.1-1.0.2" = _wtobrqqN;
@@ -144,7 +151,8 @@ let
         "pkg-1.21.1-1.2.2" = _I7KW38kf;
         "pkg-1.21.1-1.2.3" = _ygaWB8ji;
         "pkg-1.21.1-1.2.4" = _oAeYGjm9;
-        "default" = _oAeYGjm9;
+        "pkg-26.1.2-1.0.9" = _ThakIVuK;
+        "default" = _ThakIVuK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spartan-weaponry-unofficial";

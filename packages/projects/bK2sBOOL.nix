@@ -386,6 +386,21 @@ let
             "file" = "beyond-and-more-4.2.0-mc26.1.2-forge.jar";
             "hash" = "sha512-0RDbxXb4xg3y2u1sSOAFk674PH26z3UPqUe5cvvm1G2ZtCDW4zqV3x0t/ZuzkXqDWCCt33Y2q4ONREtq3OarmQ==";
         };
+        _ECGZ0bZa = {
+            "id" = "ECGZ0bZa";
+            "file" = "beyond-and-more-4.2.0-mc1.21.1-fabric.jar";
+            "hash" = "sha512-Q7L4HjaMcbMLAcYrfsZ/ydKn3MTFrlsKX7Ac9N7+PD6dv1gf4e66tlASaWkh4eeIw2SCoG3PhqfndDAXK4D0Ww==";
+        };
+        _MA2OJB70 = {
+            "id" = "MA2OJB70";
+            "file" = "beyond-and-more-4.2.0-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-GAr+CFNrRHrV6310x87cq6FZwW1bSMN3n92WHPSrhxCV4JAOlb+YdpNJLJnLiFBgF6IOCm69aJq/NxFTXCzgDQ==";
+        };
+        _l4Xgnap6 = {
+            "id" = "l4Xgnap6";
+            "file" = "beyond-and-more-4.2.0-mc1.21.1-forge.jar";
+            "hash" = "sha512-IitKveUDtKMFfo7tch8h67GBl9DlcSsEggj8tdXaUKiCD3YUaTNxbIpDMeZcakxVbAqqlOC5BKFA7mYDx0Zk5g==";
+        };
     in {
         "bXtg3WQd" = _bXtg3WQd;
         "BnkjfcZm" = _BnkjfcZm;
@@ -464,20 +479,23 @@ let
         "oDnLbm17" = _oDnLbm17;
         "qT2b6gTV" = _qT2b6gTV;
         "RDFfhmto" = _RDFfhmto;
+        "ECGZ0bZa" = _ECGZ0bZa;
+        "MA2OJB70" = _MA2OJB70;
+        "l4Xgnap6" = _l4Xgnap6;
         "forge-1.19.2" = _bXtg3WQd;
         "forge-1.19.4" = _Bv7KYHmJ;
         "forge-1.20.1" = _Ig2pWC0E;
         "forge-26.1.2" = _RDFfhmto;
-        "forge-1.21.1" = _7yF8xJYl;
+        "forge-1.21.1" = _l4Xgnap6;
         "forge-26.2" = _609A2WqS;
         "forge-26.3" = _PJ2qcyHu;
-        "neoforge-1.21.1" = _3cbUr1c4;
+        "neoforge-1.21.1" = _MA2OJB70;
         "neoforge-1.21.8" = _m8MY69vl;
         "neoforge-26.1.2" = _qT2b6gTV;
         "neoforge-26.2" = _HH4EjOV7;
         "neoforge-26.3" = _RkFPsoHc;
         "fabric-26.1.2" = _oDnLbm17;
-        "fabric-1.21.1" = _pjrCtzwt;
+        "fabric-1.21.1" = _ECGZ0bZa;
         "fabric-26.2" = _T9kPX2Dr;
         "fabric-26.3" = _wmNpjxGH;
         "pkg-1.0.31.19.2" = _bXtg3WQd;
@@ -508,8 +526,8 @@ let
         "pkg-4.0.9" = _TLH6q6Z3;
         "pkg-4.0.10" = _jPSurUjO;
         "pkg-4.1.0" = _RxIPP3fB;
-        "pkg-4.2.0" = _RDFfhmto;
-        "default" = _RDFfhmto;
+        "pkg-4.2.0" = _l4Xgnap6;
+        "default" = _l4Xgnap6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "beyond-and-more";

@@ -181,6 +181,56 @@ let
             "file" = "betterharvestlevels-forge-1.20.1-2.1.0.jar";
             "hash" = "sha512-jbz5mFLmvNMKQKo6ChtoXKT+o752UYiKSNvnAe6M2OqUjDi8qceV+BmyRS3aneZj3K6cuD+fIDgpIMKkq8ffpA==";
         };
+        _lXwDFNoa = {
+            "id" = "lXwDFNoa";
+            "file" = "betterharvestlevels-fabric-1.20.1-2.2.0.jar";
+            "hash" = "sha512-aapqEOC6xZKfCI4o3/bDbYqx25E3h/0T1d9Lr1eKkabc/P1dC5VTChG2Ov6lctcWDRvQdYP6rwurCdH5Vsxw2w==";
+        };
+        _e0nGfaBn = {
+            "id" = "e0nGfaBn";
+            "file" = "betterharvestlevels-fabric-1.21.1-2.2.0.jar";
+            "hash" = "sha512-8kU059Vp1nomFmTfnVke0zvr3elxvqSD9MhFXNVHYYd0Uy23jyLJbjYvTbwTvLje+/kx1SVucux2a2uzn9s5GQ==";
+        };
+        _eTgXPvzL = {
+            "id" = "eTgXPvzL";
+            "file" = "betterharvestlevels-fabric-26.1-2.2.0.jar";
+            "hash" = "sha512-uG7WsRn6OWfHO8KAnNOn36rJ9zrvV+lfKFU1KndRPaK8av9MM4NB0HQVKhqzUyEMkLNnUUb4tyycK4qwjGllnA==";
+        };
+        _yTeDWH7w = {
+            "id" = "yTeDWH7w";
+            "file" = "betterharvestlevels-fabric-26.2-2.2.0.jar";
+            "hash" = "sha512-o7VsYXJxddtywZP0k0G1MgyCpNo0wyFMAWMOOi/k0eDER65kQzq3oVn3jPFJFkeE2CxrfB3+8KnOxvIm+jKesA==";
+        };
+        _F8rYBchR = {
+            "id" = "F8rYBchR";
+            "file" = "betterharvestlevels-fabric-26.3-2.2.0.jar";
+            "hash" = "sha512-D8s2PlAFJd/JWPZJIM+eiOBTb4Ck6UExx0xycoGospoG1bnv7KWDqcDBe3NaSg1NkArZjS2/wwoMnCXHyYxuwA==";
+        };
+        _a5IeJem7 = {
+            "id" = "a5IeJem7";
+            "file" = "betterharvestlevels-forge-1.20.1-2.2.0.jar";
+            "hash" = "sha512-aXNF/sB9zb3kV/HFVBEstgV8r2ol0BQ1d2vKXU+wBCE75Ak2HP/Gd582w6R+GL+8Y2s80th/334jIfCwJf6wHw==";
+        };
+        _6JQKJz29 = {
+            "id" = "6JQKJz29";
+            "file" = "betterharvestlevels-neoforge-1.21.1-2.2.0.jar";
+            "hash" = "sha512-xnNqhp16+eWRh/ClFj2utZEZ+Q1kiPeiBqdadKpe3k0kAtOvvZomZLlGEBAxJwFTp4zV5T38Oduo0RoaS6/lzA==";
+        };
+        _QEEE9EAg = {
+            "id" = "QEEE9EAg";
+            "file" = "betterharvestlevels-neoforge-26.1-2.2.0.jar";
+            "hash" = "sha512-TOyMdJJsRNOyxWOidtGEfj19SfaeMabhPydY988ISMN/VeWyJapSnIGsRFW5Oq1cmg3w0GvEfxAuZg/04bVM6g==";
+        };
+        _XsLgQwRT = {
+            "id" = "XsLgQwRT";
+            "file" = "betterharvestlevels-neoforge-26.2-2.2.0.jar";
+            "hash" = "sha512-ostS29GDvxa7hCZ7C+z8HSK+mXwR1wj4DmkJzkIZMm4asgip/dsC5+kxQyaqDglpPc1RWygGDwW9HiXmdj75bg==";
+        };
+        _xGBsSFm2 = {
+            "id" = "xGBsSFm2";
+            "file" = "betterharvestlevels-neoforge-26.3-2.2.0.jar";
+            "hash" = "sha512-clpv+A8bHpatmbxGhOZnLsT1GOdxa8Jhg50Xv4Y852eaJ5cGFNWElGZcWDJ9t+d1RAzx+r0P5M1B2J6N1ZMdlg==";
+        };
     in {
         "10jLhPR3" = _10jLhPR3;
         "xjKnJHnO" = _xjKnJHnO;
@@ -218,18 +268,30 @@ let
         "PeHbB1nQ" = _PeHbB1nQ;
         "aiFjN9tH" = _aiFjN9tH;
         "4dMs1vbr" = _4dMs1vbr;
-        "fabric-1.21.1" = _BVK8ad4h;
-        "fabric-1.20.1" = _3XYRagmw;
-        "fabric-26.1" = _8C83ZVsD;
-        "fabric-26.1.1" = _8C83ZVsD;
-        "fabric-26.1.2" = _8C83ZVsD;
-        "fabric-26.2" = _TAzyMeD4;
-        "forge-1.20.1" = _4dMs1vbr;
-        "neoforge-1.21.1" = _1GcCpH5Q;
-        "neoforge-26.1" = _PeHbB1nQ;
-        "neoforge-26.1.1" = _PeHbB1nQ;
-        "neoforge-26.1.2" = _PeHbB1nQ;
-        "neoforge-26.2" = _aiFjN9tH;
+        "lXwDFNoa" = _lXwDFNoa;
+        "e0nGfaBn" = _e0nGfaBn;
+        "eTgXPvzL" = _eTgXPvzL;
+        "yTeDWH7w" = _yTeDWH7w;
+        "F8rYBchR" = _F8rYBchR;
+        "a5IeJem7" = _a5IeJem7;
+        "6JQKJz29" = _6JQKJz29;
+        "QEEE9EAg" = _QEEE9EAg;
+        "XsLgQwRT" = _XsLgQwRT;
+        "xGBsSFm2" = _xGBsSFm2;
+        "fabric-1.21.1" = _e0nGfaBn;
+        "fabric-1.20.1" = _lXwDFNoa;
+        "fabric-26.1" = _eTgXPvzL;
+        "fabric-26.1.1" = _eTgXPvzL;
+        "fabric-26.1.2" = _eTgXPvzL;
+        "fabric-26.2" = _yTeDWH7w;
+        "fabric-26.3" = _F8rYBchR;
+        "forge-1.20.1" = _a5IeJem7;
+        "neoforge-1.21.1" = _6JQKJz29;
+        "neoforge-26.1" = _QEEE9EAg;
+        "neoforge-26.1.1" = _QEEE9EAg;
+        "neoforge-26.1.2" = _QEEE9EAg;
+        "neoforge-26.2" = _XsLgQwRT;
+        "neoforge-26.3" = _xGBsSFm2;
         "pkg-1.0.0+fabric-1211" = _10jLhPR3;
         "pkg-1.0.0+fabric-1201" = _xjKnJHnO;
         "pkg-1.0.0+forge-1201" = _yCMkb0C3;
@@ -266,7 +328,17 @@ let
         "pkg-2.1.0+neoforge-261" = _PeHbB1nQ;
         "pkg-2.1.0+neoforge-262" = _aiFjN9tH;
         "pkg-2.1.0+forge-1201" = _4dMs1vbr;
-        "default" = _4dMs1vbr;
+        "pkg-2.2.0+fabric-1201" = _lXwDFNoa;
+        "pkg-2.2.0+fabric-1211" = _e0nGfaBn;
+        "pkg-2.2.0+fabric-261" = _eTgXPvzL;
+        "pkg-2.2.0+fabric-262" = _yTeDWH7w;
+        "pkg-2.2.0+fabric-263" = _F8rYBchR;
+        "pkg-2.2.0+forge-1201" = _a5IeJem7;
+        "pkg-2.2.0+neoforge-1211" = _6JQKJz29;
+        "pkg-2.2.0+neoforge-261" = _QEEE9EAg;
+        "pkg-2.2.0+neoforge-262" = _XsLgQwRT;
+        "pkg-2.2.0+neoforge-263" = _xGBsSFm2;
+        "default" = _xGBsSFm2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-harvest-levels";

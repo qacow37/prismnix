@@ -96,6 +96,11 @@ let
             "file" = "summoners-1.21.10-fabric-1.0.1.jar";
             "hash" = "sha512-ciGdQGzKsnZjtkNW0ZQxEYSWSwOeu70sFJj2DuzcC5isfYZaTGt5pGrM5Cmu99+URTIaXkvYDFawDeuiwIWqqw==";
         };
+        _Nd38zlaX = {
+            "id" = "Nd38zlaX";
+            "file" = "summoners-1.21.10-neoforge-1.0.1.jar";
+            "hash" = "sha512-IhOWDHF4WzI69kxl09V2PJcOpvrkNthbrAH+bBVZR706HIWNqqgMxHZ8euUF5snGo6Lk+hghzL1PjTvzrrir4w==";
+        };
     in {
         "dK6q41Sw" = _dK6q41Sw;
         "5dhEHl0l" = _5dhEHl0l;
@@ -116,6 +121,7 @@ let
         "a5o0E2u8" = _a5o0E2u8;
         "awHsk2Xv" = _awHsk2Xv;
         "idUdBvI1" = _idUdBvI1;
+        "Nd38zlaX" = _Nd38zlaX;
         "neoforge-1.21.1" = _dK6q41Sw;
         "neoforge-1.21" = _5dhEHl0l;
         "neoforge-1.21.2" = _f9KXuCeH;
@@ -123,6 +129,7 @@ let
         "neoforge-1.21.11" = _wS1S4fEN;
         "neoforge-1.21.4" = _s1DALucy;
         "neoforge-1.21.3" = _awHsk2Xv;
+        "neoforge-1.21.10" = _Nd38zlaX;
         "forge-1.20.1" = _2XC07DiM;
         "forge-1.20.4" = _6u7kj77L;
         "fabric-1.20.1" = _WI2otw2a;
@@ -135,8 +142,8 @@ let
         "fabric-1.21.4" = _ZA913o0U;
         "fabric-1.21.3" = _a5o0E2u8;
         "fabric-1.21.10" = _idUdBvI1;
-        "pkg-1.0.1" = _idUdBvI1;
-        "default" = _idUdBvI1;
+        "pkg-1.0.1" = _Nd38zlaX;
+        "default" = _Nd38zlaX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "summoners-mod";

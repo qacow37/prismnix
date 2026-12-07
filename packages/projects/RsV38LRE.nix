@@ -11,13 +11,34 @@ let
             "file" = "create_logistics-1.20.1-0.0.1.jar";
             "hash" = "sha512-Tye8KI2LDo6a736hB7linIWMZbdR6287QvobWoZApC9X/hsh0ujEkmw71XLWNvGiQxIYCaTFW0qSWRb2kEqd4w==";
         };
+        _lPCKRkqo = {
+            "id" = "lPCKRkqo";
+            "file" = "create_logistics-1.20.1-forge-0.0.6.jar";
+            "hash" = "sha512-KVcFmsL9nDEqRRTZnQPCw69ZnvhnQWy0hnkQ8o6t0LhiIZcXMgBTIAr+P1pNPMtea6Jo7px3zPmNS7PIpR8cqA==";
+        };
+        _PRmMDsLJ = {
+            "id" = "PRmMDsLJ";
+            "file" = "create_logistics-1.21.1-neoforge-0.0.6.jar";
+            "hash" = "sha512-zFner8aauKxokM1faJjgqPmAAPkyQXUnR22woVB2d+aMULjhs0VnX592si6Ddrc+rvJxNhCmKF1yv9P6ZvvT5A==";
+        };
+        _KxKjgL1Q = {
+            "id" = "KxKjgL1Q";
+            "file" = "create_logistics-1.20.1-fabric-0.0.6.jar";
+            "hash" = "sha512-8lF1oHGeYg/VDfHQlTqZlK5f22ESlf3syCrtiu0Nvv8DUX9VP1Z2thyWjdAz1HQY8ZEQoWZl/+J6GMCxYViuNw==";
+        };
     in {
         "3qyT4lEN" = _3qyT4lEN;
         "5kzUHfVm" = _5kzUHfVm;
+        "lPCKRkqo" = _lPCKRkqo;
+        "PRmMDsLJ" = _PRmMDsLJ;
+        "KxKjgL1Q" = _KxKjgL1Q;
         "forge-1.19.2" = _3qyT4lEN;
-        "forge-1.20.1" = _5kzUHfVm;
+        "forge-1.20.1" = _lPCKRkqo;
+        "neoforge-1.21.1" = _PRmMDsLJ;
+        "fabric-1.20.1" = _KxKjgL1Q;
         "pkg-1.0.0" = _5kzUHfVm;
-        "default" = _5kzUHfVm;
+        "pkg-0.0.6" = _KxKjgL1Q;
+        "default" = _KxKjgL1Q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-logistics";

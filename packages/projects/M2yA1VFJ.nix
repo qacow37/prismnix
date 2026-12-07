@@ -86,6 +86,16 @@ let
             "file" = "Gorify_FREE_26.2.jar";
             "hash" = "sha512-nrGj/+uAIOlhaou3u8AsZuTdcyTWYtfrHJo4ifZnu5sBW+D0JIbNN+IYuAX6WhtrQSN5fogEINbzTShJZtWY1w==";
         };
+        _WLtz4z9X = {
+            "id" = "WLtz4z9X";
+            "file" = "Gorify_FREE_26.3.zip";
+            "hash" = "sha512-pJKo3eXPwB1A3XqwOeYIw4o0vncL8yo6ROEYiAbQbnGHbll/Cf/Eq+ipC2wWBSJLk6dfIcgxJXktKM2WAw8o8A==";
+        };
+        _HlFVW5jL = {
+            "id" = "HlFVW5jL";
+            "file" = "Gorify_FREE_26.3.jar";
+            "hash" = "sha512-m8aVdzrwWRt1ZmROxnIvSy5zhPZLpXImQVttPnW7A0VFb+EWzV7w6ZgKGsvZBHZ24gYpwbR7LBfHvsbyDMXbug==";
+        };
     in {
         "XXJLRur2" = _XXJLRur2;
         "VqUVCXv7" = _VqUVCXv7;
@@ -104,6 +114,8 @@ let
         "J5A4fooZ" = _J5A4fooZ;
         "APMsNbRx" = _APMsNbRx;
         "kkogua8r" = _kkogua8r;
+        "WLtz4z9X" = _WLtz4z9X;
+        "HlFVW5jL" = _HlFVW5jL;
         "datapack-1.17" = _XXJLRur2;
         "datapack-1.17.1" = _XXJLRur2;
         "datapack-1.18" = _XXJLRur2;
@@ -137,26 +149,31 @@ let
         "datapack-26.1.1" = _9ZN1G8Ii;
         "datapack-26.1.2" = _9ZN1G8Ii;
         "datapack-26.2" = _APMsNbRx;
+        "datapack-26.3" = _WLtz4z9X;
         "fabric-1.21.11" = _Hxnay8EJ;
         "fabric-26.1" = _J5A4fooZ;
         "fabric-26.1.1" = _J5A4fooZ;
         "fabric-26.1.2" = _J5A4fooZ;
         "fabric-26.2" = _kkogua8r;
+        "fabric-26.3" = _HlFVW5jL;
         "forge-1.21.11" = _Hxnay8EJ;
         "forge-26.1" = _J5A4fooZ;
         "forge-26.1.1" = _J5A4fooZ;
         "forge-26.1.2" = _J5A4fooZ;
         "forge-26.2" = _kkogua8r;
+        "forge-26.3" = _HlFVW5jL;
         "neoforge-1.21.11" = _Hxnay8EJ;
         "neoforge-26.1" = _J5A4fooZ;
         "neoforge-26.1.1" = _J5A4fooZ;
         "neoforge-26.1.2" = _J5A4fooZ;
         "neoforge-26.2" = _kkogua8r;
+        "neoforge-26.3" = _HlFVW5jL;
         "quilt-1.21.11" = _Hxnay8EJ;
         "quilt-26.1" = _J5A4fooZ;
         "quilt-26.1.1" = _J5A4fooZ;
         "quilt-26.1.2" = _J5A4fooZ;
         "quilt-26.2" = _kkogua8r;
+        "quilt-26.3" = _HlFVW5jL;
         "pkg-1.6.0" = _XXJLRur2;
         "pkg-2.1.0" = _VqUVCXv7;
         "pkg-2.1.2" = _yi8yLE1N;
@@ -173,7 +190,8 @@ let
         "pkg-2.8.0" = _9ZN1G8Ii;
         "pkg-2.8.1" = _J5A4fooZ;
         "pkg-2.9.0" = _kkogua8r;
-        "default" = _kkogua8r;
+        "pkg-2.10.1" = _HlFVW5jL;
+        "default" = _HlFVW5jL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gorify";

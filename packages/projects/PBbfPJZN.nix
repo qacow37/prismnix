@@ -231,6 +231,41 @@ let
             "file" = "betterscreens-4.0.4+26.3-fabric.jar";
             "hash" = "sha512-P5uuh3EQGbkCgJsl3ytcxd904JOFakvINkY5G/smsW7Xdp6orn3SDyjs2JH/gyuASToyIrHFlV8Qfj+lVaQ77A==";
         };
+        _boPxQoML = {
+            "id" = "boPxQoML";
+            "file" = "betterscreens-4.0.5+1.21.11-fabric.jar";
+            "hash" = "sha512-Egu31Kxwvqj5vysvcmkVqkvXDBW7hds9GwDou9mZMg+ZTBYCESN21tFPLF2/B6ZYMJLP1B/P7BBCyu61MFuFfQ==";
+        };
+        _7iWVErYF = {
+            "id" = "7iWVErYF";
+            "file" = "betterscreens-4.0.5+26.1-fabric.jar";
+            "hash" = "sha512-JWtgJ1Tp62+ZDmaBQ9qT7oIsGup3999gCZErczwbj3UXxC446gZmmW1Uw+g85zHT5Eel+VSH762jn8nphatVIQ==";
+        };
+        _7x85CT2j = {
+            "id" = "7x85CT2j";
+            "file" = "betterscreens-4.0.5+26.2-fabric.jar";
+            "hash" = "sha512-otvE25S3biMJwAAiVZuxGsRzGgS+z5sqQ0tdE+SBl5WbarTkfSJdn3oOZ2HNOXtTPqjSfMDCRl+b0HIpfjAEJQ==";
+        };
+        _ow0stVPd = {
+            "id" = "ow0stVPd";
+            "file" = "betterscreens-4.0.5+26.3-fabric.jar";
+            "hash" = "sha512-0UKkqt5Vi+jLGIMSn9Jt0Yk7k5WmZyQLLeyiF9pm+lUOzxzi1vqotwSxjK+zpMcA21ExieHdIIr4zcJvHBicMg==";
+        };
+        _CRm7Pqmq = {
+            "id" = "CRm7Pqmq";
+            "file" = "betterscreens-4.0.6+26.1-fabric.jar";
+            "hash" = "sha512-E1bspALo5W3Fw7aDf3f2ma4mwm9uRpFGvRmJiPb6NwBtWBfIp0PtaaFmUQ3s6a3dVysaiT8WE74DMHd5D8vDug==";
+        };
+        _T9aae40V = {
+            "id" = "T9aae40V";
+            "file" = "betterscreens-4.0.6+26.2-fabric.jar";
+            "hash" = "sha512-HZSuFFMwOtgvm0yjWSMQTbm4PRCFBipMe7sc4VUMaLWPSkUGfqTlupKZHkgw/ewf2Q5YDrx0uxVqKv+G1dOrxw==";
+        };
+        _eVRUQyUx = {
+            "id" = "eVRUQyUx";
+            "file" = "betterscreens-4.0.6+26.3-fabric.jar";
+            "hash" = "sha512-uOsQ2ahM4rxAvBaYWhYZkrdgXNdLPaMkN6qUVcHTGe3nzQHZudWP8B34G9+C7kFdb8/i2ezGrQzjkeOuz6lEzw==";
+        };
     in {
         "f1s6jOAU" = _f1s6jOAU;
         "y6b3rm2N" = _y6b3rm2N;
@@ -278,14 +313,21 @@ let
         "vRaz9fm0" = _vRaz9fm0;
         "nwPyHm0d" = _nwPyHm0d;
         "JrxgYQZW" = _JrxgYQZW;
+        "boPxQoML" = _boPxQoML;
+        "7iWVErYF" = _7iWVErYF;
+        "7x85CT2j" = _7x85CT2j;
+        "ow0stVPd" = _ow0stVPd;
+        "CRm7Pqmq" = _CRm7Pqmq;
+        "T9aae40V" = _T9aae40V;
+        "eVRUQyUx" = _eVRUQyUx;
         "fabric-1.21.8" = _5kgvtbuE;
         "fabric-1.21.10" = _hjgJ1G8A;
-        "fabric-1.21.11" = _wXyFwaYn;
-        "fabric-26.1" = _vRaz9fm0;
-        "fabric-26.1.1" = _vRaz9fm0;
-        "fabric-26.1.2" = _vRaz9fm0;
-        "fabric-26.2" = _nwPyHm0d;
-        "fabric-26.3" = _JrxgYQZW;
+        "fabric-1.21.11" = _boPxQoML;
+        "fabric-26.1" = _CRm7Pqmq;
+        "fabric-26.1.1" = _CRm7Pqmq;
+        "fabric-26.1.2" = _CRm7Pqmq;
+        "fabric-26.2" = _T9aae40V;
+        "fabric-26.3" = _eVRUQyUx;
         "ornithe-1.8.9" = _FmsDiYZ1;
         "pkg-1.0.1" = _f1s6jOAU;
         "pkg-2.0.0" = _y6b3rm2N;
@@ -318,7 +360,9 @@ let
         "pkg-2.1.1-hotfix.3" = _FmsDiYZ1;
         "pkg-4.0.3" = _qUZz7AjJ;
         "pkg-4.0.4" = _JrxgYQZW;
-        "default" = _JrxgYQZW;
+        "pkg-4.0.5" = _ow0stVPd;
+        "pkg-4.0.6" = _eVRUQyUx;
+        "default" = _eVRUQyUx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-screens";

@@ -101,6 +101,11 @@ let
             "file" = "trinkets-polymer-patch-4.2.0.0+26.3.jar";
             "hash" = "sha512-tlrO+35Jw0u720+ipkISZd7A8b/NzogMwQQ9mtcm9HoX4R1jjT6UBOulBTZuBoi+N3nknT1+o3nktKusO1gJsQ==";
         };
+        _RrVPIcu9 = {
+            "id" = "RrVPIcu9";
+            "file" = "trinkets-polymer-patch-4.3.0.0+26.4.jar";
+            "hash" = "sha512-BxwkIoBJ03hmkxc0PfBzwhjBqgrATIs89DVpd+AWFEwNzx5ZmjqyAoQoHFwrna/lBAmOVI6LlBqGM+OMKpgV7Q==";
+        };
     in {
         "G2cVXC5m" = _G2cVXC5m;
         "zKOWXRFX" = _zKOWXRFX;
@@ -122,6 +127,7 @@ let
         "4j4YqKKV" = _4j4YqKKV;
         "MtPLTvWO" = _MtPLTvWO;
         "M114EjKM" = _M114EjKM;
+        "RrVPIcu9" = _RrVPIcu9;
         "fabric-1.19" = _G2cVXC5m;
         "fabric-1.19.2" = _zKOWXRFX;
         "fabric-1.19.3" = _UBjqeyDC;
@@ -145,6 +151,7 @@ let
         "fabric-26.2" = _4j4YqKKV;
         "fabric-26.3-rc-1" = _M114EjKM;
         "fabric-26.3" = _M114EjKM;
+        "fabric-26.4-rc-1" = _RrVPIcu9;
         "quilt-1.19" = _G2cVXC5m;
         "quilt-1.19.2" = _zKOWXRFX;
         "quilt-1.19.3" = _UBjqeyDC;
@@ -184,7 +191,8 @@ let
         "pkg-4.1.0-rc.1.0+26.2" = _4j4YqKKV;
         "pkg-4.0.0-rc.1.0+26.1" = _MtPLTvWO;
         "pkg-4.2.0.0+26.3" = _M114EjKM;
-        "default" = _M114EjKM;
+        "pkg-4.3.0.0+26.4" = _RrVPIcu9;
+        "default" = _RrVPIcu9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trinkets-polymer";

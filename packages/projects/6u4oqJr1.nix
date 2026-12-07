@@ -26,23 +26,31 @@ let
             "file" = "sculk_redstone_components-1.0.4+1.21.11.jar";
             "hash" = "sha512-APFvUmHJpsroVzR/aMf8uMQeAUBq77ZnyTaCekCAISzu3d8yDQ3uVaUZ7+w69tkDRCf2tuhbsPrz3ecl4TrzaQ==";
         };
+        _ljiUt6tf = {
+            "id" = "ljiUt6tf";
+            "file" = "sculk_redstone_components-1.1.0.jar";
+            "hash" = "sha512-6zurmKHwydQilAHHqWe6KLxaDyLFnyJFEFLuhuKhGm/tuv9coxj+EaOnd2knfDvUWR0rH05a+54Y6pR3VC/GLQ==";
+        };
     in {
         "KUOOqgF1" = _KUOOqgF1;
         "4xgOT3e8" = _4xgOT3e8;
         "vNzVCeeD" = _vNzVCeeD;
         "WHjFPyEh" = _WHjFPyEh;
         "4PC0cyq0" = _4PC0cyq0;
+        "ljiUt6tf" = _ljiUt6tf;
         "fabric-1.20" = _KUOOqgF1;
         "fabric-1.20.1" = _KUOOqgF1;
         "fabric-1.20.4" = _4xgOT3e8;
         "fabric-1.21" = _WHjFPyEh;
         "fabric-1.21.11" = _4PC0cyq0;
+        "fabric-26.3" = _ljiUt6tf;
         "pkg-1.0.0" = _KUOOqgF1;
         "pkg-1.0.1" = _4xgOT3e8;
         "pkg-1.0.2" = _vNzVCeeD;
         "pkg-1.0.3" = _WHjFPyEh;
         "pkg-1.0.4+1.21.11" = _4PC0cyq0;
-        "default" = _4PC0cyq0;
+        "pkg-1.1.0" = _ljiUt6tf;
+        "default" = _ljiUt6tf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sculkredstonecomponents";

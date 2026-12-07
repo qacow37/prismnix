@@ -286,6 +286,31 @@ let
             "file" = "PaperBPM-1.0.4.jar";
             "hash" = "sha512-Tj8TTMrwWnWk3kjAZd5vmwRzYk0uVrxB7A2/LtSRL6SZoHWP53EGCC2OqsZ/bMTrWD4gfFyyI72kqf7HxP8H6g==";
         };
+        _BT1PsvHJ = {
+            "id" = "BT1PsvHJ";
+            "file" = "better-player-model-26.3-1.1.6.jar";
+            "hash" = "sha512-WkqoJXwZOWYzEerlEbeYgDhGDPXoHZiLXUoWerxxe+6k/Llus/JwolQCyWmx+L0+YEXtCt0Tsc0eF7RFEe2sTg==";
+        };
+        _X0SZ0DMS = {
+            "id" = "X0SZ0DMS";
+            "file" = "better-player-model-1.21.1-1.1.6.jar";
+            "hash" = "sha512-1LTRZpu50WTqzqCKjqALxhgMYQfdaYDr6rwMN30P0CPIBb6Gsfv2ogNTnOLEQ0KRuXaIZjEEGO8vQ/R1vLkDgQ==";
+        };
+        _IBC90yyw = {
+            "id" = "IBC90yyw";
+            "file" = "better-player-model-1.21.11-1.1.6.jar";
+            "hash" = "sha512-fmLUW/NOLoOfENaZm1xL4gbg50UA13UskQTNK2XkrxTpztZCUpdIIJQDX24ecwQP8KkQzeDFtm+E71zqcnhHoA==";
+        };
+        _LhWjYVTL = {
+            "id" = "LhWjYVTL";
+            "file" = "better-player-model-26.2-1.1.6.jar";
+            "hash" = "sha512-to5GhxdWMYMKsuXz7KEQpBJ7whPtQND8xViDduszyHYuYqeFkHyu57VKvPx/DJafB3QXEbInnqAnFPhCCCE12w==";
+        };
+        _UBjcVkcp = {
+            "id" = "UBjcVkcp";
+            "file" = "PaperBPM-1.0.5.jar";
+            "hash" = "sha512-ErN18Q0af4f6pPzcxssmnmJgJMdtYZ3c2HkB7pnErJwaBrqulu7OHtBITYoJBINxc/2VOl2Jwkz5Gtw+52vLmA==";
+        };
     in {
         "TMW6gHdN" = _TMW6gHdN;
         "OfVYLGKI" = _OfVYLGKI;
@@ -344,18 +369,23 @@ let
         "lEWvzPyG" = _lEWvzPyG;
         "L0gmBmuu" = _L0gmBmuu;
         "jl0q3qpU" = _jl0q3qpU;
+        "BT1PsvHJ" = _BT1PsvHJ;
+        "X0SZ0DMS" = _X0SZ0DMS;
+        "IBC90yyw" = _IBC90yyw;
+        "LhWjYVTL" = _LhWjYVTL;
+        "UBjcVkcp" = _UBjcVkcp;
         "fabric-1.20.1" = _ZZ4B6Z4S;
-        "fabric-1.21.1" = _wLNUD5tz;
-        "fabric-1.21.11" = _RH2VLEcb;
-        "fabric-26.2" = _lEWvzPyG;
+        "fabric-1.21.1" = _X0SZ0DMS;
+        "fabric-1.21.11" = _IBC90yyw;
+        "fabric-26.2" = _LhWjYVTL;
         "fabric-26.1.2" = _Uk3y2pbL;
-        "fabric-26.3" = _L0gmBmuu;
-        "paper-1.20.1" = _jl0q3qpU;
-        "paper-1.21.1" = _jl0q3qpU;
-        "paper-1.21.11" = _jl0q3qpU;
-        "paper-26.1.2" = _jl0q3qpU;
-        "paper-26.2" = _jl0q3qpU;
-        "paper-26.3" = _jl0q3qpU;
+        "fabric-26.3" = _BT1PsvHJ;
+        "paper-1.20.1" = _UBjcVkcp;
+        "paper-1.21.1" = _UBjcVkcp;
+        "paper-1.21.11" = _UBjcVkcp;
+        "paper-26.1.2" = _UBjcVkcp;
+        "paper-26.2" = _UBjcVkcp;
+        "paper-26.3" = _UBjcVkcp;
         "pkg-1.1.0-fabric-1.20.1" = _TMW6gHdN;
         "pkg-1.1.0-fabric-1.21.1" = _OfVYLGKI;
         "pkg-1.1.0-fabric-1.21.11" = _aq6UieZk;
@@ -396,7 +426,9 @@ let
         "pkg-1.1.5-26.2-hotfix" = _YCP2yuh9;
         "pkg-1.1.5a" = _L0gmBmuu;
         "pkg-1.0.4" = _jl0q3qpU;
-        "default" = _jl0q3qpU;
+        "pkg-1.1.6" = _LhWjYVTL;
+        "pkg-1.0.5" = _UBjcVkcp;
+        "default" = _UBjcVkcp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterplayermodel";

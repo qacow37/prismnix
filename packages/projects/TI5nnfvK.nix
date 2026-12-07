@@ -121,6 +121,16 @@ let
             "file" = "lightsabers-1.21.1-6.0.jar";
             "hash" = "sha512-U8WjVyIiDX31Oa/owaq/HkSc9fsUTX8bcqHnAz/13VOP4ijBKMLzsENtPy4nlFdNkoH/vUTC17hyQJE47YH5xw==";
         };
+        _opfp7fnL = {
+            "id" = "opfp7fnL";
+            "file" = "lightsabers-1.20.1-7.0.jar";
+            "hash" = "sha512-x4RzgSXoOi+xQNuEJhZJnWpyzU5f4fiMEFf49fIdOWrIj5zhQtb3LxxozQiBinHCK5+M6ZfyEIic5P9AxCqnvw==";
+        };
+        _T25lWGSA = {
+            "id" = "T25lWGSA";
+            "file" = "lightsabers-1.21.1-7.0.jar";
+            "hash" = "sha512-OX05O/1rSPjnAUMio0kokVESdnxd3H5XgSNIn8bKrvPS63iHnOFcZH51SqXlTuaKrz09/0MnaheYNjRUpvYSRA==";
+        };
     in {
         "A1sRqI05" = _A1sRqI05;
         "5poYTD0v" = _5poYTD0v;
@@ -146,9 +156,11 @@ let
         "UHE0xKAc" = _UHE0xKAc;
         "ZYPr8cT1" = _ZYPr8cT1;
         "fmvza8i6" = _fmvza8i6;
-        "forge-1.20.1" = _ZYPr8cT1;
-        "neoforge-1.20.1" = _ZYPr8cT1;
-        "neoforge-1.21.1" = _fmvza8i6;
+        "opfp7fnL" = _opfp7fnL;
+        "T25lWGSA" = _T25lWGSA;
+        "forge-1.20.1" = _opfp7fnL;
+        "neoforge-1.20.1" = _opfp7fnL;
+        "neoforge-1.21.1" = _T25lWGSA;
         "pkg-1.1" = _A1sRqI05;
         "pkg-1.2" = _5poYTD0v;
         "pkg-1.3" = _ifAfMKMe;
@@ -165,7 +177,9 @@ let
         "pkg-5.0" = _UHE0xKAc;
         "pkg-1.20.1-6.0" = _ZYPr8cT1;
         "pkg-1.21.1-6.0" = _fmvza8i6;
-        "default" = _fmvza8i6;
+        "pkg-1.20.1-7.0" = _opfp7fnL;
+        "pkg-1.21.1-7.0" = _T25lWGSA;
+        "default" = _T25lWGSA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dans-lightsabers";

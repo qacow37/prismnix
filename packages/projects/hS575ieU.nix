@@ -26,19 +26,26 @@ let
             "file" = "cosmowarp-1.1.0.jar";
             "hash" = "sha512-AdM7c7ZoqeV/FxRo+0zQ0Uv3Pj0gbMjuhquMZ/2biXubkzhpyUtDDOkTRCP+klbxaqE+R2KkYbhDhiZVgs7S5A==";
         };
+        _f8pY6pG0 = {
+            "id" = "f8pY6pG0";
+            "file" = "cosmowarp-1.2.0-beta.1.jar";
+            "hash" = "sha512-RV/Qo7LisF69lBKd2mmS/GLJbs90We8EqPbYPZgUiBq+ikRJ8toNAoI4FR3lnk9mBEbHpNn8vYK3BZY9tg43Aw==";
+        };
     in {
         "fSuNIhq5" = _fSuNIhq5;
         "81wqUeEA" = _81wqUeEA;
         "LI6zCSPA" = _LI6zCSPA;
         "v8q7VpW0" = _v8q7VpW0;
         "Kp77Auro" = _Kp77Auro;
-        "neoforge-1.21.1" = _Kp77Auro;
+        "f8pY6pG0" = _f8pY6pG0;
+        "neoforge-1.21.1" = _f8pY6pG0;
         "pkg-0.1.0-beta.4" = _fSuNIhq5;
         "pkg-0.1.0-beta.5" = _81wqUeEA;
         "pkg-1.0.0" = _LI6zCSPA;
         "pkg-1.0.1" = _v8q7VpW0;
         "pkg-1.1.0" = _Kp77Auro;
-        "default" = _Kp77Auro;
+        "pkg-1.2.0-beta.1" = _f8pY6pG0;
+        "default" = _f8pY6pG0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cosmonautics-warp-drive";

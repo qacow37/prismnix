@@ -1106,6 +1106,26 @@ let
             "file" = "remi-neoforge-1.21.1-4.9.0.jar";
             "hash" = "sha512-z9Bf0XqABWJut80sfEfABTnEs8jwsx+M2f4ZPsEKyrr2CLP6IHNvDc6Mg3htIu9SEl/+bQ9d4U1R65doyrk/Gg==";
         };
+        _lmOUWBFe = {
+            "id" = "lmOUWBFe";
+            "file" = "remi-fabric-1.20.1-4.9.2.jar";
+            "hash" = "sha512-y0XystmrK1sNNOGRQQJD1q4Iv8V8G4Jw3wDKCt6lYdKo4i7uQso8I/uOgR69/ueX9MrrzjqkxNGBFcE/D+Wh7Q==";
+        };
+        _PxjIjoxM = {
+            "id" = "PxjIjoxM";
+            "file" = "remi-forge-1.20.1-4.9.2.jar";
+            "hash" = "sha512-JPMCBvPqps0dOdY3gkKGo/tOk2qA88ERPrgm6JqMdLricebrLwNuVxE3134bj1ngp3RKiZrLkArr/uQ9mr7Qyw==";
+        };
+        _Kb6yg9Q6 = {
+            "id" = "Kb6yg9Q6";
+            "file" = "remi-fabric-1.21.1-4.9.2.jar";
+            "hash" = "sha512-nsect/mjygFfGp4Q0FwaUETtNReqRIkYi/+rcTR7gEAG/e5S2W9MD9VcW5MDbRYviUMicB/IUjuCeyUI4AMu2g==";
+        };
+        _uPvI23Cq = {
+            "id" = "uPvI23Cq";
+            "file" = "remi-neoforge-1.21.1-4.9.2.jar";
+            "hash" = "sha512-6xDzUKoqhqxNi3fYI2mJgB8vb+dS7zw021bbKoOq2q4p1vgvZcCMwt/TzJUrtBr4hy9npKVT7G+20B3DuvzAbg==";
+        };
     in {
         "Aebe71Zx" = _Aebe71Zx;
         "tj0Cdud2" = _tj0Cdud2;
@@ -1328,12 +1348,16 @@ let
         "qrHM4UEG" = _qrHM4UEG;
         "TxRRkWaI" = _TxRRkWaI;
         "XQQ84u5q" = _XQQ84u5q;
-        "forge-1.20.1" = _qrHM4UEG;
+        "lmOUWBFe" = _lmOUWBFe;
+        "PxjIjoxM" = _PxjIjoxM;
+        "Kb6yg9Q6" = _Kb6yg9Q6;
+        "uPvI23Cq" = _uPvI23Cq;
+        "forge-1.20.1" = _PxjIjoxM;
         "forge-1.20" = _8nKQrOEP;
-        "fabric-1.20.1" = _ONGXtGoX;
+        "fabric-1.20.1" = _lmOUWBFe;
         "fabric-1.20" = _b42avp5f;
-        "fabric-1.21.1" = _TxRRkWaI;
-        "neoforge-1.21.1" = _XQQ84u5q;
+        "fabric-1.21.1" = _Kb6yg9Q6;
+        "neoforge-1.21.1" = _uPvI23Cq;
         "pkg-1.0.0-1.20.1" = _Aebe71Zx;
         "pkg-1.1.2-1.20.1" = _uB24nfaX;
         "pkg-1.1.3-1.20.1" = _UG3dQVKv;
@@ -1516,7 +1540,11 @@ let
         "pkg-4.9.0-1.20.1-forge" = _qrHM4UEG;
         "pkg-4.9.0-1.21.1-fabric" = _TxRRkWaI;
         "pkg-4.9.0-1.21.1-neoforge" = _XQQ84u5q;
-        "default" = _XQQ84u5q;
+        "pkg-4.9.2-1.20.1-fabric" = _lmOUWBFe;
+        "pkg-4.9.2-1.20.1-forge" = _PxjIjoxM;
+        "pkg-4.9.2-1.21.1-fabric" = _Kb6yg9Q6;
+        "pkg-4.9.2-1.21.1-neoforge" = _uPvI23Cq;
+        "default" = _uPvI23Cq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reliable-emi";

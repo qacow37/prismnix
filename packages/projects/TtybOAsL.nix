@@ -41,6 +41,11 @@ let
             "file" = "skingrabber-1.4.0.jar";
             "hash" = "sha512-g1n6sm+ZpmUCddloatW4pUwBmz4Ax0Sd8yQEaoF6iXzDle5zZiO+yl6asHytrRyaNXGT4cpVCJzgKu+7WfxiXw==";
         };
+        _8xX5IW1Y = {
+            "id" = "8xX5IW1Y";
+            "file" = "skingrabber-1.5.0.jar";
+            "hash" = "sha512-Eb4K787Ys1hDVbGiQMenkyd5toJ/AFxnCYtexP3JbJ45ZeaOD1tO+pzSYuowOGsT60voWjz6Z7tkDWo35h8ewQ==";
+        };
     in {
         "jKrIuFdX" = _jKrIuFdX;
         "71BNVDWM" = _71BNVDWM;
@@ -50,6 +55,7 @@ let
         "hCz467lt" = _hCz467lt;
         "enOmmVM2" = _enOmmVM2;
         "nqqU0IT8" = _nqqU0IT8;
+        "8xX5IW1Y" = _8xX5IW1Y;
         "fabric-1.16" = _71BNVDWM;
         "fabric-1.16.1" = _71BNVDWM;
         "fabric-1.16.2" = _71BNVDWM;
@@ -89,6 +95,7 @@ let
         "fabric-26.1.1" = _nqqU0IT8;
         "fabric-26.1.2" = _nqqU0IT8;
         "fabric-26.2" = _nqqU0IT8;
+        "fabric-26.3" = _8xX5IW1Y;
         "pkg-1.0.0" = _jKrIuFdX;
         "pkg-1.1.0" = _71BNVDWM;
         "pkg-1.2.0" = _sssoRovR;
@@ -97,7 +104,8 @@ let
         "pkg-1.2.3" = _hCz467lt;
         "pkg-1.3.0" = _enOmmVM2;
         "pkg-1.4.0" = _nqqU0IT8;
-        "default" = _nqqU0IT8;
+        "pkg-1.5.0" = _8xX5IW1Y;
+        "default" = _8xX5IW1Y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skin-grabber";

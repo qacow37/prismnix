@@ -571,6 +571,36 @@ let
             "file" = "ava-26.3-neoforge-2.13.0.jar";
             "hash" = "sha512-TRAcfs4wx9otODhGX8tVuU0He/0k+WFUaMjX6u5kEELtck1XK2Wh+oBjjK4Mc6rKz2zqh7ttNfmD2ZWbv2iafw==";
         };
+        _dyDsDO7a = {
+            "id" = "dyDsDO7a";
+            "file" = "ava-1.21.1-neoforge-2.9.3.jar";
+            "hash" = "sha512-TAiRXN83kA38vWZStp6Gt9bHY8QqDt6ldXWi49JpLuDPAIDBs5YCVrxFzvMBi3L79ZZtxc/yLaBEfHboKGV1sw==";
+        };
+        _TEtbEvtY = {
+            "id" = "TEtbEvtY";
+            "file" = "ava-1.21.11-neoforge-2.10.3.jar";
+            "hash" = "sha512-oOq9zMu516e13v8qAV8ZeBV/mvOE0PA6SuEpNO6a2BncQnJRkHOxAA8L9YS07WJrPYyHd0F/M/eumzunVsx9Eg==";
+        };
+        _spsuUS6x = {
+            "id" = "spsuUS6x";
+            "file" = "ava-26.3-neoforge-2.13.1.jar";
+            "hash" = "sha512-FgvjnNADdat14ZCMbTOSBj5uE1qbyQJbs4a2UOucnowZMbG2WaWvJPk1p2S70Aop7eHJz8UTu8AC6wP/q0Yzlg==";
+        };
+        _rpgKZcGA = {
+            "id" = "rpgKZcGA";
+            "file" = "ava-1.21.1-neoforge-2.9.3.1.jar";
+            "hash" = "sha512-991XRA6IYfOcSH0DRWsO6hFjYvufGJxy+cXLRzZUZ0LiSbEiIDXbO8T/V0SBHEJfWemn065QiVnQ/9IfT4f8Fw==";
+        };
+        _HfVEVn5N = {
+            "id" = "HfVEVn5N";
+            "file" = "ava-1.21.11-neoforge-2.10.3.1.jar";
+            "hash" = "sha512-IBsSnHzsj1EM9H27PRPR33zWVrza4WjLQ19wNMWqFdN7YKLAIGVCddlZ1JnjudatH8geG3QTL070TpeI3BwlLQ==";
+        };
+        _a4e1ij0i = {
+            "id" = "a4e1ij0i";
+            "file" = "ava-26.3-neoforge-2.13.1.1.jar";
+            "hash" = "sha512-Gx7vllHAW7epvh0jUAHoY7jOHx5f9ETzaBxVh6LHhgcmSukgvJz9rTx/oef88v/HgxOdJnTUw/81QJ5Ub67F8Q==";
+        };
     in {
         "b4iWi9BX" = _b4iWi9BX;
         "RMHzNRWX" = _RMHzNRWX;
@@ -686,6 +716,12 @@ let
         "ZC89hGGm" = _ZC89hGGm;
         "Y8TFhUyf" = _Y8TFhUyf;
         "EPyF27Xr" = _EPyF27Xr;
+        "dyDsDO7a" = _dyDsDO7a;
+        "TEtbEvtY" = _TEtbEvtY;
+        "spsuUS6x" = _spsuUS6x;
+        "rpgKZcGA" = _rpgKZcGA;
+        "HfVEVn5N" = _HfVEVn5N;
+        "a4e1ij0i" = _a4e1ij0i;
         "forge-1.16.5" = _gCr4w7hO;
         "forge-1.17.1" = _RMHzNRWX;
         "forge-1.18.2" = _5drqE7Nc;
@@ -706,11 +742,11 @@ let
         "neoforge-1.20.5" = _O3kdSNbo;
         "neoforge-1.20.6" = _8zKUjM1N;
         "neoforge-1.21" = _Wuhi4uDf;
-        "neoforge-1.21.1" = _j4AK9Rq2;
-        "neoforge-1.21.11" = _8g2Pw83D;
+        "neoforge-1.21.1" = _rpgKZcGA;
+        "neoforge-1.21.11" = _HfVEVn5N;
         "neoforge-26.1" = _ZC89hGGm;
         "neoforge-26.2" = _Y8TFhUyf;
-        "neoforge-26.3" = _EPyF27Xr;
+        "neoforge-26.3" = _a4e1ij0i;
         "pkg-1.16.5-1.9.8.77958" = _b4iWi9BX;
         "pkg-1.17.1-1.9.9.2" = _RMHzNRWX;
         "pkg-1.18.2-2.1.2.89937" = _HD1ZQheE;
@@ -823,7 +859,13 @@ let
         "pkg-2.11.0" = _ZC89hGGm;
         "pkg-2.12.0" = _Y8TFhUyf;
         "pkg-2.13.0" = _EPyF27Xr;
-        "default" = _EPyF27Xr;
+        "pkg-2.9.3" = _dyDsDO7a;
+        "pkg-2.10.3" = _TEtbEvtY;
+        "pkg-2.13.1" = _spsuUS6x;
+        "pkg-2.9.3.1" = _rpgKZcGA;
+        "pkg-2.10.3.1" = _HfVEVn5N;
+        "pkg-2.13.1.1" = _a4e1ij0i;
+        "default" = _a4e1ij0i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "a.v.a-alliance-of-valiant-arms-guns";

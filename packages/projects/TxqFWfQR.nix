@@ -136,6 +136,11 @@ let
             "file" = "omnicrossbow-1.1.5+mc26.3.jar";
             "hash" = "sha512-MmWSvA01ancrmpokTAjQd4i1e6mU17Q4pPow0JRkqJdOiyQcD8bIb+IvDZwOqPA0c+gr9BEIsZukuhLI3bU+Sw==";
         };
+        _uauvt8D1 = {
+            "id" = "uauvt8D1";
+            "file" = "omnicrossbow-1.1.6+mc26.4.jar";
+            "hash" = "sha512-UME74Dvs1C7mh6XTCYtvIEVadvLnOhq65amkaiqXsvtcvMLLrQhtUjVWyHnxOJO5lWNGXxvDgkc44oEI+zTvFg==";
+        };
     in {
         "k1AGeoKO" = _k1AGeoKO;
         "hbovbMPv" = _hbovbMPv;
@@ -164,6 +169,7 @@ let
         "dhnKKWnH" = _dhnKKWnH;
         "Zcu2HGlU" = _Zcu2HGlU;
         "BBQS6Huh" = _BBQS6Huh;
+        "uauvt8D1" = _uauvt8D1;
         "fabric-1.20.1" = _kXtvdxTS;
         "fabric-1.21" = _eKxMb4zs;
         "fabric-1.21.1" = _eKxMb4zs;
@@ -175,6 +181,7 @@ let
         "fabric-26.2" = _Z8A31j65;
         "fabric-26.3-rc-2" = _V8vaowS0;
         "fabric-26.3" = _BBQS6Huh;
+        "fabric-26.4-rc-1" = _uauvt8D1;
         "quilt-1.20.1" = _kXtvdxTS;
         "quilt-1.21" = _ploY5Ene;
         "quilt-1.21.1" = _ploY5Ene;
@@ -205,7 +212,8 @@ let
         "pkg-1.1.2+mc26.1.2" = _dhnKKWnH;
         "pkg-1.1.4+mc26.3" = _Zcu2HGlU;
         "pkg-1.1.5+mc26.3" = _BBQS6Huh;
-        "default" = _BBQS6Huh;
+        "pkg-1.1.6+mc26.4" = _uauvt8D1;
+        "default" = _uauvt8D1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "omnicrossbow";

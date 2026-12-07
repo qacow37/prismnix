@@ -431,6 +431,16 @@ let
             "file" = "NotEnoughTrials-1.21.9-v7.1.jar";
             "hash" = "sha512-m/gXsOvV1bGCoS82WUsAHYaTD1Hxk/21co5qOkEdedVIIkU93Y+uDckaw2/pXI1bxdonuY/+MKTJJdo3ba+mNw==";
         };
+        _BX3kXok5 = {
+            "id" = "BX3kXok5";
+            "file" = "NotEnoughTrials-1.21-v7.0.zip";
+            "hash" = "sha512-tckQR+IJCCsY8TiAhsFqhAH1ZT6rw4WGJYStoM/j9Lz6dnF/Sp4TWFvz5ZOvAc5U+jU8kugswcDC+0FFRS56oA==";
+        };
+        _mzhcBdx0 = {
+            "id" = "mzhcBdx0";
+            "file" = "NotEnoughTrials-1.21-v7.0-FabricForge.jar";
+            "hash" = "sha512-2tHZ8k9TIBA2Q/ExEaj542h3L/8cO8Lziy6p8bCZuZttcAdxO6nHXU2AtpAytCDmaNpUsYh6L53VfWRX+uCteg==";
+        };
     in {
         "eMVmkSVJ" = _eMVmkSVJ;
         "bNhqfMiq" = _bNhqfMiq;
@@ -518,8 +528,10 @@ let
         "zAZQEqTT" = _zAZQEqTT;
         "HVTicGv9" = _HVTicGv9;
         "s9Qomavo" = _s9Qomavo;
-        "fabric-1.21" = _bgM4iDKA;
-        "fabric-1.21.1" = _bgM4iDKA;
+        "BX3kXok5" = _BX3kXok5;
+        "mzhcBdx0" = _mzhcBdx0;
+        "fabric-1.21" = _mzhcBdx0;
+        "fabric-1.21.1" = _mzhcBdx0;
         "fabric-1.21.2" = _6IuNZTwi;
         "fabric-1.21.3" = _6IuNZTwi;
         "fabric-1.21.4" = _uCCGGY14;
@@ -535,8 +547,8 @@ let
         "fabric-26.1.2" = _HVTicGv9;
         "fabric-26.2" = _zAZQEqTT;
         "fabric-26.3" = _k6OTi2aL;
-        "forge-1.21" = _bgM4iDKA;
-        "forge-1.21.1" = _bgM4iDKA;
+        "forge-1.21" = _mzhcBdx0;
+        "forge-1.21.1" = _mzhcBdx0;
         "forge-1.21.2" = _6IuNZTwi;
         "forge-1.21.3" = _6IuNZTwi;
         "forge-1.21.4" = _uCCGGY14;
@@ -552,8 +564,8 @@ let
         "forge-26.1.2" = _HVTicGv9;
         "forge-26.2" = _zAZQEqTT;
         "forge-26.3" = _k6OTi2aL;
-        "datapack-1.21" = _ACSoD0ac;
-        "datapack-1.21.1" = _ACSoD0ac;
+        "datapack-1.21" = _BX3kXok5;
+        "datapack-1.21.1" = _BX3kXok5;
         "datapack-1.21.2" = _tdk9dQyQ;
         "datapack-1.21.3" = _tdk9dQyQ;
         "datapack-1.21.4" = _4fdGV8Mv;
@@ -602,10 +614,10 @@ let
         "pkg-5.1" = _oWnEZsrx;
         "pkg-6.4" = _8k3cwiQv;
         "pkg-6.0" = _TmoVW2PN;
-        "pkg-7.0" = _H1bOkDKA;
+        "pkg-7.0" = _mzhcBdx0;
         "pkg-7.1" = _s9Qomavo;
         "pkg-7.2" = _zAZQEqTT;
-        "default" = _s9Qomavo;
+        "default" = _mzhcBdx0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "not-enough-trials";

@@ -471,6 +471,16 @@ let
             "file" = "better_mcdonalds_mod-neoforge-5.0.5+1.21.1-dev.jar";
             "hash" = "sha512-HfdjHYakwgQSpL9XTw6nuPPDoLqwzPTKzvYObaISglAFp5LE+JZi3xIOjzakvUtq2guyezERYNJPsjsNGldbZA==";
         };
+        _qB4AJ19l = {
+            "id" = "qB4AJ19l";
+            "file" = "better_mcdonalds_mod-fabric-5.0.6+26.3.jar";
+            "hash" = "sha512-O5w2cicw5pdnGiP/gjEgYQc4cieq9M4yUymdXl7o19rTVVcq2wOFjVEz0SDKLgXeRO0blzrQ7+U28JFRH22J5w==";
+        };
+        _y7MmMSDD = {
+            "id" = "y7MmMSDD";
+            "file" = "better_mcdonalds_mod-neoforge-5.0.6+26.3.jar";
+            "hash" = "sha512-s3Z/HT8p2MeucG1Xn2x6oUj0dSvP0wFkYIgivtk0CSZkG3adcM++JdwOOT2wwuX0MDL9vaa79d88TcsIqtXHCQ==";
+        };
     in {
         "Qm1tNuxj" = _Qm1tNuxj;
         "UWTglEvU" = _UWTglEvU;
@@ -566,6 +576,8 @@ let
         "KxZNfWCE" = _KxZNfWCE;
         "TmRVcY6h" = _TmRVcY6h;
         "Z8IOKdSD" = _Z8IOKdSD;
+        "qB4AJ19l" = _qB4AJ19l;
+        "y7MmMSDD" = _y7MmMSDD;
         "forge-1.20.1" = _OPE6wJ3Q;
         "forge-1.20.4" = _hONwN3JO;
         "forge-1.21.1" = _TmRVcY6h;
@@ -587,7 +599,7 @@ let
         "fabric-26.1.1" = _iJTows0o;
         "fabric-26.1.2" = _Qm0NNnof;
         "fabric-26.2" = _225e4eZo;
-        "fabric-26.3" = _jGuwXhPW;
+        "fabric-26.3" = _qB4AJ19l;
         "neoforge-1.20.1" = _HM8tlkp8;
         "neoforge-1.20.4" = _IfqGNvxt;
         "neoforge-1.20.6" = _uYmcQEIE;
@@ -606,7 +618,7 @@ let
         "neoforge-26.1.1" = _lEaE0oVJ;
         "neoforge-26.1.2" = _VDPmyBaE;
         "neoforge-26.2" = _YgtW25Tc;
-        "neoforge-26.3" = _luaeTRrC;
+        "neoforge-26.3" = _y7MmMSDD;
         "pkg-1.20.1-3.0.2" = _UWTglEvU;
         "pkg-1.20.1-3.0.0" = _23CPozvp;
         "pkg-1.20.1-3.1.0" = _71smC26R;
@@ -653,7 +665,8 @@ let
         "pkg-5.0.3+26.2" = _YgtW25Tc;
         "pkg-5.0.5+26.3" = _luaeTRrC;
         "pkg-5.0.5+1.21.1" = _Z8IOKdSD;
-        "default" = _Z8IOKdSD;
+        "pkg-5.0.6+26.3" = _y7MmMSDD;
+        "default" = _y7MmMSDD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-mcdonalds-mod";

@@ -216,6 +216,11 @@ let
             "file" = "hearty-meals-neoforge-26.2-r5.jar";
             "hash" = "sha512-vZCeQjtP9/mOWAYKWvtzOfGIdJ1wZJDrKetCPKxASkGV8sgGmHZ51FpUI1kgIDpcdUJ+MvvTDXJ8IQxl/NaDWQ==";
         };
+        _YETD1t9p = {
+            "id" = "YETD1t9p";
+            "file" = "hearty-meals-fabric-26.3-r2.jar";
+            "hash" = "sha512-yQJ3TYHYXoT4zg0TJI5V4wvWsOURo+gkf6Ohp6dsLxGvjMhe7jO387e8zcgwam2Z4rPbQgGKleHs38jD/tLcSw==";
+        };
     in {
         "rhwfMu9L" = _rhwfMu9L;
         "CUJUMz0c" = _CUJUMz0c;
@@ -260,6 +265,7 @@ let
         "Fg0qgesV" = _Fg0qgesV;
         "5F0FQ6m0" = _5F0FQ6m0;
         "v6DeMu52" = _v6DeMu52;
+        "YETD1t9p" = _YETD1t9p;
         "fabric-1.20.1" = _zNw0ihOn;
         "fabric-1.20.6" = _wSq2Yk0f;
         "fabric-1.21" = _kd4u2hPI;
@@ -278,7 +284,7 @@ let
         "fabric-26.1.1" = _dxT6sdd5;
         "fabric-26.1.2" = _dxT6sdd5;
         "fabric-26.2" = _Fg0qgesV;
-        "fabric-26.3" = _5F0FQ6m0;
+        "fabric-26.3" = _YETD1t9p;
         "quilt-1.20.1" = _zNw0ihOn;
         "quilt-1.20.6" = _wSq2Yk0f;
         "quilt-1.21" = _kd4u2hPI;
@@ -340,7 +346,8 @@ let
         "pkg-26.1-r4" = _2EGcybkk;
         "pkg-26.2-r5" = _v6DeMu52;
         "pkg-26.3-r1" = _5F0FQ6m0;
-        "default" = _v6DeMu52;
+        "pkg-26.3-r2" = _YETD1t9p;
+        "default" = _YETD1t9p;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hearty-meals";

@@ -36,6 +36,11 @@ let
             "file" = "arrow-entity-loot-drop-1.2.4+1.21.11.jar";
             "hash" = "sha512-gO+oFKbadxRppUOZb7jGLt/XubNSgb1pbfiwureaokvYlfE1NjvFZuOZ+9iRIzWZq7z+DLkhWGBntNXKUV9wIw==";
         };
+        _CuJB7XbH = {
+            "id" = "CuJB7XbH";
+            "file" = "arrow-entity-loot-drop-1.3.0.jar";
+            "hash" = "sha512-V7fUNqwkWGaawiasaA3tXMAylmVpxtyQTxyLReVISynVHiflqC98q85XTeapdg3v6t+Liz9W4KiTvnS+z8uIbA==";
+        };
     in {
         "27JITkeO" = _27JITkeO;
         "v6gQDIcn" = _v6gQDIcn;
@@ -44,6 +49,7 @@ let
         "x8HtQEdd" = _x8HtQEdd;
         "ugtGuomF" = _ugtGuomF;
         "aLSTqgSt" = _aLSTqgSt;
+        "CuJB7XbH" = _CuJB7XbH;
         "fabric-1.19" = _v6gQDIcn;
         "fabric-1.19.1" = _v6gQDIcn;
         "fabric-1.19.2" = _v6gQDIcn;
@@ -55,6 +61,7 @@ let
         "fabric-1.20.4" = _x8HtQEdd;
         "fabric-1.21" = _ugtGuomF;
         "fabric-1.21.11" = _aLSTqgSt;
+        "fabric-26.3" = _CuJB7XbH;
         "pkg-1.0.0+1.19" = _27JITkeO;
         "pkg-1.1.0+1.19" = _v6gQDIcn;
         "pkg-1.2.0" = _bmkmAhfO;
@@ -62,7 +69,8 @@ let
         "pkg-1.2.2" = _x8HtQEdd;
         "pkg-1.2.3" = _ugtGuomF;
         "pkg-1.2.4" = _aLSTqgSt;
-        "default" = _aLSTqgSt;
+        "pkg-1.3.0" = _CuJB7XbH;
+        "default" = _CuJB7XbH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arrow-entity-loot-drop";

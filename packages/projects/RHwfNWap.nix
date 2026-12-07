@@ -121,6 +121,11 @@ let
             "file" = "TotalEconomyPaper-1.2.0.jar";
             "hash" = "sha512-z8oaMTqIWjCwSLs/GgUnJhF+QjS7N5DbSNME5Ab1ttp5cI5kevI9LUB3pKcGA7QoImSGP7dwZI1zCGMQt0RpBg==";
         };
+        _2hQqBR65 = {
+            "id" = "2hQqBR65";
+            "file" = "TotalEconomyPaper-1.3.0.jar";
+            "hash" = "sha512-s43nacktjBUT0VXDQJAsARoiyNxkc8co2mhvqNxbdqyTsP3uw0hvMNlYkdDMtzU5SOMg/PEyli+/hMNmar8i5A==";
+        };
     in {
         "lO0nXCRc" = _lO0nXCRc;
         "ZiHgKefy" = _ZiHgKefy;
@@ -146,6 +151,7 @@ let
         "D1yptbCr" = _D1yptbCr;
         "QuDCbVAd" = _QuDCbVAd;
         "an5zBk49" = _an5zBk49;
+        "2hQqBR65" = _2hQqBR65;
         "bukkit-1.19.3" = _TsoGZf62;
         "bukkit-1.19.4" = _TsoGZf62;
         "bukkit-1.20" = _TsoGZf62;
@@ -158,7 +164,7 @@ let
         "bukkit-1.21.3" = _RR1hLpH4;
         "bukkit-1.21.4" = _227zGpLW;
         "bukkit-26.1.2" = _QuDCbVAd;
-        "bukkit-26.2" = _an5zBk49;
+        "bukkit-26.2" = _2hQqBR65;
         "paper-1.19.3" = _TsoGZf62;
         "paper-1.19.4" = _TsoGZf62;
         "paper-1.20" = _TsoGZf62;
@@ -171,7 +177,7 @@ let
         "paper-1.21.3" = _RR1hLpH4;
         "paper-1.21.4" = _227zGpLW;
         "paper-26.1.2" = _QuDCbVAd;
-        "paper-26.2" = _an5zBk49;
+        "paper-26.2" = _2hQqBR65;
         "spigot-1.19.3" = _TsoGZf62;
         "spigot-1.19.4" = _TsoGZf62;
         "spigot-1.20" = _TsoGZf62;
@@ -184,7 +190,7 @@ let
         "spigot-1.21.3" = _RR1hLpH4;
         "spigot-1.21.4" = _227zGpLW;
         "spigot-26.1.2" = _QuDCbVAd;
-        "spigot-26.2" = _an5zBk49;
+        "spigot-26.2" = _2hQqBR65;
         "sponge-1.19.4" = _DJdDWFNK;
         "sponge-1.21" = _u4dJ3Zzx;
         "sponge-1.21.4" = _khcsdMeD;
@@ -202,7 +208,8 @@ let
         "pkg-1.0.0-alpha" = _D1yptbCr;
         "pkg-1.1.0-alpha" = _QuDCbVAd;
         "pkg-1.2.0" = _an5zBk49;
-        "default" = _an5zBk49;
+        "pkg-1.3.0" = _2hQqBR65;
+        "default" = _2hQqBR65;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "total-economy";

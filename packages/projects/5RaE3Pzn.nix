@@ -66,6 +66,11 @@ let
             "file" = "Tooniverse_256x_v1.4.9_for_1.21.11.zip";
             "hash" = "sha512-Tfo/pu/i5kNBKh0KxrexzAq893rLmWqZdcas/TWnvwkKrx4mSEah1sh8jaNSyGv9R2M3T6GFMV+aQLgXAeGJSg==";
         };
+        _4vm3VwaJ = {
+            "id" = "4vm3VwaJ";
+            "file" = "Tooniverse_256x_v1.5.0_for_26.3-26.4.zip";
+            "hash" = "sha512-cc795NnmVLkIUsmYQlqpxIOfXStZrE3uNltGqLuTcg+sFnSRBrLs1DFpMfgY2Gwhb8DK/ImetxC2ADwHAHxQqw==";
+        };
     in {
         "SzUIQzXy" = _SzUIQzXy;
         "VmbSlsFh" = _VmbSlsFh;
@@ -80,6 +85,7 @@ let
         "wfS8nGJg" = _wfS8nGJg;
         "jmVFnW1h" = _jmVFnW1h;
         "rD86klNQ" = _rD86klNQ;
+        "4vm3VwaJ" = _4vm3VwaJ;
         "minecraft-1.21.4" = _TEgid699;
         "minecraft-1.17" = _VmbSlsFh;
         "minecraft-1.17.1" = _VmbSlsFh;
@@ -107,6 +113,7 @@ let
         "minecraft-1.21.9" = _wfS8nGJg;
         "minecraft-1.21.10" = _wfS8nGJg;
         "minecraft-1.21.11" = _rD86klNQ;
+        "minecraft-26.3" = _4vm3VwaJ;
         "pkg-1.4.0" = _SzUIQzXy;
         "pkg-1.2.7" = _VmbSlsFh;
         "pkg-1.3.0" = _PvpnxkUB;
@@ -120,7 +127,8 @@ let
         "pkg-1.4.7" = _wfS8nGJg;
         "pkg-1.4.8" = _jmVFnW1h;
         "pkg-1.4.9" = _rD86klNQ;
-        "default" = _rD86klNQ;
+        "pkg-1.5.0" = _4vm3VwaJ;
+        "default" = _4vm3VwaJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tooniverse";

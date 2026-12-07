@@ -41,6 +41,16 @@ let
             "file" = "boatload-1.21.1-6.0.2.jar";
             "hash" = "sha512-SBTdkwmJGa1LVjOj+Vqx/gDgXTGuEUIIxS3g6jwjxgX6hQ7Id+tuUMwQ0YtCJE0eQRtPedMlIwhGW7aPXwqV4Q==";
         };
+        _pcBw45wI = {
+            "id" = "pcBw45wI";
+            "file" = "boatload-1.21.1-6.1.0.jar";
+            "hash" = "sha512-CwUxQBXO53l2s0UeQdU0eXycfi2Rt2tmFadUlesZlPlii8Pg7UPyTlyMr9XI6Rxbk6pMbBcc1BiLbhu4vMLmBg==";
+        };
+        _stsNnsNB = {
+            "id" = "stsNnsNB";
+            "file" = "boatload-1.21.1-6.1.1.jar";
+            "hash" = "sha512-Y0gIMuSuSJdW0haTGZImJN/iWeZsaHlYSKyaM8Z7mKoEQPPPuIsz4aBXV2Nqov5Si4UY9mNDoByQkrup07WUNw==";
+        };
     in {
         "IBg6VHXK" = _IBg6VHXK;
         "TCont5Ud" = _TCont5Ud;
@@ -50,12 +60,14 @@ let
         "oxXMQjOq" = _oxXMQjOq;
         "jhszqkaA" = _jhszqkaA;
         "cizR5egt" = _cizR5egt;
+        "pcBw45wI" = _pcBw45wI;
+        "stsNnsNB" = _stsNnsNB;
         "forge-1.16.5" = _IBg6VHXK;
         "forge-1.18.2" = _TCont5Ud;
         "forge-1.19.2" = _DDO9WQES;
         "forge-1.20.1" = _hCft0zTY;
         "neoforge-1.20.1" = _hCft0zTY;
-        "neoforge-1.21.1" = _cizR5egt;
+        "neoforge-1.21.1" = _stsNnsNB;
         "pkg-2.1.1" = _IBg6VHXK;
         "pkg-3.0.0" = _TCont5Ud;
         "pkg-4.2.2" = _DDO9WQES;
@@ -64,7 +76,9 @@ let
         "pkg-6.0.0" = _oxXMQjOq;
         "pkg-6.0.1" = _jhszqkaA;
         "pkg-6.0.2" = _cizR5egt;
-        "default" = _cizR5egt;
+        "pkg-6.1.0" = _pcBw45wI;
+        "pkg-6.1.1" = _stsNnsNB;
+        "default" = _stsNnsNB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boatload";

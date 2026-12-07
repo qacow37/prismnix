@@ -31,6 +31,56 @@ let
             "file" = "Night Vision Booster (OwnVerse Edition) 1.20-26x v.05.zip";
             "hash" = "sha512-PzXLIJb29+Arjz2Txjw1Pm33bH97ASgATUCbYmuUnc7jLW4AmtzbnEGAdYSV+K/7BTG70NtoesTNKeDD2l9z3Q==";
         };
+        _2PNSNBPq = {
+            "id" = "2PNSNBPq";
+            "file" = "Night Vision Booster 1.21.2 v.06.zip";
+            "hash" = "sha512-jHiCJeadcryur4xNp+uzFt0NTOQEdgMp14d+m/1mshzg+I4iTAontPIqn101kQ5Afn99A6e3OpKMoArmoFRsWA==";
+        };
+        _eS4TMo3E = {
+            "id" = "eS4TMo3E";
+            "file" = "Night Vision Booster 1.21.4 v.06.zip";
+            "hash" = "sha512-ABeDspeqeG/rQQdBICQEe3NwTm3d8B2pHZRkfRBTZ/J3jxGopkVFCMKh1J4Ixl3gkNQSF9OI0lOJp+jCb8Dcsw==";
+        };
+        _Jni8FMtf = {
+            "id" = "Jni8FMtf";
+            "file" = "Night Vision Booster 1.21.5 v.06.zip";
+            "hash" = "sha512-NWwDHXyFvsCjCaOq9E7ayX2bWszjtzIgFnWxhbCzgmqu/eVB1mwGfysCYtwM0NmILGfy6P3+cW4Nxo/ugO/9KQ==";
+        };
+        _5OglVNWa = {
+            "id" = "5OglVNWa";
+            "file" = "Night Vision Booster 1.21.6 v.06.zip";
+            "hash" = "sha512-KNS2bX/G6+1aBh5eXL+cUWyxcU0pYovNEQTdrfrZ/qsKgGKi08uCwfVTqUsgvit5hSq4zoyXQ0uD+zYbmMpBYA==";
+        };
+        _SMwecP4z = {
+            "id" = "SMwecP4z";
+            "file" = "Night Vision Booster 1.21.7 v.06.zip";
+            "hash" = "sha512-LjZ3l8XUtYFWjynrQhR7i4LaAJmpKrfXHMtv85mcRcJt4yI80UN3CQ3zKG3Dh8gD+Bu2LvKcoL17Xbb5Yqd9Jg==";
+        };
+        _AkSXSXTf = {
+            "id" = "AkSXSXTf";
+            "file" = "Night Vision Booster 1.21.9 v.06.zip";
+            "hash" = "sha512-njaQhBJKJ+83vjiq2qVPBWmnJkKtv5g+gV2CSlSEHEZsEDA1j9dhqAO0j/C/PhG3g0wBe3y20CuamNJ7n9RqSQ==";
+        };
+        _SIWXR79c = {
+            "id" = "SIWXR79c";
+            "file" = "Night Vision Booster 1.21.11 v.06.zip";
+            "hash" = "sha512-9mdhvfHdOTZyI+kIDQfP6mOnBcwW4/GVqLdmLFhTMfloTnnT3bLquYUlR2y3MnvkD4dAfX5p3T8EzQC5rw5hSw==";
+        };
+        _KpzE6Rql = {
+            "id" = "KpzE6Rql";
+            "file" = "Night Vision Booster 26.1 v.06.zip";
+            "hash" = "sha512-jGapE9SVrjedEBKyve+3s0+Zd9RG2R+mv7a7eCDrXQGc16GzcMWDZo1CAksz11TBVYBHCWlmvih8T5p2EpKSTA==";
+        };
+        _FNsF7TsL = {
+            "id" = "FNsF7TsL";
+            "file" = "Night Vision Booster 26.2 v.06.zip";
+            "hash" = "sha512-Tyq7C9W4jfFCvO8W42J6hnGN7h+JMunPCjAlI8dK23NaYgER6f8WxDFJe4bmW/7Wlfo7amdq1tXeXiJG6rz+Kw==";
+        };
+        _OzTdCkE2 = {
+            "id" = "OzTdCkE2";
+            "file" = "Night Vision Booster 26.3 v.06.zip";
+            "hash" = "sha512-vu3hsy5HRG42d53EcNLvBAK+mmi6hayLpPkxdsSW0KrMbWB0oBSrHn6TuEzZ1JpaIhzetAes3jWVizjUEfRWew==";
+        };
     in {
         "8DLxLuhz" = _8DLxLuhz;
         "qQiPa2cU" = _qQiPa2cU;
@@ -38,6 +88,16 @@ let
         "SnWnwDF1" = _SnWnwDF1;
         "eir5F5hF" = _eir5F5hF;
         "OB09Fy98" = _OB09Fy98;
+        "2PNSNBPq" = _2PNSNBPq;
+        "eS4TMo3E" = _eS4TMo3E;
+        "Jni8FMtf" = _Jni8FMtf;
+        "5OglVNWa" = _5OglVNWa;
+        "SMwecP4z" = _SMwecP4z;
+        "AkSXSXTf" = _AkSXSXTf;
+        "SIWXR79c" = _SIWXR79c;
+        "KpzE6Rql" = _KpzE6Rql;
+        "FNsF7TsL" = _FNsF7TsL;
+        "OzTdCkE2" = _OzTdCkE2;
         "minecraft-1.20" = _OB09Fy98;
         "minecraft-1.20.1" = _OB09Fy98;
         "minecraft-1.20.2" = _OB09Fy98;
@@ -47,16 +107,16 @@ let
         "minecraft-1.20.6" = _OB09Fy98;
         "minecraft-1.21" = _OB09Fy98;
         "minecraft-1.21.1" = _OB09Fy98;
-        "minecraft-1.21.2" = _OB09Fy98;
-        "minecraft-1.21.3" = _OB09Fy98;
-        "minecraft-1.21.4" = _OB09Fy98;
-        "minecraft-1.21.5" = _OB09Fy98;
-        "minecraft-1.21.6" = _OB09Fy98;
-        "minecraft-1.21.7" = _OB09Fy98;
-        "minecraft-1.21.8" = _OB09Fy98;
-        "minecraft-1.21.9" = _OB09Fy98;
-        "minecraft-1.21.10" = _OB09Fy98;
-        "minecraft-1.21.11" = _OB09Fy98;
+        "minecraft-1.21.2" = _2PNSNBPq;
+        "minecraft-1.21.3" = _2PNSNBPq;
+        "minecraft-1.21.4" = _eS4TMo3E;
+        "minecraft-1.21.5" = _Jni8FMtf;
+        "minecraft-1.21.6" = _5OglVNWa;
+        "minecraft-1.21.7" = _SMwecP4z;
+        "minecraft-1.21.8" = _SMwecP4z;
+        "minecraft-1.21.9" = _AkSXSXTf;
+        "minecraft-1.21.10" = _AkSXSXTf;
+        "minecraft-1.21.11" = _SIWXR79c;
         "minecraft-24w33a" = _OB09Fy98;
         "minecraft-24w34a" = _OB09Fy98;
         "minecraft-24w35a" = _OB09Fy98;
@@ -87,13 +147,13 @@ let
         "minecraft-26.1-rc-1" = _S0RVQZJz;
         "minecraft-26.1-rc-2" = _S0RVQZJz;
         "minecraft-26.1-rc-3" = _S0RVQZJz;
-        "minecraft-26.1" = _OB09Fy98;
+        "minecraft-26.1" = _KpzE6Rql;
         "minecraft-26.1.1-rc-1" = _S0RVQZJz;
-        "minecraft-26.1.1" = _OB09Fy98;
+        "minecraft-26.1.1" = _KpzE6Rql;
         "minecraft-26w14a" = _eir5F5hF;
         "minecraft-26.2-snapshot-1" = _eir5F5hF;
         "minecraft-26.1.2-rc-1" = _S0RVQZJz;
-        "minecraft-26.1.2" = _OB09Fy98;
+        "minecraft-26.1.2" = _KpzE6Rql;
         "minecraft-26.2-snapshot-2" = _eir5F5hF;
         "minecraft-26.2-snapshot-3" = _eir5F5hF;
         "minecraft-26.2-snapshot-4" = _eir5F5hF;
@@ -101,7 +161,7 @@ let
         "minecraft-26.2-snapshot-6" = _eir5F5hF;
         "minecraft-26.2-snapshot-7" = _eir5F5hF;
         "minecraft-26.2-snapshot-8" = _eir5F5hF;
-        "minecraft-26.2" = _OB09Fy98;
+        "minecraft-26.2" = _FNsF7TsL;
         "minecraft-26.2-pre-1" = _eir5F5hF;
         "minecraft-26.2-pre-2" = _eir5F5hF;
         "minecraft-26.2-pre-3" = _eir5F5hF;
@@ -126,7 +186,7 @@ let
         "minecraft-26.3-rc-1" = _eir5F5hF;
         "minecraft-26.3-rc-2" = _eir5F5hF;
         "minecraft-26.3-rc-3" = _eir5F5hF;
-        "minecraft-26.3" = _OB09Fy98;
+        "minecraft-26.3" = _OzTdCkE2;
         "minecraft-23w31a" = _OB09Fy98;
         "minecraft-23w32a" = _OB09Fy98;
         "minecraft-23w33a" = _OB09Fy98;
@@ -172,7 +232,17 @@ let
         "pkg-v.03" = _SnWnwDF1;
         "pkg-v.04" = _eir5F5hF;
         "pkg-v.05-(OwnVerse-Edition)" = _OB09Fy98;
-        "default" = _OB09Fy98;
+        "pkg-v.06-1.21.2" = _2PNSNBPq;
+        "pkg-v.06-1.21.4" = _eS4TMo3E;
+        "pkg-v.06-1.21.5" = _Jni8FMtf;
+        "pkg-v.06-1.21.6" = _5OglVNWa;
+        "pkg-v.06-1.21.7" = _SMwecP4z;
+        "pkg-v.06-1.21.9" = _AkSXSXTf;
+        "pkg-v.06-1.21.11" = _SIWXR79c;
+        "pkg-v.06-26.1x" = _KpzE6Rql;
+        "pkg-v.06-26.2" = _FNsF7TsL;
+        "pkg-v.06-26.3" = _OzTdCkE2;
+        "default" = _OzTdCkE2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "night-vision-booster";

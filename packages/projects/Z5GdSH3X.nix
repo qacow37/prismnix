@@ -181,6 +181,11 @@ let
             "file" = "crashexploitfixer-forge-2.0.0+26.3-all.jar";
             "hash" = "sha512-vTubjKXRAasyb4j0uAhLPnShz7At+CdNV/gdXH4c16Ndiv8ujm3IQora9Hng0mZgmmJY3QaBPmH1rRxp9onizg==";
         };
+        _ij7qqV3W = {
+            "id" = "ij7qqV3W";
+            "file" = "crashexploitfixer-fabric-2.0.0+26.4-rc-1.jar";
+            "hash" = "sha512-s6a7mu8QZhcBzPXF2lmufqVS0Ylc+K75BwSMVstrW4JuSermUcbKUCZHXxnkblITg3w2r6RXksMhjYUQIZGJKg==";
+        };
     in {
         "zSgpLv2R" = _zSgpLv2R;
         "lpX1Ba8w" = _lpX1Ba8w;
@@ -218,6 +223,7 @@ let
         "rTvl7ojW" = _rTvl7ojW;
         "mWknLoEz" = _mWknLoEz;
         "iCcNiLrr" = _iCcNiLrr;
+        "ij7qqV3W" = _ij7qqV3W;
         "fabric-1.21" = _7UoAPVjT;
         "fabric-1.14.4" = _yvmymG6L;
         "fabric-1.15" = _PieoBw6i;
@@ -266,6 +272,7 @@ let
         "fabric-26.2" = _swKJ2UvC;
         "fabric-1.20.2" = _i4jbJP6H;
         "fabric-26.3" = _rTvl7ojW;
+        "fabric-26.4-rc-1" = _ij7qqV3W;
         "quilt-1.21" = _7UoAPVjT;
         "quilt-1.14.4" = _yvmymG6L;
         "quilt-1.15" = _PieoBw6i;
@@ -314,6 +321,7 @@ let
         "quilt-26.2" = _swKJ2UvC;
         "quilt-1.20.2" = _i4jbJP6H;
         "quilt-26.3" = _rTvl7ojW;
+        "quilt-26.4-rc-1" = _ij7qqV3W;
         "forge-1.14.4" = _rUAY9w44;
         "forge-1.15" = _rUAY9w44;
         "forge-1.15.1" = _rUAY9w44;
@@ -415,7 +423,8 @@ let
         "pkg-fabric-2.0.0+26.3" = _rTvl7ojW;
         "pkg-neoforge-2.0.0+26.3" = _mWknLoEz;
         "pkg-forge-2.0.0+26.3" = _iCcNiLrr;
-        "default" = _iCcNiLrr;
+        "pkg-fabric-2.0.0+26.4-rc-1" = _ij7qqV3W;
+        "default" = _ij7qqV3W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crashexploitfixer";

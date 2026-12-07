@@ -1391,6 +1391,11 @@ let
             "file" = "theurgy-26.3-neoforge-1.122.0.jar";
             "hash" = "sha512-Hz6y8l7unQuSAoBENOw4rk7lraOcko/aOLS6rx+/nTUziIz89qwYzflTLwTVyOEntrLY7QIcumiJGBYybbin+A==";
         };
+        _mb96yKO6 = {
+            "id" = "mb96yKO6";
+            "file" = "theurgy-1.21.1-neoforge-1.80.1.jar";
+            "hash" = "sha512-sM/MHMVjhkwCStW0B+I5l1z66SIUzpky/jdo1MObesEWiOfWrEnOmWQQsN90Tqi2X/6Ds1NgaZUk/31CCjqplQ==";
+        };
     in {
         "Pf9wrKED" = _Pf9wrKED;
         "1ThELtGd" = _1ThELtGd;
@@ -1670,6 +1675,7 @@ let
         "ffXW3brr" = _ffXW3brr;
         "VqLV57BV" = _VqLV57BV;
         "F8FjOuCA" = _F8FjOuCA;
+        "mb96yKO6" = _mb96yKO6;
         "forge-1.20" = _bd4YwTzI;
         "forge-1.20.1" = _lzVmNYnI;
         "forge-1.18.2" = _1ThELtGd;
@@ -1681,7 +1687,7 @@ let
         "neoforge-1.20.4" = _gPUoTqXH;
         "neoforge-1.20.6" = _ltjQxtGT;
         "neoforge-1.21" = _oTaGqunB;
-        "neoforge-1.21.1" = _lFzzW1Ux;
+        "neoforge-1.21.1" = _mb96yKO6;
         "neoforge-1.21.3" = _Dyuz8HLN;
         "neoforge-26.1" = _KI22CbJS;
         "neoforge-26.1.1" = _5JdPaaNS;
@@ -1965,7 +1971,8 @@ let
         "pkg-26.1.2-neoforge-1.118.0" = _ffXW3brr;
         "pkg-26.1.2-neoforge-1.119.0" = _VqLV57BV;
         "pkg-26.3-neoforge-1.122.0" = _F8FjOuCA;
-        "default" = _F8FjOuCA;
+        "pkg-1.21.1-neoforge-1.80.1" = _mb96yKO6;
+        "default" = _mb96yKO6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "theurgy";

@@ -116,6 +116,11 @@ let
             "file" = "thermal_shock-Beta 08.2-forge-1.20.1.jar";
             "hash" = "sha512-/NB+l2QjkLceM7pEC1uF8NrOb1Rem2efVahowfAnmWdUMMrJYKcz5NmjJz7NhZBdgte+ep+/PrHHMN0LmTZXgQ==";
         };
+        _MLMiQeQo = {
+            "id" = "MLMiQeQo";
+            "file" = "thermal_shock-Beta 09-forge-1.20.1.jar";
+            "hash" = "sha512-UeRtG6b+Npovf1xxxkbrHX/bvOGzg9LYrGlYssSyNByX52AYlkClzH+37SLWTcpk/QE2QLnIq7z0oqOqUVWxvQ==";
+        };
     in {
         "IX0U18Tr" = _IX0U18Tr;
         "scF1nwxO" = _scF1nwxO;
@@ -140,7 +145,8 @@ let
         "tU8RPFIM" = _tU8RPFIM;
         "oWVLuXL6" = _oWVLuXL6;
         "1xIGEepq" = _1xIGEepq;
-        "forge-1.20.1" = _1xIGEepq;
+        "MLMiQeQo" = _MLMiQeQo;
+        "forge-1.20.1" = _MLMiQeQo;
         "neoforge-1.20.1" = _pqjqeuRJ;
         "pkg-0.1" = _IX0U18Tr;
         "pkg-0.11" = _scF1nwxO;
@@ -165,7 +171,8 @@ let
         "pkg-08" = _tU8RPFIM;
         "pkg-08.1" = _oWVLuXL6;
         "pkg-08.2" = _1xIGEepq;
-        "default" = _1xIGEepq;
+        "pkg-09" = _MLMiQeQo;
+        "default" = _MLMiQeQo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thermal-shock";

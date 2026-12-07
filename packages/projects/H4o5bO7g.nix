@@ -1011,6 +1011,56 @@ let
             "file" = "economycraft-fabric-1.11.0_26.3.jar";
             "hash" = "sha512-fytjUrFM2zLQuglzW6GRZetySSM/Dcp9tBd0ZikjXCvlQvaRuOnCe8j8Oj8rWPeZw3lzjfSlpb2FyQZdH3vyOg==";
         };
+        _evMENRQX = {
+            "id" = "evMENRQX";
+            "file" = "economycraft-neoforge-1.12.0_1.21.1.jar";
+            "hash" = "sha512-hUuZPRdV+nYtf9V0CvIJUEttUwh3Ht+pG7QDxE3RaJLCQbqQWPm0GJ7wvREg9+fBzytY0AKPKCccCwf5i6/pHQ==";
+        };
+        _3lJOafsT = {
+            "id" = "3lJOafsT";
+            "file" = "economycraft-neoforge-1.12.0_1.21.11.jar";
+            "hash" = "sha512-mHsZmB+ZCeAL9wS76VL1QhrzvuxkbosIxsjosHlveRNPuuVPF+OYWW9xRfEUqOxOIdjoUkiJ5wkYDs5itxal4A==";
+        };
+        _Lq9fi4nx = {
+            "id" = "Lq9fi4nx";
+            "file" = "economycraft-neoforge-1.12.0_26.1.2.jar";
+            "hash" = "sha512-K1boh43m7ImWmR2C2UZ7ylYHJ+RyZUFT+eksSBdYbPsYzRCyE/Yv77vqUVFA2GMh98J/lZG/o6PMMHmZSS24GA==";
+        };
+        _OX3pKDdh = {
+            "id" = "OX3pKDdh";
+            "file" = "economycraft-neoforge-1.12.0_26.2.jar";
+            "hash" = "sha512-W1jjvO3XpsZODtJRw+BXtUpNhhTb9aaHH2rM5dvQFnjtR6JIRHDeMi/CM9YPSTGRiVqMi+rw+MS9F+vBaOHYVg==";
+        };
+        _d1M1l49m = {
+            "id" = "d1M1l49m";
+            "file" = "economycraft-neoforge-1.12.0_26.3.jar";
+            "hash" = "sha512-hqLoiIbmcGL3Yphm/ePt9BuSHVs5SyXPckDkadk1okw21j4+1WL3G+vt0YBF/3Geu+2nj7AEGH6yDILK6Adzrw==";
+        };
+        _YRVYXTkh = {
+            "id" = "YRVYXTkh";
+            "file" = "economycraft-fabric-1.12.0_1.21.1.jar";
+            "hash" = "sha512-qncs/s57Yy2TP4vKzuFQt571KSXMekYR208+dPxoVhAB7CbWZN5l4Wr8Txt5bQ16ZG/3nBiVRA6XgegdzLoEjA==";
+        };
+        _JjDqJpE3 = {
+            "id" = "JjDqJpE3";
+            "file" = "economycraft-fabric-1.12.0_1.21.11.jar";
+            "hash" = "sha512-F+91mDMjsrjt0w5Mhjuuq9/iHipvgmdJh4PFTjrJLX+1+0eUyul6eRWnB5D2clMTTQRpF9nzhegp8OlagBsCxA==";
+        };
+        _iBSRaEfB = {
+            "id" = "iBSRaEfB";
+            "file" = "economycraft-fabric-1.12.0_26.1.2.jar";
+            "hash" = "sha512-S8MOBX60zGSjJtLhIupVCYthpq3PgVDz2/zV09eODpuix0xCv/YWafdws9IhTJVK37+H5BXSRpz4JLdsJlpPYA==";
+        };
+        _ZtkP3dyO = {
+            "id" = "ZtkP3dyO";
+            "file" = "economycraft-fabric-1.12.0_26.2.jar";
+            "hash" = "sha512-Roww7Gk/IJZh7oPriVkNjWZvJAq/MmHNwU2NRXerelkYbAVt1OuYIcCSqaGzhqBno1CITiDMG9ybhpPJHLcZDA==";
+        };
+        _ZokIzcyC = {
+            "id" = "ZokIzcyC";
+            "file" = "economycraft-fabric-1.12.0_26.3.jar";
+            "hash" = "sha512-HG2T/G6WC+i42Aw52jm2nyrEjX4BgEnaXY0NC13ZsNqzJfMI0rgepLMJfW4ctGj9wYjpjP7U8vY7/h1Df9v4EQ==";
+        };
     in {
         "VUPA3OGp" = _VUPA3OGp;
         "oPHkbvfR" = _oPHkbvfR;
@@ -1214,10 +1264,20 @@ let
         "4Y74SZNj" = _4Y74SZNj;
         "I4JmX6fy" = _I4JmX6fy;
         "xEFUTMcx" = _xEFUTMcx;
+        "evMENRQX" = _evMENRQX;
+        "3lJOafsT" = _3lJOafsT;
+        "Lq9fi4nx" = _Lq9fi4nx;
+        "OX3pKDdh" = _OX3pKDdh;
+        "d1M1l49m" = _d1M1l49m;
+        "YRVYXTkh" = _YRVYXTkh;
+        "JjDqJpE3" = _JjDqJpE3;
+        "iBSRaEfB" = _iBSRaEfB;
+        "ZtkP3dyO" = _ZtkP3dyO;
+        "ZokIzcyC" = _ZokIzcyC;
         "neoforge-1.21.7" = _XMPEi64w;
         "neoforge-1.21.8" = _T1Avqfhu;
         "neoforge-1.21" = _AOCp6Rzy;
-        "neoforge-1.21.1" = _GRViMoHf;
+        "neoforge-1.21.1" = _evMENRQX;
         "neoforge-1.21.2" = _cWhWW1Lu;
         "neoforge-1.21.3" = _uSycp0LB;
         "neoforge-1.21.4" = _kvEm3gQX;
@@ -1225,16 +1285,16 @@ let
         "neoforge-1.21.6" = _UPVfx8pT;
         "neoforge-1.21.9" = _SCtLQh9L;
         "neoforge-1.21.10" = _SnFNHSY4;
-        "neoforge-1.21.11" = _w6eevrrZ;
-        "neoforge-26.1" = _61anHFFp;
-        "neoforge-26.1.1" = _61anHFFp;
-        "neoforge-26.1.2" = _61anHFFp;
-        "neoforge-26.2" = _uRamXa1K;
-        "neoforge-26.3" = _hHDXoABK;
+        "neoforge-1.21.11" = _3lJOafsT;
+        "neoforge-26.1" = _Lq9fi4nx;
+        "neoforge-26.1.1" = _Lq9fi4nx;
+        "neoforge-26.1.2" = _Lq9fi4nx;
+        "neoforge-26.2" = _OX3pKDdh;
+        "neoforge-26.3" = _d1M1l49m;
         "fabric-1.21.7" = _3py3WN1T;
         "fabric-1.21.8" = _Vne4owDB;
         "fabric-1.21" = _B6MFJHbI;
-        "fabric-1.21.1" = _4DRvOjE7;
+        "fabric-1.21.1" = _YRVYXTkh;
         "fabric-1.21.2" = _1FPMoLPO;
         "fabric-1.21.3" = _M3EeAqNE;
         "fabric-1.21.4" = _QHDI7J3S;
@@ -1242,12 +1302,12 @@ let
         "fabric-1.21.6" = _EyMs1pbH;
         "fabric-1.21.9" = _VGz3yaaH;
         "fabric-1.21.10" = _2IwLeZAN;
-        "fabric-1.21.11" = _SE2dv1nX;
-        "fabric-26.1" = _4Y74SZNj;
-        "fabric-26.1.1" = _4Y74SZNj;
-        "fabric-26.1.2" = _4Y74SZNj;
-        "fabric-26.2" = _I4JmX6fy;
-        "fabric-26.3" = _xEFUTMcx;
+        "fabric-1.21.11" = _JjDqJpE3;
+        "fabric-26.1" = _iBSRaEfB;
+        "fabric-26.1.1" = _iBSRaEfB;
+        "fabric-26.1.2" = _iBSRaEfB;
+        "fabric-26.2" = _ZtkP3dyO;
+        "fabric-26.3" = _ZokIzcyC;
         "pkg-1.0.0" = _oPHkbvfR;
         "pkg-1.0.1" = _GB2kYOIi;
         "pkg-1.1.0" = _US1mCNcf;
@@ -1266,7 +1326,8 @@ let
         "pkg-1.9.0" = _rKRO08uQ;
         "pkg-1.10.0" = _Zj5Utqg0;
         "pkg-1.11.0" = _xEFUTMcx;
-        "default" = _xEFUTMcx;
+        "pkg-1.12.0" = _ZokIzcyC;
+        "default" = _ZokIzcyC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "economycraft";

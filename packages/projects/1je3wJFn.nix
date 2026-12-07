@@ -146,6 +146,16 @@ let
             "file" = "rendertweaks-2.3.0+1.21.11-fabric.jar";
             "hash" = "sha512-MKSx/jDBZ6C6qRbpJwyiFdwyZz4JoFDflQxuI3gSpNNlH+6OfEriqp4UHy/ZMvs2TikB1IDLMfwVh1MicPBLBQ==";
         };
+        _7V7rEQ5D = {
+            "id" = "7V7rEQ5D";
+            "file" = "rendertweaks-2.4.0+1.21.11-fabric.jar";
+            "hash" = "sha512-TD60k7MRwZ7SxoTqvU5GT1DxiT7vkTWQCudojDf16XmyQTEwmCXgQ+dC4D9XiQCPOmpNQyXBx0MvTBSTee4gJg==";
+        };
+        _aXilFfRO = {
+            "id" = "aXilFfRO";
+            "file" = "rendertweaks-2.4.0+26.3-fabric.jar";
+            "hash" = "sha512-bXGIDPqPuedCuQzD/kMBKYyHXPd5sdX4Lyel9lc9Qn8FpS7PPlBgUIkzbK0wP0BveQ9sX35JDEI5IyrJ3aUK7Q==";
+        };
     in {
         "Hm78sctZ" = _Hm78sctZ;
         "BU3lKMbJ" = _BU3lKMbJ;
@@ -176,6 +186,8 @@ let
         "sd1v92qR" = _sd1v92qR;
         "XbkOZbeT" = _XbkOZbeT;
         "Cz4XXHIQ" = _Cz4XXHIQ;
+        "7V7rEQ5D" = _7V7rEQ5D;
+        "aXilFfRO" = _aXilFfRO;
         "fabric-1.20.1" = _PHcfwYte;
         "fabric-1.20.3" = _PHcfwYte;
         "fabric-1.20.4" = _PHcfwYte;
@@ -185,12 +197,12 @@ let
         "fabric-1.21.5" = _hUKKtqW2;
         "fabric-1.21.8" = _hUKKtqW2;
         "fabric-1.21.10" = _up3QnANZ;
-        "fabric-1.21.11" = _Cz4XXHIQ;
-        "fabric-26.1" = _XbkOZbeT;
-        "fabric-26.1.1" = _XbkOZbeT;
-        "fabric-26.1.2" = _XbkOZbeT;
-        "fabric-26.2" = _XbkOZbeT;
-        "fabric-26.3" = _XbkOZbeT;
+        "fabric-1.21.11" = _7V7rEQ5D;
+        "fabric-26.1" = _aXilFfRO;
+        "fabric-26.1.1" = _aXilFfRO;
+        "fabric-26.1.2" = _aXilFfRO;
+        "fabric-26.2" = _aXilFfRO;
+        "fabric-26.3" = _aXilFfRO;
         "ornithe-1.8.9" = _sd1v92qR;
         "pkg-1.0.0" = _8l0ybsOA;
         "pkg-1.0.1" = _mDzRZpAW;
@@ -210,7 +222,8 @@ let
         "pkg-2.2.0" = _tbkbS9BD;
         "pkg-2.2.0-hotfix.1" = _sd1v92qR;
         "pkg-2.3.0" = _Cz4XXHIQ;
-        "default" = _Cz4XXHIQ;
+        "pkg-2.4.0" = _aXilFfRO;
+        "default" = _aXilFfRO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rendertweaks";

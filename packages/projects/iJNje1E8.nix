@@ -811,6 +811,16 @@ let
             "file" = "SnowRealMagic-mc26.3-Fabric-26.3.2.jar";
             "hash" = "sha512-sEQRvRyMUVetUUBKkYFT2r62LcVPt5kRsuA0X+J0W+L9G70ius367ow3yJOWlhRiohegGBsFYaOTU7SmqSGCyw==";
         };
+        _4ND7kbxi = {
+            "id" = "4ND7kbxi";
+            "file" = "SnowRealMagic-mc26.3-Fabric-26.3.3.jar";
+            "hash" = "sha512-Ozi4g6PPZj25MCyf2nCpicQ/rVEBKPN1+Yjz5ugSb3JnRNVRBK4mxOg1PuUJCWR0tqzkbtzlgZywDgqfbBVcuQ==";
+        };
+        _CAIN1bWI = {
+            "id" = "CAIN1bWI";
+            "file" = "SnowRealMagic-mc26.3-Fabric-26.3.4.jar";
+            "hash" = "sha512-Tn3MXZStO9ve4oSUxwKvroy7DpJWmJ4kHXX/9Co/FxjsEf/XMdJryGg43YZ+iPoK0TQawAuL4OydYvYXqH2YRw==";
+        };
     in {
         "KzkdNEMw" = _KzkdNEMw;
         "aJn7pG9w" = _aJn7pG9w;
@@ -974,6 +984,8 @@ let
         "eqY4I8ro" = _eqY4I8ro;
         "kdKoj3fS" = _kdKoj3fS;
         "6orjasjc" = _6orjasjc;
+        "4ND7kbxi" = _4ND7kbxi;
+        "CAIN1bWI" = _CAIN1bWI;
         "fabric-1.19.3" = _Dcj8Il7B;
         "fabric-1.19.2" = _Fo8Vytsg;
         "fabric-1.19.4" = _jIPF2Beb;
@@ -984,7 +996,7 @@ let
         "fabric-26.1" = _zKQcC6py;
         "fabric-26.1.1" = _zKQcC6py;
         "fabric-26.1.2" = _zKQcC6py;
-        "fabric-26.3" = _6orjasjc;
+        "fabric-26.3" = _CAIN1bWI;
         "fabric-26.2" = _CYSLnLV3;
         "forge-1.19.2" = _BywGg9xj;
         "forge-1.19.3" = _kmFFv7Z5;
@@ -1004,7 +1016,7 @@ let
         "quilt-26.1" = _zKQcC6py;
         "quilt-26.1.1" = _zKQcC6py;
         "quilt-26.1.2" = _zKQcC6py;
-        "quilt-26.3" = _6orjasjc;
+        "quilt-26.3" = _CAIN1bWI;
         "quilt-26.2" = _CYSLnLV3;
         "pkg-6.0.0" = _KzkdNEMw;
         "pkg-6.0.1" = _aJn7pG9w;
@@ -1142,7 +1154,9 @@ let
         "pkg-26.3.1+fabric" = _eqY4I8ro;
         "pkg-12.2.10+fabric" = _kdKoj3fS;
         "pkg-26.3.2+fabric" = _6orjasjc;
-        "default" = _6orjasjc;
+        "pkg-26.3.3+fabric" = _4ND7kbxi;
+        "pkg-26.3.4+fabric" = _CAIN1bWI;
+        "default" = _CAIN1bWI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snow-real-magic";

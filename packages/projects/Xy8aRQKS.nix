@@ -1821,6 +1821,26 @@ let
             "file" = "physics-mod-3.1.44-mc-26.1.x-fabric.jar";
             "hash" = "sha512-pxKyG2qtoauE+TuOkXEGUlODeCyD1VAg5ZnShPae3gPuKowzzwp3TKx2ZonAO8bEwYr+IKw2zZB086267B3THA==";
         };
+        _AxFIYgGw = {
+            "id" = "AxFIYgGw";
+            "file" = "physics-mod-3.2.7-mc-26.3-neoforge.jar";
+            "hash" = "sha512-MTeva1cO9jrtZRE4/7cX/KWKAUbNWbVcJQhtmX9TghShdFYwt8R0xq263kdlqTBe//Cw7qHigC+CKwc7/70snA==";
+        };
+        _vJmCYRr3 = {
+            "id" = "vJmCYRr3";
+            "file" = "physics-mod-3.2.7-mc-26.3-forge.jar";
+            "hash" = "sha512-DtDQ8HW25JEltN40FmnqOxULxGMbYiPAQuO4zf4KfjEN9VDZwDif/pz2y63g1KIq7ubQeGLZAnvs1q40EaSo3g==";
+        };
+        _GzJiQkYg = {
+            "id" = "GzJiQkYg";
+            "file" = "physics-mod-3.2.7-mc-26.3-fabric.jar";
+            "hash" = "sha512-Q948LOR4xbQ/SxTvvC5JyOyAz1YpF3MYM29QOjU/XrPlhONolhl9p5p2vMg/7DhNGAb79GYFHCe7anSfzKzHmg==";
+        };
+        _1ltJzrXx = {
+            "id" = "1ltJzrXx";
+            "file" = "physics-mod-3.2.7-mc-26.4-fabric.jar";
+            "hash" = "sha512-KhJHQeScOTY/aw6vw2wnktd5jHF3rXEsBnt1eD2Mw/GxNH4dZF7UQNa/+heGn3qIUCLZHh9ofSoVTqD3XvhEiA==";
+        };
     in {
         "qBCMrSKV" = _qBCMrSKV;
         "hXAUGz57" = _hXAUGz57;
@@ -2186,6 +2206,10 @@ let
         "l7cMlLtb" = _l7cMlLtb;
         "Fw2LiGSI" = _Fw2LiGSI;
         "yAj6FjSS" = _yAj6FjSS;
+        "AxFIYgGw" = _AxFIYgGw;
+        "vJmCYRr3" = _vJmCYRr3;
+        "GzJiQkYg" = _GzJiQkYg;
+        "1ltJzrXx" = _1ltJzrXx;
         "fabric-1.18.2" = _tfJjgLZC;
         "fabric-1.16.5" = _zrY7WNa3;
         "fabric-1.19" = _H8zkqjX7;
@@ -2275,7 +2299,7 @@ let
         "fabric-26.3-snapshot-10" = _ms067OUp;
         "fabric-26.3-pre-1" = _nFlMJ0cX;
         "fabric-26.3-pre-2" = _Hfyvr0lA;
-        "fabric-26.3" = _5P0PGMuE;
+        "fabric-26.3" = _GzJiQkYg;
         "fabric-26.4-snapshot-3" = _AYtTi0NR;
         "fabric-26.4-snapshot-4" = _9GwKMAi4;
         "fabric-26.4-snapshot-5" = _6oEPuWGc;
@@ -2284,6 +2308,7 @@ let
         "fabric-26.4-snapshot-8" = _R9776XnS;
         "fabric-26.4-snapshot-10" = _oHRIEWRG;
         "fabric-26.4-pre-2" = _jat4zmqY;
+        "fabric-26.4-rc-1" = _1ltJzrXx;
         "quilt-1.18.2" = _tfJjgLZC;
         "quilt-1.16.5" = _zrY7WNa3;
         "quilt-1.19" = _H8zkqjX7;
@@ -2371,7 +2396,7 @@ let
         "quilt-26.3-snapshot-10" = _ms067OUp;
         "quilt-26.3-pre-1" = _nFlMJ0cX;
         "quilt-26.3-pre-2" = _Hfyvr0lA;
-        "quilt-26.3" = _5P0PGMuE;
+        "quilt-26.3" = _GzJiQkYg;
         "quilt-26.4-snapshot-3" = _AYtTi0NR;
         "quilt-26.4-snapshot-4" = _9GwKMAi4;
         "quilt-26.4-snapshot-5" = _6oEPuWGc;
@@ -2380,6 +2405,7 @@ let
         "quilt-26.4-snapshot-8" = _R9776XnS;
         "quilt-26.4-snapshot-10" = _oHRIEWRG;
         "quilt-26.4-pre-2" = _jat4zmqY;
+        "quilt-26.4-rc-1" = _1ltJzrXx;
         "forge-1.18.2" = _pvae8vlw;
         "forge-1.17.1" = _aqDyN46T;
         "forge-1.16.5" = _1jiaF34y;
@@ -2410,7 +2436,7 @@ let
         "forge-26.1.1" = _Fw2LiGSI;
         "forge-26.1.2" = _Fw2LiGSI;
         "forge-26.2" = _vtlu7aZv;
-        "forge-26.3" = _2mMxIeg7;
+        "forge-26.3" = _vJmCYRr3;
         "neoforge-1.20" = _binwAk5d;
         "neoforge-1.20.1" = _binwAk5d;
         "neoforge-1.20.2" = _byf60rP5;
@@ -2431,7 +2457,7 @@ let
         "neoforge-26.1.1" = _l7cMlLtb;
         "neoforge-26.1.2" = _l7cMlLtb;
         "neoforge-26.2" = _qJGwNXcl;
-        "neoforge-26.3" = _U0ygexb6;
+        "neoforge-26.3" = _AxFIYgGw;
         "pkg-2.9.2" = _UqiPFyNf;
         "pkg-2.6.9" = _bV6diC1t;
         "pkg-2.9.3" = _61F5faTv;
@@ -2523,7 +2549,8 @@ let
         "pkg-3.0.35" = _iVnZdLtE;
         "pkg-3.2.6" = _jat4zmqY;
         "pkg-3.0.36" = _FFGA3jMB;
-        "default" = _yAj6FjSS;
+        "pkg-3.2.7" = _1ltJzrXx;
+        "default" = _1ltJzrXx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "physicsmod";

@@ -316,6 +316,11 @@ let
             "file" = "tooltrims-2.0.14-beta1+tt3.0.x+mc26.4.jar";
             "hash" = "sha512-U4Np9UNjGT1cHt6M3wS7xPy3b8QDihAxhIguTgx+U2y1FdcrjmYywODNOxSyZlp3K/kAnDi+9QZpB3Mv9v7s1g==";
         };
+        _YlcEZzrQ = {
+            "id" = "YlcEZzrQ";
+            "file" = "tooltrims-2.0.14+tt3.0.x+mc26.4.jar";
+            "hash" = "sha512-GoUzYn0YEefOHaPyrHy/44QZU2nZ++JC+YmoxzQjvFi/teJc+o7NalNOPtrWJ3k8Lv8UgkICBta7I8bqUnfwJg==";
+        };
     in {
         "WRtppsyl" = _WRtppsyl;
         "dw2LtBRK" = _dw2LtBRK;
@@ -380,6 +385,7 @@ let
         "BdYTMDVa" = _BdYTMDVa;
         "vz2w18Vq" = _vz2w18Vq;
         "Lvgg3m0Z" = _Lvgg3m0Z;
+        "YlcEZzrQ" = _YlcEZzrQ;
         "fabric-1.20" = _scwcAaKL;
         "fabric-1.20.1" = _scwcAaKL;
         "fabric-1.20.2" = _dw2LtBRK;
@@ -417,6 +423,7 @@ let
         "fabric-26.3-pre-3" = _E4vrX0uJ;
         "fabric-26.3" = _iSfJAEFx;
         "fabric-26.4-pre-2" = _Lvgg3m0Z;
+        "fabric-26.4-rc-1" = _YlcEZzrQ;
         "quilt-1.20" = _scwcAaKL;
         "quilt-1.20.1" = _scwcAaKL;
         "quilt-1.20.2" = _dw2LtBRK;
@@ -496,7 +503,8 @@ let
         "pkg-2.0.14+tt3.0.x+mc26.1.2" = _BdYTMDVa;
         "pkg-2.0.14+tt3.0.x+mc26.2" = _vz2w18Vq;
         "pkg-2.0.14-beta1+tt3.0.x+mc26.4" = _Lvgg3m0Z;
-        "default" = _Lvgg3m0Z;
+        "pkg-2.0.14+tt3.0.x+mc26.4" = _YlcEZzrQ;
+        "default" = _YlcEZzrQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tool-trims-mod";

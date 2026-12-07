@@ -56,6 +56,11 @@ let
             "file" = "JoinMessagePlus-4.3.1.jar";
             "hash" = "sha512-OstKkVcf7BhtZz+RxvEL7TBs3p5gw/sv11xxPH6IQbPDzeOnaNp1MTGv3tWIW6n1lcIpkjQM6sFkepJiUb2EFQ==";
         };
+        _xadw9fbn = {
+            "id" = "xadw9fbn";
+            "file" = "JoinMessagePlus-4.3.2.jar";
+            "hash" = "sha512-T/vMuG6cIeVLbJDIu/fB/qIEbOI50m0koMk2KKXUnP2MsYW7eRwQL/YMtI3F6ZYM6PXXl2/fbg4yJf/jH6IuYA==";
+        };
     in {
         "qjbri1I2" = _qjbri1I2;
         "RjD27a6W" = _RjD27a6W;
@@ -68,6 +73,7 @@ let
         "ZAauEdzP" = _ZAauEdzP;
         "sF7aSezJ" = _sF7aSezJ;
         "I0rQFKQ2" = _I0rQFKQ2;
+        "xadw9fbn" = _xadw9fbn;
         "bukkit-1.21" = _RjD27a6W;
         "spigot-1.21" = _cftKFyAQ;
         "spigot-1.21.1" = _cftKFyAQ;
@@ -94,7 +100,9 @@ let
         "paper-1.21.9" = _sF7aSezJ;
         "paper-1.21.10" = _sF7aSezJ;
         "paper-1.21.11" = _sF7aSezJ;
-        "paper-26.1.2" = _I0rQFKQ2;
+        "paper-26.1.2" = _xadw9fbn;
+        "paper-26.3" = _xadw9fbn;
+        "paper-26.2" = _xadw9fbn;
         "folia-1.21" = _sF7aSezJ;
         "folia-1.21.1" = _sF7aSezJ;
         "folia-1.21.2" = _sF7aSezJ;
@@ -119,6 +127,9 @@ let
         "purpur-1.21.9" = _sF7aSezJ;
         "purpur-1.21.10" = _sF7aSezJ;
         "purpur-1.21.11" = _sF7aSezJ;
+        "purpur-26.1.2" = _xadw9fbn;
+        "purpur-26.3" = _xadw9fbn;
+        "purpur-26.2" = _xadw9fbn;
         "pkg-0.1-CommandTest" = _qjbri1I2;
         "pkg-1.3" = _RjD27a6W;
         "pkg-2.0" = _2bnaDcws;
@@ -128,9 +139,9 @@ let
         "pkg-4.0.0" = _rNcyzlqJ;
         "pkg-4.1.0" = _a5nJ0zBK;
         "pkg-4.2.0" = _ZAauEdzP;
-        "pkg-4.2.1" = _sF7aSezJ;
+        "pkg-4.2.1" = _xadw9fbn;
         "pkg-4.3.1" = _I0rQFKQ2;
-        "default" = _I0rQFKQ2;
+        "default" = _xadw9fbn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jmp";

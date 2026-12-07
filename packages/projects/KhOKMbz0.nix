@@ -21,22 +21,30 @@ let
             "file" = "complete-bone-meal-2.1.2.jar";
             "hash" = "sha512-F3004hMCNMlUjo0c4bbtpbL074Yj/fVbO5s/EPtiTOL1ijA7rbku1OeRmK6epKsM5JSB8Hw/5cCWfKA6FfQeng==";
         };
+        _hf5ePFfd = {
+            "id" = "hf5ePFfd";
+            "file" = "complete-bone-meal-2.2.0.jar";
+            "hash" = "sha512-+nkYQESFloRE2RbDNfxc/loJsa3JtYYUoj+139SgFMhJXrnVya+AQIDQyFgMcbD/etg/lhkjP8S8DC/rPADQpw==";
+        };
     in {
         "A1NwtfVQ" = _A1NwtfVQ;
         "BALV5cFt" = _BALV5cFt;
         "vxDmEHad" = _vxDmEHad;
         "ILDQfXUL" = _ILDQfXUL;
+        "hf5ePFfd" = _hf5ePFfd;
         "fabric-1.19" = _A1NwtfVQ;
         "fabric-1.19.1" = _A1NwtfVQ;
         "fabric-1.19.4" = _BALV5cFt;
         "fabric-1.20" = _vxDmEHad;
         "fabric-1.20.1" = _vxDmEHad;
         "fabric-1.20.4" = _ILDQfXUL;
+        "fabric-26.3" = _hf5ePFfd;
         "pkg-2.0.0+1.19" = _A1NwtfVQ;
         "pkg-2.1.0+1.19.4" = _BALV5cFt;
         "pkg-2.1.1" = _vxDmEHad;
         "pkg-2.1.2" = _ILDQfXUL;
-        "default" = _ILDQfXUL;
+        "pkg-2.2.0" = _hf5ePFfd;
+        "default" = _hf5ePFfd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "complete-bone-meal";

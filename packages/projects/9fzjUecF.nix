@@ -936,6 +936,66 @@ let
             "file" = "BandwidthOptimizer-5.10.33.161-neoforge-26.3.jar";
             "hash" = "sha512-kYFGRtHrHgfUzjyykjYRB+upbAxWBcdKKviIJEjv90ulpH4DiCXAHWZr5KYIlBX2XXL9oKZF/WPr0Q8mzCC1hg==";
         };
+        _TMlYO9Ny = {
+            "id" = "TMlYO9Ny";
+            "file" = "BandwidthOptimizer-5.10.35.170-fabric-1.20.1.jar";
+            "hash" = "sha512-ThaAQwDYawbQjdiOmF3QHhCKm7WXt+5R6fM3Qh7zcS4O2bsCQLWivTq7FNKhbwa8VXFgnoI1Q5oo8Xe/Kr9BjA==";
+        };
+        _p2N04Nk8 = {
+            "id" = "p2N04Nk8";
+            "file" = "BandwidthOptimizer-5.10.35.170-fabric-1.21.1.jar";
+            "hash" = "sha512-m4X6nfxl0gQbm/Hb1DpEKMJuM7XgrTSkfVlORvbXoNZHni8bEfLle34xrU61c+YBbYk9rfBxly023T701gzbLw==";
+        };
+        _6QAzzA4T = {
+            "id" = "6QAzzA4T";
+            "file" = "BandwidthOptimizer-5.10.35.170-fabric-26.1.2.jar";
+            "hash" = "sha512-rKNloOiAy7bBMDjdrC5XbyvUoEPQCPWilWAXjc/272IbZp+U0tIp73oXciD+Y/L6TUUvfM7LFWC4i06m1K11oA==";
+        };
+        _NdDGxMjy = {
+            "id" = "NdDGxMjy";
+            "file" = "BandwidthOptimizer-5.10.35.170-fabric-26.2.jar";
+            "hash" = "sha512-+Af9NyGQQEPb+3xc7CEvYMBdEGsQgHXuy27XwEvClX/j0pCwQ0PJ+tIHZu7UMOBfhNlaYvZRcCOacRBALBgUpg==";
+        };
+        _1hItdkvc = {
+            "id" = "1hItdkvc";
+            "file" = "BandwidthOptimizer-5.10.35.170-fabric-26.3.jar";
+            "hash" = "sha512-cROJ1i600nwS0fSrNZG5F0oeE32HvFhtGImEkjm6BNcAuyVJLCQwbGAraGrLf/yqXzWfrehDPKXq1GHeh/NRrw==";
+        };
+        _B6AjoFz3 = {
+            "id" = "B6AjoFz3";
+            "file" = "BandwidthOptimizer-5.10.35.170-forge-1.18.2.jar";
+            "hash" = "sha512-tgDE6fI9svH/mL3wCN0mKDCgBsc/x8MBeGfwRn/BuXzFneRjGZwh5PPi4ApAjFXYdnlrdCRo48rEmsajSxMXzg==";
+        };
+        _ohTKbLeE = {
+            "id" = "ohTKbLeE";
+            "file" = "BandwidthOptimizer-5.10.35.170-forge-1.19.2.jar";
+            "hash" = "sha512-OvC1sgN08ibC3zd/rmdwaSRCha+GgysD4A7hjP4xpEWNh+yvU99ChqbpW4zwkWPZEAnf10nJbtUaywBd9o4wcw==";
+        };
+        _56eb04UU = {
+            "id" = "56eb04UU";
+            "file" = "BandwidthOptimizer-5.10.35.170-forge-1.20.1.jar";
+            "hash" = "sha512-JBkjSJ4pb15Ktt8jr5WDuDAJAHGrdwDHGDXClJTcYKve0AykFl9bPQ0L3ZwoCK9ekFfpXnUNJMA54huhqBAeIQ==";
+        };
+        _gtpVKf08 = {
+            "id" = "gtpVKf08";
+            "file" = "BandwidthOptimizer-5.10.35.170-neoforge-1.21.1.jar";
+            "hash" = "sha512-dYgngKT5vJmIzsqkgji9gpF+3RlNCgg6C/Z2DrKSD7av2HBd0WeYW4YrK1T9gyQZDyjtcc5SJP2QUOP7chnLtA==";
+        };
+        _F70iP8Au = {
+            "id" = "F70iP8Au";
+            "file" = "BandwidthOptimizer-5.10.35.170-neoforge-26.1.2.jar";
+            "hash" = "sha512-FDlmjx0ZTJ6hP1Uir9zAiGAjUeAzBLM1RfXb/0wJzdowp0pZV+o1jKtiiDMlhqba9HkLEu4TaclbZJPVxRtsQw==";
+        };
+        _sYhacH9N = {
+            "id" = "sYhacH9N";
+            "file" = "BandwidthOptimizer-5.10.35.170-neoforge-26.2.jar";
+            "hash" = "sha512-TxJJ4mnxadCjsrVNL6gcAO2OA1HhSHaA40FYYMNamne5Dy+tZ0R/43iB9Ct2WwNpCInaiZEvTsGruZBngtWzdQ==";
+        };
+        _ZIqg4EPY = {
+            "id" = "ZIqg4EPY";
+            "file" = "BandwidthOptimizer-5.10.35.170-neoforge-26.3.jar";
+            "hash" = "sha512-z7TLxdbg8OuED72l2pJFImLPV5dW+C7ph86UngGQFYu9Lr2z+kM2hQBph/6TJFBxEtkjtriOSJfM0OalalxOqA==";
+        };
     in {
         "ysV5V8I6" = _ysV5V8I6;
         "1dHINxWK" = _1dHINxWK;
@@ -1124,20 +1184,32 @@ let
         "DQXlIeXa" = _DQXlIeXa;
         "6D19aZJZ" = _6D19aZJZ;
         "OWBH2aUM" = _OWBH2aUM;
-        "forge-1.20.1" = _FEgeQmmb;
-        "forge-1.19.2" = _R2aVpTVT;
-        "forge-1.18.2" = _g9kcuflL;
-        "neoforge-1.21.1" = _BPNi5KR4;
-        "neoforge-26.1.2" = _DQXlIeXa;
-        "neoforge-26.2" = _6D19aZJZ;
-        "neoforge-26.3" = _OWBH2aUM;
-        "fabric-1.20.1" = _IeHfGvGB;
-        "fabric-1.21.1" = _IguzSr3p;
-        "fabric-26.1.2" = _l5tEmqp6;
-        "fabric-26.2" = _3lKuIhQn;
-        "fabric-26.3" = _cjoeaTuU;
-        "quilt-1.20.1" = _IeHfGvGB;
-        "quilt-1.21.1" = _IguzSr3p;
+        "TMlYO9Ny" = _TMlYO9Ny;
+        "p2N04Nk8" = _p2N04Nk8;
+        "6QAzzA4T" = _6QAzzA4T;
+        "NdDGxMjy" = _NdDGxMjy;
+        "1hItdkvc" = _1hItdkvc;
+        "B6AjoFz3" = _B6AjoFz3;
+        "ohTKbLeE" = _ohTKbLeE;
+        "56eb04UU" = _56eb04UU;
+        "gtpVKf08" = _gtpVKf08;
+        "F70iP8Au" = _F70iP8Au;
+        "sYhacH9N" = _sYhacH9N;
+        "ZIqg4EPY" = _ZIqg4EPY;
+        "forge-1.20.1" = _56eb04UU;
+        "forge-1.19.2" = _ohTKbLeE;
+        "forge-1.18.2" = _B6AjoFz3;
+        "neoforge-1.21.1" = _gtpVKf08;
+        "neoforge-26.1.2" = _F70iP8Au;
+        "neoforge-26.2" = _sYhacH9N;
+        "neoforge-26.3" = _ZIqg4EPY;
+        "fabric-1.20.1" = _TMlYO9Ny;
+        "fabric-1.21.1" = _p2N04Nk8;
+        "fabric-26.1.2" = _6QAzzA4T;
+        "fabric-26.2" = _NdDGxMjy;
+        "fabric-26.3" = _1hItdkvc;
+        "quilt-1.20.1" = _TMlYO9Ny;
+        "quilt-1.21.1" = _p2N04Nk8;
         "pkg-1.0-SNAPSHOT" = _ysV5V8I6;
         "pkg-1.20.1-1.0-release" = _1dHINxWK;
         "pkg-1.20.1-1.1-release" = _SuMIFFVh;
@@ -1324,7 +1396,19 @@ let
         "pkg-26.1.2-5.10.33.161-neoforge" = _DQXlIeXa;
         "pkg-26.2-5.10.33.161-neoforge" = _6D19aZJZ;
         "pkg-26.3-5.10.33.161-neoforge" = _OWBH2aUM;
-        "default" = _OWBH2aUM;
+        "pkg-1.20.1-5.10.35.170-fabric" = _TMlYO9Ny;
+        "pkg-1.21.1-5.10.35.170-fabric" = _p2N04Nk8;
+        "pkg-26.1.2-5.10.35.170-fabric" = _6QAzzA4T;
+        "pkg-26.2-5.10.35.170-fabric" = _NdDGxMjy;
+        "pkg-26.3-5.10.35.170-fabric" = _1hItdkvc;
+        "pkg-1.18.2-5.10.35.170-forge" = _B6AjoFz3;
+        "pkg-1.19.2-5.10.35.170-forge" = _ohTKbLeE;
+        "pkg-1.20.1-5.10.35.170-forge" = _56eb04UU;
+        "pkg-1.21.1-5.10.35.170-neoforge" = _gtpVKf08;
+        "pkg-26.1.2-5.10.35.170-neoforge" = _F70iP8Au;
+        "pkg-26.2-5.10.35.170-neoforge" = _sYhacH9N;
+        "pkg-26.3-5.10.35.170-neoforge" = _ZIqg4EPY;
+        "default" = _ZIqg4EPY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bandwidthoptimizer";

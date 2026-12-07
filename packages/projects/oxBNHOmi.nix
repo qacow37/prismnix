@@ -461,6 +461,11 @@ let
             "file" = "shippy-ships-1.0.28.3.1-FABRIC-MC-26.2.jar";
             "hash" = "sha512-pUFQt3/N/763DpX5PH+k9MmVU6SRa3kWX2+xKXqcArHsCJMgLsFZ1jTg7C+ldBFfkh0cz6YqmL4xBLC36GyglA==";
         };
+        _BgeQIHNM = {
+            "id" = "BgeQIHNM";
+            "file" = "shippy-ships-1.0.28.3.2-FABRIC-MC-26.2.jar";
+            "hash" = "sha512-vKlH8xaDhOl6lT31SWSM8LmNNoxGg+BGG21pbziF0Z+FgUuMvgJVoZlQmTt0kru3y48JFsX7XvNRvq04rfZMxA==";
+        };
     in {
         "GU9bK0ll" = _GU9bK0ll;
         "ELGpyPLo" = _ELGpyPLo;
@@ -554,11 +559,12 @@ let
         "COK0ZjdF" = _COK0ZjdF;
         "wnCvMsTI" = _wnCvMsTI;
         "FiVcexRH" = _FiVcexRH;
+        "BgeQIHNM" = _BgeQIHNM;
         "fabric-1.20.1" = _J3GaDBjE;
         "fabric-26.1" = _xUjX8S5k;
         "fabric-26.1.1" = _xUjX8S5k;
         "fabric-26.1.2" = _xUjX8S5k;
-        "fabric-26.2" = _FiVcexRH;
+        "fabric-26.2" = _BgeQIHNM;
         "fabric-1.21.1" = _wgMKtIcJ;
         "fabric-1.21.11" = _Wfk5KvZr;
         "fabric-1.21.10" = _AQCZgZyL;
@@ -615,7 +621,8 @@ let
         "pkg-1.0.28.3" = _COK0ZjdF;
         "pkg-1.0.28.4" = _wnCvMsTI;
         "pkg-1.0.28.3.1" = _FiVcexRH;
-        "default" = _FiVcexRH;
+        "pkg-1.0.28.3.2" = _BgeQIHNM;
+        "default" = _BgeQIHNM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shippy-ships";

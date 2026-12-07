@@ -71,6 +71,16 @@ let
             "file" = "waystones-1.0.16.jar";
             "hash" = "sha512-2GIu4XYbKKk5UtpmyqALwHSbBWa2PCKVVh2ncmKxpAtIKmCjC8bvaa5JrhXCZewUrxIsUQdZxwW09rlVLu3FCQ==";
         };
+        _oaFJyZ18 = {
+            "id" = "oaFJyZ18";
+            "file" = "waystones-1.0.17.jar";
+            "hash" = "sha512-Yrb9GFaVgGYa16D9LqCvGFfl4K1UiPx1+MQFzh4huvYK+gO5beAkjCFTTM+p8cAa74vI99Yqp4802VS9A0lIsw==";
+        };
+        _Ic1fDvLl = {
+            "id" = "Ic1fDvLl";
+            "file" = "waystones-1.0.18.jar";
+            "hash" = "sha512-/AEop/l2KongqcQFpGmA7tFjw+3c+GipdFCdQdMhFXQY9ZXBDHhZYo2wFw1lZH7cJ1UVT2djsukeOwxqa2gFdQ==";
+        };
     in {
         "YRUQgmop" = _YRUQgmop;
         "LlluTxJg" = _LlluTxJg;
@@ -86,7 +96,9 @@ let
         "4K9NKFLj" = _4K9NKFLj;
         "y2EXn8rA" = _y2EXn8rA;
         "wP0ACCDs" = _wP0ACCDs;
-        "forge-1.7.10" = _wP0ACCDs;
+        "oaFJyZ18" = _oaFJyZ18;
+        "Ic1fDvLl" = _Ic1fDvLl;
+        "forge-1.7.10" = _Ic1fDvLl;
         "pkg-1.0.3" = _YRUQgmop;
         "pkg-1.0.4" = _LlluTxJg;
         "pkg-1.0.5" = _c7OrIciT;
@@ -101,7 +113,9 @@ let
         "pkg-1.0.14" = _4K9NKFLj;
         "pkg-1.0.15" = _y2EXn8rA;
         "pkg-1.0.16" = _wP0ACCDs;
-        "default" = _wP0ACCDs;
+        "pkg-1.0.17" = _oaFJyZ18;
+        "pkg-1.0.18" = _Ic1fDvLl;
+        "default" = _Ic1fDvLl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "waystones-x";

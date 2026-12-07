@@ -531,6 +531,26 @@ let
             "file" = "AbyssalLib-2.5.0-mc.26.3-alpha.9.jar";
             "hash" = "sha512-flhV4Uu/qSrTN7XQSvUmiE8QBu5mCMdunAMp5pXvG66Yt3DIlur6Bzh5tSLqQ05VL74ZbPFTMe3/OtZIQUwm3g==";
         };
+        _KpSgXmMp = {
+            "id" = "KpSgXmMp";
+            "file" = "AbyssalLib-2.5.0-mc.1.21.11-alpha.10.jar";
+            "hash" = "sha512-VH2YsSHNR94LwtPSIUhmZUFd9XOmy9s6PZbdKfUK/XsMXqcHTlCZy/jx9m3LWprJKoa3n/rC5srl1LhdWRfW/A==";
+        };
+        _7fjeIGQM = {
+            "id" = "7fjeIGQM";
+            "file" = "AbyssalLib-2.5.0-mc.26.1.2-alpha.10.jar";
+            "hash" = "sha512-GdSP6c0771UlPnRJkdK668L9tC4E7D+T+E8x6UU9lpgQ4sHRQ3KqYevWi/sXfHw3ZS95xOSevexYXzgGKGK06Q==";
+        };
+        _IsHj3CO3 = {
+            "id" = "IsHj3CO3";
+            "file" = "AbyssalLib-2.5.0-mc.26.2-alpha.10.jar";
+            "hash" = "sha512-IKCdyEd3iPL+tHdD4bBTQ7qly77CKRhB0XappmYeA5O8rqCHTlUMct197kJjhHM5JTEoVfzaBRUbRoU2enyz6w==";
+        };
+        _Px7Y00p5 = {
+            "id" = "Px7Y00p5";
+            "file" = "AbyssalLib-2.5.0-mc.26.3-alpha.10.jar";
+            "hash" = "sha512-OdhdgLKKb8dS9dz0+ka8BV7hFfIXIC798XQHT3TvU92EAFZn0wN1KAWz3Nt3hGFLG5x9WcMxK+0D71RBl1hjPA==";
+        };
     in {
         "ztJL1Gdr" = _ztJL1Gdr;
         "D1ueJMMT" = _D1ueJMMT;
@@ -638,20 +658,24 @@ let
         "jGwVoh42" = _jGwVoh42;
         "56VGMM4b" = _56VGMM4b;
         "yYm7VOnp" = _yYm7VOnp;
+        "KpSgXmMp" = _KpSgXmMp;
+        "7fjeIGQM" = _7fjeIGQM;
+        "IsHj3CO3" = _IsHj3CO3;
+        "Px7Y00p5" = _Px7Y00p5;
         "paper-1.21.5" = _LQ6uuPyl;
         "paper-1.21.6" = _k7k9TwKA;
         "paper-1.21.7" = _k7k9TwKA;
         "paper-1.21.8" = _k7k9TwKA;
         "paper-1.21.9" = _A77rpRok;
         "paper-1.21.10" = _ej2D71sI;
-        "paper-1.21.11" = _6pVrIj1E;
-        "paper-26.1.2" = _jGwVoh42;
-        "paper-26.2" = _56VGMM4b;
-        "paper-26.3" = _yYm7VOnp;
-        "folia-26.1.2" = _jGwVoh42;
-        "folia-1.21.11" = _6pVrIj1E;
-        "folia-26.2" = _56VGMM4b;
-        "folia-26.3" = _yYm7VOnp;
+        "paper-1.21.11" = _KpSgXmMp;
+        "paper-26.1.2" = _7fjeIGQM;
+        "paper-26.2" = _IsHj3CO3;
+        "paper-26.3" = _Px7Y00p5;
+        "folia-26.1.2" = _7fjeIGQM;
+        "folia-1.21.11" = _KpSgXmMp;
+        "folia-26.2" = _IsHj3CO3;
+        "folia-26.3" = _Px7Y00p5;
         "pkg-1.1.0-mc1.21.5" = _ztJL1Gdr;
         "pkg-1.1.1-mc1.21.5" = _D1ueJMMT;
         "pkg-1.2.1-mc1.21.5" = _w6hKoVCo;
@@ -757,7 +781,11 @@ let
         "pkg-2.5.0-mc.26.1.2-alpha.9" = _jGwVoh42;
         "pkg-2.5.0-mc.26.2-alpha.9" = _56VGMM4b;
         "pkg-2.5.0-mc.26.3-alpha.9" = _yYm7VOnp;
-        "default" = _yYm7VOnp;
+        "pkg-2.5.0-mc.1.21.11-alpha.10" = _KpSgXmMp;
+        "pkg-2.5.0-mc.26.1.2-alpha.10" = _7fjeIGQM;
+        "pkg-2.5.0-mc.26.2-alpha.10" = _IsHj3CO3;
+        "pkg-2.5.0-mc.26.3-alpha.10" = _Px7Y00p5;
+        "default" = _Px7Y00p5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "abyssallib";

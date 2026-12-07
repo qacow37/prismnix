@@ -1071,6 +1071,16 @@ let
             "file" = "modmenu-17.1.0-beta.1.jar";
             "hash" = "sha512-+uZiuWZ7T+jOLVFPZv5WfxsG0Ix7oI18FLj8Qq6km2h3vvRAREOHxCcZKQgu311+OwdjOvY7soFsIP4FK7cg5g==";
         };
+        _5xASz6Ap = {
+            "id" = "5xASz6Ap";
+            "file" = "modmenu-22.0.0-beta.1.jar";
+            "hash" = "sha512-XoqlDPYN92KoguklCaPQxlOAFSFMhcC0q1R5Coy2JJBs/awxwJs6DkYfjAc2SAUT0hdDd0rCGrkR8A0VSWqj3g==";
+        };
+        _zgoBtnjP = {
+            "id" = "zgoBtnjP";
+            "file" = "modmenu-22.0.0-beta.2.jar";
+            "hash" = "sha512-+x2z0WBMvrTmuywwAIigsbRtX1UBNSeYM19X84/yQVj7UlLr4vtuSexOME5KcpOYwmrRSODqkEvgaB5zGcr/ig==";
+        };
     in {
         "M3KFXLhq" = _M3KFXLhq;
         "DgzrfgAZ" = _DgzrfgAZ;
@@ -1286,6 +1296,8 @@ let
         "6Y7arWuG" = _6Y7arWuG;
         "we5pcIec" = _we5pcIec;
         "apQqV0t1" = _apQqV0t1;
+        "5xASz6Ap" = _5xASz6Ap;
+        "zgoBtnjP" = _zgoBtnjP;
         "fabric-1.16.5" = _aShj7736;
         "fabric-1.16.4" = _DgzrfgAZ;
         "fabric-1.15.2" = _3umfHb6R;
@@ -1471,6 +1483,7 @@ let
         "fabric-26.4-snapshot-8" = _mGUdgq3l;
         "fabric-26.4-snapshot-9" = _8weQilqP;
         "fabric-26.4-pre-2" = _ZQG3MOK8;
+        "fabric-26.4-rc-1" = _zgoBtnjP;
         "quilt-1.18.2" = _nVxObSbX;
         "quilt-1.19.1-rc1" = _pnFEFiHq;
         "quilt-1.19.1-pre2" = _ybXxCvz4;
@@ -1620,6 +1633,7 @@ let
         "quilt-26.4-snapshot-8" = _mGUdgq3l;
         "quilt-26.4-snapshot-9" = _8weQilqP;
         "quilt-26.4-pre-2" = _ZQG3MOK8;
+        "quilt-26.4-rc-1" = _zgoBtnjP;
         "pkg-1.14.15" = _M3KFXLhq;
         "pkg-1.15.0" = _DgzrfgAZ;
         "pkg-1.16.0" = _O90fUm3q;
@@ -1834,7 +1848,9 @@ let
         "pkg-20.0.4" = _6Y7arWuG;
         "pkg-18.1.0-beta.1" = _we5pcIec;
         "pkg-17.1.0-beta.1" = _apQqV0t1;
-        "default" = _apQqV0t1;
+        "pkg-22.0.0-beta.1" = _5xASz6Ap;
+        "pkg-22.0.0-beta.2" = _zgoBtnjP;
+        "default" = _zgoBtnjP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modmenu";

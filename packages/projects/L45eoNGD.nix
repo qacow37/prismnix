@@ -381,6 +381,16 @@ let
             "file" = "vesture-1.6.0.jar";
             "hash" = "sha512-560ZfWj5V9t1TbOtCNaPwXKA73t1ijIYDzCzNzYort4Y4uOdJKAaB4I9HzBkBi7jA++zt2HuBMIT0Secr2dNtg==";
         };
+        _VmgyIvhX = {
+            "id" = "VmgyIvhX";
+            "file" = "vesture.zip";
+            "hash" = "sha512-rIfAXcaqDQLg1+3EZbhJDaDD2tpiv+iv1y/LsC9lmBJkxMisWdxTWSx/wWCkyQA30E3tOTtvWyQeFHrVif0NYw==";
+        };
+        _9tJBN0IE = {
+            "id" = "9tJBN0IE";
+            "file" = "vesture-1.7.0.jar";
+            "hash" = "sha512-MKdLIsIKw8TEcKaex+FV4Dwm7M82lpEbBv7b4tmENpNFChDydZR5KnzRk/BMGUmaIPH0blTTAu87U8hZxyqybg==";
+        };
     in {
         "SzBORK8E" = _SzBORK8E;
         "rRzb8Trg" = _rRzb8Trg;
@@ -458,6 +468,8 @@ let
         "u74GVsry" = _u74GVsry;
         "AEZwhKmD" = _AEZwhKmD;
         "qVmqJdkV" = _qVmqJdkV;
+        "VmgyIvhX" = _VmgyIvhX;
+        "9tJBN0IE" = _9tJBN0IE;
         "datapack-1.17" = _6gSZscAJ;
         "datapack-1.17.1" = _6gSZscAJ;
         "datapack-1.18" = _6gSZscAJ;
@@ -477,7 +489,7 @@ let
         "datapack-1.20.6" = _KOjotNDm;
         "datapack-1.21" = _Pe2pPPCG;
         "datapack-1.21.1" = _Qt191Jmg;
-        "datapack-1.21.2" = _AEZwhKmD;
+        "datapack-1.21.2" = _VmgyIvhX;
         "datapack-1.21.3" = _Pzjkiq7f;
         "datapack-1.21.4" = _Zc9fPmXj;
         "fabric-1.17" = _jXaQEro3;
@@ -499,7 +511,7 @@ let
         "fabric-1.20.6" = _Tq62Lu4D;
         "fabric-1.21" = _FYXP0DGf;
         "fabric-1.21.1" = _jJPiG7yK;
-        "fabric-1.21.2" = _qVmqJdkV;
+        "fabric-1.21.2" = _9tJBN0IE;
         "fabric-1.21.3" = _9OghPaK3;
         "fabric-1.21.4" = _upIzvGo7;
         "forge-1.17" = _jXaQEro3;
@@ -521,7 +533,7 @@ let
         "forge-1.20.6" = _Tq62Lu4D;
         "forge-1.21" = _FYXP0DGf;
         "forge-1.21.1" = _jJPiG7yK;
-        "forge-1.21.2" = _qVmqJdkV;
+        "forge-1.21.2" = _9tJBN0IE;
         "forge-1.21.3" = _9OghPaK3;
         "forge-1.21.4" = _upIzvGo7;
         "quilt-1.17" = _jXaQEro3;
@@ -543,11 +555,11 @@ let
         "quilt-1.20.6" = _Tq62Lu4D;
         "quilt-1.21" = _FYXP0DGf;
         "quilt-1.21.1" = _jJPiG7yK;
-        "quilt-1.21.2" = _qVmqJdkV;
+        "quilt-1.21.2" = _9tJBN0IE;
         "quilt-1.21.3" = _9OghPaK3;
         "quilt-1.21.4" = _upIzvGo7;
         "neoforge-1.21.1" = _jJPiG7yK;
-        "neoforge-1.21.2" = _qVmqJdkV;
+        "neoforge-1.21.2" = _9tJBN0IE;
         "neoforge-1.21.3" = _9OghPaK3;
         "neoforge-1.21.4" = _upIzvGo7;
         "pkg-0.0.0" = _SzBORK8E;
@@ -626,7 +638,9 @@ let
         "pkg-1.5.2+mod" = _u74GVsry;
         "pkg-1.6.0" = _AEZwhKmD;
         "pkg-1.6.0+mod" = _qVmqJdkV;
-        "default" = _qVmqJdkV;
+        "pkg-1.7.0" = _VmgyIvhX;
+        "pkg-1.7.0+mod" = _9tJBN0IE;
+        "default" = _9tJBN0IE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vesture";

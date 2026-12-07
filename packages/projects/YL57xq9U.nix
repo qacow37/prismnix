@@ -1216,6 +1216,16 @@ let
             "file" = "iris-neoforge-1.11.7+mc26.3.jar";
             "hash" = "sha512-MCZZ8J5Q0Cps2WB1vpOq3iovnXCa/iHVZGUij7fX9HF1ZuNwKnhyR53y//m3pf9bG2BHzJXgnuYSD61epYV+7A==";
         };
+        _fvZhQOqk = {
+            "id" = "fvZhQOqk";
+            "file" = "iris-fabric-1.12.3+mc26.3.jar";
+            "hash" = "sha512-xsMBfuxs+Ba9ZyOJ0DMvLT+Z9UExqvLAZE0vitySUeY5HQoiKJBdawsCHx3LhO9TKWnsSVslgVAIDL+0BVELOw==";
+        };
+        _FXnlSFOS = {
+            "id" = "FXnlSFOS";
+            "file" = "iris-neoforge-1.12.3+mc26.3.jar";
+            "hash" = "sha512-3bZFrT5DKcxoSD/eK1CFaxZNVs9OmQfp7YexPA51qzoqCI6RVQQIhSE/yuxU1sYApROcozP0REg6rqmYuM5XnA==";
+        };
     in {
         "BKUpdPtO" = _BKUpdPtO;
         "7ULwjID9" = _7ULwjID9;
@@ -1460,6 +1470,8 @@ let
         "6zJsI0eO" = _6zJsI0eO;
         "vTN4NRGW" = _vTN4NRGW;
         "Ag5S66CF" = _Ag5S66CF;
+        "fvZhQOqk" = _fvZhQOqk;
+        "FXnlSFOS" = _FXnlSFOS;
         "fabric-1.16.5" = _1turazSM;
         "fabric-1.17" = _lAEtBzCu;
         "fabric-1.17.1" = _pkGrlTNQ;
@@ -1494,7 +1506,7 @@ let
         "fabric-26.1.1" = _sZbVsl2Q;
         "fabric-26.1.2" = _sZbVsl2Q;
         "fabric-26.2" = _gxZWWnKH;
-        "fabric-26.3" = _vTN4NRGW;
+        "fabric-26.3" = _fvZhQOqk;
         "quilt-1.18.2" = _ogIRhnAJ;
         "quilt-1.17.1" = _pkGrlTNQ;
         "quilt-1.19" = _LgOJIpIS;
@@ -1537,7 +1549,7 @@ let
         "neoforge-26.1.1" = _qE5Y7GrZ;
         "neoforge-26.1.2" = _qE5Y7GrZ;
         "neoforge-26.2" = _k55HdONq;
-        "neoforge-26.3" = _Ag5S66CF;
+        "neoforge-26.3" = _FXnlSFOS;
         "pkg-1.0.0-sodium" = _BKUpdPtO;
         "pkg-mc1.16.5-v1.1.0" = _7ULwjID9;
         "pkg-mc1.17-v1.1.0" = _lQjKfhXZ;
@@ -1781,7 +1793,9 @@ let
         "pkg-1.10.8+1.21.11-neoforge" = _6zJsI0eO;
         "pkg-1.11.7+26.3-fabric" = _vTN4NRGW;
         "pkg-1.11.7+26.3-neoforge" = _Ag5S66CF;
-        "default" = _Ag5S66CF;
+        "pkg-1.12.3+26.3-fabric" = _fvZhQOqk;
+        "pkg-1.12.3+26.3-neoforge" = _FXnlSFOS;
+        "default" = _FXnlSFOS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iris";

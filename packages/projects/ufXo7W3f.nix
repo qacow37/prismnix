@@ -366,6 +366,36 @@ let
             "file" = "chatbox-1.1.6.1beta+1.21-fabric.jar";
             "hash" = "sha512-ZPW9cIheCBgTU7nOY4SQCzM8mrSE6RWskDC6AIk1crPV5oK08tfVvTZyKl652XcjRS05s4eDQ+YW3ulAqZzjlw==";
         };
+        _7Kz9Fivy = {
+            "id" = "7Kz9Fivy";
+            "file" = "chatbox-1.1.6.3+1.20.1-fabric.jar";
+            "hash" = "sha512-eeGPm5X80rCELYWMgFJOL8ZoERvnz6fsGdd3kkg6LCx95ANF2OUFvMhcXUe2fm/Smln2mIZjxpWlguigomsWUA==";
+        };
+        _NgE3w1tu = {
+            "id" = "NgE3w1tu";
+            "file" = "chatbox-1.1.6.3+1.20.1-forge.jar";
+            "hash" = "sha512-WKEAIE3in8hwBgBXEazAXn3IXjLo8nnCuQnqP/XpU9OuLfWq5Dzh/f9y19d28UISmdusvf/mJ9joNnx83WKnFA==";
+        };
+        _GOUC8Iyu = {
+            "id" = "GOUC8Iyu";
+            "file" = "chatbox-1.1.6.3+1.21.1-fabric.jar";
+            "hash" = "sha512-xisDVaUVY/0Ucl958iqwwHXYFHIY3tuLBCSsRKvBWC6zcMBzKccEG5PsdF1imHOfU+e9/VkEhMW4olcobxqp5w==";
+        };
+        _BYf8SWYl = {
+            "id" = "BYf8SWYl";
+            "file" = "chatbox-neoforge-1.21.1-1.1.6.3.jar";
+            "hash" = "sha512-nCJqdDHtM7LkkqSlMj+DquJaOiO9oZjwFyMnNT9iFx85c+TmikxC0VwbLaLTdEFN/ThaRfM2k3aoc7Yccq7FTQ==";
+        };
+        _wjseTkBq = {
+            "id" = "wjseTkBq";
+            "file" = "chatbox-26.1.2-1.1.6.jar";
+            "hash" = "sha512-DnB0T7IchMzRMGltVb9/RAAFcs9Ltxs46OCOgkzWnmbcqQjICxgBNvSw36arfgGERR2D5v+y8qJk3rMhXCwMFQ==";
+        };
+        _ZDWGrptF = {
+            "id" = "ZDWGrptF";
+            "file" = "chatbox-26.3-1.1.6.jar";
+            "hash" = "sha512-Y6KljcinIzJ6Xbsxz0tajt+MFjwm3FPPaWenGXqxo1cNf1fRdI6rdglFPfMvA7qo3XZOXQiSR3L0EtzORIsxyQ==";
+        };
     in {
         "h3TmChmM" = _h3TmChmM;
         "rkmzAshI" = _rkmzAshI;
@@ -440,19 +470,25 @@ let
         "5LtKhdml" = _5LtKhdml;
         "khSCUvOd" = _khSCUvOd;
         "8hMzQVK2" = _8hMzQVK2;
+        "7Kz9Fivy" = _7Kz9Fivy;
+        "NgE3w1tu" = _NgE3w1tu;
+        "GOUC8Iyu" = _GOUC8Iyu;
+        "BYf8SWYl" = _BYf8SWYl;
+        "wjseTkBq" = _wjseTkBq;
+        "ZDWGrptF" = _ZDWGrptF;
         "neoforge-1.21" = _SlRkkPkk;
-        "neoforge-1.21.1" = _2h2O32Ci;
+        "neoforge-1.21.1" = _BYf8SWYl;
         "neoforge-1.21.11" = _G5NzfR95;
-        "neoforge-26.1.2" = _Yq9FO2dP;
-        "neoforge-26.3" = _fmOEfBpD;
+        "neoforge-26.1.2" = _wjseTkBq;
+        "neoforge-26.3" = _ZDWGrptF;
         "fabric-1.21" = _8hMzQVK2;
-        "fabric-1.21.1" = _PLusNlz1;
+        "fabric-1.21.1" = _GOUC8Iyu;
         "fabric-1.21.8" = _VaFVk85c;
-        "fabric-1.20.1" = _5LtKhdml;
+        "fabric-1.20.1" = _7Kz9Fivy;
         "fabric-1.21.11" = _glUuGban;
-        "fabric-26.1.2" = _Yq9FO2dP;
-        "fabric-26.3" = _fmOEfBpD;
-        "forge-1.20.1" = _khSCUvOd;
+        "fabric-26.1.2" = _wjseTkBq;
+        "fabric-26.3" = _ZDWGrptF;
+        "forge-1.20.1" = _NgE3w1tu;
         "pkg-1.0.0" = _h3TmChmM;
         "pkg-1.0.1" = _rkmzAshI;
         "pkg-1.0.2" = _yyAMsZeH;
@@ -514,7 +550,13 @@ let
         "pkg-1.1.6.2beta-fabric-1.20.1" = _5LtKhdml;
         "pkg-1.1.6.2beta-forge-1.20.1" = _khSCUvOd;
         "pkg-1.1.6.2beta-fabric-1.21" = _8hMzQVK2;
-        "default" = _8hMzQVK2;
+        "pkg-1.1.6.3-fabric-1.20.1" = _7Kz9Fivy;
+        "pkg-1.1.6.3-forge-1.20.1" = _NgE3w1tu;
+        "pkg-1.1.6.3-fabric-1.21.1" = _GOUC8Iyu;
+        "pkg-1.1.6.3-neoforge-1.21.1" = _BYf8SWYl;
+        "pkg-1.1.6-26.1.2" = _wjseTkBq;
+        "pkg-1.1.6-26.3" = _ZDWGrptF;
+        "default" = _ZDWGrptF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chatbox";

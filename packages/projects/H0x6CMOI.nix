@@ -31,6 +31,11 @@ let
             "file" = "third-person-maps-1.5.3+1.21.jar";
             "hash" = "sha512-gc1c0N6WRnp0n2xTB+r4h+ouZ6paHX533MnaO3VqCdS8hk2pvDGm3UcYaxZJJC8+UoB6tkboAJabvp6jQA0Svg==";
         };
+        _Vicg9iG3 = {
+            "id" = "Vicg9iG3";
+            "file" = "third-person-maps-1.6.0.jar";
+            "hash" = "sha512-+FkGsP3eJd7lpFV39R7mDUGITMHZ0INIa4c3QO967JNeZ+OUWq9vxIYBlsMrk+cC9dTpUgpq6GqzVpKTCHObBg==";
+        };
     in {
         "lFwTXvSz" = _lFwTXvSz;
         "xKBmvHDS" = _xKBmvHDS;
@@ -38,6 +43,7 @@ let
         "cqgOyDfs" = _cqgOyDfs;
         "R977jWFw" = _R977jWFw;
         "exFMgmLy" = _exFMgmLy;
+        "Vicg9iG3" = _Vicg9iG3;
         "fabric-1.19" = _lFwTXvSz;
         "fabric-1.19.1" = _lFwTXvSz;
         "fabric-1.18" = _xKBmvHDS;
@@ -48,13 +54,15 @@ let
         "fabric-1.20.1" = _cqgOyDfs;
         "fabric-1.20.4" = _R977jWFw;
         "fabric-1.21" = _exFMgmLy;
+        "fabric-26.3" = _Vicg9iG3;
         "pkg-1.4.0+1.19" = _lFwTXvSz;
         "pkg-1.4.0+1.18" = _xKBmvHDS;
         "pkg-1.5.0+1.19.4" = _MSxnvCw5;
         "pkg-1.5.1" = _cqgOyDfs;
         "pkg-1.5.2" = _R977jWFw;
         "pkg-1.5.3" = _exFMgmLy;
-        "default" = _exFMgmLy;
+        "pkg-1.6.0" = _Vicg9iG3;
+        "default" = _Vicg9iG3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "third-person-maps";

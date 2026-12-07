@@ -81,6 +81,26 @@ let
             "file" = "cobblemon-champions-addition-v2.3.1.jar";
             "hash" = "sha512-XBhIz7XOJJ9PsNnug88bTEtXaXuxyjtVsjYKdbjup1DIqRqJxZEnf2aaL000w4/H5tmfb4gSCKGjQB3Rliqo5Q==";
         };
+        _H41OIcCC = {
+            "id" = "H41OIcCC";
+            "file" = "Cobblemon Champions Addition [v.2.4.0].zip";
+            "hash" = "sha512-x4eUkc7bVWGtzovfZXYu/lY4wM3rAyJzKo/aYeOp8Werl0dE+DuZ+G3lYlE6Wf5h4ozMbwXFD9PTO+dr6/VTzQ==";
+        };
+        _yBJo6ewh = {
+            "id" = "yBJo6ewh";
+            "file" = "cobblemon-champions-addition-v2.4.0.jar";
+            "hash" = "sha512-SSukPPOd0Jho7inAVuMzYplzB/Lh9963dQrNLgS5v2/hvzYv1kK+P4QlD9VCE23wfx75VgEw9TiPAyACMO9GYg==";
+        };
+        _JS0GTRkQ = {
+            "id" = "JS0GTRkQ";
+            "file" = "Cobblemon Champions Addition [v.2.4.1].zip";
+            "hash" = "sha512-nk+fcgL7XkGM7xTjC2kBAPyAK5H0roSKR+37m8LYMv46b7iCWcRT3IfuYH41a6ugdKkUpZtPuzf7gmK26GRxKg==";
+        };
+        _od4L93Hf = {
+            "id" = "od4L93Hf";
+            "file" = "cobblemon-champions-addition-v2.4.1.jar";
+            "hash" = "sha512-8JBvmLCnyG6Ftq51XeSsW7e6/hEaLU/5gE2PzfFZThaizw5O67FAWsP5CeXEEX4vRPg9pCN/BBvuyMTfegNwkw==";
+        };
     in {
         "81RsVqKs" = _81RsVqKs;
         "eGFKHWkd" = _eGFKHWkd;
@@ -98,9 +118,13 @@ let
         "mdsOJ0au" = _mdsOJ0au;
         "bDW85uN2" = _bDW85uN2;
         "so8tqfUk" = _so8tqfUk;
-        "datapack-1.21.1" = _bDW85uN2;
-        "fabric-1.21.1" = _so8tqfUk;
-        "neoforge-1.21.1" = _so8tqfUk;
+        "H41OIcCC" = _H41OIcCC;
+        "yBJo6ewh" = _yBJo6ewh;
+        "JS0GTRkQ" = _JS0GTRkQ;
+        "od4L93Hf" = _od4L93Hf;
+        "datapack-1.21.1" = _JS0GTRkQ;
+        "fabric-1.21.1" = _od4L93Hf;
+        "neoforge-1.21.1" = _od4L93Hf;
         "pkg-v1.0" = _81RsVqKs;
         "pkg-v1.1" = _eGFKHWkd;
         "pkg-v1.2" = _kkHlDCfo;
@@ -117,7 +141,11 @@ let
         "pkg-v2.3.0+mod" = _mdsOJ0au;
         "pkg-v2.3.1" = _bDW85uN2;
         "pkg-v2.3.1+mod" = _so8tqfUk;
-        "default" = _so8tqfUk;
+        "pkg-v2.4.0" = _H41OIcCC;
+        "pkg-v2.4.0+mod" = _yBJo6ewh;
+        "pkg-v2.4.1" = _JS0GTRkQ;
+        "pkg-v2.4.1+mod" = _od4L93Hf;
+        "default" = _od4L93Hf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-champions-addition";

@@ -91,6 +91,11 @@ let
             "file" = "butterfly-api-1.4.0+1.21.1.jar";
             "hash" = "sha512-BJbnl/JQol7QIFUon9FrbiNQKKEsJQFYlpDxxejgEqs8fN2hMfN4VgIZoIHj1GeQ+Pwp+Bt7PUx1Tcuc5SQCSQ==";
         };
+        _P7COqzyq = {
+            "id" = "P7COqzyq";
+            "file" = "butterfly-api-1.4.1+1.21.11.jar";
+            "hash" = "sha512-FLz+fiBLgBpu1WGh8RL7BRNUHTKQKc82OkoMSL8dAlvN3zbHhEM6xD4AtUXwNW1Y0EKH1QQh1KCblCG3IIjumA==";
+        };
     in {
         "Vuuc2HCK" = _Vuuc2HCK;
         "K4OEqLfg" = _K4OEqLfg;
@@ -110,9 +115,10 @@ let
         "TXUbY6YC" = _TXUbY6YC;
         "C9LGjkTK" = _C9LGjkTK;
         "5FH16Djg" = _5FH16Djg;
+        "P7COqzyq" = _P7COqzyq;
         "fabric-1.20.1" = _lKk5fTMs;
         "fabric-1.21.1" = _5FH16Djg;
-        "fabric-1.21.11" = _C9LGjkTK;
+        "fabric-1.21.11" = _P7COqzyq;
         "fabric-26.3" = _KrzLmtAb;
         "fabric-26.2" = _Ku3sWUX4;
         "fabric-26.1" = _TXUbY6YC;
@@ -137,7 +143,8 @@ let
         "pkg-1.4.0+26.1" = _TXUbY6YC;
         "pkg-1.4.0+1.21.11" = _C9LGjkTK;
         "pkg-1.4.0+1.21.1" = _5FH16Djg;
-        "default" = _5FH16Djg;
+        "pkg-1.4.1+1.21.11" = _P7COqzyq;
+        "default" = _P7COqzyq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "butterfly-api";

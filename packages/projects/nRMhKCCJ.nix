@@ -41,6 +41,11 @@ let
             "file" = "3D_Dropped_Item-1.5.1.jar";
             "hash" = "sha512-cFgnOWizTRfTcuCe3d7pOn6/0xc63xrdQF6Ysn5NWxSXv3AOzrricVcdVx9RjCG2pGeUm2oylP3LMBYRZ5t3Mw==";
         };
+        _F1kyvkcF = {
+            "id" = "F1kyvkcF";
+            "file" = "3D_Dropped_Item-1.6.jar";
+            "hash" = "sha512-UeG0ScTmYMG3DeTWWv1S0JBdsNi8njeUY5O78nIv8qNWKYPOMESMAf/kn/+64bPwjlYAxDSY9Co/RI2ZYpKWCQ==";
+        };
     in {
         "YJx62ksS" = _YJx62ksS;
         "8aiR7vdZ" = _8aiR7vdZ;
@@ -50,8 +55,9 @@ let
         "ybUHnQsZ" = _ybUHnQsZ;
         "Twx5N2ZW" = _Twx5N2ZW;
         "9Z9DH8BD" = _9Z9DH8BD;
+        "F1kyvkcF" = _F1kyvkcF;
         "fabric-b1.7.3" = _9Z9DH8BD;
-        "babric-b1.7.3" = _9Z9DH8BD;
+        "babric-b1.7.3" = _F1kyvkcF;
         "ornithe-b1.7.3" = _8Fz7VOtF;
         "pkg-1.0.0" = _YJx62ksS;
         "pkg-1.1" = _8aiR7vdZ;
@@ -61,7 +67,8 @@ let
         "pkg-1.4" = _ybUHnQsZ;
         "pkg-1.5" = _Twx5N2ZW;
         "pkg-1.5.1" = _9Z9DH8BD;
-        "default" = _9Z9DH8BD;
+        "pkg-1.6" = _F1kyvkcF;
+        "default" = _F1kyvkcF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "3d-dropped-item-stationapi";

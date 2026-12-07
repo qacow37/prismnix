@@ -561,6 +561,56 @@ let
             "file" = "stasis-1.5.0-1.21.11.jar";
             "hash" = "sha512-imUi/IXHKfhm68GLrxqLg2dIhf46l3kTXCX2076qHLqAESNK3nLHHSrq+2jwpMJ9XtwWjgu6sCH9JQNZojw7dQ==";
         };
+        _LiBKSwRC = {
+            "id" = "LiBKSwRC";
+            "file" = "stasis-1.6.0-26.2.jar";
+            "hash" = "sha512-oOO5zHUU2kgVf+y7KfDCWUB5qUJP4Bks0rAK1J1s7r8kR8OvqAxLw8Tz08h50z3zBONVSA67VMmLNIlRFvseCw==";
+        };
+        _CxYCRpmq = {
+            "id" = "CxYCRpmq";
+            "file" = "stasis-1.6.0-neoforge-26.2.jar";
+            "hash" = "sha512-NRS/BWY67TRcKXfQ3CyUjm4jmkTJK6fY5kXyvDTo1SejmyLVPeDmy7gDXLyIxXtUHTKKbcGoU52VXlmYvAAsDw==";
+        };
+        _wM0jqzYk = {
+            "id" = "wM0jqzYk";
+            "file" = "stasis-1.6.0-26.3.jar";
+            "hash" = "sha512-Q7Uo77tlqViVybIKmak5h7TsFRUh+D3YW//14QgreqPFjN3nAFkvIUE2vX9Q3USJ2Jr6yfO5wljTfj0I3R9G6Q==";
+        };
+        _AnMwzCi9 = {
+            "id" = "AnMwzCi9";
+            "file" = "stasis-1.6.0-neoforge-26.3.jar";
+            "hash" = "sha512-oV1GfIio0WtQsFY5OIisbJkwyCtAsYlRyA3dtcj2WTLEddcBZlwOaOT+Wb+CxteXOIz9eZoZTUob3UDK3om4ZA==";
+        };
+        _JF9vcuhM = {
+            "id" = "JF9vcuhM";
+            "file" = "stasis-1.6.0-1.21.11.jar";
+            "hash" = "sha512-/ZiD1R74uesiGTNw7pitBv+e0VlydVobWpC3mXFbMU8SmWVzis0UiflmmVeCPT4R7TAGyLkIec5KNUql8HR3Fg==";
+        };
+        _LRozBmmE = {
+            "id" = "LRozBmmE";
+            "file" = "stasis-1.6.0-neoforge-1.21.11.jar";
+            "hash" = "sha512-O0yVWUogTw+h0wKATBAqSicWnx4V1mihJxwuRLr6atlOuBOz8YKcSFSu+UKYQJqiYERoOo/oxUnzU+iuUoFxRw==";
+        };
+        _JqmO8hDm = {
+            "id" = "JqmO8hDm";
+            "file" = "stasis-1.6.0-1.21.1.jar";
+            "hash" = "sha512-z3Xq+/bc444FgSZbdzhOWxB0oX50ApLXm4qDAtCiHfuQTluqolDgL7ceEXFbeP/8Bu4+TTk2MPXL72GupTNa+A==";
+        };
+        _UtAe5mhs = {
+            "id" = "UtAe5mhs";
+            "file" = "stasis-1.6.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-3fyDZcGgcfXUNCh8SSr0m5EoHpYe45Jde9uqgdmREuguxJYjxffn8IBXSRI5V/ViigggBdxfFF4j05zbwh5lUg==";
+        };
+        _oKnn0Mfa = {
+            "id" = "oKnn0Mfa";
+            "file" = "stasis-1.6.0-1.20.1.jar";
+            "hash" = "sha512-qKnYB7Js/DrJaCbg1Gb9iXJd0uvmbjc0uSYLVLovJOQJfYvDxGD8rov16ATz+E1nrJ68PX5hjWi5X4BDF3VSWQ==";
+        };
+        _q3WL3nvK = {
+            "id" = "q3WL3nvK";
+            "file" = "stasis-1.6.0-forge-1.20.1.jar";
+            "hash" = "sha512-67de/MBy47CG4N1dKPwU6ZDW1jicJP4bVZmTKtyPkiusg1x+8BmjajeU09UulymkkTBaFXNH0/V4OE88Phrakw==";
+        };
     in {
         "vMQtDBZx" = _vMQtDBZx;
         "ZbrRz25T" = _ZbrRz25T;
@@ -674,11 +724,26 @@ let
         "o9ob5LfP" = _o9ob5LfP;
         "KgZXZhWX" = _KgZXZhWX;
         "nEm6o3xC" = _nEm6o3xC;
-        "fabric-1.21.1" = _KgZXZhWX;
-        "fabric-1.20.1" = _o9ob5LfP;
-        "fabric-1.21.11" = _nEm6o3xC;
-        "fabric-26.2" = _88Gt4zFv;
-        "fabric-26.3" = _2OdSatT1;
+        "LiBKSwRC" = _LiBKSwRC;
+        "CxYCRpmq" = _CxYCRpmq;
+        "wM0jqzYk" = _wM0jqzYk;
+        "AnMwzCi9" = _AnMwzCi9;
+        "JF9vcuhM" = _JF9vcuhM;
+        "LRozBmmE" = _LRozBmmE;
+        "JqmO8hDm" = _JqmO8hDm;
+        "UtAe5mhs" = _UtAe5mhs;
+        "oKnn0Mfa" = _oKnn0Mfa;
+        "q3WL3nvK" = _q3WL3nvK;
+        "fabric-1.21.1" = _JqmO8hDm;
+        "fabric-1.20.1" = _oKnn0Mfa;
+        "fabric-1.21.11" = _JF9vcuhM;
+        "fabric-26.2" = _LiBKSwRC;
+        "fabric-26.3" = _wM0jqzYk;
+        "neoforge-26.2" = _CxYCRpmq;
+        "neoforge-26.3" = _AnMwzCi9;
+        "neoforge-1.21.11" = _LRozBmmE;
+        "neoforge-1.21.1" = _UtAe5mhs;
+        "forge-1.20.1" = _q3WL3nvK;
         "pkg-1.0.0" = _vMQtDBZx;
         "pkg-1.0.1" = _ZbrRz25T;
         "pkg-1.0.2" = _MHhCEOFW;
@@ -709,7 +774,8 @@ let
         "pkg-1.4.0" = _kLQO5uGQ;
         "pkg-1.4.1" = _H5g8Im46;
         "pkg-1.5.0" = _nEm6o3xC;
-        "default" = _nEm6o3xC;
+        "pkg-1.6.0" = _q3WL3nvK;
+        "default" = _q3WL3nvK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stasis-paradox";

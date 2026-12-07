@@ -821,6 +821,16 @@ let
             "file" = "photon-neoforge-1.21.1-2.2.11.a-all.jar";
             "hash" = "sha512-yrLQ/vYF4q6CVy4hFI5/4EQg1B1Lg0wgzFfx9YLeAnNJNvDLnRewfDOeYJvGo23tihfBomFPl8SgzNy8l9j04g==";
         };
+        _Q51tA6I7 = {
+            "id" = "Q51tA6I7";
+            "file" = "photon-neoforge-1.21.1-2.2.12-all.jar";
+            "hash" = "sha512-24hXD/Qn5ANhKyK7ZN7Me0dW0Ideq7zxg9T5vkpeXAasWb7CqDH2cL6wzG4+faWkyhpx92/vW7FsrAm7hQd+iA==";
+        };
+        _XF9nsjgZ = {
+            "id" = "XF9nsjgZ";
+            "file" = "photon-neoforge-26.1-26.1.2.12.jar";
+            "hash" = "sha512-10CrbcxMxgl7iDNOmeOWlYarRVHBkm8sp2t3a7zgkQtfDoMlf3KGNQOnsamPps00rIT4FHX3hCOzDNVv/9sPMA==";
+        };
     in {
         "AO2V8RIM" = _AO2V8RIM;
         "hsrVC3BW" = _hsrVC3BW;
@@ -986,6 +996,8 @@ let
         "KD1LZvgX" = _KD1LZvgX;
         "GSmDTZlz" = _GSmDTZlz;
         "AuO2sGZM" = _AuO2sGZM;
+        "Q51tA6I7" = _Q51tA6I7;
+        "XF9nsjgZ" = _XF9nsjgZ;
         "fabric-1.19.2" = _WhImODOk;
         "fabric-1.19.4" = _EONlDMwk;
         "fabric-1.20" = _BRYoOoZK;
@@ -994,10 +1006,10 @@ let
         "forge-1.19.4" = _hFCJMspl;
         "forge-1.20" = _2U9ouggL;
         "forge-1.20.1" = _a7chTVuf;
-        "neoforge-1.21" = _AuO2sGZM;
-        "neoforge-1.21.1" = _AuO2sGZM;
-        "neoforge-26.1.1" = _wRYu021a;
-        "neoforge-26.1.2" = _wRYu021a;
+        "neoforge-1.21" = _Q51tA6I7;
+        "neoforge-1.21.1" = _Q51tA6I7;
+        "neoforge-26.1.1" = _XF9nsjgZ;
+        "neoforge-26.1.2" = _XF9nsjgZ;
         "neoforge-26.2" = _KD1LZvgX;
         "neoforge-26.3" = _GSmDTZlz;
         "pkg-1.0.0" = _hsrVC3BW;
@@ -1155,7 +1167,9 @@ let
         "pkg-mc26.2-26.2.2.11-neoforge" = _KD1LZvgX;
         "pkg-mc26.3-26.3.2.11-neoforge" = _GSmDTZlz;
         "pkg-mc1.21.1-2.2.11.a-neoforge" = _AuO2sGZM;
-        "default" = _AuO2sGZM;
+        "pkg-mc1.21.1-2.2.12-neoforge" = _Q51tA6I7;
+        "pkg-mc26.1.x-26.1.2.12-neoforge" = _XF9nsjgZ;
+        "default" = _XF9nsjgZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "photon-editor";

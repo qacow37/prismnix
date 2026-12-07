@@ -161,6 +161,16 @@ let
             "file" = "decorationx_christmas-1.2.0+fabric-1.20.1.jar";
             "hash" = "sha512-BenseWtCToDdwxIqG/oWcNXofY0WreYpdNuZOE3DEbex9CZ0eVcAMoi7eovyNzHyYZZUfAfrruJ7pHUfSMNnTw==";
         };
+        _lWa1Dvbr = {
+            "id" = "lWa1Dvbr";
+            "file" = "decorationx_christmas-1.2.1+neoforge-26.3.jar";
+            "hash" = "sha512-eMcNUifqIIXRqw9U7H9W/1KybLmlZBPmCtFMeGa3QnpxbWCwqvfmVhlTOhk8sfetTR2ZJp6FPS2BnWrKn8FyTw==";
+        };
+        _XruYynnj = {
+            "id" = "XruYynnj";
+            "file" = "decorationx_christmas-1.2.1+fabric-26.3.jar";
+            "hash" = "sha512-fI85CVCxESoxxeZbnG9ZMZzj5+RXs97AH5CrbfZO8DlYCKmw+MCgkHwydFOVgtLI/GT5DduaeSrDq0l9b+NboA==";
+        };
     in {
         "9cS88iGs" = _9cS88iGs;
         "WL0LfMR9" = _WL0LfMR9;
@@ -194,10 +204,12 @@ let
         "x4Ae7Pw7" = _x4Ae7Pw7;
         "hiQn4pGc" = _hiQn4pGc;
         "O5fdVq64" = _O5fdVq64;
-        "fabric-26.3" = _x4Ae7Pw7;
+        "lWa1Dvbr" = _lWa1Dvbr;
+        "XruYynnj" = _XruYynnj;
+        "fabric-26.3" = _XruYynnj;
         "fabric-1.21.1" = _hiQn4pGc;
         "fabric-1.20.1" = _O5fdVq64;
-        "neoforge-26.3" = _fegeghAY;
+        "neoforge-26.3" = _lWa1Dvbr;
         "neoforge-1.21.1" = _tQqbG4CW;
         "quilt-26.3" = _uy11E1AJ;
         "quilt-1.21.1" = _mLC09S3e;
@@ -235,7 +247,9 @@ let
         "pkg-1.2.0+fabric-26.3" = _x4Ae7Pw7;
         "pkg-1.2.0+fabric-1.21.1" = _hiQn4pGc;
         "pkg-1.2.0+fabric-1.20.1" = _O5fdVq64;
-        "default" = _O5fdVq64;
+        "pkg-1.2.1+neoforge-26.3" = _lWa1Dvbr;
+        "pkg-1.2.1+fabric-26.3" = _XruYynnj;
+        "default" = _XruYynnj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "decorationx-christmas";

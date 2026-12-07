@@ -46,6 +46,11 @@ let
             "file" = "HyShaders Fantasy.zip";
             "hash" = "sha512-LkfuKx2bGBep1t5WQb3B+WDWy5yUlLB3AyihbVbVG2qR9j7cXBxjaknMG7XPNECwV7f2QfMZWZdoqrfXrLoqJg==";
         };
+        _1I3Rx5Hu = {
+            "id" = "1I3Rx5Hu";
+            "file" = "HyShadersFantasy.zip";
+            "hash" = "sha512-tTCd/MDYroO9biwrO3zTybpQsu9takjEoIDzIOSYnY0UhBSBlrbNdoqoHdB+JVSxT4VM1YPBx3Ts6rfhcCzjCA==";
+        };
     in {
         "rEFuPSay" = _rEFuPSay;
         "pQEmaHd2" = _pQEmaHd2;
@@ -56,6 +61,7 @@ let
         "9RzwK0WQ" = _9RzwK0WQ;
         "RK3ZrNkH" = _RK3ZrNkH;
         "ETtf2JC5" = _ETtf2JC5;
+        "1I3Rx5Hu" = _1I3Rx5Hu;
         "iris-1.16" = _ETtf2JC5;
         "iris-1.21.9" = _rEFuPSay;
         "iris-1.21.11" = _ETtf2JC5;
@@ -65,8 +71,9 @@ let
         "iris-1.21" = _ETtf2JC5;
         "iris-1.16.5" = _p1Aykt9F;
         "iris-1.17" = _ETtf2JC5;
-        "iris-1.18" = _ETtf2JC5;
+        "iris-1.18" = _1I3Rx5Hu;
         "iris-1.19" = _ETtf2JC5;
+        "iris-26.3" = _1I3Rx5Hu;
         "optifine-1.20" = _ETtf2JC5;
         "optifine-1.21.1" = _ETtf2JC5;
         "optifine-1.21.11" = _ETtf2JC5;
@@ -77,14 +84,14 @@ let
         "optifine-1.18" = _ETtf2JC5;
         "optifine-1.19" = _ETtf2JC5;
         "pkg-1.0" = _rEFuPSay;
-        "pkg-2.0" = _pQEmaHd2;
+        "pkg-2.0" = _1I3Rx5Hu;
         "pkg-2.1" = _XajRIYhT;
         "pkg-2.2" = _yfbgJfvJ;
         "pkg-2.3" = _p1Aykt9F;
         "pkg-3.0" = _9RzwK0WQ;
         "pkg-4.0" = _RK3ZrNkH;
         "pkg-5.0" = _ETtf2JC5;
-        "default" = _ETtf2JC5;
+        "default" = _1I3Rx5Hu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hyshaders-fantasy";

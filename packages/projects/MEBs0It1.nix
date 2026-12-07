@@ -31,6 +31,16 @@ let
             "file" = "smoothcreeper-1.0.2+mc26.1.jar";
             "hash" = "sha512-oFiqc+hscJlvQE7ZlIOErhLKOU71MlEz6M689HnwhcpaGaAjhqKUld5Hnm12j8l2NooSANmZrPur0SjAb+/V5w==";
         };
+        _K6p1uT92 = {
+            "id" = "K6p1uT92";
+            "file" = "smoothcreeper-1.0.3+mc26.1.2.jar";
+            "hash" = "sha512-geGp/Mbfj7CIBOCdS0BRtiFPg/QxVX9vrvLxVdFEIv/NFaY6NCOgQqKcgSWzEaFhot5J2yF1hPimixpceLZj0Q==";
+        };
+        _54VSKibT = {
+            "id" = "54VSKibT";
+            "file" = "smoothcreeper-1.0.3+mc26.4.jar";
+            "hash" = "sha512-MZKvypnd2VtEiPLw7q2GL76a8VQKfWRwTBKIB0B3oJEnBQzkqRx9YHiWXL8827pfa22h3hPt8HJ4BAjhglgz4g==";
+        };
     in {
         "MZb8UP3Q" = _MZb8UP3Q;
         "sRQBe7bw" = _sRQBe7bw;
@@ -38,22 +48,28 @@ let
         "nvX5N97X" = _nvX5N97X;
         "e0uuRVQ3" = _e0uuRVQ3;
         "jQ4zE4E3" = _jQ4zE4E3;
+        "K6p1uT92" = _K6p1uT92;
+        "54VSKibT" = _54VSKibT;
         "fabric-1.21.9" = _MZb8UP3Q;
         "fabric-1.21.10" = _5bH5tF6T;
         "fabric-1.21" = _nvX5N97X;
         "fabric-1.21.1" = _nvX5N97X;
         "fabric-1.21.11" = _e0uuRVQ3;
-        "fabric-26.1" = _jQ4zE4E3;
-        "fabric-26.1.1" = _jQ4zE4E3;
-        "fabric-26.1.2" = _jQ4zE4E3;
-        "fabric-26.2" = _jQ4zE4E3;
+        "fabric-26.1" = _K6p1uT92;
+        "fabric-26.1.1" = _K6p1uT92;
+        "fabric-26.1.2" = _K6p1uT92;
+        "fabric-26.2" = _K6p1uT92;
+        "fabric-26.3" = _K6p1uT92;
+        "fabric-26.4-rc-1" = _54VSKibT;
         "pkg-1.0.0+mc1.21.10" = _MZb8UP3Q;
         "pkg-1.0.0+mc1.21.1" = _sRQBe7bw;
         "pkg-1.0.1+mc1.21.10" = _5bH5tF6T;
         "pkg-1.0.1+mc1.21.1" = _nvX5N97X;
         "pkg-1.0.1+mc1.21.11" = _e0uuRVQ3;
         "pkg-1.0.2+mc26.1" = _jQ4zE4E3;
-        "default" = _jQ4zE4E3;
+        "pkg-1.0.3+mc26.1.2" = _K6p1uT92;
+        "pkg-1.0.3+mc26.4" = _54VSKibT;
+        "default" = _54VSKibT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-creeper";

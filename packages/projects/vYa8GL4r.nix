@@ -276,6 +276,11 @@ let
             "file" = "ImmersiveGeology-0.9.3-patch-2-b5839.jar";
             "hash" = "sha512-aH03o/pgg41xkc+lj4oJd6C682SVGdRd9zAjqWuU40jEqqVx64mCRqJJSObYuaAWmzq+wur7sFRq0sdWqVJUXQ==";
         };
+        _ABlWvHTv = {
+            "id" = "ABlWvHTv";
+            "file" = "ImmersiveGeology-0.9.3-patch-3-b5845.jar";
+            "hash" = "sha512-ohtMLpq6IQb53Ngfu44vfp/OWuUQc9p7RycnB3ryEK8b/Xar6UC/gtXF3UpcHmhELHKyaE5A4SSXpi5XJkMuJw==";
+        };
     in {
         "L1oJmZs1" = _L1oJmZs1;
         "27Ra7fe9" = _27Ra7fe9;
@@ -332,8 +337,9 @@ let
         "McrQCnkL" = _McrQCnkL;
         "uXrHlVjT" = _uXrHlVjT;
         "7AIsTVuU" = _7AIsTVuU;
+        "ABlWvHTv" = _ABlWvHTv;
         "forge-1.16.5" = _ii8YKUMW;
-        "forge-1.20.1" = _7AIsTVuU;
+        "forge-1.20.1" = _ABlWvHTv;
         "neoforge-1.20.1" = _grTcz9Nx;
         "neoforge-1.21.1" = _5aLa4sNz;
         "pkg-1.16.5-1.0.8" = _L1oJmZs1;
@@ -391,7 +397,8 @@ let
         "pkg-0.9.3-b5809" = _McrQCnkL;
         "pkg-0.9.3-patch-1-b5832" = _uXrHlVjT;
         "pkg-0.9.3-patch-2-b5839" = _7AIsTVuU;
-        "default" = _7AIsTVuU;
+        "pkg-0.9.3-patch-3-b5845" = _ABlWvHTv;
+        "default" = _ABlWvHTv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-geology";

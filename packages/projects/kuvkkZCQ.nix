@@ -236,6 +236,16 @@ let
             "file" = "immersive_snow_reloaded-neoforge-1.2.7+1.21.1.jar";
             "hash" = "sha512-6aYBdURLWTqrSeoK0o9RQsOkO1igLYGdruEvwxbi0eU9e0vi8SF/FDz49AeLszu91dfAAMsR3p+FU9mWfRPh+A==";
         };
+        _Vi4MPyfD = {
+            "id" = "Vi4MPyfD";
+            "file" = "immersive_seasons-fabric-3.0.0+26.1.jar";
+            "hash" = "sha512-AMj+PAn/fLKAkwlr3BHcrozXrcQUD+TBuEFTg9PXNBufd6m0USVDNUqzHnGf9D9kcN8OSLZzORM51tP8wZFXrA==";
+        };
+        _2uIQWldF = {
+            "id" = "2uIQWldF";
+            "file" = "immersive_seasons-neoforge-3.0.0+26.1.jar";
+            "hash" = "sha512-DreNy0qXBfUEMxUOlBE/dC9yU9kTjqEmR4IiM+77xyq23unFkDjXH0Xt3zFAPK/uo7j0ldcW4zd2V4Z6OjANvw==";
+        };
     in {
         "hDnHoWME" = _hDnHoWME;
         "38PL5pJh" = _38PL5pJh;
@@ -284,23 +294,25 @@ let
         "LryUBW3x" = _LryUBW3x;
         "m7H301hF" = _m7H301hF;
         "DIsjHadH" = _DIsjHadH;
+        "Vi4MPyfD" = _Vi4MPyfD;
+        "2uIQWldF" = _2uIQWldF;
         "fabric-1.21.1" = _m7H301hF;
-        "fabric-26.1" = _xah4Wcon;
-        "fabric-26.1.1" = _xah4Wcon;
-        "fabric-26.1.2" = _xah4Wcon;
+        "fabric-26.1" = _Vi4MPyfD;
+        "fabric-26.1.1" = _Vi4MPyfD;
+        "fabric-26.1.2" = _Vi4MPyfD;
         "fabric-1.21.10" = _6Ng1cwRm;
         "fabric-1.21.11" = _6Ng1cwRm;
-        "fabric-26.2" = _xah4Wcon;
+        "fabric-26.2" = _Vi4MPyfD;
         "fabric-1.20.1" = _SALI6glK;
-        "fabric-26.3" = _xah4Wcon;
+        "fabric-26.3" = _Vi4MPyfD;
         "neoforge-1.21.1" = _DIsjHadH;
-        "neoforge-26.1" = _LryUBW3x;
-        "neoforge-26.1.1" = _LryUBW3x;
-        "neoforge-26.1.2" = _LryUBW3x;
+        "neoforge-26.1" = _2uIQWldF;
+        "neoforge-26.1.1" = _2uIQWldF;
+        "neoforge-26.1.2" = _2uIQWldF;
         "neoforge-1.21.10" = _nv2pmW4g;
         "neoforge-1.21.11" = _czWv4LKi;
-        "neoforge-26.2" = _LryUBW3x;
-        "neoforge-26.3" = _LryUBW3x;
+        "neoforge-26.2" = _2uIQWldF;
+        "neoforge-26.3" = _2uIQWldF;
         "forge-1.20.1" = _L20O5GPX;
         "pkg-1.0.0+1.21.1-fabric" = _hDnHoWME;
         "pkg-1.0.0+1.21.1-neoforge" = _38PL5pJh;
@@ -348,7 +360,9 @@ let
         "pkg-2.3.1+26.1-neoforge" = _LryUBW3x;
         "pkg-1.2.7+1.21.1-fabric" = _m7H301hF;
         "pkg-1.2.7+1.21.1-neoforge" = _DIsjHadH;
-        "default" = _DIsjHadH;
+        "pkg-3.0.0+26.1-fabric" = _Vi4MPyfD;
+        "pkg-3.0.0+26.1-neoforge" = _2uIQWldF;
+        "default" = _2uIQWldF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-snow-reloaded";

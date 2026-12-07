@@ -136,6 +136,16 @@ let
             "file" = "CobbleSpawnAlertReforged-neoforge-1.21.1-3.0.0.jar";
             "hash" = "sha512-6X4On13I06W0LTcUUGZ8TUhdSFdkIUv/7U3K+FwG917jG+XXHmIXAXOM5bL2hqE4toXgWUTfG1+QEd7ob8rR+w==";
         };
+        _TaxlondE = {
+            "id" = "TaxlondE";
+            "file" = "CobbleSpawnAlertReforged-fabric-1.21.1-3.1.0.jar";
+            "hash" = "sha512-5D2VATD275yiw5IcVeWeqyGQCuI9huM9T7fCnDAD4AeJlBSUiCwRdnXJ5tw9WkTx0NHGB9B9OcPvQI3rfkTZXQ==";
+        };
+        _e5ATEo3v = {
+            "id" = "e5ATEo3v";
+            "file" = "CobbleSpawnAlertReforged-neoforge-1.21.1-3.1.0.jar";
+            "hash" = "sha512-XusFQetqVd7SIfLNXaiJlMriAMQdICzby6aQk+d5P5oPWV0v5Rf3oALinVqoeUnWbvVqGQEs6W2a1mE5P4xpzQ==";
+        };
     in {
         "15IFVunD" = _15IFVunD;
         "dVgCxIUI" = _dVgCxIUI;
@@ -164,8 +174,10 @@ let
         "FocQF1DJ" = _FocQF1DJ;
         "uFR2fwzJ" = _uFR2fwzJ;
         "BAhmfsPE" = _BAhmfsPE;
-        "fabric-1.21.1" = _uFR2fwzJ;
-        "neoforge-1.21.1" = _BAhmfsPE;
+        "TaxlondE" = _TaxlondE;
+        "e5ATEo3v" = _e5ATEo3v;
+        "fabric-1.21.1" = _TaxlondE;
+        "neoforge-1.21.1" = _e5ATEo3v;
         "pkg-1.0.0" = _15IFVunD;
         "pkg-1.4.0" = _ueAG21Nk;
         "pkg-1.4.1" = _NbhoB2P8;
@@ -188,7 +200,8 @@ let
         "pkg-2.9.0" = _XD0insvd;
         "pkg-2.9.1" = _FocQF1DJ;
         "pkg-3.0.0" = _BAhmfsPE;
-        "default" = _BAhmfsPE;
+        "pkg-3.1.0" = _e5ATEo3v;
+        "default" = _e5ATEo3v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblespawnalert-reforged";

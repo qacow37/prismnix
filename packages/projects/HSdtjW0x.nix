@@ -61,6 +61,11 @@ let
             "file" = "pillagersplus-6.0.7-neoforge-1.21.1.jar";
             "hash" = "sha512-zMAsi9MyQidpL4nAP+LK2W11WotK5JV8n6oMeFsyW/Dn0mxVWeYgpjESa3VVhlyUftvIEEafxSCGJOynX8Zxig==";
         };
+        _WdUxuSuN = {
+            "id" = "WdUxuSuN";
+            "file" = "pillagersplus-6.0.7-fabric-1.20.1.jar";
+            "hash" = "sha512-mB19Ag1DT8dWRaNxsm+YUd0Hb+XU84/MAA4VKHfNtzTmUwx0+v1V/Mecvj2UxcL8YWhaEavf4QOio00nQvLnvQ==";
+        };
     in {
         "U3esjD8f" = _U3esjD8f;
         "Js7zOhdP" = _Js7zOhdP;
@@ -74,9 +79,11 @@ let
         "TV0E9R3y" = _TV0E9R3y;
         "msal6daB" = _msal6daB;
         "zISTOiDq" = _zISTOiDq;
+        "WdUxuSuN" = _WdUxuSuN;
         "forge-1.20.1" = _nuJZ4bxl;
         "forge-1.21.1" = _msal6daB;
         "fabric-1.21.1" = _TV0E9R3y;
+        "fabric-1.20.1" = _WdUxuSuN;
         "neoforge-1.21.1" = _zISTOiDq;
         "pkg-1.0.0" = _U3esjD8f;
         "pkg-4.0.1" = _Js7zOhdP;
@@ -85,8 +92,8 @@ let
         "pkg-6.0.4" = _30jDMDK8;
         "pkg-6.0.5" = _obO1jiKa;
         "pkg-6.0.6" = _VCuWobn8;
-        "pkg-6.0.7" = _zISTOiDq;
-        "default" = _zISTOiDq;
+        "pkg-6.0.7" = _WdUxuSuN;
+        "default" = _WdUxuSuN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pillagersplus";

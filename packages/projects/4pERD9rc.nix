@@ -21,18 +21,24 @@ let
             "file" = "memguard-1.0.4.jar";
             "hash" = "sha512-iQlXjTKa4f9x+OTPdr7LSXokEDbrGudTS/rWtsNDSXYZnwq09xJTc2VhRYz08574zU1m2lIqT1ooysCGou0vqA==";
         };
+        _yHe7ZeIv = {
+            "id" = "yHe7ZeIv";
+            "file" = "memguard-forge-1.20.1-1.0.5.jar";
+            "hash" = "sha512-LNEUVSutro4Kzsj+7588LBf0qZLlfVBWpABvO0+Imsdtbw16hgXVN3CNMSBt4IAF60q+bOudUxu4Ya+8aACC2A==";
+        };
     in {
         "HxMLouP5" = _HxMLouP5;
         "5OosQdAC" = _5OosQdAC;
         "aTL2KGQS" = _aTL2KGQS;
         "x9wt6S1w" = _x9wt6S1w;
-        "forge-1.20" = _HxMLouP5;
-        "forge-1.20.1" = _HxMLouP5;
-        "forge-1.20.2" = _HxMLouP5;
-        "forge-1.20.3" = _HxMLouP5;
-        "forge-1.20.4" = _HxMLouP5;
-        "forge-1.20.5" = _HxMLouP5;
-        "forge-1.20.6" = _HxMLouP5;
+        "yHe7ZeIv" = _yHe7ZeIv;
+        "forge-1.20" = _yHe7ZeIv;
+        "forge-1.20.1" = _yHe7ZeIv;
+        "forge-1.20.2" = _yHe7ZeIv;
+        "forge-1.20.3" = _yHe7ZeIv;
+        "forge-1.20.4" = _yHe7ZeIv;
+        "forge-1.20.5" = _yHe7ZeIv;
+        "forge-1.20.6" = _yHe7ZeIv;
         "neoforge-1.21" = _5OosQdAC;
         "neoforge-1.21.1" = _x9wt6S1w;
         "neoforge-1.21.2" = _5OosQdAC;
@@ -59,7 +65,8 @@ let
         "pkg-1.0.3" = _HxMLouP5;
         "pkg-1.0.2" = _aTL2KGQS;
         "pkg-1.0.4" = _x9wt6S1w;
-        "default" = _x9wt6S1w;
+        "pkg-1.0.5" = _yHe7ZeIv;
+        "default" = _yHe7ZeIv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "memguard";

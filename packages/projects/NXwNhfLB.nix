@@ -46,6 +46,11 @@ let
             "file" = "Twilight-Forms_v4.0.jar";
             "hash" = "sha512-A39USBIHVYmXdR1Zj+3aK8TpPAaUHrZmMe79Wq3ZpZSlLDS6hXBseX1UO385Ig7DZjtx5egExZS0+GwuRcC6aA==";
         };
+        _pmUkMn5D = {
+            "id" = "pmUkMn5D";
+            "file" = "Twilight-Forms_v4.1.jar";
+            "hash" = "sha512-72qgvLAqHS6IrsgtxqIQVtRHXaeKykR0ZqNHtj7cZh5g8FhVJW4D4SDO3KEwYN3bSChpFjF1yp9Oc1LHtQ+x1A==";
+        };
     in {
         "N5zsLPh9" = _N5zsLPh9;
         "jNuRoZR2" = _jNuRoZR2;
@@ -56,11 +61,13 @@ let
         "qBru0wQd" = _qBru0wQd;
         "G1VMF5by" = _G1VMF5by;
         "3gSJRXZF" = _3gSJRXZF;
+        "pmUkMn5D" = _pmUkMn5D;
         "datapack-1.20.1" = _2NvQTV14;
         "datapack-1.21.1" = _qBru0wQd;
         "datapack-1.21" = _G1VMF5by;
         "neoforge-1.21" = _3gSJRXZF;
-        "neoforge-1.21.1" = _3gSJRXZF;
+        "neoforge-1.21.1" = _pmUkMn5D;
+        "fabric-1.21.1" = _pmUkMn5D;
         "pkg-1.0" = _N5zsLPh9;
         "pkg-1.1" = _jNuRoZR2;
         "pkg-2.0" = _tQ5eudkY;
@@ -70,7 +77,8 @@ let
         "pkg-3.2" = _qBru0wQd;
         "pkg-3.3" = _G1VMF5by;
         "pkg-4.0" = _3gSJRXZF;
-        "default" = _3gSJRXZF;
+        "pkg-4.1" = _pmUkMn5D;
+        "default" = _pmUkMn5D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "twilight-forest-forms-cobblemon";
