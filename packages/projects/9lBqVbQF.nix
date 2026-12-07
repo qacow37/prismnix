@@ -461,6 +461,21 @@ let
             "file" = "SBO-0.8.1-beta.3+26.3-fabric.jar";
             "hash" = "sha512-P2HJqTTol4s/ZS3wXM3AHjRgZhkXvj5Lhg+8j5ROAJODuwiemEG2ITfZLVtm3ybmWY8apXaHWPxejC0DEY/JcA==";
         };
+        _vJwDPdbI = {
+            "id" = "vJwDPdbI";
+            "file" = "SBO-0.8.1-beta.4+26.1.2-fabric.jar";
+            "hash" = "sha512-RfA5qp4F150vvt95xHpM+FprGd3xoKsi5H1z//zLeqgnoZmTalTzbrmjRcvjh+0CbSwa5RgJWl9miAcn+zpBog==";
+        };
+        _osjZN3Nm = {
+            "id" = "osjZN3Nm";
+            "file" = "SBO-0.8.1-beta.4+26.2-fabric.jar";
+            "hash" = "sha512-/KGHZd0Zg+uwgargCs97revp/R29gxg6z6IlTCSATvNjaN2YMF5CT+/QNIH/z7yaoDEWG0xOhViy0kYPr+6Hug==";
+        };
+        _g8fNR8LC = {
+            "id" = "g8fNR8LC";
+            "file" = "SBO-0.8.1-beta.4+26.3-fabric.jar";
+            "hash" = "sha512-7UxZ6pJrT0/D/U/VAD5dhDYcGKF484yzQMTNMO0C1Bb+l85dXjbgoZsv24lxl6yLXG4CBtyltL06uFkmLNti9A==";
+        };
     in {
         "iTmJSP8c" = _iTmJSP8c;
         "cx9WG89Z" = _cx9WG89Z;
@@ -554,16 +569,19 @@ let
         "G4CpUfCn" = _G4CpUfCn;
         "5OUiq2m4" = _5OUiq2m4;
         "h1fV1dQ0" = _h1fV1dQ0;
+        "vJwDPdbI" = _vJwDPdbI;
+        "osjZN3Nm" = _osjZN3Nm;
+        "g8fNR8LC" = _g8fNR8LC;
         "fabric-1.21.5" = _aqgOE9q4;
         "fabric-1.21.7" = _a4L52wAT;
         "fabric-1.21.8" = _a4L52wAT;
         "fabric-1.21.10" = _9PH6dAsU;
         "fabric-1.21.11" = _Y53FGlJj;
-        "fabric-26.1" = _G4CpUfCn;
-        "fabric-26.1.1" = _G4CpUfCn;
-        "fabric-26.1.2" = _G4CpUfCn;
-        "fabric-26.2" = _5OUiq2m4;
-        "fabric-26.3" = _h1fV1dQ0;
+        "fabric-26.1" = _vJwDPdbI;
+        "fabric-26.1.1" = _vJwDPdbI;
+        "fabric-26.1.2" = _vJwDPdbI;
+        "fabric-26.2" = _osjZN3Nm;
+        "fabric-26.3" = _g8fNR8LC;
         "pkg-beta0.0.1" = _iTmJSP8c;
         "pkg-beta0.0.2" = _cx9WG89Z;
         "pkg-beta0.0.3" = _UqLhP62Y;
@@ -653,7 +671,10 @@ let
         "pkg-0.8.1-beta.3-26.1.X" = _G4CpUfCn;
         "pkg-0.8.1-beta.3-26.2" = _5OUiq2m4;
         "pkg-0.8.1-beta.3-26.3" = _h1fV1dQ0;
-        "default" = _h1fV1dQ0;
+        "pkg-0.8.1-beta.4-26.1.X" = _vJwDPdbI;
+        "pkg-0.8.1-beta.4-26.2" = _osjZN3Nm;
+        "pkg-0.8.1-beta.4-26.3" = _g8fNR8LC;
+        "default" = _g8fNR8LC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblock-overhaul";

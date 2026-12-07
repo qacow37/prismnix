@@ -421,6 +421,26 @@ let
             "file" = "colorwheel-fabric-1.3.2+mc1.21.1.jar";
             "hash" = "sha512-Aw83YHLmXRuM89gzHdF2RcXE47n7mKDbD+wF6mZRssjZUPdE4IRO10IHqiJ0aQo30ma3HCSG6UKYnN1TpwEH8Q==";
         };
+        _f0rZ01T7 = {
+            "id" = "f0rZ01T7";
+            "file" = "colorwheel-fabric-1.3.3+mc1.20.1.jar";
+            "hash" = "sha512-SoFXH7kjpusqT+6X+q5IWI+RNDKr0ozMyEpg9qD01fEVFAaRhZFxi6mYtOKdnkbn5DlzvHHrmOPN0TplvIvRcg==";
+        };
+        _L3RPouTA = {
+            "id" = "L3RPouTA";
+            "file" = "colorwheel-forge-1.3.3+mc1.20.1.jar";
+            "hash" = "sha512-XBjJbayKBsNSf/4itclWkgA57hxLgCdz6y0tKDLx3Sz8iYkUgolh5nkIz0d5B/mNJ+pZe9TqfWTNZxn6JDMXEg==";
+        };
+        _jDPIQMH7 = {
+            "id" = "jDPIQMH7";
+            "file" = "colorwheel-neoforge-1.3.3+mc1.21.1.jar";
+            "hash" = "sha512-si5lq6cUbDeElnXwWDCIK3srzrHpX0w2sHtfFXFB+640mbz2Ky7WgcfmFksWzO8cqI8DREcn9apgbR+vh+mTcg==";
+        };
+        _UtUWieBI = {
+            "id" = "UtUWieBI";
+            "file" = "colorwheel-fabric-1.3.3+mc1.21.1.jar";
+            "hash" = "sha512-/spgs11qbuf1ODie5LsVVwEaMkpXPKN3SbRb29t7lnllz/of+uWiHZ1J8Z0UbeAXV1/GLD5ASY8CyBOfhGw9XQ==";
+        };
     in {
         "Dddttqrs" = _Dddttqrs;
         "IbSXUhkg" = _IbSXUhkg;
@@ -506,10 +526,14 @@ let
         "VaxWWGzp" = _VaxWWGzp;
         "lV874ox8" = _lV874ox8;
         "OuuRogN9" = _OuuRogN9;
-        "forge-1.20.1" = _VaxWWGzp;
-        "neoforge-1.21.1" = _lV874ox8;
-        "fabric-1.20.1" = _j1GrHcKH;
-        "fabric-1.21.1" = _OuuRogN9;
+        "f0rZ01T7" = _f0rZ01T7;
+        "L3RPouTA" = _L3RPouTA;
+        "jDPIQMH7" = _jDPIQMH7;
+        "UtUWieBI" = _UtUWieBI;
+        "forge-1.20.1" = _L3RPouTA;
+        "neoforge-1.21.1" = _jDPIQMH7;
+        "fabric-1.20.1" = _f0rZ01T7;
+        "fabric-1.21.1" = _UtUWieBI;
         "pkg-0.1.0" = _IbSXUhkg;
         "pkg-0.2.0" = _3AaPjFKc;
         "pkg-0.2.1+mc1.20.1" = _cEzt4TWh;
@@ -554,7 +578,9 @@ let
         "pkg-1.3.1+mc1.21.1" = _oiCkoAAk;
         "pkg-1.3.2+mc1.20.1" = _VaxWWGzp;
         "pkg-1.3.2+mc1.21.1" = _OuuRogN9;
-        "default" = _OuuRogN9;
+        "pkg-1.3.3+mc1.20.1" = _L3RPouTA;
+        "pkg-1.3.3+mc1.21.1" = _UtUWieBI;
+        "default" = _UtUWieBI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "colorwheel";

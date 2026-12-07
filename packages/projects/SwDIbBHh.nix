@@ -1146,6 +1146,31 @@ let
             "file" = "enchantwithmob-26.3-36.6.1.jar";
             "hash" = "sha512-gU3tT3HZ5wcaMd4CW2JnhMrGHu/ymtTxSKmEJzmjH/pAmjVcZ+NcJKm7hBeuwOl7KrX/RtY3OVu/anqf78f1uw==";
         };
+        _4uPvVket = {
+            "id" = "4uPvVket";
+            "file" = "enchantwithmob-26.1.2-35.0.0.jar";
+            "hash" = "sha512-2+hgrWIxJ+xLqLsyLpwkI66n9u3q6LnUCgNBM/CKPyPiMkqwHd1ZXXkWuTOFKXHt1wOfU81yjPrKEqCHfsh5TA==";
+        };
+        _zgSRGEmk = {
+            "id" = "zgSRGEmk";
+            "file" = "enchantwithmob-26.3-37.0.0.jar";
+            "hash" = "sha512-KIw3QnmzHaO5MY32ZSsLGw9xNHqQ6VPMkosp5SL97tRmVCUaJQdiFgRG9mth7RoE3aLK2qVhC9Vr2A3h3ftwbA==";
+        };
+        _A4SaMIgJ = {
+            "id" = "A4SaMIgJ";
+            "file" = "enchantwithmob-1.21.1-22.0.0.jar";
+            "hash" = "sha512-iPPNA6iP1M/5dqepCh20SiWeS5K3coeD6Wrx55ddKuUHL8tBsoTVB5M5C19dHLbCGcNxOBCCCbF+9i28aOdHiw==";
+        };
+        _Zq8Vi4rc = {
+            "id" = "Zq8Vi4rc";
+            "file" = "enchantwithmob-26.1.2-35.1.0.jar";
+            "hash" = "sha512-XiHny9/yV+hBcMPG5w00PTpctUlLdtxMnUeHaOCKJ7Gcq6pcZSQHzHdUOem730xIr3sWY2EYz8hbWPLtru9N+w==";
+        };
+        _jCSRvMb3 = {
+            "id" = "jCSRvMb3";
+            "file" = "enchantwithmob-26.3-37.1.0.jar";
+            "hash" = "sha512-u0SBFGyj5GQCnBtue8GWVrcurlNLd+gQ8XnhKOIWsGPynpuVmGlHLP7ERvMpgBcbVaBDhYaOi+942Y/ZbdZMrg==";
+        };
     in {
         "713fyJ1M" = _713fyJ1M;
         "xPi7XQvO" = _xPi7XQvO;
@@ -1376,6 +1401,11 @@ let
         "GmnxpXM0" = _GmnxpXM0;
         "Nczk58DV" = _Nczk58DV;
         "7Ko20h0V" = _7Ko20h0V;
+        "4uPvVket" = _4uPvVket;
+        "zgSRGEmk" = _zgSRGEmk;
+        "A4SaMIgJ" = _A4SaMIgJ;
+        "Zq8Vi4rc" = _Zq8Vi4rc;
+        "jCSRvMb3" = _jCSRvMb3;
         "forge-1.20.1" = _1UcKN8Qz;
         "forge-1.19.2" = _tzcrsKzv;
         "forge-1.18.2" = _LQQJAPgf;
@@ -1386,7 +1416,7 @@ let
         "neoforge-1.20.5" = _1Z3BGkpv;
         "neoforge-1.20.6" = _XuDAGC1l;
         "neoforge-1.21" = _aTGQ1nMd;
-        "neoforge-1.21.1" = _BxJSXnXY;
+        "neoforge-1.21.1" = _A4SaMIgJ;
         "neoforge-1.21.2" = _XSUzDNAj;
         "neoforge-1.21.3" = _sIY6B7xF;
         "neoforge-1.21.4" = _2jJnbJCh;
@@ -1406,9 +1436,9 @@ let
         "neoforge-26.1-snapshot-7" = _ujL9LC8h;
         "neoforge-26.1" = _MZYzDbao;
         "neoforge-26.1.1" = _MZYzDbao;
-        "neoforge-26.1.2" = _Nczk58DV;
+        "neoforge-26.1.2" = _Zq8Vi4rc;
         "neoforge-26.2" = _CG79xU7h;
-        "neoforge-26.3" = _7Ko20h0V;
+        "neoforge-26.3" = _jCSRvMb3;
         "pkg-1.20.1-11.0.1" = _713fyJ1M;
         "pkg-1.19.2-7.10.1" = _xPi7XQvO;
         "pkg-1.20.1-11.1.0" = _V0JqVUtb;
@@ -1637,7 +1667,12 @@ let
         "pkg-26.3-36.6.0" = _GmnxpXM0;
         "pkg-26.1.2-34.5.1" = _Nczk58DV;
         "pkg-26.3-36.6.1" = _7Ko20h0V;
-        "default" = _7Ko20h0V;
+        "pkg-26.1.2-35.0.0" = _4uPvVket;
+        "pkg-26.3-37.0.0" = _zgSRGEmk;
+        "pkg-1.21.1-22.0.0" = _A4SaMIgJ;
+        "pkg-26.1.2-35.1.0" = _Zq8Vi4rc;
+        "pkg-26.3-37.1.0" = _jCSRvMb3;
+        "default" = _jCSRvMb3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantwithmob";

@@ -166,6 +166,41 @@ let
             "file" = "morph-fabric-26.3-1.3.11.jar";
             "hash" = "sha512-WOMugvF3tXn6cwPMXzV3OR2DDuRe9dbKvGS+zK6HunI/E42gNu10X0Nple964+gXBqcnME3nUfhevNKMFATWkA==";
         };
+        _86RHOjBm = {
+            "id" = "86RHOjBm";
+            "file" = "morph-forge-1.20.1-1.3.13.jar";
+            "hash" = "sha512-eyZm3Ehs8jx7ciZAfT28ADK+eknwLUEUME+LsLFevK3GZekMPX1kTiep4RAou4eyFfUi0EdlAA9Xtb8f5QHLIw==";
+        };
+        _yQRQy0zK = {
+            "id" = "yQRQy0zK";
+            "file" = "morph-neoforge-1.21.1-1.3.13.jar";
+            "hash" = "sha512-cKFAJ/SMpOpnTPVUvQo93rO++LvD6pLsAhLzJ0Ak90yJSXIhNkUxGhVdumNAl6aUPReWgIfbjoDHHy8+vxZCWA==";
+        };
+        _pMqPDx4E = {
+            "id" = "pMqPDx4E";
+            "file" = "morph-neoforge-26.1.2-1.3.13.jar";
+            "hash" = "sha512-9tePovvwmHIKrdamb0cgMdaf5UyxBioG81MRhC85Fi5KWtXJrJtKC1v1RlNGoNOC8MlRBud7KPxr+0BLTGY1+A==";
+        };
+        _ZMQI7P7R = {
+            "id" = "ZMQI7P7R";
+            "file" = "morph-neoforge-26.3-1.3.13.jar";
+            "hash" = "sha512-us3X9m4LO4rg1u2/Vp5ZbaPvnQwzcnTxGJ1Qow6vwdpEsqnIrgSE/XZ2BdsfHmYjR4En0tcpHFIMxJ/Os5AA9w==";
+        };
+        _lVSKg2d1 = {
+            "id" = "lVSKg2d1";
+            "file" = "morph-fabric-1.21.1-1.3.13.jar";
+            "hash" = "sha512-sn1t8eap4N0Ny2Qalm31QxiiAE4BZRknT0fifQbJluGP/BrqEL0J04fl0+5ov4N2N50Vtmxo5lc4VknDV2K3bA==";
+        };
+        _bP4Zeb4m = {
+            "id" = "bP4Zeb4m";
+            "file" = "morph-fabric-26.1.2-1.3.13.jar";
+            "hash" = "sha512-8nPcSpBA3M56WSlnoF1VbpUO/1F5qzZVjRvcG2CiLno5L4bUnBZ3nhic6ICCooYXziS94L4/AQqjqGUkx17Z5w==";
+        };
+        _ROvGhF8F = {
+            "id" = "ROvGhF8F";
+            "file" = "morph-fabric-26.3-1.3.13.jar";
+            "hash" = "sha512-qNiJ9st+eGB47HLIcFh9K9A6u7GPABP2JFyfhegefv9GEZnlIxFfYeF6nozuYPu2hwHB32MwtQ3tPDY6Zc2m5A==";
+        };
     in {
         "RHQkYeOy" = _RHQkYeOy;
         "Mdemd6WM" = _Mdemd6WM;
@@ -200,15 +235,22 @@ let
         "ABjAwxEP" = _ABjAwxEP;
         "FGfIicNe" = _FGfIicNe;
         "ffDHKCQF" = _ffDHKCQF;
-        "neoforge-1.21.1" = _UfHGDDnf;
-        "neoforge-26.1.2" = _bWCl7G2N;
+        "86RHOjBm" = _86RHOjBm;
+        "yQRQy0zK" = _yQRQy0zK;
+        "pMqPDx4E" = _pMqPDx4E;
+        "ZMQI7P7R" = _ZMQI7P7R;
+        "lVSKg2d1" = _lVSKg2d1;
+        "bP4Zeb4m" = _bP4Zeb4m;
+        "ROvGhF8F" = _ROvGhF8F;
+        "neoforge-1.21.1" = _yQRQy0zK;
+        "neoforge-26.1.2" = _pMqPDx4E;
         "neoforge-26.2" = _4FZoropw;
-        "neoforge-26.3" = _WLhjM9oW;
-        "fabric-1.21.1" = _iD6Kueix;
-        "fabric-26.1.2" = _ABjAwxEP;
+        "neoforge-26.3" = _ZMQI7P7R;
+        "fabric-1.21.1" = _lVSKg2d1;
+        "fabric-26.1.2" = _bP4Zeb4m;
         "fabric-26.2" = _FGfIicNe;
-        "fabric-26.3" = _ffDHKCQF;
-        "forge-1.20.1" = _y7ezEAom;
+        "fabric-26.3" = _ROvGhF8F;
+        "forge-1.20.1" = _86RHOjBm;
         "pkg-1.0.0" = _Mdemd6WM;
         "pkg-1.1.0" = _le0KYJ6k;
         "pkg-1.2.0" = _QmSftYMF;
@@ -225,7 +267,8 @@ let
         "pkg-1.3.9" = _vxo9Ftjk;
         "pkg-1.3.10" = _x7QBnCJg;
         "pkg-1.3.11" = _ffDHKCQF;
-        "default" = _ffDHKCQF;
+        "pkg-1.3.13" = _ROvGhF8F;
+        "default" = _ROvGhF8F;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modern-morph";

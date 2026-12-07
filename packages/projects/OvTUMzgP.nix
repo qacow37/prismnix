@@ -201,6 +201,126 @@ let
             "file" = "no v4 26.4-snapshot-6.zip";
             "hash" = "sha512-7I58w+oBp+HWMqMOly6yAprU2X2Pme3F8YIp9Xit+5X+PpixH5sXmCKrgK4V1WlfWAVQyigHr1mTvuEs+y16/w==";
         };
+        _469yKBZe = {
+            "id" = "469yKBZe";
+            "file" = "no v4 26.4-snapshot-7.zip";
+            "hash" = "sha512-KUuriLPjdDWFfajVqS9vWsbh2eDzEoZB08Xw18omfpIgQ9nJCBTfyvECGoe7ehTP92f49KKbcsbHa3Kp3h/63A==";
+        };
+        _u3fy16LD = {
+            "id" = "u3fy16LD";
+            "file" = "no v4 26.4-snapshot-8.zip";
+            "hash" = "sha512-wfeYS2s598GSIilBojPnidvGLAUIsA2wAurUq2CQ6x3XbDoKCia/0BTA7oKciCN4buC5kOXQZmDJ79ccZvwp3w==";
+        };
+        _i3bnvwC3 = {
+            "id" = "i3bnvwC3";
+            "file" = "no v4 26.4-snapshot-9.zip";
+            "hash" = "sha512-pPFjuM09p1p4O3+Uld30cQStyDumJ0xYv2IKXw9pWYFHRF/Dd9CDbDD7gnnrdyBXKvttGc+Nr5kV1XoqB0dQiQ==";
+        };
+        _P5kJmZ8O = {
+            "id" = "P5kJmZ8O";
+            "file" = "no v4 26.4-snapshot-10.zip";
+            "hash" = "sha512-Gc+7x3CXtWUx79MJ301NUmo3vkvD2t5gN58mTqE7/OZz/WQJkYZmxKWL8c2443VscnJmgKUJ3fz58fIbcf9uZQ==";
+        };
+        _fKoI7eh3 = {
+            "id" = "fKoI7eh3";
+            "file" = "no v4 26.4-pre-1.zip";
+            "hash" = "sha512-hZXrICCko+i+PcAxyVVzuR/fdE1p4Dhd22VUI1PGPFB9KziwzlbGRfniEDNFZ6zhIiANRNC5J8PTZccHglY7Qw==";
+        };
+        _vuuqkMHR = {
+            "id" = "vuuqkMHR";
+            "file" = "no v4 26.4-pre-2.zip";
+            "hash" = "sha512-nY0IuSwEoVuVI6U+39TEAD65r0bkhOZg0eKISdrnnIQ6GcW/1ljCkAQzoXqVHE1XJQuUDEDtzY3IJIoLXLhbxg==";
+        };
+        _eQ8S92KY = {
+            "id" = "eQ8S92KY";
+            "file" = "no v4 26.4-pre-3.zip";
+            "hash" = "sha512-sh03QMsDlqPZSjS9UcBR0fOM4G0+A2AVjvq4TAv+xDVz9GOzUj1sgmKTDSCV1wRV4obQaMmZSlYxvw2IHn+ZHA==";
+        };
+        _3oGiRqTQ = {
+            "id" = "3oGiRqTQ";
+            "file" = "no v4 26.4-rc-1.zip";
+            "hash" = "sha512-wYat0CZQRH16FA+IeLuvza0AudH6SQuUYLjRE+tBBJA09fb2AbJDaR9k+FeNUlcNa29JDhuJZkpRtteJf9KpqQ==";
+        };
+        _BvWqOi4m = {
+            "id" = "BvWqOi4m";
+            "file" = "no v4 1.20.zip";
+            "hash" = "sha512-ymyq8H2KYHqccIAnOztFDXbowk689uLhfnzC/NZh1IM9hgzriBOL4XACCpP39Xez1HpsatZlT13J0ws6Q9ikag==";
+        };
+        _Lquz1z1d = {
+            "id" = "Lquz1z1d";
+            "file" = "no v4 1.19.zip";
+            "hash" = "sha512-f+O5CYOFBJQNF1M24jY3Kc4+/G8mARveoiWSFr/6KH84AfcwqTcbqM9p5EqOCfeDmX2kwZ3GbbeUHD+UCUy7lQ==";
+        };
+        _ruPq5EhW = {
+            "id" = "ruPq5EhW";
+            "file" = "no v4 1.19.3.zip";
+            "hash" = "sha512-QpV7su3vvVtxSwqCqDJEgF6qMo/gDwFBQxnkZ2LsgLtnXtifsbtevAnYBmSR4JIMzZedyI0GxEjO6cH07jDGtg==";
+        };
+        _RDFKsa9a = {
+            "id" = "RDFKsa9a";
+            "file" = "no v4 1.19.4.zip";
+            "hash" = "sha512-D+E8zkR4GAJhpSqz3OyoiPpfL6dyK3+VHE/+BqH35QyI622W9Wm+pDgR25bmp9WBxeWgWgpHxTn5Bdph/zmyKw==";
+        };
+        _AZJFn27V = {
+            "id" = "AZJFn27V";
+            "file" = "no v4 1.18.zip";
+            "hash" = "sha512-OEg39kPBxY4vxaNsMKqzSO8Y47jaN84UpQIGQA6X8BT8U12/CXKzux1WnUoRiZwtuXCpkbXCLBtdvHpnqFYWVg==";
+        };
+        _XFCj34JL = {
+            "id" = "XFCj34JL";
+            "file" = "no v4 1.17.zip";
+            "hash" = "sha512-gww1+F5MD9yeziAdRJG5dCPimwz4Fhc5cZWQYpcNknFt/uCq4L2LsPlCJEGEks9DW/bcetMNUgsFjFU9m5Xrhw==";
+        };
+        _85kxE8KO = {
+            "id" = "85kxE8KO";
+            "file" = "no v4 1.16.zip";
+            "hash" = "sha512-0/zh5zJQLCcMf2FCZqdeliP2hVkOzmE2KTG46vPFCuJEc0bcm8JhtdEZ/BKVc3uQ2d8c8xyNUpt7Qby0radg6g==";
+        };
+        _vurqDznV = {
+            "id" = "vurqDznV";
+            "file" = "no v4 1.16.2.zip";
+            "hash" = "sha512-dUzlxZKodjaKX1PlH5OafCB6F36w/3PC5h7VjBGriYp/FpOmrdMHec3RP55o4alset05u/eI93Zo36L+iPy33w==";
+        };
+        _7BhDxTjM = {
+            "id" = "7BhDxTjM";
+            "file" = "no v4 1.15.1.zip";
+            "hash" = "sha512-BSjomSf9UlVD/FqUUVkpu7HPeFbLVGhtvgm6JY8RPdNTHQLdyq7i+AE9srQgCOXfjBySOMMaZaKSw+5H3ukpSQ==";
+        };
+        _LIMT0kbi = {
+            "id" = "LIMT0kbi";
+            "file" = "no v4 1.14.zip";
+            "hash" = "sha512-5VagdnpPKQdSW4DTUVhCO/X93AfErHUNnAlPCdc0OYA1MgBtFMNS2gmrwNI8P7FiZ5SQSGmnBz302MDQZjsEeA==";
+        };
+        _tQvEPfJi = {
+            "id" = "tQvEPfJi";
+            "file" = "no v4 1.13.1.zip";
+            "hash" = "sha512-/zl3u93SMVj0+k5VxZlyTAtMDepmqJGuYNdDjbpb+cCVMXyWWTU7sW8l8owlLizqmem2Nr9BID4lrlNLlQdI5A==";
+        };
+        _zCsrE1Xc = {
+            "id" = "zCsrE1Xc";
+            "file" = "no v4 1.12.zip";
+            "hash" = "sha512-4mqnVZanuhn/TcICpZXxGqTI3FKeS/Y/xvV8DdL7OdqpDYjrcJdvHWQa0mv75wogkkCG9EYQJ0NJ2b78OgJjvQ==";
+        };
+        _bGBqAYVm = {
+            "id" = "bGBqAYVm";
+            "file" = "no v4 1.11.zip";
+            "hash" = "sha512-EcouAO97H/PyiN09/Z10lk9wK1HBu1kpYWIt3U/C9f4g95xooNyEz2PszmgAI++Nt7pUhEc+lY8MzH2HYSo/5Q==";
+        };
+        _dPdeT1R3 = {
+            "id" = "dPdeT1R3";
+            "file" = "no v4 1.10.zip";
+            "hash" = "sha512-/vs9kU/TH9Gjynp8JAUJWAmoqsrIccIJiLWJB8mFyg9nJb/mSqbsrF7c7wfqG6xP4ZTUMsOH0YIBBpO+3L/7fg==";
+        };
+        _vspXEbpK = {
+            "id" = "vspXEbpK";
+            "file" = "no v4 1.9.zip";
+            "hash" = "sha512-kS4BVsmjUCUz21/YoTQVvu6l+mX/UiaiPZNW88Nop4iO7QJl0IoFHim0gNBDjSkGTq96nhuu3bSdxx2Pu7Y/0g==";
+        };
+        _ymBgMIGs = {
+            "id" = "ymBgMIGs";
+            "file" = "no v4 1.8.zip";
+            "hash" = "sha512-onDKuLnhIx7QtuWdnssbErv2IRzjrlPZyGDZ5jXbxn1KE0PSyKDZs/pcYTu10GmASChQKzAdIWZFdu20wzXsGA==";
+        };
     in {
         "Zmt4kF0m" = _Zmt4kF0m;
         "Oi1mcw3N" = _Oi1mcw3N;
@@ -242,6 +362,30 @@ let
         "43SMYPwe" = _43SMYPwe;
         "b8zYjSRg" = _b8zYjSRg;
         "YMxYjjVb" = _YMxYjjVb;
+        "469yKBZe" = _469yKBZe;
+        "u3fy16LD" = _u3fy16LD;
+        "i3bnvwC3" = _i3bnvwC3;
+        "P5kJmZ8O" = _P5kJmZ8O;
+        "fKoI7eh3" = _fKoI7eh3;
+        "vuuqkMHR" = _vuuqkMHR;
+        "eQ8S92KY" = _eQ8S92KY;
+        "3oGiRqTQ" = _3oGiRqTQ;
+        "BvWqOi4m" = _BvWqOi4m;
+        "Lquz1z1d" = _Lquz1z1d;
+        "ruPq5EhW" = _ruPq5EhW;
+        "RDFKsa9a" = _RDFKsa9a;
+        "AZJFn27V" = _AZJFn27V;
+        "XFCj34JL" = _XFCj34JL;
+        "85kxE8KO" = _85kxE8KO;
+        "vurqDznV" = _vurqDznV;
+        "7BhDxTjM" = _7BhDxTjM;
+        "LIMT0kbi" = _LIMT0kbi;
+        "tQvEPfJi" = _tQvEPfJi;
+        "zCsrE1Xc" = _zCsrE1Xc;
+        "bGBqAYVm" = _bGBqAYVm;
+        "dPdeT1R3" = _dPdeT1R3;
+        "vspXEbpK" = _vspXEbpK;
+        "ymBgMIGs" = _ymBgMIGs;
         "minecraft-1.20.2" = _MKEDOM2R;
         "minecraft-1.20.3" = _MKEDOM2R;
         "minecraft-1.20.4" = _MKEDOM2R;
@@ -418,12 +562,85 @@ let
         "minecraft-26.4-snapshot-4" = _b8zYjSRg;
         "minecraft-26.4-snapshot-5" = _YMxYjjVb;
         "minecraft-26.4-snapshot-6" = _YMxYjjVb;
+        "minecraft-26.4-snapshot-7" = _469yKBZe;
+        "minecraft-26.4-snapshot-8" = _u3fy16LD;
+        "minecraft-26.4-snapshot-9" = _i3bnvwC3;
+        "minecraft-26.4-snapshot-10" = _P5kJmZ8O;
+        "minecraft-26.4-pre-1" = _fKoI7eh3;
+        "minecraft-26.4-pre-2" = _vuuqkMHR;
+        "minecraft-26.4-pre-3" = _eQ8S92KY;
+        "minecraft-26.4-rc-1" = _3oGiRqTQ;
+        "minecraft-1.20" = _BvWqOi4m;
+        "minecraft-1.20.1" = _BvWqOi4m;
+        "minecraft-1.19" = _Lquz1z1d;
+        "minecraft-1.19.1" = _Lquz1z1d;
+        "minecraft-1.19.2" = _Lquz1z1d;
+        "minecraft-1.19.3" = _ruPq5EhW;
+        "minecraft-1.19.4" = _RDFKsa9a;
+        "minecraft-1.18" = _AZJFn27V;
+        "minecraft-1.18.1" = _AZJFn27V;
+        "minecraft-1.18.2" = _AZJFn27V;
+        "minecraft-1.17" = _XFCj34JL;
+        "minecraft-1.17.1" = _XFCj34JL;
+        "minecraft-1.16" = _85kxE8KO;
+        "minecraft-1.16.1" = _85kxE8KO;
+        "minecraft-1.16.2" = _vurqDznV;
+        "minecraft-1.16.3" = _vurqDznV;
+        "minecraft-1.16.4" = _vurqDznV;
+        "minecraft-1.16.5" = _vurqDznV;
+        "minecraft-1.15" = _7BhDxTjM;
+        "minecraft-1.15.1" = _7BhDxTjM;
+        "minecraft-1.15.2" = _7BhDxTjM;
+        "minecraft-1.14" = _LIMT0kbi;
+        "minecraft-1.14.1" = _LIMT0kbi;
+        "minecraft-1.14.2" = _LIMT0kbi;
+        "minecraft-1.14.3" = _LIMT0kbi;
+        "minecraft-1.14.4" = _LIMT0kbi;
+        "minecraft-1.13" = _tQvEPfJi;
+        "minecraft-1.13.1" = _tQvEPfJi;
+        "minecraft-1.13.2" = _tQvEPfJi;
+        "minecraft-1.12" = _zCsrE1Xc;
+        "minecraft-1.12.1" = _zCsrE1Xc;
+        "minecraft-1.12.2" = _zCsrE1Xc;
+        "minecraft-1.11" = _bGBqAYVm;
+        "minecraft-1.11.1" = _bGBqAYVm;
+        "minecraft-1.11.2" = _bGBqAYVm;
+        "minecraft-1.10" = _dPdeT1R3;
+        "minecraft-1.10.1" = _dPdeT1R3;
+        "minecraft-1.10.2" = _dPdeT1R3;
+        "minecraft-1.9" = _vspXEbpK;
+        "minecraft-1.9.1" = _vspXEbpK;
+        "minecraft-1.9.2" = _vspXEbpK;
+        "minecraft-1.9.3" = _vspXEbpK;
+        "minecraft-1.9.4" = _vspXEbpK;
+        "minecraft-1.6.1" = _ymBgMIGs;
+        "minecraft-1.6.2" = _ymBgMIGs;
+        "minecraft-1.6.4" = _ymBgMIGs;
+        "minecraft-1.7.2" = _ymBgMIGs;
+        "minecraft-1.7.3" = _ymBgMIGs;
+        "minecraft-1.7.4" = _ymBgMIGs;
+        "minecraft-1.7.5" = _ymBgMIGs;
+        "minecraft-1.7.6" = _ymBgMIGs;
+        "minecraft-1.7.7" = _ymBgMIGs;
+        "minecraft-1.7.8" = _ymBgMIGs;
+        "minecraft-1.7.9" = _ymBgMIGs;
+        "minecraft-1.7.10" = _ymBgMIGs;
+        "minecraft-1.8" = _ymBgMIGs;
+        "minecraft-1.8.1" = _ymBgMIGs;
+        "minecraft-1.8.2" = _ymBgMIGs;
+        "minecraft-1.8.3" = _ymBgMIGs;
+        "minecraft-1.8.4" = _ymBgMIGs;
+        "minecraft-1.8.5" = _ymBgMIGs;
+        "minecraft-1.8.6" = _ymBgMIGs;
+        "minecraft-1.8.7" = _ymBgMIGs;
+        "minecraft-1.8.8" = _ymBgMIGs;
+        "minecraft-1.8.9" = _ymBgMIGs;
         "pkg-1.0" = _Zmt4kF0m;
         "pkg-2.0" = _Oi1mcw3N;
         "pkg-3.0" = _MKEDOM2R;
         "pkg-3.1" = _PWD8fIGC;
-        "pkg-4" = _YMxYjjVb;
-        "default" = _YMxYjjVb;
+        "pkg-4" = _ymBgMIGs;
+        "default" = _ymBgMIGs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no.";

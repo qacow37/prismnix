@@ -1081,6 +1081,21 @@ let
             "file" = "afterburner-0.3.15+1.21.1-neoforge.jar";
             "hash" = "sha512-pyY/IOQmkpPTQqQBZJWmD4yELuW2y28VWyThlCgtLDJ32XSt6rMAB93dOjBiGKU/IonrHDSTwdOufTgPiuSOaA==";
         };
+        _ttmvMFEI = {
+            "id" = "ttmvMFEI";
+            "file" = "afterburner-0.4.0+26.3-forge.jar";
+            "hash" = "sha512-aHSCQL7KdZcMIS/E8cm0T6RLb17d2YCg1oApMNPyBTfsobk+1brzaX4olMnFXkt6g+W8w8WuIMcspyFBhpxrOw==";
+        };
+        _YBa2QJ95 = {
+            "id" = "YBa2QJ95";
+            "file" = "afterburner-0.4.1+26.3-forge.jar";
+            "hash" = "sha512-kAu1yXXeqVb4RCHlLxYm6o5WOvb7D/pe6WADP4tD1isEuFiJkKaXmUAEQMjgyFmjYXgYzDfOkyvPnYnq7eGNVw==";
+        };
+        _zCkYwoco = {
+            "id" = "zCkYwoco";
+            "file" = "afterburner-0.4.2+26.3-forge.jar";
+            "hash" = "sha512-am/3CzMq5Gbd9u1Y4uQf3oNfYs6htLWCYGGLyM/0xPUwTHpO1k8TF7Lk4wQKzLbRp50H0Gz8+KtF1VCutU2viQ==";
+        };
     in {
         "4B2bZUcN" = _4B2bZUcN;
         "RFyaLxlU" = _RFyaLxlU;
@@ -1298,6 +1313,9 @@ let
         "uPOhmFSO" = _uPOhmFSO;
         "jgMDoK5h" = _jgMDoK5h;
         "UFRflpe7" = _UFRflpe7;
+        "ttmvMFEI" = _ttmvMFEI;
+        "YBa2QJ95" = _YBa2QJ95;
+        "zCkYwoco" = _zCkYwoco;
         "fabric-1.21.1" = _uPOhmFSO;
         "fabric-1.21.2" = _4B2bZUcN;
         "fabric-1.21.3" = _4B2bZUcN;
@@ -1311,7 +1329,7 @@ let
         "fabric-1.21.11" = _jYM9xwCK;
         "fabric-26.3" = _Lt1m6hki;
         "forge-1.21.1" = _jgMDoK5h;
-        "forge-26.3" = _kqj7p3Ii;
+        "forge-26.3" = _zCkYwoco;
         "forge-1.21.11" = _BnH1tRBc;
         "forge-26.2" = _3mpzIdPk;
         "forge-26.1.2" = _8cnMJSi6;
@@ -1418,7 +1436,10 @@ let
         "pkg-0.3.14+26.3" = _kqj7p3Ii;
         "pkg-0.3.13+1.21.11" = _I5oAoTgl;
         "pkg-0.3.15+1.21.1" = _UFRflpe7;
-        "default" = _UFRflpe7;
+        "pkg-0.4.0+26.3" = _ttmvMFEI;
+        "pkg-0.4.1+26.3" = _YBa2QJ95;
+        "pkg-0.4.2+26.3" = _zCkYwoco;
+        "default" = _zCkYwoco;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litephysics";

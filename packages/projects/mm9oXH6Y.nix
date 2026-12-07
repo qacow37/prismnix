@@ -546,6 +546,11 @@ let
             "file" = "ExpView-26.4-snapshot-7-beta.jar";
             "hash" = "sha512-5lqBWNsLRC8znyFdfO3FW2M3TrZal6D6GclHV3W7C4gn/OvXWdmwjonKSt8Cw8q/MqglxaO9/zd2NOwr8pFmvQ==";
         };
+        _ELKtAVUs = {
+            "id" = "ELKtAVUs";
+            "file" = "ExpView-26.4-rc-1-beta.jar";
+            "hash" = "sha512-PbJT5gP9E3eZTvmyalxVBxNNBA40XOPcTFlVgzD9Qdwl9blQoVAXXadMD0UcgSCmvEKEYahVmlLUMQrhMeJ8og==";
+        };
     in {
         "o043zksS" = _o043zksS;
         "vO59QzDC" = _vO59QzDC;
@@ -656,6 +661,7 @@ let
         "lnx9BFUy" = _lnx9BFUy;
         "k3cZqFpZ" = _k3cZqFpZ;
         "jpX0aPCm" = _jpX0aPCm;
+        "ELKtAVUs" = _ELKtAVUs;
         "fabric-1.21.11" = _fkda6bfw;
         "fabric-1.21.10" = _iXmyUdV7;
         "fabric-1.21.9" = _WBss2M2r;
@@ -687,6 +693,7 @@ let
         "fabric-26.4-snapshot-5" = _za2LTct8;
         "fabric-26.4-snapshot-6" = _k3cZqFpZ;
         "fabric-26.4-snapshot-7" = _jpX0aPCm;
+        "fabric-26.4-rc-1" = _ELKtAVUs;
         "pkg-1.21.11" = _o043zksS;
         "pkg-1.21.10-v1" = _vO59QzDC;
         "pkg-1.21.11-v1" = _wg7zbbkr;
@@ -796,7 +803,8 @@ let
         "pkg-26.3-v1.0.1" = _lnx9BFUy;
         "pkg-26.4-snapshot-6-beta" = _k3cZqFpZ;
         "pkg-26.4-snapshot-7-beta" = _jpX0aPCm;
-        "default" = _jpX0aPCm;
+        "pkg-26.4-rc-1-beta" = _ELKtAVUs;
+        "default" = _ELKtAVUs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "expview";

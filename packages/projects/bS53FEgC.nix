@@ -81,6 +81,16 @@ let
             "file" = "conditional-riding-neoforge-0.2.1.jar";
             "hash" = "sha512-jAm9wjiGQXYLa9NE/lntvaLEm3KvJoCqntl23DnzFZ9fU3OQ5kpXnPe+wbMCfObm9DJC6MAg3pXqrfZZbKKsNg==";
         };
+        _9nqSADWM = {
+            "id" = "9nqSADWM";
+            "file" = "conditional-riding-fabric-0.2.2.jar";
+            "hash" = "sha512-qSQtuKvhKA35veofleCXTUWzv9fya3PsBEuGxw1Em4Q4sqCI3MK+SI+WhG61utOt0PFC0/M3uNdHDQonI19eoA==";
+        };
+        _zgIC6me8 = {
+            "id" = "zgIC6me8";
+            "file" = "conditional-riding-neoforge-0.2.2.jar";
+            "hash" = "sha512-D3HYwD0a2ZQE6SzFpeVHswHq5bCaCnDE9W0ITggTQU0csCbnkW7bhOTIYC88v4dCHyhseLV6tn3uUgo8Qu2pCQ==";
+        };
     in {
         "wzThQWIs" = _wzThQWIs;
         "hY9Thbn2" = _hY9Thbn2;
@@ -98,8 +108,10 @@ let
         "Ao7XNBXQ" = _Ao7XNBXQ;
         "bpduTGG9" = _bpduTGG9;
         "xGtWWIRd" = _xGtWWIRd;
-        "fabric-1.21.1" = _bpduTGG9;
-        "neoforge-1.21.1" = _xGtWWIRd;
+        "9nqSADWM" = _9nqSADWM;
+        "zgIC6me8" = _zgIC6me8;
+        "fabric-1.21.1" = _9nqSADWM;
+        "neoforge-1.21.1" = _zgIC6me8;
         "pkg-1.7.3_0.1.0-SNAPSHOT" = _hY9Thbn2;
         "pkg-1.7.3_0.1.1" = _CLuBT9FF;
         "pkg-1.7.3_0.1.2" = _kvW1diDh;
@@ -108,7 +120,8 @@ let
         "pkg-1.8.0_0.1.5" = _pv9xEkO1;
         "pkg-1.8.3_0.2.0" = _Ao7XNBXQ;
         "pkg-1.8.3_0.2.1" = _xGtWWIRd;
-        "default" = _xGtWWIRd;
+        "pkg-1.8.3_0.2.2" = _zgIC6me8;
+        "default" = _zgIC6me8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "conditional-riding-cobblemon";

@@ -306,6 +306,11 @@ let
             "file" = "CreamyKeys-1.8.9+1.21.X-26.X.jar";
             "hash" = "sha512-HhENZw1OM78eYdKrRADXpL9wqL0EmzpoOR73c46w7eCCiR9cFnoZLhlFaDiCFRny9RKXETbjKpexYPQx+sYL2g==";
         };
+        _vnFzjHhr = {
+            "id" = "vnFzjHhr";
+            "file" = "CreamyKeys-1.8.9+1.21.X-26.X.jar";
+            "hash" = "sha512-fdwZquphcWZfMRNFtcLOCtqDnRC1upyGq99Fd77kEPR8PmGSsnD7fXI1no1PTp0NsOEHK4UZGajD+Q3B+V/Sjg==";
+        };
     in {
         "GVtGaqma" = _GVtGaqma;
         "JLpbPvhK" = _JLpbPvhK;
@@ -368,6 +373,7 @@ let
         "iN3wCcrg" = _iN3wCcrg;
         "7zNB7a1P" = _7zNB7a1P;
         "5Lu2jDni" = _5Lu2jDni;
+        "vnFzjHhr" = _vnFzjHhr;
         "fabric-1.21" = _7zNB7a1P;
         "fabric-1.17.1" = _JLpbPvhK;
         "fabric-1.18" = _b6GawUlJ;
@@ -401,7 +407,7 @@ let
         "fabric-26.1.2" = _7zNB7a1P;
         "fabric-26.2" = _7zNB7a1P;
         "fabric-26.3" = _7zNB7a1P;
-        "forge-1.8.9" = _5Lu2jDni;
+        "forge-1.8.9" = _vnFzjHhr;
         "pkg-1.21" = _l3KtTfcZ;
         "pkg-1.17.1" = _JLpbPvhK;
         "pkg-1.18" = _b6GawUlJ;
@@ -437,10 +443,10 @@ let
         "pkg-0.0.4+1.21.x" = _Eov7pihM;
         "pkg-0.0.4+26.1.x" = _Jyl9Mf7R;
         "pkg-0.0.4+26.2" = _aKl8hi2y;
-        "pkg-1.8.9" = _5Lu2jDni;
+        "pkg-1.8.9" = _vnFzjHhr;
         "pkg-0.0.4+26.3" = _iN3wCcrg;
         "pkg-1.21.X+26.3" = _7zNB7a1P;
-        "default" = _5Lu2jDni;
+        "default" = _vnFzjHhr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "creamykeys";

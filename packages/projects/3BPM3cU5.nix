@@ -1161,6 +1161,186 @@ let
             "file" = "Dark Smooth GUI 26.3.x blue-3D94FF-5EA6FF-0049A3-00316E.zip";
             "hash" = "sha512-WT+NXPgppS2hdyzogFxX9WtXvr6Sh2KtIKETd7bK+WPW4XKSNHWcv13J50mUagxyHmU0v26WyjIChuf9fDf7xw==";
         };
+        _sirIREnz = {
+            "id" = "sirIREnz";
+            "file" = "Dark Smooth GUI 1.19.x blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-dbamxhJ6MvhXJX6EbTfZJ4iBN9Vhs/YMO0EmZWv3DeBJxGL4J7x2ykpRn3aEBiTbXJSy4aQisP2VnEICnUqdQA==";
+        };
+        _exSBdN8C = {
+            "id" = "exSBdN8C";
+            "file" = "Dark Smooth GUI 1.20-1.20.1 blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-yxO3P7rWFFNVvhhZP0RwgGBoY82eWm5FvU/aeVW3AB+0AW6gojeaZiNAZlMWeXExx53/SpPK8Gqrz+ixl0usyw==";
+        };
+        _UtVF0koH = {
+            "id" = "UtVF0koH";
+            "file" = "Dark Smooth GUI 26.2.x purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-+ig+rRuE+FCKb7UFXNLEcLzNfhFhcyD05uHIEmHckT692GpUgUl8f1RC+y11bhb0cVGML4L5tEzUy3n/EmvwHA==";
+        };
+        _lCotYjV3 = {
+            "id" = "lCotYjV3";
+            "file" = "Dark Smooth GUI 1.17.x blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-fjqghxf4/+HifieuzWSf2w5Fvp9/Du5S6jweqe5OiOdHlW4byrIaV1qnRINUmHABQYBEyIP9A9XOeRhfuVaLXw==";
+        };
+        _z0jBVq4n = {
+            "id" = "z0jBVq4n";
+            "file" = "Dark Smooth GUI 26.2.x blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-lSedZclg/suXy+deNd/g3YI+2pm3/zPNnVQGGbgn7UWhFIyhi8fCatIwV+5UNEA4FD35JWjHRKBti9sbXrroRw==";
+        };
+        _7F6mYSMD = {
+            "id" = "7F6mYSMD";
+            "file" = "Dark Smooth GUI 1.21.6-1.21.8 blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-Es847wIeIkUSp+4/ok3ABRShios7tW9ApsqU1Pl/YSc4Xmay2yrsD8AkzPVUfBioFnXAUHzL11Gcqf/W6jmFow==";
+        };
+        _IM4gMTcO = {
+            "id" = "IM4gMTcO";
+            "file" = "Dark Smooth GUI 26.1.x purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-enpxljwj8cuGV3ePyAmSR/dEkxnDFRcmMp9slW8laJ8kyBXLMf7+tDkAvzFBAxezi0YhkaxtUBZQ91gIyE8gdg==";
+        };
+        _1WzVowkY = {
+            "id" = "1WzVowkY";
+            "file" = "Dark Smooth GUI 1.21.11 blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-mr54bh4zD9rU5UE8KHkc/GjhBpssADdFVOUMiqc5eJnCDiqYrNjMLR5D2dmwEHCtLnPONOaM13VmiXw4BHoHUQ==";
+        };
+        _fYt89pZP = {
+            "id" = "fYt89pZP";
+            "file" = "Dark Smooth GUI 1.18.x purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-5ZryjUy7PXmtMvOmUgvQMM2BYRerzafjg0u0u9RR/872I+ynnwASo6YReuO0jjSl8LVcIOAVHO1j2VO/CdwqOQ==";
+        };
+        _inPzCYw5 = {
+            "id" = "inPzCYw5";
+            "file" = "Dark Smooth GUI 26.2.x.zip";
+            "hash" = "sha512-QSWJN4618xGsfGXoFUYjPuXjk1pjvy7nL62lklcH/XBFVLc82cHFQzp/rcmpqMoZcbIZvjehwy/anAjZKCD56A==";
+        };
+        _azIQIpw9 = {
+            "id" = "azIQIpw9";
+            "file" = "Dark Smooth GUI 26.1.x blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-4BimkGsKYhb1/1xaPfKhnMgT4iJT5L9rTqWh62HGo8Oc/NQ6tZNkPq/HOyimvfxRYFP6jAi1fCy+WTIJHG3DRA==";
+        };
+        _g4XBC2bo = {
+            "id" = "g4XBC2bo";
+            "file" = "Dark Smooth GUI 1.19.x purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-KSRvj0r49USOWQJVlxVJaq29BElkaCjFIYBWHewxoYdyAW52/Hl2QoQ0qLqxMjXYfJnI7ROysgE0AFgsXXnqnA==";
+        };
+        _5eLavF8e = {
+            "id" = "5eLavF8e";
+            "file" = "Dark Smooth GUI 1.20.5-1.21.5 blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-rT566LI+M428PJ+Byt/kwMblDNPjcBEWIWTFQGnwvt0H7towJH4jIoRgT9ZwSZDAJZ+2uBd1Z/m3D2cl9cMdZw==";
+        };
+        _7vbgKto8 = {
+            "id" = "7vbgKto8";
+            "file" = "Dark Smooth GUI 1.20-1.20.1.zip";
+            "hash" = "sha512-lqozrQ8HE4zHjC3BtKuElcHb+4rHGf8pCsk2oc8AeJ0Z3Ki3NvpHPqYuSe1XTy/KNGU3vZ9HSEtxtXsPNE7rUA==";
+        };
+        _hf4PLuiC = {
+            "id" = "hf4PLuiC";
+            "file" = "Dark Smooth GUI 1.19.x.zip";
+            "hash" = "sha512-8zUGoDRWOQ39aBOnL2qFJ2/uxtaisjLqPYNRYqYsRZ1Opt6+0M/nTPiem5OX7UrBhV+1otw3F8I8iOfYVOKuvg==";
+        };
+        _O8Pi7sNw = {
+            "id" = "O8Pi7sNw";
+            "file" = "Dark Smooth GUI 1.21.11.zip";
+            "hash" = "sha512-sBTPECVzn8ETH0wNSRoCWB+nzM9q2B3pa5az5o+y9LsE43Tw9jD+4hbehRLn+AveUapIz+cVVBUDGRYVY48N4w==";
+        };
+        _wl304EnI = {
+            "id" = "wl304EnI";
+            "file" = "Dark Smooth GUI 1.21.11 purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-cK15MH817i5wF3k426gENYnCVnToadjDrLZ7sahubQfXCy74ioZjIQtLIeTBmgSrZFiW9YR+cDPAFsr0dg37tA==";
+        };
+        _Q6mPXvsn = {
+            "id" = "Q6mPXvsn";
+            "file" = "Dark Smooth GUI 1.21.9-1.21.10.zip";
+            "hash" = "sha512-kN1q0eWtThWmUCoRplsc6gmqilZU30vKd3BFIEk7o/03GRD0qY5NMoGk5f3l3FcdlHfSOqOduM6hZYVBvZ+k1A==";
+        };
+        _Vlsn1sCY = {
+            "id" = "Vlsn1sCY";
+            "file" = "Dark Smooth GUI 1.21.6-1.21.8 purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-u/AiyHcEvxuSEAu4jRWH7CF9TJNHIxkugRXBanzjnAIjcCJgXTFkxRuooL/F+osSNYAuAZxHcaJov8YZoxwvjA==";
+        };
+        _B7emtElp = {
+            "id" = "B7emtElp";
+            "file" = "Dark Smooth GUI 1.21.9-1.21.10 purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-dCantVUyYizaqX/J/3plT5imHOFwYbiEIJkMyEf5/boJk/umgg4TmR8pxjUqucWV8Cj6yxGCI71akwO7ebEdEg==";
+        };
+        _Ehxd5L2s = {
+            "id" = "Ehxd5L2s";
+            "file" = "Dark Smooth GUI 1.18.x blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-0JJxTUYdDI7lbxatUBVZFtYZCPi6y772+spv35LE50hSB/obzNzF7QpKyEUPyNA6bLVEZ9vN19/MnP1cb/GCyg==";
+        };
+        _ZG5bE9s8 = {
+            "id" = "ZG5bE9s8";
+            "file" = "Dark Smooth GUI 1.20.5-1.21.5.zip";
+            "hash" = "sha512-6brCttGcAgR+Jz59WsQ7O+cdmD3TfaHFRX5nJ05Ygf5yERRdnIXpm9JCw7NBgb1aC/gTq/doOpvZiEKV3QR2zg==";
+        };
+        _KU6VTNCb = {
+            "id" = "KU6VTNCb";
+            "file" = "Dark Smooth GUI 1.21.6-1.21.8.zip";
+            "hash" = "sha512-qmmYRJyDmkNW6f/0aNrPE3nGFxU17waClamXWim7KJ2tFSaK0nQ5zu7Iq/2KdrAJb/8zecK8MxKfJqsq2TfVDQ==";
+        };
+        _uqBPujA2 = {
+            "id" = "uqBPujA2";
+            "file" = "Dark Smooth GUI 1.17.x purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-excNKbDZDhPbVU941H2po7n85tJmUxGSRZXAOnvkrc5H1/DzQTMqkhRVOsIKZyDkh6vhqPnl2YvbX6Fd4bQoKA==";
+        };
+        _hSDlG4R5 = {
+            "id" = "hSDlG4R5";
+            "file" = "Dark Smooth GUI 1.20.2-1.20.4.zip";
+            "hash" = "sha512-6cDrWA57k6RaWaDNFryMmK6uKt/uBpu7Ki0Fdp5rC16uxBRTT2utwtd54wHlZK1xjwtnnyrzK0d2hnIY33qwug==";
+        };
+        _7dj9f2A9 = {
+            "id" = "7dj9f2A9";
+            "file" = "Dark Smooth GUI 1.20.5-1.21.5 purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-GlmLS0I3959nANy3p4AuW69JdNKCaC1cN4daTl91IJXvj11lhGid26MtajETl/GqdZ1o89DbGhpMr0kzqkuK4w==";
+        };
+        _uGXBHOX0 = {
+            "id" = "uGXBHOX0";
+            "file" = "Dark Smooth GUI 26.1.x.zip";
+            "hash" = "sha512-r2q2iniME4e4N2TKkYe2oEUUGJuatODAe9eT7OhfmsReDM7RezujCbs9mbXK3OiYZukgzYW3rLK5sMRYOmfnFg==";
+        };
+        _5EOwsomx = {
+            "id" = "5EOwsomx";
+            "file" = "Dark Smooth GUI 1.20-1.20.1 purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-dFsqOGqZnfi3sRntLh16uQKF3jLqzpi3yiQQ3Yo79zGlSrcRYvXsZMTR0zJGQiW8KltxbdReOO9cr4rkiBZrWA==";
+        };
+        _TfrHxPUx = {
+            "id" = "TfrHxPUx";
+            "file" = "Dark Smooth GUI 1.21.9-1.21.10 blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-SxjO8ZYpZ8QpM+BYb8zWLx1vr2nV2KAqMa7R9KCvlsq15mXrG+lN0bzZxHR+UDaLs1UaI/Usa3Jd2tDBQ7ZQ+Q==";
+        };
+        _bN3Jp9cv = {
+            "id" = "bN3Jp9cv";
+            "file" = "Dark Smooth GUI 1.17.x.zip";
+            "hash" = "sha512-EjVYCUdvzdnVi8VgHhUpYx8dlgljSiS8dfdoC5ite2SKj9p48efxU9ZkfE6P7RG923Yxvq0FqgXI1HYqxbAGAA==";
+        };
+        _Qc1nJX9E = {
+            "id" = "Qc1nJX9E";
+            "file" = "Dark Smooth GUI 1.20.2-1.20.4 blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-IgKeZh9GS+HR9Dkx/4tC9Aur00l6l8atOC50V4GQO271NrdYywfCB81nqTOqLbP6xNg/CPx2Bj2ft+DahJRkmw==";
+        };
+        _I6RV9eYA = {
+            "id" = "I6RV9eYA";
+            "file" = "Dark Smooth GUI 1.20.2-1.20.4 purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-vAqt16706W+0GsmXTzE8tL7RNCRHi8GBF8iL25hmQAU2o8rMa2W/NAYBJ4AsfqQ9TeRLNotKiHjC+2kcZnTUaQ==";
+        };
+        _fFO5tFKi = {
+            "id" = "fFO5tFKi";
+            "file" = "Dark Smooth GUI 1.18.x.zip";
+            "hash" = "sha512-evORa06FD7pRJBZXQ9JfX7Igtm6AqGnuqSyI2d10njIC3eFGB7kH2FMZWqWV9nLnuwBsYQJvCZYzHCLsRv1a6Q==";
+        };
+        _x6TwsCSd = {
+            "id" = "x6TwsCSd";
+            "file" = "Dark Smooth GUI 26.3.x.zip";
+            "hash" = "sha512-hsYhRug9OwC5JadIdVnkX28CVvFA8ymGBHEaEdI/M6eNz2sbHsqesc1hnqMKuE5G2q10C5pP8Ro5ZAI/gWhpcg==";
+        };
+        _mzNdktpQ = {
+            "id" = "mzNdktpQ";
+            "file" = "Dark Smooth GUI 26.3.x blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-XHH8q9yGV08h3ul06/EekOIlYoMjnTmWorfB4rKWDkuPk0rw00O6Dv9PK7RV+C2R6ap5GsjC6rvCgY+4kZL4hQ==";
+        };
+        _nMpLW7jN = {
+            "id" = "nMpLW7jN";
+            "file" = "Dark Smooth GUI 26.3.x purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-1Xig8o6zJN+U+JeukJKtT+C0YBg1HeVeaw5MyND3V3Clvo562FeeDDeGUuIpLd1s16QeGa72grGnkkIOFMc+hw==";
+        };
     in {
         "nQtfkmmT" = _nQtfkmmT;
         "jpUglfCQ" = _jpUglfCQ;
@@ -1394,40 +1574,76 @@ let
         "bbyZmJxG" = _bbyZmJxG;
         "WPpi8cqo" = _WPpi8cqo;
         "sNAf0sPk" = _sNAf0sPk;
-        "minecraft-1.17" = _gu5EII8f;
-        "minecraft-1.17.1" = _gu5EII8f;
-        "minecraft-1.18" = _5quMI7xe;
-        "minecraft-1.18.1" = _5quMI7xe;
-        "minecraft-1.18.2" = _5quMI7xe;
-        "minecraft-1.19" = _v93Rjmiu;
-        "minecraft-1.19.1" = _v93Rjmiu;
-        "minecraft-1.19.2" = _v93Rjmiu;
-        "minecraft-1.19.3" = _v93Rjmiu;
-        "minecraft-1.19.4" = _v93Rjmiu;
-        "minecraft-1.20" = _BQbZaJmU;
-        "minecraft-1.20.1" = _BQbZaJmU;
-        "minecraft-1.20.2" = _DIyu4Y98;
-        "minecraft-1.20.3" = _DIyu4Y98;
-        "minecraft-1.20.4" = _DIyu4Y98;
-        "minecraft-1.20.5" = _BgalxE2V;
-        "minecraft-1.20.6" = _BgalxE2V;
-        "minecraft-1.21" = _BgalxE2V;
-        "minecraft-1.21.1" = _BgalxE2V;
-        "minecraft-1.21.2" = _BgalxE2V;
-        "minecraft-1.21.3" = _BgalxE2V;
-        "minecraft-1.21.4" = _BgalxE2V;
-        "minecraft-1.21.5" = _BgalxE2V;
-        "minecraft-1.21.6" = _yZlFAKt2;
-        "minecraft-1.21.7" = _yZlFAKt2;
-        "minecraft-1.21.8" = _yZlFAKt2;
-        "minecraft-1.21.9" = _FRggqRnL;
-        "minecraft-1.21.10" = _FRggqRnL;
-        "minecraft-1.21.11" = _dEqHyvYY;
-        "minecraft-26.1" = _x4qfUjqP;
-        "minecraft-26.1.1" = _x4qfUjqP;
-        "minecraft-26.1.2" = _x4qfUjqP;
-        "minecraft-26.2" = _gZQN6wvG;
-        "minecraft-26.3" = _sNAf0sPk;
+        "sirIREnz" = _sirIREnz;
+        "exSBdN8C" = _exSBdN8C;
+        "UtVF0koH" = _UtVF0koH;
+        "lCotYjV3" = _lCotYjV3;
+        "z0jBVq4n" = _z0jBVq4n;
+        "7F6mYSMD" = _7F6mYSMD;
+        "IM4gMTcO" = _IM4gMTcO;
+        "1WzVowkY" = _1WzVowkY;
+        "fYt89pZP" = _fYt89pZP;
+        "inPzCYw5" = _inPzCYw5;
+        "azIQIpw9" = _azIQIpw9;
+        "g4XBC2bo" = _g4XBC2bo;
+        "5eLavF8e" = _5eLavF8e;
+        "7vbgKto8" = _7vbgKto8;
+        "hf4PLuiC" = _hf4PLuiC;
+        "O8Pi7sNw" = _O8Pi7sNw;
+        "wl304EnI" = _wl304EnI;
+        "Q6mPXvsn" = _Q6mPXvsn;
+        "Vlsn1sCY" = _Vlsn1sCY;
+        "B7emtElp" = _B7emtElp;
+        "Ehxd5L2s" = _Ehxd5L2s;
+        "ZG5bE9s8" = _ZG5bE9s8;
+        "KU6VTNCb" = _KU6VTNCb;
+        "uqBPujA2" = _uqBPujA2;
+        "hSDlG4R5" = _hSDlG4R5;
+        "7dj9f2A9" = _7dj9f2A9;
+        "uGXBHOX0" = _uGXBHOX0;
+        "5EOwsomx" = _5EOwsomx;
+        "TfrHxPUx" = _TfrHxPUx;
+        "bN3Jp9cv" = _bN3Jp9cv;
+        "Qc1nJX9E" = _Qc1nJX9E;
+        "I6RV9eYA" = _I6RV9eYA;
+        "fFO5tFKi" = _fFO5tFKi;
+        "x6TwsCSd" = _x6TwsCSd;
+        "mzNdktpQ" = _mzNdktpQ;
+        "nMpLW7jN" = _nMpLW7jN;
+        "minecraft-1.17" = _bN3Jp9cv;
+        "minecraft-1.17.1" = _bN3Jp9cv;
+        "minecraft-1.18" = _fFO5tFKi;
+        "minecraft-1.18.1" = _fFO5tFKi;
+        "minecraft-1.18.2" = _fFO5tFKi;
+        "minecraft-1.19" = _hf4PLuiC;
+        "minecraft-1.19.1" = _hf4PLuiC;
+        "minecraft-1.19.2" = _hf4PLuiC;
+        "minecraft-1.19.3" = _hf4PLuiC;
+        "minecraft-1.19.4" = _hf4PLuiC;
+        "minecraft-1.20" = _5EOwsomx;
+        "minecraft-1.20.1" = _5EOwsomx;
+        "minecraft-1.20.2" = _I6RV9eYA;
+        "minecraft-1.20.3" = _I6RV9eYA;
+        "minecraft-1.20.4" = _I6RV9eYA;
+        "minecraft-1.20.5" = _7dj9f2A9;
+        "minecraft-1.20.6" = _7dj9f2A9;
+        "minecraft-1.21" = _7dj9f2A9;
+        "minecraft-1.21.1" = _7dj9f2A9;
+        "minecraft-1.21.2" = _7dj9f2A9;
+        "minecraft-1.21.3" = _7dj9f2A9;
+        "minecraft-1.21.4" = _7dj9f2A9;
+        "minecraft-1.21.5" = _7dj9f2A9;
+        "minecraft-1.21.6" = _KU6VTNCb;
+        "minecraft-1.21.7" = _KU6VTNCb;
+        "minecraft-1.21.8" = _KU6VTNCb;
+        "minecraft-1.21.9" = _TfrHxPUx;
+        "minecraft-1.21.10" = _TfrHxPUx;
+        "minecraft-1.21.11" = _wl304EnI;
+        "minecraft-26.1" = _uGXBHOX0;
+        "minecraft-26.1.1" = _uGXBHOX0;
+        "minecraft-26.1.2" = _uGXBHOX0;
+        "minecraft-26.2" = _inPzCYw5;
+        "minecraft-26.3" = _nMpLW7jN;
         "pkg-0.4.0+1.17.x" = _nQtfkmmT;
         "pkg-0.4.0+1.18.x" = _jpUglfCQ;
         "pkg-0.4.0+1.19.x" = _vLkidZxU;
@@ -1660,7 +1876,43 @@ let
         "pkg-0.14.1+26.3.x-blue" = _bbyZmJxG;
         "pkg-0.14.2-26.3.x" = _WPpi8cqo;
         "pkg-0.14.2-26.3.x-blue" = _sNAf0sPk;
-        "default" = _sNAf0sPk;
+        "pkg-0.15.0+1.19.x-blue" = _sirIREnz;
+        "pkg-0.15.0+1.20-1.20.1-blue" = _exSBdN8C;
+        "pkg-0.15.0+26.2.x-purple" = _UtVF0koH;
+        "pkg-0.15.0+1.17.x-blue" = _lCotYjV3;
+        "pkg-0.15.0+26.2.x-blue" = _z0jBVq4n;
+        "pkg-0.15.0+1.21.6-1.21.8-blue" = _7F6mYSMD;
+        "pkg-0.15.0+26.1.x-purple" = _IM4gMTcO;
+        "pkg-0.15.0+1.21.11-blue" = _1WzVowkY;
+        "pkg-0.15.0+1.18.x-purple" = _fYt89pZP;
+        "pkg-0.15.0+26.2.x" = _inPzCYw5;
+        "pkg-0.15.0+26.1.x-blue" = _azIQIpw9;
+        "pkg-0.15.0+1.19.x-purple" = _g4XBC2bo;
+        "pkg-0.15.0+1.20.5-1.21.5-blue" = _5eLavF8e;
+        "pkg-0.15.0+1.20-1.20.1" = _7vbgKto8;
+        "pkg-0.15.0+1.19.x" = _hf4PLuiC;
+        "pkg-0.15.0+1.21.11" = _O8Pi7sNw;
+        "pkg-0.15.0+1.21.11-purple" = _wl304EnI;
+        "pkg-0.15.0+1.21.9-1.21.10" = _Q6mPXvsn;
+        "pkg-0.15.0+1.21.6-1.21.8-purple" = _Vlsn1sCY;
+        "pkg-0.15.0+1.21.9-1.21.10-purple" = _B7emtElp;
+        "pkg-0.15.0+1.18.x-blue" = _Ehxd5L2s;
+        "pkg-0.15.0+1.20.5-1.21.5" = _ZG5bE9s8;
+        "pkg-0.15.0+1.21.6-1.21.8" = _KU6VTNCb;
+        "pkg-0.15.0+1.17.x-purple" = _uqBPujA2;
+        "pkg-0.15.0+1.20.2-1.20.4" = _hSDlG4R5;
+        "pkg-0.15.0+1.20.5-1.21.5-purple" = _7dj9f2A9;
+        "pkg-0.15.0+26.1.x" = _uGXBHOX0;
+        "pkg-0.15.0+1.20-1.20.1-purple" = _5EOwsomx;
+        "pkg-0.15.0+1.21.9-1.21.10-blue" = _TfrHxPUx;
+        "pkg-0.15.0+1.17.x" = _bN3Jp9cv;
+        "pkg-0.15.0+1.20.2-1.20.4-blue" = _Qc1nJX9E;
+        "pkg-0.15.0+1.20.2-1.20.4-purple" = _I6RV9eYA;
+        "pkg-0.15.0+1.18.x" = _fFO5tFKi;
+        "pkg-0.15.0+26.3.x" = _x6TwsCSd;
+        "pkg-0.15.0+26.3.x-blue" = _mzNdktpQ;
+        "pkg-0.15.0+26.3.x-purple" = _nMpLW7jN;
+        "default" = _nMpLW7jN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dark-smooth-gui";

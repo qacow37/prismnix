@@ -276,6 +276,16 @@ let
             "file" = "rosegoldequipment-fabric-26.3-1.11.0.jar";
             "hash" = "sha512-flqkeDha66CbZjChjAGYzEYhzu/Gyl3zG9k9Mn81NZzczVdBrgtvAEEHgqa810EBX9McR0rZPCpSoVv0sVthSw==";
         };
+        _7DtveBEI = {
+            "id" = "7DtveBEI";
+            "file" = "rosegoldequipment-fabric-26.2-1.11.0.jar";
+            "hash" = "sha512-dmMgAW1+hsqMI1CSTAU3D2m55tGu2nlv0eYlDIHsr0qwpVyUy9WE3mQV/51UK6Zo1Ez4HrHvl3b3Kcw+GOooHw==";
+        };
+        _wreJuCWm = {
+            "id" = "wreJuCWm";
+            "file" = "rosegoldequipment-fabric-26.1-1.11.0.jar";
+            "hash" = "sha512-AAlN1ETM6PnbbQLN5rVrKiZVoQhGgCMRXFRuXsII/L2CZX9f6QBlF5weUEE+m8mRByrFnzBgPd9k9bxD8jwd0Q==";
+        };
     in {
         "EmjDGQDc" = _EmjDGQDc;
         "sqYxoxu9" = _sqYxoxu9;
@@ -332,6 +342,8 @@ let
         "RSaDKvII" = _RSaDKvII;
         "MTq5Zzkf" = _MTq5Zzkf;
         "QsDlCbIn" = _QsDlCbIn;
+        "7DtveBEI" = _7DtveBEI;
+        "wreJuCWm" = _wreJuCWm;
         "fabric-1.20" = _uswiNwoW;
         "fabric-1.20.1" = _uswiNwoW;
         "fabric-1.21" = _XZMlToRo;
@@ -343,8 +355,10 @@ let
         "fabric-1.21.10" = _LLEI8jcf;
         "fabric-1.21.11" = _6XT656hw;
         "fabric-26.3" = _QsDlCbIn;
-        "fabric-26.1.2" = _L1puyFwI;
-        "fabric-26.2" = _VmWvGAzW;
+        "fabric-26.1.2" = _wreJuCWm;
+        "fabric-26.2" = _7DtveBEI;
+        "fabric-26.1.1" = _wreJuCWm;
+        "fabric-26.1" = _wreJuCWm;
         "neoforge-1.21" = _a1qbn1Fo;
         "neoforge-1.21.1" = _a1qbn1Fo;
         "neoforge-1.21.11" = _L2dbaiet;
@@ -387,8 +401,8 @@ let
         "pkg-1.8.1" = _NOfemtcD;
         "pkg-1.8.9" = _LLEI8jcf;
         "pkg-1.10.0" = _cWc4FHdP;
-        "pkg-1.11.0" = _QsDlCbIn;
-        "default" = _QsDlCbIn;
+        "pkg-1.11.0" = _wreJuCWm;
+        "default" = _wreJuCWm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rose-gold-equipment";

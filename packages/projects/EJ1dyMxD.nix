@@ -266,6 +266,11 @@ let
             "file" = "Mello 0.734.zip";
             "hash" = "sha512-DLpiHtV4mu1TTNdbbwzcCLldkKRuNrZ0dXUKsiaM3Dk0+7eSbsUuwiaRje27z2qOfm0KI7HGe44LlIsGEtumsw==";
         };
+        _bNN4bNUh = {
+            "id" = "bNN4bNUh";
+            "file" = "Mello 0.7341.zip";
+            "hash" = "sha512-zA9q5msbWdMhXhU0pe8/amDG0DV8YPcq374maLh2yNRZSGbPI+XkKlDW+U4q+IX9DAzpKhIRSLdlKVfnovZd5g==";
+        };
     in {
         "A6PSFluC" = _A6PSFluC;
         "YDfXIcW9" = _YDfXIcW9;
@@ -320,6 +325,7 @@ let
         "Fk3KTxqN" = _Fk3KTxqN;
         "vDheK1vA" = _vDheK1vA;
         "IzIIAzwV" = _IzIIAzwV;
+        "bNN4bNUh" = _bNN4bNUh;
         "iris-1.21" = _ZPvmUpma;
         "iris-1.21.1" = _ZPvmUpma;
         "iris-1.21.2" = _ZPvmUpma;
@@ -335,7 +341,7 @@ let
         "iris-26.1" = _Wlv7gxcf;
         "iris-26.1.1" = _Wlv7gxcf;
         "iris-26.1.2" = _Wlv7gxcf;
-        "iris-26.2" = _IzIIAzwV;
+        "iris-26.2" = _bNN4bNUh;
         "iris-1.20" = _ZPvmUpma;
         "iris-1.20.1" = _ZPvmUpma;
         "iris-1.20.2" = _ZPvmUpma;
@@ -343,7 +349,7 @@ let
         "iris-1.20.4" = _ZPvmUpma;
         "iris-1.20.5" = _ZPvmUpma;
         "iris-1.20.6" = _ZPvmUpma;
-        "iris-26.3" = _IzIIAzwV;
+        "iris-26.3" = _bNN4bNUh;
         "pkg-0.1" = _A6PSFluC;
         "pkg-0.2" = _YDfXIcW9;
         "pkg-0.21" = _YSUdW5dR;
@@ -397,7 +403,8 @@ let
         "pkg-0.732" = _Fk3KTxqN;
         "pkg-0.733" = _vDheK1vA;
         "pkg-0.734" = _IzIIAzwV;
-        "default" = _IzIIAzwV;
+        "pkg-0.7341" = _bNN4bNUh;
+        "default" = _bNN4bNUh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mello";

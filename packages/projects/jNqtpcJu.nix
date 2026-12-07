@@ -301,6 +301,16 @@ let
             "file" = "mebahelrpgrquest-3.6.1-fabric-1.21.1.jar";
             "hash" = "sha512-HCjf4RLEWICO5xFygAMOchgVnBHqARsXd1h42Hx+7RpSjxEW8ivQZhKDKNYK4oript+j+b+eE/UZZGp9fGWt4A==";
         };
+        _hS1HQd9A = {
+            "id" = "hS1HQd9A";
+            "file" = "mebahelrpgrquest-4.0.0-fabric-1.21.1.jar";
+            "hash" = "sha512-Wskt5GcDSeT2CmJL6/gkNBWYa4pYYf8qY1upsu/GMSAScr6Ep937Op7snpJuUv0+XKw1J/Js2mcflsD0WHJkCw==";
+        };
+        _l9E2t7OE = {
+            "id" = "l9E2t7OE";
+            "file" = "mebahelrpgrquest-4.0.0-fabric-1.20.1.jar";
+            "hash" = "sha512-7iw2K4PRvuPvZ9vqxQ7BAFPqPdX3hWLp939B6wxwC1X0seVPPZ+R2hfH+VLERgixk9HnPbCkAVwrOD706AhzJQ==";
+        };
     in {
         "SYPRhHjr" = _SYPRhHjr;
         "5LOmY4Gy" = _5LOmY4Gy;
@@ -362,22 +372,24 @@ let
         "mp85jMTP" = _mp85jMTP;
         "az86zBhh" = _az86zBhh;
         "wyUw5OJM" = _wyUw5OJM;
-        "fabric-1.20" = _az86zBhh;
-        "fabric-1.20.1" = _az86zBhh;
-        "fabric-1.21" = _wyUw5OJM;
-        "fabric-1.21.1" = _wyUw5OJM;
-        "forge-1.20" = _az86zBhh;
-        "forge-1.20.1" = _az86zBhh;
-        "forge-1.21" = _tVDXsK1Z;
-        "forge-1.21.1" = _tVDXsK1Z;
-        "neoforge-1.20" = _qkCI2yhF;
-        "neoforge-1.20.1" = _qkCI2yhF;
-        "neoforge-1.21" = _wyUw5OJM;
-        "neoforge-1.21.1" = _wyUw5OJM;
-        "quilt-1.20" = _az86zBhh;
-        "quilt-1.20.1" = _az86zBhh;
-        "quilt-1.21" = _wyUw5OJM;
-        "quilt-1.21.1" = _wyUw5OJM;
+        "hS1HQd9A" = _hS1HQd9A;
+        "l9E2t7OE" = _l9E2t7OE;
+        "fabric-1.20" = _l9E2t7OE;
+        "fabric-1.20.1" = _l9E2t7OE;
+        "fabric-1.21" = _hS1HQd9A;
+        "fabric-1.21.1" = _hS1HQd9A;
+        "forge-1.20" = _l9E2t7OE;
+        "forge-1.20.1" = _l9E2t7OE;
+        "forge-1.21" = _hS1HQd9A;
+        "forge-1.21.1" = _hS1HQd9A;
+        "neoforge-1.20" = _l9E2t7OE;
+        "neoforge-1.20.1" = _l9E2t7OE;
+        "neoforge-1.21" = _hS1HQd9A;
+        "neoforge-1.21.1" = _hS1HQd9A;
+        "quilt-1.20" = _l9E2t7OE;
+        "quilt-1.20.1" = _l9E2t7OE;
+        "quilt-1.21" = _hS1HQd9A;
+        "quilt-1.21.1" = _hS1HQd9A;
         "pkg-1.0.3-fabric-1.20.1" = _SYPRhHjr;
         "pkg-1.0.3-fabric-1.21.1" = _5LOmY4Gy;
         "pkg-1.0.4-fabric-1.21.1" = _b2C1hiUl;
@@ -438,7 +450,9 @@ let
         "pkg-3.6.0-fabric-1.20.1" = _mp85jMTP;
         "pkg-3.6.1-fabric-1.20.1" = _az86zBhh;
         "pkg-3.6.1-fabric-1.21.1" = _wyUw5OJM;
-        "default" = _wyUw5OJM;
+        "pkg-4.0.0-fabric-1.21.1" = _hS1HQd9A;
+        "pkg-4.0.0-fabric-1.20.1" = _l9E2t7OE;
+        "default" = _l9E2t7OE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mebahels-rpg-villager-quests-and-companions";

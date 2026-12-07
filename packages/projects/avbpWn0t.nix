@@ -386,6 +386,26 @@ let
             "file" = "athen-0.4.3+26.3.jar";
             "hash" = "sha512-4Q9EiVCqZPOsEWHxinE5RvTPN0cmSoz/6XOg9WQDeAGd0T/TPHgqlYCw5T7cxl9qJr15e9R1sFMJAe/SEB6g5A==";
         };
+        _yOimuXAI = {
+            "id" = "yOimuXAI";
+            "file" = "athen-0.4.4+26.1.jar";
+            "hash" = "sha512-GMjoepWYQLa2f16YgNLEK5webcqIOrA191cG/YDP9WRlEhUuIUsBtvlGmPzN9g6FMs1CJ0W1m5rLr8uKh63i8g==";
+        };
+        _ujnbR2MT = {
+            "id" = "ujnbR2MT";
+            "file" = "athen-0.4.4+26.2.jar";
+            "hash" = "sha512-tAoUEiLlscTaiAUp1XFCCtY74J3+CJtXkbH542opQncPsSF1pFU6jIdRKL9OzBlzJlPibZ/aqZEp/ydog2h8TA==";
+        };
+        _7FEPdaI4 = {
+            "id" = "7FEPdaI4";
+            "file" = "athen-0.4.4+26.3.jar";
+            "hash" = "sha512-yAdSQoQ+42/AL3C8WOUD32vviW8s5CX+Sw4WdCpiNX14EgYsy109du0B1hd1f7kaAVQ978cWBxaiz22scYDbhQ==";
+        };
+        _wWCPGMqR = {
+            "id" = "wWCPGMqR";
+            "file" = "athen-0.4.4+26.4.jar";
+            "hash" = "sha512-hNafP8YGwjcOju/UwolnM79r8Of8KlFIunyZRduZchgNSnIcVjGVJhxttx2tnBBUfCiE9tn87+WZiZjZ5pDVhw==";
+        };
     in {
         "QLTdoTzb" = _QLTdoTzb;
         "5vguU7Nv" = _5vguU7Nv;
@@ -464,14 +484,19 @@ let
         "MP0wQxIy" = _MP0wQxIy;
         "mEenAeLb" = _mEenAeLb;
         "m1s5S5YM" = _m1s5S5YM;
+        "yOimuXAI" = _yOimuXAI;
+        "ujnbR2MT" = _ujnbR2MT;
+        "7FEPdaI4" = _7FEPdaI4;
+        "wWCPGMqR" = _wWCPGMqR;
         "fabric-1.21.9" = _jmaoMXwW;
         "fabric-1.21.10" = _jmaoMXwW;
         "fabric-1.21.11" = _NlVvtoTz;
-        "fabric-26.1" = _MP0wQxIy;
-        "fabric-26.1.1" = _MP0wQxIy;
-        "fabric-26.1.2" = _MP0wQxIy;
-        "fabric-26.2" = _mEenAeLb;
-        "fabric-26.3" = _m1s5S5YM;
+        "fabric-26.1" = _yOimuXAI;
+        "fabric-26.1.1" = _yOimuXAI;
+        "fabric-26.1.2" = _yOimuXAI;
+        "fabric-26.2" = _ujnbR2MT;
+        "fabric-26.3" = _7FEPdaI4;
+        "fabric-26.4-rc-1" = _wWCPGMqR;
         "pkg-0.0.1" = _5vguU7Nv;
         "pkg-0.0.2" = _fSxFOAzH;
         "pkg-0.0.3" = _ahqpVM0m;
@@ -505,7 +530,8 @@ let
         "pkg-0.4.1" = _eWaOMtq6;
         "pkg-0.4.2" = _zuUkhNUo;
         "pkg-0.4.3" = _m1s5S5YM;
-        "default" = _m1s5S5YM;
+        "pkg-0.4.4" = _wWCPGMqR;
+        "default" = _wWCPGMqR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "athen";

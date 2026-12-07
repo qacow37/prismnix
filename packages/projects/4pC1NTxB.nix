@@ -26,12 +26,24 @@ let
             "file" = "furnace-progress-0.2.jar";
             "hash" = "sha512-Q3ThWFaJ8JzILwlVSkcJu/sItBxbypXNEfpY3Mupo2pJTS7PASzc0Y6yXUDAc2UoIaSAvxA9926OFlGyIomg9A==";
         };
+        _tWLU72r2 = {
+            "id" = "tWLU72r2";
+            "file" = "FP 26.3-1.zip";
+            "hash" = "sha512-6KKZm+46S7BNDSqta6R2mZW+KLEIrbFQThMmxNrqurp5fpebxoi9elE5zoCzktZn44iPy+CQtsZeDriOtth/0g==";
+        };
+        _GXUWHqDl = {
+            "id" = "GXUWHqDl";
+            "file" = "furnace-progress-26.3-1.jar";
+            "hash" = "sha512-h3KnxHzl9WH8Qu2+doO9EQExchpIUWU3JnHUeh4YoPp8RwmrtMlTelXfEzNgVMwdSH1HhrVqg9y4xfnbbOMNcQ==";
+        };
     in {
         "QFYqRD61" = _QFYqRD61;
         "7n53J3V5" = _7n53J3V5;
         "rOP8KpOv" = _rOP8KpOv;
         "PatAEeBH" = _PatAEeBH;
         "QZNg4Kom" = _QZNg4Kom;
+        "tWLU72r2" = _tWLU72r2;
+        "GXUWHqDl" = _GXUWHqDl;
         "datapack-1.21.7" = _7n53J3V5;
         "datapack-1.21.8" = _7n53J3V5;
         "datapack-1.21.9" = _7n53J3V5;
@@ -41,6 +53,7 @@ let
         "datapack-26.1.1" = _7n53J3V5;
         "datapack-26.1.2" = _7n53J3V5;
         "datapack-26.2" = _PatAEeBH;
+        "datapack-26.3" = _tWLU72r2;
         "fabric-1.21.7" = _rOP8KpOv;
         "fabric-1.21.8" = _rOP8KpOv;
         "fabric-1.21.9" = _rOP8KpOv;
@@ -50,6 +63,7 @@ let
         "fabric-26.1.1" = _rOP8KpOv;
         "fabric-26.1.2" = _rOP8KpOv;
         "fabric-26.2" = _QZNg4Kom;
+        "fabric-26.3" = _GXUWHqDl;
         "forge-1.21.7" = _rOP8KpOv;
         "forge-1.21.8" = _rOP8KpOv;
         "forge-1.21.9" = _rOP8KpOv;
@@ -59,6 +73,7 @@ let
         "forge-26.1.1" = _rOP8KpOv;
         "forge-26.1.2" = _rOP8KpOv;
         "forge-26.2" = _QZNg4Kom;
+        "forge-26.3" = _GXUWHqDl;
         "neoforge-1.21.7" = _rOP8KpOv;
         "neoforge-1.21.8" = _rOP8KpOv;
         "neoforge-1.21.9" = _rOP8KpOv;
@@ -68,6 +83,7 @@ let
         "neoforge-26.1.1" = _rOP8KpOv;
         "neoforge-26.1.2" = _rOP8KpOv;
         "neoforge-26.2" = _QZNg4Kom;
+        "neoforge-26.3" = _GXUWHqDl;
         "quilt-1.21.7" = _rOP8KpOv;
         "quilt-1.21.8" = _rOP8KpOv;
         "quilt-1.21.9" = _rOP8KpOv;
@@ -77,12 +93,15 @@ let
         "quilt-26.1.1" = _rOP8KpOv;
         "quilt-26.1.2" = _rOP8KpOv;
         "quilt-26.2" = _QZNg4Kom;
+        "quilt-26.3" = _GXUWHqDl;
         "pkg-0.1.0" = _QFYqRD61;
         "pkg-0.1.1" = _7n53J3V5;
         "pkg-0.1.1+mod" = _rOP8KpOv;
         "pkg-0.2" = _PatAEeBH;
         "pkg-0.2+mod" = _QZNg4Kom;
-        "default" = _QZNg4Kom;
+        "pkg-26.3-1" = _tWLU72r2;
+        "pkg-26.3-1+mod" = _GXUWHqDl;
+        "default" = _GXUWHqDl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "furnace-progress";

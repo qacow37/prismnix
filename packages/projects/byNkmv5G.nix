@@ -1661,6 +1661,26 @@ let
             "file" = "SkyHanni-9.6.0-mc26.2.jar";
             "hash" = "sha512-KfU8AWaptRkT0piVnGt9Zy7a9sQNxvd4+GlprQkHj+QRoKsK4rwAOQu+tdIMQoA2Yx1cXDlIsa1H+CEnqSGg6A==";
         };
+        _INaAZOMt = {
+            "id" = "INaAZOMt";
+            "file" = "SkyHanni-9.7.0-mc26.2.jar";
+            "hash" = "sha512-YqVLLDjnBBJXiRNmL94wzAMraX4ukbe+3Pg8IQ+qH/MegmLcVYZIEtZxjuN70QO4taqdlgVL/Frx8+9gDty9TA==";
+        };
+        _jSER7VNP = {
+            "id" = "jSER7VNP";
+            "file" = "SkyHanni-9.7.0-mc26.3.jar";
+            "hash" = "sha512-I+EPo8IcGIt8HcE46M9VN85juxG6gBc5DGoz1YeiBQH71qQhPm4yJ2bDFUJQF9CyOnUfnBUQtmOzJD+dO+yXfA==";
+        };
+        _iZCjBtg3 = {
+            "id" = "iZCjBtg3";
+            "file" = "SkyHanni-9.8.0-mc26.2.jar";
+            "hash" = "sha512-0ZswerMH/mNhtkKljGJTqQI/EwJ3mKR0jI9SHUmK8eaVXO+h2XlwqIOQK/bypC3LANTxqZz9ZpP9s3K0sjfaUQ==";
+        };
+        _JvY4NpY8 = {
+            "id" = "JvY4NpY8";
+            "file" = "SkyHanni-9.8.0-mc26.3.jar";
+            "hash" = "sha512-dcF4qONVHUf7pLLtk7X6MdxsQsbIvNS8/tWOZijXR6pYQEwr+cEY9nF/HVHmlpkgXiCele8ipX/qJWyd0k72Kw==";
+        };
     in {
         "ZuUVqEsi" = _ZuUVqEsi;
         "i8BphxhE" = _i8BphxhE;
@@ -1994,6 +2014,10 @@ let
         "N4SneavR" = _N4SneavR;
         "wXi5hGfm" = _wXi5hGfm;
         "fqIugDS5" = _fqIugDS5;
+        "INaAZOMt" = _INaAZOMt;
+        "jSER7VNP" = _jSER7VNP;
+        "iZCjBtg3" = _iZCjBtg3;
+        "JvY4NpY8" = _JvY4NpY8;
         "forge-1.8.9" = _fuXU8Z4d;
         "fabric-1.21.5" = _5tNfK6cm;
         "fabric-1.21.7" = _gLwFaLYA;
@@ -2003,7 +2027,8 @@ let
         "fabric-26.1" = _wXi5hGfm;
         "fabric-26.1.1" = _wXi5hGfm;
         "fabric-26.1.2" = _wXi5hGfm;
-        "fabric-26.2" = _fqIugDS5;
+        "fabric-26.2" = _iZCjBtg3;
+        "fabric-26.3" = _JvY4NpY8;
         "pkg-0.17" = _ZuUVqEsi;
         "pkg-0.18" = _i8BphxhE;
         "pkg-0.19" = _NhVnjzXU;
@@ -2153,7 +2178,9 @@ let
         "pkg-9.4.0" = _AS7NPABL;
         "pkg-9.5.0" = _N4SneavR;
         "pkg-9.6.0" = _fqIugDS5;
-        "default" = _fqIugDS5;
+        "pkg-9.7.0" = _jSER7VNP;
+        "pkg-9.8.0" = _JvY4NpY8;
+        "default" = _JvY4NpY8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyhanni";

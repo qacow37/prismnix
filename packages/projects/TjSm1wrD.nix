@@ -361,6 +361,26 @@ let
             "file" = "modernfix-neoforge-5.27.23+mc26.3.jar";
             "hash" = "sha512-GCCDk03KaMqfS0/6+5lM9XOkKSk7WQvFEGseFvzpEOYTGKTcL4iPsf4pMN1wAjNtdTBWZxPg6tedsdSr0aUdqg==";
         };
+        _jK7n7zAs = {
+            "id" = "jK7n7zAs";
+            "file" = "modernfix-5.27.21-build.1.jar";
+            "hash" = "sha512-fedoFl1kx87ro7lrUe7DXsULFUdwGQZOl5DrU0OiOcn+wy3vjRzfQm9cn8ONwyEf5d4a+OiauYbkTb/cKhhaLg==";
+        };
+        _L57PZeYe = {
+            "id" = "L57PZeYe";
+            "file" = "modernfix-5.27.21-build.1.jar";
+            "hash" = "sha512-KXSNEAj8bVSDz2azGAvM52Egezl4qO52y/haDMlsKuFJ2hSxB6XYl9r7yy6/+DGJT8rSfJZI8fl54+5PW9Dn/Q==";
+        };
+        _ZZxMH54x = {
+            "id" = "ZZxMH54x";
+            "file" = "modernfix-5.27.21-build.1.jar";
+            "hash" = "sha512-/BwVfuuvJpuIcIO4BU1h92XOv9BKfvVis3NkeJAk6z99IyoPYngCuQIryYfpLMek5fbnP3dIO8xjvlnsunKytw==";
+        };
+        _L3cohm1v = {
+            "id" = "L3cohm1v";
+            "file" = "modernfix-5.27.21-build.1.jar";
+            "hash" = "sha512-dvciKZMiwtAzzC0NnRTKK5I2DavB3xZ3YdMb7L96FYiIGtS0C43f9pM+gCuFq2E5r1XY6m4/8Ch610rktGiBaQ==";
+        };
     in {
         "1hUYQbO1" = _1hUYQbO1;
         "6y7vk6OJ" = _6y7vk6OJ;
@@ -434,6 +454,10 @@ let
         "QrRIY2rV" = _QrRIY2rV;
         "n3kCqGn7" = _n3kCqGn7;
         "EN1XVG4V" = _EN1XVG4V;
+        "jK7n7zAs" = _jK7n7zAs;
+        "L57PZeYe" = _L57PZeYe;
+        "ZZxMH54x" = _ZZxMH54x;
+        "L3cohm1v" = _L3cohm1v;
         "fabric-1.21.5" = _omNF5V4a;
         "fabric-1.21.6" = _ve3rdBen;
         "fabric-1.21.7" = _jUkOKuZd;
@@ -451,17 +475,18 @@ let
         "fabric-26.1-rc-1" = _dqQ7mabN;
         "fabric-26.1-rc-2" = _dqQ7mabN;
         "fabric-26.1-rc-3" = _dqQ7mabN;
-        "fabric-26.1" = _cTKaCklf;
-        "fabric-26.1.1" = _cTKaCklf;
-        "fabric-26.1.2" = _cTKaCklf;
+        "fabric-26.1" = _jK7n7zAs;
+        "fabric-26.1.1" = _jK7n7zAs;
+        "fabric-26.1.2" = _jK7n7zAs;
         "fabric-26.2-snapshot-5" = _w7Vm7Ded;
         "fabric-26.2-rc-2" = _PwwAXPGv;
-        "fabric-26.2" = _50uUra83;
+        "fabric-26.2" = _L57PZeYe;
         "fabric-26.3-snapshot-1" = _RboPRovb;
         "fabric-26.3-snapshot-2" = _tRayAQFL;
-        "fabric-26.3" = _pa9cAfYg;
+        "fabric-26.3" = _ZZxMH54x;
         "fabric-26.4-snapshot-1" = _yoaUd1cG;
         "fabric-26.4-snapshot-2" = _n3kCqGn7;
+        "fabric-26.4-rc-1" = _L3cohm1v;
         "neoforge-1.21.5" = _ubTim9kP;
         "neoforge-1.21.6" = _ftrCkhGL;
         "neoforge-1.21.7" = _28HpmKig;
@@ -510,7 +535,8 @@ let
         "pkg-5.27.19-build.2" = _50uUra83;
         "pkg-5.27.20-build.2" = _n3kCqGn7;
         "pkg-5.26.3-build.2" = _QrRIY2rV;
-        "default" = _EN1XVG4V;
+        "pkg-5.27.21-build.1" = _L3cohm1v;
+        "default" = _L3cohm1v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modernfix-mvus";

@@ -26,19 +26,27 @@ let
             "file" = "cacophony-0.1.3-1.21.1.jar";
             "hash" = "sha512-SmoFYN7YJJLw6+uX+6CJGrxfjjWTpSkmZfyWFpfYueHRZOkpe1d0T7+sTMogvKNXc185AWFFIYaccMPH2X/meA==";
         };
+        _mzukbkUv = {
+            "id" = "mzukbkUv";
+            "file" = "cacophony-20.0.0-1.20.1.jar";
+            "hash" = "sha512-WTSLW1yjI9lEhTg/ER2O26Gq2laBfUfzQMm2V+Ad7Xnhm8nBzo7isDTWtbP8QhQXE3+EDX9Cf3B2cpvyF6P2HQ==";
+        };
     in {
         "1qXxrmRE" = _1qXxrmRE;
         "R5cA94i2" = _R5cA94i2;
         "r2Hdk53e" = _r2Hdk53e;
         "MzristoM" = _MzristoM;
         "dYDbArCF" = _dYDbArCF;
+        "mzukbkUv" = _mzukbkUv;
         "neoforge-1.21.1" = _dYDbArCF;
+        "forge-1.20.1" = _mzukbkUv;
         "pkg-0.0.0-1.21.1" = _1qXxrmRE;
         "pkg-0.1.0-1.21.1" = _R5cA94i2;
         "pkg-0.1.1-1.21.1" = _r2Hdk53e;
         "pkg-0.1.2-1.21.1" = _MzristoM;
         "pkg-0.1.3-1.21.1" = _dYDbArCF;
-        "default" = _dYDbArCF;
+        "pkg-20.0.0-1.20.1" = _mzukbkUv;
+        "default" = _mzukbkUv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cacophony-tfc";

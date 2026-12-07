@@ -186,6 +186,11 @@ let
             "file" = "netherarchives-0.5.11+mc26.1.2.jar";
             "hash" = "sha512-7eM/g7rZYMAeuIai/iy5oI2Mr4oemaANJDzOHFDpBYQYmaWnTzegvqEtyJEepR7JIHz9YXVhp27c+vlylNGfmg==";
         };
+        _71euloff = {
+            "id" = "71euloff";
+            "file" = "netherarchives-0.5.11+mc26.4.jar";
+            "hash" = "sha512-nBoUMpZLkLYo9+uJ2Af9f/cmpjmowWfr4HHCBhVxA5EQS/AjKe23c68ds3EfSZzDakbDUn5yj2nRq505eMQxmg==";
+        };
     in {
         "V2eyWOmB" = _V2eyWOmB;
         "D3u9rHsh" = _D3u9rHsh;
@@ -224,6 +229,7 @@ let
         "LQ5gHr90" = _LQ5gHr90;
         "VfvmcHnX" = _VfvmcHnX;
         "rgXWsVkk" = _rgXWsVkk;
+        "71euloff" = _71euloff;
         "fabric-1.20.2" = _liW4i7Ay;
         "fabric-1.20.3" = _mN8J9udt;
         "fabric-1.20.4" = _mN8J9udt;
@@ -249,6 +255,7 @@ let
         "fabric-26.3-rc-2" = _LQ5gHr90;
         "fabric-26.3-rc-3" = _LQ5gHr90;
         "fabric-26.3" = _VfvmcHnX;
+        "fabric-26.4-rc-1" = _71euloff;
         "quilt-1.20.1" = _CaohzZsn;
         "quilt-1.20.2" = _liW4i7Ay;
         "pkg-0.1.0" = _V2eyWOmB;
@@ -288,7 +295,8 @@ let
         "pkg-0.5.10+mc26.3" = _LQ5gHr90;
         "pkg-0.5.11+mc26.3" = _VfvmcHnX;
         "pkg-0.5.11+mc26.1.2" = _rgXWsVkk;
-        "default" = _rgXWsVkk;
+        "pkg-0.5.11+mc26.4" = _71euloff;
+        "default" = _71euloff;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nether-archives";

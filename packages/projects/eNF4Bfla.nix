@@ -556,6 +556,11 @@ let
             "file" = "nowplaying-neoforge-2.104.1+26.3.jar";
             "hash" = "sha512-X6PsmGC8FyaPA23ewJH5WiwXMtvkoKAhRUT215qY3Ey73Vx1YS9jZpxCsKmYlFO/+0TbRN8342SzrBH5qgCn+Q==";
         };
+        _ihPFyANP = {
+            "id" = "ihPFyANP";
+            "file" = "nowplaying-fabric-2.105.0-beta.1+26.4-rc-1.jar";
+            "hash" = "sha512-CjePNzlphMuAR/rP6F32g1nccFRwFz80ChlYB638OIxls8D71kbkQyNXwKhJHWusgE+M6N1znN5OsPxtWbz6Cw==";
+        };
     in {
         "8kxnJ0In" = _8kxnJ0In;
         "2f5TojZt" = _2f5TojZt;
@@ -668,6 +673,7 @@ let
         "ItdkIhEg" = _ItdkIhEg;
         "n0MPbzxd" = _n0MPbzxd;
         "eLpvqiQZ" = _eLpvqiQZ;
+        "ihPFyANP" = _ihPFyANP;
         "fabric-1.19" = _8kxnJ0In;
         "fabric-1.19.1" = _8kxnJ0In;
         "fabric-1.19.2" = _8kxnJ0In;
@@ -699,6 +705,7 @@ let
         "fabric-26.2" = _ItdkIhEg;
         "fabric-26.3-rc-2" = _zl2mmQGu;
         "fabric-26.3" = _n0MPbzxd;
+        "fabric-26.4-rc-1" = _ihPFyANP;
         "quilt-1.19" = _8kxnJ0In;
         "quilt-1.19.1" = _8kxnJ0In;
         "quilt-1.19.2" = _8kxnJ0In;
@@ -804,7 +811,8 @@ let
         "pkg-2.102.1+26.1.2" = _FcVaCH9n;
         "pkg-2.103.2+26.2" = _ItdkIhEg;
         "pkg-2.104.1+26.3" = _eLpvqiQZ;
-        "default" = _eLpvqiQZ;
+        "pkg-2.105.0-beta.1+26.4-rc-1" = _ihPFyANP;
+        "default" = _ihPFyANP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "now-playing";

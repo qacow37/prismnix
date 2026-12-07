@@ -411,6 +411,106 @@ let
             "file" = "Slidingdoors 26.2 - v1.0 - NeoForge.jar";
             "hash" = "sha512-j7lQwh4W3Lh0gT9iHhcUfwghLuva4Efy1OulyZm2e1pGtOmkJWRjTFrCFYCEolpffWEUpmm/yPGttkDqbQk0Gg==";
         };
+        _zRvkB7vm = {
+            "id" = "zRvkB7vm";
+            "file" = "Slidingdoors 1.21.3 - v1.1 - Forge.jar";
+            "hash" = "sha512-BfrASNnndlIBbXWHBJmv88D2XCxt0XqbN0f04KFxHNFWfgFRaP7De0X/fkuVWwWht2WYhTrsTYQW0f25LUKfBw==";
+        };
+        _OZRuD21l = {
+            "id" = "OZRuD21l";
+            "file" = "Slidingdoors 1.21.4 - v1.1 - Forge.jar";
+            "hash" = "sha512-IhT0pDaGmG66Fa+p7gHyP5t/18vqpeTTFvsVsRWQr/HnNvZfPXN1Gr/273BpBwcY5ZdtLRL0zNWQejp0hkbYOw==";
+        };
+        _Lfvj5737 = {
+            "id" = "Lfvj5737";
+            "file" = "Slidingdoors 1.21.5 - v1.1 - Forge.jar";
+            "hash" = "sha512-zLThVcuoPgit3+y0vOYKR+SgtzX0o7+47pQYwRGJyu2QySObZVy5MorIwYR1Xevrlnf+k9Jjx2Dugy8w28Bvig==";
+        };
+        _NxY86ljj = {
+            "id" = "NxY86ljj";
+            "file" = "Slidingdoors 1.21.6 - v1.1 - Forge.jar";
+            "hash" = "sha512-Mw+flBB3uLahhA3EvahR1K+mm7yIplsqjIVQdU2/zWRFCqhbll+CLVCgymYMFb+XkZPmbcMl2Br4LDeaq3GF4g==";
+        };
+        _d1dWFUFi = {
+            "id" = "d1dWFUFi";
+            "file" = "Slidingdoors 1.21.7 - v1.1 - Forge.jar";
+            "hash" = "sha512-gnrWTM1MnndUSRxQt6H27F8QL3zkE1wA97/ubgGpZEKPZJ5lRYWLCBxEWbbW4sIJQeXq6HJ1Dmye25/GpIKAdQ==";
+        };
+        _5Q0CWSZ8 = {
+            "id" = "5Q0CWSZ8";
+            "file" = "Slidingdoors 1.21.8 - v1.1 - Forge.jar";
+            "hash" = "sha512-OHgOxKrl2dKWXN//RLUcGMBLdmw+LDEMT6LVyKwJg0ScIAiblTsseLSUrHlx+1EgRpiHlWziUtRxdLh3g8NeCg==";
+        };
+        _SpEKeu27 = {
+            "id" = "SpEKeu27";
+            "file" = "Slidingdoors 1.21.10 - v1.1 - Forge.jar";
+            "hash" = "sha512-S+stR7oEzHDsnysIyGd8d5lSyu2OEuxVKQo4aWfbJw/xVeYaOz/0svB8R1EhSPTZPoZ28X5z8ZPzT9ApmfiAoQ==";
+        };
+        _s7JxTDSe = {
+            "id" = "s7JxTDSe";
+            "file" = "Slidingdoors 26.1.2 - v1.1 - Forge.jar";
+            "hash" = "sha512-iBQEz6ApyznWMw6n/V9rLVtKc/8wwlh0oM2eBfSUwC3NoMCLHeLPSCx3BCZtomkpBffvb0V/visTH689sJ0VCQ==";
+        };
+        _8ULxx0lF = {
+            "id" = "8ULxx0lF";
+            "file" = "Slidingdoors 26.2 - v1.1 - Forge.jar";
+            "hash" = "sha512-+mz21KmXEZ7TXaVOPZQ2xUXnS//00h6GYh4ClonsMY191mU6M0qwCF4E8F/cc8yEbdXNjidch3qKNIkuhNMKBw==";
+        };
+        _gHJA7uGC = {
+            "id" = "gHJA7uGC";
+            "file" = "Slidingdoors 26.3 - v1.0 - Forge.jar";
+            "hash" = "sha512-PSdgecKtvqlYV+AFTNasyDnvb1hESQSW+E+wOeNvmg4+t1yOxDr+owgdnuseVW6WhWi6/LyV5pRrpVLazOd7cg==";
+        };
+        _k4ToSoHv = {
+            "id" = "k4ToSoHv";
+            "file" = "Slidingdoors 1.21.3 - v1.1 - NeoForge.jar";
+            "hash" = "sha512-7JnvUYrrGXCAevizk1yjcYo5sY2BylC7Wlv/QRPp8c7DG3lSPODTXeqHrLZfD7X9N5J0SKpJsp49MVOtNZHRGw==";
+        };
+        _j7qZTA7J = {
+            "id" = "j7qZTA7J";
+            "file" = "Slidingdoors 1.21.4 - v1.1 - NeoForge.jar";
+            "hash" = "sha512-6X0Or6iti5K3eqaJm15iVGNfQL/I60pvh2ANxqx0rJWeXIlrDTVJxAkt7/yCmme8FThe6u5xCDR9N3Xgg9Sr2A==";
+        };
+        _PXykVejZ = {
+            "id" = "PXykVejZ";
+            "file" = "Slidingdoors 1.21.5 - v1.1 - NeoForge.jar";
+            "hash" = "sha512-1NWiU/xXmQ1iFe3Sax+AottvlCYhaSilu2UEOGY3KHM8jncETrpgV3yGu9OOFf+ZJz+n1I+3UkD3+7pK1JbCpQ==";
+        };
+        _SFETjipX = {
+            "id" = "SFETjipX";
+            "file" = "Slidingdoors 1.21.6 - v1.1 - NeoForge.jar";
+            "hash" = "sha512-jTfS0bl/3WK17uM7PoH+j/XngsUV/LAsxRqUvNx9CsAsdrUXy46TBeaWONYs7/NZzQ2RIGhQzeeoqK6h/QFhyw==";
+        };
+        _LbSw2grd = {
+            "id" = "LbSw2grd";
+            "file" = "Slidingdoors 1.21.7 - v1.1 - NeoForge.jar";
+            "hash" = "sha512-G+nrspsUsk4pXya2HGToqZiyG0jVCi1yANLuyEt6ClwUvasgUd2pp6inagVp59DzRGJLKszne27WjAqkY23JJw==";
+        };
+        _pGLIDjjg = {
+            "id" = "pGLIDjjg";
+            "file" = "Slidingdoors 1.21.8 - v1.1 - NeoForge.jar";
+            "hash" = "sha512-p4qYHgY+yGBuRZQ4uGSt8F5YiUmXNVQgR4P4JXM758xKh0ofoCtKswDfzAU43tXWa3ENc1q9OlY1Gx9ituBL2A==";
+        };
+        _g1aANhfB = {
+            "id" = "g1aANhfB";
+            "file" = "Slidingdoors 1.21.10 - v1.1 - NeoForge.jar";
+            "hash" = "sha512-GhQI6NWqyQr7r8YOXUi3FvNGGesOxs0SAIF0IifnKLgnFNUckyOMAFhUt93f+JggFx502nMuWEOO1L8ur4TTmQ==";
+        };
+        _pJ6yFCoI = {
+            "id" = "pJ6yFCoI";
+            "file" = "Slidingdoors 26.1.2 - v1.1 - NeoForge.jar";
+            "hash" = "sha512-wkAflVrla0CzM0I668WrahnZtaw7QFmeUYOkqxzohrdNPSonFKl0o8FHW0+3KJ8xp3mGC+ADrK2SAVOxbgIaOQ==";
+        };
+        _SL2sPXvI = {
+            "id" = "SL2sPXvI";
+            "file" = "Slidingdoors 26.2 - v1.1 - NeoForge.jar";
+            "hash" = "sha512-4EmyeiLkpcmmsncg5Emg0VzikbRjadOLzRcz+tUksINFv1ET6gljlxKawiX9YcxVrtWvBvf2jBDCl2JRRHr3nw==";
+        };
+        _Xuc0qgkA = {
+            "id" = "Xuc0qgkA";
+            "file" = "Slidingdoors 26.3 - v1.0 - NeoForge.jar";
+            "hash" = "sha512-lmz12BtObicevQQCjwOzMckwaxJJBEj+TgRU+PFSFJcu+PMT08J4M1mXBJavtDRqCVsnQrsbAOhmHM7qEj4LvQ==";
+        };
     in {
         "o6uKzOpd" = _o6uKzOpd;
         "IKnhy62p" = _IKnhy62p;
@@ -494,6 +594,26 @@ let
         "XdkQLPbO" = _XdkQLPbO;
         "muJA3P2e" = _muJA3P2e;
         "mBrm7ssj" = _mBrm7ssj;
+        "zRvkB7vm" = _zRvkB7vm;
+        "OZRuD21l" = _OZRuD21l;
+        "Lfvj5737" = _Lfvj5737;
+        "NxY86ljj" = _NxY86ljj;
+        "d1dWFUFi" = _d1dWFUFi;
+        "5Q0CWSZ8" = _5Q0CWSZ8;
+        "SpEKeu27" = _SpEKeu27;
+        "s7JxTDSe" = _s7JxTDSe;
+        "8ULxx0lF" = _8ULxx0lF;
+        "gHJA7uGC" = _gHJA7uGC;
+        "k4ToSoHv" = _k4ToSoHv;
+        "j7qZTA7J" = _j7qZTA7J;
+        "PXykVejZ" = _PXykVejZ;
+        "SFETjipX" = _SFETjipX;
+        "LbSw2grd" = _LbSw2grd;
+        "pGLIDjjg" = _pGLIDjjg;
+        "g1aANhfB" = _g1aANhfB;
+        "pJ6yFCoI" = _pJ6yFCoI;
+        "SL2sPXvI" = _SL2sPXvI;
+        "Xuc0qgkA" = _Xuc0qgkA;
         "forge-1.18" = _BHhT3ta5;
         "forge-1.18.2" = _8CfBqJfw;
         "forge-1.19" = _i9lYHmg9;
@@ -507,34 +627,37 @@ let
         "forge-1.21" = _dlHnnyfy;
         "forge-1.21.1" = _RJiQkZEO;
         "forge-1.20.6" = _hJndkr00;
-        "forge-1.21.3" = _YResMkyh;
-        "forge-1.21.4" = _wvccBWCO;
-        "forge-1.21.5" = _VaXy3xXi;
-        "forge-1.21.6" = _oAZIrblW;
-        "forge-1.21.7" = _AgEX8JLq;
-        "forge-1.21.8" = _qrrxq0Rx;
-        "forge-1.21.10" = _Gw5tgyvZ;
-        "forge-26.1.2" = _YCNYvHci;
-        "forge-26.2" = _muJA3P2e;
+        "forge-1.21.3" = _zRvkB7vm;
+        "forge-1.21.4" = _OZRuD21l;
+        "forge-1.21.5" = _Lfvj5737;
+        "forge-1.21.6" = _NxY86ljj;
+        "forge-1.21.7" = _d1dWFUFi;
+        "forge-1.21.8" = _5Q0CWSZ8;
+        "forge-1.21.10" = _SpEKeu27;
+        "forge-26.1.2" = _s7JxTDSe;
+        "forge-26.2" = _8ULxx0lF;
+        "forge-26.3" = _gHJA7uGC;
         "neoforge-1.20.4" = _1qiCY0DV;
         "neoforge-1.20.6" = _NAXaXQoC;
         "neoforge-1.21" = _3BNJvO77;
-        "neoforge-1.21.1" = _92GCRfyp;
+        "neoforge-1.21.1" = _k4ToSoHv;
         "neoforge-1.21.3" = _SBgwp1jd;
-        "neoforge-1.21.4" = _jvO2fQFh;
-        "neoforge-1.21.5" = _p1w0JvUe;
-        "neoforge-1.21.6" = _wRiHoUWl;
-        "neoforge-1.21.8" = _2LIituR0;
-        "neoforge-1.21.10" = _bRIHgci2;
-        "neoforge-26.1.2" = _XdkQLPbO;
-        "neoforge-26.2" = _mBrm7ssj;
-        "pkg-1.1" = _aVjvftAB;
-        "pkg-1.0" = _mBrm7ssj;
+        "neoforge-1.21.4" = _j7qZTA7J;
+        "neoforge-1.21.5" = _PXykVejZ;
+        "neoforge-1.21.6" = _SFETjipX;
+        "neoforge-1.21.8" = _pGLIDjjg;
+        "neoforge-1.21.10" = _g1aANhfB;
+        "neoforge-26.1.2" = _pJ6yFCoI;
+        "neoforge-26.2" = _SL2sPXvI;
+        "neoforge-1.21.7" = _LbSw2grd;
+        "neoforge-26.3" = _Xuc0qgkA;
+        "pkg-1.1" = _SL2sPXvI;
+        "pkg-1.0" = _Xuc0qgkA;
         "pkg-1.2" = _wm4ea8Sq;
         "pkg-1.3" = _92GCRfyp;
         "pkg-1.5" = _d0HN8UVG;
         "pkg-1.4" = _RJiQkZEO;
-        "default" = _mBrm7ssj;
+        "default" = _Xuc0qgkA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sliding-doors";

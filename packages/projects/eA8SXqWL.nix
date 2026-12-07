@@ -3961,6 +3961,11 @@ let
             "file" = "the_bumblezone-7.19.9+26.1.2-fabric.jar";
             "hash" = "sha512-/TwqSH/62PyTX8dMzbWu88L3b8pZnTi9qcZPQ7jhBxBPtWQIBiCZ4EzktGj6VQ7OkPVxgKJlq2BifPx+tocWlw==";
         };
+        _Qv8XSQBb = {
+            "id" = "Qv8XSQBb";
+            "file" = "the_bumblezone-7.20.3+1.21.1-fabric.jar";
+            "hash" = "sha512-erAGuf/QdNVZSwmRQ/WFoEkh/AKiaOU753FSfXLB0GIy3sq/R8iao1zOjGFISm2AzqegJaXnFbyqYaktwbCIOQ==";
+        };
     in {
         "k5yXwDGg" = _k5yXwDGg;
         "cXpmfcoN" = _cXpmfcoN;
@@ -4754,6 +4759,7 @@ let
         "6ilt6OjP" = _6ilt6OjP;
         "KQ5HUOM8" = _KQ5HUOM8;
         "jRZ7qpUq" = _jRZ7qpUq;
+        "Qv8XSQBb" = _Qv8XSQBb;
         "fabric-1.16.5" = _CSuPyeXQ;
         "fabric-1.17" = _ueSWlQem;
         "fabric-1.17.1" = _ueSWlQem;
@@ -4768,7 +4774,7 @@ let
         "fabric-1.20.4" = _gjUvv7GC;
         "fabric-1.20.6" = _mJ1VmNMI;
         "fabric-1.21" = _IARmxdUv;
-        "fabric-1.21.1" = _KQ5HUOM8;
+        "fabric-1.21.1" = _Qv8XSQBb;
         "fabric-26.1.2" = _jRZ7qpUq;
         "forge-1.18" = _9VYPxpQi;
         "quilt-1.19" = _3vhAfMJo;
@@ -5564,7 +5570,8 @@ let
         "pkg-7.20.1+1.21.1-fabric" = _6ilt6OjP;
         "pkg-7.20.2+1.21.1-fabric" = _KQ5HUOM8;
         "pkg-7.19.9+26.1.2-fabric" = _jRZ7qpUq;
-        "default" = _jRZ7qpUq;
+        "pkg-7.20.3+1.21.1-fabric" = _Qv8XSQBb;
+        "default" = _Qv8XSQBb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-bumblezone-fabric";

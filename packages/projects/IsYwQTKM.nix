@@ -96,6 +96,11 @@ let
             "file" = "TFC-IE-Crossover-NeoForge-1.21.1-2.1.3.jar";
             "hash" = "sha512-yOs3D6QOGZcCuhZyuwJd6AT8Fwp9JaNKcKSOaHvlu0c2tN83lCbB1yZMWFvFQDpL0CwQAG6vvjj4cMWzvs78xg==";
         };
+        _HvvVI1ak = {
+            "id" = "HvvVI1ak";
+            "file" = "TFC-IE-Crossover-NeoForge-1.21.1-2.2.0.jar";
+            "hash" = "sha512-Vb84Uj7k8PG7Fb1/07m9CbVu/JNQ4tW3mADZ0XhzOFjfQlh1FhID3dEzNgQ8guAjzF1RyiZvBRdYf8wVitckVQ==";
+        };
     in {
         "FQwhbBHR" = _FQwhbBHR;
         "3whcTnM3" = _3whcTnM3;
@@ -116,10 +121,11 @@ let
         "HiFZMR0E" = _HiFZMR0E;
         "pIP1BkFk" = _pIP1BkFk;
         "q5cvg8JU" = _q5cvg8JU;
+        "HvvVI1ak" = _HvvVI1ak;
         "forge-1.18.2" = _FQwhbBHR;
         "forge-1.20.1" = _fj7TKYBi;
         "neoforge-1.20.1" = _yNtV8HAc;
-        "neoforge-1.21.1" = _q5cvg8JU;
+        "neoforge-1.21.1" = _HvvVI1ak;
         "pkg-0.2.4" = _FQwhbBHR;
         "pkg-1.1.4" = _3whcTnM3;
         "pkg-1.1.5" = _ixbVRXeD;
@@ -139,7 +145,8 @@ let
         "pkg-2.1.1" = _HiFZMR0E;
         "pkg-2.1.2" = _pIP1BkFk;
         "pkg-2.1.3" = _q5cvg8JU;
-        "default" = _q5cvg8JU;
+        "pkg-2.2.0" = _HvvVI1ak;
+        "default" = _HvvVI1ak;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tfc-ie-crossover";

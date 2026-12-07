@@ -121,6 +121,11 @@ let
             "file" = "trinkets-4.1.1+26.2.jar";
             "hash" = "sha512-7OeU/PpDYHJ6mRusbilz6MsmwVFW2Ab2oowWaGkITijUo4cNEbQJsJ9AantWI677egkoXMHrlKhi1fLEx7nWPw==";
         };
+        _NH5nemM0 = {
+            "id" = "NH5nemM0";
+            "file" = "trinkets-4.3.0+26.4.jar";
+            "hash" = "sha512-3PtRJRkb//bFf1HBqxlZv5i2uGcAefqhfWv/au/RFLWYQx2WQ7mEYsj0+aQYAQK/F9zVjL1buDckkeP9y6MtIw==";
+        };
     in {
         "DHE2OnLP" = _DHE2OnLP;
         "A1xQiPDo" = _A1xQiPDo;
@@ -146,6 +151,7 @@ let
         "lVR1OKgV" = _lVR1OKgV;
         "XkGsalta" = _XkGsalta;
         "YH8OYfzQ" = _YH8OYfzQ;
+        "NH5nemM0" = _NH5nemM0;
         "fabric-1.21.11" = _DHE2OnLP;
         "fabric-26.1" = _XkGsalta;
         "fabric-26.1.1" = _XkGsalta;
@@ -154,6 +160,7 @@ let
         "fabric-26.2" = _YH8OYfzQ;
         "fabric-26.3-rc-1" = _GjCPLWaf;
         "fabric-26.3" = _lVR1OKgV;
+        "fabric-26.4-rc-1" = _NH5nemM0;
         "neoforge-26.1" = _XkGsalta;
         "neoforge-26.1.1" = _XkGsalta;
         "neoforge-26.1.2" = _XkGsalta;
@@ -161,6 +168,7 @@ let
         "neoforge-26.2" = _YH8OYfzQ;
         "neoforge-26.3-rc-1" = _GjCPLWaf;
         "neoforge-26.3" = _lVR1OKgV;
+        "neoforge-26.4-rc-1" = _NH5nemM0;
         "pkg-3.11.0-beta.2+1.21.11" = _DHE2OnLP;
         "pkg-4.0.0-alpha.1+26.1" = _A1xQiPDo;
         "pkg-4.0.0-alpha.2+26.1" = _VvMNQexi;
@@ -185,7 +193,8 @@ let
         "pkg-4.2.1+26.3" = _lVR1OKgV;
         "pkg-4.0.1+26.1" = _XkGsalta;
         "pkg-4.1.1+26.2" = _YH8OYfzQ;
-        "default" = _YH8OYfzQ;
+        "pkg-4.3.0+26.4" = _NH5nemM0;
+        "default" = _NH5nemM0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trinkets-updated";

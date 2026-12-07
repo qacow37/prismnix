@@ -591,6 +591,46 @@ let
             "file" = "rftoolsbase-1.21-6.0.13.jar";
             "hash" = "sha512-jzd6MwH0+wqcSTKaPk63JINXFTlpFK+zJd1qnAGI/YFvS3QIVB7Be7KxpOIcyAL+bxFCoteQey/s661UYtfdNw==";
         };
+        _jgyGunNz = {
+            "id" = "jgyGunNz";
+            "file" = "rftoolsbase-1.20-5.0.9.jar";
+            "hash" = "sha512-SR9FYn60HpHC4tfnwTAr2+MVyGgV073jwARFydEncxbUnpb+ds+e3ncZbKU2RunEZbY8mMkXkP7gnMNs2BrhHQ==";
+        };
+        _P5CTfcSd = {
+            "id" = "P5CTfcSd";
+            "file" = "rftoolsbase-1.21-6.0.14.jar";
+            "hash" = "sha512-q8FQ0c2Mf0P9kgRLeFrMLwED1jXwaFxKJh3TzOJQlshHEjy8XaHDkUUdHt3V38kjUyt2qobXNb+qbQVwkxkUMQ==";
+        };
+        _IHWM3n1p = {
+            "id" = "IHWM3n1p";
+            "file" = "rftoolsbase-26.1.2-7.0.4.jar";
+            "hash" = "sha512-ylfT56dUocp1NGMdwESLEUNIEMuuAx9KvXaoiYKWOScEf+DA0aSAIEd2tXsbuqB7AsRCVWjONM0mAc+uq9AEuQ==";
+        };
+        _hJxLkz2j = {
+            "id" = "hJxLkz2j";
+            "file" = "rftoolsbase-fabric-26.1.2-7.0.4-fabric.jar";
+            "hash" = "sha512-rnr7RAzAfjVdqWOzMHWhQofJrpxHfvPiDNFV62JOnYlQAjTiHa2saCOxZ7UtUKw8US3EjQonBhR7s1AQzMmNHA==";
+        };
+        _ChQUF1t3 = {
+            "id" = "ChQUF1t3";
+            "file" = "rftoolsbase-26.2-8.0.4.jar";
+            "hash" = "sha512-druBsElvw+9Rn6trAbRkrSXdWW6B9neiYSbCRZqLGo1252y8weAZVBsbmW5cs0llKJvFf4y0GLIVxA1gi9+7SA==";
+        };
+        _LWsgvqBT = {
+            "id" = "LWsgvqBT";
+            "file" = "rftoolsbase-fabric-26.2-8.0.4-fabric.jar";
+            "hash" = "sha512-gWi/w7qbzM/uHGvSWrzb3T4CjYFbP180s/cWL3DC0LTtT0aVjR+9bdTSS5fkxQL6qKcZqRRXsx0J0a39XHTe4A==";
+        };
+        _SyamvmEF = {
+            "id" = "SyamvmEF";
+            "file" = "rftoolsbase-26.3-9.0.4.jar";
+            "hash" = "sha512-/qE0jeZzk3p29rbHbzZANk0dncxWuL+DSmXixWl0DaNZ/5XMYo2hNrJyRt5zgrxmyCGzcUcWE3ZmGtPl4ArYFw==";
+        };
+        _FvZO7Ktm = {
+            "id" = "FvZO7Ktm";
+            "file" = "rftoolsbase-fabric-26.3-9.0.4-fabric.jar";
+            "hash" = "sha512-GiZvu34iPfBMBE9uI/DtalFbiAdADOKFI3nVG+usiUKsbCECExdvKPrn1jNPz+zbSb6g0cG/KcbUoZ0Cje+lPQ==";
+        };
     in {
         "gDzgkIrj" = _gDzgkIrj;
         "vCHISJ3h" = _vCHISJ3h;
@@ -710,6 +750,14 @@ let
         "4PcPCy2K" = _4PcPCy2K;
         "Hls7LDIs" = _Hls7LDIs;
         "QpLb7gIs" = _QpLb7gIs;
+        "jgyGunNz" = _jgyGunNz;
+        "P5CTfcSd" = _P5CTfcSd;
+        "IHWM3n1p" = _IHWM3n1p;
+        "hJxLkz2j" = _hJxLkz2j;
+        "ChQUF1t3" = _ChQUF1t3;
+        "LWsgvqBT" = _LWsgvqBT;
+        "SyamvmEF" = _SyamvmEF;
+        "FvZO7Ktm" = _FvZO7Ktm;
         "forge-1.14.3" = _gDzgkIrj;
         "forge-1.14.4" = _RwSDXtZc;
         "forge-1.15.2" = _XGna2bBj;
@@ -724,14 +772,14 @@ let
         "forge-1.19.2" = _eVoRfw4X;
         "forge-1.19.3" = _eVoRfw4X;
         "forge-1.19.4" = _eVoRfw4X;
-        "forge-1.20.1" = _kjTCQRFA;
-        "neoforge-1.21.1" = _QpLb7gIs;
-        "neoforge-26.1.2" = _IGwBSwac;
-        "neoforge-26.2" = _3iWj47vc;
-        "neoforge-26.3" = _4PcPCy2K;
-        "fabric-26.1.2" = _MLjwc26D;
-        "fabric-26.2" = _rMQhXhPO;
-        "fabric-26.3" = _Hls7LDIs;
+        "forge-1.20.1" = _jgyGunNz;
+        "neoforge-1.21.1" = _P5CTfcSd;
+        "neoforge-26.1.2" = _IHWM3n1p;
+        "neoforge-26.2" = _ChQUF1t3;
+        "neoforge-26.3" = _SyamvmEF;
+        "fabric-26.1.2" = _hJxLkz2j;
+        "fabric-26.2" = _LWsgvqBT;
+        "fabric-26.3" = _FvZO7Ktm;
         "pkg-1.14-0.0.1-alpha" = _gDzgkIrj;
         "pkg-1.14-0.0.2-alpha" = _vCHISJ3h;
         "pkg-1.14-0.0.3-alpha" = _hgMuvX7y;
@@ -850,7 +898,15 @@ let
         "pkg-26.3-9.0.3" = _4PcPCy2K;
         "pkg-26.3-9.0.3-fabric" = _Hls7LDIs;
         "pkg-1.21-6.0.13" = _QpLb7gIs;
-        "default" = _QpLb7gIs;
+        "pkg-1.20-5.0.9" = _jgyGunNz;
+        "pkg-1.21-6.0.14" = _P5CTfcSd;
+        "pkg-26.1.2-7.0.4" = _IHWM3n1p;
+        "pkg-26.1.2-7.0.4-fabric" = _hJxLkz2j;
+        "pkg-26.2-8.0.4" = _ChQUF1t3;
+        "pkg-26.2-8.0.4-fabric" = _LWsgvqBT;
+        "pkg-26.3-9.0.4" = _SyamvmEF;
+        "pkg-26.3-9.0.4-fabric" = _FvZO7Ktm;
+        "default" = _FvZO7Ktm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rftools-base";

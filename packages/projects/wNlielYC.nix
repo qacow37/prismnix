@@ -136,6 +136,11 @@ let
             "file" = "draftout-1.18.0.jar";
             "hash" = "sha512-8Z0RRK4T3WPg6NNXQrVaeZKahqcYlYqPAmb4MWs84/iP85P4xaRMBnyt+TwHy4qFRRos6sH8ve1uq96gLQI/mw==";
         };
+        _LKdRdzgh = {
+            "id" = "LKdRdzgh";
+            "file" = "draftout-1.19.0.jar";
+            "hash" = "sha512-z2OOcZcVFxQxVirfyUvTd076g4io0UzbnZMdeY17jFdudMAj5F9WGUIKTUv5chWMqnR8XroO5dO/obsV2X2SJQ==";
+        };
     in {
         "CNlSfiIS" = _CNlSfiIS;
         "xePGCuqY" = _xePGCuqY;
@@ -164,8 +169,9 @@ let
         "maPqQHtD" = _maPqQHtD;
         "keCFw7dS" = _keCFw7dS;
         "MDDuShtC" = _MDDuShtC;
+        "LKdRdzgh" = _LKdRdzgh;
         "fabric-26.1.1" = _elEFtZSP;
-        "fabric-26.3" = _MDDuShtC;
+        "fabric-26.3" = _LKdRdzgh;
         "pkg-1.8.0" = _CNlSfiIS;
         "pkg-1.8.1" = _xePGCuqY;
         "pkg-1.8.2" = _sBMDMKUq;
@@ -193,7 +199,8 @@ let
         "pkg-1.17.1" = _maPqQHtD;
         "pkg-1.17.2" = _keCFw7dS;
         "pkg-1.18.0" = _MDDuShtC;
-        "default" = _MDDuShtC;
+        "pkg-1.19.0" = _LKdRdzgh;
+        "default" = _LKdRdzgh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "draftout";

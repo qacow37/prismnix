@@ -166,6 +166,16 @@ let
             "file" = "appletreemod-2.0.2-for-1.21.1.jar";
             "hash" = "sha512-5Zp5BdpqekZLFocZGg2oNLpbcuWLzOY/tCsnJYpExB4oXpGp/WuKtPE5Dqj2NNdenh/bfeZQMAccgZqU7yKTPQ==";
         };
+        _TWbIMtY2 = {
+            "id" = "TWbIMtY2";
+            "file" = "appletreemod-2.0.3-for-1.20.1-forge.jar";
+            "hash" = "sha512-1BYJ7RaVHnrI/yYpWLn2g/PvPtk89WCFZSQIFoOUaPKpAAr52TI9hmkFG3p1wudpaltUt3nZMXAOpQ/Z4AU9sA==";
+        };
+        _em57x2H8 = {
+            "id" = "em57x2H8";
+            "file" = "appletreemod-2.0.3-for1.21.1-Neoforge.jar";
+            "hash" = "sha512-DczbGx00UlmnU3tn9+B33LhMR3ziWVpu9oQjjTd5pEM3CVI1FxFgcXs4nVE9s0IpGaeVMkAHvUrN07GSOKzHRg==";
+        };
     in {
         "4SWfBMbc" = _4SWfBMbc;
         "taCOv5QJ" = _taCOv5QJ;
@@ -200,12 +210,14 @@ let
         "lXictY82" = _lXictY82;
         "w22XMpR4" = _w22XMpR4;
         "pfehYJiQ" = _pfehYJiQ;
+        "TWbIMtY2" = _TWbIMtY2;
+        "em57x2H8" = _em57x2H8;
         "forge-1.20.6" = _HKaweSgu;
         "forge-1.21.1" = _A1KqavGA;
-        "forge-1.20.1" = _lXictY82;
+        "forge-1.20.1" = _TWbIMtY2;
         "forge-1.19.2" = _nVeoW1Cq;
         "forge-1.21.4" = _Q3TfBY9y;
-        "neoforge-1.21.1" = _pfehYJiQ;
+        "neoforge-1.21.1" = _em57x2H8;
         "pkg-1.0.0" = _4SWfBMbc;
         "pkg-1.0.1" = _taCOv5QJ;
         "pkg-1.0.2" = _zFQ05sVY;
@@ -226,7 +238,8 @@ let
         "pkg-2.0.1" = _WWb2Bnbd;
         "pkg-2.0.2" = _pfehYJiQ;
         "pkg-1.4.4" = _w22XMpR4;
-        "default" = _pfehYJiQ;
+        "pkg-2.0.3" = _em57x2H8;
+        "default" = _em57x2H8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "appletree";

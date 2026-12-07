@@ -376,6 +376,16 @@ let
             "file" = "SkyOcean-1.18.2-26.3.jar";
             "hash" = "sha512-GAU0rrK+rLzNr6Tyfgw1+Lv2U4/iyptORfendqxFY5kXf++M2j+YjXvCqfpt1wus9c4qYs+vSNkWdU5uj11QuQ==";
         };
+        _JgDYWSKn = {
+            "id" = "JgDYWSKn";
+            "file" = "SkyOcean-1.19.0-26.2.jar";
+            "hash" = "sha512-UlNyR5ne6ltUPtv8UJWFkmOr80uzpaJGFkhdV4BodSddSoOwunCQLkFruHh3VvIW7Suvjap9gulbg6mx6JFWTA==";
+        };
+        _hlw0Lo2H = {
+            "id" = "hlw0Lo2H";
+            "file" = "SkyOcean-1.19.0-26.3.jar";
+            "hash" = "sha512-f2N1NARzC1h+ZNNIKCo/xuBaN51qboChuCz9ASNQtSb2ZQnoSCs8c2znD25RAn2PZ8bKa/S1dvxBEWOIkxN2+g==";
+        };
     in {
         "Zz8EmTsT" = _Zz8EmTsT;
         "kTLHmk5G" = _kTLHmk5G;
@@ -452,6 +462,8 @@ let
         "k48AJX1G" = _k48AJX1G;
         "W26r7CRr" = _W26r7CRr;
         "7uAGhgRS" = _7uAGhgRS;
+        "JgDYWSKn" = _JgDYWSKn;
+        "hlw0Lo2H" = _hlw0Lo2H;
         "fabric-1.21.5" = _CIzfGPrH;
         "fabric-1.21.6" = _S0whFZLZ;
         "fabric-1.21.7" = _S0whFZLZ;
@@ -462,8 +474,8 @@ let
         "fabric-26.1" = _k48AJX1G;
         "fabric-26.1.1" = _k48AJX1G;
         "fabric-26.1.2" = _k48AJX1G;
-        "fabric-26.2" = _W26r7CRr;
-        "fabric-26.3" = _7uAGhgRS;
+        "fabric-26.2" = _JgDYWSKn;
+        "fabric-26.3" = _hlw0Lo2H;
         "pkg-1.0.0" = _Zz8EmTsT;
         "pkg-1.1.0" = _kTLHmk5G;
         "pkg-1.2.0" = _HFg4yTpm;
@@ -523,7 +535,8 @@ let
         "pkg-1.18.0" = _1vu2w975;
         "pkg-1.18.1" = _KcmwMzjN;
         "pkg-1.18.2" = _7uAGhgRS;
-        "default" = _7uAGhgRS;
+        "pkg-1.19.0" = _hlw0Lo2H;
+        "default" = _hlw0Lo2H;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyocean";

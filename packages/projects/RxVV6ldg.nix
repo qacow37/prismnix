@@ -161,6 +161,11 @@ let
             "file" = "yuushya_modelling-1.21.1-2.4.1.jar";
             "hash" = "sha512-vO0C4zOX5bl9Lcufm7xmvP63xIdYhO/paDF3Ak9ME76h+U71Uay1AsMxqONjNDhLaWN79sp1cdd1jYCXYwnj9Q==";
         };
+        _7Y4VN44N = {
+            "id" = "7Y4VN44N";
+            "file" = "yuushya_modelling-26.1.2-2.4.2.jar";
+            "hash" = "sha512-9wQtQrzhhyFCKDd2ZLkmPQRBwSOgWMXKAxq8tNMr5cjUwcrPsCtIs8enHmwOr6t5+yNNVO7yXCek1+6lm/h4Rw==";
+        };
     in {
         "bUHuo79G" = _bUHuo79G;
         "AWwW07lh" = _AWwW07lh;
@@ -194,6 +199,7 @@ let
         "87H9Qpvp" = _87H9Qpvp;
         "WzbFqM04" = _WzbFqM04;
         "BEzfp616" = _BEzfp616;
+        "7Y4VN44N" = _7Y4VN44N;
         "forge-1.20" = _87H9Qpvp;
         "forge-1.20.1" = _WzbFqM04;
         "forge-1.19.4" = _NCNt1wj8;
@@ -215,13 +221,17 @@ let
         "neoforge-1.20.6" = _Ak2OaEfJ;
         "neoforge-1.20.4" = _yRkS4IkP;
         "neoforge-1.20.1" = _YUHuhEwI;
+        "neoforge-26.1.2" = _7Y4VN44N;
+        "neoforge-26.1.1" = _7Y4VN44N;
+        "neoforge-26.1" = _7Y4VN44N;
         "pkg-2.0.0" = _8yhzWMVm;
         "pkg-2.2.0" = _c1lZl1wc;
         "pkg-2.2.0-hotfix1" = _1P8ijAy5;
         "pkg-2.3.0" = _sVnxWyAO;
         "pkg-2.4.0" = _87H9Qpvp;
         "pkg-2.4.1" = _BEzfp616;
-        "default" = _BEzfp616;
+        "pkg-2.4.2" = _7Y4VN44N;
+        "default" = _7Y4VN44N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yuushya-modelling";

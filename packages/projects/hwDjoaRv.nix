@@ -541,6 +541,191 @@ let
             "file" = "weaponmod-mc26.3-neoforge-1.1.2.jar";
             "hash" = "sha512-q8lGpkgD1sEUGq5ypZLaQWuNnsNk3p+uoAPAhqrl9PSvJh8Xvzj2St2ChyLYWwLih9syBXqpQNXItAsMiPBRJw==";
         };
+        _5PLCYqUO = {
+            "id" = "5PLCYqUO";
+            "file" = "weaponmod-mc1.20.1-fabric-1.1.3.jar";
+            "hash" = "sha512-d1WuDEMeBx9pLgKwe7OceFF+RkX+obHc48+rOEbo9Fj70gXCk4c53eCcJtglDiHjyK9n3Pmjj4wo3ic8u0JB+g==";
+        };
+        _JbL1G8e3 = {
+            "id" = "JbL1G8e3";
+            "file" = "weaponmod-mc1.19.4-fabric-1.1.3.jar";
+            "hash" = "sha512-x2Ni9KI8vZ21Gh4oUlCOfJf06A0rpc7hxS3EzN++T8c80uzOBvfmOFnUmE5rxyaGiQyguQIjTcPf4frlfBdDfw==";
+        };
+        _DsQd1SXy = {
+            "id" = "DsQd1SXy";
+            "file" = "weaponmod-mc1.20.1-forge-1.1.3.jar";
+            "hash" = "sha512-/1yVriep8P5uNxkMw4KwS2NNTHIahCKZ95WYZZoNR02XhTCP69b9ZB52XdgHLID81TAQSzvGFJh2a9GG6Hy5XA==";
+        };
+        _8TohBT7h = {
+            "id" = "8TohBT7h";
+            "file" = "weaponmod-mc1.19.4-forge-1.1.3.jar";
+            "hash" = "sha512-c9xQdCdFSAi4ULCmDFTiN49saF0eEnfMn6T6JChFZ5kpmEOoYYk6960qB5ug8nex4qQdOZykfTnmODuoqgoRLA==";
+        };
+        _vmxlgP6l = {
+            "id" = "vmxlgP6l";
+            "file" = "weaponmod-mc1.20.4-fabric-1.1.3.jar";
+            "hash" = "sha512-JlOVfxkL2EGJm/bj76EMu0QI9qi2jXl8pc2hSCfzl0t1yZCuJbEPst86zNNanamifs+uhXThQ1N26d1f+t3y8w==";
+        };
+        _XLIPqvIA = {
+            "id" = "XLIPqvIA";
+            "file" = "weaponmod-mc1.21-fabric-1.1.3.jar";
+            "hash" = "sha512-2SHQIBUFG3dDZHsM0ezRwgZwqGhDTBe3fqfYNpjGQ2Pez/w/2R9AFaRUslOCWFAgLQ41Q4BMOjMBMxEp/xA9Jg==";
+        };
+        _Qi8sVB1w = {
+            "id" = "Qi8sVB1w";
+            "file" = "weaponmod-mc1.21.1-fabric-1.1.3.jar";
+            "hash" = "sha512-spm/9c8kyVafpcPvKNAew5B1tN/jiU87UVJxatiNuurK8ITr51LL/kMyykc0/+kNjOa/Zft8ygOYN48fqJkwpA==";
+        };
+        _OfPGtMUU = {
+            "id" = "OfPGtMUU";
+            "file" = "weaponmod-mc1.21.1-neoforge-1.1.3.jar";
+            "hash" = "sha512-jvlhhe3x4uwmIL6HrJ7MVOffMYN5nCR6p+/dh/Iin9bN7Ed0Y9Zp0RQyJ4h2cyZM2BBAqWANSQ/cT9oLiiIjpw==";
+        };
+        _GV0dCz8O = {
+            "id" = "GV0dCz8O";
+            "file" = "weaponmod-mc1.21-neoforge-1.1.3.jar";
+            "hash" = "sha512-xAoC7wMTDFGizZGedN575Ft9xozJIcZ4RLGAwfJ4tcBEJNt/oAiUUfSmiyzOAxByocAxzOEYwsoxsjnTEG5xng==";
+        };
+        _YtF0jzGR = {
+            "id" = "YtF0jzGR";
+            "file" = "weaponmod-mc1.21.3-fabric-1.1.3.jar";
+            "hash" = "sha512-8iiT6TW2OU1VuiuTrc8UG7fBrBfrmsIhBNVChMUmWMDM55Kw0FickhFG3AI0XO9fSZRFdXJlI5MSL7BrxhL2rA==";
+        };
+        _xkpYbu41 = {
+            "id" = "xkpYbu41";
+            "file" = "weaponmod-mc1.21.4-fabric-1.1.3.jar";
+            "hash" = "sha512-agCqEhV4m8Dsxugn5EsNImlXqFzIqxFUTqsqV6wKWB4zWGLaZhVjmA9zE4nbXUAJdamvl71eff/UDxPOK1MZtQ==";
+        };
+        _oCyWtLV6 = {
+            "id" = "oCyWtLV6";
+            "file" = "weaponmod-mc1.21.3-neoforge-1.1.3.jar";
+            "hash" = "sha512-h/hV3hWzvAxcqw5SjsBaATiqR8IDNBMWtWrmMjrfVFGoxbUgDt2ULNlVgyCnCRRSpYFlybjjEovNgBBhkYibBg==";
+        };
+        _aSUnj05B = {
+            "id" = "aSUnj05B";
+            "file" = "weaponmod-mc1.21.4-neoforge-1.1.3.jar";
+            "hash" = "sha512-NpsPFnDB2XEyaYlTQhcQOPkynblPQQKtuw95Cy28SgOzghiOAJzHzf76cK08UO1YvOoROhVTHKyUg0Xwc/evrw==";
+        };
+        _rDoNl4AV = {
+            "id" = "rDoNl4AV";
+            "file" = "weaponmod-mc1.21.5-fabric-1.1.3.jar";
+            "hash" = "sha512-0O377R6KjsVN3KFxZqh9YvGWDtcIuDUOfXbJ3+7//1UrUK6XfnMuu/6rVswT8ymJf3fTIPcY3ZgDjEz8VMIPSw==";
+        };
+        _tbcvJHMA = {
+            "id" = "tbcvJHMA";
+            "file" = "weaponmod-mc1.21.6-fabric-1.1.3.jar";
+            "hash" = "sha512-K9IxolfElJ2iNIRGZiFY7bTqygnO6EMxn4BbjEahrRct2IuklX7856aJN7GAWokmR/Rokfyzl7WXLQcvt5x6zw==";
+        };
+        _VfwadxRW = {
+            "id" = "VfwadxRW";
+            "file" = "weaponmod-mc1.21.5-neoforge-1.1.3.jar";
+            "hash" = "sha512-tCpV9DzLs+QWJBWesePlMInYAz41TbtyhlFvq4yLBRgwR2S8izEhK2tr+OaMcb/rWqRkdsqRNFWeEVLhpq/vgQ==";
+        };
+        _SjQYPvhn = {
+            "id" = "SjQYPvhn";
+            "file" = "weaponmod-mc1.21.6-neoforge-1.1.3.jar";
+            "hash" = "sha512-zj+sCjbw6eLb0IMQqjkDwSq5+myaOiQMrGZdCHwqS+ADYbQOEtMKXDL03G6PL1Pl0Va8o37tJetBso4BCHjHkA==";
+        };
+        _FAvvM5Tg = {
+            "id" = "FAvvM5Tg";
+            "file" = "weaponmod-mc1.21.7-fabric-1.1.3.jar";
+            "hash" = "sha512-ChlWAoq/OV28bF+91nae1ZvittSjKLxmvuWda/riLEgUvfN+NQSJNvEkD+5h3RCM57dnCZtRTOvdo6Q6+htTmA==";
+        };
+        _cau3QOOk = {
+            "id" = "cau3QOOk";
+            "file" = "weaponmod-mc1.21.8-fabric-1.1.3.jar";
+            "hash" = "sha512-BMav7+SC+DB/nv3TG+IqeWH6DlEPxukwRWUk+/Bzdbd2KspxMeCBNvC7spXLEkKAho2588D0rJ0TI5oHg6uH9g==";
+        };
+        _IEyP06Ss = {
+            "id" = "IEyP06Ss";
+            "file" = "weaponmod-mc1.21.7-neoforge-1.1.3.jar";
+            "hash" = "sha512-9/tdMCl5dRTUuh3o7pYHkhiHeYvLyR+tspLNhqOfbey8h9PMCeyAUKiZ8+djB86xjM7D9xNLamGJniSIjj1qZg==";
+        };
+        _2MXG5iWd = {
+            "id" = "2MXG5iWd";
+            "file" = "weaponmod-mc1.21.8-neoforge-1.1.3.jar";
+            "hash" = "sha512-2Brupl3E4+46f/y4Z141Ku8QxwRBiwD6eid8WMCdgY5C3U0lnEUxTVU7IxXLYBFO1eWY77HFuqO2oyHP+C1ujA==";
+        };
+        _dPHb6DWI = {
+            "id" = "dPHb6DWI";
+            "file" = "weaponmod-mc1.21.9-fabric-1.1.3.jar";
+            "hash" = "sha512-JfLt+s/sAY+unGg8j9P/zNkzNhurwSDRitP6Img5gRb52bwVLTQL1McNgvNFJ+XCX71RNFKCFCT0B+L4DTlNqw==";
+        };
+        _47GKw4Oh = {
+            "id" = "47GKw4Oh";
+            "file" = "weaponmod-mc1.21.10-fabric-1.1.3.jar";
+            "hash" = "sha512-5xNEGfXIduLlC+JLaDn79imvFFSvLkmIsXSGObvZT5+z3nKgkfu1dITXgUH0eFBtw7THgc8N/8Wcf0E3JVUusA==";
+        };
+        _1MFf9HVf = {
+            "id" = "1MFf9HVf";
+            "file" = "weaponmod-mc1.21.9-neoforge-1.1.3.jar";
+            "hash" = "sha512-dC9aFVtigfGDWPPhnMjzpPYbOypH+CGUFeHZaRvffZb6xTx/MXhLwfakNevMyqntWCLF9UnRQgXKSCGBPFnLEA==";
+        };
+        _o58UOa9z = {
+            "id" = "o58UOa9z";
+            "file" = "weaponmod-mc1.21.10-neoforge-1.1.3.jar";
+            "hash" = "sha512-3Nm6TzZJRAg+o6u8xg9KaGJBDG6r3dK8fqvvkgGXyXuk8PzqfxTTeVTL/0OrmG9/Ix5O1lM9WJW7udIPPo73Xg==";
+        };
+        _UHc3uhKd = {
+            "id" = "UHc3uhKd";
+            "file" = "weaponmod-mc1.21.11-fabric-1.1.3.jar";
+            "hash" = "sha512-q3+1R5hj3JUlwu94ghNNnqWSJCqQCj0/8xdvJeP/SEBgC7fAOfgkxCKDG5w6Tb1E7h7WaSBKlpMdxIxOlZze6w==";
+        };
+        _BkN1BSlC = {
+            "id" = "BkN1BSlC";
+            "file" = "weaponmod-mc26.1-fabric-1.1.3.jar";
+            "hash" = "sha512-on9Qb+2ws6u0t05vamE77vxEu39WfKvjVRviEhaUox6V/WLwWbsfFdDMCQqihBGENS3Jt807P0APsSzbRi8vLw==";
+        };
+        _d3uWNHzK = {
+            "id" = "d3uWNHzK";
+            "file" = "weaponmod-mc1.21.11-neoforge-1.1.3.jar";
+            "hash" = "sha512-QNyEaUsln0QaovB/gC7+LyV1ffJmkX24LhBXOeK6VpZsx3LWT8K4UXODrhYJ0pXxf1zg93PUgtcEYlLJShMuRQ==";
+        };
+        _VJSYl1Pi = {
+            "id" = "VJSYl1Pi";
+            "file" = "weaponmod-mc26.1-neoforge-1.1.3.jar";
+            "hash" = "sha512-8KyBx97idGDDDKqsR6TlSS9Vt0vM2wPXfh9jApl++YMgZb3dl3JAeUipdyDgKIuusKo2RwkpLJoX0+CoG5XoRA==";
+        };
+        _7MdHJZOo = {
+            "id" = "7MdHJZOo";
+            "file" = "weaponmod-mc26.1.1-fabric-1.1.3.jar";
+            "hash" = "sha512-x+w5ymxhZq2O57U8yQI5gteZQ4sPbZtbRx2BLKtWYVZedA6I3hxJsIxycQ6OFXahnDm3QViUFcbMTuQoy1GwiQ==";
+        };
+        _Hrjru7wU = {
+            "id" = "Hrjru7wU";
+            "file" = "weaponmod-mc26.1.2-fabric-1.1.3.jar";
+            "hash" = "sha512-/B4Jf72lHgDZ4TRuwyhKJQZjZfwjuXN9gx0GwOSbH6ZJQPvqFQq8s64UAHqh3bRVd0s3p2OV5Q2sUbFgI8wlGA==";
+        };
+        _pmMeO222 = {
+            "id" = "pmMeO222";
+            "file" = "weaponmod-mc26.1.1-neoforge-1.1.3.jar";
+            "hash" = "sha512-zv7pzHwa+FDAnU7/6VFSu5na0icxEATTpqYujL1ygxkcX86V8wO4oKXaqLlFusRbLCegKF8CqxABVo06iPU3NQ==";
+        };
+        _6oQR4Iej = {
+            "id" = "6oQR4Iej";
+            "file" = "weaponmod-mc26.1.2-neoforge-1.1.3.jar";
+            "hash" = "sha512-bhsGcNt3lIkXwklXdp4kKO07GpTt8+lPU0gdhlHnclXuPxnCpWVDtS8rmkQ7Tvy6ZHCmio7yKPYTqnIOKXkq4w==";
+        };
+        _BMRX2sLL = {
+            "id" = "BMRX2sLL";
+            "file" = "weaponmod-mc26.2-fabric-1.1.3.jar";
+            "hash" = "sha512-Tc78+LuA3dX3rNrm9Y1gFN0oloVTlgJFvid3IZI5WJH07CpHnZpUf1UHzAmEnKXHpy7969at9WRsGJRbnXAgCw==";
+        };
+        _xjWYQeR3 = {
+            "id" = "xjWYQeR3";
+            "file" = "weaponmod-mc26.3-fabric-1.1.3.jar";
+            "hash" = "sha512-EpNO3FGGGgHNyAI61txaHbmn9AAIFzHlSB3sA72lX9cwyNkCscd5GHLl4sFdgdKqr+HjmWlWsgleqszUWF4xdA==";
+        };
+        _lymVdSRn = {
+            "id" = "lymVdSRn";
+            "file" = "weaponmod-mc26.2-neoforge-1.1.3.jar";
+            "hash" = "sha512-IXSjwaiR+K/yMcLI71PrjfyOY/FPq7udGxwY65V3TOQGoe407jHaFFqsAXyWCst//h93fH1msA+3C51phHlR4A==";
+        };
+        _rvSUIOFU = {
+            "id" = "rvSUIOFU";
+            "file" = "weaponmod-mc26.3-neoforge-1.1.3.jar";
+            "hash" = "sha512-2P7K25C2Suzlm/ZM/PPfw7w6L4zeB3Ry4vYhtQnRrVfl1XIg/59OQmhCh/uQosCMS1jUeRb950TzXe4J0AJdUA==";
+        };
     in {
         "lTRVERkh" = _lTRVERkh;
         "6xdDwoUl" = _6xdDwoUl;
@@ -650,47 +835,85 @@ let
         "usIPmHiW" = _usIPmHiW;
         "ZWrI509q" = _ZWrI509q;
         "LO3f4Wft" = _LO3f4Wft;
-        "fabric-1.21.11" = _OjBRd7iJ;
-        "fabric-1.20.1" = _C3JvA0OS;
-        "fabric-1.20.4" = _Z0DbQYte;
-        "fabric-1.21" = _nRAgXLxF;
-        "fabric-1.21.1" = _wN2NBKLJ;
-        "fabric-1.21.3" = _mzn4pvXe;
-        "fabric-1.21.4" = _NjFVvf94;
-        "fabric-1.21.5" = _JqdS3gIo;
-        "fabric-1.21.6" = _uw1IZuhg;
-        "fabric-1.21.7" = _LDUlbdpV;
-        "fabric-1.21.8" = _CDQ7o4pS;
-        "fabric-1.21.9" = _UxXn6UPZ;
-        "fabric-1.21.10" = _49If05Z5;
-        "fabric-26.1" = _2CyPoTNO;
-        "fabric-26.1.1" = _VmRE3KIP;
-        "fabric-26.1.2" = _ldaooOGM;
-        "fabric-26.2" = _857fhBNn;
-        "fabric-1.19.4" = _ZQmS0rFa;
-        "fabric-26.3" = _ZWrI509q;
-        "forge-1.20.1" = _9RtyvqgC;
-        "forge-1.19.4" = _dUNLfgQ1;
-        "neoforge-1.21" = _CrKa5aVF;
-        "neoforge-1.21.1" = _SwEMAmdc;
-        "neoforge-1.21.3" = _JQbQbHlm;
-        "neoforge-1.21.4" = _ESDpIXxl;
-        "neoforge-1.21.5" = _3CTA1ErR;
-        "neoforge-1.21.6" = _TqegZEYb;
-        "neoforge-1.21.7" = _9Jl36AxZ;
-        "neoforge-1.21.8" = _RQSnaAIu;
-        "neoforge-1.21.9" = _11vfFHFN;
-        "neoforge-1.21.10" = _JFsth8sY;
-        "neoforge-1.21.11" = _5jIUA7fo;
-        "neoforge-26.1" = _C6fUjdKL;
-        "neoforge-26.1.1" = _5K6KjVjl;
-        "neoforge-26.1.2" = _trvthKLB;
-        "neoforge-26.2" = _usIPmHiW;
-        "neoforge-26.3" = _LO3f4Wft;
+        "5PLCYqUO" = _5PLCYqUO;
+        "JbL1G8e3" = _JbL1G8e3;
+        "DsQd1SXy" = _DsQd1SXy;
+        "8TohBT7h" = _8TohBT7h;
+        "vmxlgP6l" = _vmxlgP6l;
+        "XLIPqvIA" = _XLIPqvIA;
+        "Qi8sVB1w" = _Qi8sVB1w;
+        "OfPGtMUU" = _OfPGtMUU;
+        "GV0dCz8O" = _GV0dCz8O;
+        "YtF0jzGR" = _YtF0jzGR;
+        "xkpYbu41" = _xkpYbu41;
+        "oCyWtLV6" = _oCyWtLV6;
+        "aSUnj05B" = _aSUnj05B;
+        "rDoNl4AV" = _rDoNl4AV;
+        "tbcvJHMA" = _tbcvJHMA;
+        "VfwadxRW" = _VfwadxRW;
+        "SjQYPvhn" = _SjQYPvhn;
+        "FAvvM5Tg" = _FAvvM5Tg;
+        "cau3QOOk" = _cau3QOOk;
+        "IEyP06Ss" = _IEyP06Ss;
+        "2MXG5iWd" = _2MXG5iWd;
+        "dPHb6DWI" = _dPHb6DWI;
+        "47GKw4Oh" = _47GKw4Oh;
+        "1MFf9HVf" = _1MFf9HVf;
+        "o58UOa9z" = _o58UOa9z;
+        "UHc3uhKd" = _UHc3uhKd;
+        "BkN1BSlC" = _BkN1BSlC;
+        "d3uWNHzK" = _d3uWNHzK;
+        "VJSYl1Pi" = _VJSYl1Pi;
+        "7MdHJZOo" = _7MdHJZOo;
+        "Hrjru7wU" = _Hrjru7wU;
+        "pmMeO222" = _pmMeO222;
+        "6oQR4Iej" = _6oQR4Iej;
+        "BMRX2sLL" = _BMRX2sLL;
+        "xjWYQeR3" = _xjWYQeR3;
+        "lymVdSRn" = _lymVdSRn;
+        "rvSUIOFU" = _rvSUIOFU;
+        "fabric-1.21.11" = _UHc3uhKd;
+        "fabric-1.20.1" = _5PLCYqUO;
+        "fabric-1.20.4" = _vmxlgP6l;
+        "fabric-1.21" = _XLIPqvIA;
+        "fabric-1.21.1" = _Qi8sVB1w;
+        "fabric-1.21.3" = _YtF0jzGR;
+        "fabric-1.21.4" = _xkpYbu41;
+        "fabric-1.21.5" = _rDoNl4AV;
+        "fabric-1.21.6" = _tbcvJHMA;
+        "fabric-1.21.7" = _FAvvM5Tg;
+        "fabric-1.21.8" = _cau3QOOk;
+        "fabric-1.21.9" = _dPHb6DWI;
+        "fabric-1.21.10" = _47GKw4Oh;
+        "fabric-26.1" = _BkN1BSlC;
+        "fabric-26.1.1" = _7MdHJZOo;
+        "fabric-26.1.2" = _Hrjru7wU;
+        "fabric-26.2" = _BMRX2sLL;
+        "fabric-1.19.4" = _JbL1G8e3;
+        "fabric-26.3" = _xjWYQeR3;
+        "forge-1.20.1" = _DsQd1SXy;
+        "forge-1.19.4" = _8TohBT7h;
+        "neoforge-1.21" = _GV0dCz8O;
+        "neoforge-1.21.1" = _OfPGtMUU;
+        "neoforge-1.21.3" = _oCyWtLV6;
+        "neoforge-1.21.4" = _aSUnj05B;
+        "neoforge-1.21.5" = _VfwadxRW;
+        "neoforge-1.21.6" = _SjQYPvhn;
+        "neoforge-1.21.7" = _IEyP06Ss;
+        "neoforge-1.21.8" = _2MXG5iWd;
+        "neoforge-1.21.9" = _1MFf9HVf;
+        "neoforge-1.21.10" = _o58UOa9z;
+        "neoforge-1.21.11" = _d3uWNHzK;
+        "neoforge-26.1" = _VJSYl1Pi;
+        "neoforge-26.1.1" = _pmMeO222;
+        "neoforge-26.1.2" = _6oQR4Iej;
+        "neoforge-26.2" = _lymVdSRn;
+        "neoforge-26.3" = _rvSUIOFU;
         "pkg-1.0" = _jRIyd1ug;
         "pkg-1.1.0" = _LViYhh9f;
         "pkg-1.1.2" = _LO3f4Wft;
-        "default" = _LO3f4Wft;
+        "pkg-1.1.3" = _rvSUIOFU;
+        "default" = _rvSUIOFU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-enough-weapons";

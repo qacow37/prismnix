@@ -311,6 +311,16 @@ let
             "file" = "tarkovcraft_core-neoforge-2.11.2+1.21.1.jar";
             "hash" = "sha512-0XQFtE5KrZypTQKOymEOh1dmaS5Rc7krMQs6dHh+MIO5b2FtxOTlRwt+FGiU5OcrxvmilABtMMajwzcsLgp2rw==";
         };
+        _bJ2Gdnyx = {
+            "id" = "bJ2Gdnyx";
+            "file" = "tarkovcraft_core-neoforge-2.12.0+26.3.jar";
+            "hash" = "sha512-E2uIgNhnaXWn62O/PeOI8XKH9+Q8jSIsZ27WoYeCUiw2sL7AkLQ4yb69Kggj/6KljfKj0mzZzhspIpYPXsDc4A==";
+        };
+        _AhkcccYH = {
+            "id" = "AhkcccYH";
+            "file" = "tarkovcraft_core-neoforge-2.12.0+1.21.1.jar";
+            "hash" = "sha512-x5CrfhT6J5zdnujk+UVK/ajoEtzFe1ZLjbIFW4A/ok0ybsxlO7uC866CzPCQqPYMCwCc6AntTArYcXgwMLRwvw==";
+        };
     in {
         "90rWZYyH" = _90rWZYyH;
         "ZsyL1lRV" = _ZsyL1lRV;
@@ -374,19 +384,21 @@ let
         "rpYsRCnW" = _rpYsRCnW;
         "VMpUfTIR" = _VMpUfTIR;
         "6JVxqmLW" = _6JVxqmLW;
+        "bJ2Gdnyx" = _bJ2Gdnyx;
+        "AhkcccYH" = _AhkcccYH;
         "neoforge-1.21.5" = _ZsyL1lRV;
         "neoforge-1.21.6" = _55NYtdp8;
         "neoforge-1.21.7" = _9QrVxKtX;
         "neoforge-1.21.8" = _UNyctBCa;
         "neoforge-1.21.9" = _CBb55AmE;
         "neoforge-1.21.10" = _CBb55AmE;
-        "neoforge-1.21.1" = _6JVxqmLW;
+        "neoforge-1.21.1" = _AhkcccYH;
         "neoforge-1.21.11" = _CQVlLrR0;
         "neoforge-26.1" = _DYwGaFsl;
         "neoforge-26.1.1" = _DYwGaFsl;
         "neoforge-26.1.2" = _VMpUfTIR;
         "neoforge-26.2" = _PsW0zWn4;
-        "neoforge-26.3" = _rpYsRCnW;
+        "neoforge-26.3" = _bJ2Gdnyx;
         "pkg-1.0" = _90rWZYyH;
         "pkg-1.1.0" = _p6aInkts;
         "pkg-1.1.1" = _5RcAr2WC;
@@ -441,7 +453,9 @@ let
         "pkg-2.11.2+26.3" = _rpYsRCnW;
         "pkg-2.11.2+26.1.2" = _VMpUfTIR;
         "pkg-2.11.2+1.21.1" = _6JVxqmLW;
-        "default" = _6JVxqmLW;
+        "pkg-2.12.0+26.3" = _bJ2Gdnyx;
+        "pkg-2.12.0+1.21.1" = _AhkcccYH;
+        "default" = _AhkcccYH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tarkovcraft-core";

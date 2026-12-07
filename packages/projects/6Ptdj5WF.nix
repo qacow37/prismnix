@@ -66,6 +66,36 @@ let
             "file" = "LegacyTrack_v2.4.0-26.3.zip";
             "hash" = "sha512-WGN/YYH6Exd3GY6fQGFrXbY8R/IQwBi4Lu2vUMkAeIuX3caBkIe0EKMDw/0VV6OEKm5tT6GRKeGQgUpxBFq7wA==";
         };
+        _VqXvDsB2 = {
+            "id" = "VqXvDsB2";
+            "file" = "LegacyTrack_v1.2.5-1.21.8.zip";
+            "hash" = "sha512-dcvt796kG0Y7xzM0FVfSRS3IVaGGbZWPXYz8q3v12YN9YGFInHBfAmnuyT/HmUck9VFB1+DoAsSYU9y5oKPPNA==";
+        };
+        _3vatNoXe = {
+            "id" = "3vatNoXe";
+            "file" = "LegacyTrack_v2.0.3-1.21.9-1.21.10.zip";
+            "hash" = "sha512-MvXi5o7C0OOp4vOMpRWLEBGsn1VPCI+zXOrQEiNcC3UD2guR9dDd+311Hdz/iGxXa4+cQyA+b3zkOtZCxhZHqA==";
+        };
+        _Q6cWMcMI = {
+            "id" = "Q6cWMcMI";
+            "file" = "LegacyTrack_v2.1.3-1.21.11.zip";
+            "hash" = "sha512-COTOMYpXfy2H+j1eYYAMWcJvQAPB62Oigo8PcyGPG3G2XW0+IIvQL347F6kltpI783K+QjJiaLlb4Bmncs7Kog==";
+        };
+        _pU14jUts = {
+            "id" = "pU14jUts";
+            "file" = "LegacyTrack_v2.2.1-26.1.2.zip";
+            "hash" = "sha512-arw+fBCdvTq2MTgb80z2hWKYtYnV/KSyXCn+S+JdjzaMEhLo26GKxNo1CxyNxKhGXC8+NoErl/6GrEY5+cicbA==";
+        };
+        _pQMdHEGe = {
+            "id" = "pQMdHEGe";
+            "file" = "LegacyTrack_v2.3.1-26.2.zip";
+            "hash" = "sha512-Rm7a8ziBD2WlqIW1pP6PYEWCp6We+GD+zwvRMTIJQ1rm3op5EZ5PjqCOMJsl/Acj6SYCurvP7UFvyoROkuqhGQ==";
+        };
+        _dFgHyIVG = {
+            "id" = "dFgHyIVG";
+            "file" = "LegacyTrack_v2.4.1-26.3.zip";
+            "hash" = "sha512-w9bZxaltpqPndtHkPGhfQ3i1wXKTF4yWUTovunljUWUbvEPaMOmYJvl1Jg3dk8E9OnaGHUQLyQsDzno0aEfeSQ==";
+        };
     in {
         "ZqQZ8k7Q" = _ZqQZ8k7Q;
         "27uVvVfP" = _27uVvVfP;
@@ -80,16 +110,22 @@ let
         "K4EHz8Wr" = _K4EHz8Wr;
         "Q9DI5Gke" = _Q9DI5Gke;
         "lPrxS8Je" = _lPrxS8Je;
+        "VqXvDsB2" = _VqXvDsB2;
+        "3vatNoXe" = _3vatNoXe;
+        "Q6cWMcMI" = _Q6cWMcMI;
+        "pU14jUts" = _pU14jUts;
+        "pQMdHEGe" = _pQMdHEGe;
+        "dFgHyIVG" = _dFgHyIVG;
         "fabric-1.21.8" = _27uVvVfP;
         "fabric-1.21.9" = _1KWptG6f;
         "fabric-1.21.10" = _1KWptG6f;
-        "minecraft-1.21.8" = _QPqowEl2;
-        "minecraft-1.21.9" = _lbBCoBA6;
-        "minecraft-1.21.10" = _lbBCoBA6;
-        "minecraft-1.21.11" = _j1L09pzs;
-        "minecraft-26.1.2" = _K4EHz8Wr;
-        "minecraft-26.2" = _Q9DI5Gke;
-        "minecraft-26.3" = _lPrxS8Je;
+        "minecraft-1.21.8" = _VqXvDsB2;
+        "minecraft-1.21.9" = _3vatNoXe;
+        "minecraft-1.21.10" = _3vatNoXe;
+        "minecraft-1.21.11" = _Q6cWMcMI;
+        "minecraft-26.1.2" = _pU14jUts;
+        "minecraft-26.2" = _pQMdHEGe;
+        "minecraft-26.3" = _dFgHyIVG;
         "pkg-1.2.1" = _ZqQZ8k7Q;
         "pkg-1.2.2" = _27uVvVfP;
         "pkg-2.0.0" = _1KWptG6f;
@@ -103,7 +139,13 @@ let
         "pkg-2.2.0" = _K4EHz8Wr;
         "pkg-2.3.0" = _Q9DI5Gke;
         "pkg-2.4.0" = _lPrxS8Je;
-        "default" = _lPrxS8Je;
+        "pkg-1.2.5" = _VqXvDsB2;
+        "pkg-2.0.3" = _3vatNoXe;
+        "pkg-2.1.3" = _Q6cWMcMI;
+        "pkg-2.2.1" = _pU14jUts;
+        "pkg-2.3.1" = _pQMdHEGe;
+        "pkg-2.4.1" = _dFgHyIVG;
+        "default" = _dFgHyIVG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "legacytrack";

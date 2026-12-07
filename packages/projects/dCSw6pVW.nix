@@ -226,6 +226,16 @@ let
             "file" = "ModernCreateWorldUI-7.4.1.jar";
             "hash" = "sha512-v4fBvhm7HxkWwgU5A0jCbpBZk320VallZEGMYn77HOO+ymJ/bj5Jb/PXAi/EIOjPnLBf6NATeeenh9WyfFjYhg==";
         };
+        _2HwjQaw9 = {
+            "id" = "2HwjQaw9";
+            "file" = "ModernCreateWorldUI-7.4.2.jar";
+            "hash" = "sha512-XegJOrmd63tFtbYI7U8K1s5cBU6wObRvylubVGFe3vPRzpE0UCmPtfGyHBmEUfy5yeNb5sF1hw6Iq8ypwwiLLg==";
+        };
+        _BazXFZl8 = {
+            "id" = "BazXFZl8";
+            "file" = "ModernCreateWorldUI-1.12.2-0.0.5.jar";
+            "hash" = "sha512-ikNrMAkvwWl5bOGQD2W9MruTTTx6gb4ToE5Z2plHKNuzCIgW7mG7N6qKWF7gw+TeIz9N8UGjPuAOdarSUQ8guw==";
+        };
     in {
         "OqGAK2iR" = _OqGAK2iR;
         "ka2quTWe" = _ka2quTWe;
@@ -272,8 +282,10 @@ let
         "dJj8TicB" = _dJj8TicB;
         "bb4fpGEX" = _bb4fpGEX;
         "5zjeiNz3" = _5zjeiNz3;
-        "forge-1.7.10" = _5zjeiNz3;
-        "forge-1.12.2" = _dJj8TicB;
+        "2HwjQaw9" = _2HwjQaw9;
+        "BazXFZl8" = _BazXFZl8;
+        "forge-1.7.10" = _2HwjQaw9;
+        "forge-1.12.2" = _BazXFZl8;
         "pkg-v0.0.8" = _OqGAK2iR;
         "pkg-v0.1.0" = _ka2quTWe;
         "pkg-v0.2.0" = _zssitur2;
@@ -319,7 +331,9 @@ let
         "pkg-1.12.2-0.0.4" = _dJj8TicB;
         "pkg-7.1.1" = _bb4fpGEX;
         "pkg-7.4.1" = _5zjeiNz3;
-        "default" = _5zjeiNz3;
+        "pkg-7.4.2" = _2HwjQaw9;
+        "pkg-1.12.2-0.0.5" = _BazXFZl8;
+        "default" = _BazXFZl8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crwui";

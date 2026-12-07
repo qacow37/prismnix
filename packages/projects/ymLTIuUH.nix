@@ -871,6 +871,21 @@ let
             "file" = "TARDIS-7.1.5-b61bac2957.jar";
             "hash" = "sha512-jMn172YuW37EWvXoFrKaX5hwjG5StYvEwB6/xz1jewaOm0v/bWplOuR2ACo+QwOwU4ZDqJ8GawQ8JXKqk5ujnw==";
         };
+        _VH9at5MD = {
+            "id" = "VH9at5MD";
+            "file" = "TARDIS-7.1.5-bf807fe135.jar";
+            "hash" = "sha512-MjAorQ+fe8fQ13k8RinargV9k2LQwfijbN3rTnVpmqkUHuyVVXSNY2FzqaVRFr51xbSvkOeyTcbW0u9sM8mcEA==";
+        };
+        _wF3zAhN4 = {
+            "id" = "wF3zAhN4";
+            "file" = "TARDIS-7.1.5-b0bdec0c7f.jar";
+            "hash" = "sha512-XOmfburqPnXJwHIy3nNaKtgDQSDN0YjS5tiWxW4sXr2SuaOmk7GQ4EPachecF+Gh/2qcxVrCshOU1SDc10uuIA==";
+        };
+        _dfaF39xH = {
+            "id" = "dfaF39xH";
+            "file" = "TARDIS-7.1.5-b923f7d924.jar";
+            "hash" = "sha512-J3j86YX+1BOLPT66gHxQd6tKGczq9FGfxmGgjtGSk3Lh3R+8f08qQtZkTLgOX9EKQxB1k5njJFLy7lz27mtUGg==";
+        };
     in {
         "xQYwkd3l" = _xQYwkd3l;
         "cdnqF5er" = _cdnqF5er;
@@ -1046,6 +1061,9 @@ let
         "LK7jSaXA" = _LK7jSaXA;
         "RwUvdCC5" = _RwUvdCC5;
         "In30EKzy" = _In30EKzy;
+        "VH9at5MD" = _VH9at5MD;
+        "wF3zAhN4" = _wF3zAhN4;
+        "dfaF39xH" = _dfaF39xH;
         "paper-1.19.2" = _xQYwkd3l;
         "paper-1.19.3" = _cdnqF5er;
         "paper-1.19.4" = _QhnjXSdv;
@@ -1058,7 +1076,7 @@ let
         "paper-26.1.1" = _auFoDMAu;
         "paper-26.1.2" = _auFoDMAu;
         "paper-26.2" = _QY7sIDpt;
-        "paper-26.3" = _In30EKzy;
+        "paper-26.3" = _dfaF39xH;
         "purpur-1.19.2" = _xQYwkd3l;
         "purpur-1.19.3" = _cdnqF5er;
         "purpur-1.19.4" = _QhnjXSdv;
@@ -1243,7 +1261,10 @@ let
         "pkg-7.1.4-b526bf8e31" = _LK7jSaXA;
         "pkg-7.1.4-b79279779e" = _RwUvdCC5;
         "pkg-7.1.5-b61bac2957" = _In30EKzy;
-        "default" = _In30EKzy;
+        "pkg-7.1.5-bf807fe135" = _VH9at5MD;
+        "pkg-7.1.5-b0bdec0c7f" = _wF3zAhN4;
+        "pkg-7.1.5-b923f7d924" = _dfaF39xH;
+        "default" = _dfaF39xH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tardis";

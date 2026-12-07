@@ -21,12 +21,18 @@ let
             "file" = "isleweaver-0.0.3b-InDev.jar";
             "hash" = "sha512-PwNKgdIkU/96/PfdAGDoXgodwn4UbnD+C7CqqUjC7gZxAGEWpRQ1O9z/mpXhvqOhq5WWvfSvrQ5Hg/9aVVBx/g==";
         };
+        _YEFYe24N = {
+            "id" = "YEFYe24N";
+            "file" = "isleweaver-0.0.4-InDev-1.jar";
+            "hash" = "sha512-0hjw1qrc2t21ol5jX9GbiZZdyqtT/yq+nwNu1hcGVotQcddJTAMHHkxMlRAa8HmvvwPXgSkgABuf9wMnhQ8bSA==";
+        };
     in {
         "3zWH6HPD" = _3zWH6HPD;
         "Ocjgnu7N" = _Ocjgnu7N;
         "Oigil5Jn" = _Oigil5Jn;
         "vsuc3Sww" = _vsuc3Sww;
-        "neoforge-1.21.1" = _vsuc3Sww;
+        "YEFYe24N" = _YEFYe24N;
+        "neoforge-1.21.1" = _YEFYe24N;
         "neoforge-1.21.2" = _Ocjgnu7N;
         "neoforge-1.21.3" = _Ocjgnu7N;
         "neoforge-1.21.4" = _Ocjgnu7N;
@@ -41,7 +47,8 @@ let
         "pkg-0.0.2-InDev" = _Ocjgnu7N;
         "pkg-0.0.3-InDev" = _Oigil5Jn;
         "pkg-0.0.3b-InDev" = _vsuc3Sww;
-        "default" = _vsuc3Sww;
+        "pkg-0.0.4-InDev" = _YEFYe24N;
+        "default" = _YEFYe24N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "isleweaver";

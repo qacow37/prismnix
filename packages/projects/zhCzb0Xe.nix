@@ -36,6 +36,11 @@ let
             "file" = "craftable-potion-combinations-1.1.4+1.21.11.jar";
             "hash" = "sha512-sVHZ9ka7KQptQoYIZGk15OlErLisWXuTnD2QvBc7p0WKBxMhiD4jhFECPTdQt8/iYr4Ew3ObkI+vIeXAJRqgRQ==";
         };
+        _x1KnJaLF = {
+            "id" = "x1KnJaLF";
+            "file" = "craftable-potion-combinations-1.2.0.jar";
+            "hash" = "sha512-eQSRh/SrMYRVa+/2ZUX8g7I0GJtaRHMAhjRYdd1snCb4Lxx2+X1IykygykrgwoQO4nNXRrs2qQmKjrj9pKpFvQ==";
+        };
     in {
         "73GSWwpw" = _73GSWwpw;
         "CLKaYyJw" = _CLKaYyJw;
@@ -44,6 +49,7 @@ let
         "Z0lxLtlu" = _Z0lxLtlu;
         "4aLjhalD" = _4aLjhalD;
         "65A2nGNz" = _65A2nGNz;
+        "x1KnJaLF" = _x1KnJaLF;
         "fabric-1.19" = _73GSWwpw;
         "fabric-1.19.1" = _73GSWwpw;
         "fabric-1.19.2" = _73GSWwpw;
@@ -53,13 +59,15 @@ let
         "fabric-1.20.4" = _bP9VVvtE;
         "fabric-1.21" = _4aLjhalD;
         "fabric-1.21.11" = _65A2nGNz;
+        "fabric-26.3" = _x1KnJaLF;
         "pkg-1.0.0+1.19" = _73GSWwpw;
         "pkg-1.1.0" = _CLKaYyJw;
         "pkg-1.1.1" = _gmGY9KVv;
         "pkg-1.1.2" = _bP9VVvtE;
         "pkg-1.1.3" = _4aLjhalD;
         "pkg-1.1.4" = _65A2nGNz;
-        "default" = _65A2nGNz;
+        "pkg-1.2.0" = _x1KnJaLF;
+        "default" = _x1KnJaLF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftablepotioncombinations";

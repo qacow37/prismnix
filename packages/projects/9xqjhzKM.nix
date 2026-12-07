@@ -86,6 +86,11 @@ let
             "file" = "milkevsessentials-1.14.2+1.21.1.jar";
             "hash" = "sha512-ulbCqtEyvcRnBQRi78ULHgWoGqVGgo0Krv4H2eMaMKX16AagAtxpgWgoYVZs3FhilxPux0O+evtPFs3K8SFOBQ==";
         };
+        _FclvRle4 = {
+            "id" = "FclvRle4";
+            "file" = "milkevsessentials-1.15.1+1.21.1.jar";
+            "hash" = "sha512-AqQqnlATk3EudeTZSrEkuv95ZX9QugmMRWAUrFqbJZxwka8SJnj+Poa1TFN9U3jNUE1HRzEHoanUJ+okGvSWYA==";
+        };
     in {
         "dqoSDBlq" = _dqoSDBlq;
         "HwmZMZWH" = _HwmZMZWH;
@@ -104,14 +109,15 @@ let
         "I0ZOqPjk" = _I0ZOqPjk;
         "hCVBeVnI" = _hCVBeVnI;
         "DcWsdGIT" = _DcWsdGIT;
+        "FclvRle4" = _FclvRle4;
         "fabric-1.19" = _dqoSDBlq;
         "fabric-1.20" = _fz5SLygi;
         "fabric-1.20.1" = _b212gSLV;
         "fabric-1.20.2" = _1FHqTu1J;
         "fabric-1.20.3" = _1FHqTu1J;
         "fabric-1.20.4" = _1FHqTu1J;
-        "fabric-1.21" = _hCVBeVnI;
-        "fabric-1.21.1" = _DcWsdGIT;
+        "fabric-1.21" = _FclvRle4;
+        "fabric-1.21.1" = _FclvRle4;
         "pkg-1.19-1.6.0" = _dqoSDBlq;
         "pkg-1.7.0" = _HwmZMZWH;
         "pkg-1.8.0" = _h7JQrdH1;
@@ -129,7 +135,8 @@ let
         "pkg-1.13.0+1.21.1" = _I0ZOqPjk;
         "pkg-1.14.1+1.21.1" = _hCVBeVnI;
         "pkg-1.14.2+1.21.1" = _DcWsdGIT;
-        "default" = _DcWsdGIT;
+        "pkg-1.15.1+1.21.1" = _FclvRle4;
+        "default" = _FclvRle4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "milkevs-essentials";

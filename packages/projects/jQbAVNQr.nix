@@ -111,6 +111,26 @@ let
             "file" = "recipeitemsync-26.2-3.2.0.jar";
             "hash" = "sha512-ZDXudxiFWFYwQx8wewaHtaEUXWcuiGJUyZzaCxnBdPagwsuGYnFXNi4aRK7zmNmL4zxWb9zL5/lfHyvhSXLQHQ==";
         };
+        _c9qk3gzB = {
+            "id" = "c9qk3gzB";
+            "file" = "recipeitemsync-1.21.1-3.3.jar";
+            "hash" = "sha512-SbYKKrSZzWPOWV9Ts9PlqHuTzdVuJK0f2YpwILojjU4AYcoZPM4iDoIwcgmIgZOmXZA1u14yi8e79Ft2r1DOgA==";
+        };
+        _aPSzQiR5 = {
+            "id" = "aPSzQiR5";
+            "file" = "recipeitemsync-26.1.2-3.3.jar";
+            "hash" = "sha512-M7y+SlW0gxIJnDW/EKZqj2+L1axxRZsBoU/nBoC7okpSm71dwstTt6/NdHGF6+baSFbZoMOfkbWgJwTMGYLlbQ==";
+        };
+        _BnKSaoVq = {
+            "id" = "BnKSaoVq";
+            "file" = "recipeitemsync-26.2-3.3.jar";
+            "hash" = "sha512-eciZR6GbXD5vfy91zFBicoFoMZ3rO0uVPHqA4xe1RI30XPTB8eFl7a/uX0snL+yL7J2nsPy3JKq8tL51zctLwg==";
+        };
+        _itjRWtSP = {
+            "id" = "itjRWtSP";
+            "file" = "recipeitemsync-26.3-3.3.jar";
+            "hash" = "sha512-oFsHji/N8hbC2UK39LuldwTriZyeQuIYIxeV3C9Yi9k34F88uFVeOkVm9FWlVejO1nW85CzJdefIxa9owxjILw==";
+        };
     in {
         "3lnLUKi2" = _3lnLUKi2;
         "rVUVaup0" = _rVUVaup0;
@@ -134,10 +154,14 @@ let
         "ICy4lfLm" = _ICy4lfLm;
         "w6h4lB31" = _w6h4lB31;
         "R9CytqCs" = _R9CytqCs;
-        "neoforge-1.21.1" = _yX9q96vm;
-        "neoforge-26.2" = _R9CytqCs;
-        "neoforge-26.1.2" = _w6h4lB31;
-        "neoforge-26.3" = _ICy4lfLm;
+        "c9qk3gzB" = _c9qk3gzB;
+        "aPSzQiR5" = _aPSzQiR5;
+        "BnKSaoVq" = _BnKSaoVq;
+        "itjRWtSP" = _itjRWtSP;
+        "neoforge-1.21.1" = _c9qk3gzB;
+        "neoforge-26.2" = _BnKSaoVq;
+        "neoforge-26.1.2" = _aPSzQiR5;
+        "neoforge-26.3" = _itjRWtSP;
         "pkg-1.2" = _3lnLUKi2;
         "pkg-1.3" = _rVUVaup0;
         "pkg-1.4" = _he9wAIj9;
@@ -155,7 +179,8 @@ let
         "pkg-3.2.0-mc26.3" = _ICy4lfLm;
         "pkg-3.2.0-mc26.1.2" = _w6h4lB31;
         "pkg-3.2.0-mc26.2" = _R9CytqCs;
-        "default" = _R9CytqCs;
+        "pkg-3.3" = _itjRWtSP;
+        "default" = _itjRWtSP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "recipe-item-sync";

@@ -281,6 +281,46 @@ let
             "file" = "hospitals-4.0.0-forge-1.20.1.jar";
             "hash" = "sha512-cEYf1/0Dh0yPR+TwaBC0JqEfiPvXNZYtm1gmL6sJz8qyM7kW6Bwmv/A5vZxnbVhiu7nti+lMofoWpwWZUgV7wg==";
         };
+        _C7MGNa8o = {
+            "id" = "C7MGNa8o";
+            "file" = "hospitals-4.1.0-forge-1.19.2.jar";
+            "hash" = "sha512-cAoIk/aeQbtyuEtPkw7FQAKyUtvh8JuLdtroOZXZIVkyecFJSlvJaez+IP7MnESAc9VnYrlHyNK3S5GSBvkP3A==";
+        };
+        _LfYiJ4WS = {
+            "id" = "LfYiJ4WS";
+            "file" = "hospitals-4.1.0-forge-1.19.4.jar";
+            "hash" = "sha512-WD0dA6w/Nv1M4iOb4iUECLFjBOeQXWkv1aHTjfY7xjTcYrPDIMopQKvbN2DI7RvL95mH4Oh4K51ZgmqgCiWshw==";
+        };
+        _Uw4OONtr = {
+            "id" = "Uw4OONtr";
+            "file" = "hospitals-4.1.0-neoforge-1.20.4.jar";
+            "hash" = "sha512-EZgDJooiikJ099gez0NJ0zwcJsDzI9uDYNdlqJFDXt/NwnIWwwYz4MRuPlor0BRnHm07WopDxOoRH33diDgjvg==";
+        };
+        _VX5MfIt7 = {
+            "id" = "VX5MfIt7";
+            "file" = "hospitals-4.1.0-neoforge-1.20.6.jar";
+            "hash" = "sha512-Bf8yyn85Cjx1a42c2gE7DVSjktqae5w8CP3uQTINpIid5ejYSxTRZ63Xs39pH8UZH9LJxAuiST6wzxXjVQceTw==";
+        };
+        _1dXjP5uH = {
+            "id" = "1dXjP5uH";
+            "file" = "hospitals-4.1.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-4GZ47FR/yIChlS6vZjClT9yyYXcgwxsq+sVcKl8OyRdjMHSvLeBFuBUyQVA91w/Nwd3G4ZvVuzdPJAEuye5a8g==";
+        };
+        _amVOKFUQ = {
+            "id" = "amVOKFUQ";
+            "file" = "hospitals-4.1.0-neoforge-1.21.4.jar";
+            "hash" = "sha512-/sKkityo8hglPPKAl+Qb7fUK9Ab+tyvszwBkOTFKCGY5SVb5C+ZdcFTERdM6jrx9xvAQOSAefmaryfaG+euJMg==";
+        };
+        _cMxst1ap = {
+            "id" = "cMxst1ap";
+            "file" = "hospitals-4.1.0-neoforge-1.21.8.jar";
+            "hash" = "sha512-6yxHhnMgJNMTpmJ/dDsHAtJ7/rOOtq7c9X0DsQCNLeIjjZicWqgoHPP1dpU7lZlYv+W5jxQkXq+Mpfw5gIP0SQ==";
+        };
+        _bMWQSMrO = {
+            "id" = "bMWQSMrO";
+            "file" = "hospitals-4.1.0-forge-1.20.1.jar";
+            "hash" = "sha512-5s0ySi2kBUKRJ3u06gVhtXIFDH5ceNktq7q8JpWFCw7O+8qMj0Xf07FDUGELlXVNQ7AZ3NkXTYDFBDUwvYuLkw==";
+        };
     in {
         "5ET6MrxN" = _5ET6MrxN;
         "jcuVzE6q" = _jcuVzE6q;
@@ -338,12 +378,22 @@ let
         "YzvKRwJu" = _YzvKRwJu;
         "wC4dlqM1" = _wC4dlqM1;
         "h2fZRbSr" = _h2fZRbSr;
-        "forge-1.20.1" = _h2fZRbSr;
-        "forge-1.19.2" = _wC4dlqM1;
-        "forge-1.19.4" = _YzvKRwJu;
-        "neoforge-1.21.1" = _xAhwHkvy;
-        "neoforge-1.20.4" = _DXoVTolh;
-        "neoforge-1.20.6" = _4R7veuuv;
+        "C7MGNa8o" = _C7MGNa8o;
+        "LfYiJ4WS" = _LfYiJ4WS;
+        "Uw4OONtr" = _Uw4OONtr;
+        "VX5MfIt7" = _VX5MfIt7;
+        "1dXjP5uH" = _1dXjP5uH;
+        "amVOKFUQ" = _amVOKFUQ;
+        "cMxst1ap" = _cMxst1ap;
+        "bMWQSMrO" = _bMWQSMrO;
+        "forge-1.20.1" = _bMWQSMrO;
+        "forge-1.19.2" = _C7MGNa8o;
+        "forge-1.19.4" = _LfYiJ4WS;
+        "neoforge-1.21.1" = _1dXjP5uH;
+        "neoforge-1.20.4" = _Uw4OONtr;
+        "neoforge-1.20.6" = _VX5MfIt7;
+        "neoforge-1.21.4" = _amVOKFUQ;
+        "neoforge-1.21.8" = _cMxst1ap;
         "pkg-3.2.1" = _jcuVzE6q;
         "pkg-3.2.2" = _6VGvZofQ;
         "pkg-3.4.0" = _v5rGIfm6;
@@ -353,7 +403,8 @@ let
         "pkg-3.7.0" = _1xhbVC5R;
         "pkg-3.8.0" = _dgk4dFyK;
         "pkg-4.0.0" = _h2fZRbSr;
-        "default" = _h2fZRbSr;
+        "pkg-4.1.0" = _bMWQSMrO;
+        "default" = _bMWQSMrO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hospitals";

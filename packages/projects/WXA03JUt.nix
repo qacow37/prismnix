@@ -626,6 +626,21 @@ let
             "file" = "EclipticSeasons-Fabricated-26.3-fabric-0.15.6.jar";
             "hash" = "sha512-REolHs8Vx50J5EoslpoOlRJ5uFDtIk3brhDqnHaYCjcVGTjMFNHhl3LWxez2LXHg7oNnlgLk8hRLcQXY5x8fxA==";
         };
+        _EG8HenMq = {
+            "id" = "EG8HenMq";
+            "file" = "EclipticSeasons-Fabricated-26.3-fabric-0.15.6.1.jar";
+            "hash" = "sha512-7QKeQTB64OCjHANgaO7ajmDmoabQfsuVk48QxaZa2Q3foPUoUjlR6FPTyOWRVHvQN7qAiXWS41KBcwZTxfGJrA==";
+        };
+        _sqHwkGHM = {
+            "id" = "sqHwkGHM";
+            "file" = "EclipticSeasons-Fabricated-26.2-fabric-0.15.6.1.jar";
+            "hash" = "sha512-nvfCM5+hcWyLDjiW+Qw9EMduvnDvOeCl389XP2KaYZIj9pix6fasGwIH4ExpEGX6gJI4MJ4ZSb9SVHq37PZ9mQ==";
+        };
+        _SBFIElL1 = {
+            "id" = "SBFIElL1";
+            "file" = "EclipticSeasons-Fabricated-26.1.2-fabric-0.15.6.1.jar";
+            "hash" = "sha512-Xn0Y3ODDk0Lejv91u6v49glz24Jt0w9xJ50rNvBT6oB+xePANCQYMAAenF6oaazhZDnkch9N/Zw2XybD8fdulw==";
+        };
     in {
         "Ra9sXBVp" = _Ra9sXBVp;
         "o5kRAhNJ" = _o5kRAhNJ;
@@ -752,11 +767,14 @@ let
         "d95fvZBR" = _d95fvZBR;
         "yTAUb46E" = _yTAUb46E;
         "SnD1G6pz" = _SnD1G6pz;
-        "fabric-26.1.1" = _d95fvZBR;
-        "fabric-26.1.2" = _d95fvZBR;
-        "fabric-26.1" = _d95fvZBR;
-        "fabric-26.2" = _yTAUb46E;
-        "fabric-26.3" = _SnD1G6pz;
+        "EG8HenMq" = _EG8HenMq;
+        "sqHwkGHM" = _sqHwkGHM;
+        "SBFIElL1" = _SBFIElL1;
+        "fabric-26.1.1" = _SBFIElL1;
+        "fabric-26.1.2" = _SBFIElL1;
+        "fabric-26.1" = _SBFIElL1;
+        "fabric-26.2" = _sqHwkGHM;
+        "fabric-26.3" = _EG8HenMq;
         "pkg-26.1.2-fabric-0.13.0" = _Ra9sXBVp;
         "pkg-26.1.2-fabric-0.13.0-beta9-4" = _o5kRAhNJ;
         "pkg-26.1.2-fabric-0.13.0-beta12" = _nfvdD2KO;
@@ -882,7 +900,10 @@ let
         "pkg-26.1.2-fabric-0.15.6" = _d95fvZBR;
         "pkg-26.2-fabric-0.15.6" = _yTAUb46E;
         "pkg-26.3-fabric-0.15.6" = _SnD1G6pz;
-        "default" = _SnD1G6pz;
+        "pkg-26.3-fabric-0.15.6.1" = _EG8HenMq;
+        "pkg-26.2-fabric-0.15.6.1" = _sqHwkGHM;
+        "pkg-26.1.2-fabric-0.15.6.1" = _SBFIElL1;
+        "default" = _SBFIElL1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ecliptic-seasons-fabricated";

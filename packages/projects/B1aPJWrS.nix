@@ -66,6 +66,11 @@ let
             "file" = "wynncraft-translator-2.6.9.jar";
             "hash" = "sha512-oEjBSGznJKRGfiWU0mbvpgFcXTNihT1wp6JJmVs4cmfGmOC3ZHcWCoC4jn0zKJXh6GamSyb14NgmrEM+vMRKlQ==";
         };
+        _ewkof0zc = {
+            "id" = "ewkof0zc";
+            "file" = "wynncraft-translator-2.7.0.jar";
+            "hash" = "sha512-6NCqEDXY3G8Iu34JBnB0VRabSbM5v0b307BIPmZ+KrV089Igk9gl6l5lN+9VfOCt7wsxEF6BKCR3EdGLsnMZ9g==";
+        };
     in {
         "oWCH2Qp3" = _oWCH2Qp3;
         "wZNsFnl7" = _wZNsFnl7;
@@ -80,7 +85,8 @@ let
         "WyN78ynX" = _WyN78ynX;
         "QQj0HxU3" = _QQj0HxU3;
         "yO956nqq" = _yO956nqq;
-        "fabric-1.21.11" = _yO956nqq;
+        "ewkof0zc" = _ewkof0zc;
+        "fabric-1.21.11" = _ewkof0zc;
         "pkg-2.4.0" = _oWCH2Qp3;
         "pkg-2.4.1" = _wZNsFnl7;
         "pkg-2.4.2" = _Vbwr90JG;
@@ -94,7 +100,8 @@ let
         "pkg-2.6.7" = _WyN78ynX;
         "pkg-2.6.8" = _QQj0HxU3;
         "pkg-2.6.9" = _yO956nqq;
-        "default" = _yO956nqq;
+        "pkg-2.7.0" = _ewkof0zc;
+        "default" = _ewkof0zc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynntranslaterussia";

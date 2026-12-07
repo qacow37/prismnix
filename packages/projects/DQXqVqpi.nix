@@ -116,6 +116,11 @@ let
             "file" = "campfire_creations-1.0.1-for-forge-1.17.1.jar";
             "hash" = "sha512-nyVT0N7g6vcDX9ArS6+8akVc0V5n9JHOSxEOaO3RGyrfsOsC1jJw5uvABJCYqUrccYsPOxGwdwRpY2mSzycxig==";
         };
+        _SJBit8yU = {
+            "id" = "SJBit8yU";
+            "file" = "campfire_creations-1.0.1-for-forge-1.19.2.jar";
+            "hash" = "sha512-1vC92eQU1Lxyx1o0DOcS31MAo8UiKhxjICHqGYenWtGgXJyMpKwlNJxDH7CCny2t+4HBhGLZ2ob3lkHWCGN/zQ==";
+        };
     in {
         "xxSGu2Ki" = _xxSGu2Ki;
         "5eI9YFfj" = _5eI9YFfj;
@@ -140,12 +145,14 @@ let
         "ncA5HjUj" = _ncA5HjUj;
         "Ti6aHmNw" = _Ti6aHmNw;
         "nYFfr9ru" = _nYFfr9ru;
+        "SJBit8yU" = _SJBit8yU;
         "forge-1.20.1" = _xxSGu2Ki;
         "forge-1.18.2" = _64RcCbXC;
         "forge-1.16.5" = _FRmISCwU;
         "forge-1.14.4" = _ncA5HjUj;
         "forge-1.15.2" = _Ti6aHmNw;
         "forge-1.17.1" = _nYFfr9ru;
+        "forge-1.19.2" = _SJBit8yU;
         "neoforge-1.21.1" = _5eI9YFfj;
         "neoforge-1.21.4" = _mRtHfdhV;
         "neoforge-1.21.8" = _wXXUUAHh;
@@ -163,9 +170,9 @@ let
         "fabric-26.1.2" = _Bi1QUURq;
         "fabric-26.2" = _83IVN7O4;
         "fabric-26.3" = _lee7IoPv;
-        "pkg-1.0.1" = _nYFfr9ru;
+        "pkg-1.0.1" = _SJBit8yU;
         "pkg-1.0.2" = _QT1VHOPE;
-        "default" = _nYFfr9ru;
+        "default" = _SJBit8yU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "campfire-creations";

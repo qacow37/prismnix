@@ -396,6 +396,16 @@ let
             "file" = "Feesh-1.18.3+26.3-fabric.jar";
             "hash" = "sha512-QvKFYpxjo4vlspQcvtG1wcZ9Io06MsSh+6i1EDMi+wTvhicyML3b0nW2CRqeIM6qB+85mpLyqxFRByqi6coHXg==";
         };
+        _r9HYCnYa = {
+            "id" = "r9HYCnYa";
+            "file" = "Feesh-1.19.0+26.2-fabric.jar";
+            "hash" = "sha512-R8yXbVgrRMjU+DGPRdLCRqtuxg1II6OH/cOSUdFUWovAZ+KQWDIxnBkI7XG+iKu859/VoasczBRBJMu+RFMkAg==";
+        };
+        _B6wYS59K = {
+            "id" = "B6wYS59K";
+            "file" = "Feesh-1.19.0+26.3-fabric.jar";
+            "hash" = "sha512-FvfTn8olWkX8pJ8PngmrTbm+hAGrbTW9g/cs5Nk6WioQ3BDCjWqpjznYgfPncMnuJbyFJCWzJ7Yx0drIylFIcA==";
+        };
     in {
         "QyxoHuE3" = _QyxoHuE3;
         "diPPvnBj" = _diPPvnBj;
@@ -476,13 +486,15 @@ let
         "HGdHQ1vR" = _HGdHQ1vR;
         "16KD1TLC" = _16KD1TLC;
         "Jp4ijoRt" = _Jp4ijoRt;
+        "r9HYCnYa" = _r9HYCnYa;
+        "B6wYS59K" = _B6wYS59K;
         "fabric-1.21.10" = _ERenz8sd;
         "fabric-1.21.11" = _NVA0897o;
         "fabric-26.1" = _HGdHQ1vR;
         "fabric-26.1.1" = _HGdHQ1vR;
         "fabric-26.1.2" = _HGdHQ1vR;
-        "fabric-26.2" = _16KD1TLC;
-        "fabric-26.3" = _Jp4ijoRt;
+        "fabric-26.2" = _r9HYCnYa;
+        "fabric-26.3" = _B6wYS59K;
         "pkg-1.0.0-beta" = _QyxoHuE3;
         "pkg-1.1.0" = _diPPvnBj;
         "pkg-1.2.0" = _7hBaJ4N0;
@@ -512,7 +524,8 @@ let
         "pkg-1.18.1" = _x8Qgxk4d;
         "pkg-1.18.2" = _hRbrbVmY;
         "pkg-1.18.3" = _Jp4ijoRt;
-        "default" = _Jp4ijoRt;
+        "pkg-1.19.0" = _B6wYS59K;
+        "default" = _B6wYS59K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "feesh";

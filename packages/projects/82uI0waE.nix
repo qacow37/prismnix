@@ -906,6 +906,16 @@ let
             "file" = "mob-heads-v5.0.0+mc1.21.1.jar";
             "hash" = "sha512-F0DwtOVdHoZCHm5krxaiKzwld5dueWFJqVQ534tnDcq7AZ7gpUtVj0wMv0hpj9jFgxPLM+l+XUb2kYWGyTipmg==";
         };
+        _NcZLlaI9 = {
+            "id" = "NcZLlaI9";
+            "file" = "mob-heads-v5.0.0+mc1.20.1.zip";
+            "hash" = "sha512-IQUKTm2SvvBo4Mn9RGjFNl6EByOWPznXw7ZvwlmDT95iUp14iUDdBvOJ2X1O3GnZYckCi6Ur5vOt27AawRUsjg==";
+        };
+        _NnURMW0u = {
+            "id" = "NnURMW0u";
+            "file" = "mob-heads-v5.0.0+mc1.20.1.jar";
+            "hash" = "sha512-KqtWEVBA56t0BHJFY+djwsdBLBjUoqm18dQgvQdSQRTzMSz9aHn4kZCiWsFCEkyZ19HSs7M490DEZAWxkRV0Og==";
+        };
     in {
         "bvft5C2x" = _bvft5C2x;
         "7W8iTWbG" = _7W8iTWbG;
@@ -1088,6 +1098,8 @@ let
         "aqKrK85U" = _aqKrK85U;
         "Pk2yN726" = _Pk2yN726;
         "2GFyu40l" = _2GFyu40l;
+        "NcZLlaI9" = _NcZLlaI9;
+        "NnURMW0u" = _NnURMW0u;
         "datapack-1.20.4" = _fksYjGQm;
         "datapack-1.20.5" = _FaYlhEzh;
         "datapack-1.20.6" = _FaYlhEzh;
@@ -1097,7 +1109,7 @@ let
         "datapack-1.21.3" = _k5p50GZA;
         "datapack-1.21.4" = _tNgUixrk;
         "datapack-1.21.5" = _45rgBqmj;
-        "datapack-1.20.1" = _BQVbAZpq;
+        "datapack-1.20.1" = _NcZLlaI9;
         "datapack-1.21.6" = _m3enXn8b;
         "datapack-1.21.7" = _m3enXn8b;
         "datapack-1.21.8" = _m3enXn8b;
@@ -1118,7 +1130,7 @@ let
         "fabric-1.21.3" = _nSEC1X9n;
         "fabric-1.21.4" = _6gUmO7KD;
         "fabric-1.21.5" = _fGn8ijtJ;
-        "fabric-1.20.1" = _5N2ILvrK;
+        "fabric-1.20.1" = _NnURMW0u;
         "fabric-1.21.6" = _Gg0IftfV;
         "fabric-1.21.7" = _Gg0IftfV;
         "fabric-1.21.8" = _Gg0IftfV;
@@ -1139,7 +1151,7 @@ let
         "forge-1.21.3" = _nSEC1X9n;
         "forge-1.21.4" = _6gUmO7KD;
         "forge-1.21.5" = _fGn8ijtJ;
-        "forge-1.20.1" = _5N2ILvrK;
+        "forge-1.20.1" = _NnURMW0u;
         "forge-1.21.6" = _Gg0IftfV;
         "forge-1.21.7" = _Gg0IftfV;
         "forge-1.21.8" = _Gg0IftfV;
@@ -1160,7 +1172,7 @@ let
         "quilt-1.21.3" = _nSEC1X9n;
         "quilt-1.21.4" = _6gUmO7KD;
         "quilt-1.21.5" = _fGn8ijtJ;
-        "quilt-1.20.1" = _5N2ILvrK;
+        "quilt-1.20.1" = _NnURMW0u;
         "quilt-1.21.6" = _Gg0IftfV;
         "quilt-1.21.7" = _Gg0IftfV;
         "quilt-1.21.8" = _Gg0IftfV;
@@ -1178,7 +1190,7 @@ let
         "neoforge-1.21.3" = _nSEC1X9n;
         "neoforge-1.21.4" = _6gUmO7KD;
         "neoforge-1.21.5" = _fGn8ijtJ;
-        "neoforge-1.20.1" = _5N2ILvrK;
+        "neoforge-1.20.1" = _NnURMW0u;
         "neoforge-1.21.6" = _Gg0IftfV;
         "neoforge-1.21.7" = _Gg0IftfV;
         "neoforge-1.21.8" = _Gg0IftfV;
@@ -1377,7 +1389,9 @@ let
         "pkg-v5.4.5+plugin" = _aqKrK85U;
         "pkg-v5.0.0+mc1.21.1" = _Pk2yN726;
         "pkg-v5.0.0+mc1.21.1+mod" = _2GFyu40l;
-        "default" = _2GFyu40l;
+        "pkg-v5.0.0+mc1.20.1" = _NcZLlaI9;
+        "pkg-v5.0.0+mc1.20.1+mod" = _NnURMW0u;
+        "default" = _NnURMW0u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-heads";

@@ -51,6 +51,11 @@ let
             "file" = "aetherpunk-1.0.6.jar";
             "hash" = "sha512-v0vQ2cNalDaf9iFUkkZTMKv6WeSGzd7r6RtZl2sVe1B5bYbenosdbeKuXR/CQDc9WDaRdwuwVJScJL6gXkWAIg==";
         };
+        _vgD5dwxp = {
+            "id" = "vgD5dwxp";
+            "file" = "aetherpunk-1.0.7.jar";
+            "hash" = "sha512-ytYUx6F3IpLZabGzO6akOCCNYQQptBO1s0fFp4XUOsyDslyDHcP8X6yneXTP4uhBwkG0qwHtDT4hjk4UT+tfng==";
+        };
     in {
         "LHsadVMB" = _LHsadVMB;
         "zLodN3Ti" = _zLodN3Ti;
@@ -62,12 +67,13 @@ let
         "pktejZLP" = _pktejZLP;
         "xZkjckRv" = _xZkjckRv;
         "ZEkR9nJ9" = _ZEkR9nJ9;
-        "fabric-1.20.1" = _ZEkR9nJ9;
-        "fabric-1.20.2" = _ZEkR9nJ9;
-        "fabric-1.20.3" = _ZEkR9nJ9;
-        "fabric-1.20.4" = _ZEkR9nJ9;
-        "fabric-1.20.5" = _ZEkR9nJ9;
-        "fabric-1.20.6" = _ZEkR9nJ9;
+        "vgD5dwxp" = _vgD5dwxp;
+        "fabric-1.20.1" = _vgD5dwxp;
+        "fabric-1.20.2" = _vgD5dwxp;
+        "fabric-1.20.3" = _vgD5dwxp;
+        "fabric-1.20.4" = _vgD5dwxp;
+        "fabric-1.20.5" = _vgD5dwxp;
+        "fabric-1.20.6" = _vgD5dwxp;
         "pkg-0.1-1.20.1" = _LHsadVMB;
         "pkg-0.4-1.20.1" = _zLodN3Ti;
         "pkg-0.6-1.20.1" = _17QHHm0A;
@@ -78,7 +84,8 @@ let
         "pkg-1.0.4" = _pktejZLP;
         "pkg-1.0.5" = _xZkjckRv;
         "pkg-1.0.6" = _ZEkR9nJ9;
-        "default" = _ZEkR9nJ9;
+        "pkg-1.0.7" = _vgD5dwxp;
+        "default" = _vgD5dwxp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aetherpunkmod";

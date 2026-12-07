@@ -51,6 +51,11 @@ let
             "file" = "portalmodexpanded-2.0.4.jar";
             "hash" = "sha512-hBjVgzByVCYwsDY1UtgN5Eaw7C7GW/MHWlqmSsIJyvkje171fXIKYxL5yj4loi3aeR9OCYrIsN2qmE+8Tgd4xA==";
         };
+        _leTEWXM6 = {
+            "id" = "leTEWXM6";
+            "file" = "portalmodexpanded-2.1.0.jar";
+            "hash" = "sha512-/lMUoWwS+wlnKePecXkHhfZ9pU9YSqGOoQHuFemITuM77LMx2pP969vCTHOTUsR98AkIjc2ojWgg0vDKYpqhYQ==";
+        };
     in {
         "1zlyMWEb" = _1zlyMWEb;
         "zDM7KYUq" = _zDM7KYUq;
@@ -62,7 +67,8 @@ let
         "tQuveELK" = _tQuveELK;
         "jvubT6LM" = _jvubT6LM;
         "ZnvBzVQS" = _ZnvBzVQS;
-        "forge-1.16.5" = _ZnvBzVQS;
+        "leTEWXM6" = _leTEWXM6;
+        "forge-1.16.5" = _leTEWXM6;
         "pkg-1.0.0" = _1zlyMWEb;
         "pkg-1.1.1" = _zDM7KYUq;
         "pkg-1.1.2" = _zl1O4n7u;
@@ -73,7 +79,8 @@ let
         "pkg-2.0.2" = _tQuveELK;
         "pkg-2.0.3" = _jvubT6LM;
         "pkg-2.0.4" = _ZnvBzVQS;
-        "default" = _ZnvBzVQS;
+        "pkg-2.1.0" = _leTEWXM6;
+        "default" = _leTEWXM6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "portalmodexpanded";

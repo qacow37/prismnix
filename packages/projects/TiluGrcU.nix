@@ -31,6 +31,11 @@ let
             "file" = "[拔刀剑：灼霜]SlashBladeHoarfrost-1.20.1-2.0.1.jar";
             "hash" = "sha512-EkCq0Kpnup3qxFhnf+NfgW9HYk47b+7XU3ztPW1+wbxGIiVGnqAX53fb5hp8fnnM+PPb47WZQHXKhdAIjj74kA==";
         };
+        _W7n26BWv = {
+            "id" = "W7n26BWv";
+            "file" = "[拔刀剑：灼霜]SlashBladeHoarfrost-1.20.1-2.0.11.jar";
+            "hash" = "sha512-G0ayGq1ES7DjQxGFKuePotirBn2mGgrPEF8kzQRal+vlNVxneDqEskGSqeoLlB7UAekEl14BrEEYqX+4IYGBoQ==";
+        };
     in {
         "UafMAXeF" = _UafMAXeF;
         "rm33wsJC" = _rm33wsJC;
@@ -38,14 +43,16 @@ let
         "hbhcLH8X" = _hbhcLH8X;
         "w6aAdDh0" = _w6aAdDh0;
         "A7tRxsWi" = _A7tRxsWi;
-        "forge-1.20.1" = _A7tRxsWi;
+        "W7n26BWv" = _W7n26BWv;
+        "forge-1.20.1" = _W7n26BWv;
         "neoforge-1.21.1" = _wcS91GIs;
         "pkg-1.0.1" = _UafMAXeF;
         "pkg-1.0.2" = _wcS91GIs;
         "pkg-1.7.0b" = _hbhcLH8X;
         "pkg-2.0.0" = _w6aAdDh0;
         "pkg-2.0.1" = _A7tRxsWi;
-        "default" = _A7tRxsWi;
+        "pkg-2.0.11" = _W7n26BWv;
+        "default" = _W7n26BWv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "slashblade_hoarfrost";

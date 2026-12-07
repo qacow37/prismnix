@@ -121,6 +121,16 @@ let
             "file" = "Alexandria-fabric-26.3.1.jar";
             "hash" = "sha512-V9IUTCse7dj2FwRtpKT8nCQYYGuocXTYC/OZm/fwRdh21jcz05fiM8GNq9xRlDj4h7RiLwd8V0cRx7R77LqrWg==";
         };
+        _pC02zsGm = {
+            "id" = "pC02zsGm";
+            "file" = "Alexandria-neoforge-26.1.2.2.jar";
+            "hash" = "sha512-rJlqB6W+Id0Vm3zMFINeY88adNCjZSl+OJD+qca1bleV/ZpJSW+C33OjAxem+eM96HYEZgQJ+yOmfS09nnJcaA==";
+        };
+        _R8LAC2Nz = {
+            "id" = "R8LAC2Nz";
+            "file" = "Alexandria-fabric-26.1.2.2.jar";
+            "hash" = "sha512-7Cif7z0uQgJ2NavPkJmSrNx19oZbP+os0OxPmTrlB1AtVeAY77LDPCN/Vr2betc88cFCz8QIkxbrQnQ3VEDLzg==";
+        };
     in {
         "OE0sGoPs" = _OE0sGoPs;
         "S9is1EkP" = _S9is1EkP;
@@ -146,12 +156,14 @@ let
         "sZx7s3fO" = _sZx7s3fO;
         "wVF44N8i" = _wVF44N8i;
         "bZFLsJVs" = _bZFLsJVs;
+        "pC02zsGm" = _pC02zsGm;
+        "R8LAC2Nz" = _R8LAC2Nz;
         "fabric-1.21.1" = _ubqqG09d;
-        "fabric-26.1.2" = _A3f4SmSD;
+        "fabric-26.1.2" = _R8LAC2Nz;
         "fabric-26.2" = _5PeGRsts;
         "fabric-26.3" = _bZFLsJVs;
         "neoforge-1.21.1" = _cImddmDl;
-        "neoforge-26.1.2" = _KlxVGi8v;
+        "neoforge-26.1.2" = _pC02zsGm;
         "neoforge-26.2" = _sZx7s3fO;
         "neoforge-26.3" = _wVF44N8i;
         "pkg-1.0.0" = _S9is1EkP;
@@ -166,7 +178,8 @@ let
         "pkg-26.1.2.1" = _A3f4SmSD;
         "pkg-26.2.1" = _sZx7s3fO;
         "pkg-26.3.1" = _bZFLsJVs;
-        "default" = _bZFLsJVs;
+        "pkg-26.1.2.2" = _R8LAC2Nz;
+        "default" = _R8LAC2Nz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "alexandria-lib";

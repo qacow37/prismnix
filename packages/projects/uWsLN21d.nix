@@ -1056,6 +1056,36 @@ let
             "file" = "better_client-11.2.1.jar";
             "hash" = "sha512-9JNTbdToWbZ2O+Zzn65/CwEZ2JFmJKE5+kgBWDtXN6EW1ak4a2soy2vyGiS1cwno3RID6Zmc66HcFclQmyAncA==";
         };
+        _tEonvqeC = {
+            "id" = "tEonvqeC";
+            "file" = "better_client-11.2.2.jar";
+            "hash" = "sha512-GHpe32YKxIuEQgQ1FoLtfHFGuPB3Iuw/nge5Wyt6mPYpPZ6BLGzSqOpRjFREwhvX/1DM3s91vMWAMkrMdmUx/A==";
+        };
+        _piHQGyPn = {
+            "id" = "piHQGyPn";
+            "file" = "better_client-11.2.2.jar";
+            "hash" = "sha512-UxhyzuLtWhcZa939gYkcvgayfn9i+BVGvq/tCJE+NXB5/enMIt8KLlfV4VB1woeKJbhnwHsrKaRFBcRG90rKdA==";
+        };
+        _SyKsfX9I = {
+            "id" = "SyKsfX9I";
+            "file" = "better_client-9.5.0.jar";
+            "hash" = "sha512-GreCXofX0dRZhmuYMuBuY7/jxu0dYGdjDw7h+QodTmJEBSMwOq3sayJ05xjD0emQtV/FMYsU4ED1kGFoeq0LBQ==";
+        };
+        _Hbsg0Mm9 = {
+            "id" = "Hbsg0Mm9";
+            "file" = "better_client-9.5.0.jar";
+            "hash" = "sha512-TZ3Zs/DInXtwPPAvNKT6rhdjnQdzaxAEQUdfJSpEjjkKAK93viiQjGFUVvT5hHenUWaKKIjYFBxbF/unH6o1SQ==";
+        };
+        _m95XyBgu = {
+            "id" = "m95XyBgu";
+            "file" = "better_client-fabric-1.11.0.jar";
+            "hash" = "sha512-DgpR5MQIe+AN24qDdFdB5cB1smCATlxo2iKgnW7LOEkIblL+EqQi0uUcp5pyCWN97WS9gq0BwksTApG692y7ZQ==";
+        };
+        _MMvxq5yU = {
+            "id" = "MMvxq5yU";
+            "file" = "better_client-neoforge-1.11.0.jar";
+            "hash" = "sha512-xaPGvnHcw7tZF0/bNAuyUIakVTiSIP58QOGZkDVjBlhJimzfDmFH5oCHliAWNc9uP1zOB1vGR4XdtKejVB5c5w==";
+        };
     in {
         "Yxegxk7B" = _Yxegxk7B;
         "ocRgVzO9" = _ocRgVzO9;
@@ -1268,7 +1298,13 @@ let
         "754XsRvh" = _754XsRvh;
         "A0uB5i5V" = _A0uB5i5V;
         "WwvpkZIw" = _WwvpkZIw;
-        "neoforge-1.21.1" = _j3igEgCO;
+        "tEonvqeC" = _tEonvqeC;
+        "piHQGyPn" = _piHQGyPn;
+        "SyKsfX9I" = _SyKsfX9I;
+        "Hbsg0Mm9" = _Hbsg0Mm9;
+        "m95XyBgu" = _m95XyBgu;
+        "MMvxq5yU" = _MMvxq5yU;
+        "neoforge-1.21.1" = _MMvxq5yU;
         "neoforge-1.21.5" = _3jEaf9Qp;
         "neoforge-1.21.6" = _WUd9qlUD;
         "neoforge-1.21.7" = _WUd9qlUD;
@@ -1276,12 +1312,12 @@ let
         "neoforge-1.21.9" = _ZcL716wN;
         "neoforge-1.21.10" = _ZcL716wN;
         "neoforge-1.21.11" = _Miw3vq9n;
-        "neoforge-26.1" = _6r5vpbXI;
-        "neoforge-26.1.1" = _6r5vpbXI;
-        "neoforge-26.1.2" = _6r5vpbXI;
+        "neoforge-26.1" = _Hbsg0Mm9;
+        "neoforge-26.1.1" = _Hbsg0Mm9;
+        "neoforge-26.1.2" = _Hbsg0Mm9;
         "neoforge-26.2" = _xnMPbpm6;
-        "neoforge-26.3" = _WwvpkZIw;
-        "fabric-1.21.1" = _DnYf9RqP;
+        "neoforge-26.3" = _piHQGyPn;
+        "fabric-1.21.1" = _m95XyBgu;
         "fabric-1.21.5" = _aaKTz4ax;
         "fabric-1.21.6" = _aVc3lyUu;
         "fabric-1.21.7" = _aVc3lyUu;
@@ -1289,11 +1325,11 @@ let
         "fabric-1.21.9" = _bf0lQw2z;
         "fabric-1.21.10" = _bf0lQw2z;
         "fabric-1.21.11" = _rUacGY2U;
-        "fabric-26.1" = _gYsXrzSO;
-        "fabric-26.1.1" = _gYsXrzSO;
-        "fabric-26.1.2" = _gYsXrzSO;
+        "fabric-26.1" = _SyKsfX9I;
+        "fabric-26.1.1" = _SyKsfX9I;
+        "fabric-26.1.2" = _SyKsfX9I;
         "fabric-26.2" = _SEvCKJ2i;
-        "fabric-26.3" = _A0uB5i5V;
+        "fabric-26.3" = _tEonvqeC;
         "pkg-1.0.0+neoforge" = _Yxegxk7B;
         "pkg-1.0.0+fabric" = _ocRgVzO9;
         "pkg-1.0.1+neoforge" = _MKKNEind;
@@ -1503,7 +1539,13 @@ let
         "pkg-11.2.0+neoforge" = _754XsRvh;
         "pkg-11.2.1+fabric" = _A0uB5i5V;
         "pkg-11.2.1+neoforge" = _WwvpkZIw;
-        "default" = _WwvpkZIw;
+        "pkg-11.2.2+fabric" = _tEonvqeC;
+        "pkg-11.2.2+neoforge" = _piHQGyPn;
+        "pkg-9.5.0+fabric" = _SyKsfX9I;
+        "pkg-9.5.0+neoforge" = _Hbsg0Mm9;
+        "pkg-1.11.0+fabric" = _m95XyBgu;
+        "pkg-1.11.0+neoforge" = _MMvxq5yU;
+        "default" = _MMvxq5yU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-client-enc";

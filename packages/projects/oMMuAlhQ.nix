@@ -171,6 +171,36 @@ let
             "file" = "soulverse-0.3.0-beta+mc26.1.2.jar";
             "hash" = "sha512-fzKaiVCDxHLsNUw4GRN4O8+KTB8aew+ZQ3jaNBT29vHuTETc7/9He3S8dfP1SYaWIFyrLUGd/A9JXsdBls5FyQ==";
         };
+        _oP6BPF9v = {
+            "id" = "oP6BPF9v";
+            "file" = "soulverse-0.4.0-beta+mc26.3.jar";
+            "hash" = "sha512-qASHgLslsFoi6f78reaNzQgh3Mn2y9p5IaajqEPwP4q9kFbM3xFxAhGPlJFe9x0649eJ087iKrUpi7FPZBJfsw==";
+        };
+        _NWLkVFpv = {
+            "id" = "NWLkVFpv";
+            "file" = "soulverse-0.4.0-beta+mc26.2.jar";
+            "hash" = "sha512-otLkXuAod6VqC8YANxiRc2qdMmIOHo37QViwdqADtGap4InHQB7+q0yRK8WIWZGeHvXp0xtpupuinq9H1bEH6w==";
+        };
+        _dnq2cerI = {
+            "id" = "dnq2cerI";
+            "file" = "soulverse-0.4.0-beta+mc26.1.2.jar";
+            "hash" = "sha512-H4YXofLLxyJDEk3tKK2svQMm24S/7GveyMyGl79tLE5FseLeFRovzm3MEIA8BUyh5VSrgczPTicsR+b3goWfdg==";
+        };
+        _GeKsfTEm = {
+            "id" = "GeKsfTEm";
+            "file" = "soulverse-0.4.1-beta+mc26.3.jar";
+            "hash" = "sha512-wVQBNcYGfjMJRgMxJJiwPSzJNZ5tABJraaxTtYgaPvGG97rkO7wMdt6meNbUngJcaHZinGyYjTdYArcKXoF2rw==";
+        };
+        _HQ7RYAcR = {
+            "id" = "HQ7RYAcR";
+            "file" = "soulverse-0.4.1-beta+mc26.2.jar";
+            "hash" = "sha512-1Sv1zLcIKO9SnzEstiHGJcdCInV51k1+EwsyBO4CnXmEVyF2h5puIbh0mER6Ka95JVuRpfhoYFepK0P2hDjAhg==";
+        };
+        _c9WcqmFv = {
+            "id" = "c9WcqmFv";
+            "file" = "soulverse-0.4.1-beta+mc26.1.2.jar";
+            "hash" = "sha512-79V3CPeidEVCAjScyZqGqFFpPKVkS6W+dL5RudtoJzeVJHdjU6nfKaBAYlNgH9+NA3BESRW7nzL1ucD6gsDUJQ==";
+        };
     in {
         "BYUN8Yds" = _BYUN8Yds;
         "ZFH3TvJb" = _ZFH3TvJb;
@@ -206,12 +236,18 @@ let
         "VfSsei5v" = _VfSsei5v;
         "mFrP1QnI" = _mFrP1QnI;
         "RQqUlNDG" = _RQqUlNDG;
+        "oP6BPF9v" = _oP6BPF9v;
+        "NWLkVFpv" = _NWLkVFpv;
+        "dnq2cerI" = _dnq2cerI;
+        "GeKsfTEm" = _GeKsfTEm;
+        "HQ7RYAcR" = _HQ7RYAcR;
+        "c9WcqmFv" = _c9WcqmFv;
         "fabric-1.21.1" = _TCJpEptT;
         "fabric-26.1" = _qM4pt8aM;
         "fabric-26.1.1" = _qM4pt8aM;
-        "fabric-26.1.2" = _RQqUlNDG;
-        "fabric-26.3" = _VfSsei5v;
-        "fabric-26.2" = _mFrP1QnI;
+        "fabric-26.1.2" = _c9WcqmFv;
+        "fabric-26.3" = _GeKsfTEm;
+        "fabric-26.2" = _HQ7RYAcR;
         "pkg-0.9.0" = _BYUN8Yds;
         "pkg-1.0.0" = _ZFH3TvJb;
         "pkg-1.1.0" = _wuJLzC5u;
@@ -245,7 +281,13 @@ let
         "pkg-0.3.0-beta+mc26.3" = _VfSsei5v;
         "pkg-0.3.0-beta+mc26.2" = _mFrP1QnI;
         "pkg-0.3.0-beta+mc26.1.2" = _RQqUlNDG;
-        "default" = _RQqUlNDG;
+        "pkg-0.4.0-beta+mc26.3" = _oP6BPF9v;
+        "pkg-0.4.0-beta+mc26.2" = _NWLkVFpv;
+        "pkg-0.4.0-beta+mc26.1.2" = _dnq2cerI;
+        "pkg-0.4.1-beta+mc26.3" = _GeKsfTEm;
+        "pkg-0.4.1-beta+mc26.2" = _HQ7RYAcR;
+        "pkg-0.4.1-beta+mc26.1.2" = _c9WcqmFv;
+        "default" = _c9WcqmFv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "souls-mod";

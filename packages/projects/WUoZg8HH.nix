@@ -86,6 +86,21 @@ let
             "file" = "§l§bSimply 32x - 0.6x.zip";
             "hash" = "sha512-mjLsENRtsy+Yhx2K7C6Q6iQVdlabeifY9Lzm1C3mtRtx2fkUfRMG3cMm1VrHqXzymcQ8qNvhaT5wNi04xS5SeA==";
         };
+        _h2P0oFEv = {
+            "id" = "h2P0oFEv";
+            "file" = "§l§bSimply 32x - 1x.zip";
+            "hash" = "sha512-WAKis028asMYd4cuQVDxsJTKxRT5HlxwSEfmZeP/03LRAXF8icvhofl3unw/m/wnhYtwicncf9YlbqusiGKCSg==";
+        };
+        _PybHrlip = {
+            "id" = "PybHrlip";
+            "file" = "§l§bSimply 32x - 0.3x.zip";
+            "hash" = "sha512-g+Bexs02Jta0d467xV9D0olEhRKyWAHV6a6EiHvdGK//dK4vpbwgwA9eOdG9J7AIS7CGiIxjuOv+6czsUCxL8A==";
+        };
+        _jeXA1pq5 = {
+            "id" = "jeXA1pq5";
+            "file" = "§l§bSimply 32x - 0.6x.zip";
+            "hash" = "sha512-SfV94Iz/9WROrqDVAVLAm/Ip6+99yirHfNECSdeOJKCO6oQgPOgp1t4963COQPA/5TtfAYC8ZhkrGO3zX+OEOA==";
+        };
     in {
         "DhHqMFt1" = _DhHqMFt1;
         "ILwaoouX" = _ILwaoouX;
@@ -104,17 +119,20 @@ let
         "D0REy4aa" = _D0REy4aa;
         "LA5OghMk" = _LA5OghMk;
         "oZT3hW88" = _oZT3hW88;
-        "minecraft-1.21.11" = _oZT3hW88;
-        "minecraft-1.21.6" = _oZT3hW88;
-        "minecraft-1.21.7" = _oZT3hW88;
-        "minecraft-1.21.8" = _oZT3hW88;
-        "minecraft-1.21.9" = _oZT3hW88;
-        "minecraft-1.21.10" = _oZT3hW88;
-        "minecraft-26.1" = _oZT3hW88;
-        "minecraft-26.1.1" = _oZT3hW88;
-        "minecraft-26.1.2" = _oZT3hW88;
-        "minecraft-26.2" = _oZT3hW88;
-        "minecraft-26.3" = _oZT3hW88;
+        "h2P0oFEv" = _h2P0oFEv;
+        "PybHrlip" = _PybHrlip;
+        "jeXA1pq5" = _jeXA1pq5;
+        "minecraft-1.21.11" = _jeXA1pq5;
+        "minecraft-1.21.6" = _jeXA1pq5;
+        "minecraft-1.21.7" = _jeXA1pq5;
+        "minecraft-1.21.8" = _jeXA1pq5;
+        "minecraft-1.21.9" = _jeXA1pq5;
+        "minecraft-1.21.10" = _jeXA1pq5;
+        "minecraft-26.1" = _jeXA1pq5;
+        "minecraft-26.1.1" = _jeXA1pq5;
+        "minecraft-26.1.2" = _jeXA1pq5;
+        "minecraft-26.2" = _jeXA1pq5;
+        "minecraft-26.3" = _jeXA1pq5;
         "pkg-beta-1" = _DhHqMFt1;
         "pkg-beta-2" = _ILwaoouX;
         "pkg-beta-3" = _Dh2TmRpR;
@@ -132,7 +150,10 @@ let
         "pkg-1V1.4" = _D0REy4aa;
         "pkg-0.3V1.4" = _LA5OghMk;
         "pkg-0.6V1.4" = _oZT3hW88;
-        "default" = _oZT3hW88;
+        "pkg-V1.4-1x-Items" = _h2P0oFEv;
+        "pkg-V1.4-0.3x-Items" = _PybHrlip;
+        "pkg-V1.4-0.6x-Items" = _jeXA1pq5;
+        "default" = _jeXA1pq5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simply-32x";

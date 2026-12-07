@@ -251,6 +251,11 @@ let
             "file" = "projectsentinel-5.0.0-forge-1.20.1.jar";
             "hash" = "sha512-/44NFkCMRlRHvz+E2Su+DNLm2z0LOdDx7JAqnco1CuYNoI2PuzHr/sG9FAYQZfo0G3LtVGF0Zk+CfaGwAr61tA==";
         };
+        _b0dgEI1M = {
+            "id" = "b0dgEI1M";
+            "file" = "projectsentinel-alpha-2-forge-1.20.1.jar";
+            "hash" = "sha512-tNfOytDQcwC4VUyrYUEqQc6p/U/pBZfclB73m1F7kQgm7xpWqVwKtWpMMX++MCy5FNJwYZISsp8Mp4c2ENsU8Q==";
+        };
     in {
         "VYmi3GuO" = _VYmi3GuO;
         "NQOA3nCf" = _NQOA3nCf;
@@ -302,9 +307,10 @@ let
         "4kSS6e8W" = _4kSS6e8W;
         "xTp9LBzt" = _xTp9LBzt;
         "NMLzr5HX" = _NMLzr5HX;
-        "forge-1.20.1" = _NMLzr5HX;
+        "b0dgEI1M" = _b0dgEI1M;
+        "forge-1.20.1" = _b0dgEI1M;
         "pkg-0.0.1" = _VYmi3GuO;
-        "pkg-1.0.0" = _NQOA3nCf;
+        "pkg-1.0.0" = _b0dgEI1M;
         "pkg-26.3" = _8n1n6pb2;
         "pkg-26.3.1" = _9ghXjn1n;
         "pkg-26.3.2" = _JSvseSaP;
@@ -348,7 +354,7 @@ let
         "pkg-4.0.0" = _Su2eeJWb;
         "pkg-4.1.0" = _4kSS6e8W;
         "pkg-5.0.0" = _NMLzr5HX;
-        "default" = _NMLzr5HX;
+        "default" = _b0dgEI1M;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "frame_dropped";

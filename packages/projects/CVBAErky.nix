@@ -81,6 +81,26 @@ let
             "file" = "[neoforge]imst-2.2.1c.jar";
             "hash" = "sha512-sa/+4yeKfhwNvXkuCzJVE/L6n3JToSxBEgsGPRcCI7hhWR9+ivCxHpdSXx+mhKhpfRos7eWYS6OPI/04LP9T2w==";
         };
+        _vu7d75Oc = {
+            "id" = "vu7d75Oc";
+            "file" = "[fabric]imst-26.1-2.3.0.jar";
+            "hash" = "sha512-fB9P5W983KN31vlbve6GVrYviRIghTggnexEKU6hijmxJwLGoP0i7qhVKPjZ4SWL+7M7J+zFpG0V1G8mYj2H0w==";
+        };
+        _gu05SOvK = {
+            "id" = "gu05SOvK";
+            "file" = "[neoforge]imst-26.1-2.3.0.jar";
+            "hash" = "sha512-kkV+vsgI0Zsf33sOSWNjuq7lUhBK2/kTp0sh7JXwxtwjwSt23cnB1kAZ+uh1Z32mLA8zyx4/fBvNDsS6w6+JYA==";
+        };
+        _meT7k7Eq = {
+            "id" = "meT7k7Eq";
+            "file" = "[neoforge]imst-26.3-2.4.0.jar";
+            "hash" = "sha512-qKpjWcj7412I8oqHh82qBfgKZjPVrYUUeoe9cwBgYSbwoXstpWLmT5V6mu5DIlheSLov5DGix0bwQc1PbBJz4A==";
+        };
+        _L5OJImvp = {
+            "id" = "L5OJImvp";
+            "file" = "[fabric]imst-26.3-2.4.0.jar";
+            "hash" = "sha512-wvo6U6P9HfwPOL6GLXvKXznWehfVBx/re+1qjExzG8GY/IhnEuz1ErOClXxNLyV6flq0hoZYgkHwWqGSmhl9bA==";
+        };
     in {
         "s8BGCLGu" = _s8BGCLGu;
         "7SDA6FyX" = _7SDA6FyX;
@@ -98,6 +118,10 @@ let
         "CD0uGCj1" = _CD0uGCj1;
         "SsrTPqXX" = _SsrTPqXX;
         "1fkB1mdT" = _1fkB1mdT;
+        "vu7d75Oc" = _vu7d75Oc;
+        "gu05SOvK" = _gu05SOvK;
+        "meT7k7Eq" = _meT7k7Eq;
+        "L5OJImvp" = _L5OJImvp;
         "fabric-1.19" = _danTqbxA;
         "fabric-1.19.1" = _danTqbxA;
         "fabric-1.19.2" = _danTqbxA;
@@ -122,6 +146,11 @@ let
         "fabric-1.21.9" = _SsrTPqXX;
         "fabric-1.21.10" = _SsrTPqXX;
         "fabric-1.21.11" = _SsrTPqXX;
+        "fabric-26.1.2" = _vu7d75Oc;
+        "fabric-26.1.1" = _vu7d75Oc;
+        "fabric-26.1" = _vu7d75Oc;
+        "fabric-26.2" = _vu7d75Oc;
+        "fabric-26.3" = _L5OJImvp;
         "forge-1.19" = _danTqbxA;
         "forge-1.19.1" = _danTqbxA;
         "forge-1.19.2" = _danTqbxA;
@@ -171,6 +200,11 @@ let
         "neoforge-1.21.9" = _1fkB1mdT;
         "neoforge-1.21.10" = _1fkB1mdT;
         "neoforge-1.21.11" = _1fkB1mdT;
+        "neoforge-26.2" = _gu05SOvK;
+        "neoforge-26.1.2" = _gu05SOvK;
+        "neoforge-26.1.1" = _gu05SOvK;
+        "neoforge-26.1" = _gu05SOvK;
+        "neoforge-26.3" = _meT7k7Eq;
         "pkg-2.0.2" = _s8BGCLGu;
         "pkg-2.0.3" = _7SDA6FyX;
         "pkg-2.0.4" = _avSpKzc6;
@@ -184,7 +218,9 @@ let
         "pkg-2.2.1" = _MvAFMEi7;
         "pkg-2.2.1b" = _CD0uGCj1;
         "pkg-2.2.1c" = _1fkB1mdT;
-        "default" = _1fkB1mdT;
+        "pkg-2.3.0" = _gu05SOvK;
+        "pkg-2.4.0" = _L5OJImvp;
+        "default" = _L5OJImvp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-structures";

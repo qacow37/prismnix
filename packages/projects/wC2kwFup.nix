@@ -51,6 +51,11 @@ let
             "file" = "overpacked-2.1-1.21.1-neoforge.jar";
             "hash" = "sha512-mjy5oFl3Tg5f26h2yl07SSItqeZSn515fC6o/fhcmErJufb/skeIEKZMNA1iJbIe1gc/BnpPtTHLjX6O15RKlA==";
         };
+        _S4vJwtgA = {
+            "id" = "S4vJwtgA";
+            "file" = "overpacked-2.1.1-1.21.1-neoforge.jar";
+            "hash" = "sha512-YHkwsnbxapAGsqESuQsxxyNW12acB3HrVCbghOxSqA7rS00XUK8BWrsY6ddm0uegOzkF2tBL764PVTSTooNcOw==";
+        };
     in {
         "SyQmr634" = _SyQmr634;
         "HlUmQP5J" = _HlUmQP5J;
@@ -62,13 +67,14 @@ let
         "Vknptr79" = _Vknptr79;
         "iXrXz63J" = _iXrXz63J;
         "gJB2BWZ8" = _gJB2BWZ8;
+        "S4vJwtgA" = _S4vJwtgA;
         "forge-1.20.1" = _Vknptr79;
         "forge-1.20" = _Vknptr79;
         "forge-1.20.2" = _Vknptr79;
         "forge-1.20.3" = _Vknptr79;
         "forge-1.20.4" = _Vknptr79;
         "forge-1.20.6" = _Vknptr79;
-        "neoforge-1.21.1" = _gJB2BWZ8;
+        "neoforge-1.21.1" = _S4vJwtgA;
         "pkg-1.0-1.20.1" = _SyQmr634;
         "pkg-1.1-1.20.1" = _HlUmQP5J;
         "pkg-1.1-1.21.1" = _ZwvGG3ji;
@@ -79,7 +85,8 @@ let
         "pkg-2.0.1-1.20.1" = _Vknptr79;
         "pkg-2.0.1-1.21.1" = _iXrXz63J;
         "pkg-2.1-1.21.1" = _gJB2BWZ8;
-        "default" = _gJB2BWZ8;
+        "pkg-2.1.1-1.21.1" = _S4vJwtgA;
+        "default" = _S4vJwtgA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "overpacked";

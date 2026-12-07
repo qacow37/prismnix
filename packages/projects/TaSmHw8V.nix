@@ -641,6 +641,56 @@ let
             "file" = "immersive_melodies-neoforge-0.8.5+1.21.1.jar";
             "hash" = "sha512-jr7iZ50wO6CCJt6q1m9NKo5AIOPiSw5En/LcxwzbLNw5lQjETOFLHuawDaBD0D1bmJmlgpFPGLDOizRwcduz7w==";
         };
+        _MYd4zRPP = {
+            "id" = "MYd4zRPP";
+            "file" = "immersive_melodies-fabric-0.8.6+26.2.jar";
+            "hash" = "sha512-gtp8db5AZ3rrt+PbSTpcct2j+Eee1XIGMSpUFuhXmcDh7GrU9CILQLGwfHdMJvjPHxwnLfjI/0RGT4wSl5Sb6Q==";
+        };
+        _KU4HPveK = {
+            "id" = "KU4HPveK";
+            "file" = "immersive_melodies-neoforge-0.8.6+26.2.jar";
+            "hash" = "sha512-MF1vUwUv2GiMz/4g9L9sJFQP6in+v25qnD06qmYz7JIqCvC8jhtG25d2gg0j69qz5lINd69BWPPD5ULy8gnTnQ==";
+        };
+        _rhSm65YE = {
+            "id" = "rhSm65YE";
+            "file" = "immersive_melodies-fabric-0.8.6+26.3.jar";
+            "hash" = "sha512-nteo1hYOrRSkfdMhMmybP3pllo/FK9VCMMGUZZSxyVCAkz6CwmGQ3ibMiw/ckqR68Ob7eLr+Cxj0idHRqCETHw==";
+        };
+        _rm6gvlcG = {
+            "id" = "rm6gvlcG";
+            "file" = "immersive_melodies-fabric-0.8.6+26.1.2.jar";
+            "hash" = "sha512-e/3qZeDnr0pgRPduteJJ+amJKq2US0iLurXxN9j+GbxREzjmH080LiqKEzAU4xDmhUpm6uma5cwUoIUvB9c63A==";
+        };
+        _g7dwO0c4 = {
+            "id" = "g7dwO0c4";
+            "file" = "immersive_melodies-neoforge-0.8.6+26.3.jar";
+            "hash" = "sha512-XIbhYp35OH0bN9E6M9HPyuRA2uGaBcFkyybD9L+Ud2ydXhhP6vo/dk3JK+8HkPSfZ1VxhzFRpZnZ4JG73KUWUg==";
+        };
+        _Df2CVklY = {
+            "id" = "Df2CVklY";
+            "file" = "immersive_melodies-neoforge-0.8.6+26.1.2.jar";
+            "hash" = "sha512-6RCwQt2sOcYEHnDZP2REs/weWoay+YQTNPMMR5/WVp3lk3je7aNwWcFoXNG/i/byRwvNfwu8q1SVB3IDbvSwgg==";
+        };
+        _tE8gKXId = {
+            "id" = "tE8gKXId";
+            "file" = "immersive_melodies-0.8.6+1.20.1-fabric.jar";
+            "hash" = "sha512-75iPyNPaNRveIuTQAwGZYF2U+StsJiwCv2h+sReYt+sxT4uCXTIrueXP0hAQhLO6NWwFvz+HU/T9RPOH4uLbFg==";
+        };
+        _lnW6kpez = {
+            "id" = "lnW6kpez";
+            "file" = "immersive_melodies-0.8.6+1.20.1-forge.jar";
+            "hash" = "sha512-dpiuC3aBxRX75bFTjiBb1mHmu8sEwZZcoY1cGeh1IwVgqMn84mymoGAoC+MptXW8vZRdAFsEE28UQ4EKJuJppw==";
+        };
+        _JO8KXeIQ = {
+            "id" = "JO8KXeIQ";
+            "file" = "immersive_melodies-fabric-0.8.6+1.21.1.jar";
+            "hash" = "sha512-p7bY3Uh5owSS0VAI29w+jg8y0xPRNrU1ulGoo9OOW4WLzF5J6TbRVh5mqklUCPT9g6Nw9iwYGdlsYz3YF3xoOg==";
+        };
+        _crGElCJr = {
+            "id" = "crGElCJr";
+            "file" = "immersive_melodies-neoforge-0.8.6+1.21.1.jar";
+            "hash" = "sha512-dJcRN5cGX9czvAfinkhRiNKkT3rnoUu+5GYZ2QiecFM2B7As6WRp3/u7vG4GKweGFOyrox+oNxwtFg+w3tOJJQ==";
+        };
     in {
         "nZC7PRuA" = _nZC7PRuA;
         "IDjEolhF" = _IDjEolhF;
@@ -770,20 +820,32 @@ let
         "1MHOd9Qa" = _1MHOd9Qa;
         "TQAcqImJ" = _TQAcqImJ;
         "otut4rwX" = _otut4rwX;
-        "fabric-1.20.1" = _xE7Ydqnx;
+        "MYd4zRPP" = _MYd4zRPP;
+        "KU4HPveK" = _KU4HPveK;
+        "rhSm65YE" = _rhSm65YE;
+        "rm6gvlcG" = _rm6gvlcG;
+        "g7dwO0c4" = _g7dwO0c4;
+        "Df2CVklY" = _Df2CVklY;
+        "tE8gKXId" = _tE8gKXId;
+        "lnW6kpez" = _lnW6kpez;
+        "JO8KXeIQ" = _JO8KXeIQ;
+        "crGElCJr" = _crGElCJr;
+        "fabric-1.20.1" = _tE8gKXId;
         "fabric-1.19.4" = _2rT4Wzec;
         "fabric-1.18.2" = _4vg3ftle;
         "fabric-1.19.2" = _bi5WeHMA;
-        "fabric-1.21.1" = _TQAcqImJ;
-        "fabric-26.1.2" = _UAGhpvtg;
-        "fabric-26.2" = _r9lSCd6Z;
-        "forge-1.20.1" = _1MHOd9Qa;
+        "fabric-1.21.1" = _JO8KXeIQ;
+        "fabric-26.1.2" = _rm6gvlcG;
+        "fabric-26.2" = _MYd4zRPP;
+        "fabric-26.3" = _rhSm65YE;
+        "forge-1.20.1" = _lnW6kpez;
         "forge-1.19.4" = _ty29eT32;
         "forge-1.18.2" = _CZVt3wTn;
         "forge-1.19.2" = _YtTU5kjw;
-        "neoforge-1.21.1" = _otut4rwX;
-        "neoforge-26.1.2" = _XuNKoFdc;
-        "neoforge-26.2" = _296BqxWN;
+        "neoforge-1.21.1" = _crGElCJr;
+        "neoforge-26.1.2" = _Df2CVklY;
+        "neoforge-26.2" = _KU4HPveK;
+        "neoforge-26.3" = _g7dwO0c4;
         "pkg-0.0.1+1.20.1" = _IDjEolhF;
         "pkg-0.0.1+1.19.4" = _raWTehDy;
         "pkg-0.0.1+1.18.2" = _7AiOwEZY;
@@ -848,7 +910,12 @@ let
         "pkg-0.8.5+26.2" = _296BqxWN;
         "pkg-0.8.5+1.20.1" = _1MHOd9Qa;
         "pkg-0.8.5+1.21.1" = _otut4rwX;
-        "default" = _otut4rwX;
+        "pkg-0.8.6+26.2" = _KU4HPveK;
+        "pkg-0.8.6+26.3" = _g7dwO0c4;
+        "pkg-0.8.6+26.1.2" = _Df2CVklY;
+        "pkg-0.8.6+1.20.1" = _lnW6kpez;
+        "pkg-0.8.6+1.21.1" = _crGElCJr;
+        "default" = _crGElCJr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-melodies";

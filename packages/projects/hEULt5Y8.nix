@@ -91,6 +91,11 @@ let
             "file" = "handyshulker-2.4.0.jar";
             "hash" = "sha512-7sR2kbCgQOxymtQpJLRrpVvXclSScKm/bdQyLcti2rChdM5aTEIBaAMKm2WguopWsI1mNx8EP7aY85ALdh+hjQ==";
         };
+        _UJPl0B2v = {
+            "id" = "UJPl0B2v";
+            "file" = "handyshulker-2.5.0-beta.1.jar";
+            "hash" = "sha512-0YNt/bCKTTjmxACNdHF4f7cpL092Ewdv76gcypq4AAjlxyeRZjqaZYMZ7eRWmF+P3NLl6x1vzWxC1elMP3O/Lg==";
+        };
     in {
         "ojjBaD2w" = _ojjBaD2w;
         "7ucdwjB1" = _7ucdwjB1;
@@ -110,6 +115,7 @@ let
         "zJcuTQrT" = _zJcuTQrT;
         "dXQNqJQr" = _dXQNqJQr;
         "7nqZqizO" = _7nqZqizO;
+        "UJPl0B2v" = _UJPl0B2v;
         "fabric-1.21.11" = _71HShTNg;
         "fabric-26.1-rc-1" = _Ojvx0WXi;
         "fabric-26.1-rc-3" = _mOLKp6hX;
@@ -122,6 +128,7 @@ let
         "fabric-26.2" = _zJcuTQrT;
         "fabric-26.3-snapshot-1" = _dXQNqJQr;
         "fabric-26.3" = _7nqZqizO;
+        "fabric-26.4-rc-1" = _UJPl0B2v;
         "pkg-1.0.0" = _ojjBaD2w;
         "pkg-1.1.0" = _7ucdwjB1;
         "pkg-1.2.0" = _Zd1mdMrB;
@@ -140,7 +147,8 @@ let
         "pkg-2.2.0" = _zJcuTQrT;
         "pkg-2.3.0-beta.1" = _dXQNqJQr;
         "pkg-2.4.0" = _7nqZqizO;
-        "default" = _7nqZqizO;
+        "pkg-2.5.0-beta.1" = _UJPl0B2v;
+        "default" = _UJPl0B2v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "handy-shulker";

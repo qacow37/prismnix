@@ -81,6 +81,11 @@ let
             "file" = "fsr-reloaded-2.2.1.jar";
             "hash" = "sha512-BRs/VSvwd2RAb02+e124j/13DlTknovWQ3xg9f8HVl0xNh46Ybszk5rP8b8VBJdXSobXTjYs3dI01000uyoNTg==";
         };
+        _kRYAbMG5 = {
+            "id" = "kRYAbMG5";
+            "file" = "fsr-reloaded-neoforge-2.2.1.jar";
+            "hash" = "sha512-BStQxBGk+PoJ1zBDCBeRCMAtCRPtApxGTdd6iVeknhBJxXo22XoiWYh8zrBHao0ceJMwUoDBFxVFT4tBPwVh6w==";
+        };
     in {
         "FSy0T7BY" = _FSy0T7BY;
         "o31b5RNE" = _o31b5RNE;
@@ -98,11 +103,13 @@ let
         "veVJZd7r" = _veVJZd7r;
         "syinDPh6" = _syinDPh6;
         "1mYFgI5J" = _1mYFgI5J;
+        "kRYAbMG5" = _kRYAbMG5;
         "fabric-1.21.11" = _rKKEeoGq;
         "fabric-26.1.2" = _PXEfS6ms;
         "fabric-26.2" = _veVJZd7r;
         "fabric-26.3" = _1mYFgI5J;
         "quilt-26.3" = _1mYFgI5J;
+        "neoforge-26.3" = _kRYAbMG5;
         "pkg-1.0.0" = _FSy0T7BY;
         "pkg-1.2.0" = _o31b5RNE;
         "pkg-1.3.0" = _sNNwWeXL;
@@ -117,7 +124,8 @@ let
         "pkg-2.1.0" = _2rB1njKT;
         "pkg-2.1.1" = _syinDPh6;
         "pkg-2.2.1" = _1mYFgI5J;
-        "default" = _1mYFgI5J;
+        "pkg-2.2.1-neoforge" = _kRYAbMG5;
+        "default" = _kRYAbMG5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fsr-reloaded";

@@ -91,6 +91,36 @@ let
             "file" = "zombification-neoforge-1.2.0.jar";
             "hash" = "sha512-V6UyinZiQ+UfdwYL1PN971EegAIp3qVDYXNm4I7XYH53lhOvkRpEMwS+yjmrJkuNPVva4sKHZXXuDVYk1oz0og==";
         };
+        _H7qg4Pmu = {
+            "id" = "H7qg4Pmu";
+            "file" = "Zombification-forge-1.21-1.3.jar";
+            "hash" = "sha512-vTx6WI2hW6uv+UyCqlsR6fV1Dxe0IlZCe7ReF92RiNG9stDN7MoUPWtUyyR8bZV6b/Hi9ogSDJlPCrvyvcIQjw==";
+        };
+        _G4jGgR59 = {
+            "id" = "G4jGgR59";
+            "file" = "zombification-fabric-1.21-1.3.jar";
+            "hash" = "sha512-xkRJLAqyc+GevZdOuysrES38RRPw3wTGBE+GGMdoev9JZUTeYXAlh7NaMquKp8YNJDbp0n6wGL3h7Z3HrLMWjQ==";
+        };
+        _vBEZPakg = {
+            "id" = "vBEZPakg";
+            "file" = "zombification-neoforge-1.21-1.3.jar";
+            "hash" = "sha512-GrLyxqKnGdWCNqn7SCQ6MHhFsK7wb/G7u504rq/FDXObSo2/dGjnhK74Uuh2pGZ5U7eT5qrOHVWzFh3Lfc/lgw==";
+        };
+        _5Uls3UNs = {
+            "id" = "5Uls3UNs";
+            "file" = "Zombification-forge-1.21.1-1.3.jar";
+            "hash" = "sha512-vfE66pKBQe/zpuazOnzHHqqeNRqns4757auzp3FmvLVeEKD1k64IDOt0I2RuQA4Bw9FKnA4JkvZ1lGTstxcBYQ==";
+        };
+        _u3SpmJbe = {
+            "id" = "u3SpmJbe";
+            "file" = "zombification-fabric-1.21.1-1.3.jar";
+            "hash" = "sha512-46HV8lAsGCjqaBU4/FDrnyXUp+nb0ki75nfRqJI5ctYGorofQ5+zw78ioe97ELA3FV0beGnQIIcpmITnQrV0rQ==";
+        };
+        _3O4JZR1G = {
+            "id" = "3O4JZR1G";
+            "file" = "zombification-neoforge-1.21.1-1.3.jar";
+            "hash" = "sha512-w+3R/ntcY5ox/X27H+sQYTCuTvvyFicZD4kYCMdybsKmFmjfY8n3rvDZTnS8VdrRZN/N+2ZuEHlw+XfvxvGzHA==";
+        };
     in {
         "BfdB9IQ0" = _BfdB9IQ0;
         "qeNrmPiL" = _qeNrmPiL;
@@ -110,6 +140,12 @@ let
         "qCTcSbR9" = _qCTcSbR9;
         "6n4EKJHH" = _6n4EKJHH;
         "WYDP9h3Q" = _WYDP9h3Q;
+        "H7qg4Pmu" = _H7qg4Pmu;
+        "G4jGgR59" = _G4jGgR59;
+        "vBEZPakg" = _vBEZPakg;
+        "5Uls3UNs" = _5Uls3UNs;
+        "u3SpmJbe" = _u3SpmJbe;
+        "3O4JZR1G" = _3O4JZR1G;
         "forge-1.19.3" = _mMTYiQvn;
         "forge-1.19.4" = _dgLgIafF;
         "forge-1.20" = _qCTcSbR9;
@@ -118,6 +154,8 @@ let
         "forge-1.20.2" = _qCTcSbR9;
         "forge-1.20.3" = _qCTcSbR9;
         "forge-1.20.4" = _qCTcSbR9;
+        "forge-1.21" = _H7qg4Pmu;
+        "forge-1.21.1" = _5Uls3UNs;
         "fabric-1.19.3" = _mMTYiQvn;
         "fabric-1.19.4" = _dgLgIafF;
         "fabric-1.20" = _qCTcSbR9;
@@ -128,6 +166,8 @@ let
         "fabric-1.20.4" = _qCTcSbR9;
         "fabric-1.20.5" = _6n4EKJHH;
         "fabric-1.20.6" = _6n4EKJHH;
+        "fabric-1.21" = _G4jGgR59;
+        "fabric-1.21.1" = _u3SpmJbe;
         "quilt-1.19.2" = _n2JEWXJe;
         "quilt-1.19.3" = _mMTYiQvn;
         "quilt-1.19.4" = _dgLgIafF;
@@ -136,13 +176,15 @@ let
         "quilt-1.20.2" = _qCTcSbR9;
         "quilt-1.20.3" = _qCTcSbR9;
         "quilt-1.20.4" = _qCTcSbR9;
-        "neoforge-1.21" = _WYDP9h3Q;
+        "neoforge-1.21" = _vBEZPakg;
+        "neoforge-1.21.1" = _3O4JZR1G;
         "pkg-1.0.0" = _mdszuXn0;
         "pkg-1.1" = _c9SPnNbT;
         "pkg-1.1-1.19.4" = _xDc6a5YI;
         "pkg-1.1-1.20" = _uyvvC7q6;
         "pkg-1.2.0" = _WYDP9h3Q;
-        "default" = _WYDP9h3Q;
+        "pkg-1.3" = _3O4JZR1G;
+        "default" = _3O4JZR1G;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombification";

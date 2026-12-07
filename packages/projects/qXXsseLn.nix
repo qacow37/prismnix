@@ -36,6 +36,11 @@ let
             "file" = "enchantments_plus-v1.5.1-mc1.21.1.jar";
             "hash" = "sha512-j4EH2Jp3MEUkViOjzHXXYBFNr/17wO1q6SEuNSFzw8bGjy+kQebHtM/Jp5vXzuCr2aZs5ARYcMpyy7n2zvChlQ==";
         };
+        _wsQQlFvf = {
+            "id" = "wsQQlFvf";
+            "file" = "enchantments_plus-v1.6.0-mc1.21.1.jar";
+            "hash" = "sha512-kkYecCujF59Cs6Ow/oOJ64alShD7DTOOd5fyvAVcXRdMepSOqd/FFaXNpJhRcGI1vM3diLXpgadchYDpuSKsow==";
+        };
     in {
         "aFRbF2ge" = _aFRbF2ge;
         "YuBV50LA" = _YuBV50LA;
@@ -44,8 +49,9 @@ let
         "PsVLLITz" = _PsVLLITz;
         "mlUNPq91" = _mlUNPq91;
         "dTVmBVNY" = _dTVmBVNY;
+        "wsQQlFvf" = _wsQQlFvf;
         "forge-1.20.1" = _8bZFdDSq;
-        "neoforge-1.21.1" = _dTVmBVNY;
+        "neoforge-1.21.1" = _wsQQlFvf;
         "pkg-v1.1.0-mc1.20.1-FML47.3.0" = _aFRbF2ge;
         "pkg-v1.2.0-mc1.20.1-FML47.3.0" = _YuBV50LA;
         "pkg-v1.2.1-mc1.20.1-FML47.3.0" = _8bZFdDSq;
@@ -53,7 +59,8 @@ let
         "pkg-v1.4.0-mc1.21.1" = _PsVLLITz;
         "pkg-v1.5.0-mc1.21.1" = _mlUNPq91;
         "pkg-v1.5.1-mc1.21.1" = _dTVmBVNY;
-        "default" = _dTVmBVNY;
+        "pkg-v1.6.0-mc1.21.1" = _wsQQlFvf;
+        "default" = _wsQQlFvf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantments+";

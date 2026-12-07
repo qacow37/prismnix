@@ -196,6 +196,66 @@ let
             "file" = "avalight-26.3-neoforge-2.4.1.1.jar";
             "hash" = "sha512-zSVIbchs+7tFKxv/f14LMjW40o0CqhRstWCv4U1OHmVtG3oCUfTKkfuWjLvhQzwYWEIHTqUszbtob/oxxONbhw==";
         };
+        _oGosFtCa = {
+            "id" = "oGosFtCa";
+            "file" = "avalight-1.21.1-fabric-2.1.1.jar";
+            "hash" = "sha512-xPhxs2xOkYzGyvX3wVgkzFg0jjFaucaFDzO1/ZiOFLNNU2xd3JYMS3r00R6Ihsn2+VijiY944NBOIxunSN9+0A==";
+        };
+        _jC5vaw0Q = {
+            "id" = "jC5vaw0Q";
+            "file" = "avalight-1.21.1-neoforge-2.1.1.jar";
+            "hash" = "sha512-0r3hWTlz0n2e/yujYoi3KwtwK4H8frlxkkZxvKqex++oa4azMTDPj3eNrsn7xWZEtwoLeNM6UBjUFX85jwY/eg==";
+        };
+        _MCBzDSsy = {
+            "id" = "MCBzDSsy";
+            "file" = "avalight-1.21.11-fabric-2.1.2.jar";
+            "hash" = "sha512-WE1Yd574qSSS3wiKPBK0TDbi5stHR9gO4i+JPz2gA0sEG3Pl6WhWT4FN1cNHx64aVAEFtuabmI03vsxf37aWTg==";
+        };
+        _xDLGHW7V = {
+            "id" = "xDLGHW7V";
+            "file" = "avalight-1.21.11-neoforge-2.1.2.jar";
+            "hash" = "sha512-ZFoB9MEpx+0BF4qxDrxnlmu+dnNBsbbr8xNWj91+ADA9rscE/OPgksB6Jc/qGN1lQLiCf/eYvs5I1uSRBacmDA==";
+        };
+        _CN7pTjPk = {
+            "id" = "CN7pTjPk";
+            "file" = "avalight-26.3-fabric-2.4.2.jar";
+            "hash" = "sha512-zmJF02bRO5snPfGrKRTpW2G3qoEQbS0j+JQZGu4N+wCOF4LEdLNGSWN+/PsVmo7eOqns9yi0daEpMZsBJXsmZA==";
+        };
+        _32MGZZ53 = {
+            "id" = "32MGZZ53";
+            "file" = "avalight-26.3-neoforge-2.4.2.jar";
+            "hash" = "sha512-IL72XkXHQTxRbk+gMEpUWoLmEHO7QdgeI3xZmFjLlZ5WlfoNesyFWOO4wC2dVT/dBEGmKVVZO2hnRf5BZGLiuw==";
+        };
+        _PJPmMcbb = {
+            "id" = "PJPmMcbb";
+            "file" = "avalight-1.21.1-fabric-2.1.1.1.jar";
+            "hash" = "sha512-yybX6R6l97nmwQwV8cN6ieOc+oTSeaaGM/ztNNUn0wgxrtarK+WWJCY7vLicT5zh3/IpfcVWHxtU4Q+5jv7SLA==";
+        };
+        _moR3ofEe = {
+            "id" = "moR3ofEe";
+            "file" = "avalight-1.21.1-neoforge-2.1.1.1.jar";
+            "hash" = "sha512-w91Ucxu74ey6d6tnPZWYHqVycuXEtNOkWNlsiD5jjEaaB9D3qVpB1chp39/9ZHfLCBRmhuFlxGStBknhaSlZNQ==";
+        };
+        _O0zTEeWK = {
+            "id" = "O0zTEeWK";
+            "file" = "avalight-1.21.11-fabric-2.1.2.1.jar";
+            "hash" = "sha512-Y5XtaKnQE0KvFQ1JqYzXkxFYMxdGe0YY7ClPkJ9duaXbgy3s3i6GWniSi9k3IpoUUtGE+KURiBFmDFkAla9cEg==";
+        };
+        _umUQP8tp = {
+            "id" = "umUQP8tp";
+            "file" = "avalight-1.21.11-neoforge-2.1.2.1.jar";
+            "hash" = "sha512-tnBcMHxurcgMU2HxAG5+yDUGkY3ZA/25z5bOY+R7MdLhroTqLbSud3AjGhnBcxA41DVMc4cdRzVY8PY+Wt1Dmw==";
+        };
+        _UML65KBy = {
+            "id" = "UML65KBy";
+            "file" = "avalight-26.3-fabric-2.4.2.1.jar";
+            "hash" = "sha512-YtvsfP+YMdv1GZy6NMXeMzGAmpRVTM2w1DxII4Tb8lEhCzvq+e/HeNnEXBqeL+H0ReWQok7YmX8eQakxmWMx2Q==";
+        };
+        _zMCAnBLI = {
+            "id" = "zMCAnBLI";
+            "file" = "avalight-26.3-neoforge-2.4.2.1.jar";
+            "hash" = "sha512-7ySHQwnaPF74s4AzLhjY6BIPsmJ4DOkHGY8Gpt1TJd0hEw39dy2M3nGNvAf+a1Z2BL+eYabkjZC45mqPnQuTdA==";
+        };
     in {
         "vJt2vjRJ" = _vJt2vjRJ;
         "mz6S1HPt" = _mz6S1HPt;
@@ -236,6 +296,18 @@ let
         "CdE4VSPQ" = _CdE4VSPQ;
         "h2y9IXcu" = _h2y9IXcu;
         "xClVTeOV" = _xClVTeOV;
+        "oGosFtCa" = _oGosFtCa;
+        "jC5vaw0Q" = _jC5vaw0Q;
+        "MCBzDSsy" = _MCBzDSsy;
+        "xDLGHW7V" = _xDLGHW7V;
+        "CN7pTjPk" = _CN7pTjPk;
+        "32MGZZ53" = _32MGZZ53;
+        "PJPmMcbb" = _PJPmMcbb;
+        "moR3ofEe" = _moR3ofEe;
+        "O0zTEeWK" = _O0zTEeWK;
+        "umUQP8tp" = _umUQP8tp;
+        "UML65KBy" = _UML65KBy;
+        "zMCAnBLI" = _zMCAnBLI;
         "forge-1.19.4" = _syYy0eIm;
         "forge-1.20" = _5myvyTd7;
         "forge-1.20.2" = _Yn1ppmjx;
@@ -243,33 +315,38 @@ let
         "forge-1.20.1" = _3ywAm76r;
         "forge-1.20.4" = _ItIfD2va;
         "neoforge-1.20.4" = _O0dqSnwa;
-        "neoforge-1.21.1" = _tV8dBDyv;
-        "neoforge-1.21.11" = _UC2SGWQB;
+        "neoforge-1.21.1" = _moR3ofEe;
+        "neoforge-1.21.11" = _umUQP8tp;
         "neoforge-26.1" = _3Xlg77pY;
         "neoforge-26.1.1" = _3Xlg77pY;
         "neoforge-26.1.2" = _3Xlg77pY;
         "neoforge-26.2" = _AUOOBrmX;
-        "neoforge-26.3" = _xClVTeOV;
-        "fabric-1.21.1" = _Tyw40Lvj;
-        "fabric-1.21.11" = _QPiYq6uo;
+        "neoforge-26.3" = _zMCAnBLI;
+        "fabric-1.21.1" = _PJPmMcbb;
+        "fabric-1.21.11" = _O0zTEeWK;
         "fabric-26.1" = _cVSTbfVC;
         "fabric-26.1.1" = _cVSTbfVC;
         "fabric-26.1.2" = _cVSTbfVC;
         "fabric-26.2" = _7Aptdnna;
-        "fabric-26.3" = _CdE4VSPQ;
+        "fabric-26.3" = _UML65KBy;
         "pkg-2.0.0" = _1oz3duWK;
         "pkg-2.0.1" = _Jeo36yKK;
         "pkg-2.0.2" = _jWS0CbGU;
         "pkg-2.0.3" = _yqi9fpa3;
         "pkg-2.0.4" = _5myvyTd7;
         "pkg-2.1" = _Tyw40Lvj;
-        "pkg-2.1.1" = _QPiYq6uo;
+        "pkg-2.1.1" = _jC5vaw0Q;
         "pkg-2.2" = _cVSTbfVC;
         "pkg-2.3" = _7Aptdnna;
         "pkg-2.4" = _ur3jGc81;
         "pkg-2.4.1" = _h2y9IXcu;
         "pkg-2.4.1.1" = _xClVTeOV;
-        "default" = _xClVTeOV;
+        "pkg-2.1.2" = _xDLGHW7V;
+        "pkg-2.4.2" = _32MGZZ53;
+        "pkg-2.1.1.1" = _moR3ofEe;
+        "pkg-2.1.2.1" = _umUQP8tp;
+        "pkg-2.4.2.1" = _zMCAnBLI;
+        "default" = _zMCAnBLI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "a.v.a-alliance-of-valiant-arms-guns-light";

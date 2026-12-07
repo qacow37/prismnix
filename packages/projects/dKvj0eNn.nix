@@ -346,6 +346,11 @@ let
             "file" = "create-fly-26.3-6.0.9-3.jar";
             "hash" = "sha512-riK/LWi6QqUGQrBR/X9rxLw5dXKQpzG2bNtU2raTm6kbT3IoNOLmsQ+CiL8K5TarWIRxt79fY4+xdepSCmu8OQ==";
         };
+        _e32XSeJW = {
+            "id" = "e32XSeJW";
+            "file" = "create-fly-26.2-6.0.9-3.jar";
+            "hash" = "sha512-JcsgG+drs9oIlNaMGnohGOCPXX4EAWNGDc2j6FaaCKQqjfNgbQvdyZ5CVETijx8N6SbyK2h1nxK15ATSogOU8g==";
+        };
     in {
         "6zpUOx8d" = _6zpUOx8d;
         "CEAK0ioe" = _CEAK0ioe;
@@ -416,6 +421,7 @@ let
         "vx36LTf6" = _vx36LTf6;
         "Y5Ryytu0" = _Y5Ryytu0;
         "uVANN3XY" = _uVANN3XY;
+        "e32XSeJW" = _e32XSeJW;
         "fabric-1.21.8" = _v37IUNm0;
         "fabric-1.21.10" = _oYhbStma;
         "fabric-25w46a" = _IXAwX2Rl;
@@ -439,7 +445,7 @@ let
         "fabric-26.2-pre-4" = _ASrLBo5M;
         "fabric-26.2-pre-5" = _ASrLBo5M;
         "fabric-26.2-rc-2" = _phlsMPgT;
-        "fabric-26.2" = _FV8OvjTb;
+        "fabric-26.2" = _e32XSeJW;
         "fabric-26.3" = _uVANN3XY;
         "quilt-1.21.11" = _fn0H9rSj;
         "quilt-1.21.10" = _oYhbStma;
@@ -513,7 +519,8 @@ let
         "pkg-26.3-6.0.9-1" = _vx36LTf6;
         "pkg-26.3-6.0.9-2" = _Y5Ryytu0;
         "pkg-26.3-6.0.9-3" = _uVANN3XY;
-        "default" = _uVANN3XY;
+        "pkg-26.2-6.0.9-3" = _e32XSeJW;
+        "default" = _e32XSeJW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly";

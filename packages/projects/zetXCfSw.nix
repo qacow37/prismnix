@@ -41,6 +41,11 @@ let
             "file" = "ruined-equipment-2.3.2.jar";
             "hash" = "sha512-yZ84+NeZ5/0Fin6yBG5JD9So3rfxVYxuy3HeJ7k/CAW27ECXY1avenb+1tmU/WvVOTpa6yjsrVpHdmYngipqGQ==";
         };
+        _XGNxlUGp = {
+            "id" = "XGNxlUGp";
+            "file" = "ruined-equipment-2.4.0.jar";
+            "hash" = "sha512-OymJOfCr2G6GnqYyDDamtxYJYTquf5HKo7uD0LN9a0HaqgX60+H6Zgh+F8axKzEaqcN8Grdq9Wbs263bAbchpA==";
+        };
     in {
         "UlAvtaNJ" = _UlAvtaNJ;
         "AsZZc44A" = _AsZZc44A;
@@ -50,6 +55,7 @@ let
         "CYPcmwnO" = _CYPcmwnO;
         "qs15khHy" = _qs15khHy;
         "ojpCHvYx" = _ojpCHvYx;
+        "XGNxlUGp" = _XGNxlUGp;
         "fabric-1.16.2" = _AsZZc44A;
         "fabric-1.16.3" = _AsZZc44A;
         "fabric-1.16.4" = _AsZZc44A;
@@ -63,6 +69,7 @@ let
         "fabric-1.20" = _qs15khHy;
         "fabric-1.20.1" = _qs15khHy;
         "fabric-1.20.4" = _ojpCHvYx;
+        "fabric-26.3" = _XGNxlUGp;
         "pkg-V1.2.3" = _UlAvtaNJ;
         "pkg-1.2.4" = _AsZZc44A;
         "pkg-2.0.0+1.19" = _xOfT3PzI;
@@ -71,7 +78,8 @@ let
         "pkg-2.3.0" = _CYPcmwnO;
         "pkg-2.3.1" = _qs15khHy;
         "pkg-2.3.2" = _ojpCHvYx;
-        "default" = _ojpCHvYx;
+        "pkg-2.4.0" = _XGNxlUGp;
+        "default" = _XGNxlUGp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ruined-equipment";

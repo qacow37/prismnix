@@ -101,6 +101,21 @@ let
             "file" = "BCLib-20.0.17-fabric.jar";
             "hash" = "sha512-TqWuZsUcMezvfGwAZXJpdJ0Lmay+T5WA9dBkUpS6kdHsOmFhhIEBQUADXMYZwtO3lUVL7UQHg/nuCqAMaLs2GA==";
         };
+        _9kRMmYt6 = {
+            "id" = "9kRMmYt6";
+            "file" = "bclib-20.0.18.jar";
+            "hash" = "sha512-ni1acWBXcRQkRPHYLJMLL0d+OTlhxFczHf9HgyaGnu1WobGrTcCMssWbrj/DNxwnA2thv/9fPJlVMH9n6XuWzw==";
+        };
+        _6CnHwStt = {
+            "id" = "6CnHwStt";
+            "file" = "BCLib-20.0.18.jar";
+            "hash" = "sha512-4DIrwPlI+mYVNcTIZkrMLUEL6RDNCE7r1fyt+g5ngyitjQZXdo1IDmcJqH2pCthsBHsyTdd+6P3eGtboAICFPg==";
+        };
+        _zNeXjPyh = {
+            "id" = "zNeXjPyh";
+            "file" = "BCLib-20.0.19.jar";
+            "hash" = "sha512-aQR1SJbr+cK9+AO+wcsg+MHKXxzsHUD+d7MbdZrb5qRjc+hG/TDEGx98A85UFZBj0LTYwEq3b+9zAO5UZb6r1g==";
+        };
     in {
         "BihAwamG" = _BihAwamG;
         "j1k5uYYe" = _j1k5uYYe;
@@ -122,12 +137,15 @@ let
         "XALK8REZ" = _XALK8REZ;
         "coQHaq3L" = _coQHaq3L;
         "CtuQJdGi" = _CtuQJdGi;
-        "forge-1.20.1" = _coQHaq3L;
+        "9kRMmYt6" = _9kRMmYt6;
+        "6CnHwStt" = _6CnHwStt;
+        "zNeXjPyh" = _zNeXjPyh;
+        "forge-1.20.1" = _zNeXjPyh;
         "forge-1.20" = _coQHaq3L;
         "fabric-1.20" = _CtuQJdGi;
-        "fabric-1.20.1" = _CtuQJdGi;
+        "fabric-1.20.1" = _9kRMmYt6;
         "quilt-1.20" = _CtuQJdGi;
-        "quilt-1.20.1" = _CtuQJdGi;
+        "quilt-1.20.1" = _9kRMmYt6;
         "pkg-20.0.1" = _BihAwamG;
         "pkg-20.0.2" = _j1k5uYYe;
         "pkg-20.0.3" = _648XJxmC;
@@ -148,7 +166,10 @@ let
         "pkg-20.0.16" = _XALK8REZ;
         "pkg-20.0.17" = _coQHaq3L;
         "pkg-20.0.17-fabric" = _CtuQJdGi;
-        "default" = _CtuQJdGi;
+        "pkg-20.0.18-fabric" = _9kRMmYt6;
+        "pkg-20.0.18" = _6CnHwStt;
+        "pkg-20.0.19" = _zNeXjPyh;
+        "default" = _zNeXjPyh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bclib-forge";

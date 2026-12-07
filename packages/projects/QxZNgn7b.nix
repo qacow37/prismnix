@@ -111,6 +111,41 @@ let
             "file" = "fnaf_universe_fanverse-1.21.1-neoforge WINTER.jar";
             "hash" = "sha512-0kV47YHkf9NbvaclwjiYawFwIYWmfjVlCD2eILFSWg0/C6I6dvOohpKkqayuxoAJfuGWnUQn02LEQVBTQu16tQ==";
         };
+        _UM450koL = {
+            "id" = "UM450koL";
+            "file" = "fnaf_universe_fanverse-fabric-1.21.1 WINTER PATCH.jar";
+            "hash" = "sha512-8XJGd4TK/Eguwcjf6sXQRc0aE6eqP1+4rYtdub6Xe9zAbnbXXTWolX/Vyids7pQ9M0zZKQcTAJ1/X4MlWErHuA==";
+        };
+        _7GpVz2x5 = {
+            "id" = "7GpVz2x5";
+            "file" = "fnaf_universe_fanverse-neoforge-1.21.1 WINTER PATCH.jar";
+            "hash" = "sha512-7WL0W4LJq540C6KbSjD17iBSl1E1RRQW17cqjf799a71wLpmuRVvdF/KEDpVLe1GFU4xRsyq9aXAlLGq4cyOJQ==";
+        };
+        _oj3g6phK = {
+            "id" = "oj3g6phK";
+            "file" = "fnaf_universe_fanverse-forge-1.20.1 WINTER PATCH.jar";
+            "hash" = "sha512-C6xDv1vY3F0qZ2M9uTMm6m3X1CvOtWUe19Cyb92VmGrN2a1InQBbhtV31vbi8KCxT6QgWz2kv3cOBr4PgUd6Og==";
+        };
+        _Yuf7laq9 = {
+            "id" = "Yuf7laq9";
+            "file" = "fnaf_universe_fanverse-forge-1.19.4 WINTER PATCH.jar";
+            "hash" = "sha512-Q5De0wwyzGnmnwv3Fx9NRfhfoGFt7EXthgD6OFa2c1zg1Zd7FqE94r42aHbrAk0iWW1odxWNQ/gJpX+9xPyYhw==";
+        };
+        _yBEq6hlO = {
+            "id" = "yBEq6hlO";
+            "file" = "fnaf_universe_fanverse-forge-1.19.2 WINTER PATCH.jar";
+            "hash" = "sha512-yZjai74FKKhbdsFnRPy/Cm2KBUSAMQ4AeqH9uANAEAcZOtz3I+oNTMUvHOn/u9xJ7cJ73Cg3WNuSz7x7JircNA==";
+        };
+        _ZNyuS37z = {
+            "id" = "ZNyuS37z";
+            "file" = "fnaf_universe_fanverse-forge-1.18.2 WINTER PATCH.jar";
+            "hash" = "sha512-sWxBPR70dnj5o8Wtci4G4NclwGXdG54kZV5DUYzQGi/CRMaBy3C5PQnA5ZRuFHXiistfOvtUGCoOeBPzou3f7Q==";
+        };
+        _FSfelbzG = {
+            "id" = "FSfelbzG";
+            "file" = "fnaf_universe_fanverse-forge-1.16.5 WINTER PATCH.jar";
+            "hash" = "sha512-GNSBa1Q+Pvqjm5fIGASJD7zvl9iOZLvo+ADNnMAHRtMxo1SOstGfCL6qeQS2KZKFaRKYnY/APrOrkpGNSmYKrg==";
+        };
     in {
         "XjOqPWma" = _XjOqPWma;
         "eUBCi8LE" = _eUBCi8LE;
@@ -134,15 +169,22 @@ let
         "puKAgK9Q" = _puKAgK9Q;
         "eIa9I60e" = _eIa9I60e;
         "ixM0A38j" = _ixM0A38j;
-        "forge-1.18.2" = _KEegV50a;
-        "forge-1.19.2" = _6ChV7Zuu;
-        "forge-1.19.4" = _Eda4p66l;
-        "forge-1.20.1" = _ZIvNqPZG;
-        "forge-1.16.5" = _MyZVZovn;
-        "neoforge-1.21.1" = _ixM0A38j;
-        "fabric-1.21.1" = _eIa9I60e;
-        "pkg-1.0.0" = _ixM0A38j;
-        "default" = _ixM0A38j;
+        "UM450koL" = _UM450koL;
+        "7GpVz2x5" = _7GpVz2x5;
+        "oj3g6phK" = _oj3g6phK;
+        "Yuf7laq9" = _Yuf7laq9;
+        "yBEq6hlO" = _yBEq6hlO;
+        "ZNyuS37z" = _ZNyuS37z;
+        "FSfelbzG" = _FSfelbzG;
+        "forge-1.18.2" = _ZNyuS37z;
+        "forge-1.19.2" = _yBEq6hlO;
+        "forge-1.19.4" = _Yuf7laq9;
+        "forge-1.20.1" = _oj3g6phK;
+        "forge-1.16.5" = _FSfelbzG;
+        "neoforge-1.21.1" = _7GpVz2x5;
+        "fabric-1.21.1" = _UM450koL;
+        "pkg-1.0.0" = _FSfelbzG;
+        "default" = _FSfelbzG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fnafs-universe-fanverse";

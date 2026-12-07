@@ -1251,6 +1251,16 @@ let
             "file" = "AlinLib-fabric-2.1.0-rc.8+mc26.3.jar";
             "hash" = "sha512-Lc/JA78VMmWl3PLT90IqtBsp2smKhz4JqIU7+vaJr4Q0PbnbAXW+kNJKMjMVAysFErL+zTCl+HTrCEPBFYzOGg==";
         };
+        _hCaUZMR3 = {
+            "id" = "hCaUZMR3";
+            "file" = "AlinLib-fabric-2.1.0+mc26.2.jar";
+            "hash" = "sha512-TXRZVzAHyaZcGVaIx8Px6p791FAH1gde/pCeI281PRB7MeC3VC11SpBLVKq/rP1on3Z02Bcdb49ulukq27rYPw==";
+        };
+        _u2LpnyFZ = {
+            "id" = "u2LpnyFZ";
+            "file" = "AlinLib-fabric-2.1.0+mc26.3.jar";
+            "hash" = "sha512-wFjVWfLW2PVnf2YdV5yjf8foacm/vrClCGN3RNELbudwEjjTiGumg8UBmC0R2qdEjrlbFs5Ww5BQWIfVnwxoxA==";
+        };
     in {
         "GJFfJk12" = _GJFfJk12;
         "bSrFPXzz" = _bSrFPXzz;
@@ -1502,6 +1512,8 @@ let
         "8cJEA9oJ" = _8cJEA9oJ;
         "mCmtqlWp" = _mCmtqlWp;
         "4o75MRWA" = _4o75MRWA;
+        "hCaUZMR3" = _hCaUZMR3;
+        "u2LpnyFZ" = _u2LpnyFZ;
         "fabric-1.20" = _MpBBG302;
         "fabric-1.20.1" = _MpBBG302;
         "fabric-1.20.2" = _G6BNcgTo;
@@ -1537,8 +1549,8 @@ let
         "fabric-1.21.9" = _vi0zl3n4;
         "fabric-1.21.10" = _vi0zl3n4;
         "fabric-1.21.11" = _NPrITvvo;
-        "fabric-26.2" = _mCmtqlWp;
-        "fabric-26.3" = _4o75MRWA;
+        "fabric-26.2" = _hCaUZMR3;
+        "fabric-26.3" = _u2LpnyFZ;
         "quilt-1.20" = _MpBBG302;
         "quilt-1.20.1" = _MpBBG302;
         "quilt-1.20.2" = _G6BNcgTo;
@@ -1574,8 +1586,8 @@ let
         "quilt-1.21.9" = _vi0zl3n4;
         "quilt-1.21.10" = _vi0zl3n4;
         "quilt-1.21.11" = _NPrITvvo;
-        "quilt-26.2" = _mCmtqlWp;
-        "quilt-26.3" = _4o75MRWA;
+        "quilt-26.2" = _hCaUZMR3;
+        "quilt-26.3" = _u2LpnyFZ;
         "neoforge-1.20.2" = _Kcnhem4t;
         "neoforge-1.20.3" = _Kcnhem4t;
         "neoforge-1.20.4" = _Kcnhem4t;
@@ -1708,7 +1720,8 @@ let
         "pkg-2.1.0-rc.7.2" = _tBdSogZU;
         "pkg-2.1.0-rc.7.3" = _8cJEA9oJ;
         "pkg-2.1.0-rc.8" = _4o75MRWA;
-        "default" = _4o75MRWA;
+        "pkg-2.1.0" = _u2LpnyFZ;
+        "default" = _u2LpnyFZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "alinlib";

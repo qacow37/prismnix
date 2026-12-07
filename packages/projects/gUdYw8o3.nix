@@ -131,6 +131,11 @@ let
             "file" = "contraption-lights-neoforge-1.21.1-1.6.0.jar";
             "hash" = "sha512-RZ5yT5NafWX7kEimHWTGhXN32K677UYYtHypcNxqLlYQoj7KGdJ4sFTBptd063DaHPQxO+H+pL1TA+hH9Qbf/A==";
         };
+        _r2P47GFM = {
+            "id" = "r2P47GFM";
+            "file" = "contraption-lights-neoforge-1.21.1-1.6.1.jar";
+            "hash" = "sha512-0HbbazJtksJAjeOqws45GAPl2Lg99ekq+nUvjJz8HtHk7nVmQbltFJFklg5ZiuSroMq1pZMhr5r2WVh5dYKU4g==";
+        };
     in {
         "NVVDBFKn" = _NVVDBFKn;
         "uZQoNQJB" = _uZQoNQJB;
@@ -158,7 +163,8 @@ let
         "Jcn2RlzM" = _Jcn2RlzM;
         "b48miEqp" = _b48miEqp;
         "8vismdWF" = _8vismdWF;
-        "neoforge-1.21.1" = _8vismdWF;
+        "r2P47GFM" = _r2P47GFM;
+        "neoforge-1.21.1" = _r2P47GFM;
         "pkg-1.0.0" = _NVVDBFKn;
         "pkg-1.1.0-beta.1" = _uZQoNQJB;
         "pkg-1.1.0-beta.2" = _dtnt3692;
@@ -185,7 +191,8 @@ let
         "pkg-1.5.5" = _Jcn2RlzM;
         "pkg-1.5.6" = _b48miEqp;
         "pkg-1.6.0" = _8vismdWF;
-        "default" = _8vismdWF;
+        "pkg-1.6.1" = _r2P47GFM;
+        "default" = _r2P47GFM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "contraption-lights";

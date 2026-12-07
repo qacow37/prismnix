@@ -581,6 +581,46 @@ let
             "file" = "lightspeed-neoforge-26.2-2.0.14.jar";
             "hash" = "sha512-BYrHlsf5pskf+uORaHUupJVyJoWhV4u8axh801a1CUp7z05yUkE5kyrhbZAaFd0J7peboh73EHdjF+AbebFP4Q==";
         };
+        _6rvxfNcR = {
+            "id" = "6rvxfNcR";
+            "file" = "lightspeed-1.20.1-2.0.15.jar";
+            "hash" = "sha512-FsOmPmep2HRUrFRIbNyU+oh9te3x/VDgHZxWn9Js9Wygq0niP1WJp/IDYBZaURivrF3YbXhzYG7iEuOUdAlGRA==";
+        };
+        _zzcuFSZL = {
+            "id" = "zzcuFSZL";
+            "file" = "lightspeed-1.21.1-2.0.15.jar";
+            "hash" = "sha512-tQpULsukU+SHBqBpInXG59gvsNCThrL6xxYzwWVl9jKuUHUSegiovkHq4I7hiVEdSejCPFc9gfgaFItboPQ8ww==";
+        };
+        _9uekd6NP = {
+            "id" = "9uekd6NP";
+            "file" = "lightspeed-fabric-1.20.1-2.0.15.jar";
+            "hash" = "sha512-4L7PFyee2Vi3Yl/ju/gNwk2NmDKKDpza6hK0YhMHNMXAMdY/6e/ZpgD27Qo0cJ/QfUohGOKfzMVP8/1KC0PwTw==";
+        };
+        _oaUokgU7 = {
+            "id" = "oaUokgU7";
+            "file" = "lightspeed-fabric-1.21.1-2.0.15.jar";
+            "hash" = "sha512-Ow/egABl5hqnkmYf/iEigCD/UvhIWGPECZlsdReBfsGe453sPWKER3DoblL82sXUZtD1KPEgojZjmMkg/Ezm+w==";
+        };
+        _ZF4HUWoP = {
+            "id" = "ZF4HUWoP";
+            "file" = "lightspeed-fabric-26.1.2-2.0.15.jar";
+            "hash" = "sha512-yjqoQKIX4OTpqH/c1lS5waCq1ochBnV5EH6SUdDGJ+sSzpVeoAmKssBhdyJNy4ayHS9XSyrwU+kGklwArT9x7A==";
+        };
+        _rS7e9o9p = {
+            "id" = "rS7e9o9p";
+            "file" = "lightspeed-neoforge-26.1.2-2.0.15.jar";
+            "hash" = "sha512-SuNjqE5KwKAgBjAm2QEzp+DEPJqVe8L1megjzIL1LrNJuI5RWqJD7OJYNkyPECH19DKN5hHnESYcKvV8autqlQ==";
+        };
+        _DU7azMiE = {
+            "id" = "DU7azMiE";
+            "file" = "lightspeed-fabric-26.2-2.0.15.jar";
+            "hash" = "sha512-3wi1GnYewnzC6QbwgLYe2+cwWXI+sksnah9gjqTV/AZTxRaDnlKD/dTHrxLRJ0BqKPsfZrUD1rcr7quYZFnwgg==";
+        };
+        _ZdsFKQO3 = {
+            "id" = "ZdsFKQO3";
+            "file" = "lightspeed-neoforge-26.2-2.0.15.jar";
+            "hash" = "sha512-vnsZY3An7g6zOrelrM6WqgK/1Y7/skY7OQr45X2AXmhjn0AVcijHTzOs4qHCo+NPAQ4wVa6j22Znau/Aqo1DoA==";
+        };
     in {
         "E6Xcqpi7" = _E6Xcqpi7;
         "l6eWpUtK" = _l6eWpUtK;
@@ -698,14 +738,22 @@ let
         "4l3CEqcu" = _4l3CEqcu;
         "5par55wY" = _5par55wY;
         "aSvnPk9G" = _aSvnPk9G;
-        "forge-1.20.1" = _dZuLkHl1;
-        "neoforge-1.21.1" = _y8KZTmV5;
-        "neoforge-26.1.2" = _4l3CEqcu;
-        "neoforge-26.2" = _aSvnPk9G;
-        "fabric-1.20.1" = _3RTpmitW;
-        "fabric-1.21.1" = _pw36CKzD;
-        "fabric-26.1.2" = _Sqw9Thtp;
-        "fabric-26.2" = _5par55wY;
+        "6rvxfNcR" = _6rvxfNcR;
+        "zzcuFSZL" = _zzcuFSZL;
+        "9uekd6NP" = _9uekd6NP;
+        "oaUokgU7" = _oaUokgU7;
+        "ZF4HUWoP" = _ZF4HUWoP;
+        "rS7e9o9p" = _rS7e9o9p;
+        "DU7azMiE" = _DU7azMiE;
+        "ZdsFKQO3" = _ZdsFKQO3;
+        "forge-1.20.1" = _6rvxfNcR;
+        "neoforge-1.21.1" = _zzcuFSZL;
+        "neoforge-26.1.2" = _rS7e9o9p;
+        "neoforge-26.2" = _ZdsFKQO3;
+        "fabric-1.20.1" = _9uekd6NP;
+        "fabric-1.21.1" = _oaUokgU7;
+        "fabric-26.1.2" = _ZF4HUWoP;
+        "fabric-26.2" = _DU7azMiE;
         "pkg-1.20.1-1.1.0" = _E6Xcqpi7;
         "pkg-1.20.1-1.1.1" = _l6eWpUtK;
         "pkg-1.20.1-1.1.2" = _YE18HLLS;
@@ -822,7 +870,15 @@ let
         "pkg-26.1.2-2.0.14-neoforge" = _4l3CEqcu;
         "pkg-26.2-2.0.14-fabric" = _5par55wY;
         "pkg-26.2-2.0.14-neoforge" = _aSvnPk9G;
-        "default" = _aSvnPk9G;
+        "pkg-1.20.1-2.0.15" = _6rvxfNcR;
+        "pkg-1.21.1-2.0.15" = _zzcuFSZL;
+        "pkg-1.20.1-2.0.15-fabric" = _9uekd6NP;
+        "pkg-1.21.1-2.0.15-fabric" = _oaUokgU7;
+        "pkg-26.1.2-2.0.15-fabric" = _ZF4HUWoP;
+        "pkg-26.1.2-2.0.15-neoforge" = _rS7e9o9p;
+        "pkg-26.2-2.0.15-fabric" = _DU7azMiE;
+        "pkg-26.2-2.0.15-neoforge" = _ZdsFKQO3;
+        "default" = _ZdsFKQO3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lightspeedre";

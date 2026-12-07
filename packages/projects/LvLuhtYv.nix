@@ -76,6 +76,26 @@ let
             "file" = "blockclover-1.12.1-neoforge-1.21.1.jar";
             "hash" = "sha512-ixh9L7XnxlIrrlN4Y1GIIjir/6O8H+tNVMfMgF96JFuIwM0aNzmfe4x3iOryTIMENJHgzohe0h93qdv5s2yltw==";
         };
+        _I1VQ3BNT = {
+            "id" = "I1VQ3BNT";
+            "file" = "blockclover-1.13.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-kQoZ7aIl2jrQkM8HW1H2kvc3XcexyjbLDfcZrh53AJJu9H7eqQ0doAknEyLRZs6OU9klLOgo1aH0ndU/JXOn2g==";
+        };
+        _CMP6bfGz = {
+            "id" = "CMP6bfGz";
+            "file" = "blockclover-1.13.1-neoforge-1.21.1.jar";
+            "hash" = "sha512-pxLIEaY8qLvP/ZLw74oh/WiqYWyZ6VOP+RBEVRf5G6OGSoeqn+dhCKtEsoV7MHWF2V4iP4ZS/Fsdieuu6MYArw==";
+        };
+        _jbtAxdoc = {
+            "id" = "jbtAxdoc";
+            "file" = "blockclover-1.13.2-neoforge-1.21.1.jar";
+            "hash" = "sha512-HBsp3qRDULMcK+JqD1+Mtr8T2IleAc1VssYIsteHAkpio7XTmzWGYliLvBvOWKp9PTNYEboBPqyb+PzgdU/aFA==";
+        };
+        _wSnKXK8y = {
+            "id" = "wSnKXK8y";
+            "file" = "blockclover-1.13.3-neoforge-1.21.1.jar";
+            "hash" = "sha512-CNL7ihT6Y9nLk3AvReQd1hnWCCGHP6x+QMXGjmGGjyqzY+Dto0zJTeYUSAdZOioJoLl4O7P7qzq37oOH1Q1gbQ==";
+        };
     in {
         "cnHI8GMi" = _cnHI8GMi;
         "96FAMxMn" = _96FAMxMn;
@@ -92,7 +112,11 @@ let
         "9Pqb0AXJ" = _9Pqb0AXJ;
         "YwDmT9J3" = _YwDmT9J3;
         "ZqvT5fbn" = _ZqvT5fbn;
-        "neoforge-1.21.1" = _ZqvT5fbn;
+        "I1VQ3BNT" = _I1VQ3BNT;
+        "CMP6bfGz" = _CMP6bfGz;
+        "jbtAxdoc" = _jbtAxdoc;
+        "wSnKXK8y" = _wSnKXK8y;
+        "neoforge-1.21.1" = _wSnKXK8y;
         "pkg-1.0.0" = _cnHI8GMi;
         "pkg-1.1.0" = _96FAMxMn;
         "pkg-1.2.0" = _Wdoif9yn;
@@ -108,7 +132,11 @@ let
         "pkg-1.11.0" = _9Pqb0AXJ;
         "pkg-1.12.0" = _YwDmT9J3;
         "pkg-1.12.1" = _ZqvT5fbn;
-        "default" = _ZqvT5fbn;
+        "pkg-1.13.0" = _I1VQ3BNT;
+        "pkg-1.13.1" = _CMP6bfGz;
+        "pkg-1.13.2" = _jbtAxdoc;
+        "pkg-1.13.3" = _wSnKXK8y;
+        "default" = _wSnKXK8y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "block-clover";

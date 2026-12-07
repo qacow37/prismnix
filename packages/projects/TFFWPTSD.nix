@@ -311,6 +311,11 @@ let
             "file" = "aiotbotania-1.20.1-4.0.8.jar";
             "hash" = "sha512-HLmx/ZnEmLL+E25bDFJpE8+lOt2eQ5ZfAdf4cNYDAMuSWfj/YtAn9YSS0yOsja2N6n3SpP8QYwK6Y0kahl+5GA==";
         };
+        _HHghup9f = {
+            "id" = "HHghup9f";
+            "file" = "aiotbotania-21.1.0.jar";
+            "hash" = "sha512-JSdbncwZyjfMBvz7rbDc0g7VLrCUJc0OOdTjvd9xcPTqER1weQZknk0bFPcj40/8navYuiAZncnJYznyYEAV/w==";
+        };
     in {
         "3Rouvlj1" = _3Rouvlj1;
         "imLtfA4H" = _imLtfA4H;
@@ -374,6 +379,7 @@ let
         "cjprVBKN" = _cjprVBKN;
         "6uTpjHc9" = _6uTpjHc9;
         "NIprzMla" = _NIprzMla;
+        "HHghup9f" = _HHghup9f;
         "forge-1.18.1" = _40Vr3jGs;
         "forge-1.18.2" = _D72qLiks;
         "forge-1.12.2" = _tSqLHens;
@@ -387,6 +393,7 @@ let
         "forge-1.16.3" = _Yogy1Xic;
         "forge-1.16.4" = _1tfL4ZrX;
         "neoforge-1.20.1" = _NIprzMla;
+        "neoforge-1.21.1" = _HHghup9f;
         "pkg-1.18.1-2.0.0" = _3Rouvlj1;
         "pkg-1.18.1-2.0.1" = _imLtfA4H;
         "pkg-1.18.1-2.0.2" = _40Vr3jGs;
@@ -449,7 +456,8 @@ let
         "pkg-1.20.1-4.0.6" = _cjprVBKN;
         "pkg-1.20.1-4.0.7" = _6uTpjHc9;
         "pkg-1.20.1-4.0.8" = _NIprzMla;
-        "default" = _NIprzMla;
+        "pkg-21.1.0" = _HHghup9f;
+        "default" = _HHghup9f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aiot-botania";

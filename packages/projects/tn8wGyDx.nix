@@ -111,6 +111,11 @@ let
             "file" = "rubinated_nether-2.0.1b.jar";
             "hash" = "sha512-P/OSTauDvCJin9GhrKtxAKioZDNRVttWT/Utr42Xrr8jESQM6TqTaiRXj6iyrcSBIBj8KDV4Wf5y9riN8rOTcQ==";
         };
+        _j7CYQMb5 = {
+            "id" = "j7CYQMb5";
+            "file" = "rubinated_nether-3.0.0.jar";
+            "hash" = "sha512-ul63y+fbHYZP2YhCwVSa6rx3MWG8SZFWI/7VTUmlnIPhbDdLhub58lmIPgPX+XGec9G1PuTtHoi7FE5YraWdvg==";
+        };
     in {
         "aJ17Soxw" = _aJ17Soxw;
         "KXEpkW4A" = _KXEpkW4A;
@@ -134,9 +139,10 @@ let
         "vMUKTywd" = _vMUKTywd;
         "ePgszCRh" = _ePgszCRh;
         "f1IkGJr2" = _f1IkGJr2;
+        "j7CYQMb5" = _j7CYQMb5;
         "forge-1.20.1" = _gjwwa1xm;
         "neoforge-1.20.1" = _gjwwa1xm;
-        "neoforge-1.21.1" = _f1IkGJr2;
+        "neoforge-1.21.1" = _j7CYQMb5;
         "fabric-1.20.1" = _6Yva3eJL;
         "quilt-1.20.1" = _6Yva3eJL;
         "pkg-1.0.1-1.20.1" = _aJ17Soxw;
@@ -155,7 +161,8 @@ let
         "pkg-2.0.0" = _vMUKTywd;
         "pkg-2.0.1" = _ePgszCRh;
         "pkg-2.0.1b" = _f1IkGJr2;
-        "default" = _f1IkGJr2;
+        "pkg-3.0.0" = _j7CYQMb5;
+        "default" = _j7CYQMb5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rubinated-nether";

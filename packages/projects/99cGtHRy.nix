@@ -106,6 +106,11 @@ let
             "file" = "EclipseUI-neoforge-1.0.5-neoforge-1.21.1.jar";
             "hash" = "sha512-2FT7jbTXIyZzqo1+F19cOr0HE5L76QqbSKKaAroZmZTEIk9/Zx0E/ln3OZYu/57WHMhyNk35fCz2izwT4sJvsA==";
         };
+        _xPE6TCR0 = {
+            "id" = "xPE6TCR0";
+            "file" = "EclipseUI-fabric-1.0.5-fabric-26.4-rc-1.jar";
+            "hash" = "sha512-3UJItZHKZ5IWjFM1Te2S4+Zau6EBYElxBrOe/tVawxRcdRoihxxNSXUd4jKDyg1C+9X5xT3aFWE/HG+cLpp56A==";
+        };
     in {
         "KUUodpwz" = _KUUodpwz;
         "TxmPArZV" = _TxmPArZV;
@@ -128,6 +133,7 @@ let
         "7KqCR55g" = _7KqCR55g;
         "wrfda0YI" = _wrfda0YI;
         "z73ovNwy" = _z73ovNwy;
+        "xPE6TCR0" = _xPE6TCR0;
         "fabric-1.21.11" = _KUUodpwz;
         "fabric-26.1" = _gh05XE4Y;
         "fabric-26.1.1" = _gh05XE4Y;
@@ -149,6 +155,7 @@ let
         "fabric-26.4-snapshot-3" = _G2DdNUiJ;
         "fabric-26.4-snapshot-6" = _7KqCR55g;
         "fabric-1.21.1" = _wrfda0YI;
+        "fabric-26.4-rc-1" = _xPE6TCR0;
         "neoforge-1.21.11" = _TxmPArZV;
         "neoforge-26.1" = _BnyvBfTX;
         "neoforge-26.1.1" = _BnyvBfTX;
@@ -173,7 +180,8 @@ let
         "pkg-1.0.5+mc26.4-snapshot-6-fabric" = _7KqCR55g;
         "pkg-1.0.5+mc1.21.1-fabric" = _wrfda0YI;
         "pkg-1.0.5+mc1.21.1-neoforge" = _z73ovNwy;
-        "default" = _z73ovNwy;
+        "pkg-1.0.5+mc26.4-rc-1-fabric" = _xPE6TCR0;
+        "default" = _xPE6TCR0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eclipseui";

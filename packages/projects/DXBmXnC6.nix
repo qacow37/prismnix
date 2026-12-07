@@ -131,6 +131,26 @@ let
             "file" = "Elemental-Reactions-Forge-1.20.1-1.8.1.jar";
             "hash" = "sha512-ICzNVjKjMqjw5PHCBynSIPBb3IILINlkVnne3aeX3yaQelF+2wJI/inPz9t4nu2k4/Q3kC7kKvS1bdr8wCb5oA==";
         };
+        _d8ZfbRDZ = {
+            "id" = "d8ZfbRDZ";
+            "file" = "Elemental-Reactions-Forge-1.20.1-1.8.2.jar";
+            "hash" = "sha512-YamYd6dX2lWl+uKtzqzBFIntg+unJaX4z8BEgzPSMEipt3HP6mpxNADxqZtAUNmHzcMhcjlknUGK61uBWwdoYA==";
+        };
+        _sz89FDye = {
+            "id" = "sz89FDye";
+            "file" = "Elemental-Reactions-NeoForge-1.21.1-2.2.2.jar";
+            "hash" = "sha512-FBaE47jhsykpESG4F8w/dCxVZDsO04DnOlpxzE5w1AD8woYWKj3Ay4DeYFVwt18YLbej/jisUKckur92FaP9lA==";
+        };
+        _zgq1qbUs = {
+            "id" = "zgq1qbUs";
+            "file" = "Elemental-Reactions-NeoForge-3.2.2-26.2.jar";
+            "hash" = "sha512-zkX7P6oR8rZyF/7JRvLg1mGBgTmXFy1D7Q24fsAEG7VLgyXYaoLlf/jfnmHIwRamkQZCdUJxzQXSPsj6nBd5AQ==";
+        };
+        _6BHrRitz = {
+            "id" = "6BHrRitz";
+            "file" = "Elemental-Reactions-NeoForge-4.2.2-26.3.jar";
+            "hash" = "sha512-/33br4/1OfYcYxcr3QwhPUbSfQ9Qo+XJa8GKbJUhM5IpcEkHEEOFMC3Ypf/6i4Ol0n83W8kjHvlwQfwqBLA8iA==";
+        };
     in {
         "HDb1F8xD" = _HDb1F8xD;
         "ZZ3pr9FC" = _ZZ3pr9FC;
@@ -158,10 +178,14 @@ let
         "PuImIsVj" = _PuImIsVj;
         "iaPcapz7" = _iaPcapz7;
         "sqcTrQFq" = _sqcTrQFq;
-        "forge-1.20.1" = _sqcTrQFq;
-        "neoforge-1.21.1" = _iaPcapz7;
-        "neoforge-26.2" = _PuImIsVj;
-        "neoforge-26.3" = _fAn6lsLQ;
+        "d8ZfbRDZ" = _d8ZfbRDZ;
+        "sz89FDye" = _sz89FDye;
+        "zgq1qbUs" = _zgq1qbUs;
+        "6BHrRitz" = _6BHrRitz;
+        "forge-1.20.1" = _d8ZfbRDZ;
+        "neoforge-1.21.1" = _sz89FDye;
+        "neoforge-26.2" = _zgq1qbUs;
+        "neoforge-26.3" = _6BHrRitz;
         "pkg-1.1.0" = _HDb1F8xD;
         "pkg-1.3.0" = _ZZ3pr9FC;
         "pkg-1.4.0" = _cdP3dc2E;
@@ -188,7 +212,11 @@ let
         "pkg-3.2.0" = _PuImIsVj;
         "pkg-2.2.0" = _iaPcapz7;
         "pkg-1.8.1" = _sqcTrQFq;
-        "default" = _sqcTrQFq;
+        "pkg-1.8.2" = _d8ZfbRDZ;
+        "pkg-2.2.2" = _sz89FDye;
+        "pkg-3.2.2" = _zgq1qbUs;
+        "pkg-4.2.2" = _6BHrRitz;
+        "default" = _6BHrRitz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elementalcraft-reactions";

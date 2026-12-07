@@ -386,6 +386,56 @@ let
             "file" = "redstonetools-4.0.3+26.3.jar";
             "hash" = "sha512-BYo0WtICOxu4iILRPZCeBrKA1GpLUobvhDz1fsgV1Ary0hLm+vbskToYsxmgoFphxqNooL1mVxyWEWJvNTbFzQ==";
         };
+        _o0TiGDYi = {
+            "id" = "o0TiGDYi";
+            "file" = "redstonetools-4.0.4+1.21.10.jar";
+            "hash" = "sha512-4SvOoEUVl+yh3m2O8jEmvAngl+Jjod3g8yWZBtbthhjIat7UAhmfhfMlvQXlvAW8UDHQwwlR89h5PjYOONuX8w==";
+        };
+        _IrOyJspj = {
+            "id" = "IrOyJspj";
+            "file" = "redstonetools-4.0.4+1.21.11.jar";
+            "hash" = "sha512-tEAbjXfW716PF6JU8q9OvRgXybRspX53bfMKXF7Gnb48k6+9EgLsMxIrHY9MsYFWCyZ+XOJBkruYLMOupZeTWw==";
+        };
+        _9HoN6yNt = {
+            "id" = "9HoN6yNt";
+            "file" = "redstonetools-4.0.4+1.21.4.jar";
+            "hash" = "sha512-rayFwlGtHFiduC3cSjHXbWNJ5IFCbEPs2FCzQXZimGx19jIwBwBBCWloUpvmFpCz/iLWrRYuyNMcS4HuEeeg+g==";
+        };
+        _qb3xo4Dk = {
+            "id" = "qb3xo4Dk";
+            "file" = "redstonetools-4.0.4+1.21.5.jar";
+            "hash" = "sha512-Et2cfsZLuhxVk2TqL+fLCBxNl+A6elHLRB8ooN71KPiul5LIUo0rk4IFqUeKtsimvwt30H5V5iU+4QsTvdQdJg==";
+        };
+        _BnnCkyvC = {
+            "id" = "BnnCkyvC";
+            "file" = "redstonetools-4.0.4+1.21.8.jar";
+            "hash" = "sha512-b2ANGYqZ3ZMLN6MNMWV431sjQbUFXCu2fzugiF1FDcOZNhNBITXVsOQ9U/9nLO60+jDdD3WOFZCXjwEem7kKow==";
+        };
+        _qxo2LTD2 = {
+            "id" = "qxo2LTD2";
+            "file" = "redstonetools-4.0.4+1.21.8-paper.jar";
+            "hash" = "sha512-p+IjcOhJWwxvxbYNrmjhmOKXHm4e4EdGD6xrYjbNy2wU8zNVpyIPP8qzMOj54qfim36YdWSxeZYGJ+h5nOxBSQ==";
+        };
+        _VNBZcYOp = {
+            "id" = "VNBZcYOp";
+            "file" = "redstonetools-4.0.4+26.1.2.jar";
+            "hash" = "sha512-NlPVegJC3yEGg10/UQ9wG5/yVI0ghuC8NnRsZJiH8nqv+DugiCRIZVCwkTnecw4MDjVNmMndzuuwHHjcnd3EmA==";
+        };
+        _N3TKJKMv = {
+            "id" = "N3TKJKMv";
+            "file" = "redstonetools-4.0.4+26.1.2-paper.jar";
+            "hash" = "sha512-sHG6q0F+CYo6N0huBdCkmgFg+BdujOekay9XlrVw/CKPKvOFRkbCg19t097Kgu6lDc4DC4FFFxO3EhQhMNdkUQ==";
+        };
+        _a3OfY2pr = {
+            "id" = "a3OfY2pr";
+            "file" = "redstonetools-4.0.4+26.2.jar";
+            "hash" = "sha512-6n560LFGI7uNA+gahJ9cQTNAL9m4GAOoUv3GOE3wUBFjMwmNCWapCxbraqAiI+vWXN1oPGp9Xhf4SJ1BeWKKLQ==";
+        };
+        _FfiVPGg7 = {
+            "id" = "FfiVPGg7";
+            "file" = "redstonetools-4.0.4+26.3.jar";
+            "hash" = "sha512-nn19JvTh7aPRZfqBYPPD2d4Eeq1zePjTr74SIJS7mgHrbO08Rxpsa9OVuhffA1ZP+f0S0Ca09i2oi5m0BFlstg==";
+        };
     in {
         "iuqBUWsK" = _iuqBUWsK;
         "1LWIkYqu" = _1LWIkYqu;
@@ -464,19 +514,29 @@ let
         "HsPINLdr" = _HsPINLdr;
         "HDcJ8z6U" = _HDcJ8z6U;
         "Qr9ReFxc" = _Qr9ReFxc;
+        "o0TiGDYi" = _o0TiGDYi;
+        "IrOyJspj" = _IrOyJspj;
+        "9HoN6yNt" = _9HoN6yNt;
+        "qb3xo4Dk" = _qb3xo4Dk;
+        "BnnCkyvC" = _BnnCkyvC;
+        "qxo2LTD2" = _qxo2LTD2;
+        "VNBZcYOp" = _VNBZcYOp;
+        "N3TKJKMv" = _N3TKJKMv;
+        "a3OfY2pr" = _a3OfY2pr;
+        "FfiVPGg7" = _FfiVPGg7;
         "fabric-1.18.2" = _rRyfxQv9;
-        "fabric-1.21.4" = _E7Qq0g0M;
-        "fabric-1.21.5" = _LZndVwBi;
+        "fabric-1.21.4" = _9HoN6yNt;
+        "fabric-1.21.5" = _qb3xo4Dk;
         "fabric-1.21.6" = _DZGCiBsn;
         "fabric-1.21.7" = _DZGCiBsn;
-        "fabric-1.21.8" = _o4yAOYEW;
-        "fabric-1.21.10" = _9L1HvVPf;
-        "fabric-1.21.11" = _J6Fcfc95;
-        "fabric-26.1.2" = _Te00wEHY;
-        "fabric-26.2" = _HDcJ8z6U;
-        "fabric-26.3" = _Qr9ReFxc;
-        "paper-1.21.8" = _J3pKwB2E;
-        "paper-26.1.2" = _HsPINLdr;
+        "fabric-1.21.8" = _BnnCkyvC;
+        "fabric-1.21.10" = _o0TiGDYi;
+        "fabric-1.21.11" = _IrOyJspj;
+        "fabric-26.1.2" = _VNBZcYOp;
+        "fabric-26.2" = _a3OfY2pr;
+        "fabric-26.3" = _FfiVPGg7;
+        "paper-1.21.8" = _qxo2LTD2;
+        "paper-26.1.2" = _N3TKJKMv;
         "pkg-1.18.2-1.0.0" = _iuqBUWsK;
         "pkg-1.18.2-1.0.1" = _1LWIkYqu;
         "pkg-1.18.2-1.0.2" = _gbYxDmgF;
@@ -554,7 +614,17 @@ let
         "pkg-4.0.3+26.1.2-paper" = _HsPINLdr;
         "pkg-4.0.3+26.2" = _HDcJ8z6U;
         "pkg-4.0.3+26.3" = _Qr9ReFxc;
-        "default" = _Qr9ReFxc;
+        "pkg-4.0.4+1.21.10" = _o0TiGDYi;
+        "pkg-4.0.4+1.21.11" = _IrOyJspj;
+        "pkg-4.0.4+1.21.4" = _9HoN6yNt;
+        "pkg-4.0.4+1.21.5" = _qb3xo4Dk;
+        "pkg-4.0.4+1.21.8" = _BnnCkyvC;
+        "pkg-4.0.4+1.21.8-paper" = _qxo2LTD2;
+        "pkg-4.0.4+26.1.2" = _VNBZcYOp;
+        "pkg-4.0.4+26.1.2-paper" = _N3TKJKMv;
+        "pkg-4.0.4+26.2" = _a3OfY2pr;
+        "pkg-4.0.4+26.3" = _FfiVPGg7;
+        "default" = _FfiVPGg7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "redstone-tools";

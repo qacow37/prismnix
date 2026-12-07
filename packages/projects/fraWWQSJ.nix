@@ -256,6 +256,16 @@ let
             "file" = "CaribouStonks-1.3.0+26.3.jar";
             "hash" = "sha512-VFIMHx7ToGnrowoUbfkaOn5rPeS7rka1YC8NE9ZutKBhJTApIX4DhEsScEdHrxHfBnNqdgvGc0aYYM3J19BDDQ==";
         };
+        _xYH400Ic = {
+            "id" = "xYH400Ic";
+            "file" = "CaribouStonks-1.3.1+26.2.jar";
+            "hash" = "sha512-nD0rMQ/Sbi1DG5rmWnD0ExCfUckqWAQxnMFDPZD56t2d5Y+uK4k1r94IwyYwWteANHgOQmkOLOj0Wpa9mOB5hg==";
+        };
+        _4vkFHrEf = {
+            "id" = "4vkFHrEf";
+            "file" = "CaribouStonks-1.3.1+26.3.jar";
+            "hash" = "sha512-caszwZJJ1v1GMgtobNMPFfIE2FLrjbpXjfFnAuGOzrqrODOn6mdtojErpm2wNMFguDjQ4fjwHCmtuFToRkcAVg==";
+        };
     in {
         "VsDKA2U4" = _VsDKA2U4;
         "1ToZmNE5" = _1ToZmNE5;
@@ -308,6 +318,8 @@ let
         "V7VlTVed" = _V7VlTVed;
         "t3UXOvm5" = _t3UXOvm5;
         "UcTJzcAC" = _UcTJzcAC;
+        "xYH400Ic" = _xYH400Ic;
+        "4vkFHrEf" = _4vkFHrEf;
         "fabric-1.21.5" = _rZTx9vd4;
         "fabric-1.21.7" = _YkrK25xQ;
         "fabric-1.21.8" = _YkrK25xQ;
@@ -316,8 +328,8 @@ let
         "fabric-26.1" = _tvcRfQCS;
         "fabric-26.1.1" = _tvcRfQCS;
         "fabric-26.1.2" = _tvcRfQCS;
-        "fabric-26.2" = _t3UXOvm5;
-        "fabric-26.3" = _UcTJzcAC;
+        "fabric-26.2" = _xYH400Ic;
+        "fabric-26.3" = _4vkFHrEf;
         "pkg-0.2.0+1.21.5" = _VsDKA2U4;
         "pkg-0.4.1+1.21.5" = _1ToZmNE5;
         "pkg-0.4.2+1.21.5" = _aVm4iKzJ;
@@ -369,7 +381,9 @@ let
         "pkg-1.2.1+26.3" = _V7VlTVed;
         "pkg-1.3.0+26.2" = _t3UXOvm5;
         "pkg-1.3.0+26.3" = _UcTJzcAC;
-        "default" = _UcTJzcAC;
+        "pkg-1.3.1+26.2" = _xYH400Ic;
+        "pkg-1.3.1+26.3" = _4vkFHrEf;
+        "default" = _4vkFHrEf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cariboustonks";

@@ -151,6 +151,26 @@ let
             "file" = "fairylights-neoforge-1.21.1-1.2.3.jar";
             "hash" = "sha512-U9KTFwWVy0XAdCqmOIp5B5nnYMiOcEtV/MPXKRU9kjr/CWNnWjW2cLIrWiAoQkzOeu26olMaIr2mK8roFESHHg==";
         };
+        _CPuGqDH7 = {
+            "id" = "CPuGqDH7";
+            "file" = "fairylights-fabric-1.21.1-1.2.3.jar";
+            "hash" = "sha512-rCnJH3jXAZmN9oC1cKyT8ivdZN6oc6TSbvytdGvBU0TdBgyzlya/F2aAknIjDXwbWj6/mtA8DdcaOFoMBCy2cg==";
+        };
+        _s3uztxzK = {
+            "id" = "s3uztxzK";
+            "file" = "fairylights-neoforge-1.21.1-1.2.4.jar";
+            "hash" = "sha512-+VGBA4I+bB1o/+oWsaJC64CcVxr9PHekwXR97VlVe5PZqsI4y7OueLM5CNqZ/TQUYcog53WbHg4s7RX1dtGoJQ==";
+        };
+        _qKRcXzgl = {
+            "id" = "qKRcXzgl";
+            "file" = "fairylights-fabric-26.1.2-1.2.4.jar";
+            "hash" = "sha512-wtmSWZNhllR8tgTxTLaxOG0Rj8Jt+1xycFTpDznfpxRKJIb1beb5/kId871MWIEWSi2KJ+R8kcrVKUSwKFndJw==";
+        };
+        _NQNKHeW0 = {
+            "id" = "NQNKHeW0";
+            "file" = "fairylights-neoforge-26.1.2-1.2.4.jar";
+            "hash" = "sha512-NjCrEcT2vk1PJF+2RQ8wHKllKG137rZnbGvv7171PnJl0K9dyXsH/SHPyx4NrC8wkq5Z8H59F/EKIrngiZetHg==";
+        };
     in {
         "cwujHqHG" = _cwujHqHG;
         "2ZhQJdP5" = _2ZhQJdP5;
@@ -182,9 +202,15 @@ let
         "ICQIhURw" = _ICQIhURw;
         "OnCgQR7J" = _OnCgQR7J;
         "LQ4yv2U3" = _LQ4yv2U3;
+        "CPuGqDH7" = _CPuGqDH7;
+        "s3uztxzK" = _s3uztxzK;
+        "qKRcXzgl" = _qKRcXzgl;
+        "NQNKHeW0" = _NQNKHeW0;
         "fabric-1.20.1" = _OnCgQR7J;
-        "fabric-1.21.1" = _ICQIhURw;
-        "neoforge-1.21.1" = _LQ4yv2U3;
+        "fabric-1.21.1" = _CPuGqDH7;
+        "fabric-26.1.2" = _qKRcXzgl;
+        "neoforge-1.21.1" = _s3uztxzK;
+        "neoforge-26.1.2" = _NQNKHeW0;
         "pkg-1.0.0_fabric" = _2ZhQJdP5;
         "pkg-1.0.1_fabric" = _wOIilPvC;
         "pkg-1.0.2_fabric" = _y4JUULeZ;
@@ -214,7 +240,11 @@ let
         "pkg-1.2.2+1.21.1_fabric" = _ICQIhURw;
         "pkg-v1.1.5_fabric" = _OnCgQR7J;
         "pkg-1.2.3+1.21.1_neoforge" = _LQ4yv2U3;
-        "default" = _LQ4yv2U3;
+        "pkg-1.2.3+1.21.1_fabric" = _CPuGqDH7;
+        "pkg-1.2.4+1.21.1_neoforge" = _s3uztxzK;
+        "pkg-1.2.4+26.1.2_fabric" = _qKRcXzgl;
+        "pkg-1.2.4+26.1.2_neoforge" = _NQNKHeW0;
+        "default" = _NQNKHeW0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fairy-lights-fabric";

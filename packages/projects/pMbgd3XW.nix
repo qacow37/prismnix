@@ -121,6 +121,61 @@ let
             "file" = "dynamic-glass-forge-26.3-1.4.0.jar";
             "hash" = "sha512-zi75v1f7RtODt6bywhsZYD27MGmsMGGXsO/cvzoLjn3yYB4/0Rc7rQZEWn8vz0QfTplh4Zhpl5GsK5VWqEiYhg==";
         };
+        _9haANDvp = {
+            "id" = "9haANDvp";
+            "file" = "dynamic-glass-neoforge-26.3-1.4.0.jar";
+            "hash" = "sha512-hOf/AScqBz2+O+UU7Q6tsS2lpHtxd6qYWrLJ6twpMI/udQEtBwDae9AntoFqXjcnW3Vzf0ZJYncVoQxax/Hmfw==";
+        };
+        _1ks7slxU = {
+            "id" = "1ks7slxU";
+            "file" = "dynamic-glass-fabric-1.20.1-1.4.0.jar";
+            "hash" = "sha512-6vWo4XvokUYXzKmDuc68h+UOeW5I0cNk5QGd3ZTuAN9rvIdLruzy3/sCAxSs9zXJmLH4frxLZGbL46ncANbUkg==";
+        };
+        _4oqKV1sD = {
+            "id" = "4oqKV1sD";
+            "file" = "dynamic-glass-forge-1.20.1-1.4.0.jar";
+            "hash" = "sha512-S48dmAQn66NJKsecG+XirKWW+cgrMeCqrtc9Tl3/KiC/01KDMdtDw9LiCfrsnxChS9pz5QvWcDxnzvt242Saig==";
+        };
+        _MK6MXCGf = {
+            "id" = "MK6MXCGf";
+            "file" = "dynamic-glass-fabric-1.21.1-1.4.0.jar";
+            "hash" = "sha512-gx3JZgctOhByUITzfpgqY7uwRPSaW1MQ56pyFilC/a4iPBnAQ+9GnBrbDkGkIdUkzB8JlRht9pPYrHlY5yD0cQ==";
+        };
+        _SLhPaXiv = {
+            "id" = "SLhPaXiv";
+            "file" = "dynamic-glass-forge-1.21.1-1.4.0.jar";
+            "hash" = "sha512-co2gi0KLTnbdKlv0g3mbj5BA5pBboo/opV4J8o4Whay/YIM7G9nin1Iink5CW2sYJJZluE17h0l1QNodDS2ZNA==";
+        };
+        _ecb70xVA = {
+            "id" = "ecb70xVA";
+            "file" = "dynamic-glass-neoforge-1.21.1-1.4.0.jar";
+            "hash" = "sha512-Bv1BZZ5tFFVcU5oyTzlYjZMuMUVrWj3VvCMkzQXBzOmyqbx/u00tOskOoZWYXWFNmItaNaHXAm4cFd03GIFyiA==";
+        };
+        _4wEZwmmA = {
+            "id" = "4wEZwmmA";
+            "file" = "dynamic-glass-fabric-26.1.2-1.4.0.jar";
+            "hash" = "sha512-XVSC3Bita6WcoS3RTSa4xPRDK1zTRAhs50gAkGSXh6VAON+K2ym9E8afNwxEeRxy/CvskbiXxNp+K+0AOsrjUw==";
+        };
+        _EvKOJwsh = {
+            "id" = "EvKOJwsh";
+            "file" = "dynamic-glass-neoforge-26.2-1.4.0.jar";
+            "hash" = "sha512-MpTeHPEiXfNB1uPk3agEnOWiUvP8ie+5TeTgvo+Pd/SCXhW/d5OdNM4FGVhCN5qW9EDlTEKmsgwXVwnyan0fSg==";
+        };
+        _QtFgvmm8 = {
+            "id" = "QtFgvmm8";
+            "file" = "dynamic-glass-neoforge-26.1.2-1.4.0.jar";
+            "hash" = "sha512-GwwdqbRTs81bSiajF4lzJW8rQoGtDf87LYb7qd7EiFlGue8+HZeELr2BHfjNVnBWHSG0cQnCywSGC11IovfAKg==";
+        };
+        _KyUsVHde = {
+            "id" = "KyUsVHde";
+            "file" = "dynamic-glass-fabric-26.2-1.4.0.jar";
+            "hash" = "sha512-qxcJFDePMzRj0TjIhiJXIO7ZGa0Jk7XUOH/MI8j48skRghvKl3iAFkAoevO7TTrXCVqzFSI9pUSDd49T+QifAQ==";
+        };
+        _wRqOc2NN = {
+            "id" = "wRqOc2NN";
+            "file" = "dynamic-glass-forge-26.2-1.4.0.jar";
+            "hash" = "sha512-pkrg+4EhP1r+yaupqSqont2Fb8B+QcH1VgbYS2ufPeE+bca0peMa3SUaDEQbuYHRWdYuLKhmzSJrbT9aKRdxbA==";
+        };
     in {
         "3gc5wcEe" = _3gc5wcEe;
         "2ebxrUUT" = _2ebxrUUT;
@@ -146,25 +201,36 @@ let
         "p0jMrYY2" = _p0jMrYY2;
         "jKrXdNn1" = _jKrXdNn1;
         "W3mRlij5" = _W3mRlij5;
-        "fabric-1.20.1" = _OPKFeY4q;
-        "fabric-1.21.1" = _J6YashgY;
-        "fabric-26.1.2" = _9M02VzF4;
-        "fabric-26.2" = _85tm0rKD;
+        "9haANDvp" = _9haANDvp;
+        "1ks7slxU" = _1ks7slxU;
+        "4oqKV1sD" = _4oqKV1sD;
+        "MK6MXCGf" = _MK6MXCGf;
+        "SLhPaXiv" = _SLhPaXiv;
+        "ecb70xVA" = _ecb70xVA;
+        "4wEZwmmA" = _4wEZwmmA;
+        "EvKOJwsh" = _EvKOJwsh;
+        "QtFgvmm8" = _QtFgvmm8;
+        "KyUsVHde" = _KyUsVHde;
+        "wRqOc2NN" = _wRqOc2NN;
+        "fabric-1.20.1" = _1ks7slxU;
+        "fabric-1.21.1" = _MK6MXCGf;
+        "fabric-26.1.2" = _4wEZwmmA;
+        "fabric-26.2" = _KyUsVHde;
         "fabric-26.3" = _jKrXdNn1;
-        "forge-1.20.1" = _n7oM15nM;
-        "forge-1.21.1" = _IcyUbA9l;
-        "forge-26.2" = _gONgTtzr;
+        "forge-1.20.1" = _4oqKV1sD;
+        "forge-1.21.1" = _SLhPaXiv;
+        "forge-26.2" = _wRqOc2NN;
         "forge-26.3" = _W3mRlij5;
-        "neoforge-1.21.1" = _4A4mYata;
-        "neoforge-26.1.2" = _uRBGPd5C;
-        "neoforge-26.2" = _92w7XA6V;
-        "neoforge-26.3" = _p0jMrYY2;
+        "neoforge-1.21.1" = _ecb70xVA;
+        "neoforge-26.1.2" = _QtFgvmm8;
+        "neoforge-26.2" = _EvKOJwsh;
+        "neoforge-26.3" = _9haANDvp;
         "pkg-1.0.0" = _BNjDaWPa;
         "pkg-1.0.1" = _S1Xv9yN5;
         "pkg-1.0.2" = _IUnmvWv6;
         "pkg-1.1.0" = _p0jMrYY2;
-        "pkg-1.4.0" = _W3mRlij5;
-        "default" = _W3mRlij5;
+        "pkg-1.4.0" = _wRqOc2NN;
+        "default" = _wRqOc2NN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamic-glass-heyitstma";

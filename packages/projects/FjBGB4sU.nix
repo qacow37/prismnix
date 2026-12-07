@@ -111,6 +111,11 @@ let
             "file" = "industrialization_overdrive-1.15.2+1.21.1.jar";
             "hash" = "sha512-iAwav0xVJVR3PGTqofBknG8AvseR9gfKwHOahII4jHIoVvKQxku8t4Fa9jZVzofHcGf3nlcAIHefbe1kQMGsrA==";
         };
+        _KJZUwMmh = {
+            "id" = "KJZUwMmh";
+            "file" = "industrialization_overdrive-1.15.3+1.21.1.jar";
+            "hash" = "sha512-PnEKOSwjQ3LiJDrhIdVXcbdDtkSwj9y8zSTTkWwYOj7aQ41udQdaqFZ7O8TloLu3upBP8IObYTcVL2OGXjncBw==";
+        };
     in {
         "paz3WkE8" = _paz3WkE8;
         "LiQ4kAO5" = _LiQ4kAO5;
@@ -134,8 +139,9 @@ let
         "3htT68Cs" = _3htT68Cs;
         "lnT5n7e5" = _lnT5n7e5;
         "MYHZITrQ" = _MYHZITrQ;
+        "KJZUwMmh" = _KJZUwMmh;
         "neoforge-1.21" = _LiQ4kAO5;
-        "neoforge-1.21.1" = _MYHZITrQ;
+        "neoforge-1.21.1" = _KJZUwMmh;
         "pkg-1.0.0+1.21" = _paz3WkE8;
         "pkg-1.1.0+1.21" = _LiQ4kAO5;
         "pkg-1.2.0+1.21.1" = _yPILOn1C;
@@ -158,7 +164,8 @@ let
         "pkg-1.15.0+1.21.1" = _3htT68Cs;
         "pkg-1.15.1+1.21.1" = _lnT5n7e5;
         "pkg-1.15.2+1.21.1" = _MYHZITrQ;
-        "default" = _MYHZITrQ;
+        "pkg-1.15.3+1.21.1" = _KJZUwMmh;
+        "default" = _KJZUwMmh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "industrialization-overdrive";

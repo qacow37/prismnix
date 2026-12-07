@@ -41,6 +41,11 @@ let
             "file" = "RotP-Extra-Stands-1.1.0d.jar";
             "hash" = "sha512-hYwnD67kSBS1XlESjoT3f/REtIu7idZ9WMx7BIZpLVY11godCFl+BzysnylJRVFDduOYTZHvSomV6a16Ark3Kg==";
         };
+        _VZXAWQxC = {
+            "id" = "VZXAWQxC";
+            "file" = "RotP-Extra-Stands-1.2.0.jar";
+            "hash" = "sha512-K0fdoB6iwadRr4YyAWBFAZvr6JpwCOSx5YGOWwgPc3c8Exe8kQIAAQ21FMcXQWOATu/U/QIUkvrFvXCUHigWow==";
+        };
     in {
         "EmBGT03r" = _EmBGT03r;
         "eOQ5rpPL" = _eOQ5rpPL;
@@ -50,7 +55,8 @@ let
         "k2Vp58SF" = _k2Vp58SF;
         "JS5XmFlh" = _JS5XmFlh;
         "v4ImzjXl" = _v4ImzjXl;
-        "forge-1.16.5" = _v4ImzjXl;
+        "VZXAWQxC" = _VZXAWQxC;
+        "forge-1.16.5" = _VZXAWQxC;
         "pkg-1.0.0" = _EmBGT03r;
         "pkg-1.0.1" = _eOQ5rpPL;
         "pkg-1.0.1b" = _1JPvvQNJ;
@@ -59,7 +65,8 @@ let
         "pkg-1.1.0b" = _k2Vp58SF;
         "pkg-1.1.0c" = _JS5XmFlh;
         "pkg-1.1.0d" = _v4ImzjXl;
-        "default" = _v4ImzjXl;
+        "pkg-1.2.0" = _VZXAWQxC;
+        "default" = _VZXAWQxC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ripples-of-the-past-extra-stands-addon";

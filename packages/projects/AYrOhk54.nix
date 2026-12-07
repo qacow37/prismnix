@@ -16,18 +16,26 @@ let
             "file" = "bunk-beds-1.0.4+1.21.11.jar";
             "hash" = "sha512-bGEAoxKTZYRPuB2QX9XNikVk6Qjaey+LDXNH+Lz5vTuwzvHnfb0eauKnL2agxWZuTuqcZRg50x7aS14WLNQhZA==";
         };
+        _wgn0xOQZ = {
+            "id" = "wgn0xOQZ";
+            "file" = "bunk-beds-1.1.0.jar";
+            "hash" = "sha512-hFDfjzBmDWF4wKPVzLNGseYsqSxWwP8LmvdxGUS9xTiork9XwAe00asBEc6tJXkIb4j3xsOz0cG7ZU9ZM9qgMQ==";
+        };
     in {
         "v6LTIhu3" = _v6LTIhu3;
         "YBNZDZSV" = _YBNZDZSV;
         "szl9QBJB" = _szl9QBJB;
+        "wgn0xOQZ" = _wgn0xOQZ;
         "fabric-1.20" = _v6LTIhu3;
         "fabric-1.20.1" = _v6LTIhu3;
         "fabric-1.20.4" = _YBNZDZSV;
         "fabric-1.21.11" = _szl9QBJB;
+        "fabric-26.3" = _wgn0xOQZ;
         "pkg-1.0.0" = _v6LTIhu3;
         "pkg-1.0.1" = _YBNZDZSV;
         "pkg-1.0.4" = _szl9QBJB;
-        "default" = _szl9QBJB;
+        "pkg-1.1.0" = _wgn0xOQZ;
+        "default" = _wgn0xOQZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bunk-beds";

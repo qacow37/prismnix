@@ -646,6 +646,21 @@ let
             "file" = "litematica-printer-Hana-r1.jar";
             "hash" = "sha512-uaFo0i+T8BMGaQSJUQp4+TCvQXQAQOdte+T3TfFyqK7by1ah79Nx8rFgUi9zrDBtWVdMTSOMK9/Y7irpBgrfEA==";
         };
+        _jcDqS6RS = {
+            "id" = "jcDqS6RS";
+            "file" = "litematica-printer-dev4-forgejo.jar";
+            "hash" = "sha512-YPWlEY10MRoIhQ08/n0IDihzA1YeWTBOelhw2n/O794IPzxbL8s72xpn+nqOBACYlwAtCiaL6r+MbZ2SF513BQ==";
+        };
+        _Ja09bQJD = {
+            "id" = "Ja09bQJD";
+            "file" = "Litematica-Printer-Hana-RC8.jar";
+            "hash" = "sha512-F6wlGtmC1pCH2QG1dDzlSn8tCaDhO67nqTXER5ymWTjpxOHMKhPQ4iD8cv/DxTcknf5mONoeLKFb7zetcJSdrA==";
+        };
+        _p70r56Yk = {
+            "id" = "p70r56Yk";
+            "file" = "Litematica-Printer-Hana-RC10.jar";
+            "hash" = "sha512-3t4lswPvg4lg/VtkooD+FWtTZ2ynPsaaGnGjqtJn4wLWYmOH+LiJL3tlcuPgcetFgvZTiLp+3QqfAC95u9W3Ig==";
+        };
     in {
         "iM0YFug1" = _iM0YFug1;
         "jcUSgzrI" = _jcUSgzrI;
@@ -776,6 +791,9 @@ let
         "4cYl17K3" = _4cYl17K3;
         "pv7UumMY" = _pv7UumMY;
         "7m0QAsFP" = _7m0QAsFP;
+        "jcDqS6RS" = _jcDqS6RS;
+        "Ja09bQJD" = _Ja09bQJD;
+        "p70r56Yk" = _p70r56Yk;
         "fabric-1.18.2" = _RFucyDlp;
         "fabric-1.19.4" = _RFucyDlp;
         "fabric-1.20.1" = _RFucyDlp;
@@ -793,12 +811,12 @@ let
         "fabric-1.21.8" = _RFucyDlp;
         "fabric-1.21.9" = _RFucyDlp;
         "fabric-1.21.10" = _RFucyDlp;
-        "fabric-1.21.11" = _7m0QAsFP;
-        "fabric-26.1" = _7m0QAsFP;
-        "fabric-26.1.1" = _7m0QAsFP;
-        "fabric-26.1.2" = _7m0QAsFP;
-        "fabric-26.2" = _7m0QAsFP;
-        "fabric-26.3" = _7m0QAsFP;
+        "fabric-1.21.11" = _p70r56Yk;
+        "fabric-26.1" = _p70r56Yk;
+        "fabric-26.1.1" = _p70r56Yk;
+        "fabric-26.1.2" = _p70r56Yk;
+        "fabric-26.2" = _p70r56Yk;
+        "fabric-26.3" = _p70r56Yk;
         "pkg-0.7.2.1-Hana-dev348" = _iM0YFug1;
         "pkg-0.7.2.1-Hana-beta21" = _jcUSgzrI;
         "pkg-0.7.2.1-Hana-dev377" = _QyyT6C7K;
@@ -928,7 +946,10 @@ let
         "pkg-Hana-Dev528" = _4cYl17K3;
         "pkg-Hana-Dev529" = _pv7UumMY;
         "pkg-Hana-r1" = _7m0QAsFP;
-        "default" = _7m0QAsFP;
+        "pkg-Hana-Dev4-forgejo" = _jcDqS6RS;
+        "pkg-Hana-RC8" = _Ja09bQJD;
+        "pkg-Hana-RC10" = _p70r56Yk;
+        "default" = _p70r56Yk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematica-printer-hana";

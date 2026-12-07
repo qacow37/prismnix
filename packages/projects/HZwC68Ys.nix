@@ -36,6 +36,31 @@ let
             "file" = "mebahel-elder-scrolls-core-1.4.5-fabric-1.20.1.jar";
             "hash" = "sha512-F54v0sJDTS8Gvm34jMYcv1PQDnbTs0Mf0NLBtuhkTkkUj4yq01ebEiD4Z+HqJKkWtdahAOocnKn1MIVu+MUIaA==";
         };
+        _z2GxEe8J = {
+            "id" = "z2GxEe8J";
+            "file" = "mebahel-elder-scrolls-core-1.4.6-fabric-1.20.1.jar";
+            "hash" = "sha512-0b4PXE6ZKs971uVOkAwMDylQbKwjrZt/7LejAJPxK5JMTJZotZQXtGE8/gepgy5sz+C+MRgsEEEy2xvJwsqsVQ==";
+        };
+        _v2oTaNPy = {
+            "id" = "v2oTaNPy";
+            "file" = "mebahel-elder-scrolls-core-1.4.6-fabric-1.21.1.jar";
+            "hash" = "sha512-5r3QoG9NpF07oA/sDcrpHbgJXh0hUYcyU6wBn78d1QGcZdkJfmpZ/zCa0srOT7WJ7ofVG0Jwy9aSRhH0fbvdZg==";
+        };
+        _xYuVViZj = {
+            "id" = "xYuVViZj";
+            "file" = "mebahel-elder-scrolls-core-1.4.6-forge-1.20.1.jar";
+            "hash" = "sha512-ubQMNqSHtPRiFSmWKs6V9sP1hFplAXkpOo7ksi4+c0B/eO0zt+INYnTVodtDnQ7vw/H5huk9ZIYN0YYf0maPjg==";
+        };
+        _R6U3z39J = {
+            "id" = "R6U3z39J";
+            "file" = "mebahel-elder-scrolls-core-1.4.6-forge-1.21.1.jar";
+            "hash" = "sha512-jjW+tRZz0y25h5ZuQC8Y1Dz53FvlrfWnndttVrtgGIXBNfcgyCgMbNZf7zCvY4xTqlxROo3gFm3q/IO+GWl0xQ==";
+        };
+        _ef3JJiHS = {
+            "id" = "ef3JJiHS";
+            "file" = "mebahel-elder-scrolls-core-1.4.6-neoforge-1.21.1.jar";
+            "hash" = "sha512-l1n9Huh17AxuUxKkClaA+cLP9JYUPRmIyz5ThG+cmEnS6wjHsr1ezrhbNG/zI+BlE5VvE6iA8oUOWRw0NomBfw==";
+        };
     in {
         "OJukkRU6" = _OJukkRU6;
         "BfsAgTZx" = _BfsAgTZx;
@@ -44,20 +69,25 @@ let
         "EB0nNwcq" = _EB0nNwcq;
         "sMUPxDVj" = _sMUPxDVj;
         "IeHWeZQs" = _IeHWeZQs;
-        "fabric-1.20" = _IeHWeZQs;
-        "fabric-1.20.1" = _IeHWeZQs;
-        "fabric-1.21" = _sMUPxDVj;
-        "fabric-1.21.1" = _sMUPxDVj;
-        "quilt-1.20" = _IeHWeZQs;
-        "quilt-1.20.1" = _IeHWeZQs;
-        "quilt-1.21" = _sMUPxDVj;
-        "quilt-1.21.1" = _sMUPxDVj;
-        "forge-1.21" = _sMUPxDVj;
-        "forge-1.21.1" = _sMUPxDVj;
-        "forge-1.20" = _IeHWeZQs;
-        "forge-1.20.1" = _IeHWeZQs;
-        "neoforge-1.21" = _sMUPxDVj;
-        "neoforge-1.21.1" = _sMUPxDVj;
+        "z2GxEe8J" = _z2GxEe8J;
+        "v2oTaNPy" = _v2oTaNPy;
+        "xYuVViZj" = _xYuVViZj;
+        "R6U3z39J" = _R6U3z39J;
+        "ef3JJiHS" = _ef3JJiHS;
+        "fabric-1.20" = _z2GxEe8J;
+        "fabric-1.20.1" = _z2GxEe8J;
+        "fabric-1.21" = _v2oTaNPy;
+        "fabric-1.21.1" = _v2oTaNPy;
+        "quilt-1.20" = _z2GxEe8J;
+        "quilt-1.20.1" = _z2GxEe8J;
+        "quilt-1.21" = _v2oTaNPy;
+        "quilt-1.21.1" = _v2oTaNPy;
+        "forge-1.21" = _R6U3z39J;
+        "forge-1.21.1" = _R6U3z39J;
+        "forge-1.20" = _xYuVViZj;
+        "forge-1.20.1" = _xYuVViZj;
+        "neoforge-1.21" = _ef3JJiHS;
+        "neoforge-1.21.1" = _ef3JJiHS;
         "neoforge-1.20" = _IeHWeZQs;
         "neoforge-1.20.1" = _IeHWeZQs;
         "pkg-1.0.4-fabric-1.20.1" = _OJukkRU6;
@@ -67,7 +97,12 @@ let
         "pkg-1.4.0-fabric-1.20.1" = _EB0nNwcq;
         "pkg-1.4.5-fabric-1.21.1" = _sMUPxDVj;
         "pkg-1.4.5-fabric-1.20.1" = _IeHWeZQs;
-        "default" = _IeHWeZQs;
+        "pkg-1.4.6-fabric-1.20.1" = _z2GxEe8J;
+        "pkg-1.4.6-fabric-1.21.1" = _v2oTaNPy;
+        "pkg-1.4.6-forge-1.20.1" = _xYuVViZj;
+        "pkg-1.4.6-forge-1.21.1" = _R6U3z39J;
+        "pkg-1.4.6-neoforge-1.21.1" = _ef3JJiHS;
+        "default" = _ef3JJiHS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mebahels-elder-scrolls-core";

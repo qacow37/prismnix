@@ -96,6 +96,11 @@ let
             "file" = "handytrader-2.4.0.jar";
             "hash" = "sha512-tV9b/ydSRENeqJfP7AyUrCVHq7kKcnh2MLvTxfbAy78Cnyy+23CvoRGRuPm4VhztXl47ZUzF87n81EO1N+jTrg==";
         };
+        _mxxys3Q7 = {
+            "id" = "mxxys3Q7";
+            "file" = "handytrader-2.5.0-beta.1.jar";
+            "hash" = "sha512-FBdgU0Owr9bNrVX9GWs78WX2ibH9hwBsXiLEV8lfChqAIvLU3+xY/hSNXtlfhZzD3eOzZfQcVs+KWZ9tJQPgwQ==";
+        };
     in {
         "6kz0MC3g" = _6kz0MC3g;
         "Q5GliDjO" = _Q5GliDjO;
@@ -116,6 +121,7 @@ let
         "M6aeygKp" = _M6aeygKp;
         "NWeRbWo9" = _NWeRbWo9;
         "3FQOfua8" = _3FQOfua8;
+        "mxxys3Q7" = _mxxys3Q7;
         "fabric-1.21.11" = _Q5GliDjO;
         "fabric-26.1-rc-1" = _eprU8YOE;
         "fabric-26.1-rc-3" = _WiKMOX7M;
@@ -128,6 +134,7 @@ let
         "fabric-26.2" = _M6aeygKp;
         "fabric-26.3-snapshot-1" = _NWeRbWo9;
         "fabric-26.3" = _3FQOfua8;
+        "fabric-26.4-rc-1" = _mxxys3Q7;
         "pkg-1.0.0" = _6kz0MC3g;
         "pkg-1.0.1" = _Q5GliDjO;
         "pkg-2.0.0-beta.1" = _eprU8YOE;
@@ -147,7 +154,8 @@ let
         "pkg-2.3.0" = _M6aeygKp;
         "pkg-2.3.0-beta.2" = _NWeRbWo9;
         "pkg-2.4.0" = _3FQOfua8;
-        "default" = _3FQOfua8;
+        "pkg-2.5.0-beta.1" = _mxxys3Q7;
+        "default" = _mxxys3Q7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "handy-trader";

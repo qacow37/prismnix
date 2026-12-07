@@ -51,6 +51,11 @@ let
             "file" = "doublejumpboost-1.1.3+26.1.jar";
             "hash" = "sha512-rmKrYNcHT8rgZd9aUBgA+1sw797M8qzRiaFFhdQs8b/acjuQNhg93LlwCaJb8nBxBrkGvUkAppA265A6dnGLFw==";
         };
+        _r32CZ84X = {
+            "id" = "r32CZ84X";
+            "file" = "doublejumpboost-1.1.4+26.1.2.jar";
+            "hash" = "sha512-lYb4U/8u4/Q3r0y4jbK4+MDX+7DtVW6XHA0onAXkbNbWIL8FHwIJfSFzjrgFzCNWnbProJhyLuYoEbbLDnmiAw==";
+        };
     in {
         "soZHBh78" = _soZHBh78;
         "2adhn3PJ" = _2adhn3PJ;
@@ -62,6 +67,7 @@ let
         "qPbQd8WM" = _qPbQd8WM;
         "RZepCgKr" = _RZepCgKr;
         "Jm80gSd7" = _Jm80gSd7;
+        "r32CZ84X" = _r32CZ84X;
         "fabric-1.21.1" = _RZepCgKr;
         "fabric-1.21.5" = _hOEEGTov;
         "fabric-1.21.6" = _jTYbBWea;
@@ -70,10 +76,12 @@ let
         "fabric-1.21.9" = _qPbQd8WM;
         "fabric-1.21.10" = _qPbQd8WM;
         "fabric-1.21.11" = _qPbQd8WM;
-        "fabric-26.1" = _Jm80gSd7;
-        "fabric-26.1.1" = _Jm80gSd7;
-        "fabric-26.1.2" = _Jm80gSd7;
-        "fabric-26.2" = _Jm80gSd7;
+        "fabric-26.1" = _r32CZ84X;
+        "fabric-26.1.1" = _r32CZ84X;
+        "fabric-26.1.2" = _r32CZ84X;
+        "fabric-26.2" = _r32CZ84X;
+        "fabric-26.3" = _r32CZ84X;
+        "fabric-26.4-rc-1" = _r32CZ84X;
         "pkg-1.0.0" = _soZHBh78;
         "pkg-1.1.0" = _2adhn3PJ;
         "pkg-1.1.0+mc1.21.5" = _hOEEGTov;
@@ -84,7 +92,8 @@ let
         "pkg-1.1.3+mc1.21.11" = _qPbQd8WM;
         "pkg-1.1.3+mc1.21.1" = _RZepCgKr;
         "pkg-1.1.3+26.1" = _Jm80gSd7;
-        "default" = _Jm80gSd7;
+        "pkg-1.1.4+26.1.2" = _r32CZ84X;
+        "default" = _r32CZ84X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "double-jump-boost";
