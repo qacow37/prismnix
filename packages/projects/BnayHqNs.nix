@@ -41,6 +41,11 @@ let
             "file" = "Unknown5473lib-1.21.4-NeoForge-1.0.0.4-e-fix.jar";
             "hash" = "sha512-Zso3lprLC8KQgnSRcKq8wTkPnal6wcqwQyO6VjJoFohlP97+PdGBhiAGItujuglp6AUsfQawZB/VYpnRVJiVjA==";
         };
+        _tUqXBfDZ = {
+            "id" = "tUqXBfDZ";
+            "file" = "Unknown5473lib-1.21.4-NeoForge-1.0.0.4-f.jar";
+            "hash" = "sha512-5C+M1Bk2M9bwuFFtw4RyEOSWHJ595x1N3fxYW3HKX6AgegYBNneSs7UaNuf5VRLgY/DnQ+dnqWLhq2LxbkqqoA==";
+        };
     in {
         "m47iaypq" = _m47iaypq;
         "84xrzmHu" = _84xrzmHu;
@@ -50,8 +55,9 @@ let
         "vClXDxSR" = _vClXDxSR;
         "teELXnjj" = _teELXnjj;
         "tJAyRZwk" = _tJAyRZwk;
+        "tUqXBfDZ" = _tUqXBfDZ;
         "neoforge-1.21.1" = _m47iaypq;
-        "neoforge-1.21.4" = _tJAyRZwk;
+        "neoforge-1.21.4" = _tUqXBfDZ;
         "forge-1.20.1" = _84xrzmHu;
         "pkg-1.0.0.0" = _84xrzmHu;
         "pkg-1.0.0.1" = _aPY6QOmZ;
@@ -60,7 +66,8 @@ let
         "pkg-1.0.0.4-c" = _vClXDxSR;
         "pkg-1.0.0.4-d" = _teELXnjj;
         "pkg-1.0.0.4-e-fix" = _tJAyRZwk;
-        "default" = _tJAyRZwk;
+        "pkg-1.0.0.4-f" = _tUqXBfDZ;
+        "default" = _tUqXBfDZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unknown5473lib";

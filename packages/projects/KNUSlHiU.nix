@@ -266,6 +266,16 @@ let
             "file" = "bettertridents-v26.3.1-mc26.3.x+neoforge.jar";
             "hash" = "sha512-EhR51Z25OgGkvtEm+e/uG9gqZBxHKFGXuXvdHaMUVefRuR3H7KzL3v85fQJUkvwaIjXHNjN+jzppSjkiPO+oGw==";
         };
+        _qjbMJKqB = {
+            "id" = "qjbMJKqB";
+            "file" = "bettertridents-v26.3.2-mc26.3.x+neoforge.jar";
+            "hash" = "sha512-LM3V2yCqyE1GizGTqZHyrZzIEQpitgSor2vhPkMcQlH+6EIM+DBoaGTzbycCjxg9S0ME2tTUsm71wfSVtMcsWg==";
+        };
+        _6FImCrL6 = {
+            "id" = "6FImCrL6";
+            "file" = "bettertridents-v26.3.2-mc26.3.x+fabric.jar";
+            "hash" = "sha512-yVgmWODVS/tzx8alYHf3KWS4/Yi3oMBh58M73c0Fb4bIoQc3wj604i18W2nsOTJUnhf/juyJmRYjMarwvUxpIQ==";
+        };
     in {
         "aCuMjq2w" = _aCuMjq2w;
         "Co8vAXm9" = _Co8vAXm9;
@@ -320,6 +330,8 @@ let
         "xdFNO7gU" = _xdFNO7gU;
         "Opngvnij" = _Opngvnij;
         "Dg5NUiZW" = _Dg5NUiZW;
+        "qjbMJKqB" = _qjbMJKqB;
+        "6FImCrL6" = _6FImCrL6;
         "fabric-1.19.2" = _bOhIfLF2;
         "fabric-1.19.3" = _ampONFGD;
         "fabric-1.19.4" = _nNx44MUz;
@@ -342,7 +354,7 @@ let
         "fabric-26.1.1" = _vqifbq4E;
         "fabric-26.1.2" = _vqifbq4E;
         "fabric-26.2" = _rXW0xJZF;
-        "fabric-26.3" = _Opngvnij;
+        "fabric-26.3" = _6FImCrL6;
         "forge-1.19.2" = _cWbBHrVq;
         "forge-1.19.3" = _RXodeCao;
         "forge-1.19.4" = _m8gDhbsJ;
@@ -366,7 +378,7 @@ let
         "neoforge-26.1.1" = _BTei8GqQ;
         "neoforge-26.1.2" = _BTei8GqQ;
         "neoforge-26.2" = _P4NN20lj;
-        "neoforge-26.3" = _Dg5NUiZW;
+        "neoforge-26.3" = _qjbMJKqB;
         "pkg-v4.0.0-1.19.2-Fabric" = _aCuMjq2w;
         "pkg-v4.0.0-1.19.2-Forge" = _Co8vAXm9;
         "pkg-v4.0.1-1.19.2-Forge" = _10tsXDCN;
@@ -413,7 +425,8 @@ let
         "pkg-26.2.0" = _rXW0xJZF;
         "pkg-26.3.0" = _xdFNO7gU;
         "pkg-26.3.1" = _Dg5NUiZW;
-        "default" = _Dg5NUiZW;
+        "pkg-26.3.2" = _6FImCrL6;
+        "default" = _6FImCrL6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-tridents";

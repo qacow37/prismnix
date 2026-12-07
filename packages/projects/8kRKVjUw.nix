@@ -36,6 +36,11 @@ let
             "file" = "numismatics_utils-2.2.jar";
             "hash" = "sha512-XwPV4IQXKvd9AVRvhLoalp6+U9ezd2FZZY0GshUVQZqUKpwTcGDJTP6d2Z2yy5AznggtbP8W6RpY3H1Gw2TdZQ==";
         };
+        _m1OImld3 = {
+            "id" = "m1OImld3";
+            "file" = "numismaticsutils-2.4-1.21.1.jar";
+            "hash" = "sha512-3Qzo4HaX7+rclS9yuKabU1TiwhtfaeWHrtOPIyIBdzkU227K3cJcOHjJexrd/aG0IjihycPtsJ0ugGl+8N70Zw==";
+        };
     in {
         "yp7hMDoj" = _yp7hMDoj;
         "X1KrcOa0" = _X1KrcOa0;
@@ -44,8 +49,9 @@ let
         "6c1vcLsi" = _6c1vcLsi;
         "czX7tcxy" = _czX7tcxy;
         "qEr7F78Z" = _qEr7F78Z;
+        "m1OImld3" = _m1OImld3;
         "forge-1.20.1" = _qEr7F78Z;
-        "neoforge-1.21.1" = _czX7tcxy;
+        "neoforge-1.21.1" = _m1OImld3;
         "pkg-1.1" = _yp7hMDoj;
         "pkg-2.0" = _X1KrcOa0;
         "pkg-2.1" = _Ccol3Utn;
@@ -53,7 +59,8 @@ let
         "pkg-2.2-1.21.1" = _6c1vcLsi;
         "pkg-2.3-1.21.1" = _czX7tcxy;
         "pkg-2.2" = _qEr7F78Z;
-        "default" = _qEr7F78Z;
+        "pkg-2.4-1.21.1" = _m1OImld3;
+        "default" = _m1OImld3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-numismatics-utils";

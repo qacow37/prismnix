@@ -341,6 +341,16 @@ let
             "file" = "snowundertrees-neoforge-26.3-1.7.jar";
             "hash" = "sha512-q3F1ah2ueywrROZgDtbtgAXryIIwxEkvG9E+i2R/wsbEpXbrmytjVnQhTskqlfQZuBls/LMnHT2xZUTOXosqng==";
         };
+        _6F6foJH9 = {
+            "id" = "6F6foJH9";
+            "file" = "snowundertrees-fabric-26.3-1.7.1.jar";
+            "hash" = "sha512-uuJXa5Gf4yIEvi0ozQ8B5UzVcLoTDlA+2SR1XCKS40SwDKg0euFoxHkAvwJFWQl7B51l1qccm8fom2Dw/jJedA==";
+        };
+        _F3Hv7AN2 = {
+            "id" = "F3Hv7AN2";
+            "file" = "snowundertrees-neoforge-26.3-1.7.1.jar";
+            "hash" = "sha512-wAyvOZBRz13ZBSGh8wWetIlAGRPvk+B9asmSnuSFGWA0M/iyR1eUdwRTSeB8O2mnEBoEBbOKVNvsEEiuuX7qDg==";
+        };
     in {
         "85KGx8j1" = _85KGx8j1;
         "VoViJ3JX" = _VoViJ3JX;
@@ -410,6 +420,8 @@ let
         "WUn2l9LV" = _WUn2l9LV;
         "FAIO7HK2" = _FAIO7HK2;
         "K2Xmoyhi" = _K2Xmoyhi;
+        "6F6foJH9" = _6F6foJH9;
+        "F3Hv7AN2" = _F3Hv7AN2;
         "forge-1.14.4" = _85KGx8j1;
         "forge-1.15.2" = _VoViJ3JX;
         "forge-1.16.5" = _iY5GJjbW;
@@ -439,17 +451,17 @@ let
         "neoforge-26.1.1" = _PXC8L6ZG;
         "neoforge-26.1.2" = _WUn2l9LV;
         "neoforge-26.2" = _PXC8L6ZG;
-        "neoforge-26.3" = _K2Xmoyhi;
+        "neoforge-26.3" = _F3Hv7AN2;
         "fabric-26.1" = _ubJYO77l;
         "fabric-26.1.1" = _ubJYO77l;
         "fabric-26.1.2" = _iqMtGA2Z;
         "fabric-26.2" = _ubJYO77l;
-        "fabric-26.3" = _FAIO7HK2;
+        "fabric-26.3" = _6F6foJH9;
         "quilt-26.1" = _ubJYO77l;
         "quilt-26.1.1" = _ubJYO77l;
         "quilt-26.1.2" = _iqMtGA2Z;
         "quilt-26.2" = _ubJYO77l;
-        "quilt-26.3" = _FAIO7HK2;
+        "quilt-26.3" = _6F6foJH9;
         "pkg-v1.1.1" = _85KGx8j1;
         "pkg-v1.1.4" = _VoViJ3JX;
         "pkg-v1.3" = _IzNdMwzN;
@@ -474,7 +486,8 @@ let
         "pkg-v1.6.1" = _1uigvyyM;
         "pkg-v1.6.2" = _EZA6uTIa;
         "pkg-v1.7" = _K2Xmoyhi;
-        "default" = _K2Xmoyhi;
+        "pkg-v1.7.1" = _F3Hv7AN2;
+        "default" = _F3Hv7AN2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snow-under-trees";

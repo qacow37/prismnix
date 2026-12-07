@@ -51,6 +51,16 @@ let
             "file" = "soothing-campfires-1.2.1.jar";
             "hash" = "sha512-Qwp/SWnj54XPWAMBYOFuJwK7eAjVzsrMPkGU9SLWFc3W54hNWPDipYdr1FovJBmzvjEcOXhaMvA+Aa5UOLzUNw==";
         };
+        _lhYM6x2i = {
+            "id" = "lhYM6x2i";
+            "file" = "soothing-campfires-1.3.0.jar";
+            "hash" = "sha512-OO6xobIBJoQoj2vbb02/elHoY+wdiCoT+k72UH8c7M88sNBtuHA9NtcKzI3ptgf66z8yE6EzOcRHwk0w7H0PMA==";
+        };
+        _9Rlgzltq = {
+            "id" = "9Rlgzltq";
+            "file" = "soothing-campfires-1.3.1.jar";
+            "hash" = "sha512-FWblFDlq5Gq/AiMHzp1uVVvIoOQ/boOONQp+MUzTuf4ceH8/zrnuZ6CVxGmlHJA2fhl8SvN8YYRFNS8xwBN0MA==";
+        };
     in {
         "WCGbsBve" = _WCGbsBve;
         "1X9cpNCq" = _1X9cpNCq;
@@ -62,6 +72,8 @@ let
         "zW5e5wn7" = _zW5e5wn7;
         "3IEyCdvp" = _3IEyCdvp;
         "RwCBuFTJ" = _RwCBuFTJ;
+        "lhYM6x2i" = _lhYM6x2i;
+        "9Rlgzltq" = _9Rlgzltq;
         "fabric-1.21.5" = _CHn2WyuS;
         "fabric-1.21" = _1X9cpNCq;
         "fabric-1.21.1" = _1X9cpNCq;
@@ -77,6 +89,8 @@ let
         "fabric-26.1" = _3IEyCdvp;
         "fabric-26.1.1" = _3IEyCdvp;
         "fabric-26.1.2" = _RwCBuFTJ;
+        "fabric-26.2" = _lhYM6x2i;
+        "fabric-26.3" = _9Rlgzltq;
         "pkg-1.0.0" = _WCGbsBve;
         "pkg-1.0.1" = _kPsNu7cA;
         "pkg-1.0.2" = _r0ZXyZK6;
@@ -86,7 +100,9 @@ let
         "pkg-1.1.0" = _zW5e5wn7;
         "pkg-1.2.0" = _3IEyCdvp;
         "pkg-1.2.1" = _RwCBuFTJ;
-        "default" = _RwCBuFTJ;
+        "pkg-1.3.0" = _lhYM6x2i;
+        "pkg-1.3.1" = _9Rlgzltq;
+        "default" = _9Rlgzltq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "soothing-campfires";

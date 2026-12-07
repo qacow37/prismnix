@@ -76,6 +76,21 @@ let
             "file" = "BetterNether-20.0.13-forge.jar";
             "hash" = "sha512-y/IH+sGhT7LNXEuThmGDRImAskg6Rmk9N3kaQUHy9Lw7s1ULWpXLJV8T0MrBXRtgSnhC5u65IqCFjtjo0ILjCA==";
         };
+        _VFq7CL71 = {
+            "id" = "VFq7CL71";
+            "file" = "better-nether-20.0.14.jar";
+            "hash" = "sha512-VjziKoVMIlO2muzilULskX11vMs2nw7Nfr1Hg83Uxc8gyS1oTElJaI2T3B8BtEwAstN8lx0KfYGNz8ydIDR7MA==";
+        };
+        _AGnQXYL5 = {
+            "id" = "AGnQXYL5";
+            "file" = "BetterNether-20.0.14.jar";
+            "hash" = "sha512-OCAl+XdXRYYikdFcUyXXBMJKM27T8IUxXyMJK9yX0cdaMvv9gNagO0Br4WU1l1Z55SlA6SC2olXVZaxA/llk3Q==";
+        };
+        _6sW2FlJk = {
+            "id" = "6sW2FlJk";
+            "file" = "BetterNether-20.0.15.jar";
+            "hash" = "sha512-c9TbQMgP3iCYeCJms9mcWm77WSDYwa+mSr2y+uckr5a0tR9P6pAhpDL+6xTESTuVf9mGAo1IhjiLW9xXHUVM3A==";
+        };
     in {
         "YCJD19nE" = _YCJD19nE;
         "D0hsK8iJ" = _D0hsK8iJ;
@@ -92,12 +107,15 @@ let
         "XbYqUQ28" = _XbYqUQ28;
         "upr2wV7E" = _upr2wV7E;
         "JeJLrduh" = _JeJLrduh;
-        "forge-1.20.1" = _JeJLrduh;
+        "VFq7CL71" = _VFq7CL71;
+        "AGnQXYL5" = _AGnQXYL5;
+        "6sW2FlJk" = _6sW2FlJk;
+        "forge-1.20.1" = _6sW2FlJk;
         "forge-1.20" = _JeJLrduh;
         "fabric-1.20" = _upr2wV7E;
-        "fabric-1.20.1" = _upr2wV7E;
+        "fabric-1.20.1" = _VFq7CL71;
         "quilt-1.20" = _upr2wV7E;
-        "quilt-1.20.1" = _upr2wV7E;
+        "quilt-1.20.1" = _VFq7CL71;
         "pkg-20.0.1" = _YCJD19nE;
         "pkg-20.0.2" = _D0hsK8iJ;
         "pkg-20.0.3" = _93iumgB0;
@@ -113,7 +131,10 @@ let
         "pkg-20.0.12-fabric" = _XbYqUQ28;
         "pkg-20.0.13-fabric" = _upr2wV7E;
         "pkg-20.0.13" = _JeJLrduh;
-        "default" = _JeJLrduh;
+        "pkg-20.0.14-fabric" = _VFq7CL71;
+        "pkg-20.0.14" = _AGnQXYL5;
+        "pkg-20.0.15" = _6sW2FlJk;
+        "default" = _6sW2FlJk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betternether-forge";

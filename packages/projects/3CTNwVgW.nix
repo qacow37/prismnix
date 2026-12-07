@@ -191,6 +191,11 @@ let
             "file" = "tool-switcher-3.2.6.jar";
             "hash" = "sha512-yX5Qkrv4c2eMMAj00kXXCO7DntS9z0hE04hPU8fuWdRwtjZ2TnJdc/a4h7dgXi3fUtJX7a0GmeL0hftdAbmX0w==";
         };
+        _zo1bBT5W = {
+            "id" = "zo1bBT5W";
+            "file" = "tool-switcher-3.2.7.jar";
+            "hash" = "sha512-iWmoRg2L7dRDTAw7AbEuwgWF5F0NbpadqgK4euJG6OB7USvbmKWeSK9GHtI8QkJ7UfZE+yKc0CgsuZyPO91jqw==";
+        };
     in {
         "juIhM4iY" = _juIhM4iY;
         "BkVWUet6" = _BkVWUet6;
@@ -230,6 +235,7 @@ let
         "qte95D2p" = _qte95D2p;
         "SeRVX8hb" = _SeRVX8hb;
         "Cg83dyvD" = _Cg83dyvD;
+        "zo1bBT5W" = _zo1bBT5W;
         "fabric-1.21" = _osc2odbC;
         "fabric-1.21.1" = _osc2odbC;
         "fabric-1.21.2" = _DYvTpdc2;
@@ -259,7 +265,8 @@ let
         "fabric-26.3-rc-1" = _Tg8iz5jS;
         "fabric-26.3-rc-2" = _Tg8iz5jS;
         "fabric-26.3-rc-3" = _Tg8iz5jS;
-        "fabric-26.3" = _Cg83dyvD;
+        "fabric-26.3" = _zo1bBT5W;
+        "fabric-26.4-rc-1" = _zo1bBT5W;
         "pkg-1.0.0" = _juIhM4iY;
         "pkg-1.0.1" = _BkVWUet6;
         "pkg-1.0.2" = _UFAk38iV;
@@ -298,7 +305,8 @@ let
         "pkg-3.2.4" = _qte95D2p;
         "pkg-3.2.5" = _SeRVX8hb;
         "pkg-3.2.6" = _Cg83dyvD;
-        "default" = _Cg83dyvD;
+        "pkg-3.2.7" = _zo1bBT5W;
+        "default" = _zo1bBT5W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tool-switcher";

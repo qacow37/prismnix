@@ -6211,6 +6211,11 @@ let
             "file" = "fabric-api-0.169.0+26.4.jar";
             "hash" = "sha512-nbsako1HvpaG1iRAm2Oa5B/0o2XaW3HWa58WoqWqKcvh9s13v6lN0tJRF+IaWBW0z2Ls/PVoRrwMvs0HyrWafg==";
         };
+        _PNnd4S1q = {
+            "id" = "PNnd4S1q";
+            "file" = "fabric-api-0.169.1+26.4.jar";
+            "hash" = "sha512-/1a6I7A4hLD2VC5+sIUD0E+mvDurODI9g8fh4MwS2sCnEYZmtbX6Z6tCuyLgHuF6ahz0M7HWEQp2K32inJU40g==";
+        };
     in {
         "KZS9tylY" = _KZS9tylY;
         "EW33COvi" = _EW33COvi;
@@ -7454,6 +7459,7 @@ let
         "cSTVVyPF" = _cSTVVyPF;
         "nhe4QKNC" = _nhe4QKNC;
         "zOnQYoPu" = _zOnQYoPu;
+        "PNnd4S1q" = _PNnd4S1q;
         "fabric-18w49a" = _Vz2fCyj1;
         "fabric-18w50a" = _ePwgymTJ;
         "fabric-19w02a" = _IFHFSVDc;
@@ -7854,7 +7860,7 @@ let
         "fabric-26.4-pre-1" = _e3fLe6Cu;
         "fabric-26.4-pre-2" = _5OLXPfGn;
         "fabric-26.4-pre-3" = _Bslqen7E;
-        "fabric-26.4-rc-1" = _zOnQYoPu;
+        "fabric-26.4-rc-1" = _PNnd4S1q;
         "pkg-0.1.0.36" = _KZS9tylY;
         "pkg-0.1.0.42" = _EW33COvi;
         "pkg-0.1.0.46" = _Vz2fCyj1;
@@ -9096,7 +9102,8 @@ let
         "pkg-0.161.1+26.2" = _cSTVVyPF;
         "pkg-0.169.0+26.3" = _nhe4QKNC;
         "pkg-0.169.0+26.4" = _zOnQYoPu;
-        "default" = _zOnQYoPu;
+        "pkg-0.169.1+26.4" = _PNnd4S1q;
+        "default" = _PNnd4S1q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fabric-api";

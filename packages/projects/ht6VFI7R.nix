@@ -51,6 +51,11 @@ let
             "file" = "goetyownedfix-2.1.0-neoforge-1.21.1.jar";
             "hash" = "sha512-0YvvM+rtsTyjUAbgI9r/hGE46ackP7mdgzTDggYSgXa6Qj2jcy+W2DidrvhacsuMAZ6nXbOqZRjnqNP8BoWD+w==";
         };
+        _PXD1URFB = {
+            "id" = "PXD1URFB";
+            "file" = "goetyownedfix-1.2.2.jar";
+            "hash" = "sha512-ncVv0eqsCQs1fIFSc1C97g/hpUX0psq1he6cq+tQIPO0I9OLY7AvNK5IHAaiTDjDJXEVOIdul2mQ/ZSDZQTpzw==";
+        };
     in {
         "vn2KgEDy" = _vn2KgEDy;
         "WXv5ifNh" = _WXv5ifNh;
@@ -62,12 +67,13 @@ let
         "2joPxrZi" = _2joPxrZi;
         "Ll2sl31e" = _Ll2sl31e;
         "Y4hio9cu" = _Y4hio9cu;
-        "forge-1.20.1" = _2joPxrZi;
-        "forge-1.20.2" = _2joPxrZi;
-        "forge-1.20.3" = _2joPxrZi;
-        "forge-1.20.4" = _2joPxrZi;
-        "forge-1.20.5" = _2joPxrZi;
-        "forge-1.20.6" = _2joPxrZi;
+        "PXD1URFB" = _PXD1URFB;
+        "forge-1.20.1" = _PXD1URFB;
+        "forge-1.20.2" = _PXD1URFB;
+        "forge-1.20.3" = _PXD1URFB;
+        "forge-1.20.4" = _PXD1URFB;
+        "forge-1.20.5" = _PXD1URFB;
+        "forge-1.20.6" = _PXD1URFB;
         "neoforge-1.21.1" = _Y4hio9cu;
         "fabric-1.20.1" = _Ll2sl31e;
         "pkg-1.0.0" = _vn2KgEDy;
@@ -80,7 +86,8 @@ let
         "pkg-1.2.1" = _2joPxrZi;
         "pkg-3.0.0" = _Ll2sl31e;
         "pkg-2.1.0" = _Y4hio9cu;
-        "default" = _Y4hio9cu;
+        "pkg-1.2.2" = _PXD1URFB;
+        "default" = _PXD1URFB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "goety-owned-crash-fix";

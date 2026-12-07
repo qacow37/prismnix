@@ -1206,6 +1206,11 @@ let
             "file" = "redstone-multimeter-fabric-mc26.2-1.17.1.jar";
             "hash" = "sha512-hX7EEzxTvsRgVaSg6DIKWAltsjRiHNn1PbuTWDKJP0E8ZWUkafIdlpeSX+Yws8TSy6H/SJsTb5VoKw9YvRPJpw==";
         };
+        _Hi7ZF5JZ = {
+            "id" = "Hi7ZF5JZ";
+            "file" = "redstone-multimeter-fabric-mc26.3-1.17.1.jar";
+            "hash" = "sha512-U+aCIbelXhE29PHDqRg+VkP5PqTp9P6xZ9ALOhgdaWIqohB9fSVDv/IH37sEHZrNhvcIaf+fseI1lTcRFo12IQ==";
+        };
     in {
         "uNI5R4I2" = _uNI5R4I2;
         "CsoHZo7N" = _CsoHZo7N;
@@ -1448,6 +1453,7 @@ let
         "E0mxAHgd" = _E0mxAHgd;
         "YXee1IIl" = _YXee1IIl;
         "1sC2qWJ5" = _1sC2qWJ5;
+        "Hi7ZF5JZ" = _Hi7ZF5JZ;
         "fabric-1.16" = _QcB6XX9X;
         "fabric-1.16.1" = _QcB6XX9X;
         "fabric-1.16.2" = _wMVr0BGZ;
@@ -1495,7 +1501,7 @@ let
         "fabric-26.1.1" = _YXee1IIl;
         "fabric-26.1.2" = _YXee1IIl;
         "fabric-26.2" = _1sC2qWJ5;
-        "fabric-26.3" = _1Kpe8jHN;
+        "fabric-26.3" = _Hi7ZF5JZ;
         "quilt-1.14" = _OSgQJeFn;
         "quilt-1.14.1" = _OSgQJeFn;
         "quilt-1.14.2" = _OSgQJeFn;
@@ -1543,6 +1549,7 @@ let
         "quilt-26.1.1" = _lZ4iQ6LE;
         "quilt-26.1.2" = _lZ4iQ6LE;
         "quilt-26.2" = _PVHFYkK3;
+        "quilt-26.3" = _Hi7ZF5JZ;
         "ornithe-1.8" = _2Q2BsUqc;
         "ornithe-1.8.1" = _2Q2BsUqc;
         "ornithe-1.8.2" = _2Q2BsUqc;
@@ -1831,7 +1838,8 @@ let
         "pkg-mc1.21.11-1.17.2" = _E0mxAHgd;
         "pkg-mc26.1-1.17.1" = _YXee1IIl;
         "pkg-mc26.2-1.17.1" = _1sC2qWJ5;
-        "default" = _1sC2qWJ5;
+        "pkg-mc26.3-1.17.1" = _Hi7ZF5JZ;
+        "default" = _Hi7ZF5JZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "redstone-multimeter";

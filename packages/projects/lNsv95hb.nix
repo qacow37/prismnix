@@ -36,6 +36,16 @@ let
             "file" = "polpett_mod-1.6.0-neoforge-1.21.1.jar";
             "hash" = "sha512-B0MuaGc/UF+8OJNL6+ZMr+ySc/wfXjaBybAzi9rLCagO0V6rdlq5PPrnQMtv7eFj5FJmVmqKIRl8TyFVYoyoxQ==";
         };
+        _JUm163CS = {
+            "id" = "JUm163CS";
+            "file" = "polpett_mod-1.6.1-forge-1.20.1.jar";
+            "hash" = "sha512-ckbWUTB3m5rfr1N1+8L3bVhO/hR9xYgKRoEw6gnG4lA7QSMnI0VUmVN6vEnm9E7nqmhHqmkbiFWvf6KPjArm3A==";
+        };
+        _rglinHw5 = {
+            "id" = "rglinHw5";
+            "file" = "polpett_mod-1.6.1-neoforge-1.21.1.jar";
+            "hash" = "sha512-rnypDjVdG/ETqh26vmi2pxj6kHmo4MI/itKY5buOA73E48xwkQ6fnyfPzAz8LXADrgIFPRwh9ydd/09+K1YwmQ==";
+        };
     in {
         "zdMbyJ1c" = _zdMbyJ1c;
         "C0hcIerT" = _C0hcIerT;
@@ -44,13 +54,16 @@ let
         "mrqyii7w" = _mrqyii7w;
         "HgCzRgCg" = _HgCzRgCg;
         "qbJXY4hn" = _qbJXY4hn;
-        "forge-1.20.1" = _HgCzRgCg;
-        "neoforge-1.21.1" = _qbJXY4hn;
+        "JUm163CS" = _JUm163CS;
+        "rglinHw5" = _rglinHw5;
+        "forge-1.20.1" = _JUm163CS;
+        "neoforge-1.21.1" = _rglinHw5;
         "pkg-1.0.0" = _zdMbyJ1c;
         "pkg-1.0.1" = _C0hcIerT;
         "pkg-1.1.0" = _oIDDxed8;
         "pkg-1.6.0" = _qbJXY4hn;
-        "default" = _qbJXY4hn;
+        "pkg-1.6.1" = _rglinHw5;
+        "default" = _rglinHw5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polpetts";

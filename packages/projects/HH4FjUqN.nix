@@ -551,6 +551,26 @@ let
             "file" = "hybrid_aquatic-fabric-1.21.1-1.7.4.jar";
             "hash" = "sha512-QZQGPNKQz/mlcfruhZRq6O+rY/WTo9CXvc1eS++DqTp8ub81qgAAH7lG2K6kxP2lsHLAcypIOWcCUqpksVetxA==";
         };
+        _E0Lnb2d7 = {
+            "id" = "E0Lnb2d7";
+            "file" = "hybrid_aquatic-forge-1.20.1-1.7.5.jar";
+            "hash" = "sha512-Fx6o5fc5Abc6ijxXAQR78wNfBPFI98GeUDsC7NPuXKRoxNHsHoGqFn6BZBGzpu4idbNtKjWIWPSvDYOQp2oq9A==";
+        };
+        _PCDAW7Vv = {
+            "id" = "PCDAW7Vv";
+            "file" = "hybrid_aquatic-fabric-1.20.1-1.7.5.jar";
+            "hash" = "sha512-/y4/zcjamWV9M116Y4+/dPtmo3VyCnr8KH5Knj5m4nocfs1KIFdSB14Ii5OW5TQ6AkeqHRjXzLMNX7HrF33vxQ==";
+        };
+        _FIwcdffA = {
+            "id" = "FIwcdffA";
+            "file" = "hybrid_aquatic-fabric-1.21.1-1.7.5.jar";
+            "hash" = "sha512-VF6y16taWyHb8qgoDsPMf6QO88ZGJ0c8Jbqss+HL+YPkNULZhuYLO+8XolGhSFob+gclv3KqWGjhxH/FUXULYQ==";
+        };
+        _pcVzvhyp = {
+            "id" = "pcVzvhyp";
+            "file" = "hybrid_aquatic-neoforge-1.21.1-1.7.5.jar";
+            "hash" = "sha512-9KHfB2cF0T/pTvWEYz7JBNPd9N9jam+7dYvHDEf5+k7HDt6U8+6+VjlVLDEmvvuDTFH9cAx1fVp0xj9TF+bNdg==";
+        };
     in {
         "4U8sQSGL" = _4U8sQSGL;
         "6c5zj7yx" = _6c5zj7yx;
@@ -662,16 +682,20 @@ let
         "XEPUjFWy" = _XEPUjFWy;
         "jdOU7Pzu" = _jdOU7Pzu;
         "elIfPYcA" = _elIfPYcA;
+        "E0Lnb2d7" = _E0Lnb2d7;
+        "PCDAW7Vv" = _PCDAW7Vv;
+        "FIwcdffA" = _FIwcdffA;
+        "pcVzvhyp" = _pcVzvhyp;
         "fabric-1.19.2" = _3ey2KNYL;
-        "fabric-1.20.1" = _XEPUjFWy;
+        "fabric-1.20.1" = _PCDAW7Vv;
         "fabric-1.19.4" = _4yo5BU5p;
         "fabric-1.20.2" = _zmK4VFsK;
         "fabric-1.20.4" = _IbBqf6AS;
-        "fabric-1.21.1" = _elIfPYcA;
-        "forge-1.20.1" = _toB2eTRa;
+        "fabric-1.21.1" = _FIwcdffA;
+        "forge-1.20.1" = _E0Lnb2d7;
         "forge-1.20.2" = _9w6fg47O;
         "forge-1.20.4" = _I4rbfevS;
-        "neoforge-1.21.1" = _jdOU7Pzu;
+        "neoforge-1.21.1" = _pcVzvhyp;
         "pkg-1.0.1-1.19.2" = _4U8sQSGL;
         "pkg-1.0.1-1.20.1" = _6c5zj7yx;
         "pkg-1.0.1-1.19.4" = _v1vDo62a;
@@ -754,7 +778,11 @@ let
         "pkg-mc1.20.1-1.7.4-fabric" = _XEPUjFWy;
         "pkg-mc1.21.1-1.7.4-neoforge" = _jdOU7Pzu;
         "pkg-mc1.21.1-1.7.4-fabric" = _elIfPYcA;
-        "default" = _elIfPYcA;
+        "pkg-mc1.20.1-1.7.5-forge" = _E0Lnb2d7;
+        "pkg-mc1.20.1-1.7.5-fabric" = _PCDAW7Vv;
+        "pkg-mc1.21.1-1.7.5-fabric" = _FIwcdffA;
+        "pkg-mc1.21.1-1.7.5-neoforge" = _pcVzvhyp;
+        "default" = _pcVzvhyp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hybrid-aquatic";

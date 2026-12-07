@@ -161,6 +161,11 @@ let
             "file" = "ModernAdvancementsScreen-1.13.0-1.26.3.jar";
             "hash" = "sha512-i6tKUMGSshT2O5sqIGJHgQfmuZKmrKpPovUnPg8UAL/6vYeOPGU/Gozch8Xk6B+ZsonIKGczH1sIc+d9QDeb6g==";
         };
+        _29G7rq3Y = {
+            "id" = "29G7rq3Y";
+            "file" = "ModernAdvancementsScreen-1.14.0-1.26.4.jar";
+            "hash" = "sha512-HgXjwodkd7DYqINtGTklEdvzHK7Rrb+pbI9jkVnfF+h3/O24i8WoK4WLhFdqSC2twtJGDXzGmW2ht/iQce0z0g==";
+        };
     in {
         "CvwZm3Y1" = _CvwZm3Y1;
         "ovBefhU3" = _ovBefhU3;
@@ -194,12 +199,14 @@ let
         "Ub5pMKU3" = _Ub5pMKU3;
         "scSH0LZk" = _scSH0LZk;
         "xcb0Em3X" = _xcb0Em3X;
+        "29G7rq3Y" = _29G7rq3Y;
         "fabric-26.1" = _3RRQ1rXJ;
         "fabric-26.1.1" = _3RRQ1rXJ;
         "fabric-26.1.2" = _3RRQ1rXJ;
         "fabric-1.21.11" = _KkmGLq3w;
         "fabric-26.2" = _DMgKx3eW;
         "fabric-26.3" = _xcb0Em3X;
+        "fabric-26.4-rc-1" = _29G7rq3Y;
         "pkg-1.0.0-1.26.1" = _CvwZm3Y1;
         "pkg-1.1.0-1.26.1" = _ovBefhU3;
         "pkg-1.1.1-1.26.1" = _HR2Po0Gt;
@@ -232,7 +239,8 @@ let
         "pkg-1.11.1-1.26.3" = _Ub5pMKU3;
         "pkg-1.12.0-1.26.3" = _scSH0LZk;
         "pkg-1.13.0-1.26.3" = _xcb0Em3X;
-        "default" = _xcb0Em3X;
+        "pkg-1.14.0-1.26.4" = _29G7rq3Y;
+        "default" = _29G7rq3Y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modern-advancement-screen";

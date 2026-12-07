@@ -101,6 +101,11 @@ let
             "file" = "animatica-0.7.0+beta.4+26.4-fabric.jar";
             "hash" = "sha512-yLlJA2IQene5r2Hq2RiNeV67HJXG3uefN/zZKs0WAHPrc3THQx2cVzK3fV5GBkWa3Bce3/sim4OCeydbUkd7Cw==";
         };
+        _f2Kx9AqB = {
+            "id" = "f2Kx9AqB";
+            "file" = "animatica-0.7.0+beta.4+26.4-fabric.jar";
+            "hash" = "sha512-ZDteMBtQV9NOZUPOYLtuiEEb53V0kmCzXwQ3LOUevLIiJUeXgQr+SQn1AecbI/QFVafh0lq0NwQzAL78+PVJQA==";
+        };
     in {
         "JX3Uw3pT" = _JX3Uw3pT;
         "AcnOTlcL" = _AcnOTlcL;
@@ -122,6 +127,7 @@ let
         "pNFpFu4g" = _pNFpFu4g;
         "sdqQyzcc" = _sdqQyzcc;
         "XBI0dmkz" = _XBI0dmkz;
+        "f2Kx9AqB" = _f2Kx9AqB;
         "fabric-26.1" = _SpPyOOmv;
         "fabric-26.1.1" = _SpPyOOmv;
         "fabric-26.1.2" = _SpPyOOmv;
@@ -141,6 +147,7 @@ let
         "fabric-26.3-snapshot-1" = _1Ss9B78j;
         "fabric-26.3" = _pNFpFu4g;
         "fabric-26.4-snapshot-5" = _XBI0dmkz;
+        "fabric-26.4-rc-1" = _f2Kx9AqB;
         "neoforge-26.3" = _sdqQyzcc;
         "neoforge-26.1" = _xHcnr3Dp;
         "neoforge-26.1.1" = _xHcnr3Dp;
@@ -165,7 +172,8 @@ let
         "pkg-0.7.0+beta.4+26.3-fabric" = _pNFpFu4g;
         "pkg-0.7.0+beta.4+26.3-neoforge" = _sdqQyzcc;
         "pkg-0.7.0+beta.4+26.4-snap-5-fabric" = _XBI0dmkz;
-        "default" = _XBI0dmkz;
+        "pkg-0.7.0+beta.4+26.4-rc-1-fabric" = _f2Kx9AqB;
+        "default" = _f2Kx9AqB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animaticarefabricated";

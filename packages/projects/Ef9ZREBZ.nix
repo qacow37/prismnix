@@ -201,6 +201,11 @@ let
             "file" = "armor-stand-editor-2.14.0+26.3-rc-1.jar";
             "hash" = "sha512-Xscqr0p3XQFkX4CjDrKxIqu0X7UAPKua68MAfgWp3IpgKWvSer+MmuZ2ii71FR33b6OJGnHO/tR+lHFA9lBp6g==";
         };
+        _1FcMl6u4 = {
+            "id" = "1FcMl6u4";
+            "file" = "armor-stand-editor-2.15.0+26.4-rc-1.jar";
+            "hash" = "sha512-T7LJiHKdm2GGnF3gjTtmIhlu8bT7+cwgpRMU//sI1CEihon36sXaT67smVeHGb9H4MY+/Epxz13qmH9LvvtROQ==";
+        };
     in {
         "iZc6okvT" = _iZc6okvT;
         "rlVNaSwU" = _rlVNaSwU;
@@ -242,6 +247,7 @@ let
         "dI1uduh9" = _dI1uduh9;
         "UUlTxbmr" = _UUlTxbmr;
         "50ThJoyO" = _50ThJoyO;
+        "1FcMl6u4" = _1FcMl6u4;
         "fabric-1.16.5" = _99HHNIWm;
         "fabric-1.17-rc2" = _SiCWL2Nc;
         "fabric-1.17" = _SiCWL2Nc;
@@ -292,6 +298,7 @@ let
         "fabric-26.2" = _UUlTxbmr;
         "fabric-26.3-rc-1" = _50ThJoyO;
         "fabric-26.3" = _50ThJoyO;
+        "fabric-26.4-rc-1" = _1FcMl6u4;
         "quilt-1.18.2" = _mctK04mp;
         "quilt-1.19-rc2" = _VRgaEGZo;
         "quilt-1.19" = _VRgaEGZo;
@@ -370,7 +377,8 @@ let
         "pkg-2.12.1+26.1.2" = _dI1uduh9;
         "pkg-2.13.0+26.2" = _UUlTxbmr;
         "pkg-2.14.0+26.3-rc-1" = _50ThJoyO;
-        "default" = _50ThJoyO;
+        "pkg-2.15.0+26.4-rc-1" = _1FcMl6u4;
+        "default" = _1FcMl6u4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armorstandeditor";

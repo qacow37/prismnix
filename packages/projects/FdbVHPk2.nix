@@ -656,6 +656,11 @@ let
             "file" = "reignofnether-1.5.1e.jar";
             "hash" = "sha512-Arv2E9TgGIkrRodGhYITCsJ9sUM2XHQYu6H0txBMq6/7SpZU2T29m0jfj7BFSADwJJTCPvmYA7u02W2U6EVbgw==";
         };
+        _CLBI93Yu = {
+            "id" = "CLBI93Yu";
+            "file" = "reignofnether-1.5.2.jar";
+            "hash" = "sha512-hYZbXzSYxLeiHCvTE4m1nFRGyiWelYDjW8I4S1oLs4sURrwl1WbwLyT/ahvHVAyY8SaVKNMCTlt3bPHhisdRsA==";
+        };
     in {
         "B5466OCK" = _B5466OCK;
         "14SL9xZ8" = _14SL9xZ8;
@@ -788,9 +793,10 @@ let
         "aqm5D2vD" = _aqm5D2vD;
         "eMkNd4hu" = _eMkNd4hu;
         "hxgzv8wR" = _hxgzv8wR;
+        "CLBI93Yu" = _CLBI93Yu;
         "forge-1.19.2" = _p0YYsOrc;
         "forge-1.19.1" = _p0YYsOrc;
-        "forge-1.20.1" = _hxgzv8wR;
+        "forge-1.20.1" = _CLBI93Yu;
         "pkg-1.0.1" = _B5466OCK;
         "pkg-1.0.2" = _14SL9xZ8;
         "pkg-1.0.3" = _5I4zAcYu;
@@ -921,7 +927,8 @@ let
         "pkg-1.5.1c" = _aqm5D2vD;
         "pkg-1.5.1d" = _eMkNd4hu;
         "pkg-1.5.1e" = _hxgzv8wR;
-        "default" = _hxgzv8wR;
+        "pkg-1.5.2" = _CLBI93Yu;
+        "default" = _CLBI93Yu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reign-of-nether-rts";

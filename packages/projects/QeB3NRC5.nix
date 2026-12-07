@@ -216,6 +216,41 @@ let
             "file" = "Re-Avaritia-neoforge-1.21.1-1.4.4-release.jar";
             "hash" = "sha512-11gdNsAQjmNhLlzUnRxs6mUp2Fsh6O0TP1rgLt4YV223JgPtpN0gVAMJ/ecumzhODY00D5qCqbjwgGzqZLUFcw==";
         };
+        _7HzycbjR = {
+            "id" = "7HzycbjR";
+            "file" = "Re-Avaritia-fabric-1.20.1-1.4.5.jar";
+            "hash" = "sha512-IhWNnBjoHPf9cq/oqiM5BD4CzTZlQ6/KoC1jxMVSqzhR6pQA5NpLVlaypKDdq9nxM6ePK4NmhH6+VIKiZwPNjg==";
+        };
+        _hy0E9Mz3 = {
+            "id" = "hy0E9Mz3";
+            "file" = "Re-Avaritia-neoforge-1.21.1-1.4.5.jar";
+            "hash" = "sha512-nLGoGhn8029ipFJe+AYvua1OQVIxGEt7xFdNncIA2A5Va4Rt2YESO7gwSMT/Pm5n/18XHzgU7HNhijnXL6pkJg==";
+        };
+        _JjiU4Jsj = {
+            "id" = "JjiU4Jsj";
+            "file" = "Re-Avaritia-neoforge-26.1.2-1.4.5.jar";
+            "hash" = "sha512-TUQfaqIky0JH5e4VUgYdReI9WPpZQxNlfUIM3gr8aJ2q+ZeXY87SZIw+DD3u6ZOEycEi8BK58uV1cajuETuh1A==";
+        };
+        _biOEaBFK = {
+            "id" = "biOEaBFK";
+            "file" = "Re-Avaritia-neoforge-26.3-1.4.5.jar";
+            "hash" = "sha512-7iJH8Wm3Q+exCnwmEFo2qB4VDNs/6CRWQbtiphgt3rdQq2gairywtdBscGNL58W4cDUZMbgjsJ3KphzLKK7k4A==";
+        };
+        _Rkl6MLaO = {
+            "id" = "Rkl6MLaO";
+            "file" = "Re-Avaritia-fabric-26.3-1.4.5.jar";
+            "hash" = "sha512-pj0Hgp+RjYv8VNpd1YB5AaDnuGWki7VV5q/wB71EKAcCSaldU/nrXQIXAmjxLvMklZup05XJYW2RN1LDrZqQBw==";
+        };
+        _3HAJAmIv = {
+            "id" = "3HAJAmIv";
+            "file" = "Re-Avaritia-neoforge-1.21.11-1.4.5.jar";
+            "hash" = "sha512-80SW+TJKt6/ZR5qY1zr9hZuq78rH/zWdtAEqCJjMAVvl7taSrUuDOy9pvNOMO8YEP2qlxAgWzSsZWQnglEKE4A==";
+        };
+        _vHvsPKHe = {
+            "id" = "vHvsPKHe";
+            "file" = "Re-Avaritia-forge-1.20.1-1.4.5.jar";
+            "hash" = "sha512-Laj0yi2Rh8sf+/IOmIo3ZCwkewNDUtkWYviD5M40WP3/dP1DwNS2I1FsvS3fhzFqT+EzOOf9qlH68VQdxiwrmw==";
+        };
     in {
         "wPJom34X" = _wPJom34X;
         "FFn9M9Be" = _FFn9M9Be;
@@ -260,17 +295,24 @@ let
         "21L9CJ39" = _21L9CJ39;
         "PIZk2hki" = _PIZk2hki;
         "RN6Eu9Y3" = _RN6Eu9Y3;
+        "7HzycbjR" = _7HzycbjR;
+        "hy0E9Mz3" = _hy0E9Mz3;
+        "JjiU4Jsj" = _JjiU4Jsj;
+        "biOEaBFK" = _biOEaBFK;
+        "Rkl6MLaO" = _Rkl6MLaO;
+        "3HAJAmIv" = _3HAJAmIv;
+        "vHvsPKHe" = _vHvsPKHe;
         "forge-1.20" = _vigcKMZ9;
-        "forge-1.20.1" = _PIZk2hki;
+        "forge-1.20.1" = _vHvsPKHe;
         "neoforge-1.20" = _vigcKMZ9;
         "neoforge-1.20.1" = _5muSI5qX;
         "neoforge-1.20.4" = _I64tc9zs;
-        "neoforge-1.21.1" = _RN6Eu9Y3;
-        "neoforge-26.1.2" = _gdorhBGg;
-        "neoforge-26.3" = _ke1KwklO;
-        "neoforge-1.21.11" = _EcNykOKu;
-        "fabric-1.20.1" = _L0BhOua9;
-        "fabric-26.3" = _21L9CJ39;
+        "neoforge-1.21.1" = _hy0E9Mz3;
+        "neoforge-26.1.2" = _JjiU4Jsj;
+        "neoforge-26.3" = _biOEaBFK;
+        "neoforge-1.21.11" = _3HAJAmIv;
+        "fabric-1.20.1" = _7HzycbjR;
+        "fabric-26.3" = _Rkl6MLaO;
         "pkg-1.3.4" = _wPJom34X;
         "pkg-1.3.5.3" = _I64tc9zs;
         "pkg-1.3.6.0" = _9cYlLjSp;
@@ -305,7 +347,14 @@ let
         "pkg-26.3-1.4.4-fabric" = _21L9CJ39;
         "pkg-1.20.1-1.4.4-release" = _PIZk2hki;
         "pkg-1.21.1-1.4.4-release" = _RN6Eu9Y3;
-        "default" = _RN6Eu9Y3;
+        "pkg-1.4.5+fabric-1.20.1" = _7HzycbjR;
+        "pkg-1.4.5+neoforge-1.21.1" = _hy0E9Mz3;
+        "pkg-1.4.5+neoforge-26.1.2" = _JjiU4Jsj;
+        "pkg-1.4.5+neoforge-26.3" = _biOEaBFK;
+        "pkg-1.4.5+fabric-26.3" = _Rkl6MLaO;
+        "pkg-1.4.5+neoforge-1.21.11" = _3HAJAmIv;
+        "pkg-1.4.5+forge-1.20.1" = _vHvsPKHe;
+        "default" = _vHvsPKHe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "re-avaritia";

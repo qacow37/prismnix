@@ -26,21 +26,34 @@ let
             "file" = "blockysiege-fabric-1.21.1-4.0.0.jar";
             "hash" = "sha512-vo7TZGIdJW2ABsKeDK8MUU/4c4N6+NjftWFrGUkWmiMkqI56c/w2MtZ18mNPZwKQWElvqpR8X/GaDU35aZ2Qig==";
         };
+        _DBWBX4k6 = {
+            "id" = "DBWBX4k6";
+            "file" = "blockysiege-neoforge-1.21.1-7.1.0.jar";
+            "hash" = "sha512-wuOZdXKBckOsJ8PMLTOaPD+CW2s1ze/bELv/UgGBWUAybIxhtEtGdJdtvszjuJ4bsgaaOwv73ZxbBDvl+B9QUA==";
+        };
+        _lHVDdQwB = {
+            "id" = "lHVDdQwB";
+            "file" = "blockysiege-fabric-1.21.1-7.1.0.jar";
+            "hash" = "sha512-y/pE3uYE0ZcF3j48a4v9j5MgUh+e/nGDHg4VoPc/Q2Z0jupRq9UykMidzC8R2fcib0rVWUs52A1ZcRIIaTyrhg==";
+        };
     in {
         "yK4M5yyk" = _yK4M5yyk;
         "bUe8xRpg" = _bUe8xRpg;
         "3lKpcaUY" = _3lKpcaUY;
         "xLxrET4j" = _xLxrET4j;
         "HolQDrK9" = _HolQDrK9;
+        "DBWBX4k6" = _DBWBX4k6;
+        "lHVDdQwB" = _lHVDdQwB;
         "forge-1.19.2" = _yK4M5yyk;
         "forge-1.20.1" = _3lKpcaUY;
-        "neoforge-1.21.1" = _xLxrET4j;
-        "fabric-1.21.1" = _HolQDrK9;
+        "neoforge-1.21.1" = _DBWBX4k6;
+        "fabric-1.21.1" = _lHVDdQwB;
         "pkg-5.1.0" = _yK4M5yyk;
         "pkg-6.0.1" = _bUe8xRpg;
         "pkg-6.0.2" = _3lKpcaUY;
         "pkg-7.0.0" = _HolQDrK9;
-        "default" = _HolQDrK9;
+        "pkg-7.1.0" = _lHVDdQwB;
+        "default" = _lHVDdQwB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "luckys-blocky-siege";

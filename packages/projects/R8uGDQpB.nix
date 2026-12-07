@@ -686,6 +686,11 @@ let
             "file" = "worldweaver-26.3.10.jar";
             "hash" = "sha512-5yJjyyodn+updoikbItSaE1nFssgp1OI8XzqE3FWfCj0y63nUUV7lA2DNiKagJyfqJo/a6wZksPldojiqhiUng==";
         };
+        _BbJSxTDS = {
+            "id" = "BbJSxTDS";
+            "file" = "worldweaver-21.0.35.jar";
+            "hash" = "sha512-NslxgeFBynVQVOIkpMdpISKk3hQSo8TWQjW3Nep0lWZbbCE7gpm+JWXnM90AQv+Lo90kYZ1AO9MY7tZ573Zbew==";
+        };
     in {
         "b5oHgO1t" = _b5oHgO1t;
         "nAsLkO2i" = _nAsLkO2i;
@@ -824,8 +829,9 @@ let
         "UedM9xSY" = _UedM9xSY;
         "VtBwUBfJ" = _VtBwUBfJ;
         "T3hOrN6V" = _T3hOrN6V;
+        "BbJSxTDS" = _BbJSxTDS;
         "neoforge-1.21" = _OgiL2RzS;
-        "neoforge-1.21.1" = _7P9V2qa6;
+        "neoforge-1.21.1" = _BbJSxTDS;
         "neoforge-1.21.11" = _a9n9XiGD;
         "neoforge-26.1" = _hVMT5x9V;
         "neoforge-26.1.1" = _hVMT5x9V;
@@ -984,7 +990,8 @@ let
         "pkg-21.11.13-fabric" = _UedM9xSY;
         "pkg-26.3.7-fabric" = _VtBwUBfJ;
         "pkg-26.3.10" = _T3hOrN6V;
-        "default" = _T3hOrN6V;
+        "pkg-21.0.35" = _BbJSxTDS;
+        "default" = _BbJSxTDS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "worldweaver-neoforge";

@@ -231,6 +231,26 @@ let
             "file" = "skyrecipes-0.6.0+26.3.jar";
             "hash" = "sha512-PW58r+z7TPoBJa5/+aeHif8xSKzOMc1xqlM5i2KukJ0Ow+4Vs9KW1n6DqFzgguD9q4DIHYQfDXGSVSYe72YROA==";
         };
+        _u72gv7a1 = {
+            "id" = "u72gv7a1";
+            "file" = "skyrecipes-0.6.1+26.2.jar";
+            "hash" = "sha512-omrr7W50Cxy6XdbLu/dFnlsIfS4Pqao/4eJ3xPLY8ngWfhZnjjPFJ1AidlVIJLZJlpRsuFom2JB+oKPo5Rnd2g==";
+        };
+        _Rt2sbyIt = {
+            "id" = "Rt2sbyIt";
+            "file" = "skyrecipes-0.6.1+26.3.jar";
+            "hash" = "sha512-dxaCXUXFF6lqqCyuiZmKKutabw1ZO9GmyNGO7A0Gk8j54ZpBQUG+IJ+Az2VRtkRW7mCYJM255fj+EECmhudLXg==";
+        };
+        _i48rXN0T = {
+            "id" = "i48rXN0T";
+            "file" = "skyrecipes-0.6.2+26.2.jar";
+            "hash" = "sha512-iDYfAN4GOUHOQY+5MUa79dx63+9PtjvWDQaiaTgTu2w+9feOZRzeGiZSxNTkthaXXLH3PgqPFyrC0O7o15teBQ==";
+        };
+        _PSyjv96Q = {
+            "id" = "PSyjv96Q";
+            "file" = "skyrecipes-0.6.2+26.3.jar";
+            "hash" = "sha512-vuHwnh10MPjVo6ryCeWVLw2dZk7cAsXFRgx8tEKgJwvzh0hPO0K0Xw6YcGw5YVkWKni7T4ag3c5CoQAK54gCug==";
+        };
     in {
         "WbrS3DNQ" = _WbrS3DNQ;
         "u3W1qY5A" = _u3W1qY5A;
@@ -278,11 +298,15 @@ let
         "RuqdGQIT" = _RuqdGQIT;
         "bVy5XT2u" = _bVy5XT2u;
         "uuM2ttxr" = _uuM2ttxr;
+        "u72gv7a1" = _u72gv7a1;
+        "Rt2sbyIt" = _Rt2sbyIt;
+        "i48rXN0T" = _i48rXN0T;
+        "PSyjv96Q" = _PSyjv96Q;
         "fabric-26.1" = _3oXGzOkQ;
         "fabric-26.1.1" = _3oXGzOkQ;
         "fabric-26.1.2" = _3oXGzOkQ;
-        "fabric-26.2" = _bVy5XT2u;
-        "fabric-26.3" = _uuM2ttxr;
+        "fabric-26.2" = _i48rXN0T;
+        "fabric-26.3" = _PSyjv96Q;
         "pkg-v0.1.0-mc26.1.2" = _WbrS3DNQ;
         "pkg-v0.2.0-mc26.1.2" = _u3W1qY5A;
         "pkg-v0.2.1-mc26.1.2" = _Dphii8pL;
@@ -329,7 +353,11 @@ let
         "pkg-v0.5.13-mc26.2" = _RuqdGQIT;
         "pkg-v0.6.0-mc26.2" = _bVy5XT2u;
         "pkg-v0.6.0-mc26.3" = _uuM2ttxr;
-        "default" = _uuM2ttxr;
+        "pkg-v0.6.1-mc26.2" = _u72gv7a1;
+        "pkg-v0.6.1-mc26.3" = _Rt2sbyIt;
+        "pkg-v0.6.2-mc26.2" = _i48rXN0T;
+        "pkg-v0.6.2-mc26.3" = _PSyjv96Q;
+        "default" = _PSyjv96Q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhanced-skyrecipes";

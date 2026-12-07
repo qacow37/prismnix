@@ -101,6 +101,11 @@ let
             "file" = "SSRD-2.1.0-1.21.1.jar";
             "hash" = "sha512-1ABaajJqyOPJy59CMpl9E6rLiLgQCjJobwRtlVWoo634PSYUCxHvYiSeW+aw/1UrrAm6143ATKyFOK9J0s9CvA==";
         };
+        _1yrCelAs = {
+            "id" = "1yrCelAs";
+            "file" = "SSRD-2.1.1-beta-1.21.1.jar";
+            "hash" = "sha512-CFjTxZq0XDrjiLDJvk3jhVjwVBVT0cC9ffJobuxL99f4t3vCDjjc5WfBw+olYCynjQcZxQBgZ2KtsaOcbAiEUA==";
+        };
     in {
         "Zln1DwJV" = _Zln1DwJV;
         "fUtsd2ok" = _fUtsd2ok;
@@ -122,7 +127,8 @@ let
         "iZflRKdV" = _iZflRKdV;
         "Zdhm9p2k" = _Zdhm9p2k;
         "jwAbL8a9" = _jwAbL8a9;
-        "neoforge-1.21.1" = _jwAbL8a9;
+        "1yrCelAs" = _1yrCelAs;
+        "neoforge-1.21.1" = _1yrCelAs;
         "pkg-0.1" = _Zln1DwJV;
         "pkg-0.2" = _fUtsd2ok;
         "pkg-0.3" = _SQ9q5sG9;
@@ -143,7 +149,8 @@ let
         "pkg-1.8.7" = _iZflRKdV;
         "pkg-1.8.8" = _Zdhm9p2k;
         "pkg-2.1.0" = _jwAbL8a9;
-        "default" = _jwAbL8a9;
+        "pkg-2.1.1" = _1yrCelAs;
+        "default" = _1yrCelAs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ssrd";

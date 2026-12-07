@@ -416,6 +416,11 @@ let
             "file" = "ultimatecompression-1.21.1-3.2.1_neoforge.jar";
             "hash" = "sha512-ukEFumRA4ziftNHsqhBNCI/Ymd9TXu1ExDdmQpfTby1Cm7NADh2R2a86GcEHtRESdGXONRYntWHDMOonhnPn7Q==";
         };
+        _OanIFzdb = {
+            "id" = "OanIFzdb";
+            "file" = "ultimatecompression-1.21.1-3.2.2_neoforge.jar";
+            "hash" = "sha512-1TjwrWHyCEXkOMSnzJhipn804BQizs/DJPNP/wIEocSVszkq7vaVSl/1uN/WBuAX3udFvVqveeKU/Dhdmc2i5A==";
+        };
     in {
         "ZUvRShKA" = _ZUvRShKA;
         "M8YWDOXj" = _M8YWDOXj;
@@ -500,10 +505,11 @@ let
         "mchty4fD" = _mchty4fD;
         "OXGEWeu0" = _OXGEWeu0;
         "K2Up7Hbd" = _K2Up7Hbd;
+        "OanIFzdb" = _OanIFzdb;
         "forge-1.18.2" = _M8YWDOXj;
         "forge-1.20.1" = _SRKMNU1o;
         "forge-1.21.1" = _oJDfFzyN;
-        "neoforge-1.21.1" = _K2Up7Hbd;
+        "neoforge-1.21.1" = _OanIFzdb;
         "neoforge-1.21.2" = _Z7IQUFwO;
         "neoforge-1.21.3" = _MbPTiQs7;
         "neoforge-1.21.4" = _Xv9J4Mrb;
@@ -615,7 +621,8 @@ let
         "pkg-26.3-3.5.0_fabric" = _mchty4fD;
         "pkg-26.3-3.5.0_neoforge" = _OXGEWeu0;
         "pkg-1.21.1-3.2.1_neoforge" = _K2Up7Hbd;
-        "default" = _K2Up7Hbd;
+        "pkg-1.21.1-3.2.2_neoforge" = _OanIFzdb;
+        "default" = _OanIFzdb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ultimate-compression";

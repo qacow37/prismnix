@@ -206,6 +206,16 @@ let
             "file" = "intelligentvillagers-9.1.6.jar";
             "hash" = "sha512-LmhjNM75NmMXsGUPy3ykGLGYpuIdQNUHOX6phGG+uTbHyuMm+edo+ylEEoiO/n6Zf33fpvTj8ufGD6srFAgOGw==";
         };
+        _qtsWXVtL = {
+            "id" = "qtsWXVtL";
+            "file" = "intelligentvillagers-9.1.6.jar";
+            "hash" = "sha512-uCVO4lCdyj+rIOw9VNRjw4MMKv17lopGWvsm/iuo2kKETYy6lGNU22DbYXC8ZpvODeTF0ru6N/qIjkJ52cJJvg==";
+        };
+        _vGXFXQ7N = {
+            "id" = "vGXFXQ7N";
+            "file" = "intelligentvillagers-9.1.6.jar";
+            "hash" = "sha512-OzIH6Tqauc9/FKz10wuvybH74auKHZvr4PrZ/f+2q92vaEJIIpnxkgXvA5LNFCnCbqlnefxTwb/zb+zjWsh/yA==";
+        };
     in {
         "6w46s4kp" = _6w46s4kp;
         "uVss2DmQ" = _uVss2DmQ;
@@ -248,7 +258,9 @@ let
         "GhT10Gs7" = _GhT10Gs7;
         "P0eUVktg" = _P0eUVktg;
         "JByjhMYC" = _JByjhMYC;
-        "neoforge-1.21.1" = _JByjhMYC;
+        "qtsWXVtL" = _qtsWXVtL;
+        "vGXFXQ7N" = _vGXFXQ7N;
+        "neoforge-1.21.1" = _vGXFXQ7N;
         "pkg-6.0.0" = _6w46s4kp;
         "pkg-6.0.1" = _uVss2DmQ;
         "pkg-6.0.2" = _VSiJBvx0;
@@ -290,7 +302,9 @@ let
         "pkg-9.1.4" = _GhT10Gs7;
         "pkg-9.1.5" = _P0eUVktg;
         "pkg-9.1.6" = _JByjhMYC;
-        "default" = _JByjhMYC;
+        "pkg-9.1.7" = _qtsWXVtL;
+        "pkg-9.1.8" = _vGXFXQ7N;
+        "default" = _vGXFXQ7N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nations-villagers-ai-reborn";

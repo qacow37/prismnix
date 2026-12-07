@@ -51,6 +51,11 @@ let
             "file" = "sleepwarp-2.13.0+26.3-rc-3.jar";
             "hash" = "sha512-cKZX2UmMwsgBIrfF8VWoqR0bE/XnaJVKEUbRW5k+by6yo8zYZoD6VNsdh9IDDiFpNVnRNAVULYUYN6IbR39j+w==";
         };
+        _GCGr9zLW = {
+            "id" = "GCGr9zLW";
+            "file" = "sleepwarp-2.14.0+26.4-rc-1.jar";
+            "hash" = "sha512-cqsVDrZRr25XBEqeGWqzWFqci+UTSuHazv9uONigVlXNtJPhv752YP7LyypEPTZlAXWy1BlsAqFrSAFRhRSaRw==";
+        };
     in {
         "LzlGw3Uq" = _LzlGw3Uq;
         "llYgRMp5" = _llYgRMp5;
@@ -62,6 +67,7 @@ let
         "hDaIO5er" = _hDaIO5er;
         "QsGZ9Vlw" = _QsGZ9Vlw;
         "gJSdXSWG" = _gJSdXSWG;
+        "GCGr9zLW" = _GCGr9zLW;
         "fabric-1.21" = _LzlGw3Uq;
         "fabric-1.21.1" = _LzlGw3Uq;
         "fabric-1.21.3" = _llYgRMp5;
@@ -81,6 +87,7 @@ let
         "fabric-26.2" = _QsGZ9Vlw;
         "fabric-26.3-rc-3" = _gJSdXSWG;
         "fabric-26.3" = _gJSdXSWG;
+        "fabric-26.4-rc-1" = _GCGr9zLW;
         "quilt-1.21" = _LzlGw3Uq;
         "quilt-1.21.1" = _LzlGw3Uq;
         "quilt-1.21.3" = _llYgRMp5;
@@ -104,7 +111,8 @@ let
         "pkg-2.11.0+26.1" = _hDaIO5er;
         "pkg-2.12.0+26.2" = _QsGZ9Vlw;
         "pkg-2.13.0+26.3-rc-3" = _gJSdXSWG;
-        "default" = _gJSdXSWG;
+        "pkg-2.14.0+26.4-rc-1" = _GCGr9zLW;
+        "default" = _GCGr9zLW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sleep-warp-updated";

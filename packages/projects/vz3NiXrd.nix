@@ -301,6 +301,16 @@ let
             "file" = "bat-membrane-v4.0.0+mc1.21.1.jar";
             "hash" = "sha512-WcIw+hYKLlfZDFjh7AmaOy1o6zoqzZVht9DX4DsaMcLb11aqWdeCMQiaO+69dJWbcq3IXVXLRimOyKlnPYShxw==";
         };
+        _Q8PXVOXd = {
+            "id" = "Q8PXVOXd";
+            "file" = "bat-membrane-v2.0.0+mc1.20.1.zip";
+            "hash" = "sha512-UpbEHhK0QnaMLzprjd18vJ40fW4Eic7MgGhdvRJaH8ZMXpdBK4VgY9OV9h0lO3MA/b97CDo+AzuGwGgpJFiM3A==";
+        };
+        _krPz3edQ = {
+            "id" = "krPz3edQ";
+            "file" = "bat-membrane-v2.0.0+mc1.20.1.jar";
+            "hash" = "sha512-30mveHNTi9MlMXDUNNt9tC8w5xDF/T//s2330PY/QBmTKL9b+c7ZWC4fbMbLrwqjQLSyYBRh64yVTC00O/DTtA==";
+        };
     in {
         "esOKNDq1" = _esOKNDq1;
         "etyDdZoA" = _etyDdZoA;
@@ -362,11 +372,13 @@ let
         "ah2Ytd6v" = _ah2Ytd6v;
         "LAmSrEtp" = _LAmSrEtp;
         "UK5JzhS6" = _UK5JzhS6;
+        "Q8PXVOXd" = _Q8PXVOXd;
+        "krPz3edQ" = _krPz3edQ;
         "datapack-1.20.4" = _Xa95cFYT;
         "datapack-1.20.5" = _b6aXZGgp;
         "datapack-1.20.6" = _b6aXZGgp;
         "datapack-1.20" = _9xJAMkuK;
-        "datapack-1.20.1" = _2uIGPgm6;
+        "datapack-1.20.1" = _Q8PXVOXd;
         "datapack-1.21" = _gLIGyI4A;
         "datapack-1.21.1" = _LAmSrEtp;
         "datapack-1.21.2" = _gLIGyI4A;
@@ -388,7 +400,7 @@ let
         "fabric-1.20.5" = _9303eWmM;
         "fabric-1.20.6" = _9303eWmM;
         "fabric-1.20" = _2NYYtmUS;
-        "fabric-1.20.1" = _IFIGaby7;
+        "fabric-1.20.1" = _krPz3edQ;
         "fabric-1.21" = _4dPyaNRb;
         "fabric-1.21.1" = _UK5JzhS6;
         "fabric-1.21.2" = _4dPyaNRb;
@@ -410,7 +422,7 @@ let
         "forge-1.20.5" = _9303eWmM;
         "forge-1.20.6" = _9303eWmM;
         "forge-1.20" = _2NYYtmUS;
-        "forge-1.20.1" = _IFIGaby7;
+        "forge-1.20.1" = _krPz3edQ;
         "forge-1.21" = _4dPyaNRb;
         "forge-1.21.1" = _UK5JzhS6;
         "forge-1.21.2" = _4dPyaNRb;
@@ -432,7 +444,7 @@ let
         "quilt-1.20.5" = _9303eWmM;
         "quilt-1.20.6" = _9303eWmM;
         "quilt-1.20" = _2NYYtmUS;
-        "quilt-1.20.1" = _IFIGaby7;
+        "quilt-1.20.1" = _krPz3edQ;
         "quilt-1.21" = _4dPyaNRb;
         "quilt-1.21.1" = _UK5JzhS6;
         "quilt-1.21.2" = _4dPyaNRb;
@@ -467,6 +479,7 @@ let
         "neoforge-26.1.2" = _RgT3UbTy;
         "neoforge-26.2" = _RgT3UbTy;
         "neoforge-26.3" = _RgT3UbTy;
+        "neoforge-1.20.1" = _krPz3edQ;
         "paper-26.3" = _ah2Ytd6v;
         "paper-26.2" = _ah2Ytd6v;
         "paper-26.1.2" = _ah2Ytd6v;
@@ -530,7 +543,9 @@ let
         "pkg-v3.2.2+plugin" = _ah2Ytd6v;
         "pkg-v4.0.0+mc1.21.1" = _LAmSrEtp;
         "pkg-v4.0.0+mc1.21.1+mod" = _UK5JzhS6;
-        "default" = _UK5JzhS6;
+        "pkg-v2.0.0+mc1.20.1" = _Q8PXVOXd;
+        "pkg-v2.0.0+mc1.20.1+mod" = _krPz3edQ;
+        "default" = _krPz3edQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bat-membrane";

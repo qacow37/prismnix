@@ -16,17 +16,29 @@ let
             "file" = "mountools-for-axiom-1.21.11.jar";
             "hash" = "sha512-UmxFEgYtyHPAS7CfYZXS1NN0RX192ccStNSoNLltogKk/DPnXQ4w6Jn3nmINii4S0zEYaDaF+GgNAjwsthfHhA==";
         };
+        _8GhfCCag = {
+            "id" = "8GhfCCag";
+            "file" = "mountools-for-axiom-26.1-26.3.jar";
+            "hash" = "sha512-HU9cEAWnPF1iCQPSg/YDskduU4BgwIWLPUKA0xXsmvi/SIDoYJhO4H4zeSACBkj/m/KzAvbU3O4IwTHRhyPZ7w==";
+        };
     in {
         "X72BER8y" = _X72BER8y;
         "BNyaG6fi" = _BNyaG6fi;
         "uSCxFbkj" = _uSCxFbkj;
+        "8GhfCCag" = _8GhfCCag;
         "fabric-1.21.9" = _X72BER8y;
         "fabric-1.21.10" = _BNyaG6fi;
         "fabric-1.21.11" = _uSCxFbkj;
+        "fabric-26.3" = _8GhfCCag;
+        "fabric-26.2" = _8GhfCCag;
+        "fabric-26.1.2" = _8GhfCCag;
+        "fabric-26.1.1" = _8GhfCCag;
+        "fabric-26.1" = _8GhfCCag;
         "pkg-1.21.9" = _X72BER8y;
         "pkg-1.21.10" = _BNyaG6fi;
         "pkg-1.21.11" = _uSCxFbkj;
-        "default" = _uSCxFbkj;
+        "pkg-26.1-26.3" = _8GhfCCag;
+        "default" = _8GhfCCag;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mountools_for_axiom";

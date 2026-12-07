@@ -221,6 +221,11 @@ let
             "file" = "banhammer-0.19.0+26.3.jar";
             "hash" = "sha512-Y/FGr/dnCQnouH4ZA+Va6RYzk491TEhSUZNLNJAMxexweXVzkduY0OC9m2Uj+iFikostej59SNie0YpnbbYuoQ==";
         };
+        _Cq7LdT3e = {
+            "id" = "Cq7LdT3e";
+            "file" = "banhammer-0.20.0+26.4.jar";
+            "hash" = "sha512-ovr4rDH8gXvtq9525AFeUsATOx2N1bt4Av/U+T/u3BK1IiOmwsVSfkuW1dr5yNbTIPqPRKkBphZfkH/WzkzuiA==";
+        };
     in {
         "osdFztQZ" = _osdFztQZ;
         "PVn1crWB" = _PVn1crWB;
@@ -266,6 +271,7 @@ let
         "OJVQ59rO" = _OJVQ59rO;
         "xUgGCfIR" = _xUgGCfIR;
         "1BJyGiA7" = _1BJyGiA7;
+        "Cq7LdT3e" = _Cq7LdT3e;
         "fabric-1.16.5" = _fxpfWz5v;
         "fabric-1.17" = _4IZ1gFR4;
         "fabric-1.17.1" = _TgennJhb;
@@ -313,6 +319,7 @@ let
         "fabric-26.2" = _xUgGCfIR;
         "fabric-26.3-rc-1" = _1BJyGiA7;
         "fabric-26.3" = _1BJyGiA7;
+        "fabric-26.4-rc-1" = _Cq7LdT3e;
         "quilt-1.18.2" = _cDpBStay;
         "quilt-1.19-rc2" = _s4GYe0wd;
         "quilt-1.19" = _s4GYe0wd;
@@ -393,7 +400,8 @@ let
         "pkg-0.17.0-pre.1+26.1" = _OJVQ59rO;
         "pkg-0.18.0+26.2" = _xUgGCfIR;
         "pkg-0.19.0+26.3" = _1BJyGiA7;
-        "default" = _1BJyGiA7;
+        "pkg-0.20.0+26.4" = _Cq7LdT3e;
+        "default" = _Cq7LdT3e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "banhammer";

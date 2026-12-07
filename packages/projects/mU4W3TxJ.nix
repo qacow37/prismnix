@@ -191,6 +191,46 @@ let
             "file" = "simple-multiplayer-ping-1.21.6-1.21.8.jar";
             "hash" = "sha512-zzUcIb/ByS++ksL0YDp2ZOAqbqMB5FBlJQIqGoAAA38CSgP04N25SGMIsY/Dj8vbnYED9IZFrQ8pA6fCBD3xEA==";
         };
+        _3fqmYSBn = {
+            "id" = "3fqmYSBn";
+            "file" = "simple-multiplayer-ping-1.21-1.21.1.jar";
+            "hash" = "sha512-ecQwAoP8+XjxdtNVyyvmk6HOLKIH5iGwnhG+fWnBWq68VH7ysQSOcpfjrRIWSTStgZvuZgv05T6tAnwaee0H8w==";
+        };
+        _JmoVueak = {
+            "id" = "JmoVueak";
+            "file" = "simple-multiplayer-ping-1.21.2-1.21.4.jar";
+            "hash" = "sha512-HmCGiYZVnFViQ81sXnoYGMHNjRHSdr9K5SWorTxCHJVPl3S9Nr301XufITN3IxSiD8UvNSTtfy7oN2NcMKYN1g==";
+        };
+        _P3WRdZ8Q = {
+            "id" = "P3WRdZ8Q";
+            "file" = "simple-multiplayer-ping-1.21.5.jar";
+            "hash" = "sha512-C7AoL6WTl5uIQVHQcmL1Da/tMfRPMyNC/PE9j7d0mIhGE5e4xw4EzcRMsqFZIBN/dcnhmFS89L4+4QEZyX1+bg==";
+        };
+        _B2Gx4KjC = {
+            "id" = "B2Gx4KjC";
+            "file" = "simple-multiplayer-ping-1.21.6-1.21.8.jar";
+            "hash" = "sha512-eyoZ3f03VJA4iYV/I9ShrbVcWLHjzOSB7vZjgQ8WynZCg399lxCZwkzwpsQN1AvSN4sm6SirzoJCaxqcANJUjg==";
+        };
+        _r6V59Weu = {
+            "id" = "r6V59Weu";
+            "file" = "simple-multiplayer-ping-1.21.9-1.21.10.jar";
+            "hash" = "sha512-fgUWlZtiGTUj6zsk4Qbj/F2exG5l1oI0neOYY+3r55IggDHBIsh8cyNmSxfKCIIU3+nfxENac6V0yblrQuyPmw==";
+        };
+        _7VII88xp = {
+            "id" = "7VII88xp";
+            "file" = "simple-multiplayer-ping-1.21.11.jar";
+            "hash" = "sha512-3OU/Ftl2+s0ANvs3sMhGWHU+CVRvm6qAtcoBoq1nF6LXYpoocP35HUl+qYYmxnXXCrDCMOi+p/b6ea58QPtRAQ==";
+        };
+        _jHeHCXaz = {
+            "id" = "jHeHCXaz";
+            "file" = "simple-multiplayer-ping-26.2.jar";
+            "hash" = "sha512-QBBdqxQk3Qv5k9pUWaMAIUOqeXxNxi5el+tCvwpaMty4Mcs3C4EzXSAAX7GwgPG2tBC2Yg4IT3oQ/ToMvrAjKg==";
+        };
+        _8Di6DhU8 = {
+            "id" = "8Di6DhU8";
+            "file" = "simple-multiplayer-ping-26.3.jar";
+            "hash" = "sha512-XSNUy+5sURt32pRKtkmyAVG9ULOU8rjkDLqaIccaJJGQvJIrmDAxOZ+TXgflhKXhHXGXRQzpMlz2svdXzqcuyQ==";
+        };
     in {
         "bB3YryFW" = _bB3YryFW;
         "KMzZX1X8" = _KMzZX1X8;
@@ -230,20 +270,28 @@ let
         "OjPaumFb" = _OjPaumFb;
         "9O9jKLvr" = _9O9jKLvr;
         "yn64dkBi" = _yn64dkBi;
-        "fabric-1.21.11" = _hXpKw5na;
-        "fabric-1.21.9" = _hXpKw5na;
-        "fabric-1.21.10" = _hXpKw5na;
-        "fabric-1.21" = _SvR9KWPL;
-        "fabric-1.21.1" = _SvR9KWPL;
-        "fabric-1.21.2" = _OjPaumFb;
-        "fabric-1.21.3" = _OjPaumFb;
-        "fabric-1.21.4" = _OjPaumFb;
-        "fabric-1.21.5" = _9O9jKLvr;
-        "fabric-1.21.6" = _yn64dkBi;
-        "fabric-1.21.7" = _yn64dkBi;
-        "fabric-1.21.8" = _yn64dkBi;
-        "fabric-26.2" = _FMDiNgy3;
-        "fabric-26.3" = _BXw1qLqr;
+        "3fqmYSBn" = _3fqmYSBn;
+        "JmoVueak" = _JmoVueak;
+        "P3WRdZ8Q" = _P3WRdZ8Q;
+        "B2Gx4KjC" = _B2Gx4KjC;
+        "r6V59Weu" = _r6V59Weu;
+        "7VII88xp" = _7VII88xp;
+        "jHeHCXaz" = _jHeHCXaz;
+        "8Di6DhU8" = _8Di6DhU8;
+        "fabric-1.21.11" = _7VII88xp;
+        "fabric-1.21.9" = _r6V59Weu;
+        "fabric-1.21.10" = _r6V59Weu;
+        "fabric-1.21" = _3fqmYSBn;
+        "fabric-1.21.1" = _3fqmYSBn;
+        "fabric-1.21.2" = _JmoVueak;
+        "fabric-1.21.3" = _JmoVueak;
+        "fabric-1.21.4" = _JmoVueak;
+        "fabric-1.21.5" = _P3WRdZ8Q;
+        "fabric-1.21.6" = _B2Gx4KjC;
+        "fabric-1.21.7" = _B2Gx4KjC;
+        "fabric-1.21.8" = _B2Gx4KjC;
+        "fabric-26.2" = _jHeHCXaz;
+        "fabric-26.3" = _8Di6DhU8;
         "pkg-0.1.0" = _bB3YryFW;
         "pkg-0.2.0" = _KMzZX1X8;
         "pkg-0.3.0" = _vyiDLyuW;
@@ -255,7 +303,8 @@ let
         "pkg-1.9" = _tjEAsY6F;
         "pkg-1.9.1" = _uBWeYsdI;
         "pkg-2" = _yn64dkBi;
-        "default" = _yn64dkBi;
+        "pkg-3" = _8Di6DhU8;
+        "default" = _8Di6DhU8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplemultiplayerping";

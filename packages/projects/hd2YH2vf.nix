@@ -596,6 +596,16 @@ let
             "file" = "crop-and-kettle-v1.3.17.jar";
             "hash" = "sha512-DjFR8/MBeQ6Xg952RMeW98OG71brBdowJgalCaVoiJOCgtXtD510iZCKntQ5VjizlT6bvBQgiuTg3CWhv9K75g==";
         };
+        _Xjhk5z7K = {
+            "id" = "Xjhk5z7K";
+            "file" = "CropAndKettle-v1.4-Data-Pack.zip";
+            "hash" = "sha512-TDC3Y9ba4HlOSWVihavRzcmHBTbvntDz8j5GGtMXsen7XSdhPAQKjDotqJpCUP7bi8noPBzDotCxlvDicWXn2w==";
+        };
+        _WZsjBceN = {
+            "id" = "WZsjBceN";
+            "file" = "crop-and-kettle-v1.4.jar";
+            "hash" = "sha512-ESyd4Qs6L8SYqe4oTKWJBId7DkT+D5rqLSXuXr5Legunt+rD4ns+NjKMlt+xW98pitE+wqphxLmFhPjQxTkicw==";
+        };
     in {
         "HxxlfjBw" = _HxxlfjBw;
         "4iN8n0Yj" = _4iN8n0Yj;
@@ -716,6 +726,8 @@ let
         "4mKdTRbU" = _4mKdTRbU;
         "1HOzCnCr" = _1HOzCnCr;
         "70uohCh0" = _70uohCh0;
+        "Xjhk5z7K" = _Xjhk5z7K;
+        "WZsjBceN" = _WZsjBceN;
         "datapack-1.21.6" = _BA5kIRas;
         "datapack-1.21.7" = _BA5kIRas;
         "datapack-1.21.8" = _BA5kIRas;
@@ -726,7 +738,7 @@ let
         "datapack-26.1.1" = _VMqc1pqB;
         "datapack-26.1.2" = _VMqc1pqB;
         "datapack-26.2" = _VMqc1pqB;
-        "datapack-26.3" = _1HOzCnCr;
+        "datapack-26.3" = _Xjhk5z7K;
         "fabric-1.21.6" = _Ky2ni89k;
         "fabric-1.21.7" = _Ky2ni89k;
         "fabric-1.21.8" = _Ky2ni89k;
@@ -737,7 +749,7 @@ let
         "fabric-26.1.1" = _ZsKxsUNy;
         "fabric-26.1.2" = _ZsKxsUNy;
         "fabric-26.2" = _ZsKxsUNy;
-        "fabric-26.3" = _70uohCh0;
+        "fabric-26.3" = _WZsjBceN;
         "forge-1.21.6" = _Ky2ni89k;
         "forge-1.21.7" = _Ky2ni89k;
         "forge-1.21.8" = _Ky2ni89k;
@@ -748,7 +760,7 @@ let
         "forge-26.1.1" = _ZsKxsUNy;
         "forge-26.1.2" = _ZsKxsUNy;
         "forge-26.2" = _ZsKxsUNy;
-        "forge-26.3" = _70uohCh0;
+        "forge-26.3" = _WZsjBceN;
         "neoforge-1.21.6" = _Ky2ni89k;
         "neoforge-1.21.7" = _Ky2ni89k;
         "neoforge-1.21.8" = _Ky2ni89k;
@@ -759,7 +771,7 @@ let
         "neoforge-26.1.1" = _ZsKxsUNy;
         "neoforge-26.1.2" = _ZsKxsUNy;
         "neoforge-26.2" = _ZsKxsUNy;
-        "neoforge-26.3" = _70uohCh0;
+        "neoforge-26.3" = _WZsjBceN;
         "quilt-1.21.6" = _Ky2ni89k;
         "quilt-1.21.7" = _Ky2ni89k;
         "quilt-1.21.8" = _Ky2ni89k;
@@ -770,7 +782,7 @@ let
         "quilt-26.1.1" = _ZsKxsUNy;
         "quilt-26.1.2" = _ZsKxsUNy;
         "quilt-26.2" = _ZsKxsUNy;
-        "quilt-26.3" = _70uohCh0;
+        "quilt-26.3" = _WZsjBceN;
         "pkg-0.9" = _HxxlfjBw;
         "pkg-1.0" = _4iN8n0Yj;
         "pkg-1.0+mod" = _ISkANzM4;
@@ -890,7 +902,9 @@ let
         "pkg-v1.3.16+mod" = _4mKdTRbU;
         "pkg-v1.3.17" = _1HOzCnCr;
         "pkg-v1.3.17+mod" = _70uohCh0;
-        "default" = _70uohCh0;
+        "pkg-v1.4" = _Xjhk5z7K;
+        "pkg-v1.4+mod" = _WZsjBceN;
+        "default" = _WZsjBceN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crop-and-kettle";

@@ -376,6 +376,16 @@ let
             "file" = "better_deco-neoforge-26.2-2.0.7.jar";
             "hash" = "sha512-krLthXwU/aC1wLAed4ay4JkFEiy2L8R6Sz6iVqydl0fMaH1xAak/nbXve/Dri5XvXKJQz9Fk+E8zzLJbTgHUWA==";
         };
+        _lDuw9Vhh = {
+            "id" = "lDuw9Vhh";
+            "file" = "better_deco-fabric-26.3-2.0.7.jar";
+            "hash" = "sha512-i+fthFpXMKmBvft1eLGfD0OQ5QFS39KtwyQbMnhWaADXcFMVnffQr3vr0yy2pgVmUn1ilKye/3Xo8hlMv1381Q==";
+        };
+        _DVLTzXFB = {
+            "id" = "DVLTzXFB";
+            "file" = "better_deco-neoforge-26.3-2.0.7.jar";
+            "hash" = "sha512-LI6EvYzLxgvp4U1ZS4V6ncCu6MGnH2zo2IKz/k+CjGlorEdZisuAUeBhe/fImhAMX6pp8X2a8yxqpARaJ51LlQ==";
+        };
     in {
         "zeC0nb7H" = _zeC0nb7H;
         "4iZUq9SA" = _4iZUq9SA;
@@ -452,6 +462,8 @@ let
         "XRnkGHtE" = _XRnkGHtE;
         "YEJrBQ2d" = _YEJrBQ2d;
         "z8KOV4VP" = _z8KOV4VP;
+        "lDuw9Vhh" = _lDuw9Vhh;
+        "DVLTzXFB" = _DVLTzXFB;
         "neoforge-1.21.1" = _XRnkGHtE;
         "neoforge-1.21.4" = _nVzLUEjK;
         "neoforge-1.21.5" = _vT1DPocg;
@@ -463,12 +475,12 @@ let
         "neoforge-26.1.1" = _30u92iMH;
         "neoforge-26.1.2" = _4MCbPuf9;
         "neoforge-26.2" = _z8KOV4VP;
-        "neoforge-26.3" = _kKcxG51s;
+        "neoforge-26.3" = _DVLTzXFB;
         "forge-1.20.1" = _kcSYtCs7;
         "fabric-1.21.1" = _Z1yyd0Ay;
         "fabric-26.1.2" = _yHdQ108H;
         "fabric-26.2" = _YEJrBQ2d;
-        "fabric-26.3" = _8JlU0vvj;
+        "fabric-26.3" = _lDuw9Vhh;
         "pkg-1.0.0-NeoForge-1.21.1" = _zeC0nb7H;
         "pkg-1.0.2-NeoForge-1.21.1" = _4iZUq9SA;
         "pkg-1.0.3-NeoForge-1.21.4" = _8JubwuYO;
@@ -525,11 +537,11 @@ let
         "pkg-2.0.5" = _b87vRS5n;
         "pkg-2.0.6" = _8JlU0vvj;
         "pkg-2.0.7" = _eK5Dg2kQ;
-        "pkg-2.0.7+fabric" = _YEJrBQ2d;
-        "pkg-2.0.7+neoforge" = _z8KOV4VP;
+        "pkg-2.0.7+fabric" = _lDuw9Vhh;
+        "pkg-2.0.7+neoforge" = _DVLTzXFB;
         "pkg-2.0.8+fabric" = _Z1yyd0Ay;
         "pkg-2.0.8+neoforge" = _XRnkGHtE;
-        "default" = _z8KOV4VP;
+        "default" = _DVLTzXFB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better_deco";

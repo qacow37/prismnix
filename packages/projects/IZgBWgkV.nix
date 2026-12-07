@@ -981,6 +981,16 @@ let
             "file" = "improved-more-biomes-4.0.jar";
             "hash" = "sha512-FPMqmtsQwc7y8LtY68z2zlymAVFpmqWgtHxhDgDlo820oamNHnqcesnTb/pFVlBO/VncKI/zfzIQClJU11gbtQ==";
         };
+        _wMIY4B2G = {
+            "id" = "wMIY4B2G";
+            "file" = "More Biomes 26.3.zip";
+            "hash" = "sha512-WnLG4aU/S2IHmMgOZ4PUkpZU1qO7jNqzVBc7QGt96E5mWqjFQC3EKm92XiPb8IHjVr01skmv58peUR9qY89D3w==";
+        };
+        _I66q0D9F = {
+            "id" = "I66q0D9F";
+            "file" = "improved-more-biomes-4.0.jar";
+            "hash" = "sha512-ieJt8Asby/zt9O0YcVHioMgHGZPkVJySByeExxQyt9WicN4oDw7bnOPDvdzvm7Hwus6iH59STb4yilevHNGSag==";
+        };
     in {
         "mQ88LtY0" = _mQ88LtY0;
         "b35SeP0f" = _b35SeP0f;
@@ -1178,6 +1188,8 @@ let
         "s8nH5KmH" = _s8nH5KmH;
         "zJ4xvGep" = _zJ4xvGep;
         "D6zUGIiy" = _D6zUGIiy;
+        "wMIY4B2G" = _wMIY4B2G;
+        "I66q0D9F" = _I66q0D9F;
         "datapack-1.21.5" = _bkYNgBeG;
         "datapack-1.21.6" = _bkYNgBeG;
         "datapack-1.21.7" = _bkYNgBeG;
@@ -1206,7 +1218,7 @@ let
         "datapack-26.3-snapshot-9" = _YKRfB35a;
         "datapack-26.3-snapshot-10" = _YKRfB35a;
         "datapack-26.3-pre-2" = _ScBp7Kcg;
-        "datapack-26.3" = _OzQ8E5FY;
+        "datapack-26.3" = _wMIY4B2G;
         "datapack-26.4-snapshot-5" = _SYhY16eR;
         "datapack-26.4-snapshot-6" = _SYhY16eR;
         "datapack-26.4-snapshot-7" = _SYhY16eR;
@@ -1244,7 +1256,7 @@ let
         "fabric-26.3-snapshot-9" = _srcXoQJu;
         "fabric-26.3-snapshot-10" = _srcXoQJu;
         "fabric-26.3-pre-2" = _O2dZCJ8B;
-        "fabric-26.3" = _9R8hHkC6;
+        "fabric-26.3" = _I66q0D9F;
         "fabric-26.4-snapshot-5" = _s3itRTap;
         "fabric-26.4-snapshot-6" = _s3itRTap;
         "fabric-26.4-snapshot-7" = _s3itRTap;
@@ -1282,7 +1294,7 @@ let
         "forge-26.3-snapshot-9" = _srcXoQJu;
         "forge-26.3-snapshot-10" = _srcXoQJu;
         "forge-26.3-pre-2" = _O2dZCJ8B;
-        "forge-26.3" = _9R8hHkC6;
+        "forge-26.3" = _I66q0D9F;
         "forge-26.4-snapshot-5" = _s3itRTap;
         "forge-26.4-snapshot-6" = _s3itRTap;
         "forge-26.4-snapshot-7" = _s3itRTap;
@@ -1320,7 +1332,7 @@ let
         "neoforge-26.3-snapshot-9" = _srcXoQJu;
         "neoforge-26.3-snapshot-10" = _srcXoQJu;
         "neoforge-26.3-pre-2" = _O2dZCJ8B;
-        "neoforge-26.3" = _9R8hHkC6;
+        "neoforge-26.3" = _I66q0D9F;
         "neoforge-26.4-snapshot-5" = _s3itRTap;
         "neoforge-26.4-snapshot-6" = _s3itRTap;
         "neoforge-26.4-snapshot-7" = _s3itRTap;
@@ -1358,7 +1370,7 @@ let
         "quilt-26.3-snapshot-9" = _srcXoQJu;
         "quilt-26.3-snapshot-10" = _srcXoQJu;
         "quilt-26.3-pre-2" = _O2dZCJ8B;
-        "quilt-26.3" = _9R8hHkC6;
+        "quilt-26.3" = _I66q0D9F;
         "quilt-26.4-snapshot-5" = _s3itRTap;
         "quilt-26.4-snapshot-6" = _s3itRTap;
         "quilt-26.4-snapshot-7" = _s3itRTap;
@@ -1516,9 +1528,9 @@ let
         "pkg-3.9.3+mod" = _s3itRTap;
         "pkg-4.0-beta1" = _GBU5It8i;
         "pkg-4.0-beta1+mod" = _s8nH5KmH;
-        "pkg-4.0" = _zJ4xvGep;
-        "pkg-4.0+mod" = _D6zUGIiy;
-        "default" = _D6zUGIiy;
+        "pkg-4.0" = _wMIY4B2G;
+        "pkg-4.0+mod" = _I66q0D9F;
+        "default" = _I66q0D9F;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "improved-more-biomes";

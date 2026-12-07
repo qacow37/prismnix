@@ -251,6 +251,11 @@ let
             "file" = "magitech-2.4.8.jar";
             "hash" = "sha512-JQ6RVQZZ5lmLk59esPbfCom13EcwhZ2L8mvYKdPK7TqpWjeUwAR73534gWxiiMDj5GReaBKumObe2A3WTHcPSw==";
         };
+        _w8cIkinE = {
+            "id" = "w8cIkinE";
+            "file" = "magitech-2.4.9.jar";
+            "hash" = "sha512-aOqeoQhPXbcYc7oIwEUYyc6AkGyb52Sjy1S7G+8IgWc3T4JjMsdDzkd14/6mZmI2juvsQLBXWUJkgSK8zqyn/Q==";
+        };
     in {
         "xc8mH8ny" = _xc8mH8ny;
         "9z2APDAu" = _9z2APDAu;
@@ -302,7 +307,8 @@ let
         "lavat0qn" = _lavat0qn;
         "DBRxlAV2" = _DBRxlAV2;
         "9qdEbsiJ" = _9qdEbsiJ;
-        "neoforge-1.21.1" = _9qdEbsiJ;
+        "w8cIkinE" = _w8cIkinE;
+        "neoforge-1.21.1" = _w8cIkinE;
         "pkg-0.4.0" = _xc8mH8ny;
         "pkg-0.4.1" = _9z2APDAu;
         "pkg-0.5.1" = _NRUlaX7K;
@@ -353,7 +359,8 @@ let
         "pkg-2.4.6" = _lavat0qn;
         "pkg-2.4.7" = _DBRxlAV2;
         "pkg-2.4.8" = _9qdEbsiJ;
-        "default" = _9qdEbsiJ;
+        "pkg-2.4.9" = _w8cIkinE;
+        "default" = _w8cIkinE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "magitech_mod";

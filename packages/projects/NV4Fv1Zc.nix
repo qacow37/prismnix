@@ -36,6 +36,11 @@ let
             "file" = "HyShaders Horror.zip";
             "hash" = "sha512-epSmnVfEMoboE9KjdLYHkLX0JTtb50YXxBmwA6Yhru+Vm7ozr5yFMDhJSoML23VY/F0W9OaONl7l86gr7y2EPQ==";
         };
+        _b7C2EHJW = {
+            "id" = "b7C2EHJW";
+            "file" = "HyShadersHorror.zip";
+            "hash" = "sha512-cnuAKtOIFQ3upfrpejAaSXv8hXPtrvq787cFPOlU3aBwpJxsXgUQVwLm4026FACRVPK0BK7EIPmMAG+e70Cf1Q==";
+        };
     in {
         "dgkR5YZV" = _dgkR5YZV;
         "7gkExRhr" = _7gkExRhr;
@@ -44,6 +49,7 @@ let
         "GwhlztYy" = _GwhlztYy;
         "JZRARUMU" = _JZRARUMU;
         "lyxqRsrZ" = _lyxqRsrZ;
+        "b7C2EHJW" = _b7C2EHJW;
         "iris-1.20" = _lyxqRsrZ;
         "iris-1.21.5" = _dgkR5YZV;
         "iris-1.21.11" = _lyxqRsrZ;
@@ -53,8 +59,9 @@ let
         "iris-1.21" = _lyxqRsrZ;
         "iris-1.16" = _lyxqRsrZ;
         "iris-1.17" = _lyxqRsrZ;
-        "iris-1.18" = _lyxqRsrZ;
+        "iris-1.18" = _b7C2EHJW;
         "iris-1.19" = _lyxqRsrZ;
+        "iris-26.3" = _b7C2EHJW;
         "optifine-1.20" = _lyxqRsrZ;
         "optifine-1.21.1" = _lyxqRsrZ;
         "optifine-1.21.11" = _lyxqRsrZ;
@@ -65,13 +72,13 @@ let
         "optifine-1.18" = _lyxqRsrZ;
         "optifine-1.19" = _lyxqRsrZ;
         "pkg-1.0" = _dgkR5YZV;
-        "pkg-2.0" = _7gkExRhr;
+        "pkg-2.0" = _b7C2EHJW;
         "pkg-2.5" = _FnOYNEr2;
         "pkg-2.6" = _UEdWNBQd;
         "pkg-3.0" = _GwhlztYy;
         "pkg-4.0" = _JZRARUMU;
         "pkg-5.0" = _lyxqRsrZ;
-        "default" = _lyxqRsrZ;
+        "default" = _b7C2EHJW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hyshaders-horror";

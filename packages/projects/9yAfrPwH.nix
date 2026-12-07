@@ -46,6 +46,16 @@ let
             "file" = "waylandcraft-v2.1.0.jar";
             "hash" = "sha512-IZX1KUv1Ny6z0pkT9UgHAM5kaXTfYiuV2/w/+szWrB/oo/k3c88I+xAZcpWANpBbn3PFVodXEQ1qvzT5RcahZA==";
         };
+        _fNRMQJbI = {
+            "id" = "fNRMQJbI";
+            "file" = "waylandcraft-3.0.0-fabric.jar";
+            "hash" = "sha512-0MYwQiNOzbHGlcnrRw10veMHFXTHi7zGPfOjNl/EK70imPWSa1ILvQcoO2SL0vmwsF+CDzZDZQSiTDiDTW6f5Q==";
+        };
+        _w4hmQwHs = {
+            "id" = "w4hmQwHs";
+            "file" = "waylandcraft-3.0.0-neoforge.jar";
+            "hash" = "sha512-kvk+gE7hOX+uwWEIem/3nL4IHSQqynLKzurYOPgKyTujzQ1r/swoki2fVW0BWf6iv/NkXaRVUvlf4NiALO6lOw==";
+        };
     in {
         "sfc42VwF" = _sfc42VwF;
         "EuKmUsll" = _EuKmUsll;
@@ -56,7 +66,10 @@ let
         "I165G2ii" = _I165G2ii;
         "gYBb2qtQ" = _gYBb2qtQ;
         "8DOHTueH" = _8DOHTueH;
-        "fabric-26.1.2" = _8DOHTueH;
+        "fNRMQJbI" = _fNRMQJbI;
+        "w4hmQwHs" = _w4hmQwHs;
+        "fabric-26.1.2" = _fNRMQJbI;
+        "neoforge-26.1.2" = _w4hmQwHs;
         "pkg-1.0.0" = _sfc42VwF;
         "pkg-1.0.1" = _EuKmUsll;
         "pkg-1.1.0" = _mvfuEzOI;
@@ -66,7 +79,8 @@ let
         "pkg-2.0.2" = _I165G2ii;
         "pkg-2.0.3" = _gYBb2qtQ;
         "pkg-2.1.0" = _8DOHTueH;
-        "default" = _8DOHTueH;
+        "pkg-3.0.0" = _w4hmQwHs;
+        "default" = _w4hmQwHs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "waylandcraft";

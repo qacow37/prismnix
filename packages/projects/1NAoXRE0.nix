@@ -2121,6 +2121,26 @@ let
             "file" = "[AFTP] 23w13a_or_b.zip";
             "hash" = "sha512-NVwKK0dBVVV33kOwXEpxsKnBQoPba3ZXXxHKMMIwARo/xJZf95mb5AP0DNf3oLFE99aKScxL6PZEHkoUQVKEeg==";
         };
+        _i3kPBKYU = {
+            "id" = "i3kPBKYU";
+            "file" = "[AFTP] 1.RV-Pre1.zip";
+            "hash" = "sha512-hB8lFmhXwgmYH42jpGJ29BSnA8YTbFi+e6v3fhXxZ3ZbXTOTzqoBZ0rpqPRxHgLGK0jYQG/4JZ8VyjO15qShCQ==";
+        };
+        _LZs1wcOz = {
+            "id" = "LZs1wcOz";
+            "file" = "[AFTP] 23w13a_or_b.zip";
+            "hash" = "sha512-8JC5IeV5heKxbt8kGAiN65SvIIEbaNrCNJA6iSOrXreyrT3vZrU3lxqHovT9RoX6TTAisp8H8ThV/1lbHMSG1A==";
+        };
+        _upmaSgX6 = {
+            "id" = "upmaSgX6";
+            "file" = "[AFTP] 24w14potato.zip";
+            "hash" = "sha512-SOjMcXEYe+lVzE5AoiNFzCF3fCF7cOgaUXQQCzkQUX/Bc13sdE0um/alSvn8pgWkLqEFKYPSYptu/5g1iYJNPQ==";
+        };
+        _ycqAjasx = {
+            "id" = "ycqAjasx";
+            "file" = "[AFTP] 25w14craftmine.zip";
+            "hash" = "sha512-XoiWVv/Rxo/5lXIrNFXiX2hZ+Jz+FHhU+uHGC8YIStFVkEdigl6xb/6+zX+HTez6ATVbZjT2ozBynYC6Ney5wQ==";
+        };
     in {
         "FZkw2bhG" = _FZkw2bhG;
         "wH1jwt1B" = _wH1jwt1B;
@@ -2546,10 +2566,14 @@ let
         "Rx9b6D4F" = _Rx9b6D4F;
         "Pam5Esd5" = _Pam5Esd5;
         "18yi5qNT" = _18yi5qNT;
-        "minecraft-25w14craftmine" = _Vk2HwQpz;
-        "minecraft-1.RV-Pre1" = _RgOj0vKy;
-        "minecraft-23w13a_or_b" = _18yi5qNT;
-        "minecraft-24w14potato" = _Pam5Esd5;
+        "i3kPBKYU" = _i3kPBKYU;
+        "LZs1wcOz" = _LZs1wcOz;
+        "upmaSgX6" = _upmaSgX6;
+        "ycqAjasx" = _ycqAjasx;
+        "minecraft-25w14craftmine" = _ycqAjasx;
+        "minecraft-1.RV-Pre1" = _i3kPBKYU;
+        "minecraft-23w13a_or_b" = _LZs1wcOz;
+        "minecraft-24w14potato" = _upmaSgX6;
         "minecraft-22w13oneblockatatime" = _Iavz24OD;
         "minecraft-15w14a" = _WHysCHNR;
         "minecraft-20w14infinite" = _EM7Py5uM;
@@ -2979,7 +3003,11 @@ let
         "pkg-261108+23w13a_or_b" = _Rx9b6D4F;
         "pkg-261108+24w14potato" = _Pam5Esd5;
         "pkg-261115+23w13a_or_b" = _18yi5qNT;
-        "default" = _18yi5qNT;
+        "pkg-261206+1.RV-Pre1" = _i3kPBKYU;
+        "pkg-261206+23w13a_or_b" = _LZs1wcOz;
+        "pkg-261206+24w14potato" = _upmaSgX6;
+        "pkg-261206+25w14craftmine" = _ycqAjasx;
+        "default" = _ycqAjasx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "april-fools-translation";

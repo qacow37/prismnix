@@ -326,6 +326,16 @@ let
             "file" = "devonian-1.37.9.jar";
             "hash" = "sha512-fnmRZG+CZ4q2od+F0dXaJ6B1GPpje+wnrYXUcTMeFg2lJWt3ay/K99nzgtblxhKboIKUb5FCq+yV5hh26QcN/A==";
         };
+        _QaYAQbGM = {
+            "id" = "QaYAQbGM";
+            "file" = "devonian-1.38.9.jar";
+            "hash" = "sha512-SW8YQFUfJN3cRS7y3pGsKrXkehz5WtgHXKc7nQwG0cGy24fc2ufavYh8Uk455/CD+LdXzjhuLW60kIPyBxn1sw==";
+        };
+        _vS7MGrfj = {
+            "id" = "vS7MGrfj";
+            "file" = "devonian-1.38.9.jar";
+            "hash" = "sha512-DGFpmmf1U4X0VCDqFdU+sygsdfzdkXS7CJ3PlOqmDhjZMExTT8as5ZRPcse6qhkFDjcSO0MzQB8paCeG0j+R8Q==";
+        };
     in {
         "BEa9XNXt" = _BEa9XNXt;
         "xrXIOz2a" = _xrXIOz2a;
@@ -392,6 +402,8 @@ let
         "9EZ9aUPz" = _9EZ9aUPz;
         "mQqGmZS8" = _mQqGmZS8;
         "tp2oNs1U" = _tp2oNs1U;
+        "QaYAQbGM" = _QaYAQbGM;
+        "vS7MGrfj" = _vS7MGrfj;
         "fabric-1.21.5" = _mfxW8kpD;
         "fabric-1.21.8" = _lg3YRoRG;
         "fabric-1.21.6" = _lg3YRoRG;
@@ -402,8 +414,8 @@ let
         "fabric-26.1" = _EQT06WHl;
         "fabric-26.1.1" = _EQT06WHl;
         "fabric-26.1.2" = _EQT06WHl;
-        "fabric-26.2" = _tp2oNs1U;
-        "fabric-26.3" = _mQqGmZS8;
+        "fabric-26.2" = _vS7MGrfj;
+        "fabric-26.3" = _QaYAQbGM;
         "pkg-1.0.0-b.1" = _BEa9XNXt;
         "pkg-1.0.1-1.21.5" = _xrXIOz2a;
         "pkg-1.0.1-1.21.8" = _6WG2hJSu;
@@ -469,7 +481,9 @@ let
         "pkg-1.36.9-26.2" = _9EZ9aUPz;
         "pkg-1.37.9-26.3" = _mQqGmZS8;
         "pkg-1.37.9-26.2" = _tp2oNs1U;
-        "default" = _tp2oNs1U;
+        "pkg-1.38.9-26.3" = _QaYAQbGM;
+        "pkg-1.38.9-26.2" = _vS7MGrfj;
+        "default" = _vS7MGrfj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "devonian";

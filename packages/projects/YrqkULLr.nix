@@ -96,6 +96,11 @@ let
             "file" = "maglev-0.4.5+mc26.3.jar";
             "hash" = "sha512-/NVqoQdCtF2Cm4GflrjbmaquSnloOWoxOntlLGkge58sm7u2oxSG9nPWnuYj1nouEb8Pj2iieMNEwjHQqKqYuw==";
         };
+        _rnAYPnGM = {
+            "id" = "rnAYPnGM";
+            "file" = "maglev-0.4.5+mc26.4.jar";
+            "hash" = "sha512-+BBAYJ0PqHkI9z4nHHachV97dZV9KcuntDv3yLTrjuJsLdo92JiSDItjz3hiQbmpv+Kwdh4x+xhMKHoNe0ySNA==";
+        };
     in {
         "4JGfgYIr" = _4JGfgYIr;
         "ZR99uwEn" = _ZR99uwEn;
@@ -116,6 +121,7 @@ let
         "sin15nhr" = _sin15nhr;
         "Ds1YaH6D" = _Ds1YaH6D;
         "y2wnYTxW" = _y2wnYTxW;
+        "rnAYPnGM" = _rnAYPnGM;
         "fabric-1.21.6" = _cQoYWvG3;
         "fabric-1.21.7" = _cQoYWvG3;
         "fabric-1.21.8" = _cQoYWvG3;
@@ -130,6 +136,7 @@ let
         "fabric-26.2" = _sin15nhr;
         "fabric-26.3-rc-3" = _y2wnYTxW;
         "fabric-26.3" = _y2wnYTxW;
+        "fabric-26.4-rc-1" = _rnAYPnGM;
         "pkg-0.1.0+modfest" = _4JGfgYIr;
         "pkg-0.2.0+modfest" = _ZR99uwEn;
         "pkg-0.3.0+modfest" = _ZRQlgysl;
@@ -149,7 +156,8 @@ let
         "pkg-0.4.5+mc26.2" = _sin15nhr;
         "pkg-0.4.5+mc26.1.2" = _Ds1YaH6D;
         "pkg-0.4.5+mc26.3" = _y2wnYTxW;
-        "default" = _y2wnYTxW;
+        "pkg-0.4.5+mc26.4" = _rnAYPnGM;
+        "default" = _rnAYPnGM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "maglev";

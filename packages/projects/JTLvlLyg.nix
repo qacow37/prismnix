@@ -336,6 +336,11 @@ let
             "file" = "pmwrain_addon-1.7.6.jar";
             "hash" = "sha512-Ohz/6ez6sBKUcdn3W8Qz/07SIhaUUeoEUwWPOA6u7sr8VKMZqDhKotSZ2Nqx36MhA8WTU82oS0oeicnvmCYtOw==";
         };
+        _LbK6D1SE = {
+            "id" = "LbK6D1SE";
+            "file" = "pmwrain_addon-1.7.7.jar";
+            "hash" = "sha512-irsKQp0KdPalrQ8QaVwLSu02+7ti9MD4N0l9LYL4qpWUeSEAKE5IW/tPpG71h++A/lODS10YyaoV11vVKwvnEA==";
+        };
     in {
         "yGGeBoLu" = _yGGeBoLu;
         "2h7Tn8cS" = _2h7Tn8cS;
@@ -404,7 +409,8 @@ let
         "tkubDofD" = _tkubDofD;
         "zdv5QP56" = _zdv5QP56;
         "sMGaCBdq" = _sMGaCBdq;
-        "neoforge-1.21.1" = _sMGaCBdq;
+        "LbK6D1SE" = _LbK6D1SE;
+        "neoforge-1.21.1" = _LbK6D1SE;
         "forge-1.20.1" = _qxDgq7Kh;
         "pkg-0.1.0-a" = _yGGeBoLu;
         "pkg-0.2.21b" = _2h7Tn8cS;
@@ -473,7 +479,8 @@ let
         "pkg-1.7.4" = _tkubDofD;
         "pkg-1.7.5" = _zdv5QP56;
         "pkg-1.7.6" = _sMGaCBdq;
-        "default" = _sMGaCBdq;
+        "pkg-1.7.7" = _LbK6D1SE;
+        "default" = _LbK6D1SE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pmw-advanced-observatory";

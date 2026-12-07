@@ -481,6 +481,46 @@ let
             "file" = "silent-gear-1.21.1-neoforge-4.2.2.jar";
             "hash" = "sha512-MUYT8zejCfP678SHck04t+EH8B4AtLim6A30Cxw/Lrz9W8lh0P4SphsZHZH6AY0yRFBNizbtZGMMhJSb1RUC4Q==";
         };
+        _4O9XD0iV = {
+            "id" = "4O9XD0iV";
+            "file" = "silent-gear-1.21.1-neoforge-4.2.3.jar";
+            "hash" = "sha512-URaKfRFwvVYzkJO7WOhTg9Jc70JWBP8xsxjEi+goahUdJRszpw7OVFxOb36HKy6NRbdmQkxu7yAZVuaWcRj6lQ==";
+        };
+        _qjDIrDVN = {
+            "id" = "qjDIrDVN";
+            "file" = "silent-gear-26.3-neoforge-4.4.1.jar";
+            "hash" = "sha512-fNWMDPg7mYUVdnjS3Nw6sHXQVv7VPbkZ+GkVoTnyzoUiJ6F8kasUpv4BFO7IMF1+Zh0DhvECJyq1YpfcrJMB3w==";
+        };
+        _GgmZVsKl = {
+            "id" = "GgmZVsKl";
+            "file" = "silent-gear-1.21.1-neoforge-4.2.4.jar";
+            "hash" = "sha512-I+ZhZ3IBosDEiX95t3t888e2ctrHffNOZVLZ/ogHnt3TH2xLorfgQdg18rPj+iax4Hd7nmcOgzvlbnMg4gKtXg==";
+        };
+        _QBEKgKAx = {
+            "id" = "QBEKgKAx";
+            "file" = "silent-gear-26.3-neoforge-4.4.2.jar";
+            "hash" = "sha512-1ucuOv6XBaWjr8xKkbONcBpPuzsrUiPK7rN36DkJU8eKpomxMvIDodwpDFeLhfksVmhMnNjbWK2jTrB4XZ+VQw==";
+        };
+        _perp96Hn = {
+            "id" = "perp96Hn";
+            "file" = "silent-gear-1.21.1-neoforge-4.2.5.jar";
+            "hash" = "sha512-Hw0Yw49lyiwPPi/S/HS51a+o9kw2adSSTqrXrHtpj7wo74arTNWLNIK3OpGT41nfUgVFwbB8mdoIxviWpJBZjw==";
+        };
+        _M010obY9 = {
+            "id" = "M010obY9";
+            "file" = "silent-gear-26.3-neoforge-4.4.3.jar";
+            "hash" = "sha512-FW/I5Xim8HY8KJrTliTn161o/BW+R9F0Nwh/cMV7CzkNknxU24KXvqLJgGCcmloUO8CHzu/UacekHEgvsCGG9Q==";
+        };
+        _B99TbkEG = {
+            "id" = "B99TbkEG";
+            "file" = "silent-gear-1.21.1-neoforge-4.2.6.jar";
+            "hash" = "sha512-czgVRtoRX2a7hnMyXJImZ44MY6Bx9t9AeXE9o0qRCyBPi2s0KXwtFJZFNNimijiSKnmv42LnLKAq/BOZBFSagw==";
+        };
+        _Jen2DQWl = {
+            "id" = "Jen2DQWl";
+            "file" = "silent-gear-26.3-neoforge-4.4.4.jar";
+            "hash" = "sha512-XCQdNV68fUuLUwwdeIb/wmt7ttzTcEziqNbicvDz04psx1fjXj57yMS6xV3PTsV5iTHtIH1VtxEiQYoRCUtZUw==";
+        };
     in {
         "I444dSdt" = _I444dSdt;
         "FKArUzOk" = _FKArUzOk;
@@ -578,6 +618,14 @@ let
         "qipOxnsB" = _qipOxnsB;
         "ewXi7Ejf" = _ewXi7Ejf;
         "Q604ANWy" = _Q604ANWy;
+        "4O9XD0iV" = _4O9XD0iV;
+        "qjDIrDVN" = _qjDIrDVN;
+        "GgmZVsKl" = _GgmZVsKl;
+        "QBEKgKAx" = _QBEKgKAx;
+        "perp96Hn" = _perp96Hn;
+        "M010obY9" = _M010obY9;
+        "B99TbkEG" = _B99TbkEG;
+        "Jen2DQWl" = _Jen2DQWl;
         "forge-1.19.4" = _FKArUzOk;
         "forge-1.20.1" = _2Chvw4VA;
         "forge-1.20" = _MacSMl0V;
@@ -593,14 +641,14 @@ let
         "forge-1.19.2" = _4T9KJGkB;
         "forge-1.19.3" = _ezjY1zWy;
         "neoforge-1.20.4" = _VLh0vht2;
-        "neoforge-1.21" = _Q604ANWy;
-        "neoforge-1.21.1" = _Q604ANWy;
+        "neoforge-1.21" = _B99TbkEG;
+        "neoforge-1.21.1" = _B99TbkEG;
         "neoforge-1.21.11" = _z1vNLzsJ;
         "neoforge-26.1" = _pfdWqD3i;
         "neoforge-26.1.1" = _pfdWqD3i;
         "neoforge-26.1.2" = _eG4f2c3T;
         "neoforge-26.2" = _qipOxnsB;
-        "neoforge-26.3" = _ewXi7Ejf;
+        "neoforge-26.3" = _Jen2DQWl;
         "pkg-3.4.0" = _I444dSdt;
         "pkg-3.4.1" = _FKArUzOk;
         "pkg-3.5.0" = _oSiKZEgb;
@@ -681,11 +729,18 @@ let
         "pkg-4.2.1" = _oxncNKk9;
         "pkg-4.2.1.1" = _VRVOMdub;
         "pkg-4.2.2" = _Q604ANWy;
-        "pkg-4.2.3" = _eG4f2c3T;
+        "pkg-4.2.3" = _4O9XD0iV;
         "pkg-4.3.0" = _l3gGqewB;
         "pkg-4.3.1" = _qipOxnsB;
         "pkg-4.4.0" = _ewXi7Ejf;
-        "default" = _Q604ANWy;
+        "pkg-4.4.1" = _qjDIrDVN;
+        "pkg-4.2.4" = _GgmZVsKl;
+        "pkg-4.4.2" = _QBEKgKAx;
+        "pkg-4.2.5" = _perp96Hn;
+        "pkg-4.4.3" = _M010obY9;
+        "pkg-4.2.6" = _B99TbkEG;
+        "pkg-4.4.4" = _Jen2DQWl;
+        "default" = _Jen2DQWl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silent-gear";

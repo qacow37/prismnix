@@ -616,6 +616,46 @@ let
             "file" = "vexbot-paper-3.2.31+paper-mc26.3.jar";
             "hash" = "sha512-Q8Ph3z/pdyjHjwroE5KRAKsnPvwE+nPsQMzvcxdRwxqE1uYaJ28Pyy8bq64tAoN05x7wBH7cL/lPgQmhmf+uiA==";
         };
+        _k9luRQEr = {
+            "id" = "k9luRQEr";
+            "file" = "vexbot-3.2.34+mc1.21.11.jar";
+            "hash" = "sha512-9CEqaJ01/tMlOxfOoK2kabHDTIjcpi8BC2LwyzSDpgHhKoh0WWmfW2VcZ21Tges16Bn0T6KIUXWb+cEDYWGkrw==";
+        };
+        _mkTXVHdB = {
+            "id" = "mkTXVHdB";
+            "file" = "vexbot-3.2.34+mc26.1.2.jar";
+            "hash" = "sha512-9KMQaMLcFluw1oCGg91gByX7FYXaLyyZQ7pcKs4WLBFUTXg3m1aMiF06b9FEFhHR9GRBZJjc0923r0CaN+pknA==";
+        };
+        _inqdKdAg = {
+            "id" = "inqdKdAg";
+            "file" = "vexbot-3.2.34+mc26.2.jar";
+            "hash" = "sha512-zrXCyfdYei6FiPX2k3DZXshWt3oNKcMjR4+kP2xseOR9KHwqVzXgfndf/rRkV7SKD+eKKG5NF3sZjd4Zu3sm1g==";
+        };
+        _LGS9mSFZ = {
+            "id" = "LGS9mSFZ";
+            "file" = "vexbot-3.2.34+mc26.3.jar";
+            "hash" = "sha512-sjkKi6cFfF197ehy7AissgL3sFF8sz/cF61HxL2mk46myetOFB2gyFPx3QCbUywSc71MROy0IwkQ5oTJLe6AYQ==";
+        };
+        _Wdct1JBi = {
+            "id" = "Wdct1JBi";
+            "file" = "vexbot-paper-3.2.34+paper-mc1.21.11.jar";
+            "hash" = "sha512-WrEkQaFBJf+G4AJRy7JuYXHfMNvF2KH6R5JtfDIm6uVww9oTMCrFpI+5+Qm21GzbXUuaXdlv08Svie6w2CzuHA==";
+        };
+        _WU5RNxwS = {
+            "id" = "WU5RNxwS";
+            "file" = "vexbot-paper-3.2.34+paper-mc26.1.2.jar";
+            "hash" = "sha512-K2Mahdnad3ZDxaWxHu3m12m4S+hrCh+7Ofz+SLZfL8PPNlGLBsBvhjmWJc3CYCm/6UM0zpe8RBQ6eJ5bLCPmVA==";
+        };
+        _uVqDjLm0 = {
+            "id" = "uVqDjLm0";
+            "file" = "vexbot-paper-3.2.34+paper-mc26.2.jar";
+            "hash" = "sha512-s6DhAftKdttn4ubsw/TNxmGb1VcOTCq5Cd8lQyClR6/RyF/uFYl+ztKSx2fUs7gQil7Z1PisuVIQ4zGiqzeuOA==";
+        };
+        _nG7zNzto = {
+            "id" = "nG7zNzto";
+            "file" = "vexbot-paper-3.2.34+paper-mc26.3.jar";
+            "hash" = "sha512-GaRIufpBg+h+9jr7ikMfB28zyRimP/mk4wS2v9guTlk3AuDyNu0z3jWQcsZ+sLPLXAAo41CUdm6ivczSDUBZFA==";
+        };
     in {
         "ZDJ0UMb4" = _ZDJ0UMb4;
         "j8s80b5m" = _j8s80b5m;
@@ -740,10 +780,18 @@ let
         "mXW7DpwV" = _mXW7DpwV;
         "MuT2B5IZ" = _MuT2B5IZ;
         "DcayXrHo" = _DcayXrHo;
-        "fabric-1.21.11" = _jvcKBo80;
-        "fabric-26.1.2" = _TuuNLzlU;
-        "fabric-26.2" = _1BNEB7ws;
-        "fabric-26.3" = _4BPX1DCX;
+        "k9luRQEr" = _k9luRQEr;
+        "mkTXVHdB" = _mkTXVHdB;
+        "inqdKdAg" = _inqdKdAg;
+        "LGS9mSFZ" = _LGS9mSFZ;
+        "Wdct1JBi" = _Wdct1JBi;
+        "WU5RNxwS" = _WU5RNxwS;
+        "uVqDjLm0" = _uVqDjLm0;
+        "nG7zNzto" = _nG7zNzto;
+        "fabric-1.21.11" = _k9luRQEr;
+        "fabric-26.1.2" = _mkTXVHdB;
+        "fabric-26.2" = _inqdKdAg;
+        "fabric-26.3" = _LGS9mSFZ;
         "paper-1.21" = _fAA3RI4E;
         "paper-1.21.1" = _fAA3RI4E;
         "paper-1.21.2" = _fAA3RI4E;
@@ -755,10 +803,10 @@ let
         "paper-1.21.8" = _fAA3RI4E;
         "paper-1.21.9" = _fAA3RI4E;
         "paper-1.21.10" = _fAA3RI4E;
-        "paper-1.21.11" = _Dl8jxrlc;
-        "paper-26.1.2" = _mXW7DpwV;
-        "paper-26.2" = _MuT2B5IZ;
-        "paper-26.3" = _DcayXrHo;
+        "paper-1.21.11" = _Wdct1JBi;
+        "paper-26.1.2" = _WU5RNxwS;
+        "paper-26.2" = _uVqDjLm0;
+        "paper-26.3" = _nG7zNzto;
         "pkg-1.1" = _ZDJ0UMb4;
         "pkg-1.2" = _j8s80b5m;
         "pkg-1.3" = _Z57eE9Kd;
@@ -882,7 +930,15 @@ let
         "pkg-3.2.31+paper-mc26.1.2" = _mXW7DpwV;
         "pkg-3.2.31+paper-mc26.2" = _MuT2B5IZ;
         "pkg-3.2.31+paper-mc26.3" = _DcayXrHo;
-        "default" = _DcayXrHo;
+        "pkg-3.2.34+mc1.21.11" = _k9luRQEr;
+        "pkg-3.2.34+mc26.1.2" = _mkTXVHdB;
+        "pkg-3.2.34+mc26.2" = _inqdKdAg;
+        "pkg-3.2.34+mc26.3" = _LGS9mSFZ;
+        "pkg-3.2.34+paper-mc1.21.11" = _Wdct1JBi;
+        "pkg-3.2.34+paper-mc26.1.2" = _WU5RNxwS;
+        "pkg-3.2.34+paper-mc26.2" = _uVqDjLm0;
+        "pkg-3.2.34+paper-mc26.3" = _nG7zNzto;
+        "default" = _nG7zNzto;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vexbot";

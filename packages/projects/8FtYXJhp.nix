@@ -256,6 +256,11 @@ let
             "file" = "SpectrumJEI-21.1.12+neoforge.jar";
             "hash" = "sha512-2vWLcYNLWQ/fj7qWSOIhA1v0y7ZdD3HOMi6GiCC+1QuXsA1BbrdumYKEGHs7hEWm2eFH1cqzVvFmAxGwIwuUAQ==";
         };
+        _qfKHWfkP = {
+            "id" = "qfKHWfkP";
+            "file" = "SpectrumJEI-21.1.12.1+neoforge.jar";
+            "hash" = "sha512-sgGtuSFTD7BkOCo1fRC0aeKmiARQ542rzTNZOsCHSFNRwBIxl0Fgrbu0LqF+fIz6x1nPpzSwbtksufrMeHX4Ew==";
+        };
     in {
         "M25gegIu" = _M25gegIu;
         "7fAc6HsY" = _7fAc6HsY;
@@ -308,11 +313,12 @@ let
         "hdHHXPQX" = _hdHHXPQX;
         "1kKNqg5B" = _1kKNqg5B;
         "VMxFrlCp" = _VMxFrlCp;
+        "qfKHWfkP" = _qfKHWfkP;
         "fabric-1.18.2" = _xb9ZKZF9;
         "fabric-1.19.2" = _fnpaDP0B;
         "fabric-1.20.1" = _hdHHXPQX;
         "fabric-1.21.1" = _1kKNqg5B;
-        "neoforge-1.21.1" = _VMxFrlCp;
+        "neoforge-1.21.1" = _qfKHWfkP;
         "pkg-18.2.0" = _M25gegIu;
         "pkg-19.2.0" = _7fAc6HsY;
         "pkg-20.1.0" = _SHMSHXiI;
@@ -364,7 +370,8 @@ let
         "pkg-20.1.10" = _hdHHXPQX;
         "pkg-21.1.10+fabric" = _1kKNqg5B;
         "pkg-21.1.12+neoforge" = _VMxFrlCp;
-        "default" = _VMxFrlCp;
+        "pkg-21.1.12.1+neoforge" = _qfKHWfkP;
+        "default" = _qfKHWfkP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spectrumjei";

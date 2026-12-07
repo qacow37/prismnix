@@ -261,6 +261,166 @@ let
             "file" = "LitematicaTool-neoforge-26.3-2.1.0.jar";
             "hash" = "sha512-+eAq5bhR6orRr6gUZotO28oCDF+CN3hJmiTt+xGkBlw/dRDwlQ1psVeQT38Wq1MzvVcAKoJGBnD81qssQGjvdA==";
         };
+        _Hmfmq9bO = {
+            "id" = "Hmfmq9bO";
+            "file" = "LitematicaTool-forge-1.20-2.1.1.jar";
+            "hash" = "sha512-DxowFAbyft66Wo4vDKZatpQWKV3nEFetz2L+W/ei1jYek/poVWxmYhhn/tuvkYrstD1UpCMrZSYcHGV33cdxtg==";
+        };
+        _cIWrsAZx = {
+            "id" = "cIWrsAZx";
+            "file" = "LitematicaTool-forge-1.20.6-2.1.1.jar";
+            "hash" = "sha512-oje2BSfYmdmgRnFEefgdJDdPP0AiYNpOfuNOG5T87RLAqdVB6RXrRTlsh9AsVz4i1bSNrnsAIGbeIf2hbDMLdg==";
+        };
+        _ebuAlF2s = {
+            "id" = "ebuAlF2s";
+            "file" = "LitematicaTool-forge-1.21.1-2.1.1.jar";
+            "hash" = "sha512-L2JFh5XuLFZ/yzIAlBiVnnMKFUvGsWsXolrJDj+u6VtX9FB6loMLdvZpnfs0HFA/9xPQ0NoPcDsZ22Coc0Fpqw==";
+        };
+        _7c7ZY92d = {
+            "id" = "7c7ZY92d";
+            "file" = "LitematicaTool-forge-1.21.3-2.1.1.jar";
+            "hash" = "sha512-DBYF1NlLNCrI68zh1FGXE+hmc18YwiLKWdpgQUMTiddgKeMRhstheiAC9cY8sSft01Wp3Oah+k/6paRSxT4dAA==";
+        };
+        _4kPK1BSW = {
+            "id" = "4kPK1BSW";
+            "file" = "LitematicaTool-forge-1.21.4-2.1.1.jar";
+            "hash" = "sha512-yB9kbtWzmaDgwmeIOJxQv0Spsm8yWlowIXG7ytxOlJ+6kYMK0+6dViA1jzGNGPlA0qe02kWQ72BT4SgVjpk8nw==";
+        };
+        _cUHDYRWS = {
+            "id" = "cUHDYRWS";
+            "file" = "LitematicaTool-forge-1.21.5-2.1.1.jar";
+            "hash" = "sha512-APD4n6P7A5izWAZeJbNJLL6umqh7NBpkBhP1og5RkyYmHXr00Aju7McdamPSPvpxkUpclpaWJwVS9xdZJwX3UQ==";
+        };
+        _dO0Pwqyn = {
+            "id" = "dO0Pwqyn";
+            "file" = "LitematicaTool-forge-1.21.10-2.1.1.jar";
+            "hash" = "sha512-AgXCP3ewNVf4ESfVsZR/oPmR1sOrRHDNeIA34UoDhXDPnkWSWhjEppzWYe1gaLD5NVU1rHiHBLjZE23aXs2oBg==";
+        };
+        _R7BJBZO1 = {
+            "id" = "R7BJBZO1";
+            "file" = "LitematicaTool-forge-1.21.11-2.1.1.jar";
+            "hash" = "sha512-h6DrHOdMGUWEYdNkMh2tpLrqvarGFwXSF7aWrevgi3odqWhHRpFzSqEpf26Pc8sZsagdxrur8/9z+w0q6731Xw==";
+        };
+        _N2Jt8mZw = {
+            "id" = "N2Jt8mZw";
+            "file" = "LitematicaTool-forge-26.1.1-2.1.1.jar";
+            "hash" = "sha512-1siSqWNkibg1O2LYsJPpYDEHIjrjL1VEmXs3U0BrVeiWpWAK21qPCRKXV2QnAq/JcAK3jpVcMb8l6YuKDXLWig==";
+        };
+        _UoTBn7x0 = {
+            "id" = "UoTBn7x0";
+            "file" = "LitematicaTool-forge-26.2-2.1.1.jar";
+            "hash" = "sha512-NSYrdwjxuq3UbEHlrxLBxnCBDePu8DvlJf1/mcFjySiwPpPHPtS7kY3qLMnk57/O/PzbaDoo8buSxgzI8NGLQA==";
+        };
+        _3GJ8fsdc = {
+            "id" = "3GJ8fsdc";
+            "file" = "LitematicaTool-forge-26.3-2.1.1.jar";
+            "hash" = "sha512-id48lykj1simn38LW6dNMLq/yPLupizgOyfuRtpA2UZjcBUKGp3BZ0VPETU5xw/TcN3ou2CTjiAnyBi+wBaASQ==";
+        };
+        _X9ZCWeFS = {
+            "id" = "X9ZCWeFS";
+            "file" = "LitematicaTool-fabric-1.20-2.1.1.jar";
+            "hash" = "sha512-6tJVwbhdDVJuuxAgjqKG6rL3frDA47XgH7QdZrk7U2FF6i5nbmLxZmEyuXFcPRFF1rMzrbYfUCgS3jTmp4ikFA==";
+        };
+        _Tuj4qZHW = {
+            "id" = "Tuj4qZHW";
+            "file" = "LitematicaTool-fabric-1.20.6-2.1.1.jar";
+            "hash" = "sha512-r+P+UwV+NEPvju/KHdfSwRCgIbCq9Yt1AQfES61TuY4WYVgYE4fqL8zfo1A+ZP+P3VFdcpkdOk2tMthAM7nbYQ==";
+        };
+        _qNDTYjyb = {
+            "id" = "qNDTYjyb";
+            "file" = "LitematicaTool-fabric-1.21.1-2.1.1.jar";
+            "hash" = "sha512-m9+Nd5BrlYbC1iwPilsJ1aDKsI/mbL0XaF1vt4JPn7s8D2wO1JsB4OxTqN26oixkIQj9ymLZ6xdRFHBqgRO3mw==";
+        };
+        _hD2PQbx3 = {
+            "id" = "hD2PQbx3";
+            "file" = "LitematicaTool-fabric-1.21.2-2.1.1.jar";
+            "hash" = "sha512-LvMTUHNV72iC/4fxY2y9KDV810qz36Qa0jCKbIP3402MpAahQV/ASP0HOrnODTbGqnlr1xRqiMcLElCwFDztvg==";
+        };
+        _AM657P6S = {
+            "id" = "AM657P6S";
+            "file" = "LitematicaTool-fabric-1.21.4-2.1.1.jar";
+            "hash" = "sha512-ZZbBrDASnGRi90eOr3uPXNC6J+Ris8SH8p2WzwdNpUbtfJBVbFFiMCwKkuEwfdL/BKBse747ArVYxLPVFozl4A==";
+        };
+        _Xz61jPjD = {
+            "id" = "Xz61jPjD";
+            "file" = "LitematicaTool-fabric-1.21.5-2.1.1.jar";
+            "hash" = "sha512-/CDK3bLIXsmC0YmKXrjenITjv+dIy/TssVpx9ztm+PlVryfQ0KwNtG3akZQqjV9nC6m2BSywVN0P5+JSop5aHA==";
+        };
+        _BTnpRqly = {
+            "id" = "BTnpRqly";
+            "file" = "LitematicaTool-fabric-1.21.10-2.1.1.jar";
+            "hash" = "sha512-9MRr2ep34qEWxr0avG/OeZLgrDyM8u3dDRxId724zopunrH5JK4yahe8WLysbFJOh3dMUOYfQsa+p7RefNBBzg==";
+        };
+        _rlUyLm9R = {
+            "id" = "rlUyLm9R";
+            "file" = "LitematicaTool-fabric-1.21.11-2.1.1.jar";
+            "hash" = "sha512-zOvhBFfXIbDsaFZUD29FaSKU7JQrdOla+Bm3Fbn9m24xv3zWZd0gHvJipqwfC4ikAQJh8H8aAnpLr0Musojfdw==";
+        };
+        _PIsEBt6Z = {
+            "id" = "PIsEBt6Z";
+            "file" = "LitematicaTool-fabric-26.1.2-2.1.1.jar";
+            "hash" = "sha512-zCPJhNbm2DKPa1goJa3OWwp3Ho10W2WU8QlyDWQ464WUosMob9b2pW4yMHcD4zknahUTiV2Dyp+L6IoMYmuOlw==";
+        };
+        _2a389KVw = {
+            "id" = "2a389KVw";
+            "file" = "LitematicaTool-fabric-26.2-2.1.1.jar";
+            "hash" = "sha512-KZPycqaEw5X26aRc5Iw54N3W+qeH4kOX8u8J1XSco0IQvSEYGLT0O7ipvwc8uuXNXH9d+97I5z2bgM7w1XGxBg==";
+        };
+        _8grpiPXp = {
+            "id" = "8grpiPXp";
+            "file" = "LitematicaTool-fabric-26.3-2.1.1.jar";
+            "hash" = "sha512-CorVSUISBwp5+zA0f+XVd+s73a3PvSEzAcUakjzzO5Q917GrGr7SYIvHSIfJ77xDQMh03cV4RuNiojZEwQJfSA==";
+        };
+        _YdH9xuFf = {
+            "id" = "YdH9xuFf";
+            "file" = "LitematicaTool-neoforge-1.20.6-2.1.1.jar";
+            "hash" = "sha512-nuog0a4O0pPyWem51KLm5qDuI8xf3qZnY7YqSnCSA0D0adXbZMFYz3DbV6HvbvyARLAqzPiDH+qDzfblyOah6A==";
+        };
+        _xoP6qryy = {
+            "id" = "xoP6qryy";
+            "file" = "LitematicaTool-neoforge-1.21.1-2.1.1.jar";
+            "hash" = "sha512-cmQv/6EVPd2DEgIINAGnH6jA0LgLkTht660U4yDuT1r4DJqy7wec+zuH7lCf8d7JFP2/dXgKA4yxB7/1/iwWeg==";
+        };
+        _7h7uu66f = {
+            "id" = "7h7uu66f";
+            "file" = "LitematicaTool-neoforge-1.21.2-2.1.1.jar";
+            "hash" = "sha512-/2JUTupsCuJZHWi4AOePbghDvICnqDBUcRxzCK2EceepXWE9FqSMBkQWYwUlxffh+riFNpy6yoNYxiIrWlrLkA==";
+        };
+        _9iXbJVMc = {
+            "id" = "9iXbJVMc";
+            "file" = "LitematicaTool-neoforge-1.21.4-2.1.1.jar";
+            "hash" = "sha512-sxVrN8fjVaaE+TIaM+pRAuCjtG4N0xTQ37Nu7w4r10YG2Pb4jkkHjAU0DpZ5JKkbDzC2eJrzjQLDNLNvgVCG9A==";
+        };
+        _jQlSxmBk = {
+            "id" = "jQlSxmBk";
+            "file" = "LitematicaTool-neoforge-1.21.5-2.1.1.jar";
+            "hash" = "sha512-d8XmlUwjjZLhCycI/Ictb80TfkCXl99Z1sEPG5bJ6geAxKCTFRm/gnVDdiDaavZqHh/wK3tc03IRGR8Qr0/2Lw==";
+        };
+        _7KV5MPBv = {
+            "id" = "7KV5MPBv";
+            "file" = "LitematicaTool-neoforge-1.21.10-2.1.1.jar";
+            "hash" = "sha512-uoAKVbq3mrNOmHIIiuww4eEoA3iMLWnyGngvO4jiMW+2zTxbLmwDhkaOaJgdPuXgYlH4vJrO2yObsQBSBJzSTg==";
+        };
+        _5Zpr6h2p = {
+            "id" = "5Zpr6h2p";
+            "file" = "LitematicaTool-neoforge-1.21.11-2.1.1.jar";
+            "hash" = "sha512-5XykinABY4G/9GyJ/rdn7tIhjKkLhgXvYh0c+2ug0zTuiWQEtFnB2IvEKyJ7w+5rQCLVqyYvMUpwg2Z5wgKiNQ==";
+        };
+        _Se1LZPd4 = {
+            "id" = "Se1LZPd4";
+            "file" = "LitematicaTool-neoforge-26.1.2-2.1.1.jar";
+            "hash" = "sha512-0+qMRhiSMduFm4SSoI47ioOh+MH085sNWTQttmlYNTfxopJ44OHZxXJ8CRwY5+oE8l8/D0FRUUWqfy+oMekOeg==";
+        };
+        _1jl1uogF = {
+            "id" = "1jl1uogF";
+            "file" = "LitematicaTool-neoforge-26.2-2.1.1.jar";
+            "hash" = "sha512-xmnmy342pM0p9v0l7ljHjm1GQTy8y9oTcRpvz9+yLQ5QP+nUwkrj3rWZQcgvoGsAaRlf1IWnTspcMcG0HKyg+A==";
+        };
+        _krM9WoIR = {
+            "id" = "krM9WoIR";
+            "file" = "LitematicaTool-neoforge-26.3-2.1.1.jar";
+            "hash" = "sha512-YQ6H3k2KJcb/33o9kipSaJO75mKfAXAaYYB1VKPH6+8/kI9CoPlHg1lr0HbBXgsZ26FvTacDNoQdeJ8sNejDwg==";
+        };
     in {
         "uKl5IFbq" = _uKl5IFbq;
         "3VwoxAwm" = _3VwoxAwm;
@@ -314,31 +474,64 @@ let
         "Cbl8qmBc" = _Cbl8qmBc;
         "30vOABkx" = _30vOABkx;
         "ofbprGKA" = _ofbprGKA;
+        "Hmfmq9bO" = _Hmfmq9bO;
+        "cIWrsAZx" = _cIWrsAZx;
+        "ebuAlF2s" = _ebuAlF2s;
+        "7c7ZY92d" = _7c7ZY92d;
+        "4kPK1BSW" = _4kPK1BSW;
+        "cUHDYRWS" = _cUHDYRWS;
+        "dO0Pwqyn" = _dO0Pwqyn;
+        "R7BJBZO1" = _R7BJBZO1;
+        "N2Jt8mZw" = _N2Jt8mZw;
+        "UoTBn7x0" = _UoTBn7x0;
+        "3GJ8fsdc" = _3GJ8fsdc;
+        "X9ZCWeFS" = _X9ZCWeFS;
+        "Tuj4qZHW" = _Tuj4qZHW;
+        "qNDTYjyb" = _qNDTYjyb;
+        "hD2PQbx3" = _hD2PQbx3;
+        "AM657P6S" = _AM657P6S;
+        "Xz61jPjD" = _Xz61jPjD;
+        "BTnpRqly" = _BTnpRqly;
+        "rlUyLm9R" = _rlUyLm9R;
+        "PIsEBt6Z" = _PIsEBt6Z;
+        "2a389KVw" = _2a389KVw;
+        "8grpiPXp" = _8grpiPXp;
+        "YdH9xuFf" = _YdH9xuFf;
+        "xoP6qryy" = _xoP6qryy;
+        "7h7uu66f" = _7h7uu66f;
+        "9iXbJVMc" = _9iXbJVMc;
+        "jQlSxmBk" = _jQlSxmBk;
+        "7KV5MPBv" = _7KV5MPBv;
+        "5Zpr6h2p" = _5Zpr6h2p;
+        "Se1LZPd4" = _Se1LZPd4;
+        "1jl1uogF" = _1jl1uogF;
+        "krM9WoIR" = _krM9WoIR;
         "forge-1.16" = _uKl5IFbq;
         "forge-1.16.1" = _uKl5IFbq;
         "forge-1.16.2" = _uKl5IFbq;
         "forge-1.16.3" = _uKl5IFbq;
         "forge-1.16.4" = _uKl5IFbq;
         "forge-1.16.5" = _uKl5IFbq;
-        "forge-1.20" = _h7Sf1mdG;
-        "forge-1.20.1" = _h7Sf1mdG;
-        "forge-1.20.2" = _h7Sf1mdG;
-        "forge-1.20.3" = _h7Sf1mdG;
-        "forge-1.20.4" = _h7Sf1mdG;
-        "forge-1.20.6" = _P4GPS5Nv;
-        "forge-1.21.1" = _kah4fHy5;
-        "forge-1.21" = _kah4fHy5;
-        "forge-1.21.3" = _BxpXm286;
-        "forge-1.21.4" = _nGEHTmqo;
-        "forge-1.21.5" = _LZ0cgYb0;
-        "forge-1.21.6" = _LZ0cgYb0;
-        "forge-1.21.7" = _LZ0cgYb0;
-        "forge-1.21.8" = _LZ0cgYb0;
-        "forge-1.21.10" = _GYHfcThe;
-        "forge-1.21.11" = _AwzO2WTb;
-        "forge-26.1.2" = _H5zrm7QN;
-        "forge-26.2" = _clKz74pm;
-        "forge-26.3" = _HeePftuf;
+        "forge-1.20" = _Hmfmq9bO;
+        "forge-1.20.1" = _Hmfmq9bO;
+        "forge-1.20.2" = _Hmfmq9bO;
+        "forge-1.20.3" = _Hmfmq9bO;
+        "forge-1.20.4" = _Hmfmq9bO;
+        "forge-1.20.6" = _cIWrsAZx;
+        "forge-1.21.1" = _ebuAlF2s;
+        "forge-1.21" = _ebuAlF2s;
+        "forge-1.21.3" = _7c7ZY92d;
+        "forge-1.21.4" = _4kPK1BSW;
+        "forge-1.21.5" = _cUHDYRWS;
+        "forge-1.21.6" = _cUHDYRWS;
+        "forge-1.21.7" = _cUHDYRWS;
+        "forge-1.21.8" = _cUHDYRWS;
+        "forge-1.21.10" = _dO0Pwqyn;
+        "forge-1.21.11" = _R7BJBZO1;
+        "forge-26.1.2" = _N2Jt8mZw;
+        "forge-26.2" = _UoTBn7x0;
+        "forge-26.3" = _3GJ8fsdc;
+        "forge-26.1.1" = _N2Jt8mZw;
         "fabric-1.19" = _3VwoxAwm;
         "fabric-1.19.1" = _3VwoxAwm;
         "fabric-1.18" = _gXptssvf;
@@ -346,47 +539,49 @@ let
         "fabric-1.18.2" = _gXptssvf;
         "fabric-1.17" = _eoW1KYKo;
         "fabric-1.17.1" = _eoW1KYKo;
-        "fabric-1.20" = _Ayt8LSfU;
-        "fabric-1.20.1" = _Ayt8LSfU;
-        "fabric-1.20.2" = _Ayt8LSfU;
-        "fabric-1.20.3" = _Ayt8LSfU;
-        "fabric-1.20.4" = _Ayt8LSfU;
-        "fabric-1.20.5" = _WxiuZ5vg;
-        "fabric-1.20.6" = _WxiuZ5vg;
-        "fabric-1.21" = _fk82ZK5V;
-        "fabric-1.21.1" = _fk82ZK5V;
-        "fabric-1.21.5" = _Eu5B44wq;
-        "fabric-1.21.6" = _Eu5B44wq;
-        "fabric-1.21.7" = _Eu5B44wq;
-        "fabric-1.21.8" = _Eu5B44wq;
-        "fabric-1.21.9" = _VXSsTN5i;
-        "fabric-1.21.10" = _VXSsTN5i;
-        "fabric-1.21.2" = _KeoRicUH;
-        "fabric-1.21.3" = _KeoRicUH;
-        "fabric-1.21.4" = _6ZE3Df15;
-        "fabric-1.21.11" = _FbnAnaJU;
-        "fabric-26.1.2" = _rCOb3sf6;
-        "fabric-26.1.1" = _rCOb3sf6;
-        "fabric-26.1" = _rCOb3sf6;
-        "fabric-26.2" = _xyAnhLku;
-        "fabric-26.3" = _Q9ZlLD96;
+        "fabric-1.20" = _X9ZCWeFS;
+        "fabric-1.20.1" = _X9ZCWeFS;
+        "fabric-1.20.2" = _X9ZCWeFS;
+        "fabric-1.20.3" = _X9ZCWeFS;
+        "fabric-1.20.4" = _X9ZCWeFS;
+        "fabric-1.20.5" = _Tuj4qZHW;
+        "fabric-1.20.6" = _Tuj4qZHW;
+        "fabric-1.21" = _qNDTYjyb;
+        "fabric-1.21.1" = _qNDTYjyb;
+        "fabric-1.21.5" = _Xz61jPjD;
+        "fabric-1.21.6" = _Xz61jPjD;
+        "fabric-1.21.7" = _Xz61jPjD;
+        "fabric-1.21.8" = _Xz61jPjD;
+        "fabric-1.21.9" = _BTnpRqly;
+        "fabric-1.21.10" = _BTnpRqly;
+        "fabric-1.21.2" = _hD2PQbx3;
+        "fabric-1.21.3" = _hD2PQbx3;
+        "fabric-1.21.4" = _AM657P6S;
+        "fabric-1.21.11" = _rlUyLm9R;
+        "fabric-26.1.2" = _PIsEBt6Z;
+        "fabric-26.1.1" = _PIsEBt6Z;
+        "fabric-26.1" = _PIsEBt6Z;
+        "fabric-26.2" = _2a389KVw;
+        "fabric-26.3" = _8grpiPXp;
         "neoforge-1.20.5" = _iDEaAJia;
-        "neoforge-1.21" = _CdXYzlQ7;
-        "neoforge-1.21.1" = _CpRTiTjv;
-        "neoforge-1.21.5" = _7HLn1Il6;
-        "neoforge-1.21.6" = _a8S6cQ3Y;
-        "neoforge-1.21.7" = _a8S6cQ3Y;
-        "neoforge-1.21.8" = _a8S6cQ3Y;
+        "neoforge-1.21" = _xoP6qryy;
+        "neoforge-1.21.1" = _xoP6qryy;
+        "neoforge-1.21.5" = _jQlSxmBk;
+        "neoforge-1.21.6" = _jQlSxmBk;
+        "neoforge-1.21.7" = _jQlSxmBk;
+        "neoforge-1.21.8" = _jQlSxmBk;
         "neoforge-1.21.9" = _a8S6cQ3Y;
-        "neoforge-1.21.10" = _97oE03do;
-        "neoforge-1.21.2" = _KyxqDKAY;
-        "neoforge-1.21.3" = _vfl4HqkA;
-        "neoforge-1.21.4" = _7CGOH1kb;
-        "neoforge-1.21.11" = _u05v0qtt;
-        "neoforge-1.20.6" = _ZrqOyifG;
-        "neoforge-26.1.2" = _Cbl8qmBc;
-        "neoforge-26.2" = _30vOABkx;
-        "neoforge-26.3" = _ofbprGKA;
+        "neoforge-1.21.10" = _7KV5MPBv;
+        "neoforge-1.21.2" = _7h7uu66f;
+        "neoforge-1.21.3" = _7h7uu66f;
+        "neoforge-1.21.4" = _9iXbJVMc;
+        "neoforge-1.21.11" = _5Zpr6h2p;
+        "neoforge-1.20.6" = _YdH9xuFf;
+        "neoforge-26.1.2" = _Se1LZPd4;
+        "neoforge-26.2" = _1jl1uogF;
+        "neoforge-26.3" = _krM9WoIR;
+        "neoforge-26.1" = _Se1LZPd4;
+        "neoforge-26.1.1" = _Se1LZPd4;
         "pkg-2.16.0" = _uKl5IFbq;
         "pkg-1.19.0" = _3VwoxAwm;
         "pkg-1.18.0" = _gXptssvf;
@@ -424,7 +619,39 @@ let
         "pkg-2.1.0-neoforge-26.1.2" = _Cbl8qmBc;
         "pkg-2.1.0-neoforge-26.2" = _30vOABkx;
         "pkg-2.1.0-neoforge-26.3" = _ofbprGKA;
-        "default" = _ofbprGKA;
+        "pkg-2.1.1-forge-1.20" = _Hmfmq9bO;
+        "pkg-2.1.1-forge-1.20.6" = _cIWrsAZx;
+        "pkg-2.1.1-forge-1.21.1" = _ebuAlF2s;
+        "pkg-2.1.1-forge-1.21.3" = _7c7ZY92d;
+        "pkg-2.1.1-forge-1.21.4" = _4kPK1BSW;
+        "pkg-2.1.1-forge-1.21.5" = _cUHDYRWS;
+        "pkg-2.1.1-forge-1.21.10" = _dO0Pwqyn;
+        "pkg-2.1.1-forge-1.21.11" = _R7BJBZO1;
+        "pkg-2.1.1-forge-26.1.2" = _N2Jt8mZw;
+        "pkg-2.1.1-forge-26.2" = _UoTBn7x0;
+        "pkg-2.1.1-forge-26.3" = _3GJ8fsdc;
+        "pkg-2.1.1-fabric-1.20" = _X9ZCWeFS;
+        "pkg-2.1.1-fabric-1.20.6" = _Tuj4qZHW;
+        "pkg-2.1.1-fabric-1.21.1" = _qNDTYjyb;
+        "pkg-2.1.1-fabric-1.21.2" = _hD2PQbx3;
+        "pkg-2.1.1-fabric-1.21.4" = _AM657P6S;
+        "pkg-2.1.1-fabric-1.21.5" = _Xz61jPjD;
+        "pkg-2.1.1-fabric-1.21.10" = _BTnpRqly;
+        "pkg-2.1.1-fabric-1.21.11" = _rlUyLm9R;
+        "pkg-2.1.1-fabric-26.1.2" = _PIsEBt6Z;
+        "pkg-2.1.1-fabric-26.2" = _2a389KVw;
+        "pkg-2.1.1-fabric-26.3" = _8grpiPXp;
+        "pkg-2.1.1-neoforge-1.20.6" = _YdH9xuFf;
+        "pkg-2.1.1-neoforge-1.21.1" = _xoP6qryy;
+        "pkg-2.1.1-neoforge-1.21.2" = _7h7uu66f;
+        "pkg-2.1.1-neoforge-1.21.4" = _9iXbJVMc;
+        "pkg-2.1.1-neoforge-1.21.5" = _jQlSxmBk;
+        "pkg-2.1.1-neoforge-1.21.10" = _7KV5MPBv;
+        "pkg-2.1.1-neoforge-1.21.11" = _5Zpr6h2p;
+        "pkg-2.1.1-neoforge-26.1.2" = _Se1LZPd4;
+        "pkg-2.1.1-neoforge-26.2" = _1jl1uogF;
+        "pkg-2.1.1-neoforge-26.3" = _krM9WoIR;
+        "default" = _krM9WoIR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematicatool";

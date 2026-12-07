@@ -171,6 +171,26 @@ let
             "file" = "shizuku-blade-26.1.2-fabric-3.8.0.jar";
             "hash" = "sha512-R2ftB9hwhiPzupvmb0vz2L6Yh4mya2XbXBblMmNVTKHkyv+iLfQA7ZQ0OLaAS4EQpuHDc/ZUeYaowYCJeG73DA==";
         };
+        _Vwond4TJ = {
+            "id" = "Vwond4TJ";
+            "file" = "shizuku-blade-1.21.1-neoforge-3.8.0fix1.jar";
+            "hash" = "sha512-To2pI1s7F82t6ugVZs8m5ZoDGjuiBhNS6/GqxTmtwrFy6H1vzdDvIRGVijOfisZFUMjMtYQZdj6tO4cUX/TfPQ==";
+        };
+        _kGvMHsgW = {
+            "id" = "kGvMHsgW";
+            "file" = "shizuku-blade-1.20.1-fabric-3.8.0fix1.jar";
+            "hash" = "sha512-n65Iuo1lQ5NRLyzt3fYw1MYBTuRiEveCuEMDYp14akPA5ia1oC/Y2G5osjSrfqgtRtFzfuoDXkrmh9GZWafMVQ==";
+        };
+        _k4SO2Owa = {
+            "id" = "k4SO2Owa";
+            "file" = "shizuku-blade-1.21.1-fabric-3.8.0fix1.jar";
+            "hash" = "sha512-oUEgno44EyZj0isdeQyc0KQCMErgbmXFfzo6ptOidZWM9u52SSKim91GLX2QRHQyHmFtggc3sEli0tI1nnKewA==";
+        };
+        _Ovbt9Lka = {
+            "id" = "Ovbt9Lka";
+            "file" = "shizuku-blade-26.1.2-fabric-3.8.0fix1.jar";
+            "hash" = "sha512-36QjvQhjJa0y6sijRPtv/tAOBHDhahcEg/mn4PaQ9OGLd9mMB/L5b/5hmqVQqnwASPNpIXC2ln3LJm22kD8FVg==";
+        };
     in {
         "AND3Xpdw" = _AND3Xpdw;
         "o8yGU1d8" = _o8yGU1d8;
@@ -206,11 +226,15 @@ let
         "B1lmsXpI" = _B1lmsXpI;
         "1jhaYz88" = _1jhaYz88;
         "Fc78beeI" = _Fc78beeI;
+        "Vwond4TJ" = _Vwond4TJ;
+        "kGvMHsgW" = _kGvMHsgW;
+        "k4SO2Owa" = _k4SO2Owa;
+        "Ovbt9Lka" = _Ovbt9Lka;
         "forge-1.20.1" = _1dx2KkOX;
-        "neoforge-1.21.1" = _yM6NOaS1;
-        "fabric-1.20.1" = _B1lmsXpI;
-        "fabric-26.1.2" = _Fc78beeI;
-        "fabric-1.21.1" = _1jhaYz88;
+        "neoforge-1.21.1" = _Vwond4TJ;
+        "fabric-1.20.1" = _kGvMHsgW;
+        "fabric-26.1.2" = _Ovbt9Lka;
+        "fabric-1.21.1" = _k4SO2Owa;
         "pkg-1.0.0" = _AND3Xpdw;
         "pkg-1.0.1" = _o8yGU1d8;
         "pkg-1.0.2" = _AL9q1zoZ;
@@ -234,7 +258,8 @@ let
         "pkg-3.8.0fix2" = _G1qtbERW;
         "pkg-3.8.0fix3" = _p7SzeMqu;
         "pkg-3.8.0fix4" = _1dx2KkOX;
-        "default" = _Fc78beeI;
+        "pkg-3.8.0fix1" = _Ovbt9Lka;
+        "default" = _Ovbt9Lka;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nekohashizuku-blade";

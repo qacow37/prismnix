@@ -81,6 +81,11 @@ let
             "file" = "pocket-0.40.2.jar";
             "hash" = "sha512-TcEYd5bBJf53Cf7j5zBwA45xl7XvlxnuVkEkZu4EgS+xxoc9V7REJxn53YkUXSaOLpAPiLXJUggqB+8tRZKnjA==";
         };
+        _mLfFuwIk = {
+            "id" = "mLfFuwIk";
+            "file" = "pocket-0.40.3.jar";
+            "hash" = "sha512-u6y0PLMmd9owKKcMacfvMA6SjkCzrzqQqV9fajJtSnwYqKYSryfLc3IDs44p/WMMMOynzXZ9IVSTQ8OwDAo7Yg==";
+        };
     in {
         "nDqeJ3um" = _nDqeJ3um;
         "JPS12nJJ" = _JPS12nJJ;
@@ -98,7 +103,8 @@ let
         "IFl5sbrD" = _IFl5sbrD;
         "p7CpwP4q" = _p7CpwP4q;
         "EUzfeub6" = _EUzfeub6;
-        "neoforge-1.21.1" = _EUzfeub6;
+        "mLfFuwIk" = _mLfFuwIk;
+        "neoforge-1.21.1" = _mLfFuwIk;
         "pkg-0.14.1" = _nDqeJ3um;
         "pkg-0.18.0" = _JPS12nJJ;
         "pkg-0.18.2" = _7swgAkRz;
@@ -114,7 +120,8 @@ let
         "pkg-0.24.1" = _IFl5sbrD;
         "pkg-0.32.0" = _p7CpwP4q;
         "pkg-0.40.2" = _EUzfeub6;
-        "default" = _EUzfeub6;
+        "pkg-0.40.3" = _mLfFuwIk;
+        "default" = _mLfFuwIk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-pocket-sized";

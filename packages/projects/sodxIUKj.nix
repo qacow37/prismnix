@@ -486,6 +486,16 @@ let
             "file" = "medsystem-neoforge-2.14.2+1.21.1.jar";
             "hash" = "sha512-BVfSrJfnYDlXkYNHqn82ddw32RNyUc3UN/HHgHzTIpEcpAkR+JGlO3CEdTWYSbM0z3C+AWp8Cjy9MmO0NMH/0Q==";
         };
+        _oSGSNpAY = {
+            "id" = "oSGSNpAY";
+            "file" = "medsystem-neoforge-2.15.0+26.3.jar";
+            "hash" = "sha512-hBWrR6VGoLcV0B7mqRZcBiPNoawzW+gh2orDr8HIcrKySqcbXSVbeRXesGdbslns6gKr9OxnibUKmEbX9v7NVw==";
+        };
+        _tuBygyfV = {
+            "id" = "tuBygyfV";
+            "file" = "medsystem-neoforge-2.15.0+1.21.1.jar";
+            "hash" = "sha512-Mh7rK6rAaTyCiLvMUAmiMXWkqWcSBkM/NeTkeXhVz/WqM5ki6TDs4mLr0R52f9egbxUEEJb2TZyU8jeNU7Br7Q==";
+        };
     in {
         "lf2qrKLU" = _lf2qrKLU;
         "h3wLPmAa" = _h3wLPmAa;
@@ -584,19 +594,21 @@ let
         "PTngUWcW" = _PTngUWcW;
         "t9n2EH13" = _t9n2EH13;
         "4zyCvx73" = _4zyCvx73;
+        "oSGSNpAY" = _oSGSNpAY;
+        "tuBygyfV" = _tuBygyfV;
         "neoforge-1.21.5" = _h3wLPmAa;
         "neoforge-1.21.6" = _usfHIbDC;
         "neoforge-1.21.7" = _hBrcS5xc;
         "neoforge-1.21.8" = _EerfwB0B;
         "neoforge-1.21.9" = _Tgv7V1t6;
         "neoforge-1.21.10" = _Tgv7V1t6;
-        "neoforge-1.21.1" = _4zyCvx73;
+        "neoforge-1.21.1" = _tuBygyfV;
         "neoforge-1.21.11" = _4xpB40J9;
         "neoforge-26.1" = _184MvSON;
         "neoforge-26.1.1" = _184MvSON;
         "neoforge-26.1.2" = _PTngUWcW;
         "neoforge-26.2" = _nbY7wgEM;
-        "neoforge-26.3" = _nlsdUU8A;
+        "neoforge-26.3" = _oSGSNpAY;
         "pkg-1.0" = _lf2qrKLU;
         "pkg-1.1.0" = _M3v2aNKa;
         "pkg-1.2.0" = _xrDIvlAW;
@@ -681,7 +693,9 @@ let
         "pkg-2.14.1+26.1.2" = _PTngUWcW;
         "pkg-2.14.1+1.21.1" = _t9n2EH13;
         "pkg-2.14.2+1.21.1" = _4zyCvx73;
-        "default" = _4zyCvx73;
+        "pkg-2.15.0+26.3" = _oSGSNpAY;
+        "pkg-2.15.0+1.21.1" = _tuBygyfV;
+        "default" = _tuBygyfV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "med-system";

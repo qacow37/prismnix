@@ -796,6 +796,26 @@ let
             "file" = "sophisticatedinventoryinteractions-1.21.1-0.1.16.239.jar";
             "hash" = "sha512-z6RdU/y+yVYhhbo8cqf3oO2t8+DImfi2GbNH6oz8BZZQqRlSRExAyAxRh/yOpieQ7qMequVpiX2QPMbEcG8v+Q==";
         };
+        _EddZxLM0 = {
+            "id" = "EddZxLM0";
+            "file" = "sophisticatedinventoryinteractions-26.2-0.1.22.243.jar";
+            "hash" = "sha512-5ftKOFgG0j2jIBV/natQrT1PU6BjLK3GLLRXpBDhsodXETgXvJJcTHhnCfBpR79seGQeOiZMeaMnRcCRpRNvEg==";
+        };
+        _zlsZnuHt = {
+            "id" = "zlsZnuHt";
+            "file" = "sophisticatedinventoryinteractions-26.3-0.1.24.244.jar";
+            "hash" = "sha512-RvxdkwKgG4M3jqHeYz80xVMMlwvZifpybYaaZztHyxPVCMKw+qg5UOy5jWjGePyo4aaXxm5GGuFqVYPZUMU5hQ==";
+        };
+        _CnsvPHk5 = {
+            "id" = "CnsvPHk5";
+            "file" = "sophisticatedinventoryinteractions-1.21.1-0.1.17.241.jar";
+            "hash" = "sha512-sj/wTp2vmaZTvLHubhP7M6YwXZ+F46beqr3jYgMoGgcOAvA2M8qDVi3NHHtFr+SOA2vxYOmgU2KpjxPfBFzI0Q==";
+        };
+        _fDReexTI = {
+            "id" = "fDReexTI";
+            "file" = "sophisticatedinventoryinteractions-26.1.2-0.1.21.242.jar";
+            "hash" = "sha512-1DXgI7sQ6vo8SkUaSrHQ3VQr+CyUUIeNsfVZtF4JtPv16Vlu5IJTAcl2R2YAQynwm1PiXN4ul0XMnMvxANfcvA==";
+        };
     in {
         "DW3XXIyc" = _DW3XXIyc;
         "xcxDyerI" = _xcxDyerI;
@@ -956,7 +976,11 @@ let
         "70Zd8k3c" = _70Zd8k3c;
         "TRSBdoa1" = _TRSBdoa1;
         "7oGWifbP" = _7oGWifbP;
-        "neoforge-1.21.1" = _7oGWifbP;
+        "EddZxLM0" = _EddZxLM0;
+        "zlsZnuHt" = _zlsZnuHt;
+        "CnsvPHk5" = _CnsvPHk5;
+        "fDReexTI" = _fDReexTI;
+        "neoforge-1.21.1" = _CnsvPHk5;
         "neoforge-1.21.10" = _LsTrHqPz;
         "neoforge-1.21.11" = _Rt208F3j;
         "neoforge-1.21.8" = _LtGN7UcL;
@@ -964,9 +988,9 @@ let
         "neoforge-1.21.4" = _NqDJOzOp;
         "neoforge-26.1" = _u1PEiusy;
         "neoforge-26.1.1" = _u1PEiusy;
-        "neoforge-26.1.2" = _go5K6sPm;
-        "neoforge-26.2" = _psZi4B0u;
-        "neoforge-26.3" = _70Zd8k3c;
+        "neoforge-26.1.2" = _fDReexTI;
+        "neoforge-26.2" = _EddZxLM0;
+        "neoforge-26.3" = _zlsZnuHt;
         "forge-1.20.1" = _TRSBdoa1;
         "pkg-1.21.1-0.1.0.2" = _DW3XXIyc;
         "pkg-1.21.10-0.1.0.7" = _xcxDyerI;
@@ -1127,7 +1151,11 @@ let
         "pkg-26.3-0.1.23.236" = _70Zd8k3c;
         "pkg-1.20.1-0.1.16.238" = _TRSBdoa1;
         "pkg-1.21.1-0.1.16.239" = _7oGWifbP;
-        "default" = _7oGWifbP;
+        "pkg-26.2-0.1.22.243" = _EddZxLM0;
+        "pkg-26.3-0.1.24.244" = _zlsZnuHt;
+        "pkg-1.21.1-0.1.17.241" = _CnsvPHk5;
+        "pkg-26.1.2-0.1.21.242" = _fDReexTI;
+        "default" = _fDReexTI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-inventory-interactions";

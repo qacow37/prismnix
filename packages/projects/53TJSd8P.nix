@@ -61,6 +61,16 @@ let
             "file" = "cataclysm_compat_1.21.1-1.0.2.jar";
             "hash" = "sha512-NNxFXhhGMr0LU9g1Ymo4K5aU4RquMNmp5nsL/TsFjShaks/YsiJwJNouXIE6s4WBiAzS1lV0jScajjHav+l+qQ==";
         };
+        _Z490E82p = {
+            "id" = "Z490E82p";
+            "file" = "cataclysm_compat-1.1.0.jar";
+            "hash" = "sha512-MNSNqgXf7U5zU9sgX5Cb7bdS4oysinom1yGwhEXuL268P+3f2EDzo5LV8tfkaM7y21eLMfrgyjcZHsFtWQNQ4w==";
+        };
+        _WxoB3B1H = {
+            "id" = "WxoB3B1H";
+            "file" = "cataclysm_compat-1.1.0.jar";
+            "hash" = "sha512-LhNo0GcVBvShcH8pg3bBIhU5+6ZngDCsEdW78ha0HKyuYcvsjaZuMPdT5NHfAfO32r4aumy30e4nuRzNnpBB3g==";
+        };
     in {
         "IeRVSSpn" = _IeRVSSpn;
         "Z6Hj53He" = _Z6Hj53He;
@@ -74,14 +84,17 @@ let
         "bKqqAtgG" = _bKqqAtgG;
         "uz9NjyLr" = _uz9NjyLr;
         "CGWHkq5m" = _CGWHkq5m;
+        "Z490E82p" = _Z490E82p;
+        "WxoB3B1H" = _WxoB3B1H;
         "datapack-1.20.1" = _v8Zhnu79;
         "datapack-1.21.1" = _uz9NjyLr;
-        "forge-1.20.1" = _bKqqAtgG;
-        "neoforge-1.21.1" = _CGWHkq5m;
+        "forge-1.20.1" = _Z490E82p;
+        "neoforge-1.21.1" = _WxoB3B1H;
         "pkg-1.0.0" = _n536RWb8;
         "pkg-1.0.1" = _NQ9uQDY8;
         "pkg-1.0.2" = _CGWHkq5m;
-        "default" = _CGWHkq5m;
+        "pkg-1.1.0" = _WxoB3B1H;
+        "default" = _WxoB3B1H;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cataclysm-x-bettercombat-compat";

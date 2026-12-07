@@ -31,6 +31,11 @@ let
             "file" = "BlockRandomizer-1.2.4.jar";
             "hash" = "sha512-ssYOMJZaoufnSJLbRFpYvJTRtxV0Dbb2umnc7gx3QA5Nm2cWyn11yr7aekb5x5f14Zqy4dE2mnmFYh+VAPeOQg==";
         };
+        _AX49cKgT = {
+            "id" = "AX49cKgT";
+            "file" = "BlockRandomizerMod-1.1.2.jar";
+            "hash" = "sha512-uODZCYBrMMfqVW4JhEjpw90T6sxB8qc/fO+5ihdW33J0D+pMNUn0cI1XnqNRfqca9kMf1b5f+CYU3gyiMawyFQ==";
+        };
     in {
         "b6JCUOtQ" = _b6JCUOtQ;
         "6VuVH8aE" = _6VuVH8aE;
@@ -38,6 +43,7 @@ let
         "ARQ2Kpi2" = _ARQ2Kpi2;
         "eMfJdU5u" = _eMfJdU5u;
         "6qZTxgVs" = _6qZTxgVs;
+        "AX49cKgT" = _AX49cKgT;
         "bukkit-1.21" = _6qZTxgVs;
         "bukkit-1.21.1" = _6qZTxgVs;
         "bukkit-1.21.2" = _6qZTxgVs;
@@ -98,25 +104,31 @@ let
         "spigot-1.21.9" = _6qZTxgVs;
         "spigot-1.21.10" = _6qZTxgVs;
         "spigot-1.21.11" = _6qZTxgVs;
-        "fabric-1.21" = _ARQ2Kpi2;
-        "fabric-1.21.1" = _ARQ2Kpi2;
-        "fabric-1.21.2" = _ARQ2Kpi2;
-        "fabric-1.21.3" = _ARQ2Kpi2;
-        "fabric-1.21.4" = _ARQ2Kpi2;
-        "fabric-1.21.5" = _ARQ2Kpi2;
-        "fabric-1.21.6" = _ARQ2Kpi2;
-        "fabric-1.21.7" = _ARQ2Kpi2;
-        "fabric-1.21.8" = _ARQ2Kpi2;
-        "fabric-1.21.9" = _ARQ2Kpi2;
-        "fabric-1.21.10" = _ARQ2Kpi2;
-        "fabric-1.21.11" = _ARQ2Kpi2;
+        "fabric-1.21" = _AX49cKgT;
+        "fabric-1.21.1" = _AX49cKgT;
+        "fabric-1.21.2" = _AX49cKgT;
+        "fabric-1.21.3" = _AX49cKgT;
+        "fabric-1.21.4" = _AX49cKgT;
+        "fabric-1.21.5" = _AX49cKgT;
+        "fabric-1.21.6" = _AX49cKgT;
+        "fabric-1.21.7" = _AX49cKgT;
+        "fabric-1.21.8" = _AX49cKgT;
+        "fabric-1.21.9" = _AX49cKgT;
+        "fabric-1.21.10" = _AX49cKgT;
+        "fabric-1.21.11" = _AX49cKgT;
+        "fabric-26.3" = _AX49cKgT;
+        "fabric-26.2" = _AX49cKgT;
+        "fabric-26.1.2" = _AX49cKgT;
+        "fabric-26.1.1" = _AX49cKgT;
+        "fabric-26.1" = _AX49cKgT;
         "pkg-plugin-1.0.0-beta" = _b6JCUOtQ;
         "pkg-plugin-1.1.0" = _6VuVH8aE;
         "pkg-plugin-1.1.1" = _v9wQy04v;
         "pkg-fabric-1.0.5-beta" = _ARQ2Kpi2;
         "pkg-plugin-1.2.0" = _eMfJdU5u;
         "pkg-plugin-1.2.4" = _6qZTxgVs;
-        "default" = _6qZTxgVs;
+        "pkg-1.1.2" = _AX49cKgT;
+        "default" = _AX49cKgT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blockdroprandomizer";

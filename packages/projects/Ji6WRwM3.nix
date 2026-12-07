@@ -1526,6 +1526,16 @@ let
             "file" = "customgun-26.12.40-neoforge-26.3.jar";
             "hash" = "sha512-6S3H4nOyuKV/L/0KPhvoUi1RcB/D4JhjAeBCvfI6T2Rr3HPydaDzrFNYQZGWpv7zcSTs9hK5/24D7N9oqw63Kg==";
         };
+        _W0SEVM0Q = {
+            "id" = "W0SEVM0Q";
+            "file" = "customgun-26.12.41-neoforge-26.2.jar";
+            "hash" = "sha512-kqsG4BpxGjAqWxx4TEvcpDP35ejHiTwl4wuTQ/ef9M0S55ot8svY8UzQhx7zjUMNAR7JqjGx8s2o8AWIGFVJ8w==";
+        };
+        _AcoXmmSL = {
+            "id" = "AcoXmmSL";
+            "file" = "customgun-26.12.41-neoforge-26.3.jar";
+            "hash" = "sha512-31ZG/twcJqKwSIZJZoM5DDwSdemiZMQkTyr0NdmZpHpIzrZhCmU5mu2s1f25+I44Fnedes/8T6QqdyvUQUAulg==";
+        };
     in {
         "ldsXtOG2" = _ldsXtOG2;
         "624d8wIx" = _624d8wIx;
@@ -1832,6 +1842,8 @@ let
         "g0cPmDAL" = _g0cPmDAL;
         "2huhbt8r" = _2huhbt8r;
         "4aO8y2J8" = _4aO8y2J8;
+        "W0SEVM0Q" = _W0SEVM0Q;
+        "AcoXmmSL" = _AcoXmmSL;
         "forge-1.20.1" = _ML5h5Axh;
         "forge-1.20.2" = _S6Rffb8J;
         "forge-1.20.4" = _zkMYm33j;
@@ -1846,8 +1858,8 @@ let
         "neoforge-26.1" = _I3geOKyx;
         "neoforge-26.1.1" = _I3geOKyx;
         "neoforge-26.1.2" = _g0cPmDAL;
-        "neoforge-26.2" = _2huhbt8r;
-        "neoforge-26.3" = _4aO8y2J8;
+        "neoforge-26.2" = _W0SEVM0Q;
+        "neoforge-26.3" = _AcoXmmSL;
         "pkg-0.0.5" = _FhFLef3n;
         "pkg-0.0.6" = _VtrrNUCe;
         "pkg-0.0.7" = _yXuaUFCV;
@@ -1891,7 +1903,8 @@ let
         "pkg-26.11.38" = _Q7YAgnc1;
         "pkg-26.11.39" = _D96BthGm;
         "pkg-26.12.40" = _4aO8y2J8;
-        "default" = _4aO8y2J8;
+        "pkg-26.12.41" = _AcoXmmSL;
+        "default" = _AcoXmmSL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-gun-continued";

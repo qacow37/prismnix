@@ -11,9 +11,15 @@ let
             "file" = "Cyan Block outline 1.1.zip";
             "hash" = "sha512-ke96ykGAh1oVePbFJcl7DFrQz4kk7GL+4cEqwNZADvxGtBju/CJXF7uiMonOLfvFmu+wxG/J37oGAo8FCJ88eQ==";
         };
+        _OApj71vE = {
+            "id" = "OApj71vE";
+            "file" = "Cyan block outlines 1.2.zip";
+            "hash" = "sha512-FXQ6QbFxBoiBMuSyNoDya0dy6RanxBybjitYetApZwVkevbWyQO1XhR7amLU+dB5lTApR77QTilMa2z59ljdHg==";
+        };
     in {
         "WYhEZbfo" = _WYhEZbfo;
         "Lp4A1Rz9" = _Lp4A1Rz9;
+        "OApj71vE" = _OApj71vE;
         "minecraft-1.21.11" = _Lp4A1Rz9;
         "minecraft-1.7.10" = _Lp4A1Rz9;
         "minecraft-1.8" = _Lp4A1Rz9;
@@ -89,9 +95,11 @@ let
         "minecraft-26.1.1" = _Lp4A1Rz9;
         "minecraft-26.1.2" = _Lp4A1Rz9;
         "minecraft-26.2" = _Lp4A1Rz9;
+        "minecraft-26.3" = _OApj71vE;
         "pkg-1.0" = _WYhEZbfo;
         "pkg-1.1" = _Lp4A1Rz9;
-        "default" = _Lp4A1Rz9;
+        "pkg-1.2" = _OApj71vE;
+        "default" = _OApj71vE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cyan-block-outline";

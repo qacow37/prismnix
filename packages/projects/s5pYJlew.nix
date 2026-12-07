@@ -46,6 +46,11 @@ let
             "file" = "simpleupdatechecker-1.7.0+26.3-rc-1.jar";
             "hash" = "sha512-CLlhQzAo7M7VnX1+mOexJ/Ffr4OGqsc6V7EuZQEPNaFKthnR/2t64GR0jdGZBsDORHjWGXONjgxZ+wHuNbdg/Q==";
         };
+        _xxIdYEb3 = {
+            "id" = "xxIdYEb3";
+            "file" = "simpleupdatechecker-1.8.0+26.4-rc-1.jar";
+            "hash" = "sha512-gW+KDM3AXpV1rUdDgjoQUP5mi56iFxlHCgwhwTjOXyuFfiWo5zA51cXcoPKmJFqxTvfacDOzj5cViDMPrtMH6w==";
+        };
     in {
         "9QLXFzvA" = _9QLXFzvA;
         "eq4nXrYR" = _eq4nXrYR;
@@ -56,6 +61,7 @@ let
         "5pXrWe4B" = _5pXrWe4B;
         "4qwUF3dP" = _4qwUF3dP;
         "q9hhVW4H" = _q9hhVW4H;
+        "xxIdYEb3" = _xxIdYEb3;
         "fabric-1.21.1" = _eq4nXrYR;
         "fabric-1.21.3" = _v8WBDvjx;
         "fabric-1.21.4" = _v8WBDvjx;
@@ -73,6 +79,7 @@ let
         "fabric-26.2" = _4qwUF3dP;
         "fabric-26.3-rc-1" = _q9hhVW4H;
         "fabric-26.3" = _q9hhVW4H;
+        "fabric-26.4-rc-1" = _xxIdYEb3;
         "quilt-1.21.1" = _eq4nXrYR;
         "quilt-1.21.3" = _v8WBDvjx;
         "quilt-1.21.4" = _v8WBDvjx;
@@ -93,7 +100,8 @@ let
         "pkg-1.5.0+26.1" = _5pXrWe4B;
         "pkg-1.6.0+26.2" = _4qwUF3dP;
         "pkg-1.7.0+26.3-rc-1" = _q9hhVW4H;
-        "default" = _q9hhVW4H;
+        "pkg-1.8.0+26.4-rc-1" = _xxIdYEb3;
+        "default" = _xxIdYEb3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-update-checker";

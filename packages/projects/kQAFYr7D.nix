@@ -31,6 +31,11 @@ let
             "file" = "Don't leak your base! v1.2.2 26.2.zip";
             "hash" = "sha512-iioYkFQZ3TP8ezkkGj+8Q1XCirQ5tuMsouavc7CDr0l7tTTGeA9Q8mKiMZK0xR2uazyxznZINeEKQFOwNzcMhA==";
         };
+        _saBH0DBZ = {
+            "id" = "saBH0DBZ";
+            "file" = "Don't leak your base! v1.3 26.3.zip";
+            "hash" = "sha512-rTe49oQa4CXvnhm+aMZueoB1MoLh4pEIfl0g6SONdtiKNoc6r5Xnsh+KHQ1quZoWcISgZ03KOr2XcInS6pqmxg==";
+        };
     in {
         "cby21LUc" = _cby21LUc;
         "djmL7gLk" = _djmL7gLk;
@@ -38,6 +43,7 @@ let
         "h1EBavac" = _h1EBavac;
         "cbxOrb9E" = _cbxOrb9E;
         "4dmpSadS" = _4dmpSadS;
+        "saBH0DBZ" = _saBH0DBZ;
         "minecraft-1.14" = _cbxOrb9E;
         "minecraft-1.14.1" = _cbxOrb9E;
         "minecraft-1.14.2" = _cbxOrb9E;
@@ -126,13 +132,18 @@ let
         "minecraft-24w44a" = _cbxOrb9E;
         "minecraft-24w45a" = _cbxOrb9E;
         "minecraft-24w46a" = _cbxOrb9E;
-        "minecraft-26.2" = _4dmpSadS;
+        "minecraft-26.2" = _saBH0DBZ;
+        "minecraft-26.1" = _saBH0DBZ;
+        "minecraft-26.1.1" = _saBH0DBZ;
+        "minecraft-26.1.2" = _saBH0DBZ;
+        "minecraft-26.3" = _saBH0DBZ;
         "pkg-1.0" = _cby21LUc;
         "pkg-1.1" = _djmL7gLk;
         "pkg-1.2" = _NISh6DQC;
         "pkg-1.2.1" = _h1EBavac;
         "pkg-1.2.2" = _4dmpSadS;
-        "default" = _4dmpSadS;
+        "pkg-1.3" = _saBH0DBZ;
+        "default" = _saBH0DBZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dont-leak-your-base!";

@@ -101,6 +101,56 @@ let
             "file" = "fetzisdisplays-neoforge-1.1.1-26.1.jar";
             "hash" = "sha512-XWR8yTkWgZvXViOhZadDMmKOiBXPInfd9xoANpOw5pHfrC1qaSD3z0IfIXW1UCcLbz80R65eTjkIK4fUFA5N3A==";
         };
+        _TzSQcnze = {
+            "id" = "TzSQcnze";
+            "file" = "fetzisdisplays-fabric-1.2.0-1.20.1.jar";
+            "hash" = "sha512-WQeBYB1hnLgQnKswJJwMvC1UP8FMKUOzPt29TfOwESsEnWIN8ZaN7DgVEFFTxPSOV1KTsbEueu1VIfYzcBm+5A==";
+        };
+        _k5h32KvE = {
+            "id" = "k5h32KvE";
+            "file" = "fetzisdisplays-forge-1.2.0-1.20.1.jar";
+            "hash" = "sha512-Yvn9CcSrXqxfT3FbWzl+jxjUfpTsABvMKWho5y9A6iETHXIVN0ckUEkzoXV92k1mfQUEqJKP91alnN8GSXRkJg==";
+        };
+        _FrqGoVxb = {
+            "id" = "FrqGoVxb";
+            "file" = "fetzisdisplays-fabric-1.2.0-1.21.jar";
+            "hash" = "sha512-OTXJzrH2NcvSEi9INrmvRpkyfWVwd0RxGwVkrwIYJHLg/oiZWza3PUMN0Y0fc7aER6Gfj2IbmSoGyD/EPHf/iQ==";
+        };
+        _YuhDy17K = {
+            "id" = "YuhDy17K";
+            "file" = "fetzisdisplays-neoforge-1.2.0-1.21.jar";
+            "hash" = "sha512-QX6flDjBxr+MrtfCFOt2BR5Z1A3RiphMa0DRfyNZMI4Lk750Di6pkkU2VEXddhjzROT6ZdUPsIpTREuY21plNw==";
+        };
+        _u5BtsNva = {
+            "id" = "u5BtsNva";
+            "file" = "fetzisdisplays-fabric-1.2.0-26.1.2.jar";
+            "hash" = "sha512-0j+NHSwUDtgU7kng+LpnzQhO6FBvxFA/zmm9RIS7BuPGoGhjgASUv1mEZVm0qXhAf9w0pQPMsTQIs6cOnPeR/w==";
+        };
+        _zdSNYGwH = {
+            "id" = "zdSNYGwH";
+            "file" = "fetzisdisplays-neoforge-1.2.0-26.1.2.jar";
+            "hash" = "sha512-4zGtfOiFGjhviMN7kw5YoS/IYadDlQQrMPZ7GRyv/CPx4mV7I8UM/KlmA5CRoRIuIe2iHHkmQAy8ycmgB46gyw==";
+        };
+        _RXyNe320 = {
+            "id" = "RXyNe320";
+            "file" = "fetzisdisplays-fabric-1.2.0-26.2.jar";
+            "hash" = "sha512-donokHI/c0ky/32lHCUD7wJ0ln5jdFBwgTO2PVOZBlV/q9YPFvqp8ITiFiXSiIi6N+Gu13vx85UCcxYT4N1M9A==";
+        };
+        _aJtHwnjQ = {
+            "id" = "aJtHwnjQ";
+            "file" = "fetzisdisplays-neoforge-1.2.0-26.2.jar";
+            "hash" = "sha512-8LR4LCOG3fOeoSOx6AfCi8bCSwjDhnOoMmwmPKxRstrTleoo10eQcZTvcoRAZEEKaePRjzZaLM61q7DJekLgXQ==";
+        };
+        _gILETZ0d = {
+            "id" = "gILETZ0d";
+            "file" = "fetzisdisplays-fabric-1.2.0-26.3.jar";
+            "hash" = "sha512-uEcJJwFpcDp5EkYnfU1z0dDjnSCCGpgQPTxbSKQS740TprL4EzwSCI5SjKnkdPHtXIq1kFIKum0ucBldheCGlA==";
+        };
+        _pXLyn2Tj = {
+            "id" = "pXLyn2Tj";
+            "file" = "fetzisdisplays-neoforge-1.2.0-26.3.jar";
+            "hash" = "sha512-nBtJvcwBfXfMBJLGbskZvhhG3LBmSaVLRTnWGH7I+Ln5E7anH7UAkAC6BQ/d/25/DYmv9bHBMdlid1Q9D+d6xw==";
+        };
     in {
         "NypqvTRQ" = _NypqvTRQ;
         "dPEI0eUX" = _dPEI0eUX;
@@ -122,25 +172,40 @@ let
         "v6rsTYan" = _v6rsTYan;
         "9TSYt2sT" = _9TSYt2sT;
         "O4NzXoV6" = _O4NzXoV6;
-        "fabric-1.20.1" = _KHNSk96X;
-        "fabric-1.21" = _rcV8h18T;
-        "fabric-1.21.1" = _rcV8h18T;
-        "fabric-26.1" = _9TSYt2sT;
-        "fabric-26.1.1" = _9TSYt2sT;
-        "fabric-26.1.2" = _9TSYt2sT;
-        "forge-1.20.1" = _FSwIwryo;
-        "neoforge-1.21" = _v6rsTYan;
-        "neoforge-1.21.1" = _v6rsTYan;
-        "neoforge-26.1" = _O4NzXoV6;
-        "neoforge-26.1.1" = _O4NzXoV6;
-        "neoforge-26.1.2" = _O4NzXoV6;
+        "TzSQcnze" = _TzSQcnze;
+        "k5h32KvE" = _k5h32KvE;
+        "FrqGoVxb" = _FrqGoVxb;
+        "YuhDy17K" = _YuhDy17K;
+        "u5BtsNva" = _u5BtsNva;
+        "zdSNYGwH" = _zdSNYGwH;
+        "RXyNe320" = _RXyNe320;
+        "aJtHwnjQ" = _aJtHwnjQ;
+        "gILETZ0d" = _gILETZ0d;
+        "pXLyn2Tj" = _pXLyn2Tj;
+        "fabric-1.20.1" = _TzSQcnze;
+        "fabric-1.21" = _FrqGoVxb;
+        "fabric-1.21.1" = _FrqGoVxb;
+        "fabric-26.1" = _u5BtsNva;
+        "fabric-26.1.1" = _u5BtsNva;
+        "fabric-26.1.2" = _u5BtsNva;
+        "fabric-26.2" = _RXyNe320;
+        "fabric-26.3" = _gILETZ0d;
+        "forge-1.20.1" = _k5h32KvE;
+        "neoforge-1.21" = _YuhDy17K;
+        "neoforge-1.21.1" = _YuhDy17K;
+        "neoforge-26.1" = _zdSNYGwH;
+        "neoforge-26.1.1" = _zdSNYGwH;
+        "neoforge-26.1.2" = _zdSNYGwH;
+        "neoforge-26.2" = _aJtHwnjQ;
+        "neoforge-26.3" = _pXLyn2Tj;
         "pkg-1.0.0" = _dPEI0eUX;
         "pkg-1.0.1-beta" = _yTonydbB;
         "pkg-1.0.1" = _pEpRb5IV;
         "pkg-1.0.2" = _WiRIZ39M;
         "pkg-1.1.0" = _lEnkIRJr;
         "pkg-1.1.1" = _O4NzXoV6;
-        "default" = _O4NzXoV6;
+        "pkg-1.2.0" = _pXLyn2Tj;
+        "default" = _pXLyn2Tj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fetzis-displays";

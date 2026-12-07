@@ -101,6 +101,36 @@ let
             "file" = "MultiPixel_Java_1.21.7_rv1.zip";
             "hash" = "sha512-kZVfUTSqnvWF2bR3Zdhssr4zfRM3l8IltGFOVLeienb2uszxSnioV23YVSgXWbmZlk/g/3mGXCHdw1F01D5F2A==";
         };
+        _hVgo3KaL = {
+            "id" = "hVgo3KaL";
+            "file" = "MultiPixel_Java_26.2_pre4.zip";
+            "hash" = "sha512-GJ4LPqjrP7yFFQwSrQnNkTXQY1hFqLYfAIm/0KSlUUBkd9+iNA8k6f6o+eQitdbAWlYsuZAVO7bHBX38nN9Vjg==";
+        };
+        _SyndorTA = {
+            "id" = "SyndorTA";
+            "file" = "MultiPixel_Java_26.2_rv1.zip";
+            "hash" = "sha512-CaR6xERBgu9djozLTONPpi9l2IFLrUDiFdAgJ4fMUs2MSgDBqgZyaLXdZdwNw/YwO8OEkn7APlEr6Dm2uXmhOQ==";
+        };
+        _sMFV4h4p = {
+            "id" = "sMFV4h4p";
+            "file" = "MultiPixel_Java_26.3_pre1.zip";
+            "hash" = "sha512-6GfdXaQGpJCDi4kI8YhqPmB/pcUfcaXxgu/lFjP2bcGSwEv8YJJMby8X1/UtSk4STFNWoTmwnXeXn0bozeYjPQ==";
+        };
+        _V0GQwXDy = {
+            "id" = "V0GQwXDy";
+            "file" = "MultiPixel_Java_26.3_pre3.zip";
+            "hash" = "sha512-EJZIpHjNhJaNriRatBuc504f9Gd4jm320KVOVDC5K4PoYPbPZ2EWtIoF8bW9WcwhypqXIDl6VyfW+fmtE9xodQ==";
+        };
+        _58gtgEl6 = {
+            "id" = "58gtgEl6";
+            "file" = "MultiPixel_Java_26.3_rv1.zip";
+            "hash" = "sha512-Jk5NDLJgfjT7qVGWd6E/R0pupeM4BoepSS4/Gm8laOvJC+PkOQCSQTNZCH3xZiJhYQnUoqO5Aw6UAwNrUYZ23g==";
+        };
+        _w7UTbZnL = {
+            "id" = "w7UTbZnL";
+            "file" = "MultiPixel_Java_26.4_pre2.zip";
+            "hash" = "sha512-Wbngi2DvnlgThrQK3CxbWt6UasKmdWQKU1IZmcCXb7ztmh/wrO0X+V1J/Nsj82IZrTZODqocRFgXPjhaFE89eA==";
+        };
     in {
         "KLWch8Lo" = _KLWch8Lo;
         "dTX8mchH" = _dTX8mchH;
@@ -122,6 +152,12 @@ let
         "v2RttBR4" = _v2RttBR4;
         "CUjox3dq" = _CUjox3dq;
         "ipjHERCY" = _ipjHERCY;
+        "hVgo3KaL" = _hVgo3KaL;
+        "SyndorTA" = _SyndorTA;
+        "sMFV4h4p" = _sMFV4h4p;
+        "V0GQwXDy" = _V0GQwXDy;
+        "58gtgEl6" = _58gtgEl6;
+        "w7UTbZnL" = _w7UTbZnL;
         "minecraft-1.18" = _dTX8mchH;
         "minecraft-1.18.1" = _dTX8mchH;
         "minecraft-1.18.2" = _dTX8mchH;
@@ -143,17 +179,33 @@ let
         "minecraft-23w32a" = _4FOf2yge;
         "minecraft-23w33a" = _4FOf2yge;
         "minecraft-23w35a" = _4FOf2yge;
-        "minecraft-1.20.2" = _4FOf2yge;
-        "minecraft-1.20.3" = _taRvmxpM;
-        "minecraft-1.20.4" = _taRvmxpM;
+        "minecraft-1.20.2" = _w7UTbZnL;
+        "minecraft-1.20.3" = _w7UTbZnL;
+        "minecraft-1.20.4" = _w7UTbZnL;
         "minecraft-24w09a" = _taRvmxpM;
-        "minecraft-1.21" = _w0qdRSt2;
-        "minecraft-1.21.1" = _w0qdRSt2;
-        "minecraft-1.21.2" = _cdFegeUj;
-        "minecraft-1.21.3" = _cdFegeUj;
-        "minecraft-1.21.4" = _v2RttBR4;
-        "minecraft-1.21.5" = _CUjox3dq;
-        "minecraft-1.21.7" = _ipjHERCY;
+        "minecraft-1.21" = _w7UTbZnL;
+        "minecraft-1.21.1" = _w7UTbZnL;
+        "minecraft-1.21.2" = _w7UTbZnL;
+        "minecraft-1.21.3" = _w7UTbZnL;
+        "minecraft-1.21.4" = _w7UTbZnL;
+        "minecraft-1.21.5" = _w7UTbZnL;
+        "minecraft-1.21.7" = _w7UTbZnL;
+        "minecraft-1.21.8" = _w7UTbZnL;
+        "minecraft-1.20.5" = _w7UTbZnL;
+        "minecraft-1.20.6" = _w7UTbZnL;
+        "minecraft-1.21.6" = _w7UTbZnL;
+        "minecraft-1.21.9" = _w7UTbZnL;
+        "minecraft-1.21.10" = _w7UTbZnL;
+        "minecraft-1.21.11" = _w7UTbZnL;
+        "minecraft-26.1" = _w7UTbZnL;
+        "minecraft-26.1.1" = _w7UTbZnL;
+        "minecraft-26.1.2" = _w7UTbZnL;
+        "minecraft-26.2" = _w7UTbZnL;
+        "minecraft-26.3" = _w7UTbZnL;
+        "minecraft-26.4-snapshot-1" = _w7UTbZnL;
+        "minecraft-26.4-snapshot-2" = _w7UTbZnL;
+        "minecraft-26.4-snapshot-3" = _w7UTbZnL;
+        "minecraft-26.4-snapshot-4" = _w7UTbZnL;
         "pkg-1.18_rv1" = _KLWch8Lo;
         "pkg-deepdark_pre3" = _dTX8mchH;
         "pkg-1.19_pre2" = _wTSsKrfa;
@@ -174,7 +226,13 @@ let
         "pkg-1.21.4_rv3" = _v2RttBR4;
         "pkg-1.21.5_rv1" = _CUjox3dq;
         "pkg-1.21.7_rv1" = _ipjHERCY;
-        "default" = _ipjHERCY;
+        "pkg-26.2_pre4" = _hVgo3KaL;
+        "pkg-26.2_rv1" = _SyndorTA;
+        "pkg-26.3_pre1" = _sMFV4h4p;
+        "pkg-26.3_pre3" = _V0GQwXDy;
+        "pkg-26.3_rv1" = _58gtgEl6;
+        "pkg-26.4_pre2" = _w7UTbZnL;
+        "default" = _w7UTbZnL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "multipixel";

@@ -86,6 +86,16 @@ let
             "file" = "dsrebirth-1.20.1-1.4.4.jar";
             "hash" = "sha512-p2au3xt7UFwCt3JYGz91bFUpKmVoqtAo4LfXN3bLMhF07qZZlMwBnScorHyBG8dOCBztUAKopJIgr/nFmyJchQ==";
         };
+        _R6rvUi5I = {
+            "id" = "R6rvUi5I";
+            "file" = "dsrebirth-1.20.1-1.4.5.jar";
+            "hash" = "sha512-Lyw4uXuOrsL6jL/27HlpY54VcyVVSuK/xKflZ8MRdBx9DmpifEwtl5rciDPTr6GhCfRE7LHPkGsP2eNgNy/g2w==";
+        };
+        _hLWpTws5 = {
+            "id" = "hLWpTws5";
+            "file" = "dsrebirth-1.20.1-1.4.6.jar";
+            "hash" = "sha512-NhsXpLR1XBUakBkd8lx1ZPzTyHXNX3l5aZWC7XNE02uchDYi2lIfXq9DOcUT9HjoEo1MKU8JoVatRHaGRfudWg==";
+        };
     in {
         "qm0E8DOl" = _qm0E8DOl;
         "Dr0XPVR2" = _Dr0XPVR2;
@@ -104,9 +114,11 @@ let
         "O362n2Eq" = _O362n2Eq;
         "vOLCR9jU" = _vOLCR9jU;
         "H6roi9rc" = _H6roi9rc;
+        "R6rvUi5I" = _R6rvUi5I;
+        "hLWpTws5" = _hLWpTws5;
         "neoforge-26.1.2" = _O362n2Eq;
         "neoforge-1.21.1" = _V57sW6Fy;
-        "forge-1.20.1" = _H6roi9rc;
+        "forge-1.20.1" = _hLWpTws5;
         "pkg-0.5.0" = _qm0E8DOl;
         "pkg-1.0.0" = _Dr0XPVR2;
         "pkg-1.3.1" = _hUTnOKxI;
@@ -116,7 +128,9 @@ let
         "pkg-1.4.2" = _O362n2Eq;
         "pkg-1.4.3" = _vOLCR9jU;
         "pkg-1.4.4" = _H6roi9rc;
-        "default" = _H6roi9rc;
+        "pkg-1.4.5" = _R6rvUi5I;
+        "pkg-1.4.6" = _hLWpTws5;
+        "default" = _hLWpTws5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamic-surroundings-rebirth-by-uawiegrfv";

@@ -1411,6 +1411,11 @@ let
             "file" = "imaginebook-fabric-1.2.9+1.20.1.jar";
             "hash" = "sha512-fH0BpMhP9BuNRuHNjOu7l5ms1xb4bia4tUKWT8S6TZbr6MAPF8jihiyLz5j5xhW1TmethXKlpMxDCmt0aBtDYw==";
         };
+        _5RfebW26 = {
+            "id" = "5RfebW26";
+            "file" = "imaginebook-fabric-1.3.2+26.3.jar";
+            "hash" = "sha512-SFLzReLhqX7JqMZJdCwUFQcgdE3ZvyBBq9FdSeGHJXkzPAeVxnXS5VnnOM25Yn6BJFYPTI1NfkSOWqQAFDgh3Q==";
+        };
     in {
         "PaMCQ0wa" = _PaMCQ0wa;
         "tKZL5iGq" = _tKZL5iGq;
@@ -1694,6 +1699,7 @@ let
         "cq7fjpQI" = _cq7fjpQI;
         "AfGbdhXz" = _AfGbdhXz;
         "kjaknx6U" = _kjaknx6U;
+        "5RfebW26" = _5RfebW26;
         "fabric-1.21.4" = _ce1BsLPe;
         "fabric-1.21" = _WYk9YMEW;
         "fabric-1.21.1" = _WYk9YMEW;
@@ -1707,6 +1713,7 @@ let
         "fabric-1.21.8" = _x1NYfzq7;
         "fabric-1.21.9" = _AfGbdhXz;
         "fabric-1.21.10" = _AfGbdhXz;
+        "fabric-26.3" = _5RfebW26;
         "neoforge-1.21.3" = _xZFrwGHO;
         "neoforge-1.21.4" = _JIw2EOs7;
         "neoforge-1.21" = _htn0wv4L;
@@ -1742,7 +1749,8 @@ let
         "pkg-1.2.7" = _UrgPupYC;
         "pkg-1.2.8" = _oiUQR8i9;
         "pkg-1.2.9" = _kjaknx6U;
-        "default" = _kjaknx6U;
+        "pkg-1.3.2" = _5RfebW26;
+        "default" = _5RfebW26;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "imaginebook";

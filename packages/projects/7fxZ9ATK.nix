@@ -51,6 +51,11 @@ let
             "file" = "§d§lKlasic §d§lRomance.zip";
             "hash" = "sha512-V64Vw1ON7LfAwgfnAufK0Meeb75h+uG95fTyzCJ8IQ9GAbKIAtvq8TwoZtfMx5Sp0nzqLZXXGz6KP1eBcsOy4Q==";
         };
+        _ZWPHv5pK = {
+            "id" = "ZWPHv5pK";
+            "file" = "§d§lKlasic §d§lRomance.zip";
+            "hash" = "sha512-AfvuKj+udw8nt6po3+DLPWanEcKCup7Cvudoqn9ZC32Dx4oSy5HGG6bgQGZ85RXT1kif4u0K8kBr/5VDChaVEg==";
+        };
     in {
         "Vcfz3xRw" = _Vcfz3xRw;
         "HpvE30Lo" = _HpvE30Lo;
@@ -62,6 +67,7 @@ let
         "fNesZi4g" = _fNesZi4g;
         "IkgqB37i" = _IkgqB37i;
         "bfizNTKy" = _bfizNTKy;
+        "ZWPHv5pK" = _ZWPHv5pK;
         "minecraft-1.19" = _H5UNgDMZ;
         "minecraft-1.19.1" = _H5UNgDMZ;
         "minecraft-1.19.2" = _H5UNgDMZ;
@@ -118,10 +124,15 @@ let
         "minecraft-1.21.5" = _bfizNTKy;
         "minecraft-1.21.6" = _bfizNTKy;
         "minecraft-1.21.7" = _bfizNTKy;
-        "minecraft-1.21.8" = _bfizNTKy;
-        "minecraft-1.21.9" = _bfizNTKy;
-        "minecraft-1.21.10" = _bfizNTKy;
-        "minecraft-1.21.11" = _bfizNTKy;
+        "minecraft-1.21.8" = _ZWPHv5pK;
+        "minecraft-1.21.9" = _ZWPHv5pK;
+        "minecraft-1.21.10" = _ZWPHv5pK;
+        "minecraft-1.21.11" = _ZWPHv5pK;
+        "minecraft-26.3" = _ZWPHv5pK;
+        "minecraft-26.2" = _ZWPHv5pK;
+        "minecraft-26.1.2" = _ZWPHv5pK;
+        "minecraft-26.1.1" = _ZWPHv5pK;
+        "minecraft-26.1" = _ZWPHv5pK;
         "pkg-1" = _Vcfz3xRw;
         "pkg-1.1" = _HpvE30Lo;
         "pkg-1.2" = _JnVGiRoT;
@@ -132,7 +143,8 @@ let
         "pkg-1.5.5" = _fNesZi4g;
         "pkg-1.7" = _IkgqB37i;
         "pkg-1.8" = _bfizNTKy;
-        "default" = _bfizNTKy;
+        "pkg-2.0" = _ZWPHv5pK;
+        "default" = _ZWPHv5pK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "klasic-romance";

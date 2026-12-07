@@ -21,28 +21,35 @@ let
             "file" = "CP3400-v1.2.0.zip";
             "hash" = "sha512-PMLSYfa18AtnFWF6ThbnJLCZOOQQ/WUyUTLqDLXCagzM5e9oQQPywC+xhN/ItJwcTojbWmkE32UdddLOn9nlfw==";
         };
+        _FgIBIvlm = {
+            "id" = "FgIBIvlm";
+            "file" = "CP3400-v1.2.1.zip";
+            "hash" = "sha512-AmmnOLeuNOUjHezexNbYkrZkQ/+7knjN34nG/PeMN45slmroocKeD8nJSkrmWYcLtUwxxPtzEifzErYyzA8p5A==";
+        };
     in {
         "Z4bUIBFn" = _Z4bUIBFn;
         "daaoSCkV" = _daaoSCkV;
         "9yXBU0ZY" = _9yXBU0ZY;
         "FJbEwdRJ" = _FJbEwdRJ;
-        "minecraft-1.17.1" = _FJbEwdRJ;
+        "FgIBIvlm" = _FgIBIvlm;
+        "minecraft-1.17.1" = _FgIBIvlm;
         "minecraft-1.18.2" = _daaoSCkV;
         "minecraft-1.19.2" = _9yXBU0ZY;
-        "minecraft-1.19.4" = _FJbEwdRJ;
-        "minecraft-1.20" = _FJbEwdRJ;
-        "minecraft-1.20.1" = _FJbEwdRJ;
-        "minecraft-1.20.4" = _FJbEwdRJ;
-        "minecraft-1.18" = _FJbEwdRJ;
-        "minecraft-1.18.1" = _FJbEwdRJ;
+        "minecraft-1.19.4" = _FgIBIvlm;
+        "minecraft-1.20" = _FgIBIvlm;
+        "minecraft-1.20.1" = _FgIBIvlm;
+        "minecraft-1.20.4" = _FgIBIvlm;
+        "minecraft-1.18" = _FgIBIvlm;
+        "minecraft-1.18.1" = _FgIBIvlm;
         "minecraft-1.20.3" = _FJbEwdRJ;
-        "minecraft-1.19.1" = _FJbEwdRJ;
-        "minecraft-1.19.3" = _FJbEwdRJ;
+        "minecraft-1.19.1" = _FgIBIvlm;
+        "minecraft-1.19.3" = _FgIBIvlm;
         "pkg-V1.0" = _Z4bUIBFn;
         "pkg-V1.1.0" = _daaoSCkV;
         "pkg-V1.1.1" = _9yXBU0ZY;
         "pkg-v1.2.0" = _FJbEwdRJ;
-        "default" = _FJbEwdRJ;
+        "pkg-v1.2.1" = _FgIBIvlm;
+        "default" = _FgIBIvlm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mtr4-cp3400-series";
