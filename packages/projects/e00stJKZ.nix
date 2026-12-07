@@ -86,6 +86,16 @@ let
             "file" = "`FermiumBooter-1.6.5.jar";
             "hash" = "sha512-jmSMTz8qjABcC7fTJNqFJzCW2RpmQclBQAvAmRYThb1c7LZ/KMbpmOnII7MWNyWGml56QkkvHaJYeAqtbayWsg==";
         };
+        _POGiRVDr = {
+            "id" = "POGiRVDr";
+            "file" = "00FermiumBooter-1.7.0.jar";
+            "hash" = "sha512-H6/T/YMfIdx0TOj+yZAmGI6TrAgrLWofqRHuCu26KUGgRAjK8zexhe2lo5Jiyuv904w6PheQQAe3ApWHcKcU0A==";
+        };
+        _lcWZKcqL = {
+            "id" = "lcWZKcqL";
+            "file" = "00FermiumBooter-1.7.1.jar";
+            "hash" = "sha512-aK30DABcOglp6aPCj9MegU6xA8aMHuKo3hHO9pXw2ejZVqNWL9BEObo6jLOpv84ViJmj9/2SKiEZbjLDkJNS+A==";
+        };
     in {
         "OYNhXvxu" = _OYNhXvxu;
         "ij0ZKnvW" = _ij0ZKnvW;
@@ -104,7 +114,9 @@ let
         "gfZpK50l" = _gfZpK50l;
         "SNgHKBae" = _SNgHKBae;
         "f2QhtLQq" = _f2QhtLQq;
-        "forge-1.12.2" = _f2QhtLQq;
+        "POGiRVDr" = _POGiRVDr;
+        "lcWZKcqL" = _lcWZKcqL;
+        "forge-1.12.2" = _lcWZKcqL;
         "pkg-1.0.0" = _OYNhXvxu;
         "pkg-1.0.1" = _ij0ZKnvW;
         "pkg-1.1.0" = _uiqJdiV3;
@@ -122,7 +134,9 @@ let
         "pkg-1.6.3" = _gfZpK50l;
         "pkg-1.6.4" = _SNgHKBae;
         "pkg-1.6.5" = _f2QhtLQq;
-        "default" = _f2QhtLQq;
+        "pkg-1.7.0" = _POGiRVDr;
+        "pkg-1.7.1" = _lcWZKcqL;
+        "default" = _lcWZKcqL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fermiumbooter";

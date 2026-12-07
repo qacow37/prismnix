@@ -71,6 +71,11 @@ let
             "file" = "reliablenametags-2.1.1+26.1.2-fabric.jar";
             "hash" = "sha512-HBYIU2LiONsqRbRcTm5BXg7Dp/IyVgIJsJeQ4si1x2QeuxOG6CVwN24Ky2nQgrrUDt5nUvRSzDt+C010Xsx3kw==";
         };
+        _sC3LXlEc = {
+            "id" = "sC3LXlEc";
+            "file" = "reliablenametags-2.1.1+26.4-rc-1-fabric.jar";
+            "hash" = "sha512-9cXWKJsBYRH1pYErAC+aRlu+GhXCIUE2QVUK4qwXhBFCs6Jb+rwEgL0iZQ7QBJd6GicNdSbEE23355L41RPVww==";
+        };
     in {
         "qQsc2FiN" = _qQsc2FiN;
         "Rq2dHrCB" = _Rq2dHrCB;
@@ -86,6 +91,7 @@ let
         "Gxnxx8x8" = _Gxnxx8x8;
         "zzR2QCLa" = _zzR2QCLa;
         "jbKKArZJ" = _jbKKArZJ;
+        "sC3LXlEc" = _sC3LXlEc;
         "fabric-26.1" = _qQsc2FiN;
         "fabric-26.1.1" = _qQsc2FiN;
         "fabric-26.1.2" = _jbKKArZJ;
@@ -96,6 +102,7 @@ let
         "fabric-26.3-rc-1" = _OT1N0omF;
         "fabric-1.21" = _pxlMZ7Za;
         "fabric-26.3" = _jbKKArZJ;
+        "fabric-26.4-rc-1" = _sC3LXlEc;
         "neoforge-1.21.1" = _zzR2QCLa;
         "neoforge-26.1.2" = _Gxnxx8x8;
         "neoforge-1.21" = _zzR2QCLa;
@@ -115,7 +122,8 @@ let
         "pkg-2.1.1+26.1.2-neoforge" = _Gxnxx8x8;
         "pkg-2.1.1+1.21.1-neoforge" = _zzR2QCLa;
         "pkg-2.1.1+26.1.2-fabric" = _jbKKArZJ;
-        "default" = _jbKKArZJ;
+        "pkg-2.1.1+26.4-rc-1-fabric" = _sC3LXlEc;
+        "default" = _sC3LXlEc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reliable-name-tags";

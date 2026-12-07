@@ -46,6 +46,11 @@ let
             "file" = "Better Foliage v1.7.zip";
             "hash" = "sha512-R3Z7xEJRqxjVa9Rgbvm3TMOIxpYetJ+zh1jGrBQZFY9KdyNpzrUutXO8Z0z0s2t0LWlM9o/fMNxEseEj/R13/Q==";
         };
+        _wg9wK3yx = {
+            "id" = "wg9wK3yx";
+            "file" = "Better Foliage v1.8.zip";
+            "hash" = "sha512-47XfnJq3yEiAudtyjpTYvSu2NT+Lr1Rg5ujZeL5C+asAqKntF24jCnEvA7kEcXDmECjiRSzKeRGLDE+gdNmGwA==";
+        };
     in {
         "Jkqs8PzZ" = _Jkqs8PzZ;
         "EhScQtTv" = _EhScQtTv;
@@ -56,6 +61,7 @@ let
         "VmBzjQIs" = _VmBzjQIs;
         "xgGlY82O" = _xgGlY82O;
         "nxAe4a7u" = _nxAe4a7u;
+        "wg9wK3yx" = _wg9wK3yx;
         "minecraft-1.20" = _nxAe4a7u;
         "minecraft-1.20.1" = _nxAe4a7u;
         "minecraft-1.20.2" = _nxAe4a7u;
@@ -79,7 +85,8 @@ let
         "minecraft-26.1.1" = _nxAe4a7u;
         "minecraft-26.1.2" = _nxAe4a7u;
         "minecraft-26.2" = _nxAe4a7u;
-        "minecraft-26.3" = _nxAe4a7u;
+        "minecraft-26.3" = _wg9wK3yx;
+        "minecraft-26.4-rc-1" = _wg9wK3yx;
         "pkg-1.1" = _Jkqs8PzZ;
         "pkg-1.2" = _EhScQtTv;
         "pkg-1.3" = _m6WpQUaV;
@@ -88,7 +95,8 @@ let
         "pkg-1.6" = _kNFKi7SM;
         "pkg-1.6.1" = _VmBzjQIs;
         "pkg-1.7" = _nxAe4a7u;
-        "default" = _nxAe4a7u;
+        "pkg-1.8" = _wg9wK3yx;
+        "default" = _wg9wK3yx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-foliage";

@@ -46,6 +46,11 @@ let
             "file" = "unique-torch-tops-v1-2-0-mc-26-3.zip";
             "hash" = "sha512-ebKbKvcoDxbcb2Iw0p9ZI+pd6Odpu6A8A0HnXRpTjTp1xZXTGVngIiKu0+NKWNbmg3qZcwskJNkAVVQturrT4Q==";
         };
+        _KH6ct9GJ = {
+            "id" = "KH6ct9GJ";
+            "file" = "unique-torch-tops-v1-2-0-mc-26-4.zip";
+            "hash" = "sha512-zzFfCSo1i3S9xMrnveLZzT6HLP2fiBfcyVOFUVOTFPGVyEx+XlCzJMuH+upgwIcv9axz2DgurZ9yjJ+BAacccQ==";
+        };
     in {
         "NbQAXhqh" = _NbQAXhqh;
         "10FITtkt" = _10FITtkt;
@@ -56,6 +61,7 @@ let
         "b7GA29tS" = _b7GA29tS;
         "48JQZzH7" = _48JQZzH7;
         "chz1ce3m" = _chz1ce3m;
+        "KH6ct9GJ" = _KH6ct9GJ;
         "minecraft-1.21.2" = _O0PXvDcp;
         "minecraft-1.21.3" = _O0PXvDcp;
         "minecraft-1.21.4" = _O0PXvDcp;
@@ -63,14 +69,15 @@ let
         "minecraft-1.21.6" = _O0PXvDcp;
         "minecraft-1.21.7" = _O0PXvDcp;
         "minecraft-1.21.8" = _O0PXvDcp;
-        "minecraft-1.21.9" = _chz1ce3m;
-        "minecraft-1.21.10" = _chz1ce3m;
-        "minecraft-1.21.11" = _chz1ce3m;
-        "minecraft-26.1" = _chz1ce3m;
-        "minecraft-26.1.1" = _chz1ce3m;
-        "minecraft-26.1.2" = _chz1ce3m;
-        "minecraft-26.2" = _chz1ce3m;
-        "minecraft-26.3" = _chz1ce3m;
+        "minecraft-1.21.9" = _KH6ct9GJ;
+        "minecraft-1.21.10" = _KH6ct9GJ;
+        "minecraft-1.21.11" = _KH6ct9GJ;
+        "minecraft-26.1" = _KH6ct9GJ;
+        "minecraft-26.1.1" = _KH6ct9GJ;
+        "minecraft-26.1.2" = _KH6ct9GJ;
+        "minecraft-26.2" = _KH6ct9GJ;
+        "minecraft-26.3" = _KH6ct9GJ;
+        "minecraft-26.4-rc-1" = _KH6ct9GJ;
         "pkg-v1.2.0-mc-1.21.4" = _NbQAXhqh;
         "pkg-v1.2.0-mc-1.21.5" = _10FITtkt;
         "pkg-v1.2.0-mc-1.21.6" = _UMfJzFwp;
@@ -80,7 +87,8 @@ let
         "pkg-v1.2.0-mc-26.1" = _b7GA29tS;
         "pkg-v1.2.0-mc-26.2" = _48JQZzH7;
         "pkg-v1.2.0-mc-26.3" = _chz1ce3m;
-        "default" = _chz1ce3m;
+        "pkg-v1.2.0-mc-26.4" = _KH6ct9GJ;
+        "default" = _KH6ct9GJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unique-torch-tops";

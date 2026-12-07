@@ -176,6 +176,16 @@ let
             "file" = "asymmetricbattles-neoforge-1.5.4+1.21.1.jar";
             "hash" = "sha512-gI51gzF036Umxehk+852kbhYWbDUTUEFFQmb8RlGkV1yn7hp3CoPSvLLpvAR4j6fy5yUHDWYUpzk5w6emxWoTw==";
         };
+        _e6Siqamh = {
+            "id" = "e6Siqamh";
+            "file" = "asymmetricbattles-neoforge-1.5.5+1.21.1.jar";
+            "hash" = "sha512-M1fiPScYghRaSYWMkDWukZPIpzqi/S0n6jMsTgboHTzPMgm58/6LUlKD7YeSx9Msu/rkaXJPUUu6RVHFUtnwyA==";
+        };
+        _oYaau824 = {
+            "id" = "oYaau824";
+            "file" = "asymmetricbattles-fabric-1.5.5+1.21.1.jar";
+            "hash" = "sha512-PKbWIC7QWB2AD5E31ywjCfrAXePcMh1fe0P/R60oCcHqXrzLrxBhoS0gezJF2OJUF2nnl7CzzM4ZyGk940ug6A==";
+        };
     in {
         "aBTbXzql" = _aBTbXzql;
         "zVxAFs2z" = _zVxAFs2z;
@@ -212,8 +222,10 @@ let
         "1fba7Imb" = _1fba7Imb;
         "6QOgNAy3" = _6QOgNAy3;
         "MjOp86GO" = _MjOp86GO;
-        "fabric-1.21.1" = _6QOgNAy3;
-        "neoforge-1.21.1" = _MjOp86GO;
+        "e6Siqamh" = _e6Siqamh;
+        "oYaau824" = _oYaau824;
+        "fabric-1.21.1" = _oYaau824;
+        "neoforge-1.21.1" = _e6Siqamh;
         "pkg-1.0.0+1.21.1" = _zVxAFs2z;
         "pkg-1.1.0+1.21.1" = _wrKMeWD8;
         "pkg-1.2.0+1.21.1" = _VjMs0qhA;
@@ -232,7 +244,8 @@ let
         "pkg-1.5.2+1.21.1" = _13lvyDsa;
         "pkg-1.5.3+1.21.1" = _1fba7Imb;
         "pkg-1.5.4+1.21.1" = _MjOp86GO;
-        "default" = _MjOp86GO;
+        "pkg-1.5.5+1.21.1" = _oYaau824;
+        "default" = _oYaau824;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "asymmetric-battles-api";

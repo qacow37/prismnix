@@ -71,6 +71,11 @@ let
             "file" = "waterworks-1.2.2.1.jar";
             "hash" = "sha512-9xOKzVJhV8ROp0MUNURsrh9JyGFbwsV37vIqsx6w5FAahZIQ4+S8ZBN0JId8RPhTaj1NxD7Y5TCoEDSfqqXvCA==";
         };
+        _teUxcw9Q = {
+            "id" = "teUxcw9Q";
+            "file" = "waterworks-1.2.5.jar";
+            "hash" = "sha512-mB2DVIZvNqHO2wZBkMdQr3yEci7kyeUn0ouSXKnIjbhFW4HtH9D2XWn9bdlorCXNpj9Q4j8tnPibTY9gmrfehA==";
+        };
     in {
         "Ixys9F5Z" = _Ixys9F5Z;
         "B39QSBhs" = _B39QSBhs;
@@ -86,7 +91,8 @@ let
         "uuWS3tjW" = _uuWS3tjW;
         "zLEkb11R" = _zLEkb11R;
         "MQpv1wMD" = _MQpv1wMD;
-        "neoforge-1.21.1" = _MQpv1wMD;
+        "teUxcw9Q" = _teUxcw9Q;
+        "neoforge-1.21.1" = _teUxcw9Q;
         "neoforge-1.21.2" = _B39QSBhs;
         "neoforge-1.21.3" = _B39QSBhs;
         "neoforge-1.21.4" = _B39QSBhs;
@@ -114,7 +120,8 @@ let
         "pkg-1.2.1" = _uuWS3tjW;
         "pkg-1.2.2" = _zLEkb11R;
         "pkg-1.2.2.1" = _MQpv1wMD;
-        "default" = _MQpv1wMD;
+        "pkg-1.3-Preview" = _teUxcw9Q;
+        "default" = _teUxcw9Q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "waterworks";

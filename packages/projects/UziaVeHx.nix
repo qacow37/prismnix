@@ -81,6 +81,21 @@ let
             "file" = "RobloxSafechat-3.0.0-26.3-4.jar";
             "hash" = "sha512-m9NyvM1S8XbAEFh27ef7kHDu4bp24pqDu0aP/mMkZAdgJwJZLpMVA4NzX8hUGCF+ZdrULBgRD3KeTOb7ZF4NmQ==";
         };
+        _4IB4eGPt = {
+            "id" = "4IB4eGPt";
+            "file" = "RobloxSafechat-3.0.1-1.20.1.jar";
+            "hash" = "sha512-2QrhFTJkqrazVZEQzERCSVgDKPnxmUsVKBuPq4yEYukiD7WHniCpz+d1AiP5s49HOcXIjKV9GL23IZgoSNbW9w==";
+        };
+        _skYkXn1R = {
+            "id" = "skYkXn1R";
+            "file" = "RobloxSafechat-3.0.1-1.21.1.jar";
+            "hash" = "sha512-Zhhb8dUL7I+yKfOO2Ml0Bt9eKkfjAbXncg7CHNSeXo2zWm5mICbYy6N3DC45nZujwXww6MEGzcSbnKj9fCMTLg==";
+        };
+        _kLij4WP9 = {
+            "id" = "kLij4WP9";
+            "file" = "RobloxSafechat-3.0.1-26.3-4.jar";
+            "hash" = "sha512-g05cFdvb1ICjaGTr0ZoETM7CjJHQYUMgJ6EnYVFstF2f76ijXC0ogO3Mse7da86AjlKWy/vt3kdGbsrfFF9qXA==";
+        };
     in {
         "KMyCo4s3" = _KMyCo4s3;
         "wLwPxikc" = _wLwPxikc;
@@ -98,33 +113,37 @@ let
         "DEw8KIVq" = _DEw8KIVq;
         "U5upIBDE" = _U5upIBDE;
         "KrFdCX8E" = _KrFdCX8E;
+        "4IB4eGPt" = _4IB4eGPt;
+        "skYkXn1R" = _skYkXn1R;
+        "kLij4WP9" = _kLij4WP9;
         "fabric-1.20.2" = _DaXZ0kGl;
         "fabric-1.20.3" = _DaXZ0kGl;
         "fabric-1.20.4" = _DaXZ0kGl;
-        "fabric-1.20.1" = _DEw8KIVq;
+        "fabric-1.20.1" = _4IB4eGPt;
         "fabric-1.20.5" = _DaXZ0kGl;
         "fabric-1.20.6" = _DaXZ0kGl;
         "fabric-1.21" = _DaXZ0kGl;
-        "fabric-1.21.1" = _U5upIBDE;
+        "fabric-1.21.1" = _skYkXn1R;
         "fabric-1.21.2" = _BWMh9RhJ;
         "fabric-1.21.3" = _BWMh9RhJ;
         "fabric-1.21.4" = _BWMh9RhJ;
         "fabric-1.21.5" = _h2jIJVR9;
         "fabric-1.21.6" = _RgLoVv8H;
         "fabric-1.21.7" = _RgLoVv8H;
-        "fabric-26.3" = _KrFdCX8E;
-        "fabric-26.4-rc-1" = _KrFdCX8E;
-        "forge-1.20.1" = _DEw8KIVq;
-        "neoforge-1.20.1" = _DEw8KIVq;
-        "neoforge-1.21.1" = _U5upIBDE;
-        "neoforge-26.3" = _KrFdCX8E;
-        "neoforge-26.4-rc-1" = _KrFdCX8E;
+        "fabric-26.3" = _kLij4WP9;
+        "fabric-26.4-rc-1" = _kLij4WP9;
+        "forge-1.20.1" = _4IB4eGPt;
+        "neoforge-1.20.1" = _4IB4eGPt;
+        "neoforge-1.21.1" = _skYkXn1R;
+        "neoforge-26.3" = _kLij4WP9;
+        "neoforge-26.4-rc-1" = _kLij4WP9;
         "pkg-1.0.0" = _wLwPxikc;
         "pkg-1.1.0" = _bFSPeCuL;
         "pkg-2.0.0" = _RcA0UWlh;
         "pkg-2.0.1" = _RgLoVv8H;
         "pkg-3.0.0" = _KrFdCX8E;
-        "default" = _KrFdCX8E;
+        "pkg-3.0.1" = _kLij4WP9;
+        "default" = _kLij4WP9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "robloxsafechat";

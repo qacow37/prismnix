@@ -711,6 +711,16 @@ let
             "file" = "naraka-fabric-1.21.1-1.1.6.jar";
             "hash" = "sha512-wMws8SO/C5B2gMf/XKEF0iBZn4QGkOAMxHTcNmI7rLTVq29VQqTciZucID8LJiXRvsmzEdw3ZLlmBqs5mNJoJw==";
         };
+        _SIImBm0u = {
+            "id" = "SIImBm0u";
+            "file" = "naraka-fabric-1.21.1-1.1.6_1.jar";
+            "hash" = "sha512-fXlC7MOUpEFtj9A1SHfCJSh+vMCiykOhYJEFgpzvgBhWy3s7Svy5KrMWv1w0tlqhjMOClF9x9VjZIehfXB6cnw==";
+        };
+        _6hq9QKj8 = {
+            "id" = "6hq9QKj8";
+            "file" = "naraka-neoforge-1.21.1-1.1.6_1.jar";
+            "hash" = "sha512-FCxNwgdplKG4qSALRtT467tjMzYvNisouLiTbrQuvJRofYtt1ZgFK+Chgf2lzZuqbNddjKe8VMGgTjZZ5i4X7A==";
+        };
     in {
         "lzGNmAyp" = _lzGNmAyp;
         "HcOAzYFB" = _HcOAzYFB;
@@ -854,11 +864,13 @@ let
         "kwoREFZu" = _kwoREFZu;
         "kWtSTEY3" = _kWtSTEY3;
         "kN9oqUJE" = _kN9oqUJE;
+        "SIImBm0u" = _SIImBm0u;
+        "6hq9QKj8" = _6hq9QKj8;
         "neoforge-1.21.5" = _rvEUY8LW;
         "neoforge-1.21.9" = _VZJOLAx2;
         "neoforge-1.21.10" = _P8MTkoAg;
         "neoforge-1.21" = _hVWWLWfY;
-        "neoforge-1.21.1" = _kWtSTEY3;
+        "neoforge-1.21.1" = _6hq9QKj8;
         "neoforge-1.21.11" = _YNGgfxcR;
         "neoforge-26.2" = _kLgJYKix;
         "neoforge-26.1.2" = _eAX0mqwj;
@@ -867,7 +879,7 @@ let
         "fabric-1.21.9" = _p7k1YSKF;
         "fabric-1.21.10" = _pNMPNPJW;
         "fabric-1.21" = _KDW55HTa;
-        "fabric-1.21.1" = _kN9oqUJE;
+        "fabric-1.21.1" = _SIImBm0u;
         "fabric-1.21.11" = _AqD2rbwu;
         "fabric-26.2" = _9mrxUQBT;
         "fabric-1.20.1" = _BcVEUNdc;
@@ -958,7 +970,9 @@ let
         "pkg-fabric-26.1.2-1.1.6" = _kwoREFZu;
         "pkg-neoforge-1.21.1-1.1.6" = _kWtSTEY3;
         "pkg-fabric-1.21.1-1.1.6" = _kN9oqUJE;
-        "default" = _kN9oqUJE;
+        "pkg-fabric-1.21.1-1.1.6_1" = _SIImBm0u;
+        "pkg-neoforge-1.21.1-1.1.6_1" = _6hq9QKj8;
+        "default" = _6hq9QKj8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "naraka";

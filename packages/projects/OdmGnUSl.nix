@@ -311,6 +311,26 @@ let
             "file" = "the_zenith_sword-2.0.3-26.3.jar";
             "hash" = "sha512-wWmn+kuU3EdHhOuNYZdoq11XgbLDbFk88ypOgyoinRkJBafGhEYjOKiG0UqRMKXe+zJPkpijU2hfTbQJyRtJrw==";
         };
+        _fkJjmo93 = {
+            "id" = "fkJjmo93";
+            "file" = "the_zenith_sword-2.1.0-26.3.jar";
+            "hash" = "sha512-z2QATI3miGc3AMsE7xzq0AKCPxq6J7SEadij47zbiIjM5DvkEuXGJtVEfhE6MmAcxUPXerbU2gGr+HhboW1i1w==";
+        };
+        _R5xh09X9 = {
+            "id" = "R5xh09X9";
+            "file" = "the_zenith_sword-2.1.0-26.1.2.jar";
+            "hash" = "sha512-D9P7bgGk5p7wvQOtX4PmIHnQesnsqSuhxDEHtGhAGSfoVW6IcrY8KW7WkeVZw7y1c1XDFMGCtr+b8Uzdueq6nQ==";
+        };
+        _LGcri01v = {
+            "id" = "LGcri01v";
+            "file" = "the_zenith_sword-2.1.0-1.21.1.jar";
+            "hash" = "sha512-L3RtpIehVIfmNJnILUVxuDEIuCFLMfknIEqbMaAoEzFPzr/zPhSr7tsyXWaK1bZ1nj5xQLLStX3FSzKrk0BY/w==";
+        };
+        _gJUSHyvE = {
+            "id" = "gJUSHyvE";
+            "file" = "the_zenith_sword-2.1.0-1.20.1.jar";
+            "hash" = "sha512-1o5yqkmnUD77ovEp9EM2pXcLq8xSvpCGIXm+rB8GDxqO3noUuc9OADTMoO72bG+y4FLNFUAnkmYVCpqVBiCraw==";
+        };
     in {
         "WQ7UIK99" = _WQ7UIK99;
         "xybG0KhH" = _xybG0KhH;
@@ -374,13 +394,17 @@ let
         "3vrSyK7f" = _3vrSyK7f;
         "4gRQBj62" = _4gRQBj62;
         "ESwgyp8o" = _ESwgyp8o;
-        "neoforge-1.21.1" = _3vrSyK7f;
+        "fkJjmo93" = _fkJjmo93;
+        "R5xh09X9" = _R5xh09X9;
+        "LGcri01v" = _LGcri01v;
+        "gJUSHyvE" = _gJUSHyvE;
+        "neoforge-1.21.1" = _LGcri01v;
         "neoforge-26.1" = _f0uq6pyh;
         "neoforge-26.1.1" = _3gmFzxve;
-        "neoforge-26.1.2" = _4gRQBj62;
+        "neoforge-26.1.2" = _R5xh09X9;
         "neoforge-26.2" = _gHjrQVvw;
-        "neoforge-26.3" = _ESwgyp8o;
-        "forge-1.20.1" = _p7WGoeSO;
+        "neoforge-26.3" = _fkJjmo93;
+        "forge-1.20.1" = _gJUSHyvE;
         "pkg-1.1.0" = _WQ7UIK99;
         "pkg-1.2.0" = _xybG0KhH;
         "pkg-1.3.0" = _B8GDqwHV;
@@ -443,7 +467,11 @@ let
         "pkg-2.0.3-1.21.1" = _3vrSyK7f;
         "pkg-2.0.3-26.1.2" = _4gRQBj62;
         "pkg-2.0.3-26.3" = _ESwgyp8o;
-        "default" = _ESwgyp8o;
+        "pkg-2.1.0-26.3" = _fkJjmo93;
+        "pkg-2.1.0-26.1.2" = _R5xh09X9;
+        "pkg-2.1.0-1.21.1" = _LGcri01v;
+        "pkg-2.1.0-1.20.1" = _gJUSHyvE;
+        "default" = _gJUSHyvE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thezenithsword";

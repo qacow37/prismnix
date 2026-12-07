@@ -91,6 +91,51 @@ let
             "file" = "UnstableTerrain-2.1.7-paper-1.21.6.jar";
             "hash" = "sha512-xJXe4RKnDjnxn36Z2UpbytlamN/1j8R1eQPJD5UOt2JPpvV09h3vseuTyqDAgzi+rGjCayLTC1LxYBDIfeRhPA==";
         };
+        _12kVgAed = {
+            "id" = "12kVgAed";
+            "file" = "UnstableTerrain-2.2.0-paper-1.21.11.jar";
+            "hash" = "sha512-q30hv9La1X5PPXnX3m5jAMocgLpPCqwvQCgDmNNsB1R/nDxLhzMW3RqPiLcBnJjv5okb93POuDj16zRhyrhtRw==";
+        };
+        _2jCaGMcB = {
+            "id" = "2jCaGMcB";
+            "file" = "UnstableTerrain-2.2.0-paper-26.2.jar";
+            "hash" = "sha512-pRUKxrS1bAkmgxCo6HFVo/9AhMmRo/FiXgzZzrIs4fTemOIIaIEoGcZvvjdq77fjNfiY9gUDk7PtrzWp6UkcIg==";
+        };
+        _cBmmzYmA = {
+            "id" = "cBmmzYmA";
+            "file" = "UnstableTerrain-2.2.0-paper-26.1.2.jar";
+            "hash" = "sha512-+L4CPDcpIsPJRCllc29VXYgSSc4viRADA1pq/1KErU/5DUJA6KcV7Wg/oXczMiJZcezLny1vmxipU4LARLJ2yA==";
+        };
+        _SvefgcV8 = {
+            "id" = "SvefgcV8";
+            "file" = "UnstableTerrain-2.2.0-paper-26.1.1.jar";
+            "hash" = "sha512-0bjlVVOKLvXVI1OrZavCfQ8vO0wHgC0gNl3LC1/+KiLFJEHccR+dfEqvt7/nu3qAEHzhcIKorNQCMa6vkfD2xw==";
+        };
+        _uUx7qpV8 = {
+            "id" = "uUx7qpV8";
+            "file" = "UnstableTerrain-2.2.0-paper-1.21.10.jar";
+            "hash" = "sha512-nveDcjfr6j7XjDDRLlSC2Cvd7C/Yl5A545e7E0+Cq5UfoJ6brGAR6FNrsDrwS3i8+0PmnttyfHxlnpT3cyLa7g==";
+        };
+        _YpwdxrIr = {
+            "id" = "YpwdxrIr";
+            "file" = "UnstableTerrain-2.2.0-paper-1.21.9.jar";
+            "hash" = "sha512-PnfUoI8dxqj8e1eXJqgvHUjVkWGSyZMqyZhMHz1pXdguqRjTj8ZzeSGeV5fW/ZrOQ79Da8FtFxmygM4ZoTd5iA==";
+        };
+        _BxuaoHMn = {
+            "id" = "BxuaoHMn";
+            "file" = "UnstableTerrain-2.2.0-paper-1.21.8.jar";
+            "hash" = "sha512-KdPJspInMcrQlr6ZKMTLgJPNilWuS8gq57DDRXz5q1HDT1jABuzmaH1tKXe9584i+e6yjbfTmZRTKNZP1/DRdQ==";
+        };
+        _d9jPWo5I = {
+            "id" = "d9jPWo5I";
+            "file" = "UnstableTerrain-2.2.0-paper-1.21.7.jar";
+            "hash" = "sha512-tEwtg+xPDteYxbpDztEV7WVrVP6mgjaj8MUFehokixMOH+CtytQnvFN4KZi8S6xyzjacrSCCj8XsV9aAIOtt3A==";
+        };
+        _pM4bOIbI = {
+            "id" = "pM4bOIbI";
+            "file" = "UnstableTerrain-2.2.0-paper-1.21.6.jar";
+            "hash" = "sha512-ylxQCwmh+j+GhVAwf8kuqRuon92jTjCx07k5p/eu5BZGaE4ezewnvLysP8/FA53XNuE5GTewvJWPHlira7FxHQ==";
+        };
     in {
         "cEOPnjnB" = _cEOPnjnB;
         "9rlmTXxY" = _9rlmTXxY;
@@ -110,18 +155,27 @@ let
         "vfwkHMVi" = _vfwkHMVi;
         "aQNX9fp1" = _aQNX9fp1;
         "l1OFoFFl" = _l1OFoFFl;
-        "paper-1.21.6" = _l1OFoFFl;
-        "paper-1.21.7" = _aQNX9fp1;
-        "paper-1.21.8" = _vfwkHMVi;
-        "paper-1.21.9" = _7aTyep3K;
-        "paper-1.21.10" = _RUvUjn4i;
-        "paper-1.21.11" = _sM4WiCJY;
-        "paper-26.1.1" = _ZmVDJaQv;
-        "paper-26.1.2" = _oO4uRyXu;
-        "paper-26.2" = _9QrYRxDE;
-        "folia-1.21.11" = _sM4WiCJY;
+        "12kVgAed" = _12kVgAed;
+        "2jCaGMcB" = _2jCaGMcB;
+        "cBmmzYmA" = _cBmmzYmA;
+        "SvefgcV8" = _SvefgcV8;
+        "uUx7qpV8" = _uUx7qpV8;
+        "YpwdxrIr" = _YpwdxrIr;
+        "BxuaoHMn" = _BxuaoHMn;
+        "d9jPWo5I" = _d9jPWo5I;
+        "pM4bOIbI" = _pM4bOIbI;
+        "paper-1.21.6" = _pM4bOIbI;
+        "paper-1.21.7" = _d9jPWo5I;
+        "paper-1.21.8" = _BxuaoHMn;
+        "paper-1.21.9" = _YpwdxrIr;
+        "paper-1.21.10" = _uUx7qpV8;
+        "paper-1.21.11" = _12kVgAed;
+        "paper-26.1.1" = _SvefgcV8;
+        "paper-26.1.2" = _cBmmzYmA;
+        "paper-26.2" = _2jCaGMcB;
+        "folia-1.21.11" = _12kVgAed;
         "purpur-1.21.11" = _sM4WiCJY;
-        "purpur-26.2" = _9QrYRxDE;
+        "purpur-26.2" = _2jCaGMcB;
         "purpur-26.1.2" = _oO4uRyXu;
         "purpur-1.21.10" = _RUvUjn4i;
         "purpur-1.21.9" = _7aTyep3K;
@@ -146,7 +200,16 @@ let
         "pkg-2.1.7-beta.1+mc1.21.8" = _vfwkHMVi;
         "pkg-2.1.7-beta.1+mc1.21.7" = _aQNX9fp1;
         "pkg-2.1.7-beta.1+mc1.21.6" = _l1OFoFFl;
-        "default" = _l1OFoFFl;
+        "pkg-2.2.0+mc1.21.11" = _12kVgAed;
+        "pkg-2.2.0+mc26.2" = _2jCaGMcB;
+        "pkg-2.2.0+mc26.1.2" = _cBmmzYmA;
+        "pkg-2.2.0+mc26.1.1" = _SvefgcV8;
+        "pkg-2.2.0+mc1.21.10" = _uUx7qpV8;
+        "pkg-2.2.0+mc1.21.9" = _YpwdxrIr;
+        "pkg-2.2.0+mc1.21.8" = _BxuaoHMn;
+        "pkg-2.2.0+mc1.21.7" = _d9jPWo5I;
+        "pkg-2.2.0+mc1.21.6" = _pM4bOIbI;
+        "default" = _pM4bOIbI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unstable-terrain";

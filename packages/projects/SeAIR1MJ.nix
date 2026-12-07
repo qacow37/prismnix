@@ -351,6 +351,11 @@ let
             "file" = "swapped_textures-26.4-snapshot-7.zip";
             "hash" = "sha512-mWsG4rHJRA2wyIXYfaTDOY1cImy2c1GQiIonISdW8rs80NmkPVf6iAel3iNNzLawBlk+86TTGIoTEkzR+q//hg==";
         };
+        _sZDGR9v9 = {
+            "id" = "sZDGR9v9";
+            "file" = "swapped_textures-26.4-rc-1.zip";
+            "hash" = "sha512-DaQ5+uIxTFtDc5+sPOCJVi3oHNhFZHGAZCDCjBcqapurl7Qp5zdXBpBsS0u2BdgKt7vMiBpk24Gygb7L/e3MHg==";
+        };
     in {
         "MOu0jgfK" = _MOu0jgfK;
         "asKkZyoy" = _asKkZyoy;
@@ -422,6 +427,7 @@ let
         "NGFnT41o" = _NGFnT41o;
         "InSijXtX" = _InSijXtX;
         "U0Aw5R2G" = _U0Aw5R2G;
+        "sZDGR9v9" = _sZDGR9v9;
         "minecraft-1.20" = _MOu0jgfK;
         "minecraft-1.20.1" = _MOu0jgfK;
         "minecraft-1.20.2" = _asKkZyoy;
@@ -498,8 +504,9 @@ let
         "minecraft-26.4-snapshot-5" = _NGFnT41o;
         "minecraft-26.4-snapshot-6" = _InSijXtX;
         "minecraft-26.4-snapshot-7" = _U0Aw5R2G;
-        "pkg-1.0" = _U0Aw5R2G;
-        "default" = _U0Aw5R2G;
+        "minecraft-26.4-rc-1" = _sZDGR9v9;
+        "pkg-1.0" = _sZDGR9v9;
+        "default" = _sZDGR9v9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "swapped-all-textures";

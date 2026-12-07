@@ -781,6 +781,21 @@ let
             "file" = "HammerLib-1.21.1-21.1.32.jar";
             "hash" = "sha512-+GugGiwFZI0asKffRgCKxFudsc9lcopOYO33+USVmzmf8ysdT+qRB27UMZ3EWyMLjrR0Rt/Qyk6axN88M/FMRw==";
         };
+        _PYbBThCH = {
+            "id" = "PYbBThCH";
+            "file" = "HammerLib-1.21.1-21.1.33.jar";
+            "hash" = "sha512-lN+/39AfSNFIk3r0aB4dxodFrkpaR5tG53gi4anlQxAtylB+3b70hVxPP2Xsu5xEjby9zp/AhrB+5lqaqZUMQw==";
+        };
+        _HGSSSyLg = {
+            "id" = "HGSSSyLg";
+            "file" = "HammerLib-1.21.1-21.1.34.jar";
+            "hash" = "sha512-Fks5jMw1lgYTPPrOa+jTRF704/2zfdMYzIeyxyf70ltE1D3UXFBM31py9DcJ8cCRnMgSkJ71xpA4VCo+wllkkA==";
+        };
+        _MdZa3h23 = {
+            "id" = "MdZa3h23";
+            "file" = "HammerLib-1.21.1-21.1.35.jar";
+            "hash" = "sha512-pCSckEI4iI5W/6QWjBYtKIiEBUVO/yRaYjnb/F4ZDZpgBZg2tEqC12/FvEOUtKn3raxX1ba02Hj6u3ov2C5IuQ==";
+        };
     in {
         "Lq9syePn" = _Lq9syePn;
         "nuXjQg34" = _nuXjQg34;
@@ -938,6 +953,9 @@ let
         "GJGzrp8y" = _GJGzrp8y;
         "6BEUMZ9m" = _6BEUMZ9m;
         "1VRfH6KE" = _1VRfH6KE;
+        "PYbBThCH" = _PYbBThCH;
+        "HGSSSyLg" = _HGSSSyLg;
+        "MdZa3h23" = _MdZa3h23;
         "forge-1.12.2" = _B9uVCQjP;
         "forge-1.13.2" = _nuXjQg34;
         "forge-1.15.2" = _FP2R07jh;
@@ -959,7 +977,7 @@ let
         "neoforge-1.20.5" = _DW5avg5k;
         "neoforge-1.20.6" = _SZpLghJc;
         "neoforge-1.21" = _xUFPUf7h;
-        "neoforge-1.21.1" = _1VRfH6KE;
+        "neoforge-1.21.1" = _MdZa3h23;
         "neoforge-1.21.4" = _jJyTCy9F;
         "pkg-2.0.6.32" = _Lq9syePn;
         "pkg-2.1.2.1" = _nuXjQg34;
@@ -1116,7 +1134,10 @@ let
         "pkg-21.1.30" = _GJGzrp8y;
         "pkg-21.1.31" = _6BEUMZ9m;
         "pkg-21.1.32" = _1VRfH6KE;
-        "default" = _1VRfH6KE;
+        "pkg-21.1.33" = _PYbBThCH;
+        "pkg-21.1.34" = _HGSSSyLg;
+        "pkg-21.1.35" = _MdZa3h23;
+        "default" = _MdZa3h23;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hammer-lib";

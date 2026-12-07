@@ -31,6 +31,11 @@ let
             "file" = "chorus-links-1.9.3+1.21.11.jar";
             "hash" = "sha512-eWyA+n2kPq6vBEpCyb5jJpR6Vdb86DAnkPb1bq0DsXRN/PrS38R7e6hC3gZIariHe/3ZI7SvR0Q/j+/nEmDMVw==";
         };
+        _DD5MYJMU = {
+            "id" = "DD5MYJMU";
+            "file" = "chorus-links-1.10.0.jar";
+            "hash" = "sha512-8Pg2HtLk8eWXlYp78eddzFVUP99t8Kth7D1WtbIOYD7pRSuYcfU2f644I/yqjGubj6k5HSI+jodjIYu82Xnhnw==";
+        };
     in {
         "mstQRTO6" = _mstQRTO6;
         "N2gTTWTl" = _N2gTTWTl;
@@ -38,6 +43,7 @@ let
         "7noBni4q" = _7noBni4q;
         "eghhFd9C" = _eghhFd9C;
         "vqbNixM5" = _vqbNixM5;
+        "DD5MYJMU" = _DD5MYJMU;
         "fabric-1.19" = _mstQRTO6;
         "fabric-1.19.1" = _mstQRTO6;
         "fabric-1.19.4" = _ADNVJ6fJ;
@@ -45,13 +51,15 @@ let
         "fabric-1.20.1" = _7noBni4q;
         "fabric-1.20.4" = _eghhFd9C;
         "fabric-1.21.11" = _vqbNixM5;
+        "fabric-26.3" = _DD5MYJMU;
         "pkg-1.6.0+1.19" = _mstQRTO6;
         "pkg-1.7.0" = _N2gTTWTl;
         "pkg-1.8.0+1.19.4" = _ADNVJ6fJ;
         "pkg-1.9.1" = _7noBni4q;
         "pkg-1.9.2" = _eghhFd9C;
         "pkg-1.9.3" = _vqbNixM5;
-        "default" = _vqbNixM5;
+        "pkg-1.10.0" = _DD5MYJMU;
+        "default" = _DD5MYJMU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chorus-links";

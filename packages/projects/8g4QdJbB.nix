@@ -96,6 +96,11 @@ let
             "file" = "ReVespera VXPT 1.2.0 (Chocapic13 shader edit).zip";
             "hash" = "sha512-1dAd0DpBEtmwGu8XwHiZE4Tx55nvPXc6VEnKZKIpLeFfCfTU/CirhgXiFzui1UIrWQtdk0B9WJqRTp31zFnmnQ==";
         };
+        _wWnJUMb9 = {
+            "id" = "wWnJUMb9";
+            "file" = "ReVespera VXPT 1.2.3 (Chocapic13 shader edit).zip";
+            "hash" = "sha512-S4x7f8+rS9EWWEauloOBF5ZhljX9zjHBgUMzWvFbat8R+wwFawmD1lQXZXdfpDnQhw/5czEb1N8+TwrgOHDrHQ==";
+        };
     in {
         "6Xs7eWrI" = _6Xs7eWrI;
         "myh9USO6" = _myh9USO6;
@@ -116,15 +121,16 @@ let
         "liTfe3nv" = _liTfe3nv;
         "GLHZZ30w" = _GLHZZ30w;
         "1xQ1V3xy" = _1xQ1V3xy;
-        "iris-1.21.8" = _1xQ1V3xy;
-        "iris-1.21.9" = _1xQ1V3xy;
-        "iris-1.21.10" = _1xQ1V3xy;
-        "iris-1.21.11" = _1xQ1V3xy;
-        "iris-26.1" = _1xQ1V3xy;
-        "iris-26.1.1" = _1xQ1V3xy;
-        "iris-26.1.2" = _1xQ1V3xy;
-        "iris-26.2" = _1xQ1V3xy;
-        "iris-26.3" = _1xQ1V3xy;
+        "wWnJUMb9" = _wWnJUMb9;
+        "iris-1.21.8" = _wWnJUMb9;
+        "iris-1.21.9" = _wWnJUMb9;
+        "iris-1.21.10" = _wWnJUMb9;
+        "iris-1.21.11" = _wWnJUMb9;
+        "iris-26.1" = _wWnJUMb9;
+        "iris-26.1.1" = _wWnJUMb9;
+        "iris-26.1.2" = _wWnJUMb9;
+        "iris-26.2" = _wWnJUMb9;
+        "iris-26.3" = _wWnJUMb9;
         "iris-1.21.5" = _jXpnkNgi;
         "iris-1.21.6" = _jXpnkNgi;
         "iris-1.21.7" = _jXpnkNgi;
@@ -155,7 +161,8 @@ let
         "pkg-1.1.0" = _45Bps2kh;
         "pkg-1.1.1" = _liTfe3nv;
         "pkg-1.2.0" = _1xQ1V3xy;
-        "default" = _1xQ1V3xy;
+        "pkg-1.2.3" = _wWnJUMb9;
+        "default" = _wWnJUMb9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "revesperashader";

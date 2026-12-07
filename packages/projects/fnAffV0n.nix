@@ -356,6 +356,16 @@ let
             "file" = "deeperdarker-fabric-1.21-2.0.0-beta.3.jar";
             "hash" = "sha512-cOGby/F+ekAlm9x/g5x7XwBO4s71F0ec/S6VAvYSpzwUep8dtm8Hpx9Gsna1/VKHnrIzDw+E9dw1CUsUca3hng==";
         };
+        _LPUXqa8T = {
+            "id" = "LPUXqa8T";
+            "file" = "deeperdarker-fabric-1.20-2.0.0-beta.4.jar";
+            "hash" = "sha512-li+ZdoSSOrKX/ycbCrrjhedWzZZxYAzArxloyy9sPYNfzEgjnKNSRJ9oR5YzAktzbJKUZeqJZRlxlA5V9r63BA==";
+        };
+        _QnZxDRYL = {
+            "id" = "QnZxDRYL";
+            "file" = "deeperdarker-fabric-1.21-2.0.0-beta.4.jar";
+            "hash" = "sha512-Ug5uNdW5Tf0Bmfz+Xbb3N8VwLCHi6e+kl23hVa0cFkYmAG9cQ4gxgslL2OsC0Lp2vtvUXycm53wAXSo2YMnkrA==";
+        };
     in {
         "zmp1LB6f" = _zmp1LB6f;
         "gWRODK5Q" = _gWRODK5Q;
@@ -428,16 +438,18 @@ let
         "vRy0u402" = _vRy0u402;
         "8Ozv11tJ" = _8Ozv11tJ;
         "j9ocTxor" = _j9ocTxor;
+        "LPUXqa8T" = _LPUXqa8T;
+        "QnZxDRYL" = _QnZxDRYL;
         "fabric-1.19.2" = _yjzDdEJ8;
         "fabric-1.19.1" = _q4LMiB6a;
         "fabric-1.20" = _GeXcCDSS;
-        "fabric-1.20.1" = _8Ozv11tJ;
+        "fabric-1.20.1" = _LPUXqa8T;
         "fabric-1.20.2" = _YFALMm6i;
         "fabric-1.20.3" = _ymLEGdJs;
         "fabric-1.20.4" = _1MWYg4UJ;
         "fabric-1.21" = _3MnQb3Tb;
-        "fabric-1.21.1" = _j9ocTxor;
-        "fabric-1.21.2" = _j9ocTxor;
+        "fabric-1.21.1" = _QnZxDRYL;
+        "fabric-1.21.2" = _QnZxDRYL;
         "quilt-1.19.2" = _8YNGmA5A;
         "quilt-1.19.1" = _q4LMiB6a;
         "quilt-1.20" = _BCzjX2ii;
@@ -522,7 +534,9 @@ let
         "pkg-2.0.0s-beta.2+1.21.1" = _vRy0u402;
         "pkg-2.0.0s-beta.3+1.20.1" = _8Ozv11tJ;
         "pkg-2.0.0s-beta.3+1.21.1" = _j9ocTxor;
-        "default" = _j9ocTxor;
+        "pkg-2.0.0s-beta.4+1.20.1" = _LPUXqa8T;
+        "pkg-2.0.0s-beta.4+1.21.1" = _QnZxDRYL;
+        "default" = _QnZxDRYL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deeperdarker";

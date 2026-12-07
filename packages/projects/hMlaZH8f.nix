@@ -5821,6 +5821,31 @@ let
             "file" = "sophisticatedstorage-1.21.1-1.6.24.2256.jar";
             "hash" = "sha512-HK9o9zf0ctWnhPhFf11N9x9VIyL11l7YwriX3cx3ylFojyQ2wpb55s5lg2rrar2rEhmdAlZgaJ6aHErbMYVWdg==";
         };
+        _gFBFi4Ee = {
+            "id" = "gFBFi4Ee";
+            "file" = "sophisticatedstorage-26.2-1.5.138.2259.jar";
+            "hash" = "sha512-omkEfRb4Ome/s62t2P7rdIPdcsZlyRRYpI/fNEm5e9gBb2byru+T8VUon8rtzNKmC/nTLlrvmgpxH95or40dSA==";
+        };
+        _ax6pBxzu = {
+            "id" = "ax6pBxzu";
+            "file" = "sophisticatedstorage-26.1.2-1.5.138.2260.jar";
+            "hash" = "sha512-anrFMly/1Ychegw6f72KlCPHW1iFShyfIbF3XpESLpO0HO9VO+EcGhMZqEqhA/1h+CZLBuDHdtElxmB9qFUkwQ==";
+        };
+        _JXaWIvgb = {
+            "id" = "JXaWIvgb";
+            "file" = "sophisticatedstorage-26.3-1.5.139.2263.jar";
+            "hash" = "sha512-CYEk+CIi+I4EVi67Br5Enog9Zu1qpLmzaSoUIG5IKdUB8dafrQM95VdZVmN/Uh1XjhXzJ2mL3nMi+lJQ8w5Ojg==";
+        };
+        _Zh1lP6aA = {
+            "id" = "Zh1lP6aA";
+            "file" = "sophisticatedstorage-1.20.1-1.5.28.2262.jar";
+            "hash" = "sha512-19E2kc3wQtWRWPbyZWWwBZnF/UKIw+jOOD7rMJIv5O/DlJNCN2s1Oc8OOb9Sf8PJkttHm+G2jZDzb1+DKwMJVg==";
+        };
+        _FX2sZ99G = {
+            "id" = "FX2sZ99G";
+            "file" = "sophisticatedstorage-1.21.1-1.6.27.2261.jar";
+            "hash" = "sha512-E6Z4Q5pwacKK8p770wYBWi/Ov51RpdBVO7f40u+6aYSgWnM0tnVEVwNB2i0NvCoDOUqD5Jw5Vtdvz6e/uL6Rpg==";
+        };
     in {
         "DPn8eRTh" = _DPn8eRTh;
         "RXe8DxOX" = _RXe8DxOX;
@@ -6986,9 +7011,14 @@ let
         "pvCYPOBR" = _pvCYPOBR;
         "iEMYkZ1b" = _iEMYkZ1b;
         "Nvhhh8x5" = _Nvhhh8x5;
+        "gFBFi4Ee" = _gFBFi4Ee;
+        "ax6pBxzu" = _ax6pBxzu;
+        "JXaWIvgb" = _JXaWIvgb;
+        "Zh1lP6aA" = _Zh1lP6aA;
+        "FX2sZ99G" = _FX2sZ99G;
         "neoforge-1.21" = _E1mq466c;
-        "neoforge-1.21.1" = _Nvhhh8x5;
-        "neoforge-1.20.1" = _iEMYkZ1b;
+        "neoforge-1.21.1" = _FX2sZ99G;
+        "neoforge-1.20.1" = _Zh1lP6aA;
         "neoforge-1.21.4" = _L7NhuTP0;
         "neoforge-1.21.5" = _tAgTEfUZ;
         "neoforge-1.21.8" = _sikhnpwK;
@@ -6996,10 +7026,10 @@ let
         "neoforge-1.21.11" = _Y6cTQFva;
         "neoforge-26.1" = _WXpGSu2r;
         "neoforge-26.1.1" = _WXpGSu2r;
-        "neoforge-26.1.2" = _gWgzCKqJ;
-        "neoforge-26.2" = _rqxjQ7Xa;
-        "neoforge-26.3" = _pvCYPOBR;
-        "forge-1.20.1" = _iEMYkZ1b;
+        "neoforge-26.1.2" = _ax6pBxzu;
+        "neoforge-26.2" = _gFBFi4Ee;
+        "neoforge-26.3" = _JXaWIvgb;
+        "forge-1.20.1" = _Zh1lP6aA;
         "forge-1.18.2" = _6JKSnOXi;
         "forge-1.19.2" = _CaDoXF6o;
         "pkg-1.21-0.10.35.862" = _DPn8eRTh;
@@ -8165,7 +8195,12 @@ let
         "pkg-26.3-1.5.137.2257" = _pvCYPOBR;
         "pkg-1.20.1-1.5.25.2254" = _iEMYkZ1b;
         "pkg-1.21.1-1.6.24.2256" = _Nvhhh8x5;
-        "default" = _Nvhhh8x5;
+        "pkg-26.2-1.5.138.2259" = _gFBFi4Ee;
+        "pkg-26.1.2-1.5.138.2260" = _ax6pBxzu;
+        "pkg-26.3-1.5.139.2263" = _JXaWIvgb;
+        "pkg-1.20.1-1.5.28.2262" = _Zh1lP6aA;
+        "pkg-1.21.1-1.6.27.2261" = _FX2sZ99G;
+        "default" = _FX2sZ99G;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-storage";

@@ -381,6 +381,16 @@ let
             "file" = "spear-backport-forge-1.6.0-1.20.1.jar";
             "hash" = "sha512-W+D6JOV59KfO88PuWr3/NF7Fb/+Fp6aiLl7U73ulZUplqAK4N17NtUJaPrfZ6rLU0TA+MmHKrWph55Q2BD7YYA==";
         };
+        _XmobtMNK = {
+            "id" = "XmobtMNK";
+            "file" = "spear-backport-neoforge-1.8.1-1.21.1.jar";
+            "hash" = "sha512-bNVbbQHTKCfOii6U8LhEZGcizUWnLR0bTzHC4+MbVX+l8IH9TOBOlnNAhRhvsO60nw7sS3GFThPUJgmm67XPFQ==";
+        };
+        _69W3bFij = {
+            "id" = "69W3bFij";
+            "file" = "spear-backport-fabric-1.8.1-1.21.1.jar";
+            "hash" = "sha512-/228NFlH4FiycjH7Yx2genDCePPz/Vl6A9UPpB/BqUWe8Lb3RtBBNi15OeUcHELwxx5AmWGk5u/0bCGbt0gy1w==";
+        };
     in {
         "vstXWr5f" = _vstXWr5f;
         "q8U84prg" = _q8U84prg;
@@ -458,13 +468,15 @@ let
         "3ZAKnN2q" = _3ZAKnN2q;
         "eDVIsmSG" = _eDVIsmSG;
         "FiTvojTZ" = _FiTvojTZ;
+        "XmobtMNK" = _XmobtMNK;
+        "69W3bFij" = _69W3bFij;
         "fabric-1.21" = _gaCjtiZC;
-        "fabric-1.21.1" = _pBxqKUpa;
+        "fabric-1.21.1" = _69W3bFij;
         "fabric-1.20.1" = _eDVIsmSG;
         "fabric-1.21.8" = _TCZ7VVNT;
         "fabric-1.21.10" = _bwlA6ACr;
         "neoforge-1.21" = _gaCjtiZC;
-        "neoforge-1.21.1" = _FROwtXRs;
+        "neoforge-1.21.1" = _XmobtMNK;
         "neoforge-1.21.8" = _JZDGodiT;
         "neoforge-1.21.10" = _lwX0dRE0;
         "forge-1.21" = _gaCjtiZC;
@@ -505,7 +517,8 @@ let
         "pkg-1.4.7" = _maGyr2Ki;
         "pkg-1.5.1" = _c9MmFf2E;
         "pkg-1.5.2" = _3ZAKnN2q;
-        "default" = _FiTvojTZ;
+        "pkg-1.8.1" = _69W3bFij;
+        "default" = _69W3bFij;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "backported-spears";

@@ -51,6 +51,16 @@ let
             "file" = "superbwarfaredronehud-1.20.1-forge-2.1.jar";
             "hash" = "sha512-DmpSSL0kkzxvtgKfQVHAkfNDl3Hc1svbj0jfA8hEhm2T/mJEK8+0MuAIrvy0m/ysE9WHFbs2ZjqJZcXcXxirgg==";
         };
+        _FQJj2MZu = {
+            "id" = "FQJj2MZu";
+            "file" = "superbwarfaredronehud-1.20.1-forge-2.2.jar";
+            "hash" = "sha512-krHRterpLiSkbhuB1eeZSM8BOobYO6ocC37OF+A52y8kXgXfJDLb1TbIILwDZiTXKvvbck0bVUCARhgu8CMDdQ==";
+        };
+        _IaJ75IRr = {
+            "id" = "IaJ75IRr";
+            "file" = "superbwarfaredronehud-1.21.1-neoforge-2.2.jar";
+            "hash" = "sha512-b6O24h+9SxDqDJlhxDxzsWqlhw7A3KPM0asJzZhEMAjJBu52+1/zq9M9LTurTdNsDF1xMOdBR5p3kiAsGdsQiA==";
+        };
     in {
         "IPB1e9Bk" = _IPB1e9Bk;
         "rTPR2Ouz" = _rTPR2Ouz;
@@ -62,15 +72,18 @@ let
         "QSwoKe3P" = _QSwoKe3P;
         "u2INjo74" = _u2INjo74;
         "3Ven7UuS" = _3Ven7UuS;
-        "neoforge-1.21.1" = _u2INjo74;
-        "forge-1.20.1" = _3Ven7UuS;
+        "FQJj2MZu" = _FQJj2MZu;
+        "IaJ75IRr" = _IaJ75IRr;
+        "neoforge-1.21.1" = _IaJ75IRr;
+        "forge-1.20.1" = _FQJj2MZu;
         "pkg-0.0.1-A" = _IPB1e9Bk;
         "pkg-0.0.5-B" = _rTPR2Ouz;
         "pkg-0.0.6" = _jifQxOOi;
         "pkg-1.0-R" = _LzPfQkUW;
         "pkg-2.0" = _QSwoKe3P;
         "pkg-2.1" = _3Ven7UuS;
-        "default" = _3Ven7UuS;
+        "pkg-2.2" = _IaJ75IRr;
+        "default" = _IaJ75IRr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sw-drone-hud++";

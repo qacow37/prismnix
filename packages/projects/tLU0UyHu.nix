@@ -106,6 +106,11 @@ let
             "file" = "ezstorage-1.8.4.jar";
             "hash" = "sha512-Ge4Bb0+uM+/4pqccId1jkxJLA/bQpGXC4sEk9v88Xmv5RZLbrTimEXj3Fr+GYCkra5HnhRxP5xiwcHfJRRbp3g==";
         };
+        _UxaqRlm4 = {
+            "id" = "UxaqRlm4";
+            "file" = "ezstorage-1.8.5.jar";
+            "hash" = "sha512-uya/4MYaf0lBLFrY/jR2lNqdQ6kx49ely8alK2tC+5V56L6iK63CpLWWAoqSYUxFpsHBUROrph4jVqAQdh/W7A==";
+        };
     in {
         "SvbPVi2s" = _SvbPVi2s;
         "PuXU2C1j" = _PuXU2C1j;
@@ -128,7 +133,8 @@ let
         "po3tWNHI" = _po3tWNHI;
         "b8tqKpRm" = _b8tqKpRm;
         "dg3Pdqie" = _dg3Pdqie;
-        "forge-1.7.10" = _dg3Pdqie;
+        "UxaqRlm4" = _UxaqRlm4;
+        "forge-1.7.10" = _UxaqRlm4;
         "pkg-1.5.5" = _SvbPVi2s;
         "pkg-1.5.8" = _PuXU2C1j;
         "pkg-1.5.14" = _NFAqLacf;
@@ -150,7 +156,8 @@ let
         "pkg-1.8.2" = _po3tWNHI;
         "pkg-1.8.3" = _b8tqKpRm;
         "pkg-1.8.4" = _dg3Pdqie;
-        "default" = _dg3Pdqie;
+        "pkg-1.8.5" = _UxaqRlm4;
+        "default" = _UxaqRlm4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ezstorage";

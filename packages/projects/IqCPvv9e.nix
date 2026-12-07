@@ -151,6 +151,11 @@ let
             "file" = "Cobblemon Cities & Structures-1.0.23.jar";
             "hash" = "sha512-llyxyjBVREVtfRPtxjkUScuU+5KhZFi1Kpe7zRxrPQfyB0QBeal8s+zj5uoBSwX+6aDnnlqoIpXM8Hq7H0dXYg==";
         };
+        _YKXpJYD1 = {
+            "id" = "YKXpJYD1";
+            "file" = "Cobblemon Cities & Structures-1.0.24.jar";
+            "hash" = "sha512-vb6Q2gb1JZUDqL1ckAw4udFF9dZtiD+B4ixCGTcZ0KThxMUlidcijiH7UdD/aPMSe3H79sra4u+G4AiidwxCVg==";
+        };
     in {
         "nxoyXWAx" = _nxoyXWAx;
         "PiGETHWh" = _PiGETHWh;
@@ -182,12 +187,13 @@ let
         "MqWyJos1" = _MqWyJos1;
         "TBSvD8AQ" = _TBSvD8AQ;
         "HYgwMR9f" = _HYgwMR9f;
+        "YKXpJYD1" = _YKXpJYD1;
         "minecraft-1.21" = _BlzWIIC0;
         "minecraft-1.21.1" = _BlzWIIC0;
         "datapack-1.21" = _xL8hpxfp;
         "datapack-1.21.1" = _xL8hpxfp;
-        "fabric-1.21.1" = _HYgwMR9f;
-        "neoforge-1.21.1" = _HYgwMR9f;
+        "fabric-1.21.1" = _YKXpJYD1;
+        "neoforge-1.21.1" = _YKXpJYD1;
         "pkg-1.0.0" = _5kG4N9gK;
         "pkg-1.0.01" = _j2v7B0LD;
         "pkg-1.0.02" = _CoBKpqqb;
@@ -212,7 +218,8 @@ let
         "pkg-1.0.21" = _MqWyJos1;
         "pkg-1.0.22" = _TBSvD8AQ;
         "pkg-1.0.23" = _HYgwMR9f;
-        "default" = _HYgwMR9f;
+        "pkg-1.0.24" = _YKXpJYD1;
+        "default" = _YKXpJYD1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-cities-structures";

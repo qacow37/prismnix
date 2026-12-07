@@ -121,6 +121,11 @@ let
             "file" = "SpectralDecorations-1.10.1-1.21.1-neo.jar";
             "hash" = "sha512-iNYDp2Gn5+jTnaOIl0t69gBSOl4F0714QxHb/iTkoRHwX4MUDnomx0rIvQI4NvNqezpZx3N2qKVzjI7LRy2XKQ==";
         };
+        _yjDBtCL5 = {
+            "id" = "yjDBtCL5";
+            "file" = "SpectralDecorations-1.12.0-1.21.1-neo.jar";
+            "hash" = "sha512-MhEMeVZhCAvNuvUIE903E5Ul0rd+p+gdxrw0+RfpX3D+8QEzhRVw0B/hoN84byNPIfIWfSfhXNwqIkR/EekI3A==";
+        };
     in {
         "WZk0minE" = _WZk0minE;
         "HH5qwSUb" = _HH5qwSUb;
@@ -146,12 +151,13 @@ let
         "fNnWkuNh" = _fNnWkuNh;
         "O58X367S" = _O58X367S;
         "IqEZ7cF3" = _IqEZ7cF3;
+        "yjDBtCL5" = _yjDBtCL5;
         "fabric-1.20.1" = _K4YUpKqE;
         "fabric-1.19.2" = _B47LRHyi;
         "fabric-1.21.1" = _ZNZTsznR;
         "quilt-1.20.1" = _V9PtSsCo;
         "quilt-1.19.2" = _B47LRHyi;
-        "neoforge-1.21.1" = _IqEZ7cF3;
+        "neoforge-1.21.1" = _yjDBtCL5;
         "pkg-1.0.0" = _WZk0minE;
         "pkg-1.1.0" = _A4JJxJYN;
         "pkg-1.2.0" = _1CsKljow;
@@ -173,7 +179,8 @@ let
         "pkg-1.9.1-1.21.1-neo" = _fNnWkuNh;
         "pkg-1.10.0-1.21.1-neo" = _O58X367S;
         "pkg-1.10.1-1.21.1-neo" = _IqEZ7cF3;
-        "default" = _IqEZ7cF3;
+        "pkg-1.12.0-1.21.1-neo" = _yjDBtCL5;
+        "default" = _yjDBtCL5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spectral-decorations";

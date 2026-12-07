@@ -1686,6 +1686,21 @@ let
             "file" = "EclipticSeasons-1.21.1-neoforge-0.15.6.0.1.jar";
             "hash" = "sha512-eZ3wG52mUZubrezGVupQMohB7xox/0EXin02wLbDq2Rn9mD7dj4fdWiaybEfNNehJXYkbpU0taKFXylzRkiMOQ==";
         };
+        _7bKfmSg1 = {
+            "id" = "7bKfmSg1";
+            "file" = "EclipticSeasons-26.3-neoforge-0.15.6.1.jar";
+            "hash" = "sha512-Gm00atjpBK0M2wbSssy2ABsieuV+8oXtYsSvyaC9FLPezQM/bXy3rjS1bydKjhP8KfkPoWvDdicv6Q8LCXDaXw==";
+        };
+        _qBrjIWN1 = {
+            "id" = "qBrjIWN1";
+            "file" = "EclipticSeasons-26.2-neoforge-0.15.6.1.jar";
+            "hash" = "sha512-Mz1zbgFbujSAqJa6ZKZuQpZ+JuPd7mWOEgwvv6JtlODycIhgrhcTzjo0vhzdhNPFRv55xcfo0zD+AX8ONqZm3A==";
+        };
+        _5DLqFdmP = {
+            "id" = "5DLqFdmP";
+            "file" = "EclipticSeasons-26.1.2-neoforge-0.15.6.1.jar";
+            "hash" = "sha512-JUutwO8IS7IIiaF83IiC8o6WLzEayjCCgj+NzHPYMT6D8k0EdPTiQcKtlheQrG9xfglVUuY7yc7s+QqA4hyQTA==";
+        };
     in {
         "eNDTi1Uc" = _eNDTi1Uc;
         "68Dkgrmp" = _68Dkgrmp;
@@ -2024,12 +2039,15 @@ let
         "zFqBzxmr" = _zFqBzxmr;
         "i7LAJqYh" = _i7LAJqYh;
         "JRqz1ooR" = _JRqz1ooR;
+        "7bKfmSg1" = _7bKfmSg1;
+        "qBrjIWN1" = _qBrjIWN1;
+        "5DLqFdmP" = _5DLqFdmP;
         "neoforge-26.1" = _M60AKc2f;
         "neoforge-1.21.1" = _JRqz1ooR;
         "neoforge-26.1.1" = _8yGqVA39;
-        "neoforge-26.1.2" = _GvwoNrq9;
-        "neoforge-26.2" = _zFqBzxmr;
-        "neoforge-26.3" = _i7LAJqYh;
+        "neoforge-26.1.2" = _5DLqFdmP;
+        "neoforge-26.2" = _qBrjIWN1;
+        "neoforge-26.3" = _7bKfmSg1;
         "forge-1.20.1" = _UT0g5jJj;
         "pkg-0.12.99-alpha-2" = _eNDTi1Uc;
         "pkg-0.12.18.7" = _G4OHOTAz;
@@ -2176,7 +2194,8 @@ let
         "pkg-0.15.5.2" = _SqCP2ymh;
         "pkg-0.15.6" = _i7LAJqYh;
         "pkg-0.15.6.0.1" = _JRqz1ooR;
-        "default" = _JRqz1ooR;
+        "pkg-0.15.6.1" = _5DLqFdmP;
+        "default" = _5DLqFdmP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ecliptic-seasons";

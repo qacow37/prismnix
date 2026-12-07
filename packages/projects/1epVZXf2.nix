@@ -101,6 +101,11 @@ let
             "file" = "gooddreams-1.0.1 Revamped (Demo_Release)-forge-1.20.1.jar";
             "hash" = "sha512-SYXy6HTql9O/MAOCpbNeQjk9H77jqCDAC8fQai+QizBB9PNFzBo0iV3daVHOHLsPlRXTw8vAqQlLMPewVN91pQ==";
         };
+        _iXlVhJbV = {
+            "id" = "iXlVhJbV";
+            "file" = "gooddreams-1.0.0 Revamp Update (Demo-Rerelease)-forge-1.20.1.jar";
+            "hash" = "sha512-Xk0a8I/flnaNBrH+o+jfABt8jpfu9d/M+Olb4LxoiBLRXX5w4FqBWhrqMJcjtDCIHZPkn6a0RHpwKnF0aKUEgw==";
+        };
     in {
         "S2DSuZ9C" = _S2DSuZ9C;
         "5bDy4t7H" = _5bDy4t7H;
@@ -122,7 +127,8 @@ let
         "A1lEn4Rg" = _A1lEn4Rg;
         "QeQmjm5O" = _QeQmjm5O;
         "aUzsxirP" = _aUzsxirP;
-        "forge-1.20.1" = _aUzsxirP;
+        "iXlVhJbV" = _iXlVhJbV;
+        "forge-1.20.1" = _iXlVhJbV;
         "pkg-1.0.10" = _S2DSuZ9C;
         "pkg-1.15" = _5bDy4t7H;
         "pkg-1.20" = _A6RpL1fc;
@@ -143,7 +149,8 @@ let
         "pkg-1.83.6" = _A1lEn4Rg;
         "pkg-1.86.8" = _QeQmjm5O;
         "pkg-1.0.1.Revamped.Demo." = _aUzsxirP;
-        "default" = _aUzsxirP;
+        "pkg-1.0.0" = _iXlVhJbV;
+        "default" = _iXlVhJbV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gooddreams.";

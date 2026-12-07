@@ -221,6 +221,11 @@ let
             "file" = "immersion_in_traffic_context-1.21.1.4.1.2-neoforge-1.21.1.jar";
             "hash" = "sha512-Ajxv/KZMEkjS1eZGfVaINUkXtVqYcoTtzOQ57NAZJ72iwboHDw+yOCntvCi6ucY0+oG0C4eZOl0RdpVaQR5ggA==";
         };
+        _GdMDDn5o = {
+            "id" = "GdMDDn5o";
+            "file" = "immersion_in_traffic_context-1.21.1.4.1.3-neoforge-1.21.1.jar";
+            "hash" = "sha512-VbnahN7gkKYQtYbVvVgr3iFRMppMAioHE+lCF1Z5jYWWjXiSRFSgFOwddG/2/td8dghs+dV1sGEydgTHLghNbw==";
+        };
     in {
         "V3joRayX" = _V3joRayX;
         "QKZPx4Rk" = _QKZPx4Rk;
@@ -266,8 +271,9 @@ let
         "JYjz5LZk" = _JYjz5LZk;
         "makilzhs" = _makilzhs;
         "vMdJl48b" = _vMdJl48b;
+        "GdMDDn5o" = _GdMDDn5o;
         "forge-1.20.1" = _DvJ1HLKV;
-        "neoforge-1.21.1" = _vMdJl48b;
+        "neoforge-1.21.1" = _GdMDDn5o;
         "neoforge-1.21.4" = _Zly3AWRa;
         "neoforge-1.21.8" = _CVH7uxuv;
         "pkg-1.6.8" = _V3joRayX;
@@ -313,7 +319,8 @@ let
         "pkg-1.21.1.4.1.0" = _JYjz5LZk;
         "pkg-1.21.1.4.1.1" = _makilzhs;
         "pkg-1.21.1.4.1.2" = _vMdJl48b;
-        "default" = _vMdJl48b;
+        "pkg-1.21.1.4.1.3" = _GdMDDn5o;
+        "default" = _GdMDDn5o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersion-in-traffic-context";

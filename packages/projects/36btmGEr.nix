@@ -51,6 +51,11 @@ let
             "file" = "AltarLegendaryWH-1.5.7.jar";
             "hash" = "sha512-l9iY6pkXOuOTonEuIbJEmmED3kNI9SeXPfLxUi6dn1qUGJUp/l+e8+JWLoj2YgthslDRD+MpV/8peYi9Yx66GQ==";
         };
+        _zbp8ruQ7 = {
+            "id" = "zbp8ruQ7";
+            "file" = "AltarLegendaryWH-RP.zip";
+            "hash" = "sha512-AmzN9J0Ps+8FklMknq3Ia+nH4Le8iJJvpr+WNNUYSpf1cRuyivtTxvUiqpyQ0Tl7w/DvW6GYQiEiXNgAeEBwEg==";
+        };
     in {
         "qvbG4AXj" = _qvbG4AXj;
         "nEq6N9TP" = _nEq6N9TP;
@@ -62,6 +67,7 @@ let
         "3ruig81w" = _3ruig81w;
         "4oCPrLdc" = _4oCPrLdc;
         "L8jcwUs5" = _L8jcwUs5;
+        "zbp8ruQ7" = _zbp8ruQ7;
         "paper-1.21.11" = _L8jcwUs5;
         "paper-1.21" = _4oCPrLdc;
         "paper-1.21.1" = _4oCPrLdc;
@@ -130,6 +136,36 @@ let
         "spigot-26.1.2" = _L8jcwUs5;
         "spigot-26.2" = _L8jcwUs5;
         "spigot-26.3" = _L8jcwUs5;
+        "minecraft-1.21" = _zbp8ruQ7;
+        "minecraft-1.21.1" = _zbp8ruQ7;
+        "minecraft-24w33a" = _zbp8ruQ7;
+        "minecraft-24w34a" = _zbp8ruQ7;
+        "minecraft-24w35a" = _zbp8ruQ7;
+        "minecraft-24w36a" = _zbp8ruQ7;
+        "minecraft-24w37a" = _zbp8ruQ7;
+        "minecraft-24w38a" = _zbp8ruQ7;
+        "minecraft-24w39a" = _zbp8ruQ7;
+        "minecraft-24w40a" = _zbp8ruQ7;
+        "minecraft-1.21.2-pre1" = _zbp8ruQ7;
+        "minecraft-1.21.2-pre2" = _zbp8ruQ7;
+        "minecraft-1.21.2" = _zbp8ruQ7;
+        "minecraft-1.21.3" = _zbp8ruQ7;
+        "minecraft-24w44a" = _zbp8ruQ7;
+        "minecraft-24w45a" = _zbp8ruQ7;
+        "minecraft-24w46a" = _zbp8ruQ7;
+        "minecraft-1.21.4" = _zbp8ruQ7;
+        "minecraft-1.21.5" = _zbp8ruQ7;
+        "minecraft-1.21.6" = _zbp8ruQ7;
+        "minecraft-1.21.7" = _zbp8ruQ7;
+        "minecraft-1.21.8" = _zbp8ruQ7;
+        "minecraft-1.21.9" = _zbp8ruQ7;
+        "minecraft-1.21.10" = _zbp8ruQ7;
+        "minecraft-1.21.11" = _zbp8ruQ7;
+        "minecraft-26.3" = _zbp8ruQ7;
+        "minecraft-26.2" = _zbp8ruQ7;
+        "minecraft-26.1.2" = _zbp8ruQ7;
+        "minecraft-26.1.1" = _zbp8ruQ7;
+        "minecraft-26.1" = _zbp8ruQ7;
         "pkg-AltarLegendaryWH-1.0" = _qvbG4AXj;
         "pkg-AltarLegendaryWH-1.1" = _nEq6N9TP;
         "pkg-AltarLegendaryWH-1.2" = _Mh2C71HG;
@@ -140,7 +176,8 @@ let
         "pkg-AltarLegendaryWH-1.4.2" = _3ruig81w;
         "pkg-AltarLegendaryWH-1.4.3" = _4oCPrLdc;
         "pkg-1.5.7" = _L8jcwUs5;
-        "default" = _L8jcwUs5;
+        "pkg-1.21-26.3" = _zbp8ruQ7;
+        "default" = _zbp8ruQ7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "altarlegendarywh";

@@ -401,6 +401,16 @@ let
             "file" = "OctoLib-NEOFORGE-0.6.3.3+1.21.jar";
             "hash" = "sha512-97KxaJClxMw2HyuDUmQ9KadgjFcJkTbyezMgvtC5DsgBO8KhriChZc8gf5gLMlV8f3cAB/zkTqHNrlC2eUeKjg==";
         };
+        _fMMnsxvy = {
+            "id" = "fMMnsxvy";
+            "file" = "shatterlib-fabric-0.7.0.2+26.1.2.jar";
+            "hash" = "sha512-K5yNlMtlAHi+WBRLXigV8u2/qaBuEQLAnp0pOMnP92aEWOOipTtUuAgp2Vzr45jdyq3RmT7Uk0k1jWN2yGPVXA==";
+        };
+        _oGKCIWT9 = {
+            "id" = "oGKCIWT9";
+            "file" = "shatterlib-neoforge-0.7.0.2+26.1.2.jar";
+            "hash" = "sha512-zfBQMUZcha/TfYzhgFW4YqAG0S7pLHVmNDQsqrErXoDRHid2WkR+5pG06rr6QgguNEeiILU6rpSwG1d94BGmhA==";
+        };
     in {
         "grEroQx9" = _grEroQx9;
         "BMzGyKew" = _BMzGyKew;
@@ -482,6 +492,8 @@ let
         "GdQZCiEI" = _GdQZCiEI;
         "gzGvSo8t" = _gzGvSo8t;
         "aIleBDMN" = _aIleBDMN;
+        "fMMnsxvy" = _fMMnsxvy;
+        "oGKCIWT9" = _oGKCIWT9;
         "forge-1.20.1" = _DIrIERJm;
         "forge-1.20.2" = _grEroQx9;
         "forge-1.19.2" = _NiQBlfBa;
@@ -497,7 +509,7 @@ let
         "neoforge-1.21.9" = _14MS4teJ;
         "neoforge-1.21.10" = _14MS4teJ;
         "neoforge-1.21.11" = _mq1tXNUd;
-        "neoforge-26.1.2" = _GdQZCiEI;
+        "neoforge-26.1.2" = _oGKCIWT9;
         "neoforge-26.2" = _YDehQkJZ;
         "neoforge-26.3" = _ZqGEByhS;
         "fabric-1.21" = _tDQu6eGt;
@@ -510,7 +522,7 @@ let
         "fabric-1.21.9" = _VtMzU9l0;
         "fabric-1.21.10" = _VtMzU9l0;
         "fabric-1.21.11" = _tRWqyM7n;
-        "fabric-26.1.2" = _IZNCj2sj;
+        "fabric-26.1.2" = _fMMnsxvy;
         "fabric-26.2" = _V7etoqpZ;
         "fabric-26.3" = _yGChlg17;
         "quilt-1.21" = _m3ey9qly;
@@ -547,7 +559,8 @@ let
         "pkg-0.7.0-beta.2+26.2" = _YDehQkJZ;
         "pkg-0.7.0.1+26.1.2" = _GdQZCiEI;
         "pkg-0.6.3.3+1.21" = _aIleBDMN;
-        "default" = _aIleBDMN;
+        "pkg-0.7.0.2+26.1.2" = _oGKCIWT9;
+        "default" = _oGKCIWT9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shatterbyte-lib";

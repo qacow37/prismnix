@@ -16,10 +16,16 @@ let
             "file" = "Transparent GUI 2.0.zip";
             "hash" = "sha512-zz9Q2JJm+a2PJAJQayTY+Tx8bcJQe7Li7f842fD78vgT1NTk/o247WXdeEJzodDtvFcPozogUS3q0q0qgc+lYA==";
         };
+        _OHJSPvG5 = {
+            "id" = "OHJSPvG5";
+            "file" = "Transparent GUI 2.1.zip";
+            "hash" = "sha512-ltC4wVhyruRoN4DOFZ+xWd3EOEjKX9QDJ6oFCq8KAvSSET59xH+GNSm5/zpVypHYjm1YqupNEIqTGd2JotA8pQ==";
+        };
     in {
         "loWSASgj" = _loWSASgj;
         "8eLFtwz2" = _8eLFtwz2;
         "GpS8rJ0H" = _GpS8rJ0H;
+        "OHJSPvG5" = _OHJSPvG5;
         "minecraft-1.19" = _GpS8rJ0H;
         "minecraft-1.19.1" = _GpS8rJ0H;
         "minecraft-1.19.2" = _GpS8rJ0H;
@@ -40,9 +46,9 @@ let
         "minecraft-1.20-pre6" = _loWSASgj;
         "minecraft-1.20-pre7" = _loWSASgj;
         "minecraft-1.20-rc1" = _loWSASgj;
-        "minecraft-1.20" = _GpS8rJ0H;
+        "minecraft-1.20" = _OHJSPvG5;
         "minecraft-1.20.1-rc1" = _loWSASgj;
-        "minecraft-1.20.1" = _GpS8rJ0H;
+        "minecraft-1.20.1" = _OHJSPvG5;
         "minecraft-23w31a" = _loWSASgj;
         "minecraft-23w32a" = _loWSASgj;
         "minecraft-23w33a" = _loWSASgj;
@@ -53,7 +59,7 @@ let
         "minecraft-1.20.2-pre4" = _loWSASgj;
         "minecraft-1.20.2-rc1" = _loWSASgj;
         "minecraft-1.20.2-rc2" = _loWSASgj;
-        "minecraft-1.20.2" = _GpS8rJ0H;
+        "minecraft-1.20.2" = _OHJSPvG5;
         "minecraft-23w40a" = _loWSASgj;
         "minecraft-23w41a" = _loWSASgj;
         "minecraft-23w42a" = _loWSASgj;
@@ -67,9 +73,9 @@ let
         "minecraft-1.20.3-pre3" = _loWSASgj;
         "minecraft-1.20.3-pre4" = _loWSASgj;
         "minecraft-1.20.3-rc1" = _loWSASgj;
-        "minecraft-1.20.3" = _GpS8rJ0H;
+        "minecraft-1.20.3" = _OHJSPvG5;
         "minecraft-1.20.4-rc1" = _loWSASgj;
-        "minecraft-1.20.4" = _GpS8rJ0H;
+        "minecraft-1.20.4" = _OHJSPvG5;
         "minecraft-23w51a" = _loWSASgj;
         "minecraft-23w51b" = _loWSASgj;
         "minecraft-24w03a" = _loWSASgj;
@@ -93,9 +99,9 @@ let
         "minecraft-1.20.5-rc1" = _loWSASgj;
         "minecraft-1.20.5-rc2" = _loWSASgj;
         "minecraft-1.20.5-rc3" = _loWSASgj;
-        "minecraft-1.20.5" = _GpS8rJ0H;
+        "minecraft-1.20.5" = _OHJSPvG5;
         "minecraft-1.20.6-rc1" = _loWSASgj;
-        "minecraft-1.20.6" = _GpS8rJ0H;
+        "minecraft-1.20.6" = _OHJSPvG5;
         "minecraft-24w18a" = _loWSASgj;
         "minecraft-24w19a" = _loWSASgj;
         "minecraft-24w19b" = _loWSASgj;
@@ -107,9 +113,9 @@ let
         "minecraft-1.21-pre3" = _loWSASgj;
         "minecraft-1.21-pre4" = _loWSASgj;
         "minecraft-1.21-rc1" = _loWSASgj;
-        "minecraft-1.21" = _GpS8rJ0H;
+        "minecraft-1.21" = _OHJSPvG5;
         "minecraft-1.21.1-rc1" = _loWSASgj;
-        "minecraft-1.21.1" = _GpS8rJ0H;
+        "minecraft-1.21.1" = _OHJSPvG5;
         "minecraft-24w33a" = _loWSASgj;
         "minecraft-24w34a" = _loWSASgj;
         "minecraft-24w35a" = _loWSASgj;
@@ -125,8 +131,8 @@ let
         "minecraft-1.21.2-pre5" = _loWSASgj;
         "minecraft-1.21.2-rc1" = _loWSASgj;
         "minecraft-1.21.2-rc2" = _loWSASgj;
-        "minecraft-1.21.2" = _GpS8rJ0H;
-        "minecraft-1.21.3" = _GpS8rJ0H;
+        "minecraft-1.21.2" = _OHJSPvG5;
+        "minecraft-1.21.3" = _OHJSPvG5;
         "minecraft-24w44a" = _loWSASgj;
         "minecraft-24w45a" = _loWSASgj;
         "minecraft-24w46a" = _loWSASgj;
@@ -136,7 +142,7 @@ let
         "minecraft-1.21.4-rc1" = _loWSASgj;
         "minecraft-1.21.4-rc2" = _loWSASgj;
         "minecraft-1.21.4-rc3" = _loWSASgj;
-        "minecraft-1.21.4" = _GpS8rJ0H;
+        "minecraft-1.21.4" = _OHJSPvG5;
         "minecraft-25w02a" = _loWSASgj;
         "minecraft-25w03a" = _loWSASgj;
         "minecraft-25w04a" = _loWSASgj;
@@ -152,7 +158,7 @@ let
         "minecraft-1.21.5-pre3" = _loWSASgj;
         "minecraft-1.21.5-rc1" = _loWSASgj;
         "minecraft-1.21.5-rc2" = _loWSASgj;
-        "minecraft-1.21.5" = _GpS8rJ0H;
+        "minecraft-1.21.5" = _OHJSPvG5;
         "minecraft-25w14craftmine" = _loWSASgj;
         "minecraft-25w15a" = _loWSASgj;
         "minecraft-25w16a" = _loWSASgj;
@@ -166,12 +172,12 @@ let
         "minecraft-1.21.6-pre3" = _loWSASgj;
         "minecraft-1.21.6-pre4" = _loWSASgj;
         "minecraft-1.21.6-rc1" = _loWSASgj;
-        "minecraft-1.21.6" = _GpS8rJ0H;
+        "minecraft-1.21.6" = _OHJSPvG5;
         "minecraft-1.21.7-rc1" = _loWSASgj;
         "minecraft-1.21.7-rc2" = _loWSASgj;
-        "minecraft-1.21.7" = _GpS8rJ0H;
+        "minecraft-1.21.7" = _OHJSPvG5;
         "minecraft-1.21.8-rc1" = _loWSASgj;
-        "minecraft-1.21.8" = _GpS8rJ0H;
+        "minecraft-1.21.8" = _OHJSPvG5;
         "minecraft-25w31a" = _loWSASgj;
         "minecraft-25w32a" = _loWSASgj;
         "minecraft-25w33a" = _loWSASgj;
@@ -186,9 +192,9 @@ let
         "minecraft-1.21.9-pre3" = _loWSASgj;
         "minecraft-1.21.9-pre4" = _loWSASgj;
         "minecraft-1.21.9-rc1" = _loWSASgj;
-        "minecraft-1.21.9" = _GpS8rJ0H;
+        "minecraft-1.21.9" = _OHJSPvG5;
         "minecraft-1.21.10-rc1" = _loWSASgj;
-        "minecraft-1.21.10" = _GpS8rJ0H;
+        "minecraft-1.21.10" = _OHJSPvG5;
         "minecraft-25w41a" = _loWSASgj;
         "minecraft-25w42a" = _loWSASgj;
         "minecraft-25w43a" = _loWSASgj;
@@ -203,7 +209,7 @@ let
         "minecraft-1.21.11-rc1" = _loWSASgj;
         "minecraft-1.21.11-rc2" = _loWSASgj;
         "minecraft-1.21.11-rc3" = _loWSASgj;
-        "minecraft-1.21.11" = _GpS8rJ0H;
+        "minecraft-1.21.11" = _OHJSPvG5;
         "minecraft-26.1-snapshot-1" = _loWSASgj;
         "minecraft-26.1-snapshot-2" = _loWSASgj;
         "minecraft-26.1-snapshot-3" = _loWSASgj;
@@ -236,7 +242,7 @@ let
         "minecraft-1.18" = _GpS8rJ0H;
         "minecraft-1.18.1" = _GpS8rJ0H;
         "minecraft-1.18.2" = _GpS8rJ0H;
-        "minecraft-26.1" = _GpS8rJ0H;
+        "minecraft-26.1" = _OHJSPvG5;
         "minecraft-1.7.2" = _GpS8rJ0H;
         "minecraft-1.7.3" = _GpS8rJ0H;
         "minecraft-1.7.4" = _GpS8rJ0H;
@@ -267,13 +273,15 @@ let
         "minecraft-1.11" = _GpS8rJ0H;
         "minecraft-1.11.1" = _GpS8rJ0H;
         "minecraft-1.11.2" = _GpS8rJ0H;
-        "minecraft-26.1.1" = _GpS8rJ0H;
-        "minecraft-26.1.2" = _GpS8rJ0H;
-        "minecraft-26.2" = _GpS8rJ0H;
+        "minecraft-26.1.1" = _OHJSPvG5;
+        "minecraft-26.1.2" = _OHJSPvG5;
+        "minecraft-26.2" = _OHJSPvG5;
+        "minecraft-26.3" = _OHJSPvG5;
         "pkg-1.0" = _loWSASgj;
         "pkg-1.1" = _8eLFtwz2;
         "pkg-2.0" = _GpS8rJ0H;
-        "default" = _GpS8rJ0H;
+        "pkg-2.1" = _OHJSPvG5;
+        "default" = _OHJSPvG5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "transparent-gui-hamzeo";

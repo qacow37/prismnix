@@ -201,6 +201,16 @@ let
             "file" = "two-shulker-shells-drop-v3.0.0+mc1.21.1.jar";
             "hash" = "sha512-7HouaY8N94CY0izkzBW63Ir2qDsDhewfvNwR10iJK+Aq7DHlOZ++kQSvlCgq5+NScHndPN14r6eLA4UX9ifJWQ==";
         };
+        _5NDkFCGm = {
+            "id" = "5NDkFCGm";
+            "file" = "shulker-drops-two-shells-v2.0.0+mc1.20.1.zip";
+            "hash" = "sha512-8L5fkkRWMes0v4IajVKpNcHPHMRjK1XoJ4U3UrAXkg94bh3hZW/CFZ1TD3zwXt0voZxO1GLbA0yAQFNhiu00jg==";
+        };
+        _IvgW0Xv3 = {
+            "id" = "IvgW0Xv3";
+            "file" = "two-shulker-shells-drop-v2.0.0+mc1.20.1.jar";
+            "hash" = "sha512-P5S31iy+0yFK+fzhaaL+z+1ROl5BNme/c3i6aXD3QoazR1QrpTm/yurD54U51Zh5chy69jyTk8xQ+dzM75o4mg==";
+        };
     in {
         "lEjEntsg" = _lEjEntsg;
         "ciCNRNV0" = _ciCNRNV0;
@@ -242,11 +252,13 @@ let
         "hYPhaVxh" = _hYPhaVxh;
         "mGXdmjcN" = _mGXdmjcN;
         "NjJtxexB" = _NjJtxexB;
+        "5NDkFCGm" = _5NDkFCGm;
+        "IvgW0Xv3" = _IvgW0Xv3;
         "datapack-1.20.4" = _lEjEntsg;
         "datapack-1.20.5" = _AaAxByh0;
         "datapack-1.20.6" = _AaAxByh0;
         "datapack-1.21" = _LQhiQhFI;
-        "datapack-1.20.1" = _mJgy42VQ;
+        "datapack-1.20.1" = _5NDkFCGm;
         "datapack-1.21.1" = _mGXdmjcN;
         "datapack-1.21.2" = _LQhiQhFI;
         "datapack-1.21.3" = _LQhiQhFI;
@@ -267,7 +279,7 @@ let
         "fabric-1.20.5" = _NG5XMFfE;
         "fabric-1.20.6" = _NG5XMFfE;
         "fabric-1.21" = _eszRExd4;
-        "fabric-1.20.1" = _qWvnrCcn;
+        "fabric-1.20.1" = _IvgW0Xv3;
         "fabric-1.21.1" = _NjJtxexB;
         "fabric-1.21.2" = _eszRExd4;
         "fabric-1.21.3" = _eszRExd4;
@@ -288,7 +300,7 @@ let
         "forge-1.20.5" = _NG5XMFfE;
         "forge-1.20.6" = _NG5XMFfE;
         "forge-1.21" = _eszRExd4;
-        "forge-1.20.1" = _qWvnrCcn;
+        "forge-1.20.1" = _IvgW0Xv3;
         "forge-1.21.1" = _NjJtxexB;
         "forge-1.21.2" = _eszRExd4;
         "forge-1.21.3" = _eszRExd4;
@@ -309,7 +321,7 @@ let
         "quilt-1.20.5" = _NG5XMFfE;
         "quilt-1.20.6" = _NG5XMFfE;
         "quilt-1.21" = _eszRExd4;
-        "quilt-1.20.1" = _qWvnrCcn;
+        "quilt-1.20.1" = _IvgW0Xv3;
         "quilt-1.21.1" = _NjJtxexB;
         "quilt-1.21.2" = _eszRExd4;
         "quilt-1.21.3" = _eszRExd4;
@@ -339,6 +351,7 @@ let
         "neoforge-26.2" = _62dYyr3T;
         "neoforge-26.3" = _62dYyr3T;
         "neoforge-1.21.1" = _NjJtxexB;
+        "neoforge-1.20.1" = _IvgW0Xv3;
         "paper-26.3" = _hYPhaVxh;
         "paper-26.2" = _hYPhaVxh;
         "paper-26.1.2" = _hYPhaVxh;
@@ -389,7 +402,9 @@ let
         "pkg-v2.4.1+plugin" = _hYPhaVxh;
         "pkg-v3.0.0+mc1.21.1" = _mGXdmjcN;
         "pkg-v3.0.0+mc1.21.1+mod" = _NjJtxexB;
-        "default" = _NjJtxexB;
+        "pkg-v2.0.0+mc1.20.1" = _5NDkFCGm;
+        "pkg-v2.0.0+mc1.20.1+mod" = _IvgW0Xv3;
+        "default" = _IvgW0Xv3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "two-shulker-shells-drop";

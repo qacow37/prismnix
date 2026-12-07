@@ -86,6 +86,11 @@ let
             "file" = "WynnVista-2.2.5.jar";
             "hash" = "sha512-lIMFyAQK2bwKD2Nrt/o0b8XB6ZLmBr0OAOvLB+zuOi0U0x55n6dHnCxL3aozMhQJQqKbITI8e6qTYCpuPfh28w==";
         };
+        _BPPlUAjV = {
+            "id" = "BPPlUAjV";
+            "file" = "WynnVista-2.3.0.jar";
+            "hash" = "sha512-sS3eQlatwfKh3HeNAfQHQHiLWaBxZ7TF9DhvLvyB6m28dxK61tknRInbKLbSU1XsU6Hvcoz39yBAZqHk8/Uwgg==";
+        };
     in {
         "FPdI8dk4" = _FPdI8dk4;
         "JNRobuZR" = _JNRobuZR;
@@ -104,6 +109,7 @@ let
         "SskLtABI" = _SskLtABI;
         "twjsfzWF" = _twjsfzWF;
         "WPZ7uGPs" = _WPZ7uGPs;
+        "BPPlUAjV" = _BPPlUAjV;
         "fabric-1.21" = _YT8EvRgg;
         "fabric-1.21.1" = _YT8EvRgg;
         "fabric-1.21.4" = _YT8EvRgg;
@@ -112,7 +118,7 @@ let
         "fabric-1.21.5" = _YT8EvRgg;
         "fabric-1.21.6" = _YT8EvRgg;
         "fabric-1.21.7" = _YT8EvRgg;
-        "fabric-1.21.11" = _WPZ7uGPs;
+        "fabric-1.21.11" = _BPPlUAjV;
         "pkg-0.6.4" = _FPdI8dk4;
         "pkg-0.6.5" = _JNRobuZR;
         "pkg-0.6.6" = _kbcraubp;
@@ -130,7 +136,8 @@ let
         "pkg-2.2.3" = _SskLtABI;
         "pkg-2.2.4" = _twjsfzWF;
         "pkg-2.2.5" = _WPZ7uGPs;
-        "default" = _WPZ7uGPs;
+        "pkg-2.3.0" = _BPPlUAjV;
+        "default" = _BPPlUAjV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynnvista";

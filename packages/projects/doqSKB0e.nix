@@ -251,6 +251,11 @@ let
             "file" = "styled-chat-2.14.0+26.3.jar";
             "hash" = "sha512-w3OqJojiG/UUibjyk0IWYwqpgfwIFq1IB3JUlwXLqyjX6XxO6+5VOCbBDYRrzVB26Y5HWlTS8oqY2itcLBQnHw==";
         };
+        _8skSotdQ = {
+            "id" = "8skSotdQ";
+            "file" = "styled-chat-2.15.0+26.4.jar";
+            "hash" = "sha512-jbfOeRVngyUMhmmIqQWBStaHVP4/3+ZLf9sks2VDew6g5RInw4qmSATMrVrxm8qxFRpuFlEB6DjTV8ArPJ4BgQ==";
+        };
     in {
         "HwotiUn2" = _HwotiUn2;
         "AsTzH7Oz" = _AsTzH7Oz;
@@ -302,6 +307,7 @@ let
         "N8ASEpbM" = _N8ASEpbM;
         "A7ihc7ss" = _A7ihc7ss;
         "HQ91YnMY" = _HQ91YnMY;
+        "8skSotdQ" = _8skSotdQ;
         "fabric-1.17" = _a9Rqo8cl;
         "fabric-1.17.1" = _wGVIf3X1;
         "fabric-1.18" = _6Ar8kSQ4;
@@ -349,6 +355,7 @@ let
         "fabric-26.2" = _A7ihc7ss;
         "fabric-26.3-rc-1" = _HQ91YnMY;
         "fabric-26.3" = _HQ91YnMY;
+        "fabric-26.4-rc-1" = _8skSotdQ;
         "quilt-1.18" = _6Ar8kSQ4;
         "quilt-1.18.1" = _6Ar8kSQ4;
         "quilt-1.18.2" = _6Ar8kSQ4;
@@ -438,7 +445,8 @@ let
         "pkg-2.12.0+26.1.2" = _N8ASEpbM;
         "pkg-2.13.0+26.2" = _A7ihc7ss;
         "pkg-2.14.0+26.3" = _HQ91YnMY;
-        "default" = _HQ91YnMY;
+        "pkg-2.15.0+26.4" = _8skSotdQ;
+        "default" = _8skSotdQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "styled-chat";

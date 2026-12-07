@@ -251,6 +251,16 @@ let
             "file" = "ConstructionSticks-26.1.2-3.2.1.jar";
             "hash" = "sha512-cW/iKIuMEyZ+lF2wr+vvszmXBwUxrVqsV08o0iyOanN07yK1IAF6Ya/2iAfs7W0N/IsQ/c/lK5c5mlGceWqrRw==";
         };
+        _HVUkpyhj = {
+            "id" = "HVUkpyhj";
+            "file" = "ConstructionSticks-1.21.1-1.5.1.jar";
+            "hash" = "sha512-eFW7V/2cOgBvrT19DzRxeRev+dGqEhA1IzelGhFHnyIuJCjW4J+T7Z4EcSwNVhjSvbmXnRJYEgnKJbqX5IVE2Q==";
+        };
+        _c7KMgxSq = {
+            "id" = "c7KMgxSq";
+            "file" = "ConstructionSticks-26.1.2-3.2.2.jar";
+            "hash" = "sha512-3LOiZrqwg0WDfJBtStcSz/8A3TiqGKQz6ise9OW6M9wEay6/zxYbhH6+pDpqVerjCjoS3ScSg+2eqCMH70pezA==";
+        };
     in {
         "8oDr2gK6" = _8oDr2gK6;
         "FQC3qXBa" = _FQC3qXBa;
@@ -302,7 +312,9 @@ let
         "5dwDOCYP" = _5dwDOCYP;
         "Xtl641cj" = _Xtl641cj;
         "IHKUzTQn" = _IHKUzTQn;
-        "neoforge-1.21.1" = _5dwDOCYP;
+        "HVUkpyhj" = _HVUkpyhj;
+        "c7KMgxSq" = _c7KMgxSq;
+        "neoforge-1.21.1" = _HVUkpyhj;
         "neoforge-1.21.4" = _DFDiPSuy;
         "neoforge-1.21.5" = _PaF7tC1h;
         "neoforge-1.21.6" = _m2TYgBEF;
@@ -312,7 +324,7 @@ let
         "neoforge-1.21.11" = _txS9AHF2;
         "neoforge-1.20.1" = _WotgB3nY;
         "neoforge-26.1" = _kvdeoDLA;
-        "neoforge-26.1.2" = _IHKUzTQn;
+        "neoforge-26.1.2" = _c7KMgxSq;
         "neoforge-26.2" = _FtgW0hmT;
         "neoforge-26.3" = _Xtl641cj;
         "forge-1.20.1" = _WotgB3nY;
@@ -365,7 +377,9 @@ let
         "pkg-1.5.0" = _5dwDOCYP;
         "pkg-5.0.0" = _Xtl641cj;
         "pkg-3.2.1" = _IHKUzTQn;
-        "default" = _IHKUzTQn;
+        "pkg-1.5.1" = _HVUkpyhj;
+        "pkg-3.2.2" = _c7KMgxSq;
+        "default" = _c7KMgxSq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "construction-sticks";

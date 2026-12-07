@@ -46,6 +46,11 @@ let
             "file" = "togglesprint-mc26.1.X-v1.8.jar";
             "hash" = "sha512-ALlQo55SOvZNV3mP8s74i9KDKDYkTFGxEz6POwfnjOlC/n4sYhNVJO1AUh+oIUHeK6vp9j2KgBnBq8/d0g1eOQ==";
         };
+        _XjWaJ8DO = {
+            "id" = "XjWaJ8DO";
+            "file" = "togglesprint-mc26.3-v1.8.jar";
+            "hash" = "sha512-m1sKM4XpuCo1YC6mVLRZip98CQ5vdsHhMzkZRPsh1HvPN2Ou8S5L6NinFTtm9cNPQlyQmkUQMNL6WUx8XNoVXQ==";
+        };
     in {
         "DEsjMvfo" = _DEsjMvfo;
         "jEKVWpPW" = _jEKVWpPW;
@@ -56,6 +61,7 @@ let
         "RVKxXyuS" = _RVKxXyuS;
         "sW2gXXnQ" = _sW2gXXnQ;
         "Dck9h0fj" = _Dck9h0fj;
+        "XjWaJ8DO" = _XjWaJ8DO;
         "fabric-1.19.2" = _DEsjMvfo;
         "fabric-1.19.3" = _DEsjMvfo;
         "fabric-1.19.4" = _DEsjMvfo;
@@ -82,10 +88,11 @@ let
         "fabric-26.1.1" = _Dck9h0fj;
         "fabric-26.1.2" = _Dck9h0fj;
         "fabric-26.2" = _Dck9h0fj;
+        "fabric-26.3" = _XjWaJ8DO;
         "pkg-1.5" = _wJIhOlBy;
         "pkg-1.7" = _sW2gXXnQ;
-        "pkg-1.8" = _Dck9h0fj;
-        "default" = _Dck9h0fj;
+        "pkg-1.8" = _XjWaJ8DO;
+        "default" = _XjWaJ8DO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "toggle-sprint-magiccc";

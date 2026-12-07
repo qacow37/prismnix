@@ -261,6 +261,11 @@ let
             "file" = "polyfactory-0.13.2+26.3.jar";
             "hash" = "sha512-ESylJ5OQIwMDBkVhAsARDMB/mzA56ahx4Uqwp+Q57N1xCEPP5i/UebTOT02hVpHMNKuUWdVzJPTA52c3puYmeA==";
         };
+        _pRjAVv2k = {
+            "id" = "pRjAVv2k";
+            "file" = "polyfactory-0.14.0+26.4-rc-1.jar";
+            "hash" = "sha512-MBE88/6/M7O9E4J5xXd7MELrzNIt/M47uz1fPeJHAHiwi1OlVTsXB9OPvlnjnkR4g6AW+GhuNNaCdnf+emPYqg==";
+        };
     in {
         "cFlaLRr3" = _cFlaLRr3;
         "sP77Z02f" = _sP77Z02f;
@@ -314,6 +319,7 @@ let
         "X2ArqYRQ" = _X2ArqYRQ;
         "DhLPqzcn" = _DhLPqzcn;
         "7ytAERBB" = _7ytAERBB;
+        "pRjAVv2k" = _pRjAVv2k;
         "fabric-1.20.2" = _D6nyeaMB;
         "fabric-1.20.4" = _rDuKdq6D;
         "fabric-1.20.6" = _28rLpJui;
@@ -336,6 +342,7 @@ let
         "fabric-26.2" = _VaqgsctO;
         "fabric-26.3-rc-1" = _X2ArqYRQ;
         "fabric-26.3" = _7ytAERBB;
+        "fabric-26.4-rc-1" = _pRjAVv2k;
         "quilt-1.20.2" = _D6nyeaMB;
         "quilt-1.20.4" = _rDuKdq6D;
         "quilt-1.20.6" = _28rLpJui;
@@ -404,7 +411,8 @@ let
         "pkg-0.13.0+26.3-rc-1" = _X2ArqYRQ;
         "pkg-0.13.1+26.3" = _DhLPqzcn;
         "pkg-0.13.2+26.3" = _7ytAERBB;
-        "default" = _7ytAERBB;
+        "pkg-0.14.0+26.4-rc-1" = _pRjAVv2k;
+        "default" = _pRjAVv2k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polyfactory";

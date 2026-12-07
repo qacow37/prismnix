@@ -201,6 +201,31 @@ let
             "file" = "village_recruits-1.0.7.93TC-216.jar";
             "hash" = "sha512-AoTvWrmBZcUKNNqBjP7c2L7qr/dg1/IW0WK6bvtNoTQMTr7e2xj8ZkmT+m1B7QxYN9kk4zonayC7LMWjx2+uXg==";
         };
+        _vnNklS8m = {
+            "id" = "vnNklS8m";
+            "file" = "village_recruits-1.0.7.93TC-217.jar";
+            "hash" = "sha512-vf3tYyASgTL4G42Gq1GDAJ8Km0vYauyatYgWA6F8gu0XnOm7tJtn72MuSW3inrZ8fH5/4qKWQc0TtLCFqEdtrA==";
+        };
+        _ogoUmbt1 = {
+            "id" = "ogoUmbt1";
+            "file" = "village_recruits-1.0.7.93TC-218.jar";
+            "hash" = "sha512-+9iTaQlHqzNAeYUDgOY++vuMRUJnCUDRH0giugaOmOgS5cKhyKmv7HSvXA2o196dh2Y3CaZbb2KZKJyWLKh6vw==";
+        };
+        _HIJ36XuC = {
+            "id" = "HIJ36XuC";
+            "file" = "village_recruits-1.0.7.93TC-219.jar";
+            "hash" = "sha512-SOdkwtzeeOAKWQ+CYG37VhX7emFRHCI641N3yPyKbQegjsSJlR/8EURfLs/zzfLoxgqT1cIEFjFv18SBRKurHQ==";
+        };
+        _58x8POb3 = {
+            "id" = "58x8POb3";
+            "file" = "village_recruits-1.0.7.93TC-220.jar";
+            "hash" = "sha512-IcQNin0OdapOhxaeLDY2Vh3xpVSMhpswz7OtJKGgCu96656My1W6tbg2o9SYbhtak1VQ9icwbXcYtap8aB0bfQ==";
+        };
+        _OmwjUKhu = {
+            "id" = "OmwjUKhu";
+            "file" = "village_recruits-1.0.7.93TC-222.jar";
+            "hash" = "sha512-/759McnsUeX8Ws85ACqH1q/A4oB/AP0rjOsV343/H07p4fijoIDZZQlFJt1lVz7CQvhcdhZi+5C9tFb6aY61UQ==";
+        };
     in {
         "jjTsLAkn" = _jjTsLAkn;
         "KgMOlhvr" = _KgMOlhvr;
@@ -242,7 +267,12 @@ let
         "fDoEC0S7" = _fDoEC0S7;
         "st1Zw8S8" = _st1Zw8S8;
         "bcRHF7W7" = _bcRHF7W7;
-        "forge-1.20.1" = _bcRHF7W7;
+        "vnNklS8m" = _vnNklS8m;
+        "ogoUmbt1" = _ogoUmbt1;
+        "HIJ36XuC" = _HIJ36XuC;
+        "58x8POb3" = _58x8POb3;
+        "OmwjUKhu" = _OmwjUKhu;
+        "forge-1.20.1" = _OmwjUKhu;
         "pkg-1.0.addons" = _jjTsLAkn;
         "pkg-1.0.fixihope" = _KgMOlhvr;
         "pkg-1.0.5" = _4O1wyGKw;
@@ -283,7 +313,12 @@ let
         "pkg-1.0.7.26" = _fDoEC0S7;
         "pkg-1.0.7.27" = _st1Zw8S8;
         "pkg-1.0.7.28" = _bcRHF7W7;
-        "default" = _bcRHF7W7;
+        "pkg-1.0.7.29" = _vnNklS8m;
+        "pkg-1.0.7.30" = _ogoUmbt1;
+        "pkg-1.0.7.31" = _HIJ36XuC;
+        "pkg-1.0.7.32" = _58x8POb3;
+        "pkg-1.0.7.33" = _OmwjUKhu;
+        "default" = _OmwjUKhu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-recruits-village-expansion";

@@ -766,6 +766,11 @@ let
             "file" = "Boss Warps 1.20.1 v1.0.78.jar";
             "hash" = "sha512-hvwxT7j7FtHhrf8+E2T2urkIIM+pYQuS7cL8ts67xVHtPSsEDjcfBYcB97YK4zG7EBcb0yAHaTtdS2NhVp/e+A==";
         };
+        _Ug5z2nGS = {
+            "id" = "Ug5z2nGS";
+            "file" = "Boss Warps 1.20.1 v1.0.79.jar";
+            "hash" = "sha512-Z6rGEUh2E7JafDTQ5CZo9DB/Wq05ieblKuCuC0L/Hyi5cQcxc7UGjKG+AyJ+1QWSD4C+gd1bP/wGebJvQL3MmQ==";
+        };
     in {
         "kdk9uohi" = _kdk9uohi;
         "XQ1mX6Qb" = _XQ1mX6Qb;
@@ -920,10 +925,11 @@ let
         "JYAK7ijt" = _JYAK7ijt;
         "LyHNFXYE" = _LyHNFXYE;
         "rjj6Hux1" = _rjj6Hux1;
-        "forge-1.20.1" = _rjj6Hux1;
+        "Ug5z2nGS" = _Ug5z2nGS;
+        "forge-1.20.1" = _Ug5z2nGS;
         "forge-1.21" = _LyHNFXYE;
         "forge-1.21.1" = _LyHNFXYE;
-        "neoforge-1.20.1" = _rjj6Hux1;
+        "neoforge-1.20.1" = _Ug5z2nGS;
         "neoforge-1.21" = _LyHNFXYE;
         "neoforge-1.21.1" = _LyHNFXYE;
         "datapack-1.21" = _JYAK7ijt;
@@ -1049,7 +1055,8 @@ let
         "pkg-1.0.77" = _yvzX4Anq;
         "pkg-1.0.35+mod" = _LyHNFXYE;
         "pkg-1.0.78" = _rjj6Hux1;
-        "default" = _rjj6Hux1;
+        "pkg-1.0.79" = _Ug5z2nGS;
+        "default" = _Ug5z2nGS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boss-warps";

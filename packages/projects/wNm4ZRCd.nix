@@ -101,6 +101,51 @@ let
             "file" = "celestia-neoforge-1.2.4-26.3.jar";
             "hash" = "sha512-rbZALwoVuT1SNGZy9g9j/urNk24VDsRdpy52wfHDw+WY9o9v8DIpLk5l5EWkUGkdHSjqTwHubTnp6fB0WgwGxA==";
         };
+        _fWW7rLxV = {
+            "id" = "fWW7rLxV";
+            "file" = "celestia-forge-1.2.5-26.1.jar";
+            "hash" = "sha512-4OgRWWK8Ff4DYtWG0jVVf5uLwkyERDiXeaA8ox4/w2pmwxgeNhCb5pt+o2RRHA7/x/YiU1eGyjS4Js5b7aESwg==";
+        };
+        _egoTrjLD = {
+            "id" = "egoTrjLD";
+            "file" = "celestia-forge-1.2.5-26.1.1.jar";
+            "hash" = "sha512-2B3LpqEK/+h5BC+x3vR5Nu742Zk6Rxz3B4HLLRSkiooh8ygI4ce4fp8lCRaO0e7ERLDZHsBm8vu9w3mF9WVkBQ==";
+        };
+        _2cEbwkfr = {
+            "id" = "2cEbwkfr";
+            "file" = "celestia-forge-1.2.5-26.1.2.jar";
+            "hash" = "sha512-bbcYOG4sNB1tvCL0jPj+MzPewMq9z/jriY768oVM9/+hVGioIFZPfqCM81tKCvVwX/+yHkUWFiDz6+z9RGgjgg==";
+        };
+        _zN8ulWVl = {
+            "id" = "zN8ulWVl";
+            "file" = "celestia-fabric-1.2.5-26.1.x.jar";
+            "hash" = "sha512-BIcB9p7Ztx7J6+niesaIsaZ27rXFH0frScmv0J12WUWWCc8Myxa0Q36C3RVp4Fsl5mrP3LmzlzgxXT6T0cC8wg==";
+        };
+        _XxSTARhB = {
+            "id" = "XxSTARhB";
+            "file" = "celestia-fabric-1.2.5-26.2.jar";
+            "hash" = "sha512-Je4Q/LKc9M/vdHBwQGCUV7+9ckbuIzjW3Xktla5cX4qmXalBf0xvhXRWEVeWZIoK8YLAsE3qwzcDW6P8vvNRIw==";
+        };
+        _eL0tV18R = {
+            "id" = "eL0tV18R";
+            "file" = "celestia-forge-1.2.5-26.2.jar";
+            "hash" = "sha512-pPobOs21F+p6YmFEB3UrF0ktkOngDpRRRQ3g9YyJOc7OHTQ2+qMENXMrzkkR4GbXKD8X9QbBXVqXC9jf76koaw==";
+        };
+        _eApyqwTQ = {
+            "id" = "eApyqwTQ";
+            "file" = "celestia-forge-1.2.5-26.3.jar";
+            "hash" = "sha512-t1yo3aEH72RsIG6ee5z0ZaB/n2+YpZgRt4T/OxHWXkE3wRmAehU8cgcGLDrjjFXnmlJhqHmxWzGDiNQY4hmQ4A==";
+        };
+        _RJEBUVvq = {
+            "id" = "RJEBUVvq";
+            "file" = "celestia-fabric-1.2.5-26.3.jar";
+            "hash" = "sha512-Dhx6S86WdAO5Cg0usw5NmHl2SBu3L3snuqUi3OYIyRfTcl2nqS0xhcwW0UoUpFSJaIuZ416iG+jYJaMyK3wPPw==";
+        };
+        _IHnVBf6x = {
+            "id" = "IHnVBf6x";
+            "file" = "celestia-neoforge-1.2.5-26.3.jar";
+            "hash" = "sha512-6kTDOz3nxCvQNbCKZpR9v2pLHsxjHVkdgLBBb9W+vBz1dz7et/ipL1uP3inOCmjBfU9xG+F28gBHGBU+qADw4A==";
+        };
     in {
         "1M3kv3Xv" = _1M3kv3Xv;
         "8BhMFMwM" = _8BhMFMwM;
@@ -122,22 +167,31 @@ let
         "ADQvU5Ra" = _ADQvU5Ra;
         "GQQuN0hB" = _GQQuN0hB;
         "HipwT4HS" = _HipwT4HS;
-        "fabric-26.1" = _DwQO1hEv;
-        "fabric-26.1.1" = _DwQO1hEv;
-        "fabric-26.1.2" = _DwQO1hEv;
-        "fabric-26.2" = _URf0zDrY;
+        "fWW7rLxV" = _fWW7rLxV;
+        "egoTrjLD" = _egoTrjLD;
+        "2cEbwkfr" = _2cEbwkfr;
+        "zN8ulWVl" = _zN8ulWVl;
+        "XxSTARhB" = _XxSTARhB;
+        "eL0tV18R" = _eL0tV18R;
+        "eApyqwTQ" = _eApyqwTQ;
+        "RJEBUVvq" = _RJEBUVvq;
+        "IHnVBf6x" = _IHnVBf6x;
+        "fabric-26.1" = _zN8ulWVl;
+        "fabric-26.1.1" = _zN8ulWVl;
+        "fabric-26.1.2" = _zN8ulWVl;
+        "fabric-26.2" = _XxSTARhB;
         "fabric-1.21.1" = _Ru89DaIV;
         "fabric-1.20.1" = _gm3ZGFCI;
-        "fabric-26.3" = _ADQvU5Ra;
-        "forge-26.1" = _QDDrBLW7;
-        "forge-26.1.1" = _QDDrBLW7;
-        "forge-26.1.2" = _QDDrBLW7;
-        "forge-26.2" = _n6J9Np79;
+        "fabric-26.3" = _RJEBUVvq;
+        "forge-26.1" = _fWW7rLxV;
+        "forge-26.1.1" = _egoTrjLD;
+        "forge-26.1.2" = _2cEbwkfr;
+        "forge-26.2" = _eL0tV18R;
         "forge-1.21.1" = _FQiiBy5A;
         "forge-1.20.1" = _gDBu9Ll1;
-        "forge-26.3" = _GQQuN0hB;
+        "forge-26.3" = _eApyqwTQ;
         "neoforge-1.21.1" = _1FDmpHXg;
-        "neoforge-26.3" = _HipwT4HS;
+        "neoforge-26.3" = _IHnVBf6x;
         "pkg-celestia-fabric-1.0.0" = _1M3kv3Xv;
         "pkg-celestia-forge-1.0.0" = _8BhMFMwM;
         "pkg-Celestia-fabric-1.1.0-26.1" = _JkKUigRS;
@@ -158,7 +212,16 @@ let
         "pkg-celestia-fabric-1.2.4-26.3" = _ADQvU5Ra;
         "pkg-celestia-forge-1.2.4-26.3" = _GQQuN0hB;
         "pkg-celestia-neoforge-1.2.4-26.3" = _HipwT4HS;
-        "default" = _HipwT4HS;
+        "pkg-celestia-forge-1.2.5-26.1" = _fWW7rLxV;
+        "pkg-celestia-forge-1.2.5-26.1.1" = _egoTrjLD;
+        "pkg-celestia-forge-1.2.5-26.1.2" = _2cEbwkfr;
+        "pkg-celestia-fabric-1.2.5-26.1.x" = _zN8ulWVl;
+        "pkg-celestia-fabric-1.2.5-26.2" = _XxSTARhB;
+        "pkg-celestia-forge-1.2.5-26.2" = _eL0tV18R;
+        "pkg-celestia-forge-1.2.5-26.3" = _eApyqwTQ;
+        "pkg-celestia-fabric-1.2.5-26.3" = _RJEBUVvq;
+        "pkg-celestia-neoforge-1.2.5-26.3" = _IHnVBf6x;
+        "default" = _IHnVBf6x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "celestia-sky";

@@ -41,6 +41,16 @@ let
             "file" = "deep-miner-26.3.jar";
             "hash" = "sha512-1icXFPLHIT40p7ZS3fz+SrObhq5Jgal+ux2aRJUyBKI3ASBafP7GUHmNgM2KmEWRpV3ij3qFWRMqIHUqpzgHxg==";
         };
+        _fDhrUugv = {
+            "id" = "fDhrUugv";
+            "file" = "deep miner 26.3.02.zip";
+            "hash" = "sha512-Px9bTRPsaz9W0800DJzWqoOm8QYFeoPpn0qgL0bNv1CnCIF3d4BkH1LwaDZ7CBdUHOWL0m9CaRtV9re8zVBDSQ==";
+        };
+        _flpZtydj = {
+            "id" = "flpZtydj";
+            "file" = "deep-miner-26.3.02.jar";
+            "hash" = "sha512-bTBi+Ywf9VQ9LgOws0EQkGd9tCMv0I2fJzRcjcrffcxEn9xU+7fmEZ5ZV4/YgJjWUIic1VUXBxPwfVaqy4K7GQ==";
+        };
     in {
         "tQWTvSA7" = _tQWTvSA7;
         "BmRcTAa8" = _BmRcTAa8;
@@ -50,6 +60,8 @@ let
         "VuL4A9Cj" = _VuL4A9Cj;
         "JSmcjBiC" = _JSmcjBiC;
         "dpfKPUu5" = _dpfKPUu5;
+        "fDhrUugv" = _fDhrUugv;
+        "flpZtydj" = _flpZtydj;
         "datapack-1.21.11" = _LIPd5nFw;
         "datapack-1.21" = _JSmcjBiC;
         "datapack-1.21.1" = _JSmcjBiC;
@@ -66,6 +78,7 @@ let
         "datapack-26.1.1" = _LIPd5nFw;
         "datapack-26.1.2" = _LIPd5nFw;
         "datapack-26.2" = _LIPd5nFw;
+        "datapack-26.3" = _fDhrUugv;
         "fabric-1.21.11" = _VuL4A9Cj;
         "fabric-1.21" = _dpfKPUu5;
         "fabric-1.21.1" = _dpfKPUu5;
@@ -82,6 +95,7 @@ let
         "fabric-26.1.1" = _VuL4A9Cj;
         "fabric-26.1.2" = _VuL4A9Cj;
         "fabric-26.2" = _VuL4A9Cj;
+        "fabric-26.3" = _flpZtydj;
         "forge-1.21.11" = _VuL4A9Cj;
         "forge-1.21" = _dpfKPUu5;
         "forge-1.21.1" = _dpfKPUu5;
@@ -98,6 +112,7 @@ let
         "forge-26.1.1" = _VuL4A9Cj;
         "forge-26.1.2" = _VuL4A9Cj;
         "forge-26.2" = _VuL4A9Cj;
+        "forge-26.3" = _flpZtydj;
         "neoforge-1.21.11" = _VuL4A9Cj;
         "neoforge-1.21" = _dpfKPUu5;
         "neoforge-1.21.1" = _dpfKPUu5;
@@ -114,6 +129,7 @@ let
         "neoforge-26.1.1" = _VuL4A9Cj;
         "neoforge-26.1.2" = _VuL4A9Cj;
         "neoforge-26.2" = _VuL4A9Cj;
+        "neoforge-26.3" = _flpZtydj;
         "quilt-1.21.11" = _VuL4A9Cj;
         "quilt-1.21" = _dpfKPUu5;
         "quilt-1.21.1" = _dpfKPUu5;
@@ -130,11 +146,13 @@ let
         "quilt-26.1.1" = _VuL4A9Cj;
         "quilt-26.1.2" = _VuL4A9Cj;
         "quilt-26.2" = _VuL4A9Cj;
+        "quilt-26.3" = _flpZtydj;
         "pkg-1.0" = _BmRcTAa8;
         "pkg-1.0.1" = _XYEqLhan;
         "pkg-1.1" = _VuL4A9Cj;
         "pkg-26.3" = _dpfKPUu5;
-        "default" = _dpfKPUu5;
+        "pkg-26.3.02" = _flpZtydj;
+        "default" = _flpZtydj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deep-miner";

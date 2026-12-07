@@ -131,6 +131,16 @@ let
             "file" = "createkinetic-1.4.4.jar";
             "hash" = "sha512-+WXBJ2+sAcV2eFD6cXe7UAexXK+x4NcH9FITdsUdLFlWqMtRzb4QH5W161lO42QLaCCsj8GiAT5+xgu+safdsQ==";
         };
+        _IhNHYfYN = {
+            "id" = "IhNHYfYN";
+            "file" = "createkinetic-1.7.0.jar";
+            "hash" = "sha512-qPqrRdSIseuintw/31z4Lr+K4Ucedq9w23u9oaPGSBWwqxPxXWAyQeag20bo9pJMikU4y/9hepUeGrSLreXbqw==";
+        };
+        _N1imHRfc = {
+            "id" = "N1imHRfc";
+            "file" = "createkinetic-1.8.0.jar";
+            "hash" = "sha512-F4ZAato/aDySvLOVymO26z6/k79rUf293qs6n0dUXgZF9fK0Cicnl9LNnndTuIWr8rNXhq6vWIA+Q542Q5mttA==";
+        };
     in {
         "zDBoCmqG" = _zDBoCmqG;
         "Lm2uLduI" = _Lm2uLduI;
@@ -158,14 +168,16 @@ let
         "cryyyr4y" = _cryyyr4y;
         "64mBDRKW" = _64mBDRKW;
         "ANNMxbkR" = _ANNMxbkR;
+        "IhNHYfYN" = _IhNHYfYN;
+        "N1imHRfc" = _N1imHRfc;
         "forge-1.20.1" = _F8fP4yEX;
         "forge-1.20.2" = _F8fP4yEX;
         "forge-1.20.3" = _F8fP4yEX;
         "forge-1.20.4" = _F8fP4yEX;
         "forge-1.20.5" = _F8fP4yEX;
         "forge-1.20.6" = _F8fP4yEX;
-        "neoforge-1.21" = _64mBDRKW;
-        "neoforge-1.21.1" = _ANNMxbkR;
+        "neoforge-1.21" = _N1imHRfc;
+        "neoforge-1.21.1" = _N1imHRfc;
         "neoforge-1.21.2" = _ANNMxbkR;
         "neoforge-1.21.3" = _ANNMxbkR;
         "neoforge-1.21.4" = _ANNMxbkR;
@@ -202,7 +214,9 @@ let
         "pkg-1.4.2" = _cryyyr4y;
         "pkg-1.4.3" = _64mBDRKW;
         "pkg-1.4.4" = _ANNMxbkR;
-        "default" = _ANNMxbkR;
+        "pkg-1.7.0" = _IhNHYfYN;
+        "pkg-1.8.0" = _N1imHRfc;
+        "default" = _N1imHRfc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-kinetic";

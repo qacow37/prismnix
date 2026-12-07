@@ -416,6 +416,16 @@ let
             "file" = "afk-announcer-v4.0.0+mc1.21.1.jar";
             "hash" = "sha512-Y//LeHK/ePWJZtAxzUMMocv6Lz1BkSJ5Qk5MDrACOBW/7xWZE8bxCSjaem5CAHTwT+4ZgcGQcgiBhMRc+8uSeg==";
         };
+        _S8r2ZnQb = {
+            "id" = "S8r2ZnQb";
+            "file" = "afk-announcer-v2.0.0+mc1.20.1.zip";
+            "hash" = "sha512-qLl4NyZR6R+hXph9eSvC/4Y0DzLm2IHaYGLuO4U+VD06xJIkrq8u8ZSATMIDa/fiKqKZ9R59vSCBVP6QqndHqQ==";
+        };
+        _syqX9KsK = {
+            "id" = "syqX9KsK";
+            "file" = "afk-announcer-v2.0.0+mc1.20.1.jar";
+            "hash" = "sha512-ugAIoLVFoJmPAA0+vFWiGoPMgcEBWEls2nbv/OStJeY0tMHd+8olLpnkMcBuIlHIbp+0nw/M9umqGRM1H+GZ8A==";
+        };
     in {
         "dchAJb61" = _dchAJb61;
         "gsMFipmy" = _gsMFipmy;
@@ -500,11 +510,13 @@ let
         "Cpi2Scla" = _Cpi2Scla;
         "QrOsXKAf" = _QrOsXKAf;
         "52v5jN7z" = _52v5jN7z;
+        "S8r2ZnQb" = _S8r2ZnQb;
+        "syqX9KsK" = _syqX9KsK;
         "datapack-1.20.4" = _TuBxsr6M;
         "datapack-1.20.5" = _P9jGJ9EO;
         "datapack-1.20.6" = _P9jGJ9EO;
         "datapack-1.20" = _PlN1KTRZ;
-        "datapack-1.20.1" = _2Q9W5lXE;
+        "datapack-1.20.1" = _S8r2ZnQb;
         "datapack-1.21" = _9ypXDNYb;
         "datapack-1.21.1" = _QrOsXKAf;
         "datapack-1.21.2" = _9ypXDNYb;
@@ -525,7 +537,7 @@ let
         "fabric-1.20.5" = _ecDhWYyB;
         "fabric-1.20.6" = _ecDhWYyB;
         "fabric-1.20" = _p6SH25fO;
-        "fabric-1.20.1" = _FBBFKyv1;
+        "fabric-1.20.1" = _syqX9KsK;
         "fabric-1.21" = _BAN3UGOM;
         "fabric-1.21.1" = _52v5jN7z;
         "fabric-1.21.2" = _BAN3UGOM;
@@ -546,7 +558,7 @@ let
         "forge-1.20.5" = _ecDhWYyB;
         "forge-1.20.6" = _ecDhWYyB;
         "forge-1.20" = _p6SH25fO;
-        "forge-1.20.1" = _FBBFKyv1;
+        "forge-1.20.1" = _syqX9KsK;
         "forge-1.21" = _BAN3UGOM;
         "forge-1.21.1" = _52v5jN7z;
         "forge-1.21.2" = _BAN3UGOM;
@@ -567,7 +579,7 @@ let
         "quilt-1.20.5" = _ecDhWYyB;
         "quilt-1.20.6" = _ecDhWYyB;
         "quilt-1.20" = _p6SH25fO;
-        "quilt-1.20.1" = _FBBFKyv1;
+        "quilt-1.20.1" = _syqX9KsK;
         "quilt-1.21" = _BAN3UGOM;
         "quilt-1.21.1" = _52v5jN7z;
         "quilt-1.21.2" = _BAN3UGOM;
@@ -600,6 +612,7 @@ let
         "neoforge-26.1.2" = _sxGkBd3P;
         "neoforge-26.2" = _sxGkBd3P;
         "neoforge-26.3" = _sxGkBd3P;
+        "neoforge-1.20.1" = _syqX9KsK;
         "paper-26.3" = _Cpi2Scla;
         "paper-26.2" = _Cpi2Scla;
         "paper-26.1.2" = _Cpi2Scla;
@@ -687,7 +700,9 @@ let
         "pkg-v4.2.4+plugin" = _Cpi2Scla;
         "pkg-v4.0.0+mc1.21.1" = _QrOsXKAf;
         "pkg-v4.0.0+mc1.21.1+mod" = _52v5jN7z;
-        "default" = _52v5jN7z;
+        "pkg-v2.0.0+mc1.20.1" = _S8r2ZnQb;
+        "pkg-v2.0.0+mc1.20.1+mod" = _syqX9KsK;
+        "default" = _syqX9KsK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "afk-announcer";

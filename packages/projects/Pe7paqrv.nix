@@ -231,6 +231,11 @@ let
             "file" = "boundless-1.20.1-forge-12.1.jar";
             "hash" = "sha512-Ytv7BrQdVpq5ugbip/+QavHwpMGjxgtDpkJnEfEHTjXUb533lTFwSxaF0VzrTD8JsHodQgkpxg0XRHZqa1wKVA==";
         };
+        _Y4toGLOH = {
+            "id" = "Y4toGLOH";
+            "file" = "boundless-26.3-neo-12.1.jar";
+            "hash" = "sha512-/c1Yri1Po/wYFo8JnrWklcBjGSpOx75PFVfNtsr+L1twJEp/UhVUU+acXmN3iYksG/9x7d4Vai1pqbKm/PRP4A==";
+        };
     in {
         "yxjpkGDF" = _yxjpkGDF;
         "1yl1pWAX" = _1yl1pWAX;
@@ -278,6 +283,7 @@ let
         "J6gIl0ZU" = _J6gIl0ZU;
         "3xX7awEW" = _3xX7awEW;
         "tkVXRl6D" = _tkVXRl6D;
+        "Y4toGLOH" = _Y4toGLOH;
         "neoforge-1.21.1" = _3xX7awEW;
         "neoforge-1.21.2" = _v9QEcQk9;
         "neoforge-1.20.1" = _ys2XZqv9;
@@ -287,7 +293,7 @@ let
         "neoforge-1.21.11" = _sumctYsN;
         "neoforge-26.1.2" = _SEwdRlBT;
         "neoforge-26.2" = _ntMza9wf;
-        "neoforge-26.3" = _J6gIl0ZU;
+        "neoforge-26.3" = _Y4toGLOH;
         "forge-1.20.1" = _tkVXRl6D;
         "forge-1.20.6" = _tkVXRl6D;
         "forge-1.20.5" = _tkVXRl6D;
@@ -339,7 +345,8 @@ let
         "pkg-26.3-neo-12" = _J6gIl0ZU;
         "pkg-1.21.1-neo-12.1" = _3xX7awEW;
         "pkg-1.20.1-forge-12.1" = _tkVXRl6D;
-        "default" = _tkVXRl6D;
+        "pkg-26.3-neo-12.1" = _Y4toGLOH;
+        "default" = _Y4toGLOH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boundless-quests";

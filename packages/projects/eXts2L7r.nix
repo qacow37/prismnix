@@ -216,6 +216,11 @@ let
             "file" = "placeholder-api-3.2.0+26.3.jar";
             "hash" = "sha512-6yuzHlEGiq0lgbeGTqexGxIJuhwrJ1Uc1YN9mzErgYtzu0fAY3S0a5m3NAHGLGtsEV9wLFWu1q/UZ62K1kSN5A==";
         };
+        _JQNA7QrS = {
+            "id" = "JQNA7QrS";
+            "file" = "placeholder-api-3.3.0+26.4.jar";
+            "hash" = "sha512-CSt2K1BLqlH6FqVwVxYUV0pJb2iaa3hDuAgaQfVYIY0zsqybC0ao0oHKpwQGQ7HRiZx5bmywWAVcUNsAz7g0AA==";
+        };
     in {
         "FplcrCus" = _FplcrCus;
         "FsEVC8lW" = _FsEVC8lW;
@@ -260,6 +265,7 @@ let
         "tvuIahw6" = _tvuIahw6;
         "NDqH16LT" = _NDqH16LT;
         "lXytLqWj" = _lXytLqWj;
+        "JQNA7QrS" = _JQNA7QrS;
         "fabric-1.17" = _FplcrCus;
         "fabric-1.17.1" = _FplcrCus;
         "fabric-1.18" = _FplcrCus;
@@ -312,6 +318,7 @@ let
         "fabric-26.2" = _NDqH16LT;
         "fabric-26.3-pre-3" = _lXytLqWj;
         "fabric-26.3" = _lXytLqWj;
+        "fabric-26.4-rc-1" = _JQNA7QrS;
         "quilt-1.17" = _FplcrCus;
         "quilt-1.17.1" = _FplcrCus;
         "quilt-1.18" = _FplcrCus;
@@ -396,7 +403,8 @@ let
         "pkg-3.0.0+26.1" = _b3IPAHgB;
         "pkg-3.1.0-beta.1+26.2" = _NDqH16LT;
         "pkg-3.2.0+26.3" = _lXytLqWj;
-        "default" = _lXytLqWj;
+        "pkg-3.3.0+26.4" = _JQNA7QrS;
+        "default" = _JQNA7QrS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "placeholder-api";

@@ -101,6 +101,16 @@ let
             "file" = "a-breach-happened-1.0.0.jar";
             "hash" = "sha512-1+T/8rO3eErISf7Eaf0qhA3isSEEgmtLVdzMFnJl59GhDmUbzzsoZYNhoNxrqxaX/y17Pe/3XNja4/0y0L9dJw==";
         };
+        _xIe9Su8c = {
+            "id" = "xIe9Su8c";
+            "file" = "a-breach-happened-1.0.1.zip";
+            "hash" = "sha512-9mpJVZqrIeQBhhQokNbOEAt+hMl4a/hwat4StZ6RvwnS765lDk2xxFGouakvkAD4x+cebYHbhAZlDQ5moiSpMw==";
+        };
+        _PdB2cnwX = {
+            "id" = "PdB2cnwX";
+            "file" = "a-breach-happened-1.0.1.jar";
+            "hash" = "sha512-N4CCSfmu8sTom8fHSTQa9WIbXu3ML24HcAS2ndnSahvgC37mbLI+uaeb2HOLkLMtPk0u5/FlbOQKkloQZrrpUQ==";
+        };
     in {
         "4qQfuJm5" = _4qQfuJm5;
         "WQBBfzoi" = _WQBBfzoi;
@@ -122,41 +132,43 @@ let
         "ByMG579F" = _ByMG579F;
         "Fwvt9Pe0" = _Fwvt9Pe0;
         "PGJpsKvI" = _PGJpsKvI;
+        "xIe9Su8c" = _xIe9Su8c;
+        "PdB2cnwX" = _PdB2cnwX;
         "datapack-1.21.10" = _z85snBxs;
         "datapack-1.21.11" = _kAJUfDDa;
         "datapack-26.1" = _15E1YJqM;
         "datapack-26.1.1" = _15E1YJqM;
         "datapack-26.1.2" = _15E1YJqM;
         "datapack-26.2" = _RoEvY6oM;
-        "datapack-26.3" = _Fwvt9Pe0;
+        "datapack-26.3" = _xIe9Su8c;
         "fabric-1.21.10" = _u9SFJ0CZ;
         "fabric-1.21.11" = _jfRmUSdA;
         "fabric-26.1" = _NBk343qa;
         "fabric-26.1.1" = _NBk343qa;
         "fabric-26.1.2" = _NBk343qa;
         "fabric-26.2" = _Lgn9kD0T;
-        "fabric-26.3" = _PGJpsKvI;
+        "fabric-26.3" = _PdB2cnwX;
         "forge-1.21.10" = _u9SFJ0CZ;
         "forge-1.21.11" = _jfRmUSdA;
         "forge-26.1" = _NBk343qa;
         "forge-26.1.1" = _NBk343qa;
         "forge-26.1.2" = _NBk343qa;
         "forge-26.2" = _Lgn9kD0T;
-        "forge-26.3" = _PGJpsKvI;
+        "forge-26.3" = _PdB2cnwX;
         "neoforge-1.21.10" = _u9SFJ0CZ;
         "neoforge-1.21.11" = _jfRmUSdA;
         "neoforge-26.1" = _NBk343qa;
         "neoforge-26.1.1" = _NBk343qa;
         "neoforge-26.1.2" = _NBk343qa;
         "neoforge-26.2" = _Lgn9kD0T;
-        "neoforge-26.3" = _PGJpsKvI;
+        "neoforge-26.3" = _PdB2cnwX;
         "quilt-1.21.10" = _u9SFJ0CZ;
         "quilt-1.21.11" = _jfRmUSdA;
         "quilt-26.1" = _NBk343qa;
         "quilt-26.1.1" = _NBk343qa;
         "quilt-26.1.2" = _NBk343qa;
         "quilt-26.2" = _Lgn9kD0T;
-        "quilt-26.3" = _PGJpsKvI;
+        "quilt-26.3" = _PdB2cnwX;
         "pkg-0.1" = _WQBBfzoi;
         "pkg-0.11" = _nPsRIyLF;
         "pkg-0.12" = _FN58uwDY;
@@ -170,7 +182,9 @@ let
         "pkg-0.3.2+mod" = _Lgn9kD0T;
         "pkg-1.0.0" = _Fwvt9Pe0;
         "pkg-1.0.0+mod" = _PGJpsKvI;
-        "default" = _PGJpsKvI;
+        "pkg-1.0.1" = _xIe9Su8c;
+        "pkg-1.0.1+mod" = _PdB2cnwX;
+        "default" = _PdB2cnwX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "a-breach-happened";

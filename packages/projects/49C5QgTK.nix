@@ -501,6 +501,26 @@ let
             "file" = "fragmentum-5.5.0+1.21.1-neoforge.jar";
             "hash" = "sha512-b2zPNYngLpiX/gOny2VGJY8x5Je07qYJZBXX81jRrw5tqaaNhOtR2znZCMk+5t+rcHDVHK6JF75Juqkyd88PqA==";
         };
+        _H0dseADS = {
+            "id" = "H0dseADS";
+            "file" = "fragmentum-5.6.0+1.20.1-fabric.jar";
+            "hash" = "sha512-SWlqZS1NqsuzGTTMIHyH23H0mzs9e9ZP5U3zqtZEkccGf6qKxOtXQ3pV/c+BojEXL/Ul+v1lsGcba3eRBOsfvw==";
+        };
+        _J9xiBCRi = {
+            "id" = "J9xiBCRi";
+            "file" = "fragmentum-5.6.0+1.20.1-forge.jar";
+            "hash" = "sha512-obomQ2SOXKfbclzd6vJvO5R6PAr9lcphC8nDN7+t+JbrlixF0/qfGNEosKkKL74bGiIaOrzPMwjTmrof56qaBA==";
+        };
+        _Ua27Rp88 = {
+            "id" = "Ua27Rp88";
+            "file" = "fragmentum-5.6.0+1.21.1-fabric.jar";
+            "hash" = "sha512-sZ8+naIUkjIXbFw9nGgWwybrs2g/RckUR7n+w8p8us+P06R3wnNFHrmtT2vtBhLjHAo5oJFl8WgmvrXk8W2PDQ==";
+        };
+        _7eF6sqOL = {
+            "id" = "7eF6sqOL";
+            "file" = "fragmentum-5.6.0+1.21.1-neoforge.jar";
+            "hash" = "sha512-CHBdrW9xpVtth9wWiUyEALfHqENc0SzZFYE2DEnZZX7ytl9n1lOAFH1jEu0Dzoh1yR9w0Gyq/k/Xh5ydbQ0p1g==";
+        };
     in {
         "Dv2tHueA" = _Dv2tHueA;
         "RZHwqqeI" = _RZHwqqeI;
@@ -602,8 +622,12 @@ let
         "KyRNCs6i" = _KyRNCs6i;
         "qFv7yaqx" = _qFv7yaqx;
         "5uw5BcfT" = _5uw5BcfT;
-        "fabric-1.21.1" = _qFv7yaqx;
-        "fabric-1.20.1" = _R9xA1UIQ;
+        "H0dseADS" = _H0dseADS;
+        "J9xiBCRi" = _J9xiBCRi;
+        "Ua27Rp88" = _Ua27Rp88;
+        "7eF6sqOL" = _7eF6sqOL;
+        "fabric-1.21.1" = _Ua27Rp88;
+        "fabric-1.20.1" = _H0dseADS;
         "fabric-1.21.11" = _dw7E7DpQ;
         "fabric-26.1" = _FQnK5pmG;
         "fabric-26.1.1" = _FQnK5pmG;
@@ -615,8 +639,8 @@ let
         "quilt-26.1.1" = _FQnK5pmG;
         "quilt-26.1.2" = _FQnK5pmG;
         "forge-1.21.1" = _TJAoH6E6;
-        "forge-1.20.1" = _KyRNCs6i;
-        "neoforge-1.21.1" = _5uw5BcfT;
+        "forge-1.20.1" = _J9xiBCRi;
+        "neoforge-1.21.1" = _7eF6sqOL;
         "neoforge-1.21.11" = _loymwTCS;
         "neoforge-26.1" = _5G5zCLdg;
         "neoforge-26.1.1" = _5G5zCLdg;
@@ -664,7 +688,8 @@ let
         "pkg-5.3.0" = _AyL8gHWw;
         "pkg-5.4.0" = _kCXNhuIV;
         "pkg-5.5.0" = _5uw5BcfT;
-        "default" = _5uw5BcfT;
+        "pkg-5.6.0" = _7eF6sqOL;
+        "default" = _7eF6sqOL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fragmentum";

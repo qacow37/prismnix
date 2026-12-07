@@ -221,6 +221,11 @@ let
             "file" = "cape-provider-6.1.0-SNAPSHOT.jar";
             "hash" = "sha512-4AypD5kLj7uUnX4GeDewml2SOQBJMRlJSuhJj/A0+95DYhH5QVBaKNzp3TqlPWrZ/GyKNFxhzgnQuXUL/aF3kw==";
         };
+        _eOhI1y1p = {
+            "id" = "eOhI1y1p";
+            "file" = "cape-provider-6.1.0.jar";
+            "hash" = "sha512-YPbca9NXhJWpuDoQ8j53nsHllsJaVENUIcrlE4JOKUNPmbFPwo2zP1x4V3eLHyBYQL1UET3/r0hgKS9YjRBVqg==";
+        };
     in {
         "FSilBdn4" = _FSilBdn4;
         "IqOa44ps" = _IqOa44ps;
@@ -266,6 +271,7 @@ let
         "lnHTo4mY" = _lnHTo4mY;
         "vJPwF7xg" = _vJPwF7xg;
         "UgnEVxlL" = _UgnEVxlL;
+        "eOhI1y1p" = _eOhI1y1p;
         "fabric-1.21.4" = _KlgBF6TO;
         "fabric-1.21.5" = _Es9UfZEs;
         "fabric-1.21.6-rc1" = _E0ip1wN2;
@@ -287,6 +293,7 @@ let
         "fabric-26.3" = _lnHTo4mY;
         "fabric-26.4-snapshot-10" = _vJPwF7xg;
         "fabric-26.4-pre-3" = _UgnEVxlL;
+        "fabric-26.4-rc-1" = _eOhI1y1p;
         "pkg-1.0.0" = _FSilBdn4;
         "pkg-1.0.1" = _IqOa44ps;
         "pkg-1.0.2" = _KlgBF6TO;
@@ -330,7 +337,8 @@ let
         "pkg-6.0.0-SNAPSHOT" = _Mp6ANLyn;
         "pkg-6.0.0" = _lnHTo4mY;
         "pkg-6.1.0-SNAPSHOT" = _UgnEVxlL;
-        "default" = _UgnEVxlL;
+        "pkg-6.1.0" = _eOhI1y1p;
+        "default" = _eOhI1y1p;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cape-provider";

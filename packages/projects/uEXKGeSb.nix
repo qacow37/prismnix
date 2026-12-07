@@ -546,6 +546,166 @@ let
             "file" = "i-want-a-better-font-1.4.1-mc26.3-neoforge.jar";
             "hash" = "sha512-H+qiYiHviCrzLQOerlcQybIHHr/z9fqVuox1PW++yGdBLhOPYjGJyhkISN62cenbeAD3if52vFq1C7LKWhwNbg==";
         };
+        _dvDrnY2r = {
+            "id" = "dvDrnY2r";
+            "file" = "i-want-a-better-font-1.4.2-mc26.2-fabric.jar";
+            "hash" = "sha512-CERVVgvD2skS5v7RzaKKi+3QyicA2XFs4RiTb/9f27fIJFfRG54/GtEYtubhWQacvG17kd+pvJeBDDcLF3+p1g==";
+        };
+        _EmwwPohB = {
+            "id" = "EmwwPohB";
+            "file" = "i-want-a-better-font-1.4.2-mc1.20.1-fabric.jar";
+            "hash" = "sha512-Frmjen2TuG+muuVt693Cg26dkmoZi3ZQui8GGPz+FYl9CxHHAvD4WLoaX9KfQzvX+tqcEF5w2JTVbkLoT3Bm1w==";
+        };
+        _BkYySo2S = {
+            "id" = "BkYySo2S";
+            "file" = "i-want-a-better-font-1.4.2-mc1.20.1-neoforge.jar";
+            "hash" = "sha512-lq6Q5QXAMsTan0CPLWHtRtca7XKZVFsTvP3TfuVFrqfX4Vs2ErLcwxBYUXzBlbEUykBHTe03QtgZXE9aWIgrjg==";
+        };
+        _PJXDDhQY = {
+            "id" = "PJXDDhQY";
+            "file" = "i-want-a-better-font-1.4.2-mc1.20.1-forge.jar";
+            "hash" = "sha512-d+9aHv5C5/ScsR2gAUi2CRoXncN/fwTo++yIZkzCORkfLfWPk72Eq9IvfhMRRJyMa9FJxnJTjFbPtg4Wd/GOgA==";
+        };
+        _bta5e2Yp = {
+            "id" = "bta5e2Yp";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.1-fabric.jar";
+            "hash" = "sha512-hUYFf0MgP5wrgaS4a5/Zb3C0Y0hHBh3D0gbwpPDN6/8QhjFiaIIBl4HQWDhy8CEjnJZ9ZVBNIG0Vg2tKl8aJCg==";
+        };
+        _C1Vf20IX = {
+            "id" = "C1Vf20IX";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-mqzK3gyB3j8ACcc9LsrkR2huT8Ywxu21F5mNbX21U1oq4Q6q0z8ijvothM8rzIHQwq6SCQMJ/5mIJOfUnjLF0w==";
+        };
+        _MEimsov5 = {
+            "id" = "MEimsov5";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.2-fabric.jar";
+            "hash" = "sha512-O2w+Yu7I24g34gxrYsAOYIWNsGE5Vb3DZB2aW555Qq4AZp2BUItX1TxdpovgmWcSwxOwwHyAzxJMUBKkDfykoA==";
+        };
+        _wFpd164q = {
+            "id" = "wFpd164q";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.2-neoforge.jar";
+            "hash" = "sha512-42Ng72GCf9wDI0P8gOXfW1vvj6u7J8blSRDz3luIfSEV1afQdbol9rkx/feJUdQB2oGKJsIyxE5BN3UxNbvGjw==";
+        };
+        _aMjATALD = {
+            "id" = "aMjATALD";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.3-fabric.jar";
+            "hash" = "sha512-1263tQJquvzWDoKnFjFzaBMDAO8wFJa/1NfLMMVtfxQwfWoSFW+9JJHp+u0azIfony3Mq7gNofKiF1DYAM9VLA==";
+        };
+        _nhhbUDwF = {
+            "id" = "nhhbUDwF";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.3-neoforge.jar";
+            "hash" = "sha512-RTW/qqFtVHKWHhUoFg3DLjiOC5LWuGQMy/h7atYow4E7h06HrCJMELSVurcYlUBvCDm4lZbNe7BKy4Gllngiow==";
+        };
+        _z2dgRqRR = {
+            "id" = "z2dgRqRR";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.4-fabric.jar";
+            "hash" = "sha512-CjVU6QDj9kqlj1Fi4S/2iblsY2Wm7CoSybGe1/VPFMCWmb5K6tuORJkUiXM2KJrXzoniprQLyeIrG9MeTcwvug==";
+        };
+        _duJUBc4e = {
+            "id" = "duJUBc4e";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.4-neoforge.jar";
+            "hash" = "sha512-CYTfj2OV5+Jna6LLPvKP9jcj/FAxmFCyZ4b2BR/DfZVWV0Sg+3XNXTxqnPTwKqz/M54k7kpAMuwWR+d+k0pLNQ==";
+        };
+        _Br3VyYpe = {
+            "id" = "Br3VyYpe";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.5-fabric.jar";
+            "hash" = "sha512-YdNZWtoNtLrLqyCBT/DtCwmDzCKoe/feOmJhABS1U/Gk+qY2rGP2MP3PCrqdLNHRF0bHra+6JD1OX2+QSQp2mQ==";
+        };
+        _mxI4KhmX = {
+            "id" = "mxI4KhmX";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.5-neoforge.jar";
+            "hash" = "sha512-tm/pqaA6pwcEqxc5t7LyLWq1TicsIgk2RqlxeUHLZLHud08EKGE5q/EpQI76HzHroAe+KLsZYPBwt8Gb2uxTiw==";
+        };
+        _vfhrz7HC = {
+            "id" = "vfhrz7HC";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.6-fabric.jar";
+            "hash" = "sha512-sxQ3m3qeNBotBImQsrg3cNp9EQPg6fhhgqcw+zwjCY1uuGtMvT7Mi22MujyCrOhpzS0BnKIKs4AqVVOb9JDBWw==";
+        };
+        _L0feRwJo = {
+            "id" = "L0feRwJo";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.6-neoforge.jar";
+            "hash" = "sha512-ScTwBr8pV6E6sDSQRqUEBldHWgev67Cm5UunfLuQmkDZJgHLcXmShrUDbBR43LgB2rIyA4FrrsXpf4ccJJMeUw==";
+        };
+        _fIxe5wyM = {
+            "id" = "fIxe5wyM";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.7-fabric.jar";
+            "hash" = "sha512-rHfhC91uP6S60Nrt0ousJPL5w9ohZYw8sye4QSd5TcxaFIW+NAiDs59K+1LoxCj/PPOhJIxL4vTSbbfV/4/zuQ==";
+        };
+        _744MsAYz = {
+            "id" = "744MsAYz";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.7-neoforge.jar";
+            "hash" = "sha512-fDJWF3HeGwCcpqCQZcFpA5bF2OBXziWRuvrsD0+1HUsU0bD+0FtIfG/dNjQmc/3sae0g/mHa8VVECoyqOmbB4g==";
+        };
+        _akqikXWH = {
+            "id" = "akqikXWH";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.8-fabric.jar";
+            "hash" = "sha512-XY0kRxEeN2QOmv3mVjNhR52yDvLBaqD6OeeoQZd3el6hsAGUXflCX4ofFao8Zs+1P2MnnSM2OTEoyItcb6PaQA==";
+        };
+        _h09f3uHm = {
+            "id" = "h09f3uHm";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.8-neoforge.jar";
+            "hash" = "sha512-/PftZlTMC1hZZ0ur4DigDxTQ3EE8FT0OTzvqthL34/DwOxxVXJg2B31QDgny9t11EXrkMd4M/JA3UCaiWNCjmA==";
+        };
+        _opWHltDB = {
+            "id" = "opWHltDB";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.9-fabric.jar";
+            "hash" = "sha512-TPpB3yvbggi5luPt+Poq8rwF65qmunvINQ4unV4c2JzYpRgGrST0SEBB4ytSJ1qACqF/gTQqTRwnhp6UR2Hm/Q==";
+        };
+        _3L74GVcI = {
+            "id" = "3L74GVcI";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.9-neoforge.jar";
+            "hash" = "sha512-PDm/TOsT7/h1RJ1w+Y9Vknrmj/hbKlDp76Bsyi+VTaZPlbilDmYQ5WZ8lnTZtBob3KYTakkVaUUoCyO0N+T0pA==";
+        };
+        _XDqxOt6p = {
+            "id" = "XDqxOt6p";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.10-fabric.jar";
+            "hash" = "sha512-gq9Uo9IRWbUp6dyXE5+4YsiRQiTAdLOn/HyADb2cZCKSAkuTrcFlJUxF0LVFTfg3EL/nCT0L/ACPPF1X5LuGPw==";
+        };
+        _CN2oTsc0 = {
+            "id" = "CN2oTsc0";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.10-neoforge.jar";
+            "hash" = "sha512-yfXoDcSPHez2+SRskTX1z4gBAxYCg0yqnv0HRiNYAxiuopvo67KLzgktXBQkC7RizMqWlfkghRLzBiThZD8Diw==";
+        };
+        _bcEGDcCT = {
+            "id" = "bcEGDcCT";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.11-fabric.jar";
+            "hash" = "sha512-+Er9HlnT9utm2XM3mjghXLNOw0KlZ5AfDhzOzLvEwZ5xzaSZWnumfOHuyH81ThWTRBgYQQSvfsVrVlFQxvmVEg==";
+        };
+        _ofLQ3xAf = {
+            "id" = "ofLQ3xAf";
+            "file" = "i-want-a-better-font-1.4.2-mc1.21.11-neoforge.jar";
+            "hash" = "sha512-qi0nqPcvErJ8gxoSrpzQFWC30GacgtYef7E5+H9Tvij8sxJMS54Godf+oJ54toja2d/W06l0WTMDQFqPiZgh7A==";
+        };
+        _M2BoGoYi = {
+            "id" = "M2BoGoYi";
+            "file" = "i-want-a-better-font-1.4.2-mc26.1-fabric.jar";
+            "hash" = "sha512-EV9Xa5/6aD1gWNkxOrsmdyOAkG+cCMHLBGL0RrtXkrKaRMLOFIsZPGgL7K6K1NegIKbqqhuUleh0LbhFCEwS6g==";
+        };
+        _Rg6jmrY6 = {
+            "id" = "Rg6jmrY6";
+            "file" = "i-want-a-better-font-1.4.2-mc26.1.2-fabric.jar";
+            "hash" = "sha512-x5d1Kgtu5SxupkMZK2jDTK/UteBT3OSRMCY233MgV4vnmm8Lw9ZRqOfSDWsmM9xds3VkdHYyEhdrI98Ru3ApEQ==";
+        };
+        _9RfxnSmo = {
+            "id" = "9RfxnSmo";
+            "file" = "i-want-a-better-font-1.4.2-mc26.1.2-neoforge.jar";
+            "hash" = "sha512-p/7NstbQe9So2jRuJhMfTvZhWw+xk91rheaXCJ0FuWBCFTgbds8gI9eUNDKrKvqqZLp1plTTbEQJUoGHWKsKJQ==";
+        };
+        _EvRagppM = {
+            "id" = "EvRagppM";
+            "file" = "i-want-a-better-font-1.4.2-mc26.2-neoforge.jar";
+            "hash" = "sha512-XYSDbNFzt3WMVVnQB6fHkiKWcsiji4TR+epsPNSAVBDPRFkbDVdOwhA18CEXo031eAF07zMl3+oZtunu7EISwA==";
+        };
+        _clB1gaBb = {
+            "id" = "clB1gaBb";
+            "file" = "i-want-a-better-font-1.4.2-mc26.3-fabric.jar";
+            "hash" = "sha512-gV7hNG4V4Zlt/fuzJeK5o7/aZu+cv7Rg12BOxZCR5HJwzKo0wX1KGgJ7KyPMFgquUj6+gygsQhyw7ErI0lvf1Q==";
+        };
+        _DVENIGf5 = {
+            "id" = "DVENIGf5";
+            "file" = "i-want-a-better-font-1.4.2-mc26.3-neoforge.jar";
+            "hash" = "sha512-gPu9XN4Fd5ePeJWu+hmdRvFGgt9cJTEOUb9trwLrhqyfBBI4Q8N4LXyQjlErdesW1VadWKisFBMu4xJ2ohiLcw==";
+        };
     in {
         "TJh39Ke7" = _TJh39Ke7;
         "NoowWGmC" = _NoowWGmC;
@@ -656,48 +816,81 @@ let
         "NMhHE3H6" = _NMhHE3H6;
         "5wp3XPh0" = _5wp3XPh0;
         "cEVGrkFB" = _cEVGrkFB;
-        "fabric-1.21.1" = _aqPvwby7;
-        "fabric-1.21.2" = _V1kHkRH8;
-        "fabric-1.21.3" = _HGlxyGCh;
-        "fabric-1.21.4" = _wT1C4KBF;
-        "fabric-1.21.5" = _Y0WwdRB9;
-        "fabric-1.21.6" = _BB6Ynwgb;
-        "fabric-1.21.7" = _BgCK8FDg;
-        "fabric-1.21.8" = _XSS07bzp;
-        "fabric-1.21.9" = _wFF7b6F9;
-        "fabric-1.21.10" = _cOM4lOg1;
-        "fabric-1.21.11" = _IwzZ5jpO;
-        "fabric-26.1" = _1YuGPBVX;
-        "fabric-26.1.1" = _1YuGPBVX;
-        "fabric-26.1.2" = _ME9hkvoP;
-        "fabric-26.2" = _kbdSMUpZ;
-        "fabric-1.20.1" = _NCNQr4UH;
-        "fabric-26.3" = _5wp3XPh0;
-        "neoforge-1.21.1" = _NKHVnyxJ;
-        "neoforge-1.21.2" = _WIDEJrfh;
-        "neoforge-1.21.3" = _55Ka4V5H;
-        "neoforge-1.21.4" = _4PY5sKk6;
-        "neoforge-1.21.5" = _u2syF019;
-        "neoforge-1.21.6" = _FGUL0akY;
-        "neoforge-1.21.7" = _MowPH7OB;
-        "neoforge-1.21.8" = _xFSHGJBu;
-        "neoforge-1.21.9" = _2DtmfISO;
-        "neoforge-1.21.10" = _5fObhFKZ;
-        "neoforge-1.21.11" = _5JqFz7iI;
+        "dvDrnY2r" = _dvDrnY2r;
+        "EmwwPohB" = _EmwwPohB;
+        "BkYySo2S" = _BkYySo2S;
+        "PJXDDhQY" = _PJXDDhQY;
+        "bta5e2Yp" = _bta5e2Yp;
+        "C1Vf20IX" = _C1Vf20IX;
+        "MEimsov5" = _MEimsov5;
+        "wFpd164q" = _wFpd164q;
+        "aMjATALD" = _aMjATALD;
+        "nhhbUDwF" = _nhhbUDwF;
+        "z2dgRqRR" = _z2dgRqRR;
+        "duJUBc4e" = _duJUBc4e;
+        "Br3VyYpe" = _Br3VyYpe;
+        "mxI4KhmX" = _mxI4KhmX;
+        "vfhrz7HC" = _vfhrz7HC;
+        "L0feRwJo" = _L0feRwJo;
+        "fIxe5wyM" = _fIxe5wyM;
+        "744MsAYz" = _744MsAYz;
+        "akqikXWH" = _akqikXWH;
+        "h09f3uHm" = _h09f3uHm;
+        "opWHltDB" = _opWHltDB;
+        "3L74GVcI" = _3L74GVcI;
+        "XDqxOt6p" = _XDqxOt6p;
+        "CN2oTsc0" = _CN2oTsc0;
+        "bcEGDcCT" = _bcEGDcCT;
+        "ofLQ3xAf" = _ofLQ3xAf;
+        "M2BoGoYi" = _M2BoGoYi;
+        "Rg6jmrY6" = _Rg6jmrY6;
+        "9RfxnSmo" = _9RfxnSmo;
+        "EvRagppM" = _EvRagppM;
+        "clB1gaBb" = _clB1gaBb;
+        "DVENIGf5" = _DVENIGf5;
+        "fabric-1.21.1" = _bta5e2Yp;
+        "fabric-1.21.2" = _MEimsov5;
+        "fabric-1.21.3" = _aMjATALD;
+        "fabric-1.21.4" = _z2dgRqRR;
+        "fabric-1.21.5" = _Br3VyYpe;
+        "fabric-1.21.6" = _vfhrz7HC;
+        "fabric-1.21.7" = _fIxe5wyM;
+        "fabric-1.21.8" = _akqikXWH;
+        "fabric-1.21.9" = _opWHltDB;
+        "fabric-1.21.10" = _XDqxOt6p;
+        "fabric-1.21.11" = _bcEGDcCT;
+        "fabric-26.1" = _M2BoGoYi;
+        "fabric-26.1.1" = _M2BoGoYi;
+        "fabric-26.1.2" = _Rg6jmrY6;
+        "fabric-26.2" = _dvDrnY2r;
+        "fabric-1.20.1" = _EmwwPohB;
+        "fabric-26.3" = _clB1gaBb;
+        "neoforge-1.21.1" = _C1Vf20IX;
+        "neoforge-1.21.2" = _wFpd164q;
+        "neoforge-1.21.3" = _nhhbUDwF;
+        "neoforge-1.21.4" = _duJUBc4e;
+        "neoforge-1.21.5" = _mxI4KhmX;
+        "neoforge-1.21.6" = _L0feRwJo;
+        "neoforge-1.21.7" = _744MsAYz;
+        "neoforge-1.21.8" = _h09f3uHm;
+        "neoforge-1.21.9" = _3L74GVcI;
+        "neoforge-1.21.10" = _CN2oTsc0;
+        "neoforge-1.21.11" = _ofLQ3xAf;
         "neoforge-26.1" = _27uW73AP;
         "neoforge-26.1.1" = _27uW73AP;
-        "neoforge-26.1.2" = _97xZu2Cx;
-        "neoforge-26.2" = _NMhHE3H6;
-        "neoforge-1.20.1" = _uYdu3Q4A;
-        "neoforge-26.3" = _cEVGrkFB;
-        "forge-1.20.1" = _rNqvxKef;
+        "neoforge-26.1.2" = _9RfxnSmo;
+        "neoforge-26.2" = _EvRagppM;
+        "neoforge-1.20.1" = _BkYySo2S;
+        "neoforge-26.3" = _DVENIGf5;
+        "forge-1.20.1" = _PJXDDhQY;
         "pkg-1.0.0" = _NoowWGmC;
         "pkg-1.2.0" = _GekNKUKT;
         "pkg-1.3.0" = _wXSP2KzS;
         "pkg-1.3.1" = _onWrT0uB;
         "pkg-1.4.0" = _Uw2Fa5WH;
         "pkg-1.4.1" = _cEVGrkFB;
-        "default" = _cEVGrkFB;
+        "pkg-1.4.2" = _DVENIGf5;
+        "default" = _DVENIGf5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-google-font";

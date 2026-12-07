@@ -456,6 +456,11 @@ let
             "file" = "BlueIceServerTweaks-2.5.2+26.4.jar";
             "hash" = "sha512-0kTYacIfaMFpRqWGgWf8TjsHxdnp5H9luTGwBNlSnPH+jCKvxta/+Jo0RYZFRn73lWscqZpedGVNqDyj3TUyZg==";
         };
+        _7yxWHDRl = {
+            "id" = "7yxWHDRl";
+            "file" = "BlueIceServerTweaks-2.5.3+26.4.jar";
+            "hash" = "sha512-ZqG3e6dm+EFYQrvrwhgv8UUYojnh6DNE9rJAw8PJB5qBlFAjTKo6V6/e/8tWwBY7F2XoK7J67cV9Sh8UtJalmQ==";
+        };
     in {
         "aHM8hn3N" = _aHM8hn3N;
         "92TaeHIM" = _92TaeHIM;
@@ -548,6 +553,7 @@ let
         "C8CZxQbK" = _C8CZxQbK;
         "eQF8ykpF" = _eQF8ykpF;
         "ReRTyl8c" = _ReRTyl8c;
+        "7yxWHDRl" = _7yxWHDRl;
         "fabric-1.20" = _aHM8hn3N;
         "fabric-1.20.1" = _gVV7OVql;
         "fabric-1.21.1" = _hHOIYGZn;
@@ -559,10 +565,10 @@ let
         "fabric-26.3-pre-2" = _vNXfwNIA;
         "fabric-26.3-rc-2" = _Ma7PHFGU;
         "fabric-26.3" = _OCEAGIFW;
-        "fabric-26.4-pre-2" = _ReRTyl8c;
-        "fabric-26.4-pre-1" = _ReRTyl8c;
-        "fabric-26.4-rc-1" = _ReRTyl8c;
-        "fabric-26.4-pre-3" = _ReRTyl8c;
+        "fabric-26.4-pre-2" = _7yxWHDRl;
+        "fabric-26.4-pre-1" = _7yxWHDRl;
+        "fabric-26.4-rc-1" = _7yxWHDRl;
+        "fabric-26.4-pre-3" = _7yxWHDRl;
         "quilt-1.20" = _aHM8hn3N;
         "quilt-1.20.1" = _aHM8hn3N;
         "forge-1.20" = _92TaeHIM;
@@ -626,7 +632,8 @@ let
         "pkg-2.5.0+26.4" = _C8CZxQbK;
         "pkg-2.5.1+26.4" = _eQF8ykpF;
         "pkg-2.5.2+26.4" = _ReRTyl8c;
-        "default" = _ReRTyl8c;
+        "pkg-2.5.3+26.4" = _7yxWHDRl;
+        "default" = _7yxWHDRl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blueice-server-tweaks";

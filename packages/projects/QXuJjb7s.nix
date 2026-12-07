@@ -361,6 +361,16 @@ let
             "file" = "Herobrine Companion-1.20.1-forge-0.52.jar";
             "hash" = "sha512-5c1oKcdXWfU3FIOTBRPgjjewoH1V1pU4vQseEAuN3VShU/dJU9NzJicnRnmL4YY4c3JadySFnr3Hh7y770kA5Q==";
         };
+        _ChlhfaBm = {
+            "id" = "ChlhfaBm";
+            "file" = "Herobrine Companion-1.20.1-forge-0.55.jar";
+            "hash" = "sha512-PkoyzGk0NNWBOlpZT6zQEWIAr7aqBlv0l4d1KOTQNmaH9E78jHi0GvmieACO+iTts5y6bERREuQ3fVmMYsW1QA==";
+        };
+        _K29vs3YS = {
+            "id" = "K29vs3YS";
+            "file" = "Herobrine Companion-0.55-1.21.1-neoforge.jar";
+            "hash" = "sha512-+Hu1XsSkCsqjB7TAl5MM4QPRIr5QaUwCtb3zLdHu7wpEAbMcZoEmGoVvbJl7qBOvqpIyzJpQYYegF88YhLKCxg==";
+        };
     in {
         "Yj0Z2aOU" = _Yj0Z2aOU;
         "wnDTa9yN" = _wnDTa9yN;
@@ -434,8 +444,10 @@ let
         "nBb5gw1g" = _nBb5gw1g;
         "WjPvCeta" = _WjPvCeta;
         "gwf8VqgI" = _gwf8VqgI;
-        "forge-1.20.1" = _gwf8VqgI;
-        "neoforge-1.21.1" = _WjPvCeta;
+        "ChlhfaBm" = _ChlhfaBm;
+        "K29vs3YS" = _K29vs3YS;
+        "forge-1.20.1" = _ChlhfaBm;
+        "neoforge-1.21.1" = _K29vs3YS;
         "pkg-0.11" = _wnDTa9yN;
         "pkg-0.111" = _Q6HINZqQ;
         "pkg-0.12" = _aUH6jjdq;
@@ -475,7 +487,8 @@ let
         "pkg-0.41" = _lEDs76Ys;
         "pkg-0.5" = _nBb5gw1g;
         "pkg-0.52" = _gwf8VqgI;
-        "default" = _gwf8VqgI;
+        "pkg-0.55" = _K29vs3YS;
+        "default" = _K29vs3YS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "herobrine_companion";

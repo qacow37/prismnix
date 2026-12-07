@@ -491,6 +491,26 @@ let
             "file" = "Steam_Rails-1.7.3+forge-mc1.20.1.jar";
             "hash" = "sha512-xGvV5I5kkUQzFX6MuS9WedNAf8bj47QKGkGwQ++m8youucSGMTNY6S+eTPFpcQqxYbv6hqJ2Ovyt/ztukgIRdQ==";
         };
+        _qiviEsd2 = {
+            "id" = "qiviEsd2";
+            "file" = "Steam_Rails-1.7.4-beta+fabric-mc1.20.1.jar";
+            "hash" = "sha512-aiMTO7ua+uodnp+wRSntIQIS9Mq32j8bosP1Z92+s2IrbNjNhBPeMJMLt80ppP7ogddqI8GsSzD3l5At5VbHNg==";
+        };
+        _f1qqv2gc = {
+            "id" = "f1qqv2gc";
+            "file" = "Steam_Rails-1.7.4+fabric-mc1.20.1.jar";
+            "hash" = "sha512-tSm9Bj0n+KwEbOuiiR7Ah3Oy8CQDUNXYovI82RQc1W+6PjgGcAUVqKjYM1viDzTlPfCqeKdJIQ4RedGON3Y2qA==";
+        };
+        _sWuWpSM1 = {
+            "id" = "sWuWpSM1";
+            "file" = "Steam_Rails-1.7.4+forge-mc1.20.1.jar";
+            "hash" = "sha512-rD5hmi+40KcKm276SM7mISxkKvv6MnGtV3ovRkJ9EJ/aMCX08ra+gYSBcG7k4Qdty8yP5+UIPgaljxjuUp3jNA==";
+        };
+        _1rO7LsFK = {
+            "id" = "1rO7LsFK";
+            "file" = "Steam_Rails-1.7.4-beta+forge-mc1.20.1.jar";
+            "hash" = "sha512-clJLJ5ycpC8ziGTBXU0d3Qyx3dtnSHulsmr9mwaSpC6E7wdIh0QRNaQWc0aumP3N565fF/wEf18jtPs/zs0+RA==";
+        };
     in {
         "BBbN1SjT" = _BBbN1SjT;
         "xBnBLkOZ" = _xBnBLkOZ;
@@ -590,15 +610,19 @@ let
         "x7xYkvNE" = _x7xYkvNE;
         "eUas7aWK" = _eUas7aWK;
         "7Uk6lWkU" = _7Uk6lWkU;
+        "qiviEsd2" = _qiviEsd2;
+        "f1qqv2gc" = _f1qqv2gc;
+        "sWuWpSM1" = _sWuWpSM1;
+        "1rO7LsFK" = _1rO7LsFK;
         "forge-1.18.2" = _jeWNqcnM;
         "forge-1.19.2" = _AYmDx1OW;
-        "forge-1.20.1" = _7Uk6lWkU;
+        "forge-1.20.1" = _1rO7LsFK;
         "fabric-1.18.2" = _9bvNSNFf;
         "fabric-1.19.2" = _2UUvBSK9;
-        "fabric-1.20.1" = _eUas7aWK;
+        "fabric-1.20.1" = _f1qqv2gc;
         "quilt-1.19.2" = _2UUvBSK9;
-        "quilt-1.20.1" = _eUas7aWK;
-        "neoforge-1.20.1" = _7Uk6lWkU;
+        "quilt-1.20.1" = _f1qqv2gc;
+        "neoforge-1.20.1" = _1rO7LsFK;
         "neoforge-1.19.2" = _AYmDx1OW;
         "pkg-1.2.6-forge" = _LGgjOqmU;
         "pkg-1.2.6-fabric" = _VXh9CeGE;
@@ -695,7 +719,11 @@ let
         "pkg-1.7.3-beta+forge-mc1.20.1" = _x7xYkvNE;
         "pkg-1.7.3+fabric-mc1.20.1" = _eUas7aWK;
         "pkg-1.7.3+forge-mc1.20.1" = _7Uk6lWkU;
-        "default" = _7Uk6lWkU;
+        "pkg-1.7.4-beta+fabric-mc1.20.1" = _qiviEsd2;
+        "pkg-1.7.4+fabric-mc1.20.1" = _f1qqv2gc;
+        "pkg-1.7.4+forge-mc1.20.1" = _sWuWpSM1;
+        "pkg-1.7.4-beta+forge-mc1.20.1" = _1rO7LsFK;
+        "default" = _1rO7LsFK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-steam-n-rails";

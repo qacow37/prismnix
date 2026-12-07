@@ -46,6 +46,21 @@ let
             "file" = "Atmospheric Biomes.zip";
             "hash" = "sha512-HxMQOApmLSDC/KMewKbEntxFx8//GEsYBknAsX3pdtk4D2ssMnEazENzm+PJ3Lv1WC/fuwUrZkIeEEBNrmcbuA==";
         };
+        _hda7o92C = {
+            "id" = "hda7o92C";
+            "file" = "Atmospheric Biomes.zip";
+            "hash" = "sha512-fgH92XCzHVee+2KpW6iBNYsbE06LH6C5eWHfYbK4hP2El9qmDYisc4Q/Xrl1su/QIOwoiJ4eZeSm7xs1dCZ8bg==";
+        };
+        _k7MeKkGF = {
+            "id" = "k7MeKkGF";
+            "file" = "Atmospheric Biomes.zip";
+            "hash" = "sha512-bfPHJnn9dD5xYXjeNI8EFfdYmX7DvBa7otEza5Hh3WpBQ2R8J698fDWgnG2xMfz0IHyF+Rg8RUJfNhpdYvp2wA==";
+        };
+        _9kVZkolS = {
+            "id" = "9kVZkolS";
+            "file" = "Atmospheric Biomes.zip";
+            "hash" = "sha512-LkPTSXvjNJFN5uPN1VNH8YbuIiRFRVeDo3Pv0LLrYvN7SawFcgUDeL7mazKmeCnTfyTAG7RAxGEEB12PWab9cQ==";
+        };
     in {
         "nvLXWSx8" = _nvLXWSx8;
         "cMZ8mye0" = _cMZ8mye0;
@@ -56,10 +71,13 @@ let
         "Z7OEWbFj" = _Z7OEWbFj;
         "R77e9HVm" = _R77e9HVm;
         "OKJh54vl" = _OKJh54vl;
+        "hda7o92C" = _hda7o92C;
+        "k7MeKkGF" = _k7MeKkGF;
+        "9kVZkolS" = _9kVZkolS;
         "minecraft-1.21.11" = _k2Z5DZBj;
-        "minecraft-26.1.2" = _qAqi2nw0;
-        "minecraft-26.2" = _Z7OEWbFj;
-        "minecraft-26.3" = _OKJh54vl;
+        "minecraft-26.1.2" = _hda7o92C;
+        "minecraft-26.2" = _k7MeKkGF;
+        "minecraft-26.3" = _9kVZkolS;
         "pkg-Atmospheric-biomes-alpha-1.0" = _nvLXWSx8;
         "pkg-Atmospheric-biomes-alpha-2.0" = _cMZ8mye0;
         "pkg-Atmospheric-biomes-alpha-2.0.1" = _QQn4E2EE;
@@ -69,7 +87,10 @@ let
         "pkg-Atmospheric-Biomes-beta-1.0.2" = _Z7OEWbFj;
         "pkg-Atmospheric-Biomes-beta-1.0.3" = _R77e9HVm;
         "pkg-Atmospheric-Biomes-beta-1.1.3" = _OKJh54vl;
-        "default" = _OKJh54vl;
+        "pkg-Beta-2.0-26.1.2" = _hda7o92C;
+        "pkg-Beta-2.0-26.2" = _k7MeKkGF;
+        "pkg-Beta-2.0-26.3" = _9kVZkolS;
+        "default" = _9kVZkolS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "atmospheric-biomes";

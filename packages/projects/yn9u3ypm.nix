@@ -396,6 +396,11 @@ let
             "file" = "graves-3.13.0+26.3.jar";
             "hash" = "sha512-Ch6L+I1m8Lpc/fPXVEtz03Pyg8C3Xdtif7iEGCXliveSX26z6KpDfzc5dxOW5LMiBxklAAYnYbzax+/MP/XMAw==";
         };
+        _swigxPSl = {
+            "id" = "swigxPSl";
+            "file" = "graves-3.14.0+26.4.jar";
+            "hash" = "sha512-Fhet/fLkEbibWphxHDVfnaYisu0ZPF0/0P4TYCP6gn3bBUGwkPxIfJI5sSrEj9yOIDXDKDLXgp+V6bqP9+2Lyg==";
+        };
     in {
         "o5dpuQKw" = _o5dpuQKw;
         "nQJ9Oj7x" = _nQJ9Oj7x;
@@ -476,6 +481,7 @@ let
         "hI8eYRJ3" = _hI8eYRJ3;
         "BZfhXd0q" = _BZfhXd0q;
         "r9hY06vQ" = _r9hY06vQ;
+        "swigxPSl" = _swigxPSl;
         "fabric-1.17" = _KSslMTDO;
         "fabric-1.17.1" = _xTU1wu1n;
         "fabric-1.18-rc1" = _AQcQmHuq;
@@ -526,6 +532,7 @@ let
         "fabric-26.2" = _BZfhXd0q;
         "fabric-26.3-rc-1" = _r9hY06vQ;
         "fabric-26.3" = _r9hY06vQ;
+        "fabric-26.4-rc-1" = _swigxPSl;
         "quilt-1.18.2" = _mSmmm4Bh;
         "quilt-1.19-rc2" = _mCPBb32D;
         "quilt-1.19" = _twVj4ohW;
@@ -627,7 +634,8 @@ let
         "pkg-3.11.1+26.1.2" = _hI8eYRJ3;
         "pkg-3.12.0+26.2" = _BZfhXd0q;
         "pkg-3.13.0+26.3" = _r9hY06vQ;
-        "default" = _r9hY06vQ;
+        "pkg-3.14.0+26.4" = _swigxPSl;
+        "default" = _swigxPSl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "universal-graves";

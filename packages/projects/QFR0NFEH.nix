@@ -31,6 +31,11 @@ let
             "file" = "the_beyond-1.0.1.jar";
             "hash" = "sha512-pe9FV2God0FHY/eRpP+73d3iK/Gb/6X0wVo1+0sVHHiFiUU8YwpiZAWu+F3+y1wqvrH9rH6fJnMHWzGqrMGmxg==";
         };
+        _95uJ5nid = {
+            "id" = "95uJ5nid";
+            "file" = "the_beyond-1.0.2.jar";
+            "hash" = "sha512-71atipYyKxQuNNfNNExECst/E2yDiCSJ+TOUOMzBCLZCx89SG8B6+wNPgUXMBSxzNsSfP4HXMx7K0ahbVzqTXg==";
+        };
     in {
         "fjgoZ3ti" = _fjgoZ3ti;
         "dulmktgZ" = _dulmktgZ;
@@ -38,14 +43,16 @@ let
         "AxM8UD5v" = _AxM8UD5v;
         "RwrA0IJe" = _RwrA0IJe;
         "aBH0IbX3" = _aBH0IbX3;
-        "neoforge-1.21.1" = _aBH0IbX3;
+        "95uJ5nid" = _95uJ5nid;
+        "neoforge-1.21.1" = _95uJ5nid;
         "pkg-0.1.0" = _fjgoZ3ti;
         "pkg-0.0.3-InDev" = _dulmktgZ;
         "pkg-0.0.4-InDev" = _mCOIl8bE;
         "pkg-0.0.5-InDev" = _AxM8UD5v;
         "pkg-1.0.0" = _RwrA0IJe;
         "pkg-1.0.1" = _aBH0IbX3;
-        "default" = _aBH0IbX3;
+        "pkg-1.0.2" = _95uJ5nid;
+        "default" = _95uJ5nid;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-beyond";

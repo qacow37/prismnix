@@ -881,6 +881,36 @@ let
             "file" = "HexOverpowered-forge-1.20.1-0.12.3.jar";
             "hash" = "sha512-uEE4paQA+0vfgQE5aCPS4heJFCidDuwe1gcTrUZ/jWJxY7FMAQ8EISemb1FNQihH5vLppAvhhRrhV/bA6hlwsA==";
         };
+        _wmrsjdS3 = {
+            "id" = "wmrsjdS3";
+            "file" = "HexOverpowered-fabric-1.21.1-0.12.4.pre68.jar";
+            "hash" = "sha512-AlKWUbzcK9dyJ1CZ+AGQSAGUiViYg3jES5/DEco/pJy7A7XGjUA9oYlNv4Y0YNEkHgfsQygu1nx5HSRlk+CYyg==";
+        };
+        _4zAVQg7Q = {
+            "id" = "4zAVQg7Q";
+            "file" = "HexOverpowered-neoforge-1.21.1-0.12.4.pre68.jar";
+            "hash" = "sha512-I+O/q1WeMS7yPmPI6KXzo4y6NBY/NJrGC+8HgjWayaHWh38rxROZ66n2iq6UJaW2N+jNCqSGEw9qn1W58VbhAg==";
+        };
+        _kCyKa1vj = {
+            "id" = "kCyKa1vj";
+            "file" = "HexOverpowered-fabric-1.20.1-0.12.4.jar";
+            "hash" = "sha512-9/y4SB68HQqQyeTUl+YAP07ZK3qrR6aLPIQ6fEATbsWg24USXsB+RTit1BiT7KZhrw16h3wTPFxZDIqQPRN5OA==";
+        };
+        _lBBszSYr = {
+            "id" = "lBBszSYr";
+            "file" = "HexOverpowered-forge-1.20.1-0.12.4.jar";
+            "hash" = "sha512-ENQMrQLKwg4ohC8CohD1dzk3C8oz6uw+a8tKDSQyH8MvyL/cmmRLDKYsAfXZ/HXCS30WzH849SzR2GLeGS6euQ==";
+        };
+        _Awuxtw73 = {
+            "id" = "Awuxtw73";
+            "file" = "HexOverpowered-fabric-1.19.2-0.12.4.jar";
+            "hash" = "sha512-oN72arQgRlBRpOATimyciwAFGyxrq2bzGmQsxpB/n+g7Obtaa7ivxbvycFz8bGim/P7H+Te0BuVjaoc/gu/Mhg==";
+        };
+        _awEOc2Vh = {
+            "id" = "awEOc2Vh";
+            "file" = "HexOverpowered-forge-1.19.2-0.12.4.jar";
+            "hash" = "sha512-YjjZpU/vdQmAxqMuBOgOXGqM5ptd9c80j/dSF+qs8IeQyZz0gHmvLr+G2H5Ffm+lemuT7P1Rr2Ywx4Y7z1G7TA==";
+        };
     in {
         "8li3CR6M" = _8li3CR6M;
         "dzen4jXT" = _dzen4jXT;
@@ -1058,12 +1088,18 @@ let
         "Hm3DhE1B" = _Hm3DhE1B;
         "vqOx7BZ7" = _vqOx7BZ7;
         "a03UP1Ax" = _a03UP1Ax;
-        "forge-1.20.1" = _a03UP1Ax;
-        "forge-1.19.2" = _vqOx7BZ7;
-        "fabric-1.20.1" = _Hm3DhE1B;
-        "fabric-1.19.2" = _k7WUeIU4;
-        "fabric-1.21.1" = _MVwyVUat;
-        "neoforge-1.21.1" = _DeqfZ9AQ;
+        "wmrsjdS3" = _wmrsjdS3;
+        "4zAVQg7Q" = _4zAVQg7Q;
+        "kCyKa1vj" = _kCyKa1vj;
+        "lBBszSYr" = _lBBszSYr;
+        "Awuxtw73" = _Awuxtw73;
+        "awEOc2Vh" = _awEOc2Vh;
+        "forge-1.20.1" = _lBBszSYr;
+        "forge-1.19.2" = _awEOc2Vh;
+        "fabric-1.20.1" = _kCyKa1vj;
+        "fabric-1.19.2" = _Awuxtw73;
+        "fabric-1.21.1" = _wmrsjdS3;
+        "neoforge-1.21.1" = _4zAVQg7Q;
         "pkg-1.20.1-0.5" = _8li3CR6M;
         "pkg-1.20.1-0.5.1" = _VQlRi2xN;
         "pkg-1.20.1-0.5.2" = _K1IbaBS0;
@@ -1150,7 +1186,10 @@ let
         "pkg-1.21.1-0.12.3.pre64" = _DeqfZ9AQ;
         "pkg-1.19.2-0.12.3" = _vqOx7BZ7;
         "pkg-1.20.1-0.12.3" = _a03UP1Ax;
-        "default" = _a03UP1Ax;
+        "pkg-1.21.1-0.12.4.pre68" = _4zAVQg7Q;
+        "pkg-1.20.1-0.12.4" = _lBBszSYr;
+        "pkg-1.19.2-0.12.4" = _awEOc2Vh;
+        "default" = _awEOc2Vh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hexoverpowered";

@@ -86,6 +86,26 @@ let
             "file" = "retrocommands-0.7.5-babric.jar";
             "hash" = "sha512-TxD1NNkcagMKm7un8OP91jqg9AfbD7Bi1u0jHS50ABKBy2GrU5bQC1B8UilLr//r6ceNkITITsHCGSRlqIuJOA==";
         };
+        _Ren5B66R = {
+            "id" = "Ren5B66R";
+            "file" = "retrocommands-0.8.0.jar";
+            "hash" = "sha512-UDOqapbHM61HOmgHImSI3eO+3HKHC4R8+6a3+abcaLRv6ndb2AJrGzp1iRrzq3GuGqw62XBR8fBBBtOVUnPkfg==";
+        };
+        _Rc4HjOw3 = {
+            "id" = "Rc4HjOw3";
+            "file" = "retrocommands-0.8.0-babric.jar";
+            "hash" = "sha512-ZT7mfGuhaIH31myFjOaBzRMEfMr7UVHfAU8IPG83IIi375Wx1bpHQgGjc/hdKAB+ovYa/ESDeX8cId852KoJ5A==";
+        };
+        _vhMSMSFT = {
+            "id" = "vhMSMSFT";
+            "file" = "retrocommands-0.8.1.jar";
+            "hash" = "sha512-GrxVFbXyJrDGJaktVisu/LqhncVcnviyJRlvkGR+U1BjbZcpefSV5vT9RsjdiLFuyO4A8dVXtRXpni9BusflNA==";
+        };
+        _QHuSTnlE = {
+            "id" = "QHuSTnlE";
+            "file" = "retrocommands-0.8.1-babric.jar";
+            "hash" = "sha512-S3fnduhpiYIjRhEFa3I2ZHendXf+3ZOKL8a8GuScPzdaZc8+HgZQJCne3DzouEhYYhGBb/lFeyyyn2O9ra0LPA==";
+        };
     in {
         "DBoVsmTl" = _DBoVsmTl;
         "OVJzJkpC" = _OVJzJkpC;
@@ -104,9 +124,13 @@ let
         "t69ygHC8" = _t69ygHC8;
         "MwJWQ1yw" = _MwJWQ1yw;
         "SnMFQeIQ" = _SnMFQeIQ;
-        "babric-b1.7.3" = _SnMFQeIQ;
+        "Ren5B66R" = _Ren5B66R;
+        "Rc4HjOw3" = _Rc4HjOw3;
+        "vhMSMSFT" = _vhMSMSFT;
+        "QHuSTnlE" = _QHuSTnlE;
+        "babric-b1.7.3" = _QHuSTnlE;
         "fabric-b1.7.3" = _6THYblPw;
-        "ornithe-b1.7.3" = _MwJWQ1yw;
+        "ornithe-b1.7.3" = _vhMSMSFT;
         "pkg-0.4.3+mojangfix-fix" = _DBoVsmTl;
         "pkg-0.4.4" = _OVJzJkpC;
         "pkg-0.4.5" = _d78o9Ju7;
@@ -124,7 +148,11 @@ let
         "pkg-0.7.4+babric" = _t69ygHC8;
         "pkg-0.7.5" = _MwJWQ1yw;
         "pkg-0.7.5+babric" = _SnMFQeIQ;
-        "default" = _SnMFQeIQ;
+        "pkg-0.8.0" = _Ren5B66R;
+        "pkg-0.8.0+babric" = _Rc4HjOw3;
+        "pkg-0.8.1" = _vhMSMSFT;
+        "pkg-0.8.1+babric" = _QHuSTnlE;
+        "default" = _QHuSTnlE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "retrocommands";

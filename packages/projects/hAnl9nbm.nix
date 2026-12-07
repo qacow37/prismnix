@@ -451,6 +451,26 @@ let
             "file" = "knightlib-fabric-1.20.1-2.1.0.jar";
             "hash" = "sha512-ftTWGUo2UDOJJ/3V22hE7Rf83EButQBP6dUyRmXPIMK/ld7A04qfVeZuDakQGhYdDL9NPgHLiy4sSc38MnH0Zw==";
         };
+        _KxpfJFWA = {
+            "id" = "KxpfJFWA";
+            "file" = "knightlib-forge-1.20.1-2.1.1.jar";
+            "hash" = "sha512-Bfto3MVyDEDlu1qumEJ1sUnG8MWesz5d9G5jq1zxnkzyR2SLRk8WS2HMK+qq4WZDX9KqZwcQ1ymh/3ON9UKWzQ==";
+        };
+        _A8vr7SB1 = {
+            "id" = "A8vr7SB1";
+            "file" = "knightlib-fabric-1.20.1-2.1.1.jar";
+            "hash" = "sha512-aOFmBQyo36BMa4rJJZ2NoYhqldnxtHR5jhMVGV5HvMLA7cDoSzjSrngOBCKNPermtX7omFdVcm87j7+xlYqyhA==";
+        };
+        _80yGpwqE = {
+            "id" = "80yGpwqE";
+            "file" = "knightlib-fabric-1.21.1-2.1.1.jar";
+            "hash" = "sha512-RhG5aBofETtBNajiDlYb5ScDh00xAzc1LdwZY7istmrFrdyigdmH5zr5QqFekq5ezl8267rm+OGNTs2JmhoFRg==";
+        };
+        _xeWvVUMC = {
+            "id" = "xeWvVUMC";
+            "file" = "knightlib-neoforge-1.21.1-2.1.1.jar";
+            "hash" = "sha512-xaeNN0E3w6FNlzipORjE81tUzgd+MTTKFdLuW/ZK4jBUeUFXszbwAjLFJtaO4uNxQ7qBzHp3D7hUNh5knt8cRQ==";
+        };
     in {
         "W8bHDng7" = _W8bHDng7;
         "YVT7MSxL" = _YVT7MSxL;
@@ -542,19 +562,23 @@ let
         "LAKm6ouZ" = _LAKm6ouZ;
         "ugiKkKTH" = _ugiKkKTH;
         "8L4IIpZU" = _8L4IIpZU;
-        "forge-1.20" = _ugiKkKTH;
-        "forge-1.20.1" = _ugiKkKTH;
+        "KxpfJFWA" = _KxpfJFWA;
+        "A8vr7SB1" = _A8vr7SB1;
+        "80yGpwqE" = _80yGpwqE;
+        "xeWvVUMC" = _xeWvVUMC;
+        "forge-1.20" = _KxpfJFWA;
+        "forge-1.20.1" = _KxpfJFWA;
         "forge-1.19" = _2JLYb0nV;
         "forge-1.19.1" = _2JLYb0nV;
         "forge-1.19.2" = _2JLYb0nV;
         "forge-1.21" = _sRUlGLjn;
         "forge-1.21.1" = _sRUlGLjn;
-        "fabric-1.20" = _8L4IIpZU;
-        "fabric-1.20.1" = _8L4IIpZU;
-        "fabric-1.21" = _R72gZKuH;
-        "fabric-1.21.1" = _R72gZKuH;
-        "neoforge-1.21" = _LAKm6ouZ;
-        "neoforge-1.21.1" = _LAKm6ouZ;
+        "fabric-1.20" = _A8vr7SB1;
+        "fabric-1.20.1" = _A8vr7SB1;
+        "fabric-1.21" = _80yGpwqE;
+        "fabric-1.21.1" = _80yGpwqE;
+        "neoforge-1.21" = _xeWvVUMC;
+        "neoforge-1.21.1" = _xeWvVUMC;
         "pkg-1.0.0" = _Bubqizz2;
         "pkg-1.0.2" = _GJsGVNDo;
         "pkg-1.0.1" = _4fls1iwl;
@@ -583,7 +607,8 @@ let
         "pkg-2.0.4" = _8Lb3nNX5;
         "pkg-2.0.5" = _S2thfur8;
         "pkg-2.1.0" = _8L4IIpZU;
-        "default" = _8L4IIpZU;
+        "pkg-2.1.1" = _xeWvVUMC;
+        "default" = _xeWvVUMC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "knight-lib";

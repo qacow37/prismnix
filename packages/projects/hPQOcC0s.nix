@@ -6,9 +6,21 @@ let
             "file" = "MCSM enchantment glint 0.1.zip";
             "hash" = "sha512-UrPZynVyWarJEUEb2EOtJ/GO2n/EDvBNfNtK5GucSk/id8djCP87RInkavLVSS7iiPl+wzg0blR0IWmkQmvK4Q==";
         };
+        _lr39kxNa = {
+            "id" = "lr39kxNa";
+            "file" = "MCSM enchantment glint 0.2.zip";
+            "hash" = "sha512-hJvZkQ1Yiqq+zBbRdOR8JplIbi+1yxaC+jUcNEbTpwo26XRgFufjj0PnSCKIvpg/7nHAYaD8mgqlE6fwFVbVNg==";
+        };
+        _unexfuyW = {
+            "id" = "unexfuyW";
+            "file" = "MCSM enchantment glint 0.2.1.zip";
+            "hash" = "sha512-UN4RHUMLSDiLz56i+ALc2Z+G5JS9m52plbvnn5hgKCF55pYIcDkxc5iSWHge9CgtgOhlTq2+yocjjq6RIxeDgQ==";
+        };
     in {
         "QX7X8c0V" = _QX7X8c0V;
-        "minecraft-1.19.4" = _QX7X8c0V;
+        "lr39kxNa" = _lr39kxNa;
+        "unexfuyW" = _unexfuyW;
+        "minecraft-1.19.4" = _unexfuyW;
         "minecraft-23w12a" = _QX7X8c0V;
         "minecraft-23w13a" = _QX7X8c0V;
         "minecraft-23w13a_or_b" = _QX7X8c0V;
@@ -24,9 +36,9 @@ let
         "minecraft-1.20-pre6" = _QX7X8c0V;
         "minecraft-1.20-pre7" = _QX7X8c0V;
         "minecraft-1.20-rc1" = _QX7X8c0V;
-        "minecraft-1.20" = _QX7X8c0V;
+        "minecraft-1.20" = _unexfuyW;
         "minecraft-1.20.1-rc1" = _QX7X8c0V;
-        "minecraft-1.20.1" = _QX7X8c0V;
+        "minecraft-1.20.1" = _unexfuyW;
         "minecraft-23w31a" = _QX7X8c0V;
         "minecraft-23w32a" = _QX7X8c0V;
         "minecraft-23w33a" = _QX7X8c0V;
@@ -37,7 +49,7 @@ let
         "minecraft-1.20.2-pre4" = _QX7X8c0V;
         "minecraft-1.20.2-rc1" = _QX7X8c0V;
         "minecraft-1.20.2-rc2" = _QX7X8c0V;
-        "minecraft-1.20.2" = _QX7X8c0V;
+        "minecraft-1.20.2" = _unexfuyW;
         "minecraft-23w40a" = _QX7X8c0V;
         "minecraft-23w41a" = _QX7X8c0V;
         "minecraft-23w42a" = _QX7X8c0V;
@@ -51,9 +63,9 @@ let
         "minecraft-1.20.3-pre3" = _QX7X8c0V;
         "minecraft-1.20.3-pre4" = _QX7X8c0V;
         "minecraft-1.20.3-rc1" = _QX7X8c0V;
-        "minecraft-1.20.3" = _QX7X8c0V;
+        "minecraft-1.20.3" = _unexfuyW;
         "minecraft-1.20.4-rc1" = _QX7X8c0V;
-        "minecraft-1.20.4" = _QX7X8c0V;
+        "minecraft-1.20.4" = _unexfuyW;
         "minecraft-23w51a" = _QX7X8c0V;
         "minecraft-23w51b" = _QX7X8c0V;
         "minecraft-24w03a" = _QX7X8c0V;
@@ -77,9 +89,9 @@ let
         "minecraft-1.20.5-rc1" = _QX7X8c0V;
         "minecraft-1.20.5-rc2" = _QX7X8c0V;
         "minecraft-1.20.5-rc3" = _QX7X8c0V;
-        "minecraft-1.20.5" = _QX7X8c0V;
+        "minecraft-1.20.5" = _unexfuyW;
         "minecraft-1.20.6-rc1" = _QX7X8c0V;
-        "minecraft-1.20.6" = _QX7X8c0V;
+        "minecraft-1.20.6" = _unexfuyW;
         "minecraft-24w18a" = _QX7X8c0V;
         "minecraft-24w19a" = _QX7X8c0V;
         "minecraft-24w19b" = _QX7X8c0V;
@@ -91,9 +103,9 @@ let
         "minecraft-1.21-pre3" = _QX7X8c0V;
         "minecraft-1.21-pre4" = _QX7X8c0V;
         "minecraft-1.21-rc1" = _QX7X8c0V;
-        "minecraft-1.21" = _QX7X8c0V;
+        "minecraft-1.21" = _unexfuyW;
         "minecraft-1.21.1-rc1" = _QX7X8c0V;
-        "minecraft-1.21.1" = _QX7X8c0V;
+        "minecraft-1.21.1" = _unexfuyW;
         "minecraft-24w33a" = _QX7X8c0V;
         "minecraft-24w34a" = _QX7X8c0V;
         "minecraft-24w35a" = _QX7X8c0V;
@@ -109,8 +121,8 @@ let
         "minecraft-1.21.2-pre5" = _QX7X8c0V;
         "minecraft-1.21.2-rc1" = _QX7X8c0V;
         "minecraft-1.21.2-rc2" = _QX7X8c0V;
-        "minecraft-1.21.2" = _QX7X8c0V;
-        "minecraft-1.21.3" = _QX7X8c0V;
+        "minecraft-1.21.2" = _unexfuyW;
+        "minecraft-1.21.3" = _unexfuyW;
         "minecraft-24w44a" = _QX7X8c0V;
         "minecraft-24w45a" = _QX7X8c0V;
         "minecraft-24w46a" = _QX7X8c0V;
@@ -120,7 +132,7 @@ let
         "minecraft-1.21.4-rc1" = _QX7X8c0V;
         "minecraft-1.21.4-rc2" = _QX7X8c0V;
         "minecraft-1.21.4-rc3" = _QX7X8c0V;
-        "minecraft-1.21.4" = _QX7X8c0V;
+        "minecraft-1.21.4" = _unexfuyW;
         "minecraft-25w02a" = _QX7X8c0V;
         "minecraft-25w03a" = _QX7X8c0V;
         "minecraft-25w04a" = _QX7X8c0V;
@@ -136,7 +148,7 @@ let
         "minecraft-1.21.5-pre3" = _QX7X8c0V;
         "minecraft-1.21.5-rc1" = _QX7X8c0V;
         "minecraft-1.21.5-rc2" = _QX7X8c0V;
-        "minecraft-1.21.5" = _QX7X8c0V;
+        "minecraft-1.21.5" = _unexfuyW;
         "minecraft-25w14craftmine" = _QX7X8c0V;
         "minecraft-25w15a" = _QX7X8c0V;
         "minecraft-25w16a" = _QX7X8c0V;
@@ -150,12 +162,12 @@ let
         "minecraft-1.21.6-pre3" = _QX7X8c0V;
         "minecraft-1.21.6-pre4" = _QX7X8c0V;
         "minecraft-1.21.6-rc1" = _QX7X8c0V;
-        "minecraft-1.21.6" = _QX7X8c0V;
+        "minecraft-1.21.6" = _unexfuyW;
         "minecraft-1.21.7-rc1" = _QX7X8c0V;
         "minecraft-1.21.7-rc2" = _QX7X8c0V;
-        "minecraft-1.21.7" = _QX7X8c0V;
+        "minecraft-1.21.7" = _unexfuyW;
         "minecraft-1.21.8-rc1" = _QX7X8c0V;
-        "minecraft-1.21.8" = _QX7X8c0V;
+        "minecraft-1.21.8" = _unexfuyW;
         "minecraft-25w31a" = _QX7X8c0V;
         "minecraft-25w32a" = _QX7X8c0V;
         "minecraft-25w33a" = _QX7X8c0V;
@@ -170,9 +182,9 @@ let
         "minecraft-1.21.9-pre3" = _QX7X8c0V;
         "minecraft-1.21.9-pre4" = _QX7X8c0V;
         "minecraft-1.21.9-rc1" = _QX7X8c0V;
-        "minecraft-1.21.9" = _QX7X8c0V;
+        "minecraft-1.21.9" = _unexfuyW;
         "minecraft-1.21.10-rc1" = _QX7X8c0V;
-        "minecraft-1.21.10" = _QX7X8c0V;
+        "minecraft-1.21.10" = _unexfuyW;
         "minecraft-25w41a" = _QX7X8c0V;
         "minecraft-25w42a" = _QX7X8c0V;
         "minecraft-25w43a" = _QX7X8c0V;
@@ -187,7 +199,7 @@ let
         "minecraft-1.21.11-rc1" = _QX7X8c0V;
         "minecraft-1.21.11-rc2" = _QX7X8c0V;
         "minecraft-1.21.11-rc3" = _QX7X8c0V;
-        "minecraft-1.21.11" = _QX7X8c0V;
+        "minecraft-1.21.11" = _unexfuyW;
         "minecraft-26.1-snapshot-1" = _QX7X8c0V;
         "minecraft-26.1-snapshot-2" = _QX7X8c0V;
         "minecraft-26.1-snapshot-3" = _QX7X8c0V;
@@ -197,12 +209,15 @@ let
         "minecraft-26.1-snapshot-7" = _QX7X8c0V;
         "minecraft-26.1-snapshot-8" = _QX7X8c0V;
         "minecraft-26.1-snapshot-9" = _QX7X8c0V;
-        "minecraft-26.1" = _QX7X8c0V;
-        "minecraft-26.1.1" = _QX7X8c0V;
-        "minecraft-26.1.2" = _QX7X8c0V;
-        "minecraft-26.2" = _QX7X8c0V;
+        "minecraft-26.1" = _unexfuyW;
+        "minecraft-26.1.1" = _unexfuyW;
+        "minecraft-26.1.2" = _unexfuyW;
+        "minecraft-26.2" = _unexfuyW;
+        "minecraft-26.3" = _unexfuyW;
         "pkg-0.1" = _QX7X8c0V;
-        "default" = _QX7X8c0V;
+        "pkg-0.2" = _lr39kxNa;
+        "pkg-0.2.1" = _unexfuyW;
+        "default" = _unexfuyW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mcsm-enchantment-glint";

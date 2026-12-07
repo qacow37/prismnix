@@ -21,11 +21,17 @@ let
             "file" = "RGB Ancient Debris.zip";
             "hash" = "sha512-A3zUIhTad/WWRCQXv0xXG6NGapTPXDvc2R9hCCNABNZtKwhIHyTm11h0cCERvo2bvK6yy7f+qm9GnjHVtzbvQA==";
         };
+        _wS3nZWyG = {
+            "id" = "wS3nZWyG";
+            "file" = "drapeforge-java-pack.zip";
+            "hash" = "sha512-SgD00Uu3PFznof5cZLdzKMaY8Bb2l8V3/TZR2QiwaX26UcDCjaeOKkRkhCEaOD7tNTGedfGLoxu5y3UG94mSTg==";
+        };
     in {
         "DTUmAZjM" = _DTUmAZjM;
         "iuXH1vEo" = _iuXH1vEo;
         "2qOaAN5R" = _2qOaAN5R;
         "yMPJ3RaK" = _yMPJ3RaK;
+        "wS3nZWyG" = _wS3nZWyG;
         "minecraft-1.21" = _yMPJ3RaK;
         "minecraft-1.16" = _iuXH1vEo;
         "minecraft-1.17" = _iuXH1vEo;
@@ -86,7 +92,7 @@ let
         "minecraft-24w44a" = _yMPJ3RaK;
         "minecraft-24w45a" = _yMPJ3RaK;
         "minecraft-24w46a" = _yMPJ3RaK;
-        "minecraft-1.21.4" = _yMPJ3RaK;
+        "minecraft-1.21.4" = _wS3nZWyG;
         "minecraft-1.21.5" = _yMPJ3RaK;
         "minecraft-1.21.6" = _yMPJ3RaK;
         "minecraft-1.21.7" = _yMPJ3RaK;
@@ -98,7 +104,8 @@ let
         "pkg-1.1" = _iuXH1vEo;
         "pkg-dswqd" = _2qOaAN5R;
         "pkg-rethbnrtsbnrt" = _yMPJ3RaK;
-        "default" = _yMPJ3RaK;
+        "pkg-Test" = _wS3nZWyG;
+        "default" = _wS3nZWyG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rgb-ancient-debris";

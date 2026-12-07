@@ -26,12 +26,18 @@ let
             "file" = "enchant-the-rainbow-1.3.1.jar";
             "hash" = "sha512-sykCfu1iKmA7AQZ8vf/5rhkHsYxhn/l4sjUTsEfazexReg+ak9Id5wNRiV11omOTU6w6IYXyKBq50Qe9L/tWdQ==";
         };
+        _45ZgWfua = {
+            "id" = "45ZgWfua";
+            "file" = "enchant-the-rainbow-1.4.0.jar";
+            "hash" = "sha512-qH1B/mu5U6CAPY/ed/l8yBim9qQP/vtwUW5DPZIoADmxP+DLOrqLk4cBuY4bzLFvZA7FAaS0xmB13dNn4iRQjQ==";
+        };
     in {
         "in31V8Cx" = _in31V8Cx;
         "1QIP0Dd1" = _1QIP0Dd1;
         "YlthFwnx" = _YlthFwnx;
         "zMm7wtI0" = _zMm7wtI0;
         "mQdnBjxQ" = _mQdnBjxQ;
+        "45ZgWfua" = _45ZgWfua;
         "fabric-1.19" = _in31V8Cx;
         "fabric-1.19.1" = _in31V8Cx;
         "fabric-1.18" = _1QIP0Dd1;
@@ -41,12 +47,14 @@ let
         "fabric-1.20" = _zMm7wtI0;
         "fabric-1.20.1" = _zMm7wtI0;
         "fabric-1.20.4" = _mQdnBjxQ;
+        "fabric-26.3" = _45ZgWfua;
         "pkg-1.1.0+1.19" = _in31V8Cx;
         "pkg-1.0.1+1.18" = _1QIP0Dd1;
         "pkg-1.2.0+1.19.4" = _YlthFwnx;
         "pkg-1.3.0" = _zMm7wtI0;
         "pkg-1.3.1" = _mQdnBjxQ;
-        "default" = _mQdnBjxQ;
+        "pkg-1.4.0" = _45ZgWfua;
+        "default" = _45ZgWfua;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchant-the-rainbow";

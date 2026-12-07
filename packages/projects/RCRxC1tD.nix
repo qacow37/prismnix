@@ -1176,6 +1176,11 @@ let
             "file" = "LittleTiles_BETA_v1.6.0-pre242_mc1.21.1.jar";
             "hash" = "sha512-5BytUcYbMs5qVVdPAwsY43txtcXb3MSQ3fDAIH/37KsKspeZXEX+m95ZeQAQLEBHy+pgcDNJcEhTkuD0027Qcw==";
         };
+        _TXpahHMr = {
+            "id" = "TXpahHMr";
+            "file" = "LittleTiles_BETA_v1.6.0-pre243_mc1.21.1.jar";
+            "hash" = "sha512-uk0rTj1u2DN6GEWXJ7nIVX3PcuZnyHlfcf6aC6gtw+IgbIRIuQUJOYLeNujkE0MSiOLrMOy69SBRKzk+oEjWNg==";
+        };
     in {
         "Q7mkn1Ve" = _Q7mkn1Ve;
         "UK4jzCE1" = _UK4jzCE1;
@@ -1412,13 +1417,14 @@ let
         "ezWWNhHQ" = _ezWWNhHQ;
         "A01ppnKP" = _A01ppnKP;
         "3mVot4w0" = _3mVot4w0;
+        "TXpahHMr" = _TXpahHMr;
         "forge-1.19.4" = _gqY8Rcr3;
         "forge-1.20" = _Q1z1uCgw;
         "forge-1.20.1" = _sBbUjEhq;
         "forge-1.20.2" = _Wg2btKS3;
         "neoforge-1.20" = _Q1z1uCgw;
         "neoforge-1.20.1" = _sBbUjEhq;
-        "neoforge-1.21.1" = _3mVot4w0;
+        "neoforge-1.21.1" = _TXpahHMr;
         "pkg-1.6.0-pre039" = _Q7mkn1Ve;
         "pkg-1.6.0-pre040" = _UK4jzCE1;
         "pkg-1.6.0-pre041" = _gqY8Rcr3;
@@ -1617,7 +1623,8 @@ let
         "pkg-1.6.0-pre240" = _ezWWNhHQ;
         "pkg-1.6.0-pre241" = _A01ppnKP;
         "pkg-1.6.0-pre242" = _3mVot4w0;
-        "default" = _3mVot4w0;
+        "pkg-1.6.0-pre243" = _TXpahHMr;
+        "default" = _TXpahHMr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "littletiles";

@@ -206,6 +206,11 @@ let
             "file" = "afc-1.0.24-1.20.1.jar";
             "hash" = "sha512-c6Y1bLUFB20Pb6LlTDe86so/55TQeo1EDZCU6jUajVw/B30Lz4PkL3jIjgWpVSuyehMVnSPAJs+BumyP95mMiQ==";
         };
+        _Q6lBVXm5 = {
+            "id" = "Q6lBVXm5";
+            "file" = "afc-2.1.4-1.21.1.jar";
+            "hash" = "sha512-cc0p9jTxmeAs3htbR2WPS2YwXDeR3RBQuttLK9b8DRF2Lviq+/++Q/hIQHLLKsbqMsrJPFwzlSh2BYPlUewhMA==";
+        };
     in {
         "kfKHKesu" = _kfKHKesu;
         "hcnbNR2c" = _hcnbNR2c;
@@ -248,6 +253,7 @@ let
         "pxyePina" = _pxyePina;
         "AnZ78Sun" = _AnZ78Sun;
         "9owFdGMw" = _9owFdGMw;
+        "Q6lBVXm5" = _Q6lBVXm5;
         "forge-1.18.2" = _kfKHKesu;
         "forge-1.20.1" = _9owFdGMw;
         "forge-1.20.2" = _Tnswfgx5;
@@ -256,7 +262,7 @@ let
         "forge-1.20.5" = _Tnswfgx5;
         "forge-1.20.6" = _Tnswfgx5;
         "neoforge-1.20.1" = _Tnswfgx5;
-        "neoforge-1.21.1" = _AnZ78Sun;
+        "neoforge-1.21.1" = _Q6lBVXm5;
         "neoforge-1.20.2" = _Tnswfgx5;
         "neoforge-1.20.3" = _Tnswfgx5;
         "neoforge-1.20.4" = _Tnswfgx5;
@@ -303,7 +309,8 @@ let
         "pkg-1.0.23-1.20.1" = _pxyePina;
         "pkg-2.1.3-1.21" = _AnZ78Sun;
         "pkg-1.0.24-1.20.1" = _9owFdGMw;
-        "default" = _9owFdGMw;
+        "pkg-2.1.4-1.21" = _Q6lBVXm5;
+        "default" = _Q6lBVXm5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arborfirmacraft-(afc)";
