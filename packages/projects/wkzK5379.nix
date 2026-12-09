@@ -891,6 +891,21 @@ let
             "file" = "voxelmap-fabric-26.4-rc-1-1.17.0.jar";
             "hash" = "sha512-wsmk7BF3Nh4Qq8UH66PWaOsXa9snx/ETXAh06+i8k8ZeYLUiepQbZsLwd9p/mxLZgpVlUeYIeZ79YYbyL3SnDA==";
         };
+        _zSTDnYv1 = {
+            "id" = "zSTDnYv1";
+            "file" = "voxelmap-fabric-26.4-rc-2-1.17.0.jar";
+            "hash" = "sha512-zR7SnyV1A7tWEwq7/EYHsr44c0dAtm+l8kYZhZuBdvKbCkaEK6PszpuX9rgeGYlw23WYltrwXxGCVtQVLuKq1w==";
+        };
+        _QQbjiHZk = {
+            "id" = "QQbjiHZk";
+            "file" = "voxelmap-neoforge-26.4-1.17.0.jar";
+            "hash" = "sha512-9OJMcxLfGFCF9Eqt5Z6YtPbcb6QWSfLi9je6qjtffmRpobhT01Asrr3cHn7PxQOedNWk1xtGlItJwbimZusNEQ==";
+        };
+        _7lz6qG9G = {
+            "id" = "7lz6qG9G";
+            "file" = "voxelmap-fabric-26.4-1.17.0.jar";
+            "hash" = "sha512-92C/hWGgmDrYz1lMfS09PEzMrhq3KV7Y18fYVVJMGWaMccLe3WJrnCK3nGYNCXnHg9PCPyQYL/HEgZiLPiLqRA==";
+        };
     in {
         "YGYMnNRA" = _YGYMnNRA;
         "ZIM5SbqI" = _ZIM5SbqI;
@@ -1070,6 +1085,9 @@ let
         "8zPVUUoC" = _8zPVUUoC;
         "k8TDzYwx" = _k8TDzYwx;
         "yZUltftI" = _yZUltftI;
+        "zSTDnYv1" = _zSTDnYv1;
+        "QQbjiHZk" = _QQbjiHZk;
+        "7lz6qG9G" = _7lz6qG9G;
         "fabric-1.19.3" = _vQC7KfEO;
         "fabric-1.19.1" = _ZIM5SbqI;
         "fabric-1.19.2" = _4zOmDGTg;
@@ -1130,6 +1148,8 @@ let
         "fabric-26.3" = _k8TDzYwx;
         "fabric-1.16.5" = _vBjfKoyP;
         "fabric-26.4-rc-1" = _yZUltftI;
+        "fabric-26.4-rc-2" = _zSTDnYv1;
+        "fabric-26.4" = _7lz6qG9G;
         "quilt-1.21.2-rc2" = _URApHxUE;
         "quilt-1.21.2" = _GSnx2ui0;
         "quilt-1.21.3" = _GSnx2ui0;
@@ -1143,6 +1163,7 @@ let
         "neoforge-26.2" = _84xtl29g;
         "neoforge-26.3" = _8zPVUUoC;
         "neoforge-1.21.1" = _cmiS9SZV;
+        "neoforge-26.4" = _QQbjiHZk;
         "forge-1.21.11" = _lrV4qhww;
         "forge-26.1" = _yIRZBA8X;
         "forge-26.1.1" = _yIRZBA8X;
@@ -1329,7 +1350,9 @@ let
         "pkg-26.2-1.17.0" = _NgJjIuma;
         "pkg-26.3-1.17.0" = _k8TDzYwx;
         "pkg-26.4-rc1-1.17.0" = _yZUltftI;
-        "default" = _yZUltftI;
+        "pkg-26.4-rc2-1.17.0" = _zSTDnYv1;
+        "pkg-26.4-1.17.0" = _7lz6qG9G;
+        "default" = _7lz6qG9G;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voxelmap-updated";

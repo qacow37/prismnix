@@ -71,6 +71,11 @@ let
             "file" = "Rethoughted GUI.zip";
             "hash" = "sha512-EW6fcKOlNk8ASovv1gfzgDtAeU7Ouzha1S9u0Cq1ZVjTYybMAMNdf/M8bmUgsP1z4rOqRbZsaR4cMl8xENX3MQ==";
         };
+        _PStT35AF = {
+            "id" = "PStT35AF";
+            "file" = "Rethoughted GUI.zip";
+            "hash" = "sha512-qEFe4M+Dg3p2ZKsB7Tn2sv76UogPSEv8zOgwbqL0X9W4KdcP92wlGtos+TvmPlpD6wKpPTJ0W6RuktSIKTus+A==";
+        };
     in {
         "xrhnEieF" = _xrhnEieF;
         "rYGyD4eo" = _rYGyD4eo;
@@ -86,6 +91,7 @@ let
         "Tv23piw4" = _Tv23piw4;
         "zlObsVVC" = _zlObsVVC;
         "hZFg3Aid" = _hZFg3Aid;
+        "PStT35AF" = _PStT35AF;
         "minecraft-1.21.4" = _rYGyD4eo;
         "minecraft-1.21.5" = _nTIiCepR;
         "minecraft-1.21.6" = _hxTCK281;
@@ -99,6 +105,7 @@ let
         "minecraft-26.1.2" = _Tv23piw4;
         "minecraft-26.2" = _zlObsVVC;
         "minecraft-26.3" = _hZFg3Aid;
+        "minecraft-26.4" = _PStT35AF;
         "pkg-0.1" = _xrhnEieF;
         "pkg-0.1.1" = _rYGyD4eo;
         "pkg-0.2" = _BaOGfd8c;
@@ -112,7 +119,8 @@ let
         "pkg-1.2.2" = _Tv23piw4;
         "pkg-1.2.3" = _zlObsVVC;
         "pkg-1.2.4" = _hZFg3Aid;
-        "default" = _hZFg3Aid;
+        "pkg-1.2.5" = _PStT35AF;
+        "default" = _PStT35AF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rethoughted-gui";

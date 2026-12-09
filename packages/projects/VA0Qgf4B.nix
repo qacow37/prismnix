@@ -66,6 +66,11 @@ let
             "file" = "marieslib-0.1.2-beta.2.jar";
             "hash" = "sha512-HlHrdIKw+OKwPMz3EcIeGbQr9irCHbfmis72jjPjUCV9IJnRCvQUUL0J/aN+Jv2mTDBwx6pF7dEYVCjYo/k+0Q==";
         };
+        _Jo1i0W4h = {
+            "id" = "Jo1i0W4h";
+            "file" = "marieslib-0.1.2-beta.3.jar";
+            "hash" = "sha512-lzQrYfKgnBH5Bu7ZPbFc5b2jq/0+YaUfj/jg8G3X89NgZmLIjUHhMR0amNzccu5zMv6O6BAdTqFHbr41fp+KgA==";
+        };
     in {
         "NYnewqdi" = _NYnewqdi;
         "LZs2VQG8" = _LZs2VQG8;
@@ -80,7 +85,8 @@ let
         "SMd2vkx3" = _SMd2vkx3;
         "BMo8TNgA" = _BMo8TNgA;
         "jBA9Xm0C" = _jBA9Xm0C;
-        "neoforge-1.21.1" = _jBA9Xm0C;
+        "Jo1i0W4h" = _Jo1i0W4h;
+        "neoforge-1.21.1" = _Jo1i0W4h;
         "pkg-0.1.0-beta.1" = _NYnewqdi;
         "pkg-0.1.0-beta.2" = _LZs2VQG8;
         "pkg-0.1.0-beta.3" = _MQawp1LF;
@@ -94,7 +100,8 @@ let
         "pkg-0.1.2-beta" = _SMd2vkx3;
         "pkg-0.1.2-beta.1" = _BMo8TNgA;
         "pkg-0.1.2-beta.2" = _jBA9Xm0C;
-        "default" = _jBA9Xm0C;
+        "pkg-0.1.2-beta.3" = _Jo1i0W4h;
+        "default" = _Jo1i0W4h;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "marieslib";

@@ -26,19 +26,26 @@ let
             "file" = "simpleenemymod-1.20.1-0.1.6-beta-hotfix.jar";
             "hash" = "sha512-eFJGwWQBzq28/1Jll+Guhw/yhth4A4hZf2jrVV8nxUrMxsuaaBUvR3dUpiSThDaagkg/5NZ8b8sNHPvTYKdwXw==";
         };
+        _K4eLX2lV = {
+            "id" = "K4eLX2lV";
+            "file" = "simpleenemymod-1.20.1-0.1.7-beta.jar";
+            "hash" = "sha512-W+COFfpVIgvuXf8L2icxe8HCtUc685nUt1pOQFqUKcrV61/a01jk4Vm9GzjePbXb//aWfkI1GORLnETf3BnTJA==";
+        };
     in {
         "gd9T6JWy" = _gd9T6JWy;
         "N38uvFFh" = _N38uvFFh;
         "WVyjB83N" = _WVyjB83N;
         "9055f0y2" = _9055f0y2;
         "HiPRtUNb" = _HiPRtUNb;
-        "forge-1.20.1" = _HiPRtUNb;
+        "K4eLX2lV" = _K4eLX2lV;
+        "forge-1.20.1" = _K4eLX2lV;
         "pkg-1.20.1-0.1.3-beta" = _gd9T6JWy;
         "pkg-1.20.1-0.1.4-beta" = _N38uvFFh;
         "pkg-1.20.1-0.1.5-beta" = _WVyjB83N;
         "pkg-1.20.1-0.1.6-beta" = _9055f0y2;
         "pkg-1.20.1-0.1.6-beta-hotfix" = _HiPRtUNb;
-        "default" = _HiPRtUNb;
+        "pkg-1.20.1-0.1.7-beta" = _K4eLX2lV;
+        "default" = _K4eLX2lV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-enemy";

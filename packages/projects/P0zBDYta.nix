@@ -106,6 +106,11 @@ let
             "file" = "roleplayers-atlas-1.5.4+26.3.jar";
             "hash" = "sha512-ETSQP79Rqflb3iQ8Kx+iMViCQ8yBy9vSZgd6qzcr3+dAMXvaNVYkh1r6GE0znA4Wi71lRIsUkwlbGvc2jYS3cw==";
         };
+        _T9PmC40J = {
+            "id" = "T9PmC40J";
+            "file" = "roleplayers-atlas-1.5.4+26.4.jar";
+            "hash" = "sha512-DE35px42S9kAP58coCc+n3FyNmtjuHlgvlYg2PYbheHusXPbpJOJCZj0A6M3kiEU+xRh0lb2nSES3ncQbZ/dgw==";
+        };
     in {
         "o4tUW2vt" = _o4tUW2vt;
         "1B6NpZ4C" = _1B6NpZ4C;
@@ -128,9 +133,11 @@ let
         "q4f7vIBc" = _q4f7vIBc;
         "6YqC1V0Q" = _6YqC1V0Q;
         "wujPd4v5" = _wujPd4v5;
+        "T9PmC40J" = _T9PmC40J;
         "fabric-1.21.8" = _6YqC1V0Q;
         "fabric-1.21.11" = _q4f7vIBc;
         "fabric-26.3" = _wujPd4v5;
+        "fabric-26.4" = _T9PmC40J;
         "quilt-1.21.8" = _6YqC1V0Q;
         "quilt-1.21.11" = _q4f7vIBc;
         "pkg-1.0.0+1.22" = _o4tUW2vt;
@@ -154,7 +161,8 @@ let
         "pkg-1.5.3+1.21.11" = _q4f7vIBc;
         "pkg-1.5.3+1.21.8" = _6YqC1V0Q;
         "pkg-1.5.4+26.3" = _wujPd4v5;
-        "default" = _wujPd4v5;
+        "pkg-1.5.4+26.4" = _T9PmC40J;
+        "default" = _T9PmC40J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "roleplayers-atlas";

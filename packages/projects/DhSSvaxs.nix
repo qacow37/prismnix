@@ -376,6 +376,36 @@ let
             "file" = "beautify-3.7.0-fabric+26.3.jar";
             "hash" = "sha512-X5+sTIdoyW06VRa8gSozOW6N0og62Qc+cTH283fo7rhLbxIpxN1+Z9RUZYFCIV+GXKDTj5JaXe9+a0nbNl7jLQ==";
         };
+        _RuuMRdB5 = {
+            "id" = "RuuMRdB5";
+            "file" = "beautify-3.7.5-fabric+1.20.1.jar";
+            "hash" = "sha512-sbG9s03LGEXEbnSbeQqKuTZHK+Biz6fpY1VGsrfz4ROqKymEAYQhufUtdmfi4EqF4GMvLN77f+3z3NfWKHNSqw==";
+        };
+        _jvXuxWAz = {
+            "id" = "jvXuxWAz";
+            "file" = "beautify-3.7.5-fabric+1.21.1.jar";
+            "hash" = "sha512-ZhLJz4msYo/kxXNm7H3W/z6t3rMg+42qPaGGZnJitGzkKNQ+IQtNXGBx7IYeFdvbtq/jyv/IZqyHt/UCgnL0VA==";
+        };
+        _H1wtgJQk = {
+            "id" = "H1wtgJQk";
+            "file" = "beautify-3.7.5-fabric+1.21.11.jar";
+            "hash" = "sha512-w/W9QslDMxgesezAK62IocDZ/fR4jcq8LL3wMUUk6ylMwurkC5NDg2mrWe/1Q82IF444FGeheH1r12A4D7TdqA==";
+        };
+        _H3kJUnVb = {
+            "id" = "H3kJUnVb";
+            "file" = "beautify-3.7.5-fabric+26.1.2.jar";
+            "hash" = "sha512-4MeMiEshA0Tt4MhdCOtDS3F3bjNtngCwfEHKWaFtWOTNc3/X8rwiajzHluaMnkg71f7N5XIXkJ5VrYdVDMC8Gw==";
+        };
+        _bsaXUzKF = {
+            "id" = "bsaXUzKF";
+            "file" = "beautify-3.7.5-fabric+26.2.jar";
+            "hash" = "sha512-RVJG8uf8KF78xNPpRsUTL4PXQa+2f/2nPD+SmK4dky1mQ6okddiVadmVddoTJh7l5jf7ezJi8J91vce1peOBpQ==";
+        };
+        _64sKAuaE = {
+            "id" = "64sKAuaE";
+            "file" = "beautify-3.7.5-fabric+26.3.jar";
+            "hash" = "sha512-h4msMcp8mZFJN0hdi15SE35NIu9Jwc4c/07L3zNaUg2hRiZEUVLPIzQUsx9/9n3VA2BLjHnHEGJpG4vnssbPbg==";
+        };
     in {
         "vGUQVAgf" = _vGUQVAgf;
         "DTK3Rmx4" = _DTK3Rmx4;
@@ -452,6 +482,12 @@ let
         "cKbep1Ot" = _cKbep1Ot;
         "QRE1LG7d" = _QRE1LG7d;
         "r9UN2WGB" = _r9UN2WGB;
+        "RuuMRdB5" = _RuuMRdB5;
+        "jvXuxWAz" = _jvXuxWAz;
+        "H1wtgJQk" = _H1wtgJQk;
+        "H3kJUnVb" = _H3kJUnVb;
+        "bsaXUzKF" = _bsaXUzKF;
+        "64sKAuaE" = _64sKAuaE;
         "fabric-1.18" = _eLefP1tn;
         "fabric-1.18.1" = _eLefP1tn;
         "fabric-1.18.2" = _eLefP1tn;
@@ -460,14 +496,14 @@ let
         "fabric-1.19.2" = _Um4xHnUP;
         "fabric-1.19.3" = _9Vv3ktn2;
         "fabric-1.20" = _6tIaagwA;
-        "fabric-1.20.1" = _p34hv2hR;
+        "fabric-1.20.1" = _RuuMRdB5;
         "fabric-1.20.2" = _TYVNZK9i;
         "fabric-1.20.3" = _gkoWKOgH;
         "fabric-1.20.4" = _gkoWKOgH;
         "fabric-1.20.5" = _m4AmgeAG;
         "fabric-1.20.6" = _m4AmgeAG;
         "fabric-1.21" = _tHOYXwOR;
-        "fabric-1.21.1" = _9Uu1nUT3;
+        "fabric-1.21.1" = _jvXuxWAz;
         "fabric-1.21.2" = _2StQYvMt;
         "fabric-1.21.3" = _2StQYvMt;
         "fabric-1.21.4" = _8UJnwaHz;
@@ -477,12 +513,12 @@ let
         "fabric-1.21.8" = _QCd1MlL7;
         "fabric-1.21.9" = _uYEdErec;
         "fabric-1.21.10" = _uYEdErec;
-        "fabric-1.21.11" = _bSZoGnSZ;
+        "fabric-1.21.11" = _H1wtgJQk;
         "fabric-26.1" = _glraw2Zf;
         "fabric-26.1.1" = _glraw2Zf;
-        "fabric-26.1.2" = _cKbep1Ot;
-        "fabric-26.2" = _QRE1LG7d;
-        "fabric-26.3" = _r9UN2WGB;
+        "fabric-26.1.2" = _H3kJUnVb;
+        "fabric-26.2" = _bsaXUzKF;
+        "fabric-26.3" = _64sKAuaE;
         "pkg-1.0.0+fabric-1.18.2" = _vGUQVAgf;
         "pkg-1.0.0+fabric-1.19.2" = _DTK3Rmx4;
         "pkg-1.0.1+fabric-1.19.2" = _lC8BjJoj;
@@ -558,7 +594,13 @@ let
         "pkg-3.7.0-fabric+26.1.2" = _cKbep1Ot;
         "pkg-3.7.0-fabric+26.2" = _QRE1LG7d;
         "pkg-3.7.0-fabric+26.3" = _r9UN2WGB;
-        "default" = _r9UN2WGB;
+        "pkg-3.7.5-fabric+1.20.1" = _RuuMRdB5;
+        "pkg-3.7.5-fabric+1.21.1" = _jvXuxWAz;
+        "pkg-3.7.5-fabric+1.21.11" = _H1wtgJQk;
+        "pkg-3.7.5-fabric+26.1.2" = _H3kJUnVb;
+        "pkg-3.7.5-fabric+26.2" = _bsaXUzKF;
+        "pkg-3.7.5-fabric+26.3" = _64sKAuaE;
+        "default" = _64sKAuaE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "beautify-refabricated";

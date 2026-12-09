@@ -2476,6 +2476,16 @@ let
             "file" = "cp_lib-5.1.9-beta-forge-1.12.2.jar";
             "hash" = "sha512-l/oq0dTZXAufcY2Lsrq3NVmBUZa9RyNbdPvcORhDvDNaTyv04+HPXeWfjM4Dk79GGfEesDlEkAefRBjOFtRLCw==";
         };
+        _qGum9tnB = {
+            "id" = "qGum9tnB";
+            "file" = "cp_lib-5.1.10-beta-fabric-26.3.jar";
+            "hash" = "sha512-wVgoo1O5Sx7zqTeSU3z3SpI8h69/QxnENQsFHX/e9KiIwskRTOL7pB4s1u3Yt/GyJiK9U7eQ1D3xR2Mv2mmPig==";
+        };
+        _tlmV3FPO = {
+            "id" = "tlmV3FPO";
+            "file" = "cp_lib-5.1.9-beta-neoforge-26.2.jar";
+            "hash" = "sha512-x7XC1jyRHzBx/DYUtE5GgpbyQA4bIyEzRs0Mi+L24TajbMQlVK5jwZ3RxgPrjc3mx+N0gkgSGjeBOJVJnIvfzA==";
+        };
     in {
         "U3i96tXQ" = _U3i96tXQ;
         "FHBio7se" = _FHBio7se;
@@ -2972,6 +2982,8 @@ let
         "p0LYTXm2" = _p0LYTXm2;
         "HZUSdqu6" = _HZUSdqu6;
         "FXBHVpVT" = _FXBHVpVT;
+        "qGum9tnB" = _qGum9tnB;
+        "tlmV3FPO" = _tlmV3FPO;
         "forge-1.20.1" = _BuYqDf7Z;
         "forge-1.19.4" = _Ha12aOrd;
         "forge-1.19.2" = _JO1AodyB;
@@ -2993,7 +3005,7 @@ let
         "neoforge-1.20.6" = _hfOvjqhV;
         "neoforge-26.1.2" = _irtGKnNO;
         "neoforge-1.20.1" = _Y082UbmO;
-        "neoforge-26.2" = _7wFnGZoE;
+        "neoforge-26.2" = _tlmV3FPO;
         "neoforge-26.3" = _p0LYTXm2;
         "fabric-1.21.6" = _w8w8nKlr;
         "fabric-1.21.7" = _w8w8nKlr;
@@ -3003,7 +3015,7 @@ let
         "fabric-26.1.2" = _TKYP1v5w;
         "fabric-26.2" = _8k8PrFXo;
         "fabric-1.21.11" = _1nBCiAry;
-        "fabric-26.3" = _DHJC62tC;
+        "fabric-26.3" = _qGum9tnB;
         "fabric-1.21.1" = _jbNIAqkt;
         "fabric-1.20.1" = _fK1NbOR0;
         "fabric-1.20" = _fK1NbOR0;
@@ -3015,7 +3027,7 @@ let
         "quilt-26.1.2" = _TKYP1v5w;
         "quilt-26.2" = _8k8PrFXo;
         "quilt-1.21.11" = _1nBCiAry;
-        "quilt-26.3" = _DHJC62tC;
+        "quilt-26.3" = _qGum9tnB;
         "quilt-1.21.1" = _jbNIAqkt;
         "quilt-1.20.1" = _fK1NbOR0;
         "quilt-1.20" = _fK1NbOR0;
@@ -3237,8 +3249,9 @@ let
         "pkg-5.1.6-beta" = _7wFnGZoE;
         "pkg-5.1.7-beta" = _FJmWhuih;
         "pkg-5.1.8-beta" = _NXyWiwR7;
-        "pkg-5.1.9-beta" = _FXBHVpVT;
-        "default" = _FXBHVpVT;
+        "pkg-5.1.9-beta" = _tlmV3FPO;
+        "pkg-5.1.10-beta" = _qGum9tnB;
+        "default" = _tlmV3FPO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "croparium";

@@ -66,6 +66,11 @@ let
             "file" = "customizable_wind_charges-6.0.0.jar";
             "hash" = "sha512-H7UksK1nZ0tHb8ZEsjnodaqpq852mI5+hiOURnaS4ccy5/oUlzJLPPSr+mMIb1ltuyaKZvS2CfqXq4F8/79T3A==";
         };
+        _zBOt6SVn = {
+            "id" = "zBOt6SVn";
+            "file" = "customizable_wind_charges-7.0.0.jar";
+            "hash" = "sha512-oSLMqd+vlVc2qA/3ec65l2SIRONnM2DMWFXEWB6nb0X4/wpvegVC2/Xm7VLnay0glTRmmYUmQkaE61gTd8qMkA==";
+        };
     in {
         "Kr6on8u9" = _Kr6on8u9;
         "7qscb07V" = _7qscb07V;
@@ -80,6 +85,7 @@ let
         "69zV8g2I" = _69zV8g2I;
         "Vhhy4FUJ" = _Vhhy4FUJ;
         "OitU9txz" = _OitU9txz;
+        "zBOt6SVn" = _zBOt6SVn;
         "fabric-24w06a" = _Kr6on8u9;
         "fabric-24w07a" = _DHz7ZLYC;
         "fabric-24w09a" = _ZTfSIyA7;
@@ -94,6 +100,7 @@ let
         "fabric-26.1.2" = _69zV8g2I;
         "fabric-26.2" = _Vhhy4FUJ;
         "fabric-26.3" = _OitU9txz;
+        "fabric-26.4" = _zBOt6SVn;
         "pkg-1.0.0" = _Kr6on8u9;
         "pkg-1.0.1" = _7qscb07V;
         "pkg-1.1.0" = _DHz7ZLYC;
@@ -107,7 +114,8 @@ let
         "pkg-4.0.0" = _69zV8g2I;
         "pkg-5.0.0" = _Vhhy4FUJ;
         "pkg-6.0.0" = _OitU9txz;
-        "default" = _OitU9txz;
+        "pkg-7.0.0" = _zBOt6SVn;
+        "default" = _zBOt6SVn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "customizable-wind-charges";

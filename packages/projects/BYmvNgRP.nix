@@ -176,6 +176,11 @@ let
             "file" = "kitchenprojectiles-1.1.1+mc26.2.jar";
             "hash" = "sha512-ldCY65sUjOZwYpp3plX/9BKh+t4+c5XrBwHm8jQFMBxeCRwAp08jKlMWfuJazns/R3asIZOBu5KW7/msSMyCPQ==";
         };
+        _75wIf8Lw = {
+            "id" = "75wIf8Lw";
+            "file" = "kitchenprojectiles-1.1.1+mc26.4.jar";
+            "hash" = "sha512-QCLrU3+bv5fp4yjSONHewZveMWLVpILG/hYvbSIq3LDgg6M7UdYdKbLXRKr0nE1oNt/8jSpiOc92qFdGvx+fYg==";
+        };
     in {
         "9JDLu24z" = _9JDLu24z;
         "wjxwdBQJ" = _wjxwdBQJ;
@@ -212,6 +217,7 @@ let
         "UYc7YXtx" = _UYc7YXtx;
         "BUFw1pSQ" = _BUFw1pSQ;
         "a0VYtHbZ" = _a0VYtHbZ;
+        "75wIf8Lw" = _75wIf8Lw;
         "fabric-1.20.1" = _REPh5GDu;
         "fabric-1.21" = _iCwAfZDt;
         "fabric-1.21.1" = _iCwAfZDt;
@@ -226,6 +232,8 @@ let
         "fabric-26.1.2" = _BUFw1pSQ;
         "fabric-26.2" = _a0VYtHbZ;
         "fabric-26.3" = _UYc7YXtx;
+        "fabric-26.4-rc-2" = _75wIf8Lw;
+        "fabric-26.4" = _75wIf8Lw;
         "neoforge-1.21" = _aimG9ALl;
         "neoforge-1.21.1" = _O3Lf8MHF;
         "pkg-0.1.0+1.20.1" = _9JDLu24z;
@@ -263,7 +271,8 @@ let
         "pkg-1.1.1+mc26.3" = _UYc7YXtx;
         "pkg-1.1.1+mc26.1.2" = _BUFw1pSQ;
         "pkg-1.1.1+mc26.2" = _a0VYtHbZ;
-        "default" = _a0VYtHbZ;
+        "pkg-1.1.1+mc26.4" = _75wIf8Lw;
+        "default" = _75wIf8Lw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kitchen-projectiles";

@@ -46,6 +46,11 @@ let
             "file" = "peek-1.0.2.jar";
             "hash" = "sha512-zxlIyStiknyc8VYJ2Wlhg62uDK8DkRWliWemAqr8reuVUhTNdrk3E11hpltNm1muB+g0mzzQ465heiLPAqIR4w==";
         };
+        _NN7WHiyt = {
+            "id" = "NN7WHiyt";
+            "file" = "peek-1.0.2.jar";
+            "hash" = "sha512-hx8NkVjKlk5c/TwknqTlJ7kePWFMl6PsZw8n9XgOS5eRk7oEhJtsb7Rj5dKUf99ZWC3PffM+qUqlR7Lyd1AmHw==";
+        };
     in {
         "c9WlZmHR" = _c9WlZmHR;
         "7iHMOaVc" = _7iHMOaVc;
@@ -56,6 +61,7 @@ let
         "atLTQjeC" = _atLTQjeC;
         "ikypLswR" = _ikypLswR;
         "edSz7St2" = _edSz7St2;
+        "NN7WHiyt" = _NN7WHiyt;
         "fabric-1.21.7" = _7iHMOaVc;
         "fabric-1.21.8" = _7iHMOaVc;
         "fabric-1.21.9" = _CsemAoRR;
@@ -66,13 +72,14 @@ let
         "fabric-26.1.2" = _atLTQjeC;
         "fabric-26.2" = _ikypLswR;
         "fabric-26.3" = _edSz7St2;
+        "fabric-26.4" = _NN7WHiyt;
         "neoforge-1.21.9" = _QweybFCx;
         "neoforge-1.21.10" = _QweybFCx;
         "neoforge-1.21.11" = _vWlZQTXP;
         "pkg-1.0.0" = _c9WlZmHR;
         "pkg-1.0.1" = _QweybFCx;
-        "pkg-1.0.2" = _edSz7St2;
-        "default" = _edSz7St2;
+        "pkg-1.0.2" = _NN7WHiyt;
+        "default" = _NN7WHiyt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shulker-echest-tooltip";

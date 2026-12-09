@@ -41,6 +41,26 @@ let
             "file" = "distant-decorations-2.0.2.jar";
             "hash" = "sha512-ecOqcIe41M4f7RdOlVkDJ+g+3F5Br+Oa401m8QmJ8dBCxsq8qNKv03zB3g50+reXW4wTi8JSybJdBbtVEuqO6w==";
         };
+        _yzLAasHN = {
+            "id" = "yzLAasHN";
+            "file" = "distant-decorations-3.0.0.jar";
+            "hash" = "sha512-04n/PYgnMcei5tlasirhy7A+HQdwFJFWXQaCzZ9Nx8ahegDvvHdnBvrsrBYZJEXT2nQEtt9kCi7fijT2qLUOKA==";
+        };
+        _8PXijSkG = {
+            "id" = "8PXijSkG";
+            "file" = "distant-decorations-1.0.3.jar";
+            "hash" = "sha512-WV7X2bdwoB7vl2KYJ6OJH+zb7I2AEWMWGWFCgOwFrv43Sl273j6pU5FBwy2WwrMaePw9QyBvuyRBBPAp5t8VjA==";
+        };
+        _RhFiPXLP = {
+            "id" = "RhFiPXLP";
+            "file" = "distant-decorations-3.0.1.jar";
+            "hash" = "sha512-Khd2LSgtuBeYr60CS69lAoFOtvLQzRkVA5BFHxhoxBPg9vpSif8xkbVxzbGgnc8SyzUpQAQkmQv4zNmTZEkVUw==";
+        };
+        _JC62MYM0 = {
+            "id" = "JC62MYM0";
+            "file" = "distant-decorations-2.0.3.jar";
+            "hash" = "sha512-FqdIRcToKcTSZ77zK6m0DYtNUzf9frenUVg8DTn3PS7nb6XwlfmughAR3tQiq6jYjtOKe34rIbIAeGzPdNa3ew==";
+        };
     in {
         "RH6HElMj" = _RH6HElMj;
         "eEITzAAZ" = _eEITzAAZ;
@@ -50,8 +70,13 @@ let
         "oT6evFpX" = _oT6evFpX;
         "eTOObZBx" = _eTOObZBx;
         "T0Y2aL0e" = _T0Y2aL0e;
-        "fabric-26.2" = _eTOObZBx;
-        "fabric-26.3" = _T0Y2aL0e;
+        "yzLAasHN" = _yzLAasHN;
+        "8PXijSkG" = _8PXijSkG;
+        "RhFiPXLP" = _RhFiPXLP;
+        "JC62MYM0" = _JC62MYM0;
+        "fabric-26.2" = _8PXijSkG;
+        "fabric-26.3" = _JC62MYM0;
+        "fabric-26.4" = _RhFiPXLP;
         "pkg-0.1.0" = _RH6HElMj;
         "pkg-0.2.0" = _eEITzAAZ;
         "pkg-1.0.0" = _yBpuUdLY;
@@ -60,7 +85,11 @@ let
         "pkg-2.0.1" = _oT6evFpX;
         "pkg-1.0.2" = _eTOObZBx;
         "pkg-2.0.2" = _T0Y2aL0e;
-        "default" = _T0Y2aL0e;
+        "pkg-3.0.0" = _yzLAasHN;
+        "pkg-1.0.3" = _8PXijSkG;
+        "pkg-3.0.1" = _RhFiPXLP;
+        "pkg-2.0.3" = _JC62MYM0;
+        "default" = _JC62MYM0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "distant-decorations";

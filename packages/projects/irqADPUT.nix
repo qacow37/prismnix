@@ -26,12 +26,18 @@ let
             "file" = "autogg-1.0.1.jar";
             "hash" = "sha512-h6PTRW5szZGbbmaCnLsc5ZdyFnxbDKLO32A3E8Xv8amqxtMg8K+CzvDPSBsnVlWUEPjW+WuiDAsIA6vuCtgc1g==";
         };
+        _tLmempGF = {
+            "id" = "tLmempGF";
+            "file" = "autogg-1.0.1.jar";
+            "hash" = "sha512-hPSKpixFard88/KCCvoAmVOJPX1Bsu2Eo2eD0j2ZkB5esL3BpEBMfALwdQ7TxYYF3PPWFfVLn6EaypkDjpqURQ==";
+        };
     in {
         "wOlbPVLg" = _wOlbPVLg;
         "NN45ucby" = _NN45ucby;
         "7N4t4Ddn" = _7N4t4Ddn;
         "Fc0hgMTR" = _Fc0hgMTR;
         "GtIkykDe" = _GtIkykDe;
+        "tLmempGF" = _tLmempGF;
         "fabric-1.21" = _NN45ucby;
         "fabric-1.21.1" = _NN45ucby;
         "fabric-1.21.2" = _NN45ucby;
@@ -49,9 +55,10 @@ let
         "fabric-26.1.2" = _7N4t4Ddn;
         "fabric-26.2" = _Fc0hgMTR;
         "fabric-26.3" = _GtIkykDe;
+        "fabric-26.4" = _tLmempGF;
         "pkg-1.0.0" = _wOlbPVLg;
-        "pkg-1.0.1" = _GtIkykDe;
-        "default" = _GtIkykDe;
+        "pkg-1.0.1" = _tLmempGF;
+        "default" = _tLmempGF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hypixelautogg";

@@ -171,6 +171,16 @@ let
             "file" = "heros-journey-v2.0.4.jar";
             "hash" = "sha512-MnFwuerId0c1On6hWdhMGZoGiotBZ9St1C6Znj7WTyt5CKB3BNQ41j4ZJ0/JhIQWvbfwXUUIxo9hjS/foLstaA==";
         };
+        _mJ55Zoof = {
+            "id" = "mJ55Zoof";
+            "file" = "HerosJourney-v2.0.5-Data-Pack.zip";
+            "hash" = "sha512-e0YKvpDY8BKWhDeZcvqfiBQfPrlQB71+1hP8UapQaHsxTBwCY87KOzyKur7NwH8FzLofqyICHn6hYdNQc6qFSA==";
+        };
+        _hIzvlvQr = {
+            "id" = "hIzvlvQr";
+            "file" = "heros-journey-v2.0.5.jar";
+            "hash" = "sha512-vvRBBD8Cal2QkfwAb057Ku8+ca0rK8Ye81HMJ/ILuknzbKNXR7kVLNrEru7r1d8FAow+cfyEc8POLgJJqiCByA==";
+        };
     in {
         "AklkXaY3" = _AklkXaY3;
         "cLR0Zrxt" = _cLR0Zrxt;
@@ -206,6 +216,8 @@ let
         "wXAf7TfG" = _wXAf7TfG;
         "OVAq43kR" = _OVAq43kR;
         "dotwDavM" = _dotwDavM;
+        "mJ55Zoof" = _mJ55Zoof;
+        "hIzvlvQr" = _hIzvlvQr;
         "datapack-1.21.4" = _dTHyQ5Ov;
         "datapack-1.21.5" = _hTxBcRtS;
         "datapack-1.21.6" = _hTxBcRtS;
@@ -219,6 +231,7 @@ let
         "datapack-26.1.2" = _wm2M5NVV;
         "datapack-26.2" = _JP9yUQs8;
         "datapack-26.3" = _OVAq43kR;
+        "datapack-26.4" = _mJ55Zoof;
         "fabric-1.21.4" = _fhnkvmhf;
         "fabric-1.21.5" = _ZzT3xlG9;
         "fabric-1.21.6" = _ZzT3xlG9;
@@ -232,6 +245,7 @@ let
         "fabric-26.1.2" = _1mfvibZ3;
         "fabric-26.2" = _wXAf7TfG;
         "fabric-26.3" = _dotwDavM;
+        "fabric-26.4" = _hIzvlvQr;
         "forge-1.21.4" = _fhnkvmhf;
         "forge-1.21.5" = _ZzT3xlG9;
         "forge-1.21.6" = _ZzT3xlG9;
@@ -245,6 +259,7 @@ let
         "forge-26.1.2" = _1mfvibZ3;
         "forge-26.2" = _wXAf7TfG;
         "forge-26.3" = _dotwDavM;
+        "forge-26.4" = _hIzvlvQr;
         "neoforge-1.21.4" = _fhnkvmhf;
         "neoforge-1.21.5" = _ZzT3xlG9;
         "neoforge-1.21.6" = _ZzT3xlG9;
@@ -258,6 +273,7 @@ let
         "neoforge-26.1.2" = _1mfvibZ3;
         "neoforge-26.2" = _wXAf7TfG;
         "neoforge-26.3" = _dotwDavM;
+        "neoforge-26.4" = _hIzvlvQr;
         "quilt-1.21.4" = _fhnkvmhf;
         "quilt-1.21.5" = _ZzT3xlG9;
         "quilt-1.21.6" = _ZzT3xlG9;
@@ -271,6 +287,7 @@ let
         "quilt-26.1.2" = _1mfvibZ3;
         "quilt-26.2" = _wXAf7TfG;
         "quilt-26.3" = _dotwDavM;
+        "quilt-26.4" = _hIzvlvQr;
         "pkg-1.0" = _AklkXaY3;
         "pkg-1.0+mod" = _cLR0Zrxt;
         "pkg-1.1" = _mles9mxI;
@@ -305,7 +322,9 @@ let
         "pkg-v2.0.3+mod" = _wXAf7TfG;
         "pkg-v2.0.4" = _OVAq43kR;
         "pkg-v2.0.4+mod" = _dotwDavM;
-        "default" = _dotwDavM;
+        "pkg-v2.0.5" = _mJ55Zoof;
+        "pkg-v2.0.5+mod" = _hIzvlvQr;
+        "default" = _hIzvlvQr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "heros-journey";

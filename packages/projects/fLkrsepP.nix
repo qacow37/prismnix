@@ -141,6 +141,26 @@ let
             "file" = "BetterItemFrames-5.0.0.jar";
             "hash" = "sha512-Guor4ylARO4k3gkp5OnIjo+C6MaSH2I8i14+iitRGNYY730R8A8dZPL23uBc27/wFApMff0tCQ+EzlD3hKfw+g==";
         };
+        _sqxvteTD = {
+            "id" = "sqxvteTD";
+            "file" = "BetterItemFrames-6.0.0.jar";
+            "hash" = "sha512-K6Umtu0k3EqDdPsDYWZrtceYmnk/Cu57Ed20ADaZ+FEi5tTSxCiNzaBvNk64AyRB9s2XFgr0SGC0GZEB+ndIQg==";
+        };
+        _XldyPt2W = {
+            "id" = "XldyPt2W";
+            "file" = "BetterItemFrames-6.0.0.jar";
+            "hash" = "sha512-38JN4xAvlemhrvWh6KDfPc6TKhZtCkB16T1kHRhytLATpymfuK5gnZYBSLdTw8BkpQNag2YlQvR5wp1JL3sp3g==";
+        };
+        _GlWrjKWk = {
+            "id" = "GlWrjKWk";
+            "file" = "BetterItemFrames-7.0.0.jar";
+            "hash" = "sha512-UEAP+KHeHOiyMVMMGe6bHyOfphcOuJw1W9gwiBMhxFcZW46KOqh5jFr+rkUx1YtQNhp+IvYJFUuHKx0pj5j5BA==";
+        };
+        _CDZIEZBN = {
+            "id" = "CDZIEZBN";
+            "file" = "BetterItemFrames-7.0.0.jar";
+            "hash" = "sha512-9AtkFpxzClwJnRjgEUOpym5uDLv2GYw2t3YsEOhntUy1/SCjJAozsBlTNTandGBM5vVxSoSKfPLUICLw+0aG1Q==";
+        };
     in {
         "ScEURx7A" = _ScEURx7A;
         "kvouXoU0" = _kvouXoU0;
@@ -170,6 +190,10 @@ let
         "fMSPHaVt" = _fMSPHaVt;
         "2ifJaEEX" = _2ifJaEEX;
         "RiyBWXhJ" = _RiyBWXhJ;
+        "sqxvteTD" = _sqxvteTD;
+        "XldyPt2W" = _XldyPt2W;
+        "GlWrjKWk" = _GlWrjKWk;
+        "CDZIEZBN" = _CDZIEZBN;
         "neoforge-1.21.1" = _3LTzv904;
         "neoforge-1.21.4" = _t8NAz2JL;
         "neoforge-1.21.5" = _Tpu31XP5;
@@ -182,6 +206,8 @@ let
         "neoforge-26.1" = _fMSPHaVt;
         "neoforge-26.1.1" = _fMSPHaVt;
         "neoforge-26.2" = _RiyBWXhJ;
+        "neoforge-26.3" = _XldyPt2W;
+        "neoforge-26.4" = _CDZIEZBN;
         "fabric-1.21.1" = _3KBfZAgB;
         "fabric-1.21.5" = _m9M5ODjZ;
         "fabric-1.21.6" = _m9M5ODjZ;
@@ -193,6 +219,8 @@ let
         "fabric-26.1" = _AvYNnNTe;
         "fabric-26.1.1" = _AvYNnNTe;
         "fabric-26.2" = _2ifJaEEX;
+        "fabric-26.3" = _sqxvteTD;
+        "fabric-26.4" = _GlWrjKWk;
         "pkg-mc1.21.1-1.0" = _ScEURx7A;
         "pkg-mc1.21.1-1.1" = _kvouXoU0;
         "pkg-mc1.21.4-1.1" = _t8NAz2JL;
@@ -212,7 +240,11 @@ let
         "pkg-4.0.1+neoforge" = _fMSPHaVt;
         "pkg-5.0.0+fabric" = _2ifJaEEX;
         "pkg-5.0.0+neoforge" = _RiyBWXhJ;
-        "default" = _RiyBWXhJ;
+        "pkg-6.0.0+fabric" = _sqxvteTD;
+        "pkg-6.0.0+neoforge" = _XldyPt2W;
+        "pkg-7.0.0+fabric" = _GlWrjKWk;
+        "pkg-7.0.0+neoforge" = _CDZIEZBN;
+        "default" = _CDZIEZBN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-invisible-item-frames";

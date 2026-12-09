@@ -81,6 +81,16 @@ let
             "file" = "Lively Turtle Helmet.zip";
             "hash" = "sha512-EK43VJfsI1IZ3Ukqy+D+siB8sIOTTYJnltca0MuXSXEc4CTfYxCosJnLU2w0YSAJFnu2+sl+ozHUVlBwgpLkLQ==";
         };
+        _pTRvb4xg = {
+            "id" = "pTRvb4xg";
+            "file" = "LTH - Animation Packs.zip";
+            "hash" = "sha512-sG6RppuKY4ZaE7ZsA7lh+6but8pJgNxNFxIVWt1fiHPpppXops/md0DasTQawZKfDl/APgpW829g6X/VNSReJQ==";
+        };
+        _xu9C3qWc = {
+            "id" = "xu9C3qWc";
+            "file" = "Lively Turtle Helmet.zip";
+            "hash" = "sha512-wyHPRVpKbpNeBiYImIVVBM2JoDNyTmQVBXj7NUUQQUw/d/uHiII/EnasQfFwYv8RTeXLHJHzxlrhh9maj6cV/Q==";
+        };
     in {
         "z2coQWix" = _z2coQWix;
         "gGPRhhwP" = _gGPRhhwP;
@@ -98,12 +108,14 @@ let
         "y8zxtzHX" = _y8zxtzHX;
         "IS0eqTpu" = _IS0eqTpu;
         "1IWNRnrx" = _1IWNRnrx;
-        "minecraft-1.21" = _1IWNRnrx;
-        "minecraft-1.21.1" = _1IWNRnrx;
-        "minecraft-1.21.2" = _1IWNRnrx;
-        "minecraft-1.21.3" = _1IWNRnrx;
-        "minecraft-1.21.4" = _1IWNRnrx;
-        "minecraft-1.21.5" = _1IWNRnrx;
+        "pTRvb4xg" = _pTRvb4xg;
+        "xu9C3qWc" = _xu9C3qWc;
+        "minecraft-1.21" = _xu9C3qWc;
+        "minecraft-1.21.1" = _xu9C3qWc;
+        "minecraft-1.21.2" = _xu9C3qWc;
+        "minecraft-1.21.3" = _xu9C3qWc;
+        "minecraft-1.21.4" = _xu9C3qWc;
+        "minecraft-1.21.5" = _xu9C3qWc;
         "minecraft-1.20" = _SrOVE4De;
         "minecraft-1.20.1" = _SrOVE4De;
         "minecraft-1.20.2" = _SrOVE4De;
@@ -111,16 +123,17 @@ let
         "minecraft-1.20.4" = _SrOVE4De;
         "minecraft-1.20.5" = _SrOVE4De;
         "minecraft-1.20.6" = _SrOVE4De;
-        "minecraft-1.21.6" = _1IWNRnrx;
-        "minecraft-1.21.7" = _1IWNRnrx;
-        "minecraft-1.21.8" = _1IWNRnrx;
-        "minecraft-1.21.9" = _1IWNRnrx;
-        "minecraft-1.21.10" = _1IWNRnrx;
-        "minecraft-1.21.11" = _1IWNRnrx;
-        "minecraft-26.1" = _1IWNRnrx;
-        "minecraft-26.1.1" = _1IWNRnrx;
-        "minecraft-26.1.2" = _1IWNRnrx;
-        "minecraft-26.2" = _1IWNRnrx;
+        "minecraft-1.21.6" = _xu9C3qWc;
+        "minecraft-1.21.7" = _xu9C3qWc;
+        "minecraft-1.21.8" = _xu9C3qWc;
+        "minecraft-1.21.9" = _xu9C3qWc;
+        "minecraft-1.21.10" = _xu9C3qWc;
+        "minecraft-1.21.11" = _xu9C3qWc;
+        "minecraft-26.1" = _xu9C3qWc;
+        "minecraft-26.1.1" = _xu9C3qWc;
+        "minecraft-26.1.2" = _xu9C3qWc;
+        "minecraft-26.2" = _xu9C3qWc;
+        "minecraft-26.3" = _xu9C3qWc;
         "pkg-v0.5b" = _z2coQWix;
         "pkg-v0.6" = _gGPRhhwP;
         "pkg-v0.6b" = _cqT2T1lH;
@@ -137,7 +150,9 @@ let
         "pkg-v1.3b" = _y8zxtzHX;
         "pkg-v1.4xAP" = _IS0eqTpu;
         "pkg-v1.4" = _1IWNRnrx;
-        "default" = _1IWNRnrx;
+        "pkg-v1.5xAP" = _pTRvb4xg;
+        "pkg-v1.5" = _xu9C3qWc;
+        "default" = _xu9C3qWc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lively-turtle-helmet";

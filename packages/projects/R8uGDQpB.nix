@@ -691,6 +691,16 @@ let
             "file" = "worldweaver-21.0.35.jar";
             "hash" = "sha512-NslxgeFBynVQVOIkpMdpISKk3hQSo8TWQjW3Nep0lWZbbCE7gpm+JWXnM90AQv+Lo90kYZ1AO9MY7tZ573Zbew==";
         };
+        _qxV5W7ln = {
+            "id" = "qxV5W7ln";
+            "file" = "worldweaver-26.4.0-fabric.jar";
+            "hash" = "sha512-pZ969k1Z97Vl18VGVISRM4UBhHmWQztAL6OTOELy22YcYb/XzZu2tXXcYl9zANtWEla0uTjMRKYzz8mevkwL7Q==";
+        };
+        _Zf7p3tG3 = {
+            "id" = "Zf7p3tG3";
+            "file" = "worldweaver-26.4.0.jar";
+            "hash" = "sha512-aKEX200KKwUroaeLJ714+aCEz4ZymSGBs9RTOx1e8An5U5+Fy2O8Za3idgPK5mGZweQXn07kfhkAv8ANksfCAg==";
+        };
     in {
         "b5oHgO1t" = _b5oHgO1t;
         "nAsLkO2i" = _nAsLkO2i;
@@ -830,6 +840,8 @@ let
         "VtBwUBfJ" = _VtBwUBfJ;
         "T3hOrN6V" = _T3hOrN6V;
         "BbJSxTDS" = _BbJSxTDS;
+        "qxV5W7ln" = _qxV5W7ln;
+        "Zf7p3tG3" = _Zf7p3tG3;
         "neoforge-1.21" = _OgiL2RzS;
         "neoforge-1.21.1" = _BbJSxTDS;
         "neoforge-1.21.11" = _a9n9XiGD;
@@ -838,6 +850,7 @@ let
         "neoforge-26.1.2" = _hVMT5x9V;
         "neoforge-26.2" = _6p8rPkn6;
         "neoforge-26.3" = _T3hOrN6V;
+        "neoforge-26.4" = _Zf7p3tG3;
         "fabric-1.21" = _h7G2Ec8W;
         "fabric-1.21.1" = _h7G2Ec8W;
         "fabric-1.21.11" = _UedM9xSY;
@@ -846,6 +859,7 @@ let
         "fabric-26.1.2" = _QORpPpc0;
         "fabric-26.2" = _ynl1nuvF;
         "fabric-26.3" = _VtBwUBfJ;
+        "fabric-26.4" = _qxV5W7ln;
         "quilt-1.21" = _h7G2Ec8W;
         "quilt-1.21.1" = _h7G2Ec8W;
         "quilt-1.21.11" = _UedM9xSY;
@@ -854,6 +868,7 @@ let
         "quilt-26.1.2" = _QORpPpc0;
         "quilt-26.2" = _ynl1nuvF;
         "quilt-26.3" = _VtBwUBfJ;
+        "quilt-26.4" = _qxV5W7ln;
         "pkg-21.0.14" = _b5oHgO1t;
         "pkg-21.0.15" = _nAsLkO2i;
         "pkg-21.0.16" = _xYmfRZPm;
@@ -991,7 +1006,9 @@ let
         "pkg-26.3.7-fabric" = _VtBwUBfJ;
         "pkg-26.3.10" = _T3hOrN6V;
         "pkg-21.0.35" = _BbJSxTDS;
-        "default" = _BbJSxTDS;
+        "pkg-26.4.0-fabric" = _qxV5W7ln;
+        "pkg-26.4.0" = _Zf7p3tG3;
+        "default" = _Zf7p3tG3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "worldweaver-neoforge";

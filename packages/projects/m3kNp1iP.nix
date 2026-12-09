@@ -591,6 +591,11 @@ let
             "file" = "polytime-1.3.5+26.3.jar";
             "hash" = "sha512-beQoK9HcHlFpQnLGFvqtQzc+iGQvuXHMhuepQPQ0uLB1y+Cn2Sy0kG0qzvW9r1CnP1r4qIkjbcW31MxwJ0YgVA==";
         };
+        _SPJH8VrC = {
+            "id" = "SPJH8VrC";
+            "file" = "polytime-1.3.6+26.4.jar";
+            "hash" = "sha512-B3K+JtX8X21So7r5XJGLFLYly4ZMSha6LJ5ghQmM/2SZYSxrFmJoHvYm8Y93b6FgKN6N6PdaQONVjEeQlbB5ng==";
+        };
     in {
         "7eFxBnuh" = _7eFxBnuh;
         "jyV5zKKf" = _jyV5zKKf;
@@ -710,6 +715,7 @@ let
         "HqgThcUK" = _HqgThcUK;
         "RQ2Mr9WI" = _RQ2Mr9WI;
         "XrJ1WF4I" = _XrJ1WF4I;
+        "SPJH8VrC" = _SPJH8VrC;
         "forge-1.8.9" = _n5yBVXbc;
         "forge-1.12.2" = _yHHdSjbb;
         "fabric-1.21.1" = _UjM6m7wE;
@@ -723,6 +729,7 @@ let
         "fabric-26.1.2" = _HqgThcUK;
         "fabric-26.2" = _RQ2Mr9WI;
         "fabric-26.3" = _XrJ1WF4I;
+        "fabric-26.4" = _SPJH8VrC;
         "ornithe-1.8.9" = _bmtMI7Yn;
         "pkg-v1.0.0" = _jyV5zKKf;
         "pkg-v1.0.1" = _LxJawQVw;
@@ -740,7 +747,8 @@ let
         "pkg-v1.3.3" = _gg2SteOh;
         "pkg-v1.3.4" = _kOX85Kyz;
         "pkg-v1.3.5" = _XrJ1WF4I;
-        "default" = _XrJ1WF4I;
+        "pkg-v1.3.6" = _SPJH8VrC;
+        "default" = _SPJH8VrC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polytime";

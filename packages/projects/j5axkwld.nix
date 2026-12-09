@@ -711,6 +711,16 @@ let
             "file" = "spookydoors-forge-1.21.1-21.1.15.jar";
             "hash" = "sha512-tT3U1jZdSHnpi5PD5afNchXj5oLYjotykfTrXJbdYClykRRNn4p6PrLdRnaIUDvOLViuEv9+C0gwBmw+XhhQwQ==";
         };
+        _CX42hV34 = {
+            "id" = "CX42hV34";
+            "file" = "spookydoors-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-XKykOayhMIqdxTxZsx5hidoYH2yg5FOEICpFGgE+UVnaDaV9fez8GaWGy8YCihs4zZe0YoTy0mVP65QtJUKkIQ==";
+        };
+        _LvIBLrPJ = {
+            "id" = "LvIBLrPJ";
+            "file" = "spookydoors-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-WZBeJ9rCudV5d2ZmQ81klFeTtdwn536pswF0i1GNuD0BRrH5keh/HrBfMWh67O+irQ/ZqGfB5AOwAJ6SocU45Q==";
+        };
     in {
         "1KqXVPWm" = _1KqXVPWm;
         "LNFFJ32V" = _LNFFJ32V;
@@ -854,6 +864,8 @@ let
         "C5yqOgcp" = _C5yqOgcp;
         "5D0R1tMH" = _5D0R1tMH;
         "pQHCEKtk" = _pQHCEKtk;
+        "CX42hV34" = _CX42hV34;
+        "LvIBLrPJ" = _LvIBLrPJ;
         "fabric-1.20" = _zrCYg6xF;
         "fabric-1.20.1" = _zrCYg6xF;
         "fabric-1.21" = _6Z32Hule;
@@ -868,6 +880,7 @@ let
         "fabric-26.1.2" = _3IXMghyx;
         "fabric-26.2" = _5tk8zLOZ;
         "fabric-26.3" = _TE6M2Q8O;
+        "fabric-26.4" = _CX42hV34;
         "forge-1.20" = _eUgdsrPK;
         "forge-1.20.1" = _eUgdsrPK;
         "forge-1.21" = _EtoGcnV6;
@@ -890,6 +903,7 @@ let
         "neoforge-26.1.2" = _cZIvRa9G;
         "neoforge-26.2" = _xQsVvBKj;
         "neoforge-26.3" = _E2Fa2tzK;
+        "neoforge-26.4" = _LvIBLrPJ;
         "pkg-20.1.1+fabric-1.20.1" = _1KqXVPWm;
         "pkg-20.1.1+forge-1.20.1" = _LNFFJ32V;
         "pkg-21.1.1+fabric-1.21.1" = _ClwJnuXe;
@@ -1032,7 +1046,9 @@ let
         "pkg-21.1.15+fabric-1.21.1" = _C5yqOgcp;
         "pkg-21.1.15+neoforge-1.21.1" = _5D0R1tMH;
         "pkg-21.1.15+forge-1.21.1" = _pQHCEKtk;
-        "default" = _pQHCEKtk;
+        "pkg-26.4.0.1+fabric-26.4" = _CX42hV34;
+        "pkg-26.4.0.1+neoforge-26.4" = _LvIBLrPJ;
+        "default" = _LvIBLrPJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spooky-doors";

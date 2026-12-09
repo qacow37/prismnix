@@ -126,6 +126,26 @@ let
             "file" = "naturalcharcoal-26.1.2-1.3.jar";
             "hash" = "sha512-DUr6FAFK7hjglJ7N8LKDIGFxukU9rIugy90vRrAK9bID7WbAOiz1Id6wCgXg5RXrFGzFNwyBwu78onankeSdvA==";
         };
+        _E84o0CPo = {
+            "id" = "E84o0CPo";
+            "file" = "naturalcharcoal-1.20.1-1.4.jar";
+            "hash" = "sha512-Q81Kzyke1+RjkBhgGOvUMWowixNiaet5yZj4xCKI35EDZY7OD013c/7fEIdHxG4T2b81HnMBeSAWtQ29jNdnZA==";
+        };
+        _GSlDg2EJ = {
+            "id" = "GSlDg2EJ";
+            "file" = "naturalcharcoal-1.21.1-1.4.jar";
+            "hash" = "sha512-xVoCleUosvNiC1/NL4KM9URH9YN2mXtBainJ5Gbw9mDyWJ7gsFXQLCkn/Xrc2FmHhtPcJup3EKp3WuHuYuq1DA==";
+        };
+        _HRggGsTu = {
+            "id" = "HRggGsTu";
+            "file" = "naturalcharcoal-26.1.2-1.4.jar";
+            "hash" = "sha512-QTjfaFBX6/f0jLEsIAqa1VBo9AgmMMUOET7AY6JFgwzffpdLCtx9NOZfnZ5RruA+1eYPfpIYB0zPaZFHSLHFjQ==";
+        };
+        _WsYVusqz = {
+            "id" = "WsYVusqz";
+            "file" = "naturalcharcoal-26.3.0-1.4.jar";
+            "hash" = "sha512-PI9SGh/xZDi18LXBbRLaE02VrukWO5Rxe/4YR0Fq3hSN8zCjemm5TFwMflg4hggBgK/p5J4nPVOWaah1u7b+rA==";
+        };
     in {
         "XSlF2H6L" = _XSlF2H6L;
         "ZHl08grF" = _ZHl08grF;
@@ -152,9 +172,13 @@ let
         "G8LfpQAN" = _G8LfpQAN;
         "EZTgOX7E" = _EZTgOX7E;
         "SVs1hyR4" = _SVs1hyR4;
-        "fabric-1.20.1" = _LCI1QgsA;
-        "fabric-1.21" = _btOGtv5V;
-        "fabric-1.21.1" = _btOGtv5V;
+        "E84o0CPo" = _E84o0CPo;
+        "GSlDg2EJ" = _GSlDg2EJ;
+        "HRggGsTu" = _HRggGsTu;
+        "WsYVusqz" = _WsYVusqz;
+        "fabric-1.20.1" = _E84o0CPo;
+        "fabric-1.21" = _GSlDg2EJ;
+        "fabric-1.21.1" = _GSlDg2EJ;
         "fabric-1.21.4" = _GvSyfR79;
         "fabric-1.21.5" = _cl8Mm0YG;
         "fabric-1.21.6" = _rd3GB1Xv;
@@ -165,12 +189,12 @@ let
         "fabric-1.21.11" = _UEvbJMLu;
         "fabric-26.1" = _i3tvTJtp;
         "fabric-26.1.1" = _dkgWnSZk;
-        "fabric-26.1.2" = _SVs1hyR4;
+        "fabric-26.1.2" = _HRggGsTu;
         "fabric-26.2" = _G8LfpQAN;
-        "fabric-26.3" = _EZTgOX7E;
-        "forge-1.20.1" = _LCI1QgsA;
-        "forge-1.21" = _btOGtv5V;
-        "forge-1.21.1" = _btOGtv5V;
+        "fabric-26.3" = _WsYVusqz;
+        "forge-1.20.1" = _E84o0CPo;
+        "forge-1.21" = _GSlDg2EJ;
+        "forge-1.21.1" = _GSlDg2EJ;
         "forge-1.21.4" = _GvSyfR79;
         "forge-1.21.5" = _cl8Mm0YG;
         "forge-1.21.6" = _rd3GB1Xv;
@@ -181,12 +205,12 @@ let
         "forge-1.21.11" = _UEvbJMLu;
         "forge-26.1" = _i3tvTJtp;
         "forge-26.1.1" = _dkgWnSZk;
-        "forge-26.1.2" = _SVs1hyR4;
+        "forge-26.1.2" = _HRggGsTu;
         "forge-26.2" = _G8LfpQAN;
-        "forge-26.3" = _EZTgOX7E;
-        "neoforge-1.20.1" = _LCI1QgsA;
-        "neoforge-1.21" = _btOGtv5V;
-        "neoforge-1.21.1" = _btOGtv5V;
+        "forge-26.3" = _WsYVusqz;
+        "neoforge-1.20.1" = _E84o0CPo;
+        "neoforge-1.21" = _GSlDg2EJ;
+        "neoforge-1.21.1" = _GSlDg2EJ;
         "neoforge-1.21.4" = _GvSyfR79;
         "neoforge-1.21.5" = _cl8Mm0YG;
         "neoforge-1.21.6" = _rd3GB1Xv;
@@ -197,12 +221,12 @@ let
         "neoforge-1.21.11" = _UEvbJMLu;
         "neoforge-26.1" = _i3tvTJtp;
         "neoforge-26.1.1" = _dkgWnSZk;
-        "neoforge-26.1.2" = _SVs1hyR4;
+        "neoforge-26.1.2" = _HRggGsTu;
         "neoforge-26.2" = _G8LfpQAN;
-        "neoforge-26.3" = _EZTgOX7E;
-        "quilt-1.20.1" = _LCI1QgsA;
-        "quilt-1.21" = _btOGtv5V;
-        "quilt-1.21.1" = _btOGtv5V;
+        "neoforge-26.3" = _WsYVusqz;
+        "quilt-1.20.1" = _E84o0CPo;
+        "quilt-1.21" = _GSlDg2EJ;
+        "quilt-1.21.1" = _GSlDg2EJ;
         "quilt-1.21.4" = _GvSyfR79;
         "quilt-1.21.5" = _cl8Mm0YG;
         "quilt-1.21.6" = _rd3GB1Xv;
@@ -213,9 +237,9 @@ let
         "quilt-1.21.11" = _UEvbJMLu;
         "quilt-26.1" = _i3tvTJtp;
         "quilt-26.1.1" = _dkgWnSZk;
-        "quilt-26.1.2" = _SVs1hyR4;
+        "quilt-26.1.2" = _HRggGsTu;
         "quilt-26.2" = _G8LfpQAN;
-        "quilt-26.3" = _EZTgOX7E;
+        "quilt-26.3" = _WsYVusqz;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _XSlF2H6L;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _ZHl08grF;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _O1ERZrSk;
@@ -241,7 +265,11 @@ let
         "pkg-26.2.0-1.3-fabric+forge+neo" = _G8LfpQAN;
         "pkg-26.3.0-1.3-fabric+forge+neo" = _EZTgOX7E;
         "pkg-26.1.2-1.3-fabric+forge+neo" = _SVs1hyR4;
-        "default" = _SVs1hyR4;
+        "pkg-1.20.1-1.4-fabric+forge+neo" = _E84o0CPo;
+        "pkg-1.21.1-1.4-fabric+forge+neo" = _GSlDg2EJ;
+        "pkg-26.1.2-1.4-fabric+forge+neo" = _HRggGsTu;
+        "pkg-26.3.0-1.4-fabric+forge+neo" = _WsYVusqz;
+        "default" = _WsYVusqz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "natural-charcoal";

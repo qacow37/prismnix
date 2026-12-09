@@ -96,6 +96,11 @@ let
             "file" = "PAPanorama-WildernessBound.zip";
             "hash" = "sha512-F3hyFKdV0/gq5ziqwKaygbeZU31XNKhNJTRkpPArN/ZybPINo4SMVEb4rGzfsezb4PeXlEtivp/4VDPFHbWd7g==";
         };
+        _3I67JJxI = {
+            "id" = "3I67JJxI";
+            "file" = "PAPanorama-DeepFreeze.zip";
+            "hash" = "sha512-VcLO20SU39U2Bwc7LFornYXFketn4rb7QB4uideVCRlVSpgc8JlAFRcigfm3pjtHXYUD26JxHQi3w8nnY54bUA==";
+        };
     in {
         "yEzllRR8" = _yEzllRR8;
         "63uyQ80a" = _63uyQ80a;
@@ -116,6 +121,7 @@ let
         "84DZ5M7K" = _84DZ5M7K;
         "9bgSKgWe" = _9bgSKgWe;
         "wdazNA7h" = _wdazNA7h;
+        "3I67JJxI" = _3I67JJxI;
         "minecraft-1.21.5-pre1" = _yEzllRR8;
         "minecraft-1.21.5-pre2" = _yEzllRR8;
         "minecraft-1.21.5" = _xJcngWmr;
@@ -165,6 +171,7 @@ let
         "minecraft-26.1.2" = _84DZ5M7K;
         "minecraft-26.2" = _9bgSKgWe;
         "minecraft-26.3" = _wdazNA7h;
+        "minecraft-26.4" = _3I67JJxI;
         "pkg-1.21.5" = _xJcngWmr;
         "pkg-1.21.6" = _SVaZX1nn;
         "pkg-1.21.8" = _YE5d0HAo;
@@ -180,7 +187,8 @@ let
         "pkg-26.1" = _84DZ5M7K;
         "pkg-26.2" = _9bgSKgWe;
         "pkg-26.3" = _wdazNA7h;
-        "default" = _wdazNA7h;
+        "pkg-26.4" = _3I67JJxI;
+        "default" = _3I67JJxI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "programmer-art-panorama";

@@ -106,6 +106,16 @@ let
             "file" = "show-my-world-neoforge-1.3.1.jar";
             "hash" = "sha512-AIrNz7PK8QzlrURHDBoHiuLExVrdZamTDcY0xrrXxBWNJPmo+lnhDw0wDy3l60iTj9dDBSpBgL/6y1pSxiE9Hw==";
         };
+        _p3pwRWse = {
+            "id" = "p3pwRWse";
+            "file" = "show-my-world-fabric-1.3.2.jar";
+            "hash" = "sha512-jzR+BGoupTLigb4PMI7B1fNuElRC+MMLN7jxuiHkFtLOxOwFcQ/+iIrzlN8bbRnov8zsxWLNn0Gh4L0CutDr0w==";
+        };
+        _sPMMkYKz = {
+            "id" = "sPMMkYKz";
+            "file" = "show-my-world-neoforge-1.3.2.jar";
+            "hash" = "sha512-D/zAcmMHtpG0DEFeZYhqqZIwgIdl2dJCpewCWdwR7eO/cUsK4bxFscEOMV2Lmj9PYqxH9/QbtqKMtrXVFM8Ukg==";
+        };
     in {
         "YiRhd6Ub" = _YiRhd6Ub;
         "r12m1QlY" = _r12m1QlY;
@@ -128,6 +138,8 @@ let
         "xJBbNUCR" = _xJBbNUCR;
         "WB2nM141" = _WB2nM141;
         "akwHrORs" = _akwHrORs;
+        "p3pwRWse" = _p3pwRWse;
+        "sPMMkYKz" = _sPMMkYKz;
         "fabric-26.2" = _fr3kdyzV;
         "fabric-26.1" = _5VzzCueu;
         "fabric-26.1.1-rc-1" = _5VzzCueu;
@@ -138,6 +150,7 @@ let
         "fabric-1.21.11" = _Td34vjpu;
         "fabric-26.3" = _jwrf5qDX;
         "fabric-1.21.1" = _WB2nM141;
+        "fabric-26.4" = _p3pwRWse;
         "quilt-26.2" = _fr3kdyzV;
         "quilt-26.1" = _5VzzCueu;
         "quilt-26.1.1-rc-1" = _5VzzCueu;
@@ -148,6 +161,7 @@ let
         "quilt-1.21.11" = _Td34vjpu;
         "quilt-26.3" = _jwrf5qDX;
         "quilt-1.21.1" = _WB2nM141;
+        "quilt-26.4" = _p3pwRWse;
         "neoforge-26.2" = _lL7Vj4TE;
         "neoforge-26.1" = _cFxyeQ3A;
         "neoforge-26.1.1-rc-1" = _cFxyeQ3A;
@@ -158,6 +172,7 @@ let
         "neoforge-1.21.11" = _xJBbNUCR;
         "neoforge-26.3" = _sBYm66ew;
         "neoforge-1.21.1" = _akwHrORs;
+        "neoforge-26.4" = _sPMMkYKz;
         "pkg-1.0.0" = _YiRhd6Ub;
         "pkg-1.1.0" = _r12m1QlY;
         "pkg-1.1.0+neoforge" = _ejdQsbje;
@@ -168,7 +183,9 @@ let
         "pkg-1.3.0+neoforge" = _lL7Vj4TE;
         "pkg-1.3.1+fabric" = _WB2nM141;
         "pkg-1.3.1+neoforge" = _akwHrORs;
-        "default" = _akwHrORs;
+        "pkg-1.3.2+fabric" = _p3pwRWse;
+        "pkg-1.3.2+neoforge" = _sPMMkYKz;
+        "default" = _sPMMkYKz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "show-my-world";

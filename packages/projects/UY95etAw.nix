@@ -291,6 +291,16 @@ let
             "file" = "rewithered-fabric-1.0.15+1.21.1.jar";
             "hash" = "sha512-S7qN30Bp1DOXOZ6t5rAn6SdfIdnqE6nZ1VPwYFkg2T0sTC0P0DhlRL8YD6HKqMtGZb6BDc9vbpePl64mU0J4Bg==";
         };
+        _KFTDTleA = {
+            "id" = "KFTDTleA";
+            "file" = "rewithered-neoforge-1.0.15+26.3.jar";
+            "hash" = "sha512-0q8yswC52I16B2Uuu726xtC/zzhWlLV2gL46ptnjU1a2gtC1ctAFtUrs2LRo3KJ18Vj+ClsTBBghYBHNyiZbOg==";
+        };
+        _EOddRJnJ = {
+            "id" = "EOddRJnJ";
+            "file" = "rewithered-fabric-1.0.15+26.4.jar";
+            "hash" = "sha512-i6jov6cUPn6YwNX6X0cmDAdHmoYVXX8/CXWyeTsHff0IwRV5qa79zmPOQxmW3RY38HMjxP+U/lmkuGI4gysKuA==";
+        };
     in {
         "6Omsx9qp" = _6Omsx9qp;
         "J6py8aOk" = _J6py8aOk;
@@ -350,6 +360,8 @@ let
         "cmawuNgP" = _cmawuNgP;
         "kk6imOj6" = _kk6imOj6;
         "6iKNEswG" = _6iKNEswG;
+        "KFTDTleA" = _KFTDTleA;
+        "EOddRJnJ" = _EOddRJnJ;
         "fabric-1.21.8" = _w3MlLyYo;
         "fabric-1.21.1" = _6iKNEswG;
         "fabric-1.21.10" = _rBqZHRHw;
@@ -360,6 +372,7 @@ let
         "fabric-26.2" = _VDOJB7Ia;
         "fabric-1.21" = _6iKNEswG;
         "fabric-26.3" = _cmawuNgP;
+        "fabric-26.4" = _EOddRJnJ;
         "neoforge-1.21.8" = _QsCx6X9h;
         "neoforge-1.21.1" = _bs71OH48;
         "neoforge-1.21.10" = _mTXP2xRq;
@@ -369,6 +382,7 @@ let
         "neoforge-26.1.2" = _bRi5l6lR;
         "neoforge-1.21" = _bs71OH48;
         "neoforge-26.2" = _1iALvyNS;
+        "neoforge-26.3" = _KFTDTleA;
         "pkg-1.0.0+1.21.8" = _6Omsx9qp;
         "pkg-1.0.0+1.21.1" = _J6py8aOk;
         "pkg-1.0.1+1.21.8" = _QsCx6X9h;
@@ -418,8 +432,9 @@ let
         "pkg-1.0.15+1.21.1" = _6iKNEswG;
         "pkg-1.0.15+26.2" = _VDOJB7Ia;
         "pkg-1.0.15+26.1.2" = _kk6imOj6;
-        "pkg-1.0.15+26.3" = _cmawuNgP;
-        "default" = _6iKNEswG;
+        "pkg-1.0.15+26.3" = _KFTDTleA;
+        "pkg-1.0.15+26.4" = _EOddRJnJ;
+        "default" = _EOddRJnJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rewithered";

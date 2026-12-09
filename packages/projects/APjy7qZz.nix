@@ -51,6 +51,11 @@ let
             "file" = "vertical-slabs-2.2.0-26.3.jar";
             "hash" = "sha512-QeCwtoyQUpZf80WnsDkfTADpDlyrMV/5aRZeR21GvXiiC93lHe2pu7eJ6HmmsjIQXCtNlyNnNqFVvQjCHzxq1w==";
         };
+        _uVdpL47c = {
+            "id" = "uVdpL47c";
+            "file" = "vertical-slabs-2.2.0-26.4.jar";
+            "hash" = "sha512-71N6WuliN04ZXwwQhaZ2ZVqqZztKem0ys84MkemiPqvCJAZjN8tLs/w5cmOOqHxOhSVz2/AQY3trUvRiqqcI9A==";
+        };
     in {
         "CEXbd31d" = _CEXbd31d;
         "cJKGJr7E" = _cJKGJr7E;
@@ -62,6 +67,7 @@ let
         "vHcuKQs8" = _vHcuKQs8;
         "YCaMleZT" = _YCaMleZT;
         "doA0HC6z" = _doA0HC6z;
+        "uVdpL47c" = _uVdpL47c;
         "fabric-1.20.5" = _CEXbd31d;
         "fabric-1.20.6" = _CEXbd31d;
         "fabric-1.21" = _g8Snw529;
@@ -78,6 +84,7 @@ let
         "fabric-26.1" = _vHcuKQs8;
         "fabric-26.2" = _YCaMleZT;
         "fabric-26.3" = _doA0HC6z;
+        "fabric-26.4" = _uVdpL47c;
         "pkg-2.0.4" = _CEXbd31d;
         "pkg-2.0.5" = _cJKGJr7E;
         "pkg-2.1.0" = _keFzS0I9;
@@ -88,7 +95,8 @@ let
         "pkg-2.1.3-26.1" = _vHcuKQs8;
         "pkg-2.1.4-26.2" = _YCaMleZT;
         "pkg-2.2.0-26.3" = _doA0HC6z;
-        "default" = _doA0HC6z;
+        "pkg-2.2.0-26.4" = _uVdpL47c;
+        "default" = _uVdpL47c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hearthian-vertical-slabs";

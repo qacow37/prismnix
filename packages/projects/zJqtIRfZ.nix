@@ -126,6 +126,11 @@ let
             "file" = "! §3§6Small Held Items v2.1.1.zip";
             "hash" = "sha512-jC+5UT1XMKjGz7VAxThvOVaC7CW0g4YSpaIY+Igy+wgaT45WThN5X43IDrWGzJZH0v8u4nLDJu8IiAXYda/Sug==";
         };
+        _s0Nl122R = {
+            "id" = "s0Nl122R";
+            "file" = "! §3§6Small Held Items v2.1.2.zip";
+            "hash" = "sha512-eqiDa3c8yqgSVCzeVK+7yVzBpcyN+m6nep+1BF4JNMlnpFTJ24BC7goUlvWH8mPFHmH839Nxs2Pqtzv0moZSEg==";
+        };
     in {
         "ic6QY6FP" = _ic6QY6FP;
         "D472Ee4R" = _D472Ee4R;
@@ -152,6 +157,7 @@ let
         "3sFQmvjk" = _3sFQmvjk;
         "mVjYpQNg" = _mVjYpQNg;
         "7PM2UF4J" = _7PM2UF4J;
+        "s0Nl122R" = _s0Nl122R;
         "minecraft-1.20" = _mVjYpQNg;
         "minecraft-1.20.1" = _mVjYpQNg;
         "minecraft-1.20.2" = _mVjYpQNg;
@@ -194,7 +200,7 @@ let
         "minecraft-1.19.2" = _3We3LZWC;
         "minecraft-1.19.3" = _3We3LZWC;
         "minecraft-1.19.4" = _3We3LZWC;
-        "minecraft-1.21" = _7PM2UF4J;
+        "minecraft-1.21" = _s0Nl122R;
         "minecraft-1.9" = _lbmJ10oQ;
         "minecraft-1.9.1" = _lbmJ10oQ;
         "minecraft-1.9.2" = _lbmJ10oQ;
@@ -212,21 +218,21 @@ let
         "minecraft-1.13" = _3We3LZWC;
         "minecraft-1.13.1" = _3We3LZWC;
         "minecraft-1.13.2" = _3We3LZWC;
-        "minecraft-1.21.1" = _7PM2UF4J;
-        "minecraft-1.21.2" = _7PM2UF4J;
-        "minecraft-1.21.3" = _7PM2UF4J;
-        "minecraft-1.21.4" = _7PM2UF4J;
-        "minecraft-1.21.5" = _7PM2UF4J;
-        "minecraft-1.21.6" = _7PM2UF4J;
-        "minecraft-1.21.7" = _7PM2UF4J;
-        "minecraft-1.21.8" = _7PM2UF4J;
-        "minecraft-1.21.9" = _7PM2UF4J;
-        "minecraft-1.21.10" = _7PM2UF4J;
-        "minecraft-1.21.11" = _7PM2UF4J;
-        "minecraft-26.1" = _7PM2UF4J;
-        "minecraft-26.1.1" = _7PM2UF4J;
-        "minecraft-26.1.2" = _7PM2UF4J;
-        "minecraft-26.2" = _7PM2UF4J;
+        "minecraft-1.21.1" = _s0Nl122R;
+        "minecraft-1.21.2" = _s0Nl122R;
+        "minecraft-1.21.3" = _s0Nl122R;
+        "minecraft-1.21.4" = _s0Nl122R;
+        "minecraft-1.21.5" = _s0Nl122R;
+        "minecraft-1.21.6" = _s0Nl122R;
+        "minecraft-1.21.7" = _s0Nl122R;
+        "minecraft-1.21.8" = _s0Nl122R;
+        "minecraft-1.21.9" = _s0Nl122R;
+        "minecraft-1.21.10" = _s0Nl122R;
+        "minecraft-1.21.11" = _s0Nl122R;
+        "minecraft-26.1" = _s0Nl122R;
+        "minecraft-26.1.1" = _s0Nl122R;
+        "minecraft-26.1.2" = _s0Nl122R;
+        "minecraft-26.2" = _s0Nl122R;
         "minecraft-24w33a" = _7PM2UF4J;
         "minecraft-24w34a" = _7PM2UF4J;
         "minecraft-24w35a" = _7PM2UF4J;
@@ -240,7 +246,8 @@ let
         "minecraft-24w44a" = _7PM2UF4J;
         "minecraft-24w45a" = _7PM2UF4J;
         "minecraft-24w46a" = _7PM2UF4J;
-        "minecraft-26.3" = _7PM2UF4J;
+        "minecraft-26.3" = _s0Nl122R;
+        "minecraft-26.4" = _s0Nl122R;
         "pkg-1.0" = _D472Ee4R;
         "pkg-1.1" = _ue2xzDm9;
         "pkg-1.2" = _jXv1JnZO;
@@ -264,7 +271,8 @@ let
         "pkg-2.1" = _3sFQmvjk;
         "pkg-2.1.1+1.20" = _mVjYpQNg;
         "pkg-2.1.1+1.21" = _7PM2UF4J;
-        "default" = _7PM2UF4J;
+        "pkg-2.1.2+1.21" = _s0Nl122R;
+        "default" = _s0Nl122R;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "small-held-items";

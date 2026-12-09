@@ -346,6 +346,16 @@ let
             "file" = "veinminer-client-neoforge-2.14.1+1.21.1.jar";
             "hash" = "sha512-2HKq/hEAHVonle0iQZBi0jEJE4xMOZDvZ7/nXXabdwuITbi7uD70zb0d4evALIOZorFAEg0qHStWERW1p8eCaQ==";
         };
+        _p2BbfNB8 = {
+            "id" = "p2BbfNB8";
+            "file" = "veinminer-client-fabric-2.14.1.jar";
+            "hash" = "sha512-iSqQ9sl8T9eYQyDvRURSRQjbggoMD6OeKExDwv5T6GQv0eKWVpDBKuUck0LJpKQ4JjMu965+F1uaILBn3vLHQA==";
+        };
+        _WMkxivNa = {
+            "id" = "WMkxivNa";
+            "file" = "veinminer-client-neoforge-2.14.1.jar";
+            "hash" = "sha512-2ia8RQGeFNbT3cs8l6Ig7UErv4y5rlb1CqPkYR8AranM8OvxqRmvrHRp3uP21z9ZoEA5X/g7CjCtzAaSsc7UoQ==";
+        };
     in {
         "fObrTfSZ" = _fObrTfSZ;
         "UYZNaDKc" = _UYZNaDKc;
@@ -416,6 +426,8 @@ let
         "b7ZUaZ0J" = _b7ZUaZ0J;
         "FPuYteZu" = _FPuYteZu;
         "5yuy75Ma" = _5yuy75Ma;
+        "p2BbfNB8" = _p2BbfNB8;
+        "WMkxivNa" = _WMkxivNa;
         "fabric-1.21.2" = _bVfGsbfb;
         "fabric-1.21.3" = _bVfGsbfb;
         "fabric-1.21.4" = _bVfGsbfb;
@@ -435,6 +447,7 @@ let
         "fabric-26.1.2" = _sfgXyNVG;
         "fabric-26.2" = _bZ7WIGCC;
         "fabric-26.3" = _FvTxZOV7;
+        "fabric-26.4" = _p2BbfNB8;
         "quilt-1.21.2" = _bVfGsbfb;
         "quilt-1.21.3" = _bVfGsbfb;
         "quilt-1.21.4" = _bVfGsbfb;
@@ -454,6 +467,7 @@ let
         "quilt-26.1.2" = _sfgXyNVG;
         "quilt-26.2" = _bZ7WIGCC;
         "quilt-26.3" = _FvTxZOV7;
+        "quilt-26.4" = _p2BbfNB8;
         "neoforge-26.1" = _ld9KW91B;
         "neoforge-26.1.1" = _ld9KW91B;
         "neoforge-26.1.2" = _ld9KW91B;
@@ -461,6 +475,7 @@ let
         "neoforge-1.21.1" = _5yuy75Ma;
         "neoforge-26.2" = _A8MIAvsa;
         "neoforge-26.3" = _78nREeur;
+        "neoforge-26.4" = _WMkxivNa;
         "pkg-2.4.0" = _fObrTfSZ;
         "pkg-2.4.1" = _UYZNaDKc;
         "pkg-2.4.2" = _Zfk0H9y4;
@@ -487,8 +502,8 @@ let
         "pkg-2.13.0" = _Qhmfbmjx;
         "pkg-2.13.1" = _vue8Vvep;
         "pkg-2.14.0" = _eyiRGy7h;
-        "pkg-2.14.1" = _5yuy75Ma;
-        "default" = _5yuy75Ma;
+        "pkg-2.14.1" = _WMkxivNa;
+        "default" = _WMkxivNa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "veinminer-client";

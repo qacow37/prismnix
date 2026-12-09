@@ -81,6 +81,16 @@ let
             "file" = "sirencraft-1.4.5-forge-1.20.1.jar";
             "hash" = "sha512-MeV4CQdfN5uNbaAxdcewiICTTQLxP8XC4ZAYQsXrvHEY6jFQoaO/j0mLZcJvMCBllI9hlZE5t3/L5B/IqmjeEg==";
         };
+        _4sEabOWF = {
+            "id" = "4sEabOWF";
+            "file" = "sirencraft-1.5.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-u5eytzlMCcTWpc7rCIBNR12dlztk8TOvStPl/iL2vwuVxN3Og/54ZvtZ/7f8VdvKEE9Wz2gPC0KqjK+01gIrnw==";
+        };
+        _pUPLEURm = {
+            "id" = "pUPLEURm";
+            "file" = "sirencraft-1.5.0-forge-1.20.1.jar";
+            "hash" = "sha512-RfIB8x3FP5YHGVm43p09uMeBvtyKHbkISapQDJTPeB8JXbsHpW02Bx+ok1eyUCkkNny/pO2B7HyWk/jInEb9mA==";
+        };
     in {
         "RorqnG4y" = _RorqnG4y;
         "lzrhkNdB" = _lzrhkNdB;
@@ -98,8 +108,10 @@ let
         "gAJgaXJl" = _gAJgaXJl;
         "QvqY5U2v" = _QvqY5U2v;
         "gMkI9uIy" = _gMkI9uIy;
-        "neoforge-1.21.1" = _QvqY5U2v;
-        "forge-1.20.1" = _gMkI9uIy;
+        "4sEabOWF" = _4sEabOWF;
+        "pUPLEURm" = _pUPLEURm;
+        "neoforge-1.21.1" = _4sEabOWF;
+        "forge-1.20.1" = _pUPLEURm;
         "pkg-1.2.1" = _RorqnG4y;
         "pkg-1.3.0" = _lzrhkNdB;
         "pkg-1.3.1" = _BMHnjSa2;
@@ -110,7 +122,8 @@ let
         "pkg-1.4.3" = _aOLp3Bz5;
         "pkg-1.4.4" = _gAJgaXJl;
         "pkg-1.4.5" = _gMkI9uIy;
-        "default" = _gMkI9uIy;
+        "pkg-1.5.0" = _pUPLEURm;
+        "default" = _pUPLEURm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sirencraft";

@@ -146,6 +146,16 @@ let
             "file" = "auto_shulker_inventory-neoforge-1.5.1+mc26.3.jar";
             "hash" = "sha512-07mcLgBfFiao66gPLb554rXyukm8OrFPMW51zn8IohIag3u9gJuH86z+8aqOPIETDz9cEnshO/h+5vQ1EdOOdA==";
         };
+        _MAZOWlll = {
+            "id" = "MAZOWlll";
+            "file" = "auto_shulker_inventory-fabric-1.5.2+mc26.4.jar";
+            "hash" = "sha512-hdhql4UA9eJrTnKAbQZrwcF6n62fDVU5v0m/jJgxs+M25lR2/h+4VNEh/o0nxrkwrBJhbSqC+E1dmQjrcKfFQA==";
+        };
+        _oeqNu2QW = {
+            "id" = "oeqNu2QW";
+            "file" = "auto_shulker_inventory-neoforge-1.5.2+mc26.4.jar";
+            "hash" = "sha512-KVmJ4xl0b+p6LGthWz3J20B65MGcR7Zhqh49njlPDjhSyr11xgke1N6GMwmWcO0QI+aK9GtinpWO0nWcD9d0Gg==";
+        };
     in {
         "UI6K1uup" = _UI6K1uup;
         "JEcm54m3" = _JEcm54m3;
@@ -176,6 +186,8 @@ let
         "Ed5vMAMR" = _Ed5vMAMR;
         "CCoEpMNx" = _CCoEpMNx;
         "oyufWruJ" = _oyufWruJ;
+        "MAZOWlll" = _MAZOWlll;
+        "oeqNu2QW" = _oeqNu2QW;
         "fabric-1.21" = _fTMU9jOb;
         "fabric-1.21.1" = _fTMU9jOb;
         "fabric-1.21.2" = _fTMU9jOb;
@@ -193,6 +205,7 @@ let
         "fabric-26.1.2" = _rcDBtpgr;
         "fabric-26.2" = _JaXo25u0;
         "fabric-26.3" = _CCoEpMNx;
+        "fabric-26.4" = _MAZOWlll;
         "neoforge-26.2" = _b5bqZ3u7;
         "neoforge-26.1.2" = _GEuJ4H9W;
         "neoforge-1.21.9" = _i2ylDbs1;
@@ -208,6 +221,7 @@ let
         "neoforge-1.21.7" = _Ed5vMAMR;
         "neoforge-1.21.8" = _Ed5vMAMR;
         "neoforge-26.3" = _oyufWruJ;
+        "neoforge-26.4" = _oeqNu2QW;
         "pkg-1.0.0" = _dWVQfUia;
         "pkg-1.1.0" = _IWPAJ9Xb;
         "pkg-1.2.1" = _GtQEwSjf;
@@ -217,7 +231,9 @@ let
         "pkg-1.5.1+mc1.21-1.21.8" = _Ed5vMAMR;
         "pkg-1.5.1+mc1.21.9-1.21.11" = _i2ylDbs1;
         "pkg-1.5.1+mc26.3" = _oyufWruJ;
-        "default" = _oyufWruJ;
+        "pkg-1.5.2-mc26.4" = _MAZOWlll;
+        "pkg-1.5.2+mc26.4" = _oeqNu2QW;
+        "default" = _oeqNu2QW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-shulker-inventory-loader";

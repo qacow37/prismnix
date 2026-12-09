@@ -391,6 +391,11 @@ let
             "file" = "NoBlockRotations-26.3-1.0.0-3daf0f1.zip";
             "hash" = "sha512-F/GAK7MjGSlruW+XRUhG1QYR1uyrYr2mCM2glCzNK++MzpO18kWJf3Wg24loFDaXO+nXWXSExwn8Wjw5xc8spA==";
         };
+        _diH4w1bz = {
+            "id" = "diH4w1bz";
+            "file" = "NoBlockRotations-26.4-1.0.0-5b9e797.zip";
+            "hash" = "sha512-z/AN9bWvgXOAWsHyQZlXpxXIKCW01NLEI2eeY+foqeszzqr/M2EVQ9vDRB/Gqe7MqhnTvgwnvDgiJnLnEp/YqA==";
+        };
     in {
         "E2sZopR9" = _E2sZopR9;
         "JzgtjWRu" = _JzgtjWRu;
@@ -470,6 +475,7 @@ let
         "zHnLUjEP" = _zHnLUjEP;
         "TlBGJ0HI" = _TlBGJ0HI;
         "wHBAMlgC" = _wHBAMlgC;
+        "diH4w1bz" = _diH4w1bz;
         "minecraft-1.21.9" = _d3IYoFiW;
         "minecraft-1.21.10" = _xMmCRp8P;
         "minecraft-1.21.7" = _CbN6bXjs;
@@ -509,6 +515,7 @@ let
         "minecraft-26.2" = _TlBGJ0HI;
         "minecraft-26.3-snapshot-5" = _mFTXAg6j;
         "minecraft-26.3" = _wHBAMlgC;
+        "minecraft-26.4" = _diH4w1bz;
         "pkg-1.21.10-1.0.0" = _E2sZopR9;
         "pkg-1.21.8-1.0.0" = _JzgtjWRu;
         "pkg-ae90005.dirty+1.10" = _McDV1Dqi;
@@ -587,7 +594,8 @@ let
         "pkg-26.1.2-1.0.0-3daf0f1" = _zHnLUjEP;
         "pkg-26.2-1.0.0-3daf0f1" = _TlBGJ0HI;
         "pkg-26.3-1.0.0-3daf0f1" = _wHBAMlgC;
-        "default" = _wHBAMlgC;
+        "pkg-26.4-1.0.0-5b9e797" = _diH4w1bz;
+        "default" = _diH4w1bz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "noblockrotations";

@@ -136,6 +136,31 @@ let
             "file" = "CarianStyle-1.12.2-2.5.0.jar";
             "hash" = "sha512-p/QCjIE7sWXL3E2YKmd+5tyDnUTMrfPgE6CAvWBUZBizNA2M0yaf+Ek9KH8lzNptONZWp0LxoUSipcDSt7OCQw==";
         };
+        _Tyb8fLl8 = {
+            "id" = "Tyb8fLl8";
+            "file" = "CarianStyle-forge-1.20.1-2.5.1.jar";
+            "hash" = "sha512-DsZw8ForlwOqD5I1hf9mRTz0lBArJZ1ChoKCHkSJ8r3eTZvT5PSq8xo54Gonqa6YqEo/ENpIsDHEV0aYW+Wacw==";
+        };
+        _IIl1kwRe = {
+            "id" = "IIl1kwRe";
+            "file" = "CarianStyle-fabric-1.20.1-2.5.1.jar";
+            "hash" = "sha512-mwh+E43lbhiX6yL1Nwkl2U+vSmapxkCz5I6Za4qwY5El4XkDun+VFSi3WmvzqZrAC6Fcq9ZodVooihf783ArDg==";
+        };
+        _2og7GOS9 = {
+            "id" = "2og7GOS9";
+            "file" = "CarianStyle-neoforge-1.21.1-2.5.1.jar";
+            "hash" = "sha512-x6ysAtCwd1Iw+rAkyOkYOKUvsHZxStDJLg8XWfxOucJKC3kr880tQpFSSl1Uls89lrR3Bv/QGZIj6Sr3NQbqUA==";
+        };
+        _oa8j1hJv = {
+            "id" = "oa8j1hJv";
+            "file" = "CarianStyle-fabric-1.21.1-2.5.1.jar";
+            "hash" = "sha512-jlpeQVNdFS0sGHEI3lOsWy4mXQLrbyvjv9Me07nsmaiCLlkzlpKjEAOu42tmYg/TM2FUTp3vcwENeyu3SYKsig==";
+        };
+        _jcSaN3qX = {
+            "id" = "jcSaN3qX";
+            "file" = "CarianStyle-1.12.2-2.5.1.jar";
+            "hash" = "sha512-WRllD8Uf8CfgpAn7SkqwjwJi+LZjGp5MsrTaduMlcdQirojFaFpG3mTO8Vb526X3TC0Tfxvsx3j7jxaxFoxMhA==";
+        };
     in {
         "itsGeFaW" = _itsGeFaW;
         "5stYyRxN" = _5stYyRxN;
@@ -164,11 +189,16 @@ let
         "vxBSeMQj" = _vxBSeMQj;
         "NsTwtZOy" = _NsTwtZOy;
         "esiZ1ZmL" = _esiZ1ZmL;
-        "forge-1.12.2" = _esiZ1ZmL;
-        "forge-1.20.1" = _4z4cuHH1;
-        "neoforge-1.21.1" = _vxBSeMQj;
-        "fabric-1.20.1" = _WGtdQIge;
-        "fabric-1.21.1" = _NsTwtZOy;
+        "Tyb8fLl8" = _Tyb8fLl8;
+        "IIl1kwRe" = _IIl1kwRe;
+        "2og7GOS9" = _2og7GOS9;
+        "oa8j1hJv" = _oa8j1hJv;
+        "jcSaN3qX" = _jcSaN3qX;
+        "forge-1.12.2" = _jcSaN3qX;
+        "forge-1.20.1" = _Tyb8fLl8;
+        "neoforge-1.21.1" = _2og7GOS9;
+        "fabric-1.20.1" = _IIl1kwRe;
+        "fabric-1.21.1" = _oa8j1hJv;
         "pkg-2.0.0" = _5stYyRxN;
         "pkg-2.0.1" = _ofyUShud;
         "pkg-2.0.2" = _WDljLqg3;
@@ -181,7 +211,8 @@ let
         "pkg-2.4.0" = _71Why4Xh;
         "pkg-2.4.1" = _4CV7ub0W;
         "pkg-2.5.0" = _esiZ1ZmL;
-        "default" = _esiZ1ZmL;
+        "pkg-2.5.1" = _jcSaN3qX;
+        "default" = _jcSaN3qX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "carianstyle";

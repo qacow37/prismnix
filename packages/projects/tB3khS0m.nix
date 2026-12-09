@@ -366,6 +366,16 @@ let
             "file" = "quickinfopanel-1.4.0-beta.1+fabric-26.3.jar";
             "hash" = "sha512-khw2+CH2mOuCps15RpruJzwKf3X2rlhq8T55YYEkDCvFEIEFbeMsC7jIm+izSdRDPOUEl3quctXACmPwFCNPjQ==";
         };
+        _FFeX1idR = {
+            "id" = "FFeX1idR";
+            "file" = "quickinfopanel-1.3.1+fabric-26.4.jar";
+            "hash" = "sha512-wbR4TkwNt24pNXm+6rHA4vAOpF+Rm/mDg0RvAWJ7+CAYsGXDFOjgf1LLvBN/BOIx/DadiLdDW111K6EZljhDHg==";
+        };
+        _l3Vne6hW = {
+            "id" = "l3Vne6hW";
+            "file" = "quickinfopanel-1.3.1+neoforge-26.4.jar";
+            "hash" = "sha512-AjUCnUos5uVLZ00oBDfL92Rvq4D1ncVa+OcPfh+vkUV2toqG708QhvJJIeaqxalLaCSEHTvXQqPd4k7GA9qrZg==";
+        };
     in {
         "Z4t7L1GX" = _Z4t7L1GX;
         "vk2MngiV" = _vk2MngiV;
@@ -440,6 +450,8 @@ let
         "8GfoVljg" = _8GfoVljg;
         "4LECB1Se" = _4LECB1Se;
         "E4bVQpCq" = _E4bVQpCq;
+        "FFeX1idR" = _FFeX1idR;
+        "l3Vne6hW" = _l3Vne6hW;
         "fabric-1.21.5" = _aa6CqXq0;
         "fabric-1.20.6" = _AALHCBDh;
         "fabric-1.21" = _BzSfrAr9;
@@ -460,6 +472,7 @@ let
         "fabric-1.21.4" = _f8yKcbbc;
         "fabric-1.21.8" = _nXmTMGLx;
         "fabric-1.21.9" = _keGCZPZz;
+        "fabric-26.4" = _FFeX1idR;
         "neoforge-26.2" = _zTZ33fqe;
         "neoforge-26.3" = _4LECB1Se;
         "neoforge-1.20.4" = _iqh1FbVi;
@@ -479,6 +492,7 @@ let
         "neoforge-26.1" = _qpMgRXDz;
         "neoforge-26.1.1" = _qpMgRXDz;
         "neoforge-26.1.2" = _qpMgRXDz;
+        "neoforge-26.4" = _l3Vne6hW;
         "pkg-0.11.5+fabric-1.21.5" = _Z4t7L1GX;
         "pkg-0.11.5+1.20.6" = _vk2MngiV;
         "pkg-0.11.5+fabric-1.21" = _bY462el4;
@@ -552,7 +566,9 @@ let
         "pkg-1.4.0-beta.1+fabric-26.2" = _8GfoVljg;
         "pkg-1.4.0-beta.1+neoforge-26.3" = _4LECB1Se;
         "pkg-1.4.0-beta.1+fabric-26.3" = _E4bVQpCq;
-        "default" = _E4bVQpCq;
+        "pkg-1.3.1+fabric-26.4" = _FFeX1idR;
+        "pkg-1.3.1+neoforge-26.4" = _l3Vne6hW;
+        "default" = _l3Vne6hW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quick-info-panel";

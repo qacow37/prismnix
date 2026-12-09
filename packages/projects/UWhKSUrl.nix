@@ -51,6 +51,16 @@ let
             "file" = "ks-elytra-trims-26.3.jar";
             "hash" = "sha512-6GyCEZJnkEiIWyuEpVhcd4/+Staz9D60A38tGiFXDsciaf98MxX887o832efdUpOiONhlGO5CvNisJe5nYSh1Q==";
         };
+        _Ih9LtVVz = {
+            "id" = "Ih9LtVVz";
+            "file" = "ks_elytra_trims_26.4.zip";
+            "hash" = "sha512-ygw3j9KtezY6Diyk2vaKe7huAEUpBtoEpKwTFtlocao6AEqe47QXlcMC0FWQ78SPK9yLA1DklylAdB5G1EHQiA==";
+        };
+        _l4RbTyF7 = {
+            "id" = "l4RbTyF7";
+            "file" = "ks-elytra-trims-26.4.jar";
+            "hash" = "sha512-aF8w3oREWspxrH/8wzoiU7taa+iP32GyFvhPWWFo0LUjf3Uz1UgWOoU48ezUHnvTyKXdXOQJBwHQu4co1cz1Qg==";
+        };
     in {
         "E9ewJDdg" = _E9ewJDdg;
         "Ze2klVDx" = _Ze2klVDx;
@@ -62,36 +72,43 @@ let
         "7pRcFQ03" = _7pRcFQ03;
         "WFrLJgWn" = _WFrLJgWn;
         "2agP2pv1" = _2agP2pv1;
+        "Ih9LtVVz" = _Ih9LtVVz;
+        "l4RbTyF7" = _l4RbTyF7;
         "datapack-1.21.11" = _E9ewJDdg;
         "datapack-26.1" = _JsFySixr;
         "datapack-26.1.1" = _JsFySixr;
         "datapack-26.1.2" = _JsFySixr;
         "datapack-26.2" = _bYrydTHy;
         "datapack-26.3" = _WFrLJgWn;
+        "datapack-26.4" = _Ih9LtVVz;
         "fabric-1.21.11" = _Ze2klVDx;
         "fabric-26.1" = _kxsQ2NuI;
         "fabric-26.1.1" = _kxsQ2NuI;
         "fabric-26.1.2" = _kxsQ2NuI;
         "fabric-26.2" = _7pRcFQ03;
         "fabric-26.3" = _2agP2pv1;
+        "fabric-26.4" = _l4RbTyF7;
         "forge-1.21.11" = _Ze2klVDx;
         "forge-26.1" = _kxsQ2NuI;
         "forge-26.1.1" = _kxsQ2NuI;
         "forge-26.1.2" = _kxsQ2NuI;
         "forge-26.2" = _7pRcFQ03;
         "forge-26.3" = _2agP2pv1;
+        "forge-26.4" = _l4RbTyF7;
         "neoforge-1.21.11" = _Ze2klVDx;
         "neoforge-26.1" = _kxsQ2NuI;
         "neoforge-26.1.1" = _kxsQ2NuI;
         "neoforge-26.1.2" = _kxsQ2NuI;
         "neoforge-26.2" = _7pRcFQ03;
         "neoforge-26.3" = _2agP2pv1;
+        "neoforge-26.4" = _l4RbTyF7;
         "quilt-1.21.11" = _Ze2klVDx;
         "quilt-26.1" = _kxsQ2NuI;
         "quilt-26.1.1" = _kxsQ2NuI;
         "quilt-26.1.2" = _kxsQ2NuI;
         "quilt-26.2" = _7pRcFQ03;
         "quilt-26.3" = _2agP2pv1;
+        "quilt-26.4" = _l4RbTyF7;
         "pkg-1.21.11" = _E9ewJDdg;
         "pkg-1.21.11+mod" = _Ze2klVDx;
         "pkg-26.1" = _OikXyySb;
@@ -102,7 +119,9 @@ let
         "pkg-26.2+mod" = _7pRcFQ03;
         "pkg-26.3" = _WFrLJgWn;
         "pkg-26.3+mod" = _2agP2pv1;
-        "default" = _2agP2pv1;
+        "pkg-26.4" = _Ih9LtVVz;
+        "pkg-26.4+mod" = _l4RbTyF7;
+        "default" = _l4RbTyF7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ks-elytra-trims";

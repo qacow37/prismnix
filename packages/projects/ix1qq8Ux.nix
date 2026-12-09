@@ -8456,6 +8456,16 @@ let
             "file" = "CrashAssistant-neoforge-26.2-26.3-1.11.14.jar";
             "hash" = "sha512-PdsvCMhixc6dhFKYfI9SoM8Q5Y4mS9k5GSwBW5f8SDw7eqDZQgLGaMTPWIa31sdXeMmKce2t8/Hxb9wKX+L9NA==";
         };
+        _3WIzMiZI = {
+            "id" = "3WIzMiZI";
+            "file" = "CrashAssistant-fabric-26.4-1.11.15.jar";
+            "hash" = "sha512-0o7UX8agbAOfAW1aamP0AHs7JQz3BxMzVSEkb+BpOAzKemyzh0v7VJ4EIK1nDf3kt+jt7JayLBzk81yo7vmJ4A==";
+        };
+        _ZXy4GKNs = {
+            "id" = "ZXy4GKNs";
+            "file" = "CrashAssistant-neoforge-26.4-1.11.15.jar";
+            "hash" = "sha512-BElsEVZss+QYZIyDFqEZtAej5ZHupjKDZpEKZBuQmi9Y4uxhz/gUWMQhhDB/xnkNRu97d5NWMzkEj2uva2rTfw==";
+        };
     in {
         "hWpStWXF" = _hWpStWXF;
         "xi5DzJ7q" = _xi5DzJ7q;
@@ -10148,6 +10158,8 @@ let
         "alR3tamq" = _alR3tamq;
         "yukIZT32" = _yukIZT32;
         "b1ry6azL" = _b1ry6azL;
+        "3WIzMiZI" = _3WIzMiZI;
+        "ZXy4GKNs" = _ZXy4GKNs;
         "fabric-1.19.2" = _lUVoOA8s;
         "fabric-1.19.3" = _lUVoOA8s;
         "fabric-1.19.4" = _lUVoOA8s;
@@ -10218,6 +10230,7 @@ let
         "fabric-26.1.2" = _d6c8DAqR;
         "fabric-26.2" = _alR3tamq;
         "fabric-26.3" = _alR3tamq;
+        "fabric-26.4" = _3WIzMiZI;
         "forge-1.19.2" = _1UfKorj6;
         "forge-1.19.3" = _1UfKorj6;
         "forge-1.19.4" = _1UfKorj6;
@@ -10325,6 +10338,7 @@ let
         "neoforge-26.1.2" = _1hBMKzCk;
         "neoforge-26.2" = _b1ry6azL;
         "neoforge-26.3" = _b1ry6azL;
+        "neoforge-26.4" = _ZXy4GKNs;
         "quilt-1.19.2" = _lUVoOA8s;
         "quilt-1.19.3" = _lUVoOA8s;
         "quilt-1.19.4" = _lUVoOA8s;
@@ -10387,6 +10401,7 @@ let
         "quilt-26.1.2" = _d6c8DAqR;
         "quilt-26.2" = _alR3tamq;
         "quilt-26.3" = _alR3tamq;
+        "quilt-26.4" = _3WIzMiZI;
         "legacy-fabric-1.7.10" = _Mt8SSLPL;
         "legacy-fabric-1.8.9" = _53248Chv;
         "legacy-fabric-1.9.4" = _C5MqzpgS;
@@ -10538,7 +10553,8 @@ let
         "pkg-1.11.12" = _bEEQFVP1;
         "pkg-1.11.13" = _euJz5yPX;
         "pkg-1.11.14" = _b1ry6azL;
-        "default" = _b1ry6azL;
+        "pkg-1.11.15" = _ZXy4GKNs;
+        "default" = _ZXy4GKNs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crash-assistant";

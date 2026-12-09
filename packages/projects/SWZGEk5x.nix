@@ -31,6 +31,16 @@ let
             "file" = "quests_teams_fixes-fabric-1.0.2+1.20.1.jar";
             "hash" = "sha512-YXKgF5Z5qkVclnvbi1o/8s9XnbjR6uexSIPEglaNLa3MWa1do0gFE9ENiRA10fy9vVzcS3Hke6vVBQFeeZFquA==";
         };
+        _wE566eHi = {
+            "id" = "wE566eHi";
+            "file" = "quests_teams_fixes-forge-1.1.0+1.20.1.jar";
+            "hash" = "sha512-iBIO4AAk9GUUvi2yGpK/KUlSf2XX9SV2D4gH5hWulx6fiesFgojGbyPz9LE1/1ivJ4vxisJN7XPxEH3yZdYfzA==";
+        };
+        _ih3QkTQE = {
+            "id" = "ih3QkTQE";
+            "file" = "quests_teams_fixes-fabric-1.1.0+1.20.1.jar";
+            "hash" = "sha512-hIiOgI7ZXeC9vd00KSheQAPHbOw0LA2wnxVrHm1LqlkFDoxiIHGdtuNiNCqyYhWfU8JN3cmBBVSDOo9JgV3Nog==";
+        };
     in {
         "2ofq2m0X" = _2ofq2m0X;
         "7xXmtfWs" = _7xXmtfWs;
@@ -38,12 +48,16 @@ let
         "TT2hoIOZ" = _TT2hoIOZ;
         "DFJjsbQ4" = _DFJjsbQ4;
         "UO91lnJY" = _UO91lnJY;
-        "fabric-1.20.1" = _UO91lnJY;
-        "forge-1.20.1" = _DFJjsbQ4;
+        "wE566eHi" = _wE566eHi;
+        "ih3QkTQE" = _ih3QkTQE;
+        "fabric-1.20.1" = _ih3QkTQE;
+        "forge-1.20.1" = _wE566eHi;
         "pkg-1.0.0+1.20.1" = _7xXmtfWs;
         "pkg-1.0.1+1.20.1" = _TT2hoIOZ;
         "pkg-1.0.2+1.20.1" = _UO91lnJY;
-        "default" = _UO91lnJY;
+        "pkg-1.1.0+1.20.1-forge" = _wE566eHi;
+        "pkg-1.1.0+1.20.1-fabric" = _ih3QkTQE;
+        "default" = _ih3QkTQE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quests-teams-fixes";

@@ -81,6 +81,16 @@ let
             "file" = "more-mounts-and-mayhem-26.3.jar";
             "hash" = "sha512-jc2ilhjWfggertuvno0Q+ZBG+zejBViUPTIGbXWcsW/fOhYL2+PPFTCvvrhMKZsd1jaKblH0b7uif3fkhMJoNg==";
         };
+        _3y1HndVo = {
+            "id" = "3y1HndVo";
+            "file" = "ks_more_mounts_and_mayhem_26.4-B.zip";
+            "hash" = "sha512-lTHZPqnEKs8l3piM3hGNVquZyNOGAoDPf6nZmgd1oDgtLYyU+HLpnOOgMap6b/Ll7Yiay3y55mb2ww92SeM5qw==";
+        };
+        _atKMo2Z6 = {
+            "id" = "atKMo2Z6";
+            "file" = "more-mounts-and-mayhem-26.4.jar";
+            "hash" = "sha512-sDRQ0nWjuxdnXEVWUehNIrnDfQsoiQ93jvKp03JaiKA6a74+3mmkBj+t0WZp5PB0TTLAbSdSDpE4+r2iOiPnow==";
+        };
     in {
         "iOjdynM6" = _iOjdynM6;
         "z1tkH7if" = _z1tkH7if;
@@ -98,36 +108,43 @@ let
         "rc5ek7hk" = _rc5ek7hk;
         "mCYqYud0" = _mCYqYud0;
         "Dg9t0qO1" = _Dg9t0qO1;
+        "3y1HndVo" = _3y1HndVo;
+        "atKMo2Z6" = _atKMo2Z6;
         "datapack-1.21.11" = _iOjdynM6;
         "datapack-26.1" = _M69zwdbo;
         "datapack-26.1.1" = _M69zwdbo;
         "datapack-26.1.2" = _M69zwdbo;
         "datapack-26.2" = _VNxHT1yz;
         "datapack-26.3" = _mCYqYud0;
+        "datapack-26.4" = _3y1HndVo;
         "fabric-1.21.11" = _z1tkH7if;
         "fabric-26.1" = _Edqk7IBy;
         "fabric-26.1.1" = _Edqk7IBy;
         "fabric-26.1.2" = _Edqk7IBy;
         "fabric-26.2" = _rc5ek7hk;
         "fabric-26.3" = _Dg9t0qO1;
+        "fabric-26.4" = _atKMo2Z6;
         "forge-1.21.11" = _z1tkH7if;
         "forge-26.1" = _Edqk7IBy;
         "forge-26.1.1" = _Edqk7IBy;
         "forge-26.1.2" = _Edqk7IBy;
         "forge-26.2" = _rc5ek7hk;
         "forge-26.3" = _Dg9t0qO1;
+        "forge-26.4" = _atKMo2Z6;
         "neoforge-1.21.11" = _z1tkH7if;
         "neoforge-26.1" = _Edqk7IBy;
         "neoforge-26.1.1" = _Edqk7IBy;
         "neoforge-26.1.2" = _Edqk7IBy;
         "neoforge-26.2" = _rc5ek7hk;
         "neoforge-26.3" = _Dg9t0qO1;
+        "neoforge-26.4" = _atKMo2Z6;
         "quilt-1.21.11" = _z1tkH7if;
         "quilt-26.1" = _Edqk7IBy;
         "quilt-26.1.1" = _Edqk7IBy;
         "quilt-26.1.2" = _Edqk7IBy;
         "quilt-26.2" = _rc5ek7hk;
         "quilt-26.3" = _Dg9t0qO1;
+        "quilt-26.4" = _atKMo2Z6;
         "pkg-1.21.11" = _iOjdynM6;
         "pkg-1.21.11+mod" = _z1tkH7if;
         "pkg-26.1" = _LJcZooTr;
@@ -144,7 +161,9 @@ let
         "pkg-26.2-1+mod" = _rc5ek7hk;
         "pkg-26.3" = _mCYqYud0;
         "pkg-26.3+mod" = _Dg9t0qO1;
-        "default" = _Dg9t0qO1;
+        "pkg-26.4" = _3y1HndVo;
+        "pkg-26.4+mod" = _atKMo2Z6;
+        "default" = _atKMo2Z6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-mounts-and-mayhem";

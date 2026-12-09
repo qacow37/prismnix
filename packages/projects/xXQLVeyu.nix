@@ -86,6 +86,11 @@ let
             "file" = "bamboo-texture-fix-1.0.0-mc26.3.zip";
             "hash" = "sha512-1MHmW1SRE46rQAORoLUkpyH+Wc0KY0xHzAF2R+Kt2xRvFDOezznSFtYHLlufk9icdQpnTWm6arrP4sVfW4+mdw==";
         };
+        _K0OZVn8x = {
+            "id" = "K0OZVn8x";
+            "file" = "bamboo-texture-fix-1.0.0-mc26.4.zip";
+            "hash" = "sha512-1mKLOuICCghZXXLxKdPvx7VXMk7I25ZAReWoO7b0yMayDbD9jNj10+LbU4W0FCr0qiznV5EQYYqE3Y/USfuH3A==";
+        };
     in {
         "gPbUmkF9" = _gPbUmkF9;
         "NVJvUCGi" = _NVJvUCGi;
@@ -104,6 +109,7 @@ let
         "F4HFiMBL" = _F4HFiMBL;
         "su8U8A6M" = _su8U8A6M;
         "OIWr3XAh" = _OIWr3XAh;
+        "K0OZVn8x" = _K0OZVn8x;
         "minecraft-22w45a" = _gPbUmkF9;
         "minecraft-22w46a" = _gPbUmkF9;
         "minecraft-1.19.3" = _gPbUmkF9;
@@ -137,6 +143,7 @@ let
         "minecraft-26.1.2" = _F4HFiMBL;
         "minecraft-26.2" = _su8U8A6M;
         "minecraft-26.3" = _OIWr3XAh;
+        "minecraft-26.4" = _K0OZVn8x;
         "pkg-v12.1" = _gPbUmkF9;
         "pkg-13.1" = _NVJvUCGi;
         "pkg-15" = _ijG579IZ;
@@ -153,8 +160,8 @@ let
         "pkg-75.0" = _en4wxaE6;
         "pkg-84.0" = _F4HFiMBL;
         "pkg-88.0" = _su8U8A6M;
-        "pkg-1.0.0" = _OIWr3XAh;
-        "default" = _OIWr3XAh;
+        "pkg-1.0.0" = _K0OZVn8x;
+        "default" = _K0OZVn8x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bamboo-texture-fix";

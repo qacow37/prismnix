@@ -116,6 +116,11 @@ let
             "file" = "BendableCuboidsMerged-2.1.0+mc.26.3.jar";
             "hash" = "sha512-WUKKfiFrCw/vc+CdiFmmCDhmQzCUcJF/EbaoBile6daXrfgfrlDX9VQ6ZYfpI5FcLkcsFEPyajWIoSchCjCWFg==";
         };
+        _GtmiJt0O = {
+            "id" = "GtmiJt0O";
+            "file" = "BendableCuboidsMerged-2.2.0+mc.26.x.jar";
+            "hash" = "sha512-5ZHn1q5CbNDfJjX4u0+CDQaCXYNUy14tNEet40jQfoqkfbGrrY5oGKwWyogz5gHF07O5vL/b1aC4TtNwgkBjrQ==";
+        };
     in {
         "4Gw2KIBi" = _4Gw2KIBi;
         "HkbobQ3Q" = _HkbobQ3Q;
@@ -140,26 +145,29 @@ let
         "giI64d4E" = _giI64d4E;
         "T4G9qBzf" = _T4G9qBzf;
         "DbUl93Sa" = _DbUl93Sa;
+        "GtmiJt0O" = _GtmiJt0O;
         "fabric-1.21.7" = _mqKPHO6f;
         "fabric-1.21.8" = _mqKPHO6f;
         "fabric-1.21.9" = _6ACHA4y0;
         "fabric-1.21.10" = _6ACHA4y0;
         "fabric-1.21.11" = _p5LKzVqY;
-        "fabric-26.1" = _giI64d4E;
-        "fabric-26.1.1" = _giI64d4E;
-        "fabric-26.1.2" = _beAwFUUC;
-        "fabric-26.2" = _giI64d4E;
-        "fabric-26.3" = _DbUl93Sa;
+        "fabric-26.1" = _GtmiJt0O;
+        "fabric-26.1.1" = _GtmiJt0O;
+        "fabric-26.1.2" = _GtmiJt0O;
+        "fabric-26.2" = _GtmiJt0O;
+        "fabric-26.3" = _GtmiJt0O;
+        "fabric-26.4" = _GtmiJt0O;
         "neoforge-1.21.7" = _q5MgeEv6;
         "neoforge-1.21.8" = _q5MgeEv6;
         "neoforge-1.21.9" = _wKWG9nrm;
         "neoforge-1.21.10" = _wKWG9nrm;
         "neoforge-1.21.11" = _Kq5emZI9;
-        "neoforge-26.1" = _giI64d4E;
-        "neoforge-26.1.1" = _giI64d4E;
-        "neoforge-26.1.2" = _beAwFUUC;
-        "neoforge-26.2" = _giI64d4E;
-        "neoforge-26.3" = _DbUl93Sa;
+        "neoforge-26.1" = _GtmiJt0O;
+        "neoforge-26.1.1" = _GtmiJt0O;
+        "neoforge-26.1.2" = _GtmiJt0O;
+        "neoforge-26.2" = _GtmiJt0O;
+        "neoforge-26.3" = _GtmiJt0O;
+        "neoforge-26.4" = _GtmiJt0O;
         "pkg-1.0.0" = _HkbobQ3Q;
         "pkg-1.0.2" = _VmqIOBNF;
         "pkg-1.0.3" = _aIucNPVH;
@@ -173,7 +181,8 @@ let
         "pkg-2.0.3" = _SAr3rgEW;
         "pkg-2.0.4" = _T4G9qBzf;
         "pkg-2.1.0" = _DbUl93Sa;
-        "default" = _DbUl93Sa;
+        "pkg-2.2.0" = _GtmiJt0O;
+        "default" = _GtmiJt0O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bendable-cuboids";

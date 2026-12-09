@@ -66,6 +66,26 @@ let
             "file" = "paintings-neoforge-1.21.11-17.1.0.jar";
             "hash" = "sha512-bwTrNBuBqr3ShlX1mg4BqNSREWTfLIa6FadXZlbmXLN+PHytD4i+PvcDiXjLMq6AMDMX1q731o95WBY9cFwmuQ==";
         };
+        _h3ZLbpm4 = {
+            "id" = "h3ZLbpm4";
+            "file" = "paintings-neoforge-26.1-18.0.0.jar";
+            "hash" = "sha512-sT+wJZCVoxI3ZQ4Iey5AQ2n4OVu65qNmZRhzW9RboMJ1Ke5q02WIvtIyLwuMLVv67+7jG9CHacJs+yDArVizDw==";
+        };
+        _wcyZbGhq = {
+            "id" = "wcyZbGhq";
+            "file" = "paintings-fabric-26.1-18.0.0.jar";
+            "hash" = "sha512-+khJwAOmVO+TlIn7gwsCagV/hwqAqIuXQW6TH4lDauocq6vkNjVaCzJ9peYzAL0Ax2uT8aDxCrkwlNlFNWGTcA==";
+        };
+        _QsuLtWae = {
+            "id" = "QsuLtWae";
+            "file" = "paintings-fabric-26.1-18.0.1.jar";
+            "hash" = "sha512-g/MUoxXvcZVpiKxR11qfa3FOgCGyPyO635aCZJ8kjyX5nnOy3Hd+CwevEWRm6r7dxJz4UvCNlQ/2IhS85j65vg==";
+        };
+        _gp1gU0YU = {
+            "id" = "gp1gU0YU";
+            "file" = "paintings-neoforge-26.1-18.0.1.jar";
+            "hash" = "sha512-KIedD9SXVyfWo+akGllLnlbqCFT/sT87WuKi41JFUGxErl81f5e4tewvXja7diW5jkwN2yGpE7HsAhLd1eVPcw==";
+        };
     in {
         "acROFn3B" = _acROFn3B;
         "S5gY2tKQ" = _S5gY2tKQ;
@@ -80,16 +100,22 @@ let
         "JbmtfSOR" = _JbmtfSOR;
         "lgW3CUu4" = _lgW3CUu4;
         "W8MrlpDe" = _W8MrlpDe;
+        "h3ZLbpm4" = _h3ZLbpm4;
+        "wcyZbGhq" = _wcyZbGhq;
+        "QsuLtWae" = _QsuLtWae;
+        "gp1gU0YU" = _gp1gU0YU;
         "neoforge-1.21.9" = _Vsul5UlK;
         "neoforge-1.21.10" = _Vsul5UlK;
         "neoforge-1.21.1" = _5DlyLbFo;
         "neoforge-1.21.8" = _Vsul5UlK;
         "neoforge-1.21.11" = _W8MrlpDe;
+        "neoforge-26.1" = _gp1gU0YU;
         "fabric-1.21.9" = _S5gY2tKQ;
         "fabric-1.21.1" = _m7TMwzuY;
         "fabric-1.21.8" = _tiE4ov00;
         "fabric-1.19.4" = _co0xHfYp;
         "fabric-1.21.11" = _lgW3CUu4;
+        "fabric-26.1" = _QsuLtWae;
         "forge-1.12.1" = _cSYBTmVf;
         "forge-1.12.2" = _cSYBTmVf;
         "forge-1.21.1" = _FmFXbePg;
@@ -101,7 +127,9 @@ let
         "pkg-10.4.0.0" = _co0xHfYp;
         "pkg-17.0.0" = _JbmtfSOR;
         "pkg-17.1.0" = _W8MrlpDe;
-        "default" = _W8MrlpDe;
+        "pkg-18.0.0" = _wcyZbGhq;
+        "pkg-18.0.1" = _gp1gU0YU;
+        "default" = _gp1gU0YU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "paintings++";

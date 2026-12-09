@@ -61,6 +61,16 @@ let
             "file" = "elytra-boost-1.1.0.jar";
             "hash" = "sha512-ThWoAgVq9wqtI/jns+OlLIB+q6MUZwrXc437COKJfiyXdoJZ3vdaU2+PMACgdtYI/HP3tG5YFjzS2aQxMMC4dw==";
         };
+        _GZzJYVsj = {
+            "id" = "GZzJYVsj";
+            "file" = "elytra_boost-beta1.1.1.zip";
+            "hash" = "sha512-X+AnRuTWOEN4nn4Zz5/Q8aMnEJfO+Z2gauxYVA6LhEU9lhqwaK9j7VhADgLLf6vCvKJBdBpaqc4eDbyDFx/KHw==";
+        };
+        _9uujxdWl = {
+            "id" = "9uujxdWl";
+            "file" = "elytra-boost-1.1.1.jar";
+            "hash" = "sha512-ocSoXXqGryylXrbkzRjgY+NQnhVHxoRxLuN7YfcjLcNnA/EKHdApim4smGnd0My2oE8fxB0CB+P1eFLQ0Qx+8A==";
+        };
     in {
         "9T2xhENx" = _9T2xhENx;
         "BOqmoK7w" = _BOqmoK7w;
@@ -74,36 +84,43 @@ let
         "fdYVz8DT" = _fdYVz8DT;
         "cnHGBXPU" = _cnHGBXPU;
         "4SinLa8H" = _4SinLa8H;
+        "GZzJYVsj" = _GZzJYVsj;
+        "9uujxdWl" = _9uujxdWl;
         "datapack-1.21.11" = _jmqcItor;
         "datapack-26.1" = _jmqcItor;
         "datapack-26.1.1" = _jmqcItor;
         "datapack-26.1.2" = _jmqcItor;
         "datapack-26.2" = _Dtphn8z2;
         "datapack-26.3" = _cnHGBXPU;
+        "datapack-26.4" = _GZzJYVsj;
         "fabric-1.21.11" = _ZJF3QWuF;
         "fabric-26.1" = _ZJF3QWuF;
         "fabric-26.1.1" = _ZJF3QWuF;
         "fabric-26.1.2" = _ZJF3QWuF;
         "fabric-26.2" = _fdYVz8DT;
         "fabric-26.3" = _4SinLa8H;
+        "fabric-26.4" = _9uujxdWl;
         "forge-1.21.11" = _ZJF3QWuF;
         "forge-26.1" = _ZJF3QWuF;
         "forge-26.1.1" = _ZJF3QWuF;
         "forge-26.1.2" = _ZJF3QWuF;
         "forge-26.2" = _fdYVz8DT;
         "forge-26.3" = _4SinLa8H;
+        "forge-26.4" = _9uujxdWl;
         "neoforge-1.21.11" = _ZJF3QWuF;
         "neoforge-26.1" = _ZJF3QWuF;
         "neoforge-26.1.1" = _ZJF3QWuF;
         "neoforge-26.1.2" = _ZJF3QWuF;
         "neoforge-26.2" = _fdYVz8DT;
         "neoforge-26.3" = _4SinLa8H;
+        "neoforge-26.4" = _9uujxdWl;
         "quilt-1.21.11" = _ZJF3QWuF;
         "quilt-26.1" = _ZJF3QWuF;
         "quilt-26.1.1" = _ZJF3QWuF;
         "quilt-26.1.2" = _ZJF3QWuF;
         "quilt-26.2" = _fdYVz8DT;
         "quilt-26.3" = _4SinLa8H;
+        "quilt-26.4" = _9uujxdWl;
         "pkg-0.1" = _9T2xhENx;
         "pkg-0.1+mod" = _BOqmoK7w;
         "pkg-1.0" = _fGmALCpO;
@@ -115,7 +132,9 @@ let
         "pkg-1.0.1" = _fdYVz8DT;
         "pkg-1.1.0" = _cnHGBXPU;
         "pkg-1.1.0+mod" = _4SinLa8H;
-        "default" = _4SinLa8H;
+        "pkg-1.1.1" = _GZzJYVsj;
+        "pkg-1.1.1+mod" = _9uujxdWl;
+        "default" = _9uujxdWl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-boost";

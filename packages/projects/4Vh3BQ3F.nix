@@ -206,6 +206,11 @@ let
             "file" = "l2library-3.0.11.jar";
             "hash" = "sha512-rTf4P6zWjH/dDs//ZOg61fSTwgXjd29bBhoJ1S8xZ9gwgLlt9BkL9dHitLk5XyT376JmLDqvdmRzQt1p40XrNQ==";
         };
+        _YAcKaSOm = {
+            "id" = "YAcKaSOm";
+            "file" = "l2library-2.5.8.jar";
+            "hash" = "sha512-IxH8OQy3PBjlnMkvH5LCyxwLUQPFNgWXFmsOhS+LvihnN9+zuXfSXcUcyIsmgGWVDxPygYtGYSSrox/fjNcjWg==";
+        };
     in {
         "bdPg3d8F" = _bdPg3d8F;
         "Fg8fOD7y" = _Fg8fOD7y;
@@ -248,9 +253,10 @@ let
         "8Lhh2rMg" = _8Lhh2rMg;
         "sQK4WsgJ" = _sQK4WsgJ;
         "CqRF7FYB" = _CqRF7FYB;
+        "YAcKaSOm" = _YAcKaSOm;
         "forge-1.19.2" = _tCOk76vP;
-        "forge-1.20.1" = _sQK4WsgJ;
-        "neoforge-1.20.1" = _sQK4WsgJ;
+        "forge-1.20.1" = _YAcKaSOm;
+        "neoforge-1.20.1" = _YAcKaSOm;
         "neoforge-1.21" = _iTh5chQW;
         "neoforge-1.21.1" = _CqRF7FYB;
         "neoforge-26.1.2" = _CE92Otiu;
@@ -295,7 +301,8 @@ let
         "pkg-2.5.6" = _8Lhh2rMg;
         "pkg-2.5.7" = _sQK4WsgJ;
         "pkg-3.0.11" = _CqRF7FYB;
-        "default" = _CqRF7FYB;
+        "pkg-2.5.8" = _YAcKaSOm;
+        "default" = _YAcKaSOm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "l2library";

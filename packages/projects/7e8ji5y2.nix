@@ -26,12 +26,24 @@ let
             "file" = "seedguard+26.3-1.0.1.jar";
             "hash" = "sha512-6ncWcXbiZHTr83WJnKYsa3ohFviYUSKBzQiFocqf1Ob6laAW7k73xqtTpXWDtF6I67n64JmFht8LBn3xvhX+wQ==";
         };
+        _SyOPVHdQ = {
+            "id" = "SyOPVHdQ";
+            "file" = "seedguard+26.4-1.0.1.jar";
+            "hash" = "sha512-mmugWV5iSFJKLxVezbdxxwxFaYq8U/zEop85TP8h0mVWvUuI8LWbzLKqXROJpaM/XCI4XIipNoSXPlah43gJlQ==";
+        };
+        _Ms5oueVi = {
+            "id" = "Ms5oueVi";
+            "file" = "seedguard+26.4-1.0.1.jar";
+            "hash" = "sha512-mmugWV5iSFJKLxVezbdxxwxFaYq8U/zEop85TP8h0mVWvUuI8LWbzLKqXROJpaM/XCI4XIipNoSXPlah43gJlQ==";
+        };
     in {
         "do6Oabb1" = _do6Oabb1;
         "uLrh8ZKV" = _uLrh8ZKV;
         "69VbewCw" = _69VbewCw;
         "kzMmYXRY" = _kzMmYXRY;
         "ZlTETYOB" = _ZlTETYOB;
+        "SyOPVHdQ" = _SyOPVHdQ;
+        "Ms5oueVi" = _Ms5oueVi;
         "fabric-1.20" = _do6Oabb1;
         "fabric-1.20.1" = _do6Oabb1;
         "fabric-1.20.2" = _do6Oabb1;
@@ -60,6 +72,7 @@ let
         "fabric-26.1.2" = _kzMmYXRY;
         "fabric-26.2" = _kzMmYXRY;
         "fabric-26.3" = _ZlTETYOB;
+        "fabric-26.4" = _Ms5oueVi;
         "quilt-1.20" = _do6Oabb1;
         "quilt-1.20.1" = _do6Oabb1;
         "quilt-1.20.2" = _do6Oabb1;
@@ -88,12 +101,14 @@ let
         "quilt-26.1.2" = _kzMmYXRY;
         "quilt-26.2" = _kzMmYXRY;
         "quilt-26.3" = _ZlTETYOB;
+        "quilt-26.4" = _Ms5oueVi;
         "pkg-1.0.0+1.20.1" = _do6Oabb1;
         "pkg-1.0.1+1.20.5" = _uLrh8ZKV;
         "pkg-1.0.1+1.21.9" = _69VbewCw;
         "pkg-1.0.1+26.1" = _kzMmYXRY;
         "pkg-1.0.1+26.3" = _ZlTETYOB;
-        "default" = _ZlTETYOB;
+        "pkg-1.0.1" = _Ms5oueVi;
+        "default" = _Ms5oueVi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seedguard";

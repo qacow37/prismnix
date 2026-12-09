@@ -631,6 +631,11 @@ let
             "file" = "podzol_lower-1.0.1-mc26.3.zip";
             "hash" = "sha512-+E6jUHAMmjyrndp2jZ3khAYXq0ijRnatx32vVVXqrM+ckoKR3Liya0yFnsFpbzdOFv+RKvNtBE6Jmq0/lsehWg==";
         };
+        _d3HlsfB4 = {
+            "id" = "d3HlsfB4";
+            "file" = "podzol_lower-1.0.1-mc26.4.zip";
+            "hash" = "sha512-id1/5zx2/8MtxA8t6YAHI9lCPlhektfzuzScXQpLkkK+aVX65dWmyVEyklS0trz3UI1KGAqC8vtrMAmvEzPMWg==";
+        };
     in {
         "76KXJXZ4" = _76KXJXZ4;
         "LTANU0yN" = _LTANU0yN;
@@ -758,6 +763,7 @@ let
         "wFMqnuIx" = _wFMqnuIx;
         "Dmv4ixPU" = _Dmv4ixPU;
         "SKysP8XB" = _SKysP8XB;
+        "d3HlsfB4" = _d3HlsfB4;
         "minecraft-1.8.9" = _qha1Um7v;
         "minecraft-1.9" = _1224V8sF;
         "minecraft-1.9.1" = _iF5f8iYx;
@@ -824,9 +830,10 @@ let
         "minecraft-26.1.1" = _wFMqnuIx;
         "minecraft-26.1.2" = _Dmv4ixPU;
         "minecraft-26.3" = _SKysP8XB;
+        "minecraft-26.4" = _d3HlsfB4;
         "pkg-1.0.0" = _GtPLYeCx;
-        "pkg-1.0.1" = _SKysP8XB;
-        "default" = _SKysP8XB;
+        "pkg-1.0.1" = _d3HlsfB4;
+        "default" = _d3HlsfB4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-collective-lower-podzol";

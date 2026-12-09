@@ -141,6 +141,16 @@ let
             "file" = "ConfigManager-neoforge-26.3-1.1.6.jar";
             "hash" = "sha512-iDhjfDMpcHJFAIIkhl0ClmAgO2B/po/oorAWdNAjbvbHC6VLqD+Sx5obJU/xJFlQqTxCyEGJdmFKbeRWa9Ei6A==";
         };
+        _LwfKbjZG = {
+            "id" = "LwfKbjZG";
+            "file" = "ConfigManager-fabric-26.4-1.2.0.jar";
+            "hash" = "sha512-6SziiE16K8Gs+UOmZflAkV3N23Gok5Ur+E0lJrs8umm+AI8QtNtenrxIJCcGg80aH4GTNuhBGwn0vaa19VqzBA==";
+        };
+        _PXJ2LxJI = {
+            "id" = "PXJ2LxJI";
+            "file" = "ConfigManager-neoforge-26.4-1.2.0.jar";
+            "hash" = "sha512-e4o7Khqd4clCpi/dtFQvB3vr6EpROq4C+yBlSypCrHG1Toy9IvWWT83FZcvAuJuHnrsvG/C3KVZX7qB1w4CKwg==";
+        };
     in {
         "7J9aKAvG" = _7J9aKAvG;
         "GfDlBe8O" = _GfDlBe8O;
@@ -170,6 +180,8 @@ let
         "EdA7vHUr" = _EdA7vHUr;
         "Y8TbsBtJ" = _Y8TbsBtJ;
         "LMvVf2dE" = _LMvVf2dE;
+        "LwfKbjZG" = _LwfKbjZG;
+        "PXJ2LxJI" = _PXJ2LxJI;
         "fabric-1.20.4" = _cfpIbREF;
         "fabric-1.20.5" = _mzUw5rk9;
         "fabric-1.20.6" = _mzUw5rk9;
@@ -194,6 +206,7 @@ let
         "fabric-26.1.2" = _Y8TbsBtJ;
         "fabric-26.2" = _Y8TbsBtJ;
         "fabric-26.3" = _Y8TbsBtJ;
+        "fabric-26.4" = _LwfKbjZG;
         "neoforge-1.21.2" = _PoltHx1P;
         "neoforge-1.21.3" = _PoltHx1P;
         "neoforge-1.21.4" = _PoltHx1P;
@@ -211,6 +224,7 @@ let
         "neoforge-26.1.2" = _LMvVf2dE;
         "neoforge-26.2" = _LMvVf2dE;
         "neoforge-26.3" = _LMvVf2dE;
+        "neoforge-26.4" = _PXJ2LxJI;
         "quilt-1.20" = _DluLtFXb;
         "quilt-1.20.1" = _cfpIbREF;
         "quilt-1.20.2" = _cfpIbREF;
@@ -235,6 +249,7 @@ let
         "quilt-26.1.2" = _Y8TbsBtJ;
         "quilt-26.2" = _Y8TbsBtJ;
         "quilt-26.3" = _Y8TbsBtJ;
+        "quilt-26.4" = _LwfKbjZG;
         "pkg-0.1.0" = _GfDlBe8O;
         "pkg-0.2.0" = _fwgQCCGO;
         "pkg-1.0.0" = _mzUw5rk9;
@@ -246,7 +261,8 @@ let
         "pkg-1.1.4" = _HuUNh0tw;
         "pkg-1.1.5" = _EdA7vHUr;
         "pkg-1.1.6" = _LMvVf2dE;
-        "default" = _LMvVf2dE;
+        "pkg-1.2.0" = _PXJ2LxJI;
+        "default" = _PXJ2LxJI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "configmanager";

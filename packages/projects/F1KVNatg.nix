@@ -41,6 +41,11 @@ let
             "file" = "last-world-panorama-neoforge-1.21.1.jar";
             "hash" = "sha512-sU9mDuPrmDB0T62Kih+s7kVbnza1fBDiXsYfRpKNfRZuFTCNtb73yclMmiE+ftluvpas1+zhEdghT/xb/nJmvw==";
         };
+        _R1oSs4Mm = {
+            "id" = "R1oSs4Mm";
+            "file" = "last-world-panorama-26.4.jar";
+            "hash" = "sha512-uAlnwqG7mk3qVdz+vrm+hyKFTl1KRTC13oocrBJOFgta7jwYtwzrR7kDGWx5pvTtsQyx2OnEsgEFWbPy/qG2hw==";
+        };
     in {
         "LFWsTg89" = _LFWsTg89;
         "uDg7EVvm" = _uDg7EVvm;
@@ -50,6 +55,7 @@ let
         "XkXkj2N1" = _XkXkj2N1;
         "NKGXncnJ" = _NKGXncnJ;
         "xVX9iy6y" = _xVX9iy6y;
+        "R1oSs4Mm" = _R1oSs4Mm;
         "fabric-26.2" = _LFWsTg89;
         "fabric-26.1" = _uDg7EVvm;
         "fabric-26.1.1" = _uDg7EVvm;
@@ -62,9 +68,11 @@ let
         "fabric-1.21.8" = _kENSqjwx;
         "fabric-26.3" = _XkXkj2N1;
         "fabric-1.21.1" = _NKGXncnJ;
+        "fabric-26.4" = _R1oSs4Mm;
         "neoforge-1.21.1" = _xVX9iy6y;
         "pkg-v1.0" = _xVX9iy6y;
-        "default" = _xVX9iy6y;
+        "pkg-1.1" = _R1oSs4Mm;
+        "default" = _R1oSs4Mm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "last-world-panorama";

@@ -111,6 +111,16 @@ let
             "file" = "create-guardian-shooter-1.0.21.jar";
             "hash" = "sha512-UV+FBGlkXJ+BfMyaQVbiagkjp7OpHkMWh7Gu9Lc+pZ39qA5ExZ1xOGMNvk8m/pwxZyGiK2gnYypp97TNT0ILLg==";
         };
+        _7ShOMtS0 = {
+            "id" = "7ShOMtS0";
+            "file" = "create-guardian-shooter-1.0.23.jar";
+            "hash" = "sha512-PSwzyHjsR5ad2Ceb+W2Y0MwbJsggQxcPFyq/3vslnUGXuwfnrmfQfPEQD1Qbmaly6mmvN1pEzTcOcwcTqqnRfw==";
+        };
+        _mJOODdjy = {
+            "id" = "mJOODdjy";
+            "file" = "create-guardian-shooter-1.0.24.jar";
+            "hash" = "sha512-ulU8dqociQCRHkBalylDAFHDHZCf9eZ6z0dZftZTPOfb2XN+hOI1+2cWWRQ3yFCds1Vmab4ghz4vdNCzGl0CBg==";
+        };
     in {
         "OIvp9f0L" = _OIvp9f0L;
         "B9vkDF4M" = _B9vkDF4M;
@@ -134,7 +144,9 @@ let
         "H9yHhpL7" = _H9yHhpL7;
         "Yxc8lXfv" = _Yxc8lXfv;
         "rZxdhUdv" = _rZxdhUdv;
-        "neoforge-1.21.1" = _rZxdhUdv;
+        "7ShOMtS0" = _7ShOMtS0;
+        "mJOODdjy" = _mJOODdjy;
+        "neoforge-1.21.1" = _mJOODdjy;
         "pkg-1.0.0" = _OIvp9f0L;
         "pkg-1.0.2" = _B9vkDF4M;
         "pkg-1.0.4" = _RVcZ3A1y;
@@ -157,7 +169,9 @@ let
         "pkg-1.0.19" = _H9yHhpL7;
         "pkg-1.0.20" = _Yxc8lXfv;
         "pkg-1.0.21" = _rZxdhUdv;
-        "default" = _rZxdhUdv;
+        "pkg-1.0.23" = _7ShOMtS0;
+        "pkg-1.0.24" = _mJOODdjy;
+        "default" = _mJOODdjy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-guardian-shooter";

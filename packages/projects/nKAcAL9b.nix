@@ -2151,6 +2151,26 @@ let
             "file" = "anvillib-neoforge-26.2-2.0.1+snapshot.716.jar";
             "hash" = "sha512-CfsGTluZBoH+KuaM+qTCivGxhZUe8/D+3PaVRIcI7JN97BwBULxtGX2Hb8vv1Ro31Utvk9m774/j/zx0BbIQJQ==";
         };
+        _PL2VPHsw = {
+            "id" = "PL2VPHsw";
+            "file" = "anvillib-neoforge-26.4-2.0.1+snapshot.718.jar";
+            "hash" = "sha512-PNZ+WT5+5NClkxrEtQNthhB4TGSEb7XifGwycbBHhGDzzQLqgbWjqhc76Sg5RB8pCHHWYe3BslH4li6JJIY6eA==";
+        };
+        _NOhR15Al = {
+            "id" = "NOhR15Al";
+            "file" = "anvillib-neoforge-26.4-2.0.1+snapshot.719.jar";
+            "hash" = "sha512-gRS4teiDc3mRXFpLN7bz4mLDK7VCrcCiFYuSc9piodeTO/xWSYwHi+huSnksS3m5btN3U0G1otIaAeIpCeP7PA==";
+        };
+        _BPzRHwm9 = {
+            "id" = "BPzRHwm9";
+            "file" = "anvillib-neoforge-26.4-2.0.1+snapshot.720.jar";
+            "hash" = "sha512-Y/Zm+N9tJtCmeR7/W+DZd+qVzh2OTIeVVZy50f5Kb9YquUkBx6xpibc+hNgtsI2dXe2JQaMzb1lh6E9nqDS1tA==";
+        };
+        _YzVMECqc = {
+            "id" = "YzVMECqc";
+            "file" = "anvillib-neoforge-26.4-2.0.1+snapshot.721.jar";
+            "hash" = "sha512-ir3w4gNyOLBbDpQ0J5kL9Wb3E0Ez+s0fqzuVF1JalfsFpjw43xQ8XFD/6hlS2Tc9uRg9GQduWko+4f2KTUr0Mg==";
+        };
     in {
         "W8NIk2gL" = _W8NIk2gL;
         "HK6tLnLt" = _HK6tLnLt;
@@ -2582,6 +2602,10 @@ let
         "yeURdBmD" = _yeURdBmD;
         "6amGP9bC" = _6amGP9bC;
         "SrpqmqXk" = _SrpqmqXk;
+        "PL2VPHsw" = _PL2VPHsw;
+        "NOhR15Al" = _NOhR15Al;
+        "BPzRHwm9" = _BPzRHwm9;
+        "YzVMECqc" = _YzVMECqc;
         "neoforge-1.21.1" = _98pE0K0I;
         "neoforge-1.21.2" = _c7h1FcRq;
         "neoforge-1.21.3" = _AIHsqUym;
@@ -2597,6 +2621,7 @@ let
         "neoforge-26.1.2" = _yeURdBmD;
         "neoforge-26.2" = _SrpqmqXk;
         "neoforge-26.3" = _6amGP9bC;
+        "neoforge-26.4" = _YzVMECqc;
         "pkg-2.0.0+snapshot.213" = _W8NIk2gL;
         "pkg-2.0.0+snapshot.214" = _HK6tLnLt;
         "pkg-2.0.0+snapshot.216" = _QKUlY1ZM;
@@ -3019,7 +3044,11 @@ let
         "pkg-2.0.1+snapshot.715" = _yeURdBmD;
         "pkg-2.0.1+snapshot.717" = _6amGP9bC;
         "pkg-2.0.1+snapshot.716" = _SrpqmqXk;
-        "default" = _SrpqmqXk;
+        "pkg-2.0.1+snapshot.718" = _PL2VPHsw;
+        "pkg-2.0.1+snapshot.719" = _NOhR15Al;
+        "pkg-2.0.1+snapshot.720" = _BPzRHwm9;
+        "pkg-2.0.1+snapshot.721" = _YzVMECqc;
+        "default" = _YzVMECqc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anvil-lib";

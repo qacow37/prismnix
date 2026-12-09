@@ -161,6 +161,11 @@ let
             "file" = "fancytabsections-6.3-FORGE-1.20.1.jar";
             "hash" = "sha512-7bcS3eNXB7jrl2od72YhHfBBVkNk0liCVFh3Vg7EKRAhOi62h6RTwEdqSoU1czO6vU4KGlXAGyUFD1gA7PSfZQ==";
         };
+        _f7RfuvDA = {
+            "id" = "f7RfuvDA";
+            "file" = "fancytabsections-6.2-NEOFORGE-26.4.jar";
+            "hash" = "sha512-mJWL3COjxhlBGA8Grgtt6UNkmh0fH7UnUgRwmuQ1TZ12a/rH9KZEdBtgeKbdMGPbGjQlAEHZQNiMy0kOTG5iiA==";
+        };
     in {
         "CJlrVSwW" = _CJlrVSwW;
         "Pat2B289" = _Pat2B289;
@@ -194,10 +199,12 @@ let
         "DRorIVcZ" = _DRorIVcZ;
         "X5CiUhmY" = _X5CiUhmY;
         "i8dJmNmT" = _i8dJmNmT;
+        "f7RfuvDA" = _f7RfuvDA;
         "neoforge-26.1.2" = _yWigbWI3;
         "neoforge-1.21.1" = _Nfh3zmbE;
         "neoforge-26.2" = _Of819TZQ;
         "neoforge-26.3" = _X5CiUhmY;
+        "neoforge-26.4" = _f7RfuvDA;
         "forge-1.20.1" = _i8dJmNmT;
         "pkg-1.0-NEOFORGE-26.1" = _CJlrVSwW;
         "pkg-1.0-NEOFORGE-1.21.1" = _Pat2B289;
@@ -231,7 +238,8 @@ let
         "pkg-6.2.3-FORGE-1.20.1" = _DRorIVcZ;
         "pkg-6.2-NEOFORGE-26.3" = _X5CiUhmY;
         "pkg-6.3-FORGE-1.20.1" = _i8dJmNmT;
-        "default" = _i8dJmNmT;
+        "pkg-6.2-NEOFORGE-26.4" = _f7RfuvDA;
+        "default" = _f7RfuvDA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancytabsections";

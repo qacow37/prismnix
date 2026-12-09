@@ -1226,6 +1226,11 @@ let
             "file" = "iris-neoforge-1.12.3+mc26.3.jar";
             "hash" = "sha512-3bZFrT5DKcxoSD/eK1CFaxZNVs9OmQfp7YexPA51qzoqCI6RVQQIhSE/yuxU1sYApROcozP0REg6rqmYuM5XnA==";
         };
+        _azsy2hvt = {
+            "id" = "azsy2hvt";
+            "file" = "iris-fabric-1.12.3+mc26.4.jar";
+            "hash" = "sha512-6X5wvNIGrjTDVS7sjIXriAbELJ7dWT7zuBGOWPOhDM1engoUzEOdMsjdvsW09mogOup1DKlnH86yE89jFVD8Mg==";
+        };
     in {
         "BKUpdPtO" = _BKUpdPtO;
         "7ULwjID9" = _7ULwjID9;
@@ -1472,6 +1477,7 @@ let
         "Ag5S66CF" = _Ag5S66CF;
         "fvZhQOqk" = _fvZhQOqk;
         "FXnlSFOS" = _FXnlSFOS;
+        "azsy2hvt" = _azsy2hvt;
         "fabric-1.16.5" = _1turazSM;
         "fabric-1.17" = _lAEtBzCu;
         "fabric-1.17.1" = _pkGrlTNQ;
@@ -1507,6 +1513,7 @@ let
         "fabric-26.1.2" = _sZbVsl2Q;
         "fabric-26.2" = _gxZWWnKH;
         "fabric-26.3" = _fvZhQOqk;
+        "fabric-26.4" = _azsy2hvt;
         "quilt-1.18.2" = _ogIRhnAJ;
         "quilt-1.17.1" = _pkGrlTNQ;
         "quilt-1.19" = _LgOJIpIS;
@@ -1795,7 +1802,8 @@ let
         "pkg-1.11.7+26.3-neoforge" = _Ag5S66CF;
         "pkg-1.12.3+26.3-fabric" = _fvZhQOqk;
         "pkg-1.12.3+26.3-neoforge" = _FXnlSFOS;
-        "default" = _FXnlSFOS;
+        "pkg-1.12.3+26.4-fabric" = _azsy2hvt;
+        "default" = _azsy2hvt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iris";

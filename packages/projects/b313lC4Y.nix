@@ -501,6 +501,11 @@ let
             "file" = "mod-sets-2.1.3.jar";
             "hash" = "sha512-usB66kxj03Fu0Rgccsx46RIjf2a1ZBT1KoqQxTOwjCy1N2H8gUqX4sWHFG4iDZLDhdrqjUnAnWS7Yz5j1ulHpg==";
         };
+        _OcKhlLuq = {
+            "id" = "OcKhlLuq";
+            "file" = "mod-sets-2.2.1.jar";
+            "hash" = "sha512-OndkoAfN2gvsK3g+zz3ed+m+tXey8A8NSD+prjbuvZ8nrI+auw/Y51yP7QEcykaVpFJGdG5t174/kzI02NXogQ==";
+        };
     in {
         "CjT8ZZlg" = _CjT8ZZlg;
         "KitEv2dH" = _KitEv2dH;
@@ -602,17 +607,18 @@ let
         "Dh2cK33k" = _Dh2cK33k;
         "ItjkDjay" = _ItjkDjay;
         "2GylkeX3" = _2GylkeX3;
+        "OcKhlLuq" = _OcKhlLuq;
         "fabric-1.19.2" = _uDAliaZ5;
         "fabric-1.19.4" = _dYzIIsk2;
         "fabric-1.20" = _dYzIIsk2;
-        "fabric-1.20.1" = _2GylkeX3;
+        "fabric-1.20.1" = _OcKhlLuq;
         "fabric-1.20.2" = _dYzIIsk2;
         "fabric-1.20.3" = _dYzIIsk2;
         "fabric-1.20.4" = _dYzIIsk2;
         "fabric-1.20.5" = _dYzIIsk2;
         "fabric-1.20.6" = _dYzIIsk2;
         "fabric-1.21" = _2GylkeX3;
-        "fabric-1.21.1" = _2GylkeX3;
+        "fabric-1.21.1" = _OcKhlLuq;
         "fabric-1.21.2" = _2GylkeX3;
         "fabric-1.21.3" = _2GylkeX3;
         "fabric-1.21.4" = _2GylkeX3;
@@ -623,6 +629,11 @@ let
         "fabric-1.21.9" = _2GylkeX3;
         "fabric-1.21.10" = _2GylkeX3;
         "fabric-1.21.11" = _2GylkeX3;
+        "fabric-26.3" = _OcKhlLuq;
+        "fabric-26.2" = _OcKhlLuq;
+        "fabric-26.1.2" = _OcKhlLuq;
+        "fabric-26.1.1" = _OcKhlLuq;
+        "fabric-26.1" = _OcKhlLuq;
         "quilt-1.19.4" = _dYzIIsk2;
         "quilt-1.20" = _dYzIIsk2;
         "quilt-1.20.1" = _dYzIIsk2;
@@ -636,14 +647,14 @@ let
         "quilt-1.21.1" = _dYzIIsk2;
         "forge-1.19.4" = _dYzIIsk2;
         "forge-1.20" = _dYzIIsk2;
-        "forge-1.20.1" = _2GylkeX3;
+        "forge-1.20.1" = _OcKhlLuq;
         "forge-1.20.2" = _dYzIIsk2;
         "forge-1.20.3" = _dYzIIsk2;
         "forge-1.20.4" = _dYzIIsk2;
         "forge-1.20.5" = _dYzIIsk2;
         "forge-1.20.6" = _dYzIIsk2;
         "forge-1.21" = _2GylkeX3;
-        "forge-1.21.1" = _2GylkeX3;
+        "forge-1.21.1" = _OcKhlLuq;
         "forge-1.21.2" = _2GylkeX3;
         "forge-1.21.3" = _2GylkeX3;
         "forge-1.21.4" = _2GylkeX3;
@@ -654,9 +665,14 @@ let
         "forge-1.21.9" = _2GylkeX3;
         "forge-1.21.10" = _2GylkeX3;
         "forge-1.21.11" = _2GylkeX3;
-        "neoforge-1.20.1" = _2GylkeX3;
+        "forge-26.3" = _OcKhlLuq;
+        "forge-26.2" = _OcKhlLuq;
+        "forge-26.1.2" = _OcKhlLuq;
+        "forge-26.1.1" = _OcKhlLuq;
+        "forge-26.1" = _OcKhlLuq;
+        "neoforge-1.20.1" = _OcKhlLuq;
         "neoforge-1.21" = _2GylkeX3;
-        "neoforge-1.21.1" = _2GylkeX3;
+        "neoforge-1.21.1" = _OcKhlLuq;
         "neoforge-1.21.2" = _2GylkeX3;
         "neoforge-1.21.3" = _2GylkeX3;
         "neoforge-1.21.4" = _2GylkeX3;
@@ -667,6 +683,11 @@ let
         "neoforge-1.21.9" = _2GylkeX3;
         "neoforge-1.21.10" = _2GylkeX3;
         "neoforge-1.21.11" = _2GylkeX3;
+        "neoforge-26.3" = _OcKhlLuq;
+        "neoforge-26.2" = _OcKhlLuq;
+        "neoforge-26.1.2" = _OcKhlLuq;
+        "neoforge-26.1.1" = _OcKhlLuq;
+        "neoforge-26.1" = _OcKhlLuq;
         "pkg-0.1.0+1.19.2" = _CjT8ZZlg;
         "pkg-0.1.1+1.19.2" = _KitEv2dH;
         "pkg-0.1.3+1.19.2" = _YsSuGrLX;
@@ -760,7 +781,8 @@ let
         "pkg-2.1.1" = _Dh2cK33k;
         "pkg-2.1.2" = _ItjkDjay;
         "pkg-2.1.3" = _2GylkeX3;
-        "default" = _2GylkeX3;
+        "pkg-2.2.1" = _OcKhlLuq;
+        "default" = _OcKhlLuq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mod-sets";

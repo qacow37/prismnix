@@ -21,29 +21,39 @@ let
             "file" = "refined torches 2.1.zip";
             "hash" = "sha512-DgtzecJlIwA+DACEwMH6W1Kb3sFseFUpN3ae/656SFVCeob9P5GvJS5gHrTEmS+gU3t2pyHDLvGa43rTMGXQaQ==";
         };
+        _56FHonhE = {
+            "id" = "56FHonhE";
+            "file" = "Refined Torches 2.2.zip";
+            "hash" = "sha512-1vNzOLP8W845y8HmYERfWzBHH0Ahxk/vIb3QPaBktE43ihAVVuMnr0ZTBAIeQM0EfuOkCAlHPt7N1QVYlkrCow==";
+        };
     in {
         "yEoZS3yI" = _yEoZS3yI;
         "PgRV6srT" = _PgRV6srT;
         "TvdR4XK4" = _TvdR4XK4;
         "e7EW6ibn" = _e7EW6ibn;
+        "56FHonhE" = _56FHonhE;
         "minecraft-1.21.4" = _e7EW6ibn;
-        "minecraft-1.21.5" = _e7EW6ibn;
+        "minecraft-1.21.5" = _56FHonhE;
         "minecraft-1.21.6" = _e7EW6ibn;
         "minecraft-1.21.7" = _e7EW6ibn;
         "minecraft-1.21.8" = _e7EW6ibn;
         "minecraft-1.21.9" = _e7EW6ibn;
         "minecraft-1.21.10" = _e7EW6ibn;
-        "minecraft-1.21.11" = _e7EW6ibn;
-        "minecraft-1.20.1" = _e7EW6ibn;
-        "minecraft-1.21.1" = _e7EW6ibn;
-        "minecraft-26.1" = _e7EW6ibn;
-        "minecraft-26.1.1" = _e7EW6ibn;
-        "minecraft-26.1.2" = _e7EW6ibn;
+        "minecraft-1.21.11" = _56FHonhE;
+        "minecraft-1.20.1" = _56FHonhE;
+        "minecraft-1.21.1" = _56FHonhE;
+        "minecraft-26.1" = _56FHonhE;
+        "minecraft-26.1.1" = _56FHonhE;
+        "minecraft-26.1.2" = _56FHonhE;
+        "minecraft-26.4" = _56FHonhE;
+        "minecraft-26.3" = _56FHonhE;
+        "minecraft-26.2" = _56FHonhE;
         "pkg-1.0" = _yEoZS3yI;
         "pkg-1.1" = _PgRV6srT;
         "pkg-2.0" = _TvdR4XK4;
         "pkg-2.1" = _e7EW6ibn;
-        "default" = _e7EW6ibn;
+        "pkg-2.2" = _56FHonhE;
+        "default" = _56FHonhE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "refined-torches";

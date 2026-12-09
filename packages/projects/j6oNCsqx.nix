@@ -146,6 +146,16 @@ let
             "file" = "craft-tridents-1.1.0.jar";
             "hash" = "sha512-pIfUsVMiCxBNlILcoS+EX/VZ2HXTLw6bb15V6MffjtaWjy1y0tSXhBHFMV8QvWH7x8OP4TB4ETNDHPcITP+79Q==";
         };
+        _gAmEtLoB = {
+            "id" = "gAmEtLoB";
+            "file" = "craftable-trident-1.1.0-mc26.4.zip";
+            "hash" = "sha512-GvEpoOrWsKB0A+e1X6uKKD5sFkc4yMcqn7FQFByUPHlbYwQFEZc5ServnTYlLgqc1yy5bFdXLbQ1g9g8Q+HKzQ==";
+        };
+        _17WUST9k = {
+            "id" = "17WUST9k";
+            "file" = "craft-tridents-1.1.0.jar";
+            "hash" = "sha512-gqonAk1mnBloDHRleclmdqaTMuxJzPZKBFCu+UwH+/PnviE4az+Yd1tybwxHbcACgs5hR1aXy8checxfQ34KlA==";
+        };
     in {
         "8KsqTKqt" = _8KsqTKqt;
         "RQNRQWPk" = _RQNRQWPk;
@@ -176,6 +186,8 @@ let
         "IYyQA6SQ" = _IYyQA6SQ;
         "wPC3wC6c" = _wPC3wC6c;
         "Oxlxkm27" = _Oxlxkm27;
+        "gAmEtLoB" = _gAmEtLoB;
+        "17WUST9k" = _17WUST9k;
         "datapack-1.20.5" = _8KsqTKqt;
         "datapack-1.20.6" = _8KsqTKqt;
         "datapack-24w19a" = _xyYvOsqh;
@@ -197,6 +209,7 @@ let
         "datapack-26.1.2" = _C45OdjHu;
         "datapack-26.2" = _I0bfCgD4;
         "datapack-26.3" = _wPC3wC6c;
+        "datapack-26.4" = _gAmEtLoB;
         "fabric-1.20.5" = _RQNRQWPk;
         "fabric-1.20.6" = _RQNRQWPk;
         "fabric-24w19a" = _qGiwZgoT;
@@ -218,6 +231,7 @@ let
         "fabric-26.1.2" = _JXQGlp96;
         "fabric-26.2" = _IYyQA6SQ;
         "fabric-26.3" = _Oxlxkm27;
+        "fabric-26.4" = _17WUST9k;
         "forge-1.20.5" = _RQNRQWPk;
         "forge-1.20.6" = _RQNRQWPk;
         "forge-24w19a" = _qGiwZgoT;
@@ -239,6 +253,7 @@ let
         "forge-26.1.2" = _JXQGlp96;
         "forge-26.2" = _IYyQA6SQ;
         "forge-26.3" = _Oxlxkm27;
+        "forge-26.4" = _17WUST9k;
         "quilt-1.20.5" = _RQNRQWPk;
         "quilt-1.20.6" = _RQNRQWPk;
         "quilt-24w19a" = _qGiwZgoT;
@@ -260,6 +275,7 @@ let
         "quilt-26.1.2" = _JXQGlp96;
         "quilt-26.2" = _IYyQA6SQ;
         "quilt-26.3" = _Oxlxkm27;
+        "quilt-26.4" = _17WUST9k;
         "neoforge-1.21.2" = _FRDrQ1xm;
         "neoforge-1.21.3" = _FRDrQ1xm;
         "neoforge-1.21.4" = _xjfuKKbK;
@@ -275,6 +291,7 @@ let
         "neoforge-26.1.2" = _JXQGlp96;
         "neoforge-26.2" = _IYyQA6SQ;
         "neoforge-26.3" = _Oxlxkm27;
+        "neoforge-26.4" = _17WUST9k;
         "pkg-41.1" = _8KsqTKqt;
         "pkg-41.1+mod" = _RQNRQWPk;
         "pkg-43.1" = _xyYvOsqh;
@@ -301,9 +318,9 @@ let
         "pkg-101.1+mod" = _JXQGlp96;
         "pkg-107.1" = _I0bfCgD4;
         "pkg-107.1+mod" = _IYyQA6SQ;
-        "pkg-1.1.0" = _wPC3wC6c;
-        "pkg-1.1.0+mod" = _Oxlxkm27;
-        "default" = _Oxlxkm27;
+        "pkg-1.1.0" = _gAmEtLoB;
+        "pkg-1.1.0+mod" = _17WUST9k;
+        "default" = _17WUST9k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craft-tridents";

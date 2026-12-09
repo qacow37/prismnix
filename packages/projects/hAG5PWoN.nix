@@ -591,6 +591,21 @@ let
             "file" = "mc-armor-hud-8.1.1.7-26.1-forge.jar";
             "hash" = "sha512-oMF+R29HuAHUyPXQZyIotExT3AMNZMeCBmJd8g2eRtR0dJSfzbw1fs0UwT1eM+iq16fiCh1+O7XSi772vNN+aQ==";
         };
+        _aLfE8gvw = {
+            "id" = "aLfE8gvw";
+            "file" = "armor-durability-hud-8.1.1.8-26.3-fabric.jar";
+            "hash" = "sha512-wKjThGE5ydNLLNgu02SMw314OaVNhUmbzFuxIWmwYn9SUwIPB/0N7VV5swNyKx0y88j0AouTDAp08YMCc6PxzQ==";
+        };
+        _nDun3IYX = {
+            "id" = "nDun3IYX";
+            "file" = "mc-armor-hud-8.1.1.8-26.3-forge.jar";
+            "hash" = "sha512-e3P2JYaJrY9Ftqemg4Qd6tg/mdmMYTIRZj+8lG4l+U28zf/b5laX+e/gbr8YUuLTbVqpvo9L3x4WPZf2JrLDSw==";
+        };
+        _Jrg5yA3l = {
+            "id" = "Jrg5yA3l";
+            "file" = "mc-armor-hud-8.1.1.8-26.3-neoforge.jar";
+            "hash" = "sha512-NlNNe36RqWDjwSaeT02j5cyHUsUhlc+DBTOyPel50/kleBkLY5hlUZZDNTvdA29NK7IS5Tdb1haKRpu5zPNXHQ==";
+        };
     in {
         "U7PcJnO6" = _U7PcJnO6;
         "hxXfnm3h" = _hxXfnm3h;
@@ -710,6 +725,9 @@ let
         "bGtjX3yY" = _bGtjX3yY;
         "5PgltsB9" = _5PgltsB9;
         "KvoDo6vf" = _KvoDo6vf;
+        "aLfE8gvw" = _aLfE8gvw;
+        "nDun3IYX" = _nDun3IYX;
+        "Jrg5yA3l" = _Jrg5yA3l;
         "fabric-1.21" = _1AaxpR2e;
         "fabric-1.21.1" = _blk59lGk;
         "fabric-1.21.2" = _yANMZFm2;
@@ -725,7 +743,7 @@ let
         "fabric-26.1.1" = _AiQxqJPq;
         "fabric-26.1.2" = _AiQxqJPq;
         "fabric-26.2" = _D9HF4e3Z;
-        "fabric-26.3" = _X2FCAeKM;
+        "fabric-26.3" = _aLfE8gvw;
         "neoforge-1.21" = _HMVOdTj7;
         "neoforge-1.21.1" = _Xh54bCdS;
         "neoforge-1.21.3" = _YQHGk6gX;
@@ -741,7 +759,7 @@ let
         "neoforge-26.1.2" = _uz9ISdoW;
         "neoforge-26.1.1" = _uz9ISdoW;
         "neoforge-26.2" = _vcVT7DEY;
-        "neoforge-26.3" = _NkryE8wu;
+        "neoforge-26.3" = _Jrg5yA3l;
         "forge-1.21" = _GbiAUJGv;
         "forge-1.21.1" = _qweApe1F;
         "forge-1.21.2" = _ODVdIXHL;
@@ -753,7 +771,7 @@ let
         "forge-1.21.8" = _D6KXuxFd;
         "forge-1.21.10" = _czmP5Lrj;
         "forge-1.21.11" = _4Rjvz5AI;
-        "forge-26.3" = _5PgltsB9;
+        "forge-26.3" = _nDun3IYX;
         "forge-26.2" = _bGtjX3yY;
         "forge-26.1" = _KvoDo6vf;
         "forge-26.1.1" = _KvoDo6vf;
@@ -784,7 +802,8 @@ let
         "pkg-8.1.1.5" = _UmkgweoZ;
         "pkg-8.1.1.6" = _tOgSndV2;
         "pkg-8.1.1.7" = _KvoDo6vf;
-        "default" = _KvoDo6vf;
+        "pkg-8.1.1.8" = _Jrg5yA3l;
+        "default" = _Jrg5yA3l;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-durability-hud";

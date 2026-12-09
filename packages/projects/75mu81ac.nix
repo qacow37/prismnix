@@ -81,6 +81,11 @@ let
             "file" = "trade-peek-2.0.0.jar";
             "hash" = "sha512-URPmDchm0rvrm9ritAxjFgrWx3BMuoKHbC6KYXKoONekN1ZKqV54rai0wCg4AeA4ETXd3T+1/3DRVwo5jLp/+Q==";
         };
+        _Bfjfdhgg = {
+            "id" = "Bfjfdhgg";
+            "file" = "trade-peek-2.0.0.jar";
+            "hash" = "sha512-RbC5sKXuGOCo9Ep1LfxRCtvaxv9i121B+fGyPv1xO8Va/Q0kPWovW408OJurYLa7xuWtv6AqAV5TPNzB/z3eLA==";
+        };
     in {
         "omUKeQaR" = _omUKeQaR;
         "VvyZ7kaB" = _VvyZ7kaB;
@@ -98,6 +103,7 @@ let
         "tWYZRuhV" = _tWYZRuhV;
         "lBd0mYAm" = _lBd0mYAm;
         "oIgPnAek" = _oIgPnAek;
+        "Bfjfdhgg" = _Bfjfdhgg;
         "fabric-26.2" = _XHYkY0D4;
         "fabric-26.3" = _Dp8bWWOp;
         "fabric-26.1" = _a7F56LJa;
@@ -122,11 +128,12 @@ let
         "fabric-1.20.4" = _lBd0mYAm;
         "fabric-1.20.5" = _oIgPnAek;
         "fabric-1.20.6" = _oIgPnAek;
+        "fabric-26.4" = _Bfjfdhgg;
         "neoforge-26.3" = _VvyZ7kaB;
         "neoforge-26.2" = _KK5wPUDR;
         "pkg-1.0.0" = _HG69fYbz;
-        "pkg-2.0.0" = _oIgPnAek;
-        "default" = _oIgPnAek;
+        "pkg-2.0.0" = _Bfjfdhgg;
+        "default" = _Bfjfdhgg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trade-peek";

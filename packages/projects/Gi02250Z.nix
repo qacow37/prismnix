@@ -286,6 +286,16 @@ let
             "file" = "almanac-fabric-26.3-1.26.11.1.jar";
             "hash" = "sha512-cPlIHh4GfqaVCnTf7NdT7rnU07XJZdZK7vhKigdx5NGO0vkM30tbDdPBjV/AFbtxN1jAkf3BHoG2QVPNLObLkA==";
         };
+        _rg2lmjV3 = {
+            "id" = "rg2lmjV3";
+            "file" = "almanac-neoforge-26.4-1.26.11.1.jar";
+            "hash" = "sha512-B2s7hrTqDvKKnkm6d0t/wfc8lrdLA/zW4uGXWtjwOgId1sgUE3LWLGkWDgkVihltmHHFaEYcU3J4KbwCIxbZ0w==";
+        };
+        _g3nwLZUy = {
+            "id" = "g3nwLZUy";
+            "file" = "almanac-fabric-26.4-1.26.11.1.jar";
+            "hash" = "sha512-VmIVNMN2PcW0TJTWtoqSsWM3j4bVc6hjh6+gqEPq0GWQ+GkakE8CpFIteOvIEfOAiFmjNyMFHhDvPbLPl8WUhQ==";
+        };
     in {
         "7bwBVDio" = _7bwBVDio;
         "JLlSy5sN" = _JLlSy5sN;
@@ -344,6 +354,8 @@ let
         "PUsnRzLQ" = _PUsnRzLQ;
         "vJqzVTP0" = _vJqzVTP0;
         "mSuvUaBg" = _mSuvUaBg;
+        "rg2lmjV3" = _rg2lmjV3;
+        "g3nwLZUy" = _g3nwLZUy;
         "forge-1.20.1" = _7h7oaMZz;
         "forge-1.20.2" = _DnzrwvfD;
         "forge-1.20.3" = _DnzrwvfD;
@@ -445,6 +457,7 @@ let
         "fabric-26.4-snapshot-4" = _mSuvUaBg;
         "fabric-26.4-snapshot-5" = _mSuvUaBg;
         "fabric-26.4-snapshot-6" = _mSuvUaBg;
+        "fabric-26.4" = _g3nwLZUy;
         "quilt-1.20.1" = _jrx4zGVm;
         "quilt-1.20.2" = _QM6nx1Sa;
         "quilt-1.20.3" = _QM6nx1Sa;
@@ -542,6 +555,7 @@ let
         "quilt-26.4-snapshot-4" = _mSuvUaBg;
         "quilt-26.4-snapshot-5" = _mSuvUaBg;
         "quilt-26.4-snapshot-6" = _mSuvUaBg;
+        "quilt-26.4" = _g3nwLZUy;
         "neoforge-1.21" = _Esy04ZZ2;
         "neoforge-1.21.1-rc1" = _1FKrJXAN;
         "neoforge-1.21.1" = _hvOxynOa;
@@ -635,6 +649,7 @@ let
         "neoforge-26.4-snapshot-4" = _vJqzVTP0;
         "neoforge-26.4-snapshot-5" = _vJqzVTP0;
         "neoforge-26.4-snapshot-6" = _vJqzVTP0;
+        "neoforge-26.4" = _rg2lmjV3;
         "pkg-1.0.0" = _JLlSy5sN;
         "pkg-1.0.2" = _1FKrJXAN;
         "pkg-1.4.4" = _inGMPti6;
@@ -650,8 +665,8 @@ let
         "pkg-1.26.10.1" = _jLnYQmrV;
         "pkg-1.26.10.2" = _lYr0UQEP;
         "pkg-1.26.10.3" = _L8tcneaS;
-        "pkg-1.26.11.1" = _mSuvUaBg;
-        "default" = _mSuvUaBg;
+        "pkg-1.26.11.1" = _g3nwLZUy;
+        "default" = _g3nwLZUy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "almanac";

@@ -806,6 +806,16 @@ let
             "file" = "voicechatprofiles-fabric-26.3-1.1.0.jar";
             "hash" = "sha512-WZ++z+qEcz0bSwhtXAcU+IC2MrcPGcyo5If+K9fsWB7Kk7GugoTsEfWNGx98xjiYqJ9IGEmK/l0ed/7cA+FuhA==";
         };
+        _CBtL1n70 = {
+            "id" = "CBtL1n70";
+            "file" = "voicechatprofiles-fabric-26.4-1.1.1.jar";
+            "hash" = "sha512-20G/xrIX+6lJwScZ/7YHbpJMHYHDhrlucINCth2jrDphQAKQxjvf5H0j5ccEzBtDGmpph3Fhhyfm7xTTKHrTlA==";
+        };
+        _IoEopdf0 = {
+            "id" = "IoEopdf0";
+            "file" = "voicechatprofiles-neoforge-26.4-1.1.1.jar";
+            "hash" = "sha512-lq2wgQKGHqXQdPurPuggLIzjhRaDyj9brNxRurQ+trW3Rg+xYu15kAAgo9rTH0R7AJu1Hgy93d2FSgn82aPwOA==";
+        };
     in {
         "HeKP2UzZ" = _HeKP2UzZ;
         "C45NKXJi" = _C45NKXJi;
@@ -968,6 +978,8 @@ let
         "USf1nYd0" = _USf1nYd0;
         "EbyXWrm7" = _EbyXWrm7;
         "WVSVjvIZ" = _WVSVjvIZ;
+        "CBtL1n70" = _CBtL1n70;
+        "IoEopdf0" = _IoEopdf0;
         "fabric-26.2" = _USf1nYd0;
         "fabric-1.20.2" = _1wsMei88;
         "fabric-1.21.2" = _NPTGdw9D;
@@ -979,6 +991,7 @@ let
         "fabric-26.1" = _Gp8AADP4;
         "fabric-26.1.2" = _8QSeweqO;
         "fabric-26.3" = _WVSVjvIZ;
+        "fabric-26.4" = _CBtL1n70;
         "forge-26.2" = _MyL1VZnL;
         "forge-1.21.5" = _WqtGKsIH;
         "forge-1.20.2" = _wHauiwyI;
@@ -996,6 +1009,7 @@ let
         "neoforge-26.1" = _iMXgVyPv;
         "neoforge-26.1.2" = _WfTslDiJ;
         "neoforge-26.3" = _EbyXWrm7;
+        "neoforge-26.4" = _IoEopdf0;
         "pkg-0.1.0" = _TdH9ZjZf;
         "pkg-1.0.0+1.20.2-fabric" = _z4nhjBtB;
         "pkg-1.0.0+1.21.5-forge" = _PDnHIBXe;
@@ -1135,7 +1149,9 @@ let
         "pkg-1.1.0+26.2-fabric" = _USf1nYd0;
         "pkg-1.1.0+26.3-neoforge" = _EbyXWrm7;
         "pkg-1.1.0+26.3-fabric" = _WVSVjvIZ;
-        "default" = _WVSVjvIZ;
+        "pkg-1.1.1+26.4-fabric" = _CBtL1n70;
+        "pkg-1.1.1+26.4-neoforge" = _IoEopdf0;
+        "default" = _IoEopdf0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voicechatprofiles";

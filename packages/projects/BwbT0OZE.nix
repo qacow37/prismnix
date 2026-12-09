@@ -176,6 +176,16 @@ let
             "file" = "arsdelight-2.2.5.jar";
             "hash" = "sha512-mxN2CEQ9ZZrgXG6conjpIehSHJ3qUlZSYooEbA7ryESlju7HQHDbligBLeI3XTMdN8eN7WdT49bICMOWAcpxwQ==";
         };
+        _d55vsyeD = {
+            "id" = "d55vsyeD";
+            "file" = "arsdelight-1.2.3.jar";
+            "hash" = "sha512-AgENf+cqh9M8kEZKhAY0F3NVlMhwXCeZMQrm31hcJ9INCEmu8qbGBRrxrVCfSjnVYg1XdpkBsd0uBL9M3W9d7w==";
+        };
+        _zKGhGTen = {
+            "id" = "zKGhGTen";
+            "file" = "arsdelight-2.2.6.jar";
+            "hash" = "sha512-4kyGffzlvt/LdrunJOjrYVlOpqh5kQNkGVt2gq40HzLRBXQfyI9EvRj7T4m6Au7s03pi8gfb0upGAhcynEKrQQ==";
+        };
     in {
         "73gT9rVr" = _73gT9rVr;
         "WjoEhoEX" = _WjoEhoEX;
@@ -212,9 +222,11 @@ let
         "3eWmAU9u" = _3eWmAU9u;
         "7HhIIr1m" = _7HhIIr1m;
         "JtS0qjOn" = _JtS0qjOn;
-        "forge-1.20.1" = _N0FGjRxv;
-        "neoforge-1.20.1" = _N0FGjRxv;
-        "neoforge-1.21.1" = _JtS0qjOn;
+        "d55vsyeD" = _d55vsyeD;
+        "zKGhGTen" = _zKGhGTen;
+        "forge-1.20.1" = _d55vsyeD;
+        "neoforge-1.20.1" = _d55vsyeD;
+        "neoforge-1.21.1" = _zKGhGTen;
         "pkg-1.0.3" = _WjoEhoEX;
         "pkg-1.0.4" = _n4jjDTfL;
         "pkg-2.0.2" = _mboHzR1G;
@@ -249,7 +261,9 @@ let
         "pkg-2.2.3" = _3eWmAU9u;
         "pkg-2.2.4" = _7HhIIr1m;
         "pkg-2.2.5" = _JtS0qjOn;
-        "default" = _JtS0qjOn;
+        "pkg-1.2.3" = _d55vsyeD;
+        "pkg-2.2.6" = _zKGhGTen;
+        "default" = _zKGhGTen;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arsdelight";

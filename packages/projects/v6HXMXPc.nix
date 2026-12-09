@@ -166,6 +166,11 @@ let
             "file" = "tickrate-0.7.2-26.3.jar";
             "hash" = "sha512-KURfe5WaU0cDEn3+nrLTW9m0Y+lgnJxts7ULtLuwSrs4CysjG73aWLHs09xg9xB2wFlK3aPtl/CAJjs6UBoBqQ==";
         };
+        _XwGYnocW = {
+            "id" = "XwGYnocW";
+            "file" = "tickrate-0.7.2-26.4-rc-1.jar";
+            "hash" = "sha512-lXr4QIM2V4X6n/ADR3tjIKo9C54QTtKlYX5VrjvJBTH0NAEwHIZZuYqGlKTs3yM+TV0hofDFszqD+0lquwWeiw==";
+        };
     in {
         "nRnGPVhm" = _nRnGPVhm;
         "JUDge3uM" = _JUDge3uM;
@@ -200,6 +205,7 @@ let
         "iAHcX0d4" = _iAHcX0d4;
         "9I5xI4GJ" = _9I5xI4GJ;
         "habkrpye" = _habkrpye;
+        "XwGYnocW" = _XwGYnocW;
         "fabric-1.21.3" = _nRnGPVhm;
         "fabric-1.21.4" = _l0BDIASI;
         "fabric-1.21.1" = _lYBn3jga;
@@ -215,6 +221,7 @@ let
         "fabric-26.1.2" = _iAHcX0d4;
         "fabric-26.2" = _9I5xI4GJ;
         "fabric-26.3" = _habkrpye;
+        "fabric-26.4" = _XwGYnocW;
         "pkg-0.1.0" = _nRnGPVhm;
         "pkg-0.1.1" = _JUDge3uM;
         "pkg-0.1.2" = _OxbhtW1V;
@@ -248,7 +255,8 @@ let
         "pkg-0.7.2-26.1" = _iAHcX0d4;
         "pkg-0.7.2-26.2" = _9I5xI4GJ;
         "pkg-0.7.2-26.3" = _habkrpye;
-        "default" = _habkrpye;
+        "pkg-0.7.2-26.4" = _XwGYnocW;
+        "default" = _XwGYnocW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tick";

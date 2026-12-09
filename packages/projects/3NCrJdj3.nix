@@ -1476,6 +1476,11 @@ let
             "file" = "RebornCore-6.2.2.jar";
             "hash" = "sha512-xjw7F4Ca/qhlaB+upm1CWRPh4dTeF6wx/FJGKxmvy03A0FjtBIMl/uPz84wmiRSQAoIUKNGVgfGFtfFIePqIZQ==";
         };
+        _2rSw6hze = {
+            "id" = "2rSw6hze";
+            "file" = "RebornCore-6.3.0.jar";
+            "hash" = "sha512-+Pr9gICNGg6dDS3bQdjGIhBMUmwePk6x4l0Bazx79jrdJJBIchdavdP3iNvaRCVoVg8huhQB+e1qsK+Sv2jRVA==";
+        };
     in {
         "moy1eZEk" = _moy1eZEk;
         "CpyQUIHf" = _CpyQUIHf;
@@ -1772,6 +1777,7 @@ let
         "wkYPEPfq" = _wkYPEPfq;
         "F1hZqqT4" = _F1hZqqT4;
         "4rQwiYuZ" = _4rQwiYuZ;
+        "2rSw6hze" = _2rSw6hze;
         "forge-1.7.10" = _qT4S90dp;
         "forge-1.8.8" = _rB3Due4h;
         "forge-1.8.9" = _TtKMXnC5;
@@ -1812,6 +1818,7 @@ let
         "fabric-26.1.2" = _mO9KoONc;
         "fabric-26.2" = _xiERLsCF;
         "fabric-26.3" = _4rQwiYuZ;
+        "fabric-26.4" = _2rSw6hze;
         "pkg-1.0.0.8+universal" = _moy1eZEk;
         "pkg-1.8.8+1" = _ibAZfUN6;
         "pkg-1.1.0.15+universal" = _qT4S90dp;
@@ -2031,7 +2038,8 @@ let
         "pkg-6.2.0" = _wkYPEPfq;
         "pkg-6.2.1" = _F1hZqqT4;
         "pkg-6.2.2" = _4rQwiYuZ;
-        "default" = _4rQwiYuZ;
+        "pkg-6.3.0" = _2rSw6hze;
+        "default" = _2rSw6hze;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reborncore";

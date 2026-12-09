@@ -366,6 +366,21 @@ let
             "file" = "IronJetpacks-26.1.2-9.0.3.jar";
             "hash" = "sha512-ux149gEjBwItUgjS47Vri2M1mHRroZb8zyb9YJfSDr+2pwqaEIW3VKW3hKCAc2ks9k5VzR12iQ42NG59vFtBUg==";
         };
+        _1rJ3lIL5 = {
+            "id" = "1rJ3lIL5";
+            "file" = "IronJetpacks-1.20.1-7.0.10.jar";
+            "hash" = "sha512-MhrmqkSzqCVJ9Bsx2sh8ugbqt3v1T4WJM0eDt0It0BdwswB0IBBNclnxYIewQ+cE9XbC+IVucVm6BkfbVJhwtA==";
+        };
+        _3kRKGQDz = {
+            "id" = "3kRKGQDz";
+            "file" = "IronJetpacks-1.21.1-8.0.12.jar";
+            "hash" = "sha512-aZJ3orJh/mdroYMU60U0H7JPb1rBsj+Y5aHRFUFvEOy7wNVROnv40++B/SGL0y4sz5ZefkQG0Y7Q3RzbhDCJXQ==";
+        };
+        _h36t5TMT = {
+            "id" = "h36t5TMT";
+            "file" = "IronJetpacks-26.1.2-9.0.4.jar";
+            "hash" = "sha512-FB0MSYp+HcAWed8dW8mQUo5kF5TsrmCLp2i9ePDlLdmbImXjYv9CdKuTDQfXa5t7TLs58x24NKt0jRmS/GZqbw==";
+        };
     in {
         "S3Fd22Gq" = _S3Fd22Gq;
         "zhNRmFVW" = _zhNRmFVW;
@@ -440,6 +455,9 @@ let
         "ncMGxPOS" = _ncMGxPOS;
         "wRgeKA6S" = _wRgeKA6S;
         "P27aMXqx" = _P27aMXqx;
+        "1rJ3lIL5" = _1rJ3lIL5;
+        "3kRKGQDz" = _3kRKGQDz;
+        "h36t5TMT" = _h36t5TMT;
         "forge-1.12" = _DSnT0eAV;
         "forge-1.12.2" = _jynCCqg7;
         "forge-1.14.4" = _Yh2Wa9Lu;
@@ -455,10 +473,10 @@ let
         "forge-1.19.3" = _gZKZFVRM;
         "forge-1.19.4" = _awnfyWtL;
         "forge-1.20" = _dqDEUPrk;
-        "forge-1.20.1" = _lrauJ1WR;
-        "neoforge-1.21" = _Dag6lNGT;
-        "neoforge-1.21.1" = _Dag6lNGT;
-        "neoforge-26.1.2" = _P27aMXqx;
+        "forge-1.20.1" = _1rJ3lIL5;
+        "neoforge-1.21" = _3kRKGQDz;
+        "neoforge-1.21.1" = _3kRKGQDz;
+        "neoforge-26.1.2" = _h36t5TMT;
         "pkg-1.0.0" = _S3Fd22Gq;
         "pkg-1.0.1" = _zhNRmFVW;
         "pkg-1.0.2" = _IErQB2FB;
@@ -532,7 +550,10 @@ let
         "pkg-9.0.1" = _ncMGxPOS;
         "pkg-9.0.2" = _wRgeKA6S;
         "pkg-9.0.3" = _P27aMXqx;
-        "default" = _P27aMXqx;
+        "pkg-7.0.10" = _1rJ3lIL5;
+        "pkg-8.0.12" = _3kRKGQDz;
+        "pkg-9.0.4" = _h36t5TMT;
+        "default" = _h36t5TMT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iron-jetpacks";

@@ -171,6 +171,11 @@ let
             "file" = "quickmath-26.3.0.jar";
             "hash" = "sha512-iQRbFBOqw641HMSaYlJxRjhVIjQQ1gp94lTMiY5PwXlQJpKbso4L1hnbk3dmTojxXi7mHvO8BSAglOGmVvJy2A==";
         };
+        _13W4GgHu = {
+            "id" = "13W4GgHu";
+            "file" = "quickmath-26.4.0.jar";
+            "hash" = "sha512-wlxlkL2MtvyYijRXFiCQMLGNHACdygTWeSFZk5o2N3qKMfWfTBZO6peeB1tILvo/uC7WD7a+jjZ30Ad7xaHVqQ==";
+        };
     in {
         "L50opQSM" = _L50opQSM;
         "kfu5ekEY" = _kfu5ekEY;
@@ -206,6 +211,7 @@ let
         "16F1zAdi" = _16F1zAdi;
         "zC1nP2LC" = _zC1nP2LC;
         "Y6pCrt95" = _Y6pCrt95;
+        "13W4GgHu" = _13W4GgHu;
         "fabric-1.16.4" = _L50opQSM;
         "fabric-1.16.5" = _cAdciuqC;
         "fabric-1.17" = _aUiZ4494;
@@ -242,6 +248,7 @@ let
         "fabric-26.1.2" = _16F1zAdi;
         "fabric-26.2" = _zC1nP2LC;
         "fabric-26.3" = _Y6pCrt95;
+        "fabric-26.4" = _13W4GgHu;
         "pkg-1.1" = _L50opQSM;
         "pkg-1.1.1" = _kfu5ekEY;
         "pkg-1.2.0" = _cAdciuqC;
@@ -276,7 +283,8 @@ let
         "pkg-26.1.0" = _16F1zAdi;
         "pkg-26.2.0" = _zC1nP2LC;
         "pkg-26.3.0" = _Y6pCrt95;
-        "default" = _Y6pCrt95;
+        "pkg-26.4.0" = _13W4GgHu;
+        "default" = _13W4GgHu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quickmath";

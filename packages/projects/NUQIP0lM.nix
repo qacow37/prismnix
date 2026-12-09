@@ -86,6 +86,11 @@ let
             "file" = "halfbright-neoforge-v1.1.5+26.3.jar";
             "hash" = "sha512-2ueUYzhCMfQ0pVmNoMK9BuEulLhb+1wK5E/OzW4MkjSqCsBOjkjdLu+QA0pJd71Pu4+YDf+VvCwNCaBIRs9WSw==";
         };
+        _Pr41TMHZ = {
+            "id" = "Pr41TMHZ";
+            "file" = "halfbright-fabric-v1.1.5+26.4.jar";
+            "hash" = "sha512-ig+pPbTLWi5EGteKXq70Ffflc/hYUhTkNCLLs8arU0egCyaOY99x8mVbwZcC7yPCd1JuDSxC6N+GgN7TUr6zuw==";
+        };
     in {
         "8Zvbd49h" = _8Zvbd49h;
         "QNtliDZJ" = _QNtliDZJ;
@@ -104,9 +109,11 @@ let
         "O4biy2jY" = _O4biy2jY;
         "IwfnzqJt" = _IwfnzqJt;
         "dEQbiygM" = _dEQbiygM;
+        "Pr41TMHZ" = _Pr41TMHZ;
         "fabric-26.1.2" = _pMhyTRja;
         "fabric-26.2" = _zxZ7pbkY;
         "fabric-26.3" = _IwfnzqJt;
+        "fabric-26.4" = _Pr41TMHZ;
         "neoforge-26.1.2" = _obt30vO8;
         "neoforge-26.2" = _KWw5sEMT;
         "neoforge-26.3" = _dEQbiygM;
@@ -115,8 +122,8 @@ let
         "pkg-1.0.3" = _8CxIZhzz;
         "pkg-1.1.0" = _nJVfrPNM;
         "pkg-1.1.4" = _O4biy2jY;
-        "pkg-1.1.5" = _dEQbiygM;
-        "default" = _dEQbiygM;
+        "pkg-1.1.5" = _Pr41TMHZ;
+        "default" = _Pr41TMHZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "halfbright";

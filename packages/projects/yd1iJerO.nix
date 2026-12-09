@@ -131,6 +131,11 @@ let
             "file" = "Invisible Armor Model - 97.1.zip";
             "hash" = "sha512-KwArLwWXYxfqpTOOG/6fN+qdMYaHjpOcPD8Mc0I7m32IozWqslNfAKcNz39wqThcR24ldWs8w19SsA198ZPw6g==";
         };
+        _YfN6DHQ2 = {
+            "id" = "YfN6DHQ2";
+            "file" = "Invisible Armor Model - 104.0.zip";
+            "hash" = "sha512-K4LaVceMFqxEMft9PrizX7e++wkbpKMtPK7MXX2mKaqYhOIG0xQg7dHiwkWZpfRRJBmCemvmCJ+3gtNzpaCw+Q==";
+        };
     in {
         "WyioFdLn" = _WyioFdLn;
         "EEghd4u2" = _EEghd4u2;
@@ -158,6 +163,7 @@ let
         "rTPBTdK9" = _rTPBTdK9;
         "5n8DKSoz" = _5n8DKSoz;
         "n99Eyqff" = _n99Eyqff;
+        "YfN6DHQ2" = _YfN6DHQ2;
         "minecraft-1.6.1" = _WyioFdLn;
         "minecraft-1.6.2" = _WyioFdLn;
         "minecraft-1.6.4" = _WyioFdLn;
@@ -245,6 +251,7 @@ let
         "minecraft-26.1.2" = _rTPBTdK9;
         "minecraft-26.2" = _5n8DKSoz;
         "minecraft-26.3" = _n99Eyqff;
+        "minecraft-26.4" = _YfN6DHQ2;
         "pkg-1" = _WyioFdLn;
         "pkg-2" = _EEghd4u2;
         "pkg-3" = _Ld7w1i1g;
@@ -271,7 +278,8 @@ let
         "pkg-84.0" = _rTPBTdK9;
         "pkg-88.0" = _5n8DKSoz;
         "pkg-97.1" = _n99Eyqff;
-        "default" = _n99Eyqff;
+        "pkg-104.0" = _YfN6DHQ2;
+        "default" = _YfN6DHQ2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "invisible-armor-model";

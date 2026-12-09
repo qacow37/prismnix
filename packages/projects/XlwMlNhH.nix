@@ -286,6 +286,16 @@ let
             "file" = "XeKr's Decoration-26.1.2-Fabric-2.0.3.jar";
             "hash" = "sha512-XOQ5kX86fjJZOK0vRpxkFi8ydxvf4iCuZkWXelsZ59p9HWuj3RY7CyJ+kZaBMaR4nNkhISj+7E3RPbM6fYFB4A==";
         };
+        _csaerJyG = {
+            "id" = "csaerJyG";
+            "file" = "XeKr's Decoration-26.1.2-Fabric-2.0.4.jar";
+            "hash" = "sha512-14v6xWH1EXYIoxAl3aNj/Sv7Cte+Fe6C2avHKGSRXU2SUTXRlbwDAW8l3yEMjF6Qie13ZWrcffHBI32+O2NXeQ==";
+        };
+        _o7qQiCqF = {
+            "id" = "o7qQiCqF";
+            "file" = "XeKr's Decoration-mc26.1.2-NeoForge-2.0.4.jar";
+            "hash" = "sha512-TEoUa7A+YSMaWaFkmISgQjqz/T6peKyzr5A6tdtCov992Gp6Gubf7Lj8vQaNG4F+Ce7tBDvaoaXEVzgG+W0zQw==";
+        };
     in {
         "x2C0bcGR" = _x2C0bcGR;
         "YnU03ons" = _YnU03ons;
@@ -344,22 +354,24 @@ let
         "AKcqQpnT" = _AKcqQpnT;
         "6tnGeitm" = _6tnGeitm;
         "55VcGpGL" = _55VcGpGL;
+        "csaerJyG" = _csaerJyG;
+        "o7qQiCqF" = _o7qQiCqF;
         "forge-1.20.1" = _vT4TndyW;
         "neoforge-1.20.1" = _vT4TndyW;
         "neoforge-1.21.1" = _6tnGeitm;
-        "neoforge-26.1" = _AKcqQpnT;
-        "neoforge-26.1.1" = _AKcqQpnT;
-        "neoforge-26.1.2" = _AKcqQpnT;
+        "neoforge-26.1" = _o7qQiCqF;
+        "neoforge-26.1.1" = _o7qQiCqF;
+        "neoforge-26.1.2" = _o7qQiCqF;
         "fabric-1.20.1" = _xLNntIAv;
         "fabric-1.21.1" = _1zEiNuQv;
-        "fabric-26.1" = _55VcGpGL;
-        "fabric-26.1.1" = _55VcGpGL;
-        "fabric-26.1.2" = _55VcGpGL;
+        "fabric-26.1" = _csaerJyG;
+        "fabric-26.1.1" = _csaerJyG;
+        "fabric-26.1.2" = _csaerJyG;
         "quilt-1.20.1" = _xLNntIAv;
         "quilt-1.21.1" = _1zEiNuQv;
-        "quilt-26.1" = _55VcGpGL;
-        "quilt-26.1.1" = _55VcGpGL;
-        "quilt-26.1.2" = _55VcGpGL;
+        "quilt-26.1" = _csaerJyG;
+        "quilt-26.1.1" = _csaerJyG;
+        "quilt-26.1.2" = _csaerJyG;
         "pkg-0.5.0+forge" = _x2C0bcGR;
         "pkg-0.5.1" = _YnU03ons;
         "pkg-0.5.2+forge" = _s7rJ8M5K;
@@ -417,7 +429,9 @@ let
         "pkg-2.0.3+neoforge" = _AKcqQpnT;
         "pkg-1.1.10+neoforge" = _6tnGeitm;
         "pkg-2.0.3+fabric" = _55VcGpGL;
-        "default" = _55VcGpGL;
+        "pkg-2.0.4+fabric" = _csaerJyG;
+        "pkg-2.0.4+neoforge" = _o7qQiCqF;
+        "default" = _o7qQiCqF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xks-decoration";

@@ -141,6 +141,11 @@ let
             "file" = "Framed Glass Panes V97 MC26.3.zip";
             "hash" = "sha512-cNbHLGGnottbttGt3SjD+m4XDCExXfsgUzo3YqqtmevHb96O+t0+79DoIm40djQJNgfJaw9NZV+dwz+RHQuS4A==";
         };
+        _29RorwBI = {
+            "id" = "29RorwBI";
+            "file" = "Framed Glass Panes V104 MC26.4.zip";
+            "hash" = "sha512-s8RA5CctcP/t0QWrOAJBAxEK+lSgVAV7Zzcxh2ryi1MdWA10MyUCB+k6hJVZFOaE1THCVXIbkrk2Tf4WiZaZ9Q==";
+        };
     in {
         "E7YP0KJI" = _E7YP0KJI;
         "Wti0yO1G" = _Wti0yO1G;
@@ -170,6 +175,7 @@ let
         "T4Wf21KK" = _T4Wf21KK;
         "nENnNTep" = _nENnNTep;
         "EW9ZB3YA" = _EW9ZB3YA;
+        "29RorwBI" = _29RorwBI;
         "minecraft-1.19.4" = _E7YP0KJI;
         "minecraft-1.20" = _3XZY8qvO;
         "minecraft-1.20.1" = _3XZY8qvO;
@@ -190,11 +196,12 @@ let
         "minecraft-1.21.9" = _3XZY8qvO;
         "minecraft-1.21.10" = _3XZY8qvO;
         "minecraft-1.21.11" = _3XZY8qvO;
-        "minecraft-26.1" = _EW9ZB3YA;
-        "minecraft-26.1.1" = _EW9ZB3YA;
-        "minecraft-26.1.2" = _EW9ZB3YA;
-        "minecraft-26.2" = _EW9ZB3YA;
-        "minecraft-26.3" = _EW9ZB3YA;
+        "minecraft-26.1" = _29RorwBI;
+        "minecraft-26.1.1" = _29RorwBI;
+        "minecraft-26.1.2" = _29RorwBI;
+        "minecraft-26.2" = _29RorwBI;
+        "minecraft-26.3" = _29RorwBI;
+        "minecraft-26.4" = _29RorwBI;
         "pkg-V13" = _E7YP0KJI;
         "pkg-V15" = _Wti0yO1G;
         "pkg-18" = _Zx1P3kKC;
@@ -223,7 +230,8 @@ let
         "pkg-84.2" = _T4Wf21KK;
         "pkg-88" = _nENnNTep;
         "pkg-97" = _EW9ZB3YA;
-        "default" = _EW9ZB3YA;
+        "pkg-104" = _29RorwBI;
+        "default" = _29RorwBI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "framed-glass-panes";

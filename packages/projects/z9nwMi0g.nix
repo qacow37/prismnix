@@ -61,6 +61,16 @@ let
             "file" = "better-serversleep-26.3.jar";
             "hash" = "sha512-wSty4aR26vzl/KP1XH9Le5qe9AFTtl8LcHHbl1L7b2MTD9I0RlDhZx8sTmNX8gVL7Kn61VPvEnh0pubukezXBw==";
         };
+        _6GTNC764 = {
+            "id" = "6GTNC764";
+            "file" = "better_serversleep_26.4.zip";
+            "hash" = "sha512-SPy38fsZSq5kZYfKUZWZPTu0R2VLz7S/FVsMesFluOUxZCCx2hz4dH/hShQ3FBm12WwLnAK5R8b1cdDdQJ6c8g==";
+        };
+        _y0imI2oe = {
+            "id" = "y0imI2oe";
+            "file" = "better-serversleep-26.4.jar";
+            "hash" = "sha512-illY0OcqEgKjCYUFnA7I9H5C2T6djRSzOcE/fklDGO0gDgovlJQ9RyL/DMpAIqsO8iGyTRxBqjrykx69+KiINA==";
+        };
     in {
         "eV0vKfxG" = _eV0vKfxG;
         "D1R7eLvm" = _D1R7eLvm;
@@ -74,6 +84,8 @@ let
         "uP6I2nfE" = _uP6I2nfE;
         "s74MxKHV" = _s74MxKHV;
         "KH44Az6J" = _KH44Az6J;
+        "6GTNC764" = _6GTNC764;
+        "y0imI2oe" = _y0imI2oe;
         "datapack-1.21.4" = _bfsPVb7M;
         "datapack-1.21.5" = _bfsPVb7M;
         "datapack-1.21.6" = _bfsPVb7M;
@@ -87,6 +99,7 @@ let
         "datapack-26.1.2" = _e03FPCPg;
         "datapack-26.2" = _qEHMMMUi;
         "datapack-26.3" = _s74MxKHV;
+        "datapack-26.4" = _6GTNC764;
         "fabric-1.21.4" = _xkUZr9QF;
         "fabric-1.21.5" = _xkUZr9QF;
         "fabric-1.21.6" = _xkUZr9QF;
@@ -100,6 +113,7 @@ let
         "fabric-26.1.2" = _hEQ78VTd;
         "fabric-26.2" = _uP6I2nfE;
         "fabric-26.3" = _KH44Az6J;
+        "fabric-26.4" = _y0imI2oe;
         "forge-1.21.4" = _xkUZr9QF;
         "forge-1.21.5" = _xkUZr9QF;
         "forge-1.21.6" = _xkUZr9QF;
@@ -113,6 +127,7 @@ let
         "forge-26.1.2" = _hEQ78VTd;
         "forge-26.2" = _uP6I2nfE;
         "forge-26.3" = _KH44Az6J;
+        "forge-26.4" = _y0imI2oe;
         "neoforge-1.21.4" = _xkUZr9QF;
         "neoforge-1.21.5" = _xkUZr9QF;
         "neoforge-1.21.6" = _xkUZr9QF;
@@ -126,6 +141,7 @@ let
         "neoforge-26.1.2" = _hEQ78VTd;
         "neoforge-26.2" = _uP6I2nfE;
         "neoforge-26.3" = _KH44Az6J;
+        "neoforge-26.4" = _y0imI2oe;
         "quilt-1.21.4" = _xkUZr9QF;
         "quilt-1.21.5" = _xkUZr9QF;
         "quilt-1.21.6" = _xkUZr9QF;
@@ -139,6 +155,7 @@ let
         "quilt-26.1.2" = _hEQ78VTd;
         "quilt-26.2" = _uP6I2nfE;
         "quilt-26.3" = _KH44Az6J;
+        "quilt-26.4" = _y0imI2oe;
         "pkg-Better_ServerSleep_v1" = _eV0vKfxG;
         "pkg-Better_ServerSleep_v1+mod" = _D1R7eLvm;
         "pkg-better_serversleep_v1.1" = _bfsPVb7M;
@@ -151,7 +168,9 @@ let
         "pkg-26.2+mod" = _uP6I2nfE;
         "pkg-26.3" = _s74MxKHV;
         "pkg-26.3+mod" = _KH44Az6J;
-        "default" = _KH44Az6J;
+        "pkg-26.4" = _6GTNC764;
+        "pkg-26.4+mod" = _y0imI2oe;
+        "default" = _y0imI2oe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-serversleep";

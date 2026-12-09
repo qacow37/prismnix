@@ -126,6 +126,16 @@ let
             "file" = "craftable-bells-1.0.0.jar";
             "hash" = "sha512-cP68sxBmHQQ5MrH+B729Wloiyk+JDMbw8caOIqKz6F5l4ReSxC8w7PJUMnOiV7UjRk9eLMO9DuTtnjSKOFSahg==";
         };
+        _mBesrrc1 = {
+            "id" = "mBesrrc1";
+            "file" = "craftable-bells-1.0.0-mc26.4.zip";
+            "hash" = "sha512-x7E0JH12sRLpm31z18HlkszJ+BlJlh0jgs0EGQIZGQt9XnU1WY1uIml3sqtX2DyYQnQfYOlwTY7H5t0vc9k8Hg==";
+        };
+        _NjCIWM4C = {
+            "id" = "NjCIWM4C";
+            "file" = "craftable-bells-1.0.0.jar";
+            "hash" = "sha512-HizwiFpwPC1sis7g4Ayvz6SdqcDB18z6WYf2/bxqwY14IHhT5ae6jkemm4he8yUOvO8XdSM2GTvgqrCuk36KGA==";
+        };
     in {
         "3sanooxK" = _3sanooxK;
         "7PoarWO2" = _7PoarWO2;
@@ -152,6 +162,8 @@ let
         "5ezlyFCO" = _5ezlyFCO;
         "xbVdr3bA" = _xbVdr3bA;
         "OuW41QwQ" = _OuW41QwQ;
+        "mBesrrc1" = _mBesrrc1;
+        "NjCIWM4C" = _NjCIWM4C;
         "datapack-1.20.5" = _3sanooxK;
         "datapack-1.20.6" = _3sanooxK;
         "datapack-1.21" = _ntQ1IpBd;
@@ -171,6 +183,7 @@ let
         "datapack-26.1.2" = _M8Ih2ySG;
         "datapack-26.2" = _DQ59G0IR;
         "datapack-26.3" = _xbVdr3bA;
+        "datapack-26.4" = _mBesrrc1;
         "fabric-1.20.5" = _7PoarWO2;
         "fabric-1.20.6" = _7PoarWO2;
         "fabric-1.21" = _ZmUTq5n3;
@@ -190,6 +203,7 @@ let
         "fabric-26.1.2" = _jmbJG8wH;
         "fabric-26.2" = _5ezlyFCO;
         "fabric-26.3" = _OuW41QwQ;
+        "fabric-26.4" = _NjCIWM4C;
         "forge-1.20.5" = _7PoarWO2;
         "forge-1.20.6" = _7PoarWO2;
         "forge-1.21" = _ZmUTq5n3;
@@ -209,6 +223,7 @@ let
         "forge-26.1.2" = _jmbJG8wH;
         "forge-26.2" = _5ezlyFCO;
         "forge-26.3" = _OuW41QwQ;
+        "forge-26.4" = _NjCIWM4C;
         "quilt-1.20.5" = _7PoarWO2;
         "quilt-1.20.6" = _7PoarWO2;
         "quilt-1.21" = _ZmUTq5n3;
@@ -228,6 +243,7 @@ let
         "quilt-26.1.2" = _jmbJG8wH;
         "quilt-26.2" = _5ezlyFCO;
         "quilt-26.3" = _OuW41QwQ;
+        "quilt-26.4" = _NjCIWM4C;
         "neoforge-1.21.2" = _8hbLxv7D;
         "neoforge-1.21.3" = _8hbLxv7D;
         "neoforge-1.21.4" = _LVsDDYhT;
@@ -243,6 +259,7 @@ let
         "neoforge-26.1.2" = _jmbJG8wH;
         "neoforge-26.2" = _5ezlyFCO;
         "neoforge-26.3" = _OuW41QwQ;
+        "neoforge-26.4" = _NjCIWM4C;
         "pkg-41.1" = _3sanooxK;
         "pkg-41.1+mod" = _7PoarWO2;
         "pkg-48.1" = _ntQ1IpBd;
@@ -265,9 +282,9 @@ let
         "pkg-101.1+mod" = _jmbJG8wH;
         "pkg-107.1" = _DQ59G0IR;
         "pkg-107.1+mod" = _5ezlyFCO;
-        "pkg-1.0.0" = _xbVdr3bA;
-        "pkg-1.0.0+mod" = _OuW41QwQ;
-        "default" = _OuW41QwQ;
+        "pkg-1.0.0" = _mBesrrc1;
+        "pkg-1.0.0+mod" = _NjCIWM4C;
+        "default" = _NjCIWM4C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftable-bells";

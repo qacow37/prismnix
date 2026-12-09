@@ -136,6 +136,11 @@ let
             "file" = "BetterRenderDistance-1.2.3+mc26.1.2.jar";
             "hash" = "sha512-u3v4U50K73bz86oFEWPRHxOyFXN93D9xpKpLrKHmMAdt++OH03oYZa2pIAiC61M8AWZODWOEPTsjMZW5fhpaiA==";
         };
+        _d4j5QWHV = {
+            "id" = "d4j5QWHV";
+            "file" = "BetterRenderDistance-1.2.3+mc26.4.jar";
+            "hash" = "sha512-CSIRiWuzkz6EDleLXm1kWhCgFQJleDNRFha62YOSX05nobCrFE0IVuGmoQK9cK7fgIfqChpGL9AjrOOeLEjZDA==";
+        };
     in {
         "4el4pp6T" = _4el4pp6T;
         "CJeMP0KK" = _CJeMP0KK;
@@ -164,6 +169,7 @@ let
         "p5znnL1u" = _p5znnL1u;
         "su3brLjc" = _su3brLjc;
         "ak6iczBk" = _ak6iczBk;
+        "d4j5QWHV" = _d4j5QWHV;
         "fabric-1.21.11" = _OTLarqSh;
         "fabric-1.21.9" = _OoyIrpp4;
         "fabric-1.21.10" = _OoyIrpp4;
@@ -181,6 +187,7 @@ let
         "fabric-1.21" = _RKjKl99o;
         "fabric-26.2" = _su3brLjc;
         "fabric-26.3" = _p5znnL1u;
+        "fabric-26.4" = _d4j5QWHV;
         "pkg-1.0.1" = _4el4pp6T;
         "pkg-1.1.0" = _CJeMP0KK;
         "pkg-1.2.0" = _xXrd4KBY;
@@ -188,8 +195,8 @@ let
         "pkg-1.2.1-beta.2" = _thmz5tTn;
         "pkg-1.2.1" = _J46KSMDr;
         "pkg-1.2.2" = _OTLarqSh;
-        "pkg-1.2.3" = _ak6iczBk;
-        "default" = _ak6iczBk;
+        "pkg-1.2.3" = _d4j5QWHV;
+        "default" = _d4j5QWHV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-render-distance";

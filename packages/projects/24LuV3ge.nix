@@ -101,6 +101,11 @@ let
             "file" = "quickelytra-1.3.1.jar";
             "hash" = "sha512-c0eBnm2q7uY4nAJWo6FllhkPFRt/s4p2IpoeDXDpnfjz0XITJmtc0XCI90KWdEL6cndDVreozV0XOgM4YqGhXQ==";
         };
+        _JjRkC79u = {
+            "id" = "JjRkC79u";
+            "file" = "quickelytra-1.3.1.jar";
+            "hash" = "sha512-bInEwJa9QkynQueDOlh3LoeaOUkMEHa3pLJuaTFpCfVxtIZ/Ivm0GC7te/VPQ1q8Q3GNVBKc3PuTo+txzbijGA==";
+        };
     in {
         "2RpntXkB" = _2RpntXkB;
         "BpZ0WAJd" = _BpZ0WAJd;
@@ -122,6 +127,7 @@ let
         "lefB9Ggj" = _lefB9Ggj;
         "6BeY34Wz" = _6BeY34Wz;
         "YLOjc4wk" = _YLOjc4wk;
+        "JjRkC79u" = _JjRkC79u;
         "fabric-1.20" = _BpZ0WAJd;
         "fabric-1.20.1" = _BpZ0WAJd;
         "fabric-1.20.2" = _BpZ0WAJd;
@@ -139,6 +145,7 @@ let
         "fabric-1.21.11" = _Z6tcCdfm;
         "fabric-26.2" = _6BeY34Wz;
         "fabric-26.3" = _YLOjc4wk;
+        "fabric-26.4" = _JjRkC79u;
         "quilt-1.20" = _BpZ0WAJd;
         "quilt-1.20.1" = _BpZ0WAJd;
         "quilt-1.20.2" = _BpZ0WAJd;
@@ -171,9 +178,9 @@ let
         "pkg-1.2.5" = _Z6tcCdfm;
         "pkg-1.2.5-mc26.2" = _3o6f04Le;
         "pkg-1.3" = _lefB9Ggj;
-        "pkg-1.3.1" = _6BeY34Wz;
+        "pkg-1.3.1" = _JjRkC79u;
         "pkg-1.3.1-26.3" = _YLOjc4wk;
-        "default" = _YLOjc4wk;
+        "default" = _JjRkC79u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quickelytra";

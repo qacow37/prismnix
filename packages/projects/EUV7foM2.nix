@@ -311,6 +311,16 @@ let
             "file" = "SkniroNetherAndEndOres-1.2.1-26.3-Forge.jar";
             "hash" = "sha512-mm1o8/CqS+SLrdus2UitCXVh6cmuf4zX0BA6fsCGwzwhSTtZrfTq5NoGAUK6WeWLyo9fgRCvGYmjb4djxm7Kxg==";
         };
+        _5x6NjP5M = {
+            "id" = "5x6NjP5M";
+            "file" = "SkniroNetherAndEndOres-1.2.1-26.4-Fabric.jar";
+            "hash" = "sha512-nGCv9E7Q96axlg9W69uW7ZGz8U16zVOQpfTsyYzOqUfGhRMfMj/qPD17LRkHIa43Tci+zTLdfukQfJXpamiJ7w==";
+        };
+        _Jp4GPbx1 = {
+            "id" = "Jp4GPbx1";
+            "file" = "SkniroNetherAndEndOres-1.2.1-26.4-NeoForge.jar";
+            "hash" = "sha512-lVMmUlb9xizArly5Ppg8U2Rud5MhXteAdC4trrdaYlEJTguL8vJbStqpCRyt2dbu/bNfwWI71nJZYZqg5SH7Kw==";
+        };
     in {
         "tRLGYt2I" = _tRLGYt2I;
         "8iUlW61G" = _8iUlW61G;
@@ -374,6 +384,8 @@ let
         "lOFPSFh0" = _lOFPSFh0;
         "WBwJSLxo" = _WBwJSLxo;
         "PF5gspr4" = _PF5gspr4;
+        "5x6NjP5M" = _5x6NjP5M;
+        "Jp4GPbx1" = _Jp4GPbx1;
         "fabric-1.20" = _vChB1Gu4;
         "fabric-1.20.1" = _vChB1Gu4;
         "fabric-1.19.4" = _xN2Lg1Pm;
@@ -392,6 +404,7 @@ let
         "fabric-26.1.2" = _j9TKobm4;
         "fabric-26.2" = _ufHVaUqt;
         "fabric-26.3" = _lOFPSFh0;
+        "fabric-26.4" = _5x6NjP5M;
         "neoforge-1.21.5" = _2PGC9tQF;
         "neoforge-1.21.1" = _7iqy30RC;
         "neoforge-1.21.6" = _KKlFG5zu;
@@ -406,6 +419,7 @@ let
         "neoforge-26.1.2" = _pqd5kl3N;
         "neoforge-26.2" = _OY53Wz6L;
         "neoforge-26.3" = _Wy30QHWu;
+        "neoforge-26.4" = _Jp4GPbx1;
         "forge-1.21.1" = _usLWWdFf;
         "forge-1.21" = _py6Qjav8;
         "forge-1.21.6" = _2VeQGKnt;
@@ -482,7 +496,9 @@ let
         "pkg-1.2.0-26.3-Fabric" = _lOFPSFh0;
         "pkg-1.2.0-26.3-Forge" = _WBwJSLxo;
         "pkg-1.2.1-26.3-Forge" = _PF5gspr4;
-        "default" = _PF5gspr4;
+        "pkg-1.2.1-26.4-Fabric" = _5x6NjP5M;
+        "pkg-1.2.1-26.4-NeoForge" = _Jp4GPbx1;
+        "default" = _Jp4GPbx1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skniros-nether-end-ores";

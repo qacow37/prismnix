@@ -296,6 +296,41 @@ let
             "file" = "jamboree-0.0.20+26.3.jar";
             "hash" = "sha512-XIo5vDUTPVC4Jt9EhQ3cLnSee7f9mSzaNUll0jmmrWizPk0QEXwzmDMPJ6VcnJh8tyUKcH3Ul++XrAExyS+yXw==";
         };
+        _TekE9Eff = {
+            "id" = "TekE9Eff";
+            "file" = "jamboree-0.0.21+1.21.jar";
+            "hash" = "sha512-LDhSVVBIfPb3qCYNPUOXYSI3p2vgsl/omcjCFY2n+dsHU2LOeYWKKuR5OMldZ8/o69BFiIJcYp5Ec/ywd1c+EA==";
+        };
+        _5bQBPt5G = {
+            "id" = "5bQBPt5G";
+            "file" = "jamboree-0.0.21+1.21.9.jar";
+            "hash" = "sha512-cJ0xe8NIYTfOWZFV61m/wexjbt7BadMpzoVfI0736zGGxLn6jVqTLSD/a8Z/Cd7HE3LYqQrEOYbVkXuWtj6Enw==";
+        };
+        _IyeDMMiv = {
+            "id" = "IyeDMMiv";
+            "file" = "jamboree-0.0.21+1.21.11.jar";
+            "hash" = "sha512-txDkfVazdBT9/DxuuxR9fnlBA0T71CY6YA82e1KxN2mcqqShEuzILOO8maeiFO7SQahfd//AZAX+pepuU8O77w==";
+        };
+        _zGsqXbm4 = {
+            "id" = "zGsqXbm4";
+            "file" = "jamboree-0.0.21+26.1.jar";
+            "hash" = "sha512-OxEDHJxOPtyv8f0Czf8/W3288WTp3nn40TZVsm2Rz83KYwImbUSqlcE2dMEYNtfRVmhHkU8a6VWyRaJy7vVXqA==";
+        };
+        _stmgh8a3 = {
+            "id" = "stmgh8a3";
+            "file" = "jamboree-0.0.21+26.2.jar";
+            "hash" = "sha512-yfmRNk5t/NtyaecHlRJrItW02m0Ip4d5QOkzIXsLzXUDriy3G0LFJePso2KX02iRWnXUtOgQML3o6SfwRgnWEw==";
+        };
+        _9BdSru3L = {
+            "id" = "9BdSru3L";
+            "file" = "jamboree-0.0.21+26.3.jar";
+            "hash" = "sha512-xNGiwUOF9/Z0u+Yi7E7RxSPKVQjwQdrCx3xLFirSTgg4sWAds5Ycp2JS6b4tTEcPLSSIYH1UqSFnb7HaVdW2Kw==";
+        };
+        _IOB6QDC9 = {
+            "id" = "IOB6QDC9";
+            "file" = "jamboree-0.0.21+26.4.jar";
+            "hash" = "sha512-guHrgL2U87kPU4X7ApNsVXrZwiYyKpD/KrRvJfJj6zOfkrJw1Cj3o4OpjiLEj6NLFdiM+iZlxd5WV90cZBJbXg==";
+        };
     in {
         "hyRGVNXl" = _hyRGVNXl;
         "azqAiHoz" = _azqAiHoz;
@@ -356,23 +391,31 @@ let
         "90Q6AFBE" = _90Q6AFBE;
         "kHgToqYr" = _kHgToqYr;
         "i0lNLoZm" = _i0lNLoZm;
-        "fabric-1.21.1" = _czhbjEG2;
-        "fabric-1.21.2" = _czhbjEG2;
-        "fabric-1.21.3" = _czhbjEG2;
-        "fabric-1.21.4" = _czhbjEG2;
-        "fabric-1.21.5" = _czhbjEG2;
-        "fabric-1.21.6" = _czhbjEG2;
-        "fabric-1.21.7" = _czhbjEG2;
-        "fabric-1.21.8" = _czhbjEG2;
-        "fabric-1.21.9" = _hIDX9P4J;
-        "fabric-1.21.10" = _hIDX9P4J;
-        "fabric-1.21.11" = _km5k3sb0;
-        "fabric-1.21" = _czhbjEG2;
-        "fabric-26.1" = _90Q6AFBE;
-        "fabric-26.1.1" = _90Q6AFBE;
-        "fabric-26.1.2" = _90Q6AFBE;
-        "fabric-26.2" = _kHgToqYr;
-        "fabric-26.3" = _i0lNLoZm;
+        "TekE9Eff" = _TekE9Eff;
+        "5bQBPt5G" = _5bQBPt5G;
+        "IyeDMMiv" = _IyeDMMiv;
+        "zGsqXbm4" = _zGsqXbm4;
+        "stmgh8a3" = _stmgh8a3;
+        "9BdSru3L" = _9BdSru3L;
+        "IOB6QDC9" = _IOB6QDC9;
+        "fabric-1.21.1" = _TekE9Eff;
+        "fabric-1.21.2" = _TekE9Eff;
+        "fabric-1.21.3" = _TekE9Eff;
+        "fabric-1.21.4" = _TekE9Eff;
+        "fabric-1.21.5" = _TekE9Eff;
+        "fabric-1.21.6" = _TekE9Eff;
+        "fabric-1.21.7" = _TekE9Eff;
+        "fabric-1.21.8" = _TekE9Eff;
+        "fabric-1.21.9" = _5bQBPt5G;
+        "fabric-1.21.10" = _5bQBPt5G;
+        "fabric-1.21.11" = _IyeDMMiv;
+        "fabric-1.21" = _TekE9Eff;
+        "fabric-26.1" = _zGsqXbm4;
+        "fabric-26.1.1" = _zGsqXbm4;
+        "fabric-26.1.2" = _zGsqXbm4;
+        "fabric-26.2" = _stmgh8a3;
+        "fabric-26.3" = _9BdSru3L;
+        "fabric-26.4" = _IOB6QDC9;
         "pkg-0.0.1" = _hyRGVNXl;
         "pkg-0.0.2+1.21.1" = _azqAiHoz;
         "pkg-0.0.2+1.21.4" = _ZRI0oquS;
@@ -432,7 +475,14 @@ let
         "pkg-0.0.20+26.1" = _90Q6AFBE;
         "pkg-0.0.20+26.2" = _kHgToqYr;
         "pkg-0.0.20+26.3" = _i0lNLoZm;
-        "default" = _i0lNLoZm;
+        "pkg-0.0.21+1.21" = _TekE9Eff;
+        "pkg-0.0.21+1.21.9" = _5bQBPt5G;
+        "pkg-0.0.21+1.21.11" = _IyeDMMiv;
+        "pkg-0.0.21+26.1" = _zGsqXbm4;
+        "pkg-0.0.21+26.2" = _stmgh8a3;
+        "pkg-0.0.21+26.3" = _9BdSru3L;
+        "pkg-0.0.21+26.4" = _IOB6QDC9;
+        "default" = _IOB6QDC9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jamboree";

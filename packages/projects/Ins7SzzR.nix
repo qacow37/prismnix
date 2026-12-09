@@ -231,6 +231,16 @@ let
             "file" = "Neat-26.2-50-NEOFORGE.jar";
             "hash" = "sha512-Yr7V78pYfq30x6MsAysDOdb891TbIdOt3wG428LiJq4KuH36wzQI8rb2jyzgPXJ4Mfl9e3EFS9g/BBqR2dIYdw==";
         };
+        _tfDJ2May = {
+            "id" = "tfDJ2May";
+            "file" = "Neat-26.3-50-FABRIC.jar";
+            "hash" = "sha512-xAvLIz19JxEn/ir8B8IMDjaBaLDl1hsE9m1R4hlYbWiB/ANXpcACPEjiqDkVdkn2cheUI57g5OPcIKzXFmQeww==";
+        };
+        _pi5q1Fgd = {
+            "id" = "pi5q1Fgd";
+            "file" = "Neat-26.3-50-NEOFORGE.jar";
+            "hash" = "sha512-vj/VBjPMvGR7AUBlbBYUuuN15uTaQo48Q9Mt2IOx2/D2votcnvJ4pvltQbQd9RFmgPaKCP56kNQ8pOToVeXYMA==";
+        };
     in {
         "9dzUZXQQ" = _9dzUZXQQ;
         "K5sGQsIq" = _K5sGQsIq;
@@ -278,6 +288,8 @@ let
         "rGejqbK8" = _rGejqbK8;
         "p2EHScB1" = _p2EHScB1;
         "CkkOCs91" = _CkkOCs91;
+        "tfDJ2May" = _tfDJ2May;
+        "pi5q1Fgd" = _pi5q1Fgd;
         "forge-1.18.2" = _ic0YpYAA;
         "forge-1.16.5" = _K5sGQsIq;
         "forge-1.7.10" = _NOwFHZBU;
@@ -308,6 +320,7 @@ let
         "fabric-1.21.8" = _Iw1GDlYQ;
         "fabric-26.1.2" = _d4a7CLUH;
         "fabric-26.2" = _p2EHScB1;
+        "fabric-26.3" = _tfDJ2May;
         "quilt-1.18.2" = _WDD8kQ7l;
         "quilt-1.19" = _aRpXjrn4;
         "quilt-1.19.3" = _TaKWCZwe;
@@ -322,6 +335,7 @@ let
         "quilt-1.21.8" = _Iw1GDlYQ;
         "quilt-26.1.2" = _d4a7CLUH;
         "quilt-26.2" = _p2EHScB1;
+        "quilt-26.3" = _tfDJ2May;
         "neoforge-1.21" = _nH3LWEc0;
         "neoforge-1.21.1" = _kALoScYM;
         "neoforge-1.21.4" = _PBKWAp4Y;
@@ -333,6 +347,7 @@ let
         "neoforge-26.1.1" = _rGejqbK8;
         "neoforge-26.1.2" = _rGejqbK8;
         "neoforge-26.2" = _CkkOCs91;
+        "neoforge-26.3" = _pi5q1Fgd;
         "pkg-1.8-30" = _9dzUZXQQ;
         "pkg-1.7-27" = _K5sGQsIq;
         "pkg-1.0-1" = _NOwFHZBU;
@@ -379,7 +394,9 @@ let
         "pkg-26.1.2-48-neoforge" = _rGejqbK8;
         "pkg-26.2-49-fabric" = _p2EHScB1;
         "pkg-26.2-49-neoforge" = _CkkOCs91;
-        "default" = _CkkOCs91;
+        "pkg-26.3-50-fabric" = _tfDJ2May;
+        "pkg-26.3-50-neoforge" = _pi5q1Fgd;
+        "default" = _pi5q1Fgd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neat";

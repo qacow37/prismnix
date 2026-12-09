@@ -116,6 +116,11 @@ let
             "file" = "advanced_memory_card-1.2.0-1.12.2.jar";
             "hash" = "sha512-tLPjstqsHwIa+uukeIn7WIKcxxHcDO70B8a6vH2SdvIa8TYlqBfcsZUHc0zXjf+EGDJCoiJLky2ofARbtktJqw==";
         };
+        _BunIKCnF = {
+            "id" = "BunIKCnF";
+            "file" = "advanced_memory_card-1.2.1-1.12.2.jar";
+            "hash" = "sha512-/J3xpKPFx4LPU5qPrJktBSF+GxWMLa6v41Zz25TPUowmVHaBzLch+hlPckAcqLRXatxIRzwL6TFV3Qpkel7oWA==";
+        };
     in {
         "212NCnYE" = _212NCnYE;
         "kzx4XmdF" = _kzx4XmdF;
@@ -140,8 +145,9 @@ let
         "n9L5Z0V4" = _n9L5Z0V4;
         "PBIj39IE" = _PBIj39IE;
         "B89gSeOT" = _B89gSeOT;
+        "BunIKCnF" = _BunIKCnF;
         "forge-1.20.1" = _KrDQLDHx;
-        "forge-1.12.2" = _B89gSeOT;
+        "forge-1.12.2" = _BunIKCnF;
         "forge-1.7.10" = _PBIj39IE;
         "neoforge-1.21.1" = _U35mOqOP;
         "pkg-1.1.1" = _212NCnYE;
@@ -164,7 +170,8 @@ let
         "pkg-1.2.0-1.12.2" = _B89gSeOT;
         "pkg-1.2.1-1.7.10-GTNH" = _ZCtjbu4i;
         "pkg-1.2.2-1.7.10-GTNH" = _n9L5Z0V4;
-        "default" = _B89gSeOT;
+        "pkg-1.2.1-1.12.2" = _BunIKCnF;
+        "default" = _BunIKCnF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-memory-card";

@@ -201,6 +201,21 @@ let
             "file" = "soulverse-0.4.1-beta+mc26.1.2.jar";
             "hash" = "sha512-79V3CPeidEVCAjScyZqGqFFpPKVkS6W+dL5RudtoJzeVJHdjU6nfKaBAYlNgH9+NA3BESRW7nzL1ucD6gsDUJQ==";
         };
+        _h8AuJQIK = {
+            "id" = "h8AuJQIK";
+            "file" = "soulverse-0.5.0-beta+mc26.3.jar";
+            "hash" = "sha512-tupZDohDfFSuyCvqQVGxAY6fTT0TAsbnBgPQN4LzU+O0iXpfgmbvoVfeBTSNCbqjMpf2IvSCMalYIcljdh71sw==";
+        };
+        _6BFbxge6 = {
+            "id" = "6BFbxge6";
+            "file" = "soulverse-0.5.0-beta+mc26.2.jar";
+            "hash" = "sha512-DJJFup6noxS4TNAQbAI3X5g3x46kVSQXEpm6vNiZ3a0qVsT2ToKJ/JhF9jSC89J+y8M3Tkgj7J0a3vPzS8t2BA==";
+        };
+        _xhuHNKGD = {
+            "id" = "xhuHNKGD";
+            "file" = "soulverse-0.5.0-beta+mc26.1.2.jar";
+            "hash" = "sha512-RhlYKgyLdnKHCtlSwIACaKbO1qrPEVAahA49Rln3HdF4I1zpM6VFPG88TldAiXjVD4vGpx2y7of0b9bX1JkZYw==";
+        };
     in {
         "BYUN8Yds" = _BYUN8Yds;
         "ZFH3TvJb" = _ZFH3TvJb;
@@ -242,12 +257,15 @@ let
         "GeKsfTEm" = _GeKsfTEm;
         "HQ7RYAcR" = _HQ7RYAcR;
         "c9WcqmFv" = _c9WcqmFv;
+        "h8AuJQIK" = _h8AuJQIK;
+        "6BFbxge6" = _6BFbxge6;
+        "xhuHNKGD" = _xhuHNKGD;
         "fabric-1.21.1" = _TCJpEptT;
         "fabric-26.1" = _qM4pt8aM;
         "fabric-26.1.1" = _qM4pt8aM;
-        "fabric-26.1.2" = _c9WcqmFv;
-        "fabric-26.3" = _GeKsfTEm;
-        "fabric-26.2" = _HQ7RYAcR;
+        "fabric-26.1.2" = _xhuHNKGD;
+        "fabric-26.3" = _h8AuJQIK;
+        "fabric-26.2" = _6BFbxge6;
         "pkg-0.9.0" = _BYUN8Yds;
         "pkg-1.0.0" = _ZFH3TvJb;
         "pkg-1.1.0" = _wuJLzC5u;
@@ -287,7 +305,10 @@ let
         "pkg-0.4.1-beta+mc26.3" = _GeKsfTEm;
         "pkg-0.4.1-beta+mc26.2" = _HQ7RYAcR;
         "pkg-0.4.1-beta+mc26.1.2" = _c9WcqmFv;
-        "default" = _c9WcqmFv;
+        "pkg-0.5.0-beta+mc26.3" = _h8AuJQIK;
+        "pkg-0.5.0-beta+mc26.2" = _6BFbxge6;
+        "pkg-0.5.0-beta+mc26.1.2" = _xhuHNKGD;
+        "default" = _xhuHNKGD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "souls-mod";

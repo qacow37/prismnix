@@ -36,6 +36,11 @@ let
             "file" = "curiosities-1.4.0+26.3.jar";
             "hash" = "sha512-xVw/C0+pG62wQuyEVCcs2gg8TIlZ0uJPmpotVt1GFzKxkGXnWO1H773AorJT/vtqDuZxMLkXZ6bXEbEaQmrS3g==";
         };
+        _9C1RwpIm = {
+            "id" = "9C1RwpIm";
+            "file" = "curiosities-1.5.0+26.4.jar";
+            "hash" = "sha512-X+5tA6/4ojGtt33kNxHPYFF0augVacr2IR17dlAr5ZVerlyzz1SSV8QKprbeSdQrb1WLfJSS3z2CaYkedLHTnA==";
+        };
     in {
         "8PgBTRGe" = _8PgBTRGe;
         "3Rhxsnf8" = _3Rhxsnf8;
@@ -44,6 +49,7 @@ let
         "io0JnWlu" = _io0JnWlu;
         "6RgTrMvi" = _6RgTrMvi;
         "Kfm5irdq" = _Kfm5irdq;
+        "9C1RwpIm" = _9C1RwpIm;
         "fabric-1.21.10" = _3Rhxsnf8;
         "fabric-1.21.11" = _u5tJd2GD;
         "fabric-26.1" = _io0JnWlu;
@@ -52,6 +58,7 @@ let
         "fabric-26.2" = _6RgTrMvi;
         "fabric-26.3-rc-1" = _Kfm5irdq;
         "fabric-26.3" = _Kfm5irdq;
+        "fabric-26.4-rc-2" = _9C1RwpIm;
         "pkg-1.0.0" = _8PgBTRGe;
         "pkg-1.0.1+1.21.10" = _3Rhxsnf8;
         "pkg-1.1.0+1.21.11" = _YPXVkwmM;
@@ -59,7 +66,8 @@ let
         "pkg-1.2.0+26.1" = _io0JnWlu;
         "pkg-1.3.0+26.2" = _6RgTrMvi;
         "pkg-1.4.0+26.3" = _Kfm5irdq;
-        "default" = _Kfm5irdq;
+        "pkg-1.5.0+26.4" = _9C1RwpIm;
+        "default" = _9C1RwpIm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pbcuriosities";

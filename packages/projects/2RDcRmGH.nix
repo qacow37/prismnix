@@ -66,6 +66,16 @@ let
             "file" = "PlushTeddy-1.0.0-26.3-Forge.jar";
             "hash" = "sha512-akkV0iR26HuUWSzUF8YaANUgqpALZLeUqATYrpLUsPYlOPzPxXaasiqvfjLz6xmypC3ikDex3/Sw42eSXqt//Q==";
         };
+        _B5v6eigm = {
+            "id" = "B5v6eigm";
+            "file" = "PlushTeddy-1.0.0-26.4-Fabric.jar";
+            "hash" = "sha512-bIYtKdDezhCAb1BSFx3zHglHg6CjGm+RNfnfPd9b9W1nuSWu0Msg1uVLcWvwsvpzJLmI3/0rUIvno+k2O1T3pw==";
+        };
+        _9yeI6mUQ = {
+            "id" = "9yeI6mUQ";
+            "file" = "PlushTeddy-1.0.0-26.4-NeoForge.jar";
+            "hash" = "sha512-PEtHyD0G/mc5/YN7YkiBmhvSYVft7J/QME01fz2qmC3RnYhP1ZlWA7amtaG1Mm53M8wQqoBjJqbn+F+SOdKfhQ==";
+        };
     in {
         "lHn7BYPD" = _lHn7BYPD;
         "kAEph0xF" = _kAEph0xF;
@@ -80,6 +90,8 @@ let
         "u33SCpOw" = _u33SCpOw;
         "US2jaiRp" = _US2jaiRp;
         "u2X3xGok" = _u2X3xGok;
+        "B5v6eigm" = _B5v6eigm;
+        "9yeI6mUQ" = _9yeI6mUQ;
         "fabric-1.21.11" = _lHn7BYPD;
         "fabric-26.1-snapshot-9" = _4d3zUl6y;
         "fabric-26.1" = _RiPVbBca;
@@ -87,6 +99,7 @@ let
         "fabric-26.1.2" = _RiPVbBca;
         "fabric-26.2" = _miyFUb8n;
         "fabric-26.3" = _u33SCpOw;
+        "fabric-26.4" = _B5v6eigm;
         "forge-1.21.11" = _kAEph0xF;
         "forge-26.1" = _Jaiz4MM8;
         "forge-26.1.1" = _Jaiz4MM8;
@@ -99,6 +112,7 @@ let
         "neoforge-26.1.2" = _IfYJxYQ7;
         "neoforge-26.2" = _NuRG2MoX;
         "neoforge-26.3" = _US2jaiRp;
+        "neoforge-26.4" = _9yeI6mUQ;
         "pkg-1.0.0-1.21.11-Fabric" = _lHn7BYPD;
         "pkg-1.0.0-1.21.11-Forge" = _kAEph0xF;
         "pkg-1.0.0-1.21.11-NeoForge" = _kNlITGIs;
@@ -112,7 +126,9 @@ let
         "pkg-1.0.0-26.3-Fabric" = _u33SCpOw;
         "pkg-1.0.0-26.3-NeoForge" = _US2jaiRp;
         "pkg-1.0.0-26.3-Forge" = _u2X3xGok;
-        "default" = _u2X3xGok;
+        "pkg-1.0.0-26.4-Fabric" = _B5v6eigm;
+        "pkg-1.0.0-26.4-NeoForge" = _9yeI6mUQ;
+        "default" = _9yeI6mUQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "plush-teddy";

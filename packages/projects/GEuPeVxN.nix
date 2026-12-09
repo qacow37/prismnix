@@ -176,6 +176,11 @@ let
             "file" = "light-level-2025-26.4-rc-1-1.jar";
             "hash" = "sha512-IGr6Ys1R9rjrpDlMSI6oag/QSRa38nQhGOlzLXMVqpOCKSOLN2eskxm18EsJSQDVlCiYp8hZ/BMAYlwTnuIBww==";
         };
+        _RDCsfluE = {
+            "id" = "RDCsfluE";
+            "file" = "light-level-2025-26.4-1.jar";
+            "hash" = "sha512-f5qirsRTEOT52f73SHCPTBJMHoELwaPPIlBgUkhTFZ41Zcr1VIzoE/K5tzk02Y1dHJXkTn+sWdSxV38uxw4yJw==";
+        };
     in {
         "6XiZzpYs" = _6XiZzpYs;
         "VrfTZtTC" = _VrfTZtTC;
@@ -212,6 +217,7 @@ let
         "iJ9Vqses" = _iJ9Vqses;
         "BSU8jDob" = _BSU8jDob;
         "e8dMDFcn" = _e8dMDFcn;
+        "RDCsfluE" = _RDCsfluE;
         "fabric-1.21.5" = _T2fhxZmd;
         "fabric-25w15a" = _2QxHRMeX;
         "fabric-25w16a" = _bb2eTcJk;
@@ -235,6 +241,7 @@ let
         "fabric-26.4-pre-2" = _iJ9Vqses;
         "fabric-26.4-pre-3" = _BSU8jDob;
         "fabric-26.4-rc-1" = _e8dMDFcn;
+        "fabric-26.4" = _RDCsfluE;
         "pkg-1.21.5-1" = _6XiZzpYs;
         "pkg-1.21.5-2" = _VrfTZtTC;
         "pkg-1.21.5-3" = _DP2Vgk4S;
@@ -270,7 +277,8 @@ let
         "pkg-26.4-pre-2-final" = _iJ9Vqses;
         "pkg-26.4-pre-3-final" = _BSU8jDob;
         "pkg-26.4-rc-1-final" = _e8dMDFcn;
-        "default" = _e8dMDFcn;
+        "pkg-26.4-final" = _RDCsfluE;
+        "default" = _RDCsfluE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "light-level-2025";

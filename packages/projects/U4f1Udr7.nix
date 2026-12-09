@@ -216,6 +216,76 @@ let
             "file" = "immersivepanoramas-fabric-1.1-26.3.jar";
             "hash" = "sha512-UFiHDc3t88wi95VNzV+yPSHvZx9DLLOeeWTdbZDDlem51HRAwsiXf9g8P8r6lS4y0S8+N/loIgyzl9yCWQw04w==";
         };
+        _dUVvGJlt = {
+            "id" = "dUVvGJlt";
+            "file" = "immersivepanoramas-forge-1.2-1.20.1.jar";
+            "hash" = "sha512-XjOePwNUCIrD3yAp3zXugUVqDcjcuATQ+8bUvBRh50jzajLt/sPhnCMDoJ/O9hI/JTOiAMgAyFIoPtrLPMArSg==";
+        };
+        _X5JESBhv = {
+            "id" = "X5JESBhv";
+            "file" = "immersivepanoramas-fabric-1.2-1.20.1.jar";
+            "hash" = "sha512-1220Kt0/wvCozY2IKn9UOA7XGLDfR75GEtm2VSlClsgcbmT/jDtPPUVhr1yclPy3USX2INViBSCO9GdgcPi6Lw==";
+        };
+        _1ceHyUak = {
+            "id" = "1ceHyUak";
+            "file" = "immersivepanoramas-neoforge-1.2-1.21.1.jar";
+            "hash" = "sha512-aY48FPTySkEcNNoxQSGJRaWStVfQwxCK0FaA8SO+ewgGfMqpVY8dC/7kAxpFHoMMwla7EVz5FQPJMBIhyaDacg==";
+        };
+        _TSTT3UxK = {
+            "id" = "TSTT3UxK";
+            "file" = "immersivepanoramas-fabric-1.2-1.21.1.jar";
+            "hash" = "sha512-yxXK7pou04IJYNDmqwsubqfL78TiRnUD9VmEqlNz1D/Cr+sLh06pojJNLvWoDPfRAtS2FS77YkIxdVb+fDnmNw==";
+        };
+        _uyLivXK1 = {
+            "id" = "uyLivXK1";
+            "file" = "immersivepanoramas-neoforge-1.2-1.21.11.jar";
+            "hash" = "sha512-VpKD8hocsaEpW1JyYqDEAZ0yMi/JNTP/CWtCUJfIxn1v2A+5aUIT3IRbWhKFq1rifKPCyQCE6/dNGR+l0uzvpw==";
+        };
+        _71o5q41i = {
+            "id" = "71o5q41i";
+            "file" = "immersivepanoramas-fabric-1.2-1.21.11.jar";
+            "hash" = "sha512-adPDHbYNfTe/TWryd/jgC9tRcpIFA9Hs3JfOPzR6K4D4Z5jzcTjuxrsL2oHCE5+iO6lvWlTYiJTB/MwAl8O6tA==";
+        };
+        _QMxpaszZ = {
+            "id" = "QMxpaszZ";
+            "file" = "immersivepanoramas-neoforge-1.2-26.1.2.jar";
+            "hash" = "sha512-n+4aUKcXn2VJ9nSf7OzEl/uA8g2rubGfRhbOA1IGaGDmCVaR59vs/rACtOWRDNesvUjrQKe3FYvYHT1AEBljrw==";
+        };
+        _cdwCHpKU = {
+            "id" = "cdwCHpKU";
+            "file" = "immersivepanoramas-fabric-1.2-26.1.2.jar";
+            "hash" = "sha512-Y9NUlRLLVP4l5TkjlHuUnSGgSQ6UdwSWeetX8I1BWziHMikw+IAiLxfMn1le5nnVJB9wi2D60Re73PMXbdfkTQ==";
+        };
+        _xCmn1rAm = {
+            "id" = "xCmn1rAm";
+            "file" = "immersivepanoramas-neoforge-1.2-26.2.jar";
+            "hash" = "sha512-VUI1jPIsGDKIfzA64+WrT/ql0UStVlOAQtVqDV12Q8X8oJlmQNchtjqBlwE3gjfiRexGmS3MkF/V2IvWZtbMcg==";
+        };
+        _CKxTY6nb = {
+            "id" = "CKxTY6nb";
+            "file" = "immersivepanoramas-fabric-1.2-26.2.jar";
+            "hash" = "sha512-f8mO5nPMhrLvPSnoswUjktH6yNe1o3oXGKPnFliz4AWn9PRpxWaTaey6YeWjzrzMNsNoGcIpVVQcX6GHc4qbHQ==";
+        };
+        _5UvANpeM = {
+            "id" = "5UvANpeM";
+            "file" = "immersivepanoramas-neoforge-1.2-26.3.jar";
+            "hash" = "sha512-aaSsqRj3/PS6eeM51g0AApfPnFBIKF2T7Xnwp5bir0xKqGvxMxSVH1le4ReuAu5N0moeL4YNzCfi5b6OEwpW6w==";
+        };
+        _QmajzYhN = {
+            "id" = "QmajzYhN";
+            "file" = "immersivepanoramas-fabric-1.2-26.3.jar";
+            "hash" = "sha512-JAsqKMilh98hhOSTjhM50TH9P/F/IrZJ3wNvDT1UTJ8kh5RFGiEvHtZtBEgFxGX3CfuMHcQseWs0O3qHOXeU/Q==";
+        };
+        _K4mKExYl = {
+            "id" = "K4mKExYl";
+            "file" = "immersivepanoramas-neoforge-1.2-26.4.jar";
+            "hash" = "sha512-RJi0DVFOYa1Q2FocT1f2aOsi7tjxZNW3M133OEYbWeLliYMtmW7m+IjxLgwGZZFYOqy/tui4wMRR/9n+lBQMBQ==";
+        };
+        _nwAkNsgN = {
+            "id" = "nwAkNsgN";
+            "file" = "immersivepanoramas-fabric-1.2-26.4.jar";
+            "hash" = "sha512-IaNO93g1KLfz0OxDuLTvYLxE/AtezctJkZeGDCYyhYOEIhPmSTBji0p1Lw8LTwZpBAEuZsLvvJW9ZolrhXC2JA==";
+        };
     in {
         "hhLgoacW" = _hhLgoacW;
         "ziL9DifL" = _ziL9DifL;
@@ -260,40 +330,57 @@ let
         "4XzScxaE" = _4XzScxaE;
         "w2KLd6nN" = _w2KLd6nN;
         "qW1rhA5v" = _qW1rhA5v;
-        "fabric-26.3" = _qW1rhA5v;
-        "fabric-1.21.11" = _EhQ97LB7;
-        "fabric-1.21.1" = _cN7BeiuR;
-        "fabric-26.1.2" = _vJAPaxs3;
-        "fabric-26.2" = _4XzScxaE;
-        "fabric-1.20.1" = _RjvgWJHM;
+        "dUVvGJlt" = _dUVvGJlt;
+        "X5JESBhv" = _X5JESBhv;
+        "1ceHyUak" = _1ceHyUak;
+        "TSTT3UxK" = _TSTT3UxK;
+        "uyLivXK1" = _uyLivXK1;
+        "71o5q41i" = _71o5q41i;
+        "QMxpaszZ" = _QMxpaszZ;
+        "cdwCHpKU" = _cdwCHpKU;
+        "xCmn1rAm" = _xCmn1rAm;
+        "CKxTY6nb" = _CKxTY6nb;
+        "5UvANpeM" = _5UvANpeM;
+        "QmajzYhN" = _QmajzYhN;
+        "K4mKExYl" = _K4mKExYl;
+        "nwAkNsgN" = _nwAkNsgN;
+        "fabric-26.3" = _QmajzYhN;
+        "fabric-1.21.11" = _71o5q41i;
+        "fabric-1.21.1" = _TSTT3UxK;
+        "fabric-26.1.2" = _cdwCHpKU;
+        "fabric-26.2" = _CKxTY6nb;
+        "fabric-1.20.1" = _X5JESBhv;
         "fabric-1.20.2" = _IIEffoIe;
         "fabric-1.20.4" = _ZydNmPxW;
         "fabric-1.20.3" = _ZydNmPxW;
         "fabric-1.20.6" = _sZfEwqPU;
         "fabric-1.20.5" = _sZfEwqPU;
-        "quilt-26.3" = _qW1rhA5v;
-        "quilt-1.21.11" = _EhQ97LB7;
-        "quilt-1.21.1" = _cN7BeiuR;
-        "quilt-26.1.2" = _vJAPaxs3;
-        "quilt-26.2" = _4XzScxaE;
-        "quilt-1.20.1" = _RjvgWJHM;
+        "fabric-26.4" = _nwAkNsgN;
+        "quilt-26.3" = _QmajzYhN;
+        "quilt-1.21.11" = _71o5q41i;
+        "quilt-1.21.1" = _TSTT3UxK;
+        "quilt-26.1.2" = _cdwCHpKU;
+        "quilt-26.2" = _CKxTY6nb;
+        "quilt-1.20.1" = _X5JESBhv;
         "quilt-1.20.2" = _IIEffoIe;
         "quilt-1.20.4" = _ZydNmPxW;
         "quilt-1.20.3" = _ZydNmPxW;
         "quilt-1.20.6" = _sZfEwqPU;
         "quilt-1.20.5" = _sZfEwqPU;
-        "neoforge-26.3" = _w2KLd6nN;
-        "neoforge-1.21.11" = _hCX7NREg;
-        "neoforge-1.21.1" = _VBCpnnmF;
-        "neoforge-26.1.2" = _WPfthLOn;
-        "neoforge-26.2" = _4QZK2O9j;
-        "neoforge-1.20.1" = _7hDiO0jB;
+        "quilt-26.4" = _nwAkNsgN;
+        "neoforge-26.3" = _5UvANpeM;
+        "neoforge-1.21.11" = _uyLivXK1;
+        "neoforge-1.21.1" = _1ceHyUak;
+        "neoforge-26.1.2" = _QMxpaszZ;
+        "neoforge-26.2" = _xCmn1rAm;
+        "neoforge-1.20.1" = _dUVvGJlt;
         "neoforge-1.20.2" = _BZF4thHK;
         "neoforge-1.20.4" = _dIOSsaqa;
         "neoforge-1.20.3" = _dIOSsaqa;
         "neoforge-1.20.6" = _ZPseFnrf;
         "neoforge-1.20.5" = _ZPseFnrf;
-        "forge-1.20.1" = _7hDiO0jB;
+        "neoforge-26.4" = _K4mKExYl;
+        "forge-1.20.1" = _dUVvGJlt;
         "forge-1.20.2" = _GdFpXcfL;
         "forge-1.20.4" = _cWNkxl3h;
         "forge-1.20.3" = _cWNkxl3h;
@@ -341,7 +428,21 @@ let
         "pkg-1.1-26.2+fabric" = _4XzScxaE;
         "pkg-1.1-26.3+neoforge" = _w2KLd6nN;
         "pkg-1.1-26.3+fabric" = _qW1rhA5v;
-        "default" = _qW1rhA5v;
+        "pkg-1.2-1.20.1+forge" = _dUVvGJlt;
+        "pkg-1.2-1.20.1+fabric" = _X5JESBhv;
+        "pkg-1.2-1.21.1+neoforge" = _1ceHyUak;
+        "pkg-1.2-1.21.1+fabric" = _TSTT3UxK;
+        "pkg-1.2-1.21.11+neoforge" = _uyLivXK1;
+        "pkg-1.2-1.21.11+fabric" = _71o5q41i;
+        "pkg-1.2-26.1.2+neoforge" = _QMxpaszZ;
+        "pkg-1.2-26.1.2+fabric" = _cdwCHpKU;
+        "pkg-1.2-26.2+neoforge" = _xCmn1rAm;
+        "pkg-1.2-26.2+fabric" = _CKxTY6nb;
+        "pkg-1.2-26.3+neoforge" = _5UvANpeM;
+        "pkg-1.2-26.3+fabric" = _QmajzYhN;
+        "pkg-1.2-26.4+neoforge" = _K4mKExYl;
+        "pkg-1.2-26.4+fabric" = _nwAkNsgN;
+        "default" = _nwAkNsgN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-panoramas";

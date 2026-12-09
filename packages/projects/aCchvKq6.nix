@@ -46,6 +46,11 @@ let
             "file" = "wet-sand-0.1.0-26.3-beta.jar";
             "hash" = "sha512-CkjTegh7WLCzfjLSaP99vYB1XXvWdnv3YA+x40EMqFY1XU9vnllV8z7fMU5hXDyoltw0WLOuJ5kt0n79oA2Tzg==";
         };
+        _dF4prtos = {
+            "id" = "dF4prtos";
+            "file" = "wet-sand-0.1.0-26.4-beta.jar";
+            "hash" = "sha512-5ULkdp8HAwlEGYPvfIt+LgIzsb7uc5uMztxxy8KXkjX3tyKeIyPtwb5GJ50V77AYuXeqRL1ku9JGrzWLIR5Fsw==";
+        };
     in {
         "ON1TTB18" = _ON1TTB18;
         "wKzBNPXg" = _wKzBNPXg;
@@ -56,6 +61,7 @@ let
         "nCJoknuP" = _nCJoknuP;
         "zUesn19Y" = _zUesn19Y;
         "aVGYKMSK" = _aVGYKMSK;
+        "dF4prtos" = _dF4prtos;
         "fabric-1.21.4" = _ON1TTB18;
         "fabric-1.21.5" = _ON1TTB18;
         "fabric-1.21.6" = _ON1TTB18;
@@ -67,6 +73,7 @@ let
         "fabric-26.1" = _bmP4764F;
         "fabric-26.2" = _nCJoknuP;
         "fabric-26.3" = _aVGYKMSK;
+        "fabric-26.4" = _dF4prtos;
         "pkg-beta-0.0.1-1.21.5" = _ON1TTB18;
         "pkg-beta-0.0.2-1.20.1" = _wKzBNPXg;
         "pkg-beta-0.0.3-1.20.1" = _gIejCfuk;
@@ -76,7 +83,8 @@ let
         "pkg-beta-0.0.2-26.2" = _nCJoknuP;
         "pkg-beta-0.0.2-26.3" = _zUesn19Y;
         "pkg-0.1.0-26.3-beta" = _aVGYKMSK;
-        "default" = _aVGYKMSK;
+        "pkg-0.1.0-26.4-beta" = _dF4prtos;
+        "default" = _dF4prtos;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wet-sand";

@@ -61,6 +61,11 @@ let
             "file" = "26.3etsansbetterhotbar.zip";
             "hash" = "sha512-1ktnIiextFL/W4zck70TSNN9sIM5Gq6cW9p6SWboyeI/5aexpl8vaOhkVwh5+OZCXesJ0gYq90u8si4E40Eaaw==";
         };
+        _sL4ZFTcr = {
+            "id" = "sL4ZFTcr";
+            "file" = "26.4etsansbetterhotbar.zip";
+            "hash" = "sha512-VXsYrUd299/xah06AcF77VKVuyQrrjGd88cXh4oE1On5P4mGNYiHc22XlhrHDN1GNuj1ARAqaOhUFUHiwmVrww==";
+        };
     in {
         "Yr5KNbBH" = _Yr5KNbBH;
         "LTcIbo2L" = _LTcIbo2L;
@@ -74,23 +79,25 @@ let
         "AeG9i7md" = _AeG9i7md;
         "w4zmg0jb" = _w4zmg0jb;
         "FGdVh2gX" = _FGdVh2gX;
+        "sL4ZFTcr" = _sL4ZFTcr;
         "minecraft-1.21" = _w4zmg0jb;
-        "minecraft-1.21.1" = _FGdVh2gX;
+        "minecraft-1.21.1" = _sL4ZFTcr;
         "minecraft-1.21.4" = _w4zmg0jb;
         "minecraft-1.21.5" = _w4zmg0jb;
         "minecraft-1.21.6" = _w4zmg0jb;
         "minecraft-1.21.7" = _w4zmg0jb;
-        "minecraft-1.21.9" = _FGdVh2gX;
-        "minecraft-1.21.11" = _FGdVh2gX;
+        "minecraft-1.21.9" = _sL4ZFTcr;
+        "minecraft-1.21.11" = _sL4ZFTcr;
         "minecraft-1.21.2" = _w4zmg0jb;
         "minecraft-1.21.3" = _w4zmg0jb;
         "minecraft-1.21.8" = _w4zmg0jb;
-        "minecraft-1.21.10" = _FGdVh2gX;
-        "minecraft-26.1" = _FGdVh2gX;
+        "minecraft-1.21.10" = _sL4ZFTcr;
+        "minecraft-26.1" = _sL4ZFTcr;
         "minecraft-26.1.1" = _FGdVh2gX;
         "minecraft-26.1.2" = _FGdVh2gX;
-        "minecraft-26.2" = _FGdVh2gX;
-        "minecraft-26.3" = _FGdVh2gX;
+        "minecraft-26.2" = _sL4ZFTcr;
+        "minecraft-26.3" = _sL4ZFTcr;
+        "minecraft-26.4" = _sL4ZFTcr;
         "pkg-V1.13" = _Yr5KNbBH;
         "pkg-V1.14" = _LTcIbo2L;
         "pkg-V1.15" = _QopK69nI;
@@ -103,7 +110,8 @@ let
         "pkg-26.1" = _AeG9i7md;
         "pkg-26.2" = _w4zmg0jb;
         "pkg-26.3" = _FGdVh2gX;
-        "default" = _FGdVh2gX;
+        "pkg-26.4" = _sL4ZFTcr;
+        "default" = _sL4ZFTcr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "etsans-better-hotbar";

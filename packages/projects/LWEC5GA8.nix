@@ -736,6 +736,11 @@ let
             "file" = "waypoints-plus-mc26.3-fabric-1.1.2.jar";
             "hash" = "sha512-zYTgbRpPm2C22VTVPnWsI2j4mslSwcObosAXke3C/vkMXsnScEY3KzTWtr2yNUm22zS1sS2MSS1oLq3yX098+g==";
         };
+        _9J8uVopZ = {
+            "id" = "9J8uVopZ";
+            "file" = "waypoints-plus-mc26.4-fabric-1.1.3.jar";
+            "hash" = "sha512-DYs32gA4Y+WyKJaUB52OYER2Bd8iq372LNyOnsRpV1Yyy7uW698fepdarvP2hTuAfb54tz7/G64JYQ3gRk/EBw==";
+        };
     in {
         "WvFL41X7" = _WvFL41X7;
         "ReFGtAyk" = _ReFGtAyk;
@@ -884,6 +889,7 @@ let
         "Nvx8ixSB" = _Nvx8ixSB;
         "sL2AFk6h" = _sL2AFk6h;
         "XvbxrsBN" = _XvbxrsBN;
+        "9J8uVopZ" = _9J8uVopZ;
         "fabric-1.21.2" = _uRp9ENNc;
         "fabric-1.21.3" = _uRp9ENNc;
         "fabric-1.21.4" = _uRp9ENNc;
@@ -899,6 +905,7 @@ let
         "fabric-1.20.1" = _dJFBhjde;
         "fabric-26.2" = _sL2AFk6h;
         "fabric-26.3" = _XvbxrsBN;
+        "fabric-26.4" = _9J8uVopZ;
         "pkg-1.0.0" = _N99jGHVl;
         "pkg-1.0.3" = _NArFQ5cw;
         "pkg-1.0.4" = _Frb949Nj;
@@ -912,7 +919,8 @@ let
         "pkg-1.0.13" = _d7swXWW8;
         "pkg-1.1.1" = _HDa2GpKm;
         "pkg-1.1.2" = _XvbxrsBN;
-        "default" = _XvbxrsBN;
+        "pkg-1.1.3" = _9J8uVopZ;
+        "default" = _9J8uVopZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "waypoints-plus";

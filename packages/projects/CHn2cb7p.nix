@@ -81,6 +81,21 @@ let
             "file" = "Easy-freecam-3.0+26.3-quilt.jar";
             "hash" = "sha512-ZTdmsHRppaYquh/og798BP3eOJH7S6yZz15cWH4dT5w+VUrxJs8PGDuQQin2X6pi3xSh/VN164X23824RMTZjA==";
         };
+        _WrzVCQWb = {
+            "id" = "WrzVCQWb";
+            "file" = "Easy-freecam-3.0+26.4-fabric.jar";
+            "hash" = "sha512-0e0idpGF4hlAOiAcqmWKpJqDf61WSN2ndkn7UVYtaB9jiGYK+f/cJsXH3GMGfQywyi4WZPyHQb7BhpKWTM/Ybg==";
+        };
+        _Es4HRQVO = {
+            "id" = "Es4HRQVO";
+            "file" = "Easy-freecam-3.0+26.4-neoforge.jar";
+            "hash" = "sha512-7YLIcdhFpXBn/NY9Ay9V/Oa6vlTe/fragGKIdl2i9lqEkBWmVpxyzxoybxxwCaTAsVDDlfJCIOKdxvovmUFCbg==";
+        };
+        _KKEdLj7h = {
+            "id" = "KKEdLj7h";
+            "file" = "Easy-freecam-3.0+26.4-quilt.jar";
+            "hash" = "sha512-gIYFkuvAWJq+d9gE+ifMXwj0gqipDLGpy16rH1Ifo5/AXRVjZuXxbbmv7iJTyAyFAYACfHRZPZX3ttEM050pWA==";
+        };
     in {
         "eN8EcQ5Z" = _eN8EcQ5Z;
         "9MHNXpAl" = _9MHNXpAl;
@@ -98,14 +113,20 @@ let
         "KWoSHDyT" = _KWoSHDyT;
         "d1QLQhnx" = _d1QLQhnx;
         "2r25CSWk" = _2r25CSWk;
+        "WrzVCQWb" = _WrzVCQWb;
+        "Es4HRQVO" = _Es4HRQVO;
+        "KKEdLj7h" = _KKEdLj7h;
         "fabric-1.21.11" = _eN8EcQ5Z;
         "fabric-26.1" = _wvf1NPOF;
         "fabric-26.1.1" = _wWX2zEUB;
         "fabric-26.1.2" = _nmwsbhhz;
         "fabric-26.2" = _gG6J64nB;
         "fabric-26.3" = _KWoSHDyT;
+        "fabric-26.4" = _WrzVCQWb;
         "neoforge-26.3" = _d1QLQhnx;
+        "neoforge-26.4" = _Es4HRQVO;
         "quilt-26.3" = _2r25CSWk;
+        "quilt-26.4" = _KKEdLj7h;
         "pkg-1.1+1.21.11" = _eN8EcQ5Z;
         "pkg-1.1+26.1" = _wvf1NPOF;
         "pkg-1.1+26.1.1" = _wWX2zEUB;
@@ -115,7 +136,8 @@ let
         "pkg-2.0+26.2" = _gG6J64nB;
         "pkg-2.0+26.3" = _MAn5pEmN;
         "pkg-3.0+26.3" = _2r25CSWk;
-        "default" = _2r25CSWk;
+        "pkg-3.0+26.4" = _KKEdLj7h;
+        "default" = _KKEdLj7h;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-freecam";

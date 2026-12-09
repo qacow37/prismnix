@@ -461,6 +461,16 @@ let
             "file" = "Rethoughted Trident.zip";
             "hash" = "sha512-UbQ3VSfA2ZmagJ0v63X8+2E8mTjG2mU9DAGY54ElGD3eNOFJ1YR+oc6GHo6GzIsk/iwxK2v4PWjewf2UNi+bNQ==";
         };
+        _T4kmNZaV = {
+            "id" = "T4kmNZaV";
+            "file" = "Rethoughted Trident Lite.zip";
+            "hash" = "sha512-+XU6J6pXIYwhXD/Zp04JlbFvouEzslBITDgK3Kz0zaKQpAtf/6ZxiS48nbL4TuAxEC4hzex34pGHvA7YLtX3CA==";
+        };
+        _VDwZ2ATO = {
+            "id" = "VDwZ2ATO";
+            "file" = "Rethoughted Trident.zip";
+            "hash" = "sha512-vGmBb/kZ6cy0rcAPGBZQ1U4RzzDOzn3Aqf0v0rCGAkGOPjqzwlwvTqKz1+Rd3onzWYTpyJCerHtsmmliQRGbxQ==";
+        };
     in {
         "cKmXf6jR" = _cKmXf6jR;
         "55X0FyYd" = _55X0FyYd;
@@ -554,6 +564,8 @@ let
         "Reez7jX4" = _Reez7jX4;
         "qyxvTZ9H" = _qyxvTZ9H;
         "UKlvvqPZ" = _UKlvvqPZ;
+        "T4kmNZaV" = _T4kmNZaV;
+        "VDwZ2ATO" = _VDwZ2ATO;
         "minecraft-1.19" = _M9ZDtM32;
         "minecraft-1.19.1" = _M9ZDtM32;
         "minecraft-1.19.2" = _M9ZDtM32;
@@ -584,6 +596,7 @@ let
         "minecraft-26.1.2" = _DxVgqdUW;
         "minecraft-26.2" = _Reez7jX4;
         "minecraft-26.3" = _UKlvvqPZ;
+        "minecraft-26.4" = _VDwZ2ATO;
         "pkg-0.1" = _xt9JkATh;
         "pkg-0.2" = _p1RPuWRT;
         "pkg-0.3" = _fqVdUOUP;
@@ -597,9 +610,9 @@ let
         "pkg-1.2" = _vwqf7p9M;
         "pkg-1.2.1-LITE" = _v5ElRwMS;
         "pkg-1.2.1" = _Jpz3Vpnj;
-        "pkg-1.2.2-LITE" = _qyxvTZ9H;
-        "pkg-1.2.2" = _UKlvvqPZ;
-        "default" = _UKlvvqPZ;
+        "pkg-1.2.2-LITE" = _T4kmNZaV;
+        "pkg-1.2.2" = _VDwZ2ATO;
+        "default" = _VDwZ2ATO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rethoughted-trident";

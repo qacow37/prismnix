@@ -111,6 +111,51 @@ let
             "file" = "3D Items-Vanillaism-1.21.1.zip";
             "hash" = "sha512-NqVQF8DJjum61hLuO/F9peYKayhZ72MXuffeVN9GqlPd1DXMbV1L8dWby642zrk3dBv7sh4DipdvvYgcvlZRbA==";
         };
+        _NhkLDAY3 = {
+            "id" = "NhkLDAY3";
+            "file" = "3D Items-Vanillaism-1.16.5.zip";
+            "hash" = "sha512-UO0+l1/pdfG25C50FlndXNWXsZma+rzHvYjE2f+po91wsg5q/UuqQMGb64cxB/g4LgNVnskK5DdKcYzFmG2Ung==";
+        };
+        _Na1Wl9cN = {
+            "id" = "Na1Wl9cN";
+            "file" = "3D Items-Vanillaism-1.18.2.zip";
+            "hash" = "sha512-dmlahYOnQk9rmm7kvHFAQ2Lv3s/4ZCHu4XPm/ouvbAoKO6FKFgGOYq+qDdebYezHXh//TMKKbZduf6mjIexzmg==";
+        };
+        _Fxg5LCsA = {
+            "id" = "Fxg5LCsA";
+            "file" = "3D Items-Vanillaism-1.20.1.zip";
+            "hash" = "sha512-VbANHUYvKh4pxsAUBRXpFiDqnea8qC1WAjKYIaiwhdGJd9Zk67cOefmeQYm8tiNqJiPIuwe8AWZsbj8By0vjOw==";
+        };
+        _5MMQxHIU = {
+            "id" = "5MMQxHIU";
+            "file" = "3D Items-Vanillaism-1.21.1.zip";
+            "hash" = "sha512-UlyS+6MdVKLA5CDm81Ea8NfG/fblfAdGAT7RW07Ja2itAzBqdvvRzb6fyecChF9lVLrzVEYnXuPH1Jsz6VBdXQ==";
+        };
+        _q9DYui2U = {
+            "id" = "q9DYui2U";
+            "file" = "3D Items-Vanillaism-1.21.11.zip";
+            "hash" = "sha512-XB5tkeDd5R1Z8oRAR9YyvvpIe+dCPG5ZBFTlFPN5iIRL7PZY/jStyKzfDnHhorqXR40hD8vwltJoZm3bk3EO3Q==";
+        };
+        _FPsyLcv6 = {
+            "id" = "FPsyLcv6";
+            "file" = "3D Items-Vanillaism-26.1.2.zip";
+            "hash" = "sha512-qGHq1MXtqoMRfAIHxjBRsaXpxUSatvbsCc104TwQg+WRN72UypZWgorW0mw1DeY5tWNFnfcxrlYsiAgJv7sBqQ==";
+        };
+        _MafonQY6 = {
+            "id" = "MafonQY6";
+            "file" = "3D Items-Vanillaism-26.2.zip";
+            "hash" = "sha512-RsYXbhqLY0WMEExCA+D6n3SZXlV2QlQOen99+N6BIW6AEcLJI2CtGXHoVK/7fjaOEN6jONkV6ukJyj62KBX5+Q==";
+        };
+        _EmwiBU2k = {
+            "id" = "EmwiBU2k";
+            "file" = "3D Items-Vanillaism-26.3.zip";
+            "hash" = "sha512-Td330GgwZU5mR/8NH1n1BgbwCnMzIsmqQ3uABIXQ4uVPePNsZTi2yJjNZSZO8IEGSfUws7ESugmspCedd6+UFQ==";
+        };
+        _jnd9xgMC = {
+            "id" = "jnd9xgMC";
+            "file" = "3D Items-Vanillaism-26.4.zip";
+            "hash" = "sha512-e+TGn8wicY1catL4qXV/S+oPOfJ8KT/H+dtdXDT/9JOFmlx/bP8LiPNGMAmFOkgiNrsyIMDgyLeRq5h37ICgLw==";
+        };
     in {
         "zoYpjKt9" = _zoYpjKt9;
         "CgApAVym" = _CgApAVym;
@@ -134,23 +179,35 @@ let
         "bp4fDfFP" = _bp4fDfFP;
         "Rs9SpWcI" = _Rs9SpWcI;
         "r57bGHjK" = _r57bGHjK;
-        "minecraft-1.16.5" = _P32pYzmf;
-        "minecraft-1.18.2" = _bp4fDfFP;
-        "minecraft-1.20.1" = _Rs9SpWcI;
-        "minecraft-1.21.1" = _r57bGHjK;
-        "minecraft-26.1.2" = _nGnAo8Q4;
-        "minecraft-26.2" = _6ejsjLPe;
-        "minecraft-26.3" = _z3v4RGsa;
+        "NhkLDAY3" = _NhkLDAY3;
+        "Na1Wl9cN" = _Na1Wl9cN;
+        "Fxg5LCsA" = _Fxg5LCsA;
+        "5MMQxHIU" = _5MMQxHIU;
+        "q9DYui2U" = _q9DYui2U;
+        "FPsyLcv6" = _FPsyLcv6;
+        "MafonQY6" = _MafonQY6;
+        "EmwiBU2k" = _EmwiBU2k;
+        "jnd9xgMC" = _jnd9xgMC;
+        "minecraft-1.16.5" = _NhkLDAY3;
+        "minecraft-1.18.2" = _Na1Wl9cN;
+        "minecraft-1.20.1" = _Fxg5LCsA;
+        "minecraft-1.21.1" = _5MMQxHIU;
+        "minecraft-26.1.2" = _FPsyLcv6;
+        "minecraft-26.2" = _MafonQY6;
+        "minecraft-26.3" = _EmwiBU2k;
         "minecraft-26.4-snapshot-7" = _uivOLLOr;
-        "pkg-1.16.5" = _P32pYzmf;
-        "pkg-1.18.2" = _bp4fDfFP;
-        "pkg-1.20.1" = _Rs9SpWcI;
-        "pkg-1.21.1" = _r57bGHjK;
-        "pkg-26.1.2" = _nGnAo8Q4;
-        "pkg-26.2" = _6ejsjLPe;
-        "pkg-26.3" = _z3v4RGsa;
-        "pkg-26.4" = _uivOLLOr;
-        "default" = _r57bGHjK;
+        "minecraft-1.21.11" = _q9DYui2U;
+        "minecraft-26.4" = _jnd9xgMC;
+        "pkg-1.16.5" = _NhkLDAY3;
+        "pkg-1.18.2" = _Na1Wl9cN;
+        "pkg-1.20.1" = _Fxg5LCsA;
+        "pkg-1.21.1" = _5MMQxHIU;
+        "pkg-26.1.2" = _FPsyLcv6;
+        "pkg-26.2" = _MafonQY6;
+        "pkg-26.3" = _EmwiBU2k;
+        "pkg-26.4" = _jnd9xgMC;
+        "pkg-1.21.11" = _q9DYui2U;
+        "default" = _jnd9xgMC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "3d-items-vanillaism";

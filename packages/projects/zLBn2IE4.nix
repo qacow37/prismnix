@@ -1176,6 +1176,11 @@ let
             "file" = "spatial-gui-1.13.2-hotfix+26.3-fabric.jar";
             "hash" = "sha512-gYQlhFwcCpUaQWBJeqktLY86Ia9ZfG4TYM0cbMCQoQSSAyGXxKqASSRhNlVZAGBW8sdyAjpvSquROWvjWZhQzw==";
         };
+        _asGoSNih = {
+            "id" = "asGoSNih";
+            "file" = "spatial-gui-1.13.2-hotfix+26.4-fabric.jar";
+            "hash" = "sha512-c455IWClHFTtKoSI/dpweS5D6eba6H1em7G8pz01A0wUkOe09HY4VEpIDv/93lkbZv9HaK0iQ88htPjtPYBCIg==";
+        };
     in {
         "hF7deDTk" = _hF7deDTk;
         "6youUZul" = _6youUZul;
@@ -1412,6 +1417,7 @@ let
         "rGLAe6Ip" = _rGLAe6Ip;
         "fWNJzVOp" = _fWNJzVOp;
         "s1XY1Onw" = _s1XY1Onw;
+        "asGoSNih" = _asGoSNih;
         "fabric-26.2" = _rGLAe6Ip;
         "fabric-26.3" = _s1XY1Onw;
         "fabric-1.21.1" = _y56GmBGq;
@@ -1420,6 +1426,7 @@ let
         "fabric-26.1.1" = _TuQJG9l9;
         "fabric-26.1.2" = _TuQJG9l9;
         "fabric-1.20.1" = _ABd7RoTh;
+        "fabric-26.4" = _asGoSNih;
         "neoforge-26.2" = _K4Owsthx;
         "neoforge-26.3" = _fWNJzVOp;
         "neoforge-1.21.1" = _5SylsRsc;
@@ -1662,7 +1669,8 @@ let
         "pkg-1.13.2-hotfix-fabric+26.2" = _rGLAe6Ip;
         "pkg-1.13.2-hotfix-neoforge+26.3" = _fWNJzVOp;
         "pkg-1.13.2-hotfix-fabric+26.3" = _s1XY1Onw;
-        "default" = _s1XY1Onw;
+        "pkg-1.13.2-hotfix-fabric+26.4" = _asGoSNih;
+        "default" = _asGoSNih;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spatial-gui";

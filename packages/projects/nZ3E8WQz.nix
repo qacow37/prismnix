@@ -806,6 +806,11 @@ let
             "file" = "CrashPatch-2.3.1+26.3.jar";
             "hash" = "sha512-spdVKG+1Y6tIIZ0hiWtPCVmGhJuBdRCHSGS1oKIoRAiShb/oFM17FCurYGSR4jhn1QeeGCC5D/dlr2mI0PKIrQ==";
         };
+        _MszbgT90 = {
+            "id" = "MszbgT90";
+            "file" = "CrashPatch-2.3.2+26.4.jar";
+            "hash" = "sha512-wbHn8Q7k8EF+GwtRBKvJDFWu8dwIwlDYOr5Aw2561Ct9lmccTfx6bd7J+kYAFJXPZV9yETbjJ3bIPjZbMW7Gcg==";
+        };
     in {
         "5zsfIeMF" = _5zsfIeMF;
         "waoORuvp" = _waoORuvp;
@@ -968,6 +973,7 @@ let
         "PM3NJPUz" = _PM3NJPUz;
         "scKsAmad" = _scKsAmad;
         "n0uiygOk" = _n0uiygOk;
+        "MszbgT90" = _MszbgT90;
         "forge-1.8.9" = _qDhse9AS;
         "fabric-26.1" = _PM3NJPUz;
         "fabric-26.1.1" = _PM3NJPUz;
@@ -980,6 +986,7 @@ let
         "fabric-1.21.11" = _qrmkdOFi;
         "fabric-26.2" = _scKsAmad;
         "fabric-26.3" = _n0uiygOk;
+        "fabric-26.4" = _MszbgT90;
         "ornithe-1.8.9" = _c0kCJrfw;
         "pkg-v2.0.0" = _5zsfIeMF;
         "pkg-v2.0.1" = _waoORuvp;
@@ -1002,7 +1009,8 @@ let
         "pkg-v2.2.5" = _QT1ZXvxC;
         "pkg-v2.3.0" = _d2RUuB1f;
         "pkg-v2.3.1" = _n0uiygOk;
-        "default" = _n0uiygOk;
+        "pkg-v2.3.2" = _MszbgT90;
+        "default" = _MszbgT90;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crashpatch";

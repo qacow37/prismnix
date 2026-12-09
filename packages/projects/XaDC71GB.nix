@@ -2021,6 +2021,11 @@ let
             "file" = "lithostitched-2.0.8+beta1-fabric-26.4.jar";
             "hash" = "sha512-uYvldOSKIC9kU1yrZ4GR7THl+6lb/ar2uyMqRxAeULaS60pKM1GrU/IpkxwVy8yBVeOJYNUwfy1d55I10BGwmQ==";
         };
+        _aoNPsgHK = {
+            "id" = "aoNPsgHK";
+            "file" = "lithostitched-2.0.8-fabric-26.4.jar";
+            "hash" = "sha512-WZtLJcJwQlilt77Bv9ejDbmWlYYIbQJ/uF7aSP58CalZtQ0gYrTykK55IfBFb+j8Vhc5FWE/6Wgt5jad8x3B1w==";
+        };
     in {
         "8fRJMUtj" = _8fRJMUtj;
         "2GhadkWw" = _2GhadkWw;
@@ -2426,6 +2431,7 @@ let
         "bP80o08Y" = _bP80o08Y;
         "Cuk0SODU" = _Cuk0SODU;
         "AEbkEkQG" = _AEbkEkQG;
+        "aoNPsgHK" = _aoNPsgHK;
         "fabric-1.20.1" = _f9bClSa7;
         "fabric-1.20.2" = _6fbZrlp1;
         "fabric-1.20.3" = _lSEqJCDB;
@@ -2458,6 +2464,7 @@ let
         "fabric-26.3-pre-2" = _WBH1BiWg;
         "fabric-26.3" = _bP80o08Y;
         "fabric-26.4-rc-1" = _AEbkEkQG;
+        "fabric-26.4" = _aoNPsgHK;
         "forge-1.20.1" = _Uqt1Zm1l;
         "forge-1.20.2" = _VyXuOP1c;
         "forge-1.20.3" = _1d7slIuK;
@@ -2759,7 +2766,8 @@ let
         "pkg-2.0.8-fabric-26.3" = _bP80o08Y;
         "pkg-2.0.8-neoforge-26.3" = _Cuk0SODU;
         "pkg-2.0.8+beta1-fabric-26.4" = _AEbkEkQG;
-        "default" = _AEbkEkQG;
+        "pkg-2.0.8-fabric-26.4" = _aoNPsgHK;
+        "default" = _aoNPsgHK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lithostitched";

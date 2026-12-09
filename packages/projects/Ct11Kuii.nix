@@ -1096,6 +1096,26 @@ let
             "file" = "kaleidoscope_cookery-1.7.0.3-fabric+mc26.3.jar";
             "hash" = "sha512-qjs/jZEyFxMSsET6OSl2pmouF9e/MUVr/SjpM7UJaroOPfs/bQPLlo7ZmuND2etk3oMRGKNRUHPcKiNarOqzEA==";
         };
+        _Rfu70BsI = {
+            "id" = "Rfu70BsI";
+            "file" = "kaleidoscope_cookery-1.7.0.4-fabric+mc1.21.1.jar";
+            "hash" = "sha512-dDPvWqaBqbDxH23/v74U7kDvvKAD2HXaxIND4lMsu42SA1DiDn1YZQSbenEY9jQPZv4SOIaoPNRaPpo0DXKJ8A==";
+        };
+        _j0s2KgUF = {
+            "id" = "j0s2KgUF";
+            "file" = "kaleidoscope_cookery-1.7.0.4-fabric+mc26.1.2.jar";
+            "hash" = "sha512-pRVhySt1NnKLmCcev4uL3uwFhejGx+IA66oWOwaz9+5F5fYRyCmuwXNLS5yE0PMH4vHciqukKA01/CcHWB57Rw==";
+        };
+        _O3DrbQOx = {
+            "id" = "O3DrbQOx";
+            "file" = "kaleidoscope_cookery-1.7.0.4-fabric+mc26.2.jar";
+            "hash" = "sha512-ejmGeyg3Y+4KVj1Bc5njeY6X629V9nrOl2Jjuh/B9K3my0TBlY3pKGvOpi0tSdEvp5QM8K0yLmeVlpA2WqDRLA==";
+        };
+        _8FUSRWSK = {
+            "id" = "8FUSRWSK";
+            "file" = "kaleidoscope_cookery-1.7.0.4-fabric+mc26.3.jar";
+            "hash" = "sha512-XXkZxRAD2FfUQp7TeK+R9VAPf+lXcL5xt+iTxbKN0B30sax6j3fzs73CjVa6fhjLeHdVwqLD66nbyYj3kF7kHQ==";
+        };
     in {
         "Q9RlHo9S" = _Q9RlHo9S;
         "4J1qbJCm" = _4J1qbJCm;
@@ -1316,14 +1336,18 @@ let
         "XC3L1VjF" = _XC3L1VjF;
         "8q8KEGuk" = _8q8KEGuk;
         "psWq6Nxr" = _psWq6Nxr;
-        "fabric-1.21.1" = _mmKVhQxL;
+        "Rfu70BsI" = _Rfu70BsI;
+        "j0s2KgUF" = _j0s2KgUF;
+        "O3DrbQOx" = _O3DrbQOx;
+        "8FUSRWSK" = _8FUSRWSK;
+        "fabric-1.21.1" = _Rfu70BsI;
         "fabric-1.20.1" = _4XX59RrU;
         "fabric-1.21.11" = _T5QYqq9P;
-        "fabric-26.1" = _XC3L1VjF;
-        "fabric-26.1.1" = _XC3L1VjF;
-        "fabric-26.1.2" = _XC3L1VjF;
-        "fabric-26.2" = _8q8KEGuk;
-        "fabric-26.3" = _psWq6Nxr;
+        "fabric-26.1" = _j0s2KgUF;
+        "fabric-26.1.1" = _j0s2KgUF;
+        "fabric-26.1.2" = _j0s2KgUF;
+        "fabric-26.2" = _O3DrbQOx;
+        "fabric-26.3" = _8FUSRWSK;
         "pkg-1.1.1-fabric+mc1.21.1" = _Q9RlHo9S;
         "pkg-1.1.1-fabric+mc1.20.1" = _4J1qbJCm;
         "pkg-1.1.1a-fabric+mc1.21.1" = _YR85Iz5R;
@@ -1543,7 +1567,11 @@ let
         "pkg-1.7.0.3-fabric+mc26.1.2" = _XC3L1VjF;
         "pkg-1.7.0.3-fabric+mc26.2" = _8q8KEGuk;
         "pkg-1.7.0.3-fabric+mc26.3" = _psWq6Nxr;
-        "default" = _psWq6Nxr;
+        "pkg-1.7.0.4-fabric+mc1.21.1" = _Rfu70BsI;
+        "pkg-1.7.0.4-fabric+mc26.1.2" = _j0s2KgUF;
+        "pkg-1.7.0.4-fabric+mc26.2" = _O3DrbQOx;
+        "pkg-1.7.0.4-fabric+mc26.3" = _8FUSRWSK;
+        "default" = _8FUSRWSK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kaleidoscope-cookery-refabricated";

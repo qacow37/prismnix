@@ -816,6 +816,16 @@ let
             "file" = "cloth-config-neoforge-26.3.161.jar";
             "hash" = "sha512-TcTfidazGzKb+rWNSKOI5MVQ7P0n/ghoxw9rSNWh3v39ErSJL/wsoTxOGOKW+l/YB9cECVo5n2jdC4YePybA6g==";
         };
+        _k4CorR1W = {
+            "id" = "k4CorR1W";
+            "file" = "cloth-config-fabric-26.4.162.jar";
+            "hash" = "sha512-akTmODA63Zn1K4rQdj0NllzB8WCAuKu8w3xv03JiQVAkBFKm62ukivdapw+SD0b9Ck/15LvJe2A9fdOGGTE/mg==";
+        };
+        _zCgXUyOo = {
+            "id" = "zCgXUyOo";
+            "file" = "cloth-config-neoforge-26.4.162.jar";
+            "hash" = "sha512-iZHuGIrTR099OHg2Hvvn4VB5Ls2EIaxBMiPwi0yyc9JEtHMeY2xxvXy4m7bVsJMKBSh6aViBYLLB+IHa1ubluA==";
+        };
     in {
         "2E04stZn" = _2E04stZn;
         "vcrZcwvb" = _vcrZcwvb;
@@ -980,6 +990,8 @@ let
         "GchRXPnb" = _GchRXPnb;
         "x10ElkQ0" = _x10ElkQ0;
         "KWfYVFYi" = _KWfYVFYi;
+        "k4CorR1W" = _k4CorR1W;
+        "zCgXUyOo" = _zCgXUyOo;
         "forge-1.14" = _2E04stZn;
         "forge-1.14.1" = _2E04stZn;
         "forge-1.14.2" = _2E04stZn;
@@ -1073,6 +1085,7 @@ let
         "fabric-26.1.2" = _GFM8zh9J;
         "fabric-26.2" = _Nv3xnWXd;
         "fabric-26.3" = _x10ElkQ0;
+        "fabric-26.4" = _k4CorR1W;
         "neoforge-1.20.2" = _mAH9Nl59;
         "neoforge-1.20.3" = _gUuDD6aJ;
         "neoforge-1.20.4" = _gUuDD6aJ;
@@ -1095,6 +1108,7 @@ let
         "neoforge-26.1.2" = _TimoYzse;
         "neoforge-26.2" = _zErG1kOw;
         "neoforge-26.3" = _KWfYVFYi;
+        "neoforge-26.4" = _zCgXUyOo;
         "pkg-1.4.1+forge" = _2E04stZn;
         "pkg-1.8+fabric" = _vcrZcwvb;
         "pkg-3.0+forge" = _dhr1Royh;
@@ -1253,7 +1267,9 @@ let
         "pkg-26.3.159+neoforge" = _GchRXPnb;
         "pkg-26.3.161+fabric" = _x10ElkQ0;
         "pkg-26.3.161+neoforge" = _KWfYVFYi;
-        "default" = _KWfYVFYi;
+        "pkg-26.4.162+fabric" = _k4CorR1W;
+        "pkg-26.4.162+neoforge" = _zCgXUyOo;
+        "default" = _zCgXUyOo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cloth-config";

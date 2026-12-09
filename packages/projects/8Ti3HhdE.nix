@@ -521,6 +521,16 @@ let
             "file" = "warping-wonders-4.2.jar";
             "hash" = "sha512-0hhWt3+IGpVsNUQf6iKfT8td0HrWscNW16a+KEktmIwKoO831X5rH5Gm+KUMSEjF1e0QHGIFnWNDhWf6VlWI6w==";
         };
+        _KWdWtG9b = {
+            "id" = "KWdWtG9b";
+            "file" = "warping_wonders_4.3.zip";
+            "hash" = "sha512-AXFw6B99Dwsj16G8rqjDYvvl9muH++e4VQrMVnAqxmfKV7U8umcCbdc2E6RK0JALUv6amZUPXnR20zTnXjyrBQ==";
+        };
+        _qhL4C9Ij = {
+            "id" = "qhL4C9Ij";
+            "file" = "warping-wonders-4.3.jar";
+            "hash" = "sha512-y5YjkRApGsYB972LamCntBqBJQi8agWaLHTpsVke2MYAV9wPc46S6aeJSDZfEa5SfceZr1LS2rLc1awCsSPwww==";
+        };
     in {
         "wzDRFcA5" = _wzDRFcA5;
         "yiN1vsml" = _yiN1vsml;
@@ -626,6 +636,8 @@ let
         "5RQ8HtwG" = _5RQ8HtwG;
         "Rg8YHnTJ" = _Rg8YHnTJ;
         "jOE6W8hL" = _jOE6W8hL;
+        "KWdWtG9b" = _KWdWtG9b;
+        "qhL4C9Ij" = _qhL4C9Ij;
         "datapack-1.21-pre2" = _jL5JZYhM;
         "datapack-1.21-pre3" = _vIgxGhZA;
         "datapack-1.21" = _EEoPQw7Q;
@@ -644,6 +656,7 @@ let
         "datapack-26.1.2" = _3QHq24lD;
         "datapack-26.2" = _rlKA60I3;
         "datapack-26.3" = _Rg8YHnTJ;
+        "datapack-26.4" = _KWdWtG9b;
         "fabric-1.21-pre2" = _hmABhIBS;
         "fabric-1.21-pre3" = _XwrAIL6p;
         "fabric-1.21" = _yjdNOCZb;
@@ -662,6 +675,7 @@ let
         "fabric-26.1.2" = _SKDxp1kR;
         "fabric-26.2" = _9ENLvI6z;
         "fabric-26.3" = _jOE6W8hL;
+        "fabric-26.4" = _qhL4C9Ij;
         "forge-1.21-pre2" = _hmABhIBS;
         "forge-1.21-pre3" = _XwrAIL6p;
         "forge-1.21" = _yjdNOCZb;
@@ -680,6 +694,7 @@ let
         "forge-26.1.2" = _SKDxp1kR;
         "forge-26.2" = _9ENLvI6z;
         "forge-26.3" = _jOE6W8hL;
+        "forge-26.4" = _qhL4C9Ij;
         "quilt-1.21-pre2" = _hmABhIBS;
         "quilt-1.21-pre3" = _XwrAIL6p;
         "quilt-1.21" = _yjdNOCZb;
@@ -698,6 +713,7 @@ let
         "quilt-26.1.2" = _SKDxp1kR;
         "quilt-26.2" = _9ENLvI6z;
         "quilt-26.3" = _jOE6W8hL;
+        "quilt-26.4" = _qhL4C9Ij;
         "neoforge-1.21.2" = _Wudq2k0k;
         "neoforge-1.21.3" = _Wudq2k0k;
         "neoforge-1.21.4" = _tZZigHoz;
@@ -713,6 +729,7 @@ let
         "neoforge-26.1.2" = _SKDxp1kR;
         "neoforge-26.2" = _9ENLvI6z;
         "neoforge-26.3" = _jOE6W8hL;
+        "neoforge-26.4" = _qhL4C9Ij;
         "pkg-1" = _wzDRFcA5;
         "pkg-1+mod" = _yiN1vsml;
         "pkg-b2" = _jL5JZYhM;
@@ -809,7 +826,9 @@ let
         "pkg-4.1-mod" = _5RQ8HtwG;
         "pkg-4.2" = _Rg8YHnTJ;
         "pkg-4.2-mod" = _jOE6W8hL;
-        "default" = _jOE6W8hL;
+        "pkg-4.3" = _KWdWtG9b;
+        "pkg-4.3-mod" = _qhL4C9Ij;
+        "default" = _qhL4C9Ij;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "warping-wonders";

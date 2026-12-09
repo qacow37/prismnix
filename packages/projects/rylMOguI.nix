@@ -1286,6 +1286,16 @@ let
             "file" = "entangled-1.3.21-forge-mc26.3.jar";
             "hash" = "sha512-UUwSYSoW3ncOLeL/lkSL1X4YHUOu2IajbOVeLWEEAY1duZU6rcFv4ZYVZZyp2g2WzpwKHjc5BxrjrXXFf0g41A==";
         };
+        _FOaGd2tD = {
+            "id" = "FOaGd2tD";
+            "file" = "entangled-1.3.21-fabric-mc26.4.jar";
+            "hash" = "sha512-5MD5mKmtfhzw/RNlLG/k6p2U1koUy3WJdxC7VgljGdhE40HFLQbtiz7nL7ZTk0WifJL2JA7SX7FCXSmRaWj31Q==";
+        };
+        _m9BNr8J7 = {
+            "id" = "m9BNr8J7";
+            "file" = "entangled-1.3.21-neoforge-mc26.4.jar";
+            "hash" = "sha512-9cBZjvJTo6EO1i5uTQ7EUy3LSPqkPMrXHtRGZNa1MaXUaxVVpsOVEerByunNI4VrL9qPIRkV85DUZgqw42OiIg==";
+        };
     in {
         "UtcGiC3e" = _UtcGiC3e;
         "LkV31QjU" = _LkV31QjU;
@@ -1544,6 +1554,8 @@ let
         "RBQvhMLU" = _RBQvhMLU;
         "Q90bzliX" = _Q90bzliX;
         "hcfbFFZr" = _hcfbFFZr;
+        "FOaGd2tD" = _FOaGd2tD;
+        "m9BNr8J7" = _m9BNr8J7;
         "forge-1.12" = _lKJLkDvY;
         "forge-1.12.1" = _lKJLkDvY;
         "forge-1.12.2" = _lKJLkDvY;
@@ -1624,6 +1636,7 @@ let
         "fabric-26.1.2" = _tao82Hp4;
         "fabric-26.2" = _Vl6nVARZ;
         "fabric-26.3" = _oc3EJEv2;
+        "fabric-26.4" = _FOaGd2tD;
         "neoforge-1.12" = _5kevP0rc;
         "neoforge-1.12.1" = _5kevP0rc;
         "neoforge-1.12.2" = _5kevP0rc;
@@ -1674,6 +1687,7 @@ let
         "neoforge-26.1.2" = _zRMdwmA4;
         "neoforge-26.2" = _RBQvhMLU;
         "neoforge-26.3" = _Q90bzliX;
+        "neoforge-26.4" = _m9BNr8J7;
         "quilt-1.18" = _4NKcD5c1;
         "quilt-1.18.1" = _4NKcD5c1;
         "quilt-1.18.2" = _4NKcD5c1;
@@ -1703,6 +1717,7 @@ let
         "quilt-26.1.2" = _tao82Hp4;
         "quilt-26.2" = _Vl6nVARZ;
         "quilt-26.3" = _oc3EJEv2;
+        "quilt-26.4" = _FOaGd2tD;
         "pkg-1.3.11-forge-mc1.12" = _UtcGiC3e;
         "pkg-1.3.11-forge-mc1.14" = _LkV31QjU;
         "pkg-1.3.11-forge-mc1.15" = _vvdVIFQl;
@@ -1960,7 +1975,9 @@ let
         "pkg-1.3.21b-neoforge-mc26.2" = _RBQvhMLU;
         "pkg-1.3.21a-neoforge-mc26.3" = _Q90bzliX;
         "pkg-1.3.21-forge-mc26.3" = _hcfbFFZr;
-        "default" = _hcfbFFZr;
+        "pkg-1.3.21-fabric-mc26.4" = _FOaGd2tD;
+        "pkg-1.3.21-neoforge-mc26.4" = _m9BNr8J7;
+        "default" = _m9BNr8J7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "entangled";

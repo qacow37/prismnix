@@ -236,6 +236,16 @@ let
             "file" = "letsdo-candlelight-fabric-2.1.16.jar";
             "hash" = "sha512-mINFEzW4Rxbjbb9LUbhTLc54WK+4kHDQgmmI+4RibwERg5APpHZmK4btH1NBXG1d61cUD4OYnnO7ciuLh8onbQ==";
         };
+        _1Jci8MUt = {
+            "id" = "1Jci8MUt";
+            "file" = "letsdo-candlelight-fabric-2.1.17.jar";
+            "hash" = "sha512-uzrEzlBElRS62DMKQik02fs2U+H+1xmbpPGb3eHF5WvqMdd+8FwhcyYzyEZv9copNWXWfDAKV1Puz+4ediTuZw==";
+        };
+        _QRGqhTOF = {
+            "id" = "QRGqhTOF";
+            "file" = "letsdo-candlelight-neoforge-2.1.17.jar";
+            "hash" = "sha512-9vr0fS7RW2SOCCr7gkC/bQU22Ck3JVG0q3gxHcmALyPIr6D/a3dJW+7StXMTi6w6qonf31j1mW5Jg5EvAvPHLQ==";
+        };
     in {
         "mEISW07u" = _mEISW07u;
         "B9iuo4HQ" = _B9iuo4HQ;
@@ -284,11 +294,13 @@ let
         "nEEi346M" = _nEEi346M;
         "VBjFCOjP" = _VBjFCOjP;
         "Yw64ThyM" = _Yw64ThyM;
+        "1Jci8MUt" = _1Jci8MUt;
+        "QRGqhTOF" = _QRGqhTOF;
         "forge-1.20.1" = _MAbMsxdU;
         "neoforge-1.20.1" = _MAbMsxdU;
-        "neoforge-1.21.1" = _VBjFCOjP;
+        "neoforge-1.21.1" = _QRGqhTOF;
         "fabric-1.20.1" = _RUk2PHO1;
-        "fabric-1.21.1" = _Yw64ThyM;
+        "fabric-1.21.1" = _1Jci8MUt;
         "quilt-1.20.1" = _RUk2PHO1;
         "pkg-2.0.0" = _B9iuo4HQ;
         "pkg-2.0.1" = _fyYt9JrN;
@@ -314,7 +326,8 @@ let
         "pkg-2.1.14" = _tdvaSxlF;
         "pkg-2.1.15" = _nEEi346M;
         "pkg-2.1.16" = _Yw64ThyM;
-        "default" = _Yw64ThyM;
+        "pkg-2.1.17" = _QRGqhTOF;
+        "default" = _QRGqhTOF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lets-do-candlelight-farmcharm-compat";

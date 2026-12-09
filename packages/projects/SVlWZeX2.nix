@@ -256,6 +256,36 @@ let
             "file" = "lowhelthwarning-26.1-26.2-1.3.0.jar";
             "hash" = "sha512-t8ZOuzC34VHOf0n0DkUOqw1G/sy4ZNkCBlvy1bft4PT2qLmt306sf6xLD/PubHQDAjYvaiJRimPafO9VzwqQcg==";
         };
+        _LR2akLiU = {
+            "id" = "LR2akLiU";
+            "file" = "lowhelthwarning-1.8.9-forge-1.3.1.jar";
+            "hash" = "sha512-AchMfoESUuHEu1lUt4n5HlqIhVSNGzLd0oxoeSjea7NpXqIBLxpa6FAR5VY+QT4TJzJIXWhABrhiOr5nMc9eHA==";
+        };
+        _WwpusWXA = {
+            "id" = "WwpusWXA";
+            "file" = "lowhelthwarning-1.20-1.20.6-1.3.1.jar";
+            "hash" = "sha512-Rypi24m1RXbFBqzlYulig1eGUl5dU6kHcWAsIuTFKP5okZ3iEkGxut++U3MOzvgDBoXcDpFNQuIhKxeTGwkERg==";
+        };
+        _ot9aYPe0 = {
+            "id" = "ot9aYPe0";
+            "file" = "lowhelthwarning-1.21-1.21.5-1.3.1.jar";
+            "hash" = "sha512-fASOhjgxeucmNk2K6BLlL/lH/B70ajvqi9pjt+hjK/fvDX+4cjc8pspnc+Lrh8zVQkleYWyPP9t1yH0V4n1Jzw==";
+        };
+        _eGQKFDPt = {
+            "id" = "eGQKFDPt";
+            "file" = "lowhelthwarning-1.21.6-1.21.8-1.3.1.jar";
+            "hash" = "sha512-QeFQtT8Hh3G+cNKKVfxydN/ca8YQDHUUB5PbE+wmIJvFgLViM8msIMra2moIY2lK3vWnuvRFk6nrAEd3rUn+4A==";
+        };
+        _syPl9lyX = {
+            "id" = "syPl9lyX";
+            "file" = "lowhelthwarning-1.21.9-1.21.11-1.3.1.jar";
+            "hash" = "sha512-D9K3f3k+gK1Bjgje6LqswI7GLM5g9QDAwgHlqQNeaYopCmGEte5spI43D1WFDeIb0INW2x6k53SuW5Gy+zYHUw==";
+        };
+        _kLDiQrtL = {
+            "id" = "kLDiQrtL";
+            "file" = "lowhelthwarning-26.1-26.2-1.3.1.jar";
+            "hash" = "sha512-4fntdqreMckqhgvkjpgOP+2FUZGxNjiG0SKAucYeBF1Be4BgrvKGJihrHcpEBAVEXttJ04JEuFlacgYwFlH0NA==";
+        };
     in {
         "E72Nf5I4" = _E72Nf5I4;
         "ci644wVh" = _ci644wVh;
@@ -308,30 +338,36 @@ let
         "qn9QvBDm" = _qn9QvBDm;
         "u6WYZoHu" = _u6WYZoHu;
         "13JIkZku" = _13JIkZku;
-        "fabric-1.21.4" = _QEyNKFX5;
-        "fabric-1.21.5" = _QEyNKFX5;
-        "fabric-26.1" = _13JIkZku;
-        "fabric-26.1.1" = _13JIkZku;
-        "fabric-26.1.2" = _13JIkZku;
-        "fabric-26.2" = _13JIkZku;
-        "fabric-1.21.11" = _u6WYZoHu;
-        "fabric-1.21.10" = _u6WYZoHu;
-        "fabric-1.21.9" = _u6WYZoHu;
-        "fabric-1.21.8" = _qn9QvBDm;
-        "fabric-1.21.7" = _qn9QvBDm;
-        "fabric-1.21.6" = _qn9QvBDm;
-        "fabric-1.21.3" = _QEyNKFX5;
-        "fabric-1.21.2" = _QEyNKFX5;
-        "fabric-1.21.1" = _QEyNKFX5;
-        "fabric-1.21" = _QEyNKFX5;
-        "fabric-1.20.6" = _ahxaYGR8;
-        "fabric-1.20.5" = _ahxaYGR8;
-        "fabric-1.20.4" = _ahxaYGR8;
-        "fabric-1.20.3" = _ahxaYGR8;
-        "fabric-1.20.2" = _ahxaYGR8;
-        "fabric-1.20.1" = _ahxaYGR8;
-        "fabric-1.20" = _ahxaYGR8;
-        "forge-1.8.9" = _UB5frr7v;
+        "LR2akLiU" = _LR2akLiU;
+        "WwpusWXA" = _WwpusWXA;
+        "ot9aYPe0" = _ot9aYPe0;
+        "eGQKFDPt" = _eGQKFDPt;
+        "syPl9lyX" = _syPl9lyX;
+        "kLDiQrtL" = _kLDiQrtL;
+        "fabric-1.21.4" = _ot9aYPe0;
+        "fabric-1.21.5" = _ot9aYPe0;
+        "fabric-26.1" = _kLDiQrtL;
+        "fabric-26.1.1" = _kLDiQrtL;
+        "fabric-26.1.2" = _kLDiQrtL;
+        "fabric-26.2" = _kLDiQrtL;
+        "fabric-1.21.11" = _syPl9lyX;
+        "fabric-1.21.10" = _syPl9lyX;
+        "fabric-1.21.9" = _syPl9lyX;
+        "fabric-1.21.8" = _eGQKFDPt;
+        "fabric-1.21.7" = _eGQKFDPt;
+        "fabric-1.21.6" = _eGQKFDPt;
+        "fabric-1.21.3" = _ot9aYPe0;
+        "fabric-1.21.2" = _ot9aYPe0;
+        "fabric-1.21.1" = _ot9aYPe0;
+        "fabric-1.21" = _ot9aYPe0;
+        "fabric-1.20.6" = _WwpusWXA;
+        "fabric-1.20.5" = _WwpusWXA;
+        "fabric-1.20.4" = _WwpusWXA;
+        "fabric-1.20.3" = _WwpusWXA;
+        "fabric-1.20.2" = _WwpusWXA;
+        "fabric-1.20.1" = _WwpusWXA;
+        "fabric-1.20" = _WwpusWXA;
+        "forge-1.8.9" = _LR2akLiU;
         "pkg-1.0.0" = _E72Nf5I4;
         "pkg-1.0.1" = _ci644wVh;
         "pkg-1.1.4" = _4OJMj28M;
@@ -340,7 +376,8 @@ let
         "pkg-1.2.2" = _cTheyxdA;
         "pkg-1.2.3" = _LrYmOeXN;
         "pkg-1.3.0" = _13JIkZku;
-        "default" = _13JIkZku;
+        "pkg-1.3.1" = _kLDiQrtL;
+        "default" = _kLDiQrtL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "low-health-warning";

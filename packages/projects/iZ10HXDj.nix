@@ -351,6 +351,11 @@ let
             "file" = "FpsReducer2-forge-26.3-2.18.jar";
             "hash" = "sha512-bqyeX+xzOXIliu+lF+th54UMPaiq3HQIDqVpKpZU1VBcKzz4Ht1ft1qFyYzKaO56H3rGM5pZH5YyaoLNd6E59w==";
         };
+        _Iwogb9y2 = {
+            "id" = "Iwogb9y2";
+            "file" = "FpsReducer2-fabric-26.4-2.19.jar";
+            "hash" = "sha512-rhmiFO/vCihBOkIpzlRCxQAx0TCiilFsmifJ6XH60cmGF53oJ2yGRA7AzAetwOmsR/bSojiPrWOajQsyOX6l1w==";
+        };
     in {
         "KkQ36LBj" = _KkQ36LBj;
         "zbiYRGSH" = _zbiYRGSH;
@@ -422,6 +427,7 @@ let
         "fY8E5FjE" = _fY8E5FjE;
         "mJBGVGao" = _mJBGVGao;
         "FKyHwlCe" = _FKyHwlCe;
+        "Iwogb9y2" = _Iwogb9y2;
         "forge-1.7.10" = _KkQ36LBj;
         "forge-1.8.9" = _zbiYRGSH;
         "forge-1.9.4" = _ipev7TSy;
@@ -493,6 +499,7 @@ let
         "fabric-26.1.2" = _VLVD4RZX;
         "fabric-26.2" = _A5mpaL6Q;
         "fabric-26.3" = _fY8E5FjE;
+        "fabric-26.4" = _Iwogb9y2;
         "quilt-1.19" = _PzNcUmMG;
         "quilt-1.19.1" = _PzNcUmMG;
         "quilt-1.19.2" = _PzNcUmMG;
@@ -583,7 +590,8 @@ let
         "pkg-26.1.1-2.16" = _aKVsbp3W;
         "pkg-26.2-2.17" = _cD8GnvUZ;
         "pkg-26.3-2.18" = _FKyHwlCe;
-        "default" = _FKyHwlCe;
+        "pkg-26.4-2.19" = _Iwogb9y2;
+        "default" = _Iwogb9y2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fps-reducer";

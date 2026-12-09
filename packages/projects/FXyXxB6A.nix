@@ -96,6 +96,11 @@ let
             "file" = "better-whitelist-26.3.0.jar";
             "hash" = "sha512-wWG73iNkXoVPTTXEAsIe07XngbJr1kQMKEWTkh7+rFyZPBBqXz/6bct9bOq54tK19LDNuFGGt76L1Dme4j0HqA==";
         };
+        _WzB7PHoO = {
+            "id" = "WzB7PHoO";
+            "file" = "better-whitelist-26.4.0.jar";
+            "hash" = "sha512-YZ+kOsAAk6v0MD67iUTtmF4V/lB+0syjwiys0yObGFhhYg7tW7sieGk8rfFsL5WiBcPfVdwlWeeWJH0Hgk70Sw==";
+        };
     in {
         "324x6SXz" = _324x6SXz;
         "zwltnHoX" = _zwltnHoX;
@@ -116,6 +121,7 @@ let
         "XzvvUU0l" = _XzvvUU0l;
         "mX0iDvWK" = _mX0iDvWK;
         "q9BXSIRm" = _q9BXSIRm;
+        "WzB7PHoO" = _WzB7PHoO;
         "fabric-1.19.4" = _324x6SXz;
         "fabric-1.20" = _zwltnHoX;
         "fabric-1.20.1" = _1NkouWJ8;
@@ -141,6 +147,7 @@ let
         "fabric-26.1.2" = _XzvvUU0l;
         "fabric-26.2" = _mX0iDvWK;
         "fabric-26.3" = _q9BXSIRm;
+        "fabric-26.4" = _WzB7PHoO;
         "pkg-1.0.0" = _324x6SXz;
         "pkg-1.0.1" = _zwltnHoX;
         "pkg-1.0.2" = _1NkouWJ8;
@@ -160,7 +167,8 @@ let
         "pkg-26.1.0" = _XzvvUU0l;
         "pkg-26.2.0" = _mX0iDvWK;
         "pkg-26.3.0" = _q9BXSIRm;
-        "default" = _q9BXSIRm;
+        "pkg-26.4.0" = _WzB7PHoO;
+        "default" = _WzB7PHoO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-whitelist";

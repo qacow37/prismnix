@@ -4076,6 +4076,36 @@ let
             "file" = "dynamic-fps-3.11.10+minecraft-26.3.0-neoforge.jar";
             "hash" = "sha512-it0jFua0FAVTWhQR2vQOnnAMcAkZY7qsUwonafEi7jpwYI71HpWoIdWq6A4Xs4TZgi0qi049/zjf1+ctcnvSgg==";
         };
+        _Sv2umZQf = {
+            "id" = "Sv2umZQf";
+            "file" = "dynamic-fps-3.11.11+minecraft-26.2.0-fabric.jar";
+            "hash" = "sha512-u9mOM+7ACSMxPoQgVGK5iRsYPNpLrfwSmb5H2Q9JuHD6NhRwU1kxpBHC9RGeD5GSnhReQEBP9ohuqFfHTTUtNw==";
+        };
+        _FI2EBIrr = {
+            "id" = "FI2EBIrr";
+            "file" = "dynamic-fps-3.11.11+minecraft-26.2.0-neoforge.jar";
+            "hash" = "sha512-WCqf39gwlKf5KKpJgjXeTYSUfgf5oJU5SiwDNlzUhWIvkb6C6Xo8RcJi9f3vUdc6uqktFdZPql6FhSlR2DAjNw==";
+        };
+        _czyFT0J7 = {
+            "id" = "czyFT0J7";
+            "file" = "dynamic-fps-3.11.11+minecraft-26.3.0-fabric.jar";
+            "hash" = "sha512-X0wq0iJHWvVbBgfIZrD3G7nLXWofN0JF8Gi341uikpbKSnjkXIhUcufVmBROAdZzR106oeKXrWdfIvcjUXKkOw==";
+        };
+        _axDoK1Bf = {
+            "id" = "axDoK1Bf";
+            "file" = "dynamic-fps-3.11.11+minecraft-26.3.0-neoforge.jar";
+            "hash" = "sha512-uJQ4PS3OHP1x4POfvuEic937iwDtlA9/W4io6Wb8e6jy+3cbqJzXkUlVixmb8JS6ai2T6HVtwU1soLArFiac7g==";
+        };
+        _OmooUgIq = {
+            "id" = "OmooUgIq";
+            "file" = "dynamic-fps-3.11.11+minecraft-26.4.0-fabric.jar";
+            "hash" = "sha512-aTmuqFvW1kNzfBswE1no2yPlYfjXbiJf8+fVZzy9z1LVxuFsmGalFiA+73doWu0o0ZrBcsq2QAIqs7rQF85kDA==";
+        };
+        _XLx0fycJ = {
+            "id" = "XLx0fycJ";
+            "file" = "dynamic-fps-3.11.11+minecraft-26.4.0-neoforge.jar";
+            "hash" = "sha512-JHoBY/mH1YI3WpiWsGLEWD36+g34Vs6wLZE+taqXS6W6IQHa5/Qazp88TTc62WuQe/XlhYe2Z9hmkwHFTJI1cQ==";
+        };
     in {
         "kurPEwi6" = _kurPEwi6;
         "gVvtLF6M" = _gVvtLF6M;
@@ -4892,6 +4922,12 @@ let
         "NIDCSqrK" = _NIDCSqrK;
         "Jwq069rR" = _Jwq069rR;
         "KGWebRrW" = _KGWebRrW;
+        "Sv2umZQf" = _Sv2umZQf;
+        "FI2EBIrr" = _FI2EBIrr;
+        "czyFT0J7" = _czyFT0J7;
+        "axDoK1Bf" = _axDoK1Bf;
+        "OmooUgIq" = _OmooUgIq;
+        "XLx0fycJ" = _XLx0fycJ;
         "fabric-1.16.2-pre1" = _kurPEwi6;
         "fabric-1.16.2-pre2" = _kurPEwi6;
         "fabric-1.16.2-pre3" = _kurPEwi6;
@@ -5080,8 +5116,9 @@ let
         "fabric-26.1.1" = _HV67Kt1R;
         "fabric-26w14a" = _zGhSzRSB;
         "fabric-26.1.2" = _HV67Kt1R;
-        "fabric-26.2" = _pC2JjFw1;
-        "fabric-26.3" = _Jwq069rR;
+        "fabric-26.2" = _Sv2umZQf;
+        "fabric-26.3" = _czyFT0J7;
+        "fabric-26.4" = _OmooUgIq;
         "quilt-1.16.2-pre1" = _kurPEwi6;
         "quilt-1.16.2-pre2" = _kurPEwi6;
         "quilt-1.16.2-pre3" = _kurPEwi6;
@@ -5233,8 +5270,9 @@ let
         "quilt-26.1.1" = _HV67Kt1R;
         "quilt-26w14a" = _zGhSzRSB;
         "quilt-26.1.2" = _HV67Kt1R;
-        "quilt-26.2" = _pC2JjFw1;
-        "quilt-26.3" = _Jwq069rR;
+        "quilt-26.2" = _Sv2umZQf;
+        "quilt-26.3" = _czyFT0J7;
+        "quilt-26.4" = _OmooUgIq;
         "forge-1.16.5" = _5VqjJ4M6;
         "forge-1.17" = _5U2bHbH6;
         "forge-1.17.1" = _5U2bHbH6;
@@ -5282,8 +5320,9 @@ let
         "neoforge-26.1" = _V6JHyPSD;
         "neoforge-26.1.1" = _V6JHyPSD;
         "neoforge-26.1.2" = _V6JHyPSD;
-        "neoforge-26.2" = _NIDCSqrK;
-        "neoforge-26.3" = _KGWebRrW;
+        "neoforge-26.2" = _FI2EBIrr;
+        "neoforge-26.3" = _axDoK1Bf;
+        "neoforge-26.4" = _XLx0fycJ;
         "pkg-1.2.1" = _kurPEwi6;
         "pkg-2.0.0" = _gVvtLF6M;
         "pkg-2.0.1" = _XlBOTUIQ;
@@ -5351,7 +5390,8 @@ let
         "pkg-3.11.8" = _tDptM9tq;
         "pkg-3.11.9" = _NIDCSqrK;
         "pkg-3.11.10" = _KGWebRrW;
-        "default" = _KGWebRrW;
+        "pkg-3.11.11" = _XLx0fycJ;
+        "default" = _XLx0fycJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamic-fps";

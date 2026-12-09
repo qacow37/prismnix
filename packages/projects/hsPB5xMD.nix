@@ -461,6 +461,11 @@ let
             "file" = "immersive-hotbar-1.4.0.alpha.1-26.2.jar";
             "hash" = "sha512-O/8EgzfTM39kycHwBR/ZKOQLCPWDmZeWu85sqGwZg8nROB+OH9LcBi7FRzqZ5x3zUcptIpcjADsYggccWMBv1A==";
         };
+        _6xRS38QU = {
+            "id" = "6xRS38QU";
+            "file" = "immersive-hotbar-1.3.0+26.4.jar";
+            "hash" = "sha512-0VL7QAANEwjE15ReQPdFUEZKjmkslA47JYYvbbxQZw8RFoGnGUa1C9wUkPrXXnRs7qoqv+qTqrLu0ZhCXh4Mxw==";
+        };
     in {
         "tR5V3ad8" = _tR5V3ad8;
         "Ju847al0" = _Ju847al0;
@@ -554,6 +559,7 @@ let
         "RDvu7k6j" = _RDvu7k6j;
         "FQbm3Xjt" = _FQbm3Xjt;
         "5XGrKRVx" = _5XGrKRVx;
+        "6xRS38QU" = _6xRS38QU;
         "fabric-1.21" = _CceGtpUe;
         "fabric-1.21.1" = _CceGtpUe;
         "fabric-1.21.2" = _vMcGPeXH;
@@ -583,6 +589,7 @@ let
         "fabric-26.4-snapshot-3" = _SmfFDMWN;
         "fabric-26.4-snapshot-5" = _NfI6heCP;
         "fabric-26.4-snapshot-6" = _RDvu7k6j;
+        "fabric-26.4" = _6xRS38QU;
         "neoforge-1.21.9" = _gEyVcZM9;
         "neoforge-1.21.10" = _gEyVcZM9;
         "neoforge-1.21.11" = _gEyVcZM9;
@@ -688,7 +695,8 @@ let
         "pkg-1.3.0+26.4-SNAPSHOT-6" = _RDvu7k6j;
         "pkg-1.4.0.alpha.1-26.3" = _FQbm3Xjt;
         "pkg-1.4.0.alpha.1-26.2" = _5XGrKRVx;
-        "default" = _5XGrKRVx;
+        "pkg-1.3.0-26.4" = _6xRS38QU;
+        "default" = _6xRS38QU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-hotbar";

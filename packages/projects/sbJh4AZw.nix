@@ -2691,6 +2691,16 @@ let
             "file" = "occultism-26.3-neoforge-1.271.1.jar";
             "hash" = "sha512-zlpTzXxXIhq6nI6RQbCRPgvOw5gpIqF17Gk+IF9j+p+40JiE5kDg6a4OYwTD69VVoVLqAT9I/ZddYVgcxD2xmA==";
         };
+        _Vllap1ER = {
+            "id" = "Vllap1ER";
+            "file" = "occultism-26.1.2-neoforge-1.268.0.jar";
+            "hash" = "sha512-OeEuoU3hH5qZjbwloC70TVSFG0NLiCA1TyDxXXwb+Q3OS0VYTvQEjfiU6fVDPxGeQUukSHI5IDjS8L63zLhO7g==";
+        };
+        _sdrpyiSq = {
+            "id" = "sdrpyiSq";
+            "file" = "occultism-26.3-neoforge-1.272.0.jar";
+            "hash" = "sha512-qumH3uoae9Pcd2zsZCrLzN/0RHX1re//bPZn0XeczCKaD5oYomMI5CLux7LWDHM2OZamAenUqZ9zbJcJTtsZJQ==";
+        };
     in {
         "2BadvPxY" = _2BadvPxY;
         "Z54ef9Td" = _Z54ef9Td;
@@ -3230,6 +3240,8 @@ let
         "hb09LUce" = _hb09LUce;
         "4B6Dt8fF" = _4B6Dt8fF;
         "7KBbmHYl" = _7KBbmHYl;
+        "Vllap1ER" = _Vllap1ER;
+        "sdrpyiSq" = _sdrpyiSq;
         "forge-1.20" = _SXSljrEU;
         "forge-1.20.1" = _hs5pHmiU;
         "forge-1.19.4" = _SVGO9i56;
@@ -3243,9 +3255,9 @@ let
         "neoforge-1.21" = _chZfoj4Q;
         "neoforge-1.21.1" = _fIdAPPpW;
         "neoforge-26.1" = _lFb7yrkC;
-        "neoforge-26.1.2" = _4B6Dt8fF;
+        "neoforge-26.1.2" = _Vllap1ER;
         "neoforge-26.2" = _bTXjaivx;
-        "neoforge-26.3" = _7KBbmHYl;
+        "neoforge-26.3" = _sdrpyiSq;
         "pkg-1.20.1-1.80.9" = _2BadvPxY;
         "pkg-1.20.1-1.80.10" = _Z54ef9Td;
         "pkg-1.20.1-1.80.12" = _gGK4CANx;
@@ -3781,7 +3793,9 @@ let
         "pkg-26.3-neoforge-1.271.0" = _hb09LUce;
         "pkg-26.1.2-neoforge-1.267.1" = _4B6Dt8fF;
         "pkg-26.3-neoforge-1.271.1" = _7KBbmHYl;
-        "default" = _7KBbmHYl;
+        "pkg-26.1.2-neoforge-1.268.0" = _Vllap1ER;
+        "pkg-26.3-neoforge-1.272.0" = _sdrpyiSq;
+        "default" = _sdrpyiSq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "occultism";

@@ -106,6 +106,11 @@ let
             "file" = "locator-heads-2.5.0.jar";
             "hash" = "sha512-o57HLtw4jEk5h8ndnmx35nlqe48kzf+/2b2sNMbAQdbsevjQeQT30KVjKd2ufZu5lnQ9OqrEIZesqPK8Y1YgJg==";
         };
+        _Nsbs578u = {
+            "id" = "Nsbs578u";
+            "file" = "locator-heads-2.6.0.jar";
+            "hash" = "sha512-IlIPX5MQSIJSDPRF7jf4OwhC8QeUoqP2xkNL9wHRtewGESbW/9xXBVhp3raYPVV/QkiJeYFzWPIhaCPeqrjLlw==";
+        };
     in {
         "w1R8fvmn" = _w1R8fvmn;
         "XMAu2hIq" = _XMAu2hIq;
@@ -128,6 +133,7 @@ let
         "Ti3iZri6" = _Ti3iZri6;
         "OPUaj8dP" = _OPUaj8dP;
         "RetMeX2l" = _RetMeX2l;
+        "Nsbs578u" = _Nsbs578u;
         "fabric-1.21.7" = _L0iec01a;
         "fabric-1.21.8" = _L0iec01a;
         "fabric-1.21.9" = _NtqTU4Oo;
@@ -138,6 +144,7 @@ let
         "fabric-26.1.2" = _iIlqYXPt;
         "fabric-26.2" = _OPUaj8dP;
         "fabric-26.3" = _RetMeX2l;
+        "fabric-26.4" = _Nsbs578u;
         "pkg-1.0.0" = _w1R8fvmn;
         "pkg-1.1.0" = _XMAu2hIq;
         "pkg-1.2.0" = _L0iec01a;
@@ -159,7 +166,8 @@ let
         "pkg-2.4.1" = _Ti3iZri6;
         "pkg-2.4.2" = _OPUaj8dP;
         "pkg-2.5.0" = _RetMeX2l;
-        "default" = _RetMeX2l;
+        "pkg-2.6.0" = _Nsbs578u;
+        "default" = _Nsbs578u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "locator-heads";

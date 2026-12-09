@@ -126,6 +126,16 @@ let
             "file" = "SkyBlock Legacy.zip";
             "hash" = "sha512-hBK7Fu+osnJdp46vLT6/VdrVfRqmc/A/kREpW/Ati6Y+sTh0tf+CQdtliJJqLT/Gz93TUzDC+j72DpIQApbp6g==";
         };
+        _yEFzNdbF = {
+            "id" = "yEFzNdbF";
+            "file" = "SkyBlock Legacy (Lite).zip";
+            "hash" = "sha512-i+I2oZTuAJF6LfnsZHVGQsQvYNcje74Nm6/cV95oD6VrK/Iu1kgoof/ZOpF2D+Y55+Cd5/qwzoRRfA4n1yMyrA==";
+        };
+        _62hIAVwR = {
+            "id" = "62hIAVwR";
+            "file" = "SkyBlock Legacy.zip";
+            "hash" = "sha512-0qp+RN7JWvw231DKiyEiPWSzmlcC1WyYOHYprQUzUNPgRdLNCdwhUdHHHafvYT2glETgf+liMtkBYr0+at0Njw==";
+        };
     in {
         "WV8cyFHV" = _WV8cyFHV;
         "JGLwIdgg" = _JGLwIdgg;
@@ -152,12 +162,15 @@ let
         "eGvoM94W" = _eGvoM94W;
         "ROmOfZUh" = _ROmOfZUh;
         "ihPd4oZU" = _ihPd4oZU;
+        "yEFzNdbF" = _yEFzNdbF;
+        "62hIAVwR" = _62hIAVwR;
         "minecraft-1.21.11" = _ihPd4oZU;
         "minecraft-26.1" = _ihPd4oZU;
         "minecraft-26.1.1" = _ihPd4oZU;
         "minecraft-26.1.2" = _ihPd4oZU;
-        "minecraft-26.2" = _ihPd4oZU;
-        "minecraft-26.3" = _ihPd4oZU;
+        "minecraft-26.2" = _62hIAVwR;
+        "minecraft-26.3" = _62hIAVwR;
+        "minecraft-26.4" = _62hIAVwR;
         "pkg-v1.0.0" = _WV8cyFHV;
         "pkg-v1.0.1" = _JGLwIdgg;
         "pkg-v1.0.2" = _KaclESlY;
@@ -183,7 +196,9 @@ let
         "pkg-v2.1.2" = _eGvoM94W;
         "pkg-v2.2.0-lite" = _ROmOfZUh;
         "pkg-v2.2.0" = _ihPd4oZU;
-        "default" = _ihPd4oZU;
+        "pkg-v2.3.0-lite" = _yEFzNdbF;
+        "pkg-v2.3.0" = _62hIAVwR;
+        "default" = _62hIAVwR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hypixel-skyblock-legacy";

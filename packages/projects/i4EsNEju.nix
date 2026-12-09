@@ -51,6 +51,11 @@ let
             "file" = "bygonefortress-1.0.1+26.3-fabric.jar";
             "hash" = "sha512-M+HmLmdrWeuUJdOr8VFVp6kN5mRNzAWINWTEwyZ0lnFKVhIaNS0UjWA1goCusoqcRR5ZZyTwVITptwqMT8/Beg==";
         };
+        _uokvvLGw = {
+            "id" = "uokvvLGw";
+            "file" = "bygonefortress-1.0.1+26.4-rc-2-fabric.jar";
+            "hash" = "sha512-FecYx6b+r49xC8D1dWP+q0qq/zg1KzjQmuVigmPtaXtsMCIOQhzCyt38VhOhe0NLAdmbS/iXt/qFNqKJfFAwYQ==";
+        };
     in {
         "VXhQShCT" = _VXhQShCT;
         "EYVpt7Kh" = _EYVpt7Kh;
@@ -62,6 +67,7 @@ let
         "93PLYvWK" = _93PLYvWK;
         "uERcs4Au" = _uERcs4Au;
         "cmrUgZtw" = _cmrUgZtw;
+        "uokvvLGw" = _uokvvLGw;
         "fabric-1.21.1" = _VXhQShCT;
         "fabric-1.20.1" = _EYVpt7Kh;
         "fabric-1.21.11" = _nFPtzMLH;
@@ -70,6 +76,8 @@ let
         "fabric-26.1.2" = _93PLYvWK;
         "fabric-26.2" = _uERcs4Au;
         "fabric-26.3" = _cmrUgZtw;
+        "fabric-26.4-rc-2" = _uokvvLGw;
+        "fabric-26.4" = _uokvvLGw;
         "neoforge-1.21.1" = _FV3CYkhr;
         "forge-1.20.1" = _jxXBMadY;
         "pkg-1.0.0+1.21.1-fabric" = _VXhQShCT;
@@ -82,7 +90,8 @@ let
         "pkg-1.0.1+26.1.2-fabric" = _93PLYvWK;
         "pkg-1.0.1+26.2-fabric" = _uERcs4Au;
         "pkg-1.0.1+26.3-fabric" = _cmrUgZtw;
-        "default" = _cmrUgZtw;
+        "pkg-1.0.1+26.4-rc-2-fabric" = _uokvvLGw;
+        "default" = _uokvvLGw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bygone-fortress";

@@ -426,6 +426,16 @@ let
             "file" = "craftingslots-neoforge-26.3-26.3.0.1.jar";
             "hash" = "sha512-vmdjPHTuk3WyIS/GiEbv2CmD+rPIxBH7OuwpjF/MZYL9njpjKuqURq3RN//+xLj9dl54FOlp4QcDhKmJvKYjjg==";
         };
+        _qbnWhp9L = {
+            "id" = "qbnWhp9L";
+            "file" = "craftingslots-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-Ua1NGSCeRtzcLl+8sIW7vHeT7UT33M9Ev5Hkw+/lOPgojz80Y+Hl7ZkGpP7WUQD4kJNfGN7OemDPDRGpBXvS7A==";
+        };
+        _M3FdelWH = {
+            "id" = "M3FdelWH";
+            "file" = "craftingslots-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-RzIfpZhHiMBbpn3EAhThHZsYO8V/8aEXZtVTD5qRHtWUiLddZkMlJ2rBiDbAP4U6Ez/jHYXtFL/Gt1/SFvD+Sg==";
+        };
     in {
         "cik9um0Q" = _cik9um0Q;
         "HanG1Ytb" = _HanG1Ytb;
@@ -512,6 +522,8 @@ let
         "SvKkRkiY" = _SvKkRkiY;
         "8pC9TE93" = _8pC9TE93;
         "ZNOuUGxC" = _ZNOuUGxC;
+        "qbnWhp9L" = _qbnWhp9L;
+        "M3FdelWH" = _M3FdelWH;
         "forge-1.19" = _cik9um0Q;
         "forge-1.19.1" = _cik9um0Q;
         "forge-1.19.2" = _cik9um0Q;
@@ -564,6 +576,7 @@ let
         "fabric-26.1.2" = _1XuiNwYY;
         "fabric-26.2" = _eyZb8qfS;
         "fabric-26.3" = _8pC9TE93;
+        "fabric-26.4" = _qbnWhp9L;
         "neoforge-1.20.2" = _aSddIHdl;
         "neoforge-1.20.4" = _5xlSypHN;
         "neoforge-1.20.6" = _IP141LDj;
@@ -584,6 +597,7 @@ let
         "neoforge-26.1.2" = _okiYmdRT;
         "neoforge-26.2" = _SvKkRkiY;
         "neoforge-26.3" = _ZNOuUGxC;
+        "neoforge-26.4" = _M3FdelWH;
         "pkg-13.0.0+forge-1.19" = _cik9um0Q;
         "pkg-13.0.0+fabric-1.19" = _HanG1Ytb;
         "pkg-14.0.0+forge-1.19.3" = _51hfLqgl;
@@ -669,7 +683,9 @@ let
         "pkg-26.2.0.1+neoforge-26.2" = _SvKkRkiY;
         "pkg-26.3.0.1+fabric-26.3" = _8pC9TE93;
         "pkg-26.3.0.1+neoforge-26.3" = _ZNOuUGxC;
-        "default" = _ZNOuUGxC;
+        "pkg-26.4.0.1+fabric-26.4" = _qbnWhp9L;
+        "pkg-26.4.0.1+neoforge-26.4" = _M3FdelWH;
+        "default" = _M3FdelWH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "porta-crafty";

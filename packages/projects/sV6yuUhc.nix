@@ -101,6 +101,11 @@ let
             "file" = "GUI-NightStylized_v1.8-26.1+.zip";
             "hash" = "sha512-RqF78YB4bwkF8Pf/pkSKXdaPdATqocU+QhBgRQi+xeZFw8FvD9Ai2zGea0Apw86Y3kgfD6BM1af40LcjmMxRBg==";
         };
+        _1EIDPZZD = {
+            "id" = "1EIDPZZD";
+            "file" = "GUI-NightStylized_v1.9-26.4.zip";
+            "hash" = "sha512-qb9GZdimGrNxLurktTFP30wVH88nwAbxQ96HJBOPpWufRJqN660cFmhnsvVYzbWnu9EXCmXx7z81oKwoBDPHLw==";
+        };
     in {
         "T9K2rpAJ" = _T9K2rpAJ;
         "aoGq7np8" = _aoGq7np8;
@@ -122,6 +127,7 @@ let
         "8r1S5INs" = _8r1S5INs;
         "kAsVS7si" = _kAsVS7si;
         "UYjapHcr" = _UYjapHcr;
+        "1EIDPZZD" = _1EIDPZZD;
         "minecraft-1.20" = _K9DmerVs;
         "minecraft-1.20.1" = _K9DmerVs;
         "minecraft-1.20.2" = _cmHrdfIl;
@@ -150,6 +156,7 @@ let
         "minecraft-26.1.1" = _UYjapHcr;
         "minecraft-26.1.2" = _UYjapHcr;
         "minecraft-26.2" = _UYjapHcr;
+        "minecraft-26.4" = _1EIDPZZD;
         "pkg-1.0" = _aoGq7np8;
         "pkg-1.1-1.20+" = _EyP4Dpq8;
         "pkg-1.1-1.20.2" = _nGlQZ3p3;
@@ -163,7 +170,8 @@ let
         "pkg-1.6" = _f8oLTMnJ;
         "pkg-1.7" = _UtnGnvQc;
         "pkg-1.8" = _UYjapHcr;
-        "default" = _UYjapHcr;
+        "pkg-1.9" = _1EIDPZZD;
+        "default" = _1EIDPZZD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gui-nightstylized";

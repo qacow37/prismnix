@@ -9471,6 +9471,16 @@ let
             "file" = "fusion-1.3.17-forge-mc26.3.jar";
             "hash" = "sha512-P5tbv44dXXD2DXRP+NfRZllzfFuVx+XpC08cl3KrSHmS1a/zNTo1A1LV58bgB+OPq5zUTOZHyOAqQzpXK5IsDQ==";
         };
+        _Mx7iBf9L = {
+            "id" = "Mx7iBf9L";
+            "file" = "fusion-1.3.17-fabric-mc26.4.jar";
+            "hash" = "sha512-oSmjwRy+ttTRF2NzLrFE9CSin+4A4O64/ubVkdfeF4ogq2mnLQZP4f5R0TOGtCg1O2dZFQ5Rhpt436TFolsM6Q==";
+        };
+        _cOgaHiXd = {
+            "id" = "cOgaHiXd";
+            "file" = "fusion-1.3.17-neoforge-mc26.4.jar";
+            "hash" = "sha512-XYb7wqKY3VI1ErqmHCE3HrUd/qTOu8rg5rbNuGzTQhHsQOdwDjfZgnRjm6LZAeRRgqf4qkFHoeSZwIzkhz3f4Q==";
+        };
     in {
         "TybX8KN2" = _TybX8KN2;
         "N7HkwXST" = _N7HkwXST;
@@ -11366,6 +11376,8 @@ let
         "o60K4mzw" = _o60K4mzw;
         "fcAKqulp" = _fcAKqulp;
         "tGDpUHSI" = _tGDpUHSI;
+        "Mx7iBf9L" = _Mx7iBf9L;
+        "cOgaHiXd" = _cOgaHiXd;
         "forge-1.12" = _qfv6oDTw;
         "forge-1.12.1" = _qfv6oDTw;
         "forge-1.12.2" = _qfv6oDTw;
@@ -11446,6 +11458,7 @@ let
         "fabric-26.1.2" = _XROJuMTf;
         "fabric-26.2" = _hcO6vxGq;
         "fabric-26.3" = _AQIJsRwM;
+        "fabric-26.4" = _Mx7iBf9L;
         "neoforge-1.12" = _XfxNygT7;
         "neoforge-1.12.1" = _XfxNygT7;
         "neoforge-1.12.2" = _XfxNygT7;
@@ -11497,6 +11510,7 @@ let
         "neoforge-26.1.2" = _pj1Dpuk8;
         "neoforge-26.2" = _o60K4mzw;
         "neoforge-26.3" = _fcAKqulp;
+        "neoforge-26.4" = _cOgaHiXd;
         "quilt-1.18" = _8gItjGWX;
         "quilt-1.18.1" = _8gItjGWX;
         "quilt-1.18.2" = _8gItjGWX;
@@ -11526,6 +11540,7 @@ let
         "quilt-26.1.2" = _XROJuMTf;
         "quilt-26.2" = _hcO6vxGq;
         "quilt-26.3" = _AQIJsRwM;
+        "quilt-26.4" = _Mx7iBf9L;
         "pkg-1.0.0-forge-mc1.12" = _TybX8KN2;
         "pkg-1.0.0-forge-mc1.14" = _N7HkwXST;
         "pkg-1.0.0-forge-mc1.15" = _gDfkFpgV;
@@ -13417,7 +13432,9 @@ let
         "pkg-1.3.17-neoforge-mc26.2" = _o60K4mzw;
         "pkg-1.3.17-neoforge-mc26.3" = _fcAKqulp;
         "pkg-1.3.17-forge-mc26.3" = _tGDpUHSI;
-        "default" = _tGDpUHSI;
+        "pkg-1.3.17-fabric-mc26.4" = _Mx7iBf9L;
+        "pkg-1.3.17-neoforge-mc26.4" = _cOgaHiXd;
+        "default" = _cOgaHiXd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fusion-connected-textures";

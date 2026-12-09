@@ -141,6 +141,16 @@ let
             "file" = "illagerwarship-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-5NEGeKCdx0nCTLcpQjy0s3hDqyGyPP3syaR3Xs39iFVDwRJ8Vegg6UvkkAKor8QmrZ5mDcoTx8DXPWiT8BmpPw==";
         };
+        _CAubDQ10 = {
+            "id" = "CAubDQ10";
+            "file" = "illagerwarship-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-V2BJOSiZZxvf6XbCzQ0ssvZQ1kyA7ENApVILJYVZydLJoZvrkdgYcyw+7rLxZRlxavM+8n+mizyLltxZiyanPA==";
+        };
+        _yHIUUyAq = {
+            "id" = "yHIUUyAq";
+            "file" = "illagerwarship-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-fquqCwfK8OYJJrr1hse1MyFEYtsmvmnhkhUBaOIW+20kEt4k0Sc49wxJ7hko+SCIrBz4mWaPKxARthLulHM3wg==";
+        };
     in {
         "DV2vAUUp" = _DV2vAUUp;
         "OS8tIX09" = _OS8tIX09;
@@ -170,6 +180,8 @@ let
         "c71hDZvX" = _c71hDZvX;
         "GAQK9mjn" = _GAQK9mjn;
         "DH1XZN8g" = _DH1XZN8g;
+        "CAubDQ10" = _CAubDQ10;
+        "yHIUUyAq" = _yHIUUyAq;
         "fabric-1.19.2" = _DV2vAUUp;
         "fabric-1.20.1" = _OS8tIX09;
         "fabric-1.21.8" = _dZHF8ru0;
@@ -181,6 +193,7 @@ let
         "fabric-26.1.2" = _LE7iAjuI;
         "fabric-26.2" = _XHS8rYwV;
         "fabric-26.3" = _GAQK9mjn;
+        "fabric-26.4" = _CAubDQ10;
         "forge-1.19.2" = _qPFiclI0;
         "forge-1.19.4" = _oAgalzcB;
         "forge-1.20.1" = _st9shaM3;
@@ -196,10 +209,11 @@ let
         "neoforge-26.1.2" = _VmyiPcfZ;
         "neoforge-26.2" = _c71hDZvX;
         "neoforge-26.3" = _DH1XZN8g;
-        "pkg-1.0.0" = _DH1XZN8g;
+        "neoforge-26.4" = _yHIUUyAq;
+        "pkg-1.0.0" = _yHIUUyAq;
         "pkg-1.0.1" = _X03ms5sB;
         "pkg-1.0.2" = _QXzcwOni;
-        "default" = _DH1XZN8g;
+        "default" = _yHIUUyAq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "illager-warship";

@@ -391,6 +391,16 @@ let
             "file" = "landmines-1.0.7-forge-mc26.3.jar";
             "hash" = "sha512-KKtD05za1BpVUheKC2p4OycmtgtozHC5FTP+55RknmTVw+04iIBDG2tcKCZ7bC0/odgXmM/Gs/p2rQBC12vMhQ==";
         };
+        _J6VuMwEb = {
+            "id" = "J6VuMwEb";
+            "file" = "landmines-1.0.7-fabric-mc26.4.jar";
+            "hash" = "sha512-wNNL+A86QEiv8IuFJzm2iCGb8D8e0rGZSBiyqcUY2tsm/0susLou0VTw/NLHyxxpCfMX/fmNBaAQivp29Ta/hA==";
+        };
+        _9F9glXvt = {
+            "id" = "9F9glXvt";
+            "file" = "landmines-1.0.7-neoforge-mc26.4.jar";
+            "hash" = "sha512-klvG9Oqg476RotczMjwNyyWVK1mqQlnumm8iuxwjkPDddqfPKObEzKlPcqczXzS1fJmrytiFckssENbwsP6AwQ==";
+        };
     in {
         "XMxnSLMg" = _XMxnSLMg;
         "8gEdJEYY" = _8gEdJEYY;
@@ -470,6 +480,8 @@ let
         "bmVce8Bz" = _bmVce8Bz;
         "2nTu9EZM" = _2nTu9EZM;
         "CnJi3p9Q" = _CnJi3p9Q;
+        "J6VuMwEb" = _J6VuMwEb;
+        "9F9glXvt" = _9F9glXvt;
         "forge-1.12" = _W6O5hPvz;
         "forge-1.12.1" = _W6O5hPvz;
         "forge-1.12.2" = _W6O5hPvz;
@@ -572,6 +584,7 @@ let
         "neoforge-26.1.2" = _3PdcIftf;
         "neoforge-26.2" = _Eso3x6lU;
         "neoforge-26.3" = _2nTu9EZM;
+        "neoforge-26.4" = _9F9glXvt;
         "fabric-1.18" = _rhWzhtFv;
         "fabric-1.18.1" = _rhWzhtFv;
         "fabric-1.18.2" = _rhWzhtFv;
@@ -601,6 +614,7 @@ let
         "fabric-26.1.2" = _IXoq0EHx;
         "fabric-26.2" = _g3JWPYfl;
         "fabric-26.3" = _bmVce8Bz;
+        "fabric-26.4" = _J6VuMwEb;
         "quilt-1.18" = _rhWzhtFv;
         "quilt-1.18.1" = _rhWzhtFv;
         "quilt-1.18.2" = _rhWzhtFv;
@@ -630,6 +644,7 @@ let
         "quilt-26.1.2" = _IXoq0EHx;
         "quilt-26.2" = _g3JWPYfl;
         "quilt-26.3" = _bmVce8Bz;
+        "quilt-26.4" = _J6VuMwEb;
         "pkg-1.0.4-forge-mc1.12" = _XMxnSLMg;
         "pkg-1.0.4-forge-mc1.14" = _8gEdJEYY;
         "pkg-1.0.4-forge-mc1.15" = _kvhuVgWB;
@@ -708,7 +723,9 @@ let
         "pkg-1.0.7-fabric-mc26.3" = _bmVce8Bz;
         "pkg-1.0.7-neoforge-mc26.3" = _2nTu9EZM;
         "pkg-1.0.7-forge-mc26.3" = _CnJi3p9Q;
-        "default" = _CnJi3p9Q;
+        "pkg-1.0.7-fabric-mc26.4" = _J6VuMwEb;
+        "pkg-1.0.7-neoforge-mc26.4" = _9F9glXvt;
+        "default" = _9F9glXvt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "landmines";

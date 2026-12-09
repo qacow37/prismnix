@@ -61,6 +61,11 @@ let
             "file" = "BetterServerPacksFabric-1.2.2+26.3.jar";
             "hash" = "sha512-d3lGgu54rzux3a8i0adJi9TzVoceB75SyCh62MDwuiNr1Vblos8uw44DPIXpb9TRTVcIDvh/sW6lQC57IueqaQ==";
         };
+        _Vp6nCndW = {
+            "id" = "Vp6nCndW";
+            "file" = "BetterServerPacksFabric-1.2.3+26.4.jar";
+            "hash" = "sha512-EPYnI9YPJJlVbz0DUIM1T8Irjf7dJg8f7XiMzxR92XE4o6V81Btk8vtJXVMAXrIaBQfBPvLdMJlqsBYPkn6ePw==";
+        };
     in {
         "FahFiqIo" = _FahFiqIo;
         "Gl0RnmKE" = _Gl0RnmKE;
@@ -74,6 +79,7 @@ let
         "rCbbTM3e" = _rCbbTM3e;
         "BLNYFBun" = _BLNYFBun;
         "xI3vMOA0" = _xI3vMOA0;
+        "Vp6nCndW" = _Vp6nCndW;
         "fabric-1.21" = _2lyP6G9v;
         "fabric-1.21.1" = _2lyP6G9v;
         "fabric-1.21.2" = _2lyP6G9v;
@@ -89,6 +95,7 @@ let
         "fabric-26.1" = _rCbbTM3e;
         "fabric-26.2" = _BLNYFBun;
         "fabric-26.3" = _xI3vMOA0;
+        "fabric-26.4" = _Vp6nCndW;
         "pkg-1.0" = _FahFiqIo;
         "pkg-1.1.0" = _n903EFbr;
         "pkg-1.2.0" = _dErUSKla;
@@ -96,7 +103,8 @@ let
         "pkg-1.2.1+26.1" = _rCbbTM3e;
         "pkg-1.2.2+26.2" = _BLNYFBun;
         "pkg-1.2.2+26.3" = _xI3vMOA0;
-        "default" = _xI3vMOA0;
+        "pkg-1.2.3+26.4" = _Vp6nCndW;
+        "default" = _Vp6nCndW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-server-packs-fabric";

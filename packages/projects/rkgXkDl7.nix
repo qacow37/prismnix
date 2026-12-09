@@ -66,6 +66,11 @@ let
             "file" = "OfflineCommands-1.0.4+26.3.jar";
             "hash" = "sha512-Z+tQDkhmnZwzS1QD9jr8biUSh6d9T3qMBBwy7WAd+TW2/f2VbAlMQYBDzev1fdst7Bz+dpSu4VZdi+kJRQQx3A==";
         };
+        _wKX5QGty = {
+            "id" = "wKX5QGty";
+            "file" = "OfflineCommands-1.0.4+26.4.jar";
+            "hash" = "sha512-Kkw/75Gu3XVNWgXJY9ek7cCKEvHwYqQe0BRq8ha2cvHufnAVi3PQOJBIPRgvKIOt7Tmt3SyI9XVvBbooIktPhw==";
+        };
     in {
         "N5pbFRDC" = _N5pbFRDC;
         "TFczG3M0" = _TFczG3M0;
@@ -80,6 +85,7 @@ let
         "YfBIpokm" = _YfBIpokm;
         "iF2JEqDe" = _iF2JEqDe;
         "rNfGLU1d" = _rNfGLU1d;
+        "wKX5QGty" = _wKX5QGty;
         "fabric-1.20.6" = _TFczG3M0;
         "fabric-1.21" = _F4BpLp04;
         "fabric-1.21.1" = _F4BpLp04;
@@ -104,6 +110,7 @@ let
         "fabric-26.1.2" = _YfBIpokm;
         "fabric-26.2" = _YfBIpokm;
         "fabric-26.3" = _rNfGLU1d;
+        "fabric-26.4" = _wKX5QGty;
         "quilt-1.20.6" = _TFczG3M0;
         "quilt-1.21" = _F4BpLp04;
         "quilt-1.21.1" = _F4BpLp04;
@@ -128,6 +135,7 @@ let
         "quilt-26.1.2" = _YfBIpokm;
         "quilt-26.2" = _YfBIpokm;
         "quilt-26.3" = _rNfGLU1d;
+        "quilt-26.4" = _wKX5QGty;
         "pkg-1.0.0+1.20.6" = _N5pbFRDC;
         "pkg-1.0.1+1.20.6" = _TFczG3M0;
         "pkg-1.0.1+1.21" = _F4BpLp04;
@@ -141,7 +149,8 @@ let
         "pkg-1.0.3+26.1-rc-3" = _YfBIpokm;
         "pkg-1.0.3+26.3" = _iF2JEqDe;
         "pkg-1.0.4+26.3" = _rNfGLU1d;
-        "default" = _rNfGLU1d;
+        "pkg-1.0.4+26.4" = _wKX5QGty;
+        "default" = _wKX5QGty;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "offlinecommands";

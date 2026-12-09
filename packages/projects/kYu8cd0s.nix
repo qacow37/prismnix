@@ -21,20 +21,28 @@ let
             "file" = "sus_saver-0.0.3-26.3.jar";
             "hash" = "sha512-3d4vH38PnMTYNJTt5DLukPZBapS1Sp1USZQDNz/SJEaWHfMpFnHYtlc82COj9qjihG7cp0R9AuSGCCILqVee6A==";
         };
+        _pQfCEpjm = {
+            "id" = "pQfCEpjm";
+            "file" = "sus_saver-0.0.3-26.4.jar";
+            "hash" = "sha512-jCTK/sb51E09BqDU6X9kMYctLiWPktKIw4QYqJ4V0zuNtnDbqadFr8+rtg/nn7oTNKfAe6XTVoGEYhh/jrmsTQ==";
+        };
     in {
         "tMDqnsyv" = _tMDqnsyv;
         "5mBo6M0J" = _5mBo6M0J;
         "zWVZCn7y" = _zWVZCn7y;
         "IQ3rVDqN" = _IQ3rVDqN;
+        "pQfCEpjm" = _pQfCEpjm;
         "fabric-1.20.1" = _tMDqnsyv;
         "fabric-1.20.4" = _5mBo6M0J;
         "fabric-1.21" = _zWVZCn7y;
         "fabric-26.3" = _IQ3rVDqN;
+        "fabric-26.4" = _pQfCEpjm;
         "pkg-1.20.1" = _tMDqnsyv;
         "pkg-1.20.4" = _5mBo6M0J;
         "pkg-1.21" = _zWVZCn7y;
         "pkg-0.0.3-26.3" = _IQ3rVDqN;
-        "default" = _IQ3rVDqN;
+        "pkg-0.0.3-26.4" = _pQfCEpjm;
+        "default" = _pQfCEpjm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sus-saver";

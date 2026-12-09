@@ -691,6 +691,31 @@ let
             "file" = "lambdynamiclights-4.13.0+26.3.jar";
             "hash" = "sha512-Z8N8p9YZvX8rDcAiFwcMIONPs7szY9TiP175ypCxtYrbIj+rc2OaNJnTZklzFvHrKX0nWfP/uXZGe0dZ94RhnQ==";
         };
+        _bOIG2u1l = {
+            "id" = "bOIG2u1l";
+            "file" = "lambdynamiclights-4.8.12+1.21.1.jar";
+            "hash" = "sha512-UwFZGKhIIolvuGvNQ+DRXE6FUMFXKZRj8gabAxoErkFBICj1tX7EKBT9GMaUoXNfwfbMyWR6AP3LFQM/nnoJSA==";
+        };
+        _N0qXWn6w = {
+            "id" = "N0qXWn6w";
+            "file" = "lambdynamiclights-4.11.3+26.1.2.jar";
+            "hash" = "sha512-roSKQmsey48RDdKpG5g7Zz/zIiKTC5lvh5BPUkoYFzPWdiIae1cJVp2VgOmycC+Rnh1dUmVyrycHURsiax6jbw==";
+        };
+        _mE0BPty8 = {
+            "id" = "mE0BPty8";
+            "file" = "lambdynamiclights-4.12.5+26.2.jar";
+            "hash" = "sha512-XMxadYpcR92DReI8M5VxfZX+s2B8NN/mT6QPB2ZpZtTU5PSPTYcyL4vkgs3fa006wrhI0z9UhxqmWN8ehDLgjg==";
+        };
+        _psn1Sf1S = {
+            "id" = "psn1Sf1S";
+            "file" = "lambdynamiclights-4.13.1+26.3.jar";
+            "hash" = "sha512-xlrxH5GsAm4siAMMzukbvZxA81xbmUWq2EW/fStydzQDMomPZfEby57Amo4CarCOs9onnt28wR4BRMZtPSJA5g==";
+        };
+        _eqaJwZxq = {
+            "id" = "eqaJwZxq";
+            "file" = "lambdynamiclights-4.14.0+26.4.jar";
+            "hash" = "sha512-n6tm/mj/D2HM1NGxnpJu1zC+H6jrRVdt8OBj2HwTrjqkCaCB/TqsWZ6hC2Wo9cQr3oCfel47Jm4O3ubMozCNSw==";
+        };
     in {
         "YuZK7F05" = _YuZK7F05;
         "kaKDsLxl" = _kaKDsLxl;
@@ -830,6 +855,11 @@ let
         "USlEyPPR" = _USlEyPPR;
         "XVsaQXSm" = _XVsaQXSm;
         "rylKnJ4M" = _rylKnJ4M;
+        "bOIG2u1l" = _bOIG2u1l;
+        "N0qXWn6w" = _N0qXWn6w;
+        "mE0BPty8" = _mE0BPty8;
+        "psn1Sf1S" = _psn1Sf1S;
+        "eqaJwZxq" = _eqaJwZxq;
         "fabric-1.16.2" = _hKXQNf9z;
         "fabric-1.16.3" = _hKXQNf9z;
         "fabric-1.16.4" = _hKXQNf9z;
@@ -865,8 +895,8 @@ let
         "fabric-1.20.2" = _i6nks8QI;
         "fabric-1.20.3" = _mrQ8ZiyU;
         "fabric-1.20.4" = _mrQ8ZiyU;
-        "fabric-1.21" = _ksaGCvSu;
-        "fabric-1.21.1" = _ksaGCvSu;
+        "fabric-1.21" = _bOIG2u1l;
+        "fabric-1.21.1" = _bOIG2u1l;
         "fabric-1.21.2" = _93jUghXD;
         "fabric-1.21.3" = _93jUghXD;
         "fabric-1.21.4" = _zghzVa4c;
@@ -893,13 +923,14 @@ let
         "fabric-26.1-rc-1" = _DOvPjwGz;
         "fabric-26.1-rc-2" = _DOvPjwGz;
         "fabric-26.1-rc-3" = _DOvPjwGz;
-        "fabric-26.1" = _USlEyPPR;
+        "fabric-26.1" = _N0qXWn6w;
         "fabric-26.1.1-rc-1" = _Nttq3ROe;
-        "fabric-26.1.1" = _USlEyPPR;
-        "fabric-26.1.2" = _USlEyPPR;
+        "fabric-26.1.1" = _N0qXWn6w;
+        "fabric-26.1.2" = _N0qXWn6w;
         "fabric-26.2-rc-2" = _ZSDGIboY;
-        "fabric-26.2" = _XVsaQXSm;
-        "fabric-26.3" = _rylKnJ4M;
+        "fabric-26.2" = _mE0BPty8;
+        "fabric-26.3" = _psn1Sf1S;
+        "fabric-26.4" = _eqaJwZxq;
         "quilt-1.17" = _zhBXhMhZ;
         "quilt-1.17.1" = _zhBXhMhZ;
         "quilt-1.18" = _zhBXhMhZ;
@@ -927,8 +958,8 @@ let
         "quilt-1.20.2" = _i6nks8QI;
         "quilt-1.20.3" = _mrQ8ZiyU;
         "quilt-1.20.4" = _mrQ8ZiyU;
-        "quilt-1.21" = _ksaGCvSu;
-        "quilt-1.21.1" = _ksaGCvSu;
+        "quilt-1.21" = _bOIG2u1l;
+        "quilt-1.21.1" = _bOIG2u1l;
         "quilt-1.21.2" = _93jUghXD;
         "quilt-1.21.3" = _93jUghXD;
         "quilt-1.21.4" = _zghzVa4c;
@@ -955,15 +986,16 @@ let
         "quilt-26.1-rc-1" = _DOvPjwGz;
         "quilt-26.1-rc-2" = _DOvPjwGz;
         "quilt-26.1-rc-3" = _DOvPjwGz;
-        "quilt-26.1" = _USlEyPPR;
+        "quilt-26.1" = _N0qXWn6w;
         "quilt-26.1.1-rc-1" = _Nttq3ROe;
-        "quilt-26.1.1" = _USlEyPPR;
-        "quilt-26.1.2" = _USlEyPPR;
+        "quilt-26.1.1" = _N0qXWn6w;
+        "quilt-26.1.2" = _N0qXWn6w;
         "quilt-26.2-rc-2" = _ZSDGIboY;
-        "quilt-26.2" = _XVsaQXSm;
-        "quilt-26.3" = _rylKnJ4M;
-        "neoforge-1.21" = _ksaGCvSu;
-        "neoforge-1.21.1" = _ksaGCvSu;
+        "quilt-26.2" = _mE0BPty8;
+        "quilt-26.3" = _psn1Sf1S;
+        "quilt-26.4" = _eqaJwZxq;
+        "neoforge-1.21" = _bOIG2u1l;
+        "neoforge-1.21.1" = _bOIG2u1l;
         "neoforge-1.21.5" = _1DmwErAj;
         "neoforge-25w14craftmine" = _Rdf8MbFs;
         "neoforge-1.21.6" = _6Bz5yiB2;
@@ -981,13 +1013,14 @@ let
         "neoforge-26.1-rc-1" = _DOvPjwGz;
         "neoforge-26.1-rc-2" = _DOvPjwGz;
         "neoforge-26.1-rc-3" = _DOvPjwGz;
-        "neoforge-26.1" = _USlEyPPR;
+        "neoforge-26.1" = _N0qXWn6w;
         "neoforge-26.1.1-rc-1" = _Nttq3ROe;
-        "neoforge-26.1.1" = _USlEyPPR;
-        "neoforge-26.1.2" = _USlEyPPR;
+        "neoforge-26.1.1" = _N0qXWn6w;
+        "neoforge-26.1.2" = _N0qXWn6w;
         "neoforge-26.2-rc-2" = _ZSDGIboY;
-        "neoforge-26.2" = _XVsaQXSm;
-        "neoforge-26.3" = _rylKnJ4M;
+        "neoforge-26.2" = _mE0BPty8;
+        "neoforge-26.3" = _psn1Sf1S;
+        "neoforge-26.4" = _eqaJwZxq;
         "pkg-1.3.2" = _YuZK7F05;
         "pkg-1.3.3+1.16" = _kaKDsLxl;
         "pkg-1.3.4+1.16" = _hKXQNf9z;
@@ -1126,7 +1159,12 @@ let
         "pkg-4.11.2+26.1.2" = _USlEyPPR;
         "pkg-4.12.4+26.2" = _XVsaQXSm;
         "pkg-4.13.0+26.3" = _rylKnJ4M;
-        "default" = _rylKnJ4M;
+        "pkg-4.8.12+1.21.1" = _bOIG2u1l;
+        "pkg-4.11.3+26.1.2" = _N0qXWn6w;
+        "pkg-4.12.5+26.2" = _mE0BPty8;
+        "pkg-4.13.1+26.3" = _psn1Sf1S;
+        "pkg-4.14.0+26.4" = _eqaJwZxq;
+        "default" = _eqaJwZxq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lambdynamiclights";

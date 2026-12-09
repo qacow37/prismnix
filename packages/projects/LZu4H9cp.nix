@@ -786,6 +786,16 @@ let
             "file" = "onekeyminer-neoforge-1.6.9-26.1.2.jar";
             "hash" = "sha512-0rRyreUaNsoPL/XFqQMF7prc0F2rU8mVerE8RywqwMJKCgVN4mE+ztD6s0Ff/3/196Iov7iSflQcSSVpEPeoBQ==";
         };
+        _GHoMN4Pe = {
+            "id" = "GHoMN4Pe";
+            "file" = "onekeyminer-fabric-1.7.0-26.4.jar";
+            "hash" = "sha512-Z5pjkz+S2TL6rS7jQFml1R1FAWFu+wC8PWkaJQsBir1jxIrY5g369u+UOCSl0zsHYP/zT7kdlzkbkn/x/kZizQ==";
+        };
+        _X6aKWtr3 = {
+            "id" = "X6aKWtr3";
+            "file" = "onekeyminer-neoforge-1.7.0-26.4.jar";
+            "hash" = "sha512-kFtfYtE+kB5Kvo0nyzDD2ImVCpcDTRwlAGEPx2ZpJ8o4Z2f5BjLRP3YfjjyAkrrDd2JBk8iE5wsW1bxcS7kNCQ==";
+        };
     in {
         "IxIkIKGd" = _IxIkIKGd;
         "nQlzwrCn" = _nQlzwrCn;
@@ -944,6 +954,8 @@ let
         "YIGNXY2p" = _YIGNXY2p;
         "NILsRe6Q" = _NILsRe6Q;
         "OhwAyfAt" = _OhwAyfAt;
+        "GHoMN4Pe" = _GHoMN4Pe;
+        "X6aKWtr3" = _X6aKWtr3;
         "forge-1.20.1" = _sxJZNGBj;
         "forge-1.20.2" = _tp79lHwu;
         "forge-1.20.3" = _tp79lHwu;
@@ -990,6 +1002,7 @@ let
         "neoforge-26.1.2" = _OhwAyfAt;
         "neoforge-26.2" = _hwuLrEBa;
         "neoforge-26.3" = _NILsRe6Q;
+        "neoforge-26.4" = _X6aKWtr3;
         "fabric-1.21" = _LOX6sDGA;
         "fabric-1.21.9" = _mmrchaZ3;
         "fabric-1.21.10" = _qfapzSFL;
@@ -1010,6 +1023,7 @@ let
         "fabric-26.2-snapshot-7" = _sgXssVsQ;
         "fabric-26.2" = _T7b3rHLE;
         "fabric-26.3" = _GIGT58t2;
+        "fabric-26.4" = _GHoMN4Pe;
         "pkg-2.1.0" = _v8OLNVPU;
         "pkg-1.0-SNAPSHOT" = _nQlzwrCn;
         "pkg-2.1.1" = _OHd6SnR1;
@@ -1101,7 +1115,9 @@ let
         "pkg-26.3-1.6.9-fabric" = _GIGT58t2;
         "pkg-26.3-1.6.9-neoforge" = _NILsRe6Q;
         "pkg-26.3-1.6.9-forge" = _YIGNXY2p;
-        "default" = _OhwAyfAt;
+        "pkg-26.4-1.7.0-fabric" = _GHoMN4Pe;
+        "pkg-26.4-1.7.0-neoforge" = _X6aKWtr3;
+        "default" = _X6aKWtr3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "onekeyminer_nf";

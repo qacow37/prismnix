@@ -81,6 +81,11 @@ let
             "file" = "TreeCapitator v4.9.zip";
             "hash" = "sha512-ZEclfGR59FNv8N08s4RTEtTbr5pv2XTKC1CuoOFHLSItzfevSyYCL3KILV+m80ic1r+g+OhSAXzfJpaIgjOsJA==";
         };
+        _fAKkr8Pf = {
+            "id" = "fAKkr8Pf";
+            "file" = "TreeCapitator v4.9.2.zip";
+            "hash" = "sha512-acd5o8XHsFMnsUiOlraMwm9cXzpf1kmYP1VgIaHM97siktqZ0ergwwAqX9I4Wdz5Z4H4PHQbly8Yxxc7Q6vPNg==";
+        };
     in {
         "4Wr1eR88" = _4Wr1eR88;
         "yrIx4r0w" = _yrIx4r0w;
@@ -98,6 +103,7 @@ let
         "Ym38p2HO" = _Ym38p2HO;
         "YhDLwgLX" = _YhDLwgLX;
         "agafdd9t" = _agafdd9t;
+        "fAKkr8Pf" = _fAKkr8Pf;
         "datapack-1.19" = _4Wr1eR88;
         "datapack-1.19.1" = _4Wr1eR88;
         "datapack-1.19.2" = _4Wr1eR88;
@@ -122,7 +128,7 @@ let
         "datapack-1.21.9" = _mq0pndB4;
         "datapack-1.21.10" = _mq0pndB4;
         "datapack-1.21.11" = _p4E9qNnV;
-        "datapack-26.3" = _Ym38p2HO;
+        "datapack-26.3" = _fAKkr8Pf;
         "datapack-26.1" = _YhDLwgLX;
         "datapack-26.1.1" = _YhDLwgLX;
         "datapack-26.1.2" = _YhDLwgLX;
@@ -145,7 +151,8 @@ let
         "pkg-4.8_Beta" = _Ym38p2HO;
         "pkg-4.8" = _YhDLwgLX;
         "pkg-4.9" = _agafdd9t;
-        "default" = _agafdd9t;
+        "pkg-4.9.2" = _fAKkr8Pf;
+        "default" = _fAKkr8Pf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tree-chopping";

@@ -31,6 +31,11 @@ let
             "file" = "OreHighlighter-26.1.1.zip";
             "hash" = "sha512-njBpvCBH15TE9QqpEt9AQNTE84EUTJmQjhgV8LlrfliDJw4oDoTjrSv8vaHX5s99vfIX/ZV6JYs4oJDBc6Y/4A==";
         };
+        _lz0FdzWy = {
+            "id" = "lz0FdzWy";
+            "file" = "OreHighlighter-26.4.zip";
+            "hash" = "sha512-lXf9zIyFOvYJV5LoSar56lkGhY0R9Z+c22WsL8SStCRnNaF/Mc4lDd6KR8LmX99hp+8ZOrwNhhMhdjvw4KOWtQ==";
+        };
     in {
         "Ydimuybm" = _Ydimuybm;
         "4NYBeeDc" = _4NYBeeDc;
@@ -38,6 +43,7 @@ let
         "SjWP4k27" = _SjWP4k27;
         "NAMr70jH" = _NAMr70jH;
         "ifG9zYBO" = _ifG9zYBO;
+        "lz0FdzWy" = _lz0FdzWy;
         "minecraft-1.13" = _Ydimuybm;
         "minecraft-1.13.1" = _Ydimuybm;
         "minecraft-1.13.2" = _Ydimuybm;
@@ -75,13 +81,15 @@ let
         "minecraft-1.21.11" = _NAMr70jH;
         "minecraft-26.1" = _ifG9zYBO;
         "minecraft-26.1.1" = _ifG9zYBO;
+        "minecraft-26.4" = _lz0FdzWy;
         "pkg-1" = _Ydimuybm;
         "pkg-1.20.4" = _4NYBeeDc;
         "pkg-1.21" = _UYFBSZoE;
         "pkg-1.21.8" = _SjWP4k27;
         "pkg-1.21.11" = _NAMr70jH;
         "pkg-26.1.1" = _ifG9zYBO;
-        "default" = _ifG9zYBO;
+        "pkg-26.4" = _lz0FdzWy;
+        "default" = _lz0FdzWy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ore-highlighter";

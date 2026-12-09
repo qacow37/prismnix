@@ -141,6 +141,11 @@ let
             "file" = "lower-shields - 1.10.2 - 1.0.1.zip";
             "hash" = "sha512-TJdhx5L7M4xNoQgcqgZfwa5UNJZfbH8La1fPq6vULwcKCaZ4nBpiZdEzvIiWU/T8T1SuJkWmfBNKEC3BjeCe/w==";
         };
+        _7VygRsaE = {
+            "id" = "7VygRsaE";
+            "file" = "lower-shields - 26.4 - 1.0.1.zip";
+            "hash" = "sha512-+OPJdSEyjZtA/dID8mRCAhR1x5Bn6DtFU+fqn2qDjK8CJhPvUUhVD3p5A0ZbY0IJR7IGcGLHstcDQBPdS6SRuA==";
+        };
     in {
         "hWAV4Pn5" = _hWAV4Pn5;
         "QdbxTGq5" = _QdbxTGq5;
@@ -170,6 +175,7 @@ let
         "bP82PyaD" = _bP82PyaD;
         "46GjYoEg" = _46GjYoEg;
         "N6Cf2h70" = _N6Cf2h70;
+        "7VygRsaE" = _7VygRsaE;
         "minecraft-1.21.11" = _68sXueqS;
         "minecraft-26.1" = _QdbxTGq5;
         "minecraft-26.1.1" = _COeNjGxA;
@@ -235,9 +241,10 @@ let
         "minecraft-1.10" = _N6Cf2h70;
         "minecraft-1.10.1" = _N6Cf2h70;
         "minecraft-1.10.2" = _N6Cf2h70;
+        "minecraft-26.4" = _7VygRsaE;
         "pkg-1.0.0" = _hWAV4Pn5;
-        "pkg-1.0.1" = _N6Cf2h70;
-        "default" = _N6Cf2h70;
+        "pkg-1.0.1" = _7VygRsaE;
+        "default" = _7VygRsaE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lower-shields";

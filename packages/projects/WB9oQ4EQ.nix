@@ -31,6 +31,11 @@ let
             "file" = "ironsable-1.2.2.jar";
             "hash" = "sha512-/kcKUXK+/s8j2AwfOkUilVribVN0V2a1fq+XnFUnzIC4xGx9DcJtNEyL1jjTc4brHkBVAlSnVXPCZcbaZEhq+g==";
         };
+        _gJ94u27P = {
+            "id" = "gJ94u27P";
+            "file" = "ironsable-1.3.0.jar";
+            "hash" = "sha512-W+4SveogGcB9vmQ4vZy5ku3RS68eWCuohskDpael+By8xN7NULBhcsYhDV2rcIHij28kiw4rqMJ05h00AIzWDQ==";
+        };
     in {
         "rAcytUbj" = _rAcytUbj;
         "cZG2McJ7" = _cZG2McJ7;
@@ -38,14 +43,16 @@ let
         "YygBtBBY" = _YygBtBBY;
         "FLthsOQd" = _FLthsOQd;
         "tN91AzIt" = _tN91AzIt;
-        "neoforge-1.21.1" = _tN91AzIt;
+        "gJ94u27P" = _gJ94u27P;
+        "neoforge-1.21.1" = _gJ94u27P;
         "pkg-1.0.0" = _rAcytUbj;
         "pkg-1.1.0" = _cZG2McJ7;
         "pkg-1.1.1" = _oBf8Ra6o;
         "pkg-1.2.0" = _YygBtBBY;
         "pkg-1.2.1" = _FLthsOQd;
         "pkg-1.2.2" = _tN91AzIt;
-        "default" = _tN91AzIt;
+        "pkg-1.3.0" = _gJ94u27P;
+        "default" = _gJ94u27P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ironsable";

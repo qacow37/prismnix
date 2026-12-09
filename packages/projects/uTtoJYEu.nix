@@ -51,6 +51,16 @@ let
             "file" = "ks-shields-26.3.jar";
             "hash" = "sha512-DWcHrfK35yFaVUDlafVwPHrquOKco0La8TjvKOhuVP3cmUF7jBsdYSs30hzPTPh2HFslML7xGR7wO91PcM3HGw==";
         };
+        _xZBus3SW = {
+            "id" = "xZBus3SW";
+            "file" = "ks_tiered_shields_26.4.zip";
+            "hash" = "sha512-x8oV9x2IqeY+tk3dyq67c21i1Ov3Drfp9gVtoCIsH9ERUkO3FFYJ6EdM4uCLzJD76NJmLcDDRIh0D29kDzTGXA==";
+        };
+        _zzxREVLf = {
+            "id" = "zzxREVLf";
+            "file" = "ks-shields-26.4.jar";
+            "hash" = "sha512-IA0MmULyjUrCHCLmCWwqBaCa+DX1Y4fLlwdLBJJ+h8ut8Q/uqD3ccW3eLM2X6o9yhXT5Z5MlGRBHrbaL0WbTlg==";
+        };
     in {
         "TZwjI4YR" = _TZwjI4YR;
         "NGknDLNi" = _NGknDLNi;
@@ -62,36 +72,43 @@ let
         "Q709zhlT" = _Q709zhlT;
         "KoQhJ49z" = _KoQhJ49z;
         "N2OYaKps" = _N2OYaKps;
+        "xZBus3SW" = _xZBus3SW;
+        "zzxREVLf" = _zzxREVLf;
         "datapack-1.21.11" = _TZwjI4YR;
         "datapack-26.1" = _JNbp3rJl;
         "datapack-26.1.1" = _JNbp3rJl;
         "datapack-26.1.2" = _JNbp3rJl;
         "datapack-26.2" = _ZWN7WMa4;
         "datapack-26.3" = _KoQhJ49z;
+        "datapack-26.4" = _xZBus3SW;
         "fabric-1.21.11" = _NGknDLNi;
         "fabric-26.1" = _jolcJEfE;
         "fabric-26.1.1" = _jolcJEfE;
         "fabric-26.1.2" = _jolcJEfE;
         "fabric-26.2" = _Q709zhlT;
         "fabric-26.3" = _N2OYaKps;
+        "fabric-26.4" = _zzxREVLf;
         "forge-1.21.11" = _NGknDLNi;
         "forge-26.1" = _jolcJEfE;
         "forge-26.1.1" = _jolcJEfE;
         "forge-26.1.2" = _jolcJEfE;
         "forge-26.2" = _Q709zhlT;
         "forge-26.3" = _N2OYaKps;
+        "forge-26.4" = _zzxREVLf;
         "neoforge-1.21.11" = _NGknDLNi;
         "neoforge-26.1" = _Nm2ujc7V;
         "neoforge-26.1.1" = _Nm2ujc7V;
         "neoforge-26.1.2" = _Nm2ujc7V;
         "neoforge-26.2" = _Q709zhlT;
         "neoforge-26.3" = _N2OYaKps;
+        "neoforge-26.4" = _zzxREVLf;
         "quilt-1.21.11" = _NGknDLNi;
         "quilt-26.1" = _jolcJEfE;
         "quilt-26.1.1" = _jolcJEfE;
         "quilt-26.1.2" = _jolcJEfE;
         "quilt-26.2" = _Q709zhlT;
         "quilt-26.3" = _N2OYaKps;
+        "quilt-26.4" = _zzxREVLf;
         "pkg-1.21.11" = _TZwjI4YR;
         "pkg-1.21.11+mod" = _NGknDLNi;
         "pkg-26.1" = _5UzWw7Rb;
@@ -102,7 +119,9 @@ let
         "pkg-26.2+mod" = _Q709zhlT;
         "pkg-26.3" = _KoQhJ49z;
         "pkg-26.3+mod" = _N2OYaKps;
-        "default" = _N2OYaKps;
+        "pkg-26.4" = _xZBus3SW;
+        "pkg-26.4+mod" = _zzxREVLf;
+        "default" = _zzxREVLf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ks-shields";

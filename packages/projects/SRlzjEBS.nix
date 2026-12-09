@@ -931,6 +931,11 @@ let
             "file" = "audioplayer-fabric-2.5.2+26.3.jar";
             "hash" = "sha512-6fGBB2FdDP+tw0bm+olweS+0QSSvQhryTLH/PmrMWxGPRiRZB2WBgwchWYo4R4kvA8TWvt4Z9lf5uFoiGT7UzQ==";
         };
+        _AD1asXgO = {
+            "id" = "AD1asXgO";
+            "file" = "audioplayer-fabric-2.5.2+26.4.jar";
+            "hash" = "sha512-IwJqYz4j0WJeZIJUfI2ERu6JQIzLX/0i2wuDd89t1FOKuRKY9XxHIfBQJK2Q7EtvffuSxCfTpQpAW5SBPXbSTQ==";
+        };
     in {
         "o003ssDC" = _o003ssDC;
         "mXQFTwNT" = _mXQFTwNT;
@@ -1118,6 +1123,7 @@ let
         "qBX3t4xT" = _qBX3t4xT;
         "eBM0GSq0" = _eBM0GSq0;
         "ndGCZDJJ" = _ndGCZDJJ;
+        "AD1asXgO" = _AD1asXgO;
         "fabric-1.19" = _PFbPsyGl;
         "fabric-1.19.1" = _EK7QkTom;
         "fabric-1.19.2" = _kMvN8BZs;
@@ -1147,6 +1153,7 @@ let
         "fabric-26.1.2" = _qBX3t4xT;
         "fabric-26.2" = _eBM0GSq0;
         "fabric-26.3" = _ndGCZDJJ;
+        "fabric-26.4" = _AD1asXgO;
         "quilt-1.19.2" = _kMvN8BZs;
         "quilt-1.19.4" = _Y9yiwT8X;
         "quilt-1.20.1" = _M6EFtrdy;
@@ -1171,6 +1178,7 @@ let
         "quilt-26.1.2" = _qBX3t4xT;
         "quilt-26.2" = _eBM0GSq0;
         "quilt-26.3" = _ndGCZDJJ;
+        "quilt-26.4" = _AD1asXgO;
         "pkg-fabric-1.19-1.0.3" = _o003ssDC;
         "pkg-fabric-1.19-1.1.0" = _mXQFTwNT;
         "pkg-fabric-1.19-1.2.0" = _O5vc7cq0;
@@ -1354,7 +1362,8 @@ let
         "pkg-fabric-2.5.2+26.1.2" = _qBX3t4xT;
         "pkg-fabric-2.5.2+26.2" = _eBM0GSq0;
         "pkg-fabric-2.5.2+26.3" = _ndGCZDJJ;
-        "default" = _ndGCZDJJ;
+        "pkg-fabric-2.5.2+26.4" = _AD1asXgO;
+        "default" = _AD1asXgO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "audioplayer";

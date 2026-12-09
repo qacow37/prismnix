@@ -786,6 +786,16 @@ let
             "file" = "coordinatesdisplay-fabric-21.0.0.jar";
             "hash" = "sha512-mE8GawYXK6h0eDEuHEnKKX4H0T7YuSV+kWYqu9PLOCMawNpJTWu2+YPIcXbEQZOb/zpEnecpSeoD/yUwywpI2A==";
         };
+        _JoJV1der = {
+            "id" = "JoJV1der";
+            "file" = "coordinatesdisplay-neoforge-22.0.0.jar";
+            "hash" = "sha512-PIHgPriUrwt6H5yFtNI9mUzgMLHYYZ7q68EjZjdc0FDw+tFpkIq8cwDfTJe12PH7UmdJi7Do0t8kMIT2AadVRQ==";
+        };
+        _SrlQp7b5 = {
+            "id" = "SrlQp7b5";
+            "file" = "coordinatesdisplay-fabric-22.0.0.jar";
+            "hash" = "sha512-emvs8RWlp9d50YA5sk0KwfxVzHvZfhwLzIlHa/f6+T34hex5lEsKSX7eZ0hr1l+kI3O5n9hDY9O70l56K1qNXw==";
+        };
     in {
         "5nAwTHFj" = _5nAwTHFj;
         "vJlajQHJ" = _vJlajQHJ;
@@ -944,6 +954,8 @@ let
         "hO0jejYs" = _hO0jejYs;
         "JUMfc6uN" = _JUMfc6uN;
         "25Z1saeZ" = _25Z1saeZ;
+        "JoJV1der" = _JoJV1der;
+        "SrlQp7b5" = _SrlQp7b5;
         "fabric-1.17.1" = _zzOUZjSI;
         "fabric-1.18.1" = _pGiE3uFj;
         "fabric-1.18.2" = _YYBUTrm6;
@@ -978,6 +990,7 @@ let
         "fabric-26.1.1" = _hO0jejYs;
         "fabric-26.1.2" = _dY88XBoO;
         "fabric-26.2" = _25Z1saeZ;
+        "fabric-26.3" = _SrlQp7b5;
         "forge-1.17.1" = _OgVLjhd0;
         "forge-1.18" = _e8Kd890r;
         "forge-1.18.1" = _e8Kd890r;
@@ -1040,6 +1053,7 @@ let
         "quilt-26.1.1" = _hO0jejYs;
         "quilt-26.1.2" = _dY88XBoO;
         "quilt-26.2" = _25Z1saeZ;
+        "quilt-26.3" = _SrlQp7b5;
         "neoforge-1.20.5" = _qdPADtzF;
         "neoforge-1.20.6" = _qdPADtzF;
         "neoforge-1.21" = _mjgftxvp;
@@ -1058,6 +1072,7 @@ let
         "neoforge-26.1.1" = _PUnjlLK0;
         "neoforge-26.1.2" = _uVF0a25h;
         "neoforge-26.2" = _JUMfc6uN;
+        "neoforge-26.3" = _JoJV1der;
         "pkg-1.3.0mc1.17.1" = _5nAwTHFj;
         "pkg-1.3.1mc1.18.1" = _vJlajQHJ;
         "pkg-1.3.2mc1.18.2" = _j6z5b4J2;
@@ -1192,7 +1207,8 @@ let
         "pkg-20.0.0" = _dY88XBoO;
         "pkg-20.0.1" = _hO0jejYs;
         "pkg-21.0.0" = _25Z1saeZ;
-        "default" = _25Z1saeZ;
+        "pkg-22.0.0" = _SrlQp7b5;
+        "default" = _SrlQp7b5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coordinates-display";

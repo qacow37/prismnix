@@ -961,6 +961,16 @@ let
             "file" = "itemcollectors-1.1.12-forge-mc26.3.jar";
             "hash" = "sha512-Cv+XiVMikHlElJEqZoVXLLuuJyQESA2WPxsOBJZDsSHKCX8F3f9im4Ns0f7kRg2rr3+E0V37mXBUPP2gvXWCUQ==";
         };
+        _ycCPvaeX = {
+            "id" = "ycCPvaeX";
+            "file" = "itemcollectors-1.1.12-fabric-mc26.4.jar";
+            "hash" = "sha512-4GmIGbqzHaO9+kegXBmCgK2E8TEWiBFJXsXIqXkEHXUJgthpxs9eYWJvOehVWSUaMkg9jvSm8onUN0OiBU/1dg==";
+        };
+        _kMIpeBfZ = {
+            "id" = "kMIpeBfZ";
+            "file" = "itemcollectors-1.1.12-neoforge-mc26.4.jar";
+            "hash" = "sha512-labT9LfPTGDR1DIDKfUwAt80nG3R4mrZXTadhsi/AOS21nY3KiC4wi/Vj2H0/CiFBxwQrNOFgFeRa/BVmoT9Tg==";
+        };
     in {
         "mwjfhsmc" = _mwjfhsmc;
         "upQpvDJd" = _upQpvDJd;
@@ -1154,6 +1164,8 @@ let
         "bfNvzoXh" = _bfNvzoXh;
         "yQgjoTW9" = _yQgjoTW9;
         "s8ThVjb4" = _s8ThVjb4;
+        "ycCPvaeX" = _ycCPvaeX;
+        "kMIpeBfZ" = _kMIpeBfZ;
         "forge-1.12" = _Kve24Rrw;
         "forge-1.12.1" = _Kve24Rrw;
         "forge-1.12.2" = _Kve24Rrw;
@@ -1234,6 +1246,7 @@ let
         "fabric-26.1.2" = _lIfQwRJq;
         "fabric-26.2" = _kn8vF2Jq;
         "fabric-26.3" = _bfNvzoXh;
+        "fabric-26.4" = _ycCPvaeX;
         "neoforge-1.12" = _EXr3rf4w;
         "neoforge-1.12.1" = _EXr3rf4w;
         "neoforge-1.12.2" = _EXr3rf4w;
@@ -1284,6 +1297,7 @@ let
         "neoforge-26.1.2" = _dxlT0s0l;
         "neoforge-26.2" = _9kFrJBPl;
         "neoforge-26.3" = _yQgjoTW9;
+        "neoforge-26.4" = _kMIpeBfZ;
         "quilt-1.18" = _pwIyX6eM;
         "quilt-1.18.1" = _pwIyX6eM;
         "quilt-1.18.2" = _pwIyX6eM;
@@ -1313,6 +1327,7 @@ let
         "quilt-26.1.2" = _lIfQwRJq;
         "quilt-26.2" = _kn8vF2Jq;
         "quilt-26.3" = _bfNvzoXh;
+        "quilt-26.4" = _ycCPvaeX;
         "pkg-1.1.5-forge-mc1.12" = _mwjfhsmc;
         "pkg-1.1.5-forge-mc1.14" = _upQpvDJd;
         "pkg-1.1.5-forge-mc1.15" = _vyuGV5DU;
@@ -1505,7 +1520,9 @@ let
         "pkg-1.1.12-fabric-mc26.3" = _bfNvzoXh;
         "pkg-1.1.12-neoforge-mc26.3" = _yQgjoTW9;
         "pkg-1.1.12-forge-mc26.3" = _s8ThVjb4;
-        "default" = _s8ThVjb4;
+        "pkg-1.1.12-fabric-mc26.4" = _ycCPvaeX;
+        "pkg-1.1.12-neoforge-mc26.4" = _kMIpeBfZ;
+        "default" = _kMIpeBfZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "item-collectors";

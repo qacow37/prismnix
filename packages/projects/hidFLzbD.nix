@@ -36,6 +36,11 @@ let
             "file" = "Gravestone-Mod-Graves-26.2-1.4.9.jar";
             "hash" = "sha512-exmIe42I9iSrQr9oHvvai/m+AmjW71C7MuNY7tHbLj3T8NsUDZKocMgfYrLpaTfHxSXvPeF9X5xXBKZ10G6pgg==";
         };
+        _y115gx8a = {
+            "id" = "y115gx8a";
+            "file" = "Gravestone-Mod-Graves-26.3-1.4.9.jar";
+            "hash" = "sha512-YDbcZt7HCLrZnlBIwlnSByhw9QqlbXLb1LRI5e4lgCTQa0zC3WzoZTinQujquz4ySZ9+fPskZCKTPMJch7Im+g==";
+        };
     in {
         "UNMfhSVr" = _UNMfhSVr;
         "1KQ4vN6h" = _1KQ4vN6h;
@@ -44,18 +49,20 @@ let
         "U7CW9aiQ" = _U7CW9aiQ;
         "OUTf0V7f" = _OUTf0V7f;
         "H2ISks7w" = _H2ISks7w;
+        "y115gx8a" = _y115gx8a;
         "forge-1.12.2" = _UNMfhSVr;
         "neoforge-1.21.11" = _w9tfXCgl;
         "neoforge-26.1" = _OUTf0V7f;
         "neoforge-26.1.1" = _OUTf0V7f;
         "neoforge-26.1.2" = _OUTf0V7f;
         "neoforge-26.2" = _H2ISks7w;
+        "neoforge-26.3" = _y115gx8a;
         "pkg-1.3.1" = _UNMfhSVr;
         "pkg-1.4.6" = _1KQ4vN6h;
         "pkg-1.4.7" = _KLp1fVsN;
         "pkg-1.4.8" = _U7CW9aiQ;
-        "pkg-1.4.9" = _H2ISks7w;
-        "default" = _H2ISks7w;
+        "pkg-1.4.9" = _y115gx8a;
+        "default" = _y115gx8a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gravestone-mod-graves";

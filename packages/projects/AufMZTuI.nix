@@ -76,6 +76,26 @@ let
             "file" = "pasturecollector-neoforge-1.8.4-1.4.2.jar";
             "hash" = "sha512-WupMil6SGYwTPiaPMRkspC0WMX0NzR7qOugpdY4DJrie2l0YTNyUSIHBw5DMNzaYig1Mza1MKPyHTc9nCHilWA==";
         };
+        _qvUkhxvv = {
+            "id" = "qvUkhxvv";
+            "file" = "pasturecollector-fabric-1.8.4-1.5.0.jar";
+            "hash" = "sha512-AOu12bRY4kkfB5A4YDDXfKRZTIJb2DDx0n8/9GRhXRF4zGKeH9PiHAEOac10BwWwkU1JNAzDaGZlH/D16i7F5w==";
+        };
+        _FBQNLCqg = {
+            "id" = "FBQNLCqg";
+            "file" = "pasturecollector-neoforge-1.8.4-1.5.0.jar";
+            "hash" = "sha512-MRDp0RLYfcp7kZ5cZQodAxbakkawCkuHvV5evN4h+BsXBr8sxmAbquX1fDd+yS67ic2gK5Y7R/Xms/WJWBSdCQ==";
+        };
+        _HpRxPyu1 = {
+            "id" = "HpRxPyu1";
+            "file" = "pasturecollector-neoforge-1.8.4-1.5.1.jar";
+            "hash" = "sha512-SP2W/xbsXAXHZXMMeTarM8S8Ldzhn0IjDEJtFUHoc6TEToRSzbTRbUEmYVSTDhIAM7eFcW/77lBBZ35R6x0N1A==";
+        };
+        _9F4OGmQN = {
+            "id" = "9F4OGmQN";
+            "file" = "pasturecollector-fabric-1.8.4-1.5.1.jar";
+            "hash" = "sha512-dciPc6r+cH6JC4+obGLGOVwIh0/EDRB3wEv3O4KADyo5O5w/KLNXR/2J12KpoXCIzU021bqbflMfFRDs4zSEmQ==";
+        };
     in {
         "5OtQAlUw" = _5OtQAlUw;
         "beu0E0cd" = _beu0E0cd;
@@ -92,9 +112,13 @@ let
         "RYI5kjIQ" = _RYI5kjIQ;
         "wBrmBwdL" = _wBrmBwdL;
         "ODvtWXeW" = _ODvtWXeW;
+        "qvUkhxvv" = _qvUkhxvv;
+        "FBQNLCqg" = _FBQNLCqg;
+        "HpRxPyu1" = _HpRxPyu1;
+        "9F4OGmQN" = _9F4OGmQN;
         "fabric-1.20.1" = _4IFxTdz7;
-        "fabric-1.21.1" = _wBrmBwdL;
-        "neoforge-1.21.1" = _ODvtWXeW;
+        "fabric-1.21.1" = _9F4OGmQN;
+        "neoforge-1.21.1" = _HpRxPyu1;
         "pkg-1.5-fabric-1.0.0" = _5OtQAlUw;
         "pkg-1.5-fabric-1.1.0" = _beu0E0cd;
         "pkg-1.5-fabric-1.2.0" = _4IFxTdz7;
@@ -110,7 +134,11 @@ let
         "pkg-1.8.1-neoforge-1.4.1" = _RYI5kjIQ;
         "pkg-1.8.4-fabric-1.4.2" = _wBrmBwdL;
         "pkg-1.8.4-neoforge-1.4.2" = _ODvtWXeW;
-        "default" = _ODvtWXeW;
+        "pkg-1.8.4-fabric-1.5.0" = _qvUkhxvv;
+        "pkg-1.8.4-neoforge-1.5.0" = _FBQNLCqg;
+        "pkg-1.8.4-neoforge-1.5.1" = _HpRxPyu1;
+        "pkg-1.8.4-fabric-1.5.1" = _9F4OGmQN;
+        "default" = _9F4OGmQN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-pasturecollector";

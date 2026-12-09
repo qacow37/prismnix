@@ -206,6 +206,11 @@ let
             "file" = "genetics-resequenced-1.20.1-1.15.2-build.6.jar";
             "hash" = "sha512-Fco4+ns0MdsKbPeaMil7Jjsl/NrmKUsREiC9GPlymBd/IIhCsfPuSE3gaysRtnqvSlnJHv4LgP/X8sxk8AX7wQ==";
         };
+        _kNRWdyQl = {
+            "id" = "kNRWdyQl";
+            "file" = "geneticsresequenced-1.21.1-1.16.0-build.56.jar";
+            "hash" = "sha512-RssmkwBnosgL251wtTkpJJBZKj3a3ZoI0FYqhGSXq+P1dGX/dW5JxPFXkbhdInfyPxVrXVmAMy83kyXRKHqDmw==";
+        };
     in {
         "oTUE5WnG" = _oTUE5WnG;
         "nPo6Qv0B" = _nPo6Qv0B;
@@ -248,11 +253,12 @@ let
         "MrvVJBzl" = _MrvVJBzl;
         "ZCtE6Dfu" = _ZCtE6Dfu;
         "5WWWmANP" = _5WWWmANP;
+        "kNRWdyQl" = _kNRWdyQl;
         "forge-1.19" = _NBXiJwsb;
         "forge-1.19.2" = _NBXiJwsb;
         "forge-1.20.1" = _5WWWmANP;
         "neoforge-1.21" = _gpEHMmLK;
-        "neoforge-1.21.1" = _ZCtE6Dfu;
+        "neoforge-1.21.1" = _kNRWdyQl;
         "neoforge-26.1.2" = _tGPNg2fk;
         "pkg-1.19.2-1.0.0" = _oTUE5WnG;
         "pkg-1.21-1.1.0" = _nPo6Qv0B;
@@ -295,7 +301,8 @@ let
         "pkg-1.15.0-build.2" = _MrvVJBzl;
         "pkg-1.15.0-build.51" = _ZCtE6Dfu;
         "pkg-1.15.2-build.6" = _5WWWmANP;
-        "default" = _5WWWmANP;
+        "pkg-1.16.0-build.56" = _kNRWdyQl;
+        "default" = _kNRWdyQl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "genetics-resequenced";

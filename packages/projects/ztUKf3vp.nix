@@ -191,6 +191,11 @@ let
             "file" = "cave_fog_stabilizer-fabric-2.0.1+26.3.jar";
             "hash" = "sha512-rl4XLaSLNGr/R+OkGj88wgg43UkHxzg8ZIYGMJuTYapibLPixP4rnheZMm1E+4lflhp5obyXa++Gzwz5la06AA==";
         };
+        _IPs2f0b8 = {
+            "id" = "IPs2f0b8";
+            "file" = "cave_fog_stabilizer-fabric-2.0.1+26.4.jar";
+            "hash" = "sha512-qO7Sikcmm2w3Lnnzvd75NUFi2FmPiaSQIvAnnSxStjJ9xJe/M39qF5q5WZi0yau22xFSljHE4bAdlCXk5qLx5g==";
+        };
     in {
         "zwszbUMW" = _zwszbUMW;
         "TWjc1cTt" = _TWjc1cTt;
@@ -230,6 +235,7 @@ let
         "DKfeliAZ" = _DKfeliAZ;
         "iX8xOaEy" = _iX8xOaEy;
         "Hf40Y6L6" = _Hf40Y6L6;
+        "IPs2f0b8" = _IPs2f0b8;
         "fabric-1.21.11" = _k968QnSG;
         "fabric-26.1" = _B8ypszwe;
         "fabric-26.1.1" = _B8ypszwe;
@@ -241,6 +247,7 @@ let
         "fabric-1.21.6" = _ZHeL5qZJ;
         "fabric-1.21.7" = _ZHeL5qZJ;
         "fabric-1.21.8" = _ZHeL5qZJ;
+        "fabric-26.4" = _IPs2f0b8;
         "neoforge-1.21.11" = _3aiiqCu9;
         "neoforge-26.1" = _uUsbGC7L;
         "neoforge-26.1.1" = _uUsbGC7L;
@@ -278,7 +285,8 @@ let
         "pkg-2.0.1+1.21.8" = _ZHeL5qZJ;
         "pkg-2.0.1+1.21.10" = _iX8xOaEy;
         "pkg-2.0.1+26.2" = _DKfeliAZ;
-        "default" = _Hf40Y6L6;
+        "pkg-2.0.1+26.4" = _IPs2f0b8;
+        "default" = _IPs2f0b8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cave-fog-stabilizer";

@@ -56,6 +56,21 @@ let
             "file" = "piechart-2.0+26.3-quilt.jar";
             "hash" = "sha512-lW6hdGMhjvFyel7RC/DMXyqnJHrcrgLRzeBgwmLoBdBP6ExvPFQrBfRJ73clmaDimsHgfPsteIwqNy6pC4BtHQ==";
         };
+        _Cvg3XdU5 = {
+            "id" = "Cvg3XdU5";
+            "file" = "piechart-2.0+26.4-fabric.jar";
+            "hash" = "sha512-E6T9REaNMFX88d6wGSdjklHLLddPI4I9jK3OREnfvRbJpB8/yzw4JOridw0s74HtcaPFrGWdmL/TucCJ6iBKbA==";
+        };
+        _42aB68zZ = {
+            "id" = "42aB68zZ";
+            "file" = "piechart-2.0+26.4-neoforge.jar";
+            "hash" = "sha512-0liG4Wg9t2f9ym8lpDu8qq/AahYLE0mjBQEwD/d7C7H54hkWl/cRHlXvjL5kuV1lgXmyzRnq2ujFl2KhpQW3xw==";
+        };
+        _vzZi8T8H = {
+            "id" = "vzZi8T8H";
+            "file" = "piechart-2.0+26.4-quilt.jar";
+            "hash" = "sha512-xMTklRB+WM7yIksvkUlzTKwJhl2MYN63hFkjCeqEah7ucQOvdJ3Vo9OKQErRGdbsIzFpI4EPoOS0w4O74qJc5Q==";
+        };
     in {
         "4VruRLiL" = _4VruRLiL;
         "IWtqs2zs" = _IWtqs2zs;
@@ -68,14 +83,20 @@ let
         "8LJIU9rv" = _8LJIU9rv;
         "5MXBWFvj" = _5MXBWFvj;
         "SHW4hnRX" = _SHW4hnRX;
+        "Cvg3XdU5" = _Cvg3XdU5;
+        "42aB68zZ" = _42aB68zZ;
+        "vzZi8T8H" = _vzZi8T8H;
         "fabric-1.21.11" = _4VruRLiL;
         "fabric-26.1" = _IWtqs2zs;
         "fabric-26.1.1" = _UI36XYW0;
         "fabric-26.1.2" = _71z4J07K;
         "fabric-26.2" = _oIdvrFmd;
         "fabric-26.3" = _8LJIU9rv;
+        "fabric-26.4" = _Cvg3XdU5;
         "neoforge-26.3" = _5MXBWFvj;
+        "neoforge-26.4" = _42aB68zZ;
         "quilt-26.3" = _SHW4hnRX;
+        "quilt-26.4" = _vzZi8T8H;
         "pkg-1.1+1.21.11" = _4VruRLiL;
         "pkg-1.1+26.1" = _IWtqs2zs;
         "pkg-1.1+26.1.1" = _UI36XYW0;
@@ -83,7 +104,8 @@ let
         "pkg-1.1+26.2" = _oIdvrFmd;
         "pkg-1.1+26.3" = _8bkCrDP2;
         "pkg-2.0+26.3" = _SHW4hnRX;
-        "default" = _SHW4hnRX;
+        "pkg-2.0+26.4" = _vzZi8T8H;
+        "default" = _vzZi8T8H;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "piechart";

@@ -326,6 +326,16 @@ let
             "file" = "easyfind-neoforge-3.2+mc26.3.jar";
             "hash" = "sha512-PjSMgUaBNofekImSGWJ0Y5NEcOkeTRkcxd336PSG8YrjBJ9nc7FDDldIaJuJQFdt4fWCBck94Wf6ZBitBbHpWA==";
         };
+        _ibZTnKAJ = {
+            "id" = "ibZTnKAJ";
+            "file" = "easyfind-fabric-3.2+mc26.4.jar";
+            "hash" = "sha512-sTX129A/ohN8zE0yqw0bqQitoz0+x80fxRAcUn2sZ+BDy7LYvubH1ab+lRcIFM4XselUYZj3Cv7aMs2w+HTG/g==";
+        };
+        _Rek5sSV4 = {
+            "id" = "Rek5sSV4";
+            "file" = "easyfind-neoforge-3.2+mc26.4.jar";
+            "hash" = "sha512-FBrbGC6/x9O2njkIrmxoNYbfHwUtoZ8OQL2up5okHcxT6TuJPkONaaH/rRyLqREKVnYhkT5OFcximMfAXzjQMQ==";
+        };
     in {
         "ftcnOXRp" = _ftcnOXRp;
         "qttKV6LX" = _qttKV6LX;
@@ -392,6 +402,8 @@ let
         "klt5B7NY" = _klt5B7NY;
         "BrqhOT2x" = _BrqhOT2x;
         "gU0kyX99" = _gU0kyX99;
+        "ibZTnKAJ" = _ibZTnKAJ;
+        "Rek5sSV4" = _Rek5sSV4;
         "fabric-1.20.5" = _s2qrygDf;
         "fabric-1.20.6" = _s2qrygDf;
         "fabric-1.19" = _8f879TXT;
@@ -410,6 +422,7 @@ let
         "fabric-26.1.2" = _1hOg1lr6;
         "fabric-26.2" = _oZc5sURN;
         "fabric-26.3" = _L7KYBW4s;
+        "fabric-26.4" = _ibZTnKAJ;
         "forge-1.20" = _LTJWpbUN;
         "forge-1.20.1" = _LTJWpbUN;
         "neoforge-1.21" = _esJaNx0Z;
@@ -422,6 +435,7 @@ let
         "neoforge-26.1.2" = _klt5B7NY;
         "neoforge-26.2" = _BrqhOT2x;
         "neoforge-26.3" = _gU0kyX99;
+        "neoforge-26.4" = _Rek5sSV4;
         "pkg-1.0" = _ftcnOXRp;
         "pkg-1.1" = _qttKV6LX;
         "pkg-1.2" = _pYfddgST;
@@ -477,7 +491,9 @@ let
         "pkg-neoforge-3.2+mc26.1.2" = _klt5B7NY;
         "pkg-neoforge-3.2+mc26.2" = _BrqhOT2x;
         "pkg-neoforge-3.2+mc26.3" = _gU0kyX99;
-        "default" = _gU0kyX99;
+        "pkg-fabric-3.2+mc26.4" = _ibZTnKAJ;
+        "pkg-neoforge-3.2+mc26.4" = _Rek5sSV4;
+        "default" = _Rek5sSV4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easyfind";

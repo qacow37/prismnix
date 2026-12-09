@@ -141,6 +141,11 @@ let
             "file" = "TooManyRenamesV21.6.zip";
             "hash" = "sha512-EaOqAG+SvlalycuQLELqec6922ZT15cvWIxBbGWORCIdYVUICEXrVRt2ZV+pAbdk8TopX4q+RtnM5/7XbdEr8w==";
         };
+        _ikcWeUDX = {
+            "id" = "ikcWeUDX";
+            "file" = "TooManyRenamesV22.zip";
+            "hash" = "sha512-rAWtanZ8/+0dgiazPAZac0LyOXakct/VOOm6Y4wVJRom/V3//aypES4VBZVJLcXD2E1bulNzgQap6xcNQYCPvg==";
+        };
     in {
         "vJmRk4mT" = _vJmRk4mT;
         "hSgTI2eF" = _hSgTI2eF;
@@ -170,6 +175,7 @@ let
         "P98U2Swe" = _P98U2Swe;
         "nglKpsjE" = _nglKpsjE;
         "2hrrImT3" = _2hrrImT3;
+        "ikcWeUDX" = _ikcWeUDX;
         "minecraft-1.21.4" = _w460EBEI;
         "minecraft-1.21.5" = _gGhMmjAC;
         "minecraft-25w14craftmine" = _v2P0o3uC;
@@ -190,7 +196,8 @@ let
         "minecraft-26.2-snapshot-4" = _P98U2Swe;
         "minecraft-26.2-snapshot-5" = _P98U2Swe;
         "minecraft-26.2" = _nglKpsjE;
-        "minecraft-26.3" = _2hrrImT3;
+        "minecraft-26.3" = _ikcWeUDX;
+        "minecraft-26.4" = _ikcWeUDX;
         "pkg-1" = _vJmRk4mT;
         "pkg-16.1" = _hSgTI2eF;
         "pkg-16.2" = _qJ2UJs6a;
@@ -219,7 +226,8 @@ let
         "pkg-20.5" = _P98U2Swe;
         "pkg-21" = _nglKpsjE;
         "pkg-21.6" = _2hrrImT3;
-        "default" = _2hrrImT3;
+        "pkg-22" = _ikcWeUDX;
+        "default" = _ikcWeUDX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-named-variants";

@@ -196,6 +196,16 @@ let
             "file" = "nofishinghook-1.0+26.3-neoforge.jar";
             "hash" = "sha512-xqsybw81Ub86lWy9P3AvxnzvNd55X1ijf7RpJ0/9dmea8gXCd1KPDIm3s4xZOayrJ11TDt8daovryDMMeH0EAA==";
         };
+        _JODzGPzs = {
+            "id" = "JODzGPzs";
+            "file" = "nofishinghook-1.0+26.4-neoforge.jar";
+            "hash" = "sha512-H0HWZmQ+V/gPFQ9xdro6KhzdSd9LTnwAmMrsbRlH27I3B2VqgSmjeNfXZPLyCMf2FzX9w8VV7sDi3PeKZMloxw==";
+        };
+        _utziYE2N = {
+            "id" = "utziYE2N";
+            "file" = "nofishinghook-1.0+26.4-fabric.jar";
+            "hash" = "sha512-oYsrTmpP4wZfEXT8MUgNaiMLik3QwBiopsT/fYU5e2FyOFQqqc+vjN/UenSxmbelQ0UCrJErXZzrpLVlkHFBLA==";
+        };
     in {
         "eVmo5Ui6" = _eVmo5Ui6;
         "lRghGpTE" = _lRghGpTE;
@@ -236,6 +246,8 @@ let
         "Cvf04TC8" = _Cvf04TC8;
         "Wub0FXye" = _Wub0FXye;
         "jUgDWdz5" = _jUgDWdz5;
+        "JODzGPzs" = _JODzGPzs;
+        "utziYE2N" = _utziYE2N;
         "forge-1.19" = _eVmo5Ui6;
         "forge-1.19.1" = _eVmo5Ui6;
         "forge-1.19.2" = _eVmo5Ui6;
@@ -283,6 +295,7 @@ let
         "neoforge-26.1.2" = _1ASlJNY7;
         "neoforge-26.2" = _GYAvVbkJ;
         "neoforge-26.3" = _jUgDWdz5;
+        "neoforge-26.4" = _JODzGPzs;
         "fabric-1.18" = _Dqz4gR4f;
         "fabric-1.18.1" = _Dqz4gR4f;
         "fabric-1.18.2" = _Dqz4gR4f;
@@ -315,6 +328,7 @@ let
         "fabric-26.1.2" = _AYe1jfIx;
         "fabric-26.2" = _Cvf04TC8;
         "fabric-26.3" = _Wub0FXye;
+        "fabric-26.4" = _utziYE2N;
         "quilt-1.18" = _Dqz4gR4f;
         "quilt-1.18.1" = _Dqz4gR4f;
         "quilt-1.18.2" = _Dqz4gR4f;
@@ -347,6 +361,7 @@ let
         "quilt-26.1.2" = _AYe1jfIx;
         "quilt-26.2" = _Cvf04TC8;
         "quilt-26.3" = _Wub0FXye;
+        "quilt-26.4" = _utziYE2N;
         "pkg-1.0+1.19-forge" = _eVmo5Ui6;
         "pkg-1.0+1.20-forge" = _lRghGpTE;
         "pkg-1.0+1.20.5-forge" = _qnSBTi0C;
@@ -386,7 +401,9 @@ let
         "pkg-1.0+26.2-fabric" = _Cvf04TC8;
         "pkg-1.0+26.3-fabric" = _Wub0FXye;
         "pkg-1.0+26.3-neoforge" = _jUgDWdz5;
-        "default" = _jUgDWdz5;
+        "pkg-1.0+26.4-neoforge" = _JODzGPzs;
+        "pkg-1.0+26.4-fabric" = _utziYE2N;
+        "default" = _utziYE2N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nofishinghook";

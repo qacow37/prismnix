@@ -4971,6 +4971,16 @@ let
             "file" = "dungeontrain-0.2239.0.jar";
             "hash" = "sha512-ZKef+w3xoam+gi8BcEGpvN7yWilRWuyaGALv791U64Ohs3EDkhFSEcpQj7WyrKWIxoGmNczxViRL/8dAGV8UaQ==";
         };
+        _HujjIOVk = {
+            "id" = "HujjIOVk";
+            "file" = "dungeontrain-0.2250.0.jar";
+            "hash" = "sha512-EdV04EhviuQpEHIuLe649tHRmpVfkdI2o9dgoER8BBC8CDmkR0DXVlNe6H+AFZNTKSvzFl/aLeZ6CiHWgE+zFw==";
+        };
+        _QoKC44AT = {
+            "id" = "QoKC44AT";
+            "file" = "dungeontrain-0.2252.0.jar";
+            "hash" = "sha512-iwbA0ip/ysaU0A0PgSWSIJ37iQlpz7atz3pUP9rm/Q72u5lYwj3o2gMfYRHQAeqli5LZ5NjXiQwNOYvm+wNl5w==";
+        };
     in {
         "aayJdrv5" = _aayJdrv5;
         "bnexSrS2" = _bnexSrS2;
@@ -5966,13 +5976,15 @@ let
         "3jREW8Qq" = _3jREW8Qq;
         "DOEAhPgn" = _DOEAhPgn;
         "WhGcgp5Q" = _WhGcgp5Q;
+        "HujjIOVk" = _HujjIOVk;
+        "QoKC44AT" = _QoKC44AT;
         "forge-1.20.1" = _gf1Z1Nna;
         "forge-1.20.2" = _aayJdrv5;
         "forge-1.20.3" = _aayJdrv5;
         "forge-1.20.4" = _aayJdrv5;
         "forge-1.20.5" = _aayJdrv5;
         "forge-1.20.6" = _aayJdrv5;
-        "neoforge-1.21.1" = _WhGcgp5Q;
+        "neoforge-1.21.1" = _QoKC44AT;
         "pkg-0.72.0" = _aayJdrv5;
         "pkg-v0.72.1" = _bnexSrS2;
         "pkg-v0.73.2" = _dr45kFNn;
@@ -6960,7 +6972,9 @@ let
         "pkg-v0.2235.0" = _3jREW8Qq;
         "pkg-v0.2236.0" = _DOEAhPgn;
         "pkg-v0.2239.0" = _WhGcgp5Q;
-        "default" = _WhGcgp5Q;
+        "pkg-v0.2250.0" = _HujjIOVk;
+        "pkg-v0.2252.0" = _QoKC44AT;
+        "default" = _QoKC44AT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dungeon-train";

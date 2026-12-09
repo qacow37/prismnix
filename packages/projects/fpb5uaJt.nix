@@ -476,6 +476,16 @@ let
             "file" = "CustomScoreboard-1.13.2-26.3.jar";
             "hash" = "sha512-mrXp39mtjlWQYbluTJi8r6aZxGZVt59acXkHAg0Nk2cmUWqZ61BcFFjP9rv3e3LXwUbYCXuot0HXkOnQPEq9vQ==";
         };
+        _5PEps26W = {
+            "id" = "5PEps26W";
+            "file" = "CustomScoreboard-1.14.0-26.2.jar";
+            "hash" = "sha512-317P3RwYhOpOPb2TS9723FmjxqzJISASnoD13ZMcbcRahYovyK2D2Iw7au+hmAyifsEo0eWtM8Lsqxztf7gMIQ==";
+        };
+        _SVgvW9MB = {
+            "id" = "SVgvW9MB";
+            "file" = "CustomScoreboard-1.14.0-26.3.jar";
+            "hash" = "sha512-dVPI+hkh5kUuZD8D2a9mOu/ocgcfs6OrlWoJD3rQhhshoVSWn/kYZyN4Tnk+ubq7Vvzc3dVLf7WK7NHrubaTgg==";
+        };
     in {
         "lbefAVGy" = _lbefAVGy;
         "4umVwSv5" = _4umVwSv5;
@@ -572,6 +582,8 @@ let
         "6wFQd8RG" = _6wFQd8RG;
         "wQ0w4ZPX" = _wQ0w4ZPX;
         "zolhcVJl" = _zolhcVJl;
+        "5PEps26W" = _5PEps26W;
+        "SVgvW9MB" = _SVgvW9MB;
         "fabric-1.21" = _lbefAVGy;
         "fabric-1.21.1" = _nYYfSfB6;
         "fabric-1.21.2" = _yq7nYEVq;
@@ -587,8 +599,8 @@ let
         "fabric-26.1" = _6wFQd8RG;
         "fabric-26.1.1" = _6wFQd8RG;
         "fabric-26.1.2" = _6wFQd8RG;
-        "fabric-26.2" = _wQ0w4ZPX;
-        "fabric-26.3" = _zolhcVJl;
+        "fabric-26.2" = _5PEps26W;
+        "fabric-26.3" = _SVgvW9MB;
         "pkg-0.1" = _lbefAVGy;
         "pkg-0.2" = _4umVwSv5;
         "pkg-0.3" = _qacEreuf;
@@ -666,7 +678,8 @@ let
         "pkg-1.13.0" = _bFo4wn4Q;
         "pkg-1.13.1" = _oiQNvScD;
         "pkg-1.13.2" = _zolhcVJl;
-        "default" = _zolhcVJl;
+        "pkg-1.14.0" = _SVgvW9MB;
+        "default" = _SVgvW9MB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblock-custom-scoreboard";

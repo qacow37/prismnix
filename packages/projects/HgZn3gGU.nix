@@ -101,6 +101,16 @@ let
             "file" = "forest_ruins-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-odGnP7JRqvAQcINPTzOrpbFbgsKJOTkQmZGtzhYXku0BdfIT53Th03A0unJUaTlCvSsfs2rwE1BdImYBZgoueg==";
         };
+        _Ea7ZbOP2 = {
+            "id" = "Ea7ZbOP2";
+            "file" = "forest_ruins-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-QNhEwZybPyQA/KmWSfxnKlSkHXxTkLF8mPbubE8QlNeerDWMhdS7XToP389+hrDj7JXzADhtWU5fsFQ/xIJ1cg==";
+        };
+        _Q4a7d8nA = {
+            "id" = "Q4a7d8nA";
+            "file" = "forest_ruins-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-6sS36w0kzLduTfNnf/xwaXQIJ5YLjSY8A65AHyNsQ4B0bbRZYOIGazhdf4APYYsJb6CJW/fzUmnr3UvjVjkv2A==";
+        };
     in {
         "UOUrScTX" = _UOUrScTX;
         "HS3T8C8B" = _HS3T8C8B;
@@ -122,6 +132,8 @@ let
         "tqXTl03k" = _tqXTl03k;
         "iehufsZX" = _iehufsZX;
         "xIqDEbr4" = _xIqDEbr4;
+        "Ea7ZbOP2" = _Ea7ZbOP2;
+        "Q4a7d8nA" = _Q4a7d8nA;
         "forge-1.17.1" = _UOUrScTX;
         "forge-1.18.2" = _HS3T8C8B;
         "forge-1.19.2" = _vPnml0Aq;
@@ -134,6 +146,7 @@ let
         "fabric-26.1.2" = _EXCAi9Dv;
         "fabric-26.2" = _KHZhmeaL;
         "fabric-26.3" = _iehufsZX;
+        "fabric-26.4" = _Ea7ZbOP2;
         "neoforge-1.21.1" = _QmCe1Fcg;
         "neoforge-1.21.4" = _3V2ygsHA;
         "neoforge-1.21.8" = _YJ08D76c;
@@ -141,9 +154,10 @@ let
         "neoforge-26.1.2" = _xxBd2DfR;
         "neoforge-26.2" = _tqXTl03k;
         "neoforge-26.3" = _xIqDEbr4;
-        "pkg-1.0.0" = _xIqDEbr4;
+        "neoforge-26.4" = _Q4a7d8nA;
+        "pkg-1.0.0" = _Q4a7d8nA;
         "pkg-1.0.1" = _UrT79mCb;
-        "default" = _xIqDEbr4;
+        "default" = _Q4a7d8nA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forest-ruins";

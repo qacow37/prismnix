@@ -41,6 +41,11 @@ let
             "file" = "multiplieddrops-1.1.4.jar";
             "hash" = "sha512-QSVfs8GZ+ABuQL143Uk6wFyp6EPBv7rYF3Qd3iklL27hcJ5iFv4zgaMGTA3Pgt6enV+wuaWXwacQWi3mwQ4/7Q==";
         };
+        _griXbFJy = {
+            "id" = "griXbFJy";
+            "file" = "multiplieddrops-1.1.5.jar";
+            "hash" = "sha512-WYw4BC0UcHNVGQZPZABC2GCFw2wCu4cfFI88hVlOEc5XDfNZpl/PhTHgMJfNT7J5OIXeOhPQOnYUwrET9x+CsQ==";
+        };
     in {
         "2VvFE8h9" = _2VvFE8h9;
         "xqsVxx4H" = _xqsVxx4H;
@@ -50,12 +55,13 @@ let
         "y5KsCDnK" = _y5KsCDnK;
         "MNNYCcQY" = _MNNYCcQY;
         "KwQ0m35O" = _KwQ0m35O;
+        "griXbFJy" = _griXbFJy;
         "fabric-1.21.11" = _EdLcxuL5;
         "fabric-26.1" = _y5KsCDnK;
         "fabric-26.1.1" = _y5KsCDnK;
         "fabric-26.1.2" = _y5KsCDnK;
         "fabric-26.2" = _MNNYCcQY;
-        "fabric-26.3" = _KwQ0m35O;
+        "fabric-26.3" = _griXbFJy;
         "pkg-1.0.0" = _2VvFE8h9;
         "pkg-1.0.1" = _xqsVxx4H;
         "pkg-1.0.2" = _EdLcxuL5;
@@ -64,7 +70,8 @@ let
         "pkg-1.1.2" = _y5KsCDnK;
         "pkg-1.1.3" = _MNNYCcQY;
         "pkg-1.1.4" = _KwQ0m35O;
-        "default" = _KwQ0m35O;
+        "pkg-1.1.5" = _griXbFJy;
+        "default" = _griXbFJy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "multiplieddrops";

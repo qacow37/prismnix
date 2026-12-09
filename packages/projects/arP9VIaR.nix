@@ -336,6 +336,16 @@ let
             "file" = "potionenchant-1.20.1-forge-1.8.9.jar";
             "hash" = "sha512-C5bxuUhW6iVrLjS+jGdZ2qOxYEkLh8wiiB3s4F8xYsYx11K9qd9kmEARXrONYVd4i2Yh2IhtOw5BpTY+w0HULQ==";
         };
+        _OTPXfwho = {
+            "id" = "OTPXfwho";
+            "file" = "potionenchant-1.20.1-forge-1.8.10.jar";
+            "hash" = "sha512-azA/ttLMXlZUOcwS2Q2LGwBvFtaf1Mv2edkUaNVYe1qwBwUH/iNhmpoIOcjrA5YtPhTpL5UojDlllsAaG9KOvw==";
+        };
+        _vRNhzoxs = {
+            "id" = "vRNhzoxs";
+            "file" = "potionenchant-1.20.1-forge-1.8.10-f.jar";
+            "hash" = "sha512-8UKjzOSci0IrvbzAs0oxfFsRnmu9ZodSpqdeJL3SkYuDPkKJZEAH0RvnwJ/8XAlHA1kW7BUPvGQsa/hnrCGxYw==";
+        };
     in {
         "DdaNpQNu" = _DdaNpQNu;
         "4UUPBCZa" = _4UUPBCZa;
@@ -404,7 +414,9 @@ let
         "JSm5MzFj" = _JSm5MzFj;
         "TWErLAYv" = _TWErLAYv;
         "f9mqxH9K" = _f9mqxH9K;
-        "forge-1.20.1" = _f9mqxH9K;
+        "OTPXfwho" = _OTPXfwho;
+        "vRNhzoxs" = _vRNhzoxs;
+        "forge-1.20.1" = _vRNhzoxs;
         "forge-1.19.2" = _T23uG5YO;
         "forge-1.18.2" = _u6Ufs3Wp;
         "neoforge-1.21" = _cWMN8yHM;
@@ -486,7 +498,9 @@ let
         "pkg-1.21.1-neoforge-1.8.9" = _JSm5MzFj;
         "pkg-1.21.1-neoforge-1.8.9-f" = _TWErLAYv;
         "pkg-1.20.1-forge-1.8.9" = _f9mqxH9K;
-        "default" = _f9mqxH9K;
+        "pkg-1.20.1-forge-1.8.10" = _OTPXfwho;
+        "pkg-1.20.1-forge-1.8.10-f" = _vRNhzoxs;
+        "default" = _vRNhzoxs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "potionenchant";

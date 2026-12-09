@@ -18701,6 +18701,21 @@ let
             "file" = "voicechat-fabric-2.6.27+26.4-rc-1.jar";
             "hash" = "sha512-LIPZbtdsrh1Vl+7nLnCpJMOj9UHG7Qwa0PIAJ1FgS+LIu4xndu4Z1ly0n8pUP5+xUnI5uE3IbOtWG7KWECSAKQ==";
         };
+        _QnVSm1vB = {
+            "id" = "QnVSm1vB";
+            "file" = "voicechat-fabric-2.6.27+26.4-rc-2.jar";
+            "hash" = "sha512-DClYfRiQs35d/NbO3zwTPPC4g+GTcmzQh9au+mTlFIAKskxI0lc/r8RSBxvzqDmALMoWt5NJkWSIiaUzmP5WUg==";
+        };
+        _w85ffdYQ = {
+            "id" = "w85ffdYQ";
+            "file" = "voicechat-fabric-2.6.27+26.4.jar";
+            "hash" = "sha512-lBFIdC2WiXgXJWGSl+jJjRF19XRkS4fyt+67AsZ/q50Vmz6sSSqgNt2wG7wTemjBd2k9ybY7E2NXu4dkm39RkQ==";
+        };
+        _uQekbOQJ = {
+            "id" = "uQekbOQJ";
+            "file" = "voicechat-neoforge-2.6.27+26.4.jar";
+            "hash" = "sha512-domwyBTR9wPR3rrMiO8YvTKlMuVemHNUgeqx2uf8joiQSmqacjAvknE/34CHSgzb3QwSepz+PMnN+iWg56x+cA==";
+        };
     in {
         "a68GgwWQ" = _a68GgwWQ;
         "qInLVpvP" = _qInLVpvP;
@@ -22442,6 +22457,9 @@ let
         "Pugq1xpE" = _Pugq1xpE;
         "RYQXME53" = _RYQXME53;
         "mSTTfRE4" = _mSTTfRE4;
+        "QnVSm1vB" = _QnVSm1vB;
+        "w85ffdYQ" = _w85ffdYQ;
+        "uQekbOQJ" = _uQekbOQJ;
         "forge-1.17.1" = _oZJhu2w0;
         "forge-1.18.1" = _tHZnuSqg;
         "forge-1.16.5" = _8reiMbbt;
@@ -22742,6 +22760,8 @@ let
         "fabric-26.4-pre-2" = _Pugq1xpE;
         "fabric-26.4-pre-3" = _RYQXME53;
         "fabric-26.4-rc-1" = _mSTTfRE4;
+        "fabric-26.4-rc-2" = _QnVSm1vB;
+        "fabric-26.4" = _w85ffdYQ;
         "quilt-1.18.2" = _ceWnJLpQ;
         "quilt-1.19" = _sc2BBBoZ;
         "quilt-1.19.1" = _fUb9N4ZI;
@@ -23007,6 +23027,7 @@ let
         "neoforge-26.1.2" = _Y3Tj2rj5;
         "neoforge-26.2" = _sT38GqTp;
         "neoforge-26.3" = _qqFzNjgd;
+        "neoforge-26.4" = _uQekbOQJ;
         "bungeecord-1.8.8" = _Zwsb4NNF;
         "bungeecord-1.12" = _Zwsb4NNF;
         "bungeecord-1.12.1" = _Zwsb4NNF;
@@ -26871,7 +26892,10 @@ let
         "pkg-fabric-2.6.27+26.4-pre-2" = _Pugq1xpE;
         "pkg-fabric-2.6.27+26.4-pre-3" = _RYQXME53;
         "pkg-fabric-2.6.27+26.4-rc-1" = _mSTTfRE4;
-        "default" = _mSTTfRE4;
+        "pkg-fabric-2.6.27+26.4-rc-2" = _QnVSm1vB;
+        "pkg-fabric-2.6.27+26.4" = _w85ffdYQ;
+        "pkg-neoforge-2.6.27+26.4" = _uQekbOQJ;
+        "default" = _uQekbOQJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-voice-chat";

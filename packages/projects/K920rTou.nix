@@ -71,6 +71,11 @@ let
             "file" = "GUISe Extra.zip";
             "hash" = "sha512-Sy68jQdyIHhoCUnq6H9inIYuzPq4F/FvCD4ikxYA5cxicD0tZWI9qGWfxYwJpT2Oc/dfA9tTb5+8YrbSvc3pEA==";
         };
+        _gzdXeoYu = {
+            "id" = "gzdXeoYu";
+            "file" = "GUISe Extra.zip";
+            "hash" = "sha512-z4zVOFZJPQ2PIEP+kCWZOe8UHFzNgudLo5zpGJOxIKZrjWzGpb+ipQeAzE8ZSI9eqokPiiOP25i0VM2RfAitdQ==";
+        };
     in {
         "SWQgqX7z" = _SWQgqX7z;
         "z1cxkbpg" = _z1cxkbpg;
@@ -86,11 +91,12 @@ let
         "St7qa6pU" = _St7qa6pU;
         "Rd0sGyyu" = _Rd0sGyyu;
         "mT0T0XHy" = _mT0T0XHy;
-        "minecraft-1.21.11" = _mT0T0XHy;
-        "minecraft-26.1" = _mT0T0XHy;
-        "minecraft-26.1.1" = _mT0T0XHy;
-        "minecraft-26.1.2" = _mT0T0XHy;
-        "minecraft-26.2" = _mT0T0XHy;
+        "gzdXeoYu" = _gzdXeoYu;
+        "minecraft-1.21.11" = _gzdXeoYu;
+        "minecraft-26.1" = _gzdXeoYu;
+        "minecraft-26.1.1" = _gzdXeoYu;
+        "minecraft-26.1.2" = _gzdXeoYu;
+        "minecraft-26.2" = _gzdXeoYu;
         "minecraft-26.1-pre-1" = _uyWcx1SD;
         "minecraft-26.1-pre-2" = _uyWcx1SD;
         "minecraft-26.1-pre-3" = _uyWcx1SD;
@@ -136,7 +142,8 @@ let
         "minecraft-26.3-snapshot-8" = _uyWcx1SD;
         "minecraft-26.3-snapshot-9" = _uyWcx1SD;
         "minecraft-26w14a" = _uyWcx1SD;
-        "minecraft-26.3" = _mT0T0XHy;
+        "minecraft-26.3" = _gzdXeoYu;
+        "minecraft-26.4" = _gzdXeoYu;
         "pkg-0.1" = _SWQgqX7z;
         "pkg-0.2" = _z1cxkbpg;
         "pkg-0.3" = _jrW2ji03;
@@ -149,8 +156,8 @@ let
         "pkg-1.2" = _t2kEiE9y;
         "pkg-1.3" = _St7qa6pU;
         "pkg-1.4" = _Rd0sGyyu;
-        "pkg-1.5" = _mT0T0XHy;
-        "default" = _mT0T0XHy;
+        "pkg-1.5" = _gzdXeoYu;
+        "default" = _gzdXeoYu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gui-sodium-extra";

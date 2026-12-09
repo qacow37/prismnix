@@ -21,17 +21,24 @@ let
             "file" = "seamoths-1.5.5-forge-1.20.1.jar";
             "hash" = "sha512-MqgkHHa6LHogrjTcVAcnG5dLCS+f+/icmEZMKYuqLaUn2DLngI68sR4+baqhPUrD6fQf30jlYqEXC5j6M4FBQg==";
         };
+        _LqtuioWR = {
+            "id" = "LqtuioWR";
+            "file" = "seamoths-1.5.6-forge-1.20.1.jar";
+            "hash" = "sha512-4MB6/IkPIRiYymkFoHJSasXZzFsQrbFij/Nz/z3h8XWOwChadAAL2FFKcDAm67m2DkKtdJZ+KwV/v44+ZZ5nuw==";
+        };
     in {
         "DZNIPvbh" = _DZNIPvbh;
         "QrsPYEC7" = _QrsPYEC7;
         "fZH2lLnR" = _fZH2lLnR;
         "EPQqRnj7" = _EPQqRnj7;
-        "forge-1.20.1" = _EPQqRnj7;
+        "LqtuioWR" = _LqtuioWR;
+        "forge-1.20.1" = _LqtuioWR;
         "pkg-1.0.0" = _DZNIPvbh;
         "pkg-1.5" = _QrsPYEC7;
         "pkg-1.5.4" = _fZH2lLnR;
         "pkg-1.5.5" = _EPQqRnj7;
-        "default" = _EPQqRnj7;
+        "pkg-1.5.6" = _LqtuioWR;
+        "default" = _LqtuioWR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seamoths";

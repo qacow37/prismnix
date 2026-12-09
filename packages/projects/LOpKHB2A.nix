@@ -2541,6 +2541,16 @@ let
             "file" = "waystones-fabric-26.2-26.2.0.16.jar";
             "hash" = "sha512-rCDxaq6N1WQqxZp/UwFLZ7Ixp8rXbJ4C/Kh5paZ7s/shk+9Iwr3x7qHUfBtrqG0ul8TXDMxphxq+G0Lzx3/DDg==";
         };
+        _FZJWE5Zn = {
+            "id" = "FZJWE5Zn";
+            "file" = "waystones-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-zW1+RFbFEUR3c04Gx+P/DF1kCSMpW1+U38f1mQzQzY+ncXO3CP7vHf0cyfKKtJIz8WGKnDECBLTNNUEo6EAfcA==";
+        };
+        _EooTmkOx = {
+            "id" = "EooTmkOx";
+            "file" = "waystones-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-Gj8A1ovO6tyqfZXYoOPx0GQkakZ/J2n+24Kt+J2DYE4ab03dlHM7cXYzW2fIBXbTEgz03oVHvqamyJvGSNsp0g==";
+        };
     in {
         "k3DOCgDP" = _k3DOCgDP;
         "rXaeIKfW" = _rXaeIKfW;
@@ -3050,6 +3060,8 @@ let
         "mBSlyVr3" = _mBSlyVr3;
         "aercpHDh" = _aercpHDh;
         "AARbtIHW" = _AARbtIHW;
+        "FZJWE5Zn" = _FZJWE5Zn;
+        "EooTmkOx" = _EooTmkOx;
         "fabric-1.19" = _pBOTacL4;
         "fabric-1.19.1" = _pBOTacL4;
         "fabric-1.19.2" = _pBOTacL4;
@@ -3078,6 +3090,7 @@ let
         "fabric-26.1.2" = _oCv3D6bm;
         "fabric-26.2" = _AARbtIHW;
         "fabric-26.3" = _ErVJRuWP;
+        "fabric-26.4" = _FZJWE5Zn;
         "forge-1.19" = _SybGnSuC;
         "forge-1.19.1" = _SybGnSuC;
         "forge-1.19.2" = _SybGnSuC;
@@ -3119,6 +3132,7 @@ let
         "neoforge-26.1.2" = _mBSlyVr3;
         "neoforge-26.2" = _aercpHDh;
         "neoforge-26.3" = _D1XOenHL;
+        "neoforge-26.4" = _EooTmkOx;
         "pkg-11.0.0+fabric-1.19" = _k3DOCgDP;
         "pkg-11.0.0+forge-1.19" = _rXaeIKfW;
         "pkg-11.0.1+fabric-1.19" = _YcswVezO;
@@ -3624,7 +3638,9 @@ let
         "pkg-26.1.2.19+neoforge-26.1.2" = _mBSlyVr3;
         "pkg-26.2.0.16+neoforge-26.2" = _aercpHDh;
         "pkg-26.2.0.16+fabric-26.2" = _AARbtIHW;
-        "default" = _AARbtIHW;
+        "pkg-26.4.0.1+fabric-26.4" = _FZJWE5Zn;
+        "pkg-26.4.0.1+neoforge-26.4" = _EooTmkOx;
+        "default" = _EooTmkOx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "waystones";

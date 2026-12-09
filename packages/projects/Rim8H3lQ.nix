@@ -111,6 +111,11 @@ let
             "file" = "hearts_gray-1.1.0-mc26.3.zip";
             "hash" = "sha512-t8XGzeo/XDazdmAXXBq3f5MmEWAF1Mg/SFogHFUkDShXX1m8r9ugixAtd11hPtCrBOzDS1+f/vMuDE2An/u2LQ==";
         };
+        _On4kxpV0 = {
+            "id" = "On4kxpV0";
+            "file" = "hearts_gray-1.1.0-mc26.4.zip";
+            "hash" = "sha512-9kKbAGRMNB7V8Z8IFzk/FvZZiMkyV/yarNYdzGPxRGux2BbenedEmW93ymHnuybC/k5NvA/hbjLaKrUe0yEysg==";
+        };
     in {
         "7oKJfLSG" = _7oKJfLSG;
         "YdCkkEg9" = _YdCkkEg9;
@@ -134,6 +139,7 @@ let
         "iulJKEc4" = _iulJKEc4;
         "LuefQdcM" = _LuefQdcM;
         "885TV3eh" = _885TV3eh;
+        "On4kxpV0" = _On4kxpV0;
         "minecraft-1.20.2" = _7oKJfLSG;
         "minecraft-1.20.3" = _YdCkkEg9;
         "minecraft-1.20.4" = _vQkbyYvP;
@@ -156,8 +162,9 @@ let
         "minecraft-26.1.1" = _iulJKEc4;
         "minecraft-26.1.2" = _LuefQdcM;
         "minecraft-26.3" = _885TV3eh;
-        "pkg-1.1.0" = _885TV3eh;
-        "default" = _885TV3eh;
+        "minecraft-26.4" = _On4kxpV0;
+        "pkg-1.1.0" = _On4kxpV0;
+        "default" = _On4kxpV0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-collective-gray-hearts";

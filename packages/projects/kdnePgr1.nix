@@ -481,6 +481,16 @@ let
             "file" = "better_mcdonalds_mod-neoforge-5.0.6+26.3.jar";
             "hash" = "sha512-s3Z/HT8p2MeucG1Xn2x6oUj0dSvP0wFkYIgivtk0CSZkG3adcM++JdwOOT2wwuX0MDL9vaa79d88TcsIqtXHCQ==";
         };
+        _q2cdqWXg = {
+            "id" = "q2cdqWXg";
+            "file" = "better_mcdonalds_mod-neoforge-5.0.6+26.4.jar";
+            "hash" = "sha512-OlmI68lBf2NTNdfpQp1FAoEgSJ75Jn4whSQPIHrhHOcZBkSjlRLmhQ92DJ5ZOZ1eZQJhqzLHtNTY6rHFTqwbQA==";
+        };
+        _L82QR7D9 = {
+            "id" = "L82QR7D9";
+            "file" = "better_mcdonalds_mod-fabric-5.0.6+26.4.jar";
+            "hash" = "sha512-v6r3LvXc3+dKUqdluaquHTDITV+icftVyLWhLXyd3F1uMIDLW3OGe2jHBWCaM8CZwWIu98kEkCCLlH8Ba0NlAA==";
+        };
     in {
         "Qm1tNuxj" = _Qm1tNuxj;
         "UWTglEvU" = _UWTglEvU;
@@ -578,6 +588,8 @@ let
         "Z8IOKdSD" = _Z8IOKdSD;
         "qB4AJ19l" = _qB4AJ19l;
         "y7MmMSDD" = _y7MmMSDD;
+        "q2cdqWXg" = _q2cdqWXg;
+        "L82QR7D9" = _L82QR7D9;
         "forge-1.20.1" = _OPE6wJ3Q;
         "forge-1.20.4" = _hONwN3JO;
         "forge-1.21.1" = _TmRVcY6h;
@@ -600,6 +612,7 @@ let
         "fabric-26.1.2" = _Qm0NNnof;
         "fabric-26.2" = _225e4eZo;
         "fabric-26.3" = _qB4AJ19l;
+        "fabric-26.4" = _L82QR7D9;
         "neoforge-1.20.1" = _HM8tlkp8;
         "neoforge-1.20.4" = _IfqGNvxt;
         "neoforge-1.20.6" = _uYmcQEIE;
@@ -619,6 +632,7 @@ let
         "neoforge-26.1.2" = _VDPmyBaE;
         "neoforge-26.2" = _YgtW25Tc;
         "neoforge-26.3" = _y7MmMSDD;
+        "neoforge-26.4" = _q2cdqWXg;
         "pkg-1.20.1-3.0.2" = _UWTglEvU;
         "pkg-1.20.1-3.0.0" = _23CPozvp;
         "pkg-1.20.1-3.1.0" = _71smC26R;
@@ -666,7 +680,8 @@ let
         "pkg-5.0.5+26.3" = _luaeTRrC;
         "pkg-5.0.5+1.21.1" = _Z8IOKdSD;
         "pkg-5.0.6+26.3" = _y7MmMSDD;
-        "default" = _y7MmMSDD;
+        "pkg-5.0.6+26.4" = _L82QR7D9;
+        "default" = _L82QR7D9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-mcdonalds-mod";

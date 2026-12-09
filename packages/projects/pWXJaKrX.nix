@@ -2061,6 +2061,11 @@ let
             "file" = "vanillahud-3.5.22+26.3.jar";
             "hash" = "sha512-fkah1/0q2dcfEjQ4D25Hba6VGIECR2ZZ+4U+WQWFPt7tTS2mK4YCJw0WieEGQD6FNLODc2DI154mYSNq8lNVRg==";
         };
+        _i7pu5Zdy = {
+            "id" = "i7pu5Zdy";
+            "file" = "vanillahud-3.5.23+26.4.jar";
+            "hash" = "sha512-CHu6Uejd2iUyi+uw8vOSOs85O8vAlmIsQ7N+lsOORSqkZ3YevNlrblV+9clAlg6icluvo9/kwpO/LkPwxhoRkQ==";
+        };
     in {
         "wlW58CxG" = _wlW58CxG;
         "WhtJvMer" = _WhtJvMer;
@@ -2474,6 +2479,7 @@ let
         "GCgMvbx4" = _GCgMvbx4;
         "G69iS188" = _G69iS188;
         "oYBijrNC" = _oYBijrNC;
+        "i7pu5Zdy" = _i7pu5Zdy;
         "forge-1.8.9" = _hvJoY3aU;
         "fabric-1.21.1" = _HgZ8yZ6P;
         "fabric-1.21.4" = _88C5fLdr;
@@ -2486,6 +2492,7 @@ let
         "fabric-26.1.2" = _GCgMvbx4;
         "fabric-26.2" = _G69iS188;
         "fabric-26.3" = _oYBijrNC;
+        "fabric-26.4" = _i7pu5Zdy;
         "ornithe-1.8.9" = _ugxx1nXS;
         "pkg-v2.0.0" = _wlW58CxG;
         "pkg-v2.0.1" = _WhtJvMer;
@@ -2659,7 +2666,8 @@ let
         "pkg-v3.5.20" = _xX89j3Bm;
         "pkg-v3.5.21" = _diMJzN2N;
         "pkg-v3.5.22" = _oYBijrNC;
-        "default" = _oYBijrNC;
+        "pkg-v3.5.23" = _i7pu5Zdy;
+        "default" = _i7pu5Zdy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanillahud";

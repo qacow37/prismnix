@@ -271,6 +271,16 @@ let
             "file" = "bingo-1.1.26.jar";
             "hash" = "sha512-DNVQNAu0vmK48LO4vH0hGKs4r4/4pAP8XhF6TefPBU3ikZcB9PYtbKCbNQjVRMzzKk7aq7MyeLutFDRkKN7TVw==";
         };
+        _eyl799gC = {
+            "id" = "eyl799gC";
+            "file" = "bingo-1.1.27.jar";
+            "hash" = "sha512-CDf9CBZdnzTMkoCtuNIG8YLPayUdVjOxKtQ6zujWw35qxeK3W+XedKJYmDfyizSio9EZcek0I6tioMUcckAJ8g==";
+        };
+        _2jMO3peH = {
+            "id" = "2jMO3peH";
+            "file" = "bingo-1.1.27.jar";
+            "hash" = "sha512-YTxDLkEcZEhpwXC9SvYHw8fX7mFMzeuu7UXqBtHKMR05Lmnvq/upxdXDujOt3WkLy4A7f1y4LsSXC/E09xeP7w==";
+        };
     in {
         "sZl7xd8G" = _sZl7xd8G;
         "CM8rqNv8" = _CM8rqNv8;
@@ -326,6 +336,8 @@ let
         "gfARMkOs" = _gfARMkOs;
         "VyTdmDqG" = _VyTdmDqG;
         "2MNmC9PE" = _2MNmC9PE;
+        "eyl799gC" = _eyl799gC;
+        "2jMO3peH" = _2jMO3peH;
         "fabric-1.20.2" = _sZl7xd8G;
         "fabric-1.20.4" = _koly14Y6;
         "fabric-1.20.5" = _VRL8c1ZH;
@@ -341,6 +353,7 @@ let
         "fabric-26.1.2" = _t4VECIht;
         "fabric-26.2" = _vhLrnWRr;
         "fabric-26.3" = _VyTdmDqG;
+        "fabric-26.4" = _eyl799gC;
         "neoforge-1.20.2" = _CM8rqNv8;
         "neoforge-1.20.4" = _lRHf1ioX;
         "neoforge-1.20.5" = _F9pWEV2E;
@@ -356,6 +369,7 @@ let
         "neoforge-26.1.2" = _ZqCHVoDr;
         "neoforge-26.2" = _gfARMkOs;
         "neoforge-26.3" = _2MNmC9PE;
+        "neoforge-26.4" = _2jMO3peH;
         "pkg-1.0+fabric" = _sZl7xd8G;
         "pkg-1.0+neoforge" = _CM8rqNv8;
         "pkg-1.1+fabric" = _y0g8VmjH;
@@ -410,7 +424,9 @@ let
         "pkg-1.1.25+neoforge" = _gfARMkOs;
         "pkg-1.1.26+fabric" = _VyTdmDqG;
         "pkg-1.1.26+neoforge" = _2MNmC9PE;
-        "default" = _2MNmC9PE;
+        "pkg-1.1.27+fabric" = _eyl799gC;
+        "pkg-1.1.27+neoforge" = _2jMO3peH;
+        "default" = _2jMO3peH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bingo-mod";

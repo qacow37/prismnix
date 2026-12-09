@@ -181,6 +181,11 @@ let
             "file" = "divein-0.1.18-26.3.jar";
             "hash" = "sha512-TDK1rWdmwKuBBnKQZZQvjzrePldQ2q5jkFFYHbX1RaxjRPBJfljFKcSjR557zIhqDxOTPevj3WPpFsUATRPg1A==";
         };
+        _kKda3VVg = {
+            "id" = "kKda3VVg";
+            "file" = "divein-0.1.19-26.4.jar";
+            "hash" = "sha512-QDw5Pu2ZqRkJkJYVKydtHrdl1WM2wQUnyhrObIICJP/Hd4rB0LBmLZkmJt5lUDYY+Qg6rScV6MVyTE0Hjdhn+w==";
+        };
     in {
         "EREdi3pN" = _EREdi3pN;
         "E6nfbF4m" = _E6nfbF4m;
@@ -218,6 +223,7 @@ let
         "GpsuaAgm" = _GpsuaAgm;
         "aUP8pCrL" = _aUP8pCrL;
         "FuI32V89" = _FuI32V89;
+        "kKda3VVg" = _kKda3VVg;
         "fabric-1.21.1" = _npgBinn5;
         "fabric-1.20.1" = _bEfbGNZf;
         "fabric-1.21.10" = _HpMdvi4P;
@@ -228,6 +234,7 @@ let
         "fabric-26.1.2" = _GpsuaAgm;
         "fabric-26.2" = _aUP8pCrL;
         "fabric-26.3" = _FuI32V89;
+        "fabric-26.4" = _kKda3VVg;
         "neoforge-1.21.1" = _BKUQLHXm;
         "forge-1.20.1" = _tjx45pLC;
         "pkg-0.1.2-beta-1.21.1" = _EREdi3pN;
@@ -266,7 +273,8 @@ let
         "pkg-0.1.16-26.1" = _GpsuaAgm;
         "pkg-0.1.17-26.2" = _aUP8pCrL;
         "pkg-0.1.18-26.3" = _FuI32V89;
-        "default" = _FuI32V89;
+        "pkg-0.1.19-26.4" = _kKda3VVg;
+        "default" = _kKda3VVg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dive-in";

@@ -126,6 +126,46 @@ let
             "file" = "fancytrinkets-fabric-26.3-6.0.0-fabric.jar";
             "hash" = "sha512-s6tBDYCKoVCCqbEnwoySk02j2JBKK0WpggNEFuRbwW8C8Ip1l7rIXR/vzHo5Z6NVNp/lPytt/pO8S3GDGHuDzA==";
         };
+        _ArYRD5jp = {
+            "id" = "ArYRD5jp";
+            "file" = "fancytrinkets-1.20-3.0.7.jar";
+            "hash" = "sha512-bvYrsAbTrQvwcXKRJHWm1hpSJ7Y4h1FiUpkObIPpItq7uBW94sMFN+f3xXJVm64BoNMIfKHD3z0ABM0rgSbc4A==";
+        };
+        _kx44lNOP = {
+            "id" = "kx44lNOP";
+            "file" = "fancytrinkets-1.21-4.0.2.jar";
+            "hash" = "sha512-N7TuOrSCLbecYCi059fb92AhvXPfVw43ZyRoSoTuioSI2hntfawwXqoFo/I+vz5rbg/+c1ixCiVzt6rM3Z0zeQ==";
+        };
+        _GLS4i0Cy = {
+            "id" = "GLS4i0Cy";
+            "file" = "fancytrinkets-26.2-5.0.1.jar";
+            "hash" = "sha512-q+yOgwe3iXaaWJkbi5tVua+ToQ/D9F+XyEYQfwpGHSy6o/mlbmjB9oL0CT+YzfgVm7gzMnv4dhGMjZOJ7LJyPg==";
+        };
+        _zutrPqRX = {
+            "id" = "zutrPqRX";
+            "file" = "fancytrinkets-fabric-26.2-5.0.1-fabric.jar";
+            "hash" = "sha512-6T6TT2ntnqSv16onoLzmHx+VtjH0IZ3vOdGIcFeFPYBbZ5K1LtZWVsTfGzX2MuTC19LpY5CIX9I8hqSJrwCaAg==";
+        };
+        _sJkesa5i = {
+            "id" = "sJkesa5i";
+            "file" = "fancytrinkets-26.3-6.0.1.jar";
+            "hash" = "sha512-V/cleXyYWivI0MvrKNzfBTsl5EH4gu/1BIy94sOqFIFvPH/2rPXJGQHBIR9mfCvxsJs1OSlq0Z/cVV28m2M2Hg==";
+        };
+        _MHmlqEsu = {
+            "id" = "MHmlqEsu";
+            "file" = "fancytrinkets-fabric-26.3-6.0.1-fabric.jar";
+            "hash" = "sha512-upmDRXkY19G/QhFoaPOup7m9ohFghe8DrQ6i3/JYIuIylI8m+b5XrhFFqqjb7e2ZI4YMnrwW0kTgC/ck3wqP+g==";
+        };
+        _kzGiE2ZD = {
+            "id" = "kzGiE2ZD";
+            "file" = "fancytrinkets-26.1.2-4.5.0.jar";
+            "hash" = "sha512-IYOEzCw0AWkJRELJOpQWpMygfMHPpQ8yTi/lu1VU6gZmuhBpBrLvbFBIM1GJ1PmdTNvtj2aA7cpktVaA92tEPw==";
+        };
+        _P4Qbtt37 = {
+            "id" = "P4Qbtt37";
+            "file" = "fancytrinkets-fabric-26.1.2-4.5.0-fabric.jar";
+            "hash" = "sha512-ZQVPi9xZqn7Oeqvt7fDJpVqD/oR23RSoKnD4kQoGFPlLjV96tn+QPSn0la9GiMd0vQ1S29TZs3XADf5vNAvZjg==";
+        };
     in {
         "RIRFmVDX" = _RIRFmVDX;
         "wDVY99Va" = _wDVY99Va;
@@ -152,16 +192,26 @@ let
         "lEvLwvts" = _lEvLwvts;
         "xkdMxeSJ" = _xkdMxeSJ;
         "qu8gMVJe" = _qu8gMVJe;
+        "ArYRD5jp" = _ArYRD5jp;
+        "kx44lNOP" = _kx44lNOP;
+        "GLS4i0Cy" = _GLS4i0Cy;
+        "zutrPqRX" = _zutrPqRX;
+        "sJkesa5i" = _sJkesa5i;
+        "MHmlqEsu" = _MHmlqEsu;
+        "kzGiE2ZD" = _kzGiE2ZD;
+        "P4Qbtt37" = _P4Qbtt37;
         "forge-1.18.2" = _u6jeV1TS;
         "forge-1.19.2" = _dL9lH0Nk;
         "forge-1.19.3" = _dL9lH0Nk;
         "forge-1.19.4" = _dL9lH0Nk;
-        "forge-1.20.1" = _kOuy1d86;
-        "neoforge-1.21.1" = _gRZumyq6;
-        "neoforge-26.2" = _YkBWk4gU;
-        "neoforge-26.3" = _xkdMxeSJ;
-        "fabric-26.2" = _lEvLwvts;
-        "fabric-26.3" = _qu8gMVJe;
+        "forge-1.20.1" = _ArYRD5jp;
+        "neoforge-1.21.1" = _kx44lNOP;
+        "neoforge-26.2" = _GLS4i0Cy;
+        "neoforge-26.3" = _sJkesa5i;
+        "neoforge-26.1.2" = _kzGiE2ZD;
+        "fabric-26.2" = _zutrPqRX;
+        "fabric-26.3" = _MHmlqEsu;
+        "fabric-26.1.2" = _P4Qbtt37;
         "pkg-1.18-1.0.0" = _RIRFmVDX;
         "pkg-1.19-2.0.0" = _wDVY99Va;
         "pkg-1.19-2.0.1" = _2Ip4flLR;
@@ -186,7 +236,15 @@ let
         "pkg-26.2-5.0.0-fabric" = _lEvLwvts;
         "pkg-26.3-6.0.0" = _xkdMxeSJ;
         "pkg-26.3-6.0.0-fabric" = _qu8gMVJe;
-        "default" = _qu8gMVJe;
+        "pkg-1.20-3.0.7" = _ArYRD5jp;
+        "pkg-1.21-4.0.2" = _kx44lNOP;
+        "pkg-26.2-5.0.1" = _GLS4i0Cy;
+        "pkg-26.2-5.0.1-fabric" = _zutrPqRX;
+        "pkg-26.3-6.0.1" = _sJkesa5i;
+        "pkg-26.3-6.0.1-fabric" = _MHmlqEsu;
+        "pkg-26.1.2-4.5.0" = _kzGiE2ZD;
+        "pkg-26.1.2-4.5.0-fabric" = _P4Qbtt37;
+        "default" = _P4Qbtt37;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancy-trinkets";

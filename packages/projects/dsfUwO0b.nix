@@ -131,6 +131,11 @@ let
             "file" = "CapeRandomizer-5.3+26.3.jar";
             "hash" = "sha512-tzBreW9mSDjaHS4uPz8KlD6Mwuev0kng1Un6PkORi4w2C8d4M1zMsuy0MOvfYp8lnymtEWXWagL/Xx3z/hoi5w==";
         };
+        _NU2V4u7K = {
+            "id" = "NU2V4u7K";
+            "file" = "CapeRandomizer-5.4+26.4.jar";
+            "hash" = "sha512-EaTTVOntqH5BAVKE4RcUZUGv/qi+KD3pp7fltrwicxP+Rlktncs9iXBeTYgiT7BosVfnmKM2j8AOKrJQ61fcAA==";
+        };
     in {
         "KxfYPVdN" = _KxfYPVdN;
         "51qiZEVF" = _51qiZEVF;
@@ -158,6 +163,7 @@ let
         "iQBG2teG" = _iQBG2teG;
         "aQTVACI8" = _aQTVACI8;
         "10W4JAyA" = _10W4JAyA;
+        "NU2V4u7K" = _NU2V4u7K;
         "fabric-1.21.3" = _Zk6ANqf4;
         "fabric-1.21.4" = _nl27x1SL;
         "fabric-1.21.5" = _fxzUCaGW;
@@ -172,6 +178,7 @@ let
         "fabric-26.1.2" = _3H8ta3DZ;
         "fabric-26.2" = _aQTVACI8;
         "fabric-26.3" = _10W4JAyA;
+        "fabric-26.4" = _NU2V4u7K;
         "pkg-1.1-1.21.3" = _KxfYPVdN;
         "pkg-1.1-1.21.4" = _51qiZEVF;
         "pkg-1.1-1.21.5" = _u2E9nVIM;
@@ -198,7 +205,8 @@ let
         "pkg-5.1+26.2" = _iQBG2teG;
         "pkg-5.2+26.2" = _aQTVACI8;
         "pkg-5.3+26.3" = _10W4JAyA;
-        "default" = _10W4JAyA;
+        "pkg-5.4+26.4" = _NU2V4u7K;
+        "default" = _NU2V4u7K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cape-randomizer";

@@ -111,6 +111,11 @@ let
             "file" = "christmas-chests-all-year-1.2.3-mc26.3.zip";
             "hash" = "sha512-PPXRTGcmRgPdRHgJWw3Ujo7OH+ReIF2fq500L8VnM/JAu2zweJvkgt2xm/UxSJ/Bv/JPntlx39egXkq4D1uGUA==";
         };
+        _7t2TlLTi = {
+            "id" = "7t2TlLTi";
+            "file" = "christmas-chests-all-year-1.2.3-mc26.4.zip";
+            "hash" = "sha512-+lwoJF31I5yqUN9qQd3OguY2rdpaRk5kTk/bK+OCOmRnKtKJ+YwwExecb2EEcEoPmcQm3wL4fuW76O7Dp2tznA==";
+        };
     in {
         "nJEGqPIm" = _nJEGqPIm;
         "SCVTI6iY" = _SCVTI6iY;
@@ -134,6 +139,7 @@ let
         "l1GKXrLq" = _l1GKXrLq;
         "RoTFTdxl" = _RoTFTdxl;
         "5GOZptVj" = _5GOZptVj;
+        "7t2TlLTi" = _7t2TlLTi;
         "minecraft-1.19" = _nJEGqPIm;
         "minecraft-1.19.1" = _nJEGqPIm;
         "minecraft-1.19.2" = _nJEGqPIm;
@@ -169,6 +175,7 @@ let
         "minecraft-26.1.2" = _JLy5TVKh;
         "minecraft-26.2" = _l1GKXrLq;
         "minecraft-26.3" = _5GOZptVj;
+        "minecraft-26.4" = _7t2TlLTi;
         "pkg-9" = _nJEGqPIm;
         "pkg-12" = _SCVTI6iY;
         "pkg-11" = _br2lgWNv;
@@ -190,8 +197,8 @@ let
         "pkg-84.0-alpha-25.03.26" = _JLy5TVKh;
         "pkg-88.0-alpha-18.06.26" = _l1GKXrLq;
         "pkg-1.1.2" = _RoTFTdxl;
-        "pkg-1.2.3" = _5GOZptVj;
-        "default" = _5GOZptVj;
+        "pkg-1.2.3" = _7t2TlLTi;
+        "default" = _7t2TlLTi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "christmas-chests-all-year";

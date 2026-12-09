@@ -131,6 +131,36 @@ let
             "file" = "Settlement Roads v3.0.0-beta.1-26.1.2-neoforge.jar";
             "hash" = "sha512-Uy7MhVggsN2Mq/KgCoW9SiAqjxYTnTa66L/5XDOCuKcPoPh0D2pQ7c9ukd1nMfQ7xldwvr5IzFdRXY0YEfesbw==";
         };
+        _OoAyp5SF = {
+            "id" = "OoAyp5SF";
+            "file" = "Settlement Roads v3.1.0-beta.1-26.3-fabric.jar";
+            "hash" = "sha512-LCeLhKJi92aQt2eoKDqszGsezjp+Lhg7dhnrY5oFUOzi0PzESas96rHtbSek0eNStZihM4rsjbmwP+zq3GWKVg==";
+        };
+        _YGKbYDsY = {
+            "id" = "YGKbYDsY";
+            "file" = "Settlement Roads v3.1.0-beta.1-26.3-neoforge.jar";
+            "hash" = "sha512-B3bLP0/F3Y/9F4DyecuLaSJbn/on/T0PRHi093xwGqSZxH9y2ZVRMCb2mapni5gvMFzJSXQPAwpcYu/hdwAXSw==";
+        };
+        _u7OLSWhn = {
+            "id" = "u7OLSWhn";
+            "file" = "Settlement Roads v3.1.0-beta.1-1.21.1-fabric.jar";
+            "hash" = "sha512-D19EIFmvszMfzYVgDNBWNKBnFxcBK1RLdwDYv2as/ioHTzvQOixgCTVp/RTY8DjYWsUUlnM0dnhyFAd9g2Mplw==";
+        };
+        _3lqkekM5 = {
+            "id" = "3lqkekM5";
+            "file" = "Settlement Roads v3.1.0-beta.1-1.21.1-neoforge.jar";
+            "hash" = "sha512-Fvcz4uOxjAfQRf8jM38wne2xTlZhxo4GjnB4xILc27TG9AEFNiORS6XK+dwXvmUkAkbKmJhh3Vw00JP+hs8Uvg==";
+        };
+        _tqUyn4Ye = {
+            "id" = "tqUyn4Ye";
+            "file" = "Settlement Roads v3.1.0-beta.1-1.20.1-fabric.jar";
+            "hash" = "sha512-bh1MuAjgL9I7q4lZoAs73w8UZg7LMVhUF3xtp11zAkNlv1PVWNWzxqAAc28mHRO0xjQqR4Co1XSWHvRgAzAaxA==";
+        };
+        _PXCsrJh6 = {
+            "id" = "PXCsrJh6";
+            "file" = "Settlement Roads v3.1.0-beta.1-1.20.1-forge.jar";
+            "hash" = "sha512-z2/KKt2YhIzOE4GKvcz7nBMCgeIA+qiuqIAYzAgaeipYn+Ob2qwPsboisSZY0YP54Cq3NKu6c4VIgb7tpZMj7w==";
+        };
     in {
         "3so9zqMX" = _3so9zqMX;
         "1ZzLxH2n" = _1ZzLxH2n;
@@ -158,17 +188,25 @@ let
         "L8uUmnZn" = _L8uUmnZn;
         "3fFKC1V3" = _3fFKC1V3;
         "iq5ERsmO" = _iq5ERsmO;
+        "OoAyp5SF" = _OoAyp5SF;
+        "YGKbYDsY" = _YGKbYDsY;
+        "u7OLSWhn" = _u7OLSWhn;
+        "3lqkekM5" = _3lqkekM5;
+        "tqUyn4Ye" = _tqUyn4Ye;
+        "PXCsrJh6" = _PXCsrJh6;
         "fabric-1.21.3" = _1ZzLxH2n;
-        "fabric-1.21.1" = _8yhAuxxD;
-        "fabric-1.20.1" = _75PRg4QH;
+        "fabric-1.21.1" = _u7OLSWhn;
+        "fabric-1.20.1" = _tqUyn4Ye;
         "fabric-1.21.4" = _R5qlwTB0;
         "fabric-1.21.5" = _oW7JBdfc;
         "fabric-1.21.9" = _L8uUmnZn;
         "fabric-1.21.10" = _L8uUmnZn;
         "fabric-26.1.2" = _3fFKC1V3;
-        "neoforge-1.21.1" = _EZ7uL9fO;
+        "fabric-26.3" = _OoAyp5SF;
+        "neoforge-1.21.1" = _3lqkekM5;
         "neoforge-26.1.2" = _iq5ERsmO;
-        "forge-1.20.1" = _xlp35kjA;
+        "neoforge-26.3" = _YGKbYDsY;
+        "forge-1.20.1" = _PXCsrJh6;
         "pkg-0.1.0" = _3so9zqMX;
         "pkg-0.2.0" = _bgMpBC1u;
         "pkg-0.2.1" = _g9WWWsTS;
@@ -179,7 +217,8 @@ let
         "pkg-2.0.1" = _EZ7uL9fO;
         "pkg-2.1.1" = _L8uUmnZn;
         "pkg-3.0.0-beta.1" = _iq5ERsmO;
-        "default" = _iq5ERsmO;
+        "pkg-3.1.0-beta.1" = _PXCsrJh6;
+        "default" = _PXCsrJh6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "countereds-settlement-roads";

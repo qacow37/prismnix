@@ -311,6 +311,16 @@ let
             "file" = "mobstacker-fabric-1.21.1-1.26.10.2.jar";
             "hash" = "sha512-ZuOa3/MeyJvMG7/M81l7xWftdnJBWnZvV/HY9o+nskGEUVgekZJAOwz6s8ueAOHf7SowOo0lkXS94RKYxC8Kfw==";
         };
+        _gn46klHN = {
+            "id" = "gn46klHN";
+            "file" = "mobstacker-neoforge-26.4-1.26.10.1.jar";
+            "hash" = "sha512-2Z7wyFZAbkayAAEJmJ97UmPNSdW/8xvyKnQiURuC2EQusME7iw5FilDzABZwI/apQhnC1nlkBmXL3zyEBlysXw==";
+        };
+        _Ncu5hlmd = {
+            "id" = "Ncu5hlmd";
+            "file" = "mobstacker-fabric-26.4-1.26.10.1.jar";
+            "hash" = "sha512-mB8n7omQEDhX/KsocDOzuu6/TZqgOc1E9SqAGyDaVNqsXUFosLVc8sgYLXAUNjKQi60sHtoUdhTVH9B7AjTbbQ==";
+        };
     in {
         "TCr5cR1U" = _TCr5cR1U;
         "nfwm5q1L" = _nfwm5q1L;
@@ -374,6 +384,8 @@ let
         "KTugloUT" = _KTugloUT;
         "K3Lqk7IC" = _K3Lqk7IC;
         "HtiCuw0j" = _HtiCuw0j;
+        "gn46klHN" = _gn46klHN;
+        "Ncu5hlmd" = _Ncu5hlmd;
         "forge-1.20.1" = _AlzsPNfB;
         "forge-1.20.2" = _AlzsPNfB;
         "forge-1.20.3" = _AlzsPNfB;
@@ -409,6 +421,7 @@ let
         "fabric-26.1.2" = _qtQzT2aB;
         "fabric-26.3" = _WTqKbZaB;
         "fabric-26.4-snapshot-4" = _KTugloUT;
+        "fabric-26.4" = _Ncu5hlmd;
         "quilt-1.20.1" = _o5JSgRmy;
         "quilt-1.20.2" = _o5JSgRmy;
         "quilt-1.20.3" = _o5JSgRmy;
@@ -440,6 +453,7 @@ let
         "quilt-26.1.2" = _qtQzT2aB;
         "quilt-26.3" = _WTqKbZaB;
         "quilt-26.4-snapshot-4" = _KTugloUT;
+        "quilt-26.4" = _Ncu5hlmd;
         "neoforge-1.21" = _kfjqyAD2;
         "neoforge-1.21.1-rc1" = _7EhjX9eN;
         "neoforge-1.21.1" = _K3Lqk7IC;
@@ -466,6 +480,7 @@ let
         "neoforge-1.21.5" = _dwmn1hI1;
         "neoforge-26.1.2" = _8elaXTtO;
         "neoforge-26.3" = _La5INMMP;
+        "neoforge-26.4" = _gn46klHN;
         "pkg-1.0.4" = _gZrXPEgk;
         "pkg-1.0.5" = _sqdPlgDd;
         "pkg-1.0.5b" = _7qLt5iz8;
@@ -480,9 +495,9 @@ let
         "pkg-1.0.13" = _YAMscxwS;
         "pkg-1.0.14" = _dvHWWJpQ;
         "pkg-1.0.14b" = _vvVXs6u9;
-        "pkg-1.26.10.1" = _KTugloUT;
+        "pkg-1.26.10.1" = _Ncu5hlmd;
         "pkg-1.26.10.2" = _HtiCuw0j;
-        "default" = _HtiCuw0j;
+        "default" = _Ncu5hlmd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mobstacker";

@@ -316,6 +316,11 @@ let
             "file" = "pneumonocore-1.3.1+26.3+A.jar";
             "hash" = "sha512-xZdIr7V6sk/7Z3++FBgM3W5TDgPBxRR355lHRovvVBMTeC5x7rbTOtEEAKEh0HF0PNd5RPxaKQW3ZHU2mS+z+Q==";
         };
+        _971gFPB9 = {
+            "id" = "971gFPB9";
+            "file" = "pneumonocore-1.3.1+26.4+A.jar";
+            "hash" = "sha512-Bf1MapeCT2bOa531dJbBGBaiTUnvpWlrtkk8tOhR5kta6HxKPFeIkrGlC15AePivZQovWUxiPJUhctHsSwRw2Q==";
+        };
     in {
         "2Rl7TeYQ" = _2Rl7TeYQ;
         "910c0Onr" = _910c0Onr;
@@ -380,6 +385,7 @@ let
         "7W6vppKP" = _7W6vppKP;
         "904miTgt" = _904miTgt;
         "H7W3119C" = _H7W3119C;
+        "971gFPB9" = _971gFPB9;
         "fabric-1.20.2" = _emVv1hOt;
         "fabric-1.20" = _qC8Hb6tU;
         "fabric-1.20.1" = _qC8Hb6tU;
@@ -404,6 +410,7 @@ let
         "fabric-26.1.2" = _7W6vppKP;
         "fabric-26.2" = _904miTgt;
         "fabric-26.3" = _H7W3119C;
+        "fabric-26.4" = _971gFPB9;
         "quilt-1.20.2" = _emVv1hOt;
         "quilt-1.20" = _qC8Hb6tU;
         "quilt-1.20.1" = _qC8Hb6tU;
@@ -428,6 +435,7 @@ let
         "quilt-26.1.2" = _7W6vppKP;
         "quilt-26.2" = _904miTgt;
         "quilt-26.3" = _H7W3119C;
+        "quilt-26.4" = _971gFPB9;
         "pkg-1.0.5" = _2Rl7TeYQ;
         "pkg-1.0.7" = _910c0Onr;
         "pkg-1.0.8" = _BXpPjEXg;
@@ -491,7 +499,8 @@ let
         "pkg-1.3.1+26.1+A" = _7W6vppKP;
         "pkg-1.3.1+26.2+A" = _904miTgt;
         "pkg-1.3.1+26.3+A" = _H7W3119C;
-        "default" = _H7W3119C;
+        "pkg-1.3.1+26.4+A" = _971gFPB9;
+        "default" = _971gFPB9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pneumono_core";

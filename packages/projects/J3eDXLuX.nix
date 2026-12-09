@@ -151,6 +151,11 @@ let
             "file" = "mmodding_library-0.9.2-alpha+26.3.jar";
             "hash" = "sha512-spoDgtmgney/GQGvBxMWfuq52YR7TtG9qD6jmjmzshskofW3psXBUpg4V7wJdxxx4++8wBX6YBGJFGOzElHHEQ==";
         };
+        _ofZjEdZE = {
+            "id" = "ofZjEdZE";
+            "file" = "mmodding_library-0.9.3-alpha+26.3.jar";
+            "hash" = "sha512-g+ZovLBUzPbTsijivdpdLqG5I0SVhToRMPeATi5o9S3f68ThbSS1LvhJkL6yB+NrFu8bqA8tdsoSaRU9yfAfNA==";
+        };
     in {
         "bTpHy6iV" = _bTpHy6iV;
         "ZDSCv3j1" = _ZDSCv3j1;
@@ -182,19 +187,20 @@ let
         "9wXqRAVN" = _9wXqRAVN;
         "E0ei57Uo" = _E0ei57Uo;
         "Vl5N5y0C" = _Vl5N5y0C;
+        "ofZjEdZE" = _ofZjEdZE;
         "quilt-1.18.2" = _bTpHy6iV;
         "quilt-1.19.2" = _RaFilXOs;
         "quilt-26.1" = _2D3uPzla;
         "quilt-26.1.1" = _2D3uPzla;
         "quilt-26.1.2" = _2D3uPzla;
         "quilt-26.2" = _igpDbZ1I;
-        "quilt-26.3" = _Vl5N5y0C;
+        "quilt-26.3" = _ofZjEdZE;
         "fabric-1.19.2" = _RaFilXOs;
         "fabric-26.1" = _2D3uPzla;
         "fabric-26.1.1" = _2D3uPzla;
         "fabric-26.1.2" = _2D3uPzla;
         "fabric-26.2" = _igpDbZ1I;
-        "fabric-26.3" = _Vl5N5y0C;
+        "fabric-26.3" = _ofZjEdZE;
         "pkg-0.0.1-alpha" = _bTpHy6iV;
         "pkg-0.0.2-alpha" = _ZDSCv3j1;
         "pkg-0.0.3-alpha" = _RaFilXOs;
@@ -225,7 +231,8 @@ let
         "pkg-0.9.0-alpha+26.3" = _9wXqRAVN;
         "pkg-0.9.1-alpha+26.3" = _E0ei57Uo;
         "pkg-0.9.2-alpha+26.3" = _Vl5N5y0C;
-        "default" = _Vl5N5y0C;
+        "pkg-0.9.3-alpha+26.3" = _ofZjEdZE;
+        "default" = _ofZjEdZE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mmodding-library";

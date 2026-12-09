@@ -21,11 +21,17 @@ let
             "file" = "SPBR-DisableGlowingEye.zip";
             "hash" = "sha512-uLnf1db4Rr2w+TphiohoziiNjFCmpqQ0UzFBm2ASG1ji1xutZmB/oZZJAlfnmJUbds49tfml/fghvfOx5huKaA==";
         };
+        _U3iYlp7J = {
+            "id" = "U3iYlp7J";
+            "file" = "SPBR-DisableGlowingEye.zip";
+            "hash" = "sha512-V5QHBvLASiTdvnnRhjQf/fAxysL2Yry4MWtiAOtd5JtOHDIonzooWVRcospWytSHTPqNG2qVNoiWf9zmznCu5Q==";
+        };
     in {
         "EioY0cNj" = _EioY0cNj;
         "FX9mFvyH" = _FX9mFvyH;
         "aJkgwk8t" = _aJkgwk8t;
         "CUTQkcU6" = _CUTQkcU6;
+        "U3iYlp7J" = _U3iYlp7J;
         "minecraft-1.14" = _FX9mFvyH;
         "minecraft-1.14.1" = _FX9mFvyH;
         "minecraft-1.14.2" = _FX9mFvyH;
@@ -62,18 +68,20 @@ let
         "minecraft-1.21.2" = _FX9mFvyH;
         "minecraft-1.21.3" = _FX9mFvyH;
         "minecraft-1.21.4" = _FX9mFvyH;
-        "minecraft-1.21.9" = _CUTQkcU6;
-        "minecraft-1.21.10" = _CUTQkcU6;
-        "minecraft-1.21.11" = _CUTQkcU6;
-        "minecraft-26.1" = _CUTQkcU6;
-        "minecraft-26.1.1" = _CUTQkcU6;
-        "minecraft-26.1.2" = _CUTQkcU6;
-        "minecraft-26.2" = _CUTQkcU6;
+        "minecraft-1.21.9" = _U3iYlp7J;
+        "minecraft-1.21.10" = _U3iYlp7J;
+        "minecraft-1.21.11" = _U3iYlp7J;
+        "minecraft-26.1" = _U3iYlp7J;
+        "minecraft-26.1.1" = _U3iYlp7J;
+        "minecraft-26.1.2" = _U3iYlp7J;
+        "minecraft-26.2" = _U3iYlp7J;
+        "minecraft-26.3" = _U3iYlp7J;
         "pkg-1" = _EioY0cNj;
         "pkg-2" = _FX9mFvyH;
         "pkg-3" = _aJkgwk8t;
         "pkg-4" = _CUTQkcU6;
-        "default" = _CUTQkcU6;
+        "pkg-5" = _U3iYlp7J;
+        "default" = _U3iYlp7J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spbr-disableglowingeye";

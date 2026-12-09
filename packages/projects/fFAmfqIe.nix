@@ -131,6 +131,11 @@ let
             "file" = "mixenergy-2.0.0+26.1.2-neoforge.jar";
             "hash" = "sha512-1XvRYS1ZaxF2oION8H+LCWSadG3AJyvIKWzlxwlgtzs+3LtaEXRKmHFj/OyJaNahf6YEaT+sRrV6K/AKo5SOAg==";
         };
+        _iyxkuVOy = {
+            "id" = "iyxkuVOy";
+            "file" = "mixenergy-2.0.0+26.3-neoforge.jar";
+            "hash" = "sha512-e6ZPWtjrGh4RbCbnAmF6XL3AnHhMmHNpbaNK6DoF0u7ctV8wisgUDoIGv0ImOEMeSVbTHptCZQV1SlhoTA6VPg==";
+        };
     in {
         "pSL9gcu2" = _pSL9gcu2;
         "vylsWjIY" = _vylsWjIY;
@@ -158,6 +163,7 @@ let
         "90VcnbCx" = _90VcnbCx;
         "5GsxMH7t" = _5GsxMH7t;
         "qKcd63H8" = _qKcd63H8;
+        "iyxkuVOy" = _iyxkuVOy;
         "forge-1.20.1" = _oS9vh5Oo;
         "forge-1.20.2" = _1ggVLcKu;
         "forge-1.20.3" = _iGYIf1gu;
@@ -180,6 +186,7 @@ let
         "neoforge-26.1" = _5GsxMH7t;
         "neoforge-26.1.1" = _5GsxMH7t;
         "neoforge-26.1.2" = _qKcd63H8;
+        "neoforge-26.3" = _iyxkuVOy;
         "pkg-1.0.0" = _pSL9gcu2;
         "pkg-1.1.0" = _vylsWjIY;
         "pkg-1.2.0" = _2nANQZpx;
@@ -191,8 +198,8 @@ let
         "pkg-1.4.5" = _JFJSMQuc;
         "pkg-1.4.6" = _98y0nzaX;
         "pkg-1.4.7" = _UTfCukGA;
-        "pkg-2.0.0" = _qKcd63H8;
-        "default" = _qKcd63H8;
+        "pkg-2.0.0" = _iyxkuVOy;
+        "default" = _iyxkuVOy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mix-energy";

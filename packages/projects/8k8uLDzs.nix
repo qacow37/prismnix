@@ -51,6 +51,11 @@ let
             "file" = "cavesnotcliffs-2.0.7.jar";
             "hash" = "sha512-qQmb83usIHAEiSqtHkr+91vqBR5Ug+KAHc9RuGnJLBKTOArEFLieCac+grapQma+PCTEdyaa9GHwmDE4/OWEMQ==";
         };
+        _l3jGRyK9 = {
+            "id" = "l3jGRyK9";
+            "file" = "cavesnotcliffs-2.0.8.jar";
+            "hash" = "sha512-BxWAbuqAyLAIjnhcoIWz5JQ/H+XyT2di8sGPaBk4QpdaxvYEKhx3Ok13TjilMW/AVUUZLgnUbZ7Ta1JMqraWWw==";
+        };
     in {
         "NGRM6ypB" = _NGRM6ypB;
         "RJCe77u0" = _RJCe77u0;
@@ -62,7 +67,8 @@ let
         "E6nIvhGj" = _E6nIvhGj;
         "avCIRNLz" = _avCIRNLz;
         "AfBzeII4" = _AfBzeII4;
-        "forge-1.12.2" = _AfBzeII4;
+        "l3jGRyK9" = _l3jGRyK9;
+        "forge-1.12.2" = _l3jGRyK9;
         "pkg-0.0.1" = _NGRM6ypB;
         "pkg-1.5.0" = _RJCe77u0;
         "pkg-2.0.0" = _WnCJkruP;
@@ -73,7 +79,8 @@ let
         "pkg-2.0.5" = _E6nIvhGj;
         "pkg-2.0.6" = _avCIRNLz;
         "pkg-2.0.7" = _AfBzeII4;
-        "default" = _AfBzeII4;
+        "pkg-2.0.8" = _l3jGRyK9;
+        "default" = _l3jGRyK9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "caves-not-cliffs-backported";

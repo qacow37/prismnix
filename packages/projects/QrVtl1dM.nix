@@ -206,6 +206,16 @@ let
             "file" = "nice-mob-variants-2.7.jar";
             "hash" = "sha512-VGx5w+k4Mju/sL75ppIC7KwvuEaSNsGp/zykXeT0IiZ4x52g4IYbO7hYCoNuu+4C9dMRv748jzkNs7CCe3U9pg==";
         };
+        _ZhFBF7Lc = {
+            "id" = "ZhFBF7Lc";
+            "file" = "nice_mob_variants_2.8.zip";
+            "hash" = "sha512-0ZTp9G2Uw5U/dqD0NC/je7SnoroSxIVORwYXvkGg7F1Oa6FnsbJWSoNpAaiaGk+v11rHDPR8GWRj7GddrGBPZA==";
+        };
+        _QSfoxwIj = {
+            "id" = "QSfoxwIj";
+            "file" = "nice-mob-variants-2.8.jar";
+            "hash" = "sha512-VvYRccfEUmTdwUU0Kgm4UDzB6EcdM5wsfbdlTIMv/OWrY1mvpb1iIQMZ67lTcuxI4vVGwf3jmDPownXMXW6XNg==";
+        };
     in {
         "MD4YmVxJ" = _MD4YmVxJ;
         "pdlhRABo" = _pdlhRABo;
@@ -248,6 +258,8 @@ let
         "GVHj4nFA" = _GVHj4nFA;
         "iqe0r3Kz" = _iqe0r3Kz;
         "zQPkt5gV" = _zQPkt5gV;
+        "ZhFBF7Lc" = _ZhFBF7Lc;
+        "QSfoxwIj" = _QSfoxwIj;
         "datapack-1.21.5" = _MD4YmVxJ;
         "datapack-1.21.6" = _MD4YmVxJ;
         "datapack-1.21.7" = _MD4YmVxJ;
@@ -261,6 +273,7 @@ let
         "datapack-26.1.2" = _Rribi9U8;
         "datapack-26.2" = _ckYgws2M;
         "datapack-26.3" = _iqe0r3Kz;
+        "datapack-26.4" = _ZhFBF7Lc;
         "fabric-1.21.5" = _pdlhRABo;
         "fabric-1.21.6" = _pdlhRABo;
         "fabric-1.21.7" = _pdlhRABo;
@@ -273,6 +286,7 @@ let
         "fabric-26.1.2" = _Xc2qqCRg;
         "fabric-26.2" = _Q1EmkaUk;
         "fabric-26.3" = _zQPkt5gV;
+        "fabric-26.4" = _QSfoxwIj;
         "forge-1.21.5" = _pdlhRABo;
         "forge-1.21.6" = _pdlhRABo;
         "forge-1.21.7" = _pdlhRABo;
@@ -285,6 +299,7 @@ let
         "forge-26.1.2" = _Xc2qqCRg;
         "forge-26.2" = _Q1EmkaUk;
         "forge-26.3" = _zQPkt5gV;
+        "forge-26.4" = _QSfoxwIj;
         "neoforge-1.21.5" = _pdlhRABo;
         "neoforge-1.21.6" = _pdlhRABo;
         "neoforge-1.21.7" = _pdlhRABo;
@@ -297,6 +312,7 @@ let
         "neoforge-26.1.2" = _Xc2qqCRg;
         "neoforge-26.2" = _Q1EmkaUk;
         "neoforge-26.3" = _zQPkt5gV;
+        "neoforge-26.4" = _QSfoxwIj;
         "quilt-1.21.5" = _pdlhRABo;
         "quilt-1.21.6" = _pdlhRABo;
         "quilt-1.21.7" = _pdlhRABo;
@@ -309,6 +325,7 @@ let
         "quilt-26.1.2" = _Xc2qqCRg;
         "quilt-26.2" = _Q1EmkaUk;
         "quilt-26.3" = _zQPkt5gV;
+        "quilt-26.4" = _QSfoxwIj;
         "pkg-1.0" = _LMHXun1i;
         "pkg-1.0+mod" = _EQtSIcya;
         "pkg-1.1" = _W5saMom6;
@@ -343,7 +360,9 @@ let
         "pkg-2.6-mod" = _GVHj4nFA;
         "pkg-2.7" = _iqe0r3Kz;
         "pkg-2.7-mod" = _zQPkt5gV;
-        "default" = _zQPkt5gV;
+        "pkg-2.8" = _ZhFBF7Lc;
+        "pkg-2.8-mod" = _QSfoxwIj;
+        "default" = _QSfoxwIj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nice-mob-variants";

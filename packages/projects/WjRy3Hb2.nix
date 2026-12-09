@@ -321,6 +321,16 @@ let
             "file" = "benched-1.2.2-forge-mc26.3.jar";
             "hash" = "sha512-GtlX5QW/qITUsNKLKhGKYHvLnW7P3xOKKltktpQWaYWhzoSeD0SGeY+Z8hxuRKm252OGWOQPgbzmOeLvjOK/VQ==";
         };
+        _9b791i8M = {
+            "id" = "9b791i8M";
+            "file" = "benched-1.2.2-fabric-mc26.4.jar";
+            "hash" = "sha512-K7iYjYL2nmmrCDeMWhgNKf5BalxK7WijW/9GFJ7wAYNEF3ku7tOv9w42wN+bt48g+Y8+WDSAq2qtCkeNOQ954w==";
+        };
+        _oniXZ9eA = {
+            "id" = "oniXZ9eA";
+            "file" = "benched-1.2.2-neoforge-mc26.4.jar";
+            "hash" = "sha512-pdiQxN0gBWcx9YJkCiJLrC+PH2+yjjvk0xCQDxBe9vlHELgBu0fjd9K5E32WJQ/ulBt77ARMQ9VnPMFxOxbkXA==";
+        };
     in {
         "wRkyeTGp" = _wRkyeTGp;
         "RGTgVTvB" = _RGTgVTvB;
@@ -386,6 +396,8 @@ let
         "yYTTDhtC" = _yYTTDhtC;
         "Cd5MESXU" = _Cd5MESXU;
         "cjf2pbyC" = _cjf2pbyC;
+        "9b791i8M" = _9b791i8M;
+        "oniXZ9eA" = _oniXZ9eA;
         "forge-1.12" = _o5BglVFl;
         "forge-1.12.1" = _o5BglVFl;
         "forge-1.12.2" = _o5BglVFl;
@@ -487,6 +499,7 @@ let
         "neoforge-26.1.2" = _BHIVIcNx;
         "neoforge-26.2" = _5Ug9sv73;
         "neoforge-26.3" = _Cd5MESXU;
+        "neoforge-26.4" = _oniXZ9eA;
         "fabric-1.18" = _FRV36xLp;
         "fabric-1.18.1" = _FRV36xLp;
         "fabric-1.18.2" = _FRV36xLp;
@@ -516,6 +529,7 @@ let
         "fabric-26.1.2" = _GfYRjNcT;
         "fabric-26.2" = _T8YTg0g8;
         "fabric-26.3" = _yYTTDhtC;
+        "fabric-26.4" = _9b791i8M;
         "quilt-1.18" = _FRV36xLp;
         "quilt-1.18.1" = _FRV36xLp;
         "quilt-1.18.2" = _FRV36xLp;
@@ -545,6 +559,7 @@ let
         "quilt-26.1.2" = _GfYRjNcT;
         "quilt-26.2" = _T8YTg0g8;
         "quilt-26.3" = _yYTTDhtC;
+        "quilt-26.4" = _9b791i8M;
         "pkg-1.2.1-forge-mc1.12" = _wRkyeTGp;
         "pkg-1.2.1-forge-mc1.14" = _RGTgVTvB;
         "pkg-1.2.1-forge-mc1.15" = _N6eWVaPW;
@@ -609,7 +624,9 @@ let
         "pkg-1.2.2-fabric-mc26.3" = _yYTTDhtC;
         "pkg-1.2.2-neoforge-mc26.3" = _Cd5MESXU;
         "pkg-1.2.2-forge-mc26.3" = _cjf2pbyC;
-        "default" = _cjf2pbyC;
+        "pkg-1.2.2-fabric-mc26.4" = _9b791i8M;
+        "pkg-1.2.2-neoforge-mc26.4" = _oniXZ9eA;
+        "default" = _oniXZ9eA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "benched";

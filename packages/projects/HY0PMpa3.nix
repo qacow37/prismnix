@@ -91,6 +91,26 @@ let
             "file" = "AutochefsDelight-mc26.1-Fabric-26.1.0.jar";
             "hash" = "sha512-721BgJl7Z6owxZsBp4b8iMFUTp1Xc4zaxLBBC6pknRalvB5ssX7em9upxA0eEWr9oo0Gb9xto+nkFtwxwSDsaA==";
         };
+        _Oji4gtDw = {
+            "id" = "Oji4gtDw";
+            "file" = "AutochefsDelight-mc26.1-Fabric-26.1.1.jar";
+            "hash" = "sha512-CvB0Z7BrZkOjv9ukmwAETW8lrPN7L/8XdHlwbKPd1skdHHcdiBXk4G1TCWhwkbGiD89Ycei+SY1UauNvSV3JjQ==";
+        };
+        _eLeQAsmS = {
+            "id" = "eLeQAsmS";
+            "file" = "AutochefsDelight-1.21.1-NeoForge-2.1.0.jar";
+            "hash" = "sha512-UwjvIcIfUS1N8clFBN2RHoFQhN32myZi6vUZ/prqIJ8c4OAj+sBA7AKiusRUh8wMzlUPtclC5n3pmaOJGpDYqQ==";
+        };
+        _sZyVqS7M = {
+            "id" = "sZyVqS7M";
+            "file" = "AutochefsDelight-1.21.1-NeoForge-2.1.1.jar";
+            "hash" = "sha512-q9uC9YGXILqcO7QVoQDTkmjvX40FkPyI2qEnOgiKKaG2xc6zET8KXfrSXqXGL4xLdIiiTHSVD71G8Oto12OXgw==";
+        };
+        _PfeHm0Hd = {
+            "id" = "PfeHm0Hd";
+            "file" = "AutochefsDelight-1.21.1-Fabric-2.1.2.jar";
+            "hash" = "sha512-p0b0USZucBlDR4qrv0Iybu8exbb41iEKhGWbTdtaC93+mIm+46JtB805xPepw7gcT0XHjEd6e4zbWMCL8hBDVg==";
+        };
     in {
         "6S95fhW1" = _6S95fhW1;
         "KtYRdZl9" = _KtYRdZl9;
@@ -110,23 +130,27 @@ let
         "ENpbCFK1" = _ENpbCFK1;
         "dRdTDJSJ" = _dRdTDJSJ;
         "m2MCBqSQ" = _m2MCBqSQ;
+        "Oji4gtDw" = _Oji4gtDw;
+        "eLeQAsmS" = _eLeQAsmS;
+        "sZyVqS7M" = _sZyVqS7M;
+        "PfeHm0Hd" = _PfeHm0Hd;
         "fabric-1.20" = _HFnCm7ql;
         "fabric-1.20.1" = _HFnCm7ql;
-        "fabric-1.21.1" = _dRdTDJSJ;
-        "fabric-26.1.2" = _m2MCBqSQ;
-        "fabric-26.1" = _m2MCBqSQ;
-        "fabric-26.1.1" = _m2MCBqSQ;
-        "fabric-26.2" = _m2MCBqSQ;
-        "fabric-26.3" = _m2MCBqSQ;
+        "fabric-1.21.1" = _PfeHm0Hd;
+        "fabric-26.1.2" = _Oji4gtDw;
+        "fabric-26.1" = _Oji4gtDw;
+        "fabric-26.1.1" = _Oji4gtDw;
+        "fabric-26.2" = _Oji4gtDw;
+        "fabric-26.3" = _Oji4gtDw;
         "quilt-1.20" = _HFnCm7ql;
         "quilt-1.20.1" = _HFnCm7ql;
-        "quilt-1.21.1" = _dRdTDJSJ;
+        "quilt-1.21.1" = _PfeHm0Hd;
         "forge-1.20" = _uqjoo6xs;
         "forge-1.20.1" = _uqjoo6xs;
         "neoforge-1.20" = _uqjoo6xs;
         "neoforge-1.20.1" = _uqjoo6xs;
         "neoforge-1.21" = _khM31HWN;
-        "neoforge-1.21.1" = _ENpbCFK1;
+        "neoforge-1.21.1" = _sZyVqS7M;
         "pkg-1.0.1" = _6S95fhW1;
         "pkg-1.0.2" = _KtYRdZl9;
         "pkg-1.0.3+fabric" = _DRJkxuYY;
@@ -145,7 +169,11 @@ let
         "pkg-2.0.3+neoforge" = _ENpbCFK1;
         "pkg-2.1.1+fabric" = _dRdTDJSJ;
         "pkg-26.1.0+fabric" = _m2MCBqSQ;
-        "default" = _m2MCBqSQ;
+        "pkg-26.1.1+fabric" = _Oji4gtDw;
+        "pkg-2.1.0+neoforge" = _eLeQAsmS;
+        "pkg-2.1.1+neoforge" = _sZyVqS7M;
+        "pkg-2.1.2+fabric" = _PfeHm0Hd;
+        "default" = _PfeHm0Hd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autochefs-delight";

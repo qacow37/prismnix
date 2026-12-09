@@ -371,6 +371,16 @@ let
             "file" = "stickyredstone-1.0.3-forge-mc26.3.jar";
             "hash" = "sha512-qc7T63bv5nCC9uzBWNIXEfQJglS+Vliobs+QG6+4BFxuimyHcEoxB/e5Kza+gEy6Exa6alwl806/4UKUW/prfQ==";
         };
+        _F4Y6UQq3 = {
+            "id" = "F4Y6UQq3";
+            "file" = "stickyredstone-1.0.3-fabric-mc26.4.jar";
+            "hash" = "sha512-F2SxI68ULGGIJfSi0YjliznsN35Dz+qvYI0m7HoiRPCShgG3P81qt5J84lPO8RS2KifvDYmhTthMnEikMGPu7w==";
+        };
+        _VF7Q9hls = {
+            "id" = "VF7Q9hls";
+            "file" = "stickyredstone-1.0.3-neoforge-mc26.4.jar";
+            "hash" = "sha512-DW6L9wePUtehlX3QrXrdRwrCSjx41rfqo9XpD++doyBNzcOMjd7DZGYcoLDZyjFOPFcAYvBg/Sm7UisvWubSgg==";
+        };
     in {
         "Llp4YeQZ" = _Llp4YeQZ;
         "pRPL9pJb" = _pRPL9pJb;
@@ -446,6 +456,8 @@ let
         "kdzPEiNa" = _kdzPEiNa;
         "hEykaRCg" = _hEykaRCg;
         "jQ4g6bFu" = _jQ4g6bFu;
+        "F4Y6UQq3" = _F4Y6UQq3;
+        "VF7Q9hls" = _VF7Q9hls;
         "forge-26.1" = _EpV38Oew;
         "forge-26.1.1" = _EpV38Oew;
         "forge-26.1.2" = _EpV38Oew;
@@ -480,6 +492,7 @@ let
         "fabric-1.21.9" = _khT30YXH;
         "fabric-1.21.10" = _khT30YXH;
         "fabric-1.21.11" = _IibjwpYa;
+        "fabric-26.4" = _F4Y6UQq3;
         "quilt-26.1" = _DjHcasTm;
         "quilt-26.1.1" = _DjHcasTm;
         "quilt-26.1.2" = _DjHcasTm;
@@ -497,6 +510,7 @@ let
         "quilt-1.21.9" = _khT30YXH;
         "quilt-1.21.10" = _khT30YXH;
         "quilt-1.21.11" = _IibjwpYa;
+        "quilt-26.4" = _F4Y6UQq3;
         "neoforge-26.1" = _TiS86qvl;
         "neoforge-26.1.1" = _TiS86qvl;
         "neoforge-26.1.2" = _TiS86qvl;
@@ -514,6 +528,7 @@ let
         "neoforge-1.21.9" = _4keXgemK;
         "neoforge-1.21.10" = _4keXgemK;
         "neoforge-1.21.11" = _DhXxK5y5;
+        "neoforge-26.4" = _VF7Q9hls;
         "pkg-1.0.0-forge-mc26.1" = _Llp4YeQZ;
         "pkg-1.0.0-forge-mc26.2" = _pRPL9pJb;
         "pkg-1.0.0-fabric-mc26.1" = _Kh4qXAIZ;
@@ -588,7 +603,9 @@ let
         "pkg-1.0.3-neoforge-mc26.2" = _kdzPEiNa;
         "pkg-1.0.3-neoforge-mc26.3" = _hEykaRCg;
         "pkg-1.0.3-forge-mc26.3" = _jQ4g6bFu;
-        "default" = _jQ4g6bFu;
+        "pkg-1.0.3-fabric-mc26.4" = _F4Y6UQq3;
+        "pkg-1.0.3-neoforge-mc26.4" = _VF7Q9hls;
+        "default" = _VF7Q9hls;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sticky-redstone";

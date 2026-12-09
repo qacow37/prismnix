@@ -426,6 +426,11 @@ let
             "file" = "colorsaturation-1.3.5+26.3.jar";
             "hash" = "sha512-UxdreFmDdV5fO6eTWeWCBVGamo2eff3doOTnpgpbY73ynH8Ys+bfhm193rjowrWir3T4yfsZ+UK6lPedoSzXZQ==";
         };
+        _c6df6jx0 = {
+            "id" = "c6df6jx0";
+            "file" = "colorsaturation-1.3.6+26.4.jar";
+            "hash" = "sha512-ReUnEDvr6KVwPPQZVqiVp9NLm3OmvT92vUF7GTENIkPzl+dkwbh2nJDB/BG15LRWidgp6r0VvhBCX9s6NqGHig==";
+        };
     in {
         "UIoBGYDU" = _UIoBGYDU;
         "PDZbM2W3" = _PDZbM2W3;
@@ -512,6 +517,7 @@ let
         "LJfQXc4b" = _LJfQXc4b;
         "IDLI3FbY" = _IDLI3FbY;
         "GrCA8VCU" = _GrCA8VCU;
+        "c6df6jx0" = _c6df6jx0;
         "forge-1.8.9" = _UIoBGYDU;
         "fabric-26.2" = _IDLI3FbY;
         "fabric-26.1" = _LJfQXc4b;
@@ -526,6 +532,7 @@ let
         "fabric-1.21.9" = _iTjNxMka;
         "fabric-1.21.10" = _iTjNxMka;
         "fabric-26.3" = _GrCA8VCU;
+        "fabric-26.4" = _c6df6jx0;
         "ornithe-1.8.9" = _9tNnsbor;
         "pkg-v1.0.0" = _UIoBGYDU;
         "pkg-v1.1.0" = _ATtzayXp;
@@ -537,7 +544,8 @@ let
         "pkg-v1.3.3" = _qJGTyR85;
         "pkg-v1.3.4" = _69xK24AD;
         "pkg-v1.3.5" = _GrCA8VCU;
-        "default" = _GrCA8VCU;
+        "pkg-v1.3.6" = _c6df6jx0;
+        "default" = _c6df6jx0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "colorsaturation";

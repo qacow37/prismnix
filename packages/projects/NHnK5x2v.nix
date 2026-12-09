@@ -51,6 +51,11 @@ let
             "file" = "Ideal-3D-Rails-&-Ladders-1.X.zip";
             "hash" = "sha512-eRvWGPlgspLxoLBwh2wT5mA5tPmmqF03yrXpHR8Rd0D3TLaX984mbo3og+iI6JVPPdw+sNR8M58KvI7fDC6DWg==";
         };
+        _cEl2SKof = {
+            "id" = "cEl2SKof";
+            "file" = "Ideal-3D-Rails-&-Ladders-1.6.zip";
+            "hash" = "sha512-tNdZbcxtm3gA5ClZNjZ6j1F6a8NVQAj+FgioNUo+nMQpf+tiR5HO9RetyKNSyWg8ONjCHmS+sD9ZHZpz5FnuhQ==";
+        };
     in {
         "p5t8Ed4m" = _p5t8Ed4m;
         "U7NY2B9f" = _U7NY2B9f;
@@ -62,22 +67,24 @@ let
         "6lp8tRqQ" = _6lp8tRqQ;
         "8FlYUEYs" = _8FlYUEYs;
         "J1c4rV4w" = _J1c4rV4w;
+        "cEl2SKof" = _cEl2SKof;
         "minecraft-1.21.9" = _TuElOON8;
         "minecraft-1.21.10" = _TuElOON8;
-        "minecraft-1.21.11" = _J1c4rV4w;
-        "minecraft-26.1" = _J1c4rV4w;
-        "minecraft-26.1.1" = _J1c4rV4w;
-        "minecraft-26.1.2" = _J1c4rV4w;
-        "minecraft-26.2" = _J1c4rV4w;
-        "minecraft-26.3" = _J1c4rV4w;
+        "minecraft-1.21.11" = _cEl2SKof;
+        "minecraft-26.1" = _cEl2SKof;
+        "minecraft-26.1.1" = _cEl2SKof;
+        "minecraft-26.1.2" = _cEl2SKof;
+        "minecraft-26.2" = _cEl2SKof;
+        "minecraft-26.3" = _cEl2SKof;
+        "minecraft-26.4" = _cEl2SKof;
         "pkg-1.0" = _p5t8Ed4m;
         "pkg-1.1" = _U7NY2B9f;
         "pkg-1.2" = _TuElOON8;
         "pkg-1.3" = _DCZVvVzQ;
         "pkg-1.4" = _6lp8tRqQ;
         "pkg-1.5" = _8FlYUEYs;
-        "pkg-1.6" = _J1c4rV4w;
-        "default" = _J1c4rV4w;
+        "pkg-1.6" = _cEl2SKof;
+        "default" = _cEl2SKof;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lads-3d-rails-ladders";

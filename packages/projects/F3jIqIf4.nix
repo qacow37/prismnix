@@ -201,6 +201,11 @@ let
             "file" = "eymistakens-hud-1.2.6+26.3.jar";
             "hash" = "sha512-5Ojp0Blnx1zu/MSYsjl+M68xMKIlX/fYeGy2bhyFOwuqXO2yE2jq4gvCrnsUIpOkupOS3/7QmlGSam/HntYzsQ==";
         };
+        _2FFufEbu = {
+            "id" = "2FFufEbu";
+            "file" = "eymistakens-hud-1.2.7+26.4.jar";
+            "hash" = "sha512-eA1k+y1UA/OCN+zBUmKEq8hMd7G0Xot6O/xlKCWT//MO4zZeZdbD2vIVi6ic04eKktGbtps9iD1oz8tkFKNYRQ==";
+        };
     in {
         "ysbpVtzy" = _ysbpVtzy;
         "C657F5KV" = _C657F5KV;
@@ -242,6 +247,7 @@ let
         "zWCO0a0J" = _zWCO0a0J;
         "Hp0OByL8" = _Hp0OByL8;
         "U7hBvJnO" = _U7hBvJnO;
+        "2FFufEbu" = _2FFufEbu;
         "fabric-1.21.6" = _N04H9Bst;
         "fabric-1.21.7" = _N04H9Bst;
         "fabric-1.21.8" = _N04H9Bst;
@@ -254,6 +260,7 @@ let
         "fabric-26.1.2" = _Hp0OByL8;
         "fabric-26.2" = _Hp0OByL8;
         "fabric-26.3" = _U7hBvJnO;
+        "fabric-26.4" = _2FFufEbu;
         "pkg-1.0.0" = _ysbpVtzy;
         "pkg-1.0.1" = _C657F5KV;
         "pkg-1.0.2" = _iuIwpC9q;
@@ -293,7 +300,8 @@ let
         "pkg-1.2.6+1.21.9-1.21.11" = _zWCO0a0J;
         "pkg-1.2.6+26.1-26.2" = _Hp0OByL8;
         "pkg-1.2.6+26.3" = _U7hBvJnO;
-        "default" = _U7hBvJnO;
+        "pkg-1.2.7+26.4" = _2FFufEbu;
+        "default" = _2FFufEbu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eymistakenshud";

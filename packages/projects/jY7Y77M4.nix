@@ -31,6 +31,11 @@ let
             "file" = "adabranium-2.7.0+1.21.11.jar";
             "hash" = "sha512-pWsmkfeBkb6PXGQUYl/ioqSKQQelEJ+s/KOe1XAC2NCBuTlisGQJkfQdm4Mc/INBKdmIOt4eplIqQYDXjFiUDw==";
         };
+        _PX6zlc2F = {
+            "id" = "PX6zlc2F";
+            "file" = "adabranium-2.8.0+26.1.2.jar";
+            "hash" = "sha512-Xc87ZgBBoiqFXotxXOOVkX6TxMeFLPKSBy1c8wIpJHDxhj7MzZEd8eAL8YqafL4Ckl4PzajHDu/aEteS8w86Ew==";
+        };
     in {
         "CqW3ihFw" = _CqW3ihFw;
         "pLgwM57p" = _pLgwM57p;
@@ -38,6 +43,7 @@ let
         "8c5WrgEz" = _8c5WrgEz;
         "8W1PIgIL" = _8W1PIgIL;
         "HH5a7oJB" = _HH5a7oJB;
+        "PX6zlc2F" = _PX6zlc2F;
         "fabric-1.19.2" = _CqW3ihFw;
         "fabric-1.19.3" = _pLgwM57p;
         "fabric-1.20" = _1kOcmc3L;
@@ -46,13 +52,17 @@ let
         "fabric-1.21.10" = _8c5WrgEz;
         "fabric-1.21.1" = _8W1PIgIL;
         "fabric-1.21.11" = _HH5a7oJB;
+        "fabric-26.1" = _PX6zlc2F;
+        "fabric-26.1.1" = _PX6zlc2F;
+        "fabric-26.1.2" = _PX6zlc2F;
         "pkg-2.3.0+1.19.2" = _CqW3ihFw;
         "pkg-2.4.0+1.19.3" = _pLgwM57p;
         "pkg-2.5.1+1.20.1" = _1kOcmc3L;
         "pkg-2.6.0+1.21.10" = _8c5WrgEz;
         "pkg-2.6.0+1.21.1" = _8W1PIgIL;
         "pkg-2.7.0+1.21.11" = _HH5a7oJB;
-        "default" = _HH5a7oJB;
+        "pkg-2.8.0+26.1.2" = _PX6zlc2F;
+        "default" = _PX6zlc2F;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adabranium";

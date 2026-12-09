@@ -186,6 +186,11 @@ let
             "file" = "crashexploitfixer-fabric-2.0.0+26.4-rc-1.jar";
             "hash" = "sha512-s6a7mu8QZhcBzPXF2lmufqVS0Ylc+K75BwSMVstrW4JuSermUcbKUCZHXxnkblITg3w2r6RXksMhjYUQIZGJKg==";
         };
+        _rxymIMN7 = {
+            "id" = "rxymIMN7";
+            "file" = "crashexploitfixer-neoforge-2.0.0+26.4.jar";
+            "hash" = "sha512-uJOy2QB9HKyseYUylEnTpe0OVmjaM1Imtm+He1wa22APExLK50Sa4Y69LK3mJe8QCH6DqC6+xy217KRFtUFKRQ==";
+        };
     in {
         "zSgpLv2R" = _zSgpLv2R;
         "lpX1Ba8w" = _lpX1Ba8w;
@@ -224,6 +229,7 @@ let
         "mWknLoEz" = _mWknLoEz;
         "iCcNiLrr" = _iCcNiLrr;
         "ij7qqV3W" = _ij7qqV3W;
+        "rxymIMN7" = _rxymIMN7;
         "fabric-1.21" = _7UoAPVjT;
         "fabric-1.14.4" = _yvmymG6L;
         "fabric-1.15" = _PieoBw6i;
@@ -392,6 +398,7 @@ let
         "neoforge-26.2-rc-2" = _OwIBxYpI;
         "neoforge-26.2" = _OwIBxYpI;
         "neoforge-26.3" = _mWknLoEz;
+        "neoforge-26.4" = _rxymIMN7;
         "pkg-1.0.0" = _zSgpLv2R;
         "pkg-1.1.0+1.20.1" = _rUAY9w44;
         "pkg-1.1.0+1.20.4" = _5Y7lUn4f;
@@ -424,7 +431,8 @@ let
         "pkg-neoforge-2.0.0+26.3" = _mWknLoEz;
         "pkg-forge-2.0.0+26.3" = _iCcNiLrr;
         "pkg-fabric-2.0.0+26.4-rc-1" = _ij7qqV3W;
-        "default" = _ij7qqV3W;
+        "pkg-neoforge-2.0.0+26.4" = _rxymIMN7;
+        "default" = _rxymIMN7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crashexploitfixer";

@@ -71,6 +71,11 @@ let
             "file" = "f5-split-3.2.0.jar";
             "hash" = "sha512-zjaajBwfjLln+PhokSroHXCTnUSiVdKCiQPYzMQbpx2xKqXB0srXysovzHV44nZtwysXMkdpHCWrsbX4fzbyJQ==";
         };
+        _1stKEbD3 = {
+            "id" = "1stKEbD3";
+            "file" = "f5-split-3.2.1.jar";
+            "hash" = "sha512-lQcA20OVh1tPruGp0LDdXV2JMdJWJ/CZXX9Og/51QPkAZNP/U2NVu4SFgQX2//qYNtAH7AOhVy7diSfLamOTsw==";
+        };
     in {
         "AydMAp1p" = _AydMAp1p;
         "qaUPjteH" = _qaUPjteH;
@@ -86,6 +91,7 @@ let
         "Eip0zFyv" = _Eip0zFyv;
         "AOr5XJyE" = _AOr5XJyE;
         "ZlUJm3Bd" = _ZlUJm3Bd;
+        "1stKEbD3" = _1stKEbD3;
         "fabric-1.21" = _yDVS7gez;
         "fabric-1.21.1" = _yDVS7gez;
         "fabric-1.21.2" = _yDVS7gez;
@@ -98,18 +104,20 @@ let
         "fabric-1.21.9" = _XChlH7BO;
         "fabric-1.21.10" = _XChlH7BO;
         "fabric-1.21.11" = _XChlH7BO;
-        "fabric-26.1" = _ZlUJm3Bd;
-        "fabric-26.1.1" = _ZlUJm3Bd;
-        "fabric-26.1.2" = _ZlUJm3Bd;
-        "fabric-26.2" = _ZlUJm3Bd;
-        "fabric-26.3" = _ZlUJm3Bd;
+        "fabric-26.1" = _1stKEbD3;
+        "fabric-26.1.1" = _1stKEbD3;
+        "fabric-26.1.2" = _1stKEbD3;
+        "fabric-26.2" = _1stKEbD3;
+        "fabric-26.3" = _1stKEbD3;
         "fabric-26.4-pre-2" = _ZlUJm3Bd;
-        "quilt-26.3" = _ZlUJm3Bd;
-        "quilt-26.2" = _ZlUJm3Bd;
-        "quilt-26.1.2" = _ZlUJm3Bd;
-        "quilt-26.1.1" = _ZlUJm3Bd;
-        "quilt-26.1" = _ZlUJm3Bd;
+        "fabric-26.4" = _1stKEbD3;
+        "quilt-26.3" = _1stKEbD3;
+        "quilt-26.2" = _1stKEbD3;
+        "quilt-26.1.2" = _1stKEbD3;
+        "quilt-26.1.1" = _1stKEbD3;
+        "quilt-26.1" = _1stKEbD3;
         "quilt-26.4-pre-2" = _ZlUJm3Bd;
+        "quilt-26.4" = _1stKEbD3;
         "pkg-1.0.0+mc1.21.7" = _AydMAp1p;
         "pkg-1.0.1+mc1.21.7" = _qaUPjteH;
         "pkg-1.1.0+mc1.21.7" = _cAbzfgxW;
@@ -124,7 +132,8 @@ let
         "pkg-3.0.0+mc26.3" = _Eip0zFyv;
         "pkg-3.1.0+mc26.3" = _AOr5XJyE;
         "pkg-3.2.0+mc26.4" = _ZlUJm3Bd;
-        "default" = _ZlUJm3Bd;
+        "pkg-3.2.1+mc26.4" = _1stKEbD3;
+        "default" = _1stKEbD3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "f5-split";

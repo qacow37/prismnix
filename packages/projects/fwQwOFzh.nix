@@ -36,6 +36,11 @@ let
             "file" = "enchantmenttransferring-1.1.2_fabric-mc26.3.jar";
             "hash" = "sha512-7F2vcdKeddL+Moy0EGiDYcbkhc1aXJoHoIMUUCEGUnvOS2QjbecxUW67Lkutc4TA5I/8ur/+v1jXtV17W69iDA==";
         };
+        _r7Qy4ire = {
+            "id" = "r7Qy4ire";
+            "file" = "enchantmenttransferring-1.1.3_fabric-mc26.4.jar";
+            "hash" = "sha512-bFxRT6DedT9Cnb/YiwRjpsex7CfUDy2TlHGx5PKCJV4ZT2Lfe3CJihHG5YrqpPgl+1Rr9U8+fMM2DDg9oB9nmQ==";
+        };
     in {
         "BYBHxFnr" = _BYBHxFnr;
         "YsFIVN3f" = _YsFIVN3f;
@@ -44,16 +49,19 @@ let
         "fptubsHX" = _fptubsHX;
         "r0QfbHva" = _r0QfbHva;
         "XQuoNjU4" = _XQuoNjU4;
+        "r7Qy4ire" = _r7Qy4ire;
         "fabric-1.21.11" = _BYBHxFnr;
         "fabric-26.1.2" = _YsFIVN3f;
         "fabric-26.2" = _YmeA3tdW;
         "fabric-26.3" = _XQuoNjU4;
+        "fabric-26.4" = _r7Qy4ire;
         "pkg-1.0" = _BYBHxFnr;
         "pkg-1.0.1" = _UMfuIuYw;
         "pkg-1.1" = _fptubsHX;
         "pkg-1.1.1" = _r0QfbHva;
         "pkg-1.1.2" = _XQuoNjU4;
-        "default" = _XQuoNjU4;
+        "pkg-1.1.3" = _r7Qy4ire;
+        "default" = _r7Qy4ire;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-transferring";

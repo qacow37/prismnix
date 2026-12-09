@@ -1166,6 +1166,16 @@ let
             "file" = "matlib-1.0.2+26.4-pre-3-fabric.jar";
             "hash" = "sha512-Hee724RPdR91QCF4QENR1TNX2M37OTl80XJA474iq/2TVN6RUd7sQDBXVckoPE+8PyJa73ip9Dj4JZhQoYz0KQ==";
         };
+        _wEsiJzHO = {
+            "id" = "wEsiJzHO";
+            "file" = "matlib-1.0.2+26.4-neoforge.jar";
+            "hash" = "sha512-S+HhCBYOqQMbr6p4I94yMrvjF/5shKKXSNcI8XVA4yVGDbDo+E1JuSGdtP/v6R7BWQ+8uRUOzcHx6ZsSuoCA0Q==";
+        };
+        _cq8Jak37 = {
+            "id" = "cq8Jak37";
+            "file" = "matlib-1.0.2+26.4-fabric.jar";
+            "hash" = "sha512-u/IitlChk1NjEPM/E9CMCCb6ED/fD8FY4tG629vnJJWDTW34uBTZ2TmcxKVI3RbyMk5esTrPoleNpEItdmhY0A==";
+        };
     in {
         "NvylXRzd" = _NvylXRzd;
         "agBGV8CV" = _agBGV8CV;
@@ -1400,6 +1410,8 @@ let
         "4yFvvt3m" = _4yFvvt3m;
         "TeqyzWhd" = _TeqyzWhd;
         "gVv3oPgJ" = _gVv3oPgJ;
+        "wEsiJzHO" = _wEsiJzHO;
+        "cq8Jak37" = _cq8Jak37;
         "forge-1.20" = _uMykUj5V;
         "forge-1.20.1" = _uMykUj5V;
         "forge-1.20.5" = _KE1C174m;
@@ -1443,6 +1455,7 @@ let
         "neoforge-26.1.2" = _x3iISeDU;
         "neoforge-26.2" = _XS8zfJKe;
         "neoforge-26.3" = _85eSz3bV;
+        "neoforge-26.4" = _wEsiJzHO;
         "fabric-1.20" = _LcUQRnCR;
         "fabric-1.20.1" = _LcUQRnCR;
         "fabric-1.20.2" = _uKn2yxzw;
@@ -1472,6 +1485,7 @@ let
         "fabric-26.4-snapshot-8" = _Kh675rvH;
         "fabric-26.4-pre-1" = _Z50MRzXX;
         "fabric-26.4-pre-3" = _gVv3oPgJ;
+        "fabric-26.4" = _cq8Jak37;
         "quilt-1.20" = _LcUQRnCR;
         "quilt-1.20.1" = _LcUQRnCR;
         "quilt-1.20.2" = _uKn2yxzw;
@@ -1501,6 +1515,7 @@ let
         "quilt-26.4-snapshot-8" = _Kh675rvH;
         "quilt-26.4-pre-1" = _Z50MRzXX;
         "quilt-26.4-pre-3" = _gVv3oPgJ;
+        "quilt-26.4" = _cq8Jak37;
         "pkg-forge-0.7.0+1.20" = _NvylXRzd;
         "pkg-forge-0.7.0+1.20.5" = _agBGV8CV;
         "pkg-forge-0.7.0+1.21" = _OmxUSjtR;
@@ -1734,7 +1749,9 @@ let
         "pkg-fabric-1.0.2+26.2" = _4yFvvt3m;
         "pkg-fabric-1.0.2+26.3" = _TeqyzWhd;
         "pkg-fabric-1.0.2+26.4-pre-3" = _gVv3oPgJ;
-        "default" = _gVv3oPgJ;
+        "pkg-neoforge-1.0.2+26.4" = _wEsiJzHO;
+        "pkg-fabric-1.0.2+26.4" = _cq8Jak37;
+        "default" = _cq8Jak37;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "matlib";

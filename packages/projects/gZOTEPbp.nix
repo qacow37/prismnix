@@ -96,6 +96,11 @@ let
             "file" = "day-counter-3.2.0.jar";
             "hash" = "sha512-7EBN3icCzO8NWoHVRB1PNIxqyDKKK79Y0mVlUply29Q0Tlcfg5pozHUv0JTHv3yZWHcx3x4e4wee4WCROkMfWg==";
         };
+        _JhmAdhlt = {
+            "id" = "JhmAdhlt";
+            "file" = "day-counter-3.2.1.jar";
+            "hash" = "sha512-gzo20sgd/65wadcIGzwvxXOTPv/dMw1+xkZWouCuui/hOdIcQ0AcfO1zJZk9WwafBWpJczASZeA8NNYdYN0ruQ==";
+        };
     in {
         "HTiME8Gb" = _HTiME8Gb;
         "eIyqrT83" = _eIyqrT83;
@@ -116,6 +121,7 @@ let
         "omDUptIO" = _omDUptIO;
         "Q9W5aDXQ" = _Q9W5aDXQ;
         "XUtO2B21" = _XUtO2B21;
+        "JhmAdhlt" = _JhmAdhlt;
         "fabric-1.21" = _NorIDGr6;
         "fabric-1.21.1" = _NorIDGr6;
         "fabric-1.21.2" = _NorIDGr6;
@@ -128,22 +134,24 @@ let
         "fabric-1.21.9" = _aJ8Ql7T6;
         "fabric-1.21.10" = _aJ8Ql7T6;
         "fabric-1.21.11" = _aJ8Ql7T6;
-        "fabric-26.1" = _XUtO2B21;
-        "fabric-26.1.1" = _XUtO2B21;
-        "fabric-26.1.2" = _XUtO2B21;
-        "fabric-26.2" = _XUtO2B21;
-        "fabric-26.3" = _XUtO2B21;
+        "fabric-26.1" = _JhmAdhlt;
+        "fabric-26.1.1" = _JhmAdhlt;
+        "fabric-26.1.2" = _JhmAdhlt;
+        "fabric-26.2" = _JhmAdhlt;
+        "fabric-26.3" = _JhmAdhlt;
         "fabric-26.4-pre-2" = _XUtO2B21;
+        "fabric-26.4" = _JhmAdhlt;
         "neoforge-26.1" = _Aencggug;
         "neoforge-26.1.1" = _Aencggug;
         "neoforge-26.1.2" = _Aencggug;
         "neoforge-26.2" = _jI4GrN1g;
-        "quilt-26.3" = _XUtO2B21;
-        "quilt-26.2" = _XUtO2B21;
-        "quilt-26.1.2" = _XUtO2B21;
-        "quilt-26.1.1" = _XUtO2B21;
-        "quilt-26.1" = _XUtO2B21;
+        "quilt-26.3" = _JhmAdhlt;
+        "quilt-26.2" = _JhmAdhlt;
+        "quilt-26.1.2" = _JhmAdhlt;
+        "quilt-26.1.1" = _JhmAdhlt;
+        "quilt-26.1" = _JhmAdhlt;
         "quilt-26.4-pre-2" = _XUtO2B21;
+        "quilt-26.4" = _JhmAdhlt;
         "pkg-1.0.0+mc1.21.7" = _HTiME8Gb;
         "pkg-1.1.0+mc1.21.7" = _eIyqrT83;
         "pkg-1.1.1+mc1.21.7" = _JHqWfacW;
@@ -161,7 +169,8 @@ let
         "pkg-3.0.0+mc26.3" = _omDUptIO;
         "pkg-3.1.0+mc26.3" = _Q9W5aDXQ;
         "pkg-3.2.0+mc26.4" = _XUtO2B21;
-        "default" = _XUtO2B21;
+        "pkg-3.2.1+mc26.4" = _JhmAdhlt;
+        "default" = _JhmAdhlt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mc-day-counter";

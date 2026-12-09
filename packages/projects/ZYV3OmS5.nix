@@ -26,12 +26,18 @@ let
             "file" = "Overlays V97 MC26.3.zip";
             "hash" = "sha512-zEwb4mTjH1AqZtARHpdbGJ9JsBYu/LD06DosmmcyqC4BxvepHvDA4zAWap/l2hW04SG33c38IiHLNKRAYIRq5w==";
         };
+        _9F9CcAQd = {
+            "id" = "9F9CcAQd";
+            "file" = "Overlays V104 MC26.4.zip";
+            "hash" = "sha512-Pi9hDU9W1FO5KVEHtYOKZQ23+wf2gN7/7ycL8VeqQb0g31XKjLx6X44v1C7cP4qP9FlAeISJyue1ecuVrw/78g==";
+        };
     in {
         "Ao5BMsy0" = _Ao5BMsy0;
         "56tRFDXR" = _56tRFDXR;
         "11rCn9lT" = _11rCn9lT;
         "ab5d76o6" = _ab5d76o6;
         "YX6TKEZG" = _YX6TKEZG;
+        "9F9CcAQd" = _9F9CcAQd;
         "minecraft-1.20" = _Ao5BMsy0;
         "minecraft-1.20.1" = _Ao5BMsy0;
         "minecraft-1.20.2" = _Ao5BMsy0;
@@ -56,12 +62,14 @@ let
         "minecraft-26.1.2" = _11rCn9lT;
         "minecraft-26.2" = _ab5d76o6;
         "minecraft-26.3" = _YX6TKEZG;
+        "minecraft-26.4" = _9F9CcAQd;
         "pkg-75" = _Ao5BMsy0;
         "pkg-84" = _56tRFDXR;
         "pkg-84.1" = _11rCn9lT;
         "pkg-88" = _ab5d76o6;
         "pkg-97" = _YX6TKEZG;
-        "default" = _YX6TKEZG;
+        "pkg-104" = _9F9CcAQd;
+        "default" = _9F9CcAQd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "block-overlays";

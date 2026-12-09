@@ -31,6 +31,11 @@ let
             "file" = "ambient_creatures-0.3.0-beta-26.3.jar";
             "hash" = "sha512-NHRNd5wxihSPokEZ1D/qJVw1oOuBPGhyP93wddflVcmaVLa9vnSbXgsJV6R1X3xlndJmZiY+G1kbYBHbqJCIsg==";
         };
+        _cGsM3un6 = {
+            "id" = "cGsM3un6";
+            "file" = "ambient_creatures-0.3.0-beta-26.4.jar";
+            "hash" = "sha512-hl3bT0vkpUakcq5P3lPlSEpoSPB3Y1y6Q/lY+Pl3lPDc+L48HT/Ucg0VbfSGDSyTTm9IQ5t+h601W4pTczSDcg==";
+        };
     in {
         "3EiOnPfb" = _3EiOnPfb;
         "TvfSYZe5" = _TvfSYZe5;
@@ -38,15 +43,18 @@ let
         "6RD6wSds" = _6RD6wSds;
         "hW6kgEjj" = _hW6kgEjj;
         "sJb88U80" = _sJb88U80;
+        "cGsM3un6" = _cGsM3un6;
         "fabric-26.2" = _hW6kgEjj;
         "fabric-26.3" = _sJb88U80;
+        "fabric-26.4" = _cGsM3un6;
         "pkg-0.1.0-beta" = _3EiOnPfb;
         "pkg-0.1.1-beta" = _TvfSYZe5;
         "pkg-0.1.2-beta" = _FthG5U92;
         "pkg-0.2.0-beta" = _6RD6wSds;
         "pkg-0.3.0-beta-26.2" = _hW6kgEjj;
         "pkg-0.3.0-beta-26.3" = _sJb88U80;
-        "default" = _sJb88U80;
+        "pkg-0.3.0-beta-26.4" = _cGsM3un6;
+        "default" = _cGsM3un6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ambient-creatures";

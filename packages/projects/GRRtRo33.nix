@@ -16,26 +16,34 @@ let
             "file" = "shureee's Block Icons v1.2.zip";
             "hash" = "sha512-CSrhAifT9aqQHvwmKoMD16u4Krl9I3a66VnKcZ0OghpNaXPw8ZXiD+bV08IE7bsXD7lJ97jx/sVkk0vznJfK+A==";
         };
+        _h8SAzSnG = {
+            "id" = "h8SAzSnG";
+            "file" = "shureee's Block Icons.zip";
+            "hash" = "sha512-O6MsMSPz+Q0bTKvDXlYX2+zkcWMRF8PbgvOtqLruQ41ec4uE/gbCdQleFgaBcYvYRTkpvzj/fr367kUQ5buwBw==";
+        };
     in {
         "n8QBu0ko" = _n8QBu0ko;
         "ev0adgR1" = _ev0adgR1;
         "3UcmuDtd" = _3UcmuDtd;
-        "minecraft-1.21.5" = _3UcmuDtd;
-        "minecraft-1.21.6" = _3UcmuDtd;
-        "minecraft-1.21.7" = _3UcmuDtd;
-        "minecraft-1.21.8" = _3UcmuDtd;
-        "minecraft-1.21.9" = _3UcmuDtd;
-        "minecraft-1.21.10" = _3UcmuDtd;
-        "minecraft-1.21.11" = _3UcmuDtd;
-        "minecraft-26.1" = _3UcmuDtd;
-        "minecraft-26.1.1" = _3UcmuDtd;
-        "minecraft-26.1.2" = _3UcmuDtd;
-        "minecraft-26.2" = _3UcmuDtd;
-        "minecraft-26.3" = _3UcmuDtd;
+        "h8SAzSnG" = _h8SAzSnG;
+        "minecraft-1.21.5" = _h8SAzSnG;
+        "minecraft-1.21.6" = _h8SAzSnG;
+        "minecraft-1.21.7" = _h8SAzSnG;
+        "minecraft-1.21.8" = _h8SAzSnG;
+        "minecraft-1.21.9" = _h8SAzSnG;
+        "minecraft-1.21.10" = _h8SAzSnG;
+        "minecraft-1.21.11" = _h8SAzSnG;
+        "minecraft-26.1" = _h8SAzSnG;
+        "minecraft-26.1.1" = _h8SAzSnG;
+        "minecraft-26.1.2" = _h8SAzSnG;
+        "minecraft-26.2" = _h8SAzSnG;
+        "minecraft-26.3" = _h8SAzSnG;
+        "minecraft-26.4" = _h8SAzSnG;
         "pkg-1.0" = _n8QBu0ko;
         "pkg-1.1" = _ev0adgR1;
         "pkg-1.2" = _3UcmuDtd;
-        "default" = _3UcmuDtd;
+        "pkg-1.2.1" = _h8SAzSnG;
+        "default" = _h8SAzSnG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shureees-block-icons";

@@ -931,6 +931,26 @@ let
             "file" = "lithium-fabric-0.26.5+mc26.3.jar";
             "hash" = "sha512-KRsFhnPWNNymzGTBNCkj513+l2TlHOgrd4Vj+AYnz3UFEMKDTPoEgM+7fVtbQJYnwnzDETljlVE4yu2y4wXYDw==";
         };
+        _30ONJwHt = {
+            "id" = "30ONJwHt";
+            "file" = "lithium-neoforge-0.26.6+mc26.3.jar";
+            "hash" = "sha512-wngj+yrbKBLZ2500G840gpjpoUulihZmbWFSFYXY/Ef9OSBgJi4xHZyV5Y2GXdo6d+l+wqj3Sc366fjJc6aDFA==";
+        };
+        _W9og9eYF = {
+            "id" = "W9og9eYF";
+            "file" = "lithium-fabric-0.26.6+mc26.3.jar";
+            "hash" = "sha512-TGB6YIiGe0JNOxraMp3AcwkMYX+Fyk64MRv0FeV6SZ1MCwLW++OlTK2+V7Nsym4WhxNxmC3EMWvzcHX6lVWEAw==";
+        };
+        _TeGISspc = {
+            "id" = "TeGISspc";
+            "file" = "lithium-fabric-0.27.0+mc26.4.jar";
+            "hash" = "sha512-HQkTq9gdcYQQECCPgT6cZBowcu6Foo8v7cEBOKyD1KOVJwtiT3FXQx0x9zv+IgfDZ6yCqkNpY6YsDmntQO3g1g==";
+        };
+        _s3l6iF12 = {
+            "id" = "s3l6iF12";
+            "file" = "lithium-neoforge-0.27.0+mc26.4.jar";
+            "hash" = "sha512-vmD0Olf1Q/5ZKzoQEgSz+6osWcqovIoycMsqtEzePxo8SC/tRFJLguqKJSWUOe92mSRC5u8z3xtmqSVUvvb9yA==";
+        };
     in {
         "EhG1mQzx" = _EhG1mQzx;
         "5fmGl08Y" = _5fmGl08Y;
@@ -1118,6 +1138,10 @@ let
         "Lal8mJGR" = _Lal8mJGR;
         "yFgsHdZQ" = _yFgsHdZQ;
         "rdd6X1L9" = _rdd6X1L9;
+        "30ONJwHt" = _30ONJwHt;
+        "W9og9eYF" = _W9og9eYF;
+        "TeGISspc" = _TeGISspc;
+        "s3l6iF12" = _s3l6iF12;
         "fabric-1.16.4" = _rvsW1zhb;
         "fabric-1.16.2" = _rvsW1zhb;
         "fabric-1.16.3" = _rvsW1zhb;
@@ -1155,7 +1179,8 @@ let
         "fabric-26.1.1" = _Oqq8TOAV;
         "fabric-26.1.2" = _Oqq8TOAV;
         "fabric-26.2" = _f7vZ0VWU;
-        "fabric-26.3" = _rdd6X1L9;
+        "fabric-26.3" = _W9og9eYF;
+        "fabric-26.4" = _TeGISspc;
         "quilt-1.20.2" = _qdzL5Hkg;
         "quilt-1.20.3" = _WzQmxYRa;
         "quilt-1.20.4" = _nMhjKWVE;
@@ -1178,7 +1203,8 @@ let
         "quilt-26.1.1" = _Oqq8TOAV;
         "quilt-26.1.2" = _Oqq8TOAV;
         "quilt-26.2" = _f7vZ0VWU;
-        "quilt-26.3" = _rdd6X1L9;
+        "quilt-26.3" = _W9og9eYF;
+        "quilt-26.4" = _TeGISspc;
         "neoforge-1.21.1" = _DDUrRVCA;
         "neoforge-1.21.2" = _M43775k8;
         "neoforge-1.21.3" = _M43775k8;
@@ -1195,7 +1221,8 @@ let
         "neoforge-26.1.1" = _eZ0KJiEA;
         "neoforge-26.1.2" = _eZ0KJiEA;
         "neoforge-26.2" = _J9CowDXK;
-        "neoforge-26.3" = _yFgsHdZQ;
+        "neoforge-26.3" = _30ONJwHt;
+        "neoforge-26.4" = _s3l6iF12;
         "pkg-mc1.16.4-0.6.0" = _EhG1mQzx;
         "pkg-mc1.16.5-0.6.1" = _5fmGl08Y;
         "pkg-mc1.16.5-0.6.3" = _ouTdXXWj;
@@ -1382,7 +1409,11 @@ let
         "pkg-mc26.3-0.26.4-fabric" = _Lal8mJGR;
         "pkg-mc26.3-0.26.5-neoforge" = _yFgsHdZQ;
         "pkg-mc26.3-0.26.5-fabric" = _rdd6X1L9;
-        "default" = _rdd6X1L9;
+        "pkg-mc26.3-0.26.6-neoforge" = _30ONJwHt;
+        "pkg-mc26.3-0.26.6-fabric" = _W9og9eYF;
+        "pkg-mc26.4-0.27.0-fabric" = _TeGISspc;
+        "pkg-mc26.4-0.27.0-neoforge" = _s3l6iF12;
+        "default" = _s3l6iF12;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lithium";

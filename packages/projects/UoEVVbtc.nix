@@ -271,6 +271,11 @@ let
             "file" = "enchantments-unbound-4.5.0+mc26.3.jar";
             "hash" = "sha512-3v5Ve8HC1YeHFgjvGLA7UjHtdPsmJb8umpuwuckeKGHIL/z3EHzY4JuXPS82V1lVA1wOYl6jUbCzJRAKhprebw==";
         };
+        _lw3i156X = {
+            "id" = "lw3i156X";
+            "file" = "enchantments-unbound-4.5.0+mc26.4.jar";
+            "hash" = "sha512-ZAC/9Hf+5TPG2k4C60vSD4qKQvbPbPPLaaWW1fVkSYuUgjCUYQ9NKcs0gWFy2uTFh5ryybMzEzBFiK30q+YHaA==";
+        };
     in {
         "UbM6kRmG" = _UbM6kRmG;
         "qOvl3CZq" = _qOvl3CZq;
@@ -326,6 +331,7 @@ let
         "2fpfMHut" = _2fpfMHut;
         "b8lkJOq5" = _b8lkJOq5;
         "4II4nMiv" = _4II4nMiv;
+        "lw3i156X" = _lw3i156X;
         "fabric-1.21" = _XoO8qez5;
         "fabric-1.21.1" = _XoO8qez5;
         "fabric-1.21.2" = _XoO8qez5;
@@ -338,11 +344,12 @@ let
         "fabric-1.21.9" = _WoZeKWuk;
         "fabric-1.21.10" = _WoZeKWuk;
         "fabric-1.21.11" = _WoZeKWuk;
-        "fabric-26.1" = _4II4nMiv;
-        "fabric-26.1.1" = _4II4nMiv;
-        "fabric-26.2" = _4II4nMiv;
-        "fabric-26.1.2" = _4II4nMiv;
-        "fabric-26.3" = _4II4nMiv;
+        "fabric-26.1" = _lw3i156X;
+        "fabric-26.1.1" = _lw3i156X;
+        "fabric-26.2" = _lw3i156X;
+        "fabric-26.1.2" = _lw3i156X;
+        "fabric-26.3" = _lw3i156X;
+        "fabric-26.4" = _lw3i156X;
         "pkg-1.0.0" = _UbM6kRmG;
         "pkg-1.1.0" = _qOvl3CZq;
         "pkg-1.1.1" = _hMxOcV5j;
@@ -395,8 +402,8 @@ let
         "pkg-4.3.2+mc26.3" = _TCh305ic;
         "pkg-4.3.3+mc26.3" = _2fpfMHut;
         "pkg-4.4.0+mc26.3" = _b8lkJOq5;
-        "pkg-4.5.0" = _4II4nMiv;
-        "default" = _4II4nMiv;
+        "pkg-4.5.0" = _lw3i156X;
+        "default" = _lw3i156X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantments-unbound";

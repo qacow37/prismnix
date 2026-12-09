@@ -416,6 +416,21 @@ let
             "file" = "homesteads-3.0.0-for-forge-1.19.4.jar";
             "hash" = "sha512-EIRpGAZricMRJnU7LDF1UW290sO14LOykitdZZ1Vp7IwoKbctxscIXkOUUwRg5GzelUB764lD7DbAzLCnKq5cw==";
         };
+        _aFhoa5XF = {
+            "id" = "aFhoa5XF";
+            "file" = "homesteads-3.0.1-for-fabric-26.3.jar";
+            "hash" = "sha512-fUlLjWvnGDNQU9xuBO54gYaMYeTaie4YFy611yYY4DrSdFIfXTv+qRdDNy1kbkxb0KhXAAt4o/f2L8aEw6Lvog==";
+        };
+        _lJ4tXiSG = {
+            "id" = "lJ4tXiSG";
+            "file" = "homesteads-3.0.1-for-neoforge-26.3.jar";
+            "hash" = "sha512-MtJhlX/Z5ZRhXS3eAsVpJwGDwb1Qo2dQLKLN/HS6c7rpSmjttfTIV25bkxZYMVYeT9uibzLvTMufzkx+F4Quwg==";
+        };
+        _hEg57yeg = {
+            "id" = "hEg57yeg";
+            "file" = "homesteads-3.0.1-for-neoforge-26.4.jar";
+            "hash" = "sha512-xDz77a+V2WGkyr+8Qssbs9pn/OLE9UgRFAz7wRg6wuLTxrM+HMz3+bTgObWBXF06FQ7ubsUiSNpfDpmsge23Hw==";
+        };
     in {
         "MGqMdIzV" = _MGqMdIzV;
         "kTr4cdgj" = _kTr4cdgj;
@@ -500,6 +515,9 @@ let
         "tN0yVQlO" = _tN0yVQlO;
         "g6BIKFMy" = _g6BIKFMy;
         "XQGVvztJ" = _XQGVvztJ;
+        "aFhoa5XF" = _aFhoa5XF;
+        "lJ4tXiSG" = _lJ4tXiSG;
+        "hEg57yeg" = _hEg57yeg;
         "forge-1.20.1" = _TPgdBHFI;
         "forge-1.20.4" = _EgxY8wiZ;
         "forge-1.18.2" = _Z8xtlRqM;
@@ -518,7 +536,8 @@ let
         "neoforge-26.1.1" = _D2Id3cvT;
         "neoforge-26.1.2" = _NdD8m8pH;
         "neoforge-26.2" = _4W62gkM4;
-        "neoforge-26.3" = _aDqZPFHt;
+        "neoforge-26.3" = _lJ4tXiSG;
+        "neoforge-26.4" = _hEg57yeg;
         "fabric-1.21.5" = _LNHhpzOe;
         "fabric-1.21.7" = _HyObqHFs;
         "fabric-1.21.8" = _84wBUJWn;
@@ -531,7 +550,7 @@ let
         "fabric-26.1.1" = _i7vYfoCr;
         "fabric-26.1.2" = _SpGpkOPh;
         "fabric-26.2" = _MrjsgJwR;
-        "fabric-26.3" = _xYCdL31w;
+        "fabric-26.3" = _aFhoa5XF;
         "fabric-1.20.1" = _bNCVKWhW;
         "fabric-1.21.4" = _nLFuZ8t6;
         "quilt-1.21.1" = _SeqqKQPI;
@@ -546,7 +565,8 @@ let
         "pkg-2.0.2" = _f5JC3TEH;
         "pkg-2.0.3" = _nVy350zS;
         "pkg-3.0.0" = _XQGVvztJ;
-        "default" = _XQGVvztJ;
+        "pkg-3.0.1" = _hEg57yeg;
+        "default" = _hEg57yeg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "homesteads";

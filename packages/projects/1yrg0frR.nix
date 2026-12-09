@@ -21,21 +21,35 @@ let
             "file" = "vreds-hoplite-weapons-0.1.3.jar";
             "hash" = "sha512-LHAEuwOr6mSpNyd4Ev3c5fI8G6Jfn3lR0nDqqfl/keDTsyr0etbQBqbcrnJdxysigqOdRSI8yGkhDguIfKDQVQ==";
         };
+        _x62kW4ah = {
+            "id" = "x62kW4ah";
+            "file" = "vred's Hoplite Weapons [DP] v0.1.4.zip";
+            "hash" = "sha512-qGURNzNa3btmo/91AWsmzCJig/4tEmmW/rtTlRxj7kV2NTYT9pNfOwJ+wK+RuIoL6++TsLMFXsjSx4LkrQTbFg==";
+        };
+        _fFn6EIp3 = {
+            "id" = "fFn6EIp3";
+            "file" = "vreds-hoplite-weapons-0.1.4.jar";
+            "hash" = "sha512-Q2+cFnhqQDHzyxzwF7e/cA1oPVdQugse3zTB0rCEzuN4FNaN471zWCYnoarnTQY0zu7mCK5c/tTIRxxezGQzng==";
+        };
     in {
         "JBAAFXIS" = _JBAAFXIS;
         "9drvb6f7" = _9drvb6f7;
         "CBwEcD9f" = _CBwEcD9f;
         "RDjOTzN5" = _RDjOTzN5;
-        "datapack-1.21.11" = _CBwEcD9f;
-        "fabric-1.21.11" = _RDjOTzN5;
-        "forge-1.21.11" = _RDjOTzN5;
-        "neoforge-1.21.11" = _RDjOTzN5;
-        "quilt-1.21.11" = _RDjOTzN5;
+        "x62kW4ah" = _x62kW4ah;
+        "fFn6EIp3" = _fFn6EIp3;
+        "datapack-1.21.11" = _x62kW4ah;
+        "fabric-1.21.11" = _fFn6EIp3;
+        "forge-1.21.11" = _fFn6EIp3;
+        "neoforge-1.21.11" = _fFn6EIp3;
+        "quilt-1.21.11" = _fFn6EIp3;
         "pkg-0.1.1" = _JBAAFXIS;
         "pkg-0.1.2" = _9drvb6f7;
         "pkg-0.1.3" = _CBwEcD9f;
         "pkg-0.1.3+mod" = _RDjOTzN5;
-        "default" = _RDjOTzN5;
+        "pkg-0.1.4" = _x62kW4ah;
+        "pkg-0.1.4+mod" = _fFn6EIp3;
+        "default" = _fFn6EIp3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vreds-hoplite-weapons";

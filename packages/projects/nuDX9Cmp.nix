@@ -546,6 +546,11 @@ let
             "file" = "End-Parasitize and Convert All-0.149-1.20.1.jar";
             "hash" = "sha512-RJT1HT+UBtKY20f7yCCXQTg/XoHGmA0UhTH+23GpNs1wC6P5f6t7x2SAWS81loZVlWuK/BdYnkIkwy+WfdX/8g==";
         };
+        _HiJ1FRIv = {
+            "id" = "HiJ1FRIv";
+            "file" = "End-Parasitize and Convert All-0.149-1.21.1.jar";
+            "hash" = "sha512-/Waod9iHBFvAS4daB04BIZs8oU8x7sRGg5pS7NEJL+B8W5If8iGGlN+vwlqhde1n9mBeFdQlzLVu11p06ntotg==";
+        };
     in {
         "LbUCbmhx" = _LbUCbmhx;
         "IG51hd1O" = _IG51hd1O;
@@ -656,9 +661,11 @@ let
         "WemAhj7C" = _WemAhj7C;
         "JD7SvS61" = _JD7SvS61;
         "sTltEqhr" = _sTltEqhr;
+        "HiJ1FRIv" = _HiJ1FRIv;
         "forge-1.20.1" = _sTltEqhr;
         "forge-1.12.2" = _GU2CXfkn;
         "neoforge-26.1.2" = _WemAhj7C;
+        "neoforge-1.21.1" = _HiJ1FRIv;
         "pkg-0.3.3" = _LbUCbmhx;
         "pkg-0.3.3a" = _IG51hd1O;
         "pkg-0.3.3b" = _1vxdz2mH;
@@ -750,8 +757,8 @@ let
         "pkg-0.148n" = _YArL296J;
         "pkg-0.148o" = _WemAhj7C;
         "pkg-0.148p" = _JD7SvS61;
-        "pkg-0.149" = _sTltEqhr;
-        "default" = _sTltEqhr;
+        "pkg-0.149" = _HiJ1FRIv;
+        "default" = _HiJ1FRIv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "epca";

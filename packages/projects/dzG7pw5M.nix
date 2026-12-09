@@ -171,6 +171,11 @@ let
             "file" = "advancements_plus-1.6.2.jar";
             "hash" = "sha512-JwTXDfTc39L6m+tYqyonWrSTwaIkXsvUdznJRpqQdY1hs/b5ULVj7dfCpmMtDW+om8kOwjN/04wWc+0JhmU6nw==";
         };
+        _KmZ1zwZd = {
+            "id" = "KmZ1zwZd";
+            "file" = "Advancements+ Deeply Frozen.zip";
+            "hash" = "sha512-qRhQjbP8b7n+Zq8rPd9nPY9a3QojmuxPacVdXG/l3Wxk/2A68hEsWkZuIrXvsBNC93mgt+Pu3iQd2HBJ3kj5sw==";
+        };
     in {
         "LVM9L0aR" = _LVM9L0aR;
         "1tMrzgug" = _1tMrzgug;
@@ -206,6 +211,7 @@ let
         "nucLjyTD" = _nucLjyTD;
         "4WINEeGw" = _4WINEeGw;
         "5BWmxbxa" = _5BWmxbxa;
+        "KmZ1zwZd" = _KmZ1zwZd;
         "datapack-1.21.7" = _77GUP2A9;
         "datapack-1.21.8" = _77GUP2A9;
         "datapack-1.21.9" = _jj1grCBh;
@@ -218,6 +224,7 @@ let
         "datapack-1.21.1" = _vWXRSytg;
         "datapack-26.2" = _dDwJM2XE;
         "datapack-26.3" = _4WINEeGw;
+        "datapack-26.4" = _KmZ1zwZd;
         "fabric-1.21.7" = _Tqs2gnO7;
         "fabric-1.21.8" = _Tqs2gnO7;
         "fabric-1.21.9" = _cTcQhtjd;
@@ -298,7 +305,8 @@ let
         "pkg-1.6.1+" = _nucLjyTD;
         "pkg-1.6.2" = _4WINEeGw;
         "pkg-1.6.2+" = _5BWmxbxa;
-        "default" = _5BWmxbxa;
+        "pkg-1.7" = _KmZ1zwZd;
+        "default" = _KmZ1zwZd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advancements_plus";

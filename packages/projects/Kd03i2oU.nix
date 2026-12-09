@@ -826,6 +826,11 @@ let
             "file" = "enchantmentdisabler-fabric-3.4.11+26.1.2.jar";
             "hash" = "sha512-vPDSEQtQ0F6FBzlT8gTYNQfNMOkbNBNXCSGxLkiqiz/1RQOstAHjQQuZzt23wKpDj6yWX0gMs9uoxwcCAmsEYA==";
         };
+        _j8XeqpSa = {
+            "id" = "j8XeqpSa";
+            "file" = "enchantmentdisabler-fabric-3.4.11+26.4.jar";
+            "hash" = "sha512-7Hj4k1ypFwiKAp+SzI9r8wQ6jCBJd7fOrKbM8RBZCLog5sOjI26cbDT25OJm3V6F8Hf0Z2vGiF4ezoKvUNhSxA==";
+        };
     in {
         "yxcYoDi3" = _yxcYoDi3;
         "mODLjtuE" = _mODLjtuE;
@@ -992,6 +997,7 @@ let
         "I78tvc0o" = _I78tvc0o;
         "C20Y6UYZ" = _C20Y6UYZ;
         "m9WbEHru" = _m9WbEHru;
+        "j8XeqpSa" = _j8XeqpSa;
         "fabric-1.20.1" = _pJ60xb1I;
         "fabric-1.19.4" = _pJ60xb1I;
         "fabric-1.19.2" = _dcGYBM2V;
@@ -1021,6 +1027,7 @@ let
         "fabric-26.1.2" = _m9WbEHru;
         "fabric-26.2" = _I78tvc0o;
         "fabric-26.3" = _1IyZxV0T;
+        "fabric-26.4" = _j8XeqpSa;
         "neoforge-1.21" = _yIBopqS6;
         "neoforge-1.21.1" = _yIBopqS6;
         "neoforge-1.21.2" = _nqZq27sT;
@@ -1145,7 +1152,8 @@ let
         "pkg-3.4.11+26.3" = _8D9sqMPq;
         "pkg-3.4.11+26.1.2" = _m9WbEHru;
         "pkg-3.4.11+26.2" = _C20Y6UYZ;
-        "default" = _m9WbEHru;
+        "pkg-3.4.11+26.4" = _j8XeqpSa;
+        "default" = _j8XeqpSa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-disabler";

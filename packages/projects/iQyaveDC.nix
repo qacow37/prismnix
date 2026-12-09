@@ -96,6 +96,11 @@ let
             "file" = "globalization-26.3.0.jar";
             "hash" = "sha512-Dk+lv8iE9on89b4j1RIDF6RNfdnqbA0aUf/eRUs1XM16jMHTfTcJmsfAQt7Z1F0i8LQqW/e/v7HR35NGAMTUog==";
         };
+        _UStOaVmG = {
+            "id" = "UStOaVmG";
+            "file" = "globalization-26.4.0.jar";
+            "hash" = "sha512-RgXQkMVJTqpjAdTDjo7hjlnV5IR7wuKZLn94YMvVnH5zF6v2wrCy4MjA2IAb4tPJzzb08swBpp6XP6cdaL5MiA==";
+        };
     in {
         "9udxoVgH" = _9udxoVgH;
         "PNv6q2bA" = _PNv6q2bA;
@@ -116,6 +121,7 @@ let
         "PNnrHdcz" = _PNnrHdcz;
         "qtY62XvR" = _qtY62XvR;
         "MTPbcbKf" = _MTPbcbKf;
+        "UStOaVmG" = _UStOaVmG;
         "fabric-1.19.3" = _9udxoVgH;
         "fabric-1.19.4" = _PNv6q2bA;
         "fabric-1.20" = _DR9XNaEr;
@@ -142,6 +148,7 @@ let
         "fabric-26.1.2" = _PNnrHdcz;
         "fabric-26.2" = _qtY62XvR;
         "fabric-26.3" = _MTPbcbKf;
+        "fabric-26.4" = _UStOaVmG;
         "pkg-1.0.0" = _9udxoVgH;
         "pkg-1.1.0" = _PNv6q2bA;
         "pkg-1.1.1" = _DR9XNaEr;
@@ -161,7 +168,8 @@ let
         "pkg-26.1.0" = _PNnrHdcz;
         "pkg-26.2.0" = _qtY62XvR;
         "pkg-26.3.0" = _MTPbcbKf;
-        "default" = _MTPbcbKf;
+        "pkg-26.4.0" = _UStOaVmG;
+        "default" = _UStOaVmG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "globalization";

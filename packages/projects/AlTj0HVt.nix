@@ -276,6 +276,16 @@ let
             "file" = "autoshield-reborn-1.3.0+26.3.jar";
             "hash" = "sha512-S6W94+X8c+MJkuo/9PLTp2XgtDQSaFUKlOQ+uW9l/umBgffHBjmTKJDwOkpF+lLdP4k/b0syPdG87dp00WAzgA==";
         };
+        _hWo4NJyK = {
+            "id" = "hWo4NJyK";
+            "file" = "autoshield-reborn-1.5.0+26.4-neoforge.jar";
+            "hash" = "sha512-jsRwVvUBZEgljuzylYW7t632NoM0YGVkMCDw3cB2Ej/OpvjiOjDqKLJ1Hrdf5GGMDMMLtVL+aJdpRnVq0ErlzQ==";
+        };
+        _syubpWZv = {
+            "id" = "syubpWZv";
+            "file" = "autoshield-reborn-1.5.0+26.4.jar";
+            "hash" = "sha512-RAV0vdz3i7+3CNczFWLrNKH73MnGhvd1GdwjMvCOzYllo1FG3rAYYpIyYvpzsFzZCS5BXLow4lYEoZ6jtOztzQ==";
+        };
     in {
         "qrPIPiOl" = _qrPIPiOl;
         "KF3PDMLI" = _KF3PDMLI;
@@ -332,6 +342,8 @@ let
         "O6S7WpwN" = _O6S7WpwN;
         "m0x7LIoW" = _m0x7LIoW;
         "Pkocwq4m" = _Pkocwq4m;
+        "hWo4NJyK" = _hWo4NJyK;
+        "syubpWZv" = _syubpWZv;
         "fabric-26.1" = _nPMHngrM;
         "fabric-26.1.1" = _nPMHngrM;
         "fabric-26.1.2" = _nPMHngrM;
@@ -365,6 +377,7 @@ let
         "fabric-26.3-snapshot-6" = _U2WoVkj2;
         "fabric-26.3-snapshot-7" = _O6S7WpwN;
         "fabric-26.3" = _Pkocwq4m;
+        "fabric-26.4" = _syubpWZv;
         "neoforge-26.1" = _j35S7eFA;
         "neoforge-26.1.1" = _j35S7eFA;
         "neoforge-26.1.2" = _j35S7eFA;
@@ -393,6 +406,7 @@ let
         "neoforge-1.21.7" = _xHf2dc8h;
         "neoforge-1.21.8" = _xHf2dc8h;
         "neoforge-26.3" = _m0x7LIoW;
+        "neoforge-26.4" = _hWo4NJyK;
         "forge-1.20.1" = _imFg4tlo;
         "forge-1.20.5" = _5r7IrvK9;
         "forge-1.20.6" = _5r7IrvK9;
@@ -479,7 +493,9 @@ let
         "pkg-1.2.1+26.3" = _O6S7WpwN;
         "pkg-1.3.0+26.3-neoforge" = _m0x7LIoW;
         "pkg-1.3.0+26.3" = _Pkocwq4m;
-        "default" = _Pkocwq4m;
+        "pkg-1.5.0+26.4-neoforge" = _hWo4NJyK;
+        "pkg-1.5.0+26.4" = _syubpWZv;
+        "default" = _syubpWZv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autoshield-reborn";

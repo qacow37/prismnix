@@ -151,6 +151,16 @@ let
             "file" = "unlock-all-recipes-1.0.0.jar";
             "hash" = "sha512-6fPRhWsAb34L4ovbZCQbbUKw4slM4U4hTO0lR2ZDn5ehKdtaWyabADX8nZGDOcT5WRBbHU8esx0buqI15ZpRMg==";
         };
+        _k6lJIErK = {
+            "id" = "k6lJIErK";
+            "file" = "unlock-all-recipes-1.0.0-mc26.4.zip";
+            "hash" = "sha512-HVqQGyEY7YsMpbovoEKS3euogjBG4cLS4QIkIepf/PG0T1oighvuplEuQAr/N1LAl/S2Uc6TcZxmUmMiR5wghA==";
+        };
+        _ujoV9FDB = {
+            "id" = "ujoV9FDB";
+            "file" = "unlock-all-recipes-1.0.0.jar";
+            "hash" = "sha512-Ma12T3v9qZcYLcdEpwEylJulKhFtuM7WtZ0JpAEvUwn0hzq3dYl3+BLPft8rIzKXoJXy22pdju9BHeAquSeP9w==";
+        };
     in {
         "JfNvHxxb" = _JfNvHxxb;
         "OXaU27GS" = _OXaU27GS;
@@ -182,6 +192,8 @@ let
         "xFDSn2Qy" = _xFDSn2Qy;
         "GqBLBy7x" = _GqBLBy7x;
         "xhyOnRmb" = _xhyOnRmb;
+        "k6lJIErK" = _k6lJIErK;
+        "ujoV9FDB" = _ujoV9FDB;
         "datapack-1.20.3" = _JfNvHxxb;
         "datapack-1.20.4" = _JfNvHxxb;
         "datapack-1.20.5" = _X0rhWFpW;
@@ -203,6 +215,7 @@ let
         "datapack-26.1.2" = _rKwPOeZM;
         "datapack-26.2" = _JF5PBGD2;
         "datapack-26.3" = _GqBLBy7x;
+        "datapack-26.4" = _k6lJIErK;
         "fabric-1.20.3" = _OXaU27GS;
         "fabric-1.20.4" = _OXaU27GS;
         "fabric-1.20.5" = _bQMOTwqb;
@@ -224,6 +237,7 @@ let
         "fabric-26.1.2" = _aA1hdaRV;
         "fabric-26.2" = _xFDSn2Qy;
         "fabric-26.3" = _xhyOnRmb;
+        "fabric-26.4" = _ujoV9FDB;
         "forge-1.20.3" = _OXaU27GS;
         "forge-1.20.4" = _OXaU27GS;
         "forge-1.20.5" = _bQMOTwqb;
@@ -245,6 +259,7 @@ let
         "forge-26.1.2" = _aA1hdaRV;
         "forge-26.2" = _xFDSn2Qy;
         "forge-26.3" = _xhyOnRmb;
+        "forge-26.4" = _ujoV9FDB;
         "quilt-1.20.3" = _OXaU27GS;
         "quilt-1.20.4" = _OXaU27GS;
         "quilt-1.20.5" = _bQMOTwqb;
@@ -266,6 +281,7 @@ let
         "quilt-26.1.2" = _aA1hdaRV;
         "quilt-26.2" = _xFDSn2Qy;
         "quilt-26.3" = _xhyOnRmb;
+        "quilt-26.4" = _ujoV9FDB;
         "neoforge-1.21.2" = _wJRLHmDL;
         "neoforge-1.21.3" = _wJRLHmDL;
         "neoforge-1.21.4" = _ImfA4s3G;
@@ -281,6 +297,7 @@ let
         "neoforge-26.1.2" = _aA1hdaRV;
         "neoforge-26.2" = _xFDSn2Qy;
         "neoforge-26.3" = _xhyOnRmb;
+        "neoforge-26.4" = _ujoV9FDB;
         "pkg-26.1" = _JfNvHxxb;
         "pkg-26.1+mod" = _OXaU27GS;
         "pkg-41.1" = _X0rhWFpW;
@@ -308,9 +325,9 @@ let
         "pkg-101.1+mod" = _aA1hdaRV;
         "pkg-107.1" = _JF5PBGD2;
         "pkg-107.1+mod" = _xFDSn2Qy;
-        "pkg-1.0.0" = _GqBLBy7x;
-        "pkg-1.0.0+mod" = _xhyOnRmb;
-        "default" = _xhyOnRmb;
+        "pkg-1.0.0" = _k6lJIErK;
+        "pkg-1.0.0+mod" = _ujoV9FDB;
+        "default" = _ujoV9FDB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unlock-all-recipes";
