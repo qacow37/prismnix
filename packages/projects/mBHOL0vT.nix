@@ -31,6 +31,11 @@ let
             "file" = "TravelBag-1.0.4.jar";
             "hash" = "sha512-76VpF8m5OIPD8TKVOrEB8CRtLqxJhSDe7cqWyJhOUmDbXgX4tX8ffcQBRc8u5ujK7ltm0k8PDtNVcTUWMVIsYA==";
         };
+        _lYRPGAIZ = {
+            "id" = "lYRPGAIZ";
+            "file" = "TravelBag-1.1.0.jar";
+            "hash" = "sha512-+MlgXHkYPkhmB0hEQNC2Y0IsHdrLukpqVNXA8OrNxCzWNfDAxw7L+tMaOyiXrXVrQNHTdjGR0j6FFY8QqZxRaQ==";
+        };
     in {
         "HogL5Nod" = _HogL5Nod;
         "3FBK5g5q" = _3FBK5g5q;
@@ -38,15 +43,18 @@ let
         "oxPDBog5" = _oxPDBog5;
         "KUFRYsrD" = _KUFRYsrD;
         "1wVCzDPn" = _1wVCzDPn;
+        "lYRPGAIZ" = _lYRPGAIZ;
         "fabric-26.1.2" = _3FBK5g5q;
         "fabric-26.2" = _oxPDBog5;
         "fabric-26.3" = _1wVCzDPn;
+        "fabric-26.4" = _lYRPGAIZ;
         "pkg-1.0.0" = _HogL5Nod;
         "pkg-1.0.1" = _7jA771Db;
         "pkg-1.0.2" = _oxPDBog5;
         "pkg-1.0.3" = _KUFRYsrD;
         "pkg-1.0.4" = _1wVCzDPn;
-        "default" = _1wVCzDPn;
+        "pkg-1.1.0" = _lYRPGAIZ;
+        "default" = _lYRPGAIZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "travelbag";

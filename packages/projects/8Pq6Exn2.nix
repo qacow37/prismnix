@@ -1246,6 +1246,21 @@ let
             "file" = "packed_packs-fabric-2.5.0+26.3.jar";
             "hash" = "sha512-eDPZ/qw5vIMaEWRXvyje7KxavhfmSG0iDhLA95+oKH4Cp9JQDn7qpniKOtvYAsrcDBl8H3pV2Y09UoXZK7GMZQ==";
         };
+        _fK8hGym9 = {
+            "id" = "fK8hGym9";
+            "file" = "packed_packs-neoforge-2.5.0+26.4.jar";
+            "hash" = "sha512-wvplY7wVKTU0o/N9ENwuFCHA53n4l2DBSO5dCRwEhczj2GrgGF+Ra2Mkrz68RkCcps+dDKY4RL9YukykNYZbHg==";
+        };
+        _u9Et7XxD = {
+            "id" = "u9Et7XxD";
+            "file" = "packed_packs-neoforge-2.5.1+26.4.jar";
+            "hash" = "sha512-HFm3HJZNHY80AdVvOwcRNbIhNd2ypzf1glrXfKp8w8dauCdVB9Nz8B//eeMGSlRMckaSEhYYioIlK6UDnoKEzQ==";
+        };
+        _ZZ3BTQw6 = {
+            "id" = "ZZ3BTQw6";
+            "file" = "packed_packs-fabric-2.5.1+26.4.jar";
+            "hash" = "sha512-ceckXUAjSj+T68M+f+fUlm7/0lc3w//SQrpuopblxLB95/TfxIf3wjWtEz9z0KBJmUO2R9GnJlac66QgMXPNTg==";
+        };
     in {
         "WmDsfUqe" = _WmDsfUqe;
         "w8EkmVII" = _w8EkmVII;
@@ -1496,6 +1511,9 @@ let
         "HPDSQFkr" = _HPDSQFkr;
         "2i4g1v2z" = _2i4g1v2z;
         "Zc3v6mJN" = _Zc3v6mJN;
+        "fK8hGym9" = _fK8hGym9;
+        "u9Et7XxD" = _u9Et7XxD;
+        "ZZ3BTQw6" = _ZZ3BTQw6;
         "fabric-1.21.1" = _AM1P5LLs;
         "fabric-1.21.4" = _D0yhWmlU;
         "fabric-1.21.5" = _epy9fSAG;
@@ -1516,6 +1534,7 @@ let
         "fabric-26.3-rc-3" = _cOPep7M0;
         "fabric-26.3" = _Zc3v6mJN;
         "fabric-26.4-rc-1" = _HPDSQFkr;
+        "fabric-26.4" = _ZZ3BTQw6;
         "neoforge-1.21.1" = _UbebVnvw;
         "neoforge-1.21.4" = _fhVrEVYa;
         "neoforge-1.21.5" = _CkvzNTpm;
@@ -1534,6 +1553,9 @@ let
         "neoforge-26.2" = _qtSUuJfC;
         "neoforge-26.3-rc-3" = _dt3n0iKE;
         "neoforge-26.3" = _2i4g1v2z;
+        "neoforge-26.4-rc-1" = _fK8hGym9;
+        "neoforge-26.4-rc-2" = _fK8hGym9;
+        "neoforge-26.4" = _u9Et7XxD;
         "pkg-1.0.0-beta+1.21.1" = _WmDsfUqe;
         "pkg-1.0.0-beta+1.21.4" = _w8EkmVII;
         "pkg-1.0.0-beta+1.21.5" = _zU9fF3Sq;
@@ -1701,9 +1723,10 @@ let
         "pkg-2.5.0+1.21.11" = _YUVfP9E5;
         "pkg-2.5.0+26.1" = _AFbtgZ8l;
         "pkg-2.5.0+26.2" = _FUorv1ot;
-        "pkg-2.5.0+26.4" = _HPDSQFkr;
+        "pkg-2.5.0+26.4" = _fK8hGym9;
         "pkg-2.5.0+26.3" = _Zc3v6mJN;
-        "default" = _Zc3v6mJN;
+        "pkg-2.5.1+26.4" = _ZZ3BTQw6;
+        "default" = _ZZ3BTQw6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packed-packs";

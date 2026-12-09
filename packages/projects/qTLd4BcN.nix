@@ -46,6 +46,11 @@ let
             "file" = "yippee-silverfish-v1-0-0-mc-26-3.zip";
             "hash" = "sha512-iM6fYCS8FTR43vATZDblB0odY+8yx6tIlxzsAhWwVHtNY3O33w5DQq0XsQItHUgsLSnrmvpzGl2lFDETWWic3Q==";
         };
+        _gWsgOgDF = {
+            "id" = "gWsgOgDF";
+            "file" = "yippee-silverfish-v1-0-0-mc-26-4.zip";
+            "hash" = "sha512-yeX1wengq4CiWxxhD51qkiTwZQmQxaJjcZ1AbofAmRqmL1l37RXhQVisH19goC0y+mGsOwhDteClB2sMyPLMbg==";
+        };
     in {
         "Qa8g998l" = _Qa8g998l;
         "KnmWs6Fe" = _KnmWs6Fe;
@@ -56,6 +61,7 @@ let
         "KikmUyiQ" = _KikmUyiQ;
         "X2rG60cs" = _X2rG60cs;
         "VAmwTFRx" = _VAmwTFRx;
+        "gWsgOgDF" = _gWsgOgDF;
         "minecraft-1.7.2" = _sI9Y01mA;
         "minecraft-1.7.3" = _sI9Y01mA;
         "minecraft-1.7.4" = _sI9Y01mA;
@@ -132,14 +138,15 @@ let
         "minecraft-1.21.6" = _sI9Y01mA;
         "minecraft-1.21.7" = _sI9Y01mA;
         "minecraft-1.21.8" = _sI9Y01mA;
-        "minecraft-1.21.9" = _VAmwTFRx;
-        "minecraft-1.21.10" = _VAmwTFRx;
-        "minecraft-1.21.11" = _VAmwTFRx;
-        "minecraft-26.1" = _VAmwTFRx;
-        "minecraft-26.1.1" = _VAmwTFRx;
-        "minecraft-26.1.2" = _VAmwTFRx;
-        "minecraft-26.2" = _VAmwTFRx;
-        "minecraft-26.3" = _VAmwTFRx;
+        "minecraft-1.21.9" = _gWsgOgDF;
+        "minecraft-1.21.10" = _gWsgOgDF;
+        "minecraft-1.21.11" = _gWsgOgDF;
+        "minecraft-26.1" = _gWsgOgDF;
+        "minecraft-26.1.1" = _gWsgOgDF;
+        "minecraft-26.1.2" = _gWsgOgDF;
+        "minecraft-26.2" = _gWsgOgDF;
+        "minecraft-26.3" = _gWsgOgDF;
+        "minecraft-26.4" = _gWsgOgDF;
         "pkg-v1.0.0-mc-1.21.4" = _Qa8g998l;
         "pkg-v1.0.0-mc-1.21.5" = _KnmWs6Fe;
         "pkg-v1.0.0-mc-1.21.6" = _UsBp0WbP;
@@ -149,7 +156,8 @@ let
         "pkg-v1.0.0-mc-26.1" = _KikmUyiQ;
         "pkg-v1.0.0-mc-26.2" = _X2rG60cs;
         "pkg-v1.0.0-mc-26.3" = _VAmwTFRx;
-        "default" = _VAmwTFRx;
+        "pkg-v1.0.0-mc-26.4" = _gWsgOgDF;
+        "default" = _gWsgOgDF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yippee-silverfish";

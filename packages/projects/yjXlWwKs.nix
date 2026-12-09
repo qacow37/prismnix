@@ -111,6 +111,21 @@ let
             "file" = "cherry_village-1.0.3-26.3-Forge.jar";
             "hash" = "sha512-ny1M3GvkjXJDsbu/0DZfp8aALvF/afGHA5/57VD/SHjDbVIXEjGFcDSebNOJ7ltfPeeoAtthf4NIbfzmdyD/hg==";
         };
+        _PtqoOdC8 = {
+            "id" = "PtqoOdC8";
+            "file" = "cherry_village-1.0.3-26.4-Fabric.jar";
+            "hash" = "sha512-bI1TDBVBmrEh2Nr1HRawC9vlEJUIgr6GD1r+vKSQ7R50HWYvp9ygG4fhpq0Kdwvo51ltKilB5IyOJ9FQ+4O9Kg==";
+        };
+        _hELdxhKY = {
+            "id" = "hELdxhKY";
+            "file" = "cherry_village-1.0.3-26.4-NeoForge.jar";
+            "hash" = "sha512-Kt5Ny4JuPUtGv88NqAYS5sNglgEE5/P7s4z97EeCDbUoQq2Rb1Q2Kq1dO3bdQQYjrKf4reioTQJXqcRYiVJUyQ==";
+        };
+        _hfsUnrDf = {
+            "id" = "hfsUnrDf";
+            "file" = "Cherry_Village-common-26.4-unspecified.zip";
+            "hash" = "sha512-k30fENo9bM9Ayw4CNG/343IBgI83Si7dGLvLVfTS+PDMBVaimvQlLspMIxQfYIz57leA6VYSrzAiaoiC48JTHQ==";
+        };
     in {
         "hWGsH2bM" = _hWGsH2bM;
         "jekgspxi" = _jekgspxi;
@@ -134,6 +149,9 @@ let
         "zPShf5fN" = _zPShf5fN;
         "saGE9Kb1" = _saGE9Kb1;
         "5xIyhDqe" = _5xIyhDqe;
+        "PtqoOdC8" = _PtqoOdC8;
+        "hELdxhKY" = _hELdxhKY;
+        "hfsUnrDf" = _hfsUnrDf;
         "datapack-1.20" = _hWGsH2bM;
         "datapack-1.20.1" = _hWGsH2bM;
         "datapack-1.20.2" = _hWGsH2bM;
@@ -158,6 +176,7 @@ let
         "datapack-26.1.2" = _Ctq6nKkn;
         "datapack-26.2" = _Ctq6nKkn;
         "datapack-26.3" = _xynZmdLA;
+        "datapack-26.4" = _hfsUnrDf;
         "fabric-1.20" = _L484i0De;
         "fabric-1.20.1" = _L484i0De;
         "fabric-1.20.2" = _L484i0De;
@@ -182,6 +201,7 @@ let
         "fabric-26.1.2" = _8LsyPNHs;
         "fabric-26.2" = _8LsyPNHs;
         "fabric-26.3" = _zPShf5fN;
+        "fabric-26.4" = _PtqoOdC8;
         "forge-1.20" = _mVdmDjQm;
         "forge-1.20.1" = _mVdmDjQm;
         "forge-1.20.2" = _mVdmDjQm;
@@ -223,6 +243,7 @@ let
         "neoforge-26.1.2" = _2rW1wbRO;
         "neoforge-26.2" = _2rW1wbRO;
         "neoforge-26.3" = _saGE9Kb1;
+        "neoforge-26.4" = _hELdxhKY;
         "pkg-1.20.1-unspecified" = _hWGsH2bM;
         "pkg-1.21.1-unspecified" = _jekgspxi;
         "pkg-1.20.1-1.0.0-Fabric" = _g6BJ55ke;
@@ -245,7 +266,10 @@ let
         "pkg-1.0.3-26.3-Fabric" = _zPShf5fN;
         "pkg-1.0.3-26.3-NeoForge" = _saGE9Kb1;
         "pkg-1.0.3-26.3-Forge" = _5xIyhDqe;
-        "default" = _5xIyhDqe;
+        "pkg-1.0.3-26.4-Fabric" = _PtqoOdC8;
+        "pkg-1.0.3-26.4-NeoForge" = _hELdxhKY;
+        "pkg-26.4" = _hfsUnrDf;
+        "default" = _hfsUnrDf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cherryvillage";

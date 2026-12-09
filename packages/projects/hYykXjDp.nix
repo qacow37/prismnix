@@ -1931,6 +1931,16 @@ let
             "file" = "fzzy_config-0.7.7+fix1+1.21+neoforge.jar";
             "hash" = "sha512-fqB0rCvuNHGiE+1uVdO+r97RZjHqUX7LxnETJPavgraXydORqq3O//Z+2hPV3MK/tQETc8c6cBV2EGC22JzxXA==";
         };
+        _y3gu5Fw4 = {
+            "id" = "y3gu5Fw4";
+            "file" = "fzzy_config-0.7.7+26.4.jar";
+            "hash" = "sha512-5KDKAv1m5tbdezylGGFvs88bsoU9HQWw1a9UugXpDqAmlHu4XakBey4HiUPOCjnizyV01Ip6I0jxTUbzmrbw7w==";
+        };
+        _JFuqSmSX = {
+            "id" = "JFuqSmSX";
+            "file" = "fzzy_config-0.7.7+26.4+neoforge.jar";
+            "hash" = "sha512-UAcQSNM49Y9L4tTidxTT1pUGL9bZ9lHpNsrT6jkuQY6UzTnbNe5xLusmwZhbBHakJJz18DFwvXg7BZ/pzMLUpw==";
+        };
     in {
         "tEFdzg81" = _tEFdzg81;
         "oH9tBYMC" = _oH9tBYMC;
@@ -2318,6 +2328,8 @@ let
         "FS7j9uST" = _FS7j9uST;
         "81mqutcg" = _81mqutcg;
         "jRuOkBAG" = _jRuOkBAG;
+        "y3gu5Fw4" = _y3gu5Fw4;
+        "JFuqSmSX" = _JFuqSmSX;
         "fabric-1.20.1" = _JHYH0fYB;
         "fabric-1.20.5" = _Ozzrjblv;
         "fabric-1.20.6" = _Ozzrjblv;
@@ -2353,6 +2365,7 @@ let
         "fabric-26.1.2" = _EzFtPUO0;
         "fabric-26.2" = _tZ4vc79R;
         "fabric-26.3" = _YkOumqzV;
+        "fabric-26.4" = _y3gu5Fw4;
         "quilt-1.20.1" = _qkBkQTfU;
         "quilt-1.20.5" = _Ozzrjblv;
         "quilt-1.20.6" = _Ozzrjblv;
@@ -2409,6 +2422,7 @@ let
         "neoforge-26.1.2" = _hvFMM0p9;
         "neoforge-26.2" = _DP6iNAD6;
         "neoforge-26.3" = _FS7j9uST;
+        "neoforge-26.4" = _JFuqSmSX;
         "pkg-0.2.0+1.20.1" = _tEFdzg81;
         "pkg-0.2.1+1.20.1" = _oH9tBYMC;
         "pkg-0.2.2+1.20.1" = _EYvP2dOL;
@@ -2793,7 +2807,9 @@ let
         "pkg-0.7.7+fix3+26.3+neoforge" = _FS7j9uST;
         "pkg-0.7.7+fix1+1.21.3+neoforge" = _81mqutcg;
         "pkg-0.7.7+fix1+1.21+neoforge" = _jRuOkBAG;
-        "default" = _jRuOkBAG;
+        "pkg-0.7.7+26.4" = _y3gu5Fw4;
+        "pkg-0.7.7+26.4+neoforge" = _JFuqSmSX;
+        "default" = _JFuqSmSX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fzzy-config";

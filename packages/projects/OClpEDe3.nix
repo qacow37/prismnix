@@ -861,6 +861,11 @@ let
             "file" = "villagerconfig-fabric-4.6.0+26.4-rc-1.jar";
             "hash" = "sha512-n3jRG0nST1ndUtowfTFr51k8pH8b2RPzctppi3wbzT73/aYChHebXhhVMsNXfnkKGI6NlbC0b63NjNpJuvtb4w==";
         };
+        _w1PDdoNr = {
+            "id" = "w1PDdoNr";
+            "file" = "villagerconfig-neoforge-4.6.0+26.4.jar";
+            "hash" = "sha512-djVGhcSr4uTmwMMc6qbkZbnemiZPgxLovIqm9uDglHGxPQLgR9ajwbw0NyvjOJQx06RNxPcOcm4vzubk5Bzq3Q==";
+        };
     in {
         "V1Dzs4y7" = _V1Dzs4y7;
         "Hs2eQnyl" = _Hs2eQnyl;
@@ -1034,6 +1039,7 @@ let
         "6TJLAQvN" = _6TJLAQvN;
         "RR65iCKo" = _RR65iCKo;
         "kM1EKjFR" = _kM1EKjFR;
+        "w1PDdoNr" = _w1PDdoNr;
         "fabric-1.18.2" = _OcZAklfh;
         "fabric-1.19" = _cKn2SRkT;
         "fabric-1.19.1" = _cKn2SRkT;
@@ -1127,6 +1133,7 @@ let
         "neoforge-26.1.2" = _7lvysqc2;
         "neoforge-26.2" = _6TJLAQvN;
         "neoforge-26.3" = _RR65iCKo;
+        "neoforge-26.4" = _w1PDdoNr;
         "pkg-mc1.18.2-3.0.1-fabric" = _V1Dzs4y7;
         "pkg-mc1.18.2-3.0.2-fabric" = _Hs2eQnyl;
         "pkg-mc1.19-3.0.2-fabric" = _mJyPTfzG;
@@ -1299,7 +1306,8 @@ let
         "pkg-neoforge-4.6.0+26.2" = _6TJLAQvN;
         "pkg-neoforge-4.6.0+26.3" = _RR65iCKo;
         "pkg-fabric-4.6.0+26.4-rc-1" = _kM1EKjFR;
-        "default" = _kM1EKjFR;
+        "pkg-neoforge-4.6.0+26.4" = _w1PDdoNr;
+        "default" = _w1PDdoNr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villagerconfig";

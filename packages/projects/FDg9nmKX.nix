@@ -56,6 +56,11 @@ let
             "file" = "VoiceChatGroupMsg-1.1+26.3.jar";
             "hash" = "sha512-d6XimYV0/z/jiA6E3NUor1oqy52ihmAT9iR9amIFWKiZmywdYedqO1BgiCBqMXUgGwzXI0DLREI5q8KHIad8Ow==";
         };
+        _sXFgh6ui = {
+            "id" = "sXFgh6ui";
+            "file" = "VoiceChatGroupMsg-1.1+26.4.jar";
+            "hash" = "sha512-8EXAYZsdD3JCs0w3qDRhqpyGbnHiTF7ZJcrHLQ5rUaMoRmuZP0r5DhncugNi48xOSz3MjCqTKzj+7thWxCxeiA==";
+        };
     in {
         "HfovngjI" = _HfovngjI;
         "7FDncIvX" = _7FDncIvX;
@@ -68,6 +73,7 @@ let
         "EobiDCgy" = _EobiDCgy;
         "wjp9sIkL" = _wjp9sIkL;
         "PPeReRfZ" = _PPeReRfZ;
+        "sXFgh6ui" = _sXFgh6ui;
         "fabric-1.21" = _7FDncIvX;
         "fabric-1.21.1" = _7FDncIvX;
         "fabric-1.21.2" = _NV3sYQ8O;
@@ -84,6 +90,7 @@ let
         "fabric-26.1" = _EobiDCgy;
         "fabric-26.2" = _wjp9sIkL;
         "fabric-26.3" = _PPeReRfZ;
+        "fabric-26.4" = _sXFgh6ui;
         "pkg-1.0" = _HfovngjI;
         "pkg-1.0.1" = _7FDncIvX;
         "pkg-1.0.1+1.21.2" = _NV3sYQ8O;
@@ -95,7 +102,8 @@ let
         "pkg-1.1+26.1" = _EobiDCgy;
         "pkg-1.1+26.2" = _wjp9sIkL;
         "pkg-1.1+26.3" = _PPeReRfZ;
-        "default" = _PPeReRfZ;
+        "pkg-1.1+26.4" = _sXFgh6ui;
+        "default" = _sXFgh6ui;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-voice-chat-group-msg";

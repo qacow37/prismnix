@@ -36,6 +36,11 @@ let
             "file" = "neoforge[tl]taczlevel-1.2.0.jar";
             "hash" = "sha512-ai2t31V8D0+5Lj+bTIscJkaXLdXPGFECe1v7ubHOAx4GaWI4ak4olf7MQLvGDZu8UD8mXrpu8WUBZSA/9DFR/w==";
         };
+        _HEzRtQlS = {
+            "id" = "HEzRtQlS";
+            "file" = "forge1.20.1-Tacz1.2.0-taczlevel-1.0.0.jar";
+            "hash" = "sha512-cSihm4eQmK4Z8ckrCNYaR6g4hl802MTQUvrm2Bbnzk7wwOv4dEsbXNHr9j/byH714nwPkCPBMQJlqeJk1AJu+A==";
+        };
     in {
         "5kDBZgZZ" = _5kDBZgZZ;
         "2bu1QOSt" = _2bu1QOSt;
@@ -44,14 +49,15 @@ let
         "JDMKSE4g" = _JDMKSE4g;
         "SFgMkkQE" = _SFgMkkQE;
         "QLAqQt6a" = _QLAqQt6a;
-        "forge-1.20.1" = _SFgMkkQE;
+        "HEzRtQlS" = _HEzRtQlS;
+        "forge-1.20.1" = _HEzRtQlS;
         "neoforge-1.21.1" = _QLAqQt6a;
-        "pkg-1.0.0" = _5kDBZgZZ;
+        "pkg-1.0.0" = _HEzRtQlS;
         "pkg-1.1.0" = _zVqR6YEE;
         "pkg-1.2.0" = _QLAqQt6a;
         "pkg-1.2.0-hotfix" = _JDMKSE4g;
         "pkg-1.2.0-hotfix2" = _SFgMkkQE;
-        "default" = _QLAqQt6a;
+        "default" = _HEzRtQlS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "taczlevel";

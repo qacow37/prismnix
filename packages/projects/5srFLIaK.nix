@@ -1986,6 +1986,21 @@ let
             "file" = "better-clouds-1.15.1+26.3-fabric.jar";
             "hash" = "sha512-N2/t7dTwBjUNl3fsyncKqAhcEq8ztabEkdO1WkZmAtd55jyerlYMxRCgr9T73Y8YBHs5WLfH6LN0bJ3ovQLp1g==";
         };
+        _Fg05QSKW = {
+            "id" = "Fg05QSKW";
+            "file" = "better-clouds-1.16.0-beta.1+26.4-fabric.jar";
+            "hash" = "sha512-5U/r8KWXS7sbQmHklkTMREumnZg9mrhec++kTwKm3BLI1jWM3/1HrqQpFW4O5Azi3V5aHqCJuZ3GujRnaC+fBg==";
+        };
+        _rXjehJOy = {
+            "id" = "rXjehJOy";
+            "file" = "better-clouds-1.16.0-beta.2+26.4-fabric.jar";
+            "hash" = "sha512-flM7vZNVtzPSnbSSOQy7ECiJ6nO78oO+rrb9LvC+1SfoV0I9w7Nd6VYh9JEmvgY83wC8zVAb3dWywe13xBuydg==";
+        };
+        _NCJXrEGP = {
+            "id" = "NCJXrEGP";
+            "file" = "better-clouds-1.16.0-beta.2+26.4-neoforge.jar";
+            "hash" = "sha512-0kXMjYMOXOx5dC3OZisUpxY8xGh72QjdSpoKBPCqoKfAYwYcBV+4LQ7TmMgcV8wq8WAbwybbJJwlHkI7b2lj1g==";
+        };
     in {
         "2P4z29Lc" = _2P4z29Lc;
         "f4jg6EtK" = _f4jg6EtK;
@@ -2384,6 +2399,9 @@ let
         "X6JjeBvE" = _X6JjeBvE;
         "9XrdE3tu" = _9XrdE3tu;
         "TgYkWqbC" = _TgYkWqbC;
+        "Fg05QSKW" = _Fg05QSKW;
+        "rXjehJOy" = _rXjehJOy;
+        "NCJXrEGP" = _NCJXrEGP;
         "fabric-1.18.1" = _2EEKJCHK;
         "fabric-1.17.1" = _W1j4ucem;
         "fabric-1.18" = _2EEKJCHK;
@@ -2413,6 +2431,7 @@ let
         "fabric-26.1.2" = _Jf0v8y9Y;
         "fabric-26.2" = _6hLnIcGQ;
         "fabric-26.3" = _TgYkWqbC;
+        "fabric-26.4" = _rXjehJOy;
         "neoforge-1.21" = _UvRCtZxT;
         "neoforge-1.20.6" = _UrxGCQBN;
         "neoforge-1.20.4" = _MzeesNiG;
@@ -2430,6 +2449,7 @@ let
         "neoforge-26.1.2" = _nNnnD5Om;
         "neoforge-26.2" = _HLg3L2FJ;
         "neoforge-26.3" = _9XrdE3tu;
+        "neoforge-26.4" = _NCJXrEGP;
         "forge-1.20" = _hQgUzZa4;
         "forge-1.20.1" = _hQgUzZa4;
         "forge-1.21" = _ucwzanPQ;
@@ -2806,7 +2826,9 @@ let
         "pkg-1.15.0-beta.8" = _gd9idieP;
         "pkg-1.15.0" = _X6JjeBvE;
         "pkg-1.15.1" = _TgYkWqbC;
-        "default" = _TgYkWqbC;
+        "pkg-1.16.0-beta.1" = _Fg05QSKW;
+        "pkg-1.16.0-beta.2" = _NCJXrEGP;
+        "default" = _NCJXrEGP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-clouds";

@@ -106,6 +106,11 @@ let
             "file" = "chromakey-1.0.0-mc26.3.zip";
             "hash" = "sha512-1yMjofUjPxmSPg1wiwU8CKyEtMc1lYrllzjWCFlnX9DvnAlyeiVA+w/BEQGrjIt1yekRpDmY9vhX+pkWDchDmw==";
         };
+        _egHlCKIm = {
+            "id" = "egHlCKIm";
+            "file" = "chromakey-1.0.1-mc26.4.zip";
+            "hash" = "sha512-sIUnfXpx7RgNjiFnBxyxkz1Q8/lk5ui/nVnWbA+yDXOYoe6Iprs5JnARYPMOY+6IascjcR+23/fNigTnyxQw5g==";
+        };
     in {
         "USB8tiss" = _USB8tiss;
         "rjeiphwU" = _rjeiphwU;
@@ -128,6 +133,7 @@ let
         "9TniveXW" = _9TniveXW;
         "7DTYPtRo" = _7DTYPtRo;
         "PUuKa3Bv" = _PUuKa3Bv;
+        "egHlCKIm" = _egHlCKIm;
         "minecraft-1.20" = _UPsTQ7tS;
         "minecraft-1.20.1" = _UPsTQ7tS;
         "minecraft-1.20.2" = _WC5jrjQI;
@@ -152,6 +158,7 @@ let
         "minecraft-26.1.2" = _9TniveXW;
         "minecraft-26.2" = _7DTYPtRo;
         "minecraft-26.3" = _PUuKa3Bv;
+        "minecraft-26.4" = _egHlCKIm;
         "pkg-15.1" = _IezcwJ0A;
         "pkg-18.1" = _V18iPUz8;
         "pkg-15.2" = _UPsTQ7tS;
@@ -169,7 +176,8 @@ let
         "pkg-84.0" = _9TniveXW;
         "pkg-88.0" = _7DTYPtRo;
         "pkg-1.0.0" = _PUuKa3Bv;
-        "default" = _PUuKa3Bv;
+        "pkg-1.0.1" = _egHlCKIm;
+        "default" = _egHlCKIm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chromakey";

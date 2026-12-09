@@ -101,6 +101,11 @@ let
             "file" = "skyhunters-buried-halls-1.7-mc1.21-26.3.zip";
             "hash" = "sha512-MjuCVROHJaZbzk5CzLjRGHCPzM8GuLDGgvuTComlk9TBqk4Q+rJz23NP3pZ8IgYYscuwnzYN5HLXs1n6jm1ONQ==";
         };
+        _l9WZmCR9 = {
+            "id" = "l9WZmCR9";
+            "file" = "skyhunters_buried_halls-26.4-fabric-1.7.jar";
+            "hash" = "sha512-FkTvmLKjmYi7RGHBMvIIciQcfVfq2BSjTu6NSUnbM1h89DPDelauMa25yUvcR/cfnKoOtzkID7/m5qXMcm7B1g==";
+        };
     in {
         "FhzWmReH" = _FhzWmReH;
         "lqJuCgBM" = _lqJuCgBM;
@@ -122,6 +127,7 @@ let
         "cPhhHAaJ" = _cPhhHAaJ;
         "4Juj8zTt" = _4Juj8zTt;
         "OhMqMlSU" = _OhMqMlSU;
+        "l9WZmCR9" = _l9WZmCR9;
         "datapack-1.21" = _OhMqMlSU;
         "datapack-1.21.1" = _OhMqMlSU;
         "datapack-26.3" = _Oel6gVuJ;
@@ -152,6 +158,7 @@ let
         "datapack-1.21.8" = _OhMqMlSU;
         "fabric-26.3" = _4Juj8zTt;
         "fabric-26.2" = _DU5UtL3R;
+        "fabric-26.4" = _l9WZmCR9;
         "neoforge-26.3" = _tssmxHls;
         "forge-1.21" = _3vxj9BSM;
         "forge-1.21.1" = _3vxj9BSM;
@@ -164,8 +171,8 @@ let
         "pkg-1.5.2" = _g2YaN0vM;
         "pkg-1.6" = _z2AmCM8B;
         "pkg-1.6.1" = _cPhhHAaJ;
-        "pkg-1.7" = _OhMqMlSU;
-        "default" = _OhMqMlSU;
+        "pkg-1.7" = _l9WZmCR9;
+        "default" = _l9WZmCR9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sh-buried-halls-underground-dungeon-structures";

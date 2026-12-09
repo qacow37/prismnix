@@ -796,6 +796,16 @@ let
             "file" = "defaultoptions-neoforge-26.3-26.3.0.1.jar";
             "hash" = "sha512-ee2MAybl/1txY4xcjfI+bpFmwQCtBGbD5vXljKRHzVPLjHDBOpp1ZrDKLKRFdWdMrrChLj0jfWprt+VB0EGMWg==";
         };
+        _o3R7OULS = {
+            "id" = "o3R7OULS";
+            "file" = "defaultoptions-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-ju4bXc7o5rELCpQTI9NLHXrAtUEfykwuZu7w5T4MSp4y1CwZM9hpACkHm3FbkABbVpROBx5oVCUYjBGUWvQxBg==";
+        };
+        _Fd3MRPRA = {
+            "id" = "Fd3MRPRA";
+            "file" = "defaultoptions-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-ULiqg1gGoMejUqQt9FiC5A7yLGF6Mxq/zQ/q3dMiIwGnFlUwBp9++H5KyXP0nUoH11ezgZQe7NnZNlbxm4yt9g==";
+        };
     in {
         "J2H2vpLI" = _J2H2vpLI;
         "YN36x9Jb" = _YN36x9Jb;
@@ -956,6 +966,8 @@ let
         "1zt17WsC" = _1zt17WsC;
         "YluujUg3" = _YluujUg3;
         "peusN710" = _peusN710;
+        "o3R7OULS" = _o3R7OULS;
+        "Fd3MRPRA" = _Fd3MRPRA;
         "forge-1.19" = _wRqU3JuA;
         "forge-1.19.1" = _wRqU3JuA;
         "forge-1.19.2" = _wRqU3JuA;
@@ -1008,6 +1020,7 @@ let
         "fabric-26.1.2" = _nXJ1NvhQ;
         "fabric-26.2" = _hS9ZtUOA;
         "fabric-26.3" = _YluujUg3;
+        "fabric-26.4" = _o3R7OULS;
         "neoforge-1.20.2" = _E01imSXQ;
         "neoforge-1.20.4" = _NWRiaqeG;
         "neoforge-1.20.6" = _uOdOANmX;
@@ -1028,6 +1041,7 @@ let
         "neoforge-26.1.2" = _hakaEFny;
         "neoforge-26.2" = _21bFjBeP;
         "neoforge-26.3" = _peusN710;
+        "neoforge-26.4" = _Fd3MRPRA;
         "pkg-15.0.0+forge-1.19" = _J2H2vpLI;
         "pkg-15.0.0+fabric-1.19" = _YN36x9Jb;
         "pkg-16.0.0+forge-1.19.3" = _nw9yrzag;
@@ -1186,7 +1200,9 @@ let
         "pkg-21.1.8+neoforge-1.21.1" = _1zt17WsC;
         "pkg-26.3.0.1+fabric-26.3" = _YluujUg3;
         "pkg-26.3.0.1+neoforge-26.3" = _peusN710;
-        "default" = _peusN710;
+        "pkg-26.4.0.1+fabric-26.4" = _o3R7OULS;
+        "pkg-26.4.0.1+neoforge-26.4" = _Fd3MRPRA;
+        "default" = _Fd3MRPRA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "default-options";

@@ -101,6 +101,11 @@ let
             "file" = "enhanced-operator-utilities-3.2.0.jar";
             "hash" = "sha512-Qj7H2ilJsVt7uM511KYHjjdXD/Y1zZ67+NiPlxX7kC75cQnECIQ93xHWotj0IpOTpAZZvvFaipKwpUchnBiK1A==";
         };
+        _eO51pAPu = {
+            "id" = "eO51pAPu";
+            "file" = "enhanced-operator-utilities-3.2.1.jar";
+            "hash" = "sha512-DOeDXcuJxqs2dR6WYlA5Z5NbM5P6lFsVbddncNWxxkJDmSDV5+VLT0fOXF9b0aE5JALBpHZfgdWmN1RCwdMmzQ==";
+        };
     in {
         "768Z3TJs" = _768Z3TJs;
         "2yZallAs" = _2yZallAs;
@@ -122,6 +127,7 @@ let
         "oo3rnRuT" = _oo3rnRuT;
         "vYxCcFGa" = _vYxCcFGa;
         "usww8erl" = _usww8erl;
+        "eO51pAPu" = _eO51pAPu;
         "fabric-1.21.5" = _KsVJhYGa;
         "fabric-1.21.6" = _KsVJhYGa;
         "fabric-1.21" = _YHqTIeDN;
@@ -134,18 +140,20 @@ let
         "fabric-1.21.9" = _KsVJhYGa;
         "fabric-1.21.10" = _KsVJhYGa;
         "fabric-1.21.11" = _KsVJhYGa;
-        "fabric-26.1" = _usww8erl;
-        "fabric-26.1.1" = _usww8erl;
-        "fabric-26.1.2" = _usww8erl;
-        "fabric-26.2" = _usww8erl;
-        "fabric-26.3" = _usww8erl;
+        "fabric-26.1" = _eO51pAPu;
+        "fabric-26.1.1" = _eO51pAPu;
+        "fabric-26.1.2" = _eO51pAPu;
+        "fabric-26.2" = _eO51pAPu;
+        "fabric-26.3" = _eO51pAPu;
         "fabric-26.4-pre-2" = _usww8erl;
-        "quilt-26.3" = _usww8erl;
-        "quilt-26.2" = _usww8erl;
-        "quilt-26.1.2" = _usww8erl;
-        "quilt-26.1.1" = _usww8erl;
-        "quilt-26.1" = _usww8erl;
+        "fabric-26.4" = _eO51pAPu;
+        "quilt-26.3" = _eO51pAPu;
+        "quilt-26.2" = _eO51pAPu;
+        "quilt-26.1.2" = _eO51pAPu;
+        "quilt-26.1.1" = _eO51pAPu;
+        "quilt-26.1" = _eO51pAPu;
         "quilt-26.4-pre-2" = _usww8erl;
+        "quilt-26.4" = _eO51pAPu;
         "pkg-1.0.0+mc1.21.5" = _768Z3TJs;
         "pkg-1.0.1+mc1.21.5" = _2yZallAs;
         "pkg-1.0.1+mc1.21.6" = _7tc0hWVy;
@@ -166,7 +174,8 @@ let
         "pkg-3.0.0+mc26.3" = _oo3rnRuT;
         "pkg-3.1.0+mc26.3" = _vYxCcFGa;
         "pkg-3.2.0+mc26.4" = _usww8erl;
-        "default" = _usww8erl;
+        "pkg-3.2.1+mc26.4" = _eO51pAPu;
+        "default" = _eO51pAPu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhanced-operator-utilities";

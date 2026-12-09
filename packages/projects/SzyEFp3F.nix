@@ -31,6 +31,11 @@ let
             "file" = "flyspeed-26.3.1.jar";
             "hash" = "sha512-Zz3ZVC16PHMt2XWjQbCNg+3s48C33fuh7reQKWYje7qAE96jAPr9LhKolJZZ4f2nc0NL5RLHRlCZKFRVaTHceg==";
         };
+        _nFgZusAj = {
+            "id" = "nFgZusAj";
+            "file" = "flyspeed-26.4.0.jar";
+            "hash" = "sha512-kyyC3quG1+iMNolYriWe3PNVlg793BmcTZ1sWKCDIDQt3RPoH1f09rFpojiL/t17zFFaApOL+Z/OERm3ixQ+xA==";
+        };
     in {
         "h2R39PQ4" = _h2R39PQ4;
         "VUHXl9PZ" = _VUHXl9PZ;
@@ -38,19 +43,22 @@ let
         "Hai2VSvp" = _Hai2VSvp;
         "f7q6ibng" = _f7q6ibng;
         "XHBx5BW1" = _XHBx5BW1;
+        "nFgZusAj" = _nFgZusAj;
         "fabric-1.21.11" = _VUHXl9PZ;
         "fabric-26.1" = _srx45ilw;
         "fabric-26.1.1" = _srx45ilw;
         "fabric-26.1.2" = _srx45ilw;
         "fabric-26.2" = _Hai2VSvp;
         "fabric-26.3" = _XHBx5BW1;
+        "fabric-26.4" = _nFgZusAj;
         "pkg-21.11.2" = _h2R39PQ4;
         "pkg-21.11.3" = _VUHXl9PZ;
         "pkg-26.1.2" = _srx45ilw;
         "pkg-26.2" = _Hai2VSvp;
         "pkg-26.3" = _f7q6ibng;
         "pkg-26.3.1" = _XHBx5BW1;
-        "default" = _XHBx5BW1;
+        "pkg-26.4.0" = _nFgZusAj;
+        "default" = _nFgZusAj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fly_speed";

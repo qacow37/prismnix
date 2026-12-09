@@ -446,6 +446,16 @@ let
             "file" = "pufferfishapi-1.3.4-pre.1-26.4-pre-1-fabric.jar";
             "hash" = "sha512-NJ7Xl1UfMJDcyPgT+NvZaZI6whPOMYSRRvgCx4FOxFIk1fpkHOqsgOB29MrHl5k6UpLSX5dFMO3Jy69IyLzdeg==";
         };
+        _VJZ2XRgD = {
+            "id" = "VJZ2XRgD";
+            "file" = "pufferfishapi-1.3.4-26.4-fabric.jar";
+            "hash" = "sha512-rTDV+J/fBnxG21mhZCewSbvbmonARYkX0qh+ODnRWOO77/9T4VC//cPWjS7PXPJyB+sa3x3HkYeKiGf+2bbfRA==";
+        };
+        _U3ZJxg2J = {
+            "id" = "U3ZJxg2J";
+            "file" = "pufferfishapi-2.0.0-26.4-neoforge.jar";
+            "hash" = "sha512-JtCQjp/qFk9BXoYuP6rjjmadV6JChT4n1WG/qLEpVfRj0ByjiufCEkgxrUv587cxfXQg0CINmOFTG/BppP7aaQ==";
+        };
     in {
         "TAwL3gsF" = _TAwL3gsF;
         "VaXTWktH" = _VaXTWktH;
@@ -536,6 +546,8 @@ let
         "FpPH9XXL" = _FpPH9XXL;
         "KNoReI6t" = _KNoReI6t;
         "wj4Z6WN5" = _wj4Z6WN5;
+        "VJZ2XRgD" = _VJZ2XRgD;
+        "U3ZJxg2J" = _U3ZJxg2J;
         "fabric-1.20.6" = _R9039pOn;
         "fabric-1.21.1" = _JMnfqZjp;
         "fabric-1.21.4" = _9seQ8TXK;
@@ -551,6 +563,7 @@ let
         "fabric-26.3" = _GEYVOLAO;
         "fabric-26.4-snapshot-8" = _KNoReI6t;
         "fabric-26.4-pre-1" = _wj4Z6WN5;
+        "fabric-26.4" = _VJZ2XRgD;
         "forge-1.20.6" = _hK2VX0HK;
         "forge-1.21.1" = _ahwVTB1J;
         "forge-1.21.4" = _y4ZwW8FH;
@@ -576,6 +589,7 @@ let
         "neoforge-26.1.2" = _Pm5EIfV4;
         "neoforge-26.2" = _P3FAWbFU;
         "neoforge-26.3" = _zyJSsy9d;
+        "neoforge-26.4" = _U3ZJxg2J;
         "pkg-1.0.0" = _buHl0Irn;
         "pkg-1.1.0" = _BU3yCDEG;
         "pkg-1.2.0" = _ghUWyoSj;
@@ -592,7 +606,9 @@ let
         "pkg-1.3.3" = _FpPH9XXL;
         "pkg-1.3.4-snapshot.8" = _KNoReI6t;
         "pkg-1.3.4-pre.1" = _wj4Z6WN5;
-        "default" = _wj4Z6WN5;
+        "pkg-1.3.4" = _VJZ2XRgD;
+        "pkg-2.0.0" = _U3ZJxg2J;
+        "default" = _U3ZJxg2J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pufferfish-api";

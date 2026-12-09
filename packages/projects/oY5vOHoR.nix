@@ -16,16 +16,24 @@ let
             "file" = "fogbegone-1.2.0+26.3.jar";
             "hash" = "sha512-Nc0+FcyKBbr/GEpCISMoS7IRAQ+LNBUFy+4DfwZ5Y8d+g57yol35AfXB1hkG+h/KOlYdUDNnXvxQ2a0Y5nNnIQ==";
         };
+        _2ryPGVGZ = {
+            "id" = "2ryPGVGZ";
+            "file" = "fogbegone-1.3.0.jar";
+            "hash" = "sha512-RYz+VLad1mJ9dIbLTw3TPmawqN//2u98EMzeCkACRnLxYnTqLEwvoZ8zQvpGdSVJoZHT5VBqP1D5yPSyIqR0cw==";
+        };
     in {
         "zUbozF5Z" = _zUbozF5Z;
         "qfw8iI4n" = _qfw8iI4n;
         "qWDJ1jtL" = _qWDJ1jtL;
+        "2ryPGVGZ" = _2ryPGVGZ;
         "fabric-26.2" = _qfw8iI4n;
         "fabric-26.3" = _qWDJ1jtL;
+        "fabric-26.4" = _2ryPGVGZ;
         "pkg-1.0.0" = _zUbozF5Z;
         "pkg-1.1.0" = _qfw8iI4n;
         "pkg-1.2.0" = _qWDJ1jtL;
-        "default" = _qWDJ1jtL;
+        "pkg-1.3.0" = _2ryPGVGZ;
+        "default" = _2ryPGVGZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fogbegone";

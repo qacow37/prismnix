@@ -81,6 +81,16 @@ let
             "file" = "appleseed-3.0.2-1.21.1.jar";
             "hash" = "sha512-8fN0AwgB2rAP4GEjPUNifxv0Slu1VOGdooRwPj38IynEAvtG2LKEFZRW/sjb3gsTrkUAcIpt6YVpaqsLzY6aDw==";
         };
+        _MfP3vNZp = {
+            "id" = "MfP3vNZp";
+            "file" = "appleseed-3.0.3-1.21.1.jar";
+            "hash" = "sha512-j7U75LNEETFAFWC1vMtEnitVBs75lSeMltCJmzKyvXliieqpU7sf7OYNE2OrtIV8SpEJU96VCPTqCf8lESo0pA==";
+        };
+        _xzqM8zgH = {
+            "id" = "xzqM8zgH";
+            "file" = "appleseed-3.1.0-1.21.1.jar";
+            "hash" = "sha512-iYYSZE1t4+YM0SeIGlB+mqBdULUy9o6sN0zKYHLoqHtx0vdFVgDtqzoAERcrnOQ++FhYvYePz471THOBM4UimQ==";
+        };
     in {
         "Psu0jSJi" = _Psu0jSJi;
         "gMV0Ci0i" = _gMV0Ci0i;
@@ -98,7 +108,9 @@ let
         "qSXhrHDv" = _qSXhrHDv;
         "yjeLejB2" = _yjeLejB2;
         "jcplwXwO" = _jcplwXwO;
-        "neoforge-1.21.1" = _jcplwXwO;
+        "MfP3vNZp" = _MfP3vNZp;
+        "xzqM8zgH" = _xzqM8zgH;
+        "neoforge-1.21.1" = _xzqM8zgH;
         "pkg-1.0.0" = _Psu0jSJi;
         "pkg-1.1.0" = _gMV0Ci0i;
         "pkg-1.2.0" = _ERU8rWol;
@@ -115,7 +127,9 @@ let
         "pkg-3.0.0" = _qSXhrHDv;
         "pkg-3.0.1" = _yjeLejB2;
         "pkg-3.0.2" = _jcplwXwO;
-        "default" = _jcplwXwO;
+        "pkg-3.0.3-1.21.1" = _MfP3vNZp;
+        "pkg-3.1.0-1.21.1" = _xzqM8zgH;
+        "default" = _xzqM8zgH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "diet-appleseed-edition";

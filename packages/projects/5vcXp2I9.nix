@@ -61,6 +61,16 @@ let
             "file" = "tameable-ocelots-1.1.2.jar";
             "hash" = "sha512-KXCmjGbbZIHPyZH2zbBkzOUNqI/bM5+CS9ZfDnr0HbLKgNL8CYtDk3wjDXCWfkaMpGu1DxQp3Ciq4Zh452EYwA==";
         };
+        _p03fl39h = {
+            "id" = "p03fl39h";
+            "file" = "[26.4]tameable-ocelots.zip";
+            "hash" = "sha512-3m3muAiVqux5uKcUYiq6+ouNwsACPVNXw3O0oNm/gHeQR8T7Omrti1tst9NG3C47VI2FbsIh+K788o5Z4XWG2w==";
+        };
+        _l4ONYYpP = {
+            "id" = "l4ONYYpP";
+            "file" = "tameable-ocelots-1.1.3.jar";
+            "hash" = "sha512-z4ZStj1a+to9YaSbcTUPtlY9BmRY/NXzUE6SNCoPkwb6mmN4QVYApMJMvUGgq4YpF2s1VA9YgEiLeFGFqT19Ng==";
+        };
     in {
         "VzpbyzBB" = _VzpbyzBB;
         "vO9fzzhw" = _vO9fzzhw;
@@ -74,6 +84,8 @@ let
         "sijtZJh3" = _sijtZJh3;
         "HaHTSW0R" = _HaHTSW0R;
         "WVB5J6bO" = _WVB5J6bO;
+        "p03fl39h" = _p03fl39h;
+        "l4ONYYpP" = _l4ONYYpP;
         "datapack-1.21.5" = _VzpbyzBB;
         "datapack-1.21.6" = _VzpbyzBB;
         "datapack-1.21.7" = _VzpbyzBB;
@@ -86,6 +98,7 @@ let
         "datapack-26.1.2" = _Fcc3Fuqh;
         "datapack-26.2" = _mbywR6fQ;
         "datapack-26.3" = _HaHTSW0R;
+        "datapack-26.4" = _p03fl39h;
         "fabric-1.21.5" = _vO9fzzhw;
         "fabric-1.21.6" = _vO9fzzhw;
         "fabric-1.21.7" = _vO9fzzhw;
@@ -98,6 +111,7 @@ let
         "fabric-26.1.2" = _VKa6kkef;
         "fabric-26.2" = _sijtZJh3;
         "fabric-26.3" = _WVB5J6bO;
+        "fabric-26.4" = _l4ONYYpP;
         "forge-1.21.5" = _vO9fzzhw;
         "forge-1.21.6" = _vO9fzzhw;
         "forge-1.21.7" = _vO9fzzhw;
@@ -110,6 +124,7 @@ let
         "forge-26.1.2" = _VKa6kkef;
         "forge-26.2" = _sijtZJh3;
         "forge-26.3" = _WVB5J6bO;
+        "forge-26.4" = _l4ONYYpP;
         "neoforge-1.21.5" = _vO9fzzhw;
         "neoforge-1.21.6" = _vO9fzzhw;
         "neoforge-1.21.7" = _vO9fzzhw;
@@ -122,6 +137,7 @@ let
         "neoforge-26.1.2" = _VKa6kkef;
         "neoforge-26.2" = _sijtZJh3;
         "neoforge-26.3" = _WVB5J6bO;
+        "neoforge-26.4" = _l4ONYYpP;
         "quilt-1.21.5" = _vO9fzzhw;
         "quilt-1.21.6" = _vO9fzzhw;
         "quilt-1.21.7" = _vO9fzzhw;
@@ -134,6 +150,7 @@ let
         "quilt-26.1.2" = _VKa6kkef;
         "quilt-26.2" = _sijtZJh3;
         "quilt-26.3" = _WVB5J6bO;
+        "quilt-26.4" = _l4ONYYpP;
         "pkg-1.0.0" = _VzpbyzBB;
         "pkg-1.0.0+mod" = _vO9fzzhw;
         "pkg-1.0.1" = _kI5INtmt;
@@ -146,7 +163,9 @@ let
         "pkg-1.1.1+mod" = _sijtZJh3;
         "pkg-1.1.2" = _HaHTSW0R;
         "pkg-1.1.2+mod" = _WVB5J6bO;
-        "default" = _WVB5J6bO;
+        "pkg-1.1.3" = _p03fl39h;
+        "pkg-1.1.3+mod" = _l4ONYYpP;
+        "default" = _l4ONYYpP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tameable-ocelots";

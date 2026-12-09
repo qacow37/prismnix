@@ -861,6 +861,16 @@ let
             "file" = "BHMenu-Forge-1.12.2-2.4.8.jar";
             "hash" = "sha512-jxOqdleLSzo+Etq9qUHFPsjV7R+Lso3Y6lW4FBAJt7QW7EB7flPxcGPKMcTIvJ0eD7RChkEpoJRAv/NIB/esFQ==";
         };
+        _PjekLYvx = {
+            "id" = "PjekLYvx";
+            "file" = "bhmenu-fabric-26.4-3.0.0.jar";
+            "hash" = "sha512-++uoeQcnw+/lKFlauLE1LatmA+YjFgNrxlXPjOzBhUI+MbUmWl2rBoISu8dSbosa44OE64w7HmtjLrHAfpiszQ==";
+        };
+        _MVGuXStk = {
+            "id" = "MVGuXStk";
+            "file" = "bhmenu-neoforge-26.4-3.0.0.jar";
+            "hash" = "sha512-vSXfxWfWi1wMCF22syU+nsDVwKFKP4DA8oAKqnY+ga6xBZB8HRCikISt/AovEzuvkRn3dToz9zdVLEVPESxbaQ==";
+        };
     in {
         "5yuZc9ZO" = _5yuZc9ZO;
         "DLXfi5mx" = _DLXfi5mx;
@@ -1034,6 +1044,8 @@ let
         "n0maai4Q" = _n0maai4Q;
         "85ivIcpj" = _85ivIcpj;
         "Czpihdus" = _Czpihdus;
+        "PjekLYvx" = _PjekLYvx;
+        "MVGuXStk" = _MVGuXStk;
         "forge-1.12" = _n64nrOMS;
         "forge-1.12.1" = _n64nrOMS;
         "forge-1.12.2" = _Czpihdus;
@@ -1123,6 +1135,7 @@ let
         "fabric-26.1.2" = _z62iwoR1;
         "fabric-26.2" = _Aew0Tnt6;
         "fabric-26.3" = _sQtDoPiw;
+        "fabric-26.4" = _PjekLYvx;
         "neoforge-1.20" = _DUQs4Mz2;
         "neoforge-1.20.1" = _DUQs4Mz2;
         "neoforge-1.20.2" = _j9Cz4C2H;
@@ -1147,6 +1160,7 @@ let
         "neoforge-26.1.2" = _lhJ7xU8k;
         "neoforge-26.2" = _KwjQ7WEa;
         "neoforge-26.3" = _2ZRmEkKt;
+        "neoforge-26.4" = _MVGuXStk;
         "pkg-1.3" = _dmUIVKPC;
         "pkg-2.1" = _wtq9QR9A;
         "pkg-2.2" = _Q01dXxRk;
@@ -1165,10 +1179,10 @@ let
         "pkg-2.5.3" = _lhJ7xU8k;
         "pkg-2.4.6" = _n64nrOMS;
         "pkg-2.5.4" = _iLFmg6WM;
-        "pkg-3.0.0" = _sQtDoPiw;
+        "pkg-3.0.0" = _MVGuXStk;
         "pkg-2.4.7" = _85ivIcpj;
         "pkg-2.4.8" = _Czpihdus;
-        "default" = _Czpihdus;
+        "default" = _MVGuXStk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bisect-mod";

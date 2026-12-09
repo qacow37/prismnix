@@ -116,6 +116,11 @@ let
             "file" = "impact-frames-1.2.1.9.jar";
             "hash" = "sha512-oqnHJbIm+1Iv6ENngmNzr7r+MXLKnOl3DOv31EziIn0xsk1hPlQBPQLkG8XpyBqjQKoo6OanUv3Ov3uuy6XlTA==";
         };
+        _BRFK90qe = {
+            "id" = "BRFK90qe";
+            "file" = "impact-frames-1.2.1.9-IMBLIND.jar";
+            "hash" = "sha512-LGxj3zFNO3ZrP+ipqLel4PVnMJEWCJT3FRuXyIP3JBcM2FOd/z1ecdQBdmsYHw10o0Hf1Ee5AjhXqd1Eqvrl2w==";
+        };
     in {
         "Yh7dh7Lt" = _Yh7dh7Lt;
         "I4VHXwgl" = _I4VHXwgl;
@@ -140,12 +145,13 @@ let
         "6aBCEo3e" = _6aBCEo3e;
         "X0LWbw5N" = _X0LWbw5N;
         "W5gPpNKw" = _W5gPpNKw;
+        "BRFK90qe" = _BRFK90qe;
         "fabric-1.21.11" = _6aBCEo3e;
         "fabric-26.1" = _dZFyFli5;
         "fabric-26.1.1" = _dZFyFli5;
         "fabric-26.1.2" = _dZFyFli5;
         "fabric-26.2" = _W5gPpNKw;
-        "fabric-26.3" = _X0LWbw5N;
+        "fabric-26.3" = _BRFK90qe;
         "pkg-1.0.0" = _Yh7dh7Lt;
         "pkg-1.1.0" = _I4VHXwgl;
         "pkg-1.1.4" = _CRrqjwDv;
@@ -160,7 +166,8 @@ let
         "pkg-1.2.1.7" = _43RUdkmN;
         "pkg-1.2.1.8" = _lhrBte0Q;
         "pkg-1.2.1.9" = _W5gPpNKw;
-        "default" = _W5gPpNKw;
+        "pkg-1.2.1.9-IMBLIND" = _BRFK90qe;
+        "default" = _BRFK90qe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "impact-frames-pvp";

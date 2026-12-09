@@ -66,6 +66,16 @@ let
             "file" = "simple-fast-happy-ghasts-2.1.2.jar";
             "hash" = "sha512-N76xB9x/cfFVirXEOyo9ZVIeFhafNpfMjz5nEl8x041+ScnFfZk2HAytI0/1nopbGxmv2X1S1sHvFFzO32gkXw==";
         };
+        _KstJ3920 = {
+            "id" = "KstJ3920";
+            "file" = "Simple_Fast_Happy_Ghasts-Release2.1.3.zip";
+            "hash" = "sha512-2HxrDbgmyq+SOsRhncU4hUpoJXHuvuMXLPm50yH5BSn0A7b6Zim0zRXlrX0H2Rp3jN/zXVdA/XwhgExVRO6DJQ==";
+        };
+        _Es4R6cX1 = {
+            "id" = "Es4R6cX1";
+            "file" = "simple-fast-happy-ghasts-2.1.3.jar";
+            "hash" = "sha512-zrNW6INzSXFZxljFTEq19AAbICsxeJSNAQmCk6yOftVmK32msdlbHUe0buYsLJwfKqeYSmIVjpukxYmdrtTO0g==";
+        };
     in {
         "d423ULGk" = _d423ULGk;
         "M2xwJp92" = _M2xwJp92;
@@ -80,6 +90,8 @@ let
         "O7RVEUQc" = _O7RVEUQc;
         "gqQ2DifJ" = _gqQ2DifJ;
         "5WVYd0PO" = _5WVYd0PO;
+        "KstJ3920" = _KstJ3920;
+        "Es4R6cX1" = _Es4R6cX1;
         "datapack-25w21a" = _d423ULGk;
         "datapack-1.21.6" = _M2xwJp92;
         "datapack-1.21.7" = _HTR7x0jL;
@@ -92,6 +104,7 @@ let
         "datapack-26.1.2" = _LvguOWD0;
         "datapack-26.2" = _Rgi5xGJV;
         "datapack-26.3" = _gqQ2DifJ;
+        "datapack-26.4" = _KstJ3920;
         "fabric-1.21.9" = _xjgNr4be;
         "fabric-1.21.10" = _xjgNr4be;
         "fabric-1.21.11" = _xjgNr4be;
@@ -100,6 +113,7 @@ let
         "fabric-26.1.2" = _xjgNr4be;
         "fabric-26.2" = _O7RVEUQc;
         "fabric-26.3" = _5WVYd0PO;
+        "fabric-26.4" = _Es4R6cX1;
         "forge-1.21.9" = _xjgNr4be;
         "forge-1.21.10" = _xjgNr4be;
         "forge-1.21.11" = _xjgNr4be;
@@ -108,6 +122,7 @@ let
         "forge-26.1.2" = _xjgNr4be;
         "forge-26.2" = _O7RVEUQc;
         "forge-26.3" = _5WVYd0PO;
+        "forge-26.4" = _Es4R6cX1;
         "neoforge-1.21.9" = _xjgNr4be;
         "neoforge-1.21.10" = _xjgNr4be;
         "neoforge-1.21.11" = _xjgNr4be;
@@ -116,6 +131,7 @@ let
         "neoforge-26.1.2" = _xjgNr4be;
         "neoforge-26.2" = _O7RVEUQc;
         "neoforge-26.3" = _5WVYd0PO;
+        "neoforge-26.4" = _Es4R6cX1;
         "quilt-1.21.9" = _xjgNr4be;
         "quilt-1.21.10" = _xjgNr4be;
         "quilt-1.21.11" = _xjgNr4be;
@@ -124,6 +140,7 @@ let
         "quilt-26.1.2" = _xjgNr4be;
         "quilt-26.2" = _O7RVEUQc;
         "quilt-26.3" = _5WVYd0PO;
+        "quilt-26.4" = _Es4R6cX1;
         "pkg-1.0.0" = _M2xwJp92;
         "pkg-1.1.0" = _HTR7x0jL;
         "pkg-1.1.1" = _88Wq9e5X;
@@ -136,7 +153,9 @@ let
         "pkg-2.1.1+mod" = _O7RVEUQc;
         "pkg-2.1.2" = _gqQ2DifJ;
         "pkg-2.1.2+mod" = _5WVYd0PO;
-        "default" = _5WVYd0PO;
+        "pkg-2.1.3" = _KstJ3920;
+        "pkg-2.1.3+mod" = _Es4R6cX1;
+        "default" = _Es4R6cX1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-fast-happy-ghasts";

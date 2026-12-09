@@ -251,6 +251,16 @@ let
             "file" = "nice-keep-inventory-4.2.jar";
             "hash" = "sha512-1WNo1cayfciWR1qLj2hEME1i833Btoyy1blwDawOYUqyHMTD+xh44isK7bZq6Hu2nabyyUIOoVxgcG5OO0u2Vg==";
         };
+        _6xzi0wHU = {
+            "id" = "6xzi0wHU";
+            "file" = "nice_keep_inventory_4.3.zip";
+            "hash" = "sha512-EWV1S/KNzTzdxWEp9OpoyFU+iuGAMzaYwbuxqwAB9nE3IF5/g5eU3bMs1Ts1v0y+diNxX3Cctuw8oDt746crSg==";
+        };
+        _DSf4nDAu = {
+            "id" = "DSf4nDAu";
+            "file" = "nice-keep-inventory-4.3.jar";
+            "hash" = "sha512-L3F9ut/Ck8nnNXSjW5qcUQ++YtVX5FXHRK1w9ZDJkYRre25KcZ5oDjd1hXLYyL150ktNnxTU7Sn7mSy2AT/+nw==";
+        };
     in {
         "XejDHhuB" = _XejDHhuB;
         "WJsRBl8U" = _WJsRBl8U;
@@ -302,6 +312,8 @@ let
         "74XM0yKv" = _74XM0yKv;
         "MI095eN7" = _MI095eN7;
         "8dC9gNxS" = _8dC9gNxS;
+        "6xzi0wHU" = _6xzi0wHU;
+        "DSf4nDAu" = _DSf4nDAu;
         "datapack-1.21.4" = _iCNYt0hb;
         "datapack-1.21.5" = _mxnFgLG7;
         "datapack-1.21.6" = _9azYJIQK;
@@ -315,6 +327,7 @@ let
         "datapack-26.1.2" = _BLdoqYh9;
         "datapack-26.2" = _XcehGgxd;
         "datapack-26.3" = _MI095eN7;
+        "datapack-26.4" = _6xzi0wHU;
         "fabric-1.21.4" = _3iy5JsXm;
         "fabric-1.21.5" = _G8xW9TPP;
         "fabric-1.21.6" = _FnjfS5dE;
@@ -328,6 +341,7 @@ let
         "fabric-26.1.2" = _vMAqO4PP;
         "fabric-26.2" = _mzIlNdJZ;
         "fabric-26.3" = _8dC9gNxS;
+        "fabric-26.4" = _DSf4nDAu;
         "forge-1.21.4" = _3iy5JsXm;
         "forge-1.21.5" = _G8xW9TPP;
         "forge-1.21.6" = _FnjfS5dE;
@@ -341,6 +355,7 @@ let
         "forge-26.1.2" = _vMAqO4PP;
         "forge-26.2" = _mzIlNdJZ;
         "forge-26.3" = _8dC9gNxS;
+        "forge-26.4" = _DSf4nDAu;
         "neoforge-1.21.4" = _3iy5JsXm;
         "neoforge-1.21.5" = _G8xW9TPP;
         "neoforge-1.21.6" = _FnjfS5dE;
@@ -354,6 +369,7 @@ let
         "neoforge-26.1.2" = _vMAqO4PP;
         "neoforge-26.2" = _mzIlNdJZ;
         "neoforge-26.3" = _8dC9gNxS;
+        "neoforge-26.4" = _DSf4nDAu;
         "quilt-1.21.4" = _3iy5JsXm;
         "quilt-1.21.5" = _G8xW9TPP;
         "quilt-1.21.6" = _FnjfS5dE;
@@ -367,6 +383,7 @@ let
         "quilt-26.1.2" = _vMAqO4PP;
         "quilt-26.2" = _mzIlNdJZ;
         "quilt-26.3" = _8dC9gNxS;
+        "quilt-26.4" = _DSf4nDAu;
         "pkg-1.0" = _XejDHhuB;
         "pkg-1.0+mod" = _WJsRBl8U;
         "pkg-1.1" = _iCNYt0hb;
@@ -417,7 +434,9 @@ let
         "pkg-4.1-mod" = _74XM0yKv;
         "pkg-4.2" = _MI095eN7;
         "pkg-4.2-mod" = _8dC9gNxS;
-        "default" = _8dC9gNxS;
+        "pkg-4.3" = _6xzi0wHU;
+        "pkg-4.3-mod" = _DSf4nDAu;
+        "default" = _DSf4nDAu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nice-keep-inventory";

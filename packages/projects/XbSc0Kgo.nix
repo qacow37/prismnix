@@ -321,6 +321,16 @@ let
             "file" = "day-counter-fabric-2.0.0.jar";
             "hash" = "sha512-9ymC7Qov4qs9EFQDPeUy5ZQneqMo/Ud5Wu8RR19/XePxuI5VYapN3mEd8BZMT9n8uOQA/VyognVhlR5P8IjorA==";
         };
+        _GiLIV4h2 = {
+            "id" = "GiLIV4h2";
+            "file" = "day-counter-neoforge-3.0.0.jar";
+            "hash" = "sha512-EZjD0V+ikUvfeBM4qV3iX9Z9iv1LVBEZEhmBbkkpBX+khvfoWcm4YkHVPR7GjcV/dZYvoHtBTCXkL4JhNOnsxg==";
+        };
+        _xxr6m9pb = {
+            "id" = "xxr6m9pb";
+            "file" = "day-counter-fabric-3.0.0.jar";
+            "hash" = "sha512-aC+mdv+aaRDX95exG/LJWWJoXda/mnxVvCN8FNi+u++cZ/X2Da9ol12dEJNydc3NKpXPzE6KB21QutnmQwmyhw==";
+        };
     in {
         "5k7LtNph" = _5k7LtNph;
         "2ufJNTfC" = _2ufJNTfC;
@@ -386,6 +396,8 @@ let
         "yFP9ZcrC" = _yFP9ZcrC;
         "9nYWxaOP" = _9nYWxaOP;
         "H0LGl9I9" = _H0LGl9I9;
+        "GiLIV4h2" = _GiLIV4h2;
+        "xxr6m9pb" = _xxr6m9pb;
         "datapack-1.21" = _hiX0CMML;
         "datapack-1.21.1" = _hiX0CMML;
         "datapack-1.21.2" = _hiX0CMML;
@@ -475,6 +487,7 @@ let
         "fabric-26.3-snapshot-10" = _IGp1ZASf;
         "fabric-26.3-pre-1" = _IGp1ZASf;
         "fabric-26.3" = _H0LGl9I9;
+        "fabric-26.4" = _xxr6m9pb;
         "forge-1.21" = _1xw9EHou;
         "forge-1.21.1" = _JVkAvPqg;
         "forge-1.21.2" = _1xw9EHou;
@@ -565,6 +578,7 @@ let
         "neoforge-26.3-snapshot-10" = _IGp1ZASf;
         "neoforge-26.3-pre-1" = _IGp1ZASf;
         "neoforge-26.3" = _9nYWxaOP;
+        "neoforge-26.4" = _GiLIV4h2;
         "quilt-1.21" = _1xw9EHou;
         "quilt-1.21.1" = _1xw9EHou;
         "quilt-1.21.2" = _1xw9EHou;
@@ -653,7 +667,8 @@ let
         "pkg-1.1.1+26.2" = _75IQj4pO;
         "pkg-1.1.1+26.3" = _yFP9ZcrC;
         "pkg-2.0.0" = _H0LGl9I9;
-        "default" = _H0LGl9I9;
+        "pkg-3.0.0" = _xxr6m9pb;
+        "default" = _xxr6m9pb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "avies-day-counter";

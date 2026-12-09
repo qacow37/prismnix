@@ -291,6 +291,11 @@ let
             "file" = "BetterCommandBlockUI-0.5.4a-26.3.jar";
             "hash" = "sha512-z8mHYa5IRxh82HFK+n3pfuyEyRA2dDO1fTDGFk7vBL7ELI6hUYzKzdKMDYarnizmJrE5akvZBiPBvNUPYfYCUg==";
         };
+        _9EDrnWxB = {
+            "id" = "9EDrnWxB";
+            "file" = "BetterCommandBlockUI-0.5.5-26.4.jar";
+            "hash" = "sha512-xIB5PC8BEMpOhORqDxSMGnMaqfuGi6D/MVrSBWsC1lYRLeUUYz0GL470ttfUI4KsB9aUbrRoG32PdTCyE6s4Zw==";
+        };
     in {
         "bqUxr2Sg" = _bqUxr2Sg;
         "R7XOD0de" = _R7XOD0de;
@@ -350,6 +355,7 @@ let
         "r9j5QnhO" = _r9j5QnhO;
         "x4WLQOnc" = _x4WLQOnc;
         "Ef6gXFj3" = _Ef6gXFj3;
+        "9EDrnWxB" = _9EDrnWxB;
         "fabric-1.19.2" = _mWPhUDC6;
         "fabric-1.18.2" = _CLhsxVEz;
         "fabric-1.19" = _mWPhUDC6;
@@ -379,6 +385,7 @@ let
         "fabric-26.1" = _hZzJb0zx;
         "fabric-26.2" = _r9j5QnhO;
         "fabric-26.3" = _Ef6gXFj3;
+        "fabric-26.4" = _9EDrnWxB;
         "quilt-1.19.4-pre2" = _iH8httP8;
         "quilt-1.19.4-pre3" = _iH8httP8;
         "quilt-1.19.4" = _Fd2fux9v;
@@ -408,6 +415,7 @@ let
         "quilt-26.1" = _hZzJb0zx;
         "quilt-26.2" = _r9j5QnhO;
         "quilt-26.3" = _Ef6gXFj3;
+        "quilt-26.4" = _9EDrnWxB;
         "pkg-0.1.0" = _R7XOD0de;
         "pkg-0.2.0" = _HFxmGYK7;
         "pkg-0.3.0" = _74Rynlcw;
@@ -427,7 +435,8 @@ let
         "pkg-0.5.3" = _r9j5QnhO;
         "pkg-0.5.4" = _x4WLQOnc;
         "pkg-0.5.4a" = _Ef6gXFj3;
-        "default" = _Ef6gXFj3;
+        "pkg-0.5.5" = _9EDrnWxB;
+        "default" = _9EDrnWxB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bettercommandblockui";

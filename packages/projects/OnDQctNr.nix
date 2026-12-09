@@ -76,6 +76,11 @@ let
             "file" = "advancedchat-1.8.7-26.3.jar";
             "hash" = "sha512-pnxBzthtS4uE0K5D8pJ3z1/iyiN+4vUs8rEiaruD+Q30rJ5u3G7FVAiL/0iCOCDIVXPif96RLdkkrIA3PErMzg==";
         };
+        _KsFOKcUS = {
+            "id" = "KsFOKcUS";
+            "file" = "advancedchat-1.8.8-26.4.jar";
+            "hash" = "sha512-M0jRMa+8IJnr2aSXyXiRoVtWDzTqVOcayr1OJCTcQcWpI/RsAnSgc8Q+0H7/NXv2uDWjk7+u9BGW3JkKkt9U+g==";
+        };
     in {
         "FNHLd87y" = _FNHLd87y;
         "RN7kRIrY" = _RN7kRIrY;
@@ -92,6 +97,7 @@ let
         "WL6XScbT" = _WL6XScbT;
         "Swrriweu" = _Swrriweu;
         "FXfkrzSv" = _FXfkrzSv;
+        "KsFOKcUS" = _KsFOKcUS;
         "fabric-1.19.3" = _FNHLd87y;
         "fabric-1.19.4" = _RN7kRIrY;
         "fabric-1.20" = _Unjr2LZL;
@@ -117,6 +123,7 @@ let
         "fabric-26.1.2" = _WL6XScbT;
         "fabric-26.2" = _Swrriweu;
         "fabric-26.3" = _FXfkrzSv;
+        "fabric-26.4" = _KsFOKcUS;
         "pkg-1.0-1.19.3" = _FNHLd87y;
         "pkg-1.1-1.19.4" = _RN7kRIrY;
         "pkg-1.2-1.20" = _Unjr2LZL;
@@ -132,7 +139,8 @@ let
         "pkg-1.8.4-26.1" = _WL6XScbT;
         "pkg-1.8.6-26.2" = _Swrriweu;
         "pkg-1.8.7-26.3" = _FXfkrzSv;
-        "default" = _FXfkrzSv;
+        "pkg-1.8.8-26.4" = _KsFOKcUS;
+        "default" = _KsFOKcUS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-chat";

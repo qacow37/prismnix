@@ -161,6 +161,11 @@ let
             "file" = "3D Default 1.21.2+ v1.16.0.zip";
             "hash" = "sha512-N5yB9hvI3GA+2G8vVMg1djgt9GkIuv9LofX6uHVe6GFHXfp9jpmHT1DQJWncihJovjlDSk2hgnOOIQA4+LTTrA==";
         };
+        _sijMaZcF = {
+            "id" = "sijMaZcF";
+            "file" = "3D Default 1.21.2+ v1.16.1.zip";
+            "hash" = "sha512-9bHKcUPMWHFCh2QoHptz8yOZ0DInw49L2fxBMYhykAWCr5Tugo/t7onrANI17QbnIbnCO66kTAG//YRs4kavag==";
+        };
     in {
         "mbGiKsH9" = _mbGiKsH9;
         "auIqPhoC" = _auIqPhoC;
@@ -194,6 +199,7 @@ let
         "Xs7Vngsn" = _Xs7Vngsn;
         "ii4vkhQ0" = _ii4vkhQ0;
         "3Z2r4oP7" = _3Z2r4oP7;
+        "sijMaZcF" = _sijMaZcF;
         "minecraft-1.14" = _mbGiKsH9;
         "minecraft-1.14.1" = _mbGiKsH9;
         "minecraft-1.14.2" = _mbGiKsH9;
@@ -227,21 +233,22 @@ let
         "minecraft-1.20.6" = _ii4vkhQ0;
         "minecraft-1.21" = _ii4vkhQ0;
         "minecraft-1.21.1" = _ii4vkhQ0;
-        "minecraft-1.21.2" = _3Z2r4oP7;
-        "minecraft-1.21.3" = _3Z2r4oP7;
-        "minecraft-1.21.4" = _3Z2r4oP7;
-        "minecraft-1.21.5" = _3Z2r4oP7;
-        "minecraft-1.21.6" = _3Z2r4oP7;
-        "minecraft-1.21.7" = _3Z2r4oP7;
-        "minecraft-1.21.8" = _3Z2r4oP7;
-        "minecraft-1.21.9" = _3Z2r4oP7;
-        "minecraft-1.21.10" = _3Z2r4oP7;
-        "minecraft-1.21.11" = _3Z2r4oP7;
-        "minecraft-26.1" = _3Z2r4oP7;
-        "minecraft-26.1.1" = _3Z2r4oP7;
-        "minecraft-26.1.2" = _3Z2r4oP7;
-        "minecraft-26.2" = _3Z2r4oP7;
-        "minecraft-26.3" = _3Z2r4oP7;
+        "minecraft-1.21.2" = _sijMaZcF;
+        "minecraft-1.21.3" = _sijMaZcF;
+        "minecraft-1.21.4" = _sijMaZcF;
+        "minecraft-1.21.5" = _sijMaZcF;
+        "minecraft-1.21.6" = _sijMaZcF;
+        "minecraft-1.21.7" = _sijMaZcF;
+        "minecraft-1.21.8" = _sijMaZcF;
+        "minecraft-1.21.9" = _sijMaZcF;
+        "minecraft-1.21.10" = _sijMaZcF;
+        "minecraft-1.21.11" = _sijMaZcF;
+        "minecraft-26.1" = _sijMaZcF;
+        "minecraft-26.1.1" = _sijMaZcF;
+        "minecraft-26.1.2" = _sijMaZcF;
+        "minecraft-26.2" = _sijMaZcF;
+        "minecraft-26.3" = _sijMaZcF;
+        "minecraft-26.4" = _sijMaZcF;
         "pkg-1.6.0-mc1.14" = _mbGiKsH9;
         "pkg-1.6.0-mc1.15-1.16.1" = _auIqPhoC;
         "pkg-1.6.0-mc1.16.2+" = _ytk6UH6F;
@@ -266,7 +273,8 @@ let
         "pkg-1.14.0" = _IR01Wc03;
         "pkg-1.15.0" = _Xs7Vngsn;
         "pkg-1.16.0" = _3Z2r4oP7;
-        "default" = _3Z2r4oP7;
+        "pkg-1.16.1" = _sijMaZcF;
+        "default" = _sijMaZcF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "3d-default";

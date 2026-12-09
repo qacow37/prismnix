@@ -511,6 +511,46 @@ let
             "file" = "tokimistoolshed-fabric-1.9.1+mc1.21.11.jar";
             "hash" = "sha512-By/b2r7jn2nCtskDfm5xg0Vt2FMG41tua4cbOdIeLq6v+uEkypyKuaH6aSgsQl8fRTlxqFJJeRaKhZecWBstfQ==";
         };
+        _zLnmgg06 = {
+            "id" = "zLnmgg06";
+            "file" = "tokimistoolshed-fabric-1.9.2+mc1.20.1.jar";
+            "hash" = "sha512-uYr0jtY3P0dK2TY7lDObqrIXrhsQead29ErblDTNnYo4qtvy1hmtpWTbNaaihMOCe8Poaw1niFkgxpwWwCCsYA==";
+        };
+        _iowW4Gjr = {
+            "id" = "iowW4Gjr";
+            "file" = "tokimistoolshed-fabric-1.9.2+mc1.21.jar";
+            "hash" = "sha512-ztbDFCTB9TgeDhxvR16fB0WIk3mEposhSPCHIr4TalVXFOAlsUjecXRpwvQj23OFUmB2Rc91Pu07DowHf7BGrQ==";
+        };
+        _l5VtN1cO = {
+            "id" = "l5VtN1cO";
+            "file" = "tokimistoolshed-fabric-1.9.2+mc1.21.2.jar";
+            "hash" = "sha512-pvwBywabfecae8dN0XKI9HK15mcdNtX+P3iRpydXNEfalKi4E/AHTXJWHdJ1DG+/f4+ihQIWVshBezLcbv9m5Q==";
+        };
+        _W9dPmyT2 = {
+            "id" = "W9dPmyT2";
+            "file" = "tokimistoolshed-fabric-1.9.2+mc1.21.4.jar";
+            "hash" = "sha512-gkR5CxAWlormzxE1KXz5pWf+QmT8mfC23nfcShHhmoLxWXNG+pQ5o4vAQQLh9qYW+rCGGAoXKFT84o7fHZrODw==";
+        };
+        _kdGIsDGU = {
+            "id" = "kdGIsDGU";
+            "file" = "tokimistoolshed-fabric-1.9.2+mc1.21.5.jar";
+            "hash" = "sha512-vGyeRS1vGfJ9eMMKrh8ibEy59W/1PW2IcC4xj6qQeU9wyu0RjkpsQCArBBOMGNYKHb7koHtKI9ZEkZTLR7e8Gw==";
+        };
+        _4bwI3nl8 = {
+            "id" = "4bwI3nl8";
+            "file" = "tokimistoolshed-fabric-1.9.2+mc1.21.11.jar";
+            "hash" = "sha512-1G8+TjzP62TWmuMRfTf3YfcJdLw7SW11VUPNFLgpnfEnQIsUGUmw9aV3ZgkFUOK2thpXB8kDq2cj+SF/m9triQ==";
+        };
+        _pZHulZ5c = {
+            "id" = "pZHulZ5c";
+            "file" = "TokimisToolshed-1.9.2.jar";
+            "hash" = "sha512-Ty5rgI5Qr5RfU1nO8Zuq7dTduYiW9NpP/9eoXrzDwBiyydthPm6J4DDGmZh2MqgPE4MmFRBaWzm0pxZrgLm+OQ==";
+        };
+        _uvEiAcd2 = {
+            "id" = "uvEiAcd2";
+            "file" = "TokimisToolshed-1.9.2.jar";
+            "hash" = "sha512-y8QzKsnFG/U08ptPui4YvK7EmV0K1qnuClahvjbaoUSK/GibvBTXPE3UwelXvdPG2gbMSLc35n+PFCYPeEVvEw==";
+        };
     in {
         "Cn9Ba4wH" = _Cn9Ba4wH;
         "sS9sXo1H" = _sS9sXo1H;
@@ -614,23 +654,31 @@ let
         "T6iVj0el" = _T6iVj0el;
         "1sE6d2sQ" = _1sE6d2sQ;
         "2qcZH71C" = _2qcZH71C;
-        "fabric-1.20.1" = _SdQynhhh;
-        "fabric-1.21" = _7QFlmAkg;
-        "fabric-1.21.1" = _7QFlmAkg;
-        "fabric-1.21.2" = _L8ndsZ8u;
-        "fabric-1.21.3" = _L8ndsZ8u;
-        "fabric-1.21.4" = _T6iVj0el;
-        "fabric-1.21.5" = _1sE6d2sQ;
-        "fabric-1.21.6" = _1sE6d2sQ;
-        "fabric-1.21.7" = _1sE6d2sQ;
-        "fabric-1.21.8" = _1sE6d2sQ;
-        "fabric-1.21.9" = _1sE6d2sQ;
-        "fabric-1.21.10" = _1sE6d2sQ;
-        "fabric-1.21.11" = _2qcZH71C;
-        "fabric-26.1" = _QSutAS3l;
-        "fabric-26.1.1" = _QSutAS3l;
-        "fabric-26.1.2" = _QSutAS3l;
-        "fabric-26.2" = _j24mMNEw;
+        "zLnmgg06" = _zLnmgg06;
+        "iowW4Gjr" = _iowW4Gjr;
+        "l5VtN1cO" = _l5VtN1cO;
+        "W9dPmyT2" = _W9dPmyT2;
+        "kdGIsDGU" = _kdGIsDGU;
+        "4bwI3nl8" = _4bwI3nl8;
+        "pZHulZ5c" = _pZHulZ5c;
+        "uvEiAcd2" = _uvEiAcd2;
+        "fabric-1.20.1" = _zLnmgg06;
+        "fabric-1.21" = _iowW4Gjr;
+        "fabric-1.21.1" = _iowW4Gjr;
+        "fabric-1.21.2" = _l5VtN1cO;
+        "fabric-1.21.3" = _l5VtN1cO;
+        "fabric-1.21.4" = _W9dPmyT2;
+        "fabric-1.21.5" = _kdGIsDGU;
+        "fabric-1.21.6" = _kdGIsDGU;
+        "fabric-1.21.7" = _kdGIsDGU;
+        "fabric-1.21.8" = _kdGIsDGU;
+        "fabric-1.21.9" = _kdGIsDGU;
+        "fabric-1.21.10" = _kdGIsDGU;
+        "fabric-1.21.11" = _4bwI3nl8;
+        "fabric-26.1" = _pZHulZ5c;
+        "fabric-26.1.1" = _pZHulZ5c;
+        "fabric-26.1.2" = _pZHulZ5c;
+        "fabric-26.2" = _uvEiAcd2;
         "pkg-0.1-1.20.1" = _Cn9Ba4wH;
         "pkg-0.2-1.20.1" = _sS9sXo1H;
         "pkg-0.3-1.20.1" = _WutNA1Ei;
@@ -723,7 +771,15 @@ let
         "pkg-1.9.1+fabric-1.21.4" = _T6iVj0el;
         "pkg-1.9.1+fabric-1.21.7" = _1sE6d2sQ;
         "pkg-1.9.1+fabric-1.21.11" = _2qcZH71C;
-        "default" = _2qcZH71C;
+        "pkg-1.9.2+fabric-1.20.1" = _zLnmgg06;
+        "pkg-1.9.2+fabric-1.21.1" = _iowW4Gjr;
+        "pkg-1.9.2+fabric-1.21.3" = _l5VtN1cO;
+        "pkg-1.9.2+fabric-1.21.4" = _W9dPmyT2;
+        "pkg-1.9.2+fabric-1.21.5" = _kdGIsDGU;
+        "pkg-1.9.2+fabric-1.21.11" = _4bwI3nl8;
+        "pkg-1.9.2+fabric-26.1" = _pZHulZ5c;
+        "pkg-1.9.2+fabric-26.2" = _uvEiAcd2;
+        "default" = _uvEiAcd2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tokimistoolshed";

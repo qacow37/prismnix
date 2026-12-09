@@ -96,6 +96,11 @@ let
             "file" = "LegacyTrack_v2.4.1-26.3.zip";
             "hash" = "sha512-w9bZxaltpqPndtHkPGhfQ3i1wXKTF4yWUTovunljUWUbvEPaMOmYJvl1Jg3dk8E9OnaGHUQLyQsDzno0aEfeSQ==";
         };
+        _xHwoRfyy = {
+            "id" = "xHwoRfyy";
+            "file" = "LegacyTrack_v2.5.0-26.4.zip";
+            "hash" = "sha512-yo5L4616rVwLH0Zs1ER85s4xtmy8qu9XvQyHsCeMKYib6cE3FC7qyW6uHGOGcsu0DMVw8aHLlhQSSzUtoNXVdg==";
+        };
     in {
         "ZqQZ8k7Q" = _ZqQZ8k7Q;
         "27uVvVfP" = _27uVvVfP;
@@ -116,6 +121,7 @@ let
         "pU14jUts" = _pU14jUts;
         "pQMdHEGe" = _pQMdHEGe;
         "dFgHyIVG" = _dFgHyIVG;
+        "xHwoRfyy" = _xHwoRfyy;
         "fabric-1.21.8" = _27uVvVfP;
         "fabric-1.21.9" = _1KWptG6f;
         "fabric-1.21.10" = _1KWptG6f;
@@ -126,6 +132,7 @@ let
         "minecraft-26.1.2" = _pU14jUts;
         "minecraft-26.2" = _pQMdHEGe;
         "minecraft-26.3" = _dFgHyIVG;
+        "minecraft-26.4" = _xHwoRfyy;
         "pkg-1.2.1" = _ZqQZ8k7Q;
         "pkg-1.2.2" = _27uVvVfP;
         "pkg-2.0.0" = _1KWptG6f;
@@ -145,7 +152,8 @@ let
         "pkg-2.2.1" = _pU14jUts;
         "pkg-2.3.1" = _pQMdHEGe;
         "pkg-2.4.1" = _dFgHyIVG;
-        "default" = _dFgHyIVG;
+        "pkg-2.5.0" = _xHwoRfyy;
+        "default" = _xHwoRfyy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "legacytrack";

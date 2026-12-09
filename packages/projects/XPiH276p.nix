@@ -146,6 +146,11 @@ let
             "file" = "Viking+Ages+Craft+1.20.1+release+1.9.jar";
             "hash" = "sha512-XRDJrr2ggn6rhivxSrwEx5z1QpzEGOiu39BDrvAvbsn401n6x325UdgXsl4lA/lqm9+a8E3oj251izdL+Pa2uA==";
         };
+        _Er3CS6zR = {
+            "id" = "Er3CS6zR";
+            "file" = "Viking+Ages+Craft+1.20.1+release+2.0+lite+server+version.jar";
+            "hash" = "sha512-40QosiXEPd1MqeNun0/vGHF1ygPlnyCySHmt+kMgQ7iy9Hq27wa67lNwIN1LvaYl/wGSn8+6KwS4NmWjkdg3fg==";
+        };
     in {
         "BKCS2NyB" = _BKCS2NyB;
         "He8L17bB" = _He8L17bB;
@@ -176,10 +181,11 @@ let
         "S9oxU2CH" = _S9oxU2CH;
         "n4pohxPQ" = _n4pohxPQ;
         "X6UWgGmw" = _X6UWgGmw;
+        "Er3CS6zR" = _Er3CS6zR;
         "forge-1.18.2" = _6jyDf3pg;
         "forge-1.19.2" = _S9oxU2CH;
         "forge-1.19.4" = _n4pohxPQ;
-        "forge-1.20.1" = _X6UWgGmw;
+        "forge-1.20.1" = _Er3CS6zR;
         "neoforge-1.20.6" = _uPoWsAZ4;
         "neoforge-1.21.1" = _CXprjEKg;
         "pkg-1.1-beta-aaah" = _GBvI7FlK;
@@ -208,7 +214,8 @@ let
         "pkg-1.9.1192" = _S9oxU2CH;
         "pkg-1.9.1194" = _n4pohxPQ;
         "pkg-1.9.1201" = _X6UWgGmw;
-        "default" = _X6UWgGmw;
+        "pkg-2.0.Lite" = _Er3CS6zR;
+        "default" = _Er3CS6zR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "viking-ages-craft";

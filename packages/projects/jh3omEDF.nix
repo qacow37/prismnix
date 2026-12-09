@@ -81,6 +81,11 @@ let
             "file" = "CloseRecipeBook-1.1+26.3.jar";
             "hash" = "sha512-I504dmohwAkMxnwWso0jHAFgOv+swcLjUbGjbAcnkXQ8ykH60VBVB6YDcHWaEvwV2l9zFoByv7j3N1vM4IGrbg==";
         };
+        _tmaVOZTX = {
+            "id" = "tmaVOZTX";
+            "file" = "CloseRecipeBook-1.1+26.4.jar";
+            "hash" = "sha512-1I/wrEKnvr+SxH3gYMvdUPD0+x1OJpOYQurCRHJ30c9r0ZgwsdcU6E5i7al197ys449FS987wLXYe9lrivwfsw==";
+        };
     in {
         "O6WmwmxX" = _O6WmwmxX;
         "ysLZLFrp" = _ysLZLFrp;
@@ -98,6 +103,7 @@ let
         "Tv3diP8B" = _Tv3diP8B;
         "rz5jysrj" = _rz5jysrj;
         "mDqZCSSd" = _mDqZCSSd;
+        "tmaVOZTX" = _tmaVOZTX;
         "fabric-1.20.6" = _ysLZLFrp;
         "fabric-1.21" = _ysLZLFrp;
         "fabric-1.21.1" = _ysLZLFrp;
@@ -126,6 +132,7 @@ let
         "fabric-26.1" = _Tv3diP8B;
         "fabric-26.2" = _rz5jysrj;
         "fabric-26.3" = _mDqZCSSd;
+        "fabric-26.4" = _tmaVOZTX;
         "pkg-1.0+1.20.6" = _O6WmwmxX;
         "pkg-1.1+1.20.6" = _ysLZLFrp;
         "pkg-1.1+1.21.2-SNAPSHOT.1" = _dWyc8rW3;
@@ -141,7 +148,8 @@ let
         "pkg-1.1+26.1-pre.1" = _UzgbYbxO;
         "pkg-1.1+26.2" = _rz5jysrj;
         "pkg-1.1+26.3" = _mDqZCSSd;
-        "default" = _mDqZCSSd;
+        "pkg-1.1+26.4" = _tmaVOZTX;
+        "default" = _tmaVOZTX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "closes-recipe-book";

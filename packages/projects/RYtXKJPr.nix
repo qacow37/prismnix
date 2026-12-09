@@ -611,6 +611,11 @@ let
             "file" = "gravestone-neoforge-1.0.41+26.3.jar";
             "hash" = "sha512-XWkuoyi1SLqz7PSt+D23muVZoC0LGXooyHpBOSZ++r+1czNzwzjBunMQJvsqTVqzPv/mei97oXNzu8m8Csw9CQ==";
         };
+        _oy9F64b8 = {
+            "id" = "oy9F64b8";
+            "file" = "gravestone-neoforge-1.0.42+26.4.jar";
+            "hash" = "sha512-8saJ+QwLLGoML6YEp8nwELIoXggCGBGmp0KX3c+WBZuGv0434OXwR6Vnc5DZringdjb9C3Di3hyvr0nnzkGvrg==";
+        };
     in {
         "5Wdy1CHZ" = _5Wdy1CHZ;
         "ZuOKOLch" = _ZuOKOLch;
@@ -734,6 +739,7 @@ let
         "PNDtQA3P" = _PNDtQA3P;
         "oteQqxcY" = _oteQqxcY;
         "9Ns9qBAE" = _9Ns9qBAE;
+        "oy9F64b8" = _oy9F64b8;
         "forge-1.19" = _HI3WPHjf;
         "forge-1.19.1" = _c62TwMOY;
         "forge-1.19.2" = _BdpmfW7F;
@@ -765,6 +771,7 @@ let
         "neoforge-26.1.2" = _2zbKnZWr;
         "neoforge-26.2" = _PNDtQA3P;
         "neoforge-26.3" = _9Ns9qBAE;
+        "neoforge-26.4" = _oy9F64b8;
         "pkg-forge-1.19-1.0.1" = _5Wdy1CHZ;
         "pkg-forge-1.19-1.0.2" = _ZuOKOLch;
         "pkg-forge-1.19-1.0.3" = _HI3WPHjf;
@@ -887,7 +894,8 @@ let
         "pkg-neoforge-1.0.40+26.2" = _PNDtQA3P;
         "pkg-neoforge-1.0.40+26.3" = _oteQqxcY;
         "pkg-neoforge-1.0.41+26.3" = _9Ns9qBAE;
-        "default" = _9Ns9qBAE;
+        "pkg-neoforge-1.0.42+26.4" = _oy9F64b8;
+        "default" = _oy9F64b8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gravestone-mod";

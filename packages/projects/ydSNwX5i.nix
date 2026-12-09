@@ -96,6 +96,11 @@ let
             "file" = "zombierool-26.8.jar";
             "hash" = "sha512-Cr/ROUqkxKEnfBT3OndcZLWvvmEzznflgKPvCmp8lNhAy32IzmrOzYq2/YMcw0xpe6i75MzV84rXMkPc079RNw==";
         };
+        _J6XxMsVi = {
+            "id" = "J6XxMsVi";
+            "file" = "zombierool-26.9.jar";
+            "hash" = "sha512-vzQmx2tFp9Gs1btnSm45XV9TmFxUXqcbraEQ/JtQpNBtU3lkMEHj5beX3M7Oc9UsDu0567SrK6iNkuJvsINKdw==";
+        };
     in {
         "buVWZPQX" = _buVWZPQX;
         "kgBtkClr" = _kgBtkClr;
@@ -116,7 +121,8 @@ let
         "qzBH4jXk" = _qzBH4jXk;
         "shWCBDqc" = _shWCBDqc;
         "lVguk16R" = _lVguk16R;
-        "forge-1.20.1" = _lVguk16R;
+        "J6XxMsVi" = _J6XxMsVi;
+        "forge-1.20.1" = _J6XxMsVi;
         "pkg-1.20.1-1.5.3.2" = _buVWZPQX;
         "pkg-1.20.1-1.6.0" = _kg2Of74A;
         "pkg-1.6.1" = _v9GxG9x9;
@@ -133,7 +139,8 @@ let
         "pkg-26.7-beta.6" = _qzBH4jXk;
         "pkg-26.7.1" = _shWCBDqc;
         "pkg-26.8" = _lVguk16R;
-        "default" = _lVguk16R;
+        "pkg-26.9" = _J6XxMsVi;
+        "default" = _J6XxMsVi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombierool";

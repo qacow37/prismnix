@@ -1046,6 +1046,11 @@ let
             "file" = "overflowanimations-5.1.13+1.21.10-fabric.jar";
             "hash" = "sha512-56nqHSZk/h61e7EJlb+e0ezkr6px9yPn+uM03vRg86H4sWGzNGXkXOqeFNXfJcigA0J69hKZzSTikFezC6ekMA==";
         };
+        _rJsxG901 = {
+            "id" = "rJsxG901";
+            "file" = "overflowanimations-5.1.14+26.4-fabric.jar";
+            "hash" = "sha512-0yIPB/FGAHdtCSOAZ4oR0woJVipshA73FeM/HZAOgV4w5cpGiZm+oLi2w9uhMzujuqqaFk3+L/NzcdnPE31ckw==";
+        };
     in {
         "laBN0v03" = _laBN0v03;
         "pz42CEvh" = _pz42CEvh;
@@ -1256,6 +1261,7 @@ let
         "LyYTcaFN" = _LyYTcaFN;
         "qR9cRVea" = _qR9cRVea;
         "hK5QZYkp" = _hK5QZYkp;
+        "rJsxG901" = _rJsxG901;
         "forge-1.8.9" = _elKb2H82;
         "fabric-26.3" = _9Ao3PMG5;
         "fabric-26.1" = _7uS1ZUV7;
@@ -1269,6 +1275,7 @@ let
         "fabric-1.21.7" = _LyYTcaFN;
         "fabric-1.21.8" = _LyYTcaFN;
         "fabric-1.21.11" = _qR9cRVea;
+        "fabric-26.4" = _rJsxG901;
         "ornithe-1.8.9" = _NBQX27JU;
         "pkg-v2.0.0" = _laBN0v03;
         "pkg-v2.0.1" = _pz42CEvh;
@@ -1304,7 +1311,8 @@ let
         "pkg-5.1.11" = _dycWkFfG;
         "pkg-5.1.12" = _oNSsq1pZ;
         "pkg-5.1.13" = _hK5QZYkp;
-        "default" = _hK5QZYkp;
+        "pkg-5.1.14" = _rJsxG901;
+        "default" = _rJsxG901;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animatium-legacy";

@@ -3741,6 +3741,51 @@ let
             "file" = "All-White Textures! (Hard) 649.0.zip";
             "hash" = "sha512-DHpSTP+kJYGYYAaWfpsnvKlOqVKx4B6pZLKT3h85tuAUBYaU4dhVXlWkf9OBdu6fVkm0bdctrqcZmbf5a0qXcg==";
         };
+        _tzAWiQ6G = {
+            "id" = "tzAWiQ6G";
+            "file" = "All-White Textures! (Hard) 650.0.zip";
+            "hash" = "sha512-EOd3oKsZx+bRVK2xf4duo2Id1R0JKAG1B/E+EtNSdrFmV0a23uLhUY8YDu+mjOlROs827OUXZmyHynH5bn1Vtw==";
+        };
+        _JeFr81in = {
+            "id" = "JeFr81in";
+            "file" = "All-White Textures! (Hard) 651.0.zip";
+            "hash" = "sha512-M/IxSBDLyTJsDwmAvsbpuij5/hxpnfM4xJ6OBbRcbboJarrwreJBQapnTUk9XBJIcrvPXD7QZhgPivb9iA7MTg==";
+        };
+        _tgANNDsQ = {
+            "id" = "tgANNDsQ";
+            "file" = "All-White Textures! (Hard) 652.0.zip";
+            "hash" = "sha512-RyiYH98SBZcFDWA2YsfHBkJPbouNBCEe6TX4VS3IvOzt3Tj7qiExXNcAllzuupwspoAzLqApFaWQO+VSfR0jhg==";
+        };
+        _MwixTJl5 = {
+            "id" = "MwixTJl5";
+            "file" = "All-White Textures! (Hard) 653.0.zip";
+            "hash" = "sha512-5bCtujt+6oQjOzhW/CQuBrcjsSQK7qalb34TB7LvYI7EBVS9s8udeFJZCli88FLoR5Z4fW1ptq2bqfgp8IaX0w==";
+        };
+        _rcyOgk2u = {
+            "id" = "rcyOgk2u";
+            "file" = "All-White Textures! (Hard) 654.0.zip";
+            "hash" = "sha512-5sAsvw7OVc732lLWclbUKuXG0zRtcG17OFZNWkWT4XiFI3bMB48oLaqjWP7HH1UGSrztXGzM/ItsyRI/uQ2RWQ==";
+        };
+        _KXK2M8lm = {
+            "id" = "KXK2M8lm";
+            "file" = "All-White Textures! (Hard) 655.0.zip";
+            "hash" = "sha512-W2nR0qx1VxYksLFuuMaY87kOfaQSYEzrx7QL6Of4XqhqSpgwdS14ipH5l8ZfwYFZ5vb2ls3go0RgPMmIjb+bew==";
+        };
+        _ELmcxHQP = {
+            "id" = "ELmcxHQP";
+            "file" = "All-White Textures! (Hard) 656.0.zip";
+            "hash" = "sha512-TBAu5A/1XAoNl9FXBgbJMXoUWC+FCW/qtkHlD1RL+qQZXZxRfRtkIi17LI1oHtyL7exB9BTeYtVxHwWd2wgnxA==";
+        };
+        _dGqWeOEK = {
+            "id" = "dGqWeOEK";
+            "file" = "All-White Textures! (Hard) 657.0.zip";
+            "hash" = "sha512-rMcx2cQxJBqsxfTJ3nVue+4iPPo1msN/a4kji3sKJeWF83enUHMpbzG1nkR0iU1payx/t8a/3BohJW4NXtRmyA==";
+        };
+        _XQY81L0v = {
+            "id" = "XQY81L0v";
+            "file" = "All-White Textures! (Hard) 658.0.zip";
+            "hash" = "sha512-mbwXCStslbcLlKJaVYwNDV+LTU0ZbCTmu+QNg3UFHcALLKJJNs5RyL1p58Q03yCQT7toTiOcYryMpR0z+e2vfg==";
+        };
     in {
         "jQpL1Qgg" = _jQpL1Qgg;
         "9viZjyaZ" = _9viZjyaZ;
@@ -4490,6 +4535,15 @@ let
         "h9ASPIrO" = _h9ASPIrO;
         "i5CYSM2D" = _i5CYSM2D;
         "AjypoLwi" = _AjypoLwi;
+        "tzAWiQ6G" = _tzAWiQ6G;
+        "JeFr81in" = _JeFr81in;
+        "tgANNDsQ" = _tgANNDsQ;
+        "MwixTJl5" = _MwixTJl5;
+        "rcyOgk2u" = _rcyOgk2u;
+        "KXK2M8lm" = _KXK2M8lm;
+        "ELmcxHQP" = _ELmcxHQP;
+        "dGqWeOEK" = _dGqWeOEK;
+        "XQY81L0v" = _XQY81L0v;
         "minecraft-rd-132211" = _jQpL1Qgg;
         "minecraft-rd-132328" = _9viZjyaZ;
         "minecraft-rd-160052" = _r3NJ4IaK;
@@ -5406,6 +5460,21 @@ let
         "minecraft-26.3-rc-3" = _i5CYSM2D;
         "minecraft-26.3" = _i5CYSM2D;
         "minecraft-26.4-snapshot-1" = _AjypoLwi;
+        "minecraft-26.4-snapshot-2" = _tzAWiQ6G;
+        "minecraft-26.4-snapshot-3" = _JeFr81in;
+        "minecraft-26.4-snapshot-4" = _tgANNDsQ;
+        "minecraft-26.4-snapshot-5" = _MwixTJl5;
+        "minecraft-26.4-snapshot-6" = _rcyOgk2u;
+        "minecraft-26.4-snapshot-7" = _KXK2M8lm;
+        "minecraft-26.4-snapshot-8" = _ELmcxHQP;
+        "minecraft-26.4-snapshot-9" = _dGqWeOEK;
+        "minecraft-26.4-snapshot-10" = _dGqWeOEK;
+        "minecraft-26.4-pre-1" = _dGqWeOEK;
+        "minecraft-26.4" = _XQY81L0v;
+        "minecraft-26.4-pre-2" = _XQY81L0v;
+        "minecraft-26.4-pre-3" = _XQY81L0v;
+        "minecraft-26.4-rc-1" = _XQY81L0v;
+        "minecraft-26.4-rc-2" = _XQY81L0v;
         "pkg-v0.1.0_hard" = _jQpL1Qgg;
         "pkg-v0.2.0_hard" = _9viZjyaZ;
         "pkg-v0.3.0_hard" = _r3NJ4IaK;
@@ -6154,7 +6223,16 @@ let
         "pkg-v647.0_hard" = _h9ASPIrO;
         "pkg-v648.0_hard" = _i5CYSM2D;
         "pkg-v649.0_hard" = _AjypoLwi;
-        "default" = _AjypoLwi;
+        "pkg-v650.0_hard" = _tzAWiQ6G;
+        "pkg-v651.0_hard" = _JeFr81in;
+        "pkg-v652.0_hard" = _tgANNDsQ;
+        "pkg-v653.0_hard" = _MwixTJl5;
+        "pkg-v654.0_hard" = _rcyOgk2u;
+        "pkg-v655.0_hard" = _KXK2M8lm;
+        "pkg-v656.0_hard" = _ELmcxHQP;
+        "pkg-v657.0_hard" = _dGqWeOEK;
+        "pkg-v658.0_hard" = _XQY81L0v;
+        "default" = _XQY81L0v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "all-white-2022-joel-challenge-pack-hard";

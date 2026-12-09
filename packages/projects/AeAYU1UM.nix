@@ -66,6 +66,11 @@ let
             "file" = "modifiedbiomesourceterrablender-neoforge-0.0.1+26.3.jar";
             "hash" = "sha512-26F1QoEirbPgeZg03D1DixQtfdf605IpNnyXgywU/G8xAya7PeMvYR3BOTly+z1NO/KvUIxLqCo727bLJIKX+Q==";
         };
+        _NsbZEUyx = {
+            "id" = "NsbZEUyx";
+            "file" = "modifiedbiomesourceterrablender-neoforge-0.0.1+hotfix+1.21.jar";
+            "hash" = "sha512-RyirhTOtHdWN3pCCavufPgxQqw3L11vT1dbtX/uaLR31+bNQY/HXfeJBHJXhSwHQZ9vo9gBlof7FtSGAXU46bg==";
+        };
     in {
         "lRclcgT0" = _lRclcgT0;
         "nNh8CWTL" = _nNh8CWTL;
@@ -80,6 +85,7 @@ let
         "sSGvZSNO" = _sSGvZSNO;
         "TSfMkL75" = _TSfMkL75;
         "sSzjNGEu" = _sSzjNGEu;
+        "NsbZEUyx" = _NsbZEUyx;
         "fabric-1.20.1" = _lRclcgT0;
         "fabric-1.21" = _X6panP3c;
         "fabric-1.21.1" = _X6panP3c;
@@ -100,8 +106,8 @@ let
         "fabric-26.3" = _TSfMkL75;
         "forge-1.20.1" = _nNh8CWTL;
         "neoforge-1.20.1" = _nNh8CWTL;
-        "neoforge-1.21" = _rlDwZFXu;
-        "neoforge-1.21.1" = _rlDwZFXu;
+        "neoforge-1.21" = _NsbZEUyx;
+        "neoforge-1.21.1" = _NsbZEUyx;
         "neoforge-1.21.2" = _lRhBBhQm;
         "neoforge-1.21.3" = _lRhBBhQm;
         "neoforge-1.21.4" = _lRhBBhQm;
@@ -123,7 +129,8 @@ let
         "pkg-0.0.1+1.21.11" = _xqrYvrKl;
         "pkg-0.0.1+26.1" = _sSGvZSNO;
         "pkg-0.0.1+26.3" = _sSzjNGEu;
-        "default" = _sSzjNGEu;
+        "pkg-0.0.1+hotfix+1.21" = _NsbZEUyx;
+        "default" = _NsbZEUyx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modifiedbiomesourceterrablender";

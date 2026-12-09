@@ -256,6 +256,16 @@ let
             "file" = "boxhud-fabric-26.2-10.0.0.jar";
             "hash" = "sha512-otHNTmPqiRFejMNmvKdzX06u7Pv2r8l9F5KVAGF775LoL9vSvTUv4G5Re+sI8+ChREPOUfJ49RlzWHvdBgGmPA==";
         };
+        _lSzKmEEM = {
+            "id" = "lSzKmEEM";
+            "file" = "boxhud-fabric-26.3-11.0.0.jar";
+            "hash" = "sha512-FORcckp/g7+0yVH0Uk7IW6BF1lKp8AjE6W/9BLky3QnZOcrGH8ybeT+rmD6YSFp69n0BQyup/HwURrJrhyoFcg==";
+        };
+        _JFcx6um6 = {
+            "id" = "JFcx6um6";
+            "file" = "boxhud-neoforge-26.3-11.0.0.jar";
+            "hash" = "sha512-A97uWsm9otn72V4TPxnguBGJwb/xfp3yUUegme5WYDzCW412hI5zshvfZeeybFtsaMAOUFauXOcuHrzhpzrMDQ==";
+        };
     in {
         "mCir6VwH" = _mCir6VwH;
         "WDTOIWS0" = _WDTOIWS0;
@@ -308,6 +318,8 @@ let
         "375sAHD1" = _375sAHD1;
         "14f9SA4z" = _14f9SA4z;
         "IPuXjWYa" = _IPuXjWYa;
+        "lSzKmEEM" = _lSzKmEEM;
+        "JFcx6um6" = _JFcx6um6;
         "forge-1.20.5" = _6OL6pB04;
         "forge-1.20.6" = _6OL6pB04;
         "forge-1.21" = _UrglYSc1;
@@ -337,6 +349,7 @@ let
         "neoforge-26.1" = _14f9SA4z;
         "neoforge-26.1.1" = _14f9SA4z;
         "neoforge-26.1.2" = _2zQlpqqK;
+        "neoforge-26.3" = _JFcx6um6;
         "fabric-1.20.5" = _1xUFYact;
         "fabric-1.20.6" = _1xUFYact;
         "fabric-1.21" = _AQYcC1YW;
@@ -354,6 +367,7 @@ let
         "fabric-26.1" = _IPuXjWYa;
         "fabric-26.1.1" = _IPuXjWYa;
         "fabric-26.1.2" = _375sAHD1;
+        "fabric-26.3" = _lSzKmEEM;
         "quilt-1.20.5" = _1xUFYact;
         "quilt-1.20.6" = _1xUFYact;
         "quilt-1.21" = _AQYcC1YW;
@@ -371,6 +385,7 @@ let
         "quilt-26.1" = _IPuXjWYa;
         "quilt-26.1.1" = _IPuXjWYa;
         "quilt-26.1.2" = _375sAHD1;
+        "quilt-26.3" = _lSzKmEEM;
         "pkg-1.0.0-forge" = _mCir6VwH;
         "pkg-1.0.0-neoforge" = _WDTOIWS0;
         "pkg-1.0.0-fabric" = _iR0RT89C;
@@ -416,7 +431,8 @@ let
         "pkg-8.0.0-fabric" = _oFn97fcO;
         "pkg-9.0.0" = _375sAHD1;
         "pkg-10.0.0" = _IPuXjWYa;
-        "default" = _IPuXjWYa;
+        "pkg-11.0.0" = _JFcx6um6;
+        "default" = _JFcx6um6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boxhud";

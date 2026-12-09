@@ -301,6 +301,36 @@ let
             "file" = "Item Editor-1.21.11-b27.jar";
             "hash" = "sha512-rk3e9Pb69YG86kwx/WxJ0+89No1iPZaYBHGGgCHCM3tl3QCEdtWV5wSnFoFn0MlQYBqeA/cXNN47upOTC1xB+w==";
         };
+        _4H6FO2GE = {
+            "id" = "4H6FO2GE";
+            "file" = "Item Editor-26.4-b28.jar";
+            "hash" = "sha512-hISBHHpE6Dcyaz1prsMqdkaZCQBkL2tqF4BZfTo3fN6lM0xSxRR4eZ5Qn+Ay1WWIsOYKtELjObh5EUBLA3NlIA==";
+        };
+        _M5nZJsie = {
+            "id" = "M5nZJsie";
+            "file" = "Item Editor-26.3-b28.jar";
+            "hash" = "sha512-qu6vx6ZTZyb7La4A20KcF657uo73yau8m0DOfFxiS0m3INl+movtBGspnwUxX2grccbQ9AE+6SkGBlk3+p70Ig==";
+        };
+        _Eb3BJCmp = {
+            "id" = "Eb3BJCmp";
+            "file" = "Item Editor-26.2-b28.jar";
+            "hash" = "sha512-CxrAQA+IhAzIITO+BaWtGq+1UIuoPDeydJ9UKKx0Q8cmEvhCDiS0HMOwDE5z5r+eDNoVx7gUMzSOlK/mjDs1hQ==";
+        };
+        _vVtBov8M = {
+            "id" = "vVtBov8M";
+            "file" = "Item Editor-26.1-b28.jar";
+            "hash" = "sha512-OGXOq1WfrK/kfnHyTuUug0i1+gONoyg8abzdSQQ3wXWsuKeW6yQ4UHGB22Br8VBLosEyt6PHUaiX6BeIQ11j/g==";
+        };
+        _5IiVcRw9 = {
+            "id" = "5IiVcRw9";
+            "file" = "Item Editor-1.21.11-b28.jar";
+            "hash" = "sha512-itwRcUtSQ8mmjGyMjAxw99jS+VS/dKm4+wubVllLfTtl4wrbPkkwYuxlfbJQ8eR4m4AnNfi2HuXtm3sQvh1tBQ==";
+        };
+        _SHN7LSVk = {
+            "id" = "SHN7LSVk";
+            "file" = "Item Editor-26.3-b29.jar";
+            "hash" = "sha512-tsWqhZTuPocyjngTj7gJYTv6FKiK7uMScre9amcunXu2aHCRt1hgVK7C9oiZaKim2Cpb0ropvLh8LeT2BqS3aw==";
+        };
     in {
         "3pYwpKUN" = _3pYwpKUN;
         "CCL3JqQF" = _CCL3JqQF;
@@ -362,9 +392,15 @@ let
         "tBHXLeRR" = _tBHXLeRR;
         "APH839vk" = _APH839vk;
         "ujsSFum6" = _ujsSFum6;
-        "fabric-1.21.11" = _ujsSFum6;
-        "fabric-26.1" = _APH839vk;
-        "fabric-26.1.1" = _APH839vk;
+        "4H6FO2GE" = _4H6FO2GE;
+        "M5nZJsie" = _M5nZJsie;
+        "Eb3BJCmp" = _Eb3BJCmp;
+        "vVtBov8M" = _vVtBov8M;
+        "5IiVcRw9" = _5IiVcRw9;
+        "SHN7LSVk" = _SHN7LSVk;
+        "fabric-1.21.11" = _5IiVcRw9;
+        "fabric-26.1" = _vVtBov8M;
+        "fabric-26.1.1" = _vVtBov8M;
         "fabric-1.21.9" = _J3llJnky;
         "fabric-1.21.10" = _J3llJnky;
         "fabric-1.21.6" = _V0RgjMTf;
@@ -372,12 +408,13 @@ let
         "fabric-1.21.8" = _V0RgjMTf;
         "fabric-1.21.4" = _7WpClwUx;
         "fabric-1.21.5" = _9WscLy6o;
-        "fabric-26.1.2" = _APH839vk;
-        "fabric-26.2" = _tBHXLeRR;
-        "fabric-26.3" = _GzivLdkU;
-        "quilt-1.21.11" = _ujsSFum6;
-        "quilt-26.1" = _APH839vk;
-        "quilt-26.1.1" = _APH839vk;
+        "fabric-26.1.2" = _vVtBov8M;
+        "fabric-26.2" = _Eb3BJCmp;
+        "fabric-26.3" = _SHN7LSVk;
+        "fabric-26.4" = _4H6FO2GE;
+        "quilt-1.21.11" = _5IiVcRw9;
+        "quilt-26.1" = _vVtBov8M;
+        "quilt-26.1.1" = _vVtBov8M;
         "quilt-1.21.9" = _J3llJnky;
         "quilt-1.21.10" = _J3llJnky;
         "quilt-1.21.6" = _V0RgjMTf;
@@ -385,9 +422,10 @@ let
         "quilt-1.21.8" = _V0RgjMTf;
         "quilt-1.21.4" = _7WpClwUx;
         "quilt-1.21.5" = _9WscLy6o;
-        "quilt-26.1.2" = _APH839vk;
-        "quilt-26.2" = _tBHXLeRR;
-        "quilt-26.3" = _GzivLdkU;
+        "quilt-26.1.2" = _vVtBov8M;
+        "quilt-26.2" = _Eb3BJCmp;
+        "quilt-26.3" = _SHN7LSVk;
+        "quilt-26.4" = _4H6FO2GE;
         "pkg-1.21.11-build-1" = _3pYwpKUN;
         "pkg-26.1-b1" = _CCL3JqQF;
         "pkg-26.1-b2" = _sPRiS0Yd;
@@ -448,7 +486,13 @@ let
         "pkg-26.2-b27" = _tBHXLeRR;
         "pkg-26.1-b27" = _APH839vk;
         "pkg-1.21.11-b27" = _ujsSFum6;
-        "default" = _ujsSFum6;
+        "pkg-26.4-b28" = _4H6FO2GE;
+        "pkg-26.3-b28" = _M5nZJsie;
+        "pkg-26.2-b28" = _Eb3BJCmp;
+        "pkg-26.1-b28" = _vVtBov8M;
+        "pkg-1.21.11-b28" = _5IiVcRw9;
+        "pkg-26.3-b29" = _SHN7LSVk;
+        "default" = _SHN7LSVk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "item-editor";

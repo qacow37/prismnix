@@ -141,6 +141,11 @@ let
             "file" = "Enchantment Outlines.zip";
             "hash" = "sha512-n4mDWZ50CLE32WEHIXaMIal+aEi0aEHfwyRjG1Hdl2GpxeMQKTfPRaGEwF1kqaE28dP5SdSjVlllrK4eS6//UA==";
         };
+        _OQyBZ2nD = {
+            "id" = "OQyBZ2nD";
+            "file" = "Enchantment Outlines.zip";
+            "hash" = "sha512-eTlWrIWkj4OgU28L+/q4EzFzNkIXMFW4L+FPuzdonf6Jjau27kqscZhIwTnU35BCTUSYNYvJqIvAxl4U4XGyUQ==";
+        };
     in {
         "DtaFEqXs" = _DtaFEqXs;
         "m2NmWflj" = _m2NmWflj;
@@ -170,10 +175,11 @@ let
         "JtnHjGTs" = _JtnHjGTs;
         "2OjKyOYN" = _2OjKyOYN;
         "RZESSQH8" = _RZESSQH8;
-        "minecraft-1.21.5" = _RZESSQH8;
-        "minecraft-1.21.4" = _RZESSQH8;
+        "OQyBZ2nD" = _OQyBZ2nD;
+        "minecraft-1.21.5" = _OQyBZ2nD;
+        "minecraft-1.21.4" = _OQyBZ2nD;
         "minecraft-1.21" = _2ldNvURF;
-        "minecraft-1.21.1" = _RZESSQH8;
+        "minecraft-1.21.1" = _OQyBZ2nD;
         "minecraft-1.20.5" = _2ldNvURF;
         "minecraft-1.20.6" = _2ldNvURF;
         "minecraft-1.21.2" = _2ldNvURF;
@@ -181,21 +187,22 @@ let
         "minecraft-1.19.3" = _xJMCwaMw;
         "minecraft-1.19.4" = _xJMCwaMw;
         "minecraft-1.20" = _xJMCwaMw;
-        "minecraft-1.20.1" = _RZESSQH8;
+        "minecraft-1.20.1" = _OQyBZ2nD;
         "minecraft-1.20.2" = _xJMCwaMw;
         "minecraft-1.20.4" = _xJMCwaMw;
         "minecraft-1.20.3" = _xJMCwaMw;
-        "minecraft-1.21.6" = _RZESSQH8;
-        "minecraft-1.21.7" = _RZESSQH8;
-        "minecraft-1.21.8" = _RZESSQH8;
-        "minecraft-1.21.9" = _RZESSQH8;
-        "minecraft-1.21.10" = _RZESSQH8;
-        "minecraft-1.21.11" = _RZESSQH8;
-        "minecraft-26.1" = _RZESSQH8;
-        "minecraft-26.1.1" = _RZESSQH8;
-        "minecraft-26.1.2" = _RZESSQH8;
-        "minecraft-26.2" = _RZESSQH8;
-        "minecraft-26.3" = _RZESSQH8;
+        "minecraft-1.21.6" = _OQyBZ2nD;
+        "minecraft-1.21.7" = _OQyBZ2nD;
+        "minecraft-1.21.8" = _OQyBZ2nD;
+        "minecraft-1.21.9" = _OQyBZ2nD;
+        "minecraft-1.21.10" = _OQyBZ2nD;
+        "minecraft-1.21.11" = _OQyBZ2nD;
+        "minecraft-26.1" = _OQyBZ2nD;
+        "minecraft-26.1.1" = _OQyBZ2nD;
+        "minecraft-26.1.2" = _OQyBZ2nD;
+        "minecraft-26.2" = _OQyBZ2nD;
+        "minecraft-26.3" = _OQyBZ2nD;
+        "minecraft-26.4" = _OQyBZ2nD;
         "pkg-1.0" = _DtaFEqXs;
         "pkg-1.1-1.21.4" = _m2NmWflj;
         "pkg-1.1-1.21.5" = _1aAHKCj2;
@@ -222,7 +229,8 @@ let
         "pkg-1.10.8" = _JtnHjGTs;
         "pkg-1.10.9" = _2OjKyOYN;
         "pkg-2.0" = _RZESSQH8;
-        "default" = _RZESSQH8;
+        "pkg-2.0.1" = _OQyBZ2nD;
+        "default" = _OQyBZ2nD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glowing-glints";

@@ -81,6 +81,11 @@ let
             "file" = "MB-3D Items Pack 2.4.0.zip";
             "hash" = "sha512-JbIEH+UyeX2JmfwUlRsEnw3Kx9FuFgO24yjLWTVn+LuLlj2qeiA3Y136L1pskI//PB4wWywsBoExR7Vya52hFQ==";
         };
+        _R3DwT9zu = {
+            "id" = "R3DwT9zu";
+            "file" = "MB-3D Items Pack 2.5.0.zip";
+            "hash" = "sha512-o0Z2SRZWaOHc8qPjzps0+oTxhphpePI6n9fzO6MP5CTSqUKZK1mCUmDoXAJiPP9qJ0XsemEExfZh5W9BdwUuMA==";
+        };
     in {
         "ZjRhtbm0" = _ZjRhtbm0;
         "ex9ZZr9c" = _ex9ZZr9c;
@@ -98,6 +103,7 @@ let
         "8SR68WjZ" = _8SR68WjZ;
         "H0oS177m" = _H0oS177m;
         "eL9owlE1" = _eL9owlE1;
+        "R3DwT9zu" = _R3DwT9zu;
         "minecraft-1.19" = _KSHOlO8N;
         "minecraft-1.19.1" = _KSHOlO8N;
         "minecraft-1.19.2" = _KSHOlO8N;
@@ -105,27 +111,27 @@ let
         "minecraft-1.19.4" = _KSHOlO8N;
         "minecraft-1.20" = _KSHOlO8N;
         "minecraft-1.20.1" = _KSHOlO8N;
-        "minecraft-1.20.2" = _eL9owlE1;
-        "minecraft-1.20.3" = _eL9owlE1;
-        "minecraft-1.20.4" = _eL9owlE1;
-        "minecraft-1.20.5" = _eL9owlE1;
-        "minecraft-1.20.6" = _eL9owlE1;
-        "minecraft-1.21" = _eL9owlE1;
-        "minecraft-1.21.1" = _eL9owlE1;
-        "minecraft-1.21.2" = _eL9owlE1;
-        "minecraft-1.21.3" = _eL9owlE1;
-        "minecraft-1.21.4" = _eL9owlE1;
-        "minecraft-1.21.5" = _eL9owlE1;
-        "minecraft-1.21.6" = _eL9owlE1;
-        "minecraft-1.21.7" = _eL9owlE1;
-        "minecraft-1.21.8" = _eL9owlE1;
-        "minecraft-1.21.9" = _eL9owlE1;
-        "minecraft-1.21.10" = _eL9owlE1;
-        "minecraft-1.21.11" = _eL9owlE1;
-        "minecraft-26.1" = _eL9owlE1;
-        "minecraft-26.1.1" = _eL9owlE1;
-        "minecraft-26.1.2" = _eL9owlE1;
-        "minecraft-26.2" = _eL9owlE1;
+        "minecraft-1.20.2" = _R3DwT9zu;
+        "minecraft-1.20.3" = _R3DwT9zu;
+        "minecraft-1.20.4" = _R3DwT9zu;
+        "minecraft-1.20.5" = _R3DwT9zu;
+        "minecraft-1.20.6" = _R3DwT9zu;
+        "minecraft-1.21" = _R3DwT9zu;
+        "minecraft-1.21.1" = _R3DwT9zu;
+        "minecraft-1.21.2" = _R3DwT9zu;
+        "minecraft-1.21.3" = _R3DwT9zu;
+        "minecraft-1.21.4" = _R3DwT9zu;
+        "minecraft-1.21.5" = _R3DwT9zu;
+        "minecraft-1.21.6" = _R3DwT9zu;
+        "minecraft-1.21.7" = _R3DwT9zu;
+        "minecraft-1.21.8" = _R3DwT9zu;
+        "minecraft-1.21.9" = _R3DwT9zu;
+        "minecraft-1.21.10" = _R3DwT9zu;
+        "minecraft-1.21.11" = _R3DwT9zu;
+        "minecraft-26.1" = _R3DwT9zu;
+        "minecraft-26.1.1" = _R3DwT9zu;
+        "minecraft-26.1.2" = _R3DwT9zu;
+        "minecraft-26.2" = _R3DwT9zu;
         "minecraft-23w31a" = _eL9owlE1;
         "minecraft-23w32a" = _eL9owlE1;
         "minecraft-23w33a" = _eL9owlE1;
@@ -171,7 +177,8 @@ let
         "minecraft-24w44a" = _eL9owlE1;
         "minecraft-24w45a" = _eL9owlE1;
         "minecraft-24w46a" = _eL9owlE1;
-        "minecraft-26.3" = _eL9owlE1;
+        "minecraft-26.3" = _R3DwT9zu;
+        "minecraft-26.4" = _R3DwT9zu;
         "pkg-1.0.0" = _ZjRhtbm0;
         "pkg-1.1.0" = _ex9ZZr9c;
         "pkg-1.2.0" = _rkAFAWTn;
@@ -188,7 +195,8 @@ let
         "pkg-2.2.0" = _8SR68WjZ;
         "pkg-2.3.0" = _H0oS177m;
         "pkg-2.4.0" = _eL9owlE1;
-        "default" = _eL9owlE1;
+        "pkg-2.5.0" = _R3DwT9zu;
+        "default" = _R3DwT9zu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mb3d-items-pack";

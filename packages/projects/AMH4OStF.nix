@@ -111,6 +111,16 @@ let
             "file" = "SnowyWeaponry-26.3-1.20.0.jar";
             "hash" = "sha512-GLdm6RvuCkgkS/5zb++oAaJDfneTSpxzbjo8bI/GTtQDNgOnlK/HZaTzYlQoWaMKDO1cv9iWDOr4fA991SieYA==";
         };
+        _Kjec1DKf = {
+            "id" = "Kjec1DKf";
+            "file" = "SnowyWeaponry-26.3-1.20.1.jar";
+            "hash" = "sha512-Tu4cS72Fwr8Vas7SD0jmgyBibo1eRuMCeUJJKvqYM6kKaQo6Bb8kAmo1WbVW2mzk7BdpYAPML+rTNhUTk78FyQ==";
+        };
+        _s4dfKAhZ = {
+            "id" = "s4dfKAhZ";
+            "file" = "SnowyWeaponry-26.3-1.20.2.jar";
+            "hash" = "sha512-2FxYJtVwcPAFhWNKozIXQKgU0SM08iFLgbgr0cbY57SwHnL/0uVZ3yTPYLxumiYI5iPOZTDPKb65+aEuEZ3xWQ==";
+        };
     in {
         "CtQJI2NH" = _CtQJI2NH;
         "1oMH0EKw" = _1oMH0EKw;
@@ -134,6 +144,8 @@ let
         "qrJjUDW9" = _qrJjUDW9;
         "d9g1TFey" = _d9g1TFey;
         "JamVHd3r" = _JamVHd3r;
+        "Kjec1DKf" = _Kjec1DKf;
+        "s4dfKAhZ" = _s4dfKAhZ;
         "forge-1.16.3" = _CtQJI2NH;
         "forge-1.16.4" = _CtQJI2NH;
         "forge-1.16.5" = _CtQJI2NH;
@@ -158,7 +170,7 @@ let
         "neoforge-26.1.1" = _qrJjUDW9;
         "neoforge-26.1.2" = _qrJjUDW9;
         "neoforge-26.2" = _d9g1TFey;
-        "neoforge-26.3" = _JamVHd3r;
+        "neoforge-26.3" = _s4dfKAhZ;
         "pkg-1.1.0" = _CtQJI2NH;
         "pkg-1.2.0" = _1oMH0EKw;
         "pkg-1.3.0" = _SMpNzEy3;
@@ -181,7 +193,9 @@ let
         "pkg-1.18.0" = _qrJjUDW9;
         "pkg-1.19.0" = _d9g1TFey;
         "pkg-1.20.0" = _JamVHd3r;
-        "default" = _JamVHd3r;
+        "pkg-1.20.1" = _Kjec1DKf;
+        "pkg-1.20.2" = _s4dfKAhZ;
+        "default" = _s4dfKAhZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snowy-weaponry";

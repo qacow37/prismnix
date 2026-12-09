@@ -241,6 +241,11 @@ let
             "file" = "trial-spawner-timer-fabric-1.1.2+mc26.3.jar";
             "hash" = "sha512-OjoQ2T8v3nP39AK8VN8kyIE0K8nY0+0YlInt5huutVOXrlu7LYCGKYj+u6hNzZAIRMKHIO2+ZMr/l6EZCa5gaQ==";
         };
+        _jvkY13J6 = {
+            "id" = "jvkY13J6";
+            "file" = "trial-spawner-timer-fabric-1.1.2+mc26.4.jar";
+            "hash" = "sha512-r5lXYViFTscMl28PqPIh0NTfQc+i9MSQliHTwT6Tb0MWvsmtKu9wqgIMU/7D3Cx9w3KeClQXP5yYa9X32V39tg==";
+        };
     in {
         "armRvDju" = _armRvDju;
         "mpEexqkp" = _mpEexqkp;
@@ -290,6 +295,7 @@ let
         "9IAod6r9" = _9IAod6r9;
         "G4CaYFdE" = _G4CaYFdE;
         "GbvUH2bm" = _GbvUH2bm;
+        "jvkY13J6" = _jvkY13J6;
         "fabric-1.21" = _yw4cOoYo;
         "fabric-1.21.1" = _jUKZqvhP;
         "fabric-1.21.3" = _Ydtu34l0;
@@ -307,6 +313,7 @@ let
         "fabric-26.1.2" = _9IAod6r9;
         "fabric-26.2" = _G4CaYFdE;
         "fabric-26.3" = _GbvUH2bm;
+        "fabric-26.4" = _jvkY13J6;
         "pkg-1.0" = _armRvDju;
         "pkg-1.0.1" = _mpEexqkp;
         "pkg-1.0.2" = _diPmLYsr;
@@ -355,7 +362,8 @@ let
         "pkg-fabric-1.1.2+mc26.1.2" = _9IAod6r9;
         "pkg-fabric-1.1.2+mc26.2" = _G4CaYFdE;
         "pkg-fabric-1.1.2+mc26.3" = _GbvUH2bm;
-        "default" = _GbvUH2bm;
+        "pkg-fabric-1.1.2+mc26.4" = _jvkY13J6;
+        "default" = _jvkY13J6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trial-spawner-timer";

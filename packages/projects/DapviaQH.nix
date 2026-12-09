@@ -46,6 +46,11 @@ let
             "file" = "chrissi's PvP Essentials.zip";
             "hash" = "sha512-hb4YCWV5IlCWmvoZb9v2iGN1jFiI7E/8iuPjvryu7qEqCrtvsMw0fDHzbApGOhUCjh0XSehBzQM8n0chg7ogEQ==";
         };
+        _tBIyRTlM = {
+            "id" = "tBIyRTlM";
+            "file" = "chrissi's PvP Essentials.zip";
+            "hash" = "sha512-FvCxk2+Um+xChjad/5tbhPrC1OInyq8AOdwXSynHxu7/bDI4HlAmigZYMbv+CtG29cSy77nZCJ2umH0neQWZaw==";
+        };
     in {
         "n7gs2fVY" = _n7gs2fVY;
         "1QDk18KM" = _1QDk18KM;
@@ -56,6 +61,7 @@ let
         "Bd2evZOy" = _Bd2evZOy;
         "pCFIcSiR" = _pCFIcSiR;
         "aZTECy29" = _aZTECy29;
+        "tBIyRTlM" = _tBIyRTlM;
         "minecraft-1.20.2" = _142Efpa5;
         "minecraft-1.20.3" = _142Efpa5;
         "minecraft-1.20.4" = _142Efpa5;
@@ -71,14 +77,15 @@ let
         "minecraft-1.21.7" = _142Efpa5;
         "minecraft-1.21.8" = _142Efpa5;
         "minecraft-1.8.9" = _SOwPz5vx;
-        "minecraft-1.21.9" = _aZTECy29;
-        "minecraft-1.21.10" = _aZTECy29;
-        "minecraft-1.21.11" = _aZTECy29;
-        "minecraft-26.1" = _aZTECy29;
-        "minecraft-26.1.1" = _aZTECy29;
-        "minecraft-26.1.2" = _aZTECy29;
-        "minecraft-26.2" = _aZTECy29;
-        "minecraft-26.3" = _aZTECy29;
+        "minecraft-1.21.9" = _tBIyRTlM;
+        "minecraft-1.21.10" = _tBIyRTlM;
+        "minecraft-1.21.11" = _tBIyRTlM;
+        "minecraft-26.1" = _tBIyRTlM;
+        "minecraft-26.1.1" = _tBIyRTlM;
+        "minecraft-26.1.2" = _tBIyRTlM;
+        "minecraft-26.2" = _tBIyRTlM;
+        "minecraft-26.3" = _tBIyRTlM;
+        "minecraft-26.4" = _tBIyRTlM;
         "pkg-2.0.0" = _n7gs2fVY;
         "pkg-2.1.0" = _1QDk18KM;
         "pkg-2.2.0" = _142Efpa5;
@@ -88,7 +95,8 @@ let
         "pkg-2.5" = _Bd2evZOy;
         "pkg-2.6" = _pCFIcSiR;
         "pkg-2.7" = _aZTECy29;
-        "default" = _aZTECy29;
+        "pkg-2.8" = _tBIyRTlM;
+        "default" = _tBIyRTlM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chrissi-essentials";

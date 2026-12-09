@@ -136,6 +136,31 @@ let
             "file" = "expresscarts-fabric-1.5.0+26.3.jar";
             "hash" = "sha512-EG9Trv8xzbDd9KIAdvm/9rReae7j/vNXYlm9b/s4va+7GWJyAGuMIx1zk08nkNhIBJ1MVaxAEYJ/2Uw+TLu3UQ==";
         };
+        _7RVY8Pz2 = {
+            "id" = "7RVY8Pz2";
+            "file" = "expresscarts-fabric-1.5.1+26.2.jar";
+            "hash" = "sha512-ZB4Qjrz2dPv/T/lEK6zz7N7wOLDdr2hKuWUWW9RKp1rgeiuHQ0tL8X+UOV7wyy8rwokSWWUhIM/3roNzjEuaeA==";
+        };
+        _4cmZw2H0 = {
+            "id" = "4cmZw2H0";
+            "file" = "expresscarts-fabric-1.5.1+26.1.2.jar";
+            "hash" = "sha512-58KjVM6Iiv+VI7PhA71n6uNBh+jWNNBWREDwzjf43VTbUxbjkmeQxt0nTs8YaiisEdVJa3KKKauQ9uCwuGlnUA==";
+        };
+        _owgXJOSH = {
+            "id" = "owgXJOSH";
+            "file" = "expresscarts-fabric-1.5.1+1.21.11.jar";
+            "hash" = "sha512-CtihnNZsgCgS4uOUGztChfpKI6hVbLkvxA6GZAk7AvPMxcqEtTNn29HgTZjtVFuiTugv287DybT5G3yi8P8+Aw==";
+        };
+        _Hhxi2K8x = {
+            "id" = "Hhxi2K8x";
+            "file" = "expresscarts-fabric-1.5.1+26.4.jar";
+            "hash" = "sha512-02PhAEGzs7Y/V3BgomZf0j48aLRk7tCKDjhePRdlTGAfdOS0NtvQT0wXzrQhDoM9sDfqe00KG82rqUonIFN/Ig==";
+        };
+        _8WyABGxF = {
+            "id" = "8WyABGxF";
+            "file" = "expresscarts-fabric-1.5.1+26.3.jar";
+            "hash" = "sha512-IgZwXgpzTvYm9v5jZDLT5diLgc2KPG4UdAsZ0yNYs+Gxw+pDxM6y553i6EMD6xhwLVZbAG8qpaKARdK2iNWORA==";
+        };
     in {
         "y600TFlx" = _y600TFlx;
         "EaAxc78x" = _EaAxc78x;
@@ -164,6 +189,11 @@ let
         "mmR9GlDn" = _mmR9GlDn;
         "E08Eui58" = _E08Eui58;
         "MKHUcYC5" = _MKHUcYC5;
+        "7RVY8Pz2" = _7RVY8Pz2;
+        "4cmZw2H0" = _4cmZw2H0;
+        "owgXJOSH" = _owgXJOSH;
+        "Hhxi2K8x" = _Hhxi2K8x;
+        "8WyABGxF" = _8WyABGxF;
         "fabric-1.21.4" = _EaAxc78x;
         "fabric-1.21.5" = _cOayuIWg;
         "fabric-1.21.6" = _1NDjddEl;
@@ -171,12 +201,13 @@ let
         "fabric-1.21.8" = _YVntmnF0;
         "fabric-1.21.10" = _y5fxvWVv;
         "fabric-1.21.9" = _2J4B4mEc;
-        "fabric-1.21.11" = _E08Eui58;
+        "fabric-1.21.11" = _owgXJOSH;
         "fabric-26.1" = _6NC0HCad;
         "fabric-26.1.1" = _6NC0HCad;
-        "fabric-26.1.2" = _mmR9GlDn;
-        "fabric-26.2" = _vO8HHB1T;
-        "fabric-26.3" = _MKHUcYC5;
+        "fabric-26.1.2" = _4cmZw2H0;
+        "fabric-26.2" = _7RVY8Pz2;
+        "fabric-26.3" = _8WyABGxF;
+        "fabric-26.4" = _Hhxi2K8x;
         "pkg-1.0.0" = _y600TFlx;
         "pkg-1.1.0+1.21.4" = _EaAxc78x;
         "pkg-1.1.0+1.21.5" = _dMhjFCn3;
@@ -204,7 +235,12 @@ let
         "pkg-1.5.0+26.1.2" = _mmR9GlDn;
         "pkg-1.5.0+1.21.11" = _E08Eui58;
         "pkg-1.5.0+26.3" = _MKHUcYC5;
-        "default" = _MKHUcYC5;
+        "pkg-1.5.1+26.2" = _7RVY8Pz2;
+        "pkg-1.5.1+26.1.2" = _4cmZw2H0;
+        "pkg-1.5.1+1.21.11" = _owgXJOSH;
+        "pkg-1.5.1+26.4" = _Hhxi2K8x;
+        "pkg-1.5.1+26.3" = _8WyABGxF;
+        "default" = _8WyABGxF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "express-carts";

@@ -186,6 +186,11 @@ let
             "file" = "hudsy-3.3.0.jar";
             "hash" = "sha512-2EhgoKWfbNbOq6BbKRwy5bix5X2IRdlNwCnEiA7uLzYVppOBuBwf2gqqDyIfdBa8EoSno+1Jso2RK5nfkrDKVw==";
         };
+        _O7ero73v = {
+            "id" = "O7ero73v";
+            "file" = "hudsy-3.3.1.jar";
+            "hash" = "sha512-Ja0TcLhEs2X3Dys2HfKSQPURGiakFSxwvRlYFRt26TJg4xsiHC3O9PaD8L2zEuKSkoYOpKYg4WFZybQgs7Jcig==";
+        };
     in {
         "HtiL7wZN" = _HtiL7wZN;
         "vQlebuLO" = _vQlebuLO;
@@ -224,6 +229,7 @@ let
         "5GLmlCMj" = _5GLmlCMj;
         "tq31KaCD" = _tq31KaCD;
         "NXUXqzIO" = _NXUXqzIO;
+        "O7ero73v" = _O7ero73v;
         "fabric-1.21" = _gPI5NWub;
         "fabric-1.21.1" = _gPI5NWub;
         "fabric-1.21.2" = _gPI5NWub;
@@ -249,6 +255,7 @@ let
         "fabric-26.2-snapshot-2" = _1h818ZcR;
         "fabric-26.2" = _tq31KaCD;
         "fabric-26.3" = _NXUXqzIO;
+        "fabric-26.4" = _O7ero73v;
         "neoforge-1.21" = _wkDWg8FW;
         "neoforge-1.21.1" = _wkDWg8FW;
         "neoforge-1.21.2" = _wkDWg8FW;
@@ -292,7 +299,8 @@ let
         "pkg-3.2.0" = _5GLmlCMj;
         "pkg-3.2.1" = _tq31KaCD;
         "pkg-3.3.0" = _NXUXqzIO;
-        "default" = _NXUXqzIO;
+        "pkg-3.3.1" = _O7ero73v;
+        "default" = _O7ero73v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplehud1";

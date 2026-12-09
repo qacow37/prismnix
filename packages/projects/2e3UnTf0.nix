@@ -81,6 +81,11 @@ let
             "file" = "multiscoreboard-1.7.0+26.3.jar";
             "hash" = "sha512-epE2ENugTRl3Fid33inVua4QumDj4bZoKtuRy4Ip8B9xS163PrwVudP/u2mJaBcVC2w9FzTGfSlNYFa5r05n0A==";
         };
+        _bYFGcK1k = {
+            "id" = "bYFGcK1k";
+            "file" = "multiscoreboard-1.7.0+26.4.jar";
+            "hash" = "sha512-OJr5HBL7dNDYzLeVpus6wymXgmadmKCnJrdQZgyvkzwkUcIk0tPoIcDyWrJtNCEIIHuyobPDE/95dhpOEJqqOA==";
+        };
     in {
         "3huCztug" = _3huCztug;
         "1BuJqiEW" = _1BuJqiEW;
@@ -98,6 +103,7 @@ let
         "1aCcIq43" = _1aCcIq43;
         "vqWppfdO" = _vqWppfdO;
         "pK0jCDKC" = _pK0jCDKC;
+        "bYFGcK1k" = _bYFGcK1k;
         "fabric-1.20.4" = _1BuJqiEW;
         "fabric-1.20.5" = _1NauhvvX;
         "fabric-1.20.6" = _1NauhvvX;
@@ -118,6 +124,7 @@ let
         "fabric-26.1.2" = _ftHatslN;
         "fabric-26.2" = _1aCcIq43;
         "fabric-26.3" = _pK0jCDKC;
+        "fabric-26.4" = _bYFGcK1k;
         "pkg-1.0.0" = _3huCztug;
         "pkg-1.1.0" = _1BuJqiEW;
         "pkg-1.2.0" = _qMGGMATE;
@@ -132,7 +139,8 @@ let
         "pkg-1.5.1+26.2" = _1aCcIq43;
         "pkg-1.6.0+26.3" = _vqWppfdO;
         "pkg-1.7.0+26.3" = _pK0jCDKC;
-        "default" = _pK0jCDKC;
+        "pkg-1.7.0+26.4" = _bYFGcK1k;
+        "default" = _bYFGcK1k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "multiscoreboard";

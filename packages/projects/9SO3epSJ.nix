@@ -11,9 +11,15 @@ let
             "file" = "CraftGlow Shield.zip";
             "hash" = "sha512-p1pDqQnHX7RZxySS8N343RG11zhh6F6Cg6mVgyqNsrZ4PGqLraEQMfIjOjTxALolHuCOnhOiuW6voZGfeiqbOQ==";
         };
+        _W9akoxoT = {
+            "id" = "W9akoxoT";
+            "file" = "CraftGlow Shield.zip";
+            "hash" = "sha512-p1pDqQnHX7RZxySS8N343RG11zhh6F6Cg6mVgyqNsrZ4PGqLraEQMfIjOjTxALolHuCOnhOiuW6voZGfeiqbOQ==";
+        };
     in {
         "YCLH0ePX" = _YCLH0ePX;
         "bqgs64A0" = _bqgs64A0;
+        "W9akoxoT" = _W9akoxoT;
         "minecraft-1.20.2" = _YCLH0ePX;
         "minecraft-1.20.3" = _YCLH0ePX;
         "minecraft-1.20.4" = _YCLH0ePX;
@@ -35,8 +41,9 @@ let
         "minecraft-26.1.1" = _bqgs64A0;
         "minecraft-26.1.2" = _bqgs64A0;
         "minecraft-26.2" = _bqgs64A0;
-        "pkg-1" = _bqgs64A0;
-        "default" = _bqgs64A0;
+        "minecraft-26.4" = _W9akoxoT;
+        "pkg-1" = _W9akoxoT;
+        "default" = _W9akoxoT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftglow-shield";

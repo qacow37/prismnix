@@ -86,6 +86,16 @@ let
             "file" = "craft-budding-amethyst-1.0.0.jar";
             "hash" = "sha512-2vY787Ym6dVpF2wgYOa+OaJxAiyjju2q8anFIgaV6O3Ok1z24KhaDfd76zNnMq2FuiSfzFvWuFqZlfQ3wHpJHA==";
         };
+        _TG8LCZ9y = {
+            "id" = "TG8LCZ9y";
+            "file" = "craftable-budding-amethyst-1.0.0-mc26.4.zip";
+            "hash" = "sha512-Ef5qXRcrAdRPNWNxrOUE/8d7aPNSox+7olnj+H3/gD5cS2xyHPD6/eyYShgVGBjPLGecxrRf8aWO90iPwOxntA==";
+        };
+        _mrjWStLw = {
+            "id" = "mrjWStLw";
+            "file" = "craft-budding-amethyst-1.0.0.jar";
+            "hash" = "sha512-RcJO/NvtvJOA6VoAVFlvpqyVmGiaFptJPnZEirwoIlgfmurnrvFJfV/21WXSRZ2QvjDTWJbWV9o9j1qzn11OGw==";
+        };
     in {
         "7lxr1GEo" = _7lxr1GEo;
         "7WvcQWq4" = _7WvcQWq4;
@@ -104,6 +114,8 @@ let
         "kWcUJrlP" = _kWcUJrlP;
         "dXK3AjU7" = _dXK3AjU7;
         "6KwcrBDf" = _6KwcrBDf;
+        "TG8LCZ9y" = _TG8LCZ9y;
+        "mrjWStLw" = _mrjWStLw;
         "datapack-1.21.5" = _7lxr1GEo;
         "datapack-1.21.6" = _qUcjkOZm;
         "datapack-1.21.7" = _ZTJ7EuH0;
@@ -116,6 +128,7 @@ let
         "datapack-26.1.2" = _Ac5DEZWV;
         "datapack-26.2" = _o8WY62GJ;
         "datapack-26.3" = _dXK3AjU7;
+        "datapack-26.4" = _TG8LCZ9y;
         "fabric-1.21.5" = _7WvcQWq4;
         "fabric-1.21.6" = _jAoVq9fG;
         "fabric-1.21.7" = _xSJMXtJt;
@@ -128,6 +141,7 @@ let
         "fabric-26.1.2" = _6FWcSOEY;
         "fabric-26.2" = _kWcUJrlP;
         "fabric-26.3" = _6KwcrBDf;
+        "fabric-26.4" = _mrjWStLw;
         "forge-1.21.5" = _7WvcQWq4;
         "forge-1.21.6" = _jAoVq9fG;
         "forge-1.21.7" = _xSJMXtJt;
@@ -140,6 +154,7 @@ let
         "forge-26.1.2" = _6FWcSOEY;
         "forge-26.2" = _kWcUJrlP;
         "forge-26.3" = _6KwcrBDf;
+        "forge-26.4" = _mrjWStLw;
         "neoforge-1.21.5" = _7WvcQWq4;
         "neoforge-1.21.6" = _jAoVq9fG;
         "neoforge-1.21.7" = _xSJMXtJt;
@@ -152,6 +167,7 @@ let
         "neoforge-26.1.2" = _6FWcSOEY;
         "neoforge-26.2" = _kWcUJrlP;
         "neoforge-26.3" = _6KwcrBDf;
+        "neoforge-26.4" = _mrjWStLw;
         "quilt-1.21.5" = _7WvcQWq4;
         "quilt-1.21.6" = _jAoVq9fG;
         "quilt-1.21.7" = _xSJMXtJt;
@@ -164,6 +180,7 @@ let
         "quilt-26.1.2" = _6FWcSOEY;
         "quilt-26.2" = _kWcUJrlP;
         "quilt-26.3" = _6KwcrBDf;
+        "quilt-26.4" = _mrjWStLw;
         "pkg-71.1" = _7lxr1GEo;
         "pkg-71.1+mod" = _7WvcQWq4;
         "pkg-80" = _qUcjkOZm;
@@ -178,9 +195,9 @@ let
         "pkg-101.1+mod" = _6FWcSOEY;
         "pkg-107.1" = _o8WY62GJ;
         "pkg-107.1+mod" = _kWcUJrlP;
-        "pkg-1.0.0" = _dXK3AjU7;
-        "pkg-1.0.0+mod" = _6KwcrBDf;
-        "default" = _6KwcrBDf;
+        "pkg-1.0.0" = _TG8LCZ9y;
+        "pkg-1.0.0+mod" = _mrjWStLw;
+        "default" = _mrjWStLw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craft-budding-amethyst";

@@ -176,6 +176,16 @@ let
             "file" = "chunk-editor-fabric-1.6.0.jar";
             "hash" = "sha512-5onQ5s4Bx3S5MYvPhDyFyrKic3pd2CCuA9PKCu246Lr39Ob5PRZ8JgMV5x5kaZ5xR7BW/Nse+b4xug5pXB0K6A==";
         };
+        _QT4rijvp = {
+            "id" = "QT4rijvp";
+            "file" = "chunk-editor-fabric-1.6.1.jar";
+            "hash" = "sha512-zpwR7VNB1C0eAx9Kh4Lt9MTgRuCiZoqV1MmFKKe4txQ0NDpTPtubQRIUJ32IL8niS75vysXUODeet53DbPLn2w==";
+        };
+        _yRAWq4Vi = {
+            "id" = "yRAWq4Vi";
+            "file" = "chunk-editor-neoforge-1.6.1.jar";
+            "hash" = "sha512-5autXki+AonClXb6u+YRAnU0hs6LIdlhYxyxIghOwz86MgpSU1mbQA0c4XVqSV3a+wkXrUKOt2YGFzepxVZZQQ==";
+        };
     in {
         "z88eruhX" = _z88eruhX;
         "9Xy2qjHo" = _9Xy2qjHo;
@@ -212,6 +222,8 @@ let
         "GpWD2Ndd" = _GpWD2Ndd;
         "odA3KcWk" = _odA3KcWk;
         "hv9sYI2Q" = _hv9sYI2Q;
+        "QT4rijvp" = _QT4rijvp;
+        "yRAWq4Vi" = _yRAWq4Vi;
         "fabric-26.2" = _RtBugewa;
         "fabric-26.1" = _j9e36Byk;
         "fabric-26.1.1-rc-1" = _j9e36Byk;
@@ -222,6 +234,7 @@ let
         "fabric-1.21.11" = _Lg6LQuNN;
         "fabric-26.3" = _VlhYJAVO;
         "fabric-1.21.1" = _hv9sYI2Q;
+        "fabric-26.4" = _QT4rijvp;
         "quilt-26.2" = _RtBugewa;
         "quilt-26.1" = _j9e36Byk;
         "quilt-26.1.1-rc-1" = _j9e36Byk;
@@ -232,6 +245,7 @@ let
         "quilt-1.21.11" = _Lg6LQuNN;
         "quilt-26.3" = _VlhYJAVO;
         "quilt-1.21.1" = _hv9sYI2Q;
+        "quilt-26.4" = _QT4rijvp;
         "neoforge-26.2" = _1haJ3ukO;
         "neoforge-26.1" = _xkt3jBJt;
         "neoforge-26.1.1-rc-1" = _xkt3jBJt;
@@ -242,6 +256,7 @@ let
         "neoforge-1.21.11" = _GpWD2Ndd;
         "neoforge-26.3" = _jdb8Ek6H;
         "neoforge-1.21.1" = _odA3KcWk;
+        "neoforge-26.4" = _yRAWq4Vi;
         "pkg-1.0.0" = _z88eruhX;
         "pkg-1.0.1" = _9Xy2qjHo;
         "pkg-1.0.1+neoforge" = _DdjfS34u;
@@ -260,7 +275,9 @@ let
         "pkg-1.5.0+neoforge" = _wVYy1cNs;
         "pkg-1.6.0+fabric" = _hv9sYI2Q;
         "pkg-1.6.0+neoforge" = _odA3KcWk;
-        "default" = _hv9sYI2Q;
+        "pkg-1.6.1+fabric" = _QT4rijvp;
+        "pkg-1.6.1+neoforge" = _yRAWq4Vi;
+        "default" = _yRAWq4Vi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mca-selector";

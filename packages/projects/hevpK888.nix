@@ -51,6 +51,11 @@ let
             "file" = "boatload-1.21.1-6.1.1.jar";
             "hash" = "sha512-Y0gIMuSuSJdW0haTGZImJN/iWeZsaHlYSKyaM8Z7mKoEQPPPuIsz4aBXV2Nqov5Si4UY9mNDoByQkrup07WUNw==";
         };
+        _elCE4Vf7 = {
+            "id" = "elCE4Vf7";
+            "file" = "boatload-1.21.1-6.1.2.jar";
+            "hash" = "sha512-F9Rg2wf/h5/ZKUPAw1PrrBJ2geoNuNe66J2ybBFXL8IEDT0FkJPkBidoqD9VqC/hQN2uHcyQFKv71Z4MSe07CQ==";
+        };
     in {
         "IBg6VHXK" = _IBg6VHXK;
         "TCont5Ud" = _TCont5Ud;
@@ -62,12 +67,13 @@ let
         "cizR5egt" = _cizR5egt;
         "pcBw45wI" = _pcBw45wI;
         "stsNnsNB" = _stsNnsNB;
+        "elCE4Vf7" = _elCE4Vf7;
         "forge-1.16.5" = _IBg6VHXK;
         "forge-1.18.2" = _TCont5Ud;
         "forge-1.19.2" = _DDO9WQES;
         "forge-1.20.1" = _hCft0zTY;
         "neoforge-1.20.1" = _hCft0zTY;
-        "neoforge-1.21.1" = _stsNnsNB;
+        "neoforge-1.21.1" = _elCE4Vf7;
         "pkg-2.1.1" = _IBg6VHXK;
         "pkg-3.0.0" = _TCont5Ud;
         "pkg-4.2.2" = _DDO9WQES;
@@ -78,7 +84,8 @@ let
         "pkg-6.0.2" = _cizR5egt;
         "pkg-6.1.0" = _pcBw45wI;
         "pkg-6.1.1" = _stsNnsNB;
-        "default" = _stsNnsNB;
+        "pkg-6.1.2" = _elCE4Vf7;
+        "default" = _elCE4Vf7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boatload";

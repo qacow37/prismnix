@@ -86,6 +86,11 @@ let
             "file" = "Pretty Clear Water(26.3).zip";
             "hash" = "sha512-HN6bQLMS2dOQkdCJMaazcY7uG1LUcoqikJwzAgsIuO08WTmJFhhQMVOydoMZAdIXPt72+RKcYDvUDwrq9G+o7w==";
         };
+        _uc2sO1XF = {
+            "id" = "uc2sO1XF";
+            "file" = "Pretty Clear Water (26.4).zip";
+            "hash" = "sha512-CbyWoo7inlelFntdIqGGfzDO52Mq9Yz/kpJ0Rr+GJzzHc9ucxK14s0MTaj7edjtm+uIgnvSq2rsHafsP6CDKUg==";
+        };
     in {
         "vIPZYIt8" = _vIPZYIt8;
         "UNBaYvQR" = _UNBaYvQR;
@@ -104,6 +109,7 @@ let
         "AmzAEhjx" = _AmzAEhjx;
         "yztfIQoM" = _yztfIQoM;
         "Fu4NIO5s" = _Fu4NIO5s;
+        "uc2sO1XF" = _uc2sO1XF;
         "minecraft-1.21.11" = _5VlWdKBx;
         "minecraft-1.20" = _UNBaYvQR;
         "minecraft-1.20.1" = _UNBaYvQR;
@@ -230,6 +236,7 @@ let
         "minecraft-1.19.1" = _yztfIQoM;
         "minecraft-1.19.2" = _yztfIQoM;
         "minecraft-26.3" = _Fu4NIO5s;
+        "minecraft-26.4" = _uc2sO1XF;
         "pkg-1.0" = _vIPZYIt8;
         "pkg-1.20-1.21.11" = _UNBaYvQR;
         "pkg-26.1" = _sbpZ7xuE;
@@ -247,7 +254,8 @@ let
         "pkg-1.19.4" = _AmzAEhjx;
         "pkg-1.19-1.19.2" = _yztfIQoM;
         "pkg-26.3" = _Fu4NIO5s;
-        "default" = _Fu4NIO5s;
+        "pkg-26.4" = _uc2sO1XF;
+        "default" = _uc2sO1XF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pretty-clear-water";

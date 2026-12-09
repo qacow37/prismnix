@@ -31,6 +31,11 @@ let
             "file" = "Spinning Skull.zip";
             "hash" = "sha512-QkLmphbwP9qDSuGJ2LPU6YxZX4b/mT7/5BUWOesgUCGX5qVFENzw3I4H5ZJUeHZFKmXr/ZIkoK0LlU4037gu2g==";
         };
+        _OGwioyIE = {
+            "id" = "OGwioyIE";
+            "file" = "Spinning Skull.zip";
+            "hash" = "sha512-Ieym78Ht+22l03Hvg38uVMZR0C+bdRGdQlBN4u1QsinLU8Zrkdcpbs//DqyawzaFtRh27C3op+z6azbz3txyxg==";
+        };
     in {
         "oMP6X81X" = _oMP6X81X;
         "QyVJzGsl" = _QyVJzGsl;
@@ -38,6 +43,7 @@ let
         "jxIsz2z9" = _jxIsz2z9;
         "EDxz9tRW" = _EDxz9tRW;
         "DeI2LHNW" = _DeI2LHNW;
+        "OGwioyIE" = _OGwioyIE;
         "minecraft-1.19.4" = _oMP6X81X;
         "minecraft-1.20" = _QyVJzGsl;
         "minecraft-1.20.1" = _QyVJzGsl;
@@ -47,18 +53,20 @@ let
         "minecraft-1.20.5" = _jxIsz2z9;
         "minecraft-1.20.6" = _jxIsz2z9;
         "minecraft-1.21" = _jxIsz2z9;
-        "minecraft-1.21.9" = _DeI2LHNW;
-        "minecraft-1.21.10" = _DeI2LHNW;
-        "minecraft-1.21.11" = _DeI2LHNW;
-        "minecraft-26.1" = _DeI2LHNW;
-        "minecraft-26.1.1" = _DeI2LHNW;
-        "minecraft-26.1.2" = _DeI2LHNW;
-        "minecraft-26.2" = _DeI2LHNW;
-        "minecraft-26.3" = _DeI2LHNW;
+        "minecraft-1.21.9" = _OGwioyIE;
+        "minecraft-1.21.10" = _OGwioyIE;
+        "minecraft-1.21.11" = _OGwioyIE;
+        "minecraft-26.1" = _OGwioyIE;
+        "minecraft-26.1.1" = _OGwioyIE;
+        "minecraft-26.1.2" = _OGwioyIE;
+        "minecraft-26.2" = _OGwioyIE;
+        "minecraft-26.3" = _OGwioyIE;
+        "minecraft-26.4" = _OGwioyIE;
         "pkg-1.0.0" = _jxIsz2z9;
         "pkg-1.1.0" = _EDxz9tRW;
         "pkg-1.5.0" = _DeI2LHNW;
-        "default" = _DeI2LHNW;
+        "pkg-1.6.0" = _OGwioyIE;
+        "default" = _OGwioyIE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spinning-skull";

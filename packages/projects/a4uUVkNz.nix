@@ -231,6 +231,21 @@ let
             "file" = "stargate-1.12.3+26.4-rc-1.jar";
             "hash" = "sha512-4R8NbNrEsxjF9wzlgA1di89nQhhQ21G7xhaMnWanOW4K/coBsPhsHJIaUxThK0cwVXMGGN/CzFaiA6XKAYiTIQ==";
         };
+        _nzGAJ5cC = {
+            "id" = "nzGAJ5cC";
+            "file" = "stargate-1.12.4+26.4-rc-1.jar";
+            "hash" = "sha512-bT8nAsiU7AHSOUf8I+/rUIxA9fuYqt4ikTMT6kky3nnPZE4DZ39kgcUDwgFDF4IRi4lfKmZ32CIZCTXc1eHGxQ==";
+        };
+        _HfUN5NY7 = {
+            "id" = "HfUN5NY7";
+            "file" = "stargate-1.12.5+26.4-rc-2.jar";
+            "hash" = "sha512-WCIHTEzqgC0aGKE2+2ycDTK2aAtbNLBgs3ILWDM8+41FnHUUh8XM+uImIVc5phwYtJeqZxC0EwGhFYvGUY6yMw==";
+        };
+        _YjooYxGA = {
+            "id" = "YjooYxGA";
+            "file" = "stargate-1.12.6+26.4.jar";
+            "hash" = "sha512-IXKGUukTGI1ewAoezMcy48WmM9CtPwCWsxyZr5djOK00LmDjBpao0yB/d+2e01PIc14x6kpvFgkmLyQNHRqJew==";
+        };
     in {
         "V66FI8ps" = _V66FI8ps;
         "5fIqDjZB" = _5fIqDjZB;
@@ -278,6 +293,9 @@ let
         "4m3bodKv" = _4m3bodKv;
         "p9DA8fCB" = _p9DA8fCB;
         "vE75s0s8" = _vE75s0s8;
+        "nzGAJ5cC" = _nzGAJ5cC;
+        "HfUN5NY7" = _HfUN5NY7;
+        "YjooYxGA" = _YjooYxGA;
         "fabric-1.21.8" = _5fIqDjZB;
         "fabric-1.21.9-rc1" = _T1gWAozQ;
         "fabric-1.21.9" = _jco43iwM;
@@ -303,7 +321,9 @@ let
         "fabric-26.4-pre-1" = _YudddtS0;
         "fabric-26.4-pre-2" = _4m3bodKv;
         "fabric-26.4-pre-3" = _p9DA8fCB;
-        "fabric-26.4-rc-1" = _vE75s0s8;
+        "fabric-26.4-rc-1" = _nzGAJ5cC;
+        "fabric-26.4-rc-2" = _HfUN5NY7;
+        "fabric-26.4" = _YjooYxGA;
         "quilt-1.21.9-rc1" = _T1gWAozQ;
         "quilt-1.21.9" = _jco43iwM;
         "quilt-1.21.10" = _iboSKm0N;
@@ -327,7 +347,9 @@ let
         "quilt-26.4-pre-1" = _YudddtS0;
         "quilt-26.4-pre-2" = _4m3bodKv;
         "quilt-26.4-pre-3" = _p9DA8fCB;
-        "quilt-26.4-rc-1" = _vE75s0s8;
+        "quilt-26.4-rc-1" = _nzGAJ5cC;
+        "quilt-26.4-rc-2" = _HfUN5NY7;
+        "quilt-26.4" = _YjooYxGA;
         "pkg-1.0.0+1.21.8" = _5fIqDjZB;
         "pkg-1.2.0+1.21.9-rc1" = _T1gWAozQ;
         "pkg-1.2.1+1.21.9" = _9mBtyfrP;
@@ -373,7 +395,10 @@ let
         "pkg-1.12.1+26.4-pre-2" = _4m3bodKv;
         "pkg-1.12.2+26.4-pre-3" = _p9DA8fCB;
         "pkg-1.12.3+26.4-rc-1" = _vE75s0s8;
-        "default" = _vE75s0s8;
+        "pkg-1.12.4+26.4-rc-1" = _nzGAJ5cC;
+        "pkg-1.12.5+26.4-rc-2" = _HfUN5NY7;
+        "pkg-1.12.6+26.4" = _YjooYxGA;
+        "default" = _YjooYxGA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mc-stargate";

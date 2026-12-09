@@ -526,6 +526,16 @@ let
             "file" = "op_tools-1.8.4+26.2.jar";
             "hash" = "sha512-Ax1u+LjYu1r+dS1MssCvCIOhAofXYXptYAn2HwKb83PURFmSqwD4Jd0WoscM6VoOZIDRxkmKFjB5/yrt8qY6fw==";
         };
+        _N38Zfo5Y = {
+            "id" = "N38Zfo5Y";
+            "file" = "op-tools-1.8.4+26.4.jar";
+            "hash" = "sha512-VkRaQdOfcyB/6D0hWVpogbGNH5xWzK/egO7PXnKDtABOipFzQd51w+2kZAK2Dqh/76NDcHeSnN1q0QNoNzFEzA==";
+        };
+        _pHz1ibO2 = {
+            "id" = "pHz1ibO2";
+            "file" = "op_tools-1.8.4+26.4.jar";
+            "hash" = "sha512-CPgK+hfJsd8NZs7lyOqDb6469D/h8MhCuoI7N8osjfc7D2JxKYvblCMWa0GTFmF86Hg6haaGKSxxcW6dEJsaRg==";
+        };
     in {
         "xHKknsn3" = _xHKknsn3;
         "KLoeRYyC" = _KLoeRYyC;
@@ -632,6 +642,8 @@ let
         "clwLEs9i" = _clwLEs9i;
         "TJ2VXLD6" = _TJ2VXLD6;
         "CamJCGbv" = _CamJCGbv;
+        "N38Zfo5Y" = _N38Zfo5Y;
+        "pHz1ibO2" = _pHz1ibO2;
         "fabric-1.20.4" = _eY3YIHAn;
         "fabric-1.20.5" = _bGzkfaNh;
         "fabric-1.20.6" = _bGzkfaNh;
@@ -649,6 +661,7 @@ let
         "fabric-26.1.2" = _FnhKwI4p;
         "fabric-26.2" = _rZSaWf2U;
         "fabric-26.3" = _aDN6t0XX;
+        "fabric-26.4" = _N38Zfo5Y;
         "neoforge-26.2" = _ZdmjMzBx;
         "neoforge-26.1.2" = _Rk9XLZ27;
         "neoforge-1.21.11" = _NOkzVvuj;
@@ -656,6 +669,7 @@ let
         "neoforge-1.21.8" = _NEJ7racZ;
         "neoforge-1.21.1" = _eGwQsnhR;
         "neoforge-26.3" = _Tq2CtsLb;
+        "neoforge-26.4" = _pHz1ibO2;
         "pkg-1.0.0" = _xHKknsn3;
         "pkg-1.0.1" = _KLoeRYyC;
         "pkg-1.0.2" = _3ejoNJjE;
@@ -679,11 +693,11 @@ let
         "pkg-1.8.1" = _CCZNFPeM;
         "pkg-1.8.2" = _4DCUBMUv;
         "pkg-1.8.3" = _bTBwLUlS;
-        "pkg-1.8.4" = _CamJCGbv;
+        "pkg-1.8.4" = _pHz1ibO2;
         "pkg-1.8.5" = _lk07sYF6;
         "pkg-1.2.2" = _eY3YIHAn;
         "pkg-1.8.6" = _rZSaWf2U;
-        "default" = _Tq2CtsLb;
+        "default" = _pHz1ibO2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "op-tools";

@@ -126,6 +126,16 @@ let
             "file" = "craft-horse-armor-1.1.0.jar";
             "hash" = "sha512-Y2Tou3OoG1eNGfxXtK1pGZsU+LH7PEwCtpIwqnD9SFo0FbK/hU+nOiydhgpRTnMYjIeoeBknHLYXRfQReXFbrQ==";
         };
+        _Gad0rFe2 = {
+            "id" = "Gad0rFe2";
+            "file" = "craftable-horse-armor-1.1.0-mc26.4.zip";
+            "hash" = "sha512-0EpppITC9/4ZxS4V3Qxcapm28VOWXSVWcy+KIvbCDThaqf62LHsEK4Ic2N5qGjF5BTu17ECZvVpvI+0DNd+1GQ==";
+        };
+        _ZppqNHi4 = {
+            "id" = "ZppqNHi4";
+            "file" = "craft-horse-armor-1.1.0.jar";
+            "hash" = "sha512-QKqsCzUTjBstFS4kIkF1Xylu0UhL7Sw5IHqIo62RkxtSUb5z3xfIWM/uSE8Pz9qoHv5VIpZwMqliaB//QQkZ6Q==";
+        };
     in {
         "zcrU6Pqw" = _zcrU6Pqw;
         "ytpNWZel" = _ytpNWZel;
@@ -152,6 +162,8 @@ let
         "7uLjZxxr" = _7uLjZxxr;
         "ulhqil34" = _ulhqil34;
         "AJkpa6SJ" = _AJkpa6SJ;
+        "Gad0rFe2" = _Gad0rFe2;
+        "ZppqNHi4" = _ZppqNHi4;
         "datapack-1.20.5" = _zcrU6Pqw;
         "datapack-1.20.6" = _zcrU6Pqw;
         "datapack-1.21" = _1Y7WadWt;
@@ -171,6 +183,7 @@ let
         "datapack-26.1.2" = _NCcdRv7s;
         "datapack-26.2" = _8jD0vu55;
         "datapack-26.3" = _ulhqil34;
+        "datapack-26.4" = _Gad0rFe2;
         "fabric-1.20.5" = _ytpNWZel;
         "fabric-1.20.6" = _ytpNWZel;
         "fabric-1.21" = _3QCxeXDG;
@@ -190,6 +203,7 @@ let
         "fabric-26.1.2" = _5enCg1UN;
         "fabric-26.2" = _7uLjZxxr;
         "fabric-26.3" = _AJkpa6SJ;
+        "fabric-26.4" = _ZppqNHi4;
         "forge-1.20.5" = _ytpNWZel;
         "forge-1.20.6" = _ytpNWZel;
         "forge-1.21" = _3QCxeXDG;
@@ -209,6 +223,7 @@ let
         "forge-26.1.2" = _5enCg1UN;
         "forge-26.2" = _7uLjZxxr;
         "forge-26.3" = _AJkpa6SJ;
+        "forge-26.4" = _ZppqNHi4;
         "quilt-1.20.5" = _ytpNWZel;
         "quilt-1.20.6" = _ytpNWZel;
         "quilt-1.21" = _3QCxeXDG;
@@ -228,6 +243,7 @@ let
         "quilt-26.1.2" = _5enCg1UN;
         "quilt-26.2" = _7uLjZxxr;
         "quilt-26.3" = _AJkpa6SJ;
+        "quilt-26.4" = _ZppqNHi4;
         "neoforge-1.21.2" = _qxoWQtng;
         "neoforge-1.21.3" = _qxoWQtng;
         "neoforge-1.21.4" = _qHUUEoXJ;
@@ -243,6 +259,7 @@ let
         "neoforge-26.1.2" = _5enCg1UN;
         "neoforge-26.2" = _7uLjZxxr;
         "neoforge-26.3" = _AJkpa6SJ;
+        "neoforge-26.4" = _ZppqNHi4;
         "pkg-41.1" = _zcrU6Pqw;
         "pkg-41.1+mod" = _ytpNWZel;
         "pkg-48.1" = _1Y7WadWt;
@@ -265,9 +282,9 @@ let
         "pkg-101.1+mod" = _5enCg1UN;
         "pkg-107.1" = _8jD0vu55;
         "pkg-107.1+mod" = _7uLjZxxr;
-        "pkg-1.1.0" = _ulhqil34;
-        "pkg-1.1.0+mod" = _AJkpa6SJ;
-        "default" = _AJkpa6SJ;
+        "pkg-1.1.0" = _Gad0rFe2;
+        "pkg-1.1.0+mod" = _ZppqNHi4;
+        "default" = _ZppqNHi4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craft-horse-armor";

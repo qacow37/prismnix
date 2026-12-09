@@ -81,6 +81,11 @@ let
             "file" = "FastRTP-1.6-26.3.jar";
             "hash" = "sha512-RKOeUsaJObl1c/vq1Ckrbz3f8m5lu0+Ir2z5XuWN8kXtxbxvlCa/Kg16iBfHK9WbBUKDZPDny5SAdvX1cYRGDA==";
         };
+        _MSYJdkD8 = {
+            "id" = "MSYJdkD8";
+            "file" = "FastRTP-1.6.1-26.4.jar";
+            "hash" = "sha512-PU/5YBJFiaCB3gh53eStNLY++ejkatklW6jcCHneW9R2jB8Msj4fEpdTk/xFSFoi9krykeKZ9GzwzGJXBCo5pw==";
+        };
     in {
         "4a3vjqHl" = _4a3vjqHl;
         "S4Q4b06E" = _S4Q4b06E;
@@ -98,6 +103,7 @@ let
         "zye1TmGa" = _zye1TmGa;
         "ut6dRfGQ" = _ut6dRfGQ;
         "G13BkcQ0" = _G13BkcQ0;
+        "MSYJdkD8" = _MSYJdkD8;
         "fabric-1.20" = _ETKhHHpg;
         "fabric-1.20.1" = _ETKhHHpg;
         "fabric-1.20.2" = _4a3vjqHl;
@@ -122,6 +128,7 @@ let
         "fabric-26.1.2" = _Cqgcg2gx;
         "fabric-26.2" = _zye1TmGa;
         "fabric-26.3" = _G13BkcQ0;
+        "fabric-26.4" = _MSYJdkD8;
         "pkg-1.3-1.20.1" = _4a3vjqHl;
         "pkg-1.3-1.20.3" = _S4Q4b06E;
         "pkg-1.4-1.19.2" = _mWtp1JpR;
@@ -138,7 +145,8 @@ let
         "pkg-1.5.9-26.2" = _zye1TmGa;
         "pkg-1.5.10-26.3" = _ut6dRfGQ;
         "pkg-1.6-26.3" = _G13BkcQ0;
-        "default" = _G13BkcQ0;
+        "pkg-1.6.1-26.4" = _MSYJdkD8;
+        "default" = _MSYJdkD8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fastrtp";

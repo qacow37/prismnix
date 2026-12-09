@@ -36,6 +36,16 @@ let
             "file" = "Basalt Blocks-forge-1.21-1.1.0.jar";
             "hash" = "sha512-qGc6/HUz6jHr0NSIdxYO5QYmFJYUU61+NhEr9kNUG37g9+05hS/j2P+0XzU+9UtMZWtBVsMF+67/flnSAkIkxA==";
         };
+        _gt8WchJ7 = {
+            "id" = "gt8WchJ7";
+            "file" = "lpsm_bb-neoforge-1.21.1-2.0.0.jar";
+            "hash" = "sha512-v9WO0pWaAa5FHwhz4XGnF+4iNGDaQ4a3M7Lm48OlD9oFMBntRSMN9wfeclwrNidfPqgk8RMxUXyeEETTLmzVQA==";
+        };
+        _bqorOm3Q = {
+            "id" = "bqorOm3Q";
+            "file" = "lpsm_bb-fabric-1.21.1-2.0.0.jar";
+            "hash" = "sha512-UjYZW2q2dHEzQ0JAx8Gnch1i39WqenIxIoxeRQOzZkQ3b1Umn25blSfzz6jtOI5zAshkn6gyY+i+u7vMoaTavw==";
+        };
     in {
         "Oz3LSwel" = _Oz3LSwel;
         "QFZQQ7AD" = _QFZQQ7AD;
@@ -44,6 +54,8 @@ let
         "VDPCLAg1" = _VDPCLAg1;
         "KfXoVIwA" = _KfXoVIwA;
         "mYLpYx0p" = _mYLpYx0p;
+        "gt8WchJ7" = _gt8WchJ7;
+        "bqorOm3Q" = _bqorOm3Q;
         "forge-1.16.3" = _Oz3LSwel;
         "forge-1.21" = _mYLpYx0p;
         "fabric-1.20" = _QFZQQ7AD;
@@ -51,7 +63,9 @@ let
         "fabric-1.20.2" = _QFZQQ7AD;
         "fabric-1.20.4" = _aKcQpwYy;
         "fabric-1.21" = _KfXoVIwA;
+        "fabric-1.21.1" = _bqorOm3Q;
         "neoforge-1.21" = _VDPCLAg1;
+        "neoforge-1.21.1" = _gt8WchJ7;
         "pkg-forge-1.0.0" = _Oz3LSwel;
         "pkg-fabric-1.0.0" = _QFZQQ7AD;
         "pkg-fabric-1.20.4-1.0.1" = _aKcQpwYy;
@@ -59,7 +73,9 @@ let
         "pkg-neoforge-1.21-1.1.0" = _VDPCLAg1;
         "pkg-fabric-1.21-1.1.0" = _KfXoVIwA;
         "pkg-forge-1.21-1.1.0" = _mYLpYx0p;
-        "default" = _mYLpYx0p;
+        "pkg-neoforge-1.21.1-2.0.0" = _gt8WchJ7;
+        "pkg-fabric-1.21.1-2.0.0" = _bqorOm3Q;
+        "default" = _bqorOm3Q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "basalt-blocks";

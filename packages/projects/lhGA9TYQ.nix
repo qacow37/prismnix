@@ -2136,6 +2136,16 @@ let
             "file" = "architectury-fabric-22.1.7.jar";
             "hash" = "sha512-+z81HGPObeqRtxtZamOlQOcslkUi1TevHKDxLKCeV9BtQY+diUY8xQQq0PbsTKnbB9rp8SJZKOvbFmnXu5Ar2w==";
         };
+        _jabgWL9P = {
+            "id" = "jabgWL9P";
+            "file" = "architectury-fabric-23.0.1.jar";
+            "hash" = "sha512-NYsUoCO5BED+n2qevRvCfjBR8TzGBKhsTLJpZvDIrIICo5PNqVLQoL0ogSKnqaaeFSruETVOqzGyslilygRdbQ==";
+        };
+        _fUtiWC4v = {
+            "id" = "fUtiWC4v";
+            "file" = "architectury-neoforge-23.0.1.jar";
+            "hash" = "sha512-vQBHuGlUMhCoCwhx4diFY33T+RtcqdH5X+4r522X8F+tAoPoVQ0tBSYEwU5LGzz0/XCkxnM093plVwySw5TPnw==";
+        };
     in {
         "37aObfvM" = _37aObfvM;
         "gyNUAhlG" = _gyNUAhlG;
@@ -2564,6 +2574,8 @@ let
         "h0lxxX0G" = _h0lxxX0G;
         "qsquQ3dx" = _qsquQ3dx;
         "BqvOgTp1" = _BqvOgTp1;
+        "jabgWL9P" = _jabgWL9P;
+        "fUtiWC4v" = _fUtiWC4v;
         "fabric-1.18.2" = _ql0OowZw;
         "fabric-1.16.5" = _ScYnvqdx;
         "fabric-1.18" = _468H7PSo;
@@ -2627,6 +2639,7 @@ let
         "fabric-26.1.2" = _mdKWkQZP;
         "fabric-26.2" = _h0lxxX0G;
         "fabric-26.3" = _BqvOgTp1;
+        "fabric-26.4" = _jabgWL9P;
         "quilt-1.18.2" = _ql0OowZw;
         "quilt-1.19-pre1" = _RRYxZ2Ss;
         "quilt-1.19" = _cysqWrDN;
@@ -2694,6 +2707,7 @@ let
         "neoforge-26.1.2" = _PEfNiMIG;
         "neoforge-26.2" = _bpTtIXMw;
         "neoforge-26.3" = _qsquQ3dx;
+        "neoforge-26.4" = _fUtiWC4v;
         "pkg-4.4.61+fabric" = _37aObfvM;
         "pkg-4.4.61+forge" = _gyNUAhlG;
         "pkg-1.32.63+fabric" = _7mmmFMxV;
@@ -3120,7 +3134,9 @@ let
         "pkg-21.2.14+fabric" = _h0lxxX0G;
         "pkg-22.1.7+neoforge" = _qsquQ3dx;
         "pkg-22.1.7+fabric" = _BqvOgTp1;
-        "default" = _BqvOgTp1;
+        "pkg-23.0.1+fabric" = _jabgWL9P;
+        "pkg-23.0.1+neoforge" = _fUtiWC4v;
+        "default" = _fUtiWC4v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "architectury-api";

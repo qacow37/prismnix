@@ -221,6 +221,21 @@ let
             "file" = "MFDP_1_12_10_26_3.zip";
             "hash" = "sha512-JqVAgKsTH8sfmhwXC7DYkg20RZYCGsbXZUd1r8X/3IZi1wcyXiQUCLSqd0dIouS+FyKmScH+cKxkTWseSsCdyw==";
         };
+        _lyLUwGxl = {
+            "id" = "lyLUwGxl";
+            "file" = "matcha-flavoured-1.12.11.jar";
+            "hash" = "sha512-Vyyv2U51txNdNv216XZn9vrZO2svXdUyuILlfmdEsqc/el5kftkY6ihJXx9r8BkbntTgc3xtnQZ5pyNhNWtqoA==";
+        };
+        _HmZtPKa6 = {
+            "id" = "HmZtPKa6";
+            "file" = "MF_RP_1_12_11.zip";
+            "hash" = "sha512-mDZPk662ZNTf7StkotDad7KAfaP4yPwk1yGSb3A5uNPoeHIYnXeBw4s9RTWswtb1O6utKFiFJy9lFT5FpJG8Fw==";
+        };
+        _EBLHLYvk = {
+            "id" = "EBLHLYvk";
+            "file" = "MF_DP_1_12_11.zip";
+            "hash" = "sha512-F0LlWprRQbJ24JPoWOXP1Lw3dCfKd6TOadwU9881Zi+e7/IK51cIryM8XDWI7HPAKG7uq68rTsc1l/+MrEKxeA==";
+        };
     in {
         "HRgbUUqY" = _HRgbUUqY;
         "gnV7BvcI" = _gnV7BvcI;
@@ -266,19 +281,28 @@ let
         "9Ht6kb4E" = _9Ht6kb4E;
         "Yj0KPMtq" = _Yj0KPMtq;
         "hOTmOyW0" = _hOTmOyW0;
+        "lyLUwGxl" = _lyLUwGxl;
+        "HmZtPKa6" = _HmZtPKa6;
+        "EBLHLYvk" = _EBLHLYvk;
         "datapack-26.1.2" = _gnV7BvcI;
         "datapack-26.2" = _cwZ158UI;
         "datapack-26.3" = _hOTmOyW0;
+        "datapack-26.4" = _EBLHLYvk;
         "minecraft-26.2" = _WRkL802v;
         "minecraft-26.3" = _Yj0KPMtq;
+        "minecraft-26.4" = _HmZtPKa6;
         "fabric-26.2" = _6P1xrjpb;
         "fabric-26.3" = _9Ht6kb4E;
+        "fabric-26.4" = _lyLUwGxl;
         "forge-26.2" = _6P1xrjpb;
         "forge-26.3" = _9Ht6kb4E;
+        "forge-26.4" = _lyLUwGxl;
         "neoforge-26.2" = _6P1xrjpb;
         "neoforge-26.3" = _9Ht6kb4E;
+        "neoforge-26.4" = _lyLUwGxl;
         "quilt-26.2" = _6P1xrjpb;
         "quilt-26.3" = _9Ht6kb4E;
+        "quilt-26.4" = _lyLUwGxl;
         "pkg-v0.2-alpha" = _HRgbUUqY;
         "pkg-v0.3-alpha" = _gnV7BvcI;
         "pkg-0.4-alpha" = _Cvo2E277;
@@ -318,7 +342,10 @@ let
         "pkg-1.12.10+mod" = _9Ht6kb4E;
         "pkg-1.12.10+rp" = _Yj0KPMtq;
         "pkg-1.12.10+dp" = _hOTmOyW0;
-        "default" = _hOTmOyW0;
+        "pkg-1.12.11-beta+mod" = _lyLUwGxl;
+        "pkg-1.12.11-beta+rp" = _HmZtPKa6;
+        "pkg-1.12.11-beta+dp" = _EBLHLYvk;
+        "default" = _EBLHLYvk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "matcha-flavoured";

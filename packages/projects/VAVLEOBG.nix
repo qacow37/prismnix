@@ -201,6 +201,16 @@ let
             "file" = "Katters Structures Only Dungeons v2.9.jar";
             "hash" = "sha512-X5WJgsXTJ14Ppzwc2m1vpMh5DO09UXUM2iuHbQA67l0XQf0A1C1xmj1ENdD9n7IRRirY0De7nnqC//bzTDKcRA==";
         };
+        _prJjS9Q5 = {
+            "id" = "prJjS9Q5";
+            "file" = "Katters Structures Only Dungeons v3.0.zip";
+            "hash" = "sha512-fYn2ewmYi2n7Qk6QDofRl4VbgKSH4A0jrcE6f+oUeMZD/9ShLwj/OdBIf/SxeYRSoJS9K3/q+tV5sBOW66Bk/g==";
+        };
+        _aR4P9Tiv = {
+            "id" = "aR4P9Tiv";
+            "file" = "Katters Structures Only Dungeons v3.0.jar";
+            "hash" = "sha512-u1rGiufevssIuakhm0xh2U9mHLuZ2Lxe/ENs0zOmcJmn/V4ecw5i5mnD986aoHQfKM5xjpjDCZY5DkCF8XzLtg==";
+        };
     in {
         "dTONVW56" = _dTONVW56;
         "DdgMhV5G" = _DdgMhV5G;
@@ -242,6 +252,8 @@ let
         "YZXHErwk" = _YZXHErwk;
         "9k2hzPDZ" = _9k2hzPDZ;
         "37yTLrnQ" = _37yTLrnQ;
+        "prJjS9Q5" = _prJjS9Q5;
+        "aR4P9Tiv" = _aR4P9Tiv;
         "datapack-23w31a" = _OBDoCWQe;
         "datapack-1.20.2" = _OBDoCWQe;
         "datapack-1.20.3" = _OBDoCWQe;
@@ -264,6 +276,7 @@ let
         "datapack-26.1.2" = _57KsGYXA;
         "datapack-26.2" = _ERrAuTfk;
         "datapack-26.3" = _9k2hzPDZ;
+        "datapack-26.4" = _prJjS9Q5;
         "fabric-23w31a" = _32sZpQ1W;
         "fabric-1.20.2" = _32sZpQ1W;
         "fabric-1.20.3" = _32sZpQ1W;
@@ -286,6 +299,7 @@ let
         "fabric-26.1.2" = _OwJV9sDO;
         "fabric-26.2" = _tw0MWiEJ;
         "fabric-26.3" = _37yTLrnQ;
+        "fabric-26.4" = _aR4P9Tiv;
         "forge-23w31a" = _32sZpQ1W;
         "forge-1.20.2" = _32sZpQ1W;
         "forge-1.20.3" = _32sZpQ1W;
@@ -308,6 +322,7 @@ let
         "forge-26.1.2" = _OwJV9sDO;
         "forge-26.2" = _tw0MWiEJ;
         "forge-26.3" = _37yTLrnQ;
+        "forge-26.4" = _aR4P9Tiv;
         "quilt-23w31a" = _32sZpQ1W;
         "quilt-1.20.2" = _32sZpQ1W;
         "quilt-1.20.3" = _32sZpQ1W;
@@ -330,6 +345,7 @@ let
         "quilt-26.1.2" = _OwJV9sDO;
         "quilt-26.2" = _tw0MWiEJ;
         "quilt-26.3" = _37yTLrnQ;
+        "quilt-26.4" = _aR4P9Tiv;
         "neoforge-1.21" = _HZEor0Ie;
         "neoforge-1.21.1" = _HZEor0Ie;
         "neoforge-1.21.2" = _3xFoRYuj;
@@ -346,6 +362,7 @@ let
         "neoforge-26.1.2" = _OwJV9sDO;
         "neoforge-26.2" = _tw0MWiEJ;
         "neoforge-26.3" = _37yTLrnQ;
+        "neoforge-26.4" = _aR4P9Tiv;
         "pkg-1.9" = _dTONVW56;
         "pkg-1.9+mod" = _DdgMhV5G;
         "pkg-1.10" = _OBDoCWQe;
@@ -386,7 +403,9 @@ let
         "pkg-2.8-mod" = _YZXHErwk;
         "pkg-2.9" = _9k2hzPDZ;
         "pkg-2.9-mod" = _37yTLrnQ;
-        "default" = _37yTLrnQ;
+        "pkg-3.0" = _prJjS9Q5;
+        "pkg-3.0-mod" = _aR4P9Tiv;
+        "default" = _aR4P9Tiv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "katters-structures-only-dungeon";

@@ -406,6 +406,21 @@ let
             "file" = "athen-0.4.4+26.4.jar";
             "hash" = "sha512-hNafP8YGwjcOju/UwolnM79r8Of8KlFIunyZRduZchgNSnIcVjGVJhxttx2tnBBUfCiE9tn87+WZiZjZ5pDVhw==";
         };
+        _SZ7VljLu = {
+            "id" = "SZ7VljLu";
+            "file" = "athen-0.4.5+26.2.jar";
+            "hash" = "sha512-Ntiz91ln+/StuGYOD1Q+t5D/2TiIc0hiT4g9YPvmKil+x31aelkHPansaNVcmNA1fFXOCSZGxpzqW5Lzehqyrw==";
+        };
+        _PhUlPvqh = {
+            "id" = "PhUlPvqh";
+            "file" = "athen-0.4.5+26.3.jar";
+            "hash" = "sha512-HPq/pE3bsnY9BwM73BPVnEfeRjuGB6xjTgULQDEPuzY8edZ0E9aaKXMvD2dEi7LXoWsL7WCxdP7UkJxSp73Ttw==";
+        };
+        _GrJHq7Nh = {
+            "id" = "GrJHq7Nh";
+            "file" = "athen-0.4.5+26.4.jar";
+            "hash" = "sha512-WziU3aZ0cL0BifIbwpB8xTLEIjIA/Rn+He9sk9WAJsGJYX0WN1oZT92pubB9yhteHMBspMsflJQDxoVwk3X6zw==";
+        };
     in {
         "QLTdoTzb" = _QLTdoTzb;
         "5vguU7Nv" = _5vguU7Nv;
@@ -488,15 +503,19 @@ let
         "ujnbR2MT" = _ujnbR2MT;
         "7FEPdaI4" = _7FEPdaI4;
         "wWCPGMqR" = _wWCPGMqR;
+        "SZ7VljLu" = _SZ7VljLu;
+        "PhUlPvqh" = _PhUlPvqh;
+        "GrJHq7Nh" = _GrJHq7Nh;
         "fabric-1.21.9" = _jmaoMXwW;
         "fabric-1.21.10" = _jmaoMXwW;
         "fabric-1.21.11" = _NlVvtoTz;
         "fabric-26.1" = _yOimuXAI;
         "fabric-26.1.1" = _yOimuXAI;
         "fabric-26.1.2" = _yOimuXAI;
-        "fabric-26.2" = _ujnbR2MT;
-        "fabric-26.3" = _7FEPdaI4;
+        "fabric-26.2" = _SZ7VljLu;
+        "fabric-26.3" = _PhUlPvqh;
         "fabric-26.4-rc-1" = _wWCPGMqR;
+        "fabric-26.4" = _GrJHq7Nh;
         "pkg-0.0.1" = _5vguU7Nv;
         "pkg-0.0.2" = _fSxFOAzH;
         "pkg-0.0.3" = _ahqpVM0m;
@@ -531,7 +550,8 @@ let
         "pkg-0.4.2" = _zuUkhNUo;
         "pkg-0.4.3" = _m1s5S5YM;
         "pkg-0.4.4" = _wWCPGMqR;
-        "default" = _wWCPGMqR;
+        "pkg-0.4.5" = _GrJHq7Nh;
+        "default" = _GrJHq7Nh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "athen";

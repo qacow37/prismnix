@@ -836,6 +836,16 @@ let
             "file" = "additionallanterns-1.1.2-forge-mc26.3.jar";
             "hash" = "sha512-+jVuSaHFXVMV3oBOn1LAuP3gO13OObHt8PSUT7wX/Dgqv1sNlz/96m0jS/Pl9rDMVHcExDTl4+CrZEDyG1Nn2w==";
         };
+        _dBPbyMF9 = {
+            "id" = "dBPbyMF9";
+            "file" = "additionallanterns-1.1.2-fabric-mc26.4.jar";
+            "hash" = "sha512-jihf+ui641Qofo8j0rCZ5bfv3kdYvyQvgfh9b7ofgn8yUNgtNVxnB7Qjc9dcvWAXtyp4RG2sb9Ihv/HUJ8mQfg==";
+        };
+        _qe764Ugc = {
+            "id" = "qe764Ugc";
+            "file" = "additionallanterns-1.1.2-neoforge-mc26.4.jar";
+            "hash" = "sha512-5eJyZtZbI091uA6Qre5wHLxESMCUUtjhH5GMqMC9op00yUQBn/TJInwzSgumAwAqTdamGuxLJ+WQCRTZt8LnEA==";
+        };
     in {
         "1091xXMn" = _1091xXMn;
         "aO7MOpRi" = _aO7MOpRi;
@@ -1004,6 +1014,8 @@ let
         "lMaGxn4f" = _lMaGxn4f;
         "cuadhzGw" = _cuadhzGw;
         "2K5ytGr1" = _2K5ytGr1;
+        "dBPbyMF9" = _dBPbyMF9;
+        "qe764Ugc" = _qe764Ugc;
         "forge-1.12" = _iaMil4wz;
         "forge-1.12.1" = _iaMil4wz;
         "forge-1.12.2" = _iaMil4wz;
@@ -1084,6 +1096,7 @@ let
         "fabric-26.1.2" = _hxT3dZ5C;
         "fabric-26.2" = _LlSWK1oA;
         "fabric-26.3" = _lMaGxn4f;
+        "fabric-26.4" = _dBPbyMF9;
         "neoforge-1.12" = _VWjL6tNM;
         "neoforge-1.12.1" = _VWjL6tNM;
         "neoforge-1.12.2" = _VWjL6tNM;
@@ -1135,6 +1148,7 @@ let
         "neoforge-26.1.2" = _4O1IQFf7;
         "neoforge-26.2" = _a30iXgBa;
         "neoforge-26.3" = _cuadhzGw;
+        "neoforge-26.4" = _qe764Ugc;
         "quilt-1.18" = _AhKXuKMu;
         "quilt-1.18.1" = _AhKXuKMu;
         "quilt-1.18.2" = _AhKXuKMu;
@@ -1164,6 +1178,7 @@ let
         "quilt-26.1.2" = _hxT3dZ5C;
         "quilt-26.2" = _LlSWK1oA;
         "quilt-26.3" = _lMaGxn4f;
+        "quilt-26.4" = _dBPbyMF9;
         "pkg-1.0.1a-forge-mc1.12" = _1091xXMn;
         "pkg-1.0.1-forge-mc1.14" = _aO7MOpRi;
         "pkg-1.0.1-forge-mc1.15" = _mSPpIx4Z;
@@ -1331,7 +1346,9 @@ let
         "pkg-1.1.2-fabric-mc26.3" = _lMaGxn4f;
         "pkg-1.1.2-neoforge-mc26.3" = _cuadhzGw;
         "pkg-1.1.2-forge-mc26.3" = _2K5ytGr1;
-        "default" = _2K5ytGr1;
+        "pkg-1.1.2-fabric-mc26.4" = _dBPbyMF9;
+        "pkg-1.1.2-neoforge-mc26.4" = _qe764Ugc;
+        "default" = _qe764Ugc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "additional-lanterns";

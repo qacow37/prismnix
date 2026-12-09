@@ -156,6 +156,11 @@ let
             "file" = "cozystudioscore-2.9.2-1.20.1.jar";
             "hash" = "sha512-Nyj76btrIbn3YWElKQR7q4pHN993LqJrl/ugYznviB5OsWaRzvXNyqiLswRRanuzFQFWkQC7qjX+WV+BlocpNw==";
         };
+        _L1Q0FF6S = {
+            "id" = "L1Q0FF6S";
+            "file" = "cozystudioscore-2.9.3-1.20.1.jar";
+            "hash" = "sha512-Qf2CjULTTL3KhXUm2ssipE2VZUYMNdkSuShnYLYsX2dDWat8CcUCr4XdPpIPQFmLFgxNBQHvUYpyqQ3QBUhOYw==";
+        };
     in {
         "HxSOfIcL" = _HxSOfIcL;
         "oR0QFbCr" = _oR0QFbCr;
@@ -188,7 +193,8 @@ let
         "TGsAZ2h1" = _TGsAZ2h1;
         "qgfvdEeG" = _qgfvdEeG;
         "411uJDgo" = _411uJDgo;
-        "fabric-1.20.1" = _411uJDgo;
+        "L1Q0FF6S" = _L1Q0FF6S;
+        "fabric-1.20.1" = _L1Q0FF6S;
         "pkg-0.1-1.20.1" = _HxSOfIcL;
         "pkg-0.2-1.20.1" = _oR0QFbCr;
         "pkg-0.3-1.20.1" = _oKhiWD1G;
@@ -220,7 +226,8 @@ let
         "pkg-2.9-1.20.1" = _TGsAZ2h1;
         "pkg-2.9.1-1.20.1" = _qgfvdEeG;
         "pkg-2.9.2-1.20.1" = _411uJDgo;
-        "default" = _411uJDgo;
+        "pkg-2.9.3-1.20.1" = _L1Q0FF6S;
+        "default" = _L1Q0FF6S;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cozystudios-core";

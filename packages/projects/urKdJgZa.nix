@@ -66,6 +66,16 @@ let
             "file" = "super-hero-mod-2.0.5-snapshot.2.jar";
             "hash" = "sha512-k9scC0Kcb5oHeJTVqyaJWK9WnvoflCmH6HSLit1WCuP/gdEs3Zoq30HHpcva3pGeO1+6IFy3kU3/LHfk7P3XWQ==";
         };
+        _s5fuxKgz = {
+            "id" = "s5fuxKgz";
+            "file" = "super-hero-mod-2.0.5-snapshot.3.jar";
+            "hash" = "sha512-Hfv4RKyOW1pnLNZ0FyBXPFJGpm9hYNmliq2wnM9Qnf2dP8YcIipMcsn6HfPOnjMCKkwN790UknxtEeRdFl620A==";
+        };
+        _ubEk0G5i = {
+            "id" = "ubEk0G5i";
+            "file" = "super-hero-mod-2.0.5-snapshot.4.jar";
+            "hash" = "sha512-qHPepyuuog5YNSIHECR/u2POysDRY8UnF1GjduX3N8C/bUepw0GH6i31Nh4Qe+9ZOyLACvU2GVt0+SWjTVQueQ==";
+        };
     in {
         "E3jax9kE" = _E3jax9kE;
         "5QM6alPh" = _5QM6alPh;
@@ -80,8 +90,10 @@ let
         "bpp9tWsB" = _bpp9tWsB;
         "oc6hGROX" = _oc6hGROX;
         "tR9x5os0" = _tR9x5os0;
+        "s5fuxKgz" = _s5fuxKgz;
+        "ubEk0G5i" = _ubEk0G5i;
         "fabric-1.21.4" = _E3jax9kE;
-        "fabric-26.2" = _tR9x5os0;
+        "fabric-26.2" = _ubEk0G5i;
         "pkg-1.0.0" = _E3jax9kE;
         "pkg-2.0.0" = _5QM6alPh;
         "pkg-2.0.1" = _sV7hWarI;
@@ -95,7 +107,9 @@ let
         "pkg-2.0.4" = _bpp9tWsB;
         "pkg-2.0.5-Snapshot.1" = _oc6hGROX;
         "pkg-2.0.5-snapshot.2" = _tR9x5os0;
-        "default" = _tR9x5os0;
+        "pkg-2.0.5-snapshot.3" = _s5fuxKgz;
+        "pkg-2.0.5-snapshot.4" = _ubEk0G5i;
+        "default" = _ubEk0G5i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "light-super-hero-mod";

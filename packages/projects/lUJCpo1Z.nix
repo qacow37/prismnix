@@ -266,6 +266,16 @@ let
             "file" = "Throwing-Disc-Backport-1.2.0.0-1.18.2-fabric.jar";
             "hash" = "sha512-+792onqCBniiz2S6usYEOAAwYnqfjur2RKnn5pdZBi9P4zebhF5zZmru1LPk3uQpuICgMMShGVEGfMoCkU7jLA==";
         };
+        _6zy4GXBs = {
+            "id" = "6zy4GXBs";
+            "file" = "Throwing-Disc-Backport-1.2.0.1-26.4-neoforge.jar";
+            "hash" = "sha512-rPXCMisuDKLuhGB798sc4Ffy/tusqHa+kOFv1i/piyzJ+gSyhq0L78KJAXjqzmEZZ1pB01LhXyrp/wKUN2jwMA==";
+        };
+        _yVUoQb8Q = {
+            "id" = "yVUoQb8Q";
+            "file" = "Throwing-Disc-Backport-1.2.0.1-26.4-fabric.jar";
+            "hash" = "sha512-IHdBNikoysTdYIYq/zTh/BanOL9DkAdXEVjaW4Sqg/eWhdwcFP/HWHJTPe4JNYgbdf6+TGv2ZbaSC2Fh1cvy9Q==";
+        };
     in {
         "M5mSmsm5" = _M5mSmsm5;
         "TrKjcxgU" = _TrKjcxgU;
@@ -320,6 +330,8 @@ let
         "CGfaKsGz" = _CGfaKsGz;
         "zm2j5HSW" = _zm2j5HSW;
         "EzxUzRI5" = _EzxUzRI5;
+        "6zy4GXBs" = _6zy4GXBs;
+        "yVUoQb8Q" = _yVUoQb8Q;
         "fabric-1.20.1" = _8M0bPJzz;
         "fabric-1.21.1" = _2gIpoKVf;
         "fabric-1.21.4" = _QQo02cC8;
@@ -332,6 +344,7 @@ let
         "fabric-1.20.4" = _Fm5xxUrw;
         "fabric-1.19.2" = _zm2j5HSW;
         "fabric-1.18.2" = _EzxUzRI5;
+        "fabric-26.4" = _yVUoQb8Q;
         "neoforge-1.20.1" = _2CiOHDQs;
         "neoforge-1.21.1" = _JyL06tCJ;
         "neoforge-1.21.4" = _zI6eWrc2;
@@ -341,6 +354,7 @@ let
         "neoforge-26.2" = _7aeBCpoa;
         "neoforge-26.3" = _vTZxTCym;
         "neoforge-1.20.4" = _WzaoN7ek;
+        "neoforge-26.4" = _6zy4GXBs;
         "forge-1.20.1" = _VU1FO30g;
         "forge-1.12.2" = _WSBBhkBc;
         "forge-1.16.5" = _AMuDn0X5;
@@ -356,7 +370,8 @@ let
         "pkg-1.1.0.2" = _Fm5xxUrw;
         "pkg-1.1.0.2-1.16.5-forge" = _AMuDn0X5;
         "pkg-1.2.0.0" = _EzxUzRI5;
-        "default" = _EzxUzRI5;
+        "pkg-1.2.0.1" = _yVUoQb8Q;
+        "default" = _yVUoQb8Q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "throwing-disc-backport";

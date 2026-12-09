@@ -341,6 +341,16 @@ let
             "file" = "nice-things-3.1.jar";
             "hash" = "sha512-qgsTlBSahP+SCNgSNq8bjNorU7Ywg5us62axc9+EbFkKRn3HN2TZjhaXdBzrjf2RPuuVYmuBQabrOtjgSjVBUg==";
         };
+        _FektS2Ma = {
+            "id" = "FektS2Ma";
+            "file" = "nice_things_3.1.zip";
+            "hash" = "sha512-0ufy44qZkYp4D5nttVDGI/s/ERcA2MklOZZfcM3nwNpWT32nnLlndHRwgG2HHTJLDqpWbsL8dwrZKujSGkvwoQ==";
+        };
+        _fD59tnaB = {
+            "id" = "fD59tnaB";
+            "file" = "nice-things-3.1.jar";
+            "hash" = "sha512-iosqBKXSfUghI1hJIqpQbFk/qkLdnJjo7u90zH6gozzXgfPJNPIAkleD0YVni+/+UBFBSgcsO8/vWZAeidyrRg==";
+        };
     in {
         "jQw5Vp24" = _jQw5Vp24;
         "i479d9i4" = _i479d9i4;
@@ -410,6 +420,8 @@ let
         "Ypzn3VN4" = _Ypzn3VN4;
         "MtqKo9Lj" = _MtqKo9Lj;
         "Z4KJqtoq" = _Z4KJqtoq;
+        "FektS2Ma" = _FektS2Ma;
+        "fD59tnaB" = _fD59tnaB;
         "datapack-1.21.9" = _clplIlFa;
         "datapack-1.21.10" = _clplIlFa;
         "datapack-1.21.11" = _t4cks6f0;
@@ -418,6 +430,7 @@ let
         "datapack-26.1.2" = _8PxbHiIF;
         "datapack-26.2" = _QK5jfigS;
         "datapack-26.3" = _MtqKo9Lj;
+        "datapack-26.4" = _FektS2Ma;
         "fabric-1.21.9" = _kBS0uJkq;
         "fabric-1.21.10" = _kBS0uJkq;
         "fabric-1.21.11" = _sBoWXrFO;
@@ -426,6 +439,7 @@ let
         "fabric-26.1.2" = _GzHGR3Dj;
         "fabric-26.2" = _EUEg0lA9;
         "fabric-26.3" = _Z4KJqtoq;
+        "fabric-26.4" = _fD59tnaB;
         "forge-1.21.9" = _kBS0uJkq;
         "forge-1.21.10" = _kBS0uJkq;
         "forge-1.21.11" = _sBoWXrFO;
@@ -434,6 +448,7 @@ let
         "forge-26.1.2" = _GzHGR3Dj;
         "forge-26.2" = _EUEg0lA9;
         "forge-26.3" = _Z4KJqtoq;
+        "forge-26.4" = _fD59tnaB;
         "neoforge-1.21.9" = _kBS0uJkq;
         "neoforge-1.21.10" = _kBS0uJkq;
         "neoforge-1.21.11" = _sBoWXrFO;
@@ -442,6 +457,7 @@ let
         "neoforge-26.1.2" = _GzHGR3Dj;
         "neoforge-26.2" = _EUEg0lA9;
         "neoforge-26.3" = _Z4KJqtoq;
+        "neoforge-26.4" = _fD59tnaB;
         "quilt-1.21.9" = _kBS0uJkq;
         "quilt-1.21.10" = _kBS0uJkq;
         "quilt-1.21.11" = _sBoWXrFO;
@@ -450,6 +466,7 @@ let
         "quilt-26.1.2" = _GzHGR3Dj;
         "quilt-26.2" = _EUEg0lA9;
         "quilt-26.3" = _Z4KJqtoq;
+        "quilt-26.4" = _fD59tnaB;
         "pkg-1.0" = _jQw5Vp24;
         "pkg-1.0+mod" = _i479d9i4;
         "pkg-1.1" = _bmIuN9xc;
@@ -496,8 +513,8 @@ let
         "pkg-2.9-mod" = _8rrK3aiY;
         "pkg-3.0" = _Nh7DKsOp;
         "pkg-3.0-mod" = _wNCZZUqc;
-        "pkg-3.1" = _MtqKo9Lj;
-        "pkg-3.1-mod" = _Z4KJqtoq;
+        "pkg-3.1" = _FektS2Ma;
+        "pkg-3.1-mod" = _fD59tnaB;
         "pkg-3.2" = _Yrjg5yYe;
         "pkg-3.2-mod" = _8Nsy6bIk;
         "pkg-3.3" = _mXNdvDOu;
@@ -514,7 +531,7 @@ let
         "pkg-3.8-mod" = _EnMmOz4E;
         "pkg-3.9" = _A9dhbwlx;
         "pkg-3.9-mod" = _8kXM7wkG;
-        "default" = _Z4KJqtoq;
+        "default" = _fD59tnaB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nice-things-eden";

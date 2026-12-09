@@ -311,6 +311,11 @@ let
             "file" = "forestry-1.20.1-2.11.2.jar";
             "hash" = "sha512-aBqosOdtAH6N0wHJZp3L6kJkqK2KC5bh6tn2+vvx8RJZxnefMcYvhMkYr6OMGjIL+YzGDM2X61s64CliXqxerg==";
         };
+        _n53ZzLRk = {
+            "id" = "n53ZzLRk";
+            "file" = "forestry-1.21.1-3.0.0-alpha10.jar";
+            "hash" = "sha512-ZPdG460gHvYmPzr9r2NrZuWYRLr/KumZV4iOlJDDkBnLRp4lZrNxsRbt+uLmTQm2zHPKP0vwXWB1NeBfl9MRRw==";
+        };
     in {
         "skKQ6IOQ" = _skKQ6IOQ;
         "RqjLckB0" = _RqjLckB0;
@@ -374,10 +379,11 @@ let
         "Kn060AGr" = _Kn060AGr;
         "RqiWPEU4" = _RqiWPEU4;
         "dvKfwvis" = _dvKfwvis;
+        "n53ZzLRk" = _n53ZzLRk;
         "forge-1.19.2" = _q98RKZEA;
         "forge-1.12.2" = _HgY1dW7s;
         "forge-1.20.1" = _dvKfwvis;
-        "neoforge-1.21.1" = _RqiWPEU4;
+        "neoforge-1.21.1" = _n53ZzLRk;
         "pkg-1.0.0" = _skKQ6IOQ;
         "pkg-1.0.1" = _RqjLckB0;
         "pkg-1.0.2" = _UywLMwqo;
@@ -440,7 +446,8 @@ let
         "pkg-2.11.1" = _Kn060AGr;
         "pkg-3.0.0-alpha9" = _RqiWPEU4;
         "pkg-2.11.2" = _dvKfwvis;
-        "default" = _dvKfwvis;
+        "pkg-3.0.0-alpha10" = _n53ZzLRk;
+        "default" = _n53ZzLRk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forestry-community-edition";

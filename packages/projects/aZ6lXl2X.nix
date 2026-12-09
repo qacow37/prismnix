@@ -66,6 +66,16 @@ let
             "file" = "falling-trees-26.3-1.0.0.jar";
             "hash" = "sha512-eNB5te0z9J4/iv+xtFyhNxMqfAbrnQ2Oaa4C564UCBNQK8cXa0P+KHZFpXNugECDUaAsXozXWrpq6aTZzczOsw==";
         };
+        _MagasAzK = {
+            "id" = "MagasAzK";
+            "file" = "fallingtrees-1.0.0.jar";
+            "hash" = "sha512-JF5OQ+RWmv15UWQ6GBmEnMVYegw1KgNmbJiYFNN7soMEEAQek1zzPp6PiKY7bc4ENLeP3qhK8JBwhMLis4j5eA==";
+        };
+        _caX0x0Sm = {
+            "id" = "caX0x0Sm";
+            "file" = "fallingtrees_26_4_wood.zip";
+            "hash" = "sha512-db75WjbNzIF+Rl05UnugaF9qMiqwjed699t78TTFdV558hZs5c3b7WIeJD7pFcuFS4UwVliUJroKEmZTFLQdsw==";
+        };
     in {
         "VoeQo4JQ" = _VoeQo4JQ;
         "yqmc62w5" = _yqmc62w5;
@@ -80,6 +90,8 @@ let
         "cTEKvzQ3" = _cTEKvzQ3;
         "ZgL54PdW" = _ZgL54PdW;
         "S9S3AGWe" = _S9S3AGWe;
+        "MagasAzK" = _MagasAzK;
+        "caX0x0Sm" = _caX0x0Sm;
         "datapack-1.21" = _VoeQo4JQ;
         "datapack-1.21.1" = _VoeQo4JQ;
         "datapack-1.21.10" = _VoeQo4JQ;
@@ -97,6 +109,7 @@ let
         "datapack-26.1.2" = _VoeQo4JQ;
         "datapack-26.2" = _yqmc62w5;
         "datapack-26.3" = _NvoepOe1;
+        "datapack-26.4" = _caX0x0Sm;
         "fabric-1.14.4" = _7i3lNnMD;
         "fabric-1.14.3" = _7i3lNnMD;
         "fabric-1.14.2" = _7i3lNnMD;
@@ -143,6 +156,7 @@ let
         "fabric-1.21.1" = _cTEKvzQ3;
         "fabric-26.2" = _ZgL54PdW;
         "fabric-26.3" = _S9S3AGWe;
+        "fabric-26.4" = _MagasAzK;
         "pkg-1" = _VoeQo4JQ;
         "pkg-26.2" = _yqmc62w5;
         "pkg-26.3" = _NvoepOe1;
@@ -153,10 +167,11 @@ let
         "pkg-1.0.0+1.18" = _1VUttLBq;
         "pkg-1.0.0+1.19" = _IbZt0T1w;
         "pkg-1.0.0+1.20" = _3lxElKHo;
-        "pkg-1.0.0" = _cTEKvzQ3;
+        "pkg-1.0.0" = _MagasAzK;
         "pkg-1.0.0+26.2" = _ZgL54PdW;
         "pkg-1.0.0+26.3" = _S9S3AGWe;
-        "default" = _S9S3AGWe;
+        "pkg-26.4" = _caX0x0Sm;
+        "default" = _caX0x0Sm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "falling-tree-treecapitator";

@@ -71,6 +71,11 @@ let
             "file" = "PVP NootyPack 1.5.1+26.4-snap1.zip";
             "hash" = "sha512-rJlli6SkA27V5u0bwToPbBd3OtulM1nt6BW7MQeMBOWuc164my9u+o6YleAIOdtkzZsHhI+MlbxqhTm+CJbBIA==";
         };
+        _HAkPBVhH = {
+            "id" = "HAkPBVhH";
+            "file" = "PVP NootyPack 1.5.1+26.4.zip";
+            "hash" = "sha512-ZBxu1sJnqeC80EPSo97WtutrPKGZp88venVzieJ1qg5SjwJXoYghshZuX763Cqozg9xOJWyrgvqyKuK4KhaPLA==";
+        };
     in {
         "kCUWc9CZ" = _kCUWc9CZ;
         "aBCewh9S" = _aBCewh9S;
@@ -86,6 +91,7 @@ let
         "YcBHUC6m" = _YcBHUC6m;
         "18FvHNaJ" = _18FvHNaJ;
         "3M9T4qEd" = _3M9T4qEd;
+        "HAkPBVhH" = _HAkPBVhH;
         "minecraft-1.20" = _qJmhAcpE;
         "minecraft-1.20.1" = _qJmhAcpE;
         "minecraft-1.20.2" = _qJmhAcpE;
@@ -149,6 +155,7 @@ let
         "minecraft-26.4-snapshot-1" = _3M9T4qEd;
         "minecraft-26.4-snapshot-2" = _3M9T4qEd;
         "minecraft-26.4-snapshot-3" = _3M9T4qEd;
+        "minecraft-26.4" = _HAkPBVhH;
         "pkg-1.0" = _kCUWc9CZ;
         "pkg-1.1" = _aBCewh9S;
         "pkg-1.2" = _7W78GcmM;
@@ -157,8 +164,8 @@ let
         "pkg-1.3" = _GHVzlDse;
         "pkg-1.4" = _RElIfPha;
         "pkg-1.5" = _YcBHUC6m;
-        "pkg-1.5.1" = _3M9T4qEd;
-        "default" = _3M9T4qEd;
+        "pkg-1.5.1" = _HAkPBVhH;
+        "default" = _HAkPBVhH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pvpnootypack";

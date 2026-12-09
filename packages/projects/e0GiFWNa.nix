@@ -116,6 +116,16 @@ let
             "file" = "joinleavemessages-neoforge-26.1.2-2.1.0.jar";
             "hash" = "sha512-P5b0ftE6VqYy12HxAFmtOYQmgfd/+ihLRrM9dEJMHzETOvrgyf6P6Zbf/NG1DIRZDD0594VLQzMD/NDBuB++Lg==";
         };
+        _hU8XuPmg = {
+            "id" = "hU8XuPmg";
+            "file" = "joinleavemessages-neoforge-26.4-2.1.0.jar";
+            "hash" = "sha512-VtMW5O9cfghAhpv/QR/mpqv12G5fg+VAcnzJVE4GeZBLhgUAULOYRTl62j9tZiTV8GGD5JTBVq4Cm6iVEQrfeg==";
+        };
+        _agXH8ACm = {
+            "id" = "agXH8ACm";
+            "file" = "joinleavemessages-fabric-26.4-2.1.0.jar";
+            "hash" = "sha512-k4lN8Pih+mK9OU9F9phlQcfwk5ncsUizJ5qftisqRz6JO53J7VISfSdWeR36hqMigNvto2zx0m0trDgNApyZBQ==";
+        };
     in {
         "DWBjkHu5" = _DWBjkHu5;
         "zM6hodfQ" = _zM6hodfQ;
@@ -140,6 +150,8 @@ let
         "IGh1hLid" = _IGh1hLid;
         "ib8EtbV7" = _ib8EtbV7;
         "uXbCfNVV" = _uXbCfNVV;
+        "hU8XuPmg" = _hU8XuPmg;
+        "agXH8ACm" = _agXH8ACm;
         "fabric-1.19.2" = _DWBjkHu5;
         "fabric-1.18.2" = _zM6hodfQ;
         "fabric-1.19.3" = _Yvnr7JBa;
@@ -168,6 +180,7 @@ let
         "fabric-26.1" = _gyi5t4Xr;
         "fabric-26.1.1" = _gyi5t4Xr;
         "fabric-26.1.2" = _gyi5t4Xr;
+        "fabric-26.4" = _agXH8ACm;
         "forge-1.18.2" = _8Ajemujo;
         "forge-1.19.3" = _GcnqzymS;
         "forge-1.19.4" = _GcnqzymS;
@@ -191,6 +204,7 @@ let
         "neoforge-26.1" = _uXbCfNVV;
         "neoforge-26.1.1" = _uXbCfNVV;
         "neoforge-26.1.2" = _uXbCfNVV;
+        "neoforge-26.4" = _hU8XuPmg;
         "pkg-1.6.0" = _DWBjkHu5;
         "pkg-fabric-1.18.2-2.0.0" = _zM6hodfQ;
         "pkg-2.0.0" = _iEEaM0YA;
@@ -212,7 +226,9 @@ let
         "pkg-2.1.0+neoforge-1.21.4" = _IGh1hLid;
         "pkg-2.1.0+neoforge-1.21.8" = _ib8EtbV7;
         "pkg-2.1.0+neoforge-26.1.2" = _uXbCfNVV;
-        "default" = _uXbCfNVV;
+        "pkg-2.1.0+neoforge-26.4" = _hU8XuPmg;
+        "pkg-2.1.0+fabric-26.4" = _agXH8ACm;
+        "default" = _agXH8ACm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "joinleavemessages";

@@ -131,6 +131,11 @@ let
             "file" = "Kai's Minecraft Tweaks V97.2 MC26.3.zip";
             "hash" = "sha512-Y+J3nc0Db4FQ9PZtBQmYkPekgUNaodScNaEMLgrK4plPDCC0oQHaBl5EDDuPCSzGCQTopeOBu2SuUR+lw+iNIg==";
         };
+        _vZUzrUqL = {
+            "id" = "vZUzrUqL";
+            "file" = "Kai's Minecraft Tweaks V104 MC26.4.zip";
+            "hash" = "sha512-eo/wEKft6/vT0n3coQPyaw/KEgWIn2w9SD6mzsZAY5pGbp1HN210SfI3bpU4Kl27ym4ZaCSn2lshM+wBaVP/Qg==";
+        };
     in {
         "je2iAP4B" = _je2iAP4B;
         "mPI0mxRr" = _mPI0mxRr;
@@ -158,6 +163,7 @@ let
         "4CQI5eup" = _4CQI5eup;
         "KAAszOPy" = _KAAszOPy;
         "i4wJk1sD" = _i4wJk1sD;
+        "vZUzrUqL" = _vZUzrUqL;
         "minecraft-1.19.4" = _je2iAP4B;
         "minecraft-1.20" = _4AtcdIRH;
         "minecraft-1.20.1" = _4AtcdIRH;
@@ -183,6 +189,7 @@ let
         "minecraft-26.1.2" = _bqOEJr5C;
         "minecraft-26.2" = _4CQI5eup;
         "minecraft-26.3" = _i4wJk1sD;
+        "minecraft-26.4" = _vZUzrUqL;
         "pkg-9.2" = _je2iAP4B;
         "pkg-15" = _mPI0mxRr;
         "pkg-15.1" = _xlA1Iyzl;
@@ -207,7 +214,8 @@ let
         "pkg-88" = _4CQI5eup;
         "pkg-97" = _KAAszOPy;
         "pkg-97.2" = _i4wJk1sD;
-        "default" = _i4wJk1sD;
+        "pkg-104" = _vZUzrUqL;
+        "default" = _vZUzrUqL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kais-minecraft-tweaks";

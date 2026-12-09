@@ -1386,6 +1386,16 @@ let
             "file" = "inventoryessentials-neoforge-26.3-26.3.0.6.jar";
             "hash" = "sha512-Z6hCPywI8pQH7yYVbAaDh3iG/eXOqiasiki1MIQ+tYHTl6OuXcPZ8fM4pzHkf57RXc47tlwt1J7I+g7poz3eWw==";
         };
+        _8yZhpD6Y = {
+            "id" = "8yZhpD6Y";
+            "file" = "inventoryessentials-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-1NVoi8SBoDYF/9G7DAwmD4qMXR0U4CgnCMD1avj3XKrCSse5addlTSAV+n/eCl2L7nRMoH5cZ8sK0Dr2wIHneg==";
+        };
+        _X6p1Jr3a = {
+            "id" = "X6p1Jr3a";
+            "file" = "inventoryessentials-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-xx5humVW1982LiKddxFdQI8Ncr5+N9dCrRzc/5PVmESzGc56+whlUFxXKMh8204mf+EelCCMgdkQzPwBNhNUqw==";
+        };
     in {
         "u0meKHWd" = _u0meKHWd;
         "qurP2LEN" = _qurP2LEN;
@@ -1664,6 +1674,8 @@ let
         "G8dkgfbC" = _G8dkgfbC;
         "x9zW5XLU" = _x9zW5XLU;
         "t8K8jI2U" = _t8K8jI2U;
+        "8yZhpD6Y" = _8yZhpD6Y;
+        "X6p1Jr3a" = _X6p1Jr3a;
         "forge-1.19" = _cRTkO1l6;
         "forge-1.19.1" = _cRTkO1l6;
         "forge-1.19.2" = _cRTkO1l6;
@@ -1716,6 +1728,7 @@ let
         "fabric-26.1.2" = _kyosQKRl;
         "fabric-26.2" = _4YdGW8d0;
         "fabric-26.3" = _x9zW5XLU;
+        "fabric-26.4" = _X6p1Jr3a;
         "neoforge-1.20.2" = _dGEvlIEE;
         "neoforge-1.20.4" = _zCCNL9Wk;
         "neoforge-1.20.6" = _medGEIyd;
@@ -1736,6 +1749,7 @@ let
         "neoforge-26.1.2" = _qC6uiP1m;
         "neoforge-26.2" = _G8dkgfbC;
         "neoforge-26.3" = _t8K8jI2U;
+        "neoforge-26.4" = _8yZhpD6Y;
         "pkg-5.0.0+forge-1.19" = _u0meKHWd;
         "pkg-5.0.0+fabric-1.19" = _qurP2LEN;
         "pkg-4.0.2+forge-1.18.2" = _k0UlaXy2;
@@ -2013,7 +2027,9 @@ let
         "pkg-26.2.0.7+neoforge-26.2" = _G8dkgfbC;
         "pkg-26.3.0.6+fabric-26.3" = _x9zW5XLU;
         "pkg-26.3.0.6+neoforge-26.3" = _t8K8jI2U;
-        "default" = _t8K8jI2U;
+        "pkg-26.4.0.1+neoforge-26.4" = _8yZhpD6Y;
+        "pkg-26.4.0.1+fabric-26.4" = _X6p1Jr3a;
+        "default" = _X6p1Jr3a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "inventory-essentials";

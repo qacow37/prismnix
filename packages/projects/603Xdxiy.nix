@@ -61,6 +61,11 @@ let
             "file" = "3D End Crystal 1.0.10.zip";
             "hash" = "sha512-ieBhhRugFMZx9UvreDlONbmP/rZUZ6qGVO7qXuYEbC368LZGMQvDbEgNIgekuc+Up4hYnx45gEtZ5UwlMj0bkQ==";
         };
+        _O0JlY1fO = {
+            "id" = "O0JlY1fO";
+            "file" = "3D End Crystal 1.0.11.zip";
+            "hash" = "sha512-v4ko+MXRrw9BkgsWJ+aO74eWT+Zz10gb6pX0hNfmFusFAl+yTLvblCeDH7KI3fYD706Mm5YYWNn/vz+ayojdOQ==";
+        };
     in {
         "YkBRAqV6" = _YkBRAqV6;
         "toGlRXR6" = _toGlRXR6;
@@ -74,6 +79,7 @@ let
         "2crzolZE" = _2crzolZE;
         "4cHnnKz8" = _4cHnnKz8;
         "Yr0Xkjaq" = _Yr0Xkjaq;
+        "O0JlY1fO" = _O0JlY1fO;
         "minecraft-1.21.4" = _R7ZoxaAW;
         "minecraft-1.21.5" = _R7ZoxaAW;
         "minecraft-1.21" = _toGlRXR6;
@@ -83,14 +89,15 @@ let
         "minecraft-1.21.6" = _R7ZoxaAW;
         "minecraft-1.21.7" = _R7ZoxaAW;
         "minecraft-1.21.8" = _R7ZoxaAW;
-        "minecraft-1.21.9" = _Yr0Xkjaq;
-        "minecraft-1.21.10" = _Yr0Xkjaq;
-        "minecraft-1.21.11" = _Yr0Xkjaq;
-        "minecraft-26.1" = _Yr0Xkjaq;
-        "minecraft-26.1.1" = _Yr0Xkjaq;
-        "minecraft-26.1.2" = _Yr0Xkjaq;
-        "minecraft-26.2" = _Yr0Xkjaq;
-        "minecraft-26.3" = _Yr0Xkjaq;
+        "minecraft-1.21.9" = _O0JlY1fO;
+        "minecraft-1.21.10" = _O0JlY1fO;
+        "minecraft-1.21.11" = _O0JlY1fO;
+        "minecraft-26.1" = _O0JlY1fO;
+        "minecraft-26.1.1" = _O0JlY1fO;
+        "minecraft-26.1.2" = _O0JlY1fO;
+        "minecraft-26.2" = _O0JlY1fO;
+        "minecraft-26.3" = _O0JlY1fO;
+        "minecraft-26.4" = _O0JlY1fO;
         "pkg-1.0.0" = _toGlRXR6;
         "pkg-1.0.1" = _oF3Ml1pd;
         "pkg-1.0.2" = _C67YjkpT;
@@ -102,7 +109,8 @@ let
         "pkg-1.0.8" = _2crzolZE;
         "pkg-1.0.9" = _4cHnnKz8;
         "pkg-1.0.10" = _Yr0Xkjaq;
-        "default" = _Yr0Xkjaq;
+        "pkg-1.0.11" = _O0JlY1fO;
+        "default" = _O0JlY1fO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "3dendcrystal";

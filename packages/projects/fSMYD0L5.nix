@@ -81,6 +81,11 @@ let
             "file" = "bedrock-flavor-14.0.0.zip";
             "hash" = "sha512-cLcd+aZgsdTRfrmfG9MELrzPmXHXaX9FvRQj8bk1QZ0ngDtD8iHXVSe29uv/5t+VobMWMnXNqip/VrCjMrqqTA==";
         };
+        _Qs74nWZ8 = {
+            "id" = "Qs74nWZ8";
+            "file" = "Bedrock Flavor.zip";
+            "hash" = "sha512-kuYNEyRmu4/S2GvhTKYsydXvRT+t0nVy5QI4GRjJ1GVd3Bt6kaTbdPDL/PVkwjcuSqVI5XlCIF9uuPZLlmvBEg==";
+        };
     in {
         "Xz5VRKW0" = _Xz5VRKW0;
         "z5D6hxnV" = _z5D6hxnV;
@@ -98,19 +103,21 @@ let
         "NPNaNGZC" = _NPNaNGZC;
         "S6RuJfWg" = _S6RuJfWg;
         "zIkxLEoK" = _zIkxLEoK;
-        "minecraft-1.21.4" = _zIkxLEoK;
-        "minecraft-1.21.5" = _zIkxLEoK;
-        "minecraft-1.21.6" = _zIkxLEoK;
-        "minecraft-1.21.7" = _zIkxLEoK;
-        "minecraft-1.21.8" = _zIkxLEoK;
-        "minecraft-1.21.9" = _zIkxLEoK;
-        "minecraft-1.21.10" = _zIkxLEoK;
-        "minecraft-1.21.11" = _zIkxLEoK;
-        "minecraft-26.1" = _zIkxLEoK;
-        "minecraft-26.1.1" = _zIkxLEoK;
-        "minecraft-26.1.2" = _zIkxLEoK;
-        "minecraft-26.2" = _zIkxLEoK;
-        "minecraft-26.3" = _zIkxLEoK;
+        "Qs74nWZ8" = _Qs74nWZ8;
+        "minecraft-1.21.4" = _Qs74nWZ8;
+        "minecraft-1.21.5" = _Qs74nWZ8;
+        "minecraft-1.21.6" = _Qs74nWZ8;
+        "minecraft-1.21.7" = _Qs74nWZ8;
+        "minecraft-1.21.8" = _Qs74nWZ8;
+        "minecraft-1.21.9" = _Qs74nWZ8;
+        "minecraft-1.21.10" = _Qs74nWZ8;
+        "minecraft-1.21.11" = _Qs74nWZ8;
+        "minecraft-26.1" = _Qs74nWZ8;
+        "minecraft-26.1.1" = _Qs74nWZ8;
+        "minecraft-26.1.2" = _Qs74nWZ8;
+        "minecraft-26.2" = _Qs74nWZ8;
+        "minecraft-26.3" = _Qs74nWZ8;
+        "minecraft-26.4" = _Qs74nWZ8;
         "pkg-0.0.1" = _Xz5VRKW0;
         "pkg-1.0.0" = _z5D6hxnV;
         "pkg-2.0.0" = _vAA4zBy5;
@@ -127,7 +134,8 @@ let
         "pkg-12.0.0" = _NPNaNGZC;
         "pkg-13.0.0" = _S6RuJfWg;
         "pkg-14.0.0" = _zIkxLEoK;
-        "default" = _zIkxLEoK;
+        "pkg-15.0.0" = _Qs74nWZ8;
+        "default" = _Qs74nWZ8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bedrock-flavor";

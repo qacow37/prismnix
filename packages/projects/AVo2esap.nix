@@ -261,6 +261,16 @@ let
             "file" = "wits-1.4.3+26.3-neoforge.jar";
             "hash" = "sha512-Q51jeGx2iQGfrbG2YL9gIZzeYilQVQnk1u1yXtGf9E67u8QPtNZmRPSkJdkdpAFvguXyaZQ3OEEMuzZCVHf01w==";
         };
+        _kgIIipqS = {
+            "id" = "kgIIipqS";
+            "file" = "wits-1.4.3+26.4-fabric.jar";
+            "hash" = "sha512-fX3JnR9m/qqaSV41qEOiUGIFTymNidagQeWX0rxu2ufGw+MZt6pywpeefHnK/bP1Q+ZaenPTRlsdVMW7d9cnVw==";
+        };
+        _2xnxjLb5 = {
+            "id" = "2xnxjLb5";
+            "file" = "wits-1.4.3+26.4-neoforge.jar";
+            "hash" = "sha512-EBeNeKFxRBKOiAiVjhURUE7PGgP1+UQ7J9LUW470uKBeMaa8yac0rllVs2twCV30cuF2gR9IAY3FJT4zVrr4IQ==";
+        };
     in {
         "PcKxllBe" = _PcKxllBe;
         "9yQ7sja3" = _9yQ7sja3;
@@ -314,6 +324,8 @@ let
         "Bj3LVDPo" = _Bj3LVDPo;
         "DnN8S21H" = _DnN8S21H;
         "nlsUDp9W" = _nlsUDp9W;
+        "kgIIipqS" = _kgIIipqS;
+        "2xnxjLb5" = _2xnxjLb5;
         "forge-1.19.2" = _949X1ZT4;
         "forge-1.20.1" = _W6FbfJdU;
         "forge-1.18.2" = _EV9MruRu;
@@ -344,6 +356,7 @@ let
         "fabric-26.1.2" = _jFlZg33v;
         "fabric-26.2" = _O4qFUou7;
         "fabric-26.3" = _DnN8S21H;
+        "fabric-26.4" = _kgIIipqS;
         "neoforge-1.20.1" = _W6FbfJdU;
         "neoforge-1.20.2" = _M6UikOu1;
         "neoforge-1.20.3" = _yQrQ3xiT;
@@ -365,6 +378,7 @@ let
         "neoforge-26.1.2" = _Bj3LVDPo;
         "neoforge-26.2" = _N5sXnBNm;
         "neoforge-26.3" = _nlsUDp9W;
+        "neoforge-26.4" = _2xnxjLb5;
         "pkg-1.0.0+1.19.2-forge" = _PcKxllBe;
         "pkg-1.0.0+1.19.2-fabric" = _9yQ7sja3;
         "pkg-1.0.0+1.20.1-fabric" = _uCvvnBig;
@@ -417,7 +431,9 @@ let
         "pkg-1.4.3+26.1-neoforge" = _Bj3LVDPo;
         "pkg-1.4.3+26.3-fabric" = _DnN8S21H;
         "pkg-1.4.3+26.3-neoforge" = _nlsUDp9W;
-        "default" = _nlsUDp9W;
+        "pkg-1.4.3+26.4-fabric" = _kgIIipqS;
+        "pkg-1.4.3+26.4-neoforge" = _2xnxjLb5;
+        "default" = _2xnxjLb5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wits";

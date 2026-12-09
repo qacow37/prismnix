@@ -221,6 +221,16 @@ let
             "file" = "BedrockCrafter-1.3.6-MC26.3-Fabric.jar";
             "hash" = "sha512-7VJnAASGQmrktk5dCDWyE61TqpXQaYhn1SJ7hejEjKYDDXWl8XM9dPainuCnyFVpJFHeXp7f7Mpbbwz8CijXVg==";
         };
+        _HSdJLPtO = {
+            "id" = "HSdJLPtO";
+            "file" = "BedrockCrafter-1.3.7-MC26.4-Fabric.jar";
+            "hash" = "sha512-C/t746annVxMusoLrm6IWweq7k0dRFXkgTPgCChQAI5tj+0emglhgU7Z+SDrBpvToeItpgqrdLj5bv9FmqnuAA==";
+        };
+        _rad9pmlR = {
+            "id" = "rad9pmlR";
+            "file" = "BedrockCrafter-1.3.7-MC1.21.1-NeoForge.jar";
+            "hash" = "sha512-0ykFm9iG2gHn0Hkl60KAzWDkOA68CWm0//Jhp7F/+wcdo5XAD7joi6yp60UPi8WNViJe9FeAzErdgPFAAP6O8g==";
+        };
     in {
         "W2RhyeJ1" = _W2RhyeJ1;
         "BxVThJoc" = _BxVThJoc;
@@ -266,6 +276,8 @@ let
         "RABD4uab" = _RABD4uab;
         "6YpE9O2t" = _6YpE9O2t;
         "sI1hZB0q" = _sI1hZB0q;
+        "HSdJLPtO" = _HSdJLPtO;
+        "rad9pmlR" = _rad9pmlR;
         "fabric-1.16.5" = _chd2gVSA;
         "fabric-1.17" = _cqxi52nr;
         "fabric-1.17.1" = _6HoIPSIh;
@@ -299,6 +311,7 @@ let
         "fabric-26.1.2" = _RABD4uab;
         "fabric-26.2" = _6YpE9O2t;
         "fabric-26.3" = _sI1hZB0q;
+        "fabric-26.4" = _HSdJLPtO;
         "forge-1.16.5" = _Mc2iTfda;
         "forge-1.17.1" = _na65leQN;
         "forge-1.18" = _xnWLLkg7;
@@ -313,7 +326,7 @@ let
         "forge-1.20.3" = _k1SzRiUo;
         "forge-1.20.4" = _k1SzRiUo;
         "neoforge-1.21" = _ag3cD2Sk;
-        "neoforge-1.21.1" = _ag3cD2Sk;
+        "neoforge-1.21.1" = _rad9pmlR;
         "pkg-1.0.0" = _BxVThJoc;
         "pkg-1.1.0" = _gFRinKGr;
         "pkg-1.1.1" = _na65leQN;
@@ -353,7 +366,9 @@ let
         "pkg-1.3.5-MC26.1-Fabric" = _RABD4uab;
         "pkg-1.3.5-MC26.2-Fabric" = _6YpE9O2t;
         "pkg-1.3.6-MC26.3-Fabric" = _sI1hZB0q;
-        "default" = _sI1hZB0q;
+        "pkg-1.3.7-MC26.4-Fabric" = _HSdJLPtO;
+        "pkg-1.3.7-MC1.21.1-NeoForge" = _rad9pmlR;
+        "default" = _rad9pmlR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bedrock-crafter";

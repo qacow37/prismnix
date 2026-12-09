@@ -86,6 +86,11 @@ let
             "file" = "Hydron [3.0.4-DEV1].zip";
             "hash" = "sha512-cxBHlGNnADebWs0q63ums1i0TEUWDA0Xc4FuWl/JCKH/yPD+rrhResnKtEk8l5SK9f+MyOKpj0m5iBJ7+aq2SA==";
         };
+        _iK6V6mp9 = {
+            "id" = "iK6V6mp9";
+            "file" = "Hydron [3.0.4].zip";
+            "hash" = "sha512-MNL3X9nI3BCB70+URPf7iw5Tvtb3JXHhYZrDCA9E6LZhitX7FPiwacOoG7Z0LAb4V1lqvAEUVZwNqYNJVb4avQ==";
+        };
     in {
         "apHSi34i" = _apHSi34i;
         "p4rYep2F" = _p4rYep2F;
@@ -104,6 +109,7 @@ let
         "ewSJAZMz" = _ewSJAZMz;
         "LYbFSl3Q" = _LYbFSl3Q;
         "TitUWy9g" = _TitUWy9g;
+        "iK6V6mp9" = _iK6V6mp9;
         "minecraft-1.17" = _H8R4rnwx;
         "minecraft-1.17.1" = _H8R4rnwx;
         "minecraft-1.18" = _H8R4rnwx;
@@ -286,6 +292,7 @@ let
         "minecraft-26.4-snapshot-1" = _TitUWy9g;
         "minecraft-26.4-snapshot-2" = _TitUWy9g;
         "minecraft-26.4-snapshot-3" = _TitUWy9g;
+        "minecraft-26.4" = _iK6V6mp9;
         "pkg-Hydron-1.1" = _apHSi34i;
         "pkg-Hydron-2.0" = _StMeSanD;
         "pkg-Hydron-3.0" = _H8R4rnwx;
@@ -301,7 +308,8 @@ let
         "pkg-3.0.3-PREV2" = _ewSJAZMz;
         "pkg-3.0.3" = _LYbFSl3Q;
         "pkg-3.0.4-DEV1" = _TitUWy9g;
-        "default" = _TitUWy9g;
+        "pkg-3.0.4" = _iK6V6mp9;
+        "default" = _iK6V6mp9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hydron";

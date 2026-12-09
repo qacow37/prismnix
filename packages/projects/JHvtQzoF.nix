@@ -61,6 +61,11 @@ let
             "file" = "physics_toys-0.11.0+26.3-rc-1.jar";
             "hash" = "sha512-r9aRQJj9ouMdAqS2asrPKDPDeal+JoTJGjvzD4GJo5E0/uYETbAhOhsvsuIyMH6Gpa4NqKtD7WYEV0fcjaCDUw==";
         };
+        _WOvfj4lf = {
+            "id" = "WOvfj4lf";
+            "file" = "physics_toys-0.12.0+26.4-rc-2.jar";
+            "hash" = "sha512-jUKNmTlxmfYNPdDfFnSoPoRlwjGUq9JGbYEbXJxkCdQdWAypmEIUzba6I2+/L50LtxbZZuJ1e6W/8Uj7GCBlgQ==";
+        };
     in {
         "ZttfFf2n" = _ZttfFf2n;
         "d2Z0m8nL" = _d2Z0m8nL;
@@ -74,6 +79,7 @@ let
         "Vcn7RJoQ" = _Vcn7RJoQ;
         "i3NDmDDf" = _i3NDmDDf;
         "LQ9sln67" = _LQ9sln67;
+        "WOvfj4lf" = _WOvfj4lf;
         "fabric-1.19.4" = _ZttfFf2n;
         "fabric-1.21" = _d2Z0m8nL;
         "fabric-1.21.1" = _d2Z0m8nL;
@@ -94,6 +100,7 @@ let
         "fabric-26.2" = _i3NDmDDf;
         "fabric-26.3-rc-1" = _LQ9sln67;
         "fabric-26.3" = _LQ9sln67;
+        "fabric-26.4-rc-2" = _WOvfj4lf;
         "quilt-1.19.4" = _ZttfFf2n;
         "quilt-1.21" = _d2Z0m8nL;
         "quilt-1.21.1" = _d2Z0m8nL;
@@ -120,7 +127,8 @@ let
         "pkg-0.9.0+26.1" = _Vcn7RJoQ;
         "pkg-0.10.0+26.2" = _i3NDmDDf;
         "pkg-0.11.0+26.3-rc-1" = _LQ9sln67;
-        "default" = _LQ9sln67;
+        "pkg-0.12.0+26.4-rc-2" = _WOvfj4lf;
+        "default" = _WOvfj4lf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "physics-toys";

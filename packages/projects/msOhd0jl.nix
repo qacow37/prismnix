@@ -51,6 +51,11 @@ let
             "file" = "simply-slingshot-0.6.0+26.3-rc-1.jar";
             "hash" = "sha512-9t8mYuRNLXHayz6vjUP4PWBk3UP69Jeqx0lBaWN4FP7xjK5GeROhQJ+Rsze291RZfnaxacPFku3/S65+CoveUA==";
         };
+        _OtyrdLMH = {
+            "id" = "OtyrdLMH";
+            "file" = "simply-slingshot-0.7.0+26.4-rc-2.jar";
+            "hash" = "sha512-rSxIqfqbF9N8fwTW6HrnN6bJBgSMkUSj0Dj/kNgU3GqsxvacpBVcBqmzP86nAdns6LDdg4th/RCjNP/Tygrd9g==";
+        };
     in {
         "VX15xtUz" = _VX15xtUz;
         "KdG4aAEL" = _KdG4aAEL;
@@ -62,6 +67,7 @@ let
         "nyXVWDx4" = _nyXVWDx4;
         "dCmD3Pu4" = _dCmD3Pu4;
         "qenvTLZC" = _qenvTLZC;
+        "OtyrdLMH" = _OtyrdLMH;
         "fabric-1.21.8" = _US3lUsXS;
         "fabric-1.21.9-rc1" = _67e4NarA;
         "fabric-1.21.9" = _67e4NarA;
@@ -73,6 +79,7 @@ let
         "fabric-26.2" = _dCmD3Pu4;
         "fabric-26.3-rc-1" = _qenvTLZC;
         "fabric-26.3" = _qenvTLZC;
+        "fabric-26.4-rc-2" = _OtyrdLMH;
         "pkg-0.1.0+1.21.8" = _VX15xtUz;
         "pkg-0.1.1+1.21.8" = _KdG4aAEL;
         "pkg-0.1.2+1.21.8" = _BwW0oaf8;
@@ -83,7 +90,8 @@ let
         "pkg-0.4.0+26.1" = _nyXVWDx4;
         "pkg-0.5.0+26.2" = _dCmD3Pu4;
         "pkg-0.6.0+26.3-rc-1" = _qenvTLZC;
-        "default" = _qenvTLZC;
+        "pkg-0.7.0+26.4-rc-2" = _OtyrdLMH;
+        "default" = _OtyrdLMH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simply-slingshot";

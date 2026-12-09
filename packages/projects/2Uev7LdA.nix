@@ -251,6 +251,16 @@ let
             "file" = "lambdabettergrass-2.9.0+26.3.jar";
             "hash" = "sha512-Z9wzjzOPXSeV+YGqAaiJ4t6sJuT/EU/IawoPuoZ9hYXK9j+jJEHhTlEirImQU0RjsDMlUP9vfFS4EwAJs5AzLQ==";
         };
+        _mPuFFZGd = {
+            "id" = "mPuFFZGd";
+            "file" = "lambdabettergrass-2.9.1+26.3.jar";
+            "hash" = "sha512-1rxmWJ4Ar6KplSqX4gi1kWov0ixIhJN3Z4DK/p49Pf/9CrvXE4d4qS85xz1peckJHmAKov9gmezpehHjifj5rw==";
+        };
+        _Tdd4DDmq = {
+            "id" = "Tdd4DDmq";
+            "file" = "lambdabettergrass-2.10.0+26.4.jar";
+            "hash" = "sha512-DXLgWdzaEIGsN/VIk+xhND0Xo6zKWUAzR6RmJwqw+RISG57gBADYR1Vz1+tRjeXFgsMJ/geMovQDmzTZICJxrQ==";
+        };
     in {
         "z44JNNt7" = _z44JNNt7;
         "5rHxiW08" = _5rHxiW08;
@@ -302,6 +312,8 @@ let
         "Yvs1pVOQ" = _Yvs1pVOQ;
         "4z8ZHuGj" = _4z8ZHuGj;
         "1UwXLgNX" = _1UwXLgNX;
+        "mPuFFZGd" = _mPuFFZGd;
+        "Tdd4DDmq" = _Tdd4DDmq;
         "fabric-1.16.2" = _b7b45yqL;
         "fabric-1.16.3" = _b7b45yqL;
         "fabric-1.16.4" = _b7b45yqL;
@@ -347,7 +359,8 @@ let
         "fabric-26.1.2" = _oGxP5WHV;
         "fabric-26.2-rc-2" = _Yvs1pVOQ;
         "fabric-26.2" = _4z8ZHuGj;
-        "fabric-26.3" = _1UwXLgNX;
+        "fabric-26.3" = _mPuFFZGd;
+        "fabric-26.4" = _Tdd4DDmq;
         "quilt-1.18.2" = _LpLEGUBZ;
         "quilt-1.19" = _UWFTYBmq;
         "quilt-1.19.1" = _UWFTYBmq;
@@ -376,7 +389,8 @@ let
         "quilt-26.1.2" = _oGxP5WHV;
         "quilt-26.2-rc-2" = _Yvs1pVOQ;
         "quilt-26.2" = _4z8ZHuGj;
-        "quilt-26.3" = _1UwXLgNX;
+        "quilt-26.3" = _mPuFFZGd;
+        "quilt-26.4" = _Tdd4DDmq;
         "pkg-1.0.1" = _z44JNNt7;
         "pkg-1.0.2+1.16" = _5rHxiW08;
         "pkg-1.0.2+20w51a" = _gvU72Coy;
@@ -427,7 +441,9 @@ let
         "pkg-2.8.0+26.2" = _Yvs1pVOQ;
         "pkg-2.8.1+26.2" = _4z8ZHuGj;
         "pkg-2.9.0+26.3" = _1UwXLgNX;
-        "default" = _1UwXLgNX;
+        "pkg-2.9.1+26.3" = _mPuFFZGd;
+        "pkg-2.10.0+26.4" = _Tdd4DDmq;
+        "default" = _Tdd4DDmq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lambdabettergrass";

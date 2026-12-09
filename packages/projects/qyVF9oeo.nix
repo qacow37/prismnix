@@ -1591,6 +1591,81 @@ let
             "file" = "sound-physics-remastered-fabric-1.5.4+26.3.jar";
             "hash" = "sha512-3NgSqBLOBNh9urC/JPxC72o93YFQqY5Fx4ljuwv69sumuUZBAc+KjU2VUbxK4MMAkTuZcV6v94erp0SjwIMX8g==";
         };
+        _7ksElC5e = {
+            "id" = "7ksElC5e";
+            "file" = "sound-physics-remastered-forge-1.21.1-1.5.5.jar";
+            "hash" = "sha512-FV2rSQgVnqm5vrFJnmuW6jLuiJ586tENUPXJrIECtpt4ao635SfSzkUdGklcfNeMuVswRw+FKzyC3kuN4rByeQ==";
+        };
+        _FzWntP3D = {
+            "id" = "FzWntP3D";
+            "file" = "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar";
+            "hash" = "sha512-lwQQ1bnury+CHFZWp8zVRsO8j4S5FOj1AufnHU7hq09SfBLhM5hQi3XN14z0zkV/91FlEzDDMONE10yUe9+VZw==";
+        };
+        _6O6AtcYQ = {
+            "id" = "6O6AtcYQ";
+            "file" = "sound-physics-remastered-fabric-1.21.1-1.5.5.jar";
+            "hash" = "sha512-EUOHGvh2wG+leKRYtnicdzNR73bumKoCnmfFyPs6TKUTYtVFFhLndGczdSLEI6EYxUnCekk0BUtxKIVGKkGtWw==";
+        };
+        _ZhgZJFUW = {
+            "id" = "ZhgZJFUW";
+            "file" = "sound-physics-remastered-forge-1.21.11-1.5.5.jar";
+            "hash" = "sha512-shv4496unL6xVDnaefXUccUJWlu7v3A12FNk0criHROo1J2kSwXUnYjq7I6Xp6QXw68jFfkds91N7NSaVwoTyw==";
+        };
+        _VgzGaPeX = {
+            "id" = "VgzGaPeX";
+            "file" = "sound-physics-remastered-neoforge-1.21.11-1.5.5.jar";
+            "hash" = "sha512-5nZQIK/B6xdkEWvz500mq7ioLsz22pAX8pgQTpgJuh2t8PU2p977UARLDd8jKx7AxAY2oqbNxzaH+vRAMexTOQ==";
+        };
+        _T5AvaUFS = {
+            "id" = "T5AvaUFS";
+            "file" = "sound-physics-remastered-fabric-1.21.11-1.5.5.jar";
+            "hash" = "sha512-b4/uGNgMSgxceNdHAz1yEeWmBYW5clEZqASsA1VEh4SQji1hDFkRwOwnlG+wR4sJU3FrXqE/qamroD13BcF71A==";
+        };
+        _bsPvT8E8 = {
+            "id" = "bsPvT8E8";
+            "file" = "sound-physics-remastered-forge-1.5.5+26.1.2.jar";
+            "hash" = "sha512-BrnqOrCBO3jMAo3dGL8nTkGFDnpxlWk4/ywhgxCANCNU66KGCAw7qJVeMKnCW4mU6HV5b5T26lI7UvdOxAmJ4g==";
+        };
+        _VL6OJFup = {
+            "id" = "VL6OJFup";
+            "file" = "sound-physics-remastered-neoforge-1.5.5+26.1.2.jar";
+            "hash" = "sha512-zdnC7pUd8dKB9IlfaZQwmrJLFqDENXV3IhXn4SE6nLEsUWxcP8BlK5v/beISqbzpicwDRwi04cEZ5DyC7vAzIA==";
+        };
+        _jfWQXfxZ = {
+            "id" = "jfWQXfxZ";
+            "file" = "sound-physics-remastered-fabric-1.5.5+26.1.2.jar";
+            "hash" = "sha512-QrUYm0Zw68EgYMxr6LwEQ04f9kSU+pZlm714xrlsBr+Kx2px1cfCEAoo2EUSy82lXt54290tUjshklHjPfR8Mw==";
+        };
+        _fJo2wJdl = {
+            "id" = "fJo2wJdl";
+            "file" = "sound-physics-remastered-forge-1.5.5+26.2.jar";
+            "hash" = "sha512-0M3VoDcdaXc/DgBiCQfDo1J+V/oP5P9SO8DQ9wnsxHwTFAfGSQnBHGE8iGCLyrJunIxQIklCWYuQEQAZBShiLg==";
+        };
+        _HvD2oe6E = {
+            "id" = "HvD2oe6E";
+            "file" = "sound-physics-remastered-neoforge-1.5.5+26.2.jar";
+            "hash" = "sha512-QemZMHfiLEQht1b1/apQCOwgTXBDID20MldMCIIim2se/O/XarKZNBZ8063lvV1pDMKuUUHcgB7IJDhlGNt4IA==";
+        };
+        _WTtmC9hQ = {
+            "id" = "WTtmC9hQ";
+            "file" = "sound-physics-remastered-fabric-1.5.5+26.2.jar";
+            "hash" = "sha512-8zI0GeBzk6uISAIOIcJOcR8t5ymicV1YauPBLdCL02Czljb4UHD1uXFt1jox5p1SIc84PdIl7wV1WxOZ3tvWEg==";
+        };
+        _gQiAWqxy = {
+            "id" = "gQiAWqxy";
+            "file" = "sound-physics-remastered-forge-1.5.5+26.3.jar";
+            "hash" = "sha512-gAAM36oeFkBBPrc/qTaOCCCc56N3igRd+czSTu5JiVTvG4d3qK3DrymgWb9mLPXhGfyI+LsdP8YwHuap7+99vQ==";
+        };
+        _onKUJOuc = {
+            "id" = "onKUJOuc";
+            "file" = "sound-physics-remastered-neoforge-1.5.5+26.3.jar";
+            "hash" = "sha512-KpfEW7C4Yhh2hNEyAQwv2OmHrzKpdHPDGPEaAXrWMFq5rKMSJHQ7nNZxU4mI2ZMdw1IJNnjG095TXAGCjQmblg==";
+        };
+        _JETFdFk8 = {
+            "id" = "JETFdFk8";
+            "file" = "sound-physics-remastered-fabric-1.5.5+26.3.jar";
+            "hash" = "sha512-/D70NOdCIWuPe9a6ad6D2YLj16dJQXby3Zbmfq9wXBu4OfHXddXkINOeCB4KXE1dSIe7ztKWax4fTIo5ZJCGHg==";
+        };
     in {
         "tbyD9fqo" = _tbyD9fqo;
         "CK4lQQ9O" = _CK4lQQ9O;
@@ -1910,6 +1985,21 @@ let
         "Gvl5QwVe" = _Gvl5QwVe;
         "LRqF5jrg" = _LRqF5jrg;
         "29UOgzLw" = _29UOgzLw;
+        "7ksElC5e" = _7ksElC5e;
+        "FzWntP3D" = _FzWntP3D;
+        "6O6AtcYQ" = _6O6AtcYQ;
+        "ZhgZJFUW" = _ZhgZJFUW;
+        "VgzGaPeX" = _VgzGaPeX;
+        "T5AvaUFS" = _T5AvaUFS;
+        "bsPvT8E8" = _bsPvT8E8;
+        "VL6OJFup" = _VL6OJFup;
+        "jfWQXfxZ" = _jfWQXfxZ;
+        "fJo2wJdl" = _fJo2wJdl;
+        "HvD2oe6E" = _HvD2oe6E;
+        "WTtmC9hQ" = _WTtmC9hQ;
+        "gQiAWqxy" = _gQiAWqxy;
+        "onKUJOuc" = _onKUJOuc;
+        "JETFdFk8" = _JETFdFk8;
         "forge-1.19" = _74oofD7s;
         "forge-1.19.1" = _ZQ358klw;
         "forge-1.19.2" = _cT0aLJ8N;
@@ -1920,8 +2010,8 @@ let
         "forge-1.20.2" = _i9vcidyG;
         "forge-1.20.4" = _mKQcogVn;
         "forge-1.20.6" = _MgbZRiG5;
-        "forge-1.21" = _g7QjtGGU;
-        "forge-1.21.1" = _g7QjtGGU;
+        "forge-1.21" = _7ksElC5e;
+        "forge-1.21.1" = _7ksElC5e;
         "forge-1.21.3" = _c0jIG24R;
         "forge-1.21.4" = _Hd5cV8ki;
         "forge-1.21.5" = _v0gtGOMN;
@@ -1930,12 +2020,12 @@ let
         "forge-1.21.8" = _4V9NXSUN;
         "forge-1.21.9" = _QoPZf0xy;
         "forge-1.21.10" = _Zevu9NLr;
-        "forge-1.21.11" = _jUtNitfw;
-        "forge-26.1" = _CV5Kt82p;
-        "forge-26.1.1" = _CV5Kt82p;
-        "forge-26.1.2" = _CV5Kt82p;
-        "forge-26.2" = _nG0fQELi;
-        "forge-26.3" = _Gvl5QwVe;
+        "forge-1.21.11" = _ZhgZJFUW;
+        "forge-26.1" = _bsPvT8E8;
+        "forge-26.1.1" = _bsPvT8E8;
+        "forge-26.1.2" = _bsPvT8E8;
+        "forge-26.2" = _fJo2wJdl;
+        "forge-26.3" = _gQiAWqxy;
         "fabric-1.19" = _34AzinYF;
         "fabric-1.19.1" = _8DVONifo;
         "fabric-1.19.2" = _D7fOLtmp;
@@ -1947,8 +2037,8 @@ let
         "fabric-1.20.4" = _Yh3XWCNn;
         "fabric-1.20.5" = _LlnzkNS9;
         "fabric-1.20.6" = _s5PSGIl7;
-        "fabric-1.21" = _BYhL3BDk;
-        "fabric-1.21.1" = _BYhL3BDk;
+        "fabric-1.21" = _6O6AtcYQ;
+        "fabric-1.21.1" = _6O6AtcYQ;
         "fabric-1.21.3" = _HQmzjJ3p;
         "fabric-1.21.4" = _6mKaWW6b;
         "fabric-1.21.5" = _VvbAHIWf;
@@ -1957,12 +2047,12 @@ let
         "fabric-1.21.8" = _gUaL8lMJ;
         "fabric-1.21.9" = _dkg8dQOa;
         "fabric-1.21.10" = _pDo1ElL2;
-        "fabric-1.21.11" = _61lf1wKt;
-        "fabric-26.1" = _Acwz0QbP;
-        "fabric-26.1.1" = _Acwz0QbP;
-        "fabric-26.1.2" = _Acwz0QbP;
-        "fabric-26.2" = _spaXzTE9;
-        "fabric-26.3" = _29UOgzLw;
+        "fabric-1.21.11" = _T5AvaUFS;
+        "fabric-26.1" = _jfWQXfxZ;
+        "fabric-26.1.1" = _jfWQXfxZ;
+        "fabric-26.1.2" = _jfWQXfxZ;
+        "fabric-26.2" = _WTtmC9hQ;
+        "fabric-26.3" = _JETFdFk8;
         "neoforge-1.20.1" = _sSV5WT7s;
         "neoforge-1.19.2" = _JPBZW9Vf;
         "neoforge-1.19.4" = _bKhTczPg;
@@ -1970,8 +2060,8 @@ let
         "neoforge-1.20.4" = _eQg3x7U0;
         "neoforge-1.20.5" = _GZpOvsk2;
         "neoforge-1.20.6" = _BwDWoRgh;
-        "neoforge-1.21" = _85fA7L1W;
-        "neoforge-1.21.1" = _85fA7L1W;
+        "neoforge-1.21" = _FzWntP3D;
+        "neoforge-1.21.1" = _FzWntP3D;
         "neoforge-1.21.3" = _VBcz7r0j;
         "neoforge-1.21.4" = _thfTQpK3;
         "neoforge-1.21.5" = _Zec2D7gq;
@@ -1980,12 +2070,12 @@ let
         "neoforge-1.21.8" = _yOC9aHax;
         "neoforge-1.21.9" = _PVce87mn;
         "neoforge-1.21.10" = _BTy2x7RS;
-        "neoforge-1.21.11" = _U2JVjlTA;
-        "neoforge-26.1" = _bi1FjWU6;
-        "neoforge-26.1.1" = _bi1FjWU6;
-        "neoforge-26.1.2" = _bi1FjWU6;
-        "neoforge-26.2" = _CA1gc9mX;
-        "neoforge-26.3" = _LRqF5jrg;
+        "neoforge-1.21.11" = _VgzGaPeX;
+        "neoforge-26.1" = _VL6OJFup;
+        "neoforge-26.1.1" = _VL6OJFup;
+        "neoforge-26.1.2" = _VL6OJFup;
+        "neoforge-26.2" = _HvD2oe6E;
+        "neoforge-26.3" = _onKUJOuc;
         "quilt-1.20.1" = _sCsWXt85;
         "quilt-1.19.2" = _D7fOLtmp;
         "quilt-1.19.4" = _I2nXZGRy;
@@ -1993,8 +2083,8 @@ let
         "quilt-1.20.4" = _Yh3XWCNn;
         "quilt-1.20.5" = _LlnzkNS9;
         "quilt-1.20.6" = _s5PSGIl7;
-        "quilt-1.21" = _BYhL3BDk;
-        "quilt-1.21.1" = _BYhL3BDk;
+        "quilt-1.21" = _6O6AtcYQ;
+        "quilt-1.21.1" = _6O6AtcYQ;
         "quilt-1.21.3" = _HQmzjJ3p;
         "quilt-1.21.4" = _6mKaWW6b;
         "quilt-1.21.5" = _VvbAHIWf;
@@ -2003,12 +2093,12 @@ let
         "quilt-1.21.8" = _gUaL8lMJ;
         "quilt-1.21.9" = _dkg8dQOa;
         "quilt-1.21.10" = _pDo1ElL2;
-        "quilt-1.21.11" = _61lf1wKt;
-        "quilt-26.1" = _Acwz0QbP;
-        "quilt-26.1.1" = _Acwz0QbP;
-        "quilt-26.1.2" = _Acwz0QbP;
-        "quilt-26.2" = _spaXzTE9;
-        "quilt-26.3" = _29UOgzLw;
+        "quilt-1.21.11" = _T5AvaUFS;
+        "quilt-26.1" = _jfWQXfxZ;
+        "quilt-26.1.1" = _jfWQXfxZ;
+        "quilt-26.1.2" = _jfWQXfxZ;
+        "quilt-26.2" = _WTtmC9hQ;
+        "quilt-26.3" = _JETFdFk8;
         "pkg-forge-1.19-1.0.6" = _tbyD9fqo;
         "pkg-fabric-1.19-1.0.6" = _CK4lQQ9O;
         "pkg-forge-1.19-1.0.7" = _x9IWXNJ1;
@@ -2325,7 +2415,22 @@ let
         "pkg-forge-1.5.4+26.3" = _Gvl5QwVe;
         "pkg-neoforge-1.5.4+26.3" = _LRqF5jrg;
         "pkg-fabric-1.5.4+26.3" = _29UOgzLw;
-        "default" = _29UOgzLw;
+        "pkg-forge-1.21.1-1.5.5" = _7ksElC5e;
+        "pkg-neoforge-1.21.1-1.5.5" = _FzWntP3D;
+        "pkg-fabric-1.21.1-1.5.5" = _6O6AtcYQ;
+        "pkg-forge-1.21.11-1.5.5" = _ZhgZJFUW;
+        "pkg-neoforge-1.21.11-1.5.5" = _VgzGaPeX;
+        "pkg-fabric-1.21.11-1.5.5" = _T5AvaUFS;
+        "pkg-forge-1.5.5+26.1.2" = _bsPvT8E8;
+        "pkg-neoforge-1.5.5+26.1.2" = _VL6OJFup;
+        "pkg-fabric-1.5.5+26.1.2" = _jfWQXfxZ;
+        "pkg-forge-1.5.5+26.2" = _fJo2wJdl;
+        "pkg-neoforge-1.5.5+26.2" = _HvD2oe6E;
+        "pkg-fabric-1.5.5+26.2" = _WTtmC9hQ;
+        "pkg-forge-1.5.5+26.3" = _gQiAWqxy;
+        "pkg-neoforge-1.5.5+26.3" = _onKUJOuc;
+        "pkg-fabric-1.5.5+26.3" = _JETFdFk8;
+        "default" = _JETFdFk8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sound-physics-remastered";

@@ -836,6 +836,16 @@ let
             "file" = "farmingforblockheads-neoforge-26.1.2-26.1.2.6.jar";
             "hash" = "sha512-alAXyu+yQW7UyfA+YK6re/ukPXa3/gS0FtyIO2WiHNcpcMKcPNPw9oLvXLHtR9mhuD0zgrz6aTNHMCwnQnzWhw==";
         };
+        _EsEPJvkx = {
+            "id" = "EsEPJvkx";
+            "file" = "farmingforblockheads-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-W4XXFRGnYdIfNY9L1DuSVzgrBNdEoSnaZvJ/z6kRlA7dvf5gtKGrGadIR04W+xpHvWLKaV5h5utVxaKP7alHxg==";
+        };
+        _I3gMYwFK = {
+            "id" = "I3gMYwFK";
+            "file" = "farmingforblockheads-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-ybqVdxYgCUee05Yy0h5D2o5F3jzgrFF/2KMVeQ3cwmoVhE+HeYkrJvYF3kydq6RnSYxLjNYekbAwVSvEq+tncA==";
+        };
     in {
         "f4qrw19n" = _f4qrw19n;
         "IlBz0DWz" = _IlBz0DWz;
@@ -1004,6 +1014,8 @@ let
         "qiSkwHHx" = _qiSkwHHx;
         "5GOBem5e" = _5GOBem5e;
         "z2dkjAZx" = _z2dkjAZx;
+        "EsEPJvkx" = _EsEPJvkx;
+        "I3gMYwFK" = _I3gMYwFK;
         "fabric-1.19" = _iMKkndt7;
         "fabric-1.19.1" = _iMKkndt7;
         "fabric-1.19.2" = _iMKkndt7;
@@ -1034,6 +1046,7 @@ let
         "fabric-26.1.2" = _5GOBem5e;
         "fabric-26.2" = _avquMruC;
         "fabric-26.3" = _7kObLd0R;
+        "fabric-26.4" = _I3gMYwFK;
         "forge-1.19" = _R6kcqg01;
         "forge-1.19.1" = _R6kcqg01;
         "forge-1.19.2" = _R6kcqg01;
@@ -1076,6 +1089,7 @@ let
         "neoforge-26.1.2" = _z2dkjAZx;
         "neoforge-26.2" = _HC4HYheN;
         "neoforge-26.3" = _qiSkwHHx;
+        "neoforge-26.4" = _EsEPJvkx;
         "pkg-11.0.0+fabric-1.19" = _f4qrw19n;
         "pkg-11.0.0+forge-1.19" = _IlBz0DWz;
         "pkg-11.0.1+fabric-1.19" = _u9Vn4YtQ;
@@ -1243,7 +1257,9 @@ let
         "pkg-26.3.0.2+neoforge-26.3" = _qiSkwHHx;
         "pkg-26.1.2.6+fabric-26.1.2" = _5GOBem5e;
         "pkg-26.1.2.6+neoforge-26.1.2" = _z2dkjAZx;
-        "default" = _z2dkjAZx;
+        "pkg-26.4.0.1+neoforge-26.4" = _EsEPJvkx;
+        "pkg-26.4.0.1+fabric-26.4" = _I3gMYwFK;
+        "default" = _I3gMYwFK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "farming-for-blockheads";

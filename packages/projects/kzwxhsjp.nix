@@ -221,6 +221,11 @@ let
             "file" = "AccurateBlockPlacement-Reborn-1.4.8+mc-26.3.jar";
             "hash" = "sha512-7kJxpGa9z6IlQbKPuC21gb/0wgwulB6VFxggeilssj2wPe/rpwAtRDF2Vs7G+Cfzgq4r9UCUC2s4+GKKv+LjRQ==";
         };
+        _wwJBKQ1d = {
+            "id" = "wwJBKQ1d";
+            "file" = "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar";
+            "hash" = "sha512-TnmQFGpaIx3gf6efcy3TqyCTzkbqzXkUAsBRw3OJEB5+yJvmKGdovx/2ISNT/sMgwnfIhgHQ3j25ym7B4E5fYw==";
+        };
     in {
         "iSmJRMh0" = _iSmJRMh0;
         "Jthlq5FP" = _Jthlq5FP;
@@ -266,6 +271,7 @@ let
         "L1pWce0K" = _L1pWce0K;
         "GfWrpgzB" = _GfWrpgzB;
         "bQR5qyoO" = _bQR5qyoO;
+        "wwJBKQ1d" = _wwJBKQ1d;
         "fabric-1.19" = _dHimNl5m;
         "fabric-1.19.1" = _dHimNl5m;
         "fabric-1.19.2" = _dHimNl5m;
@@ -295,7 +301,8 @@ let
         "fabric-26.1.1" = _GfWrpgzB;
         "fabric-26.1.2" = _GfWrpgzB;
         "fabric-26.2" = _GfWrpgzB;
-        "fabric-26.3" = _bQR5qyoO;
+        "fabric-26.3" = _wwJBKQ1d;
+        "fabric-26.4" = _wwJBKQ1d;
         "pkg-1.0.17" = _iSmJRMh0;
         "pkg-1.2" = _Jthlq5FP;
         "pkg-1.2.1" = _dHimNl5m;
@@ -324,7 +331,8 @@ let
         "pkg-1.4.6" = _Q49F9gpI;
         "pkg-1.4.7" = _fofTJCem;
         "pkg-1.4.8" = _bQR5qyoO;
-        "default" = _bQR5qyoO;
+        "pkg-1.4.9" = _wwJBKQ1d;
+        "default" = _wwJBKQ1d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "accurate-block-placement-reborn";

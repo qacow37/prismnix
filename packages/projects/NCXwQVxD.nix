@@ -41,6 +41,36 @@ let
             "file" = "starcatcher_delight-3.2.1-FORGE-1.20.1.jar";
             "hash" = "sha512-G5PPM4y2gNSnR8OCaNeL11L5rdHpTWB82wo2RMtk3WIikUM4bLAijIqRlFPkBwfvCXffBs/E8IY409gHPEY9OA==";
         };
+        _gnjaryDr = {
+            "id" = "gnjaryDr";
+            "file" = "starcatcher_delight-4.0-NEOFORGE-26.3.jar";
+            "hash" = "sha512-e5JyekVw2/QlHyJyuXMxJB26lvdQ9U73VoNTvZPRNApotwMTnUMW/uVAkQDHIsDlkUvWZ3nMNnw1p8bHM7TK+g==";
+        };
+        _rdkScnuY = {
+            "id" = "rdkScnuY";
+            "file" = "starcatcher_delight-4.0-NEOFORGE-26.2.jar";
+            "hash" = "sha512-tLWwNpKecMs9WrZcyiDFkccxXZjzP+TY1r1m+3rBgNJHGfAOpZa9YD9b3oa+8fCZsmSMiSui09cdDeWgGF1BUA==";
+        };
+        _kzQuEWeN = {
+            "id" = "kzQuEWeN";
+            "file" = "starcatcher_delight-4.0-NEOFORGE-26.1.2.jar";
+            "hash" = "sha512-SGKainirlp4RAULosmnMQYtBPIlmTFyTGNwE1hMy1wwRkR4sIFYH4oil1KQWqlqk8H9VAXt8h+ZItOq4D2iGZA==";
+        };
+        _OZ6csWct = {
+            "id" = "OZ6csWct";
+            "file" = "starcatcher_delight-4.0-NEOFORGE-1.21.1.jar";
+            "hash" = "sha512-nhtxAPuh+sfs0LQcwAV47z1KsiqP6zOcXLmpTvKwlDmY7gNELQNyDsSfeq0sSkifHpr/yCforSLxwWGJ3M5rEA==";
+        };
+        _9JEAOiD6 = {
+            "id" = "9JEAOiD6";
+            "file" = "starcatcher_delight-4.0-FORGE-1.20.1.jar";
+            "hash" = "sha512-lEPwcsCfe/ybTYrNiIc5N+9ZfQTmTfyseE/S5xD7YtQctjDXUa4hvjPhHu6PdwySF8gbtZMlDkaICsF+J2DI9w==";
+        };
+        _hqDiabRQ = {
+            "id" = "hqDiabRQ";
+            "file" = "starcatcher_delight-4.1-FORGE-1.20.1.jar";
+            "hash" = "sha512-JEaxOVpmnO4QKJyzxgqJQLzJoy/mG31fOWMypna2t/OuNl37vfbwBqexEkog6OJFQ3pFa8s/pDZBaPIXtTTovg==";
+        };
     in {
         "6WZlE9V5" = _6WZlE9V5;
         "5YrVcqCB" = _5YrVcqCB;
@@ -50,8 +80,17 @@ let
         "xPr0G0XR" = _xPr0G0XR;
         "gCPc5sE6" = _gCPc5sE6;
         "6CDHvPQk" = _6CDHvPQk;
-        "neoforge-1.21.1" = _xPr0G0XR;
-        "forge-1.20.1" = _6CDHvPQk;
+        "gnjaryDr" = _gnjaryDr;
+        "rdkScnuY" = _rdkScnuY;
+        "kzQuEWeN" = _kzQuEWeN;
+        "OZ6csWct" = _OZ6csWct;
+        "9JEAOiD6" = _9JEAOiD6;
+        "hqDiabRQ" = _hqDiabRQ;
+        "neoforge-1.21.1" = _OZ6csWct;
+        "neoforge-26.3" = _gnjaryDr;
+        "neoforge-26.2" = _rdkScnuY;
+        "neoforge-26.1.2" = _kzQuEWeN;
+        "forge-1.20.1" = _hqDiabRQ;
         "pkg-0.1-ALPHA-NEOFORGE-1.21.1" = _6WZlE9V5;
         "pkg-0.2-ALPHA-NEOFORGE-1.21.1" = _5YrVcqCB;
         "pkg-3.0-NEOFORGE-1.21.1" = _t8uAm8E2;
@@ -59,7 +98,13 @@ let
         "pkg-3.1-FORGE-1.20.1" = _gCPc5sE6;
         "pkg-3.2-NEOFORGE-1.21.1" = _xPr0G0XR;
         "pkg-3.2.1-FORGE-1.20.1" = _6CDHvPQk;
-        "default" = _6CDHvPQk;
+        "pkg-4.0-NEOFORGE-26.3" = _gnjaryDr;
+        "pkg-4.0-NEOFORGE-26.2" = _rdkScnuY;
+        "pkg-4.0-NEOFORGE-26.1.2" = _kzQuEWeN;
+        "pkg-4.0-NEOFORGE-1.21.1" = _OZ6csWct;
+        "pkg-4.0-FORGE-1.20.1" = _9JEAOiD6;
+        "pkg-4.1-FORGE-1.20.1" = _hqDiabRQ;
+        "default" = _hqDiabRQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "starcatchers-delight";

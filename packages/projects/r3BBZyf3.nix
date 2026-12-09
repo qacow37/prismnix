@@ -941,6 +941,11 @@ let
             "file" = "CrazyCrates-26.1.2-37430a3.jar";
             "hash" = "sha512-e3LOKSPaU+sme48IXXsHFYAvK4s9nZBHnxGeYEG5FE8voM9NeBwgfO6NkfnFGbi0a2pozR9hVDXxvuyqO6swzA==";
         };
+        _d4BGNlC2 = {
+            "id" = "d4BGNlC2";
+            "file" = "CrazyCrates-26.1.2-e78bd6c.jar";
+            "hash" = "sha512-/OzLpqvM/ZTOY/0KO0zUuERO31cPAuGL78O7aT9yoBf7NPtko3KhWJg26OXNdwk8wwS5WP0V1ar/mHW+vl7qKg==";
+        };
     in {
         "o2SBLNdi" = _o2SBLNdi;
         "LvvjPICj" = _LvvjPICj;
@@ -1130,6 +1135,7 @@ let
         "3WRPQ9XU" = _3WRPQ9XU;
         "323rU3li" = _323rU3li;
         "9euulLKc" = _9euulLKc;
+        "d4BGNlC2" = _d4BGNlC2;
         "paper-1.19.4" = _o2SBLNdi;
         "paper-1.8.8" = _LvvjPICj;
         "paper-1.12.2" = _LvvjPICj;
@@ -1150,9 +1156,9 @@ let
         "paper-1.21.11" = _ua0RfxnL;
         "paper-26.1" = _ua0RfxnL;
         "paper-26.1.1" = _ua0RfxnL;
-        "paper-26.1.2" = _9euulLKc;
-        "paper-26.2" = _9euulLKc;
-        "paper-26.3" = _323rU3li;
+        "paper-26.1.2" = _d4BGNlC2;
+        "paper-26.2" = _d4BGNlC2;
+        "paper-26.3" = _d4BGNlC2;
         "purpur-1.19.4" = _o2SBLNdi;
         "purpur-1.20.1" = _61LdIpXv;
         "purpur-1.20.2" = _IKDMMjgz;
@@ -1170,9 +1176,9 @@ let
         "purpur-1.21.11" = _ua0RfxnL;
         "purpur-26.1" = _ua0RfxnL;
         "purpur-26.1.1" = _ua0RfxnL;
-        "purpur-26.1.2" = _9euulLKc;
-        "purpur-26.2" = _9euulLKc;
-        "purpur-26.3" = _323rU3li;
+        "purpur-26.1.2" = _d4BGNlC2;
+        "purpur-26.2" = _d4BGNlC2;
+        "purpur-26.3" = _d4BGNlC2;
         "spigot-1.8.8" = _LvvjPICj;
         "spigot-1.12.2" = _LvvjPICj;
         "spigot-1.16.5" = _LvvjPICj;
@@ -1190,9 +1196,9 @@ let
         "folia-1.21.11" = _ua0RfxnL;
         "folia-26.1" = _ua0RfxnL;
         "folia-26.1.1" = _ua0RfxnL;
-        "folia-26.1.2" = _9euulLKc;
-        "folia-26.2" = _9euulLKc;
-        "folia-26.3" = _323rU3li;
+        "folia-26.1.2" = _d4BGNlC2;
+        "folia-26.2" = _d4BGNlC2;
+        "folia-26.3" = _d4BGNlC2;
         "pkg-1.11.13" = _o2SBLNdi;
         "pkg-1.10.2.2" = _LvvjPICj;
         "pkg-1.12" = _uENjXFu3;
@@ -1381,7 +1387,8 @@ let
         "pkg-26.1.2-dec04a3" = _3WRPQ9XU;
         "pkg-26.1.2-23a5243" = _323rU3li;
         "pkg-26.1.2-37430a3" = _9euulLKc;
-        "default" = _9euulLKc;
+        "pkg-26.1.2-e78bd6c" = _d4BGNlC2;
+        "default" = _d4BGNlC2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crazycrates";

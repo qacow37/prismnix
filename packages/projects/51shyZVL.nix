@@ -946,6 +946,16 @@ let
             "file" = "moreculling-fabric-26.2-1.8.4.jar";
             "hash" = "sha512-pJaQg312qOXOcV5y8BH2QoUDVToVHNX6qVHsNWO7pfrSG0RcE058+WWxJwfKk2Q5yPdgEXZMZ728TAnGbmwG0Q==";
         };
+        _IBUZ2zQs = {
+            "id" = "IBUZ2zQs";
+            "file" = "moreculling-neoforge-26.4-1.10.0-beta.1.jar";
+            "hash" = "sha512-G7G+zWmCO7a9x5tOiaVYOD0+qqS0QTpsE/I+vUmMZ2Tr6u10xvQKlANZ9uRwJY7+fQ5CCMP2gnJP3MOD9uCggQ==";
+        };
+        _cBIRPdu5 = {
+            "id" = "cBIRPdu5";
+            "file" = "moreculling-fabric-26.4-1.10.0-beta.1.jar";
+            "hash" = "sha512-JPsOsls/ujwRFekOA8LLMkeTUDhUMxrlxM3IZ0UZHT1xItdYXJy+L8c20RSxq/yQkBd1S4UgjdfkQW/60+ZVfA==";
+        };
     in {
         "bey0UTtY" = _bey0UTtY;
         "kyoVWOaa" = _kyoVWOaa;
@@ -1136,6 +1146,8 @@ let
         "9YFOUmqW" = _9YFOUmqW;
         "5puoYTHK" = _5puoYTHK;
         "raGdCS1A" = _raGdCS1A;
+        "IBUZ2zQs" = _IBUZ2zQs;
+        "cBIRPdu5" = _cBIRPdu5;
         "fabric-1.18" = _kyoVWOaa;
         "fabric-1.18.1" = _kyoVWOaa;
         "fabric-1.18.2" = _d2OS47y6;
@@ -1200,6 +1212,7 @@ let
         "fabric-26.1.2" = _hS47fcKO;
         "fabric-26.2" = _raGdCS1A;
         "fabric-26.3" = _loquqFkT;
+        "fabric-26.4" = _cBIRPdu5;
         "quilt-1.19" = _dMVy7Ytv;
         "quilt-1.18.2" = _d2OS47y6;
         "quilt-1.19.1" = _5hjaMcPN;
@@ -1230,6 +1243,7 @@ let
         "quilt-26.1.2" = _hS47fcKO;
         "quilt-26.2" = _raGdCS1A;
         "quilt-26.3" = _loquqFkT;
+        "quilt-26.4" = _cBIRPdu5;
         "neoforge-1.21.1" = _ucyxnpWe;
         "neoforge-1.21" = _ucyxnpWe;
         "neoforge-1.21.2" = _3cvtb5VL;
@@ -1247,6 +1261,7 @@ let
         "neoforge-26.1.2" = _r6dLgc9r;
         "neoforge-26.2" = _5puoYTHK;
         "neoforge-26.3" = _CrZ3fy5A;
+        "neoforge-26.4" = _IBUZ2zQs;
         "pkg-0.1.0" = _bey0UTtY;
         "pkg-v0.1.2" = _kyoVWOaa;
         "pkg-v0.1.3" = _rk6iCKkw;
@@ -1373,7 +1388,8 @@ let
         "pkg-1.9.2" = _loquqFkT;
         "pkg-1.8.3" = _9YFOUmqW;
         "pkg-1.8.4" = _raGdCS1A;
-        "default" = _raGdCS1A;
+        "pkg-1.10.0-beta.1" = _cBIRPdu5;
+        "default" = _cBIRPdu5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moreculling";

@@ -451,6 +451,31 @@ let
             "file" = "earthmc-map-addon-26.3-1.4.13.jar";
             "hash" = "sha512-SEHkiyOVM+VCr+IdGl9JETuf053EgXUJVfmevi9VR/yNG6IC9bxk2OW7S6JZXg1594znBttxSHQLSTUVOeMBcg==";
         };
+        _zuXWxrQt = {
+            "id" = "zuXWxrQt";
+            "file" = "earthmc-map-addon-1.21.11-1.4.14.jar";
+            "hash" = "sha512-I+4uDs8lXMc3a/M70Iwp6egqilfH5nTS0zeCqDIhji3SQNPzez7QeMYBdoviw/jsriydPUmk/Mr69HkxLqUSQg==";
+        };
+        _YXdygN7T = {
+            "id" = "YXdygN7T";
+            "file" = "earthmc-map-addon-26.1.2-1.4.14.jar";
+            "hash" = "sha512-hseArNc26kkRdryMMoEC9fmfoBZSw8d425nxYoe9Wusg2PzaFJW6yy1QN5PExDznHsSMDQ6IHMhcMg8evhZfYQ==";
+        };
+        _f3VxPkKJ = {
+            "id" = "f3VxPkKJ";
+            "file" = "earthmc-map-addon-26.2-1.4.14.jar";
+            "hash" = "sha512-JalnaDv4qmNwkI/zs25IkcJXh8hPnU3dXyodTkRNi54O+FLNpy3lU/00Y//70CXeJSIZUlwvt+uNQNwWD8GkiA==";
+        };
+        _tOgDGvnZ = {
+            "id" = "tOgDGvnZ";
+            "file" = "earthmc-map-addon-26.3-1.4.14.jar";
+            "hash" = "sha512-jv8kuJklA/iDtYfu6EN59N+Sft2qLulKUy9WuBiGXK4zP/uH0NOd4e2XOGkHkp3gak3cBIdHmneCe8jQi5GyvQ==";
+        };
+        _YUPSPI6t = {
+            "id" = "YUPSPI6t";
+            "file" = "earthmc-map-addon-26.4-1.4.14.jar";
+            "hash" = "sha512-pPqWjnlsOjtSEIkWlKIFb1jvcjjwD6rX3zuB61opTJrCMN2qqhHimgH7Q2P2vfEei4skfQ9HhMOTLqP14Occ7Q==";
+        };
     in {
         "VDurqxBr" = _VDurqxBr;
         "RrH6gn7t" = _RrH6gn7t;
@@ -542,12 +567,18 @@ let
         "zoRM8Eln" = _zoRM8Eln;
         "mboT0aXS" = _mboT0aXS;
         "U4Vk9XFE" = _U4Vk9XFE;
-        "fabric-1.21.11" = _4jVQcATV;
+        "zuXWxrQt" = _zuXWxrQt;
+        "YXdygN7T" = _YXdygN7T;
+        "f3VxPkKJ" = _f3VxPkKJ;
+        "tOgDGvnZ" = _tOgDGvnZ;
+        "YUPSPI6t" = _YUPSPI6t;
+        "fabric-1.21.11" = _zuXWxrQt;
         "fabric-26.1" = _o2b3CcCr;
-        "fabric-26.1.1" = _zoRM8Eln;
-        "fabric-26.1.2" = _zoRM8Eln;
-        "fabric-26.2" = _mboT0aXS;
-        "fabric-26.3" = _U4Vk9XFE;
+        "fabric-26.1.1" = _YXdygN7T;
+        "fabric-26.1.2" = _YXdygN7T;
+        "fabric-26.2" = _f3VxPkKJ;
+        "fabric-26.3" = _tOgDGvnZ;
+        "fabric-26.4" = _YUPSPI6t;
         "pkg-1.0.0-1.21.11" = _VDurqxBr;
         "pkg-1.0.1-1.21.11" = _RrH6gn7t;
         "pkg-1.1.0-1.21.11" = _TbgLrAVe;
@@ -638,7 +669,12 @@ let
         "pkg-1.4.13-26.1.x" = _zoRM8Eln;
         "pkg-1.4.13-26.2" = _mboT0aXS;
         "pkg-1.4.13-26.3" = _U4Vk9XFE;
-        "default" = _U4Vk9XFE;
+        "pkg-1.4.14" = _zuXWxrQt;
+        "pkg-1.4.14-26.1.x" = _YXdygN7T;
+        "pkg-1.4.14-26.2" = _f3VxPkKJ;
+        "pkg-1.4.14-26.3" = _tOgDGvnZ;
+        "pkg-1.4.14-26.4" = _YUPSPI6t;
+        "default" = _YUPSPI6t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "emcmap-addon";

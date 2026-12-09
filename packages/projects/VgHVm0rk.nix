@@ -91,6 +91,51 @@ let
             "file" = "desert_survival_house-1.3.0-fabric-1.21.11.jar";
             "hash" = "sha512-5qGr2+BYNaBB41cuPCiwKnYolishj3P+L/25mlJGltA6VHXMYMc6bs1+GEzFhhctFxT4ODnlg6JxDjI65neeYw==";
         };
+        _2R1YfKBo = {
+            "id" = "2R1YfKBo";
+            "file" = "desert_survival_house-1.3.0-fabric-1.20.1.jar";
+            "hash" = "sha512-5p4HHrnAeFR3NngM99szHJ60ohQBfs97RlwvH1prtw+oi0rcIo5jWRrOKYuHIb9V8zQXqIHqihBdhR8qpnpkBg==";
+        };
+        _UuXNvTD4 = {
+            "id" = "UuXNvTD4";
+            "file" = "desert_survival_house-1.3.0-fabric-1.21.1.jar";
+            "hash" = "sha512-Wqvh5iYHylt2bRCmcvGmf7BuVW87U9oYI+hwUWX1Pz9asPzpg/yF9ElXDJGb9Xjwu1iJwI+pplPw7cvt0QJctQ==";
+        };
+        _WT9Q30RB = {
+            "id" = "WT9Q30RB";
+            "file" = "desert_survival_house-1.3.0-neoforge-1.21.11.jar";
+            "hash" = "sha512-wD3lpaZJeJA9Lzw2QlN01ahedNw1+BLs4E2v/DjNeFJnOkGVGMaR1fB90Q48CrYACBVyDGwVyoswDqMB1/MM6g==";
+        };
+        _F4jxqzO0 = {
+            "id" = "F4jxqzO0";
+            "file" = "desert_survival_house-1.3.0-fabric-26.1.2.jar";
+            "hash" = "sha512-JU05GC1v12RNzkMw5RBq26SxjxrnQZ6+kThJvl0t5FFK4znB2wWkVdnTKMA1p7/0cmZqAf1IIOkF2nC8ey62bA==";
+        };
+        _yB7WjfWw = {
+            "id" = "yB7WjfWw";
+            "file" = "desert_survival_house-1.3.0-neoforge-26.1.2.jar";
+            "hash" = "sha512-QiP03Bnn0oYgicr9OLVWiXo07zj0HGPBhgWx/x2Mnqif9Z595Bpo6680q67Tckjw5fJjid3VV2/ww+FJznrdqw==";
+        };
+        _ilecInbu = {
+            "id" = "ilecInbu";
+            "file" = "desert_survival_house-1.3.0-fabric-26.3.jar";
+            "hash" = "sha512-vgFvkX6sRvIywvZXkHeEhMsL8gWdJBZfY1qXBLLnWNyglySV5qVMMPRxuI4NlsfgPI4LSkEsQlHy1+qQEzgLrQ==";
+        };
+        _YP61m0jl = {
+            "id" = "YP61m0jl";
+            "file" = "desert_survival_house-1.3.0-neoforge-26.3.jar";
+            "hash" = "sha512-j4j7MAu5tEkY1MeDkOG/wFnEIIMWXz0ILpLwjgUOiwS+QZQY+aRLJQMcDD+6xt2HtOKiz8QJMYwtoRk+9JOfow==";
+        };
+        _eEmahJON = {
+            "id" = "eEmahJON";
+            "file" = "desert_survival_house-1.3.0-fabric-26.4.jar";
+            "hash" = "sha512-Icmrc2v49EKk1gf6BWpCIK8k9jYaYpRUbxqrIlm9UR3eJ1R21aBKW+BrfN6GhYUKR4R3cT4ElJyP8iLMQh2USQ==";
+        };
+        _SiUCXssO = {
+            "id" = "SiUCXssO";
+            "file" = "desert_survival_house-1.3.0-neoforge-26.4.jar";
+            "hash" = "sha512-66MJwmmibIoylusNfbH0yAT3PAcBZ+KALTKTzT14Sg2SPeoaZqV65BRaVeFNSpp6PSStBX96ec69LGA10pCFtA==";
+        };
     in {
         "7Mm0VGpz" = _7Mm0VGpz;
         "ljaLoQFw" = _ljaLoQFw;
@@ -110,23 +155,40 @@ let
         "GZWOV8xL" = _GZWOV8xL;
         "F72bHnNo" = _F72bHnNo;
         "6UWmEZya" = _6UWmEZya;
+        "2R1YfKBo" = _2R1YfKBo;
+        "UuXNvTD4" = _UuXNvTD4;
+        "WT9Q30RB" = _WT9Q30RB;
+        "F4jxqzO0" = _F4jxqzO0;
+        "yB7WjfWw" = _yB7WjfWw;
+        "ilecInbu" = _ilecInbu;
+        "YP61m0jl" = _YP61m0jl;
+        "eEmahJON" = _eEmahJON;
+        "SiUCXssO" = _SiUCXssO;
         "forge-1.19.2" = _O3Sfedk9;
         "forge-1.20.1" = _367kCafK;
         "forge-1.19.4" = _om81S1Cv;
         "fabric-1.19.2" = _hIeT78Q1;
-        "fabric-1.20.1" = _XiXWRHcQ;
+        "fabric-1.20.1" = _2R1YfKBo;
         "fabric-1.21.8" = _GZWOV8xL;
         "fabric-1.21.10" = _F72bHnNo;
         "fabric-1.21.11" = _6UWmEZya;
+        "fabric-1.21.1" = _UuXNvTD4;
+        "fabric-26.1.2" = _F4jxqzO0;
+        "fabric-26.3" = _ilecInbu;
+        "fabric-26.4" = _eEmahJON;
         "neoforge-1.20.4" = _iTTf5GRe;
         "neoforge-1.20.6" = _8ETnv5mt;
         "neoforge-1.21.1" = _CD2fL31X;
         "neoforge-1.21.4" = _cpBLjBxa;
         "neoforge-1.21.8" = _ZGnu56Hb;
+        "neoforge-1.21.11" = _WT9Q30RB;
+        "neoforge-26.1.2" = _yB7WjfWw;
+        "neoforge-26.3" = _YP61m0jl;
+        "neoforge-26.4" = _SiUCXssO;
         "pkg-1.1.0" = _7Mm0VGpz;
         "pkg-1.2.0" = _XiXWRHcQ;
-        "pkg-1.3.0" = _6UWmEZya;
-        "default" = _6UWmEZya;
+        "pkg-1.3.0" = _SiUCXssO;
+        "default" = _SiUCXssO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "desert-survival-house";

@@ -1056,6 +1056,26 @@ let
             "file" = "ExtremeSoundMuffler-4.06_Fabric-26.3.jar";
             "hash" = "sha512-TGA8BTTYiadzDYPIJArgquuxa9qB0Gl6KaemYWHpaE/rPnp7bGEfYpivKGdYBGZwn6fYH58d4JRGrOQ1Ma2t4g==";
         };
+        _Uuyanr4f = {
+            "id" = "Uuyanr4f";
+            "file" = "ExtremeSoundMuffler-4.06_NeoForge-1.21.1.jar";
+            "hash" = "sha512-HmI8F3dt4RkaEiNzaHG+mECrYBO8nX+5rzoU5kuBKFebvdSC8CiiQQn6axiwfBUHjLCUZvf3rLhZ8jtN33rNqA==";
+        };
+        _HRKgwMBD = {
+            "id" = "HRKgwMBD";
+            "file" = "ExtremeSoundMuffler-4.06_Fabric-1.21.1.jar";
+            "hash" = "sha512-5vey078XmqVvEFwWKQazpMWuAhiBwMdEQfivVUSQsQ8GxL6xgjIRoB6TZ7CMTqrhfwA5imIXZrhpTrf/A9dcug==";
+        };
+        _kAr7hMFX = {
+            "id" = "kAr7hMFX";
+            "file" = "ExtremeSoundMuffler-4.07_NeoForge-26.4.jar";
+            "hash" = "sha512-RE/hj8+va+NfVcGDD9awJbWkylnLECtA7a7yIw+hP1Sv6ZGdXKRASNQWJRE+ApGeUiYVRQr5brFBs4gDETQRkQ==";
+        };
+        _53zERWdN = {
+            "id" = "53zERWdN";
+            "file" = "ExtremeSoundMuffler-4.07_Fabric-26.4.jar";
+            "hash" = "sha512-SqqN8xYkhrsXeGgJIZxEvobJaq7bnSl88QM7mTN4O/AmsePy/PAdo2zXrqlWzXOrKgbkXMnBsdL9oP6tDSaPEw==";
+        };
     in {
         "U6evcL6T" = _U6evcL6T;
         "UQ5p8ttU" = _UQ5p8ttU;
@@ -1268,6 +1288,10 @@ let
         "u1npTTWI" = _u1npTTWI;
         "7PuvfGIc" = _7PuvfGIc;
         "i9a3Jk7q" = _i9a3Jk7q;
+        "Uuyanr4f" = _Uuyanr4f;
+        "HRKgwMBD" = _HRKgwMBD;
+        "kAr7hMFX" = _kAr7hMFX;
+        "53zERWdN" = _53zERWdN;
         "fabric-1.18" = _HZ8sss3f;
         "fabric-1.18.1" = _HZ8sss3f;
         "fabric-1.18.2" = _HZ8sss3f;
@@ -1282,7 +1306,7 @@ let
         "fabric-1.20.4" = _esNGM3j2;
         "fabric-1.20.6" = _FbSzvkmL;
         "fabric-1.21" = _bIs3bB8E;
-        "fabric-1.21.1" = _XTqPji8i;
+        "fabric-1.21.1" = _HRKgwMBD;
         "fabric-1.21.2" = _5TfoqsEu;
         "fabric-1.21.3" = _5TfoqsEu;
         "fabric-1.21.4" = _vjcACuzx;
@@ -1298,6 +1322,7 @@ let
         "fabric-26.1.2" = _otbBAIDN;
         "fabric-26.2" = _u1npTTWI;
         "fabric-26.3" = _i9a3Jk7q;
+        "fabric-26.4" = _53zERWdN;
         "forge-1.18" = _D2Pb8vRB;
         "forge-1.18.1" = _D2Pb8vRB;
         "forge-1.18.2" = _D2Pb8vRB;
@@ -1317,7 +1342,7 @@ let
         "neoforge-1.20.4" = _CeG1iywW;
         "neoforge-1.20.6" = _X9WPLy0U;
         "neoforge-1.21" = _adWxAOiS;
-        "neoforge-1.21.1" = _nUCCmquN;
+        "neoforge-1.21.1" = _Uuyanr4f;
         "neoforge-1.21.2" = _g3RnI9H7;
         "neoforge-1.21.3" = _g3RnI9H7;
         "neoforge-1.21.4" = _6TiLoNe5;
@@ -1333,6 +1358,7 @@ let
         "neoforge-26.1.2" = _Qlrur9qU;
         "neoforge-26.2" = _V3RfjR5G;
         "neoforge-26.3" = _7PuvfGIc;
+        "neoforge-26.4" = _kAr7hMFX;
         "pkg-3.27-1.18.x-fabric" = _U6evcL6T;
         "pkg-3.27-1.18.x-forge" = _UQ5p8ttU;
         "pkg-3.27-1.19-forge" = _Lp0MX7EG;
@@ -1443,7 +1469,9 @@ let
         "pkg-4.05-1.21.11" = _HA04THYK;
         "pkg-4.05-26.2" = _u1npTTWI;
         "pkg-4.06-26.3" = _i9a3Jk7q;
-        "default" = _i9a3Jk7q;
+        "pkg-4.06-1.21.1" = _HRKgwMBD;
+        "pkg-4.07-26.4" = _53zERWdN;
+        "default" = _53zERWdN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extreme_sound_muffler";

@@ -41,6 +41,11 @@ let
             "file" = "CLaW v.1.2 26.3.zip";
             "hash" = "sha512-jcD8OHM/UIaU3uS9Xi2L82BGcc9hHoBggBhn7bA89mHb5LXp7eZ43x9wgWdnYjbckTub7Yz0pWPbbxBSJDKimA==";
         };
+        _WuUEmmaf = {
+            "id" = "WuUEmmaf";
+            "file" = "CLaW v.1.2 26.4.zip";
+            "hash" = "sha512-fCk00Nt0rOFULKoihf8Smj2z++rf6C3C7ZtFS2qPwWtsjofWwIntINjJkP6tVHfaHu8S+t1f1+fn+Y0KxfGbHg==";
+        };
     in {
         "ImPYvR7w" = _ImPYvR7w;
         "8MGJdOcQ" = _8MGJdOcQ;
@@ -50,6 +55,7 @@ let
         "pULnDPGp" = _pULnDPGp;
         "bMq7Ri54" = _bMq7Ri54;
         "mJvpwhq8" = _mJvpwhq8;
+        "WuUEmmaf" = _WuUEmmaf;
         "minecraft-1.17" = _eYsrzECR;
         "minecraft-1.17.1" = _eYsrzECR;
         "minecraft-1.18" = _eYsrzECR;
@@ -84,9 +90,10 @@ let
         "minecraft-26.1.2" = _bMq7Ri54;
         "minecraft-26.2" = _bMq7Ri54;
         "minecraft-26.3" = _mJvpwhq8;
+        "minecraft-26.4" = _WuUEmmaf;
         "pkg-1.1" = _dxzr0pWK;
-        "pkg-1.2" = _mJvpwhq8;
-        "default" = _mJvpwhq8;
+        "pkg-1.2" = _WuUEmmaf;
+        "default" = _WuUEmmaf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clear-lava-and-water";

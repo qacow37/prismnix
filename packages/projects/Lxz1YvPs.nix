@@ -21,11 +21,17 @@ let
             "file" = "Bushy Leaves V97 MC26.3.zip";
             "hash" = "sha512-ivKKA+XTtTpxOXFhdBeXYXmPDJglSGoDl2FzEdd4ZOBeJzSE0UTU/d+S4LcrIiuoSgkeOq0iQW2qBQ1afU1K9A==";
         };
+        _CpcjeDeT = {
+            "id" = "CpcjeDeT";
+            "file" = "Bushy Leaves V104 MC26.4.zip";
+            "hash" = "sha512-qMvtvenL8JF7EmRY6s1yBtiWjninNE6wK5/i8nTB7dl2jvDkEUvsovJ5x5t0ynshbdJwo3woFgnqy67cobxNHQ==";
+        };
     in {
         "pk0eNwEP" = _pk0eNwEP;
         "vTSYTMcz" = _vTSYTMcz;
         "ONUhyc7w" = _ONUhyc7w;
         "m4xLCdn3" = _m4xLCdn3;
+        "CpcjeDeT" = _CpcjeDeT;
         "minecraft-1.20" = _pk0eNwEP;
         "minecraft-1.20.1" = _pk0eNwEP;
         "minecraft-1.20.2" = _pk0eNwEP;
@@ -49,12 +55,14 @@ let
         "minecraft-26.1.1" = _m4xLCdn3;
         "minecraft-26.1.2" = _m4xLCdn3;
         "minecraft-26.2" = _m4xLCdn3;
-        "minecraft-26.3" = _m4xLCdn3;
+        "minecraft-26.3" = _CpcjeDeT;
+        "minecraft-26.4" = _CpcjeDeT;
         "pkg-75" = _pk0eNwEP;
         "pkg-84.1" = _vTSYTMcz;
         "pkg-88" = _ONUhyc7w;
         "pkg-97" = _m4xLCdn3;
-        "default" = _m4xLCdn3;
+        "pkg-104" = _CpcjeDeT;
+        "default" = _CpcjeDeT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bushy-leaves-textures";

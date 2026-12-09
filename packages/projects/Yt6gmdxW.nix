@@ -871,6 +871,11 @@ let
             "file" = "hunters_return-26.3-34.0.0.jar";
             "hash" = "sha512-SF1yquPbD1wKLpOfiPiHVc4pHucQFGKJ1mNCFQkZJB4/4kZXGvQX/26K6T/0lDErzL43k4d/2op1RrSylu1A2g==";
         };
+        _lLWskXAy = {
+            "id" = "lLWskXAy";
+            "file" = "hunters_return-26.4-35.0.0.jar";
+            "hash" = "sha512-EbrG9oUUJkuk7GPAmhvYqIQjEU7DogemzAElDB1n4VwVA/12j+KNYb7jT4hb9ONQJUrmY3fbjOA47NIWftaYfw==";
+        };
     in {
         "hncuyDel" = _hncuyDel;
         "Tovn205X" = _Tovn205X;
@@ -1046,6 +1051,7 @@ let
         "Hd5N0Fpr" = _Hd5N0Fpr;
         "iNtBujaS" = _iNtBujaS;
         "kbcr4IGn" = _kbcr4IGn;
+        "lLWskXAy" = _lLWskXAy;
         "forge-1.19.2" = _F8TdjDfE;
         "forge-1.19.3" = _ttVTrWKy;
         "forge-1.19.4" = _bn0WO22Y;
@@ -1085,6 +1091,7 @@ let
         "neoforge-26.1.2" = _Hd5N0Fpr;
         "neoforge-26.2" = _iNtBujaS;
         "neoforge-26.3" = _kbcr4IGn;
+        "neoforge-26.4" = _lLWskXAy;
         "pkg-6.1.0" = _hncuyDel;
         "pkg-6.2.0" = _Tovn205X;
         "pkg-7.0.0" = _36RuiDRw;
@@ -1259,7 +1266,8 @@ let
         "pkg-26.1.2-32.0.0" = _Hd5N0Fpr;
         "pkg-26.2-33.0.0" = _iNtBujaS;
         "pkg-26.3-34.0.0" = _kbcr4IGn;
-        "default" = _kbcr4IGn;
+        "pkg-26.4-35.0.0" = _lLWskXAy;
+        "default" = _lLWskXAy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hunters-return";

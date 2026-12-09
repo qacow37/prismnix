@@ -31,6 +31,11 @@ let
             "file" = "Black Mesa Skyboxes.zip";
             "hash" = "sha512-S/z6MTh1SazX2yRCrDsZ7fIP+8hV/3lcQv0kyE5gLRQVgpZuSpdNUwpy4iBec2kgup3qqqvxVUqbXD967ecF6w==";
         };
+        _9RKWk4V2 = {
+            "id" = "9RKWk4V2";
+            "file" = "Black Mesa Skyboxes.zip";
+            "hash" = "sha512-frim2Rp46iYhcjaBRAHTCCkfrUKCho21/ZtuXWn5wahBKmlmIyl1WzGi5Uw7jrOTeSgfyYl33JVGIoHIYACsTA==";
+        };
     in {
         "YMH7OfOV" = _YMH7OfOV;
         "bpaeVuFZ" = _bpaeVuFZ;
@@ -38,6 +43,7 @@ let
         "XVa34t6E" = _XVa34t6E;
         "DzQEaQyf" = _DzQEaQyf;
         "5XvgM4qZ" = _5XvgM4qZ;
+        "9RKWk4V2" = _9RKWk4V2;
         "minecraft-1.20.2" = _bpaeVuFZ;
         "minecraft-1.20.3" = _bpaeVuFZ;
         "minecraft-1.20.4" = _bpaeVuFZ;
@@ -52,21 +58,23 @@ let
         "minecraft-1.21.6" = _bpaeVuFZ;
         "minecraft-1.21.7" = _bpaeVuFZ;
         "minecraft-1.21.8" = _bpaeVuFZ;
-        "minecraft-1.21.9" = _5XvgM4qZ;
-        "minecraft-1.21.10" = _5XvgM4qZ;
-        "minecraft-1.21.11" = _5XvgM4qZ;
-        "minecraft-26.1" = _5XvgM4qZ;
-        "minecraft-26.1.1" = _5XvgM4qZ;
-        "minecraft-26.1.2" = _5XvgM4qZ;
-        "minecraft-26.2" = _5XvgM4qZ;
-        "minecraft-26.3" = _5XvgM4qZ;
+        "minecraft-1.21.9" = _9RKWk4V2;
+        "minecraft-1.21.10" = _9RKWk4V2;
+        "minecraft-1.21.11" = _9RKWk4V2;
+        "minecraft-26.1" = _9RKWk4V2;
+        "minecraft-26.1.1" = _9RKWk4V2;
+        "minecraft-26.1.2" = _9RKWk4V2;
+        "minecraft-26.2" = _9RKWk4V2;
+        "minecraft-26.3" = _9RKWk4V2;
+        "minecraft-26.4" = _9RKWk4V2;
         "pkg-1.0.0" = _YMH7OfOV;
         "pkg-1.0.1" = _bpaeVuFZ;
         "pkg-1.1.0" = _284uVjwF;
         "pkg-1.2.0" = _XVa34t6E;
         "pkg-1.3.0" = _DzQEaQyf;
         "pkg-1.5.0" = _5XvgM4qZ;
-        "default" = _5XvgM4qZ;
+        "pkg-1.6.0" = _9RKWk4V2;
+        "default" = _9RKWk4V2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "black-mesa-skyboxes";

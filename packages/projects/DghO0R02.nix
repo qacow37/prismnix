@@ -1121,6 +1121,16 @@ let
             "file" = "connectedglass-1.1.14-forge-mc26.3.jar";
             "hash" = "sha512-c5QkBFi8Yn2i3NBfSFhBKsJN8ZZxjPeUIBRSZadMRpH9qAXu12nxK3VU+wVkHl3aLj5gZc9FLpwb0d0eri9Kcg==";
         };
+        _bcANZB8W = {
+            "id" = "bcANZB8W";
+            "file" = "connectedglass-1.1.14-fabric-mc26.4.jar";
+            "hash" = "sha512-eDMNMqDLn9rY0mI4zcBhjrwL8g5JdV1ZMaAghMUTE/IsxYbGT00iG/DMW8DWZuNNSD6+j19oyO/oAFNnYXII1A==";
+        };
+        _CVDSAaDL = {
+            "id" = "CVDSAaDL";
+            "file" = "connectedglass-1.1.14-neoforge-mc26.4.jar";
+            "hash" = "sha512-1nDy659daWHBPRrBr0S+3pnjBeZ1I+/ugKUD8ZPdDK+M9Lfk+rRCR7cgrL2nDERqdWZNrpJTJXjav8g5r0ozBg==";
+        };
     in {
         "SQk7B6aT" = _SQk7B6aT;
         "LP0JgZ2W" = _LP0JgZ2W;
@@ -1346,6 +1356,8 @@ let
         "FEoFFio6" = _FEoFFio6;
         "Jma7Hl2O" = _Jma7Hl2O;
         "jUu8o0Et" = _jUu8o0Et;
+        "bcANZB8W" = _bcANZB8W;
+        "CVDSAaDL" = _CVDSAaDL;
         "forge-1.12" = _WrqzgdUP;
         "forge-1.12.1" = _WrqzgdUP;
         "forge-1.12.2" = _WrqzgdUP;
@@ -1426,6 +1438,7 @@ let
         "fabric-26.1.2" = _5jrI1NuL;
         "fabric-26.2" = _fHGQZw8c;
         "fabric-26.3" = _FEoFFio6;
+        "fabric-26.4" = _bcANZB8W;
         "neoforge-1.12" = _maYOFF5s;
         "neoforge-1.12.1" = _maYOFF5s;
         "neoforge-1.12.2" = _maYOFF5s;
@@ -1475,6 +1488,7 @@ let
         "neoforge-26.1.2" = _TVXgEaL7;
         "neoforge-26.2" = _inqXx1Ea;
         "neoforge-26.3" = _Jma7Hl2O;
+        "neoforge-26.4" = _CVDSAaDL;
         "quilt-1.18" = _t3prliqo;
         "quilt-1.18.1" = _t3prliqo;
         "quilt-1.18.2" = _t3prliqo;
@@ -1504,6 +1518,7 @@ let
         "quilt-26.1.2" = _5jrI1NuL;
         "quilt-26.2" = _fHGQZw8c;
         "quilt-26.3" = _FEoFFio6;
+        "quilt-26.4" = _bcANZB8W;
         "pkg-1.1.4-forge-mc1.12" = _SQk7B6aT;
         "pkg-1.1.4-forge-mc1.14" = _LP0JgZ2W;
         "pkg-1.1.4-forge-mc1.15" = _p3ZfaadV;
@@ -1728,7 +1743,9 @@ let
         "pkg-1.1.14a-fabric-mc26.3" = _FEoFFio6;
         "pkg-1.1.14a-neoforge-mc26.3" = _Jma7Hl2O;
         "pkg-1.1.14-forge-mc26.3" = _jUu8o0Et;
-        "default" = _jUu8o0Et;
+        "pkg-1.1.14-fabric-mc26.4" = _bcANZB8W;
+        "pkg-1.1.14-neoforge-mc26.4" = _CVDSAaDL;
+        "default" = _CVDSAaDL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "connected-glass";

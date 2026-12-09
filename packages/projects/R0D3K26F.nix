@@ -51,6 +51,16 @@ let
             "file" = "pickaxe-trims-26.3.jar";
             "hash" = "sha512-sG37N/i7T1PZavXUfJoo0fRhguyETyzyp19W6rwVyexXwWszTvEc2CdALsObTKq5QvD1g0t+npt8pc8zODhIow==";
         };
+        _REmFgCz9 = {
+            "id" = "REmFgCz9";
+            "file" = "ks_pickaxe_trims_26.4.zip";
+            "hash" = "sha512-50sbM1EYO6LADEAAOWwzMwhfFxMY2uMyRrymsEy7TgMlU04Z+sRFh2KRvtkTdVN54PAL64TiTJGXKnA56zpRiw==";
+        };
+        _Y0AwvM64 = {
+            "id" = "Y0AwvM64";
+            "file" = "pickaxe-trims-26.4.jar";
+            "hash" = "sha512-063xe2+Aaxk7ZDpi1Jt9S2NDTELErewD0c5vudpgEGGklYEJZAv9W1+2rNSLqX7m9FaJut7Zqhc0ptKy00TnUA==";
+        };
     in {
         "BBkOhA44" = _BBkOhA44;
         "NairSjmE" = _NairSjmE;
@@ -62,36 +72,43 @@ let
         "L08kHOnS" = _L08kHOnS;
         "OLLZP7hJ" = _OLLZP7hJ;
         "vIylH2Ql" = _vIylH2Ql;
+        "REmFgCz9" = _REmFgCz9;
+        "Y0AwvM64" = _Y0AwvM64;
         "datapack-1.21.11" = _BBkOhA44;
         "datapack-26.1" = _cuChB6v0;
         "datapack-26.1.1" = _cuChB6v0;
         "datapack-26.1.2" = _cuChB6v0;
         "datapack-26.2" = _KY3BeN4z;
         "datapack-26.3" = _OLLZP7hJ;
+        "datapack-26.4" = _REmFgCz9;
         "fabric-1.21.11" = _NairSjmE;
         "fabric-26.1" = _XfrbUopq;
         "fabric-26.1.1" = _XfrbUopq;
         "fabric-26.1.2" = _XfrbUopq;
         "fabric-26.2" = _L08kHOnS;
         "fabric-26.3" = _vIylH2Ql;
+        "fabric-26.4" = _Y0AwvM64;
         "forge-1.21.11" = _NairSjmE;
         "forge-26.1" = _XfrbUopq;
         "forge-26.1.1" = _XfrbUopq;
         "forge-26.1.2" = _XfrbUopq;
         "forge-26.2" = _L08kHOnS;
         "forge-26.3" = _vIylH2Ql;
+        "forge-26.4" = _Y0AwvM64;
         "neoforge-1.21.11" = _NairSjmE;
         "neoforge-26.1" = _XfrbUopq;
         "neoforge-26.1.1" = _XfrbUopq;
         "neoforge-26.1.2" = _XfrbUopq;
         "neoforge-26.2" = _L08kHOnS;
         "neoforge-26.3" = _vIylH2Ql;
+        "neoforge-26.4" = _Y0AwvM64;
         "quilt-1.21.11" = _NairSjmE;
         "quilt-26.1" = _XfrbUopq;
         "quilt-26.1.1" = _XfrbUopq;
         "quilt-26.1.2" = _XfrbUopq;
         "quilt-26.2" = _L08kHOnS;
         "quilt-26.3" = _vIylH2Ql;
+        "quilt-26.4" = _Y0AwvM64;
         "pkg-1.21.11" = _BBkOhA44;
         "pkg-1.21.11+mod" = _NairSjmE;
         "pkg-26.1" = _d86shT0n;
@@ -102,7 +119,9 @@ let
         "pkg-26.2+mod" = _L08kHOnS;
         "pkg-26.3" = _OLLZP7hJ;
         "pkg-26.3+mod" = _vIylH2Ql;
-        "default" = _vIylH2Ql;
+        "pkg-26.4" = _REmFgCz9;
+        "pkg-26.4+mod" = _Y0AwvM64;
+        "default" = _Y0AwvM64;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pickaxe-trims";

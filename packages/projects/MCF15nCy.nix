@@ -3961,6 +3961,16 @@ let
             "file" = "weaponmod-fabric-26.3-1.26.0.jar";
             "hash" = "sha512-me/4Gwh26nNert3rnxwUiX1TjpAJROmNMokLNqM7yqb2Jjz5zBa9GqF2k8yL6Iqf7whOCQLHw2BmNLZzzLc+Fg==";
         };
+        _tQzMstJY = {
+            "id" = "tQzMstJY";
+            "file" = "weaponmod-neoforge-26.4-1.26.0.jar";
+            "hash" = "sha512-ATwizeuE1ebmPPuBK7cjV7E1xEeI5KXRawh+a9Zrl3PzP+CcDqpgg/fueNi5g2Z/b3hV5Wkf5H3KPPhxM+hz7Q==";
+        };
+        _SnBX4RDb = {
+            "id" = "SnBX4RDb";
+            "file" = "weaponmod-fabric-26.4-1.26.0.jar";
+            "hash" = "sha512-P8rwJRJdLuWZkE3zPI/PqElCnpnxARCAJ72xNxcbqEhb+nffRwdZoHMkfiym+HtV7Iz83b9ttUK0nY3Dnm4Eqw==";
+        };
     in {
         "HTWmAr5K" = _HTWmAr5K;
         "IhDU2tyE" = _IhDU2tyE;
@@ -4754,6 +4764,8 @@ let
         "VSgo4klD" = _VSgo4klD;
         "jfVICWLd" = _jfVICWLd;
         "vVyF8iSd" = _vVyF8iSd;
+        "tQzMstJY" = _tQzMstJY;
+        "SnBX4RDb" = _SnBX4RDb;
         "forge-1.12.2" = _aZF57b0i;
         "forge-1.13.2" = _k3wzr0KD;
         "forge-1.14.4" = _IGZXv1sl;
@@ -4797,6 +4809,7 @@ let
         "fabric-26.1.2" = _lJyMiWZe;
         "fabric-26.2" = _VSgo4klD;
         "fabric-26.3" = _vVyF8iSd;
+        "fabric-26.4" = _SnBX4RDb;
         "quilt-1.18.2" = _RBELodLk;
         "quilt-1.19.4" = _WyirOZnh;
         "quilt-1.19.1" = _DDGse9qy;
@@ -4821,6 +4834,7 @@ let
         "neoforge-26.1.2" = _Sew3lxVW;
         "neoforge-26.2" = _WtOqwM8S;
         "neoforge-26.3" = _jfVICWLd;
+        "neoforge-26.4" = _tQzMstJY;
         "pkg-1.12.2-1.20.0" = _HTWmAr5K;
         "pkg-1.13.2-1.20.0" = _IhDU2tyE;
         "pkg-1.14.4-1.20.0" = _ApzzWvMN;
@@ -5613,7 +5627,9 @@ let
         "pkg-Fabric-26.2-1.26.0" = _VSgo4klD;
         "pkg-NeoForge-26.3-1.26.0" = _jfVICWLd;
         "pkg-Fabric-26.3-1.26.0" = _vVyF8iSd;
-        "default" = _vVyF8iSd;
+        "pkg-NeoForge-26.4-1.26.0" = _tQzMstJY;
+        "pkg-Fabric-26.4-1.26.0" = _SnBX4RDb;
+        "default" = _SnBX4RDb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "balkons-weaponmod-legacy";

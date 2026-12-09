@@ -266,6 +266,26 @@ let
             "file" = "SpellChecker-fabric-1.21.1-7.0.1.jar";
             "hash" = "sha512-3w95dU52AP4BqjMx3hS9yVs4ZTSDw/goBvwVGwGl8wtYQpSzOaWyhad3hYp/Fwli78+BljRhVs01Lb0Ieuj9bw==";
         };
+        _DLkNOTmY = {
+            "id" = "DLkNOTmY";
+            "file" = "SpellChecker-fabric-26.3-16.0.0.jar";
+            "hash" = "sha512-7VD7D3umiF+S85A3PRqAaSSjfq2w+KbQhgOUDxLT3Afvzp4TLeClq22k53oePW0XR0k1Z0OSyVoKFqLYo4Q/pg==";
+        };
+        _8q6HME6U = {
+            "id" = "8q6HME6U";
+            "file" = "SpellChecker-neoforge-26.3-16.0.0.jar";
+            "hash" = "sha512-TGpxTopSj0/3JnMaUMlREn5h0/irxT0Vk/InW7qOV/r1POT9uhjBMWByIy56EBvZRuINjV8WB1ac+AnloNQedw==";
+        };
+        _EBdqhSmr = {
+            "id" = "EBdqhSmr";
+            "file" = "SpellChecker-fabric-26.4-17.0.0.jar";
+            "hash" = "sha512-89F+xXX7vEZmDQ9S979I/NNJDljSY9gwapyUQnn6wjFTxqzB3GClImtRPxBspP8lbpSfj9wnVWn52hGh1mOZhQ==";
+        };
+        _OvdupNmw = {
+            "id" = "OvdupNmw";
+            "file" = "SpellChecker-neoforge-26.4-17.0.0.jar";
+            "hash" = "sha512-brHYnhysyqAD0gaYb100WTz0SdHqZl8pnayb4zmn101PW+6CvOUQI62knxihnWFFaSSVdpCO3HSDk5Uafi3J7Q==";
+        };
     in {
         "H0GSq1S5" = _H0GSq1S5;
         "zGKnOTvX" = _zGKnOTvX;
@@ -320,6 +340,10 @@ let
         "qQaM0Aby" = _qQaM0Aby;
         "bpm7maNm" = _bpm7maNm;
         "ZdyfGIGS" = _ZdyfGIGS;
+        "DLkNOTmY" = _DLkNOTmY;
+        "8q6HME6U" = _8q6HME6U;
+        "EBdqhSmr" = _EBdqhSmr;
+        "OvdupNmw" = _OvdupNmw;
         "forge-1.12.2" = _H0GSq1S5;
         "forge-1.14.4" = _zGKnOTvX;
         "forge-1.15.2" = _BJHga01s;
@@ -355,6 +379,8 @@ let
         "fabric-26.1.2" = _yDd3lugk;
         "fabric-26.2" = _dxKoH3i7;
         "fabric-1.21.1" = _ZdyfGIGS;
+        "fabric-26.3" = _DLkNOTmY;
+        "fabric-26.4" = _EBdqhSmr;
         "neoforge-1.20.1" = _6NmuFLlg;
         "neoforge-1.20.2" = _HZoCDuXY;
         "neoforge-1.20.4" = _8uhpp8Ec;
@@ -371,6 +397,8 @@ let
         "neoforge-26.1.2" = _w0jUV30w;
         "neoforge-26.2" = _qQaM0Aby;
         "neoforge-1.21.1" = _bpm7maNm;
+        "neoforge-26.3" = _8q6HME6U;
+        "neoforge-26.4" = _OvdupNmw;
         "pkg-1.0.2.1" = _H0GSq1S5;
         "pkg-1.0.3.0" = _zGKnOTvX;
         "pkg-1.0.3.1" = _BJHga01s;
@@ -399,7 +427,9 @@ let
         "pkg-14.1.1" = _w0jUV30w;
         "pkg-15.0.1" = _qQaM0Aby;
         "pkg-7.0.1" = _ZdyfGIGS;
-        "default" = _ZdyfGIGS;
+        "pkg-16.0.0" = _8q6HME6U;
+        "pkg-17.0.0" = _OvdupNmw;
+        "default" = _OvdupNmw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spell-checker";

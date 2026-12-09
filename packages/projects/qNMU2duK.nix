@@ -456,6 +456,56 @@ let
             "file" = "flashback-actors-26.3-0.11.4.jar";
             "hash" = "sha512-pplZnG+xjJDyv9fp5kXMe8VL0CKjzuenC0EsOhDum9xII+w+AM0w+E7LJ+yGF1fMdkuDVwu/UhvYUw5jXHgqmg==";
         };
+        _UtUVbjFv = {
+            "id" = "UtUVbjFv";
+            "file" = "flashback-actors-1.21.1-0.11.5.jar";
+            "hash" = "sha512-c43eO3ls664AWQ7wlIq6L0xMNTWngYyJwOMrxyCVqAlhh1Rnf6PoSju8sLvH+GiOQqI8/1/0XI9Mnt/xDvgQdQ==";
+        };
+        _G3VuSteF = {
+            "id" = "G3VuSteF";
+            "file" = "flashback-actors-1.21.4-0.11.5.jar";
+            "hash" = "sha512-MLKHM1LsJIqqMqAvXuoeywmkqLHcn0sPOJbxriP+53c3naDis/1XjmvMtNxQtO1fwo+4UI0l16pWmCPX2PBf6w==";
+        };
+        _jg8uJFt8 = {
+            "id" = "jg8uJFt8";
+            "file" = "flashback-actors-1.21.5-0.11.5.jar";
+            "hash" = "sha512-9weVPdcapZNyuNAWSnE22Chls3s9HGy3nsn9dd9JaEEaDR2ViGA68CvC4ZBimmOUjc4R1sPRsHraTBPYsbTmfw==";
+        };
+        _PkObQd1j = {
+            "id" = "PkObQd1j";
+            "file" = "flashback-actors-1.21.8-0.11.5.jar";
+            "hash" = "sha512-I7f1GZAeQ7BOYkqVnvq0SIU8HNYhlQ9suPKK7vxRIiWng3z9eP8NQeYk/RQazaMjmzT/bkk7QvaMw+iQI1k5Pg==";
+        };
+        _dgQZHRA0 = {
+            "id" = "dgQZHRA0";
+            "file" = "flashback-actors-1.21.10-0.11.5.jar";
+            "hash" = "sha512-8So2rePRrwiB4kMUztUsJ65yTnmjzqNOg9D0SgYR8uT79uzSp+Qmx01l8G9hRjVe4pUSpYCX5WtkrgfrqPKcOw==";
+        };
+        _VDJfYVMk = {
+            "id" = "VDJfYVMk";
+            "file" = "flashback-actors-1.21.11-0.11.5.jar";
+            "hash" = "sha512-YymxaHzaVO1Njq7c11loUpVnzqCEkTW1+VmwH+3OK+9OIUPtzWVoRHyM/c4sMT0LNv23UqxZk7ZajwIB0FoAuA==";
+        };
+        _9K0YRcbq = {
+            "id" = "9K0YRcbq";
+            "file" = "flashback-actors-26.1.2-0.11.5.jar";
+            "hash" = "sha512-DUayTylKZV6UgDeB0oImJwDvEohDSwjEfGmSrSKlXC0v2jIrT3VR3nP2T5OC09OIlCJoKCPseg6ZjkDFC0DKBA==";
+        };
+        _vvXQMNOX = {
+            "id" = "vvXQMNOX";
+            "file" = "flashback-actors-26.2-0.11.5.jar";
+            "hash" = "sha512-u9j9bUeKRLhJALCKtf9JEwUgfJYKByixi4yL/aVvcrAO41mJdngnDASRXZPMjqetKgTQpb+xZzoLyJd6c7g6VA==";
+        };
+        _xBmi7vXm = {
+            "id" = "xBmi7vXm";
+            "file" = "flashback-actors-26.3-0.11.5.jar";
+            "hash" = "sha512-sAI8siunkaXW5HwFPVpxg2BeDz5b6kivGDqZ2T0iQvzUQwYlA+CGHc7jgjZf0nxaHu0XPKCTqXOJt+hD2kFqyw==";
+        };
+        _AB28MG0s = {
+            "id" = "AB28MG0s";
+            "file" = "flashback-actors-26.4-0.11.5.jar";
+            "hash" = "sha512-Aduz/1kbGqg5IxM90iEDHxWBLEskrqeLhd4udtQE8Jk2mzw3hiVm5sfkmAoIULqHKvSUKE0qQAuraW+TMfQKxg==";
+        };
     in {
         "sqpqtdQL" = _sqpqtdQL;
         "4H2lsd2t" = _4H2lsd2t;
@@ -548,21 +598,32 @@ let
         "kqpY6WJc" = _kqpY6WJc;
         "6Ze4pvC1" = _6Ze4pvC1;
         "yA7EYXPV" = _yA7EYXPV;
-        "fabric-26.2" = _6Ze4pvC1;
+        "UtUVbjFv" = _UtUVbjFv;
+        "G3VuSteF" = _G3VuSteF;
+        "jg8uJFt8" = _jg8uJFt8;
+        "PkObQd1j" = _PkObQd1j;
+        "dgQZHRA0" = _dgQZHRA0;
+        "VDJfYVMk" = _VDJfYVMk;
+        "9K0YRcbq" = _9K0YRcbq;
+        "vvXQMNOX" = _vvXQMNOX;
+        "xBmi7vXm" = _xBmi7vXm;
+        "AB28MG0s" = _AB28MG0s;
+        "fabric-26.2" = _vvXQMNOX;
         "fabric-26.1" = _Md9rv0f2;
         "fabric-26.1.1" = _Md9rv0f2;
-        "fabric-26.1.2" = _IS6gr6dF;
-        "fabric-1.21.11" = _J6ZtOmDD;
+        "fabric-26.1.2" = _9K0YRcbq;
+        "fabric-1.21.11" = _VDJfYVMk;
         "fabric-1.21.9" = _b0fWy17q;
-        "fabric-1.21.10" = _PYu6zVBR;
+        "fabric-1.21.10" = _dgQZHRA0;
         "fabric-1.21.6" = _G51KzUiA;
         "fabric-1.21.7" = _G51KzUiA;
-        "fabric-1.21.8" = _fYkxa126;
+        "fabric-1.21.8" = _PkObQd1j;
         "fabric-1.21" = _OJ9VZiT3;
-        "fabric-1.21.1" = _OJ9VZiT3;
-        "fabric-26.3" = _yA7EYXPV;
-        "fabric-1.21.5" = _fGHyoFHZ;
-        "fabric-1.21.4" = _NTG28afg;
+        "fabric-1.21.1" = _UtUVbjFv;
+        "fabric-26.3" = _xBmi7vXm;
+        "fabric-1.21.5" = _jg8uJFt8;
+        "fabric-1.21.4" = _G3VuSteF;
+        "fabric-26.4" = _AB28MG0s;
         "pkg-0.9.4" = _qu6Mfde1;
         "pkg-0.9.5" = _V6FfbTcH;
         "pkg-0.10.0" = _W6y7Guau;
@@ -575,7 +636,8 @@ let
         "pkg-0.11.3-beta" = _iIJJY0vr;
         "pkg-0.11.4-pre-release-beta" = _ZDTpkz9n;
         "pkg-0.11.4" = _yA7EYXPV;
-        "default" = _yA7EYXPV;
+        "pkg-0.11.5" = _AB28MG0s;
+        "default" = _AB28MG0s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flashback-actors";

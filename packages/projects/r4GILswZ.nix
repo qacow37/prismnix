@@ -101,6 +101,11 @@ let
             "file" = "Faithful 64x - Release 15.zip";
             "hash" = "sha512-vFNN+w5xWGy0mhhTOymUDQIk4Dq6Ut1lspEnR3RH6VrfvOt8zyVGjstl2wW/8M0b7UWkcIBCV5zS/Eqa4B+f2A==";
         };
+        _fP5oL5SI = {
+            "id" = "fP5oL5SI";
+            "file" = "Faithful 64x - Release 16.zip";
+            "hash" = "sha512-Rx5OZcHos8zUOgsmeSHnt444kyhSsTxzUGgoz+LKaUag8Aumtnt7trgddEKMQW2WycxsHXmY0PNlDx+0/Cyz8g==";
+        };
     in {
         "MLHY0Lhu" = _MLHY0Lhu;
         "jt6UA0WN" = _jt6UA0WN;
@@ -122,6 +127,7 @@ let
         "yjAqtxxY" = _yjAqtxxY;
         "AOqbBNcY" = _AOqbBNcY;
         "6QfM0mZq" = _6QfM0mZq;
+        "fP5oL5SI" = _fP5oL5SI;
         "minecraft-1.19" = _MLHY0Lhu;
         "minecraft-1.19.1" = _MLHY0Lhu;
         "minecraft-1.19.2" = _MLHY0Lhu;
@@ -146,6 +152,7 @@ let
         "minecraft-26.1" = _yjAqtxxY;
         "minecraft-26.2" = _AOqbBNcY;
         "minecraft-26.3" = _6QfM0mZq;
+        "minecraft-26.4" = _fP5oL5SI;
         "pkg-beta-5.1" = _MLHY0Lhu;
         "pkg-B7" = _jt6UA0WN;
         "pkg-8" = _4zMfnpJN;
@@ -165,7 +172,8 @@ let
         "pkg-Release-13" = _yjAqtxxY;
         "pkg-Release-14-Chaos-Cubed" = _AOqbBNcY;
         "pkg-Release-15-Wilderness-Bound-Drop" = _6QfM0mZq;
-        "default" = _6QfM0mZq;
+        "pkg-Release-16-Deep-Freeze" = _fP5oL5SI;
+        "default" = _fP5oL5SI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "faithful-64x";

@@ -1326,6 +1326,11 @@ let
             "file" = "kingdomkeys-1.21.1-2.9.5e.jar";
             "hash" = "sha512-EBtY6jGpApqaDB/vVGKz3DvX193lH1nXusYwECkgiommGyM7xcNatWKyrD3+ScRJaP6BPKuusdCsXIPTe7C4yw==";
         };
+        _fmMl0vc3 = {
+            "id" = "fmMl0vc3";
+            "file" = "kingdomkeys-1.21.1-2.9.5f.jar";
+            "hash" = "sha512-ZVuB6u7YTLU8JwFuwlr+RrnuuEyJ9SBp8sdsJdWf13YUghzZNitqK+vYwWD8bhbpOj02sdvdzwtaixHN7Q4gcA==";
+        };
     in {
         "OfOTa4rl" = _OfOTa4rl;
         "k7WJLcDb" = _k7WJLcDb;
@@ -1592,6 +1597,7 @@ let
         "StxcWxOM" = _StxcWxOM;
         "r27k3oof" = _r27k3oof;
         "fso9RqR7" = _fso9RqR7;
+        "fmMl0vc3" = _fmMl0vc3;
         "forge-1.5.2" = _OfOTa4rl;
         "forge-1.6.2" = _FOx5Sp5O;
         "forge-1.6.4" = _bHfTmppT;
@@ -1615,7 +1621,7 @@ let
         "forge-1.19.4" = _cVzv5Wcg;
         "forge-1.20.1" = _BCAy9Iw9;
         "neoforge-1.20.1" = _nQTQfjyi;
-        "neoforge-1.21.1" = _fso9RqR7;
+        "neoforge-1.21.1" = _fmMl0vc3;
         "pkg-0.3.0" = _OfOTa4rl;
         "pkg-0.3.2" = _k7WJLcDb;
         "pkg-0.3.3" = _pCPdNqiL;
@@ -1878,7 +1884,8 @@ let
         "pkg-2.9.5c-1.21.1" = _StxcWxOM;
         "pkg-2.9.5d-1.21.1" = _r27k3oof;
         "pkg-2.9.5e-1.21.1" = _fso9RqR7;
-        "default" = _fso9RqR7;
+        "pkg-2.9.5f-1.21.1" = _fmMl0vc3;
+        "default" = _fmMl0vc3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kingdom-keys-2";

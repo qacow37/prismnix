@@ -36,6 +36,21 @@ let
             "file" = "anti-chunkban-26.3.jar";
             "hash" = "sha512-AmoUYlbd3il5H4v9zEQfyP0KOn6PiaYz6AErjzJKK93m0BUBu/f2DyhaZSXuDPkjLWGe5QT9IAGkh/KOrSjqcg==";
         };
+        _9DOkoZTq = {
+            "id" = "9DOkoZTq";
+            "file" = "anti-chunkban-26.3.jar";
+            "hash" = "sha512-rLgnV7mvoGoTIpi1lxGfB5VStFayr9jFhEyhEh46OEFQJhSKwqvKxX7+3oiW6+Wto6ghJwRbYXS2zB7UA8uFWw==";
+        };
+        _8cKv1wf7 = {
+            "id" = "8cKv1wf7";
+            "file" = "anti-chunkban-1.21.11.jar";
+            "hash" = "sha512-7kEHkzgPAhZeJYG+HrSs+PO9Ig2MfX+AdhSLrqZqSNN6eG/jvI24uL8DtrH1WJAU6Rp5mgGMBWujq758wR5pjw==";
+        };
+        _HXMGZC8p = {
+            "id" = "HXMGZC8p";
+            "file" = "anti-chunkban-1.21.4.jar";
+            "hash" = "sha512-YcyZJxaQsws/XDBokLvDCuctOMLUhpBGd0mM5n+KysTI6icR1oviHj7tAGkOrl5I5zWsvyRtjU8Nu9105+eOGw==";
+        };
     in {
         "PY6umdAK" = _PY6umdAK;
         "nkUumcXt" = _nkUumcXt;
@@ -44,12 +59,22 @@ let
         "E52KNQkm" = _E52KNQkm;
         "FMG7G6Y9" = _FMG7G6Y9;
         "SYyvF7js" = _SYyvF7js;
+        "9DOkoZTq" = _9DOkoZTq;
+        "8cKv1wf7" = _8cKv1wf7;
+        "HXMGZC8p" = _HXMGZC8p;
         "fabric-26.1" = _PY6umdAK;
         "fabric-26.1.1" = _PY6umdAK;
         "fabric-26.1.2" = _FMG7G6Y9;
-        "fabric-1.21.11" = _nkUumcXt;
+        "fabric-1.21.11" = _HXMGZC8p;
         "fabric-26.2" = _E52KNQkm;
-        "fabric-26.3" = _SYyvF7js;
+        "fabric-26.3" = _9DOkoZTq;
+        "fabric-1.21.10" = _HXMGZC8p;
+        "fabric-1.21.9" = _HXMGZC8p;
+        "fabric-1.21.8" = _HXMGZC8p;
+        "fabric-1.21.7" = _HXMGZC8p;
+        "fabric-1.21.6" = _HXMGZC8p;
+        "fabric-1.21.5" = _HXMGZC8p;
+        "fabric-1.21.4" = _HXMGZC8p;
         "pkg-0.0.1-26.1.2" = _PY6umdAK;
         "pkg-0.0.1-1.21.11" = _nkUumcXt;
         "pkg-26.2-4" = _ujOyBs33;
@@ -57,7 +82,10 @@ let
         "pkg-26.2-6" = _E52KNQkm;
         "pkg-26.1.2-6" = _FMG7G6Y9;
         "pkg-26.3" = _SYyvF7js;
-        "default" = _SYyvF7js;
+        "pkg-26.3-2" = _9DOkoZTq;
+        "pkg-1.21.11-2" = _8cKv1wf7;
+        "pkg-1.21.4" = _HXMGZC8p;
+        "default" = _HXMGZC8p;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anti-chunkbans";

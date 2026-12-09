@@ -371,6 +371,11 @@ let
             "file" = "toolpouch-fabric-1.2.1+26.2.jar";
             "hash" = "sha512-BcA5489jUfxHzqNU86R94z9xzgPZVA1GUxezNb+jtYBMpvK7tRB2BP33Q9zaTYRBnBSLDO8WTjt4mCa5Z7trTw==";
         };
+        _B4rylimi = {
+            "id" = "B4rylimi";
+            "file" = "toolpouch-fabric-1.2.1+26.4.jar";
+            "hash" = "sha512-sZIeEpSv6xWK9b3Fx9Aoq3cIvlM3z3NKVJ86/Sgyo5A+ZKgTeGhG3EwrG9Pa9WNtvtINEgqVwMQAuHoL0Wf84A==";
+        };
     in {
         "2kb5vFPv" = _2kb5vFPv;
         "fW0DDihP" = _fW0DDihP;
@@ -446,12 +451,14 @@ let
         "eJvwKjW9" = _eJvwKjW9;
         "BwS1RxqT" = _BwS1RxqT;
         "b8lPyCW7" = _b8lPyCW7;
+        "B4rylimi" = _B4rylimi;
         "fabric-1.21.11" = _f6naDBnP;
         "fabric-26.1" = _eJvwKjW9;
         "fabric-26.1.1" = _eJvwKjW9;
         "fabric-26.1.2" = _eJvwKjW9;
         "fabric-26.2" = _b8lPyCW7;
         "fabric-26.3" = _BwS1RxqT;
+        "fabric-26.4" = _B4rylimi;
         "neoforge-1.21.11" = _9XNMX5ie;
         "neoforge-26.1" = _pj5EBEjO;
         "neoforge-26.1.1" = _pj5EBEjO;
@@ -522,7 +529,8 @@ let
         "pkg-1.2.1+26.1.2" = _eJvwKjW9;
         "pkg-1.2.1+26.3" = _BwS1RxqT;
         "pkg-1.2.1+26.2" = _b8lPyCW7;
-        "default" = _b8lPyCW7;
+        "pkg-1.2.1+26.4" = _B4rylimi;
+        "default" = _B4rylimi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tool-pouch";

@@ -91,6 +91,21 @@ let
             "file" = "HideYourArmor-1.7.1+mc26.3-universal.jar";
             "hash" = "sha512-jHxPTPM0pZUGtlWTttdqGOC4Y0Nx4UGzcjRDxCg3luSIJzJ54gOncgBX07/5lX3eJJtsUc1M8H77//H0keas5A==";
         };
+        _LIBw3VcQ = {
+            "id" = "LIBw3VcQ";
+            "file" = "HideYourArmor-1.7.2+mc26.1.2-universal.jar";
+            "hash" = "sha512-Do8cvJvnLGFsVUajqyy/0bVsT4wIfNQqiBK4zFxdHndeLYoy+WP9LyiLVaVAWgKWlwSz34Xnm44ZQ/fV/hTTcw==";
+        };
+        _fM6QkthI = {
+            "id" = "fM6QkthI";
+            "file" = "HideYourArmor-1.7.2+mc26.3-universal.jar";
+            "hash" = "sha512-kmQR2yux3pg1MX98TE6xCfrKGN+/WSar8iQTd4L5Zf1GZwxJtFGgIzefhYguu1OVTqE5JjTxfQ8tleHvna9ZMA==";
+        };
+        _waRJlZfJ = {
+            "id" = "waRJlZfJ";
+            "file" = "HideYourArmor-1.8.2+mc26.4-universal.jar";
+            "hash" = "sha512-hg8nGgC2Itow2CMgh3kbohDFOnfFTTnYNervbaVfRBj+7uc8WGo1Y+J5eaqCQrFnyNZCWiyKqHYRGEMaU9e6aA==";
+        };
     in {
         "5RRGe9uM" = _5RRGe9uM;
         "OcgSNgHf" = _OcgSNgHf;
@@ -110,15 +125,20 @@ let
         "uD8BlPPH" = _uD8BlPPH;
         "rqgmbJ5b" = _rqgmbJ5b;
         "JA8k1Tf0" = _JA8k1Tf0;
+        "LIBw3VcQ" = _LIBw3VcQ;
+        "fM6QkthI" = _fM6QkthI;
+        "waRJlZfJ" = _waRJlZfJ;
         "fabric-1.21.4" = _OcgSNgHf;
         "fabric-1.21.11" = _Zx5O38Om;
         "fabric-26.1" = _KWWY9RKT;
-        "fabric-26.1.2" = _rqgmbJ5b;
-        "fabric-26.2" = _rqgmbJ5b;
-        "fabric-26.3" = _JA8k1Tf0;
-        "neoforge-26.2" = _rqgmbJ5b;
-        "neoforge-26.3" = _JA8k1Tf0;
-        "neoforge-26.1.2" = _rqgmbJ5b;
+        "fabric-26.1.2" = _LIBw3VcQ;
+        "fabric-26.2" = _LIBw3VcQ;
+        "fabric-26.3" = _fM6QkthI;
+        "fabric-26.4" = _waRJlZfJ;
+        "neoforge-26.2" = _LIBw3VcQ;
+        "neoforge-26.3" = _fM6QkthI;
+        "neoforge-26.1.2" = _LIBw3VcQ;
+        "neoforge-26.4" = _waRJlZfJ;
         "pkg-1.0" = _5RRGe9uM;
         "pkg-1.1.0" = _OcgSNgHf;
         "pkg-1.2.0" = _lP9WN4Rt;
@@ -136,7 +156,8 @@ let
         "pkg-1.6.1" = _l9bZkZXZ;
         "pkg-1.7.0" = _uD8BlPPH;
         "pkg-1.7.1" = _JA8k1Tf0;
-        "default" = _JA8k1Tf0;
+        "pkg-1.7.2" = _waRJlZfJ;
+        "default" = _waRJlZfJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hide-your-armour";

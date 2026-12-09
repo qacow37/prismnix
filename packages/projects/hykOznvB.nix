@@ -26,12 +26,18 @@ let
             "file" = "Boosted Brightness v1.4.zip";
             "hash" = "sha512-fLUOdXLIYo7x71REifVvHPcoL9645xiA4T3Q+w0inHcqzsHj4sIDimQZmYVqolKzrOfVhkL3g1zMfjXdWFZ0cg==";
         };
+        _F2Pouxq4 = {
+            "id" = "F2Pouxq4";
+            "file" = "Boosted Brightness v1.4.1.zip";
+            "hash" = "sha512-A8qfvjK+5yaAWRi5TpVcwV1uYyt48+9OET0x7hpA+HVUN8XAWs9q28L28EfzD5nsDmnmtZ6NxT7P7Zl8OoVBOg==";
+        };
     in {
         "OXrmrc4F" = _OXrmrc4F;
         "JnM8843a" = _JnM8843a;
         "mVPzPvIm" = _mVPzPvIm;
         "ZZ817lL7" = _ZZ817lL7;
         "WDkqFtDw" = _WDkqFtDw;
+        "F2Pouxq4" = _F2Pouxq4;
         "minecraft-1.21.2" = _JnM8843a;
         "minecraft-1.21.3" = _JnM8843a;
         "minecraft-1.21.4" = _JnM8843a;
@@ -45,14 +51,16 @@ let
         "minecraft-26.1" = _WDkqFtDw;
         "minecraft-26.1.1" = _WDkqFtDw;
         "minecraft-26.1.2" = _WDkqFtDw;
-        "minecraft-26.2" = _WDkqFtDw;
-        "minecraft-26.3" = _WDkqFtDw;
+        "minecraft-26.2" = _F2Pouxq4;
+        "minecraft-26.3" = _F2Pouxq4;
+        "minecraft-26.4" = _F2Pouxq4;
         "pkg-1.0.0-1.21.2" = _OXrmrc4F;
         "pkg-1.1" = _JnM8843a;
         "pkg-1.2" = _mVPzPvIm;
         "pkg-1.3" = _ZZ817lL7;
         "pkg-1.4" = _WDkqFtDw;
-        "default" = _WDkqFtDw;
+        "pkg-1.4.1" = _F2Pouxq4;
+        "default" = _F2Pouxq4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boosted-brightness-rp";

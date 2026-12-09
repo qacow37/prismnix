@@ -256,6 +256,16 @@ let
             "file" = "tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1.jar";
             "hash" = "sha512-lCZ8TpkVAd6xa+GEZY8JViuZBBA6nXrf3yHAahJ4KxfLrhhL+nlgunbWf6yIP74MtoRfqoKYiwGC5AIubLOeAA==";
         };
+        _LlLnMHGP = {
+            "id" = "LlLnMHGP";
+            "file" = "tacz-refabricated-1.0.2-forge1.2.0-hotfix2+mc1.20.1.jar";
+            "hash" = "sha512-rNxrguARaQLqMpmO1aThd08lsubGSHc0aqYZ8WQyUdHvwjKpR5rR7tD2MBVL57n0FkBXbD99yDcfjHK/Y5ewjw==";
+        };
+        _ifLMGCZo = {
+            "id" = "ifLMGCZo";
+            "file" = "tacz-refabricated-1.0.2-neo1.2.0-hotfix2+mc1.21.1.jar";
+            "hash" = "sha512-RDlRvNriiAdwHtXRmLvAL7AemxOkmkV9zN1J0/q18zrULc6P4WH8Nv2xWBhdQxIj+uiIne3+ZMjNiiVfOIMG5g==";
+        };
     in {
         "Bk2IbZei" = _Bk2IbZei;
         "VJwy0aHc" = _VJwy0aHc;
@@ -308,10 +318,12 @@ let
         "eoaP2iB9" = _eoaP2iB9;
         "Ma8Cqg9j" = _Ma8Cqg9j;
         "PFmhVjJo" = _PFmhVjJo;
+        "LlLnMHGP" = _LlLnMHGP;
+        "ifLMGCZo" = _ifLMGCZo;
         "fabric-1.20" = _u7C7n2bV;
-        "fabric-1.20.1" = _Ma8Cqg9j;
+        "fabric-1.20.1" = _LlLnMHGP;
         "fabric-1.21" = _GRk0Kp45;
-        "fabric-1.21.1" = _PFmhVjJo;
+        "fabric-1.21.1" = _ifLMGCZo;
         "pkg-1.20.1-0.0.1-forge1.1.6-hotfix" = _Bk2IbZei;
         "pkg-1.20.1-0.0.2-forge1.1.6-hotfix" = _VJwy0aHc;
         "pkg-1.21.1-0.0.2-forge1.1.6-hotfix" = _Xt3ufVtV;
@@ -363,7 +375,9 @@ let
         "pkg-1.0.0-neo1.2.0+mc1.21.1" = _eoaP2iB9;
         "pkg-1.0.1-forge1.2.0-hotfix+mc1.20.1" = _Ma8Cqg9j;
         "pkg-1.0.1-neo1.2.0-hotfix+mc1.21.1" = _PFmhVjJo;
-        "default" = _PFmhVjJo;
+        "pkg-1.0.2+mc1.20.1" = _LlLnMHGP;
+        "pkg-1.0.2+mc1.21.1" = _ifLMGCZo;
+        "default" = _ifLMGCZo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-refabricated";

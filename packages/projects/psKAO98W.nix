@@ -2121,6 +2121,16 @@ let
             "file" = "oregrowth-1.2.0-forge-mc26.3.jar";
             "hash" = "sha512-8jprEBho277fqgygRX5PY5hB6O/o37dEHPjSmVaAE8cQ/EwxcvblvSRdy37g327oWaSUxFNbbxJ8N8WsC9CF2g==";
         };
+        _R7GnSWHX = {
+            "id" = "R7GnSWHX";
+            "file" = "oregrowth-1.2.0-fabric-mc26.4.jar";
+            "hash" = "sha512-iKecWlxduzw2xtcgNQYQp/OF7S92UJW+6jPliv01MEdkcQ1+G+AJsnlN/o481xsvOOQxG97HcFwTiIpQKKnZQg==";
+        };
+        _Wh3BDupp = {
+            "id" = "Wh3BDupp";
+            "file" = "oregrowth-1.2.0-neoforge-mc26.4.jar";
+            "hash" = "sha512-tYtpNRDufePHWsZgiSzvKPfrAljr54xepaiRECtP77QE3K34Q8GPKyfyWNBpmd5Sy/JPeucfqylN7PFUIfEeog==";
+        };
     in {
         "Hqr9BiR3" = _Hqr9BiR3;
         "d1q2lpzM" = _d1q2lpzM;
@@ -2546,6 +2556,8 @@ let
         "BBv19PHC" = _BBv19PHC;
         "QKJZWUj2" = _QKJZWUj2;
         "RBXiyw9O" = _RBXiyw9O;
+        "R7GnSWHX" = _R7GnSWHX;
+        "Wh3BDupp" = _Wh3BDupp;
         "forge-1.18" = _Ptr0ePab;
         "forge-1.18.1" = _Ptr0ePab;
         "forge-1.18.2" = _Ptr0ePab;
@@ -2610,6 +2622,7 @@ let
         "neoforge-26.1.2" = _2ms0Rri2;
         "neoforge-26.2" = _2AGAh3wx;
         "neoforge-26.3" = _QKJZWUj2;
+        "neoforge-26.4" = _Wh3BDupp;
         "fabric-1.18" = _biuK45Tr;
         "fabric-1.18.1" = _biuK45Tr;
         "fabric-1.18.2" = _biuK45Tr;
@@ -2641,6 +2654,7 @@ let
         "fabric-26.1.2" = _yvtEUbDq;
         "fabric-26.2" = _uiowFzue;
         "fabric-26.3" = _BBv19PHC;
+        "fabric-26.4" = _R7GnSWHX;
         "quilt-1.18" = _biuK45Tr;
         "quilt-1.18.1" = _biuK45Tr;
         "quilt-1.18.2" = _biuK45Tr;
@@ -2672,6 +2686,7 @@ let
         "quilt-26.1.2" = _yvtEUbDq;
         "quilt-26.2" = _uiowFzue;
         "quilt-26.3" = _BBv19PHC;
+        "quilt-26.4" = _R7GnSWHX;
         "pkg-1.0.0-forge-mc1.18" = _Hqr9BiR3;
         "pkg-1.0.0-forge-mc1.19.2" = _d1q2lpzM;
         "pkg-1.0.0-forge-mc1.19.4" = _IY3bougI;
@@ -3092,7 +3107,9 @@ let
         "pkg-1.2.0-fabric-mc26.3" = _BBv19PHC;
         "pkg-1.2.0-neoforge-mc26.3" = _QKJZWUj2;
         "pkg-1.2.0-forge-mc26.3" = _RBXiyw9O;
-        "default" = _RBXiyw9O;
+        "pkg-1.2.0-fabric-mc26.4" = _R7GnSWHX;
+        "pkg-1.2.0-neoforge-mc26.4" = _Wh3BDupp;
+        "default" = _Wh3BDupp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ore-growth";

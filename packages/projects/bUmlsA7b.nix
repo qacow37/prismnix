@@ -681,6 +681,16 @@ let
             "file" = "BetterUnpackables_v5.1.0-rc.1_mc26.3-26.4rc1.zip";
             "hash" = "sha512-BSqpnDIHGlJOmWo0/Mb5147meaO/1tCjgZtdzD1/pgdbZC571PiWviquOw3dQttta70gozurJp5dkVn5g5bPww==";
         };
+        _UBlcv3ve = {
+            "id" = "UBlcv3ve";
+            "file" = "BetterUnpackables_v5.1.0_mc26.3-26.4.zip";
+            "hash" = "sha512-iBDOPstvy61/0P8QJJeOz+bqT07TTLjnSAsgYg4GemtZDnLq/nXvPzhNgS17hBZNA7e3g0ik4/JH1oj3qwsW5w==";
+        };
+        _TbXOszD3 = {
+            "id" = "TbXOszD3";
+            "file" = "BetterUnpackables_v5.1.0+mod_mc26.3-26.4.jar";
+            "hash" = "sha512-ToE6VntVQUz+4oab48zF1nKKGymPX4r8SCaoblt2H40ewcHeswt3rawAEtFXPd9RFoncSJD9pQxswx9QI0V54A==";
+        };
     in {
         "niaxbXcl" = _niaxbXcl;
         "2N9ex882" = _2N9ex882;
@@ -818,6 +828,8 @@ let
         "Y6lO2zno" = _Y6lO2zno;
         "tPCtRsRv" = _tPCtRsRv;
         "tSLnuJ3v" = _tSLnuJ3v;
+        "UBlcv3ve" = _UBlcv3ve;
+        "TbXOszD3" = _TbXOszD3;
         "datapack-1.21.2-pre1" = _niaxbXcl;
         "datapack-1.21.2-pre2" = _niaxbXcl;
         "datapack-1.21.2-pre3" = _niaxbXcl;
@@ -955,7 +967,7 @@ let
         "datapack-26.3-rc-1" = _Bw1AAKEE;
         "datapack-26.3-rc-2" = _Bw1AAKEE;
         "datapack-26.3-rc-3" = _Bw1AAKEE;
-        "datapack-26.3" = _tSLnuJ3v;
+        "datapack-26.3" = _UBlcv3ve;
         "datapack-26.4-snapshot-1" = _xUk1ZhTQ;
         "datapack-26.4-snapshot-2" = _xUk1ZhTQ;
         "datapack-26.4-snapshot-3" = _xUk1ZhTQ;
@@ -970,6 +982,7 @@ let
         "datapack-26.4-pre-2" = _tSLnuJ3v;
         "datapack-26.4-pre-3" = _tSLnuJ3v;
         "datapack-26.4-rc-1" = _tSLnuJ3v;
+        "datapack-26.4" = _UBlcv3ve;
         "fabric-1.21.2-pre1" = _2N9ex882;
         "fabric-1.21.2-pre2" = _2N9ex882;
         "fabric-1.21.2-pre3" = _2N9ex882;
@@ -991,7 +1004,8 @@ let
         "fabric-26.1.1" = _Ng1PHkkA;
         "fabric-26.1.2" = _Ng1PHkkA;
         "fabric-26.2" = _Ng1PHkkA;
-        "fabric-26.3" = _viTS04Xz;
+        "fabric-26.3" = _TbXOszD3;
+        "fabric-26.4" = _TbXOszD3;
         "quilt-1.21.2" = _nHjKHgA5;
         "quilt-1.21.3" = _nHjKHgA5;
         "quilt-1.21.4" = _wLOuSCkS;
@@ -1006,7 +1020,8 @@ let
         "quilt-26.1.1" = _Ng1PHkkA;
         "quilt-26.1.2" = _Ng1PHkkA;
         "quilt-26.2" = _Ng1PHkkA;
-        "quilt-26.3" = _viTS04Xz;
+        "quilt-26.3" = _TbXOszD3;
+        "quilt-26.4" = _TbXOszD3;
         "forge-1.21.5" = _S9XSifRH;
         "forge-1.21.6" = _S9XSifRH;
         "forge-1.21.7" = _S9XSifRH;
@@ -1018,7 +1033,8 @@ let
         "forge-26.1.1" = _Ng1PHkkA;
         "forge-26.1.2" = _Ng1PHkkA;
         "forge-26.2" = _Ng1PHkkA;
-        "forge-26.3" = _viTS04Xz;
+        "forge-26.3" = _TbXOszD3;
+        "forge-26.4" = _TbXOszD3;
         "neoforge-1.21.5" = _S9XSifRH;
         "neoforge-1.21.6" = _S9XSifRH;
         "neoforge-1.21.7" = _S9XSifRH;
@@ -1030,7 +1046,8 @@ let
         "neoforge-26.1.1" = _Ng1PHkkA;
         "neoforge-26.1.2" = _Ng1PHkkA;
         "neoforge-26.2" = _Ng1PHkkA;
-        "neoforge-26.3" = _viTS04Xz;
+        "neoforge-26.3" = _TbXOszD3;
+        "neoforge-26.4" = _TbXOszD3;
         "pkg-v1.0.0" = _niaxbXcl;
         "pkg-v1.0.0+mod" = _2N9ex882;
         "pkg-v1.1.0" = _PHGs240r;
@@ -1167,7 +1184,9 @@ let
         "pkg-v5.1.0-pre.1" = _Y6lO2zno;
         "pkg-v5.1.0-pre.2" = _tPCtRsRv;
         "pkg-v5.1.0-rc.1" = _tSLnuJ3v;
-        "default" = _tSLnuJ3v;
+        "pkg-v5.1.0" = _UBlcv3ve;
+        "pkg-v5.1.0+mod" = _TbXOszD3;
+        "default" = _TbXOszD3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-unpackables";

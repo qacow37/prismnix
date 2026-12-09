@@ -36,6 +36,11 @@ let
             "file" = "Vanilla Emissive Ores.zip";
             "hash" = "sha512-PXNRjr9jo1uehKKRQ5RJTi8lbofoTuf8rvm3u/wNGzJO5hguu5Jk89A9yXXHOxUjaATdZlJGViuZWwajK5f5XQ==";
         };
+        _8PZNmQUi = {
+            "id" = "8PZNmQUi";
+            "file" = "Vanilla Emissive Ores.zip";
+            "hash" = "sha512-kW8b0v9X0fme9CquZhlkpeSu/FeWJQgGxgxphvb2t0Mvfy1qcHiZ4465Jh1sbZitwRPmao32cDam64a9sWzkOQ==";
+        };
     in {
         "3A0Uec65" = _3A0Uec65;
         "m3CgUctg" = _m3CgUctg;
@@ -44,17 +49,19 @@ let
         "FrXs7rVz" = _FrXs7rVz;
         "TR92wSVV" = _TR92wSVV;
         "LdWXBPQd" = _LdWXBPQd;
+        "8PZNmQUi" = _8PZNmQUi;
         "minecraft-24w33a" = _3A0Uec65;
         "minecraft-24w34a" = _m3CgUctg;
         "minecraft-1.21.8" = _rV01naKv;
         "minecraft-1.21.9" = _jcA2XzOZ;
         "minecraft-1.21.10" = _jcA2XzOZ;
         "minecraft-1.21.11" = _FrXs7rVz;
-        "minecraft-26.1" = _LdWXBPQd;
-        "minecraft-26.1.1" = _LdWXBPQd;
-        "minecraft-26.1.2" = _LdWXBPQd;
-        "minecraft-26.2" = _LdWXBPQd;
-        "minecraft-26.3" = _LdWXBPQd;
+        "minecraft-26.1" = _8PZNmQUi;
+        "minecraft-26.1.1" = _8PZNmQUi;
+        "minecraft-26.1.2" = _8PZNmQUi;
+        "minecraft-26.2" = _8PZNmQUi;
+        "minecraft-26.3" = _8PZNmQUi;
+        "minecraft-26.4" = _8PZNmQUi;
         "pkg-1.0.0" = _3A0Uec65;
         "pkg-1.1.0" = _m3CgUctg;
         "pkg-1.2.0" = _rV01naKv;
@@ -62,7 +69,8 @@ let
         "pkg-1.4.0" = _FrXs7rVz;
         "pkg-1.5.0" = _TR92wSVV;
         "pkg-1.6.0" = _LdWXBPQd;
-        "default" = _LdWXBPQd;
+        "pkg-1.7.0" = _8PZNmQUi;
+        "default" = _8PZNmQUi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-emissive-ores";

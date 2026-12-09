@@ -91,6 +91,16 @@ let
             "file" = "scalable-neoforge-1.0.5-26.3.jar";
             "hash" = "sha512-4d/p5qljrBdZAT1xYtQdC0ro3uD02MneTDheTM3mK6917RB3voQIVwgHMwhajSx64JvfelrzeJlnfmGqlHWOng==";
         };
+        _XIYhsegl = {
+            "id" = "XIYhsegl";
+            "file" = "scalable-fabric-1.0.5-26.4.jar";
+            "hash" = "sha512-OmZHKg1mgAf5dcV4dBva1xytx5WYbEfz30CDtBxLX33/Gi4XkfTRW300OMwOm2akmkSNm/9mHlLoomY+c4tUbQ==";
+        };
+        _8xb9wlKl = {
+            "id" = "8xb9wlKl";
+            "file" = "scalable-neoforge-1.0.5-26.4.jar";
+            "hash" = "sha512-w064pZh5aUNhspn0+00+f/6oCsEHI9a3AxDWGSB1FcJhS/Vyu82lxY+OaNjlkpJZJ+ETaY/X8sVUZUDTL+Mk4w==";
+        };
     in {
         "3cexvoXq" = _3cexvoXq;
         "ksAlZ9SD" = _ksAlZ9SD;
@@ -110,22 +120,27 @@ let
         "GL9WROmJ" = _GL9WROmJ;
         "qXU9yaiF" = _qXU9yaiF;
         "8hwAaSDN" = _8hwAaSDN;
+        "XIYhsegl" = _XIYhsegl;
+        "8xb9wlKl" = _8xb9wlKl;
         "fabric-26.1" = _iwgOjTgr;
         "fabric-26.1.1" = _iwgOjTgr;
         "fabric-26.1.2" = _iwgOjTgr;
         "fabric-1.21.11" = _zim77qw7;
         "fabric-26.2" = _qXU9yaiF;
+        "fabric-26.4" = _XIYhsegl;
         "neoforge-26.1" = _WylF9IMa;
         "neoforge-26.1.1" = _WylF9IMa;
         "neoforge-26.1.2" = _WylF9IMa;
         "neoforge-1.21.11" = _s5nKzeiH;
         "neoforge-26.2" = _8hwAaSDN;
         "neoforge-26.3" = _8hwAaSDN;
+        "neoforge-26.4" = _8xb9wlKl;
         "quilt-26.1" = _iwgOjTgr;
         "quilt-26.1.1" = _iwgOjTgr;
         "quilt-26.1.2" = _iwgOjTgr;
         "quilt-1.21.11" = _zim77qw7;
         "quilt-26.2" = _qXU9yaiF;
+        "quilt-26.4" = _XIYhsegl;
         "pkg-1.0.0" = _ksAlZ9SD;
         "pkg-1.0.1" = _1tSRukt6;
         "pkg-1.0.2-26.1" = _HfnIUFKS;
@@ -136,7 +151,8 @@ let
         "pkg-1.0.5-26.1" = _iwgOjTgr;
         "pkg-1.0.5-26.2" = _qXU9yaiF;
         "pkg-1.0.5-26.3" = _8hwAaSDN;
-        "default" = _8hwAaSDN;
+        "pkg-1.0.5-26.4" = _8xb9wlKl;
+        "default" = _8xb9wlKl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "downloadableduck-scalable";

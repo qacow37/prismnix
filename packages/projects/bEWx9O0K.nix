@@ -106,6 +106,11 @@ let
             "file" = "dynamicdojutsu-1.4-0.3.2.jar";
             "hash" = "sha512-78C2PNOzO3Ia6lb0CCB1VhMjX9SRDQ/nqnZ0SN/3x+tcbp2n8x75UK6TBdVM/KtZBnIP2Nof8FBpny9RtSEOwA==";
         };
+        _eOjAx68o = {
+            "id" = "eOjAx68o";
+            "file" = "dynamicdojutsu-1.4-0.3.1.jar";
+            "hash" = "sha512-kQ420veTPkxFrChPMsKcR5j/gNo/0wB5OAAEwU1JmtyDafsyrBpM5o5Kw6klikWVPC/UYvi+jDXDhxAPxTCtKA==";
+        };
     in {
         "Vvk5LG9c" = _Vvk5LG9c;
         "ODQ4DvRf" = _ODQ4DvRf;
@@ -128,7 +133,8 @@ let
         "42sQNEPI" = _42sQNEPI;
         "WonhktzY" = _WonhktzY;
         "IdkGVjqs" = _IdkGVjqs;
-        "forge-1.12.2" = _IdkGVjqs;
+        "eOjAx68o" = _eOjAx68o;
+        "forge-1.12.2" = _eOjAx68o;
         "pkg-1.0" = _Vvk5LG9c;
         "pkg-1.1" = _ODQ4DvRf;
         "pkg-1.2" = _aGOFKsSv;
@@ -150,7 +156,8 @@ let
         "pkg-1.3.9.7" = _42sQNEPI;
         "pkg-1.3.9.7-0.3.1" = _WonhktzY;
         "pkg-1.4-0.3.2" = _IdkGVjqs;
-        "default" = _IdkGVjqs;
+        "pkg-1.4-0.3.1" = _eOjAx68o;
+        "default" = _eOjAx68o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shinobi-additions-ahznbs-naruto-addon";

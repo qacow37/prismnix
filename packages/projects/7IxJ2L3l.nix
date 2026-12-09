@@ -36,6 +36,11 @@ let
             "file" = "neoforge-1.21.1-1.1.0.jar";
             "hash" = "sha512-PPUibzkhAmp0LKzeJd0DYEi6UWCpGev1IQdQsDwRmWqaTu86LQm3CxUBmxdhTC7/0ASElrQKYH8AQz8hx+xGjA==";
         };
+        _hWPLV8j3 = {
+            "id" = "hWPLV8j3";
+            "file" = "nydelight-1.21.1-2.0.2.jar";
+            "hash" = "sha512-dCp8tsnndamMgFbJkanOlarb9jGCu0ggJCmSzchq4DnEdAw21VwniEdnph3c+0LJ8djqzPpQgLlyL/IrDdmQOA==";
+        };
     in {
         "4Qc2edxE" = _4Qc2edxE;
         "ErI9St30" = _ErI9St30;
@@ -44,7 +49,8 @@ let
         "BelBeSFT" = _BelBeSFT;
         "cy2Vjes4" = _cy2Vjes4;
         "C7PsUBKg" = _C7PsUBKg;
-        "neoforge-1.21.1" = _C7PsUBKg;
+        "hWPLV8j3" = _hWPLV8j3;
+        "neoforge-1.21.1" = _hWPLV8j3;
         "forge-1.20.1" = _cy2Vjes4;
         "fabric-1.20.1" = _I22ue8Mc;
         "pkg-nydelight-1.21.1-1.0.0" = _4Qc2edxE;
@@ -53,7 +59,8 @@ let
         "pkg-nydelight-1.21.1-1.0.1" = _BelBeSFT;
         "pkg-nydelight-1.20.1-1.1.0" = _cy2Vjes4;
         "pkg-nydelight-1.21.1-1.1.0" = _C7PsUBKg;
-        "default" = _C7PsUBKg;
+        "pkg-nydelight-1.21.1-2.0.2" = _hWPLV8j3;
+        "default" = _hWPLV8j3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "new-years-delight-(a-farmers-delight-add-on)";

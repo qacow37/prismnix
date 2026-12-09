@@ -1031,6 +1031,16 @@ let
             "file" = "chunkloaders-1.2.9-forge-mc26.3.jar";
             "hash" = "sha512-4tWAR4iZ7r97DB//Se8fynxzQiIbD3E+Z/OYUD/B315L7evdpDJrVG3EiQ/MP77e88TBl1LiCPkXda7p4JVt0Q==";
         };
+        _71Yj3esO = {
+            "id" = "71Yj3esO";
+            "file" = "chunkloaders-1.2.9-fabric-mc26.4.jar";
+            "hash" = "sha512-5JQW8xp7oX0IV8nmsKIZW3fRAoGSbrOv/w7Wc+ThIXyczraRbw4Cm0jll58twslkbzThSIk9nnGdD6zkkmKjHQ==";
+        };
+        _pHZWYSG2 = {
+            "id" = "pHZWYSG2";
+            "file" = "chunkloaders-1.2.9-neoforge-mc26.4.jar";
+            "hash" = "sha512-4Bw5Kil3A8FioSOYJhnxNJDuPzYuDhuk0QSRyxLYJG9e6ML7W+JNuPYwvxod8dNHGTy3uhgJSMYmsA92fb8hbA==";
+        };
     in {
         "QkC27JF4" = _QkC27JF4;
         "o74IwwFQ" = _o74IwwFQ;
@@ -1238,6 +1248,8 @@ let
         "mdPW4Vds" = _mdPW4Vds;
         "55Xtc5xr" = _55Xtc5xr;
         "bSTYnZgS" = _bSTYnZgS;
+        "71Yj3esO" = _71Yj3esO;
+        "pHZWYSG2" = _pHZWYSG2;
         "forge-1.12" = _6RtABTVf;
         "forge-1.12.1" = _6RtABTVf;
         "forge-1.12.2" = _6RtABTVf;
@@ -1318,6 +1330,7 @@ let
         "fabric-26.1.2" = _78s3Ulp1;
         "fabric-26.2" = _Lgsy83RX;
         "fabric-26.3" = _mdPW4Vds;
+        "fabric-26.4" = _71Yj3esO;
         "neoforge-1.12" = _tfYf5GO3;
         "neoforge-1.12.1" = _tfYf5GO3;
         "neoforge-1.12.2" = _tfYf5GO3;
@@ -1368,6 +1381,7 @@ let
         "neoforge-26.1.2" = _Iy64Jptk;
         "neoforge-26.2" = _dXsjVgZn;
         "neoforge-26.3" = _55Xtc5xr;
+        "neoforge-26.4" = _pHZWYSG2;
         "quilt-1.18" = _4bZ6eeSU;
         "quilt-1.18.1" = _4bZ6eeSU;
         "quilt-1.18.2" = _4bZ6eeSU;
@@ -1397,6 +1411,7 @@ let
         "quilt-26.1.2" = _78s3Ulp1;
         "quilt-26.2" = _Lgsy83RX;
         "quilt-26.3" = _mdPW4Vds;
+        "quilt-26.4" = _71Yj3esO;
         "pkg-1.2.0-forge-mc1.12" = _QkC27JF4;
         "pkg-1.2.0-forge-mc1.14" = _o74IwwFQ;
         "pkg-1.2.0-forge-mc1.15" = _XzsbbILd;
@@ -1603,7 +1618,9 @@ let
         "pkg-1.2.9-fabric-mc26.3" = _mdPW4Vds;
         "pkg-1.2.9-neoforge-mc26.3" = _55Xtc5xr;
         "pkg-1.2.9-forge-mc26.3" = _bSTYnZgS;
-        "default" = _bSTYnZgS;
+        "pkg-1.2.9-fabric-mc26.4" = _71Yj3esO;
+        "pkg-1.2.9-neoforge-mc26.4" = _pHZWYSG2;
+        "default" = _pHZWYSG2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chunk-loaders";

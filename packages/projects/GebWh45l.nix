@@ -616,6 +616,16 @@ let
             "file" = "cobblemonraiddens-fabric-0.14.4+1.21.1.jar";
             "hash" = "sha512-n+1xNF64MxnP8tBp7GVQowLoeh/k4gapxZuNtgD66bgjEAp2DxUpXCQJA0fpHDFZc2/RduEIpJXM5tZhWzf4rw==";
         };
+        _6kE8QUvF = {
+            "id" = "6kE8QUvF";
+            "file" = "cobblemonraiddens-neoforge-0.14.5+1.21.1.jar";
+            "hash" = "sha512-+c6eJLUqulrwSIgmAr0D6kypEhyiFaEG8Q2Y6CPuaRJN1ytIvjEjk7b2/UhkiVONmRM1wV4hSiOvYZK7SPb32g==";
+        };
+        _X1aeTglu = {
+            "id" = "X1aeTglu";
+            "file" = "cobblemonraiddens-fabric-0.14.5+1.21.1.jar";
+            "hash" = "sha512-vgzd8XmExWGoQV1dTNf/SnSZjlAL2biVnKndARs9mMTOaUlsd//KXJewVOCy/6jiQylbzpXIAiL4f7Vyb7+hnw==";
+        };
     in {
         "TA26XHgo" = _TA26XHgo;
         "FuKSO9xD" = _FuKSO9xD;
@@ -740,8 +750,10 @@ let
         "PgkogCEf" = _PgkogCEf;
         "v0O06Oim" = _v0O06Oim;
         "TdVMQdhR" = _TdVMQdhR;
-        "fabric-1.21.1" = _TdVMQdhR;
-        "neoforge-1.21.1" = _v0O06Oim;
+        "6kE8QUvF" = _6kE8QUvF;
+        "X1aeTglu" = _X1aeTglu;
+        "fabric-1.21.1" = _X1aeTglu;
+        "neoforge-1.21.1" = _6kE8QUvF;
         "pkg-0.3.0+1.21.1" = _FuKSO9xD;
         "pkg-0.3.2+1.21.1" = _c1ptr2i7;
         "pkg-0.3.3+1.21.1" = _a2v4f4w2;
@@ -804,7 +816,8 @@ let
         "pkg-0.14.2+1.21.1" = _JTE8MBUf;
         "pkg-0.14.3+1.21.1" = _PgkogCEf;
         "pkg-0.14.4+1.21.1" = _TdVMQdhR;
-        "default" = _TdVMQdhR;
+        "pkg-0.14.5+1.21.1" = _X1aeTglu;
+        "default" = _X1aeTglu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemonraiddens";

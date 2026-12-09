@@ -161,6 +161,11 @@ let
             "file" = "dynres-26.3.0.jar";
             "hash" = "sha512-nHgjGAos/V0xcHXed4LaN1Tgq7Pnj/zmgIGjdTUoKqd5qFrlxIfPgiWKuEvYt6c+CpUVO0EWQpeDAiwurDCoPg==";
         };
+        _NKK12hip = {
+            "id" = "NKK12hip";
+            "file" = "dynres-26.4.0.jar";
+            "hash" = "sha512-iCKf4BzsqTOqlFxnMn0GrlEH87G0x9l6who9zZS70XgfcajJ+nYLK4iKsfOJtEK6USSIqHc+qvFsX4QcuEH15A==";
+        };
     in {
         "9NEgxlEs" = _9NEgxlEs;
         "pnv55e5T" = _pnv55e5T;
@@ -194,6 +199,7 @@ let
         "UCFHi7pd" = _UCFHi7pd;
         "dyGuaIjM" = _dyGuaIjM;
         "gxwIW0Rk" = _gxwIW0Rk;
+        "NKK12hip" = _NKK12hip;
         "fabric-1.16.4" = _9NEgxlEs;
         "fabric-1.16.5" = _pnv55e5T;
         "fabric-1.17" = _thzbZBrR;
@@ -229,6 +235,7 @@ let
         "fabric-26.1.2" = _UCFHi7pd;
         "fabric-26.2" = _dyGuaIjM;
         "fabric-26.3" = _gxwIW0Rk;
+        "fabric-26.4" = _NKK12hip;
         "pkg-1.1" = _9NEgxlEs;
         "pkg-1.1.1" = _pnv55e5T;
         "pkg-1.1.2" = _thzbZBrR;
@@ -261,7 +268,8 @@ let
         "pkg-26.1.0" = _UCFHi7pd;
         "pkg-26.2.0" = _dyGuaIjM;
         "pkg-26.3.0" = _gxwIW0Rk;
-        "default" = _gxwIW0Rk;
+        "pkg-26.4.0" = _NKK12hip;
+        "default" = _NKK12hip;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynres";

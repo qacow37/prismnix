@@ -106,6 +106,21 @@ let
             "file" = "LightingWand-mc26.1-NeoForge-26.0.2.jar";
             "hash" = "sha512-zlANVZc58axGWkU1LTqr7RgEusZtLrJHwoK0AezakhZxPDFvGkSfukBurHnsmyGkxYrDjYvEtv3C0/6zUWO+HQ==";
         };
+        _GLT2Satt = {
+            "id" = "GLT2Satt";
+            "file" = "LightingWand-mc26.2-Fabric-26.2.0.jar";
+            "hash" = "sha512-bv2kuGu/TQyDhFpqmXcwjcziFlM5QsuYlB6w5XmLFe3rPS18yjvaihDWxLbbCdvqeGe/7ZKsguPMU6ytlaFlOw==";
+        };
+        _CR3z06ny = {
+            "id" = "CR3z06ny";
+            "file" = "LightingWand-mc26.3-Fabric-26.3.0.jar";
+            "hash" = "sha512-EZrmIudQdZfCDnJY31QcrFJpdO2RKnSFp1cWRVsVsyeWIAB8ofH8Fcsdvp5Wsc4nA3lhnXdPruNaFOctNezY1w==";
+        };
+        _5bivkx9a = {
+            "id" = "5bivkx9a";
+            "file" = "LightingWand-mc26.4-Fabric-26.4.0.jar";
+            "hash" = "sha512-E94pbXy35Ee6E64hI7+8W52XXE7pFEOmfEJ0bSBlkjVQamfVwJ/VscULnwzvKtKpGgL3Y23/mp20ZxbCJcxoCg==";
+        };
     in {
         "kbrrnOUO" = _kbrrnOUO;
         "ksJ6do1b" = _ksJ6do1b;
@@ -128,6 +143,9 @@ let
         "GE5JO6rA" = _GE5JO6rA;
         "DP3615OJ" = _DP3615OJ;
         "qkCokzSI" = _qkCokzSI;
+        "GLT2Satt" = _GLT2Satt;
+        "CR3z06ny" = _CR3z06ny;
+        "5bivkx9a" = _5bivkx9a;
         "fabric-1.19" = _kbrrnOUO;
         "fabric-1.19.1" = _kbrrnOUO;
         "fabric-1.19.2" = _kbrrnOUO;
@@ -140,6 +158,9 @@ let
         "fabric-26.1" = _DP3615OJ;
         "fabric-26.1.1" = _DP3615OJ;
         "fabric-26.1.2" = _DP3615OJ;
+        "fabric-26.2" = _GLT2Satt;
+        "fabric-26.3" = _CR3z06ny;
+        "fabric-26.4" = _5bivkx9a;
         "forge-1.19.2" = _q6SBNmDZ;
         "forge-1.18.2" = _WGl22qTw;
         "forge-1.19.3" = _tSxwjzvx;
@@ -152,6 +173,9 @@ let
         "quilt-26.1" = _DP3615OJ;
         "quilt-26.1.1" = _DP3615OJ;
         "quilt-26.1.2" = _DP3615OJ;
+        "quilt-26.2" = _GLT2Satt;
+        "quilt-26.3" = _CR3z06ny;
+        "quilt-26.4" = _5bivkx9a;
         "neoforge-1.20" = _9IWkfX7V;
         "neoforge-1.20.1" = _9IWkfX7V;
         "neoforge-1.21.1" = _NSFmUuxQ;
@@ -177,7 +201,10 @@ let
         "pkg-26.0.1+neoforge" = _GE5JO6rA;
         "pkg-26.0.2+fabric" = _DP3615OJ;
         "pkg-26.0.2+neoforge" = _qkCokzSI;
-        "default" = _qkCokzSI;
+        "pkg-26.2.0+fabric" = _GLT2Satt;
+        "pkg-26.3.0+fabric" = _CR3z06ny;
+        "pkg-26.4.0+fabric" = _5bivkx9a;
+        "default" = _5bivkx9a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lighting-wand";

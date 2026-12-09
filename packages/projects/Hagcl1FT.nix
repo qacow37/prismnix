@@ -1006,6 +1006,11 @@ let
             "file" = "neepmeat-0.38.3-beta+1.20.1.jar";
             "hash" = "sha512-cXElcMglkgubsTz5l8E9sS3/zapgRYXwpNrcn+S2/gjYJt3ElJbjhHcq8s/bBWKDcdJmQkl2PhXr7THKTg630Q==";
         };
+        _OgjnUgbJ = {
+            "id" = "OgjnUgbJ";
+            "file" = "neepmeat-0.40.0-beta+1.20.1.jar";
+            "hash" = "sha512-d+43UPZ4SNBzAk48dZ4GevEcAcjMstw3yNvr9oYFq2+Fi3qBY+oH+/Y0v0eEmbIM8k7VRXlc0tFL/BTrRq2jVQ==";
+        };
     in {
         "3WOS1rbl" = _3WOS1rbl;
         "Zjxitfdn" = _Zjxitfdn;
@@ -1208,11 +1213,12 @@ let
         "x8d6Xg2m" = _x8d6Xg2m;
         "Mu4kxu0h" = _Mu4kxu0h;
         "GCiKcjVU" = _GCiKcjVU;
+        "OgjnUgbJ" = _OgjnUgbJ;
         "fabric-1.18.2" = _UpyGZDDx;
         "fabric-1.18" = _UpyGZDDx;
         "fabric-1.18.1" = _UpyGZDDx;
         "fabric-1.19.2" = _hSGx9Rdv;
-        "fabric-1.20.1" = _GCiKcjVU;
+        "fabric-1.20.1" = _OgjnUgbJ;
         "pkg-0.1.1-alpha" = _3WOS1rbl;
         "pkg-0.1.2-alpha" = _Zjxitfdn;
         "pkg-0.1.3-alpha" = _H1P8DYew;
@@ -1414,7 +1420,8 @@ let
         "pkg-0.38.1-beta+1.20.1" = _x8d6Xg2m;
         "pkg-0.38.2-beta+1.20.1" = _Mu4kxu0h;
         "pkg-0.38.3-beta+1.20.1" = _GCiKcjVU;
-        "default" = _GCiKcjVU;
+        "pkg-0.40.0-beta+1.20.1" = _OgjnUgbJ;
+        "default" = _OgjnUgbJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neepmeat";

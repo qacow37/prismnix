@@ -691,6 +691,16 @@ let
             "file" = "SillyEatables_v5.1.0-rc.1_mc26.3-26.4rc1.zip";
             "hash" = "sha512-d38HhzqHMmE+0IaYTETXfwgOyMVeDoRSHr8zllt59xkouZXVcVEjwz16TBeHqmigKhjk93j3P8ONem0T1Kx/ew==";
         };
+        _NPiuvhSJ = {
+            "id" = "NPiuvhSJ";
+            "file" = "SillyEatables_v5.1.0_mc26.3-26.4.zip";
+            "hash" = "sha512-XtVFfl16ENC5NeKfzVyW8HwumQgKolyb1ZUl/7t2RWZFnvQMekAGsdumlJ+cktWS2gMmR56lNhd+SHXu0BpuVA==";
+        };
+        _QpRZrT5S = {
+            "id" = "QpRZrT5S";
+            "file" = "SillyEatables_v5.1.0+mod_mc26.3-26.4.jar";
+            "hash" = "sha512-0DwAkAggb0f4GE7Myoez8v1LUQ9kwyeQFgifMLlkk63sWI7g44oc0rMe+iBgmdEsWRccKymWKY0diQTfmkos4Q==";
+        };
     in {
         "rHohm5Zt" = _rHohm5Zt;
         "aC37Awjc" = _aC37Awjc;
@@ -830,6 +840,8 @@ let
         "VAqWXLot" = _VAqWXLot;
         "va4seGSJ" = _va4seGSJ;
         "9axj8WAB" = _9axj8WAB;
+        "NPiuvhSJ" = _NPiuvhSJ;
+        "QpRZrT5S" = _QpRZrT5S;
         "datapack-24w13a" = _aC37Awjc;
         "datapack-24w14a" = _aC37Awjc;
         "datapack-1.20.5-pre1" = _wB9zYdFT;
@@ -998,7 +1010,7 @@ let
         "datapack-26.3-rc-1" = _YwsbXsN1;
         "datapack-26.3-rc-2" = _YwsbXsN1;
         "datapack-26.3-rc-3" = _YwsbXsN1;
-        "datapack-26.3" = _9axj8WAB;
+        "datapack-26.3" = _NPiuvhSJ;
         "datapack-26.4-snapshot-1" = _9axj8WAB;
         "datapack-26.4-snapshot-2" = _9axj8WAB;
         "datapack-26.4-snapshot-3" = _9axj8WAB;
@@ -1013,6 +1025,7 @@ let
         "datapack-26.4-pre-2" = _9axj8WAB;
         "datapack-26.4-pre-3" = _9axj8WAB;
         "datapack-26.4-rc-1" = _9axj8WAB;
+        "datapack-26.4" = _NPiuvhSJ;
         "fabric-1.20.5" = _dUNUGIMw;
         "fabric-1.20.6-rc1" = _tjF7Nvw5;
         "fabric-1.20.6" = _dUNUGIMw;
@@ -1032,7 +1045,8 @@ let
         "fabric-26.1.1" = _oVpaJYK7;
         "fabric-26.1.2" = _oVpaJYK7;
         "fabric-26.2" = _oVpaJYK7;
-        "fabric-26.3" = _VAqWXLot;
+        "fabric-26.3" = _QpRZrT5S;
+        "fabric-26.4" = _QpRZrT5S;
         "quilt-1.20.5" = _dUNUGIMw;
         "quilt-1.20.6-rc1" = _tjF7Nvw5;
         "quilt-1.20.6" = _dUNUGIMw;
@@ -1052,7 +1066,8 @@ let
         "quilt-26.1.1" = _oVpaJYK7;
         "quilt-26.1.2" = _oVpaJYK7;
         "quilt-26.2" = _oVpaJYK7;
-        "quilt-26.3" = _VAqWXLot;
+        "quilt-26.3" = _QpRZrT5S;
+        "quilt-26.4" = _QpRZrT5S;
         "forge-1.21.5" = _G883XuBc;
         "forge-1.21.6" = _G883XuBc;
         "forge-1.21.7" = _G883XuBc;
@@ -1064,7 +1079,8 @@ let
         "forge-26.1.1" = _oVpaJYK7;
         "forge-26.1.2" = _oVpaJYK7;
         "forge-26.2" = _oVpaJYK7;
-        "forge-26.3" = _VAqWXLot;
+        "forge-26.3" = _QpRZrT5S;
+        "forge-26.4" = _QpRZrT5S;
         "neoforge-1.21.5" = _G883XuBc;
         "neoforge-1.21.6" = _G883XuBc;
         "neoforge-1.21.7" = _G883XuBc;
@@ -1076,7 +1092,8 @@ let
         "neoforge-26.1.1" = _oVpaJYK7;
         "neoforge-26.1.2" = _oVpaJYK7;
         "neoforge-26.2" = _oVpaJYK7;
-        "neoforge-26.3" = _VAqWXLot;
+        "neoforge-26.3" = _QpRZrT5S;
+        "neoforge-26.4" = _QpRZrT5S;
         "pkg-v1.0.0-beta1" = _rHohm5Zt;
         "pkg-v1.0.0-beta2" = _aC37Awjc;
         "pkg-v1.0.0-beta3" = _PC79mssO;
@@ -1215,7 +1232,9 @@ let
         "pkg-v5.0.0+mod" = _VAqWXLot;
         "pkg-v5.1.0-pre.1" = _va4seGSJ;
         "pkg-v5.1.0-rc.1" = _9axj8WAB;
-        "default" = _9axj8WAB;
+        "pkg-v5.1.0" = _NPiuvhSJ;
+        "pkg-v5.1.0+mod" = _QpRZrT5S;
+        "default" = _QpRZrT5S;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silly-eatables";

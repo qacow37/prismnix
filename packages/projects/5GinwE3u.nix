@@ -36,6 +36,11 @@ let
             "file" = "Butterflies.zip";
             "hash" = "sha512-HFlndlvqoLFKPMt0neZ1Ka8qi/7mBpMvIBK1KRSzJoiCSE798Io0ZobIh+znPKjk6R6N6/tI+p9yMmoISNGrPg==";
         };
+        _sROiuF7f = {
+            "id" = "sROiuF7f";
+            "file" = "Butterflies.zip";
+            "hash" = "sha512-6lhAbaeg81DMx1jadQZDLvozfr9TMFnnkmZuybrnujcfKiPG8J8KP6EL/NblFYwUDDVCgVTKLY3BdFOKzY8P5Q==";
+        };
     in {
         "TfxU7pCb" = _TfxU7pCb;
         "lcxVce7A" = _lcxVce7A;
@@ -44,6 +49,7 @@ let
         "JxIRGgws" = _JxIRGgws;
         "tdBFj7JW" = _tdBFj7JW;
         "fepi9ogK" = _fepi9ogK;
+        "sROiuF7f" = _sROiuF7f;
         "minecraft-1.20" = _TfxU7pCb;
         "minecraft-1.20.1" = _TfxU7pCb;
         "minecraft-1.20.2" = _3GYht8WL;
@@ -60,14 +66,15 @@ let
         "minecraft-1.21.6" = _3GYht8WL;
         "minecraft-1.21.7" = _3GYht8WL;
         "minecraft-1.21.8" = _3GYht8WL;
-        "minecraft-1.21.9" = _fepi9ogK;
-        "minecraft-1.21.10" = _fepi9ogK;
-        "minecraft-1.21.11" = _fepi9ogK;
-        "minecraft-26.1" = _fepi9ogK;
-        "minecraft-26.1.1" = _fepi9ogK;
-        "minecraft-26.1.2" = _fepi9ogK;
-        "minecraft-26.2" = _fepi9ogK;
-        "minecraft-26.3" = _fepi9ogK;
+        "minecraft-1.21.9" = _sROiuF7f;
+        "minecraft-1.21.10" = _sROiuF7f;
+        "minecraft-1.21.11" = _sROiuF7f;
+        "minecraft-26.1" = _sROiuF7f;
+        "minecraft-26.1.1" = _sROiuF7f;
+        "minecraft-26.1.2" = _sROiuF7f;
+        "minecraft-26.2" = _sROiuF7f;
+        "minecraft-26.3" = _sROiuF7f;
+        "minecraft-26.4" = _sROiuF7f;
         "pkg-1.1.0" = _TfxU7pCb;
         "pkg-1.2.0" = _lcxVce7A;
         "pkg-1.3.0" = _6jaAWFst;
@@ -75,7 +82,8 @@ let
         "pkg-1.5.0" = _JxIRGgws;
         "pkg-1.6.0" = _tdBFj7JW;
         "pkg-1.7.0" = _fepi9ogK;
-        "default" = _fepi9ogK;
+        "pkg-1.8.0" = _sROiuF7f;
+        "default" = _sROiuF7f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "butterflies";

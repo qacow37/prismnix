@@ -81,6 +81,11 @@ let
             "file" = "DisableHotbarWrap-1.0+mc26.3.jar";
             "hash" = "sha512-clhmu99OlMS/oShsOOfYCYfziGCFNIXEMrOb7sk2/m+2ChXXYbpH2N6mNJPhZKRK82ggmO87FRVsSq9IAZROLw==";
         };
+        _k1MMJFtp = {
+            "id" = "k1MMJFtp";
+            "file" = "DisableHotbarWrap-1.0+mc26.4.jar";
+            "hash" = "sha512-8gAun1asIiiolKi0yyxbfijmHRolnx+DoHKBoqx/nOwlyE1GjnBrzk7AjN4E6aJFqQgOk0kh9mclJD4JAZP7Vg==";
+        };
     in {
         "BPLj9Gg9" = _BPLj9Gg9;
         "aL8ykan8" = _aL8ykan8;
@@ -98,6 +103,7 @@ let
         "yxq7yQQB" = _yxq7yQQB;
         "cXL0yaFN" = _cXL0yaFN;
         "i5xtLf1U" = _i5xtLf1U;
+        "k1MMJFtp" = _k1MMJFtp;
         "fabric-1.21.1" = _BPLj9Gg9;
         "fabric-1.21.2" = _aL8ykan8;
         "fabric-1.21.3" = _8OtE6sTy;
@@ -114,6 +120,7 @@ let
         "fabric-26.1.2" = _yxq7yQQB;
         "fabric-26.2" = _cXL0yaFN;
         "fabric-26.3" = _i5xtLf1U;
+        "fabric-26.4" = _k1MMJFtp;
         "pkg-1.0-MC1.21.1" = _BPLj9Gg9;
         "pkg-1.0-MC1.21.2" = _aL8ykan8;
         "pkg-1.0-mc1.21.3" = _8OtE6sTy;
@@ -130,7 +137,8 @@ let
         "pkg-1.0+mc26.1.2" = _yxq7yQQB;
         "pkg-1.0+mc26.2" = _cXL0yaFN;
         "pkg-1.0+mc26.3" = _i5xtLf1U;
-        "default" = _i5xtLf1U;
+        "pkg-1.0+mc26.4" = _k1MMJFtp;
+        "default" = _k1MMJFtp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "disablehotbarwrap";

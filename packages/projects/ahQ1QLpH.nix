@@ -36,6 +36,11 @@ let
             "file" = "Custom Elytra RP (v1.3) [1.21.9 - 26.3].zip";
             "hash" = "sha512-6O2ZLX+OhjLHTwM4FOOqEFv1v1zuzpdq2UWPTniWWU03gyH0/dcGz2XorfiB+BGcwulabPj8uzCnpJ/vCd6FNg==";
         };
+        _12t9kuAJ = {
+            "id" = "12t9kuAJ";
+            "file" = "Custom Elytra RP (v1.3) [1.21.9 - 26.4].zip";
+            "hash" = "sha512-IJ7EzRSwY2lc/ZR+FEKomzOGzKWkOyIqadlqvCcz/RawEfyZNvfI5p1WaxC7vO1s75J5DxCJoG2/lYnkm+qLVQ==";
+        };
     in {
         "gvX8FGtK" = _gvX8FGtK;
         "LapnXw1c" = _LapnXw1c;
@@ -44,23 +49,25 @@ let
         "qwabvLZ1" = _qwabvLZ1;
         "tttSjF77" = _tttSjF77;
         "KhQ17AXU" = _KhQ17AXU;
+        "12t9kuAJ" = _12t9kuAJ;
         "minecraft-1.21.5" = _gvX8FGtK;
         "minecraft-1.21.6" = _gvX8FGtK;
         "minecraft-1.21.7" = _gvX8FGtK;
         "minecraft-1.21.8" = _gvX8FGtK;
-        "minecraft-1.21.9" = _KhQ17AXU;
-        "minecraft-1.21.10" = _KhQ17AXU;
-        "minecraft-1.21.11" = _KhQ17AXU;
-        "minecraft-26.1" = _KhQ17AXU;
-        "minecraft-26.1.1" = _KhQ17AXU;
-        "minecraft-26.1.2" = _KhQ17AXU;
-        "minecraft-26.2" = _KhQ17AXU;
-        "minecraft-26.3" = _KhQ17AXU;
+        "minecraft-1.21.9" = _12t9kuAJ;
+        "minecraft-1.21.10" = _12t9kuAJ;
+        "minecraft-1.21.11" = _12t9kuAJ;
+        "minecraft-26.1" = _12t9kuAJ;
+        "minecraft-26.1.1" = _12t9kuAJ;
+        "minecraft-26.1.2" = _12t9kuAJ;
+        "minecraft-26.2" = _12t9kuAJ;
+        "minecraft-26.3" = _12t9kuAJ;
+        "minecraft-26.4" = _12t9kuAJ;
         "pkg-1.0" = _5PZJKGtP;
         "pkg-1.1" = _qwabvLZ1;
         "pkg-1.2" = _tttSjF77;
-        "pkg-1.3" = _KhQ17AXU;
-        "default" = _KhQ17AXU;
+        "pkg-1.3" = _12t9kuAJ;
+        "default" = _12t9kuAJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-elytra-rp";

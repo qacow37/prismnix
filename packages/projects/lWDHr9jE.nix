@@ -1741,6 +1741,16 @@ let
             "file" = "tectonic-3.1.0+beta2-neoforge-26.3.jar";
             "hash" = "sha512-/1FDLw+5OzKPNCx478uwqzR3Pc94ZP/Pm7sZjs9O4oFqNdxeRuY7c8UdHaCcqpwmNc4SeNI8+Ca0IqB7YoAHFA==";
         };
+        _mV39DWj6 = {
+            "id" = "mV39DWj6";
+            "file" = "tectonic-3.1.0+beta3-fabric-26.3.jar";
+            "hash" = "sha512-tB+X49LkoLXD0WOrtGy6N3mx0BSXNyVNMcer9DwmiB9BFOzxqs2LOsLiiu9mYcSGzMUwBlliyg+SMt5iN2QDJA==";
+        };
+        _MJhdPB0E = {
+            "id" = "MJhdPB0E";
+            "file" = "tectonic-3.1.0+beta3-neoforge-26.3.jar";
+            "hash" = "sha512-Z5vCSeEmnhPtokiYdzuCcozLVaH9BDLjUURcmdFJ1SX+eGsxQnunOexVCg99irNxsgNHRBWysF1m6uKrwuNErA==";
+        };
     in {
         "eU3jwc8i" = _eU3jwc8i;
         "etznjsos" = _etznjsos;
@@ -2090,6 +2100,8 @@ let
         "tzhzB8SC" = _tzhzB8SC;
         "rKBGygwM" = _rKBGygwM;
         "qHk5bepN" = _qHk5bepN;
+        "mV39DWj6" = _mV39DWj6;
+        "MJhdPB0E" = _MJhdPB0E;
         "fabric-1.19" = _XsX5AVbj;
         "fabric-1.19.1" = _XsX5AVbj;
         "fabric-1.19.2" = _XsX5AVbj;
@@ -2122,7 +2134,7 @@ let
         "fabric-26.1.1" = _5v9Cz8zS;
         "fabric-26.1.2" = _5v9Cz8zS;
         "fabric-26.2" = _tGbplDzo;
-        "fabric-26.3" = _rKBGygwM;
+        "fabric-26.3" = _mV39DWj6;
         "forge-1.19" = _IzZfgym7;
         "forge-1.19.1" = _IzZfgym7;
         "forge-1.19.2" = _IzZfgym7;
@@ -2214,7 +2226,7 @@ let
         "neoforge-26.1.1" = _RNLd3nvP;
         "neoforge-26.1.2" = _RNLd3nvP;
         "neoforge-26.2" = _c7tXsFY6;
-        "neoforge-26.3" = _qHk5bepN;
+        "neoforge-26.3" = _MJhdPB0E;
         "pkg-1.0.0" = _eU3jwc8i;
         "pkg-1.0.1" = _etznjsos;
         "pkg-1.0.1a" = _FwjITjTl;
@@ -2376,7 +2388,9 @@ let
         "pkg-3.0.32-neoforge-26.3" = _tzhzB8SC;
         "pkg-3.1.0+beta2-fabric-26.3" = _rKBGygwM;
         "pkg-3.1.0+beta2-neoforge-26.3" = _qHk5bepN;
-        "default" = _qHk5bepN;
+        "pkg-3.1.0+beta3-fabric-26.3" = _mV39DWj6;
+        "pkg-3.1.0+beta3-neoforge-26.3" = _MJhdPB0E;
+        "default" = _MJhdPB0E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tectonic";

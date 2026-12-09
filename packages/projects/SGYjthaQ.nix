@@ -66,6 +66,11 @@ let
             "file" = "starrygui_3.0_v1.21.1.zip";
             "hash" = "sha512-tJKIsk+rqE35ObWiWQOH434iHnuAwVNAfwscd4zNF5cFYaKeDR6sFVN9fZsfWtj7/amuMI/CRVoxj7vENhiTOQ==";
         };
+        _iknKBsXh = {
+            "id" = "iknKBsXh";
+            "file" = "starrygui_3.1_v26.4.zip";
+            "hash" = "sha512-08fQ7/PYM8UjoFppfjSFgCAToEfRftAL9KBHLPHhIqm/LNRSfldPgTgueSdualkrB/B2XZHjEB2anWMc5t4pww==";
+        };
     in {
         "TFrBVKJc" = _TFrBVKJc;
         "eBf0qZzs" = _eBf0qZzs;
@@ -80,6 +85,7 @@ let
         "4lyVBpfE" = _4lyVBpfE;
         "FRf6gNfp" = _FRf6gNfp;
         "5FzmmInw" = _5FzmmInw;
+        "iknKBsXh" = _iknKBsXh;
         "minecraft-1.20" = _4lyVBpfE;
         "minecraft-1.20.1" = _4lyVBpfE;
         "minecraft-1.20.2" = _eBf0qZzs;
@@ -99,6 +105,7 @@ let
         "minecraft-26.1.1" = _Y4vlgqab;
         "minecraft-26.1.2" = _Y4vlgqab;
         "minecraft-26.2" = _FRf6gNfp;
+        "minecraft-26.4" = _iknKBsXh;
         "pkg-1" = _TFrBVKJc;
         "pkg-2" = _eBf0qZzs;
         "pkg-3" = _lzMMx7z1;
@@ -112,7 +119,8 @@ let
         "pkg-10.1" = _4lyVBpfE;
         "pkg-11" = _FRf6gNfp;
         "pkg-12" = _5FzmmInw;
-        "default" = _5FzmmInw;
+        "pkg-13" = _iknKBsXh;
+        "default" = _iknKBsXh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "starry-gui-and-hotbar";

@@ -201,6 +201,16 @@ let
             "file" = "redstone-additions-6.0.3.jar";
             "hash" = "sha512-+1ff3NTFxWX1AL2y3tJR1Fg5PwoNlUyHgkyYF54lhbsy4pbp5CK2wTRSuAO5/RjL3mUw4Yx9bZPgqzSLgqy0Uw==";
         };
+        _lpRcJ5Nh = {
+            "id" = "lpRcJ5Nh";
+            "file" = "redstone_additions_v6.0.4(RELEASE)-0000.zip";
+            "hash" = "sha512-VW7552PhYpP0dF3wLSAfD7sGVjrdd5lWjPyvGFR47B5gfkgGxqW+l1OgulX81K+QDfmd7S/+dqJSZOY8DhpdDg==";
+        };
+        _wInp56GH = {
+            "id" = "wInp56GH";
+            "file" = "redstone-additions-6.0.4.jar";
+            "hash" = "sha512-mDFyizXEeNAiaiQCBMM1EA4zYfyTD53Kp6vJ41GRleU4nTpAkV7y0T3/zYq1/u3TBIqbBFNAGAFBbaJdiZwJJA==";
+        };
     in {
         "aWHxIOLn" = _aWHxIOLn;
         "2NwE5nkp" = _2NwE5nkp;
@@ -242,6 +252,8 @@ let
         "dghAHJqv" = _dghAHJqv;
         "c912sswe" = _c912sswe;
         "oSmp95lL" = _oSmp95lL;
+        "lpRcJ5Nh" = _lpRcJ5Nh;
+        "wInp56GH" = _wInp56GH;
         "datapack-1.21.10" = _Zyu4c6rI;
         "datapack-1.21.9" = _Zyu4c6rI;
         "datapack-1.21.11" = _Zyu4c6rI;
@@ -250,7 +262,7 @@ let
         "datapack-26.1.1" = _Zyu4c6rI;
         "datapack-26.1.2" = _Zyu4c6rI;
         "datapack-26.2" = _Zyu4c6rI;
-        "datapack-26.3" = _c912sswe;
+        "datapack-26.3" = _lpRcJ5Nh;
         "fabric-1.21.9" = _VJZ2Kymi;
         "fabric-1.21.10" = _VJZ2Kymi;
         "fabric-1.21.11" = _VJZ2Kymi;
@@ -258,7 +270,7 @@ let
         "fabric-26.1.1" = _VJZ2Kymi;
         "fabric-26.1.2" = _VJZ2Kymi;
         "fabric-26.2" = _VJZ2Kymi;
-        "fabric-26.3" = _oSmp95lL;
+        "fabric-26.3" = _wInp56GH;
         "forge-1.21.9" = _VJZ2Kymi;
         "forge-1.21.10" = _VJZ2Kymi;
         "forge-1.21.11" = _VJZ2Kymi;
@@ -266,7 +278,7 @@ let
         "forge-26.1.1" = _VJZ2Kymi;
         "forge-26.1.2" = _VJZ2Kymi;
         "forge-26.2" = _VJZ2Kymi;
-        "forge-26.3" = _oSmp95lL;
+        "forge-26.3" = _wInp56GH;
         "neoforge-1.21.9" = _VJZ2Kymi;
         "neoforge-1.21.10" = _VJZ2Kymi;
         "neoforge-1.21.11" = _VJZ2Kymi;
@@ -274,7 +286,7 @@ let
         "neoforge-26.1.1" = _VJZ2Kymi;
         "neoforge-26.1.2" = _VJZ2Kymi;
         "neoforge-26.2" = _VJZ2Kymi;
-        "neoforge-26.3" = _oSmp95lL;
+        "neoforge-26.3" = _wInp56GH;
         "quilt-1.21.9" = _VJZ2Kymi;
         "quilt-1.21.10" = _VJZ2Kymi;
         "quilt-1.21.11" = _VJZ2Kymi;
@@ -282,7 +294,7 @@ let
         "quilt-26.1.1" = _VJZ2Kymi;
         "quilt-26.1.2" = _VJZ2Kymi;
         "quilt-26.2" = _VJZ2Kymi;
-        "quilt-26.3" = _oSmp95lL;
+        "quilt-26.3" = _wInp56GH;
         "pkg-3.0.0.0000" = _aWHxIOLn;
         "pkg-3.0.0(ALPHA)-0003" = _2NwE5nkp;
         "pkg-v3.0.0(ALPHA)-0004" = _g32md6IE;
@@ -321,7 +333,9 @@ let
         "pkg-6.0.2+mod" = _dghAHJqv;
         "pkg-6.0.3" = _c912sswe;
         "pkg-6.0.3+mod" = _oSmp95lL;
-        "default" = _oSmp95lL;
+        "pkg-6.0.4" = _lpRcJ5Nh;
+        "pkg-6.0.4+mod" = _wInp56GH;
+        "default" = _wInp56GH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "redstone-additions";

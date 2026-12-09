@@ -21,26 +21,45 @@ let
             "file" = "ks-mace-trims-26.3.jar";
             "hash" = "sha512-Oesr/Zm1XrEd9LpphrqWiIMLJoiXh+hhm3wl/ewzQdqYyUowfgeAMRbAxhLVRzxgrYiP5R43iYydSMficqWBKA==";
         };
+        _c6uHXtN4 = {
+            "id" = "c6uHXtN4";
+            "file" = "ks_mace_trims_26.4.zip";
+            "hash" = "sha512-7H4BkuvxsWWit+vIpUZQA5BX2YsGf+xJ3tZ5KXB7HYP164K3rLaQ1jGoLPO4SN5daq8RZalgkfubcTJGfML4DQ==";
+        };
+        _w4Whtx1W = {
+            "id" = "w4Whtx1W";
+            "file" = "ks-mace-trims-26.4.jar";
+            "hash" = "sha512-Or/bjlto+HkpX58MYanOvOtAeXbejZfpf0dfbYgOw6NNQtebxz+fnGfKtbs6tcO9Yp2ea8bW9qJLhUyxTLhiBg==";
+        };
     in {
         "ccJeRUj8" = _ccJeRUj8;
         "rhOuD0vW" = _rhOuD0vW;
         "leaXQ51x" = _leaXQ51x;
         "No9XkXag" = _No9XkXag;
+        "c6uHXtN4" = _c6uHXtN4;
+        "w4Whtx1W" = _w4Whtx1W;
         "datapack-26.2" = _ccJeRUj8;
         "datapack-26.3" = _leaXQ51x;
+        "datapack-26.4" = _c6uHXtN4;
         "fabric-26.2" = _rhOuD0vW;
         "fabric-26.3" = _No9XkXag;
+        "fabric-26.4" = _w4Whtx1W;
         "forge-26.2" = _rhOuD0vW;
         "forge-26.3" = _No9XkXag;
+        "forge-26.4" = _w4Whtx1W;
         "neoforge-26.2" = _rhOuD0vW;
         "neoforge-26.3" = _No9XkXag;
+        "neoforge-26.4" = _w4Whtx1W;
         "quilt-26.2" = _rhOuD0vW;
         "quilt-26.3" = _No9XkXag;
+        "quilt-26.4" = _w4Whtx1W;
         "pkg-26.2" = _ccJeRUj8;
         "pkg-26.2+mod" = _rhOuD0vW;
         "pkg-26.3" = _leaXQ51x;
         "pkg-26.3+mod" = _No9XkXag;
-        "default" = _No9XkXag;
+        "pkg-26.4" = _c6uHXtN4;
+        "pkg-26.4+mod" = _w4Whtx1W;
+        "default" = _w4Whtx1W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ks-mace-trims";

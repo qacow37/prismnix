@@ -141,6 +141,16 @@ let
             "file" = "morefrogs-fabric-26.3-1.26.10.1.jar";
             "hash" = "sha512-mdAnb91RvGrjhfoy519DVsFGThTUk08H1gAudqlP40gp/QOYSoq/oTekLY1vfBmp7TUTcaOmbj1B4xEUypTBPg==";
         };
+        _PneJwSAT = {
+            "id" = "PneJwSAT";
+            "file" = "morefrogs-fabric-26.4-1.26.10.1.jar";
+            "hash" = "sha512-G5BUyQwn1P6wXrMRtupm4rplb85RwKq0zTGVPV4AMux4oCCLgsmlvWkeotkSIQIvJwwC4N6KEA6i1aT2cB/FGA==";
+        };
+        _9Gqc517E = {
+            "id" = "9Gqc517E";
+            "file" = "morefrogs-neoforge-26.4-1.26.10.1.jar";
+            "hash" = "sha512-0RYEKE4ivniZk9L61Uqx20BU3iw+zGCDvVDIOz+usErqX9tw5QZDd2l+xJs/Bk9bKg3NyLo1LSdagbv+taM53Q==";
+        };
     in {
         "74sgjqBG" = _74sgjqBG;
         "CmT97aef" = _CmT97aef;
@@ -170,6 +180,8 @@ let
         "oraY9M6k" = _oraY9M6k;
         "sQkylwFg" = _sQkylwFg;
         "q0cysaUV" = _q0cysaUV;
+        "PneJwSAT" = _PneJwSAT;
+        "9Gqc517E" = _9Gqc517E;
         "fabric-1.19" = _pZj4dj9Q;
         "fabric-1.19.1" = _pZj4dj9Q;
         "fabric-1.19.2" = _pZj4dj9Q;
@@ -192,6 +204,7 @@ let
         "fabric-26.3-snapshot-10" = _R1R4wAJz;
         "fabric-26.3-pre-1" = _R1R4wAJz;
         "fabric-26.3" = _q0cysaUV;
+        "fabric-26.4" = _PneJwSAT;
         "quilt-1.19" = _pZj4dj9Q;
         "quilt-1.19.1" = _pZj4dj9Q;
         "quilt-1.19.2" = _pZj4dj9Q;
@@ -214,6 +227,7 @@ let
         "quilt-26.3-snapshot-10" = _R1R4wAJz;
         "quilt-26.3-pre-1" = _R1R4wAJz;
         "quilt-26.3" = _q0cysaUV;
+        "quilt-26.4" = _PneJwSAT;
         "forge-1.19" = _OoDjNctZ;
         "forge-1.19.1" = _OoDjNctZ;
         "forge-1.19.2" = _OoDjNctZ;
@@ -234,6 +248,7 @@ let
         "neoforge-26.3-snapshot-10" = _u7LFtbgY;
         "neoforge-26.3-pre-1" = _u7LFtbgY;
         "neoforge-26.3" = _sQkylwFg;
+        "neoforge-26.4" = _9Gqc517E;
         "pkg-1.19-1.0.0" = _74sgjqBG;
         "pkg-1.19-1.0.0-forge" = _CmT97aef;
         "pkg-1.19-1.1.0-fabric" = _e0JHhDVB;
@@ -255,8 +270,8 @@ let
         "pkg-1.26.7.4" = _sXKweLS3;
         "pkg-1.26.9.1" = _ojP16Dh1;
         "pkg-1.26.9.2" = _u7LFtbgY;
-        "pkg-1.26.10.1" = _q0cysaUV;
-        "default" = _q0cysaUV;
+        "pkg-1.26.10.1" = _9Gqc517E;
+        "default" = _9Gqc517E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "morefrogs";

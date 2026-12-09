@@ -151,6 +151,11 @@ let
             "file" = "spanishdelight-26.3-1.0.12.jar";
             "hash" = "sha512-p2PABCTZfdXcstksVZFFsWYs4J/uZXwX5HntNlJEv0Rp0YVtFMrFl6Cc3L624eV0spgBmvMAXZ/cXPDiTsIX8w==";
         };
+        _te5GpERX = {
+            "id" = "te5GpERX";
+            "file" = "spanishdelight-26.4-1.0.13.jar";
+            "hash" = "sha512-NUzVNzJ57fTia+Ie/7IzJROInJsmxwBPVLhR+WQ42yYH2zPr8rYJtBb0p6qygVgwIWGLO4ElP87+TCzpMO/vvA==";
+        };
     in {
         "weENUffS" = _weENUffS;
         "NqqSQRdi" = _NqqSQRdi;
@@ -182,6 +187,7 @@ let
         "PoAm1rBj" = _PoAm1rBj;
         "Eo49hUEj" = _Eo49hUEj;
         "FGGGJ0bS" = _FGGGJ0bS;
+        "te5GpERX" = _te5GpERX;
         "fabric-1.20.1" = _poubiwle;
         "fabric-1.21.1" = _XleCs4Bu;
         "fabric-1.21.5" = _Jlys9eOC;
@@ -196,6 +202,7 @@ let
         "fabric-26.1.2" = _PoAm1rBj;
         "fabric-26.2" = _Eo49hUEj;
         "fabric-26.3" = _FGGGJ0bS;
+        "fabric-26.4" = _te5GpERX;
         "quilt-1.20.1" = _poubiwle;
         "quilt-1.21.1" = _XleCs4Bu;
         "quilt-1.21.5" = _Jlys9eOC;
@@ -210,6 +217,7 @@ let
         "quilt-26.1.2" = _PoAm1rBj;
         "quilt-26.2" = _Eo49hUEj;
         "quilt-26.3" = _FGGGJ0bS;
+        "quilt-26.4" = _te5GpERX;
         "pkg-1.0.0" = _weENUffS;
         "pkg-1.0.1" = _NqqSQRdi;
         "pkg-1.0.2" = _VSOkIh8g;
@@ -239,7 +247,8 @@ let
         "pkg-26.1.2-1.0.10" = _PoAm1rBj;
         "pkg-26.2-1.0.11" = _Eo49hUEj;
         "pkg-26.3-1.0.12" = _FGGGJ0bS;
-        "default" = _FGGGJ0bS;
+        "pkg-26.4-1.0.13" = _te5GpERX;
+        "default" = _te5GpERX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spanish-delight-refabricated";

@@ -91,6 +91,21 @@ let
             "file" = "cobbletwoclient-2.2.43.jar";
             "hash" = "sha512-dmgxvB4fXAYrXiAZeU9I6swkdvKBmZX4GlYJavPJRM4/8Mh9YsbPvKLq6muCOkD8ZSah5I/3PX/gE2wT/TAwkQ==";
         };
+        _KYUYHPbx = {
+            "id" = "KYUYHPbx";
+            "file" = "cobbletwoclient-2.2.50.jar";
+            "hash" = "sha512-k4WTeOpD+NexW/HVdqIGALGypnLadZwdqmJ68zKbh1wAm9Y3ZIqgOggAOKExHXTX0gHZTdIJP4QwwlEmry5FWQ==";
+        };
+        _qd44P8Of = {
+            "id" = "qd44P8Of";
+            "file" = "cobbletwoclient-2.2.53.jar";
+            "hash" = "sha512-2siq8slQccotadscFuNSvv7tKEa0X9dFXtf5Xfft8gVZcWPm1B95sLhVxRNZPnQWm/+3qUgX+HVwzHrb1/zM2g==";
+        };
+        _wMv21YvP = {
+            "id" = "wMv21YvP";
+            "file" = "cobbletwoclient-2.2.54.jar";
+            "hash" = "sha512-ULTP/ZETVob7Z0959EKTl0E5wF8uKUF1VRwHj6WcRtNeN5u1EOABO+PkLwRNAMcr+TF8QywzEeDWLyxOKj3bbg==";
+        };
     in {
         "XOi0Vixp" = _XOi0Vixp;
         "DOEddPtd" = _DOEddPtd;
@@ -110,7 +125,10 @@ let
         "um0PhrvI" = _um0PhrvI;
         "fe8PbUek" = _fe8PbUek;
         "AhILHIS0" = _AhILHIS0;
-        "fabric-1.21.1" = _AhILHIS0;
+        "KYUYHPbx" = _KYUYHPbx;
+        "qd44P8Of" = _qd44P8Of;
+        "wMv21YvP" = _wMv21YvP;
+        "fabric-1.21.1" = _wMv21YvP;
         "fabric-1.21.11" = _i1FQ17Dt;
         "fabric-1.21.10" = _i1FQ17Dt;
         "fabric-1.21.9" = _i1FQ17Dt;
@@ -138,7 +156,10 @@ let
         "pkg-2.2.41" = _um0PhrvI;
         "pkg-2.2.42" = _fe8PbUek;
         "pkg-2.2.43" = _AhILHIS0;
-        "default" = _AhILHIS0;
+        "pkg-2.2.50" = _KYUYHPbx;
+        "pkg-2.2.53" = _qd44P8Of;
+        "pkg-2.2.54" = _wMv21YvP;
+        "default" = _wMv21YvP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobbletwoclient";

@@ -261,6 +261,16 @@ let
             "file" = "AtlasViewer-neoforge-18.0.1.jar";
             "hash" = "sha512-UDas/jkP59xeHTZqY5xaoZk0+3ubzokmy9huQ/EYpbcHaMdmT7n/q6EOSu6YyH/vdv/QB3DGhwNqKVOEqOfuVA==";
         };
+        _Q4SiKA8x = {
+            "id" = "Q4SiKA8x";
+            "file" = "AtlasViewer-fabric-19.0.0.jar";
+            "hash" = "sha512-dl1m5sloMd6ArpzHn+86TrPgnFiEa6Lg222h9DfYPZ7H/BLzUK4Jf8pshk3wfANXVM97NJzzlK6ztapfA5+MLg==";
+        };
+        _r7CKF3Bk = {
+            "id" = "r7CKF3Bk";
+            "file" = "AtlasViewer-neoforge-19.0.0.jar";
+            "hash" = "sha512-YxnZw3tMyM+YAn+dLGcNu9oyh/bkB764CdpXE0DAT+2jCrqJlCXu9PZOu3ReGr4QosRiYa1wi8zxcPNKUhve1Q==";
+        };
     in {
         "9TswhQsf" = _9TswhQsf;
         "tcit7ld4" = _tcit7ld4;
@@ -314,6 +324,8 @@ let
         "gJmTD7Fa" = _gJmTD7Fa;
         "3M0aiI0Q" = _3M0aiI0Q;
         "EYQKp3gr" = _EYQKp3gr;
+        "Q4SiKA8x" = _Q4SiKA8x;
+        "r7CKF3Bk" = _r7CKF3Bk;
         "forge-1.18.2" = _9TswhQsf;
         "forge-1.19.2" = _tcit7ld4;
         "forge-1.19.3" = _rVQDYOIF;
@@ -338,6 +350,7 @@ let
         "neoforge-26.1.2" = _MhjPTlQx;
         "neoforge-26.2" = _yGQmRrml;
         "neoforge-26.3" = _EYQKp3gr;
+        "neoforge-26.4" = _r7CKF3Bk;
         "fabric-1.20.2" = _YFVHuUQw;
         "fabric-1.20.4" = _h99Hdxqz;
         "fabric-1.20.6" = _BZvD4FZ5;
@@ -356,6 +369,7 @@ let
         "fabric-26.1.2" = _TknP9X0X;
         "fabric-26.2" = _O4EC2Ezi;
         "fabric-26.3" = _3M0aiI0Q;
+        "fabric-26.4" = _Q4SiKA8x;
         "pkg-1.1.0" = _9TswhQsf;
         "pkg-2.3.0" = _tcit7ld4;
         "pkg-3.2.0" = _rVQDYOIF;
@@ -385,7 +399,8 @@ let
         "pkg-17.1.0" = _yGQmRrml;
         "pkg-18.0.0" = _gJmTD7Fa;
         "pkg-18.0.1" = _EYQKp3gr;
-        "default" = _EYQKp3gr;
+        "pkg-19.0.0" = _r7CKF3Bk;
+        "default" = _r7CKF3Bk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "atlasviewer";

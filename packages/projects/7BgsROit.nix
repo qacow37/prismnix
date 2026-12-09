@@ -126,6 +126,11 @@ let
             "file" = "advancements_fullscreen-2.0.1+fabric-mc26.3.jar";
             "hash" = "sha512-0u3sBPFqC75PhOet3wR7jMgPB2pT+PMyHqPfe0LbNWJugF+TSZexBnkoMBDmqzKAvgeao0hmu5SVR3ZMqjiXSQ==";
         };
+        _F0BV2Hxu = {
+            "id" = "F0BV2Hxu";
+            "file" = "advancements-fullscreen-2.0.1.jar";
+            "hash" = "sha512-tXuVUXOMAdRIFfYRafmJqlCzR5Tp/pz2B7HmLPTtFp6qwkxkZa7jGE9+DrC8HeV2YQtk/Jw3oXQMJynyXQNbYA==";
+        };
     in {
         "zLfNjpTi" = _zLfNjpTi;
         "uKgi1aRO" = _uKgi1aRO;
@@ -152,6 +157,7 @@ let
         "QnDleZ7G" = _QnDleZ7G;
         "CzA0RGY5" = _CzA0RGY5;
         "c9u0nVfv" = _c9u0nVfv;
+        "F0BV2Hxu" = _F0BV2Hxu;
         "fabric-1.20.5" = _zLfNjpTi;
         "fabric-1.20.6" = _zLfNjpTi;
         "fabric-1.21" = _zLfNjpTi;
@@ -196,6 +202,7 @@ let
         "fabric-1.14.4" = _mQUBC18c;
         "fabric-26.2" = _CzA0RGY5;
         "fabric-26.3" = _c9u0nVfv;
+        "fabric-26.4" = _F0BV2Hxu;
         "neoforge-1.21.11" = _6zLBqWbD;
         "forge-1.21.11" = _oZxLJCmh;
         "quilt-1.21.11" = _NIU1Aklu;
@@ -206,8 +213,8 @@ let
         "pkg-1.2" = _KvXNC78Z;
         "pkg-1.3" = _6qS08ZxA;
         "pkg-2.0.0" = _QnDleZ7G;
-        "pkg-2.0.1" = _c9u0nVfv;
-        "default" = _c9u0nVfv;
+        "pkg-2.0.1" = _F0BV2Hxu;
+        "default" = _F0BV2Hxu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advancements-fullscreen";

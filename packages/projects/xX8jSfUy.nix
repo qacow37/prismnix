@@ -96,6 +96,11 @@ let
             "file" = "ungratefulvillagers-1.0.2+26.3-neoforge.jar";
             "hash" = "sha512-pgutFZpMGBQAWRHpWEKM0G7Q2qajEBqZSc9iWwtYqgcDwLN6Vt7wE4ymWcYufuBssLa3RXmdMgA4up6Vqn/Kjg==";
         };
+        _ViclNSO3 = {
+            "id" = "ViclNSO3";
+            "file" = "ungrateful-villagers-1.0.2+26.4.jar";
+            "hash" = "sha512-gDNacSOQSL8Fd1FUgTbBEMBa8bfbepJtnpo7WWKUZAhnXQNqvCNVfRDKwTInL+4FbRhmdOaAFCD+2fPTYlZJvA==";
+        };
     in {
         "YQ7VUG0B" = _YQ7VUG0B;
         "o9oA5wrc" = _o9oA5wrc;
@@ -116,6 +121,7 @@ let
         "rzXI9uz7" = _rzXI9uz7;
         "V0wrIouV" = _V0wrIouV;
         "zcVq0JR0" = _zcVq0JR0;
+        "ViclNSO3" = _ViclNSO3;
         "fabric-1.21" = _bfH9T004;
         "fabric-1.21.1" = _bfH9T004;
         "fabric-1.21.2" = _bfH9T004;
@@ -138,6 +144,22 @@ let
         "fabric-26.1.2" = _9osrI9vF;
         "fabric-26.2" = _h65riotG;
         "fabric-26.3" = _V0wrIouV;
+        "fabric-26.4-rc-2" = _ViclNSO3;
+        "fabric-26.4-pre-1" = _ViclNSO3;
+        "fabric-26.4-snapshot-8" = _ViclNSO3;
+        "fabric-26.4-snapshot-5" = _ViclNSO3;
+        "fabric-26.4-snapshot-2" = _ViclNSO3;
+        "fabric-26.4-snapshot-1" = _ViclNSO3;
+        "fabric-26.4-snapshot-4" = _ViclNSO3;
+        "fabric-26.4-snapshot-7" = _ViclNSO3;
+        "fabric-26.4-snapshot-10" = _ViclNSO3;
+        "fabric-26.4-rc-1" = _ViclNSO3;
+        "fabric-26.4-pre-3" = _ViclNSO3;
+        "fabric-26.4-pre-2" = _ViclNSO3;
+        "fabric-26.4-snapshot-9" = _ViclNSO3;
+        "fabric-26.4-snapshot-6" = _ViclNSO3;
+        "fabric-26.4-snapshot-3" = _ViclNSO3;
+        "fabric-26.4" = _ViclNSO3;
         "neoforge-26.1" = _hut8KO5Y;
         "neoforge-26.1.1" = _hut8KO5Y;
         "neoforge-26.1.2" = _hut8KO5Y;
@@ -163,7 +185,8 @@ let
         "pkg-1.0.2+26.2-neoforge" = _rzXI9uz7;
         "pkg-1.0.2+26.3" = _V0wrIouV;
         "pkg-1.0.2+26.3-neoforge" = _zcVq0JR0;
-        "default" = _zcVq0JR0;
+        "pkg-1.0.2+26.4" = _ViclNSO3;
+        "default" = _ViclNSO3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ungrateful-villagers";

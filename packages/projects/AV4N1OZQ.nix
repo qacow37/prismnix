@@ -201,6 +201,11 @@ let
             "file" = "revampedwolf-26.3.0-27.2.0.jar";
             "hash" = "sha512-/kHfx/vYZcoe/e3f8t/7GHwdrY+ZqqQk6yl37Z/g2PC5v2lm7yrBaJLFl1Flh2yS/P/g7hsDrTlEvYlo2nGosg==";
         };
+        _MlPGKFVi = {
+            "id" = "MlPGKFVi";
+            "file" = "revampedwolf-26.4-28.0.0.jar";
+            "hash" = "sha512-9rJ6Nzy3NWFgHjbbKvy2qR+aPiD2/uBJpiOlErM8obW5rvGdGpHCAX0c4NK3/i3g3jplGoLermkUHC8F/ZSRFw==";
+        };
     in {
         "nmUwbQq4" = _nmUwbQq4;
         "z0FLTyga" = _z0FLTyga;
@@ -242,6 +247,7 @@ let
         "LanDXTu9" = _LanDXTu9;
         "qG74p9Bc" = _qG74p9Bc;
         "fHWp34BM" = _fHWp34BM;
+        "MlPGKFVi" = _MlPGKFVi;
         "neoforge-1.20.2" = _oT6cOPMf;
         "neoforge-1.20.4" = _pyyXLf9T;
         "neoforge-1.20.5" = _xzdBkEs7;
@@ -267,6 +273,7 @@ let
         "neoforge-26.1.2" = _1iKqWGxT;
         "neoforge-26.2" = _KKixjJBv;
         "neoforge-26.3" = _fHWp34BM;
+        "neoforge-26.4" = _MlPGKFVi;
         "forge-1.20.1" = _pY7zBjxD;
         "pkg-1.20.2-7.0.0" = _nmUwbQq4;
         "pkg-1.20.2-8.0.0" = _z0FLTyga;
@@ -308,7 +315,8 @@ let
         "pkg-26.3.0-27.0.0" = _LanDXTu9;
         "pkg-26.3.0-27.1.0" = _qG74p9Bc;
         "pkg-26.3.0-27.2.0" = _fHWp34BM;
-        "default" = _fHWp34BM;
+        "pkg-26.4-28.0.0" = _MlPGKFVi;
+        "default" = _MlPGKFVi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "revampedwolf";

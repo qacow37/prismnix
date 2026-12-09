@@ -71,6 +71,11 @@ let
             "file" = "XRs GUI v2.4 - mc26.3.zip";
             "hash" = "sha512-kVvDZ4Ckhbb3HsYGd3sOskTAkPjOuNIoRRJcCr6lP3tDG+/OitkH/bpTxmBn4uydEUouMYfDGRhIwtmYER89yg==";
         };
+        _KxyM9Cwt = {
+            "id" = "KxyM9Cwt";
+            "file" = "XRs GUI v2.5 - mc26.4.zip";
+            "hash" = "sha512-A5dXVMT/A6Zfe64rW4EZZ52EsACO09JJRiaeZ44HWhVzMHHVh2S76rJt4zTrWZwVyvBIYTD/jPkhlchNL9CKpg==";
+        };
     in {
         "A8MwWCB3" = _A8MwWCB3;
         "Lqpq6wc4" = _Lqpq6wc4;
@@ -86,6 +91,7 @@ let
         "c4gNmoeE" = _c4gNmoeE;
         "qNHgcr1A" = _qNHgcr1A;
         "UYpXWq0d" = _UYpXWq0d;
+        "KxyM9Cwt" = _KxyM9Cwt;
         "minecraft-1.20" = _i5jLy5yg;
         "minecraft-1.20.1" = _i5jLy5yg;
         "minecraft-1.20.2" = _Lqpq6wc4;
@@ -100,8 +106,9 @@ let
         "minecraft-1.21.10" = _c4gNmoeE;
         "minecraft-1.21.11" = _c4gNmoeE;
         "minecraft-26.1" = _c4gNmoeE;
-        "minecraft-26.2" = _UYpXWq0d;
-        "minecraft-26.3" = _UYpXWq0d;
+        "minecraft-26.2" = _KxyM9Cwt;
+        "minecraft-26.3" = _KxyM9Cwt;
+        "minecraft-26.4" = _KxyM9Cwt;
         "pkg-1.0" = _A8MwWCB3;
         "pkg-1.1" = _Lqpq6wc4;
         "pkg-2.0" = _i5jLy5yg;
@@ -109,7 +116,8 @@ let
         "pkg-2.2" = _wKCNoe3U;
         "pkg-2.3" = _qNHgcr1A;
         "pkg-2.4" = _UYpXWq0d;
-        "default" = _UYpXWq0d;
+        "pkg-2.5" = _KxyM9Cwt;
+        "default" = _KxyM9Cwt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xrs-remastered-gui";

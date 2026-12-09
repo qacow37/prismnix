@@ -2521,6 +2521,16 @@ let
             "file" = "lifeseries-1.5.11+26.3-fabric.jar";
             "hash" = "sha512-RA/zTtWMxi7zwr1QNUTSRnwp0YOZEl/5ZwWnGPJ090MWE8B0/0Iis5W/d/BYQOj3edaDZMP6CZ8P+Ad5mEMNyQ==";
         };
+        _yq8TIugO = {
+            "id" = "yq8TIugO";
+            "file" = "lifeseries-1.5.11+26.4-neoforge.jar";
+            "hash" = "sha512-HBDhQKBMYJeFzpFgz1/Tji8gR9Gp30dxBuxv/t7gZQPLf3g29P3vlE6k5S6Y43Zgb3afjO1l/t2Ii6j+3UUODQ==";
+        };
+        _ub6MpF9W = {
+            "id" = "ub6MpF9W";
+            "file" = "lifeseries-1.5.11+26.4-fabric.jar";
+            "hash" = "sha512-syiHKSM/ZAsrsvl4+aOuk7csEKAc5ftvw1NsRT02XcXGyvCR5vLz6myH1l14AAvTkd6TlEPRKbtqDBz/Z6neDg==";
+        };
     in {
         "BZCEpZZv" = _BZCEpZZv;
         "TFE9VLQ9" = _TFE9VLQ9;
@@ -3026,6 +3036,8 @@ let
         "gKPaNow3" = _gKPaNow3;
         "vFw7K9OU" = _vFw7K9OU;
         "vWiA7Dde" = _vWiA7Dde;
+        "yq8TIugO" = _yq8TIugO;
+        "ub6MpF9W" = _ub6MpF9W;
         "fabric-1.21" = _c0MOcZUi;
         "fabric-1.21.1" = _c0MOcZUi;
         "fabric-1.21.2" = _Rz3300hS;
@@ -3054,6 +3066,7 @@ let
         "fabric-26.2-pre-1" = _vXmqE4gw;
         "fabric-26.2" = _vFw7K9OU;
         "fabric-26.3" = _vWiA7Dde;
+        "fabric-26.4" = _ub6MpF9W;
         "forge-1.20" = _xQv3EUHU;
         "forge-1.20.1" = _xQv3EUHU;
         "forge-1.20.5" = _x3ZJhX2N;
@@ -3097,6 +3110,7 @@ let
         "neoforge-26.1.2" = _QDRr9T0c;
         "neoforge-26.2" = _i6QB2zlU;
         "neoforge-26.3" = _LyXsshoI;
+        "neoforge-26.4" = _yq8TIugO;
         "quilt-1.20" = _yj0NA3Si;
         "quilt-1.20.1" = _yj0NA3Si;
         "quilt-1.20.2" = _BiqYZH9N;
@@ -3125,6 +3139,7 @@ let
         "quilt-26.2-pre-1" = _vXmqE4gw;
         "quilt-26.2" = _vFw7K9OU;
         "quilt-26.3" = _vWiA7Dde;
+        "quilt-26.4" = _ub6MpF9W;
         "pkg-1.1.8+1.21" = _BZCEpZZv;
         "pkg-1.1.9+1.21" = _TFE9VLQ9;
         "pkg-1.2.0+1.21" = _LbSVS0v2;
@@ -3628,7 +3643,9 @@ let
         "pkg-fabric-1.5.11+26.1" = _gKPaNow3;
         "pkg-fabric-1.5.11+26.2" = _vFw7K9OU;
         "pkg-fabric-1.5.11+26.3" = _vWiA7Dde;
-        "default" = _vWiA7Dde;
+        "pkg-neoforge-1.5.11+26.4" = _yq8TIugO;
+        "pkg-fabric-1.5.11+26.4" = _ub6MpF9W;
+        "default" = _ub6MpF9W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "life-series";

@@ -151,6 +151,11 @@ let
             "file" = "simple_gems-0.11.0+26.2.jar";
             "hash" = "sha512-orDKjIZ+zRx4BfAtjaJIgu68KKfytdBH6Tknipw+bealx8tnG1zT0lAh3tc1pNjm46pJgpfW2Oi0JbJWbRivvg==";
         };
+        _roqYTlXt = {
+            "id" = "roqYTlXt";
+            "file" = "simple_gems-0.11.0+26.3.jar";
+            "hash" = "sha512-6cxJylmXKp5f7x/+Yq9xca0sxIKMn+IwvKhTqxvaJWL7BA+EmloDfbNk0MgrQzpzs7MbR5fjejpPlsPW/IJTsg==";
+        };
     in {
         "DuOC3bLe" = _DuOC3bLe;
         "r5XzMjIZ" = _r5XzMjIZ;
@@ -182,6 +187,7 @@ let
         "2vO7xC8R" = _2vO7xC8R;
         "B0WJMC5x" = _B0WJMC5x;
         "2DEFKELj" = _2DEFKELj;
+        "roqYTlXt" = _roqYTlXt;
         "fabric-1.20.1" = _ZAwxYMII;
         "fabric-1.20.4" = _Ktl9Ut9G;
         "fabric-1.21" = _w6Sa6WBe;
@@ -200,6 +206,7 @@ let
         "fabric-26.1.1" = _B0WJMC5x;
         "fabric-26.1.2" = _B0WJMC5x;
         "fabric-26.2" = _2DEFKELj;
+        "fabric-26.3" = _roqYTlXt;
         "pkg-0.1.0" = _DuOC3bLe;
         "pkg-0.2.0" = _r5XzMjIZ;
         "pkg-0.2.1" = _AqPwmEcL;
@@ -230,7 +237,8 @@ let
         "pkg-0.10.3+26.1" = _2vO7xC8R;
         "pkg-0.11.0+26.1" = _B0WJMC5x;
         "pkg-0.11.0+26.2" = _2DEFKELj;
-        "default" = _2DEFKELj;
+        "pkg-0.11.0+26.3" = _roqYTlXt;
+        "default" = _roqYTlXt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-gems-fabricated";

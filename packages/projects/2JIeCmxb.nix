@@ -121,6 +121,16 @@ let
             "file" = "betterf1-neoforge-26.3-1.3.jar";
             "hash" = "sha512-U0xCcm+oIOtl47C/2z6gRVDbSPaO49vENiKZhfYXWe61ycg17YN4r5F+4VePQIzrd1b1/fJBAU5Ah38EH4g6uQ==";
         };
+        _1DskdgRu = {
+            "id" = "1DskdgRu";
+            "file" = "betterf1-neoforge-26.4-1.3.jar";
+            "hash" = "sha512-fX6PQrWINHB8HISuAHyR+34gCcBDmc39UbSL7/ydnlnfuTRwDFItBt5AR2HLvaJnjTQApGMnWuldpjfYYVQBcA==";
+        };
+        _bPg0KS3S = {
+            "id" = "bPg0KS3S";
+            "file" = "betterf1-fabric-26.4-1.3.jar";
+            "hash" = "sha512-4E7ivlGsfD9YDUNCTwdMm6OfsegWin8hvAoOmvlusn7IVGCYL5NnKuN5n3hRwR0QI3eFnSPWh3R2eabr/Q9ESw==";
+        };
     in {
         "NTeDylz9" = _NTeDylz9;
         "mRBaxhRB" = _mRBaxhRB;
@@ -146,6 +156,8 @@ let
         "EsDo6UOB" = _EsDo6UOB;
         "e2QgfKVe" = _e2QgfKVe;
         "gj3AdFNa" = _gj3AdFNa;
+        "1DskdgRu" = _1DskdgRu;
+        "bPg0KS3S" = _bPg0KS3S;
         "fabric-1.17" = _NTeDylz9;
         "fabric-1.17.1" = _NTeDylz9;
         "fabric-1.18" = _NTeDylz9;
@@ -184,6 +196,7 @@ let
         "fabric-26.1.2" = _HAr5y7tQ;
         "fabric-26.2" = _L6lGKT1G;
         "fabric-26.3" = _e2QgfKVe;
+        "fabric-26.4" = _bPg0KS3S;
         "neoforge-1.20.6" = _SiXjPWiF;
         "neoforge-1.21" = _PwZNo317;
         "neoforge-1.21.1" = _PwZNo317;
@@ -202,12 +215,13 @@ let
         "neoforge-26.1.2" = _GL6alebh;
         "neoforge-26.2" = _EsDo6UOB;
         "neoforge-26.3" = _gj3AdFNa;
+        "neoforge-26.4" = _1DskdgRu;
         "pkg-1.0" = _tDecbwEr;
         "pkg-1.0.0" = _mRBaxhRB;
         "pkg-1.1" = _DRLPFRXX;
         "pkg-1.2" = _e52Luw7k;
-        "pkg-1.3" = _gj3AdFNa;
-        "default" = _gj3AdFNa;
+        "pkg-1.3" = _bPg0KS3S;
+        "default" = _bPg0KS3S;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-f1-reborn";

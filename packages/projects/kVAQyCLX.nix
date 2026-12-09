@@ -176,6 +176,11 @@ let
             "file" = "resclone-26.3.0.jar";
             "hash" = "sha512-9o82oJeMxhSUsG2aOimo6ZzEVFKWPjbnVufgiGN1yYe0tSLfjFi+3jueif5F8Turee6xnt1hk4nGgNdyf1d2Aw==";
         };
+        _qmBjOK3o = {
+            "id" = "qmBjOK3o";
+            "file" = "resclone-26.4.0.jar";
+            "hash" = "sha512-W2UR9upPQFcItgbm2oZ0v7TUMEBrHs0nxYGA30Od+YMjSW0kIKuzh9s+yJZYKBDBwPtfZVC7cXLotV/mCTE5Vw==";
+        };
     in {
         "QUdd2RZZ" = _QUdd2RZZ;
         "OedthpCZ" = _OedthpCZ;
@@ -212,6 +217,7 @@ let
         "k3uIT8JU" = _k3uIT8JU;
         "P8vUrYcA" = _P8vUrYcA;
         "Zwbj4hrU" = _Zwbj4hrU;
+        "qmBjOK3o" = _qmBjOK3o;
         "fabric-1.16.4" = _S0zOwAA4;
         "fabric-1.16.5" = _5YEQuw9h;
         "fabric-1.17" = _v5LsHzqo;
@@ -247,6 +253,7 @@ let
         "fabric-26.1.2" = _k3uIT8JU;
         "fabric-26.2" = _P8vUrYcA;
         "fabric-26.3" = _Zwbj4hrU;
+        "fabric-26.4" = _qmBjOK3o;
         "pkg-1.1" = _QUdd2RZZ;
         "pkg-1.1.1" = _OedthpCZ;
         "pkg-1.2.0" = _S0zOwAA4;
@@ -282,7 +289,8 @@ let
         "pkg-26.1.0" = _k3uIT8JU;
         "pkg-26.2.0" = _P8vUrYcA;
         "pkg-26.3.0" = _Zwbj4hrU;
-        "default" = _Zwbj4hrU;
+        "pkg-26.4.0" = _qmBjOK3o;
+        "default" = _qmBjOK3o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "resclone";

@@ -401,6 +401,11 @@ let
             "file" = "simple_death_improvements-neoforge-1.7.0+26.2.jar";
             "hash" = "sha512-PQZVpLjjUC8yVldNvkjD6pRWiE9O7GOByWkoUMzz/kx7ZogoztLNJfb+B/FSiE0hxLEZiK8u+L9NQs+j/IOFTw==";
         };
+        _DQKReuAC = {
+            "id" = "DQKReuAC";
+            "file" = "simple_death_improvements-fabric-1.7.0+26.4.jar";
+            "hash" = "sha512-NKtr7DZ43TCbfPAj04K6J8s948CNKpvRdx+eqIEw2zBt9/tAbM0jAkDO8g5qtvfYipuUWX/LiB6agj8kO/STyQ==";
+        };
     in {
         "IxhAJ8cw" = _IxhAJ8cw;
         "FR1GrgHn" = _FR1GrgHn;
@@ -482,6 +487,7 @@ let
         "cyzeTmi9" = _cyzeTmi9;
         "W7epfYgr" = _W7epfYgr;
         "bqrW6FHR" = _bqrW6FHR;
+        "DQKReuAC" = _DQKReuAC;
         "fabric-1.21" = _cyzeTmi9;
         "fabric-1.21.1" = _cyzeTmi9;
         "fabric-1.21.2" = _lBxNJjDJ;
@@ -496,6 +502,7 @@ let
         "fabric-26.1.2" = _ZEdTHVNw;
         "fabric-26.2" = _W7epfYgr;
         "fabric-26.3" = _axbdo6aY;
+        "fabric-26.4" = _DQKReuAC;
         "neoforge-1.21" = _ESij6j1l;
         "neoforge-1.21.1" = _ESij6j1l;
         "neoforge-1.21.2" = _ZuHwHsgU;
@@ -562,7 +569,8 @@ let
         "pkg-1.7.0+26.3" = _axbdo6aY;
         "pkg-1.7.0+26.1.2" = _ZEdTHVNw;
         "pkg-1.7.0+26.2" = _bqrW6FHR;
-        "default" = _bqrW6FHR;
+        "pkg-1.7.0+26.4" = _DQKReuAC;
+        "default" = _DQKReuAC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-death-improvements";

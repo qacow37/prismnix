@@ -291,6 +291,16 @@ let
             "file" = "culturaldelights-26.3-0.19.8.5-refabricated.jar";
             "hash" = "sha512-saHZF5uuvOCzNRINkmOqIyWS9x6hp5DFD5lRWcsGAqQESQIvjWIkD7mue+/VMjJTNddF4bNhuJWdS20qSAJVvg==";
         };
+        _qIchYjf4 = {
+            "id" = "qIchYjf4";
+            "file" = "culturaldelights-26.4-rc-2-0.19.8.5-refabricated.jar";
+            "hash" = "sha512-exxdB2zzSQkNfCjY4dZnNcOLWjOMNP29iOtAJ0J5XPwRiBzWU2CMdTORjEDIiPowV8mRKXbYSbEYrSATdUR76A==";
+        };
+        _TLVtEMkB = {
+            "id" = "TLVtEMkB";
+            "file" = "culturaldelights-26.4-rc-2-0.19.8.5-refabricated.jar";
+            "hash" = "sha512-exxdB2zzSQkNfCjY4dZnNcOLWjOMNP29iOtAJ0J5XPwRiBzWU2CMdTORjEDIiPowV8mRKXbYSbEYrSATdUR76A==";
+        };
     in {
         "A2laWLxk" = _A2laWLxk;
         "9Wc5BtzF" = _9Wc5BtzF;
@@ -350,6 +360,8 @@ let
         "Ltmimis8" = _Ltmimis8;
         "cASFTYyr" = _cASFTYyr;
         "6FuNH4o1" = _6FuNH4o1;
+        "qIchYjf4" = _qIchYjf4;
+        "TLVtEMkB" = _TLVtEMkB;
         "forge-1.19.2" = _40ceKCvJ;
         "forge-1.20.1" = _mO8IB07o;
         "neoforge-1.21.1" = _LYCtSz7r;
@@ -357,6 +369,8 @@ let
         "fabric-26.1.2" = _Ltmimis8;
         "fabric-26.2" = _cASFTYyr;
         "fabric-26.3" = _6FuNH4o1;
+        "fabric-26.4-rc-2" = _TLVtEMkB;
+        "fabric-26.4" = _TLVtEMkB;
         "pkg-0.15.4" = _A2laWLxk;
         "pkg-0.15.5" = _9Wc5BtzF;
         "pkg-0.16.1" = _BSgCMI6X;
@@ -411,7 +425,8 @@ let
         "pkg-0.19.8.5-26.1.2-refabricated" = _Ltmimis8;
         "pkg-0.19.8.5-26.2-refabricated" = _cASFTYyr;
         "pkg-0.19.8.5-26.3-refabricated" = _6FuNH4o1;
-        "default" = _6FuNH4o1;
+        "pkg-0.19.8.5-26.4-rc-2-refabricated" = _TLVtEMkB;
+        "default" = _TLVtEMkB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cultural-delights";

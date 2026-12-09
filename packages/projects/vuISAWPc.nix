@@ -8336,6 +8336,36 @@ let
             "file" = "anvilcraft-neoforge-26.1.2-1.6.1+build.3161.jar";
             "hash" = "sha512-bixiMsq4UguMPDnoW6zJkddbgpRq4mJLeWvuM4cNEPyYMJDML6r5nEJLWBuUBiI0CVfJKvxSI8BQ/7Bzhf7vyg==";
         };
+        _LEIrsX7n = {
+            "id" = "LEIrsX7n";
+            "file" = "anvilcraft-neoforge-26.1.2-1.6.1+build.3163.jar";
+            "hash" = "sha512-2WtZksZSnkXQnosW7XKPDv1rcH2rvuWayJ5V13r6iiHSF+HCBjkPb13nKQbHfjOyjmw/97sBImlyd7639XJubw==";
+        };
+        _fxerfcz9 = {
+            "id" = "fxerfcz9";
+            "file" = "anvilcraft-neoforge-1.21.1-1.6.1+build.3162.jar";
+            "hash" = "sha512-JlZN7ruSTrXqACQb8VGTBINXG+RcmaXH4rt+jnMmK6hajn9fOT3oe00msMQ4+jZa/eGzN71c3V355cInUegU2g==";
+        };
+        _HKRmMGVK = {
+            "id" = "HKRmMGVK";
+            "file" = "anvilcraft-neoforge-26.1.2-1.6.1+build.3164.jar";
+            "hash" = "sha512-Iji0WuXdPA8zsaKUGs1lCyI8e06kTuYjfzzLKyhTrYBMoDH+YaHKIPGwUPKzmkFE1vHTpY6g2SrJH0rrsf1L5Q==";
+        };
+        _VqlgqyHM = {
+            "id" = "VqlgqyHM";
+            "file" = "anvilcraft-neoforge-26.1.2-1.6.1+build.3165.jar";
+            "hash" = "sha512-u+z2HHWZA8Xw5gYZ2N9+MCm/LrHYqu8yK4Tq4k2skl28khLKwKqSud2ClMB77xvJLuIU29MfCrcEAiKj1KoVgA==";
+        };
+        _ERDD7ah0 = {
+            "id" = "ERDD7ah0";
+            "file" = "anvilcraft-neoforge-26.4-1.6.1+build.3166.jar";
+            "hash" = "sha512-vdALBu7zOKSjDNmCqE+hCpjzlK5cQZjfVZUkfVHzR4yQN7hnbRUhY1ux9UHeDnayiQa4btkseBARw5c++jt1iA==";
+        };
+        _2jEzPDd3 = {
+            "id" = "2jEzPDd3";
+            "file" = "anvilcraft-neoforge-26.4-1.6.1+build.3167.jar";
+            "hash" = "sha512-BeQHwf8P4oOV0oeshBJNEQYoXrk7R+AL8kHQjMUfkozX5+qNfjantfqEGLLk9+T4UCl1ufzrDkETmsgjOYDqHQ==";
+        };
     in {
         "pzH7UjHZ" = _pzH7UjHZ;
         "xOoiHkin" = _xOoiHkin;
@@ -10004,11 +10034,18 @@ let
         "sVK80MEt" = _sVK80MEt;
         "Vp9Vt5Iv" = _Vp9Vt5Iv;
         "AO9f7ndG" = _AO9f7ndG;
+        "LEIrsX7n" = _LEIrsX7n;
+        "fxerfcz9" = _fxerfcz9;
+        "HKRmMGVK" = _HKRmMGVK;
+        "VqlgqyHM" = _VqlgqyHM;
+        "ERDD7ah0" = _ERDD7ah0;
+        "2jEzPDd3" = _2jEzPDd3;
         "fabric-1.20.1" = _mm8DL8rN;
         "quilt-1.20.1" = _mm8DL8rN;
         "forge-1.20.1" = _lef9bUVg;
-        "neoforge-1.21.1" = _Vp9Vt5Iv;
-        "neoforge-26.1.2" = _AO9f7ndG;
+        "neoforge-1.21.1" = _fxerfcz9;
+        "neoforge-26.1.2" = _VqlgqyHM;
+        "neoforge-26.4" = _2jEzPDd3;
         "pkg-0.0.1+build.75" = _pzH7UjHZ;
         "pkg-1.0.0+build.107" = _xOoiHkin;
         "pkg-1.1.0+build.236" = _lqz9i7Ir;
@@ -11649,7 +11686,13 @@ let
         "pkg-1.21.1-1.6.1+build.3159" = _sVK80MEt;
         "pkg-1.21.1-1.6.1+build.3160" = _Vp9Vt5Iv;
         "pkg-26.1.2-1.6.1+build.3161" = _AO9f7ndG;
-        "default" = _AO9f7ndG;
+        "pkg-26.1.2-1.6.1+build.3163" = _LEIrsX7n;
+        "pkg-1.21.1-1.6.1+build.3162" = _fxerfcz9;
+        "pkg-26.1.2-1.6.1+build.3164" = _HKRmMGVK;
+        "pkg-26.1.2-1.6.1+build.3165" = _VqlgqyHM;
+        "pkg-26.4-1.6.1+build.3166" = _ERDD7ah0;
+        "pkg-26.4-1.6.1+build.3167" = _2jEzPDd3;
+        "default" = _2jEzPDd3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anvilcraft";

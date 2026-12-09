@@ -386,6 +386,16 @@ let
             "file" = "simple-crosshair-editor-4.4.0-mc26.4.jar";
             "hash" = "sha512-Pp6jmX78ujIWzMWoSEbwZ5s54RXc8ttEOaoni2NcT20zDgiXq/8J1G8E6wTAXQfetO4yizVJbOUJjJ7nuAyEXQ==";
         };
+        _gi8A48Bq = {
+            "id" = "gi8A48Bq";
+            "file" = "simple-crosshair-editor-4.4.1-mc26.1.jar";
+            "hash" = "sha512-I6RJy8z22YvUcv0YA72d8iBG2nE+1uuVcUmDAphL6ryW0KaYJ/sjaG6QwvxMYVAC2lus/ePNtF5V6JQ43/jKxw==";
+        };
+        _Py0685hb = {
+            "id" = "Py0685hb";
+            "file" = "simple-crosshair-editor-4.4.1-mc1.21.11.jar";
+            "hash" = "sha512-aEfm+xb2Ncsti6ahZyzsiYtG8wV9sWQY10mVKuHXnxeKbIz9ksj2NHgRZ5yebzswKRjTwuhFD0TqAEcY0sFkCQ==";
+        };
     in {
         "PUAg70VB" = _PUAg70VB;
         "lyG2ntzf" = _lyG2ntzf;
@@ -464,14 +474,16 @@ let
         "LjW7klSW" = _LjW7klSW;
         "ekuE017O" = _ekuE017O;
         "HlwVxQ50" = _HlwVxQ50;
+        "gi8A48Bq" = _gi8A48Bq;
+        "Py0685hb" = _Py0685hb;
         "fabric-1.21" = _iOP8jRzg;
         "fabric-1.21.1" = _XHF65cMY;
         "fabric-1.21.4" = _9kAgyqnL;
         "fabric-1.21.10" = _lDvjNFMK;
-        "fabric-1.21.11" = _hPwDhoak;
-        "fabric-26.1" = _SBrpbBeC;
-        "fabric-26.1.1" = _SBrpbBeC;
-        "fabric-26.1.2" = _SBrpbBeC;
+        "fabric-1.21.11" = _Py0685hb;
+        "fabric-26.1" = _gi8A48Bq;
+        "fabric-26.1.1" = _gi8A48Bq;
+        "fabric-26.1.2" = _gi8A48Bq;
         "fabric-1.21.9" = _totXRBHg;
         "fabric-1.21.8" = _yqghM7Bm;
         "fabric-1.21.7" = _6pAs27lf;
@@ -573,7 +585,9 @@ let
         "pkg-4.4.0-mc26.2" = _LjW7klSW;
         "pkg-4.4.0-mc26.3" = _ekuE017O;
         "pkg-4.4.0-mc26.4" = _HlwVxQ50;
-        "default" = _HlwVxQ50;
+        "pkg-4.4.1-mc26.1" = _gi8A48Bq;
+        "pkg-4.4.1-mc1.21.11" = _Py0685hb;
+        "default" = _Py0685hb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-crosshair-editor";

@@ -341,6 +341,11 @@ let
             "file" = "REDACTION-2.2.0+26.3.jar";
             "hash" = "sha512-0W9iDdgE0zlcGy/Zse2LRrd4Di2Ruo3E/rCUjin5MxF7KosZUBCd1wa2vAizww5FwUtdtTXsIntt/l/Ile2WaA==";
         };
+        _IkWQQSjC = {
+            "id" = "IkWQQSjC";
+            "file" = "REDACTION-2.2.1+26.4.jar";
+            "hash" = "sha512-5Si+8p6inabVDsS9jC4GFQS75vk0pP9T6JVnhi/SZkeB0BiD/RQLLcZEkEYLLFdP1U4RSKjmxN6ozbR+FSdKEQ==";
+        };
     in {
         "hRcyRh2w" = _hRcyRh2w;
         "7YS63tTT" = _7YS63tTT;
@@ -410,6 +415,7 @@ let
         "6pCSgrBP" = _6pCSgrBP;
         "SHR8UCY8" = _SHR8UCY8;
         "44nr4Fma" = _44nr4Fma;
+        "IkWQQSjC" = _IkWQQSjC;
         "forge-1.8.9" = _6Do286zp;
         "fabric-1.21.1" = _h59rcEZV;
         "fabric-1.21.4" = _yVUffFMG;
@@ -422,6 +428,7 @@ let
         "fabric-26.1.2" = _6pCSgrBP;
         "fabric-26.2" = _SHR8UCY8;
         "fabric-26.3" = _44nr4Fma;
+        "fabric-26.4" = _IkWQQSjC;
         "ornithe-1.8.9" = _hOfphQ79;
         "pkg-v1.3.6" = _hRcyRh2w;
         "pkg-v1.3.7" = _7YS63tTT;
@@ -434,7 +441,8 @@ let
         "pkg-v2.1.1" = _Nl3lzuV4;
         "pkg-v2.1.2" = _zPQAPZHo;
         "pkg-v2.2.0" = _44nr4Fma;
-        "default" = _44nr4Fma;
+        "pkg-v2.2.1" = _IkWQQSjC;
+        "default" = _IkWQQSjC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "redaction";

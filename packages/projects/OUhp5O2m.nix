@@ -1936,6 +1936,16 @@ let
             "file" = "tesseract-1.0.40-forge-mc26.3.jar";
             "hash" = "sha512-4jkAKYensr1ny0i5DR01oUx8HKz2CR4oS+qU+2tEnkRm6JgjrjWDkt37f3zOk4OOYLjQL+aPAUYhQTKkJKrAXg==";
         };
+        _ROZaeAzZ = {
+            "id" = "ROZaeAzZ";
+            "file" = "tesseract-1.0.40-fabric-mc26.4.jar";
+            "hash" = "sha512-Gr/eJtXT2ZWdkbqdltqibE+C+VeTKjBrgmCICkr9pnKwNET3bLPuArXHzA+KMw7YU/RHyuVx78QjU311YJ883Q==";
+        };
+        _J9W3vfaf = {
+            "id" = "J9W3vfaf";
+            "file" = "tesseract-1.0.40-neoforge-mc26.4.jar";
+            "hash" = "sha512-TmSdRiqOo3ReC8v/KK9NDctqrkK2F+nA0VE5BL95V9X7Ps1xfa5H+KbMfeYkwGKdRpUscxOH4E6hST8eqGzRFA==";
+        };
     in {
         "4Nhq4XxR" = _4Nhq4XxR;
         "YHpPwQ79" = _YHpPwQ79;
@@ -2324,6 +2334,8 @@ let
         "P91cBCgL" = _P91cBCgL;
         "4NCpZeyF" = _4NCpZeyF;
         "B07c7VfI" = _B07c7VfI;
+        "ROZaeAzZ" = _ROZaeAzZ;
+        "J9W3vfaf" = _J9W3vfaf;
         "forge-1.12" = _VXf5FBjB;
         "forge-1.12.1" = _VXf5FBjB;
         "forge-1.12.2" = _VXf5FBjB;
@@ -2404,6 +2416,7 @@ let
         "fabric-26.1.2" = _Z1OORAUK;
         "fabric-26.2" = _AaGmqJpy;
         "fabric-26.3" = _MfGaDRMc;
+        "fabric-26.4" = _ROZaeAzZ;
         "neoforge-1.12" = _51G2h9Bo;
         "neoforge-1.12.1" = _51G2h9Bo;
         "neoforge-1.12.2" = _51G2h9Bo;
@@ -2455,6 +2468,7 @@ let
         "neoforge-26.1.2" = _35111VOL;
         "neoforge-26.2" = _P91cBCgL;
         "neoforge-26.3" = _4NCpZeyF;
+        "neoforge-26.4" = _J9W3vfaf;
         "quilt-1.18" = _8uvAK94p;
         "quilt-1.18.1" = _8uvAK94p;
         "quilt-1.18.2" = _8uvAK94p;
@@ -2484,6 +2498,7 @@ let
         "quilt-26.1.2" = _Z1OORAUK;
         "quilt-26.2" = _AaGmqJpy;
         "quilt-26.3" = _MfGaDRMc;
+        "quilt-26.4" = _ROZaeAzZ;
         "pkg-1.0.27-forge-mc1.12" = _4Nhq4XxR;
         "pkg-1.0.27-forge-mc1.14" = _YHpPwQ79;
         "pkg-1.0.27-forge-mc1.15" = _GkBY1sUf;
@@ -2869,7 +2884,9 @@ let
         "pkg-1.0.40-neoforge-mc26.2" = _P91cBCgL;
         "pkg-1.0.40-neoforge-mc26.3" = _4NCpZeyF;
         "pkg-1.0.40-forge-mc26.3" = _B07c7VfI;
-        "default" = _B07c7VfI;
+        "pkg-1.0.40-fabric-mc26.4" = _ROZaeAzZ;
+        "pkg-1.0.40-neoforge-mc26.4" = _J9W3vfaf;
+        "default" = _J9W3vfaf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tesseract";

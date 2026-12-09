@@ -136,6 +136,41 @@ let
             "file" = "Greyscale.zip";
             "hash" = "sha512-QjcM6kDaMd6btLtX2CGY5nMSWBqrCP0o9HVsgSV6cJaYpzUc2OC/N61MQd9AhuQx4sRUK+eNkH37jNMnb0SRBA==";
         };
+        _BWLrgXJi = {
+            "id" = "BWLrgXJi";
+            "file" = "Greyscale.zip";
+            "hash" = "sha512-DCArdpH5Ds9KDNynunAC3XWqo4fM9r0DWYl0SkkeYXNk/klpOOOWRyXJOcT7XI0QIMbE5YQZn/3v3eORHbnmyQ==";
+        };
+        _F64hguW6 = {
+            "id" = "F64hguW6";
+            "file" = "Greyscale.zip";
+            "hash" = "sha512-MyNtROcneWfVFUW2Yif0lvfBvl1Rp/ZuGQvWkUqYZiBFcgOPYSvT8wW+PbTVN+T0BuX/2xOEUQHtW0BnH0emog==";
+        };
+        _iBC4U7LJ = {
+            "id" = "iBC4U7LJ";
+            "file" = "Greyscale.zip";
+            "hash" = "sha512-eg2MO+n4YSdVmsZQPYmZ13MjsNCpXh7O0YOoejWvEcvzofTbcmYWVkE9OiHiHC+GtyMveE+d8JPex5vMqQs4XA==";
+        };
+        _mA1YDZcZ = {
+            "id" = "mA1YDZcZ";
+            "file" = "Greyscale.zip";
+            "hash" = "sha512-i1HQcDZaHJqOx+wPsjYpDgTTCR7uzipI2NeSDaxNSN8gCRQaKQnIzNgc5o93cpII/O3Ux8LCp+nnpqmX/EE5tQ==";
+        };
+        _AHrhjDJk = {
+            "id" = "AHrhjDJk";
+            "file" = "Greyscale.zip";
+            "hash" = "sha512-3LfnVp0ZUepwR+LPU+beggsMfm2n5ygz8MfL115GWrmJ7AMlu2KVNM6G/RIxHd0rYLvuftD94AuJkpA501iYPg==";
+        };
+        _oHR9ChZ9 = {
+            "id" = "oHR9ChZ9";
+            "file" = "Greyscale.zip";
+            "hash" = "sha512-DmAzS+BGUaS4JajzQWV6QUQ75FNm4vnIgmrZEpnFyi64H6GrPg37+779ULwTwnbky1O+DTHp2wNLiKFoKf2YLA==";
+        };
+        _ubBfNSQX = {
+            "id" = "ubBfNSQX";
+            "file" = "Greyscale.zip";
+            "hash" = "sha512-r2xDoM8GQ8XDKRV1OW/HK+RW8QFBMScMjiNt3Y9kZlXOw1edtKBmNA0TasdrWZzNcKf14lKb5OCeaf5DC8rQDA==";
+        };
     in {
         "OomY544t" = _OomY544t;
         "mbySNoFW" = _mbySNoFW;
@@ -164,6 +199,13 @@ let
         "EcpS7EHG" = _EcpS7EHG;
         "ye2Jjokj" = _ye2Jjokj;
         "PhiTE2uR" = _PhiTE2uR;
+        "BWLrgXJi" = _BWLrgXJi;
+        "F64hguW6" = _F64hguW6;
+        "iBC4U7LJ" = _iBC4U7LJ;
+        "mA1YDZcZ" = _mA1YDZcZ;
+        "AHrhjDJk" = _AHrhjDJk;
+        "oHR9ChZ9" = _oHR9ChZ9;
+        "ubBfNSQX" = _ubBfNSQX;
         "minecraft-1.19" = _mbySNoFW;
         "minecraft-1.19.1" = _mbySNoFW;
         "minecraft-1.19.2" = _mbySNoFW;
@@ -244,6 +286,13 @@ let
         "minecraft-26.4-snapshot-4" = _EcpS7EHG;
         "minecraft-26.4-snapshot-5" = _ye2Jjokj;
         "minecraft-26.4-snapshot-6" = _PhiTE2uR;
+        "minecraft-26.4-snapshot-10" = _BWLrgXJi;
+        "minecraft-26.4-pre-1" = _F64hguW6;
+        "minecraft-26.4-pre-2" = _iBC4U7LJ;
+        "minecraft-26.4-pre-3" = _mA1YDZcZ;
+        "minecraft-26.4-rc-1" = _AHrhjDJk;
+        "minecraft-26.4-rc-2" = _oHR9ChZ9;
+        "minecraft-26.4" = _ubBfNSQX;
         "pkg-1.0" = _OomY544t;
         "pkg-1.1" = _mbySNoFW;
         "pkg-1.2" = _uPHhFzcr;
@@ -270,7 +319,14 @@ let
         "pkg-26.4-snapshot-4" = _EcpS7EHG;
         "pkg-26.4-snapshot-5" = _ye2Jjokj;
         "pkg-26.4-snapshot-6" = _PhiTE2uR;
-        "default" = _PhiTE2uR;
+        "pkg-26.4-snapshot-10" = _BWLrgXJi;
+        "pkg-26.4-pre-1" = _F64hguW6;
+        "pkg-26.4-pre-2" = _iBC4U7LJ;
+        "pkg-26.4-pre-3" = _mA1YDZcZ;
+        "pkg-26.4-rc-1" = _AHrhjDJk;
+        "pkg-26.4-rc-2" = _oHR9ChZ9;
+        "pkg-26.4" = _ubBfNSQX;
+        "default" = _ubBfNSQX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "greyscale";

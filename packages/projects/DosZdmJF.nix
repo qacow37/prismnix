@@ -601,6 +601,16 @@ let
             "file" = "jakes-build-tools-v5.0.8.jar";
             "hash" = "sha512-Vp17b6k+w8JAxFA/SNNcIfKP9juYHA1PAqOiwiOBGB3mSgeEc/ufFqXfc/wUiwKADHnrmm50t6oCIs2wOX4G7w==";
         };
+        _v07WUR5D = {
+            "id" = "v07WUR5D";
+            "file" = "JakesBuildTools-v5.0.9-Data-Pack.zip";
+            "hash" = "sha512-JwSNQRWcZktgWM517kExUVA5wkiDTeCoynpeANjY5BDbiqMGzecJxnmdkMMm5N1dc80tm1qplgSHDTOFgu2NXA==";
+        };
+        _cH5rScqi = {
+            "id" = "cH5rScqi";
+            "file" = "jakes-build-tools-v5.0.9.jar";
+            "hash" = "sha512-Zp4n/szvJzf+zpL7KCpJlDhpm4X/1tjXqhLGWOVtreJJLJLmOUZMgIiN487tfLBwIE5jWODd6scIERcaNMe/og==";
+        };
     in {
         "awijqgyk" = _awijqgyk;
         "r9a8qJ4I" = _r9a8qJ4I;
@@ -722,6 +732,8 @@ let
         "6A57fg4L" = _6A57fg4L;
         "oCCHP8Sh" = _oCCHP8Sh;
         "XYGw2tkI" = _XYGw2tkI;
+        "v07WUR5D" = _v07WUR5D;
+        "cH5rScqi" = _cH5rScqi;
         "datapack-1.20.4" = _r9a8qJ4I;
         "datapack-1.20.5" = _r9a8qJ4I;
         "datapack-1.20.6" = _r9a8qJ4I;
@@ -747,6 +759,7 @@ let
         "datapack-26.1.2" = _s87LxqEM;
         "datapack-26.2" = _6Hq8HB7s;
         "datapack-26.3" = _oCCHP8Sh;
+        "datapack-26.4" = _v07WUR5D;
         "fabric-1.21" = _kaLPG2nk;
         "fabric-1.21.1" = _nbAk9UTH;
         "fabric-1.21.3" = _y9RH3kbO;
@@ -769,6 +782,7 @@ let
         "fabric-26.1.2" = _Au7C10ST;
         "fabric-26.2" = _boMGA2rh;
         "fabric-26.3" = _XYGw2tkI;
+        "fabric-26.4" = _cH5rScqi;
         "forge-1.21" = _kaLPG2nk;
         "forge-1.21.1" = _nbAk9UTH;
         "forge-1.21.3" = _y9RH3kbO;
@@ -791,6 +805,7 @@ let
         "forge-26.1.2" = _Au7C10ST;
         "forge-26.2" = _boMGA2rh;
         "forge-26.3" = _XYGw2tkI;
+        "forge-26.4" = _cH5rScqi;
         "quilt-1.21" = _kaLPG2nk;
         "quilt-1.21.1" = _nbAk9UTH;
         "quilt-1.21.3" = _y9RH3kbO;
@@ -813,6 +828,7 @@ let
         "quilt-26.1.2" = _Au7C10ST;
         "quilt-26.2" = _boMGA2rh;
         "quilt-26.3" = _XYGw2tkI;
+        "quilt-26.4" = _cH5rScqi;
         "neoforge-1.21" = _kaLPG2nk;
         "neoforge-1.21.1" = _nbAk9UTH;
         "neoforge-1.21.3" = _y9RH3kbO;
@@ -835,6 +851,7 @@ let
         "neoforge-26.1.2" = _Au7C10ST;
         "neoforge-26.2" = _boMGA2rh;
         "neoforge-26.3" = _XYGw2tkI;
+        "neoforge-26.4" = _cH5rScqi;
         "pkg-1.0" = _awijqgyk;
         "pkg-1.1" = _r9a8qJ4I;
         "pkg-1.2" = _zcNrjUtv;
@@ -955,7 +972,9 @@ let
         "pkg-v5.0.7+mod" = _6A57fg4L;
         "pkg-v5.0.8" = _oCCHP8Sh;
         "pkg-v5.0.8+mod" = _XYGw2tkI;
-        "default" = _XYGw2tkI;
+        "pkg-v5.0.9" = _v07WUR5D;
+        "pkg-v5.0.9+mod" = _cH5rScqi;
+        "default" = _cH5rScqi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jakes-build-tools";

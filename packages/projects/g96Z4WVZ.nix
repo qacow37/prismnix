@@ -746,6 +746,11 @@ let
             "file" = "BadOptimizations-3.0.1-26.1-4.jar";
             "hash" = "sha512-46Rno2M3QhpUqUxu7o/N5qgz7iVhCGFQG8+CdCyC1dF1CwjQbUuVFSB24YrfEGTLrRh758eSi3YcC4gFqM1qhg==";
         };
+        _Yvs8Kmgr = {
+            "id" = "Yvs8Kmgr";
+            "file" = "BadOptimizations-3.0.2-26.1-4.jar";
+            "hash" = "sha512-cX4PXC/yytN6eWwI45B+R/+w7pNlcLq1mZqLJOEsRDI9ACgcYHDA82PrzevXFidUn+gM8UjoA2aceGJkCaMNwA==";
+        };
     in {
         "4iRxgKYG" = _4iRxgKYG;
         "7EtZn21b" = _7EtZn21b;
@@ -896,6 +901,7 @@ let
         "vMfAKInY" = _vMfAKInY;
         "v0MMPMmh" = _v0MMPMmh;
         "J0NMnnFn" = _J0NMnnFn;
+        "Yvs8Kmgr" = _Yvs8Kmgr;
         "fabric-1.20.2" = _hGWq4IoY;
         "fabric-1.20.1" = _o0bSalN4;
         "fabric-1.20.3" = _hGWq4IoY;
@@ -918,12 +924,13 @@ let
         "fabric-1.21.9" = _6uGJM3JZ;
         "fabric-1.21.10" = _v0MMPMmh;
         "fabric-1.21.11" = _v0MMPMmh;
-        "fabric-26.1" = _J0NMnnFn;
-        "fabric-26.1.1" = _J0NMnnFn;
-        "fabric-26.1.2" = _J0NMnnFn;
-        "fabric-26.2" = _J0NMnnFn;
-        "fabric-26.3" = _J0NMnnFn;
+        "fabric-26.1" = _Yvs8Kmgr;
+        "fabric-26.1.1" = _Yvs8Kmgr;
+        "fabric-26.1.2" = _Yvs8Kmgr;
+        "fabric-26.2" = _Yvs8Kmgr;
+        "fabric-26.3" = _Yvs8Kmgr;
         "fabric-26.4-pre-2" = _J0NMnnFn;
+        "fabric-26.4" = _Yvs8Kmgr;
         "forge-1.19.1" = _iULB5JCQ;
         "forge-1.19.2" = _iULB5JCQ;
         "forge-1.19.3" = _FPQdPmAW;
@@ -949,13 +956,14 @@ let
         "neoforge-1.21.9" = _6uGJM3JZ;
         "neoforge-1.21.10" = _v0MMPMmh;
         "neoforge-1.21.11" = _v0MMPMmh;
-        "neoforge-26.1" = _J0NMnnFn;
-        "neoforge-26.1.1" = _J0NMnnFn;
-        "neoforge-26.1.2" = _J0NMnnFn;
-        "neoforge-26.2" = _J0NMnnFn;
-        "neoforge-26.3" = _J0NMnnFn;
+        "neoforge-26.1" = _Yvs8Kmgr;
+        "neoforge-26.1.1" = _Yvs8Kmgr;
+        "neoforge-26.1.2" = _Yvs8Kmgr;
+        "neoforge-26.2" = _Yvs8Kmgr;
+        "neoforge-26.3" = _Yvs8Kmgr;
         "neoforge-1.20.1" = _o0bSalN4;
         "neoforge-26.4-pre-2" = _J0NMnnFn;
+        "neoforge-26.4" = _Yvs8Kmgr;
         "pkg-1.0.0" = _4iRxgKYG;
         "pkg-1.1.0" = _LvWnmLrW;
         "pkg-1.2.1" = _QPNT0tat;
@@ -990,7 +998,8 @@ let
         "pkg-2.4.1" = _i4wDPCKM;
         "pkg-3.0.0" = _zdHCx8em;
         "pkg-3.0.1" = _J0NMnnFn;
-        "default" = _J0NMnnFn;
+        "pkg-3.0.2" = _Yvs8Kmgr;
+        "default" = _Yvs8Kmgr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "badoptimizations";

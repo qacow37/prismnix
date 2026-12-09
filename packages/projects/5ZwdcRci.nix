@@ -2411,6 +2411,16 @@ let
             "file" = "ImmediatelyFast-Fabric-1.6.15+1.21.1.jar";
             "hash" = "sha512-1KwtV02AAAzVmws2Jwam+Gd4v8cXdI3KhU8F7o0JzhWHOEiOWMa47gXV5UAX8FtsZsO8qj+jV9OMv9dYk92p9A==";
         };
+        _VMPIPJjH = {
+            "id" = "VMPIPJjH";
+            "file" = "ImmediatelyFast-Fabric-1.18.0+26.4.jar";
+            "hash" = "sha512-sX3yMn5gU8lWjL7nvNDyg7k/lSDrxwtc/NFJkmHvglPWIW2TKxooi1YbKAnDWARojff2lI2uFvVacz0Li+mJXw==";
+        };
+        _owL1mAkO = {
+            "id" = "owL1mAkO";
+            "file" = "ImmediatelyFast-NeoForge-1.18.0+26.4.jar";
+            "hash" = "sha512-8zdAyMV8I/Mxp/wqIQqXe6vs1Iu87GHOKKUw0F4KJPz8cbyY5bs+rPejGnqP/PIyQyxV21xsY9DgL/3eyK/PsA==";
+        };
     in {
         "ybGjtkj1" = _ybGjtkj1;
         "R8MXsvBe" = _R8MXsvBe;
@@ -2894,6 +2904,8 @@ let
         "EJzmEPZV" = _EJzmEPZV;
         "WwLdDmNa" = _WwLdDmNa;
         "aLnBqxFW" = _aLnBqxFW;
+        "VMPIPJjH" = _VMPIPJjH;
+        "owL1mAkO" = _owL1mAkO;
         "fabric-1.19" = _gPV1o5PO;
         "fabric-1.19.1" = _gPV1o5PO;
         "fabric-1.19.2" = _gPV1o5PO;
@@ -2924,6 +2936,7 @@ let
         "fabric-26.1.2" = _xOA9hbpf;
         "fabric-26.2" = _pMWERcSu;
         "fabric-26.3" = _3MP9UR23;
+        "fabric-26.4" = _VMPIPJjH;
         "quilt-1.19" = _gPV1o5PO;
         "quilt-1.19.1" = _gPV1o5PO;
         "quilt-1.19.2" = _gPV1o5PO;
@@ -2954,6 +2967,7 @@ let
         "quilt-26.1.2" = _xOA9hbpf;
         "quilt-26.2" = _pMWERcSu;
         "quilt-26.3" = _3MP9UR23;
+        "quilt-26.4" = _VMPIPJjH;
         "forge-1.19" = _OWO57F2j;
         "forge-1.19.1" = _OWO57F2j;
         "forge-1.19.2" = _OWO57F2j;
@@ -2994,6 +3008,7 @@ let
         "neoforge-26.1.2" = _adbrNJLm;
         "neoforge-26.2" = _4C8Vb9ab;
         "neoforge-26.3" = _4SovUFpn;
+        "neoforge-26.4" = _owL1mAkO;
         "pkg-1.0.0" = _ybGjtkj1;
         "pkg-1.0.1" = _R8MXsvBe;
         "pkg-1.0.2" = _56ly78y2;
@@ -3473,7 +3488,9 @@ let
         "pkg-1.6.15+1.21.1-neoforge" = _EJzmEPZV;
         "pkg-1.6.15+1.21.1-forge" = _WwLdDmNa;
         "pkg-1.6.15+1.21.1-fabric" = _aLnBqxFW;
-        "default" = _aLnBqxFW;
+        "pkg-1.18.0+26.4-fabric" = _VMPIPJjH;
+        "pkg-1.18.0+26.4-neoforge" = _owL1mAkO;
+        "default" = _owL1mAkO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immediatelyfast";

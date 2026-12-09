@@ -31,6 +31,11 @@ let
             "file" = "gallery-1.21.1-2.0.1.jar";
             "hash" = "sha512-p6TIlDy5NttTvThaaq3gK5vAI89AWqwaq4qCnwAZaAw6NZ3jW6nZ5bKM0kZucBDK6liCO0MmKpXraEaG4Kp7kg==";
         };
+        _a6K1hmkR = {
+            "id" = "a6K1hmkR";
+            "file" = "gallery-1.21.1-2.0.2.jar";
+            "hash" = "sha512-UhZYHzdbBJn5N6KdxFngd292gFcwR4GQ19ZFb8oDVWAuW/vRJjawZfGQ5LZ6QoZRZaA61iFYFCwjG9xmwWWHxQ==";
+        };
     in {
         "4lOay3Xd" = _4lOay3Xd;
         "XRX5JKFy" = _XRX5JKFy;
@@ -38,16 +43,18 @@ let
         "GXA1WCeg" = _GXA1WCeg;
         "ro6SHsF9" = _ro6SHsF9;
         "HzOpAks9" = _HzOpAks9;
+        "a6K1hmkR" = _a6K1hmkR;
         "forge-1.20.1" = _GXA1WCeg;
         "neoforge-1.20.1" = _GXA1WCeg;
-        "neoforge-1.21.1" = _HzOpAks9;
+        "neoforge-1.21.1" = _a6K1hmkR;
         "pkg-1.0.0" = _4lOay3Xd;
         "pkg-1.0.1" = _XRX5JKFy;
         "pkg-1.0.2" = _y24FMfgI;
         "pkg-1.0.3" = _GXA1WCeg;
         "pkg-2.0.0" = _ro6SHsF9;
         "pkg-2.0.1" = _HzOpAks9;
-        "default" = _HzOpAks9;
+        "pkg-2.0.2" = _a6K1hmkR;
+        "default" = _a6K1hmkR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gallery";

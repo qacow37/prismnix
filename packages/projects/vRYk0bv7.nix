@@ -606,6 +606,16 @@ let
             "file" = "trashslot-neoforge-26.3-26.3.0.2.jar";
             "hash" = "sha512-g18jPAe6DHErCysOObGAeO+t0ha8/VmJRrairVGz92MbuQlDUXDgn7hNFNsbQxJnzV3UJ1+awEPUJHRRv4T3ZQ==";
         };
+        _tEpZjRv8 = {
+            "id" = "tEpZjRv8";
+            "file" = "trashslot-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-HoPwRZKTlibG18zQ1TL2LagT2dlxeGWPXz/aTQFAs795W3MDOQmif4JKT8Q1E8IEl63yNTHHES3l+VaWmgHYEg==";
+        };
+        _Wl6Xf3Ng = {
+            "id" = "Wl6Xf3Ng";
+            "file" = "trashslot-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-Jt0wh+9q0KevLI0jjjbcvsL0X+nJkaD5jZ/GsHGDakIaMNjJfBxPpPlX1u6cKhe+YLb8lNn9RyprSBXX8lNMhw==";
+        };
     in {
         "kWWhhAlI" = _kWWhhAlI;
         "6OzQ7Sk1" = _6OzQ7Sk1;
@@ -728,6 +738,8 @@ let
         "iQXi6HqQ" = _iQXi6HqQ;
         "q7WqRzFd" = _q7WqRzFd;
         "DIHm7wk2" = _DIHm7wk2;
+        "tEpZjRv8" = _tEpZjRv8;
+        "Wl6Xf3Ng" = _Wl6Xf3Ng;
         "fabric-1.19" = _ILfR8sIf;
         "fabric-1.19.1" = _ILfR8sIf;
         "fabric-1.19.2" = _ILfR8sIf;
@@ -758,6 +770,7 @@ let
         "fabric-26.1.2" = _Ea4WvYuy;
         "fabric-26.2" = _AnS25HnQ;
         "fabric-26.3" = _q7WqRzFd;
+        "fabric-26.4" = _tEpZjRv8;
         "forge-1.19" = _VLnMeNCk;
         "forge-1.19.1" = _VLnMeNCk;
         "forge-1.19.2" = _VLnMeNCk;
@@ -800,6 +813,7 @@ let
         "neoforge-26.1.2" = _iQXi6HqQ;
         "neoforge-26.2" = _as60MowF;
         "neoforge-26.3" = _DIHm7wk2;
+        "neoforge-26.4" = _Wl6Xf3Ng;
         "pkg-12.0.0+fabric-1.19" = _kWWhhAlI;
         "pkg-12.0.0+forge-1.19" = _6OzQ7Sk1;
         "pkg-12.0.1+fabric-1.19" = _T9n9aAI8;
@@ -919,7 +933,9 @@ let
         "pkg-26.1.2.5+neoforge-26.1.2" = _iQXi6HqQ;
         "pkg-26.3.0.2+fabric-26.3" = _q7WqRzFd;
         "pkg-26.3.0.2+neoforge-26.3" = _DIHm7wk2;
-        "default" = _DIHm7wk2;
+        "pkg-26.4.0.1+fabric-26.4" = _tEpZjRv8;
+        "pkg-26.4.0.1+neoforge-26.4" = _Wl6Xf3Ng;
+        "default" = _Wl6Xf3Ng;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trashslot";

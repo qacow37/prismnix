@@ -1396,6 +1396,16 @@ let
             "file" = "biology-dictionary-1.5.1-mc1.20.1-fabric.jar";
             "hash" = "sha512-J8V5C+2zjVINfAlvU+IZ95lQDK5VESQ1UcwKtAv/VvXoztu2i0zpQ1rX0oEGMJloXZ/rhMt+B99Fn8PboRoovQ==";
         };
+        _rOFZhSkT = {
+            "id" = "rOFZhSkT";
+            "file" = "biology-dictionary-1.5.1-mc1.19.2-forge.jar";
+            "hash" = "sha512-xRahHMHOqvX5XfvMUZgrdFhLrCaeqZyuTvhnpZDpkbJVqMz/vgEAZvmtUNrAEOym6OIR5qYiB9vIjqYLbtZrvw==";
+        };
+        _5hyT7tWY = {
+            "id" = "5hyT7tWY";
+            "file" = "biology-dictionary-1.5.1-mc1.19.2-fabric.jar";
+            "hash" = "sha512-sy9FQ+BZkOU+vU0bGr8liAcifQ00eGJoyrBUh2dHrr3jLBfLdIqXraozgMhtfhLhG+XHMwfxtsjDvUh15LBHIg==";
+        };
     in {
         "rmNEHubR" = _rmNEHubR;
         "jV70aY6h" = _jV70aY6h;
@@ -1676,20 +1686,22 @@ let
         "2bSnxi6S" = _2bSnxi6S;
         "Ru1HAmgt" = _Ru1HAmgt;
         "BI84MfHR" = _BI84MfHR;
+        "rOFZhSkT" = _rOFZhSkT;
+        "5hyT7tWY" = _5hyT7tWY;
         "fabric-1.21.11" = _qVtRBoWF;
         "fabric-1.21.1" = _2bSnxi6S;
         "fabric-1.20.1" = _BI84MfHR;
         "fabric-26.1.2" = _LS4VXtJy;
         "fabric-26.2" = _pZBEmuVP;
         "fabric-26.3" = _tJz5WsC5;
-        "fabric-1.19.2" = _UxopmLHG;
+        "fabric-1.19.2" = _5hyT7tWY;
         "neoforge-1.21.11" = _DYobIhsv;
         "neoforge-1.21.1" = _JS6VDyKB;
         "neoforge-26.1.2" = _NQs40D2w;
         "neoforge-26.2" = _aAZAsgXL;
         "neoforge-26.3" = _sVXbwxok;
         "forge-1.20.1" = _Ru1HAmgt;
-        "forge-1.19.2" = _wH9K8gVY;
+        "forge-1.19.2" = _rOFZhSkT;
         "pkg-0.5.0" = _rmNEHubR;
         "pkg-0.5.1" = _jV70aY6h;
         "pkg-v0.5.2-mc1.21.11-fabric" = _unBC7Fcq;
@@ -1969,7 +1981,9 @@ let
         "pkg-v1.5.1-mc1.21.1-fabric" = _2bSnxi6S;
         "pkg-v1.5.1-mc1.20.1-forge" = _Ru1HAmgt;
         "pkg-v1.5.1-mc1.20.1-fabric" = _BI84MfHR;
-        "default" = _BI84MfHR;
+        "pkg-v1.5.1-mc1.19.2-forge" = _rOFZhSkT;
+        "pkg-v1.5.1-mc1.19.2-fabric" = _5hyT7tWY;
+        "default" = _5hyT7tWY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biology-dictionary";

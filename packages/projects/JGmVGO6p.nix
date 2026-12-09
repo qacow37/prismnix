@@ -41,6 +41,16 @@ let
             "file" = "balanced-netherite-upgrade-recipe-26.1.jar";
             "hash" = "sha512-pFYFTG7Qgm7/XaPdWNSVM5bi8rVHT/cy0kvp3Z+qwsgdm8UN03P3fkOhemODuqtqxUyQ1wexjVD6YM2oqObi1Q==";
         };
+        _gKanGRO8 = {
+            "id" = "gKanGRO8";
+            "file" = "smithing template recipe 26.x.zip";
+            "hash" = "sha512-8T9gby3dnM6oop/zgGdq6q3b+rcG9W+HD8ZdtnlVIe7FUob3J7A62My2/jbB6pGn0j8tRrq8IN1Wi9ZP+5jqvg==";
+        };
+        _nxBgtOYu = {
+            "id" = "nxBgtOYu";
+            "file" = "balanced-netherite-upgrade-recipe-1.0.jar";
+            "hash" = "sha512-poN5mOmKT8xirHZFo6I1NSR/pbdq3PxHAQqhFQz/haXhstSbIyeF9BpNxVg007sCZ8DvaY/cmYCpuax0qFdjUw==";
+        };
     in {
         "nk0Intzn" = _nk0Intzn;
         "I20q4giK" = _I20q4giK;
@@ -50,6 +60,8 @@ let
         "aYrO5Doh" = _aYrO5Doh;
         "zXAX5XG7" = _zXAX5XG7;
         "4ZVauW7g" = _4ZVauW7g;
+        "gKanGRO8" = _gKanGRO8;
+        "nxBgtOYu" = _nxBgtOYu;
         "datapack-1.21" = _nk0Intzn;
         "datapack-1.21.1" = _nk0Intzn;
         "datapack-1.20.1" = _q7quvdQx;
@@ -61,7 +73,12 @@ let
         "datapack-1.21.9" = _BCPrBare;
         "datapack-1.21.10" = _BCPrBare;
         "datapack-1.21.11" = _BCPrBare;
-        "datapack-26.1" = _zXAX5XG7;
+        "datapack-26.1" = _gKanGRO8;
+        "datapack-26.4" = _gKanGRO8;
+        "datapack-26.3" = _gKanGRO8;
+        "datapack-26.2" = _gKanGRO8;
+        "datapack-26.1.2" = _gKanGRO8;
+        "datapack-26.1.1" = _gKanGRO8;
         "fabric-1.21" = _I20q4giK;
         "fabric-1.21.1" = _I20q4giK;
         "fabric-1.20.1" = _6dtN8hku;
@@ -73,7 +90,12 @@ let
         "fabric-1.21.9" = _aYrO5Doh;
         "fabric-1.21.10" = _aYrO5Doh;
         "fabric-1.21.11" = _aYrO5Doh;
-        "fabric-26.1" = _4ZVauW7g;
+        "fabric-26.1" = _nxBgtOYu;
+        "fabric-26.4" = _nxBgtOYu;
+        "fabric-26.3" = _nxBgtOYu;
+        "fabric-26.2" = _nxBgtOYu;
+        "fabric-26.1.2" = _nxBgtOYu;
+        "fabric-26.1.1" = _nxBgtOYu;
         "forge-1.21" = _I20q4giK;
         "forge-1.21.1" = _I20q4giK;
         "forge-1.20.1" = _6dtN8hku;
@@ -85,7 +107,12 @@ let
         "forge-1.21.9" = _aYrO5Doh;
         "forge-1.21.10" = _aYrO5Doh;
         "forge-1.21.11" = _aYrO5Doh;
-        "forge-26.1" = _4ZVauW7g;
+        "forge-26.1" = _nxBgtOYu;
+        "forge-26.4" = _nxBgtOYu;
+        "forge-26.3" = _nxBgtOYu;
+        "forge-26.2" = _nxBgtOYu;
+        "forge-26.1.2" = _nxBgtOYu;
+        "forge-26.1.1" = _nxBgtOYu;
         "neoforge-1.21" = _I20q4giK;
         "neoforge-1.21.1" = _I20q4giK;
         "neoforge-1.20.1" = _6dtN8hku;
@@ -97,7 +124,12 @@ let
         "neoforge-1.21.9" = _aYrO5Doh;
         "neoforge-1.21.10" = _aYrO5Doh;
         "neoforge-1.21.11" = _aYrO5Doh;
-        "neoforge-26.1" = _4ZVauW7g;
+        "neoforge-26.1" = _nxBgtOYu;
+        "neoforge-26.4" = _nxBgtOYu;
+        "neoforge-26.3" = _nxBgtOYu;
+        "neoforge-26.2" = _nxBgtOYu;
+        "neoforge-26.1.2" = _nxBgtOYu;
+        "neoforge-26.1.1" = _nxBgtOYu;
         "quilt-1.21" = _I20q4giK;
         "quilt-1.21.1" = _I20q4giK;
         "quilt-1.20.1" = _6dtN8hku;
@@ -109,12 +141,17 @@ let
         "quilt-1.21.9" = _aYrO5Doh;
         "quilt-1.21.10" = _aYrO5Doh;
         "quilt-1.21.11" = _aYrO5Doh;
-        "quilt-26.1" = _4ZVauW7g;
-        "pkg-1.0" = _BCPrBare;
-        "pkg-1.0+mod" = _aYrO5Doh;
+        "quilt-26.1" = _nxBgtOYu;
+        "quilt-26.4" = _nxBgtOYu;
+        "quilt-26.3" = _nxBgtOYu;
+        "quilt-26.2" = _nxBgtOYu;
+        "quilt-26.1.2" = _nxBgtOYu;
+        "quilt-26.1.1" = _nxBgtOYu;
+        "pkg-1.0" = _gKanGRO8;
+        "pkg-1.0+mod" = _nxBgtOYu;
         "pkg-26.1" = _zXAX5XG7;
         "pkg-26.1+mod" = _4ZVauW7g;
-        "default" = _4ZVauW7g;
+        "default" = _nxBgtOYu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "balanced-netherite-upgrade-recipe";

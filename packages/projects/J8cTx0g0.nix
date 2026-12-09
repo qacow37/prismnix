@@ -151,6 +151,16 @@ let
             "file" = "R26.3_PRDM_PixelsReforged_V01.00.zip";
             "hash" = "sha512-Dvi7NCCqvoRpDj50SgZCbQxBathVbsALGB3qTaQkgIUqBwYr4yaYDrRf2m/R1CQErQlOcrxZ2+tmdUwI93BLng==";
         };
+        _JECqY5fD = {
+            "id" = "JECqY5fD";
+            "file" = "R26.4_PRDM_Vanilla_V01.00.zip";
+            "hash" = "sha512-REY8ktN1tQ0cx95NuQ1m+zEW8/yZazU8zyff32sinEOwsxdy06Nwa86ECDl6PilM2FnCEQ6poSdC+DxBr0PWSQ==";
+        };
+        _G4wSpJcu = {
+            "id" = "G4wSpJcu";
+            "file" = "R26.4_PRDM_PixelsReforged_V01.00.zip";
+            "hash" = "sha512-cPVEw2mbWw+hbRSc/bF04mksmKulOVQq2BPrt0i9bCUeuyT1UZJmM03zRPf77vuR8Z9CXnpzZDeYNqB/gVqSMA==";
+        };
     in {
         "ktq0I7xg" = _ktq0I7xg;
         "pOTBwTAL" = _pOTBwTAL;
@@ -182,6 +192,8 @@ let
         "JPec7VWT" = _JPec7VWT;
         "3E2J0RHJ" = _3E2J0RHJ;
         "FBgEpxyc" = _FBgEpxyc;
+        "JECqY5fD" = _JECqY5fD;
+        "G4wSpJcu" = _G4wSpJcu;
         "minecraft-1.21" = _WFgEiMXV;
         "minecraft-1.21.1" = _s64rtf8Y;
         "minecraft-1.21.2" = _n3NaJTmI;
@@ -199,6 +211,7 @@ let
         "minecraft-26.1.2" = _u639apI1;
         "minecraft-26.2" = _JPec7VWT;
         "minecraft-26.3" = _FBgEpxyc;
+        "minecraft-26.4" = _G4wSpJcu;
         "pkg-R1.21_DMVanilla_v01.01" = _ktq0I7xg;
         "pkg-R1.21.1_DMVanilla_v01.00" = _pOTBwTAL;
         "pkg-R1.21.2_DMVanilla_v01.00" = _IzCg2cpw;
@@ -228,7 +241,9 @@ let
         "pkg-R26.2_DMPixelsReforged_v01.00" = _JPec7VWT;
         "pkg-R26.3_DM_Vanilla_V01.00" = _3E2J0RHJ;
         "pkg-R26.3_DMPixelsReforged_v01.00" = _FBgEpxyc;
-        "default" = _FBgEpxyc;
+        "pkg-R26.4_DM_Vanilla_V01.00" = _JECqY5fD;
+        "pkg-R26.4_DMPixelsReforged_v01.00" = _G4wSpJcu;
+        "default" = _G4wSpJcu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "potion-recipes-dark-mode-edition!";

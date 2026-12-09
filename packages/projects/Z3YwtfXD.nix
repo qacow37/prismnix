@@ -51,6 +51,16 @@ let
             "file" = "old-pvp-swords-26.3.jar";
             "hash" = "sha512-hny8s8Or/USKqPBZcQH7h17Af1sETl+MC5ZmEajW8ebTl9JuAzv3qvyrW0W3laPxsCVl8O5jfFfHnHMwb6GDdQ==";
         };
+        _WXWBZr0Y = {
+            "id" = "WXWBZr0Y";
+            "file" = "old_pvp_swords_26.4.zip";
+            "hash" = "sha512-rris35RPZDeTGH/Qk9b5af9bme6DMx8HlzXaQdMGtOVR/K8uVMVBbwJT7+/mjw7H6OqfojTVE/VYDmXF9nZFsQ==";
+        };
+        _ZSlzpMvW = {
+            "id" = "ZSlzpMvW";
+            "file" = "old-pvp-swords-26.4.jar";
+            "hash" = "sha512-hSSEa5L8YLygADlemgw+u0rScgjfVSGx1x69oepCgyF0pAjVJtYc+Ik28KLXZNMmwCUklgE870wwedrfpWV+Bw==";
+        };
     in {
         "BJgYtRn8" = _BJgYtRn8;
         "VPGR1YXF" = _VPGR1YXF;
@@ -62,6 +72,8 @@ let
         "DE2qYTfy" = _DE2qYTfy;
         "h735HyAg" = _h735HyAg;
         "TFlfz7Qp" = _TFlfz7Qp;
+        "WXWBZr0Y" = _WXWBZr0Y;
+        "ZSlzpMvW" = _ZSlzpMvW;
         "datapack-1.21.9" = _BJgYtRn8;
         "datapack-1.21.10" = _BJgYtRn8;
         "datapack-1.21.11" = _pgodmSVM;
@@ -70,6 +82,7 @@ let
         "datapack-26.1.2" = _Xk3XGYPP;
         "datapack-26.2" = _RjeOxIQt;
         "datapack-26.3" = _h735HyAg;
+        "datapack-26.4" = _WXWBZr0Y;
         "fabric-1.21.9" = _VPGR1YXF;
         "fabric-1.21.10" = _VPGR1YXF;
         "fabric-1.21.11" = _aCsimw4k;
@@ -78,6 +91,7 @@ let
         "fabric-26.1.2" = _e3xrBEfH;
         "fabric-26.2" = _DE2qYTfy;
         "fabric-26.3" = _TFlfz7Qp;
+        "fabric-26.4" = _ZSlzpMvW;
         "forge-1.21.9" = _VPGR1YXF;
         "forge-1.21.10" = _VPGR1YXF;
         "forge-1.21.11" = _aCsimw4k;
@@ -86,6 +100,7 @@ let
         "forge-26.1.2" = _e3xrBEfH;
         "forge-26.2" = _DE2qYTfy;
         "forge-26.3" = _TFlfz7Qp;
+        "forge-26.4" = _ZSlzpMvW;
         "neoforge-1.21.9" = _VPGR1YXF;
         "neoforge-1.21.10" = _VPGR1YXF;
         "neoforge-1.21.11" = _aCsimw4k;
@@ -94,6 +109,7 @@ let
         "neoforge-26.1.2" = _e3xrBEfH;
         "neoforge-26.2" = _DE2qYTfy;
         "neoforge-26.3" = _TFlfz7Qp;
+        "neoforge-26.4" = _ZSlzpMvW;
         "quilt-1.21.9" = _VPGR1YXF;
         "quilt-1.21.10" = _VPGR1YXF;
         "quilt-1.21.11" = _aCsimw4k;
@@ -102,6 +118,7 @@ let
         "quilt-26.1.2" = _e3xrBEfH;
         "quilt-26.2" = _DE2qYTfy;
         "quilt-26.3" = _TFlfz7Qp;
+        "quilt-26.4" = _ZSlzpMvW;
         "pkg-old_pvp_swords_v1" = _BJgYtRn8;
         "pkg-old_pvp_swords_v1+mod" = _VPGR1YXF;
         "pkg-old-pvp-sword-1.21.11" = _pgodmSVM;
@@ -112,7 +129,9 @@ let
         "pkg-26.2+mod" = _DE2qYTfy;
         "pkg-26.3" = _h735HyAg;
         "pkg-26.3+mod" = _TFlfz7Qp;
-        "default" = _TFlfz7Qp;
+        "pkg-26.4" = _WXWBZr0Y;
+        "pkg-26.4+mod" = _ZSlzpMvW;
+        "default" = _ZSlzpMvW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "old-pvp-swords";

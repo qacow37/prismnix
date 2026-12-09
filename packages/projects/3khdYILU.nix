@@ -186,6 +186,11 @@ let
             "file" = "simple-camera-tweaks-3.2.0.jar";
             "hash" = "sha512-7T1mU+GR3K/OZxDWpx/SDCvT3SjodZFFj++tu1LWjgw75bhW7RC1lv3lOYVPzbbTlnxeBiaK/DyXxfsBOAPv2g==";
         };
+        _xtKCkAWA = {
+            "id" = "xtKCkAWA";
+            "file" = "simple-camera-tweaks-3.2.1.jar";
+            "hash" = "sha512-K7XH7mrSGUp83s0xcYwuHVrpIsJrUByrPKcBgq/aY8FrOqeN9TLh9u8EiLPqaPRka29yYeLiY2FPM8lXzIo6oQ==";
+        };
     in {
         "MYOxIYz0" = _MYOxIYz0;
         "JsyXBSUG" = _JsyXBSUG;
@@ -224,6 +229,7 @@ let
         "CvkQk796" = _CvkQk796;
         "clGQO9VF" = _clGQO9VF;
         "AnZb4nT3" = _AnZb4nT3;
+        "xtKCkAWA" = _xtKCkAWA;
         "fabric-1.21.2" = _cKqr4lNS;
         "fabric-1.21.3" = _cKqr4lNS;
         "fabric-1.21.4" = _cKqr4lNS;
@@ -261,6 +267,7 @@ let
         "fabric-26.2-snapshot-2" = _ijSTNGSd;
         "fabric-26.2" = _clGQO9VF;
         "fabric-26.3" = _AnZb4nT3;
+        "fabric-26.4" = _xtKCkAWA;
         "quilt-1.19.4" = _kfh8QF5q;
         "quilt-1.20" = _kfh8QF5q;
         "quilt-1.20.1" = _kfh8QF5q;
@@ -330,7 +337,8 @@ let
         "pkg-3.1.1" = _CvkQk796;
         "pkg-3.1.2" = _clGQO9VF;
         "pkg-3.2.0" = _AnZb4nT3;
-        "default" = _AnZb4nT3;
+        "pkg-3.2.1" = _xtKCkAWA;
+        "default" = _xtKCkAWA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-camera-tweaks";

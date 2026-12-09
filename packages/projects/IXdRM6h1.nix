@@ -111,6 +111,11 @@ let
             "file" = "chat-transform-26.3.0.jar";
             "hash" = "sha512-fMwOIoDciIBdpS6IlNK7NaugludG2EWq2mO0qk3W+jNpuu1M7TeQrawczoh+yoQAsorm+DziPUnU7OKYcULbyg==";
         };
+        _2XyBOl72 = {
+            "id" = "2XyBOl72";
+            "file" = "chat-transform-26.4.0.jar";
+            "hash" = "sha512-uyYoZNfQPk5lKBxuVaYnKTyXmfKBn9/jZiBFYgzabeHRd5Nlun16MmNESnF+rYI3YEVFgM+P0bGpCLWQRXsxZQ==";
+        };
     in {
         "7DIYLtlM" = _7DIYLtlM;
         "QnUzyOYc" = _QnUzyOYc;
@@ -134,6 +139,7 @@ let
         "TJjAXe34" = _TJjAXe34;
         "TDchjMNK" = _TDchjMNK;
         "ekxWci4K" = _ekxWci4K;
+        "2XyBOl72" = _2XyBOl72;
         "fabric-1.19.4" = _BVxqwZF6;
         "fabric-1.20" = _6IMSA8mK;
         "fabric-1.20.1" = _6IMSA8mK;
@@ -159,6 +165,7 @@ let
         "fabric-26.1.2" = _TJjAXe34;
         "fabric-26.2" = _TDchjMNK;
         "fabric-26.3" = _ekxWci4K;
+        "fabric-26.4" = _2XyBOl72;
         "pkg-1.0.0" = _7DIYLtlM;
         "pkg-1.1.0" = _QnUzyOYc;
         "pkg-1.1.1" = _BVxqwZF6;
@@ -181,7 +188,8 @@ let
         "pkg-26.1.0" = _TJjAXe34;
         "pkg-26.2.0" = _TDchjMNK;
         "pkg-26.3.0" = _ekxWci4K;
-        "default" = _ekxWci4K;
+        "pkg-26.4.0" = _2XyBOl72;
+        "default" = _2XyBOl72;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chat-transform";

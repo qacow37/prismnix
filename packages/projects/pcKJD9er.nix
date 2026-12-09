@@ -136,6 +136,11 @@ let
             "file" = "CottageCraft-2.1.3-1.26.3.jar";
             "hash" = "sha512-enwP3MZAK+u2H41gP0mwWrHL+OOWGkRUYaa/rMuedjKzZ9JSFO6s2wjzVF2FL8ZJoHrblEN9j38AAKWBfafuxA==";
         };
+        _gkQbxICc = {
+            "id" = "gkQbxICc";
+            "file" = "CottageCraft-2.2.0-1.26.4.jar";
+            "hash" = "sha512-0k8ZpJMcIGSxCXFNQbVLbKa6BNTTg63BpqVAhBStX5VLuX6mQz8hhqXCbRIQYnJzOEtBRe4/Mo8iZlg+nzIgng==";
+        };
     in {
         "OnKqa7oV" = _OnKqa7oV;
         "YK7EyQvs" = _YK7EyQvs;
@@ -164,6 +169,7 @@ let
         "R2eZzVP9" = _R2eZzVP9;
         "9uwUjXV4" = _9uwUjXV4;
         "ChQ0kk09" = _ChQ0kk09;
+        "gkQbxICc" = _gkQbxICc;
         "fabric-1.20" = _ccY1pEax;
         "fabric-1.20.1" = _ccY1pEax;
         "fabric-1.20.2" = _GKOfr1kS;
@@ -188,6 +194,8 @@ let
         "fabric-26.1.2" = _qGiDQJe3;
         "fabric-26.2" = _R2eZzVP9;
         "fabric-26.3" = _ChQ0kk09;
+        "fabric-26.4-rc-1" = _gkQbxICc;
+        "fabric-26.4" = _gkQbxICc;
         "pkg-1.0.0-1.20+" = _OnKqa7oV;
         "pkg-1.2.0-1.20+" = _YK7EyQvs;
         "pkg-1.3.0-1.20+" = _7jPrd8lH;
@@ -215,7 +223,8 @@ let
         "pkg-2.1.1-1.26.2" = _R2eZzVP9;
         "pkg-2.1.2-1.26.3" = _9uwUjXV4;
         "pkg-2.1.3-1.26.3" = _ChQ0kk09;
-        "default" = _ChQ0kk09;
+        "pkg-2.2.0-1.26.4" = _gkQbxICc;
+        "default" = _gkQbxICc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cottagecraft-mod";

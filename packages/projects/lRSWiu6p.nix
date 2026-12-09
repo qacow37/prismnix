@@ -81,6 +81,11 @@ let
             "file" = "handybookshelf-2.5.0-beta.1.jar";
             "hash" = "sha512-gumhX+eKRWM3WnYOktRyQAlbCRzB2R0VbdJpFF/syxUiLP8dXDjLgXM5YejXF2Tr9CnnoBJbIaUzb+8pczFFgQ==";
         };
+        _Qc5vwGnU = {
+            "id" = "Qc5vwGnU";
+            "file" = "handybookshelf-2.5.0.jar";
+            "hash" = "sha512-Nqm2LCQ9LTzFxmGLw8DaQAlrvYje5Cd88BblyY/r5H7+wO5aWKXCCsXjR2y63Z86uZ0Y69+Io5LxQgxUaM7ppw==";
+        };
     in {
         "CdcTSbzM" = _CdcTSbzM;
         "4c6Ft9pv" = _4c6Ft9pv;
@@ -98,6 +103,7 @@ let
         "Afm7RVSI" = _Afm7RVSI;
         "jCvs6r7c" = _jCvs6r7c;
         "dYg3v1mI" = _dYg3v1mI;
+        "Qc5vwGnU" = _Qc5vwGnU;
         "fabric-1.21.11" = _MlEyRVxH;
         "fabric-26.1-rc-1" = _vrcZcndb;
         "fabric-26.1-rc-3" = _H44H3luy;
@@ -111,6 +117,7 @@ let
         "fabric-26.3-snapshot-1" = _Afm7RVSI;
         "fabric-26.3" = _jCvs6r7c;
         "fabric-26.4-rc-1" = _dYg3v1mI;
+        "fabric-26.4" = _Qc5vwGnU;
         "pkg-1.0.0" = _CdcTSbzM;
         "pkg-1.1.0" = _4c6Ft9pv;
         "pkg-1.2.0" = _MlEyRVxH;
@@ -127,7 +134,8 @@ let
         "pkg-2.3.0-beta.1" = _Afm7RVSI;
         "pkg-2.4.0" = _jCvs6r7c;
         "pkg-2.5.0-beta.1" = _dYg3v1mI;
-        "default" = _dYg3v1mI;
+        "pkg-2.5.0" = _Qc5vwGnU;
+        "default" = _Qc5vwGnU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "handy-bookshelf";

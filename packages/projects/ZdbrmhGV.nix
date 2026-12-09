@@ -141,6 +141,26 @@ let
             "file" = "smart_tooltip_scroll-fabric-2.4.0+1.20.1.jar";
             "hash" = "sha512-9XKQroPZIqWWdyNh2QR9OTs/pthpxWoNEJvv96dUoSDGk8kXeqCCJ5bwsPz+w+VTVgPlDcUROAbUzBoH6FwbWw==";
         };
+        _iUYKZTDt = {
+            "id" = "iUYKZTDt";
+            "file" = "smart_tooltip_scroll-fabric-3.0.0+1.20-1.20.1.jar";
+            "hash" = "sha512-J2GFehvXwnaQoSZsNVWo7gLBjRBwNjz2zHKHlrZjIE51de//+39bOVa2nyQuwUh0pvtQYGOkoTE85WFnnM0VfQ==";
+        };
+        _UrHLBbWH = {
+            "id" = "UrHLBbWH";
+            "file" = "smart_tooltip_scroll-forge-3.0.0+1.20.1.jar";
+            "hash" = "sha512-xfL3GmSGc2hIJF8zQDxPGw7LaNX1VS5ueTyZKCBnlwiBfuDwbfhVY9uI9cwWtllHeIIg29bC/87Tk1FiGNNxfg==";
+        };
+        _aepbu5gm = {
+            "id" = "aepbu5gm";
+            "file" = "smart_tooltip_scroll-fabric-3.0.0+1.21-1.21.1.jar";
+            "hash" = "sha512-5xZGpuESQIt/XEPYUKiBYJBOx2VKhvHcCb9rdRhT3eim0AFnG2hTQCgjTv5nqIfBAIdGyp0xE/N9dLgJ3Re2ZQ==";
+        };
+        _IvvzCgUa = {
+            "id" = "IvvzCgUa";
+            "file" = "smart_tooltip_scroll-neoforge-3.0.0+1.21-1.21.1.jar";
+            "hash" = "sha512-kVzfelvcvGhbcMg4nU5qg2XnZn0hNnoGP2tsyFI5VJEjnYTXW1eb0FQKl97yUTmBj44Mq2VCekqjun0+o/eQ1g==";
+        };
     in {
         "igQB5K0L" = _igQB5K0L;
         "p78K2JM5" = _p78K2JM5;
@@ -170,10 +190,17 @@ let
         "opc3jlNa" = _opc3jlNa;
         "ODQAf9Vs" = _ODQAf9Vs;
         "hlSa3XOX" = _hlSa3XOX;
-        "fabric-1.20.1" = _hlSa3XOX;
-        "fabric-1.21.1" = _Wg0G76pt;
-        "forge-1.20.1" = _ODQAf9Vs;
-        "neoforge-1.21.1" = _5yxY9Gl4;
+        "iUYKZTDt" = _iUYKZTDt;
+        "UrHLBbWH" = _UrHLBbWH;
+        "aepbu5gm" = _aepbu5gm;
+        "IvvzCgUa" = _IvvzCgUa;
+        "fabric-1.20.1" = _iUYKZTDt;
+        "fabric-1.21.1" = _aepbu5gm;
+        "fabric-1.20" = _iUYKZTDt;
+        "fabric-1.21" = _aepbu5gm;
+        "forge-1.20.1" = _UrHLBbWH;
+        "neoforge-1.21.1" = _IvvzCgUa;
+        "neoforge-1.21" = _IvvzCgUa;
         "pkg-1.0.0" = _p78K2JM5;
         "pkg-1.1.0" = _1N6iDw9h;
         "pkg-1.1.1+1.20.1" = _WF4Tmu1u;
@@ -188,7 +215,11 @@ let
         "pkg-2.3.1+1.20.1" = _fLia9RzX;
         "pkg-2.3.2+1.20.1" = _opc3jlNa;
         "pkg-2.4.0+1.20.1" = _hlSa3XOX;
-        "default" = _hlSa3XOX;
+        "pkg-3.0.0+1.20-1.20.1-fabric" = _iUYKZTDt;
+        "pkg-3.0.0+1.20.1-forge" = _UrHLBbWH;
+        "pkg-3.0.0+1.21-1.21.1-fabric" = _aepbu5gm;
+        "pkg-3.0.0+1.21-1.21.1-neoforge" = _IvvzCgUa;
+        "default" = _IvvzCgUa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smart-tooltip-scroll";

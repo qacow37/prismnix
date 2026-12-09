@@ -211,6 +211,11 @@ let
             "file" = "dolt_mod_how-3.0.1.jar";
             "hash" = "sha512-OusdthaRAFjmAcpoBppweBOkrAqRQ7eUmAl9BpRAQDw2mSuG7s7cQPqyE4zRyRk+IMhNiDiC7YmNzj70+c+guA==";
         };
+        _D8gY2oTi = {
+            "id" = "D8gY2oTi";
+            "file" = "dolt_mod_how-3.0.2.jar";
+            "hash" = "sha512-L7jBVrcA0vSyBuADsJqU5Is+x94w09XxeUqR/uMFNsMbx7nsUS7QIHl6A3kvdNG0h6jvz4ckjQt7eutYDKc1JA==";
+        };
     in {
         "SIKapKzb" = _SIKapKzb;
         "6hUsemYX" = _6hUsemYX;
@@ -254,11 +259,12 @@ let
         "vHgZD0eU" = _vHgZD0eU;
         "y599Aerv" = _y599Aerv;
         "XJL6rQru" = _XJL6rQru;
+        "D8gY2oTi" = _D8gY2oTi;
         "forge-1.20" = _kG0jyBUh;
         "forge-1.20.1" = _vHgZD0eU;
         "neoforge-1.20" = _kG0jyBUh;
         "neoforge-1.20.1" = _vHgZD0eU;
-        "neoforge-1.21.1" = _XJL6rQru;
+        "neoforge-1.21.1" = _D8gY2oTi;
         "pkg-2.0.0" = _SIKapKzb;
         "pkg-2.1.0" = _6hUsemYX;
         "pkg-2.1.1" = _GtFaRVjr;
@@ -300,7 +306,8 @@ let
         "pkg-2.6.10" = _vHgZD0eU;
         "pkg-3.0.0" = _y599Aerv;
         "pkg-3.0.1" = _XJL6rQru;
-        "default" = _XJL6rQru;
+        "pkg-3.0.2" = _D8gY2oTi;
+        "default" = _D8gY2oTi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dolt-mod-how";

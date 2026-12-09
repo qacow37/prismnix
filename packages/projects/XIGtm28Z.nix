@@ -146,6 +146,16 @@ let
             "file" = "no-collision-0.1.jar";
             "hash" = "sha512-J5X73LB24uGoUqqMGiuF7BjqwIQ17xtkgAjhtwn4c/szAwh8aCsRPLpHGmvW8f55cfEZwDMrc3lWGtkXIQnksA==";
         };
+        _BvjfRUip = {
+            "id" = "BvjfRUip";
+            "file" = "no-collision-26.4-0.1.zip";
+            "hash" = "sha512-M8rL9M1mJEwQQNE6EVsi7WpJ7INSlbII5xmxWhLiS2zOVkNLl85ljORd2tXJ+7qNlYf5VYYBODwMpwBNZ6X3Vw==";
+        };
+        _o9AOrqvZ = {
+            "id" = "o9AOrqvZ";
+            "file" = "no-collision-0.1.jar";
+            "hash" = "sha512-b6qqVsZ9fEvp4Ub4WUL6duCbCwLkHY8BtaYod4R7fvyIIWb6NwrDKJDSumm8IcD9A53HvnLwRxZVRf7vCKGPkg==";
+        };
     in {
         "LZJQqy1R" = _LZJQqy1R;
         "AzOl39Ku" = _AzOl39Ku;
@@ -176,6 +186,8 @@ let
         "KY7Z93ck" = _KY7Z93ck;
         "CM25fj1E" = _CM25fj1E;
         "XNBjBJXm" = _XNBjBJXm;
+        "BvjfRUip" = _BvjfRUip;
+        "o9AOrqvZ" = _o9AOrqvZ;
         "datapack-1.20.3" = _LZJQqy1R;
         "datapack-1.20.4" = _LZJQqy1R;
         "datapack-1.20.5" = _MlcYzcbl;
@@ -196,6 +208,8 @@ let
         "datapack-26.1.1" = _CM25fj1E;
         "datapack-26.1.2" = _CM25fj1E;
         "datapack-26.2" = _CM25fj1E;
+        "datapack-26.4" = _BvjfRUip;
+        "datapack-26.3" = _BvjfRUip;
         "fabric-1.20.3" = _AzOl39Ku;
         "fabric-1.20.4" = _AzOl39Ku;
         "fabric-1.20.5" = _zfdBN2Rp;
@@ -216,6 +230,8 @@ let
         "fabric-26.1.1" = _XNBjBJXm;
         "fabric-26.1.2" = _XNBjBJXm;
         "fabric-26.2" = _XNBjBJXm;
+        "fabric-26.4" = _o9AOrqvZ;
+        "fabric-26.3" = _o9AOrqvZ;
         "forge-1.20.3" = _AzOl39Ku;
         "forge-1.20.4" = _AzOl39Ku;
         "forge-1.20.5" = _zfdBN2Rp;
@@ -236,6 +252,8 @@ let
         "forge-26.1.1" = _XNBjBJXm;
         "forge-26.1.2" = _XNBjBJXm;
         "forge-26.2" = _XNBjBJXm;
+        "forge-26.4" = _o9AOrqvZ;
+        "forge-26.3" = _o9AOrqvZ;
         "neoforge-1.20.3" = _AzOl39Ku;
         "neoforge-1.20.4" = _AzOl39Ku;
         "neoforge-1.20.5" = _zfdBN2Rp;
@@ -256,6 +274,8 @@ let
         "neoforge-26.1.1" = _XNBjBJXm;
         "neoforge-26.1.2" = _XNBjBJXm;
         "neoforge-26.2" = _XNBjBJXm;
+        "neoforge-26.4" = _o9AOrqvZ;
+        "neoforge-26.3" = _o9AOrqvZ;
         "quilt-1.20.3" = _AzOl39Ku;
         "quilt-1.20.4" = _AzOl39Ku;
         "quilt-1.20.5" = _zfdBN2Rp;
@@ -276,9 +296,11 @@ let
         "quilt-26.1.1" = _XNBjBJXm;
         "quilt-26.1.2" = _XNBjBJXm;
         "quilt-26.2" = _XNBjBJXm;
-        "pkg-0.1" = _CM25fj1E;
-        "pkg-0.1+mod" = _XNBjBJXm;
-        "default" = _XNBjBJXm;
+        "quilt-26.4" = _o9AOrqvZ;
+        "quilt-26.3" = _o9AOrqvZ;
+        "pkg-0.1" = _BvjfRUip;
+        "pkg-0.1+mod" = _o9AOrqvZ;
+        "default" = _o9AOrqvZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-collision";

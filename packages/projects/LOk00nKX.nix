@@ -41,6 +41,31 @@ let
             "file" = "phantomsteps-1.0.3.jar";
             "hash" = "sha512-bKLFjAc6LmikFFGMSqwNXpU9EnEzv7CfYfCCSnwV5mkdFAeGutxnX0laabLwhoGkmkEI/cMcNzXc0R/dtwbnfA==";
         };
+        _2zxel25O = {
+            "id" = "2zxel25O";
+            "file" = "phantomsteps-1.0.4.jar";
+            "hash" = "sha512-+pCNjXItROMfFSRIQG5mlNLji3gqe3JtfUafce9AiK4ywy16oQE61ql0ktqyiQ9Nahi/aDGypAJ9DuH5dyTslA==";
+        };
+        _Fpo4j33X = {
+            "id" = "Fpo4j33X";
+            "file" = "phantomsteps-1.1.0-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-tllGPoQ7WIGnBBR/7mSVVxN2lF4E059nyGAd93zCrTvVYIjA9SYMCtipc015TDeNeEkZlW2TTmlBDd+RKOYYGQ==";
+        };
+        _VxlUdqmt = {
+            "id" = "VxlUdqmt";
+            "file" = "phantomsteps-1.1.0-mc26.3-neoforge.jar";
+            "hash" = "sha512-07HgVoFqXtojeFTAGSCA0orEBQ34pn/n0JFlfY3oTIKvZRdHj9vCV2/kunXn11R12adBZ/hPBFR5VrgDWujRgg==";
+        };
+        _y8vneOfP = {
+            "id" = "y8vneOfP";
+            "file" = "phantomsteps-1.1.0-mc1.20.1-forge.jar";
+            "hash" = "sha512-CiZaEzPkrF5mSsFvWCuezaJ+jgTlpF+62nF6dAfMp40gWqOtVzmjxPIubEsjCQqwSnGTd0LQx3DN4GQZ52b0fQ==";
+        };
+        _RUqFE4yb = {
+            "id" = "RUqFE4yb";
+            "file" = "phantomsteps-1.1.0-mc1.19.2-forge.jar";
+            "hash" = "sha512-9bWJ0IQj+WzJ9djMH6dmQqZhUjctrrJ2uSSnEuFMPS9OC3bTypyQCRNIoM6hvbVPj9g9qSLhI6dj/Ti3E8HzGQ==";
+        };
     in {
         "lFofIYA7" = _lFofIYA7;
         "HWX68BNo" = _HWX68BNo;
@@ -50,15 +75,25 @@ let
         "PNs0nLIY" = _PNs0nLIY;
         "Uqm2oaD9" = _Uqm2oaD9;
         "DtHiEMXx" = _DtHiEMXx;
-        "neoforge-1.21.1" = _Uqm2oaD9;
-        "neoforge-26.3" = _DtHiEMXx;
-        "forge-1.19.2" = _XqhOPHYi;
-        "forge-1.20.1" = _PNs0nLIY;
+        "2zxel25O" = _2zxel25O;
+        "Fpo4j33X" = _Fpo4j33X;
+        "VxlUdqmt" = _VxlUdqmt;
+        "y8vneOfP" = _y8vneOfP;
+        "RUqFE4yb" = _RUqFE4yb;
+        "neoforge-1.21.1" = _Fpo4j33X;
+        "neoforge-26.3" = _VxlUdqmt;
+        "forge-1.19.2" = _RUqFE4yb;
+        "forge-1.20.1" = _y8vneOfP;
         "pkg-1.0.0" = _lFofIYA7;
         "pkg-1.0.1" = _gEUgwniC;
         "pkg-1.0.2" = _Uqm2oaD9;
         "pkg-1.0.3" = _DtHiEMXx;
-        "default" = _DtHiEMXx;
+        "pkg-1.0.4" = _2zxel25O;
+        "pkg-1.1.0+mc1.21.1" = _Fpo4j33X;
+        "pkg-1.1.0+mc26.3" = _VxlUdqmt;
+        "pkg-1.1.0+mc1.20.1" = _y8vneOfP;
+        "pkg-1.1.0+mc1.19.2" = _RUqFE4yb;
+        "default" = _RUqFE4yb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "someones-there";

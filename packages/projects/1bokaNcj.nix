@@ -6446,6 +6446,46 @@ let
             "file" = "xaerominimap-forge-26.3-26.6.2.jar";
             "hash" = "sha512-1xdjWdlN7X4ggx4lDcmH73wOsralvXvh7uDPnBssZdmLg+h2Hb7Nq6BZOd62inSgjLUl8Z+2s7VPcMay9t8cKA==";
         };
+        _Y1CWYgZP = {
+            "id" = "Y1CWYgZP";
+            "file" = "xaerominimap-forge-26.2-26.6.3.jar";
+            "hash" = "sha512-JHWKirGsZxHthgUUFy19cwgAWxMqJUxId1UYu/A3Q8/U89DkqEqtS4KV5jgIoMaD+W2LNSuqCBD4NN+VWiFh4Q==";
+        };
+        _Tumn1en6 = {
+            "id" = "Tumn1en6";
+            "file" = "xaerominimap-fabric-26.2-26.6.3.jar";
+            "hash" = "sha512-QyIeBgr4W4/zmsVqnwQmyXyQRXNwvu4ai3lefttqdxI5HdJ34vHFMk0WlUMJwWGLSSJWUWTuYyc4G33MfvgBDQ==";
+        };
+        _xfTybkyb = {
+            "id" = "xfTybkyb";
+            "file" = "xaerominimap-neoforge-26.2-26.6.3.jar";
+            "hash" = "sha512-OvAd6GBdF2Gd16DRv0lL394vL6gkCWhusE34U495slyU5420CltkzpwsnMlqdUOJ/OpmskxFRzcYUN9iqbWOgA==";
+        };
+        _Q1DL2rIQ = {
+            "id" = "Q1DL2rIQ";
+            "file" = "xaerominimap-forge-26.3-26.6.3.jar";
+            "hash" = "sha512-KnqT6KWT9KPyqxy71hfv38oQ6oNoky2PlmQYdWiml6JvR3UuNhUwIHW8vz2Prr722E4XQjLatukJvfHBp4t3fQ==";
+        };
+        _nlWMQvIZ = {
+            "id" = "nlWMQvIZ";
+            "file" = "xaerominimap-fabric-26.3-26.6.3.jar";
+            "hash" = "sha512-4dLFlXYDKvsNv/KE1a+Z0mQZZEMPhUDn9J37OTytGHaVRuONan1eM4fNVOgaaktAWgg3r/zrBsueiDSB9omXEA==";
+        };
+        _i4pchAk0 = {
+            "id" = "i4pchAk0";
+            "file" = "xaerominimap-neoforge-26.3-26.6.3.jar";
+            "hash" = "sha512-viKZAAd+4DhxwB+1ux1QKCMWmoLnTkcElIuxkYnY9JDVoxzIT4h/MYVRFUIkuL/JLTftvh2aPGHw6V/VXBC0GQ==";
+        };
+        _w99BTmsz = {
+            "id" = "w99BTmsz";
+            "file" = "xaerominimap-fabric-26.4-26.6.3.jar";
+            "hash" = "sha512-sY7J7cRVi+3kz9HbLxzSOSCGZ9berehlvYaFAW8jqaRukeapbenMms/+I3Nk1zJ62++LokRa5/UhfU730Pjd9w==";
+        };
+        _BOBf9uq1 = {
+            "id" = "BOBf9uq1";
+            "file" = "xaerominimap-neoforge-26.4-26.6.3.jar";
+            "hash" = "sha512-IkLYMX/FcuEkHKCNuHOktJOKjX89MQGoKDYGCgSMEZqgYSkKoznglj2q6rQvQWdZjaUT3LIkG88fT8ZijpynMQ==";
+        };
     in {
         "w0s3P0Nx" = _w0s3P0Nx;
         "HuGurbB3" = _HuGurbB3;
@@ -7736,6 +7776,14 @@ let
         "fibBhMQW" = _fibBhMQW;
         "MfxfgXaO" = _MfxfgXaO;
         "ZhLKw14N" = _ZhLKw14N;
+        "Y1CWYgZP" = _Y1CWYgZP;
+        "Tumn1en6" = _Tumn1en6;
+        "xfTybkyb" = _xfTybkyb;
+        "Q1DL2rIQ" = _Q1DL2rIQ;
+        "nlWMQvIZ" = _nlWMQvIZ;
+        "i4pchAk0" = _i4pchAk0;
+        "w99BTmsz" = _w99BTmsz;
+        "BOBf9uq1" = _BOBf9uq1;
         "forge-1.7.10" = _EeB36MIM;
         "forge-1.8.9" = _ajhC0UFK;
         "forge-1.12.2" = _5RQMTvSN;
@@ -7769,8 +7817,8 @@ let
         "forge-1.21.10" = _qgDDwz7w;
         "forge-1.21.11" = _N24MzyuY;
         "forge-26.1.2" = _lcFJeaWx;
-        "forge-26.2" = _JmmbabSy;
-        "forge-26.3" = _ZhLKw14N;
+        "forge-26.2" = _Y1CWYgZP;
+        "forge-26.3" = _Q1DL2rIQ;
         "fabric-1.16.2" = _L9dtgutr;
         "fabric-1.16.3" = _L9dtgutr;
         "fabric-1.16.4" = _L9dtgutr;
@@ -7803,12 +7851,13 @@ let
         "fabric-1.21.10" = _MpX4WqjF;
         "fabric-1.21.11" = _g0LRDWwe;
         "fabric-26.1.2" = _DVSdniw4;
-        "fabric-26.2" = _kYWdcLLn;
+        "fabric-26.2" = _Tumn1en6;
         "fabric-26.1" = _DVSdniw4;
         "fabric-26.1.1" = _DVSdniw4;
         "fabric-26.3-rc-2" = _bxZ2OjkZ;
         "fabric-26.3-rc-3" = _bxZ2OjkZ;
-        "fabric-26.3" = _MfxfgXaO;
+        "fabric-26.3" = _nlWMQvIZ;
+        "fabric-26.4" = _w99BTmsz;
         "quilt-1.16.2" = _L9dtgutr;
         "quilt-1.16.3" = _L9dtgutr;
         "quilt-1.16.4" = _L9dtgutr;
@@ -7841,12 +7890,13 @@ let
         "quilt-1.21.10" = _MpX4WqjF;
         "quilt-1.21.11" = _g0LRDWwe;
         "quilt-26.1.2" = _DVSdniw4;
-        "quilt-26.2" = _kYWdcLLn;
+        "quilt-26.2" = _Tumn1en6;
         "quilt-26.1" = _DVSdniw4;
         "quilt-26.1.1" = _DVSdniw4;
         "quilt-26.3-rc-2" = _bxZ2OjkZ;
         "quilt-26.3-rc-3" = _bxZ2OjkZ;
-        "quilt-26.3" = _MfxfgXaO;
+        "quilt-26.3" = _nlWMQvIZ;
+        "quilt-26.4" = _w99BTmsz;
         "neoforge-1.20.2" = _IPcufQGG;
         "neoforge-1.20.4" = _thXwqDOC;
         "neoforge-1.20.3" = _9SZyYgeA;
@@ -7864,8 +7914,9 @@ let
         "neoforge-1.21.10" = _daCsgouI;
         "neoforge-1.21.11" = _Ja2N582k;
         "neoforge-26.1.2" = _ktORDOcM;
-        "neoforge-26.2" = _ja3RzZIV;
-        "neoforge-26.3" = _fibBhMQW;
+        "neoforge-26.2" = _xfTybkyb;
+        "neoforge-26.3" = _i4pchAk0;
+        "neoforge-26.4" = _BOBf9uq1;
         "pkg-21.10.31_Forge_1.7.10" = _w0s3P0Nx;
         "pkg-21.10.31_Forge_1.8.9" = _HuGurbB3;
         "pkg-23.4.0_Forge_1.12" = _ppMU6Z2I;
@@ -9153,7 +9204,15 @@ let
         "pkg-neoforge-26.3-26.6.2" = _fibBhMQW;
         "pkg-fabric-26.3-26.6.2" = _MfxfgXaO;
         "pkg-forge-26.3-26.6.2" = _ZhLKw14N;
-        "default" = _ZhLKw14N;
+        "pkg-forge-26.2-26.6.3" = _Y1CWYgZP;
+        "pkg-fabric-26.2-26.6.3" = _Tumn1en6;
+        "pkg-neoforge-26.2-26.6.3" = _xfTybkyb;
+        "pkg-forge-26.3-26.6.3" = _Q1DL2rIQ;
+        "pkg-fabric-26.3-26.6.3" = _nlWMQvIZ;
+        "pkg-neoforge-26.3-26.6.3" = _i4pchAk0;
+        "pkg-fabric-26.4-26.6.3" = _w99BTmsz;
+        "pkg-neoforge-26.4-26.6.3" = _BOBf9uq1;
+        "default" = _BOBf9uq1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaeros-minimap";

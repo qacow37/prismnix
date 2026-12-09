@@ -506,6 +506,11 @@ let
             "file" = "TAB v6.2.1.jar";
             "hash" = "sha512-FG//HZRQZFmzJTLXB/EeVE2kSLfb/LFseppPuR23vovicrJ18zFeTCEiUpo6wwzMNEZU/AEzA2FWedapAge0HA==";
         };
+        _y9CxPRiX = {
+            "id" = "y9CxPRiX";
+            "file" = "TAB v5.5.1 - 1.21.1.jar";
+            "hash" = "sha512-laslbN6Y01HIwhYZAcy932d5dC5GnGgxr0j39L9B69ioE4cjVzIF4fuTiGpm7LQERi3lMhzFKx8+OPiGca2PcA==";
+        };
     in {
         "PQWYAvHs" = _PQWYAvHs;
         "TUklXGOF" = _TUklXGOF;
@@ -608,6 +613,7 @@ let
         "xgEj2eCT" = _xgEj2eCT;
         "Bu3K2CAM" = _Bu3K2CAM;
         "HlsRTW5F" = _HlsRTW5F;
+        "y9CxPRiX" = _y9CxPRiX;
         "bukkit-1.5.2" = _AfX8o9Gp;
         "bukkit-1.6.1" = _AfX8o9Gp;
         "bukkit-1.6.2" = _AfX8o9Gp;
@@ -1298,7 +1304,7 @@ let
         "fabric-1.20.5" = _7TrBCyBl;
         "fabric-1.20.6" = _7TrBCyBl;
         "fabric-1.21" = _7TrBCyBl;
-        "fabric-1.21.1" = _7TrBCyBl;
+        "fabric-1.21.1" = _y9CxPRiX;
         "fabric-1.21.2" = _abkhNEPw;
         "fabric-1.21.3" = _abkhNEPw;
         "fabric-1.21.4" = _OF4r1av2;
@@ -1497,7 +1503,7 @@ let
         "forge-1.20.5" = _7TrBCyBl;
         "forge-1.20.6" = _7TrBCyBl;
         "forge-1.21" = _7TrBCyBl;
-        "forge-1.21.1" = _7TrBCyBl;
+        "forge-1.21.1" = _y9CxPRiX;
         "forge-1.20.1" = _2iO5cz27;
         "forge-1.21.6" = _piHmi4i9;
         "forge-1.21.7" = _piHmi4i9;
@@ -1518,7 +1524,7 @@ let
         "neoforge-1.20.5" = _7TrBCyBl;
         "neoforge-1.20.6" = _7TrBCyBl;
         "neoforge-1.21" = _7TrBCyBl;
-        "neoforge-1.21.1" = _7TrBCyBl;
+        "neoforge-1.21.1" = _y9CxPRiX;
         "neoforge-1.21.6" = _piHmi4i9;
         "neoforge-1.21.7" = _piHmi4i9;
         "neoforge-1.21.8" = _piHmi4i9;
@@ -1615,7 +1621,8 @@ let
         "pkg-6.2.0" = _OzomWbbH;
         "pkg-6.2.1,1.20.5-1.21.4" = _xgEj2eCT;
         "pkg-6.2.1" = _HlsRTW5F;
-        "default" = _HlsRTW5F;
+        "pkg-5.5.1" = _y9CxPRiX;
+        "default" = _y9CxPRiX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tab-was-taken";

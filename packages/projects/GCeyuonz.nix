@@ -341,6 +341,46 @@ let
             "file" = "agritechtwo-1.1.0.7+forge-mc1.20.1.jar";
             "hash" = "sha512-enqpEYG405bHrOF8dgj6D9nF/SG4k5F5dO+DT/5GBd+rGuJmv36OrYpc7IBx3XtkkIKHm/nPxsVBk8n7EigqAQ==";
         };
+        _nFZzJPfs = {
+            "id" = "nFZzJPfs";
+            "file" = "agritechtwo-1.1.0.8+forge-mc1.20.1.jar";
+            "hash" = "sha512-Q6NCXazcuaXShfm/l8Ucm6tVY4LoxAhOMGZkJ4rKZbj6wkx18gbMIPxumUTslTIk0lnWUC923KUKIc44Vda1ig==";
+        };
+        _4lh35ShO = {
+            "id" = "4lh35ShO";
+            "file" = "agritechtwo-1.1.0.8+mc-1.21.1.jar";
+            "hash" = "sha512-xIy/WQy9kSc+msifPqH0U5W0AAv/IiX3MIiFlm7myU59aeybVvTRLc+Jnrq5Q+ut6i/nUs8Jeb9L5AByLMz9og==";
+        };
+        _FqKjtJti = {
+            "id" = "FqKjtJti";
+            "file" = "agritech-1.1.0.6+fabric-mc26.1.2.jar";
+            "hash" = "sha512-0V+06CZ6lsKI0wPgOXOhbYg5Q8vUg4stmqN7YyqAiXUiP8W+GdcWJqiuYEJPK4lMjmK+aGL8DaYhzIjVAv6iTg==";
+        };
+        _ZQKR7QGF = {
+            "id" = "ZQKR7QGF";
+            "file" = "agritechtwo-2.2.2.7+neoforge-mc-26.1.2.jar";
+            "hash" = "sha512-2NkKUHq4FTMBUdY8gLn+Jd8hiPNCqrbXz167cgTtu9e19/7Ptm8PKW4eeglp3HTOSi6v+bbI9PcrOj33Nm069g==";
+        };
+        _VNkrIK4Z = {
+            "id" = "VNkrIK4Z";
+            "file" = "agritechtwo-3.0.0.7+neoforge-mc-26.2.jar";
+            "hash" = "sha512-GPdcHlElhSow6qzVeWgqOei0TmEKoNQ0QzJOqHhscdAkds4N0hQolG75jk5kCSOBeV4j10O8iYd3gvvAjAUTpw==";
+        };
+        _r86b5Ras = {
+            "id" = "r86b5Ras";
+            "file" = "agritech-2.0.0.6+fabric-mc26.2.jar";
+            "hash" = "sha512-8RjRqDJgY6U0IwVNMYHcSGHPPReoCLiQMzVuk8kwNKKFrBr9VsgGxVMKuuFHEJEyh1OKntW/RG2XkNwPeOhExw==";
+        };
+        _ZyyK4Voz = {
+            "id" = "ZyyK4Voz";
+            "file" = "agritech-3.0.0.3+fabric-mc26.3.jar";
+            "hash" = "sha512-oDAX4y62WXP1TJNFBS1VJqEmiJU4+YazP2l/Y0xaZeTJHRH3gqrLM4MlfRKWgr0NGjp909sWltBqUtqPP9EPSQ==";
+        };
+        _FjpbFeJr = {
+            "id" = "FjpbFeJr";
+            "file" = "agritechtwo-4.0.0.4+neoforge-mc-26.3.jar";
+            "hash" = "sha512-vXMnlGJer9y4ZmIFq0f5Lw/86oFummQkIAAlvnUzrTl7W1LwlTFCGeALKqyGDA00i+R4Xnl/eEoW0RHL7bLXXw==";
+        };
     in {
         "yrNRIcE9" = _yrNRIcE9;
         "FkKarfPD" = _FkKarfPD;
@@ -410,14 +450,22 @@ let
         "3wEpSrY1" = _3wEpSrY1;
         "X7iRr7H0" = _X7iRr7H0;
         "wQkv5xt1" = _wQkv5xt1;
-        "neoforge-1.21.1" = _X7iRr7H0;
-        "neoforge-26.1.2" = _3wEpSrY1;
-        "neoforge-26.2" = _mIvtlHXP;
-        "neoforge-26.3" = _bqDjct6H;
-        "fabric-26.1.2" = _MgEEBHXJ;
-        "fabric-26.2" = _3ynSma1D;
-        "fabric-26.3" = _h2y8LZud;
-        "forge-1.20.1" = _wQkv5xt1;
+        "nFZzJPfs" = _nFZzJPfs;
+        "4lh35ShO" = _4lh35ShO;
+        "FqKjtJti" = _FqKjtJti;
+        "ZQKR7QGF" = _ZQKR7QGF;
+        "VNkrIK4Z" = _VNkrIK4Z;
+        "r86b5Ras" = _r86b5Ras;
+        "ZyyK4Voz" = _ZyyK4Voz;
+        "FjpbFeJr" = _FjpbFeJr;
+        "neoforge-1.21.1" = _4lh35ShO;
+        "neoforge-26.1.2" = _ZQKR7QGF;
+        "neoforge-26.2" = _VNkrIK4Z;
+        "neoforge-26.3" = _FjpbFeJr;
+        "fabric-26.1.2" = _FqKjtJti;
+        "fabric-26.2" = _r86b5Ras;
+        "fabric-26.3" = _ZyyK4Voz;
+        "forge-1.20.1" = _nFZzJPfs;
         "pkg-1.0.8-mc-1.21.1" = _yrNRIcE9;
         "pkg-1.0.8-mc-26.1.2" = _FkKarfPD;
         "pkg-1.0.11-mc-26.1.2" = _7JjazDbh;
@@ -486,7 +534,15 @@ let
         "pkg-2.2.2.6+neoforge-mc-26.1.2" = _3wEpSrY1;
         "pkg-1.1.0.7+mc-1.21.1" = _X7iRr7H0;
         "pkg-1.1.0.7+forge-mc1.20.1" = _wQkv5xt1;
-        "default" = _wQkv5xt1;
+        "pkg-1.1.0.8+forge-mc1.20.1" = _nFZzJPfs;
+        "pkg-1.1.0.8+mc-1.21.1" = _4lh35ShO;
+        "pkg-1.1.0.6+fabric-mc26.1.2" = _FqKjtJti;
+        "pkg-2.2.2.7+neoforge-mc-26.1.2" = _ZQKR7QGF;
+        "pkg-3.0.0.7+neoforge-mc-26.2" = _VNkrIK4Z;
+        "pkg-2.0.0.6+fabric-mc26.2" = _r86b5Ras;
+        "pkg-3.0.0.3+fabric-mc26.3" = _ZyyK4Voz;
+        "pkg-4.0.0.4+neoforge-mc-26.3" = _FjpbFeJr;
+        "default" = _FjpbFeJr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "agritech";

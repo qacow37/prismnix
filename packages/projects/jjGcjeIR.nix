@@ -281,6 +281,11 @@ let
             "file" = "TheBackrooms-v1.8.1-26.3.zip";
             "hash" = "sha512-zMHQf1wsBU7bhX+nfU4IJPrmrq/B+VYl4FOgNjbrDQWZl9HQg/z2WeRq5fL/KKiuCDsSargVUT4aWQ5vjx/oeA==";
         };
+        _1YbGpxyW = {
+            "id" = "1YbGpxyW";
+            "file" = "TheBackrooms-v1.8.0-26.4.zip";
+            "hash" = "sha512-k89mPy/aGDVWBAAoLhFwov2keRxUN4sKiyztDGYyhUbiuDHMuSnRdKTELrA5GhCCQ/PRveJVyKgkRTbWBEyDjw==";
+        };
     in {
         "SfQ0GDLd" = _SfQ0GDLd;
         "GManxAup" = _GManxAup;
@@ -338,6 +343,7 @@ let
         "MANA1hr5" = _MANA1hr5;
         "yyjJW5Iz" = _yyjJW5Iz;
         "oGu5ZeU6" = _oGu5ZeU6;
+        "1YbGpxyW" = _1YbGpxyW;
         "minecraft-1.8" = _3HA3wcXE;
         "minecraft-1.8.1" = _3HA3wcXE;
         "minecraft-1.8.2" = _3HA3wcXE;
@@ -372,6 +378,7 @@ let
         "minecraft-26.1.2" = _MANA1hr5;
         "minecraft-26.2" = _yyjJW5Iz;
         "minecraft-26.3" = _oGu5ZeU6;
+        "minecraft-26.4" = _1YbGpxyW;
         "pkg-1.1" = _GManxAup;
         "pkg-1.2" = _H33RkA9U;
         "pkg-1.3" = _R3jgnm9U;
@@ -384,9 +391,9 @@ let
         "pkg-1.6.1" = _96YedaXV;
         "pkg-1.7.0" = _6sAJnEWd;
         "pkg-1.7.1" = _xOjt7ez1;
-        "pkg-1.8.0" = _yyjJW5Iz;
+        "pkg-1.8.0" = _1YbGpxyW;
         "pkg-1.8.1" = _oGu5ZeU6;
-        "default" = _oGu5ZeU6;
+        "default" = _1YbGpxyW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "char1ies-backrooms";

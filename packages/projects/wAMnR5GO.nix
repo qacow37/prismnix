@@ -121,6 +121,16 @@ let
             "file" = "pokemon-fly-transitions-neoforge-2.2.jar";
             "hash" = "sha512-LPDvJeE7uDFgiVjw9HXrBzs0PMkwqEG2kQ8ls2QV5pGbQyzZxfiGMFz3dvg42ps58J4mD+bmumSe+W3+uWzAqw==";
         };
+        _1hv2CTAi = {
+            "id" = "1hv2CTAi";
+            "file" = "pokemon-fly-transitions-fabric-2.2.1.jar";
+            "hash" = "sha512-cSIuaK+P3CjZYGVE8UsTqNTetCNG5zVtVuMj7YsqudKDZgnB6K6jyKWLG3/EsCuzqxAMQYoZ8msB7QJouRKIdg==";
+        };
+        _WBBTncAB = {
+            "id" = "WBBTncAB";
+            "file" = "pokemon-fly-transitions-neoforge-2.2.1.jar";
+            "hash" = "sha512-0FU1cV756GqPHndnEbpnQUJCI9miSk1oZrm2dmHaWTZIP9w2dPUVRximPbgyR5g0Sgri3YX+QObWJBYklhvLrQ==";
+        };
     in {
         "PSueDpTI" = _PSueDpTI;
         "xY34injI" = _xY34injI;
@@ -146,8 +156,10 @@ let
         "xSLuEG2Q" = _xSLuEG2Q;
         "fTId5yXk" = _fTId5yXk;
         "qURXYmsG" = _qURXYmsG;
-        "neoforge-1.21.1" = _qURXYmsG;
-        "fabric-1.21.1" = _fTId5yXk;
+        "1hv2CTAi" = _1hv2CTAi;
+        "WBBTncAB" = _WBBTncAB;
+        "neoforge-1.21.1" = _WBBTncAB;
+        "fabric-1.21.1" = _1hv2CTAi;
         "pkg-1.3" = _xY34injI;
         "pkg-1.5" = _VaVDMli8;
         "pkg-1.5.1" = _FxeTro1a;
@@ -160,7 +172,8 @@ let
         "pkg-2.0.0" = _BqK9JApz;
         "pkg-2.1.0" = _xSLuEG2Q;
         "pkg-2.2" = _qURXYmsG;
-        "default" = _qURXYmsG;
+        "pkg-2.2.1" = _WBBTncAB;
+        "default" = _WBBTncAB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pokemon-fly-transitions";

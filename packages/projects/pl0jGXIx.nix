@@ -476,6 +476,16 @@ let
             "file" = "MysticalAgradditions-26.1.2-9.0.4.jar";
             "hash" = "sha512-pPd3xB8Vl1iiYNo/tl1ibzxC8TIvW5VpUPFxhckRru4uNxjNN1yaFk+IdKhfb5eOoh5jiNxqcdOkxcg4odP9jQ==";
         };
+        _T2RK9Rzl = {
+            "id" = "T2RK9Rzl";
+            "file" = "MysticalAgradditions-1.21.1-8.0.16.jar";
+            "hash" = "sha512-EVrieV9/IaHyjg+9kFpPPsITgoEKLhfhqzbLYe0N9PWYzle777Pj6XxHV0Ky3DpmrrGvswO0w2byC/gsieyZWw==";
+        };
+        _HhFFmNE3 = {
+            "id" = "HhFFmNE3";
+            "file" = "MysticalAgradditions-26.1.2-9.0.5.jar";
+            "hash" = "sha512-/9xBEtLK1PGmuPCvxe1mExDVsQP7k2+eeQnItQFwXLTb+NXdqQLPCaYTOs7TrHleDMjqTD4wzrxEQE44shIK2g==";
+        };
     in {
         "DA88q0KF" = _DA88q0KF;
         "TXsPn6Tz" = _TXsPn6Tz;
@@ -572,6 +582,8 @@ let
         "1k8BXOYr" = _1k8BXOYr;
         "fNQephU4" = _fNQephU4;
         "jDNfRQZi" = _jDNfRQZi;
+        "T2RK9Rzl" = _T2RK9Rzl;
+        "HhFFmNE3" = _HhFFmNE3;
         "forge-1.10.2" = _i8xVNQFW;
         "forge-1.11.2" = _zDoJ6Sei;
         "forge-1.12" = _fKUIPnKo;
@@ -590,9 +602,9 @@ let
         "forge-1.19.4" = _o0RS176A;
         "forge-1.20" = _1zXLaRFr;
         "forge-1.20.1" = _48qKWNA7;
-        "neoforge-1.21" = _fNQephU4;
-        "neoforge-1.21.1" = _fNQephU4;
-        "neoforge-26.1.2" = _jDNfRQZi;
+        "neoforge-1.21" = _T2RK9Rzl;
+        "neoforge-1.21.1" = _T2RK9Rzl;
+        "neoforge-26.1.2" = _HhFFmNE3;
         "pkg-1.0.0" = _TXsPn6Tz;
         "pkg-1.0.1" = _bAJ3X2IM;
         "pkg-1.0.2" = _ozqPFMzp;
@@ -685,7 +697,9 @@ let
         "pkg-9.0.3" = _1k8BXOYr;
         "pkg-8.0.15" = _fNQephU4;
         "pkg-9.0.4" = _jDNfRQZi;
-        "default" = _jDNfRQZi;
+        "pkg-8.0.16" = _T2RK9Rzl;
+        "pkg-9.0.5" = _HhFFmNE3;
+        "default" = _HhFFmNE3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mystical-agradditions";

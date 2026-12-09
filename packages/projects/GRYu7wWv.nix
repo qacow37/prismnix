@@ -276,6 +276,16 @@ let
             "file" = "modpack-core-essentials-2.0.0.jar";
             "hash" = "sha512-uKHYoLQcj0WDQ6egUGLjHv6eLhncP5inF3id1uAyPY/IiJ3vfIGpTlTZKIjFBuFZakJhEoi00VijPejvgPUHpQ==";
         };
+        _LER4WB1t = {
+            "id" = "LER4WB1t";
+            "file" = "modpack-core-essentials-2.4.1.jar";
+            "hash" = "sha512-6UHAR49KCzILMA5H0AQkr/a0T7LsTM/1PfaMztuuB64Pa3vqfBK94VCRnI+suigfgufh14WZyU27QaWEBn42Fg==";
+        };
+        _yrprmbMQ = {
+            "id" = "yrprmbMQ";
+            "file" = "modpack-core-essentials-2.4.1-fabric-26.4.jar";
+            "hash" = "sha512-JoNl7J1c7yd1G4Xc71YLjy/fcc/QavTb7EO5TzT9R6fSHD1H7/BelAgfX7YV54ag1TswJ/M+csd7UF/Q/tgpMA==";
+        };
     in {
         "Pii0Neyv" = _Pii0Neyv;
         "SHJDzm92" = _SHJDzm92;
@@ -332,6 +342,8 @@ let
         "TDx7PRoi" = _TDx7PRoi;
         "hLg9sciK" = _hLg9sciK;
         "Y0aM8vsg" = _Y0aM8vsg;
+        "LER4WB1t" = _LER4WB1t;
+        "yrprmbMQ" = _yrprmbMQ;
         "fabric-26.1.2" = _19AG048f;
         "fabric-26.2" = _54KMhOb9;
         "fabric-26.1.1" = _ACa1jPO9;
@@ -348,7 +360,8 @@ let
         "fabric-1.21.10" = _OW0hTRXV;
         "fabric-1.21.11" = _gSLGCFDA;
         "fabric-1.21" = _Lwe30NCn;
-        "fabric-26.3" = _Y0aM8vsg;
+        "fabric-26.3" = _LER4WB1t;
+        "fabric-26.4" = _yrprmbMQ;
         "neoforge-1.21.1" = _WDE820P5;
         "neoforge-26.1.2" = _2QutncUH;
         "neoforge-1.20.1" = _48pHW7c0;
@@ -390,7 +403,8 @@ let
         "pkg-1.3.0-26.1" = _xD5vZxL3;
         "pkg-1.2.0" = _hLg9sciK;
         "pkg-2.0.0" = _Y0aM8vsg;
-        "default" = _Y0aM8vsg;
+        "pkg-2.4.1" = _yrprmbMQ;
+        "default" = _yrprmbMQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modpack-core-essentials";

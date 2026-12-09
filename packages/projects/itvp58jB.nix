@@ -66,6 +66,31 @@ let
             "file" = "EditEverything-26.2.3.jar";
             "hash" = "sha512-Xpy7KaRvA+8jSjDfyH6KpTblP9QBzD26EBVtgK37LBiHOfpRbh6eZeQpbIMj4dtNUjm+4lV5Jn3wtBuGITpSBA==";
         };
+        _Du3vE0hH = {
+            "id" = "Du3vE0hH";
+            "file" = "EditEverything-21.11.7.jar";
+            "hash" = "sha512-e6A6FeoyJxlPEu1KJ/8kP7juEsNSvQOVMtJHqkwEKQUrWSnPHk+JpCR+1AJjDz1ceOwedQPDEQujRUXuxSGKiQ==";
+        };
+        _3WxiRTwR = {
+            "id" = "3WxiRTwR";
+            "file" = "EditEverything-26.1.5.jar";
+            "hash" = "sha512-H4cRXmcL0J1uKp/wv3UL1deU3bRUZoJbEXfQ3AG6XOmKJQnsb3G0pq3Fe7ZFOE6TIH97ys8RNbx5kRIbvA6OHA==";
+        };
+        _ENCjfkRK = {
+            "id" = "ENCjfkRK";
+            "file" = "EditEverything-26.2.4.jar";
+            "hash" = "sha512-G/5JYx/VkfahW1W+0rtfzIPgiQ6Rup0pxU1be3LjeMFhALNmlFayRlslE32i4R9I1hf3QlqRzDyheomtgkZ6Kw==";
+        };
+        _nlTmtncn = {
+            "id" = "nlTmtncn";
+            "file" = "EditEverything-26.3.1.jar";
+            "hash" = "sha512-wiaiLNhJDKFnqnEp7OWq84+FOG2jzE6c2M+jA3HFyDyYKAdvGaJj9HYSA8L2aFM4ofTnewQEbVaaqniYWrJSog==";
+        };
+        _gHgCYGFG = {
+            "id" = "gHgCYGFG";
+            "file" = "EditEverything-26.4.0.jar";
+            "hash" = "sha512-+A3LR8gsyfSUyDkisnuCs0UxBbwY+rpCnn3aVVecTSAQjI8w/9YlASCvJQuVZ5l4ISReFNvkoC4M1tGql8RSJg==";
+        };
     in {
         "prbIsxUr" = _prbIsxUr;
         "Nk4MREcn" = _Nk4MREcn;
@@ -80,13 +105,19 @@ let
         "jgTE5lRd" = _jgTE5lRd;
         "nJRJ2IKB" = _nJRJ2IKB;
         "K1YzguS9" = _K1YzguS9;
-        "fabric-1.21.10" = _NAKl8oZM;
-        "fabric-1.21.11" = _NAKl8oZM;
-        "fabric-26.1" = _nJRJ2IKB;
-        "fabric-26.1.1" = _nJRJ2IKB;
-        "fabric-26.1.2" = _nJRJ2IKB;
-        "fabric-26.2" = _K1YzguS9;
-        "fabric-26.3" = _jgTE5lRd;
+        "Du3vE0hH" = _Du3vE0hH;
+        "3WxiRTwR" = _3WxiRTwR;
+        "ENCjfkRK" = _ENCjfkRK;
+        "nlTmtncn" = _nlTmtncn;
+        "gHgCYGFG" = _gHgCYGFG;
+        "fabric-1.21.10" = _Du3vE0hH;
+        "fabric-1.21.11" = _Du3vE0hH;
+        "fabric-26.1" = _3WxiRTwR;
+        "fabric-26.1.1" = _3WxiRTwR;
+        "fabric-26.1.2" = _3WxiRTwR;
+        "fabric-26.2" = _ENCjfkRK;
+        "fabric-26.3" = _nlTmtncn;
+        "fabric-26.4" = _gHgCYGFG;
         "pkg-21.11.1" = _prbIsxUr;
         "pkg-21.11.2" = _Nk4MREcn;
         "pkg-21.11.3" = _gCTxi5JL;
@@ -100,7 +131,12 @@ let
         "pkg-26.3.0" = _jgTE5lRd;
         "pkg-26.1.4" = _nJRJ2IKB;
         "pkg-26.2.3" = _K1YzguS9;
-        "default" = _K1YzguS9;
+        "pkg-21.11.7" = _Du3vE0hH;
+        "pkg-26.1.5" = _3WxiRTwR;
+        "pkg-26.2.4" = _ENCjfkRK;
+        "pkg-26.3.1" = _nlTmtncn;
+        "pkg-26.4.0" = _gHgCYGFG;
+        "default" = _gHgCYGFG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "edit-everything";

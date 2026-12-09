@@ -246,6 +246,21 @@ let
             "file" = "ScalableLux-fabric-mc26.4-pre-1-0.3.0-alpha.0.8-all.jar";
             "hash" = "sha512-tOaVrG36RcpMYwVJiRNav9+M+/601LKmJLZU4BDABH7NYxr7ogOSVe6yItpHT/sod/dvHOkPx4L5lLn3e77FHQ==";
         };
+        _6mvBLkEo = {
+            "id" = "6mvBLkEo";
+            "file" = "ScalableLux-fabric-mc26.4-rc-1-0.3.0-alpha.0.9-all.jar";
+            "hash" = "sha512-c8IEJWFdT6S9igxvee9mW9yDuw86S7tsk81aRzibbB/v3nfNmcWkAbpx7ZmEeTdoBH/SBjKfmTAGz6TZ5uuH+w==";
+        };
+        _819FoL1q = {
+            "id" = "819FoL1q";
+            "file" = "ScalableLux-fabric-mc26.4-0.3.0-alpha.0.10-all.jar";
+            "hash" = "sha512-f6uQu7mg6bemjs8jnnJ7NrnyBSh76F94hGLr0XPR58dsxMCaCYlgmwOkD+Qt2tO3ZrUq8vSsCPRWXvB14ebMAg==";
+        };
+        _uQTdWoC1 = {
+            "id" = "uQTdWoC1";
+            "file" = "ScalableLux-neoforge-mc26.4-0.3.0-alpha.0.19-all.jar";
+            "hash" = "sha512-TMWVxiTbrtjrqI5TS3vKEcoDchkA3jkQCqdKTX9Knzu9Kv2likbBdKMXhqgDsACFZJ4vd0SC34ORmx/1eZlCYw==";
+        };
     in {
         "V7KCULea" = _V7KCULea;
         "yGBzVpiV" = _yGBzVpiV;
@@ -296,6 +311,9 @@ let
         "g4eqNSKd" = _g4eqNSKd;
         "Rk0njkTn" = _Rk0njkTn;
         "clNe57kH" = _clNe57kH;
+        "6mvBLkEo" = _6mvBLkEo;
+        "819FoL1q" = _819FoL1q;
+        "uQTdWoC1" = _uQTdWoC1;
         "fabric-1.21" = _Oh80nTJ5;
         "fabric-1.21.1" = _AodeMVa6;
         "fabric-1.21.2" = _otxwJ9w3;
@@ -321,6 +339,9 @@ let
         "fabric-26.3-rc-2" = _z2JqNJyJ;
         "fabric-26.3" = _Rk0njkTn;
         "fabric-26.4-pre-1" = _clNe57kH;
+        "fabric-26.4-rc-1" = _6mvBLkEo;
+        "fabric-26.4-rc-2" = _6mvBLkEo;
+        "fabric-26.4" = _819FoL1q;
         "neoforge-1.21.1" = _9KuFoPhC;
         "neoforge-1.21.5" = _5BWDA5mK;
         "neoforge-1.21.8" = _3omiNULV;
@@ -333,6 +354,7 @@ let
         "neoforge-26.2-rc-2" = _I6jcny72;
         "neoforge-26.2" = _sj4ujwsT;
         "neoforge-26.3" = _QEqBp5LZ;
+        "neoforge-26.4" = _uQTdWoC1;
         "pkg-0.1.0+beta.1+fabric.fc82f44" = _V7KCULea;
         "pkg-0.1.0+rc.1+fabric.43c9882" = _yGBzVpiV;
         "pkg-0.1.0+fabric.26c6e72" = _Oh80nTJ5;
@@ -381,7 +403,10 @@ let
         "pkg-0.3.0-alpha.0.6+26.3" = _g4eqNSKd;
         "pkg-0.3.0-alpha.0.7+26.3" = _Rk0njkTn;
         "pkg-0.3.0-alpha.0.8+26.4-pre-1" = _clNe57kH;
-        "default" = _clNe57kH;
+        "pkg-0.3.0-alpha.0.9+26.4-rc-1" = _6mvBLkEo;
+        "pkg-0.3.0-alpha.0.10+26.4" = _819FoL1q;
+        "pkg-0.3.0-alpha.0.19+26.4" = _uQTdWoC1;
+        "default" = _uQTdWoC1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scalablelux";

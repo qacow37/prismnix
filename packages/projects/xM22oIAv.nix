@@ -301,6 +301,16 @@ let
             "file" = "fabled-roots-3.7.jar";
             "hash" = "sha512-QJHKKYguiq+Em0bUVJX86TKDPzrwkxESAUCSRyptlwo+ZW08KVG2CjkF1rrLKgfYBK4x1fGDeXVpbwRxGbEVow==";
         };
+        _rvvr1Lna = {
+            "id" = "rvvr1Lna";
+            "file" = "fabled_roots_3.8.zip";
+            "hash" = "sha512-hKu6Rat8AnXC1lj4s/PFOkIbFhdGZnB4RVqu6j8ftCsxzSpjn1sbl5py6p+cLuhWeoouc0mmPbrI3T/n6IxE7Q==";
+        };
+        _HT1L3G4h = {
+            "id" = "HT1L3G4h";
+            "file" = "fabled-roots-3.8.jar";
+            "hash" = "sha512-wiWC/Lnkstf5uJQLv/90NU9BHC34eU5cwbs0QXEaA8hcsar9yLdz0zLFIp05CfyvKtZH4vZdneIEJw7CP7rr7g==";
+        };
     in {
         "AnD7gqG4" = _AnD7gqG4;
         "ck2kT8A1" = _ck2kT8A1;
@@ -362,6 +372,8 @@ let
         "wlpG4kDL" = _wlpG4kDL;
         "TpldBoPH" = _TpldBoPH;
         "OEUgkb6a" = _OEUgkb6a;
+        "rvvr1Lna" = _rvvr1Lna;
+        "HT1L3G4h" = _HT1L3G4h;
         "datapack-1.21.6" = _MMBcCj85;
         "datapack-1.21.7" = _MMBcCj85;
         "datapack-1.21.8" = _MMBcCj85;
@@ -373,6 +385,7 @@ let
         "datapack-26.1.2" = _DkyKSVCo;
         "datapack-26.2" = _DVzZjE5x;
         "datapack-26.3" = _TpldBoPH;
+        "datapack-26.4" = _rvvr1Lna;
         "fabric-1.21.6" = _Ja93VHfs;
         "fabric-1.21.7" = _Ja93VHfs;
         "fabric-1.21.8" = _Ja93VHfs;
@@ -384,6 +397,7 @@ let
         "fabric-26.1.2" = _UWwX6sW8;
         "fabric-26.2" = _PHhBBtWW;
         "fabric-26.3" = _OEUgkb6a;
+        "fabric-26.4" = _HT1L3G4h;
         "forge-1.21.6" = _Ja93VHfs;
         "forge-1.21.7" = _Ja93VHfs;
         "forge-1.21.8" = _Ja93VHfs;
@@ -395,6 +409,7 @@ let
         "forge-26.1.2" = _UWwX6sW8;
         "forge-26.2" = _PHhBBtWW;
         "forge-26.3" = _OEUgkb6a;
+        "forge-26.4" = _HT1L3G4h;
         "neoforge-1.21.6" = _Ja93VHfs;
         "neoforge-1.21.7" = _Ja93VHfs;
         "neoforge-1.21.8" = _Ja93VHfs;
@@ -406,6 +421,7 @@ let
         "neoforge-26.1.2" = _UWwX6sW8;
         "neoforge-26.2" = _PHhBBtWW;
         "neoforge-26.3" = _OEUgkb6a;
+        "neoforge-26.4" = _HT1L3G4h;
         "quilt-1.21.6" = _Ja93VHfs;
         "quilt-1.21.7" = _Ja93VHfs;
         "quilt-1.21.8" = _Ja93VHfs;
@@ -417,6 +433,7 @@ let
         "quilt-26.1.2" = _UWwX6sW8;
         "quilt-26.2" = _PHhBBtWW;
         "quilt-26.3" = _OEUgkb6a;
+        "quilt-26.4" = _HT1L3G4h;
         "pkg-1.0" = _AnD7gqG4;
         "pkg-1.0+mod" = _ck2kT8A1;
         "pkg-1.1" = _oemzRayG;
@@ -477,7 +494,9 @@ let
         "pkg-3.6-mod" = _wlpG4kDL;
         "pkg-3.7" = _TpldBoPH;
         "pkg-3.7-mod" = _OEUgkb6a;
-        "default" = _OEUgkb6a;
+        "pkg-3.8" = _rvvr1Lna;
+        "pkg-3.8-mod" = _HT1L3G4h;
+        "default" = _HT1L3G4h;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fabled-roots";

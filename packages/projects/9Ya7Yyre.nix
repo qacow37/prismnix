@@ -251,6 +251,11 @@ let
             "file" = "strawberrylib-neoforge-26.2-r5.jar";
             "hash" = "sha512-/U/3bdXyE+OieF2jjmNXGlf1QEcuwu5oECqOjHU2Wc6xrc6Sc75/PN5O0eq7RIAU4NAfluUq6JQP1L+J0YLXBg==";
         };
+        _fNvDDkHX = {
+            "id" = "fNvDDkHX";
+            "file" = "strawberrylib-fabric-26.3-r2.jar";
+            "hash" = "sha512-UCV3DnrDtdjaIEmUSWIhvd6uNJe/C1ZVvzdzpaYwt+0fb+Tw+KQeg42kWvSxyOc7RiYHWMhJ6KrcXIMNO+z9jQ==";
+        };
     in {
         "gft6zi8K" = _gft6zi8K;
         "5cOl5T6B" = _5cOl5T6B;
@@ -302,6 +307,7 @@ let
         "9cn8abyl" = _9cn8abyl;
         "OoMuF3O2" = _OoMuF3O2;
         "F44Y13Eq" = _F44Y13Eq;
+        "fNvDDkHX" = _fNvDDkHX;
         "fabric-1.21.5" = _bxhsoJlz;
         "fabric-1.21.6" = _JK612l1x;
         "fabric-1.21.7" = _KL2Fd7qF;
@@ -313,7 +319,7 @@ let
         "fabric-26.1.1" = _Ir202gxM;
         "fabric-26.1.2" = _Ir202gxM;
         "fabric-26.2" = _taWe52SL;
-        "fabric-26.3" = _OoMuF3O2;
+        "fabric-26.3" = _fNvDDkHX;
         "quilt-1.21.5" = _bxhsoJlz;
         "quilt-1.21.6" = _JK612l1x;
         "quilt-1.21.7" = _KL2Fd7qF;
@@ -375,7 +381,8 @@ let
         "pkg-26.2-r5" = _F44Y13Eq;
         "pkg-26.1-r11" = _9cn8abyl;
         "pkg-26.3-r1" = _OoMuF3O2;
-        "default" = _F44Y13Eq;
+        "pkg-26.3-r2" = _fNvDDkHX;
+        "default" = _fNvDDkHX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "strawberrylib";

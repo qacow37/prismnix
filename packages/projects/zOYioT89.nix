@@ -621,6 +621,11 @@ let
             "file" = "elytra_allay-1.0.1-mc26.3.zip";
             "hash" = "sha512-MXwO7LaZnIM17s4UzsjDrcsn6XlmAulpsMIaCh2EawKfEZ9fL9wKtt5zzGTK7rOcqvieZ/m2LnEjg7/MewsDPQ==";
         };
+        _zEJnlh9U = {
+            "id" = "zEJnlh9U";
+            "file" = "elytra_allay-1.0.1-mc26.4.zip";
+            "hash" = "sha512-X7IOuVi8lLjMjp31RkjvWM1ouCagy/WGlhCo9t9sSG2BPHxLLxQrGALt8VoYD2VRAPtBWEw9Zs3hQBBv+ZwpaQ==";
+        };
     in {
         "XkKtQhz5" = _XkKtQhz5;
         "fmgmN02Q" = _fmgmN02Q;
@@ -746,6 +751,7 @@ let
         "SN7aHgWz" = _SN7aHgWz;
         "qV3yYG56" = _qV3yYG56;
         "acSGO1Xw" = _acSGO1Xw;
+        "zEJnlh9U" = _zEJnlh9U;
         "minecraft-1.9" = _BLTgXCsy;
         "minecraft-1.9.1" = _YD5HTOrF;
         "minecraft-1.9.2" = _MUTWkCHP;
@@ -811,9 +817,10 @@ let
         "minecraft-26.1.1" = _SN7aHgWz;
         "minecraft-26.1.2" = _qV3yYG56;
         "minecraft-26.3" = _acSGO1Xw;
+        "minecraft-26.4" = _zEJnlh9U;
         "pkg-1.0.0" = _Uu0ZRhut;
-        "pkg-1.0.1" = _acSGO1Xw;
-        "default" = _acSGO1Xw;
+        "pkg-1.0.1" = _zEJnlh9U;
+        "default" = _zEJnlh9U;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-collective-allay-elytra";

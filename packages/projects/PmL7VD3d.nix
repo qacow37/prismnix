@@ -66,6 +66,11 @@ let
             "file" = "ashes-0.4.7fix-1.20.1.jar";
             "hash" = "sha512-6nkp0ECkP9NGyX+EQ8WfmKVF1/h2NBVMpoQsltMDcceOwJ8/7ovPiyFQA1XYIICRY5Ic9b+IuH9+VPxkgmCgmQ==";
         };
+        _g1gz3n3S = {
+            "id" = "g1gz3n3S";
+            "file" = "ashes-0.5.7-1.20.1.jar";
+            "hash" = "sha512-S84dtEdz9npKcYLZ1Eunr8BQg/+j7SwEkxm9X/OU7amHiIyWl+qsRJKQ2Omy+j0ZEcP/HSFfE7syMDCbuQAWKQ==";
+        };
     in {
         "9iHNM1Ty" = _9iHNM1Ty;
         "KCClMn0U" = _KCClMn0U;
@@ -80,7 +85,8 @@ let
         "sEnwVRmm" = _sEnwVRmm;
         "cWCzkoJk" = _cWCzkoJk;
         "WQUT7AjS" = _WQUT7AjS;
-        "forge-1.20.1" = _WQUT7AjS;
+        "g1gz3n3S" = _g1gz3n3S;
+        "forge-1.20.1" = _g1gz3n3S;
         "pkg-0.1.1-1.20.1" = _9iHNM1Ty;
         "pkg-0.1.2-1.20.1" = _KCClMn0U;
         "pkg-0.1.3-1.20.1" = _3O6RVIeW;
@@ -94,7 +100,8 @@ let
         "pkg-0.3.7-1.20.1" = _sEnwVRmm;
         "pkg-0.4.7-1.20.1" = _cWCzkoJk;
         "pkg-0.4.7fix-1.20.1" = _WQUT7AjS;
-        "default" = _WQUT7AjS;
+        "pkg-0.5.7-1.20.1" = _g1gz3n3S;
+        "default" = _g1gz3n3S;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coylocker123-ashes-mod";

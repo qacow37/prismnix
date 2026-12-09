@@ -281,6 +281,11 @@ let
             "file" = "MCXboxBroadcastExtension.jar";
             "hash" = "sha512-LjbT718bSceSqe7r6dL8l8QD7jyge21V4A6M0D76ntBvBHfjIzJAovY7lVZtEuOnRsdZqorOaY2MPaUPHCcNbg==";
         };
+        _yiHnwPVk = {
+            "id" = "yiHnwPVk";
+            "file" = "MCXboxBroadcastExtension.jar";
+            "hash" = "sha512-dHpyEatkT9SxLBwVzaNxeox5tPg0WF3ycwAQ+fcG6qbcLYqEx1enikR9LFxEpmkZJ7PvRtUQ4E1Fps/yWebqKw==";
+        };
     in {
         "ZcJOFebe" = _ZcJOFebe;
         "fZhuY9hN" = _fZhuY9hN;
@@ -338,13 +343,14 @@ let
         "HS4jX0n2" = _HS4jX0n2;
         "uryWwQoA" = _uryWwQoA;
         "y8Wg93Am" = _y8Wg93Am;
+        "yiHnwPVk" = _yiHnwPVk;
         "geyser-1.21.10" = _oHkGgTYZ;
         "geyser-1.21.11" = _u2egBU50;
         "geyser-26.1" = _MAqjdI2q;
         "geyser-26.1.1" = _MAqjdI2q;
         "geyser-26.1.2" = _MAqjdI2q;
         "geyser-26.2" = _laiRMgHM;
-        "geyser-26.3" = _y8Wg93Am;
+        "geyser-26.3" = _yiHnwPVk;
         "pkg-111" = _ZcJOFebe;
         "pkg-112" = _fZhuY9hN;
         "pkg-113" = _vXDboFQ2;
@@ -401,7 +407,8 @@ let
         "pkg-164" = _HS4jX0n2;
         "pkg-165" = _uryWwQoA;
         "pkg-166" = _y8Wg93Am;
-        "default" = _y8Wg93Am;
+        "pkg-167" = _yiHnwPVk;
+        "default" = _yiHnwPVk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mcxboxbroadcast";

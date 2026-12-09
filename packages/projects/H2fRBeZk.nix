@@ -56,6 +56,11 @@ let
             "file" = "compass-1.7.10+26.3.jar";
             "hash" = "sha512-hOJurVR+a8cMyLcE9pkSYCcY6QDOU9MMGyz7MeMydzFOmyZS5EBDK0byvdiesexbL6BUqZt7piW9ds5D9QLuNQ==";
         };
+        _cNbdbm69 = {
+            "id" = "cNbdbm69";
+            "file" = "compass-1.7.10+26.3.jar";
+            "hash" = "sha512-Iep1Fa7ZDYHn8RP9SAnmTAboiWZRAXC27Guz5f2HGoAk0PS8Iqp90JOM1jO8qTwV8j8k7IrlRr/IkAr7vwg0sQ==";
+        };
     in {
         "N1g6w7PI" = _N1g6w7PI;
         "K0pPUesV" = _K0pPUesV;
@@ -68,6 +73,7 @@ let
         "dtHXCVpq" = _dtHXCVpq;
         "8eKx4V0c" = _8eKx4V0c;
         "aqDaYnek" = _aqDaYnek;
+        "cNbdbm69" = _cNbdbm69;
         "fabric-1.19.3" = _N1g6w7PI;
         "fabric-1.19.4" = _N1g6w7PI;
         "fabric-1.20" = _9W6IaA8v;
@@ -93,7 +99,8 @@ let
         "fabric-26.1.1" = _dtHXCVpq;
         "fabric-26.1.2" = _dtHXCVpq;
         "fabric-26.2" = _8eKx4V0c;
-        "fabric-26.3" = _aqDaYnek;
+        "fabric-26.3" = _cNbdbm69;
+        "fabric-26.4" = _cNbdbm69;
         "pkg-1.19.3-v1.6.1" = _N1g6w7PI;
         "pkg-1.20-v1.6.1" = _K0pPUesV;
         "pkg-1.20-v1.7.0" = _9W6IaA8v;
@@ -105,7 +112,8 @@ let
         "pkg-1.7.8+26.1" = _dtHXCVpq;
         "pkg-1.7.9+26.2" = _8eKx4V0c;
         "pkg-1.7.10+26.3" = _aqDaYnek;
-        "default" = _aqDaYnek;
+        "pkg-1.7.11+26.4" = _cNbdbm69;
+        "default" = _cNbdbm69;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-compass";

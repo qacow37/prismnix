@@ -276,6 +276,16 @@ let
             "file" = "MouseTweaks-forge-mc26.3-2.31.jar";
             "hash" = "sha512-VI9u0I4AfrGmYVHxynVAMVxnMCAd8FWlOteubZprpK8koVO395M7tzo8jlaLligJjl6gni50oD4C78foc0k1eg==";
         };
+        _pzdze2tj = {
+            "id" = "pzdze2tj";
+            "file" = "MouseTweaks-fabric-mc26.4-2.32.jar";
+            "hash" = "sha512-R30/6VidL+6ITVL7B07ENxeS+W+/BEGgRK/h2/4TefhQT0i82FvFrdYgQoGbWn/mPIp7hqt4ar2tve5rE9rD2Q==";
+        };
+        _s17Qw4xN = {
+            "id" = "s17Qw4xN";
+            "file" = "MouseTweaks-neoforge-mc26.4-2.32.jar";
+            "hash" = "sha512-olR2QzoUSWA5ymL/EUnGskImf0Cg7lzU+eTm2zEqNUjzONHmRYVDGeN7XEiAwHS3ppCYi/gZ+/NI6Metf1QeTA==";
+        };
     in {
         "RNWLd5dh" = _RNWLd5dh;
         "VmXwwpoa" = _VmXwwpoa;
@@ -332,6 +342,8 @@ let
         "LeMuMhLv" = _LeMuMhLv;
         "f4tPRGDq" = _f4tPRGDq;
         "nDrx0Wkc" = _nDrx0Wkc;
+        "pzdze2tj" = _pzdze2tj;
+        "s17Qw4xN" = _s17Qw4xN;
         "forge-1.16.2" = _RNWLd5dh;
         "forge-1.16.3" = _RNWLd5dh;
         "forge-1.16.4" = _RNWLd5dh;
@@ -399,6 +411,7 @@ let
         "fabric-26.1.2" = _EBIKCzuP;
         "fabric-26.2" = _jOiTBIaB;
         "fabric-26.3" = _LeMuMhLv;
+        "fabric-26.4" = _pzdze2tj;
         "modloader-b1.7.3" = _kyT0ersE;
         "neoforge-1.20.4" = _7nm8NrSL;
         "neoforge-1.20.6" = _1n3YehcE;
@@ -418,6 +431,7 @@ let
         "neoforge-26.1.2" = _Vd1fgVcT;
         "neoforge-26.2" = _rokwij6O;
         "neoforge-26.3" = _f4tPRGDq;
+        "neoforge-26.4" = _s17Qw4xN;
         "pkg-1.16.2-2.14" = _RNWLd5dh;
         "pkg-1.17.1-2.14" = _VmXwwpoa;
         "pkg-1.17.1-2.15-forge" = _ZP9EDGxB;
@@ -473,7 +487,9 @@ let
         "pkg-26.3-2.31-fabric" = _LeMuMhLv;
         "pkg-26.3-2.31-neoforge" = _f4tPRGDq;
         "pkg-26.3-2.31-forge" = _nDrx0Wkc;
-        "default" = _nDrx0Wkc;
+        "pkg-26.4-2.32-fabric" = _pzdze2tj;
+        "pkg-26.4-2.32-neoforge" = _s17Qw4xN;
+        "default" = _s17Qw4xN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mouse-tweaks";

@@ -81,6 +81,11 @@ let
             "file" = "Telepistons-1.1.4-26.3.jar";
             "hash" = "sha512-g8IfVRjHf2Y/boMvSf0f5vQpGHcZNfU/3I2t4Ik9xlpu6iBgd+2lzZo47r26spj7cK/fLs4f/JyAX4DwxxFv5g==";
         };
+        _81C9zHe3 = {
+            "id" = "81C9zHe3";
+            "file" = "Telepistons-1.1.4-26.4.jar";
+            "hash" = "sha512-VzOKL9yTm/p3F/pNRV0MXZr36nBXa32ZFAVoDerkxHHOghAaqQS9V7C23wtwtWHjAe5wT8jRlpmdLX6OeiuxbQ==";
+        };
     in {
         "31TESHi3" = _31TESHi3;
         "2rdSBDCC" = _2rdSBDCC;
@@ -98,6 +103,7 @@ let
         "gXlyzdey" = _gXlyzdey;
         "AYvL23oe" = _AYvL23oe;
         "geiPkx5u" = _geiPkx5u;
+        "81C9zHe3" = _81C9zHe3;
         "fabric-1.19" = _97Zwh3tk;
         "fabric-1.16.5" = _3TgPwNmV;
         "fabric-1.18.2" = _NpMbk6xN;
@@ -124,6 +130,7 @@ let
         "fabric-26.1.1" = _gXlyzdey;
         "fabric-26.2" = _AYvL23oe;
         "fabric-26.3" = _geiPkx5u;
+        "fabric-26.4" = _81C9zHe3;
         "quilt-1.20" = _BCFnogYR;
         "quilt-1.20.1" = _BCFnogYR;
         "quilt-1.20.2" = _BCFnogYR;
@@ -143,12 +150,13 @@ let
         "quilt-26.1.1" = _gXlyzdey;
         "quilt-26.2" = _AYvL23oe;
         "quilt-26.3" = _geiPkx5u;
+        "quilt-26.4" = _81C9zHe3;
         "pkg-1.1.1" = _31TESHi3;
         "pkg-1.1.1a" = _2rdSBDCC;
         "pkg-1.1.2" = _97Zwh3tk;
         "pkg-1.1.3" = _tSNsb21B;
-        "pkg-1.1.4" = _geiPkx5u;
-        "default" = _geiPkx5u;
+        "pkg-1.1.4" = _81C9zHe3;
+        "default" = _81C9zHe3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "telepistons";

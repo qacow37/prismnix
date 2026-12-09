@@ -206,6 +206,11 @@ let
             "file" = "LocatorColors-1.21.11-1.1.3.jar";
             "hash" = "sha512-0QnJbHashHLpCIjz36U5mvS1hJldzbTVBZYdNBJ9nU5Xoq/3JjEbV8BvObnrtyERYYW5timV3iT/QBzDFtcOUg==";
         };
+        _vdwBuPTK = {
+            "id" = "vdwBuPTK";
+            "file" = "LocatorColors-26.4-1.1.4.jar";
+            "hash" = "sha512-7r9XXaAc22HLrwoJC5Ucux/2um6e7IXR2PknUtH3g9Xbqko5yKohBkM0qhBL46wXFqyg9bvLqfGB85uQZb/Yjw==";
+        };
     in {
         "v5qlTbeh" = _v5qlTbeh;
         "n1qNI8XQ" = _n1qNI8XQ;
@@ -248,18 +253,21 @@ let
         "dUq29MX8" = _dUq29MX8;
         "YyigipBx" = _YyigipBx;
         "fE9ptvwO" = _fE9ptvwO;
+        "vdwBuPTK" = _vdwBuPTK;
         "neoforge-1.21.11" = _fE9ptvwO;
         "neoforge-26.1" = _dUq29MX8;
         "neoforge-26.1.1" = _dUq29MX8;
         "neoforge-26.1.2" = _dUq29MX8;
         "neoforge-26.2" = _DFNvynva;
         "neoforge-26.3" = _YyigipBx;
+        "neoforge-26.4" = _vdwBuPTK;
         "fabric-26.1" = _dUq29MX8;
         "fabric-1.21.11" = _fE9ptvwO;
         "fabric-26.1.1" = _dUq29MX8;
         "fabric-26.1.2" = _dUq29MX8;
         "fabric-26.2" = _DFNvynva;
         "fabric-26.3" = _YyigipBx;
+        "fabric-26.4" = _vdwBuPTK;
         "quilt-26.1" = _rFBUf2Dg;
         "quilt-1.21.11" = _eVMLNzwY;
         "quilt-26.1.1" = _rFBUf2Dg;
@@ -305,7 +313,8 @@ let
         "pkg-26.1-1.1.3+fabric+neoforge" = _dUq29MX8;
         "pkg-26.3-1.1.3+fabric+neoforge" = _YyigipBx;
         "pkg-1.21.11-1.1.3+fabric+neoforge" = _fE9ptvwO;
-        "default" = _fE9ptvwO;
+        "pkg-26.4-1.1.4+fabric+neoforge" = _vdwBuPTK;
+        "default" = _vdwBuPTK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "locator-colors";

@@ -536,6 +536,16 @@ let
             "file" = "particle_core-0.3.3+fix1+26.2.jar";
             "hash" = "sha512-eBgiciGRPCvpL37yiCq/qFYp4Sb92GxXFXct8nM0wXdKowqH6IzTc9fWXOvd4ldlkrEHZ6xi/LXeLPVNQai8pQ==";
         };
+        _f2pDMBas = {
+            "id" = "f2pDMBas";
+            "file" = "particle_core-0.3.3+26.4.jar";
+            "hash" = "sha512-kvia/jnTenFYGh3L+nDjKeaRzDmS96xi0+CzIjCjuq6EopABpMzcoU8+HgbvyiYQknWVBAx5T03vGTMQfk4PsA==";
+        };
+        _B5AACOO7 = {
+            "id" = "B5AACOO7";
+            "file" = "particle_core-0.3.3+26.4+neoforge.jar";
+            "hash" = "sha512-QrqU1sVEkSiOcKgCiUoRyeg8bgzuz76EC36tnuIJUvFM7gbC1eeYspw+bA5BFyY921La7Y4hy5bSdtXrtiJFiw==";
+        };
     in {
         "9z36MA5Z" = _9z36MA5Z;
         "efRnEmNA" = _efRnEmNA;
@@ -644,6 +654,8 @@ let
         "VFv6uQKM" = _VFv6uQKM;
         "zrlSv2ot" = _zrlSv2ot;
         "NPLw1nMG" = _NPLw1nMG;
+        "f2pDMBas" = _f2pDMBas;
+        "B5AACOO7" = _B5AACOO7;
         "fabric-1.20" = _cOoFD9Pm;
         "fabric-1.20.1" = _6es9W10B;
         "fabric-1.20.2" = _UztNGcmd;
@@ -668,6 +680,7 @@ let
         "fabric-26.1.2" = _EkGqhJyz;
         "fabric-26.2" = _NPLw1nMG;
         "fabric-26.3" = _NPLw1nMG;
+        "fabric-26.4" = _f2pDMBas;
         "quilt-1.20" = _cOoFD9Pm;
         "quilt-1.20.1" = _6es9W10B;
         "quilt-1.20.2" = _efRnEmNA;
@@ -710,6 +723,7 @@ let
         "neoforge-26.1.2" = _lNjQ3lSE;
         "neoforge-26.2" = _zrlSv2ot;
         "neoforge-26.3" = _zrlSv2ot;
+        "neoforge-26.4" = _B5AACOO7;
         "pkg-0.1.0+1.20" = _9z36MA5Z;
         "pkg-0.1.1+1.20" = _efRnEmNA;
         "pkg-0.1.2+1.20" = _UztNGcmd;
@@ -813,7 +827,9 @@ let
         "pkg-0.3.3+26.2" = _VFv6uQKM;
         "pkg-0.3.3+fix1+26.2+neoforge" = _zrlSv2ot;
         "pkg-0.3.3+fix1+26.2" = _NPLw1nMG;
-        "default" = _NPLw1nMG;
+        "pkg-0.3.3+26.4" = _f2pDMBas;
+        "pkg-0.3.3+26.4+neoforge" = _B5AACOO7;
+        "default" = _B5AACOO7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "particle-core";

@@ -1896,6 +1896,86 @@ let
             "file" = "easy_mob_spawn_control-1.7.9.jar";
             "hash" = "sha512-PLl06h1drqjNYGxu9aLNU57U8YD+egvhzeo3KxMDm7sXqlh/IisPnZR6hpx4wp/7lbTEnX9mHDtGxDfeV88bcQ==";
         };
+        _uZQxw9bM = {
+            "id" = "uZQxw9bM";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-aCfxe3OlCnVWlUpGc7XDhyDb9AYflWmCi3NsNjzC803zhOWnvdpibhxd78vV5kQsSGEFtChwR6e7el85Sx1E8g==";
+        };
+        _xDhfXAqk = {
+            "id" = "xDhfXAqk";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-8FosnXbvoYILOML20JUVTAnAgSHbT0lwWrByIghnvnG4NE/f4Iwoc90ItrMBkpE04ea85KdLTlsIvvez+XcWEA==";
+        };
+        _ndwLFk7x = {
+            "id" = "ndwLFk7x";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-/uTo2469V7KAPHF+I7v9fYacWjh+wwWd7mPIgyv/zhtTgwt2CuIMeYSxv2ua8humodkPNx9xiTZW/+eQ+obO8A==";
+        };
+        _CWzQlFgT = {
+            "id" = "CWzQlFgT";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-rMZ6EVFTyg1TTb6L8O7+NJjX7r6llir1vFZuD/hyHxNKX1TUeDlEl3yvuEv2CcRhzbbYUEX1zuCwDGJcukikCw==";
+        };
+        _M5xWCDVg = {
+            "id" = "M5xWCDVg";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-FxyquwmvpjBbjNdjFCQlWe5D6LDeLhrSpTC++MNiM5kIEbmVf4MDK+TyAtnHvLCq29yLcDaZo6TRBvwf2yXY0A==";
+        };
+        _32OdKAup = {
+            "id" = "32OdKAup";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-3IMePYBUnSmZm4As94aj0s/whrFZihcyT5Wi2yqPPRZQhKeJWY6MQVP6zzT39EsKiuu22HLyWBixuMGpc0QSLA==";
+        };
+        _aQrrT0wa = {
+            "id" = "aQrrT0wa";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-bO1denzo+xkci/SSzJjAxOaDLX8eo3j8/vYICGnX62ZIoFPZ5Oth1aC2j5+RRb/xG36KvHIgaihUa3KyUOv5EA==";
+        };
+        _GoE03W2x = {
+            "id" = "GoE03W2x";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-6mzeL/Ac3lKW0Xpd7ULuYDYnEIRbyFZA/fjlHypR7RdqFGHCPS4u5MbMA4czggX4JHpKd4/DWpvex/h1iqi5JA==";
+        };
+        _Cihf4IDQ = {
+            "id" = "Cihf4IDQ";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-I8eCoT18E1nOxyh7ZcCqdonlzrpKVHMWNAiB/kTGtSLD/M+LRkdhA0tuYyV/G6fXzMQ6dw43b8tdWDlSh7ObeA==";
+        };
+        _oHExoYhk = {
+            "id" = "oHExoYhk";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-O4yvy8IczGhlXH7oVeLfWNWsm0DSfNAneW8HSWsTwR64EdE4EYRnN/OrLW6WCxTZUrOZWLjZOUPjBelXYfzIzQ==";
+        };
+        _cxVjZsj1 = {
+            "id" = "cxVjZsj1";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-kVjfqBWa4cUTEa8PwOW4+5DyXZo8hQBkb7ZnxTmHqnLxGUzh3Dxgnccpxc/5W5WZ5ijFtvoxGF7yTmXi27tdfw==";
+        };
+        _D6HljgJ3 = {
+            "id" = "D6HljgJ3";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-hPqkxYdl01szb0EcJT2e1sSuZWnx+sy7LTxQQ3AFieYzTc4CzzD6Bbh/h4RvGOtVUTY5LjmEqKe3s7NgEtcO2g==";
+        };
+        _nzDvKw8w = {
+            "id" = "nzDvKw8w";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-ph+HnuVWBchsob07wFe7eUSsJtuDwCGBfJLNi9s8k6JQO4SRLIQO7t+UIH7CIJx+qaBPyOL1n7YSem5e//uGJg==";
+        };
+        _aqfxS0oL = {
+            "id" = "aqfxS0oL";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-JiTnrPSL1WkdlGv4xzQhswcmaqP5XSCraxp9McbIssqCsQE7vnR3pXDF5m3GMyoPlvKn+44KM2ZFLRdO8lHgWA==";
+        };
+        _iR8vuTCi = {
+            "id" = "iR8vuTCi";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-FDFjywxaSUbNuCMamiTceWmifsp+rbacn0Q3zjYTqSo4dpsHLzBXXNKhA+3Sl1WCL5RCUmGrRUbl5ThSeU1jsQ==";
+        };
+        _yAzWxCcL = {
+            "id" = "yAzWxCcL";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-ZpSJbQMowwMQ5gh9vvG30Lgcn7/uhTjg1SxALroD/sz9D4XR6S1HjzwcQ7k2JD9dVqsZB1Y06jlqBJmi0T5z0g==";
+        };
     in {
         "f5em2Lr6" = _f5em2Lr6;
         "S6YXclM6" = _S6YXclM6;
@@ -2276,27 +2356,43 @@ let
         "F5ELLcuf" = _F5ELLcuf;
         "cQrUA5Qe" = _cQrUA5Qe;
         "vyDX8iBB" = _vyDX8iBB;
-        "forge-1.20.1" = _dgpJ6wTs;
+        "uZQxw9bM" = _uZQxw9bM;
+        "xDhfXAqk" = _xDhfXAqk;
+        "ndwLFk7x" = _ndwLFk7x;
+        "CWzQlFgT" = _CWzQlFgT;
+        "M5xWCDVg" = _M5xWCDVg;
+        "32OdKAup" = _32OdKAup;
+        "aQrrT0wa" = _aQrrT0wa;
+        "GoE03W2x" = _GoE03W2x;
+        "Cihf4IDQ" = _Cihf4IDQ;
+        "oHExoYhk" = _oHExoYhk;
+        "cxVjZsj1" = _cxVjZsj1;
+        "D6HljgJ3" = _D6HljgJ3;
+        "nzDvKw8w" = _nzDvKw8w;
+        "aqfxS0oL" = _aqfxS0oL;
+        "iR8vuTCi" = _iR8vuTCi;
+        "yAzWxCcL" = _yAzWxCcL;
+        "forge-1.20.1" = _xDhfXAqk;
         "forge-1.19.2" = _eTH97Zun;
-        "neoforge-1.21.1" = _UGnaExiJ;
-        "neoforge-26.1" = _uqngNEaB;
-        "neoforge-1.21.11" = _vyDX8iBB;
-        "neoforge-26.2" = _nwF9Cugz;
-        "neoforge-26.3" = _DqyAhubO;
-        "neoforge-26.1.1" = _uqngNEaB;
-        "neoforge-26.1.2" = _uqngNEaB;
-        "neoforge-1.21.4" = _VAOGIQkf;
-        "neoforge-1.21.8" = _cQrUA5Qe;
-        "fabric-1.21.11" = _mepC6jxd;
-        "fabric-26.1" = _dxcBD71e;
-        "fabric-26.1.1" = _dxcBD71e;
-        "fabric-26.1.2" = _dxcBD71e;
-        "fabric-26.2" = _J8kawN2c;
-        "fabric-1.21.1" = _R41kFBHQ;
-        "fabric-1.20.1" = _QGYkkHlt;
-        "fabric-26.3" = _HPQ5sL0A;
-        "fabric-1.21.4" = _V54fJNxs;
-        "fabric-1.21.8" = _F5ELLcuf;
+        "neoforge-1.21.1" = _CWzQlFgT;
+        "neoforge-26.1" = _aQrrT0wa;
+        "neoforge-1.21.11" = _yAzWxCcL;
+        "neoforge-26.2" = _Cihf4IDQ;
+        "neoforge-26.3" = _cxVjZsj1;
+        "neoforge-26.1.1" = _aQrrT0wa;
+        "neoforge-26.1.2" = _aQrrT0wa;
+        "neoforge-1.21.4" = _nzDvKw8w;
+        "neoforge-1.21.8" = _iR8vuTCi;
+        "fabric-1.21.11" = _M5xWCDVg;
+        "fabric-26.1" = _32OdKAup;
+        "fabric-26.1.1" = _32OdKAup;
+        "fabric-26.1.2" = _32OdKAup;
+        "fabric-26.2" = _GoE03W2x;
+        "fabric-1.21.1" = _ndwLFk7x;
+        "fabric-1.20.1" = _uZQxw9bM;
+        "fabric-26.3" = _oHExoYhk;
+        "fabric-1.21.4" = _D6HljgJ3;
+        "fabric-1.21.8" = _aqfxS0oL;
         "pkg-1.0.0" = _f5em2Lr6;
         "pkg-1.0.1" = _S6YXclM6;
         "pkg-1.0.2" = _Ocl0e495;
@@ -2372,7 +2468,8 @@ let
         "pkg-1.7.7" = _37d958n6;
         "pkg-1.7.8" = _VtK82i8L;
         "pkg-1.7.9" = _vyDX8iBB;
-        "default" = _vyDX8iBB;
+        "pkg-1.8.0" = _yAzWxCcL;
+        "default" = _yAzWxCcL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-mob-spawn-control";

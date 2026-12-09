@@ -36,6 +36,11 @@ let
             "file" = "Vibrating Wither Fix.zip";
             "hash" = "sha512-Zju2SW8ZAsE4UIorKKEHgzAzHkpDB8A9FhEv+Kk7vkGwiDNyG8GFPoVhX72Vctnyti8tKQUzhDPdvI+tY2gQgQ==";
         };
+        _k37tzqAF = {
+            "id" = "k37tzqAF";
+            "file" = "Vibrating Wither Fix.zip";
+            "hash" = "sha512-JPIkajzuJSOWJimoQxc6yyOumNGlwd6aIRwgedqlwMlHFMMsnc/kithb5zuPvWDKluiO33OTMwQDWS44rvOp8Q==";
+        };
     in {
         "HTNymURn" = _HTNymURn;
         "pnikqeLA" = _pnikqeLA;
@@ -44,6 +49,7 @@ let
         "iAcFMTwu" = _iAcFMTwu;
         "ulm0cNIf" = _ulm0cNIf;
         "mRCAhN4e" = _mRCAhN4e;
+        "k37tzqAF" = _k37tzqAF;
         "minecraft-1.19.2" = _HTNymURn;
         "minecraft-1.20" = _pnikqeLA;
         "minecraft-1.20.1" = _pnikqeLA;
@@ -61,20 +67,22 @@ let
         "minecraft-1.21.6" = _CwB3mLK5;
         "minecraft-1.21.7" = _CwB3mLK5;
         "minecraft-1.21.8" = _CwB3mLK5;
-        "minecraft-1.21.9" = _mRCAhN4e;
-        "minecraft-1.21.10" = _mRCAhN4e;
-        "minecraft-1.21.11" = _mRCAhN4e;
-        "minecraft-26.1" = _mRCAhN4e;
-        "minecraft-26.1.1" = _mRCAhN4e;
-        "minecraft-26.1.2" = _mRCAhN4e;
-        "minecraft-26.2" = _mRCAhN4e;
-        "minecraft-26.3" = _mRCAhN4e;
+        "minecraft-1.21.9" = _k37tzqAF;
+        "minecraft-1.21.10" = _k37tzqAF;
+        "minecraft-1.21.11" = _k37tzqAF;
+        "minecraft-26.1" = _k37tzqAF;
+        "minecraft-26.1.1" = _k37tzqAF;
+        "minecraft-26.1.2" = _k37tzqAF;
+        "minecraft-26.2" = _k37tzqAF;
+        "minecraft-26.3" = _k37tzqAF;
+        "minecraft-26.4" = _k37tzqAF;
         "pkg-1.0.0" = _MIisJ2ro;
         "pkg-1.1.0" = _CwB3mLK5;
         "pkg-1.2.0" = _iAcFMTwu;
         "pkg-1.3.0" = _ulm0cNIf;
         "pkg-1.6.0" = _mRCAhN4e;
-        "default" = _mRCAhN4e;
+        "pkg-1.7.0" = _k37tzqAF;
+        "default" = _k37tzqAF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vibrating-wither-fix";

@@ -41,6 +41,11 @@ let
             "file" = "BlockTuner-fabric-1.6.1+MC-26.2.jar";
             "hash" = "sha512-k/LO1sC9habyJYeo167eh+C8a9Z8XnScGb0VCsmzOW1ps5PA24qqxk4J8bEJJf+WqD9xgbM4/MjUxVzJhgf4AQ==";
         };
+        _1UodsooW = {
+            "id" = "1UodsooW";
+            "file" = "BlockTuner-fabric-1.7.0+MC-26.4.jar";
+            "hash" = "sha512-Md1BSWHr8mFxyE0CSh5BXsURFZL6V5sR7opq0zYLiAPkn+ltubcS0CucjXx/0ahOYxrXvc6/fQlomTJM3t/Wog==";
+        };
     in {
         "YqClCRz5" = _YqClCRz5;
         "xs2doysU" = _xs2doysU;
@@ -50,6 +55,7 @@ let
         "aGkK3Yvv" = _aGkK3Yvv;
         "F9vQM1mL" = _F9vQM1mL;
         "DOB95Y4O" = _DOB95Y4O;
+        "1UodsooW" = _1UodsooW;
         "fabric-1.21.4" = _dOcOgK7a;
         "fabric-1.21.5" = _dOcOgK7a;
         "fabric-1.21.6" = _eymzF27I;
@@ -62,6 +68,7 @@ let
         "fabric-26.1.1" = _DOB95Y4O;
         "fabric-26.1.2" = _DOB95Y4O;
         "fabric-26.2" = _DOB95Y4O;
+        "fabric-26.4" = _1UodsooW;
         "pkg-1.2.0" = _YqClCRz5;
         "pkg-1.2.1" = _xs2doysU;
         "pkg-1.2.2" = _dOcOgK7a;
@@ -70,7 +77,8 @@ let
         "pkg-1.5.1" = _aGkK3Yvv;
         "pkg-1.6.0" = _F9vQM1mL;
         "pkg-1.6.1" = _DOB95Y4O;
-        "default" = _DOB95Y4O;
+        "pkg-1.7.0" = _1UodsooW;
+        "default" = _1UodsooW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blocktuner_continue";

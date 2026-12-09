@@ -76,6 +76,11 @@ let
             "file" = "AnimatedDoors-2.0.2.jar";
             "hash" = "sha512-0ry/m6sKHz5AOjk1Y3ceve1FnbPlTxjg2TqF+gSVb3SEg5XAb/FRSHb+1rdp1wuRYScjVkXIySABeEBySV26rA==";
         };
+        _Hj0BXATQ = {
+            "id" = "Hj0BXATQ";
+            "file" = "AnimatedDoors-2.0.2.jar";
+            "hash" = "sha512-dlOzU/oXzJUhUthH50ACMz/bd5dU3jeYqCdrNVvCj4eEf9O9nhN2xdcrg+yulh0US1Y4y8peD1g4Sw8wYwwR8g==";
+        };
     in {
         "PnIroRTM" = _PnIroRTM;
         "x2KmlHF0" = _x2KmlHF0;
@@ -92,6 +97,7 @@ let
         "Ob8GRyiT" = _Ob8GRyiT;
         "UANUeyMk" = _UANUeyMk;
         "eT2QJyfc" = _eT2QJyfc;
+        "Hj0BXATQ" = _Hj0BXATQ;
         "datapack-1.20" = _PnIroRTM;
         "datapack-1.20.1" = _PnIroRTM;
         "datapack-1.20.2" = _PnIroRTM;
@@ -133,6 +139,7 @@ let
         "fabric-26.1.2" = _Ob8GRyiT;
         "fabric-26.2" = _UANUeyMk;
         "fabric-26.3" = _eT2QJyfc;
+        "fabric-26.4" = _Hj0BXATQ;
         "forge-1.20" = _x2KmlHF0;
         "forge-1.20.1" = _x2KmlHF0;
         "forge-1.20.2" = _x2KmlHF0;
@@ -173,6 +180,7 @@ let
         "quilt-26.1.2" = _Ob8GRyiT;
         "quilt-26.2" = _UANUeyMk;
         "quilt-26.3" = _eT2QJyfc;
+        "quilt-26.4" = _Hj0BXATQ;
         "neoforge-26.1" = _Ob8GRyiT;
         "neoforge-26.1.1-rc-1" = _Ob8GRyiT;
         "neoforge-26.1.1" = _Ob8GRyiT;
@@ -181,6 +189,7 @@ let
         "neoforge-26.1.2" = _Ob8GRyiT;
         "neoforge-26.2" = _UANUeyMk;
         "neoforge-26.3" = _eT2QJyfc;
+        "neoforge-26.4" = _Hj0BXATQ;
         "pkg-1.20" = _PnIroRTM;
         "pkg-1.20+mod" = _x2KmlHF0;
         "pkg-1.1" = _DPTFABxB;
@@ -193,8 +202,8 @@ let
         "pkg-1.21.4" = _sMdiASpy;
         "pkg-2.0.0" = _1FtQKzXR;
         "pkg-2.0.1" = _Ob8GRyiT;
-        "pkg-2.0.2" = _eT2QJyfc;
-        "default" = _eT2QJyfc;
+        "pkg-2.0.2" = _Hj0BXATQ;
+        "default" = _Hj0BXATQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animated-doors";

@@ -181,6 +181,16 @@ let
             "file" = "medievalglass-neoforge-26.3-1.1.4.jar";
             "hash" = "sha512-jcz3INzlZk+L5zSrz3vTHK2GKDfQUez/Q6UI2LLQotbGQ4U4MdQOjIqD/+xuH8c+gIVWME55K51b2jlljx0zPw==";
         };
+        _t2hdeRiw = {
+            "id" = "t2hdeRiw";
+            "file" = "medievalglass-neoforge-26.4-1.1.4.jar";
+            "hash" = "sha512-GefkeM4tE9Lvc3n7cKMk+siPKPBhIgW3dzvhYwoEdIMZDAO07B5f1V738qRrdP/14ZwMC+vfF/+PxcOVdVC9mg==";
+        };
+        _Z0Tc8Wsv = {
+            "id" = "Z0Tc8Wsv";
+            "file" = "medievalglass-fabric-26.4-1.1.4.jar";
+            "hash" = "sha512-5Z/2FfjQEUEFI1AlfWx3PKcyycZEddLP2StbexUEL3aMt1ZWRAbd1pf1F72ifVEwuXzOtJjPpHbOOjD5lZp9iQ==";
+        };
     in {
         "DwoEtcuM" = _DwoEtcuM;
         "iJy7XrSj" = _iJy7XrSj;
@@ -218,6 +228,8 @@ let
         "Zm7zE0rZ" = _Zm7zE0rZ;
         "zuaxtsJ4" = _zuaxtsJ4;
         "NVViD82i" = _NVViD82i;
+        "t2hdeRiw" = _t2hdeRiw;
+        "Z0Tc8Wsv" = _Z0Tc8Wsv;
         "fabric-1.21.9" = _NLjoFrwP;
         "fabric-1.21.10" = _NLjoFrwP;
         "fabric-1.21.11" = _flkX3FtQ;
@@ -233,6 +245,7 @@ let
         "fabric-1.21.3" = _BZidp9OI;
         "fabric-26.2" = _gNAs3wbo;
         "fabric-26.3" = _zuaxtsJ4;
+        "fabric-26.4" = _Z0Tc8Wsv;
         "neoforge-1.21.9" = _X5hYiMSb;
         "neoforge-1.21.10" = _X5hYiMSb;
         "neoforge-1.21.11" = _F4uU61nt;
@@ -248,11 +261,12 @@ let
         "neoforge-1.21.3" = _y91BIN7H;
         "neoforge-26.2" = _gflKTLae;
         "neoforge-26.3" = _NVViD82i;
+        "neoforge-26.4" = _t2hdeRiw;
         "pkg-1.1.1" = _R01gM7MK;
         "pkg-1.1.2" = _vy2tyfJ6;
         "pkg-1.1.3" = _Zm7zE0rZ;
-        "pkg-1.1.4" = _NVViD82i;
-        "default" = _NVViD82i;
+        "pkg-1.1.4" = _Z0Tc8Wsv;
+        "default" = _Z0Tc8Wsv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "medieval-glass";

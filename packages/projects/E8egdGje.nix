@@ -111,6 +111,16 @@ let
             "file" = "revault-1.3.3.jar";
             "hash" = "sha512-6hXEIc5axvaSGz2pYQKL3F33pWpKpfG2tccfWQjHeEDwa2B4nmnO6AuhvWBiWVoC/iKgHGQN2kNle+r62aADkg==";
         };
+        _4ao1jiJX = {
+            "id" = "4ao1jiJX";
+            "file" = "Revault 1.3.4.zip";
+            "hash" = "sha512-jfOI/bEwEXyyRT/SwV92OouP3JK5WImN9ZqSj9XlCo2Wu30GGeLediaEbpQdkb1/+kwPw4MDeZ1PKQsaisxiKA==";
+        };
+        _4woehHwf = {
+            "id" = "4woehHwf";
+            "file" = "revault-1.3.4.jar";
+            "hash" = "sha512-rULn2LyxDUrYgk92KRuZb0xMgQq+lfsy+Pvht/a9vBf/SBtk23iZzLTFrm9rSzsdT7WSEDFkxel51nZRkHeYXw==";
+        };
     in {
         "kxIbJMLQ" = _kxIbJMLQ;
         "rV2srnkH" = _rV2srnkH;
@@ -134,6 +144,8 @@ let
         "dA5Xdeot" = _dA5Xdeot;
         "waoKnTyx" = _waoKnTyx;
         "7e1OHeUv" = _7e1OHeUv;
+        "4ao1jiJX" = _4ao1jiJX;
+        "4woehHwf" = _4woehHwf;
         "datapack-1.21" = _7pZmzEoM;
         "datapack-1.21.1" = _7pZmzEoM;
         "datapack-1.21.2" = _7pZmzEoM;
@@ -151,6 +163,7 @@ let
         "datapack-26.1.2" = _Lu2ChvgI;
         "datapack-26.2" = _Lu2ChvgI;
         "datapack-26.3" = _waoKnTyx;
+        "datapack-26.4" = _4ao1jiJX;
         "fabric-1.21" = _VZGAfSUb;
         "fabric-1.21.1" = _VZGAfSUb;
         "fabric-1.21.2" = _VZGAfSUb;
@@ -168,6 +181,7 @@ let
         "fabric-26.1.2" = _dA5Xdeot;
         "fabric-26.2" = _dA5Xdeot;
         "fabric-26.3" = _7e1OHeUv;
+        "fabric-26.4" = _4woehHwf;
         "forge-1.21" = _VZGAfSUb;
         "forge-1.21.1" = _VZGAfSUb;
         "forge-1.21.2" = _VZGAfSUb;
@@ -185,6 +199,7 @@ let
         "forge-26.1.2" = _dA5Xdeot;
         "forge-26.2" = _dA5Xdeot;
         "forge-26.3" = _7e1OHeUv;
+        "forge-26.4" = _4woehHwf;
         "quilt-1.21" = _VZGAfSUb;
         "quilt-1.21.1" = _VZGAfSUb;
         "quilt-1.21.2" = _VZGAfSUb;
@@ -202,6 +217,7 @@ let
         "quilt-26.1.2" = _dA5Xdeot;
         "quilt-26.2" = _dA5Xdeot;
         "quilt-26.3" = _7e1OHeUv;
+        "quilt-26.4" = _4woehHwf;
         "neoforge-1.21" = _VZGAfSUb;
         "neoforge-1.21.1" = _VZGAfSUb;
         "neoforge-1.21.2" = _VZGAfSUb;
@@ -219,6 +235,7 @@ let
         "neoforge-26.1.2" = _dA5Xdeot;
         "neoforge-26.2" = _dA5Xdeot;
         "neoforge-26.3" = _7e1OHeUv;
+        "neoforge-26.4" = _4woehHwf;
         "pkg-1.0.0" = _kxIbJMLQ;
         "pkg-1.0.0+mod" = _rV2srnkH;
         "pkg-1.0.1" = _o1vv7Bn9;
@@ -241,7 +258,9 @@ let
         "pkg-1.3.2+mod" = _dA5Xdeot;
         "pkg-1.3.3" = _waoKnTyx;
         "pkg-1.3.3+mod" = _7e1OHeUv;
-        "default" = _7e1OHeUv;
+        "pkg-1.3.4" = _4ao1jiJX;
+        "pkg-1.3.4+mod" = _4woehHwf;
+        "default" = _4woehHwf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "revault";

@@ -236,6 +236,16 @@ let
             "file" = "koreanify-neoforge-0.2.2+mc26.3.jar";
             "hash" = "sha512-iW6qwNCrvBLo8WYNCHbq6Wv7JygOs4YmYF2tzGn9oE7RRezQ66jd+lO3QuEUz33q9P7Scowx8oqVA/fDm6uPNw==";
         };
+        _IQVCp8x7 = {
+            "id" = "IQVCp8x7";
+            "file" = "koreanify-fabric-0.3.0+mc26.4.jar";
+            "hash" = "sha512-vA/MWfddVsmbbXaoAvUv/qjiADBSnPLSQa4enrE/ABYUxf+AKo1qke8j4kriSsUtXCyP8ZJrnSLk9fC/SqQ2Vg==";
+        };
+        _GQxzxbdQ = {
+            "id" = "GQxzxbdQ";
+            "file" = "koreanify-neoforge-0.3.0+mc26.4.jar";
+            "hash" = "sha512-RUtUwtexzPbgeHpDhtHaOIbvbuADTMQEHEbRYiamBdnKdrYPastOVN5eMyC7HN39rwgh3npIFvvI78tMxFCRDg==";
+        };
     in {
         "TRzjMaO1" = _TRzjMaO1;
         "8THmvqdc" = _8THmvqdc;
@@ -284,6 +294,8 @@ let
         "ixZe9Lvl" = _ixZe9Lvl;
         "T4gIM3d6" = _T4gIM3d6;
         "FClH5w7q" = _FClH5w7q;
+        "IQVCp8x7" = _IQVCp8x7;
+        "GQxzxbdQ" = _GQxzxbdQ;
         "fabric-26.1-snapshot-9" = _TRzjMaO1;
         "fabric-26.1-snapshot-10" = _Bj4zOkh5;
         "fabric-26.1-snapshot-11" = _Bj4zOkh5;
@@ -298,6 +310,7 @@ let
         "fabric-26.1.2" = _JeU3lAG2;
         "fabric-26.2" = _JeU3lAG2;
         "fabric-26.3" = _T4gIM3d6;
+        "fabric-26.4" = _IQVCp8x7;
         "neoforge-26.1-snapshot-10" = _syseA96F;
         "neoforge-26.1-snapshot-11" = _syseA96F;
         "neoforge-26.1-rc-2" = _XdcPD5H7;
@@ -307,11 +320,13 @@ let
         "neoforge-26.1.2" = _ixZe9Lvl;
         "neoforge-26.2" = _ixZe9Lvl;
         "neoforge-26.3" = _FClH5w7q;
+        "neoforge-26.4" = _GQxzxbdQ;
         "quilt-26.1" = _JeU3lAG2;
         "quilt-26.1.1" = _JeU3lAG2;
         "quilt-26.1.2" = _JeU3lAG2;
         "quilt-26.2" = _JeU3lAG2;
         "quilt-26.3" = _T4gIM3d6;
+        "quilt-26.4" = _IQVCp8x7;
         "pkg-mc26.1-0.1.0-alpha.1" = _TRzjMaO1;
         "pkg-mc26.1-0.1.0-alpha.2" = _8THmvqdc;
         "pkg-mc26.1-0.1.0-alpha.3" = _NjayHqfC;
@@ -359,7 +374,9 @@ let
         "pkg-mc26.1.2-0.1.14-neoforge" = _ixZe9Lvl;
         "pkg-mc26.3-0.2.2-fabric" = _T4gIM3d6;
         "pkg-mc26.3-0.2.2-neoforge" = _FClH5w7q;
-        "default" = _FClH5w7q;
+        "pkg-mc26.4-0.3.0-fabric" = _IQVCp8x7;
+        "pkg-mc26.4-0.3.0-neoforge" = _GQxzxbdQ;
+        "default" = _GQxzxbdQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "koreanify";

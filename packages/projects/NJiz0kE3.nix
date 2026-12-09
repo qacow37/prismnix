@@ -106,6 +106,11 @@ let
             "file" = "CopperGratesBubbleThru-2.2+26.3.jar";
             "hash" = "sha512-IEH+UOEuxlf/y0tcsFwTcEuIZx+l4iB+L7LrNAjLnDDCQslgI32k8PYGfCfVIeqmQc7GFwh80I4veKanEN7R2g==";
         };
+        _6ZACPebL = {
+            "id" = "6ZACPebL";
+            "file" = "CopperGratesBubbleThru-2.2+26.4.jar";
+            "hash" = "sha512-DpkcWVGovx6iCMMXQLi+4fd3aBbJPru2EIBns+H2kX/N9PKmzsBiOFWNMDqEbBlrXHWm1xL9+R+2NSEq7A+rQg==";
+        };
     in {
         "s78fp8VU" = _s78fp8VU;
         "NNdtOIRW" = _NNdtOIRW;
@@ -128,6 +133,7 @@ let
         "5tCD9qXN" = _5tCD9qXN;
         "wo0o5HZH" = _wo0o5HZH;
         "FGV4LfK7" = _FGV4LfK7;
+        "6ZACPebL" = _6ZACPebL;
         "fabric-1.21" = _qLbFr6jS;
         "fabric-1.21.1" = _ikr1f0fE;
         "fabric-1.21.2" = _ETHj9kEo;
@@ -147,6 +153,7 @@ let
         "fabric-26.1.2" = _5tCD9qXN;
         "fabric-26.2" = _wo0o5HZH;
         "fabric-26.3" = _FGV4LfK7;
+        "fabric-26.4" = _6ZACPebL;
         "pkg-1.0+1.21" = _s78fp8VU;
         "pkg-1.1+1.21" = _NNdtOIRW;
         "pkg-1.1+1.21.2" = _ETHj9kEo;
@@ -168,7 +175,8 @@ let
         "pkg-2.2+26.1.2" = _5tCD9qXN;
         "pkg-2.2+26.2" = _wo0o5HZH;
         "pkg-2.2+26.3" = _FGV4LfK7;
-        "default" = _FGV4LfK7;
+        "pkg-2.2+26.4" = _6ZACPebL;
+        "default" = _6ZACPebL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "copper-grates-bubble";

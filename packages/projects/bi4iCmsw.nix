@@ -201,6 +201,26 @@ let
             "file" = "shogi-neoforge-26.3-26.3.0.3.jar";
             "hash" = "sha512-UeV+PyYq0+BVJFSGqOozdttC7ukwJEkvOFVPr65udclm3wVELd+WNpv/bI0RQVJY4rrIx7dHu03kCIXfqOfAXQ==";
         };
+        _PjEMernf = {
+            "id" = "PjEMernf";
+            "file" = "shogi-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-KQ6ZWVnQgHIJ9i6CmDpe4l3r+EgQcmJVpCBrSOZZzB5ba6mBC3ZEUEXRZIesrlEVIFCoBXYVqb/wVhmrvI37kg==";
+        };
+        _hoEwG1Ms = {
+            "id" = "hoEwG1Ms";
+            "file" = "shogi-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-EgeI7BZ0pIX0b4WSp1AhzoaHLuO74iZBxr9D1lpzEhz37NhaHf2Q4nQfWyNWoCo48kJ/q1AKLGuA9uDMdl+T2g==";
+        };
+        _nstewFHT = {
+            "id" = "nstewFHT";
+            "file" = "shogi-fabric-26.4-26.4.0.2.jar";
+            "hash" = "sha512-0/KTW48Q/ZgLYVtmcDrXqbQR25qClBpgUDvwPSRFog37R8tQie7sNjdIG4928gACnvzaljPnteGn+UDV8fERqA==";
+        };
+        _oV5qqnOa = {
+            "id" = "oV5qqnOa";
+            "file" = "shogi-neoforge-26.4-26.4.0.2.jar";
+            "hash" = "sha512-/vxB/QPli3DFWWo+E2u2aW9JUYYIon2tLYX1S8as1+TFGJPodcQ7iZEo/dXAfm2i1HzuGvH+vMB+3Lk8+gUHXg==";
+        };
     in {
         "ske7eXAG" = _ske7eXAG;
         "XYFfgYKa" = _XYFfgYKa;
@@ -242,15 +262,21 @@ let
         "UCEWNmEF" = _UCEWNmEF;
         "9gkJoFhj" = _9gkJoFhj;
         "wFw6qDQV" = _wFw6qDQV;
+        "PjEMernf" = _PjEMernf;
+        "hoEwG1Ms" = _hoEwG1Ms;
+        "nstewFHT" = _nstewFHT;
+        "oV5qqnOa" = _oV5qqnOa;
         "neoforge-26.1" = _ske7eXAG;
         "neoforge-26.1.1" = _ske7eXAG;
         "neoforge-26.1.2" = _kt43miwb;
         "neoforge-26.2" = _UCEWNmEF;
         "neoforge-26.3" = _wFw6qDQV;
+        "neoforge-26.4" = _oV5qqnOa;
         "fabric-26.1.1" = _XYFfgYKa;
         "fabric-26.1.2" = _u9XumgCL;
         "fabric-26.2" = _kjPMnetX;
         "fabric-26.3" = _9gkJoFhj;
+        "fabric-26.4" = _nstewFHT;
         "pkg-26.1.0.4" = _XYFfgYKa;
         "pkg-26.1.2.2+fabric-26.1.2" = _SIvWLK5X;
         "pkg-26.1.2.2+neoforge-26.1.2" = _qmmGacyF;
@@ -290,7 +316,11 @@ let
         "pkg-26.2.0.8+neoforge-26.2" = _UCEWNmEF;
         "pkg-26.3.0.3+fabric-26.3" = _9gkJoFhj;
         "pkg-26.3.0.3+neoforge-26.3" = _wFw6qDQV;
-        "default" = _wFw6qDQV;
+        "pkg-26.4.0.1+neoforge-26.4" = _PjEMernf;
+        "pkg-26.4.0.1+fabric-26.4" = _hoEwG1Ms;
+        "pkg-26.4.0.2+fabric-26.4" = _nstewFHT;
+        "pkg-26.4.0.2+neoforge-26.4" = _oV5qqnOa;
+        "default" = _oV5qqnOa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shogi";

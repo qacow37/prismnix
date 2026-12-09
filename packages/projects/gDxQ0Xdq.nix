@@ -151,6 +151,11 @@ let
             "file" = "frog_petting-5.1+26.3.jar";
             "hash" = "sha512-xh0VgWoOoGEsjxngAK0qU3mFnIp6H73aVTslqQ1PiulcxkqcFZ6IVvE8WNFRSlsfnbGIVVb6UTJOZ6ahK6eJnw==";
         };
+        _b8UBH1cX = {
+            "id" = "b8UBH1cX";
+            "file" = "frog_petting-5.1+26.4.jar";
+            "hash" = "sha512-hVfOW/gpYRVloOOM+kmo6bJ2CwSJ6zDZrWZWL7zjWe6dt/WwvRTX8LXqmH89A/0a0YKXCubAtoR6cRRMzXPpAQ==";
+        };
     in {
         "Ec08BdNv" = _Ec08BdNv;
         "pWbXheN8" = _pWbXheN8;
@@ -182,6 +187,7 @@ let
         "C2MN9ubT" = _C2MN9ubT;
         "14kSclEY" = _14kSclEY;
         "mfRUeVzu" = _mfRUeVzu;
+        "b8UBH1cX" = _b8UBH1cX;
         "fabric-1.20" = _mIaBzWgH;
         "fabric-1.20.1" = _mIaBzWgH;
         "fabric-1.20.2" = _mIaBzWgH;
@@ -203,6 +209,7 @@ let
         "fabric-26.1.2" = _C2MN9ubT;
         "fabric-26.2" = _C2MN9ubT;
         "fabric-26.3" = _mfRUeVzu;
+        "fabric-26.4" = _b8UBH1cX;
         "pkg-1.0" = _Ec08BdNv;
         "pkg-1.1" = _pWbXheN8;
         "pkg-1.2" = _6sfJ6LON;
@@ -233,7 +240,8 @@ let
         "pkg-5.1+26.1" = _C2MN9ubT;
         "pkg-5.0+1.21" = _14kSclEY;
         "pkg-5.1+26.3" = _mfRUeVzu;
-        "default" = _mfRUeVzu;
+        "pkg-5.1+26.4" = _b8UBH1cX;
+        "default" = _b8UBH1cX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "frog-petting";

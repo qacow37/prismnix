@@ -261,6 +261,16 @@ let
             "file" = "ReddensStoneLanternsReconstructed-FABRIC-1.21.10-1.2.jar";
             "hash" = "sha512-AgdxkMn6CqW/FU3S3fXxYa8A3gBifHGc4ezN8/qMtz9TMJIwR/bmqogOlXeXYT6q4B9gqq5/6HCGIvosDdmk4w==";
         };
+        _scCSPBUR = {
+            "id" = "scCSPBUR";
+            "file" = "ReddensStoneLanternsReconstructed-FABRIC-26.4-1.3.jar";
+            "hash" = "sha512-OXrYxG8MMnh9zJZJCgxgj1t8B27AYQ779DqT6mJElOPiTc+OKMmn8tUAnMWkzjgaZaOvDAU2Y782raWwuchWwQ==";
+        };
+        _VVKiay1d = {
+            "id" = "VVKiay1d";
+            "file" = "ReddensStoneLanternsReconstructed-NEOFORGE-26.4-1.3.jar";
+            "hash" = "sha512-Jm5v37dr8fCl0f28DK8+Oebn0vPhdCux9jkIoo91Dd3fkZcYZP/M0BZmBfTgZ0XZax5KXn8WdqECqnR3NT2Khw==";
+        };
     in {
         "Epiz32T5" = _Epiz32T5;
         "vcm1Wq2q" = _vcm1Wq2q;
@@ -314,6 +324,8 @@ let
         "BhwB9EXA" = _BhwB9EXA;
         "Oi2vcQoi" = _Oi2vcQoi;
         "vqasDb2f" = _vqasDb2f;
+        "scCSPBUR" = _scCSPBUR;
+        "VVKiay1d" = _VVKiay1d;
         "forge-1.21" = _rH4VS0k8;
         "forge-1.21.1" = _rH4VS0k8;
         "neoforge-1.21" = _KeBky6A0;
@@ -332,6 +344,7 @@ let
         "neoforge-26.1.2" = _hKG2epa8;
         "neoforge-26.2" = _Sxl8TxhJ;
         "neoforge-26.3" = _BhwB9EXA;
+        "neoforge-26.4" = _VVKiay1d;
         "fabric-1.21" = _2uqb7q7I;
         "fabric-1.21.1" = _2uqb7q7I;
         "fabric-1.21.3" = _q0V900eZ;
@@ -348,6 +361,7 @@ let
         "fabric-26.1.2" = _AY73qu1g;
         "fabric-26.2" = _ONPO1oOb;
         "fabric-26.3" = _6VgnGvYz;
+        "fabric-26.4" = _scCSPBUR;
         "quilt-1.21" = _2uqb7q7I;
         "quilt-1.21.1" = _2uqb7q7I;
         "quilt-1.21.3" = _q0V900eZ;
@@ -364,10 +378,12 @@ let
         "quilt-26.1.2" = _AY73qu1g;
         "quilt-26.2" = _ONPO1oOb;
         "quilt-26.3" = _6VgnGvYz;
+        "quilt-26.4" = _scCSPBUR;
         "pkg-1.0" = _2q21goYQ;
         "pkg-1.1" = _nqGqv1Sg;
         "pkg-1.2" = _vqasDb2f;
-        "default" = _vqasDb2f;
+        "pkg-1.3" = _VVKiay1d;
+        "default" = _VVKiay1d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reddens-stone-lantern-reconstructed";

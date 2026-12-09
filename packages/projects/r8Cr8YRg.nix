@@ -451,6 +451,11 @@ let
             "file" = "polyweather-1.3.3+26.3.jar";
             "hash" = "sha512-Pl4Gd/tmrY6FojTVdcQobZZ7J7mRbAGFczN9g1eOLHh2acRrBdoslz1v2ZCQLt9/uoJQCVREXOjjV5WTpANkxQ==";
         };
+        _BRWqfFHO = {
+            "id" = "BRWqfFHO";
+            "file" = "polyweather-1.3.4+26.4.jar";
+            "hash" = "sha512-cHjIXnd10q9rcqsK3/gFpNMC30vr9yarWEKaWunTbB4waEel1kW6mPVXV2Mu4zR6PNVdFVlJSbO4t/b175Artg==";
+        };
     in {
         "1YxktDLt" = _1YxktDLt;
         "CBoX2isF" = _CBoX2isF;
@@ -542,6 +547,7 @@ let
         "LPrmiOnZ" = _LPrmiOnZ;
         "pe9ou1pZ" = _pe9ou1pZ;
         "mgHbOoyo" = _mgHbOoyo;
+        "BRWqfFHO" = _BRWqfFHO;
         "forge-1.8.9" = _1YxktDLt;
         "forge-1.12.2" = _CBoX2isF;
         "fabric-1.21.1" = _IcVR4RZp;
@@ -555,6 +561,7 @@ let
         "fabric-26.1.2" = _LPrmiOnZ;
         "fabric-26.2" = _pe9ou1pZ;
         "fabric-26.3" = _mgHbOoyo;
+        "fabric-26.4" = _BRWqfFHO;
         "ornithe-1.8.9" = _TxT0Q1dk;
         "pkg-v1.0.0" = _CBoX2isF;
         "pkg-1.1.0-alpha.2" = _al0EQCpz;
@@ -567,7 +574,8 @@ let
         "pkg-v1.3.1" = _LpClQLUs;
         "pkg-v1.3.2" = _cfdEEODP;
         "pkg-v1.3.3" = _mgHbOoyo;
-        "default" = _mgHbOoyo;
+        "pkg-v1.3.4" = _BRWqfFHO;
+        "default" = _BRWqfFHO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polyweather";

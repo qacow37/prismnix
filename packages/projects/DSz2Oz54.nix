@@ -6,8 +6,38 @@ let
             "file" = "No Fire.zip";
             "hash" = "sha512-dh93GlKdoASIw3N+y1TVp5FaB6lB3y/Iic2n751JloU9FYuVieRfXH9E1xtsBTeUmEjnOHMeDsLM3YjFlSzDVw==";
         };
+        _wOp2uQmL = {
+            "id" = "wOp2uQmL";
+            "file" = "No Fire - 1.21.10.zip";
+            "hash" = "sha512-RW42FBGUUBLAUl+3369yKjJRfpdLWDsOH+aHW59iLTYB0sM1M3lyJN508hwCejP5dRDdOeDArO7fhVbiDVtnCA==";
+        };
+        _mxLKYlIj = {
+            "id" = "mxLKYlIj";
+            "file" = "No Fire - 1.21.11.zip";
+            "hash" = "sha512-hdOp2Zq5WcQq1OxqC/mfJxBRzYtSLNOhGbbg9j9WvT4kEvUxIAAMUsbm71xWOUadw4YmI6voha1dJQ274Ybf1g==";
+        };
+        _TGHHLquP = {
+            "id" = "TGHHLquP";
+            "file" = "No Fire - 26.1.zip";
+            "hash" = "sha512-ih191zkdNM31B5SRcXxxKNwxWiaFUe0t+5soB/4M0upIeX974ZiW6rYM+jAH0A9sdjoib8BDow4+cRb2CKvsxQ==";
+        };
+        _FliUxRIO = {
+            "id" = "FliUxRIO";
+            "file" = "No Fire - 26.2.zip";
+            "hash" = "sha512-pRZxiWsMNfVTH1vRtvd/hfbAZW/PQqRSYfzgHSKwKrrypfVmnQnuz/R+BlcxtxCJRoNdYPwIzuh6xmKxe8WIpg==";
+        };
+        _dH8pqZXz = {
+            "id" = "dH8pqZXz";
+            "file" = "No Fire - 26.3.zip";
+            "hash" = "sha512-F7YBe2GwyHHzxzsvnbQugzy5iDz2VdMZzw8X25xeVKDaEORSYWE5QQepA1SaALR9uGLyvaYW/54khWpsEyCn1Q==";
+        };
     in {
         "gATerKf2" = _gATerKf2;
+        "wOp2uQmL" = _wOp2uQmL;
+        "mxLKYlIj" = _mxLKYlIj;
+        "TGHHLquP" = _TGHHLquP;
+        "FliUxRIO" = _FliUxRIO;
+        "dH8pqZXz" = _dH8pqZXz;
         "minecraft-1.21" = _gATerKf2;
         "minecraft-1.21.1" = _gATerKf2;
         "minecraft-1.21.2" = _gATerKf2;
@@ -17,11 +47,21 @@ let
         "minecraft-1.21.6" = _gATerKf2;
         "minecraft-1.21.7" = _gATerKf2;
         "minecraft-1.21.8" = _gATerKf2;
-        "minecraft-1.21.9" = _gATerKf2;
-        "minecraft-1.21.10" = _gATerKf2;
-        "minecraft-1.21.11" = _gATerKf2;
+        "minecraft-1.21.9" = _wOp2uQmL;
+        "minecraft-1.21.10" = _wOp2uQmL;
+        "minecraft-1.21.11" = _mxLKYlIj;
+        "minecraft-26.1" = _TGHHLquP;
+        "minecraft-26.1.1" = _TGHHLquP;
+        "minecraft-26.1.2" = _TGHHLquP;
+        "minecraft-26.2" = _FliUxRIO;
+        "minecraft-26.3" = _dH8pqZXz;
         "pkg-1.21x" = _gATerKf2;
-        "default" = _gATerKf2;
+        "pkg-1.21.10" = _wOp2uQmL;
+        "pkg-1.21.11" = _mxLKYlIj;
+        "pkg-26.1" = _TGHHLquP;
+        "pkg-26.2" = _FliUxRIO;
+        "pkg-26.3" = _dH8pqZXz;
+        "default" = _dH8pqZXz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "absolutenofire";

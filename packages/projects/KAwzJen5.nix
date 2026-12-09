@@ -31,6 +31,11 @@ let
             "file" = "better-paths-1.2.0-26.3-beta.jar";
             "hash" = "sha512-jOaKW3oRD5cjq9Rs4Z+MRwKQqwwJOGV6+J5PM4qKirvhouf3qG2eJXMuCjnxgDngm3RLv1A3oC0N9bGmYS+/Yw==";
         };
+        _OauR1iBG = {
+            "id" = "OauR1iBG";
+            "file" = "better-paths-1.2.0-26.4-beta.jar";
+            "hash" = "sha512-lvUlrUujK1QH5kLdVhut6JEyF/8jGZsLZrXAhuv3bm8ezVbfldO+rQSxtUuoDFHgMty4eiTmGbtKnqT2przADA==";
+        };
     in {
         "N7lYsWGf" = _N7lYsWGf;
         "uRmkp4WI" = _uRmkp4WI;
@@ -38,6 +43,7 @@ let
         "BsTz6QEd" = _BsTz6QEd;
         "OChGc4Ee" = _OChGc4Ee;
         "O1MIbX7s" = _O1MIbX7s;
+        "OauR1iBG" = _OauR1iBG;
         "fabric-1.20.5" = _N7lYsWGf;
         "fabric-1.20.6" = _N7lYsWGf;
         "fabric-1.21" = _N7lYsWGf;
@@ -55,13 +61,15 @@ let
         "fabric-26.1" = _ddw7kFZ9;
         "fabric-26.2" = _BsTz6QEd;
         "fabric-26.3" = _O1MIbX7s;
+        "fabric-26.4" = _OauR1iBG;
         "pkg-1.0.0" = _N7lYsWGf;
         "pkg-1.0.0-1.21.9" = _uRmkp4WI;
         "pkg-1.0.0-26.1" = _ddw7kFZ9;
         "pkg-1.0.0-26.2" = _BsTz6QEd;
         "pkg-1.1.0-26.3-beta" = _OChGc4Ee;
         "pkg-1.2.0-26.3-beta" = _O1MIbX7s;
-        "default" = _O1MIbX7s;
+        "pkg-1.2.0-26.4-beta" = _OauR1iBG;
+        "default" = _OauR1iBG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-paths";

@@ -756,6 +756,11 @@ let
             "file" = "insanelib-2.5.7.1.jar";
             "hash" = "sha512-b+UQklpvdUtM10A1hn0GK4mw6tZP4UOOvQsPLlVCcz2WVzpxSAUQ99uHZJE7T3FSDavLq0ucazd5JKBbQZ0tmg==";
         };
+        _S2sfA9k6 = {
+            "id" = "S2sfA9k6";
+            "file" = "insanelib-2.5.8.0.jar";
+            "hash" = "sha512-zrHjKfZi9ZhWbBPQNpRNdLEoMbjw33jO5bJxsMKklJrwu0ipObwS8qWHiTeu2XYLXUijaysrZgf6aKij3gbggA==";
+        };
     in {
         "24MVTO59" = _24MVTO59;
         "UZWZIc1c" = _UZWZIc1c;
@@ -908,12 +913,13 @@ let
         "n4JgSyrZ" = _n4JgSyrZ;
         "L1ygyAp9" = _L1ygyAp9;
         "Ah28k6l3" = _Ah28k6l3;
+        "S2sfA9k6" = _S2sfA9k6;
         "forge-1.18.2" = _24MVTO59;
         "forge-1.19.2" = _UZWZIc1c;
         "forge-1.19.4" = _i1Z3Iifr;
         "forge-1.20.1" = _azl3fnxF;
         "neoforge-1.20.1" = _5oermGyM;
-        "neoforge-1.21.1" = _Ah28k6l3;
+        "neoforge-1.21.1" = _S2sfA9k6;
         "neoforge-26.1.2" = _n4JgSyrZ;
         "pkg-1.5.1" = _24MVTO59;
         "pkg-1.7.5" = _UZWZIc1c;
@@ -1064,7 +1070,8 @@ let
         "pkg-3.1.0.1-beta" = _n4JgSyrZ;
         "pkg-2.5.7.0" = _L1ygyAp9;
         "pkg-2.5.7.1" = _Ah28k6l3;
-        "default" = _Ah28k6l3;
+        "pkg-2.5.8.0" = _S2sfA9k6;
+        "default" = _S2sfA9k6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "insanelib";

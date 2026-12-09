@@ -146,6 +146,11 @@ let
             "file" = "soundtweaks-1.0.2+26.3.jar";
             "hash" = "sha512-xXhSfTxC7Qq4tbo/qhGeX6jzUDGUEAqFllUTk5DZpZHiTV2iW88LROuFQ68W6w5A9JEG8T9P85a/jN5b1XLhSg==";
         };
+        _6VOGBysc = {
+            "id" = "6VOGBysc";
+            "file" = "soundtweaks-1.0.3+26.4.jar";
+            "hash" = "sha512-F+pwxr48gCDfTPHGyoEqZU8yC0faRoRQjq23g8JY8b+50uh3pwc+Qov/whe+25/vWgoDUmWnupqOivfcC0Mpzw==";
+        };
     in {
         "b7nQRDL3" = _b7nQRDL3;
         "jDJhztXc" = _jDJhztXc;
@@ -176,6 +181,7 @@ let
         "hGEwKdzi" = _hGEwKdzi;
         "OvtL7Kpa" = _OvtL7Kpa;
         "Qa0NHUap" = _Qa0NHUap;
+        "6VOGBysc" = _6VOGBysc;
         "fabric-26.1" = _hGEwKdzi;
         "fabric-26.1.1" = _hGEwKdzi;
         "fabric-26.1.2" = _hGEwKdzi;
@@ -188,6 +194,7 @@ let
         "fabric-1.21.11" = _ZFHBJeyI;
         "fabric-26.2" = _OvtL7Kpa;
         "fabric-26.3" = _Qa0NHUap;
+        "fabric-26.4" = _6VOGBysc;
         "ornithe-1.8.9" = _7m7R8syM;
         "pkg-v1.0.0-alpha.1" = _b7nQRDL3;
         "pkg-1.0.0+1.21.1" = _jDJhztXc;
@@ -200,7 +207,8 @@ let
         "pkg-1.0.0+26.2" = _JeutHzN4;
         "pkg-v1.0.1" = _7wlBZEVA;
         "pkg-v1.0.2" = _Qa0NHUap;
-        "default" = _Qa0NHUap;
+        "pkg-v1.0.3" = _6VOGBysc;
+        "default" = _6VOGBysc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "soundtweaks";

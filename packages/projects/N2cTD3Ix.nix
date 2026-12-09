@@ -286,6 +286,26 @@ let
             "file" = "mobflowutilities-3.1.10.12-mc-1.21.1.jar";
             "hash" = "sha512-3PluBzT6v0FraWy5FWbboi3z5qTq9Dc+x03tEo78M4AL1SWi5SHN/Ed3z+oWssFeEKQg3tE7j89ywVzxieyz2g==";
         };
+        _dvhZ95qR = {
+            "id" = "dvhZ95qR";
+            "file" = "mobflowutilities-3.4.0.6-mc-26.3.jar";
+            "hash" = "sha512-zb4y2LS4Uhg+KV1uh/jUNuNzmNIL/iX+NZbvxmJN+ZWARgMEGYB0H3rnATTDpeOLS7Flk+Gnj163Cori7JZvRw==";
+        };
+        _vljJ8Trz = {
+            "id" = "vljJ8Trz";
+            "file" = "mobflowutilities-3.3.0.9-mc-26.2.jar";
+            "hash" = "sha512-bbWe1g7mrv3nVLu9s1lrQ6iJHt6DUIHyiUBnJVJ5ceABb2eT3oEui3n+iQ/h+UVzdz+yjzXZ60fP1Xes2dHJQA==";
+        };
+        _xvTGMPKK = {
+            "id" = "xvTGMPKK";
+            "file" = "mobflowutilities-3.2.1.13-mc-26.1.2.jar";
+            "hash" = "sha512-u03GJnsLDbIb+bQYpToBMwjBKzzcHd50BUWnbPj946Pq9uLB8oxUxXG5VuTus5Rl6sxQZt9wsqtjDlD2UGPA0A==";
+        };
+        _dABc84zz = {
+            "id" = "dABc84zz";
+            "file" = "mobflowutilities-3.1.10.13-mc-1.21.1.jar";
+            "hash" = "sha512-1bmsFv7u8JhMoFHQT4xFvwHMZetAbMtZ+1OgAz9Lqw7ZYrmMZ8sA2yNAYHGGzg1oMkemzNsIAhvOEkN9M2D+Tg==";
+        };
     in {
         "gIByql8f" = _gIByql8f;
         "jlESWTHY" = _jlESWTHY;
@@ -344,10 +364,14 @@ let
         "K5ijWBSA" = _K5ijWBSA;
         "ha1Eqy44" = _ha1Eqy44;
         "cyqeE1Y8" = _cyqeE1Y8;
-        "neoforge-1.21.1" = _cyqeE1Y8;
-        "neoforge-26.1.2" = _ha1Eqy44;
-        "neoforge-26.2" = _K5ijWBSA;
-        "neoforge-26.3" = _DM8aBMuU;
+        "dvhZ95qR" = _dvhZ95qR;
+        "vljJ8Trz" = _vljJ8Trz;
+        "xvTGMPKK" = _xvTGMPKK;
+        "dABc84zz" = _dABc84zz;
+        "neoforge-1.21.1" = _dABc84zz;
+        "neoforge-26.1.2" = _xvTGMPKK;
+        "neoforge-26.2" = _vljJ8Trz;
+        "neoforge-26.3" = _dvhZ95qR;
         "pkg-1.0.0" = _gIByql8f;
         "pkg-1.0.1" = _jlESWTHY;
         "pkg-1.0.2" = _8bpkRd27;
@@ -405,7 +429,11 @@ let
         "pkg-3.3.0.8-mc-26.2" = _K5ijWBSA;
         "pkg-3.2.1.12-mc-26.1.2" = _ha1Eqy44;
         "pkg-3.1.10.12-mc-1.21.1" = _cyqeE1Y8;
-        "default" = _cyqeE1Y8;
+        "pkg-3.4.0.6-mc-26.3" = _dvhZ95qR;
+        "pkg-3.3.0.9-mc-26.2" = _vljJ8Trz;
+        "pkg-3.2.1.13-mc-26.1.2" = _xvTGMPKK;
+        "pkg-3.1.10.13-mc-1.21.1" = _dABc84zz;
+        "default" = _dABc84zz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-flow-utilities";

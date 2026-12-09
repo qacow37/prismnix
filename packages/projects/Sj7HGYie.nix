@@ -1061,6 +1061,11 @@ let
             "file" = "qualityofqueso-1.7.21_fabric-mc26.3.jar";
             "hash" = "sha512-FzY0lGe4Y8B9DFtYvqpWOy/Z2XV3li3qsv03UWe1VxWvussMyWgYu8pmIK5qiR3OQPLaeaMIWEPJW1lRrG/wug==";
         };
+        _hlbrJxJF = {
+            "id" = "hlbrJxJF";
+            "file" = "qualityofqueso-1.7.22_fabric-mc26.4.jar";
+            "hash" = "sha512-IHfsjpRQiCYmkUxjp8ePtZXqZ6xova0GNvo7q+bLtKelaPoJysEzPdaaagzrBexeDADtpIiTy31jg3/eCiecBg==";
+        };
     in {
         "io7SAb4a" = _io7SAb4a;
         "4OWjBKEu" = _4OWjBKEu;
@@ -1274,6 +1279,7 @@ let
         "3FPfRJ5u" = _3FPfRJ5u;
         "tf1vvjN7" = _tf1vvjN7;
         "GZDIDMrg" = _GZDIDMrg;
+        "hlbrJxJF" = _hlbrJxJF;
         "fabric-1.21.5" = _X5fpCqAK;
         "fabric-1.21.2" = _TCTxaExk;
         "fabric-1.21.3" = _TCTxaExk;
@@ -1293,6 +1299,7 @@ let
         "fabric-1.20.1" = _9ETMyFCF;
         "fabric-26.2" = _sFOCDW8l;
         "fabric-26.3" = _GZDIDMrg;
+        "fabric-26.4" = _hlbrJxJF;
         "forge-1.20.1" = _bSQtDeje;
         "forge-1.21.1" = _Olp3KDgQ;
         "forge-1.21.4" = _vOC2Ls1r;
@@ -1379,7 +1386,8 @@ let
         "pkg-1.7.19" = _ETLJqknX;
         "pkg-1.7.20" = _3FPfRJ5u;
         "pkg-1.7.21" = _GZDIDMrg;
-        "default" = _GZDIDMrg;
+        "pkg-1.7.22" = _hlbrJxJF;
+        "default" = _hlbrJxJF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quality-of-queso";

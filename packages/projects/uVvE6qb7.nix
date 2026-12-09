@@ -66,6 +66,11 @@ let
             "file" = "TaTesAlternateTrimsV1_4.zip";
             "hash" = "sha512-guMjVns+XDu12iBNd3Au7E5vQxnOekE+3qHLwGkygVvyVAEiNROr8CAIWrXcGN4ow5q4okytKCLgEcml2TW7mw==";
         };
+        _NVwXvl0P = {
+            "id" = "NVwXvl0P";
+            "file" = "TaTesAlternateTrimsV1_4.zip";
+            "hash" = "sha512-98dAK7ThCSwC/JmLg89Lk69WTcKVycVeYUINBwq2xhx4sWE1P4rPknhBobqc62kq253tdkqZWjfKdYHx2eEmJw==";
+        };
     in {
         "70Yra3Km" = _70Yra3Km;
         "Rk532r09" = _Rk532r09;
@@ -80,6 +85,7 @@ let
         "O3p77P9u" = _O3p77P9u;
         "nH9E7uSv" = _nH9E7uSv;
         "d022dOLF" = _d022dOLF;
+        "NVwXvl0P" = _NVwXvl0P;
         "minecraft-1.20" = _Rk532r09;
         "minecraft-1.20.1" = _Rk532r09;
         "minecraft-1.20.2" = _Rk532r09;
@@ -103,7 +109,8 @@ let
         "minecraft-26.1.1" = _nH9E7uSv;
         "minecraft-26.1.2" = _nH9E7uSv;
         "minecraft-26.2" = _nH9E7uSv;
-        "minecraft-26.3" = _d022dOLF;
+        "minecraft-26.3" = _NVwXvl0P;
+        "minecraft-26.4" = _NVwXvl0P;
         "pkg-1.1" = _70Yra3Km;
         "pkg-1.1.01" = _Rk532r09;
         "pkg-1.2" = _GGudnos9;
@@ -117,7 +124,8 @@ let
         "pkg-1.3.03" = _O3p77P9u;
         "pkg-1.3.04" = _nH9E7uSv;
         "pkg-1.4" = _d022dOLF;
-        "default" = _d022dOLF;
+        "pkg-1.4.01" = _NVwXvl0P;
+        "default" = _NVwXvl0P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tates-alternate-trims";

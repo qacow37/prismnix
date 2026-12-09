@@ -91,6 +91,11 @@ let
             "file" = "thirdpersonnametags-mc26.3-1.8.0.jar";
             "hash" = "sha512-OT7lEB1iuA78aF30aTx6Mdr3+UShI2Ogir1zhO3L72gF2lenoduo3lUeLFvxoU43b8wI5A7vctFKMbHSXMLlnw==";
         };
+        _4QQuQ1Ef = {
+            "id" = "4QQuQ1Ef";
+            "file" = "thirdpersonnametags-mc26.4-1.9.0.jar";
+            "hash" = "sha512-iXVCsnkl0A4O1EC8HADzp/i4WxeCLExXi2WfihTgTLa0hXVKAiM6/5Lpxlnb2V8T2WUw54QW/kjiTYWmdggkcw==";
+        };
     in {
         "MpF0dgef" = _MpF0dgef;
         "fEib0cA8" = _fEib0cA8;
@@ -110,6 +115,7 @@ let
         "bZ1HOcLR" = _bZ1HOcLR;
         "Z88CVDZk" = _Z88CVDZk;
         "h6gtFPqk" = _h6gtFPqk;
+        "4QQuQ1Ef" = _4QQuQ1Ef;
         "fabric-1.21.3" = _MpF0dgef;
         "fabric-1.21.4" = _fEib0cA8;
         "fabric-1.21.5" = _dEAz0qCA;
@@ -127,6 +133,7 @@ let
         "fabric-26.1.2" = _bZ1HOcLR;
         "fabric-26.2" = _Z88CVDZk;
         "fabric-26.3" = _h6gtFPqk;
+        "fabric-26.4" = _4QQuQ1Ef;
         "pkg-1.0.0" = _MpF0dgef;
         "pkg-1.1.0" = _fEib0cA8;
         "pkg-1.2.0" = _dEAz0qCA;
@@ -145,7 +152,8 @@ let
         "pkg-1.7.2" = _bZ1HOcLR;
         "pkg-1.7.3" = _Z88CVDZk;
         "pkg-1.8.0" = _h6gtFPqk;
-        "default" = _h6gtFPqk;
+        "pkg-1.9.0" = _4QQuQ1Ef;
+        "default" = _4QQuQ1Ef;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "third-person-nametags";

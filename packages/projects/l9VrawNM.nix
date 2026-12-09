@@ -46,6 +46,11 @@ let
             "file" = "Skeleton Physics.zip";
             "hash" = "sha512-m+LmEhzJlN3ZgSReBRJwwdyzUlIJix7w5TttS2tkSNWgihrqO6akfsm8BfdvMEsmWt9GFoqWzsAcJLgSEoLDOw==";
         };
+        _WoqeTf2W = {
+            "id" = "WoqeTf2W";
+            "file" = "Skeleton Physics.zip";
+            "hash" = "sha512-IJoRxiAchs8Py5UqXQxvKMPcLQiyKlUEstSMxuFW3kF+fAvPjHb6sAKqxjLG8j+RSSF9JSVyWAxBO8VYLf/TBw==";
+        };
     in {
         "4fznnwg6" = _4fznnwg6;
         "cpKEn896" = _cpKEn896;
@@ -56,6 +61,7 @@ let
         "YHcC1CHl" = _YHcC1CHl;
         "lzVuYSxJ" = _lzVuYSxJ;
         "P7ZhUm36" = _P7ZhUm36;
+        "WoqeTf2W" = _WoqeTf2W;
         "minecraft-1.20" = _4fznnwg6;
         "minecraft-1.20.1" = _4fznnwg6;
         "minecraft-1.20.2" = _J1nTfMKa;
@@ -72,14 +78,15 @@ let
         "minecraft-1.21.6" = _J1nTfMKa;
         "minecraft-1.21.7" = _J1nTfMKa;
         "minecraft-1.21.8" = _J1nTfMKa;
-        "minecraft-1.21.9" = _P7ZhUm36;
-        "minecraft-1.21.10" = _P7ZhUm36;
-        "minecraft-1.21.11" = _P7ZhUm36;
-        "minecraft-26.1" = _P7ZhUm36;
-        "minecraft-26.1.1" = _P7ZhUm36;
-        "minecraft-26.1.2" = _P7ZhUm36;
-        "minecraft-26.2" = _P7ZhUm36;
-        "minecraft-26.3" = _P7ZhUm36;
+        "minecraft-1.21.9" = _WoqeTf2W;
+        "minecraft-1.21.10" = _WoqeTf2W;
+        "minecraft-1.21.11" = _WoqeTf2W;
+        "minecraft-26.1" = _WoqeTf2W;
+        "minecraft-26.1.1" = _WoqeTf2W;
+        "minecraft-26.1.2" = _WoqeTf2W;
+        "minecraft-26.2" = _WoqeTf2W;
+        "minecraft-26.3" = _WoqeTf2W;
+        "minecraft-26.4" = _WoqeTf2W;
         "pkg-1.0.1" = _4fznnwg6;
         "pkg-1.0.2" = _cpKEn896;
         "pkg-1.1.0" = _J1nTfMKa;
@@ -89,7 +96,8 @@ let
         "pkg-1.7.0" = _YHcC1CHl;
         "pkg-1.7.1" = _lzVuYSxJ;
         "pkg-1.7.2" = _P7ZhUm36;
-        "default" = _P7ZhUm36;
+        "pkg-1.8.0" = _WoqeTf2W;
+        "default" = _WoqeTf2W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skeleton-physics";

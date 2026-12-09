@@ -56,6 +56,11 @@ let
             "file" = "snowy-leaves-v1-1-1-mc-26-3.zip";
             "hash" = "sha512-/hMv5c2qH4/WZl51ukJM0iLBIzjO2WI+oOQZvmmQZPyLsGEGDcBSK5R6JTfgYw/F9mj7r+HVOh+SM//UyTlEdA==";
         };
+        _IwB54xIA = {
+            "id" = "IwB54xIA";
+            "file" = "snowy-leaves-v2.0.0-mc-26.4.zip";
+            "hash" = "sha512-ymshzHt1RfY7/bQFJpZjfs+Ru7yIKu84Cel9OhH8D2C8pi5lSg00HkEImPfMPg6mmqIVkg8KIQ26dHPTXtf3JA==";
+        };
     in {
         "wooBVcqm" = _wooBVcqm;
         "JP6f3EvL" = _JP6f3EvL;
@@ -68,6 +73,7 @@ let
         "bO2yjRPi" = _bO2yjRPi;
         "WUdEo4Lp" = _WUdEo4Lp;
         "OsDyd8zF" = _OsDyd8zF;
+        "IwB54xIA" = _IwB54xIA;
         "minecraft-1.21.4" = _mE0RCtjF;
         "minecraft-1.21.5" = _mE0RCtjF;
         "minecraft-1.21.6" = _mE0RCtjF;
@@ -76,9 +82,9 @@ let
         "minecraft-1.21.9" = _bO2yjRPi;
         "minecraft-1.21.10" = _bO2yjRPi;
         "minecraft-1.21.11" = _bO2yjRPi;
-        "minecraft-26.1" = _OsDyd8zF;
-        "minecraft-26.1.1" = _OsDyd8zF;
-        "minecraft-26.1.2" = _OsDyd8zF;
+        "minecraft-26.1" = _IwB54xIA;
+        "minecraft-26.1.1" = _IwB54xIA;
+        "minecraft-26.1.2" = _IwB54xIA;
         "minecraft-1.20" = _wHMHrP6y;
         "minecraft-1.20.1" = _wHMHrP6y;
         "minecraft-23w31a" = _wHMHrP6y;
@@ -132,8 +138,9 @@ let
         "minecraft-1.21.2-pre2" = _wHMHrP6y;
         "minecraft-1.21.2" = _wHMHrP6y;
         "minecraft-1.21.3" = _wHMHrP6y;
-        "minecraft-26.2" = _OsDyd8zF;
-        "minecraft-26.3" = _OsDyd8zF;
+        "minecraft-26.2" = _IwB54xIA;
+        "minecraft-26.3" = _IwB54xIA;
+        "minecraft-26.4" = _IwB54xIA;
         "pkg-v1.0.0-mc-1.21.4" = _wooBVcqm;
         "pkg-v1.0.0-mc-1.21.5" = _JP6f3EvL;
         "pkg-v1.0.0-mc-1.21.6" = _Kc6unO5T;
@@ -145,7 +152,8 @@ let
         "pkg-v1.0.0-mc-26.2" = _bO2yjRPi;
         "pkg-v1.1.0-mc-26.3" = _WUdEo4Lp;
         "pkg-v1.1.1-mc-26.3" = _OsDyd8zF;
-        "default" = _OsDyd8zF;
+        "pkg-v2.0.0-mc-26.4" = _IwB54xIA;
+        "default" = _IwB54xIA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snowy-leaves";

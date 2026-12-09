@@ -1231,6 +1231,16 @@ let
             "file" = "hardcorerevival-fabric-26.3-26.3.0.1.jar";
             "hash" = "sha512-id+donFu+RI0VoEjq2K8xi8yCVbrg1XqiOHrXL4xdEe0TkfIqUOhc1VWt+OpqKe5mJgn1y8rOUwcubd2wSBGOA==";
         };
+        _OwMfj7oE = {
+            "id" = "OwMfj7oE";
+            "file" = "hardcorerevival-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-j6VSyUrevoSzKXmIPqaHcFJ7dG1zEe5ihEAw5gjwA0XYc7yOy0aGn14h1D8xAnPH6M0Fzt/oNsOI+wMrBYdiMg==";
+        };
+        _PZSWuOpA = {
+            "id" = "PZSWuOpA";
+            "file" = "hardcorerevival-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-B6yQwLPi+/ac+QAknUBdKQg30QDwUmNqWoK72cPGovJz8Ii1yP+Ghzt09nSDEX2U9UnOm1YlrLYdAinXr9lo/g==";
+        };
     in {
         "6wGmJftr" = _6wGmJftr;
         "NPv6DtMw" = _NPv6DtMw;
@@ -1478,6 +1488,8 @@ let
         "4FfAlZ1D" = _4FfAlZ1D;
         "KMWQMjJg" = _KMWQMjJg;
         "9d4cslv4" = _9d4cslv4;
+        "OwMfj7oE" = _OwMfj7oE;
+        "PZSWuOpA" = _PZSWuOpA;
         "forge-1.19" = _fomv8xij;
         "forge-1.19.1" = _fomv8xij;
         "forge-1.19.2" = _fomv8xij;
@@ -1530,6 +1542,7 @@ let
         "fabric-26.1.2" = _tthK9g7R;
         "fabric-26.2" = _NqBY7aOQ;
         "fabric-26.3" = _9d4cslv4;
+        "fabric-26.4" = _OwMfj7oE;
         "neoforge-1.20.2" = _emifT1am;
         "neoforge-1.20.4" = _NQEKDc6z;
         "neoforge-1.20.6" = _OFn8ph2C;
@@ -1550,6 +1563,7 @@ let
         "neoforge-26.1.2" = _aNzGG46l;
         "neoforge-26.2" = _kjkiVH9F;
         "neoforge-26.3" = _KMWQMjJg;
+        "neoforge-26.4" = _PZSWuOpA;
         "pkg-9.0.0+forge-1.19" = _6wGmJftr;
         "pkg-9.0.0+fabric-1.19" = _NPv6DtMw;
         "pkg-9.0.1+forge-1.19.2" = _EheMzhTn;
@@ -1796,7 +1810,9 @@ let
         "pkg-21.1.22+forge-1.21.1" = _4FfAlZ1D;
         "pkg-26.3.0.1+neoforge-26.3" = _KMWQMjJg;
         "pkg-26.3.0.1+fabric-26.3" = _9d4cslv4;
-        "default" = _9d4cslv4;
+        "pkg-26.4.0.1+fabric-26.4" = _OwMfj7oE;
+        "pkg-26.4.0.1+neoforge-26.4" = _PZSWuOpA;
+        "default" = _PZSWuOpA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hardcore-revival";

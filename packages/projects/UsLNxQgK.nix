@@ -446,6 +446,26 @@ let
             "file" = "cabletiers-fabric-1.21.1-0.6.15.jar";
             "hash" = "sha512-EF61s71N1dNnVYmCLgbW0LFAPW9Yo+ZmJRO4yZP9RD+VI/sro0cEGOhPXhYBKQsxYwOA695SR/Fw/1yoPU2dXQ==";
         };
+        _APBa47Kg = {
+            "id" = "APBa47Kg";
+            "file" = "cabletiers-neoforge-1.21.1-0.7.0.jar";
+            "hash" = "sha512-OBLyQn0AUCPkiRqZiKOM6kX9ouzHL/p7bFpx5OmXrchbQ/9JefuGb15r+EeXhky7jpyiuJboxZVtpqtdJ6MBeg==";
+        };
+        _1c5zVTLL = {
+            "id" = "1c5zVTLL";
+            "file" = "cabletiers-fabric-1.21.1-0.7.0.jar";
+            "hash" = "sha512-CWdFyWVp4KtyQZwkfHTlH/5sGeiAnQFXznc8d/Arusgtjj9a/GkbBohgckEy3bob1mmocoYhoSBDp/H81VxK8Q==";
+        };
+        _W6kRatKL = {
+            "id" = "W6kRatKL";
+            "file" = "cabletiers-neoforge-1.21.1-0.7.1.jar";
+            "hash" = "sha512-N1x0oeh7BUYkrsSaCe49QmfafpGrr6BxWK/vgRom4P9360Z+B2Y/agiKOvX/5CIUUmhS8RrPDKuoKj5Yr3BNhA==";
+        };
+        _PZfHpGx3 = {
+            "id" = "PZfHpGx3";
+            "file" = "cabletiers-fabric-1.21.1-0.7.1.jar";
+            "hash" = "sha512-NQZ6W1ojkGYJB8EPFGxHx2n34IYbFb13N2EHVHWqD03i/MPqq2lcGb1Ztw8trHTG0ZUf3WISyPspxOoAguJfCg==";
+        };
     in {
         "KRPOTAx5" = _KRPOTAx5;
         "K5tRIf10" = _K5tRIf10;
@@ -536,15 +556,19 @@ let
         "gq5IsVuD" = _gq5IsVuD;
         "NzcV1i9n" = _NzcV1i9n;
         "kbKU7wQJ" = _kbKU7wQJ;
+        "APBa47Kg" = _APBa47Kg;
+        "1c5zVTLL" = _1c5zVTLL;
+        "W6kRatKL" = _W6kRatKL;
+        "PZfHpGx3" = _PZfHpGx3;
         "forge-1.16.5" = _KRPOTAx5;
         "forge-1.18.2" = _jBFKtv9y;
         "forge-1.19.2" = _O2LfoYmp;
         "forge-1.20.1" = _i99hKWi2;
         "fabric-1.21" = _FYqAOUyM;
-        "fabric-1.21.1" = _kbKU7wQJ;
+        "fabric-1.21.1" = _PZfHpGx3;
         "fabric-26.1.2" = _gq5IsVuD;
         "neoforge-1.21" = _20KaWcaP;
-        "neoforge-1.21.1" = _NzcV1i9n;
+        "neoforge-1.21.1" = _W6kRatKL;
         "neoforge-26.1.2" = _ocxQq2ON;
         "pkg-1.16.5-0.545" = _KRPOTAx5;
         "pkg-1.18.2-0.547" = _K5tRIf10;
@@ -594,8 +618,8 @@ let
         "pkg-1.21.1-0.6.14" = _wSPq15O3;
         "pkg-26.1.2-1.0.2" = _l4TD93HV;
         "pkg-26.1.2-1.0.3" = _gq5IsVuD;
-        "pkg-0.0.0" = _kbKU7wQJ;
-        "default" = _kbKU7wQJ;
+        "pkg-0.0.0" = _PZfHpGx3;
+        "default" = _PZfHpGx3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cable-tiers";

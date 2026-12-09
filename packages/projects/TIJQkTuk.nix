@@ -36,6 +36,11 @@ let
             "file" = "autofishbox-26.x-1.0.6.jar";
             "hash" = "sha512-NI67KQHJ6huwAB3mdDfs62UjuJquCPdqTxNYM+sQ4dVfqObxcm5E2cPwK7OOWjKVaTGW3uluTCNRDZf+a2Sz9Q==";
         };
+        _zO8dCm6y = {
+            "id" = "zO8dCm6y";
+            "file" = "autofishbox-26.4-1.0.6.jar";
+            "hash" = "sha512-2geenWoe1+WK+O74g8GFfvdBc5Fx4VCftmBe9UPyr0/Zdr7VNHveEymIY5s4ZrXo1RZ/jRFLjHiI43uZ5fL2+A==";
+        };
     in {
         "UalP3J1U" = _UalP3J1U;
         "hVy4hWNy" = _hVy4hWNy;
@@ -44,13 +49,15 @@ let
         "L4NIBoIb" = _L4NIBoIb;
         "S23SVmio" = _S23SVmio;
         "z3P0ClaH" = _z3P0ClaH;
+        "zO8dCm6y" = _zO8dCm6y;
         "fabric-1.21.11" = _L4NIBoIb;
         "fabric-26.2" = _S23SVmio;
         "fabric-26.3" = _z3P0ClaH;
+        "fabric-26.4" = _zO8dCm6y;
         "pkg-1.0.4" = _hVy4hWNy;
         "pkg-1.0.5" = _RpZX7ue4;
-        "pkg-1.0.6" = _z3P0ClaH;
-        "default" = _z3P0ClaH;
+        "pkg-1.0.6" = _zO8dCm6y;
+        "default" = _zO8dCm6y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autofishbox";

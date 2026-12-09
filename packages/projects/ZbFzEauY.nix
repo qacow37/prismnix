@@ -1506,6 +1506,16 @@ let
             "file" = "packedup-1.1.2-forge-mc26.3.jar";
             "hash" = "sha512-ajtOxJ9DAjJY9LP9Beqf9Yk+InSZPe4fu6s1TgqkT3Py0LH0FPqRijwm+/zN17YNXAHJuby5ejyrrElY9Arqrg==";
         };
+        _UhIh1Wam = {
+            "id" = "UhIh1Wam";
+            "file" = "packedup-1.1.2-fabric-mc26.4.jar";
+            "hash" = "sha512-tAdahMkYDRheMt5gy/MdF3Fmx2T8m8rcVP5xEE0vY1t2oaB6OzYs9jr0EAL/lECMatGLIm0XFxkhrP6/nxDTxQ==";
+        };
+        _2AT6bTFf = {
+            "id" = "2AT6bTFf";
+            "file" = "packedup-1.1.2-neoforge-mc26.4.jar";
+            "hash" = "sha512-8fLUPgr1WljFy+3MGzETF11m37HssAZQnQnpGrEnpNzM7/jv45A8awzRFmpUVodFXzmeuK1tTvrnZnpeq+cOMw==";
+        };
     in {
         "3zwOsAas" = _3zwOsAas;
         "dEKm4sgO" = _dEKm4sgO;
@@ -1808,6 +1818,8 @@ let
         "2tUx5VEC" = _2tUx5VEC;
         "Hc7LDCDS" = _Hc7LDCDS;
         "H07lbaGd" = _H07lbaGd;
+        "UhIh1Wam" = _UhIh1Wam;
+        "2AT6bTFf" = _2AT6bTFf;
         "forge-1.12" = _dVVX80ah;
         "forge-1.12.1" = _dVVX80ah;
         "forge-1.12.2" = _dVVX80ah;
@@ -1888,6 +1900,7 @@ let
         "fabric-26.1.2" = _kTmSAjIl;
         "fabric-26.2" = _aREQsBLq;
         "fabric-26.3" = _6jFxTCqe;
+        "fabric-26.4" = _UhIh1Wam;
         "neoforge-1.12" = _e3PCZgOH;
         "neoforge-1.12.1" = _e3PCZgOH;
         "neoforge-1.12.2" = _e3PCZgOH;
@@ -1938,6 +1951,7 @@ let
         "neoforge-26.1.2" = _9Eg9l9GT;
         "neoforge-26.2" = _2tUx5VEC;
         "neoforge-26.3" = _Hc7LDCDS;
+        "neoforge-26.4" = _2AT6bTFf;
         "quilt-1.18" = _620zWURs;
         "quilt-1.18.1" = _620zWURs;
         "quilt-1.18.2" = _620zWURs;
@@ -1967,6 +1981,7 @@ let
         "quilt-26.1.2" = _kTmSAjIl;
         "quilt-26.2" = _aREQsBLq;
         "quilt-26.3" = _6jFxTCqe;
+        "quilt-26.4" = _UhIh1Wam;
         "pkg-1.0.26-forge-mc1.12" = _3zwOsAas;
         "pkg-1.0.26-forge-mc1.14" = _dEKm4sgO;
         "pkg-1.0.26-forge-mc1.15" = _nu6ogaKu;
@@ -2268,7 +2283,9 @@ let
         "pkg-1.1.2a-neoforge-mc26.2" = _2tUx5VEC;
         "pkg-1.1.2a-neoforge-mc26.3" = _Hc7LDCDS;
         "pkg-1.1.2-forge-mc26.3" = _H07lbaGd;
-        "default" = _H07lbaGd;
+        "pkg-1.1.2-fabric-mc26.4" = _UhIh1Wam;
+        "pkg-1.1.2-neoforge-mc26.4" = _2AT6bTFf;
+        "default" = _2AT6bTFf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packed-up-backpacks";

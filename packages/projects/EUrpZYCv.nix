@@ -71,6 +71,16 @@ let
             "file" = "villager_warship-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-JcSOCnk6x98tVbGCeK/uDL6xOji2ozCuOB/OcAeZoDaJm+Y7NgWOV7CH1gzVp0+H5XxIwaxBVWuSlJ7nX2qtLA==";
         };
+        _XYnzYpGM = {
+            "id" = "XYnzYpGM";
+            "file" = "villager_warship-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-zYIG23nMzN5OWfB0EVkTraL2fFaRyQpIQjxBBs0A7jgx0VkzYrmQ7SQTJK7iozJhu9CGEYvSvuCdhjeU80K22g==";
+        };
+        _XSL0TLmN = {
+            "id" = "XSL0TLmN";
+            "file" = "villager_warship-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-1rcWAzwZrh85RSl/alR2AOtpXjkCLK2930XGc3BX4nOBaDJePPtr0tksxS/Ox+purs7F6XJvihvBIB539Nqinw==";
+        };
     in {
         "5prZpGBR" = _5prZpGBR;
         "gRILrTpu" = _gRILrTpu;
@@ -86,6 +96,8 @@ let
         "lQvVwsVh" = _lQvVwsVh;
         "DJXrbeiL" = _DJXrbeiL;
         "CNXxfzPh" = _CNXxfzPh;
+        "XYnzYpGM" = _XYnzYpGM;
+        "XSL0TLmN" = _XSL0TLmN;
         "fabric-1.20.1" = _5prZpGBR;
         "fabric-1.21.8" = _dSzaAdGi;
         "fabric-1.21.9" = _dSzaAdGi;
@@ -96,6 +108,7 @@ let
         "fabric-26.1.2" = _9qJkPSw2;
         "fabric-26.2" = _JMQR6oHm;
         "fabric-26.3" = _DJXrbeiL;
+        "fabric-26.4" = _XYnzYpGM;
         "forge-1.20.1" = _gRILrTpu;
         "neoforge-1.21.1" = _oNM9Z8Es;
         "neoforge-1.21.4" = _JjTh9UN5;
@@ -104,9 +117,10 @@ let
         "neoforge-26.1.2" = _x2cKwMPJ;
         "neoforge-26.2" = _lQvVwsVh;
         "neoforge-26.3" = _CNXxfzPh;
-        "pkg-1.0.0" = _CNXxfzPh;
+        "neoforge-26.4" = _XSL0TLmN;
+        "pkg-1.0.0" = _XSL0TLmN;
         "pkg-1.0.1" = _dSzaAdGi;
-        "default" = _CNXxfzPh;
+        "default" = _XSL0TLmN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-warship";

@@ -706,6 +706,51 @@ let
             "file" = "simple_music_control-neoforge-1.5.7+26.3.jar";
             "hash" = "sha512-bPQp/7HqEQ30KHprbsxeultUMugSTce67hpGYOE/NpKkE87QRtA3k+uxWtJxK4rbqajhaHq19riU9TrAbhfR5w==";
         };
+        _An2k8A6T = {
+            "id" = "An2k8A6T";
+            "file" = "simple_music_control-fabric-1.5.8+1.21.1.jar";
+            "hash" = "sha512-Y3u11DvKaputPcgZxYzNORp0WCiH2l/boWnNE/iQGY7/Co6Y98+7vA5HtrvVe7w0sPFLU1NAITmqu25mJ0xNpg==";
+        };
+        _zLwJLrif = {
+            "id" = "zLwJLrif";
+            "file" = "simple_music_control-neoforge-1.5.8+1.21.1.jar";
+            "hash" = "sha512-B4CUbXqsek1GN5266B/twfnRq2ZJ3Dt03uACS0DjViXvqVSe5q/mgy5nyZGm4jcGiW2VNhAHdl4OcwFXVBwrVg==";
+        };
+        _OW5N9hcC = {
+            "id" = "OW5N9hcC";
+            "file" = "simple_music_control-fabric-1.5.8+1.21.11.jar";
+            "hash" = "sha512-UFWdfi9WsL/fcX/4Kh66EIU8/W1Hq9QhD8t62uVIzmx2xK0NcuLoBNHCiQeuOJFspo55khXKH1+CX/X+AISG5A==";
+        };
+        _WJIIdbj4 = {
+            "id" = "WJIIdbj4";
+            "file" = "simple_music_control-neoforge-1.5.8+1.21.11.jar";
+            "hash" = "sha512-ucLd39xUiS7Uahk+qZj9FZ7cRr8E3WhPxO2gccWZADjrHzGzWRoOsnkBiUFZ8D6ogxwolciJPo4KjpTLlzOreA==";
+        };
+        _QwMiEMXC = {
+            "id" = "QwMiEMXC";
+            "file" = "simple_music_control-fabric-1.5.8+26.1.2.jar";
+            "hash" = "sha512-z9/fvSsmU51DeSEPEm7Ub5raTUJd0XQcqCB/A47lyHG2M9aQ4ZWwyu4x6VlqQkoM3TMVNubZrjTAXPdponzpvA==";
+        };
+        _ytqbkfFv = {
+            "id" = "ytqbkfFv";
+            "file" = "simple_music_control-neoforge-1.5.8+26.1.2.jar";
+            "hash" = "sha512-0geVjbPTpvpmVz/Dds/hNDo03TzJN3VM11Q1JunlwRZrqwG/2qS5eEHx1w64mZJJSm2GawqXljsq2q8A6vDPWQ==";
+        };
+        _dl2fvJLJ = {
+            "id" = "dl2fvJLJ";
+            "file" = "simple_music_control-fabric-1.5.8+26.3.jar";
+            "hash" = "sha512-hB6buPmar0hd4R7Hpuu+n7mehctU6kk8zmEiGAMXBeJTALcvd6cVuOhpb4YOMrL9VSLhxnrbTpw9AmY2C+5RrA==";
+        };
+        _M4J6YzUC = {
+            "id" = "M4J6YzUC";
+            "file" = "simple_music_control-neoforge-1.5.8+26.3.jar";
+            "hash" = "sha512-H1JhqeQn/EAXYfr45GsVqF6ssX/Brj0B2XatTjjC///Je0qa6+IkV5BZlDgckr7OO7mi55Yce/VSo2IPqQ4UyQ==";
+        };
+        _E09dodi8 = {
+            "id" = "E09dodi8";
+            "file" = "simple_music_control-fabric-1.5.8+26.4.jar";
+            "hash" = "sha512-HoRLJ1VW26zzmEpBDHHyhEKrM1OVzhjpdTsdJyBeItMWXtnmZR8QcdbS7vphgEzM0nheV5tdF5w9eBLK4PywDw==";
+        };
     in {
         "qu5dyd3b" = _qu5dyd3b;
         "n6V0cbf4" = _n6V0cbf4;
@@ -848,8 +893,17 @@ let
         "Ps49OM5n" = _Ps49OM5n;
         "2ygEBTQ6" = _2ygEBTQ6;
         "FlhKZU4P" = _FlhKZU4P;
-        "fabric-1.21" = _NKGadgdE;
-        "fabric-1.21.1" = _NKGadgdE;
+        "An2k8A6T" = _An2k8A6T;
+        "zLwJLrif" = _zLwJLrif;
+        "OW5N9hcC" = _OW5N9hcC;
+        "WJIIdbj4" = _WJIIdbj4;
+        "QwMiEMXC" = _QwMiEMXC;
+        "ytqbkfFv" = _ytqbkfFv;
+        "dl2fvJLJ" = _dl2fvJLJ;
+        "M4J6YzUC" = _M4J6YzUC;
+        "E09dodi8" = _E09dodi8;
+        "fabric-1.21" = _An2k8A6T;
+        "fabric-1.21.1" = _An2k8A6T;
         "fabric-1.21.4" = _gaHyqkvo;
         "fabric-1.21.5" = _Kt8VVBwf;
         "fabric-1.21.6" = _4AWrke8m;
@@ -857,27 +911,28 @@ let
         "fabric-1.21.8" = _4AWrke8m;
         "fabric-1.21.9" = _7tjnkT8A;
         "fabric-1.21.10" = _7tjnkT8A;
-        "fabric-1.21.11" = _owrN7ccj;
-        "fabric-26.1" = _Ps49OM5n;
-        "fabric-26.1.1" = _Ps49OM5n;
-        "fabric-26.1.2" = _Ps49OM5n;
-        "fabric-26.2" = _J7eArAfH;
-        "fabric-26.3" = _J7eArAfH;
+        "fabric-1.21.11" = _OW5N9hcC;
+        "fabric-26.1" = _QwMiEMXC;
+        "fabric-26.1.1" = _QwMiEMXC;
+        "fabric-26.1.2" = _QwMiEMXC;
+        "fabric-26.2" = _dl2fvJLJ;
+        "fabric-26.3" = _dl2fvJLJ;
         "fabric-1.21.2" = _9flzf2UF;
         "fabric-1.21.3" = _9flzf2UF;
-        "neoforge-1.21" = _YA1znO9c;
-        "neoforge-1.21.1" = _YA1znO9c;
+        "fabric-26.4" = _E09dodi8;
+        "neoforge-1.21" = _zLwJLrif;
+        "neoforge-1.21.1" = _zLwJLrif;
         "neoforge-1.21.4" = _4ufLUpvt;
         "neoforge-1.21.5" = _kYvSwPYE;
         "neoforge-1.21.6" = _WXXiLOTf;
         "neoforge-1.21.7" = _WXXiLOTf;
         "neoforge-1.21.8" = _WXXiLOTf;
-        "neoforge-1.21.11" = _6bmI4RmI;
-        "neoforge-26.1" = _2ygEBTQ6;
-        "neoforge-26.1.1" = _2ygEBTQ6;
-        "neoforge-26.1.2" = _2ygEBTQ6;
-        "neoforge-26.2" = _FlhKZU4P;
-        "neoforge-26.3" = _FlhKZU4P;
+        "neoforge-1.21.11" = _WJIIdbj4;
+        "neoforge-26.1" = _ytqbkfFv;
+        "neoforge-26.1.1" = _ytqbkfFv;
+        "neoforge-26.1.2" = _ytqbkfFv;
+        "neoforge-26.2" = _M4J6YzUC;
+        "neoforge-26.3" = _M4J6YzUC;
         "neoforge-1.21.2" = _ggVG1NCu;
         "neoforge-1.21.3" = _ggVG1NCu;
         "neoforge-1.21.9" = _9PtzrQj5;
@@ -960,7 +1015,12 @@ let
         "pkg-1.5.7+1.21.5" = _kYvSwPYE;
         "pkg-1.5.7+1.21.8" = _WXXiLOTf;
         "pkg-1.5.7+26.1.2" = _2ygEBTQ6;
-        "default" = _FlhKZU4P;
+        "pkg-1.5.8+1.21.1" = _zLwJLrif;
+        "pkg-1.5.8+1.21.11" = _WJIIdbj4;
+        "pkg-1.5.8+26.1.2" = _ytqbkfFv;
+        "pkg-1.5.8+26.3" = _M4J6YzUC;
+        "pkg-1.5.8+26.4" = _E09dodi8;
+        "default" = _E09dodi8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-music-control";

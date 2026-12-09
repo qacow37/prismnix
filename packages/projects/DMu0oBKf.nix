@@ -931,6 +931,16 @@ let
             "file" = "craftingtweaks-fabric-26.3-26.3.0.2.jar";
             "hash" = "sha512-yDV1OKd/4TPjl5n+zf3+CDpF7jDK95TT7ykDNwl0j0/rkWkXKFD8JIyI3zeGVSm4aQtK61bOXiO3zadyaoi5nQ==";
         };
+        _Cbni98MM = {
+            "id" = "Cbni98MM";
+            "file" = "craftingtweaks-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-gFdXylneUyLZpg0lkIzhmEjO0pF4Zkxodmp0Q2SWAZXPClkAxAMafOMXdNcZx938i98uVPYfg9In2GjRK6AjdA==";
+        };
+        _aXeSSdN7 = {
+            "id" = "aXeSSdN7";
+            "file" = "craftingtweaks-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-O7vuBB1W1O4nSNNO0mXBkC/J86XRrSc5ypirail5GJU3GbiUmpw574w2ZFH3wuJRTN0IUCQ99gDJOlHAYFYMxA==";
+        };
     in {
         "dXRb2LFV" = _dXRb2LFV;
         "lcifm82J" = _lcifm82J;
@@ -1118,6 +1128,8 @@ let
         "jw9LDIXR" = _jw9LDIXR;
         "FVdVmytI" = _FVdVmytI;
         "Ub10ZKbE" = _Ub10ZKbE;
+        "Cbni98MM" = _Cbni98MM;
+        "aXeSSdN7" = _aXeSSdN7;
         "fabric-1.19" = _tKBYt2oi;
         "fabric-1.19.1" = _tKBYt2oi;
         "fabric-1.19.2" = _tKBYt2oi;
@@ -1148,6 +1160,7 @@ let
         "fabric-26.1.2" = _J9ZCkkOa;
         "fabric-26.2" = _U643iscv;
         "fabric-26.3" = _Ub10ZKbE;
+        "fabric-26.4" = _aXeSSdN7;
         "forge-1.19" = _c6e4xjFu;
         "forge-1.19.1" = _c6e4xjFu;
         "forge-1.19.2" = _c6e4xjFu;
@@ -1191,6 +1204,7 @@ let
         "neoforge-26.1.2" = _opEK6KOi;
         "neoforge-26.2" = _FVdVmytI;
         "neoforge-26.3" = _jw9LDIXR;
+        "neoforge-26.4" = _Cbni98MM;
         "pkg-15.0.0+fabric-1.19" = _dXRb2LFV;
         "pkg-15.0.0+forge-1.19" = _lcifm82J;
         "pkg-15.0.1+fabric-1.19" = _XXSRJlH1;
@@ -1377,7 +1391,9 @@ let
         "pkg-26.3.0.2+neoforge-26.3" = _jw9LDIXR;
         "pkg-26.2.0.4+neoforge-26.2" = _FVdVmytI;
         "pkg-26.3.0.2+fabric-26.3" = _Ub10ZKbE;
-        "default" = _Ub10ZKbE;
+        "pkg-26.4.0.1+neoforge-26.4" = _Cbni98MM;
+        "pkg-26.4.0.1+fabric-26.4" = _aXeSSdN7;
+        "default" = _aXeSSdN7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crafting-tweaks";

@@ -96,6 +96,11 @@ let
             "file" = "fadeless-2.0.9-26.3.jar";
             "hash" = "sha512-lE5LxUbJxV5K+QT4KYpH3B5RrLhvbbErbB3+W6UayTPpxpscyrgzUCKnhgehodsOK7mYLue7ikP+jwEdVG9bGA==";
         };
+        _DtOJ3pPu = {
+            "id" = "DtOJ3pPu";
+            "file" = "fadeless-2.1.0-26.4.jar";
+            "hash" = "sha512-yPuXSMfRrbAmoAVywas0XaI1V/KdmbVvXXkEUtlagcijpzbJ26liv1kM9u/hbBsQIiVU5jUT0d2b/1X78Ap59w==";
+        };
     in {
         "5UcMqjxg" = _5UcMqjxg;
         "j53ChsnW" = _j53ChsnW;
@@ -116,6 +121,7 @@ let
         "AuK4B1qm" = _AuK4B1qm;
         "GfYzYdx8" = _GfYzYdx8;
         "5cIfIuXg" = _5cIfIuXg;
+        "DtOJ3pPu" = _DtOJ3pPu;
         "fabric-1.20-pre1" = _5UcMqjxg;
         "fabric-1.20" = _j53ChsnW;
         "fabric-1.20.1" = _j53ChsnW;
@@ -193,6 +199,7 @@ let
         "fabric-26.1.2" = _AuK4B1qm;
         "fabric-26.2" = _GfYzYdx8;
         "fabric-26.3" = _5cIfIuXg;
+        "fabric-26.4" = _DtOJ3pPu;
         "quilt-1.20" = _j53ChsnW;
         "quilt-1.20.1" = _j53ChsnW;
         "quilt-1.20.2" = _j53ChsnW;
@@ -285,7 +292,8 @@ let
         "pkg-2.0.8-26.1" = _AuK4B1qm;
         "pkg-2.0.8-26.2" = _GfYzYdx8;
         "pkg-2.0.9-26.3" = _5cIfIuXg;
-        "default" = _5cIfIuXg;
+        "pkg-2.1.0-26.4" = _DtOJ3pPu;
+        "default" = _DtOJ3pPu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fadeless";

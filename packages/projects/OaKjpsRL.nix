@@ -36,6 +36,11 @@ let
             "file" = "mobtowers-1.0.6.jar";
             "hash" = "sha512-agbeMfXEF5fKUYgnUNuWB39qXEe50xtEprGso75WbRGnfa5zc5yRCYMxJKDsu3sENy2tY2i/6hUflL/d3D6q9A==";
         };
+        _ww12TggC = {
+            "id" = "ww12TggC";
+            "file" = "mobtowers-1.0.7.jar";
+            "hash" = "sha512-jQNydiJ9qpBwQwB34hoCGVsp58sKQhGzgCqYU4Y90K+48mjfsXAYsIbITWjLLreKEHAA5Kxgki2Nlt0L4DsijA==";
+        };
     in {
         "vTAwECqz" = _vTAwECqz;
         "QcuJYniD" = _QcuJYniD;
@@ -44,7 +49,8 @@ let
         "z6kjabYk" = _z6kjabYk;
         "f0Qwe41a" = _f0Qwe41a;
         "am6GlYLW" = _am6GlYLW;
-        "neoforge-1.21.1" = _am6GlYLW;
+        "ww12TggC" = _ww12TggC;
+        "neoforge-1.21.1" = _ww12TggC;
         "pkg-1.0.0" = _vTAwECqz;
         "pkg-1.0.1" = _QcuJYniD;
         "pkg-1.0.2" = _m6YxomN5;
@@ -52,7 +58,8 @@ let
         "pkg-1.0.4" = _z6kjabYk;
         "pkg-1.0.5" = _f0Qwe41a;
         "pkg-1.0.6" = _am6GlYLW;
-        "default" = _am6GlYLW;
+        "pkg-1.0.7" = _ww12TggC;
+        "default" = _ww12TggC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spawn-spires";

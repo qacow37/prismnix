@@ -361,6 +361,11 @@ let
             "file" = "ait-1.3.1-release-mc.1.20.1.jar";
             "hash" = "sha512-yYEDaiipml+cUj7V1CHaghKdowEHD6r3XGP09AmSsKTbFNu8pJhLB3zU/wmtUmep5kRhSqNPgpa7Wpf1ah6DFw==";
         };
+        _uxrT0m3B = {
+            "id" = "uxrT0m3B";
+            "file" = "ait-1.3.2-release+mc.1.20.1.jar";
+            "hash" = "sha512-Wu5MeuwGh+ILFIu42Z713fUW9OjeSIrnEyCNSmPfZ3Rq80HM7E9EQciMf5+Q03JoYU8hu5cCkcQiCEG8WQpBcQ==";
+        };
     in {
         "Q4kxa77f" = _Q4kxa77f;
         "1T6VW5TB" = _1T6VW5TB;
@@ -434,8 +439,9 @@ let
         "iqoMsymS" = _iqoMsymS;
         "1rYDbNpb" = _1rYDbNpb;
         "nBxrKAMQ" = _nBxrKAMQ;
+        "uxrT0m3B" = _uxrT0m3B;
         "forge-1.16.5" = _mO1D3gVh;
-        "fabric-1.20.1" = _nBxrKAMQ;
+        "fabric-1.20.1" = _uxrT0m3B;
         "quilt-1.20.1" = _BZsFt7sC;
         "pkg-1.0.0" = _Q4kxa77f;
         "pkg-1.0.1" = _1T6VW5TB;
@@ -509,7 +515,8 @@ let
         "pkg-1.2.12-release+mc.1.20.1" = _iqoMsymS;
         "pkg-1.3.0-release+mc.1.20.1" = _1rYDbNpb;
         "pkg-1.3.1-release+mc.1.20.1" = _nBxrKAMQ;
-        "default" = _nBxrKAMQ;
+        "pkg-1.3.2-release+mc.1.20.1" = _uxrT0m3B;
+        "default" = _uxrT0m3B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ait";
