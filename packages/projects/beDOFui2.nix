@@ -51,6 +51,11 @@ let
             "file" = "respectmytrims-1.4.0+mc26.3.jar";
             "hash" = "sha512-K7I2+ttwdlv4lX29BpbXcCvEFw+b3fP2L0vf/AxPg8YNtfWDgAjhKWljLn2cxEoX654oGltacTtjiethNRly/g==";
         };
+        _edFjsoAT = {
+            "id" = "edFjsoAT";
+            "file" = "respectmytrims-1.5.0+mc26.4.jar";
+            "hash" = "sha512-3WRdDtxhzHAq2V0P6MdAxZcHvG0KwSnGt2+A6qIhodCiTQK39AsKrXiZP0ZxwVF0P/XGxNqBsPMl0hfL09bUnQ==";
+        };
     in {
         "jRBd51oo" = _jRBd51oo;
         "mnl0O1DP" = _mnl0O1DP;
@@ -62,6 +67,7 @@ let
         "YpLYq62r" = _YpLYq62r;
         "zJAzkYJz" = _zJAzkYJz;
         "N5gIgcHp" = _N5gIgcHp;
+        "edFjsoAT" = _edFjsoAT;
         "fabric-1.21.5" = _1mGTlkZN;
         "fabric-25w15a" = _jRBd51oo;
         "fabric-25w17a" = _jRBd51oo;
@@ -119,6 +125,7 @@ let
         "fabric-26.1.2" = _YpLYq62r;
         "fabric-26.2" = _zJAzkYJz;
         "fabric-26.3" = _N5gIgcHp;
+        "fabric-26.4" = _edFjsoAT;
         "quilt-1.21.5" = _1mGTlkZN;
         "quilt-1.21.6-pre1" = _1mGTlkZN;
         "quilt-1.21.6-pre2" = _1mGTlkZN;
@@ -158,6 +165,7 @@ let
         "quilt-26.1.2" = _YpLYq62r;
         "quilt-26.2" = _zJAzkYJz;
         "quilt-26.3" = _N5gIgcHp;
+        "quilt-26.4" = _edFjsoAT;
         "pkg-1.0.0+mc1.21.5" = _jRBd51oo;
         "pkg-1.0.0+mc1.21" = _mnl0O1DP;
         "pkg-1.0.0+mc1.21.2" = _fcHtK8TH;
@@ -168,7 +176,8 @@ let
         "pkg-1.2.0+mc26.1" = _YpLYq62r;
         "pkg-1.3.0+mc26.2" = _zJAzkYJz;
         "pkg-1.4.0+mc26.3" = _N5gIgcHp;
-        "default" = _N5gIgcHp;
+        "pkg-1.5.0+mc26.4" = _edFjsoAT;
+        "default" = _edFjsoAT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "respect-my-trims";

@@ -356,6 +356,16 @@ let
             "file" = "torchtoss-neoforge-5.4.1+1.21.1.jar";
             "hash" = "sha512-4o5zIlEZn6Yz+gPN9OUaMiZix0u6tMhEnrbJ3Qgw375nXPe8wkH9ItdiNl2ETZJCCM2nmygvISZHK1q1g0dZZA==";
         };
+        _OQG0Z019 = {
+            "id" = "OQG0Z019";
+            "file" = "torchtoss-fabric-5.5.0+26.4.jar";
+            "hash" = "sha512-0QzUyVcxcHmR2+xVB85lr9IpZrrR8zaihIyBY8xNKZ9lL5kkQ4jcExrINHA9Fqz66KICBuCXyC392X2pWIgr4A==";
+        };
+        _J1aQ7lQX = {
+            "id" = "J1aQ7lQX";
+            "file" = "torchtoss-neoforge-5.5.0+26.4.jar";
+            "hash" = "sha512-tBNPSd448dzg0kPmDupclRmAqjUcEQBF2xlLDEUHU4BtcpNj8TOwaFjXjCjAoBa90/9MphvfxYvuCdXk3Y5ZCg==";
+        };
     in {
         "bxLx1bnv" = _bxLx1bnv;
         "YVIg5jON" = _YVIg5jON;
@@ -428,6 +438,8 @@ let
         "WltjlFWF" = _WltjlFWF;
         "v4bkcwom" = _v4bkcwom;
         "FbpUmIuj" = _FbpUmIuj;
+        "OQG0Z019" = _OQG0Z019;
+        "J1aQ7lQX" = _J1aQ7lQX;
         "neoforge-1.21.4" = _gaQi8j7n;
         "neoforge-1.21.1" = _FbpUmIuj;
         "neoforge-1.21.5" = _mvTJ8L9U;
@@ -441,6 +453,7 @@ let
         "neoforge-26.1.2" = _sqh8zlVv;
         "neoforge-26.2" = _1JcS2PFI;
         "neoforge-26.3" = _RbErSJHJ;
+        "neoforge-26.4" = _J1aQ7lQX;
         "fabric-1.21.4" = _A8zHLpUz;
         "fabric-1.21.1" = _ecVw9nIS;
         "fabric-1.21.5" = _Z9iznIe4;
@@ -454,6 +467,7 @@ let
         "fabric-26.1.2" = _FqJXkYxn;
         "fabric-26.2" = _C720b3sP;
         "fabric-26.3" = _vjPuqVHC;
+        "fabric-26.4" = _OQG0Z019;
         "forge-1.21.10" = _B3Z81YS3;
         "forge-26.1" = _UL4Ed9hg;
         "forge-26.1.1" = _XHbTeiNN;
@@ -490,7 +504,8 @@ let
         "pkg-5.3.0+26.3" = _97FTL2Kk;
         "pkg-5.4.0+1.21.1" = _v4bkcwom;
         "pkg-5.4.1+1.21.1" = _FbpUmIuj;
-        "default" = _FbpUmIuj;
+        "pkg-5.5.0+26.4" = _J1aQ7lQX;
+        "default" = _J1aQ7lQX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "torch-toss";

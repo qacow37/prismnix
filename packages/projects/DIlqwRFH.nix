@@ -326,6 +326,11 @@ let
             "file" = "fpsdisplay-5.2.0+26.3.jar";
             "hash" = "sha512-ucYPaZ7VDsZ11nJ1GgNSGbbBts/ETxMvVBn4zg3NIfJOaRaLDYDEWgVIlCS2cnFG1tL9OJ3heYAsSETcgCc2Xg==";
         };
+        _CJ8s2aEv = {
+            "id" = "CJ8s2aEv";
+            "file" = "fpsdisplay-5.3.0+26.4.jar";
+            "hash" = "sha512-qXY/LMQ96xkVPn0muEMT0h8ItoOiUnWppF3nuK6UsNMupMrsC5a6Q4A4fslk2l+DU/vV664cyiQ+N/JBRdol9g==";
+        };
     in {
         "dtSasq5X" = _dtSasq5X;
         "MDNWP49x" = _MDNWP49x;
@@ -392,6 +397,7 @@ let
         "BBCANlij" = _BBCANlij;
         "inkvL2AV" = _inkvL2AV;
         "M3oOhDc2" = _M3oOhDc2;
+        "CJ8s2aEv" = _CJ8s2aEv;
         "fabric-1.16.3" = _pUCx8Lq0;
         "fabric-1.16.4" = _pUCx8Lq0;
         "fabric-1.16.5" = _pUCx8Lq0;
@@ -440,6 +446,7 @@ let
         "fabric-26.1.2" = _BBCANlij;
         "fabric-26.2" = _inkvL2AV;
         "fabric-26.3" = _M3oOhDc2;
+        "fabric-26.4" = _CJ8s2aEv;
         "quilt-1.20.2" = _lOhHV7i1;
         "quilt-1.20.3" = _6lwzxSI3;
         "quilt-1.20.4" = _6lwzxSI3;
@@ -522,7 +529,8 @@ let
         "pkg-5.0.1+26.1.1" = _BBCANlij;
         "pkg-5.1.0+26.2" = _inkvL2AV;
         "pkg-5.2.0+26.3" = _M3oOhDc2;
-        "default" = _M3oOhDc2;
+        "pkg-5.3.0+26.4" = _CJ8s2aEv;
+        "default" = _CJ8s2aEv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fpsdisplay";

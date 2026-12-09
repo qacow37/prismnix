@@ -371,6 +371,11 @@ let
             "file" = "stackplus-26.3-3.1.3.jar";
             "hash" = "sha512-caSyVSMpltLhE//1IUwXQUyRB95kwNV1Ik87C94vqTH33mn4i8fFcDRYHeK1a2xoTSbFyeATt5CvB6RP4cDZLg==";
         };
+        _uVfDPnGt = {
+            "id" = "uVfDPnGt";
+            "file" = "stackplus-26.4-3.1.3.jar";
+            "hash" = "sha512-UQoaB0XMOb/rB3xotwn/sockN4vgUbrvuRcckpxNy9EdNabqHNGnYfAtQjWo3wkCfZv0x3jPtwBfBc9vKBx/Og==";
+        };
     in {
         "CJbhiSfH" = _CJbhiSfH;
         "mGUmpj0Z" = _mGUmpj0Z;
@@ -446,6 +451,7 @@ let
         "6hlyc9J4" = _6hlyc9J4;
         "br8JGAcx" = _br8JGAcx;
         "sRA9fYoF" = _sRA9fYoF;
+        "uVfDPnGt" = _uVfDPnGt;
         "fabric-1.21.9" = _bgEYvcob;
         "fabric-1.21.10" = _FMQqCuhL;
         "fabric-1.21" = _qxE16ZbL;
@@ -464,6 +470,7 @@ let
         "fabric-26.2" = _6hlyc9J4;
         "fabric-26.3-snapshot-2" = _xlMng7LC;
         "fabric-26.3" = _sRA9fYoF;
+        "fabric-26.4" = _uVfDPnGt;
         "neoforge-1.21.9" = _Iu7xJdNT;
         "neoforge-1.21.10" = _Iu7xJdNT;
         "neoforge-1.21" = _Iu7xJdNT;
@@ -485,8 +492,8 @@ let
         "pkg-3.1.0" = _XOKE2O21;
         "pkg-3.1.1" = _xlMng7LC;
         "pkg-3.1.2" = _br8JGAcx;
-        "pkg-3.1.3" = _sRA9fYoF;
-        "default" = _sRA9fYoF;
+        "pkg-3.1.3" = _uVfDPnGt;
+        "default" = _uVfDPnGt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stackplus";

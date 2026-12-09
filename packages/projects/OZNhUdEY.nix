@@ -446,6 +446,11 @@ let
             "file" = "wood plus-5.0.0.jar";
             "hash" = "sha512-iTD1yOKNFXvOmOO92ma0IIktWZeX5+1hpcug81PZLnp67Pwf3P1Pf/oSuvCqO1Cpxr+GbqtNOIjUSGuHciY1Cg==";
         };
+        _YUOBpCEH = {
+            "id" = "YUOBpCEH";
+            "file" = "wood plus-5.0.0.jar";
+            "hash" = "sha512-iTD1yOKNFXvOmOO92ma0IIktWZeX5+1hpcug81PZLnp67Pwf3P1Pf/oSuvCqO1Cpxr+GbqtNOIjUSGuHciY1Cg==";
+        };
     in {
         "l9BIVuqt" = _l9BIVuqt;
         "RsTNzbwf" = _RsTNzbwf;
@@ -536,6 +541,7 @@ let
         "JRVPcdtb" = _JRVPcdtb;
         "PlPnuDWP" = _PlPnuDWP;
         "wWIstDKh" = _wWIstDKh;
+        "YUOBpCEH" = _YUOBpCEH;
         "fabric-1.21.1" = _boAuOCFP;
         "fabric-1.21.4" = _f2xOpFue;
         "fabric-25w02a" = _f2xOpFue;
@@ -619,14 +625,17 @@ let
         "fabric-26.4-snapshot-10" = _ZA4eNlEP;
         "fabric-26.4-pre-1" = _PlPnuDWP;
         "fabric-26.4-pre-3" = _wWIstDKh;
+        "fabric-26.4" = _YUOBpCEH;
         "forge-26.2" = _JRVPcdtb;
         "forge-26.4-pre-1" = _PlPnuDWP;
         "forge-26.4-snapshot-8" = _PlPnuDWP;
         "forge-26.4-pre-3" = _wWIstDKh;
+        "forge-26.4" = _YUOBpCEH;
         "neoforge-26.2" = _JRVPcdtb;
         "neoforge-26.4-pre-1" = _PlPnuDWP;
         "neoforge-26.4-snapshot-8" = _PlPnuDWP;
         "neoforge-26.4-pre-3" = _wWIstDKh;
+        "neoforge-26.4" = _YUOBpCEH;
         "pkg-1.0.0" = _O0DxUlnH;
         "pkg-2.0.1" = _RsTNzbwf;
         "pkg-1.0.2" = _tCjboiAv;
@@ -670,7 +679,8 @@ let
         "pkg-4.1.0-26.2" = _JRVPcdtb;
         "pkg-5.0.0-26.4-pre1" = _PlPnuDWP;
         "pkg-5.0.0-26.4-pre3" = _wWIstDKh;
-        "default" = _wWIstDKh;
+        "pkg-5.0.0-26.4" = _YUOBpCEH;
+        "default" = _YUOBpCEH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wood-plus";

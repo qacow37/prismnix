@@ -391,6 +391,16 @@ let
             "file" = "nerb-1.20.4-0.4.0.1-NEOFORGE.jar";
             "hash" = "sha512-FWRoR2h0mF7u5K6WWlpN8kFoWJp3YTn23qtwUkTONw6+oaIT60aos+IbbAcgAkdQNrCP1HraUKd0VEeu/sLQYA==";
         };
+        _ZdaiS3rt = {
+            "id" = "ZdaiS3rt";
+            "file" = "nerb-fabric-0.6.2.1+1.21.1.jar";
+            "hash" = "sha512-MPPhbmcOyZXWRBpUNL5LgNk5Z5Lydgc9H8MQpHTr51FMW/EkfbBS+IYAcDIWYvQgrpBcC/6b4bhdiHOiKmXAyw==";
+        };
+        _xYoXxIVs = {
+            "id" = "xYoXxIVs";
+            "file" = "nerb-neoforge-0.6.2.1+1.21.1.jar";
+            "hash" = "sha512-08ub0RkNV8objYMZA6tD7Hak6pzhLtx2LeWoTqKNMm4Rw7m8e7xHBVTsDswFG2EsdkxzaO6r0L7c10aje9RcJg==";
+        };
     in {
         "TXL5AFHt" = _TXL5AFHt;
         "hRhjlsGv" = _hRhjlsGv;
@@ -470,6 +480,8 @@ let
         "A6jAf4dO" = _A6jAf4dO;
         "JxnUIrYz" = _JxnUIrYz;
         "OrjthXly" = _OrjthXly;
+        "ZdaiS3rt" = _ZdaiS3rt;
+        "xYoXxIVs" = _xYoXxIVs;
         "fabric-1.20" = _TXL5AFHt;
         "fabric-1.20.1" = _hiLb6QFe;
         "fabric-1.19.4" = _21LpGT5f;
@@ -481,7 +493,7 @@ let
         "fabric-1.20.5" = _JzGdvM04;
         "fabric-1.20.6" = _JzGdvM04;
         "fabric-1.21" = _IdupyNOK;
-        "fabric-1.21.1" = _A6jAf4dO;
+        "fabric-1.21.1" = _ZdaiS3rt;
         "fabric-1.21.4" = _1rSQSJ1K;
         "fabric-1.21.11" = _ZlZP9B29;
         "fabric-26.1.2" = _PFZnozRg;
@@ -515,7 +527,7 @@ let
         "neoforge-1.20.5" = _cO4l4yHB;
         "neoforge-1.20.6" = _cO4l4yHB;
         "neoforge-1.21" = _8SBaRv1t;
-        "neoforge-1.21.1" = _JxnUIrYz;
+        "neoforge-1.21.1" = _xYoXxIVs;
         "neoforge-1.20.1" = _xXV9YBzF;
         "neoforge-1.21.4" = _koNvGgjW;
         "neoforge-1.21.11" = _P6lzZbe2;
@@ -548,7 +560,8 @@ let
         "pkg-0.6.2+1.21.4" = _koNvGgjW;
         "pkg-0.6.2+1.21.1" = _JxnUIrYz;
         "pkg-0.4.0.1" = _OrjthXly;
-        "default" = _OrjthXly;
+        "pkg-0.6.2.1+1.21.1" = _xYoXxIVs;
+        "default" = _xYoXxIVs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "notenoughrecipebook";

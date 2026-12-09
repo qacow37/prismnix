@@ -41,6 +41,11 @@ let
             "file" = "1.18 Panorama.zip";
             "hash" = "sha512-VicJppSchLJcfIe9Z2JOInzFxCHHzt4ATPoZ0S9wKbRgYqDsaHYryI29qlFVjKrArKoq9aTVTmrSVliehVuAyQ==";
         };
+        _PUj2wtWU = {
+            "id" = "PUj2wtWU";
+            "file" = "1.18 Panorama.zip";
+            "hash" = "sha512-FLHJVxznNJnmsZ8DzzDbc4oaX1Db7zxyFlKojSOTZMSA1XVcGgauCK/cEQnBtP1lyo3cHYyrV9QG0zjXt+2VFA==";
+        };
     in {
         "muDTwoea" = _muDTwoea;
         "My2eZaXv" = _My2eZaXv;
@@ -50,6 +55,7 @@ let
         "4ABP414p" = _4ABP414p;
         "2pC8ABRJ" = _2pC8ABRJ;
         "UTn7na1A" = _UTn7na1A;
+        "PUj2wtWU" = _PUj2wtWU;
         "minecraft-1.20" = _muDTwoea;
         "minecraft-1.20.1" = _muDTwoea;
         "minecraft-1.20.2" = _EudSlQto;
@@ -66,21 +72,23 @@ let
         "minecraft-1.21.6" = _EudSlQto;
         "minecraft-1.21.7" = _EudSlQto;
         "minecraft-1.21.8" = _EudSlQto;
-        "minecraft-1.21.9" = _UTn7na1A;
-        "minecraft-1.21.10" = _UTn7na1A;
-        "minecraft-1.21.11" = _UTn7na1A;
-        "minecraft-26.1" = _UTn7na1A;
-        "minecraft-26.1.1" = _UTn7na1A;
-        "minecraft-26.1.2" = _UTn7na1A;
-        "minecraft-26.2" = _UTn7na1A;
-        "minecraft-26.3" = _UTn7na1A;
+        "minecraft-1.21.9" = _PUj2wtWU;
+        "minecraft-1.21.10" = _PUj2wtWU;
+        "minecraft-1.21.11" = _PUj2wtWU;
+        "minecraft-26.1" = _PUj2wtWU;
+        "minecraft-26.1.1" = _PUj2wtWU;
+        "minecraft-26.1.2" = _PUj2wtWU;
+        "minecraft-26.2" = _PUj2wtWU;
+        "minecraft-26.3" = _PUj2wtWU;
+        "minecraft-26.4" = _PUj2wtWU;
         "pkg-1.0.0" = _uXblN1vU;
         "pkg-1.1.0" = _EudSlQto;
         "pkg-1.2.0" = _ApJOEftH;
         "pkg-1.3.0" = _4ABP414p;
         "pkg-1.4.0" = _2pC8ABRJ;
         "pkg-1.7.0" = _UTn7na1A;
-        "default" = _UTn7na1A;
+        "pkg-1.8.0" = _PUj2wtWU;
+        "default" = _PUj2wtWU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "1.18-panorama";

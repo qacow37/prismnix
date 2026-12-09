@@ -631,6 +631,11 @@ let
             "file" = "smooth_diorite-1.0.1-mc26.3.zip";
             "hash" = "sha512-+DXlxWkxkrlb5otjDkZOLF9nYCoO3l7CP2aurLLNxHcGLUnDx3KnN9tS7nxMrj4nnGM8E7Qt/SBxhXYIIiXJRQ==";
         };
+        _fdtOPjUe = {
+            "id" = "fdtOPjUe";
+            "file" = "smooth_diorite-1.0.1-mc26.4.zip";
+            "hash" = "sha512-Fx2La8rDhKZ9nw7MAFZ+QDwsqU85d5Xmi4Y3byIRcWoQJsNiZVZ27uWMtjQCTPfpmMw2Hn66m8uRNwsStAg1sA==";
+        };
     in {
         "eEyJBt0J" = _eEyJBt0J;
         "Vl45tDKY" = _Vl45tDKY;
@@ -758,6 +763,7 @@ let
         "8LORzAac" = _8LORzAac;
         "j8MWTVXb" = _j8MWTVXb;
         "v3ZDgOTz" = _v3ZDgOTz;
+        "fdtOPjUe" = _fdtOPjUe;
         "minecraft-1.8.9" = _c24A1RKF;
         "minecraft-1.9" = _FoUeQpsa;
         "minecraft-1.9.1" = _wles3Ggf;
@@ -824,9 +830,10 @@ let
         "minecraft-26.1.1" = _8LORzAac;
         "minecraft-26.1.2" = _j8MWTVXb;
         "minecraft-26.3" = _v3ZDgOTz;
+        "minecraft-26.4" = _fdtOPjUe;
         "pkg-1.0.0" = _iy7OWXMn;
-        "pkg-1.0.1" = _v3ZDgOTz;
-        "default" = _v3ZDgOTz;
+        "pkg-1.0.1" = _fdtOPjUe;
+        "default" = _fdtOPjUe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-collective-smooth-diorite";

@@ -56,6 +56,11 @@ let
             "file" = "Custom Elytra DP (v1.3) [26.3].zip";
             "hash" = "sha512-+71VScMYG2CKWDHsGmCM3D3LQspgiJSWoPMQTEkH0ZQH+rmCgZA6ZMCNFktj7ci4J32mfRPmTm5wLQ8b7c0c9g==";
         };
+        _sMIKinhc = {
+            "id" = "sMIKinhc";
+            "file" = "Custom Elytra DP (v1.3) [26.3 - 26.4].zip";
+            "hash" = "sha512-BsazgrIYetOAPa3dASx2/KeYMzmwXSdelKrhXbjqypISSDSJvXd9ITh3MpZZCJGpJ0PWo7tgYDGfn1ZAwJlS+Q==";
+        };
     in {
         "Yl05OEnN" = _Yl05OEnN;
         "4QolOqwD" = _4QolOqwD;
@@ -68,6 +73,7 @@ let
         "P2C8Z0Fj" = _P2C8Z0Fj;
         "QJZnK47d" = _QJZnK47d;
         "2fESzsSN" = _2fESzsSN;
+        "sMIKinhc" = _sMIKinhc;
         "datapack-1.21.5" = _Yl05OEnN;
         "datapack-1.21.6" = _Yl05OEnN;
         "datapack-1.21.7" = _Yl05OEnN;
@@ -79,7 +85,8 @@ let
         "datapack-26.1.1" = _QJZnK47d;
         "datapack-26.1.2" = _QJZnK47d;
         "datapack-26.2" = _QJZnK47d;
-        "datapack-26.3" = _2fESzsSN;
+        "datapack-26.3" = _sMIKinhc;
+        "datapack-26.4" = _sMIKinhc;
         "fabric-1.21.9" = _uDqxAokG;
         "fabric-1.21.10" = _uDqxAokG;
         "fabric-1.21.11" = _uDqxAokG;
@@ -97,8 +104,8 @@ let
         "pkg-1.1" = _c0bIhTNu;
         "pkg-1.1+mod" = _uDqxAokG;
         "pkg-1.2" = _P2C8Z0Fj;
-        "pkg-1.3" = _2fESzsSN;
-        "default" = _2fESzsSN;
+        "pkg-1.3" = _sMIKinhc;
+        "default" = _sMIKinhc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-elytra-dp";

@@ -376,6 +376,21 @@ let
             "file" = "sequoia-1.16.1.jar";
             "hash" = "sha512-+CaNvg14+qu+lnVKFsM5bNnvVYpNiZWx2SkBGKACBv6x1X5+x/Ohi01W9TqLDG33zH8i+1gb8waQJN24bTJeiA==";
         };
+        _p8PoRxNe = {
+            "id" = "p8PoRxNe";
+            "file" = "sequoia-1.17.0.jar";
+            "hash" = "sha512-MC82ReGxdthXc/smJu9uDd09e0bevORCvE2MM5Tjx6L969DDVdvoHjfgZGMLR2N9ECTvrgfswl1NS4KU0QsVaA==";
+        };
+        _CuGP4ImN = {
+            "id" = "CuGP4ImN";
+            "file" = "sequoia-1.17.1.jar";
+            "hash" = "sha512-OrbZWRgr0pO07pQJhLJ5WEScCwAXNZ3gMSgT5rp+ijNAB1eBRMo3FZYXL7lq4PR7TdkfOeAHQF44ERKXobXjsQ==";
+        };
+        _oi3pLQv6 = {
+            "id" = "oi3pLQv6";
+            "file" = "sequoia-1.17.2.jar";
+            "hash" = "sha512-2UGwKdhyysYFtAh9Z6to1X9MN8XoMfWAm5useGWkmp72qZpfYx9REaiiNTUm8C3OjhcSIRELwqz0rVv/F1tnUg==";
+        };
     in {
         "piwEClYd" = _piwEClYd;
         "hdxNBgjC" = _hdxNBgjC;
@@ -452,7 +467,10 @@ let
         "kv2G5Slk" = _kv2G5Slk;
         "aNQpq0GH" = _aNQpq0GH;
         "tshNJmsp" = _tshNJmsp;
-        "fabric-1.21.11" = _tshNJmsp;
+        "p8PoRxNe" = _p8PoRxNe;
+        "CuGP4ImN" = _CuGP4ImN;
+        "oi3pLQv6" = _oi3pLQv6;
+        "fabric-1.21.11" = _oi3pLQv6;
         "pkg-0.1.0" = _piwEClYd;
         "pkg-0.6.0" = _hdxNBgjC;
         "pkg-0.6.1" = _AlnnsjSF;
@@ -528,7 +546,10 @@ let
         "pkg-1.15.0" = _kv2G5Slk;
         "pkg-1.16.0" = _aNQpq0GH;
         "pkg-1.16.1" = _tshNJmsp;
-        "default" = _tshNJmsp;
+        "pkg-1.17.0" = _p8PoRxNe;
+        "pkg-1.17.1" = _CuGP4ImN;
+        "pkg-1.17.2" = _oi3pLQv6;
+        "default" = _oi3pLQv6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sequoia";

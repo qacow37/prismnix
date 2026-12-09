@@ -206,6 +206,11 @@ let
             "file" = "zombieimprovements-fabric-1.2.3+26.1.2.jar";
             "hash" = "sha512-IQOyLNhtyUSllnIqG9ggYSWFdGoSBUtZy5qO+2ZQa+TAwMYhpZ2e1felPPFjcPinauX+vj1avGLPSxK0dt162g==";
         };
+        _43XommwF = {
+            "id" = "43XommwF";
+            "file" = "zombieimprovements-fabric-1.2.4+26.4.jar";
+            "hash" = "sha512-dZ1WLbxlI19XItaeO7/uQxxkEXd6i2nhS86BscUEqvN6A0g/Y3cplV3cbxZIS3mfIzjKu7fDupOVXaevFfFjjA==";
+        };
     in {
         "y6psA4wC" = _y6psA4wC;
         "9bzc9nWX" = _9bzc9nWX;
@@ -248,6 +253,7 @@ let
         "I0XuFD3z" = _I0XuFD3z;
         "qBmFBVKH" = _qBmFBVKH;
         "jFD6vptb" = _jFD6vptb;
+        "43XommwF" = _43XommwF;
         "fabric-1.21.1" = _bMQRFfGZ;
         "fabric-1.21.8" = _Zcpt7LWv;
         "fabric-1.21.10" = _n5EJxb0m;
@@ -258,6 +264,7 @@ let
         "fabric-26.2" = _qBmFBVKH;
         "fabric-26.3" = _I0XuFD3z;
         "fabric-1.21" = _bMQRFfGZ;
+        "fabric-26.4" = _43XommwF;
         "neoforge-1.21.10" = _QQSega9e;
         "neoforge-1.21.1" = _EklyZCQ1;
         "neoforge-1.21.11" = _qhFWfoPr;
@@ -304,7 +311,8 @@ let
         "pkg-1.2.3+26.3" = _I0XuFD3z;
         "pkg-1.2.3+26.2" = _qBmFBVKH;
         "pkg-1.2.3+1.21.1" = _bMQRFfGZ;
-        "default" = _jFD6vptb;
+        "pkg-1.2.4+26.4" = _43XommwF;
+        "default" = _43XommwF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombieimprovements";

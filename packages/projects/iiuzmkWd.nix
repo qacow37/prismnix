@@ -336,6 +336,16 @@ let
             "file" = "pottery-1.0.2-forge-mc26.3.jar";
             "hash" = "sha512-jctndd20JcBAS4RPyh1K68UIQJXwZS5oqjjHOH70KscJXbcM0fCDaLB6U1FTTKOLKzbr6gU/Hv9s+kLBsf6aYA==";
         };
+        _LEn5gnOY = {
+            "id" = "LEn5gnOY";
+            "file" = "pottery-1.0.2-fabric-mc26.4.jar";
+            "hash" = "sha512-QIMp70HNKBM9V0pFO1Qfy87DonLQ3oy19BbihDI9KBn8Jmx3Ou/veQIL8d9oyEA+9mZhzyfdPq65NVbbVru2xg==";
+        };
+        _fRjPodCL = {
+            "id" = "fRjPodCL";
+            "file" = "pottery-1.0.2-neoforge-mc26.4.jar";
+            "hash" = "sha512-jG5+NbtGVTssyYqZ0vju9ADYemYOBNXvP8f8DHEp0XrB9FPR3O/AArLTHDoo6uvIslLxgw5KFwYH/AsSqvZtsw==";
+        };
     in {
         "hYwQAoBd" = _hYwQAoBd;
         "pLDPGldO" = _pLDPGldO;
@@ -404,6 +414,8 @@ let
         "TK85x7kZ" = _TK85x7kZ;
         "pFuvknhn" = _pFuvknhn;
         "RabwCBd5" = _RabwCBd5;
+        "LEn5gnOY" = _LEn5gnOY;
+        "fRjPodCL" = _fRjPodCL;
         "forge-1.20" = _guaJVvzq;
         "forge-1.20.1" = _guaJVvzq;
         "forge-1.20.2" = _H2mssgvi;
@@ -451,6 +463,7 @@ let
         "neoforge-26.1.2" = _C7p7shd3;
         "neoforge-26.2" = _uKHZL8jW;
         "neoforge-26.3" = _pFuvknhn;
+        "neoforge-26.4" = _fRjPodCL;
         "fabric-1.20" = _MyUzxueM;
         "fabric-1.20.1" = _MyUzxueM;
         "fabric-1.20.2" = _dNeQer1V;
@@ -475,6 +488,7 @@ let
         "fabric-26.1.2" = _EwjG0ZSt;
         "fabric-26.2" = _ZVChA4Qq;
         "fabric-26.3" = _TK85x7kZ;
+        "fabric-26.4" = _LEn5gnOY;
         "quilt-1.20" = _MyUzxueM;
         "quilt-1.20.1" = _MyUzxueM;
         "quilt-1.20.2" = _dNeQer1V;
@@ -499,6 +513,7 @@ let
         "quilt-26.1.2" = _EwjG0ZSt;
         "quilt-26.2" = _ZVChA4Qq;
         "quilt-26.3" = _TK85x7kZ;
+        "quilt-26.4" = _LEn5gnOY;
         "pkg-1.0.0-forge-mc1.20.1" = _hYwQAoBd;
         "pkg-1.0.0-forge-mc1.20.2" = _pLDPGldO;
         "pkg-1.0.0-forge-mc1.20.4" = _mkaEAjbF;
@@ -566,7 +581,9 @@ let
         "pkg-1.0.2-fabric-mc26.3" = _TK85x7kZ;
         "pkg-1.0.2-neoforge-mc26.3" = _pFuvknhn;
         "pkg-1.0.2-forge-mc26.3" = _RabwCBd5;
-        "default" = _RabwCBd5;
+        "pkg-1.0.2-fabric-mc26.4" = _LEn5gnOY;
+        "pkg-1.0.2-neoforge-mc26.4" = _fRjPodCL;
+        "default" = _fRjPodCL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pottery";

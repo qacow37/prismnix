@@ -246,6 +246,11 @@ let
             "file" = "danlib-3.0.0.jar";
             "hash" = "sha512-UNCvMI9hnLzqu5SAXkt/IFZyX9D5HTnKFodBGRJj2vQWLqo7FyIPxfazHDMpyVfgNCgr8Ok705mQMDibLX8fKA==";
         };
+        _fVnrLjsr = {
+            "id" = "fVnrLjsr";
+            "file" = "danlib-3.0.0.jar";
+            "hash" = "sha512-+Nd/+upemBN/S0XBSkc6sG6L8js+n/z21DlNaeITd3p8HITxunadmz2YkwLhI/1C5WxN3c53qafmp1OBSyCCGw==";
+        };
     in {
         "uBzNPAfJ" = _uBzNPAfJ;
         "HRqrwV9M" = _HRqrwV9M;
@@ -296,6 +301,7 @@ let
         "LKvzjznW" = _LKvzjznW;
         "7bSkwbQu" = _7bSkwbQu;
         "mfTvSRxb" = _mfTvSRxb;
+        "fVnrLjsr" = _fVnrLjsr;
         "fabric-25w32a" = _uBzNPAfJ;
         "fabric-25w34b" = _HRqrwV9M;
         "fabric-25w35a" = _tZx1zAF3;
@@ -362,6 +368,9 @@ let
         "fabric-26.4-snapshot-8" = _LKvzjznW;
         "fabric-26.4-snapshot-10" = _7bSkwbQu;
         "fabric-26.4-pre-1" = _mfTvSRxb;
+        "fabric-26.4" = _fVnrLjsr;
+        "forge-26.4" = _fVnrLjsr;
+        "neoforge-26.4" = _fVnrLjsr;
         "pkg-1.0.3" = _uBzNPAfJ;
         "pkg-1.0.0" = _UyEMroHP;
         "pkg-1.0.4" = _h7enN31P;
@@ -397,7 +406,8 @@ let
         "pkg-3.0.0-26.4-snapshot8" = _LKvzjznW;
         "pkg-3.0.0-26.4-snapshot10" = _7bSkwbQu;
         "pkg-3.0.0-26.4-pre1" = _mfTvSRxb;
-        "default" = _mfTvSRxb;
+        "pkg-3.0.0-26.4" = _fVnrLjsr;
+        "default" = _fVnrLjsr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "danlib";

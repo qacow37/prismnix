@@ -621,6 +621,11 @@ let
             "file" = "elytra_gray-1.0.1-mc26.3.zip";
             "hash" = "sha512-b6uVSo2Hruq6bt1tRpvbvhVkI2Fa9zQjZZlaPgZcwJ/fCrs9TYWrgz5I/qMgTaUnYRODZR5X5dP1xAPeDVbCRg==";
         };
+        _qtaZrY8H = {
+            "id" = "qtaZrY8H";
+            "file" = "elytra_gray-1.0.1-mc26.4.zip";
+            "hash" = "sha512-VTpPcDmTxwQFmXVmLIpIoS0u9b91lWd6EmK0eINamWHt9s3/RIRnmxEyGW+lI6+w+12ORmNmka9YNwOXh3wUSA==";
+        };
     in {
         "UqZs88kf" = _UqZs88kf;
         "MekfPJYA" = _MekfPJYA;
@@ -746,6 +751,7 @@ let
         "w8rvTFRL" = _w8rvTFRL;
         "xcAZGKZ6" = _xcAZGKZ6;
         "TwvxtpVl" = _TwvxtpVl;
+        "qtaZrY8H" = _qtaZrY8H;
         "minecraft-1.9" = _DHgc2amk;
         "minecraft-1.9.1" = _YDK0FIq0;
         "minecraft-1.9.2" = _KQmubkU1;
@@ -811,9 +817,10 @@ let
         "minecraft-26.1.1" = _w8rvTFRL;
         "minecraft-26.1.2" = _xcAZGKZ6;
         "minecraft-26.3" = _TwvxtpVl;
+        "minecraft-26.4" = _qtaZrY8H;
         "pkg-1.0.0" = _UlM82c7L;
-        "pkg-1.0.1" = _TwvxtpVl;
-        "default" = _TwvxtpVl;
+        "pkg-1.0.1" = _qtaZrY8H;
+        "default" = _qtaZrY8H;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-collective-gray-elytra";

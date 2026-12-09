@@ -91,6 +91,16 @@ let
             "file" = "betterdoors-neoforge-1.0.7.jar";
             "hash" = "sha512-W67gSk1DwP752aZHFa7EaOaKu/vC/zJ+VAeE41NEKfH1NZ3ZIUFQi2qbRT5MjhV+p6l39gKVHYd21WRykU/zxA==";
         };
+        _3L0FYrW6 = {
+            "id" = "3L0FYrW6";
+            "file" = "betterdoors-1.0.7-fabric.jar";
+            "hash" = "sha512-7gmEIngtv8S9N2GyBx3a3Yx6pfcgoUa2h1Q2Ky8UScy0o80TLzaoBQKuCyA289QorDwmb3NhkrcP8uPnhjReuQ==";
+        };
+        _8EQV72Io = {
+            "id" = "8EQV72Io";
+            "file" = "betterdoors-1.0.7-neoforge.jar";
+            "hash" = "sha512-l7Kt28Q/MwPoLR8yUAA7BCX1LpOsuZUlif+fjf4r+urS3tJTzBHh6cy15lMDVrwMK4mZH60aVE/iQRxO8gia5A==";
+        };
     in {
         "FJatRGU0" = _FJatRGU0;
         "pblnUClU" = _pblnUClU;
@@ -110,6 +120,8 @@ let
         "F9o25ieL" = _F9o25ieL;
         "Ls33rOkN" = _Ls33rOkN;
         "2LfbhFGa" = _2LfbhFGa;
+        "3L0FYrW6" = _3L0FYrW6;
+        "8EQV72Io" = _8EQV72Io;
         "fabric-1.21" = _rrwoRf8o;
         "fabric-1.21.1" = _rrwoRf8o;
         "fabric-1.21.2" = _rrwoRf8o;
@@ -127,6 +139,7 @@ let
         "fabric-26.1.2" = _38DmmV7k;
         "fabric-26.2" = _25KpouHN;
         "fabric-26.3" = _Ls33rOkN;
+        "fabric-26.4" = _3L0FYrW6;
         "quilt-1.21" = _rrwoRf8o;
         "quilt-1.21.1" = _rrwoRf8o;
         "quilt-1.21.2" = _rrwoRf8o;
@@ -144,11 +157,13 @@ let
         "quilt-26.1.2" = _mJbdbNaf;
         "quilt-26.2" = _25KpouHN;
         "quilt-26.3" = _Ls33rOkN;
+        "quilt-26.4" = _3L0FYrW6;
         "neoforge-26.1" = _cJYPTlgc;
         "neoforge-26.1.1" = _cJYPTlgc;
         "neoforge-26.1.2" = _cJYPTlgc;
         "neoforge-26.2" = _F9o25ieL;
         "neoforge-26.3" = _2LfbhFGa;
+        "neoforge-26.4" = _8EQV72Io;
         "pkg-1.0.0" = _FJatRGU0;
         "pkg-1.0.1" = _pblnUClU;
         "pkg-1.0.2" = _rrwoRf8o;
@@ -156,8 +171,8 @@ let
         "pkg-1.0.4" = _tNdZxM7u;
         "pkg-1.0.5" = _38DmmV7k;
         "pkg-1.0.6" = _aTfbalEa;
-        "pkg-1.0.7" = _2LfbhFGa;
-        "default" = _2LfbhFGa;
+        "pkg-1.0.7" = _8EQV72Io;
+        "default" = _8EQV72Io;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterdoors";

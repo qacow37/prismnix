@@ -571,6 +571,16 @@ let
             "file" = "key_language_pack.zip";
             "hash" = "sha512-N4PO9i0JegjFEuruyMEpShXhGmvvLVEDi6aYGcEP4Y66TUbi6af1o2lEj3rQX0YVGTcg1XKJQPlbnF020nsKMg==";
         };
+        _dGBkXFQn = {
+            "id" = "dGBkXFQn";
+            "file" = "key_language_pack.zip";
+            "hash" = "sha512-hqiHXvchvP1oIdk2YHd5jZuWuNIukL7T3dCvC/mRGwoQR+JnroUQ0L6pshaXv9Zc2EXpAkmFyu1l48V8skqE6Q==";
+        };
+        _dzVXX44d = {
+            "id" = "dzVXX44d";
+            "file" = "key_language_pack.zip";
+            "hash" = "sha512-87LhAt51NPdAtmWeaUxDL2TSFl7IrD1f5NrujzLUP3f4RNh6HElEHJZfyHSsiheh3rQIiZkyW4DhWbY6vR7Fqg==";
+        };
     in {
         "XzJb4InQ" = _XzJb4InQ;
         "cFYVmTXZ" = _cFYVmTXZ;
@@ -686,27 +696,29 @@ let
         "sSAe1Mxj" = _sSAe1Mxj;
         "Mh66YgcQ" = _Mh66YgcQ;
         "EzKPQknT" = _EzKPQknT;
-        "minecraft-1.19.3" = _EzKPQknT;
-        "minecraft-1.19.4" = _EzKPQknT;
-        "minecraft-1.20" = _EzKPQknT;
-        "minecraft-1.20.1" = _EzKPQknT;
-        "minecraft-1.20.2" = _EzKPQknT;
-        "minecraft-1.20.3" = _EzKPQknT;
-        "minecraft-1.20.4" = _EzKPQknT;
-        "minecraft-1.20.5" = _EzKPQknT;
-        "minecraft-1.20.6" = _EzKPQknT;
-        "minecraft-1.21" = _EzKPQknT;
-        "minecraft-1.21.1" = _EzKPQknT;
-        "minecraft-1.21.2" = _EzKPQknT;
-        "minecraft-1.21.3" = _EzKPQknT;
-        "minecraft-1.21.4" = _EzKPQknT;
-        "minecraft-1.21.5" = _EzKPQknT;
-        "minecraft-1.21.6" = _EzKPQknT;
-        "minecraft-1.21.7" = _EzKPQknT;
-        "minecraft-1.21.8" = _EzKPQknT;
-        "minecraft-1.21.9" = _EzKPQknT;
-        "minecraft-1.21.10" = _EzKPQknT;
-        "minecraft-1.21.11" = _EzKPQknT;
+        "dGBkXFQn" = _dGBkXFQn;
+        "dzVXX44d" = _dzVXX44d;
+        "minecraft-1.19.3" = _dzVXX44d;
+        "minecraft-1.19.4" = _dzVXX44d;
+        "minecraft-1.20" = _dzVXX44d;
+        "minecraft-1.20.1" = _dzVXX44d;
+        "minecraft-1.20.2" = _dzVXX44d;
+        "minecraft-1.20.3" = _dzVXX44d;
+        "minecraft-1.20.4" = _dzVXX44d;
+        "minecraft-1.20.5" = _dzVXX44d;
+        "minecraft-1.20.6" = _dzVXX44d;
+        "minecraft-1.21" = _dzVXX44d;
+        "minecraft-1.21.1" = _dzVXX44d;
+        "minecraft-1.21.2" = _dzVXX44d;
+        "minecraft-1.21.3" = _dzVXX44d;
+        "minecraft-1.21.4" = _dzVXX44d;
+        "minecraft-1.21.5" = _dzVXX44d;
+        "minecraft-1.21.6" = _dzVXX44d;
+        "minecraft-1.21.7" = _dzVXX44d;
+        "minecraft-1.21.8" = _dzVXX44d;
+        "minecraft-1.21.9" = _dzVXX44d;
+        "minecraft-1.21.10" = _dzVXX44d;
+        "minecraft-1.21.11" = _dzVXX44d;
         "minecraft-26.1-snapshot-1" = _LOcENWVj;
         "pkg-1.20.6" = _XzJb4InQ;
         "pkg-1.21" = _cFYVmTXZ;
@@ -821,7 +833,9 @@ let
         "pkg-26.4-pre-2" = _sSAe1Mxj;
         "pkg-26.4-pre-3" = _Mh66YgcQ;
         "pkg-26.4-rc-1" = _EzKPQknT;
-        "default" = _EzKPQknT;
+        "pkg-26.4-rc-2" = _dGBkXFQn;
+        "pkg-26.4" = _dzVXX44d;
+        "default" = _dzVXX44d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "key-language-pack";

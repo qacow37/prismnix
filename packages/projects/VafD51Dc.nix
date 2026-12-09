@@ -1951,6 +1951,16 @@ let
             "file" = "UsefulFoodReborn-1.5.5-26.3-Forge.jar";
             "hash" = "sha512-Ac/wrV2G4Y0yJnrTJALD2F4bwHZT/Wl5vZYAd74XFgDBqxkcY6cRSoPDq1d4T/YyXliV0bN6ujU0WNk+Rcj3nA==";
         };
+        _xzr6Yn8Z = {
+            "id" = "xzr6Yn8Z";
+            "file" = "UsefulFoodReborn-1.5.5-26.4-Fabric.jar";
+            "hash" = "sha512-S3iNlJDU2XRFH9VcEwPQEDEtaM8gN12VbQKe55Z357JK9KRstgLl30U0svNr2F3V7q8Di01mACU226mw0XkJsg==";
+        };
+        _SzpJxGQD = {
+            "id" = "SzpJxGQD";
+            "file" = "UsefulFoodReborn-1.5.5-26.4-Neoforge.jar";
+            "hash" = "sha512-B/HAg/dxK+MtuWLJjyneAPidFlob5jmDDfqlE2ugwwfT3fBDkIYnvDkqqgNHUHumoTyn89bdu3qochtA93CCaA==";
+        };
     in {
         "uxCp0vIk" = _uxCp0vIk;
         "5JpRik7G" = _5JpRik7G;
@@ -2342,6 +2352,8 @@ let
         "TRMOlowf" = _TRMOlowf;
         "ZCkg1ZcN" = _ZCkg1ZcN;
         "iQFwCTtN" = _iQFwCTtN;
+        "xzr6Yn8Z" = _xzr6Yn8Z;
+        "SzpJxGQD" = _SzpJxGQD;
         "fabric-1.19.2" = _ZSWLYS9r;
         "fabric-1.20" = _W3fCZ0RB;
         "fabric-1.20.1" = _BXIB1erh;
@@ -2370,6 +2382,7 @@ let
         "fabric-26.1.2" = _zan4QTtC;
         "fabric-26.2" = _KCM2vBuw;
         "fabric-26.3" = _p8B76Qye;
+        "fabric-26.4" = _xzr6Yn8Z;
         "forge-1.19.2" = _tuQFWsQi;
         "forge-1.20" = _afnahih1;
         "forge-1.20.1" = _o7TGMTMk;
@@ -2413,6 +2426,7 @@ let
         "neoforge-26.1.2" = _u51rvgky;
         "neoforge-26.2" = _zikhkjiy;
         "neoforge-26.3" = _ZCkg1ZcN;
+        "neoforge-26.4" = _SzpJxGQD;
         "pkg-1.0.0-1.19.2-Fabric" = _uxCp0vIk;
         "pkg-1.0.0-1.20.1-Fabric" = _5JpRik7G;
         "pkg-1.0.0-1.19.2-Forge" = _IFmmJY8o;
@@ -2802,7 +2816,9 @@ let
         "pkg-1.5.4-26.3-Forge" = _TRMOlowf;
         "pkg-1.5.5-26.3-Neoforge" = _ZCkg1ZcN;
         "pkg-1.5.5-26.3-Forge" = _iQFwCTtN;
-        "default" = _iQFwCTtN;
+        "pkg-1.5.5-26.4-Fabric" = _xzr6Yn8Z;
+        "pkg-1.5.5-26.4-Neoforge" = _SzpJxGQD;
+        "default" = _SzpJxGQD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "usefulfood-reborn";

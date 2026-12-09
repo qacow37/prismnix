@@ -121,6 +121,26 @@ let
             "file" = "lasers-fakemon-pack-1.7.jar";
             "hash" = "sha512-9M9ZY31HuUY4K7w5UTHsmLXlLj/Yb7GW9P6in51bzMQ/YyY/FNvlCqz3LGRlCSd+HRDFKUOXY5YNg/wGeZegng==";
         };
+        _4J0yk8OR = {
+            "id" = "4J0yk8OR";
+            "file" = "v1.7.1 Laser's Fakemon Pack.zip";
+            "hash" = "sha512-GcsavtAuDL2eVB8vBSfrxAPuSPNFOIgAHWf2P3CFtuhYbLsEpvWv94PMcqjuYabN9ej7h7MnIgXVOYbusX+oLw==";
+        };
+        _7525EC0i = {
+            "id" = "7525EC0i";
+            "file" = "lasers-fakemon-pack-1.7.1.jar";
+            "hash" = "sha512-3tJk0fC609A9HKIwdmC083ohOElLwUC353UyK19LA3OFuyKfbr+VkNIe+yoL41l87mWbpc1zHtoVHECZ1ATV+w==";
+        };
+        _Updk4qWa = {
+            "id" = "Updk4qWa";
+            "file" = "v1.7.2 Laser-s-Fakemon-Pack.zip";
+            "hash" = "sha512-NzjGhoN1LANCN5pFr/4ftxEcCFehQRyqHy/52rLW4zU+XXlSXNlabLKRMmCnL1a1ENdQJzIk2wSZfphR5GMz/Q==";
+        };
+        _DOxlQtzH = {
+            "id" = "DOxlQtzH";
+            "file" = "lasers-fakemon-pack-1.7.2.jar";
+            "hash" = "sha512-0Q9LdOPSXgoQ6DBJui1lX/r3Kk9p8qha2GBdkw2FWTVrtzwEzb5gUoj2kw1cRx66XtlVNnh0oFcH+2nXQjTBOw==";
+        };
     in {
         "lmrQhjhj" = _lmrQhjhj;
         "P6brVz7y" = _P6brVz7y;
@@ -146,10 +166,14 @@ let
         "4uiMdNnG" = _4uiMdNnG;
         "TUopJRDj" = _TUopJRDj;
         "lr4qld8U" = _lr4qld8U;
-        "datapack-1.21.1" = _TUopJRDj;
-        "fabric-1.21.1" = _lr4qld8U;
-        "neoforge-1.21.1" = _lr4qld8U;
-        "minecraft-1.21.1" = _TUopJRDj;
+        "4J0yk8OR" = _4J0yk8OR;
+        "7525EC0i" = _7525EC0i;
+        "Updk4qWa" = _Updk4qWa;
+        "DOxlQtzH" = _DOxlQtzH;
+        "datapack-1.21.1" = _Updk4qWa;
+        "fabric-1.21.1" = _DOxlQtzH;
+        "neoforge-1.21.1" = _DOxlQtzH;
+        "minecraft-1.21.1" = _Updk4qWa;
         "pkg-1.0" = _lmrQhjhj;
         "pkg-1.1" = _P6brVz7y;
         "pkg-1.2" = _Wwe7tiME;
@@ -173,7 +197,11 @@ let
         "pkg-1.6.2+mod" = _4uiMdNnG;
         "pkg-1.7" = _TUopJRDj;
         "pkg-1.7+mod" = _lr4qld8U;
-        "default" = _lr4qld8U;
+        "pkg-1.7.1" = _4J0yk8OR;
+        "pkg-1.7.1+mod" = _7525EC0i;
+        "pkg-1.7.2" = _Updk4qWa;
+        "pkg-1.7.2+mod" = _DOxlQtzH;
+        "default" = _DOxlQtzH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lasers-fakemon-pack";

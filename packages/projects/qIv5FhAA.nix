@@ -826,6 +826,26 @@ let
             "file" = "horseman-fabric-26.3-1.7.8.jar";
             "hash" = "sha512-iz+VkCs0HvDoPR8i2iGb3LwtHEx3FLB9dUCvpAwHIkId12BI9IN+1/mKFLwOEemrnOEkxywAAHU+v37X79imRg==";
         };
+        _W9TbRbO8 = {
+            "id" = "W9TbRbO8";
+            "file" = "horseman-neoforge-26.3-1.7.9.jar";
+            "hash" = "sha512-by9ZUxt02a8jh1uA5iKPXcJL2PjWJQpTO+A6J+VY7xj8Evcje/a7M+decRmDwMU7uz45qWoQ+sBTMFmhmgQ9MQ==";
+        };
+        _myS2jNCv = {
+            "id" = "myS2jNCv";
+            "file" = "horseman-fabric-26.3-1.7.9.jar";
+            "hash" = "sha512-adVx/xtjJttjh/qOG7BVzKAR34/GD0OA8JhUUsuqOSvEDNrDsL2LbEJXZa3U5OZpFii5caBk13vaLSsyv5Rd/Q==";
+        };
+        _DIRZhymX = {
+            "id" = "DIRZhymX";
+            "file" = "horseman-neoforge-1.21.1-1.5.15.jar";
+            "hash" = "sha512-5BlWorDw5vHM1geFAnmcEfq2lFRv6jrOSiqN+hMD48qJ9wAxzPvJm9YFU4mjfOT/n1l8RsPnlBO0vnIT3s/EOg==";
+        };
+        _vv5vgX7h = {
+            "id" = "vv5vgX7h";
+            "file" = "horseman-fabric-1.21.1-1.5.15.jar";
+            "hash" = "sha512-9T4Wr+NatXFtiqa2SDff4ndfgg9o32nAuIzqVyFfxy0t6SMZYdkoMXgT4W0t89eMBqrKqBG8Mlkx3GM1q715wQ==";
+        };
     in {
         "W7aMJMJZ" = _W7aMJMJZ;
         "MWtieiOv" = _MWtieiOv;
@@ -992,8 +1012,12 @@ let
         "SlHZrGhU" = _SlHZrGhU;
         "RmaL2UW1" = _RmaL2UW1;
         "BF7JN61u" = _BF7JN61u;
+        "W9TbRbO8" = _W9TbRbO8;
+        "myS2jNCv" = _myS2jNCv;
+        "DIRZhymX" = _DIRZhymX;
+        "vv5vgX7h" = _vv5vgX7h;
         "fabric-1.20.1" = _AEkcPbHr;
-        "fabric-1.21.1" = _SlHZrGhU;
+        "fabric-1.21.1" = _vv5vgX7h;
         "fabric-1.21.4" = _GE7JAWUj;
         "fabric-1.21.5" = _t0XUC9mj;
         "fabric-1.21.8" = _Dgz8KJlM;
@@ -1003,11 +1027,11 @@ let
         "fabric-26.1.1" = _EU30CmDt;
         "fabric-26.1.2" = _EU30CmDt;
         "fabric-26.2" = _j99qGE0O;
-        "fabric-26.3" = _BF7JN61u;
+        "fabric-26.3" = _myS2jNCv;
         "quilt-1.20.1" = _AEkcPbHr;
         "forge-1.20.1" = _1MPXijp8;
         "neoforge-1.20.1" = _VjXoTsWW;
-        "neoforge-1.21.1" = _egIKRE5K;
+        "neoforge-1.21.1" = _DIRZhymX;
         "neoforge-1.21.4" = _PvNAplNU;
         "neoforge-1.21.5" = _1opUkqEy;
         "neoforge-1.21.8" = _fUjQPlXV;
@@ -1017,7 +1041,7 @@ let
         "neoforge-26.1.1" = _tPHvVV59;
         "neoforge-26.1.2" = _tPHvVV59;
         "neoforge-26.2" = _zh56dlvL;
-        "neoforge-26.3" = _RmaL2UW1;
+        "neoforge-26.3" = _W9TbRbO8;
         "pkg-1.0.0" = _MWtieiOv;
         "pkg-1.0.1" = _R5t28RTe;
         "pkg-1.0.2" = _IMy7fhCV;
@@ -1080,7 +1104,9 @@ let
         "pkg-1.7.7" = _DHXpySl3;
         "pkg-1.5.14" = _SlHZrGhU;
         "pkg-1.7.8" = _BF7JN61u;
-        "default" = _BF7JN61u;
+        "pkg-1.7.9" = _myS2jNCv;
+        "pkg-1.5.15" = _vv5vgX7h;
+        "default" = _vv5vgX7h;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "horseman";

@@ -416,6 +416,16 @@ let
             "file" = "Veinmine-fabric-26.4-pre-3-1.5.0-alpha.5.jar";
             "hash" = "sha512-UYYCnK/gMVImHKYiykwLQxTPYF+fIbxTiaKeCrzfXYElka7j/6tl1R2mOlU+ipGShh5svNPxmyIZ/v8oFWOgHA==";
         };
+        _x0uemlIZ = {
+            "id" = "x0uemlIZ";
+            "file" = "Veinmine-fabric-26.4-rc-2-1.5.0-beta.1.jar";
+            "hash" = "sha512-wMP6B/06JDvJCtoM/h8+755JlYAOO0EcE72g9UYeqpaLsfX1tZrzkfUW3e1frr8Pw41Ldq9E+q/76intjtd4Ew==";
+        };
+        _WcaqSMH8 = {
+            "id" = "WcaqSMH8";
+            "file" = "Veinmine-26.4-1.5.0-universal.jar";
+            "hash" = "sha512-CktYOhU9FjS4zFPBIdhZv6Ih8mxef1VnJN2n1lKrRiyHRzT6r/rX5Ix9SZqpu2bX1OInD/Bbxs3VOBAv15wllg==";
+        };
     in {
         "2tvryleG" = _2tvryleG;
         "xz192nbO" = _xz192nbO;
@@ -500,6 +510,8 @@ let
         "9m7oRarn" = _9m7oRarn;
         "1nBOBbDF" = _1nBOBbDF;
         "OOaeTBKR" = _OOaeTBKR;
+        "x0uemlIZ" = _x0uemlIZ;
+        "WcaqSMH8" = _WcaqSMH8;
         "fabric-1.21.4" = _mzEL5YZ0;
         "fabric-1.21.5" = _kVLh0GKg;
         "fabric-1.21.6" = _gGW7eTCp;
@@ -527,6 +539,8 @@ let
         "fabric-26.3" = _1nBOBbDF;
         "fabric-26.4-pre-1" = _Ijbxb8aA;
         "fabric-26.4-pre-3" = _OOaeTBKR;
+        "fabric-26.4-rc-2" = _x0uemlIZ;
+        "fabric-26.4" = _WcaqSMH8;
         "neoforge-26.1-snapshot-2" = _9EvBfX23;
         "neoforge-26.1-snapshot-6" = _s1R2jVEw;
         "neoforge-26.1-snapshot-11" = _7NnzbCZs;
@@ -537,6 +551,7 @@ let
         "neoforge-26.1.2" = _uryInxGb;
         "neoforge-26.2" = _9m7oRarn;
         "neoforge-26.3" = _1nBOBbDF;
+        "neoforge-26.4" = _WcaqSMH8;
         "pkg-1.0.2" = _2tvryleG;
         "pkg-1.0.3" = _xz192nbO;
         "pkg-1.1.0-beta" = _TVjQlM6W;
@@ -588,7 +603,9 @@ let
         "pkg-1.4.1.2" = _9m7oRarn;
         "pkg-1.4.2.2" = _1nBOBbDF;
         "pkg-1.5.0-alpha.5" = _OOaeTBKR;
-        "default" = _OOaeTBKR;
+        "pkg-1.5.0-beta.1" = _x0uemlIZ;
+        "pkg-1.5.0" = _WcaqSMH8;
+        "default" = _WcaqSMH8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "veinmine";

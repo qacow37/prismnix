@@ -76,6 +76,11 @@ let
             "file" = "crosshair-health-indicator-v1.3.0-26.1-3.jar";
             "hash" = "sha512-eckU9AXPCE+oIxrjIF4WFHtCACPC0agVYsxVeU6GCtpDN4CQ0T8tLPUFMe4QnG1kjFxGKhDkk27L2QvKAss0QA==";
         };
+        _opvewiD9 = {
+            "id" = "opvewiD9";
+            "file" = "crosshair-health-indicator-v1.3.0-26.4.jar";
+            "hash" = "sha512-hQ5Owm0lXvpirH6hEZREroMjmyIMdOuaNlNcp0HedOB5XvEDJG9XO1dIQ1DObiTt7MPnPjxhke5RN9H2nVhG/Q==";
+        };
     in {
         "YINQXWll" = _YINQXWll;
         "Li86Mjpc" = _Li86Mjpc;
@@ -92,6 +97,7 @@ let
         "C6ZCZImJ" = _C6ZCZImJ;
         "aUsMuxEP" = _aUsMuxEP;
         "jeCHMlC3" = _jeCHMlC3;
+        "opvewiD9" = _opvewiD9;
         "fabric-1.21.6" = _C6ZCZImJ;
         "fabric-1.21.7" = _C6ZCZImJ;
         "fabric-1.21.8" = _C6ZCZImJ;
@@ -103,6 +109,7 @@ let
         "fabric-26.1.2" = _jeCHMlC3;
         "fabric-26.2" = _jeCHMlC3;
         "fabric-26.3" = _jeCHMlC3;
+        "fabric-26.4" = _opvewiD9;
         "pkg-1.0.0-1.21.6-10" = _YINQXWll;
         "pkg-1.0.0-1.21.11" = _Li86Mjpc;
         "pkg-1.0.0-26.1" = _8NlkA46t;
@@ -118,7 +125,8 @@ let
         "pkg-1.3.0-1.21.6-10" = _C6ZCZImJ;
         "pkg-1.3.0-1.21.11" = _aUsMuxEP;
         "pkg-1.3.0-26.1-3" = _jeCHMlC3;
-        "default" = _jeCHMlC3;
+        "pkg-1.3.0-26.4" = _opvewiD9;
+        "default" = _opvewiD9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crosshair-health-indicator";

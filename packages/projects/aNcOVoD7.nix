@@ -331,6 +331,11 @@ let
             "file" = "SPBR-23.zip";
             "hash" = "sha512-Azs/Yfgp0NzD2mojv+HkgzAoGZ8/uS7p1LX0ZdmYK4evIUJRTry34764L1AhkWjbx79jIImbVJmpfzza1x0OTw==";
         };
+        _uTBXuDvf = {
+            "id" = "uTBXuDvf";
+            "file" = "SPBR-23.zip";
+            "hash" = "sha512-TbqvjZKaWuQzWkFZ2D0KIf/SN+889Frrp+ejA0+5sqwtlPRODmiYAdQLpP+sQPjv4aiEHeyW8/Rq6qS3lzDAEw==";
+        };
     in {
         "VFqNaHL0" = _VFqNaHL0;
         "yVAv0l39" = _yVAv0l39;
@@ -398,6 +403,7 @@ let
         "jKHgQ9JN" = _jKHgQ9JN;
         "btgV0mwV" = _btgV0mwV;
         "q2sm7ZtE" = _q2sm7ZtE;
+        "uTBXuDvf" = _uTBXuDvf;
         "minecraft-1.14" = _jtNbhldU;
         "minecraft-1.14.1" = _jtNbhldU;
         "minecraft-1.14.2" = _jtNbhldU;
@@ -438,15 +444,15 @@ let
         "minecraft-1.21.6" = _btgV0mwV;
         "minecraft-1.21.7" = _btgV0mwV;
         "minecraft-1.21.8" = _btgV0mwV;
-        "minecraft-1.21.9" = _q2sm7ZtE;
-        "minecraft-1.21.10" = _q2sm7ZtE;
-        "minecraft-1.21.11" = _q2sm7ZtE;
-        "minecraft-26.1" = _q2sm7ZtE;
-        "minecraft-26.1.1" = _q2sm7ZtE;
-        "minecraft-26.1.2" = _q2sm7ZtE;
-        "minecraft-26.2" = _q2sm7ZtE;
+        "minecraft-1.21.9" = _uTBXuDvf;
+        "minecraft-1.21.10" = _uTBXuDvf;
+        "minecraft-1.21.11" = _uTBXuDvf;
+        "minecraft-26.1" = _uTBXuDvf;
+        "minecraft-26.1.1" = _uTBXuDvf;
+        "minecraft-26.1.2" = _uTBXuDvf;
+        "minecraft-26.2" = _uTBXuDvf;
         "minecraft-24w46a" = _btgV0mwV;
-        "minecraft-26.3" = _q2sm7ZtE;
+        "minecraft-26.3" = _uTBXuDvf;
         "minecraft-22w42a" = _btgV0mwV;
         "minecraft-22w43a" = _btgV0mwV;
         "minecraft-22w44a" = _btgV0mwV;
@@ -496,6 +502,7 @@ let
         "minecraft-1.21.2-pre2" = _btgV0mwV;
         "minecraft-24w44a" = _btgV0mwV;
         "minecraft-24w45a" = _btgV0mwV;
+        "minecraft-26.4" = _uTBXuDvf;
         "pkg-14" = _VFqNaHL0;
         "pkg-14.1" = _yVAv0l39;
         "pkg-14.2" = _tDt4J5Ew;
@@ -561,8 +568,8 @@ let
         "pkg-Legacy.261030" = _nrXIQFze;
         "pkg-22.6" = _jKHgQ9JN;
         "pkg-Legacy.261207" = _btgV0mwV;
-        "pkg-23" = _q2sm7ZtE;
-        "default" = _q2sm7ZtE;
+        "pkg-23" = _uTBXuDvf;
+        "default" = _uTBXuDvf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spbr";

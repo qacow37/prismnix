@@ -216,6 +216,21 @@ let
             "file" = "neoecoprototype1201-1.1.3.jar";
             "hash" = "sha512-4O5D42veg+PvTGIN52NGgSmRClqnMKo5M1jUOEtE0/D2lSSVNBGDMIQNqPA3pIYjwr4nfZ5BBj96MBtMpJtf9w==";
         };
+        _ctAcVwIQ = {
+            "id" = "ctAcVwIQ";
+            "file" = "neoecoprototype-1.5.3.jar";
+            "hash" = "sha512-EL8OrTNNRnYUft36kHWG2DSdAHXx7neJum9U3fGh/WotoTHfXy0zhK8Ti023VQHibwRtgoZeAU8qgc1yHUyMgw==";
+        };
+        _meQna09C = {
+            "id" = "meQna09C";
+            "file" = "neoecoprototype-1.5.4.jar";
+            "hash" = "sha512-m86om2OIGYaG1k/Ih1SWb+eu/N3waRdDmVSqoaYPP9ffWaKOlIgmnHz9ja67iOo0d1yUnBdJirb81Mtv2If69Q==";
+        };
+        _iInsoDxT = {
+            "id" = "iInsoDxT";
+            "file" = "neoecoprototype-1.5.5.jar";
+            "hash" = "sha512-XMmqqzZ/jAUR3/Ejp4QAHGTYjGfRRohsMUqJVuhNycP19LfbcUg23IXF5jLjxib+s7U+m4FgSypv4RTGmL/+cw==";
+        };
     in {
         "dSpygLmq" = _dSpygLmq;
         "X63UWrBa" = _X63UWrBa;
@@ -260,7 +275,10 @@ let
         "fFDykS6k" = _fFDykS6k;
         "xZsuJqnU" = _xZsuJqnU;
         "V8Qxe4t9" = _V8Qxe4t9;
-        "neoforge-1.21.1" = _xZsuJqnU;
+        "ctAcVwIQ" = _ctAcVwIQ;
+        "meQna09C" = _meQna09C;
+        "iInsoDxT" = _iInsoDxT;
+        "neoforge-1.21.1" = _iInsoDxT;
         "forge-1.20.1" = _V8Qxe4t9;
         "pkg-1.1.0" = _mmIDLugD;
         "pkg-1.1.1" = _UCIGHbBc;
@@ -303,7 +321,10 @@ let
         "pkg-1.5.1" = _fFDykS6k;
         "pkg-1.5.2" = _xZsuJqnU;
         "pkg-1.1.3" = _V8Qxe4t9;
-        "default" = _V8Qxe4t9;
+        "pkg-1.5.3" = _ctAcVwIQ;
+        "pkg-1.5.4" = _meQna09C;
+        "pkg-1.5.5" = _iInsoDxT;
+        "default" = _iInsoDxT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neo-eco-prototype";

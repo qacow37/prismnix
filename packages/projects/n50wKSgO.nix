@@ -101,6 +101,11 @@ let
             "file" = "zergatul.freecam-2.3.6-mc-26.3.jar";
             "hash" = "sha512-cS/z1Qkkv/p/2bW9vjX0xu/gn7rZUPjBFmrJbJEeCNs/hcrNUa3ZtTlbBJ2gCEoffsuSKI2tkmpGKHo64o1PVw==";
         };
+        _AjLb911w = {
+            "id" = "AjLb911w";
+            "file" = "zergatul.freecam-2.3.7-mc-26.4.jar";
+            "hash" = "sha512-jK9r0xlnJfDc75urlD/+gzb7EDw7vr2XqEP6siKsl7XejCn0tTRImardegq1oby3mXals5j4aTrmcvDd+dTi4w==";
+        };
     in {
         "xML9XtKZ" = _xML9XtKZ;
         "hNLfooGo" = _hNLfooGo;
@@ -122,6 +127,7 @@ let
         "vQWi7OSb" = _vQWi7OSb;
         "VreefWGU" = _VreefWGU;
         "gBagSTaF" = _gBagSTaF;
+        "AjLb911w" = _AjLb911w;
         "forge-1.7.10" = _xML9XtKZ;
         "forge-1.12.2" = _hNLfooGo;
         "forge-1.16.5" = _Fv5QG5KF;
@@ -146,6 +152,7 @@ let
         "fabric-26.1.2" = _D2YxKcg9;
         "fabric-26.2" = _jFWnMmGE;
         "fabric-26.3" = _gBagSTaF;
+        "fabric-26.4" = _AjLb911w;
         "neoforge-1.21.1" = _VPcpQA8M;
         "neoforge-1.21.11" = _mOAy6bn4;
         "neoforge-26.1" = _D2YxKcg9;
@@ -153,12 +160,14 @@ let
         "neoforge-26.1.2" = _D2YxKcg9;
         "neoforge-26.2" = _jFWnMmGE;
         "neoforge-26.3" = _gBagSTaF;
+        "neoforge-26.4" = _AjLb911w;
         "pkg-2.3.1" = _3q6MVyp5;
         "pkg-2.3.0" = _vQWi7OSb;
         "pkg-2.3.2" = _VPcpQA8M;
         "pkg-2.3.5" = _VreefWGU;
         "pkg-2.3.6" = _gBagSTaF;
-        "default" = _gBagSTaF;
+        "pkg-2.3.7" = _AjLb911w;
+        "default" = _AjLb911w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "freecam-by-zergatul";

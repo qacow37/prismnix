@@ -41,6 +41,31 @@ let
             "file" = "phantomjoin-1.0.3.jar";
             "hash" = "sha512-FCBG/f//d+XSFeYLbi3oaK3ixdx4/ev48BKTcg8vMfhZmwrTyjVO7Wckeb4ZA77/+lPVX8ApS2mLpkberl/eWQ==";
         };
+        _y9N332ze = {
+            "id" = "y9N332ze";
+            "file" = "phantomjoin-1.0.4.jar";
+            "hash" = "sha512-j6z9qdJHUBPaucFv8fkEak4IF1YJDKINwo81kKaQ9GAN381fe6o9TTCdfOh24Gkz3TYMrXGGRNW2Z4wsp9fsBA==";
+        };
+        _sjskDoMh = {
+            "id" = "sjskDoMh";
+            "file" = "phantomjoin-1.1.0-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-rAXvx/BfjAzCNY27hplpgIXsMf2cNqmCzJRJqyY+VLO90GF5fMPKwmHNemzyp5u12Bx9h2zY5i3EXcxsihYWfQ==";
+        };
+        _js4Fxply = {
+            "id" = "js4Fxply";
+            "file" = "phantomjoin-1.1.0-mc26.3-neoforge.jar";
+            "hash" = "sha512-xGj7hj4ighjqcxZxxIpVIlQYphUhfmFoZeh4RC9sLyxZRYXzpgfhFhGUu7RQ6P2q3W1S62NWS+jMpP6vTfqCuA==";
+        };
+        _jhWxHtli = {
+            "id" = "jhWxHtli";
+            "file" = "phantomjoin-1.1.0-mc1.20.1-forge.jar";
+            "hash" = "sha512-MnwBwSzNwoWdLWANkrZsip8bK8zl9QkwVtsGgXmq5tL7Ipu21h0wuv8vtOx7/YavtgdRY5k0m49LxCSqCyvkYg==";
+        };
+        _XXdCL9GN = {
+            "id" = "XXdCL9GN";
+            "file" = "phantomjoin-1.1.0-mc1.19.2-forge.jar";
+            "hash" = "sha512-vGg5qpmWS7qNji8nMs37szgeIlGZ+z+Qf0GOhyWCthNRSQ14MOo4VSjnqygVbCp65iHb7RKwv3WLZaFFx10fyw==";
+        };
     in {
         "DG9kFPIN" = _DG9kFPIN;
         "VdM1ob3o" = _VdM1ob3o;
@@ -50,15 +75,25 @@ let
         "EfFvucw9" = _EfFvucw9;
         "d024orTa" = _d024orTa;
         "x0Iw39Ak" = _x0Iw39Ak;
-        "neoforge-1.21.1" = _d024orTa;
-        "neoforge-26.3" = _x0Iw39Ak;
-        "forge-1.19.2" = _xgZ3w3ad;
-        "forge-1.20.1" = _EfFvucw9;
+        "y9N332ze" = _y9N332ze;
+        "sjskDoMh" = _sjskDoMh;
+        "js4Fxply" = _js4Fxply;
+        "jhWxHtli" = _jhWxHtli;
+        "XXdCL9GN" = _XXdCL9GN;
+        "neoforge-1.21.1" = _sjskDoMh;
+        "neoforge-26.3" = _js4Fxply;
+        "forge-1.19.2" = _XXdCL9GN;
+        "forge-1.20.1" = _jhWxHtli;
         "pkg-1.0.0" = _DG9kFPIN;
         "pkg-1.0.1" = _7LOO7a5Z;
         "pkg-1.0.2" = _d024orTa;
         "pkg-1.0.3" = _x0Iw39Ak;
-        "default" = _x0Iw39Ak;
+        "pkg-1.0.4" = _y9N332ze;
+        "pkg-1.1.0+mc1.21.1" = _sjskDoMh;
+        "pkg-1.1.0+mc26.3" = _js4Fxply;
+        "pkg-1.1.0+mc1.20.1" = _jhWxHtli;
+        "pkg-1.1.0+mc1.19.2" = _XXdCL9GN;
+        "default" = _XXdCL9GN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "uninvited";

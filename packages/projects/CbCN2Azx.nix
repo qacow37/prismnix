@@ -196,6 +196,11 @@ let
             "file" = "immersiveminimaps-1.2.6+26.3-fabric.jar";
             "hash" = "sha512-sZkIRqXMyy88U+LdXTkbM9N9kvjUe/oOoqvDxm6Jm5pVCGD87MzlCPywFSJMJtgX8kHMtZcGhOGGrBDdqRQTrQ==";
         };
+        _AtG7BDGk = {
+            "id" = "AtG7BDGk";
+            "file" = "immersiveminimaps-1.2.6+26.4-rc-2-fabric.jar";
+            "hash" = "sha512-3wH0lpRnzaav3pevsQ5Hj6cRmTxT2Pwiya3/FtsHKWWQ0wgU6odhdHk2FqMmBPaYUPQjVn4oKwfS/irUInP0Mw==";
+        };
     in {
         "E9DNGNIC" = _E9DNGNIC;
         "EKJ8VrGZ" = _EKJ8VrGZ;
@@ -236,6 +241,7 @@ let
         "kDdmCjIM" = _kDdmCjIM;
         "JOEC19ZQ" = _JOEC19ZQ;
         "SbJGCgi8" = _SbJGCgi8;
+        "AtG7BDGk" = _AtG7BDGk;
         "fabric-1.20.1" = _iaX9OVzP;
         "fabric-1.21.1" = _XJ2lJnfX;
         "fabric-1.21.8" = _fMWI2z5I;
@@ -244,6 +250,8 @@ let
         "fabric-26.1.2" = _jLtUKges;
         "fabric-26.2" = _kDdmCjIM;
         "fabric-26.3" = _SbJGCgi8;
+        "fabric-26.4-rc-2" = _AtG7BDGk;
+        "fabric-26.4" = _AtG7BDGk;
         "forge-1.20.1" = _iaX9OVzP;
         "neoforge-1.21.1" = _XJ2lJnfX;
         "neoforge-26.1" = _H54mLtY1;
@@ -289,7 +297,8 @@ let
         "pkg-1.2.6+26.2-fabric" = _kDdmCjIM;
         "pkg-1.2.6+26.2-neoforge" = _JOEC19ZQ;
         "pkg-1.2.6+26.3-fabric" = _SbJGCgi8;
-        "default" = _SbJGCgi8;
+        "pkg-1.2.6+26.4-rc-2-fabric" = _AtG7BDGk;
+        "default" = _AtG7BDGk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-minimaps";

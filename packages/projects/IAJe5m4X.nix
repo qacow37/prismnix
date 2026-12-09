@@ -371,6 +371,16 @@ let
             "file" = "prettybeaches-neoforge-26.3-26.3.0.1.jar";
             "hash" = "sha512-F/2HwH1IdEW73ShdXWwr5M5h2RQp5ywZDxl48oTCWdiEuzBUUEPeIr/4IwZg7Pgh1iC9TSVGCnKbMLYpSAAIgQ==";
         };
+        _zuLf1AeA = {
+            "id" = "zuLf1AeA";
+            "file" = "prettybeaches-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-1sEhsmLLmQS1O2we6LHvnDy9r8iX3XhW5pIf9vD6OVjlYzh3DpYRkKXG7cemMFEFIuUkvkvN02hFptvQ5ZHOiw==";
+        };
+        _GZZfxCLm = {
+            "id" = "GZZfxCLm";
+            "file" = "prettybeaches-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-tmwkJQPBtCbvfftHwWRAM7Cb6gbUONmY/9V6JyzqeKbAmplRSbEdTBRi0xwGuHeHAqax35Dixm70F6RomGvrig==";
+        };
     in {
         "K9wPv8Sm" = _K9wPv8Sm;
         "pb1ho4qt" = _pb1ho4qt;
@@ -446,6 +456,8 @@ let
         "FoLh5KXk" = _FoLh5KXk;
         "ba64NQvU" = _ba64NQvU;
         "nw7ugpgb" = _nw7ugpgb;
+        "zuLf1AeA" = _zuLf1AeA;
+        "GZZfxCLm" = _GZZfxCLm;
         "fabric-1.19" = _K9wPv8Sm;
         "fabric-1.19.1" = _K9wPv8Sm;
         "fabric-1.19.2" = _K9wPv8Sm;
@@ -476,6 +488,7 @@ let
         "fabric-26.1.2" = _LucuEBA3;
         "fabric-26.2" = _FoLh5KXk;
         "fabric-26.3" = _ba64NQvU;
+        "fabric-26.4" = _GZZfxCLm;
         "forge-1.19" = _pb1ho4qt;
         "forge-1.19.1" = _pb1ho4qt;
         "forge-1.19.2" = _pb1ho4qt;
@@ -518,6 +531,7 @@ let
         "neoforge-26.1.2" = _XABCLLeb;
         "neoforge-26.2" = _RWQjcNYJ;
         "neoforge-26.3" = _nw7ugpgb;
+        "neoforge-26.4" = _zuLf1AeA;
         "pkg-8.0.0+fabric-1.19" = _K9wPv8Sm;
         "pkg-8.0.0+forge-1.19" = _pb1ho4qt;
         "pkg-9.0.0+fabric-1.19.3" = _E81OuCpJ;
@@ -592,7 +606,9 @@ let
         "pkg-26.2.0.1+fabric-26.2" = _FoLh5KXk;
         "pkg-26.3.0.1+fabric-26.3" = _ba64NQvU;
         "pkg-26.3.0.1+neoforge-26.3" = _nw7ugpgb;
-        "default" = _nw7ugpgb;
+        "pkg-26.4.0.1+neoforge-26.4" = _zuLf1AeA;
+        "pkg-26.4.0.1+fabric-26.4" = _GZZfxCLm;
+        "default" = _GZZfxCLm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pretty-beaches";

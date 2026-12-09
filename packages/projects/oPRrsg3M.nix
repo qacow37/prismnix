@@ -136,6 +136,11 @@ let
             "file" = "combit-26.3.0.jar";
             "hash" = "sha512-eD2vEpX44rfJr7ZekE4PYRk39inPMZQkR+iKJ6v20mMD9EpqTi2r+jgAp/mcaTm75n50W58NM2FL8QHkWffjcw==";
         };
+        _MlukvMyX = {
+            "id" = "MlukvMyX";
+            "file" = "combit-26.4.0.jar";
+            "hash" = "sha512-rpU2HQhfwjjMKMezRvIQyn4rWx5oDU1eDnoGCTKn4dIlQcS+VwMzRoCk/fFijEQu+o7WMUA5kjyBpXTyWJ5WvQ==";
+        };
     in {
         "YdaXlVA8" = _YdaXlVA8;
         "qJ19Q68x" = _qJ19Q68x;
@@ -164,6 +169,7 @@ let
         "Zf2lqEy9" = _Zf2lqEy9;
         "F1R78lS9" = _F1R78lS9;
         "gt9oepmZ" = _gt9oepmZ;
+        "MlukvMyX" = _MlukvMyX;
         "fabric-1.18.1" = _1HnFjdvf;
         "fabric-1.18" = _1HnFjdvf;
         "fabric-1.18.2" = _sbsxps8B;
@@ -196,6 +202,7 @@ let
         "fabric-26.1.2" = _Zf2lqEy9;
         "fabric-26.2" = _F1R78lS9;
         "fabric-26.3" = _gt9oepmZ;
+        "fabric-26.4" = _MlukvMyX;
         "pkg-1.0.0" = _YdaXlVA8;
         "pkg-1.0.1" = _qJ19Q68x;
         "pkg-1.1.0" = _1HnFjdvf;
@@ -223,7 +230,8 @@ let
         "pkg-26.1.0" = _Zf2lqEy9;
         "pkg-26.2.0" = _F1R78lS9;
         "pkg-26.3.0" = _gt9oepmZ;
-        "default" = _gt9oepmZ;
+        "pkg-26.4.0" = _MlukvMyX;
+        "default" = _MlukvMyX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "combit";

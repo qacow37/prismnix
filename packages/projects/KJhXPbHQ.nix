@@ -611,6 +611,11 @@ let
             "file" = "better-compatability-checker-neoforge-26.3.0.1.jar";
             "hash" = "sha512-6segGJU09sN/SSzLLuuuN8uK6QTQpK5l9uDkbWZAK8mJJ9VNTzYfDQg2hg3DWez4BJLegAefmLFrNM+cNB49Hg==";
         };
+        _MkaBAE2z = {
+            "id" = "MkaBAE2z";
+            "file" = "better-compatability-checker-fabric-26.4.0.0.jar";
+            "hash" = "sha512-L6tFqrPhZNIyeMYZ5xYbKQSL+4C8rWehClIiMxPmJDJDSjKgZmW1HQY/fFmIBcm80/TdhqQ/rbiVgM1Lu83jsw==";
+        };
     in {
         "MfQOjSEz" = _MfQOjSEz;
         "JLHWe1rf" = _JLHWe1rf;
@@ -734,6 +739,7 @@ let
         "keY4ktzj" = _keY4ktzj;
         "oW0YYfkC" = _oW0YYfkC;
         "EsiQUNuE" = _EsiQUNuE;
+        "MkaBAE2z" = _MkaBAE2z;
         "fabric-1.20.1" = _gatP97QZ;
         "fabric-1.19.3" = _Iwv4XDBS;
         "fabric-1.19.1" = _kACizCIT;
@@ -760,6 +766,7 @@ let
         "fabric-26.1.2" = _7SDUWDbZ;
         "fabric-26.2" = _b5WspQfI;
         "fabric-26.3" = _oW0YYfkC;
+        "fabric-26.4" = _MkaBAE2z;
         "forge-1.20.1" = _auZ4x8at;
         "forge-1.20" = _6M34kBHk;
         "forge-1.19.4" = _YnODIsDe;
@@ -879,7 +886,8 @@ let
         "pkg-26.1.2.1" = _iY8RgLXn;
         "pkg-26.2.0.1" = _keY4ktzj;
         "pkg-26.3.0.1" = _EsiQUNuE;
-        "default" = _EsiQUNuE;
+        "pkg-26.4.0.0" = _MkaBAE2z;
+        "default" = _MkaBAE2z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-compatibility-checker";

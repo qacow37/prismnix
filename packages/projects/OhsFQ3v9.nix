@@ -171,6 +171,16 @@ let
             "file" = "happyghastimprovements-forge-2.2.0+26.3.jar";
             "hash" = "sha512-NQ5duAdQVQY5rkVi0uOzSmUC0ZAaafLhklLZO7ZHBMcin55algQ60vkF12dnU8aYwqXuXrr2LehSf29oL4ur7A==";
         };
+        _cO92zXdy = {
+            "id" = "cO92zXdy";
+            "file" = "happyghastimprovements-fabric-2.3.0+26.4.jar";
+            "hash" = "sha512-L+QUEQ+34w9DGGQ5VKvXxhLm44Cai90D8eWv/wz4kw7OpiUs9y4JBGorC/30ZUed4H8aCMxjGb2bfn6OnG33bA==";
+        };
+        _Tyic3kSK = {
+            "id" = "Tyic3kSK";
+            "file" = "happyghastimprovements-neoforge-2.3.0+26.4.jar";
+            "hash" = "sha512-qRVe8yg3aIOixov02yQcOTpdyDBdUAtFeIJw+BQ8O2fQy5CaudR7gKKyaPVTvdGkJtfyYmRbga5hEVL+WFoddQ==";
+        };
     in {
         "L9jhApXf" = _L9jhApXf;
         "tmN1BByV" = _tmN1BByV;
@@ -206,6 +216,8 @@ let
         "E9INDTpw" = _E9INDTpw;
         "K0Szc7K5" = _K0Szc7K5;
         "bCtyhQQG" = _bCtyhQQG;
+        "cO92zXdy" = _cO92zXdy;
+        "Tyic3kSK" = _Tyic3kSK;
         "fabric-1.21.10" = _L9jhApXf;
         "fabric-1.21.11" = _CtaUAgCZ;
         "fabric-26.1" = _fIqjspWX;
@@ -213,6 +225,7 @@ let
         "fabric-26.1.2" = _DmWiwCox;
         "fabric-26.2" = _wM7BDXB9;
         "fabric-26.3" = _E9INDTpw;
+        "fabric-26.4" = _cO92zXdy;
         "neoforge-1.21.10" = _tmN1BByV;
         "neoforge-1.21.11" = _UkcXfFIZ;
         "neoforge-26.1" = _4yis1GAO;
@@ -220,6 +233,7 @@ let
         "neoforge-26.1.2" = _MoncGonD;
         "neoforge-26.2" = _NEbtLLJy;
         "neoforge-26.3" = _K0Szc7K5;
+        "neoforge-26.4" = _Tyic3kSK;
         "forge-26.1" = _bs1zVW8X;
         "forge-26.1.1" = _MSV0qBtb;
         "forge-26.1.2" = _yXkkjYbV;
@@ -238,7 +252,8 @@ let
         "pkg-2.1.0+26.1.1" = _O7ROSzfI;
         "pkg-2.1.0+26.1.2" = _MoncGonD;
         "pkg-2.2.0+26.3" = _bCtyhQQG;
-        "default" = _bCtyhQQG;
+        "pkg-2.3.0+26.4" = _Tyic3kSK;
+        "default" = _Tyic3kSK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "happyghastimprovements";

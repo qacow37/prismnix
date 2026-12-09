@@ -251,6 +251,26 @@ let
             "file" = "custom_tooltip_api-fabric-5.2.1+1.21.1.jar";
             "hash" = "sha512-jKc9fUizjanBdEfV1ELAYy9eATtKakRo+yUgDI6OiWmcSS8U/Xoop9A7Y7+1KrBNP7DyaeQAKRwuqgps/T2wAw==";
         };
+        _rqinu3II = {
+            "id" = "rqinu3II";
+            "file" = "custom_tooltip_api-neoforge-6.0.0+1.21-1.21.1.jar";
+            "hash" = "sha512-VdVTkMMfgJ48MI21vIpo9wzP7ZftU9eGIPlTrS2gl0QMIUBHjbgWblbact1Y007xjKe1emF/pesns6NXBHhvRA==";
+        };
+        _fVN5UVxd = {
+            "id" = "fVN5UVxd";
+            "file" = "custom_tooltip_api-fabric-6.0.0+1.20.1.jar";
+            "hash" = "sha512-60RwJinoagXlHtCuH5zPcz+LRq/ryUz4X/iFKchTdZsE/zUPick1NYWjgzRDna8+aRDWhvzh0f0PwZOsvV85oA==";
+        };
+        _eicND9L2 = {
+            "id" = "eicND9L2";
+            "file" = "custom_tooltip_api-fabric-6.0.0+1.21-1.21.1.jar";
+            "hash" = "sha512-2+Dr63iAvhRCuP34sKc0wK8SoaIV7Xg8o/L7LtOXScvS7TZwWNINRzzJsXW7xHJH8lZOsa8GMHVgptY7aQngRQ==";
+        };
+        _GBTxOdT9 = {
+            "id" = "GBTxOdT9";
+            "file" = "custom_tooltip_api-forge-6.0.0+1.20.1.jar";
+            "hash" = "sha512-1Hcm1G7xEGKZTytVBOQGoY8h5tsQUWO6REoS7q13SXbdaydKtP38zsOOuOYkehsmZOJ05P+LSGIbnv4qvAgaJQ==";
+        };
     in {
         "Gm4Z1qqa" = _Gm4Z1qqa;
         "kPTZciT5" = _kPTZciT5;
@@ -302,10 +322,16 @@ let
         "YNZtFFmc" = _YNZtFFmc;
         "YccIb0Mc" = _YccIb0Mc;
         "7O7RUKNm" = _7O7RUKNm;
-        "fabric-1.20.1" = _YNZtFFmc;
-        "fabric-1.21.1" = _7O7RUKNm;
-        "neoforge-1.21.1" = _YccIb0Mc;
-        "forge-1.20.1" = _d0rFn35L;
+        "rqinu3II" = _rqinu3II;
+        "fVN5UVxd" = _fVN5UVxd;
+        "eicND9L2" = _eicND9L2;
+        "GBTxOdT9" = _GBTxOdT9;
+        "fabric-1.20.1" = _fVN5UVxd;
+        "fabric-1.21.1" = _eicND9L2;
+        "fabric-1.21" = _eicND9L2;
+        "neoforge-1.21.1" = _rqinu3II;
+        "neoforge-1.21" = _rqinu3II;
+        "forge-1.20.1" = _GBTxOdT9;
         "pkg-1.0.0" = _Gm4Z1qqa;
         "pkg-1.1.0" = _kPTZciT5;
         "pkg-1.2.0" = _sgxVsrTw;
@@ -332,7 +358,11 @@ let
         "pkg-5.2.0+1.21.1" = _SsHS4SwO;
         "pkg-5.2.1+1.20.1" = _YNZtFFmc;
         "pkg-5.2.1+1.21.1" = _7O7RUKNm;
-        "default" = _7O7RUKNm;
+        "pkg-6.0.0+1.21-1.21.1-neoforge" = _rqinu3II;
+        "pkg-6.0.0+1.20.1-fabric" = _fVN5UVxd;
+        "pkg-6.0.0+1.21-1.21.1-fabric" = _eicND9L2;
+        "pkg-6.0.0+1.20.1-forge" = _GBTxOdT9;
+        "default" = _GBTxOdT9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-tooltip-api";

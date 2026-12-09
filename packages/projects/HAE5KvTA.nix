@@ -706,6 +706,16 @@ let
             "file" = "BoxLib-neoforge-22.0.1.jar";
             "hash" = "sha512-a7BVoabHwtHVNCp1iwiAdxEp3v2qIPDmB4Ns6IQZnnYR18cph9ZO2skECTnx2i3ZmXIw3+vQCvCoDFZbOn3tEA==";
         };
+        _k6E0fPqw = {
+            "id" = "k6E0fPqw";
+            "file" = "BoxLib-neoforge-23.0.0.jar";
+            "hash" = "sha512-G/g07znTzfZsrU2ndV0lNRyWJkqoJe0V1FFV0fKpdtCtrrH58Qc9m+ApksgeAT7p/7c1KtZ71cuWDjyPQfXOCQ==";
+        };
+        _SOOdrToE = {
+            "id" = "SOOdrToE";
+            "file" = "BoxLib-fabric-23.0.0.jar";
+            "hash" = "sha512-yjO4XZIhUKZ8mVOt1TG7jmmBN2MNbm66PMEnX/FK3w0F9ZTwn5Xcxe7bl4hWNc6gJanXkSC/cz2EpdNPu32jBg==";
+        };
     in {
         "eUVuhDPJ" = _eUVuhDPJ;
         "a02mT3cw" = _a02mT3cw;
@@ -848,6 +858,8 @@ let
         "HFv3Q4QT" = _HFv3Q4QT;
         "xNlOwPYs" = _xNlOwPYs;
         "ROyBrOeQ" = _ROyBrOeQ;
+        "k6E0fPqw" = _k6E0fPqw;
+        "SOOdrToE" = _SOOdrToE;
         "fabric-1.20.5" = _ZlWqDvZn;
         "fabric-1.20.6" = _ZlWqDvZn;
         "fabric-1.21" = _8cx5eu01;
@@ -884,6 +896,7 @@ let
         "fabric-26.1.1" = _HFv3Q4QT;
         "fabric-26.1.2" = _HFv3Q4QT;
         "fabric-26.2" = _xNlOwPYs;
+        "fabric-26.3" = _SOOdrToE;
         "neoforge-1.20.5" = _zBQZrYgm;
         "neoforge-1.20.6" = _zBQZrYgm;
         "neoforge-1.21" = _stF697hS;
@@ -902,6 +915,7 @@ let
         "neoforge-26.1.1" = _PMminuFU;
         "neoforge-26.1.2" = _PMminuFU;
         "neoforge-26.2" = _ROyBrOeQ;
+        "neoforge-26.3" = _k6E0fPqw;
         "quilt-1.21" = _8cx5eu01;
         "quilt-1.14.4" = _720JOYCy;
         "quilt-1.15.2" = _TyGP6UXs;
@@ -938,6 +952,7 @@ let
         "quilt-26.1.1" = _HFv3Q4QT;
         "quilt-26.1.2" = _HFv3Q4QT;
         "quilt-26.2" = _xNlOwPYs;
+        "quilt-26.3" = _SOOdrToE;
         "forge-1.14.4" = _YGO5dQUN;
         "forge-1.15.2" = _vBAnMdrl;
         "forge-1.16.5" = _OBFHyk8y;
@@ -1030,7 +1045,8 @@ let
         "pkg-20.0.0" = _SnAfAavT;
         "pkg-21.0.0" = _HFv3Q4QT;
         "pkg-22.0.1" = _ROyBrOeQ;
-        "default" = _ROyBrOeQ;
+        "pkg-23.0.0" = _SOOdrToE;
+        "default" = _SOOdrToE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boxlib";

@@ -31,6 +31,16 @@ let
             "file" = "shovel-trims-26.3.jar";
             "hash" = "sha512-4COZPWnl+mmXHn7NhC5zKDZ+O2WXUXacat+SYdXu5IlsBpWFVUo3rsQjRKKJNoranVzsvfOQ9OQ8EXyEKHokLg==";
         };
+        _rCEPD5Xh = {
+            "id" = "rCEPD5Xh";
+            "file" = "ks_shovel_trims_26.4.zip";
+            "hash" = "sha512-15D9KVMTQCQiL8yFGxk+hABZT5Wzi053Gw0eaX/dB79qjx3DL4tHpX/dWEX1Y5NMU0bSAPjUaQ5veBodXlX1qA==";
+        };
+        _fBzrmDTW = {
+            "id" = "fBzrmDTW";
+            "file" = "shovel-trims-26.4.jar";
+            "hash" = "sha512-c5k/YpmKe+g7ogCPfo12lN+KAKbn2323hfRtWDA8Ka4RKsbtWLFv9Tv9U3ePqBn2PB8sWpbJ8fu6Qz39sQfzxg==";
+        };
     in {
         "Di8TGW9p" = _Di8TGW9p;
         "5FC8mw0Z" = _5FC8mw0Z;
@@ -38,38 +48,47 @@ let
         "vCT1Es0z" = _vCT1Es0z;
         "AL4jlulG" = _AL4jlulG;
         "90EtiFQn" = _90EtiFQn;
+        "rCEPD5Xh" = _rCEPD5Xh;
+        "fBzrmDTW" = _fBzrmDTW;
         "datapack-26.1" = _Di8TGW9p;
         "datapack-26.1.1" = _Di8TGW9p;
         "datapack-26.1.2" = _Di8TGW9p;
         "datapack-26.2" = _IPo9CJva;
         "datapack-26.3" = _AL4jlulG;
+        "datapack-26.4" = _rCEPD5Xh;
         "fabric-26.1" = _5FC8mw0Z;
         "fabric-26.1.1" = _5FC8mw0Z;
         "fabric-26.1.2" = _5FC8mw0Z;
         "fabric-26.2" = _vCT1Es0z;
         "fabric-26.3" = _90EtiFQn;
+        "fabric-26.4" = _fBzrmDTW;
         "forge-26.1" = _5FC8mw0Z;
         "forge-26.1.1" = _5FC8mw0Z;
         "forge-26.1.2" = _5FC8mw0Z;
         "forge-26.2" = _vCT1Es0z;
         "forge-26.3" = _90EtiFQn;
+        "forge-26.4" = _fBzrmDTW;
         "neoforge-26.1" = _5FC8mw0Z;
         "neoforge-26.1.1" = _5FC8mw0Z;
         "neoforge-26.1.2" = _5FC8mw0Z;
         "neoforge-26.2" = _vCT1Es0z;
         "neoforge-26.3" = _90EtiFQn;
+        "neoforge-26.4" = _fBzrmDTW;
         "quilt-26.1" = _5FC8mw0Z;
         "quilt-26.1.1" = _5FC8mw0Z;
         "quilt-26.1.2" = _5FC8mw0Z;
         "quilt-26.2" = _vCT1Es0z;
         "quilt-26.3" = _90EtiFQn;
+        "quilt-26.4" = _fBzrmDTW;
         "pkg-26.1.x" = _Di8TGW9p;
         "pkg-26.1.x+mod" = _5FC8mw0Z;
         "pkg-26.2" = _IPo9CJva;
         "pkg-26.2+mod" = _vCT1Es0z;
         "pkg-26.3" = _AL4jlulG;
         "pkg-26.3+mod" = _90EtiFQn;
-        "default" = _90EtiFQn;
+        "pkg-26.4" = _rCEPD5Xh;
+        "pkg-26.4+mod" = _fBzrmDTW;
+        "default" = _fBzrmDTW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shovel-trims";

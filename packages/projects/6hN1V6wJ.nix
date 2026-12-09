@@ -801,6 +801,11 @@ let
             "file" = "enchancement-neoforge-26.2-r9.jar";
             "hash" = "sha512-6sAERwp22hf/bI//MO+9KCU22ZS6MDXVgp7ezjoltQIoJNaXEFLWMZYeMuxt3J0SmEBYnVwmryHNHxi4qJwZfw==";
         };
+        _4PD6lbmt = {
+            "id" = "4PD6lbmt";
+            "file" = "enchancement-fabric-26.3-r5.jar";
+            "hash" = "sha512-ExhrSulSEQJ8J1l5jexlch9h0gY63HaaaZcXH4a9nQPBqAVUe4VVZr+z4ij4nX2LeU8p4YZkQ9UlTeFlOqTFvg==";
+        };
     in {
         "J3VF5aKI" = _J3VF5aKI;
         "VBmLq71s" = _VBmLq71s;
@@ -962,6 +967,7 @@ let
         "hKDMxxRR" = _hKDMxxRR;
         "wsmJktf2" = _wsmJktf2;
         "3e6zkmGR" = _3e6zkmGR;
+        "4PD6lbmt" = _4PD6lbmt;
         "fabric-1.18.2" = _J3VF5aKI;
         "fabric-1.19.2" = _OC5PAcny;
         "fabric-1.19.3" = _kCJ2DnM6;
@@ -983,7 +989,7 @@ let
         "fabric-26.1.1" = _wFJ2i2TB;
         "fabric-26.1.2" = _wFJ2i2TB;
         "fabric-26.2" = _mDrTesbt;
-        "fabric-26.3" = _wsmJktf2;
+        "fabric-26.3" = _4PD6lbmt;
         "quilt-1.18.2" = _J3VF5aKI;
         "quilt-1.19.2" = _OC5PAcny;
         "quilt-1.19.3" = _kCJ2DnM6;
@@ -1162,7 +1168,8 @@ let
         "pkg-26.2-r9" = _3e6zkmGR;
         "pkg-26.1-r25" = _hKDMxxRR;
         "pkg-26.3-r4" = _wsmJktf2;
-        "default" = _3e6zkmGR;
+        "pkg-26.3-r5" = _4PD6lbmt;
+        "default" = _4PD6lbmt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchancement";

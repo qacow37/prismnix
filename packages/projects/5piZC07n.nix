@@ -116,6 +116,16 @@ let
             "file" = "whiteout-0.21.2.jar";
             "hash" = "sha512-mDNxpz7GmbL6uxIR9jLhsKWAvMOIfPTELQVrPQJFy8y8P4A1GgqE3hmKcE72IHymuoMyPSDUW1wGF45If9+6CA==";
         };
+        _MiG7wfAu = {
+            "id" = "MiG7wfAu";
+            "file" = "whiteout-0.21.3.jar";
+            "hash" = "sha512-iCd4dzvp3Gqj+LQuoE4SDvlTWo39ml7XMjOm6onzuLhVTgLN/iPBdRviV2glwAjJH9mfoAcoHQSKiTNYd2mbEA==";
+        };
+        _1GTCGXvv = {
+            "id" = "1GTCGXvv";
+            "file" = "whiteout-0.22.0.jar";
+            "hash" = "sha512-6YhOPxBzpq0lVOGWM+hTYMuw7/zyD6rTPA2CpvuETIQ7ZtMC3f9o8th6KlLFGWvFzMPpQHAbWA9Yyv3ZIFWQug==";
+        };
     in {
         "Rb561IQH" = _Rb561IQH;
         "3CC3XHF7" = _3CC3XHF7;
@@ -140,6 +150,8 @@ let
         "8ByiWYCJ" = _8ByiWYCJ;
         "tHR78Xra" = _tHR78Xra;
         "EIEZ1A9z" = _EIEZ1A9z;
+        "MiG7wfAu" = _MiG7wfAu;
+        "1GTCGXvv" = _1GTCGXvv;
         "fabric-1.21.1" = _Rb561IQH;
         "fabric-1.21.3" = _78eKblkc;
         "fabric-1.21.4" = _ckvMvpIt;
@@ -154,6 +166,7 @@ let
         "fabric-26.1.2" = _klSvzezN;
         "fabric-26.2" = _8ByiWYCJ;
         "fabric-26.3" = _EIEZ1A9z;
+        "fabric-26.4" = _1GTCGXvv;
         "pkg-0.13.0" = _Rb561IQH;
         "pkg-0.14.0" = _3CC3XHF7;
         "pkg-0.14.1" = _78eKblkc;
@@ -177,7 +190,9 @@ let
         "pkg-0.20.0" = _8ByiWYCJ;
         "pkg-0.21.0" = _tHR78Xra;
         "pkg-0.21.2" = _EIEZ1A9z;
-        "default" = _EIEZ1A9z;
+        "pkg-0.21.3" = _MiG7wfAu;
+        "pkg-0.22.0" = _1GTCGXvv;
+        "default" = _1GTCGXvv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "whiteout";

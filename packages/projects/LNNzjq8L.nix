@@ -131,6 +131,11 @@ let
             "file" = "loomsss'sBetterBricks[2.9][26.3].zip";
             "hash" = "sha512-38E0N+iNxXwJFMPmT+QDEstW1EW/eltbcXOBL8bRQIjgV/yDCkzS7nROB+RhOyTLZx/eVyg5boHahaHnhO1qWQ==";
         };
+        _W5Jxui37 = {
+            "id" = "W5Jxui37";
+            "file" = "loomsss'sBetterBricks[3.0][26.4].zip";
+            "hash" = "sha512-6aX19TERo9mKqXJmzAI4Ter4mNWvF8PBEYtCbLxK78epDYOgvImAM9Y/aTyAYAVfJMl0l8lTKb777o+EzbSdcw==";
+        };
     in {
         "HQhkMSQj" = _HQhkMSQj;
         "cXpvwvuh" = _cXpvwvuh;
@@ -158,6 +163,7 @@ let
         "XuIN4xlT" = _XuIN4xlT;
         "sugq6BTI" = _sugq6BTI;
         "LJwY1wju" = _LJwY1wju;
+        "W5Jxui37" = _W5Jxui37;
         "minecraft-1.20.1" = _dN9lfiaA;
         "minecraft-1.19.3" = _L9FjQeGQ;
         "minecraft-1.19.4" = _ed8uIOc9;
@@ -187,6 +193,7 @@ let
         "minecraft-26.1.2" = _XuIN4xlT;
         "minecraft-26.2" = _sugq6BTI;
         "minecraft-26.3" = _LJwY1wju;
+        "minecraft-26.4" = _W5Jxui37;
         "pkg-1.0" = _HQhkMSQj;
         "pkg-1.2" = _cXpvwvuh;
         "pkg-1.3" = _8BFsYi0L;
@@ -213,7 +220,8 @@ let
         "pkg-2.7" = _XuIN4xlT;
         "pkg-2.8" = _sugq6BTI;
         "pkg-2.9" = _LJwY1wju;
-        "default" = _LJwY1wju;
+        "pkg-3.0" = _W5Jxui37;
+        "default" = _W5Jxui37;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "loomsss-better-bricks";

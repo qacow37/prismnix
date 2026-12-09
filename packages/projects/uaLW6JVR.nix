@@ -246,6 +246,21 @@ let
             "file" = "PassableFoliage-mc26.1.2-NeoForge-26.1.1.jar";
             "hash" = "sha512-segdbR5tyhl2PXdBbG6Ovn+9CnrBquyPZ4jNrbsXV+9ynuANlJnT51TeB3sfpUZ6HzXF/AeuMJHEbNIdr09EvA==";
         };
+        _YfIhz7VS = {
+            "id" = "YfIhz7VS";
+            "file" = "PassableFoliage-mc26.2-Fabric-26.2.0.jar";
+            "hash" = "sha512-dFGTF8UGR2fHObHUJ1EsUnQZopjIJz38XFAbxhSxnwLwH1C/J0g9mxxKyp0G+DYvpLBrNRpsMQgEtzBVPnPB7w==";
+        };
+        _zHTpbBE6 = {
+            "id" = "zHTpbBE6";
+            "file" = "PassableFoliage-mc26.3-Fabric-26.3.0.jar";
+            "hash" = "sha512-c+bpNuSDN6MvoTnb4SGT+wLpLe9ZSkdx8snzs1YmnQ96mZKjtmyKmkUt2e4+A89QmCsTw6wB4YpWNBCcTaddzg==";
+        };
+        _igjQtAq7 = {
+            "id" = "igjQtAq7";
+            "file" = "PassableFoliage-mc26.4-Fabric-26.4.0.jar";
+            "hash" = "sha512-qLYaIBcGhowe08cr3SWLv5O4Clh0zeyr1Xdr+xIXyYVY5gVFbQzKFLnBivOZx63PteryIweXxDHqsGDnBplpkg==";
+        };
     in {
         "Via0iZAg" = _Via0iZAg;
         "3eH9reIe" = _3eH9reIe;
@@ -296,6 +311,9 @@ let
         "YU7X3l1D" = _YU7X3l1D;
         "DH0ZV8wa" = _DH0ZV8wa;
         "RO0uEobE" = _RO0uEobE;
+        "YfIhz7VS" = _YfIhz7VS;
+        "zHTpbBE6" = _zHTpbBE6;
+        "igjQtAq7" = _igjQtAq7;
         "fabric-1.19" = _Via0iZAg;
         "fabric-1.19.1" = _Via0iZAg;
         "fabric-1.19.2" = _Via0iZAg;
@@ -308,6 +326,9 @@ let
         "fabric-26.1" = _DH0ZV8wa;
         "fabric-26.1.1" = _DH0ZV8wa;
         "fabric-26.1.2" = _DH0ZV8wa;
+        "fabric-26.2" = _YfIhz7VS;
+        "fabric-26.3" = _zHTpbBE6;
+        "fabric-26.4" = _igjQtAq7;
         "forge-1.16.5" = _3eH9reIe;
         "forge-1.18.2" = _KmR6lwzQ;
         "forge-1.19.1" = _T80A8G8W;
@@ -323,6 +344,9 @@ let
         "quilt-26.1" = _DH0ZV8wa;
         "quilt-26.1.1" = _DH0ZV8wa;
         "quilt-26.1.2" = _DH0ZV8wa;
+        "quilt-26.2" = _YfIhz7VS;
+        "quilt-26.3" = _zHTpbBE6;
+        "quilt-26.4" = _igjQtAq7;
         "neoforge-1.20" = _71TQMuce;
         "neoforge-1.20.1" = _71TQMuce;
         "neoforge-1.21.1" = _YU7X3l1D;
@@ -368,7 +392,10 @@ let
         "pkg-9.3.1+neoforge" = _WX7ZiJxz;
         "pkg-9.3.2+fabric" = _J2AzgkoB;
         "pkg-9.3.2+neoforge" = _YU7X3l1D;
-        "default" = _RO0uEobE;
+        "pkg-26.2.0+fabric" = _YfIhz7VS;
+        "pkg-26.3.0+fabric" = _zHTpbBE6;
+        "pkg-26.4.0+fabric" = _igjQtAq7;
+        "default" = _igjQtAq7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "passable-foliage";

@@ -41,6 +41,11 @@ let
             "file" = "fweigel-util-lib-1.7.0.jar";
             "hash" = "sha512-SUmeQ7M1sGdgujqPbbgbXj58u8uioaoGIgix3CvDwCbGRmJJCg7xb8xYUPVMXAtnQstEB4iuu/EWX5p1bnA07Q==";
         };
+        _WQqpl6GK = {
+            "id" = "WQqpl6GK";
+            "file" = "fweigel-util-lib-1.8.0.jar";
+            "hash" = "sha512-Q60tNYdww3ttLrHlwIVGIEqwyingjwmH21Gcx5+V2eLfGJ1Hyzvc1pN+Ity2IlSh4CzhgQIdRn0qKkkXFK8e+w==";
+        };
     in {
         "28CkVsSf" = _28CkVsSf;
         "vNEaLZKd" = _vNEaLZKd;
@@ -50,12 +55,14 @@ let
         "fw1X2Hs3" = _fw1X2Hs3;
         "6Q1vTTqK" = _6Q1vTTqK;
         "oPgXW6ju" = _oPgXW6ju;
+        "WQqpl6GK" = _WQqpl6GK;
         "fabric-1.21.11" = _28CkVsSf;
         "fabric-26.1" = _m5Tt8frt;
         "fabric-26.1.1" = _m5Tt8frt;
         "fabric-26.1.2" = _m5Tt8frt;
         "fabric-26.2" = _fw1X2Hs3;
         "fabric-26.3" = _oPgXW6ju;
+        "fabric-26.4" = _WQqpl6GK;
         "pkg-1.0.0" = _28CkVsSf;
         "pkg-1.1.0" = _vNEaLZKd;
         "pkg-1.2.0" = _79OoSdl8;
@@ -64,7 +71,8 @@ let
         "pkg-1.5.0" = _fw1X2Hs3;
         "pkg-1.6.0" = _6Q1vTTqK;
         "pkg-1.7.0" = _oPgXW6ju;
-        "default" = _oPgXW6ju;
+        "pkg-1.8.0" = _WQqpl6GK;
+        "default" = _WQqpl6GK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fweigel-util-lib";

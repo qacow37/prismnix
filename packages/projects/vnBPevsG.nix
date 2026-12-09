@@ -31,6 +31,11 @@ let
             "file" = "happy ghast but its my cat.zip";
             "hash" = "sha512-Ib/1NZq4WHzgtm8daka6eWHg9tBkxzaIrtreku95hFxt+r8svNXsyOyCu5zQz/09pkXZl6JO6AyyE87rXxA8Sw==";
         };
+        _mhXGW8uP = {
+            "id" = "mhXGW8uP";
+            "file" = "happy ghast but its my cat.zip";
+            "hash" = "sha512-bkBlB58b4pW77Qgqg4F3dVxzfTQfRHS72WNxWtliPEUV6ADq8TLJfn4ct4DNdGh9qI1AaUogbNrjK1yCqFgucA==";
+        };
     in {
         "QfNI0NHn" = _QfNI0NHn;
         "hnlUoNyk" = _hnlUoNyk;
@@ -38,24 +43,27 @@ let
         "DY5DvBKX" = _DY5DvBKX;
         "pzlye2Lu" = _pzlye2Lu;
         "mpmBN7MT" = _mpmBN7MT;
-        "minecraft-1.21.6" = _mpmBN7MT;
-        "minecraft-1.21.7" = _mpmBN7MT;
-        "minecraft-1.21.8" = _mpmBN7MT;
-        "minecraft-1.21.9" = _mpmBN7MT;
-        "minecraft-1.21.10" = _mpmBN7MT;
-        "minecraft-1.21.11" = _mpmBN7MT;
-        "minecraft-26.1" = _mpmBN7MT;
-        "minecraft-26.1.1" = _mpmBN7MT;
-        "minecraft-26.1.2" = _mpmBN7MT;
-        "minecraft-26.2" = _mpmBN7MT;
-        "minecraft-26.3" = _mpmBN7MT;
+        "mhXGW8uP" = _mhXGW8uP;
+        "minecraft-1.21.6" = _mhXGW8uP;
+        "minecraft-1.21.7" = _mhXGW8uP;
+        "minecraft-1.21.8" = _mhXGW8uP;
+        "minecraft-1.21.9" = _mhXGW8uP;
+        "minecraft-1.21.10" = _mhXGW8uP;
+        "minecraft-1.21.11" = _mhXGW8uP;
+        "minecraft-26.1" = _mhXGW8uP;
+        "minecraft-26.1.1" = _mhXGW8uP;
+        "minecraft-26.1.2" = _mhXGW8uP;
+        "minecraft-26.2" = _mhXGW8uP;
+        "minecraft-26.3" = _mhXGW8uP;
+        "minecraft-26.4" = _mhXGW8uP;
         "pkg-1.0" = _QfNI0NHn;
         "pkg-2.0" = _hnlUoNyk;
         "pkg-2.1" = _n34NGfIM;
         "pkg-2.2" = _DY5DvBKX;
         "pkg-2.3" = _pzlye2Lu;
         "pkg-2.4" = _mpmBN7MT;
-        "default" = _mpmBN7MT;
+        "pkg-2.5" = _mhXGW8uP;
+        "default" = _mhXGW8uP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "happy-ghast-but-its-my-cat";

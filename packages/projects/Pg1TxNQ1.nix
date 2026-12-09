@@ -86,6 +86,11 @@ let
             "file" = "StacksAreStacks-2.1.6-1.26.3.jar";
             "hash" = "sha512-0R293g4YR+953U//YLu3OjY1J2BudcejRkx6Uw/KD+aoHCcy0Ter8U7lkQq37DC6OJkqpxvKhYoNT74i1EDXjg==";
         };
+        _4BW0ytQ9 = {
+            "id" = "4BW0ytQ9";
+            "file" = "StacksAreStacks-2.2.0-1.26.4.jar";
+            "hash" = "sha512-z0/OINIwjdc5otDI9mBYHgrQ2Ykyl/T+hhuCHzuzGWhxjnXu+i5txcSTwoBm/yv1sspK14ko75i9r6wgGFnc0Q==";
+        };
     in {
         "yJIt28lI" = _yJIt28lI;
         "zYS3OQCA" = _zYS3OQCA;
@@ -104,6 +109,7 @@ let
         "NinHQFJi" = _NinHQFJi;
         "YFiDbOre" = _YFiDbOre;
         "CofIVspV" = _CofIVspV;
+        "4BW0ytQ9" = _4BW0ytQ9;
         "fabric-1.20" = _yJIt28lI;
         "fabric-1.20.1" = _yJIt28lI;
         "fabric-1.20.2" = _yJIt28lI;
@@ -128,6 +134,7 @@ let
         "fabric-26.1.2" = _FlTFWOj5;
         "fabric-26.2" = _NinHQFJi;
         "fabric-26.3" = _CofIVspV;
+        "fabric-26.4" = _4BW0ytQ9;
         "pkg-1.0.0-1.20" = _yJIt28lI;
         "pkg-1.0.0-1.20.4" = _zYS3OQCA;
         "pkg-1.0.0-1.20.5" = _hdgDeaFx;
@@ -145,7 +152,8 @@ let
         "pkg-2.1.3-1.26.2" = _NinHQFJi;
         "pkg-2.1.5-1.26.3" = _YFiDbOre;
         "pkg-2.1.6-1.26.3" = _CofIVspV;
-        "default" = _CofIVspV;
+        "pkg-2.2.0-1.26.4" = _4BW0ytQ9;
+        "default" = _4BW0ytQ9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stacks-are-stacks";

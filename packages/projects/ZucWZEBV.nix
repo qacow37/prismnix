@@ -66,6 +66,16 @@ let
             "file" = "better_climbing-fabric-6.jar";
             "hash" = "sha512-AKRyNF9v7fq1slazaUxint8lAGJHP9ChSiemk6cykw0UYtswthuIep5wKZF74gS5Sn4TQpoCbfYYSNITP4cguQ==";
         };
+        _YquDD9FP = {
+            "id" = "YquDD9FP";
+            "file" = "better_climbing-neoforge-7.jar";
+            "hash" = "sha512-l4mWZBkT9yH44OiBZJHtD4TMf0dphGH1Z5dJhHQlimecubSjrBGxBsCwWYH3N6JmzpDpmmFAAG1sqhmOTb9Sfg==";
+        };
+        _NCBkyhK1 = {
+            "id" = "NCBkyhK1";
+            "file" = "better_climbing-fabric-7.jar";
+            "hash" = "sha512-1LzLH4oeoX7cVFx5nHxmHa+u5Prbb/E9nK47wJfg4rk4oCDXK4b9aTA+dnIuU703PDqL7N23O1/SpKGsWubfsw==";
+        };
     in {
         "gzxieeVY" = _gzxieeVY;
         "HfKsqkN6" = _HfKsqkN6;
@@ -80,6 +90,8 @@ let
         "Ee9YsXGe" = _Ee9YsXGe;
         "zj0JIAF8" = _zj0JIAF8;
         "dUxGZmcn" = _dUxGZmcn;
+        "YquDD9FP" = _YquDD9FP;
+        "NCBkyhK1" = _NCBkyhK1;
         "fabric-1.18.2" = _8I9KvsCg;
         "fabric-1.19" = _8I9KvsCg;
         "fabric-1.19.1" = _8I9KvsCg;
@@ -111,6 +123,7 @@ let
         "fabric-26.1.2" = _dUxGZmcn;
         "fabric-26.2" = _dUxGZmcn;
         "fabric-26.3-snapshot-4" = _dUxGZmcn;
+        "fabric-26.4" = _NCBkyhK1;
         "quilt-1.18.2" = _8I9KvsCg;
         "quilt-1.19" = _8I9KvsCg;
         "quilt-1.19.1" = _8I9KvsCg;
@@ -162,6 +175,7 @@ let
         "neoforge-26.1.1" = _zj0JIAF8;
         "neoforge-26.1.2" = _zj0JIAF8;
         "neoforge-26.2" = _zj0JIAF8;
+        "neoforge-26.4" = _YquDD9FP;
         "pkg-1.0.0" = _gzxieeVY;
         "pkg-1.0.1" = _HfKsqkN6;
         "pkg-1.1.0-FABRIC" = _PGwVw42G;
@@ -175,7 +189,9 @@ let
         "pkg-5-fabric" = _Ee9YsXGe;
         "pkg-6-neoforge" = _zj0JIAF8;
         "pkg-6-fabric" = _dUxGZmcn;
-        "default" = _dUxGZmcn;
+        "pkg-7-neoforge" = _YquDD9FP;
+        "pkg-7-fabric" = _NCBkyhK1;
+        "default" = _NCBkyhK1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-climbing";

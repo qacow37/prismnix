@@ -161,6 +161,11 @@ let
             "file" = "bwaws-0.2-forge-1.12.jar";
             "hash" = "sha512-jv0oo9RPG87IvgDqOOzV1494hARvwsBWH1e+hXI55kTY+2dvv/twhR3XDHkslp0DWN5YBTScGH5A/62/7LwQxg==";
         };
+        _WBwgx3pS = {
+            "id" = "WBwgx3pS";
+            "file" = "bwaws-0.2-fabric-1.21.11.jar";
+            "hash" = "sha512-u4JMYKm9hCpuqucIWauXWVpur2efN6krZizCUfvAhhIBZecBR8OkwTzqJfV34Zz3K3ep2NQRH1rAdWNjxISd8Q==";
+        };
     in {
         "3Ya5Nf8q" = _3Ya5Nf8q;
         "QT7ehmwp" = _QT7ehmwp;
@@ -194,6 +199,7 @@ let
         "cJW8U3ss" = _cJW8U3ss;
         "3vhu1F1V" = _3vhu1F1V;
         "C33D0Kj3" = _C33D0Kj3;
+        "WBwgx3pS" = _WBwgx3pS;
         "neoforge-26.1.2" = _LDxXaw84;
         "neoforge-1.21.1" = _kKCtPvNm;
         "neoforge-1.21.8" = _VYUKFvEV;
@@ -217,7 +223,7 @@ let
         "fabric-1.21.7" = _Jp8qKK84;
         "fabric-1.21.6" = _XP4tb0I2;
         "fabric-1.21.5" = _n4jomyla;
-        "fabric-1.21.11" = _H5OT8I8z;
+        "fabric-1.21.11" = _WBwgx3pS;
         "quilt-26.1" = _2atwFJ3P;
         "quilt-26.1.1" = _2atwFJ3P;
         "quilt-26.1.2" = _2atwFJ3P;
@@ -243,7 +249,8 @@ let
         "forge-1.12" = _C33D0Kj3;
         "pkg-0.1" = _6yuGAc5g;
         "pkg-0.2" = _C33D0Kj3;
-        "default" = _C33D0Kj3;
+        "pkg-0.2-ff" = _WBwgx3pS;
+        "default" = _WBwgx3pS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "backported-wool-stairs-slabs";

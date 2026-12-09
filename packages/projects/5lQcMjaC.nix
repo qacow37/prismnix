@@ -616,6 +616,21 @@ let
             "file" = "sensible_stackables-neoforge-3.1.2+26.3.jar";
             "hash" = "sha512-JO/jvRzjdLyXI2feUzjHNupjmQ7mYS9kjnCSjrctdgEhcbvFpPzix/LJE29H0bfCugwabDnhOlQPQVINaRtzYQ==";
         };
+        _V0C23om3 = {
+            "id" = "V0C23om3";
+            "file" = "sensible_stackables-fabric-3.1.3+26.4.jar";
+            "hash" = "sha512-hDZEMDxiqILRLHP/NUbMldiFK0ZHLS7jJ/QowYV2XzAMY+5RP3N6gc/Ywcgcc8PqoVv2g0Dy0IAnkGurV94QFw==";
+        };
+        _kLQ2C2re = {
+            "id" = "kLQ2C2re";
+            "file" = "sensible_stackables-fabric-3.1.3+1.21.1.jar";
+            "hash" = "sha512-XW/cT8Pp1MH/xmV3GmJF/MO9cZeyIbC+vKpylasdrvBP76KtCLUHfcekI8/4Ru9K9B3FIwdALM8TXU/XIUyTBg==";
+        };
+        _ns2Q54aS = {
+            "id" = "ns2Q54aS";
+            "file" = "sensible_stackables-neoforge-3.1.3+1.21.1.jar";
+            "hash" = "sha512-y7JtuJOCdDQyW+iUczSQrRhTJju7soAOAodEdT5tPKFrmKfv6nNb33bhk7QHFKSW33gm0t3AgJ15PYKfhbk5aA==";
+        };
     in {
         "8Q9b4tqX" = _8Q9b4tqX;
         "zhcXXj1e" = _zhcXXj1e;
@@ -740,8 +755,11 @@ let
         "V0ATZtXY" = _V0ATZtXY;
         "valjs6EP" = _valjs6EP;
         "85vbQOmp" = _85vbQOmp;
-        "fabric-1.21" = _Z22Hp6xj;
-        "fabric-1.21.1" = _Z22Hp6xj;
+        "V0C23om3" = _V0C23om3;
+        "kLQ2C2re" = _kLQ2C2re;
+        "ns2Q54aS" = _ns2Q54aS;
+        "fabric-1.21" = _kLQ2C2re;
+        "fabric-1.21.1" = _kLQ2C2re;
         "fabric-1.21.2" = _2vg3JizM;
         "fabric-1.21.3" = _2vg3JizM;
         "fabric-1.21.4" = _3lsdNCGf;
@@ -757,8 +775,9 @@ let
         "fabric-26.1.2" = _V0ATZtXY;
         "fabric-26.2" = _p3BUnNFG;
         "fabric-26.3" = _aZbIVjYA;
-        "neoforge-1.21" = _5SmOdW32;
-        "neoforge-1.21.1" = _5SmOdW32;
+        "fabric-26.4" = _V0C23om3;
+        "neoforge-1.21" = _ns2Q54aS;
+        "neoforge-1.21.1" = _ns2Q54aS;
         "neoforge-1.21.2" = _HY1924aT;
         "neoforge-1.21.3" = _HY1924aT;
         "neoforge-1.21.4" = _5LF9Wwjr;
@@ -851,7 +870,9 @@ let
         "pkg-3.1.2+1.21.1" = _Z22Hp6xj;
         "pkg-3.1.2+26.3" = _85vbQOmp;
         "pkg-3.1.2+26.1.2" = _valjs6EP;
-        "default" = _85vbQOmp;
+        "pkg-3.1.3+26.4" = _V0C23om3;
+        "pkg-3.1.3+1.21.1" = _ns2Q54aS;
+        "default" = _ns2Q54aS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sensible-stackables";

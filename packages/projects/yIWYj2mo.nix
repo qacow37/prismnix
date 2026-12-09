@@ -261,6 +261,76 @@ let
             "file" = "discord_chat_mod-neoforge-1.21.11-2.8.0.jar";
             "hash" = "sha512-3/OOOYGJnls3WaihlPBPjbKG7hp6PeaYR7gh1M1idyfjgSspwNpD1j8wOps9NQHTGY0JMDJSwsW800fpGwLLpw==";
         };
+        _AdXLxur9 = {
+            "id" = "AdXLxur9";
+            "file" = "discord_chat_mod-fabric-quilt-1.20.1-2.9.0.jar";
+            "hash" = "sha512-VzcotzFI/6uzU4UbSB1rlDFx1QPlgIHEA44foae3iXMUyD4+lSMulEsFteLRlP0Sfz5Rc3sgtPe7XYs18Lb26A==";
+        };
+        _LsyNsF8o = {
+            "id" = "LsyNsF8o";
+            "file" = "discord_chat_mod-forge-1.20.1-2.9.0.jar";
+            "hash" = "sha512-d4CaAmW+LPRVdT6SS65PWb6OWAMnnpEq2WPL0xLuUKOw9jThhOBtPThJ33Ujs2sQhfQ3PQlVHko3mvq4l6QB2Q==";
+        };
+        _WCdwZqWe = {
+            "id" = "WCdwZqWe";
+            "file" = "discord_chat_mod-fabric-quilt-1.21.1-2.9.0.jar";
+            "hash" = "sha512-fEaK6tBrveyBnld77J6gN28s1o7SHmgP1yXmCYC7tNK9kariWvR1mJU2NwL78LH1xbmO/Pg1+7hDrOkRRa3zwA==";
+        };
+        _sRj37Hqv = {
+            "id" = "sRj37Hqv";
+            "file" = "discord_chat_mod-neoforge-1.21.1-2.9.0.jar";
+            "hash" = "sha512-idmqIR6aSuYPWcKk3lgxN7V6wHzjH8p42E+0m3ZoFJ+DgBP6PUjrRlpnPykcuYokpXqC7BZy4pLbrzrksB7gKA==";
+        };
+        _7UR4tUqs = {
+            "id" = "7UR4tUqs";
+            "file" = "discord_chat_mod-fabric-quilt-1.21.8-2.9.0.jar";
+            "hash" = "sha512-x8crVTc62W4Bad8OgFGrYRz8rVcXNJHKZ1AicX6ygSKV2IKokdZ0i3pYEQ32cTq1loRAJkJzgX3bpd+5BAksEw==";
+        };
+        _4yjGww5j = {
+            "id" = "4yjGww5j";
+            "file" = "discord_chat_mod-neoforge-1.21.8-2.9.0.jar";
+            "hash" = "sha512-bxOAzEjA1dmfcZvWLfVeC49XTObUHEH3+Ni8K225kBENcdYDBOLsVuN3ugmT29hmsx9kFIqZ+K0FTv+TM8Zg4A==";
+        };
+        _GOfdAlZR = {
+            "id" = "GOfdAlZR";
+            "file" = "discord_chat_mod-fabric-quilt-1.21.9-2.9.0.jar";
+            "hash" = "sha512-uzqG03gWSyyWBmSoBreUdRw9BpT+Wb9xhjLkMdX33G5Al20fBpvQnU3mCU0X3dpjCIw9wMkBD4clHJyd47qsGA==";
+        };
+        _7hSzHE1s = {
+            "id" = "7hSzHE1s";
+            "file" = "discord_chat_mod-neoforge-1.21.9-2.9.0.jar";
+            "hash" = "sha512-U/v6R9fGq9FDRDW5DQx2azOwU8Ru+MeBMrjX1GHpA66EGX8V6cbp3dpdV2wrZPPnJEBFXqAjVVdEFQrzKClNaQ==";
+        };
+        _w0FMF6F4 = {
+            "id" = "w0FMF6F4";
+            "file" = "discord_chat_mod-fabric-quilt-1.21.10-2.9.0.jar";
+            "hash" = "sha512-sU0N/fGNz9hiwn9ViIGDhSQQsUJ4/42HJpXq0etaujZ7NaexCHyvmQemdQb6FooD69VRT6AGgxKh3iVEKm5CkA==";
+        };
+        _XAHA86dW = {
+            "id" = "XAHA86dW";
+            "file" = "discord_chat_mod-neoforge-1.21.10-2.9.0.jar";
+            "hash" = "sha512-+ee1I2ZIfe6fzZxfXBI0dh27rPLhALvlyeMvUN95nGSbGjUwXT6gDDs+bohONO6lQc2lm+9bpphDI5FRo4ZY9w==";
+        };
+        _OCIIU3E3 = {
+            "id" = "OCIIU3E3";
+            "file" = "discord_chat_mod-fabric-quilt-1.21.11-2.9.0.jar";
+            "hash" = "sha512-D5Cwwqeh6CTu37dgoiIBOHAlKtRG+gL6uQD1zwQgmS6c5En6rFys8iD4/FL8xAg1DwI/MCV94LhOe8FX/5p1JQ==";
+        };
+        _7ITiMKwd = {
+            "id" = "7ITiMKwd";
+            "file" = "discord_chat_mod-neoforge-1.21.11-2.9.0.jar";
+            "hash" = "sha512-XGkV64rSRh53yggTFgI7XDPi12XCYneS6uKH+Xsx810pCEw6bKkhtq+6CnzNoqpfmI9fKjLv/9qz5VFS1Vl/Ig==";
+        };
+        _LbsF0EWM = {
+            "id" = "LbsF0EWM";
+            "file" = "discord_chat_mod-fabric-quilt-26.1.2-2.9.0.jar";
+            "hash" = "sha512-mQRsncz/4DPUficVj6vNFvwKR/fBZAt2JGssn19Q0/Q/alMUrNncdQHvn0UbyZ0fYvzu54b2agRWIblmfUr1JQ==";
+        };
+        _AmP1mN8h = {
+            "id" = "AmP1mN8h";
+            "file" = "discord_chat_mod-neoforge-26.1.2-2.9.0.jar";
+            "hash" = "sha512-1oHvK3tQRLHw/vd+DmYCWbdAQ/zpem33cHlN0eAmpIeWJ5ND9NfcUxg58jcwcFaamaUnZUSW6kUnd0dF41mFoA==";
+        };
     in {
         "N2Uu10K0" = _N2Uu10K0;
         "yJpXuKBm" = _yJpXuKBm;
@@ -314,25 +384,42 @@ let
         "oImtsSCR" = _oImtsSCR;
         "Y04NpQS6" = _Y04NpQS6;
         "D0Oqoo6S" = _D0Oqoo6S;
-        "forge-1.20.1" = _tUjVkFzV;
+        "AdXLxur9" = _AdXLxur9;
+        "LsyNsF8o" = _LsyNsF8o;
+        "WCdwZqWe" = _WCdwZqWe;
+        "sRj37Hqv" = _sRj37Hqv;
+        "7UR4tUqs" = _7UR4tUqs;
+        "4yjGww5j" = _4yjGww5j;
+        "GOfdAlZR" = _GOfdAlZR;
+        "7hSzHE1s" = _7hSzHE1s;
+        "w0FMF6F4" = _w0FMF6F4;
+        "XAHA86dW" = _XAHA86dW;
+        "OCIIU3E3" = _OCIIU3E3;
+        "7ITiMKwd" = _7ITiMKwd;
+        "LbsF0EWM" = _LbsF0EWM;
+        "AmP1mN8h" = _AmP1mN8h;
+        "forge-1.20.1" = _LsyNsF8o;
         "forge-1.21.1" = _GDUu2xpi;
-        "neoforge-1.21.1" = _Vex9GS2V;
-        "neoforge-1.21.9" = _Hfbq23ZR;
-        "neoforge-1.21.10" = _oImtsSCR;
-        "neoforge-1.21.8" = _W3h2zpzv;
-        "neoforge-1.21.11" = _D0Oqoo6S;
-        "fabric-1.20.1" = _6gYvhomx;
-        "fabric-1.21.1" = _dkZgM88q;
-        "fabric-1.21.9" = _lBXL5z93;
-        "fabric-1.21.10" = _gEPZx6Ag;
-        "fabric-1.21.8" = _1dWS2wvh;
-        "fabric-1.21.11" = _Y04NpQS6;
-        "quilt-1.20.1" = _6gYvhomx;
-        "quilt-1.21.1" = _dkZgM88q;
-        "quilt-1.21.9" = _lBXL5z93;
-        "quilt-1.21.10" = _gEPZx6Ag;
-        "quilt-1.21.8" = _1dWS2wvh;
-        "quilt-1.21.11" = _Y04NpQS6;
+        "neoforge-1.21.1" = _sRj37Hqv;
+        "neoforge-1.21.9" = _7hSzHE1s;
+        "neoforge-1.21.10" = _XAHA86dW;
+        "neoforge-1.21.8" = _4yjGww5j;
+        "neoforge-1.21.11" = _7ITiMKwd;
+        "neoforge-26.1.2" = _AmP1mN8h;
+        "fabric-1.20.1" = _AdXLxur9;
+        "fabric-1.21.1" = _WCdwZqWe;
+        "fabric-1.21.9" = _GOfdAlZR;
+        "fabric-1.21.10" = _w0FMF6F4;
+        "fabric-1.21.8" = _7UR4tUqs;
+        "fabric-1.21.11" = _OCIIU3E3;
+        "fabric-26.1.2" = _LbsF0EWM;
+        "quilt-1.20.1" = _AdXLxur9;
+        "quilt-1.21.1" = _WCdwZqWe;
+        "quilt-1.21.9" = _GOfdAlZR;
+        "quilt-1.21.10" = _w0FMF6F4;
+        "quilt-1.21.8" = _7UR4tUqs;
+        "quilt-1.21.11" = _OCIIU3E3;
+        "quilt-26.1.2" = _LbsF0EWM;
         "pkg-2.5.3" = _yJpXuKBm;
         "pkg-2.5.4" = _cVthLZIR;
         "pkg-2.5.5" = _KjkPrX2n;
@@ -342,7 +429,8 @@ let
         "pkg-2.6.2" = _t5mcbeQE;
         "pkg-2.7.0" = _DjqFJolb;
         "pkg-2.8.0" = _D0Oqoo6S;
-        "default" = _D0Oqoo6S;
+        "pkg-2.9.0" = _AmP1mN8h;
+        "default" = _AmP1mN8h;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "discord-chat-connect";

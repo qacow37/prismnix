@@ -86,6 +86,16 @@ let
             "file" = "craftable-coral-blocks-1.1.0.jar";
             "hash" = "sha512-x7XbuG7XDoi620RRe2+VBxgEZ4Kt/qi6MbVA6Yxc0m/voCMs9EIpi10rx4kv5kXiMIzvlP8P7+6w3uwn5Yto4A==";
         };
+        _XumtZJax = {
+            "id" = "XumtZJax";
+            "file" = "craftable-coral-blocks-1.1.0-mc26.4.zip";
+            "hash" = "sha512-kjaAWtyW7kJLBuFwCFGmmPvr+pac1/065DiEWB2fYa/FtBIDdS57u0u59FcOdgZWXMKzQ+o0t5pazfNTGEo2lQ==";
+        };
+        _7AXStGrh = {
+            "id" = "7AXStGrh";
+            "file" = "craftable-coral-blocks-1.1.0.jar";
+            "hash" = "sha512-yGWPxVBOlFNc27dRUwmrI1mBltV/pNHHYAO/TH/hlelTfBeYgfKfgnTWbgYLfDf8N3bR5i77M87n1w5Z+T85qw==";
+        };
     in {
         "sCZOlLhj" = _sCZOlLhj;
         "zGNuyCDl" = _zGNuyCDl;
@@ -104,6 +114,8 @@ let
         "eBMnj1K2" = _eBMnj1K2;
         "PCnnHo0Z" = _PCnnHo0Z;
         "pkyVPHlX" = _pkyVPHlX;
+        "XumtZJax" = _XumtZJax;
+        "7AXStGrh" = _7AXStGrh;
         "datapack-1.21.5" = _sCZOlLhj;
         "datapack-1.21.6" = _z3M11sj3;
         "datapack-1.21.7" = _blLLI4AA;
@@ -116,6 +128,7 @@ let
         "datapack-26.1.2" = _BKFS4onK;
         "datapack-26.2" = _rkstyaOE;
         "datapack-26.3" = _PCnnHo0Z;
+        "datapack-26.4" = _XumtZJax;
         "fabric-1.21.5" = _zGNuyCDl;
         "fabric-1.21.6" = _aie3lqsX;
         "fabric-1.21.7" = _A32SYwZP;
@@ -128,6 +141,7 @@ let
         "fabric-26.1.2" = _8PMAkSJn;
         "fabric-26.2" = _eBMnj1K2;
         "fabric-26.3" = _pkyVPHlX;
+        "fabric-26.4" = _7AXStGrh;
         "forge-1.21.5" = _zGNuyCDl;
         "forge-1.21.6" = _aie3lqsX;
         "forge-1.21.7" = _A32SYwZP;
@@ -140,6 +154,7 @@ let
         "forge-26.1.2" = _8PMAkSJn;
         "forge-26.2" = _eBMnj1K2;
         "forge-26.3" = _pkyVPHlX;
+        "forge-26.4" = _7AXStGrh;
         "neoforge-1.21.5" = _zGNuyCDl;
         "neoforge-1.21.6" = _aie3lqsX;
         "neoforge-1.21.7" = _A32SYwZP;
@@ -152,6 +167,7 @@ let
         "neoforge-26.1.2" = _8PMAkSJn;
         "neoforge-26.2" = _eBMnj1K2;
         "neoforge-26.3" = _pkyVPHlX;
+        "neoforge-26.4" = _7AXStGrh;
         "quilt-1.21.5" = _zGNuyCDl;
         "quilt-1.21.6" = _aie3lqsX;
         "quilt-1.21.7" = _A32SYwZP;
@@ -164,6 +180,7 @@ let
         "quilt-26.1.2" = _8PMAkSJn;
         "quilt-26.2" = _eBMnj1K2;
         "quilt-26.3" = _pkyVPHlX;
+        "quilt-26.4" = _7AXStGrh;
         "pkg-71.1" = _sCZOlLhj;
         "pkg-71.1+mod" = _zGNuyCDl;
         "pkg-80" = _z3M11sj3;
@@ -178,9 +195,9 @@ let
         "pkg-101.1+mod" = _8PMAkSJn;
         "pkg-107.1" = _rkstyaOE;
         "pkg-107.1+mod" = _eBMnj1K2;
-        "pkg-1.1.0" = _PCnnHo0Z;
-        "pkg-1.1.0+mod" = _pkyVPHlX;
-        "default" = _pkyVPHlX;
+        "pkg-1.1.0" = _XumtZJax;
+        "pkg-1.1.0+mod" = _7AXStGrh;
+        "default" = _7AXStGrh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftable-coral-blocks";

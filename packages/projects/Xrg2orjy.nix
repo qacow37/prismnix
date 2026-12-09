@@ -71,6 +71,16 @@ let
             "file" = "tbirds-structures-1.2.jar";
             "hash" = "sha512-Pvvruc0DtpQm7XmD65dZQKfIAZkkzTrPv8iOcaPlXPGDKczFm7HS+41pkwF4jdeuoDvS0a1LU3kDs4Bo9JQQ7g==";
         };
+        _nalTpoIH = {
+            "id" = "nalTpoIH";
+            "file" = "[26.3--26.4]tbirds_structures.zip";
+            "hash" = "sha512-JoVZcqkiwlVM+9bo4sPwUTG+BTuObM/EFDd8SEGMOJ/Gu9VIapeZfXBPVMVGZJYM0+gukQTmYkW47zzL6T/UIg==";
+        };
+        _inNUjAZY = {
+            "id" = "inNUjAZY";
+            "file" = "tbirds-structures-1.2.1.jar";
+            "hash" = "sha512-KVWPB+wsi/akQAhITyM3SXDo1mbqDVRlwbmc0tjF/uVLjvd3ouWm7Sbsh6AZJblQPTipnJ3ib2kYAUC/uveK8A==";
+        };
     in {
         "sdNagXM6" = _sdNagXM6;
         "JPoMsOEB" = _JPoMsOEB;
@@ -86,6 +96,8 @@ let
         "3g26ed3n" = _3g26ed3n;
         "SxSnBnuH" = _SxSnBnuH;
         "AgrPw8FY" = _AgrPw8FY;
+        "nalTpoIH" = _nalTpoIH;
+        "inNUjAZY" = _inNUjAZY;
         "datapack-1.20.5" = _sdNagXM6;
         "datapack-1.20.6" = _sdNagXM6;
         "datapack-1.21" = _ychQXAKy;
@@ -104,7 +116,8 @@ let
         "datapack-26.1.1" = _ASoLYw7P;
         "datapack-26.1.2" = _ASoLYw7P;
         "datapack-26.2" = _ASoLYw7P;
-        "datapack-26.3" = _SxSnBnuH;
+        "datapack-26.3" = _nalTpoIH;
+        "datapack-26.4" = _nalTpoIH;
         "fabric-1.20.5" = _JPoMsOEB;
         "fabric-1.20.6" = _JPoMsOEB;
         "fabric-1.21" = _qxA9cXuF;
@@ -123,7 +136,8 @@ let
         "fabric-26.1.1" = _3g26ed3n;
         "fabric-26.1.2" = _3g26ed3n;
         "fabric-26.2" = _3g26ed3n;
-        "fabric-26.3" = _AgrPw8FY;
+        "fabric-26.3" = _inNUjAZY;
+        "fabric-26.4" = _inNUjAZY;
         "forge-1.20.5" = _JPoMsOEB;
         "forge-1.20.6" = _JPoMsOEB;
         "forge-1.21" = _qxA9cXuF;
@@ -142,7 +156,8 @@ let
         "forge-26.1.1" = _3g26ed3n;
         "forge-26.1.2" = _3g26ed3n;
         "forge-26.2" = _3g26ed3n;
-        "forge-26.3" = _AgrPw8FY;
+        "forge-26.3" = _inNUjAZY;
+        "forge-26.4" = _inNUjAZY;
         "neoforge-1.20.5" = _JPoMsOEB;
         "neoforge-1.20.6" = _JPoMsOEB;
         "neoforge-1.21" = _qxA9cXuF;
@@ -161,7 +176,8 @@ let
         "neoforge-26.1.1" = _3g26ed3n;
         "neoforge-26.1.2" = _3g26ed3n;
         "neoforge-26.2" = _3g26ed3n;
-        "neoforge-26.3" = _AgrPw8FY;
+        "neoforge-26.3" = _inNUjAZY;
+        "neoforge-26.4" = _inNUjAZY;
         "quilt-1.20.5" = _JPoMsOEB;
         "quilt-1.20.6" = _JPoMsOEB;
         "quilt-1.21" = _qxA9cXuF;
@@ -180,7 +196,8 @@ let
         "quilt-26.1.1" = _3g26ed3n;
         "quilt-26.1.2" = _3g26ed3n;
         "quilt-26.2" = _3g26ed3n;
-        "quilt-26.3" = _AgrPw8FY;
+        "quilt-26.3" = _inNUjAZY;
+        "quilt-26.4" = _inNUjAZY;
         "pkg-1.0.0" = _sdNagXM6;
         "pkg-1.0.0+mod" = _JPoMsOEB;
         "pkg-1.0.1" = _ychQXAKy;
@@ -195,7 +212,9 @@ let
         "pkg-1.1.2+mod" = _3g26ed3n;
         "pkg-1.2" = _SxSnBnuH;
         "pkg-1.2+mod" = _AgrPw8FY;
-        "default" = _AgrPw8FY;
+        "pkg-1.2.1" = _nalTpoIH;
+        "pkg-1.2.1+mod" = _inNUjAZY;
+        "default" = _inNUjAZY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tbirds-structures";

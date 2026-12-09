@@ -151,6 +151,26 @@ let
             "file" = "schematicindex-0.8.5+26.3.jar";
             "hash" = "sha512-Uss2C475+TwjIQNUKZ5CVmK63oY0sIEvvwnpE9YfAVNguXntz048ZsHom1j63DAtGMbQt3P+iyurFz4gMOoRVw==";
         };
+        _iMoRhv0u = {
+            "id" = "iMoRhv0u";
+            "file" = "schematicindex-0.8.7+26.3.jar";
+            "hash" = "sha512-JIaYDd60qcSR8nEe4DmpHKbUBL3YVHClVr9GWlAQb6VlkQaQxWppdg9uvRx58kgtLWBB/Yc2ur8jq46IqzT5Pg==";
+        };
+        _MAWWgeGR = {
+            "id" = "MAWWgeGR";
+            "file" = "schematicindex-0.8.7+26.2.jar";
+            "hash" = "sha512-7I0UukiEJ6xQwtyvZVfVbGditShVFqsgRmAdctwile6LmSVjJ5RqnC4Yt/miHsAwSumkhzzhtPsqzN/pPYOkxw==";
+        };
+        _xECbNzxl = {
+            "id" = "xECbNzxl";
+            "file" = "schematicindex-0.8.7+26.1.jar";
+            "hash" = "sha512-Ys9YkYw0l7jL/N95KEE0ODbOV59YTQ7y6R32CKaFCt7cg1RV5z7r6U+pgSy83QBoweJJ7dOwwYJWMns3xomiKw==";
+        };
+        _BcW2wZoJ = {
+            "id" = "BcW2wZoJ";
+            "file" = "schematicindex-0.8.7+1.21.11.jar";
+            "hash" = "sha512-i5Cgp9AQzw1vKD/idVCS0PdD3CRfDeDuhxtOGo3yU4z5qYrkKTVxobd+85vn4zj0xijS8z7iQbfN/YADhR8Szg==";
+        };
     in {
         "JTS5UaQD" = _JTS5UaQD;
         "tyqAwfVm" = _tyqAwfVm;
@@ -182,12 +202,16 @@ let
         "6ZG6kBRC" = _6ZG6kBRC;
         "pP2UKJQe" = _pP2UKJQe;
         "OhHOas4c" = _OhHOas4c;
-        "fabric-1.21.11" = _nhXhsnoL;
-        "fabric-26.2" = _pP2UKJQe;
-        "fabric-26.1.2" = _6ZG6kBRC;
-        "fabric-26.1" = _6ZG6kBRC;
-        "fabric-26.1.1" = _6ZG6kBRC;
-        "fabric-26.3" = _OhHOas4c;
+        "iMoRhv0u" = _iMoRhv0u;
+        "MAWWgeGR" = _MAWWgeGR;
+        "xECbNzxl" = _xECbNzxl;
+        "BcW2wZoJ" = _BcW2wZoJ;
+        "fabric-1.21.11" = _BcW2wZoJ;
+        "fabric-26.2" = _MAWWgeGR;
+        "fabric-26.1.2" = _xECbNzxl;
+        "fabric-26.1" = _xECbNzxl;
+        "fabric-26.1.1" = _xECbNzxl;
+        "fabric-26.3" = _iMoRhv0u;
         "pkg-0.6.5" = _JTS5UaQD;
         "pkg-0.6.6+1.21.11" = _tyqAwfVm;
         "pkg-0.6.6+26.2" = _5XDQSQlH;
@@ -218,7 +242,11 @@ let
         "pkg-0.8.5+26.1" = _6ZG6kBRC;
         "pkg-0.8.5+26.2" = _pP2UKJQe;
         "pkg-0.8.5+26.3" = _OhHOas4c;
-        "default" = _OhHOas4c;
+        "pkg-0.8.7+26.3" = _iMoRhv0u;
+        "pkg-0.8.7+26.2" = _MAWWgeGR;
+        "pkg-0.8.7+26.1" = _xECbNzxl;
+        "pkg-0.8.7+1.21.11" = _BcW2wZoJ;
+        "default" = _BcW2wZoJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-schematic-index";

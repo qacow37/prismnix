@@ -766,6 +766,16 @@ let
             "file" = "elytrahud3-1.3.1+26.3-neoforge.jar";
             "hash" = "sha512-vUfM641Xaq1fcIO7RUBn0cNgO6R3J0kCXe2aKhCAipMkYkKobSSeXEoTD8e6QdmDZtkc0G9xKL7ewRE5XMNpew==";
         };
+        _DO9PKLor = {
+            "id" = "DO9PKLor";
+            "file" = "elytrahud3-1.5.0+26.4-fabric.jar";
+            "hash" = "sha512-0wZI41PrgeRyLQSOPQnGrRSn7FMzN2UuqWQAS/Q/MNBFvToy68IXtfIR875VMi5A8LiZkHuFNGq29CdwIly9wA==";
+        };
+        _ykP0WwVE = {
+            "id" = "ykP0WwVE";
+            "file" = "elytrahud3-1.5.0+26.4-neoforge.jar";
+            "hash" = "sha512-Tt0pYYLsZEEPH2tbgjhm6/h4+KRL5HsZzYwV5dv7KxaieXv8pFpLgFFiSBkKdPYKMHZt4sbU/TDqqalamJzg0Q==";
+        };
     in {
         "omxmGb64" = _omxmGb64;
         "vxaGqviD" = _vxaGqviD;
@@ -920,6 +930,8 @@ let
         "HWfjtkeT" = _HWfjtkeT;
         "tY8VCC9n" = _tY8VCC9n;
         "n0HWD4Ag" = _n0HWD4Ag;
+        "DO9PKLor" = _DO9PKLor;
+        "ykP0WwVE" = _ykP0WwVE;
         "fabric-26.1" = _EzKj11Qc;
         "fabric-26.1.1" = _EzKj11Qc;
         "fabric-26.1.2" = _EzKj11Qc;
@@ -956,6 +968,7 @@ let
         "fabric-26.3-snapshot-6" = _jUbjcAh6;
         "fabric-26.3-snapshot-7" = _FAaROoTq;
         "fabric-26.3" = _tY8VCC9n;
+        "fabric-26.4" = _DO9PKLor;
         "neoforge-26.1.2" = _5myc4SJJ;
         "neoforge-26.2-pre-1" = _OzP5sJoP;
         "neoforge-26.2-pre-2" = _OzP5sJoP;
@@ -988,6 +1001,7 @@ let
         "neoforge-26.1.1" = _5myc4SJJ;
         "neoforge-1.20" = _1ZbcBMcJ;
         "neoforge-26.3" = _n0HWD4Ag;
+        "neoforge-26.4" = _ykP0WwVE;
         "quilt-1.20.1" = _4IoGu4nV;
         "quilt-1.20.2" = _4IoGu4nV;
         "quilt-1.20.3" = _4IoGu4nV;
@@ -1178,7 +1192,9 @@ let
         "pkg-1.3.1+26.2-neoforge" = _HWfjtkeT;
         "pkg-1.3.1+26.3" = _tY8VCC9n;
         "pkg-1.3.1+26.3-neoforge" = _n0HWD4Ag;
-        "default" = _n0HWD4Ag;
+        "pkg-1.5.0+26.4" = _DO9PKLor;
+        "pkg-1.5.0+26.4-neoforge" = _ykP0WwVE;
+        "default" = _ykP0WwVE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytrahud3";

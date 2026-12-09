@@ -121,6 +121,16 @@ let
             "file" = "toggleable_enchantments-fabric-26.3-1.0.5.jar";
             "hash" = "sha512-l6AmCZnBd2N9QPrTyXLbKUIJTayZzIRLirWrrjXdtWZyX//wo4OJkShM1LfTDlk4I1P2RENQRR2JWE0frDxuhA==";
         };
+        _LdyqJv5c = {
+            "id" = "LdyqJv5c";
+            "file" = "toggleable_enchantments-neoforge-26.4-1.0.5.jar";
+            "hash" = "sha512-yUxdHHYuf+LfulylVIgGi1p4hOd67Xe8nBg+edTuBxgIz/seijLoilSJ2XO3z00pS5lF27aNT4iMWvtAFtTmAA==";
+        };
+        _2G730Fzk = {
+            "id" = "2G730Fzk";
+            "file" = "toggleable_enchantments-fabric-26.4-1.0.5.jar";
+            "hash" = "sha512-PK1eyFOoBSQ1o0D0B0RvekiXjOombpuz0KBPIjF+uY2EX0pJFThK7dLPxxps6rBw6zNlV7xSVPVZrGnZPTsI7g==";
+        };
     in {
         "8jcFnJij" = _8jcFnJij;
         "LyBGQhlq" = _LyBGQhlq;
@@ -146,6 +156,8 @@ let
         "zAjTLjOb" = _zAjTLjOb;
         "mLoAg4J7" = _mLoAg4J7;
         "kjl7dDNJ" = _kjl7dDNJ;
+        "LdyqJv5c" = _LdyqJv5c;
+        "2G730Fzk" = _2G730Fzk;
         "neoforge-1.21.1" = _1VlfYeAk;
         "neoforge-1.21.2" = _8oT7jcLO;
         "neoforge-1.21.3" = _8oT7jcLO;
@@ -157,6 +169,7 @@ let
         "neoforge-26.1.2" = _uAwU1PE8;
         "neoforge-26.2" = _RcS8gqGv;
         "neoforge-26.3" = _mLoAg4J7;
+        "neoforge-26.4" = _LdyqJv5c;
         "fabric-1.21.1" = _3EmeUJW4;
         "fabric-1.21.5" = _dVCgmsd4;
         "fabric-1.21.8" = _mUAVr31i;
@@ -165,11 +178,12 @@ let
         "fabric-26.1.2" = _sPiBzE7R;
         "fabric-26.2" = _zAjTLjOb;
         "fabric-26.3" = _kjl7dDNJ;
+        "fabric-26.4" = _2G730Fzk;
         "pkg-1.0.2" = _LyBGQhlq;
         "pkg-1.0.3" = _8oT7jcLO;
         "pkg-1.0.4" = _5jzw5tPr;
-        "pkg-1.0.5" = _kjl7dDNJ;
-        "default" = _kjl7dDNJ;
+        "pkg-1.0.5" = _2G730Fzk;
+        "default" = _2G730Fzk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "toggleable-enchantments";

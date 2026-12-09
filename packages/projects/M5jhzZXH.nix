@@ -131,6 +131,11 @@ let
             "file" = "thunderbolt-forge-1.20.1-2.0.5.jar";
             "hash" = "sha512-bVJ+k8O2r3VcKZ1lkJ2SIsCGfI0t08UNzh++jDvd3DrBPsPIfh7JOUrNn7C6JKhQjfSd6XEFnI4VoYtGYMcf2A==";
         };
+        _zzGMQNC0 = {
+            "id" = "zzGMQNC0";
+            "file" = "thunderbolt-2.0.4.jar";
+            "hash" = "sha512-sUl9Q3FOHvwmSTKPH7G7MlSn6CB0XXuGu9eBds/oaqNu69bTgPOVrXxCgk5+eDXHeDUYzG1JeJ2X0NUpgcS5Aw==";
+        };
     in {
         "abh5u8xl" = _abh5u8xl;
         "MQBdRAju" = _MQBdRAju;
@@ -158,7 +163,8 @@ let
         "Z9Rv1fnY" = _Z9Rv1fnY;
         "9r0C4yq7" = _9r0C4yq7;
         "v6bJHg61" = _v6bJHg61;
-        "neoforge-1.21.1" = _i3H7uX2O;
+        "zzGMQNC0" = _zzGMQNC0;
+        "neoforge-1.21.1" = _zzGMQNC0;
         "forge-1.20.1" = _v6bJHg61;
         "pkg-0.0.1-alpha" = _abh5u8xl;
         "pkg-1.0.1" = _MQBdRAju;
@@ -185,7 +191,8 @@ let
         "pkg-2.0.3-forge.1.20.1" = _Z9Rv1fnY;
         "pkg-2.0.4-forge.1.20.1" = _9r0C4yq7;
         "pkg-2.0.5-forge.1.20.1" = _v6bJHg61;
-        "default" = _v6bJHg61;
+        "pkg-2.0.4" = _zzGMQNC0;
+        "default" = _zzGMQNC0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thunderbolt-core";

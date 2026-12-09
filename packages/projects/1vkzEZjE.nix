@@ -536,6 +536,16 @@ let
             "file" = "forgivingvoid-neoforge-26.3-26.3.0.2.jar";
             "hash" = "sha512-8As3W48ohJlrJZ0ysseufeF4upi3KtN4fSRBv+iNOhsNEBpWK/LAHjDrLXneN5rxNulambtthG+fRWqms5TwOw==";
         };
+        _3Ujjm62P = {
+            "id" = "3Ujjm62P";
+            "file" = "forgivingvoid-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-J6lesiLc9HKWEZLvx15wJdYIxqYkx9VSt9y+/y8zU83X9CxFtI7Vs1zig5aj199gqK/0bJ67AH8zvWzavFi0RQ==";
+        };
+        _nVgzCnhN = {
+            "id" = "nVgzCnhN";
+            "file" = "forgivingvoid-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-MeNh1d9DaYL5VA8aryHLpIuEJMNLEEm9THSZnW8oArDsa1f9CtLSbn3kLllmN/Qrkgr2DYzpWo/BfRXEHuFfVQ==";
+        };
     in {
         "5YIBJzUn" = _5YIBJzUn;
         "GcRHrfZg" = _GcRHrfZg;
@@ -644,6 +654,8 @@ let
         "1yavTkXm" = _1yavTkXm;
         "OOJw6DaH" = _OOJw6DaH;
         "KMKkqR73" = _KMKkqR73;
+        "3Ujjm62P" = _3Ujjm62P;
+        "nVgzCnhN" = _nVgzCnhN;
         "fabric-1.19" = _5YIBJzUn;
         "fabric-1.19.1" = _5YIBJzUn;
         "fabric-1.19.2" = _5YIBJzUn;
@@ -674,6 +686,7 @@ let
         "fabric-26.1.2" = _C7sCkOkS;
         "fabric-26.2" = _rGLo1kRe;
         "fabric-26.3" = _OOJw6DaH;
+        "fabric-26.4" = _3Ujjm62P;
         "forge-1.19" = _GcRHrfZg;
         "forge-1.19.1" = _GcRHrfZg;
         "forge-1.19.2" = _GcRHrfZg;
@@ -716,6 +729,7 @@ let
         "neoforge-26.1.2" = _Nk8ziAyE;
         "neoforge-26.2" = _1yavTkXm;
         "neoforge-26.3" = _KMKkqR73;
+        "neoforge-26.4" = _nVgzCnhN;
         "pkg-7.0.0+fabric-1.19" = _5YIBJzUn;
         "pkg-7.0.0+forge-1.19" = _GcRHrfZg;
         "pkg-8.0.1+fabric-1.19.3" = _BKElCxsz;
@@ -823,7 +837,9 @@ let
         "pkg-26.2.0.2+neoforge-26.2" = _1yavTkXm;
         "pkg-26.3.0.2+fabric-26.3" = _OOJw6DaH;
         "pkg-26.3.0.2+neoforge-26.3" = _KMKkqR73;
-        "default" = _KMKkqR73;
+        "pkg-26.4.0.1+fabric-26.4" = _3Ujjm62P;
+        "pkg-26.4.0.1+neoforge-26.4" = _nVgzCnhN;
+        "default" = _nVgzCnhN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forgiving-void";

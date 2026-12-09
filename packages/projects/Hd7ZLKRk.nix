@@ -211,6 +211,11 @@ let
             "file" = "google-chat-26.3.0.jar";
             "hash" = "sha512-qYqkd/P3eZydZNQzIsDPZIOjThgpW7FqvZ1mU/K61lin7b2I2qhkrrAfKf3ZNtQdTBKW8lNu+tnu7PLrkjT8GQ==";
         };
+        _GLTkSb98 = {
+            "id" = "GLTkSb98";
+            "file" = "google-chat-26.4.0.jar";
+            "hash" = "sha512-FQsmdIcNcprUZyLImRtlnd/FZw028LiTqo9LDtOiVGcZlwlvSfQ2Cwia9B+6JooR1sk/lXBw1tlTuXZxHu8LBw==";
+        };
     in {
         "rHZv4aol" = _rHZv4aol;
         "fWHgJrtQ" = _fWHgJrtQ;
@@ -254,6 +259,7 @@ let
         "vl31VDpU" = _vl31VDpU;
         "mp9vtFNS" = _mp9vtFNS;
         "g3IOrubQ" = _g3IOrubQ;
+        "GLTkSb98" = _GLTkSb98;
         "fabric-1.18.1" = _rHZv4aol;
         "fabric-1.18.2" = _TZqBOUAH;
         "fabric-1.19" = _lJSLGfYa;
@@ -285,6 +291,7 @@ let
         "fabric-26.1.2" = _vl31VDpU;
         "fabric-26.2" = _mp9vtFNS;
         "fabric-26.3" = _g3IOrubQ;
+        "fabric-26.4" = _GLTkSb98;
         "pkg-0.1.0" = _rHZv4aol;
         "pkg-0.1.1" = _fWHgJrtQ;
         "pkg-0.1.2" = _2BHAWLUK;
@@ -327,7 +334,8 @@ let
         "pkg-26.1.0" = _vl31VDpU;
         "pkg-26.2.0" = _mp9vtFNS;
         "pkg-26.3.0" = _g3IOrubQ;
-        "default" = _g3IOrubQ;
+        "pkg-26.4.0" = _GLTkSb98;
+        "default" = _GLTkSb98;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "google-chat";

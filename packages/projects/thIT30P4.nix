@@ -11,19 +11,27 @@ let
             "file" = "Glowing 3D Armor x FA.zip";
             "hash" = "sha512-NTQOIq1lFKtVsUX9o6gbWcm57jOTjRFh0GSl252gb4NBOPl1nWDm2ilsqjqjEDEcayOsfIG16WNfpgWcAHBIdw==";
         };
+        _b6o9j6Gt = {
+            "id" = "b6o9j6Gt";
+            "file" = "Glowing 3D Armor - FA.zip";
+            "hash" = "sha512-tlW3PR2YlZ4S7hgqMS0ySkBQcC1FWXqnT7U489mPAnzvH1FHhhfB/yRCV7kemye4JPY7H0nYWV8OD7Mad+/ZwA==";
+        };
     in {
         "bsU3iTN1" = _bsU3iTN1;
         "JxfVzXEU" = _JxfVzXEU;
-        "minecraft-1.21.9" = _JxfVzXEU;
-        "minecraft-1.21.10" = _JxfVzXEU;
-        "minecraft-1.21.11" = _JxfVzXEU;
-        "minecraft-26.1" = _JxfVzXEU;
-        "minecraft-26.1.1" = _JxfVzXEU;
-        "minecraft-26.1.2" = _JxfVzXEU;
-        "minecraft-26.2" = _JxfVzXEU;
-        "minecraft-26.3" = _JxfVzXEU;
+        "b6o9j6Gt" = _b6o9j6Gt;
+        "minecraft-1.21.9" = _b6o9j6Gt;
+        "minecraft-1.21.10" = _b6o9j6Gt;
+        "minecraft-1.21.11" = _b6o9j6Gt;
+        "minecraft-26.1" = _b6o9j6Gt;
+        "minecraft-26.1.1" = _b6o9j6Gt;
+        "minecraft-26.1.2" = _b6o9j6Gt;
+        "minecraft-26.2" = _b6o9j6Gt;
+        "minecraft-26.3" = _b6o9j6Gt;
+        "minecraft-26.4" = _b6o9j6Gt;
         "pkg-1.0" = _JxfVzXEU;
-        "default" = _JxfVzXEU;
+        "pkg-1.0.1" = _b6o9j6Gt;
+        "default" = _b6o9j6Gt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glowing-3d-armor-fa";

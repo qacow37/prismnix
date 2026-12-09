@@ -406,6 +406,16 @@ let
             "file" = "BetterSnowball-1.2.3-26.3-Forge.jar";
             "hash" = "sha512-vwMZ9YazsuRlVx9TLGpCKWVqtlYOnQQdu6UDidVOB/lMGyeU8zJm5/K7Bv6xpS+UlwnyG/9eqO3QXp8tZCJA8g==";
         };
+        _uRhn1kCC = {
+            "id" = "uRhn1kCC";
+            "file" = "BetterSnowball-1.2.3-26.4-Fabric.jar";
+            "hash" = "sha512-IKtb+h2XVF2qVRwq76rJ76LL1s7YSatFLKWc/lzA03xaDO4+3bEMk66WtdWPM7QDWuxS7QeIT+bBHbqCnkCmCg==";
+        };
+        _hTIJhfsx = {
+            "id" = "hTIJhfsx";
+            "file" = "BetterSnowball-1.2.3-26.4-NeoForge.jar";
+            "hash" = "sha512-/RvYB6dyg31a1lGYrJy4bQEeRdr5+X4HJdP6yrVKW7yhaE77PUfXALeJiJNKaQau3/8gqhtgDXlQXN90b0HoAw==";
+        };
     in {
         "KWFc59Nk" = _KWFc59Nk;
         "aVd8N5iv" = _aVd8N5iv;
@@ -488,6 +498,8 @@ let
         "DHZLFP0O" = _DHZLFP0O;
         "a8IIqk0L" = _a8IIqk0L;
         "zqkA85OC" = _zqkA85OC;
+        "uRhn1kCC" = _uRhn1kCC;
+        "hTIJhfsx" = _hTIJhfsx;
         "fabric-1.20" = _m6dGga6c;
         "fabric-1.20.1" = _fAuCF4X3;
         "fabric-1.20.2" = _x9G74r2W;
@@ -510,6 +522,7 @@ let
         "fabric-26.1.2" = _cHgEENI7;
         "fabric-26.2" = _COpFlEwU;
         "fabric-26.3" = _DHZLFP0O;
+        "fabric-26.4" = _uRhn1kCC;
         "forge-1.20" = _JIgGnzTg;
         "forge-1.20.1" = _9VJlaIiU;
         "forge-1.20.2" = _pHHO14xc;
@@ -551,6 +564,7 @@ let
         "neoforge-26.1.2" = _EEgxW8yr;
         "neoforge-26.2" = _PTtFpUw8;
         "neoforge-26.3" = _a8IIqk0L;
+        "neoforge-26.4" = _hTIJhfsx;
         "pkg-1.20.1-1.0.0-Fabric" = _KWFc59Nk;
         "pkg-1.0.0-1.20.1-Forge" = _VBwVHvYC;
         "pkg-1.20.2-1.0.1-Fabric" = _x9G74r2W;
@@ -625,7 +639,9 @@ let
         "pkg-1.2.3-26.3-Fabric" = _DHZLFP0O;
         "pkg-1.2.3-26.3-NeoForge" = _a8IIqk0L;
         "pkg-1.2.3-26.3-Forge" = _zqkA85OC;
-        "default" = _zqkA85OC;
+        "pkg-1.2.3-26.4-Fabric" = _uRhn1kCC;
+        "pkg-1.2.3-26.4-NeoForge" = _hTIJhfsx;
+        "default" = _hTIJhfsx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-snowball";

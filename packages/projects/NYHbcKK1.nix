@@ -211,6 +211,11 @@ let
             "file" = "reap-neoforge-1.1.5+26.3.jar";
             "hash" = "sha512-gY1wDmriPee0Boms3E6E3fFHjOoleAAmoWPY9DYsLkfhPFrZv5qIHoP9QdIi1BNPELjcCo4ncIsPBXdVeORc/w==";
         };
+        _YW4mO15i = {
+            "id" = "YW4mO15i";
+            "file" = "reap-neoforge-1.1.5+26.4.jar";
+            "hash" = "sha512-1J3LNAWdd7I6NrRWNjEsq55BrZxT44/nocew9/qqxkzDwHxuPlKRL0H69e4tbBL60WfTlkurmD/Mil8q6JdeHw==";
+        };
     in {
         "qJykumKt" = _qJykumKt;
         "GSWA8MlK" = _GSWA8MlK;
@@ -254,6 +259,7 @@ let
         "MGtocDwT" = _MGtocDwT;
         "axZncwOV" = _axZncwOV;
         "chB5qDQk" = _chB5qDQk;
+        "YW4mO15i" = _YW4mO15i;
         "forge-1.19" = _GSWA8MlK;
         "forge-1.19.1" = _YH5wIrxC;
         "forge-1.19.2" = _L2WioUxf;
@@ -284,6 +290,7 @@ let
         "neoforge-26.1.2" = _UoVVuKQQ;
         "neoforge-26.2" = _MGtocDwT;
         "neoforge-26.3" = _chB5qDQk;
+        "neoforge-26.4" = _YW4mO15i;
         "pkg-forge-1.19-1.0.0" = _qJykumKt;
         "pkg-forge-1.19-1.0.1" = _GSWA8MlK;
         "pkg-forge-1.19.1-1.0.0" = _YH5wIrxC;
@@ -326,7 +333,8 @@ let
         "pkg-neoforge-1.1.4+26.2" = _MGtocDwT;
         "pkg-neoforge-1.1.4+26.3" = _axZncwOV;
         "pkg-neoforge-1.1.5+26.3" = _chB5qDQk;
-        "default" = _chB5qDQk;
+        "pkg-neoforge-1.1.5+26.4" = _YW4mO15i;
+        "default" = _YW4mO15i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reap-mod";

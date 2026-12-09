@@ -731,6 +731,16 @@ let
             "file" = "melancholic_hunger-2.0.7-26.2-fabric.jar";
             "hash" = "sha512-zz+vZunqm8FS71Jb8/QPQahncd+OSIXWQ3AEtA4G78g7yG+zJ7JzB5RSaUUKt/kDDINMm4LeplWFXME55OmMAQ==";
         };
+        _ntBy0a65 = {
+            "id" = "ntBy0a65";
+            "file" = "melancholic_hunger-2.0.8-26.1-neoforge.jar";
+            "hash" = "sha512-D6wGtnlWJl8Jxe+Rtkqk0LETvv2bH+6uTG0JDNJLqZ4eESWV0qXfem9ID0KXP+4PM6wKy25X/QBIuJKq5QoWFg==";
+        };
+        _pLEHlrbV = {
+            "id" = "pLEHlrbV";
+            "file" = "melancholic_hunger-2.0.7-26.4-fabric.jar";
+            "hash" = "sha512-kWNlVlpX4rL0tSFLBO49tzpT7ysprAYV1rtjPfS83iSBry2pchuOX7bnqA6J4fpinzinB5XpFW9lxmymb8hqfA==";
+        };
     in {
         "hpXOUk6P" = _hpXOUk6P;
         "idMmV79q" = _idMmV79q;
@@ -878,6 +888,8 @@ let
         "tPu2rYwS" = _tPu2rYwS;
         "2ZYWG25t" = _2ZYWG25t;
         "FbB1NuTc" = _FbB1NuTc;
+        "ntBy0a65" = _ntBy0a65;
+        "pLEHlrbV" = _pLEHlrbV;
         "fabric-1.21" = _STsDYwnB;
         "fabric-1.21.1" = _ETMBn3jc;
         "fabric-1.21.4" = _OnvC1wRe;
@@ -895,10 +907,11 @@ let
         "fabric-26.1.2" = _fh5zsp4B;
         "fabric-26.2" = _FbB1NuTc;
         "fabric-26.3" = _O3p1rgpE;
+        "fabric-26.4" = _pLEHlrbV;
         "neoforge-1.21.1" = _yabR7XEy;
-        "neoforge-26.1" = _1pdEmXju;
-        "neoforge-26.1.1" = _1pdEmXju;
-        "neoforge-26.1.2" = _1pdEmXju;
+        "neoforge-26.1" = _ntBy0a65;
+        "neoforge-26.1.1" = _ntBy0a65;
+        "neoforge-26.1.2" = _ntBy0a65;
         "forge-1.20.1" = _2ZYWG25t;
         "pkg-1.0" = _f3YsPfhE;
         "pkg-1.1" = _Ugts3CGh;
@@ -938,8 +951,9 @@ let
         "pkg-1.5.7" = _OnvC1wRe;
         "pkg-1.6.2" = _XzsphKku;
         "pkg-1.8.7" = _7krV1mXr;
-        "pkg-2.0.7" = _FbB1NuTc;
-        "default" = _FbB1NuTc;
+        "pkg-2.0.7" = _pLEHlrbV;
+        "pkg-2.0.8" = _ntBy0a65;
+        "default" = _pLEHlrbV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "melancholic_hunger";

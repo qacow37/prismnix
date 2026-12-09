@@ -461,6 +461,16 @@ let
             "file" = "fertilization-neoforge-26.2-26.2.0.4.jar";
             "hash" = "sha512-KhKTAkDknBeOUHmLBxrf0z1wdrZwyuvH5TUOiwLxx/7RJ53lvzXDzyxQVPSNWjHGz+EQ9Pdut4wZ1oQhLBOo6A==";
         };
+        _SknAScWv = {
+            "id" = "SknAScWv";
+            "file" = "fertilization-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-QlLB9Ox2AkDOcF0YbHluzZr1tTkXLHlEYxhn6uKJsBPuwe+U4RQs8uTbeCxVPFBLMLdycRWRbl1598UJ4zecbQ==";
+        };
+        _PQEaVKJn = {
+            "id" = "PQEaVKJn";
+            "file" = "fertilization-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-NwMTk6ijZwGay5gsfxeE8cV6WZuNpIo0az4xhfNW2Q1t+XdIcIGMWGCBGJ1T2xC4RRis0JGornviNWNvanlhfA==";
+        };
     in {
         "vIDwsZo8" = _vIDwsZo8;
         "DbZYwwGv" = _DbZYwwGv;
@@ -554,6 +564,8 @@ let
         "hivFAzgI" = _hivFAzgI;
         "wQkiVPKk" = _wQkiVPKk;
         "AGxKrOUp" = _AGxKrOUp;
+        "SknAScWv" = _SknAScWv;
+        "PQEaVKJn" = _PQEaVKJn;
         "forge-1.19" = _vIDwsZo8;
         "forge-1.19.1" = _vIDwsZo8;
         "forge-1.19.2" = _vIDwsZo8;
@@ -606,6 +618,7 @@ let
         "fabric-26.1.2" = _jbf3vCAv;
         "fabric-26.2" = _wQkiVPKk;
         "fabric-26.3" = _MtRelsdO;
+        "fabric-26.4" = _SknAScWv;
         "neoforge-1.20.2" = _oIQjtL3K;
         "neoforge-1.20.4" = _Y09vM6oL;
         "neoforge-1.20.6" = _nEefGWRf;
@@ -626,6 +639,7 @@ let
         "neoforge-26.1.2" = _hivFAzgI;
         "neoforge-26.2" = _AGxKrOUp;
         "neoforge-26.3" = _sacOJObS;
+        "neoforge-26.4" = _PQEaVKJn;
         "pkg-9.0.0+forge-1.19" = _vIDwsZo8;
         "pkg-9.0.0+fabric-1.19" = _DbZYwwGv;
         "pkg-10.0.0+fabric-1.19.3" = _8iLdf3MC;
@@ -718,7 +732,9 @@ let
         "pkg-26.1.2.3+neoforge-26.1.2" = _hivFAzgI;
         "pkg-26.2.0.4+fabric-26.2" = _wQkiVPKk;
         "pkg-26.2.0.4+neoforge-26.2" = _AGxKrOUp;
-        "default" = _AGxKrOUp;
+        "pkg-26.4.0.1+fabric-26.4" = _SknAScWv;
+        "pkg-26.4.0.1+neoforge-26.4" = _PQEaVKJn;
+        "default" = _PQEaVKJn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fertilization";

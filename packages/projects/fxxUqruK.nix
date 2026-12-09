@@ -161,6 +161,11 @@ let
             "file" = "voxy-0.2.20-beta.jar";
             "hash" = "sha512-q1AgF7MkHhMHcXykJrpWTxRQ3bfZ036VdZ5X7l7cfLAUqkhij1H2AQ/9KkENrfH07qe6hsDaYjMFnAphIBV6AQ==";
         };
+        _5tsTC1sY = {
+            "id" = "5tsTC1sY";
+            "file" = "voxy-0.2.21-beta.jar";
+            "hash" = "sha512-uWINSvzEZeYu5PoVQvU71QmmRdEiv7EXXzko24Yl2j0drKChOJ6TLTHV2aA6mN3EVNOmy8bbO2CP/45f+2Giiw==";
+        };
     in {
         "pLjgjIpO" = _pLjgjIpO;
         "JxZK65ko" = _JxZK65ko;
@@ -194,6 +199,7 @@ let
         "Zt3LPI0b" = _Zt3LPI0b;
         "LzyXnE51" = _LzyXnE51;
         "iIrM8ZKQ" = _iIrM8ZKQ;
+        "5tsTC1sY" = _5tsTC1sY;
         "fabric-1.20.4" = _pSAhmtO2;
         "fabric-1.21.6" = _PUzawk52;
         "fabric-1.21.7" = _PUzawk52;
@@ -205,7 +211,7 @@ let
         "fabric-26.1.1" = _tIs0IXaN;
         "fabric-26.1.2" = _Zt3LPI0b;
         "fabric-26.2" = _LzyXnE51;
-        "fabric-26.3" = _iIrM8ZKQ;
+        "fabric-26.3" = _5tsTC1sY;
         "pkg-0.1.0-alpha" = _pLjgjIpO;
         "pkg-0.1.1-alpha" = _JxZK65ko;
         "pkg-0.1.2-alpha" = _NmD6dBH7;
@@ -233,7 +239,8 @@ let
         "pkg-0.2.18-beta" = _Zt3LPI0b;
         "pkg-0.2.19-beta" = _LzyXnE51;
         "pkg-0.2.20-beta" = _iIrM8ZKQ;
-        "default" = _iIrM8ZKQ;
+        "pkg-0.2.21-beta" = _5tsTC1sY;
+        "default" = _5tsTC1sY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voxy";

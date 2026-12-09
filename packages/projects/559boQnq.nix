@@ -101,6 +101,16 @@ let
             "file" = "blurserveraddress-neoforge-1.4.0+mc26.3.jar";
             "hash" = "sha512-xy7+Pqj28M0EP5RbIzlifBFn31oDQeQ5/8AvoLZh0yjuOI+4IWAGgmfPt+Vp5sx24p7xLsN2/UB07soYQ5O6BA==";
         };
+        _YGPebJba = {
+            "id" = "YGPebJba";
+            "file" = "blurserveraddress-neoforge-1.5.0+mc26.4.jar";
+            "hash" = "sha512-eFkZpqSuT0/uC31cFT8r/H0uI7llAfkQv9DHy2akItUN3AS+sWf1VoxKzxs12xhIOwPrePx0BPppCJIKBOv1Bw==";
+        };
+        _rxr37Vcf = {
+            "id" = "rxr37Vcf";
+            "file" = "blurserveraddress-fabric-1.5.0+mc26.4.jar";
+            "hash" = "sha512-7vdULZdiTClbFMbeIkDB2rJZ5V1DFz9tDczaWqQ6uXgY5qgRbtK77PHllF0UlWO34vQhBxaj9I0ai01Ur0LXjw==";
+        };
     in {
         "qlLGFTPz" = _qlLGFTPz;
         "jz6NFbfq" = _jz6NFbfq;
@@ -122,6 +132,8 @@ let
         "OatL6QyG" = _OatL6QyG;
         "dxMVl3tu" = _dxMVl3tu;
         "z7xgtH04" = _z7xgtH04;
+        "YGPebJba" = _YGPebJba;
+        "rxr37Vcf" = _rxr37Vcf;
         "fabric-1.20.1" = _qlLGFTPz;
         "fabric-1.20.2" = _jz6NFbfq;
         "fabric-1.20.4" = _xGHTTGzw;
@@ -144,6 +156,7 @@ let
         "fabric-26.1.2" = _OatL6QyG;
         "fabric-26.2" = _OatL6QyG;
         "fabric-26.3" = _dxMVl3tu;
+        "fabric-26.4" = _rxr37Vcf;
         "quilt-1.20.1" = _qlLGFTPz;
         "quilt-1.20.2" = _jz6NFbfq;
         "quilt-1.20.4" = _xGHTTGzw;
@@ -166,6 +179,7 @@ let
         "quilt-26.1.2" = _OatL6QyG;
         "quilt-26.2" = _OatL6QyG;
         "quilt-26.3" = _dxMVl3tu;
+        "quilt-26.4" = _rxr37Vcf;
         "neoforge-1.21.1" = _gWzhxym9;
         "neoforge-1.21.2" = _6j1wGyeI;
         "neoforge-1.21.3" = _6j1wGyeI;
@@ -182,6 +196,7 @@ let
         "neoforge-26.1.2" = _BlaRNWIT;
         "neoforge-26.2" = _BlaRNWIT;
         "neoforge-26.3" = _z7xgtH04;
+        "neoforge-26.4" = _YGPebJba;
         "pkg-mc1.20.1-1.0.0" = _qlLGFTPz;
         "pkg-mc1.20.2-1.0.0" = _jz6NFbfq;
         "pkg-mc1.20.4-1.0.0" = _5engCm4O;
@@ -202,7 +217,9 @@ let
         "pkg-mc26.1-1.3.0-fabric" = _OatL6QyG;
         "pkg-mc26.3-1.4.0-fabric" = _dxMVl3tu;
         "pkg-mc26.3-1.4.0-neoforge" = _z7xgtH04;
-        "default" = _z7xgtH04;
+        "pkg-mc26.4-1.5.0-neoforge" = _YGPebJba;
+        "pkg-mc26.4-1.5.0-fabric" = _rxr37Vcf;
+        "default" = _rxr37Vcf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blur-server-address";

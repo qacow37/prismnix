@@ -21,34 +21,54 @@ let
             "file" = "map-preview-icons-0.2.0.jar";
             "hash" = "sha512-KQcIhKBz2msv90uKG6Vz2YffPf7gSN46oszvkCTF5hi5QlxjB/xE0AwKIZ9DBctGl+lIGNVq3eFxNrerTWBOQA==";
         };
+        _19XuAOek = {
+            "id" = "19XuAOek";
+            "file" = "mappreviewicons_v0.3.0_data_pack.zip";
+            "hash" = "sha512-9noISwdiMLHe6PiqO79NTa4K4pi820JHF6hsr5jXkZOgVYyIxGvKtp+MG/mVbZ1k2UhfhkyMpaK+T/c1YfDDOw==";
+        };
+        _rSajkvrY = {
+            "id" = "rSajkvrY";
+            "file" = "map-preview-icons-0.3.0.jar";
+            "hash" = "sha512-FiVaz3p7EqxceKZGO939poFHwmMxfOVLimnSe1TzqVVqxJRfbuAU9wQsqUYbvJ7ep1MSK5ULakEu1LqpkCF2vw==";
+        };
     in {
         "HCZ0bnrt" = _HCZ0bnrt;
         "9azkUMnn" = _9azkUMnn;
         "wEAjXDBX" = _wEAjXDBX;
         "trXaI0U0" = _trXaI0U0;
+        "19XuAOek" = _19XuAOek;
+        "rSajkvrY" = _rSajkvrY;
         "datapack-26.3-pre-2" = _HCZ0bnrt;
         "datapack-26.3-pre-3" = _HCZ0bnrt;
         "datapack-26.3" = _wEAjXDBX;
+        "datapack-26.4" = _19XuAOek;
         "minecraft-26.3-pre-2" = _HCZ0bnrt;
         "minecraft-26.3-pre-3" = _HCZ0bnrt;
         "minecraft-26.3" = _wEAjXDBX;
+        "minecraft-26.4" = _19XuAOek;
         "fabric-26.3-pre-2" = _9azkUMnn;
         "fabric-26.3-pre-3" = _9azkUMnn;
         "fabric-26.3" = _trXaI0U0;
+        "fabric-26.4" = _rSajkvrY;
         "forge-26.3-pre-2" = _9azkUMnn;
         "forge-26.3-pre-3" = _9azkUMnn;
         "forge-26.3" = _trXaI0U0;
+        "forge-26.4" = _rSajkvrY;
         "neoforge-26.3-pre-2" = _9azkUMnn;
         "neoforge-26.3-pre-3" = _9azkUMnn;
         "neoforge-26.3" = _trXaI0U0;
+        "neoforge-26.4" = _rSajkvrY;
         "quilt-26.3-pre-2" = _9azkUMnn;
         "quilt-26.3-pre-3" = _9azkUMnn;
         "quilt-26.3" = _trXaI0U0;
+        "quilt-26.4" = _rSajkvrY;
         "pkg-0.1.0" = _HCZ0bnrt;
         "pkg-0.1.0+mod" = _9azkUMnn;
         "pkg-0.2.0" = _wEAjXDBX;
         "pkg-0.2.0+mod" = _trXaI0U0;
-        "default" = _trXaI0U0;
+        "pkg-0.3.0" = _19XuAOek;
+        "pkg-0.3.0+mod" = _rSajkvrY;
+        "default" = _rSajkvrY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "map-preview-icons";

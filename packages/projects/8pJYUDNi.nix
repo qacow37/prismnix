@@ -886,6 +886,11 @@ let
             "file" = "chatting-3.2.8+26.3.jar";
             "hash" = "sha512-wRrQYejxNYOgnUaluJjEin2cRQWX0FpyhBl/o4FZdGFScztzmA49OS1FO7rXs1D4+/PR5oaWMWZ8k1OXQx4b3w==";
         };
+        _ttMsS2Iz = {
+            "id" = "ttMsS2Iz";
+            "file" = "chatting-3.2.9+26.4.jar";
+            "hash" = "sha512-Ln9xM5+Um+VTVl6g+KfRYwfiicUytowUHrxQeHg7Tg54fCkkQScm+6XZoZdOpJfj/Mii8+3imXrHtFey6EH6Zw==";
+        };
     in {
         "GQANlg7p" = _GQANlg7p;
         "ZV8EECKb" = _ZV8EECKb;
@@ -1064,6 +1069,7 @@ let
         "joa3qrJm" = _joa3qrJm;
         "YrXvzlI2" = _YrXvzlI2;
         "xCWOdQ4Y" = _xCWOdQ4Y;
+        "ttMsS2Iz" = _ttMsS2Iz;
         "forge-1.8.9" = _TaaTviAI;
         "fabric-26.1" = _joa3qrJm;
         "fabric-26.1.1" = _joa3qrJm;
@@ -1076,6 +1082,7 @@ let
         "fabric-1.21.4" = _UzrP1wZh;
         "fabric-1.21.10" = _knNfk0Wu;
         "fabric-26.3" = _xCWOdQ4Y;
+        "fabric-26.4" = _ttMsS2Iz;
         "ornithe-1.8.9" = _nna6mwUl;
         "pkg-v1.4.1" = _GQANlg7p;
         "pkg-v1.4.2-beta5" = _ZV8EECKb;
@@ -1106,7 +1113,8 @@ let
         "pkg-v3.2.6" = _8Jk0ArWd;
         "pkg-v3.2.7" = _S8Gybkhm;
         "pkg-v3.2.8" = _xCWOdQ4Y;
-        "default" = _xCWOdQ4Y;
+        "pkg-v3.2.9" = _ttMsS2Iz;
+        "default" = _ttMsS2Iz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chatting";

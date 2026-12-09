@@ -91,6 +91,11 @@ let
             "file" = "Mace Enchant Indicator [2.0.2].zip";
             "hash" = "sha512-GGTKeLjRfeDcgndgBGQI7U3H5hG9byMMUBDWZf1EadmITlZXSKjj5Xt4B12HI92CfKJLQWVl9v3z4DW2+/Zi+g==";
         };
+        _tUR1ZZeN = {
+            "id" = "tUR1ZZeN";
+            "file" = "Mace Enchant Indicator [2.0.3].zip";
+            "hash" = "sha512-qpUu9LxqwMB1hK0pnrGxyOTXvUk7gJ//fuwq1es/d5y3afz5b7L+z2O2sostnSb0lf0CsWHrt1rfynUrGVkHFw==";
+        };
     in {
         "LQ1rwd69" = _LQ1rwd69;
         "2a28Fl8J" = _2a28Fl8J;
@@ -110,6 +115,7 @@ let
         "QLTgapMp" = _QLTgapMp;
         "qB0iCsCE" = _qB0iCsCE;
         "UVLiF3Og" = _UVLiF3Og;
+        "tUR1ZZeN" = _tUR1ZZeN;
         "minecraft-24w33a" = _vQRBdEHF;
         "minecraft-24w34a" = _vQRBdEHF;
         "minecraft-24w35a" = _vQRBdEHF;
@@ -186,6 +192,7 @@ let
         "minecraft-26.3-rc-2" = _qB0iCsCE;
         "minecraft-26.3-rc-3" = _qB0iCsCE;
         "minecraft-26.3" = _UVLiF3Og;
+        "minecraft-26.4" = _tUR1ZZeN;
         "pkg-1.0.0" = _LQ1rwd69;
         "pkg-1.0.1" = _2a28Fl8J;
         "pkg-1.0.2-DEV1" = _OZHnR09x;
@@ -204,7 +211,8 @@ let
         "pkg-2.0.2-PREV1" = _QLTgapMp;
         "pkg-2.0.2-PREV2" = _qB0iCsCE;
         "pkg-2.0.2" = _UVLiF3Og;
-        "default" = _UVLiF3Og;
+        "pkg-2.0.3" = _tUR1ZZeN;
+        "default" = _tUR1ZZeN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mace-enchant-indicator";

@@ -1606,6 +1606,31 @@ let
             "file" = "ohmega-1.5.22-fabric-mc26.3.jar";
             "hash" = "sha512-7cranpwZLenAXmOZRcoy5IwJGsJk4GpceFGhRzZILuO8ck3a1WI2uiH/JtZSNbQI2bSOEdsjAROUaVgkqq0j2g==";
         };
+        _Zo8ZzKM2 = {
+            "id" = "Zo8ZzKM2";
+            "file" = "ohmega-1.5.23-forge-mc26.3.jar";
+            "hash" = "sha512-38W+mARBSh9pt+7BxZscilKpuVnnomtqf5LrdU1Mtezk42fDTp0p+FWI8srRO1LBT6ft/UmAbf0jbG0p9wA5bg==";
+        };
+        _OYmEyAJS = {
+            "id" = "OYmEyAJS";
+            "file" = "ohmega-1.5.23-neoforge-mc26.3.jar";
+            "hash" = "sha512-YlEUSshrsz6rrW3I80wHtjYGeCzkZTh5hBoXJHTlbOGO6S3i1MdG/Tz4wpUxJ68XGFPtMbnXJj3gi97DzELtDg==";
+        };
+        _38bL7uw1 = {
+            "id" = "38bL7uw1";
+            "file" = "ohmega-1.5.23-fabric-mc26.3.jar";
+            "hash" = "sha512-t/K2p6snAfD80Dfus6w4n9d2jY48FoVYPmhmDHms9xlEh7gVgqbUxYjO3yDdRHvspqcSbF8TNV2IlqNjQ+yQ4A==";
+        };
+        _pycchso5 = {
+            "id" = "pycchso5";
+            "file" = "ohmega-1.5.23-neoforge-mc26.4.jar";
+            "hash" = "sha512-CUYonOIt4tYDwtKqLTGSQJ6FswHTH6ZwTIcAD1nwYYQFxUOsuTXIlUSqgJJMxTs8OaoygEC+ojRZwyCxK42pgw==";
+        };
+        _1JFr304J = {
+            "id" = "1JFr304J";
+            "file" = "ohmega-1.5.23-fabric-mc26.4.jar";
+            "hash" = "sha512-fK1jpHnR4h1I3bPUEZwYzN+KZ2xY/in2ML1x+jUBOgTAV08yoHNDh3iEec1bGgnjeSLSuCzZg8auKvVluJzerw==";
+        };
     in {
         "mf5JanSo" = _mf5JanSo;
         "g89bF0h6" = _g89bF0h6;
@@ -1928,6 +1953,11 @@ let
         "DwbMwOPc" = _DwbMwOPc;
         "i0Ut0xdN" = _i0Ut0xdN;
         "u2PQBxVW" = _u2PQBxVW;
+        "Zo8ZzKM2" = _Zo8ZzKM2;
+        "OYmEyAJS" = _OYmEyAJS;
+        "38bL7uw1" = _38bL7uw1;
+        "pycchso5" = _pycchso5;
+        "1JFr304J" = _1JFr304J;
         "forge-1.21" = _PrYGWxyU;
         "forge-1.20.6" = _bfcp1ubj;
         "forge-1.20.3" = _iDNN0hvZ;
@@ -1957,7 +1987,7 @@ let
         "forge-26.1.1" = _nIIkChwv;
         "forge-26.1.2" = _nIIkChwv;
         "forge-26.2" = _46Nl5z3M;
-        "forge-26.3" = _i0Ut0xdN;
+        "forge-26.3" = _Zo8ZzKM2;
         "neoforge-1.21.1" = _bn7CAY4A;
         "neoforge-1.21.3" = _KXNYKBna;
         "neoforge-1.21.4" = _ETQzSUxG;
@@ -1975,7 +2005,8 @@ let
         "neoforge-26.1.1" = _wkIfycvx;
         "neoforge-26.1.2" = _wkIfycvx;
         "neoforge-26.2" = _qoNexXyk;
-        "neoforge-26.3" = _DwbMwOPc;
+        "neoforge-26.3" = _OYmEyAJS;
+        "neoforge-26.4" = _pycchso5;
         "fabric-1.21.1" = _JcybVQx5;
         "fabric-1.21.3" = _sjidwn4f;
         "fabric-1.21.4" = _X1UzMCbb;
@@ -2001,7 +2032,8 @@ let
         "fabric-26.1.1" = _Cvg4lumI;
         "fabric-26.1.2" = _Cvg4lumI;
         "fabric-26.2" = _yMTLTDbo;
-        "fabric-26.3" = _u2PQBxVW;
+        "fabric-26.3" = _38bL7uw1;
+        "fabric-26.4" = _1JFr304J;
         "pkg-1.1.0+mc1.21" = _mf5JanSo;
         "pkg-1.1.0+mc1.20.6" = _g89bF0h6;
         "pkg-1.1.0+mc1.20.3-1.20.4" = _Vu7V8heB;
@@ -2070,7 +2102,8 @@ let
         "pkg-1.5.21" = _ClXNshd9;
         "pkg-1.6.0-beta.19" = _qoNexXyk;
         "pkg-1.5.22" = _u2PQBxVW;
-        "default" = _u2PQBxVW;
+        "pkg-1.5.23" = _1JFr304J;
+        "default" = _1JFr304J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ohmega";

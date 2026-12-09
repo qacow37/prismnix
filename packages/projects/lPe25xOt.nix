@@ -186,6 +186,16 @@ let
             "file" = "Scatha-Pro v2.7 (MC 26.3).jar";
             "hash" = "sha512-g/Ms2BlNfZ9UUKb3VlRvikGZT0tk1tervXDQOHXRgJk12HAiEtOAkpB64HBNau8M+11IqlGYe3Bze5L+Z5KBww==";
         };
+        _rypGLR19 = {
+            "id" = "rypGLR19";
+            "file" = "Scatha-Pro v2.8 (MC 26.2).jar";
+            "hash" = "sha512-XhMNHg08O5qCj5vTn6J2T05EHNKdHx9fCFRvQlM/Ra/Cqfi0PKqxQQ3uAOK/aCK5AYcX7wrxdJMfqBgHf4FM5A==";
+        };
+        _LXmKATdH = {
+            "id" = "LXmKATdH";
+            "file" = "Scatha-Pro v2.8 (MC 26.3).jar";
+            "hash" = "sha512-tr3ESdeukD0PH4pnRHoGX+ltLyqCHqIGHViBdxxEki6dEouaa+AWkZJAhRvnh2DOgLf46/I7KrEQHh0/xOIbXQ==";
+        };
     in {
         "7Fsj9znk" = _7Fsj9znk;
         "avgfLoHB" = _avgfLoHB;
@@ -224,6 +234,8 @@ let
         "k0NvyZkF" = _k0NvyZkF;
         "FShc9tIM" = _FShc9tIM;
         "vNNMqXlA" = _vNNMqXlA;
+        "rypGLR19" = _rypGLR19;
+        "LXmKATdH" = _LXmKATdH;
         "forge-1.8.9" = _YCTI0zxf;
         "fabric-1.21.11" = _SU0LKCmG;
         "fabric-1.21.9" = _T7IBEiH1;
@@ -231,8 +243,8 @@ let
         "fabric-26.1.1" = _3MuAKvNJ;
         "fabric-26.1.2" = _3MuAKvNJ;
         "fabric-26.1" = _3MuAKvNJ;
-        "fabric-26.2" = _FShc9tIM;
-        "fabric-26.3" = _vNNMqXlA;
+        "fabric-26.2" = _rypGLR19;
+        "fabric-26.3" = _LXmKATdH;
         "pkg-1.2.3.1" = _7Fsj9znk;
         "pkg-1.3" = _avgfLoHB;
         "pkg-1.3.1" = _HrGCDh6y;
@@ -256,7 +268,8 @@ let
         "pkg-2.6" = _RiYZW32r;
         "pkg-2.6.1" = _k0NvyZkF;
         "pkg-2.7" = _vNNMqXlA;
-        "default" = _vNNMqXlA;
+        "pkg-2.8" = _LXmKATdH;
+        "default" = _LXmKATdH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scatha-pro";

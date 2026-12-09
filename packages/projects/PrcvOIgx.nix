@@ -136,6 +136,11 @@ let
             "file" = "Rethoughted Elytra.zip";
             "hash" = "sha512-CneqXKBF4EuZ1I9rfH7VKwy0oaLLWgsHspLhGz+vkdLgC3VOnbH0j15BxzC5Iw03pxRHN5uYXQhoetfl3S516g==";
         };
+        _5a2v0Qt6 = {
+            "id" = "5a2v0Qt6";
+            "file" = "Rethoughted Elytra.zip";
+            "hash" = "sha512-xkVe9P+1fBvopUIOLrdKrnxehx99DgIWPZUorlZyzXaBpORv9iIj0W9Oj2lADEN/nSfjLX0xZg07OF+rDqsBJg==";
+        };
     in {
         "5iD9yfyp" = _5iD9yfyp;
         "pH6vio6Y" = _pH6vio6Y;
@@ -164,6 +169,7 @@ let
         "fG5rgeX0" = _fG5rgeX0;
         "oiYtSrkt" = _oiYtSrkt;
         "E3I2nSq7" = _E3I2nSq7;
+        "5a2v0Qt6" = _5a2v0Qt6;
         "minecraft-1.19" = _4YPuhp5b;
         "minecraft-1.19.1" = _4YPuhp5b;
         "minecraft-1.19.2" = _4YPuhp5b;
@@ -185,14 +191,15 @@ let
         "minecraft-1.21.6" = _svdaQEkT;
         "minecraft-1.21.7" = _svdaQEkT;
         "minecraft-1.21.8" = _svdaQEkT;
-        "minecraft-1.21.9" = _QEq8YXBa;
-        "minecraft-1.21.10" = _QEq8YXBa;
-        "minecraft-1.21.11" = _QEq8YXBa;
-        "minecraft-26.1" = _fG5rgeX0;
-        "minecraft-26.1.1" = _fG5rgeX0;
-        "minecraft-26.1.2" = _fG5rgeX0;
-        "minecraft-26.2" = _oiYtSrkt;
-        "minecraft-26.3" = _E3I2nSq7;
+        "minecraft-1.21.9" = _5a2v0Qt6;
+        "minecraft-1.21.10" = _5a2v0Qt6;
+        "minecraft-1.21.11" = _5a2v0Qt6;
+        "minecraft-26.1" = _5a2v0Qt6;
+        "minecraft-26.1.1" = _5a2v0Qt6;
+        "minecraft-26.1.2" = _5a2v0Qt6;
+        "minecraft-26.2" = _5a2v0Qt6;
+        "minecraft-26.3" = _5a2v0Qt6;
+        "minecraft-26.4" = _5a2v0Qt6;
         "pkg-0.1" = _TqTevHJc;
         "pkg-0.2" = _pXtJ1X0p;
         "pkg-1.0" = _hrxTKect;
@@ -200,7 +207,8 @@ let
         "pkg-1.0c" = _svdaQEkT;
         "pkg-1.0d" = _nsAtwtvO;
         "pkg-1.1" = _E3I2nSq7;
-        "default" = _E3I2nSq7;
+        "pkg-1.1.1" = _5a2v0Qt6;
+        "default" = _5a2v0Qt6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rethoughted-elytra";

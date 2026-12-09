@@ -401,6 +401,16 @@ let
             "file" = "wunderreich-26.401.1-fabric.jar";
             "hash" = "sha512-D0929EWFFfOHLkw2VEyfXw3MGfvsCuQAM1mn1vmniTxWLzItqC0K6X0+Pywt1BC2PBAGT0tzdD/az4L0hUbYYg==";
         };
+        _11uH1GAc = {
+            "id" = "11uH1GAc";
+            "file" = "wunderreich-26.401.2-fabric.jar";
+            "hash" = "sha512-um2YTw5Jv1WA1XosStjd6mQ7MuQ0yr0EIIq2ru9MMw3DrWHhWVABxywOtkm3Po2XSnCWu1b2/eTFOIPfUh39uQ==";
+        };
+        _Xe9Ugybt = {
+            "id" = "Xe9Ugybt";
+            "file" = "wunderreich-26.401.3-fabric.jar";
+            "hash" = "sha512-IZICviSDEGlPGYD1vv44o4be8Aj0xMfZ1puxTheHmqvsyiJmsOd8sdWCadTFgCd7oHwUq0BJRNkPuNXvQdg3bg==";
+        };
     in {
         "ytNv54ts" = _ytNv54ts;
         "Y8G66ClE" = _Y8G66ClE;
@@ -482,6 +492,8 @@ let
         "sAmhtG3l" = _sAmhtG3l;
         "PW64TIEq" = _PW64TIEq;
         "rOvUBsjh" = _rOvUBsjh;
+        "11uH1GAc" = _11uH1GAc;
+        "Xe9Ugybt" = _Xe9Ugybt;
         "fabric-1.19" = _erJhm0DX;
         "fabric-1.19.1" = _erJhm0DX;
         "fabric-1.19.2" = _erJhm0DX;
@@ -509,6 +521,8 @@ let
         "fabric-26.4-snapshot-8" = _9hfExHxE;
         "fabric-26.4-pre-2" = _sAmhtG3l;
         "fabric-26.4-pre-3" = _rOvUBsjh;
+        "fabric-26.4-rc-1" = _11uH1GAc;
+        "fabric-26.4-rc-2" = _Xe9Ugybt;
         "quilt-1.19" = _KLurQppN;
         "quilt-1.19.1" = _KLurQppN;
         "quilt-1.19.2" = _KLurQppN;
@@ -592,7 +606,9 @@ let
         "pkg-26.401.0" = _sAmhtG3l;
         "pkg-26.303.0-neoforge" = _PW64TIEq;
         "pkg-26.401.1" = _rOvUBsjh;
-        "default" = _rOvUBsjh;
+        "pkg-26.401.2" = _11uH1GAc;
+        "pkg-26.401.3" = _Xe9Ugybt;
+        "default" = _Xe9Ugybt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wunderreich";

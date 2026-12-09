@@ -126,6 +126,16 @@ let
             "file" = "wunderlib-26.2.1-fabric.jar";
             "hash" = "sha512-9EEIHvACw5/nTJX4uHn/zuk+ecpafFMbyOak5O78/mvyEH4aWFAVdyABWU+yQDYnpLBr+zwJPo38V95V7Cxp0Q==";
         };
+        _3A8DPKkw = {
+            "id" = "3A8DPKkw";
+            "file" = "wunderlib-26.4.0-fabric.jar";
+            "hash" = "sha512-PYDrO1JmeyQ4spGcIMDb49RkEbj40tkCalOkomcYgxDf/kRd5pLCFvubsa7XyPywv3s25DA6OS9sWbfhDYNrMA==";
+        };
+        _tk5iSAGr = {
+            "id" = "tk5iSAGr";
+            "file" = "wunderlib-26.4.0.jar";
+            "hash" = "sha512-W/etqJ16O5t4xWJS1RaTF/v9SgZBzBjqxp/xM9oHzuS2m3dc6kLWEc+AhligYpa1E7SEv6iQnEIomJASfVrofw==";
+        };
     in {
         "gzkIe0y0" = _gzkIe0y0;
         "5db3GZzg" = _5db3GZzg;
@@ -152,6 +162,8 @@ let
         "Q6jcCTgu" = _Q6jcCTgu;
         "tQsi3a32" = _tQsi3a32;
         "lHRSdEKP" = _lHRSdEKP;
+        "3A8DPKkw" = _3A8DPKkw;
+        "tk5iSAGr" = _tk5iSAGr;
         "neoforge-1.21" = _OMcJPqz0;
         "neoforge-1.21.1" = _OMcJPqz0;
         "neoforge-1.21.11" = _lQcqLXIz;
@@ -160,6 +172,7 @@ let
         "neoforge-26.1.2" = _Do8DYppU;
         "neoforge-26.2" = _tQsi3a32;
         "neoforge-26.3" = _9ZdRV9z3;
+        "neoforge-26.4" = _tk5iSAGr;
         "fabric-1.21" = _xJ6ulkHD;
         "fabric-1.21.1" = _xJ6ulkHD;
         "fabric-1.21.11" = _HwVR7UYh;
@@ -168,6 +181,7 @@ let
         "fabric-26.1.2" = _Q6jcCTgu;
         "fabric-26.2" = _lHRSdEKP;
         "fabric-26.3" = _2PGLqTEO;
+        "fabric-26.4" = _3A8DPKkw;
         "quilt-1.21" = _xJ6ulkHD;
         "quilt-1.21.1" = _xJ6ulkHD;
         "quilt-1.21.11" = _HwVR7UYh;
@@ -176,6 +190,7 @@ let
         "quilt-26.1.2" = _Q6jcCTgu;
         "quilt-26.2" = _lHRSdEKP;
         "quilt-26.3" = _2PGLqTEO;
+        "quilt-26.4" = _3A8DPKkw;
         "pkg-21.0.9" = _gzkIe0y0;
         "pkg-21.0.10" = _5db3GZzg;
         "pkg-21.11.1" = _F8Dk3PU9;
@@ -200,7 +215,9 @@ let
         "pkg-26.1.3-fabric" = _Q6jcCTgu;
         "pkg-26.2.1" = _tQsi3a32;
         "pkg-26.2.1-fabric" = _lHRSdEKP;
-        "default" = _lHRSdEKP;
+        "pkg-26.4.0-fabric" = _3A8DPKkw;
+        "pkg-26.4.0" = _tk5iSAGr;
+        "default" = _tk5iSAGr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wunderlib-neoforge";

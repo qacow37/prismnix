@@ -46,6 +46,11 @@ let
             "file" = "mob-proof-crystals-2.4.0-26.3.jar";
             "hash" = "sha512-AgZAO6t81YhakSKhf85nabxH4h6N/D5bpACioWzE9SS1HOSXjLTh62Se3+dDIhQaEI7MRCtBmXz1ivTrofeBMA==";
         };
+        _QgAoHX7p = {
+            "id" = "QgAoHX7p";
+            "file" = "mob-proof-crystals-2.4.0-26.4.jar";
+            "hash" = "sha512-8RCuqz/NK7Do8yIes/VtGPYa8i6xARnApI3/HjRTu5gyWxXSs1538SewqoBESSsA/+L9rssU1EecfXDyBI1qFA==";
+        };
     in {
         "b1DVSxCm" = _b1DVSxCm;
         "ExKED6lz" = _ExKED6lz;
@@ -56,6 +61,7 @@ let
         "nzr0KfyB" = _nzr0KfyB;
         "Yt2B6stb" = _Yt2B6stb;
         "TUSrJuiP" = _TUSrJuiP;
+        "QgAoHX7p" = _QgAoHX7p;
         "fabric-1.17" = _b1DVSxCm;
         "fabric-1.18" = _S4TxCliT;
         "fabric-1.18.1" = _S4TxCliT;
@@ -75,6 +81,7 @@ let
         "fabric-26.1.2" = _nzr0KfyB;
         "fabric-26.2" = _Yt2B6stb;
         "fabric-26.3" = _TUSrJuiP;
+        "fabric-26.4" = _QgAoHX7p;
         "pkg-2.2.0" = _b1DVSxCm;
         "pkg-2.2.1-1.18" = _ExKED6lz;
         "pkg-2.3.1" = _YwTP1oo0;
@@ -84,7 +91,8 @@ let
         "pkg-2.4.0-26.1" = _nzr0KfyB;
         "pkg-2.4.0-26.2" = _Yt2B6stb;
         "pkg-2.4.0-26.3" = _TUSrJuiP;
-        "default" = _TUSrJuiP;
+        "pkg-2.4.0-26.4" = _QgAoHX7p;
+        "default" = _QgAoHX7p;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mobproofcrystals";

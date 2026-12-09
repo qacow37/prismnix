@@ -386,6 +386,11 @@ let
             "file" = "1x1_Potato-26.4-rc-1.zip";
             "hash" = "sha512-8Ti/okI+INq5KiU3HCE+vGxIo56VFCUTmffYa/qZY7v4tQYP7KCJZSupOPsM1zO4WTW21y16OfJZqkjTj7BnVw==";
         };
+        _F1yTsc4u = {
+            "id" = "F1yTsc4u";
+            "file" = "1x1_Potato-26.4.zip";
+            "hash" = "sha512-56gWXA/v6N/OMqtvRn0nYxtGJSeO+VlIeWwwS2LYuFVa00mF9LN5NEky4UuM1c2xI0jQRMCJhrjyUNEuAhz2Ng==";
+        };
     in {
         "tHVbqN0A" = _tHVbqN0A;
         "WW1r8LMz" = _WW1r8LMz;
@@ -464,6 +469,7 @@ let
         "FoqyZsQL" = _FoqyZsQL;
         "8FnUSiaB" = _8FnUSiaB;
         "WZJDJgq8" = _WZJDJgq8;
+        "F1yTsc4u" = _F1yTsc4u;
         "minecraft-1.20" = _tHVbqN0A;
         "minecraft-1.20.1" = _WW1r8LMz;
         "minecraft-1.20.2" = _sdz3LuyM;
@@ -541,8 +547,9 @@ let
         "minecraft-26.4-snapshot-6" = _FoqyZsQL;
         "minecraft-26.4-snapshot-7" = _8FnUSiaB;
         "minecraft-26.4-rc-1" = _WZJDJgq8;
-        "pkg-1.0" = _WZJDJgq8;
-        "default" = _WZJDJgq8;
+        "minecraft-26.4" = _F1yTsc4u;
+        "pkg-1.0" = _F1yTsc4u;
+        "default" = _F1yTsc4u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "1x1-potato";

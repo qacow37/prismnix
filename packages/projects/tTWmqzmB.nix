@@ -111,6 +111,21 @@ let
             "file" = "light-up-quilt-1.0.4.jar";
             "hash" = "sha512-/2hI+RfCEafXvteikHQjHXRqwcEAC/y2i3GJ6dbB6EmtIfeG7WZwa216SC9Q6iDWa7UjdYVVKnM4jIsFNVCm6g==";
         };
+        _Pb8gUwDF = {
+            "id" = "Pb8gUwDF";
+            "file" = "light-up-1.0.4-fabric.jar";
+            "hash" = "sha512-ZDI7UTBPL2OLxDtLtk9qPZNZrjy5tx6lZz5fq24HFKIQ78j63fQxPAAw5QtOYTZ2UHMPAqjOPrjpA8w2au99iA==";
+        };
+        _hDeIQD1b = {
+            "id" = "hDeIQD1b";
+            "file" = "light-up-1.0.4-neoforge.jar";
+            "hash" = "sha512-dEC2O2XA5qpplL6EE4cGhALOU0ILFwznqDbImUQnO4FH0gHcITwwLk4drialvL2e3UrwSr+nnykdxPyi3eCuFw==";
+        };
+        _jEAe0Eu2 = {
+            "id" = "jEAe0Eu2";
+            "file" = "light-up-1.0.4-quilt.jar";
+            "hash" = "sha512-LOWVo2QDOhFJl1QuK3/cEN0/6XiaJbMVtmjPA/cfA7txR43NN1YKM2gqKNa4+8rQ3vt2WPwJA9aMthhw+3JbeA==";
+        };
     in {
         "hrNMrbQ4" = _hrNMrbQ4;
         "7Tm8sqld" = _7Tm8sqld;
@@ -134,6 +149,9 @@ let
         "B3SB2ZWn" = _B3SB2ZWn;
         "ougA9dE0" = _ougA9dE0;
         "n9LQhk3s" = _n9LQhk3s;
+        "Pb8gUwDF" = _Pb8gUwDF;
+        "hDeIQD1b" = _hDeIQD1b;
+        "jEAe0Eu2" = _jEAe0Eu2;
         "fabric-1.19" = _VBPNA7IJ;
         "fabric-1.19.1" = _VBPNA7IJ;
         "fabric-1.19.2" = _VBPNA7IJ;
@@ -166,6 +184,7 @@ let
         "fabric-26.1.2" = _jhHz8sO0;
         "fabric-26.2" = _bbkKNjxo;
         "fabric-26.3" = _B3SB2ZWn;
+        "fabric-26.4" = _Pb8gUwDF;
         "quilt-1.19" = _VBPNA7IJ;
         "quilt-1.19.1" = _VBPNA7IJ;
         "quilt-1.19.2" = _VBPNA7IJ;
@@ -195,17 +214,19 @@ let
         "quilt-26.1.2" = _fIEWXcQB;
         "quilt-26.2" = _1ibzQ45F;
         "quilt-26.3" = _n9LQhk3s;
+        "quilt-26.4" = _jEAe0Eu2;
         "neoforge-26.1" = _wOw7eBZI;
         "neoforge-26.1.1" = _wOw7eBZI;
         "neoforge-26.1.2" = _wOw7eBZI;
         "neoforge-26.2" = _q2XYn10u;
         "neoforge-26.3" = _ougA9dE0;
+        "neoforge-26.4" = _hDeIQD1b;
         "pkg-1.0.0" = _ANWVQLhS;
         "pkg-1.0.1" = _SDjA4xV0;
         "pkg-1.0.2" = _EAYHMi8X;
         "pkg-1.0.3" = _ZDR6PpkH;
-        "pkg-1.0.4" = _n9LQhk3s;
-        "default" = _n9LQhk3s;
+        "pkg-1.0.4" = _jEAe0Eu2;
+        "default" = _jEAe0Eu2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "light-up";

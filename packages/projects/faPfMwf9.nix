@@ -71,6 +71,11 @@ let
             "file" = "DaylightChangerStruggle-0.0.5+26.3+hotfix.jar";
             "hash" = "sha512-vxxWb0TGr1z/s2wHygNfeOiEp0yr+Xj1qOYOgPwthQaUAOEkJ0J5reZ2iTTFpmCdPwdXyFFT6ozHG4a39s/C8w==";
         };
+        _IChZ7aqC = {
+            "id" = "IChZ7aqC";
+            "file" = "DaylightChangerStruggle-0.0.5+26.4.jar";
+            "hash" = "sha512-8q1U/Uhfxy0Flfh1oXlVqW0rJYFaz+AD/6sVDZAGnvHCRBW7Hk424PpOJKqAZlzXulIbthGpRM7++TKb+/KOgw==";
+        };
     in {
         "QhKvAVDU" = _QhKvAVDU;
         "2v0ZzdnY" = _2v0ZzdnY;
@@ -86,6 +91,7 @@ let
         "qdFgESiJ" = _qdFgESiJ;
         "XJ3uibAU" = _XJ3uibAU;
         "htkPKG0z" = _htkPKG0z;
+        "IChZ7aqC" = _IChZ7aqC;
         "fabric-1.18" = _XXpIPX9U;
         "fabric-1.18.1" = _XXpIPX9U;
         "fabric-1.18.2" = _XXpIPX9U;
@@ -107,6 +113,7 @@ let
         "fabric-26.1.2" = _sKQ4ezuU;
         "fabric-26.2" = _qdFgESiJ;
         "fabric-26.3" = _htkPKG0z;
+        "fabric-26.4" = _IChZ7aqC;
         "quilt-1.18" = _XXpIPX9U;
         "quilt-1.18.1" = _XXpIPX9U;
         "quilt-1.18.2" = _XXpIPX9U;
@@ -118,8 +125,8 @@ let
         "pkg-0.0.2" = _UhjPXo7Y;
         "pkg-0.0.3" = _9pONE8gl;
         "pkg-0.0.4" = _qdFgESiJ;
-        "pkg-0.0.5" = _htkPKG0z;
-        "default" = _htkPKG0z;
+        "pkg-0.0.5" = _IChZ7aqC;
+        "default" = _IChZ7aqC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "daylightchangerstruggle";

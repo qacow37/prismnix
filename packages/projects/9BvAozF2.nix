@@ -61,6 +61,16 @@ let
             "file" = "unlimited-enchants-26.3-1.jar";
             "hash" = "sha512-ot7jFwn88pX0Gw6SiwJzbmbwSg9+2ijB8Yl2FqeCfBOHV4LtkVzTOcbHvhgNGMu8bab09tcTJfE8kktaFKZs9A==";
         };
+        _lAecSJRh = {
+            "id" = "lAecSJRh";
+            "file" = "unlimited_enchantments_26.4.zip";
+            "hash" = "sha512-4PS46EXjBbPV0O/Ai5MvyHOIRBH6jUhwgXliwNEpRz3quK30pzaN2ipadWaIPhx3jyz4IPupjTy631OZlA+3Xg==";
+        };
+        _hgDE0tb8 = {
+            "id" = "hgDE0tb8";
+            "file" = "unlimited-enchants-26.4.jar";
+            "hash" = "sha512-/KE5TMr5iHMIV7ZRBtoK0NyTQXXa7PEXebynbPw2OAIMZFXZ4Qz+HyjWM7vIHP0/L92NkpNli4laU0ggFQWrnw==";
+        };
     in {
         "OgVWM6lp" = _OgVWM6lp;
         "R4sxgqn2" = _R4sxgqn2;
@@ -74,6 +84,8 @@ let
         "yfmwnUds" = _yfmwnUds;
         "urcgp5HD" = _urcgp5HD;
         "goKsbBPV" = _goKsbBPV;
+        "lAecSJRh" = _lAecSJRh;
+        "hgDE0tb8" = _hgDE0tb8;
         "datapack-1.21.9" = _OgVWM6lp;
         "datapack-1.21.10" = _OgVWM6lp;
         "datapack-1.21.11" = _C0inZEoR;
@@ -82,6 +94,7 @@ let
         "datapack-26.1.2" = _OFbZIig9;
         "datapack-26.2" = _vyKDBNyk;
         "datapack-26.3" = _urcgp5HD;
+        "datapack-26.4" = _lAecSJRh;
         "fabric-1.21.9" = _R4sxgqn2;
         "fabric-1.21.10" = _R4sxgqn2;
         "fabric-1.21.11" = _1gKsr4Kn;
@@ -90,6 +103,7 @@ let
         "fabric-26.1.2" = _2HjEwXfa;
         "fabric-26.2" = _hv7j822Y;
         "fabric-26.3" = _goKsbBPV;
+        "fabric-26.4" = _hgDE0tb8;
         "forge-1.21.9" = _R4sxgqn2;
         "forge-1.21.10" = _R4sxgqn2;
         "forge-1.21.11" = _1gKsr4Kn;
@@ -98,6 +112,7 @@ let
         "forge-26.1.2" = _2HjEwXfa;
         "forge-26.2" = _hv7j822Y;
         "forge-26.3" = _goKsbBPV;
+        "forge-26.4" = _hgDE0tb8;
         "neoforge-1.21.9" = _R4sxgqn2;
         "neoforge-1.21.10" = _R4sxgqn2;
         "neoforge-1.21.11" = _1gKsr4Kn;
@@ -106,6 +121,7 @@ let
         "neoforge-26.1.2" = _2HjEwXfa;
         "neoforge-26.2" = _hv7j822Y;
         "neoforge-26.3" = _goKsbBPV;
+        "neoforge-26.4" = _hgDE0tb8;
         "quilt-1.21.9" = _R4sxgqn2;
         "quilt-1.21.10" = _R4sxgqn2;
         "quilt-1.21.11" = _1gKsr4Kn;
@@ -114,6 +130,7 @@ let
         "quilt-26.1.2" = _2HjEwXfa;
         "quilt-26.2" = _hv7j822Y;
         "quilt-26.3" = _goKsbBPV;
+        "quilt-26.4" = _hgDE0tb8;
         "pkg-unlimited_enchants_v1" = _OgVWM6lp;
         "pkg-unlimited_enchants_v1+mod" = _R4sxgqn2;
         "pkg-unlimited-enchants-1.21.11" = _C0inZEoR;
@@ -126,7 +143,9 @@ let
         "pkg-26.3+mod" = _yfmwnUds;
         "pkg-26.3-1" = _urcgp5HD;
         "pkg-26.3-1+mod" = _goKsbBPV;
-        "default" = _goKsbBPV;
+        "pkg-26.4" = _lAecSJRh;
+        "pkg-26.4+mod" = _hgDE0tb8;
+        "default" = _hgDE0tb8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unlimited-enchants";

@@ -96,6 +96,16 @@ let
             "file" = "copper-door-cutting-1.0.0.jar";
             "hash" = "sha512-iyQ1CNFSKX3f2x7Bdz7fh969cJZdl5cjl4xxmB+yL8KuMHAPg65i5A3ycNxlOq9a2NnQDdYcPHQRABZ2bAMdaw==";
         };
+        _Y1k72EvN = {
+            "id" = "Y1k72EvN";
+            "file" = "copper-door-cutting-1.0.0-mc26.4.zip";
+            "hash" = "sha512-XNzILQDwqzd/YZKH09/eGKf/4P3vPGKQt9xy23W0v++j5hEMdsToeygeKngL3skokvLMat6QWvQp4rlj/8u9LA==";
+        };
+        _TbotI1g8 = {
+            "id" = "TbotI1g8";
+            "file" = "copper-door-cutting-1.0.0.jar";
+            "hash" = "sha512-OM925J7KXn9CP3tAJvlfCkpPizdcihYkqRH8EDHoQaMjRiVuH3Co8MFLwWs9JfaFq4hRhzDnNury3P9NXG4jog==";
+        };
     in {
         "qKAEjxAW" = _qKAEjxAW;
         "8etb9TUw" = _8etb9TUw;
@@ -116,6 +126,8 @@ let
         "Q2418Hm0" = _Q2418Hm0;
         "W9TOvvCY" = _W9TOvvCY;
         "9l4kIJ8a" = _9l4kIJ8a;
+        "Y1k72EvN" = _Y1k72EvN;
+        "TbotI1g8" = _TbotI1g8;
         "datapack-1.21" = _qKAEjxAW;
         "datapack-1.21.1" = _qKAEjxAW;
         "datapack-1.21.2" = _Nvpo2mYt;
@@ -130,6 +142,7 @@ let
         "datapack-26.1.2" = _PlVqM8mw;
         "datapack-26.2" = _JO4ZdvHH;
         "datapack-26.3" = _W9TOvvCY;
+        "datapack-26.4" = _Y1k72EvN;
         "fabric-1.21" = _8etb9TUw;
         "fabric-1.21.1" = _8etb9TUw;
         "fabric-1.21.2" = _G4mO3tuS;
@@ -144,6 +157,7 @@ let
         "fabric-26.1.2" = _glVwOeUu;
         "fabric-26.2" = _Q2418Hm0;
         "fabric-26.3" = _9l4kIJ8a;
+        "fabric-26.4" = _TbotI1g8;
         "forge-1.21" = _8etb9TUw;
         "forge-1.21.1" = _8etb9TUw;
         "forge-1.21.2" = _G4mO3tuS;
@@ -158,6 +172,7 @@ let
         "forge-26.1.2" = _glVwOeUu;
         "forge-26.2" = _Q2418Hm0;
         "forge-26.3" = _9l4kIJ8a;
+        "forge-26.4" = _TbotI1g8;
         "quilt-1.21" = _8etb9TUw;
         "quilt-1.21.1" = _8etb9TUw;
         "quilt-1.21.2" = _G4mO3tuS;
@@ -172,6 +187,7 @@ let
         "quilt-26.1.2" = _glVwOeUu;
         "quilt-26.2" = _Q2418Hm0;
         "quilt-26.3" = _9l4kIJ8a;
+        "quilt-26.4" = _TbotI1g8;
         "neoforge-1.21.2" = _G4mO3tuS;
         "neoforge-1.21.3" = _G4mO3tuS;
         "neoforge-1.21.4" = _FqUR1Vre;
@@ -184,6 +200,7 @@ let
         "neoforge-26.1.2" = _glVwOeUu;
         "neoforge-26.2" = _Q2418Hm0;
         "neoforge-26.3" = _9l4kIJ8a;
+        "neoforge-26.4" = _TbotI1g8;
         "pkg-48.1" = _qKAEjxAW;
         "pkg-48.1+mod" = _8etb9TUw;
         "pkg-57.1" = _Nvpo2mYt;
@@ -200,9 +217,9 @@ let
         "pkg-101.1+mod" = _glVwOeUu;
         "pkg-107.1" = _JO4ZdvHH;
         "pkg-107.1+mod" = _Q2418Hm0;
-        "pkg-1.0.0" = _W9TOvvCY;
-        "pkg-1.0.0+mod" = _9l4kIJ8a;
-        "default" = _9l4kIJ8a;
+        "pkg-1.0.0" = _Y1k72EvN;
+        "pkg-1.0.0+mod" = _TbotI1g8;
+        "default" = _TbotI1g8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "copper-door-cutting";

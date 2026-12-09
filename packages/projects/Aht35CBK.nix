@@ -76,6 +76,11 @@ let
             "file" = "scalingdifficulty-1.1.2+1.21.10.jar";
             "hash" = "sha512-H7X4zuCccinWQxElOfrnQ/VF2AaSu0MI0xD1bVvd12UrEaT13vBNBRUexZj6kbNhTltKU9VPtT9kiGRherXdDw==";
         };
+        _Hvdn6wKG = {
+            "id" = "Hvdn6wKG";
+            "file" = "scalingdifficulty-1.1.2+1.21.11.jar";
+            "hash" = "sha512-uJdkTyEobRU+KfOzZGqHj6mgcs/6bnVEYz/e3jeF4By8eD/xSLm/PTgvZb5JU2g2KQypKats6KVdh+tScYy1YA==";
+        };
     in {
         "w7K448Gh" = _w7K448Gh;
         "imOwIoxi" = _imOwIoxi;
@@ -92,6 +97,7 @@ let
         "8xdiGHyF" = _8xdiGHyF;
         "NaHMOyne" = _NaHMOyne;
         "WzeCzk9X" = _WzeCzk9X;
+        "Hvdn6wKG" = _Hvdn6wKG;
         "neoforge-1.21.1" = _Prpy6fPS;
         "neoforge-1.21.2" = _L3KLdyfg;
         "neoforge-1.21.3" = _FfZ2JgnN;
@@ -102,6 +108,7 @@ let
         "neoforge-1.21.8" = _8xdiGHyF;
         "neoforge-1.21.9" = _NaHMOyne;
         "neoforge-1.21.10" = _WzeCzk9X;
+        "neoforge-1.21.11" = _Hvdn6wKG;
         "pkg-1.0.0+1.21.1" = _w7K448Gh;
         "pkg-1.0.1+1.21.1" = _imOwIoxi;
         "pkg-1.0.2+1.21.1" = _XnWTNcmy;
@@ -117,7 +124,8 @@ let
         "pkg-1.1.2+1.21.8" = _8xdiGHyF;
         "pkg-1.1.2+1.21.9" = _NaHMOyne;
         "pkg-1.1.2+1.21.10" = _WzeCzk9X;
-        "default" = _WzeCzk9X;
+        "pkg-1.1.2+1.21.11" = _Hvdn6wKG;
+        "default" = _Hvdn6wKG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scalingdifficulty";

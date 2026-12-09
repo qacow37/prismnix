@@ -81,6 +81,16 @@ let
             "file" = "chunk-pregenerator-1.1-26.3.jar";
             "hash" = "sha512-/hKXpWHFmSt0FyqKptHSSendurQvHhWiLJI/6i9QQKD+Hb/TMb8mzqv1DlsHHyl381JZFaPrOwgv0xwwrTPxsA==";
         };
+        _sYmTdSDa = {
+            "id" = "sYmTdSDa";
+            "file" = "Chunk Pregenerator DP (v1.1) [26.4].zip";
+            "hash" = "sha512-qhhmGXUnG50dgEnpzjHCqDlik1s0JYkiYDTgj02w5F6yK99SrioBwmD2pnROvLzGaoEcCikuXMc3Ft/0cP8llg==";
+        };
+        _VAwYl0gv = {
+            "id" = "VAwYl0gv";
+            "file" = "chunk-pregenerator-1.1.jar";
+            "hash" = "sha512-NpKrrA8ohGSksHeOd6QaBKuqJPkCw8cQe19dUtMmIPnkqTVsXMlkG0MgZeYuhJ0WzGwSlimRrTxX+m4uQXcXJg==";
+        };
     in {
         "dzYiUZYl" = _dzYiUZYl;
         "FzOfV9GD" = _FzOfV9GD;
@@ -98,6 +108,8 @@ let
         "d0MgHvpm" = _d0MgHvpm;
         "4V1Jwqn5" = _4V1Jwqn5;
         "72nJQHtR" = _72nJQHtR;
+        "sYmTdSDa" = _sYmTdSDa;
+        "VAwYl0gv" = _VAwYl0gv;
         "datapack-1.21.5" = _cu6mSLoD;
         "datapack-1.21.6" = _cu6mSLoD;
         "datapack-1.21.7" = _cu6mSLoD;
@@ -110,6 +122,7 @@ let
         "datapack-26.1.2" = _6vpypqJn;
         "datapack-26.2" = _6vpypqJn;
         "datapack-26.3" = _4V1Jwqn5;
+        "datapack-26.4" = _sYmTdSDa;
         "fabric-1.21.9" = _d0MgHvpm;
         "fabric-1.21.5" = _UZSHvZVD;
         "fabric-1.21.6" = _UZSHvZVD;
@@ -122,6 +135,7 @@ let
         "fabric-26.1.2" = _d0MgHvpm;
         "fabric-26.2" = _d0MgHvpm;
         "fabric-26.3" = _72nJQHtR;
+        "fabric-26.4" = _VAwYl0gv;
         "forge-1.21.9" = _d0MgHvpm;
         "forge-1.21.5" = _UZSHvZVD;
         "forge-1.21.6" = _UZSHvZVD;
@@ -134,6 +148,7 @@ let
         "forge-26.1.2" = _d0MgHvpm;
         "forge-26.2" = _d0MgHvpm;
         "forge-26.3" = _72nJQHtR;
+        "forge-26.4" = _VAwYl0gv;
         "neoforge-1.21.9" = _d0MgHvpm;
         "neoforge-1.21.5" = _UZSHvZVD;
         "neoforge-1.21.6" = _UZSHvZVD;
@@ -146,6 +161,7 @@ let
         "neoforge-26.1.2" = _d0MgHvpm;
         "neoforge-26.2" = _d0MgHvpm;
         "neoforge-26.3" = _72nJQHtR;
+        "neoforge-26.4" = _VAwYl0gv;
         "quilt-1.21.9" = _d0MgHvpm;
         "quilt-1.21.5" = _UZSHvZVD;
         "quilt-1.21.6" = _UZSHvZVD;
@@ -158,12 +174,13 @@ let
         "quilt-26.1.2" = _d0MgHvpm;
         "quilt-26.2" = _d0MgHvpm;
         "quilt-26.3" = _72nJQHtR;
+        "quilt-26.4" = _VAwYl0gv;
         "pkg-1.0" = _OA5f3fUi;
         "pkg-1.0+mod" = _yRKYV1C9;
-        "pkg-1.1" = _4V1Jwqn5;
-        "pkg-1.1+mod" = _d0MgHvpm;
+        "pkg-1.1" = _sYmTdSDa;
+        "pkg-1.1+mod" = _VAwYl0gv;
         "pkg-1.1-mod" = _72nJQHtR;
-        "default" = _72nJQHtR;
+        "default" = _VAwYl0gv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chunk-pregenerator";

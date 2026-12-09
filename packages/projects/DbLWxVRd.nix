@@ -321,6 +321,16 @@ let
             "file" = "colorlight-26.3-0.2.7-beta.5.jar";
             "hash" = "sha512-Jwo+bqnlpnd4u6UiFYK+OWMmsrkdaEzFFlwquIUJ63Ga0NitEWQ1p83X9SbKS8/WMf1KIL5s83Q7//p5Xbftcg==";
         };
+        _v64vsqDy = {
+            "id" = "v64vsqDy";
+            "file" = "colorlight-26.4-0.2.7-beta.6.jar";
+            "hash" = "sha512-NIo4ZIaoDpJZ8bQh/5ICLEFMYLt4+UYLkGJp9odT4fkNrar6D0zwzugY3BH2DUTFN6bL6K4XrBRsdRBoRbOI8Q==";
+        };
+        _xtOs5mdq = {
+            "id" = "xtOs5mdq";
+            "file" = "colorlight-26.3-0.2.7-beta.6.jar";
+            "hash" = "sha512-3xT6fYgrBoYu+5v1KRFNFfO3IYM4GsSX3MxODknAqsRpZXhnYuZfc2k4ZvlC5jJeqDVIT712BeYzxQH4qTDpnA==";
+        };
     in {
         "xxH0Rw9n" = _xxH0Rw9n;
         "nQlysvms" = _nQlysvms;
@@ -386,13 +396,16 @@ let
         "BnpQhNFh" = _BnpQhNFh;
         "E0uuFusq" = _E0uuFusq;
         "vFIhWzgB" = _vFIhWzgB;
+        "v64vsqDy" = _v64vsqDy;
+        "xtOs5mdq" = _xtOs5mdq;
         "fabric-1.21.1" = _q1nP7BTv;
         "fabric-1.21.11" = _OIR2ncTN;
         "fabric-26.1" = _x0z13UOt;
         "fabric-26.1.1" = _x0z13UOt;
         "fabric-26.1.2" = _x0z13UOt;
         "fabric-26.2" = _BnpQhNFh;
-        "fabric-26.3" = _vFIhWzgB;
+        "fabric-26.3" = _xtOs5mdq;
+        "fabric-26.4" = _v64vsqDy;
         "pkg-ColorLight-0.0.1-log" = _xxH0Rw9n;
         "pkg-ColorLight-0.0.2-log" = _nQlysvms;
         "pkg-ColorLight-0.0.3" = _psgxbsSE;
@@ -456,7 +469,9 @@ let
         "pkg-ColorLight-26.2-0.2.7-beta.2" = _BnpQhNFh;
         "pkg-ColorLight-26.3-0.2.7-beta.4" = _E0uuFusq;
         "pkg-ColorLight-26.3-0.2.7-beta.5" = _vFIhWzgB;
-        "default" = _vFIhWzgB;
+        "pkg-ColorLight-26.4-0.2.7-beta.6" = _v64vsqDy;
+        "pkg-ColorLight-26.3-0.2.7-beta.6" = _xtOs5mdq;
+        "default" = _xtOs5mdq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "colorlight";

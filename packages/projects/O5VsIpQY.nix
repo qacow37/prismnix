@@ -111,6 +111,16 @@ let
             "file" = "adventure-platform-neoforge-7.2.0.jar";
             "hash" = "sha512-xMb8WmS4vRrUPhW7IwdXKNTubYa7ByYW/fQt4LzipPjytk/83xkFUH6n/d7f50CYRrNvi9kFmPOSbmaRrjuIbQ==";
         };
+        _7bo81n3D = {
+            "id" = "7bo81n3D";
+            "file" = "adventure-platform-fabric-7.3.0.jar";
+            "hash" = "sha512-wtCCxYiOoxvj39qjTOehF0W6FUZnQsd38KIYeyEwx3ujSRQd7tpFWsHObdlIljuhUIQiCdkYlWuPnskEPhELvw==";
+        };
+        _wWEXEfP7 = {
+            "id" = "wWEXEfP7";
+            "file" = "adventure-platform-neoforge-7.3.0.jar";
+            "hash" = "sha512-5LltwmEUbn2CXKIP9mxCZ1YoD0fRPJ2ZYT1fu3qrlbPsGMheEwTMtlQR5ZnjrjmPcgU1/fY/3GzFxMz7PoFwzw==";
+        };
     in {
         "eRGzixu2" = _eRGzixu2;
         "WK5uvEGl" = _WK5uvEGl;
@@ -134,6 +144,8 @@ let
         "IACaEVKO" = _IACaEVKO;
         "GJJzMDHS" = _GJJzMDHS;
         "y3tfTyCT" = _y3tfTyCT;
+        "7bo81n3D" = _7bo81n3D;
+        "wWEXEfP7" = _wWEXEfP7;
         "fabric-1.21.9" = _eRGzixu2;
         "fabric-1.21.10" = _eRGzixu2;
         "fabric-1.21.6" = _9RlnLzxU;
@@ -151,6 +163,7 @@ let
         "fabric-26.1.2" = _Rvd03EvD;
         "fabric-26.2" = _IACaEVKO;
         "fabric-26.3" = _GJJzMDHS;
+        "fabric-26.4" = _7bo81n3D;
         "neoforge-1.21.9" = _WK5uvEGl;
         "neoforge-1.21.10" = _WK5uvEGl;
         "neoforge-1.21.6" = _9YTKxBYS;
@@ -168,6 +181,7 @@ let
         "neoforge-26.1.2" = _MlvIVAQU;
         "neoforge-26.2" = _wKkHy10m;
         "neoforge-26.3" = _y3tfTyCT;
+        "neoforge-26.4" = _wWEXEfP7;
         "pkg-6.7.0" = _WK5uvEGl;
         "pkg-6.6.0" = _9RlnLzxU;
         "pkg-6.4.0" = _ZFY6ilb1;
@@ -180,7 +194,8 @@ let
         "pkg-7.1.0" = _teN1MXsR;
         "pkg-7.1.1" = _IACaEVKO;
         "pkg-7.2.0" = _y3tfTyCT;
-        "default" = _y3tfTyCT;
+        "pkg-7.3.0" = _wWEXEfP7;
+        "default" = _wWEXEfP7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adventure-platform-mod";

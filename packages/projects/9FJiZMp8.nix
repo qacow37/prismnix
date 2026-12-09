@@ -91,6 +91,11 @@ let
             "file" = "shut-up-dead-entities-1.3.1+fabric-mc26.3.jar";
             "hash" = "sha512-bWZILAJl6mwfFJPrcEdzja7/grfKWi54PCs3UiitvbQQban4mSCkvgBfk0G8/x6+Mld2m31oukpCRT7/ItKAhA==";
         };
+        _3Nlhervo = {
+            "id" = "3Nlhervo";
+            "file" = "shut-up-dead-entities-1.3.1.jar";
+            "hash" = "sha512-aKoBRuUERBwHLxAEDputk/jjfoaxK79uG5QFUy+PDoZZIqs/17m8ZzdB944qgrJaapgjV0v67s9j5VWfmzbM5w==";
+        };
     in {
         "w35PovIi" = _w35PovIi;
         "NB2VR5Ro" = _NB2VR5Ro;
@@ -110,6 +115,7 @@ let
         "s28Xx39u" = _s28Xx39u;
         "v5gc0YxD" = _v5gc0YxD;
         "Np0minUb" = _Np0minUb;
+        "3Nlhervo" = _3Nlhervo;
         "fabric-1.20.4" = _NB2VR5Ro;
         "fabric-1.20.3" = _NB2VR5Ro;
         "fabric-1.19" = _Gs67rsVe;
@@ -154,13 +160,14 @@ let
         "fabric-26.1.2" = _g7whBV1W;
         "fabric-26.2" = _ZDmiUmUL;
         "fabric-26.3" = _Np0minUb;
+        "fabric-26.4" = _3Nlhervo;
         "pkg-1.0" = _w35PovIi;
         "pkg-1.1" = _VaGyE4aE;
         "pkg-1.2" = _ZDmiUmUL;
         "pkg-1.2.1" = _s28Xx39u;
         "pkg-1.3.0" = _v5gc0YxD;
-        "pkg-1.3.1" = _Np0minUb;
-        "default" = _Np0minUb;
+        "pkg-1.3.1" = _3Nlhervo;
+        "default" = _3Nlhervo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shutupdeadentities";

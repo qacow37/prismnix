@@ -86,6 +86,11 @@ let
             "file" = "simple-warp-tpa-home-back-1.21.11-1.4.jar";
             "hash" = "sha512-hAiKC9gR7yNhjaRbOyIltxbNvX3MFmhBoYEyYfmZka9pq4nA6jdv4YQcMXgIrFgvISYx+2bH+1PT5yQhXClCVQ==";
         };
+        _o6VMpvxq = {
+            "id" = "o6VMpvxq";
+            "file" = "simple-warp-tpa-home-back-26.4-1.4.jar";
+            "hash" = "sha512-BkWttXfRHmujEwWCvjRBOyR26sq5FTZbbsPo6LMKCdfYCAfe2gAOVzzLdVb/d9ZYNQfJgx6WqOZAIRl9o3svTg==";
+        };
     in {
         "tNtAzpbG" = _tNtAzpbG;
         "8PEgzoPa" = _8PEgzoPa;
@@ -104,6 +109,7 @@ let
         "g7kGOZk0" = _g7kGOZk0;
         "Or9vuzmp" = _Or9vuzmp;
         "rdUv7YBD" = _rdUv7YBD;
+        "o6VMpvxq" = _o6VMpvxq;
         "fabric-1.20.1" = _mqzeX9Yg;
         "fabric-1.21.1" = _CmtPCacb;
         "fabric-1.21.11" = _rdUv7YBD;
@@ -113,6 +119,7 @@ let
         "fabric-26.3" = _Or9vuzmp;
         "fabric-26.1" = _g7kGOZk0;
         "fabric-26.1.1" = _g7kGOZk0;
+        "fabric-26.4" = _o6VMpvxq;
         "forge-1.20.1" = _ameNnpfN;
         "neoforge-1.21.1" = _ieURGaWl;
         "pkg-1.20.1-1.2" = _tNtAzpbG;
@@ -123,8 +130,8 @@ let
         "pkg-1.3" = _ieURGaWl;
         "pkg-1.3.1" = _mqzeX9Yg;
         "pkg-1.3.0" = _ameNnpfN;
-        "pkg-1.4" = _rdUv7YBD;
-        "default" = _rdUv7YBD;
+        "pkg-1.4" = _o6VMpvxq;
+        "default" = _o6VMpvxq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ziy-swthb";

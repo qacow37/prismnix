@@ -136,6 +136,11 @@ let
             "file" = "R26.3_PREPotionRecipesV01.00.zip";
             "hash" = "sha512-upvRa4nVx9Gr7HbqIoF4VFJI3emSKDHIueUCc7LTTL416nqrTW/JWVhnsUPmki9UbdHfHTW14NkKDaqzk+A8OA==";
         };
+        _JKcCsBUO = {
+            "id" = "JKcCsBUO";
+            "file" = "R26.4_PREPotionRecipesV01.00.zip";
+            "hash" = "sha512-mG0bt6X8aegJRGPMhLJGvMy+LCBA+zHkwVrMfPpske1SezD9PvVzwknnBzMPc4eSVKMgdx+cWiDvNr8ivHaLHA==";
+        };
     in {
         "uXISKvm7" = _uXISKvm7;
         "nnimypGa" = _nnimypGa;
@@ -164,6 +169,7 @@ let
         "6lqMgSyQ" = _6lqMgSyQ;
         "uZ0YDaz1" = _uZ0YDaz1;
         "nzwzhfJA" = _nzwzhfJA;
+        "JKcCsBUO" = _JKcCsBUO;
         "minecraft-1.21" = _SX0liWwj;
         "minecraft-1.21.1" = _PoClDZ7Y;
         "minecraft-1.21.2" = _4F1ARwo7;
@@ -181,6 +187,7 @@ let
         "minecraft-26.1.2" = _keFs11X6;
         "minecraft-26.2" = _uZ0YDaz1;
         "minecraft-26.3" = _nzwzhfJA;
+        "minecraft-26.4" = _JKcCsBUO;
         "pkg-R1.21_V01.01.01" = _uXISKvm7;
         "pkg-R1.21.1_V01.03.06" = _nnimypGa;
         "pkg-R1.21.2_V01.01.03" = _neTbSOSN;
@@ -208,7 +215,8 @@ let
         "pkg-R1.21.11_V01.02" = _6lqMgSyQ;
         "pkg-R26.2_V01.00" = _uZ0YDaz1;
         "pkg-R26.3_V01.00" = _nzwzhfJA;
-        "default" = _nzwzhfJA;
+        "pkg-R26.4_V01.00" = _JKcCsBUO;
+        "default" = _JKcCsBUO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "potion-recipes-pixels-reforged-edition!";

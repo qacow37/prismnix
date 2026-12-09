@@ -126,6 +126,56 @@ let
             "file" = "Better-Sounds-1.4.1-mc26.3.jar";
             "hash" = "sha512-5iObasZTvBbLTJ9phBVlI0M/xJVewH4YSdUs2nsmUlAhGgRRM+hp+TmiRit7hxpBZ1JFngoefYJ+XuYY6eYGqA==";
         };
+        _h8K2WcCS = {
+            "id" = "h8K2WcCS";
+            "file" = "better-sounds-1.21.8-v2.0.0.jar";
+            "hash" = "sha512-7PHt/EzOfk4u8Z45x4DnEzq3HzHiYvNupQ5s9GgBJsGes6NtEoRG35WhbvohMn6lDMarXNAq+v39i0fP3tU8xw==";
+        };
+        _rDODnvNZ = {
+            "id" = "rDODnvNZ";
+            "file" = "better-sounds-1.21.9-v2.0.0.jar";
+            "hash" = "sha512-01hVAewlwNEYLpm66TJv+xDkbMhILXfHG+nR4xVL60HF4Lw5Eq27Eo0hXoft/kCaqK/xUDhr9tiI488B7f6PfQ==";
+        };
+        _59F7uaZA = {
+            "id" = "59F7uaZA";
+            "file" = "better-sounds-1.21.10-v2.0.0.jar";
+            "hash" = "sha512-n+0VbfKG+lUv5yWprpvWHzVLLjqqtZZU509EXBG8tOHhlKQc1hKJVb7qrLBtL2/4t5BMgVrsCE5B5Y4VzgJxWQ==";
+        };
+        _3cWyiDKo = {
+            "id" = "3cWyiDKo";
+            "file" = "better-sounds-1.21.11-v2.0.0.jar";
+            "hash" = "sha512-6Q4maTH3opEtuZ888959n/RsMdeoNtTmw/yz40HrSRfTR0lpdX/6LtjvsqzMUqupkZrHgVHWuO/vGy0Jyk604Q==";
+        };
+        _ssIp0xU2 = {
+            "id" = "ssIp0xU2";
+            "file" = "better-sounds-26.1.1-v2.0.0.jar";
+            "hash" = "sha512-EIxA9PbJbAudYXmv015SusMZaE7XSohAZW6dXu5V4wrXuKVG1MdaO18a3yxqZxFwjXka4Q1ThQmK12FoTPeS6Q==";
+        };
+        _M7xhRXbP = {
+            "id" = "M7xhRXbP";
+            "file" = "better-sounds-26.1.2-v2.0.0.jar";
+            "hash" = "sha512-kMdAiRKny9Kyd2FysQd5u60fm9tVMgh1aczyrInhxtJ2mL/Lhhr2t0rg4cBnqX0ZHRSyAA4EfvGve92Kq0Hl8g==";
+        };
+        _NTXar2GO = {
+            "id" = "NTXar2GO";
+            "file" = "better-sounds-26.1-v2.0.0.jar";
+            "hash" = "sha512-/iCXEnMbQgPAPDp1yn1dkaOhKQIupT1V0MhXCI+zxh0Pa74+c0RAWHNpVczVCznFzej/WY5fYASJgRPLLeRHpw==";
+        };
+        _DqFkID1E = {
+            "id" = "DqFkID1E";
+            "file" = "better-sounds-26.2-v2.0.0.jar";
+            "hash" = "sha512-KnofMl87V4Fv8GhcLtMchrh4KShEYPoNbkLZZQxU+HIDAkDy0AB8mMLvud9IzA+ZKn9ceIaxVcycW5NGDgHwwQ==";
+        };
+        _FuLSde8d = {
+            "id" = "FuLSde8d";
+            "file" = "better-sounds-26.3-v2.0.0.jar";
+            "hash" = "sha512-yR55m1WBs25+N3Z9AkzE7Nypx1QA37o/inG8PQgInv4uNEdl84tEl5YGqHS3GnxSmpeMk2lBYtsS8rGdKvDmrw==";
+        };
+        _kCNhYokZ = {
+            "id" = "kCNhYokZ";
+            "file" = "better-sounds-26.4-v2.0.0.jar";
+            "hash" = "sha512-nGb6jd5pRtu+UeY0F2WT1EH47ZVqCEHKjU7JkfU8pdrV8tMVMvyITvrReIwFUAIz9x50GZnnk4GDW0l0/3CaiA==";
+        };
     in {
         "FN3RtYX2" = _FN3RtYX2;
         "qTn8rnjx" = _qTn8rnjx;
@@ -152,15 +202,26 @@ let
         "xP93IUsN" = _xP93IUsN;
         "yCiHbxxi" = _yCiHbxxi;
         "niyOJ2PM" = _niyOJ2PM;
-        "fabric-1.21.8" = _XR7G9VIf;
-        "fabric-1.21.9" = _l0LDm51x;
-        "fabric-1.21.10" = _DIiTVsQr;
-        "fabric-1.21.11" = _H7ewlb2S;
-        "fabric-26.1" = _xP93IUsN;
-        "fabric-26.2" = _yCiHbxxi;
-        "fabric-26.1.1" = _xP93IUsN;
-        "fabric-26.1.2" = _xP93IUsN;
-        "fabric-26.3" = _niyOJ2PM;
+        "h8K2WcCS" = _h8K2WcCS;
+        "rDODnvNZ" = _rDODnvNZ;
+        "59F7uaZA" = _59F7uaZA;
+        "3cWyiDKo" = _3cWyiDKo;
+        "ssIp0xU2" = _ssIp0xU2;
+        "M7xhRXbP" = _M7xhRXbP;
+        "NTXar2GO" = _NTXar2GO;
+        "DqFkID1E" = _DqFkID1E;
+        "FuLSde8d" = _FuLSde8d;
+        "kCNhYokZ" = _kCNhYokZ;
+        "fabric-1.21.8" = _h8K2WcCS;
+        "fabric-1.21.9" = _rDODnvNZ;
+        "fabric-1.21.10" = _59F7uaZA;
+        "fabric-1.21.11" = _3cWyiDKo;
+        "fabric-26.1" = _NTXar2GO;
+        "fabric-26.2" = _DqFkID1E;
+        "fabric-26.1.1" = _NTXar2GO;
+        "fabric-26.1.2" = _NTXar2GO;
+        "fabric-26.3" = _FuLSde8d;
+        "fabric-26.4" = _kCNhYokZ;
         "pkg-1.0.0" = _FN3RtYX2;
         "pkg-1.1.0" = _qTn8rnjx;
         "pkg-1.2.0" = _nozPgAJy;
@@ -181,7 +242,17 @@ let
         "pkg-1.4.1+mc26.1" = _xP93IUsN;
         "pkg-1.4.1+mc26.2" = _yCiHbxxi;
         "pkg-1.4.1+mc26.3" = _niyOJ2PM;
-        "default" = _niyOJ2PM;
+        "pkg-2.0.0+mc1.21.8" = _h8K2WcCS;
+        "pkg-2.0.0+mc1.21.9" = _rDODnvNZ;
+        "pkg-2.0.0+mc1.21.10" = _59F7uaZA;
+        "pkg-2.0.0+mc1.21.11" = _3cWyiDKo;
+        "pkg-2.0.0+mc26.1.1" = _ssIp0xU2;
+        "pkg-2.0.0+mc26.1.2" = _M7xhRXbP;
+        "pkg-2.0.0+mc26.1" = _NTXar2GO;
+        "pkg-2.0.0+mc26.2" = _DqFkID1E;
+        "pkg-2.0.0+mc26.3" = _FuLSde8d;
+        "pkg-2.0.0+mc26.4" = _kCNhYokZ;
+        "default" = _kCNhYokZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-sounds-kingtomate";

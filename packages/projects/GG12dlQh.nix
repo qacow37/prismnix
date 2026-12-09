@@ -161,6 +161,16 @@ let
             "file" = "tillitbreaks-fabric-1.1.5+26.3.jar";
             "hash" = "sha512-3ZV8hEvoAltLaR23A2HbZsNtpLCi84isyZXZj7z6A4Iv9qQUlctPu4nQyNmawrKn+uRxAWv8Fm+PKx/t9ToWtQ==";
         };
+        _9q6iddfQ = {
+            "id" = "9q6iddfQ";
+            "file" = "tillitbreaks-neoforge-1.1.5+26.3.jar";
+            "hash" = "sha512-LLzrnXConXxbKPwpz4v/Sedmlu6c2wwQhv+ii0gM/Cciujb7QfEE345E4eADLZMNCY0I+PW5P25KVk7DFB5YyQ==";
+        };
+        _OXS7CyYf = {
+            "id" = "OXS7CyYf";
+            "file" = "tillitbreaks-fabric-1.1.5+26.4.jar";
+            "hash" = "sha512-NJBJoCVtWPtjtwCzKLWRJ6yCxkJdT0XQaS/nySVSVZD1kInXCxWCowMR7975l9fQHj8PYRaTSf2SVEFAhIzvFA==";
+        };
     in {
         "nSQxxaz3" = _nSQxxaz3;
         "pp8PyGmH" = _pp8PyGmH;
@@ -194,6 +204,8 @@ let
         "340t5YTR" = _340t5YTR;
         "llxaliaw" = _llxaliaw;
         "EUMNeLZL" = _EUMNeLZL;
+        "9q6iddfQ" = _9q6iddfQ;
+        "OXS7CyYf" = _OXS7CyYf;
         "fabric-1.21" = _V5wdugDQ;
         "fabric-1.21.1" = _V5wdugDQ;
         "fabric-1.21.2" = _V5wdugDQ;
@@ -211,6 +223,7 @@ let
         "fabric-26.1.2" = _340t5YTR;
         "fabric-26.2" = _340t5YTR;
         "fabric-26.3" = _EUMNeLZL;
+        "fabric-26.4" = _OXS7CyYf;
         "neoforge-1.21.1" = _vKCn89n1;
         "neoforge-1.21.9" = _7yYU0K4C;
         "neoforge-1.21.10" = _7yYU0K4C;
@@ -219,6 +232,7 @@ let
         "neoforge-26.1.1" = _Afzuw1j8;
         "neoforge-26.1.2" = _Afzuw1j8;
         "neoforge-26.2" = _llxaliaw;
+        "neoforge-26.3" = _9q6iddfQ;
         "pkg-0.6+1.21" = _nSQxxaz3;
         "pkg-0.6.1+1.21" = _pp8PyGmH;
         "pkg-0.6.2+1.21" = _tpl8jVwu;
@@ -249,8 +263,9 @@ let
         "pkg-1.1.5+26.1-neoforge" = _Afzuw1j8;
         "pkg-1.1.5+26.1-fabric" = _340t5YTR;
         "pkg-1.1.5+26.2" = _llxaliaw;
-        "pkg-1.1.5+26.3" = _EUMNeLZL;
-        "default" = _EUMNeLZL;
+        "pkg-1.1.5+26.3" = _9q6iddfQ;
+        "pkg-1.1.5+26.4" = _OXS7CyYf;
+        "default" = _OXS7CyYf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "till-it-breaks-updated";

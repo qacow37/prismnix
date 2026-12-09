@@ -146,6 +146,16 @@ let
             "file" = "craft-chainmail-1.0.0.jar";
             "hash" = "sha512-K5cIsRP3wMqf71JPPVaIev9fRYhCwiQ/arK0cCiwUcWGEeVA+95BFhnwQrOQEI3IyGAVmoshoT62UBu0Gd2ZhQ==";
         };
+        _BD4QcdHU = {
+            "id" = "BD4QcdHU";
+            "file" = "craftable-chainmail-1.0.0-mc26.4.zip";
+            "hash" = "sha512-ecrrxpwNlOdgqNX5K4RlxovaQyLdHMGuHFirlGlvakYyMgmMZ/OhoIfguHPWdr5E0TVb984mwbLI0CDCvHLV0g==";
+        };
+        _K1R3NLyB = {
+            "id" = "K1R3NLyB";
+            "file" = "craft-chainmail-1.0.0.jar";
+            "hash" = "sha512-g69FVr3oAfaUJ60YVR16HWIXXYnpdVSfcrRjvsOqi7FqJ3pBiIzzuV1zda3tLyqLxq6Kkc1YCnF300de5nG+eQ==";
+        };
     in {
         "UZ6X17SU" = _UZ6X17SU;
         "5fIhhXHP" = _5fIhhXHP;
@@ -176,6 +186,8 @@ let
         "X9NRUajR" = _X9NRUajR;
         "hx8etuMA" = _hx8etuMA;
         "mpbOFJCk" = _mpbOFJCk;
+        "BD4QcdHU" = _BD4QcdHU;
+        "K1R3NLyB" = _K1R3NLyB;
         "datapack-1.20.3" = _UZ6X17SU;
         "datapack-1.20.4" = _UZ6X17SU;
         "datapack-1.20.5" = _4j0wK6PN;
@@ -197,6 +209,7 @@ let
         "datapack-26.1.2" = _wZuoV3Da;
         "datapack-26.2" = _PCKfmUNF;
         "datapack-26.3" = _hx8etuMA;
+        "datapack-26.4" = _BD4QcdHU;
         "fabric-1.20.3" = _5fIhhXHP;
         "fabric-1.20.4" = _5fIhhXHP;
         "fabric-1.20.5" = _Ek9GdOZh;
@@ -218,6 +231,7 @@ let
         "fabric-26.1.2" = _qrC9GjrQ;
         "fabric-26.2" = _X9NRUajR;
         "fabric-26.3" = _mpbOFJCk;
+        "fabric-26.4" = _K1R3NLyB;
         "forge-1.20.3" = _5fIhhXHP;
         "forge-1.20.4" = _5fIhhXHP;
         "forge-1.20.5" = _Ek9GdOZh;
@@ -239,6 +253,7 @@ let
         "forge-26.1.2" = _qrC9GjrQ;
         "forge-26.2" = _X9NRUajR;
         "forge-26.3" = _mpbOFJCk;
+        "forge-26.4" = _K1R3NLyB;
         "quilt-1.20.3" = _5fIhhXHP;
         "quilt-1.20.4" = _5fIhhXHP;
         "quilt-1.20.5" = _Ek9GdOZh;
@@ -260,6 +275,7 @@ let
         "quilt-26.1.2" = _qrC9GjrQ;
         "quilt-26.2" = _X9NRUajR;
         "quilt-26.3" = _mpbOFJCk;
+        "quilt-26.4" = _K1R3NLyB;
         "neoforge-1.21.2" = _ILpFr8hm;
         "neoforge-1.21.3" = _ILpFr8hm;
         "neoforge-1.21.4" = _HcPZZp7O;
@@ -275,6 +291,7 @@ let
         "neoforge-26.1.2" = _qrC9GjrQ;
         "neoforge-26.2" = _X9NRUajR;
         "neoforge-26.3" = _mpbOFJCk;
+        "neoforge-26.4" = _K1R3NLyB;
         "pkg-26.1" = _UZ6X17SU;
         "pkg-26.1+mod" = _5fIhhXHP;
         "pkg-41.1" = _4j0wK6PN;
@@ -301,9 +318,9 @@ let
         "pkg-101.1+mod" = _qrC9GjrQ;
         "pkg-107.1" = _PCKfmUNF;
         "pkg-107.1+mod" = _X9NRUajR;
-        "pkg-1.0.0" = _hx8etuMA;
-        "pkg-1.0.0+mod" = _mpbOFJCk;
-        "default" = _mpbOFJCk;
+        "pkg-1.0.0" = _BD4QcdHU;
+        "pkg-1.0.0+mod" = _K1R3NLyB;
+        "default" = _K1R3NLyB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craft-chainmail";

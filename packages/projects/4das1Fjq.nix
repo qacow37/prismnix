@@ -691,6 +691,11 @@ let
             "file" = "Flashback-0.50.0-for-MC26.3.jar";
             "hash" = "sha512-CxrsjiN0oCb5Bm9P09KW4pEiOkm19cS5Ry3fn9+y6S8T8ni4r3DCVFb/V86WYGs8U+8DuMFafeMsMceqHBZgag==";
         };
+        _x7BfcoDE = {
+            "id" = "x7BfcoDE";
+            "file" = "Flashback-0.50.0-for-MC26.4.jar";
+            "hash" = "sha512-1/tj5S1jGzI+cMuTdOUpSPaWfBpQ0QMvpjynD0mK0dGGaeK0IkJ32fEwretm6E0IIAwoZYm6wmvqj1yJMfgXAQ==";
+        };
     in {
         "QUillGxS" = _QUillGxS;
         "182Rj3rv" = _182Rj3rv;
@@ -830,6 +835,7 @@ let
         "7ySPweGE" = _7ySPweGE;
         "Um7qd3Na" = _Um7qd3Na;
         "U1mfuj15" = _U1mfuj15;
+        "x7BfcoDE" = _x7BfcoDE;
         "fabric-1.21" = _nPzvTtsX;
         "fabric-1.21.1" = _nPzvTtsX;
         "fabric-1.21.4" = _ifmZXBGO;
@@ -845,6 +851,7 @@ let
         "fabric-26.1.2" = _2obIELyD;
         "fabric-26.2" = _Um7qd3Na;
         "fabric-26.3" = _U1mfuj15;
+        "fabric-26.4" = _x7BfcoDE;
         "pkg-0.1.0" = _QUillGxS;
         "pkg-0.2.0" = _182Rj3rv;
         "pkg-0.3.0" = _VXdppUnC;
@@ -899,8 +906,8 @@ let
         "pkg-0.43.5" = _Z0kNsXMi;
         "pkg-0.43.6" = _Um7qd3Na;
         "pkg-0.39.10" = _JTAZ57qO;
-        "pkg-0.50.0" = _U1mfuj15;
-        "default" = _U1mfuj15;
+        "pkg-0.50.0" = _x7BfcoDE;
+        "default" = _x7BfcoDE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flashback";

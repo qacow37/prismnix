@@ -41,6 +41,11 @@ let
             "file" = "lunge-launch-2.2.0.jar";
             "hash" = "sha512-CFpGGh9FVoAN88E2ROoJDAPNyf3Bt5c8xK7oAuhmSNvf9nkaV/uXe2XUsWcfgLRiET/wcmnTiBv47kaubtohZw==";
         };
+        _OzlMTVfj = {
+            "id" = "OzlMTVfj";
+            "file" = "lunge-launch-2.3.0.jar";
+            "hash" = "sha512-ipppIkhxbTzU8geljZC642gQmO5zwi01ILYQ0QqJYxgzieCvSoCu6b8K9nYUXaMD3bdszRx8vp1/lW/vF5G2GQ==";
+        };
     in {
         "JPlk8Ld9" = _JPlk8Ld9;
         "2DEpzqg7" = _2DEpzqg7;
@@ -50,6 +55,7 @@ let
         "XmiYQxs5" = _XmiYQxs5;
         "axdTC0Ac" = _axdTC0Ac;
         "vDqOJbnb" = _vDqOJbnb;
+        "OzlMTVfj" = _OzlMTVfj;
         "fabric-25w46a" = _JPlk8Ld9;
         "fabric-1.21.11-pre1" = _2DEpzqg7;
         "fabric-1.21.11" = _2pU6apwX;
@@ -58,6 +64,7 @@ let
         "fabric-26.1.2" = _XmiYQxs5;
         "fabric-26.2" = _axdTC0Ac;
         "fabric-26.3" = _vDqOJbnb;
+        "fabric-26.4" = _OzlMTVfj;
         "pkg-0.1.0" = _JPlk8Ld9;
         "pkg-0.1.1" = _2DEpzqg7;
         "pkg-1.0.0" = _FAflCPM5;
@@ -66,7 +73,8 @@ let
         "pkg-2.0.0" = _XmiYQxs5;
         "pkg-2.1.0" = _axdTC0Ac;
         "pkg-2.2.0" = _vDqOJbnb;
-        "default" = _vDqOJbnb;
+        "pkg-2.3.0" = _OzlMTVfj;
+        "default" = _OzlMTVfj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lunge-launch";

@@ -71,6 +71,16 @@ let
             "file" = "sword-trims-26.3.jar";
             "hash" = "sha512-/7638DqpbqQs2aQdlen6WCZss/Zf+s/lVZRSKIC3cPNOZ+uGEXEJ9nzuTHzZr5cwkQqQQu9jVnl/x44swYiaug==";
         };
+        _xb9lq6bk = {
+            "id" = "xb9lq6bk";
+            "file" = "ks_sword_trims_26.4.zip";
+            "hash" = "sha512-1qV8JAfaGty3VYJGtMNSl9Md/0zjWFVQI459GR/kmirI2C8tigtCIPF4HI6i4gaDlu5XI5DBex+1ci/YfjyUSg==";
+        };
+        _4cWGc0he = {
+            "id" = "4cWGc0he";
+            "file" = "sword-trims-26.4.jar";
+            "hash" = "sha512-/HRtPpQWWetc1BHEQir1rToYKKSBdZAsEk2S/zjFyZjgrhLQocR6EwCYlDaqYJ4zs6HMtVBmSHOw2sEyX9vs9g==";
+        };
     in {
         "lRaLO7BF" = _lRaLO7BF;
         "Ww0dZvYc" = _Ww0dZvYc;
@@ -86,6 +96,8 @@ let
         "wKocxK4D" = _wKocxK4D;
         "lfTSz69m" = _lfTSz69m;
         "xxhZj3vL" = _xxhZj3vL;
+        "xb9lq6bk" = _xb9lq6bk;
+        "4cWGc0he" = _4cWGc0he;
         "datapack-1.21.9" = _U9TytWPx;
         "datapack-1.21.10" = _U9TytWPx;
         "datapack-1.21.11" = _69FSgDRM;
@@ -94,6 +106,7 @@ let
         "datapack-26.1.2" = _EpnmDyCJ;
         "datapack-26.2" = _bKK6CLgc;
         "datapack-26.3" = _lfTSz69m;
+        "datapack-26.4" = _xb9lq6bk;
         "fabric-1.21.9" = _3VjwhmVC;
         "fabric-1.21.10" = _3VjwhmVC;
         "fabric-1.21.11" = _dj8GWgBF;
@@ -102,6 +115,7 @@ let
         "fabric-26.1.2" = _sOmX621r;
         "fabric-26.2" = _wKocxK4D;
         "fabric-26.3" = _xxhZj3vL;
+        "fabric-26.4" = _4cWGc0he;
         "forge-1.21.9" = _3VjwhmVC;
         "forge-1.21.10" = _3VjwhmVC;
         "forge-1.21.11" = _dj8GWgBF;
@@ -110,6 +124,7 @@ let
         "forge-26.1.2" = _sOmX621r;
         "forge-26.2" = _wKocxK4D;
         "forge-26.3" = _xxhZj3vL;
+        "forge-26.4" = _4cWGc0he;
         "neoforge-1.21.9" = _3VjwhmVC;
         "neoforge-1.21.10" = _3VjwhmVC;
         "neoforge-1.21.11" = _dj8GWgBF;
@@ -118,6 +133,7 @@ let
         "neoforge-26.1.2" = _sOmX621r;
         "neoforge-26.2" = _wKocxK4D;
         "neoforge-26.3" = _xxhZj3vL;
+        "neoforge-26.4" = _4cWGc0he;
         "quilt-1.21.9" = _3VjwhmVC;
         "quilt-1.21.10" = _3VjwhmVC;
         "quilt-1.21.11" = _dj8GWgBF;
@@ -126,6 +142,7 @@ let
         "quilt-26.1.2" = _sOmX621r;
         "quilt-26.2" = _wKocxK4D;
         "quilt-26.3" = _xxhZj3vL;
+        "quilt-26.4" = _4cWGc0he;
         "pkg-sword_trims_v1" = _lRaLO7BF;
         "pkg-sword_trims_v1+mod" = _Ww0dZvYc;
         "pkg-sword_trims_v1.1" = _U9TytWPx;
@@ -140,7 +157,9 @@ let
         "pkg-26.2+mod" = _wKocxK4D;
         "pkg-26.3" = _lfTSz69m;
         "pkg-26.3+mod" = _xxhZj3vL;
-        "default" = _xxhZj3vL;
+        "pkg-26.4" = _xb9lq6bk;
+        "pkg-26.4+mod" = _4cWGc0he;
+        "default" = _4cWGc0he;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sword-trims";

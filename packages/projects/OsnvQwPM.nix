@@ -101,6 +101,11 @@ let
             "file" = "fastershadowmapper+1.21.1-neoforge-1.0.2.jar";
             "hash" = "sha512-Y70y+qBHR6ncDczSev18kQdcdLT6WNsWT1+IRJnZ32n1XofDUC6qnZjS76/Sbg/i1nUD4KqYlW9yRSyk97PyXg==";
         };
+        _UUJGKw9j = {
+            "id" = "UUJGKw9j";
+            "file" = "fastershadowmapper+26.4-1.0.2.jar";
+            "hash" = "sha512-3yb8YskJeuXPbCFutueAjaOSakGmSV3yGUswJdz40lLuX+J86EHuPm/4q1bsPQUCsiJrgvGW6t40TnIjQjSaDw==";
+        };
     in {
         "6lSLhrMr" = _6lSLhrMr;
         "FQEwTslw" = _FQEwTslw;
@@ -122,6 +127,7 @@ let
         "ZgdjBYFR" = _ZgdjBYFR;
         "GncEdO9n" = _GncEdO9n;
         "ZjpITNMg" = _ZjpITNMg;
+        "UUJGKw9j" = _UUJGKw9j;
         "fabric-26.2" = _PQ6EJxIc;
         "fabric-26.1" = _TfuSX9c7;
         "fabric-26.1.1" = _TfuSX9c7;
@@ -140,6 +146,7 @@ let
         "fabric-1.21" = _ZgdjBYFR;
         "fabric-1.21.1" = _ZgdjBYFR;
         "fabric-1.20.1" = _GncEdO9n;
+        "fabric-26.4" = _UUJGKw9j;
         "quilt-26.2" = _PQ6EJxIc;
         "quilt-26.1" = _TfuSX9c7;
         "quilt-26.1.1" = _TfuSX9c7;
@@ -158,12 +165,13 @@ let
         "quilt-1.21" = _ZgdjBYFR;
         "quilt-1.21.1" = _ZgdjBYFR;
         "quilt-1.20.1" = _GncEdO9n;
+        "quilt-26.4" = _UUJGKw9j;
         "neoforge-1.21" = _ZjpITNMg;
         "neoforge-1.21.1" = _ZjpITNMg;
         "pkg-1.0.0" = _B0PZr7b7;
         "pkg-1.0.1" = _RIUqiiZK;
-        "pkg-1.0.2" = _ZjpITNMg;
-        "default" = _ZjpITNMg;
+        "pkg-1.0.2" = _UUJGKw9j;
+        "default" = _UUJGKw9j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "faster-shadow-mapper";

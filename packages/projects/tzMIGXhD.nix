@@ -96,6 +96,31 @@ let
             "file" = "outline-effects-neoforge-2.3.1+mc26.1.jar";
             "hash" = "sha512-3ht/lZaeqO4BBHoB0SQMhdpskpbo+B77zISB42pB5pFWz9kaX1QwaCwbrIH1RfI2cFjbtMpPO345WjUAAr4YYA==";
         };
+        _fZh8oHoZ = {
+            "id" = "fZh8oHoZ";
+            "file" = "outline-effects-fabric-2.3.2+mc26.4.jar";
+            "hash" = "sha512-nxlC46GMypNECiSazmrLAmWlpfgEqCUpPcGARjxmpk5hjq/K9qbYwnGt9O013aHJC9rMjie56MOfBZzvcJ/whw==";
+        };
+        _Xod20oy7 = {
+            "id" = "Xod20oy7";
+            "file" = "outline-effects-fabric-2.3.3+mc26.4.jar";
+            "hash" = "sha512-DwvXMezREvcrXEXZIwzqXD/J++6Tc3dfifDduf2h1UgKrHm3lr0zR2WxfkPiluaTTVPza9TFJicaTp5ZQ+FWXw==";
+        };
+        _ncyjQgun = {
+            "id" = "ncyjQgun";
+            "file" = "outline-effects-fabric-2.3.3+mc1.21.1.jar";
+            "hash" = "sha512-fg5UdAGpYKos4h/gmlU7COdSIVg0un02VVQrjmQm0OkexYa6w1hJ8dLS9Py+H5pfxMYflD5yWczFdcYjjhnjDA==";
+        };
+        _mxqcrbW3 = {
+            "id" = "mxqcrbW3";
+            "file" = "outline-effects-neoforge-2.3.3+mc1.21.1.jar";
+            "hash" = "sha512-DZWLpwWnveNNU6+W6MMM4uDyT13jteXlCQPTpkRc1HRwJZA3UA+HCt9ogZKv3e7WlG79RuO0js6Vl00fjTtCqg==";
+        };
+        _xaw697ru = {
+            "id" = "xaw697ru";
+            "file" = "outline-effects-fabric-2.3.5+mc26.4.jar";
+            "hash" = "sha512-eSeSSaN6EtYSJH2jwHt7TS29TP8yy7PtUNs61PEwptX2IpyT7LKd13uJsCL0kc0tZJXsEfhxHgEHcU7qAJsGiA==";
+        };
     in {
         "DWR3IsB5" = _DWR3IsB5;
         "RVswrybz" = _RVswrybz;
@@ -116,14 +141,20 @@ let
         "sCbrz5nV" = _sCbrz5nV;
         "B7WEihE4" = _B7WEihE4;
         "RKNky4G6" = _RKNky4G6;
-        "fabric-1.21.1" = _Qz3Q4TsP;
+        "fZh8oHoZ" = _fZh8oHoZ;
+        "Xod20oy7" = _Xod20oy7;
+        "ncyjQgun" = _ncyjQgun;
+        "mxqcrbW3" = _mxqcrbW3;
+        "xaw697ru" = _xaw697ru;
+        "fabric-1.21.1" = _ncyjQgun;
         "fabric-1.20.1" = _polKfyEU;
         "fabric-26.3" = _DTrfmGsI;
         "fabric-26.2" = _PERTB0in;
         "fabric-26.1" = _B7WEihE4;
         "fabric-26.1.1" = _B7WEihE4;
         "fabric-26.1.2" = _B7WEihE4;
-        "neoforge-1.21.1" = _xF1E0z9B;
+        "fabric-26.4" = _xaw697ru;
+        "neoforge-1.21.1" = _mxqcrbW3;
         "neoforge-1.20.1" = _eieTX7mH;
         "neoforge-26.3" = _w2S0jJ99;
         "neoforge-26.2" = _sCbrz5nV;
@@ -137,7 +168,10 @@ let
         "pkg-2.2" = _4Scic1zd;
         "pkg-2.2.1" = _dTi4Ps1u;
         "pkg-2.3.0" = _RKNky4G6;
-        "default" = _RKNky4G6;
+        "pkg-2.3.2" = _fZh8oHoZ;
+        "pkg-2.3.3" = _mxqcrbW3;
+        "pkg-2.3.5" = _xaw697ru;
+        "default" = _xaw697ru;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "outline-effects";

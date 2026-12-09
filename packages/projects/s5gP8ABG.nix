@@ -51,6 +51,11 @@ let
             "file" = "elevator-1.1.7.jar";
             "hash" = "sha512-EzRpzrxd29tEz/Mo0uiQmi1BoKgwig5/XV3cN0X5KDmqe+CystkNTsnec1g3XYdqif1OCdnkZubxAeDwW5OeNA==";
         };
+        _fobxwyMu = {
+            "id" = "fobxwyMu";
+            "file" = "elevator-1.2.0.jar";
+            "hash" = "sha512-1yL1WaS0MNKnpnQXiOYioNI4vh/NYpiC3z0egLPE/U9ZBxMDt1ufFbSnG3kz34bOg/YUcU+oxl0E8lWLzRtITQ==";
+        };
     in {
         "WokD6bCA" = _WokD6bCA;
         "1k91JvMw" = _1k91JvMw;
@@ -62,12 +67,14 @@ let
         "K5ty4WxJ" = _K5ty4WxJ;
         "ziy8EFgB" = _ziy8EFgB;
         "2kkoN9IH" = _2kkoN9IH;
+        "fobxwyMu" = _fobxwyMu;
         "fabric-1.21.11" = _WokD6bCA;
         "fabric-26.1" = _cowPFBuh;
         "fabric-26.1.1" = _yj0qbach;
         "fabric-26.1.2" = _IQt8vUwt;
         "fabric-26.2" = _K5ty4WxJ;
         "fabric-26.3" = _2kkoN9IH;
+        "fabric-26.4" = _fobxwyMu;
         "pkg-1.0.0" = _WokD6bCA;
         "pkg-1.1.0" = _1k91JvMw;
         "pkg-1.1.1" = _covAEoyB;
@@ -77,7 +84,8 @@ let
         "pkg-1.1.5" = _K5ty4WxJ;
         "pkg-1.1.6" = _ziy8EFgB;
         "pkg-1.1.7" = _2kkoN9IH;
-        "default" = _2kkoN9IH;
+        "pkg-1.2.0" = _fobxwyMu;
+        "default" = _fobxwyMu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elevator-mod";

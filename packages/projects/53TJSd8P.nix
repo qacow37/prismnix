@@ -71,6 +71,11 @@ let
             "file" = "cataclysm_compat-1.1.0.jar";
             "hash" = "sha512-LhNo0GcVBvShcH8pg3bBIhU5+6ZngDCsEdW78ha0HKyuYcvsjaZuMPdT5NHfAfO32r4aumy30e4nuRzNnpBB3g==";
         };
+        _HYDVYkAH = {
+            "id" = "HYDVYkAH";
+            "file" = "cataclysm_compat-1.1.0.jar";
+            "hash" = "sha512-zgqGGa0bpg6JGtNxK59GBx7wW1YyrCGaD5EiOEXEibTjmsWBryfofu5wRCdez/GL+t1Sg7X7XTiKehkLr+F1rQ==";
+        };
     in {
         "IeRVSSpn" = _IeRVSSpn;
         "Z6Hj53He" = _Z6Hj53He;
@@ -86,15 +91,17 @@ let
         "CGWHkq5m" = _CGWHkq5m;
         "Z490E82p" = _Z490E82p;
         "WxoB3B1H" = _WxoB3B1H;
+        "HYDVYkAH" = _HYDVYkAH;
         "datapack-1.20.1" = _v8Zhnu79;
         "datapack-1.21.1" = _uz9NjyLr;
         "forge-1.20.1" = _Z490E82p;
+        "forge-1.19.2" = _HYDVYkAH;
         "neoforge-1.21.1" = _WxoB3B1H;
         "pkg-1.0.0" = _n536RWb8;
         "pkg-1.0.1" = _NQ9uQDY8;
         "pkg-1.0.2" = _CGWHkq5m;
-        "pkg-1.1.0" = _WxoB3B1H;
-        "default" = _WxoB3B1H;
+        "pkg-1.1.0" = _HYDVYkAH;
+        "default" = _HYDVYkAH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cataclysm-x-bettercombat-compat";

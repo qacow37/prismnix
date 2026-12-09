@@ -66,6 +66,11 @@ let
             "file" = "givemesomelight-1.0.8+26.3.jar";
             "hash" = "sha512-xZJce4+jj0lo7wXa8v7Q1gFzPTu18MFc8nkiDJ0B9P8WLNvmPSUff8YI5gNjWPCb5yKiFX/zS05mrdfSg3QPXw==";
         };
+        _UPP20Bcl = {
+            "id" = "UPP20Bcl";
+            "file" = "givemesomelight-1.0.8+26.4.jar";
+            "hash" = "sha512-LeXdgh3bTdMwKlZPyreJ17hwevKhJ7sgmc+vStrYeiGa3C+JjYZCg3cQDTm4PT8yY9KHRX6OLs/9+sSVP+k6Bw==";
+        };
     in {
         "BNanyhS9" = _BNanyhS9;
         "iMvp1ZLI" = _iMvp1ZLI;
@@ -80,6 +85,7 @@ let
         "ZpolJAhk" = _ZpolJAhk;
         "OerFsvAS" = _OerFsvAS;
         "eozTczCs" = _eozTczCs;
+        "UPP20Bcl" = _UPP20Bcl;
         "fabric-1.20.4" = _BNanyhS9;
         "fabric-1.21.4" = _iMvp1ZLI;
         "fabric-1.21.8" = _QjxblLjU;
@@ -91,6 +97,7 @@ let
         "fabric-26.1.2" = _1uteAGyk;
         "fabric-26.2" = _OerFsvAS;
         "fabric-26.3" = _eozTczCs;
+        "fabric-26.4" = _UPP20Bcl;
         "pkg-1.0.2-1.20.4" = _BNanyhS9;
         "pkg-1.0.3-1.21.4" = _iMvp1ZLI;
         "pkg-1.0.4+1.21.8" = _QjxblLjU;
@@ -104,7 +111,8 @@ let
         "pkg-1.0.7+26.2" = _ZpolJAhk;
         "pkg-1.0.8+26.2" = _OerFsvAS;
         "pkg-1.0.8+26.3" = _eozTczCs;
-        "default" = _eozTczCs;
+        "pkg-1.0.8+26.4" = _UPP20Bcl;
+        "default" = _UPP20Bcl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "givemesomelight";

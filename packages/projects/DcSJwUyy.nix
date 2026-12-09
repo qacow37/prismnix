@@ -186,6 +186,16 @@ let
             "file" = "fastchestrevived-neoforge-2.0.jar";
             "hash" = "sha512-6058dyLhi5aV4vfT6O9UWlLYsqim95loX3XnuaJ+0eFQuB1GUHHPGwly98PsiVMZquDMIuye/fbep95xkUv+ew==";
         };
+        _Wdpcq2ll = {
+            "id" = "Wdpcq2ll";
+            "file" = "fastchestrevived-fabric-26.4-2.0.jar";
+            "hash" = "sha512-FvXxz8SGAMjYhGHHlalrT9QMNZVm9hN0mEKXGT0MnVqmk26pI6dgtPIPDlwRfNPGRJqgO9x23clUfVIRjwDpaQ==";
+        };
+        _SzcdPkjX = {
+            "id" = "SzcdPkjX";
+            "file" = "fastchestrevived-neoforge-26.4-2.0.jar";
+            "hash" = "sha512-lHbCdis/iX3JkRxvJHWNFigAIhPK3/GmtVNuebuPlV0Yfv1d9Sr5RLZT2DkSvAA+Rv1Q3TiwHTdafOyOQJdGoA==";
+        };
     in {
         "8pL9fS9k" = _8pL9fS9k;
         "NYAf6CuM" = _NYAf6CuM;
@@ -224,6 +234,8 @@ let
         "OG21BqsD" = _OG21BqsD;
         "Jyy4Og76" = _Jyy4Og76;
         "usHy5cdw" = _usHy5cdw;
+        "Wdpcq2ll" = _Wdpcq2ll;
+        "SzcdPkjX" = _SzcdPkjX;
         "fabric-1.21" = _whh6e7PA;
         "fabric-1.21.1" = _whh6e7PA;
         "fabric-1.21.2" = _whh6e7PA;
@@ -264,6 +276,7 @@ let
         "fabric-26.1.2" = _xks3JyKf;
         "fabric-26.2" = _PDyZxhz4;
         "fabric-26.3" = _OG21BqsD;
+        "fabric-26.4" = _Wdpcq2ll;
         "forge-1.16.5" = _vnQOjdDR;
         "forge-1.17.1" = _6v2gXuXh;
         "forge-1.18.2" = _HN2Y7ryY;
@@ -312,6 +325,7 @@ let
         "neoforge-26.1.2" = _lhELRlrx;
         "neoforge-26.2" = _jMIeeeTm;
         "neoforge-26.3" = _usHy5cdw;
+        "neoforge-26.4" = _SzcdPkjX;
         "pkg-1.0" = _8pL9fS9k;
         "pkg-1.1" = _NYAf6CuM;
         "pkg-1.2" = _lf6YBPs5;
@@ -349,7 +363,9 @@ let
         "pkg-2.0+fabric-26.3" = _OG21BqsD;
         "pkg-2.0+forge-26.3" = _Jyy4Og76;
         "pkg-2.0+neoforge-26.3" = _usHy5cdw;
-        "default" = _usHy5cdw;
+        "pkg-2.0+fabric-26.4" = _Wdpcq2ll;
+        "pkg-2.0+neoforge-26.4" = _SzcdPkjX;
+        "default" = _SzcdPkjX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fastchest-revived";

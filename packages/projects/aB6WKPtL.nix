@@ -121,6 +121,11 @@ let
             "file" = "magicalscepter-1.2.2+26.3.jar";
             "hash" = "sha512-aciPKCZoPKFJFHb3kL2nSJbd558qbRQnpVuU2nertrZ1eycKD8tp3TYjiknRQ1Rl+MawIo5f9HCFoY6onC74dQ==";
         };
+        _dbT8WTSy = {
+            "id" = "dbT8WTSy";
+            "file" = "magicalscepter-1.2.2+26.4.jar";
+            "hash" = "sha512-EjTJdo7r3f8HyXLBcii6WlJ7Jis+y3+Yu6ie7xoFJJW+/r1wnv+rwKOSpzyZ2rf2m5qc/fripZG79uD0+JpsfQ==";
+        };
     in {
         "r6TEvt13" = _r6TEvt13;
         "hJMAxDo9" = _hJMAxDo9;
@@ -146,6 +151,7 @@ let
         "UOLb1ye5" = _UOLb1ye5;
         "viR2JaJM" = _viR2JaJM;
         "gUZFnPXx" = _gUZFnPXx;
+        "dbT8WTSy" = _dbT8WTSy;
         "fabric-1.21.4-rc3" = _r6TEvt13;
         "fabric-1.21.4" = _CfUNU3d8;
         "fabric-1.21.5" = _OYFynPwJ;
@@ -158,6 +164,7 @@ let
         "fabric-26.1.2" = _UOLb1ye5;
         "fabric-26.2" = _viR2JaJM;
         "fabric-26.3" = _gUZFnPXx;
+        "fabric-26.4" = _dbT8WTSy;
         "pkg-0.1.0+mc.1.21.4-rc3" = _r6TEvt13;
         "pkg-0.1.0+mc.1.21.4" = _hJMAxDo9;
         "pkg-0.1.1+mc.1.21.4" = _QrhU1yiR;
@@ -182,7 +189,8 @@ let
         "pkg-1.2.1+26.1.2" = _UOLb1ye5;
         "pkg-1.2.1+26.2" = _viR2JaJM;
         "pkg-1.2.2+26.3" = _gUZFnPXx;
-        "default" = _gUZFnPXx;
+        "pkg-1.2.2+26.4" = _dbT8WTSy;
+        "default" = _dbT8WTSy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "magical-scepter";

@@ -111,6 +111,16 @@ let
             "file" = "ProbeJSLegacy-1.20.1-6.3.3.jar";
             "hash" = "sha512-4ET0ZQ71r+eCvapV2y7Q2ODK8X5q5qGpyKsHPgQEMAjHAy9IgiQXAoHgafcTNio3j040Qc8crVERTJNiORKTzw==";
         };
+        _SxXTcfMD = {
+            "id" = "SxXTcfMD";
+            "file" = "ProbeJSLegacy-1.20.1-6.3.4.jar";
+            "hash" = "sha512-kB9TWZ36wbecxDytRlR+33AYjCCBbQOLmaTrTGxlmQP32NCGWqmxvRtBSZjqnDyIG7dPEJMoSxCUR5QT7YGa9A==";
+        };
+        _t7ZCFuii = {
+            "id" = "t7ZCFuii";
+            "file" = "ProbeJSLegacy-1.16.5-6.3.4.jar";
+            "hash" = "sha512-Zelv85DhuQY2akEo6dRbVOTFhGNjKHxsZIro85dzhK1drcIoA1u9Z7Z12JP4b7Ypj4D/8w602glT3RaQVIdBJg==";
+        };
     in {
         "2ruVR1qO" = _2ruVR1qO;
         "1ui6qiiQ" = _1ui6qiiQ;
@@ -134,8 +144,10 @@ let
         "1GqSq7oy" = _1GqSq7oy;
         "LLLNoMVa" = _LLLNoMVa;
         "oKhszoZp" = _oKhszoZp;
-        "forge-1.16.5" = _LLLNoMVa;
-        "forge-1.20.1" = _oKhszoZp;
+        "SxXTcfMD" = _SxXTcfMD;
+        "t7ZCFuii" = _t7ZCFuii;
+        "forge-1.16.5" = _t7ZCFuii;
+        "forge-1.20.1" = _SxXTcfMD;
         "forge-1.20.2" = _63jV54XO;
         "forge-1.20.3" = _63jV54XO;
         "forge-1.20.4" = _63jV54XO;
@@ -152,7 +164,8 @@ let
         "pkg-6.3.1" = _NjQ2i54Y;
         "pkg-6.3.2" = _1GqSq7oy;
         "pkg-6.3.3" = _oKhszoZp;
-        "default" = _oKhszoZp;
+        "pkg-6.3.4" = _t7ZCFuii;
+        "default" = _t7ZCFuii;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "probejs-legacy";

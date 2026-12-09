@@ -416,6 +416,61 @@ let
             "file" = "chloride-FORGE-mc1.20.1-v2.0.1.jar";
             "hash" = "sha512-S5CdjGehOGAd4ohO5oB+K7iSZQVeoMe78DBn/URIGoa7txuBnEeEIRdBlQO55VaQmhZKpnJC0d2/y2Zp4twkDQ==";
         };
+        _EXibBeWS = {
+            "id" = "EXibBeWS";
+            "file" = "chloride-FABRIC-mc26.1.2-v2.0.2.jar";
+            "hash" = "sha512-3exhvs0aTdYRvDGus2iwBw9ZVBI5ryYPVY/qRodTkZZiTrRvrTg3Hy+T/hEPiRiboowXPDj26mLt4+gxMbtK8A==";
+        };
+        _kW5gkpsl = {
+            "id" = "kW5gkpsl";
+            "file" = "chloride-NEOFORGE-mc26.1.2-v2.0.2.jar";
+            "hash" = "sha512-k3b8XMjeG4Vi1gZzP4uNy17k0F47BkyWCjcMvh1vA1jsKtcm27OWS+4Qw5IKILu/1qtNMzqzaJmUY51mpp6OIQ==";
+        };
+        _riILvsn8 = {
+            "id" = "riILvsn8";
+            "file" = "chloride-NEOFORGE-mc1.21.1-v2.0.2.jar";
+            "hash" = "sha512-opsrDuGlE+OK8dwD+H1yR06zEUor8rik84IhicDuU63tzaDb+ApnQJzKdD+8RI8gWHS/agJBSt9yblFxW7dx8w==";
+        };
+        _MbRFaTZg = {
+            "id" = "MbRFaTZg";
+            "file" = "chloride-FABRIC-mc1.21.1-v2.0.2.jar";
+            "hash" = "sha512-9a5fQrxU4bG5WJFbP/OauJ+BBOYF/AM6iib5aDjmocr0K91QXrIXzkrrzvbe/RRmHLQFMWRpgv+jsmlds8wC4A==";
+        };
+        _dRzWkNuS = {
+            "id" = "dRzWkNuS";
+            "file" = "chloride-FABRIC-mc26.3-v2.0.2.jar";
+            "hash" = "sha512-yRHp95l61f1Jbv8hzQGaQ1qUpLDFfI4+B/yj6YR6ZYO1TjaafOkl3U+0XcB71PJskRAVht/PJTICFu7XkdTMgg==";
+        };
+        _mpUa8Fxe = {
+            "id" = "mpUa8Fxe";
+            "file" = "chloride-NEOFORGE-mc26.3-v2.0.2.jar";
+            "hash" = "sha512-ecMnemRvs6AdSkaf40IohT1K4AQJ9W34qjMJT9HBxSSuw5gCSbELmw6IqM3j+AXgACU4kMzUbXij6rxwo1G3vg==";
+        };
+        _6fBrAVvL = {
+            "id" = "6fBrAVvL";
+            "file" = "chloride-FABRIC-mc26.2-v2.0.2.jar";
+            "hash" = "sha512-zM8hcm4VkJYDAivoOgPchIBRW/hnzLKxB1r9v8ZYPwYgcywCMWE3B7jxh+jWnJhid9ZeqvPr3MhOYJLI/gIWqQ==";
+        };
+        _ToqJyLCM = {
+            "id" = "ToqJyLCM";
+            "file" = "chloride-NEOFORGE-mc26.2-v2.0.2.jar";
+            "hash" = "sha512-sTsNqdbMToBmCa6O2yKEvs02C+t8DV1fYE7/3kJgci4g9wuzH2a36aLuw2/eo/boRx6X+daSG+uSMXv85X7P6Q==";
+        };
+        _cC4GmWom = {
+            "id" = "cC4GmWom";
+            "file" = "chloride-FABRIC-mc1.21.11-v2.0.2.jar";
+            "hash" = "sha512-0Acfqz/ftrSG8QHTXzByQXQgu/Bk2JaC5AjLzhw7PNE920EfpVYb6owr882mF/fwwR8pzbHPFgj1kxck8E8ofw==";
+        };
+        _4i7UpGcs = {
+            "id" = "4i7UpGcs";
+            "file" = "chloride-NEOFORGE-mc1.21.11-v2.0.2.jar";
+            "hash" = "sha512-ZGfCBNjsvK6x/6O7ge5CKo4usTtfxl4qiZL8499tntvKaxFD1yRr7oeiHZslS1bYUFtm6fwEeAj1Q/FQeUHloA==";
+        };
+        _Z1g5YXx7 = {
+            "id" = "Z1g5YXx7";
+            "file" = "chloride-FORGE-mc1.20.1-v2.0.2.jar";
+            "hash" = "sha512-EDrFAKaxZdO0YzWgr5T7Q5V46G3k4AJE9BepUJvJYteRBbhnOMsTTcqkx5E+M+7tYBzseqnqItvZ5eu3FzIwyg==";
+        };
     in {
         "PFcsyk72" = _PFcsyk72;
         "fD9ijpCU" = _fD9ijpCU;
@@ -500,22 +555,33 @@ let
         "tfTH4Dbm" = _tfTH4Dbm;
         "A3Y2s6Be" = _A3Y2s6Be;
         "qcqyFV4S" = _qcqyFV4S;
+        "EXibBeWS" = _EXibBeWS;
+        "kW5gkpsl" = _kW5gkpsl;
+        "riILvsn8" = _riILvsn8;
+        "MbRFaTZg" = _MbRFaTZg;
+        "dRzWkNuS" = _dRzWkNuS;
+        "mpUa8Fxe" = _mpUa8Fxe;
+        "6fBrAVvL" = _6fBrAVvL;
+        "ToqJyLCM" = _ToqJyLCM;
+        "cC4GmWom" = _cC4GmWom;
+        "4i7UpGcs" = _4i7UpGcs;
+        "Z1g5YXx7" = _Z1g5YXx7;
         "forge-1.18.2" = _be92eXs9;
         "forge-1.19.2" = _zVZCuuph;
-        "forge-1.20.1" = _qcqyFV4S;
+        "forge-1.20.1" = _Z1g5YXx7;
         "neoforge-1.20.1" = _8cnn9uOM;
         "neoforge-1.20.4" = _y1jcpGld;
-        "neoforge-1.21.1" = _2VPCyYgU;
+        "neoforge-1.21.1" = _riILvsn8;
         "neoforge-1.21.5" = _iHj6iInH;
-        "neoforge-1.21.11" = _A3Y2s6Be;
-        "neoforge-26.1.2" = _lxpBqL2T;
-        "neoforge-26.2" = _ZpWyf1xT;
-        "neoforge-26.3" = _ekALoEuK;
-        "fabric-1.21.1" = _bEeOjmqU;
-        "fabric-1.21.11" = _tfTH4Dbm;
-        "fabric-26.1.2" = _SgVzTJN5;
-        "fabric-26.2" = _wboZnMHM;
-        "fabric-26.3" = _hkZts6IX;
+        "neoforge-1.21.11" = _4i7UpGcs;
+        "neoforge-26.1.2" = _kW5gkpsl;
+        "neoforge-26.2" = _ToqJyLCM;
+        "neoforge-26.3" = _mpUa8Fxe;
+        "fabric-1.21.1" = _MbRFaTZg;
+        "fabric-1.21.11" = _cC4GmWom;
+        "fabric-26.1.2" = _EXibBeWS;
+        "fabric-26.2" = _6fBrAVvL;
+        "fabric-26.3" = _dRzWkNuS;
         "pkg-1.18.2-v1.2.4" = _PFcsyk72;
         "pkg-1.19.2-v1.2.4" = _fD9ijpCU;
         "pkg-1.20.1-v1.2.4" = _XGu1jknC;
@@ -599,7 +665,18 @@ let
         "pkg-FABRIC-mc1.21.11-v2.0.1" = _tfTH4Dbm;
         "pkg-NEOFORGE-mc1.21.11-v2.0.1" = _A3Y2s6Be;
         "pkg-FORGE-mc1.20.1-v2.0.1" = _qcqyFV4S;
-        "default" = _qcqyFV4S;
+        "pkg-FABRIC-mc26.1.2-v2.0.2" = _EXibBeWS;
+        "pkg-NEOFORGE-mc26.1.2-v2.0.2" = _kW5gkpsl;
+        "pkg-NEOFORGE-mc1.21.1-v2.0.2" = _riILvsn8;
+        "pkg-FABRIC-mc1.21.1-v2.0.2" = _MbRFaTZg;
+        "pkg-FABRIC-mc26.3-v2.0.2" = _dRzWkNuS;
+        "pkg-NEOFORGE-mc26.3-v2.0.2" = _mpUa8Fxe;
+        "pkg-FABRIC-mc26.2-v2.0.2" = _6fBrAVvL;
+        "pkg-NEOFORGE-mc26.2-v2.0.2" = _ToqJyLCM;
+        "pkg-FABRIC-mc1.21.11-v2.0.2" = _cC4GmWom;
+        "pkg-NEOFORGE-mc1.21.11-v2.0.2" = _4i7UpGcs;
+        "pkg-FORGE-mc1.20.1-v2.0.2" = _Z1g5YXx7;
+        "default" = _Z1g5YXx7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chloride";

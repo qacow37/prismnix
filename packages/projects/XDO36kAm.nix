@@ -41,6 +41,16 @@ let
             "file" = "ks-blood-moon-26.3-1.jar";
             "hash" = "sha512-5QZBQJjhYC7kh5lcwdPr78qEeNxQtMyGLW+nLfdrbVdzPOeh7YuW0IkEIcGpiKR47cVZ4R/KiYSfBzUT1SBE+Q==";
         };
+        _RGHQXDmg = {
+            "id" = "RGHQXDmg";
+            "file" = "ks_blood_moon_26.4.zip";
+            "hash" = "sha512-Oelhkh+z6AU3pkN4Ms7+sid7RVcUi/At/B0NA69+IRHtARwCAobyTpi7mIKIqd17C0IuEXX2JSHV9WMxz5WKgQ==";
+        };
+        _BT5J7uEp = {
+            "id" = "BT5J7uEp";
+            "file" = "ks-blood-moon-26.4.jar";
+            "hash" = "sha512-p9X6lu0prLnaixUItqa8rlZr2uNxN+7/Ku8/P029+vCmVDmW5V/YayKAoGQkUuiGd9rDfABoXueE/wtnt7nolQ==";
+        };
     in {
         "9kHJYsIc" = _9kHJYsIc;
         "AI3yTtcd" = _AI3yTtcd;
@@ -50,31 +60,38 @@ let
         "8ObaDRIU" = _8ObaDRIU;
         "1LJDMFqa" = _1LJDMFqa;
         "VvNL47hc" = _VvNL47hc;
+        "RGHQXDmg" = _RGHQXDmg;
+        "BT5J7uEp" = _BT5J7uEp;
         "datapack-26.1" = _9kHJYsIc;
         "datapack-26.1.1" = _9kHJYsIc;
         "datapack-26.1.2" = _9kHJYsIc;
         "datapack-26.2" = _nK3SohsH;
         "datapack-26.3" = _1LJDMFqa;
+        "datapack-26.4" = _RGHQXDmg;
         "fabric-26.1" = _AI3yTtcd;
         "fabric-26.1.1" = _AI3yTtcd;
         "fabric-26.1.2" = _AI3yTtcd;
         "fabric-26.2" = _P9mgPrWq;
         "fabric-26.3" = _VvNL47hc;
+        "fabric-26.4" = _BT5J7uEp;
         "forge-26.1" = _AI3yTtcd;
         "forge-26.1.1" = _AI3yTtcd;
         "forge-26.1.2" = _AI3yTtcd;
         "forge-26.2" = _P9mgPrWq;
         "forge-26.3" = _VvNL47hc;
+        "forge-26.4" = _BT5J7uEp;
         "neoforge-26.1" = _AI3yTtcd;
         "neoforge-26.1.1" = _AI3yTtcd;
         "neoforge-26.1.2" = _AI3yTtcd;
         "neoforge-26.2" = _P9mgPrWq;
         "neoforge-26.3" = _VvNL47hc;
+        "neoforge-26.4" = _BT5J7uEp;
         "quilt-26.1" = _AI3yTtcd;
         "quilt-26.1.1" = _AI3yTtcd;
         "quilt-26.1.2" = _AI3yTtcd;
         "quilt-26.2" = _P9mgPrWq;
         "quilt-26.3" = _VvNL47hc;
+        "quilt-26.4" = _BT5J7uEp;
         "pkg-26.1.x" = _9kHJYsIc;
         "pkg-26.1.x+mod" = _AI3yTtcd;
         "pkg-26.2" = _nK3SohsH;
@@ -83,7 +100,9 @@ let
         "pkg-26.3+mod" = _8ObaDRIU;
         "pkg-26.3-1" = _1LJDMFqa;
         "pkg-26.3-1+mod" = _VvNL47hc;
-        "default" = _VvNL47hc;
+        "pkg-26.4" = _RGHQXDmg;
+        "pkg-26.4+mod" = _BT5J7uEp;
+        "default" = _BT5J7uEp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ks-blood-moon";

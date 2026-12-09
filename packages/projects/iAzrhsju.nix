@@ -376,6 +376,16 @@ let
             "file" = "gravelminer-neoforge-26.3-26.3.0.1.jar";
             "hash" = "sha512-w0/vepAWfy7tNR5Jk4uOthWOaRRnmGSeNZf+bMDiJTwDek2pWCdrUPsl2FiZu7fqmPAWDD08RF96g1Kezij6Lg==";
         };
+        _NwXXAWfC = {
+            "id" = "NwXXAWfC";
+            "file" = "gravelminer-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-GWB4u2qiJz15+mrR+JPxdZ1bpWNoBhS+p3btW+IKkl34qj5D7TLY/giw8nvw3xtLAgnVwte6TNw1p3VjddX7sw==";
+        };
+        _5c0nSK6O = {
+            "id" = "5c0nSK6O";
+            "file" = "gravelminer-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-2RamzeGlDq9AM1XWmp3lJ+mnVtYbMKiOj520LY28UX/bpyu+3Xx8ZHFxs5+Nm8QDmUQZfuxITf7PUj/RyijhIA==";
+        };
     in {
         "3BGyR0Gy" = _3BGyR0Gy;
         "Yf2IlL69" = _Yf2IlL69;
@@ -452,6 +462,8 @@ let
         "o167Vcu7" = _o167Vcu7;
         "UMrN28NL" = _UMrN28NL;
         "5mNpY8N0" = _5mNpY8N0;
+        "NwXXAWfC" = _NwXXAWfC;
+        "5c0nSK6O" = _5c0nSK6O;
         "fabric-1.19" = _3BGyR0Gy;
         "fabric-1.19.1" = _3BGyR0Gy;
         "fabric-1.19.2" = _3BGyR0Gy;
@@ -482,6 +494,7 @@ let
         "fabric-26.1.2" = _sCj7RvLx;
         "fabric-26.2" = _o167Vcu7;
         "fabric-26.3" = _UMrN28NL;
+        "fabric-26.4" = _NwXXAWfC;
         "forge-1.19" = _Yf2IlL69;
         "forge-1.19.1" = _Yf2IlL69;
         "forge-1.19.2" = _Yf2IlL69;
@@ -524,6 +537,7 @@ let
         "neoforge-26.1.2" = _hRBrw5AT;
         "neoforge-26.2" = _uYwttY0K;
         "neoforge-26.3" = _5mNpY8N0;
+        "neoforge-26.4" = _5c0nSK6O;
         "pkg-13.0.0+fabric-1.19" = _3BGyR0Gy;
         "pkg-13.0.0+forge-1.19" = _Yf2IlL69;
         "pkg-14.0.0+fabric-1.19.3" = _xjQtju1o;
@@ -599,7 +613,9 @@ let
         "pkg-26.2.0.1+fabric-26.2" = _o167Vcu7;
         "pkg-26.3.0.1+fabric-26.3" = _UMrN28NL;
         "pkg-26.3.0.1+neoforge-26.3" = _5mNpY8N0;
-        "default" = _5mNpY8N0;
+        "pkg-26.4.0.1+fabric-26.4" = _NwXXAWfC;
+        "pkg-26.4.0.1+neoforge-26.4" = _5c0nSK6O;
+        "default" = _5c0nSK6O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gravelminer";

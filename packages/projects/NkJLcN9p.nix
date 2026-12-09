@@ -146,6 +146,11 @@ let
             "file" = "more_sweet_treats-1.0.0-for-forge-1.12.2.jar";
             "hash" = "sha512-4QmVmFoVtG/mT8tjH/jTMTHM1Xuy3Wb33ZtycIHUqyz3aKphc85RqyrkFJ4jk0jeVdomi8zYjNcapcLxZOpHTA==";
         };
+        _r24PBT4d = {
+            "id" = "r24PBT4d";
+            "file" = "more_sweet_treats-1.0.0-for-neoforge-26.4.jar";
+            "hash" = "sha512-ehZMuKEELSYm3u7q8YnLwCij0yH/tAlHQXlbyTehc6RPB8gjOOPcujIy5WgjyO7haFFOakng3YI4Ftl0SI3qEw==";
+        };
     in {
         "uaQSiu5Q" = _uaQSiu5Q;
         "FTlJrCUz" = _FTlJrCUz;
@@ -176,6 +181,7 @@ let
         "CIdfAh3d" = _CIdfAh3d;
         "KNu1ZMr4" = _KNu1ZMr4;
         "eRZjpeY5" = _eRZjpeY5;
+        "r24PBT4d" = _r24PBT4d;
         "forge-1.18.2" = _uaQSiu5Q;
         "forge-1.20.1" = _FTlJrCUz;
         "forge-1.16.5" = _3k44KFAS;
@@ -196,6 +202,7 @@ let
         "neoforge-26.1.2" = _mSqENjGD;
         "neoforge-26.2" = _wlirHb4F;
         "neoforge-26.3" = _JKvSUjxe;
+        "neoforge-26.4" = _r24PBT4d;
         "fabric-1.21.1" = _5vm7qxIr;
         "fabric-1.21.8" = _MsqwkZ7D;
         "fabric-1.21.11" = _wof1Tpqs;
@@ -204,9 +211,9 @@ let
         "fabric-26.1.2" = _GbbmBDTp;
         "fabric-26.2" = _icH4WeCA;
         "fabric-26.3" = _zO5PQhez;
-        "pkg-1.0.0" = _eRZjpeY5;
+        "pkg-1.0.0" = _r24PBT4d;
         "pkg-1.0.0-beta" = _Co1JfQwK;
-        "default" = _eRZjpeY5;
+        "default" = _r24PBT4d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-sweet-treats";

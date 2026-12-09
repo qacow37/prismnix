@@ -96,6 +96,11 @@ let
             "file" = "lzxnoneterraria-1.9.2.jar";
             "hash" = "sha512-YRel8ojjJc9DAoErR9JAbwILtc+Y7Y3s4jAiS1BV21P/PHu+jcJEQ8VufRRFQmvYMW8RJc1jxDcG3ZoytAlDrw==";
         };
+        _SLotCUTn = {
+            "id" = "SLotCUTn";
+            "file" = "lzxnoneterraria-1.9.3.jar";
+            "hash" = "sha512-B1iaWm7vrdzRHPLIyfjdiY4VJd3k2lAlAtwsLEgDD49SLbcv4l/meUhcgJe9IzHkvti/ryWe6m+OjG1wCvnRQQ==";
+        };
     in {
         "3X8WBqph" = _3X8WBqph;
         "P2IfFF4Q" = _P2IfFF4Q;
@@ -116,7 +121,8 @@ let
         "5i7z0wt0" = _5i7z0wt0;
         "TG9v6yvK" = _TG9v6yvK;
         "Heawgv6W" = _Heawgv6W;
-        "neoforge-1.21.1" = _Heawgv6W;
+        "SLotCUTn" = _SLotCUTn;
+        "neoforge-1.21.1" = _SLotCUTn;
         "pkg-1.2.0" = _3X8WBqph;
         "pkg-1.2.1" = _P2IfFF4Q;
         "pkg-1.3.0" = _hrIOm58H;
@@ -136,7 +142,8 @@ let
         "pkg-1.9.0" = _5i7z0wt0;
         "pkg-1.9.1" = _TG9v6yvK;
         "pkg-1.9.2" = _Heawgv6W;
-        "default" = _Heawgv6W;
+        "pkg-1.9.3" = _SLotCUTn;
+        "default" = _SLotCUTn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lzxnoneterraria";

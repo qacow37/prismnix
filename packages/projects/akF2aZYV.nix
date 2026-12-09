@@ -126,6 +126,11 @@ let
             "file" = "Cobweb Outline.zip";
             "hash" = "sha512-WBMnmEmWB3O5+19x/XZwtZrp2xhGVp30RZBgesbMfzMwOA0NHejXMOUJu3cbvJBCrq5qLUJkPiEz10wen1D+kA==";
         };
+        _5L5t2OyS = {
+            "id" = "5L5t2OyS";
+            "file" = "Cobweb Outline 26.4.zip";
+            "hash" = "sha512-fmFJ9yt3yWb7aJNs2JR6vKeXBwng2YHOOsyKDyWK/yb4F0rzX3jPYZq48Ai/AXpPnvX4nc9wjUsf2tyHZ/uJog==";
+        };
     in {
         "nzKaGn0h" = _nzKaGn0h;
         "GqLacqjY" = _GqLacqjY;
@@ -152,6 +157,7 @@ let
         "BbLdK6ne" = _BbLdK6ne;
         "3tEna9wn" = _3tEna9wn;
         "3C2oLMDJ" = _3C2oLMDJ;
+        "5L5t2OyS" = _5L5t2OyS;
         "minecraft-1.19" = _nzKaGn0h;
         "minecraft-1.19.1" = _GqLacqjY;
         "minecraft-1.19.2" = _GqLacqjY;
@@ -190,6 +196,7 @@ let
         "minecraft-26.1.2" = _BbLdK6ne;
         "minecraft-26.2" = _3tEna9wn;
         "minecraft-26.3" = _3C2oLMDJ;
+        "minecraft-26.4" = _5L5t2OyS;
         "pkg-1.19" = _nzKaGn0h;
         "pkg-1.19.1-1.19.2" = _GqLacqjY;
         "pkg-1.19.3-1.19.4" = _w8ZNVjwr;
@@ -212,7 +219,8 @@ let
         "pkg-26.2" = _3tEna9wn;
         "pkg-26.1-26.1.2" = _BbLdK6ne;
         "pkg-26.3" = _3C2oLMDJ;
-        "default" = _3C2oLMDJ;
+        "pkg-26.4" = _5L5t2OyS;
+        "default" = _5L5t2OyS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobweb-outline";

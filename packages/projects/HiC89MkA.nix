@@ -36,6 +36,11 @@ let
             "file" = "betterchunkborders-1.0.2.jar";
             "hash" = "sha512-0VFkuwU72z23yC+3kLyyPkydJ5pMdqpQSSUjy1iRs2Z6qgVGduFfP+bgctOznMfh8KtY3vTSihqpYQQYEeLuSg==";
         };
+        _3zxBwGjf = {
+            "id" = "3zxBwGjf";
+            "file" = "betterchunkborders-1.0.2.jar";
+            "hash" = "sha512-k+8jR0ptYPk8v3Ik/ZDr6Uav+GPEKtXL/4TC8qNqmZTdSIFNSh64jE/uPyWuImuKjXmLidWir6YM5xAVoi+7vg==";
+        };
     in {
         "3zTMRGKv" = _3zTMRGKv;
         "iK89D0vR" = _iK89D0vR;
@@ -44,13 +49,15 @@ let
         "V0J5AzSr" = _V0J5AzSr;
         "35XXMjpj" = _35XXMjpj;
         "w5WxbSmW" = _w5WxbSmW;
+        "3zxBwGjf" = _3zxBwGjf;
         "fabric-1.21.11" = _fMotqS5t;
         "fabric-26.1.2" = _3PFaXaxX;
         "fabric-26.2" = _V0J5AzSr;
         "fabric-26.3" = _w5WxbSmW;
+        "fabric-26.4" = _3zxBwGjf;
         "pkg-1.0.1" = _iK89D0vR;
-        "pkg-1.0.2" = _w5WxbSmW;
-        "default" = _w5WxbSmW;
+        "pkg-1.0.2" = _3zxBwGjf;
+        "default" = _3zxBwGjf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-chunk-borders";

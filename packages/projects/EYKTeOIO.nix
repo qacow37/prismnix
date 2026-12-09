@@ -111,6 +111,16 @@ let
             "file" = "simplezoom-forge-26.3-1.4.0.jar";
             "hash" = "sha512-+fPIQZ5f+VG2A8Fa6AHKUA7698DEAaCowWvnaNe1P1K70HyifmrP4rtbjYpsIk+gWpNfRZQtvYLyjOWFrwV68w==";
         };
+        _s9wMMD3e = {
+            "id" = "s9wMMD3e";
+            "file" = "simplezoom-fabric-26.4-1.5.0.jar";
+            "hash" = "sha512-NTojOejhpZwc42JlkQ5Npequ5uJt3XLi+29RPV4XtYNX0moBVcdrzMrkx+tohg2b/zpiAPJrTsGgvit2XqIjIQ==";
+        };
+        _vh4krjcb = {
+            "id" = "vh4krjcb";
+            "file" = "simplezoom-neoforge-26.4-1.5.0.jar";
+            "hash" = "sha512-7uO6+3+kispUHlZSZg6+djvyMcoLbVX//5U+Ft6TsE1YnYZwAuN05YfM/ikKuQdLrFVzh5o8scb1LgguSZHd6g==";
+        };
     in {
         "jvxJR4zo" = _jvxJR4zo;
         "KmippQLi" = _KmippQLi;
@@ -134,6 +144,8 @@ let
         "2AWXGCrO" = _2AWXGCrO;
         "YvCahDDh" = _YvCahDDh;
         "qUZ1c6bq" = _qUZ1c6bq;
+        "s9wMMD3e" = _s9wMMD3e;
+        "vh4krjcb" = _vh4krjcb;
         "fabric-1.21.11" = _jq4aazjU;
         "fabric-1.21.9" = _wUp8wSjY;
         "fabric-1.21.10" = _wUp8wSjY;
@@ -145,6 +157,7 @@ let
         "fabric-1.20.1" = _Oh2X17A9;
         "fabric-26.2" = _tALD0aw4;
         "fabric-26.3" = _2AWXGCrO;
+        "fabric-26.4" = _s9wMMD3e;
         "forge-1.21.11" = _dQSZqz4R;
         "forge-1.21.9" = _GjmSEc6e;
         "forge-1.21.10" = _GjmSEc6e;
@@ -164,12 +177,14 @@ let
         "neoforge-26.1.2" = _tneHSrcb;
         "neoforge-26.2" = _hVUe0oDX;
         "neoforge-26.3" = _YvCahDDh;
+        "neoforge-26.4" = _vh4krjcb;
         "pkg-1.0.0" = _ACFRqDJX;
         "pkg-1.0.1" = _Oh2X17A9;
         "pkg-1.2.0" = _bnldZLUP;
         "pkg-1.3.0" = _eNQjXC2I;
         "pkg-1.4.0" = _qUZ1c6bq;
-        "default" = _qUZ1c6bq;
+        "pkg-1.5.0" = _vh4krjcb;
+        "default" = _vh4krjcb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zoom-simple";

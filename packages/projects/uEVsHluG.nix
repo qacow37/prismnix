@@ -76,6 +76,11 @@ let
             "file" = "hiddenarmour-2.4.0.jar";
             "hash" = "sha512-X+IoC0ogCxLr6E+WfHLChoug48JHG0Y3IkCpXvMBp5E8f3of/QtZ1hG/zFQ0c+/5tHAhvTNxC3Po69qBch3J6A==";
         };
+        _XuomP5QB = {
+            "id" = "XuomP5QB";
+            "file" = "hiddenarmour-2.5.0.jar";
+            "hash" = "sha512-0pdO6nE8x6Ob/SbMLVDePvb6mJFA8/3uyH6PTzqk6gFrKWa66kWDHUVCnbBGqyudKwpYji5+4nwx0YZcL6KPqQ==";
+        };
     in {
         "2Fn7lM32" = _2Fn7lM32;
         "6xqpwgSQ" = _6xqpwgSQ;
@@ -92,6 +97,7 @@ let
         "vKIybv7X" = _vKIybv7X;
         "LvDpsXLG" = _LvDpsXLG;
         "mpTWoAUf" = _mpTWoAUf;
+        "XuomP5QB" = _XuomP5QB;
         "fabric-1.21.5" = _zK8AelwM;
         "fabric-1.21.6" = _z72r2y7m;
         "fabric-1.21.7" = _z72r2y7m;
@@ -104,6 +110,7 @@ let
         "fabric-26.1.2" = _vKIybv7X;
         "fabric-26.2" = _LvDpsXLG;
         "fabric-26.3" = _mpTWoAUf;
+        "fabric-26.4" = _XuomP5QB;
         "pkg-1.0.0" = _2Fn7lM32;
         "pkg-1.1.0" = _6xqpwgSQ;
         "pkg-1.2.0" = _3dLoxzhu;
@@ -119,7 +126,8 @@ let
         "pkg-2.2.0" = _vKIybv7X;
         "pkg-2.3.0" = _LvDpsXLG;
         "pkg-2.4.0" = _mpTWoAUf;
-        "default" = _mpTWoAUf;
+        "pkg-2.5.0" = _XuomP5QB;
+        "default" = _XuomP5QB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hidden-armour";

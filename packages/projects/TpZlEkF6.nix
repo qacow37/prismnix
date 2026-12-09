@@ -86,6 +86,16 @@ let
             "file" = "vanilib-1.0.2.jar";
             "hash" = "sha512-I+KW5s1qtNrYsDxjW9qrazyBlucldADKD49Vk1/XRaLehBd8UXIbZGpN51rb8UkuzPaDYljCFcPnauohd3wUiA==";
         };
+        _sO9uDn33 = {
+            "id" = "sO9uDn33";
+            "file" = "vanilib-1.0.3.jar";
+            "hash" = "sha512-TUeM7tLP4rWKo8qJUABrQqRt6Uffpd4ruLs+QJYcR2s57X/ZbR1OTgyMKasDYfp55RkVV7oE7RZC/t0kLIOK3Q==";
+        };
+        _2SBWdAV7 = {
+            "id" = "2SBWdAV7";
+            "file" = "vanilib-1.0.3.jar";
+            "hash" = "sha512-O6nspVPBitm0a6mWqGIZAxSfu35XP1AZ96//rMzcsdGOD9nE0/8MJcHy/R+ECFctW5OlnlN7qzFcjQeSx5FIDg==";
+        };
     in {
         "RQTFn01T" = _RQTFn01T;
         "sck1yiJG" = _sck1yiJG;
@@ -104,6 +114,8 @@ let
         "MHjAD5sG" = _MHjAD5sG;
         "G3DZyHrO" = _G3DZyHrO;
         "RPBE6RdF" = _RPBE6RdF;
+        "sO9uDn33" = _sO9uDn33;
+        "2SBWdAV7" = _2SBWdAV7;
         "fabric-26.2" = _RVncftjf;
         "fabric-26.1" = _sck1yiJG;
         "fabric-26.1.1" = _sck1yiJG;
@@ -119,8 +131,8 @@ let
         "fabric-1.21.2" = _Yt7wveja;
         "fabric-1.21.3" = _Yt7wveja;
         "fabric-1.21" = _voapICkd;
-        "fabric-1.21.1" = _RPBE6RdF;
-        "fabric-26.3" = _G3DZyHrO;
+        "fabric-1.21.1" = _2SBWdAV7;
+        "fabric-26.3" = _sO9uDn33;
         "pkg-0.2.0" = _voapICkd;
         "pkg-0.2.1" = _3ppBAlkM;
         "pkg-0.2.2" = _whNrhIfQ;
@@ -129,7 +141,8 @@ let
         "pkg-1.0.0" = _uc1vi7EB;
         "pkg-1.0.1" = _MHjAD5sG;
         "pkg-1.0.2" = _RPBE6RdF;
-        "default" = _RPBE6RdF;
+        "pkg-1.0.3" = _2SBWdAV7;
+        "default" = _2SBWdAV7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilib";

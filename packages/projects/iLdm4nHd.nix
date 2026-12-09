@@ -386,6 +386,11 @@ let
             "file" = "mobspropertiesrandomness-6.2.2.0.jar";
             "hash" = "sha512-k+OXHssHGN+jsSf2Qaj/ssYwMi9IYZgGYef8nLrICUpX7KDx8mti+O36Szm+TH4dQNZgTGVQ7yUYS5N80xzm+A==";
         };
+        _ReqKUaGl = {
+            "id" = "ReqKUaGl";
+            "file" = "mobspropertiesrandomness-6.2.2.1.jar";
+            "hash" = "sha512-jss2IeFyuPEEGkLn8Hv2IccYxHq7RsUdVXl3pkc0H7m5PQ7ctTH3EEpkWleQjHlsZpcp3iHpktE30F+2vpNEnQ==";
+        };
     in {
         "ylt1sg9N" = _ylt1sg9N;
         "WvLdhj6K" = _WvLdhj6K;
@@ -464,11 +469,12 @@ let
         "CXLfwWVJ" = _CXLfwWVJ;
         "j0UrNiZG" = _j0UrNiZG;
         "1HVsyGXS" = _1HVsyGXS;
+        "ReqKUaGl" = _ReqKUaGl;
         "forge-1.18.2" = _vqxOvqrF;
         "forge-1.19.2" = _WvLdhj6K;
         "forge-1.19.4" = _GlHyE1Wc;
         "forge-1.20.1" = _ppZ5cfS5;
-        "neoforge-1.21.1" = _1HVsyGXS;
+        "neoforge-1.21.1" = _ReqKUaGl;
         "pkg-4.0.2" = _ylt1sg9N;
         "pkg-4.2.2" = _WvLdhj6K;
         "pkg-4.5.3" = _GlHyE1Wc;
@@ -543,7 +549,8 @@ let
         "pkg-6.1.10.0" = _CXLfwWVJ;
         "pkg-6.2.1.0" = _j0UrNiZG;
         "pkg-6.2.2.0" = _1HVsyGXS;
-        "default" = _1HVsyGXS;
+        "pkg-6.2.2.1" = _ReqKUaGl;
+        "default" = _ReqKUaGl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mobs-properties-randomness";

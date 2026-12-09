@@ -476,6 +476,11 @@ let
             "file" = "White_World-26.4-rc-1.zip";
             "hash" = "sha512-LPPoBSk0STynftyz8kkSW7CeWGCaLclDeg1Eilo63QxREHeiNFJzfwLPbn5lfBrksPKt8OfCELhZ+y88SPBXcw==";
         };
+        _JaiZhUNv = {
+            "id" = "JaiZhUNv";
+            "file" = "White_World-26.4.zip";
+            "hash" = "sha512-HOJs8j6gSsMaCVfPgNpvJGpRtyShNAnKf66UNsSXrvmXtpIzost+MMxA0egJGOOiBdqInlXhgGhLu7idT5dmVQ==";
+        };
     in {
         "v8ZKFZg4" = _v8ZKFZg4;
         "7fqGw8BV" = _7fqGw8BV;
@@ -572,6 +577,7 @@ let
         "YKjfDZfA" = _YKjfDZfA;
         "fgEy4nvq" = _fgEy4nvq;
         "wkU8O2LF" = _wkU8O2LF;
+        "JaiZhUNv" = _JaiZhUNv;
         "minecraft-1.21.1" = _NHkPdcU4;
         "minecraft-1.20" = _RaJoNvI0;
         "minecraft-1.20.1" = _RaJoNvI0;
@@ -649,11 +655,12 @@ let
         "minecraft-26.4-snapshot-6" = _YKjfDZfA;
         "minecraft-26.4-snapshot-7" = _fgEy4nvq;
         "minecraft-26.4-rc-1" = _wkU8O2LF;
+        "minecraft-26.4" = _JaiZhUNv;
         "pkg-1.0" = _v8ZKFZg4;
         "pkg-1.1" = _jqDsVYnT;
         "pkg-1.2" = _ibfBR6VX;
-        "pkg-1.3" = _wkU8O2LF;
-        "default" = _wkU8O2LF;
+        "pkg-1.3" = _JaiZhUNv;
+        "default" = _JaiZhUNv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "white-world";

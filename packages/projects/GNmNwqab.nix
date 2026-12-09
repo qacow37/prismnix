@@ -311,6 +311,11 @@ let
             "file" = "imds_reborn-1.4.13-forge-1.20.1.jar";
             "hash" = "sha512-uiqUhLDVQYK02/tCPElRmFyjh7nFaeiHQQsvKOhfv1ZBJafH69R4mPU8JAuI/AGn7ZZgLpW7S16q1OS900BLfg==";
         };
+        _K282QxcC = {
+            "id" = "K282QxcC";
+            "file" = "imds_reborn-1.4.14-forge-1.20.1.jar";
+            "hash" = "sha512-IdkvV/MaPOpk3PT/i6MTTlSNwYvIXzwEoAucT/3G3bB1fi6MrbMxgR2NgxxI3q0P3PyblLmheynWmgCxKY2tew==";
+        };
     in {
         "3zzPSgw8" = _3zzPSgw8;
         "qHOsYIEC" = _qHOsYIEC;
@@ -374,7 +379,8 @@ let
         "O1t4r2Iz" = _O1t4r2Iz;
         "vVlWkoYU" = _vVlWkoYU;
         "m1Jr0jw2" = _m1Jr0jw2;
-        "forge-1.20.1" = _m1Jr0jw2;
+        "K282QxcC" = _K282QxcC;
+        "forge-1.20.1" = _K282QxcC;
         "pkg-1.0.0" = _3zzPSgw8;
         "pkg-1.0.1" = _qHOsYIEC;
         "pkg-1.0.2" = _j38UKIoj;
@@ -437,7 +443,8 @@ let
         "pkg-1.4.11" = _O1t4r2Iz;
         "pkg-1.4.12" = _vVlWkoYU;
         "pkg-1.4.13" = _m1Jr0jw2;
-        "default" = _m1Jr0jw2;
+        "pkg-1.4.14" = _K282QxcC;
+        "default" = _K282QxcC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "imds-reborn";

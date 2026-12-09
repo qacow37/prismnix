@@ -346,6 +346,16 @@ let
             "file" = "Villager-API-26.4-fabric-1.26.11.3.jar";
             "hash" = "sha512-n97TPbc0pmNnPivtkZlwuGcWb4eorkrca3XGHj6xaPIWanL/VWrXJzow9ibMPiWY5dplbradYaJjueYpq5mHHA==";
         };
+        _PIqzAUiy = {
+            "id" = "PIqzAUiy";
+            "file" = "Villager-API-26.4-fabric-1.26.12.1.jar";
+            "hash" = "sha512-Lh86Wa0rczvB/kKdR0nJJUXz7J7IU1WClUm7WS3wvvhBbBVVkrMj//9s0V7fGuZJ9sIvKazdWnQasWWZPe7HbQ==";
+        };
+        _h03y5xt9 = {
+            "id" = "h03y5xt9";
+            "file" = "Villager-API-26.4-neoforge-1.26.12.1.jar";
+            "hash" = "sha512-FT+2xeTnhAq78nzL/hFL9TplWRSmLkTAvdmS2PbNbc0YmrHYAvxvqJZDKv5fsYLCwY6aCJR+0fr8jjcwZ+0XwA==";
+        };
     in {
         "WGIxGSfU" = _WGIxGSfU;
         "aubiXWxJ" = _aubiXWxJ;
@@ -416,6 +426,8 @@ let
         "fNml9a9y" = _fNml9a9y;
         "Zo5rejLZ" = _Zo5rejLZ;
         "CjHdxNLo" = _CjHdxNLo;
+        "PIqzAUiy" = _PIqzAUiy;
+        "h03y5xt9" = _h03y5xt9;
         "neoforge-1.21.1" = _6MJLQYPj;
         "neoforge-1.21.11" = _f2cBN13H;
         "neoforge-26.1" = _gjY1YF8J;
@@ -436,6 +448,7 @@ let
         "neoforge-26.3" = _fNml9a9y;
         "neoforge-26.4-snapshot-1" = _PFy0GyPd;
         "neoforge-26.4-snapshot-2" = _PFy0GyPd;
+        "neoforge-26.4" = _h03y5xt9;
         "fabric-1.21.1" = _wCHTd7hR;
         "fabric-1.21.11" = _WK0kTS2h;
         "fabric-26.1" = _ZnWgGFx3;
@@ -464,6 +477,7 @@ let
         "fabric-26.4-snapshot-9" = _xtpJgosV;
         "fabric-26.4-snapshot-10" = _xtpJgosV;
         "fabric-26.4-pre-1" = _xtpJgosV;
+        "fabric-26.4" = _PIqzAUiy;
         "quilt-1.21.1" = _wCHTd7hR;
         "quilt-1.21.11" = _WK0kTS2h;
         "quilt-26.1" = _ZnWgGFx3;
@@ -492,6 +506,7 @@ let
         "quilt-26.4-snapshot-9" = _xtpJgosV;
         "quilt-26.4-snapshot-10" = _xtpJgosV;
         "quilt-26.4-pre-1" = _xtpJgosV;
+        "quilt-26.4" = _PIqzAUiy;
         "pkg-1.0.1" = _aubiXWxJ;
         "pkg-1.1.0" = _dCKqzPw7;
         "pkg-1.1.1" = _nHatjWYq;
@@ -512,7 +527,8 @@ let
         "pkg-1.26.11.1" = _ZnWgGFx3;
         "pkg-1.26.11.2" = _xtpJgosV;
         "pkg-1.26.11.3" = _CjHdxNLo;
-        "default" = _CjHdxNLo;
+        "pkg-1.26.12.1" = _h03y5xt9;
+        "default" = _h03y5xt9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villagerapi";

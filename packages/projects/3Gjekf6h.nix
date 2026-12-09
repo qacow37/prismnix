@@ -881,6 +881,31 @@ let
             "file" = "LifeSteal_quilt_mod.jar";
             "hash" = "sha512-kY57bLDrIPvb9z99Mu2hAaiVdcs+h/hboQWOcl+4Spz4Iz3Os3J9mD3IOCk1xtzVqpxVbzn9oFWt+l48hOkmQA==";
         };
+        _dc2NtoR8 = {
+            "id" = "dc2NtoR8";
+            "file" = "LifeSteal_datapack.zip";
+            "hash" = "sha512-3roGAUsP5IoJhExTbQoUPxgjsoTbNpBlMVpwg5hjzUyZ4VGSJw5iVbp/w9XTvbveAYyax7NG5lASroYqDpCosw==";
+        };
+        _QXgABU1F = {
+            "id" = "QXgABU1F";
+            "file" = "LifeSteal_fabric_mod.jar";
+            "hash" = "sha512-tLm0KuN50GbaXNLhMODFFs2N1LuQzr34SkQzEUEcDw0o+FJkLLzWD9S/cxuB/QyueVlbhzaZtunJ6bYE0QWH6Q==";
+        };
+        _42gZMIyA = {
+            "id" = "42gZMIyA";
+            "file" = "LifeSteal_forge_mod.jar";
+            "hash" = "sha512-2rS41LBRTd1IyxwFbuqwyEmOfeo2BWXu/hMh32GSBI8y3i5L65pOaqmNvGvtqp+yF77EWWUkhhtLc6uOdvEm2A==";
+        };
+        _evCB1kIN = {
+            "id" = "evCB1kIN";
+            "file" = "LifeSteal_neoforge_mod.jar";
+            "hash" = "sha512-CJ+nFYM6LzTTk+XB3mAjXR8jNtfQ5Sx1Ulvb4hYx8IgEpyazn6JqnC3J016AKA15eZepmVJInJGEan4/l2VKiw==";
+        };
+        _7ETMCapG = {
+            "id" = "7ETMCapG";
+            "file" = "LifeSteal_quilt_mod.jar";
+            "hash" = "sha512-sSUmPGOx/JlX/sRnDaXn6n0oiUWe7M0WFKt13rA+/NiB1k23FXjMHhgB33m1W9Ll48BkVCtWAQIUjhfaTh6T0w==";
+        };
     in {
         "ZuM0TMXn" = _ZuM0TMXn;
         "XT6b2Fa3" = _XT6b2Fa3;
@@ -1058,6 +1083,11 @@ let
         "vfReCdfJ" = _vfReCdfJ;
         "aEuTpzFm" = _aEuTpzFm;
         "sg5OSRiD" = _sg5OSRiD;
+        "dc2NtoR8" = _dc2NtoR8;
+        "QXgABU1F" = _QXgABU1F;
+        "42gZMIyA" = _42gZMIyA;
+        "evCB1kIN" = _evCB1kIN;
+        "7ETMCapG" = _7ETMCapG;
         "datapack-1.21" = _ZuM0TMXn;
         "datapack-1.21.1" = _ZuM0TMXn;
         "datapack-1.21.2" = _G1wAOMe4;
@@ -1103,7 +1133,7 @@ let
         "datapack-26.3-snapshot-6" = _n5P4b1Vk;
         "datapack-26.3-snapshot-7" = _n5P4b1Vk;
         "datapack-26.3-snapshot-8" = _n5P4b1Vk;
-        "datapack-26.3" = _HrDHcbUa;
+        "datapack-26.3" = _dc2NtoR8;
         "fabric-1.21" = _XT6b2Fa3;
         "fabric-1.21.4" = _VuzznycG;
         "fabric-1.21.5" = _SOtfvf9Y;
@@ -1144,7 +1174,7 @@ let
         "fabric-26.3-snapshot-6" = _SOtfvf9Y;
         "fabric-26.3-snapshot-7" = _SOtfvf9Y;
         "fabric-26.3-snapshot-8" = _SOtfvf9Y;
-        "fabric-26.3" = _d72dbRUo;
+        "fabric-26.3" = _QXgABU1F;
         "forge-1.21" = _XT6b2Fa3;
         "forge-1.21.4" = _VuzznycG;
         "forge-1.21.5" = _pPGm5aKe;
@@ -1185,7 +1215,7 @@ let
         "forge-26.3-snapshot-6" = _pPGm5aKe;
         "forge-26.3-snapshot-7" = _pPGm5aKe;
         "forge-26.3-snapshot-8" = _pPGm5aKe;
-        "forge-26.3" = _vfReCdfJ;
+        "forge-26.3" = _42gZMIyA;
         "quilt-1.21" = _XT6b2Fa3;
         "quilt-1.21.4" = _VuzznycG;
         "quilt-1.21.5" = _XudpKRPD;
@@ -1226,7 +1256,7 @@ let
         "quilt-26.3-snapshot-6" = _XudpKRPD;
         "quilt-26.3-snapshot-7" = _XudpKRPD;
         "quilt-26.3-snapshot-8" = _XudpKRPD;
-        "quilt-26.3" = _sg5OSRiD;
+        "quilt-26.3" = _7ETMCapG;
         "neoforge-1.21.4" = _VuzznycG;
         "neoforge-1.21.5" = _Pg5LZbG4;
         "neoforge-25w21a" = _IJxEXfLq;
@@ -1266,7 +1296,7 @@ let
         "neoforge-26.3-snapshot-6" = _Pg5LZbG4;
         "neoforge-26.3-snapshot-7" = _Pg5LZbG4;
         "neoforge-26.3-snapshot-8" = _Pg5LZbG4;
-        "neoforge-26.3" = _aEuTpzFm;
+        "neoforge-26.3" = _evCB1kIN;
         "pkg-1.0.0" = _ZuM0TMXn;
         "pkg-1.0.0+mod" = _XT6b2Fa3;
         "pkg-1.1.0" = _G1wAOMe4;
@@ -1443,7 +1473,12 @@ let
         "pkg-2.5.1+forge" = _vfReCdfJ;
         "pkg-2.5.1+neoforge" = _aEuTpzFm;
         "pkg-2.5.1+quilt" = _sg5OSRiD;
-        "default" = _sg5OSRiD;
+        "pkg-2.5.2" = _dc2NtoR8;
+        "pkg-2.5.2+fabric" = _QXgABU1F;
+        "pkg-2.5.2+forge" = _42gZMIyA;
+        "pkg-2.5.2+neoforge" = _evCB1kIN;
+        "pkg-2.5.2+quilt" = _7ETMCapG;
+        "default" = _7ETMCapG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lifestealfr";

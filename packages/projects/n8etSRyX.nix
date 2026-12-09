@@ -21,18 +21,41 @@ let
             "file" = "ascendant_compatibility-1.2.0-universal-1.20.1.jar";
             "hash" = "sha512-68px4JXl0dXLeGNxclXgDwZv+j7RuEY8rxVOo6w+QoiziEiFibU5glSm93l2aB1DqRCLr9oPyoiJD7tFfQW6lg==";
         };
+        _YIpXGzVs = {
+            "id" = "YIpXGzVs";
+            "file" = "ascendant_compatibility-1.2.0-universal-1.21.1.jar";
+            "hash" = "sha512-D6ib6VmufVMwjpzbqwK43bfzTtEOtS6yBMXQJVK6E1DRi1eJSy74QN2LEaca4kK5kTmzANGVLQUeykEej3M4+A==";
+        };
+        _uIK5PhH6 = {
+            "id" = "uIK5PhH6";
+            "file" = "ascendant_compatibility-1.2.0-universal-1.21.1.jar";
+            "hash" = "sha512-KwAjDw8Lb38KALBDO5LHtkMWttymx0nkBI99MSPa5HiSetcqsbQG9w6hKrhcDPOL82oUItkiHcGzKVY+bdK/hA==";
+        };
+        _7Dw63bZi = {
+            "id" = "7Dw63bZi";
+            "file" = "ascendant_compatibility-1.2.2-universal-1.21.1.jar";
+            "hash" = "sha512-g+R0CrrZb+MDmAqxiPZUx/PQaROzBObmlChuiR8hitpNG5qykL3siXZdbQEEjK8iknOSukYSVPDm3sURbEfxvw==";
+        };
     in {
         "1LCes3sJ" = _1LCes3sJ;
         "v89fi9Bp" = _v89fi9Bp;
         "tsIdIHBd" = _tsIdIHBd;
         "X95KqfhZ" = _X95KqfhZ;
+        "YIpXGzVs" = _YIpXGzVs;
+        "uIK5PhH6" = _uIK5PhH6;
+        "7Dw63bZi" = _7Dw63bZi;
         "fabric-1.20.1" = _X95KqfhZ;
+        "fabric-1.21.1" = _7Dw63bZi;
         "forge-1.20.1" = _X95KqfhZ;
+        "neoforge-1.21.1" = _7Dw63bZi;
         "pkg-1.20.1-1.0.0-Universal" = _1LCes3sJ;
         "pkg-1.20.1-1.1.0-Universal" = _v89fi9Bp;
         "pkg-1.20.1-1.1.1-Universal" = _tsIdIHBd;
         "pkg-1.20.1-1.2.0-Universal" = _X95KqfhZ;
-        "default" = _X95KqfhZ;
+        "pkg-1.21.1-1.2.0-Universal" = _YIpXGzVs;
+        "pkg-1.21.1-1.2.1-Universal" = _uIK5PhH6;
+        "pkg-1.21.1-1.2.2-Universal" = _7Dw63bZi;
+        "default" = _7Dw63bZi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ascendant-compatibility";

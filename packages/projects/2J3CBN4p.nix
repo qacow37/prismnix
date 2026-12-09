@@ -176,6 +176,16 @@ let
             "file" = "tme-0.2.jar";
             "hash" = "sha512-lh5/BzrepbXyJZ54EGLPJMpOTrGHHJljOrAdYPonym1Po1qm6QzYPPmqmKu94ZfCgksGQzE9d02JjVBaJ1MI/g==";
         };
+        _tlMsDeZu = {
+            "id" = "tlMsDeZu";
+            "file" = "tme-26.4-0.2.zip";
+            "hash" = "sha512-KoCOdWR5vGHMLB20VeXgwx+kNnYn+4mN9oYe22OQht0GTiylshjfqgPfg6Vq2r0RoymGI5X3EOzSoVmaJT11Ig==";
+        };
+        _ts3aTA8N = {
+            "id" = "ts3aTA8N";
+            "file" = "tme-0.2.jar";
+            "hash" = "sha512-D4nEomnKDd6LLYNSppqRqAsFNtHMekaT+eyOulbQoSiWb8Fhtku7WIfDKI+FUEgqg4+88ISAZB82x685DcPqMQ==";
+        };
     in {
         "YcfIZUn4" = _YcfIZUn4;
         "zrapjBGQ" = _zrapjBGQ;
@@ -212,6 +222,8 @@ let
         "vsTqYDGh" = _vsTqYDGh;
         "Xhi0ANSM" = _Xhi0ANSM;
         "tU0tqN14" = _tU0tqN14;
+        "tlMsDeZu" = _tlMsDeZu;
+        "ts3aTA8N" = _ts3aTA8N;
         "datapack-1.21" = _2EWzQAOZ;
         "datapack-1.21.1" = _2EWzQAOZ;
         "datapack-1.20.5" = _zrapjBGQ;
@@ -232,6 +244,8 @@ let
         "datapack-26.1.1" = _Xhi0ANSM;
         "datapack-26.1.2" = _Xhi0ANSM;
         "datapack-26.2" = _Xhi0ANSM;
+        "datapack-26.4" = _tlMsDeZu;
+        "datapack-26.3" = _tlMsDeZu;
         "fabric-1.20.3" = _QDfrDz4a;
         "fabric-1.20.4" = _QDfrDz4a;
         "fabric-1.20.5" = _5RqHQExE;
@@ -252,6 +266,8 @@ let
         "fabric-26.1.1" = _tU0tqN14;
         "fabric-26.1.2" = _tU0tqN14;
         "fabric-26.2" = _tU0tqN14;
+        "fabric-26.4" = _ts3aTA8N;
+        "fabric-26.3" = _ts3aTA8N;
         "forge-1.20.3" = _QDfrDz4a;
         "forge-1.20.4" = _QDfrDz4a;
         "forge-1.20.5" = _5RqHQExE;
@@ -272,6 +288,8 @@ let
         "forge-26.1.1" = _tU0tqN14;
         "forge-26.1.2" = _tU0tqN14;
         "forge-26.2" = _tU0tqN14;
+        "forge-26.4" = _ts3aTA8N;
+        "forge-26.3" = _ts3aTA8N;
         "quilt-1.20.3" = _QDfrDz4a;
         "quilt-1.20.4" = _QDfrDz4a;
         "quilt-1.20.5" = _5RqHQExE;
@@ -292,6 +310,8 @@ let
         "quilt-26.1.1" = _tU0tqN14;
         "quilt-26.1.2" = _tU0tqN14;
         "quilt-26.2" = _tU0tqN14;
+        "quilt-26.4" = _ts3aTA8N;
+        "quilt-26.3" = _ts3aTA8N;
         "neoforge-1.21.2" = _RcshLSXc;
         "neoforge-1.21.3" = _RcshLSXc;
         "neoforge-1.21.4" = _mwKim37m;
@@ -308,11 +328,13 @@ let
         "neoforge-26.1.1" = _tU0tqN14;
         "neoforge-26.1.2" = _tU0tqN14;
         "neoforge-26.2" = _tU0tqN14;
+        "neoforge-26.4" = _ts3aTA8N;
+        "neoforge-26.3" = _ts3aTA8N;
         "pkg-0.1" = _H8RUr5rm;
         "pkg-0.1+mod" = _ZFxx9pJ6;
-        "pkg-0.2" = _Xhi0ANSM;
-        "pkg-0.2+mod" = _tU0tqN14;
-        "default" = _tU0tqN14;
+        "pkg-0.2" = _tlMsDeZu;
+        "pkg-0.2+mod" = _ts3aTA8N;
+        "default" = _ts3aTA8N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tme";

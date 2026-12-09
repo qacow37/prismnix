@@ -1271,6 +1271,11 @@ let
             "file" = "Mini-boss Boss Bars 1.21.1 1.0.38.jar";
             "hash" = "sha512-YxUGC6z07nGw7ocfLiyatnjM5xil8FlYuZ6GS+SBCCtVJJxt6YYmmf/IQeOK6QnaCTGuIS8WnFp4y1qEKtC5tg==";
         };
+        _eRng1k97 = {
+            "id" = "eRng1k97";
+            "file" = "Mini-boss Boss Bars 1.20.1 1.0.181.jar";
+            "hash" = "sha512-v3J8yQiN0WX+CYCkAx9H/fIv3EtFgSrFNAJvGyyZwmZc3CFRs8Ss3VQWGQWBU6hJtAU7ALwJUaHdtHS9duOWkQ==";
+        };
     in {
         "r3AnSt4Q" = _r3AnSt4Q;
         "ErXtzrSI" = _ErXtzrSI;
@@ -1526,10 +1531,11 @@ let
         "R4oCCWSR" = _R4oCCWSR;
         "FjfpFAtG" = _FjfpFAtG;
         "fYKIm9OQ" = _fYKIm9OQ;
-        "forge-1.20.1" = _R4oCCWSR;
+        "eRng1k97" = _eRng1k97;
+        "forge-1.20.1" = _eRng1k97;
         "forge-1.21" = _fYKIm9OQ;
         "forge-1.21.1" = _fYKIm9OQ;
-        "neoforge-1.20.1" = _R4oCCWSR;
+        "neoforge-1.20.1" = _eRng1k97;
         "neoforge-1.21" = _fYKIm9OQ;
         "neoforge-1.21.1" = _fYKIm9OQ;
         "datapack-1.21" = _FjfpFAtG;
@@ -1714,7 +1720,8 @@ let
         "pkg-1.0.178" = _DrFIX5nk;
         "pkg-1.0.179" = _UhWdVX5I;
         "pkg-1.0.180" = _R4oCCWSR;
-        "default" = _fYKIm9OQ;
+        "pkg-1.0.181" = _eRng1k97;
+        "default" = _eRng1k97;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mini-boss-boss-bars";

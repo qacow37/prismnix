@@ -56,6 +56,11 @@ let
             "file" = "smooth-wood-products-v2-2-1-mc-26-3.zip";
             "hash" = "sha512-BitW6uYizSiL/hnYVjbuFUjegB77+OhhXDYdYPrLSLjZRoaFR9RjSHgbTPKYrMELEXGb4jq0Lud+D44z7uv0nA==";
         };
+        _iqwDhAw8 = {
+            "id" = "iqwDhAw8";
+            "file" = "smooth-wood-products-v2-2-1-mc-26-4.zip";
+            "hash" = "sha512-vPQIpkgds21y18KM/oX+bEEV3/mQbZ6u5CI/uXCSv6fWabNp+2HjrWYrgSBx+9rByifhuwMQ+djqnMrFd1zzVA==";
+        };
     in {
         "XcFe3hR5" = _XcFe3hR5;
         "AX1VGAeh" = _AX1VGAeh;
@@ -68,6 +73,7 @@ let
         "AK5KEqyA" = _AK5KEqyA;
         "Rn7asZjf" = _Rn7asZjf;
         "pKKBhndO" = _pKKBhndO;
+        "iqwDhAw8" = _iqwDhAw8;
         "minecraft-1.14" = _PEthk9fg;
         "minecraft-1.14.1" = _PEthk9fg;
         "minecraft-1.14.2" = _PEthk9fg;
@@ -111,11 +117,12 @@ let
         "minecraft-1.21.9" = _pKKBhndO;
         "minecraft-1.21.10" = _pKKBhndO;
         "minecraft-1.21.11" = _pKKBhndO;
-        "minecraft-26.1" = _pKKBhndO;
-        "minecraft-26.1.1" = _pKKBhndO;
-        "minecraft-26.1.2" = _pKKBhndO;
-        "minecraft-26.2" = _pKKBhndO;
-        "minecraft-26.3" = _pKKBhndO;
+        "minecraft-26.1" = _iqwDhAw8;
+        "minecraft-26.1.1" = _iqwDhAw8;
+        "minecraft-26.1.2" = _iqwDhAw8;
+        "minecraft-26.2" = _iqwDhAw8;
+        "minecraft-26.3" = _iqwDhAw8;
+        "minecraft-26.4" = _iqwDhAw8;
         "pkg-v2.1.0-mc-1.21.4" = _XcFe3hR5;
         "pkg-v2.1.0-mc-1.21.5" = _AX1VGAeh;
         "pkg-v2.1.0-mc-1.21.6" = _LxhZ986K;
@@ -127,7 +134,8 @@ let
         "pkg-v2.1.1-mc-26.2" = _AK5KEqyA;
         "pkg-v2.2.0-mc-26.3" = _Rn7asZjf;
         "pkg-v2.2.1-mc-26.3" = _pKKBhndO;
-        "default" = _pKKBhndO;
+        "pkg-v2.2.1-mc-26.4" = _iqwDhAw8;
+        "default" = _iqwDhAw8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-wood-products";

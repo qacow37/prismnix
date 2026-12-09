@@ -116,6 +116,21 @@ let
             "file" = "villagers-buy-enderpearls-v2.2.0.0-paper.jar";
             "hash" = "sha512-EfUk84LTXdGPi5n6sMETNmvfCLzQ1FtDWiLjylnUk7gT+Ek55ueitduk8DkufCNboiIWb73u/sk7RNyDzgG81g==";
         };
+        _2MDTDs3L = {
+            "id" = "2MDTDs3L";
+            "file" = "villagers-buy-ender-pearls-v2.2.2.zip";
+            "hash" = "sha512-p7AHGdUtXtjyONTK2a4Yl8PJKO9MKUkij+Y7MJ1OOP5oafNwn7jNKD8clbmOKTzdc3DTuiRYQS1XccVLuQBCdQ==";
+        };
+        _geavYtbh = {
+            "id" = "geavYtbh";
+            "file" = "villagers-buy-enderpearls-v2.2.2.jar";
+            "hash" = "sha512-Q8a9ZHgIrZeJYwiBKWQLu+0BfIras+4VsjAU4qRVk8v209BwrHiv2ObAjAhyDCqXVyE16Y3bSSTF6OchlTDZ5A==";
+        };
+        _GxlT4JfE = {
+            "id" = "GxlT4JfE";
+            "file" = "villagers-buy-enderpearls-v2.2.2-paper.jar";
+            "hash" = "sha512-8CYUoBuOzYYUzbS6faSkWafrOmctVYwPw+mAn/UAZuzd6OzqvbnO1ZFML8VmFvm1Mt+wyIUfkx+Z+5JEuYd5aA==";
+        };
     in {
         "i4rVJyqN" = _i4rVJyqN;
         "EVPFV4zw" = _EVPFV4zw;
@@ -140,6 +155,9 @@ let
         "yo3aMRBL" = _yo3aMRBL;
         "DCBs1n9U" = _DCBs1n9U;
         "ARa5vyeK" = _ARa5vyeK;
+        "2MDTDs3L" = _2MDTDs3L;
+        "geavYtbh" = _geavYtbh;
+        "GxlT4JfE" = _GxlT4JfE;
         "datapack-1.21" = _OnzeyQaw;
         "datapack-1.21.1" = _OnzeyQaw;
         "datapack-1.21.2" = _OnzeyQaw;
@@ -155,7 +173,8 @@ let
         "datapack-26.1.1" = _wViA6Eym;
         "datapack-26.1.2" = _wViA6Eym;
         "datapack-26.2" = _wViA6Eym;
-        "datapack-26.3" = _yo3aMRBL;
+        "datapack-26.3" = _2MDTDs3L;
+        "datapack-26.4" = _2MDTDs3L;
         "fabric-1.21" = _U8u8pogR;
         "fabric-1.21.1" = _U8u8pogR;
         "fabric-1.21.2" = _U8u8pogR;
@@ -171,7 +190,8 @@ let
         "fabric-26.1.1" = _opdaYsL1;
         "fabric-26.1.2" = _opdaYsL1;
         "fabric-26.2" = _opdaYsL1;
-        "fabric-26.3" = _DCBs1n9U;
+        "fabric-26.3" = _geavYtbh;
+        "fabric-26.4" = _geavYtbh;
         "forge-1.21" = _U8u8pogR;
         "forge-1.21.1" = _U8u8pogR;
         "forge-1.21.2" = _U8u8pogR;
@@ -187,7 +207,8 @@ let
         "forge-26.1.1" = _opdaYsL1;
         "forge-26.1.2" = _opdaYsL1;
         "forge-26.2" = _opdaYsL1;
-        "forge-26.3" = _DCBs1n9U;
+        "forge-26.3" = _geavYtbh;
+        "forge-26.4" = _geavYtbh;
         "quilt-1.21" = _U8u8pogR;
         "quilt-1.21.1" = _U8u8pogR;
         "quilt-1.21.2" = _U8u8pogR;
@@ -203,7 +224,8 @@ let
         "quilt-26.1.1" = _opdaYsL1;
         "quilt-26.1.2" = _opdaYsL1;
         "quilt-26.2" = _opdaYsL1;
-        "quilt-26.3" = _DCBs1n9U;
+        "quilt-26.3" = _geavYtbh;
+        "quilt-26.4" = _geavYtbh;
         "neoforge-1.21" = _U8u8pogR;
         "neoforge-1.21.1" = _U8u8pogR;
         "neoforge-1.21.2" = _U8u8pogR;
@@ -219,9 +241,12 @@ let
         "neoforge-26.1.1" = _opdaYsL1;
         "neoforge-26.1.2" = _opdaYsL1;
         "neoforge-26.2" = _opdaYsL1;
-        "neoforge-26.3" = _DCBs1n9U;
-        "paper-26.3" = _ARa5vyeK;
-        "purpur-26.3" = _ARa5vyeK;
+        "neoforge-26.3" = _geavYtbh;
+        "neoforge-26.4" = _geavYtbh;
+        "paper-26.3" = _GxlT4JfE;
+        "paper-26.4" = _GxlT4JfE;
+        "purpur-26.3" = _GxlT4JfE;
+        "purpur-26.4" = _GxlT4JfE;
         "pkg-v.1.0.0" = _i4rVJyqN;
         "pkg-v.1.0.0+mod" = _EVPFV4zw;
         "pkg-v.1.0.1" = _OnzeyQaw;
@@ -241,7 +266,10 @@ let
         "pkg-v2.2.0.0" = _yo3aMRBL;
         "pkg-v2.2.0.0+mod" = _DCBs1n9U;
         "pkg-v2.2.0.0+plugin" = _ARa5vyeK;
-        "default" = _ARa5vyeK;
+        "pkg-v2.2.2" = _2MDTDs3L;
+        "pkg-v2.2.2+mod" = _geavYtbh;
+        "pkg-v2.2.2+plugin" = _GxlT4JfE;
+        "default" = _GxlT4JfE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villagers-buy-enderpearls";

@@ -56,6 +56,26 @@ let
             "file" = "radial-3.2.2+26.3.jar";
             "hash" = "sha512-JMMfC8krNFJeJ6Kj43ORuPp0J0ldECl52w1EW4j3wB+Quj71pz8ygeRKN0yT+86cK946R+t3/mf98tY+AZ6wrw==";
         };
+        _o8qMerNZ = {
+            "id" = "o8qMerNZ";
+            "file" = "radial-3.3.0+26.3.jar";
+            "hash" = "sha512-eUHqC5AQEX9j0bPrOQ8Vid+2kaE456ZUEfgUbniTXjBoQLQjq2O8NRuVbaldq5cCSUNvWE5J0Mmy2AcGm4x/1w==";
+        };
+        _nVbaB8XL = {
+            "id" = "nVbaB8XL";
+            "file" = "radial-3.3.0+26.2.jar";
+            "hash" = "sha512-S+li1jF3MHfiMzTJeIRCD1ht4ih7pjBjlyfEaHbQzi+r6I2po1jHdKNp1Itzq5606HXU8XBY9xfwmPJ1/N3pHA==";
+        };
+        _ZqAUE0q1 = {
+            "id" = "ZqAUE0q1";
+            "file" = "radial-3.3.0+26.1.2.jar";
+            "hash" = "sha512-HbKPVtFqyq+rBWAyKrme6efCvF+2BPKm4RCTvxedgREWPn75q9zDb7yoe9DtPxvhOX3FJhuzwNUMuXv8bowS5g==";
+        };
+        _h7JLrBhW = {
+            "id" = "h7JLrBhW";
+            "file" = "radial-3.3.0+1.21.11.jar";
+            "hash" = "sha512-lWAwq5mLIIuaPJTTXrV5aRgBCv/kJJHGm8ejlqWdKFLZxFv8MmZfFWrYe5VAPkWsCOLz1L6zODIANAhlBUhZuw==";
+        };
     in {
         "AKjeHzu6" = _AKjeHzu6;
         "W6hYw2tK" = _W6hYw2tK;
@@ -68,11 +88,15 @@ let
         "pMOutbvD" = _pMOutbvD;
         "JADniVn8" = _JADniVn8;
         "euJkms5Y" = _euJkms5Y;
+        "o8qMerNZ" = _o8qMerNZ;
+        "nVbaB8XL" = _nVbaB8XL;
+        "ZqAUE0q1" = _ZqAUE0q1;
+        "h7JLrBhW" = _h7JLrBhW;
         "fabric-1.21.10" = _AKjeHzu6;
-        "fabric-1.21.11" = _AKjeHzu6;
-        "fabric-26.1.2" = _Dff7Ugpi;
-        "fabric-26.2" = _pMOutbvD;
-        "fabric-26.3" = _euJkms5Y;
+        "fabric-1.21.11" = _h7JLrBhW;
+        "fabric-26.1.2" = _ZqAUE0q1;
+        "fabric-26.2" = _nVbaB8XL;
+        "fabric-26.3" = _o8qMerNZ;
         "pkg-1.0.5" = _AKjeHzu6;
         "pkg-2.0.1+26.1.2" = _W6hYw2tK;
         "pkg-2.1.0+26.1.2" = _DGMwlRAr;
@@ -84,7 +108,11 @@ let
         "pkg-3.2.0+26.2" = _pMOutbvD;
         "pkg-3.2.1+26.3" = _JADniVn8;
         "pkg-3.2.2+26.3" = _euJkms5Y;
-        "default" = _euJkms5Y;
+        "pkg-3.3.0+26.3" = _o8qMerNZ;
+        "pkg-3.3.0+26.2" = _nVbaB8XL;
+        "pkg-3.3.0+26.1.2" = _ZqAUE0q1;
+        "pkg-3.3.0+1.21.11" = _h7JLrBhW;
+        "default" = _h7JLrBhW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "radial";

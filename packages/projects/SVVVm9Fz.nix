@@ -41,6 +41,16 @@ let
             "file" = "keep-inventory-updated-26.3.jar";
             "hash" = "sha512-Hgk69TqudLNxBp9uEsO5XPy9NcUjkmGmfPIxvxrRLp/Sp9EZB56OBWkSZrTn2bIOfdF/WeyIS64Ve5HMQUk0Yw==";
         };
+        _NxqHIqFr = {
+            "id" = "NxqHIqFr";
+            "file" = "keep_inventory_updated_26.4.zip";
+            "hash" = "sha512-S53KAPY3KsZZ93IVTB179CDN9jWT6kBGgXKIzaFKi4gP9A56IlhUzWk37IrCUbj2LsSd9PXCEwEaHLxl3wrJsA==";
+        };
+        _D57XHYqS = {
+            "id" = "D57XHYqS";
+            "file" = "keep-inventory-updated-26.4.jar";
+            "hash" = "sha512-hgygAe3HuiLWygdeY6y+Albmq86tG1yUCSWsrPJspIfk7iPGOHjGcKInD2fKoXC9C4WGURzkbgfbr7l1SGGsFA==";
+        };
     in {
         "ObXFnxmt" = _ObXFnxmt;
         "y0LlIFFQ" = _y0LlIFFQ;
@@ -50,36 +60,43 @@ let
         "8ZgS8xnY" = _8ZgS8xnY;
         "u5THQyjj" = _u5THQyjj;
         "eXKTm30m" = _eXKTm30m;
+        "NxqHIqFr" = _NxqHIqFr;
+        "D57XHYqS" = _D57XHYqS;
         "datapack-1.21.11" = _ObXFnxmt;
         "datapack-26.1" = _y12fgvuv;
         "datapack-26.1.1" = _y12fgvuv;
         "datapack-26.1.2" = _y12fgvuv;
         "datapack-26.2" = _EAfgYHMk;
         "datapack-26.3" = _u5THQyjj;
+        "datapack-26.4" = _NxqHIqFr;
         "fabric-1.21.11" = _y0LlIFFQ;
         "fabric-26.1" = _Wl1TW5Wc;
         "fabric-26.1.1" = _Wl1TW5Wc;
         "fabric-26.1.2" = _Wl1TW5Wc;
         "fabric-26.2" = _8ZgS8xnY;
         "fabric-26.3" = _eXKTm30m;
+        "fabric-26.4" = _D57XHYqS;
         "forge-1.21.11" = _y0LlIFFQ;
         "forge-26.1" = _Wl1TW5Wc;
         "forge-26.1.1" = _Wl1TW5Wc;
         "forge-26.1.2" = _Wl1TW5Wc;
         "forge-26.2" = _8ZgS8xnY;
         "forge-26.3" = _eXKTm30m;
+        "forge-26.4" = _D57XHYqS;
         "neoforge-1.21.11" = _y0LlIFFQ;
         "neoforge-26.1" = _Wl1TW5Wc;
         "neoforge-26.1.1" = _Wl1TW5Wc;
         "neoforge-26.1.2" = _Wl1TW5Wc;
         "neoforge-26.2" = _8ZgS8xnY;
         "neoforge-26.3" = _eXKTm30m;
+        "neoforge-26.4" = _D57XHYqS;
         "quilt-1.21.11" = _y0LlIFFQ;
         "quilt-26.1" = _Wl1TW5Wc;
         "quilt-26.1.1" = _Wl1TW5Wc;
         "quilt-26.1.2" = _Wl1TW5Wc;
         "quilt-26.2" = _8ZgS8xnY;
         "quilt-26.3" = _eXKTm30m;
+        "quilt-26.4" = _D57XHYqS;
         "pkg-1.21.11" = _ObXFnxmt;
         "pkg-1.21.11+mod" = _y0LlIFFQ;
         "pkg-26.1" = _y12fgvuv;
@@ -88,7 +105,9 @@ let
         "pkg-26.2+mod" = _8ZgS8xnY;
         "pkg-26.3" = _u5THQyjj;
         "pkg-26.3+mod" = _eXKTm30m;
-        "default" = _eXKTm30m;
+        "pkg-26.4" = _NxqHIqFr;
+        "pkg-26.4+mod" = _D57XHYqS;
+        "default" = _D57XHYqS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keep-inventory-updated";

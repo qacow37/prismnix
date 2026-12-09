@@ -51,6 +51,16 @@ let
             "file" = "unlimited-villager-trades-26.3.jar";
             "hash" = "sha512-lTOGtB2f+m9vP45aqpAaC/NhVZ0EpMotVxmSwL5+dfN3lV0cfuJUO+wLfDzccW5rN2LZ2cEe8Q3DBQHIFZFuXg==";
         };
+        _QJBR2XzG = {
+            "id" = "QJBR2XzG";
+            "file" = "unlimited_villager_trades_26.4.zip";
+            "hash" = "sha512-waMNsCpl7tXD00T/sC0ze4BvYe57+mFwoUv+UYiGCy48pLIU7OITuL8aZLbwBzjf0vY6J9DqvrH6OOfGZEBhsA==";
+        };
+        _yVQTXQGg = {
+            "id" = "yVQTXQGg";
+            "file" = "unlimited-villager-trades-26.4.jar";
+            "hash" = "sha512-91nrvcVYrYXw0D/XCsXJmvgCTllxnW6CEzqCNU+byi4mp2gK1oj2SVvtEBIBQBrstZreklaRy2ZZHwhz1WN62Q==";
+        };
     in {
         "ZXb1Etwi" = _ZXb1Etwi;
         "OZmASZH0" = _OZmASZH0;
@@ -62,36 +72,43 @@ let
         "4vpUHLvZ" = _4vpUHLvZ;
         "NLmDw0LZ" = _NLmDw0LZ;
         "oZL0QewC" = _oZL0QewC;
+        "QJBR2XzG" = _QJBR2XzG;
+        "yVQTXQGg" = _yVQTXQGg;
         "datapack-26.1-rc-3" = _ZXb1Etwi;
         "datapack-26.1" = _fLdGhsxd;
         "datapack-26.1.1" = _fLdGhsxd;
         "datapack-26.1.2" = _fLdGhsxd;
         "datapack-26.2" = _3yhrW5Df;
         "datapack-26.3" = _NLmDw0LZ;
+        "datapack-26.4" = _QJBR2XzG;
         "fabric-26.1-rc-3" = _OZmASZH0;
         "fabric-26.1" = _4vpUHLvZ;
         "fabric-26.1.1" = _4vpUHLvZ;
         "fabric-26.1.2" = _4vpUHLvZ;
         "fabric-26.2" = _UuwFknGN;
         "fabric-26.3" = _oZL0QewC;
+        "fabric-26.4" = _yVQTXQGg;
         "forge-26.1-rc-3" = _OZmASZH0;
         "forge-26.1" = _4vpUHLvZ;
         "forge-26.1.1" = _4vpUHLvZ;
         "forge-26.1.2" = _4vpUHLvZ;
         "forge-26.2" = _UuwFknGN;
         "forge-26.3" = _oZL0QewC;
+        "forge-26.4" = _yVQTXQGg;
         "neoforge-26.1-rc-3" = _OZmASZH0;
         "neoforge-26.1" = _4vpUHLvZ;
         "neoforge-26.1.1" = _4vpUHLvZ;
         "neoforge-26.1.2" = _4vpUHLvZ;
         "neoforge-26.2" = _UuwFknGN;
         "neoforge-26.3" = _oZL0QewC;
+        "neoforge-26.4" = _yVQTXQGg;
         "quilt-26.1-rc-3" = _OZmASZH0;
         "quilt-26.1" = _4vpUHLvZ;
         "quilt-26.1.1" = _4vpUHLvZ;
         "quilt-26.1.2" = _4vpUHLvZ;
         "quilt-26.2" = _UuwFknGN;
         "quilt-26.3" = _oZL0QewC;
+        "quilt-26.4" = _yVQTXQGg;
         "pkg-26.1" = _ZXb1Etwi;
         "pkg-26.1+mod" = _OZmASZH0;
         "pkg-26.2" = _VhLsvgXd;
@@ -102,7 +119,9 @@ let
         "pkg-26.1.x+mod" = _4vpUHLvZ;
         "pkg-26.3" = _NLmDw0LZ;
         "pkg-26.3+mod" = _oZL0QewC;
-        "default" = _oZL0QewC;
+        "pkg-26.4" = _QJBR2XzG;
+        "pkg-26.4+mod" = _yVQTXQGg;
+        "default" = _yVQTXQGg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unlimited-villager-trades";

@@ -606,6 +606,26 @@ let
             "file" = "unbreakables-neoforge-26.3-26.3.0.1.jar";
             "hash" = "sha512-mcM8fCtlkGYxH3AIg7c6Hc9yy52o1COiXG9SOP5RPDcvfSmP1mpVf18YppDMig34jPdiqaDPK8Tu9P85Gd5H6Q==";
         };
+        _JjtVriIB = {
+            "id" = "JjtVriIB";
+            "file" = "unbreakables-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-3xL1aApPhHh2p7Td5rEUUxZD58be91s+ux9WbYSnmKL+BZ2g4LWaPPtNRCc7biHbonK67bkiZj88FT9kyQrgKQ==";
+        };
+        _S4L4HkqL = {
+            "id" = "S4L4HkqL";
+            "file" = "unbreakables-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-W17AcZ3JYTb7UMTh6w6KV2WDdqyccimDyQgD0Lz7SH4McV5n9dES6M8UYn9EE3aU40lZ3MmYQ3+D3RICKJJQJQ==";
+        };
+        _vmrTFWLN = {
+            "id" = "vmrTFWLN";
+            "file" = "unbreakables-fabric-26.4-26.4.0.2.jar";
+            "hash" = "sha512-jr8Fx8aJ8n4IwjUMZYzP0792isQeqwkvAkFWsU+bvIr17glCS1/1UQIFANdbDtC5oberyYDUo0VVnGVy4o6l4Q==";
+        };
+        _vLwloVub = {
+            "id" = "vLwloVub";
+            "file" = "unbreakables-neoforge-26.4-26.4.0.2.jar";
+            "hash" = "sha512-oFNXJp4Lc+XIpyPbOqTqtvnVj7gqhv7qotE0JAMEm1VHFrocUU+u6KkMORUes/wGTPr6LZFVgKX3GuL6+m21Fw==";
+        };
     in {
         "ZNBEGrLX" = _ZNBEGrLX;
         "xizAd4MD" = _xizAd4MD;
@@ -728,6 +748,10 @@ let
         "n8oGt7Gl" = _n8oGt7Gl;
         "KNtnEzPa" = _KNtnEzPa;
         "6hs6zpDk" = _6hs6zpDk;
+        "JjtVriIB" = _JjtVriIB;
+        "S4L4HkqL" = _S4L4HkqL;
+        "vmrTFWLN" = _vmrTFWLN;
+        "vLwloVub" = _vLwloVub;
         "fabric-1.20" = _VFjdj5iF;
         "fabric-1.20.1" = _VFjdj5iF;
         "fabric-1.21" = _vYhoY19l;
@@ -745,6 +769,7 @@ let
         "fabric-26.1.1" = _trn6n5U3;
         "fabric-26.1.2" = _trn6n5U3;
         "fabric-26.3" = _KNtnEzPa;
+        "fabric-26.4" = _vmrTFWLN;
         "forge-1.20" = _2CS0JLRm;
         "forge-1.20.1" = _2CS0JLRm;
         "forge-1.21" = _QF65Ka4I;
@@ -771,6 +796,7 @@ let
         "neoforge-26.1.1" = _n8oGt7Gl;
         "neoforge-26.1.2" = _n8oGt7Gl;
         "neoforge-26.3" = _6hs6zpDk;
+        "neoforge-26.4" = _vLwloVub;
         "pkg-20.1.1+fabric-1.20.1" = _ZNBEGrLX;
         "pkg-20.1.1+forge-1.20.1" = _xizAd4MD;
         "pkg-21.1.1+fabric-1.21.1" = _gDNs7ABv;
@@ -891,7 +917,11 @@ let
         "pkg-26.1.0.2" = _n8oGt7Gl;
         "pkg-26.3.0.1+fabric-26.3" = _KNtnEzPa;
         "pkg-26.3.0.1+neoforge-26.3" = _6hs6zpDk;
-        "default" = _6hs6zpDk;
+        "pkg-26.4.0.1+neoforge-26.4" = _JjtVriIB;
+        "pkg-26.4.0.1+fabric-26.4" = _S4L4HkqL;
+        "pkg-26.4.0.2+fabric-26.4" = _vmrTFWLN;
+        "pkg-26.4.0.2+neoforge-26.4" = _vLwloVub;
+        "default" = _vLwloVub;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unbreakables";

@@ -36,6 +36,11 @@ let
             "file" = "shulkerboxutils-1.4.1.jar";
             "hash" = "sha512-TZYB7EGie9+uJSlkGFOEZ1HsuvFPeCDR/bO5yIs0BjLA/RF/eFH3swAc8TPhivICY9ryUDjqBx9dYbvX+5BMlw==";
         };
+        _djzipx5o = {
+            "id" = "djzipx5o";
+            "file" = "shulkerboxutils-1.5.0.jar";
+            "hash" = "sha512-Tj2YugNjpY8cRaINR9z4GOjugMCLR2vLoKuN/mxV2wDc3w/hJSjqfNAprokdloO6XK7fHHJfyvCk0vDDPAmaJg==";
+        };
     in {
         "qKbhviRK" = _qKbhviRK;
         "JSIXDzk8" = _JSIXDzk8;
@@ -44,12 +49,14 @@ let
         "OceyUVZ1" = _OceyUVZ1;
         "d0nLQvNd" = _d0nLQvNd;
         "ariVhbpT" = _ariVhbpT;
+        "djzipx5o" = _djzipx5o;
         "fabric-1.21.11" = _qKbhviRK;
         "fabric-26.1" = _nWnulV3u;
         "fabric-26.1.1" = _nWnulV3u;
         "fabric-26.1.2" = _nWnulV3u;
         "fabric-26.2" = _OceyUVZ1;
         "fabric-26.3" = _ariVhbpT;
+        "fabric-26.4" = _djzipx5o;
         "pkg-1.0.0" = _qKbhviRK;
         "pkg-1.1.0" = _JSIXDzk8;
         "pkg-1.2.0" = _K7AKtu6n;
@@ -57,7 +64,8 @@ let
         "pkg-1.3.0" = _OceyUVZ1;
         "pkg-1.4.0" = _d0nLQvNd;
         "pkg-1.4.1" = _ariVhbpT;
-        "default" = _ariVhbpT;
+        "pkg-1.5.0" = _djzipx5o;
+        "default" = _djzipx5o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shulkerboxutils";

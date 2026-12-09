@@ -231,6 +231,11 @@ let
             "file" = "ji-afk-cinematic-fabric-26.3-2.4.0.jar";
             "hash" = "sha512-YtWaiBM5a0VvHTfd/5mv4SMSYUieDb+yJjIsDbDwvNpvN9diDd6x29vJ6ddlXYRwl72c6TyjK8pGw6wmRCGVPQ==";
         };
+        _flshyIQW = {
+            "id" = "flshyIQW";
+            "file" = "ji-afk-cinematic-fabric-26.4-2.4.1.jar";
+            "hash" = "sha512-m4309zyxbJPWRCYOTs0gke6BX9Z6AyvPkQpHih2txYwpUKsaftsHbtq810hflujdtImdsIQFQlBmgAyh4ynDUw==";
+        };
     in {
         "T8ffiWQV" = _T8ffiWQV;
         "JeryP1dJ" = _JeryP1dJ;
@@ -278,6 +283,7 @@ let
         "Qgow6ZOf" = _Qgow6ZOf;
         "B5L3UsAd" = _B5L3UsAd;
         "PsoCikjB" = _PsoCikjB;
+        "flshyIQW" = _flshyIQW;
         "fabric-1.21.11" = _GJnHoY2G;
         "fabric-1.21" = _e0KakFK7;
         "fabric-1.21.1" = _e0KakFK7;
@@ -295,6 +301,7 @@ let
         "fabric-26.1.2" = _Qgow6ZOf;
         "fabric-26.2" = _Qgow6ZOf;
         "fabric-26.3" = _PsoCikjB;
+        "fabric-26.4" = _flshyIQW;
         "neoforge-1.21" = _r16Oum5Z;
         "neoforge-1.21.1" = _r16Oum5Z;
         "neoforge-1.21.2" = _fgkBJXyT;
@@ -320,7 +327,8 @@ let
         "pkg-2.3.2" = _7BvkctiX;
         "pkg-2.4.0" = _PsoCikjB;
         "pkg-2.4.0-beta.1.1" = _B5L3UsAd;
-        "default" = _PsoCikjB;
+        "pkg-2.4.1" = _flshyIQW;
+        "default" = _flshyIQW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ji-afk-cinematic";

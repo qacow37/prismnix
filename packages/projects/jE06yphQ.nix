@@ -31,6 +31,16 @@ let
             "file" = "TreeChop-26.3-neoforge-1.0.2.jar";
             "hash" = "sha512-PPlKcqzxwS/cnhOOIkK8OzEnAOgiuKoxYQ0VDSnsmtptL4sgwJRPdayK8sAElWOJi9MNaWiG0/LbpcKjHYI4Jw==";
         };
+        _tNcIdHqt = {
+            "id" = "tNcIdHqt";
+            "file" = "TreeChop-26.3-fabric-1.0.3.jar";
+            "hash" = "sha512-RBszFFHCYXIChMcyKbIHHkA8Xs29OIAqwJMaSvfV7/jlAzhG7jn+Kzsk1qN+rzN4zBRcO2x+voMXoieR3qZP7Q==";
+        };
+        _TzlnciG3 = {
+            "id" = "TzlnciG3";
+            "file" = "TreeChop-26.3-neoforge-1.0.3.jar";
+            "hash" = "sha512-KlUHZ6nA49IzEb/mncPnDiGlI60Tl3AjI1JKqHLFNUvklB+Z3z4ezawU+F4nXtGe8DxJo9QQrVayYqQ0iAqtsQ==";
+        };
     in {
         "PgpqmAaD" = _PgpqmAaD;
         "CoLsyMMy" = _CoLsyMMy;
@@ -38,12 +48,15 @@ let
         "xBkOfNgd" = _xBkOfNgd;
         "SOGNTg8n" = _SOGNTg8n;
         "vsusQVx1" = _vsusQVx1;
-        "fabric-26.3" = _SOGNTg8n;
-        "neoforge-26.3" = _vsusQVx1;
+        "tNcIdHqt" = _tNcIdHqt;
+        "TzlnciG3" = _TzlnciG3;
+        "fabric-26.3" = _tNcIdHqt;
+        "neoforge-26.3" = _TzlnciG3;
         "pkg-1.0.0" = _CoLsyMMy;
         "pkg-1.0.1" = _xBkOfNgd;
         "pkg-1.0.2" = _vsusQVx1;
-        "default" = _vsusQVx1;
+        "pkg-1.0.3" = _TzlnciG3;
+        "default" = _TzlnciG3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hts-treechop-recontinued";

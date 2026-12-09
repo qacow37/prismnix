@@ -51,6 +51,11 @@ let
             "file" = "AdaptiveTooltips-1.4.2+26.3-universal.jar";
             "hash" = "sha512-gAhgW7HxR2qNuAa6r41+CDcbk3Ue7gMeGnLE3bDr4vlPUxNLkfhogO+bBv4+WjlpkYZ+YswVYZl6hEXnAty9cA==";
         };
+        _USaIbira = {
+            "id" = "USaIbira";
+            "file" = "AdaptiveTooltips-1.4.3+26.4-universal.jar";
+            "hash" = "sha512-b6KKiwbq0AkFPdGmkowSkXK92TuxgEVa61f1fu0VkeDel0/E0XOr5d498LHmdi/yX38Aya9QNUHc9eYrYnRXKw==";
+        };
     in {
         "IeYZcDkB" = _IeYZcDkB;
         "tO4SUCby" = _tO4SUCby;
@@ -62,6 +67,7 @@ let
         "oN9bMKGo" = _oN9bMKGo;
         "RHdxeFtz" = _RHdxeFtz;
         "KD5HuKpw" = _KD5HuKpw;
+        "USaIbira" = _USaIbira;
         "fabric-1.19" = _tO4SUCby;
         "fabric-1.19.1" = _tO4SUCby;
         "fabric-1.19.2" = _tO4SUCby;
@@ -74,6 +80,7 @@ let
         "fabric-26.1.2" = _oN9bMKGo;
         "fabric-26.2" = _RHdxeFtz;
         "fabric-26.3" = _KD5HuKpw;
+        "fabric-26.4" = _USaIbira;
         "quilt-1.19" = _tO4SUCby;
         "quilt-1.19.1" = _tO4SUCby;
         "quilt-1.19.2" = _tO4SUCby;
@@ -86,6 +93,7 @@ let
         "neoforge-26.1.2" = _oN9bMKGo;
         "neoforge-26.2" = _RHdxeFtz;
         "neoforge-26.3" = _KD5HuKpw;
+        "neoforge-26.4" = _USaIbira;
         "pkg-1.0.0" = _IeYZcDkB;
         "pkg-1.0.1" = _tO4SUCby;
         "pkg-1.1.0" = _XkETuyy7;
@@ -96,7 +104,8 @@ let
         "pkg-1.4.0+26.1.2" = _oN9bMKGo;
         "pkg-1.4.1+26.2" = _RHdxeFtz;
         "pkg-1.4.2+26.3" = _KD5HuKpw;
-        "default" = _KD5HuKpw;
+        "pkg-1.4.3+26.4" = _USaIbira;
+        "default" = _USaIbira;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adaptive-tooltips";

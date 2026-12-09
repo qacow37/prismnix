@@ -121,6 +121,26 @@ let
             "file" = "adventuremodetweaks-26.1.2-1.5.jar";
             "hash" = "sha512-B2tjc/QJCRT9Wncr4MQ/jAwcL0F9YCLPdeQov4s/LYfh3Ci9ig5QgNL8/W0LGqagW2mPDjBO0SbSHMgWOgcjpg==";
         };
+        _uqAguoPp = {
+            "id" = "uqAguoPp";
+            "file" = "adventuremodetweaks-1.20.1-2.0.jar";
+            "hash" = "sha512-pyhfhxzmGStX/cbYLcdoKC8qal4cWAI3yrimVHqY+e7AXY47P8JIctyulQXiqIFUd3kctH+4gfionkZYpcS26w==";
+        };
+        _OfcMRzdp = {
+            "id" = "OfcMRzdp";
+            "file" = "adventuremodetweaks-1.21.1-2.0.jar";
+            "hash" = "sha512-tRnPu5Knsi7Zh3hSTcwE1AvnO9gueNz1UP+ep/O7zb/XEylHnDMkdbSg8GeCO+74p58VjujWlxWJRx/UMBj6tw==";
+        };
+        _otyPfQKY = {
+            "id" = "otyPfQKY";
+            "file" = "adventuremodetweaks-26.1.2-2.0.jar";
+            "hash" = "sha512-7yXw8dSiX8SBqeuD3Z90HwrVMcxDX5cvhe2mDsim1OhYhRxN2rOUhptgEpc23XrOvDxvps+PR6yzhewPbA6Qqg==";
+        };
+        _8GLKIhiu = {
+            "id" = "8GLKIhiu";
+            "file" = "adventuremodetweaks-26.3.0-2.0.jar";
+            "hash" = "sha512-GUsbBGfe6EPJiqLNYnM4L1lM5reDv+BfesEIukAgoxfusK2znXPaxUtPrh69/ZtcrJHwpSsdOVPCGcLuEH2GLg==";
+        };
     in {
         "9eIJDrOS" = _9eIJDrOS;
         "tjqi2B6P" = _tjqi2B6P;
@@ -146,9 +166,13 @@ let
         "ulGGdZtJ" = _ulGGdZtJ;
         "Osik9HJC" = _Osik9HJC;
         "99wCWgQP" = _99wCWgQP;
-        "fabric-1.20.1" = _C29GAbwD;
-        "fabric-1.21" = _4MDowSgz;
-        "fabric-1.21.1" = _4MDowSgz;
+        "uqAguoPp" = _uqAguoPp;
+        "OfcMRzdp" = _OfcMRzdp;
+        "otyPfQKY" = _otyPfQKY;
+        "8GLKIhiu" = _8GLKIhiu;
+        "fabric-1.20.1" = _uqAguoPp;
+        "fabric-1.21" = _OfcMRzdp;
+        "fabric-1.21.1" = _OfcMRzdp;
         "fabric-1.21.4" = _7ym2kqLV;
         "fabric-1.21.5" = _HPr0BqMb;
         "fabric-1.21.6" = _crpoczjj;
@@ -159,12 +183,12 @@ let
         "fabric-1.21.11" = _SJLHcPCI;
         "fabric-26.1" = _k0KiaVrB;
         "fabric-26.1.1" = _hA496ufK;
-        "fabric-26.1.2" = _99wCWgQP;
+        "fabric-26.1.2" = _otyPfQKY;
         "fabric-26.2" = _ulGGdZtJ;
-        "fabric-26.3" = _Osik9HJC;
-        "forge-1.20.1" = _C29GAbwD;
-        "forge-1.21" = _4MDowSgz;
-        "forge-1.21.1" = _4MDowSgz;
+        "fabric-26.3" = _8GLKIhiu;
+        "forge-1.20.1" = _uqAguoPp;
+        "forge-1.21" = _OfcMRzdp;
+        "forge-1.21.1" = _OfcMRzdp;
         "forge-1.21.4" = _7ym2kqLV;
         "forge-1.21.5" = _HPr0BqMb;
         "forge-1.21.6" = _crpoczjj;
@@ -175,12 +199,12 @@ let
         "forge-1.21.11" = _SJLHcPCI;
         "forge-26.1" = _k0KiaVrB;
         "forge-26.1.1" = _hA496ufK;
-        "forge-26.1.2" = _99wCWgQP;
+        "forge-26.1.2" = _otyPfQKY;
         "forge-26.2" = _ulGGdZtJ;
-        "forge-26.3" = _Osik9HJC;
-        "neoforge-1.20.1" = _C29GAbwD;
-        "neoforge-1.21" = _4MDowSgz;
-        "neoforge-1.21.1" = _4MDowSgz;
+        "forge-26.3" = _8GLKIhiu;
+        "neoforge-1.20.1" = _uqAguoPp;
+        "neoforge-1.21" = _OfcMRzdp;
+        "neoforge-1.21.1" = _OfcMRzdp;
         "neoforge-1.21.4" = _7ym2kqLV;
         "neoforge-1.21.5" = _HPr0BqMb;
         "neoforge-1.21.6" = _crpoczjj;
@@ -191,12 +215,12 @@ let
         "neoforge-1.21.11" = _SJLHcPCI;
         "neoforge-26.1" = _k0KiaVrB;
         "neoforge-26.1.1" = _hA496ufK;
-        "neoforge-26.1.2" = _99wCWgQP;
+        "neoforge-26.1.2" = _otyPfQKY;
         "neoforge-26.2" = _ulGGdZtJ;
-        "neoforge-26.3" = _Osik9HJC;
-        "quilt-1.20.1" = _C29GAbwD;
-        "quilt-1.21" = _4MDowSgz;
-        "quilt-1.21.1" = _4MDowSgz;
+        "neoforge-26.3" = _8GLKIhiu;
+        "quilt-1.20.1" = _uqAguoPp;
+        "quilt-1.21" = _OfcMRzdp;
+        "quilt-1.21.1" = _OfcMRzdp;
         "quilt-1.21.4" = _7ym2kqLV;
         "quilt-1.21.5" = _HPr0BqMb;
         "quilt-1.21.6" = _crpoczjj;
@@ -207,9 +231,9 @@ let
         "quilt-1.21.11" = _SJLHcPCI;
         "quilt-26.1" = _k0KiaVrB;
         "quilt-26.1.1" = _hA496ufK;
-        "quilt-26.1.2" = _99wCWgQP;
+        "quilt-26.1.2" = _otyPfQKY;
         "quilt-26.2" = _ulGGdZtJ;
-        "quilt-26.3" = _Osik9HJC;
+        "quilt-26.3" = _8GLKIhiu;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _9eIJDrOS;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _tjqi2B6P;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _7ym2kqLV;
@@ -234,7 +258,11 @@ let
         "pkg-26.2.0-1.5-fabric+forge+neo" = _ulGGdZtJ;
         "pkg-26.3.0-1.5-fabric+forge+neo" = _Osik9HJC;
         "pkg-26.1.2-1.5-fabric+forge+neo" = _99wCWgQP;
-        "default" = _99wCWgQP;
+        "pkg-1.20.1-2.0-fabric+forge+neo" = _uqAguoPp;
+        "pkg-1.21.1-2.0-fabric+forge+neo" = _OfcMRzdp;
+        "pkg-26.1.2-2.0-fabric+forge+neo" = _otyPfQKY;
+        "pkg-26.3.0-2.0-fabric+forge+neo" = _8GLKIhiu;
+        "default" = _8GLKIhiu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adventure-mode-tweaks";

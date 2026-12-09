@@ -211,6 +211,16 @@ let
             "file" = "cerulean-neoforge-1.0.1-26.3.jar";
             "hash" = "sha512-yZrMTLNTu19/gnVvb6APAWtM3IX9uaHLJbkgK1uqImYSuQwrTP35Ytzq830BKOnFZDSYABa2XiRvI9dtIMedgw==";
         };
+        _erWOgXkB = {
+            "id" = "erWOgXkB";
+            "file" = "cerulean-fabric-1.0.1-26.4.jar";
+            "hash" = "sha512-3yoGzrw71NiXMZgmj2QRbFLVN2OPifC3ZWWdrQHGZHVSob0dc3bwZ5/7lRF0l78JSly/FsLwerOl4HFXNsay0g==";
+        };
+        _kb3c3Obk = {
+            "id" = "kb3c3Obk";
+            "file" = "cerulean-neoforge-1.0.1-26.4.jar";
+            "hash" = "sha512-6XH1UB4BtZTU8OdnJbU5Ggm8KmCm4yGT4aVsnE4sQibZaP4Tei3rlRB5s5zvUf3gAqJfq2jiBE5PIvTzCrqzPw==";
+        };
     in {
         "EvgO4NEi" = _EvgO4NEi;
         "TxvzQxyp" = _TxvzQxyp;
@@ -254,6 +264,8 @@ let
         "sIbtsY3j" = _sIbtsY3j;
         "pRwJ28me" = _pRwJ28me;
         "LGqFRFTH" = _LGqFRFTH;
+        "erWOgXkB" = _erWOgXkB;
+        "kb3c3Obk" = _kb3c3Obk;
         "fabric-1.21.4" = _9lGXeFbP;
         "fabric-1.21.5" = _XzOb5b5b;
         "fabric-1.21.6" = _9iCzYdZF;
@@ -267,6 +279,7 @@ let
         "fabric-26.1.2" = _r0fsNBYY;
         "fabric-26.2" = _cIRRYsxc;
         "fabric-26.3" = _pRwJ28me;
+        "fabric-26.4" = _erWOgXkB;
         "quilt-1.21.4" = _9lGXeFbP;
         "quilt-1.21.5" = _XzOb5b5b;
         "quilt-1.21.6" = _9iCzYdZF;
@@ -279,6 +292,7 @@ let
         "quilt-26.1.1" = _r0fsNBYY;
         "quilt-26.1.2" = _r0fsNBYY;
         "quilt-26.2" = _cIRRYsxc;
+        "quilt-26.4" = _erWOgXkB;
         "neoforge-1.21.4" = _DxgSJByA;
         "neoforge-1.21.5" = _bCnMxS1O;
         "neoforge-1.21.6" = _rZxXU5HM;
@@ -292,10 +306,11 @@ let
         "neoforge-26.1.2" = _Ge7Fb7oP;
         "neoforge-26.2" = _sIbtsY3j;
         "neoforge-26.3" = _LGqFRFTH;
+        "neoforge-26.4" = _kb3c3Obk;
         "forge-26.3" = _pRwJ28me;
         "pkg-1.0.0" = _6xdwGq2O;
-        "pkg-1.0.1" = _LGqFRFTH;
-        "default" = _LGqFRFTH;
+        "pkg-1.0.1" = _kb3c3Obk;
+        "default" = _kb3c3Obk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cerulean-fork";

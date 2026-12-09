@@ -51,6 +51,11 @@ let
             "file" = "polymer-qol-1.0.3+26.3.jar";
             "hash" = "sha512-EenQ8CA8EsVxqYEwakYPghvPwevf7bMxOwHZLdWkqP8yUoDDpcwqx4JnXVwDf2IY5yPTiMpka3LkUU9icTyxPA==";
         };
+        _TyjKh8CV = {
+            "id" = "TyjKh8CV";
+            "file" = "polymer-qol-1.0.3+26.4.jar";
+            "hash" = "sha512-q5sLxW3dzjW8A3iSxypOjMnFG2pMFFCLP0FfkaPX/Ganr0hgXAS+yjguz3scgjmOhZWhVAjdHSZhi+AcgLdCTQ==";
+        };
     in {
         "isMnPNXT" = _isMnPNXT;
         "OwEUNtmH" = _OwEUNtmH;
@@ -62,6 +67,7 @@ let
         "MiY1PDpy" = _MiY1PDpy;
         "r2p7EP64" = _r2p7EP64;
         "SAc3ny2K" = _SAc3ny2K;
+        "TyjKh8CV" = _TyjKh8CV;
         "fabric-1.21.5" = _isMnPNXT;
         "fabric-1.21.6-rc1" = _OwEUNtmH;
         "fabric-1.21.6" = _OwEUNtmH;
@@ -75,6 +81,7 @@ let
         "fabric-26.1.2" = _GwpZTcks;
         "fabric-26.2" = _r2p7EP64;
         "fabric-26.3" = _SAc3ny2K;
+        "fabric-26.4" = _TyjKh8CV;
         "pkg-1.0.0" = _isMnPNXT;
         "pkg-1.0.0+1.21.6-rc1" = _OwEUNtmH;
         "pkg-1.0.1+1.21.7" = _NEiPq0JD;
@@ -85,7 +92,8 @@ let
         "pkg-1.0.2+26.2" = _MiY1PDpy;
         "pkg-1.0.3+26.2" = _r2p7EP64;
         "pkg-1.0.3+26.3" = _SAc3ny2K;
-        "default" = _SAc3ny2K;
+        "pkg-1.0.3+26.4" = _TyjKh8CV;
+        "default" = _TyjKh8CV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polymer-qol";

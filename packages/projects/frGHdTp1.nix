@@ -56,6 +56,11 @@ let
             "file" = "1.7.1 fix.zip";
             "hash" = "sha512-OEJv/lyxLTIrLRF8yxZVG/kgHQdFvcjViGqVX0gf3IsmuaytaB1KYFj60t9dPrw3sf63Duk6lUCRBugwoOLdlQ==";
         };
+        _xcsCV7Ez = {
+            "id" = "xcsCV7Ez";
+            "file" = "cobblehats 1.8.zip";
+            "hash" = "sha512-mobi7kwHywP0CIFsvpQqg5QQCYnBkQz+nSTu4+xDz5mKmHkMLVLQMVCY1PCbpYYpSkDmhIyYRHZMP5Fz07G6AA==";
+        };
     in {
         "t5S5JNkc" = _t5S5JNkc;
         "zgRUodfZ" = _zgRUodfZ;
@@ -68,8 +73,9 @@ let
         "gJ9gAgHR" = _gJ9gAgHR;
         "n2t2160c" = _n2t2160c;
         "VT7hamBx" = _VT7hamBx;
+        "xcsCV7Ez" = _xcsCV7Ez;
         "minecraft-1.20.1" = _VT7hamBx;
-        "minecraft-1.21" = _VT7hamBx;
+        "minecraft-1.21" = _xcsCV7Ez;
         "minecraft-1.21.1" = _VT7hamBx;
         "minecraft-1.20" = _n2t2160c;
         "minecraft-1.19.2" = _RWZ3yLv1;
@@ -85,6 +91,9 @@ let
         "minecraft-1.21.6" = _VT7hamBx;
         "minecraft-1.21.7" = _VT7hamBx;
         "minecraft-1.21.8" = _VT7hamBx;
+        "minecraft-26.1" = _xcsCV7Ez;
+        "datapack-26.1" = _xcsCV7Ez;
+        "datapack-1.21" = _xcsCV7Ez;
         "pkg-1.0" = _t5S5JNkc;
         "pkg-1.0.1" = _zgRUodfZ;
         "pkg-1.1" = _sOvyfJLA;
@@ -96,7 +105,8 @@ let
         "pkg-1.6" = _gJ9gAgHR;
         "pkg-1.7" = _n2t2160c;
         "pkg-1.7.1" = _VT7hamBx;
-        "default" = _VT7hamBx;
+        "pkg-1.8" = _xcsCV7Ez;
+        "default" = _xcsCV7Ez;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblehats";

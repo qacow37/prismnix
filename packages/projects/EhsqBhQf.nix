@@ -76,6 +76,26 @@ let
             "file" = "publicguiannouncement-neoforge-1.21.11-9.0.1.jar";
             "hash" = "sha512-CLdQ3vhf+gKa78vQIIj9wqUkjALlTcV9JMV71mr0fw8qHHMfCqJSAk15GhzqNge2wmd7blnMy48qo7w9k/oYZQ==";
         };
+        _suXd3tqJ = {
+            "id" = "suXd3tqJ";
+            "file" = "publicguiannouncement-neoforge-26.1-10.0.0.jar";
+            "hash" = "sha512-v3zxUYyCCwt8SBPkagmogf32rg814UYuGMOjqObhtqxUnj0V2d0oW9tQfG/1GE9gao9FFA2FotqiIAzRnHHlSg==";
+        };
+        _8lXkrsOm = {
+            "id" = "8lXkrsOm";
+            "file" = "publicguiannouncement-fabric-26.1-10.0.0.jar";
+            "hash" = "sha512-VnHn2EVONLC9LvlmCJMIcLQUeOlT1N6bpvv27UkCFDPxq3IHl2dbHvK9e3LZOR2y8P8+Ng2l+p118Lerr5xE0w==";
+        };
+        _gOteoSSg = {
+            "id" = "gOteoSSg";
+            "file" = "publicguiannouncement-neoforge-26.3-12.0.0.jar";
+            "hash" = "sha512-pXbaL1aZoUW9xkTw8TiqE+81I0j6ZaAm+x4N/IiSNstnIQFWlLNdQuGLKqYrmg7gkzzfYL5ZH8BmlwalgIBNlg==";
+        };
+        _GsOzxCzk = {
+            "id" = "GsOzxCzk";
+            "file" = "publicguiannouncement-fabric-26.3-12.0.0.jar";
+            "hash" = "sha512-UEd1IK4D0L345+YBy2eJthqSTFu8hdDqinaLlui/4upAANDldCBOFj+Cwp6RddVxpLuAzNjzl9MFkmaI7G10zw==";
+        };
     in {
         "YDy4ual2" = _YDy4ual2;
         "FNreSsg4" = _FNreSsg4;
@@ -92,9 +112,15 @@ let
         "Yotlp31U" = _Yotlp31U;
         "Ln9flkLL" = _Ln9flkLL;
         "JXPuBiOx" = _JXPuBiOx;
+        "suXd3tqJ" = _suXd3tqJ;
+        "8lXkrsOm" = _8lXkrsOm;
+        "gOteoSSg" = _gOteoSSg;
+        "GsOzxCzk" = _GsOzxCzk;
         "neoforge-1.21.1" = _CGjbp8Ft;
         "neoforge-1.21.10" = _3tsxGbwP;
         "neoforge-1.21.11" = _JXPuBiOx;
+        "neoforge-26.1" = _suXd3tqJ;
+        "neoforge-26.3" = _gOteoSSg;
         "fabric-1.19.3" = _yjaddJiP;
         "fabric-1.19.4" = _yjaddJiP;
         "fabric-1.20" = _yjaddJiP;
@@ -116,6 +142,8 @@ let
         "fabric-1.21.9" = _yjaddJiP;
         "fabric-1.21.10" = _sOzO3yBH;
         "fabric-1.21.11" = _Ln9flkLL;
+        "fabric-26.1" = _8lXkrsOm;
+        "fabric-26.3" = _GsOzxCzk;
         "forge-1.20.1" = _kKVRzlw5;
         "forge-1.20.2" = _kKVRzlw5;
         "forge-1.20.3" = _kKVRzlw5;
@@ -145,7 +173,9 @@ let
         "pkg-6.0.2" = _CGjbp8Ft;
         "pkg-9.0.0" = _Yotlp31U;
         "pkg-9.0.1" = _JXPuBiOx;
-        "default" = _JXPuBiOx;
+        "pkg-10.0.0" = _8lXkrsOm;
+        "pkg-12.0.0" = _GsOzxCzk;
+        "default" = _GsOzxCzk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "public-gui-announcement";

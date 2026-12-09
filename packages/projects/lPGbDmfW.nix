@@ -121,6 +121,11 @@ let
             "file" = "combatedit-2.2.0+26.3.jar";
             "hash" = "sha512-O4DbW0mKxp0/hlcqYI3549MD6q++49qA/rKOOnM18t0JDAyZzGPXoivda0/+UNs6Ufx/hDL0DhJFyobDtqQcJQ==";
         };
+        _3N5uwJUS = {
+            "id" = "3N5uwJUS";
+            "file" = "combatedit-2.2.0+26.4.jar";
+            "hash" = "sha512-xQ/A1K+sVkhEszNuxrZ9Eju8dsm2v0ZWGryLLsBu+n/iY9jnxt7lVCqCeDjzm53FG9oth1bAujdPu+yOJhQNqA==";
+        };
     in {
         "sPUPnsVR" = _sPUPnsVR;
         "ASzJZ2aO" = _ASzJZ2aO;
@@ -146,6 +151,7 @@ let
         "e9eULEE6" = _e9eULEE6;
         "bkJfSOFe" = _bkJfSOFe;
         "SsXd2yRt" = _SsXd2yRt;
+        "3N5uwJUS" = _3N5uwJUS;
         "fabric-1.19" = _sPUPnsVR;
         "fabric-1.19.1" = _sPUPnsVR;
         "fabric-1.19.2" = _sPUPnsVR;
@@ -170,6 +176,7 @@ let
         "fabric-26.1.2" = _e9eULEE6;
         "fabric-26.2" = _bkJfSOFe;
         "fabric-26.3" = _SsXd2yRt;
+        "fabric-26.4" = _3N5uwJUS;
         "pkg-1.6.1" = _sPUPnsVR;
         "pkg-1.6.2" = _ASzJZ2aO;
         "pkg-1.6.3" = _mKEDUJHt;
@@ -194,7 +201,8 @@ let
         "pkg-2.2.0+26.1.2" = _e9eULEE6;
         "pkg-2.2.0+26.2" = _bkJfSOFe;
         "pkg-2.2.0+26.3" = _SsXd2yRt;
-        "default" = _SsXd2yRt;
+        "pkg-2.2.0+26.4" = _3N5uwJUS;
+        "default" = _3N5uwJUS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "combatedit";

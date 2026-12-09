@@ -416,6 +416,11 @@ let
             "file" = "lazy-ai-1.7.2.jar";
             "hash" = "sha512-tyLp//8oxkNll98XHo5YVvGTuURh/LTnlwR90w+84RsPl1vGPECbodJuqgl/5tIoaDhvmmqlV7kGx3H53TEy6Q==";
         };
+        _bG5OkDVR = {
+            "id" = "bG5OkDVR";
+            "file" = "lazy-ai-1.8.0.jar";
+            "hash" = "sha512-084jWgtbeMzU5Kevnkkbk3YF6lcXXvNN4grkK9KN0EokjxOs5kNRr2cGnLyeXbCTJEf3qC+SnE/MWbnHV21Esw==";
+        };
     in {
         "Avkn2FKb" = _Avkn2FKb;
         "m9o5746u" = _m9o5746u;
@@ -500,6 +505,7 @@ let
         "cH85dfXx" = _cH85dfXx;
         "1cPf8ULW" = _1cPf8ULW;
         "ukybp1JC" = _ukybp1JC;
+        "bG5OkDVR" = _bG5OkDVR;
         "fabric-1.21.6" = _hONdhTof;
         "fabric-1.21.7" = _hONdhTof;
         "fabric-1.21.8" = _hONdhTof;
@@ -530,6 +536,7 @@ let
         "fabric-26.2" = _cH85dfXx;
         "fabric-26.3" = _1cPf8ULW;
         "fabric-26.4-snapshot-6" = _ukybp1JC;
+        "fabric-26.4" = _bG5OkDVR;
         "pkg-1.0.0" = _Avkn2FKb;
         "pkg-1.1.0" = _m9o5746u;
         "pkg-1.1.1" = _AoBZzCZ9;
@@ -551,7 +558,8 @@ let
         "pkg-1.7.0" = _3oSiZQ1C;
         "pkg-1.7.1" = _NCzZVFZO;
         "pkg-1.7.2" = _ukybp1JC;
-        "default" = _ukybp1JC;
+        "pkg-1.8.0" = _bG5OkDVR;
+        "default" = _bG5OkDVR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lazyai";

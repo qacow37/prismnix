@@ -161,6 +161,31 @@ let
             "file" = "SimpleMimics-forge-1.20.1-1.5.0.jar";
             "hash" = "sha512-5fVJ7XTbaEGv0vxvKj/hW0lJ9eJ/3gjtf8vWfmQQBvZ6y597cOK+4nWsMQi9PaZBwSBpbBiecsRpPXE8Y936Pg==";
         };
+        _zEsaCl75 = {
+            "id" = "zEsaCl75";
+            "file" = "SimpleMimics-forge-1.21.1-1.5.1.jar";
+            "hash" = "sha512-nuHv33RwKJSWJ77MUaRc7mMLxKJLOb0CPWQwjyTd7Q3d7KTdmVuVyco040p4bBTHE1Voft1RLjrcYtSn5jQ7Jw==";
+        };
+        _LUSlAe5X = {
+            "id" = "LUSlAe5X";
+            "file" = "simplemimics-fabric-1.21.1-1.5.1.jar";
+            "hash" = "sha512-kNKppzqA4ACFG5IPZaLaNCR5NhPC2EFZEpNCzYHLdn+NTIbTpU+Ix2gejh4dMoa1YM+W3vg6H1dRIe/r3lCfSQ==";
+        };
+        _mxoIx0Ch = {
+            "id" = "mxoIx0Ch";
+            "file" = "simplemimics-neoforge-1.21.1-1.5.1.jar";
+            "hash" = "sha512-qG9rsNIhnC9BZMOE33jGPlxi/z5636jd0tWgQHtiIlZpr4YKxPGzXeGbi1v/Bo8MowqbevoduxKGr+bB+fdcwg==";
+        };
+        _YeKb7XXh = {
+            "id" = "YeKb7XXh";
+            "file" = "simplemimics-fabric-1.20.1-1.5.2.jar";
+            "hash" = "sha512-QG3PD2GK0Si5R44DIjVRhdgJpvJkWF4Wcedmwa2k2hDJ0FY5fDUwAE0OiCSnKBW9WoT3x2dB55ibtwvk8LRs/g==";
+        };
+        _9GXvAv59 = {
+            "id" = "9GXvAv59";
+            "file" = "SimpleMimics-forge-1.20.1-1.5.2.jar";
+            "hash" = "sha512-wcSIlFsvz07iULyjTfZWpBxB6jIWWlBLYvx02q2Q0u2uamTYCIrZXMZwnlOEQsFmZfFKG+BHsBLtAzXT2Ay1gQ==";
+        };
     in {
         "VY5X7wh9" = _VY5X7wh9;
         "2bvS1e0m" = _2bvS1e0m;
@@ -194,11 +219,16 @@ let
         "9bksS1lM" = _9bksS1lM;
         "zyHkwVXt" = _zyHkwVXt;
         "U4js2FWG" = _U4js2FWG;
-        "forge-1.21.1" = _9bksS1lM;
-        "forge-1.20.1" = _U4js2FWG;
-        "fabric-1.21.1" = _uanHdqsm;
-        "fabric-1.20.1" = _zyHkwVXt;
-        "neoforge-1.21.1" = _vetaYGhU;
+        "zEsaCl75" = _zEsaCl75;
+        "LUSlAe5X" = _LUSlAe5X;
+        "mxoIx0Ch" = _mxoIx0Ch;
+        "YeKb7XXh" = _YeKb7XXh;
+        "9GXvAv59" = _9GXvAv59;
+        "forge-1.21.1" = _zEsaCl75;
+        "forge-1.20.1" = _9GXvAv59;
+        "fabric-1.21.1" = _LUSlAe5X;
+        "fabric-1.20.1" = _YeKb7XXh;
+        "neoforge-1.21.1" = _mxoIx0Ch;
         "pkg-1.0" = _VY5X7wh9;
         "pkg-1.1" = _HlyA8II2;
         "pkg-1.2.0" = _6tJ01NDn;
@@ -209,7 +239,9 @@ let
         "pkg-1.4.0" = _mp6JeyPN;
         "pkg-1.4.1" = _yUnqL7X8;
         "pkg-1.5.0" = _U4js2FWG;
-        "default" = _U4js2FWG;
+        "pkg-1.5.1" = _mxoIx0Ch;
+        "pkg-1.5.1-Hotfix" = _9GXvAv59;
+        "default" = _9GXvAv59;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplemimics";

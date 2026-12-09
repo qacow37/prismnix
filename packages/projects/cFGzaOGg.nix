@@ -121,6 +121,11 @@ let
             "file" = "asteroid-0.4.2.jar";
             "hash" = "sha512-53IKnV/XB+MCXeGFPMaI5dqcr5purVCtiMGBkbG673zcU/9ZeisqOJ3/SJdNgQezim8vH4Aw0M/Jkn5OWY0fLQ==";
         };
+        _991UEJBR = {
+            "id" = "991UEJBR";
+            "file" = "asteroid-0.4.3.jar";
+            "hash" = "sha512-Mqatgxpmpuyk4KgcHQ1OdvVYRLIh/1iZ9BQ/sqVgNF02Z5cI/IwBeZ4oG6lYBv5Hd6sJDs1q/dLNRGBHJJDgcg==";
+        };
     in {
         "jXsJfsdz" = _jXsJfsdz;
         "ge4vPntj" = _ge4vPntj;
@@ -146,6 +151,7 @@ let
         "gsmJj0qI" = _gsmJj0qI;
         "jVnZF07b" = _jVnZF07b;
         "MQ6WcLf0" = _MQ6WcLf0;
+        "991UEJBR" = _991UEJBR;
         "fabric-1.20.5" = _jXsJfsdz;
         "fabric-1.20.6" = _jXsJfsdz;
         "fabric-1.21" = _TmHWAc3J;
@@ -164,7 +170,7 @@ let
         "fabric-26.1.1" = _4oyQOgoI;
         "fabric-26.1.2" = _4oyQOgoI;
         "fabric-26.2" = _jVnZF07b;
-        "fabric-26.3" = _MQ6WcLf0;
+        "fabric-26.3" = _991UEJBR;
         "pkg-0.1.0" = _jXsJfsdz;
         "pkg-0.1.1" = _ge4vPntj;
         "pkg-0.1.2" = _YBzokYuq;
@@ -189,7 +195,8 @@ let
         "pkg-0.4.1-alpha-3" = _gsmJj0qI;
         "pkg-0.4.1" = _jVnZF07b;
         "pkg-0.4.2" = _MQ6WcLf0;
-        "default" = _MQ6WcLf0;
+        "pkg-0.4.3" = _991UEJBR;
+        "default" = _991UEJBR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "asteroid";

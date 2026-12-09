@@ -471,6 +471,16 @@ let
             "file" = "formations-1.0.4-forge-mc26.3.jar";
             "hash" = "sha512-m9BuBeH408RGve+5i/wB4UIK3X9kV7VOrJIgYr7A1ZLQy1uhvw/c9vGXpKTBEtQZbyrwN0EodGoBVj6/u7/y+g==";
         };
+        _wz7C3BQk = {
+            "id" = "wz7C3BQk";
+            "file" = "formations-1.0.4-fabric-mc26.4.jar";
+            "hash" = "sha512-UeJIAyccGoQLlqoHmRj0zev7iEzJFFFz0g8t/VDLlz2TcF1YigerrxmOnnK0lbeOTFyiM0J9CZVzzuzjd62OhA==";
+        };
+        _5fjrcJMG = {
+            "id" = "5fjrcJMG";
+            "file" = "formations-1.0.4-neoforge-mc26.4.jar";
+            "hash" = "sha512-0PAxvqoIH8w9mGv6keVYl5Lv9zfb4xQvJpvNChaP/vEw5SPRigszrmqQqcBFZm1CjXPZElY9qCXfOve7b70B/Q==";
+        };
     in {
         "OU8EgFIL" = _OU8EgFIL;
         "rtujuEvM" = _rtujuEvM;
@@ -566,6 +576,8 @@ let
         "Ci7Ii1nY" = _Ci7Ii1nY;
         "WVoUF8Uf" = _WVoUF8Uf;
         "uCIRlW9B" = _uCIRlW9B;
+        "wz7C3BQk" = _wz7C3BQk;
+        "5fjrcJMG" = _5fjrcJMG;
         "fabric-1.20" = _FbtyN8OC;
         "fabric-1.20.1" = _FbtyN8OC;
         "fabric-1.20.2" = _FbtyN8OC;
@@ -592,6 +604,7 @@ let
         "fabric-26.1.2" = _Pix8JGot;
         "fabric-26.2" = _BvfBi9ek;
         "fabric-26.3" = _Ci7Ii1nY;
+        "fabric-26.4" = _wz7C3BQk;
         "quilt-1.20" = _FbtyN8OC;
         "quilt-1.20.1" = _FbtyN8OC;
         "quilt-1.20.2" = _FbtyN8OC;
@@ -618,6 +631,7 @@ let
         "quilt-26.1.2" = _Pix8JGot;
         "quilt-26.2" = _BvfBi9ek;
         "quilt-26.3" = _Ci7Ii1nY;
+        "quilt-26.4" = _wz7C3BQk;
         "forge-1.20" = _5zgQmLP4;
         "forge-1.20.1" = _5zgQmLP4;
         "forge-1.20.2" = _5zgQmLP4;
@@ -670,6 +684,7 @@ let
         "neoforge-26.1.2" = _YPZjwtsk;
         "neoforge-26.2" = _A7R4W42g;
         "neoforge-26.3" = _WVoUF8Uf;
+        "neoforge-26.4" = _5fjrcJMG;
         "pkg-1.0.0-fabric-mc1.20" = _OU8EgFIL;
         "pkg-1.0.0-forge-mc1.20" = _rtujuEvM;
         "pkg-1.0.0a-fabric-mc1.20" = _Ea5TnA6Z;
@@ -764,7 +779,9 @@ let
         "pkg-1.0.4-fabric-mc26.3" = _Ci7Ii1nY;
         "pkg-1.0.4-neoforge-mc26.3" = _WVoUF8Uf;
         "pkg-1.0.4-forge-mc26.3" = _uCIRlW9B;
-        "default" = _uCIRlW9B;
+        "pkg-1.0.4-fabric-mc26.4" = _wz7C3BQk;
+        "pkg-1.0.4-neoforge-mc26.4" = _5fjrcJMG;
+        "default" = _5fjrcJMG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "formations";

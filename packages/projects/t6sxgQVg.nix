@@ -106,6 +106,11 @@ let
             "file" = "EvidentPowderSnow[3.0][26.3].zip";
             "hash" = "sha512-6X2gunCCsviIQO3UpoLqnFjkY5S2WIr8+JoCH+nsSL5PD5FNJImgAvgaHNFGT/YgxQNt57wd4GBHYPwT7s3ibA==";
         };
+        _RXqbFwSR = {
+            "id" = "RXqbFwSR";
+            "file" = "EvidentPowderSnow[3.1][26.4].zip";
+            "hash" = "sha512-0A1V7JmMdQca5eA27J9tJrf22qu4Y5LJ7AjmqEt0y41wMFo6R24a/xpqR+RrwoK2AY+gACWkbj4hXYKFZdrCkA==";
+        };
     in {
         "4mwDlyyA" = _4mwDlyyA;
         "ptLyRT5W" = _ptLyRT5W;
@@ -128,6 +133,7 @@ let
         "2iqGdjIp" = _2iqGdjIp;
         "WWLpy1hu" = _WWLpy1hu;
         "MrjMOGFB" = _MrjMOGFB;
+        "RXqbFwSR" = _RXqbFwSR;
         "minecraft-1.17" = _4mwDlyyA;
         "minecraft-1.17.1" = _4mwDlyyA;
         "minecraft-1.18" = _ptLyRT5W;
@@ -162,6 +168,7 @@ let
         "minecraft-26.1.2" = _2iqGdjIp;
         "minecraft-26.2" = _WWLpy1hu;
         "minecraft-26.3" = _MrjMOGFB;
+        "minecraft-26.4" = _RXqbFwSR;
         "pkg-1.0" = _4mwDlyyA;
         "pkg-1.1" = _ptLyRT5W;
         "pkg-1.2" = _7mYYSuBG;
@@ -183,7 +190,8 @@ let
         "pkg-2.8" = _2iqGdjIp;
         "pkg-2.9" = _WWLpy1hu;
         "pkg-3.0" = _MrjMOGFB;
-        "default" = _MrjMOGFB;
+        "pkg-3.1" = _RXqbFwSR;
+        "default" = _RXqbFwSR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "evident-powder-snow";

@@ -266,6 +266,41 @@ let
             "file" = "efallingtrees-0.8.0-26.2+neoforge.jar";
             "hash" = "sha512-WsY9RKwZDyw8Yl78ZLz/UdPMs87iHU73pV1JJhys7KA8H8eYNuhibDLdpWFIPZ/viOPgsRvRMzJ3OwG9TIKieA==";
         };
+        _AKtliZti = {
+            "id" = "AKtliZti";
+            "file" = "efallingtrees-0.8.1-1.21.1+forge.jar";
+            "hash" = "sha512-eBubP+bohROhHd6o9lB48Zha03odcq1INh82vtndu4xGiisGjMv0HhL+FXSXZv6hz7vrSt9/frXGhh/1uyxf4w==";
+        };
+        _LTpW46jS = {
+            "id" = "LTpW46jS";
+            "file" = "efallingtrees-0.8.1-1.21.11+forge.jar";
+            "hash" = "sha512-IX/TQa+NM4sTkbzWCY9gcinU0vxZ+T8TDd7chddgrSebeGudUMjqHsyDOLgmCcsuRxSHJzzVDTFjqYHm7t9z+w==";
+        };
+        _h0DlF76E = {
+            "id" = "h0DlF76E";
+            "file" = "efallingtrees-0.8.1-26.1.2+forge.jar";
+            "hash" = "sha512-6I8TkQJdmnxKmVk0RQik8mpfqyvpQ0rYniV+IFFqbAWKhAmb9rGrqWl82dzPsqxiH0yaQ38Bt/RRgjOIoyqLqQ==";
+        };
+        _yWz7Ta81 = {
+            "id" = "yWz7Ta81";
+            "file" = "efallingtrees-0.8.1-26.2+forge.jar";
+            "hash" = "sha512-HvDDm3e83E9XuUOgg2EzWHBcRRbtr53kJF0f0t7i+FgSM/CzqoNG7YrNm27hyDFExsGDA25khIvc5wXF9B1VLw==";
+        };
+        _Ze3ly0bC = {
+            "id" = "Ze3ly0bC";
+            "file" = "efallingtrees-0.8.1-26.3+fabric.jar";
+            "hash" = "sha512-RKw5AbgARMJRWqILU5USBWXFzYQKWHnjeKnV0qmFvFYh/XjNpGkWJsx19jzTm0Jz8tvQkli/zQuYFUor2Vdq6A==";
+        };
+        _eqgtAT4W = {
+            "id" = "eqgtAT4W";
+            "file" = "efallingtrees-0.8.1-26.3+forge.jar";
+            "hash" = "sha512-KgbE/xLGtxOqgs8ncjM3UzUTFsCPWxaIf7h0CHg0ZhJHqsbGK7rJvQLtqBntmQyk4PnTJ2DRKg/76HSeL1pYvQ==";
+        };
+        _Gab9uAbq = {
+            "id" = "Gab9uAbq";
+            "file" = "efallingtrees-0.8.1-26.3+neoforge.jar";
+            "hash" = "sha512-xsiXln2kHmi3TQ3aUoOWlnk3pJoSAny08X0fsIKfEyBDqaDHfK7KlQ7jYc7KaDzKeUsPL/QrX6JYQAXqds4B+Q==";
+        };
     in {
         "HlyFFNYA" = _HlyFFNYA;
         "D5PuFZzm" = _D5PuFZzm;
@@ -320,6 +355,13 @@ let
         "oYsg7MmH" = _oYsg7MmH;
         "Xf7toLy4" = _Xf7toLy4;
         "8rjPiN9Q" = _8rjPiN9Q;
+        "AKtliZti" = _AKtliZti;
+        "LTpW46jS" = _LTpW46jS;
+        "h0DlF76E" = _h0DlF76E;
+        "yWz7Ta81" = _yWz7Ta81;
+        "Ze3ly0bC" = _Ze3ly0bC;
+        "eqgtAT4W" = _eqgtAT4W;
+        "Gab9uAbq" = _Gab9uAbq;
         "fabric-1.20" = _ISRECcSw;
         "fabric-1.20.1" = _ISRECcSw;
         "fabric-1.20.2" = _ISRECcSw;
@@ -339,13 +381,14 @@ let
         "fabric-26.1.1" = _HT8NL95r;
         "fabric-26.1.2" = _pkCDJahK;
         "fabric-26.2" = _oYsg7MmH;
+        "fabric-26.3" = _Ze3ly0bC;
         "forge-1.20" = _4fZZgNGb;
         "forge-1.20.1" = _4fZZgNGb;
         "forge-1.20.2" = _4fZZgNGb;
         "forge-1.20.3" = _4fZZgNGb;
         "forge-1.20.4" = _4fZZgNGb;
         "forge-1.20.6" = _99mJlrvN;
-        "forge-1.21.1" = _OUU6oREN;
+        "forge-1.21.1" = _AKtliZti;
         "forge-1.21.4" = _jXAgScOP;
         "forge-1.21.5" = _pUDgTJUa;
         "forge-1.21.6" = _yxQDY3Rx;
@@ -355,9 +398,10 @@ let
         "forge-1.21.10" = _LnPDpMdb;
         "forge-26.1" = _1o3sKjwY;
         "forge-26.1.1" = _1o3sKjwY;
-        "forge-26.1.2" = _ryWmwZko;
-        "forge-26.2" = _Xf7toLy4;
-        "forge-1.21.11" = _70vfKW4V;
+        "forge-26.1.2" = _h0DlF76E;
+        "forge-26.2" = _yWz7Ta81;
+        "forge-1.21.11" = _LTpW46jS;
+        "forge-26.3" = _eqgtAT4W;
         "neoforge-1.20.6" = _iqdKvccG;
         "neoforge-1.21.1" = _aJ3b9x1S;
         "neoforge-1.21.4" = _12gIAv7L;
@@ -372,6 +416,7 @@ let
         "neoforge-26.1.1" = _zaKr0AM3;
         "neoforge-26.1.2" = _iJUikHdM;
         "neoforge-26.2" = _8rjPiN9Q;
+        "neoforge-26.3" = _Gab9uAbq;
         "pkg-0.5.0-1.20+fabric" = _HlyFFNYA;
         "pkg-0.5.0-1.20+forge" = _D5PuFZzm;
         "pkg-0.6.0-1.20+fabric" = _DnMsIeOx;
@@ -425,7 +470,14 @@ let
         "pkg-0.8.0-26.2+fabric" = _oYsg7MmH;
         "pkg-0.8.0-26.2+forge" = _Xf7toLy4;
         "pkg-0.8.0-26.2+neoforge" = _8rjPiN9Q;
-        "default" = _8rjPiN9Q;
+        "pkg-0.8.1-1.21.1+forge" = _AKtliZti;
+        "pkg-0.8.1-1.21.11+forge" = _LTpW46jS;
+        "pkg-0.8.1-26.1.2+forge" = _h0DlF76E;
+        "pkg-0.8.1-26.2+forge" = _yWz7Ta81;
+        "pkg-0.8.1-26.3+fabric" = _Ze3ly0bC;
+        "pkg-0.8.1-26.3+forge" = _eqgtAT4W;
+        "pkg-0.8.1-26.3+neoforge" = _Gab9uAbq;
+        "default" = _Gab9uAbq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhanced-falling-trees";

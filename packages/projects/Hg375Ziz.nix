@@ -81,6 +81,21 @@ let
             "file" = "chest-on-ghast-quilt-1.0.4.jar";
             "hash" = "sha512-MtpNQSMrmMJUPlCHo+d61L3WEyw2RPULUmuLIe3rMv66rRyCUp/JOIvM3QhjkGCochDrp6f6VPUcLzNMDv1B9A==";
         };
+        _3Hpyq8DT = {
+            "id" = "3Hpyq8DT";
+            "file" = "chest-on-ghast-1.0.4-fabric.jar";
+            "hash" = "sha512-wXBd5nz15nob3Sdi/yAeYBa7Y4Z7AMe96pVuBA9cgKmn3oi1ww9Yy4RJv/0+jG08QOEI1H+s6mdAOVwl86KmBg==";
+        };
+        _jfIcXjx6 = {
+            "id" = "jfIcXjx6";
+            "file" = "chest-on-ghast-1.0.4-neoforge.jar";
+            "hash" = "sha512-4Y9c+fRigYuDc5gzjtwC8lkwpBDIW1A6bFo0iY9DVHVlXBcUxejEJie0gaA7OODL31kxNi4ihfSmoONG1rbejg==";
+        };
+        _9itmqcfC = {
+            "id" = "9itmqcfC";
+            "file" = "chest-on-ghast-1.0.4-quilt.jar";
+            "hash" = "sha512-zMZoTdEuEAkDdNVq/WnqVy7HSF8HX0NNn43aWuXIvCIPnr3CLAR1PUs6Q9EO30xSWPT+1ekmYpCnz7B82hkIyg==";
+        };
     in {
         "7KAaFjO4" = _7KAaFjO4;
         "Zf10gEFt" = _Zf10gEFt;
@@ -98,6 +113,9 @@ let
         "Zl1MXHrV" = _Zl1MXHrV;
         "Zkls9YeH" = _Zkls9YeH;
         "tcwXcx97" = _tcwXcx97;
+        "3Hpyq8DT" = _3Hpyq8DT;
+        "jfIcXjx6" = _jfIcXjx6;
+        "9itmqcfC" = _9itmqcfC;
         "fabric-1.21.6" = _QjYAykZf;
         "fabric-1.21.7" = _QjYAykZf;
         "fabric-1.21.8" = _QjYAykZf;
@@ -109,6 +127,7 @@ let
         "fabric-26.1.2" = _pdCCn7nA;
         "fabric-26.2" = _m913llr4;
         "fabric-26.3" = _Zl1MXHrV;
+        "fabric-26.4" = _3Hpyq8DT;
         "quilt-1.21.6" = _QjYAykZf;
         "quilt-1.21.7" = _QjYAykZf;
         "quilt-1.21.8" = _QjYAykZf;
@@ -120,17 +139,19 @@ let
         "quilt-26.1.2" = _gpbKASH5;
         "quilt-26.2" = _OQ6DPu32;
         "quilt-26.3" = _tcwXcx97;
+        "quilt-26.4" = _9itmqcfC;
         "neoforge-26.1" = _hd7T6Pqz;
         "neoforge-26.1.1" = _hd7T6Pqz;
         "neoforge-26.1.2" = _hd7T6Pqz;
         "neoforge-26.2" = _qPOgdye7;
         "neoforge-26.3" = _Zkls9YeH;
+        "neoforge-26.4" = _jfIcXjx6;
         "pkg-1.0.0" = _7KAaFjO4;
         "pkg-1.0.1" = _Zf10gEFt;
         "pkg-1.0.2" = _QjYAykZf;
         "pkg-1.0.3" = _Ed8jgpi9;
-        "pkg-1.0.4" = _tcwXcx97;
-        "default" = _tcwXcx97;
+        "pkg-1.0.4" = _9itmqcfC;
+        "default" = _9itmqcfC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chest-on-a-ghast";

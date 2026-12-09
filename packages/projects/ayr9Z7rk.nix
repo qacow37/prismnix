@@ -81,6 +81,16 @@ let
             "file" = "ominous-mansions-1.7.jar";
             "hash" = "sha512-7n6Mb23zbA0vLsO5crdpt/dddl1p0DtmOF0jZTwj/cLPOuxzJy7HzIonoFQeIvpkOBY2QKZ7s1Jp0/f/Km9dfQ==";
         };
+        _1IUuFlb5 = {
+            "id" = "1IUuFlb5";
+            "file" = "ominous-mansions-v1.8-by-kanokarob.zip";
+            "hash" = "sha512-6yK5o1P69DBnXzbcdw32lTwKWipGg+qtfS2FZmaKEOPzjyfb+UD3PABp3tUee8FWQb4yj5LWqO+ity2Dw5SF8w==";
+        };
+        _JNGzkMFF = {
+            "id" = "JNGzkMFF";
+            "file" = "ominous-mansions-1.8.jar";
+            "hash" = "sha512-qyuPiUg7wU7vmhqNtm+R1tBCrE138KKmcsJaR8WvTxmN26M0Cj0rOghXctu0ON/t4k99ps2+uYgNbfdoqDYFxA==";
+        };
     in {
         "od71IS9h" = _od71IS9h;
         "dToe7h6x" = _dToe7h6x;
@@ -98,6 +108,8 @@ let
         "UvvSKYnq" = _UvvSKYnq;
         "6fD7I21N" = _6fD7I21N;
         "6kyTwJnk" = _6kyTwJnk;
+        "1IUuFlb5" = _1IUuFlb5;
+        "JNGzkMFF" = _JNGzkMFF;
         "datapack-1.21.6" = _izKtbxZP;
         "datapack-1.21.7" = _ix4c6k0n;
         "datapack-1.21.8" = _ix4c6k0n;
@@ -107,7 +119,8 @@ let
         "datapack-26.1" = _ix4c6k0n;
         "datapack-26.1.1" = _ix4c6k0n;
         "datapack-26.2" = _yAX2BuQ8;
-        "datapack-26.3" = _6fD7I21N;
+        "datapack-26.3" = _1IUuFlb5;
+        "datapack-26.4" = _1IUuFlb5;
         "fabric-1.21.6" = _hBnM2utb;
         "fabric-1.21.7" = _gzDGSg4a;
         "fabric-1.21.8" = _gzDGSg4a;
@@ -117,7 +130,8 @@ let
         "fabric-26.1" = _gzDGSg4a;
         "fabric-26.1.1" = _gzDGSg4a;
         "fabric-26.2" = _UvvSKYnq;
-        "fabric-26.3" = _6kyTwJnk;
+        "fabric-26.3" = _JNGzkMFF;
+        "fabric-26.4" = _JNGzkMFF;
         "forge-1.21.6" = _hBnM2utb;
         "forge-1.21.7" = _gzDGSg4a;
         "forge-1.21.8" = _gzDGSg4a;
@@ -127,7 +141,8 @@ let
         "forge-26.1" = _gzDGSg4a;
         "forge-26.1.1" = _gzDGSg4a;
         "forge-26.2" = _UvvSKYnq;
-        "forge-26.3" = _6kyTwJnk;
+        "forge-26.3" = _JNGzkMFF;
+        "forge-26.4" = _JNGzkMFF;
         "neoforge-1.21.6" = _hBnM2utb;
         "neoforge-1.21.7" = _gzDGSg4a;
         "neoforge-1.21.8" = _gzDGSg4a;
@@ -137,7 +152,8 @@ let
         "neoforge-26.1" = _gzDGSg4a;
         "neoforge-26.1.1" = _gzDGSg4a;
         "neoforge-26.2" = _UvvSKYnq;
-        "neoforge-26.3" = _6kyTwJnk;
+        "neoforge-26.3" = _JNGzkMFF;
+        "neoforge-26.4" = _JNGzkMFF;
         "quilt-1.21.6" = _hBnM2utb;
         "quilt-1.21.7" = _gzDGSg4a;
         "quilt-1.21.8" = _gzDGSg4a;
@@ -147,7 +163,8 @@ let
         "quilt-26.1" = _gzDGSg4a;
         "quilt-26.1.1" = _gzDGSg4a;
         "quilt-26.2" = _UvvSKYnq;
-        "quilt-26.3" = _6kyTwJnk;
+        "quilt-26.3" = _JNGzkMFF;
+        "quilt-26.4" = _JNGzkMFF;
         "pkg-1.1" = _od71IS9h;
         "pkg-1.1+mod" = _dToe7h6x;
         "pkg-1.1.1" = _GOxGdJUR;
@@ -164,7 +181,9 @@ let
         "pkg-1.6+mod" = _UvvSKYnq;
         "pkg-1.7" = _6fD7I21N;
         "pkg-1.7+mod" = _6kyTwJnk;
-        "default" = _6kyTwJnk;
+        "pkg-1.8" = _1IUuFlb5;
+        "pkg-1.8+mod" = _JNGzkMFF;
+        "default" = _JNGzkMFF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ominous-mansions";

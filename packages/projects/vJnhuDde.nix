@@ -1526,6 +1526,16 @@ let
             "file" = "cookingforblockheads-neoforge-26.2-26.2.0.8.jar";
             "hash" = "sha512-zKUghL8BCwwi3eIfgY6tkhypDyu0Fx+7MFqiM9EtNUnKZEdriQ/wA0/GDIXC7dlTpMEhoADNs3lTjxhK7peiTQ==";
         };
+        _VW8MYFy4 = {
+            "id" = "VW8MYFy4";
+            "file" = "cookingforblockheads-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-sMVy3hoywLRYR6C6hYhCZy/nprMkzshhZ1HCYAIbPfukhzMIlZN0J9BaWIORw7RjxA4+0PHL2Snwf2A/7c0t5Q==";
+        };
+        _5mkxB3gI = {
+            "id" = "5mkxB3gI";
+            "file" = "cookingforblockheads-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-lVFx5a6t7ZpNDJDKwczFU3MES94iK1Fq8/IeZB5gnFOqVOTSpT6Bwt2xJCeENxo+yA0bmcR+QcMnD8O4XkqJjA==";
+        };
     in {
         "30Rf3OVG" = _30Rf3OVG;
         "VFJwjAIW" = _VFJwjAIW;
@@ -1832,6 +1842,8 @@ let
         "TnEc2M44" = _TnEc2M44;
         "K5ilzY20" = _K5ilzY20;
         "Bf4mky5K" = _Bf4mky5K;
+        "VW8MYFy4" = _VW8MYFy4;
+        "5mkxB3gI" = _5mkxB3gI;
         "forge-1.19" = _tj2r8UFF;
         "forge-1.19.1" = _tj2r8UFF;
         "forge-1.18.2" = _XPhxXLsP;
@@ -1883,6 +1895,7 @@ let
         "fabric-26.1.2" = _5Yk2KfIq;
         "fabric-26.2" = _K5ilzY20;
         "fabric-26.3" = _7yd3ioem;
+        "fabric-26.4" = _VW8MYFy4;
         "neoforge-1.20.2" = _YJ4WsFrH;
         "neoforge-1.20.4" = _lwCok51k;
         "neoforge-1.20.6" = _1iw2Ip4J;
@@ -1903,6 +1916,7 @@ let
         "neoforge-26.1.2" = _RW5riyYJ;
         "neoforge-26.2" = _Bf4mky5K;
         "neoforge-26.3" = _eSmZcLWW;
+        "neoforge-26.4" = _5mkxB3gI;
         "pkg-13.0.0+forge-1.19" = _30Rf3OVG;
         "pkg-13.1.0+fabric-1.19" = _VFJwjAIW;
         "pkg-13.1.0+forge-1.19" = _8WX88qqx;
@@ -2208,7 +2222,9 @@ let
         "pkg-16.0.17+forge-1.20.1" = _TnEc2M44;
         "pkg-26.2.0.8+fabric-26.2" = _K5ilzY20;
         "pkg-26.2.0.8+neoforge-26.2" = _Bf4mky5K;
-        "default" = _Bf4mky5K;
+        "pkg-26.4.0.1+fabric-26.4" = _VW8MYFy4;
+        "pkg-26.4.0.1+neoforge-26.4" = _5mkxB3gI;
+        "default" = _5mkxB3gI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cooking-for-blockheads";

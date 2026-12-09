@@ -91,6 +91,16 @@ let
             "file" = "enchantment_freedom-1.0.2+mc26.3-neoforge.jar";
             "hash" = "sha512-ua4VlreHjiadWvQdx69S+Fxvx/lmftlpA3IGL7jKJg2t4xh6ncgtJdobjyESCK4wgA4FHFsu4vAl5XF4pPz1qQ==";
         };
+        _pXWCvAm7 = {
+            "id" = "pXWCvAm7";
+            "file" = "enchantment_freedom-1.0.2+mc26.4-fabric.jar";
+            "hash" = "sha512-LTjT7iu+vuLHR/C6SUy3//uyNqeO5MYrkz+MDUMlj0lvIbLL8Si9KB6qFsHihrRWS0yPFYGUkBK+Z/shfBWrlw==";
+        };
+        _7tUTAeiC = {
+            "id" = "7tUTAeiC";
+            "file" = "enchantment_freedom-1.0.2+mc26.4-neoforge.jar";
+            "hash" = "sha512-8eLCDZirNxXgMDCguPgcqyCb28KadUgDp/Nh3u6rkGnbVz3XyGGldlo7xZXMfoh794vEo6M746xeG9235FNk6w==";
+        };
     in {
         "AdgeF3fA" = _AdgeF3fA;
         "KRS7BoUk" = _KRS7BoUk;
@@ -110,6 +120,8 @@ let
         "AuTtlzyP" = _AuTtlzyP;
         "SoONTh3G" = _SoONTh3G;
         "jClggQOL" = _jClggQOL;
+        "pXWCvAm7" = _pXWCvAm7;
+        "7tUTAeiC" = _7tUTAeiC;
         "fabric-1.21.5" = _mWOlo1ZH;
         "fabric-1.21.6" = _mWOlo1ZH;
         "fabric-1.21.7" = _mWOlo1ZH;
@@ -122,6 +134,7 @@ let
         "fabric-26.1.2" = _kraWdVJi;
         "fabric-26.2" = _9BmkdulT;
         "fabric-26.3" = _nO5wBxy7;
+        "fabric-26.4" = _pXWCvAm7;
         "neoforge-1.21.5" = _pbs1vE4a;
         "neoforge-1.21.6" = _pbs1vE4a;
         "neoforge-1.21.7" = _pbs1vE4a;
@@ -134,6 +147,7 @@ let
         "neoforge-26.1.2" = _AuTtlzyP;
         "neoforge-26.2" = _SoONTh3G;
         "neoforge-26.3" = _jClggQOL;
+        "neoforge-26.4" = _7tUTAeiC;
         "pkg-1.0.0" = _sC0Z2JfL;
         "pkg-1.0.1" = _Yj1obRr6;
         "pkg-1.0.2+mc1.21.5-10-fabric" = _mWOlo1ZH;
@@ -146,7 +160,9 @@ let
         "pkg-1.0.2+mc26.1.x-neoforge" = _AuTtlzyP;
         "pkg-1.0.2+mc26.2-neoforge" = _SoONTh3G;
         "pkg-1.0.2+mc26.3-neoforge" = _jClggQOL;
-        "default" = _jClggQOL;
+        "pkg-1.0.2+mc26.4-fabric" = _pXWCvAm7;
+        "pkg-1.0.2+mc26.4-neoforge" = _7tUTAeiC;
+        "default" = _7tUTAeiC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-freedom";

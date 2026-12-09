@@ -31,6 +31,11 @@ let
             "file" = "sodium-fullbright-1.3.0.jar";
             "hash" = "sha512-tPVqgA3lR+NxlukiczB/6xHI7ueBI4+eWJedVKU+mEPUzJnqd4Ydffb1itGy5JtGscL5YyIg2crQbs5zM7LyXw==";
         };
+        _NQostL98 = {
+            "id" = "NQostL98";
+            "file" = "sodium-fullbright-1.3.0.jar";
+            "hash" = "sha512-RMPQ05dLIczSmgeMi8Wx3s51z/KkWPo64hQOn2naX8Nwu1fu4mMj1rmDBpHdP7oXfvoJCGrEubfQqOJRgRZ/0w==";
+        };
     in {
         "mDJ7odfh" = _mDJ7odfh;
         "dcps5doP" = _dcps5doP;
@@ -38,6 +43,7 @@ let
         "ghCK230t" = _ghCK230t;
         "fyu4LhCv" = _fyu4LhCv;
         "q08IytGV" = _q08IytGV;
+        "NQostL98" = _NQostL98;
         "fabric-1.21.1" = _ghCK230t;
         "fabric-1.21.2" = _mMVj8SDc;
         "fabric-1.21.3" = _mMVj8SDc;
@@ -52,14 +58,14 @@ let
         "fabric-26.1" = _fyu4LhCv;
         "fabric-26.1.1" = _fyu4LhCv;
         "fabric-26.1.2" = _fyu4LhCv;
-        "fabric-26.2" = _fyu4LhCv;
-        "fabric-26.3" = _q08IytGV;
+        "fabric-26.2" = _NQostL98;
+        "fabric-26.3" = _NQostL98;
         "pkg-1.0.0" = _dcps5doP;
         "pkg-1.0.1" = _mMVj8SDc;
         "pkg-1.1.0" = _ghCK230t;
         "pkg-1.2.0" = _fyu4LhCv;
-        "pkg-1.3.0" = _q08IytGV;
-        "default" = _q08IytGV;
+        "pkg-1.3.0" = _NQostL98;
+        "default" = _NQostL98;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sodium-fullbright";

@@ -231,6 +231,16 @@ let
             "file" = "challenge-advancements-1.4-mc1.21-1.21.1.jar";
             "hash" = "sha512-xPHwYWFEkbGnuYVONxCzHqBCPhW6+Ib0UsJHCs0ARmbQ69wjPnCkLEE76N8GA4QUF/3zEmH4KAZ97htC+IbrCw==";
         };
+        _3W0LIeHP = {
+            "id" = "3W0LIeHP";
+            "file" = "Challenge Advancements 1.4 (MC 26.4).zip";
+            "hash" = "sha512-uFQzkBEfeV3stQwsXVrcMbYvhiL2kE1TR4qrL/ZTc3MjN0WQDyqz0ItB1Uo0/4ZY/yfc/feKBGGoEbR8NU598A==";
+        };
+        _jPUSFVEq = {
+            "id" = "jPUSFVEq";
+            "file" = "challenge-advancements-1.4-mc26.4.jar";
+            "hash" = "sha512-96naMqJBjeAg6ds7py3MZf7UX9Xjhb5LJMKP1HHmzhffBpICnWZO+ipGwhPsKP+q71Rzn5cVqFEhQLT8tgZ8og==";
+        };
     in {
         "ByBYxTZ1" = _ByBYxTZ1;
         "XJuTuUuu" = _XJuTuUuu;
@@ -278,6 +288,8 @@ let
         "jwHLjKjb" = _jwHLjKjb;
         "xwFlCHhU" = _xwFlCHhU;
         "9vLpnibM" = _9vLpnibM;
+        "3W0LIeHP" = _3W0LIeHP;
+        "jPUSFVEq" = _jPUSFVEq;
         "datapack-26.1-snapshot-5" = _9kmuV5oR;
         "datapack-26.1-snapshot-6" = _9kmuV5oR;
         "datapack-26.1-snapshot-7" = _9kmuV5oR;
@@ -311,6 +323,7 @@ let
         "datapack-1.21" = _xwFlCHhU;
         "datapack-1.21.1" = _xwFlCHhU;
         "datapack-26.3" = _YSnU9FzT;
+        "datapack-26.4" = _3W0LIeHP;
         "fabric-26.1-snapshot-5" = _WR83OAyD;
         "fabric-26.1-snapshot-6" = _WR83OAyD;
         "fabric-26.1-snapshot-7" = _WR83OAyD;
@@ -344,6 +357,7 @@ let
         "fabric-1.21" = _9vLpnibM;
         "fabric-1.21.1" = _9vLpnibM;
         "fabric-26.3" = _zzBaLVqC;
+        "fabric-26.4" = _jPUSFVEq;
         "forge-26.1-snapshot-5" = _WR83OAyD;
         "forge-26.1-snapshot-6" = _WR83OAyD;
         "forge-26.1-snapshot-7" = _WR83OAyD;
@@ -377,6 +391,7 @@ let
         "forge-1.21" = _9vLpnibM;
         "forge-1.21.1" = _9vLpnibM;
         "forge-26.3" = _zzBaLVqC;
+        "forge-26.4" = _jPUSFVEq;
         "neoforge-26.1-snapshot-5" = _WR83OAyD;
         "neoforge-26.1-snapshot-6" = _WR83OAyD;
         "neoforge-26.1-snapshot-7" = _WR83OAyD;
@@ -410,6 +425,7 @@ let
         "neoforge-1.21" = _9vLpnibM;
         "neoforge-1.21.1" = _9vLpnibM;
         "neoforge-26.3" = _zzBaLVqC;
+        "neoforge-26.4" = _jPUSFVEq;
         "quilt-26.1-snapshot-5" = _WR83OAyD;
         "quilt-26.1-snapshot-6" = _WR83OAyD;
         "quilt-26.1-snapshot-7" = _WR83OAyD;
@@ -443,6 +459,7 @@ let
         "quilt-1.21" = _9vLpnibM;
         "quilt-1.21.1" = _9vLpnibM;
         "quilt-26.3" = _zzBaLVqC;
+        "quilt-26.4" = _jPUSFVEq;
         "pkg-1.0-26.1" = _ByBYxTZ1;
         "pkg-1.1-26.1" = _XJuTuUuu;
         "pkg-1.2-26.1" = _9kmuV5oR;
@@ -489,7 +506,9 @@ let
         "pkg-1.4-mc1.21.2-1.21.3+mod" = _jwHLjKjb;
         "pkg-1.4-mc1.21-1.21.1" = _xwFlCHhU;
         "pkg-1.4-mc1.21-1.21.1+mod" = _9vLpnibM;
-        "default" = _9vLpnibM;
+        "pkg-1.4-mc26.4" = _3W0LIeHP;
+        "pkg-1.4-mc26.4+mod" = _jPUSFVEq;
+        "default" = _jPUSFVEq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "challenge-advancements";

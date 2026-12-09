@@ -106,6 +106,11 @@ let
             "file" = "roads-n-vehicles-0.1.2+26.3.X.jar";
             "hash" = "sha512-Y0OgN680wwzZJ2ZGdq0TPD2NzqG91xg29skninwuwi9tmb4fPb3AI8APSDki/8RXhi3Ye2riQNa7cUvBCJz77g==";
         };
+        _K0HIYbRq = {
+            "id" = "K0HIYbRq";
+            "file" = "roads-n-vehicles-0.1.2+26.4.X.jar";
+            "hash" = "sha512-cxeV7EDplHSN1jpGvnlXpm37CAK72lE4SMTJqBl1ep3vjiDdTV826yO8nvNZgagQhoCIR10hYBw4mOC+zfQZGw==";
+        };
     in {
         "PphTV3tm" = _PphTV3tm;
         "EGl2OpxK" = _EGl2OpxK;
@@ -128,6 +133,7 @@ let
         "ksVBHrbj" = _ksVBHrbj;
         "j67jqsNX" = _j67jqsNX;
         "s1n0ysRq" = _s1n0ysRq;
+        "K0HIYbRq" = _K0HIYbRq;
         "fabric-1.20.1" = _pYIBXKUb;
         "fabric-1.21.1" = _KAYDie8H;
         "fabric-1.21.10" = _1H6zHyk7;
@@ -137,6 +143,7 @@ let
         "fabric-26.1.2" = _ksVBHrbj;
         "fabric-26.2" = _j67jqsNX;
         "fabric-26.3" = _s1n0ysRq;
+        "fabric-26.4" = _K0HIYbRq;
         "forge-1.20.1" = _pYIBXKUb;
         "forge-1.21.1" = _KAYDie8H;
         "forge-26.1" = _ksVBHrbj;
@@ -160,6 +167,7 @@ let
         "quilt-26.1.2" = _ksVBHrbj;
         "quilt-26.2" = _j67jqsNX;
         "quilt-26.3" = _s1n0ysRq;
+        "quilt-26.4" = _K0HIYbRq;
         "pkg-0.0.1" = _PphTV3tm;
         "pkg-0.0.2" = _EGl2OpxK;
         "pkg-0.0.3" = _QBsm1adI;
@@ -181,7 +189,8 @@ let
         "pkg-0.1.2+26.1.X" = _ksVBHrbj;
         "pkg-0.1.2+26.2.X" = _j67jqsNX;
         "pkg-0.1.2+26.3.X" = _s1n0ysRq;
-        "default" = _s1n0ysRq;
+        "pkg-0.1.2+26.4.X" = _K0HIYbRq;
+        "default" = _K0HIYbRq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "roads-n-vehicles";

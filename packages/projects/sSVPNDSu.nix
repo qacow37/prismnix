@@ -131,6 +131,16 @@ let
             "file" = "MC Dungeons Weapons V97.5 MC26.3.zip";
             "hash" = "sha512-wUU6abazj3iuhd/wvTeMw2B5Y+tYgnDyr66Hkz9xg7wMX8Axl3CFzW4eEV+E28VqrHS3mJM6Vo0LtN9B3ut7OA==";
         };
+        _lzEWDWWH = {
+            "id" = "lzEWDWWH";
+            "file" = "MC Dungeons Blocks V104 MC26.4.zip";
+            "hash" = "sha512-apb2xX+glx0oN9OjeNqJuJsLK5ZKmKAgQakS1KQWH0CHTe90dvMhylIxz7uR2OSTUnehfnkzXGFqsmHQablqCA==";
+        };
+        _Nued7Cka = {
+            "id" = "Nued7Cka";
+            "file" = "MC Dungeons Weapons V104 MC26.4.zip";
+            "hash" = "sha512-vqArNv+E6tGWl7InxWVUvuM9wnzQFopxIGzAKDQHZjn6Il3KdteH2TMTHMrtxuPPbOXyRqSARO/1Q0sLd8/cxg==";
+        };
     in {
         "q94QGvYS" = _q94QGvYS;
         "YwqEmDOY" = _YwqEmDOY;
@@ -158,6 +168,8 @@ let
         "BL5xYxqQ" = _BL5xYxqQ;
         "u6fo2yHa" = _u6fo2yHa;
         "I8ohJKHU" = _I8ohJKHU;
+        "lzEWDWWH" = _lzEWDWWH;
+        "Nued7Cka" = _Nued7Cka;
         "minecraft-1.19.4" = _q94QGvYS;
         "minecraft-1.20" = _hTMs4ovb;
         "minecraft-1.20.1" = _hTMs4ovb;
@@ -178,11 +190,12 @@ let
         "minecraft-1.21.9" = _6IncgG1Q;
         "minecraft-1.21.10" = _6IncgG1Q;
         "minecraft-1.21.11" = _6IncgG1Q;
-        "minecraft-26.1" = _I8ohJKHU;
-        "minecraft-26.1.1" = _I8ohJKHU;
-        "minecraft-26.1.2" = _I8ohJKHU;
-        "minecraft-26.2" = _I8ohJKHU;
-        "minecraft-26.3" = _I8ohJKHU;
+        "minecraft-26.1" = _Nued7Cka;
+        "minecraft-26.1.1" = _Nued7Cka;
+        "minecraft-26.1.2" = _Nued7Cka;
+        "minecraft-26.2" = _Nued7Cka;
+        "minecraft-26.3" = _Nued7Cka;
+        "minecraft-26.4" = _Nued7Cka;
         "pkg-V13" = _q94QGvYS;
         "pkg-V15" = _YwqEmDOY;
         "pkg-18" = _JXRcCopJ;
@@ -209,7 +222,9 @@ let
         "pkg-MCD-Weapons-97.3" = _BL5xYxqQ;
         "pkg-MCD-Weapons-97.4" = _u6fo2yHa;
         "pkg-MCD-Weapons-97.5" = _I8ohJKHU;
-        "default" = _I8ohJKHU;
+        "pkg-MCD-Blocks-104" = _lzEWDWWH;
+        "pkg-MCD-Weapons-104" = _Nued7Cka;
+        "default" = _Nued7Cka;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecraft-dungeons-textures";

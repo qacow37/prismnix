@@ -66,6 +66,11 @@ let
             "file" = "SignalLoss-1.3.0+26.3.jar";
             "hash" = "sha512-wb9qd8C9VAc+a5jWcig6MwPLRUXVz5yr0QzQL3D+tm6J74H65s6oN4WKLR7y9uikXPy1jhosR08FTALrfIB2Zg==";
         };
+        _sf3BuBJt = {
+            "id" = "sf3BuBJt";
+            "file" = "SignalLoss-1.3.0+26.4.jar";
+            "hash" = "sha512-BKOt6HZL3p1V05bzhAqEfln6MMRWzhV+/I3ShkVJ2whudyknbfCFN4+AUgyZnx1BIh8jgXBlo5rhorvhG0X0RQ==";
+        };
     in {
         "3vcxQ70F" = _3vcxQ70F;
         "IsEMAa2B" = _IsEMAa2B;
@@ -80,6 +85,7 @@ let
         "uY09Oeuw" = _uY09Oeuw;
         "mbB1pYMP" = _mbB1pYMP;
         "MtwCbpmq" = _MtwCbpmq;
+        "sf3BuBJt" = _sf3BuBJt;
         "fabric-1.21.1" = _3vcxQ70F;
         "fabric-1.21.2" = _IsEMAa2B;
         "fabric-1.21.3" = _IsEMAa2B;
@@ -96,6 +102,7 @@ let
         "fabric-26.1.2" = _7Rqea6uI;
         "fabric-26.2" = _uY09Oeuw;
         "fabric-26.3" = _MtwCbpmq;
+        "fabric-26.4" = _sf3BuBJt;
         "pkg-1.0.0+1.21.1" = _3vcxQ70F;
         "pkg-1.0.0+1.21.3" = _IsEMAa2B;
         "pkg-1.0.0+1.21.4" = _yPtkoUq3;
@@ -109,7 +116,8 @@ let
         "pkg-1.2.1+26.2" = _uY09Oeuw;
         "pkg-1.2.1+26.3" = _mbB1pYMP;
         "pkg-1.3.0+26.3" = _MtwCbpmq;
-        "default" = _MtwCbpmq;
+        "pkg-1.3.0+26.4" = _sf3BuBJt;
+        "default" = _sf3BuBJt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "signalloss";

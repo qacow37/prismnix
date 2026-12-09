@@ -1,0 +1,74 @@
+{lib, callPackage, ...}:
+let
+    versions = (let
+        _jYRMjFrf = {
+            "id" = "jYRMjFrf";
+            "file" = "endermans-null-1.1.jar";
+            "hash" = "sha512-IH8Qv+uhezj0yW3V0BeuAuzIgZKzflF1dhA48JZ+bXnDSKVpAIFbTpvxVkXiEFAwhTpcJUXX4bRBTd+wnnbzaA==";
+        };
+        _ZNTvvtUA = {
+            "id" = "ZNTvvtUA";
+            "file" = "endermans-null-1.2.jar";
+            "hash" = "sha512-GIgXBV+mqk3G8Z+nj/TWxaK/eLNVcTbKh8X+s4WFcppBqASby0BarjnQBCCVdk6euEiO7qdQqOkaxQWFhGFZbQ==";
+        };
+        _TBHSnVXK = {
+            "id" = "TBHSnVXK";
+            "file" = "endermans-null-1.3.jar";
+            "hash" = "sha512-CsZ2rFkXCXi+oSuL69J7kq2AckkMovvTcEjuAmuhpD/JqCoPHO8SybMLiCur+O16g8xlEPWpTQFcW7m+Vwz0Kw==";
+        };
+        _8h6UiFKQ = {
+            "id" = "8h6UiFKQ";
+            "file" = "endermans-null-1.4.jar";
+            "hash" = "sha512-32ReVG3Y5kb/8bHeScb1G3T976xBJ00SZK0CYywJjk1QGpJpcTdtZlJXHJb78U0OWjNPmN35pOBGuXYnq52RPw==";
+        };
+        _EDHoo7Z1 = {
+            "id" = "EDHoo7Z1";
+            "file" = "endermans-null-1.4.jar";
+            "hash" = "sha512-Fqh8YR1FtrKdf2ulU17mTyXHIvQqgJ5KOWa2dAsFIjRXo6fQkGizmfhfXD4tDTPc/94ckj/joaOE7U9ZBLmqbQ==";
+        };
+        _wNUgXnGD = {
+            "id" = "wNUgXnGD";
+            "file" = "endermans-null-1.5.jar";
+            "hash" = "sha512-wZjG+qHrliEoGDem4fB1qRiR8u2gdJwfNDPN+DPlVfYtcVS4XyjaKzR25gvmXs38Koz36N/xHeZNGwn/Omqy5w==";
+        };
+        _7RWfPt13 = {
+            "id" = "7RWfPt13";
+            "file" = "endermans-null-1.5.jar";
+            "hash" = "sha512-p38ab56p+uGXdvTqj5oVnRqYUgQznEI0jEzJo/Us5+yu6WQ/LiT/RwbvxhfHu8TVXVOjNqjCygBE+/5M7n7eBA==";
+        };
+    in {
+        "jYRMjFrf" = _jYRMjFrf;
+        "ZNTvvtUA" = _ZNTvvtUA;
+        "TBHSnVXK" = _TBHSnVXK;
+        "8h6UiFKQ" = _8h6UiFKQ;
+        "EDHoo7Z1" = _EDHoo7Z1;
+        "wNUgXnGD" = _wNUgXnGD;
+        "7RWfPt13" = _7RWfPt13;
+        "fabric-26.3" = _wNUgXnGD;
+        "fabric-1.21.11" = _7RWfPt13;
+        "pkg-1.1" = _jYRMjFrf;
+        "pkg-1.2" = _ZNTvvtUA;
+        "pkg-1.3" = _TBHSnVXK;
+        "pkg-1.4" = _8h6UiFKQ;
+        "pkg-1.4-1.21.11" = _EDHoo7Z1;
+        "pkg-1.5" = _wNUgXnGD;
+        "pkg-1.5-1.21.11" = _7RWfPt13;
+        "default" = _7RWfPt13;
+    });
+    fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
+        name = "endermans-null";
+        id = "PSuhz3x6";
+        type = "mod";
+        versions = versions;
+        meta = {
+            license = lib.getLicenseFromSpdxIdOr "LicenseRef-All-Rights-Reserved" {
+                free = false;
+                deprecated = false;
+                redistributable = false;
+                fullName = "LicenseRef-All-Rights-Reserved";
+                shortName = "LicenseRef-All-Rights-Reserved";
+                url = "https://github.com/ender-man21/endermans-null/blob/main/LICENSE";
+            };
+        };
+    };
+in callPackage fn {}

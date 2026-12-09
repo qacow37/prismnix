@@ -821,6 +821,11 @@ let
             "file" = "SnowRealMagic-mc26.3-Fabric-26.3.4.jar";
             "hash" = "sha512-Tn3MXZStO9ve4oSUxwKvroy7DpJWmJ4kHXX/9Co/FxjsEf/XMdJryGg43YZ+iPoK0TQawAuL4OydYvYXqH2YRw==";
         };
+        _nlT7Hx6Q = {
+            "id" = "nlT7Hx6Q";
+            "file" = "SnowRealMagic-mc26.4-Fabric-26.4.0.jar";
+            "hash" = "sha512-OkdRdRyxWTpGZKTioEbynmgPlfimW8pS63ZPHke5Cj4aEMCd7A+Qhz0HG9S3MZK5ojWDRULjo5wbjhFjJwH3oQ==";
+        };
     in {
         "KzkdNEMw" = _KzkdNEMw;
         "aJn7pG9w" = _aJn7pG9w;
@@ -986,6 +991,7 @@ let
         "6orjasjc" = _6orjasjc;
         "4ND7kbxi" = _4ND7kbxi;
         "CAIN1bWI" = _CAIN1bWI;
+        "nlT7Hx6Q" = _nlT7Hx6Q;
         "fabric-1.19.3" = _Dcj8Il7B;
         "fabric-1.19.2" = _Fo8Vytsg;
         "fabric-1.19.4" = _jIPF2Beb;
@@ -998,6 +1004,7 @@ let
         "fabric-26.1.2" = _zKQcC6py;
         "fabric-26.3" = _CAIN1bWI;
         "fabric-26.2" = _CYSLnLV3;
+        "fabric-26.4" = _nlT7Hx6Q;
         "forge-1.19.2" = _BywGg9xj;
         "forge-1.19.3" = _kmFFv7Z5;
         "forge-1.19.4" = _bG3rDyk1;
@@ -1018,6 +1025,7 @@ let
         "quilt-26.1.2" = _zKQcC6py;
         "quilt-26.3" = _CAIN1bWI;
         "quilt-26.2" = _CYSLnLV3;
+        "quilt-26.4" = _nlT7Hx6Q;
         "pkg-6.0.0" = _KzkdNEMw;
         "pkg-6.0.1" = _aJn7pG9w;
         "pkg-6.1.0" = _f7ahWTrW;
@@ -1156,7 +1164,8 @@ let
         "pkg-26.3.2+fabric" = _6orjasjc;
         "pkg-26.3.3+fabric" = _4ND7kbxi;
         "pkg-26.3.4+fabric" = _CAIN1bWI;
-        "default" = _CAIN1bWI;
+        "pkg-26.4.0+fabric" = _nlT7Hx6Q;
+        "default" = _nlT7Hx6Q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snow-real-magic";

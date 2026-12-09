@@ -176,6 +176,16 @@ let
             "file" = "MultiBuilderTool-1.20.1-1.0.32.jar";
             "hash" = "sha512-mr9jInlqn/AU5B4BfyAnnzrjwpm0TX83/bxzFbOVC7sLw9/aYUM0iKtHI0NAmq0K1bBJiOIjrYKa/1zxgkeQZA==";
         };
+        _cWNHPJnj = {
+            "id" = "cWNHPJnj";
+            "file" = "MultiBuilderTool-1.20.1-1.0.33.jar";
+            "hash" = "sha512-xJNRiOi70rxQ1ybxL2Q58DBqmBjneSwmshlDzeo3enWqT2KHofB6q0gvbx9V4/17nCsOFPjeHJDFkz9ujw6wAw==";
+        };
+        _b2jJQEL7 = {
+            "id" = "b2jJQEL7";
+            "file" = "MultiBuilderTool-1.20.1-1.0.34.jar";
+            "hash" = "sha512-B9N1SQQAJKXc89lcR8VToNPAZ9r9hIePoUJVAE1pAUeWHPjak2mRlUDhQ/gEPEjoULT0hE5h5Swu4SAaADidpA==";
+        };
     in {
         "jDD3sBQT" = _jDD3sBQT;
         "i89PKbLr" = _i89PKbLr;
@@ -212,8 +222,10 @@ let
         "n9hTzuzv" = _n9hTzuzv;
         "Pn6UOSw2" = _Pn6UOSw2;
         "AScDU7kG" = _AScDU7kG;
+        "cWNHPJnj" = _cWNHPJnj;
+        "b2jJQEL7" = _b2jJQEL7;
         "forge-1.12.2" = _i89PKbLr;
-        "forge-1.20.1" = _AScDU7kG;
+        "forge-1.20.1" = _b2jJQEL7;
         "neoforge-1.20.1" = _n9hTzuzv;
         "neoforge-1.21.1" = _5vF7os8a;
         "neoforge-1.21" = _IoN0WykF;
@@ -252,7 +264,9 @@ let
         "pkg-1.0.31" = _n9hTzuzv;
         "pkg-1.3.1" = _Pn6UOSw2;
         "pkg-1.0.32" = _AScDU7kG;
-        "default" = _AScDU7kG;
+        "pkg-1.0.33" = _cWNHPJnj;
+        "pkg-1.0.34" = _b2jJQEL7;
+        "default" = _b2jJQEL7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "multi-builder-tool";

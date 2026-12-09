@@ -491,6 +491,11 @@ let
             "file" = "hudder-11.0.0.jar";
             "hash" = "sha512-Fv9acqiXloyYQwRu73jvkC7CWEwQ6ntfLn9RaGQd+2l8+kTl5yc1fFG+eX5pwO3LGE+cmjm1IS6OTkDfrzZiSQ==";
         };
+        _VtpCcWHd = {
+            "id" = "VtpCcWHd";
+            "file" = "hudder-11.0.0.jar";
+            "hash" = "sha512-4s0vWUOZToqq8slRDZb371trty6U8PNSPsf1az6b0b/+sbzTaGjyvS/nKHwRH4uvikpnRjwJM7sfQM9yZfuisA==";
+        };
     in {
         "ssaVpN2U" = _ssaVpN2U;
         "osPvsIob" = _osPvsIob;
@@ -590,6 +595,7 @@ let
         "yHNMlafE" = _yHNMlafE;
         "gcnjIfCi" = _gcnjIfCi;
         "yypa0opZ" = _yypa0opZ;
+        "VtpCcWHd" = _VtpCcWHd;
         "fabric-1.20.4" = _H7EBJ0r4;
         "fabric-1.20.1" = _nojzEyvu;
         "fabric-1.20.5" = _RkNaKz7Q;
@@ -634,6 +640,7 @@ let
         "fabric-26.4-snapshot-2" = _yHNMlafE;
         "fabric-26.4-snapshot-7" = _gcnjIfCi;
         "fabric-26.4-snapshot-8" = _yypa0opZ;
+        "fabric-26.4" = _VtpCcWHd;
         "pkg-1.0.1" = _ssaVpN2U;
         "pkg-1.0.2" = _osPvsIob;
         "pkg-2.0.0" = _lDV6RdLG;
@@ -730,7 +737,8 @@ let
         "pkg-11.0.0-26.4-snapshot-1" = _yHNMlafE;
         "pkg-11.1.0-26.4-snapshot-7" = _gcnjIfCi;
         "pkg-11.0.0-26.4-snapshot-8" = _yypa0opZ;
-        "default" = _yypa0opZ;
+        "pkg-11.0.0-26.4" = _VtpCcWHd;
+        "default" = _VtpCcWHd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hudder";

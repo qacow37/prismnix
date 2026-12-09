@@ -111,6 +111,21 @@ let
             "file" = "betterglass-1.1.1+mc26.3.jar";
             "hash" = "sha512-Zx2cieaqZjggzNHFG5kb14mR4oUmQSbjGmOTsXstX5IKVadOxDHzvnpJI5Q75IcLCHj4zm/4gHf68+GqNPX/Ug==";
         };
+        _AKBoGmhR = {
+            "id" = "AKBoGmhR";
+            "file" = "betterglass-1.1.1+mc26.4-snapshot-1.jar";
+            "hash" = "sha512-aWjLbMt1QOkKIo8zJpZAkdiZPJUn6tF5qPlMmO6uC3t+xUcXKEfDPff/22ZdQQfOMiFDKVonEZr04CKexs71GA==";
+        };
+        _VMqz88ak = {
+            "id" = "VMqz88ak";
+            "file" = "betterglass-1.1.1+mc26.4-pre-2.jar";
+            "hash" = "sha512-dRxui0VYW22yXiFZwMc/MLeZgyuOh6cfgR+GGqimOyUN+HL48S8i1RGzU26FfEuMPwI6suTxi9E0oxWK2lTuRA==";
+        };
+        _ACsKtgbL = {
+            "id" = "ACsKtgbL";
+            "file" = "betterglass-1.1.1+mc26.4.jar";
+            "hash" = "sha512-5d8ZQ9QuaubSaoZDmQ1LgUNGIczAz1aO4F5MLW9KLedZow/sLMdnqzzfOJVdVgH/EBe81cpiZoNUNFxrtR30jQ==";
+        };
     in {
         "wuKLWpvL" = _wuKLWpvL;
         "N6gkVj4y" = _N6gkVj4y;
@@ -134,6 +149,9 @@ let
         "EEyXVdmi" = _EEyXVdmi;
         "ZtyUFq1i" = _ZtyUFq1i;
         "fNHDWoFu" = _fNHDWoFu;
+        "AKBoGmhR" = _AKBoGmhR;
+        "VMqz88ak" = _VMqz88ak;
+        "ACsKtgbL" = _ACsKtgbL;
         "fabric-26.1" = _dUG6me22;
         "fabric-26.1.1" = _dUG6me22;
         "fabric-26.1.2" = _dUG6me22;
@@ -142,6 +160,9 @@ let
         "fabric-26.2" = _EEyXVdmi;
         "fabric-26.3-rc-2" = _ZtyUFq1i;
         "fabric-26.3" = _fNHDWoFu;
+        "fabric-26.4-snapshot-1" = _AKBoGmhR;
+        "fabric-26.4-pre-2" = _VMqz88ak;
+        "fabric-26.4" = _ACsKtgbL;
         "pkg-v1.0.0-beta.6+mc26.1.x" = _wuKLWpvL;
         "pkg-v1.0.0-beta.7+mc26.1.x" = _N6gkVj4y;
         "pkg-v1.0.0-pre.1+mc26.1.x" = _5W2gdAIW;
@@ -164,7 +185,10 @@ let
         "pkg-v1.1.1+mc26.2" = _EEyXVdmi;
         "pkg-v1.1.1+mc26.3-rc-2" = _ZtyUFq1i;
         "pkg-v1.1.1+mc26.3" = _fNHDWoFu;
-        "default" = _fNHDWoFu;
+        "pkg-v1.1.1+mc26.4-snapshot-1" = _AKBoGmhR;
+        "pkg-v1.1.1+mc26.4-pre-2" = _VMqz88ak;
+        "pkg-v1.1.1+mc26.4" = _ACsKtgbL;
+        "default" = _ACsKtgbL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "petbyte-better-glass";

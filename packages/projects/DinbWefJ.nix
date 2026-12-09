@@ -156,6 +156,26 @@ let
             "file" = "vanilladaytimecounter-1.4.7+26.4-snapshot-7.jar";
             "hash" = "sha512-0a27Vkh/PECmaZLNM3ynJOHYWFOvB0QyPur1/hshyNXN9cE2MxF3CEpaogWOQMDC/bva+q+TSWI4xDoKIpNngg==";
         };
+        _GkjfogpO = {
+            "id" = "GkjfogpO";
+            "file" = "vanilladaytimecounter-1.4.8+26.1.jar";
+            "hash" = "sha512-m0xVhuWIDzvlgkyCapAB95lPVlozmqrHg2kjeOflGWP9uVzadsIg+5/cD+0GSj68rumrcR1dSL/tejzTuguY7w==";
+        };
+        _1R5oaQ7D = {
+            "id" = "1R5oaQ7D";
+            "file" = "vanilladaytimecounter-1.4.8+26.2.jar";
+            "hash" = "sha512-lS5FEgya0lR1WJoXIMRNjOLGQjpfa8L15mOBOgSD7PTvnIMSYbe0s+2Xg0BqTaEcPSj/ZW9O6g3RM9V9vhxdDQ==";
+        };
+        _vC3AWb70 = {
+            "id" = "vC3AWb70";
+            "file" = "vanilladaytimecounter-1.4.8+26.3.jar";
+            "hash" = "sha512-9jb/Tulk6OPc2wRxVQSqu7C8eTlfxqQugIsm2KZNDpaX+hySq21JRYHmWR8UzQ/7t3EFU6K6XfyW2maZlXbLkg==";
+        };
+        _7C5vdUK4 = {
+            "id" = "7C5vdUK4";
+            "file" = "vanilladaytimecounter-1.4.8+26.4.jar";
+            "hash" = "sha512-k/Uf2+f5ioAGuAb0+ZIksviHVConA6YWtm6hnFNHolBBVcctFB2yJISCA7Zh9md35FCcFgmk3t3DzygJUhTDlg==";
+        };
     in {
         "QSlKUpWX" = _QSlKUpWX;
         "h4MLLBjc" = _h4MLLBjc;
@@ -188,16 +208,21 @@ let
         "1FNrjlQO" = _1FNrjlQO;
         "LMQMfuYd" = _LMQMfuYd;
         "o80nQiew" = _o80nQiew;
+        "GkjfogpO" = _GkjfogpO;
+        "1R5oaQ7D" = _1R5oaQ7D;
+        "vC3AWb70" = _vC3AWb70;
+        "7C5vdUK4" = _7C5vdUK4;
         "fabric-26.1" = _pFMdadPP;
         "fabric-26.1.1" = _pFMdadPP;
-        "fabric-26.1.2" = _UtTlZO85;
-        "fabric-26.2" = _1FNrjlQO;
+        "fabric-26.1.2" = _GkjfogpO;
+        "fabric-26.2" = _1R5oaQ7D;
         "fabric-26.3-pre-1" = _MFq2LRL7;
         "fabric-26.3-pre-2" = _MFq2LRL7;
         "fabric-26.3-pre-3" = _MFq2LRL7;
-        "fabric-26.3" = _LMQMfuYd;
+        "fabric-26.3" = _vC3AWb70;
         "fabric-26.4-snapshot-1" = _D8d2gfxd;
         "fabric-26.4-snapshot-7" = _o80nQiew;
+        "fabric-26.4" = _7C5vdUK4;
         "pkg-1.3.5+26.1.2" = _QSlKUpWX;
         "pkg-1.3.6+26.2" = _h4MLLBjc;
         "pkg-1.3.7+26.2" = _VxRePyV1;
@@ -229,7 +254,11 @@ let
         "pkg-1.4.7+26.2" = _1FNrjlQO;
         "pkg-1.4.7+26.3" = _LMQMfuYd;
         "pkg-1.4.7+26.4-snapshop-7" = _o80nQiew;
-        "default" = _o80nQiew;
+        "pkg-1.4.8+26.1" = _GkjfogpO;
+        "pkg-1.4.8+26.2" = _1R5oaQ7D;
+        "pkg-1.4.8+26.3" = _vC3AWb70;
+        "pkg-1.4.8+26.4" = _7C5vdUK4;
+        "default" = _7C5vdUK4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-daytime-counter";

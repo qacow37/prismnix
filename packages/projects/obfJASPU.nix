@@ -671,6 +671,11 @@ let
             "file" = "polycrosshair-2.0.12+26.3.jar";
             "hash" = "sha512-7254E6cxExpRwBifroltLZTay5qRqM59RA+i3I9agTRZwtH1JXerxcvqAjjjcuIaW1bYq6hEZ50HhtfuXWkoww==";
         };
+        _IwOLaHro = {
+            "id" = "IwOLaHro";
+            "file" = "polycrosshair-2.0.13+26.4.jar";
+            "hash" = "sha512-dpSkvbqEL8BRJevdMcO1cjb+rA3pZHqKD5ednsEZ8R5cZPBSAUnbz6C3MxY87fLQ6nAeeOUE1bjdj/5YdW8MaQ==";
+        };
     in {
         "yNxr8rf8" = _yNxr8rf8;
         "eKTAGQb5" = _eKTAGQb5;
@@ -806,6 +811,7 @@ let
         "mbDGBdpS" = _mbDGBdpS;
         "dH2yRH2K" = _dH2yRH2K;
         "KeGPMqOl" = _KeGPMqOl;
+        "IwOLaHro" = _IwOLaHro;
         "forge-1.8.9" = _RzbXCuUy;
         "ornithe-1.8.9" = _RwaMCxiT;
         "fabric-1.21" = _HeQRd8Ou;
@@ -820,6 +826,7 @@ let
         "fabric-26.1.2" = _mbDGBdpS;
         "fabric-26.2" = _dH2yRH2K;
         "fabric-26.3" = _KeGPMqOl;
+        "fabric-26.4" = _IwOLaHro;
         "pkg-v1.0.0" = _yNxr8rf8;
         "pkg-v1.0.1" = _eKTAGQb5;
         "pkg-v1.0.2" = _6tbFAXox;
@@ -837,7 +844,8 @@ let
         "pkg-v2.0.10" = _CjMzJqS5;
         "pkg-v2.0.11" = _juQnEpMb;
         "pkg-v2.0.12" = _KeGPMqOl;
-        "default" = _KeGPMqOl;
+        "pkg-v2.0.13" = _IwOLaHro;
+        "default" = _IwOLaHro;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crosshair";

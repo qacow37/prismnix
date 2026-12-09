@@ -121,6 +121,11 @@ let
             "file" = "createbetterfps-1.21.1-1.1.5.jar";
             "hash" = "sha512-2Y3ux57vuODI3dp974pG9MZkAqIT2lJC+P8Cn0O4ROaJFPoxrzyK7WRtEx7pv6w6YwMt85mx92zJm1wxLzLfJA==";
         };
+        _Ky9tEdcm = {
+            "id" = "Ky9tEdcm";
+            "file" = "createbetterfps-1.21.1-1.1.6.jar";
+            "hash" = "sha512-U4Vl9pGSr0B8z2N5LExq2rr+riLdYfqhUJDoNViBIvsc1zXi2B+0Dh0GSP9NIriHF9cBSAtybBL6qYOSAmTcnw==";
+        };
     in {
         "68rCE70q" = _68rCE70q;
         "OAuxpuTl" = _OAuxpuTl;
@@ -146,7 +151,8 @@ let
         "X0Qa2Pkj" = _X0Qa2Pkj;
         "QWqEdWHy" = _QWqEdWHy;
         "dxmPYimo" = _dxmPYimo;
-        "neoforge-1.21.1" = _dxmPYimo;
+        "Ky9tEdcm" = _Ky9tEdcm;
+        "neoforge-1.21.1" = _Ky9tEdcm;
         "forge-1.20.1" = _75GMC9GD;
         "fabric-1.20.1" = _X0Qa2Pkj;
         "pkg-1.0.0" = _UaYq5a7I;
@@ -158,7 +164,8 @@ let
         "pkg-1.1.3" = _fXfWOQ16;
         "pkg-1.1.4" = _QWqEdWHy;
         "pkg-1.1.5" = _dxmPYimo;
-        "default" = _dxmPYimo;
+        "pkg-1.1.6" = _Ky9tEdcm;
+        "default" = _Ky9tEdcm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "createbetterfps";

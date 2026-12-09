@@ -101,6 +101,11 @@ let
             "file" = "BedrockCoordinates-mc26.3-1.8.0.jar";
             "hash" = "sha512-SqTa/SNZZKzhCOln8sWUzVNLivGkAVELdm/wNamsgWul6Sjdx2VYp0ZWXqS6klUX7uDgdqO4UM0s6E7sJ7/95A==";
         };
+        _3kNfDquL = {
+            "id" = "3kNfDquL";
+            "file" = "BedrockCoordinates-mc26.4-1.9.0.jar";
+            "hash" = "sha512-SJDCFKvq17vVWQo0vz2imeIQzhZqjTHkS7B9Rq6kkB2EbL4O/ZgTu+naMINFhY25E1NB/BlFUeUqaC1RnlNqJg==";
+        };
     in {
         "PFGI4FhD" = _PFGI4FhD;
         "KylMOjuE" = _KylMOjuE;
@@ -122,6 +127,7 @@ let
         "WK9lWYU6" = _WK9lWYU6;
         "E2U8i61T" = _E2U8i61T;
         "JkBkWwnz" = _JkBkWwnz;
+        "3kNfDquL" = _3kNfDquL;
         "fabric-1.21.1" = _PFGI4FhD;
         "fabric-1.21.2" = _KylMOjuE;
         "fabric-1.21.3" = _RINpsdXP;
@@ -138,6 +144,7 @@ let
         "fabric-26.1.2" = _WK9lWYU6;
         "fabric-26.2" = _E2U8i61T;
         "fabric-26.3" = _JkBkWwnz;
+        "fabric-26.4" = _3kNfDquL;
         "pkg-1.0.0" = _PFGI4FhD;
         "pkg-1.1.0" = _KylMOjuE;
         "pkg-1.2.0" = _RINpsdXP;
@@ -158,7 +165,8 @@ let
         "pkg-1.7.2" = _WK9lWYU6;
         "pkg-1.7.3" = _E2U8i61T;
         "pkg-1.8.0" = _JkBkWwnz;
-        "default" = _JkBkWwnz;
+        "pkg-1.9.0" = _3kNfDquL;
+        "default" = _3kNfDquL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bedrock-coordinates";

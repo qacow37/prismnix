@@ -166,6 +166,16 @@ let
             "file" = "highly_customizable_damage_numbers-neoforge-26.3-1.2.01.jar";
             "hash" = "sha512-YcTf3zyg7rUyLLSOOQIQVhuvgTInG1eO/PEZuNP9XyIlCDtaCnCbEIPkg2iDAvuhIJoCNFrXtYU9R5zEaR9d4Q==";
         };
+        _btbovpTm = {
+            "id" = "btbovpTm";
+            "file" = "highly_customizable_damage_numbers-fabric-26.3-1.2.1.jar";
+            "hash" = "sha512-1Ayd/pQFMOW/4APhgXrK278ShlDbY0pUzAPFwZp01AS/WhC/0/selLuDNvgqsDimYrlzBULO5ybXOyWc51cqZw==";
+        };
+        _XtGzNM70 = {
+            "id" = "XtGzNM70";
+            "file" = "highly_customizable_damage_numbers-neoforge-26.3-1.2.1.jar";
+            "hash" = "sha512-sJ9Dq+XzmUpnIOW0oXtssVzhJdYD0zLs19b50lifS8Mk87S32Mz4q7ptsmIe2NY6/pcEmGDqpKFDZ60OWBLwNg==";
+        };
     in {
         "8PILrdAp" = _8PILrdAp;
         "nLbvIsaS" = _nLbvIsaS;
@@ -200,6 +210,8 @@ let
         "JpAHWAQx" = _JpAHWAQx;
         "wTnzq2Me" = _wTnzq2Me;
         "vBA31p6q" = _vBA31p6q;
+        "btbovpTm" = _btbovpTm;
+        "XtGzNM70" = _XtGzNM70;
         "fabric-1.21" = _l8pkbdLI;
         "fabric-1.21.1" = _l8pkbdLI;
         "fabric-1.21.2" = _JsScXgeP;
@@ -218,7 +230,7 @@ let
         "fabric-1.20" = _V1ka5QKr;
         "fabric-1.20.1" = _V1ka5QKr;
         "fabric-26.2" = _Blx7EG1B;
-        "fabric-26.3" = _wTnzq2Me;
+        "fabric-26.3" = _btbovpTm;
         "forge-1.21" = _RT2IdwQO;
         "forge-1.21.1" = _RT2IdwQO;
         "forge-1.21.4" = _aepZ6L0Y;
@@ -247,7 +259,7 @@ let
         "neoforge-26.1.1" = _fk3yUlq0;
         "neoforge-26.1.2" = _fk3yUlq0;
         "neoforge-26.2" = _JpAHWAQx;
-        "neoforge-26.3" = _vBA31p6q;
+        "neoforge-26.3" = _XtGzNM70;
         "pkg-v1.1.3+mc1.21" = _IhOgSVVU;
         "pkg-v1.1.3+mc1.21.2" = _Q1oTqfae;
         "pkg-v1.1.3+mc1.21.4" = _GltInibz;
@@ -263,7 +275,8 @@ let
         "pkg-v1.2.0+mc26.2" = _tivdfEyu;
         "pkg-v1.2.01+mc26.2" = _JpAHWAQx;
         "pkg-v1.2.01+mc26.3" = _vBA31p6q;
-        "default" = _vBA31p6q;
+        "pkg-v1.2.1+mc26.3" = _XtGzNM70;
+        "default" = _XtGzNM70;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hicudan";

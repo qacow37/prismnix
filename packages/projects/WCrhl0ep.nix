@@ -136,6 +136,11 @@ let
             "file" = "windchimes-1.11.0-26.3.jar";
             "hash" = "sha512-phjO5L1cMm5x4jhwKTdsB5HA3Q56ZyoQw6/Q/Gw02l65B1AFRbV/qciIAHADBmr5y7O0gX8Xia0M4jSKXKrWZA==";
         };
+        _X47mOUXG = {
+            "id" = "X47mOUXG";
+            "file" = "windchimes-1.12.0-26.4.jar";
+            "hash" = "sha512-l3M9d6SE8KE/NmBuF2Onofvo0fz+abJNMGHpgBo4AMvcl4Fwqs9PscRdMkUPShr83tgAMF+E872fbYB/SyVR3w==";
+        };
     in {
         "kmrlSsiX" = _kmrlSsiX;
         "6h8OH37x" = _6h8OH37x;
@@ -164,6 +169,7 @@ let
         "yuWsosnx" = _yuWsosnx;
         "jchkoQKX" = _jchkoQKX;
         "tZFQMiMH" = _tZFQMiMH;
+        "X47mOUXG" = _X47mOUXG;
         "fabric-1.21" = _kmrlSsiX;
         "fabric-1.21.1" = _SAdxq5pE;
         "fabric-1.21.4" = _EwQoqFVV;
@@ -179,6 +185,7 @@ let
         "fabric-26.1.2" = _yuWsosnx;
         "fabric-26.2" = _jchkoQKX;
         "fabric-26.3" = _tZFQMiMH;
+        "fabric-26.4" = _X47mOUXG;
         "pkg-1.3.0-1.21" = _kmrlSsiX;
         "pkg-1.4.0-1.21.4" = _6h8OH37x;
         "pkg-1.4.1-1.21.4" = _c4HCyC9a;
@@ -206,7 +213,8 @@ let
         "pkg-1.9.0-26.1" = _yuWsosnx;
         "pkg-1.10.1-26.2" = _jchkoQKX;
         "pkg-1.11.0-26.3" = _tZFQMiMH;
-        "default" = _tZFQMiMH;
+        "pkg-1.12.0-26.4" = _X47mOUXG;
+        "default" = _X47mOUXG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "windchime-unofficial-continued";

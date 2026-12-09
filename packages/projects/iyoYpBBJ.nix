@@ -141,6 +141,11 @@ let
             "file" = "NeoFullbright-1.18.1.zip";
             "hash" = "sha512-SA5F5W/aUIuAcv/cAopZHPTnhPJTrvH/Z/vZumLK12FA1mAat6960O0/PsbFJl5Db+NY9uP7zyhAbyZ0W8rcOQ==";
         };
+        _sBdQTkk1 = {
+            "id" = "sBdQTkk1";
+            "file" = "Fullbright 1.20.2 - 26.4.zip";
+            "hash" = "sha512-j7I3/2WuxieB9jq9PsCYgxZrDDAXPVssIihHwefOOINOmwACeTLUxuUsvjRjoz2aKh7EibdGP+uaAiPIRaba+Q==";
+        };
     in {
         "ExJKQvaH" = _ExJKQvaH;
         "EQslRBfz" = _EQslRBfz;
@@ -170,16 +175,17 @@ let
         "2bPsivWu" = _2bPsivWu;
         "Q5PW0TNW" = _Q5PW0TNW;
         "F5HF47ti" = _F5HF47ti;
-        "minecraft-1.21.3" = _Q5PW0TNW;
-        "minecraft-1.21.4" = _Q5PW0TNW;
-        "minecraft-1.21.5" = _Q5PW0TNW;
-        "minecraft-1.21.6" = _Q5PW0TNW;
-        "minecraft-1.21.7" = _Q5PW0TNW;
-        "minecraft-1.21.8" = _Q5PW0TNW;
-        "minecraft-1.21" = _Q5PW0TNW;
-        "minecraft-1.21.1" = _Q5PW0TNW;
-        "minecraft-1.21.2" = _Q5PW0TNW;
-        "minecraft-1.21.9" = _Q5PW0TNW;
+        "sBdQTkk1" = _sBdQTkk1;
+        "minecraft-1.21.3" = _sBdQTkk1;
+        "minecraft-1.21.4" = _sBdQTkk1;
+        "minecraft-1.21.5" = _sBdQTkk1;
+        "minecraft-1.21.6" = _sBdQTkk1;
+        "minecraft-1.21.7" = _sBdQTkk1;
+        "minecraft-1.21.8" = _sBdQTkk1;
+        "minecraft-1.21" = _sBdQTkk1;
+        "minecraft-1.21.1" = _sBdQTkk1;
+        "minecraft-1.21.2" = _sBdQTkk1;
+        "minecraft-1.21.9" = _sBdQTkk1;
         "minecraft-1.17" = _kUtokyZF;
         "minecraft-1.17.1" = _kUtokyZF;
         "minecraft-1.18" = _kUtokyZF;
@@ -192,12 +198,12 @@ let
         "minecraft-1.19.4" = _2bPsivWu;
         "minecraft-1.20" = _2bPsivWu;
         "minecraft-1.20.1" = _2bPsivWu;
-        "minecraft-1.20.2" = _Q5PW0TNW;
-        "minecraft-1.20.3" = _Q5PW0TNW;
-        "minecraft-1.20.4" = _Q5PW0TNW;
-        "minecraft-1.20.5" = _Q5PW0TNW;
-        "minecraft-1.20.6" = _Q5PW0TNW;
-        "minecraft-1.21.10" = _Q5PW0TNW;
+        "minecraft-1.20.2" = _sBdQTkk1;
+        "minecraft-1.20.3" = _sBdQTkk1;
+        "minecraft-1.20.4" = _sBdQTkk1;
+        "minecraft-1.20.5" = _sBdQTkk1;
+        "minecraft-1.20.6" = _sBdQTkk1;
+        "minecraft-1.21.10" = _sBdQTkk1;
         "minecraft-25w41a" = _U2wnD6Fw;
         "minecraft-25w42a" = _U2wnD6Fw;
         "minecraft-25w43a" = _U2wnD6Fw;
@@ -212,7 +218,7 @@ let
         "minecraft-1.21.11-rc1" = _U2wnD6Fw;
         "minecraft-1.21.11-rc2" = _U2wnD6Fw;
         "minecraft-1.21.11-rc3" = _U2wnD6Fw;
-        "minecraft-1.21.11" = _Q5PW0TNW;
+        "minecraft-1.21.11" = _sBdQTkk1;
         "minecraft-26.1-snapshot-1" = _5tyCTgTM;
         "minecraft-26.1-snapshot-2" = _5tyCTgTM;
         "minecraft-26.1-snapshot-3" = _5tyCTgTM;
@@ -230,10 +236,10 @@ let
         "minecraft-26.1-rc-1" = _5tyCTgTM;
         "minecraft-26.1-rc-2" = _5tyCTgTM;
         "minecraft-26.1-rc-3" = _5tyCTgTM;
-        "minecraft-26.1" = _Q5PW0TNW;
-        "minecraft-26.1.1" = _Q5PW0TNW;
+        "minecraft-26.1" = _sBdQTkk1;
+        "minecraft-26.1.1" = _sBdQTkk1;
         "minecraft-26w14a" = _RtYJWV2v;
-        "minecraft-26.1.2" = _Q5PW0TNW;
+        "minecraft-26.1.2" = _sBdQTkk1;
         "minecraft-26.2-snapshot-1" = _fcjbXz7S;
         "minecraft-26.1.2-rc-1" = _1VuiHVpi;
         "minecraft-26.2-snapshot-2" = _EwcuqrPj;
@@ -251,7 +257,7 @@ let
         "minecraft-26.2-pre-6" = _EwcuqrPj;
         "minecraft-26.2-rc-1" = _EwcuqrPj;
         "minecraft-26.2-rc-2" = _EwcuqrPj;
-        "minecraft-26.2" = _Q5PW0TNW;
+        "minecraft-26.2" = _sBdQTkk1;
         "minecraft-26.3-snapshot-1" = _EwcuqrPj;
         "minecraft-26.3-snapshot-2" = _EwcuqrPj;
         "minecraft-26.3-snapshot-3" = _EwcuqrPj;
@@ -262,7 +268,7 @@ let
         "minecraft-26.3-snapshot-8" = _EwcuqrPj;
         "minecraft-26.3-snapshot-9" = _EwcuqrPj;
         "minecraft-26.3-snapshot-10" = _EwcuqrPj;
-        "minecraft-26.3" = _Q5PW0TNW;
+        "minecraft-26.3" = _sBdQTkk1;
         "minecraft-26.4-snapshot-1" = _Q5PW0TNW;
         "minecraft-26.4-snapshot-2" = _Q5PW0TNW;
         "minecraft-26.4-snapshot-3" = _Q5PW0TNW;
@@ -324,6 +330,7 @@ let
         "minecraft-22w44a" = _2bPsivWu;
         "minecraft-23w14a" = _2bPsivWu;
         "minecraft-23w16a" = _2bPsivWu;
+        "minecraft-26.4" = _sBdQTkk1;
         "pkg-1.0" = _ExJKQvaH;
         "pkg-2.0" = _EQslRBfz;
         "pkg-3.0" = _79GuPqsx;
@@ -351,7 +358,8 @@ let
         "pkg-9.5-Legacy" = _2bPsivWu;
         "pkg-9.5" = _Q5PW0TNW;
         "pkg-9.2-Legacy" = _F5HF47ti;
-        "default" = _F5HF47ti;
+        "pkg-10.0" = _sBdQTkk1;
+        "default" = _sBdQTkk1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neofullbright";

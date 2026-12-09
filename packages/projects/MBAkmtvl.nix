@@ -3721,6 +3721,16 @@ let
             "file" = "balm-neoforge-26.2-26.2.0.10.jar";
             "hash" = "sha512-9tv4Q9K3o0mozw6D59Z8zD6upfbzw1XqXbQ1JI2pn1uCHx2W2iNrNPXGbot7qsyd2sSQDZYm63J2FxuIAgefaA==";
         };
+        _yipULy8m = {
+            "id" = "yipULy8m";
+            "file" = "balm-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-6uHHxh4uvkzsLIJkrO2x+w5TiEzGcxZdfyWoFbdJfm42njluFiRaqFzgJqzcZA+rjMmnmfzAvKzHWniHZEWKcQ==";
+        };
+        _w84ZRI63 = {
+            "id" = "w84ZRI63";
+            "file" = "balm-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-qNOqycYtPVK/ymL6V8IuaYvGeQ4FzTX8q/Vd8XQQKgMpEVf+j7Lm2X+s/ZryRhCTKbeYHI37IM32g2+jgOhw/A==";
+        };
     in {
         "yIf5KdB1" = _yIf5KdB1;
         "C0Q1coDV" = _C0Q1coDV;
@@ -4466,6 +4476,8 @@ let
         "7DRZpQu0" = _7DRZpQu0;
         "Rc8wIC7l" = _Rc8wIC7l;
         "Wtqz0kdH" = _Wtqz0kdH;
+        "yipULy8m" = _yipULy8m;
+        "w84ZRI63" = _w84ZRI63;
         "fabric-1.19" = _c1GjX2k1;
         "fabric-1.19.1" = _c1GjX2k1;
         "fabric-1.19.2" = _c1GjX2k1;
@@ -4496,6 +4508,7 @@ let
         "fabric-26.1.2" = _sJqLDx6z;
         "fabric-26.2" = _Rc8wIC7l;
         "fabric-26.3" = _Y4W5Ikou;
+        "fabric-26.4" = _yipULy8m;
         "forge-1.19" = _d7a0S3hj;
         "forge-1.19.1" = _d7a0S3hj;
         "forge-1.19.2" = _d7a0S3hj;
@@ -4542,6 +4555,7 @@ let
         "neoforge-26.1.2" = _wBV5FZRc;
         "neoforge-26.2" = _Wtqz0kdH;
         "neoforge-26.3" = _7DRZpQu0;
+        "neoforge-26.4" = _w84ZRI63;
         "pkg-4.0.0+fabric-1.19" = _yIf5KdB1;
         "pkg-4.0.0+forge-1.19" = _C0Q1coDV;
         "pkg-4.1.0+0+fabric-1.19" = _OxgGZ2zM;
@@ -5284,7 +5298,9 @@ let
         "pkg-26.3.0.4+neoforge-26.3" = _7DRZpQu0;
         "pkg-26.2.0.10+fabric-26.2" = _Rc8wIC7l;
         "pkg-26.2.0.10+neoforge-26.2" = _Wtqz0kdH;
-        "default" = _Wtqz0kdH;
+        "pkg-26.4.0.1+fabric-26.4" = _yipULy8m;
+        "pkg-26.4.0.1+neoforge-26.4" = _w84ZRI63;
+        "default" = _w84ZRI63;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "balm";

@@ -951,6 +951,21 @@ let
             "file" = "craft_config-1.1.13+26.3-fabric.jar";
             "hash" = "sha512-Mi6UEJbvtHMOOJRi8FJtE1LiQLaN3KEabA31oVp9kHfrMe+3hGC2cnSPYNXp3Whp7iYhyJXB+yzLCmElrZq5pQ==";
         };
+        _eC3ql3xz = {
+            "id" = "eC3ql3xz";
+            "file" = "craft_config-1.1.14+26.4-fabric.jar";
+            "hash" = "sha512-JPf2BrXf3rbgVA68BYrnGG3+pXb/WKdkHqGUcfmVW7ODjiUSTC0qByIYLpVf/oDuLx6mLYGEGmuu0AOQvZFUnw==";
+        };
+        _fOYNDBFK = {
+            "id" = "fOYNDBFK";
+            "file" = "craft_config-1.1.15+26.4-fabric.jar";
+            "hash" = "sha512-IJQU/RPGm11GwPSXfeg7XDg6KHj3+gMc0mBuiRUChYUExdy5UXJGKIc2GzV+Qk/yImUqC26hrnk76ATc2fxqUw==";
+        };
+        _zfZ3ubGI = {
+            "id" = "zfZ3ubGI";
+            "file" = "craft_config-1.1.15+26.4-fabric.jar";
+            "hash" = "sha512-IJQU/RPGm11GwPSXfeg7XDg6KHj3+gMc0mBuiRUChYUExdy5UXJGKIc2GzV+Qk/yImUqC26hrnk76ATc2fxqUw==";
+        };
     in {
         "e6y95wGC" = _e6y95wGC;
         "5hKkKVt9" = _5hKkKVt9;
@@ -1142,6 +1157,9 @@ let
         "JJAHhzfZ" = _JJAHhzfZ;
         "ND9e9FQB" = _ND9e9FQB;
         "uZrFIHcm" = _uZrFIHcm;
+        "eC3ql3xz" = _eC3ql3xz;
+        "fOYNDBFK" = _fOYNDBFK;
+        "zfZ3ubGI" = _zfZ3ubGI;
         "fabric-1.21.11" = _OD5PhZeG;
         "fabric-1.20.1" = _ZzuPnsvb;
         "fabric-1.21.6" = _8ePxxZaO;
@@ -1159,6 +1177,7 @@ let
         "fabric-26.1.2" = _6xbqAnTs;
         "fabric-26.2" = _fpPeVLBv;
         "fabric-26.3" = _uZrFIHcm;
+        "fabric-26.4" = _zfZ3ubGI;
         "neoforge-1.21.1" = _JJAHhzfZ;
         "neoforge-26.1" = _Ge0W68g5;
         "neoforge-26.1.1" = _Ge0W68g5;
@@ -1350,7 +1369,9 @@ let
         "pkg-1.1.12+26.1-neoforge" = _Ge0W68g5;
         "pkg-1.1.12+26.2-neoforge" = _ND9e9FQB;
         "pkg-1.1.13+26.3-fabric" = _uZrFIHcm;
-        "default" = _uZrFIHcm;
+        "pkg-1.1.14+26.4-fabric" = _eC3ql3xz;
+        "pkg-1.1.15+26.4-fabric" = _zfZ3ubGI;
+        "default" = _zfZ3ubGI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craft-config";

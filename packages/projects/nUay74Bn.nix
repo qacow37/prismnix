@@ -2031,6 +2031,16 @@ let
             "file" = "All-in-One-VeinMiner-TreeFelle-1.1.9.jar";
             "hash" = "sha512-tDmB6lV64Di0Hk9pvV/V17fkxxyfBiYGShix/zPWB5PJPkVViguRNX2zwvbPm0eNiMHeTOfE72mSkkJ0iNNyLw==";
         };
+        _Sn2wcy86 = {
+            "id" = "Sn2wcy86";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.1.9.jar";
+            "hash" = "sha512-k9kFEQsXXCKkTWO875yJQNlqn6gXCA9FrKxHLWzgZy4n0REti99qrdrZExxMbd7BnUQbdSFkYTCWUbcpl0E7iA==";
+        };
+        _bPFHIcDk = {
+            "id" = "bPFHIcDk";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.1.9.jar";
+            "hash" = "sha512-77LeOO8w0z3XldstuAiwGfShDUsWgkU4t9GKv6YWS9tjSAUgWRULaYwslv98kKr/0T7x9qbj29uGE8bF/QCA8w==";
+        };
     in {
         "FRmZT7lN" = _FRmZT7lN;
         "P17qcn18" = _P17qcn18;
@@ -2438,6 +2448,8 @@ let
         "B8CtDLcD" = _B8CtDLcD;
         "l3buAynF" = _l3buAynF;
         "dusdi6U3" = _dusdi6U3;
+        "Sn2wcy86" = _Sn2wcy86;
+        "bPFHIcDk" = _bPFHIcDk;
         "fabric-1.21" = _2XhitMaC;
         "fabric-1.21.1" = _jQ0sjL4z;
         "fabric-1.21.2" = _4jfuBlbx;
@@ -2463,6 +2475,7 @@ let
         "fabric-1.20.6" = _l3gaQ0oB;
         "fabric-26.3-rc-2" = _YPmh5I78;
         "fabric-26.3" = _dusdi6U3;
+        "fabric-26.4" = _Sn2wcy86;
         "neoforge-1.21.9" = _UbrU5PB6;
         "neoforge-1.21.10" = _OHhDQWJ3;
         "neoforge-1.21.11" = _HWRnkDyJ;
@@ -2486,6 +2499,7 @@ let
         "neoforge-1.20.1" = _suMMxbSb;
         "neoforge-1.20.2" = _zYyGJND9;
         "neoforge-1.20.3" = _ZXItiB3H;
+        "neoforge-26.4" = _bPFHIcDk;
         "forge-1.21.9" = _vLHDtYuf;
         "forge-1.21.10" = _ufO2ek41;
         "forge-1.21.11" = _JolHTyfJ;
@@ -2690,8 +2704,8 @@ let
         "pkg-1.1.7" = _weX0Ykga;
         "pkg-1.1.8" = _J2YSWPGB;
         "pkg-1.1.8.1" = _uGMbXWPd;
-        "pkg-1.1.9" = _dusdi6U3;
-        "default" = _dusdi6U3;
+        "pkg-1.1.9" = _bPFHIcDk;
+        "default" = _bPFHIcDk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "all-in-one-veinminer";

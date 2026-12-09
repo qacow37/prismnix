@@ -511,6 +511,26 @@ let
             "file" = "tiny_takeover_backport-neoforge-1.21.1-1.8.3.jar";
             "hash" = "sha512-EyUPJ4fCjIR9XzubWIRPjWpKSWde884DrQV1UMWetXSDySunRQLg18NsyWxe9OnjqUSsIk66fVy2K504NXZpzw==";
         };
+        _qKvUVkIB = {
+            "id" = "qKvUVkIB";
+            "file" = "tiny_takeover_backport-fabric-1.20.1-1.8.4.jar";
+            "hash" = "sha512-XNpm2jhWe2JDuj/ibiuzZZk8Q7/rY8hsuhfwVHkWCuFcJBJ3Vfe0GApKAkJw1L8UlS3W8tV9u3lVdeuw79pVcw==";
+        };
+        _TBvn9HOr = {
+            "id" = "TBvn9HOr";
+            "file" = "tiny_takeover_backport-forge-1.20.1-1.8.4.jar";
+            "hash" = "sha512-vWufSmcwvIxVm/WK6xXWKQU+IAeO8ZOKApB8+BD9jzb0tRJh5kH66Gvw6DU5k2+Hs1MrT2Ia1SRhL1gVBN6cbg==";
+        };
+        _VES7QuJO = {
+            "id" = "VES7QuJO";
+            "file" = "tiny_takeover_backport-fabric-1.21.1-1.8.4.jar";
+            "hash" = "sha512-hSzVoc9B4L8F7rnXjc2auZzSOjaP6CurtzTbj2dvwVsSil87rP89Ac2IarDGAwBFa2XYUAMlSW9dxeGNmBtcVA==";
+        };
+        _WOzO9rio = {
+            "id" = "WOzO9rio";
+            "file" = "tiny_takeover_backport-neoforge-1.21.1-1.8.4.jar";
+            "hash" = "sha512-UiabCQ/knwP5++gnPT8vcDs1FKLTvXp2pLUJC0of0rMMNDtenLl6f+8JMioFanSZXlq5sXVIh5bO2Z13d/w5EQ==";
+        };
     in {
         "SpyZfVwv" = _SpyZfVwv;
         "wzir0AaC" = _wzir0AaC;
@@ -614,10 +634,14 @@ let
         "4rxrYHjz" = _4rxrYHjz;
         "Orer8dbt" = _Orer8dbt;
         "Yvtqssut" = _Yvtqssut;
-        "neoforge-1.21.1" = _Yvtqssut;
-        "fabric-1.21.1" = _Orer8dbt;
-        "fabric-1.20.1" = _JR25rtwo;
-        "forge-1.20.1" = _4rxrYHjz;
+        "qKvUVkIB" = _qKvUVkIB;
+        "TBvn9HOr" = _TBvn9HOr;
+        "VES7QuJO" = _VES7QuJO;
+        "WOzO9rio" = _WOzO9rio;
+        "neoforge-1.21.1" = _WOzO9rio;
+        "fabric-1.21.1" = _VES7QuJO;
+        "fabric-1.20.1" = _qKvUVkIB;
+        "forge-1.20.1" = _TBvn9HOr;
         "pkg-1.0.0-1.21.1-neoforge" = _SpyZfVwv;
         "pkg-1.0.0-1.21.1-fabric" = _wzir0AaC;
         "pkg-1.0.1-1.21.1-neoforge" = _ot6xhUjy;
@@ -720,7 +744,11 @@ let
         "pkg-1.8.3-1.20.1-forge" = _4rxrYHjz;
         "pkg-1.8.3-1.21.1-fabric" = _Orer8dbt;
         "pkg-1.8.3-1.21.1-neoforge" = _Yvtqssut;
-        "default" = _Yvtqssut;
+        "pkg-1.8.4-1.20.1-fabric" = _qKvUVkIB;
+        "pkg-1.8.4-1.20.1-forge" = _TBvn9HOr;
+        "pkg-1.8.4-1.21.1-fabric" = _VES7QuJO;
+        "pkg-1.8.4-1.21.1-neoforge" = _WOzO9rio;
+        "default" = _WOzO9rio;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tiny-takeover-backport";

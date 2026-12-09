@@ -181,6 +181,16 @@ let
             "file" = "tacz-neoforge-1.21.1-1.2.0-hotfix.jar";
             "hash" = "sha512-zRTBonERZDU8QA5iBFnKgvP4kOZBeJ55+jcQ7qcnlzs2oJ7HMwZS/VLPkmZMe9hn499J+ts5DaBS3wwTa2WDSQ==";
         };
+        _AZ6eoM0j = {
+            "id" = "AZ6eoM0j";
+            "file" = "tacz-forge-1.20.1-1.2.0-hotfix2.jar";
+            "hash" = "sha512-G0S896b/1tK0tIwpM64MKQxcbxJ6e5LWSW+TTa8Wgc/U2WsFC3Yyqgeig+OqENxfcLDg814fgw9RG5pGQ6nYHw==";
+        };
+        _ynVt8gti = {
+            "id" = "ynVt8gti";
+            "file" = "tacz-neoforge-1.21.1-1.2.0-hotfix2.jar";
+            "hash" = "sha512-8jT8ENWzbzKgs6q7/rDT4OdJzr9VjlEVNW0AliInTWpViTPj04YAXLJRrGN+sQOgwHKpUt7FOZ7RodVUraG/QA==";
+        };
     in {
         "ziN9m4CV" = _ziN9m4CV;
         "E6fkRpvN" = _E6fkRpvN;
@@ -218,13 +228,15 @@ let
         "OwAKV8JE" = _OwAKV8JE;
         "4yAbMXbz" = _4yAbMXbz;
         "tJiZL0He" = _tJiZL0He;
+        "AZ6eoM0j" = _AZ6eoM0j;
+        "ynVt8gti" = _ynVt8gti;
         "forge-1.20" = _CkNQpQcx;
-        "forge-1.20.1" = _4yAbMXbz;
+        "forge-1.20.1" = _AZ6eoM0j;
         "forge-1.18.2" = _YRMiwS2O;
         "forge-1.19" = _OwAKV8JE;
         "forge-1.19.1" = _OwAKV8JE;
         "forge-1.19.2" = _OwAKV8JE;
-        "neoforge-1.21.1" = _tJiZL0He;
+        "neoforge-1.21.1" = _ynVt8gti;
         "pkg-1.0.0" = _tdWBVZHq;
         "pkg-1.0.0-hotfix" = _E6fkRpvN;
         "pkg-1.0.0-hotfix2" = _Y4cF2dUR;
@@ -248,7 +260,8 @@ let
         "pkg-1.2.0" = _O2Pfsh6w;
         "pkg-1.1.4-hotfix2" = _OwAKV8JE;
         "pkg-1.2.0-hotfix" = _tJiZL0He;
-        "default" = _tJiZL0He;
+        "pkg-1.2.0-hotfix2" = _ynVt8gti;
+        "default" = _ynVt8gti;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "timeless-and-classics-zero";

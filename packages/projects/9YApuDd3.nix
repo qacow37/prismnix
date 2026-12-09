@@ -461,6 +461,46 @@ let
             "file" = "ageratum-neoforge-26.3-1.0.0.jar";
             "hash" = "sha512-NXyF/sRv5azrc61ZH1PyMkDNLLPZxoEb2eaBiYtPbOGJlvcBcRBzEiBgAU1o8/T5wT0mo2fzl8YHIbC04GPjhA==";
         };
+        _rtFXZTTr = {
+            "id" = "rtFXZTTr";
+            "file" = "ageratum-neoforge-26.4-1.0.1+build.163.jar";
+            "hash" = "sha512-rd/mnhHBEQK7tzwCMcUlwXGr7/IYu/QHvrEM59DLQeYjPl2qEcJy1nsLhs8Mu0DOuwBZWRrkvNE0q/fwG/fHdg==";
+        };
+        _K0NSceoa = {
+            "id" = "K0NSceoa";
+            "file" = "ageratum-neoforge-26.1.2-1.0.1+build.164.jar";
+            "hash" = "sha512-XZGMfRgfdpEO1MRkat35jtK4jTEh8YomKC0bXmw5Yo+d3+wgNLQASrkCzO4UcLE6aX/zsjV3Xvm5Hnsh+TIpYA==";
+        };
+        _EmyUNzRH = {
+            "id" = "EmyUNzRH";
+            "file" = "ageratum-neoforge-26.2-1.0.1+build.165.jar";
+            "hash" = "sha512-lTl41AzscaT5fxMdIqWrlHcgfsTTdoLMQkwJGYDhDBC5LBqeCMUa5+bo5MRXCoyjltngvKRWqf2rs2/fYr15QQ==";
+        };
+        _ssc5tl6t = {
+            "id" = "ssc5tl6t";
+            "file" = "ageratum-neoforge-26.4-1.0.1+build.167.jar";
+            "hash" = "sha512-kVoPig5ZemhQO1I5eZ21QKSNZSzeIxOWAFc1v4V5uICSGljGhZ+5N6BvBCfWYh8rRukt5YV9w8J2LV+WF8xtew==";
+        };
+        _ibyjnZNS = {
+            "id" = "ibyjnZNS";
+            "file" = "ageratum-neoforge-26.3-1.0.1+build.166.jar";
+            "hash" = "sha512-t6CeJ9rl+SKdmxw9po5ZU255aiJVuaRfkF3QTXbvG64DgOgUqVSS6myRCKArAUJeW7MCwGMfF90CpY08iJvnow==";
+        };
+        _KotF59w3 = {
+            "id" = "KotF59w3";
+            "file" = "ageratum-neoforge-26.4-1.0.1+build.169.jar";
+            "hash" = "sha512-olAVzAktoFjhLPk6Mfs++2TyvbYSjlb1LZC6Ran/qmBm1yJ6zOTIzUDGcporf9iqDFs1LDYw/9Q/wM2thED4ww==";
+        };
+        _hfhov7Tb = {
+            "id" = "hfhov7Tb";
+            "file" = "ageratum-neoforge-26.4-1.0.1+build.170.jar";
+            "hash" = "sha512-t+GSZwHRLEDrJPaPmoodnMOG9P+ksV8MFm8sLeT4X7TyZQqsfXA1L0rrkkZ4AjVG0tDCzcIE2oRwV2QBALcVmw==";
+        };
+        _BAZgjXm2 = {
+            "id" = "BAZgjXm2";
+            "file" = "ageratum-neoforge-1.21.1-1.0.1+build.168.jar";
+            "hash" = "sha512-bm+kOz6IieovGIB5WONLZ0BGIrRqtK0Sm8ex3dE9MQPy+KQaryqyWfuPUdEHWYhI7kQCI1T99xjW5a75UOKhdg==";
+        };
     in {
         "4hilXNXj" = _4hilXNXj;
         "j0bvlS2c" = _j0bvlS2c;
@@ -554,10 +594,19 @@ let
         "jmIhToLH" = _jmIhToLH;
         "WGzZSyTw" = _WGzZSyTw;
         "V3k34YZ7" = _V3k34YZ7;
-        "neoforge-1.21.1" = _GMnIC6LD;
-        "neoforge-26.1.2" = _jmIhToLH;
-        "neoforge-26.2" = _WGzZSyTw;
-        "neoforge-26.3" = _V3k34YZ7;
+        "rtFXZTTr" = _rtFXZTTr;
+        "K0NSceoa" = _K0NSceoa;
+        "EmyUNzRH" = _EmyUNzRH;
+        "ssc5tl6t" = _ssc5tl6t;
+        "ibyjnZNS" = _ibyjnZNS;
+        "KotF59w3" = _KotF59w3;
+        "hfhov7Tb" = _hfhov7Tb;
+        "BAZgjXm2" = _BAZgjXm2;
+        "neoforge-1.21.1" = _BAZgjXm2;
+        "neoforge-26.1.2" = _K0NSceoa;
+        "neoforge-26.2" = _EmyUNzRH;
+        "neoforge-26.3" = _ibyjnZNS;
+        "neoforge-26.4" = _hfhov7Tb;
         "pkg-1.21.1-0.0.1+build.66" = _4hilXNXj;
         "pkg-1.21.1-0.0.1+build.67" = _j0bvlS2c;
         "pkg-1.21.1-0.0.1+build.68" = _4Db9RyIp;
@@ -648,7 +697,15 @@ let
         "pkg-26.1.2-1.0.0" = _jmIhToLH;
         "pkg-26.2-1.0.0" = _WGzZSyTw;
         "pkg-26.3-1.0.0" = _V3k34YZ7;
-        "default" = _V3k34YZ7;
+        "pkg-26.4-1.0.1+build.163" = _rtFXZTTr;
+        "pkg-26.1.2-1.0.1+build.164" = _K0NSceoa;
+        "pkg-26.2-1.0.1+build.165" = _EmyUNzRH;
+        "pkg-26.4-1.0.1+build.167" = _ssc5tl6t;
+        "pkg-26.3-1.0.1+build.166" = _ibyjnZNS;
+        "pkg-26.4-1.0.1+build.169" = _KotF59w3;
+        "pkg-26.4-1.0.1+build.170" = _hfhov7Tb;
+        "pkg-1.21.1-1.0.1+build.168" = _BAZgjXm2;
+        "default" = _BAZgjXm2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ageratum";

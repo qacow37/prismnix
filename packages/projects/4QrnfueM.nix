@@ -1356,6 +1356,16 @@ let
             "file" = "trashcans-1.1.2-forge-mc26.3.jar";
             "hash" = "sha512-WWRsI2kVowipaNdMO51y8z6S0cVNZQjJCEZN6qp5GjxCGrxtpmzNrop+kSNFLApwUU85weINdAsFAYvcLYBpRg==";
         };
+        _StxSCaBA = {
+            "id" = "StxSCaBA";
+            "file" = "trashcans-1.1.2-fabric-mc26.4.jar";
+            "hash" = "sha512-XviqzrdmR15/ai/PT8Xc55JabmQzZaoeiXduNPI75uqb1xL7KwidKec0BqUbx7BkLrornosR/Itn8kHQVGiH+Q==";
+        };
+        _jjnvchV3 = {
+            "id" = "jjnvchV3";
+            "file" = "trashcans-1.1.2-neoforge-mc26.4.jar";
+            "hash" = "sha512-DY/yLJwwzpAe0HYlN8w7VYeBI7kstryjhZhkZr/jqMg963CWLVOm7NCxsHy/Go57gJAyhFdwQvr4JbhtK/xbDA==";
+        };
     in {
         "PUD2DMNz" = _PUD2DMNz;
         "hcpzisaN" = _hcpzisaN;
@@ -1628,6 +1638,8 @@ let
         "ZSccY4aS" = _ZSccY4aS;
         "yiqBCJrl" = _yiqBCJrl;
         "N1NoQYzt" = _N1NoQYzt;
+        "StxSCaBA" = _StxSCaBA;
+        "jjnvchV3" = _jjnvchV3;
         "forge-1.12" = _2zoAbNrx;
         "forge-1.12.1" = _2zoAbNrx;
         "forge-1.12.2" = _2zoAbNrx;
@@ -1708,6 +1720,7 @@ let
         "fabric-26.1.2" = _8tfLJGHS;
         "fabric-26.2" = _nB0MuI3X;
         "fabric-26.3" = _WMwupD6j;
+        "fabric-26.4" = _StxSCaBA;
         "neoforge-1.12" = _YsRc8QuP;
         "neoforge-1.12.1" = _YsRc8QuP;
         "neoforge-1.12.2" = _YsRc8QuP;
@@ -1757,6 +1770,7 @@ let
         "neoforge-26.1.2" = _4mlLvKIo;
         "neoforge-26.2" = _ZSccY4aS;
         "neoforge-26.3" = _yiqBCJrl;
+        "neoforge-26.4" = _jjnvchV3;
         "quilt-1.18" = _Awl4fByo;
         "quilt-1.18.1" = _Awl4fByo;
         "quilt-1.18.2" = _Awl4fByo;
@@ -1786,6 +1800,7 @@ let
         "quilt-26.1.2" = _8tfLJGHS;
         "quilt-26.2" = _nB0MuI3X;
         "quilt-26.3" = _WMwupD6j;
+        "quilt-26.4" = _StxSCaBA;
         "pkg-1.0.15-forge-mc1.12" = _PUD2DMNz;
         "pkg-1.0.15-forge-mc1.14" = _hcpzisaN;
         "pkg-1.0.15-forge-mc1.15" = _eC5uJSLr;
@@ -2057,7 +2072,9 @@ let
         "pkg-1.1.2a-neoforge-mc26.2" = _ZSccY4aS;
         "pkg-1.1.2a-neoforge-mc26.3" = _yiqBCJrl;
         "pkg-1.1.2-forge-mc26.3" = _N1NoQYzt;
-        "default" = _N1NoQYzt;
+        "pkg-1.1.2-fabric-mc26.4" = _StxSCaBA;
+        "pkg-1.1.2-neoforge-mc26.4" = _jjnvchV3;
+        "default" = _jjnvchV3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trash-cans";
