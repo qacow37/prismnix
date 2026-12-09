@@ -91,6 +91,16 @@ let
             "file" = "worldplaytimereborn-1.2.6+1.20.1-forge.jar";
             "hash" = "sha512-FrSNimTTQEhu2U57cB9VObk0BEKWsr330++IK0BhqUw5uuDdD5XNKGZRXupvIfKCKlxzndshic0TdHXffkRVSQ==";
         };
+        _Ca2BrLrr = {
+            "id" = "Ca2BrLrr";
+            "file" = "worldplaytimereborn-1.2.6+26.4-fabric.jar";
+            "hash" = "sha512-3DrPRih6TxcL3Q/q+C+nUw+by2rFaBQuezIW+nnmAXYnGG/TMFP+lu6Hakbe+6nlgpZCW75qBSE13mXbeMwt2g==";
+        };
+        _Q3QbX48w = {
+            "id" = "Q3QbX48w";
+            "file" = "worldplaytimereborn-1.2.6+26.4-neoforge.jar";
+            "hash" = "sha512-NnBxdc6SOTaKs3QGZ8DN/r6323VTYni1pz+4YkoTaGEQ52EtArlmOLKYWWC/J/garS6On3468AWR1maUKyw0dA==";
+        };
     in {
         "z8j0pIKF" = _z8j0pIKF;
         "tzdJcRUh" = _tzdJcRUh;
@@ -110,27 +120,32 @@ let
         "xsUXcCdK" = _xsUXcCdK;
         "cW5akddY" = _cW5akddY;
         "sVJ0NTBU" = _sVJ0NTBU;
+        "Ca2BrLrr" = _Ca2BrLrr;
+        "Q3QbX48w" = _Q3QbX48w;
         "fabric-1.21.11" = _g91HCVP5;
         "fabric-26.1.2" = _BPPFCFdk;
         "fabric-26.2" = _HWpqpkOX;
         "fabric-26.3" = _XfhYCqgX;
         "fabric-1.21.1" = _OSIKpkbW;
         "fabric-1.20.1" = _cW5akddY;
+        "fabric-26.4" = _Ca2BrLrr;
         "quilt-1.21.11" = _g91HCVP5;
         "quilt-26.1.2" = _BPPFCFdk;
         "quilt-26.2" = _HWpqpkOX;
         "quilt-26.3" = _XfhYCqgX;
         "quilt-1.21.1" = _OSIKpkbW;
         "quilt-1.20.1" = _cW5akddY;
+        "quilt-26.4" = _Ca2BrLrr;
         "neoforge-1.21.11" = _pCCWv0uY;
         "neoforge-26.1.2" = _tQW0zeLb;
         "neoforge-26.2" = _GKRvltX2;
         "neoforge-26.3" = _xtrnx9Pb;
         "neoforge-1.21.1" = _xsUXcCdK;
+        "neoforge-26.4" = _Q3QbX48w;
         "forge-1.20.1" = _sVJ0NTBU;
         "pkg-1.2.5" = _ZbaiBOYU;
-        "pkg-1.2.6" = _sVJ0NTBU;
-        "default" = _sVJ0NTBU;
+        "pkg-1.2.6" = _Q3QbX48w;
+        "default" = _Q3QbX48w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "world-play-time-reborn";

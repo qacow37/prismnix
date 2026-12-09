@@ -1901,6 +1901,11 @@ let
             "file" = "evergreenhud-3.10.3+26.3.jar";
             "hash" = "sha512-ugx/Iw+gel3X7uWes7BNpzoYezyjIYssckbxohSXHTiXu3MYy7MntMYYfZFWRqaKPopqA90062azEtXUMOot9w==";
         };
+        _dEX4Gk3t = {
+            "id" = "dEX4Gk3t";
+            "file" = "evergreenhud-3.10.4+26.4.jar";
+            "hash" = "sha512-kQ/qDehbwmrLFSrsi6yDeumJlv/e04IEGy1O7vbBU03EKbqTnNZJhX8sEp/Q4Aj13Fkz3xde+kyjYnYGCFL9rw==";
+        };
     in {
         "WVrqj9Vn" = _WVrqj9Vn;
         "3jI76xvU" = _3jI76xvU;
@@ -2282,6 +2287,7 @@ let
         "dnIEfyEr" = _dnIEfyEr;
         "DqUTWVLl" = _DqUTWVLl;
         "cpDZsJun" = _cpDZsJun;
+        "dEX4Gk3t" = _dEX4Gk3t;
         "forge-1.8.9" = _YAwKwEPz;
         "forge-1.12.2" = _vdhjeVdh;
         "fabric-1.18.2" = _cMtnJlCl;
@@ -2296,6 +2302,7 @@ let
         "fabric-1.21.5" = _MQ3vf1v8;
         "fabric-1.21.4" = _dkACBG7P;
         "fabric-26.3" = _cpDZsJun;
+        "fabric-26.4" = _dEX4Gk3t;
         "ornithe-1.8.9" = _9eAhlAnP;
         "pkg-2.0.0.73-pre.12" = _WVrqj9Vn;
         "pkg-2.0.0.94-pre.12" = _3jI76xvU;
@@ -2419,7 +2426,8 @@ let
         "pkg-v3.10.1" = _WdgDprbf;
         "pkg-v3.10.2" = _GCzZq5ZN;
         "pkg-v3.10.3" = _cpDZsJun;
-        "default" = _cpDZsJun;
+        "pkg-v3.10.4" = _dEX4Gk3t;
+        "default" = _dEX4Gk3t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "evergreenhud";

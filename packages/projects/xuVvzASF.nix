@@ -146,6 +146,16 @@ let
             "file" = "craftable-tall-grass-1.1.0.jar";
             "hash" = "sha512-Gwz3/zNIVI4gNeCXAnxJm8HXWGqZ/jVYhXIWzgsNayz/4sTKq9IHbI2a7MM/qvi5KCl+T0YxQkMPUM0POApjdg==";
         };
+        _yUiA4sZA = {
+            "id" = "yUiA4sZA";
+            "file" = "craftable-tall-grass-1.1.0-mc26.4.zip";
+            "hash" = "sha512-yQDeuTMDwJtdgt2+J3Aaxri8CntALJWQZzovznacyRqC81TghmIl79ZrwBowHZ/f8fkYPN/5uEzcnMq5cyA6/w==";
+        };
+        _U7wsSv3O = {
+            "id" = "U7wsSv3O";
+            "file" = "craftable-tall-grass-1.1.0.jar";
+            "hash" = "sha512-qeFYNfK0B+GyBDqJHOugMK/QYWBO8CrCnvfMQ/XXzYQzIv9lAyxScrW05K9kssn3loNfUjuMB8qaaaXnXIoz1g==";
+        };
     in {
         "mawJwI1Y" = _mawJwI1Y;
         "9ZAmcpvc" = _9ZAmcpvc;
@@ -176,6 +186,8 @@ let
         "5ITpHgBi" = _5ITpHgBi;
         "rUJniRqA" = _rUJniRqA;
         "i5hJJTKo" = _i5hJJTKo;
+        "yUiA4sZA" = _yUiA4sZA;
+        "U7wsSv3O" = _U7wsSv3O;
         "datapack-1.20.2" = _mawJwI1Y;
         "datapack-1.20.3" = _I6FeNK8T;
         "datapack-1.20.4" = _I6FeNK8T;
@@ -198,6 +210,7 @@ let
         "datapack-26.1.2" = _yhLcGyBK;
         "datapack-26.2" = _vV1fpXcv;
         "datapack-26.3" = _rUJniRqA;
+        "datapack-26.4" = _yUiA4sZA;
         "fabric-1.20.2" = _9ZAmcpvc;
         "fabric-1.20.3" = _1ihouqt7;
         "fabric-1.20.4" = _1ihouqt7;
@@ -220,6 +233,7 @@ let
         "fabric-26.1.2" = _pLWMr6Ap;
         "fabric-26.2" = _5ITpHgBi;
         "fabric-26.3" = _i5hJJTKo;
+        "fabric-26.4" = _U7wsSv3O;
         "forge-1.20.2" = _9ZAmcpvc;
         "forge-1.20.3" = _1ihouqt7;
         "forge-1.20.4" = _1ihouqt7;
@@ -242,6 +256,7 @@ let
         "forge-26.1.2" = _pLWMr6Ap;
         "forge-26.2" = _5ITpHgBi;
         "forge-26.3" = _i5hJJTKo;
+        "forge-26.4" = _U7wsSv3O;
         "quilt-1.20.2" = _9ZAmcpvc;
         "quilt-1.20.3" = _1ihouqt7;
         "quilt-1.20.4" = _1ihouqt7;
@@ -264,6 +279,7 @@ let
         "quilt-26.1.2" = _pLWMr6Ap;
         "quilt-26.2" = _5ITpHgBi;
         "quilt-26.3" = _i5hJJTKo;
+        "quilt-26.4" = _U7wsSv3O;
         "neoforge-1.21.2" = _ov11foCa;
         "neoforge-1.21.3" = _ov11foCa;
         "neoforge-1.21.4" = _UM0HczTe;
@@ -279,6 +295,7 @@ let
         "neoforge-26.1.2" = _pLWMr6Ap;
         "neoforge-26.2" = _5ITpHgBi;
         "neoforge-26.3" = _i5hJJTKo;
+        "neoforge-26.4" = _U7wsSv3O;
         "pkg-18.1" = _mawJwI1Y;
         "pkg-18.1+mod" = _9ZAmcpvc;
         "pkg-26.1" = _I6FeNK8T;
@@ -305,9 +322,9 @@ let
         "pkg-101.1+mod" = _pLWMr6Ap;
         "pkg-107.1" = _vV1fpXcv;
         "pkg-107.1+mod" = _5ITpHgBi;
-        "pkg-1.1.0" = _rUJniRqA;
-        "pkg-1.1.0+mod" = _i5hJJTKo;
-        "default" = _i5hJJTKo;
+        "pkg-1.1.0" = _yUiA4sZA;
+        "pkg-1.1.0+mod" = _U7wsSv3O;
+        "default" = _U7wsSv3O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftable-tall-grass";

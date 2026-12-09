@@ -521,6 +521,26 @@ let
             "file" = "blockus-2.18.4+26.3.jar";
             "hash" = "sha512-gJmBasn38mgCUvp2w7fciwr40/FgZgw0l2aqNEU/0RtP31n15hNM7HKVpsCA4CtdKBcaN0vJQs/VpvrVseliaA==";
         };
+        _mYopywSY = {
+            "id" = "mYopywSY";
+            "file" = "blockus-2.16.10+26.1.2.jar";
+            "hash" = "sha512-q+s225s91AHjBdxaBUAnc20espBiLcZjjZ/ZNvX4wJMZEHClrvIUPxA9MziQ3abnFUL9AZ0FHNQKZ6EmNYzpNw==";
+        };
+        _GZJN37BX = {
+            "id" = "GZJN37BX";
+            "file" = "blockus-2.17.7+26.2.jar";
+            "hash" = "sha512-V23MxWblq9NAk5yN5sfw4oiGjTrSXkJkWvl6gJULUXS3h/tw33CesW+PZGssYdrauM5qfa7RDrtb/inIZdlGfA==";
+        };
+        _5XhC4E35 = {
+            "id" = "5XhC4E35";
+            "file" = "blockus-2.18.5+26.3.jar";
+            "hash" = "sha512-Oaa3FZQtC5YuHYoyF0GvbGBQwDJlE+sgAc2NYNq9q+HDMJoIi0SpDlLdRC6lZCdOnM9vmiOqx3VQRRW6Ow89OA==";
+        };
+        _qM8PDCsp = {
+            "id" = "qM8PDCsp";
+            "file" = "blockus-2.19.0+26.4.jar";
+            "hash" = "sha512-hJn0u/7Q56ImG7ttt8JSZtY5BQzAFUO+mOGrQIJnFLxnbFVQ8BvbClQY2kK5RwXf4tTGC40qu6FT4giJGg8Bng==";
+        };
     in {
         "2eomDaM4" = _2eomDaM4;
         "DD8wj5l6" = _DD8wj5l6;
@@ -626,6 +646,10 @@ let
         "3PDsWy7W" = _3PDsWy7W;
         "iwZqpTdb" = _iwZqpTdb;
         "9sJXowK1" = _9sJXowK1;
+        "mYopywSY" = _mYopywSY;
+        "GZJN37BX" = _GZJN37BX;
+        "5XhC4E35" = _5XhC4E35;
+        "qM8PDCsp" = _qM8PDCsp;
         "fabric-1.19.2" = _auLMDCrc;
         "fabric-1.19.4" = _vd8yHiWL;
         "fabric-1.20" = _vhQmw0yJ;
@@ -647,11 +671,12 @@ let
         "fabric-1.21.9" = _LuDiztuA;
         "fabric-1.21.10" = _LuDiztuA;
         "fabric-1.21.11" = _nxBSSxhg;
-        "fabric-26.1" = _3PDsWy7W;
-        "fabric-26.1.1" = _3PDsWy7W;
-        "fabric-26.1.2" = _3PDsWy7W;
-        "fabric-26.2" = _iwZqpTdb;
-        "fabric-26.3" = _9sJXowK1;
+        "fabric-26.1" = _mYopywSY;
+        "fabric-26.1.1" = _mYopywSY;
+        "fabric-26.1.2" = _mYopywSY;
+        "fabric-26.2" = _GZJN37BX;
+        "fabric-26.3" = _5XhC4E35;
+        "fabric-26.4" = _qM8PDCsp;
         "pkg-2.5.10+1.19.2" = _2eomDaM4;
         "pkg-2.6.7+1.19.4" = _DD8wj5l6;
         "pkg-2.7.0+1.20-rc1" = _zIo2EuVC;
@@ -756,7 +781,11 @@ let
         "pkg-2.16.9+26.1.2" = _3PDsWy7W;
         "pkg-2.17.6+26.2" = _iwZqpTdb;
         "pkg-2.18.4+26.3" = _9sJXowK1;
-        "default" = _9sJXowK1;
+        "pkg-2.16.10+26.1.2" = _mYopywSY;
+        "pkg-2.17.7+26.2" = _GZJN37BX;
+        "pkg-2.18.5+26.3" = _5XhC4E35;
+        "pkg-2.19.0+26.4" = _qM8PDCsp;
+        "default" = _qM8PDCsp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blockus";

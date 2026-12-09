@@ -196,6 +196,11 @@ let
             "file" = "heartistica-mc26.3-fabric-1.0.2.jar";
             "hash" = "sha512-t68nFPY7CJSzcOCW7A0lorPl+hOJzpogAI/FQma+dHCPLm0TJ+toepNBEIsegWUchVmE0zLEBOxbtiGGtyIfDw==";
         };
+        _tlj6luER = {
+            "id" = "tlj6luER";
+            "file" = "heartistica-mc26.4-fabric-1.0.2.jar";
+            "hash" = "sha512-SXPHJeZjRa6fWCjR13s79T5ijsRiKeBGuqIDi5q91UTMIpoQkwPh+yDs//9m1vW4usF45MRrqCThd5Xv/704Xw==";
+        };
     in {
         "ZNAKNm4U" = _ZNAKNm4U;
         "6CgoTXAt" = _6CgoTXAt;
@@ -236,6 +241,7 @@ let
         "V4iOYjis" = _V4iOYjis;
         "HM8IdpGQ" = _HM8IdpGQ;
         "maf2kWyW" = _maf2kWyW;
+        "tlj6luER" = _tlj6luER;
         "fabric-1.19.2" = _sDFya6KM;
         "fabric-1.20.1" = _KsPZg47w;
         "fabric-1.20.6" = _FdbnmfMB;
@@ -251,10 +257,11 @@ let
         "fabric-26.1.2" = _V4iOYjis;
         "fabric-26.2" = _HM8IdpGQ;
         "fabric-26.3" = _maf2kWyW;
+        "fabric-26.4" = _tlj6luER;
         "pkg-1.0.0" = _bGkGZ2Zg;
         "pkg-1.0.1" = _SpaUmqNp;
-        "pkg-1.0.2" = _maf2kWyW;
-        "default" = _maf2kWyW;
+        "pkg-1.0.2" = _tlj6luER;
+        "default" = _tlj6luER;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "heartistica";

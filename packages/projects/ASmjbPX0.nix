@@ -206,6 +206,11 @@ let
             "file" = "Dark OreUI Recreation v2.6 (26.3).zip";
             "hash" = "sha512-Wd8u8TEEo71slqPQec1lXilbKPWcUc7rtQQhYeyWYBcTCKsy217xon1VhXl9gioOMAjd7dpZSO6J6H+W7c3Jdw==";
         };
+        _SaN0u6z3 = {
+            "id" = "SaN0u6z3";
+            "file" = "Dark OreUI Recreation v2.7 (26.4).zip";
+            "hash" = "sha512-KPGeAC2zjVw69yXjGc7hCLU/suzP+Df+IlSn5+q16DybHYfKhg2AG+9jXU2gTy10xvCWXU4aEgwnd/nlVg1ZEQ==";
+        };
     in {
         "LKfb6fwA" = _LKfb6fwA;
         "8btlFWep" = _8btlFWep;
@@ -248,6 +253,7 @@ let
         "lr756KoO" = _lr756KoO;
         "7hnFFiZH" = _7hnFFiZH;
         "vlsNpEhq" = _vlsNpEhq;
+        "SaN0u6z3" = _SaN0u6z3;
         "minecraft-1.21.5" = _Njn9LSSc;
         "minecraft-1.21.4" = _Njn9LSSc;
         "minecraft-1.21.6" = _D4tkL8v8;
@@ -261,7 +267,7 @@ let
         "minecraft-1.21.11" = _3crmxIYa;
         "minecraft-26.1" = _FAldtrYd;
         "minecraft-26.1.1" = _FAldtrYd;
-        "minecraft-24w46a" = _BNGg1LMQ;
+        "minecraft-24w46a" = _SaN0u6z3;
         "minecraft-26.1.2" = _FAldtrYd;
         "minecraft-26.2-pre-1" = _bd3zwt1b;
         "minecraft-26.2-pre-2" = _bd3zwt1b;
@@ -273,6 +279,7 @@ let
         "minecraft-26.2-rc-2" = _bd3zwt1b;
         "minecraft-26.2" = _lr756KoO;
         "minecraft-26.3" = _vlsNpEhq;
+        "minecraft-26.4" = _SaN0u6z3;
         "pkg-1.0" = _LKfb6fwA;
         "pkg-1.1" = _8btlFWep;
         "pkg-1.2" = _mUOcUoOC;
@@ -294,7 +301,8 @@ let
         "pkg-2.5.1.1" = _WfLY81Oc;
         "pkg-2.5.2" = _7hnFFiZH;
         "pkg-2.6" = _vlsNpEhq;
-        "default" = _vlsNpEhq;
+        "pkg-2.7" = _SaN0u6z3;
+        "default" = _SaN0u6z3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dark-oreui-recreation";

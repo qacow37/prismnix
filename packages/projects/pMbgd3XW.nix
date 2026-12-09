@@ -176,6 +176,11 @@ let
             "file" = "dynamic-glass-forge-26.2-1.4.0.jar";
             "hash" = "sha512-pkrg+4EhP1r+yaupqSqont2Fb8B+QcH1VgbYS2ufPeE+bca0peMa3SUaDEQbuYHRWdYuLKhmzSJrbT9aKRdxbA==";
         };
+        _8m7k5dc1 = {
+            "id" = "8m7k5dc1";
+            "file" = "dynamic-glass-fabric-26.4-1.4.0.jar";
+            "hash" = "sha512-liERH5djOWeiHZAyeR13be73K5yMWNpQZBd4hbCS36bsxVClKuPqaZaZpR1DYZSgMhOzGxjzQ17FneYE2cdxDg==";
+        };
     in {
         "3gc5wcEe" = _3gc5wcEe;
         "2ebxrUUT" = _2ebxrUUT;
@@ -212,11 +217,13 @@ let
         "QtFgvmm8" = _QtFgvmm8;
         "KyUsVHde" = _KyUsVHde;
         "wRqOc2NN" = _wRqOc2NN;
+        "8m7k5dc1" = _8m7k5dc1;
         "fabric-1.20.1" = _1ks7slxU;
         "fabric-1.21.1" = _MK6MXCGf;
         "fabric-26.1.2" = _4wEZwmmA;
         "fabric-26.2" = _KyUsVHde;
         "fabric-26.3" = _jKrXdNn1;
+        "fabric-26.4" = _8m7k5dc1;
         "forge-1.20.1" = _4oqKV1sD;
         "forge-1.21.1" = _SLhPaXiv;
         "forge-26.2" = _wRqOc2NN;
@@ -229,8 +236,8 @@ let
         "pkg-1.0.1" = _S1Xv9yN5;
         "pkg-1.0.2" = _IUnmvWv6;
         "pkg-1.1.0" = _p0jMrYY2;
-        "pkg-1.4.0" = _wRqOc2NN;
-        "default" = _wRqOc2NN;
+        "pkg-1.4.0" = _8m7k5dc1;
+        "default" = _8m7k5dc1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamic-glass-heyitstma";

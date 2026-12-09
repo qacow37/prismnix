@@ -706,6 +706,126 @@ let
             "file" = "sparkle-morpher-2.4.0-neo26.3.jar";
             "hash" = "sha512-PzUJi7DgELIgbCLCLsxa20VqZF7wkUogs1ejodopTdWEbuYvgqe00NXGBd9ZFpCEQnQF0wmuQrmyZ2/R4wig7Q==";
         };
+        _D99L9dEz = {
+            "id" = "D99L9dEz";
+            "file" = "sparkle-morpher-2.4.1-b1-fa1.21.1.jar";
+            "hash" = "sha512-vpIDPyuEMtSilSRxHdY/P2/laNEUd9YtFsIXzy+1c8YYyixo6DdHHnfC5K1sMSoWvPxUJurR+1Wnc9Y/UGpowg==";
+        };
+        _ViiMEIhN = {
+            "id" = "ViiMEIhN";
+            "file" = "sparkle-morpher-2.4.1-b1-neo1.21.1.jar";
+            "hash" = "sha512-fSKK/rnM9gr9XyAAZU5jgaiyE8e9Pr+jgk7PQ/6EeiV9wAYsXA2e6sXSPRNJWQi0z9BVNn6eS5NM8JGUG7XnkQ==";
+        };
+        _4pH3p6qZ = {
+            "id" = "4pH3p6qZ";
+            "file" = "sparkle-morpher-2.4.1-b1-fa26.1.x.jar";
+            "hash" = "sha512-bwzZPMgjP/KvsnC+W26Tier3XeInaDXFHIYPN45CuTn5ROUaVazKB01cnNErb52OMwBbgFbyb5h0x7e0oyqPIw==";
+        };
+        _HblvLXhh = {
+            "id" = "HblvLXhh";
+            "file" = "sparkle-morpher-2.4.1-b1-neo26.1.x.jar";
+            "hash" = "sha512-s7RSLItA6ia9+SIp9IRX46BguzYzuHsEZRCu/aceyPvu5d5OJNM4MN0Yf++Injg6GCCBDKr0yUf/xhjqYUwoqw==";
+        };
+        _Gp6JdUxj = {
+            "id" = "Gp6JdUxj";
+            "file" = "sparkle-morpher-2.4.1-b1-fa26.2.jar";
+            "hash" = "sha512-1aUPO+8Eb4PfVoM9yLThIV9TRB6ddM0FaPKDEAkhB7J468JqQuLKdCjIAoKjlEnT3UZGk/z8tC4oNIBqRi/Prw==";
+        };
+        _hWtJaaQn = {
+            "id" = "hWtJaaQn";
+            "file" = "sparkle-morpher-2.4.1-b1-neo26.2.jar";
+            "hash" = "sha512-ucbPCQ+7CUBTYKpJH8UTmKAzMMZvj2axprFT/5X4glPa54Z/E9Ccmjf5FUGgylDmZsgbQb2xcgRxrC7mfzGIkg==";
+        };
+        _7YEzAmmh = {
+            "id" = "7YEzAmmh";
+            "file" = "sparkle-morpher-2.4.1-b1-fa26.3.jar";
+            "hash" = "sha512-seIY61wiR/KmQMQkF/xN1y/1NOJ/anZa/ffi4TASMgV109FlSnCoKIfQkOoJToyTnSK2Z8k69QhJxBu9RfoXCA==";
+        };
+        _LWcrUDBU = {
+            "id" = "LWcrUDBU";
+            "file" = "sparkle-morpher-2.4.1-b1-neo26.3.jar";
+            "hash" = "sha512-DVV9+OKFMruJQfxYe0c4TaL8OIDa8VwqJa5ZYC44ycDSHmPIpgMiNrX2A6MukmeGIoSLyDT45rGS1Fx6R/xUpw==";
+        };
+        _OcYBZ4cb = {
+            "id" = "OcYBZ4cb";
+            "file" = "sparkle-morpher-2.4.1-b2-fa1.21.1.jar";
+            "hash" = "sha512-MnG/yVBaj2IVtA0K3aSWGZbMVOqFgywS0inN9oVeY7DVRgpLAAEMprsypMOmlMLzSxTKjRIdQlfwijDYVn0gvw==";
+        };
+        _AXZ3U0k4 = {
+            "id" = "AXZ3U0k4";
+            "file" = "sparkle-morpher-2.4.1-b2-neo1.21.1.jar";
+            "hash" = "sha512-92JUh9KOm+y2Y2ncIS9+OYNNDY3DvBhBXB+svT6Mmfw5ZFAaxLZUXi+NmLXe0JKMhUpXZrbtAJ75xQfNYsqDow==";
+        };
+        _jP1vijh1 = {
+            "id" = "jP1vijh1";
+            "file" = "sparkle-morpher-2.4.1-b2-fa26.1.x.jar";
+            "hash" = "sha512-dmcEd0mbRwU0oM3p4bqvMea6T9ZQarF5T3yrYYhkNHKQCbjsocRV2iQzFejYSWWVYmsvT2GPbWZwq/6aics95w==";
+        };
+        _flN0r1T2 = {
+            "id" = "flN0r1T2";
+            "file" = "sparkle-morpher-2.4.1-b2-neo26.1.x.jar";
+            "hash" = "sha512-jggeaiaUqMXWE7VpaE1JRmOEDiwNOc1+/6eUHNmZK1VPmqgPzw+GVI/Km7XVtAJ3vOptaWbNr+q1aqEMXyCKkA==";
+        };
+        _pSN9q7yR = {
+            "id" = "pSN9q7yR";
+            "file" = "sparkle-morpher-2.4.1-b2-fa26.2.jar";
+            "hash" = "sha512-HHIO4DdJl0bmmF3RVI/GLln99/rvb7cchVfJsTJiKJ4sdnm6ffirXAj8eiq4ngtIYJ07uIr8vkrHAbWQWqjKQg==";
+        };
+        _qtb7BvIy = {
+            "id" = "qtb7BvIy";
+            "file" = "sparkle-morpher-2.4.1-b2-neo26.2.jar";
+            "hash" = "sha512-BmPoY8Uwc4TDrHq8EipTK1vAgjRa92IFDrWPozu0dEPBDpD8Bg5GApXQOfNkqiANhTWwnlVRIr1lDuqtmCMp4w==";
+        };
+        _S4oYyfTH = {
+            "id" = "S4oYyfTH";
+            "file" = "sparkle-morpher-2.4.1-b2-fa26.3.jar";
+            "hash" = "sha512-tMkPRH9j7lgOcrlzsdzKtkiQj/7YN8z0vK6Xps63KqOOn1aKCyHKLy1MOr/V6qfMORPp0XYZXt8xrXTSW9w5Bg==";
+        };
+        _ZupMDBlb = {
+            "id" = "ZupMDBlb";
+            "file" = "sparkle-morpher-2.4.1-b2-neo26.3.jar";
+            "hash" = "sha512-+CTysvXtLn+GEYuvhaNZPIRQgY0xkybR6sDRW5UkyteEtuvWpwYHiXFPlsed97OdNElLkB+5wZ3Rgm7k0XwwrQ==";
+        };
+        _LxwPBXEs = {
+            "id" = "LxwPBXEs";
+            "file" = "sparkle-morpher-2.4.1-b3-fa1.21.1.jar";
+            "hash" = "sha512-fMw0go6esaqcIOsNFBq5QwKNYHyZ6LTP8C+ezhUDfJRpMV5N8asDq8oRXxwQAeKhwgH250G7RZX6ihEyYjliiQ==";
+        };
+        _uP5Qi2nP = {
+            "id" = "uP5Qi2nP";
+            "file" = "sparkle-morpher-2.4.1-b3-neo1.21.1.jar";
+            "hash" = "sha512-GE6LbprwXrChPcapQhWm9sghdrrU+8qSzIDp9imeCy7hXIkmUrrQlP8eVjBEs256ove157w5yoB9Jjfxd9sHtw==";
+        };
+        _KUKyVzGR = {
+            "id" = "KUKyVzGR";
+            "file" = "sparkle-morpher-2.4.1-b3-fa26.1.x.jar";
+            "hash" = "sha512-9l8F87Xm3ZkOtJGxkaorrbaUFs49wU4T1XfgPWMksl4Kp7vYDUQImWM0JZz/9LuXomYmLtlgcxFhqY1tPKXbew==";
+        };
+        _x94CuD6m = {
+            "id" = "x94CuD6m";
+            "file" = "sparkle-morpher-2.4.1-b3-neo26.1.x.jar";
+            "hash" = "sha512-p9PYAvwigZTqVAoA9KmvH5g4TDFBQunM6TQO2IVMeoNT0bXJczA4ns0Rp5TGZzWdivJba62Mmq/m4KJ42DnAyw==";
+        };
+        _UWK4zo1D = {
+            "id" = "UWK4zo1D";
+            "file" = "sparkle-morpher-2.4.1-b3-fa26.2.jar";
+            "hash" = "sha512-GmVumJyAp19LpKWuGM1dP8aKERByBACGzwXV5Mnin/i0uhSus7RHal7HMYpehTUM/bo72tNGW+E1vH4PIQYYlQ==";
+        };
+        _XwJNYw9E = {
+            "id" = "XwJNYw9E";
+            "file" = "sparkle-morpher-2.4.1-b3-neo26.2.jar";
+            "hash" = "sha512-PdHQROjexnj0Ot1AdsSrecBXoJzYTsNreofu3gUAKt6FepHGBV7v2Oi4L3vnfPpbXnsH9HXiT9+rT1+rMSH3yA==";
+        };
+        _TjAzcfFJ = {
+            "id" = "TjAzcfFJ";
+            "file" = "sparkle-morpher-2.4.1-b3-fa26.3.jar";
+            "hash" = "sha512-vuBFXfOcschtvVXhpjbZei+rlq4+szqSKAFR7MfIPcTwvGOWauI3/dWFUzLf5Vu4xag1KCMCFtfC9YzxWX8+qA==";
+        };
+        _hFzZTyco = {
+            "id" = "hFzZTyco";
+            "file" = "sparkle-morpher-2.4.1-b3-neo26.3.jar";
+            "hash" = "sha512-fK/LvZ+Exg858c0J4kBgIFDyUv/sQ1Yl/9qRT3mOn2mwigzlNMT3nYxR/CJ+LRxKcMbkvKpqZNkYmKwhxJMmWQ==";
+        };
     in {
         "UdznZZ8u" = _UdznZZ8u;
         "Huvqe7eo" = _Huvqe7eo;
@@ -848,18 +968,42 @@ let
         "VzeYD3LL" = _VzeYD3LL;
         "XzmqQIMu" = _XzmqQIMu;
         "eZ1AG0wT" = _eZ1AG0wT;
-        "fabric-26.1.2" = _KCgg99b7;
+        "D99L9dEz" = _D99L9dEz;
+        "ViiMEIhN" = _ViiMEIhN;
+        "4pH3p6qZ" = _4pH3p6qZ;
+        "HblvLXhh" = _HblvLXhh;
+        "Gp6JdUxj" = _Gp6JdUxj;
+        "hWtJaaQn" = _hWtJaaQn;
+        "7YEzAmmh" = _7YEzAmmh;
+        "LWcrUDBU" = _LWcrUDBU;
+        "OcYBZ4cb" = _OcYBZ4cb;
+        "AXZ3U0k4" = _AXZ3U0k4;
+        "jP1vijh1" = _jP1vijh1;
+        "flN0r1T2" = _flN0r1T2;
+        "pSN9q7yR" = _pSN9q7yR;
+        "qtb7BvIy" = _qtb7BvIy;
+        "S4oYyfTH" = _S4oYyfTH;
+        "ZupMDBlb" = _ZupMDBlb;
+        "LxwPBXEs" = _LxwPBXEs;
+        "uP5Qi2nP" = _uP5Qi2nP;
+        "KUKyVzGR" = _KUKyVzGR;
+        "x94CuD6m" = _x94CuD6m;
+        "UWK4zo1D" = _UWK4zo1D;
+        "XwJNYw9E" = _XwJNYw9E;
+        "TjAzcfFJ" = _TjAzcfFJ;
+        "hFzZTyco" = _hFzZTyco;
+        "fabric-26.1.2" = _KUKyVzGR;
         "fabric-26.1" = _3djzpi3n;
         "fabric-26.1.1" = _3djzpi3n;
-        "fabric-1.21.1" = _pX3Y6ODG;
-        "fabric-26.2" = _q2rmQE0Y;
-        "fabric-26.3" = _XzmqQIMu;
+        "fabric-1.21.1" = _LxwPBXEs;
+        "fabric-26.2" = _UWK4zo1D;
+        "fabric-26.3" = _TjAzcfFJ;
         "neoforge-26.1" = _xubRb5Wy;
         "neoforge-26.1.1" = _xubRb5Wy;
-        "neoforge-26.1.2" = _39YsGYEW;
-        "neoforge-1.21.1" = _FnlZYs1U;
-        "neoforge-26.2" = _VzeYD3LL;
-        "neoforge-26.3" = _eZ1AG0wT;
+        "neoforge-26.1.2" = _x94CuD6m;
+        "neoforge-1.21.1" = _uP5Qi2nP;
+        "neoforge-26.2" = _XwJNYw9E;
+        "neoforge-26.3" = _hFzZTyco;
         "pkg-1.0.3" = _UdznZZ8u;
         "pkg-1.2.1-neo26.1.x" = _Huvqe7eo;
         "pkg-1.2.1-fa26.1.2" = _yylTqjxe;
@@ -882,7 +1026,10 @@ let
         "pkg-2.4.0" = _eZ1AG0wT;
         "pkg-2.4.0-b2" = _5y6yn1Xt;
         "pkg-2.4.0-b3" = _nMhB679a;
-        "default" = _eZ1AG0wT;
+        "pkg-2.4.1-b1" = _LWcrUDBU;
+        "pkg-2.4.1-b2" = _ZupMDBlb;
+        "pkg-2.4.1-b3" = _hFzZTyco;
+        "default" = _hFzZTyco;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sparkles-morpher";

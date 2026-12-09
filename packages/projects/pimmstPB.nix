@@ -71,6 +71,11 @@ let
             "file" = "offlinelan-2.0.0+1.21.11.jar";
             "hash" = "sha512-2nL1oHal0sHx9+5+cgIOOTIpT4WpwyYGxYuurH0GC4xdwtcGP1Wkq/g4iLVBDQE7LUu4zvoKn4amuqEnbSEUcg==";
         };
+        _iVWxVs08 = {
+            "id" = "iVWxVs08";
+            "file" = "offlinelan-2.0.0+26.4.jar";
+            "hash" = "sha512-DAy8MRERbuVpUpPwjD5kNgFQy1t9QpsVAFu8FBRH6fvT7D92Kg9b5ed1xktKw9ASoOEWocMTu35d6AiVphzcsw==";
+        };
     in {
         "AxY4jPZc" = _AxY4jPZc;
         "Sjy9GNBs" = _Sjy9GNBs;
@@ -86,6 +91,7 @@ let
         "6fKnvQgh" = _6fKnvQgh;
         "t7WEQX3W" = _t7WEQX3W;
         "YAallKr0" = _YAallKr0;
+        "iVWxVs08" = _iVWxVs08;
         "fabric-1.19" = _TUr44TBP;
         "fabric-1.19.1" = _TUr44TBP;
         "fabric-1.19.2" = _TUr44TBP;
@@ -134,13 +140,14 @@ let
         "fabric-1.15" = _t7WEQX3W;
         "fabric-1.15.1" = _t7WEQX3W;
         "fabric-1.15.2" = _t7WEQX3W;
+        "fabric-26.4" = _iVWxVs08;
         "pkg-1.1" = _AxY4jPZc;
         "pkg-1.1.1" = _Sjy9GNBs;
         "pkg-1.1.2" = _Lk7jQTsr;
         "pkg-1.2" = _LJvx8eU8;
         "pkg-1.2.1" = _U7x6oOxs;
-        "pkg-2.0.0" = _YAallKr0;
-        "default" = _YAallKr0;
+        "pkg-2.0.0" = _iVWxVs08;
+        "default" = _iVWxVs08;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "offlinelan";

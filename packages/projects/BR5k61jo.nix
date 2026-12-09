@@ -171,6 +171,11 @@ let
             "file" = "cookiejar-0.2.7+26.3.jar";
             "hash" = "sha512-bK2lLZSKWdvjLExpn1YuSpf48wESfzy3BoICfbj25JOjeqMh4NnMre1z2RMtWaHXQbHlzibzXLrKzGzfzS0/2g==";
         };
+        _AR3KPFcq = {
+            "id" = "AR3KPFcq";
+            "file" = "cookiejar-0.2.8+26.4.jar";
+            "hash" = "sha512-i72aGpzGCi1Ov3mJ+kW4SuckoQcPmLWwZaqxIWMdoaMvyfmHf/2ZlHH0UKqxQAI2lCm8d9fZAouEY03a2EKVOA==";
+        };
     in {
         "ZrzHv9Jk" = _ZrzHv9Jk;
         "t7QAU5gs" = _t7QAU5gs;
@@ -206,6 +211,7 @@ let
         "NkrtmIAI" = _NkrtmIAI;
         "jITfSU2v" = _jITfSU2v;
         "W1mQN1db" = _W1mQN1db;
+        "AR3KPFcq" = _AR3KPFcq;
         "fabric-24w05b" = _ZrzHv9Jk;
         "fabric-1.20.5" = _NkXsCRSE;
         "fabric-1.20.6" = _NkXsCRSE;
@@ -226,6 +232,7 @@ let
         "fabric-26.1.2" = _NkrtmIAI;
         "fabric-26.2" = _jITfSU2v;
         "fabric-26.3" = _W1mQN1db;
+        "fabric-26.4" = _AR3KPFcq;
         "pkg-0.1.0" = _ZrzHv9Jk;
         "pkg-0.1.1" = _t7QAU5gs;
         "pkg-0.1.2" = _ZG5mUwcM;
@@ -240,7 +247,8 @@ let
         "pkg-0.2.5" = _aV6cafRJ;
         "pkg-0.2.6" = _jITfSU2v;
         "pkg-0.2.7" = _W1mQN1db;
-        "default" = _W1mQN1db;
+        "pkg-0.2.8" = _AR3KPFcq;
+        "default" = _AR3KPFcq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cookiejar";

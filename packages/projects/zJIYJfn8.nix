@@ -106,6 +106,16 @@ let
             "file" = "catenary-0.8.0.jar";
             "hash" = "sha512-ZzQgW9diW/Z7FiLTXRMd/VP7n+5OyxkcAVmW62hKCASSZNg4MLKw973HMKlL23QtwutsvsXByKXbOy83qEYMuA==";
         };
+        _eYNlzN9T = {
+            "id" = "eYNlzN9T";
+            "file" = "catenary_v0.9.0_data_pack.zip";
+            "hash" = "sha512-OlbYYq27aa4Pyb83QHYffC2B9YSxuHNfAynfYtOVEFRYsGFPhX7hpHTozsC5atSihIyH7t/gx593OrPF1A7f+A==";
+        };
+        _5vZcGL3u = {
+            "id" = "5vZcGL3u";
+            "file" = "catenary-0.9.0.jar";
+            "hash" = "sha512-ZRuuagO8qxgHizcfhs0g2Qc+AgHC5g1bzFdDRZyoViR6VBU1lXy0P0qmp5F4SR2nddUJGw5Zb+a0lKXWkzFDng==";
+        };
     in {
         "MqY4D3nm" = _MqY4D3nm;
         "QyZao8xn" = _QyZao8xn;
@@ -128,6 +138,8 @@ let
         "CpY6ZNtU" = _CpY6ZNtU;
         "Ef6DLkdP" = _Ef6DLkdP;
         "Dedb9Cbt" = _Dedb9Cbt;
+        "eYNlzN9T" = _eYNlzN9T;
+        "5vZcGL3u" = _5vZcGL3u;
         "datapack-1.20" = _MqY4D3nm;
         "datapack-1.20.1" = _MqY4D3nm;
         "datapack-1.20.2" = _MqY4D3nm;
@@ -144,6 +156,7 @@ let
         "datapack-1.21.11" = _Ws3KPmI2;
         "datapack-26.2" = _fnSoFY9M;
         "datapack-26.3" = _Ef6DLkdP;
+        "datapack-26.4" = _eYNlzN9T;
         "fabric-1.21" = _vKCND7bB;
         "fabric-1.21.1" = _vKCND7bB;
         "fabric-1.21.4" = _Dx83KNes;
@@ -158,6 +171,7 @@ let
         "fabric-1.21.11" = _mn4xkIOJ;
         "fabric-26.2" = _CpY6ZNtU;
         "fabric-26.3" = _Dedb9Cbt;
+        "fabric-26.4" = _5vZcGL3u;
         "forge-1.21" = _vKCND7bB;
         "forge-1.21.1" = _vKCND7bB;
         "forge-1.21.4" = _Dx83KNes;
@@ -172,6 +186,7 @@ let
         "forge-1.21.11" = _mn4xkIOJ;
         "forge-26.2" = _CpY6ZNtU;
         "forge-26.3" = _Dedb9Cbt;
+        "forge-26.4" = _5vZcGL3u;
         "quilt-1.21" = _vKCND7bB;
         "quilt-1.21.1" = _vKCND7bB;
         "quilt-1.21.4" = _Dx83KNes;
@@ -186,6 +201,7 @@ let
         "quilt-1.21.11" = _mn4xkIOJ;
         "quilt-26.2" = _CpY6ZNtU;
         "quilt-26.3" = _Dedb9Cbt;
+        "quilt-26.4" = _5vZcGL3u;
         "neoforge-1.21.4" = _Dx83KNes;
         "neoforge-1.21.6" = _cJItfUyK;
         "neoforge-1.21.7" = _cJItfUyK;
@@ -198,6 +214,7 @@ let
         "neoforge-1.21.11" = _mn4xkIOJ;
         "neoforge-26.2" = _CpY6ZNtU;
         "neoforge-26.3" = _Dedb9Cbt;
+        "neoforge-26.4" = _5vZcGL3u;
         "pkg-0.1.3" = _MqY4D3nm;
         "pkg-0.2.0" = _QyZao8xn;
         "pkg-0.2.1" = _tldtP9iS;
@@ -219,7 +236,9 @@ let
         "pkg-0.7.0+mod" = _CpY6ZNtU;
         "pkg-0.8.0" = _Ef6DLkdP;
         "pkg-0.8.0+mod" = _Dedb9Cbt;
-        "default" = _Dedb9Cbt;
+        "pkg-0.9.0" = _eYNlzN9T;
+        "pkg-0.9.0+mod" = _5vZcGL3u;
+        "default" = _5vZcGL3u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "catenary";

@@ -436,6 +436,16 @@ let
             "file" = "Gamma-Utils-Fabric-3.2.2+mc26.3.jar";
             "hash" = "sha512-bMYClTe3dBrxx7Nqn0TiK/N5xIUcTUSRiswk0tdACdRznrGhKWB4rCuNPZQwCDuUUqFoBZ08oJA5RlatutAldQ==";
         };
+        _esIJFzMN = {
+            "id" = "esIJFzMN";
+            "file" = "Gamma-Utils-NeoForge-3.2.3+mc26.4.jar";
+            "hash" = "sha512-q6kojOPm7UJ6ctuj12Q4yKCq0OpBLHNALxFkMtihJYMjydZHjq6mGUzz7Y2p+LFLmL09NZSEEEdtnXDl5DHtjQ==";
+        };
+        _23ioFWTR = {
+            "id" = "23ioFWTR";
+            "file" = "Gamma-Utils-Fabric-3.2.3+mc26.4.jar";
+            "hash" = "sha512-e+AR19wE8YUfSGAnt209lGgXnVU7zQCtNsXPs7Y6D9YPbwKxYUS0LqXkvq36UeVA0+jf6n+DC2oCPrtgFsxsAg==";
+        };
     in {
         "5zo7kqIr" = _5zo7kqIr;
         "t0usXTBz" = _t0usXTBz;
@@ -524,6 +534,8 @@ let
         "TQcBePZN" = _TQcBePZN;
         "VL6KGEeX" = _VL6KGEeX;
         "k6ywOirE" = _k6ywOirE;
+        "esIJFzMN" = _esIJFzMN;
+        "23ioFWTR" = _23ioFWTR;
         "fabric-1.14.4" = _5zo7kqIr;
         "fabric-1.15.2" = _t0usXTBz;
         "fabric-1.16.5" = _mfPduW4W;
@@ -620,7 +632,8 @@ let
         "fabric-26.1.1" = _Peox6y34;
         "fabric-26.1.2" = _Peox6y34;
         "fabric-26.2" = _TQcBePZN;
-        "fabric-26.3" = _k6ywOirE;
+        "fabric-26.3" = _23ioFWTR;
+        "fabric-26.4" = _23ioFWTR;
         "quilt-1.18" = _MhWTvIyt;
         "quilt-1.18.1" = _MhWTvIyt;
         "quilt-1.18.2" = _MhWTvIyt;
@@ -696,7 +709,8 @@ let
         "neoforge-26.1.1" = _xae64m5x;
         "neoforge-26.1.2" = _xae64m5x;
         "neoforge-26.2" = _WzWFuisO;
-        "neoforge-26.3" = _VL6KGEeX;
+        "neoforge-26.3" = _esIJFzMN;
+        "neoforge-26.4" = _esIJFzMN;
         "pkg-1.1.1" = _5zo7kqIr;
         "pkg-1.2.1" = _t0usXTBz;
         "pkg-1.3.1" = _NpOwa80j;
@@ -784,7 +798,9 @@ let
         "pkg-3.1.3+Fabric" = _TQcBePZN;
         "pkg-3.2.2+NeoForge" = _VL6KGEeX;
         "pkg-3.2.2+Fabric" = _k6ywOirE;
-        "default" = _k6ywOirE;
+        "pkg-3.2.3+NeoForge" = _esIJFzMN;
+        "pkg-3.2.3+Fabric" = _23ioFWTR;
+        "default" = _23ioFWTR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gamma-utils";

@@ -76,6 +76,11 @@ let
             "file" = "The Titans Mod-1.21.4-NeoForge-1.0.0.6.jar";
             "hash" = "sha512-oFC3I7o0YXLYmBttvaKr420aL1HmR7FX7K/vZ7Xed2R7cpSmpwNfZittU+VbUPkN/hs+EQ3yQDufkz49ldP4kA==";
         };
+        _mK8ASYyC = {
+            "id" = "mK8ASYyC";
+            "file" = "The Titans Mod-1.21.4-NeoForge-1.0.0.6-fix.jar";
+            "hash" = "sha512-GV7r+8tWPJIrnLF/bPpf6hCYi6HZdAWHUIqbXE4ax/TqlE07d2/5j1oFOOcw5HFToyVVWU2vc+UUtvLJInf/mQ==";
+        };
     in {
         "xV68Eyyz" = _xV68Eyyz;
         "EyXCQ0QQ" = _EyXCQ0QQ;
@@ -92,7 +97,8 @@ let
         "LrrCVtyl" = _LrrCVtyl;
         "vO3e6KPt" = _vO3e6KPt;
         "nwKbUPWD" = _nwKbUPWD;
-        "neoforge-1.21.4" = _nwKbUPWD;
+        "mK8ASYyC" = _mK8ASYyC;
+        "neoforge-1.21.4" = _mK8ASYyC;
         "pkg-7M16D" = _xV68Eyyz;
         "pkg-7M24D" = _EyXCQ0QQ;
         "pkg-8M15D" = _56wXedp5;
@@ -108,7 +114,8 @@ let
         "pkg-1.0.0.4-fix" = _LrrCVtyl;
         "pkg-1.0.0.5" = _vO3e6KPt;
         "pkg-1.0.0.6" = _nwKbUPWD;
-        "default" = _nwKbUPWD;
+        "pkg-1.0.0.6-fix" = _mK8ASYyC;
+        "default" = _mK8ASYyC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neo-the-titans";

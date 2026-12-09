@@ -36,6 +36,16 @@ let
             "file" = "elder_tales-1.8.9.jar";
             "hash" = "sha512-X/26K45BXusMl7FmdmEZKbjukuNnkG37kKUJu98WyZV8csiYaHddc/SZPMqRpRJ+htjC7H9ZsuHIxXYP91ENfg==";
         };
+        _MRSVXiHN = {
+            "id" = "MRSVXiHN";
+            "file" = "elder_tales-1.9.8.jar";
+            "hash" = "sha512-0wl/KKlRS1aeubDnIEs4yFeahT+Ydq3xCOg9qAh9lsYqzQT51amj94ifRdm4jylJNKlBkLMFn1EdoWkby+qoTQ==";
+        };
+        _fki0Fw1o = {
+            "id" = "fki0Fw1o";
+            "file" = "elder_tales-1.9.9.jar";
+            "hash" = "sha512-2Q9d6Rwuu00JfmFcqSH0UhaBKajlfQs+7kK6eUscPKHPkSspwOM5/3mCskB66ZbQZsvdERNcQV6iOvLOMN+09A==";
+        };
     in {
         "PIBHESpe" = _PIBHESpe;
         "MIU4jQIW" = _MIU4jQIW;
@@ -44,7 +54,9 @@ let
         "8PfdyIcJ" = _8PfdyIcJ;
         "tmG51IIp" = _tmG51IIp;
         "oJRlMZuX" = _oJRlMZuX;
-        "forge-1.20.1" = _oJRlMZuX;
+        "MRSVXiHN" = _MRSVXiHN;
+        "fki0Fw1o" = _fki0Fw1o;
+        "forge-1.20.1" = _fki0Fw1o;
         "pkg-1.2.2" = _PIBHESpe;
         "pkg-1.3.6" = _MIU4jQIW;
         "pkg-1.3.9" = _HtIrCEVL;
@@ -52,7 +64,9 @@ let
         "pkg-1.5.1" = _8PfdyIcJ;
         "pkg-1.7.5" = _tmG51IIp;
         "pkg-1.8.9" = _oJRlMZuX;
-        "default" = _oJRlMZuX;
+        "pkg-1.9.8" = _MRSVXiHN;
+        "pkg-1.9.9" = _fki0Fw1o;
+        "default" = _fki0Fw1o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elder-tales";

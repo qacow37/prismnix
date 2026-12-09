@@ -111,6 +111,11 @@ let
             "file" = "crosshair_plus_dot-1.0.1-mc26.3.zip";
             "hash" = "sha512-9TjNkQKPGVT/iq88TOb0sME0ersbrTxXDmUkb7SrqWYSwF9gLWLuZsM1AzT0wFj1vQsYsgB1NqPR4/hxRV3yIg==";
         };
+        _7dNXT5DC = {
+            "id" = "7dNXT5DC";
+            "file" = "crosshair_plus_dot-1.0.1-mc26.4.zip";
+            "hash" = "sha512-yTuf/GQrivZFxX0rAqsfFOaL/HT/1ReicKWLSQ/WYH2JIN/fSNa/vth0mv4oX18SWMVJ0WCW70aoTWGFNp/bSQ==";
+        };
     in {
         "MpIBf3Bg" = _MpIBf3Bg;
         "68MoAFiX" = _68MoAFiX;
@@ -134,6 +139,7 @@ let
         "edKDv55n" = _edKDv55n;
         "qS1zhPW6" = _qS1zhPW6;
         "aYS8CTAP" = _aYS8CTAP;
+        "7dNXT5DC" = _7dNXT5DC;
         "minecraft-1.20.2" = _MpIBf3Bg;
         "minecraft-1.20.3" = _68MoAFiX;
         "minecraft-1.20.4" = _cwdF95zE;
@@ -156,8 +162,9 @@ let
         "minecraft-26.1.1" = _edKDv55n;
         "minecraft-26.1.2" = _qS1zhPW6;
         "minecraft-26.3" = _aYS8CTAP;
-        "pkg-1.0.1" = _aYS8CTAP;
-        "default" = _aYS8CTAP;
+        "minecraft-26.4" = _7dNXT5DC;
+        "pkg-1.0.1" = _7dNXT5DC;
+        "default" = _7dNXT5DC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-collective-plus-dot-crosshair";

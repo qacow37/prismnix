@@ -21,15 +21,21 @@ let
             "file" = "Dandelion X 26.3.zip";
             "hash" = "sha512-yPNMXMGtGK4XfEakmGeb5dAgSAvzdfNwWJlueixSa1Pvm+H5VZqwQsNLWKa3e/ztuCv58OSgCfKzdsojpqjjag==";
         };
+        _AofRKRhw = {
+            "id" = "AofRKRhw";
+            "file" = "Dandelion X 26.4.zip";
+            "hash" = "sha512-hU0m+/keh+24x+S+xNumDA7IBhYGio3UZR9vmk83brSZdVTB/VjRxkViPdsnO6EmVZLRagBZCyOqEm8xsIglpg==";
+        };
     in {
         "xEwPmKmf" = _xEwPmKmf;
         "fPJEuKsG" = _fPJEuKsG;
         "nBLlBjME" = _nBLlBjME;
         "VRysc2GY" = _VRysc2GY;
-        "minecraft-26.1" = _nBLlBjME;
-        "minecraft-26.1.1" = _nBLlBjME;
-        "minecraft-26.1.2" = _nBLlBjME;
-        "minecraft-26.2" = _nBLlBjME;
+        "AofRKRhw" = _AofRKRhw;
+        "minecraft-26.1" = _AofRKRhw;
+        "minecraft-26.1.1" = _AofRKRhw;
+        "minecraft-26.1.2" = _AofRKRhw;
+        "minecraft-26.2" = _AofRKRhw;
         "minecraft-1.21.4" = _VRysc2GY;
         "minecraft-1.21.5" = _VRysc2GY;
         "minecraft-1.21.6" = _VRysc2GY;
@@ -38,11 +44,13 @@ let
         "minecraft-1.21.9" = _VRysc2GY;
         "minecraft-1.21.10" = _VRysc2GY;
         "minecraft-1.21.11" = _VRysc2GY;
+        "minecraft-26.3" = _AofRKRhw;
         "pkg-26.1" = _xEwPmKmf;
         "pkg-26.1b" = _fPJEuKsG;
         "pkg-26.2" = _nBLlBjME;
         "pkg-26.3" = _VRysc2GY;
-        "default" = _VRysc2GY;
+        "pkg-26.4" = _AofRKRhw;
+        "default" = _AofRKRhw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dandelion-x";

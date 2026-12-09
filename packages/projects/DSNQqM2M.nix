@@ -101,6 +101,11 @@ let
             "file" = "Unshaded Blocks.zip";
             "hash" = "sha512-hurRsI+r/zRZ42y6zDW6bA0AtJYt+Q9GXA4x8Pbk2ab70xqK/uW8aUXln/ceJ219Trz8/r6s2BMQdq61att+Iw==";
         };
+        _rWNcRlnS = {
+            "id" = "rWNcRlnS";
+            "file" = "Unshaded Blocks.zip";
+            "hash" = "sha512-z0NLAT5wmtgIdDl4PgjexijI7p2vULTit48O9o62F+OU+hkz/4tpAKoHpiThFGazAy/AaIUx+56kpumlimhuUw==";
+        };
     in {
         "Lr18a7hj" = _Lr18a7hj;
         "XERzr2FD" = _XERzr2FD;
@@ -122,6 +127,7 @@ let
         "DncI2DaD" = _DncI2DaD;
         "k814JI8s" = _k814JI8s;
         "XocqXWDQ" = _XocqXWDQ;
+        "rWNcRlnS" = _rWNcRlnS;
         "minecraft-1.16" = _Td5C3Q7l;
         "minecraft-1.16.1" = _Td5C3Q7l;
         "minecraft-1.16.2" = _Td5C3Q7l;
@@ -196,6 +202,7 @@ let
         "minecraft-26.3-snapshot-4" = _k814JI8s;
         "minecraft-26.3-snapshot-5" = _k814JI8s;
         "minecraft-26.3" = _XocqXWDQ;
+        "minecraft-26.4" = _rWNcRlnS;
         "pkg-1" = _Lr18a7hj;
         "pkg-2" = _XERzr2FD;
         "pkg-2.1" = _Td5C3Q7l;
@@ -216,7 +223,8 @@ let
         "pkg-26.2" = _DncI2DaD;
         "pkg-26.3" = _k814JI8s;
         "pkg-26.3-v2" = _XocqXWDQ;
-        "default" = _XocqXWDQ;
+        "pkg-26.4" = _rWNcRlnS;
+        "default" = _rWNcRlnS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unshaded-blocks";

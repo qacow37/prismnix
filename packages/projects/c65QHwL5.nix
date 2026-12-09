@@ -226,6 +226,11 @@ let
             "file" = "subtlyd-5.0.2.jar";
             "hash" = "sha512-Ip5OBLHZfr10jcB+ItGGxtJLGmRRjuQM4OR/EBJhHQzTDZB6z4qjt9DtTcyzflWchZNVW8xEszTn7+7P6RIKLw==";
         };
+        _IgW8inOn = {
+            "id" = "IgW8inOn";
+            "file" = "subtlyd-6.0.jar";
+            "hash" = "sha512-rC8jwoCX+J8PdJEP8+r/tCGGkZLpOSSP7X575a1OX2cGwsgqJLnbSC8pTvRWVuZ5V58cNoZvulsQttW9TDjfkw==";
+        };
     in {
         "WkbjNQeZ" = _WkbjNQeZ;
         "xOLyHKCT" = _xOLyHKCT;
@@ -272,6 +277,7 @@ let
         "uHMahqgk" = _uHMahqgk;
         "RpZRceLF" = _RpZRceLF;
         "Zgxu2Wug" = _Zgxu2Wug;
+        "IgW8inOn" = _IgW8inOn;
         "fabric-25w41a" = _WkbjNQeZ;
         "fabric-1.21.10" = _URAMOjlh;
         "fabric-25w42a" = _MK65qKbz;
@@ -303,6 +309,7 @@ let
         "fabric-26.3-snapshot-8" = _mE0XTvkH;
         "fabric-26.3-pre-2" = _CF8cEZQX;
         "fabric-26.3" = _Zgxu2Wug;
+        "fabric-26.4" = _IgW8inOn;
         "pkg-1.0.0-alpha.2" = _xOLyHKCT;
         "pkg-1.0.0-alpha.4" = _hsfQIOKF;
         "pkg-1.0.0+25w42a" = _MK65qKbz;
@@ -347,7 +354,8 @@ let
         "pkg-5.0" = _uHMahqgk;
         "pkg-5.0.1" = _RpZRceLF;
         "pkg-5.0.2" = _Zgxu2Wug;
-        "default" = _Zgxu2Wug;
+        "pkg-6.0" = _IgW8inOn;
+        "default" = _IgW8inOn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "subtly-dungeons";

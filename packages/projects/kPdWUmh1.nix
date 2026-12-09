@@ -51,6 +51,11 @@ let
             "file" = "Pretty Dark UI(26.3).zip";
             "hash" = "sha512-w2f1RhmabgQlKrQSny0ORwx9PD64d7qdXWPR09ZtwXU+aOeCe6QY/f8nn7JWtl0kjEOejX9v7Z5Cu+hsonFSyQ==";
         };
+        _BkoEJtSy = {
+            "id" = "BkoEJtSy";
+            "file" = "Pretty Dark UI(26.4).zip";
+            "hash" = "sha512-Bz0nip0vzNoD8W1fTXLg4DU2ZnbsfsYSrZ7V2Pw0z8uzUU1kHlG7cWUybXT7uE4nB21RBD+Fz8Eq07uD/K1xHw==";
+        };
     in {
         "Wy5f7arf" = _Wy5f7arf;
         "AUsZqL1v" = _AUsZqL1v;
@@ -62,6 +67,7 @@ let
         "EvSIBTCh" = _EvSIBTCh;
         "xkTS3Ker" = _xkTS3Ker;
         "eux89YaW" = _eux89YaW;
+        "BkoEJtSy" = _BkoEJtSy;
         "minecraft-1.21.10" = _5qq0pFP2;
         "minecraft-1.21.9" = _5qq0pFP2;
         "minecraft-1.21" = _5qq0pFP2;
@@ -131,6 +137,7 @@ let
         "minecraft-26.1.2" = _xkTS3Ker;
         "minecraft-26.2" = _xkTS3Ker;
         "minecraft-26.3" = _eux89YaW;
+        "minecraft-26.4" = _BkoEJtSy;
         "pkg-1.0" = _Wy5f7arf;
         "pkg-1.1" = _AUsZqL1v;
         "pkg-1.2" = _j00ccOgF;
@@ -141,7 +148,8 @@ let
         "pkg-1.21.11-26.1.2" = _EvSIBTCh;
         "pkg-1.21.11-26.2" = _xkTS3Ker;
         "pkg-26.3" = _eux89YaW;
-        "default" = _eux89YaW;
+        "pkg-26.4" = _BkoEJtSy;
+        "default" = _BkoEJtSy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pretty-dark-ui";

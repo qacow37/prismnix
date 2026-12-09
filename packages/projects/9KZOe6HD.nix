@@ -2351,6 +2351,16 @@ let
             "file" = "movingelevators-1.4.13-forge-mc26.3.jar";
             "hash" = "sha512-XgyQ4BvcdNkTeJ61Nv+C0QHv/mjf0Vourr7kvtPTAWOegKm3/AAlYbEdqPo+s8A/JorkdyCIzxMeOc0DGiZ6XQ==";
         };
+        _3fPbX4tM = {
+            "id" = "3fPbX4tM";
+            "file" = "movingelevators-1.4.13-fabric-mc26.4.jar";
+            "hash" = "sha512-1PpASAJ8QjMtm38nycBnMG1mejdW7UT7VeG7sEcf7mdHary4zdQaG4ONMkui+WErRfz4ZAbMtTtIpqxDOtsTmg==";
+        };
+        _TgABezpL = {
+            "id" = "TgABezpL";
+            "file" = "movingelevators-1.4.13-neoforge-mc26.4.jar";
+            "hash" = "sha512-tqFpXOSu2X4+U1oswsY0vtPYPZpEzNPdFlCDbtivBaZie+sOzkqPpWURc2lRd18KMaQK3ijrQetONEGa1O9RXQ==";
+        };
     in {
         "VXWwBiXr" = _VXWwBiXr;
         "mSBnbC3K" = _mSBnbC3K;
@@ -2822,6 +2832,8 @@ let
         "sQf9JrqT" = _sQf9JrqT;
         "KippqYa1" = _KippqYa1;
         "1WXUVivy" = _1WXUVivy;
+        "3fPbX4tM" = _3fPbX4tM;
+        "TgABezpL" = _TgABezpL;
         "forge-1.12" = _jerpBQ3N;
         "forge-1.12.1" = _jerpBQ3N;
         "forge-1.12.2" = _jerpBQ3N;
@@ -2902,6 +2914,7 @@ let
         "fabric-26.1.2" = _UCD6MFm1;
         "fabric-26.2" = _cpkGQY4v;
         "fabric-26.3" = _RmKloWzP;
+        "fabric-26.4" = _3fPbX4tM;
         "neoforge-1.12" = _YDfniue0;
         "neoforge-1.12.1" = _YDfniue0;
         "neoforge-1.12.2" = _YDfniue0;
@@ -2953,6 +2966,7 @@ let
         "neoforge-26.1.2" = _cVLjo99j;
         "neoforge-26.2" = _sQf9JrqT;
         "neoforge-26.3" = _KippqYa1;
+        "neoforge-26.4" = _TgABezpL;
         "quilt-1.18" = _Iszzyy3j;
         "quilt-1.18.1" = _Iszzyy3j;
         "quilt-1.18.2" = _Iszzyy3j;
@@ -2982,6 +2996,7 @@ let
         "quilt-26.1.2" = _UCD6MFm1;
         "quilt-26.2" = _cpkGQY4v;
         "quilt-26.3" = _RmKloWzP;
+        "quilt-26.4" = _3fPbX4tM;
         "pkg-1.3.8-forge-mc1.12" = _VXWwBiXr;
         "pkg-1.3.8-forge-mc1.14" = _mSBnbC3K;
         "pkg-1.3.8-forge-mc1.15" = _4bTD97dD;
@@ -3448,7 +3463,9 @@ let
         "pkg-1.4.13-neoforge-mc26.2" = _sQf9JrqT;
         "pkg-1.4.13-neoforge-mc26.3" = _KippqYa1;
         "pkg-1.4.13-forge-mc26.3" = _1WXUVivy;
-        "default" = _1WXUVivy;
+        "pkg-1.4.13-fabric-mc26.4" = _3fPbX4tM;
+        "pkg-1.4.13-neoforge-mc26.4" = _TgABezpL;
+        "default" = _TgABezpL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moving-elevators";

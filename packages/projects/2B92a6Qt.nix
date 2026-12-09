@@ -146,6 +146,16 @@ let
             "file" = "anti-grief-creepers-1.1.7.jar";
             "hash" = "sha512-vqAI9QYX9AofWfO7Gm73GSjhAAOkRCvaE+Go3M3THziLaTUZ2xPf8l7gtGSM+cc4eoceOBGg82Xi657jtMlJPQ==";
         };
+        _4xvX3Kz2 = {
+            "id" = "4xvX3Kz2";
+            "file" = "anti-grief-creepers-1.0.9.7-fc.jar";
+            "hash" = "sha512-86j1iamzPglW2tiv1VrvYgz9op7H54xK5ImR7HsEsohhxrAyeMKnKA6pC2o73PhP+peQrIKx9PFiBF3zYXF1gQ==";
+        };
+        _WXqks6oC = {
+            "id" = "WXqks6oC";
+            "file" = "anti-grief-creepers-1.2.0.jar";
+            "hash" = "sha512-RDxJWA2cPA+l3UyQm3a4mh65N5WHsSH/U+68JQhHgTj+aDSQx0kPeFdlmutLKZkAIO4/6eVpp0Kniw7Bs+zHJw==";
+        };
     in {
         "GB66vkAi" = _GB66vkAi;
         "6HpskWmK" = _6HpskWmK;
@@ -176,6 +186,8 @@ let
         "guxhKNvh" = _guxhKNvh;
         "B7pS8qgt" = _B7pS8qgt;
         "BipS21g6" = _BipS21g6;
+        "4xvX3Kz2" = _4xvX3Kz2;
+        "WXqks6oC" = _WXqks6oC;
         "fabric-1.20" = _GB66vkAi;
         "fabric-1.20.1" = _GB66vkAi;
         "fabric-1.20.2" = _6HpskWmK;
@@ -190,7 +202,7 @@ let
         "fabric-26.1.1" = _6q5cAg9Q;
         "fabric-26.1.2" = _6q5cAg9Q;
         "fabric-26.2" = _faw0OQC9;
-        "fabric-26.3" = _B7pS8qgt;
+        "fabric-26.3" = _4xvX3Kz2;
         "fabric-26.4-snapshot-1" = _anuapDXR;
         "fabric-26.4-snapshot-2" = _jvf4Hi7G;
         "fabric-26.4-snapshot-3" = _XLYBwTfm;
@@ -199,6 +211,7 @@ let
         "fabric-26.4-snapshot-6" = _J0KMrJqp;
         "fabric-26.4-snapshot-7" = _guxhKNvh;
         "fabric-26.4-snapshot-8" = _BipS21g6;
+        "fabric-26.4-rc-1" = _WXqks6oC;
         "forge-1.20" = _g5Mavfm6;
         "forge-1.20.1" = _g5Mavfm6;
         "forge-1.20.2" = _g5Mavfm6;
@@ -244,7 +257,9 @@ let
         "pkg-1.1.6-fc" = _guxhKNvh;
         "pkg-1.0.9.6-fc" = _B7pS8qgt;
         "pkg-1.1.7-fc" = _BipS21g6;
-        "default" = _BipS21g6;
+        "pkg-1.0.9.7-fc" = _4xvX3Kz2;
+        "pkg-1.2.0-fc" = _WXqks6oC;
+        "default" = _WXqks6oC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anti-grief-creepers";

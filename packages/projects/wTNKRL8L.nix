@@ -51,6 +51,16 @@ let
             "file" = "cheaper-shelves-1.1.0.jar";
             "hash" = "sha512-Kia6Ry39CUNG1rV5dWF81FcXSx+7Trv5cyRzeRZV3hfZFeDdDKTHNTNfHLIf5EqLJtDX79JAeE8bGxD+Zbs9eQ==";
         };
+        _6Yc0IP59 = {
+            "id" = "6Yc0IP59";
+            "file" = "cheaper-shelves-1.1.0-mc26.4.zip";
+            "hash" = "sha512-LPCBwhxlGECJPNy2i+8j031t/vid6rZ4WG7MTsRG0x/PwqH352tWrz0rj6KGY7rrMj3tG0Nv9aejff/tXRtx2w==";
+        };
+        _FPnhHwmr = {
+            "id" = "FPnhHwmr";
+            "file" = "cheaper-shelves-1.1.0.jar";
+            "hash" = "sha512-UReMQAr645Nqf8AIzPdwHoOMjUVFT2cnzYbzYibdREb0DNnSWhMPS45rr7roap/7Y5itxvtE9qFHVdQt1yJ8vw==";
+        };
     in {
         "dYWEXzv9" = _dYWEXzv9;
         "FXingrw9" = _FXingrw9;
@@ -62,6 +72,8 @@ let
         "QmUxvpJf" = _QmUxvpJf;
         "ZE5XSbBE" = _ZE5XSbBE;
         "O2Ucmbxk" = _O2Ucmbxk;
+        "6Yc0IP59" = _6Yc0IP59;
+        "FPnhHwmr" = _FPnhHwmr;
         "datapack-1.21.9" = _dYWEXzv9;
         "datapack-1.21.10" = _dYWEXzv9;
         "datapack-1.21.11" = _ETrMydWP;
@@ -70,6 +82,7 @@ let
         "datapack-26.1.2" = _znYcK2Wg;
         "datapack-26.2" = _eNxHSWur;
         "datapack-26.3" = _ZE5XSbBE;
+        "datapack-26.4" = _6Yc0IP59;
         "fabric-1.21.9" = _FXingrw9;
         "fabric-1.21.10" = _FXingrw9;
         "fabric-1.21.11" = _q8IKFEkw;
@@ -78,6 +91,7 @@ let
         "fabric-26.1.2" = _LIa5HN6r;
         "fabric-26.2" = _QmUxvpJf;
         "fabric-26.3" = _O2Ucmbxk;
+        "fabric-26.4" = _FPnhHwmr;
         "forge-1.21.9" = _FXingrw9;
         "forge-1.21.10" = _FXingrw9;
         "forge-1.21.11" = _q8IKFEkw;
@@ -86,6 +100,7 @@ let
         "forge-26.1.2" = _LIa5HN6r;
         "forge-26.2" = _QmUxvpJf;
         "forge-26.3" = _O2Ucmbxk;
+        "forge-26.4" = _FPnhHwmr;
         "neoforge-1.21.9" = _FXingrw9;
         "neoforge-1.21.10" = _FXingrw9;
         "neoforge-1.21.11" = _q8IKFEkw;
@@ -94,6 +109,7 @@ let
         "neoforge-26.1.2" = _LIa5HN6r;
         "neoforge-26.2" = _QmUxvpJf;
         "neoforge-26.3" = _O2Ucmbxk;
+        "neoforge-26.4" = _FPnhHwmr;
         "quilt-1.21.9" = _FXingrw9;
         "quilt-1.21.10" = _FXingrw9;
         "quilt-1.21.11" = _q8IKFEkw;
@@ -102,6 +118,7 @@ let
         "quilt-26.1.2" = _LIa5HN6r;
         "quilt-26.2" = _QmUxvpJf;
         "quilt-26.3" = _O2Ucmbxk;
+        "quilt-26.4" = _FPnhHwmr;
         "pkg-88.0" = _dYWEXzv9;
         "pkg-88.0+mod" = _FXingrw9;
         "pkg-94.1" = _ETrMydWP;
@@ -110,9 +127,9 @@ let
         "pkg-101.1+mod" = _LIa5HN6r;
         "pkg-107.1" = _eNxHSWur;
         "pkg-107.1+mod" = _QmUxvpJf;
-        "pkg-1.1.0" = _ZE5XSbBE;
-        "pkg-1.1.0+mod" = _O2Ucmbxk;
-        "default" = _O2Ucmbxk;
+        "pkg-1.1.0" = _6Yc0IP59;
+        "pkg-1.1.0+mod" = _FPnhHwmr;
+        "default" = _FPnhHwmr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cheaper-shelves";

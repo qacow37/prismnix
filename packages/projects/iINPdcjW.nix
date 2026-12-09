@@ -181,6 +181,16 @@ let
             "file" = "coalnuggets-fabric-1.1.0+26.3.jar";
             "hash" = "sha512-CrTGu1qL2jAYxJEXTcGyvb7bPTPgNlVI2wDMbwHyW4m6f/LE3Rjk2bUR3zrOenTs9tfXNX2OENdr8okVRAc+LA==";
         };
+        _1ateSyL4 = {
+            "id" = "1ateSyL4";
+            "file" = "coalnuggets-neoforge-1.1.0+26.3.jar";
+            "hash" = "sha512-Qd1YKzTmHVRtZma+hf78j/56gPhhgSPDBGcScNC3XKNoOS9WdBOtudCZLkOEd11hWNayJJ/pl0LzSzIyiSUY7w==";
+        };
+        _QM7Y1W6M = {
+            "id" = "QM7Y1W6M";
+            "file" = "coalnuggets-fabric-1.1.0+26.4.jar";
+            "hash" = "sha512-GZRoCSI4QlWctlUs4hcAlL/axZxZqSSu5lkweXhcZx2HOnu6s52J0VgzlQ5eXYQrr53ZAzOFI0zHu+OJpGjqNA==";
+        };
     in {
         "OKCkw8hE" = _OKCkw8hE;
         "NJvizYfM" = _NJvizYfM;
@@ -218,6 +228,8 @@ let
         "kSAcawBp" = _kSAcawBp;
         "9SdRXfoP" = _9SdRXfoP;
         "A4oQugyI" = _A4oQugyI;
+        "1ateSyL4" = _1ateSyL4;
+        "QM7Y1W6M" = _QM7Y1W6M;
         "fabric-1.21.1" = _zV6a5Gnw;
         "fabric-1.21.8" = _NJvizYfM;
         "fabric-1.21.9" = _lP77HxTR;
@@ -229,6 +241,7 @@ let
         "fabric-26.2" = _kSAcawBp;
         "fabric-1.21" = _zV6a5Gnw;
         "fabric-26.3" = _A4oQugyI;
+        "fabric-26.4" = _QM7Y1W6M;
         "neoforge-1.21.11" = _O9C9ZEZ9;
         "neoforge-1.21.10" = _9JblF6Ox;
         "neoforge-1.21.1" = _weRojyDr;
@@ -237,6 +250,7 @@ let
         "neoforge-26.1.2" = _nGdsATDt;
         "neoforge-26.2" = _RsHRtKHk;
         "neoforge-1.21" = _weRojyDr;
+        "neoforge-26.3" = _1ateSyL4;
         "pkg-1.0.0+1.21.1" = _OKCkw8hE;
         "pkg-1.0.0+1.21.8" = _NJvizYfM;
         "pkg-1.0.0+1.21.9" = _lP77HxTR;
@@ -269,8 +283,9 @@ let
         "pkg-1.1.0+26.2" = _kSAcawBp;
         "pkg-1.1.0+26.1.2" = _9SdRXfoP;
         "pkg-1.1.0+1.21.1" = _zV6a5Gnw;
-        "pkg-1.1.0+26.3" = _A4oQugyI;
-        "default" = _A4oQugyI;
+        "pkg-1.1.0+26.3" = _1ateSyL4;
+        "pkg-1.1.0+26.4" = _QM7Y1W6M;
+        "default" = _QM7Y1W6M;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coal-nuggets";

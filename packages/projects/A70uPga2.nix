@@ -436,6 +436,346 @@ let
             "file" = "colorful_redstone_lamps-1.0.8-mc26.3-neoforge.jar";
             "hash" = "sha512-zcn/Ts51ak+jcESbY21i0BEMWyIMI8SfcaUIlH6f78K5f9SAfl1TFb/dV2hNLhEjvqmR5A/vGSugV6LQ5qK3mQ==";
         };
+        _D8Dpqk8Q = {
+            "id" = "D8Dpqk8Q";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.1-fabric.jar";
+            "hash" = "sha512-rOsZ03nh8IFimVAq9sK/9wow+FMvkYeF9NtMDnrFwyozk7Ej08XDlsqk0ai0kw9a5FF+4EtR5T4JHjnZ0ekpuw==";
+        };
+        _JjHw4Kik = {
+            "id" = "JjHw4Kik";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-IAcgWTaQFHYWEsfWoC6YbRIoBFPQ/YF4EebWVjF9NZqKtcXR4C5vgH+Ju9br9YQU6IRz3NxQejpC/svcphzn0w==";
+        };
+        _NMLkmltA = {
+            "id" = "NMLkmltA";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.2-fabric.jar";
+            "hash" = "sha512-bF2L+IPYrTXWu0GiMdq45mSJaerDxIc72R02YfqEnX00owFSMQHCgzPNsY38zuitH8Gq+9wO7ZYVSddY05cRiA==";
+        };
+        _Xd4zwiPP = {
+            "id" = "Xd4zwiPP";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.2-neoforge.jar";
+            "hash" = "sha512-VgXS/RRMFBs9Y/JzUiqbIX+sg/axrUOZdJoe2fcPUGffRmC7IVkBMyDPPUCI0E1kdCN1QYpW/5AWzh1zvAyIrA==";
+        };
+        _7Y6w3JDl = {
+            "id" = "7Y6w3JDl";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.3-fabric.jar";
+            "hash" = "sha512-zPSWKisZnsFAx6ygkdN7RFrK74WA9/pl053Ws2798emQRchBS0syDP+shmZqmBHBL6A3xD3TuDbQdaScfV388A==";
+        };
+        _CWOrflPj = {
+            "id" = "CWOrflPj";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.3-neoforge.jar";
+            "hash" = "sha512-b/Ie1F1khIJ5lbSVQWiRtKcPBCDNwiJyGe+5fcQf4Ah/XQijbMkOmlrTWVgGlO5VOWV3CaNTN4d5PyxoHyWbXw==";
+        };
+        _bQU1KSKT = {
+            "id" = "bQU1KSKT";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.4-fabric.jar";
+            "hash" = "sha512-YCdEvgMekEs4e5BgAKwsEGz96oayZlr9IOmUR7WbhChoGXDACNk4qEC8uurcdJ7wpmK5AhQt8j+HJre4zmb4mg==";
+        };
+        _ftupqhxq = {
+            "id" = "ftupqhxq";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.4-neoforge.jar";
+            "hash" = "sha512-ThPVEX2u5vdQTsLyG/r/foM/RSUd0nK+U/4oOsDYNmJF7VEixvPx9JeKumf3XT14BYKhhbtZtcG7Wqa9V9UTVg==";
+        };
+        _i5vU6BmR = {
+            "id" = "i5vU6BmR";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.5-fabric.jar";
+            "hash" = "sha512-eORVmvitwc7BvW/ovrWGzjwqllNQdSIYVlZu2uAt568qw1+FBVxpKwTv9A4PDKBZlSJhZe5lsa2kf+4eksdsnw==";
+        };
+        _NuUxKpQb = {
+            "id" = "NuUxKpQb";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.5-neoforge.jar";
+            "hash" = "sha512-Q3dSZz3DTVFEn4oF1Jil4Pnj/dg7KZ12GiMsZ4NBFCHXcSPS3v0jPXDW1LCHSZnyObcW9e2IQVd7NhszNMZoSA==";
+        };
+        _UdNSHwf6 = {
+            "id" = "UdNSHwf6";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.6-fabric.jar";
+            "hash" = "sha512-l4SrkUk3jVTUk/UKJiflm9WBpxBVTRgkXmmgJlPM0fzf9fjUFm6UyUy/fEyYCCl0hi1dqQDtolosEoD7yoe2PQ==";
+        };
+        _G96Z0jUB = {
+            "id" = "G96Z0jUB";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.6-neoforge.jar";
+            "hash" = "sha512-3N72+pVUwFDnd//ZQv4Ga1dvfcnYXJCN59+KeRriHLOObx140JOf8XdfnUuqIsdcAOmWa0dRall0A03lINM/lw==";
+        };
+        _wUJikodP = {
+            "id" = "wUJikodP";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.7-fabric.jar";
+            "hash" = "sha512-bbg/CzXbMzXjmFTFVqc2kYv1OT+VaBlZOmjZ+ol250bIyIosfL/8PElaHEPNuJ0SEUVmCrsd6whsJ+1lXGmaPw==";
+        };
+        _99sRwhRN = {
+            "id" = "99sRwhRN";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.7-neoforge.jar";
+            "hash" = "sha512-qe9pzGNrEN8AcyfTP1p2Es/cI5yCcV0mCKhsZGwMDGmJLn3mlLGhLfYPgdXT8cEuxl9Vd8RU+o2WMl3e1JiAlw==";
+        };
+        _yAUxyJkW = {
+            "id" = "yAUxyJkW";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.8-fabric.jar";
+            "hash" = "sha512-+X9m2dYqaluH2tWkPH4bbhEaM3rpy9l2SbDwahp+JZIOPt8SlLHKrq4cmChLHKpnerVznu8wwh6YL/cHG+ynpw==";
+        };
+        _stzwu3tW = {
+            "id" = "stzwu3tW";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.8-neoforge.jar";
+            "hash" = "sha512-/aEW3LU4JX+iDwk1E4rX2bVS3gcJSYl6LwQMerLhZisbBRJ88XQcmeTI5KmS29akEGHiIG1AuRRl64broaU8KQ==";
+        };
+        _WfRqaKWV = {
+            "id" = "WfRqaKWV";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.9-fabric.jar";
+            "hash" = "sha512-pzNjxxsjzGkqnn/Lq74tURIr9BpTx2hbWfjS15dLpqvAMZXOMXo4vYgb5VUPaIwV9mVLet003C2tbaY7s2Fx+w==";
+        };
+        _RcnoaEJX = {
+            "id" = "RcnoaEJX";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.9-neoforge.jar";
+            "hash" = "sha512-JXeAi75xxdVA/rr6btvy4w0klC2cnuXrFDO6iIphgqtDBeDAYYiFXPra+cAOxuy1WA0LSha/fyVD9Lzt3KyTmA==";
+        };
+        _gOtLHDjO = {
+            "id" = "gOtLHDjO";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.10-fabric.jar";
+            "hash" = "sha512-6RmPCvHpvBYrh1vf5bK37hVGtNj9rLMKwd9ZZ0NLEjH491CT6pr5U0MPW6d3TjGt3ObCV2ept56Zi2BU4GPJig==";
+        };
+        _2TylDd7q = {
+            "id" = "2TylDd7q";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.10-neoforge.jar";
+            "hash" = "sha512-lraDLbR+YfgZZq/oCJIHAaYftbptqIPFLCVs32PQvKFJE6aad7zQ7wyyGXUvandgpduw7guoW2giDqMZk7RRhA==";
+        };
+        _kJs2TIho = {
+            "id" = "kJs2TIho";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.11-fabric.jar";
+            "hash" = "sha512-DpJ0D/yb6SHXHXII8EVbEnjaZMV1/QhDh918vNneH3VWksR3T3GLc05eXDRFtb7g0MmbnAqJI2juQNyoCUQLrA==";
+        };
+        _a4UHWRlO = {
+            "id" = "a4UHWRlO";
+            "file" = "colorful_redstone_lamps-1.0.9-mc1.21.11-neoforge.jar";
+            "hash" = "sha512-OrdOsrjnKZfOHmF6PMlglr+tsVO/XFtWdDwkIQMZwm37zqMGZCmyEVb7xAq9El26o62HOv6JvCHw4S2MWmnpKw==";
+        };
+        _jQ5aXKFK = {
+            "id" = "jQ5aXKFK";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.1-fabric.jar";
+            "hash" = "sha512-wkt6Wxa9I8ms9SHX/MW10XkdChfrlS+mCum3MUGio6jcvlZ6j2GCM9dZeYSaf4qk6hBEEMK4iEKPjifxN9SO1w==";
+        };
+        _NfXzMuDb = {
+            "id" = "NfXzMuDb";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.1-neoforge.jar";
+            "hash" = "sha512-1MfGm6sMPqq6j/e2YenoQ/q1+PQZcmuImY4KgG1wb3xhI2Yfwm9pZpx9fdPCXaUyAiv/e+7aJXpqftwyfhG6ig==";
+        };
+        _I7yFdKk1 = {
+            "id" = "I7yFdKk1";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.1.1-fabric.jar";
+            "hash" = "sha512-JsDjimpO2pi5SadFUmkB4Fe2muKQkZ78ZFM8oDw2gXeD71rmdbZeGGZkivnih9zwvZjcCclKU9Hgooj5yinTcA==";
+        };
+        _tB5odhXX = {
+            "id" = "tB5odhXX";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.1.1-neoforge.jar";
+            "hash" = "sha512-mTf0GljoTEkPMY7iRrYzD7ZO5m2kcyb3uJhtFVnH2Nu89ERKmjnvLC3PydiuVaV36AWSq5xTVgmlFi+5NayN2Q==";
+        };
+        _CpcBhQX1 = {
+            "id" = "CpcBhQX1";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.1.2-fabric.jar";
+            "hash" = "sha512-FEPyJsFis9tmBIaKWYl9cPqnMURw12StC8yz/dwSM9Xyv7DMk7czIzMBqa47jNkrjmg+vTKw3GCkXh4c41VaMA==";
+        };
+        _7RR2TYY9 = {
+            "id" = "7RR2TYY9";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.1.2-neoforge.jar";
+            "hash" = "sha512-PG8OZqbEIpwKoS/nyA/C88kD5u0Jk8gf+0gHe2dw7+bsTtN4aZuxhXLpLliyKzfIjKPkr5EkpqEaxC0slIYP2A==";
+        };
+        _A23w3gP8 = {
+            "id" = "A23w3gP8";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.2-fabric.jar";
+            "hash" = "sha512-WgPAeQ++36B+GgftW86lLz4TwycayxyNYI4CEmMx6DLCCFqaG4vUuMbtuLywReb6Gk9xvyyGlUuQolEu4UTjuQ==";
+        };
+        _qrVbAlPM = {
+            "id" = "qrVbAlPM";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.2-neoforge.jar";
+            "hash" = "sha512-4wmimU7OGuSs8P9BbnpMK9uoLM/b8LeMlloGY4Xwc0vysXe4Wd/Gezn86KQrZY4R8bHZKNxbKkFq8QS/42az0Q==";
+        };
+        _H7rWSbs2 = {
+            "id" = "H7rWSbs2";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.3-fabric.jar";
+            "hash" = "sha512-3W/hOkdFGxwTjP3a7K4VordbOL4dBQit63pIok4b8Sd7L+AY/FiX/NWZ8/FdReDvJkK2H08F6KdOEG+t4w943A==";
+        };
+        _cmPc9ew1 = {
+            "id" = "cmPc9ew1";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.3-neoforge.jar";
+            "hash" = "sha512-dA72eIg1Hy/SonZ3gNImAa9ay1Ut8AUPHY7DSuEm+i07bU9Pkw0y0VFiK9kJqPwSP3ZmPv7XC7YKTbbGnjl8cQ==";
+        };
+        _K1tCZehx = {
+            "id" = "K1tCZehx";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.4-fabric.jar";
+            "hash" = "sha512-VhmftKunvBJHG3dYfzDeEuMeDwt2tRYxZVXzCgIR1T+Zu6qgvBV6yCPtaqKiy3TAqsMuJ+JAxGtf/wLzoXgxUQ==";
+        };
+        _gigWZzTA = {
+            "id" = "gigWZzTA";
+            "file" = "colorful_redstone_lamps-1.0.9-mc26.4-neoforge.jar";
+            "hash" = "sha512-RiRzp89+bWh8Vxp4zkJRZZCi7JMa/GvoWqZ7P2TA/lz0/pTheQ7f+5jBMZL0FMJMWGFvUcGkgJezI/o05ViKQw==";
+        };
+        _OivcdVC7 = {
+            "id" = "OivcdVC7";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.1-fabric.jar";
+            "hash" = "sha512-WijTeHvpMu7F1e3JPyia8VcH102PpPUZBmoQAYjRi7zHV0N1uPmBxCaI/+eoOXv93ZUjjFdIIx5BYM+vMaD+Aw==";
+        };
+        _wG6fHP4x = {
+            "id" = "wG6fHP4x";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-GRqaiHhYsD/XATY4U1n2dLweoAxF7pd7XLVr1H+Kbac2bviLxj7+iOWsUluEJYYfQ5epy7+ZZ8+nx2viY9F3RA==";
+        };
+        _9aaxfWII = {
+            "id" = "9aaxfWII";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.2-fabric.jar";
+            "hash" = "sha512-O7CsyiLwNJRfpojh7LmfLbqGzHPy3aCKGmB6okLtCxWdb3vAedDarWSjnski92OpU4mV8bCdyBp6xN/ZaXKRnw==";
+        };
+        _VbtJM2EG = {
+            "id" = "VbtJM2EG";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.2-neoforge.jar";
+            "hash" = "sha512-b2nzLvPTfOadAnP2vCGLA9H8Jk3Yl371tf5DuV/Qair2opCWfyF89uYchUwGcHQbuzy2pFXc83sEenaafNm/DA==";
+        };
+        _smGsTDUs = {
+            "id" = "smGsTDUs";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.3-fabric.jar";
+            "hash" = "sha512-cB7cU69FaDCSaGUUI4zXGt6amq9doNOf5N8O0/4/OS9kWFQPYCyl5o5TIAr7rEMhCXr006dOmv4HMM5ftF0emA==";
+        };
+        _HigPwYKT = {
+            "id" = "HigPwYKT";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.3-neoforge.jar";
+            "hash" = "sha512-I4M0V6+j2J8+qP2Ofa3E2vYT7qDRV0gJJ44mTESkDpapGj+sogEnTYZ1e9I1Z0RxEfqX6PbrA+Vy57f9LSg5HA==";
+        };
+        _kB5mNwE3 = {
+            "id" = "kB5mNwE3";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.4-fabric.jar";
+            "hash" = "sha512-SdHp8mC1vzUgPDPx+TmSJOpXK0mLx1rWmidiSlFmyA76Rbu2HsYFTuOY08RPudcINqlOU3KLH+jj2OqQimouPQ==";
+        };
+        _9Jffh2fy = {
+            "id" = "9Jffh2fy";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.4-neoforge.jar";
+            "hash" = "sha512-UQl2rWcpss6S+/AVdnpWW4qlMbP6h7qkzNVPfJAOLWdhGWvU21pH0xxkzHEooHNerqt9bkO5Uv2vhEB0j1WDAw==";
+        };
+        _Ss6ux6PN = {
+            "id" = "Ss6ux6PN";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.5-fabric.jar";
+            "hash" = "sha512-Ij63Yu3D/oJVM620q073msR1fwTTzKBH6yOa+caQgQFAwnut5nBol2EK8hr8gokVgHJBgahr8vz0WHBElv6+Yg==";
+        };
+        _QJvmfP69 = {
+            "id" = "QJvmfP69";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.5-neoforge.jar";
+            "hash" = "sha512-W/XTMeRhWEV0bqTWC8XAkU8IfYVc4vq2PqvwWgu35TxpmarY28NnbMHjxDOdpvosaNI1XKjyBBbqvYexkkbL9w==";
+        };
+        _NUBQJmLN = {
+            "id" = "NUBQJmLN";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.6-fabric.jar";
+            "hash" = "sha512-Iviii4tKmvzYi1ABy1d/XXS0h0/8oM/yfMj5qRw6KOXwXplFnYFAQTkyEG/zOgm3heAfU0te7JcoMsqv4auNeg==";
+        };
+        _6FTs2U2i = {
+            "id" = "6FTs2U2i";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.6-neoforge.jar";
+            "hash" = "sha512-vev3oTJE7yOpS30vji/I93d00+dUBVVNDrfVHlxKUkYAUYotiNFO4Jiay2SoEVy3cNxuyevHBNSEM0g/CkbGUQ==";
+        };
+        _j3XnrF03 = {
+            "id" = "j3XnrF03";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.7-fabric.jar";
+            "hash" = "sha512-1OvOxqTmGNE5Go6flPZ3pilfY6vzeTZIDVR4pLRYgBdbgmJOoHTMZkjuXGexIw1opSJVFQ72oPIJr5RhogNsyA==";
+        };
+        _EbaIf61a = {
+            "id" = "EbaIf61a";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.7-neoforge.jar";
+            "hash" = "sha512-Vri+MQppFUCTsuWlpJcuYl1XWdlJcgKuv1eDb8nWGglL0XlsX8YorGTm8GlSkMpTZE8IDhTeC6r2gceGoWO0Fg==";
+        };
+        _NBxZ8trN = {
+            "id" = "NBxZ8trN";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.8-fabric.jar";
+            "hash" = "sha512-uG4LNSWPWam5qb3a7ZJDZk6R5kJvC4RmG72HqXviYx9VGJeE+DGkY4HDd3Thoi11BRaVZuI1a1e04ReWKazTyA==";
+        };
+        _uzdFKUS8 = {
+            "id" = "uzdFKUS8";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.8-neoforge.jar";
+            "hash" = "sha512-flXe5uq1MIgn3N2oNVdftlDXd2CClxlzIiQtJoK4azHsBwUd5YG29eX6EPXTnI+q3kaksAA3xjJZH8dSqbdIzw==";
+        };
+        _JPfsr4uj = {
+            "id" = "JPfsr4uj";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.9-fabric.jar";
+            "hash" = "sha512-UX1FjrrY2PoUDOn+xmmtgeGN7ML0b4pGklhhACwg/xER+JqCjvoYOWSafkoJWFoKYtgocNcyIPGbV6GAVQsiAg==";
+        };
+        _QQB7cajo = {
+            "id" = "QQB7cajo";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.9-neoforge.jar";
+            "hash" = "sha512-Yl/9TPlg8Q9NSfXETkNzE66rEXP6WgvwHUnKU8BlOmR1q8/zgoYvA2OliN7C3O4orwxGyZAbs2B8B5J294ATsw==";
+        };
+        _zNRqV3sH = {
+            "id" = "zNRqV3sH";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.10-fabric.jar";
+            "hash" = "sha512-jVWADI/5/3yjPTg/YEfM7CunBwzm5iwVYTA9bS2swX3fSWxDsFjbVDDa55gbsQO3NI/LcfBch8gl541+yNeSZA==";
+        };
+        _gME4PqBi = {
+            "id" = "gME4PqBi";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.10-neoforge.jar";
+            "hash" = "sha512-bUPGAfxpZgXKSqjcl+OkmGjBq3h9rIYuqouOhTvn+52fmXthg/W4MPPOjI70fu4I1ciljA1FkZHwQY7F/dZpIA==";
+        };
+        _ruK0i1G4 = {
+            "id" = "ruK0i1G4";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.11-fabric.jar";
+            "hash" = "sha512-3F90EVHgE5yJV8gOHe3t1D+SmmorozdjpQrk5mOAKaeftgKs3KgxOk9bfxIlQCB2aG+rjsh6qvXlYhBt+CgCqw==";
+        };
+        _A3h7tw1G = {
+            "id" = "A3h7tw1G";
+            "file" = "colorful_redstone_lamps-1.0.10-mc1.21.11-neoforge.jar";
+            "hash" = "sha512-6smXDCxvjFXXtzjC0xljzNUW1DSBfW2Yk+LR1LKwv7lrfQQ0cj1u0jRtopHs6yhqiVEX2tSX3/8E6y0UtJIQ8A==";
+        };
+        _p7Ut4z4V = {
+            "id" = "p7Ut4z4V";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.1-fabric.jar";
+            "hash" = "sha512-wGhLJJBdrwsKtoK1Qm+djULKACJDbfAofWufgD9X+yT97kHPEnSSnBECU5vRGFT3vs2wP4rrAuQILZ3Gc8BWgg==";
+        };
+        _tIyO3Obs = {
+            "id" = "tIyO3Obs";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.1-neoforge.jar";
+            "hash" = "sha512-D/Tcx4TuG9c1Ur2YH8z1VnYsxuPIMr0niymNEuFn1cT6TQffirx8+cCCBg1atZBPrvSprSuiUaN1jlaSa33RGA==";
+        };
+        _YchLNTtp = {
+            "id" = "YchLNTtp";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.1.1-fabric.jar";
+            "hash" = "sha512-6aiHLEqo/SxnluQgit1v4+tMnKhVHDvvbd9F9J8GPugIh89PyAoM8EpwTO7XPbBuN3xU9aevCN8q6JruHT2vCw==";
+        };
+        _dIUm8D1M = {
+            "id" = "dIUm8D1M";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.1.1-neoforge.jar";
+            "hash" = "sha512-KGZeFqk1bctK7+vCmUSjazbyqGhFe3k8R5xENrDR8xdsLoDPQ/wocHQUZOFGetUkBOYfjyI+2OnvxR0cwi03bg==";
+        };
+        _6ExOTS8t = {
+            "id" = "6ExOTS8t";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.1.2-fabric.jar";
+            "hash" = "sha512-45ur4I34T+LvA43/UWsjOtBTK2m/YZUz0NT1CMXM5M2tnSzVobA5ZO3PmYxJPds9/y36TouW6ro7o42wOrreRw==";
+        };
+        _QK1zAESw = {
+            "id" = "QK1zAESw";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.1.2-neoforge.jar";
+            "hash" = "sha512-tQBRp7fagyM0/iJFGV7s09aQva1odRHV8T9oEyJOKuwmOIMeYNnIOd0YuouIoRm9ZbcvhD8ATZ1153ozmu/8Tg==";
+        };
+        _gSApukT4 = {
+            "id" = "gSApukT4";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.2-fabric.jar";
+            "hash" = "sha512-neJlwymZpJdKL6ucCrrbI5gdRRuWbduIAIRtLCL/70hmFU1dmcccnQ+jcZJ7/MgLjdEIzxPeJdAojVepOs2OcA==";
+        };
+        _OWbifRma = {
+            "id" = "OWbifRma";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.2-neoforge.jar";
+            "hash" = "sha512-wgkLiP2rXN51BoDFvYqa95JWnPHObr6X0U13/BwgjRAHxG3RZtZVXBTw2M+tFNHD+QjlRI/r5N9dUaSp3bDWAw==";
+        };
+        _GufBVwWA = {
+            "id" = "GufBVwWA";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.3-fabric.jar";
+            "hash" = "sha512-991fuK7o7g8cEUtXl8D/Eiv7181icbabAzeeomiSWB7ONWpUsh8b8eAo7Q7uqu8Mx2B//oZN3R1zvA6lL6tI7w==";
+        };
+        _IlbxgLjX = {
+            "id" = "IlbxgLjX";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.3-neoforge.jar";
+            "hash" = "sha512-4LtFDynI6FZbwZY309ei7XvONObPvaSuwicxB06NHLNM0C85+lyW/STQCSwPQ3n/G9YBab23p8WirTUkBl58/g==";
+        };
+        _p46dp2bh = {
+            "id" = "p46dp2bh";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.4-fabric.jar";
+            "hash" = "sha512-+bKEZntrcIwLip8V2KA/LK8S28XX3qi4ORWxkDo0bkra2o0rRz2XihBNHFs9BPM+t2Ry74UTM5guTULVe1V76A==";
+        };
+        _W6IxicLc = {
+            "id" = "W6IxicLc";
+            "file" = "colorful_redstone_lamps-1.0.10-mc26.4-neoforge.jar";
+            "hash" = "sha512-szcdylsZ9d4N4M7oDDepiPNm6HI+rL6odWk8bhssW6uzSSUw0gd/gjci55HnOVOrqej/3RiySfN6EnjytNCU/A==";
+        };
     in {
         "lkkvApLE" = _lkkvApLE;
         "7Pg60QjH" = _7Pg60QjH;
@@ -524,38 +864,108 @@ let
         "M66vVMXm" = _M66vVMXm;
         "bVcGZwfP" = _bVcGZwfP;
         "dEjzogkd" = _dEjzogkd;
-        "neoforge-1.21.1" = _bJBNksGr;
-        "neoforge-1.21.2" = _33fEE51v;
-        "neoforge-1.21.3" = _gf76Pmwn;
-        "neoforge-1.21.4" = _3ChteGlH;
-        "neoforge-1.21.5" = _y2kFE50W;
-        "neoforge-1.21.6" = _MqIczId5;
-        "neoforge-1.21.7" = _2oW7oktP;
-        "neoforge-1.21.8" = _Xih5O8a3;
-        "neoforge-1.21.9" = _IytKgy2o;
-        "neoforge-1.21.10" = _QRhg6nhH;
-        "neoforge-1.21.11" = _Y1sVCucR;
-        "neoforge-26.1" = _qo8WVTah;
-        "neoforge-26.1.1" = _PT9VGbCO;
-        "neoforge-26.1.2" = _B2iwuLky;
-        "neoforge-26.2" = _M66vVMXm;
-        "neoforge-26.3" = _dEjzogkd;
-        "fabric-1.21.1" = _hklLOE5G;
-        "fabric-1.21.2" = _QxEaE80W;
-        "fabric-1.21.3" = _aOy7NYyy;
-        "fabric-1.21.4" = _IabmViYj;
-        "fabric-1.21.5" = _MpGAMcQf;
-        "fabric-1.21.6" = _8OYY12Zf;
-        "fabric-1.21.7" = _RzSTLFF6;
-        "fabric-1.21.8" = _QW7vTOs2;
-        "fabric-1.21.9" = _ri2htcKl;
-        "fabric-1.21.10" = _RbTiJBSR;
-        "fabric-1.21.11" = _HHBPaTcO;
-        "fabric-26.1" = _XexefPCN;
-        "fabric-26.1.1" = _T68ot9yC;
-        "fabric-26.1.2" = _Ihp6Nd9F;
-        "fabric-26.2" = _1pSdX5vK;
-        "fabric-26.3" = _bVcGZwfP;
+        "D8Dpqk8Q" = _D8Dpqk8Q;
+        "JjHw4Kik" = _JjHw4Kik;
+        "NMLkmltA" = _NMLkmltA;
+        "Xd4zwiPP" = _Xd4zwiPP;
+        "7Y6w3JDl" = _7Y6w3JDl;
+        "CWOrflPj" = _CWOrflPj;
+        "bQU1KSKT" = _bQU1KSKT;
+        "ftupqhxq" = _ftupqhxq;
+        "i5vU6BmR" = _i5vU6BmR;
+        "NuUxKpQb" = _NuUxKpQb;
+        "UdNSHwf6" = _UdNSHwf6;
+        "G96Z0jUB" = _G96Z0jUB;
+        "wUJikodP" = _wUJikodP;
+        "99sRwhRN" = _99sRwhRN;
+        "yAUxyJkW" = _yAUxyJkW;
+        "stzwu3tW" = _stzwu3tW;
+        "WfRqaKWV" = _WfRqaKWV;
+        "RcnoaEJX" = _RcnoaEJX;
+        "gOtLHDjO" = _gOtLHDjO;
+        "2TylDd7q" = _2TylDd7q;
+        "kJs2TIho" = _kJs2TIho;
+        "a4UHWRlO" = _a4UHWRlO;
+        "jQ5aXKFK" = _jQ5aXKFK;
+        "NfXzMuDb" = _NfXzMuDb;
+        "I7yFdKk1" = _I7yFdKk1;
+        "tB5odhXX" = _tB5odhXX;
+        "CpcBhQX1" = _CpcBhQX1;
+        "7RR2TYY9" = _7RR2TYY9;
+        "A23w3gP8" = _A23w3gP8;
+        "qrVbAlPM" = _qrVbAlPM;
+        "H7rWSbs2" = _H7rWSbs2;
+        "cmPc9ew1" = _cmPc9ew1;
+        "K1tCZehx" = _K1tCZehx;
+        "gigWZzTA" = _gigWZzTA;
+        "OivcdVC7" = _OivcdVC7;
+        "wG6fHP4x" = _wG6fHP4x;
+        "9aaxfWII" = _9aaxfWII;
+        "VbtJM2EG" = _VbtJM2EG;
+        "smGsTDUs" = _smGsTDUs;
+        "HigPwYKT" = _HigPwYKT;
+        "kB5mNwE3" = _kB5mNwE3;
+        "9Jffh2fy" = _9Jffh2fy;
+        "Ss6ux6PN" = _Ss6ux6PN;
+        "QJvmfP69" = _QJvmfP69;
+        "NUBQJmLN" = _NUBQJmLN;
+        "6FTs2U2i" = _6FTs2U2i;
+        "j3XnrF03" = _j3XnrF03;
+        "EbaIf61a" = _EbaIf61a;
+        "NBxZ8trN" = _NBxZ8trN;
+        "uzdFKUS8" = _uzdFKUS8;
+        "JPfsr4uj" = _JPfsr4uj;
+        "QQB7cajo" = _QQB7cajo;
+        "zNRqV3sH" = _zNRqV3sH;
+        "gME4PqBi" = _gME4PqBi;
+        "ruK0i1G4" = _ruK0i1G4;
+        "A3h7tw1G" = _A3h7tw1G;
+        "p7Ut4z4V" = _p7Ut4z4V;
+        "tIyO3Obs" = _tIyO3Obs;
+        "YchLNTtp" = _YchLNTtp;
+        "dIUm8D1M" = _dIUm8D1M;
+        "6ExOTS8t" = _6ExOTS8t;
+        "QK1zAESw" = _QK1zAESw;
+        "gSApukT4" = _gSApukT4;
+        "OWbifRma" = _OWbifRma;
+        "GufBVwWA" = _GufBVwWA;
+        "IlbxgLjX" = _IlbxgLjX;
+        "p46dp2bh" = _p46dp2bh;
+        "W6IxicLc" = _W6IxicLc;
+        "neoforge-1.21.1" = _wG6fHP4x;
+        "neoforge-1.21.2" = _VbtJM2EG;
+        "neoforge-1.21.3" = _HigPwYKT;
+        "neoforge-1.21.4" = _9Jffh2fy;
+        "neoforge-1.21.5" = _QJvmfP69;
+        "neoforge-1.21.6" = _6FTs2U2i;
+        "neoforge-1.21.7" = _EbaIf61a;
+        "neoforge-1.21.8" = _uzdFKUS8;
+        "neoforge-1.21.9" = _QQB7cajo;
+        "neoforge-1.21.10" = _gME4PqBi;
+        "neoforge-1.21.11" = _A3h7tw1G;
+        "neoforge-26.1" = _tIyO3Obs;
+        "neoforge-26.1.1" = _dIUm8D1M;
+        "neoforge-26.1.2" = _QK1zAESw;
+        "neoforge-26.2" = _OWbifRma;
+        "neoforge-26.3" = _IlbxgLjX;
+        "neoforge-26.4" = _W6IxicLc;
+        "fabric-1.21.1" = _OivcdVC7;
+        "fabric-1.21.2" = _9aaxfWII;
+        "fabric-1.21.3" = _smGsTDUs;
+        "fabric-1.21.4" = _kB5mNwE3;
+        "fabric-1.21.5" = _Ss6ux6PN;
+        "fabric-1.21.6" = _NUBQJmLN;
+        "fabric-1.21.7" = _j3XnrF03;
+        "fabric-1.21.8" = _NBxZ8trN;
+        "fabric-1.21.9" = _JPfsr4uj;
+        "fabric-1.21.10" = _zNRqV3sH;
+        "fabric-1.21.11" = _ruK0i1G4;
+        "fabric-26.1" = _p7Ut4z4V;
+        "fabric-26.1.1" = _YchLNTtp;
+        "fabric-26.1.2" = _6ExOTS8t;
+        "fabric-26.2" = _gSApukT4;
+        "fabric-26.3" = _GufBVwWA;
+        "fabric-26.4" = _p46dp2bh;
         "pkg-1.0.1" = _X03LrucC;
         "pkg-1.0.3" = _MorsxDi2;
         "pkg-1.0.2" = _FUn3sNRN;
@@ -564,7 +974,9 @@ let
         "pkg-1.0.0" = _hOLEefgd;
         "pkg-1.0.6" = _mrn8EYux;
         "pkg-1.0.8" = _dEjzogkd;
-        "default" = _dEjzogkd;
+        "pkg-1.0.9" = _gigWZzTA;
+        "pkg-1.0.10" = _W6IxicLc;
+        "default" = _W6IxicLc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "colorful-redstone-lamps";

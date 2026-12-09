@@ -56,6 +56,11 @@ let
             "file" = "serversideveinmine-1.5.0.jar";
             "hash" = "sha512-LbtwY6u5WZxGLGcVVrFBBktnfUOrDpy6IXZvQ4tuUqGiFmbhC7o88LpqvKs4SRmKXTRjWkDbQJYSJMGZJiew+A==";
         };
+        _b9ngedOX = {
+            "id" = "b9ngedOX";
+            "file" = "serversideveinmine-1.6.0.jar";
+            "hash" = "sha512-Dy7T40upe6TklGyFHprqm3uLXNNUTICf8i+JJCeSJaOLRLKh+wKKNbIUi4snP4Vu/kR51cmX7TcfgOI5EkuWYA==";
+        };
     in {
         "oYWJq7iI" = _oYWJq7iI;
         "I05E0Y8h" = _I05E0Y8h;
@@ -68,6 +73,7 @@ let
         "wViAlm0c" = _wViAlm0c;
         "9SzCUKVU" = _9SzCUKVU;
         "YhrIJfXL" = _YhrIJfXL;
+        "b9ngedOX" = _b9ngedOX;
         "fabric-1.20" = _oYWJq7iI;
         "fabric-1.20.1" = _I05E0Y8h;
         "fabric-1.20.2" = _I05E0Y8h;
@@ -89,6 +95,7 @@ let
         "fabric-1.21.11" = _wViAlm0c;
         "fabric-26.2" = _9SzCUKVU;
         "fabric-26.3" = _YhrIJfXL;
+        "fabric-26.4" = _b9ngedOX;
         "pkg-1.1.0" = _oYWJq7iI;
         "pkg-1.2.1" = _I05E0Y8h;
         "pkg-1.2.2" = _Tn7iLoyd;
@@ -100,7 +107,8 @@ let
         "pkg-1.3.0" = _wViAlm0c;
         "pkg-1.4.0" = _9SzCUKVU;
         "pkg-1.5.0" = _YhrIJfXL;
-        "default" = _YhrIJfXL;
+        "pkg-1.6.0" = _b9ngedOX;
+        "default" = _b9ngedOX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "server-sided-vein-mine";

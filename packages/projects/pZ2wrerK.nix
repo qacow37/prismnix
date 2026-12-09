@@ -2566,6 +2566,21 @@ let
             "file" = "emotecraft-geyser-for-MC26.3-3.5.0-b.build.179.jar";
             "hash" = "sha512-aPFXZkN1W37mMUcvqv7WtiJ0Ly1Kw1FINYIO15ZOOo60oLwueLmg3Dh3GnZ3PNWsrfa3IyEKVtlrY83Rn5C3aA==";
         };
+        _xZe2IrKO = {
+            "id" = "xZe2IrKO";
+            "file" = "emotecraft-paper-for-MC26.1-26.4-3.6.0-a.build.181.jar";
+            "hash" = "sha512-hvJDzBiYfqBQu47EiUzp2AHHSadxwAJDfN2xykj03XdgFTbnvLAyFKGUDAIYA0vVcp1vKqUK1gkWgvLvPGNgsQ==";
+        };
+        _OkXUlPFD = {
+            "id" = "OkXUlPFD";
+            "file" = "emotecraft-geyser-3.6.0-a.build.181.jar";
+            "hash" = "sha512-PHimL0MudH1P3jQwzAy/J2xyIWKGSOe//C2mZlNQYfCGaAYFFw38ONvx9CSjS6RIZlxzN/hTT2iXw4AxnAosaw==";
+        };
+        _jjfj4MtR = {
+            "id" = "jjfj4MtR";
+            "file" = "emotecraft-for-MC26.1-26.4-3.6.0-a.build.181.jar";
+            "hash" = "sha512-8zIm/j0Yn4BqhEMZwxgDgqvlV9HkrFlCjXgcpJoFcXKtjyXCKoTsyMr9b5hoRWPngQrTmVAsbiTTq1eFa3d2WA==";
+        };
     in {
         "qCJdHFBu" = _qCJdHFBu;
         "WzOyhCoN" = _WzOyhCoN;
@@ -3080,6 +3095,9 @@ let
         "TYkuVa5C" = _TYkuVa5C;
         "L8qQ35mE" = _L8qQ35mE;
         "utdxNdnN" = _utdxNdnN;
+        "xZe2IrKO" = _xZe2IrKO;
+        "OkXUlPFD" = _OkXUlPFD;
+        "jjfj4MtR" = _jjfj4MtR;
         "fabric-1.16.5" = _CwHBNRDB;
         "fabric-1.17-rc2" = _sFwcIuk2;
         "fabric-1.17" = _uo6QM4ts;
@@ -3106,11 +3124,12 @@ let
         "fabric-1.21.9" = _3TUdChhE;
         "fabric-1.21.10" = _3TUdChhE;
         "fabric-1.21.11" = _MihTQKr8;
-        "fabric-26.1" = _7xQ43ksm;
-        "fabric-26.1.1" = _7xQ43ksm;
-        "fabric-26.1.2" = _7xQ43ksm;
-        "fabric-26.2" = _w8IkxIFf;
-        "fabric-26.3" = _TYkuVa5C;
+        "fabric-26.1" = _jjfj4MtR;
+        "fabric-26.1.1" = _jjfj4MtR;
+        "fabric-26.1.2" = _jjfj4MtR;
+        "fabric-26.2" = _jjfj4MtR;
+        "fabric-26.3" = _jjfj4MtR;
+        "fabric-26.4" = _jjfj4MtR;
         "forge-1.16.5" = _OU1kdZya;
         "forge-1.17" = _zCMGFBBB;
         "forge-1.17.1" = _EcyGB5zh;
@@ -3150,11 +3169,12 @@ let
         "neoforge-1.21.9" = _NPQrGKBH;
         "neoforge-1.21.10" = _NPQrGKBH;
         "neoforge-1.21.11" = _gx39pjFk;
-        "neoforge-26.1" = _7xQ43ksm;
-        "neoforge-26.1.1" = _7xQ43ksm;
-        "neoforge-26.1.2" = _7xQ43ksm;
-        "neoforge-26.2" = _w8IkxIFf;
-        "neoforge-26.3" = _TYkuVa5C;
+        "neoforge-26.1" = _jjfj4MtR;
+        "neoforge-26.1.1" = _jjfj4MtR;
+        "neoforge-26.1.2" = _jjfj4MtR;
+        "neoforge-26.2" = _jjfj4MtR;
+        "neoforge-26.3" = _jjfj4MtR;
+        "neoforge-26.4" = _jjfj4MtR;
         "bukkit-1.21.1" = _DVp3FUqR;
         "folia-1.21.4" = _nyMO0fCO;
         "folia-1.21.5" = _ny9tWdHq;
@@ -3164,11 +3184,12 @@ let
         "folia-1.21.9" = _fRC6XnWP;
         "folia-1.21.10" = _fRC6XnWP;
         "folia-1.21.11" = _SY7EBhHX;
-        "folia-26.1" = _MlpNu4O7;
-        "folia-26.1.1" = _MlpNu4O7;
-        "folia-26.1.2" = _MlpNu4O7;
-        "folia-26.2" = _ZUjoSoqq;
-        "folia-26.3" = _L8qQ35mE;
+        "folia-26.1" = _xZe2IrKO;
+        "folia-26.1.1" = _xZe2IrKO;
+        "folia-26.1.2" = _xZe2IrKO;
+        "folia-26.2" = _xZe2IrKO;
+        "folia-26.3" = _xZe2IrKO;
+        "folia-26.4" = _xZe2IrKO;
         "paper-1.21.4" = _nyMO0fCO;
         "paper-1.21.5" = _ny9tWdHq;
         "paper-1.21.7" = _XUadKUAv;
@@ -3177,17 +3198,19 @@ let
         "paper-1.21.9" = _fRC6XnWP;
         "paper-1.21.10" = _fRC6XnWP;
         "paper-1.21.11" = _SY7EBhHX;
-        "paper-26.1" = _MlpNu4O7;
-        "paper-26.1.1" = _MlpNu4O7;
-        "paper-26.1.2" = _MlpNu4O7;
-        "paper-26.2" = _ZUjoSoqq;
-        "paper-26.3" = _L8qQ35mE;
-        "geyser-1.21.11" = _utdxNdnN;
-        "geyser-26.1" = _utdxNdnN;
-        "geyser-26.1.1" = _utdxNdnN;
-        "geyser-26.1.2" = _utdxNdnN;
-        "geyser-26.2" = _utdxNdnN;
-        "geyser-26.3" = _utdxNdnN;
+        "paper-26.1" = _xZe2IrKO;
+        "paper-26.1.1" = _xZe2IrKO;
+        "paper-26.1.2" = _xZe2IrKO;
+        "paper-26.2" = _xZe2IrKO;
+        "paper-26.3" = _xZe2IrKO;
+        "paper-26.4" = _xZe2IrKO;
+        "geyser-1.21.11" = _OkXUlPFD;
+        "geyser-26.1" = _OkXUlPFD;
+        "geyser-26.1.1" = _OkXUlPFD;
+        "geyser-26.1.2" = _OkXUlPFD;
+        "geyser-26.2" = _OkXUlPFD;
+        "geyser-26.3" = _OkXUlPFD;
+        "geyser-26.4" = _OkXUlPFD;
         "pkg-1.3.0" = _qCJdHFBu;
         "pkg-1.3.1" = _WzOyhCoN;
         "pkg-1.4.0" = _LTUWpL7U;
@@ -3699,7 +3722,10 @@ let
         "pkg-3.5.0-b.build.179" = _TYkuVa5C;
         "pkg-3.5.0-b.build.179-paper" = _L8qQ35mE;
         "pkg-3.5.0-b.build.179-geyser" = _utdxNdnN;
-        "default" = _utdxNdnN;
+        "pkg-3.6.0-a.build.181-paper" = _xZe2IrKO;
+        "pkg-3.6.0-a.build.181-geyser" = _OkXUlPFD;
+        "pkg-3.6.0-a.build.181+mc26.1-26.4" = _jjfj4MtR;
+        "default" = _jjfj4MtR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "emotecraft";

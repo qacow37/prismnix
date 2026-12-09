@@ -61,6 +61,11 @@ let
             "file" = "ChenDianMetrolWayV0.5.2Beta-Hotfix1.zip";
             "hash" = "sha512-6q/r/YUxI2t10q0xTZr+R/Zq4ae3wb0MlqvqYBeBfQ+6GqRs9D/DPz0j4pR/bQBhza1oMPrb/PNSP7BGlOF1vw==";
         };
+        _D7ycS2aq = {
+            "id" = "D7ycS2aq";
+            "file" = "ChenDianMetroWayV0.5.3Alpha.zip";
+            "hash" = "sha512-HSk3bRmm1HG7CrZ/70daBjkd0L0/9MQFIdlIkWpc4SWAy3k6DTVQRvbYi4CzCKnWf0+mPgXfobf0Skmn413ozw==";
+        };
     in {
         "sTaSmNND" = _sTaSmNND;
         "Sn6QvocV" = _Sn6QvocV;
@@ -74,13 +79,14 @@ let
         "98YkC9Rn" = _98YkC9Rn;
         "7S2UBcbV" = _7S2UBcbV;
         "FkByDJcu" = _FkByDJcu;
-        "minecraft-1.16.5" = _FkByDJcu;
-        "minecraft-1.17.1" = _FkByDJcu;
-        "minecraft-1.18.2" = _FkByDJcu;
-        "minecraft-1.19.2" = _FkByDJcu;
-        "minecraft-1.19.4" = _FkByDJcu;
-        "minecraft-1.20.1" = _FkByDJcu;
-        "minecraft-1.20.4" = _FkByDJcu;
+        "D7ycS2aq" = _D7ycS2aq;
+        "minecraft-1.16.5" = _D7ycS2aq;
+        "minecraft-1.17.1" = _D7ycS2aq;
+        "minecraft-1.18.2" = _D7ycS2aq;
+        "minecraft-1.19.2" = _D7ycS2aq;
+        "minecraft-1.19.4" = _D7ycS2aq;
+        "minecraft-1.20.1" = _D7ycS2aq;
+        "minecraft-1.20.4" = _D7ycS2aq;
         "pkg-0.2" = _sTaSmNND;
         "pkg-0.3" = _Sn6QvocV;
         "pkg-0.3.1" = _ULpPuICR;
@@ -92,7 +98,8 @@ let
         "pkg-0.5.2a" = _98YkC9Rn;
         "pkg-0.5.2B" = _7S2UBcbV;
         "pkg-0.5.2B-Hotfix1" = _FkByDJcu;
-        "default" = _FkByDJcu;
+        "pkg-0.5.3Alpha" = _D7ycS2aq;
+        "default" = _D7ycS2aq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chendianmetroway";

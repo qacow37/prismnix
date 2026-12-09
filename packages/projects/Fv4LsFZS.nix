@@ -31,6 +31,11 @@ let
             "file" = "fullbrightutils-1.3.1.jar";
             "hash" = "sha512-mT6IPRpFJZE0WN1SuiJPrtd19KDZmPxO7zZcdLmcucDS7LO9X9oyrkvRlUj7HG7jkooWeJlc/igLkbt8725emA==";
         };
+        _j6ymwE8Y = {
+            "id" = "j6ymwE8Y";
+            "file" = "fullbrightutils-1.4.0.jar";
+            "hash" = "sha512-BoAbwOuRRbanRRGaMUiylkf6vKhg5xHobpkWEQ29jYCJOzCieSWwPz+OvveGk4njsIV6sVGfifyXFDOt5vqmHA==";
+        };
     in {
         "Iat3bBLP" = _Iat3bBLP;
         "nJcv2uKp" = _nJcv2uKp;
@@ -38,18 +43,21 @@ let
         "qBvVVSCk" = _qBvVVSCk;
         "Qn8eSLZt" = _Qn8eSLZt;
         "BRZaxvR9" = _BRZaxvR9;
+        "j6ymwE8Y" = _j6ymwE8Y;
         "fabric-26.1" = _9daDcZW9;
         "fabric-26.1.1" = _9daDcZW9;
         "fabric-26.1.2" = _9daDcZW9;
         "fabric-26.2" = _qBvVVSCk;
         "fabric-26.3" = _BRZaxvR9;
+        "fabric-26.4" = _j6ymwE8Y;
         "pkg-1.0.0" = _Iat3bBLP;
         "pkg-1.0.1" = _nJcv2uKp;
         "pkg-1.1.0" = _9daDcZW9;
         "pkg-1.2.0" = _qBvVVSCk;
         "pkg-1.3.0" = _Qn8eSLZt;
         "pkg-1.3.1" = _BRZaxvR9;
-        "default" = _BRZaxvR9;
+        "pkg-1.4.0" = _j6ymwE8Y;
+        "default" = _j6ymwE8Y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fullbrightutils";

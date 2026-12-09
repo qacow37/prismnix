@@ -141,6 +141,26 @@ let
             "file" = "sollib-neo-1.21.1-2.2.jar";
             "hash" = "sha512-5IIQ/JQ7kmMo272BNarOJbnNdy0L+tLZcy8uFYVLwIJyxkeF5WhBT4IiSEKy7zFGYB0lW+XwQ4bO9yQ4u3gOHg==";
         };
+        _rIaf0UVv = {
+            "id" = "rIaf0UVv";
+            "file" = "sollib-neo-1.21.1-2.3.jar";
+            "hash" = "sha512-uSyOP9veLDCM1u9kJKdHvsE/bnSWASZzT2s4NLrEPMT9dqzaB95pr6l8/wbwNml0FQa6thDfH3t1EWzzUYnFAg==";
+        };
+        _o2vJvD6n = {
+            "id" = "o2vJvD6n";
+            "file" = "sollib-fabric-1.21.1-2.3.jar";
+            "hash" = "sha512-KNVwonZRRFs1dcj1yGT/Nxt1KiI27SVzwKRFEYpUsoLWinrMwpbLg6aFf/2zp3G/gHmmIkYBuwypooFhwdVL1Q==";
+        };
+        _smSf9Rnh = {
+            "id" = "smSf9Rnh";
+            "file" = "sollib-fabric-1.20.1-2.3.jar";
+            "hash" = "sha512-RwwT340D5f74PWGGFOgOtVStrLgY4FoXc1A1WqpCEbSaMMQGdjDGcJYFHe1NqY3MYDBHY6pe6KmSIE1NbiyQ5A==";
+        };
+        _2tI74C2u = {
+            "id" = "2tI74C2u";
+            "file" = "sollib-forge-1.20.1-2.3.jar";
+            "hash" = "sha512-Izy70fPX6WiFCodn6JBGZOfOTSinzyn1v26wUZQC7FrvytI56+PtyzAHZgqBH2eeEjHSwcKVx+UF+X+cdBtqWA==";
+        };
     in {
         "BFqs2cHX" = _BFqs2cHX;
         "xWDO9Wee" = _xWDO9Wee;
@@ -170,20 +190,24 @@ let
         "FPT74ARq" = _FPT74ARq;
         "Mv1OD6LF" = _Mv1OD6LF;
         "gJ0emafj" = _gJ0emafj;
-        "fabric-1.20.1" = _FPT74ARq;
-        "fabric-1.21.1" = _Mv1OD6LF;
-        "forge-1.20.1" = _t5sqJPO7;
-        "neoforge-1.21.1" = _gJ0emafj;
-        "neoforge-1.21.2" = _gJ0emafj;
-        "neoforge-1.21.3" = _gJ0emafj;
-        "neoforge-1.21.4" = _gJ0emafj;
-        "neoforge-1.21.5" = _gJ0emafj;
-        "neoforge-1.21.6" = _gJ0emafj;
-        "neoforge-1.21.7" = _gJ0emafj;
-        "neoforge-1.21.8" = _gJ0emafj;
-        "neoforge-1.21.9" = _gJ0emafj;
-        "neoforge-1.21.10" = _gJ0emafj;
-        "neoforge-1.21.11" = _gJ0emafj;
+        "rIaf0UVv" = _rIaf0UVv;
+        "o2vJvD6n" = _o2vJvD6n;
+        "smSf9Rnh" = _smSf9Rnh;
+        "2tI74C2u" = _2tI74C2u;
+        "fabric-1.20.1" = _smSf9Rnh;
+        "fabric-1.21.1" = _o2vJvD6n;
+        "forge-1.20.1" = _2tI74C2u;
+        "neoforge-1.21.1" = _rIaf0UVv;
+        "neoforge-1.21.2" = _rIaf0UVv;
+        "neoforge-1.21.3" = _rIaf0UVv;
+        "neoforge-1.21.4" = _rIaf0UVv;
+        "neoforge-1.21.5" = _rIaf0UVv;
+        "neoforge-1.21.6" = _rIaf0UVv;
+        "neoforge-1.21.7" = _rIaf0UVv;
+        "neoforge-1.21.8" = _rIaf0UVv;
+        "neoforge-1.21.9" = _rIaf0UVv;
+        "neoforge-1.21.10" = _rIaf0UVv;
+        "neoforge-1.21.11" = _rIaf0UVv;
         "pkg-fabric-1.20.1-1.0" = _BFqs2cHX;
         "pkg-forge-1.20.1-1.0" = _xWDO9Wee;
         "pkg-fabric-1.21.1-1.0" = _1DOjmSOY;
@@ -212,7 +236,11 @@ let
         "pkg-fabric-1.20.1-2.2" = _FPT74ARq;
         "pkg-fabric-1.21.1-2.2" = _Mv1OD6LF;
         "pkg-neo-1.21.1-2.2" = _gJ0emafj;
-        "default" = _gJ0emafj;
+        "pkg-neo-1.21.1-2.3" = _rIaf0UVv;
+        "pkg-fabric-1.21.1-2.3" = _o2vJvD6n;
+        "pkg-fabric-1.20.1-2.3" = _smSf9Rnh;
+        "pkg-forge-1.20.1-2.3" = _2tI74C2u;
+        "default" = _2tI74C2u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sollib";

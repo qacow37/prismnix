@@ -91,6 +91,11 @@ let
             "file" = "ender_potions-fabric-2.0.0+26.2.jar";
             "hash" = "sha512-+SnEFa2CzWaAxMs7BVAVxpUL/wpilDRKWlLtDY7qdYMeDn0BGdh641RZi534qK0rXa04jscrCJx09/y0AuNycg==";
         };
+        _5j8Zt4il = {
+            "id" = "5j8Zt4il";
+            "file" = "ender_potions-fabric-2.0.0+26.4.jar";
+            "hash" = "sha512-qe5B2723oYPIkDYGTCbQKGc6d8SiDgWtLD5H7OoBve+Tkv7URIq1b8/agDOhcQhEavw8VHfL1e1dK9OccyzfNw==";
+        };
     in {
         "z5mzEHeU" = _z5mzEHeU;
         "qUpJJaSa" = _qUpJJaSa;
@@ -110,6 +115,7 @@ let
         "yBMuwyTR" = _yBMuwyTR;
         "TKZMwkvM" = _TKZMwkvM;
         "C0X00BbA" = _C0X00BbA;
+        "5j8Zt4il" = _5j8Zt4il;
         "fabric-1.21" = _TKZMwkvM;
         "fabric-1.21.1" = _TKZMwkvM;
         "fabric-1.21.4" = _gXEJDJjl;
@@ -118,6 +124,7 @@ let
         "fabric-26.1.1" = _yBMuwyTR;
         "fabric-26.1.2" = _yBMuwyTR;
         "fabric-26.2" = _C0X00BbA;
+        "fabric-26.4" = _5j8Zt4il;
         "neoforge-1.21" = _DoBT6873;
         "neoforge-1.21.1" = _DoBT6873;
         "neoforge-1.21.4" = _F0QXSNkX;
@@ -136,7 +143,8 @@ let
         "pkg-2.0.0+26.2" = _C0X00BbA;
         "pkg-2.0.0+26.1.2" = _yBMuwyTR;
         "pkg-2.0.0+1.21.1" = _TKZMwkvM;
-        "default" = _C0X00BbA;
+        "pkg-2.0.0+26.4" = _5j8Zt4il;
+        "default" = _5j8Zt4il;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ender-potions";

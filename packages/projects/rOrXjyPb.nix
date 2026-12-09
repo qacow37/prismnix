@@ -531,6 +531,21 @@ let
             "file" = "bookshelfinspector-fabric-2.4+26.4-snapshot-1.jar";
             "hash" = "sha512-9Rz1ffd+BrceOBxqC3/PyIg3ik0sTxjyNj5VNJciWv4ky4aDJUWJvxWfRe8ooGVMX3efpR6XCvZELq34sRP/AQ==";
         };
+        _VpPEEHZN = {
+            "id" = "VpPEEHZN";
+            "file" = "bookshelfinspector-fabric-2.4+26.4.jar";
+            "hash" = "sha512-LoaaUbSWcqyefCbPS9jmegPs6KUZ4lPAHkxV61qvg8+x/lpTUnkXyaUSpT2GGZRMAf0ogBNeoR9Qr6/+7gzyyA==";
+        };
+        _jH3BR1aa = {
+            "id" = "jH3BR1aa";
+            "file" = "bookshelfinspector-fabric-2.4+26.4.jar";
+            "hash" = "sha512-lJZSYO6QlmEHuVkjeo0fsJRbdkt9SB2Jisn4VhjaOoOfb50S04wP4PZ9sEfRfSSPeBQgMfmo58qzfNkogedfLg==";
+        };
+        _YVBmp51O = {
+            "id" = "YVBmp51O";
+            "file" = "bookshelfinspector-neoforge-2.4+26.4.jar";
+            "hash" = "sha512-U4JsP4NXGKgmaK4EBYQqtTPK95YORVxXQyn/EomfhixVTmovVkchVHAXeFRDaFdi0WpJaOnyLoV+5WosffyqRg==";
+        };
     in {
         "g0RluwB9" = _g0RluwB9;
         "cd1JD4kg" = _cd1JD4kg;
@@ -638,6 +653,9 @@ let
         "ShIoLf04" = _ShIoLf04;
         "Srqa0lzO" = _Srqa0lzO;
         "Dsl6Vw85" = _Dsl6Vw85;
+        "VpPEEHZN" = _VpPEEHZN;
+        "jH3BR1aa" = _jH3BR1aa;
+        "YVBmp51O" = _YVBmp51O;
         "fabric-1.21" = _uWX4fFmd;
         "fabric-1.21.1" = _aSnswRrg;
         "fabric-1.21.2-pre5" = _sNM4NylR;
@@ -697,6 +715,7 @@ let
         "fabric-26.3-pre-1" = _G10JEVJn;
         "fabric-26.3" = _ShIoLf04;
         "fabric-26.4-snapshot-1" = _Dsl6Vw85;
+        "fabric-26.4" = _jH3BR1aa;
         "neoforge-1.21.5" = _niKgFQK1;
         "neoforge-1.21.6" = _YFfm7fAN;
         "neoforge-1.21.8" = _kR3s7YQJ;
@@ -710,6 +729,7 @@ let
         "neoforge-26.1.2" = _izT1tIBD;
         "neoforge-26.2" = _zLQSZguP;
         "neoforge-26.3" = _Srqa0lzO;
+        "neoforge-26.4" = _YVBmp51O;
         "pkg-1.0+1.21" = _g0RluwB9;
         "pkg-1.1+1.21" = _cd1JD4kg;
         "pkg-1.2+1.21" = _F3IPgUil;
@@ -791,7 +811,8 @@ let
         "pkg-2.4+26.3-pre-1" = _G10JEVJn;
         "pkg-2.4+26.3" = _Srqa0lzO;
         "pkg-2.4+26.4-snapshot-1" = _Dsl6Vw85;
-        "default" = _Dsl6Vw85;
+        "pkg-2.4+26.4" = _YVBmp51O;
+        "default" = _YVBmp51O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bookshelf-inspector";

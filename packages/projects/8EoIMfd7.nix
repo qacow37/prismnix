@@ -171,6 +171,16 @@ let
             "file" = "droploottables-neoforge-1.8.4-1.9.3.jar";
             "hash" = "sha512-sGcfN5g/SqIcPKQiY1Shk/b5Bl+KeB7pxTy3uVMmlSdL4DBPaqwliiJGvdvpXWVixiYnHxgVkFl1FOreI9dlrQ==";
         };
+        _g1XlsmVX = {
+            "id" = "g1XlsmVX";
+            "file" = "droploottables-fabric-1.8.4-1.10.0.jar";
+            "hash" = "sha512-xBQHr1Z/aR6sBh64FJWPNRDB1A++b2Gjioyv2QtYvfyrvwUilfzaiJM5bVZsCd5hqG+aTlpbSxleFV+QKLd17A==";
+        };
+        _FhO6dhwi = {
+            "id" = "FhO6dhwi";
+            "file" = "droploottables-neoforge-1.8.4-1.10.0.jar";
+            "hash" = "sha512-54NL5QvdjoQMRS6fwxqHgz0kUDL8tv57BQojsF70q61lc1ity7gJJRW7IWyWENfsyazVR3jT+e1ZPRMNvNNKyw==";
+        };
     in {
         "Y12tNabB" = _Y12tNabB;
         "lO1toOkk" = _lO1toOkk;
@@ -206,9 +216,11 @@ let
         "N6zD4BOk" = _N6zD4BOk;
         "bXO0q3DO" = _bXO0q3DO;
         "UmLtKSLC" = _UmLtKSLC;
+        "g1XlsmVX" = _g1XlsmVX;
+        "FhO6dhwi" = _FhO6dhwi;
         "fabric-1.20.1" = _Ivt8UtFS;
-        "fabric-1.21.1" = _bXO0q3DO;
-        "neoforge-1.21.1" = _UmLtKSLC;
+        "fabric-1.21.1" = _g1XlsmVX;
+        "neoforge-1.21.1" = _FhO6dhwi;
         "pkg-1.5-fabric-1.0.0" = _Y12tNabB;
         "pkg-1.5-fabric-1.1.0" = _lO1toOkk;
         "pkg-1.5-fabric-1.2.0" = _Rvd5nCZd;
@@ -243,7 +255,9 @@ let
         "pkg-1.8.1-fabric-1.9.3" = _N6zD4BOk;
         "pkg-1.8.4-fabric-1.9.3" = _bXO0q3DO;
         "pkg-1.8.4-neoforge-1.9.3" = _UmLtKSLC;
-        "default" = _UmLtKSLC;
+        "pkg-1.8.4-fabric-1.10.0" = _g1XlsmVX;
+        "pkg-1.8.4-neoforge-1.10.0" = _FhO6dhwi;
+        "default" = _FhO6dhwi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-droploottables";

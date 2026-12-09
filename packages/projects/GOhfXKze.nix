@@ -266,6 +266,16 @@ let
             "file" = "carpetvariants-neo-26.2-1.2.1.jar";
             "hash" = "sha512-uc7sudBdL8ZCs4NFUnVTTpE25z/6bNf06Z3sDzIl6LzFkvSgJXGHCwsHw7/Hm1qvy52cepB3DdZqGrQ34J2ruQ==";
         };
+        _tGeJ0XVR = {
+            "id" = "tGeJ0XVR";
+            "file" = "carpetvariants-fabric-26.4-1.2.2.jar";
+            "hash" = "sha512-tkJxj8zV62PlY2IolparKDH0xONvSoNmEdvSIc+DwPFkyQNdRDXk/Hdud2HwI8n4etQYsaM3rOzT+HAMtbu7mg==";
+        };
+        _aAZ0zlnZ = {
+            "id" = "aAZ0zlnZ";
+            "file" = "carpetvariants-neo-26.4-1.2.2.jar";
+            "hash" = "sha512-X4yVics31S5U2/mr86CrJAOHR8kHKhJHDvwIoZJzPtKvcb9KlK1PcAvei7DBVglavTV5XeirNYWCAyrlVP/lkQ==";
+        };
     in {
         "hOugI1sM" = _hOugI1sM;
         "tUwwFvfT" = _tUwwFvfT;
@@ -320,6 +330,8 @@ let
         "shTcyp6K" = _shTcyp6K;
         "Y6z263vm" = _Y6z263vm;
         "3s3LiNOg" = _3s3LiNOg;
+        "tGeJ0XVR" = _tGeJ0XVR;
+        "aAZ0zlnZ" = _aAZ0zlnZ;
         "neoforge-1.21" = _e6cJSlrL;
         "neoforge-1.20.6" = _JHopIWKc;
         "neoforge-1.20.4" = _95NXvmwU;
@@ -333,6 +345,7 @@ let
         "neoforge-26.3" = _94WHJ8KF;
         "neoforge-26.1.2" = _shTcyp6K;
         "neoforge-26.2" = _3s3LiNOg;
+        "neoforge-26.4" = _aAZ0zlnZ;
         "forge-1.20.1" = _v3WLBuMq;
         "forge-1.19.2" = _I4cIxsRp;
         "forge-1.18.2" = _shzcIsKR;
@@ -348,6 +361,7 @@ let
         "fabric-26.3" = _T8dUSFEG;
         "fabric-26.1.2" = _6HCsRp9g;
         "fabric-26.2" = _Y6z263vm;
+        "fabric-26.4" = _tGeJ0XVR;
         "quilt-1.21.3" = _LcGDlXgb;
         "quilt-1.21.1" = _YibKsOCy;
         "quilt-1.20.6" = _gtvpkmul;
@@ -386,7 +400,9 @@ let
         "pkg-26.1.2-1.2.1-neoforge" = _shTcyp6K;
         "pkg-26.2-1.2.0-fabric" = _Y6z263vm;
         "pkg-26.2-1.2.1-neoforge" = _3s3LiNOg;
-        "default" = _3s3LiNOg;
+        "pkg-26.4-1.2.2-fabric" = _tGeJ0XVR;
+        "pkg-26.4-1.2.2-neoforge" = _aAZ0zlnZ;
+        "default" = _aAZ0zlnZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "carpet-variants";

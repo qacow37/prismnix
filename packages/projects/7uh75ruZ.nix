@@ -711,6 +711,16 @@ let
             "file" = "kleeslabs-neoforge-26.3-26.3.0.2.jar";
             "hash" = "sha512-iSh1iB5HDIsE+AB7xyTpgDmPQLgpyGjvLyMiJNzST1ruzCIkzSGQiOVqhsALEDHoAlcwC1d+h/Jgm5xyDptNIg==";
         };
+        _i1rzuYPs = {
+            "id" = "i1rzuYPs";
+            "file" = "kleeslabs-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-VpyCAq+9UvZH6fiwreeTBgCg4Bht9Ny3zF8l9zq7HJM+6f7jjK+dCewsvw0acJ5Wppjcb7KgMkUz3G5WBqeuzQ==";
+        };
+        _8p2CWg76 = {
+            "id" = "8p2CWg76";
+            "file" = "kleeslabs-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-KbDlErPWhpKVuaW8nybLmfcX6VJfxFN9yQ4aPRQwSbZafbETFne5hwHWa9J0eIINnAh3FJGK0oJvrKVi1H+V6g==";
+        };
     in {
         "oh12vuAg" = _oh12vuAg;
         "G1afe3Af" = _G1afe3Af;
@@ -854,6 +864,8 @@ let
         "Ha7FSFfB" = _Ha7FSFfB;
         "kob8aIog" = _kob8aIog;
         "5sadeUqR" = _5sadeUqR;
+        "i1rzuYPs" = _i1rzuYPs;
+        "8p2CWg76" = _8p2CWg76;
         "fabric-1.19" = _McrMZkIV;
         "fabric-1.19.1" = _McrMZkIV;
         "fabric-1.19.2" = _McrMZkIV;
@@ -884,6 +896,7 @@ let
         "fabric-26.1.2" = _E0bAQxK1;
         "fabric-26.2" = _5UjTYBjC;
         "fabric-26.3" = _kob8aIog;
+        "fabric-26.4" = _8p2CWg76;
         "forge-1.19" = _OabgLyDQ;
         "forge-1.19.1" = _OabgLyDQ;
         "forge-1.19.2" = _OabgLyDQ;
@@ -926,6 +939,7 @@ let
         "neoforge-26.1.2" = _qy3qkejn;
         "neoforge-26.2" = _2QlPdVwy;
         "neoforge-26.3" = _5sadeUqR;
+        "neoforge-26.4" = _i1rzuYPs;
         "pkg-12.0.0+fabric-1.19" = _oh12vuAg;
         "pkg-12.0.0+forge-1.19" = _G1afe3Af;
         "pkg-12.1.0+fabric-1.19" = _cYitDxNY;
@@ -1066,7 +1080,9 @@ let
         "pkg-26.3.0.1+neoforge-26.3" = _Ha7FSFfB;
         "pkg-26.3.0.2+fabric-26.3" = _kob8aIog;
         "pkg-26.3.0.2+neoforge-26.3" = _5sadeUqR;
-        "default" = _5sadeUqR;
+        "pkg-26.4.0.1+neoforge-26.4" = _i1rzuYPs;
+        "pkg-26.4.0.1+fabric-26.4" = _8p2CWg76;
+        "default" = _8p2CWg76;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kleeslabs";

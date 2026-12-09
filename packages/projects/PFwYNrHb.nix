@@ -951,6 +951,16 @@ let
             "file" = "ArmorPoser-neoforge-26.3-16.0.2.jar";
             "hash" = "sha512-RGrSHkQajbwIwFr2i5kte2wGNr6TJSRg00MQrxO4zoZnzclL0S1vepkj6hm4OLjWncjDJp+JRrTQlqPBncZXSw==";
         };
+        _j6Xh7Gb4 = {
+            "id" = "j6Xh7Gb4";
+            "file" = "ArmorPoser-fabric-26.4-17.0.0.jar";
+            "hash" = "sha512-FW343cBufIu0upm/DYPrQ9BfLVEsXigCthauY1EEg0WN7sCsJWklhhz3TnFZkp2B/Tqk1BZhNpU5g5Mqu9lc1A==";
+        };
+        _bAu8IKfc = {
+            "id" = "bAu8IKfc";
+            "file" = "ArmorPoser-neoforge-26.4-17.0.0.jar";
+            "hash" = "sha512-evsxaFjkTzjHyD2d+Hqj3uG7UcQlHTG/7hlfLnM6wJ9R2udDqBCsu2JgjzjExv2JuSDFcGtcUKFsME/dW2pjNA==";
+        };
     in {
         "pqxsDThc" = _pqxsDThc;
         "DQUQgjkj" = _DQUQgjkj;
@@ -1142,6 +1152,8 @@ let
         "l4DsCldf" = _l4DsCldf;
         "FEbXiDhg" = _FEbXiDhg;
         "GvaYYITY" = _GvaYYITY;
+        "j6Xh7Gb4" = _j6Xh7Gb4;
+        "bAu8IKfc" = _bAu8IKfc;
         "forge-1.18.2" = _hJ7COX8B;
         "forge-1.18.1" = _rFWOiaZL;
         "forge-1.17.1" = _n89ecp9R;
@@ -1180,6 +1192,7 @@ let
         "fabric-26.1.2" = _l1mAfNMP;
         "fabric-26.2" = _kAojpcBr;
         "fabric-26.3" = _FEbXiDhg;
+        "fabric-26.4" = _j6Xh7Gb4;
         "neoforge-1.20.1" = _zhJ8sCJh;
         "neoforge-1.20.4" = _FD2uXmGG;
         "neoforge-1.20.5" = _1ePcmGhn;
@@ -1200,6 +1213,7 @@ let
         "neoforge-26.1.2" = _bqNsQ6jG;
         "neoforge-26.2" = _yq517k9r;
         "neoforge-26.3" = _GvaYYITY;
+        "neoforge-26.4" = _bAu8IKfc;
         "pkg-1.0.3.2" = _pqxsDThc;
         "pkg-1.0.3.1" = _DQUQgjkj;
         "pkg-1.0.2.2" = _rFWOiaZL;
@@ -1300,7 +1314,8 @@ let
         "pkg-16.0.0" = _9nBXnsYy;
         "pkg-16.0.1" = _l4DsCldf;
         "pkg-16.0.2" = _GvaYYITY;
-        "default" = _GvaYYITY;
+        "pkg-17.0.0" = _bAu8IKfc;
+        "default" = _bAu8IKfc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-poser";

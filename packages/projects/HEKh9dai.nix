@@ -101,6 +101,16 @@ let
             "file" = "biome-strongholds-1.5.jar";
             "hash" = "sha512-aKF0D/B8mEwa8XQLy7dse2wDWVVgJdtdJaX77QaTQA6+I3zYd+QhChawUuLQaM7BN4n4yj4gsgba99eMBFFTtw==";
         };
+        _kWUtetT1 = {
+            "id" = "kWUtetT1";
+            "file" = "biome-strongholds-v1.6.1-by-kanokarob.zip";
+            "hash" = "sha512-6S2VXoHsd2stZTvPrv7uuGBuCn57D0QPaeGrJP4xLptVrwmmzmSqiI3usmRoe3OreEr48d0GkWEXKEZyTil2WQ==";
+        };
+        _3wpIKnJx = {
+            "id" = "3wpIKnJx";
+            "file" = "biome-strongholds-1.6.1.jar";
+            "hash" = "sha512-UHRnoB5PRmHK8FLT3oN2NipIa74Ue6eomkYV1o/S1YYrre7CjaT7Q2WHDVe3jfnX7g6UF9hMmKUJbmdz2WGJ9A==";
+        };
     in {
         "GNrRfjD0" = _GNrRfjD0;
         "i0Sic7Se" = _i0Sic7Se;
@@ -122,6 +132,8 @@ let
         "Vr0xfxTC" = _Vr0xfxTC;
         "s7eVkdQk" = _s7eVkdQk;
         "XKRr7P4R" = _XKRr7P4R;
+        "kWUtetT1" = _kWUtetT1;
+        "3wpIKnJx" = _3wpIKnJx;
         "datapack-1.21.5" = _BPCNHRIU;
         "datapack-1.21.6" = _26upOc9f;
         "datapack-1.21.7" = _26upOc9f;
@@ -133,6 +145,7 @@ let
         "datapack-26.1.1" = _Ex5MfdY2;
         "datapack-26.2" = _hVPT0jzW;
         "datapack-26.3" = _s7eVkdQk;
+        "datapack-26.4" = _kWUtetT1;
         "fabric-1.21.5" = _7fGOc7oC;
         "fabric-1.21.6" = _hhVxzMS9;
         "fabric-1.21.7" = _hhVxzMS9;
@@ -144,6 +157,7 @@ let
         "fabric-26.1.1" = _Sw9gT7ml;
         "fabric-26.2" = _Vr0xfxTC;
         "fabric-26.3" = _XKRr7P4R;
+        "fabric-26.4" = _3wpIKnJx;
         "forge-1.21.5" = _7fGOc7oC;
         "forge-1.21.6" = _hhVxzMS9;
         "forge-1.21.7" = _hhVxzMS9;
@@ -155,6 +169,7 @@ let
         "forge-26.1.1" = _Sw9gT7ml;
         "forge-26.2" = _Vr0xfxTC;
         "forge-26.3" = _XKRr7P4R;
+        "forge-26.4" = _3wpIKnJx;
         "neoforge-1.21.5" = _7fGOc7oC;
         "neoforge-1.21.6" = _hhVxzMS9;
         "neoforge-1.21.7" = _hhVxzMS9;
@@ -166,6 +181,7 @@ let
         "neoforge-26.1.1" = _Sw9gT7ml;
         "neoforge-26.2" = _Vr0xfxTC;
         "neoforge-26.3" = _XKRr7P4R;
+        "neoforge-26.4" = _3wpIKnJx;
         "quilt-1.21.5" = _7fGOc7oC;
         "quilt-1.21.6" = _hhVxzMS9;
         "quilt-1.21.7" = _hhVxzMS9;
@@ -177,6 +193,7 @@ let
         "quilt-26.1.1" = _Sw9gT7ml;
         "quilt-26.2" = _Vr0xfxTC;
         "quilt-26.3" = _XKRr7P4R;
+        "quilt-26.4" = _3wpIKnJx;
         "pkg-1.0" = _GNrRfjD0;
         "pkg-1.0+mod" = _i0Sic7Se;
         "pkg-1.0.1" = _BPCNHRIU;
@@ -197,7 +214,9 @@ let
         "pkg-1.4.1+mod" = _Vr0xfxTC;
         "pkg-1.5" = _s7eVkdQk;
         "pkg-1.5+mod" = _XKRr7P4R;
-        "default" = _XKRr7P4R;
+        "pkg-1.6.1" = _kWUtetT1;
+        "pkg-1.6.1+mod" = _3wpIKnJx;
+        "default" = _3wpIKnJx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biome-strongholds";

@@ -241,6 +241,11 @@ let
             "file" = "chatsigninghider-fabric-1.0.5+26.3.jar";
             "hash" = "sha512-NV/rhJ15Dx6VuyQBx206usH8NgwfTDNPyaNwu1FxgR1tiCHAq73yuBxt8tKUflpyMrnulKrWkSuPYecIoYN/iA==";
         };
+        _6frak7wP = {
+            "id" = "6frak7wP";
+            "file" = "chatsigninghider-fabric-1.0.5+26.4.jar";
+            "hash" = "sha512-ZHFRTEYJctG14ViAoJ3WxDU6dwakC6DNqQ/1fKw1xU3vfi9DoeVHpECN0na5vW1ToxpJjhN2z+SI6o0EjuzDnw==";
+        };
     in {
         "Cx0521dy" = _Cx0521dy;
         "lrZRtX96" = _lrZRtX96;
@@ -290,6 +295,7 @@ let
         "LABg7LQt" = _LABg7LQt;
         "3qqUMbER" = _3qqUMbER;
         "NdGAWgGG" = _NdGAWgGG;
+        "6frak7wP" = _6frak7wP;
         "fabric-1.19.2" = _JNIUTPvC;
         "fabric-1.19.3" = _lrZRtX96;
         "fabric-1.19.4" = _Ap2Te17B;
@@ -317,6 +323,7 @@ let
         "fabric-26.1.2" = _LABg7LQt;
         "fabric-26.2" = _3qqUMbER;
         "fabric-26.3" = _NdGAWgGG;
+        "fabric-26.4" = _6frak7wP;
         "quilt-1.19.2" = _JNIUTPvC;
         "quilt-1.19.4" = _Ap2Te17B;
         "quilt-1.20.1" = _yvg9JSsj;
@@ -341,6 +348,7 @@ let
         "quilt-26.1.2" = _LABg7LQt;
         "quilt-26.2" = _3qqUMbER;
         "quilt-26.3" = _NdGAWgGG;
+        "quilt-26.4" = _6frak7wP;
         "pkg-fabric-1.19.2-1.0.0" = _Cx0521dy;
         "pkg-fabric-1.19.3-1.0.0" = _lrZRtX96;
         "pkg-fabric-1.19.4-1.0.0" = _Nbb9ItJc;
@@ -389,7 +397,8 @@ let
         "pkg-fabric-1.0.5+26.1.2" = _LABg7LQt;
         "pkg-fabric-1.0.5+26.2" = _3qqUMbER;
         "pkg-fabric-1.0.5+26.3" = _NdGAWgGG;
-        "default" = _NdGAWgGG;
+        "pkg-fabric-1.0.5+26.4" = _6frak7wP;
+        "default" = _6frak7wP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chat-signing-hider";

@@ -31,6 +31,11 @@ let
             "file" = "neotooltipfix-1.2.1-26.3.jar";
             "hash" = "sha512-Ac2GtnxaQGHy1rPwxDCvpLl2uQJ/gKDHzN+G3fpog3q0PbFRVd5oNp8WuQSzTJhWUx6/O+NqOVCyW0RzXj+Ixw==";
         };
+        _G5AZWeJf = {
+            "id" = "G5AZWeJf";
+            "file" = "neotooltipfix-1.2.1-26.4.jar";
+            "hash" = "sha512-TCq6A6cI8o3zPi17O5CYF3VAk3NyemMOhFZIce64wtxZR8/Oq7DRpzE1NoJG2xjD8MQl9jZLbkWRLgapR44g7Q==";
+        };
     in {
         "2PRnb3wr" = _2PRnb3wr;
         "leQNVvwc" = _leQNVvwc;
@@ -38,6 +43,7 @@ let
         "SavbnB1N" = _SavbnB1N;
         "GgcB7D50" = _GgcB7D50;
         "S4y7Owxa" = _S4y7Owxa;
+        "G5AZWeJf" = _G5AZWeJf;
         "fabric-1.21.9" = _leQNVvwc;
         "fabric-1.21.10" = _leQNVvwc;
         "fabric-1.21.11" = _3Olh8HRg;
@@ -61,13 +67,15 @@ let
         "fabric-26.2-rc-2" = _GgcB7D50;
         "fabric-26.2" = _GgcB7D50;
         "fabric-26.3" = _S4y7Owxa;
+        "fabric-26.4" = _G5AZWeJf;
         "pkg-1.2.0-1.21.9" = _2PRnb3wr;
         "pkg-1.2.1-1.21.9" = _leQNVvwc;
         "pkg-1.2.1-1.21.11" = _3Olh8HRg;
         "pkg-1.2.1-26.1" = _SavbnB1N;
         "pkg-1.2.1-26.2" = _GgcB7D50;
         "pkg-1.2.1-26.3" = _S4y7Owxa;
-        "default" = _S4y7Owxa;
+        "pkg-1.2.1-26.4" = _G5AZWeJf;
+        "default" = _G5AZWeJf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neotooltipfix";

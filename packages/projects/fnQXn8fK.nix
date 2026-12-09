@@ -61,6 +61,16 @@ let
             "file" = "1.0.3.2-humvil_mod-26.1-26.1.2.jar";
             "hash" = "sha512-TSAhwPlj8/yYDMRBHQmU9wBveelOi++r4Bp/B2ZninNI75nJfqCTPulzMIvs8F5Sdgb9CY2n8GzsrchGx33RBQ==";
         };
+        _yd7Fg8ft = {
+            "id" = "yd7Fg8ft";
+            "file" = "1.0.3-humvil_dtpk-26.3.zip";
+            "hash" = "sha512-274HITGmg6OEf0/dc1rA7lHZ/iEKlnLpkm177pjnktObEWqJMmYeLv7GDOz+sviSm06zpKxNyvq56t9fud8lRw==";
+        };
+        _f5dMnkCo = {
+            "id" = "f5dMnkCo";
+            "file" = "1.0.3-humvil_mod-26.3.jar";
+            "hash" = "sha512-5uvUkmnmfCq4kauZVnQWctHWGF6lKCO3eyUMiaiLr2GS3Li62xh5LwxBA0U+jSdKwi3ulD5pU5gksDxmGhiyKQ==";
+        };
     in {
         "BEXoieBH" = _BEXoieBH;
         "ua5oeZl4" = _ua5oeZl4;
@@ -74,6 +84,8 @@ let
         "aJGGTBDb" = _aJGGTBDb;
         "jlfKVbUy" = _jlfKVbUy;
         "vmTBLsEw" = _vmTBLsEw;
+        "yd7Fg8ft" = _yd7Fg8ft;
+        "f5dMnkCo" = _f5dMnkCo;
         "datapack-1.21.9" = _S2wCu0kQ;
         "datapack-1.21.10" = _S2wCu0kQ;
         "datapack-1.21.11" = _S2wCu0kQ;
@@ -81,6 +93,8 @@ let
         "datapack-26.1" = _jlfKVbUy;
         "datapack-26.1.1" = _jlfKVbUy;
         "datapack-26.1.2" = _jlfKVbUy;
+        "datapack-26.3" = _yd7Fg8ft;
+        "datapack-26.4" = _yd7Fg8ft;
         "fabric-1.21.9" = _50PNfOdI;
         "fabric-1.21.10" = _50PNfOdI;
         "fabric-1.21.11" = _50PNfOdI;
@@ -88,6 +102,8 @@ let
         "fabric-26.1" = _vmTBLsEw;
         "fabric-26.1.1" = _vmTBLsEw;
         "fabric-26.1.2" = _vmTBLsEw;
+        "fabric-26.3" = _f5dMnkCo;
+        "fabric-26.4" = _f5dMnkCo;
         "forge-1.21.9" = _50PNfOdI;
         "forge-1.21.10" = _50PNfOdI;
         "forge-1.21.11" = _50PNfOdI;
@@ -95,6 +111,8 @@ let
         "forge-26.1" = _vmTBLsEw;
         "forge-26.1.1" = _vmTBLsEw;
         "forge-26.1.2" = _vmTBLsEw;
+        "forge-26.3" = _f5dMnkCo;
+        "forge-26.4" = _f5dMnkCo;
         "neoforge-1.21.9" = _50PNfOdI;
         "neoforge-1.21.10" = _50PNfOdI;
         "neoforge-1.21.11" = _50PNfOdI;
@@ -102,6 +120,8 @@ let
         "neoforge-26.1" = _vmTBLsEw;
         "neoforge-26.1.1" = _vmTBLsEw;
         "neoforge-26.1.2" = _vmTBLsEw;
+        "neoforge-26.3" = _f5dMnkCo;
+        "neoforge-26.4" = _f5dMnkCo;
         "quilt-1.21.9" = _50PNfOdI;
         "quilt-1.21.10" = _50PNfOdI;
         "quilt-1.21.11" = _50PNfOdI;
@@ -109,13 +129,15 @@ let
         "quilt-26.1" = _vmTBLsEw;
         "quilt-26.1.1" = _vmTBLsEw;
         "quilt-26.1.2" = _vmTBLsEw;
+        "quilt-26.3" = _f5dMnkCo;
+        "quilt-26.4" = _f5dMnkCo;
         "pkg-1.0.0" = _ua5oeZl4;
         "pkg-1.0.1" = _vKW9TdYW;
         "pkg-1.0.2" = _6KFAAKVV;
-        "pkg-1.0.3" = _50PNfOdI;
+        "pkg-1.0.3" = _f5dMnkCo;
         "pkg-1.0.3.1" = _aJGGTBDb;
         "pkg-1.0.3.2" = _vmTBLsEw;
-        "default" = _vmTBLsEw;
+        "default" = _f5dMnkCo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "humanoid-villagers";

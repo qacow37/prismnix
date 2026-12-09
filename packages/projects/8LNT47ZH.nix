@@ -626,6 +626,11 @@ let
             "file" = "chattweaks-1.2.5+26.3.jar";
             "hash" = "sha512-G9uiKQapBE5JnGL7xXxmmOXgp/Grc+wCU3CSiIHXs+KRbfgxQ5W7NhMJbJ7++GlIXYj2tq+RRLtlG2k30xLDtw==";
         };
+        _2yBmTd0x = {
+            "id" = "2yBmTd0x";
+            "file" = "chattweaks-1.2.6+26.4.jar";
+            "hash" = "sha512-M4qpYRGHP4WBE2RjgAyK//PWoN/U1Wn4JUSRaeM1aq67EylYN5TLyHO9gv7NOYpMXrugN/R6mBAwhR4WqSFrhg==";
+        };
     in {
         "B5MBUjXQ" = _B5MBUjXQ;
         "n5kG8VLG" = _n5kG8VLG;
@@ -752,6 +757,7 @@ let
         "AGSbGinM" = _AGSbGinM;
         "MDmrUugw" = _MDmrUugw;
         "vi3qz5HH" = _vi3qz5HH;
+        "2yBmTd0x" = _2yBmTd0x;
         "fabric-26.1" = _AGSbGinM;
         "fabric-26.1.1" = _AGSbGinM;
         "fabric-26.1.2" = _AGSbGinM;
@@ -763,6 +769,7 @@ let
         "fabric-1.21.11" = _AM54K2mX;
         "fabric-26.2" = _MDmrUugw;
         "fabric-26.3" = _vi3qz5HH;
+        "fabric-26.4" = _2yBmTd0x;
         "ornithe-1.8.9" = _Nfd8FDMk;
         "pkg-v1.0.0-alpha.1" = _B5MBUjXQ;
         "pkg-1.0.0+1.21.1" = _n5kG8VLG;
@@ -806,7 +813,8 @@ let
         "pkg-v1.2.3" = _wDGjg6w9;
         "pkg-v1.2.4" = _T88iZvE2;
         "pkg-v1.2.5" = _vi3qz5HH;
-        "default" = _vi3qz5HH;
+        "pkg-v1.2.6" = _2yBmTd0x;
+        "default" = _2yBmTd0x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chattweaks";

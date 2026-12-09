@@ -236,6 +236,11 @@ let
             "file" = "Midnight-Assist-mc-26.3-Fabric&Quilt.jar";
             "hash" = "sha512-pxkYVUQPtygN0Lc7ZOQwF7FTYl4mIaWAjMRxvxXXrKa90e3iJX5R/3+Y4EVRfXB70oUvPLEwP29iB2aROh/A4A==";
         };
+        _HmKruO0W = {
+            "id" = "HmKruO0W";
+            "file" = "Midnight-Assist-1.4.0-mc-26.4-Fabric-Quilt.jar";
+            "hash" = "sha512-TlH7YAu7hq44KIxEcBOhxNDS9VTeAGqSsS5r0noN6Iu7qaeGOU65ecppHPlAzhkF/1xywRNAqmXn/1rAr4J8ig==";
+        };
     in {
         "vXTy9rXW" = _vXTy9rXW;
         "q6yuMelE" = _q6yuMelE;
@@ -284,6 +289,7 @@ let
         "eJqpUWpg" = _eJqpUWpg;
         "uXyAo3Mq" = _uXyAo3Mq;
         "OYYbLKz8" = _OYYbLKz8;
+        "HmKruO0W" = _HmKruO0W;
         "fabric-1.21" = _qCanlLGI;
         "fabric-1.21.1" = _qCanlLGI;
         "fabric-1.21.2" = _cDes8DFW;
@@ -332,6 +338,7 @@ let
         "fabric-1.14.2" = _uXyAo3Mq;
         "fabric-1.14.1" = _uXyAo3Mq;
         "fabric-1.14" = _uXyAo3Mq;
+        "fabric-26.4" = _HmKruO0W;
         "quilt-1.21" = _qCanlLGI;
         "quilt-1.21.1" = _qCanlLGI;
         "quilt-1.21.2" = _cDes8DFW;
@@ -364,14 +371,15 @@ let
         "quilt-1.18.2" = _bn8iEU19;
         "quilt-1.18.1" = _bn8iEU19;
         "quilt-1.18" = _bn8iEU19;
+        "quilt-26.4" = _HmKruO0W;
         "pkg-1.0.0" = _q6yuMelE;
         "pkg-1.1.0" = _F6i0xV1W;
         "pkg-1.2.0" = _P51VD0xs;
         "pkg-1.3.0" = _lo4GRpXa;
         "pkg-1.3.1" = _SIUozWLq;
         "pkg-1.3.2" = _zCplBgzc;
-        "pkg-1.4.0" = _OYYbLKz8;
-        "default" = _OYYbLKz8;
+        "pkg-1.4.0" = _HmKruO0W;
+        "default" = _HmKruO0W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "midnight-assist";

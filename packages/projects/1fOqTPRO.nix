@@ -346,6 +346,16 @@ let
             "file" = "MoreVillagers-Re-26.4-fabric-1.26.11.2.jar";
             "hash" = "sha512-3ZeMPdxYWpI8ZGLdjz9dqtXoxS0r92xHxXWmZJSKVKWmzDBdErygo4gp+7Now3VYKiUeldTUPY/vg8GwbL2Hnw==";
         };
+        _DeURSk3s = {
+            "id" = "DeURSk3s";
+            "file" = "MoreVillagers-Re-26.4-neoforge-1.26.12.1.jar";
+            "hash" = "sha512-3GvyWRG1DS6urE/gFd5jz/8kRPfDJMPkk+YhvTxSTJgNZ9agiLizLQ5LFCEPNVpfp9Zhsg3Q71Vq9jNsKBTOEQ==";
+        };
+        _35TqV8Hu = {
+            "id" = "35TqV8Hu";
+            "file" = "MoreVillagers-Re-26.4-fabric-1.26.12.1.jar";
+            "hash" = "sha512-h7q4eo9gRHb3e80liT4RJ2jjUENrTHUIb5wG631rcvKT91B6zavAemB3jYz2WBYjCr8cUzHd+qQUC7V4QJajcQ==";
+        };
     in {
         "TkvzyplA" = _TkvzyplA;
         "Ao1frne7" = _Ao1frne7;
@@ -416,6 +426,8 @@ let
         "CZWV7yVN" = _CZWV7yVN;
         "6R59EbxC" = _6R59EbxC;
         "rCgRf54X" = _rCgRf54X;
+        "DeURSk3s" = _DeURSk3s;
+        "35TqV8Hu" = _35TqV8Hu;
         "neoforge-1.21.1" = _8jkV5gGS;
         "neoforge-1.21.2" = _fxBB3kI6;
         "neoforge-1.21.3" = _fxBB3kI6;
@@ -465,6 +477,7 @@ let
         "neoforge-26.3" = _CZWV7yVN;
         "neoforge-26.4-snapshot-1" = _EL1vNL62;
         "neoforge-26.4-snapshot-2" = _EL1vNL62;
+        "neoforge-26.4" = _DeURSk3s;
         "fabric-1.21.1" = _8gMB2sBE;
         "fabric-1.21.2" = _vHixkMif;
         "fabric-1.21.3" = _vHixkMif;
@@ -522,6 +535,7 @@ let
         "fabric-26.4-snapshot-9" = _rCgRf54X;
         "fabric-26.4-snapshot-10" = _rCgRf54X;
         "fabric-26.4-pre-1" = _rCgRf54X;
+        "fabric-26.4" = _35TqV8Hu;
         "quilt-1.21.1" = _8gMB2sBE;
         "quilt-1.21.2" = _vHixkMif;
         "quilt-1.21.3" = _vHixkMif;
@@ -579,6 +593,7 @@ let
         "quilt-26.4-snapshot-9" = _rCgRf54X;
         "quilt-26.4-snapshot-10" = _rCgRf54X;
         "quilt-26.4-pre-1" = _rCgRf54X;
+        "quilt-26.4" = _35TqV8Hu;
         "pkg-5.0.1" = _Ao1frne7;
         "pkg-5.0.2" = _NQgnmX6j;
         "pkg-5.0.3" = _QToBJaGn;
@@ -604,7 +619,8 @@ let
         "pkg-1.26.10.0" = _aW7tcmCr;
         "pkg-1.26.11.1" = _wSLJFqgg;
         "pkg-1.26.11.2" = _rCgRf54X;
-        "default" = _rCgRf54X;
+        "pkg-1.26.12.1" = _35TqV8Hu;
+        "default" = _35TqV8Hu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-villagers-re-employed";

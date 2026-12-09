@@ -266,6 +266,16 @@ let
             "file" = "configlibtxf-26.3-2.0.5-forge.jar";
             "hash" = "sha512-1Klem6WKn3n1xF3pdhU5GFLQCrKKwHqdUrD4aFrg+gy4OrMIe+QBvhODk/nX5nL0xicVYfex9ZV9dVLhhD3P/A==";
         };
+        _3EuYzvjR = {
+            "id" = "3EuYzvjR";
+            "file" = "configlibtxf-26.4-2.0.5-fabric.jar";
+            "hash" = "sha512-szxcJtARWQGBC9fSM8EVYNgC4JCvmuxVY6wLVZUMcgXglFMxg9ikjQwO32wCUWL7+Lb6WDOFiPiHFE2Eu+KO7Q==";
+        };
+        _DSjQXjdF = {
+            "id" = "DSjQXjdF";
+            "file" = "configlibtxf-26.4-2.0.5-neoforge.jar";
+            "hash" = "sha512-m1SOuG4te3eo6MykyxToH9+Egj7hLSG+L56Z8JSWQXKi6kLph/4cViaeiPow14uuny7fsEI3r5RaZclIUkLg3Q==";
+        };
     in {
         "7tCzJojf" = _7tCzJojf;
         "uWfBUkqq" = _uWfBUkqq;
@@ -320,6 +330,8 @@ let
         "HUvpHW49" = _HUvpHW49;
         "NGSyxSBG" = _NGSyxSBG;
         "xQsjaxHn" = _xQsjaxHn;
+        "3EuYzvjR" = _3EuYzvjR;
+        "DSjQXjdF" = _DSjQXjdF;
         "fabric-26.1" = _7jCeLfsG;
         "fabric-26.1.1" = _7jCeLfsG;
         "fabric-26.1.2" = _7jCeLfsG;
@@ -330,6 +342,7 @@ let
         "fabric-1.21.11" = _mpprkEEd;
         "fabric-26.2" = _e5VUKIUX;
         "fabric-26.3" = _HUvpHW49;
+        "fabric-26.4" = _3EuYzvjR;
         "quilt-26.1" = _7jCeLfsG;
         "quilt-26.1.1" = _7jCeLfsG;
         "quilt-26.1.2" = _7jCeLfsG;
@@ -340,6 +353,7 @@ let
         "quilt-1.21.11" = _mpprkEEd;
         "quilt-26.2" = _e5VUKIUX;
         "quilt-26.3" = _HUvpHW49;
+        "quilt-26.4" = _3EuYzvjR;
         "forge-26.1" = _zRdKxBzP;
         "forge-26.1.1" = _zRdKxBzP;
         "forge-26.1.2" = _zRdKxBzP;
@@ -358,6 +372,7 @@ let
         "neoforge-1.21.11" = _QAf63JQY;
         "neoforge-26.2" = _VufEiIR3;
         "neoforge-26.3" = _NGSyxSBG;
+        "neoforge-26.4" = _DSjQXjdF;
         "pkg-26.1.2-2.0.0-fabric" = _7tCzJojf;
         "pkg-26.1.2-2.0.0-forge" = _uWfBUkqq;
         "pkg-26.1.2-2.0.0-neoforge" = _s47uirLF;
@@ -411,7 +426,9 @@ let
         "pkg-26.3-2.0.5-fabric" = _HUvpHW49;
         "pkg-26.3-2.0.5-neoforge" = _NGSyxSBG;
         "pkg-26.3-2.0.5-forge" = _xQsjaxHn;
-        "default" = _xQsjaxHn;
+        "pkg-26.4-2.0.5-fabric" = _3EuYzvjR;
+        "pkg-26.4-2.0.5-neoforge" = _DSjQXjdF;
+        "default" = _DSjQXjdF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "configlib-txf";

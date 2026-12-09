@@ -361,6 +361,16 @@ let
             "file" = "forge-66.0.0-26.3_freecam_by_jasonzli-26.3.0.jar";
             "hash" = "sha512-KnCDaIgOsmeBAaX52E6x2Qkiip2CusRiQnIHv7sefagrJwOtcI/k3lW3OY93skgJCxcMxSxOPdv2aJJ1EnKAnw==";
         };
+        _qPtTv5lP = {
+            "id" = "qPtTv5lP";
+            "file" = "fabric-0.20.1-26.4_freecam_by_jasonzli-26.4.0.jar";
+            "hash" = "sha512-LJRbUTsfZ+DiwFlO4DFlGlTlNzWLY6zVAqhNarWeZj5exiY7+LtqJIxSFv0yfsfueJQJJnSQhcDO5tQjiQCwiA==";
+        };
+        _nsi4erUH = {
+            "id" = "nsi4erUH";
+            "file" = "neoforge-26.4.0.0-beta-26.4_freecam_by_jasonzli-26.4.0.jar";
+            "hash" = "sha512-WgVTx56AqdBd8KJhogY1IwPowjkcOpkngyrratsCf+kKoV4Tse0JqokAeIMJ/PlvA42QJ0WPtT1oZ3HdcwEgZg==";
+        };
     in {
         "run5CnaM" = _run5CnaM;
         "Z8TEkhJU" = _Z8TEkhJU;
@@ -434,6 +444,8 @@ let
         "XQNk0ypE" = _XQNk0ypE;
         "L7Hub7ik" = _L7Hub7ik;
         "hOx8i0sb" = _hOx8i0sb;
+        "qPtTv5lP" = _qPtTv5lP;
+        "nsi4erUH" = _nsi4erUH;
         "fabric-1.21" = _run5CnaM;
         "fabric-1.21.1" = _run5CnaM;
         "fabric-1.20.6" = _yeCXKLtc;
@@ -463,6 +475,7 @@ let
         "fabric-26.1.2" = _RkyYs0oe;
         "fabric-26.2" = _9AmPyZhW;
         "fabric-26.3" = _XQNk0ypE;
+        "fabric-26.4" = _qPtTv5lP;
         "quilt-1.21" = _run5CnaM;
         "quilt-1.21.1" = _run5CnaM;
         "quilt-1.20.6" = _yeCXKLtc;
@@ -492,6 +505,7 @@ let
         "quilt-26.1.2" = _RkyYs0oe;
         "quilt-26.2" = _9AmPyZhW;
         "quilt-26.3" = _XQNk0ypE;
+        "quilt-26.4" = _qPtTv5lP;
         "forge-1.21" = _Z8TEkhJU;
         "forge-1.21.1" = _hvob7dS1;
         "forge-1.20.6" = _VdoER50E;
@@ -542,6 +556,7 @@ let
         "neoforge-26.1.2" = _PO5MfPK2;
         "neoforge-26.2" = _t9oYq2ph;
         "neoforge-26.3" = _L7Hub7ik;
+        "neoforge-26.4" = _nsi4erUH;
         "pkg-1.21Fa" = _run5CnaM;
         "pkg-1.21Fo" = _Z8TEkhJU;
         "pkg-1.20.6Fo" = _VdoER50E;
@@ -614,7 +629,9 @@ let
         "pkg-26.3Fa" = _XQNk0ypE;
         "pkg-26.3NF" = _L7Hub7ik;
         "pkg-26.3Fo" = _hOx8i0sb;
-        "default" = _hOx8i0sb;
+        "pkg-26.4Fa" = _qPtTv5lP;
+        "pkg-26.4NF" = _nsi4erUH;
+        "default" = _nsi4erUH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "freecammc";

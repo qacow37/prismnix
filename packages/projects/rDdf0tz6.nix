@@ -371,6 +371,21 @@ let
             "file" = "worlds-2.3.0.1+26.3.jar";
             "hash" = "sha512-QvziwNb5CuMXDzKCLr2v99Lw1jaUtyWDQNohBXhhoCPxfLoT99IuEC5giqlyAfd4gu92oT5CRwMzML27YvoVXA==";
         };
+        _DNZ32RnN = {
+            "id" = "DNZ32RnN";
+            "file" = "worlds-2.3.6+26.4-rc-1.jar";
+            "hash" = "sha512-pdT3k2XUQwAhgHleTVslg2i7CGMxWqmjkfTopwBoye8rJWLK/obO9K53NOffB9X2rVtJ/sCXudEKB4KE1a32jg==";
+        };
+        _bVeuiDTS = {
+            "id" = "bVeuiDTS";
+            "file" = "worlds-2.3.7+26.4-rc-2.jar";
+            "hash" = "sha512-aqb7zoo9ZEa/9jzx+QhtH8rTZYNbGoH2mntbSqjgQif2uQz8xkZiOm8IeD3+U8SUL2SaQH1HcfObU/R932rSpA==";
+        };
+        _Xtvt1cUI = {
+            "id" = "Xtvt1cUI";
+            "file" = "worlds-2.3.8+26.4.jar";
+            "hash" = "sha512-LiKiSDMvIMYT8fg4HDhbBg8urLqFnl/0mynZDe2VcLGEdHGPla1M3tkjO+ali7fVr1z8w1BuJQgUOozcE4Auzw==";
+        };
     in {
         "XRgtHUlZ" = _XRgtHUlZ;
         "eO0YNKNJ" = _eO0YNKNJ;
@@ -446,6 +461,9 @@ let
         "hyKROvC0" = _hyKROvC0;
         "LsjkF5sm" = _LsjkF5sm;
         "fR2DyE8A" = _fR2DyE8A;
+        "DNZ32RnN" = _DNZ32RnN;
+        "bVeuiDTS" = _bVeuiDTS;
+        "Xtvt1cUI" = _Xtvt1cUI;
         "fabric-1.21.8" = _VSRbEanA;
         "fabric-1.21.9-pre4" = _7f1gxtX8;
         "fabric-1.21.9-rc1" = _uRHzR9it;
@@ -477,7 +495,9 @@ let
         "fabric-26.4-pre-1" = _QVjGLXW4;
         "fabric-26.4-pre-2" = _K7sXug8g;
         "fabric-26.4-pre-3" = _hyKROvC0;
-        "fabric-26.4-rc-1" = _LsjkF5sm;
+        "fabric-26.4-rc-1" = _DNZ32RnN;
+        "fabric-26.4-rc-2" = _bVeuiDTS;
+        "fabric-26.4" = _Xtvt1cUI;
         "quilt-1.21.8" = _BZdGNkOW;
         "quilt-1.21.9-rc1" = _uRHzR9it;
         "quilt-1.21.9" = _ELw61ho3;
@@ -508,7 +528,9 @@ let
         "quilt-26.4-pre-1" = _QVjGLXW4;
         "quilt-26.4-pre-2" = _K7sXug8g;
         "quilt-26.4-pre-3" = _hyKROvC0;
-        "quilt-26.4-rc-1" = _LsjkF5sm;
+        "quilt-26.4-rc-1" = _DNZ32RnN;
+        "quilt-26.4-rc-2" = _bVeuiDTS;
+        "quilt-26.4" = _Xtvt1cUI;
         "pkg-1.0.0+1.21.8" = _eO0YNKNJ;
         "pkg-1.0.1+1.21.8" = _IFZe1J2Q;
         "pkg-1.1.0+1.21.8" = _BZdGNkOW;
@@ -581,7 +603,10 @@ let
         "pkg-2.3.4+26.4-pre-3" = _hyKROvC0;
         "pkg-2.3.5+26.4-rc-1" = _LsjkF5sm;
         "pkg-2.3.0.1+26.3" = _fR2DyE8A;
-        "default" = _fR2DyE8A;
+        "pkg-2.3.6+26.4-rc-1" = _DNZ32RnN;
+        "pkg-2.3.7+26.4-rc-2" = _bVeuiDTS;
+        "pkg-2.3.8+26.4" = _Xtvt1cUI;
+        "default" = _Xtvt1cUI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mc-worlds";

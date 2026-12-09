@@ -1136,6 +1136,16 @@ let
             "file" = "clienttweaks-neoforge-26.2-26.2.0.7.jar";
             "hash" = "sha512-Jx00lmZfDnmt2SRfcA0qmTDL+nngXtEAd25EpOLBna8AGEcMt78r0QwORcxVh332sWeXEEFeDZxtPHuhJQmzNA==";
         };
+        _jIdY0I1R = {
+            "id" = "jIdY0I1R";
+            "file" = "clienttweaks-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-9k22J6SVuoE0qy81hEer/FL71fxvVnnsgt+X3f70v1hoc5iMRFpBLPQucWyW/HDXTzPlYv5OwOwQJvHGRYCjTg==";
+        };
+        _RmewExB8 = {
+            "id" = "RmewExB8";
+            "file" = "clienttweaks-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-9LpK5iGRWluupakKowwL3f/w4H40lc2S0j+AFyG7LxDNAImOqfHrL/2W+tKc68vuxQrgPTfFKk2/uc24l6+yuQ==";
+        };
     in {
         "T0tustVF" = _T0tustVF;
         "SoUkWRKx" = _SoUkWRKx;
@@ -1364,6 +1374,8 @@ let
         "qI60qV5h" = _qI60qV5h;
         "oBrgiIaM" = _oBrgiIaM;
         "endnrs9B" = _endnrs9B;
+        "jIdY0I1R" = _jIdY0I1R;
+        "RmewExB8" = _RmewExB8;
         "fabric-1.19" = _x2nEWOgf;
         "fabric-1.19.1" = _x2nEWOgf;
         "fabric-1.19.2" = _x2nEWOgf;
@@ -1394,6 +1406,7 @@ let
         "fabric-26.1.2" = _JWVOraa7;
         "fabric-26.2" = _oBrgiIaM;
         "fabric-26.3" = _rORRPArA;
+        "fabric-26.4" = _jIdY0I1R;
         "forge-1.19" = _gUwtFfmz;
         "forge-1.19.1" = _gUwtFfmz;
         "forge-1.19.2" = _gUwtFfmz;
@@ -1437,6 +1450,7 @@ let
         "neoforge-26.1.2" = _mb9QZonE;
         "neoforge-26.2" = _endnrs9B;
         "neoforge-26.3" = _qI60qV5h;
+        "neoforge-26.4" = _RmewExB8;
         "pkg-8.0.0+fabric-1.19" = _T0tustVF;
         "pkg-8.0.0+forge-1.19" = _SoUkWRKx;
         "pkg-8.1.0+fabric-1.19" = _fK62VmwY;
@@ -1664,7 +1678,9 @@ let
         "pkg-26.3.0.2+neoforge-26.3" = _qI60qV5h;
         "pkg-26.2.0.7+fabric-26.2" = _oBrgiIaM;
         "pkg-26.2.0.7+neoforge-26.2" = _endnrs9B;
-        "default" = _endnrs9B;
+        "pkg-26.4.0.1+fabric-26.4" = _jIdY0I1R;
+        "pkg-26.4.0.1+neoforge-26.4" = _RmewExB8;
+        "default" = _RmewExB8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "client-tweaks";

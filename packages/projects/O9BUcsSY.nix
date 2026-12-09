@@ -431,6 +431,66 @@ let
             "file" = "fiw-bosses-forge-1.20.1-1.3.2.jar";
             "hash" = "sha512-i3bqG/VR4PsGln8UAggRAbf1BnF7Q+ou0AzMXh2NGHUqsax54YTCY8EVFutK1HtvYF5FJyDGJwWYrqb77ps60A==";
         };
+        _aI5h3XoY = {
+            "id" = "aI5h3XoY";
+            "file" = "fiw-bosses-fabric-26.3-1.3.3.jar";
+            "hash" = "sha512-IALGHs6W3Aq/JNrX45VfCR5RwMWa5RFJT6oEFVmS/mftZn+ii/Dl/6jPlc+MkaYqVOxN8P5WZJwymgxXLn+jCA==";
+        };
+        _macstmLg = {
+            "id" = "macstmLg";
+            "file" = "fiw-bosses-neoforge-26.3-1.3.3.jar";
+            "hash" = "sha512-dvQrcTXkbMw6egm4XmZegSA6vDXk+kfMpcLlAal3e+ePTl75psAo2LW09T9xp4ji9Nis+rcPJHiduJLPcy0/Qw==";
+        };
+        _nLcy2ZMA = {
+            "id" = "nLcy2ZMA";
+            "file" = "fiw-bosses-fabric-26.1.2-1.3.3.jar";
+            "hash" = "sha512-kVqJf0mFBohqdiw0hy1FTJDJrNk4+eT3GyxXmpP3Gvu9QjKMQ8Bvhs+AI3qnymNl+TVSMrzkgCGCmiCbdg2Ucw==";
+        };
+        _Afm2A9dP = {
+            "id" = "Afm2A9dP";
+            "file" = "fiw-bosses-neoforge-26.1.2-1.3.3.jar";
+            "hash" = "sha512-Z5GLG5usd8PJJcM6foCbYRTqLsIRGL4rudxg2amm69WpCAefU0jkhZNj9XEfFGoNgnpSXv2x3bplFyfzre6TJA==";
+        };
+        _kAWnlAGX = {
+            "id" = "kAWnlAGX";
+            "file" = "fiw-bosses-fabric-1.21.11-1.3.3.jar";
+            "hash" = "sha512-egjn52uvBfXFtwPX3i6hI+H6IzGyYuxFlSbBBujUuHYS4e663lfwu5uvZzeHDZD8SfGzaqeTUJwahpmpwmveBA==";
+        };
+        _UVcdQPiw = {
+            "id" = "UVcdQPiw";
+            "file" = "fiw-bosses-neoforge-1.21.11-1.3.3.jar";
+            "hash" = "sha512-LiF7Krc287pdtWuaasMuji2KWD2OylhDuFVozMLiR/kNNfMDbgKnLSfWKreOpW5QWG9GXBALvm1LWZbLr8FABw==";
+        };
+        _mfJqmRvg = {
+            "id" = "mfJqmRvg";
+            "file" = "fiw-bosses-fabric-1.21.8-1.3.3.jar";
+            "hash" = "sha512-BfwdA4HkG1YYvJHjviTL+CJ6EHkdWkEVllohkn2yNxQanrZ5rHyHNAzBd9OX3Hpk+g/DUZZJJmFoumgfWjSsyQ==";
+        };
+        _ENFdNsCj = {
+            "id" = "ENFdNsCj";
+            "file" = "fiw-bosses-neoforge-1.21.8-1.3.3.jar";
+            "hash" = "sha512-2GP/orJPI41S2W6h4Z/s9Vps69VQZItkpM2v0DMFuSm6LJBQ58ddWCZ92dtMz2awsIC7D7rTkD3bFXNG7WjuGg==";
+        };
+        _Ixjg7M4S = {
+            "id" = "Ixjg7M4S";
+            "file" = "fiw-bosses-fabric-1.21.1-1.3.3.jar";
+            "hash" = "sha512-b1MiZaS3jLVXJXO1CSFk3TRTlYmZPYTvpRyby+UTtyWH5Yzrk4iXnd6acKA8vixPyaQVc2y+QvDeohdTqNWJDA==";
+        };
+        _vfYveAfr = {
+            "id" = "vfYveAfr";
+            "file" = "fiw-bosses-neoforge-1.21.1-1.3.3.jar";
+            "hash" = "sha512-7jqWz80jZC0IgQhGNbEXgvlChnFecWsvvJEqY4g3ncGRaozsK46O/d1EXmL3Q1rDnLMTKXRiKK+96N4W+BZOmw==";
+        };
+        _DF5PlDNv = {
+            "id" = "DF5PlDNv";
+            "file" = "fiw-bosses-fabric-1.20.1-1.3.3.jar";
+            "hash" = "sha512-dKKxAmkX+Vwko9E6jdtwa/YtgcRf4CHTRUohuDwQeP/UHOCOt5Ammfuo5h2cQ038iOmk54Kp1dQCytEF8cGbhw==";
+        };
+        _HuUIYoCE = {
+            "id" = "HuUIYoCE";
+            "file" = "fiw-bosses-forge-1.20.1-1.3.3.jar";
+            "hash" = "sha512-IjniE6x2XkdBc+NksSZMvahCEa+qHm28AOfqjMFnJEk83XbmyZZrz1gA8EiWbPcqvI1UoObz/1AbNJvOJqjF+Q==";
+        };
     in {
         "5txYSwiC" = _5txYSwiC;
         "lj5Ro1vE" = _lj5Ro1vE;
@@ -518,18 +578,30 @@ let
         "NiF2b6c9" = _NiF2b6c9;
         "xC8xCyht" = _xC8xCyht;
         "n2MiZZJr" = _n2MiZZJr;
-        "fabric-1.20.1" = _xC8xCyht;
-        "fabric-1.21.11" = _dvTOPcDF;
-        "fabric-1.21.8" = _RlBb947Q;
-        "fabric-1.21.1" = _rs8DQ12u;
-        "fabric-26.3" = _yMiDqPOc;
-        "fabric-26.1.2" = _ybyv4e6s;
-        "neoforge-1.21.1" = _NiF2b6c9;
-        "neoforge-1.21.11" = _p3DrLVlG;
-        "neoforge-1.21.8" = _YxhdtrOa;
-        "neoforge-26.3" = _6BtlGJte;
-        "neoforge-26.1.2" = _QC2XEKvx;
-        "forge-1.20.1" = _n2MiZZJr;
+        "aI5h3XoY" = _aI5h3XoY;
+        "macstmLg" = _macstmLg;
+        "nLcy2ZMA" = _nLcy2ZMA;
+        "Afm2A9dP" = _Afm2A9dP;
+        "kAWnlAGX" = _kAWnlAGX;
+        "UVcdQPiw" = _UVcdQPiw;
+        "mfJqmRvg" = _mfJqmRvg;
+        "ENFdNsCj" = _ENFdNsCj;
+        "Ixjg7M4S" = _Ixjg7M4S;
+        "vfYveAfr" = _vfYveAfr;
+        "DF5PlDNv" = _DF5PlDNv;
+        "HuUIYoCE" = _HuUIYoCE;
+        "fabric-1.20.1" = _DF5PlDNv;
+        "fabric-1.21.11" = _kAWnlAGX;
+        "fabric-1.21.8" = _mfJqmRvg;
+        "fabric-1.21.1" = _Ixjg7M4S;
+        "fabric-26.3" = _aI5h3XoY;
+        "fabric-26.1.2" = _nLcy2ZMA;
+        "neoforge-1.21.1" = _vfYveAfr;
+        "neoforge-1.21.11" = _UVcdQPiw;
+        "neoforge-1.21.8" = _ENFdNsCj;
+        "neoforge-26.3" = _macstmLg;
+        "neoforge-26.1.2" = _Afm2A9dP;
+        "forge-1.20.1" = _HuUIYoCE;
         "pkg-1.0.0" = _5txYSwiC;
         "pkg-1.0.1" = _lj5Ro1vE;
         "pkg-1.0.3" = _pXYy5a7y;
@@ -546,7 +618,8 @@ let
         "pkg-1.3.0" = _S1epRMdg;
         "pkg-1.3.1" = _YUDhbMFa;
         "pkg-1.3.2" = _n2MiZZJr;
-        "default" = _n2MiZZJr;
+        "pkg-1.3.3" = _HuUIYoCE;
+        "default" = _HuUIYoCE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fiw-bosses";

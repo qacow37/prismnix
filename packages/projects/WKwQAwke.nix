@@ -746,6 +746,26 @@ let
             "file" = "libjf-26.3.2.jar";
             "hash" = "sha512-qDowip+meDWpxb15M+F5tN/MA+Jngi97fVqrXBnYW/DcVZLUu99nmNO7ZdiYIpYG6LEeK3jznniO6wU3rONfNg==";
         };
+        _hvNYBzWi = {
+            "id" = "hvNYBzWi";
+            "file" = "libjf-26.4.0.jar";
+            "hash" = "sha512-1X2hE4FgceBGXdgg352imG9McHQY23gHyL7FpXCtYkAvd0gwsqUbKaFTpTUMVelDPpt0IZjcBG6Nai+FyyPRQg==";
+        };
+        _sVWvI15Y = {
+            "id" = "sVWvI15Y";
+            "file" = "libjf-26.4.0+forge.jar";
+            "hash" = "sha512-rUqgNbTA5xVRyw7kMcSPgyapfdseqw1Rlbj0HN3unhcKa4gFuzeXLkVZJbHhbjk5710zjN7vdAYqHgwGo9dVjA==";
+        };
+        _ARljqOgf = {
+            "id" = "ARljqOgf";
+            "file" = "libjf-26.4.1.jar";
+            "hash" = "sha512-tRxNI4+6aAKadVWnOyXL4s1OJE4N/g/093C9pgPneVWxv6nwQpGBqyEUfc4pK2h31Akbb6Hx3z4MWAf54zGbtQ==";
+        };
+        _CLSXLZqv = {
+            "id" = "CLSXLZqv";
+            "file" = "libjf-26.4.1+forge.jar";
+            "hash" = "sha512-0Sbu0i5G4wD/5opsoT2q9JvQzgS4SmHghFy5yiZmKcI/EJT/zymY8bJSMrxEQvNomhKKOybbT8/TKrEvlYFq3w==";
+        };
     in {
         "TUqoYNVF" = _TUqoYNVF;
         "7a9qcRLy" = _7a9qcRLy;
@@ -896,6 +916,10 @@ let
         "S0d8Wc3k" = _S0d8Wc3k;
         "lryExMqL" = _lryExMqL;
         "vUThiK23" = _vUThiK23;
+        "hvNYBzWi" = _hvNYBzWi;
+        "sVWvI15Y" = _sVWvI15Y;
+        "ARljqOgf" = _ARljqOgf;
+        "CLSXLZqv" = _CLSXLZqv;
         "fabric-1.16.5" = _7a9qcRLy;
         "fabric-1.17" = _dOW0jmMj;
         "fabric-1.17.1" = _alxwWx6G;
@@ -931,6 +955,7 @@ let
         "fabric-26.1.2" = _X6T6G2ad;
         "fabric-26.2" = _I5brbhNh;
         "fabric-26.3" = _vUThiK23;
+        "fabric-26.4" = _ARljqOgf;
         "neoforge-1.21.1" = _kCSwQJ9C;
         "neoforge-1.21.3" = _jyPo0pwK;
         "neoforge-1.21.4" = _3RAR4Rzx;
@@ -946,6 +971,7 @@ let
         "neoforge-26.1.2" = _OjH9Jj4a;
         "neoforge-26.2" = _51jIV9lt;
         "neoforge-26.3" = _lryExMqL;
+        "neoforge-26.4" = _CLSXLZqv;
         "pkg-1.0.0" = _TUqoYNVF;
         "pkg-1.0.1" = _7a9qcRLy;
         "pkg-1.0.2" = _dOW0jmMj;
@@ -1095,7 +1121,11 @@ let
         "pkg-26.3.1" = _S0d8Wc3k;
         "pkg-26.3.1+forge" = _lryExMqL;
         "pkg-26.3.2" = _vUThiK23;
-        "default" = _vUThiK23;
+        "pkg-26.4.0" = _hvNYBzWi;
+        "pkg-26.4.0+forge" = _sVWvI15Y;
+        "pkg-26.4.1" = _ARljqOgf;
+        "pkg-26.4.1+forge" = _CLSXLZqv;
+        "default" = _CLSXLZqv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "libjf";

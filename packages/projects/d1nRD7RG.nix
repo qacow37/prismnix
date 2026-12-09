@@ -351,6 +351,11 @@ let
             "file" = "ProgrammerArtFix-26.3.1.zip";
             "hash" = "sha512-ZtiUspIgSpT9litjqaAtXkgjxu92VwcKokquPuzMrf38HZjQj3uaQVOEQQCc0+szXtgGwS+idLhCEW/kFw33rg==";
         };
+        _R1g71gNV = {
+            "id" = "R1g71gNV";
+            "file" = "ProgrammerArtFix-26.4.zip";
+            "hash" = "sha512-eCN97Zmy3EfyAxvqC+eEQ+tuoCuTiP16yMzDfmcp+kbT0vHSNmos0oHdF2gmXgyw+X6gsEKzVjGrwIZwIX501w==";
+        };
     in {
         "7dI20tmx" = _7dI20tmx;
         "AVzwNwMG" = _AVzwNwMG;
@@ -422,6 +427,7 @@ let
         "7ELl9J3M" = _7ELl9J3M;
         "BEhHIZVS" = _BEhHIZVS;
         "gWVGI28H" = _gWVGI28H;
+        "R1g71gNV" = _R1g71gNV;
         "minecraft-1.13" = _pmiCNunk;
         "minecraft-1.13.1" = _pmiCNunk;
         "minecraft-1.13.2" = _pmiCNunk;
@@ -482,12 +488,13 @@ let
         "minecraft-1.21.9" = _BEhHIZVS;
         "minecraft-1.21.10" = _BEhHIZVS;
         "minecraft-1.21.11" = _BEhHIZVS;
-        "minecraft-26.1" = _gWVGI28H;
-        "minecraft-26.1.1" = _gWVGI28H;
-        "minecraft-26.1.2" = _gWVGI28H;
+        "minecraft-26.1" = _R1g71gNV;
+        "minecraft-26.1.1" = _R1g71gNV;
+        "minecraft-26.1.2" = _R1g71gNV;
         "minecraft-26w14a" = _7HjFPhb9;
-        "minecraft-26.2" = _gWVGI28H;
-        "minecraft-26.3" = _gWVGI28H;
+        "minecraft-26.2" = _R1g71gNV;
+        "minecraft-26.3" = _R1g71gNV;
+        "minecraft-26.4" = _R1g71gNV;
         "pkg-1.13-rv1" = _7dI20tmx;
         "pkg-1.14-rv5" = _AVzwNwMG;
         "pkg-1.15-rv5" = _hePBtsfV;
@@ -556,7 +563,8 @@ let
         "pkg-26.3" = _b8PS3VmQ;
         "pkg-6.2" = _BEhHIZVS;
         "pkg-26.3.1" = _gWVGI28H;
-        "default" = _gWVGI28H;
+        "pkg-26.4" = _R1g71gNV;
+        "default" = _R1g71gNV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "programmer-art-fix";

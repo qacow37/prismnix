@@ -171,6 +171,11 @@ let
             "file" = "salts-anti-aliasing-mc26.3-1.1.jar";
             "hash" = "sha512-PzCUCQje2u0nBe/EjlCbHPYvjxPRNAqV9Cf+yCWtSN0QERoiYa/dx0rdT1X6TlYkqBrzg85lO7Dy90bbzjtzcA==";
         };
+        _izt0bblD = {
+            "id" = "izt0bblD";
+            "file" = "salts-anti-aliasing-mc26.3-1.2.jar";
+            "hash" = "sha512-09JJ/yeicm53JPG2j336ePExTR/jMXtMqx2KZMnKXtd8WggyE52nIsstQcTATJsbHDY0K0LKHBSymfvaz7iHuA==";
+        };
     in {
         "1nVgZO4j" = _1nVgZO4j;
         "no3pcgWF" = _no3pcgWF;
@@ -206,6 +211,7 @@ let
         "p3uwqThF" = _p3uwqThF;
         "PYVaJqPQ" = _PYVaJqPQ;
         "sPg71T1A" = _sPg71T1A;
+        "izt0bblD" = _izt0bblD;
         "fabric-26.1.2" = _p3uwqThF;
         "fabric-1.21.11" = _Oi9xy1Gt;
         "fabric-1.21.1" = _KHM4jaLt;
@@ -213,7 +219,7 @@ let
         "fabric-1.21.9" = _iCUguJNy;
         "fabric-1.21.10" = _Tm6XyLJS;
         "fabric-26.2" = _PYVaJqPQ;
-        "fabric-26.3" = _sPg71T1A;
+        "fabric-26.3" = _izt0bblD;
         "fabric-1.18.2" = _bhLnMFi6;
         "fabric-1.19.2" = _LrvFMAoR;
         "fabric-1.19.3" = _cGYzlC9I;
@@ -238,7 +244,8 @@ let
         "pkg-0.1.3" = _AqE1vSw1;
         "pkg-1.0" = _S30QlPdX;
         "pkg-1.1" = _sPg71T1A;
-        "default" = _sPg71T1A;
+        "pkg-1.2" = _izt0bblD;
+        "default" = _izt0bblD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "salts-anti-aliasing";

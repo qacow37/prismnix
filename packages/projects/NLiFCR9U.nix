@@ -26,12 +26,18 @@ let
             "file" = "Minecarts with Wheels.zip";
             "hash" = "sha512-B5vGJ1VKNXWLOcLV0M1anBhOG0Lhz3YYvUbJg8/gcQUBCJke6VeN/jQgDr5VjmLcjvUpSzTl3ZXVSUYpF4TtMQ==";
         };
+        _Iz8Lpm5L = {
+            "id" = "Iz8Lpm5L";
+            "file" = "Minecarts with Wheels.zip";
+            "hash" = "sha512-a1+FElxVOPJeG+apsoVU0mBNjMQq7sfRbDQ9WgCyt0MhoIR6KZqYzNKgfvNae2z0wfz4ay/3KlfVAa2vgdEOTg==";
+        };
     in {
         "7oDdEFp5" = _7oDdEFp5;
         "KWHzOUPn" = _KWHzOUPn;
         "k2rXbge0" = _k2rXbge0;
         "CnFaybrK" = _CnFaybrK;
         "TvuVuJ0q" = _TvuVuJ0q;
+        "Iz8Lpm5L" = _Iz8Lpm5L;
         "minecraft-1.20" = _7oDdEFp5;
         "minecraft-1.20.1" = _7oDdEFp5;
         "minecraft-1.20.2" = _KWHzOUPn;
@@ -48,19 +54,21 @@ let
         "minecraft-1.21.6" = _KWHzOUPn;
         "minecraft-1.21.7" = _KWHzOUPn;
         "minecraft-1.21.8" = _KWHzOUPn;
-        "minecraft-1.21.9" = _TvuVuJ0q;
-        "minecraft-1.21.10" = _TvuVuJ0q;
-        "minecraft-1.21.11" = _TvuVuJ0q;
-        "minecraft-26.1" = _TvuVuJ0q;
-        "minecraft-26.1.1" = _TvuVuJ0q;
-        "minecraft-26.1.2" = _TvuVuJ0q;
-        "minecraft-26.2" = _TvuVuJ0q;
-        "minecraft-26.3" = _TvuVuJ0q;
+        "minecraft-1.21.9" = _Iz8Lpm5L;
+        "minecraft-1.21.10" = _Iz8Lpm5L;
+        "minecraft-1.21.11" = _Iz8Lpm5L;
+        "minecraft-26.1" = _Iz8Lpm5L;
+        "minecraft-26.1.1" = _Iz8Lpm5L;
+        "minecraft-26.1.2" = _Iz8Lpm5L;
+        "minecraft-26.2" = _Iz8Lpm5L;
+        "minecraft-26.3" = _Iz8Lpm5L;
+        "minecraft-26.4" = _Iz8Lpm5L;
         "pkg-1.1.0" = _KWHzOUPn;
         "pkg-1.2.0" = _k2rXbge0;
         "pkg-1.3.0" = _CnFaybrK;
         "pkg-1.5.0" = _TvuVuJ0q;
-        "default" = _TvuVuJ0q;
+        "pkg-1.6.0" = _Iz8Lpm5L;
+        "default" = _Iz8Lpm5L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecarts-with-wheels";

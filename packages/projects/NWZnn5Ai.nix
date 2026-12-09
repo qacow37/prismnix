@@ -661,6 +661,11 @@ let
             "file" = "soundcontrol-neoforge-1.20.1-1.7.0-neo-1.20.1.jar";
             "hash" = "sha512-pzhfcHXjRXhF9QSwtGjjcyG33d8bbqPzfKRDmwuyCcLgwoLYnrbW8E+fU0Jff41RKy5Jmrp0rp3jMCDFnGbV5A==";
         };
+        _tgjdCPJZ = {
+            "id" = "tgjdCPJZ";
+            "file" = "soundcontrol-fabric-26.4-1.7.0-26.4.jar";
+            "hash" = "sha512-UsbwL0MhCapDTjbc0CtNsxXhacx2Vjk6PhIjYVUSm4ceHCYzBfFKFfcHDD69VYCozjxpJGI5AoTubrkuVQjAzQ==";
+        };
     in {
         "YA6gl8TN" = _YA6gl8TN;
         "S1HUAAiM" = _S1HUAAiM;
@@ -794,6 +799,7 @@ let
         "s2pVw7vC" = _s2pVw7vC;
         "KgSyb0GF" = _KgSyb0GF;
         "4kY50pmk" = _4kY50pmk;
+        "tgjdCPJZ" = _tgjdCPJZ;
         "fabric-1.21" = _E8lmsv9G;
         "fabric-1.21.1" = _E8lmsv9G;
         "fabric-1.21.2" = _BO5w3cki;
@@ -813,6 +819,7 @@ let
         "fabric-1.20.1" = _fFT3AFuh;
         "fabric-26.2" = _fEKklfir;
         "fabric-26.3" = _Ux4w5LWJ;
+        "fabric-26.4" = _tgjdCPJZ;
         "neoforge-26.1" = _Z5xI6sKD;
         "neoforge-26.1.1" = _Z5xI6sKD;
         "neoforge-26.1.2" = _Z5xI6sKD;
@@ -842,6 +849,7 @@ let
         "quilt-1.21.11" = _BsyDY482;
         "quilt-26.2" = _fEKklfir;
         "quilt-26.3" = _Ux4w5LWJ;
+        "quilt-26.4" = _tgjdCPJZ;
         "forge-1.20.1" = _4kY50pmk;
         "pkg-1.0.0" = _YA6gl8TN;
         "pkg-1.1.0" = _S1HUAAiM;
@@ -973,7 +981,8 @@ let
         "pkg-1.7.0-neo-1.21.9" = _s2pVw7vC;
         "pkg-1.7.0-neo-1.21.1" = _KgSyb0GF;
         "pkg-1.7.0-neo-1.20.1" = _4kY50pmk;
-        "default" = _4kY50pmk;
+        "pkg-1.7.0-26.4" = _tgjdCPJZ;
+        "default" = _tgjdCPJZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sound_control";

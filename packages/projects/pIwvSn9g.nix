@@ -126,6 +126,11 @@ let
             "file" = "Rethoughted Infested Stones.zip";
             "hash" = "sha512-q3Psq2Qu7AcCMZD91+QYWyyCepiYhI/fxlB6eowgi+4B30dxZeJqWJNxOF1iw4Ln8zlkdPOZ9aPvVM3RaHmeQA==";
         };
+        _CfWTeDtX = {
+            "id" = "CfWTeDtX";
+            "file" = "Rethoughted Infested Stones.zip";
+            "hash" = "sha512-DkiB5GFMegk7UUjVEVxY3WwsVkX1WgnGCCbGvrlCL1gVJDN7tetqozwiJmYGzrDDOjmfOO5Yp5h/GGOm6aU1Cg==";
+        };
     in {
         "XWQUrhXS" = _XWQUrhXS;
         "LgNkCNM4" = _LgNkCNM4;
@@ -152,6 +157,7 @@ let
         "K4Pf6gqm" = _K4Pf6gqm;
         "6XtGW7Wl" = _6XtGW7Wl;
         "iVH70XcX" = _iVH70XcX;
+        "CfWTeDtX" = _CfWTeDtX;
         "minecraft-1.16.2" = _XWQUrhXS;
         "minecraft-1.16.3" = _XWQUrhXS;
         "minecraft-1.16.4" = _XWQUrhXS;
@@ -190,12 +196,13 @@ let
         "minecraft-26.1.2" = _K4Pf6gqm;
         "minecraft-26.2" = _6XtGW7Wl;
         "minecraft-26.3" = _iVH70XcX;
+        "minecraft-26.4" = _CfWTeDtX;
         "pkg-0.1" = _ekOJNfvV;
         "pkg-0.2" = _E6oRlZzc;
         "pkg-1.0" = _RfnmCLxj;
         "pkg-1.0b" = _fjcXn9QL;
-        "pkg-1.1" = _iVH70XcX;
-        "default" = _iVH70XcX;
+        "pkg-1.1" = _CfWTeDtX;
+        "default" = _CfWTeDtX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rethoughted-infested-stones";

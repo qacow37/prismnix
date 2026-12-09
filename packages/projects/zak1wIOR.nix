@@ -2046,6 +2046,16 @@ let
             "file" = "autotorch-v1.11.0-mc26.3-neoforge.jar";
             "hash" = "sha512-CDx0VKKGirCaGkZM8E4ZhFNlSyrjkAQ0VFSXIs6WDj+z05I+44vxqWRWNWaWkYHUWLPeqY49vMa4NjDZQqju5Q==";
         };
+        _ExNmWWFT = {
+            "id" = "ExNmWWFT";
+            "file" = "autotorch-v1.11.0-mc26.4-fabric.jar";
+            "hash" = "sha512-cdzOQPGYFpv3PIT2j+1yejRodAUfAKAZAgO35r4IL7cTtfIXq9Wukjcq/P3zi7KqLxMVnILzuLycRrSbY4QhFw==";
+        };
+        _cYWpe6bx = {
+            "id" = "cYWpe6bx";
+            "file" = "autotorch-v1.11.0-mc26.4-neoforge.jar";
+            "hash" = "sha512-vSmjbOuj3U80B1VFOzuqc2jXdH/e55vAHsIedpPgSDeUwDcgoSO3q+Z397cZsTfnKdPvZrZgomgUHcyg5wvMyQ==";
+        };
     in {
         "1Q3besUW" = _1Q3besUW;
         "H5vnDLTU" = _H5vnDLTU;
@@ -2456,12 +2466,15 @@ let
         "im3GtiWW" = _im3GtiWW;
         "9xmHWiHB" = _9xmHWiHB;
         "icxq4vSx" = _icxq4vSx;
+        "ExNmWWFT" = _ExNmWWFT;
+        "cYWpe6bx" = _cYWpe6bx;
         "neoforge-26.1.2" = _xw0g29i4;
         "neoforge-1.21.1" = _VeSiE9TZ;
         "neoforge-1.21.11" = _8hYnUoba;
         "neoforge-26.2" = _gSUlc8r3;
         "neoforge-1.20.6" = _3hR3N34Q;
         "neoforge-26.3" = _icxq4vSx;
+        "neoforge-26.4" = _cYWpe6bx;
         "forge-26.1.2" = _8cXvA8Ta;
         "forge-1.21.1" = _diglncwY;
         "forge-1.21.11" = _xAkxYSlm;
@@ -2497,6 +2510,7 @@ let
         "fabric-1.20.1" = _iv79rI86;
         "fabric-1.18.2" = _rzO1WAcc;
         "fabric-26.3" = _im3GtiWW;
+        "fabric-26.4" = _ExNmWWFT;
         "pkg-1.1.1" = _1Q3besUW;
         "pkg-1.2.0" = _H5vnDLTU;
         "pkg-1.3.0" = _l32yGPPM;
@@ -2891,7 +2905,9 @@ let
         "pkg-1.11.0+mc26.3.fabric" = _im3GtiWW;
         "pkg-1.11.0+mc26.3.forge" = _9xmHWiHB;
         "pkg-1.11.0+mc26.3.neoforge" = _icxq4vSx;
-        "default" = _icxq4vSx;
+        "pkg-1.11.0+mc26.4.fabric" = _ExNmWWFT;
+        "pkg-1.11.0+mc26.4.neoforge" = _cYWpe6bx;
+        "default" = _cYWpe6bx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-torch-skr";

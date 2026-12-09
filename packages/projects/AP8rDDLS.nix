@@ -236,6 +236,56 @@ let
             "file" = "HMI 5.1.1 (1.21.11).jar";
             "hash" = "sha512-IFBT0o+tavYa00tVB1na4w/IhshEVtiYT/9Y98wKWnP34E3JtSqgQv0T9EUdhiH4mM9tQ6CdIzO26EdI030/0w==";
         };
+        _BChW5amP = {
+            "id" = "BChW5amP";
+            "file" = "holdmyitems-6.0.0-fabric-1.21.1.jar";
+            "hash" = "sha512-TiLF2ncoY0a+jHOUG5Hj/oyeO+adPtenwYmvhi3d+176fT5GF44Kdk4y9nJyB1solCXM8SS0KQK7y8X+pD8LfA==";
+        };
+        _FotlaPab = {
+            "id" = "FotlaPab";
+            "file" = "holdmyitems-6.0.0-1.21.1-neoforge.jar";
+            "hash" = "sha512-cfZDgrOtukEzc7Uv3cO6+Zku2c1dmDT1IzDEioVwJpiHVemew9iXL0P03uHpR6mydAfHXo/Halmomgn9CuPJQA==";
+        };
+        _y7MHnKh5 = {
+            "id" = "y7MHnKh5";
+            "file" = "holdmyitems-6.0.0-fabric-26.2.jar";
+            "hash" = "sha512-M5T7qnYlt+o4cWguBJMays6lFGuu8dKsyhChvOEN2gN1AFvbgcznYuVUEDlVDB5pUE/SiQS5srGvNokO6O6s9Q==";
+        };
+        _Du0YBlCX = {
+            "id" = "Du0YBlCX";
+            "file" = "holdmyitems-6.0.0-26.2-neoforge.jar";
+            "hash" = "sha512-xL4nhwxKmT/V2NJrrsnRhog8KS4mu1j6Rhmv0r89Oi22kkXqREe56Vian36DY+xAtuiW9N3Ymy0UAYI+jfhOWA==";
+        };
+        _VT2nOUHy = {
+            "id" = "VT2nOUHy";
+            "file" = "holdmyitems-6.0.0-fabric-26.3.jar";
+            "hash" = "sha512-R46sHENtFJLrqM5cVTDNh4C3P27A5d15fP06xdOL663HXOYlB7R2VmVu/JqKD/GlmG1AKgCGTfKnOqFP5HB+MA==";
+        };
+        _IGpavIFv = {
+            "id" = "IGpavIFv";
+            "file" = "holdmyitems-6.0.0-26.3-neoforge.jar";
+            "hash" = "sha512-GyrV3DgXdJ0UMwGPP9fiso53NdeMAiMP86axaXkQnEoqhMbjrBvuAw8aGXTBKosfdfI/WC2jJvErIyUb0k8RaA==";
+        };
+        _Gir8tcKl = {
+            "id" = "Gir8tcKl";
+            "file" = "holdmyitems-6.0.0-fabric-26.4.jar";
+            "hash" = "sha512-Ntz77gFKzUAosjoy5ODzAYs2EpyPklewkGQ25PZOXhSm6R1MvPyhPSi+2FHgTounIehn6BJiWwIAFzZENsfa+A==";
+        };
+        _2wZFnFYJ = {
+            "id" = "2wZFnFYJ";
+            "file" = "holdmyitems-6.0.0-1.21.11-neoforge.jar";
+            "hash" = "sha512-fbcX0lpWat3nQQZLUubioBM8922EUkmQgpxskEzVt7vRO1OzWoET+gBy7zKmHUr5Hlc5yEQ35PRUp6ZyA04fZg==";
+        };
+        _bcCbiqdb = {
+            "id" = "bcCbiqdb";
+            "file" = "holdmyitems-6.0.0-fabric-1.21.11.jar";
+            "hash" = "sha512-jsnaoyfA6s+1M2tSncnPa/8hgtmLWf4jZg63Y7dcXyfsNp9aI1QasV99h4t0AYS6K/5Lo89K2tEVx4Qk2O20BA==";
+        };
+        _VTwTXG80 = {
+            "id" = "VTwTXG80";
+            "file" = "holdmyitems-6.0.0-26.4-neoforge.jar";
+            "hash" = "sha512-HQDo2V8Nq7GbeiB3jCZcXBDqcpJRR9/cP2GCqVT1iwqd/+V8nDb3D8/3IQJNOQk4/b91OrD5408hC9Py2tRZMQ==";
+        };
     in {
         "moUGEYAT" = _moUGEYAT;
         "dQymKvFt" = _dQymKvFt;
@@ -284,7 +334,17 @@ let
         "rLe7L3cN" = _rLe7L3cN;
         "jHytL0Kw" = _jHytL0Kw;
         "KZm1qTcU" = _KZm1qTcU;
-        "fabric-1.21.1" = _QvoJWaYG;
+        "BChW5amP" = _BChW5amP;
+        "FotlaPab" = _FotlaPab;
+        "y7MHnKh5" = _y7MHnKh5;
+        "Du0YBlCX" = _Du0YBlCX;
+        "VT2nOUHy" = _VT2nOUHy;
+        "IGpavIFv" = _IGpavIFv;
+        "Gir8tcKl" = _Gir8tcKl;
+        "2wZFnFYJ" = _2wZFnFYJ;
+        "bcCbiqdb" = _bcCbiqdb;
+        "VTwTXG80" = _VTwTXG80;
+        "fabric-1.21.1" = _BChW5amP;
         "fabric-1.21.2" = _hdKlOmLM;
         "fabric-1.21" = _QvoJWaYG;
         "fabric-1.21.3" = _2avUf1A1;
@@ -307,7 +367,15 @@ let
         "fabric-1.21.8" = _EpvSVHji;
         "fabric-1.21.9" = _jHytL0Kw;
         "fabric-1.21.10" = _jHytL0Kw;
-        "fabric-1.21.11" = _KZm1qTcU;
+        "fabric-1.21.11" = _bcCbiqdb;
+        "fabric-26.2" = _y7MHnKh5;
+        "fabric-26.3" = _VT2nOUHy;
+        "fabric-26.4" = _Gir8tcKl;
+        "neoforge-1.21.1" = _FotlaPab;
+        "neoforge-26.2" = _Du0YBlCX;
+        "neoforge-26.3" = _IGpavIFv;
+        "neoforge-1.21.11" = _2wZFnFYJ;
+        "neoforge-26.4" = _VTwTXG80;
         "pkg-1.0.0" = _moUGEYAT;
         "pkg-1.1" = _dQymKvFt;
         "pkg-1.1.2" = _XXZRZHv1;
@@ -330,7 +398,8 @@ let
         "pkg-5.0L4" = _Z3EXJexS;
         "pkg-5.1" = _rLe7L3cN;
         "pkg-5.1.1" = _KZm1qTcU;
-        "default" = _KZm1qTcU;
+        "pkg-6.0" = _VTwTXG80;
+        "default" = _VTwTXG80;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hold-my-items";

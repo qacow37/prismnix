@@ -201,6 +201,16 @@ let
             "file" = "letsdo-brewery-neoforge-2.1.14.jar";
             "hash" = "sha512-1KgvKdEHxk6sPvrdjWBPTTiP8LGBArtNPr1JdFzEdlviH3RVAHHQHJdWiofwV06jSGVfdPq6f+r1qKSXUg07uQ==";
         };
+        _5vnMzRy1 = {
+            "id" = "5vnMzRy1";
+            "file" = "letsdo-brewery-fabric-2.1.15.jar";
+            "hash" = "sha512-DLQ1xbF1ZfA0/KdzMssk7I77zS5w6LszHU7q2DqTFF5fB3clkdn0SavxOncXAce1IsW6A1hSVb9FwmiwORzDVg==";
+        };
+        _8lqtVCng = {
+            "id" = "8lqtVCng";
+            "file" = "letsdo-brewery-neoforge-2.1.15.jar";
+            "hash" = "sha512-GjvClZUISqd9vKJ0+UTPgP+we/OoWCeLKQ9a+yVjdedK94RMD6/Uocrhkc2n3h3Bzb20pOhqiMZZ5bvCu5Q4WA==";
+        };
     in {
         "sehNQjcK" = _sehNQjcK;
         "yQKqP7Cp" = _yQKqP7Cp;
@@ -242,11 +252,13 @@ let
         "KawySOv2" = _KawySOv2;
         "ZSxRujNz" = _ZSxRujNz;
         "fPV9Ioh1" = _fPV9Ioh1;
+        "5vnMzRy1" = _5vnMzRy1;
+        "8lqtVCng" = _8lqtVCng;
         "forge-1.20.1" = _CC0M409e;
         "neoforge-1.20.1" = _CC0M409e;
-        "neoforge-1.21.1" = _fPV9Ioh1;
+        "neoforge-1.21.1" = _8lqtVCng;
         "fabric-1.20.1" = _W2QrBsrL;
-        "fabric-1.21.1" = _ZSxRujNz;
+        "fabric-1.21.1" = _5vnMzRy1;
         "quilt-1.20.1" = _W2QrBsrL;
         "pkg-2.0.0-release" = _yQKqP7Cp;
         "pkg-2.0.1" = _fV4FVA9H;
@@ -268,7 +280,8 @@ let
         "pkg-2.1.12" = _DnJ9s7lm;
         "pkg-2.1.13" = _KawySOv2;
         "pkg-2.1.14" = _fPV9Ioh1;
-        "default" = _fPV9Ioh1;
+        "pkg-2.1.15" = _8lqtVCng;
+        "default" = _8lqtVCng;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lets-do-brewery-farmcharm-compat";

@@ -1146,6 +1146,16 @@ let
             "file" = "BetterCraftables_v8.1.0-rc.1_mc26.3-26.4rc1.zip";
             "hash" = "sha512-xYsYwKpCc5Held1Mw7IvcC/GJkc1edkQQWwCYlNBKNBHV0Pm2fT/4C6M9oNvTqQnztvnwWNEo+x1bgJrQZzBSg==";
         };
+        _ucAWoXmC = {
+            "id" = "ucAWoXmC";
+            "file" = "BetterCraftables_v8.1.0_mc26.3-26.4.zip";
+            "hash" = "sha512-fhrFHXU7c2S+DEeVWP+SVvvG5ucom6YP0oOk30hSrbREW604GAf1HSznc+z0aRZJb87MqlIbAeU+24dUhMUpRQ==";
+        };
+        _eoGwUPup = {
+            "id" = "eoGwUPup";
+            "file" = "BetterCraftables_v8.1.0+mod_mc26.3-26.4.jar";
+            "hash" = "sha512-/UDhJOiLt7prBsRdTITnHK2y2h4AtIljPeE9891I69+C1V1zhOhOCVqxz0479D+iN3Pg5mkj0GweuMgNHZjt7A==";
+        };
     in {
         "8dyWXSld" = _8dyWXSld;
         "zp2cl57n" = _zp2cl57n;
@@ -1376,6 +1386,8 @@ let
         "YxdIqob5" = _YxdIqob5;
         "MmqMR0HT" = _MmqMR0HT;
         "JG5fFe4c" = _JG5fFe4c;
+        "ucAWoXmC" = _ucAWoXmC;
+        "eoGwUPup" = _eoGwUPup;
         "datapack-1.19" = _8dyWXSld;
         "datapack-1.19.1" = _8dyWXSld;
         "datapack-1.19.2" = _8dyWXSld;
@@ -1607,7 +1619,7 @@ let
         "datapack-26.3-rc-1" = _ENalpFwf;
         "datapack-26.3-rc-2" = _ENalpFwf;
         "datapack-26.3-rc-3" = _ENalpFwf;
-        "datapack-26.3" = _JG5fFe4c;
+        "datapack-26.3" = _ucAWoXmC;
         "datapack-26.4-snapshot-1" = _JQv1gvzc;
         "datapack-26.4-snapshot-2" = _JQv1gvzc;
         "datapack-26.4-snapshot-3" = _JQv1gvzc;
@@ -1622,6 +1634,7 @@ let
         "datapack-26.4-pre-2" = _JG5fFe4c;
         "datapack-26.4-pre-3" = _JG5fFe4c;
         "datapack-26.4-rc-1" = _JG5fFe4c;
+        "datapack-26.4" = _ucAWoXmC;
         "fabric-1.20" = _gzNwrXUg;
         "fabric-1.20.1" = _gzNwrXUg;
         "fabric-1.20.2" = _52SzIfTy;
@@ -1646,7 +1659,8 @@ let
         "fabric-26.1.1" = _tZTZRcZo;
         "fabric-26.1.2" = _tZTZRcZo;
         "fabric-26.2" = _tZTZRcZo;
-        "fabric-26.3" = _2UkGDTXL;
+        "fabric-26.3" = _eoGwUPup;
+        "fabric-26.4" = _eoGwUPup;
         "quilt-1.20" = _gzNwrXUg;
         "quilt-1.20.1" = _gzNwrXUg;
         "quilt-1.20.2" = _52SzIfTy;
@@ -1671,7 +1685,8 @@ let
         "quilt-26.1.1" = _tZTZRcZo;
         "quilt-26.1.2" = _tZTZRcZo;
         "quilt-26.2" = _tZTZRcZo;
-        "quilt-26.3" = _2UkGDTXL;
+        "quilt-26.3" = _eoGwUPup;
+        "quilt-26.4" = _eoGwUPup;
         "forge-1.21.5" = _UjG6MMCr;
         "forge-1.21.6" = _p0MxMOwx;
         "forge-1.21.7" = _p0MxMOwx;
@@ -1683,7 +1698,8 @@ let
         "forge-26.1.1" = _tZTZRcZo;
         "forge-26.1.2" = _tZTZRcZo;
         "forge-26.2" = _tZTZRcZo;
-        "forge-26.3" = _2UkGDTXL;
+        "forge-26.3" = _eoGwUPup;
+        "forge-26.4" = _eoGwUPup;
         "neoforge-1.21.5" = _UjG6MMCr;
         "neoforge-1.21.6" = _p0MxMOwx;
         "neoforge-1.21.7" = _p0MxMOwx;
@@ -1695,7 +1711,8 @@ let
         "neoforge-26.1.1" = _tZTZRcZo;
         "neoforge-26.1.2" = _tZTZRcZo;
         "neoforge-26.2" = _tZTZRcZo;
-        "neoforge-26.3" = _2UkGDTXL;
+        "neoforge-26.3" = _eoGwUPup;
+        "neoforge-26.4" = _eoGwUPup;
         "pkg-v1.0.0" = _8dyWXSld;
         "pkg-v1.0.1" = _zp2cl57n;
         "pkg-v1.1.0" = _IFKPCplh;
@@ -1925,7 +1942,9 @@ let
         "pkg-v8.1.0-pre.1" = _YxdIqob5;
         "pkg-v8.1.0-pre.2" = _MmqMR0HT;
         "pkg-v8.1.0-rc.1" = _JG5fFe4c;
-        "default" = _JG5fFe4c;
+        "pkg-v8.1.0" = _ucAWoXmC;
+        "pkg-v8.1.0+mod" = _eoGwUPup;
+        "default" = _eoGwUPup;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-craftables";

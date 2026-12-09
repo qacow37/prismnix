@@ -321,6 +321,11 @@ let
             "file" = "fabric-bind-cmd-2.3.1-26.3.jar";
             "hash" = "sha512-mnYFbQ0OuB5wXrF16N2s+VfKi7iOhTKTKc03Rg3bM/dTnVuMDS2IaPlCZG+vk7GeVJ2xmqdbyvB7Dy4KPX6pug==";
         };
+        _oly6qrgH = {
+            "id" = "oly6qrgH";
+            "file" = "fabric-bind-cmd-2.4.0-26.4.jar";
+            "hash" = "sha512-cyL24KuFXk3pXbI3QC7aj06Hmpr+nBG1ezbeJ6XQH4fDX/vXhFwTM/u7lbh+4W1uWJtxOUlvF47MrpidZPDvlg==";
+        };
     in {
         "x082nZo7" = _x082nZo7;
         "Xo9d08QI" = _Xo9d08QI;
@@ -386,6 +391,7 @@ let
         "rcu0DI4n" = _rcu0DI4n;
         "1qtNkHr2" = _1qtNkHr2;
         "3NMBXyvY" = _3NMBXyvY;
+        "oly6qrgH" = _oly6qrgH;
         "fabric-1.19.3" = _DG2vxSCq;
         "fabric-1.19.4" = _qf6RGc85;
         "fabric-1.19" = _2ACVZzDn;
@@ -419,6 +425,7 @@ let
         "fabric-26.1.2" = _xJCO59x3;
         "fabric-26.2" = _rcu0DI4n;
         "fabric-26.3" = _3NMBXyvY;
+        "fabric-26.4" = _oly6qrgH;
         "pkg-1.0.0" = _Xo9d08QI;
         "pkg-1.1.0" = _GK8qhEC8;
         "pkg-1.1.1" = _WKVev1TA;
@@ -454,7 +461,8 @@ let
         "pkg-2.2.0" = _rcu0DI4n;
         "pkg-2.3.0" = _1qtNkHr2;
         "pkg-2.3.1" = _3NMBXyvY;
-        "default" = _3NMBXyvY;
+        "pkg-2.4.0" = _oly6qrgH;
+        "default" = _oly6qrgH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bindcommands";

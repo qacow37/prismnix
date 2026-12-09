@@ -56,6 +56,11 @@ let
             "file" = "go-fish-1.13.0+26.3-rc-1.jar";
             "hash" = "sha512-1sO2AlgZz7MLJsZqT188LEhjd0xS0SkC+i0JXWRxI5WCgsnF8+CfQ4ooyASdUdagenQmdpb2Fd6GKdbW3vfRmw==";
         };
+        _t1knAnVv = {
+            "id" = "t1knAnVv";
+            "file" = "go-fish-1.14.0+26.4-rc-2.jar";
+            "hash" = "sha512-/SVpgLB6Sm6Puuw2em1Ij79DhJSxgCxlKCdpTCldBSog13FKS/gQe+Qg4ri0cUkw8MzHZ+iF6VLLCM4X7N4ZBQ==";
+        };
     in {
         "3CDHR3wo" = _3CDHR3wo;
         "KewV0y6E" = _KewV0y6E;
@@ -68,6 +73,7 @@ let
         "3SVvSsSi" = _3SVvSsSi;
         "ZYds88gD" = _ZYds88gD;
         "43wAgC2c" = _43wAgC2c;
+        "t1knAnVv" = _t1knAnVv;
         "fabric-1.21.5" = _CEr25sSE;
         "fabric-1.21.6" = _lL891vPN;
         "fabric-1.21.7" = _lL891vPN;
@@ -82,6 +88,7 @@ let
         "fabric-26.2" = _ZYds88gD;
         "fabric-26.3-rc-1" = _43wAgC2c;
         "fabric-26.3" = _43wAgC2c;
+        "fabric-26.4-rc-2" = _t1knAnVv;
         "pkg-1.7.0+1.21.5" = _3CDHR3wo;
         "pkg-1.7.1+1.21.5" = _KewV0y6E;
         "pkg-1.7.2+1.21.5" = _CEr25sSE;
@@ -93,7 +100,8 @@ let
         "pkg-1.12.0+26.2" = _3SVvSsSi;
         "pkg-1.12.1+26.2" = _ZYds88gD;
         "pkg-1.13.0+26.3-rc-1" = _43wAgC2c;
-        "default" = _43wAgC2c;
+        "pkg-1.14.0+26.4-rc-2" = _t1knAnVv;
+        "default" = _t1knAnVv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gone-fishing";

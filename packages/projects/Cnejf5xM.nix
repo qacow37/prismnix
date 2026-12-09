@@ -1131,6 +1131,16 @@ let
             "file" = "rightclickharvest-forge-4.7.2-1.20.1.jar";
             "hash" = "sha512-wDYe3YSNYzp7a8PSbE9rK0xp3qQA4Sxp/aKFd8JMIngP/SvHD/YOiOgiKYzw9cQzemywgVkphKIe9mqhMxRf9A==";
         };
+        _bHcbJKAe = {
+            "id" = "bHcbJKAe";
+            "file" = "rightclickharvest-fabric-4.7.2-26.4.x.jar";
+            "hash" = "sha512-4Sft1fdCLF5i5dp5j4P2nk6DYVDao2k/JTR+6kwxEPZznr1y/UVm2ngECAc9u+8XRjEkkVpx+hstC7U8OGhesQ==";
+        };
+        _oKHCTjFl = {
+            "id" = "oKHCTjFl";
+            "file" = "rightclickharvest-neoforge-4.7.2-26.4.x.jar";
+            "hash" = "sha512-Hh0i/abbUHISFgq3VWv+hPx3iNgC3OhajQyhAdsMSDcrFF9rdwHRBVaxHlKNrCDsoR+2mEssNKvvzpDQROks0A==";
+        };
     in {
         "igNLKm7V" = _igNLKm7V;
         "InbXOlc9" = _InbXOlc9;
@@ -1358,6 +1368,8 @@ let
         "HyE2GtVg" = _HyE2GtVg;
         "XSbvzWsZ" = _XSbvzWsZ;
         "TEHCKvbp" = _TEHCKvbp;
+        "bHcbJKAe" = _bHcbJKAe;
+        "oKHCTjFl" = _oKHCTjFl;
         "fabric-1.16" = _Ilsum5aq;
         "fabric-1.16.1" = _Ilsum5aq;
         "fabric-1.16.2" = _Ilsum5aq;
@@ -1403,6 +1415,7 @@ let
         "fabric-26.1.2" = _iaCKKx5C;
         "fabric-26.2" = _hPpWQCYv;
         "fabric-26.3" = _UDkHxLtI;
+        "fabric-26.4" = _bHcbJKAe;
         "quilt-1.18" = _Ht8H2Aow;
         "quilt-1.18.1" = _Ht8H2Aow;
         "quilt-1.18.2" = _Ht8H2Aow;
@@ -1465,6 +1478,7 @@ let
         "neoforge-26.1.2" = _QQ9a4Cwx;
         "neoforge-26.2" = _Q5VQ9N7R;
         "neoforge-26.3" = _HwXYd6F2;
+        "neoforge-26.4" = _oKHCTjFl;
         "pkg-1.0.0" = _igNLKm7V;
         "pkg-1.2.3" = _InbXOlc9;
         "pkg-1.2.4" = _LM4XdCnc;
@@ -1599,7 +1613,8 @@ let
         "pkg-4.7.2+1.21.11" = _jYehVmZZ;
         "pkg-4.7.2+1.21.1" = _HyE2GtVg;
         "pkg-4.7.2+1.20.1" = _TEHCKvbp;
-        "default" = _TEHCKvbp;
+        "pkg-4.7.2+26.4.x" = _oKHCTjFl;
+        "default" = _oKHCTjFl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rightclickharvest";

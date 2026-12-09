@@ -51,6 +51,26 @@ let
             "file" = "betterpunching-1.16.5-2.0.0.jar";
             "hash" = "sha512-TR6GItbc/aBHz0CGT8CYKFC7VCvaFxkofEVD7RPkyQGQyegcFWCIqLU+veuy4Boq6U8KQqRA9YXc4Qa9JRY06g==";
         };
+        _y5t21LPE = {
+            "id" = "y5t21LPE";
+            "file" = "betterpunching-1.20.1-fabric-1.0.0.jar";
+            "hash" = "sha512-YXgvEmuHQ4brUmRh1yaulqpr3a17ijrldCdKnleAu+5cVvm+vpFz4WiVn6iOil8GeyVDe+nm7HgIGVOhcP56LA==";
+        };
+        _SgZ7GESN = {
+            "id" = "SgZ7GESN";
+            "file" = "betterpunching-1.20.1-forge-1.0.0.jar";
+            "hash" = "sha512-QtmE5KKpOwGvZUkSr9tGjNaMrPBBBbMswvbnSPmFvGbN7R6R9oauTwXdhVkVhmozf0NzvD0/QbNzqSbznokl7g==";
+        };
+        _dCUqu6jR = {
+            "id" = "dCUqu6jR";
+            "file" = "betterpunching-1.20.1-fabric-1.0.1.jar";
+            "hash" = "sha512-BPDmsspMmWEUb0iqlvqLyAiXe3wirtpkssiKJ8s/UYJu++YUAUpONwcUsgFKJKweqJk74RCkGosyKD3USTDwrQ==";
+        };
+        _XHAzBlkT = {
+            "id" = "XHAzBlkT";
+            "file" = "betterpunching-1.20.1-forge-1.0.1.jar";
+            "hash" = "sha512-9uUQGmzQ/PqQoLnkqwu41qmbn1PIpQN4HiN9wQFh6siE7J9aA9cLEcSu2LbTvOQ5yVTP0pNHU/j+mpT1/qPUjg==";
+        };
     in {
         "yiTcuX72" = _yiTcuX72;
         "2kBYVQWW" = _2kBYVQWW;
@@ -62,10 +82,16 @@ let
         "mzf0COoo" = _mzf0COoo;
         "PddrtZ0Y" = _PddrtZ0Y;
         "9CHU7Nrv" = _9CHU7Nrv;
+        "y5t21LPE" = _y5t21LPE;
+        "SgZ7GESN" = _SgZ7GESN;
+        "dCUqu6jR" = _dCUqu6jR;
+        "XHAzBlkT" = _XHAzBlkT;
         "forge-1.12.2" = _yiTcuX72;
         "forge-1.16.5" = _9CHU7Nrv;
         "forge-1.18.2" = _mzf0COoo;
         "forge-1.19.2" = _PddrtZ0Y;
+        "forge-1.20.1" = _XHAzBlkT;
+        "fabric-1.20.1" = _dCUqu6jR;
         "pkg-1.0.0-1.12.2" = _yiTcuX72;
         "pkg-1.16.5-1.0.0" = _2kBYVQWW;
         "pkg-1.16.5-1.0.1" = _XjMKRPFd;
@@ -76,7 +102,9 @@ let
         "pkg-1.2.0-1.18.2" = _mzf0COoo;
         "pkg-1.1.0-1.19.2" = _PddrtZ0Y;
         "pkg-2.0.0-1.16.5" = _9CHU7Nrv;
-        "default" = _9CHU7Nrv;
+        "pkg-1.0.0" = _SgZ7GESN;
+        "pkg-1.0.1" = _XHAzBlkT;
+        "default" = _XHAzBlkT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterpunching";

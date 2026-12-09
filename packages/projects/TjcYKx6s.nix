@@ -31,6 +31,46 @@ let
             "file" = "earlybedtime-fabric-1.0.0-1.20.1.jar";
             "hash" = "sha512-Mn6zBV8lQ+m9DoFYGgQsN74ebRxnHrrlhycX8UFpRx7xAinRCxmLRMNg62yHxKXZXjNPowA9iLxJYdSVOW1ifg==";
         };
+        _f9D85ugT = {
+            "id" = "f9D85ugT";
+            "file" = "earlybedtime-2.0.0+1.20.1-forge.jar";
+            "hash" = "sha512-c12UGiiK9rriBaANi9hS93EClZy1O0m500hp8LfENsyMR+GjVlnqT945oClAM1WQ1AiyiFHuANWaPze9gY5n2g==";
+        };
+        _aklmMiZE = {
+            "id" = "aklmMiZE";
+            "file" = "earlybedtime-2.0.0+1.21.1-fabric.jar";
+            "hash" = "sha512-9dxxDkm/eBQ+KFf2eL0A42LgHwyY1XSuZwbsJlB7f8MRHzd0HIW++rWIeLhWMD3UmF3wsvIo26mZIaYrn9sYSA==";
+        };
+        _YobjczGz = {
+            "id" = "YobjczGz";
+            "file" = "earlybedtime-2.0.0+26.4-fabric.jar";
+            "hash" = "sha512-BD7Xr46sjPmgVTzcsbfxT2SOzlgFeQnQiAKI9MSQf6f2ZkBJZknER1ZW+rGyqDy0jaGmx7SXASWkqJTQ63fHGA==";
+        };
+        _gwIE4HU9 = {
+            "id" = "gwIE4HU9";
+            "file" = "earlybedtime-2.0.0+1.20.1-fabric.jar";
+            "hash" = "sha512-9W7MmcMr/6N96tLQcxRUeNkNo0uF/38skMadzNsJT0HtxGdBqLidO00GiUUcxVLsPPrk9Ny3n7zfIa48agPyEw==";
+        };
+        _fZxdiO7j = {
+            "id" = "fZxdiO7j";
+            "file" = "earlybedtime-2.0.0+26.1.2-fabric.jar";
+            "hash" = "sha512-97owb1/LZ+95A64b1wxOJ4Y6a/IRyQPvIfXFMYiv0U3Jh229Fr0idi849VT10sFHRrG/7SiPYJZSHRLJ2t2vrg==";
+        };
+        _2Bfawbx6 = {
+            "id" = "2Bfawbx6";
+            "file" = "earlybedtime-2.0.0+1.21.1-neoforge.jar";
+            "hash" = "sha512-eD40TS9FnE/IoRp2At1ZxND3OEexdP+C43oFofIWuHIRNC77QCiBqkAxYEfWXtwuMbBygjQb6GxLRRteQjOQ6g==";
+        };
+        _PoRrOFhD = {
+            "id" = "PoRrOFhD";
+            "file" = "earlybedtime-2.0.0+26.4-neoforge.jar";
+            "hash" = "sha512-0iUw/IaRXm+sl9KUPFWwGGWVTGHdNhLxNdOPqEQN/6fJ5Y3y/Og01UYm6PgJuBygzF9k6h888+bJ3C/LzOxLJQ==";
+        };
+        _wSJAxpCR = {
+            "id" = "wSJAxpCR";
+            "file" = "earlybedtime-2.0.0+26.1.2-neoforge.jar";
+            "hash" = "sha512-sW2U62O8GT5FIPW0QJStB7HHhyr20IlerP6Sgt4w1MrU0aACgXFMbqVAzxieIYD4kZ6VKpjjj45XBpDEc1Ucag==";
+        };
     in {
         "OFXekXrB" = _OFXekXrB;
         "5Or3meBQ" = _5Or3meBQ;
@@ -38,21 +78,41 @@ let
         "87cConeb" = _87cConeb;
         "d3u2mvIh" = _d3u2mvIh;
         "xJojwIoc" = _xJojwIoc;
+        "f9D85ugT" = _f9D85ugT;
+        "aklmMiZE" = _aklmMiZE;
+        "YobjczGz" = _YobjczGz;
+        "gwIE4HU9" = _gwIE4HU9;
+        "fZxdiO7j" = _fZxdiO7j;
+        "2Bfawbx6" = _2Bfawbx6;
+        "PoRrOFhD" = _PoRrOFhD;
+        "wSJAxpCR" = _wSJAxpCR;
         "forge-1.20" = _OFXekXrB;
-        "forge-1.20.1" = _OFXekXrB;
-        "fabric-1.21.1" = _5Or3meBQ;
+        "forge-1.20.1" = _f9D85ugT;
+        "fabric-1.21.1" = _aklmMiZE;
         "fabric-1.21.4" = _87cConeb;
         "fabric-1.21.5" = _d3u2mvIh;
         "fabric-1.20" = _xJojwIoc;
-        "fabric-1.20.1" = _xJojwIoc;
-        "neoforge-1.21.1" = _zwhdgtNy;
+        "fabric-1.20.1" = _gwIE4HU9;
+        "fabric-26.4" = _YobjczGz;
+        "fabric-26.1.2" = _fZxdiO7j;
+        "neoforge-1.21.1" = _2Bfawbx6;
+        "neoforge-26.4" = _PoRrOFhD;
+        "neoforge-26.1.2" = _wSJAxpCR;
         "pkg-forge-1.20.1-1.0.0" = _OFXekXrB;
         "pkg-fabric-1.21.1-1.0.0" = _5Or3meBQ;
         "pkg-neoforge-1.21.1-1.0.0" = _zwhdgtNy;
         "pkg-fabric-1.21.4-1.0.0" = _87cConeb;
         "pkg-fabric-1.21.5-1.0.0" = _d3u2mvIh;
         "pkg-fabric-1.20.1-1.0.0" = _xJojwIoc;
-        "default" = _xJojwIoc;
+        "pkg-2.0.0+1.20.1-forge" = _f9D85ugT;
+        "pkg-2.0.0+1.21.1-fabric" = _aklmMiZE;
+        "pkg-2.0.0+26.4-fabric" = _YobjczGz;
+        "pkg-2.0.0+1.20.1-fabric" = _gwIE4HU9;
+        "pkg-2.0.0+26.1.2-fabric" = _fZxdiO7j;
+        "pkg-2.0.0+1.21.1-neoforge" = _2Bfawbx6;
+        "pkg-2.0.0+26.4-neoforge" = _PoRrOFhD;
+        "pkg-2.0.0+26.1.2-neoforge" = _wSJAxpCR;
+        "default" = _wSJAxpCR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "early-bedtime";

@@ -266,6 +266,11 @@ let
             "file" = "nycto-fabric-26.3-b3.jar";
             "hash" = "sha512-PEJQMbi2OVWX4mtAgjTA4xzaKuJClZVdb6q1VynBrXL2qFY2vzBK3Dwkq4Or286LZUT7mSrkw0VXYBm0rztHtQ==";
         };
+        _Y8JjIL6D = {
+            "id" = "Y8JjIL6D";
+            "file" = "nycto-fabric-26.3-b4.jar";
+            "hash" = "sha512-W+PgQkX2sqZY2pl2cFcFuF1whOT4taLFlsxiYFnHTKGy/ChLg1V2WuhXYqA14WAHCt6P4QxcWsVjPGC3AoULxA==";
+        };
     in {
         "76xoDcLL" = _76xoDcLL;
         "Z3r1bf9m" = _Z3r1bf9m;
@@ -320,6 +325,7 @@ let
         "exkKElwJ" = _exkKElwJ;
         "OKHjfzkM" = _OKHjfzkM;
         "Qm9H6EDk" = _Qm9H6EDk;
+        "Y8JjIL6D" = _Y8JjIL6D;
         "fabric-1.21.8" = _j6k1kLcP;
         "fabric-1.21.9" = _zoJH6Od1;
         "fabric-1.21.10" = _bk4exkd6;
@@ -328,7 +334,7 @@ let
         "fabric-26.1.1" = _jA2LsjPc;
         "fabric-26.1.2" = _jA2LsjPc;
         "fabric-26.2" = _SBXez1FA;
-        "fabric-26.3" = _Qm9H6EDk;
+        "fabric-26.3" = _Y8JjIL6D;
         "quilt-1.21.8" = _j6k1kLcP;
         "quilt-1.21.9" = _zoJH6Od1;
         "quilt-1.21.10" = _bk4exkd6;
@@ -389,7 +395,8 @@ let
         "pkg-26.2-b8" = _OKHjfzkM;
         "pkg-26.1-b17" = _exkKElwJ;
         "pkg-26.3-b3" = _Qm9H6EDk;
-        "default" = _Qm9H6EDk;
+        "pkg-26.3-b4" = _Y8JjIL6D;
+        "default" = _Y8JjIL6D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nycto";

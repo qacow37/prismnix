@@ -81,6 +81,16 @@ let
             "file" = "aquila-1.3.1-1.20.1-complete.jar";
             "hash" = "sha512-FYSK+rszB8pGAcVEs8PkIporClro9EMnfd43N3saAcejBCYpxycLFOeRrj8o7+Il+8vZ84QusVQCRb2nmsF3yQ==";
         };
+        _pxTNgD1i = {
+            "id" = "pxTNgD1i";
+            "file" = "aquila-1.3.1-1.21.1-fabric.jar";
+            "hash" = "sha512-PjjGA970UplrS3D21nbWCga1pGPStNJ49pDfr3cf+a5sbNPeJyiAG9oiJcLPk5p1MQkL2j299MtTIXHbtJyuJQ==";
+        };
+        _60kLV7XC = {
+            "id" = "60kLV7XC";
+            "file" = "aquila-1.3.1-1.21.1-neoforge.jar";
+            "hash" = "sha512-hNWWapM5r+JfbD6rkfblKQ0i5ZFYQZY4e4ztz3DBCssVe71hnY2C14Ae9MPHjR1jHeNHKkHYjRuJX3PZKH5vSg==";
+        };
     in {
         "aUIJkOrr" = _aUIJkOrr;
         "GAkY9zDg" = _GAkY9zDg;
@@ -98,8 +108,12 @@ let
         "ODIFOZgo" = _ODIFOZgo;
         "kuKfQy5C" = _kuKfQy5C;
         "amknYust" = _amknYust;
+        "pxTNgD1i" = _pxTNgD1i;
+        "60kLV7XC" = _60kLV7XC;
         "fabric-1.20.1" = _amknYust;
+        "fabric-1.21.1" = _pxTNgD1i;
         "forge-1.20.1" = _kuKfQy5C;
+        "neoforge-1.21.1" = _60kLV7XC;
         "pkg-1.0.3-1.20.1" = _aUIJkOrr;
         "pkg-1.1.0-1.20.1" = _GAkY9zDg;
         "pkg-1.1.1-1.20.1" = _JGffjRbJ;
@@ -115,7 +129,9 @@ let
         "pkg-1.2.5-1.20.1-complete" = _vv8xg0pc;
         "pkg-1.3.0-1.20.1-complete" = _ODIFOZgo;
         "pkg-1.3.1-1.20.1-complete" = _amknYust;
-        "default" = _amknYust;
+        "pkg-1.3.1-1.21.1-fabric" = _pxTNgD1i;
+        "pkg-1.3.1-1.21.1-neoforge" = _60kLV7XC;
+        "default" = _60kLV7XC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aquila-complete-edition";

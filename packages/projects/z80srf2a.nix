@@ -26,20 +26,55 @@ let
             "file" = "peripheralfigure-1.0.2[1].jar";
             "hash" = "sha512-PtvXaH3K1S/bt/nKreODhrbZdga9YKn6tcpKLD2aAySYhv83S0CEniEoaKxlIEOMV1QDwJAW4Ng5HkXkkD3vbA==";
         };
+        _KhPHxWhG = {
+            "id" = "KhPHxWhG";
+            "file" = "peripheralfigure-1.0.3.jar";
+            "hash" = "sha512-CZzyinLGNXpvwfxDIUQLu5YRwTzySx1gwsiSyxFWJDV3b2rpu/YX9Suyt2/5Got4aVlsfEaYZghQpSpVbrQTdw==";
+        };
+        _S8DGQGTa = {
+            "id" = "S8DGQGTa";
+            "file" = "peripheralfigure-1.1.0-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-Austg/wJUDJphOfvnmkTDYFOfeIFvG6+BlO8Cb7KiHyyZDogvpkRuBWlyQd5C2AAYP1xAWuV9TJAbaY5dE20zg==";
+        };
+        _e5IE9twZ = {
+            "id" = "e5IE9twZ";
+            "file" = "peripheralfigure-1.1.0-mc26.3-neoforge.jar";
+            "hash" = "sha512-ZwNqRTH6gMAV9DjrxoP82B+bDl7edM+W6FBwYkG6N7kF8oUNrhNdV0mx3A9Hik26nBNCeUAglBwEhdCTMz5kUg==";
+        };
+        _M54bNuns = {
+            "id" = "M54bNuns";
+            "file" = "peripheralfigure-1.1.0-mc1.20.1-forge.jar";
+            "hash" = "sha512-mKDTg/Hq6MTe7ZS0sq8YcIsD611RPdet34x3DIZZL4q70kLfQkJSz5q2BpL4Rl4CWdH4haPXtHqQEy8I/0e0DA==";
+        };
+        _UdINoLLn = {
+            "id" = "UdINoLLn";
+            "file" = "peripheralfigure-1.1.0-mc1.19.2-forge.jar";
+            "hash" = "sha512-7O/KSnHv1xFx5Vlr37jFdoDVTZOsOyfsChbPGmm5d7YPPh5p+JINmNbLgRyC0QalJSSFfBbFkDAR6oxEk3id4A==";
+        };
     in {
         "xV3KWGUy" = _xV3KWGUy;
         "eCneZyit" = _eCneZyit;
         "sxSHD4HW" = _sxSHD4HW;
         "iMmMGycv" = _iMmMGycv;
         "kNgMI4Ja" = _kNgMI4Ja;
-        "neoforge-1.21.1" = _iMmMGycv;
-        "neoforge-26.3" = _kNgMI4Ja;
-        "forge-1.19.2" = _eCneZyit;
-        "forge-1.20.1" = _sxSHD4HW;
+        "KhPHxWhG" = _KhPHxWhG;
+        "S8DGQGTa" = _S8DGQGTa;
+        "e5IE9twZ" = _e5IE9twZ;
+        "M54bNuns" = _M54bNuns;
+        "UdINoLLn" = _UdINoLLn;
+        "neoforge-1.21.1" = _S8DGQGTa;
+        "neoforge-26.3" = _e5IE9twZ;
+        "forge-1.19.2" = _UdINoLLn;
+        "forge-1.20.1" = _M54bNuns;
         "pkg-1.0.0" = _xV3KWGUy;
         "pkg-1.0.1" = _iMmMGycv;
         "pkg-1.0.2" = _kNgMI4Ja;
-        "default" = _kNgMI4Ja;
+        "pkg-1.0.3" = _KhPHxWhG;
+        "pkg-1.1.0+mc1.21.1" = _S8DGQGTa;
+        "pkg-1.1.0+mc26.3" = _e5IE9twZ;
+        "pkg-1.1.0+mc1.20.1" = _M54bNuns;
+        "pkg-1.1.0+mc1.19.2" = _UdINoLLn;
+        "default" = _UdINoLLn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hes-watching";

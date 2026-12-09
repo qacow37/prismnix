@@ -31,6 +31,16 @@ let
             "file" = "cri-fabric-1.11.0.jar";
             "hash" = "sha512-UpYhWH+8NIuspxQcQYctcgJTq7Kvc2tLFtxap4vgWaS+Zvhi4C7J8rmRHWKCcrkzt8X+C7FjIZux2fcrQ2GhMw==";
         };
+        _JJYy8I2P = {
+            "id" = "JJYy8I2P";
+            "file" = "cri-fabric-1.11.1.jar";
+            "hash" = "sha512-TRiPlfEe2qoD3GHkX1LK1s084gCHYYMGd7qiGWa9Z8p812aZF/nwvIAeUN7V4zo/AEV3naDlL5VUmaHSHO+AIQ==";
+        };
+        _yDiSDWlj = {
+            "id" = "yDiSDWlj";
+            "file" = "cri-neoforge-1.11.1.jar";
+            "hash" = "sha512-sUa4Ml/e/Vl1rFaAmmUSpAtk4I+hL2z5EL1qgrRLGV0dlMIu/kGHT8Biqxd0hbErU84bpuKOCtS/ZWb91UJC1Q==";
+        };
     in {
         "BuOWLmF3" = _BuOWLmF3;
         "LkvYJfu9" = _LkvYJfu9;
@@ -38,12 +48,15 @@ let
         "XpIyS4MA" = _XpIyS4MA;
         "AzJhwdpC" = _AzJhwdpC;
         "akupxSoZ" = _akupxSoZ;
-        "fabric-1.21.1" = _akupxSoZ;
-        "neoforge-1.21.1" = _AzJhwdpC;
+        "JJYy8I2P" = _JJYy8I2P;
+        "yDiSDWlj" = _yDiSDWlj;
+        "fabric-1.21.1" = _JJYy8I2P;
+        "neoforge-1.21.1" = _yDiSDWlj;
         "pkg-1.4.0" = _LkvYJfu9;
         "pkg-1.10.1" = _XpIyS4MA;
         "pkg-1.11.0" = _akupxSoZ;
-        "default" = _akupxSoZ;
+        "pkg-1.11.1" = _yDiSDWlj;
+        "default" = _yDiSDWlj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-raid-dens-icons";

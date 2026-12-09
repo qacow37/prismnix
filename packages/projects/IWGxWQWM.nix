@@ -581,6 +581,16 @@ let
             "file" = "mochila-neoforge-6.3.1+1.21.1.jar";
             "hash" = "sha512-19mPdi+zoaZc/+GKp0wDQZDMjHJF/h9swO8XzIInkO6XUZ3ifd4NHiQyREM+Uij1nEnyWDJBTM79d2DKqd9KzQ==";
         };
+        _WBFEXOAC = {
+            "id" = "WBFEXOAC";
+            "file" = "mochila-fabric-6.4.0+26.4.jar";
+            "hash" = "sha512-wblUWlyK+mG4M8CojT9d/GK9Uunp4kIGLOiCyYRH4hdfHI0kZ9H28j0x17SNQIWEetUPlxmxM6AV54bDElYWFw==";
+        };
+        _EDDmHIZE = {
+            "id" = "EDDmHIZE";
+            "file" = "mochila-neoforge-6.4.0+26.4.jar";
+            "hash" = "sha512-+LdSYVP9GNjV7vWNgWn6aNH8CwA/YDjHJ91X+N1aG9FZyAJwfSRv7BJ5Q162cwRhDaeTLUwJzfCRDRw1Uoe/bw==";
+        };
     in {
         "wK6JaZ2H" = _wK6JaZ2H;
         "U4kIHXar" = _U4kIHXar;
@@ -698,6 +708,8 @@ let
         "q15y5Wd8" = _q15y5Wd8;
         "GYZlHbeB" = _GYZlHbeB;
         "Orn4btuN" = _Orn4btuN;
+        "WBFEXOAC" = _WBFEXOAC;
+        "EDDmHIZE" = _EDDmHIZE;
         "fabric-1.21.1" = _PlXwy7dL;
         "fabric-1.21" = _SozgRp6G;
         "fabric-1.21.4" = _29rRYctR;
@@ -712,6 +724,7 @@ let
         "fabric-26.1.2" = _KEvlIZ20;
         "fabric-26.2" = _5jHhHi9Y;
         "fabric-26.3" = _247OZSmD;
+        "fabric-26.4" = _WBFEXOAC;
         "neoforge-1.21.1" = _Orn4btuN;
         "neoforge-1.21" = _XulHOwud;
         "neoforge-1.21.4" = _zPPARlzC;
@@ -726,6 +739,7 @@ let
         "neoforge-26.1.2" = _pmbaMFry;
         "neoforge-26.2" = _DmOdT2Pz;
         "neoforge-26.3" = _iSxDFeFJ;
+        "neoforge-26.4" = _EDDmHIZE;
         "quilt-1.21.4" = _GPGvav8J;
         "forge-1.21.10" = _NGCTadJU;
         "forge-1.21.11" = _f6HwuNDT;
@@ -782,7 +796,8 @@ let
         "pkg-6.2.1+26.3" = _iSxDFeFJ;
         "pkg-6.3.0+1.21.1" = _GYZlHbeB;
         "pkg-6.3.1+1.21.1" = _Orn4btuN;
-        "default" = _Orn4btuN;
+        "pkg-6.4.0+26.4" = _EDDmHIZE;
+        "default" = _EDDmHIZE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mochila";

@@ -2726,6 +2726,16 @@ let
             "file" = "rechiseled-1.2.6-forge-mc26.3.jar";
             "hash" = "sha512-jGcCDj8m5cI7mQG12PdkW+yqU1jyE/qdCHejy4rc/SeQdFCKsDWzwuQiNs5IJCyesJV4bkueLBkIKfFEEsbVXw==";
         };
+        _h8HApLoJ = {
+            "id" = "h8HApLoJ";
+            "file" = "rechiseled-1.2.6-fabric-mc26.4.jar";
+            "hash" = "sha512-a5E0FZRyk07tna2jO0KepgD1FHnXHqSTurO5gY6dnTVo++fRc81C28KhUNm5j4KB/Hvsl75rhGKMKWQldVP4cw==";
+        };
+        _QqvRlqzZ = {
+            "id" = "QqvRlqzZ";
+            "file" = "rechiseled-1.2.6-neoforge-mc26.4.jar";
+            "hash" = "sha512-8Cnzj+ZM9+ZAhgS3W+yg0bKcaQZIsGNcTmcKjeshCUjt0/1DJrGNnb8YcpK3trrFKs7L/xQT/BVl3JSLx2dMYg==";
+        };
     in {
         "NvotoSeA" = _NvotoSeA;
         "fSsZbkCM" = _fSsZbkCM;
@@ -3272,6 +3282,8 @@ let
         "cCU7v3Cm" = _cCU7v3Cm;
         "N1sa6jMo" = _N1sa6jMo;
         "SmadenpB" = _SmadenpB;
+        "h8HApLoJ" = _h8HApLoJ;
+        "QqvRlqzZ" = _QqvRlqzZ;
         "forge-1.12" = _N1sa6jMo;
         "forge-1.12.1" = _N1sa6jMo;
         "forge-1.12.2" = _N1sa6jMo;
@@ -3352,6 +3364,7 @@ let
         "fabric-26.1.2" = _MSyzZAAt;
         "fabric-26.2" = _u535HhZe;
         "fabric-26.3" = _iYQqkBMI;
+        "fabric-26.4" = _h8HApLoJ;
         "neoforge-1.12" = _CkduFmKC;
         "neoforge-1.12.1" = _CkduFmKC;
         "neoforge-1.12.2" = _CkduFmKC;
@@ -3403,6 +3416,7 @@ let
         "neoforge-26.1.2" = _V6Edgo0h;
         "neoforge-26.2" = _1skiNH4v;
         "neoforge-26.3" = _63RbtVZs;
+        "neoforge-26.4" = _QqvRlqzZ;
         "quilt-1.18" = _OEAXYdep;
         "quilt-1.18.1" = _OEAXYdep;
         "quilt-1.18.2" = _OEAXYdep;
@@ -3432,6 +3446,7 @@ let
         "quilt-26.1.2" = _MSyzZAAt;
         "quilt-26.2" = _u535HhZe;
         "quilt-26.3" = _iYQqkBMI;
+        "quilt-26.4" = _h8HApLoJ;
         "pkg-1.0.10-forge-mc1.12" = _NvotoSeA;
         "pkg-1.0.10-forge-mc1.14" = _fSsZbkCM;
         "pkg-1.0.10-forge-mc1.15" = _p6kWXa9g;
@@ -3974,7 +3989,9 @@ let
         "pkg-1.2.6a-forge-mc1.12" = _cCU7v3Cm;
         "pkg-1.2.6b-forge-mc1.12" = _N1sa6jMo;
         "pkg-1.2.6-forge-mc26.3" = _SmadenpB;
-        "default" = _SmadenpB;
+        "pkg-1.2.6-fabric-mc26.4" = _h8HApLoJ;
+        "pkg-1.2.6-neoforge-mc26.4" = _QqvRlqzZ;
+        "default" = _QqvRlqzZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rechiseled";

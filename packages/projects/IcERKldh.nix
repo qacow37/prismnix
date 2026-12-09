@@ -786,6 +786,21 @@ let
             "file" = "BetterEnd-26.3.12.jar";
             "hash" = "sha512-z2grr750GM2CAkKWwu7C/Etce8efjpyCc/I3EsUDlggD/salqL8t/oW8Dww72hbdrkd8Qo5gY/nXoT9QcD52rQ==";
         };
+        _p8Iya4Cx = {
+            "id" = "p8Iya4Cx";
+            "file" = "better-end-26.4.0-fabric.jar";
+            "hash" = "sha512-5rBZfDpDLGjsFNWbbPqiaF13oQAWBx60FIqXe3MqpS0bDGVu1TNDdWNsZbb79tg5OC9qeJoIMTykdQzUiPX9hw==";
+        };
+        _kkKvv6z2 = {
+            "id" = "kkKvv6z2";
+            "file" = "BetterEnd-26.4.0.jar";
+            "hash" = "sha512-mVyii3Ysn/FrdTlm5L4o02YWAmL+HdjjcsoNRUzLkZbbeKAVnReAP9Nh1ld8hPS5z3Tvw8EImgNiBbX1Vlew+g==";
+        };
+        _794F2hp1 = {
+            "id" = "794F2hp1";
+            "file" = "better-end-26.3.13-fabric.jar";
+            "hash" = "sha512-PJArMOiP8WngY/6xG2B7PjUV7BfGMV+CZoQIcHIgjQ14419fRjcYTuqbQYirc8bJaokEUd/yDEHcVJh3kGQHYQ==";
+        };
     in {
         "D4cztZbf" = _D4cztZbf;
         "Enq03Cl4" = _Enq03Cl4;
@@ -944,6 +959,9 @@ let
         "P0upIXkb" = _P0upIXkb;
         "J31ykQ0p" = _J31ykQ0p;
         "wTWgBGOq" = _wTWgBGOq;
+        "p8Iya4Cx" = _p8Iya4Cx;
+        "kkKvv6z2" = _kkKvv6z2;
+        "794F2hp1" = _794F2hp1;
         "neoforge-1.21" = _2GZoWOhI;
         "neoforge-1.21.1" = _dOFc0c2U;
         "neoforge-1.21.11" = _W7sTl6at;
@@ -952,6 +970,7 @@ let
         "neoforge-26.1.2" = _XKaclCqq;
         "neoforge-26.2" = _P0upIXkb;
         "neoforge-26.3" = _wTWgBGOq;
+        "neoforge-26.4" = _kkKvv6z2;
         "fabric-1.21" = _wyln7vVQ;
         "fabric-1.21.1" = _GQOLvHrv;
         "fabric-1.21.11" = _S5gj5UND;
@@ -959,7 +978,8 @@ let
         "fabric-26.1.1" = _T3NymujN;
         "fabric-26.1.2" = _T3NymujN;
         "fabric-26.2" = _WXoDo8Ud;
-        "fabric-26.3" = _J31ykQ0p;
+        "fabric-26.3" = _794F2hp1;
+        "fabric-26.4" = _p8Iya4Cx;
         "quilt-1.21" = _wyln7vVQ;
         "quilt-1.21.1" = _GQOLvHrv;
         "quilt-1.21.11" = _S5gj5UND;
@@ -968,6 +988,7 @@ let
         "quilt-26.1.2" = _T3NymujN;
         "quilt-26.2" = _WXoDo8Ud;
         "quilt-26.3" = _J31ykQ0p;
+        "quilt-26.4" = _p8Iya4Cx;
         "pkg-21.0.12" = _D4cztZbf;
         "pkg-21.0.13" = _Enq03Cl4;
         "pkg-21.0.14" = _dCJnkdNB;
@@ -1124,7 +1145,10 @@ let
         "pkg-26.2.12" = _P0upIXkb;
         "pkg-26.3.12-fabric" = _J31ykQ0p;
         "pkg-26.3.12" = _wTWgBGOq;
-        "default" = _wTWgBGOq;
+        "pkg-26.4.0-fabric" = _p8Iya4Cx;
+        "pkg-26.4.0" = _kkKvv6z2;
+        "pkg-26.3.13-fabric" = _794F2hp1;
+        "default" = _794F2hp1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterend-neoforge";

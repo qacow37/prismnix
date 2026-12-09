@@ -411,6 +411,16 @@ let
             "file" = "netherportalfix-fabric-26.3-26.3.0.1.jar";
             "hash" = "sha512-PjCjmHAvSeYzaHCVG8fWSmUKNwGQ26sFjpJ662o785iUdJeujhdQo7UsvN91HV2baniJYxPTQtFsviBGE3A7sQ==";
         };
+        _o3JZ1Lyk = {
+            "id" = "o3JZ1Lyk";
+            "file" = "netherportalfix-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-VDVZtn58QH+KZ5HmpVemuSqOuprfTB057arZq55hlHTVWr3kJ3rr5Vor+ck4CkZHtcD4usU+NpiT9h7iUux5jw==";
+        };
+        _u2QL4cf5 = {
+            "id" = "u2QL4cf5";
+            "file" = "netherportalfix-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-87Zokr608aUgUJKRtMpOmaxa7+Auc/bImnu1ofNRnApwVc41fT0Q8H15AY+kQF0oN99DOevbE96TlrV/cv+mRw==";
+        };
     in {
         "W2GQFVWF" = _W2GQFVWF;
         "KchVyZcY" = _KchVyZcY;
@@ -494,6 +504,8 @@ let
         "k2zfJIvB" = _k2zfJIvB;
         "t1lCNm3m" = _t1lCNm3m;
         "RC1fmH8z" = _RC1fmH8z;
+        "o3JZ1Lyk" = _o3JZ1Lyk;
+        "u2QL4cf5" = _u2QL4cf5;
         "fabric-1.19" = _5mUp7FiY;
         "fabric-1.19.1" = _5mUp7FiY;
         "fabric-1.19.2" = _5mUp7FiY;
@@ -524,6 +536,7 @@ let
         "fabric-26.1.2" = _lxYeKU5D;
         "fabric-26.2" = _GQpccFqg;
         "fabric-26.3" = _RC1fmH8z;
+        "fabric-26.4" = _o3JZ1Lyk;
         "forge-1.19" = _WJBCsJlq;
         "forge-1.19.1" = _WJBCsJlq;
         "forge-1.19.2" = _WJBCsJlq;
@@ -567,6 +580,7 @@ let
         "neoforge-26.1.2" = _LZvvZ7zS;
         "neoforge-26.2" = _k2zfJIvB;
         "neoforge-26.3" = _t1lCNm3m;
+        "neoforge-26.4" = _u2QL4cf5;
         "pkg-10.0.0+fabric-1.19" = _W2GQFVWF;
         "pkg-10.0.0+forge-1.19" = _KchVyZcY;
         "pkg-11.0.0+fabric-1.19.3" = _lvjIpOkl;
@@ -649,7 +663,9 @@ let
         "pkg-26.2.0.1+neoforge-26.2" = _k2zfJIvB;
         "pkg-26.3.0.1+neoforge-26.3" = _t1lCNm3m;
         "pkg-26.3.0.1+fabric-26.3" = _RC1fmH8z;
-        "default" = _RC1fmH8z;
+        "pkg-26.4.0.1+fabric-26.4" = _o3JZ1Lyk;
+        "pkg-26.4.0.1+neoforge-26.4" = _u2QL4cf5;
+        "default" = _u2QL4cf5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "netherportalfix";

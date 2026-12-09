@@ -31,6 +31,21 @@ let
             "file" = "elib-1.5.1+26.3-quilt.jar";
             "hash" = "sha512-sHc3k2SsvTgNHJpxPOATJ9AuOLbo5AyI70NVvQjKYve9cbVq1km/pky4Qk5R02tjmWlK0+7Oqf1bMDbAKHaq+g==";
         };
+        _KPDvN1FM = {
+            "id" = "KPDvN1FM";
+            "file" = "elib-1.5.1+26.4-fabric.jar";
+            "hash" = "sha512-x926kKPQrvVV9IrqyHN7LwpO+fNT09wm/hcCqN9w/dE93zyr7kqZeNkiaNnysJcQeqDC/NqEDfIdvRqYDGwRGQ==";
+        };
+        _1gdZf0WI = {
+            "id" = "1gdZf0WI";
+            "file" = "elib-1.5.1+26.4-neoforge.jar";
+            "hash" = "sha512-XSBbkVU9/y3Ey54DtS5XGwWWdylzOum4JMmN0MiS6OYwCzjfikO5MWGRtuOetIbDFCILB1NOJx3xdE38oz6JFQ==";
+        };
+        _y1LsS4Id = {
+            "id" = "y1LsS4Id";
+            "file" = "elib-1.5.1+26.4-quilt.jar";
+            "hash" = "sha512-GywhkpzSsh21K/Klh1whEa5gSn2Acz4dwERILXIKU7AeqZTxiQwHJwaIsvBT7E2rU8w8lxh5/mdUiNyLfgN7TA==";
+        };
     in {
         "nG3TwNEG" = _nG3TwNEG;
         "n9ttLveS" = _n9ttLveS;
@@ -38,12 +53,19 @@ let
         "2Km5w2cE" = _2Km5w2cE;
         "wyDjHlrd" = _wyDjHlrd;
         "FWcwc4C1" = _FWcwc4C1;
+        "KPDvN1FM" = _KPDvN1FM;
+        "1gdZf0WI" = _1gdZf0WI;
+        "y1LsS4Id" = _y1LsS4Id;
         "fabric-26.3" = _2Km5w2cE;
+        "fabric-26.4" = _KPDvN1FM;
         "neoforge-26.3" = _wyDjHlrd;
+        "neoforge-26.4" = _1gdZf0WI;
         "quilt-26.3" = _FWcwc4C1;
+        "quilt-26.4" = _y1LsS4Id;
         "pkg-1.4+26.3" = _hEnb8aRb;
         "pkg-1.5.1+26.3" = _FWcwc4C1;
-        "default" = _FWcwc4C1;
+        "pkg-1.5.1+26.4" = _y1LsS4Id;
+        "default" = _y1LsS4Id;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elib";

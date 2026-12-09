@@ -186,6 +186,16 @@ let
             "file" = "soaring_phantoms-fabric-1.2.9+26.3.jar";
             "hash" = "sha512-2jHZLTKeQlt6Y+mf3ww1A50nS2949BRWUn/NUqB6q8JmwKUfc8jGJN87VPv64RraE2A7HkikQaTp8Iv4NaB3BA==";
         };
+        _mEijw3Oi = {
+            "id" = "mEijw3Oi";
+            "file" = "soaring_phantoms-neoforge-1.2.9+26.3.jar";
+            "hash" = "sha512-tyMnbSBmpU7tdOVjOS9I4D1xMoAdsnEaq/NIbyE7eS7+45vNrTHTiJe6YqsydoJ0LErE3rMLaIctcJErbUBKjw==";
+        };
+        _tALiShwa = {
+            "id" = "tALiShwa";
+            "file" = "soaring_phantoms-fabric-1.2.9+26.4.jar";
+            "hash" = "sha512-Cs1N4gPFB8qKJQiaA/AhJ1lCOHboR2XbNK9T/E6eRANb4jI4/bWZVoXwu4nKVjsF0tEo9h5rXHrsASPEa/1qyw==";
+        };
     in {
         "Bs9taRUt" = _Bs9taRUt;
         "wqE31303" = _wqE31303;
@@ -224,6 +234,8 @@ let
         "QhHSiu34" = _QhHSiu34;
         "M0VO7ZJ7" = _M0VO7ZJ7;
         "1ldoziSA" = _1ldoziSA;
+        "mEijw3Oi" = _mEijw3Oi;
+        "tALiShwa" = _tALiShwa;
         "fabric-1.20" = _Bs9taRUt;
         "fabric-1.20.1" = _Bs9taRUt;
         "fabric-1.20.2" = _Bs9taRUt;
@@ -247,6 +259,7 @@ let
         "fabric-26.1.2" = _M0VO7ZJ7;
         "fabric-26.2" = _gQe80zYD;
         "fabric-26.3" = _1ldoziSA;
+        "fabric-26.4" = _tALiShwa;
         "neoforge-1.21" = _NBESbJqi;
         "neoforge-1.21.1" = _NBESbJqi;
         "neoforge-1.21.2" = _7Yxhcyxl;
@@ -258,6 +271,7 @@ let
         "neoforge-26.1.1" = _DfGCINkX;
         "neoforge-26.1.2" = _DfGCINkX;
         "neoforge-26.2" = _yVg3yLrk;
+        "neoforge-26.3" = _mEijw3Oi;
         "pkg-1.0.0+1.20" = _Bs9taRUt;
         "pkg-1.0.0+1.21.1" = _wqE31303;
         "pkg-1.0.1+1.21.1" = _CuxpcWKc;
@@ -291,8 +305,9 @@ let
         "pkg-1.2.9+1.21.1" = _QhHSiu34;
         "pkg-1.2.9+26.2" = _gQe80zYD;
         "pkg-1.2.9+26.1.2" = _M0VO7ZJ7;
-        "pkg-1.2.9+26.3" = _1ldoziSA;
-        "default" = _1ldoziSA;
+        "pkg-1.2.9+26.3" = _mEijw3Oi;
+        "pkg-1.2.9+26.4" = _tALiShwa;
+        "default" = _tALiShwa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "soaring-phantoms";

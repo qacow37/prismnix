@@ -181,6 +181,21 @@ let
             "file" = "Saturation.zip";
             "hash" = "sha512-3/74jakqAf+X1ttGqI5LXtCIWomefsLnQiY+NV1/IK5gdnxXtM0IZ1JTl0ApLkwV6cEigq/sXRC70ruZ1ZEqIw==";
         };
+        _HWBwvIq2 = {
+            "id" = "HWBwvIq2";
+            "file" = "Saturation.zip";
+            "hash" = "sha512-77ICoSG9AnOhwX6TahapbsCI7RP3V+rFJLvK4Sd/BvA0+Z9jy/uL18fgodIxjDlL2APeVbAd7wZpPU5kpfZiMA==";
+        };
+        _qSec8T1y = {
+            "id" = "qSec8T1y";
+            "file" = "Saturation.zip";
+            "hash" = "sha512-Yg7HcleIn0oIDeuYt6tanl1b+rgru4ONm9V/QRpHcVy7pOOs2mGZPa1f1fgThbpGXbbl+OAjStBE9pYEoGlUQA==";
+        };
+        _IIYYj0ZT = {
+            "id" = "IIYYj0ZT";
+            "file" = "Saturation.zip";
+            "hash" = "sha512-0DFVdW/Oxf/8QpcHLxFuMIoUHIdy4EO35VzgI6Tsv7cjr/26TyRmDnd57cmh3hBiOTFmkI6K2oETN4o7ggZ3SA==";
+        };
     in {
         "MSwTpFDS" = _MSwTpFDS;
         "5sIfMhh2" = _5sIfMhh2;
@@ -218,6 +233,9 @@ let
         "XtUHqyLu" = _XtUHqyLu;
         "Esvaj4YT" = _Esvaj4YT;
         "tut8m0X6" = _tut8m0X6;
+        "HWBwvIq2" = _HWBwvIq2;
+        "qSec8T1y" = _qSec8T1y;
+        "IIYYj0ZT" = _IIYYj0ZT;
         "minecraft-1.12" = _wXAiPh5x;
         "minecraft-1.12.1" = _wXAiPh5x;
         "minecraft-1.12.2" = _wXAiPh5x;
@@ -296,6 +314,9 @@ let
         "minecraft-26.4-pre-1" = _XtUHqyLu;
         "minecraft-26.4-pre-2" = _Esvaj4YT;
         "minecraft-26.4-pre-3" = _tut8m0X6;
+        "minecraft-26.4-rc-1" = _HWBwvIq2;
+        "minecraft-26.4-rc-2" = _qSec8T1y;
+        "minecraft-26.4" = _IIYYj0ZT;
         "pkg-1.0" = _MSwTpFDS;
         "pkg-1.1" = _5sIfMhh2;
         "pkg-1.2" = _5KARh8Wg;
@@ -332,7 +353,10 @@ let
         "pkg-26.4-pre-1" = _XtUHqyLu;
         "pkg-26.4-pre-2" = _Esvaj4YT;
         "pkg-26.4-pre-3" = _tut8m0X6;
-        "default" = _tut8m0X6;
+        "pkg-26.4-rc-1" = _HWBwvIq2;
+        "pkg-26.4-rc-2" = _qSec8T1y;
+        "pkg-26.4" = _IIYYj0ZT;
+        "default" = _IIYYj0ZT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saturation++";

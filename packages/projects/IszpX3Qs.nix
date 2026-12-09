@@ -66,6 +66,11 @@ let
             "file" = "Limitless Designs 2.2.6.zip";
             "hash" = "sha512-AvSWgqjIT4xcCeXn+cR8K+DkRogpB9ZOVeZ7GWRDT4xQ8j8DoCG61I411ZgoCguD7NMZe2Z3cU9TlrvtrbIcEw==";
         };
+        _eQKVuLbs = {
+            "id" = "eQKVuLbs";
+            "file" = "Limitless-Prism-v3.0.zip";
+            "hash" = "sha512-zCNXbwwj+iBA8iQQE92taZ2mh5S3EqCSncbDGMA3wa3DK/rlS58VGdrAjMI89rrCX3EOiJmXEHT2lQKBdvdWwQ==";
+        };
     in {
         "gTvxSaNr" = _gTvxSaNr;
         "vAMfEg5p" = _vAMfEg5p;
@@ -80,6 +85,7 @@ let
         "jUEZmvSP" = _jUEZmvSP;
         "gIzTEZUP" = _gIzTEZUP;
         "jZmLJyAp" = _jZmLJyAp;
+        "eQKVuLbs" = _eQKVuLbs;
         "minecraft-1.19.2" = _jZmLJyAp;
         "minecraft-1.19.3" = _jZmLJyAp;
         "minecraft-1.19.4" = _jZmLJyAp;
@@ -92,11 +98,11 @@ let
         "minecraft-1.20.3" = _jZmLJyAp;
         "minecraft-1.20.5" = _jZmLJyAp;
         "minecraft-1.20.6" = _jZmLJyAp;
-        "minecraft-1.21" = _jZmLJyAp;
-        "minecraft-1.21.1" = _jZmLJyAp;
-        "minecraft-1.21.2" = _jZmLJyAp;
-        "minecraft-1.21.3" = _jZmLJyAp;
-        "minecraft-1.21.4" = _jZmLJyAp;
+        "minecraft-1.21" = _eQKVuLbs;
+        "minecraft-1.21.1" = _eQKVuLbs;
+        "minecraft-1.21.2" = _eQKVuLbs;
+        "minecraft-1.21.3" = _eQKVuLbs;
+        "minecraft-1.21.4" = _eQKVuLbs;
         "minecraft-1.14" = _jUEZmvSP;
         "minecraft-1.14.1" = _jUEZmvSP;
         "minecraft-1.14.2" = _jUEZmvSP;
@@ -116,16 +122,16 @@ let
         "minecraft-1.18" = _jZmLJyAp;
         "minecraft-1.18.1" = _jZmLJyAp;
         "minecraft-1.18.2" = _jZmLJyAp;
-        "minecraft-1.21.5" = _jZmLJyAp;
-        "minecraft-1.21.6" = _jZmLJyAp;
-        "minecraft-1.21.7" = _jZmLJyAp;
-        "minecraft-1.21.8" = _jZmLJyAp;
-        "minecraft-1.21.9" = _jZmLJyAp;
-        "minecraft-1.21.10" = _jZmLJyAp;
-        "minecraft-1.21.11" = _jZmLJyAp;
-        "minecraft-26.1" = _jZmLJyAp;
-        "minecraft-26.1.1" = _jZmLJyAp;
-        "minecraft-26.1.2" = _jZmLJyAp;
+        "minecraft-1.21.5" = _eQKVuLbs;
+        "minecraft-1.21.6" = _eQKVuLbs;
+        "minecraft-1.21.7" = _eQKVuLbs;
+        "minecraft-1.21.8" = _eQKVuLbs;
+        "minecraft-1.21.9" = _eQKVuLbs;
+        "minecraft-1.21.10" = _eQKVuLbs;
+        "minecraft-1.21.11" = _eQKVuLbs;
+        "minecraft-26.1" = _eQKVuLbs;
+        "minecraft-26.1.1" = _eQKVuLbs;
+        "minecraft-26.1.2" = _eQKVuLbs;
         "minecraft-21w37a" = _jZmLJyAp;
         "minecraft-21w38a" = _jZmLJyAp;
         "minecraft-21w39a" = _jZmLJyAp;
@@ -399,6 +405,9 @@ let
         "minecraft-26.2-snapshot-6" = _jZmLJyAp;
         "minecraft-26.2-snapshot-7" = _jZmLJyAp;
         "minecraft-26.2-snapshot-8" = _jZmLJyAp;
+        "minecraft-26.4" = _eQKVuLbs;
+        "minecraft-26.3" = _eQKVuLbs;
+        "minecraft-26.2" = _eQKVuLbs;
         "pkg-1.2.2" = _gTvxSaNr;
         "pkg-1.2.7" = _vAMfEg5p;
         "pkg-1.2.8" = _PKl4wugY;
@@ -411,7 +420,8 @@ let
         "pkg-2.2.2" = _jUEZmvSP;
         "pkg-2.2.5" = _gIzTEZUP;
         "pkg-2.2.6" = _jZmLJyAp;
-        "default" = _jZmLJyAp;
+        "pkg-3.0" = _eQKVuLbs;
+        "default" = _eQKVuLbs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "limitless-designs";

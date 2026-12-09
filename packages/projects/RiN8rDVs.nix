@@ -306,6 +306,16 @@ let
             "file" = "worldweaver-26.401.1-fabric.jar";
             "hash" = "sha512-I2xEonzUxbPYBRrkFaMYOwPYphI9GSKwB70tWmOK6MuP2b+ltI1Rxy9YJzuPveSu/tYSPRb8Aa2Xj8IqxblwUA==";
         };
+        _uK1TR6K1 = {
+            "id" = "uK1TR6K1";
+            "file" = "worldweaver-26.401.2-fabric.jar";
+            "hash" = "sha512-+YBwngyqMsS6C9Wkd79skcbq1ds0ym3gsHM0IKK5MVxCtH9tw/Ky3ITH0njUnbJ17Whrq+TSgboEXn/pBCdSjg==";
+        };
+        _JX8tQgxO = {
+            "id" = "JX8tQgxO";
+            "file" = "worldweaver-26.401.3-fabric.jar";
+            "hash" = "sha512-KHuN15zf64zSYJrLaH+pcpPXGYC7efCqkAvpo6+CGoTkFnGwOJYqjF/pDfrBZa++J9kkPJx78wgmNrsmHEUDBA==";
+        };
     in {
         "71qB5ADd" = _71qB5ADd;
         "OWspNUyV" = _OWspNUyV;
@@ -368,6 +378,8 @@ let
         "RdAHWWXR" = _RdAHWWXR;
         "jLqnkPkp" = _jLqnkPkp;
         "ChypttYv" = _ChypttYv;
+        "uK1TR6K1" = _uK1TR6K1;
+        "JX8tQgxO" = _JX8tQgxO;
         "fabric-1.21" = _mPmeykPR;
         "fabric-1.21.1" = _mPmeykPR;
         "fabric-1.21.6" = _sNwcg53S;
@@ -382,6 +394,8 @@ let
         "fabric-26.4-snapshot-8" = _VraiNcES;
         "fabric-26.4-pre-2" = _RdAHWWXR;
         "fabric-26.4-pre-3" = _ChypttYv;
+        "fabric-26.4-rc-1" = _uK1TR6K1;
+        "fabric-26.4-rc-2" = _JX8tQgxO;
         "neoforge-26.3" = _jLqnkPkp;
         "pkg-21.0.0" = _71qB5ADd;
         "pkg-21.0.1" = _OWspNUyV;
@@ -444,7 +458,9 @@ let
         "pkg-26.401.0" = _RdAHWWXR;
         "pkg-26.303.0-neoforge" = _jLqnkPkp;
         "pkg-26.401.1" = _ChypttYv;
-        "default" = _ChypttYv;
+        "pkg-26.401.2" = _uK1TR6K1;
+        "pkg-26.401.3" = _JX8tQgxO;
+        "default" = _JX8tQgxO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "worldweaver";

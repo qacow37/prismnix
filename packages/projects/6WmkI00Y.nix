@@ -61,6 +61,11 @@ let
             "file" = "usefullanterns-1.0.9-1.21.jar";
             "hash" = "sha512-A8WbA9uAT9w9fJSyXeJiqEDD4aQEOzrqdUG2YRfn2vt7byDHkEJBSw6zhaEeWZ3Xc1gXW0Db2IhU3Hy22IRJ3w==";
         };
+        _GKM2EviG = {
+            "id" = "GKM2EviG";
+            "file" = "usefullanterns-1.1.0-1.21.jar";
+            "hash" = "sha512-rmPp/YVpDBy84zPDDVIwykuDAYMlBFQo6WmKy0eoGIV+BWL0YH9OoYl9qWFLX6VexOmqwLj4lDFDzUn+OUUVWw==";
+        };
     in {
         "wljmyp6C" = _wljmyp6C;
         "VoJgGiuA" = _VoJgGiuA;
@@ -74,12 +79,13 @@ let
         "dLa9ZHnv" = _dLa9ZHnv;
         "yK19NLUr" = _yK19NLUr;
         "uNcUaN6S" = _uNcUaN6S;
+        "GKM2EviG" = _GKM2EviG;
         "fabric-1.20.1" = _YHzX3Fnc;
         "fabric-1.20.4" = _YHzX3Fnc;
         "fabric-1.20.5" = _YHzX3Fnc;
         "fabric-1.20.6" = _YHzX3Fnc;
-        "fabric-1.21" = _uNcUaN6S;
-        "fabric-1.21.1" = _uNcUaN6S;
+        "fabric-1.21" = _GKM2EviG;
+        "fabric-1.21.1" = _GKM2EviG;
         "pkg-1.0.0" = _wljmyp6C;
         "pkg-1.0.1" = _VoJgGiuA;
         "pkg-1.0.2" = _zWryVyCM;
@@ -92,7 +98,8 @@ let
         "pkg-1.0.7-1.21" = _dLa9ZHnv;
         "pkg-1.0.8-1.21" = _yK19NLUr;
         "pkg-1.0.9-1.21" = _uNcUaN6S;
-        "default" = _uNcUaN6S;
+        "pkg-1.1.0-1.21" = _GKM2EviG;
+        "default" = _GKM2EviG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "useful-lanterns";

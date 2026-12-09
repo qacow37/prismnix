@@ -3201,6 +3201,16 @@ let
             "file" = "GrowableOres-3.8.0-26.3-NeoForge.jar";
             "hash" = "sha512-q4TOrTyiE0diKj83V9kQQUXmkQ1CaxwrtknLtUQIe/l+a91NGRrNQYWtohRHaYBy6Z8gEXZHFe9gZVJNwrvWVg==";
         };
+        _1p4D5AwR = {
+            "id" = "1p4D5AwR";
+            "file" = "GrowableOres-3.8.0-26.4-Fabric.jar";
+            "hash" = "sha512-ft6x8vbtAVDdhsg7TT9BDLcRATne7/imYP83dfZT/b38m81Y21haIPC1jznw9ZUth8etxZS7MwWU0UZfdmSf8w==";
+        };
+        _L61BOBGv = {
+            "id" = "L61BOBGv";
+            "file" = "GrowableOres-3.8.0-26.4-NeoForge.jar";
+            "hash" = "sha512-W5r9XxAd9aP+oeIdfgT/bkw4shMU0QD+k+AZcF+67BNHHyN0S5PJg2cNNbedIgxQOhuN8FDk6TDM3ZnrZUyonQ==";
+        };
     in {
         "d9L4wmok" = _d9L4wmok;
         "FVsMBmCY" = _FVsMBmCY;
@@ -3842,6 +3852,8 @@ let
         "fhjtIHt7" = _fhjtIHt7;
         "4ppzmj5C" = _4ppzmj5C;
         "TmzFCXCO" = _TmzFCXCO;
+        "1p4D5AwR" = _1p4D5AwR;
+        "L61BOBGv" = _L61BOBGv;
         "fabric-1.20" = _bnPfLH6W;
         "fabric-1.20.1" = _fhjtIHt7;
         "fabric-1.18.2" = _5eHmtQx3;
@@ -3887,6 +3899,7 @@ let
         "fabric-26.1.2" = _UCW1Lo0Y;
         "fabric-26.2" = _fuAuejNi;
         "fabric-26.3" = _4ppzmj5C;
+        "fabric-26.4" = _1p4D5AwR;
         "forge-1.19.4" = _NBz3b9ML;
         "forge-1.20" = _J1vAoo6t;
         "forge-1.20.1" = _Kd5d6mA2;
@@ -3948,6 +3961,7 @@ let
         "neoforge-26.1.2" = _UyHwksRR;
         "neoforge-26.2" = _eQpBHUN1;
         "neoforge-26.3" = _TmzFCXCO;
+        "neoforge-26.4" = _L61BOBGv;
         "pkg-1.0.0-1.20.1" = _d9L4wmok;
         "pkg-1.0.1-1.20.1" = _FVsMBmCY;
         "pkg-1.0.1-1.18.2" = _2LSZCzzg;
@@ -4577,7 +4591,9 @@ let
         "pkg-3.8.0-1.20.1-Fabric" = _fhjtIHt7;
         "pkg-3.8.0-26.3-Fabric" = _4ppzmj5C;
         "pkg-3.8.0-26.3-NeoForge" = _TmzFCXCO;
-        "default" = _TmzFCXCO;
+        "pkg-3.8.0-26.4-Fabric" = _1p4D5AwR;
+        "pkg-3.8.0-26.4-NeoForge" = _L61BOBGv;
+        "default" = _L61BOBGv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "growableores";

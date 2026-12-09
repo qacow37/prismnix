@@ -41,6 +41,11 @@ let
             "file" = "gahtmod-1.2.0.1-mc-26.3.jar";
             "hash" = "sha512-V/xXKOyPxOhQB25ldLSwIQRVOgDviNAa2DNMsDRk1DUpK5h44u62JXPt09lEtAuG59ip4OBJYqcTaUXuKOrbGQ==";
         };
+        _wOJQ3qn4 = {
+            "id" = "wOJQ3qn4";
+            "file" = "gahtmod-1.2.0.1-mc-26.4.jar";
+            "hash" = "sha512-bSo8EivTJ3VuPkLbOHZwpg+6wmjvbXkYCD732kJg6e/5Soht2D8u+xXsto1zboldy9t90Vf/tMyFowtSRC3fiw==";
+        };
     in {
         "aGxfhjdm" = _aGxfhjdm;
         "m3gLmM7c" = _m3gLmM7c;
@@ -50,12 +55,14 @@ let
         "D2Hvl4pH" = _D2Hvl4pH;
         "i8gzS8xT" = _i8gzS8xT;
         "xGdLAPTl" = _xGdLAPTl;
+        "wOJQ3qn4" = _wOJQ3qn4;
         "fabric-1.20.4" = _aGxfhjdm;
         "fabric-1.20.6" = _PO9Xzf6b;
         "fabric-1.21" = _Xe2ysi2W;
         "fabric-1.21.1" = _q6GP4XxT;
         "fabric-1.21.4" = _D2Hvl4pH;
         "fabric-26.3" = _xGdLAPTl;
+        "fabric-26.4" = _wOJQ3qn4;
         "quilt-1.20.4" = _aGxfhjdm;
         "quilt-1.20.6" = _PO9Xzf6b;
         "quilt-1.21" = _Xe2ysi2W;
@@ -69,7 +76,8 @@ let
         "pkg-1.2-mc1.21.4" = _D2Hvl4pH;
         "pkg-1.2-mc26.3" = _i8gzS8xT;
         "pkg-1.2.0.1-mc26.3" = _xGdLAPTl;
-        "default" = _xGdLAPTl;
+        "pkg-1.2.0.1-mc-26.4" = _wOJQ3qn4;
+        "default" = _wOJQ3qn4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gaht-mod";

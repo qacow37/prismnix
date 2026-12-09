@@ -26,23 +26,31 @@ let
             "file" = "friendly-rabbits-0.0.1-26.3.jar";
             "hash" = "sha512-UXv5fkAuJnr8Xx0D2zR1ok+NeedYKD21pobDqmaghVbw/RGs8Ifd0YqFamN4w8lLVLCZ2zByGJdxu5SPJnn4vw==";
         };
+        _lFFIxvez = {
+            "id" = "lFFIxvez";
+            "file" = "friendly-rabbits-0.0.1-26.4.jar";
+            "hash" = "sha512-jDDmTTSxGVoDO5+pwdKXq3r7ir1oH0EVz/N2qdVHgBtuVqv8Z8NSuqJ63v/2pAXMsBsGHXDJgczgay59jsliRw==";
+        };
     in {
         "OvsuQ6mm" = _OvsuQ6mm;
         "PkeCaJcc" = _PkeCaJcc;
         "Hi8WchEb" = _Hi8WchEb;
         "E6aYW9xo" = _E6aYW9xo;
         "4cK8JdyM" = _4cK8JdyM;
+        "lFFIxvez" = _lFFIxvez;
         "fabric-1.21.10" = _OvsuQ6mm;
         "fabric-1.21.11" = _PkeCaJcc;
         "fabric-26.1" = _Hi8WchEb;
         "fabric-26.2" = _E6aYW9xo;
         "fabric-26.3" = _4cK8JdyM;
+        "fabric-26.4" = _lFFIxvez;
         "pkg-0.0.1-1.21.10" = _OvsuQ6mm;
         "pkg-0.0.1-1.21.11" = _PkeCaJcc;
         "pkg-0.0.1-26.1" = _Hi8WchEb;
         "pkg-0.0.1-26.2" = _E6aYW9xo;
         "pkg-0.0.1-26.3" = _4cK8JdyM;
-        "default" = _4cK8JdyM;
+        "pkg-0.0.1-26.4" = _lFFIxvez;
+        "default" = _lFFIxvez;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "friendly-rabbits";

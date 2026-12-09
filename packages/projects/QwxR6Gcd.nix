@@ -481,6 +481,11 @@ let
             "file" = "Debugify-1.21.1+1.1.jar";
             "hash" = "sha512-QKsjtBV54djiINmFL+Ru4FrxNreTL5CVt7HpjxcWt1mfzLfglOGDZoxsMN63lIjRGFeNaEMCLjo4UJcdsBUktQ==";
         };
+        _W6ExzkPe = {
+            "id" = "W6ExzkPe";
+            "file" = "debugify-26.4.0.0.jar";
+            "hash" = "sha512-VBqFenww7/ws7eg5yN3qIWK1FAv05YyGbIhAB2fDRDFLWrrWDqBQ0PbnlpuuZqB3NPVbQSXEBoX8FwYD8MTgTw==";
+        };
     in {
         "d1wGDnOg" = _d1wGDnOg;
         "rvmKzdit" = _rvmKzdit;
@@ -578,6 +583,7 @@ let
         "XhYY56c0" = _XhYY56c0;
         "eY6cliLn" = _eY6cliLn;
         "pyIdu3f1" = _pyIdu3f1;
+        "W6ExzkPe" = _W6ExzkPe;
         "fabric-1.18.2" = _ltSWiXrH;
         "fabric-1.19" = _1Wc2PZ7G;
         "fabric-1.19.1" = _qGM9M0wh;
@@ -604,6 +610,7 @@ let
         "fabric-26.1.2" = _XhYY56c0;
         "fabric-26.2" = _p9lCmVmH;
         "fabric-26.3" = _FMaS2nZn;
+        "fabric-26.4" = _W6ExzkPe;
         "forge-1.18.2" = _jxiMbq1j;
         "forge-1.19" = _11cqAA0W;
         "forge-1.19.1" = _IhcW4hp4;
@@ -716,7 +723,8 @@ let
         "pkg-26.1.2.3" = _XhYY56c0;
         "pkg-1.21.11+1.2" = _eY6cliLn;
         "pkg-1.21.1+1.1" = _pyIdu3f1;
-        "default" = _pyIdu3f1;
+        "pkg-26.4.0.0" = _W6ExzkPe;
+        "default" = _W6ExzkPe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "debugify";

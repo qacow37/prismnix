@@ -61,6 +61,11 @@ let
             "file" = "OreUI_Recreation_v2.4.zip";
             "hash" = "sha512-wG8U1I5h0HtTlELjNRWEpHeyh/VRbf7F93nO31p3y29tRCBA13a16iTtc6j6D+M6w36Q0VbxHH0ZFKfz1I35dw==";
         };
+        _dKlEJzC2 = {
+            "id" = "dKlEJzC2";
+            "file" = "OreUI_Recreation_v2.5.zip";
+            "hash" = "sha512-1HUMakjYOP+SXzsl5CIw+3P0W/6OOdOgX6tYuglMaJZcUJE7i/xWbZd9axQtcGxFxdHaBo6IkCZRkCsQt2b4eg==";
+        };
     in {
         "JR8OtQpb" = _JR8OtQpb;
         "Jo88XYOb" = _Jo88XYOb;
@@ -74,21 +79,23 @@ let
         "ySFpzenj" = _ySFpzenj;
         "1r3ZxoW1" = _1r3ZxoW1;
         "rXjoSQDO" = _rXjoSQDO;
-        "minecraft-1.21.4" = _rXjoSQDO;
-        "minecraft-1.21.5" = _rXjoSQDO;
+        "dKlEJzC2" = _dKlEJzC2;
+        "minecraft-1.21.4" = _dKlEJzC2;
+        "minecraft-1.21.5" = _dKlEJzC2;
         "minecraft-1.20" = _yfyJhQWc;
         "minecraft-1.20.1" = _yfyJhQWc;
-        "minecraft-1.21.6" = _rXjoSQDO;
-        "minecraft-1.21.7" = _rXjoSQDO;
-        "minecraft-1.21.8" = _rXjoSQDO;
-        "minecraft-1.21.9" = _rXjoSQDO;
-        "minecraft-1.21.10" = _rXjoSQDO;
-        "minecraft-1.21.11" = _rXjoSQDO;
-        "minecraft-26.1" = _rXjoSQDO;
-        "minecraft-26.1.1" = _rXjoSQDO;
-        "minecraft-26.1.2" = _rXjoSQDO;
-        "minecraft-26.2" = _rXjoSQDO;
-        "minecraft-26.3" = _rXjoSQDO;
+        "minecraft-1.21.6" = _dKlEJzC2;
+        "minecraft-1.21.7" = _dKlEJzC2;
+        "minecraft-1.21.8" = _dKlEJzC2;
+        "minecraft-1.21.9" = _dKlEJzC2;
+        "minecraft-1.21.10" = _dKlEJzC2;
+        "minecraft-1.21.11" = _dKlEJzC2;
+        "minecraft-26.1" = _dKlEJzC2;
+        "minecraft-26.1.1" = _dKlEJzC2;
+        "minecraft-26.1.2" = _dKlEJzC2;
+        "minecraft-26.2" = _dKlEJzC2;
+        "minecraft-26.3" = _dKlEJzC2;
+        "minecraft-26.4" = _dKlEJzC2;
         "pkg-0.1" = _JR8OtQpb;
         "pkg-1.0" = _Jo88XYOb;
         "pkg-1.1" = _pNkjW2Ft;
@@ -99,7 +106,8 @@ let
         "pkg-2.2" = _ySFpzenj;
         "pkg-2.3" = _1r3ZxoW1;
         "pkg-2.4" = _rXjoSQDO;
-        "default" = _rXjoSQDO;
+        "pkg-2.5" = _dKlEJzC2;
+        "default" = _dKlEJzC2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oreui-recreation";

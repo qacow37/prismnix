@@ -871,6 +871,11 @@ let
             "file" = "fcl-26.12.jar";
             "hash" = "sha512-s59os4MoGU8hDpSIxde2jReEZzs84QpmzeoR0T7+VNHRZvNf14rnKdj3zpFoxfMLqh0n45gj0NP/mndXojk1ww==";
         };
+        _100FoYMS = {
+            "id" = "100FoYMS";
+            "file" = "fcl-18.1.jar";
+            "hash" = "sha512-i3RpoH1nHF9RyDAMb9IiLqSwLyc6kH6CjdeXPWyX2TIt/mlP6+F9u0NTd9ZTlvAWaaofHiVGw4QbWrGcF9R5kA==";
+        };
     in {
         "pRahLpz3" = _pRahLpz3;
         "ZL45qE3L" = _ZL45qE3L;
@@ -1046,8 +1051,10 @@ let
         "za00g99c" = _za00g99c;
         "nbp86tyK" = _nbp86tyK;
         "wVNtsHeO" = _wVNtsHeO;
+        "100FoYMS" = _100FoYMS;
         "forge-1.12.2" = _za00g99c;
         "forge-1.20.1" = _nbp86tyK;
+        "forge-1.18.2" = _100FoYMS;
         "neoforge-1.20.4" = _q48Be9nW;
         "fabric-1.21.4" = _HLamHOq6;
         "fabric-1.21.5" = _TLWQKosf;
@@ -1222,7 +1229,8 @@ let
         "pkg-12.120" = _za00g99c;
         "pkg-20.47" = _nbp86tyK;
         "pkg-26.12" = _wVNtsHeO;
-        "default" = _wVNtsHeO;
+        "pkg-18.1" = _100FoYMS;
+        "default" = _100FoYMS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fcl";

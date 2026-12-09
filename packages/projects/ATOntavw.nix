@@ -96,6 +96,11 @@ let
             "file" = "wolfSaddle-bag-26.3-Forge-1.26.jar";
             "hash" = "sha512-nASKO5vMlqw1bogwZjCR7M2hLhnePRE471+hK8+XWrq8WNamxiYMHVbBjxzgWRI5eHOPipGw0DOkZ+XtVaOz4A==";
         };
+        _WNcMPy0j = {
+            "id" = "WNcMPy0j";
+            "file" = "wolfSaddle-bag-26.4-Fabric-1.27.jar";
+            "hash" = "sha512-6/vGSEJrsFMmj60VadBS0XPH4O6gQlt+Y1o/5FCYU8W6aouwT+z70Y4duB6wg1kOC+Oc0MzJ36SaVpI8fSCjWg==";
+        };
     in {
         "EMIT1WDh" = _EMIT1WDh;
         "tLJDbQ6N" = _tLJDbQ6N;
@@ -116,6 +121,7 @@ let
         "IXMMEZyz" = _IXMMEZyz;
         "DNxwegYe" = _DNxwegYe;
         "e97phtZ9" = _e97phtZ9;
+        "WNcMPy0j" = _WNcMPy0j;
         "fabric-1.21" = _EMIT1WDh;
         "fabric-1.21.1" = _EMIT1WDh;
         "fabric-1.21.2" = _EMIT1WDh;
@@ -133,6 +139,7 @@ let
         "fabric-26.1.2" = _8stDmSVP;
         "fabric-26.2" = _3Ut1903N;
         "fabric-26.3" = _IXMMEZyz;
+        "fabric-26.4" = _WNcMPy0j;
         "forge-26.1" = _WgkMBRXI;
         "forge-26.1.1" = _XEI1j4Ea;
         "forge-26.1.2" = _XEI1j4Ea;
@@ -145,7 +152,8 @@ let
         "pkg-1.0.0" = _kvlem8F0;
         "pkg-1.26" = _IPagSea8;
         "pkg-1.2.6" = _e97phtZ9;
-        "default" = _e97phtZ9;
+        "pkg-1.2.7" = _WNcMPy0j;
+        "default" = _WNcMPy0j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saddlebag";

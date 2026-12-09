@@ -596,6 +596,31 @@ let
             "file" = "spark-1.10.187-neoforge.jar";
             "hash" = "sha512-EwxvUpNGzSdUYAcEkaR9dsDmGzDx0CUw6Xquf84+zLorgrTjvvWr5f6/9i2vUwZqI12EOpToH+0uzx3vWUY0mg==";
         };
+        _Kvwkd9Rg = {
+            "id" = "Kvwkd9Rg";
+            "file" = "spark-1.10.199-forge.jar";
+            "hash" = "sha512-QDdPV39KC+22PbitnGZWcnCLkrlyW3pKQCTrTRY/UYH6q+t+oeCfL35hwEmJVFpDxcBNjPKjm5N/MK7oWCcwaA==";
+        };
+        _9no1HuPN = {
+            "id" = "9no1HuPN";
+            "file" = "spark-1.10.199-fabric.jar";
+            "hash" = "sha512-+++Jghh6pNlPGgaoCDn0zm7gozK/4ZyqeMzEEx53X4sc6UNk6s7AHg9BBroQQ7vFh5o39159qJqdY+4WuHVyvA==";
+        };
+        _u4Ha0T7H = {
+            "id" = "u4Ha0T7H";
+            "file" = "spark-1.10.199-neoforge.jar";
+            "hash" = "sha512-BbHunTGwO/eOZ5DRpeNvPia129xdiBbW9tji0rnxjZaXHtAkzmAWKRkySICEzprsHwudCunzCifS1JZD+NplPA==";
+        };
+        _Sfi1IoBO = {
+            "id" = "Sfi1IoBO";
+            "file" = "spark-1.10.201-fabric.jar";
+            "hash" = "sha512-gFHUZpgWezOz1a4buUQe9PVGZU2JgHI2Zg7m9yl2cA31y9K0cg1AsifnOiz7E7MVhoVVY0TYA3+Aump3IIZHiQ==";
+        };
+        _33THs9xx = {
+            "id" = "33THs9xx";
+            "file" = "spark-1.10.201-neoforge.jar";
+            "hash" = "sha512-BhH3LpJKaUEhS9ghT5YTySLztGnYhpe+0ywhUPKGuTH5adwe2+d0+JfOvh48zcJ7PZ9TRZoGwWLUyXubr90SfQ==";
+        };
     in {
         "JdNt7oGW" = _JdNt7oGW;
         "liwd7pvc" = _liwd7pvc;
@@ -716,6 +741,11 @@ let
         "tzuxvWKB" = _tzuxvWKB;
         "e3hsPc1o" = _e3hsPc1o;
         "HwHxykP9" = _HwHxykP9;
+        "Kvwkd9Rg" = _Kvwkd9Rg;
+        "9no1HuPN" = _9no1HuPN;
+        "u4Ha0T7H" = _u4Ha0T7H;
+        "Sfi1IoBO" = _Sfi1IoBO;
+        "33THs9xx" = _33THs9xx;
         "forge-1.17.1" = _JdNt7oGW;
         "forge-1.18" = _sYlxF6IX;
         "forge-1.18.1" = _sYlxF6IX;
@@ -744,11 +774,11 @@ let
         "forge-1.21.9" = _LIkILmBl;
         "forge-1.21.10" = _LIkILmBl;
         "forge-1.21.11" = _jxvwLIHO;
-        "forge-26.1" = _tzuxvWKB;
-        "forge-26.1.1" = _tzuxvWKB;
-        "forge-26.1.2" = _tzuxvWKB;
-        "forge-26.2" = _tzuxvWKB;
-        "forge-26.3" = _tzuxvWKB;
+        "forge-26.1" = _Kvwkd9Rg;
+        "forge-26.1.1" = _Kvwkd9Rg;
+        "forge-26.1.2" = _Kvwkd9Rg;
+        "forge-26.2" = _Kvwkd9Rg;
+        "forge-26.3" = _Kvwkd9Rg;
         "fabric-1.17.1" = _liwd7pvc;
         "fabric-1.18" = _JjikdHMk;
         "fabric-1.18.1" = _JjikdHMk;
@@ -777,11 +807,12 @@ let
         "fabric-1.21.9" = _eqIoLvsF;
         "fabric-1.21.10" = _eqIoLvsF;
         "fabric-1.21.11" = _gonLOAU1;
-        "fabric-26.1" = _e3hsPc1o;
-        "fabric-26.1.1" = _e3hsPc1o;
-        "fabric-26.1.2" = _e3hsPc1o;
-        "fabric-26.2" = _e3hsPc1o;
-        "fabric-26.3" = _e3hsPc1o;
+        "fabric-26.1" = _9no1HuPN;
+        "fabric-26.1.1" = _9no1HuPN;
+        "fabric-26.1.2" = _9no1HuPN;
+        "fabric-26.2" = _9no1HuPN;
+        "fabric-26.3" = _9no1HuPN;
+        "fabric-26.4" = _Sfi1IoBO;
         "quilt-1.19" = _g60nhl1v;
         "quilt-1.19.1" = _g60nhl1v;
         "quilt-1.19.2" = _g60nhl1v;
@@ -801,11 +832,12 @@ let
         "neoforge-1.21.9" = _iZP6v24o;
         "neoforge-1.21.10" = _iZP6v24o;
         "neoforge-1.21.11" = _FZ8rM4gr;
-        "neoforge-26.1" = _HwHxykP9;
-        "neoforge-26.1.1" = _HwHxykP9;
-        "neoforge-26.1.2" = _HwHxykP9;
-        "neoforge-26.2" = _HwHxykP9;
-        "neoforge-26.3" = _HwHxykP9;
+        "neoforge-26.1" = _u4Ha0T7H;
+        "neoforge-26.1.1" = _u4Ha0T7H;
+        "neoforge-26.1.2" = _u4Ha0T7H;
+        "neoforge-26.2" = _u4Ha0T7H;
+        "neoforge-26.3" = _u4Ha0T7H;
+        "neoforge-26.4" = _33THs9xx;
         "pkg-1.6.2-forge" = _JdNt7oGW;
         "pkg-1.6.2-fabric" = _liwd7pvc;
         "pkg-1.6.3-fabric" = _D6L5yWtJ;
@@ -925,7 +957,12 @@ let
         "pkg-1.10.187-forge" = _tzuxvWKB;
         "pkg-1.10.187-fabric" = _e3hsPc1o;
         "pkg-1.10.187-neoforge" = _HwHxykP9;
-        "default" = _HwHxykP9;
+        "pkg-1.10.199-forge" = _Kvwkd9Rg;
+        "pkg-1.10.199-fabric" = _9no1HuPN;
+        "pkg-1.10.199-neoforge" = _u4Ha0T7H;
+        "pkg-1.10.201-fabric" = _Sfi1IoBO;
+        "pkg-1.10.201-neoforge" = _33THs9xx;
+        "default" = _33THs9xx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spark";

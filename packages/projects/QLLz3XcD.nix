@@ -96,6 +96,16 @@ let
             "file" = "material_beacons-fabric-26.3-1.2.0.jar";
             "hash" = "sha512-kl3CBiWkoFtjn1QzblmnQTrtdeHz+lBtk12CErz/U3H2T3S9tvi9I9WrjHK5sxQHIPRoKflY7M9O5mRMGEGWXw==";
         };
+        _MZcDx4T7 = {
+            "id" = "MZcDx4T7";
+            "file" = "material_beacons-neoforge-26.4-1.2.0.jar";
+            "hash" = "sha512-SuF3e60HfWx5xL/mRDsfgIutVfPZOVAi/Fd3E7lUWMWdvaFMF8UBU/W0T68yED44rbhr8oIXEcHjrUBsiTBoIQ==";
+        };
+        _sNElYdXv = {
+            "id" = "sNElYdXv";
+            "file" = "material_beacons-fabric-26.4-1.2.0.jar";
+            "hash" = "sha512-DSLhTpzrgUQOECPwdf7DxZlN2ZbTNo6mXkXZbmeOA9cBtQrwvfY0CHhKpOL3+tNz5C55Z+0VD7HpgI3oSdbxRg==";
+        };
     in {
         "J2MCLxkX" = _J2MCLxkX;
         "RnGKfRUb" = _RnGKfRUb;
@@ -116,6 +126,8 @@ let
         "2r9kb6aq" = _2r9kb6aq;
         "dbOxoKVn" = _dbOxoKVn;
         "Nz2XclW3" = _Nz2XclW3;
+        "MZcDx4T7" = _MZcDx4T7;
+        "sNElYdXv" = _sNElYdXv;
         "fabric-1.20.6" = _J2MCLxkX;
         "fabric-1.21" = _RnGKfRUb;
         "fabric-1.21.1" = _eYEGqZKO;
@@ -135,6 +147,7 @@ let
         "fabric-26.1.2" = _w962N59b;
         "fabric-26.2" = _OebL5jbe;
         "fabric-26.3" = _Nz2XclW3;
+        "fabric-26.4" = _sNElYdXv;
         "neoforge-1.21.5" = _5jEkTTtt;
         "neoforge-1.21.6" = _5jEkTTtt;
         "neoforge-1.21.7" = _5jEkTTtt;
@@ -147,6 +160,7 @@ let
         "neoforge-26.1.2" = _fvXM09dG;
         "neoforge-26.2" = _U0VRHUgs;
         "neoforge-26.3" = _dbOxoKVn;
+        "neoforge-26.4" = _MZcDx4T7;
         "pkg-1.0.0" = _J2MCLxkX;
         "pkg-1.0.1+1.21" = _RnGKfRUb;
         "pkg-1.0.1+1.21.1" = _YGahXQ5U;
@@ -161,7 +175,8 @@ let
         "pkg-1.1.0+26.2" = _U0VRHUgs;
         "pkg-1.1.0+26.3" = _2r9kb6aq;
         "pkg-1.2.0+26.3" = _Nz2XclW3;
-        "default" = _Nz2XclW3;
+        "pkg-1.2.0+26.4" = _sNElYdXv;
+        "default" = _sNElYdXv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "material-beacons";

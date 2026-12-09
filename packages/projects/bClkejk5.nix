@@ -96,6 +96,11 @@ let
             "file" = "dillonlib-1.2.5_fabric-mc26.3.jar";
             "hash" = "sha512-ml6NZD/2HoQmE7B/+gLudtdwF6fobRRlrhZGMOOsjpFb+PqSaUOCA4fqsYDe4JS80ZgnRD6YwtOvC3DSRoDPYA==";
         };
+        _Dt81hfow = {
+            "id" = "Dt81hfow";
+            "file" = "dillonlib-1.3_fabric-mc26.4.jar";
+            "hash" = "sha512-LRrAbDS5xXsB+QX0kos7txqUsqboPmTpHQ/Q4i2+LhUrp+uqokLcCE9LCHmuzDp+fkQzolimUaFyWrhA+NLPLg==";
+        };
     in {
         "3kBjZpl2" = _3kBjZpl2;
         "2jgQRxXd" = _2jgQRxXd;
@@ -116,11 +121,13 @@ let
         "BcEWZaWG" = _BcEWZaWG;
         "FFhe7s14" = _FFhe7s14;
         "YAqr6wyP" = _YAqr6wyP;
+        "Dt81hfow" = _Dt81hfow;
         "neoforge-26.2" = _QJrrLb9X;
         "neoforge-26.3" = _FFhe7s14;
         "fabric-26.2" = _ySK0GRvZ;
         "fabric-26.3-pre-2" = _GDKuyevJ;
         "fabric-26.3" = _YAqr6wyP;
+        "fabric-26.4" = _Dt81hfow;
         "pkg-mc26.2-1.0-neoforge" = _3kBjZpl2;
         "pkg-mc26.2-1.0-fabric" = _2jgQRxXd;
         "pkg-mc26.3-1.1-fabric" = _JimwrsEj;
@@ -139,7 +146,8 @@ let
         "pkg-mc26.3-1.2.4-fabric" = _BcEWZaWG;
         "pkg-mc26.3-1.2.5-neoforge" = _FFhe7s14;
         "pkg-mc26.3-1.2.5-fabric" = _YAqr6wyP;
-        "default" = _YAqr6wyP;
+        "pkg-mc26.4-1.3-fabric" = _Dt81hfow;
+        "default" = _Dt81hfow;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dillon-lib";

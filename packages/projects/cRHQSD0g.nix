@@ -86,6 +86,16 @@ let
             "file" = "trees-drop-logs-1.0.7.jar";
             "hash" = "sha512-9enBHRzowrl3TjCB5i0PVz+f/47UvmLGl7XcZuD9rztr2JP/66f+IKJg01Aq/wXyjcEb/x6G+yYLEwnqNrdthw==";
         };
+        _zfbebO6I = {
+            "id" = "zfbebO6I";
+            "file" = "Trees Drop Logs.zip";
+            "hash" = "sha512-AMN40ncR7+9G2v5LLpwG1s8Nn6TbKsdhLLoCYuTjl6ZDSYty9Yxh2bN2oNguZQMvUxorD7vSKynFdKRkyDJJWQ==";
+        };
+        _BZhaYJxl = {
+            "id" = "BZhaYJxl";
+            "file" = "trees-drop-logs-1.0.8.jar";
+            "hash" = "sha512-+Nay32XElrKgV5SuIGyV2PcoQsEvfpMDuC5QhcmOcLemLqq2bVmiajXSvI7Rzxob0ic+nxuf8ZfFcq4fa72ntA==";
+        };
     in {
         "7QEbVLb1" = _7QEbVLb1;
         "ulPrMKpv" = _ulPrMKpv;
@@ -104,6 +114,8 @@ let
         "gjCZdd0I" = _gjCZdd0I;
         "dSvC5UJ5" = _dSvC5UJ5;
         "UGLhuebz" = _UGLhuebz;
+        "zfbebO6I" = _zfbebO6I;
+        "BZhaYJxl" = _BZhaYJxl;
         "datapack-1.21.5" = _GFbQdgfK;
         "datapack-1.21.6" = _GFbQdgfK;
         "datapack-1.21.7" = _GFbQdgfK;
@@ -120,6 +132,7 @@ let
         "datapack-26.1" = _dSvC5UJ5;
         "datapack-26.1.1" = _dSvC5UJ5;
         "datapack-26.1.2" = _dSvC5UJ5;
+        "datapack-26.3" = _zfbebO6I;
         "fabric-1.21.5" = _HDGcxv7A;
         "fabric-1.21.6" = _HDGcxv7A;
         "fabric-1.21.7" = _HDGcxv7A;
@@ -136,6 +149,7 @@ let
         "fabric-26.1" = _UGLhuebz;
         "fabric-26.1.1" = _UGLhuebz;
         "fabric-26.1.2" = _UGLhuebz;
+        "fabric-26.3" = _BZhaYJxl;
         "forge-1.21.5" = _HDGcxv7A;
         "forge-1.21.6" = _HDGcxv7A;
         "forge-1.21.7" = _HDGcxv7A;
@@ -152,6 +166,7 @@ let
         "forge-26.1" = _UGLhuebz;
         "forge-26.1.1" = _UGLhuebz;
         "forge-26.1.2" = _UGLhuebz;
+        "forge-26.3" = _BZhaYJxl;
         "neoforge-1.21.5" = _HDGcxv7A;
         "neoforge-1.21.6" = _HDGcxv7A;
         "neoforge-1.21.7" = _HDGcxv7A;
@@ -168,6 +183,7 @@ let
         "neoforge-26.1" = _UGLhuebz;
         "neoforge-26.1.1" = _UGLhuebz;
         "neoforge-26.1.2" = _UGLhuebz;
+        "neoforge-26.3" = _BZhaYJxl;
         "quilt-1.21.5" = _HDGcxv7A;
         "quilt-1.21.6" = _HDGcxv7A;
         "quilt-1.21.7" = _HDGcxv7A;
@@ -184,6 +200,7 @@ let
         "quilt-26.1" = _UGLhuebz;
         "quilt-26.1.1" = _UGLhuebz;
         "quilt-26.1.2" = _UGLhuebz;
+        "quilt-26.3" = _BZhaYJxl;
         "pkg-1.0.0" = _7QEbVLb1;
         "pkg-1.0.1" = _ulPrMKpv;
         "pkg-1.0.1+mod" = _TYUhdeDt;
@@ -200,7 +217,9 @@ let
         "pkg-1.0.6+mod" = _gjCZdd0I;
         "pkg-1.0.7" = _dSvC5UJ5;
         "pkg-1.0.7+mod" = _UGLhuebz;
-        "default" = _UGLhuebz;
+        "pkg-1.0.8" = _zfbebO6I;
+        "pkg-1.0.8+mod" = _BZhaYJxl;
+        "default" = _BZhaYJxl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trees-drop-logs";

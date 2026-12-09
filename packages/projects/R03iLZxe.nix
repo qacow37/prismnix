@@ -316,6 +316,11 @@ let
             "file" = "survivalfly-1.3.8_fabric-mc26.3.jar";
             "hash" = "sha512-scPqJ4esg8MnpSYtKOE/uQFDjvctSm4xiLl2TYhqB5xYKFcvy8/DvJsMcm5cxhxdSsJKDshOe8fpLYoLGMJJzA==";
         };
+        _mJOx8dbp = {
+            "id" = "mJOx8dbp";
+            "file" = "survivalfly-1.4_fabric-mc26.4.jar";
+            "hash" = "sha512-ZQQWmpP7TaK+V6l8A/OK6v0dk/ZOIG2MaXzRcjqpSSHaRRp7Dtujm2ZobRHYEU3AJH80fyDml3rnG1Y2OQuyEQ==";
+        };
     in {
         "7cRtJYpM" = _7cRtJYpM;
         "QljDvzo3" = _QljDvzo3;
@@ -380,6 +385,7 @@ let
         "OMfLtIjl" = _OMfLtIjl;
         "oPgw2pZi" = _oPgw2pZi;
         "NePAIwfg" = _NePAIwfg;
+        "mJOx8dbp" = _mJOx8dbp;
         "fabric-1.21.5" = _tVhwgYtn;
         "fabric-1.21" = _MHtvyhZQ;
         "fabric-1.21.1" = _czoOe7R7;
@@ -399,6 +405,7 @@ let
         "fabric-26.1.2" = _vb6Lbs4h;
         "fabric-26.2" = _Jl7O1USl;
         "fabric-26.3" = _NePAIwfg;
+        "fabric-26.4" = _mJOx8dbp;
         "forge-1.20.1" = _g1d5fx0i;
         "forge-1.21.1" = _B4AA3a4W;
         "forge-1.21.3" = _olvCb2u6;
@@ -438,7 +445,8 @@ let
         "pkg-1.3.6" = _7bWPwcQF;
         "pkg-1.3.7" = _OMfLtIjl;
         "pkg-1.3.8" = _NePAIwfg;
-        "default" = _NePAIwfg;
+        "pkg-1.4" = _mJOx8dbp;
+        "default" = _mJOx8dbp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "survival-fly";

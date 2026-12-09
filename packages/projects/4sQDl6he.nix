@@ -516,6 +516,21 @@ let
             "file" = "colorize-26.3-fabric-1.14.1.jar";
             "hash" = "sha512-Hi17M0OCLASok+H4GDG12M/KvR6SpAS9A8qnULWbbCIpEjo18ID+6+q4oaGfAvedE6jxl1HFcuiqSnTWD4OxLw==";
         };
+        _3bda4B2q = {
+            "id" = "3bda4B2q";
+            "file" = "colorize-26.4-forge-1.14.2.jar";
+            "hash" = "sha512-Oz3pFQu74wxbZgTDZRXZyTkSqqs5G9o0/GiWt5Wws2Fh1s2QaF8K8T2auNiB6YCd+4xBFGV6vaBZBk/kBzR/pQ==";
+        };
+        _xGOgekqL = {
+            "id" = "xGOgekqL";
+            "file" = "colorize-26.4-neoforge-1.14.2.jar";
+            "hash" = "sha512-3X9vQ2Kl5izp2tQt00qQu9fcZmPGkzm/QrpUW8facg74hsZwb9CJFXQFaJbqKXAi0nqmak/xQ69Lf+4Ak+NwRg==";
+        };
+        _eCy6XSwH = {
+            "id" = "eCy6XSwH";
+            "file" = "colorize-26.4-fabric-1.14.2.jar";
+            "hash" = "sha512-Js+fuDCpr3VpQal2biHJKvoe7tyDbOQtdTvW/ftZwvwy/HIaQM9dmM65gIHWN9LaIWWy4Zzrm/PphSIxVrBuDg==";
+        };
     in {
         "bAKiDkyp" = _bAKiDkyp;
         "gyNjpejH" = _gyNjpejH;
@@ -620,6 +635,9 @@ let
         "cybEU1qe" = _cybEU1qe;
         "tog6TfbL" = _tog6TfbL;
         "N7s3g4RB" = _N7s3g4RB;
+        "3bda4B2q" = _3bda4B2q;
+        "xGOgekqL" = _xGOgekqL;
+        "eCy6XSwH" = _eCy6XSwH;
         "fabric-1.19" = _WplR2V6n;
         "fabric-1.19.1" = _WplR2V6n;
         "fabric-1.19.2" = _WplR2V6n;
@@ -707,6 +725,7 @@ let
         "fabric-26.1.2" = _Q0oAcDDZ;
         "fabric-26.2" = _uGr8xDeC;
         "fabric-26.3" = _N7s3g4RB;
+        "fabric-26.4" = _eCy6XSwH;
         "quilt-1.19" = _WplR2V6n;
         "quilt-1.19.1" = _WplR2V6n;
         "quilt-1.19.2" = _WplR2V6n;
@@ -783,6 +802,7 @@ let
         "forge-26.1.2" = _yeS80cIK;
         "forge-26.2" = _4IbziZZ7;
         "forge-26.3" = _cybEU1qe;
+        "forge-26.4" = _3bda4B2q;
         "neoforge-1.20.2" = _H6WB112q;
         "neoforge-1.20.3" = _H6WB112q;
         "neoforge-1.20.4" = _ZZh06jHe;
@@ -804,6 +824,7 @@ let
         "neoforge-26.1.2" = _rF1HGntq;
         "neoforge-26.2" = _zYQP0bJ2;
         "neoforge-26.3" = _tog6TfbL;
+        "neoforge-26.4" = _xGOgekqL;
         "pkg-1.19.2-1.1.0" = _gyNjpejH;
         "pkg-1.18.2-1.1.0" = _O9L8MRwh;
         "pkg-1.19.2-1.1.1" = _YWY5CYgn;
@@ -848,7 +869,8 @@ let
         "pkg-26.2-1.13.2" = _uGr8xDeC;
         "pkg-26.3-1.14.0" = _rZYIgs1V;
         "pkg-1.14.1" = _N7s3g4RB;
-        "default" = _N7s3g4RB;
+        "pkg-1.14.2" = _eCy6XSwH;
+        "default" = _eCy6XSwH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "colorize";

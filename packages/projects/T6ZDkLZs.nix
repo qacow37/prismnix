@@ -106,6 +106,36 @@ let
             "file" = "sleep-anytime-you-want-v1.1.1-paper.jar";
             "hash" = "sha512-w1YzAtB5cR0htl/xBCvfwKBSIULHYiqYL8Dg2+GgF7El2smyVeW+q43UVVBNkJfsrehhtQlM1ihBvNgKVtWaBg==";
         };
+        _thBtbbvS = {
+            "id" = "thBtbbvS";
+            "file" = "sleep-anytime-you-want-v1.1.2.zip";
+            "hash" = "sha512-jHOXl7VQJteI4QZNNeHp9qo/diJm8fn0OSimGxB7ffuch1+xX8kWZVIRdz2KG648oDIbRciAlOfz3bGaj2uKAg==";
+        };
+        _BqRrOQyn = {
+            "id" = "BqRrOQyn";
+            "file" = "sleep-anytime-you-want-v1.1.2.jar";
+            "hash" = "sha512-x60ifI/3GK5xdGGbG7hqYYHGjzC4vP032vqNElRkYOkn4DTzmuncymmHsfVJOLLvJS/UW5PdvLE6N1XyaCalMw==";
+        };
+        _Mdg4DlJx = {
+            "id" = "Mdg4DlJx";
+            "file" = "sleep-anytime-you-want-v1.1.2-paper.jar";
+            "hash" = "sha512-f9VLAILD2Vb4HN++9GIJg8O1owwOPuRhxHp2UnP5QU/EoTBJI+BX5WfFl0u5h118RcMM5vj4YyNQbQWqGbt15Q==";
+        };
+        _78exSbmm = {
+            "id" = "78exSbmm";
+            "file" = "straw-beds-explode-v1.0.1.zip";
+            "hash" = "sha512-cy+lzII5HSnNVx0P2tPN2Z3ljoUnGSfvB6CgNW39DOOeLdp4ukL8whOQHqqE3TE0BCFq0za6r3f/x5zKcZzNSA==";
+        };
+        _2O64e6PI = {
+            "id" = "2O64e6PI";
+            "file" = "sleep-anytime-you-want-v1.0.1.jar";
+            "hash" = "sha512-QiG8U66WUu6Yd/w/VraXdmykN36b9E6hvEhQpYVOXyVQo/TBMjA50If8DpMxwxKpFE9mivUCBqwNsghM58m00g==";
+        };
+        _z9mUfl1N = {
+            "id" = "z9mUfl1N";
+            "file" = "sleep-anytime-you-want-v1.0.1-paper.jar";
+            "hash" = "sha512-PWN5+gR4oe0DT64TPUq/Wi5O6WSPjQp1s+7HgSM7YmTihEs8Z+eLQCvWagHLyTdeUzjM1TNyvObI3/BihMJS9g==";
+        };
     in {
         "XvLU8W52" = _XvLU8W52;
         "Ils3VxfF" = _Ils3VxfF;
@@ -128,6 +158,12 @@ let
         "IiJeA4IR" = _IiJeA4IR;
         "UFH04thC" = _UFH04thC;
         "jrhEnr7J" = _jrhEnr7J;
+        "thBtbbvS" = _thBtbbvS;
+        "BqRrOQyn" = _BqRrOQyn;
+        "Mdg4DlJx" = _Mdg4DlJx;
+        "78exSbmm" = _78exSbmm;
+        "2O64e6PI" = _2O64e6PI;
+        "z9mUfl1N" = _z9mUfl1N;
         "datapack-1.21.11" = _bt6qoqAj;
         "datapack-26.1" = _bt6qoqAj;
         "datapack-1.21.6" = _bt6qoqAj;
@@ -138,7 +174,8 @@ let
         "datapack-26.1.1" = _bt6qoqAj;
         "datapack-26.1.2" = _bt6qoqAj;
         "datapack-26.2" = _bt6qoqAj;
-        "datapack-26.3" = _IiJeA4IR;
+        "datapack-26.3" = _78exSbmm;
+        "datapack-26.4" = _78exSbmm;
         "fabric-1.21.11" = _FeE8fATU;
         "fabric-26.1" = _FeE8fATU;
         "fabric-1.21.6" = _FeE8fATU;
@@ -149,7 +186,8 @@ let
         "fabric-26.1.1" = _FeE8fATU;
         "fabric-26.1.2" = _FeE8fATU;
         "fabric-26.2" = _FeE8fATU;
-        "fabric-26.3" = _UFH04thC;
+        "fabric-26.3" = _2O64e6PI;
+        "fabric-26.4" = _2O64e6PI;
         "forge-1.21.11" = _FeE8fATU;
         "forge-26.1" = _FeE8fATU;
         "forge-1.21.6" = _FeE8fATU;
@@ -160,7 +198,8 @@ let
         "forge-26.1.1" = _FeE8fATU;
         "forge-26.1.2" = _FeE8fATU;
         "forge-26.2" = _FeE8fATU;
-        "forge-26.3" = _UFH04thC;
+        "forge-26.3" = _2O64e6PI;
+        "forge-26.4" = _2O64e6PI;
         "neoforge-1.21.11" = _FeE8fATU;
         "neoforge-26.1" = _FeE8fATU;
         "neoforge-1.21.6" = _FeE8fATU;
@@ -171,7 +210,8 @@ let
         "neoforge-26.1.1" = _FeE8fATU;
         "neoforge-26.1.2" = _FeE8fATU;
         "neoforge-26.2" = _FeE8fATU;
-        "neoforge-26.3" = _UFH04thC;
+        "neoforge-26.3" = _2O64e6PI;
+        "neoforge-26.4" = _2O64e6PI;
         "quilt-1.21.11" = _FeE8fATU;
         "quilt-26.1" = _FeE8fATU;
         "quilt-1.21.6" = _FeE8fATU;
@@ -182,13 +222,16 @@ let
         "quilt-26.1.1" = _FeE8fATU;
         "quilt-26.1.2" = _FeE8fATU;
         "quilt-26.2" = _FeE8fATU;
-        "quilt-26.3" = _UFH04thC;
-        "paper-26.3" = _jrhEnr7J;
-        "purpur-26.3" = _jrhEnr7J;
+        "quilt-26.3" = _2O64e6PI;
+        "quilt-26.4" = _2O64e6PI;
+        "paper-26.3" = _z9mUfl1N;
+        "paper-26.4" = _z9mUfl1N;
+        "purpur-26.3" = _z9mUfl1N;
+        "purpur-26.4" = _z9mUfl1N;
         "pkg-v1.0.0" = _HSEnq2eS;
         "pkg-v1.0.0+mod" = _GJRTjyu8;
-        "pkg-v1.0.1" = _eUKeu2SE;
-        "pkg-v1.0.1+mod" = _QgIeneRq;
+        "pkg-v1.0.1" = _78exSbmm;
+        "pkg-v1.0.1+mod" = _2O64e6PI;
         "pkg-v1.0.1.1" = _QgHjCl5S;
         "pkg-v1.0.1.1+mod" = _1XpcpZ7u;
         "pkg-v1.0.2" = _QGwUFPp7;
@@ -202,7 +245,11 @@ let
         "pkg-v1.1.1" = _IiJeA4IR;
         "pkg-v1.1.1+mod" = _UFH04thC;
         "pkg-v1.1.1+plugin" = _jrhEnr7J;
-        "default" = _jrhEnr7J;
+        "pkg-v1.1.2" = _thBtbbvS;
+        "pkg-v1.1.2+mod" = _BqRrOQyn;
+        "pkg-v1.1.2+plugin" = _Mdg4DlJx;
+        "pkg-v1.0.1+plugin" = _z9mUfl1N;
+        "default" = _z9mUfl1N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sleep-anytime-you-want";

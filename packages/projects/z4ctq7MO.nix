@@ -21,17 +21,31 @@ let
             "file" = "cera-1.1.0.jar";
             "hash" = "sha512-g1FvTjrXqY7HX6O7FNHUwo2VYbQDxsk31R5Ya0SqPFnJp3wHTG7hudMQneX/mfnlja2L47jqxe7gJsHXw4AACg==";
         };
+        _p94WvXQP = {
+            "id" = "p94WvXQP";
+            "file" = "cera-1.1.1.jar";
+            "hash" = "sha512-70QZAhrodGH6h7BkX0MGGTbEeP4RXo7FZFWftDcKBLgVlvStqVLhiGuptG4cf0JJxLpI00zV7X2RHu6N7bYsLA==";
+        };
+        _TQFMDjSH = {
+            "id" = "TQFMDjSH";
+            "file" = "cera-1.1.2.jar";
+            "hash" = "sha512-n5GB5OLV82ady7Cw4ErH297+hAPP53WWJBtUkI3FBv0wx18ddZgde8tJF4JkVmoDJ5qYz/Q/EY5Ksm1m2wHbtg==";
+        };
     in {
         "CIU0Y1Xy" = _CIU0Y1Xy;
         "yAj5VKe1" = _yAj5VKe1;
         "aqSuvjyl" = _aqSuvjyl;
         "lrgHqAdX" = _lrgHqAdX;
-        "ornithe-1.8.9" = _lrgHqAdX;
+        "p94WvXQP" = _p94WvXQP;
+        "TQFMDjSH" = _TQFMDjSH;
+        "ornithe-1.8.9" = _TQFMDjSH;
         "pkg-1.0.0" = _CIU0Y1Xy;
         "pkg-1.0.1" = _yAj5VKe1;
         "pkg-1.0.2" = _aqSuvjyl;
         "pkg-1.1.0" = _lrgHqAdX;
-        "default" = _lrgHqAdX;
+        "pkg-1.1.1" = _p94WvXQP;
+        "pkg-1.1.2" = _TQFMDjSH;
+        "default" = _TQFMDjSH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cera";

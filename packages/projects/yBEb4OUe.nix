@@ -141,6 +141,11 @@ let
             "file" = "customspeed-2.0.2_3b-26.3-fabric.jar";
             "hash" = "sha512-rBAc35kUmOuw7zoi2oKVOgFtTQt+j56r9ajvp29Bq/rWGT+kNDf/O+FGfa6k28f5D7AaCOMTXjlAjodDQQHkLg==";
         };
+        _rlVd4fpj = {
+            "id" = "rlVd4fpj";
+            "file" = "customspeed-2.0.2_3b-26.4-fabric.jar";
+            "hash" = "sha512-rgLLXAQb3zlk3AxU92/iKGXx30FcNA7kbRQr9zfiX+A4zmhunTYuNWuNojmpptMHPVM+0Ge/hSQsnJ5oKzLDVg==";
+        };
     in {
         "ZT3o4f7r" = _ZT3o4f7r;
         "8jpazSTL" = _8jpazSTL;
@@ -170,6 +175,7 @@ let
         "1yXCXbZx" = _1yXCXbZx;
         "flbHMDTe" = _flbHMDTe;
         "ODZjFFsB" = _ODZjFFsB;
+        "rlVd4fpj" = _rlVd4fpj;
         "fabric-1.20.1" = _ZT3o4f7r;
         "fabric-1.19" = _8jpazSTL;
         "fabric-1.19.1" = _8jpazSTL;
@@ -192,6 +198,7 @@ let
         "fabric-26.1.2" = _1CU9rAB0;
         "fabric-26.2" = _56P5JWyR;
         "fabric-26.3" = _ODZjFFsB;
+        "fabric-26.4-rc-1" = _rlVd4fpj;
         "forge-1.19" = _Q7AiWvTZ;
         "forge-1.19.1" = _Q7AiWvTZ;
         "forge-1.19.2" = _Q7AiWvTZ;
@@ -227,7 +234,8 @@ let
         "pkg-2.0.2_3-26.1.2-neoforge" = _1yXCXbZx;
         "pkg-2.0.2_3-26.2-neoforge" = _flbHMDTe;
         "pkg-2.0.2_2-26.3" = _ODZjFFsB;
-        "default" = _ODZjFFsB;
+        "pkg-2.0.2_2-26.4" = _rlVd4fpj;
+        "default" = _rlVd4fpj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "customspeed";

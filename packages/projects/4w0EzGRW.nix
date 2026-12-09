@@ -311,6 +311,21 @@ let
             "file" = "Companion-mc26.1-Fabric-26.0.8.jar";
             "hash" = "sha512-rtNI9IGlmTQYTB0Qn7rkt58Xwxh20hBdF+2fbEAlKtql10Bl4+55UysgWM6WM0Dg1x0XLlos10KkuSIV9I7ofQ==";
         };
+        _l6OoIAjD = {
+            "id" = "l6OoIAjD";
+            "file" = "Companion-mc26.2-Fabric-26.2.0.jar";
+            "hash" = "sha512-1pU5heR7OHu3z2I+xao89badcN+iW2lHVJLipQ1RNb4TlEZmgQD+iyQRDB/ZmbgFU3LHoGVU+JUnZbmOBapw7g==";
+        };
+        _ROCxcP2i = {
+            "id" = "ROCxcP2i";
+            "file" = "Companion-mc26.3-Fabric-26.3.0.jar";
+            "hash" = "sha512-mIAiFIXiBZnSMib8DPxzIuGQOA9qtOKEIpuWNsjBFdTeozfwiJpPXmzvWfL+kLYOjBgB9WpYzBvjaJCwp7is5w==";
+        };
+        _EGVMIwoS = {
+            "id" = "EGVMIwoS";
+            "file" = "Companion-mc26.4-Fabric-26.4.0.jar";
+            "hash" = "sha512-57xVCZ1BEW50GrwP8F23YBlSDeIc6zjhXsJIPEuAOCuj6fgJFBJb++oZHtwmLyRRyNc2EFK5n2xsH7LpTnmCig==";
+        };
     in {
         "ow4aP87c" = _ow4aP87c;
         "nVb4BhsV" = _nVb4BhsV;
@@ -374,6 +389,9 @@ let
         "YkpTDIPs" = _YkpTDIPs;
         "HRHcLdoO" = _HRHcLdoO;
         "ndNpIOd0" = _ndNpIOd0;
+        "l6OoIAjD" = _l6OoIAjD;
+        "ROCxcP2i" = _ROCxcP2i;
+        "EGVMIwoS" = _EGVMIwoS;
         "forge-1.18.2" = _ow4aP87c;
         "forge-1.19.2" = _7NBgz9Ej;
         "forge-1.19.3" = _IsnCKO0T;
@@ -388,12 +406,18 @@ let
         "fabric-26.1" = _ndNpIOd0;
         "fabric-26.1.1" = _ndNpIOd0;
         "fabric-26.1.2" = _ndNpIOd0;
+        "fabric-26.2" = _l6OoIAjD;
+        "fabric-26.3" = _ROCxcP2i;
+        "fabric-26.4" = _EGVMIwoS;
         "quilt-1.20" = _gqjOYbM8;
         "quilt-1.20.1" = _h9OKCOHX;
         "quilt-1.21.1" = _YkpTDIPs;
         "quilt-26.1" = _ndNpIOd0;
         "quilt-26.1.1" = _ndNpIOd0;
         "quilt-26.1.2" = _ndNpIOd0;
+        "quilt-26.2" = _l6OoIAjD;
+        "quilt-26.3" = _ROCxcP2i;
+        "quilt-26.4" = _EGVMIwoS;
         "neoforge-1.20.1" = _O9wod42p;
         "neoforge-1.21.1" = _h972449i;
         "neoforge-26.1.2" = _HRHcLdoO;
@@ -457,7 +481,10 @@ let
         "pkg-6.3.1+fabric" = _YkpTDIPs;
         "pkg-26.0.8+neoforge" = _HRHcLdoO;
         "pkg-26.0.8+fabric" = _ndNpIOd0;
-        "default" = _ndNpIOd0;
+        "pkg-26.2.0+fabric" = _l6OoIAjD;
+        "pkg-26.3.0+fabric" = _ROCxcP2i;
+        "pkg-26.4.0+fabric" = _EGVMIwoS;
+        "default" = _EGVMIwoS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "companion";

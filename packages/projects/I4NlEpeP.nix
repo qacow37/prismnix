@@ -271,6 +271,11 @@ let
             "file" = "hearts_pink-1.1.0-mc26.3.zip";
             "hash" = "sha512-odtEeDYXAR8zp6jSYZKGkwGty1KaGET2eMb6FsG8hi4lRpoPuj1VoZOmUf8ZBubkwrf9rE2fAEnV66M4ZDcHEw==";
         };
+        _nOR5zRFb = {
+            "id" = "nOR5zRFb";
+            "file" = "hearts_pink-1.1.0-mc26.4.zip";
+            "hash" = "sha512-VpOlnQa+hL9J1/KUi6uTQtzPpK44ftgLhuxL9WFzv1hYJQX2nAV04SE1sSzjrIh5kkQ76LVRaoEczLqKF5QxWg==";
+        };
     in {
         "jDof5Jvb" = _jDof5Jvb;
         "AFF1HjsL" = _AFF1HjsL;
@@ -326,6 +331,7 @@ let
         "1rOu24qJ" = _1rOu24qJ;
         "Wpn5tLWS" = _Wpn5tLWS;
         "uRhiXjSX" = _uRhiXjSX;
+        "nOR5zRFb" = _nOR5zRFb;
         "minecraft-1.20.2" = _js3LsVLd;
         "minecraft-1.20.3" = _vbJCHFmt;
         "minecraft-1.20.4" = _5sewNkD8;
@@ -348,10 +354,11 @@ let
         "minecraft-26.1.1" = _1rOu24qJ;
         "minecraft-26.1.2" = _Wpn5tLWS;
         "minecraft-26.3" = _uRhiXjSX;
+        "minecraft-26.4" = _nOR5zRFb;
         "pkg-1.0.0" = _Z7y2VXol;
         "pkg-1.0.1" = _93pT7F0Q;
-        "pkg-1.1.0" = _uRhiXjSX;
-        "default" = _uRhiXjSX;
+        "pkg-1.1.0" = _nOR5zRFb;
+        "default" = _nOR5zRFb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-collective-pink-hearts";

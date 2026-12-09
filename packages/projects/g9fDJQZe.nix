@@ -876,6 +876,21 @@ let
             "file" = "undergroundworlds-neoforge-3.2.2-26.2.jar";
             "hash" = "sha512-TyHZQFOW2tZ7OI7P6SKORGmZh2Pr1h/f7sT4kg+MNuH1Opq/9wXDUEb/xWS2iTkDjkL1Fwmv1gag53pvALOGcA==";
         };
+        _S9QsftWN = {
+            "id" = "S9QsftWN";
+            "file" = "undergroundworlds-forge-3.2.2-26.3.jar";
+            "hash" = "sha512-q6Fj6uk5P4/xH341xo45DpW6CsLrE8LbfP0olBh3Z5ggzWyLWP8dGsFN2SfIpNNsBskKeJs/Bz5hyvkvt8Ienw==";
+        };
+        _BwhsioUg = {
+            "id" = "BwhsioUg";
+            "file" = "undergroundworlds-fabric-3.2.2-26.3.jar";
+            "hash" = "sha512-xTf7ZxnH8m2WDiQDNAtBYkGrZhD+qioJw6gqDRULY3V1rwaHZ6MGjhUlsBuY5nz9+ge9KjTvCjtDQUzTnWqg1Q==";
+        };
+        _qwgUZOv5 = {
+            "id" = "qwgUZOv5";
+            "file" = "undergroundworlds-neoforge-3.2.2-26.3.jar";
+            "hash" = "sha512-kmwAzJTaDokgprLz4/3uWklC0jmgGlc5npbz6trW7AwxGCWU4jK0muMGwyk631aEtiX4lUfkanHF5F8N5LRjuw==";
+        };
     in {
         "EaKaphuT" = _EaKaphuT;
         "lK6tflyT" = _lK6tflyT;
@@ -1052,6 +1067,9 @@ let
         "ymzBSH8K" = _ymzBSH8K;
         "sOE0y0VV" = _sOE0y0VV;
         "CDZLxMGe" = _CDZLxMGe;
+        "S9QsftWN" = _S9QsftWN;
+        "BwhsioUg" = _BwhsioUg;
+        "qwgUZOv5" = _qwgUZOv5;
         "forge-1.19.4" = _ORwPgWEf;
         "forge-1.20.1" = _bW7hDwdR;
         "forge-1.20.2" = _nHqfSwdU;
@@ -1065,6 +1083,7 @@ let
         "forge-26.1.1" = _iajL8dJD;
         "forge-26.1.2" = _iajL8dJD;
         "forge-26.2" = _ymzBSH8K;
+        "forge-26.3" = _S9QsftWN;
         "fabric-1.19.4" = _Fo2bbvGX;
         "fabric-1.20.2" = _fxOjRWEJ;
         "fabric-1.20.1" = _82LQmJpo;
@@ -1078,6 +1097,7 @@ let
         "fabric-26.1.1" = _RKrtBsnS;
         "fabric-26.1.2" = _RKrtBsnS;
         "fabric-26.2" = _sOE0y0VV;
+        "fabric-26.3" = _BwhsioUg;
         "neoforge-1.21.1" = _4m9Rcb7g;
         "neoforge-1.21.4" = _teAKxdt9;
         "neoforge-1.21.8" = _OwS8ll2V;
@@ -1086,6 +1106,7 @@ let
         "neoforge-26.1.1" = _mxGX5V7N;
         "neoforge-26.1.2" = _mxGX5V7N;
         "neoforge-26.2" = _CDZLxMGe;
+        "neoforge-26.3" = _qwgUZOv5;
         "pkg-1.0.1" = _EaKaphuT;
         "pkg-2.0.1" = _lK6tflyT;
         "pkg-1.0" = _lKq1XRSe;
@@ -1162,7 +1183,8 @@ let
         "pkg-3.0.3-1.21.10" = _XAX6yGN8;
         "pkg-3.2.2-26.1" = _mxGX5V7N;
         "pkg-3.2.2-26.2" = _CDZLxMGe;
-        "default" = _CDZLxMGe;
+        "pkg-3.2.2-26.3" = _qwgUZOv5;
+        "default" = _qwgUZOv5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "underground-worlds";

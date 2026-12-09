@@ -101,6 +101,11 @@ let
             "file" = "MisakiGothic2forMC_26_3.zip";
             "hash" = "sha512-7NVosBr3YgwckBU424KwlKRAcUDsWSX4Lp6Q5SWI1HIx3UBv07lp8l1wB1sDVJP+6jC72DL0JqNdSqWh9tEgkA==";
         };
+        _6X7IQq1J = {
+            "id" = "6X7IQq1J";
+            "file" = "MisakiGothic2forMC_26_4.zip";
+            "hash" = "sha512-GxG8jzQKZ57yAAsBag/9g2V/DZJYSMCNyYrXLHKcSnZ2soAvQHviyQGsJVmNHSJ52zZOGHrSGpGz1oVlCSBzkg==";
+        };
     in {
         "3qB7FN86" = _3qB7FN86;
         "LQUkdPFM" = _LQUkdPFM;
@@ -122,6 +127,7 @@ let
         "eXh0ubAO" = _eXh0ubAO;
         "j1gCXT9U" = _j1gCXT9U;
         "ce2snAzP" = _ce2snAzP;
+        "6X7IQq1J" = _6X7IQq1J;
         "minecraft-1.16" = _3qB7FN86;
         "minecraft-1.16.1" = _3qB7FN86;
         "minecraft-1.16.2" = _3qB7FN86;
@@ -160,6 +166,7 @@ let
         "minecraft-26.2" = _j1gCXT9U;
         "minecraft-26.3-rc-3" = _ce2snAzP;
         "minecraft-26.3" = _ce2snAzP;
+        "minecraft-26.4" = _6X7IQq1J;
         "pkg-1.16" = _3qB7FN86;
         "pkg-1.17" = _LQUkdPFM;
         "pkg-1.18" = _NOZ9XUGG;
@@ -180,7 +187,8 @@ let
         "pkg-26.1" = _eXh0ubAO;
         "pkg-26.2" = _j1gCXT9U;
         "pkg-26.3" = _ce2snAzP;
-        "default" = _ce2snAzP;
+        "pkg-26.4" = _6X7IQq1J;
+        "default" = _6X7IQq1J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "misakigothic2formc";

@@ -31,6 +31,11 @@ let
             "file" = "packwizml-3.1.0+1.21.4.jar";
             "hash" = "sha512-bDq65Ia4wx4PqKZZRSlKT1HMiHMIaCjqIYHJ0RCB7Q/tqjDuaHYUmUoUz8tqih6BaKlFqTOvHMiBUfDJAv8rAg==";
         };
+        _QZG6OGHY = {
+            "id" = "QZG6OGHY";
+            "file" = "packwizml-3.1.0+26.1.jar";
+            "hash" = "sha512-yRsat+MAPLXtr4lXcAMwJOy9MfxnR+eF7UaeJd7MxEzgo7xbr1Ju1gnH5jliegK3SLnlS4S8iDYf2PaUoMJkSg==";
+        };
     in {
         "aomu0F84" = _aomu0F84;
         "mOdMZkmt" = _mOdMZkmt;
@@ -38,6 +43,7 @@ let
         "GnVhorRV" = _GnVhorRV;
         "hF8FvSIb" = _hF8FvSIb;
         "ziurCuG6" = _ziurCuG6;
+        "QZG6OGHY" = _QZG6OGHY;
         "fabric-1.19" = _hF8FvSIb;
         "fabric-1.19.1" = _hF8FvSIb;
         "fabric-1.19.2" = _hF8FvSIb;
@@ -59,6 +65,11 @@ let
         "fabric-1.21.8" = _ziurCuG6;
         "fabric-1.21.9" = _ziurCuG6;
         "fabric-1.21.10" = _ziurCuG6;
+        "fabric-26.3" = _QZG6OGHY;
+        "fabric-26.2" = _QZG6OGHY;
+        "fabric-26.1.2" = _QZG6OGHY;
+        "fabric-26.1.1" = _QZG6OGHY;
+        "fabric-26.1" = _QZG6OGHY;
         "quilt-1.19" = _hF8FvSIb;
         "quilt-1.19.1" = _hF8FvSIb;
         "quilt-1.19.2" = _hF8FvSIb;
@@ -80,13 +91,24 @@ let
         "quilt-1.21.8" = _ziurCuG6;
         "quilt-1.21.9" = _ziurCuG6;
         "quilt-1.21.10" = _ziurCuG6;
+        "quilt-26.3" = _QZG6OGHY;
+        "quilt-26.2" = _QZG6OGHY;
+        "quilt-26.1.2" = _QZG6OGHY;
+        "quilt-26.1.1" = _QZG6OGHY;
+        "quilt-26.1" = _QZG6OGHY;
+        "neoforge-26.3" = _QZG6OGHY;
+        "neoforge-26.2" = _QZG6OGHY;
+        "neoforge-26.1.2" = _QZG6OGHY;
+        "neoforge-26.1.1" = _QZG6OGHY;
+        "neoforge-26.1" = _QZG6OGHY;
         "pkg-2.1.1" = _aomu0F84;
         "pkg-2.2.0" = _mOdMZkmt;
         "pkg-3.0.0+1.19" = _qzzsWk1r;
         "pkg-3.0.0+1.21.4" = _GnVhorRV;
         "pkg-3.1.0+1.19" = _hF8FvSIb;
         "pkg-3.1.0+1.21.4" = _ziurCuG6;
-        "default" = _ziurCuG6;
+        "pkg-3.1.0+26.1" = _QZG6OGHY;
+        "default" = _QZG6OGHY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packwiz-modpack-loader";

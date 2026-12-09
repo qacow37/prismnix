@@ -31,6 +31,16 @@ let
             "file" = "galosphere_trimming-1.21.1-1.0-fabric.jar";
             "hash" = "sha512-bdcDrML9cwdZ6ej2989pgdfUj74Q6iRYeGFyQ0jPX+ohoZbsQZQfML6jX9wocVRcsGS7p1tqDpmfNxiiyyOyJQ==";
         };
+        _fuOxZXDZ = {
+            "id" = "fuOxZXDZ";
+            "file" = "galosphere_trimming-1.20.1-1.1.jar";
+            "hash" = "sha512-66Z/GgVU1Rf9yuQwcQ9qdraIqVxnJimWA/yC+gJ34hdHfd93DUNV5hoTOaP5BVKqGzi5OJ5piqU6v6vY6O3qJA==";
+        };
+        _evJIhCZq = {
+            "id" = "evJIhCZq";
+            "file" = "galosphere_trimming-1.20.1-1.1-fabric.jar";
+            "hash" = "sha512-rsXCJjUKKNdrXHtbPzzavsPmbtECiVvpGrQ2dVO5zLbX5E1oXhdDGeqwjzDHxsNtwjY6xWd3G/FThkqfo2YNbA==";
+        };
     in {
         "RfzJc7t3" = _RfzJc7t3;
         "Xb1wSvrn" = _Xb1wSvrn;
@@ -38,14 +48,16 @@ let
         "zUa9lplR" = _zUa9lplR;
         "LSQERL7M" = _LSQERL7M;
         "XEgWr3wq" = _XEgWr3wq;
-        "forge-1.20.1" = _RfzJc7t3;
+        "fuOxZXDZ" = _fuOxZXDZ;
+        "evJIhCZq" = _evJIhCZq;
+        "forge-1.20.1" = _fuOxZXDZ;
         "forge-1.21" = _zUa9lplR;
-        "neoforge-1.20.1" = _RfzJc7t3;
+        "neoforge-1.20.1" = _fuOxZXDZ;
         "neoforge-1.21.1" = _LSQERL7M;
-        "fabric-1.20.1" = _Xb1wSvrn;
+        "fabric-1.20.1" = _evJIhCZq;
         "fabric-1.21" = _vgYSZiGS;
         "fabric-1.21.1" = _XEgWr3wq;
-        "quilt-1.20.1" = _Xb1wSvrn;
+        "quilt-1.20.1" = _evJIhCZq;
         "quilt-1.21" = _vgYSZiGS;
         "quilt-1.21.1" = _XEgWr3wq;
         "pkg-1.20.1-1.0.0-neoforge" = _RfzJc7t3;
@@ -54,7 +66,9 @@ let
         "pkg-1.21-1.0.0-forge" = _zUa9lplR;
         "pkg-1.21.1-1.0-neoforge" = _LSQERL7M;
         "pkg-1.21.1-1.0-fabric" = _XEgWr3wq;
-        "default" = _XEgWr3wq;
+        "pkg-1.20.1-1.1" = _fuOxZXDZ;
+        "pkg-1.20.1-1.1-fabric" = _evJIhCZq;
+        "default" = _evJIhCZq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "galosphere-trimming";

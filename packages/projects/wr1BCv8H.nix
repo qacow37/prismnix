@@ -191,6 +191,16 @@ let
             "file" = "endercon-4.1.jar";
             "hash" = "sha512-WIZX9ee41mzfNyENGPwrgyLWL46P0/brGMC4N6Vy20C/GLijhS7iqWiX+sKCdRAbjdKaj6MjATz3bY0QfJ8t9w==";
         };
+        _9hsYIkPV = {
+            "id" = "9hsYIkPV";
+            "file" = "Endercon-4.2.zip";
+            "hash" = "sha512-0JHsFXOEXpiV/f3VhjpLCMc+qCidaIN+9CnE6JiDJKmXFbMlUUlxi4Qj01fDVFtK/VyJyIHQnsMM2j+x3UUdOg==";
+        };
+        _kIsleSSI = {
+            "id" = "kIsleSSI";
+            "file" = "endercon-4.2.jar";
+            "hash" = "sha512-gIuBLQww8M/Tz8ETm+LGT6N6nWPvPDqySWU+edo7M0oBfP0SpdswBb2X/LOz+sPtFB3vQGpna8bDdK/iEsrkTg==";
+        };
     in {
         "KPR9oZZ2" = _KPR9oZZ2;
         "uUZ2FO2T" = _uUZ2FO2T;
@@ -230,6 +240,8 @@ let
         "hgpgghuF" = _hgpgghuF;
         "6MuU6zT8" = _6MuU6zT8;
         "Fj5WqyGY" = _Fj5WqyGY;
+        "9hsYIkPV" = _9hsYIkPV;
+        "kIsleSSI" = _kIsleSSI;
         "datapack-1.20.5" = _hEpN7RPW;
         "datapack-1.20.6" = _hEpN7RPW;
         "datapack-1.21" = _hEpN7RPW;
@@ -293,7 +305,8 @@ let
         "datapack-26.2-rc-1" = _nSSMvMTk;
         "datapack-26.2-rc-2" = _nSSMvMTk;
         "datapack-26.2" = _hEpN7RPW;
-        "datapack-26.3" = _6MuU6zT8;
+        "datapack-26.3" = _9hsYIkPV;
+        "datapack-26.4" = _9hsYIkPV;
         "fabric-1.20.5" = _hgpgghuF;
         "fabric-1.20.6" = _hgpgghuF;
         "fabric-1.21" = _hgpgghuF;
@@ -357,7 +370,8 @@ let
         "fabric-26.2-rc-1" = _Q2erY53r;
         "fabric-26.2-rc-2" = _Q2erY53r;
         "fabric-26.2" = _hgpgghuF;
-        "fabric-26.3" = _Fj5WqyGY;
+        "fabric-26.3" = _kIsleSSI;
+        "fabric-26.4" = _kIsleSSI;
         "quilt-1.20.5" = _hgpgghuF;
         "quilt-1.20.6" = _hgpgghuF;
         "quilt-1.21" = _hgpgghuF;
@@ -421,7 +435,8 @@ let
         "quilt-26.2-rc-1" = _Q2erY53r;
         "quilt-26.2-rc-2" = _Q2erY53r;
         "quilt-26.2" = _hgpgghuF;
-        "quilt-26.3" = _Fj5WqyGY;
+        "quilt-26.3" = _kIsleSSI;
+        "quilt-26.4" = _kIsleSSI;
         "forge-1.20.5" = _hgpgghuF;
         "forge-1.20.6" = _hgpgghuF;
         "forge-1.21" = _hgpgghuF;
@@ -485,7 +500,8 @@ let
         "forge-26.2-rc-1" = _Q2erY53r;
         "forge-26.2-rc-2" = _Q2erY53r;
         "forge-26.2" = _hgpgghuF;
-        "forge-26.3" = _Fj5WqyGY;
+        "forge-26.3" = _kIsleSSI;
+        "forge-26.4" = _kIsleSSI;
         "neoforge-1.20.5" = _hgpgghuF;
         "neoforge-1.20.6" = _hgpgghuF;
         "neoforge-1.21" = _hgpgghuF;
@@ -549,7 +565,8 @@ let
         "neoforge-26.2-rc-1" = _Q2erY53r;
         "neoforge-26.2-rc-2" = _Q2erY53r;
         "neoforge-26.2" = _hgpgghuF;
-        "neoforge-26.3" = _Fj5WqyGY;
+        "neoforge-26.3" = _kIsleSSI;
+        "neoforge-26.4" = _kIsleSSI;
         "pkg-1.0" = _JzvpslXg;
         "pkg-1.0+mod" = _ExywbQzP;
         "pkg-1.0.1" = _dhrd7q3P;
@@ -579,7 +596,9 @@ let
         "pkg-3.3+mod" = _hgpgghuF;
         "pkg-4.1" = _6MuU6zT8;
         "pkg-4.1+mod" = _Fj5WqyGY;
-        "default" = _Fj5WqyGY;
+        "pkg-4.2" = _9hsYIkPV;
+        "pkg-4.2+mod" = _kIsleSSI;
+        "default" = _kIsleSSI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "endercon";

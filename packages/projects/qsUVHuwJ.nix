@@ -41,6 +41,16 @@ let
             "file" = "axe-trims-26.3.jar";
             "hash" = "sha512-i1hptO6jZK+pdjOjl/tHFENtbfGgPbrGC7sMBGOdRaYAX6rl7h72x4i7byBaQI415TCKrQWddwAeS47cqKomng==";
         };
+        _CBfeV1vu = {
+            "id" = "CBfeV1vu";
+            "file" = "ks_axe_trims_26.4.zip";
+            "hash" = "sha512-aFmvubsMbO8ryZPDpl4VqlbFg3OkZq5Wu/No3H/73vzMcsZ501PKQSgqOJGhOxfQRC7om4oK1hKu+9buoP5seA==";
+        };
+        _4SmZ0PLU = {
+            "id" = "4SmZ0PLU";
+            "file" = "axe-trims-26.4.jar";
+            "hash" = "sha512-xIqtGPT5n00a2ctLMtBk+r1EyZy7NsXkWDgyEN3CikBdIZ6xGhuIY2sgwe5tjTFArojWVBy1WSOPm+aG0UcOqA==";
+        };
     in {
         "pFOATDGJ" = _pFOATDGJ;
         "P7R077iX" = _P7R077iX;
@@ -50,31 +60,38 @@ let
         "LmTR6DF0" = _LmTR6DF0;
         "m28NSJJK" = _m28NSJJK;
         "gTdboLjE" = _gTdboLjE;
+        "CBfeV1vu" = _CBfeV1vu;
+        "4SmZ0PLU" = _4SmZ0PLU;
         "datapack-26.1" = _B8zlGZ8f;
         "datapack-26.1.1" = _B8zlGZ8f;
         "datapack-26.1.2" = _B8zlGZ8f;
         "datapack-26.2" = _I81h77Hy;
         "datapack-26.3" = _m28NSJJK;
+        "datapack-26.4" = _CBfeV1vu;
         "fabric-26.1" = _zvM6XH9W;
         "fabric-26.1.1" = _zvM6XH9W;
         "fabric-26.1.2" = _zvM6XH9W;
         "fabric-26.2" = _LmTR6DF0;
         "fabric-26.3" = _gTdboLjE;
+        "fabric-26.4" = _4SmZ0PLU;
         "forge-26.1" = _zvM6XH9W;
         "forge-26.1.1" = _zvM6XH9W;
         "forge-26.1.2" = _zvM6XH9W;
         "forge-26.2" = _LmTR6DF0;
         "forge-26.3" = _gTdboLjE;
+        "forge-26.4" = _4SmZ0PLU;
         "neoforge-26.1" = _zvM6XH9W;
         "neoforge-26.1.1" = _zvM6XH9W;
         "neoforge-26.1.2" = _zvM6XH9W;
         "neoforge-26.2" = _LmTR6DF0;
         "neoforge-26.3" = _gTdboLjE;
+        "neoforge-26.4" = _4SmZ0PLU;
         "quilt-26.1" = _zvM6XH9W;
         "quilt-26.1.1" = _zvM6XH9W;
         "quilt-26.1.2" = _zvM6XH9W;
         "quilt-26.2" = _LmTR6DF0;
         "quilt-26.3" = _gTdboLjE;
+        "quilt-26.4" = _4SmZ0PLU;
         "pkg-26.1" = _pFOATDGJ;
         "pkg-26.1+mod" = _P7R077iX;
         "pkg-26.1.x-1" = _B8zlGZ8f;
@@ -83,7 +100,9 @@ let
         "pkg-26.2+mod" = _LmTR6DF0;
         "pkg-26.3" = _m28NSJJK;
         "pkg-26.3+mod" = _gTdboLjE;
-        "default" = _gTdboLjE;
+        "pkg-26.4" = _CBfeV1vu;
+        "pkg-26.4+mod" = _4SmZ0PLU;
+        "default" = _4SmZ0PLU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "axe-trims";

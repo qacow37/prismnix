@@ -1146,6 +1146,41 @@ let
             "file" = "pets-mod-0.7.9-b1.0-ornithe.jar";
             "hash" = "sha512-3JaCv/jqtrHTJaKKvdWhp+o5tEDOpsAUZYCqdV1Vhz4VP8lC0B3JxxckUDqfV70tVh0yDr5FdJVGK9nZ/Y7sIQ==";
         };
+        _wuxNmN4L = {
+            "id" = "wuxNmN4L";
+            "file" = "pets-mod-0.8.8-26.2-fabric.jar";
+            "hash" = "sha512-PHZHEw9U7XBazlUI1mpLyrBEPlkoAoEC0S03pzbHveWJtycDeWr6i4Xu7+2WIhX0ZzEiMYcCdiDhX6ELQESGeg==";
+        };
+        _9Rd8xb6J = {
+            "id" = "9Rd8xb6J";
+            "file" = "pets-mod-0.8.8-26.2-neo.jar";
+            "hash" = "sha512-TYRE2HNJOPhRYIcwUNVwv+D/yiC6qT2O2uZwpa54LD9onz58m3BPGFv+iG/FDPOTtH03F01od5XSXB/Q7iLRtA==";
+        };
+        _TwXdnEM4 = {
+            "id" = "TwXdnEM4";
+            "file" = "pets-mod-0.8.8-26.2-java-agent.jar";
+            "hash" = "sha512-UsLr42n/aJK53hmVLCQvo+HgdIdP6qWE3xcc83dkWyes78GM+hj04NNhXb05+aizqFt6WCaOJwXPobtR/9HNqA==";
+        };
+        _wTN1zRoC = {
+            "id" = "wTN1zRoC";
+            "file" = "pets-mod-0.8.8-26.3-fabric.jar";
+            "hash" = "sha512-ggO8dt8FCd/o3ZS4BaVimBQZLzGsABuCsGYv93CVFtdeHjJUJYU6UmJyM2jY3PE0QcgSOQP9GercPlWwwqN9iA==";
+        };
+        _h984ny2Q = {
+            "id" = "h984ny2Q";
+            "file" = "pets-mod-0.8.8-26.3-neo.jar";
+            "hash" = "sha512-t0+9dK85HA78TPdWzqCcD9yB4YEC/DD35TAzTTgV+tJ9ows558gdfitwzSUFjAPVtN4b088Ic5qIJHBUsslmpA==";
+        };
+        _LMVhFkpw = {
+            "id" = "LMVhFkpw";
+            "file" = "pets-mod-0.8.8-26.3-java-agent.jar";
+            "hash" = "sha512-UsSmJHFlLXEbt2diglC3RVtHSgep+/g+eCgub/YVUAbstbNZQ7WJNySUIylv4CTsBWAAY7fCOq+VW3NJSqDXOQ==";
+        };
+        _QZc5IiUU = {
+            "id" = "QZc5IiUU";
+            "file" = "pets-mod-0.8.8-26.4-fabric.jar";
+            "hash" = "sha512-BwKgcbbJEOIx2i0E/mMdjgjWagnnQRxosDiuE1w9rY4fFVFZaUaIY5j+6x26lxdfujC/b3tjPRGQNNVKMOTGzA==";
+        };
     in {
         "QXwNiseV" = _QXwNiseV;
         "fNYBq9w9" = _fNYBq9w9;
@@ -1376,13 +1411,20 @@ let
         "KwKN9ZFe" = _KwKN9ZFe;
         "lvdYiVph" = _lvdYiVph;
         "tnNIGwUF" = _tnNIGwUF;
+        "wuxNmN4L" = _wuxNmN4L;
+        "9Rd8xb6J" = _9Rd8xb6J;
+        "TwXdnEM4" = _TwXdnEM4;
+        "wTN1zRoC" = _wTN1zRoC;
+        "h984ny2Q" = _h984ny2Q;
+        "LMVhFkpw" = _LMVhFkpw;
+        "QZc5IiUU" = _QZc5IiUU;
         "fabric-1.21.11" = _CPwFdYy0;
         "fabric-26.1" = _O9ZcoNMs;
         "fabric-26.1.1" = _O9ZcoNMs;
         "fabric-26.1.2" = _O9ZcoNMs;
         "fabric-1.21.9" = _YEUF5Bl3;
         "fabric-1.21.10" = _YEUF5Bl3;
-        "fabric-26.2" = _gpGLSbuL;
+        "fabric-26.2" = _wuxNmN4L;
         "fabric-1.21.6" = _6H7qfVsg;
         "fabric-1.21.7" = _6H7qfVsg;
         "fabric-1.21.8" = _6H7qfVsg;
@@ -1423,7 +1465,7 @@ let
         "fabric-1.14.2" = _puWHcJXE;
         "fabric-1.14.3" = _puWHcJXE;
         "fabric-1.14.4" = _puWHcJXE;
-        "fabric-26.3" = _HCYBamXZ;
+        "fabric-26.3" = _wTN1zRoC;
         "fabric-26.4-snapshot-1" = _HZJCtqPx;
         "fabric-26.4-snapshot-2" = _FQGU2gZY;
         "fabric-26.4-snapshot-3" = _7ddI3zOg;
@@ -1431,13 +1473,14 @@ let
         "fabric-26.4-snapshot-6" = _RlnIQ4fw;
         "fabric-26.4-snapshot-7" = _Cj5fSQq2;
         "fabric-26.4-snapshot-8" = _RvXXEgGv;
+        "fabric-26.4" = _QZc5IiUU;
         "quilt-26.1" = _O9ZcoNMs;
         "quilt-26.1.1" = _O9ZcoNMs;
         "quilt-26.1.2" = _O9ZcoNMs;
         "quilt-1.21.11" = _CPwFdYy0;
         "quilt-1.21.9" = _YEUF5Bl3;
         "quilt-1.21.10" = _YEUF5Bl3;
-        "quilt-26.2" = _gpGLSbuL;
+        "quilt-26.2" = _wuxNmN4L;
         "quilt-1.21.6" = _6H7qfVsg;
         "quilt-1.21.7" = _6H7qfVsg;
         "quilt-1.21.8" = _6H7qfVsg;
@@ -1478,7 +1521,7 @@ let
         "quilt-1.14.2" = _puWHcJXE;
         "quilt-1.14.3" = _puWHcJXE;
         "quilt-1.14.4" = _puWHcJXE;
-        "quilt-26.3" = _HCYBamXZ;
+        "quilt-26.3" = _wTN1zRoC;
         "quilt-26.4-snapshot-1" = _HZJCtqPx;
         "quilt-26.4-snapshot-2" = _FQGU2gZY;
         "quilt-26.4-snapshot-3" = _7ddI3zOg;
@@ -1486,13 +1529,14 @@ let
         "quilt-26.4-snapshot-6" = _RlnIQ4fw;
         "quilt-26.4-snapshot-7" = _Cj5fSQq2;
         "quilt-26.4-snapshot-8" = _RvXXEgGv;
+        "quilt-26.4" = _QZc5IiUU;
         "neoforge-26.1" = _PkS7qc25;
         "neoforge-26.1.1" = _PkS7qc25;
         "neoforge-26.1.2" = _PkS7qc25;
         "neoforge-1.21.11" = _GY5O35aI;
         "neoforge-1.21.9" = _gBBeR4ty;
         "neoforge-1.21.10" = _gBBeR4ty;
-        "neoforge-26.2" = _WWT0zmH3;
+        "neoforge-26.2" = _9Rd8xb6J;
         "neoforge-1.21.6" = _qBZ03P8c;
         "neoforge-1.21.7" = _qBZ03P8c;
         "neoforge-1.21.8" = _qBZ03P8c;
@@ -1506,7 +1550,7 @@ let
         "neoforge-1.20.6" = _qImvF7QS;
         "neoforge-1.20.3" = _vYFuVPmI;
         "neoforge-1.20.4" = _vYFuVPmI;
-        "neoforge-26.3" = _WjUyHixT;
+        "neoforge-26.3" = _h984ny2Q;
         "forge-1.21.2" = _U5ZhRFn2;
         "forge-1.21.3" = _U5ZhRFn2;
         "forge-1.21" = _GrbniITA;
@@ -1645,8 +1689,8 @@ let
         "java-agent-26.1" = _b3HHKYmt;
         "java-agent-26.1.1" = _b3HHKYmt;
         "java-agent-26.1.2" = _b3HHKYmt;
-        "java-agent-26.2" = _g7Jlyylw;
-        "java-agent-26.3" = _4VTyDtja;
+        "java-agent-26.2" = _TwXdnEM4;
+        "java-agent-26.3" = _LMVhFkpw;
         "rift-1.13" = _C2br3Y07;
         "liteloader-1.12.2" = _x3lSPArF;
         "liteloader-1.12.1" = _VeVLxdQE;
@@ -1687,8 +1731,8 @@ let
         "legacy-fabric-1.6.1" = _Jz3rbV0c;
         "legacy-fabric-1.6.2" = _Jz3rbV0c;
         "legacy-fabric-1.6.4" = _Jz3rbV0c;
-        "nilloader-26.3" = _4VTyDtja;
-        "nilloader-26.2" = _g7Jlyylw;
+        "nilloader-26.3" = _LMVhFkpw;
+        "nilloader-26.2" = _TwXdnEM4;
         "nilloader-26.1" = _b3HHKYmt;
         "nilloader-26.1.1" = _b3HHKYmt;
         "nilloader-26.1.2" = _b3HHKYmt;
@@ -1918,7 +1962,14 @@ let
         "pkg-0.7.9-b1.3-Ornithe" = _KwKN9ZFe;
         "pkg-0.7.9-b1.1-Ornithe" = _lvdYiVph;
         "pkg-0.7.9-b1.0-Ornithe" = _tnNIGwUF;
-        "default" = _tnNIGwUF;
+        "pkg-0.8.8-26.2-Fabric" = _wuxNmN4L;
+        "pkg-0.8.8-26.2-Neo" = _9Rd8xb6J;
+        "pkg-0.8.8-26.2-Java-Agent" = _TwXdnEM4;
+        "pkg-0.8.8-26.3-Fabric" = _wTN1zRoC;
+        "pkg-0.8.8-26.3-Neo" = _h984ny2Q;
+        "pkg-0.8.8-26.3-Java-Agent" = _LMVhFkpw;
+        "pkg-0.8.8-26.4-Fabric" = _QZc5IiUU;
+        "default" = _QZc5IiUU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pets-mod";

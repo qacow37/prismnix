@@ -41,6 +41,26 @@ let
             "file" = "lasers-additions-1.3.jar";
             "hash" = "sha512-EFoPFHjM0+voEnAdqNNZOwVKoDywIA2ItIZNgsOd+h2vmpveTFczgCfr2piTRfuhUQ9B9XIxV/ZWlVEBVN1W2Q==";
         };
+        _LboSwf2u = {
+            "id" = "LboSwf2u";
+            "file" = "v1.4 Laser's Additions.zip";
+            "hash" = "sha512-lLxQ0s9kLRLA4YbwXHuksqK9Veh6dBYFK+9uiAPh0v7TUkqFuLWymmKKjvyLsWeUD5ewkJ/3/gu1H5jhsNVU6w==";
+        };
+        _WOjrs85E = {
+            "id" = "WOjrs85E";
+            "file" = "lasers-additions-1.4.jar";
+            "hash" = "sha512-nujeFmqsADxoBs5asEmXpTU30eoMEk6jRP5rLx04UIgopN/lqz5Z6wuY31Fi4VJpfAss0XyqcH9MCmSLmwAdjQ==";
+        };
+        _hvezbHHz = {
+            "id" = "hvezbHHz";
+            "file" = "v1.4.1 Laser's Additions.zip";
+            "hash" = "sha512-/fc3Gh4UsTFYbuJNix0kB1wVbkqf7Yzi0ZLpqa3YqqanLViOOPjxWh0b3tLuebiBtKM7sCVupICYdGrw4f3hrg==";
+        };
+        _QUpudVEJ = {
+            "id" = "QUpudVEJ";
+            "file" = "lasers-additions-1.4.1.jar";
+            "hash" = "sha512-N2pf9TWyHvSLhYIbezHPp88P+DsIwv/3CQegdO4fjq64R2G2RCXbg+5ChquCra+Wkr7OxhX1Bi+hfycAak04Rg==";
+        };
     in {
         "ZendQXvX" = _ZendQXvX;
         "LtQxk7fR" = _LtQxk7fR;
@@ -50,10 +70,14 @@ let
         "250IhxLN" = _250IhxLN;
         "2KCW5whk" = _2KCW5whk;
         "ALunDqth" = _ALunDqth;
-        "datapack-1.21.1" = _2KCW5whk;
-        "minecraft-1.21.1" = _2KCW5whk;
-        "fabric-1.21.1" = _ALunDqth;
-        "neoforge-1.21.1" = _ALunDqth;
+        "LboSwf2u" = _LboSwf2u;
+        "WOjrs85E" = _WOjrs85E;
+        "hvezbHHz" = _hvezbHHz;
+        "QUpudVEJ" = _QUpudVEJ;
+        "datapack-1.21.1" = _hvezbHHz;
+        "minecraft-1.21.1" = _hvezbHHz;
+        "fabric-1.21.1" = _QUpudVEJ;
+        "neoforge-1.21.1" = _QUpudVEJ;
         "pkg-1.0" = _ZendQXvX;
         "pkg-1.0+mod" = _LtQxk7fR;
         "pkg-1.1" = _2qOexWWU;
@@ -62,7 +86,11 @@ let
         "pkg-1.2+mod" = _250IhxLN;
         "pkg-1.3" = _2KCW5whk;
         "pkg-1.3+mod" = _ALunDqth;
-        "default" = _ALunDqth;
+        "pkg-1.4" = _LboSwf2u;
+        "pkg-1.4+mod" = _WOjrs85E;
+        "pkg-1.4.1" = _hvezbHHz;
+        "pkg-1.4.1+mod" = _QUpudVEJ;
+        "default" = _QUpudVEJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lasers-additions";

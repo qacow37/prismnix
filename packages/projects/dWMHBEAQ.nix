@@ -331,6 +331,16 @@ let
             "file" = "elytratrails-1.6.10-26.4-snapshot-8.jar";
             "hash" = "sha512-XIHJJuCjKj6xDLz0PsYMfFLzRbqKTjQo+nXT3jpU9/6cMJ3ag4u57kSlZ2+HIK0r1ZFAyl7v6EgLdxlPYu2XPQ==";
         };
+        _wVXBJaHh = {
+            "id" = "wVXBJaHh";
+            "file" = "elytratrails-1.6.11-26.3.jar";
+            "hash" = "sha512-Jsn5N8quUJksUUiIzYs/r3hiYL02e62fFykS5DHjw9z8lIzjoEVqdTc4sK8B8K9qBZHMPZtR+gdl/VgKd46N0A==";
+        };
+        _P8dmavCz = {
+            "id" = "P8dmavCz";
+            "file" = "elytratrails-1.6.11-26.4.jar";
+            "hash" = "sha512-Ts/0zWecV5fLs4AJVA1goGhSVczXzCMThaZWjmuiSqGxqe+PqRIb559hb4+vX20cP2YX+mTKgmrqHeqpRl0B0A==";
+        };
     in {
         "CfFozPOO" = _CfFozPOO;
         "LnF8d50s" = _LnF8d50s;
@@ -398,6 +408,8 @@ let
         "C4wdFxQq" = _C4wdFxQq;
         "8dPqoJzO" = _8dPqoJzO;
         "ho8G65e8" = _ho8G65e8;
+        "wVXBJaHh" = _wVXBJaHh;
+        "P8dmavCz" = _P8dmavCz;
         "fabric-1.21.11" = _9KJRbgAa;
         "fabric-26.1" = _5we4VeeY;
         "fabric-26.1.1" = _5we4VeeY;
@@ -411,8 +423,9 @@ let
         "fabric-26.3-pre-1" = _dyN3AzLm;
         "fabric-26.3-pre-2" = _JAa0fuT7;
         "fabric-26.3-rc-3" = _WEGvx2fH;
-        "fabric-26.3" = _8dPqoJzO;
+        "fabric-26.3" = _wVXBJaHh;
         "fabric-26.4-snapshot-8" = _ho8G65e8;
+        "fabric-26.4" = _P8dmavCz;
         "pkg-1.0.0" = _CfFozPOO;
         "pkg-1.0.1" = _LnF8d50s;
         "pkg-1.1.0" = _lhUP0Wa9;
@@ -479,7 +492,9 @@ let
         "pkg-1.6.9-26.3" = _C4wdFxQq;
         "pkg-1.6.10-26.3" = _8dPqoJzO;
         "pkg-1.6.10-26.4-snapshot-8" = _ho8G65e8;
-        "default" = _ho8G65e8;
+        "pkg-1.6.11-26.3" = _wVXBJaHh;
+        "pkg-1.6.11-26.4" = _P8dmavCz;
+        "default" = _P8dmavCz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-contrails-mod";

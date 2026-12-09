@@ -466,6 +466,11 @@ let
             "file" = "shippy-ships-1.0.28.3.2-FABRIC-MC-26.2.jar";
             "hash" = "sha512-vKlH8xaDhOl6lT31SWSM8LmNNoxGg+BGG21pbziF0Z+FgUuMvgJVoZlQmTt0kru3y48JFsX7XvNRvq04rfZMxA==";
         };
+        _VmcSjvvd = {
+            "id" = "VmcSjvvd";
+            "file" = "shippy-ships-1.0.28.3.2-FABRIC-MC-26.3.jar";
+            "hash" = "sha512-AWKmdEsBakYwRcks3s/9wOXhAdSREM9UtIFy8CEYjKb9WmyyFlw9RjuCnWTd5+x1RRC34vy8C1Puumq1HAgA4Q==";
+        };
     in {
         "GU9bK0ll" = _GU9bK0ll;
         "ELGpyPLo" = _ELGpyPLo;
@@ -560,6 +565,7 @@ let
         "wnCvMsTI" = _wnCvMsTI;
         "FiVcexRH" = _FiVcexRH;
         "BgeQIHNM" = _BgeQIHNM;
+        "VmcSjvvd" = _VmcSjvvd;
         "fabric-1.20.1" = _J3GaDBjE;
         "fabric-26.1" = _xUjX8S5k;
         "fabric-26.1.1" = _xUjX8S5k;
@@ -574,7 +580,7 @@ let
         "fabric-1.20.4" = _bdu8yAbe;
         "fabric-1.20.5" = _bdu8yAbe;
         "fabric-1.20.6" = _bdu8yAbe;
-        "fabric-26.3" = _dZcofTOJ;
+        "fabric-26.3" = _VmcSjvvd;
         "neoforge-1.21.1" = _BD6nH3bv;
         "neoforge-1.20.1" = _XMcjPzBz;
         "neoforge-26.1" = _k35HEV3b;
@@ -621,8 +627,8 @@ let
         "pkg-1.0.28.3" = _COK0ZjdF;
         "pkg-1.0.28.4" = _wnCvMsTI;
         "pkg-1.0.28.3.1" = _FiVcexRH;
-        "pkg-1.0.28.3.2" = _BgeQIHNM;
-        "default" = _BgeQIHNM;
+        "pkg-1.0.28.3.2" = _VmcSjvvd;
+        "default" = _VmcSjvvd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shippy-ships";

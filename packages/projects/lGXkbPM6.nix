@@ -51,6 +51,16 @@ let
             "file" = "nice-admin-tools-1.4.jar";
             "hash" = "sha512-zyVO3qdyjuw26ws2QOFtVvTUCo334eO1WOLNAEceX2ghS27d/eNX5rSurTLOCCPIUoTfePm4fcHBkIxCKZN+Ag==";
         };
+        _aeqGExkC = {
+            "id" = "aeqGExkC";
+            "file" = "nice_admin_tools_1.5.zip";
+            "hash" = "sha512-qcfIdNw9rNhCsfavtZSZ1RH+Gk8qtww6/vhCBFtZ5eHk5BLCe4JD8PZIR/iTvHs6L1TllKusG2Qq6XAAZzkmCg==";
+        };
+        _iSlwbSdI = {
+            "id" = "iSlwbSdI";
+            "file" = "nice-admin-tools-1.5.jar";
+            "hash" = "sha512-nyUAUXXhX+zZOZmambwlxI6qLwF4GjMyGK8LSeaeHfT89mafgw1TCChvVcPGUln2m9DlgGk7/V9FdrbRG4nO3w==";
+        };
     in {
         "4cHrpxZm" = _4cHrpxZm;
         "wDboRlgk" = _wDboRlgk;
@@ -62,36 +72,43 @@ let
         "uPPSnrLC" = _uPPSnrLC;
         "l5QYjgLO" = _l5QYjgLO;
         "5cLsnDie" = _5cLsnDie;
+        "aeqGExkC" = _aeqGExkC;
+        "iSlwbSdI" = _iSlwbSdI;
         "datapack-1.21.11" = _4cHrpxZm;
         "datapack-26.1" = _4t2Eah7O;
         "datapack-26.1.1" = _4t2Eah7O;
         "datapack-26.1.2" = _4t2Eah7O;
         "datapack-26.2" = _IZecMJGd;
         "datapack-26.3" = _l5QYjgLO;
+        "datapack-26.4" = _aeqGExkC;
         "fabric-1.21.11" = _wDboRlgk;
         "fabric-26.1" = _CrAjgq99;
         "fabric-26.1.1" = _CrAjgq99;
         "fabric-26.1.2" = _CrAjgq99;
         "fabric-26.2" = _NUlIKd70;
         "fabric-26.3" = _5cLsnDie;
+        "fabric-26.4" = _iSlwbSdI;
         "forge-1.21.11" = _wDboRlgk;
         "forge-26.1" = _CrAjgq99;
         "forge-26.1.1" = _CrAjgq99;
         "forge-26.1.2" = _CrAjgq99;
         "forge-26.2" = _NUlIKd70;
         "forge-26.3" = _5cLsnDie;
+        "forge-26.4" = _iSlwbSdI;
         "neoforge-1.21.11" = _wDboRlgk;
         "neoforge-26.1" = _CrAjgq99;
         "neoforge-26.1.1" = _CrAjgq99;
         "neoforge-26.1.2" = _CrAjgq99;
         "neoforge-26.2" = _NUlIKd70;
         "neoforge-26.3" = _5cLsnDie;
+        "neoforge-26.4" = _iSlwbSdI;
         "quilt-1.21.11" = _wDboRlgk;
         "quilt-26.1" = _CrAjgq99;
         "quilt-26.1.1" = _CrAjgq99;
         "quilt-26.1.2" = _CrAjgq99;
         "quilt-26.2" = _NUlIKd70;
         "quilt-26.3" = _5cLsnDie;
+        "quilt-26.4" = _iSlwbSdI;
         "pkg-1.0" = _4cHrpxZm;
         "pkg-1.0+mod" = _wDboRlgk;
         "pkg-1.1" = _4t2Eah7O;
@@ -102,7 +119,9 @@ let
         "pkg-1.3-mod" = _uPPSnrLC;
         "pkg-1.4" = _l5QYjgLO;
         "pkg-1.4-mod" = _5cLsnDie;
-        "default" = _5cLsnDie;
+        "pkg-1.5" = _aeqGExkC;
+        "pkg-1.5-mod" = _iSlwbSdI;
+        "default" = _iSlwbSdI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nice-admin-tools";

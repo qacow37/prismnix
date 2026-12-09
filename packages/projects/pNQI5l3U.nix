@@ -311,6 +311,11 @@ let
             "file" = "habitable end mod-5.0.0.jar";
             "hash" = "sha512-Ve3ArEquThyy5FGRj1wXDE7SggB4n36FgXFnDO2mYYfrIQd8F8Trfc+HLseHd9BTT0vh+re3FxldpFAXKoTsow==";
         };
+        _9kfDf8jV = {
+            "id" = "9kfDf8jV";
+            "file" = "habitable end mod-5.0.0.jar";
+            "hash" = "sha512-Ve3ArEquThyy5FGRj1wXDE7SggB4n36FgXFnDO2mYYfrIQd8F8Trfc+HLseHd9BTT0vh+re3FxldpFAXKoTsow==";
+        };
     in {
         "zzyIzCe0" = _zzyIzCe0;
         "wnk1qPbR" = _wnk1qPbR;
@@ -374,6 +379,7 @@ let
         "fyvIiZqx" = _fyvIiZqx;
         "hhwxJeuE" = _hhwxJeuE;
         "uCTKu3L6" = _uCTKu3L6;
+        "9kfDf8jV" = _9kfDf8jV;
         "fabric-25w04a" = _zzyIzCe0;
         "fabric-25w05a" = _wnk1qPbR;
         "fabric-1.21.1" = _hD60KKH5;
@@ -441,10 +447,13 @@ let
         "fabric-26.4-snapshot-10" = _fyvIiZqx;
         "fabric-26.4-pre-1" = _hhwxJeuE;
         "fabric-26.4-pre-3" = _uCTKu3L6;
+        "fabric-26.4" = _9kfDf8jV;
         "forge-26.4-pre-1" = _hhwxJeuE;
         "forge-26.4-pre-3" = _uCTKu3L6;
+        "forge-26.4" = _9kfDf8jV;
         "neoforge-26.4-pre-1" = _hhwxJeuE;
         "neoforge-26.4-pre-3" = _uCTKu3L6;
+        "neoforge-26.4" = _9kfDf8jV;
         "pkg-2.0.1" = _K03a6DRh;
         "pkg-2.0.2" = _Hym2nSiE;
         "pkg-2.0.3" = _pp9RKU72;
@@ -475,7 +484,8 @@ let
         "pkg-5.0.0-26.4-snapshot10" = _fyvIiZqx;
         "pkg-5.0.0-26.4-pre1" = _hhwxJeuE;
         "pkg-5.0.0-26.4-pre-3" = _uCTKu3L6;
-        "default" = _uCTKu3L6;
+        "pkg-5.0.0-26.4" = _9kfDf8jV;
+        "default" = _9kfDf8jV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "habitable-end-mod";

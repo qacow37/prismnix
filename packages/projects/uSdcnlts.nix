@@ -721,6 +721,16 @@ let
             "file" = "autoswitch-fabric-17.1.0-alpha.1.jar";
             "hash" = "sha512-U3zvj6D5RLj9by4Rzs64tJHO38kzlvSPShbXHcrcezVJvlWLoLu96zLpb8qCIpFqCuz4UKZsoMjUWyR5knEy3w==";
         };
+        _hxnpu7u5 = {
+            "id" = "hxnpu7u5";
+            "file" = "autoswitch-fabric-18.0.0.jar";
+            "hash" = "sha512-qlCG/o3wKxucsge+W1ej77DGlv3Q9rlp7ZXx8n3oV7XXKIsNF/0vqcC1wNx5VSm7o7iyOt7hu+TSB+lGC+Fx0g==";
+        };
+        _gePB0PPb = {
+            "id" = "gePB0PPb";
+            "file" = "autoswitch-neoforge-18.0.0.jar";
+            "hash" = "sha512-Opj3i9Wi353pCXgME++3X6jTbdb87/8N3yYXHj6WSQA2t/Sw8ORHTVQHRybFxD3hO3tkUka2CAn6vgYB4C3AYg==";
+        };
     in {
         "T2lW6Rtc" = _T2lW6Rtc;
         "JgYXgIMG" = _JgYXgIMG;
@@ -866,6 +876,8 @@ let
         "YnAr9ehb" = _YnAr9ehb;
         "VO7nqIrI" = _VO7nqIrI;
         "VHBIAraY" = _VHBIAraY;
+        "hxnpu7u5" = _hxnpu7u5;
+        "gePB0PPb" = _gePB0PPb;
         "fabric-20w22a" = _vJ8ltk8Y;
         "fabric-1.16-pre1" = _vJ8ltk8Y;
         "fabric-1.16-pre2" = _vJ8ltk8Y;
@@ -1186,6 +1198,9 @@ let
         "fabric-26.4-snapshot-9" = _VHBIAraY;
         "fabric-26.4-snapshot-10" = _VHBIAraY;
         "fabric-26.4-pre-1" = _VHBIAraY;
+        "fabric-26.4-rc-1" = _hxnpu7u5;
+        "fabric-26.4-rc-2" = _hxnpu7u5;
+        "fabric-26.4" = _hxnpu7u5;
         "neoforge-1.21.6-pre1" = _OvloVh7B;
         "neoforge-1.21.6-pre2" = _OvloVh7B;
         "neoforge-1.21.6-pre3" = _OvloVh7B;
@@ -1275,6 +1290,9 @@ let
         "neoforge-26.4-snapshot-9" = _VO7nqIrI;
         "neoforge-26.4-snapshot-10" = _VO7nqIrI;
         "neoforge-26.4-pre-1" = _VO7nqIrI;
+        "neoforge-26.4-rc-1" = _gePB0PPb;
+        "neoforge-26.4-rc-2" = _gePB0PPb;
+        "neoforge-26.4" = _gePB0PPb;
         "pkg-2.11.6" = _T2lW6Rtc;
         "pkg-3.0.0-alpha.1" = _JgYXgIMG;
         "pkg-3.0.0-alpha.2" = _GvI2xCyM;
@@ -1393,7 +1411,8 @@ let
         "pkg-16.0.0" = _DhDthqol;
         "pkg-17.0.0" = _YnAr9ehb;
         "pkg-17.1.0-alpha.1" = _VHBIAraY;
-        "default" = _VHBIAraY;
+        "pkg-18.0.0" = _gePB0PPb;
+        "default" = _gePB0PPb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autoswitch";

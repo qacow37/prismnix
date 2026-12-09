@@ -746,6 +746,11 @@ let
             "file" = "polyblur-2.2.11+26.3.jar";
             "hash" = "sha512-cE/dy4RsSsZANZYD7F956W1HG1biC406NnjBRNnwKFSvDq6rnaY3Y1Rit37ppeYUfFYc/2p4vaIabYusFaT05w==";
         };
+        _L8w8GPHa = {
+            "id" = "L8w8GPHa";
+            "file" = "polyblur-2.2.12+26.4.jar";
+            "hash" = "sha512-cNlXjoxVg6uu4EIXBBl/XWUrmsqJENcVmgqkoFQMgZnPt1RLf83YduR4orST9hFROoAzkhBuDnhfNbbrIgqJ7Q==";
+        };
     in {
         "Jgm3MvC1" = _Jgm3MvC1;
         "1ICqP31g" = _1ICqP31g;
@@ -896,6 +901,7 @@ let
         "5vZPMzbm" = _5vZPMzbm;
         "VMVE58SL" = _VMVE58SL;
         "Aq7Xu6bo" = _Aq7Xu6bo;
+        "L8w8GPHa" = _L8w8GPHa;
         "forge-1.8.9" = _w6XrPOU5;
         "forge-1.12.2" = _VSicOHum;
         "fabric-26.2" = _VMVE58SL;
@@ -911,6 +917,7 @@ let
         "fabric-1.21.9" = _zUU3fpmr;
         "fabric-1.21.10" = _zUU3fpmr;
         "fabric-26.3" = _Aq7Xu6bo;
+        "fabric-26.4" = _L8w8GPHa;
         "ornithe-1.8.9" = _Dez1w99Z;
         "pkg-v1.0.0" = _1ICqP31g;
         "pkg-v1.0.1" = _d47Pgoeh;
@@ -932,7 +939,8 @@ let
         "pkg-v2.2.9" = _IjCTzXCs;
         "pkg-v2.2.10" = _ibKAl0rt;
         "pkg-v2.2.11" = _Aq7Xu6bo;
-        "default" = _Aq7Xu6bo;
+        "pkg-v2.2.12" = _L8w8GPHa;
+        "default" = _L8w8GPHa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polyblur";

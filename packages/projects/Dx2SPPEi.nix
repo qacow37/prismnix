@@ -1931,6 +1931,26 @@ let
             "file" = "civillis-neoforge-2.0.1-release+mc1.21.11.jar";
             "hash" = "sha512-nJTch+DsZskh3HtMMNxBfLONLLKV0M5hQi4kIFYRm8ElrzdUN93UVyc9Zd289hAx6rp+Ph44oW8N94+zODs5TQ==";
         };
+        _rTSg64t5 = {
+            "id" = "rTSg64t5";
+            "file" = "civillis-fabric-2.0.1-release+mc26.1-26.1.2.jar";
+            "hash" = "sha512-9ogMwvv8Aucb3HSxvVDHiKGDe5yZ1xJ9HsaCXv52DzcccSZzgwbcQ5K750pF0UKLWaXUgICj/r1GHYhaQh8mPg==";
+        };
+        _nOLOgYgH = {
+            "id" = "nOLOgYgH";
+            "file" = "civillis-neoforge-2.0.1-release+mc26.1-26.1.2.jar";
+            "hash" = "sha512-M0Yr6l9LgslOHhv+RGTPBNR7+6gvRhs2eWK887GBHqstFx14zY7phQ/YI9QxcBtpCyCGfPdUmpUPYf6HQrkAZQ==";
+        };
+        _2UThcRaM = {
+            "id" = "2UThcRaM";
+            "file" = "civillis-fabric-1.4.0-release+mc26.2.jar";
+            "hash" = "sha512-xNvtS0lK3bd0sPbeAHzWV69qTbFuixxwoBqrj6JTBAn6YWzECLslY1b0M6VC3XRGm+IQ46JWYUELjf6oKJDP0g==";
+        };
+        _RSvlAZii = {
+            "id" = "RSvlAZii";
+            "file" = "civillis-neoforge-1.4.0-release+mc26.2.jar";
+            "hash" = "sha512-3w5GhG90vypNrtkJS8n40BTPxDfGw4AjMJDk+l34fa7zfGwol5L2tFUBkH3VW4C46ZjVRmmi71DJPcSs8js0zA==";
+        };
     in {
         "QN1cuhag" = _QN1cuhag;
         "WPmOQXM4" = _WPmOQXM4;
@@ -2318,6 +2338,10 @@ let
         "VSlynytd" = _VSlynytd;
         "EaDKbLH1" = _EaDKbLH1;
         "NaKvHRzn" = _NaKvHRzn;
+        "rTSg64t5" = _rTSg64t5;
+        "nOLOgYgH" = _nOLOgYgH;
+        "2UThcRaM" = _2UThcRaM;
+        "RSvlAZii" = _RSvlAZii;
         "fabric-1.21.11" = _EaDKbLH1;
         "fabric-1.21.5" = _WMnMIPga;
         "fabric-1.21.6" = _K0FSqWOW;
@@ -2335,9 +2359,10 @@ let
         "fabric-1.20.3" = _g8qAYs8T;
         "fabric-1.20.4" = _g8qAYs8T;
         "fabric-1.20.1" = _5sG8apMo;
-        "fabric-26.1" = _Y2bBLS5H;
-        "fabric-26.1.1" = _Y2bBLS5H;
-        "fabric-26.1.2" = _Y2bBLS5H;
+        "fabric-26.1" = _rTSg64t5;
+        "fabric-26.1.1" = _rTSg64t5;
+        "fabric-26.1.2" = _rTSg64t5;
+        "fabric-26.2" = _2UThcRaM;
         "forge-1.20.1" = _hUGhYIQF;
         "forge-1.20.2" = _ScNOcN09;
         "forge-1.20.3" = _bnhANO9r;
@@ -2355,9 +2380,10 @@ let
         "neoforge-1.21.9" = _s8Zf1AuD;
         "neoforge-1.20.5" = _yv5Mtrzu;
         "neoforge-1.20.6" = _yv5Mtrzu;
-        "neoforge-26.1" = _e8ZFgpXb;
-        "neoforge-26.1.1" = _e8ZFgpXb;
-        "neoforge-26.1.2" = _e8ZFgpXb;
+        "neoforge-26.1" = _nOLOgYgH;
+        "neoforge-26.1.1" = _nOLOgYgH;
+        "neoforge-26.1.2" = _nOLOgYgH;
+        "neoforge-26.2" = _RSvlAZii;
         "pkg-1.0.0-alpha" = _QN1cuhag;
         "pkg-1.1.1-alpha" = _jAF7EnZK;
         "pkg-1.2.0-alpha" = _uf4DP6tj;
@@ -2381,10 +2407,10 @@ let
         "pkg-1.3.1-release" = _z9d0Kqyw;
         "pkg-1.3.2-release" = _PNwxPayl;
         "pkg-1.3.3-release" = _yfBgNEkd;
-        "pkg-1.4.0-release" = _g8qAYs8T;
+        "pkg-1.4.0-release" = _RSvlAZii;
         "pkg-2.0.0-release" = _Ia2Yq8nK;
-        "pkg-2.0.1-release" = _NaKvHRzn;
-        "default" = _NaKvHRzn;
+        "pkg-2.0.1-release" = _nOLOgYgH;
+        "default" = _RSvlAZii;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "civillis";

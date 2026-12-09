@@ -141,6 +141,11 @@ let
             "file" = "raid-restore-1.6.0.jar";
             "hash" = "sha512-n78qy8bhPEr0rmVpTdimHlDcSky2L5pkwG+oi/ueDlQ3ZX+x+Sxtuq6vPiKumOQ8iiuumzETbWY4kKeo/OoQag==";
         };
+        _fPiU5n5w = {
+            "id" = "fPiU5n5w";
+            "file" = "raid-restore-1.7.0.jar";
+            "hash" = "sha512-OJ/M5C8NqssZJrfE9o0EoCLxPXkeLTdcojPdjCm1nIaMzD/hDgP4KifxUAY8oVUMX+zsSGQgJnFEQdeKag5Gsw==";
+        };
     in {
         "VhwheV8o" = _VhwheV8o;
         "QBhOv1Io" = _QBhOv1Io;
@@ -170,6 +175,7 @@ let
         "iUCmmwyA" = _iUCmmwyA;
         "KDZS6IER" = _KDZS6IER;
         "pgrYbk90" = _pgrYbk90;
+        "fPiU5n5w" = _fPiU5n5w;
         "fabric-1.20.5-pre2" = _VhwheV8o;
         "fabric-1.20.5-rc2" = _QBhOv1Io;
         "fabric-1.20.5" = _SmlnP3ot;
@@ -219,6 +225,7 @@ let
         "fabric-26.2-pre-3" = _iUCmmwyA;
         "fabric-26.2" = _KDZS6IER;
         "fabric-26.3" = _pgrYbk90;
+        "fabric-26.4" = _fPiU5n5w;
         "pkg-0.0.3" = _VhwheV8o;
         "pkg-0.0.4" = _QBhOv1Io;
         "pkg-0.1.0" = _SmlnP3ot;
@@ -247,7 +254,8 @@ let
         "pkg-1.5.0-SNAPSHOT" = _iUCmmwyA;
         "pkg-1.5.0" = _KDZS6IER;
         "pkg-1.6.0" = _pgrYbk90;
-        "default" = _pgrYbk90;
+        "pkg-1.7.0" = _fPiU5n5w;
+        "default" = _fPiU5n5w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "raid-restore";

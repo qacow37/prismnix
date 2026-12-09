@@ -41,6 +41,21 @@ let
             "file" = "moarconcrete-1.6.0.jar";
             "hash" = "sha512-Q+s7LGKQ4RJovGqrDLV0w58BC2oXAXG0LVMAtok6ZWb2lt5ppneo/+zHTCceqrON2Y8kgExIIuqf22wZA73+zg==";
         };
+        _qUY5VNEL = {
+            "id" = "qUY5VNEL";
+            "file" = "moarconcrete-2.0.0+mc26.1.jar";
+            "hash" = "sha512-HwitF/V/ceYuv+zE9dwArKK+2TNH/xkzgXVvNJToYjFlHmm2HwWhbt9Kp2T8XBzHA74aQDf1YVZRnBWAXvMFsg==";
+        };
+        _2tTHooIt = {
+            "id" = "2tTHooIt";
+            "file" = "moarconcrete-2.0.0+mc26.2.jar";
+            "hash" = "sha512-oiLotSxsj7hmIABYfHaDOBj2lsO8wv5rAsgzkju6I8AlqXgH9Lx10fHQgxOWs46LCZXiPXgFchp8vHN64LXQHw==";
+        };
+        _ttEh4E8a = {
+            "id" = "ttEh4E8a";
+            "file" = "moarconcrete-2.0.0+mc26.3.jar";
+            "hash" = "sha512-tMk5TPmclQN8Py8Kf9M8rVgjtkSs5fFAqObvn0Q4eYbVL5YQNZRgaJ57MVjm5BGt05prLK/QUfSVnF6NaOvq1g==";
+        };
     in {
         "o1Fn2BFU" = _o1Fn2BFU;
         "6u0yGH1J" = _6u0yGH1J;
@@ -50,6 +65,9 @@ let
         "NqyLpG4U" = _NqyLpG4U;
         "hG50ZysI" = _hG50ZysI;
         "Y5zVlNji" = _Y5zVlNji;
+        "qUY5VNEL" = _qUY5VNEL;
+        "2tTHooIt" = _2tTHooIt;
+        "ttEh4E8a" = _ttEh4E8a;
         "fabric-1.21" = _hG50ZysI;
         "fabric-1.21.1" = _hG50ZysI;
         "fabric-1.21.2" = _PR1k3M6W;
@@ -62,6 +80,12 @@ let
         "fabric-1.21.9" = _Y5zVlNji;
         "fabric-1.21.10" = _Y5zVlNji;
         "fabric-1.21.11" = _Y5zVlNji;
+        "fabric-26.1.2" = _qUY5VNEL;
+        "fabric-26.1.1" = _qUY5VNEL;
+        "fabric-26.1" = _qUY5VNEL;
+        "fabric-26.2" = _2tTHooIt;
+        "fabric-26.3" = _ttEh4E8a;
+        "fabric-26.4" = _ttEh4E8a;
         "pkg-1.1.0" = _o1Fn2BFU;
         "pkg-1.2.0" = _6u0yGH1J;
         "pkg-1.3.0" = _DZD438nK;
@@ -70,7 +94,10 @@ let
         "pkg-1.5.2" = _NqyLpG4U;
         "pkg-1.3.1" = _hG50ZysI;
         "pkg-1.6.0" = _Y5zVlNji;
-        "default" = _Y5zVlNji;
+        "pkg-2.0.0+mc26.1" = _qUY5VNEL;
+        "pkg-2.0.0+mc26.2" = _2tTHooIt;
+        "pkg-2.0.0+mc26.3-4" = _ttEh4E8a;
+        "default" = _ttEh4E8a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moar-concrete";

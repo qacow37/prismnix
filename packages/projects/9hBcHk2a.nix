@@ -81,6 +81,51 @@ let
             "file" = "lootbeams-26.3-fabric.jar";
             "hash" = "sha512-oWJNicLZcoqBTCbv5FjpUDXlUiXgtGHzT7BEiLk49wauS6GojW+nSKthhh2PvQn3irMNocd/FbxqAVemmCX7Bw==";
         };
+        _v02Z3CJs = {
+            "id" = "v02Z3CJs";
+            "file" = "lootbeams-1.8.9-forge.jar";
+            "hash" = "sha512-NVnqrjizaykzr38GYmZwpG4Q0Ud88ErL47nbL/PCG4u6KNbnp53bvBDLxHw8Cf0Th2kgcwqM4JobvPnL1lX8Cw==";
+        };
+        _OKIX4bp1 = {
+            "id" = "OKIX4bp1";
+            "file" = "lootbeams-1.8.9-ornithe.jar";
+            "hash" = "sha512-SYHo7iiWi4kSkZcdcSLHA6GPW3YjeZwiw6NxIHn7eiIdS62YrItnYBzVQLrHbjme0rXXA6h0oMe4sPNi6fcvsQ==";
+        };
+        _xmooLpYG = {
+            "id" = "xmooLpYG";
+            "file" = "lootbeams-1.21.1-fabric.jar";
+            "hash" = "sha512-BEMkAmT+Hv7sTNVf2ATFyHxxyBu0LJd3jU6iIVjFIbwlamzL2gThfQP4w/4LMwLK6iv2afzcpVwfz6SPQZ8WDQ==";
+        };
+        _X0qKz1KL = {
+            "id" = "X0qKz1KL";
+            "file" = "lootbeams-1.21.4-fabric.jar";
+            "hash" = "sha512-NhnjxFemLdIi4xYtvjA43EIThYiLC1FP5Vc+9S3RIxMqFUlQKUKHR1AcUw4QRjSwbC4LsUPm7wywU8PS+8m5dA==";
+        };
+        _qrQdNMRs = {
+            "id" = "qrQdNMRs";
+            "file" = "lootbeams-1.21.10-fabric.jar";
+            "hash" = "sha512-l6kVTKiGx8yslPLGU/yL0FjPgKVGPyPR60RqSbBNkpF8GSfqHFydnwYUrpux2BxvuOY3urz9w2+dAnXI+2qhXQ==";
+        };
+        _vsxZ4fKB = {
+            "id" = "vsxZ4fKB";
+            "file" = "lootbeams-1.21.11-fabric.jar";
+            "hash" = "sha512-/6LEHxgAMapUk7v42ixUUaKjt+fZc0EVicnlkhd36PWN3yb/pjvXSz0i+EEvUP8XeesH6/ZEEUSkJofFQ/5gJA==";
+        };
+        _wbfday53 = {
+            "id" = "wbfday53";
+            "file" = "lootbeams-26.1.2-fabric.jar";
+            "hash" = "sha512-FOyKw9qd7AjhnqeAWda9ixtx4Jhcu3H+quThIWwfSWkRtgn0rkIgov6/8zgOjgTF+27e2mZg39vSmD1rMsixOw==";
+        };
+        _S35Jkc6S = {
+            "id" = "S35Jkc6S";
+            "file" = "lootbeams-26.2-fabric.jar";
+            "hash" = "sha512-tVUIYiwF5MO30IXFW3OToj4dM5KIeM+x/2beAgDKS/ypXsvx4RyS52lg3WiN4isA2fF5Ynxsj2ElP4PQPhuNjw==";
+        };
+        _3woeY84V = {
+            "id" = "3woeY84V";
+            "file" = "lootbeams-26.3-fabric.jar";
+            "hash" = "sha512-//4BIvy1C70El9yRPxQtBDZZYyWTWR6sQIkl94T6BET0iPkW1h4d2WkF9z1FVO6dF6PS/CjELev4UdDuxLPK6A==";
+        };
     in {
         "g55XQTwF" = _g55XQTwF;
         "T5rIFrB3" = _T5rIFrB3;
@@ -98,25 +143,41 @@ let
         "eXzt0mOQ" = _eXzt0mOQ;
         "trR6GRA8" = _trR6GRA8;
         "egjiYiTj" = _egjiYiTj;
-        "fabric-1.21.1" = _FcuOkZxa;
-        "fabric-1.21.4" = _B2So3Uva;
-        "fabric-1.21.10" = _2O1mQglZ;
-        "fabric-1.21.11" = _VJ5uriTX;
-        "fabric-26.1.2" = _eXzt0mOQ;
-        "fabric-26.2" = _trR6GRA8;
-        "fabric-26.3" = _egjiYiTj;
-        "ornithe-1.8.9" = _Q7NrGdIM;
-        "forge-1.8.9" = _IO1g9Fmx;
-        "pkg-1.0.0+1.21.1" = _FcuOkZxa;
-        "pkg-1.0.0+1.21.4" = _B2So3Uva;
-        "pkg-1.0.0+1.21.10" = _2O1mQglZ;
-        "pkg-1.0.0+1.21.11" = _VJ5uriTX;
-        "pkg-1.0.0+26.1.2" = _eXzt0mOQ;
-        "pkg-1.0.0+26.2" = _trR6GRA8;
-        "pkg-1.0.0+26.3" = _egjiYiTj;
-        "pkg-1.0.0+1.8.9-ornithe" = _Q7NrGdIM;
-        "pkg-1.8.9" = _IO1g9Fmx;
-        "default" = _egjiYiTj;
+        "v02Z3CJs" = _v02Z3CJs;
+        "OKIX4bp1" = _OKIX4bp1;
+        "xmooLpYG" = _xmooLpYG;
+        "X0qKz1KL" = _X0qKz1KL;
+        "qrQdNMRs" = _qrQdNMRs;
+        "vsxZ4fKB" = _vsxZ4fKB;
+        "wbfday53" = _wbfday53;
+        "S35Jkc6S" = _S35Jkc6S;
+        "3woeY84V" = _3woeY84V;
+        "fabric-1.21.1" = _xmooLpYG;
+        "fabric-1.21.4" = _X0qKz1KL;
+        "fabric-1.21.10" = _qrQdNMRs;
+        "fabric-1.21.11" = _vsxZ4fKB;
+        "fabric-26.1.2" = _wbfday53;
+        "fabric-26.2" = _S35Jkc6S;
+        "fabric-26.3" = _3woeY84V;
+        "fabric-1.21.9" = _X0qKz1KL;
+        "fabric-1.21.8" = _X0qKz1KL;
+        "fabric-1.21.7" = _X0qKz1KL;
+        "fabric-1.21.6" = _X0qKz1KL;
+        "fabric-1.21.5" = _X0qKz1KL;
+        "fabric-1.21.3" = _xmooLpYG;
+        "fabric-1.21.2" = _xmooLpYG;
+        "ornithe-1.8.9" = _OKIX4bp1;
+        "forge-1.8.9" = _v02Z3CJs;
+        "pkg-1.0.0+1.21.1" = _xmooLpYG;
+        "pkg-1.0.0+1.21.4" = _X0qKz1KL;
+        "pkg-1.0.0+1.21.10" = _qrQdNMRs;
+        "pkg-1.0.0+1.21.11" = _vsxZ4fKB;
+        "pkg-1.0.0+26.1.2" = _wbfday53;
+        "pkg-1.0.0+26.2" = _S35Jkc6S;
+        "pkg-1.0.0+26.3" = _3woeY84V;
+        "pkg-1.0.0+1.8.9-ornithe" = _OKIX4bp1;
+        "pkg-1.8.9" = _v02Z3CJs;
+        "default" = _3woeY84V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lootbeams-manorrahamim";

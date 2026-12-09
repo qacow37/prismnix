@@ -451,6 +451,11 @@ let
             "file" = "S.O.M.zip";
             "hash" = "sha512-q+6c/mZDmIgF89TYpIX94e9uGvew0uJnB5mebmLGL8YIBHPuM0xibM8WTyn7Id7PEL4eGWJ3Yi2DRDx8Kljsbg==";
         };
+        _B0x1NheM = {
+            "id" = "B0x1NheM";
+            "file" = "S.O.M.zip";
+            "hash" = "sha512-Ll0TmjNctwOUfS24TYkso0K82U2laPM1W8VNyDMYsWjCiMgJktO832JZPkKXExakqcVaRBCrlW9vxVUDAN3BaA==";
+        };
     in {
         "TNk4VC6b" = _TNk4VC6b;
         "ugF5QB2V" = _ugF5QB2V;
@@ -542,6 +547,7 @@ let
         "MA54xK9I" = _MA54xK9I;
         "jdjNUgRb" = _jdjNUgRb;
         "ohnA57bL" = _ohnA57bL;
+        "B0x1NheM" = _B0x1NheM;
         "minecraft-1.21" = _rADvSOWL;
         "minecraft-1.21.1" = _mFO01tLK;
         "minecraft-1.21.2" = _rADvSOWL;
@@ -574,9 +580,9 @@ let
         "minecraft-26.1-pre-2" = _dTCixuH3;
         "minecraft-26.1-pre-3" = _dTCixuH3;
         "minecraft-26.1-rc-3" = _Rp0RyqZr;
-        "minecraft-26.1" = _NdDxMz8K;
-        "minecraft-26.1.1" = _NdDxMz8K;
-        "minecraft-26.1.2" = _NdDxMz8K;
+        "minecraft-26.1" = _B0x1NheM;
+        "minecraft-26.1.1" = _B0x1NheM;
+        "minecraft-26.1.2" = _B0x1NheM;
         "minecraft-26.2-snapshot-2" = _v5FrYjAf;
         "minecraft-26.2-snapshot-3" = _v5FrYjAf;
         "minecraft-26.2-snapshot-4" = _v5FrYjAf;
@@ -589,17 +595,18 @@ let
         "minecraft-26.2-pre-6" = _Rd3pgy1M;
         "minecraft-26.2-rc-1" = _Rd3pgy1M;
         "minecraft-26.2-rc-2" = _Rd3pgy1M;
-        "minecraft-26.2" = _NdDxMz8K;
+        "minecraft-26.2" = _B0x1NheM;
         "minecraft-26.3-snapshot-1" = _Y2hpBUeD;
         "minecraft-26.3-snapshot-2" = _Y2hpBUeD;
         "minecraft-26.3-snapshot-3" = _Y2hpBUeD;
         "minecraft-26.3-snapshot-4" = _Y2hpBUeD;
         "minecraft-26.3-snapshot-5" = _Y2hpBUeD;
         "minecraft-26.3-snapshot-6" = _Y2hpBUeD;
-        "minecraft-26.3" = _ohnA57bL;
+        "minecraft-26.3" = _B0x1NheM;
         "minecraft-26.4-snapshot-1" = _ohnA57bL;
         "minecraft-26.4-snapshot-2" = _ohnA57bL;
         "minecraft-26.4-snapshot-3" = _ohnA57bL;
+        "minecraft-26.4" = _B0x1NheM;
         "pkg-1.0.0" = _TNk4VC6b;
         "pkg-1.0.1" = _ugF5QB2V;
         "pkg-1.1.0" = _qyVGpEvX;
@@ -688,7 +695,8 @@ let
         "pkg-26.2.5" = _NdDxMz8K;
         "pkg-26.3-BETA-2" = _jdjNUgRb;
         "pkg-26.3" = _ohnA57bL;
-        "default" = _ohnA57bL;
+        "pkg-26.4" = _B0x1NheM;
+        "default" = _B0x1NheM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "story-of-minecraft";

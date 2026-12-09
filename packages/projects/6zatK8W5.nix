@@ -516,6 +516,11 @@ let
             "file" = "damagetint-3.7.4+26.3.jar";
             "hash" = "sha512-wzfpakEwiD7yx5+AshAv2OdCwZoypBir4k1bIhuf3YawrSJgZEN8OOCs/vqBZX08v7VGqxLXUF3+Krp0FV8W4Q==";
         };
+        _5SfJCwwm = {
+            "id" = "5SfJCwwm";
+            "file" = "damagetint-3.7.5+26.4.jar";
+            "hash" = "sha512-8RJ0G96gv9KXt8kMJ76PO8g9Sa7TkMN4ItO/IqQbbsXWMSyOr9P+ZTYfF+p+yY2wl6KfAHXbATuiiHs6bnEO4A==";
+        };
     in {
         "HdS6AFjo" = _HdS6AFjo;
         "WZr8bpmz" = _WZr8bpmz;
@@ -620,6 +625,7 @@ let
         "ijNVCSfk" = _ijNVCSfk;
         "iUEmbeS8" = _iUEmbeS8;
         "yGAmqHSA" = _yGAmqHSA;
+        "5SfJCwwm" = _5SfJCwwm;
         "forge-1.8.9" = _HdS6AFjo;
         "fabric-1.21.1" = _RXqexzEi;
         "fabric-1.21.4" = _V4fBrmjQ;
@@ -632,6 +638,7 @@ let
         "fabric-26.1.2" = _ijNVCSfk;
         "fabric-26.2" = _iUEmbeS8;
         "fabric-26.3" = _yGAmqHSA;
+        "fabric-26.4" = _5SfJCwwm;
         "ornithe-1.8.9" = _OMa1HJkF;
         "pkg-v3.3.0" = _HdS6AFjo;
         "pkg-3.4.1-alpha.1" = _KN0BlJBC;
@@ -646,7 +653,8 @@ let
         "pkg-v3.7.2" = _cfnJv9Q1;
         "pkg-v3.7.3" = _s94Es6Sp;
         "pkg-v3.7.4" = _yGAmqHSA;
-        "default" = _yGAmqHSA;
+        "pkg-v3.7.5" = _5SfJCwwm;
+        "default" = _5SfJCwwm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "damagetint";

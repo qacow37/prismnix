@@ -151,6 +151,16 @@ let
             "file" = "nolittering-neoforge-26.3-26.3.0.1.jar";
             "hash" = "sha512-LA3/v3drIRB5mK4OVwx0LguJ741EJBxt+7SQwX0t/RlA91Fm1uBxrq4ciIKc17ajVnjrpyOnAvQsBlZKc+K2sw==";
         };
+        _3khCfsb3 = {
+            "id" = "3khCfsb3";
+            "file" = "nolittering-fabric-26.4-26.4.0.1.jar";
+            "hash" = "sha512-n3Iq+fz/qA6wF09ZwAwJu6MGI3LdiZDREcDQUbhUfumZ++hizzf8V96kgkr8mXj2AzgtzsnA/K4sw+0q2bioCg==";
+        };
+        _ZKHmTZVz = {
+            "id" = "ZKHmTZVz";
+            "file" = "nolittering-neoforge-26.4-26.4.0.1.jar";
+            "hash" = "sha512-Fejhcb5/T8VppNGwOuY9EUzaMn0ltSm0tZmTCLXtJD0TC7baStGOM4OwJ4eTZBgurYMPXk3Mvo3nmWCCqC9SHw==";
+        };
     in {
         "UxloYa6t" = _UxloYa6t;
         "pQGLLi9U" = _pQGLLi9U;
@@ -182,6 +192,8 @@ let
         "JKEQlKKd" = _JKEQlKKd;
         "jQkQHRom" = _jQkQHRom;
         "k0CdQbVh" = _k0CdQbVh;
+        "3khCfsb3" = _3khCfsb3;
+        "ZKHmTZVz" = _ZKHmTZVz;
         "fabric-1.21.5-pre1" = _UxloYa6t;
         "fabric-1.21.5-pre2" = _UxloYa6t;
         "fabric-1.21.5-pre3" = _UxloYa6t;
@@ -199,6 +211,7 @@ let
         "fabric-26.1.2" = _nn398T2N;
         "fabric-26.2" = _wDvgr9zO;
         "fabric-26.3" = _jQkQHRom;
+        "fabric-26.4" = _3khCfsb3;
         "neoforge-1.21.5" = _m8gn3WvY;
         "neoforge-1.21.6" = _nyGqhcWp;
         "neoforge-1.21.7" = _am9qHdtR;
@@ -211,6 +224,7 @@ let
         "neoforge-26.1.2" = _1IrcRfWz;
         "neoforge-26.2" = _JKEQlKKd;
         "neoforge-26.3" = _k0CdQbVh;
+        "neoforge-26.4" = _ZKHmTZVz;
         "forge-1.21.5" = _qJwlDoOG;
         "forge-1.21.6" = _aNQCUFpp;
         "forge-1.21.7" = _kFMGHwZd;
@@ -247,7 +261,9 @@ let
         "pkg-26.2.0.1+neoforge-26.2" = _JKEQlKKd;
         "pkg-26.3.0.1+fabric-26.3" = _jQkQHRom;
         "pkg-26.3.0.1+neoforge-26.3" = _k0CdQbVh;
-        "default" = _k0CdQbVh;
+        "pkg-26.4.0.1+fabric-26.4" = _3khCfsb3;
+        "pkg-26.4.0.1+neoforge-26.4" = _ZKHmTZVz;
+        "default" = _ZKHmTZVz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-littering";

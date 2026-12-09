@@ -506,6 +506,11 @@ let
             "file" = "quality_food-1.20.1-2.5.0-all.jar";
             "hash" = "sha512-zfDJjmcT48YUgyDscBmNF92lPGZ7/A1798hn2MonKeE7jsYGElVqOI91zPvPsd8p1jMN5lEnnxy+pd+ZV3sgCA==";
         };
+        _2PuYwet3 = {
+            "id" = "2PuYwet3";
+            "file" = "quality_food-1.21.1-2.4.6.jar";
+            "hash" = "sha512-8ps0xWXqMzTQ3K5iT+vBVLmxh8trfuSYQsNGzUQRUeMy3sr8bFyDh7hbWPU3Rnavor0fep/bYsfzHjhl+aXLAA==";
+        };
     in {
         "OuSdx639" = _OuSdx639;
         "wcRtlwee" = _wcRtlwee;
@@ -608,14 +613,15 @@ let
         "Y3cdEsba" = _Y3cdEsba;
         "tlG2iyXH" = _tlG2iyXH;
         "co59aDRX" = _co59aDRX;
+        "2PuYwet3" = _2PuYwet3;
         "forge-1.19.2" = _Y4vDkvA6;
         "forge-1.20" = _co59aDRX;
         "forge-1.20.1" = _co59aDRX;
         "forge-1.18.2" = _KQ2NjHLp;
         "neoforge-1.20" = _co59aDRX;
         "neoforge-1.20.1" = _co59aDRX;
-        "neoforge-1.21" = _fBMB1cPc;
-        "neoforge-1.21.1" = _fBMB1cPc;
+        "neoforge-1.21" = _2PuYwet3;
+        "neoforge-1.21.1" = _2PuYwet3;
         "neoforge-26.1.2" = _tlG2iyXH;
         "pkg-0.0.1" = _OuSdx639;
         "pkg-1.0.0" = _JkbpJ007;
@@ -675,10 +681,10 @@ let
         "pkg-2.4.3" = _Ja8x1NgV;
         "pkg-2.4.4" = _ZlbliS3h;
         "pkg-2.4.5" = _SxC3rKdX;
-        "pkg-2.4.6" = _Y3cdEsba;
+        "pkg-2.4.6" = _2PuYwet3;
         "pkg-2.4.7" = _tlG2iyXH;
         "pkg-2.5.0" = _co59aDRX;
-        "default" = _co59aDRX;
+        "default" = _2PuYwet3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quality-food";

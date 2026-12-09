@@ -66,6 +66,11 @@ let
             "file" = "betterchromakey-1.0.11.jar";
             "hash" = "sha512-eQt9mEZSZqmA/fRil1vV+GrOJSzsoXkXo9xyQlGNB/l54izV1z2PafzWUZ9FXFeJW4tDmbDNCP95bceVnCj02g==";
         };
+        _T0qCeDzi = {
+            "id" = "T0qCeDzi";
+            "file" = "betterchromakey-1.0.12.jar";
+            "hash" = "sha512-cpSXzlp3hdSmqGXnelSS3OMoaf/YCvI+/dgFK3sQo6uxQy/g+Z+ryrjqBdfYFgF0P/XqFnBmOVP7V8s1C03qQw==";
+        };
     in {
         "S8fCC4Uk" = _S8fCC4Uk;
         "OuDJKH84" = _OuDJKH84;
@@ -80,6 +85,7 @@ let
         "PQ9fANGW" = _PQ9fANGW;
         "hE76yWYX" = _hE76yWYX;
         "G5WHTq2x" = _G5WHTq2x;
+        "T0qCeDzi" = _T0qCeDzi;
         "fabric-1.21.1" = _Gz57wcxb;
         "fabric-1.21.3" = _NZvK2Ttx;
         "fabric-1.21.4" = _WfIlHQDE;
@@ -92,6 +98,7 @@ let
         "fabric-26.1.2" = _PQ9fANGW;
         "fabric-26.2" = _hE76yWYX;
         "fabric-26.3" = _G5WHTq2x;
+        "fabric-26.4" = _T0qCeDzi;
         "pkg-0.1.0" = _S8fCC4Uk;
         "pkg-0.2.0" = _OuDJKH84;
         "pkg-1.0.0" = _Gz57wcxb;
@@ -105,7 +112,8 @@ let
         "pkg-1.0.9" = _PQ9fANGW;
         "pkg-1.0.10" = _hE76yWYX;
         "pkg-1.0.11" = _G5WHTq2x;
-        "default" = _G5WHTq2x;
+        "pkg-1.0.12" = _T0qCeDzi;
+        "default" = _T0qCeDzi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-chroma-key";

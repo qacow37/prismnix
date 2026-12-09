@@ -76,6 +76,11 @@ let
             "file" = "DaysPlayed-mc26.3-1.5.0.jar";
             "hash" = "sha512-mjqi5BdTIx8QWTbQoNoDGI4xc/21r6tfxZNsoHcCLQyvSKQ2K9VZZNBmsDBoSkYjMArnqZPcqc+xtRqwSlFYVw==";
         };
+        _Q117YsaF = {
+            "id" = "Q117YsaF";
+            "file" = "DaysPlayed-mc26.4-1.6.0.jar";
+            "hash" = "sha512-7oalkwfIqj96Mq5Fj2XH+pcrHcX2dPh0etnekAPNSeiywoCNahMFqk94x+NsgONgS7YG9Neb2o4SNZIa0m6CLQ==";
+        };
     in {
         "opHqDvzQ" = _opHqDvzQ;
         "GAlUlMcF" = _GAlUlMcF;
@@ -92,6 +97,7 @@ let
         "8ODod7T9" = _8ODod7T9;
         "5mHfI6Rf" = _5mHfI6Rf;
         "ZwXLbAmp" = _ZwXLbAmp;
+        "Q117YsaF" = _Q117YsaF;
         "fabric-1.21.4" = _opHqDvzQ;
         "fabric-1.21.5" = _o5vgP0LI;
         "fabric-1.21.6" = _gLGnv6n8;
@@ -105,6 +111,7 @@ let
         "fabric-26.1.2" = _8ODod7T9;
         "fabric-26.2" = _5mHfI6Rf;
         "fabric-26.3" = _ZwXLbAmp;
+        "fabric-26.4" = _Q117YsaF;
         "pkg-1.0.0" = _opHqDvzQ;
         "pkg-1.1.0" = _GAlUlMcF;
         "pkg-1.1.1" = _o5vgP0LI;
@@ -120,7 +127,8 @@ let
         "pkg-1.4.2" = _8ODod7T9;
         "pkg-1.4.3" = _5mHfI6Rf;
         "pkg-1.5.0" = _ZwXLbAmp;
-        "default" = _ZwXLbAmp;
+        "pkg-1.6.0" = _Q117YsaF;
+        "default" = _Q117YsaF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "daysplayed";

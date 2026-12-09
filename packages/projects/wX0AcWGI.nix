@@ -91,6 +91,16 @@ let
             "file" = "Katters Structures Only Deep Blue v2.9.jar";
             "hash" = "sha512-aATBZ80dp7R6HDcbeUgiSq/amsNHrLXzTSGa4C9FdFA+y9bLnQA51MjlhvUaWaaBnpGlq2RvhFzzQbZzUHkZFQ==";
         };
+        _TMPph5Wi = {
+            "id" = "TMPph5Wi";
+            "file" = "Katters Structures Only Deep Blue v3.0.zip";
+            "hash" = "sha512-zSW8YVe/P5z5buBYcbmavyAo3ZpFVznFCOnVrKfzUZDiDKj3xqmxG6V7pYg56QrbjrytfKpa069aTiowV51JbQ==";
+        };
+        _OUQVJOSF = {
+            "id" = "OUQVJOSF";
+            "file" = "Katters Structures Only Deep Blue v3.0.jar";
+            "hash" = "sha512-s4jBOQNVQZvRE9Rl58DjmRTz8u4JZ/qbB2tt1YFL2BnxWdnmrVgSgwZ8vYVXeAnzaM/8vcwIP2j2i9N3VLM40g==";
+        };
     in {
         "XbhQaZzz" = _XbhQaZzz;
         "HtHwbWhr" = _HtHwbWhr;
@@ -110,6 +120,8 @@ let
         "PNoE629F" = _PNoE629F;
         "nb0KOM6H" = _nb0KOM6H;
         "aeu94Dn3" = _aeu94Dn3;
+        "TMPph5Wi" = _TMPph5Wi;
+        "OUQVJOSF" = _OUQVJOSF;
         "datapack-1.21.5" = _XbhQaZzz;
         "datapack-1.21.6" = _XbhQaZzz;
         "datapack-1.21.7" = _XbhQaZzz;
@@ -121,6 +133,7 @@ let
         "datapack-26.1.2" = _vWxCNV0B;
         "datapack-26.2" = _ihmOLTyn;
         "datapack-26.3" = _nb0KOM6H;
+        "datapack-26.4" = _TMPph5Wi;
         "fabric-1.21.5" = _HtHwbWhr;
         "fabric-1.21.6" = _HtHwbWhr;
         "fabric-1.21.7" = _HtHwbWhr;
@@ -132,6 +145,7 @@ let
         "fabric-26.1.2" = _pnxGTzGT;
         "fabric-26.2" = _bMfhZHoD;
         "fabric-26.3" = _aeu94Dn3;
+        "fabric-26.4" = _OUQVJOSF;
         "forge-1.21.5" = _HtHwbWhr;
         "forge-1.21.6" = _HtHwbWhr;
         "forge-1.21.7" = _HtHwbWhr;
@@ -143,6 +157,7 @@ let
         "forge-26.1.2" = _pnxGTzGT;
         "forge-26.2" = _bMfhZHoD;
         "forge-26.3" = _aeu94Dn3;
+        "forge-26.4" = _OUQVJOSF;
         "neoforge-1.21.5" = _HtHwbWhr;
         "neoforge-1.21.6" = _HtHwbWhr;
         "neoforge-1.21.7" = _HtHwbWhr;
@@ -154,6 +169,7 @@ let
         "neoforge-26.1.2" = _pnxGTzGT;
         "neoforge-26.2" = _bMfhZHoD;
         "neoforge-26.3" = _aeu94Dn3;
+        "neoforge-26.4" = _OUQVJOSF;
         "quilt-1.21.5" = _HtHwbWhr;
         "quilt-1.21.6" = _HtHwbWhr;
         "quilt-1.21.7" = _HtHwbWhr;
@@ -165,6 +181,7 @@ let
         "quilt-26.1.2" = _pnxGTzGT;
         "quilt-26.2" = _bMfhZHoD;
         "quilt-26.3" = _aeu94Dn3;
+        "quilt-26.4" = _OUQVJOSF;
         "pkg-2.3" = _XbhQaZzz;
         "pkg-2.3+mod" = _HtHwbWhr;
         "pkg-2.3a" = _qjVQCZ8c;
@@ -183,7 +200,9 @@ let
         "pkg-2.8-mod" = _PNoE629F;
         "pkg-2.9" = _nb0KOM6H;
         "pkg-2.9-mod" = _aeu94Dn3;
-        "default" = _aeu94Dn3;
+        "pkg-3.0" = _TMPph5Wi;
+        "pkg-3.0-mod" = _OUQVJOSF;
+        "default" = _OUQVJOSF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "katters-structures-deep-blue";

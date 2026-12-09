@@ -346,6 +346,16 @@ let
             "file" = "ultimate-sleep-1.4.1+26.x-plugin.jar";
             "hash" = "sha512-+FDgwGyCX42OnsQDfbgRKgMmtTn3GNW384eXe0DQwWGoVeblloFnNBWMvdWFlf/NsB+v5V8ialLFXAYA10Lb9A==";
         };
+        _mlaXeQB1 = {
+            "id" = "mlaXeQB1";
+            "file" = "ultimate-sleep-1.6.0+26.4-fabric.jar";
+            "hash" = "sha512-Ux3+I/wLszPq3Wc82n737N/x10Bzrst/oCfzVZvQDvqLNneOpsIV1HbrSoDgB45z0jUaf7/BBEEEcrJjoO4XBA==";
+        };
+        _MKsX2HNC = {
+            "id" = "MKsX2HNC";
+            "file" = "ultimate-sleep-1.6.0+26.4-neoforge.jar";
+            "hash" = "sha512-fmkEQzg10YDW9BiGpnVLYaoMF73qRaIKorTnj6sWCgyaPNgDN9GcWgm+hv+o0xFrZYZh+ba4YN6h++sCF+BFhQ==";
+        };
     in {
         "2Sd7sEBa" = _2Sd7sEBa;
         "KH1yNLKo" = _KH1yNLKo;
@@ -416,6 +426,8 @@ let
         "akn2PWbr" = _akn2PWbr;
         "6RY7JfjC" = _6RY7JfjC;
         "ektIDb6S" = _ektIDb6S;
+        "mlaXeQB1" = _mlaXeQB1;
+        "MKsX2HNC" = _MKsX2HNC;
         "bukkit-26.1" = _ektIDb6S;
         "bukkit-26.1.1" = _ektIDb6S;
         "bukkit-26.1.2" = _ektIDb6S;
@@ -548,6 +560,7 @@ let
         "fabric-26.2" = _LOLfGUMr;
         "fabric-26.3-snapshot-7" = _rtrJgFbm;
         "fabric-26.3" = _akn2PWbr;
+        "fabric-26.4" = _mlaXeQB1;
         "quilt-1.20" = _y3qJ8eJi;
         "quilt-1.20.1" = _y3qJ8eJi;
         "quilt-1.20.2" = _y3qJ8eJi;
@@ -597,6 +610,7 @@ let
         "neoforge-26.1.2" = _ssCVsn4X;
         "neoforge-26.2" = _rvllT3nr;
         "neoforge-26.3" = _6RY7JfjC;
+        "neoforge-26.4" = _MKsX2HNC;
         "pkg-1.2.0+26.x-plugin" = _2Sd7sEBa;
         "pkg-1.2.1+26.3" = _KH1yNLKo;
         "pkg-1.2.2+26.3" = _owGGHIe6;
@@ -666,7 +680,9 @@ let
         "pkg-1.4.1+26.3" = _akn2PWbr;
         "pkg-1.4.1+26.3-neoforge" = _6RY7JfjC;
         "pkg-1.4.1+26.x-plugin" = _ektIDb6S;
-        "default" = _ektIDb6S;
+        "pkg-1.6.0+26.4" = _mlaXeQB1;
+        "pkg-1.6.0+26.4-neoforge" = _MKsX2HNC;
+        "default" = _MKsX2HNC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ultimate-sleep";

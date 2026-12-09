@@ -596,6 +596,26 @@ let
             "file" = "craftgr-neoforge-2.0.0+mc26.3.jar";
             "hash" = "sha512-BZG6EO7tKk8rcgthSgJ/2ulg4R+SkaQEkh/rCTCaLOorIveVb7QR3SAlEQmhqyUPpv/Tc4ApGsbrAbVND4M4/Q==";
         };
+        _nmZSToog = {
+            "id" = "nmZSToog";
+            "file" = "craftgr-fabric-2.1.0+mc1.21.1.jar";
+            "hash" = "sha512-7ebRrPPtq1XvD1lxkV9lggKX2ZlPDwOc056w4FpqBliabixtHvezGPTj9LCJNEg/xa8YXfZKqCDAP5DYY9Rsig==";
+        };
+        _BLwbmaAo = {
+            "id" = "BLwbmaAo";
+            "file" = "craftgr-fabric-2.1.0+mc1.21.11.jar";
+            "hash" = "sha512-z4WgDG0bpB9lsRVvVBWVFCHkBbl7iKB4IqgOQFoSRsSeM4wa8JLC5PdE0a8YrK7p5iqCsK/2Z+e4GOIUb43QPQ==";
+        };
+        _xpvOuQia = {
+            "id" = "xpvOuQia";
+            "file" = "craftgr-fabric-2.1.0+mc26.3.jar";
+            "hash" = "sha512-mw0FGh635N6QQ+06gYVzuAHri/OysNdF41qT03cvv17Ag8FGPYwDhs5bgSBktdOtFLsaK/6Qn98e5peSYFP/cg==";
+        };
+        _h31Te564 = {
+            "id" = "h31Te564";
+            "file" = "craftgr-fabric-2.1.0+mc26.4.jar";
+            "hash" = "sha512-0Jz1FEcHIkMP/H+AA36qlCSCmUovhHPu1ztdPOhnDZzQycosK4ijeVNY0m6KWnMwSJsf9gTMRVKvcvKoEDuR8A==";
+        };
     in {
         "odQ0ZV24" = _odQ0ZV24;
         "8G6PyTtP" = _8G6PyTtP;
@@ -716,6 +736,10 @@ let
         "rufa4PSd" = _rufa4PSd;
         "XYx1OXwl" = _XYx1OXwl;
         "T3FPo7Sn" = _T3FPo7Sn;
+        "nmZSToog" = _nmZSToog;
+        "BLwbmaAo" = _BLwbmaAo;
+        "xpvOuQia" = _xpvOuQia;
+        "h31Te564" = _h31Te564;
         "fabric-1.16.5" = _ZLeYyhte;
         "fabric-1.17.1" = _4mpZMbsT;
         "fabric-1.18" = _pjQN2slY;
@@ -733,7 +757,7 @@ let
         "fabric-1.20.5" = _ofzM42mI;
         "fabric-1.20.6" = _tL2sSaIN;
         "fabric-1.21" = _Upwb4cg2;
-        "fabric-1.21.1" = _urtuFcan;
+        "fabric-1.21.1" = _nmZSToog;
         "fabric-1.21.2" = _o1M00dvj;
         "fabric-1.21.3" = _o1M00dvj;
         "fabric-1.21.4" = _xNMQWB2F;
@@ -743,14 +767,15 @@ let
         "fabric-1.21.8" = _ob1PDdRf;
         "fabric-1.21.9" = _pWImfdgi;
         "fabric-1.21.10" = _pWImfdgi;
-        "fabric-1.21.11" = _us26Rzpd;
+        "fabric-1.21.11" = _BLwbmaAo;
         "fabric-26.1" = _EQhChMBP;
         "fabric-26.1.1" = _EQhChMBP;
         "fabric-26.1.2" = _EQhChMBP;
         "fabric-26.2-rc-2" = _f7180xGI;
         "fabric-26.2" = _fAou24cz;
         "fabric-26.3-rc-2" = _KJIMi37n;
-        "fabric-26.3" = _az6kRSZ8;
+        "fabric-26.3" = _xpvOuQia;
+        "fabric-26.4-rc-1" = _h31Te564;
         "forge-1.16.5" = _XNBy6IjH;
         "forge-1.17.1" = _ve3fuUO8;
         "forge-1.18" = _guWt8ZbN;
@@ -777,7 +802,7 @@ let
         "quilt-1.20.5" = _ofzM42mI;
         "quilt-1.20.6" = _tL2sSaIN;
         "quilt-1.21" = _Upwb4cg2;
-        "quilt-1.21.1" = _urtuFcan;
+        "quilt-1.21.1" = _nmZSToog;
         "quilt-1.21.2" = _o1M00dvj;
         "quilt-1.21.3" = _o1M00dvj;
         "quilt-1.21.4" = _xNMQWB2F;
@@ -787,14 +812,15 @@ let
         "quilt-1.21.8" = _ob1PDdRf;
         "quilt-1.21.9" = _pWImfdgi;
         "quilt-1.21.10" = _pWImfdgi;
-        "quilt-1.21.11" = _us26Rzpd;
+        "quilt-1.21.11" = _BLwbmaAo;
         "quilt-26.1" = _EQhChMBP;
         "quilt-26.1.1" = _EQhChMBP;
         "quilt-26.1.2" = _EQhChMBP;
         "quilt-26.2-rc-2" = _f7180xGI;
         "quilt-26.2" = _fAou24cz;
         "quilt-26.3-rc-2" = _KJIMi37n;
-        "quilt-26.3" = _az6kRSZ8;
+        "quilt-26.3" = _xpvOuQia;
+        "quilt-26.4-rc-1" = _h31Te564;
         "neoforge-1.20.2" = _22BkYjQI;
         "neoforge-1.20.4" = _9WuE4tw7;
         "neoforge-1.20.5" = _cWozlBJJ;
@@ -937,7 +963,11 @@ let
         "pkg-neoforge-2.0.0-mc1.21.11" = _rufa4PSd;
         "pkg-neoforge-2.0.0-mc26.2" = _XYx1OXwl;
         "pkg-neoforge-2.0.0-mc26.3" = _T3FPo7Sn;
-        "default" = _T3FPo7Sn;
+        "pkg-fabric-2.1.0-mc1.21.1" = _nmZSToog;
+        "pkg-fabric-2.1.0-mc1.21.11" = _BLwbmaAo;
+        "pkg-fabric-2.1.0-mc26.3" = _xpvOuQia;
+        "pkg-fabric-2.1.0-mc26.4" = _h31Te564;
+        "default" = _h31Te564;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftgr";

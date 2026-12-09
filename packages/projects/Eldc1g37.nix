@@ -881,6 +881,16 @@ let
             "file" = "tcdcommons-5.10.0+fn-26.3.jar";
             "hash" = "sha512-z9HdYjVRyakgW/CqqZIpTWNX5k5Elnj9TkfhVV25K4ukuXXCCwJlxFT7QBaq+Ft9FiA6wC1dvYdMDb346xFm7Q==";
         };
+        _Kv38XPsx = {
+            "id" = "Kv38XPsx";
+            "file" = "tcdcommons-5.11.0+fn-26.4.jar";
+            "hash" = "sha512-aWaWf/mCiq7I0182dJiD/UopDgIcjc9iYQG229H+4eKcfab8F9JVGtW5giGByLmP3Fg8EAHKGoncjHWR5/NcdA==";
+        };
+        _wR4oQzFe = {
+            "id" = "wR4oQzFe";
+            "file" = "tcdcommons-5.11.0+fn-26.4.jar";
+            "hash" = "sha512-h3XoT/E8vv6GjrorvUkrMd0YZS16d7gQ020guqf/+Z0mTPaQIuEj6XK81P/Ut9bpNyl+Cws8333VHAMfZuVBRg==";
+        };
     in {
         "LTzuOBR9" = _LTzuOBR9;
         "zqYM256z" = _zqYM256z;
@@ -1058,6 +1068,8 @@ let
         "E1clGRzb" = _E1clGRzb;
         "gXEcThmZ" = _gXEcThmZ;
         "Ux3EBNKE" = _Ux3EBNKE;
+        "Kv38XPsx" = _Kv38XPsx;
+        "wR4oQzFe" = _wR4oQzFe;
         "fabric-1.18.2" = _3ozJR9Wg;
         "fabric-1.19.2" = _TDJYcvSZ;
         "fabric-1.19.3" = _o6Y39pqg;
@@ -1087,6 +1099,7 @@ let
         "fabric-26.1.2" = _uSpV2sxA;
         "fabric-26.2" = _NM3aWYRR;
         "fabric-26.3" = _Ux3EBNKE;
+        "fabric-26.4" = _wR4oQzFe;
         "forge-1.18.2" = _Jf38xzKF;
         "forge-1.19.2" = _ziv1qJtR;
         "quilt-1.20" = _2mfYVOhd;
@@ -1118,6 +1131,7 @@ let
         "neoforge-26.2" = _NM3aWYRR;
         "neoforge-26.3" = _Ux3EBNKE;
         "neoforge-1.21.1" = _mro8KOYg;
+        "neoforge-26.4" = _wR4oQzFe;
         "pkg-v1.0+1.18.2" = _LTzuOBR9;
         "pkg-v1.0+1.19.2" = _zqYM256z;
         "pkg-v2.0+1.18.2" = _CqxoRbpQ;
@@ -1293,7 +1307,9 @@ let
         "pkg-5.9.0+fn-26.3" = _E1clGRzb;
         "pkg-5.9.1+fn-26.3" = _gXEcThmZ;
         "pkg-5.10.0+fn-26.3" = _Ux3EBNKE;
-        "default" = _Ux3EBNKE;
+        "pkg-5.11.0+fn-26.4" = _Kv38XPsx;
+        "pkg-5.11.0+fn-26.4-rev.1" = _wR4oQzFe;
+        "default" = _wR4oQzFe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tcdcommons";

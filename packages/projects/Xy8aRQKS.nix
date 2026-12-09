@@ -1841,6 +1841,11 @@ let
             "file" = "physics-mod-3.2.7-mc-26.4-fabric.jar";
             "hash" = "sha512-KhJHQeScOTY/aw6vw2wnktd5jHF3rXEsBnt1eD2Mw/GxNH4dZF7UQNa/+heGn3qIUCLZHh9ofSoVTqD3XvhEiA==";
         };
+        _n1EXxH98 = {
+            "id" = "n1EXxH98";
+            "file" = "physics-mod-3.2.7-mc-26.4-neoforge.jar";
+            "hash" = "sha512-QCqjndwqIeTXqP0uAu6Qy42TaG1C4FW8eY4jeR0ZwIB2EFS4w3AoSRoxAR2XTvMPoLBiUvxjg8ETXr3mqzcrBg==";
+        };
     in {
         "qBCMrSKV" = _qBCMrSKV;
         "hXAUGz57" = _hXAUGz57;
@@ -2210,6 +2215,7 @@ let
         "vJmCYRr3" = _vJmCYRr3;
         "GzJiQkYg" = _GzJiQkYg;
         "1ltJzrXx" = _1ltJzrXx;
+        "n1EXxH98" = _n1EXxH98;
         "fabric-1.18.2" = _tfJjgLZC;
         "fabric-1.16.5" = _zrY7WNa3;
         "fabric-1.19" = _H8zkqjX7;
@@ -2458,6 +2464,7 @@ let
         "neoforge-26.1.2" = _l7cMlLtb;
         "neoforge-26.2" = _qJGwNXcl;
         "neoforge-26.3" = _AxFIYgGw;
+        "neoforge-26.4" = _n1EXxH98;
         "pkg-2.9.2" = _UqiPFyNf;
         "pkg-2.6.9" = _bV6diC1t;
         "pkg-2.9.3" = _61F5faTv;
@@ -2549,8 +2556,8 @@ let
         "pkg-3.0.35" = _iVnZdLtE;
         "pkg-3.2.6" = _jat4zmqY;
         "pkg-3.0.36" = _FFGA3jMB;
-        "pkg-3.2.7" = _1ltJzrXx;
-        "default" = _1ltJzrXx;
+        "pkg-3.2.7" = _n1EXxH98;
+        "default" = _n1EXxH98;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "physicsmod";

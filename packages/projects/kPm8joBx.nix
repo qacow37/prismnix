@@ -56,6 +56,11 @@ let
             "file" = "spotifier-11.0.0.jar";
             "hash" = "sha512-6iTdD7F5GhEeb2SU9j/BThMTzwLHOlUD9vLCGS6bs7u5j5tqmyoPC7CS47cc0J5yTN/NR06X36PeJ4+9/llrHQ==";
         };
+        _JwW7DK71 = {
+            "id" = "JwW7DK71";
+            "file" = "spotifier-11.0.0.jar";
+            "hash" = "sha512-8AVndNq6qN5go7p/a1oTsH4oIPKzZCdfNNJ2ay+WJAAebyx3KrG58pbCqXSD407JIEAtM6Iub+bOmNM0UXL5sw==";
+        };
     in {
         "t3NvEPwA" = _t3NvEPwA;
         "b671QQmi" = _b671QQmi;
@@ -68,6 +73,7 @@ let
         "KkcG8uol" = _KkcG8uol;
         "yO8CA4No" = _yO8CA4No;
         "D9J9YCbR" = _D9J9YCbR;
+        "JwW7DK71" = _JwW7DK71;
         "fabric-1.21.9" = _jhPXX1qW;
         "fabric-1.21.10" = _jhPXX1qW;
         "fabric-1.21.11" = _LsdcKU8W;
@@ -91,6 +97,7 @@ let
         "fabric-26.2-rc-2" = _gtwD9HMx;
         "fabric-26.2" = _yO8CA4No;
         "fabric-26.3" = _D9J9YCbR;
+        "fabric-26.4" = _JwW7DK71;
         "pkg-9.0.0-rc1" = _t3NvEPwA;
         "pkg-9.0.0-rc2" = _b671QQmi;
         "pkg-9.0.0-1.21.9" = _jhPXX1qW;
@@ -102,7 +109,8 @@ let
         "pkg-10.0.1-26.2" = _KkcG8uol;
         "pkg-11.0.0-26.2" = _yO8CA4No;
         "pkg-11.0.0-26.3" = _D9J9YCbR;
-        "default" = _D9J9YCbR;
+        "pkg-11.0.00-26.4" = _JwW7DK71;
+        "default" = _JwW7DK71;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spotifier";

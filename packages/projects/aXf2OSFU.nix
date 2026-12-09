@@ -696,6 +696,11 @@ let
             "file" = "ok_zoomer-neo-16.0.0-beta.3.jar";
             "hash" = "sha512-uDxm3/zzWCRqo/Jm9uFE0tD40ucLVAywV6SIS6AG5Lp3+iLqGQvwRFEj7zp/o9EQgFCSQrrI+jGXlvf0syTkow==";
         };
+        _L2U9vHX0 = {
+            "id" = "L2U9vHX0";
+            "file" = "ok_zoomer-20.0.0-beta.1.jar";
+            "hash" = "sha512-PjVqnQTSZ3CqgBdrykB+3Rqn8sJqA/6wr9L9voTLazBdLf8CERZcB0oHQleqs5Eg+foekxzboq9vY5YO78VoVg==";
+        };
     in {
         "KK5vv9Ca" = _KK5vv9Ca;
         "78Hjm4bd" = _78Hjm4bd;
@@ -836,6 +841,7 @@ let
         "2LEV4zNa" = _2LEV4zNa;
         "ddlK4Q2U" = _ddlK4Q2U;
         "uy9LyAL5" = _uy9LyAL5;
+        "L2U9vHX0" = _L2U9vHX0;
         "fabric-1.16.2" = _L7TmfftT;
         "fabric-1.15" = _78Hjm4bd;
         "fabric-1.15.1" = _78Hjm4bd;
@@ -911,6 +917,7 @@ let
         "fabric-26.3-rc-2" = _JBjgPuHH;
         "fabric-26.3-rc-3" = _JBjgPuHH;
         "fabric-26.3" = _g9ICu3fu;
+        "fabric-26.4" = _L2U9vHX0;
         "quilt-1.18.2" = _nu6gjAtJ;
         "quilt-1.19" = _vNZwWPKn;
         "quilt-1.19.1" = _vNZwWPKn;
@@ -994,6 +1001,7 @@ let
         "neoforge-26.3-rc-2" = _JBjgPuHH;
         "neoforge-26.3-rc-3" = _JBjgPuHH;
         "neoforge-26.3" = _g9ICu3fu;
+        "neoforge-26.4" = _L2U9vHX0;
         "forge-1.20.1" = _8M3vtEOe;
         "pkg-4.0.0+1.16.2" = _KK5vv9Ca;
         "pkg-4.0.0+1.15.2" = _78Hjm4bd;
@@ -1134,7 +1142,8 @@ let
         "pkg-17.0.0-beta.7" = _2LEV4zNa;
         "pkg-16.0.0-beta.3+fabric" = _ddlK4Q2U;
         "pkg-16.0.0-beta.3+neo" = _uy9LyAL5;
-        "default" = _uy9LyAL5;
+        "pkg-20.0.0-beta.1" = _L2U9vHX0;
+        "default" = _L2U9vHX0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ok-zoomer";

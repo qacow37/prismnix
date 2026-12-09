@@ -16,19 +16,27 @@ let
             "file" = "blood_moon_resourcepack_26.3.zip";
             "hash" = "sha512-5gVUem+vOUOCIcUVUFxMKhzwCDjvUC/DNj8AoKIArXfdEt49q6Kh2w5MggzADO6EKbLtGtl0gJY/HdgY2PqzmQ==";
         };
+        _BW05bH6D = {
+            "id" = "BW05bH6D";
+            "file" = "ks_blood_moon_resourcepack_26.4.zip";
+            "hash" = "sha512-k+SW3r/gvxsLIi7mv9BT36jOZsubtmrXFI/THVed5G06zV/OsOZMoaO2C364obgpr8ghGkB2nyNPvyrLQmzvKA==";
+        };
     in {
         "OlKZWFTP" = _OlKZWFTP;
         "6iv1SfaM" = _6iv1SfaM;
         "EIGdlYzO" = _EIGdlYzO;
+        "BW05bH6D" = _BW05bH6D;
         "minecraft-26.1" = _OlKZWFTP;
         "minecraft-26.1.1" = _OlKZWFTP;
         "minecraft-26.1.2" = _OlKZWFTP;
         "minecraft-26.2" = _6iv1SfaM;
         "minecraft-26.3" = _EIGdlYzO;
+        "minecraft-26.4" = _BW05bH6D;
         "pkg-26.1" = _OlKZWFTP;
         "pkg-26.2" = _6iv1SfaM;
         "pkg-26.3" = _EIGdlYzO;
-        "default" = _EIGdlYzO;
+        "pkg-26.4" = _BW05bH6D;
+        "default" = _BW05bH6D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blood-moon-resourcepack";

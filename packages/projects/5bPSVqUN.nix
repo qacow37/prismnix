@@ -81,6 +81,11 @@ let
             "file" = "Shaderless Fullbright.zip";
             "hash" = "sha512-atyBHyKbUk+1j+eCd1MLuZXQEFPc6z3tEs8qcSfhdEfk8aXRbPCV68VZvOCfXMvAgZfFrec7AwgmMUbApQy2ng==";
         };
+        _om6B964x = {
+            "id" = "om6B964x";
+            "file" = "Shaderless Fullbright.zip";
+            "hash" = "sha512-d9V1ncF/lfunjWUsEcdHgrIEMy45wf91zfujDghj/qGtsFTkfGjQoOw6Pd6L6ClOxpnHWV3c7FIZYTvXAayuPg==";
+        };
     in {
         "4Z9VuhLE" = _4Z9VuhLE;
         "XGkcqq6Z" = _XGkcqq6Z;
@@ -98,6 +103,7 @@ let
         "5CSfmh6k" = _5CSfmh6k;
         "ncUBvAs2" = _ncUBvAs2;
         "ZiIhTT2G" = _ZiIhTT2G;
+        "om6B964x" = _om6B964x;
         "minecraft-24w33a" = _XGkcqq6Z;
         "minecraft-24w34a" = _XGkcqq6Z;
         "minecraft-24w35a" = _XGkcqq6Z;
@@ -145,6 +151,7 @@ let
         "minecraft-26.1.2" = _5CSfmh6k;
         "minecraft-26.2" = _ncUBvAs2;
         "minecraft-26.3" = _ZiIhTT2G;
+        "minecraft-26.4" = _om6B964x;
         "pkg-1" = _4Z9VuhLE;
         "pkg-1.1" = _XGkcqq6Z;
         "pkg-1.2" = _lDMDtm9i;
@@ -161,7 +168,8 @@ let
         "pkg-1.7" = _5CSfmh6k;
         "pkg-26.2" = _ncUBvAs2;
         "pkg-26.3" = _ZiIhTT2G;
-        "default" = _ZiIhTT2G;
+        "pkg-26.4" = _om6B964x;
+        "default" = _om6B964x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shaderless-fullbright";

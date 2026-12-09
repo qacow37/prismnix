@@ -31,6 +31,11 @@ let
             "file" = "funvisuals-2.0-release.jar";
             "hash" = "sha512-gozXTo7W3/hCADuZT8a3KWFIhu4aczR/4a0M3HCS0hQs+2T/TPHL4XKMYMaufp1NeDtWDnUxL9mIFaZhJbkfug==";
         };
+        _Ek1EQ4UO = {
+            "id" = "Ek1EQ4UO";
+            "file" = "FunVisuals-1.0.jar";
+            "hash" = "sha512-DToTmgPOM7Yit5j2YdSMUemns+CQGB5og6EozX7HabPD5XXzZeMHTisI9YmmFpQ449Ew9j3Je49fiMUUCsXtsQ==";
+        };
     in {
         "5TWr2hFl" = _5TWr2hFl;
         "BGDNdXwU" = _BGDNdXwU;
@@ -38,14 +43,17 @@ let
         "gGRT6s8b" = _gGRT6s8b;
         "lFWpd3l7" = _lFWpd3l7;
         "2L9EJ8T7" = _2L9EJ8T7;
+        "Ek1EQ4UO" = _Ek1EQ4UO;
         "fabric-1.21.4" = _2L9EJ8T7;
+        "fabric-1.21.11" = _Ek1EQ4UO;
         "pkg-1.0-beta" = _5TWr2hFl;
         "pkg-1.01-beta" = _BGDNdXwU;
         "pkg-1.1-beta" = _M5FiIHDT;
         "pkg-1.2-beta" = _gGRT6s8b;
         "pkg-1.3-beta" = _lFWpd3l7;
         "pkg-2.0" = _2L9EJ8T7;
-        "default" = _2L9EJ8T7;
+        "pkg-recode" = _Ek1EQ4UO;
+        "default" = _Ek1EQ4UO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "funvisuals";

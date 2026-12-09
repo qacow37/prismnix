@@ -151,6 +151,16 @@ let
             "file" = "Masonry-neoforge-26.2-0.7.0.jar";
             "hash" = "sha512-ZFfTOQk8U1ppot7dK4KEPRNA+YWXERqdLq4rYIauwDA4ikAoqKWj1GgGZM0X5oFczyL6Q9xPPpl7m2nwrKKgcw==";
         };
+        _8yWsXeA5 = {
+            "id" = "8yWsXeA5";
+            "file" = "Masonry-fabric-26.2-0.7.1.jar";
+            "hash" = "sha512-mNZKAV1PzlamSyIZGRth3BMc5UTcuJpZzQ/jP+h70TYOx7LQ/XtcNjRBcUUqT79irc1+Zf+wEjhSc5zUXyImcg==";
+        };
+        _mzwTMxgd = {
+            "id" = "mzwTMxgd";
+            "file" = "Masonry-neoforge-26.2-0.7.1.jar";
+            "hash" = "sha512-WTk1tI0mUi6AxYUfJ7CkOAwq7u0i6ZYZsHjqNGE9YJORK6DeBwI3nxZPNzoCn8fZZPOVmv5K4+ALuicKKImx/A==";
+        };
     in {
         "HWYEPXeX" = _HWYEPXeX;
         "qKBWbADB" = _qKBWbADB;
@@ -182,6 +192,8 @@ let
         "IPMBpCWP" = _IPMBpCWP;
         "ruvLPH59" = _ruvLPH59;
         "1QkUL1hn" = _1QkUL1hn;
+        "8yWsXeA5" = _8yWsXeA5;
+        "mzwTMxgd" = _mzwTMxgd;
         "forge-1.14.4" = _qKBWbADB;
         "forge-1.15.2" = _moBADDu4;
         "forge-1.16.1" = _YzAk6wXq;
@@ -208,8 +220,8 @@ let
         "neoforge-26.1" = _mZGJhsD7;
         "neoforge-26.1.1" = _mZGJhsD7;
         "neoforge-26.1.2" = _mZGJhsD7;
-        "neoforge-26.2" = _1QkUL1hn;
-        "neoforge-26.3" = _1QkUL1hn;
+        "neoforge-26.2" = _mzwTMxgd;
+        "neoforge-26.3" = _mzwTMxgd;
         "fabric-1.20.4" = _7yfoYsz9;
         "fabric-1.21" = _9355IWS5;
         "fabric-1.21.1" = _dvyRhDUZ;
@@ -224,8 +236,8 @@ let
         "fabric-26.1" = _IPMBpCWP;
         "fabric-26.1.1" = _IPMBpCWP;
         "fabric-26.1.2" = _IPMBpCWP;
-        "fabric-26.2" = _ruvLPH59;
-        "fabric-26.3" = _ruvLPH59;
+        "fabric-26.2" = _8yWsXeA5;
+        "fabric-26.3" = _8yWsXeA5;
         "pkg-0.3.1" = _HWYEPXeX;
         "pkg-0.3.3" = _qKBWbADB;
         "pkg-0.3.4" = _moBADDu4;
@@ -240,7 +252,8 @@ let
         "pkg-0.5.5" = _vPuJ2BSa;
         "pkg-0.6.0" = _IPMBpCWP;
         "pkg-0.7.0" = _1QkUL1hn;
-        "default" = _1QkUL1hn;
+        "pkg-0.7.1" = _mzwTMxgd;
+        "default" = _mzwTMxgd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tm-masonry";

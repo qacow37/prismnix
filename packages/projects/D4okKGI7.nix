@@ -36,6 +36,11 @@ let
             "file" = "LocatorTriangulation-1.5.0+mc26.3-fabric.jar";
             "hash" = "sha512-wF8aKJ97zPCZu0k7eZpfkqZp3E+YHLVqs3RNlEMvSks20X7hGMKrU92VUPVU8Ow2EEh9NnY6RWrLlZPwvGkgWQ==";
         };
+        _CnsbZbKK = {
+            "id" = "CnsbZbKK";
+            "file" = "LocatorTriangulation-1.6.0+mc26.4-fabric.jar";
+            "hash" = "sha512-1Qb2EORFkrGyYcHh0p1zQuW4bZjtwxdVwtNb3gycKEiXQSop6kPNUfmlnNDHaN/CuJ8ATk54NjsYsvGUYCVZJw==";
+        };
     in {
         "e8Zejd0C" = _e8Zejd0C;
         "7p9z4jL5" = _7p9z4jL5;
@@ -44,6 +49,7 @@ let
         "9AFEGKqS" = _9AFEGKqS;
         "scEVrfEV" = _scEVrfEV;
         "9CbR48aA" = _9CbR48aA;
+        "CnsbZbKK" = _CnsbZbKK;
         "fabric-1.21.8" = _7p9z4jL5;
         "fabric-1.21.10" = _RHCobTaQ;
         "fabric-1.21.11" = _8gfFHAF8;
@@ -52,6 +58,7 @@ let
         "fabric-26.1.2" = _9AFEGKqS;
         "fabric-26.2" = _scEVrfEV;
         "fabric-26.3" = _9CbR48aA;
+        "fabric-26.4" = _CnsbZbKK;
         "pkg-1.0.0" = _e8Zejd0C;
         "pkg-1.1.0+mc1.21.8-fabric" = _7p9z4jL5;
         "pkg-1.1.0+mc1.21.10-fabric" = _RHCobTaQ;
@@ -59,7 +66,8 @@ let
         "pkg-1.3.0+mc26.1-fabric" = _9AFEGKqS;
         "pkg-1.4.0+mc26.2-fabric" = _scEVrfEV;
         "pkg-1.5.0+mc26.3-fabric" = _9CbR48aA;
-        "default" = _9CbR48aA;
+        "pkg-1.6.0+mc26.4-fabric" = _CnsbZbKK;
+        "default" = _CnsbZbKK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "locator-triangulation";

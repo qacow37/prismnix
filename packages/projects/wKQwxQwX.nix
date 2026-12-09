@@ -116,6 +116,11 @@ let
             "file" = "yescheat-26.3.0.jar";
             "hash" = "sha512-FIhxHjC0zfe61qybxUqvJhq+Ud6r7QjYZADBX8EmEdVoSnr1DsP7AlKGefhaGP4Immv7X3WGPYSdjIv0QBEMAA==";
         };
+        _bKk0pcAN = {
+            "id" = "bKk0pcAN";
+            "file" = "yescheat-26.4.0.jar";
+            "hash" = "sha512-6OY+eepLU6845MO7yl3YV5BXdxkhA0IhhWp2bCl3wTQkHvOimGhesdD0nJO6WNKfMgU7ur+6BHJNZaYE3YB41g==";
+        };
     in {
         "pcN9fCvL" = _pcN9fCvL;
         "kybSMT3C" = _kybSMT3C;
@@ -140,6 +145,7 @@ let
         "jU4qPU41" = _jU4qPU41;
         "uyYdYNuB" = _uyYdYNuB;
         "KtR7r6WC" = _KtR7r6WC;
+        "bKk0pcAN" = _bKk0pcAN;
         "fabric-1.19" = _pcN9fCvL;
         "fabric-1.19.1" = _kybSMT3C;
         "fabric-1.19.2" = _NYerJHXZ;
@@ -169,6 +175,7 @@ let
         "fabric-26.1.2" = _jU4qPU41;
         "fabric-26.2" = _uyYdYNuB;
         "fabric-26.3" = _KtR7r6WC;
+        "fabric-26.4" = _bKk0pcAN;
         "pkg-1.5.0" = _pcN9fCvL;
         "pkg-1.5.1" = _kybSMT3C;
         "pkg-1.5.2" = _NYerJHXZ;
@@ -192,7 +199,8 @@ let
         "pkg-26.1.0" = _jU4qPU41;
         "pkg-26.2.0" = _uyYdYNuB;
         "pkg-26.3.0" = _KtR7r6WC;
-        "default" = _KtR7r6WC;
+        "pkg-26.4.0" = _bKk0pcAN;
+        "default" = _bKk0pcAN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yescheat";

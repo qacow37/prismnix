@@ -221,6 +221,11 @@ let
             "file" = "cookeymod-vanilla-1.7.20+26.3.jar";
             "hash" = "sha512-Msldru5RYhZfN/0/I3nJnoIu71fHkUFimJix+RQ3fVyCVBbMoT4tJDJc3JaCak8xPo30ia3zz1peQ1MmN9Zt9A==";
         };
+        _Ax3ck3Gi = {
+            "id" = "Ax3ck3Gi";
+            "file" = "cookeymod-vanilla-1.7.20+26.4.jar";
+            "hash" = "sha512-luhvPuv/PK6Ysoo4JlI/0ak3yBBuqzflm9tKKsUKWqPtgNFDsa3/2Uza4zMOvESjzduXGASYzzXS7bhdELMdeQ==";
+        };
     in {
         "W7DG585q" = _W7DG585q;
         "JQHy2zBi" = _JQHy2zBi;
@@ -266,6 +271,7 @@ let
         "1RRJHnct" = _1RRJHnct;
         "9OJ8Fyrc" = _9OJ8Fyrc;
         "ZDjpbs8w" = _ZDjpbs8w;
+        "Ax3ck3Gi" = _Ax3ck3Gi;
         "fabric-1.19.4" = _W7DG585q;
         "fabric-1.20.1" = _b4c7A6FT;
         "fabric-1.20.2" = _DlFZsLYL;
@@ -290,6 +296,7 @@ let
         "fabric-26.1.2" = _1RRJHnct;
         "fabric-26.2" = _9OJ8Fyrc;
         "fabric-26.3" = _ZDjpbs8w;
+        "fabric-26.4" = _Ax3ck3Gi;
         "pkg-1.7.1+1.19.4" = _W7DG585q;
         "pkg-1.7.2+1.20.1" = _JQHy2zBi;
         "pkg-1.7.2+1.20.2" = _c0j7ByNu;
@@ -334,7 +341,8 @@ let
         "pkg-1.7.20+26.1.2" = _1RRJHnct;
         "pkg-1.7.20+26.2" = _9OJ8Fyrc;
         "pkg-1.7.20+26.3" = _ZDjpbs8w;
-        "default" = _ZDjpbs8w;
+        "pkg-1.7.20+26.4" = _Ax3ck3Gi;
+        "default" = _Ax3ck3Gi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cookeymod";

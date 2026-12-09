@@ -136,6 +136,11 @@ let
             "file" = "advancements_search-1.3.1+fabric-mc26.3.jar";
             "hash" = "sha512-O6XUr/Zni1Td2LFpENRk8omvPIRpCSFTSSg7VG6VM6b5d5NajLUlkmAvGLfVDzgkWRBFx6vRHDPDBRN5FeA/FA==";
         };
+        _UMfdMMsH = {
+            "id" = "UMfdMMsH";
+            "file" = "advancements-search-1.3.1.jar";
+            "hash" = "sha512-7zxk4FaCKKyVfTh4rgpbwzEiYPS/ap74zscxcK7Z4BH7ia2rXS5SyJfxPSUXFES1Bxp1Sz7fN32RhwWjkmZSYQ==";
+        };
     in {
         "dxKdmql2" = _dxKdmql2;
         "FSTfmpme" = _FSTfmpme;
@@ -164,6 +169,7 @@ let
         "1jP5A4I0" = _1jP5A4I0;
         "v8fs0Kaj" = _v8fs0Kaj;
         "mFc7amLp" = _mFc7amLp;
+        "UMfdMMsH" = _UMfdMMsH;
         "fabric-1.17" = _dxKdmql2;
         "fabric-1.17.1" = _dxKdmql2;
         "fabric-1.18" = _FSTfmpme;
@@ -207,12 +213,13 @@ let
         "fabric-26.1.2" = _1jP5A4I0;
         "fabric-26.2" = _v8fs0Kaj;
         "fabric-26.3" = _mFc7amLp;
+        "fabric-26.4" = _UMfdMMsH;
         "pkg-1.0" = _uxv9eWfv;
         "pkg-1.1" = _hekKu7pn;
         "pkg-1.2" = _Yb8YsfzI;
         "pkg-1.3" = _v8fs0Kaj;
-        "pkg-1.3.1" = _mFc7amLp;
-        "default" = _mFc7amLp;
+        "pkg-1.3.1" = _UMfdMMsH;
+        "default" = _UMfdMMsH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advancements-search";

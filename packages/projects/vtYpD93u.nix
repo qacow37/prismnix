@@ -71,6 +71,11 @@ let
             "file" = "vanillaconfig-1.2.18+26.3.jar";
             "hash" = "sha512-tKkd2juSyG4zphwqj3NkWj/P7B5AScXtU2k2PIOUrlY4qUmvHRikMYTnmAVX55tn4BKYbIsPaK9WxgaRrtKNPA==";
         };
+        _IE6IXyAW = {
+            "id" = "IE6IXyAW";
+            "file" = "vanillaconfig-1.2.19+26.4.jar";
+            "hash" = "sha512-nl7szDOV/s6mkYu+blby7B88UR3enFrpZigHRbi5XAI1eKXoRlohwLYEGTulPikY8f6l3ZTUiCuQiBL9Pxc7Lw==";
+        };
     in {
         "s0Sz2kpr" = _s0Sz2kpr;
         "r2mBFDcH" = _r2mBFDcH;
@@ -86,6 +91,7 @@ let
         "piYMQdZ3" = _piYMQdZ3;
         "NE76jYRD" = _NE76jYRD;
         "lCymx8GV" = _lCymx8GV;
+        "IE6IXyAW" = _IE6IXyAW;
         "fabric-1.19.3" = _s0Sz2kpr;
         "fabric-1.19.4" = _r2mBFDcH;
         "fabric-1.20" = _eaQSZDjj;
@@ -112,6 +118,7 @@ let
         "fabric-26.1.2" = _piYMQdZ3;
         "fabric-26.2" = _NE76jYRD;
         "fabric-26.3" = _lCymx8GV;
+        "fabric-26.4" = _IE6IXyAW;
         "pkg-1.19.3-v1.2.6" = _s0Sz2kpr;
         "pkg-1.2.7+1.19.4" = _r2mBFDcH;
         "pkg-1.20-v1.2.7" = _eaQSZDjj;
@@ -126,7 +133,8 @@ let
         "pkg-1.2.16+26.1" = _piYMQdZ3;
         "pkg-1.2.17+26.2" = _NE76jYRD;
         "pkg-1.2.18+26.3" = _lCymx8GV;
-        "default" = _lCymx8GV;
+        "pkg-1.2.19+26.4" = _IE6IXyAW;
+        "default" = _IE6IXyAW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanillaconfig";

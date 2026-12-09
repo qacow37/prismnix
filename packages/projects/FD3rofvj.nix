@@ -1946,6 +1946,16 @@ let
             "file" = "bettercoppergolem-NEOFORGE-2.8.2-26.3.jar";
             "hash" = "sha512-pJHa9JcuiKgXfPNzN5JhdQFIiiPecbO2atSwQXYbZarzL7QMUTp0Gq0okaZSinwTKQFxHjTc40UEKesEDaBeZg==";
         };
+        _qG8KtCpt = {
+            "id" = "qG8KtCpt";
+            "file" = "bettercoppergolem-FABRIC-2.8.2-26.4.jar";
+            "hash" = "sha512-+pJZcPEiWWTHyHTCzyDX72xa6el1yDqj4eLmFb0YLtv+6Jqk61bqGbPEVxYQZmEaC5HhayUSupB3JQgrLNFgMQ==";
+        };
+        _Qc9H99fp = {
+            "id" = "Qc9H99fp";
+            "file" = "bettercoppergolem-NEOFORGE-2.8.2-26.4.jar";
+            "hash" = "sha512-2as10H3iLHaEh54l3/FMpBi+FdCaNiBXo4OoCWcFUCKoliQKEj4WIX9V9fRCGeF/U+8FvKVDl+RnRLmR/9QfSw==";
+        };
     in {
         "OXonldrw" = _OXonldrw;
         "QH8WohQ0" = _QH8WohQ0;
@@ -2336,6 +2346,8 @@ let
         "wqshj7so" = _wqshj7so;
         "FJcldnYO" = _FJcldnYO;
         "7iTz3KUj" = _7iTz3KUj;
+        "qG8KtCpt" = _qG8KtCpt;
+        "Qc9H99fp" = _Qc9H99fp;
         "fabric-1.21.10" = _GHxgz7rC;
         "fabric-1.21.11" = _malluUGD;
         "fabric-26.1.2" = _XaobFTE5;
@@ -2345,6 +2357,7 @@ let
         "fabric-26.1.1" = _8ND3aQ90;
         "fabric-26.1" = _BOeRC60x;
         "fabric-26.3" = _451mh8nk;
+        "fabric-26.4" = _qG8KtCpt;
         "quilt-1.21.10" = _GHxgz7rC;
         "quilt-1.21.11" = _malluUGD;
         "quilt-26.1.2" = _XaobFTE5;
@@ -2354,6 +2367,7 @@ let
         "quilt-26.1.1" = _8ND3aQ90;
         "quilt-26.1" = _BOeRC60x;
         "quilt-26.3" = _451mh8nk;
+        "quilt-26.4" = _qG8KtCpt;
         "forge-1.21.10" = _ktaxXq1m;
         "forge-1.21.11" = _DZHIdmPo;
         "forge-1.21.9" = _fopTTC1b;
@@ -2370,6 +2384,7 @@ let
         "neoforge-26.1.2" = _knVkzBPK;
         "neoforge-26.1" = _wqshj7so;
         "neoforge-26.3" = _7iTz3KUj;
+        "neoforge-26.4" = _Qc9H99fp;
         "pkg-1.0.0-1.21.10" = _FNDJDqGB;
         "pkg-1.0.1-1.21.10" = _p87llcun;
         "pkg-1.1.0-1.21.10" = _a7bjr4nj;
@@ -2749,7 +2764,9 @@ let
         "pkg-2.8.2+neoforge-26.1" = _wqshj7so;
         "pkg-2.8.2+neoforge-26.2" = _FJcldnYO;
         "pkg-2.8.2+neoforge-26.3" = _7iTz3KUj;
-        "default" = _7iTz3KUj;
+        "pkg-2.8.2+fabric-26.4" = _qG8KtCpt;
+        "pkg-2.8.2+neoforge-26.4" = _Qc9H99fp;
+        "default" = _Qc9H99fp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-copper-golem";

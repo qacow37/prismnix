@@ -271,6 +271,11 @@ let
             "file" = "hearts_green-1.1.0-mc26.3.zip";
             "hash" = "sha512-vWmd3tolfcdyPg882KawAh9G1HO7BWa9snfA4OLGGApmIa2BEuboDla6q0+ZJO5YUcxfcef0O2jriGS0xBdU9g==";
         };
+        _PF7A2VIP = {
+            "id" = "PF7A2VIP";
+            "file" = "hearts_green-1.1.0-mc26.4.zip";
+            "hash" = "sha512-EYYlOZIGzFOiPhx5dPdniH/ohIfusYQOLhpnx9WoVuqgM56+GUbSvk4d2mu+Z5cOuW7jQIXkuqTgTrJSblsq6Q==";
+        };
     in {
         "buQhJsJK" = _buQhJsJK;
         "KjjciuFi" = _KjjciuFi;
@@ -326,6 +331,7 @@ let
         "HeNDTnnQ" = _HeNDTnnQ;
         "TTuDdozD" = _TTuDdozD;
         "DizzzJyt" = _DizzzJyt;
+        "PF7A2VIP" = _PF7A2VIP;
         "minecraft-1.20.2" = _3fjeYaUv;
         "minecraft-1.20.3" = _TrbFwh4P;
         "minecraft-1.20.4" = _9DyiDaJZ;
@@ -348,10 +354,11 @@ let
         "minecraft-26.1.1" = _HeNDTnnQ;
         "minecraft-26.1.2" = _TTuDdozD;
         "minecraft-26.3" = _DizzzJyt;
+        "minecraft-26.4" = _PF7A2VIP;
         "pkg-1.0.0" = _2vCzXT3G;
         "pkg-1.0.1" = _rI6nx8mE;
-        "pkg-1.1.0" = _DizzzJyt;
-        "default" = _DizzzJyt;
+        "pkg-1.1.0" = _PF7A2VIP;
+        "default" = _PF7A2VIP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-collective-green-hearts";

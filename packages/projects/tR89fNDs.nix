@@ -21,17 +21,24 @@ let
             "file" = "safepets-1.0.3.jar";
             "hash" = "sha512-ReuR8l57L9951sqpYRNDEx7hFfHE9ufa9ijpdZ8LE0NRNmoaqpi5sOFf53vmHmgHe2SuYMdmNk6kwcAEwyI/gQ==";
         };
+        _G8BvqPht = {
+            "id" = "G8BvqPht";
+            "file" = "SafePets-forge-1.20.1_v1.0.4.jar";
+            "hash" = "sha512-kM+zX3sCvJSrsOLmwaGhiX1YSh3M2ds7KsBQMkZIMLEWzMBQb3CXCDdh0KgLy/3N5jJRiPrEkLT1hkrtuKI2zw==";
+        };
     in {
         "YJIjcl91" = _YJIjcl91;
         "g9IEzqPM" = _g9IEzqPM;
         "zkvlHbqJ" = _zkvlHbqJ;
         "zGjBXyBB" = _zGjBXyBB;
-        "forge-1.20.1" = _zGjBXyBB;
+        "G8BvqPht" = _G8BvqPht;
+        "forge-1.20.1" = _G8BvqPht;
         "pkg-1.0.0" = _YJIjcl91;
         "pkg-1.0.1" = _g9IEzqPM;
         "pkg-1.0.2" = _zkvlHbqJ;
         "pkg-1.0.3" = _zGjBXyBB;
-        "default" = _zGjBXyBB;
+        "pkg-1.0.4" = _G8BvqPht;
+        "default" = _G8BvqPht;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "epic-rpg-safe-pets";

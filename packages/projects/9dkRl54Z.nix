@@ -96,6 +96,16 @@ let
             "file" = "URLCustomDiscs-neoforge-1.0.0+26.3.jar";
             "hash" = "sha512-op6JmYGdPAgTWHmh9I8QoD6wbunX2CLt8TonRPYmX6HEj5Yrsz/jOo98gJQkR68lg8yTDRNaxUF9Jtvek+FjIA==";
         };
+        _NaV9eLLv = {
+            "id" = "NaV9eLLv";
+            "file" = "URLCustomDiscs-3.0.3.jar";
+            "hash" = "sha512-ypoQnce9xyNRWKHzCRVXmqFDx4ng7N2wZ9cTEpoLOBz0yVrjYWvNOXbNOrp+sqVVYHYSpwxxyWvkuOkBTHr6Bg==";
+        };
+        _JlLaoup5 = {
+            "id" = "JlLaoup5";
+            "file" = "URLCustomDiscs-fabric-1.0.1+26.4.jar";
+            "hash" = "sha512-ZHRBNHrEcIYqlYAUvLlT41fd4yX26aAtdSy1wmMQm9zZQIExPdfQWEPooGgdb7b5VNkLy+Mao2fEs8QqwTQjjg==";
+        };
     in {
         "zpGZ4NPB" = _zpGZ4NPB;
         "3iGnhaOe" = _3iGnhaOe;
@@ -116,6 +126,8 @@ let
         "Sfejw2Mr" = _Sfejw2Mr;
         "KCCs4DQj" = _KCCs4DQj;
         "EDZEnJ9t" = _EDZEnJ9t;
+        "NaV9eLLv" = _NaV9eLLv;
+        "JlLaoup5" = _JlLaoup5;
         "spigot-1.21" = _OOVxcdpM;
         "spigot-1.21.1" = _OOVxcdpM;
         "spigot-1.21.2" = _OOVxcdpM;
@@ -160,11 +172,12 @@ let
         "paper-1.21.9" = _OOVxcdpM;
         "paper-1.21.10" = _OOVxcdpM;
         "paper-1.21.11" = _OOVxcdpM;
-        "paper-26.1" = _ASn1n2QE;
-        "paper-26.1.1" = _ASn1n2QE;
-        "paper-26.1.2" = _ASn1n2QE;
-        "paper-26.2" = _ASn1n2QE;
-        "paper-26.3" = _ASn1n2QE;
+        "paper-26.1" = _NaV9eLLv;
+        "paper-26.1.1" = _NaV9eLLv;
+        "paper-26.1.2" = _NaV9eLLv;
+        "paper-26.2" = _NaV9eLLv;
+        "paper-26.3" = _NaV9eLLv;
+        "paper-26.4" = _NaV9eLLv;
         "purpur-1.21" = _OOVxcdpM;
         "purpur-1.21.1" = _OOVxcdpM;
         "purpur-1.21.2" = _OOVxcdpM;
@@ -177,17 +190,20 @@ let
         "purpur-1.21.9" = _OOVxcdpM;
         "purpur-1.21.10" = _OOVxcdpM;
         "purpur-1.21.11" = _OOVxcdpM;
-        "purpur-26.1" = _ASn1n2QE;
-        "purpur-26.1.1" = _ASn1n2QE;
-        "purpur-26.1.2" = _ASn1n2QE;
-        "purpur-26.2" = _ASn1n2QE;
-        "purpur-26.3" = _ASn1n2QE;
+        "purpur-26.1" = _NaV9eLLv;
+        "purpur-26.1.1" = _NaV9eLLv;
+        "purpur-26.1.2" = _NaV9eLLv;
+        "purpur-26.2" = _NaV9eLLv;
+        "purpur-26.3" = _NaV9eLLv;
+        "purpur-26.4" = _NaV9eLLv;
         "fabric-26.1.2" = _G5E6iBb4;
         "fabric-26.2" = _GSdtoQto;
         "fabric-26.3" = _HAOkolMt;
+        "fabric-26.4" = _JlLaoup5;
         "neoforge-26.1.2" = _Sfejw2Mr;
         "neoforge-26.2" = _KCCs4DQj;
         "neoforge-26.3" = _EDZEnJ9t;
+        "quilt-26.4" = _JlLaoup5;
         "pkg-1.0.0" = _zpGZ4NPB;
         "pkg-1.0.1" = _3iGnhaOe;
         "pkg-1.0.2" = _1eDhXSiE;
@@ -207,7 +223,9 @@ let
         "pkg-mod-1.0.0+26.1.2-neoforge" = _Sfejw2Mr;
         "pkg-mod-1.0.0+26.2-neoforge" = _KCCs4DQj;
         "pkg-mod-1.0.0+26.3-neoforge" = _EDZEnJ9t;
-        "default" = _EDZEnJ9t;
+        "pkg-plugin-3.0.3" = _NaV9eLLv;
+        "pkg-mod-1.0.1+26.4-fabric" = _JlLaoup5;
+        "default" = _JlLaoup5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "url-custom-discs";

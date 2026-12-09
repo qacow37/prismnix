@@ -1226,6 +1226,16 @@ let
             "file" = "MinecraftCapes Forge 1.8.9-1.1.3.jar";
             "hash" = "sha512-KKcGU/YGDxShrietLARMbnqBg46PMgZrRuLgcNxGBH7ytwnOJPt3Iq6dPyNcI+rm1A+84kQeoE2Il0KJPnDCSQ==";
         };
+        _eOAJoJwV = {
+            "id" = "eOAJoJwV";
+            "file" = "MinecraftCapes Fabric 26.4-1.1.0.jar";
+            "hash" = "sha512-2ZH1zDNRieA/NuZllORqkrXjpwLwuSEqwLZ3+hHBMOvl2ZIi2TcbZok6TFsD+twrhuPx/DKflcstwGHmJrBETg==";
+        };
+        _czDMZxdN = {
+            "id" = "czDMZxdN";
+            "file" = "MinecraftCapes NeoForge 26.4-1.1.0.jar";
+            "hash" = "sha512-CPaddp/UVCKJ05Pi/lkUFwXmxAeRmU9l//6C4mnAjPoFvBd9Bevzc0VTVheShCQQWvNe73PBmd3+nK/qadu6Sg==";
+        };
     in {
         "N0wfcmUF" = _N0wfcmUF;
         "h0YmF5PM" = _h0YmF5PM;
@@ -1472,6 +1482,8 @@ let
         "HjmiwbG2" = _HjmiwbG2;
         "gMZ1eKPN" = _gMZ1eKPN;
         "PsD9BAnt" = _PsD9BAnt;
+        "eOAJoJwV" = _eOAJoJwV;
+        "czDMZxdN" = _czDMZxdN;
         "fabric-1.14.4" = _R6ecaqGz;
         "fabric-1.15.2" = _jz17VPNg;
         "fabric-1.16.5" = _6Xtf77gh;
@@ -1506,6 +1518,7 @@ let
         "fabric-26.1.2" = _uff6xj6u;
         "fabric-26.2" = _iz5LU5ds;
         "fabric-26.3" = _M2GDVNFR;
+        "fabric-26.4" = _eOAJoJwV;
         "forge-1.14.4" = _MGrCqaFI;
         "forge-1.15.2" = _C9RiFwH1;
         "forge-1.16.5" = _iqba0cWi;
@@ -1566,6 +1579,7 @@ let
         "neoforge-26.1.2" = _fcI3QwNa;
         "neoforge-26.2" = _FOVFEoJR;
         "neoforge-26.3" = _EiwoEWr3;
+        "neoforge-26.4" = _czDMZxdN;
         "ornithe-b1.7.3" = _l59bX65V;
         "ornithe-1.8.9" = _AzN73qv6;
         "babric-b1.7.3" = _HjmiwbG2;
@@ -1781,7 +1795,9 @@ let
         "pkg-babric-b1.7.3-1.1.0" = _HjmiwbG2;
         "pkg-forge-1.8.9-1.1.2" = _gMZ1eKPN;
         "pkg-forge-1.8.9-1.1.3" = _PsD9BAnt;
-        "default" = _PsD9BAnt;
+        "pkg-fabric-26.4-1.1.0" = _eOAJoJwV;
+        "pkg-neoforge-26.4-1.1.0" = _czDMZxdN;
+        "default" = _czDMZxdN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecraftcapes";

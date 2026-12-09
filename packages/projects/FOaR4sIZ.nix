@@ -651,6 +651,16 @@ let
             "file" = "MoreBannerFeatures-2.4.2+1.21.1-forge.jar";
             "hash" = "sha512-3VLz/13akrXU+ApQojtL6cnvVzNPd6ULhRnsRyRh4KNWaqoHp8KtjJlLLbDSkAZn3iDqS/If3Hi3f/FqNjgb1w==";
         };
+        _15RTKSwO = {
+            "id" = "15RTKSwO";
+            "file" = "MoreBannerFeatures-2.4.2+26.4-fabric.jar";
+            "hash" = "sha512-leMOEb0PkiR2rWceW7yFgY3cElKwB+iSufzurpFa8Q6xwY10n1z4TNkRoZcqFWQ48QFHuk6MgQLgl4DnM7apVA==";
+        };
+        _vR2YaBC4 = {
+            "id" = "vR2YaBC4";
+            "file" = "MoreBannerFeatures-2.4.2+26.4-neoforge.jar";
+            "hash" = "sha512-rxRRTaIb2WJ6TbmdqIXX8HPqdOWE8QUzyxBXNLR7kaQmk8XgFr1HhdRQj2TqPuCbnb6pMZK7WRgfVI5iPuKOYQ==";
+        };
     in {
         "rTqe7x2p" = _rTqe7x2p;
         "rIEsy4FZ" = _rIEsy4FZ;
@@ -782,6 +792,8 @@ let
         "ePV8NuEb" = _ePV8NuEb;
         "k5Zf6pNz" = _k5Zf6pNz;
         "kv7cAmVJ" = _kv7cAmVJ;
+        "15RTKSwO" = _15RTKSwO;
+        "vR2YaBC4" = _vR2YaBC4;
         "fabric-1.17" = _rTqe7x2p;
         "fabric-1.17.1" = _rTqe7x2p;
         "fabric-1.18" = _rIEsy4FZ;
@@ -809,6 +821,7 @@ let
         "fabric-1.20.3" = _k5Zf6pNz;
         "fabric-1.20.4" = _k5Zf6pNz;
         "fabric-1.21.5" = _nqDvObhi;
+        "fabric-26.4" = _15RTKSwO;
         "neoforge-26.2" = _aNyRo8BN;
         "neoforge-1.21.8" = _EBFcpBBH;
         "neoforge-1.21.1" = _9S4wjAWA;
@@ -820,6 +833,7 @@ let
         "neoforge-26.1.2" = _TaOD3JMm;
         "neoforge-1.20.6" = _UJkCa9AR;
         "neoforge-1.21.10" = _e4qbEKRx;
+        "neoforge-26.4" = _vR2YaBC4;
         "forge-1.21.10" = _Ao4LnZ6A;
         "forge-26.1.2" = _nk2fpMUE;
         "forge-26.2" = _Q84aTpvj;
@@ -953,7 +967,9 @@ let
         "pkg-2.4.2+1.20.4-neoforge" = _ePV8NuEb;
         "pkg-2.4.2+1.20.4-fabric" = _k5Zf6pNz;
         "pkg-2.4.2+1.21.1-forge" = _kv7cAmVJ;
-        "default" = _kv7cAmVJ;
+        "pkg-2.4.2+26.4-fabric" = _15RTKSwO;
+        "pkg-2.4.2+26.4-neoforge" = _vR2YaBC4;
+        "default" = _vR2YaBC4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-banner-features";

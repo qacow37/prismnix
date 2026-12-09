@@ -551,6 +551,16 @@ let
             "file" = "bank-vault-1.5.5+26.3-neoforge.jar";
             "hash" = "sha512-bfdgfCRiFIex2WRkI0P6Ch+g3MORicNilmq4gRxEpcYQ3HpsYLSkuf5wqiNK7mZdHQjNAtVvxRIw/M1z4pR9cw==";
         };
+        _S0W9OZoP = {
+            "id" = "S0W9OZoP";
+            "file" = "bank-vault-1.7.0+26.4-fabric.jar";
+            "hash" = "sha512-yD2PcViu8mpvTAAgV/FWnhDajPEcbKZ4PMUR/cs2u6gHXfeKOJcWnHXddh5oWKrckCeik+7X/Dmdkf5KbcEzHQ==";
+        };
+        _BcWoZ5yn = {
+            "id" = "BcWoZ5yn";
+            "file" = "bank-vault-1.7.0+26.4-neoforge.jar";
+            "hash" = "sha512-XmF2ptVdInGO+clWBcTZLB/sObjtaRSLwrA/8QPtGLnSHVH4DOtdt/GMLgOsp900EC7rRX7tD0sGydovaRPWKQ==";
+        };
     in {
         "8ZE5cVic" = _8ZE5cVic;
         "JVmTRIwH" = _JVmTRIwH;
@@ -662,6 +672,8 @@ let
         "bJrPhkHd" = _bJrPhkHd;
         "zNTvLP3f" = _zNTvLP3f;
         "vdYNk2gc" = _vdYNk2gc;
+        "S0W9OZoP" = _S0W9OZoP;
+        "BcWoZ5yn" = _BcWoZ5yn;
         "fabric-1.20" = _oPFTTjqY;
         "fabric-1.20.1" = _oPFTTjqY;
         "fabric-1.20.2" = _oPFTTjqY;
@@ -701,6 +713,7 @@ let
         "fabric-26.3-snapshot-7" = _FvRk3nnY;
         "fabric-26.3-rc-1" = _LuMbwTjB;
         "fabric-26.3" = _zNTvLP3f;
+        "fabric-26.4" = _S0W9OZoP;
         "forge-1.20" = _8ZE5cVic;
         "forge-1.20.1" = _3u0YLTTB;
         "forge-1.20.2" = _8ZE5cVic;
@@ -752,6 +765,7 @@ let
         "neoforge-1.21.10" = _yumg5U77;
         "neoforge-26.2" = _9oIFFQ0X;
         "neoforge-26.3" = _vdYNk2gc;
+        "neoforge-26.4" = _BcWoZ5yn;
         "quilt-1.20" = _oPFTTjqY;
         "quilt-1.20.1" = _oPFTTjqY;
         "quilt-1.20.2" = _oPFTTjqY;
@@ -881,7 +895,9 @@ let
         "pkg-1.5.0+26.3-neoforge" = _bJrPhkHd;
         "pkg-1.5.5+26.3" = _zNTvLP3f;
         "pkg-1.5.5+26.3-neoforge" = _vdYNk2gc;
-        "default" = _vdYNk2gc;
+        "pkg-1.7.0+26.4" = _S0W9OZoP;
+        "pkg-1.7.0+26.4-neoforge" = _BcWoZ5yn;
+        "default" = _BcWoZ5yn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bank-vault";

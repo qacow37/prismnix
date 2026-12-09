@@ -191,6 +191,21 @@ let
             "file" = "animatedlogo-2.1.1+26.1.2-neoforge.jar";
             "hash" = "sha512-OhbQaDmyIO1HYqqfwCPMlO1XXSpyZhdLe6o0cd/Jwt3mzAo5hRBhyQgqMA0/Ffauwp7MdAPSUS6iJtbeLatrVQ==";
         };
+        _3tdtg2Vy = {
+            "id" = "3tdtg2Vy";
+            "file" = "animatedlogo-2.2+26.3-neoforge.jar";
+            "hash" = "sha512-QwmSAtKuQI5Lf+lghjYsUr3yafvGqN0dcbnv3A4wGpoF+hSkxUymCLIi2uwSKRT0Bh+jXG8zBRJES5k5X2jqWw==";
+        };
+        _b3PsLvky = {
+            "id" = "b3PsLvky";
+            "file" = "animatedlogo-2.2+26.3-fabric.jar";
+            "hash" = "sha512-97NCqeIEixefM+C2dsYCpgPu0oUirFl7RY8nV44yk2sXLx3etceaM9rdR8RMzVfIj3q9rHTixFM7Ki/AFrIdWQ==";
+        };
+        _SMJNXW15 = {
+            "id" = "SMJNXW15";
+            "file" = "animatedlogo-2.2+1.20.1-forge.jar";
+            "hash" = "sha512-fUEQfuiLHlIc+Zks9KNbuXd7m44Kv2l/5OXj5c4xhpc0MiChnQX+nGr2PdKcmf5nkfpKSHejWmuYn8JOzDuFzg==";
+        };
     in {
         "emUfxW1t" = _emUfxW1t;
         "1FlQ0AeK" = _1FlQ0AeK;
@@ -230,6 +245,9 @@ let
         "lJLdlylp" = _lJLdlylp;
         "ONCLBgne" = _ONCLBgne;
         "oB6FEYFF" = _oB6FEYFF;
+        "3tdtg2Vy" = _3tdtg2Vy;
+        "b3PsLvky" = _b3PsLvky;
+        "SMJNXW15" = _SMJNXW15;
         "fabric-1.21.1" = _FPeNRYC6;
         "fabric-1.20.1" = _R6JtW1Wr;
         "fabric-1.20.2" = _R6JtW1Wr;
@@ -258,6 +276,7 @@ let
         "fabric-1.19.3" = _lj7vdOvE;
         "fabric-1.19.4" = _lj7vdOvE;
         "fabric-26.2" = _HeeAqY3p;
+        "fabric-26.3" = _b3PsLvky;
         "neoforge-26.1" = _ONCLBgne;
         "neoforge-26.1.1" = _ONCLBgne;
         "neoforge-26.1.2" = _oB6FEYFF;
@@ -267,11 +286,12 @@ let
         "neoforge-1.21.3" = _uWd4rMBA;
         "neoforge-1.21.4" = _uWd4rMBA;
         "neoforge-26.2" = _oB6FEYFF;
+        "neoforge-26.3" = _3tdtg2Vy;
         "forge-1.20" = _S3sIij1q;
-        "forge-1.20.1" = _kocbuEzo;
-        "forge-1.20.2" = _kocbuEzo;
-        "forge-1.20.3" = _kocbuEzo;
-        "forge-1.20.4" = _kocbuEzo;
+        "forge-1.20.1" = _SMJNXW15;
+        "forge-1.20.2" = _SMJNXW15;
+        "forge-1.20.3" = _SMJNXW15;
+        "forge-1.20.4" = _SMJNXW15;
         "forge-1.19" = _hxs9LskH;
         "forge-1.19.1" = _hxs9LskH;
         "forge-1.19.2" = _hxs9LskH;
@@ -302,7 +322,10 @@ let
         "pkg-2.1+26.1-neoforge" = _lJLdlylp;
         "pkg-2.1.1+26.1-neoforge" = _ONCLBgne;
         "pkg-2.1.1+26.1.2-neoforge" = _oB6FEYFF;
-        "default" = _oB6FEYFF;
+        "pkg-2.2+26.3-neoforge" = _3tdtg2Vy;
+        "pkg-2.2+26.3-fabric" = _b3PsLvky;
+        "pkg-2.2+1.20.1-forge" = _SMJNXW15;
+        "default" = _SMJNXW15;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animated-loading-screen";

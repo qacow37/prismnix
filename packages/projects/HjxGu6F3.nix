@@ -131,6 +131,11 @@ let
             "file" = "Ellen Totem v1.1 26.3.zip";
             "hash" = "sha512-waRyD0phuNQcVJpVI+x2/iOqtTCNQOznDTjltdxYr2HkioAgH+buA9WMYtkfZtR7ujtWr7X9e3DjMgZwnz2Vhw==";
         };
+        _XwBsrpgO = {
+            "id" = "XwBsrpgO";
+            "file" = "Ellen Totem v1.1 26.4.zip";
+            "hash" = "sha512-qQ0NDHJT/VLtVw1T+JLujY+sOfrRHxd/S0oL5i47Oj3Dm0o2dLZ0Rp1DAax9lVK4r30cThEfYfQADZNqvBOaZg==";
+        };
     in {
         "GhkU0DHe" = _GhkU0DHe;
         "TDlwT5Rk" = _TDlwT5Rk;
@@ -158,6 +163,7 @@ let
         "3K2VSvoU" = _3K2VSvoU;
         "GTBPqYra" = _GTBPqYra;
         "3Tu5OHoD" = _3Tu5OHoD;
+        "XwBsrpgO" = _XwBsrpgO;
         "minecraft-1.6.1" = _GTBPqYra;
         "minecraft-1.6.2" = _GTBPqYra;
         "minecraft-1.6.4" = _GTBPqYra;
@@ -295,9 +301,10 @@ let
         "minecraft-26.1.2" = _XCvnRXVU;
         "minecraft-26.2" = _3K2VSvoU;
         "minecraft-26.3" = _3Tu5OHoD;
+        "minecraft-26.4" = _XwBsrpgO;
         "pkg-1.0" = _GhkU0DHe;
-        "pkg-1.1" = _3Tu5OHoD;
-        "default" = _3Tu5OHoD;
+        "pkg-1.1" = _XwBsrpgO;
+        "default" = _XwBsrpgO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ellen-totem";

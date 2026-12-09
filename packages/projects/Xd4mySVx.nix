@@ -231,6 +231,26 @@ let
             "file" = "soundscape-fabric-2.4+mc1.21.11.jar";
             "hash" = "sha512-LiG942JpGnqUs4wuNN1x8Yu457R0Fy+9UYASkghy30p1vuNVsJiFLG1MPZIi0qrV7jHjH4USZ159zs9k2alfxw==";
         };
+        _Ji4g067y = {
+            "id" = "Ji4g067y";
+            "file" = "soundscape-fabric-2.5+mc1.21.11.jar";
+            "hash" = "sha512-JEV2LKt8zoxcGWTJaf3YJ5xqjw7FuZMggFyiQ2glsZKJDwREweuganfg4KCvOjVlafrL9RRESDbESnQ0hyToLg==";
+        };
+        _CybtuU7E = {
+            "id" = "CybtuU7E";
+            "file" = "soundscape-fabric-2.5+mc1.21.4.jar";
+            "hash" = "sha512-I7pAPh5SXsyVWNmEepaXdfRPlDYrL6NleWrCHMB/Wyz/fo+NninP69dIHGxzFsYkWpawdX2WtnX1BXvfy+GMiA==";
+        };
+        _PpGgDHUl = {
+            "id" = "PpGgDHUl";
+            "file" = "soundscape-fabric-2.5+mc1.21.1.jar";
+            "hash" = "sha512-plz76tVQkuQsUqDPA/Npj7E3UdgzMqIuKnCZLXNClVF6Xo1sWJlM16t+ay8+opEfXIqIj1LXBNhhl/F5RJGlnw==";
+        };
+        _BETA3T6D = {
+            "id" = "BETA3T6D";
+            "file" = "soundscape-fabric-2.5+mc1.20.1.jar";
+            "hash" = "sha512-aUKvtyembzY2XFToeivfmJmNdYI23ezniS7TgxtglcTBEMXWgoQMB4+6ivgDyxii4tPJeqsBu+aI0E2kmaecDg==";
+        };
     in {
         "GsUbJwnq" = _GsUbJwnq;
         "8cXUzm4D" = _8cXUzm4D;
@@ -278,13 +298,17 @@ let
         "GiOu0Q8i" = _GiOu0Q8i;
         "N3iRg1pw" = _N3iRg1pw;
         "Xlo4tFFG" = _Xlo4tFFG;
+        "Ji4g067y" = _Ji4g067y;
+        "CybtuU7E" = _CybtuU7E;
+        "PpGgDHUl" = _PpGgDHUl;
+        "BETA3T6D" = _BETA3T6D;
         "fabric-26.1" = _XaUBCIuT;
         "fabric-26.1.1" = _XaUBCIuT;
         "fabric-26.1.2" = _XaUBCIuT;
-        "fabric-1.20.1" = _NfvnurJf;
-        "fabric-1.21.1" = _GiOu0Q8i;
-        "fabric-1.21.4" = _N3iRg1pw;
-        "fabric-1.21.11" = _Xlo4tFFG;
+        "fabric-1.20.1" = _BETA3T6D;
+        "fabric-1.21.1" = _PpGgDHUl;
+        "fabric-1.21.4" = _CybtuU7E;
+        "fabric-1.21.11" = _Ji4g067y;
         "pkg-1.0.0+fabric-26.1.x" = _GsUbJwnq;
         "pkg-1.0.0+fabric-1.20.1" = _8cXUzm4D;
         "pkg-1.0.0+fabric-1.21.1" = _8CTIuryr;
@@ -328,7 +352,11 @@ let
         "pkg-2.4+fabric-1.21.1" = _GiOu0Q8i;
         "pkg-2.4+fabric-1.21.4" = _N3iRg1pw;
         "pkg-2.4+fabric-1.21.11" = _Xlo4tFFG;
-        "default" = _Xlo4tFFG;
+        "pkg-2.5+fabric-1.21.11" = _Ji4g067y;
+        "pkg-2.5+fabric-1.21.4" = _CybtuU7E;
+        "pkg-2.5+fabric-1.21.1" = _PpGgDHUl;
+        "pkg-2.5+fabric-1.20.1" = _BETA3T6D;
+        "default" = _BETA3T6D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "soundscape";

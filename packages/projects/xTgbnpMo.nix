@@ -156,6 +156,11 @@ let
             "file" = "ravenbrookscraft-1.4.7.2 - Extras Update [HNR Patch]-forge-1.20.1.jar";
             "hash" = "sha512-RPm0oZz8/oCLiyzEPov7P3/UgFMzdgohjodMAoHHborBUC5n8yYu6ymFCPZInICCgALTZu6o/FIktih1nfxuBQ==";
         };
+        _ZxaiqIus = {
+            "id" = "ZxaiqIus";
+            "file" = "ravenbrookscraft-1.4.8 - Extras Update [Additions + Diagonal stuff]-forge-1.20.1.jar";
+            "hash" = "sha512-iZBpYs4IKl6ptjqTKyIgu+rZ+eIchrDXW3Dyh8eXqzBbK+4/M0avfudWF3Z2Q52kZZvT3v7J6RVQHhJSvNhSSw==";
+        };
     in {
         "IRU6QhGK" = _IRU6QhGK;
         "8Zktdpkg" = _8Zktdpkg;
@@ -188,7 +193,8 @@ let
         "9vi5V66S" = _9vi5V66S;
         "WoNUdLkF" = _WoNUdLkF;
         "aUBY9UJp" = _aUBY9UJp;
-        "forge-1.20.1" = _aUBY9UJp;
+        "ZxaiqIus" = _ZxaiqIus;
+        "forge-1.20.1" = _ZxaiqIus;
         "pkg-1.2.0" = _IRU6QhGK;
         "pkg-1.2.2" = _8Zktdpkg;
         "pkg-1.2.3" = _O5eq0exs;
@@ -219,7 +225,8 @@ let
         "pkg-1.4.7" = _9vi5V66S;
         "pkg-1.4.7.1" = _WoNUdLkF;
         "pkg-1.4.7.2" = _aUBY9UJp;
-        "default" = _aUBY9UJp;
+        "pkg-1.4.8" = _ZxaiqIus;
+        "default" = _ZxaiqIus;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ravenbrooks.c-hello-neighbor";

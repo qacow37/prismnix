@@ -106,6 +106,21 @@ let
             "file" = "Frieren Totem v1.1 26.1.zip";
             "hash" = "sha512-d3LQHV7PW6Xh+uzk/qfqHMsWQDzfzGss8BkgYB7LUk1nCXqYCfeF5I4oDSPdFy8KsWRh4BX/Ikr4isZK62OV7A==";
         };
+        _cyd7RvaA = {
+            "id" = "cyd7RvaA";
+            "file" = "Frieren Totem v1.1 26.2.zip";
+            "hash" = "sha512-vyzkXHk7a9Vch3XCRA9xG1f+7PZxd2ZDIDNEk8OeLS4d5j02J8VlEpsuSkLWgwsXLULLJnqIcwNiwvvNT0L8DQ==";
+        };
+        _C6RVjWHt = {
+            "id" = "C6RVjWHt";
+            "file" = "Frieren Totem v1.1 26.3.zip";
+            "hash" = "sha512-h47le9pC4JIh4IBzUz4kAk0I4brst0Jn5XFMKJ9Vboox8KKoSik74XePfh36lIhLco81sdTznGFfem+7fstkbQ==";
+        };
+        _nBSs3bIN = {
+            "id" = "nBSs3bIN";
+            "file" = "Frieren Totem v1.1 26.4.zip";
+            "hash" = "sha512-Txq34mb1YE0KCP4itlME/AsGz2bCyvbQTvofaO7CiZZcIHzj/hKVb+3bl0IP0ufYZ8FUUdcDeGatMmMOCouwVQ==";
+        };
     in {
         "dHGWMcG7" = _dHGWMcG7;
         "3daxD337" = _3daxD337;
@@ -128,6 +143,9 @@ let
         "HmvDr7vF" = _HmvDr7vF;
         "IsxqXu5J" = _IsxqXu5J;
         "xSSTPUUx" = _xSSTPUUx;
+        "cyd7RvaA" = _cyd7RvaA;
+        "C6RVjWHt" = _C6RVjWHt;
+        "nBSs3bIN" = _nBSs3bIN;
         "minecraft-1.6.1" = _dHGWMcG7;
         "minecraft-1.6.2" = _dHGWMcG7;
         "minecraft-1.6.4" = _dHGWMcG7;
@@ -263,9 +281,12 @@ let
         "minecraft-26.1" = _xSSTPUUx;
         "minecraft-26.1.1" = _xSSTPUUx;
         "minecraft-26.1.2" = _xSSTPUUx;
+        "minecraft-26.2" = _cyd7RvaA;
+        "minecraft-26.3" = _C6RVjWHt;
+        "minecraft-26.4" = _nBSs3bIN;
         "pkg-1.0" = _dHGWMcG7;
-        "pkg-1.1" = _xSSTPUUx;
-        "default" = _xSSTPUUx;
+        "pkg-1.1" = _nBSs3bIN;
+        "default" = _nBSs3bIN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "frieren-totem";

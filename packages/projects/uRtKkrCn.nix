@@ -31,6 +31,11 @@ let
             "file" = "daycounter-2.0.0.jar";
             "hash" = "sha512-3tBlbTmLZLcr9KSMr55WE6Qb3HVzaeqSVli2gJMfbmnjuhAa9fUsUME+DYh4F3eqr2SoknVdZCew/yLVk0iaCg==";
         };
+        _nN1Dc6L9 = {
+            "id" = "nN1Dc6L9";
+            "file" = "daycounter-2.1.0.jar";
+            "hash" = "sha512-KGIJ5m2L+cSoLLun510aq0uo1kn3DXNIw0/sJwx/vRIeXhXd8I1FIzJ4kajCdjbIJM64SHVKxyYkpjvTGfiSyg==";
+        };
     in {
         "qZsirVGo" = _qZsirVGo;
         "URUPc00A" = _URUPc00A;
@@ -38,17 +43,20 @@ let
         "p2FrWwC1" = _p2FrWwC1;
         "dYZgLABN" = _dYZgLABN;
         "uMGNMVWW" = _uMGNMVWW;
+        "nN1Dc6L9" = _nN1Dc6L9;
         "fabric-1.21.11" = _URUPc00A;
         "fabric-26.1.2" = _WHjCGNys;
         "fabric-26.2" = _p2FrWwC1;
         "fabric-26.3" = _uMGNMVWW;
+        "fabric-26.4" = _nN1Dc6L9;
         "pkg-1.0.0-beta" = _qZsirVGo;
         "pkg-1.0.0" = _URUPc00A;
         "pkg-1.1.0" = _WHjCGNys;
         "pkg-1.2.0" = _p2FrWwC1;
         "pkg-1.3.0" = _dYZgLABN;
         "pkg-2.0.0" = _uMGNMVWW;
-        "default" = _uMGNMVWW;
+        "pkg-2.1.0" = _nN1Dc6L9;
+        "default" = _nN1Dc6L9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "day-counter-v2";

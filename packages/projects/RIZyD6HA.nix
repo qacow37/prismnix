@@ -56,6 +56,11 @@ let
             "file" = "autoclutch-1.1.0.jar";
             "hash" = "sha512-SwwwE7NxYyeW8F7eltp2CU4VLLE2fmkwBM8JE1bX/D5ay7FS+DcUz4Cqn/1blo+RHdjLantlVmTSXkf5CHHrqg==";
         };
+        _TIwsNdFy = {
+            "id" = "TIwsNdFy";
+            "file" = "autoclutch-1.1.0.jar";
+            "hash" = "sha512-ZeJC1uKWRUaNyhQckHyQMl5EZ8KheDwqiHCNr/rVZenUtxRbqiXCVSgcCl4mYfUE/a8CSO2eET3taZ+t0gQkog==";
+        };
     in {
         "7m1AKniq" = _7m1AKniq;
         "cgzy2ZyO" = _cgzy2ZyO;
@@ -68,18 +73,19 @@ let
         "LxCUI3EY" = _LxCUI3EY;
         "9UFIakSn" = _9UFIakSn;
         "KmUCCKVD" = _KmUCCKVD;
+        "TIwsNdFy" = _TIwsNdFy;
         "fabric-1.21.11" = _7m1AKniq;
         "fabric-26.1.2" = _sEQj1HPD;
         "fabric-26.2" = _f5lLR2XK;
-        "fabric-26.3" = _KmUCCKVD;
-        "quilt-26.3" = _KmUCCKVD;
+        "fabric-26.3" = _TIwsNdFy;
+        "quilt-26.3" = _TIwsNdFy;
         "pkg-1.0.0" = _cgzy2ZyO;
         "pkg-1.0.2" = _sEQj1HPD;
         "pkg-1.0.3" = _QdLPeig2;
         "pkg-1.0.4" = _f5lLR2XK;
         "pkg-1.0.5" = _5PRl7538;
-        "pkg-1.1.0" = _KmUCCKVD;
-        "default" = _KmUCCKVD;
+        "pkg-1.1.0" = _TIwsNdFy;
+        "default" = _TIwsNdFy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "automatic-clutch";

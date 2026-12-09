@@ -661,6 +661,16 @@ let
             "file" = "BetterNether-26.3.9.jar";
             "hash" = "sha512-gjoJILodvceA/3SKahA1OpoZidjSgoJ5+0DTF+fcl3L49v5u/a2lDdZlVNRAumJuyyDjHn2f+35yBsHDRgJTHQ==";
         };
+        _vntU0ASm = {
+            "id" = "vntU0ASm";
+            "file" = "better-nether-26.4.0-fabric.jar";
+            "hash" = "sha512-+Rr4NWIfO79BdCgoCbuiYiQ9+kJ8HUMVySqKL8HrlnccqTTJFRtZvIjP/1J+SVpcqflS0lQU6txQUc63+g6ngw==";
+        };
+        _eegC5kU9 = {
+            "id" = "eegC5kU9";
+            "file" = "BetterNether-26.4.0.jar";
+            "hash" = "sha512-dVzo7DurKB3Sm3VPwcjnarjoiJDhQ5x4fy1vtZP3ntVwl1WM1jF06z3vFG5UQc3kUJatPSFm0ECiyUPQPMfPXQ==";
+        };
     in {
         "aZ8iCtyC" = _aZ8iCtyC;
         "PhX2VWhx" = _PhX2VWhx;
@@ -794,6 +804,8 @@ let
         "kNc0QdGN" = _kNc0QdGN;
         "SxRE9sjQ" = _SxRE9sjQ;
         "MxjuENiQ" = _MxjuENiQ;
+        "vntU0ASm" = _vntU0ASm;
+        "eegC5kU9" = _eegC5kU9;
         "neoforge-1.21" = _tOec1wA1;
         "neoforge-1.21.1" = _zUQDlLlu;
         "neoforge-1.21.11" = _TepoX8n9;
@@ -802,6 +814,7 @@ let
         "neoforge-26.1.2" = _jp7zwKpj;
         "neoforge-26.2" = _kNc0QdGN;
         "neoforge-26.3" = _MxjuENiQ;
+        "neoforge-26.4" = _eegC5kU9;
         "fabric-1.21" = _6XpsEMMx;
         "fabric-1.21.1" = _7Pc9tbm0;
         "fabric-1.21.11" = _fIvdqkYt;
@@ -810,6 +823,7 @@ let
         "fabric-26.1.2" = _ByHdYDPI;
         "fabric-26.2" = _6LSfYA30;
         "fabric-26.3" = _SxRE9sjQ;
+        "fabric-26.4" = _vntU0ASm;
         "quilt-1.21" = _6XpsEMMx;
         "quilt-1.21.1" = _7Pc9tbm0;
         "quilt-1.21.11" = _fIvdqkYt;
@@ -818,6 +832,7 @@ let
         "quilt-26.1.2" = _ByHdYDPI;
         "quilt-26.2" = _6LSfYA30;
         "quilt-26.3" = _SxRE9sjQ;
+        "quilt-26.4" = _vntU0ASm;
         "pkg-21.0.12" = _aZ8iCtyC;
         "pkg-21.0.13" = _PhX2VWhx;
         "pkg-21.0.14" = _8DhmvyWm;
@@ -949,7 +964,9 @@ let
         "pkg-26.2.9" = _kNc0QdGN;
         "pkg-26.3.9-fabric" = _SxRE9sjQ;
         "pkg-26.3.9" = _MxjuENiQ;
-        "default" = _MxjuENiQ;
+        "pkg-26.4.0-fabric" = _vntU0ASm;
+        "pkg-26.4.0" = _eegC5kU9;
+        "default" = _eegC5kU9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betternether-neoforge";

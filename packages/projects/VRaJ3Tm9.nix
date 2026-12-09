@@ -171,6 +171,36 @@ let
             "file" = "npc_translator-1.5.1-mc26.3.jar";
             "hash" = "sha512-lSN1Fpj9e4xt4rk7ggGdDzGRNDh1CqMfWKFjjUTQBDrgOInnf3UuBJIwCCmPJqmoiIU9HL09C+UC/hFfOS322A==";
         };
+        _HHlk242F = {
+            "id" = "HHlk242F";
+            "file" = "npc_translator-1.8.0-mc1.21.11.jar";
+            "hash" = "sha512-cIWJguSjXvT76PH1JZBmWqS51qGEMKngsbWyR4p5ZDqHVDfainuZNM2CRcH6ZjTCQAhl78ZENNbxmLgWQD7Z7Q==";
+        };
+        _lPxtLVhK = {
+            "id" = "lPxtLVhK";
+            "file" = "npc_translator-1.8.0-mc26.1.jar";
+            "hash" = "sha512-SAu9o4MJtrPyAH0XU7hldWmCJhDZEQUkHtMuwO46OpNW3wB9iwHYEz41Qt8MOkd64AQavQ004OUlz2x/oVG4HQ==";
+        };
+        _KgcG5SJG = {
+            "id" = "KgcG5SJG";
+            "file" = "npc_translator-1.8.0-mc26.1.jar";
+            "hash" = "sha512-SAu9o4MJtrPyAH0XU7hldWmCJhDZEQUkHtMuwO46OpNW3wB9iwHYEz41Qt8MOkd64AQavQ004OUlz2x/oVG4HQ==";
+        };
+        _RWFWtsdi = {
+            "id" = "RWFWtsdi";
+            "file" = "npc_translator-1.8.0-mc26.1.jar";
+            "hash" = "sha512-SAu9o4MJtrPyAH0XU7hldWmCJhDZEQUkHtMuwO46OpNW3wB9iwHYEz41Qt8MOkd64AQavQ004OUlz2x/oVG4HQ==";
+        };
+        _hgMiiYr6 = {
+            "id" = "hgMiiYr6";
+            "file" = "npc_translator-1.8.0-mc26.2.jar";
+            "hash" = "sha512-xeQ8m700pENOZs76GZm0lnbhPLWisZM3a3SLCN+nhJW2+ur8Qn3Cmg4YS7CRO1umJOLY15Um+A6346DPZgymng==";
+        };
+        _2xmu6MB6 = {
+            "id" = "2xmu6MB6";
+            "file" = "npc_translator-1.8.1-mc26.3.jar";
+            "hash" = "sha512-/VgOYG+6MI/cu6A18AlYE8Wz4mAu+d6T2xvKFRdv8JnnRKfWCNeo60f3RmfJP1bp5KxzaNyml4CErvOy+baCYg==";
+        };
     in {
         "Mof7fo8j" = _Mof7fo8j;
         "S22mmH1Y" = _S22mmH1Y;
@@ -206,12 +236,18 @@ let
         "Vr4gPACO" = _Vr4gPACO;
         "8CILbGvW" = _8CILbGvW;
         "WHd0tIYo" = _WHd0tIYo;
-        "fabric-1.21.11" = _TOg3X8tb;
-        "fabric-26.2" = _8CILbGvW;
-        "fabric-26.1" = _FSmBP3kh;
-        "fabric-26.1.1" = _BvPSEN6W;
-        "fabric-26.1.2" = _Vr4gPACO;
-        "fabric-26.3" = _WHd0tIYo;
+        "HHlk242F" = _HHlk242F;
+        "lPxtLVhK" = _lPxtLVhK;
+        "KgcG5SJG" = _KgcG5SJG;
+        "RWFWtsdi" = _RWFWtsdi;
+        "hgMiiYr6" = _hgMiiYr6;
+        "2xmu6MB6" = _2xmu6MB6;
+        "fabric-1.21.11" = _HHlk242F;
+        "fabric-26.2" = _hgMiiYr6;
+        "fabric-26.1" = _lPxtLVhK;
+        "fabric-26.1.1" = _KgcG5SJG;
+        "fabric-26.1.2" = _RWFWtsdi;
+        "fabric-26.3" = _2xmu6MB6;
         "pkg-1.2.4" = _Mof7fo8j;
         "pkg-1.2.7" = _S22mmH1Y;
         "pkg-1.2.8" = _ML4s73AS;
@@ -222,7 +258,9 @@ let
         "pkg-1.4.0" = _otTmIhP6;
         "pkg-1.5.0" = _eGrJjNmN;
         "pkg-1.5.1" = _WHd0tIYo;
-        "default" = _WHd0tIYo;
+        "pkg-1.8.0" = _hgMiiYr6;
+        "pkg-1.8.1" = _2xmu6MB6;
+        "default" = _2xmu6MB6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hypixel-npc-and-items-translate";

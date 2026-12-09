@@ -1166,6 +1166,16 @@ let
             "file" = "MysticalAgriculture-26.1.2-9.0.11.jar";
             "hash" = "sha512-eN65uMCE5kCJIXaYzQVkZL1oiUaD7O4+VTAt/ZHmqXbm1g8m8STTm12PZ0d4L/KywX4qiMG/95CksVonlOuB9w==";
         };
+        _5ujEK1jL = {
+            "id" = "5ujEK1jL";
+            "file" = "MysticalAgriculture-1.21.1-8.0.30.jar";
+            "hash" = "sha512-616MFsU2e3CcotRGXnAkK5KLghtpqUjyM34oG2JuZiRxGnO2JJFUn9DN/oI/xL8NryH26uS3G+QTm4t77ymtmA==";
+        };
+        _nZhQ3eia = {
+            "id" = "nZhQ3eia";
+            "file" = "MysticalAgriculture-26.1.2-9.0.12.jar";
+            "hash" = "sha512-fAPDGFp98BCH9A0t3c0as3zOsqnT4NP0Zolr3fgnXJthiPK7/G+COuENaSLpv5kF/onalSpm3ZWnfip7F7bBNQ==";
+        };
     in {
         "rT5qvA6E" = _rT5qvA6E;
         "y7sGlB3m" = _y7sGlB3m;
@@ -1400,6 +1410,8 @@ let
         "orXm92bk" = _orXm92bk;
         "4Wc9oVPI" = _4Wc9oVPI;
         "euEwsQlw" = _euEwsQlw;
+        "5ujEK1jL" = _5ujEK1jL;
+        "nZhQ3eia" = _nZhQ3eia;
         "forge-1.10" = _y7sGlB3m;
         "forge-1.10.2" = _lGUsZqaQ;
         "forge-1.11" = _1950P508;
@@ -1420,9 +1432,9 @@ let
         "forge-1.19.4" = _lPXkyHvj;
         "forge-1.20" = _kPRNh9cW;
         "forge-1.20.1" = _EEilTecF;
-        "neoforge-1.21" = _4Wc9oVPI;
-        "neoforge-1.21.1" = _4Wc9oVPI;
-        "neoforge-26.1.2" = _euEwsQlw;
+        "neoforge-1.21" = _5ujEK1jL;
+        "neoforge-1.21.1" = _5ujEK1jL;
+        "neoforge-26.1.2" = _nZhQ3eia;
         "pkg-1.0.0" = _rT5qvA6E;
         "pkg-1.0.1" = _y7sGlB3m;
         "pkg-1.0.2" = _4KlBTgPo;
@@ -1633,7 +1645,9 @@ let
         "pkg-9.0.10" = _orXm92bk;
         "pkg-8.0.29" = _4Wc9oVPI;
         "pkg-9.0.11" = _euEwsQlw;
-        "default" = _euEwsQlw;
+        "pkg-8.0.30" = _5ujEK1jL;
+        "pkg-9.0.12" = _nZhQ3eia;
+        "default" = _nZhQ3eia;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mystical-agriculture";

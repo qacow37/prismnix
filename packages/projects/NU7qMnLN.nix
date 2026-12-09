@@ -191,6 +191,16 @@ let
             "file" = "players-drop-heads-1.1.0.jar";
             "hash" = "sha512-y+iDA8f9NrLg8kJTX48szMPf7REFK4uvY0XMboYFMD8PrKXLhVSpIA0rJk5X7Jqr82NMkaOA66Bw7qZ9X1bM5w==";
         };
+        _qK4akw6K = {
+            "id" = "qK4akw6K";
+            "file" = "players-drop-heads-1.1.0-mc26.4.zip";
+            "hash" = "sha512-W9CdpKriws8yi4bYGHEad783PigAuESle1AVk8z5erjI05OYQz5+FMzwnUH9ywabwLMIIEetOxjKe3tpsMQfGg==";
+        };
+        _bVaa76fi = {
+            "id" = "bVaa76fi";
+            "file" = "players-drop-heads-1.1.0.jar";
+            "hash" = "sha512-LrYaUrcXNjdK86sWaluwEzAgVsgTH665Bq1FVhgotYTdyH3EfKjKg/JxMYTBuDTr7nSE+Sfc2ItTWuTvLGkypg==";
+        };
     in {
         "ZAuHXZnU" = _ZAuHXZnU;
         "JnCw303R" = _JnCw303R;
@@ -230,6 +240,8 @@ let
         "whSkwgfh" = _whSkwgfh;
         "twuiZTiF" = _twuiZTiF;
         "qqNC1aXl" = _qqNC1aXl;
+        "qK4akw6K" = _qK4akw6K;
+        "bVaa76fi" = _bVaa76fi;
         "datapack-1.19.4" = _ZAuHXZnU;
         "datapack-1.19" = _JnCw303R;
         "datapack-1.19.1" = _JnCw303R;
@@ -259,6 +271,7 @@ let
         "datapack-26.1.2" = _GvR0rVkJ;
         "datapack-26.2" = _Nf8uzHHy;
         "datapack-26.3" = _twuiZTiF;
+        "datapack-26.4" = _qK4akw6K;
         "fabric-1.20" = _wJ79Q5g9;
         "fabric-1.20.1" = _wJ79Q5g9;
         "fabric-1.19.4" = _JYgqBbFi;
@@ -284,6 +297,7 @@ let
         "fabric-26.1.2" = _ICwjQrYt;
         "fabric-26.2" = _whSkwgfh;
         "fabric-26.3" = _qqNC1aXl;
+        "fabric-26.4" = _bVaa76fi;
         "forge-1.20" = _wJ79Q5g9;
         "forge-1.20.1" = _wJ79Q5g9;
         "forge-1.19.4" = _JYgqBbFi;
@@ -309,6 +323,7 @@ let
         "forge-26.1.2" = _ICwjQrYt;
         "forge-26.2" = _whSkwgfh;
         "forge-26.3" = _qqNC1aXl;
+        "forge-26.4" = _bVaa76fi;
         "quilt-1.20" = _wJ79Q5g9;
         "quilt-1.20.1" = _wJ79Q5g9;
         "quilt-1.19.4" = _JYgqBbFi;
@@ -334,6 +349,7 @@ let
         "quilt-26.1.2" = _ICwjQrYt;
         "quilt-26.2" = _whSkwgfh;
         "quilt-26.3" = _qqNC1aXl;
+        "quilt-26.4" = _bVaa76fi;
         "neoforge-1.21.2" = _alqqFrK5;
         "neoforge-1.21.3" = _alqqFrK5;
         "neoforge-1.21.4" = _Oz7J3uXH;
@@ -349,6 +365,7 @@ let
         "neoforge-26.1.2" = _ICwjQrYt;
         "neoforge-26.2" = _whSkwgfh;
         "neoforge-26.3" = _qqNC1aXl;
+        "neoforge-26.4" = _bVaa76fi;
         "pkg-12.1" = _ZAuHXZnU;
         "pkg-10.1" = _JnCw303R;
         "pkg-15.1" = _1MgbGNXp;
@@ -383,9 +400,9 @@ let
         "pkg-101.1+mod" = _ICwjQrYt;
         "pkg-107.1" = _Nf8uzHHy;
         "pkg-107.1+mod" = _whSkwgfh;
-        "pkg-1.1.0" = _twuiZTiF;
-        "pkg-1.1.0+mod" = _qqNC1aXl;
-        "default" = _qqNC1aXl;
+        "pkg-1.1.0" = _qK4akw6K;
+        "pkg-1.1.0+mod" = _bVaa76fi;
+        "default" = _bVaa76fi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "players-drop-heads";

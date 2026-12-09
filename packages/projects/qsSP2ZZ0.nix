@@ -226,6 +226,11 @@ let
             "file" = "vcinteraction-fabric-1.0.8+26.3.jar";
             "hash" = "sha512-Jy0mxfTGKtpu/G0KVPg7I6K8uw9jQ41t+NwTCkvsFQ9VhexqK7b3xP+ogLjOB2xXsyTirzyimdUM/a1LYuuLww==";
         };
+        _id4m1kJs = {
+            "id" = "id4m1kJs";
+            "file" = "vcinteraction-fabric-1.0.8+26.4.jar";
+            "hash" = "sha512-uQ15T0exF5dndT7EcA2/fYi4Oc/Rmp65j2kheH2TMOp8pTuibK6xoGE4pizPe23BnyJ+0O8xHkQg+S/bXVBVug==";
+        };
     in {
         "vuzuiv1A" = _vuzuiv1A;
         "38g9RLnU" = _38g9RLnU;
@@ -272,6 +277,7 @@ let
         "iOesV3fA" = _iOesV3fA;
         "luUS5Hod" = _luUS5Hod;
         "AuH4GjYn" = _AuH4GjYn;
+        "id4m1kJs" = _id4m1kJs;
         "fabric-1.19" = _38g9RLnU;
         "fabric-1.19.1" = _63KsLjqx;
         "fabric-1.19.2" = _JU8Kmubk;
@@ -301,6 +307,7 @@ let
         "fabric-26.1.2" = _iOesV3fA;
         "fabric-26.2" = _luUS5Hod;
         "fabric-26.3" = _AuH4GjYn;
+        "fabric-26.4" = _id4m1kJs;
         "quilt-1.19.2" = _JU8Kmubk;
         "quilt-1.19.4" = _3amUmqf8;
         "quilt-1.20.1" = _LX0uNyw4;
@@ -325,6 +332,7 @@ let
         "quilt-26.1.2" = _iOesV3fA;
         "quilt-26.2" = _luUS5Hod;
         "quilt-26.3" = _AuH4GjYn;
+        "quilt-26.4" = _id4m1kJs;
         "pkg-fabric-1.19-1.0.1" = _vuzuiv1A;
         "pkg-fabric-1.19-1.0.2" = _38g9RLnU;
         "pkg-fabric-1.19.1-1.0.2" = _63KsLjqx;
@@ -370,7 +378,8 @@ let
         "pkg-fabric-1.0.8+26.1.2" = _iOesV3fA;
         "pkg-fabric-1.0.8+26.2" = _luUS5Hod;
         "pkg-fabric-1.0.8+26.3" = _AuH4GjYn;
-        "default" = _AuH4GjYn;
+        "pkg-fabric-1.0.8+26.4" = _id4m1kJs;
+        "default" = _id4m1kJs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voice-chat-interaction";

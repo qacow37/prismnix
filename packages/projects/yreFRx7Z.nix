@@ -51,6 +51,21 @@ let
             "file" = "smoothmenu-quilt-26.3-1.0.0.jar";
             "hash" = "sha512-BfjhgUXMNxHPL8S8AS1xjDSskGYBpwXNlrwxa7JKS4IB4Kb2l4QfMooypnkQKotWSlt+/ULGWPugZg0P5NsW/g==";
         };
+        _u9FkpwXP = {
+            "id" = "u9FkpwXP";
+            "file" = "smoothmenu-fabric-26.4-1.0.0.jar";
+            "hash" = "sha512-IlDciZjA0zDy40CcQhqiqBQLAwaUJUY+3uzERVOoplob+w2SgU0lwkDLjcS11mjVXq8Sa1UvqG+MPgjIpLcUAw==";
+        };
+        _QafYM03J = {
+            "id" = "QafYM03J";
+            "file" = "smoothmenu-neoforge-26.4-1.0.0.jar";
+            "hash" = "sha512-io4SQ8yCa2QB6t4ijG3XvCj4QSdtywWw/gDvZ8/7ZtyIWDGkKFpv90eIIyYIbF2UYAMirlAZuLvCCEKZbHmu0A==";
+        };
+        _XeHSr73T = {
+            "id" = "XeHSr73T";
+            "file" = "smoothmenu-quilt-26.4-1.0.0.jar";
+            "hash" = "sha512-bJbNRXY3N7FKZOjN9tJ2CB79vsvo+mG8pYvHwLVVALGo15VfWQfveqkCjDvGphwxpPV3jHEIiULLlOmKGJgh9g==";
+        };
     in {
         "BeILWOkg" = _BeILWOkg;
         "teXL1F3y" = _teXL1F3y;
@@ -62,16 +77,21 @@ let
         "jWDtTv7K" = _jWDtTv7K;
         "sqQ43sbx" = _sqQ43sbx;
         "nEPC8v5P" = _nEPC8v5P;
+        "u9FkpwXP" = _u9FkpwXP;
+        "QafYM03J" = _QafYM03J;
+        "XeHSr73T" = _XeHSr73T;
         "fabric-26.1" = _BeILWOkg;
         "fabric-26.1.1" = _BeILWOkg;
         "fabric-26.1.2" = _BeILWOkg;
         "fabric-26.2" = _TpCdNxuZ;
         "fabric-26.3" = _jWDtTv7K;
+        "fabric-26.4" = _u9FkpwXP;
         "neoforge-26.1" = _teXL1F3y;
         "neoforge-26.1.1" = _teXL1F3y;
         "neoforge-26.1.2" = _teXL1F3y;
         "neoforge-26.2" = _xQ6Aa2YG;
         "neoforge-26.3" = _sqQ43sbx;
+        "neoforge-26.4" = _QafYM03J;
         "forge-26.1" = _rhzlnTY7;
         "forge-26.1.1" = _rhzlnTY7;
         "forge-26.1.2" = _rhzlnTY7;
@@ -80,10 +100,12 @@ let
         "quilt-26.1.2" = _oDjSLUgz;
         "quilt-26.2" = _G3IXV5X0;
         "quilt-26.3" = _nEPC8v5P;
+        "quilt-26.4" = _XeHSr73T;
         "pkg-26.1-1.0.0" = _oDjSLUgz;
         "pkg-26.2-1.0.0" = _G3IXV5X0;
         "pkg-26.3-1.0.0" = _nEPC8v5P;
-        "default" = _nEPC8v5P;
+        "pkg-26.4-1.0.0" = _XeHSr73T;
+        "default" = _XeHSr73T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smoothmenu";

@@ -71,6 +71,11 @@ let
             "file" = "partytrick-4.5.1.jar";
             "hash" = "sha512-LVED4PavLpP/USbzEBoVLpj9f3w0m/WUHMaafTqCoWRavhwu/mVOQnx9ePJSgsaRO7zduIPmjVo94jACKcVn3w==";
         };
+        _8Hs5FHAc = {
+            "id" = "8Hs5FHAc";
+            "file" = "partytrick-4.5.2.jar";
+            "hash" = "sha512-GKAxH5sXZmWtzUHfA3S2vGkspTAsJB8uOXofkTIz0hTCJDLu+2SSRmCOWddQuvCwZwka/aYo6UgfavBBheqplA==";
+        };
     in {
         "5mT0pI8U" = _5mT0pI8U;
         "xBE9Z8LP" = _xBE9Z8LP;
@@ -86,7 +91,8 @@ let
         "FqLSeFJu" = _FqLSeFJu;
         "jJz4LuWA" = _jJz4LuWA;
         "jiuUhxvC" = _jiuUhxvC;
-        "fabric-1.21.1" = _jiuUhxvC;
+        "8Hs5FHAc" = _8Hs5FHAc;
+        "fabric-1.21.1" = _8Hs5FHAc;
         "fabric-1.21" = _a22NqdNm;
         "pkg-2.0.0" = _5mT0pI8U;
         "pkg-2.0.1" = _xBE9Z8LP;
@@ -102,7 +108,8 @@ let
         "pkg-4.4.1" = _FqLSeFJu;
         "pkg-4.5.0" = _jJz4LuWA;
         "pkg-4.5.1" = _jiuUhxvC;
-        "default" = _jiuUhxvC;
+        "pkg-4.5.2" = _8Hs5FHAc;
+        "default" = _8Hs5FHAc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "partytrick";

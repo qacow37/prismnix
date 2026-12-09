@@ -96,6 +96,16 @@ let
             "file" = "realfilingreborn-2.0.3+mc-26.1.2.jar";
             "hash" = "sha512-HXLDZw1Q4Itrd9M7teaDe6VNxHRifRKjHz6naZlExitohg69fi/TPPLk/xAgGpM7WhEPRhGl9FvblE0DOz7XOw==";
         };
+        _RWhM8l4C = {
+            "id" = "RWhM8l4C";
+            "file" = "realfilingreborn-1.2.8+mc-1.21.1.jar";
+            "hash" = "sha512-RvdipgpsaTKqGqqbk0ZuKAEKzwSlKSssjsS2UqU4cpHWwhRo/eCo1Npt7ATEoN6jBVvAnarFXIsOcZt+W5CxbA==";
+        };
+        _V6WizTsh = {
+            "id" = "V6WizTsh";
+            "file" = "realfilingreborn-2.0.4+mc-26.1.2.jar";
+            "hash" = "sha512-B4ug1jBuA52An9pVUUlRhB120oDHUZ7KmETcyUEdYC4U14gPEmk4368tt1JXsl3V3Lb9tL9NNu4A6rHuL6MZcQ==";
+        };
     in {
         "tzZjrGuD" = _tzZjrGuD;
         "GhqN4iQ1" = _GhqN4iQ1;
@@ -116,8 +126,10 @@ let
         "XyGJu6oE" = _XyGJu6oE;
         "qduCayil" = _qduCayil;
         "Z3mWFtR4" = _Z3mWFtR4;
-        "neoforge-1.21.1" = _qduCayil;
-        "neoforge-26.1.2" = _Z3mWFtR4;
+        "RWhM8l4C" = _RWhM8l4C;
+        "V6WizTsh" = _V6WizTsh;
+        "neoforge-1.21.1" = _RWhM8l4C;
+        "neoforge-26.1.2" = _V6WizTsh;
         "neoforge-26.2" = _XyGJu6oE;
         "pkg-1.0.0" = _tzZjrGuD;
         "pkg-1.0.1" = _GhqN4iQ1;
@@ -138,7 +150,9 @@ let
         "pkg-3.0.0+mc-26.2" = _XyGJu6oE;
         "pkg-1.2.7+mc-1.21.1" = _qduCayil;
         "pkg-2.0.3+mc-26.1.2" = _Z3mWFtR4;
-        "default" = _Z3mWFtR4;
+        "pkg-1.2.8+mc-1.21.1" = _RWhM8l4C;
+        "pkg-2.0.4+mc-26.1.2" = _V6WizTsh;
+        "default" = _V6WizTsh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "real-filing-reborn-cabinet-based-item-storage";

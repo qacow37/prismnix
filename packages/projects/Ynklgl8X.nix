@@ -281,6 +281,16 @@ let
             "file" = "tiny-multiblock-lib-fabric-26.3-4.0.1.jar";
             "hash" = "sha512-MhdDeZK0t8QG7P+m93S+sUin+3eTgaP8xWe5ZR/60Z0wGzT3qQXn454GUKctU+TIYEmWM/C7FgNAFi/apFADHA==";
         };
+        _y1CErUgO = {
+            "id" = "y1CErUgO";
+            "file" = "tiny-multiblock-lib-fabric-26.4-4.0.1.jar";
+            "hash" = "sha512-Q6ygOb9RHFF7UpcVgYHmMef6xs0j7HPBX7yayeE+WQ4C7+m1n4mYz3qkJMqqdWuajIEjQIySKrwtr68yz0/7Sg==";
+        };
+        _lH29NicY = {
+            "id" = "lH29NicY";
+            "file" = "tiny-multiblock-lib-neo-26.4-4.0.1.jar";
+            "hash" = "sha512-gY86qXNBgQ1igb4h71J0wAJ6d85uHjLNJqcxL4Lko4qzOtO2AhjpPhLDS4hZxnlYTybGFfVqRjW6qkwPYzygWQ==";
+        };
     in {
         "rkOABh9z" = _rkOABh9z;
         "QkABMF52" = _QkABMF52;
@@ -338,6 +348,8 @@ let
         "i7mOHI7y" = _i7mOHI7y;
         "dhwJPGcj" = _dhwJPGcj;
         "SnXilijt" = _SnXilijt;
+        "y1CErUgO" = _y1CErUgO;
+        "lH29NicY" = _lH29NicY;
         "forge-1.20.1" = _Iw9m0qyq;
         "forge-1.19.4" = _OdMT2LO9;
         "forge-1.20" = _OdMT2LO9;
@@ -358,6 +370,7 @@ let
         "neoforge-26.1.2" = _ZsNSdx2p;
         "neoforge-26.2" = _lIMP1v5v;
         "neoforge-26.3" = _dhwJPGcj;
+        "neoforge-26.4" = _lH29NicY;
         "fabric-1.19.4" = _htVgl9r8;
         "fabric-1.20" = _htVgl9r8;
         "fabric-1.20.1" = _w8rtb21z;
@@ -371,6 +384,7 @@ let
         "fabric-26.1.2" = _10jhqaKw;
         "fabric-26.2" = _i7mOHI7y;
         "fabric-26.3" = _SnXilijt;
+        "fabric-26.4" = _y1CErUgO;
         "pkg-1.0" = _rkOABh9z;
         "pkg-1.1" = _NCmlEBas;
         "pkg-forge-1.20.1-2.0" = _jrGIHVj0;
@@ -414,8 +428,8 @@ let
         "pkg-fabric-26.1-4.0.0" = _UOUQAhv0;
         "pkg-neo-26.2-4.0.0" = _evubwfSx;
         "pkg-fabric-26.2-4.0.0" = _MFOPelwq;
-        "pkg-4.0.1" = _SnXilijt;
-        "default" = _SnXilijt;
+        "pkg-4.0.1" = _lH29NicY;
+        "default" = _lH29NicY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tiny-multiblock-lib";

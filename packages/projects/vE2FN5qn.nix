@@ -461,6 +461,16 @@ let
             "file" = "letmedespawn-neoforge-26.3-1.26.11.1.jar";
             "hash" = "sha512-NE13ZCxrxGL2j77djFqtHVYl1cPbXEQtagc3hHlJzwmwt/iKTDjimOFjrwRU8OHxrkNZwQyVpW7NspliWjSsog==";
         };
+        _ORF7PpKx = {
+            "id" = "ORF7PpKx";
+            "file" = "letmedespawn-fabric-26.4-1.26.11.1.jar";
+            "hash" = "sha512-90OCO96LE53qKXNzSytYqRxtJ3ZlvHNwQzDIJ4+TeKusZghJGnOaoCTQ86q1KvXX31Dzu4P9xq8afKGOd4DJYw==";
+        };
+        _uUUeEj0I = {
+            "id" = "uUUeEj0I";
+            "file" = "letmedespawn-neoforge-26.4-1.26.11.1.jar";
+            "hash" = "sha512-kRFxgemjmdolAMgn6w9X0O/zZqToDT9yani91ogq84bPXbV6wA7QHmRxJ1Ehd5EwoQ6I/FqsJgspH+HQXU7Hrw==";
+        };
     in {
         "iwhYcUGA" = _iwhYcUGA;
         "z414UvHC" = _z414UvHC;
@@ -554,6 +564,8 @@ let
         "j763u7jh" = _j763u7jh;
         "a3ISt6Ob" = _a3ISt6Ob;
         "oMnTQUvP" = _oMnTQUvP;
+        "ORF7PpKx" = _ORF7PpKx;
+        "uUUeEj0I" = _uUUeEj0I;
         "fabric-1.18" = _GxiQF9u0;
         "fabric-1.18.1" = _GxiQF9u0;
         "fabric-1.18.2" = _YjlZw4Eo;
@@ -663,6 +675,7 @@ let
         "fabric-26.4-snapshot-4" = _a3ISt6Ob;
         "fabric-26.4-snapshot-5" = _a3ISt6Ob;
         "fabric-26.4-snapshot-6" = _a3ISt6Ob;
+        "fabric-26.4" = _ORF7PpKx;
         "quilt-1.18" = _GxiQF9u0;
         "quilt-1.18.1" = _GxiQF9u0;
         "quilt-1.18.2" = _YjlZw4Eo;
@@ -772,6 +785,7 @@ let
         "quilt-26.4-snapshot-4" = _a3ISt6Ob;
         "quilt-26.4-snapshot-5" = _a3ISt6Ob;
         "quilt-26.4-snapshot-6" = _a3ISt6Ob;
+        "quilt-26.4" = _ORF7PpKx;
         "forge-1.18" = _wiNkX0Xr;
         "forge-1.18.1" = _wiNkX0Xr;
         "forge-1.18.2" = _s24QE5o7;
@@ -1166,6 +1180,7 @@ let
         "neoforge-26.4-snapshot-4" = _oMnTQUvP;
         "neoforge-26.4-snapshot-5" = _oMnTQUvP;
         "neoforge-26.4-snapshot-6" = _oMnTQUvP;
+        "neoforge-26.4" = _uUUeEj0I;
         "folia-1.21" = _TQCJjueW;
         "folia-1.21.1" = _TQCJjueW;
         "folia-1.21.2" = _TQCJjueW;
@@ -1345,8 +1360,8 @@ let
         "pkg-1.26.10.1" = _S3H62MlE;
         "pkg-1.26.10.2" = _soddf0iE;
         "pkg-1.26.10.3" = _TQCJjueW;
-        "pkg-1.26.11.1" = _oMnTQUvP;
-        "default" = _oMnTQUvP;
+        "pkg-1.26.11.1" = _uUUeEj0I;
+        "default" = _uUUeEj0I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lmd";

@@ -36,6 +36,11 @@ let
             "file" = "Realism upscaled.zip";
             "hash" = "sha512-kzdfa1b6uAGabdX5i4CF6BbWicYHjdlTWd47T0WrfwzOBA4DWvBlF2CSvwB2ZqVkngYhzaws2Wg+wXK3nDK48A==";
         };
+        _Om40xPyu = {
+            "id" = "Om40xPyu";
+            "file" = "Realism Upscaled.zip";
+            "hash" = "sha512-24+jFCTezLzbMAq12UnaAn1/l9VFCfbzyasYGxhNdc43EaCHvQzuiW+7HRdbN0ZL0BmyuPYITlAZSbpB5ZVAIg==";
+        };
     in {
         "NUb8DpNZ" = _NUb8DpNZ;
         "NrcISoHG" = _NrcISoHG;
@@ -44,14 +49,16 @@ let
         "4jbS9MVI" = _4jbS9MVI;
         "h1XJA6zB" = _h1XJA6zB;
         "cNOftWt4" = _cNOftWt4;
+        "Om40xPyu" = _Om40xPyu;
         "minecraft-1.21.9" = _NrcISoHG;
         "minecraft-1.21.10" = _NrcISoHG;
         "minecraft-1.21.11" = _NrcISoHG;
-        "minecraft-26.1" = _cNOftWt4;
-        "minecraft-26.1.1" = _cNOftWt4;
-        "minecraft-26.1.2" = _cNOftWt4;
-        "minecraft-26.2" = _cNOftWt4;
-        "minecraft-26.3" = _cNOftWt4;
+        "minecraft-26.1" = _Om40xPyu;
+        "minecraft-26.1.1" = _Om40xPyu;
+        "minecraft-26.1.2" = _Om40xPyu;
+        "minecraft-26.2" = _Om40xPyu;
+        "minecraft-26.3" = _Om40xPyu;
+        "minecraft-26.4" = _Om40xPyu;
         "pkg-0.1.0.-alpha1" = _NUb8DpNZ;
         "pkg-0.1.1.-alpha2" = _NrcISoHG;
         "pkg-0.1.2.-alpha3" = _qn5hVduB;
@@ -59,7 +66,8 @@ let
         "pkg-0.2.0.-beta" = _4jbS9MVI;
         "pkg-0.2.1.-beta" = _h1XJA6zB;
         "pkg-0.3.0.-beta" = _cNOftWt4;
-        "default" = _cNOftWt4;
+        "pkg-0.4.0.-beta" = _Om40xPyu;
+        "default" = _Om40xPyu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "realism-upscaled";

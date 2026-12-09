@@ -51,6 +51,11 @@ let
             "file" = "Rethoughted Spawn Eggs.zip";
             "hash" = "sha512-YZ6q78SDnI3+CUk3WHFDsc9O2NOm0jltTba0QwGyIkdQUu+ZL+tFB4vBPMcqoFToVGXNltI0nmqH8+JBZ6KtCg==";
         };
+        _Ujga7g3R = {
+            "id" = "Ujga7g3R";
+            "file" = "Rethoughted Spawn Eggs.zip";
+            "hash" = "sha512-WAhYHJU/pCRuRJcu9OA8DMEEPq40Rxth+qh4zcEBAHRzHmR4yZPBzNPdxDTSHD0MjXbDoeXYwNS3GN7HB9HuYg==";
+        };
     in {
         "NGywpmqv" = _NGywpmqv;
         "mR27AgNT" = _mR27AgNT;
@@ -62,17 +67,19 @@ let
         "FAzOWlFr" = _FAzOWlFr;
         "RLE1cv1A" = _RLE1cv1A;
         "xAqBnH9B" = _xAqBnH9B;
+        "Ujga7g3R" = _Ujga7g3R;
         "minecraft-1.21.6" = _ZDCbGhme;
         "minecraft-1.21.7" = _1J5ZFEfP;
         "minecraft-1.21.8" = _1J5ZFEfP;
         "minecraft-1.21.9" = _wqwJdexH;
         "minecraft-1.21.10" = _wqwJdexH;
-        "minecraft-1.21.11" = _xAqBnH9B;
-        "minecraft-26.1" = _xAqBnH9B;
-        "minecraft-26.1.1" = _xAqBnH9B;
-        "minecraft-26.1.2" = _xAqBnH9B;
-        "minecraft-26.2" = _xAqBnH9B;
-        "minecraft-26.3" = _xAqBnH9B;
+        "minecraft-1.21.11" = _Ujga7g3R;
+        "minecraft-26.1" = _Ujga7g3R;
+        "minecraft-26.1.1" = _Ujga7g3R;
+        "minecraft-26.1.2" = _Ujga7g3R;
+        "minecraft-26.2" = _Ujga7g3R;
+        "minecraft-26.3" = _Ujga7g3R;
+        "minecraft-26.4" = _Ujga7g3R;
         "pkg-1.0" = _mR27AgNT;
         "pkg-1.1" = _REXx2KJU;
         "pkg-1.2" = _wqwJdexH;
@@ -80,7 +87,8 @@ let
         "pkg-1.4" = _FAzOWlFr;
         "pkg-1.5" = _RLE1cv1A;
         "pkg-1.5.1" = _xAqBnH9B;
-        "default" = _xAqBnH9B;
+        "pkg-1.6" = _Ujga7g3R;
+        "default" = _Ujga7g3R;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rethoughted-spawn-eggs";

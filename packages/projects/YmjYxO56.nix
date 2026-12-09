@@ -131,6 +131,11 @@ let
             "file" = "copperoverthrow-1.1.2-forge-1.20.1.jar";
             "hash" = "sha512-dXX7H1/RdfJLVuVAEF5rQr5p+oSxoJcVoQVd2r3RKM1PTAVg0czTw86WtF7+KNwQ1spKLuzQfBFhvaYV4mwUvw==";
         };
+        _ffnS1B9c = {
+            "id" = "ffnS1B9c";
+            "file" = "copperoverthrow-1.1.3-forge-1.20.1.jar";
+            "hash" = "sha512-+w3IQ5EUI9K20xGwOnxlvJH5eouq3Zt54rRETXicNziHuyPfKBf6Y8AfYoCsopTdoAr5mRsDEgN9zmfE014bUQ==";
+        };
     in {
         "yCzFaRAs" = _yCzFaRAs;
         "a0R51yg8" = _a0R51yg8;
@@ -158,9 +163,10 @@ let
         "HCnjPj24" = _HCnjPj24;
         "K3RDSMRE" = _K3RDSMRE;
         "RCsl09OP" = _RCsl09OP;
+        "ffnS1B9c" = _ffnS1B9c;
         "neoforge-1.21.1" = _K3RDSMRE;
-        "neoforge-1.20.1" = _RCsl09OP;
-        "forge-1.20.1" = _RCsl09OP;
+        "neoforge-1.20.1" = _ffnS1B9c;
+        "forge-1.20.1" = _ffnS1B9c;
         "pkg-copperoverthrow-0.0.1" = _yCzFaRAs;
         "pkg-copperoverthrow-0.0.2" = _a0R51yg8;
         "pkg-copperoverthrow-0.1.1" = _Y3dYLdGk;
@@ -185,7 +191,8 @@ let
         "pkg-copperoverthrow-1.1.0" = _MOoQlbRI;
         "pkg-copperoverthrow-1.1.1" = _K3RDSMRE;
         "pkg-copperoverthrow-1.1.2" = _RCsl09OP;
-        "default" = _RCsl09OP;
+        "pkg-copperoverthrow-1.1.3" = _ffnS1B9c;
+        "default" = _ffnS1B9c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "copper-overthrow";

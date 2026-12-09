@@ -171,6 +171,11 @@ let
             "file" = "bactromod-4.2.jar";
             "hash" = "sha512-sDE84aeAjHwbrIxEaMv28qse6p4qIqYufNtk2rigHpHZocju2VOU6AOXoyvWnU2PrgzHfz+tcd8WzusGNaa+lQ==";
         };
+        _5LKw2SKE = {
+            "id" = "5LKw2SKE";
+            "file" = "bactromod-4.3.jar";
+            "hash" = "sha512-tckWOZsC8brJu+m65vFAmXVswEnj1YN0H59uc+pcRK2g/DLPIOs/Yxqlve9aJEB/p5xR8y0uOARoCjON7fqPZw==";
+        };
     in {
         "ozx763xu" = _ozx763xu;
         "9gwzor1Q" = _9gwzor1Q;
@@ -206,6 +211,7 @@ let
         "Zc3MG3oy" = _Zc3MG3oy;
         "aUqNNIXU" = _aUqNNIXU;
         "3HclCtrq" = _3HclCtrq;
+        "5LKw2SKE" = _5LKw2SKE;
         "fabric-1.19.2" = _hv0XwzOf;
         "fabric-1.19.3" = _9gZ5puSx;
         "fabric-1.19.4" = _yP6hG9dS;
@@ -230,6 +236,7 @@ let
         "fabric-26.1.2" = _TuwqgRv5;
         "fabric-26.2" = _XDLTTpd5;
         "fabric-26.3" = _3HclCtrq;
+        "fabric-26.4" = _5LKw2SKE;
         "quilt-1.19.2" = _hv0XwzOf;
         "quilt-1.19.3" = _9gZ5puSx;
         "quilt-1.19.4" = _yP6hG9dS;
@@ -244,6 +251,7 @@ let
         "quilt-26.1.2" = _TuwqgRv5;
         "quilt-26.2" = _XDLTTpd5;
         "quilt-26.3" = _3HclCtrq;
+        "quilt-26.4" = _5LKw2SKE;
         "pkg-1.0" = _ozx763xu;
         "pkg-1.1" = _9gwzor1Q;
         "pkg-1.2" = _lr5ipJmj;
@@ -278,7 +286,8 @@ let
         "pkg-4.0" = _Zc3MG3oy;
         "pkg-4.1" = _aUqNNIXU;
         "pkg-4.2" = _3HclCtrq;
-        "default" = _3HclCtrq;
+        "pkg-4.3" = _5LKw2SKE;
+        "default" = _5LKw2SKE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bactromod";

@@ -96,6 +96,11 @@ let
             "file" = "cuisinedelight-1.2.10.jar";
             "hash" = "sha512-Q6rM4T4PcP0B9Fd8JPDDsjHiPbvLGi3Vy+rAHTpdnK0gPQ47nBqoeyi669KDSX3L31cmiO4gikMVQsKxjUOB4w==";
         };
+        _DpZmrxOK = {
+            "id" = "DpZmrxOK";
+            "file" = "cuisinedelight-1.2.11.jar";
+            "hash" = "sha512-pU+sK5JVubgtx3MV+GHMC3lW1u5l4ABKBM2KCke6LNQTqnukOH/JbEXtyEpPj2rX9aBPKv44JjlX7s0LUJj4fQ==";
+        };
     in {
         "TsBJ5amv" = _TsBJ5amv;
         "eYfql7YB" = _eYfql7YB;
@@ -116,13 +121,14 @@ let
         "xeQo3qUj" = _xeQo3qUj;
         "MKsC22JI" = _MKsC22JI;
         "gdWm3nOx" = _gdWm3nOx;
+        "DpZmrxOK" = _DpZmrxOK;
         "forge-1.20" = _eYfql7YB;
         "forge-1.20.1" = _xeQo3qUj;
         "forge-1.19.2" = _y1BsYXrv;
         "neoforge-1.20" = _eYfql7YB;
         "neoforge-1.20.1" = _xeQo3qUj;
         "neoforge-1.21" = _xCeO9UFc;
-        "neoforge-1.21.1" = _gdWm3nOx;
+        "neoforge-1.21.1" = _DpZmrxOK;
         "pkg-1.1.7" = _TsBJ5amv;
         "pkg-1.1.8" = _eYfql7YB;
         "pkg-1.0.1" = _y1BsYXrv;
@@ -142,7 +148,8 @@ let
         "pkg-1.1.20" = _xeQo3qUj;
         "pkg-1.2.9" = _MKsC22JI;
         "pkg-1.2.10" = _gdWm3nOx;
-        "default" = _gdWm3nOx;
+        "pkg-1.2.11" = _DpZmrxOK;
+        "default" = _DpZmrxOK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cuisine-delight";

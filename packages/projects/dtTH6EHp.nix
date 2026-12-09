@@ -46,6 +46,11 @@ let
             "file" = "clearer-nether-wart-growth-v1-0-0-mc-26-3.zip";
             "hash" = "sha512-v8TGBzHwR4+4ULe+JgvLKAdF2CFvQMxjiEzuM1M8KyPfuFfNvWmBFJPUK6cD/PmX5/vpINBVBS2yWVOiykfd6Q==";
         };
+        _SmNJbKU3 = {
+            "id" = "SmNJbKU3";
+            "file" = "clearer-nether-wart-growth-v1-0-0-mc-26-4.zip";
+            "hash" = "sha512-lNpuID1Dqsue+D4b6ixr4g6ZoyAJvyLO2ligkN+tVn5fKh+kee0A3aC/uhaf8adUJuxKGN79TXtZUobgD2Qlzg==";
+        };
     in {
         "hBc5RWhv" = _hBc5RWhv;
         "VhtTAtJT" = _VhtTAtJT;
@@ -56,6 +61,7 @@ let
         "JU01zci7" = _JU01zci7;
         "lf3gD3qq" = _lf3gD3qq;
         "y1PezNF8" = _y1PezNF8;
+        "SmNJbKU3" = _SmNJbKU3;
         "minecraft-1.14" = _qK8shr3N;
         "minecraft-1.14.1" = _qK8shr3N;
         "minecraft-1.14.2" = _qK8shr3N;
@@ -96,14 +102,15 @@ let
         "minecraft-1.21.6" = _qK8shr3N;
         "minecraft-1.21.7" = _qK8shr3N;
         "minecraft-1.21.8" = _qK8shr3N;
-        "minecraft-1.21.9" = _y1PezNF8;
-        "minecraft-1.21.10" = _y1PezNF8;
-        "minecraft-1.21.11" = _y1PezNF8;
-        "minecraft-26.1" = _y1PezNF8;
-        "minecraft-26.1.1" = _y1PezNF8;
-        "minecraft-26.1.2" = _y1PezNF8;
-        "minecraft-26.2" = _y1PezNF8;
-        "minecraft-26.3" = _y1PezNF8;
+        "minecraft-1.21.9" = _SmNJbKU3;
+        "minecraft-1.21.10" = _SmNJbKU3;
+        "minecraft-1.21.11" = _SmNJbKU3;
+        "minecraft-26.1" = _SmNJbKU3;
+        "minecraft-26.1.1" = _SmNJbKU3;
+        "minecraft-26.1.2" = _SmNJbKU3;
+        "minecraft-26.2" = _SmNJbKU3;
+        "minecraft-26.3" = _SmNJbKU3;
+        "minecraft-26.4" = _SmNJbKU3;
         "pkg-v1.0.0-mc-1.21.4" = _hBc5RWhv;
         "pkg-v1.0.0-mc-1.21.5" = _VhtTAtJT;
         "pkg-v1.0.0-mc-1.21.6" = _bA4L24TQ;
@@ -113,7 +120,8 @@ let
         "pkg-v1.0.0-mc-26.1" = _JU01zci7;
         "pkg-v1.0.0-mc-26.2" = _lf3gD3qq;
         "pkg-v1.0.0-mc-26.3" = _y1PezNF8;
-        "default" = _y1PezNF8;
+        "pkg-v1.0.0-mc-26.4" = _SmNJbKU3;
+        "default" = _SmNJbKU3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clearer-nether-wart-growth";

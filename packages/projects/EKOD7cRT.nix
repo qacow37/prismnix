@@ -561,6 +561,11 @@ let
             "file" = "simplekeybinds-1.4.9_fabric-mc26.3.jar";
             "hash" = "sha512-IE1MiA3qk6rQOphD1HkIp1Lasd7hcCGNWYbwti+IbV+dMnbcLBLcen0nGT0e0iPQ59Gztwiwm9oZsfil3wfp/A==";
         };
+        _9GBaXSP2 = {
+            "id" = "9GBaXSP2";
+            "file" = "simplekeybinds-1.4.10_fabric-mc26.4.jar";
+            "hash" = "sha512-4gbV7h2lSJP6AODKQkZMULdjispZ9tQlDEqT3jZSt91DKjcWdAppzgW0zCgsgGLExlZ2tATVOZSyYbH2y/4tmQ==";
+        };
     in {
         "YpvHVhQ6" = _YpvHVhQ6;
         "zd1Ud1wo" = _zd1Ud1wo;
@@ -674,6 +679,7 @@ let
         "pnEbSB7d" = _pnEbSB7d;
         "kcBrGl9z" = _kcBrGl9z;
         "7w9jtEFw" = _7w9jtEFw;
+        "9GBaXSP2" = _9GBaXSP2;
         "fabric-1.16.5" = _x6IKLWxb;
         "fabric-1.17" = _Qlne5Kca;
         "fabric-1.17.1" = _Qlne5Kca;
@@ -711,6 +717,7 @@ let
         "fabric-26.1.2" = _AviXHhPf;
         "fabric-26.2" = _lhjVKrLO;
         "fabric-26.3" = _7w9jtEFw;
+        "fabric-26.4" = _9GBaXSP2;
         "forge-1.20" = _9g3XkzOx;
         "forge-1.20.1" = _YHcMcHst;
         "forge-1.20.2" = _9g3XkzOx;
@@ -806,7 +813,8 @@ let
         "pkg-1.4.7" = _m9RB31G6;
         "pkg-1.4.8" = _pnEbSB7d;
         "pkg-1.4.9" = _7w9jtEFw;
-        "default" = _7w9jtEFw;
+        "pkg-1.4.10" = _9GBaXSP2;
+        "default" = _9GBaXSP2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-keybinds";

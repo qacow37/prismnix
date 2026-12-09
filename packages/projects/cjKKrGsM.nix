@@ -136,6 +136,16 @@ let
             "file" = "carpetscore-forge-1.20.1-1.1.0.jar";
             "hash" = "sha512-qO9U+yTBulqcIHZn7f0sirCn8USdfA18GGFMDiJk5syKG84gatql7YRDQ6ZzAP6ZMZMekyhG7VngwYy16d7Vrw==";
         };
+        _4hoR4mV8 = {
+            "id" = "4hoR4mV8";
+            "file" = "carpetscore-fabric-26.4-1.3.1.jar";
+            "hash" = "sha512-+BtzAgM2m+0XCWrF0XJesTG3E/tsCTamGZWLC5pVMWvlymUJ+RQJZSfuT6MYVcv5+/2sZ1SR4r67tN/eqKNWww==";
+        };
+        _aUhk1nHO = {
+            "id" = "aUhk1nHO";
+            "file" = "carpetscore-neo-26.4-1.3.1.jar";
+            "hash" = "sha512-b8Qobpu8TjrQ5kQPL4Yf7iD8C0GiOSYr1ZvfEMxCjQtfqtCl6pdDYetQnkbU9wthHoi1iXWmQ7ZZRE0gLOJDIw==";
+        };
     in {
         "uBBF58yl" = _uBBF58yl;
         "rsVF4qE0" = _rsVF4qE0;
@@ -164,6 +174,8 @@ let
         "hotwFZkt" = _hotwFZkt;
         "lIimxlcF" = _lIimxlcF;
         "neyTlK3b" = _neyTlK3b;
+        "4hoR4mV8" = _4hoR4mV8;
+        "aUhk1nHO" = _aUhk1nHO;
         "neoforge-1.21.3" = _uBBF58yl;
         "neoforge-1.21.1" = _daYgrZ9c;
         "neoforge-1.20.6" = _BOWkVZ91;
@@ -176,6 +188,7 @@ let
         "neoforge-26.3" = _5IxZZm8I;
         "neoforge-26.1.2" = _Jr3lmzc4;
         "neoforge-26.2" = _kqBXplAc;
+        "neoforge-26.4" = _aUhk1nHO;
         "fabric-1.21.3" = _rsVF4qE0;
         "fabric-1.21.1" = _90AUuOqU;
         "fabric-1.20.6" = _3cZMW8p9;
@@ -184,6 +197,7 @@ let
         "fabric-26.3" = _ZHNwF3ad;
         "fabric-26.1.2" = _HkuwXI0F;
         "fabric-26.2" = _hotwFZkt;
+        "fabric-26.4" = _4hoR4mV8;
         "quilt-1.21.3" = _rsVF4qE0;
         "quilt-1.21.1" = _90AUuOqU;
         "quilt-1.20.6" = _3cZMW8p9;
@@ -206,7 +220,9 @@ let
         "pkg-26.2-1.3.2-fabric" = _hotwFZkt;
         "pkg-1.20.1-1.1.0-fabric" = _lIimxlcF;
         "pkg-1.20.1-1.1.0-forge" = _neyTlK3b;
-        "default" = _neyTlK3b;
+        "pkg-26.4-1.3.1-fabric" = _4hoR4mV8;
+        "pkg-26.4-1.3.1-neoforge" = _aUhk1nHO;
+        "default" = _aUhk1nHO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "carpets-core";

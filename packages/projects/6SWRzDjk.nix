@@ -1261,6 +1261,86 @@ let
             "file" = "DBTools-2.4.4+MC1.21.9-AX6.1.5.jar";
             "hash" = "sha512-t6/hxNbbnAL0YcihXVvP2En2UKg4Cz8YJAJnhyBEaW1/t/W94TKZQ+e+nrf+wMHLpTWaDoFepK+S0EeY2IC9Mg==";
         };
+        _olwBsxPu = {
+            "id" = "olwBsxPu";
+            "file" = "DBTools-2.4.5+MC1.21.5-AX6.2.0.jar";
+            "hash" = "sha512-kod1JOmuT/gznqoZcuEj1DS4dZt9qgaIIHM1LYrHngeO07hhvgZVBpczAx92xnbye2Rk7sTRDnUQluwidt//Zw==";
+        };
+        _gIdim707 = {
+            "id" = "gIdim707";
+            "file" = "DBTools-2.4.5+MC26.1-AX6.2.0.jar";
+            "hash" = "sha512-W/Av572tYamC1SIW/+ENpbK2oD62oyaskGKBHehvYY4FMhLO1XHE/JwCQJotxZs/UgHQRkvg6mmin6WAwq1ldA==";
+        };
+        _vAvs4eYU = {
+            "id" = "vAvs4eYU";
+            "file" = "DBTools-2.4.5+MC1.21.9-AX6.2.0.jar";
+            "hash" = "sha512-6iTTjwsm663dwZ66lBSmqA3/7ltK7bu1Dj2fmOIse6sCpuixvDl/GdW5myMBD4B6YTPrBlhzZ90a9P88svoW3Q==";
+        };
+        _LiGDiHVU = {
+            "id" = "LiGDiHVU";
+            "file" = "DBTools-2.4.5+MC1.21.3-AX6.2.0.jar";
+            "hash" = "sha512-mlCh4IOOP1nrLduELsXK+nFnP7yqifuXDWw2L6TV1FY3Nl6ZvMchf5qdkGeWS+a211dqAgdfPvxBR4c8RymBkA==";
+        };
+        _2xvy0HFb = {
+            "id" = "2xvy0HFb";
+            "file" = "DBTools-2.4.5+MC1.21.6-AX6.2.0.jar";
+            "hash" = "sha512-ehzNe7QxiaFGDZ3vS3cM8X5qWZG63hkxLBQAr61fFI4rcobJb8/keB0s4K70KG5e7SJ45MTY7T/q43rYhPiGmw==";
+        };
+        _rjbUzpCh = {
+            "id" = "rjbUzpCh";
+            "file" = "DBTools-2.4.5+MC26.2-AX6.2.0.jar";
+            "hash" = "sha512-lO3GYhWSY+vfj8TS1o3cIjTZ7RMWQKqlFUAo5dkCYukx256yOKI3tGZYZTZWP25a0BU7PCAD5r6VZt//ngQAXg==";
+        };
+        _gxJF4kbk = {
+            "id" = "gxJF4kbk";
+            "file" = "DBTools-2.4.5+MC1.21-AX6.2.0.jar";
+            "hash" = "sha512-qp5tf0uuVvKispV6sDt+EAD+1/4Xyu6FyGJYLCZyZyxiw05U7l4gIxWqL7setdcMJfw/ewmQSARDvo2GQ50dAQ==";
+        };
+        _qSiBZY21 = {
+            "id" = "qSiBZY21";
+            "file" = "DBTools-2.4.5+MC1.21.7-AX6.2.0.jar";
+            "hash" = "sha512-9gNvA0yx12YA8oCcPqvTlhPHkAYwsCPDiNrpyM+lII9T7si9Im1ZMLcp+zggLC/t/75mgBLjYBUp3Rd0TX2C2g==";
+        };
+        _PX8kJPB7 = {
+            "id" = "PX8kJPB7";
+            "file" = "DBTools-2.4.5+MC1.21.11-AX6.2.0.jar";
+            "hash" = "sha512-WyfOaCrOfss5fxXQLighFRuuvflnUdmXQab/7fPdXyGZsMXXmQYPDmPyx0nvbJKTVlUy+n5XGmFEXs88p4LtqQ==";
+        };
+        _g0QPPvdw = {
+            "id" = "g0QPPvdw";
+            "file" = "DBTools-2.4.5+MC1.21.2-AX6.2.0.jar";
+            "hash" = "sha512-+wyzD/rA1lJinLbJarh3WZZnk5xZN1WDlrSffLu7Nq3o5/8KZP4Yje70f90nGUb73CrceYdgBpE8bMHm2sdDAQ==";
+        };
+        _qma4KwYE = {
+            "id" = "qma4KwYE";
+            "file" = "DBTools-2.4.5+MC1.20.1-AX6.2.0.jar";
+            "hash" = "sha512-dF5T8/vXxh3lTPFekY/8CgcQwHRy39eJ9wcZRut14eBd9L05j41d/o1cexF2sfpoJgT10ZQvTrmI8Ne3ieRIXA==";
+        };
+        _ioqxckh0 = {
+            "id" = "ioqxckh0";
+            "file" = "DBTools-2.4.5+MC1.21.4-AX6.2.0.jar";
+            "hash" = "sha512-SejR5HhxjvNuQhAC4Qs8BcNIrCCPGYNqulKwgtJ/B6zkKKNneBtLZH41jB5321YT9Xk22OTM3R3aZU3GtPJjTg==";
+        };
+        _yK5cl7P8 = {
+            "id" = "yK5cl7P8";
+            "file" = "DBTools-2.4.5+MC1.21.10-AX6.2.0.jar";
+            "hash" = "sha512-g7kjcRDkGzmMjJCOO2f3yAAPvVK7wVWztLubbxWYdL5nqa+qEIRFF/6wFaLijvxC+kUB+bnKsb1hKkZXxOSa4w==";
+        };
+        _BrM1FVIx = {
+            "id" = "BrM1FVIx";
+            "file" = "DBTools-2.4.5+MC1.21.8-AX6.2.0.jar";
+            "hash" = "sha512-bP7ZWCqeD+S2Uuhr3eMJ4+HJMY+uiA7xRy5duhQUCjemYTTQJy5sxWgrjP9yR3quPn7FPwun+9+d0WCPDewNig==";
+        };
+        _aKQ8lT3m = {
+            "id" = "aKQ8lT3m";
+            "file" = "DBTools-2.4.5+MC1.21.1-AX6.2.0.jar";
+            "hash" = "sha512-tn9DbInSs/Y0aM8rrboGTvNKsHI4eJLyJgzqq2UIbnkgEgl6Umt+EL1zZ0u+5h3PJzXjAvM3ZLy9xm0X5i/hnA==";
+        };
+        _ivZb4z7k = {
+            "id" = "ivZb4z7k";
+            "file" = "DBTools-2.4.5+MC26.3-AX6.2.0.jar";
+            "hash" = "sha512-8svI6/c7OdmqAuhViHswW5lrhOGvpsmmDI51rBYrhJloO08VHIwX2qMqJRc/BfZ707DnARP8OfyhECSuKXqWBQ==";
+        };
     in {
         "kp1I4oaJ" = _kp1I4oaJ;
         "mB2Hyrc3" = _mB2Hyrc3;
@@ -1514,29 +1594,45 @@ let
         "RtiHq2eR" = _RtiHq2eR;
         "zZVAPTZf" = _zZVAPTZf;
         "qJce8dku" = _qJce8dku;
-        "fabric-1.21.4" = _TrbRUWRj;
-        "fabric-1.21.5" = _Xk3uxmee;
-        "fabric-1.21.6" = _8BnQGB5Q;
-        "fabric-1.21.7" = _CEAbIYbj;
-        "fabric-1.21.8" = _Qt2KGEr0;
-        "fabric-1.20.1" = _zBKD1LSD;
+        "olwBsxPu" = _olwBsxPu;
+        "gIdim707" = _gIdim707;
+        "vAvs4eYU" = _vAvs4eYU;
+        "LiGDiHVU" = _LiGDiHVU;
+        "2xvy0HFb" = _2xvy0HFb;
+        "rjbUzpCh" = _rjbUzpCh;
+        "gxJF4kbk" = _gxJF4kbk;
+        "qSiBZY21" = _qSiBZY21;
+        "PX8kJPB7" = _PX8kJPB7;
+        "g0QPPvdw" = _g0QPPvdw;
+        "qma4KwYE" = _qma4KwYE;
+        "ioqxckh0" = _ioqxckh0;
+        "yK5cl7P8" = _yK5cl7P8;
+        "BrM1FVIx" = _BrM1FVIx;
+        "aKQ8lT3m" = _aKQ8lT3m;
+        "ivZb4z7k" = _ivZb4z7k;
+        "fabric-1.21.4" = _ioqxckh0;
+        "fabric-1.21.5" = _olwBsxPu;
+        "fabric-1.21.6" = _2xvy0HFb;
+        "fabric-1.21.7" = _qSiBZY21;
+        "fabric-1.21.8" = _BrM1FVIx;
+        "fabric-1.20.1" = _qma4KwYE;
         "fabric-1.20.2" = _J9IN0yUs;
         "fabric-1.20.3" = _izpDKOaA;
         "fabric-1.20.4" = _61LwVxBs;
         "fabric-1.20.5" = _RoqlHPEv;
         "fabric-1.20.6" = _5ChoIkai;
-        "fabric-1.21" = _7QecnWdr;
-        "fabric-1.21.1" = _j4KrKOf0;
-        "fabric-1.21.2" = _iYQ0zOMT;
-        "fabric-1.21.3" = _efJFHQs9;
-        "fabric-1.21.9" = _qJce8dku;
-        "fabric-1.21.10" = _kbDw9Vnu;
-        "fabric-1.21.11" = _VJA2GYKB;
-        "fabric-26.1" = _RtiHq2eR;
-        "fabric-26.1.1" = _RtiHq2eR;
-        "fabric-26.1.2" = _RtiHq2eR;
-        "fabric-26.2" = _b7CDgAH9;
-        "fabric-26.3" = _zZVAPTZf;
+        "fabric-1.21" = _gxJF4kbk;
+        "fabric-1.21.1" = _aKQ8lT3m;
+        "fabric-1.21.2" = _g0QPPvdw;
+        "fabric-1.21.3" = _LiGDiHVU;
+        "fabric-1.21.9" = _vAvs4eYU;
+        "fabric-1.21.10" = _yK5cl7P8;
+        "fabric-1.21.11" = _PX8kJPB7;
+        "fabric-26.1" = _gIdim707;
+        "fabric-26.1.1" = _gIdim707;
+        "fabric-26.1.2" = _gIdim707;
+        "fabric-26.2" = _rjbUzpCh;
+        "fabric-26.3" = _ivZb4z7k;
         "pkg-1.2.2_5.0.1_1.21.4" = _kp1I4oaJ;
         "pkg-1.2.2_5.0.1_1.21.5" = _mB2Hyrc3;
         "pkg-1.2.2_5.0.1_1.21.6" = _Crug0MU0;
@@ -1788,7 +1884,23 @@ let
         "pkg-2.4.4+MC26.1-AX6.1.5" = _RtiHq2eR;
         "pkg-2.4.4+MC26.3-AX6.1.5" = _zZVAPTZf;
         "pkg-2.4.4+MC1.21.9-AX6.1.5" = _qJce8dku;
-        "default" = _qJce8dku;
+        "pkg-2.4.5+MC1.21.5-AX6.2.0" = _olwBsxPu;
+        "pkg-2.4.5+MC26.1-AX6.2.0" = _gIdim707;
+        "pkg-2.4.5+MC1.21.9-AX6.2.0" = _vAvs4eYU;
+        "pkg-2.4.5+MC1.21.3-AX6.2.0" = _LiGDiHVU;
+        "pkg-2.4.5+MC1.21.6-AX6.2.0" = _2xvy0HFb;
+        "pkg-2.4.5+MC26.2-AX6.2.0" = _rjbUzpCh;
+        "pkg-2.4.5+MC1.21-AX6.2.0" = _gxJF4kbk;
+        "pkg-2.4.5+MC1.21.7-AX6.2.0" = _qSiBZY21;
+        "pkg-2.4.5+MC1.21.11-AX6.2.0" = _PX8kJPB7;
+        "pkg-2.4.5+MC1.21.2-AX6.2.0" = _g0QPPvdw;
+        "pkg-2.4.5+MC1.20.1-AX6.2.0" = _qma4KwYE;
+        "pkg-2.4.5+MC1.21.4-AX6.2.0" = _ioqxckh0;
+        "pkg-2.4.5+MC1.21.10-AX6.2.0" = _yK5cl7P8;
+        "pkg-2.4.5+MC1.21.8-AX6.2.0" = _BrM1FVIx;
+        "pkg-2.4.5+MC1.21.1-AX6.2.0" = _aKQ8lT3m;
+        "pkg-2.4.5+MC26.3-AX6.2.0" = _ivZb4z7k;
+        "default" = _ivZb4z7k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dbtools";

@@ -651,6 +651,16 @@ let
             "file" = "wirelesschargers-1.0.10-forge-mc26.3.jar";
             "hash" = "sha512-Bxpz7lj+KM/f2oOD/ycLGMsjpHL3zkYtbjkfdd3YmP/WEhIHM/Yt6Ev0LAptcOZs4uuJAeJCRmvcXSbLnd1pJg==";
         };
+        _wsfCeT6R = {
+            "id" = "wsfCeT6R";
+            "file" = "wirelesschargers-1.0.10-fabric-mc26.4.jar";
+            "hash" = "sha512-9oyKpEmiMlGqjGx1XbtBpiOCeby6eqiBc+w8m4NQVqYObsSJ+7XIKMfmfUoS3ESH+ASx/EgCqYTasTtmo65hBQ==";
+        };
+        _BM6Q2X37 = {
+            "id" = "BM6Q2X37";
+            "file" = "wirelesschargers-1.0.10-neoforge-mc26.4.jar";
+            "hash" = "sha512-3SapvP84gxzr5WCUr8Ppvzy9ARhJ6AwqN4MdUPDWVWXY6Bx3GZWk5YleafrHQnspcczhk1yDF0bZG+3PhfvDCw==";
+        };
     in {
         "T4lu4e2j" = _T4lu4e2j;
         "ajr43TbM" = _ajr43TbM;
@@ -782,6 +792,8 @@ let
         "ahrHycO5" = _ahrHycO5;
         "MKs4xiSD" = _MKs4xiSD;
         "vIZZZXKs" = _vIZZZXKs;
+        "wsfCeT6R" = _wsfCeT6R;
+        "BM6Q2X37" = _BM6Q2X37;
         "forge-1.12" = _FkslvaqC;
         "forge-1.12.1" = _FkslvaqC;
         "forge-1.12.2" = _FkslvaqC;
@@ -862,6 +874,7 @@ let
         "fabric-26.1.2" = _sk4Hu6b1;
         "fabric-26.2" = _bdnaPB9W;
         "fabric-26.3" = _ahrHycO5;
+        "fabric-26.4" = _wsfCeT6R;
         "neoforge-1.12" = _cI9sSwDa;
         "neoforge-1.12.1" = _cI9sSwDa;
         "neoforge-1.12.2" = _cI9sSwDa;
@@ -912,6 +925,7 @@ let
         "neoforge-26.1.2" = _Y1v5S2Ya;
         "neoforge-26.2" = _3gWqFh9Y;
         "neoforge-26.3" = _MKs4xiSD;
+        "neoforge-26.4" = _BM6Q2X37;
         "quilt-1.18" = _NEVIphjj;
         "quilt-1.18.1" = _NEVIphjj;
         "quilt-1.18.2" = _NEVIphjj;
@@ -941,6 +955,7 @@ let
         "quilt-26.1.2" = _sk4Hu6b1;
         "quilt-26.2" = _bdnaPB9W;
         "quilt-26.3" = _ahrHycO5;
+        "quilt-26.4" = _wsfCeT6R;
         "pkg-1.0.6-forge-mc1.12" = _T4lu4e2j;
         "pkg-1.0.6-forge-mc1.14" = _ajr43TbM;
         "pkg-1.0.6-forge-mc1.15" = _oPC4ct9M;
@@ -1071,7 +1086,9 @@ let
         "pkg-1.0.10-fabric-mc26.3" = _ahrHycO5;
         "pkg-1.0.10-neoforge-mc26.3" = _MKs4xiSD;
         "pkg-1.0.10-forge-mc26.3" = _vIZZZXKs;
-        "default" = _vIZZZXKs;
+        "pkg-1.0.10-fabric-mc26.4" = _wsfCeT6R;
+        "pkg-1.0.10-neoforge-mc26.4" = _BM6Q2X37;
+        "default" = _BM6Q2X37;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wireless-chargers";

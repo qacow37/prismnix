@@ -156,6 +156,11 @@ let
             "file" = "Rethoughted Dragon Egg.zip";
             "hash" = "sha512-x2mK3pBVB2EJ7eRd+cFCZkhzUXEoZZDicmC40A8G8eH+Wr/dWlNv3+wiya8SOyWDwHVvlrQgbwDSGNUuzatHMw==";
         };
+        _qr9tBkRj = {
+            "id" = "qr9tBkRj";
+            "file" = "Rethoughted Dragon Egg.zip";
+            "hash" = "sha512-9EaAkMhg9P5lGLU03P5dsWIAuV2Rfz+ZAwT6TSsLMdSUAesqU/TIqdvMLg2ctnM4V4O0G26TVf2YkDCCfrCn0Q==";
+        };
     in {
         "L1RtbMjB" = _L1RtbMjB;
         "Pe6ra9HY" = _Pe6ra9HY;
@@ -188,6 +193,7 @@ let
         "wlwyn008" = _wlwyn008;
         "IhXJDbot" = _IhXJDbot;
         "HBcRkEn2" = _HBcRkEn2;
+        "qr9tBkRj" = _qr9tBkRj;
         "minecraft-1.20" = _ZXUCutH5;
         "minecraft-1.20.1" = _ZXUCutH5;
         "minecraft-1.17" = _Pe6ra9HY;
@@ -216,14 +222,15 @@ let
         "minecraft-1.21.6" = _J0U3vLNQ;
         "minecraft-1.21.7" = _J0U3vLNQ;
         "minecraft-1.21.8" = _J0U3vLNQ;
-        "minecraft-1.21.9" = _hTEvT8HG;
-        "minecraft-1.21.10" = _hTEvT8HG;
-        "minecraft-1.21.11" = _hTEvT8HG;
-        "minecraft-26.1" = _wlwyn008;
-        "minecraft-26.1.1" = _wlwyn008;
-        "minecraft-26.1.2" = _wlwyn008;
-        "minecraft-26.2" = _IhXJDbot;
-        "minecraft-26.3" = _HBcRkEn2;
+        "minecraft-1.21.9" = _qr9tBkRj;
+        "minecraft-1.21.10" = _qr9tBkRj;
+        "minecraft-1.21.11" = _qr9tBkRj;
+        "minecraft-26.1" = _qr9tBkRj;
+        "minecraft-26.1.1" = _qr9tBkRj;
+        "minecraft-26.1.2" = _qr9tBkRj;
+        "minecraft-26.2" = _qr9tBkRj;
+        "minecraft-26.3" = _qr9tBkRj;
+        "minecraft-26.4" = _qr9tBkRj;
         "pkg-0.2" = _lonVPFIw;
         "pkg-0.1" = _JK5i8KDP;
         "pkg-0.3" = _FMjzC0hm;
@@ -231,7 +238,8 @@ let
         "pkg-1.0b" = _J0U3vLNQ;
         "pkg-1.0c" = _M0Uy0WJi;
         "pkg-1.1" = _HBcRkEn2;
-        "default" = _HBcRkEn2;
+        "pkg-2.0" = _qr9tBkRj;
+        "default" = _qr9tBkRj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rethoughted-dragon-egg";

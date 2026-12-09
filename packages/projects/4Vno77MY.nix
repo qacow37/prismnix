@@ -281,6 +281,16 @@ let
             "file" = "letsdo-bloomingnature-neoforge-1.1.13.jar";
             "hash" = "sha512-pgBewk1WxNPfaTSNibLcZjn9pwD8AUVuFjKHsa1rbnah4AXvN8DOh7hzMNxarH7J7Qd9QnzCF0T0fML0VcYqKw==";
         };
+        _QaUbEFn4 = {
+            "id" = "QaUbEFn4";
+            "file" = "letsdo-bloomingnature-neoforge-1.1.14.jar";
+            "hash" = "sha512-lh77K6Lbhg82JRnJgyMUX5VGxGTVDSC/WXnD7VbIiuANOhiAdCJJMQ8HujCn5jxqKUYO7yEPLpqZn8nQ4kLfiA==";
+        };
+        _r9JIb8mb = {
+            "id" = "r9JIb8mb";
+            "file" = "letsdo-bloomingnature-fabric-1.1.14.jar";
+            "hash" = "sha512-3kNgLJZyO0oJkTuQ8qrZO91T/zNX43RS2d/vNaZCEEKhaxfoberVk6zzZZ7PX4WZrUl4d9l+iqRlEJEGeWEGaA==";
+        };
     in {
         "ZDARKldH" = _ZDARKldH;
         "BPyDHA6o" = _BPyDHA6o;
@@ -338,11 +348,13 @@ let
         "IdlNUFbp" = _IdlNUFbp;
         "dOizS4YH" = _dOizS4YH;
         "dCtNaW7X" = _dCtNaW7X;
+        "QaUbEFn4" = _QaUbEFn4;
+        "r9JIb8mb" = _r9JIb8mb;
         "fabric-1.20.1" = _j67RfSlZ;
-        "fabric-1.21.1" = _dOizS4YH;
+        "fabric-1.21.1" = _r9JIb8mb;
         "forge-1.20.1" = _FEPCy4JB;
         "neoforge-1.20.1" = _i8mHpIF4;
-        "neoforge-1.21.1" = _dCtNaW7X;
+        "neoforge-1.21.1" = _QaUbEFn4;
         "quilt-1.20.1" = _Fcnwocfp;
         "pkg-1.0.0" = _ZDARKldH;
         "pkg-1.0.1" = _BPyDHA6o;
@@ -373,7 +385,8 @@ let
         "pkg-1.1.11" = _UCozRXqE;
         "pkg-1.1.12" = _IdlNUFbp;
         "pkg-1.1.13" = _dCtNaW7X;
-        "default" = _dCtNaW7X;
+        "pkg-1.1.14" = _r9JIb8mb;
+        "default" = _r9JIb8mb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lets-do-bloomingnature";

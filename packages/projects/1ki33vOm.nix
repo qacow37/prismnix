@@ -96,6 +96,11 @@ let
             "file" = "flashcards-1.3.1.jar";
             "hash" = "sha512-OWr/iQiYEQGCildumzmwBSOrowFWhoELIR6UsEnWIzeh9+UDFZgd5M/PF6rBJiXyMkMnXfuKYNJX9kVLjyw+sg==";
         };
+        _JZG18nt2 = {
+            "id" = "JZG18nt2";
+            "file" = "flashcards-2.1.0-26.4-rc-1.jar";
+            "hash" = "sha512-shEIs4zC5gCk5sTVz8uXzq42R1F9CZqXnOYGJOsrZQ8rhA7WwY2VnGQMiNLBK1tjYzPKgpCcr2ApJFzhl+EUBw==";
+        };
     in {
         "YUlMtofP" = _YUlMtofP;
         "qewUfZN3" = _qewUfZN3;
@@ -116,6 +121,7 @@ let
         "FFDYPbCc" = _FFDYPbCc;
         "WBtl5pMC" = _WBtl5pMC;
         "hQOgJxjr" = _hQOgJxjr;
+        "JZG18nt2" = _JZG18nt2;
         "fabric-1.21" = _hQOgJxjr;
         "fabric-1.21.1" = _hQOgJxjr;
         "fabric-1.21.2" = _sBEQ66gO;
@@ -133,6 +139,7 @@ let
         "fabric-26.1.2" = _FFDYPbCc;
         "fabric-26.2" = _t48IsoI4;
         "fabric-26.3" = _MaOCSnry;
+        "fabric-26.4" = _JZG18nt2;
         "pkg-1.0.0" = _YUlMtofP;
         "pkg-1.0.1" = _qewUfZN3;
         "pkg-1.1.0" = _1FueCzRm;
@@ -152,7 +159,8 @@ let
         "pkg-1.9.1" = _FFDYPbCc;
         "pkg-1.8.1" = _WBtl5pMC;
         "pkg-1.3.1" = _hQOgJxjr;
-        "default" = _hQOgJxjr;
+        "pkg-2.1.0-26.4" = _JZG18nt2;
+        "default" = _JZG18nt2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flashcards";

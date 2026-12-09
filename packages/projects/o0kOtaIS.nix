@@ -1096,6 +1096,16 @@ let
             "file" = "afterburner-0.4.2+26.3-forge.jar";
             "hash" = "sha512-am/3CzMq5Gbd9u1Y4uQf3oNfYs6htLWCYGGLyM/0xPUwTHpO1k8TF7Lk4wQKzLbRp50H0Gz8+KtF1VCutU2viQ==";
         };
+        _d6pLVp7w = {
+            "id" = "d6pLVp7w";
+            "file" = "afterburner-0.4.3+26.3-forge.jar";
+            "hash" = "sha512-eoL5TQkGYtcrmhj7xSzCRmoPHy/mumnXz/a8OUer+Z/Z0eOkjNdwfcFsKg9C5ebxKGg9YtsV92iJKzORedwU/g==";
+        };
+        _N4zjlxO9 = {
+            "id" = "N4zjlxO9";
+            "file" = "afterburner-0.4.3+26.3-neoforge.jar";
+            "hash" = "sha512-ca5Tn8TGixrfaGtoCxXzdOUBf/0iF2GwMn8VwixPSthxMRfBjSaOZHA3FvI5pikOxBLLV04YXO35/BDEMGpbvQ==";
+        };
     in {
         "4B2bZUcN" = _4B2bZUcN;
         "RFyaLxlU" = _RFyaLxlU;
@@ -1316,6 +1326,8 @@ let
         "ttmvMFEI" = _ttmvMFEI;
         "YBa2QJ95" = _YBa2QJ95;
         "zCkYwoco" = _zCkYwoco;
+        "d6pLVp7w" = _d6pLVp7w;
+        "N4zjlxO9" = _N4zjlxO9;
         "fabric-1.21.1" = _uPOhmFSO;
         "fabric-1.21.2" = _4B2bZUcN;
         "fabric-1.21.3" = _4B2bZUcN;
@@ -1329,7 +1341,7 @@ let
         "fabric-1.21.11" = _jYM9xwCK;
         "fabric-26.3" = _Lt1m6hki;
         "forge-1.21.1" = _jgMDoK5h;
-        "forge-26.3" = _zCkYwoco;
+        "forge-26.3" = _d6pLVp7w;
         "forge-1.21.11" = _BnH1tRBc;
         "forge-26.2" = _3mpzIdPk;
         "forge-26.1.2" = _8cnMJSi6;
@@ -1339,7 +1351,7 @@ let
         "forge-1.21.4" = _GVBzMxmJ;
         "forge-1.21.3" = _DZWmoN1J;
         "neoforge-1.21.1" = _UFRflpe7;
-        "neoforge-26.3" = _1VCN3HN0;
+        "neoforge-26.3" = _N4zjlxO9;
         "neoforge-1.21.11" = _I5oAoTgl;
         "pkg-1.0.0" = _4B2bZUcN;
         "pkg-0.1.26" = _oAOoElQv;
@@ -1439,7 +1451,8 @@ let
         "pkg-0.4.0+26.3" = _ttmvMFEI;
         "pkg-0.4.1+26.3" = _YBa2QJ95;
         "pkg-0.4.2+26.3" = _zCkYwoco;
-        "default" = _zCkYwoco;
+        "pkg-0.4.3+26.3" = _N4zjlxO9;
+        "default" = _N4zjlxO9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litephysics";

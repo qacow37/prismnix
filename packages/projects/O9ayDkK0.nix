@@ -391,6 +391,26 @@ let
             "file" = "ohmymeteors-1.6.1+1.21+neo.jar";
             "hash" = "sha512-2wqQYxXcqcMy6ssvRDi6Srwlm4uNArYG0AY18zTBxUC8E2fLuqoP7HPx7XmnYjtS2oFlcI7owAVDAvhzs0JKYw==";
         };
+        _uSwhUqms = {
+            "id" = "uSwhUqms";
+            "file" = "ohmymeteors-1.6.2+1.21.jar";
+            "hash" = "sha512-L48XqXmS9fNFhV0i1UA0pPwIWlPiB9+9lHKuZ502w9C5buxHulLk+WipRRaFRBbG+66NCi2Ep6WOgAGH482LCA==";
+        };
+        _4FK2EYed = {
+            "id" = "4FK2EYed";
+            "file" = "ohmymeteors-1.6.2+1.21+neo.jar";
+            "hash" = "sha512-Qs/Azu5oydo8ON3//ea4URAz4vNrnBJ4KY6eEvD/ojwCfxxCaKmUc1Evd82+ega7HcXBXotvd+x/XKSWKrEIpg==";
+        };
+        _6mG7xKpO = {
+            "id" = "6mG7xKpO";
+            "file" = "ohmymeteors-1.6.2+1.20.1.jar";
+            "hash" = "sha512-vW2ocq/599B846iwkgw97cp+2C/R4VxEiYHXiaScPk18/0L5oeBkMQNHwLhYj0E3cQMYsvXHXiTQgJXGKpe1sQ==";
+        };
+        _2acNkZkw = {
+            "id" = "2acNkZkw";
+            "file" = "ohmymeteors-1.6.2+1.20.1+forge.jar";
+            "hash" = "sha512-wfZj06qY3cEAvSnJfOVVvEFGXCtcS1MDo9/66R9LVMM7Q7dyHjh3ULML1MZY2oCNgW64NFjs9QXOda2SlBTyUQ==";
+        };
     in {
         "btx5bgpQ" = _btx5bgpQ;
         "pVzyF60M" = _pVzyF60M;
@@ -470,11 +490,15 @@ let
         "JDW592Di" = _JDW592Di;
         "omxw8WO4" = _omxw8WO4;
         "6BH6fApu" = _6BH6fApu;
-        "fabric-1.21" = _omxw8WO4;
-        "fabric-1.21.1" = _omxw8WO4;
+        "uSwhUqms" = _uSwhUqms;
+        "4FK2EYed" = _4FK2EYed;
+        "6mG7xKpO" = _6mG7xKpO;
+        "2acNkZkw" = _2acNkZkw;
+        "fabric-1.21" = _uSwhUqms;
+        "fabric-1.21.1" = _uSwhUqms;
         "fabric-1.19.2" = _MiwAugtN;
-        "fabric-1.20" = _IhB3OhX3;
-        "fabric-1.20.1" = _IhB3OhX3;
+        "fabric-1.20" = _6mG7xKpO;
+        "fabric-1.20.1" = _6mG7xKpO;
         "fabric-1.21.2" = _L2N8nEdn;
         "fabric-1.21.3" = _L2N8nEdn;
         "fabric-1.21.4" = _Jy0ggORn;
@@ -490,11 +514,11 @@ let
         "fabric-26.1.2" = _KDLlSZ1p;
         "fabric-26.2" = _VBdAJ9F2;
         "fabric-26.3" = _fiFbpy4K;
-        "quilt-1.21" = _omxw8WO4;
-        "quilt-1.21.1" = _omxw8WO4;
+        "quilt-1.21" = _uSwhUqms;
+        "quilt-1.21.1" = _uSwhUqms;
         "quilt-1.19.2" = _MiwAugtN;
-        "quilt-1.20" = _IhB3OhX3;
-        "quilt-1.20.1" = _IhB3OhX3;
+        "quilt-1.20" = _6mG7xKpO;
+        "quilt-1.20.1" = _6mG7xKpO;
         "quilt-1.21.2" = _L2N8nEdn;
         "quilt-1.21.3" = _L2N8nEdn;
         "quilt-1.21.4" = _Jy0ggORn;
@@ -510,12 +534,12 @@ let
         "quilt-26.1.2" = _KDLlSZ1p;
         "quilt-26.2" = _VBdAJ9F2;
         "quilt-26.3" = _fiFbpy4K;
-        "neoforge-1.21" = _6BH6fApu;
-        "neoforge-1.21.1" = _6BH6fApu;
+        "neoforge-1.21" = _4FK2EYed;
+        "neoforge-1.21.1" = _4FK2EYed;
         "neoforge-26.1.2" = _6vnnPEn5;
         "neoforge-26.3" = _JDW592Di;
-        "forge-1.20" = _nP4hgCy9;
-        "forge-1.20.1" = _nP4hgCy9;
+        "forge-1.20" = _2acNkZkw;
+        "forge-1.20.1" = _2acNkZkw;
         "pkg-0.1.0+1.21.1" = _btx5bgpQ;
         "pkg-0.1.0+1.19.2" = _pVzyF60M;
         "pkg-0.1.0+1.21.1+neo" = _PhD8gDfi;
@@ -593,7 +617,11 @@ let
         "pkg-1.6.0+26.3" = _fiFbpy4K;
         "pkg-1.6.0+26.3+neo" = _JDW592Di;
         "pkg-1.6.1+1.21+neo" = _6BH6fApu;
-        "default" = _6BH6fApu;
+        "pkg-1.6.2+1.21" = _uSwhUqms;
+        "pkg-1.6.2+1.21+neo" = _4FK2EYed;
+        "pkg-1.6.2+1.20.1" = _6mG7xKpO;
+        "pkg-1.6.2+1.20.1+forge" = _2acNkZkw;
+        "default" = _2acNkZkw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ohmymeteors";

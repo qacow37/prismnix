@@ -56,6 +56,16 @@ let
             "file" = "fortress-of-war-1.3.jar";
             "hash" = "sha512-woTw3hk2BYheFXTnB3GP9TweCyjTfthkxmaz76IfK3n426k1hpXRWrF54USe0st2Rf3LQbK3NdX5JtNVoMGrLw==";
         };
+        _4PTEp16R = {
+            "id" = "4PTEp16R";
+            "file" = "fortress-of-war-v1.4-by-kanokarob.zip";
+            "hash" = "sha512-kR1i74ICly/A08L6WY+B0tOVqDD5gtLwpa2iiDndoz8ZDZguC3ZNqsOgfj/SH6RlA5ctkHhzwbtf/eSqTo8dcg==";
+        };
+        _6ZppxgR5 = {
+            "id" = "6ZppxgR5";
+            "file" = "fortress-of-war-1.4.jar";
+            "hash" = "sha512-5q7Rn7J11knZq4Oqyq5ucB7SlCB7XgkLEOp7BOjam9uWaVvZoScaSXOJwwckbQrahJ+JpCoj/tFFS3ZG76HRJw==";
+        };
     in {
         "UWeS54MX" = _UWeS54MX;
         "4nMTCzkk" = _4nMTCzkk;
@@ -68,6 +78,8 @@ let
         "X5KrK5bz" = _X5KrK5bz;
         "yhwEFM2b" = _yhwEFM2b;
         "4C6B8ZaS" = _4C6B8ZaS;
+        "4PTEp16R" = _4PTEp16R;
+        "6ZppxgR5" = _6ZppxgR5;
         "datapack-1.21.7" = _er7MnCYE;
         "datapack-1.21.8" = _er7MnCYE;
         "datapack-1.21.9" = _er7MnCYE;
@@ -77,7 +89,8 @@ let
         "datapack-26.1.1" = _er7MnCYE;
         "datapack-26.1.2" = _er7MnCYE;
         "datapack-26.2" = _uDcFMqZw;
-        "datapack-26.3" = _yhwEFM2b;
+        "datapack-26.3" = _4PTEp16R;
+        "datapack-26.4" = _4PTEp16R;
         "fabric-1.21.7" = _YFoZacQd;
         "fabric-1.21.8" = _YFoZacQd;
         "fabric-1.21.9" = _YFoZacQd;
@@ -87,7 +100,8 @@ let
         "fabric-26.1.1" = _YFoZacQd;
         "fabric-26.1.2" = _YFoZacQd;
         "fabric-26.2" = _X5KrK5bz;
-        "fabric-26.3" = _4C6B8ZaS;
+        "fabric-26.3" = _6ZppxgR5;
+        "fabric-26.4" = _6ZppxgR5;
         "forge-1.21.7" = _YFoZacQd;
         "forge-1.21.8" = _YFoZacQd;
         "forge-1.21.9" = _YFoZacQd;
@@ -97,7 +111,8 @@ let
         "forge-26.1.1" = _YFoZacQd;
         "forge-26.1.2" = _YFoZacQd;
         "forge-26.2" = _X5KrK5bz;
-        "forge-26.3" = _4C6B8ZaS;
+        "forge-26.3" = _6ZppxgR5;
+        "forge-26.4" = _6ZppxgR5;
         "neoforge-1.21.7" = _YFoZacQd;
         "neoforge-1.21.8" = _YFoZacQd;
         "neoforge-1.21.9" = _YFoZacQd;
@@ -107,7 +122,8 @@ let
         "neoforge-26.1.1" = _YFoZacQd;
         "neoforge-26.1.2" = _YFoZacQd;
         "neoforge-26.2" = _X5KrK5bz;
-        "neoforge-26.3" = _4C6B8ZaS;
+        "neoforge-26.3" = _6ZppxgR5;
+        "neoforge-26.4" = _6ZppxgR5;
         "quilt-1.21.7" = _YFoZacQd;
         "quilt-1.21.8" = _YFoZacQd;
         "quilt-1.21.9" = _YFoZacQd;
@@ -117,7 +133,8 @@ let
         "quilt-26.1.1" = _YFoZacQd;
         "quilt-26.1.2" = _YFoZacQd;
         "quilt-26.2" = _X5KrK5bz;
-        "quilt-26.3" = _4C6B8ZaS;
+        "quilt-26.3" = _6ZppxgR5;
+        "quilt-26.4" = _6ZppxgR5;
         "pkg-1.0" = _UWeS54MX;
         "pkg-1.0.1" = _4nMTCzkk;
         "pkg-1.0.1+mod" = _ZsAFRavj;
@@ -129,7 +146,9 @@ let
         "pkg-1.2+mod" = _X5KrK5bz;
         "pkg-1.3" = _yhwEFM2b;
         "pkg-1.3+mod" = _4C6B8ZaS;
-        "default" = _4C6B8ZaS;
+        "pkg-1.4" = _4PTEp16R;
+        "pkg-1.4+mod" = _6ZppxgR5;
+        "default" = _6ZppxgR5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fortress-of-war";

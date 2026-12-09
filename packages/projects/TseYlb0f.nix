@@ -631,6 +631,11 @@ let
             "file" = "andromeda-fabric-2.5.0+mc26.2.jar";
             "hash" = "sha512-n8952MgLJhbxIfh71psrCIOSad5DoxFimE9qUt6YE05D3CsdmSrgmPM9v9AnHGi+T45jJYAuuF1YGvMGDKc+Ng==";
         };
+        _AkGkuH81 = {
+            "id" = "AkGkuH81";
+            "file" = "andromeda-fabric-2.5.0+mc26.3.jar";
+            "hash" = "sha512-NTEUQaLgFiMjmbjq60PJVsP9V1QIFe1rQSiGSZP6tEReG/QKiOM4N/7R51PPWGp2ZGwk6QXj2zgxj9or+3eW9g==";
+        };
     in {
         "OKMfnRLG" = _OKMfnRLG;
         "IghUW9GR" = _IghUW9GR;
@@ -758,6 +763,7 @@ let
         "CmHIUpc1" = _CmHIUpc1;
         "jc30x3vr" = _jc30x3vr;
         "9jMjKLbl" = _9jMjKLbl;
+        "AkGkuH81" = _AkGkuH81;
         "fabric-1.19.2" = _HrE72Uv3;
         "fabric-1.20" = _xto6ItQ7;
         "fabric-1.20.1" = _jJN3WA2B;
@@ -770,6 +776,7 @@ let
         "fabric-1.21.11" = _VKtLnofm;
         "fabric-26.1.2" = _jc30x3vr;
         "fabric-26.2" = _9jMjKLbl;
+        "fabric-26.3" = _AkGkuH81;
         "pkg-0.6.0-1.19.2" = _OKMfnRLG;
         "pkg-0.6.0-1.20" = _IghUW9GR;
         "pkg-0.6.0-1.19.3" = _MjF1WT5B;
@@ -896,7 +903,8 @@ let
         "pkg-2.4.0+mc26.1.2+fabric" = _CmHIUpc1;
         "pkg-2.5.0+mc26.1.2+fabric" = _jc30x3vr;
         "pkg-2.5.0+mc26.2+fabric" = _9jMjKLbl;
-        "default" = _9jMjKLbl;
+        "pkg-2.5.0+mc26.3+fabric" = _AkGkuH81;
+        "default" = _AkGkuH81;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "andromeda";

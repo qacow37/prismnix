@@ -251,6 +251,11 @@ let
             "file" = "twilightdelight-2.2.9.jar";
             "hash" = "sha512-G0eEO8sDdqSKr7OL3qeIgfwEhvdzL1wXtCWhc3cXc5D+oggMA3ul5gPdhMIQdJ98yup7v25C5RPUVpflc2F02A==";
         };
+        _KISQwCjy = {
+            "id" = "KISQwCjy";
+            "file" = "twilightdelight-2.2.10.jar";
+            "hash" = "sha512-6c0MI6HCvLcOoT8c5JzMvTkccn2l5KgzqVTzD6r/g0qW48d/1NtCyqs9EHBClu9f1OXTM/fLr2u12TCJdBv/LA==";
+        };
     in {
         "8teZegg3" = _8teZegg3;
         "PKxkO6HV" = _PKxkO6HV;
@@ -302,9 +307,10 @@ let
         "MFC7tDeW" = _MFC7tDeW;
         "b2486HNY" = _b2486HNY;
         "KneU49ff" = _KneU49ff;
+        "KISQwCjy" = _KISQwCjy;
         "forge-1.19.2" = _Iy0nnP4D;
-        "forge-1.20.1" = _KneU49ff;
-        "neoforge-1.20.1" = _KneU49ff;
+        "forge-1.20.1" = _KISQwCjy;
+        "neoforge-1.20.1" = _KISQwCjy;
         "neoforge-1.21.1" = _b2486HNY;
         "pkg-1.2.3" = _8teZegg3;
         "pkg-1.2.4" = _PKxkO6HV;
@@ -356,7 +362,8 @@ let
         "pkg-3.2.9" = _MFC7tDeW;
         "pkg-3.2.10" = _b2486HNY;
         "pkg-2.2.9" = _KneU49ff;
-        "default" = _KneU49ff;
+        "pkg-2.2.10" = _KISQwCjy;
+        "default" = _KISQwCjy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "twilight-delight";

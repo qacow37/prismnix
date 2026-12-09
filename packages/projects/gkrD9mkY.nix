@@ -221,6 +221,11 @@ let
             "file" = "CubesideMod-1.4.5.jar";
             "hash" = "sha512-mVPcDQmyqV9BN4jggrA5zJ51hgE2iIj4HrjZMo4vNVIJ44jrXl6d8VB/2SjM/Ag1eQ3t9ZScQXKhc7P1lWrIxQ==";
         };
+        _82jcCCrR = {
+            "id" = "82jcCCrR";
+            "file" = "CubesideMod-1.4.6.jar";
+            "hash" = "sha512-oZLHT7I8lzeBBhnzRgSahF+Gk/G7fr+53XFa936nNqExYsh14H27VxLD6DVP6hKGKJ9BYzt8LY5BgEj2W3xXvQ==";
+        };
     in {
         "xIokIofP" = _xIokIofP;
         "itlaoY0Z" = _itlaoY0Z;
@@ -266,6 +271,7 @@ let
         "A0CYUUGJ" = _A0CYUUGJ;
         "D7QvhNSA" = _D7QvhNSA;
         "rp5jf40o" = _rp5jf40o;
+        "82jcCCrR" = _82jcCCrR;
         "fabric-1.19.3" = _eT4pvue0;
         "fabric-1.19.4" = _xJYFVpnz;
         "fabric-1.20" = _rPBAW1ub;
@@ -289,6 +295,7 @@ let
         "fabric-26.1.2" = _BnjnVV4H;
         "fabric-26.2" = _6lcGw9nU;
         "fabric-26.3" = _rp5jf40o;
+        "fabric-26.4" = _82jcCCrR;
         "pkg-1.3.10" = _xIokIofP;
         "pkg-1.3.11" = _itlaoY0Z;
         "pkg-1.19.3-1.3.15" = _KYcfwpDh;
@@ -330,7 +337,8 @@ let
         "pkg-1.4.3" = _A0CYUUGJ;
         "pkg-1.4.4" = _D7QvhNSA;
         "pkg-1.4.5" = _rp5jf40o;
-        "default" = _rp5jf40o;
+        "pkg-1.4.6" = _82jcCCrR;
+        "default" = _82jcCCrR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cubesidemod";

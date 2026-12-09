@@ -696,6 +696,16 @@ let
             "file" = "simplemagnets-1.1.12-forge-mc26.3.jar";
             "hash" = "sha512-4FzRJkNnijDgGnTAuM3lIMGl6txDj/hw0VnQcSsZ3OpMjuA71rW/hC7Z7gixxbUS1n1U6kG12v+cBq4c/GR8eA==";
         };
+        _MXZTSTo1 = {
+            "id" = "MXZTSTo1";
+            "file" = "simplemagnets-1.1.12-fabric-mc26.4.jar";
+            "hash" = "sha512-8W55X/IrMa2m0fhXwxTNSaeCeGv82abIfR+bEJ8GaMu8aUGqZma/DK77hS4rJKX0SDkLMju8FbFKWAiBSi4T4w==";
+        };
+        _ef4sKleO = {
+            "id" = "ef4sKleO";
+            "file" = "simplemagnets-1.1.12-neoforge-mc26.4.jar";
+            "hash" = "sha512-NQTMjv8SEE2xdexbQfpYhlNVmzqSdtHUWhXPlgSEh2Zua+cY+csbHJXNi67DOVxKN0JxjMUpFYV8viBG3UNdbQ==";
+        };
     in {
         "3raV5010" = _3raV5010;
         "oKnE5mV6" = _oKnE5mV6;
@@ -836,6 +846,8 @@ let
         "CckGcDAt" = _CckGcDAt;
         "227xgBAo" = _227xgBAo;
         "3paLTBiW" = _3paLTBiW;
+        "MXZTSTo1" = _MXZTSTo1;
+        "ef4sKleO" = _ef4sKleO;
         "forge-1.12" = _jvqx9L3y;
         "forge-1.12.1" = _jvqx9L3y;
         "forge-1.12.2" = _jvqx9L3y;
@@ -938,6 +950,7 @@ let
         "neoforge-26.1.2" = _AqWJ6KVd;
         "neoforge-26.2" = _FJWMUZoW;
         "neoforge-26.3" = _227xgBAo;
+        "neoforge-26.4" = _ef4sKleO;
         "fabric-1.18" = _gXRdca83;
         "fabric-1.18.1" = _gXRdca83;
         "fabric-1.18.2" = _gXRdca83;
@@ -967,6 +980,7 @@ let
         "fabric-26.1.2" = _jETe23eT;
         "fabric-26.2" = _dM2LVE4P;
         "fabric-26.3" = _CckGcDAt;
+        "fabric-26.4" = _MXZTSTo1;
         "quilt-1.18" = _gXRdca83;
         "quilt-1.18.1" = _gXRdca83;
         "quilt-1.18.2" = _gXRdca83;
@@ -996,6 +1010,7 @@ let
         "quilt-26.1.2" = _jETe23eT;
         "quilt-26.2" = _dM2LVE4P;
         "quilt-26.3" = _CckGcDAt;
+        "quilt-26.4" = _MXZTSTo1;
         "pkg-1.1.8-forge-mc1.12" = _3raV5010;
         "pkg-1.1.8-forge-mc1.14" = _oKnE5mV6;
         "pkg-1.1.8-forge-mc1.15" = _MbkEykTc;
@@ -1135,7 +1150,9 @@ let
         "pkg-1.1.12-fabric-mc26.3" = _CckGcDAt;
         "pkg-1.1.12-neoforge-mc26.3" = _227xgBAo;
         "pkg-1.1.12-forge-mc26.3" = _3paLTBiW;
-        "default" = _3paLTBiW;
+        "pkg-1.1.12-fabric-mc26.4" = _MXZTSTo1;
+        "pkg-1.1.12-neoforge-mc26.4" = _ef4sKleO;
+        "default" = _ef4sKleO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-magnets";

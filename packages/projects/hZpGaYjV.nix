@@ -531,6 +531,16 @@ let
             "file" = "lava-boats-1.7.1+1.21.11.jar";
             "hash" = "sha512-pva/FVyxwILI/j2L60pOAT6xkroz6fnA748M3bmWfJUoqs6jxJz+/td7aAy6CZa9ik882Z6c33LHM7TYjciE9A==";
         };
+        _d8jEYZod = {
+            "id" = "d8jEYZod";
+            "file" = "lava-boats-1.8.0+26.4-fabric.jar";
+            "hash" = "sha512-Wqft0HBcu8VYP2pn7GI2SkdgN49Yo7Vu9V2Ez27Vbf3V0h1KvYcjtD4Yg8jQJ+SBpbXuxK6Y1rs5hMNFl07nbg==";
+        };
+        _o0WPRKbB = {
+            "id" = "o0WPRKbB";
+            "file" = "lava-boats-1.8.0+26.4-neoforge.jar";
+            "hash" = "sha512-KPo8BqYij1jY2wWIrC3g4rfTbj8RDOrmolZtbQclYqI0kuTiG87qCJTic0BA3hd2sJOoouqcbc9Hv3kb2DcrZQ==";
+        };
     in {
         "G82PgWMW" = _G82PgWMW;
         "bCrTmmy7" = _bCrTmmy7;
@@ -638,6 +648,8 @@ let
         "dOx0BN2y" = _dOx0BN2y;
         "6olJAe0J" = _6olJAe0J;
         "9B7ClXnL" = _9B7ClXnL;
+        "d8jEYZod" = _d8jEYZod;
+        "o0WPRKbB" = _o0WPRKbB;
         "forge-1.21.2" = _G82PgWMW;
         "forge-1.21.3" = _RGPAWpn2;
         "forge-1.21.4" = _r91MkCMB;
@@ -694,6 +706,7 @@ let
         "fabric-26.2" = _Hy2wyoiX;
         "fabric-26.3-snapshot-7" = _5vqkrbCe;
         "fabric-26.3" = _dOx0BN2y;
+        "fabric-26.4" = _d8jEYZod;
         "neoforge-26.2-pre-1" = _EVsuKMPg;
         "neoforge-26.2-pre-2" = _EVsuKMPg;
         "neoforge-26.2-pre-3" = _EVsuKMPg;
@@ -725,6 +738,7 @@ let
         "neoforge-26.1.2" = _K3wqsMss;
         "neoforge-26.2" = _o4XiEX9F;
         "neoforge-26.3" = _6olJAe0J;
+        "neoforge-26.4" = _o0WPRKbB;
         "quilt-1.20" = _QvPeTxzH;
         "quilt-1.20.1" = _QvPeTxzH;
         "quilt-1.20.2" = _QvPeTxzH;
@@ -850,7 +864,9 @@ let
         "pkg-1.6.0+26.3" = _dOx0BN2y;
         "pkg-1.6.0+26.3-neoforge" = _6olJAe0J;
         "pkg-1.7.1+1.21.11" = _9B7ClXnL;
-        "default" = _9B7ClXnL;
+        "pkg-1.8.0+26.4" = _d8jEYZod;
+        "pkg-1.8.0+26.4-neoforge" = _o0WPRKbB;
+        "default" = _o0WPRKbB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lava-boats";

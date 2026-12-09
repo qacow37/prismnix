@@ -36,6 +36,21 @@ let
             "file" = "crittermod-0.10.1+mc26.2.jar";
             "hash" = "sha512-npRMDNRa2xWcx8K/7vTFKRPInEVLVS17dbr138Jd5AoWF5Gq6p2ZHIKdjf4Hozzh1NYM7Q6HXDl+84JhNlwzSA==";
         };
+        _VX3ekiok = {
+            "id" = "VX3ekiok";
+            "file" = "crittermod-0.11.1+mc26.1.2.jar";
+            "hash" = "sha512-9IR8t2cVcdhArfSAYlXqH+5U1vPkJOKWa04Q4S5weOIeq2xrFvoyu3B0/EJU8do2QLv0SeEpZMJxJVMGZ7QrPg==";
+        };
+        _eJqT4U1H = {
+            "id" = "eJqT4U1H";
+            "file" = "crittermod-0.11.1+mc26.2.jar";
+            "hash" = "sha512-amveqcZe4sXbRF1T6QRBk9l3XF6bMM7EJYhx/CttAsw9wKKCEHMLr4pi86mI0qohOFeORm8MeZazFXdemHyP6g==";
+        };
+        _nWKQd35k = {
+            "id" = "nWKQd35k";
+            "file" = "crittermod-0.11.1+mc26.3.jar";
+            "hash" = "sha512-R0OCCmXe9DHnCw8iMlB5JBH9h7xmrGXXtLVy3uWPlkaXrRpTtCIE4h/35BerIx6cL4WCdPMUmwr+SybPFMXhNA==";
+        };
     in {
         "mdYq97s2" = _mdYq97s2;
         "cay978zX" = _cay978zX;
@@ -44,8 +59,12 @@ let
         "5NO9fqQw" = _5NO9fqQw;
         "awFEr3Ih" = _awFEr3Ih;
         "vMAeJcdc" = _vMAeJcdc;
-        "fabric-26.1.2" = _awFEr3Ih;
-        "fabric-26.2" = _vMAeJcdc;
+        "VX3ekiok" = _VX3ekiok;
+        "eJqT4U1H" = _eJqT4U1H;
+        "nWKQd35k" = _nWKQd35k;
+        "fabric-26.1.2" = _VX3ekiok;
+        "fabric-26.2" = _eJqT4U1H;
+        "fabric-26.3" = _nWKQd35k;
         "pkg-0.8.0+mc26.1.2" = _mdYq97s2;
         "pkg-0.8.1+mc26.1.2" = _cay978zX;
         "pkg-0.9.0+mc26.1.2" = _JTnxnvCA;
@@ -53,7 +72,10 @@ let
         "pkg-0.10.0+mc26.1.2" = _5NO9fqQw;
         "pkg-0.10.1+mc26.1.2" = _awFEr3Ih;
         "pkg-0.10.1+mc26.2" = _vMAeJcdc;
-        "default" = _vMAeJcdc;
+        "pkg-0.11.1+mc26.1.2" = _VX3ekiok;
+        "pkg-0.11.1+mc26.2" = _eJqT4U1H;
+        "pkg-0.11.1+mc26.3" = _nWKQd35k;
+        "default" = _nWKQd35k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "critter-mod";
