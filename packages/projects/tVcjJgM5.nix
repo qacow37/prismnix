@@ -536,6 +536,11 @@ let
             "file" = "Flowering Oak Leaves 1.1.0 MC26.3.zip";
             "hash" = "sha512-i8aWybCYqGv8jtO4SU06Lye9oBHLDpIoJoPjRRNwZfh8hdq7WEeqd1RwhpkRB+m8InHQDrQeaNqqq+pFVBHj1A==";
         };
+        _lXXsyWJF = {
+            "id" = "lXXsyWJF";
+            "file" = "Flowering Oak Leaves 1.1.0 MC26.4.zip";
+            "hash" = "sha512-zO7flHER5uui4kQh0k9oCpAWmlel51ISuvgPulAho+/OJrtObR71i/VDRZXdE5aQ1wANVVcnESxk+GhT3d3JWw==";
+        };
     in {
         "meDVHXxv" = _meDVHXxv;
         "QPV194hJ" = _QPV194hJ;
@@ -644,6 +649,7 @@ let
         "Z46o9CzT" = _Z46o9CzT;
         "W9pxRyam" = _W9pxRyam;
         "HogwWy1Y" = _HogwWy1Y;
+        "lXXsyWJF" = _lXXsyWJF;
         "minecraft-1.19.4" = _jeiuiDrP;
         "minecraft-1.19.3" = _mocqVwK0;
         "minecraft-1.19" = _bqNfSA7Y;
@@ -695,6 +701,7 @@ let
         "minecraft-26.1.2" = _Z46o9CzT;
         "minecraft-26.2" = _W9pxRyam;
         "minecraft-26.3" = _HogwWy1Y;
+        "minecraft-26.4" = _lXXsyWJF;
         "pkg-0.1" = _PFJjEZpS;
         "pkg-1.0.0-mc.1.13" = _sSjH6QEi;
         "pkg-1.0.0-mc.1.13.1" = _FCaRhUgC;
@@ -798,7 +805,8 @@ let
         "pkg-1.1.0-mc26.1.2" = _Z46o9CzT;
         "pkg-1.1.0-mc26.2" = _W9pxRyam;
         "pkg-1.1.0-mc26.3" = _HogwWy1Y;
-        "default" = _HogwWy1Y;
+        "pkg-1.1.0-mc26.4" = _lXXsyWJF;
+        "default" = _lXXsyWJF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flowering-oak-leaves";

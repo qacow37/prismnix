@@ -31,6 +31,16 @@ let
             "file" = "eldritchrealms-beta-0.6-1.20.1.jar";
             "hash" = "sha512-mvuozljtndtwpas5G6TtABM+LsX9AGFGXRw3NWrF+EOkX3wgzEXSTO/PibiHMshNWM/i1ZwgdpD/MMgIHUvttg==";
         };
+        _dW3Sm8e3 = {
+            "id" = "dW3Sm8e3";
+            "file" = "eldritchrealms-fabric-0.7.1-beta.jar";
+            "hash" = "sha512-bSMfJPIpcD3fYV9ovFcQ6Z4+D91TrGHKwBLmY44cORpDV+7TzTl1MDeaV2u9TPGVBZsFifkm0fvI3vYCHQEdhw==";
+        };
+        _ceDLez0T = {
+            "id" = "ceDLez0T";
+            "file" = "eldritchrealms-forge-0.7.1-beta.jar";
+            "hash" = "sha512-8XPBHI6QETPpPLIkeZH/ii1PXQM15WteTfFFXzUCrx+1i0htGN9y/uc7gfWArgHtpDQUzui032raqzldHnsccw==";
+        };
     in {
         "3fTRwbr4" = _3fTRwbr4;
         "Sxd9uDRY" = _Sxd9uDRY;
@@ -38,14 +48,19 @@ let
         "cijv9jor" = _cijv9jor;
         "4eeemNgX" = _4eeemNgX;
         "Ve2ekoya" = _Ve2ekoya;
-        "fabric-1.20.1" = _Ve2ekoya;
+        "dW3Sm8e3" = _dW3Sm8e3;
+        "ceDLez0T" = _ceDLez0T;
+        "fabric-1.20.1" = _dW3Sm8e3;
+        "forge-1.20.1" = _ceDLez0T;
         "pkg-0.1-1.20.1" = _3fTRwbr4;
         "pkg-0.2-1.20.1" = _Sxd9uDRY;
         "pkg-0.3-1.20.1" = _6fNfnZue;
         "pkg-0.4-1.20.1" = _cijv9jor;
         "pkg-0.5-1.20.1" = _4eeemNgX;
         "pkg-0.6-1.20.1" = _Ve2ekoya;
-        "default" = _Ve2ekoya;
+        "pkg-Fabric-0.7.1-beta" = _dW3Sm8e3;
+        "pkg-Forge-0.7.1-beta" = _ceDLez0T;
+        "default" = _ceDLez0T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eldritch-realms";

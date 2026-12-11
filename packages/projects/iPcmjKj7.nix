@@ -86,6 +86,11 @@ let
             "file" = "CameraEnhancements-0.2.18.jar";
             "hash" = "sha512-/e59849nbXMPi8x3SqQ0u8BahR4Og6qomSswNa0Rqo62r+V9sFSdb2kLqRlpoM9eIoCujosGdfUQ66im1MvOzQ==";
         };
+        _4UOF0WFU = {
+            "id" = "4UOF0WFU";
+            "file" = "CameraEnhancements-0.2.19.jar";
+            "hash" = "sha512-aRcrXRlTdO9bu8BU2vU34/cAG7aQM97+WUbNttSTNAMYfMUOEPUrE/bqGO9sUZe3gck9kR/LU1bqOznnXEzCsw==";
+        };
     in {
         "y0UNQKb9" = _y0UNQKb9;
         "Us6iejfK" = _Us6iejfK;
@@ -104,6 +109,7 @@ let
         "WJINGy40" = _WJINGy40;
         "ICsOm6bd" = _ICsOm6bd;
         "MSSGTRFg" = _MSSGTRFg;
+        "4UOF0WFU" = _4UOF0WFU;
         "fabric-1.21.1" = _Us6iejfK;
         "fabric-1.21.3" = _nFqdEzq2;
         "fabric-1.21.4" = _nRMq60OL;
@@ -119,6 +125,7 @@ let
         "fabric-26.1.2" = _WJINGy40;
         "fabric-26.2" = _ICsOm6bd;
         "fabric-26.3" = _MSSGTRFg;
+        "fabric-26.4" = _4UOF0WFU;
         "pkg-0.2.2" = _y0UNQKb9;
         "pkg-0.2.3" = _Us6iejfK;
         "pkg-0.2.4" = _nFqdEzq2;
@@ -136,7 +143,8 @@ let
         "pkg-0.2.16" = _WJINGy40;
         "pkg-0.2.17" = _ICsOm6bd;
         "pkg-0.2.18" = _MSSGTRFg;
-        "default" = _MSSGTRFg;
+        "pkg-0.2.19" = _4UOF0WFU;
+        "default" = _4UOF0WFU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "camenh";

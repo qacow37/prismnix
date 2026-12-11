@@ -216,6 +216,11 @@ let
             "file" = "cavespiderspawn-26.1.2-1.5.jar";
             "hash" = "sha512-ME64ayXD9fwZ7jKv8ShPjGRhUQhXmtcBjbhGVsiWU/BhfFXzceitjiaF26nH7wGDOykej0irePV3kSYfpou8jg==";
         };
+        _WVnJodbI = {
+            "id" = "WVnJodbI";
+            "file" = "cavespiderspawn-26.4.0-1.5.jar";
+            "hash" = "sha512-0BbAlanRT0WpWyy21s6a1qTMBrbWmUOyS9+9QQTevRAiRVNtp8lYD3XmVrB/uOqy2uvmv/XOerKKAo2mh9zpwg==";
+        };
     in {
         "URfp9q9d" = _URfp9q9d;
         "px7XoPaZ" = _px7XoPaZ;
@@ -260,6 +265,7 @@ let
         "SK0tJ8VW" = _SK0tJ8VW;
         "pQaJLh9R" = _pQaJLh9R;
         "vjK50HLz" = _vjK50HLz;
+        "WVnJodbI" = _WVnJodbI;
         "fabric-1.19.2" = _57Vpwkxg;
         "fabric-1.20.1" = _8CTfMVMT;
         "fabric-1.20.2" = _v7C8YCFL;
@@ -283,6 +289,7 @@ let
         "fabric-26.1.2" = _vjK50HLz;
         "fabric-26.2" = _SK0tJ8VW;
         "fabric-26.3" = _pQaJLh9R;
+        "fabric-26.4" = _WVnJodbI;
         "forge-1.19.2" = _57Vpwkxg;
         "forge-1.20.1" = _8CTfMVMT;
         "forge-1.20.2" = _v7C8YCFL;
@@ -304,6 +311,7 @@ let
         "forge-26.1.2" = _vjK50HLz;
         "forge-26.2" = _SK0tJ8VW;
         "forge-26.3" = _pQaJLh9R;
+        "forge-26.4" = _WVnJodbI;
         "quilt-1.19.2" = _57Vpwkxg;
         "quilt-1.20.1" = _8CTfMVMT;
         "quilt-1.20.2" = _v7C8YCFL;
@@ -327,6 +335,7 @@ let
         "quilt-26.1.2" = _vjK50HLz;
         "quilt-26.2" = _SK0tJ8VW;
         "quilt-26.3" = _pQaJLh9R;
+        "quilt-26.4" = _WVnJodbI;
         "neoforge-1.20.1" = _8CTfMVMT;
         "neoforge-1.20.2" = _v7C8YCFL;
         "neoforge-1.20.4" = _8z9KumnX;
@@ -349,6 +358,7 @@ let
         "neoforge-26.1.2" = _vjK50HLz;
         "neoforge-26.2" = _SK0tJ8VW;
         "neoforge-26.3" = _pQaJLh9R;
+        "neoforge-26.4" = _WVnJodbI;
         "pkg-1.19.2-1.0-fabric+forge+neo" = _URfp9q9d;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _px7XoPaZ;
         "pkg-1.20.2-1.0-fabric+forge+neo" = _o5hesxRm;
@@ -392,7 +402,8 @@ let
         "pkg-26.2.0-1.5-fabric+forge+neo" = _SK0tJ8VW;
         "pkg-26.3.0-1.5-fabric+forge+neo" = _pQaJLh9R;
         "pkg-26.1.2-1.5-fabric+forge+neo" = _vjK50HLz;
-        "default" = _vjK50HLz;
+        "pkg-26.4.0-1.5-fabric+forge+neo" = _WVnJodbI;
+        "default" = _WVnJodbI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cave-spider-spawn";

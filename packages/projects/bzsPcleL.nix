@@ -101,6 +101,11 @@ let
             "file" = "wheredididie-26.1.2-1.1.jar";
             "hash" = "sha512-lDlg1i82Ov+czfw/qBk0hdewQYwo1U9GHkmafrTOSGlr2hDx9hWREDhIMscco7wzrY+OkBGkuJGtFJCUlNJGLw==";
         };
+        _QJJzE3t5 = {
+            "id" = "QJJzE3t5";
+            "file" = "wheredididie-26.4.0-1.1.jar";
+            "hash" = "sha512-u8+L7oaJCyJM738opubHIzgOFWI3ZRhTHxzuCmCvo0XD2byy9QWOi1QF4uJa4nwFBuHPojbdYmBKp8/iSeHwWQ==";
+        };
     in {
         "gG0GrzeW" = _gG0GrzeW;
         "PFrOuu5v" = _PFrOuu5v;
@@ -122,6 +127,7 @@ let
         "QvhbFvRg" = _QvhbFvRg;
         "Wshdekxq" = _Wshdekxq;
         "ncdilEgd" = _ncdilEgd;
+        "QJJzE3t5" = _QJJzE3t5;
         "fabric-1.20.1" = _OVZ0qWqG;
         "fabric-1.21" = _U6F5wELW;
         "fabric-1.21.1" = _U6F5wELW;
@@ -138,6 +144,7 @@ let
         "fabric-26.1.2" = _ncdilEgd;
         "fabric-26.2" = _QvhbFvRg;
         "fabric-26.3" = _Wshdekxq;
+        "fabric-26.4" = _QJJzE3t5;
         "forge-1.20.1" = _OVZ0qWqG;
         "forge-1.21" = _U6F5wELW;
         "forge-1.21.1" = _U6F5wELW;
@@ -154,6 +161,7 @@ let
         "forge-26.1.2" = _ncdilEgd;
         "forge-26.2" = _QvhbFvRg;
         "forge-26.3" = _Wshdekxq;
+        "forge-26.4" = _QJJzE3t5;
         "neoforge-1.20.1" = _OVZ0qWqG;
         "neoforge-1.21" = _U6F5wELW;
         "neoforge-1.21.1" = _U6F5wELW;
@@ -170,6 +178,7 @@ let
         "neoforge-26.1.2" = _ncdilEgd;
         "neoforge-26.2" = _QvhbFvRg;
         "neoforge-26.3" = _Wshdekxq;
+        "neoforge-26.4" = _QJJzE3t5;
         "quilt-1.20.1" = _OVZ0qWqG;
         "quilt-1.21" = _U6F5wELW;
         "quilt-1.21.1" = _U6F5wELW;
@@ -186,6 +195,7 @@ let
         "quilt-26.1.2" = _ncdilEgd;
         "quilt-26.2" = _QvhbFvRg;
         "quilt-26.3" = _Wshdekxq;
+        "quilt-26.4" = _QJJzE3t5;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _gG0GrzeW;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _PFrOuu5v;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _oppjzzcF;
@@ -206,7 +216,8 @@ let
         "pkg-26.2.0-1.1-fabric+forge+neo" = _QvhbFvRg;
         "pkg-26.3.0-1.1-fabric+forge+neo" = _Wshdekxq;
         "pkg-26.1.2-1.1-fabric+forge+neo" = _ncdilEgd;
-        "default" = _ncdilEgd;
+        "pkg-26.4.0-1.1-fabric+forge+neo" = _QJJzE3t5;
+        "default" = _QJJzE3t5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "where-did-i-die";

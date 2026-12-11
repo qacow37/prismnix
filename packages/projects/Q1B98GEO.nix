@@ -76,6 +76,11 @@ let
             "file" = "§6Tweaked Totem 26.2.zip";
             "hash" = "sha512-EaUL6S4QVgrLB9eH7u/OxPVrs5KleyeFzdFHo3AleOx0VUkW8dEEiZFUu7f7hXgrR8LI8ikwAaiXudunQgtpLw==";
         };
+        _NzTVMQuo = {
+            "id" = "NzTVMQuo";
+            "file" = "§6Tweaked Totem 26.3.zip";
+            "hash" = "sha512-LChXeDr7lUdaEjT085qv8DuAcJyD2pPAhJnt8j1kJOJ0/n3ubJM+sMNKP094F1GKfFCL+RM0TVZMxEp4bEO+aw==";
+        };
     in {
         "naGaQAR4" = _naGaQAR4;
         "ybbPb4Qe" = _ybbPb4Qe;
@@ -92,6 +97,7 @@ let
         "66u1nKIJ" = _66u1nKIJ;
         "efSqDjmg" = _efSqDjmg;
         "2V7cQMns" = _2V7cQMns;
+        "NzTVMQuo" = _NzTVMQuo;
         "minecraft-1.20.2" = _naGaQAR4;
         "minecraft-1.20.3" = _ybbPb4Qe;
         "minecraft-1.20.4" = _ybbPb4Qe;
@@ -114,8 +120,9 @@ let
         "minecraft-26.1.1" = _efSqDjmg;
         "minecraft-26.1.2" = _efSqDjmg;
         "minecraft-26.2" = _2V7cQMns;
-        "pkg-1.0" = _2V7cQMns;
-        "default" = _2V7cQMns;
+        "minecraft-26.3" = _NzTVMQuo;
+        "pkg-1.0" = _NzTVMQuo;
+        "default" = _NzTVMQuo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tweaked-totem";

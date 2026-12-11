@@ -5401,6 +5401,16 @@ let
             "file" = "chat_heads-1.3.3-fabric-26.3.jar";
             "hash" = "sha512-j208QhKMpUJSCQxbXAbPaMmMEGtFSq7J3ZSqHM1Jn9JgO0TVWfTum4Ekwer4YjO6IpC6L5PQdID+Lp/jxTS/tQ==";
         };
+        _3udipUbk = {
+            "id" = "3udipUbk";
+            "file" = "chat_heads-1.3.4-neoforge-26.4.jar";
+            "hash" = "sha512-1St88beujnSUW1CjRyTveH7RgH3fL34FlLfiRZ4HfPcVhvscQUn6v3b4YYY9uVfQ/XZdWdLqK3MsWGNxRCgoUA==";
+        };
+        _yJAlTDN6 = {
+            "id" = "yJAlTDN6";
+            "file" = "chat_heads-1.3.4-fabric-26.4.jar";
+            "hash" = "sha512-J7IyF+1rfJyuwMRvFyNb0uTSwU1R9wxgeF3EqzyxEQKIIhFIaNyiOy7DD/E2g5lSITmnTXbOTFfkQwsvCoO2ZA==";
+        };
     in {
         "FKbySPXk" = _FKbySPXk;
         "16AYFLM3" = _16AYFLM3;
@@ -6482,6 +6492,8 @@ let
         "dQkQFVxA" = _dQkQFVxA;
         "2Wgzr1Bm" = _2Wgzr1Bm;
         "9O2ZSOkh" = _9O2ZSOkh;
+        "3udipUbk" = _3udipUbk;
+        "yJAlTDN6" = _yJAlTDN6;
         "forge-1.16.5" = _FKbySPXk;
         "forge-1.17.1" = _IF51k6SP;
         "forge-1.18.2" = _zy17h2X4;
@@ -6538,6 +6550,7 @@ let
         "fabric-26.1.2" = _dQkQFVxA;
         "fabric-26.2" = _dQkQFVxA;
         "fabric-26.3" = _9O2ZSOkh;
+        "fabric-26.4" = _yJAlTDN6;
         "neoforge-1.20.2" = _TPVF7Rmg;
         "neoforge-1.20.3" = _FgxKRTEd;
         "neoforge-1.20.4" = _FgxKRTEd;
@@ -6560,6 +6573,7 @@ let
         "neoforge-26.1.2" = _zgAunpGZ;
         "neoforge-26.2" = _zgAunpGZ;
         "neoforge-26.3" = _2Wgzr1Bm;
+        "neoforge-26.4" = _3udipUbk;
         "pkg-0.6.0" = _KQgJvEVc;
         "pkg-0.6.1" = _zy17h2X4;
         "pkg-0.7.1" = _zKCl1ATO;
@@ -6681,7 +6695,8 @@ let
         "pkg-1.3.1" = _35oUl05V;
         "pkg-1.3.2" = _i3gcElvQ;
         "pkg-1.3.3" = _9O2ZSOkh;
-        "default" = _9O2ZSOkh;
+        "pkg-1.3.4" = _yJAlTDN6;
+        "default" = _yJAlTDN6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chat-heads";

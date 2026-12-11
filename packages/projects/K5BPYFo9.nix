@@ -661,6 +661,16 @@ let
             "file" = "resourcestrees-fabric-26.3-26.3.0.0.jar";
             "hash" = "sha512-I4sTfruKul98C7EdMUhQh0ws2wIErg+Mi+kt+obd01Ds+owoVZFrWv/sFh0wF3RR34rf/A8G/5OY9MSf5oKCrw==";
         };
+        _VQQMpdY5 = {
+            "id" = "VQQMpdY5";
+            "file" = "resourcestrees-neoforge-26.4-26.4.0.0.jar";
+            "hash" = "sha512-o4BTg5iGolzRbRZqiCEaYA3hkSJTTTkOdcsiiXCwGNM6Hcbf9cew5ouPtzVpEpkm8xjDKoSkLHeV2q2QML6DXA==";
+        };
+        _SxQ20DYq = {
+            "id" = "SxQ20DYq";
+            "file" = "resourcestrees-fabric-26.4-26.4.0.0.jar";
+            "hash" = "sha512-QXKn5DMnKgaA9dd/cZkNO0Hz/LJbKKVZECnlhif90irE/Zwu0tUUDEEXeiZznounb4LtSZ0FT0uopH4GunBrIA==";
+        };
     in {
         "L7WbjWC2" = _L7WbjWC2;
         "Yrx4FC8G" = _Yrx4FC8G;
@@ -794,6 +804,8 @@ let
         "bh5oXaGq" = _bh5oXaGq;
         "ok13oQJ8" = _ok13oQJ8;
         "Oom2PBJL" = _Oom2PBJL;
+        "VQQMpdY5" = _VQQMpdY5;
+        "SxQ20DYq" = _SxQ20DYq;
         "forge-1.20.1" = _PyvaN2yN;
         "forge-1.21.9" = _PYOrmk9v;
         "forge-1.21.10" = _hho0ILr1;
@@ -810,6 +822,7 @@ let
         "fabric-26.2" = _bh5oXaGq;
         "fabric-26.3-snapshot-1" = _wKxvUPOy;
         "fabric-26.3" = _Oom2PBJL;
+        "fabric-26.4" = _SxQ20DYq;
         "neoforge-1.21.1" = _W3IH4v0x;
         "neoforge-1.21.9" = _7UKD0zXS;
         "neoforge-1.21.10" = _5jKEAG6X;
@@ -823,6 +836,7 @@ let
         "neoforge-26.2" = _7pLIENHL;
         "neoforge-26.3-snapshot-1" = _2YHIPh3a;
         "neoforge-26.3" = _ok13oQJ8;
+        "neoforge-26.4" = _VQQMpdY5;
         "pkg-1.0.0+mc1.20.1-forge" = _L7WbjWC2;
         "pkg-1.0.0+mc1.21.1-fabric" = _Yrx4FC8G;
         "pkg-1.0.0+mc1.21.1-neoforge" = _lxv9QjoA;
@@ -935,7 +949,8 @@ let
         "pkg-26.1.2.203" = _wmKWnsfF;
         "pkg-26.2.0.2" = _bh5oXaGq;
         "pkg-26.3.0.0" = _Oom2PBJL;
-        "default" = _Oom2PBJL;
+        "pkg-26.4.0.0" = _SxQ20DYq;
+        "default" = _SxQ20DYq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "resourcestrees";

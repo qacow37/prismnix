@@ -81,6 +81,21 @@ let
             "file" = "clientsidenoteblocks-2.14.jar";
             "hash" = "sha512-+0v3Iz7SGzj1PIpwz239rG0g1VJJJnpkPYYNOmjK1KBFZ8nm1rBvHUuOzaNiYSE/duk6i6VQHLSvz9LngxQPyQ==";
         };
+        _69yjk2NC = {
+            "id" = "69yjk2NC";
+            "file" = "clientsidenoteblocks-forge-2.15.jar";
+            "hash" = "sha512-WIlg4wBzM56Fe5Cw7o2cUyhU6Hu5T4poy2Q5qPIXuVK7eYPsqU/IQzUw5sDsD82jkj+QCCD9Rd/eiVvzD5Oqzg==";
+        };
+        _p3770IkL = {
+            "id" = "p3770IkL";
+            "file" = "clientsidenoteblocks-neoforge-2.15.jar";
+            "hash" = "sha512-rEDrEInqiAb5c+lqpUQrd1O42fgo7si/iZQtAfmL8OnDNXwROiM41+IJvqNu6OvWyoX3QzE89sqU6j8Apd8AWQ==";
+        };
+        _wlTq90kl = {
+            "id" = "wlTq90kl";
+            "file" = "clientsidenoteblocks-fabric-2.15.jar";
+            "hash" = "sha512-kFp/Fp38Nfr/j4DoJXi4hdlwkG5rQ/6uHy3Q/uhjP91+Cjil5N5cA2c3yGTV8HFVtrzzGhEpvPsPDOch9MmPkA==";
+        };
     in {
         "dSpijNtG" = _dSpijNtG;
         "JAIaNs9M" = _JAIaNs9M;
@@ -98,6 +113,9 @@ let
         "ZxHOxpCI" = _ZxHOxpCI;
         "bMd2uoPm" = _bMd2uoPm;
         "p13SIeky" = _p13SIeky;
+        "69yjk2NC" = _69yjk2NC;
+        "p3770IkL" = _p3770IkL;
+        "wlTq90kl" = _wlTq90kl;
         "fabric-1.18-pre5" = _dSpijNtG;
         "fabric-1.18-pre6" = _dSpijNtG;
         "fabric-1.18-pre7" = _dSpijNtG;
@@ -140,6 +158,9 @@ let
         "fabric-1.21.11" = _ZxHOxpCI;
         "fabric-26.2" = _bMd2uoPm;
         "fabric-26.3" = _p13SIeky;
+        "fabric-26.4" = _wlTq90kl;
+        "forge-26.4" = _69yjk2NC;
+        "neoforge-26.4" = _p3770IkL;
         "pkg-2.0" = _btvSQbFP;
         "pkg-2.1" = _NtgOUyLO;
         "pkg-2.2+1.19" = _O38o1PYl;
@@ -154,7 +175,10 @@ let
         "pkg-2.12" = _ZxHOxpCI;
         "pkg-2.13" = _bMd2uoPm;
         "pkg-2.14" = _p13SIeky;
-        "default" = _p13SIeky;
+        "pkg-2.15+forge" = _69yjk2NC;
+        "pkg-2.15+neoforge" = _p3770IkL;
+        "pkg-2.15+fabric" = _wlTq90kl;
+        "default" = _wlTq90kl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clientsidenoteblocks";

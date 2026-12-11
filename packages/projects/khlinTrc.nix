@@ -256,6 +256,16 @@ let
             "file" = "cobblemon-trainers-2.2.1.jar";
             "hash" = "sha512-bd5h+3reu6oMvvfOOmZjCrthmwJB3i5p6sszy/6zGzuMoTa8zVrrStER9uAk1pMIfvDJV/aVk/Es1Ut14Ix6xw==";
         };
+        _ecazJ0sg = {
+            "id" = "ecazJ0sg";
+            "file" = "cobblemon-trainers-neoforge-2.3.0.jar";
+            "hash" = "sha512-cShyE7TeInPb83O+v1/kv2+WXebuIJJq9almvcKqsQTZMFh96KR0hmDnOXqNevwiHl4S0ASXKb5FCwuLVJswBw==";
+        };
+        _ZkGpmM6l = {
+            "id" = "ZkGpmM6l";
+            "file" = "cobblemon-trainers-2.3.0.jar";
+            "hash" = "sha512-ohHiwkTlaHqrj9RTbsnIZT1akKGioOnfQHjE7CNh2EiZT9CE+ScwVkXBiVzkDAGAjN+GNyJZdjdVSEDmIQQIoQ==";
+        };
     in {
         "GNOUCeEI" = _GNOUCeEI;
         "9zW5iRiE" = _9zW5iRiE;
@@ -308,8 +318,10 @@ let
         "yoIMNrS3" = _yoIMNrS3;
         "VLcjZeE9" = _VLcjZeE9;
         "POXFF8Oz" = _POXFF8Oz;
-        "fabric-1.21.1" = _POXFF8Oz;
-        "neoforge-1.21.1" = _VLcjZeE9;
+        "ecazJ0sg" = _ecazJ0sg;
+        "ZkGpmM6l" = _ZkGpmM6l;
+        "fabric-1.21.1" = _ZkGpmM6l;
+        "neoforge-1.21.1" = _ecazJ0sg;
         "pkg-0.1.0" = _GNOUCeEI;
         "pkg-0.1.1" = _9zW5iRiE;
         "pkg-0.2.0" = _HDfAFzOa;
@@ -361,7 +373,9 @@ let
         "pkg-2.2.0-neoforge" = _yoIMNrS3;
         "pkg-2.2.1-neoforge" = _VLcjZeE9;
         "pkg-2.2.1-fabric" = _POXFF8Oz;
-        "default" = _POXFF8Oz;
+        "pkg-2.3.0-neoforge" = _ecazJ0sg;
+        "pkg-2.3.0-fabric" = _ZkGpmM6l;
+        "default" = _ZkGpmM6l;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-trainers-rerebleue";

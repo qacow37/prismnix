@@ -261,6 +261,11 @@ let
             "file" = "a_good_place-26.3-1.3.9-fabric.jar";
             "hash" = "sha512-qhyi9U2ZKSI2Nawxn7Hxak4VxgNV1hiiBGPu6c0HPijOxhEHkgpSkXLPZouRq4Gvs/qGFM2dAzNM43ZpFAdpDw==";
         };
+        _iHpIUL3c = {
+            "id" = "iHpIUL3c";
+            "file" = "a-good-place-26.4-1.3.9-fabric.jar";
+            "hash" = "sha512-77oQ5PxIo2uAHRtXK4Rt+zQLfNuJ9N1wfSnHRYgQ4Xz88kGsSHg+m82xglXnLFrOrU5OliQU8RSMM0PVrQwngg==";
+        };
     in {
         "ptZ3NMBR" = _ptZ3NMBR;
         "8Vop1xVR" = _8Vop1xVR;
@@ -314,6 +319,7 @@ let
         "WtoIngJf" = _WtoIngJf;
         "p4iZ5HMs" = _p4iZ5HMs;
         "pdT3PrDD" = _pdT3PrDD;
+        "iHpIUL3c" = _iHpIUL3c;
         "fabric-1.20" = _ptZ3NMBR;
         "fabric-1.20.1" = _MPYY0CYL;
         "fabric-1.21" = _3xNxyWWQ;
@@ -325,6 +331,7 @@ let
         "fabric-26.1.1" = _uZC0VIaI;
         "fabric-26.2" = _p4iZ5HMs;
         "fabric-26.3" = _pdT3PrDD;
+        "fabric-26.4" = _iHpIUL3c;
         "forge-1.20.1" = _k6rtjTCX;
         "neoforge-1.20.1" = _k6rtjTCX;
         "neoforge-1.21" = _vERjAa36;
@@ -366,7 +373,8 @@ let
         "pkg-26.1.2-1.3.9" = _VogMfZBX;
         "pkg-26.2-1.3.9" = _p4iZ5HMs;
         "pkg-26.3-1.3.9" = _pdT3PrDD;
-        "default" = _pdT3PrDD;
+        "pkg-26.4-1.3.9" = _iHpIUL3c;
+        "default" = _iHpIUL3c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "a-good-place";

@@ -531,6 +531,21 @@ let
             "file" = "cinderscapes-6.2.0-alpha.1.jar";
             "hash" = "sha512-jeJkntyL8OSx9glqRifmi36yu1TWZXBb89fDetMFlMUuT/vQoAVnVSISpHSqjsIev8GLH8HftYyYm7kawt8dLQ==";
         };
+        _1cvrBnob = {
+            "id" = "1cvrBnob";
+            "file" = "cinderscapes-6.0.2.jar";
+            "hash" = "sha512-3tV10mu9FbGYKs8M1engRYGeP4TFgR3OaxnWidvoNusqPLTgge8K26OBjHNfAlIoy7zflgFoDsn6uLAboYR3Eg==";
+        };
+        _9OxCCqG2 = {
+            "id" = "9OxCCqG2";
+            "file" = "cinderscapes-6.1.0.jar";
+            "hash" = "sha512-Z/9kJ3RKGI8jkBdRwER3I1lZsXcy2XpuqVgkTlEXsLOrXyU325hxVKif+p12vkz01JC51WIde/qRLyYzqbWjiA==";
+        };
+        _wp21kc08 = {
+            "id" = "wp21kc08";
+            "file" = "cinderscapes-6.2.0-alpha.2.jar";
+            "hash" = "sha512-J+FHUFBHAIcfqTtWESlMhfl9eVQrhejmZXDH80rGvxuTc6E6fy1OtSnPpac0v9Ts3WJBs9WTXgly2a2Y01TDVw==";
+        };
     in {
         "7Fm39tZZ" = _7Fm39tZZ;
         "gyGGKjy3" = _gyGGKjy3;
@@ -638,6 +653,9 @@ let
         "UQkSNCyL" = _UQkSNCyL;
         "XdLryutw" = _XdLryutw;
         "O07NQfno" = _O07NQfno;
+        "1cvrBnob" = _1cvrBnob;
+        "9OxCCqG2" = _9OxCCqG2;
+        "wp21kc08" = _wp21kc08;
         "fabric-1.16.5" = _N7hzNrJ0;
         "fabric-1.18.2" = _6sOe6HKi;
         "fabric-1.19.2" = _CctxymNl;
@@ -702,11 +720,11 @@ let
         "fabric-1.21.10" = _vhCDKfXZ;
         "fabric-25w45a" = _6MWFK1go;
         "fabric-1.21.11" = _yUce1yzF;
-        "fabric-26.1" = _UQkSNCyL;
-        "fabric-26.1.1" = _UQkSNCyL;
-        "fabric-26.1.2" = _UQkSNCyL;
-        "fabric-26.2" = _XdLryutw;
-        "fabric-26.3" = _O07NQfno;
+        "fabric-26.1" = _1cvrBnob;
+        "fabric-26.1.1" = _1cvrBnob;
+        "fabric-26.1.2" = _1cvrBnob;
+        "fabric-26.2" = _9OxCCqG2;
+        "fabric-26.3" = _wp21kc08;
         "quilt-1.20-pre6" = _Z3Qfru5i;
         "quilt-1.20-pre7" = _Z3Qfru5i;
         "quilt-1.20" = _J1toYNYJ;
@@ -755,11 +773,11 @@ let
         "quilt-1.21.10" = _vhCDKfXZ;
         "quilt-25w45a" = _6MWFK1go;
         "quilt-1.21.11" = _yUce1yzF;
-        "quilt-26.1" = _UQkSNCyL;
-        "quilt-26.1.1" = _UQkSNCyL;
-        "quilt-26.1.2" = _UQkSNCyL;
-        "quilt-26.2" = _XdLryutw;
-        "quilt-26.3" = _O07NQfno;
+        "quilt-26.1" = _1cvrBnob;
+        "quilt-26.1.1" = _1cvrBnob;
+        "quilt-26.1.2" = _1cvrBnob;
+        "quilt-26.2" = _9OxCCqG2;
+        "quilt-26.3" = _wp21kc08;
         "pkg-1.3.1" = _7Fm39tZZ;
         "pkg-1.3.2" = _gyGGKjy3;
         "pkg-1.3.3" = _SrOlbalS;
@@ -866,7 +884,10 @@ let
         "pkg-6.0.1" = _UQkSNCyL;
         "pkg-6.1.0-beta.1" = _XdLryutw;
         "pkg-6.2.0-alpha.1" = _O07NQfno;
-        "default" = _O07NQfno;
+        "pkg-6.0.2" = _1cvrBnob;
+        "pkg-6.1.0" = _9OxCCqG2;
+        "pkg-6.2.0-alpha.2" = _wp21kc08;
+        "default" = _wp21kc08;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cinderscapes";

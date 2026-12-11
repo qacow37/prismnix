@@ -41,6 +41,11 @@ let
             "file" = "omnichunk-1.2.3-26.1-26.3.jar";
             "hash" = "sha512-KdLvhm4PzSW2qKGX/toe2vkggSBNENq41vkW/Hmt3wn5qrCixJcHWu5jJVg1wXPH3A/+MiPdB+D9oSg7/pdtYQ==";
         };
+        _sWrZlaIM = {
+            "id" = "sWrZlaIM";
+            "file" = "omnichunk-1.2.4-26.4.jar";
+            "hash" = "sha512-YA6UuzhEVn8+N6ClTpoIOMRuYJFlC4nIAxHrE1Z/nqZyDbRfFf9mzw5Gt0hQJ/K7+D/g7xFjpNHpOKW2CpOzeQ==";
+        };
     in {
         "P8rOGi6h" = _P8rOGi6h;
         "YdxmWLcC" = _YdxmWLcC;
@@ -50,6 +55,7 @@ let
         "MRZVIlB7" = _MRZVIlB7;
         "8C6goXWt" = _8C6goXWt;
         "QWHcZBre" = _QWHcZBre;
+        "sWrZlaIM" = _sWrZlaIM;
         "fabric-26.1" = _QWHcZBre;
         "fabric-26.1.1" = _QWHcZBre;
         "fabric-26.1.2" = _QWHcZBre;
@@ -67,10 +73,12 @@ let
         "fabric-1.21.10" = _MRZVIlB7;
         "fabric-1.21.11" = _8C6goXWt;
         "fabric-26.3" = _QWHcZBre;
+        "fabric-26.4" = _sWrZlaIM;
         "pkg-1.2.1" = _YdxmWLcC;
         "pkg-1.2.2" = _8C6goXWt;
         "pkg-1.2.3" = _QWHcZBre;
-        "default" = _QWHcZBre;
+        "pkg-1.2.4" = _sWrZlaIM;
+        "default" = _sWrZlaIM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "omni-chunk";

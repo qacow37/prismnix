@@ -61,6 +61,26 @@ let
             "file" = "rackitup-1.3.7.jar";
             "hash" = "sha512-8A7jOWhni2bx6meO6aSqechr+892XPjc+RendQWIYgShWaKKH4iBsi4qZL1SDs4xFQLhSxk7mS+OKN1lABrong==";
         };
+        _vTVYa4Lf = {
+            "id" = "vTVYa4Lf";
+            "file" = "rackitup-1.3.8.jar";
+            "hash" = "sha512-CFKAapXp+UZdg66pJfgqfxK4f9fZC0/Tc+W1/8p7yymUbKETDg2CNk97go78BPeDuXYdOlad47A8o84KHQSm3Q==";
+        };
+        _kKqCCdIQ = {
+            "id" = "kKqCCdIQ";
+            "file" = "rackitup-1.0.1.jar";
+            "hash" = "sha512-pdzQu3hkuuqPMjUt9ne2oIWfoyR3+XyE6/ds9gXvc88nI1AuXzCpQFsKIUyXElrIX//ER4UJx77Pf5W89G/vTA==";
+        };
+        _5jLRz8fc = {
+            "id" = "5jLRz8fc";
+            "file" = "rackitup-1.0.2.jar";
+            "hash" = "sha512-EXDynVXyYh0BFw4CfjJfBfxMJs1agjA7G76iIUC1zUzg1w9BGqfZPLt5cOm+YYPv8dThzQVpkLPhL/PR+dOwnA==";
+        };
+        _5veFdjrS = {
+            "id" = "5veFdjrS";
+            "file" = "rackitup-1.3.9.jar";
+            "hash" = "sha512-/nWk3ekBMQq0uTghTQSZ9eaByHf5qId+vkNt4UYTlJE2Y82TjNwBtFrMl4hZ8ODg53Ql+6255VTWpTiZtExDjQ==";
+        };
     in {
         "vbhPDMyj" = _vbhPDMyj;
         "XACDrHhx" = _XACDrHhx;
@@ -74,8 +94,12 @@ let
         "cR4E1LrY" = _cR4E1LrY;
         "Hiv1RG5p" = _Hiv1RG5p;
         "wCkvZ7iY" = _wCkvZ7iY;
-        "forge-1.20.1" = _wCkvZ7iY;
-        "neoforge-1.21.1" = _cR4E1LrY;
+        "vTVYa4Lf" = _vTVYa4Lf;
+        "kKqCCdIQ" = _kKqCCdIQ;
+        "5jLRz8fc" = _5jLRz8fc;
+        "5veFdjrS" = _5veFdjrS;
+        "forge-1.20.1" = _5veFdjrS;
+        "neoforge-1.21.1" = _5jLRz8fc;
         "pkg-1.0" = _vbhPDMyj;
         "pkg-1.1" = _XACDrHhx;
         "pkg-1.2" = _9hRMUJd8;
@@ -88,7 +112,11 @@ let
         "pkg-Neo-1.0.0-MC-1.21.1" = _cR4E1LrY;
         "pkg-1.3.6" = _Hiv1RG5p;
         "pkg-1.3.7" = _wCkvZ7iY;
-        "default" = _wCkvZ7iY;
+        "pkg-1.3.8" = _vTVYa4Lf;
+        "pkg-Neo-1.0.1-1.21.1" = _kKqCCdIQ;
+        "pkg-Neo-1.0.2-1.21.1" = _5jLRz8fc;
+        "pkg-1.3.9" = _5veFdjrS;
+        "default" = _5veFdjrS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rack-it-up";

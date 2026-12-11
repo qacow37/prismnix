@@ -311,6 +311,11 @@ let
             "file" = "extractpoison-26.1.2-3.7.jar";
             "hash" = "sha512-VSGJVCATA7s2ZiVgznkeIY9ooKefBf7lH0dX8dua35H7MMMMD6JeqFk/OJqMjpdGBhoaXKkisLc+cypN/9iAMg==";
         };
+        _PPRTlmaM = {
+            "id" = "PPRTlmaM";
+            "file" = "extractpoison-26.4.0-3.7.jar";
+            "hash" = "sha512-b0f1pPzA6weufd3ZJNHxzsUexNVGSv/6Vc7HQuDKf8K2jjvYiNUnhQggDGL22f+DDL/pkoAled4saL0SQyqqhQ==";
+        };
     in {
         "IkWFRUYy" = _IkWFRUYy;
         "lkuszicv" = _lkuszicv;
@@ -374,6 +379,7 @@ let
         "RBOlqkTR" = _RBOlqkTR;
         "VEUClMIE" = _VEUClMIE;
         "4bWfgjIR" = _4bWfgjIR;
+        "PPRTlmaM" = _PPRTlmaM;
         "fabric-1.16.5" = _BMUIBRWd;
         "fabric-1.18.2" = _JX3zXMz7;
         "fabric-1.19.2" = _DGbzoQkR;
@@ -403,6 +409,7 @@ let
         "fabric-26.1.2" = _4bWfgjIR;
         "fabric-26.2" = _RBOlqkTR;
         "fabric-26.3" = _VEUClMIE;
+        "fabric-26.4" = _PPRTlmaM;
         "forge-1.16.5" = _M0AtD8Bo;
         "forge-1.18.2" = _JX3zXMz7;
         "forge-1.19.2" = _DGbzoQkR;
@@ -430,6 +437,7 @@ let
         "forge-26.1.2" = _4bWfgjIR;
         "forge-26.2" = _RBOlqkTR;
         "forge-26.3" = _VEUClMIE;
+        "forge-26.4" = _PPRTlmaM;
         "quilt-1.18.2" = _JX3zXMz7;
         "quilt-1.19.2" = _DGbzoQkR;
         "quilt-1.19.3" = _vZTmBxIs;
@@ -458,6 +466,7 @@ let
         "quilt-26.1.2" = _4bWfgjIR;
         "quilt-26.2" = _RBOlqkTR;
         "quilt-26.3" = _VEUClMIE;
+        "quilt-26.4" = _PPRTlmaM;
         "neoforge-1.20.2" = _x7qHhjmg;
         "neoforge-1.20.1" = _bp1b1IeS;
         "neoforge-1.20.3" = _OkxVS2tv;
@@ -481,6 +490,7 @@ let
         "neoforge-26.1.2" = _4bWfgjIR;
         "neoforge-26.2" = _RBOlqkTR;
         "neoforge-26.3" = _VEUClMIE;
+        "neoforge-26.4" = _PPRTlmaM;
         "pkg-1.16.5-2.0-fabric" = _IkWFRUYy;
         "pkg-1.18.2-2.0-fabric" = _lkuszicv;
         "pkg-1.19.2-2.1-fabric" = _XJZCyjVF;
@@ -543,7 +553,8 @@ let
         "pkg-26.2.0-3.7-fabric+forge+neo" = _RBOlqkTR;
         "pkg-26.3.0-3.7-fabric+forge+neo" = _VEUClMIE;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _4bWfgjIR;
-        "default" = _4bWfgjIR;
+        "pkg-26.4.0-3.7-fabric+forge+neo" = _PPRTlmaM;
+        "default" = _PPRTlmaM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extract-poison";

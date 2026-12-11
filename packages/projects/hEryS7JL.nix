@@ -51,6 +51,11 @@ let
             "file" = "3D Remix.zip";
             "hash" = "sha512-9OIsPolM/Q/HVOdOERZ70MSGXtLtBzXZvDkQ5Dc++uLdtwSKzWlaLW30RoccewmGdQG5spoVF8UFKThG3X5ePQ==";
         };
+        _qLSiV3i1 = {
+            "id" = "qLSiV3i1";
+            "file" = "3D Remix.zip";
+            "hash" = "sha512-KGo5RXakMw2+Yjss919RXvEu2xUuqRBpvSQbWZFdWru/T6v+tZ/WAV5efdlVJ3r3TCQOjNzoHRHZi8rCyGzhLg==";
+        };
     in {
         "QvFGdDr8" = _QvFGdDr8;
         "r3N4GyE0" = _r3N4GyE0;
@@ -62,23 +67,25 @@ let
         "qXiCbHPM" = _qXiCbHPM;
         "AdNxEGcO" = _AdNxEGcO;
         "tQJsQ61S" = _tQJsQ61S;
-        "minecraft-1.21.2" = _tQJsQ61S;
-        "minecraft-1.21.3" = _tQJsQ61S;
-        "minecraft-1.21.4" = _tQJsQ61S;
-        "minecraft-1.21.5" = _tQJsQ61S;
-        "minecraft-1.21.6" = _tQJsQ61S;
-        "minecraft-1.21.7" = _tQJsQ61S;
-        "minecraft-1.21.8" = _tQJsQ61S;
-        "minecraft-1.21.9" = _tQJsQ61S;
-        "minecraft-1.21.10" = _tQJsQ61S;
-        "minecraft-1.21.11" = _tQJsQ61S;
-        "minecraft-26.1" = _tQJsQ61S;
-        "minecraft-26.1.1" = _tQJsQ61S;
-        "minecraft-26.1.2" = _tQJsQ61S;
-        "minecraft-26.2" = _tQJsQ61S;
-        "minecraft-1.21" = _tQJsQ61S;
-        "minecraft-1.21.1" = _tQJsQ61S;
-        "minecraft-26.3" = _tQJsQ61S;
+        "qLSiV3i1" = _qLSiV3i1;
+        "minecraft-1.21.2" = _qLSiV3i1;
+        "minecraft-1.21.3" = _qLSiV3i1;
+        "minecraft-1.21.4" = _qLSiV3i1;
+        "minecraft-1.21.5" = _qLSiV3i1;
+        "minecraft-1.21.6" = _qLSiV3i1;
+        "minecraft-1.21.7" = _qLSiV3i1;
+        "minecraft-1.21.8" = _qLSiV3i1;
+        "minecraft-1.21.9" = _qLSiV3i1;
+        "minecraft-1.21.10" = _qLSiV3i1;
+        "minecraft-1.21.11" = _qLSiV3i1;
+        "minecraft-26.1" = _qLSiV3i1;
+        "minecraft-26.1.1" = _qLSiV3i1;
+        "minecraft-26.1.2" = _qLSiV3i1;
+        "minecraft-26.2" = _qLSiV3i1;
+        "minecraft-1.21" = _qLSiV3i1;
+        "minecraft-1.21.1" = _qLSiV3i1;
+        "minecraft-26.3" = _qLSiV3i1;
+        "minecraft-26.4" = _qLSiV3i1;
         "pkg-1.0" = _QvFGdDr8;
         "pkg-1.1" = _r3N4GyE0;
         "pkg-1.2" = _DE3z7Dcw;
@@ -89,7 +96,8 @@ let
         "pkg-1.6" = _qXiCbHPM;
         "pkg-1.6.1" = _AdNxEGcO;
         "pkg-1.6.2" = _tQJsQ61S;
-        "default" = _tQJsQ61S;
+        "pkg-1.6.3" = _qLSiV3i1;
+        "default" = _qLSiV3i1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "3d-remix";

@@ -291,6 +291,16 @@ let
             "file" = "villagesandpillages-neoforge-2.0.0+mc26.3.jar";
             "hash" = "sha512-raa8zo3iSzA9B/8PkT0iSG/F7EdJ7I8N3d7GYISIq/dwTHz4D3vrahhrlis2hDk8wkex28r8Mt9uYzN9Nh+ugg==";
         };
+        _MuwGtAMq = {
+            "id" = "MuwGtAMq";
+            "file" = "villagesandpillages-fabric-2.0.0+mc26.4.jar";
+            "hash" = "sha512-sZIFXVUE3NX7HvZfaJSgCDbn9bfvHIyGSHKhjgd6DXXvdYgRAw90HIirY6o/25Z5caupgjBvH6/YApnTQdg0KA==";
+        };
+        _6WfGP5Lr = {
+            "id" = "6WfGP5Lr";
+            "file" = "villagesandpillages-neoforge-2.0.0+mc26.4.jar";
+            "hash" = "sha512-ko19Qu5hNimwCRrr7vRY9pNc18qGbh3b+aBafTovlHU5RSy5nHxPXkuBI3VHPTIXVkEAn/mfip4H6N8p1ibVRA==";
+        };
     in {
         "rBahb4Fh" = _rBahb4Fh;
         "EbqIYJrD" = _EbqIYJrD;
@@ -350,6 +360,8 @@ let
         "jWoNNbcD" = _jWoNNbcD;
         "cSgCb0gE" = _cSgCb0gE;
         "dxyKh7s9" = _dxyKh7s9;
+        "MuwGtAMq" = _MuwGtAMq;
+        "6WfGP5Lr" = _6WfGP5Lr;
         "fabric-1.19.2" = _uQmvilXx;
         "fabric-1.19.3" = _YF4XotaU;
         "fabric-1.19.4" = _R3lkzyfi;
@@ -373,6 +385,7 @@ let
         "fabric-26.1.1" = _uzPa2xmg;
         "fabric-26.1.2" = _uzPa2xmg;
         "fabric-26.3" = _LqFeDo10;
+        "fabric-26.4" = _MuwGtAMq;
         "quilt-1.19.2" = _uQmvilXx;
         "quilt-1.19.3" = _YF4XotaU;
         "quilt-1.19.4" = _R3lkzyfi;
@@ -396,6 +409,7 @@ let
         "quilt-26.1.1" = _uzPa2xmg;
         "quilt-26.1.2" = _uzPa2xmg;
         "quilt-26.3" = _LqFeDo10;
+        "quilt-26.4" = _MuwGtAMq;
         "forge-1.19.2" = _j8jOyI80;
         "forge-1.19.3" = _7ateNcWj;
         "forge-1.19.4" = _KVuuRAdv;
@@ -424,6 +438,7 @@ let
         "neoforge-26.1.1" = _cSgCb0gE;
         "neoforge-26.1.2" = _cSgCb0gE;
         "neoforge-26.3" = _dxyKh7s9;
+        "neoforge-26.4" = _6WfGP5Lr;
         "pkg-fabric-mc1.19.2-1.0.0" = _rBahb4Fh;
         "pkg-forge-mc1.19.2-1.0.0" = _EbqIYJrD;
         "pkg-forge-mc1.19.3-1.0.0" = _y11dTUNH;
@@ -482,7 +497,9 @@ let
         "pkg-neoforge-2.0.0+mc26.2" = _jWoNNbcD;
         "pkg-neoforge-2.0.0+mc26.1.2" = _cSgCb0gE;
         "pkg-neoforge-2.0.0+mc26.3" = _dxyKh7s9;
-        "default" = _dxyKh7s9;
+        "pkg-fabric-2.0.0+mc26.4" = _MuwGtAMq;
+        "pkg-neoforge-2.0.0+mc26.4" = _6WfGP5Lr;
+        "default" = _6WfGP5Lr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villages-and-pillages";

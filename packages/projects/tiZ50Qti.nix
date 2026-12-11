@@ -161,6 +161,16 @@ let
             "file" = "windowutils-2.0.1+26.3-fabric.jar";
             "hash" = "sha512-kMO3MZWuAhFsWsk3KlvU4Apjlfn6gS11SnD/ox1nbvtprH4UGMAtLnAPbOPZZCIlCLz/R4N8Nn6ngpOz+84Ysw==";
         };
+        _hDr4SEkk = {
+            "id" = "hDr4SEkk";
+            "file" = "windowutils-2.0.1+26.4-neoforge.jar";
+            "hash" = "sha512-qXgp2ViW4phTr7ISesCLruUAiDoNhMHTcIup4LIBW5sBFwJE3MXgv5b5fUUNffGsnUF+Ad8fAiRDEvrzoo2R1w==";
+        };
+        _5bC7VnbN = {
+            "id" = "5bC7VnbN";
+            "file" = "windowutils-2.0.1+26.4-fabric.jar";
+            "hash" = "sha512-tfMNXlOOO6FOVmKgdcvJ6xITcCyMtsQn2qjXVMfV0zx7J7wROkRoPxic/Ctdmy4TlTRkGuOZ682YlGuhUeP/Lw==";
+        };
     in {
         "AFUXoTwa" = _AFUXoTwa;
         "COwvrCrt" = _COwvrCrt;
@@ -194,6 +204,8 @@ let
         "n93HAsrc" = _n93HAsrc;
         "YLjXEKvI" = _YLjXEKvI;
         "T8683w1q" = _T8683w1q;
+        "hDr4SEkk" = _hDr4SEkk;
+        "5bC7VnbN" = _5bC7VnbN;
         "fabric-1.21" = _BZy8fljO;
         "fabric-1.21.1" = _NhKZ86yS;
         "fabric-1.21.2" = _BZy8fljO;
@@ -211,11 +223,13 @@ let
         "fabric-26.1.2" = _q1SzyzFS;
         "fabric-26.2" = _n93HAsrc;
         "fabric-26.3" = _T8683w1q;
+        "fabric-26.4" = _5bC7VnbN;
         "neoforge-26.2" = _5Mxk23y3;
         "neoforge-1.21.1" = _LjfIRvuL;
         "neoforge-1.21.11" = _eL249bJN;
         "neoforge-26.1.2" = _TusCneVv;
         "neoforge-26.3" = _YLjXEKvI;
+        "neoforge-26.4" = _hDr4SEkk;
         "pkg-1.0.0" = _AFUXoTwa;
         "pkg-1.0.1" = _COwvrCrt;
         "pkg-1.0.2" = _2MhzyNy5;
@@ -227,8 +241,8 @@ let
         "pkg-1.4.1" = _zPKV5Gbg;
         "pkg-1.4.2" = _P0q2ZcTA;
         "pkg-2.0.0" = _HxC7pqUF;
-        "pkg-2.0.1" = _T8683w1q;
-        "default" = _T8683w1q;
+        "pkg-2.0.1" = _5bC7VnbN;
+        "default" = _5bC7VnbN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "windowed-fullscreen";

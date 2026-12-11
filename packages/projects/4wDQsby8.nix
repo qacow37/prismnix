@@ -191,6 +191,11 @@ let
             "file" = "provihealth-2.4.3+26.3.jar";
             "hash" = "sha512-SeW6ScCW4u12q50Ivc7OxHb6V+UPZCb9d36mllYTVMU71BB0gDsH0AJhPArJnezMUSZklQIf+rBFq9rj8zmoGQ==";
         };
+        _Vmh3rgBG = {
+            "id" = "Vmh3rgBG";
+            "file" = "provihealth-2.4.3+26.4.jar";
+            "hash" = "sha512-3Uw8RVdKTrpO878NNqjho5LIHR4wLeTl2zB/yRBt+mfLl5VQt3DgQadH4+afUbJgBM6+P1RJt6hvCX5SC3pheQ==";
+        };
     in {
         "CH5GSarl" = _CH5GSarl;
         "GYI84PBn" = _GYI84PBn;
@@ -230,6 +235,7 @@ let
         "zisLDK4z" = _zisLDK4z;
         "qT3YGBCT" = _qT3YGBCT;
         "hcV0RJDI" = _hcV0RJDI;
+        "Vmh3rgBG" = _Vmh3rgBG;
         "fabric-1.20" = _oniBYSAC;
         "fabric-1.20.1" = _oniBYSAC;
         "fabric-1.20.2" = _iGYkAWao;
@@ -257,6 +263,7 @@ let
         "fabric-26.1.2" = _zisLDK4z;
         "fabric-26.2" = _qT3YGBCT;
         "fabric-26.3" = _hcV0RJDI;
+        "fabric-26.4" = _Vmh3rgBG;
         "quilt-1.20" = _oniBYSAC;
         "quilt-1.20.1" = _oniBYSAC;
         "quilt-1.20.2" = _iGYkAWao;
@@ -281,6 +288,7 @@ let
         "quilt-26.1.2" = _zisLDK4z;
         "quilt-26.2" = _qT3YGBCT;
         "quilt-26.3" = _hcV0RJDI;
+        "quilt-26.4" = _Vmh3rgBG;
         "pkg-1.0.0+1.20.1" = _CH5GSarl;
         "pkg-1.0.0+1.20.2" = _GYI84PBn;
         "pkg-1.1.0+1.20.1" = _qPz8e0BZ;
@@ -319,7 +327,8 @@ let
         "pkg-2.4.3+26.1.2" = _zisLDK4z;
         "pkg-2.4.3+26.2" = _qT3YGBCT;
         "pkg-2.4.3+26.3" = _hcV0RJDI;
-        "default" = _hcV0RJDI;
+        "pkg-2.4.3+26.4" = _Vmh3rgBG;
+        "default" = _Vmh3rgBG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "provis-health-bars";

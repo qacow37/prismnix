@@ -46,6 +46,11 @@ let
             "file" = "Fullbright by Finnvian.zip";
             "hash" = "sha512-B+eSQZlTMGUdPX8/Gkv4aA1iaKX7WLvujPYELA5sjlC1CBpGN1DwZfDOPEqvxm/g64G2ta3BSwBVk523HQldCA==";
         };
+        _f9iNLtqu = {
+            "id" = "f9iNLtqu";
+            "file" = "Fullbright by Finnvian.zip";
+            "hash" = "sha512-f0KewKxagDo/6MXAUD7rn8XZpbDX7op/ez76eJsb+V0wBbTI7kJahVxORNX2ICgVA2uWWd3yJzE6fYLzwF5WBw==";
+        };
     in {
         "qn1XJUvc" = _qn1XJUvc;
         "r8EBp2yX" = _r8EBp2yX;
@@ -56,6 +61,7 @@ let
         "BGzyAfF3" = _BGzyAfF3;
         "L0JRi3wL" = _L0JRi3wL;
         "J5rDWeWL" = _J5rDWeWL;
+        "f9iNLtqu" = _f9iNLtqu;
         "minecraft-1.21" = _qn1XJUvc;
         "minecraft-1.21.1" = _qn1XJUvc;
         "minecraft-1.21.2" = _qn1XJUvc;
@@ -130,6 +136,7 @@ let
         "minecraft-26.4-snapshot-6" = _J5rDWeWL;
         "minecraft-26.4-snapshot-7" = _J5rDWeWL;
         "minecraft-26.4-snapshot-8" = _J5rDWeWL;
+        "minecraft-26.4" = _f9iNLtqu;
         "pkg-1.0" = _qn1XJUvc;
         "pkg-1.1" = _r8EBp2yX;
         "pkg-1.2" = _tUb3BAcX;
@@ -139,7 +146,8 @@ let
         "pkg-1.5.1" = _BGzyAfF3;
         "pkg-1.6" = _L0JRi3wL;
         "pkg-1.6.1" = _J5rDWeWL;
-        "default" = _J5rDWeWL;
+        "pkg-1.7" = _f9iNLtqu;
+        "default" = _f9iNLtqu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fullbright-resource-pack";

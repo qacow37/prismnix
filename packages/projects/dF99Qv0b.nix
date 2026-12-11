@@ -36,6 +36,26 @@ let
             "file" = "fsit-4.0.0-alpha.1+mc26.2.jar";
             "hash" = "sha512-BHL0+r+lT6DMluBTOegEsEF4+tq3A61Nx4Ns7qhA5uegmzIC1q5IbPd/jKj5uBCtMkadq3DPycr4e7npBkOEdQ==";
         };
+        _CzCmYemE = {
+            "id" = "CzCmYemE";
+            "file" = "fsit-4.0.0-alpha.2+mc26.3.jar";
+            "hash" = "sha512-ajn1a741Vc66tMdIPE5yCt3ZJVzxyhv+r4TQfVHX/GNzRE3xegGPVviO3pbxecZtNk4E8bPS/Av1OKzsOYrgMA==";
+        };
+        _1vusjckU = {
+            "id" = "1vusjckU";
+            "file" = "fsit-4.0.0-alpha.2+mc26.1.jar";
+            "hash" = "sha512-bnYHpQjfvqIAmMtdfRpZimfA0oDWlB0+iU+yRVnjzgLFWKbRWKAFRm/cSBZsuJuHmo5w08fM4TEQi7E8wPA4Xg==";
+        };
+        _qc9DGG9Z = {
+            "id" = "qc9DGG9Z";
+            "file" = "fsit-4.0.0-alpha.2+mc26.2.jar";
+            "hash" = "sha512-5lgGEr7qV0b558bTiukTI6+D+jAeSlQBacnoffnBw/F1iIfEMew7Waj/QEkoBmt3Ep0X+3MWNLhLyoiqhkCnAA==";
+        };
+        _blip5soG = {
+            "id" = "blip5soG";
+            "file" = "fsit-4.0.0-alpha.2+mc26.4.jar";
+            "hash" = "sha512-QVW4oqoZSdTL8PhFQBBVlFFSW1rD09LoCoKouhgYQz8+KfGHx6droHLQ/JHgg2Jf/sNflW1ok2iM4jJ7ftr5og==";
+        };
     in {
         "8AHmqlpS" = _8AHmqlpS;
         "UkPLpAoE" = _UkPLpAoE;
@@ -44,14 +64,22 @@ let
         "d7VsW8xb" = _d7VsW8xb;
         "PrTshZAh" = _PrTshZAh;
         "bkam8tgo" = _bkam8tgo;
-        "fabric-26.1" = _d7VsW8xb;
+        "CzCmYemE" = _CzCmYemE;
+        "1vusjckU" = _1vusjckU;
+        "qc9DGG9Z" = _qc9DGG9Z;
+        "blip5soG" = _blip5soG;
+        "fabric-26.1" = _1vusjckU;
         "fabric-26.1.1" = _hOmQRbGy;
         "fabric-26.1.2" = _hOmQRbGy;
-        "fabric-26.2" = _bkam8tgo;
-        "fabric-26.3" = _PrTshZAh;
-        "quilt-26.1" = _d7VsW8xb;
-        "quilt-26.3" = _PrTshZAh;
-        "quilt-26.2" = _bkam8tgo;
+        "fabric-26.2" = _qc9DGG9Z;
+        "fabric-26.3" = _CzCmYemE;
+        "fabric-26.4" = _blip5soG;
+        "fabric-26.4.1-rc-1" = _blip5soG;
+        "quilt-26.1" = _1vusjckU;
+        "quilt-26.3" = _CzCmYemE;
+        "quilt-26.2" = _qc9DGG9Z;
+        "quilt-26.4" = _blip5soG;
+        "quilt-26.4.1-rc-1" = _blip5soG;
         "pkg-3.0.0-beta.1+mc26.1" = _8AHmqlpS;
         "pkg-3.0.1-beta.1+mc26.1" = _UkPLpAoE;
         "pkg-3.0.1-beta.2+mc26.2" = _GY1sjesK;
@@ -59,7 +87,11 @@ let
         "pkg-4.0.0-alpha.1+mc26.1" = _d7VsW8xb;
         "pkg-4.0.0-alpha.1+mc26.3" = _PrTshZAh;
         "pkg-4.0.0-alpha.1+mc26.2" = _bkam8tgo;
-        "default" = _bkam8tgo;
+        "pkg-4.0.0-alpha.2+mc26.3" = _CzCmYemE;
+        "pkg-4.0.0-alpha.2+mc26.1" = _1vusjckU;
+        "pkg-4.0.0-alpha.2+mc26.2" = _qc9DGG9Z;
+        "pkg-4.0.0-alpha.2+mc26.4" = _blip5soG;
+        "default" = _blip5soG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fsit-continued";

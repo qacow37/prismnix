@@ -51,6 +51,11 @@ let
             "file" = "Cyan PVP Pack.zip";
             "hash" = "sha512-IEYoyIykziJYTePRspXop3DfimSTe2Hj2iU5bgh/FavQoJ2y55wZrlKyI2bO+VmJxJkA0UIoj6r/BrDNhCpNpg==";
         };
+        _7K4hlwE6 = {
+            "id" = "7K4hlwE6";
+            "file" = "Cyan PVP Pack.zip";
+            "hash" = "sha512-Ps1tgNnzg7iUfWovgUSU87KmILR21HnY49xXXIqM/jPxyaP9VOx3+vaaAJQnDEq7OROmOMaNG+Gnyc6JSVsdOQ==";
+        };
     in {
         "i1mZNC2B" = _i1mZNC2B;
         "OXnV4TsM" = _OXnV4TsM;
@@ -62,18 +67,19 @@ let
         "l8MOwV2N" = _l8MOwV2N;
         "2GFv1xMm" = _2GFv1xMm;
         "I02jXJCw" = _I02jXJCw;
-        "minecraft-1.21" = _I02jXJCw;
-        "minecraft-1.21.1" = _I02jXJCw;
-        "minecraft-1.21.10" = _I02jXJCw;
-        "minecraft-1.21.11" = _I02jXJCw;
-        "minecraft-1.21.2" = _I02jXJCw;
-        "minecraft-1.21.3" = _I02jXJCw;
-        "minecraft-1.21.4" = _I02jXJCw;
-        "minecraft-1.21.5" = _I02jXJCw;
-        "minecraft-1.21.6" = _I02jXJCw;
-        "minecraft-1.21.7" = _I02jXJCw;
-        "minecraft-1.21.8" = _I02jXJCw;
-        "minecraft-1.21.9" = _I02jXJCw;
+        "7K4hlwE6" = _7K4hlwE6;
+        "minecraft-1.21" = _7K4hlwE6;
+        "minecraft-1.21.1" = _7K4hlwE6;
+        "minecraft-1.21.10" = _7K4hlwE6;
+        "minecraft-1.21.11" = _7K4hlwE6;
+        "minecraft-1.21.2" = _7K4hlwE6;
+        "minecraft-1.21.3" = _7K4hlwE6;
+        "minecraft-1.21.4" = _7K4hlwE6;
+        "minecraft-1.21.5" = _7K4hlwE6;
+        "minecraft-1.21.6" = _7K4hlwE6;
+        "minecraft-1.21.7" = _7K4hlwE6;
+        "minecraft-1.21.8" = _7K4hlwE6;
+        "minecraft-1.21.9" = _7K4hlwE6;
         "minecraft-26.1" = _W0cekeQc;
         "minecraft-26.1.1" = _W0cekeQc;
         "minecraft-26.1.2" = _W0cekeQc;
@@ -88,7 +94,8 @@ let
         "pkg-v8-alpha" = _l8MOwV2N;
         "pkg-v9-alpha" = _2GFv1xMm;
         "pkg-v10-alpha" = _I02jXJCw;
-        "default" = _I02jXJCw;
+        "pkg-v10-beta-noweboutline" = _7K4hlwE6;
+        "default" = _7K4hlwE6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cyan-pvp-pack";

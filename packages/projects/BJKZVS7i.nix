@@ -116,6 +116,11 @@ let
             "file" = "!      §5§lLiving Legend Rewamp.zip";
             "hash" = "sha512-NQNaZKhhS5/5flYdI41E7s069oWl1XFFABwuJSrYP6HPZd7enYM+9HNB5ESz6VvS/MM0y38vjRTNiCapxBKyEg==";
         };
+        _f2GMnh0T = {
+            "id" = "f2GMnh0T";
+            "file" = "!      §5§lLiving Legend Rewamp 26.4.zip";
+            "hash" = "sha512-tHSh62QGQblUCjQsLk39c1WBr95eCbRJLQR1T1zR6IDgKQYIYtTBeCbR3420YhwoCT2bjLvHzA4LprDV2cgSWQ==";
+        };
     in {
         "QrqRRji5" = _QrqRRji5;
         "tBV0pAOQ" = _tBV0pAOQ;
@@ -140,6 +145,7 @@ let
         "PYnPEYgx" = _PYnPEYgx;
         "GvizWL1Y" = _GvizWL1Y;
         "6CaziGa4" = _6CaziGa4;
+        "f2GMnh0T" = _f2GMnh0T;
         "minecraft-1.20" = _23vbBfJf;
         "minecraft-1.21.1" = _GvizWL1Y;
         "minecraft-1.21.2" = _GvizWL1Y;
@@ -169,6 +175,7 @@ let
         "minecraft-26.1.2" = _UbY3Rqyu;
         "minecraft-26.2" = _PYnPEYgx;
         "minecraft-26.3" = _6CaziGa4;
+        "minecraft-26.4" = _f2GMnh0T;
         "pkg-v1" = _QrqRRji5;
         "pkg-v2" = _tBV0pAOQ;
         "pkg-v2-1.21.11" = _W82aOmyg;
@@ -192,7 +199,8 @@ let
         "pkg-26.2" = _PYnPEYgx;
         "pkg-1.21-1.21.11" = _GvizWL1Y;
         "pkg-26.3" = _6CaziGa4;
-        "default" = _6CaziGa4;
+        "pkg-26.4" = _f2GMnh0T;
+        "default" = _f2GMnh0T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "living-legend-80krewamped-(by-gamer-tige-)";

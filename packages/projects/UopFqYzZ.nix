@@ -206,6 +206,16 @@ let
             "file" = "HardcoreLite-1.3.0-Forge-mc1.19.2.jar";
             "hash" = "sha512-DI6v5JRe+c9ENCmojF+FEU8cBq5d8gDHUpAJS7igzMtiC7aWAwWt/4dSrKXjG3RxjPKL6Lkn188TMRcyBS6TTQ==";
         };
+        _66ty3kgh = {
+            "id" = "66ty3kgh";
+            "file" = "HardcoreLite-1.3.0-Fabric-mc26.4.jar";
+            "hash" = "sha512-YSSkvVqjD5Lrjtmyzd9SuBgpQHNJOrM9bMh7EramBdHpIbyk9sIj0wUWLhof4C30g6LhcnECENS2yxz8uIceYg==";
+        };
+        _SRGqSvsc = {
+            "id" = "SRGqSvsc";
+            "file" = "HardcoreLite-1.3.0-NeoForge-mc26.4.jar";
+            "hash" = "sha512-NJAIsz8G9ewm+Ru+ODAf2IifOqjYQsOXfJG1T0LSI//+IiqFYvKwtVG5hTtQM5zdBm7CUUxapTEkOqI4z+BsBA==";
+        };
     in {
         "PFFyTfA4" = _PFFyTfA4;
         "7LJBlEjy" = _7LJBlEjy;
@@ -248,6 +258,8 @@ let
         "FBWFwaWi" = _FBWFwaWi;
         "P3X3mX83" = _P3X3mX83;
         "QCqGrCrf" = _QCqGrCrf;
+        "66ty3kgh" = _66ty3kgh;
+        "SRGqSvsc" = _SRGqSvsc;
         "forge-1.20.1" = _KhCCyO9t;
         "forge-1.19.2" = _QCqGrCrf;
         "forge-1.21" = _Cnv6qDns;
@@ -267,6 +279,7 @@ let
         "fabric-26.1.2" = _hWfDpRYZ;
         "fabric-26.2" = _hWfDpRYZ;
         "fabric-26.3" = _hWfDpRYZ;
+        "fabric-26.4" = _66ty3kgh;
         "neoforge-1.21" = _P3X3mX83;
         "neoforge-1.21.1" = _P3X3mX83;
         "neoforge-1.21.6" = _Gkwk7q5o;
@@ -280,6 +293,7 @@ let
         "neoforge-26.1.2" = _a2poUnry;
         "neoforge-26.2" = _a2poUnry;
         "neoforge-26.3" = _a2poUnry;
+        "neoforge-26.4" = _SRGqSvsc;
         "pkg-1.0.0-Forge-mc1.20.1" = _PFFyTfA4;
         "pkg-1.0.0-Forge-mc1.19.2" = _7LJBlEjy;
         "pkg-1.0.0-Fabric-mc1.20.1" = _FGfSjSV6;
@@ -321,7 +335,9 @@ let
         "pkg-1.3.0-Fabric-mc1.21.11" = _FBWFwaWi;
         "pkg-1.3.0-NeoForge-mc1.21" = _P3X3mX83;
         "pkg-1.3.0-Forge-mc1.19.2" = _QCqGrCrf;
-        "default" = _QCqGrCrf;
+        "pkg-1.3.0-Fabric-mc26.4" = _66ty3kgh;
+        "pkg-1.3.0-NeoForge-mc26.4" = _SRGqSvsc;
+        "default" = _SRGqSvsc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hardcore-lite";

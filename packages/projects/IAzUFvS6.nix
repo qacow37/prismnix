@@ -2931,6 +2931,11 @@ let
             "file" = "fwa+26.4-1.3.13.jar";
             "hash" = "sha512-5VOi5z1X98Z1VjJsb6qd5tbNk0AW78+FifWlk0htU2ZB0UdG9zS/K0RXbSwJ9ZJy7g58Y9XfwDkzmNrRPQL2Rg==";
         };
+        _tlrGex4w = {
+            "id" = "tlrGex4w";
+            "file" = "fwa+1.21.1-neoforge-1.3.10-patch.1.jar";
+            "hash" = "sha512-pfekxaW3t+LTsXIQCd7/Y8G0zq+utL7YZdlaAilG3hpyM8Nnm4PBSeF9hVpwIAyvKXZ8oa/jR0gXtILZ1Q4tWA==";
+        };
     in {
         "I1LoBt83" = _I1LoBt83;
         "tSmI3H4o" = _tSmI3H4o;
@@ -3518,6 +3523,7 @@ let
         "duYsEMKS" = _duYsEMKS;
         "QrVplPfL" = _QrVplPfL;
         "vUSrQqAu" = _vUSrQqAu;
+        "tlrGex4w" = _tlrGex4w;
         "fabric-1.21.11" = _QrVplPfL;
         "fabric-1.21.6" = _IpYf4PKT;
         "fabric-1.21.7" = _IpYf4PKT;
@@ -3567,7 +3573,7 @@ let
         "quilt-26.3" = _pix9gypk;
         "quilt-26.4" = _vUSrQqAu;
         "neoforge-1.21.11" = _cVnYCs84;
-        "neoforge-1.21.1" = _hLXAMrG5;
+        "neoforge-1.21.1" = _tlrGex4w;
         "neoforge-1.20.1" = _HaVNFT1P;
         "neoforge-26.1" = _eiNoGcmA;
         "neoforge-26.1.1" = _eiNoGcmA;
@@ -3684,7 +3690,8 @@ let
         "pkg-1.3.11" = _Jj69nWnn;
         "pkg-1.3.12" = _QrVplPfL;
         "pkg-1.3.13" = _vUSrQqAu;
-        "default" = _vUSrQqAu;
+        "pkg-1.3.10-patch.1" = _tlrGex4w;
+        "default" = _tlrGex4w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fwa";

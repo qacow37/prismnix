@@ -61,6 +61,11 @@ let
             "file" = "better-highlighting-0.3.1.jar";
             "hash" = "sha512-5xf9UuzA0HSuX7ttBu/DzS3mPrQY/1WVkp9nWMvnuHnhhf/3wtGJEFxi8izyJDEc5roZoYBQDf2qk8fgP0/uzg==";
         };
+        _WADUF6OP = {
+            "id" = "WADUF6OP";
+            "file" = "better-highlighting-0.3.2.jar";
+            "hash" = "sha512-y/CduhN3DqTQkUCmnoHYauxiONoxPLqiBnXGIg1nmTy9aq0cKFkc7CV2EVub6acaP0gqyshEUGXEtAmgRXjKvQ==";
+        };
     in {
         "MvaOqtpw" = _MvaOqtpw;
         "HVtcEH1Y" = _HVtcEH1Y;
@@ -74,6 +79,7 @@ let
         "b9RmO1gn" = _b9RmO1gn;
         "l7yMJxdQ" = _l7yMJxdQ;
         "VBbA9856" = _VBbA9856;
+        "WADUF6OP" = _WADUF6OP;
         "fabric-1.20.5" = _b9RmO1gn;
         "fabric-1.20.6" = _b9RmO1gn;
         "fabric-1.21" = _b9RmO1gn;
@@ -92,11 +98,12 @@ let
         "fabric-1.21.9" = _b9RmO1gn;
         "fabric-1.21.10" = _b9RmO1gn;
         "fabric-1.21.11" = _b9RmO1gn;
-        "fabric-26.1" = _VBbA9856;
-        "fabric-26.1.1" = _VBbA9856;
-        "fabric-26.1.2" = _VBbA9856;
-        "fabric-26.2" = _VBbA9856;
-        "fabric-26.3" = _VBbA9856;
+        "fabric-26.1" = _WADUF6OP;
+        "fabric-26.1.1" = _WADUF6OP;
+        "fabric-26.1.2" = _WADUF6OP;
+        "fabric-26.2" = _WADUF6OP;
+        "fabric-26.3" = _WADUF6OP;
+        "fabric-26.4" = _WADUF6OP;
         "pkg-1.20.6-0.1.0" = _MvaOqtpw;
         "pkg-1.21-0.1.1" = _HVtcEH1Y;
         "pkg-1.21-0.1.2" = _743NTUEz;
@@ -109,7 +116,8 @@ let
         "pkg-0.2.2" = _b9RmO1gn;
         "pkg-0.3" = _l7yMJxdQ;
         "pkg-0.3.1" = _VBbA9856;
-        "default" = _VBbA9856;
+        "pkg-0.3.2" = _WADUF6OP;
+        "default" = _WADUF6OP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-highlighting";

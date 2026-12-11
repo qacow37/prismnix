@@ -331,6 +331,11 @@ let
             "file" = "LightAura-8.9.9.jar";
             "hash" = "sha512-o1+ghUJSO3x0q+izWrsEe/w/fRaCpgoBt0fFxwbDI+svg2RWFvjtfJ1pt4KV82QpMo1xu9bz7qB3lRubgzF3Hg==";
         };
+        _9ncMAWup = {
+            "id" = "9ncMAWup";
+            "file" = "LightAura-Fabric-9.0.0.jar";
+            "hash" = "sha512-ZSDig7wnhVYe5u8U+1WWa99JLFWGG92IR1hn9Aok0W0ur1ZlJPRs8GcF59r9x3QEIwSWsHP+C5TKod7U1T1WJg==";
+        };
     in {
         "j7DHcoc1" = _j7DHcoc1;
         "Ht5AapNa" = _Ht5AapNa;
@@ -398,6 +403,7 @@ let
         "UbrxrtBg" = _UbrxrtBg;
         "oX74iTG7" = _oX74iTG7;
         "v5iwhGSg" = _v5iwhGSg;
+        "9ncMAWup" = _9ncMAWup;
         "forge-1.20.6" = _V6ByzxEj;
         "forge-1.21" = _4fN6rdI8;
         "forge-1.21.1" = _4fN6rdI8;
@@ -452,6 +458,7 @@ let
         "fabric-26.1.2" = _rEEY8BAa;
         "fabric-26.2" = _DCHCx3PL;
         "fabric-26.3" = _UbrxrtBg;
+        "fabric-26.4" = _9ncMAWup;
         "quilt-1.18.2" = _oSGsBRi6;
         "quilt-1.19.2" = _mew5cOwZ;
         "quilt-1.20.1" = _M8RtEcAn;
@@ -473,6 +480,7 @@ let
         "quilt-26.1.1" = _wFp2Esos;
         "quilt-26.1.2" = _wFp2Esos;
         "quilt-26.3" = _UbrxrtBg;
+        "quilt-26.4" = _9ncMAWup;
         "neoforge-1.21" = _PAfwLSeG;
         "neoforge-1.21.1" = _PAfwLSeG;
         "neoforge-1.21.2" = _PAfwLSeG;
@@ -554,7 +562,8 @@ let
         "pkg-8.9.7" = _UbrxrtBg;
         "pkg-8.9.8" = _oX74iTG7;
         "pkg-8.9.9" = _v5iwhGSg;
-        "default" = _v5iwhGSg;
+        "pkg-9.0.0" = _9ncMAWup;
+        "default" = _9ncMAWup;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lightaura";

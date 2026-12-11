@@ -101,6 +101,11 @@ let
             "file" = "apexintegration-1.21.1+1.2.3-SNAPSHOT.jar";
             "hash" = "sha512-rqqgFRUFenZhwRNXYiIKHpRcGJxJYZv70TJGpiiwf48E7Bfz/NMzMJ1LyhabjW8KrHmTYyNHOuxbEFJLxKwYVw==";
         };
+        _J5i8JROK = {
+            "id" = "J5i8JROK";
+            "file" = "apexintegration-1.21.1+1.2.4-SNAPSHOT.jar";
+            "hash" = "sha512-iK6cUlSPxPE29Z8yU56MJLWVyTEwG9qk+Ep/FYbRLhGYkOUA6CrtKmVGdu4Zyb6/c0GJ3cwPYzG2mc9vbu8vGQ==";
+        };
     in {
         "V2Gzbgc8" = _V2Gzbgc8;
         "G5JVPNvA" = _G5JVPNvA;
@@ -122,7 +127,8 @@ let
         "93MqaCxO" = _93MqaCxO;
         "aMBAKCaG" = _aMBAKCaG;
         "x9l4vQXE" = _x9l4vQXE;
-        "fabric-1.21.1" = _x9l4vQXE;
+        "J5i8JROK" = _J5i8JROK;
+        "fabric-1.21.1" = _J5i8JROK;
         "pkg-1.0.3" = _V2Gzbgc8;
         "pkg-1.0.5" = _G5JVPNvA;
         "pkg-1.0.6" = _h1TvYqhr;
@@ -143,7 +149,8 @@ let
         "pkg-1.2.1" = _93MqaCxO;
         "pkg-1.2.2" = _aMBAKCaG;
         "pkg-1.2.3" = _x9l4vQXE;
-        "default" = _x9l4vQXE;
+        "pkg-1.2.4" = _J5i8JROK;
+        "default" = _J5i8JROK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apex-integration";

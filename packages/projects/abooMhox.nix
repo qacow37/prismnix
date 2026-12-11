@@ -701,6 +701,11 @@ let
             "file" = "treeharvester-26.3.0-11.1.jar";
             "hash" = "sha512-hHMZcJlig1kN63zWQCw0YsYmrLog4+GlyvIy1TP7/0opmVYcWYoAkzZ6eLzVfxKIgjcWWtK9vmE4ryvOS7tkQg==";
         };
+        _aARfqJDj = {
+            "id" = "aARfqJDj";
+            "file" = "treeharvester-26.4.0-11.1.jar";
+            "hash" = "sha512-kvoXsO/uVKT01h4tXOL0f2yMbeOkUY1nFFlnpHaxNc04Vq0KQSBKfoLV57w7OITS5I7MXM7Idm40SNUnoukS9Q==";
+        };
     in {
         "vIwuLwEV" = _vIwuLwEV;
         "jUzin5zH" = _jUzin5zH;
@@ -842,6 +847,7 @@ let
         "JIklejIe" = _JIklejIe;
         "Sl7YKoQA" = _Sl7YKoQA;
         "GCpaubja" = _GCpaubja;
+        "aARfqJDj" = _aARfqJDj;
         "fabric-1.16.5" = _TRYojAfG;
         "fabric-1.18.2" = _d5yDhqXz;
         "fabric-1.19.2" = _4hvlRkFi;
@@ -871,6 +877,7 @@ let
         "fabric-26.1.2" = _Sl7YKoQA;
         "fabric-26.2" = _C1wpBNCm;
         "fabric-26.3" = _GCpaubja;
+        "fabric-26.4" = _aARfqJDj;
         "forge-1.16.5" = _cwRqubKX;
         "forge-1.18.2" = _d5yDhqXz;
         "forge-1.19.2" = _4hvlRkFi;
@@ -898,6 +905,7 @@ let
         "forge-26.1.2" = _Sl7YKoQA;
         "forge-26.2" = _C1wpBNCm;
         "forge-26.3" = _GCpaubja;
+        "forge-26.4" = _aARfqJDj;
         "quilt-1.18.2" = _d5yDhqXz;
         "quilt-1.19.2" = _4hvlRkFi;
         "quilt-1.19.3" = _241rvKhG;
@@ -926,6 +934,7 @@ let
         "quilt-26.1.2" = _Sl7YKoQA;
         "quilt-26.2" = _C1wpBNCm;
         "quilt-26.3" = _GCpaubja;
+        "quilt-26.4" = _aARfqJDj;
         "neoforge-1.20.2" = _esFh0i83;
         "neoforge-1.20.1" = _9bIVdLpp;
         "neoforge-1.20.3" = _LuAPF5Ti;
@@ -949,6 +958,7 @@ let
         "neoforge-26.1.2" = _Sl7YKoQA;
         "neoforge-26.2" = _C1wpBNCm;
         "neoforge-26.3" = _GCpaubja;
+        "neoforge-26.4" = _aARfqJDj;
         "pkg-1.16.5-5.4-fabric" = _vIwuLwEV;
         "pkg-1.18.2-5.4-fabric" = _jUzin5zH;
         "pkg-1.19.2-5.6-fabric" = _FILr85x7;
@@ -1087,7 +1097,8 @@ let
         "pkg-1.21.1-11.1-fabric+forge+neo" = _JIklejIe;
         "pkg-26.1.2-11.1-fabric+forge+neo" = _Sl7YKoQA;
         "pkg-26.3.0-11.1-fabric+forge+neo" = _GCpaubja;
-        "default" = _GCpaubja;
+        "pkg-26.4.0-11.1-fabric+forge+neo" = _aARfqJDj;
+        "default" = _aARfqJDj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tree-harvester";

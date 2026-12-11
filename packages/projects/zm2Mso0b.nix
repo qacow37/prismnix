@@ -81,6 +81,11 @@ let
             "file" = "Shader Panorama of 1.21.11：Mounts of Mayhem.zip";
             "hash" = "sha512-LHYz6tBXtZHXq0iQKZc29fH75oHMp3xLAIKVlNZ0qcR0Kelj0v8O6gHckRqyJla3KB47ncg8gD1eD/CvK8NO0Q==";
         };
+        _JfaUmy9f = {
+            "id" = "JfaUmy9f";
+            "file" = "Shader Panorama of 1.21.11：Mounts of Mayhem.zip";
+            "hash" = "sha512-/B8xPLVKfZJ9127TE3AoBXxtgQXWVvh2CoMAChaLNW+0mW+/MCWASCqFTOQSb7VmOM6n0+ClR2mkI3iuULrNgg==";
+        };
     in {
         "HDcYVrNL" = _HDcYVrNL;
         "FuqlH1PG" = _FuqlH1PG;
@@ -98,6 +103,7 @@ let
         "5ChEJElS" = _5ChEJElS;
         "SZeTPBcb" = _SZeTPBcb;
         "iVdS05BY" = _iVdS05BY;
+        "JfaUmy9f" = _JfaUmy9f;
         "minecraft-1.20" = _HDcYVrNL;
         "minecraft-1.20.1" = _FuqlH1PG;
         "minecraft-1.20.2" = _PjxeMqBo;
@@ -121,6 +127,7 @@ let
         "minecraft-26.1.2" = _5ChEJElS;
         "minecraft-26.2" = _SZeTPBcb;
         "minecraft-26.3" = _iVdS05BY;
+        "minecraft-26.4" = _JfaUmy9f;
         "pkg-1.20" = _HDcYVrNL;
         "pkg-1.20.1" = _FuqlH1PG;
         "pkg-1.20.2-1.20.3" = _PjxeMqBo;
@@ -137,7 +144,8 @@ let
         "pkg-26.1.2" = _5ChEJElS;
         "pkg-26.2" = _SZeTPBcb;
         "pkg-26.3" = _iVdS05BY;
-        "default" = _iVdS05BY;
+        "pkg-26.4" = _JfaUmy9f;
+        "default" = _JfaUmy9f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shader-panorama-of-1.21.11-mounts-of-mayhem";

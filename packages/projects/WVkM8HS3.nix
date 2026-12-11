@@ -131,6 +131,11 @@ let
             "file" = "harmonize-0.6.0.jar";
             "hash" = "sha512-U8ztOz8/cSOB347sbDjmR70iHrI0qoc5X6PNNBck8ZbJfi3nlb4X2IK6xvK6uWNC7d6GzIPHFAykD1w0vZKPWQ==";
         };
+        _QLOVEozU = {
+            "id" = "QLOVEozU";
+            "file" = "harmonize-0.6.0.jar";
+            "hash" = "sha512-MpJASKCXEqFVegsPQmVvfC7T/F80S5VStnI3VoD9GHR/GDGDyJdua+b9N91R4JGZoa1D0Y+zTtyzPSjC4OW+cA==";
+        };
     in {
         "qULjMzTb" = _qULjMzTb;
         "j4A7uUmB" = _j4A7uUmB;
@@ -158,12 +163,14 @@ let
         "XiKnu6n5" = _XiKnu6n5;
         "R4qv1IyY" = _R4qv1IyY;
         "Id56CeZy" = _Id56CeZy;
+        "QLOVEozU" = _QLOVEozU;
         "fabric-1.21.11" = _j6f1Atmo;
         "fabric-26.1" = _XiKnu6n5;
         "fabric-26.1.1" = _XiKnu6n5;
         "fabric-26.1.2" = _XiKnu6n5;
         "fabric-26.2" = _R4qv1IyY;
         "fabric-26.3" = _Id56CeZy;
+        "fabric-26.4" = _QLOVEozU;
         "pkg-0.1" = _qULjMzTb;
         "pkg-0.1.1" = _j4A7uUmB;
         "pkg-0.2" = _xnAgRRD8;
@@ -183,8 +190,8 @@ let
         "pkg-0.4.7" = _Bt49t4kS;
         "pkg-0.5" = _wdUx82Gz;
         "pkg-0.5.1" = _SPJOHEEH;
-        "pkg-0.6.0" = _Id56CeZy;
-        "default" = _Id56CeZy;
+        "pkg-0.6.0" = _QLOVEozU;
+        "default" = _QLOVEozU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "harmonize";

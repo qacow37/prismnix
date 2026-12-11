@@ -331,6 +331,11 @@ let
             "file" = "snowballsfreezemobs-26.1.2-4.1.jar";
             "hash" = "sha512-dvapo7yVyOMxT1HnqiCrxoekCI15PhpSqPO8T+dAdky74HwTlmV95SUN9LgpRVkJ9CQfzQSV2yX75NmpUwwsUQ==";
         };
+        _mof4rxB6 = {
+            "id" = "mof4rxB6";
+            "file" = "snowballsfreezemobs-26.4.0-4.1.jar";
+            "hash" = "sha512-e6BcmLHULeYCTpmtkjA3wG6xK1nV3y9bIRCNTB/LdzOwwBaW/Obc8fkGAAHQKzoXPKCHjD0ZwCsfIZKhpzWNkw==";
+        };
     in {
         "ESd6dhdW" = _ESd6dhdW;
         "HQkhWYvA" = _HQkhWYvA;
@@ -398,6 +403,7 @@ let
         "QaXbIKN2" = _QaXbIKN2;
         "yRlZyA2r" = _yRlZyA2r;
         "v4E1ZbMH" = _v4E1ZbMH;
+        "mof4rxB6" = _mof4rxB6;
         "fabric-1.16.5" = _t6w4pmk6;
         "fabric-1.18.2" = _agphq5Zt;
         "fabric-1.19.2" = _LebEybAw;
@@ -427,6 +433,7 @@ let
         "fabric-26.1.2" = _v4E1ZbMH;
         "fabric-26.2" = _QaXbIKN2;
         "fabric-26.3" = _yRlZyA2r;
+        "fabric-26.4" = _mof4rxB6;
         "forge-1.16.5" = _a6MsmJE8;
         "forge-1.18.2" = _agphq5Zt;
         "forge-1.19.2" = _LebEybAw;
@@ -454,6 +461,7 @@ let
         "forge-26.1.2" = _v4E1ZbMH;
         "forge-26.2" = _QaXbIKN2;
         "forge-26.3" = _yRlZyA2r;
+        "forge-26.4" = _mof4rxB6;
         "quilt-1.18.2" = _agphq5Zt;
         "quilt-1.19.2" = _LebEybAw;
         "quilt-1.19.3" = _wktRaNCE;
@@ -482,6 +490,7 @@ let
         "quilt-26.1.2" = _v4E1ZbMH;
         "quilt-26.2" = _QaXbIKN2;
         "quilt-26.3" = _yRlZyA2r;
+        "quilt-26.4" = _mof4rxB6;
         "neoforge-1.20.2" = _4Crt8H4N;
         "neoforge-1.20.1" = _eSagwzva;
         "neoforge-1.20.3" = _6DasrYEc;
@@ -505,6 +514,7 @@ let
         "neoforge-26.1.2" = _v4E1ZbMH;
         "neoforge-26.2" = _QaXbIKN2;
         "neoforge-26.3" = _yRlZyA2r;
+        "neoforge-26.4" = _mof4rxB6;
         "pkg-1.16.5-1.9-fabric" = _ESd6dhdW;
         "pkg-1.18.2-1.9-fabric" = _HQkhWYvA;
         "pkg-1.19.2-2.1-fabric" = _jzJY0SWC;
@@ -571,7 +581,8 @@ let
         "pkg-26.2.0-4.1-fabric+forge+neo" = _QaXbIKN2;
         "pkg-26.3.0-4.1-fabric+forge+neo" = _yRlZyA2r;
         "pkg-26.1.2-4.1-fabric+forge+neo" = _v4E1ZbMH;
-        "default" = _v4E1ZbMH;
+        "pkg-26.4.0-4.1-fabric+forge+neo" = _mof4rxB6;
+        "default" = _mof4rxB6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snowballs-freeze-mobs";

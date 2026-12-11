@@ -141,6 +141,16 @@ let
             "file" = "villages-revamped-V2.11.jar";
             "hash" = "sha512-C1pzQasdHKw+BerPnj9nJkTxDD6mIgZnHRfzXuhsKSO5oLQlfGbnkooUw8LG1xl91AX1LCzEQcHMgDJaDkr4dg==";
         };
+        _1poeBNKQ = {
+            "id" = "1poeBNKQ";
+            "file" = "Villages Revamped 26.4.zip";
+            "hash" = "sha512-SDD7ZsSKVnVh2DRQFrWY2D8W+0CfpgsHrhNBzmxViXM7cSAAXXfrwFpa821SqK8kyv5H4nxjpMuXKC3jrHPIOg==";
+        };
+        _imdaXte9 = {
+            "id" = "imdaXte9";
+            "file" = "villages-revamped-V2.12.jar";
+            "hash" = "sha512-yivtopMw58SLKN+rvqd2abkFa9QF/LycMK7dyd8GWbht6bZk69Yyo3ZdQxRgROloX0y924Q36XIvj5VgZjNBYg==";
+        };
     in {
         "Fh9wgpuq" = _Fh9wgpuq;
         "45ZCDAcW" = _45ZCDAcW;
@@ -170,6 +180,8 @@ let
         "pI4ixOmZ" = _pI4ixOmZ;
         "kv9GNmG9" = _kv9GNmG9;
         "BK9NOoGO" = _BK9NOoGO;
+        "1poeBNKQ" = _1poeBNKQ;
+        "imdaXte9" = _imdaXte9;
         "datapack-1.21" = _Fh9wgpuq;
         "datapack-1.21.1" = _Fh9wgpuq;
         "datapack-1.21.2" = _45ZCDAcW;
@@ -185,6 +197,7 @@ let
         "datapack-26.1" = _WkT1Lf67;
         "datapack-26.2" = _bEnD3IFL;
         "datapack-26.3" = _kv9GNmG9;
+        "datapack-26.4" = _1poeBNKQ;
         "fabric-1.21.4" = _GWa8pl0X;
         "fabric-1.21.5" = _mpYpsxpe;
         "fabric-1.21.6" = _zJE2QN8x;
@@ -196,6 +209,7 @@ let
         "fabric-26.1" = _yFAPlOtu;
         "fabric-26.2" = _u3gyRGvX;
         "fabric-26.3" = _BK9NOoGO;
+        "fabric-26.4" = _imdaXte9;
         "neoforge-1.21.4" = _GWa8pl0X;
         "neoforge-1.21.5" = _mpYpsxpe;
         "neoforge-1.21.6" = _zJE2QN8x;
@@ -207,6 +221,7 @@ let
         "neoforge-26.1" = _yFAPlOtu;
         "neoforge-26.2" = _u3gyRGvX;
         "neoforge-26.3" = _BK9NOoGO;
+        "neoforge-26.4" = _imdaXte9;
         "forge-1.21.6" = _zJE2QN8x;
         "forge-1.21.7" = _wDDbY1ww;
         "forge-1.21.8" = _wDDbY1ww;
@@ -216,6 +231,7 @@ let
         "forge-26.1" = _yFAPlOtu;
         "forge-26.2" = _u3gyRGvX;
         "forge-26.3" = _BK9NOoGO;
+        "forge-26.4" = _imdaXte9;
         "pkg-v1.0" = _Fh9wgpuq;
         "pkg-v1.1" = _45ZCDAcW;
         "pkg-v1.2" = _36RWNYIi;
@@ -244,7 +260,9 @@ let
         "pkg-26.3+mod" = _pI4ixOmZ;
         "pkg-V2.11" = _kv9GNmG9;
         "pkg-V2.11+mod" = _BK9NOoGO;
-        "default" = _BK9NOoGO;
+        "pkg-V2.12" = _1poeBNKQ;
+        "pkg-V2.12+mod" = _imdaXte9;
+        "default" = _imdaXte9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villages-revamped";

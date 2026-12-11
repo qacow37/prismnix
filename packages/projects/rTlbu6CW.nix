@@ -436,6 +436,11 @@ let
             "file" = "resourcepacksettings-1.2.38+26.3.jar";
             "hash" = "sha512-aR9raqdL2Vwzdjx8xpskXVWsCu7mhuNupIUvaJid8h9fizyS3r6ITKCsOSKEcMvl+ylre3wDMF/wIjDEsTbgKg==";
         };
+        _pKrB7lxR = {
+            "id" = "pKrB7lxR";
+            "file" = "resourcepacksettings-1.2.39+26.4.jar";
+            "hash" = "sha512-GE8cYdtBpm45Cdswqz704yVmiEeGwYuQJyRMcHqUUh97M8cwMY/sl2CGQ/VCzxAcP2UG6jhC4CeQEP1OFX4mWA==";
+        };
     in {
         "sKecd69T" = _sKecd69T;
         "J35ovo8s" = _J35ovo8s;
@@ -524,6 +529,7 @@ let
         "LAl2qjDA" = _LAl2qjDA;
         "6hnNZDYC" = _6hnNZDYC;
         "SgXaJQxa" = _SgXaJQxa;
+        "pKrB7lxR" = _pKrB7lxR;
         "fabric-26.2" = _6hnNZDYC;
         "fabric-26.1.2" = _LAl2qjDA;
         "fabric-26.1.1" = _6wX76HxV;
@@ -553,6 +559,7 @@ let
         "fabric-1.19.2" = _Mtl6VVmq;
         "fabric-1.19.3" = _KpLHB5ok;
         "fabric-1.19.4" = _VCKnk9rN;
+        "fabric-26.4" = _pKrB7lxR;
         "pkg-1.0.3+26.2" = _sKecd69T;
         "pkg-1.0.3+26.1.2" = _J35ovo8s;
         "pkg-1.0.3+26.1.1" = _JXO2F6D1;
@@ -640,7 +647,8 @@ let
         "pkg-1.2.38+26.1.2" = _LAl2qjDA;
         "pkg-1.2.38+26.2" = _6hnNZDYC;
         "pkg-1.2.38+26.3" = _SgXaJQxa;
-        "default" = _SgXaJQxa;
+        "pkg-1.2.39+26.4" = _pKrB7lxR;
+        "default" = _pKrB7lxR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "resourcepacksettings";

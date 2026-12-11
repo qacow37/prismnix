@@ -2656,6 +2656,21 @@ let
             "file" = "foodtxf-26.3-1.8.8-forge.jar";
             "hash" = "sha512-qelcKwzQoghlUypsfEuJicS74Mqre0jNxZAbPsz+HpVZnHG4p9qPLOy/NVPa7O/TCxbAQbYEvm4Onk/ZjKXzFA==";
         };
+        _Qydkmg9N = {
+            "id" = "Qydkmg9N";
+            "file" = "foodtxf-26.4-1.8.8-fabric.jar";
+            "hash" = "sha512-cEpogo6DQAOvW74yoEdk/AkRKHvOPmFMTsadqmv/C8vVAMlD6Y4CjO8Iemy3wIbMdhkoVFmQdiVczSM1op2B3Q==";
+        };
+        _zQkYcB9z = {
+            "id" = "zQkYcB9z";
+            "file" = "foodtxf-26.4-1.8.8-forge.jar";
+            "hash" = "sha512-mlIJBmKPFNJdtLFIQiT+WZ3OgT9utXG4T8eGIYPP8dNm2B4ImYCprWCAwEIOQ+mlTi+drjHPqNDiVlKThWMzDQ==";
+        };
+        _XWfYjFW6 = {
+            "id" = "XWfYjFW6";
+            "file" = "foodtxf-26.4-1.8.8-neoforge.jar";
+            "hash" = "sha512-BMYW0Ln+M3sWMxSABBHzIAQAsx6VXUnZrYM/4Os4Hbz75+hYh+rPtt56HgkGpLVN8WsQVZMASblDzElHEQE8bw==";
+        };
     in {
         "GsDWV8jd" = _GsDWV8jd;
         "ZZ1VycwC" = _ZZ1VycwC;
@@ -3188,6 +3203,9 @@ let
         "40oeZSGm" = _40oeZSGm;
         "TZtIkTPU" = _TZtIkTPU;
         "HAo2QJpJ" = _HAo2QJpJ;
+        "Qydkmg9N" = _Qydkmg9N;
+        "zQkYcB9z" = _zQkYcB9z;
+        "XWfYjFW6" = _XWfYjFW6;
         "forge-1.17.1" = _Un5uijvV;
         "forge-1.16.5" = _ihoQ9gXS;
         "forge-1.18.2" = _wLQWPZ6q;
@@ -3219,6 +3237,7 @@ let
         "forge-1.21.11" = _xCulxiou;
         "forge-26.2" = _X0HRhMze;
         "forge-26.3" = _HAo2QJpJ;
+        "forge-26.4" = _zQkYcB9z;
         "neoforge-1.20" = _wsEa45ds;
         "neoforge-1.20.1" = _wsEa45ds;
         "neoforge-1.20.2" = _WGjShbDs;
@@ -3242,6 +3261,7 @@ let
         "neoforge-1.21.11" = _fmezeYzT;
         "neoforge-26.2" = _uT2qrry7;
         "neoforge-26.3" = _TZtIkTPU;
+        "neoforge-26.4" = _XWfYjFW6;
         "fabric-1.19" = _Tdo9w01U;
         "fabric-1.19.1" = _Tdo9w01U;
         "fabric-1.19.2" = _Tdo9w01U;
@@ -3272,6 +3292,7 @@ let
         "fabric-26.1.2" = _aSnfbwW3;
         "fabric-26.2" = _784t6m85;
         "fabric-26.3" = _40oeZSGm;
+        "fabric-26.4" = _Qydkmg9N;
         "quilt-1.19" = _Tdo9w01U;
         "quilt-1.19.1" = _Tdo9w01U;
         "quilt-1.19.2" = _Tdo9w01U;
@@ -3302,6 +3323,7 @@ let
         "quilt-26.1.2" = _aSnfbwW3;
         "quilt-26.2" = _784t6m85;
         "quilt-26.3" = _40oeZSGm;
+        "quilt-26.4" = _Qydkmg9N;
         "pkg-1.17.1-1.3.6" = _GsDWV8jd;
         "pkg-1.16.5-1.4.2" = _ZZ1VycwC;
         "pkg-1.18.2-1.4.4-forge" = _rLdOKLtd;
@@ -3833,7 +3855,10 @@ let
         "pkg-26.3-1.8.8-fabric" = _40oeZSGm;
         "pkg-26.3-1.8.8-neoforge" = _TZtIkTPU;
         "pkg-26.3-1.8.8-forge" = _HAo2QJpJ;
-        "default" = _HAo2QJpJ;
+        "pkg-26.4-1.8.8-fabric" = _Qydkmg9N;
+        "pkg-26.4-1.8.8-forge" = _zQkYcB9z;
+        "pkg-26.4-1.8.8-neoforge" = _XWfYjFW6;
+        "default" = _XWfYjFW6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "food-txf";

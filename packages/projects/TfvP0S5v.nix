@@ -286,6 +286,16 @@ let
             "file" = "ts_multitools-neoforge-mc26.3-1.3.0.jar";
             "hash" = "sha512-DOjKkDBVSV2zlEnElFK6lFQNOl9lyzLusL0laATejbOR2kMjYaLE8IyMGVDIGw9Yve37uzLHT6cUjYgc2XTUKQ==";
         };
+        _WXfnth5G = {
+            "id" = "WXfnth5G";
+            "file" = "ts_multitools-fabric-mc26.4-1.3.0.jar";
+            "hash" = "sha512-RGMrtZ3bjscp/JuvL903YKgqZawMBVcvio87SgDwGsLhfKhsrlKX1W9yHkltdajLBsuahMrZWwg0ra+J3CTyAg==";
+        };
+        _p6QZpfqR = {
+            "id" = "p6QZpfqR";
+            "file" = "ts_multitools-neoforge-mc26.4-1.3.0.jar";
+            "hash" = "sha512-QsUuYPMTU0b0Z4qhTmmjfNXQeuqtRNzDc6D5BWQUAzqhRkdUPOFui4chorNjJqPIoFs/eJNkyfLkxaNGLtG/FQ==";
+        };
     in {
         "Q7ZCbZOa" = _Q7ZCbZOa;
         "K81cpHdj" = _K81cpHdj;
@@ -344,6 +354,8 @@ let
         "gQYAvI9q" = _gQYAvI9q;
         "NZNf8hJC" = _NZNf8hJC;
         "XEQRO4xg" = _XEQRO4xg;
+        "WXfnth5G" = _WXfnth5G;
+        "p6QZpfqR" = _p6QZpfqR;
         "fabric-1.21.8" = _6yZRAQI5;
         "fabric-1.21.9" = _GL4T8ExD;
         "fabric-1.21.10" = _GL4T8ExD;
@@ -355,12 +367,14 @@ let
         "fabric-1.20.1" = _2RuaSlG8;
         "fabric-1.21.1" = _QMN6axap;
         "fabric-26.3" = _NZNf8hJC;
+        "fabric-26.4" = _WXfnth5G;
         "neoforge-26.1" = _V9zqxZfB;
         "neoforge-26.1.1" = _V9zqxZfB;
         "neoforge-26.1.2" = _V9zqxZfB;
         "neoforge-26.2" = _gQYAvI9q;
         "neoforge-1.21.1" = _rGJtPo7i;
         "neoforge-26.3" = _XEQRO4xg;
+        "neoforge-26.4" = _p6QZpfqR;
         "forge-1.20.1" = _BmvuDrFR;
         "pkg-0.1.0" = _Q7ZCbZOa;
         "pkg-0.2.0" = _K81cpHdj;
@@ -417,7 +431,9 @@ let
         "pkg-1.3.0+26.2-neoforge" = _gQYAvI9q;
         "pkg-1.3.0+26.3-fabric" = _NZNf8hJC;
         "pkg-1.3.0+26.3-neoforge" = _XEQRO4xg;
-        "default" = _XEQRO4xg;
+        "pkg-1.3.0+26.4-fabric" = _WXfnth5G;
+        "pkg-1.3.0+26.4-neoforge" = _p6QZpfqR;
+        "default" = _p6QZpfqR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ts-multitools";

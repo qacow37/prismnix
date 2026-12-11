@@ -1336,6 +1336,11 @@ let
             "file" = "pas-0.10.1-FBR-26.3.jar";
             "hash" = "sha512-8DGLmOIyeCBmwdBJFT/eK9qzIJPCuWJccZ5OPWoA+tTtV/umZAOrO84yRqCJ7nfwSmLJ5Sm+UxjdwxYs21cTug==";
         };
+        _gyWNHwuL = {
+            "id" = "gyWNHwuL";
+            "file" = "PlayerArmorStands-0.10.2-26.4-universal.jar";
+            "hash" = "sha512-QkRU+3pvvuOYFNReMrpfU+s+IJSxyyYZ8JDd+9qi2STi/0goildkLRFJ5RHDy/jfkdevJoO1uU7WsGrbwSpU2A==";
+        };
     in {
         "5Cqvt175" = _5Cqvt175;
         "4FsoDe2H" = _4FsoDe2H;
@@ -1604,6 +1609,7 @@ let
         "KqOvlVs4" = _KqOvlVs4;
         "XImA1ohg" = _XImA1ohg;
         "zRX5Wxpm" = _zRX5Wxpm;
+        "gyWNHwuL" = _gyWNHwuL;
         "fabric-1.21.4" = _UORwN1kh;
         "fabric-1.21" = _Vf3vZnst;
         "fabric-1.21.1" = _Vf3vZnst;
@@ -1636,12 +1642,14 @@ let
         "fabric-26.1.2" = _KqOvlVs4;
         "fabric-26.2" = _XImA1ohg;
         "fabric-26.3" = _zRX5Wxpm;
+        "fabric-26.4" = _gyWNHwuL;
         "neoforge-1.21.4" = _TUSmf70B;
         "neoforge-1.21" = _owePslaK;
         "neoforge-1.21.1" = _owePslaK;
         "neoforge-1.21.8" = _Irm9sRPM;
         "neoforge-1.21.5" = _IbRklU7t;
         "neoforge-1.21.10" = _7uGD4Vud;
+        "neoforge-26.4" = _gyWNHwuL;
         "quilt-1.21.6" = _lFJybCLv;
         "quilt-1.21.7" = _lFJybCLv;
         "quilt-1.21.8" = _lFJybCLv;
@@ -1860,7 +1868,8 @@ let
         "pkg-0.10.1-FBR-26.1" = _KqOvlVs4;
         "pkg-0.10.1-FBR-26.2" = _XImA1ohg;
         "pkg-0.10.1-FBR-26.3" = _zRX5Wxpm;
-        "default" = _zRX5Wxpm;
+        "pkg-0.10.2-26.4" = _gyWNHwuL;
+        "default" = _gyWNHwuL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "player-armor-stands";

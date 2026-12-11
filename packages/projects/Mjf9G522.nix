@@ -141,6 +141,11 @@ let
             "file" = "adventuremodetweaks-26.3.0-2.0.jar";
             "hash" = "sha512-GUsbBGfe6EPJiqLNYnM4L1lM5reDv+BfesEIukAgoxfusK2znXPaxUtPrh69/ZtcrJHwpSsdOVPCGcLuEH2GLg==";
         };
+        _iKEAJqla = {
+            "id" = "iKEAJqla";
+            "file" = "adventuremodetweaks-26.4.0-2.0.jar";
+            "hash" = "sha512-mJyMslk6qgsCWk+nthAkSKwUXG+bcxXFxNEb9tbQRonmQCsH54wzJ8WY+WzLEmdfO9C58OYJ8bsMRITWzaGxbQ==";
+        };
     in {
         "9eIJDrOS" = _9eIJDrOS;
         "tjqi2B6P" = _tjqi2B6P;
@@ -170,6 +175,7 @@ let
         "OfcMRzdp" = _OfcMRzdp;
         "otyPfQKY" = _otyPfQKY;
         "8GLKIhiu" = _8GLKIhiu;
+        "iKEAJqla" = _iKEAJqla;
         "fabric-1.20.1" = _uqAguoPp;
         "fabric-1.21" = _OfcMRzdp;
         "fabric-1.21.1" = _OfcMRzdp;
@@ -186,6 +192,7 @@ let
         "fabric-26.1.2" = _otyPfQKY;
         "fabric-26.2" = _ulGGdZtJ;
         "fabric-26.3" = _8GLKIhiu;
+        "fabric-26.4" = _iKEAJqla;
         "forge-1.20.1" = _uqAguoPp;
         "forge-1.21" = _OfcMRzdp;
         "forge-1.21.1" = _OfcMRzdp;
@@ -202,6 +209,7 @@ let
         "forge-26.1.2" = _otyPfQKY;
         "forge-26.2" = _ulGGdZtJ;
         "forge-26.3" = _8GLKIhiu;
+        "forge-26.4" = _iKEAJqla;
         "neoforge-1.20.1" = _uqAguoPp;
         "neoforge-1.21" = _OfcMRzdp;
         "neoforge-1.21.1" = _OfcMRzdp;
@@ -218,6 +226,7 @@ let
         "neoforge-26.1.2" = _otyPfQKY;
         "neoforge-26.2" = _ulGGdZtJ;
         "neoforge-26.3" = _8GLKIhiu;
+        "neoforge-26.4" = _iKEAJqla;
         "quilt-1.20.1" = _uqAguoPp;
         "quilt-1.21" = _OfcMRzdp;
         "quilt-1.21.1" = _OfcMRzdp;
@@ -234,6 +243,7 @@ let
         "quilt-26.1.2" = _otyPfQKY;
         "quilt-26.2" = _ulGGdZtJ;
         "quilt-26.3" = _8GLKIhiu;
+        "quilt-26.4" = _iKEAJqla;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _9eIJDrOS;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _tjqi2B6P;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _7ym2kqLV;
@@ -262,7 +272,8 @@ let
         "pkg-1.21.1-2.0-fabric+forge+neo" = _OfcMRzdp;
         "pkg-26.1.2-2.0-fabric+forge+neo" = _otyPfQKY;
         "pkg-26.3.0-2.0-fabric+forge+neo" = _8GLKIhiu;
-        "default" = _8GLKIhiu;
+        "pkg-26.4.0-2.0-fabric+forge+neo" = _iKEAJqla;
+        "default" = _iKEAJqla;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adventure-mode-tweaks";

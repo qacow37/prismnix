@@ -1086,6 +1086,46 @@ let
             "file" = "jegn-1.8.4+neoforge26.3.jar";
             "hash" = "sha512-GKhblMVGnH57R/crtk7T2FME0zPQxIpDCT9jA7zkiWeUQiTW2p9ySaOULC3XxV+L7IALypXm+7MAwfU4Ibnafw==";
         };
+        _dvz6gWMM = {
+            "id" = "dvz6gWMM";
+            "file" = "jegn-1.8.5+fabric1.21.1.jar";
+            "hash" = "sha512-hYUn1c+JkPl4WjrQ1SftwMFNfqTn417inlBojv1OoiEW2brDJLDjj1Ucmlix6Gd6+S8nqZAhxse0qoYIvjE1qw==";
+        };
+        _cOn3mClf = {
+            "id" = "cOn3mClf";
+            "file" = "jegn-1.8.5+fabric26.2.jar";
+            "hash" = "sha512-rSxmzgfLGpsSpADbKAAoB4IbcQQ9BoNi8QyskfL0a8Nu+9469sEi9hzGfKwL3oh7eizMuXwQcQYhoqHk2KkkJA==";
+        };
+        _Ndei2V8s = {
+            "id" = "Ndei2V8s";
+            "file" = "jegn-1.8.5+fabric26.3.jar";
+            "hash" = "sha512-rsTaUGaYEFmRXkfvPh8X/Xwus2wS+DXL7Y+7gQFLrlnLDD22F/aw53uPIepGalxyoD7oIlxSHnDRcEFkiy/j9A==";
+        };
+        _NTZg0dGT = {
+            "id" = "NTZg0dGT";
+            "file" = "jegn-1.8.5+fabric26.4.jar";
+            "hash" = "sha512-1VFrXenAtxStc9ef9zGWurAR2HOOlHHWAfLbZfEhreBRhc2Wie4AcAa2M4Ey2CvgrtpRmVtYejAycYWnkouulQ==";
+        };
+        _xJwqmEcl = {
+            "id" = "xJwqmEcl";
+            "file" = "jegn-1.8.5+neoforge26.2.jar";
+            "hash" = "sha512-ByrkuJyIdZK1dBLL7cCA0x3fjfiHf5++/GER8cgYxXgF4QjcWRB/Zlv3dVuJCGvE8tgn+qJ3bBySfA58JzPYGg==";
+        };
+        _Ay25mygV = {
+            "id" = "Ay25mygV";
+            "file" = "jegn-1.8.5+neoforge26.3.jar";
+            "hash" = "sha512-0iv0IpzjA+x+LSZBUsEft1xz4KVenVIzeWPc4eF5bY1kC68KvlYemAvJYNYO3X0hdQ2FepZ29HcBPFFkzVxoeg==";
+        };
+        _3lJObmJ2 = {
+            "id" = "3lJObmJ2";
+            "file" = "jegn-1.8.5+neoforge26.4.jar";
+            "hash" = "sha512-wWhiwrOpkrWdyDkFZ9GG1zeQJjU0byJwnmnGUNv00zEIAZYn+j+L+3mGhUZoKxx1O9w+USGzVFkCaV6F/mb9Fw==";
+        };
+        _l3xdSjQl = {
+            "id" = "l3xdSjQl";
+            "file" = "jegn-1.8.5+neoforge1.21.1.jar";
+            "hash" = "sha512-YTXW9O6GLJrbLKTcYuGRayxOdQZZ60oXe5wNS3kweD7bvtXqNBEGEA/RNREMhyT2nmpgAtyyKprSPAR2UJ3wdg==";
+        };
     in {
         "ebBmJJJw" = _ebBmJJJw;
         "jQ2w7Bsn" = _jQ2w7Bsn;
@@ -1304,28 +1344,38 @@ let
         "CM6CpRtD" = _CM6CpRtD;
         "aDfHbF6v" = _aDfHbF6v;
         "AfcXenHL" = _AfcXenHL;
+        "dvz6gWMM" = _dvz6gWMM;
+        "cOn3mClf" = _cOn3mClf;
+        "Ndei2V8s" = _Ndei2V8s;
+        "NTZg0dGT" = _NTZg0dGT;
+        "xJwqmEcl" = _xJwqmEcl;
+        "Ay25mygV" = _Ay25mygV;
+        "3lJObmJ2" = _3lJObmJ2;
+        "l3xdSjQl" = _l3xdSjQl;
         "neoforge-1.21.8" = _aFuPLZzi;
         "neoforge-1.21.9" = _ERMFQHji;
         "neoforge-1.21.10" = _NB5s9DEQ;
         "neoforge-1.21.6" = _9CMFdmGi;
         "neoforge-1.21.7" = _9CMFdmGi;
-        "neoforge-1.21.1" = _G8UvBLSZ;
-        "neoforge-1.21.2" = _G8UvBLSZ;
-        "neoforge-1.21.3" = _G8UvBLSZ;
-        "neoforge-1.21.4" = _G8UvBLSZ;
+        "neoforge-1.21.1" = _l3xdSjQl;
+        "neoforge-1.21.2" = _l3xdSjQl;
+        "neoforge-1.21.3" = _l3xdSjQl;
+        "neoforge-1.21.4" = _l3xdSjQl;
         "neoforge-1.21.11" = _7spAa2DE;
         "neoforge-26.1" = _XNTrMHVZ;
         "neoforge-26.1.1" = _XNTrMHVZ;
         "neoforge-26.1.2" = _XNTrMHVZ;
-        "neoforge-26.2" = _CM6CpRtD;
-        "neoforge-26.3" = _AfcXenHL;
-        "fabric-1.21.1" = _sN4a3fYx;
+        "neoforge-26.2" = _xJwqmEcl;
+        "neoforge-26.3" = _Ay25mygV;
+        "neoforge-26.4" = _3lJObmJ2;
+        "fabric-1.21.1" = _dvz6gWMM;
         "fabric-1.21.11" = _ZJRWsUUM;
         "fabric-26.1" = _n07lXoBe;
         "fabric-26.1.1" = _n07lXoBe;
         "fabric-26.1.2" = _n07lXoBe;
-        "fabric-26.2" = _97oQUZiT;
-        "fabric-26.3" = _aDfHbF6v;
+        "fabric-26.2" = _cOn3mClf;
+        "fabric-26.3" = _Ndei2V8s;
+        "fabric-26.4" = _NTZg0dGT;
         "pkg-0.14.0-1.21.8" = _ebBmJJJw;
         "pkg-1.0" = _oyamExuP;
         "pkg-1.1" = _jMDvOGX8;
@@ -1385,7 +1435,8 @@ let
         "pkg-1.8.2-hotfix1020" = _OiV988q6;
         "pkg-1.8.3" = _gwxy5pFc;
         "pkg-1.8.4" = _AfcXenHL;
-        "default" = _AfcXenHL;
+        "pkg-1.8.5" = _l3xdSjQl;
+        "default" = _l3xdSjQl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-enough-guns-neoforge";

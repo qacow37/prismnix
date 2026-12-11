@@ -706,6 +706,26 @@ let
             "file" = "questlog-neoforge-1.21.1-3.5.5.jar";
             "hash" = "sha512-HBcQ/imb9nJ/i3JWehoIBENYQAlPjfbeCm22lu/TFs7tj2r1KHcEZ/azFHlpt9bL7u09GFvNgN0bcM2/keEKjQ==";
         };
+        _vM4AVqmP = {
+            "id" = "vM4AVqmP";
+            "file" = "questlog-fabric-1.20.1-3.6.0.jar";
+            "hash" = "sha512-hTCG3quhJj9VTds+DcGkvhLloR0c7wktA7q+Piq0wrwS/pVBFxQSmhtdD5n9eq3o8h6Kw26mfeDJTZ+wm4/iQA==";
+        };
+        _QSgPxElU = {
+            "id" = "QSgPxElU";
+            "file" = "questlog-forge-1.20.1-3.6.0.jar";
+            "hash" = "sha512-4DWiHqkCQarwrApFnMaeiOSJgFRX2a5z+Bgt7+gjbREqbYTcc7Fsd8fRVUNqjFmRfe1VlT3a1Qndbbc5jsq26g==";
+        };
+        _jRyjqSdN = {
+            "id" = "jRyjqSdN";
+            "file" = "questlog-fabric-1.21.1-3.6.0.jar";
+            "hash" = "sha512-qyso7HycMv73JXDt6DOkey9FIeU53UVk9xg8EL+McAsCkFaftE8RAluEcQUnvCzPJ85oE9P91PV+642hOUy5Iw==";
+        };
+        _hL0zIzdh = {
+            "id" = "hL0zIzdh";
+            "file" = "questlog-neoforge-1.21.1-3.6.0.jar";
+            "hash" = "sha512-nCGJ+osxKJxQKnzm2+kNHoq4ebUc15ANts8Ui5/8tK1o2og67rovk2Yafwh/Tcm8KHCbl1Kbr2c07z0/Lt4g+Q==";
+        };
     in {
         "2Im2K2rd" = _2Im2K2rd;
         "1gmhyNrP" = _1gmhyNrP;
@@ -848,20 +868,24 @@ let
         "773W2HSL" = _773W2HSL;
         "PWeCN93G" = _PWeCN93G;
         "HvbaPAjq" = _HvbaPAjq;
+        "vM4AVqmP" = _vM4AVqmP;
+        "QSgPxElU" = _QSgPxElU;
+        "jRyjqSdN" = _jRyjqSdN;
+        "hL0zIzdh" = _hL0zIzdh;
         "forge-1.19" = _2Im2K2rd;
         "forge-1.19.1" = _2Im2K2rd;
         "forge-1.19.2" = _2Im2K2rd;
         "forge-1.19.3" = _2Im2K2rd;
         "forge-1.19.4" = _2Im2K2rd;
-        "forge-1.20.1" = _773W2HSL;
+        "forge-1.20.1" = _QSgPxElU;
         "forge-1.20.2" = _1gmhyNrP;
         "forge-1.20.3" = _1gmhyNrP;
         "forge-1.20.4" = _1gmhyNrP;
         "forge-1.20.5" = _1gmhyNrP;
         "forge-1.20.6" = _1gmhyNrP;
-        "fabric-1.20.1" = _A1OTURxG;
-        "fabric-1.21.1" = _PWeCN93G;
-        "neoforge-1.21.1" = _HvbaPAjq;
+        "fabric-1.20.1" = _vM4AVqmP;
+        "fabric-1.21.1" = _jRyjqSdN;
+        "neoforge-1.21.1" = _hL0zIzdh;
         "pkg-1.0.0" = _VYP4ieqX;
         "pkg-1.0.2" = _wJcuggC0;
         "pkg-1.0.4" = _Bi7JCoY1;
@@ -970,7 +994,11 @@ let
         "pkg-3.5.5-1.20.1-forge" = _773W2HSL;
         "pkg-3.5.5-1.21.1-fabric" = _PWeCN93G;
         "pkg-3.5.5-1.21.1-neoforge" = _HvbaPAjq;
-        "default" = _HvbaPAjq;
+        "pkg-3.6.0-1.20.1-fabric" = _vM4AVqmP;
+        "pkg-3.6.0-1.20.1-forge" = _QSgPxElU;
+        "pkg-3.6.0-1.21.1-fabric" = _jRyjqSdN;
+        "pkg-3.6.0-1.21.1-neoforge" = _hL0zIzdh;
+        "default" = _hL0zIzdh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "questlog";

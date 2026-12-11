@@ -521,6 +521,76 @@ let
             "file" = "crafter-presets-4.6.0+1.21.4.jar";
             "hash" = "sha512-24XnaDxV+LSwe5zuh5tLJRB/oiLol76vsEC1/03KTkinQdfb3tjxRp7Zl+PBI1bsouUKt+WCG8gaVJK7xASRTA==";
         };
+        _pJTYdOjo = {
+            "id" = "pJTYdOjo";
+            "file" = "crafter-presets-4.7.0+26.4.jar";
+            "hash" = "sha512-TXP5ApdFvsDseAe2PBh+uXcR82hyDeqjldO8CVjI95hFyH6ZH2Fyu4dJd+ISOqfdrpH5ra/V9PXnDSEddz5Dcg==";
+        };
+        _YZiU0Riv = {
+            "id" = "YZiU0Riv";
+            "file" = "crafter-presets-4.7.0+26.3.jar";
+            "hash" = "sha512-U4CsSDTOmEkj7+oagkDBbBOw90fGCaLihWDCiMg1f15pMHid8XnIfuqvNcKVCm58hqLzLaOugv3Mszp8Wg4OSg==";
+        };
+        _Pq1yIefO = {
+            "id" = "Pq1yIefO";
+            "file" = "crafter-presets-4.7.0+26.2.jar";
+            "hash" = "sha512-VTuZ7i4qvXhqWwcxMzv9iN7kGiOGRWT3Y43fgc4ovWJ/cU/4cweboH6klErYLJYYXOMc4zCXGQCWWEOsY/tZ4Q==";
+        };
+        _xWZxMRVO = {
+            "id" = "xWZxMRVO";
+            "file" = "crafter-presets-4.7.0+26.1.2.jar";
+            "hash" = "sha512-jpKU0w8vNm7nkIGEjqlRVMECZHEoU/FWqpiVbvHsoPlDfg033muk/xxpzcpmHdwV//2OvncW6Oce2h6gNigRVg==";
+        };
+        _xLajgrD5 = {
+            "id" = "xLajgrD5";
+            "file" = "crafter-presets-4.7.0+26.1.1.jar";
+            "hash" = "sha512-tyFsvLdpj5ptqtATSExYq4YDh5KuTEreA1s6qrb9JCFOIuAtVWzQJv9PAbPICxoe4KYmnLsyc6JFM/C3kJFFVA==";
+        };
+        _bknSf7ff = {
+            "id" = "bknSf7ff";
+            "file" = "crafter-presets-4.7.0+26.1.jar";
+            "hash" = "sha512-gFOSM4eGQfO6WGIvVLTJ4S7HvtM8KVTfJTxoyhGArEAF/8GQNp2+TPzRDgkWs1ekh2sclTn2GlVgWFlTwaModQ==";
+        };
+        _1HjmoPgI = {
+            "id" = "1HjmoPgI";
+            "file" = "crafter-presets-4.7.0+1.21.11.jar";
+            "hash" = "sha512-EVAcReuVfMjHHpfryOLA/V+NP1dWfuHRBPvcrTMRpKQBf1wVUIo0x3xSvjQLkYQz5h8vzZXdap41RerE6R07dg==";
+        };
+        _pdqspF6h = {
+            "id" = "pdqspF6h";
+            "file" = "crafter-presets-4.7.0+1.21.10.jar";
+            "hash" = "sha512-nCLVJTUOrP4jyoLAjtSlhOMY45LXu3kJmIK8ca/4y5xI3COCKZVcG90rl/oP+RKwWX38v8FvAFx4fhFNzqRCFA==";
+        };
+        _84heGtyV = {
+            "id" = "84heGtyV";
+            "file" = "crafter-presets-4.7.0+1.21.9.jar";
+            "hash" = "sha512-EW1Eb6gJUx16MA+vOUipivy9TY8xSBQBpKlqwi/xLLMUOhcnoHpubQ0B0jjbBGQooborLTvZmwVq2Ac4vnlbdQ==";
+        };
+        _cZkusTFM = {
+            "id" = "cZkusTFM";
+            "file" = "crafter-presets-4.7.0+1.21.8.jar";
+            "hash" = "sha512-vc9MG5aZbOSaFHWj7vM4dg4NKFNPtwZg36bESDeCMjNlVZujUv7/W8Rv6KPqgeMflgyL9GMD8CH5pAeypBUgzw==";
+        };
+        _d8ZWAWdz = {
+            "id" = "d8ZWAWdz";
+            "file" = "crafter-presets-4.7.0+1.21.7.jar";
+            "hash" = "sha512-8fL3AtgtkjPNFTtLyKQsFLsWY8pULco0NavjmkPd42YhjNylW89LScRboH3NL/BAY6HtgcOqWl9hKoHujl54HA==";
+        };
+        _78fGOOIq = {
+            "id" = "78fGOOIq";
+            "file" = "crafter-presets-4.7.0+1.21.6.jar";
+            "hash" = "sha512-+Na2yyibzzKyKaMdeS0nCXr+eRwcR6aN4X1I90Osj8R+I3zsRg7H8XZLSber4XFu2UwqGedBDPP7QxIjSPWy+w==";
+        };
+        _MAvLdpwt = {
+            "id" = "MAvLdpwt";
+            "file" = "crafter-presets-4.7.0+1.21.5.jar";
+            "hash" = "sha512-v8ikQd1m2kQ5174lHNcyzb8CxAKZWkjvrtJtYEqpzq7yRIyRa4UXA4AuvfkNjphwWWBmTM5IEjsusPkKTxVwjg==";
+        };
+        _o3aoiktl = {
+            "id" = "o3aoiktl";
+            "file" = "crafter-presets-4.7.0+1.21.4.jar";
+            "hash" = "sha512-eU04s43UELGibwWJM3C70BroSijc+H/apVEVTTcComHTFxV/5Ze4BA7hl4gYnLh/UE9mdfFgKVA/jDESrPKStg==";
+        };
     in {
         "D2zark5x" = _D2zark5x;
         "DcEHpZLB" = _DcEHpZLB;
@@ -626,19 +696,34 @@ let
         "9t3Ba5qK" = _9t3Ba5qK;
         "SKCd05EQ" = _SKCd05EQ;
         "eO5BqCZL" = _eO5BqCZL;
-        "fabric-1.21.11" = _xjp3pTf4;
-        "fabric-1.21.10" = _UjPpXIif;
-        "fabric-1.21.9" = _a0labh2F;
-        "fabric-1.21.8" = _w768UmNp;
-        "fabric-1.21.7" = _pY3N4gsn;
-        "fabric-1.21.6" = _9t3Ba5qK;
-        "fabric-1.21.5" = _SKCd05EQ;
-        "fabric-1.21.4" = _eO5BqCZL;
-        "fabric-26.1" = _jneRbvfM;
-        "fabric-26.1.1" = _FjbXPjpK;
-        "fabric-26.1.2" = _9BGzgqTk;
-        "fabric-26.2" = _t47nKYZ4;
-        "fabric-26.3" = _VHYYyaLZ;
+        "pJTYdOjo" = _pJTYdOjo;
+        "YZiU0Riv" = _YZiU0Riv;
+        "Pq1yIefO" = _Pq1yIefO;
+        "xWZxMRVO" = _xWZxMRVO;
+        "xLajgrD5" = _xLajgrD5;
+        "bknSf7ff" = _bknSf7ff;
+        "1HjmoPgI" = _1HjmoPgI;
+        "pdqspF6h" = _pdqspF6h;
+        "84heGtyV" = _84heGtyV;
+        "cZkusTFM" = _cZkusTFM;
+        "d8ZWAWdz" = _d8ZWAWdz;
+        "78fGOOIq" = _78fGOOIq;
+        "MAvLdpwt" = _MAvLdpwt;
+        "o3aoiktl" = _o3aoiktl;
+        "fabric-1.21.11" = _1HjmoPgI;
+        "fabric-1.21.10" = _pdqspF6h;
+        "fabric-1.21.9" = _84heGtyV;
+        "fabric-1.21.8" = _cZkusTFM;
+        "fabric-1.21.7" = _d8ZWAWdz;
+        "fabric-1.21.6" = _78fGOOIq;
+        "fabric-1.21.5" = _MAvLdpwt;
+        "fabric-1.21.4" = _o3aoiktl;
+        "fabric-26.1" = _bknSf7ff;
+        "fabric-26.1.1" = _xLajgrD5;
+        "fabric-26.1.2" = _xWZxMRVO;
+        "fabric-26.2" = _Pq1yIefO;
+        "fabric-26.3" = _YZiU0Riv;
+        "fabric-26.4" = _pJTYdOjo;
         "pkg-4.0.0+1.21.11" = _D2zark5x;
         "pkg-4.0.0+1.21.10" = _DcEHpZLB;
         "pkg-4.0.0+1.21.9" = _S1so1vbS;
@@ -743,7 +828,21 @@ let
         "pkg-4.6.0+1.21.6" = _9t3Ba5qK;
         "pkg-4.6.0+1.21.5" = _SKCd05EQ;
         "pkg-4.6.0+1.21.4" = _eO5BqCZL;
-        "default" = _eO5BqCZL;
+        "pkg-4.7.0+26.4" = _pJTYdOjo;
+        "pkg-4.7.0+26.3" = _YZiU0Riv;
+        "pkg-4.7.0+26.2" = _Pq1yIefO;
+        "pkg-4.7.0+26.1.2" = _xWZxMRVO;
+        "pkg-4.7.0+26.1.1" = _xLajgrD5;
+        "pkg-4.7.0+26.1" = _bknSf7ff;
+        "pkg-4.7.0+1.21.11" = _1HjmoPgI;
+        "pkg-4.7.0+1.21.10" = _pdqspF6h;
+        "pkg-4.7.0+1.21.9" = _84heGtyV;
+        "pkg-4.7.0+1.21.8" = _cZkusTFM;
+        "pkg-4.7.0+1.21.7" = _d8ZWAWdz;
+        "pkg-4.7.0+1.21.6" = _78fGOOIq;
+        "pkg-4.7.0+1.21.5" = _MAvLdpwt;
+        "pkg-4.7.0+1.21.4" = _o3aoiktl;
+        "default" = _o3aoiktl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crafter-presets";

@@ -241,6 +241,36 @@ let
             "file" = "Midnight-Assist-1.4.0-mc-26.4-Fabric-Quilt.jar";
             "hash" = "sha512-TlH7YAu7hq44KIxEcBOhxNDS9VTeAGqSsS5r0noN6Iu7qaeGOU65ecppHPlAzhkF/1xywRNAqmXn/1rAr4J8ig==";
         };
+        _C1QzBqZ2 = {
+            "id" = "C1QzBqZ2";
+            "file" = "Midnight-Assist-1.4.0-mc-1.20.2-NeoForge.jar";
+            "hash" = "sha512-qzxGV1s8h/5YMWtHheAzPd6XRRHNIsXV8Av9lWkEM+hXV6NwHOjElYe4ccTuX4cnmdqVp/LNnVGd8Sv5GtMaWA==";
+        };
+        _nOZGca16 = {
+            "id" = "nOZGca16";
+            "file" = "Midnight-Assist-1.4.0-mc-1.20.3-NeoForge.jar";
+            "hash" = "sha512-CotrxIz1XGCyLBeqwyfwVXTmvGp1i5tecM12ln2pGirQ+xU3zX8jD+Drm51Qikk+9yjWuiHGLHUhK+bacRhXVQ==";
+        };
+        _yR2md8zr = {
+            "id" = "yR2md8zr";
+            "file" = "Midnight-Assist-1.4.0-mc-1.20.4-NeoForge.jar";
+            "hash" = "sha512-DCa9kVNS5kgiUHDfMA5DtWgFwC8lLs6ZWWVfaXhKTmTOvuMQYD6fSZUNEbV9r8Km1UYoGpQ18cSZ0y1zwVXh0g==";
+        };
+        _uFCqieQb = {
+            "id" = "uFCqieQb";
+            "file" = "Midnight-Assist-1.4.0-mc-1.20.5-NeoForge.jar";
+            "hash" = "sha512-mxNzAfVClQ96yjNIX6vLFWg5ZytKS4/IjzaxtaUVsaSbz2juW3+bCvhlC6ErZSqR57FlR+GJAv5bAOBaacyUtg==";
+        };
+        _wGBY2mlC = {
+            "id" = "wGBY2mlC";
+            "file" = "Midnight-Assist-1.4.0-mc-1.20.6-NeoForge.jar";
+            "hash" = "sha512-mALwHZrpp5qzQ2t7gX1VlCEspY6FNw5LTfO6h3/74WWby9nukyu9JW4h5qul1a9mXT/Ch3fIduEnlJB2Zgf+9g==";
+        };
+        _o8Bgx9cl = {
+            "id" = "o8Bgx9cl";
+            "file" = "Midnight-Assist-1.4.0-mc-1.21.1-NeoForge.jar";
+            "hash" = "sha512-t9BtOwV6BQc8lug5iNcEfyMz/AtwmSOpEOfhqU4S1oG943eXKesryVPwnMsxUKFjFJ9c+CbDq6YPx0SC3MCKsw==";
+        };
     in {
         "vXTy9rXW" = _vXTy9rXW;
         "q6yuMelE" = _q6yuMelE;
@@ -290,6 +320,12 @@ let
         "uXyAo3Mq" = _uXyAo3Mq;
         "OYYbLKz8" = _OYYbLKz8;
         "HmKruO0W" = _HmKruO0W;
+        "C1QzBqZ2" = _C1QzBqZ2;
+        "nOZGca16" = _nOZGca16;
+        "yR2md8zr" = _yR2md8zr;
+        "uFCqieQb" = _uFCqieQb;
+        "wGBY2mlC" = _wGBY2mlC;
+        "o8Bgx9cl" = _o8Bgx9cl;
         "fabric-1.21" = _qCanlLGI;
         "fabric-1.21.1" = _qCanlLGI;
         "fabric-1.21.2" = _cDes8DFW;
@@ -372,14 +408,20 @@ let
         "quilt-1.18.1" = _bn8iEU19;
         "quilt-1.18" = _bn8iEU19;
         "quilt-26.4" = _HmKruO0W;
+        "neoforge-1.20.2" = _C1QzBqZ2;
+        "neoforge-1.20.3" = _nOZGca16;
+        "neoforge-1.20.4" = _yR2md8zr;
+        "neoforge-1.20.5" = _uFCqieQb;
+        "neoforge-1.20.6" = _wGBY2mlC;
+        "neoforge-1.21.1" = _o8Bgx9cl;
         "pkg-1.0.0" = _q6yuMelE;
         "pkg-1.1.0" = _F6i0xV1W;
         "pkg-1.2.0" = _P51VD0xs;
         "pkg-1.3.0" = _lo4GRpXa;
         "pkg-1.3.1" = _SIUozWLq;
         "pkg-1.3.2" = _zCplBgzc;
-        "pkg-1.4.0" = _HmKruO0W;
-        "default" = _HmKruO0W;
+        "pkg-1.4.0" = _o8Bgx9cl;
+        "default" = _o8Bgx9cl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "midnight-assist";

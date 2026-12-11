@@ -726,6 +726,16 @@ let
             "file" = "nemos-woodcutter-NeoForge-26.3-1.15.3.jar";
             "hash" = "sha512-7QMlxLEeLxuH1sKln2dmCwu0C0b738l5YhPQUSZI0DUg7VCg4Zycl7zSNYNFwNpYb1aKDwKLgggI+Ok/qWlQvw==";
         };
+        _os2UeVD1 = {
+            "id" = "os2UeVD1";
+            "file" = "nemos-woodcutter-Fabric-26.4-1.15.3.jar";
+            "hash" = "sha512-/fT0KU+v2JCxdI6kKx+LoTB7t4/0MoWLFW/8f8853/4m7rP2HA7OEnqXJ7JPoNg9PfMC2ZF8JxzM1cTdn5pngQ==";
+        };
+        _up2rOoJd = {
+            "id" = "up2rOoJd";
+            "file" = "nemos-woodcutter-NeoForge-26.4-1.15.3.jar";
+            "hash" = "sha512-lZaOflXVmRa1beXe8j3vhcxSGaIRi5bEqruX+6J3IZBnGEnMQ+ZNN1FsC/dUJLw4rdKpvrZURgB9DQ9fTRzTbw==";
+        };
     in {
         "EZtx2LkY" = _EZtx2LkY;
         "JjpCSHgT" = _JjpCSHgT;
@@ -872,6 +882,8 @@ let
         "soE9XeO5" = _soE9XeO5;
         "RZRNsf2J" = _RZRNsf2J;
         "qWTwP514" = _qWTwP514;
+        "os2UeVD1" = _os2UeVD1;
+        "up2rOoJd" = _up2rOoJd;
         "fabric-1.20.1" = _blsVX40z;
         "fabric-1.20.2" = _BhoXzV3s;
         "fabric-1.20" = _RVsdsvtX;
@@ -895,6 +907,7 @@ let
         "fabric-26.1.2" = _LDuJoufW;
         "fabric-26.2" = _tMkoXyHV;
         "fabric-26.3" = _RZRNsf2J;
+        "fabric-26.4" = _os2UeVD1;
         "neoforge-1.21.2" = _Tb2bRSbo;
         "neoforge-1.21.3" = _Tb2bRSbo;
         "neoforge-1.21.4" = _jgpL2CCy;
@@ -907,6 +920,7 @@ let
         "neoforge-26.1.2" = _tlIZ6NYD;
         "neoforge-26.2" = _MufQ25Uq;
         "neoforge-26.3" = _qWTwP514;
+        "neoforge-26.4" = _up2rOoJd;
         "forge-1.21.2" = _vNWEs0bc;
         "forge-1.21.3" = _vNWEs0bc;
         "forge-1.21.4" = _aefYbN7Z;
@@ -1002,7 +1016,8 @@ let
         "pkg-26.3-1.15.1" = _MjwIQjsJ;
         "pkg-26.3-1.15.2" = _soE9XeO5;
         "pkg-26.3-1.15.3" = _qWTwP514;
-        "default" = _qWTwP514;
+        "pkg-26.4-1.15.3" = _up2rOoJd;
+        "default" = _up2rOoJd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nemos-woodcutter";

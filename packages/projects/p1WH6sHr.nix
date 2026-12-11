@@ -301,6 +301,16 @@ let
             "file" = "From-The-Fog-Forge-Fabric-26.3-v1.11.4.jar";
             "hash" = "sha512-hD8++UuDi9RlCGS3hTrtAywvucLfKIzEkJAnD3or4eKz/Ct1QIxnbXazU7HW+sySG/kXIW/3BXgKMJc5rabB3w==";
         };
+        _cYef6IaH = {
+            "id" = "cYef6IaH";
+            "file" = "From-The-Fog-Data-Resource-Pack-26.4-v1.11.4.zip";
+            "hash" = "sha512-6nxtLncMd5gh/N0RblTj12YhCIQt9eEpNN0Wt6dSXuimmmac0i9+DMi9ZGa3n2qZRvrzSScHMpZRv1BzjuLaNQ==";
+        };
+        _3Jfy2XrH = {
+            "id" = "3Jfy2XrH";
+            "file" = "From-The-Fog-Forge-Fabric-26.4-v1.11.4.jar";
+            "hash" = "sha512-nXRAgzaX62qebibRWgfIvt+Kx/IoEGwmyrTzJdqjMY2A1+Av6uKPsie1bfIM1tfCQGJUonVL++HfvOnmaNUVqw==";
+        };
     in {
         "KN15Ek8s" = _KN15Ek8s;
         "LEC3FE42" = _LEC3FE42;
@@ -362,6 +372,8 @@ let
         "BqldNVyW" = _BqldNVyW;
         "a59WNB17" = _a59WNB17;
         "gDKI1sC1" = _gDKI1sC1;
+        "cYef6IaH" = _cYef6IaH;
+        "3Jfy2XrH" = _3Jfy2XrH;
         "fabric-1.19" = _TZ33FEFm;
         "fabric-1.19.1" = _TZ33FEFm;
         "fabric-1.19.2" = _TZ33FEFm;
@@ -390,6 +402,7 @@ let
         "fabric-26.1.2" = _2Wwms46I;
         "fabric-26.2" = _wdgA7oeY;
         "fabric-26.3" = _gDKI1sC1;
+        "fabric-26.4" = _3Jfy2XrH;
         "forge-1.19" = _TZ33FEFm;
         "forge-1.19.1" = _TZ33FEFm;
         "forge-1.19.2" = _TZ33FEFm;
@@ -418,6 +431,7 @@ let
         "forge-26.1.2" = _2Wwms46I;
         "forge-26.2" = _wdgA7oeY;
         "forge-26.3" = _gDKI1sC1;
+        "forge-26.4" = _3Jfy2XrH;
         "datapack-1.19" = _IZsdUq56;
         "datapack-1.19.1" = _IZsdUq56;
         "datapack-1.19.2" = _IZsdUq56;
@@ -446,6 +460,7 @@ let
         "datapack-26.1.2" = _lYg60Whj;
         "datapack-26.2" = _Djn9UjwY;
         "datapack-26.3" = _a59WNB17;
+        "datapack-26.4" = _cYef6IaH;
         "neoforge-1.21.2" = _S5xVW2k5;
         "neoforge-1.21.3" = _S5xVW2k5;
         "neoforge-1.21.4" = _DYI3bznj;
@@ -461,6 +476,7 @@ let
         "neoforge-26.1.2" = _2Wwms46I;
         "neoforge-26.2" = _wdgA7oeY;
         "neoforge-26.3" = _gDKI1sC1;
+        "neoforge-26.4" = _3Jfy2XrH;
         "pkg-1.5.2" = _LEC3FE42;
         "pkg-1.6" = _OC7zynR7;
         "pkg-1.6.1" = _7fpwT4bC;
@@ -481,8 +497,8 @@ let
         "pkg-1.11.1" = _6fKvOIh6;
         "pkg-1.11.2" = _raM41BXK;
         "pkg-1.11.3" = _BqldNVyW;
-        "pkg-1.11.4" = _gDKI1sC1;
-        "default" = _gDKI1sC1;
+        "pkg-1.11.4" = _3Jfy2XrH;
+        "default" = _3Jfy2XrH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "from-the-fog";

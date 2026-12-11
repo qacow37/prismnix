@@ -211,6 +211,11 @@ let
             "file" = "whatdurability-26.1.2-2.1.jar";
             "hash" = "sha512-R46ZB9f6kuF+lECndfFRPLbXt8v8DvSRTvSP0Exyes0oFudHjcPLc839NZLOzO1CZCHIw7qOTkz7ZpGPPGf/wA==";
         };
+        _VUzab7HA = {
+            "id" = "VUzab7HA";
+            "file" = "whatdurability-26.4.0-2.1.jar";
+            "hash" = "sha512-GhOnpam0cJjqPUKfMHnBsbOE1+hWWMTOHFEMt8V8q50wwyrCfaOmoQsXJns3LsW03mwjNh13U32DgpaxnRfBuQ==";
+        };
     in {
         "rPhIIWli" = _rPhIIWli;
         "OW3q40FT" = _OW3q40FT;
@@ -254,6 +259,7 @@ let
         "gEiFmW0K" = _gEiFmW0K;
         "7vAlsC93" = _7vAlsC93;
         "5BEGSjLd" = _5BEGSjLd;
+        "VUzab7HA" = _VUzab7HA;
         "fabric-1.19.2" = _rPhIIWli;
         "fabric-1.20.1" = _rlFrcVpn;
         "fabric-1.20.4" = _8ywyzztC;
@@ -276,6 +282,7 @@ let
         "fabric-26.1.2" = _5BEGSjLd;
         "fabric-26.2" = _gEiFmW0K;
         "fabric-26.3" = _7vAlsC93;
+        "fabric-26.4" = _VUzab7HA;
         "forge-1.19.2" = _rPhIIWli;
         "forge-1.20.1" = _rlFrcVpn;
         "forge-1.20.4" = _8ywyzztC;
@@ -296,6 +303,7 @@ let
         "forge-26.1.2" = _5BEGSjLd;
         "forge-26.2" = _gEiFmW0K;
         "forge-26.3" = _7vAlsC93;
+        "forge-26.4" = _VUzab7HA;
         "quilt-1.19.2" = _rPhIIWli;
         "quilt-1.20.1" = _rlFrcVpn;
         "quilt-1.20.4" = _8ywyzztC;
@@ -318,6 +326,7 @@ let
         "quilt-26.1.2" = _5BEGSjLd;
         "quilt-26.2" = _gEiFmW0K;
         "quilt-26.3" = _7vAlsC93;
+        "quilt-26.4" = _VUzab7HA;
         "neoforge-1.20.1" = _rlFrcVpn;
         "neoforge-1.20.4" = _8ywyzztC;
         "neoforge-1.20.5" = _FiDazWzu;
@@ -339,6 +348,7 @@ let
         "neoforge-26.1.2" = _5BEGSjLd;
         "neoforge-26.2" = _gEiFmW0K;
         "neoforge-26.3" = _7vAlsC93;
+        "neoforge-26.4" = _VUzab7HA;
         "pkg-1.19.2-1.0-fabric+forge" = _rPhIIWli;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _OW3q40FT;
         "pkg-1.20.4-1.0-fabric+forge+neo" = _8ywyzztC;
@@ -381,7 +391,8 @@ let
         "pkg-26.2.0-2.1-fabric+forge+neo" = _gEiFmW0K;
         "pkg-26.3.0-2.1-fabric+forge+neo" = _7vAlsC93;
         "pkg-26.1.2-2.1-fabric+forge+neo" = _5BEGSjLd;
-        "default" = _5BEGSjLd;
+        "pkg-26.4.0-2.1-fabric+forge+neo" = _VUzab7HA;
+        "default" = _VUzab7HA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "what-durability";

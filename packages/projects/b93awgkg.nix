@@ -236,6 +236,16 @@ let
             "file" = "status-fabric-1.1.0+26.4.jar";
             "hash" = "sha512-KtcRWIJ1ACX3oqaulTUMHiVhKGkHNh3O1XKMzG4yOmalPRgmBVk5q9oBBnikIfmj/L+fHzfuym3FFtkrTkQ86g==";
         };
+        _VQPBzSXH = {
+            "id" = "VQPBzSXH";
+            "file" = "status-fabric-1.2.0+26.3.jar";
+            "hash" = "sha512-Jrjuyx1DL9RKw8s5Bl34maazhpmnaiDDAlhkeI45iXlkbB6gI+BliMkTQjisg4469vPTNzOPDvYoflbGYmKB+Q==";
+        };
+        _QiZha8Iv = {
+            "id" = "QiZha8Iv";
+            "file" = "status-fabric-1.2.0+26.4.jar";
+            "hash" = "sha512-DVlpj1slHCggJ2kkbreZcF09oIWm0YneY2kDetexQRBOhJr677FqmatJ7yHU4c0jBLvf+OnH+z88ybzqTKATXw==";
+        };
     in {
         "PlroDSu5" = _PlroDSu5;
         "KFyaZuSw" = _KFyaZuSw;
@@ -284,6 +294,8 @@ let
         "gs7pv4kf" = _gs7pv4kf;
         "WL6fnRhA" = _WL6fnRhA;
         "KmAXUA1T" = _KmAXUA1T;
+        "VQPBzSXH" = _VQPBzSXH;
+        "QiZha8Iv" = _QiZha8Iv;
         "fabric-1.19.2" = _wM1MRHfK;
         "fabric-1.19.3" = _KFyaZuSw;
         "fabric-1.19.4" = _FgQ8VhtZ;
@@ -310,8 +322,8 @@ let
         "fabric-26.1.1" = _TSYQAWsV;
         "fabric-26.1.2" = _TSYQAWsV;
         "fabric-26.2" = _gs7pv4kf;
-        "fabric-26.3" = _WL6fnRhA;
-        "fabric-26.4" = _KmAXUA1T;
+        "fabric-26.3" = _VQPBzSXH;
+        "fabric-26.4" = _QiZha8Iv;
         "quilt-1.19.2" = _wM1MRHfK;
         "quilt-1.20.1" = _GUpw0Opx;
         "quilt-1.20.2" = _y5Iutvln;
@@ -334,8 +346,8 @@ let
         "quilt-26.1.1" = _TSYQAWsV;
         "quilt-26.1.2" = _TSYQAWsV;
         "quilt-26.2" = _gs7pv4kf;
-        "quilt-26.3" = _WL6fnRhA;
-        "quilt-26.4" = _KmAXUA1T;
+        "quilt-26.3" = _VQPBzSXH;
+        "quilt-26.4" = _QiZha8Iv;
         "pkg-fabric-1.19.2-1.0.0" = _PlroDSu5;
         "pkg-fabric-1.19.3-1.0.0" = _KFyaZuSw;
         "pkg-fabric-1.19.4-1.0.0" = _FgQ8VhtZ;
@@ -383,7 +395,9 @@ let
         "pkg-fabric-1.1.0+26.2" = _gs7pv4kf;
         "pkg-fabric-1.1.0+26.3" = _WL6fnRhA;
         "pkg-fabric-1.1.0+26.4" = _KmAXUA1T;
-        "default" = _KmAXUA1T;
+        "pkg-fabric-1.2.0+26.3" = _VQPBzSXH;
+        "pkg-fabric-1.2.0+26.4" = _QiZha8Iv;
+        "default" = _QiZha8Iv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "status";

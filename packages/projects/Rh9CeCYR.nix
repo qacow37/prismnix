@@ -81,6 +81,11 @@ let
             "file" = "Simple Structures Mushroom Fields 26.3.jar";
             "hash" = "sha512-1snx7P0C77TifeYMlVnkdmXncuiKftIkDghi+G7zfIL1QpvQzbEm64LP3YR1h2lUzSJZLd7nZbMZVwBqQquALg==";
         };
+        _pexFocu8 = {
+            "id" = "pexFocu8";
+            "file" = "Simple Structures Mushroom Fields 26.4.jar";
+            "hash" = "sha512-35rdUDDVLl41w+i6/jF37TunWUJRYj73oY/CeTwbf8nNkU+Mn8F65pYO1roe/eQVAZIZQI/cQuoB4rXraszdJw==";
+        };
     in {
         "NENqg11C" = _NENqg11C;
         "SUt3eMQf" = _SUt3eMQf;
@@ -98,6 +103,7 @@ let
         "CfD95rD5" = _CfD95rD5;
         "4mO7CAOP" = _4mO7CAOP;
         "u3pwUuWG" = _u3pwUuWG;
+        "pexFocu8" = _pexFocu8;
         "datapack-1.20" = _NENqg11C;
         "datapack-1.20.1" = _NENqg11C;
         "datapack-26.1-pre-2" = _tgoVhysv;
@@ -120,6 +126,7 @@ let
         "fabric-26.2-snapshot-6" = _AU2A6HMK;
         "fabric-26.2" = _4mO7CAOP;
         "fabric-26.3" = _u3pwUuWG;
+        "fabric-26.4" = _pexFocu8;
         "forge-1.21" = _RpRIB98z;
         "forge-1.21.1" = _RpRIB98z;
         "forge-1.21.10" = _hBKiaAN2;
@@ -135,6 +142,7 @@ let
         "forge-26.2-snapshot-6" = _AU2A6HMK;
         "forge-26.2" = _4mO7CAOP;
         "forge-26.3" = _u3pwUuWG;
+        "forge-26.4" = _pexFocu8;
         "neoforge-1.21.10" = _hBKiaAN2;
         "neoforge-1.21.11" = _hBKiaAN2;
         "neoforge-1.20.1" = _KcV996da;
@@ -148,11 +156,12 @@ let
         "neoforge-26.2-snapshot-6" = _AU2A6HMK;
         "neoforge-26.2" = _4mO7CAOP;
         "neoforge-26.3" = _u3pwUuWG;
+        "neoforge-26.4" = _pexFocu8;
         "quilt-1.20.1" = _KcV996da;
         "pkg-1.0" = _J2f3LFXR;
         "pkg-1.1" = _4mO7CAOP;
-        "pkg-1.1.1" = _u3pwUuWG;
-        "default" = _u3pwUuWG;
+        "pkg-1.1.1" = _pexFocu8;
+        "default" = _pexFocu8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplestructure-mushroom-fields";

@@ -2286,6 +2286,21 @@ let
             "file" = "compost-neoforge-26.3-3.0.3.jar";
             "hash" = "sha512-QFipZQIZAZihijn2p3MQFkzhARbS5WrCuBzPErbTcX2tfumP2ggPmL492/8Yq+WCIwa23HuRQQNnJGwWJmb/wQ==";
         };
+        _3xEyj9Gl = {
+            "id" = "3xEyj9Gl";
+            "file" = "compost-forge-26.4-3.0.3.jar";
+            "hash" = "sha512-Y/Ejk6vOg94O0KDqd9xWEfJkJSYPGK6JJA4DzmiXumwySeo3oKylLGU785xpaE/CQBySW/D+Wiayj1tpJFkJUg==";
+        };
+        _nb4XpKym = {
+            "id" = "nb4XpKym";
+            "file" = "compost-neoforge-26.4-3.0.3.jar";
+            "hash" = "sha512-1WBfoEHMjTrhbg2mX4pa4XB3BuluaFADnj1JNImd+a8JhReWVcoDZRz9aaS76RFet2/eAknSqM93zXY0OnnDeA==";
+        };
+        _L4JntSY2 = {
+            "id" = "L4JntSY2";
+            "file" = "compost-fabric-26.4-3.0.3.jar";
+            "hash" = "sha512-dkNcwrsMH8XwWFmI8MnI/K+dBsSSfkQs1+pUo3RnB3MgowEgrGsX63OKUFUBgUDHor0qV420+z87+wEInZglyg==";
+        };
     in {
         "8j44VFK7" = _8j44VFK7;
         "qiQ4ZfVQ" = _qiQ4ZfVQ;
@@ -2744,6 +2759,9 @@ let
         "G8F726aw" = _G8F726aw;
         "Dcuw7Udf" = _Dcuw7Udf;
         "SBzQgcYN" = _SBzQgcYN;
+        "3xEyj9Gl" = _3xEyj9Gl;
+        "nb4XpKym" = _nb4XpKym;
+        "L4JntSY2" = _L4JntSY2;
         "fabric-21w37a" = _3EZlq30B;
         "fabric-21w38a" = _3EZlq30B;
         "fabric-21w39a" = _3EZlq30B;
@@ -3092,6 +3110,7 @@ let
         "fabric-26.1.2" = _SyKw2JgE;
         "fabric-26.2" = _Ijz89wJj;
         "fabric-26.3" = _Dcuw7Udf;
+        "fabric-26.4" = _L4JntSY2;
         "forge-1.18.2" = _ytxokUtW;
         "forge-1.18" = _ytxokUtW;
         "forge-1.18.1" = _ytxokUtW;
@@ -3144,6 +3163,7 @@ let
         "forge-26.1.2" = _bhn4g74f;
         "forge-26.2" = _mhImCnme;
         "forge-26.3" = _G8F726aw;
+        "forge-26.4" = _3xEyj9Gl;
         "neoforge-1.20.2" = _5WZDoEoM;
         "neoforge-1.20.3" = _Jzkw9V8z;
         "neoforge-1.20.4" = _tLhicAhr;
@@ -3166,6 +3186,7 @@ let
         "neoforge-26.1.2" = _WM1jqaBA;
         "neoforge-26.2" = _gjdx6cG9;
         "neoforge-26.3" = _SBzQgcYN;
+        "neoforge-26.4" = _nb4XpKym;
         "pkg-Fabric-1.18.1-1.0.0" = _8j44VFK7;
         "pkg-Fabric-1.18.1-1.0.1" = _qiQ4ZfVQ;
         "pkg-Fabric-1.18.2-1.0.2" = _8kMtmBnI;
@@ -3622,7 +3643,10 @@ let
         "pkg-Forge-26.3-3.0.3" = _G8F726aw;
         "pkg-Fabric-26.3-3.0.3" = _Dcuw7Udf;
         "pkg-NeoForge-26.3-3.0.3" = _SBzQgcYN;
-        "default" = _SBzQgcYN;
+        "pkg-Forge-26.4-3.0.3" = _3xEyj9Gl;
+        "pkg-NeoForge-26.4-3.0.3" = _nb4XpKym;
+        "pkg-Fabric-26.4-3.0.3" = _L4JntSY2;
+        "default" = _L4JntSY2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "compost";

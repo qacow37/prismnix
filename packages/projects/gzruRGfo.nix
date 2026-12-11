@@ -801,6 +801,21 @@ let
             "file" = "deepresonance-fabric-26.3-9.0.1-fabric.jar";
             "hash" = "sha512-zMd1JqESyzyvBnU+jX9p9YABOXnqmYV9/xhgWmbwTjgdeBrEhOdQ9XD1fmfZClPWNeblba/dGnrH/NMj0kwoyA==";
         };
+        _4UGjqOiA = {
+            "id" = "4UGjqOiA";
+            "file" = "deepresonance-fabric-26.1.2-7.0.2-fabric.jar";
+            "hash" = "sha512-VAbL//t+k8kcWWCpHHIsdbX5/cOo7EHWaLYfSroRN1FAbpbD/Gcog9xmUWekVDMJL7BiWtH3GqnJeFKq4LEaIQ==";
+        };
+        _T9bI6rrT = {
+            "id" = "T9bI6rrT";
+            "file" = "deepresonance-fabric-26.2-8.0.2-fabric.jar";
+            "hash" = "sha512-//Ilic1Yew70sLUYU4cIirLGJbNtd4hjhGYqLxdAxhEOo+IVd+ghICa9qEBrjJOE6YKMw130kQlx6HXm+GO3OA==";
+        };
+        _T5qDsWaB = {
+            "id" = "T5qDsWaB";
+            "file" = "deepresonance-fabric-26.3-9.0.2-fabric.jar";
+            "hash" = "sha512-tnYHPTlAyHc1VFNJnsdvdkOeaSo/a1bZN3qFXOuVWQUn741VmeWZqwxCJufRl4IgIqFX63/dm5knTBHBPWsOxw==";
+        };
     in {
         "RZw1RzRl" = _RZw1RzRl;
         "eHjTeTET" = _eHjTeTET;
@@ -962,6 +977,9 @@ let
         "onM6czup" = _onM6czup;
         "5iqTXqdZ" = _5iqTXqdZ;
         "FJw8R6K2" = _FJw8R6K2;
+        "4UGjqOiA" = _4UGjqOiA;
+        "T9bI6rrT" = _T9bI6rrT;
+        "T5qDsWaB" = _T5qDsWaB;
         "forge-1.7.10" = _x31GwgEa;
         "forge-1.8.9" = _O3nIbH9C;
         "forge-1.9" = _2e61taEM;
@@ -986,9 +1004,9 @@ let
         "neoforge-26.1.2" = _jvs8F4cW;
         "neoforge-26.2" = _qzmxJpaw;
         "neoforge-26.3" = _5iqTXqdZ;
-        "fabric-26.1.2" = _3Gojimzf;
-        "fabric-26.2" = _onM6czup;
-        "fabric-26.3" = _FJw8R6K2;
+        "fabric-26.1.2" = _4UGjqOiA;
+        "fabric-26.2" = _T9bI6rrT;
+        "fabric-26.3" = _T5qDsWaB;
         "pkg-0.1.0" = _RZw1RzRl;
         "pkg-0.1.1" = _eHjTeTET;
         "pkg-0.2.0" = _z4SE7cb7;
@@ -1149,7 +1167,10 @@ let
         "pkg-26.2-8.0.1-fabric" = _onM6czup;
         "pkg-26.3-9.0.1" = _5iqTXqdZ;
         "pkg-26.3-9.0.1-fabric" = _FJw8R6K2;
-        "default" = _FJw8R6K2;
+        "pkg-26.1.2-7.0.2-fabric" = _4UGjqOiA;
+        "pkg-26.2-8.0.2-fabric" = _T9bI6rrT;
+        "pkg-26.3-9.0.2-fabric" = _T5qDsWaB;
+        "default" = _T5qDsWaB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deep-resonance";

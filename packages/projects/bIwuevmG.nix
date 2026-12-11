@@ -66,6 +66,11 @@ let
             "file" = "safecrystal-1.1.0+mc26.2.jar";
             "hash" = "sha512-LY35ympSi/OVlLIGIkBHOjs4HGP0QISIBk557DUTe/f3uGArFJGG12bx53kNYwbXJOb0EOv7zjD+tYJytXZg/w==";
         };
+        _7Kv0QFFy = {
+            "id" = "7Kv0QFFy";
+            "file" = "safecrystal-1.1.0+mc26.4.jar";
+            "hash" = "sha512-Gtj9ukpszv42L43C/7k4Jen4+gtKhD/8XY6sOGdGZrMQE3cXY1YoN06u1bEbR4YiDjMGfMQuWZoB4xrQ51D+OA==";
+        };
     in {
         "scDEyzU8" = _scDEyzU8;
         "PavuRLBU" = _PavuRLBU;
@@ -80,6 +85,7 @@ let
         "ZvAiSR9G" = _ZvAiSR9G;
         "cnfaOv9t" = _cnfaOv9t;
         "9yvZn85l" = _9yvZn85l;
+        "7Kv0QFFy" = _7Kv0QFFy;
         "fabric-1.21" = _6qOc56aQ;
         "fabric-1.21.1" = _6qOc56aQ;
         "fabric-1.21.2" = _EJrqEkll;
@@ -97,9 +103,10 @@ let
         "fabric-26.1.1" = _cnfaOv9t;
         "fabric-26.1.2" = _cnfaOv9t;
         "fabric-26.2" = _9yvZn85l;
+        "fabric-26.4" = _7Kv0QFFy;
         "pkg-1.0" = _Ia7ks2F5;
-        "pkg-1.1.0" = _9yvZn85l;
-        "default" = _9yvZn85l;
+        "pkg-1.1.0" = _7Kv0QFFy;
+        "default" = _7Kv0QFFy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "safecrystals";

@@ -31,6 +31,11 @@ let
             "file" = "cera-1.1.2.jar";
             "hash" = "sha512-n5GB5OLV82ady7Cw4ErH297+hAPP53WWJBtUkI3FBv0wx18ddZgde8tJF4JkVmoDJ5qYz/Q/EY5Ksm1m2wHbtg==";
         };
+        _rxbChkF8 = {
+            "id" = "rxbChkF8";
+            "file" = "cera-1.2.0.jar";
+            "hash" = "sha512-1iwhMeCMJtNaQXb034i4KCmhlEUhZqR4AkMi5jLKnRFbyLZsWDO7etgmn1p9dPoeR1qeSJQKg5TfyTSlvR7FCw==";
+        };
     in {
         "CIU0Y1Xy" = _CIU0Y1Xy;
         "yAj5VKe1" = _yAj5VKe1;
@@ -38,14 +43,16 @@ let
         "lrgHqAdX" = _lrgHqAdX;
         "p94WvXQP" = _p94WvXQP;
         "TQFMDjSH" = _TQFMDjSH;
-        "ornithe-1.8.9" = _TQFMDjSH;
+        "rxbChkF8" = _rxbChkF8;
+        "ornithe-1.8.9" = _rxbChkF8;
         "pkg-1.0.0" = _CIU0Y1Xy;
         "pkg-1.0.1" = _yAj5VKe1;
         "pkg-1.0.2" = _aqSuvjyl;
         "pkg-1.1.0" = _lrgHqAdX;
         "pkg-1.1.1" = _p94WvXQP;
         "pkg-1.1.2" = _TQFMDjSH;
-        "default" = _TQFMDjSH;
+        "pkg-1.2.0" = _rxbChkF8;
+        "default" = _rxbChkF8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cera";

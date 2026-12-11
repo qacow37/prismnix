@@ -316,6 +316,11 @@ let
             "file" = "cozytips-fabric-26.3-1.4.0.jar";
             "hash" = "sha512-jFvdlHYUjSGtu4F0bsB0bMCLpCjSjs+D2helHgJ3d5BXiOcr+aBGgi981gME0AE95hsynMysbEASFPtJeqtxWg==";
         };
+        _eKnxDiBJ = {
+            "id" = "eKnxDiBJ";
+            "file" = "cozytips-fabric-26.4-1.4.0.jar";
+            "hash" = "sha512-Hf+fXu9PUs1lEU6JRWv0dUAM3lsEqtwgOzo9eD+1M1UFlXuihxq2XiB0BaasW2vfZFQPDM+aGcix+OivEOTUVw==";
+        };
     in {
         "j277UUR0" = _j277UUR0;
         "6xVPIV5R" = _6xVPIV5R;
@@ -380,6 +385,7 @@ let
         "MIqruJgr" = _MIqruJgr;
         "oV5Te9wx" = _oV5Te9wx;
         "wjtXRtWp" = _wjtXRtWp;
+        "eKnxDiBJ" = _eKnxDiBJ;
         "fabric-1.20" = _rgbhvHzO;
         "fabric-1.20.1" = _ceEsBf4N;
         "fabric-1.20.2" = _HQJty5J2;
@@ -404,12 +410,13 @@ let
         "fabric-26.1.2" = _MIqruJgr;
         "fabric-26.2" = _oV5Te9wx;
         "fabric-26.3" = _wjtXRtWp;
+        "fabric-26.4" = _eKnxDiBJ;
         "pkg-v1.0.0" = _26BDDGC8;
         "pkg-v1.1.0" = _dlKAfUqN;
         "pkg-v1.2.0" = _SQcvK4CW;
         "pkg-v1.3.0" = _XvneFSxe;
-        "pkg-v1.4.0" = _wjtXRtWp;
-        "default" = _wjtXRtWp;
+        "pkg-v1.4.0" = _eKnxDiBJ;
+        "default" = _eKnxDiBJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cozytips";

@@ -241,6 +241,16 @@ let
             "file" = "banner-flags-3.2.jar";
             "hash" = "sha512-qmgnKaWgVTT6DWKDQ0Wswv6LOTby3aO3TPz20xW6f1vL2lYKI3dFLbIYhTWBQnY+LtjeklmUtzzNAHwPMJvBWg==";
         };
+        _DU7gi5V5 = {
+            "id" = "DU7gi5V5";
+            "file" = "banner-flags-v3.3-26.3-26.4.zip";
+            "hash" = "sha512-r8eWrQt8Jic0zEQfnTnOiVuhAnXWwcNMXH3F37HO5qpgela5JPJLNUwRinYJHET0/3LRUBjqmTyC0HFW7A8yZA==";
+        };
+        _gmBXkQbz = {
+            "id" = "gmBXkQbz";
+            "file" = "banner-flags-3.3.jar";
+            "hash" = "sha512-KdGWaqwAucev6tX97hNuYcWWn3N4b2pHAdiiaAMBLkDMqVPvjqH69Q+CMpJE4qree0KSbNRaLnRplWJRdG+VQQ==";
+        };
     in {
         "CQq1nkra" = _CQq1nkra;
         "f69OryuH" = _f69OryuH;
@@ -290,6 +300,8 @@ let
         "yo3InCKg" = _yo3InCKg;
         "KZjzYpgj" = _KZjzYpgj;
         "561Lk2JI" = _561Lk2JI;
+        "DU7gi5V5" = _DU7gi5V5;
+        "gmBXkQbz" = _gmBXkQbz;
         "datapack-1.18" = _CQq1nkra;
         "datapack-1.18.1" = _CQq1nkra;
         "datapack-1.18.2" = _CQq1nkra;
@@ -348,7 +360,8 @@ let
         "datapack-26.1.1" = _JHk3XoHw;
         "datapack-26.1.2" = _JHk3XoHw;
         "datapack-26.2" = _gjOPhvy6;
-        "datapack-26.3" = _KZjzYpgj;
+        "datapack-26.3" = _DU7gi5V5;
+        "datapack-26.4" = _DU7gi5V5;
         "fabric-1.19" = _f1o8FQcN;
         "fabric-1.19.1" = _f1o8FQcN;
         "fabric-1.19.2" = _f1o8FQcN;
@@ -404,7 +417,8 @@ let
         "fabric-26.1.1" = _O66PJ6oi;
         "fabric-26.1.2" = _O66PJ6oi;
         "fabric-26.2" = _yo3InCKg;
-        "fabric-26.3" = _561Lk2JI;
+        "fabric-26.3" = _gmBXkQbz;
+        "fabric-26.4" = _gmBXkQbz;
         "forge-1.19" = _f1o8FQcN;
         "forge-1.19.1" = _f1o8FQcN;
         "forge-1.19.2" = _f1o8FQcN;
@@ -460,7 +474,8 @@ let
         "forge-26.1.1" = _O66PJ6oi;
         "forge-26.1.2" = _O66PJ6oi;
         "forge-26.2" = _yo3InCKg;
-        "forge-26.3" = _561Lk2JI;
+        "forge-26.3" = _gmBXkQbz;
+        "forge-26.4" = _gmBXkQbz;
         "quilt-1.19" = _f1o8FQcN;
         "quilt-1.19.1" = _f1o8FQcN;
         "quilt-1.19.2" = _f1o8FQcN;
@@ -516,7 +531,8 @@ let
         "quilt-26.1.1" = _O66PJ6oi;
         "quilt-26.1.2" = _O66PJ6oi;
         "quilt-26.2" = _yo3InCKg;
-        "quilt-26.3" = _561Lk2JI;
+        "quilt-26.3" = _gmBXkQbz;
+        "quilt-26.4" = _gmBXkQbz;
         "neoforge-1.21.1" = _hstdfIcI;
         "neoforge-1.21.2" = _hstdfIcI;
         "neoforge-1.21.3" = _hstdfIcI;
@@ -567,7 +583,8 @@ let
         "neoforge-26.1.1" = _O66PJ6oi;
         "neoforge-26.1.2" = _O66PJ6oi;
         "neoforge-26.2" = _yo3InCKg;
-        "neoforge-26.3" = _561Lk2JI;
+        "neoforge-26.3" = _gmBXkQbz;
+        "neoforge-26.4" = _gmBXkQbz;
         "pkg-1.3" = _CQq1nkra;
         "pkg-1.4" = _f69OryuH;
         "pkg-1.5" = _Ixl43kWa;
@@ -602,7 +619,9 @@ let
         "pkg-3.1+mod" = _O66PJ6oi;
         "pkg-3.2" = _KZjzYpgj;
         "pkg-3.2+mod" = _561Lk2JI;
-        "default" = _561Lk2JI;
+        "pkg-3.3" = _DU7gi5V5;
+        "pkg-3.3+mod" = _gmBXkQbz;
+        "default" = _gmBXkQbz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "banner-flags";

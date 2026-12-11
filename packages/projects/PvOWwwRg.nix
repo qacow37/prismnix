@@ -136,6 +136,16 @@ let
             "file" = "spellbound-1.20.3.jar";
             "hash" = "sha512-B1RaIsR5nv3JSPDOBsVz/TSdbLmm/+0bjtd7mmBiACyWCDu9ABbqa1udNhBXfr0llf1roLSYekl8femjt+D5QA==";
         };
+        _bCaw6eD8 = {
+            "id" = "bCaw6eD8";
+            "file" = "spellbound-1.21.0+1.21.jar";
+            "hash" = "sha512-aj9r0iCB2zFMYLv4C/qeo+bYg1a6XyVAJxa0/9kNNOFbMFTTDShWeMdAFRcVisIMV+nqLbGkaIN8poToC+dJfQ==";
+        };
+        _uKVLMGyk = {
+            "id" = "uKVLMGyk";
+            "file" = "spellbound-1.21.1+1.21.1.jar";
+            "hash" = "sha512-oRTHQnlM3p7pIxa6DZIELuHT89zlhHwjdJLohyYjZpJT4Xvj3xUh+4nT0ybUFSiQ1NvQcN3M2gSYV0l6wCwyNA==";
+        };
     in {
         "BLqexi68" = _BLqexi68;
         "LWX6cRP9" = _LWX6cRP9;
@@ -164,6 +174,8 @@ let
         "5g5VnoNj" = _5g5VnoNj;
         "BAjIfHf5" = _BAjIfHf5;
         "bieyaFxV" = _bieyaFxV;
+        "bCaw6eD8" = _bCaw6eD8;
+        "uKVLMGyk" = _uKVLMGyk;
         "fabric-1.16.1" = _TSsfYvs7;
         "fabric-1.16.2" = _TSsfYvs7;
         "fabric-1.16.3" = _TSsfYvs7;
@@ -174,6 +186,18 @@ let
         "fabric-1.19.2" = _uXk9HDLk;
         "fabric-1.20.1" = _bieyaFxV;
         "fabric-1.20" = _bieyaFxV;
+        "fabric-1.21" = _bCaw6eD8;
+        "fabric-1.21.11" = _uKVLMGyk;
+        "fabric-1.21.10" = _uKVLMGyk;
+        "fabric-1.21.9" = _uKVLMGyk;
+        "fabric-1.21.8" = _uKVLMGyk;
+        "fabric-1.21.7" = _uKVLMGyk;
+        "fabric-1.21.6" = _uKVLMGyk;
+        "fabric-1.21.5" = _uKVLMGyk;
+        "fabric-1.21.4" = _uKVLMGyk;
+        "fabric-1.21.3" = _uKVLMGyk;
+        "fabric-1.21.2" = _uKVLMGyk;
+        "fabric-1.21.1" = _uKVLMGyk;
         "pkg-0.12.2" = _BLqexi68;
         "pkg-v1.1.2" = _LWX6cRP9;
         "pkg-1.1.3" = _UTp1fLpq;
@@ -201,7 +225,9 @@ let
         "pkg-1.20.1.1" = _5g5VnoNj;
         "pkg-1.20.2" = _BAjIfHf5;
         "pkg-1.20.3" = _bieyaFxV;
-        "default" = _bieyaFxV;
+        "pkg-1.21.0+1.21" = _bCaw6eD8;
+        "pkg-1.21.1+1.21.1" = _uKVLMGyk;
+        "default" = _uKVLMGyk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spellbound";

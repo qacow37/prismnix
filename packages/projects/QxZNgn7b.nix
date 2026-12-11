@@ -181,6 +181,11 @@ let
             "file" = "FNaF's UF (1.20.1) - WINTER PATCH 2.jar";
             "hash" = "sha512-h4oM7wB3YBrED4gnMwweR6RZbRqQGs2DZdjOwY1glZvXmRikl8oEue4t3e6V377XKlOG/dkcGMxiNg26QBRJJQ==";
         };
+        _oY3UX57n = {
+            "id" = "oY3UX57n";
+            "file" = "FNaF's UF (1.20.1) - WINTER PATCH 2.jar";
+            "hash" = "sha512-0tgV0qesBN9RNK2ihzrvESfm9HATSnqhGsjYTFmFhpJBXQCIr23dhWgYsU0J+7ArV4RWiipxNJDaB5++lyEIMw==";
+        };
     in {
         "XjOqPWma" = _XjOqPWma;
         "eUBCi8LE" = _eUBCi8LE;
@@ -218,15 +223,16 @@ let
         "BQsE0BAH" = _BQsE0BAH;
         "IZ21RCqe" = _IZ21RCqe;
         "UgCQgoIS" = _UgCQgoIS;
+        "oY3UX57n" = _oY3UX57n;
         "forge-1.18.2" = _THDo9oc3;
         "forge-1.19.2" = _nkvvCkWV;
         "forge-1.19.4" = _Jpz42ggB;
-        "forge-1.20.1" = _UgCQgoIS;
+        "forge-1.20.1" = _oY3UX57n;
         "forge-1.16.5" = _3bvkxQqN;
         "neoforge-1.21.1" = _BQsE0BAH;
         "fabric-1.21.1" = _IZ21RCqe;
-        "pkg-1.0.0" = _UgCQgoIS;
-        "default" = _UgCQgoIS;
+        "pkg-1.0.0" = _oY3UX57n;
+        "default" = _oY3UX57n;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fnafs-universe-fanverse";

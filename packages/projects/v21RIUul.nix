@@ -191,6 +191,11 @@ let
             "file" = "Yeeterite-4.1.2-1.26.3.jar";
             "hash" = "sha512-4/I/gO1pA04P3+cis2gnGTcCzij3kHrUIHHX4SKZ1B+Iq2R7AV6wOoQk5UxPMcn2YUrJDv7RwCJMM6pCwpTHEg==";
         };
+        _gMQS3gfs = {
+            "id" = "gMQS3gfs";
+            "file" = "Yeeterite-4.1.4-1.26.4.jar";
+            "hash" = "sha512-DuQXLPQP2XiBr/2g0zBCsCwwiZxW0WokJ98GLr3SR+7r2z21xtN2/l378AIsiNuj2al+PlMJkWgIhhRvu+Gbfw==";
+        };
     in {
         "NMJvcDZB" = _NMJvcDZB;
         "5PvvO5KT" = _5PvvO5KT;
@@ -230,6 +235,7 @@ let
         "ilWkf3Vx" = _ilWkf3Vx;
         "LqQCjMWj" = _LqQCjMWj;
         "JUFQTfyx" = _JUFQTfyx;
+        "gMQS3gfs" = _gMQS3gfs;
         "fabric-1.19.2" = _NMJvcDZB;
         "fabric-1.19.3" = _5PvvO5KT;
         "fabric-1.19.4" = _oNsy2NaA;
@@ -257,6 +263,7 @@ let
         "fabric-26.1.2" = _cAWjLfQJ;
         "fabric-26.2" = _LqQCjMWj;
         "fabric-26.3" = _JUFQTfyx;
+        "fabric-26.4" = _gMQS3gfs;
         "pkg-1.0.0" = _NMJvcDZB;
         "pkg-v1.0.1" = _5PvvO5KT;
         "pkg-1.0.1-1.19.4" = _oNsy2NaA;
@@ -295,7 +302,8 @@ let
         "pkg-4.1.0-1.26.2" = _ilWkf3Vx;
         "pkg-4.1.1-1.26.2" = _LqQCjMWj;
         "pkg-4.1.2-1.26.3" = _JUFQTfyx;
-        "default" = _JUFQTfyx;
+        "pkg-4.1.4-1.26.4" = _gMQS3gfs;
+        "default" = _gMQS3gfs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yeeterite";

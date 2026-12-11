@@ -116,6 +116,11 @@ let
             "file" = "TheFenceUnleashed-1.0.2-26.3-0.0.jar";
             "hash" = "sha512-p24U/07XwG2v9FDt5HgeDPfXnUv75+XS2bIXvEbu3GLdIWsDltJ7zbQKHYEMhUGA5AZoJg58QVnBVyIDIKrCxA==";
         };
+        _qAMlwfcn = {
+            "id" = "qAMlwfcn";
+            "file" = "TheFenceUnleashed-1.0.2-26.4-0.0.jar";
+            "hash" = "sha512-FuWLqBbmppdFUydRp5e5jhVqdrgUvyCfOpenkB/0LHSY7N2XxtpAeykJtx/g9oh4rWF2pfskipBO9W5WVF3z0g==";
+        };
     in {
         "AQrZHXgW" = _AQrZHXgW;
         "NtXhwAAg" = _NtXhwAAg;
@@ -140,6 +145,7 @@ let
         "EScYS1bC" = _EScYS1bC;
         "BYLLWXOq" = _BYLLWXOq;
         "LvKQm5fv" = _LvKQm5fv;
+        "qAMlwfcn" = _qAMlwfcn;
         "forge-1.19.2" = _AQrZHXgW;
         "forge-1.19.3" = _NtXhwAAg;
         "forge-1.19.4" = _mg08dqmf;
@@ -165,6 +171,7 @@ let
         "neoforge-26.1.2" = _EScYS1bC;
         "neoforge-26.2" = _BYLLWXOq;
         "neoforge-26.3" = _LvKQm5fv;
+        "neoforge-26.4" = _qAMlwfcn;
         "pkg-1.0.2-1.19.2-1.1" = _AQrZHXgW;
         "pkg-1.0.2-1.19.3-0.0" = _NtXhwAAg;
         "pkg-1.0.2-1.19.4-0.0" = _mg08dqmf;
@@ -188,7 +195,8 @@ let
         "pkg-1.0.2-26.1-0.0" = _EScYS1bC;
         "pkg-1.0.2-26.2-0.0" = _BYLLWXOq;
         "pkg-1.0.2-26.3-0.0" = _LvKQm5fv;
-        "default" = _LvKQm5fv;
+        "pkg-1.0.2-26.4-0.0" = _qAMlwfcn;
+        "default" = _qAMlwfcn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fency";

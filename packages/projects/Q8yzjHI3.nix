@@ -811,6 +811,11 @@ let
             "file" = "affogatocore-26.3.17.jar";
             "hash" = "sha512-jprSfWIjDDe1lDFeC5S64irOlnJJPY1s38dpAzoBOPll/Z6/mCUV7nhcMfBpJLqFoLaK3eYNOEZfx/BtLRdkjg==";
         };
+        _Nq6MJCZO = {
+            "id" = "Nq6MJCZO";
+            "file" = "affogatocore-26.3.18.jar";
+            "hash" = "sha512-6A7WXsue/YZCx7VbZv8fu7rsMjUy991iOtww4ipd0b44OEkIXosv27bPZpHU/S9ecHjdRVAoko0Bt8vihDBvrQ==";
+        };
     in {
         "4s2SCddN" = _4s2SCddN;
         "B9cJfscj" = _B9cJfscj;
@@ -974,13 +979,14 @@ let
         "KaJjr5sm" = _KaJjr5sm;
         "4stEGxjP" = _4stEGxjP;
         "mEIK1o0h" = _mEIK1o0h;
+        "Nq6MJCZO" = _Nq6MJCZO;
         "fabric-1.20.1" = _SK18c9Dz;
         "fabric-1.21.1" = _cqHgK0Ag;
         "fabric-1.21.11" = _9k93IlF6;
         "fabric-26.1" = _y4epD65K;
         "fabric-26.1.1" = _y4epD65K;
         "fabric-26.1.2" = _y4epD65K;
-        "fabric-26.3" = _mEIK1o0h;
+        "fabric-26.3" = _Nq6MJCZO;
         "pkg-1.0.0" = _4s2SCddN;
         "pkg-1.0.1" = _B9cJfscj;
         "pkg-1.1.0" = _phXOHI9W;
@@ -1143,7 +1149,8 @@ let
         "pkg-26.3.15" = _KaJjr5sm;
         "pkg-26.3.16" = _4stEGxjP;
         "pkg-26.3.17" = _mEIK1o0h;
-        "default" = _mEIK1o0h;
+        "pkg-26.3.18" = _Nq6MJCZO;
+        "default" = _Nq6MJCZO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "affogato-core";

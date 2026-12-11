@@ -1506,6 +1506,11 @@ let
             "file" = "vmp-fabric-mc26.3-0.2.0+beta.7.238-all.jar";
             "hash" = "sha512-yGWMz4gYoljhFgotOUyA/VJwhhFXDcKNa8ORZxoj4ZN2B2bvd93FkH4aOnV88g9N72euK8GEJp7/pUfaHzd2Zw==";
         };
+        _8RM4yyme = {
+            "id" = "8RM4yyme";
+            "file" = "vmp-fabric-mc26.4-0.2.0+beta.7.239-all.jar";
+            "hash" = "sha512-Xx3+byZ8Rky1etZ/IEv1rHieolNKmPSFyq5xjmoRSQACfGBLMyziRaoH1BW7cLLh7CNwo5FXGlDylzHVwAQWMw==";
+        };
     in {
         "6upkwnNd" = _6upkwnNd;
         "IUbVXDBv" = _IUbVXDBv;
@@ -1808,6 +1813,7 @@ let
         "ctUJb2pi" = _ctUJb2pi;
         "d6FfpWFI" = _d6FfpWFI;
         "2TFDVjDf" = _2TFDVjDf;
+        "8RM4yyme" = _8RM4yyme;
         "fabric-1.18" = _6upkwnNd;
         "fabric-1.18.1-pre1" = _6upkwnNd;
         "fabric-1.18.1" = _jpGiQw5a;
@@ -1926,6 +1932,7 @@ let
         "fabric-26.2-rc-2" = _ctUJb2pi;
         "fabric-26.2" = _d6FfpWFI;
         "fabric-26.3" = _2TFDVjDf;
+        "fabric-26.4" = _8RM4yyme;
         "pkg-0.2.0+beta.1 1.18.1-pre1" = _6upkwnNd;
         "pkg-0.2.0+beta.1.5 1.18.1" = _IUbVXDBv;
         "pkg-0.2.0+beta.2 1.18.1" = _zpFSkywE;
@@ -2227,7 +2234,8 @@ let
         "pkg-0.2.0+beta.7.235+26.2-rc-2" = _ctUJb2pi;
         "pkg-0.2.0+beta.7.236+26.2" = _d6FfpWFI;
         "pkg-0.2.0+beta.7.238+26.3" = _2TFDVjDf;
-        "default" = _2TFDVjDf;
+        "pkg-0.2.0+beta.7.239+26.4" = _8RM4yyme;
+        "default" = _8RM4yyme;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vmp-fabric";

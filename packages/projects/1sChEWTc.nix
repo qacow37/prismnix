@@ -336,6 +336,16 @@ let
             "file" = "eft-mod-1.21.11+release.67.jar";
             "hash" = "sha512-KN9KOMDDH2i35haT8LxU5qiNiIslRjic3wKi13SeT0f6mJcUovdkxjerRfyVyOLXWaduQsA3LKmvqJ+AkmZgNQ==";
         };
+        _zcnPhtD5 = {
+            "id" = "zcnPhtD5";
+            "file" = "eft-mod-1.21.11+release.68.jar";
+            "hash" = "sha512-T5HC561f66CbUQA6u4xpM0PamtiemUDRe/UXIT9h+CKGFL9Rrz2IiLPKNDhdKEA7HejY/+A5CFBy6yLs9GQptQ==";
+        };
+        _FvOLyOXM = {
+            "id" = "FvOLyOXM";
+            "file" = "eft-mod-1.21.11+release.69.jar";
+            "hash" = "sha512-8Df36J7sW4VWgbBgI4uiFUhytYV85trgPULruBuveF5LpRE0Lg9hohY8ULuDNtzJuoTZ2xroBxCDtQIWnLQkdg==";
+        };
     in {
         "ZMRnSDDg" = _ZMRnSDDg;
         "hAINNYA8" = _hAINNYA8;
@@ -404,7 +414,9 @@ let
         "muNR1toa" = _muNR1toa;
         "2yDvvWOW" = _2yDvvWOW;
         "62R8UnBX" = _62R8UnBX;
-        "fabric-1.21.11" = _62R8UnBX;
+        "zcnPhtD5" = _zcnPhtD5;
+        "FvOLyOXM" = _FvOLyOXM;
+        "fabric-1.21.11" = _FvOLyOXM;
         "pkg-1.21.11" = _racBCW1C;
         "pkg-1.21.11+release.59" = _kvZnxn3x;
         "pkg-1.21.11+release.60" = _8kJ8lkxU;
@@ -415,7 +427,9 @@ let
         "pkg-1.21.11+release.65" = _muNR1toa;
         "pkg-1.21.11+release.66" = _2yDvvWOW;
         "pkg-1.21.11+release.67" = _62R8UnBX;
-        "default" = _62R8UnBX;
+        "pkg-1.21.11+release.68" = _zcnPhtD5;
+        "pkg-1.21.11+release.69" = _FvOLyOXM;
+        "default" = _FvOLyOXM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "escape-from-tarkraft-mod";

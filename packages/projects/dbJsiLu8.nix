@@ -41,6 +41,16 @@ let
             "file" = "thirtyfangss-kingdom-1.1.1.jar";
             "hash" = "sha512-91qG9O524pGUbedc/hanYVW1b9S7K95MlMfJoKVRfmN1ORbtz2A1nhhtYR+MSxXhdwiuANaZZHTtn63HztP3dQ==";
         };
+        _ty1IbqIY = {
+            "id" = "ty1IbqIY";
+            "file" = "ThirtyFangs Kingdom 26.4.zip";
+            "hash" = "sha512-fZfPq8yVW8lwpXZUGX45tSnBiMz3XjbsazkrYm6TDXsBwZ6Aw9rz+rdLKo5loljhQPvkGo4P+tMkRHrSVrdktA==";
+        };
+        _1OgqGTrQ = {
+            "id" = "1OgqGTrQ";
+            "file" = "thirtyfangss-kingdom-1.2.jar";
+            "hash" = "sha512-lSsi3N4v+YYMfxoeJoffaOWN4tR2pd5r17+puwKt7KsSART9bZJj5gMNhx9WQpmkOrOpyVojWQli0KhSdurt4Q==";
+        };
     in {
         "JW7QPEoy" = _JW7QPEoy;
         "ja0lK28M" = _ja0lK28M;
@@ -50,6 +60,8 @@ let
         "7MTE8pEN" = _7MTE8pEN;
         "SecNJlEW" = _SecNJlEW;
         "c5MYfzuS" = _c5MYfzuS;
+        "ty1IbqIY" = _ty1IbqIY;
+        "1OgqGTrQ" = _1OgqGTrQ;
         "datapack-1.21.4" = _JW7QPEoy;
         "datapack-1.21.5" = _JW7QPEoy;
         "datapack-1.21.6" = _JW7QPEoy;
@@ -64,6 +76,7 @@ let
         "datapack-26.1.2" = _tjX30Kwa;
         "datapack-26.2" = _tjX30Kwa;
         "datapack-26.3-snapshot-3" = _SecNJlEW;
+        "datapack-26.4" = _ty1IbqIY;
         "fabric-1.21.4" = _ja0lK28M;
         "fabric-1.21.5" = _ja0lK28M;
         "fabric-1.21.6" = _ja0lK28M;
@@ -78,6 +91,7 @@ let
         "fabric-26.1.2" = _t9H5bPRT;
         "fabric-26.2" = _t9H5bPRT;
         "fabric-26.3-snapshot-3" = _c5MYfzuS;
+        "fabric-26.4" = _1OgqGTrQ;
         "forge-1.21.4" = _ja0lK28M;
         "forge-1.21.5" = _ja0lK28M;
         "forge-1.21.6" = _ja0lK28M;
@@ -92,6 +106,7 @@ let
         "forge-26.1.2" = _t9H5bPRT;
         "forge-26.2" = _t9H5bPRT;
         "forge-26.3-snapshot-3" = _c5MYfzuS;
+        "forge-26.4" = _1OgqGTrQ;
         "neoforge-1.21.4" = _ja0lK28M;
         "neoforge-1.21.5" = _ja0lK28M;
         "neoforge-1.21.6" = _ja0lK28M;
@@ -106,6 +121,7 @@ let
         "neoforge-26.1.2" = _t9H5bPRT;
         "neoforge-26.2" = _t9H5bPRT;
         "neoforge-26.3-snapshot-3" = _c5MYfzuS;
+        "neoforge-26.4" = _1OgqGTrQ;
         "quilt-1.21.4" = _ja0lK28M;
         "quilt-1.21.5" = _ja0lK28M;
         "quilt-1.21.6" = _ja0lK28M;
@@ -120,13 +136,16 @@ let
         "quilt-26.1.2" = _t9H5bPRT;
         "quilt-26.2" = _t9H5bPRT;
         "quilt-26.3-snapshot-3" = _c5MYfzuS;
+        "quilt-26.4" = _1OgqGTrQ;
         "pkg-1.0" = _tjX30Kwa;
         "pkg-1.0+mod" = _t9H5bPRT;
         "pkg-1.1" = _7x8gQcEZ;
         "pkg-1.1+mod" = _7MTE8pEN;
         "pkg-1.1.1" = _SecNJlEW;
         "pkg-1.1.1+mod" = _c5MYfzuS;
-        "default" = _c5MYfzuS;
+        "pkg-1.2" = _ty1IbqIY;
+        "pkg-1.2+mod" = _1OgqGTrQ;
+        "default" = _1OgqGTrQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thirtyfangss-kingdom";

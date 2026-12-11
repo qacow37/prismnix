@@ -16,15 +16,22 @@ let
             "file" = "gd656motionhud-0.0.5-1.20.1-forge.jar";
             "hash" = "sha512-Nzp6sMC04HUi/DJNXqvFzCfKqaaR3EDvNuZufn5IHA9m/z2sG6UESNmTnySi5gsk2eGZCiqDHN/DTsUpNmxFXQ==";
         };
+        _5ZgVkHU8 = {
+            "id" = "5ZgVkHU8";
+            "file" = "gd656motionhud-0.0.6-1.20.1-forge.jar";
+            "hash" = "sha512-/fCZ4dQJYNHCFwDwK5dUVPBi3nei3QNkEvXI9HZs+O+zcohNzFrBtK101KmmRc+oVBW3iMDpMxXkC/kitpkTVA==";
+        };
     in {
         "qzRuGqB6" = _qzRuGqB6;
         "WbFOhz9g" = _WbFOhz9g;
         "YFHxWI02" = _YFHxWI02;
-        "forge-1.20.1" = _YFHxWI02;
+        "5ZgVkHU8" = _5ZgVkHU8;
+        "forge-1.20.1" = _5ZgVkHU8;
         "pkg-0.0.2-1.20.1" = _qzRuGqB6;
         "pkg-0.0.3-1.20.1-forge" = _WbFOhz9g;
         "pkg-0.0.5-1.20.1-forge" = _YFHxWI02;
-        "default" = _YFHxWI02;
+        "pkg-0.0.6-1.20.1-forge" = _5ZgVkHU8;
+        "default" = _5ZgVkHU8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gd656motionhud";

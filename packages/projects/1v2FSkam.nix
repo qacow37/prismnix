@@ -411,6 +411,11 @@ let
             "file" = "buildnotes-1.4.0-1.18.2.jar";
             "hash" = "sha512-Etkbv6G44dkdpnkPZMcFLPFcd29RCNFt++jfhz8XCPLAV5zKMVFtZ6SZvdDPRCFDzIZc50+cgApERlb3SGQ9EA==";
         };
+        _L7fQNFct = {
+            "id" = "L7fQNFct";
+            "file" = "buildnotes-1.4.0-26.4.jar";
+            "hash" = "sha512-uoN97Y/2zOim1u56+hrNQS8ypUOTLBne5SRJr+HOtn3MeZ3E/6L78sjEzpL5CzlfW11eU2rYHnYuUggMK7YZCQ==";
+        };
     in {
         "m9gwNNOY" = _m9gwNNOY;
         "dGOQAtyo" = _dGOQAtyo;
@@ -494,6 +499,7 @@ let
         "26PPOwnZ" = _26PPOwnZ;
         "kb2hIERK" = _kb2hIERK;
         "kbwGBfer" = _kbwGBfer;
+        "L7fQNFct" = _L7fQNFct;
         "fabric-1.18.2" = _kbwGBfer;
         "fabric-1.19" = _kb2hIERK;
         "fabric-1.19.1" = _26PPOwnZ;
@@ -524,6 +530,7 @@ let
         "fabric-26.1.2" = _ifZcd3tE;
         "fabric-26.2" = _8OEZLHqJ;
         "fabric-26.3" = _P0qA76DI;
+        "fabric-26.4" = _L7fQNFct;
         "pkg-0.0.1-1.18.2" = _m9gwNNOY;
         "pkg-1.0.0-1.18.2" = _dGOQAtyo;
         "pkg-1.1.0-1.18.2" = _ZZUiAX5u;
@@ -606,7 +613,8 @@ let
         "pkg-1.4.0-1.19.1" = _26PPOwnZ;
         "pkg-1.4.0-1.19" = _kb2hIERK;
         "pkg-1.4.0-1.18.2" = _kbwGBfer;
-        "default" = _kbwGBfer;
+        "pkg-1.4.0-26.4" = _L7fQNFct;
+        "default" = _L7fQNFct;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "buildnotes";

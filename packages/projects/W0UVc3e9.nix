@@ -356,6 +356,11 @@ let
             "file" = "saveandloadinventories-26.1.2-3.7.jar";
             "hash" = "sha512-opssuvHnaREGHqMJABTh0XzgoAldhjdEy+oej3MPOG/tiQzRNpXWJ966/COTh37KFi0HLX4UIKYjgZZbTwhUeQ==";
         };
+        _6aI4LV0r = {
+            "id" = "6aI4LV0r";
+            "file" = "saveandloadinventories-26.4.0-3.7.jar";
+            "hash" = "sha512-A2xzPod49PFCmqj77QnKkO+6z87Y4PWMMblJgv3xIYgmFFf5QkqJMQEK4ZztVzWBoWyORYBvmGQVDrSMs4ynVQ==";
+        };
     in {
         "KjqElw7Q" = _KjqElw7Q;
         "iZgXoXd6" = _iZgXoXd6;
@@ -428,6 +433,7 @@ let
         "Jzpy3iFt" = _Jzpy3iFt;
         "8w6jfQT6" = _8w6jfQT6;
         "HC61yfue" = _HC61yfue;
+        "6aI4LV0r" = _6aI4LV0r;
         "fabric-1.16.5" = _9u9xrE83;
         "fabric-1.18.2" = _TximfI3V;
         "fabric-1.19.2" = _7PAXlxO5;
@@ -457,6 +463,7 @@ let
         "fabric-26.1.2" = _HC61yfue;
         "fabric-26.2" = _Jzpy3iFt;
         "fabric-26.3" = _8w6jfQT6;
+        "fabric-26.4" = _6aI4LV0r;
         "forge-1.16.5" = _ncFbYLWI;
         "forge-1.18.2" = _TximfI3V;
         "forge-1.19.2" = _7PAXlxO5;
@@ -484,6 +491,7 @@ let
         "forge-26.1.2" = _HC61yfue;
         "forge-26.2" = _Jzpy3iFt;
         "forge-26.3" = _8w6jfQT6;
+        "forge-26.4" = _6aI4LV0r;
         "quilt-1.18.2" = _TximfI3V;
         "quilt-1.19.2" = _7PAXlxO5;
         "quilt-1.19.3" = _VMJhbXYF;
@@ -512,6 +520,7 @@ let
         "quilt-26.1.2" = _HC61yfue;
         "quilt-26.2" = _Jzpy3iFt;
         "quilt-26.3" = _8w6jfQT6;
+        "quilt-26.4" = _6aI4LV0r;
         "neoforge-1.20.2" = _Rdf94Ihl;
         "neoforge-1.20.1" = _HzBZFPyN;
         "neoforge-1.20.3" = _BjUBVlDp;
@@ -535,6 +544,7 @@ let
         "neoforge-26.1.2" = _HC61yfue;
         "neoforge-26.2" = _Jzpy3iFt;
         "neoforge-26.3" = _8w6jfQT6;
+        "neoforge-26.4" = _6aI4LV0r;
         "pkg-1.16.5-2.0-fabric" = _KjqElw7Q;
         "pkg-1.18.2-2.0-fabric" = _iZgXoXd6;
         "pkg-1.19.2-2.2-fabric" = _4RO3vQeh;
@@ -606,7 +616,8 @@ let
         "pkg-26.2.0-3.7-fabric+forge+neo" = _Jzpy3iFt;
         "pkg-26.3.0-3.7-fabric+forge+neo" = _8w6jfQT6;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _HC61yfue;
-        "default" = _HC61yfue;
+        "pkg-26.4.0-3.7-fabric+forge+neo" = _6aI4LV0r;
+        "default" = _6aI4LV0r;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "save-and-load-inventories";

@@ -4911,6 +4911,46 @@ let
             "file" = "sophisticatedbackpacks-1.21.1-3.26.26.2281.jar";
             "hash" = "sha512-TjaE9vvnBKBRx01kTHvSBSH214W4pKHPuxEkr+7NmfjNdM3jXpfRjMd3g9IjpnPZPsRnOi2FyOMU5KrUlasmGA==";
         };
+        _lLy4en5X = {
+            "id" = "lLy4en5X";
+            "file" = "sophisticatedbackpacks-1.20.1-3.26.26.2283.jar";
+            "hash" = "sha512-GbK6P8z6rXQRnjXQB1+MSnHBTJjrzKbKPfqn5lgYeqR2HYDW5TortDHRa2CEaWUNuZ7BBjtmdrVk2g+nok5WvQ==";
+        };
+        _BbnTm5lP = {
+            "id" = "BbnTm5lP";
+            "file" = "sophisticatedbackpacks-26.3-3.26.27.2287.jar";
+            "hash" = "sha512-WyiCoyN2Wvy9UN7iG17VZwOOvLEXtifDq+hj/iS+9MKyTZ0tSsJYN/CYfB01q19uko/nt5aYYNVKJeHwQIsYTQ==";
+        };
+        _N6E04Rmh = {
+            "id" = "N6E04Rmh";
+            "file" = "sophisticatedbackpacks-26.1.2-3.26.27.2288.jar";
+            "hash" = "sha512-8k5IoyZu5sEhJkuLouWEqKFdI1QRdjbI6iAtxucH74g4T9BA+eIhg9PacKYKvsel0x5huIBZhBHrWfPJIk/uHg==";
+        };
+        _ZVTFnj3t = {
+            "id" = "ZVTFnj3t";
+            "file" = "sophisticatedbackpacks-26.2-3.26.26.2289.jar";
+            "hash" = "sha512-tNSgjghabozhgEfjYVEL7F0afTlFBMTTsmOZqcm4q0vp6hdHBpZ5MD/zMZTvQkgUYBh1w9GT3RgQE/4qyfC2tQ==";
+        };
+        _uR1AeE9m = {
+            "id" = "uR1AeE9m";
+            "file" = "sophisticatedbackpacks-26.2-3.26.27.2291.jar";
+            "hash" = "sha512-SXswWo871haR21dYGnQexeGIYHsD9KBwvimT6YMH8FLonfTNEddGYH+fSBJSjQVxERe0ywYn3ER6JUiJSKop5A==";
+        };
+        _wg37huTT = {
+            "id" = "wg37huTT";
+            "file" = "sophisticatedbackpacks-26.1.2-3.26.28.2290.jar";
+            "hash" = "sha512-m8YkYI21XhvFTvhQ9WGWuADYMcpGYmms5tNHtsNXSp/NCNF5WMTc9cP4kint3E7FLN1kFadI2ecA2VWn0Ws4XQ==";
+        };
+        _WVSWWqHW = {
+            "id" = "WVSWWqHW";
+            "file" = "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar";
+            "hash" = "sha512-NvCsSyAjfx4vtcVVnxyypSikXcbp4KTuhiPOH0NWggg8r/iM/dIjwR8iOcGGpQX41rSsfzVkKqSHBPmQpaGryA==";
+        };
+        _vhkbiwCN = {
+            "id" = "vhkbiwCN";
+            "file" = "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar";
+            "hash" = "sha512-z+zPevd7D6YUPX9jceIvTrCQHVsF53S8WeMf/CqyRj45LWhe59O4V71UaRb1G3oGUVK0uxx0INjsGpk158wK/A==";
+        };
     in {
         "HNx6YaQC" = _HNx6YaQC;
         "suz8ANPn" = _suz8ANPn;
@@ -5894,9 +5934,17 @@ let
         "M4QUZF2a" = _M4QUZF2a;
         "l3aQXtJq" = _l3aQXtJq;
         "CLOS6U47" = _CLOS6U47;
+        "lLy4en5X" = _lLy4en5X;
+        "BbnTm5lP" = _BbnTm5lP;
+        "N6E04Rmh" = _N6E04Rmh;
+        "ZVTFnj3t" = _ZVTFnj3t;
+        "uR1AeE9m" = _uR1AeE9m;
+        "wg37huTT" = _wg37huTT;
+        "WVSWWqHW" = _WVSWWqHW;
+        "vhkbiwCN" = _vhkbiwCN;
         "neoforge-1.21" = _q4YzYKAb;
-        "neoforge-1.21.1" = _CLOS6U47;
-        "neoforge-1.20.1" = _l3aQXtJq;
+        "neoforge-1.21.1" = _vhkbiwCN;
+        "neoforge-1.20.1" = _WVSWWqHW;
         "neoforge-1.21.4" = _dqO5nftG;
         "neoforge-1.21.5" = _5RzMBbVq;
         "neoforge-1.21.8" = _ma67qtGe;
@@ -5904,10 +5952,10 @@ let
         "neoforge-1.21.11" = _6S4UWlri;
         "neoforge-26.1" = _7CsDRcYC;
         "neoforge-26.1.1" = _7CsDRcYC;
-        "neoforge-26.1.2" = _HvQBKoFg;
-        "neoforge-26.2" = _kyNaXXjH;
-        "neoforge-26.3" = _M4QUZF2a;
-        "forge-1.20.1" = _l3aQXtJq;
+        "neoforge-26.1.2" = _wg37huTT;
+        "neoforge-26.2" = _uR1AeE9m;
+        "neoforge-26.3" = _BbnTm5lP;
+        "forge-1.20.1" = _WVSWWqHW;
         "forge-1.19.2" = _1TblkbcZ;
         "forge-1.18.2" = _ySJuJiG9;
         "forge-1.16.5" = _aplfC9U1;
@@ -6891,7 +6939,15 @@ let
         "pkg-26.3-3.26.26.2276" = _M4QUZF2a;
         "pkg-1.20.1-3.26.25.2280" = _l3aQXtJq;
         "pkg-1.21.1-3.26.26.2281" = _CLOS6U47;
-        "default" = _CLOS6U47;
+        "pkg-1.20.1-3.26.26.2283" = _lLy4en5X;
+        "pkg-26.3-3.26.27.2287" = _BbnTm5lP;
+        "pkg-26.1.2-3.26.27.2288" = _N6E04Rmh;
+        "pkg-26.2-3.26.26.2289" = _ZVTFnj3t;
+        "pkg-26.2-3.26.27.2291" = _uR1AeE9m;
+        "pkg-26.1.2-3.26.28.2290" = _wg37huTT;
+        "pkg-1.20.1-3.26.27.2293" = _WVSWWqHW;
+        "pkg-1.21.1-3.26.27.2292" = _vhkbiwCN;
+        "default" = _vhkbiwCN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-backpacks";

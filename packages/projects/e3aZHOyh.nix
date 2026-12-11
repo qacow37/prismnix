@@ -336,6 +336,11 @@ let
             "file" = "StructureCompass-26.3-8.0.1.jar";
             "hash" = "sha512-VCIpZfytIatCVG5UB3p1wZqfUXquFF3suTU2tjYxfF6FVMuDycAFZmEo/eqJLfookL+owifZHsY8t0jxnPS8tQ==";
         };
+        _AwEvX4Wp = {
+            "id" = "AwEvX4Wp";
+            "file" = "StructureCompass-26.4-9.0.0.jar";
+            "hash" = "sha512-W1VE4R3U8b3+Wo6IU1pMP5+aHhSQgSM0HFvQKaxgwN2/6mD0DJz8KQM+coxKewRzmhPXahiwFN0v2r3w61unGw==";
+        };
     in {
         "KbEZ8czi" = _KbEZ8czi;
         "lQbwvga5" = _lQbwvga5;
@@ -404,6 +409,7 @@ let
         "WaoCXDDk" = _WaoCXDDk;
         "hioTbHsu" = _hioTbHsu;
         "nP0KQued" = _nP0KQued;
+        "AwEvX4Wp" = _AwEvX4Wp;
         "forge-1.18.2" = _xJy3yMdI;
         "forge-1.15.2" = _lQbwvga5;
         "forge-1.18" = _wKA2bhKj;
@@ -429,6 +435,7 @@ let
         "neoforge-26.1" = _T8DEBY81;
         "neoforge-26.1.2" = _WaoCXDDk;
         "neoforge-26.3" = _nP0KQued;
+        "neoforge-26.4" = _AwEvX4Wp;
         "pkg-1.3.1.0" = _KbEZ8czi;
         "pkg-1.2.0.0" = _lQbwvga5;
         "pkg-1.3.0.3" = _wKA2bhKj;
@@ -482,7 +489,8 @@ let
         "pkg-6.1.0" = _WaoCXDDk;
         "pkg-8.0.0" = _hioTbHsu;
         "pkg-8.0.1" = _nP0KQued;
-        "default" = _nP0KQued;
+        "pkg-9.0.0" = _AwEvX4Wp;
+        "default" = _AwEvX4Wp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "structure-compass";

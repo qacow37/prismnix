@@ -61,6 +61,11 @@ let
             "file" = "Atmospheric Biomes.zip";
             "hash" = "sha512-LkPTSXvjNJFN5uPN1VNH8YbuIiRFRVeDo3Pv0LLrYvN7SawFcgUDeL7mazKmeCnTfyTAG7RAxGEEB12PWab9cQ==";
         };
+        _TCp6O7qr = {
+            "id" = "TCp6O7qr";
+            "file" = "Atmospheric Biomes.zip";
+            "hash" = "sha512-/AuGO1N9F0HY2bA7rN35Knz3x1dwEtuVTj17Wag/RljN6CgwMLZcUPiMNzwN7l0S5j4Kp+uaI1gvJ6aUziQ3mA==";
+        };
     in {
         "nvLXWSx8" = _nvLXWSx8;
         "cMZ8mye0" = _cMZ8mye0;
@@ -74,10 +79,11 @@ let
         "hda7o92C" = _hda7o92C;
         "k7MeKkGF" = _k7MeKkGF;
         "9kVZkolS" = _9kVZkolS;
+        "TCp6O7qr" = _TCp6O7qr;
         "minecraft-1.21.11" = _k2Z5DZBj;
         "minecraft-26.1.2" = _hda7o92C;
         "minecraft-26.2" = _k7MeKkGF;
-        "minecraft-26.3" = _9kVZkolS;
+        "minecraft-26.3" = _TCp6O7qr;
         "pkg-Atmospheric-biomes-alpha-1.0" = _nvLXWSx8;
         "pkg-Atmospheric-biomes-alpha-2.0" = _cMZ8mye0;
         "pkg-Atmospheric-biomes-alpha-2.0.1" = _QQn4E2EE;
@@ -90,7 +96,8 @@ let
         "pkg-Beta-2.0-26.1.2" = _hda7o92C;
         "pkg-Beta-2.0-26.2" = _k7MeKkGF;
         "pkg-Beta-2.0-26.3" = _9kVZkolS;
-        "default" = _9kVZkolS;
+        "pkg-Beta-2.0.1-26.3" = _TCp6O7qr;
+        "default" = _TCp6O7qr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "atmospheric-biomes";

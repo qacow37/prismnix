@@ -141,6 +141,11 @@ let
             "file" = "fishingrodfix-26.3-v0.7.jar";
             "hash" = "sha512-MGoLgf2cx1Ds7cKA78Vzgles7ZzOV2yeW+Q37O3NAO7Uv6ir9IokkmgnkF90lzxvUH6TYeNy11UjPSoeq1vk7Q==";
         };
+        _WP0DNEPl = {
+            "id" = "WP0DNEPl";
+            "file" = "fishingrodfix-26.4-v0.7.jar";
+            "hash" = "sha512-ec+ePzU6hwOBQWsC3qg1kNVw3qM4eUJn22WcBe36vH9qva743kI24gpCqdqU64ztDCIeOqdr0VAdd+swYT6vJw==";
+        };
     in {
         "1BqHHrXH" = _1BqHHrXH;
         "yAoHjRQa" = _yAoHjRQa;
@@ -170,6 +175,7 @@ let
         "yUcEGVeY" = _yUcEGVeY;
         "tBPcVWlJ" = _tBPcVWlJ;
         "9mexd6uA" = _9mexd6uA;
+        "WP0DNEPl" = _WP0DNEPl;
         "fabric-1.20.4" = _nzUh15zi;
         "fabric-1.20" = _fwurPmsi;
         "fabric-1.20.1" = _fwurPmsi;
@@ -198,6 +204,7 @@ let
         "fabric-1.21.10" = _LiMy9uZl;
         "fabric-26.1" = _52WVYg8R;
         "fabric-26.1.1" = _52WVYg8R;
+        "fabric-26.4" = _WP0DNEPl;
         "pkg-0.3" = _1BqHHrXH;
         "pkg-1.20.4-0.3" = _yAoHjRQa;
         "pkg-1.19-0.3" = _jSNv8qcV;
@@ -226,7 +233,8 @@ let
         "pkg-26.2-v0.6" = _yUcEGVeY;
         "pkg-26.3-v0.6" = _tBPcVWlJ;
         "pkg-26.3-v0.7" = _9mexd6uA;
-        "default" = _9mexd6uA;
+        "pkg-26.4-v0.7" = _WP0DNEPl;
+        "default" = _WP0DNEPl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fishing-rod-fix";

@@ -751,6 +751,21 @@ let
             "file" = "lifesteal-neoforge-10.1.0-26.3.jar";
             "hash" = "sha512-7+BAyhhf7g+BwkLmnBMMxdTAJLfxC6z9jwl4qNwOJIgU0OAPAx0kkHc+ffv9EDFUEz5XQUSilduKIdqf6j+31Q==";
         };
+        _Q8qH8qw9 = {
+            "id" = "Q8qH8qw9";
+            "file" = "lifesteal-forge-10.1.0-26.4.jar";
+            "hash" = "sha512-PVCfUogauP3JiZSI6I4iwoMzXVlY2qzHQvRqbTBGEZShOZmg+a8Aj3yJNTspxwBntPwSj3wQ8OQ0Ij4blEUHfg==";
+        };
+        _cn9r2yBH = {
+            "id" = "cn9r2yBH";
+            "file" = "lifesteal-fabric-10.1.0-26.4.jar";
+            "hash" = "sha512-c5K3hBjpe9a9m6oXv3t6Uf57XPdZKQR+TGTh19SnGNWLT177yc3X+t5Dgvzm6IMUbmQCPFEv8yyMUoNuAN+gJQ==";
+        };
+        _HDHb41Kp = {
+            "id" = "HDHb41Kp";
+            "file" = "lifesteal-neoforge-10.1.0-26.4.jar";
+            "hash" = "sha512-PNW4M//R1VbbC4Yj26JMbsQLgVBjjbz7lRJsWnXJAbsfOsCv+o6fApTcIUNL0DhudqAis2K6AyCKundLvkxEiQ==";
+        };
     in {
         "6EQCEtue" = _6EQCEtue;
         "6mqGkzFj" = _6mqGkzFj;
@@ -902,6 +917,9 @@ let
         "NueVepAb" = _NueVepAb;
         "KQxQhAZG" = _KQxQhAZG;
         "qgGULxJr" = _qgGULxJr;
+        "Q8qH8qw9" = _Q8qH8qw9;
+        "cn9r2yBH" = _cn9r2yBH;
+        "HDHb41Kp" = _HDHb41Kp;
         "forge-1.19" = _D2MmQdrr;
         "forge-1.17.1" = _sHEnZFml;
         "forge-1.18.2" = _WnmNgt22;
@@ -924,6 +942,7 @@ let
         "forge-26.1.1" = _Qra2AeXc;
         "forge-26.1.2" = _Qra2AeXc;
         "forge-26.3" = _NueVepAb;
+        "forge-26.4" = _Q8qH8qw9;
         "fabric-1.19.2" = _35Fujleb;
         "fabric-1.19.3" = _eUpxRnUs;
         "fabric-1.18.2" = _WnmNgt22;
@@ -945,6 +964,7 @@ let
         "fabric-26.1.2" = _sGl0TfdR;
         "fabric-26.2" = _lUxZorbb;
         "fabric-26.3" = _KQxQhAZG;
+        "fabric-26.4" = _cn9r2yBH;
         "neoforge-1.20.1" = _UwnsYFu6;
         "neoforge-1.20.4" = _aztC4rxB;
         "neoforge-1.21" = _qTUvNbi7;
@@ -960,6 +980,7 @@ let
         "neoforge-26.1.2" = _iG4THDJF;
         "neoforge-26.2" = _fk4ZiddA;
         "neoforge-26.3" = _qgGULxJr;
+        "neoforge-26.4" = _HDHb41Kp;
         "pkg-2.6.0" = _6EQCEtue;
         "pkg-2.6.1" = _6mqGkzFj;
         "pkg-2.6.2" = _WIC27kBs;
@@ -1066,7 +1087,10 @@ let
         "pkg-forge-10.1.0-26.3" = _NueVepAb;
         "pkg-fabric-10.1.0-26.3" = _KQxQhAZG;
         "pkg-neoforge-10.1.0-26.3" = _qgGULxJr;
-        "default" = _qgGULxJr;
+        "pkg-forge-10.1.0-26.4" = _Q8qH8qw9;
+        "pkg-fabric-10.1.0-26.4" = _cn9r2yBH;
+        "pkg-neoforge-10.1.0-26.4" = _HDHb41Kp;
+        "default" = _HDHb41Kp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lifesteal-mian";

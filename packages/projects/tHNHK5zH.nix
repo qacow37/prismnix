@@ -316,6 +316,11 @@ let
             "file" = "simplemap-2.3.0+fabric-26.4.jar";
             "hash" = "sha512-FnRI47m8YZXj1IXNUm8KYRrtTQfA0EdybnYjSU2+QRE7IUlQeYHW7VarCE2InM7jvuuFPpviQf04Du2GlPg62A==";
         };
+        _EEQ4RJ1k = {
+            "id" = "EEQ4RJ1k";
+            "file" = "simplemap-2.3.0+neoforge-26.4.jar";
+            "hash" = "sha512-mP3ec9I4Q7CZL02pO44ExieI5bhmyG3APoDjiDEIMOttOBCzoFHyrKzw04oEjElRWvbMyT9mqrOoMvMYctlJMA==";
+        };
     in {
         "HRtLanMt" = _HRtLanMt;
         "urobR9RX" = _urobR9RX;
@@ -380,6 +385,7 @@ let
         "TfAECBdg" = _TfAECBdg;
         "20S6JZwS" = _20S6JZwS;
         "WH7fD5GW" = _WH7fD5GW;
+        "EEQ4RJ1k" = _EEQ4RJ1k;
         "neoforge-1.21.1" = _4IxvRtB3;
         "neoforge-1.20.1" = _ADIG9DiN;
         "neoforge-1.21.11" = _22DWCpwr;
@@ -388,6 +394,7 @@ let
         "neoforge-26.1" = _ENIkz66X;
         "neoforge-26.2" = _TfAECBdg;
         "neoforge-26.3" = _20S6JZwS;
+        "neoforge-26.4" = _EEQ4RJ1k;
         "fabric-1.21.1" = _HjmWfBLp;
         "fabric-1.20.1" = _WzCW41WZ;
         "fabric-1.21.11" = _vkfY5P61;
@@ -540,8 +547,8 @@ let
         "pkg-2.1.0+paper" = _LodrrdtA;
         "pkg-2.2.0" = _ZLY0oNYN;
         "pkg-2.2.0+paper" = _58nfT2nI;
-        "pkg-2.3.0" = _WH7fD5GW;
-        "default" = _WH7fD5GW;
+        "pkg-2.3.0" = _EEQ4RJ1k;
+        "default" = _EEQ4RJ1k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "velorise-simple-map";

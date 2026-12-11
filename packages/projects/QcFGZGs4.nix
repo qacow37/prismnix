@@ -371,6 +371,11 @@ let
             "file" = "spyglass-only-hud-1.3.1-26.4-snapshot-5+.jar";
             "hash" = "sha512-TtErulmOCpQ7P2B+XLtcT/0q/4saByFnbu4aPFJ9tSr0913mb7FsceWrhLsAMUsJVWYZo2DBmONUC28g8C4z0g==";
         };
+        _9gppBnSf = {
+            "id" = "9gppBnSf";
+            "file" = "spyglass-only-hud-1.3.1-26.4.jar";
+            "hash" = "sha512-uEtn0LmAm3PBAdRIuS6N4tvbhYqdVf/Q2J6YYpgKCnBhvyJmssu+7dUae/ItmQRr44JltPGs32gpfU3ag/A8Xw==";
+        };
     in {
         "PT2wb0NU" = _PT2wb0NU;
         "zIQxBgBG" = _zIQxBgBG;
@@ -446,6 +451,7 @@ let
         "zvasXwL6" = _zvasXwL6;
         "cP1YlwzG" = _cP1YlwzG;
         "hZoNHhUG" = _hZoNHhUG;
+        "9gppBnSf" = _9gppBnSf;
         "fabric-26.1-snapshot-1" = _PT2wb0NU;
         "fabric-26.1-snapshot-2" = _PT2wb0NU;
         "fabric-26.1-snapshot-3" = _PT2wb0NU;
@@ -514,6 +520,7 @@ let
         "fabric-26.4-snapshot-2" = _cP1YlwzG;
         "fabric-26.4-snapshot-3" = _cP1YlwzG;
         "fabric-26.4-snapshot-5" = _hZoNHhUG;
+        "fabric-26.4" = _9gppBnSf;
         "pkg-1.0.0" = _AULwrjkh;
         "pkg-0.1.0+1.21.11" = _zIQxBgBG;
         "pkg-0.2.0+1.21.10" = _Hagq32My;
@@ -535,8 +542,8 @@ let
         "pkg-1.2.0" = _ovs3I4Kr;
         "pkg-1.2.1" = _GWcrTxGO;
         "pkg-1.3.0" = _SJKQAIG0;
-        "pkg-1.3.1" = _hZoNHhUG;
-        "default" = _hZoNHhUG;
+        "pkg-1.3.1" = _9gppBnSf;
+        "default" = _9gppBnSf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spyglass-only-hud";

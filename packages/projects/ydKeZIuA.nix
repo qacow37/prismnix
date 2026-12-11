@@ -111,6 +111,11 @@ let
             "file" = "Veltium-0.1.22+26.3.jar";
             "hash" = "sha512-vo3B2MS1NQRosbiMdBOtgPemuqEuhd8gLcyN6PDXrx0nKXxAm3/W1uWXAgu8a8eMQJG3qDsoPZydg3is42nliw==";
         };
+        _twb8KcmY = {
+            "id" = "twb8KcmY";
+            "file" = "Veltium-0.1.23+26.4.jar";
+            "hash" = "sha512-OkQG3xsqWLJKLlRKYJ0CFs6umdxf6Nd3RH74QTrMEvbaFjuaqaTkV19mfhtc1K7nvEip72YwvI+JE3qWRMQRDg==";
+        };
     in {
         "W3EuXSRh" = _W3EuXSRh;
         "xIyqvOCP" = _xIyqvOCP;
@@ -134,6 +139,7 @@ let
         "1Sc05CEI" = _1Sc05CEI;
         "oJA6zZGA" = _oJA6zZGA;
         "auMPGzZy" = _auMPGzZy;
+        "twb8KcmY" = _twb8KcmY;
         "fabric-1.21.6" = _QXxLcrAf;
         "fabric-1.21.7" = _QXxLcrAf;
         "fabric-1.21.5" = _2H47PEBd;
@@ -151,6 +157,7 @@ let
         "fabric-26.1.2" = _1Sc05CEI;
         "fabric-26.2" = _oJA6zZGA;
         "fabric-26.3" = _auMPGzZy;
+        "fabric-26.4" = _twb8KcmY;
         "quilt-1.21" = _w2SeppbZ;
         "quilt-1.21.1" = _w2SeppbZ;
         "quilt-1.21.2" = _w2SeppbZ;
@@ -168,6 +175,7 @@ let
         "quilt-26.1.2" = _1Sc05CEI;
         "quilt-26.2" = _oJA6zZGA;
         "quilt-26.3" = _auMPGzZy;
+        "quilt-26.4" = _twb8KcmY;
         "pkg-0.1.5+1.21.7" = _W3EuXSRh;
         "pkg-0.1.5+1.21.5" = _xIyqvOCP;
         "pkg-0.1.6+1.21.8" = _hNSr2bAL;
@@ -190,7 +198,8 @@ let
         "pkg-0.1.20+26.1.2" = _1Sc05CEI;
         "pkg-0.1.21+26.2" = _oJA6zZGA;
         "pkg-0.1.22+26.3" = _auMPGzZy;
-        "default" = _auMPGzZy;
+        "pkg-0.1.23+26.4" = _twb8KcmY;
+        "default" = _twb8KcmY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "veltium";

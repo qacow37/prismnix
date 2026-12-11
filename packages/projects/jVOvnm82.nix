@@ -21,11 +21,17 @@ let
             "file" = "3D Door, Trapdoor.zip";
             "hash" = "sha512-EvLG13Th0heGlHC/d/0zUfA+xn6eobEt9HmRqhoajA0Objde12nKUFKZDwhxKLGgT4xts7Qx4y3N/0CQMgb4AQ==";
         };
+        _ChlC3Wrn = {
+            "id" = "ChlC3Wrn";
+            "file" = "3D Door.zip";
+            "hash" = "sha512-NKdi8gnYPlKZLurc3eEY8PI2xmUWyXJuqP9wSzCIz2AQxyMBm8GOf06V7Ka1+ELtGrG1n5G1pIzcMxXfirukHQ==";
+        };
     in {
         "9lYJCdzH" = _9lYJCdzH;
         "nYnzrYYm" = _nYnzrYYm;
         "3BMLAOuf" = _3BMLAOuf;
         "gZBudfGU" = _gZBudfGU;
+        "ChlC3Wrn" = _ChlC3Wrn;
         "minecraft-1.21" = _9lYJCdzH;
         "minecraft-1.21.1" = _9lYJCdzH;
         "minecraft-1.21.2" = _9lYJCdzH;
@@ -43,11 +49,13 @@ let
         "minecraft-26.1.2" = _3BMLAOuf;
         "minecraft-26.2" = _3BMLAOuf;
         "minecraft-26.3" = _gZBudfGU;
+        "minecraft-26.4" = _ChlC3Wrn;
         "pkg-1.0" = _9lYJCdzH;
         "pkg-2.0" = _nYnzrYYm;
         "pkg-3.0" = _3BMLAOuf;
         "pkg-4.0" = _gZBudfGU;
-        "default" = _gZBudfGU;
+        "pkg-5.0" = _ChlC3Wrn;
+        "default" = _ChlC3Wrn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "3d-door-trapdoor";

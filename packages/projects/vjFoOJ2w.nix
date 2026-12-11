@@ -21,20 +21,26 @@ let
             "file" = "disarmtripwires-1.18.2-40.3.0-1.0.jar";
             "hash" = "sha512-XTzeCFzZe+HSzyHwFFw7pJiXlrFOlf65pl9+DHETL4qfQbJLqYkvw9Vv6aC4WSoVATl4rXHYHGWWeZiBIOexRA==";
         };
+        _O0rbDeDI = {
+            "id" = "O0rbDeDI";
+            "file" = "Shears Disable Tripwires Again-1.20.1-47.4.0-1.2.0.jar";
+            "hash" = "sha512-qh4FlgSlh2HKnsN+JVvfwZWTyO7OjA4uheqjpFVnWd8Xt3hnyqosw+W/Iwa1e/zAIzJomHnO4tMG58O48Hialw==";
+        };
     in {
         "u75VcfWq" = _u75VcfWq;
         "5yVZbDXs" = _5yVZbDXs;
         "W296YIdN" = _W296YIdN;
         "gIDBx8Ha" = _gIDBx8Ha;
+        "O0rbDeDI" = _O0rbDeDI;
         "forge-1.19.2" = _u75VcfWq;
         "forge-1.19.3" = _u75VcfWq;
         "forge-1.19.4" = _u75VcfWq;
-        "forge-1.20.1" = _5yVZbDXs;
-        "forge-1.20.2" = _5yVZbDXs;
-        "forge-1.20.3" = _5yVZbDXs;
-        "forge-1.20.4" = _5yVZbDXs;
-        "forge-1.20.5" = _5yVZbDXs;
-        "forge-1.20.6" = _5yVZbDXs;
+        "forge-1.20.1" = _O0rbDeDI;
+        "forge-1.20.2" = _O0rbDeDI;
+        "forge-1.20.3" = _O0rbDeDI;
+        "forge-1.20.4" = _O0rbDeDI;
+        "forge-1.20.5" = _O0rbDeDI;
+        "forge-1.20.6" = _O0rbDeDI;
         "forge-1.21" = _W296YIdN;
         "forge-1.21.1" = _W296YIdN;
         "forge-1.21.2" = _W296YIdN;
@@ -44,10 +50,10 @@ let
         "forge-1.18" = _gIDBx8Ha;
         "forge-1.18.2" = _gIDBx8Ha;
         "pkg-1.19" = _u75VcfWq;
-        "pkg-1.20" = _5yVZbDXs;
+        "pkg-1.20" = _O0rbDeDI;
         "pkg-1.21" = _W296YIdN;
         "pkg-1.18.2" = _gIDBx8Ha;
-        "default" = _gIDBx8Ha;
+        "default" = _O0rbDeDI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shears-disables-string-again";

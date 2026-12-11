@@ -6671,6 +6671,31 @@ let
             "file" = "ipla-mc26.3-neoforge-6.6.1.jar";
             "hash" = "sha512-RuJlOtDddyH/ivTRPfOi7ZZFjBBZOlzf51XcUaRA73BXzOWgg3q8iLCeWQHrgUmno69kLFs8OYjtOtJ0Qgrzbg==";
         };
+        _PQDae9CV = {
+            "id" = "PQDae9CV";
+            "file" = "ipla-mc1.18.2-fabric-6.6.2.jar";
+            "hash" = "sha512-fV3xUsio3qLl5b8MUBm4F3JIxqYYc4ZG6nlZojC7Re0Z6/xnRDoxjD5E9vqHm1+LFQhj4LAKIWMv9d1ERYg+4Q==";
+        };
+        _S2tI3Gdc = {
+            "id" = "S2tI3Gdc";
+            "file" = "ipla-mc1.18.2-forge-6.6.2.jar";
+            "hash" = "sha512-suyBN06wC3z4obv/fTP3+a+l791GZa2pDPcbySIG/fcYbMmwS62Pqi5PkVIb5VUKBYgNkj5J3SUGMTFc5DLmUg==";
+        };
+        _6wBwRHPr = {
+            "id" = "6wBwRHPr";
+            "file" = "ipla-mc1.19.2-fabric-6.6.2.jar";
+            "hash" = "sha512-HJLouZz2oDG1xvml4bbVNZa9+84f2iduzF9cVdEqHkS54b8EU/eQ3QRy20qaGswwNIw2xLbfM2ajeFJ+UxqY+g==";
+        };
+        _GGmlFYyF = {
+            "id" = "GGmlFYyF";
+            "file" = "ipla-mc1.19.2-forge-6.6.2.jar";
+            "hash" = "sha512-r4SNulOj424sANg9xrFdgcvP0lKWwsfdjXd3AZWXsBKyfveKYa6rrmj6GUVzIrNoET/oR7PUnR+VG2P7/JrHsg==";
+        };
+        _cf4APjfV = {
+            "id" = "cf4APjfV";
+            "file" = "ipla-mc1.21.7-neoforge-6.6.2.jar";
+            "hash" = "sha512-6Iu4iLd6ZkYwiuhnK2Iuos5Y5FYke6vIssRYQACYdZgv+51EyUnaVs/zahM6MrJYgEw7GzOUEAvmrOIZ8SCCRQ==";
+        };
     in {
         "AuDWB07b" = _AuDWB07b;
         "W3gfuFyW" = _W3gfuFyW;
@@ -8006,16 +8031,21 @@ let
         "8RvrvLFT" = _8RvrvLFT;
         "N9lV9tpv" = _N9lV9tpv;
         "LdgKaVgC" = _LdgKaVgC;
-        "forge-1.19.2" = _8WW7O5gP;
+        "PQDae9CV" = _PQDae9CV;
+        "S2tI3Gdc" = _S2tI3Gdc;
+        "6wBwRHPr" = _6wBwRHPr;
+        "GGmlFYyF" = _GGmlFYyF;
+        "cf4APjfV" = _cf4APjfV;
+        "forge-1.19.2" = _GGmlFYyF;
         "forge-1.19.4" = _nRgf9cCU;
         "forge-1.20.1" = _K63WdVLN;
-        "forge-1.18.2" = _VP4aonGR;
-        "fabric-1.19.2" = _1kwP0nq0;
+        "forge-1.18.2" = _S2tI3Gdc;
+        "fabric-1.19.2" = _6wBwRHPr;
         "fabric-1.19.4" = _UVgOIuOy;
         "fabric-1.20.1" = _bR54dlbX;
         "fabric-1.20.4" = _2O0MPWHS;
         "fabric-1.21" = _yXXQMkM4;
-        "fabric-1.18.2" = _GhtCBot1;
+        "fabric-1.18.2" = _PQDae9CV;
         "fabric-1.21.1" = _TOMghj6G;
         "fabric-1.21.3" = _Scdy548u;
         "fabric-1.21.4" = _ezaUBzRB;
@@ -8038,7 +8068,7 @@ let
         "neoforge-1.21.4" = _QYI5cHnT;
         "neoforge-1.21.5" = _VbjOG9cA;
         "neoforge-1.21.6" = _6f9UiOMu;
-        "neoforge-1.21.7" = _h54dwrDl;
+        "neoforge-1.21.7" = _cf4APjfV;
         "neoforge-1.21.8" = _QqLlp377;
         "neoforge-1.21.9" = _grAvVNrj;
         "neoforge-1.21.10" = _8LtiQN0b;
@@ -8092,7 +8122,8 @@ let
         "pkg-6.5.6" = _JqaX5meL;
         "pkg-6.6.0" = _cUp9IQpc;
         "pkg-6.6.1" = _LdgKaVgC;
-        "default" = _LdgKaVgC;
+        "pkg-6.6.2" = _cf4APjfV;
+        "default" = _cf4APjfV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ipla";

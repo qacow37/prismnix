@@ -276,6 +276,11 @@ let
             "file" = "configlibtxf-26.4-2.0.5-neoforge.jar";
             "hash" = "sha512-m1SOuG4te3eo6MykyxToH9+Egj7hLSG+L56Z8JSWQXKi6kLph/4cViaeiPow14uuny7fsEI3r5RaZclIUkLg3Q==";
         };
+        _P05VT8Hh = {
+            "id" = "P05VT8Hh";
+            "file" = "configlibtxf-26.4-2.0.5-forge.jar";
+            "hash" = "sha512-CRz/DhH+JmvqaGMWKZfP2bWwUUAS6QtD+yF/KD12Vc/MloO+jADkah5ShNIIm3qh+C374T9Yyp0RfYr7XQE8Kg==";
+        };
     in {
         "7tCzJojf" = _7tCzJojf;
         "uWfBUkqq" = _uWfBUkqq;
@@ -332,6 +337,7 @@ let
         "xQsjaxHn" = _xQsjaxHn;
         "3EuYzvjR" = _3EuYzvjR;
         "DSjQXjdF" = _DSjQXjdF;
+        "P05VT8Hh" = _P05VT8Hh;
         "fabric-26.1" = _7jCeLfsG;
         "fabric-26.1.1" = _7jCeLfsG;
         "fabric-26.1.2" = _7jCeLfsG;
@@ -364,6 +370,7 @@ let
         "forge-1.21.11" = _a5oOMmJ3;
         "forge-26.2" = _qnmwWeS3;
         "forge-26.3" = _xQsjaxHn;
+        "forge-26.4" = _P05VT8Hh;
         "neoforge-26.1" = _kITreaRl;
         "neoforge-26.1.1" = _kITreaRl;
         "neoforge-26.1.2" = _kITreaRl;
@@ -428,7 +435,8 @@ let
         "pkg-26.3-2.0.5-forge" = _xQsjaxHn;
         "pkg-26.4-2.0.5-fabric" = _3EuYzvjR;
         "pkg-26.4-2.0.5-neoforge" = _DSjQXjdF;
-        "default" = _DSjQXjdF;
+        "pkg-26.4-2.0.5-forge" = _P05VT8Hh;
+        "default" = _P05VT8Hh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "configlib-txf";

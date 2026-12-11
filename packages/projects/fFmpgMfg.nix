@@ -171,6 +171,26 @@ let
             "file" = "PinTooltips-1.21.1-Fabric-2.3.1.jar";
             "hash" = "sha512-PewmZEbPvS2TxxKJ2NDNLtKWPf/QNT1zRgHvTCj7Nr5lL3kF/xo4Ru1KYI83tV1PusdzetPYAm0bQGAGHgBfXA==";
         };
+        _4KXVt1wx = {
+            "id" = "4KXVt1wx";
+            "file" = "PinTooltips-mc26.1-Fabric-26.0.4.jar";
+            "hash" = "sha512-obVb9jdpnq70xFaC6cufWVQmjdumBwBM17Am8eUesYjGgovjMe5aaxYE6dnYR13tBXMkxQ5S3RBXjGWJvQsH4A==";
+        };
+        _Jl8RZfVJ = {
+            "id" = "Jl8RZfVJ";
+            "file" = "PinTooltips-mc26.1.2-NeoForge-26.0.4.jar";
+            "hash" = "sha512-vMFBxUuRIE3LmYyL8yYMgYx/l0kJ15PH94iiJ7YefiO6PaYCqJ1FSRkGYtlyNqOZzt/sOTIrWBfBvjn/3yhmeg==";
+        };
+        _358UTWVw = {
+            "id" = "358UTWVw";
+            "file" = "PinTooltips-mc26.3-Fabric-26.3.0.jar";
+            "hash" = "sha512-Y4vIu7bzChPdV9j8/N8dpVAXSvcLfknjh2hPd4QYVBa2mHXOn1GgdWx26dzYgQjFpaBna9cP6lskNMdFF7x35Q==";
+        };
+        _am3tfwtC = {
+            "id" = "am3tfwtC";
+            "file" = "PinTooltips-mc26.2-Fabric-26.2.0.jar";
+            "hash" = "sha512-ZtRlKDrDPVqE2ZU+tVY8sz2Hge61DNjo4OIgzpFusBr2x+zOtiwHP5zE0/gPnAnwvWCXKG50rNKSBYy260ovlw==";
+        };
     in {
         "RH8eLE50" = _RH8eLE50;
         "7TJGqQwW" = _7TJGqQwW;
@@ -206,22 +226,30 @@ let
         "tDJ85V3a" = _tDJ85V3a;
         "3VwfjBqm" = _3VwfjBqm;
         "ETEfRHFM" = _ETEfRHFM;
+        "4KXVt1wx" = _4KXVt1wx;
+        "Jl8RZfVJ" = _Jl8RZfVJ;
+        "358UTWVw" = _358UTWVw;
+        "am3tfwtC" = _am3tfwtC;
         "fabric-1.20.1" = _K8t5Rhle;
         "fabric-1.21.1" = _ETEfRHFM;
-        "fabric-26.1" = _3VwfjBqm;
-        "fabric-26.1.1" = _3VwfjBqm;
-        "fabric-26.1.2" = _3VwfjBqm;
+        "fabric-26.1" = _4KXVt1wx;
+        "fabric-26.1.1" = _4KXVt1wx;
+        "fabric-26.1.2" = _4KXVt1wx;
+        "fabric-26.3" = _358UTWVw;
+        "fabric-26.2" = _am3tfwtC;
         "quilt-1.20.1" = _K8t5Rhle;
         "quilt-1.21.1" = _ETEfRHFM;
-        "quilt-26.1" = _3VwfjBqm;
-        "quilt-26.1.1" = _3VwfjBqm;
-        "quilt-26.1.2" = _3VwfjBqm;
+        "quilt-26.1" = _4KXVt1wx;
+        "quilt-26.1.1" = _4KXVt1wx;
+        "quilt-26.1.2" = _4KXVt1wx;
+        "quilt-26.3" = _358UTWVw;
+        "quilt-26.2" = _am3tfwtC;
         "forge-1.20.1" = _q31LJmbe;
         "neoforge-1.20.1" = _q31LJmbe;
         "neoforge-1.21.1" = _aaaBtx8Z;
-        "neoforge-26.1" = _tDJ85V3a;
-        "neoforge-26.1.1" = _tDJ85V3a;
-        "neoforge-26.1.2" = _tDJ85V3a;
+        "neoforge-26.1" = _Jl8RZfVJ;
+        "neoforge-26.1.1" = _Jl8RZfVJ;
+        "neoforge-26.1.2" = _Jl8RZfVJ;
         "pkg-1.0.0+fabric" = _RH8eLE50;
         "pkg-1.0.0+forge" = _7TJGqQwW;
         "pkg-1.1.0+fabric" = _hRXImkCS;
@@ -256,7 +284,11 @@ let
         "pkg-26.0.2+neoforge" = _tDJ85V3a;
         "pkg-26.0.3+fabric" = _3VwfjBqm;
         "pkg-2.3.1+fabric" = _ETEfRHFM;
-        "default" = _ETEfRHFM;
+        "pkg-26.0.4+fabric" = _4KXVt1wx;
+        "pkg-26.0.4+neoforge" = _Jl8RZfVJ;
+        "pkg-26.3.0+fabric" = _358UTWVw;
+        "pkg-26.2.0+fabric" = _am3tfwtC;
+        "default" = _am3tfwtC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pin-tooltips";

@@ -326,6 +326,26 @@ let
             "file" = "optimizedcushionsbackport-fabric-mc26.1.2-1.3.2.jar";
             "hash" = "sha512-NqBQmhZeFTMOfkNOJyQCkfyR1h82WQjO9c9H3WnvXuIfRPzlq63Yz2hGqq4YEZKhzAgGUP6ycYU9MCrnE+PE1w==";
         };
+        _i8MpPrKD = {
+            "id" = "i8MpPrKD";
+            "file" = "optimizedcushions-neoforge-mc26.3-1.3.3.jar";
+            "hash" = "sha512-qiN0gM5MeiYG+8fSSqiUvPKeuWocZDiuLu89CK4DtKITh41+uWZjSYslrBYm5YaWjyEz3RxujTcivieUyTxaJg==";
+        };
+        _vig4gS3w = {
+            "id" = "vig4gS3w";
+            "file" = "optimizedcushions-neoforge-mc26.4-1.3.3.jar";
+            "hash" = "sha512-5jsIS/0eEV998r+qYWyqBCHZ9gqXansxmATrAC7JHNH887xN5Wpy+ZyC91FLFR4vUzU4yVHFhRyXsL3sLlaRcg==";
+        };
+        _ZAHGbQtd = {
+            "id" = "ZAHGbQtd";
+            "file" = "optimizedcushions-fabric-mc26.3-1.3.3.jar";
+            "hash" = "sha512-pqg4ixvmnE9VSmgCdkYskrbDvYjao7+WfjvD+8eQbGOExOCi81ryhHj8v53ZLsv7IvdotY2K+IvECS7xKUtv1g==";
+        };
+        _aCYlaU4O = {
+            "id" = "aCYlaU4O";
+            "file" = "optimizedcushions-fabric-mc26.4-1.3.3.jar";
+            "hash" = "sha512-9spFe2ZZ2+rQ5xZZGWfHceyE369qlDq5pqa3tcUjlJ44mzFrXte+fnkJRgvLpLLG9o7y6CuMH3LvFrrazFJimA==";
+        };
     in {
         "WX1hFA0E" = _WX1hFA0E;
         "6tPQaSV2" = _6tPQaSV2;
@@ -392,18 +412,24 @@ let
         "rxWW12ZK" = _rxWW12ZK;
         "U36Rkjyp" = _U36Rkjyp;
         "4P8gyOPV" = _4P8gyOPV;
+        "i8MpPrKD" = _i8MpPrKD;
+        "vig4gS3w" = _vig4gS3w;
+        "ZAHGbQtd" = _ZAHGbQtd;
+        "aCYlaU4O" = _aCYlaU4O;
         "fabric-26.3-snapshot-3" = _WX1hFA0E;
-        "fabric-26.3" = _jNA2Ajat;
+        "fabric-26.3" = _ZAHGbQtd;
         "fabric-26.1.2" = _4P8gyOPV;
         "fabric-26.2" = _EKNDeyNN;
         "fabric-1.21.11" = _iNX68Z87;
         "fabric-1.20.1" = _rxWW12ZK;
         "fabric-1.21.1" = _PBrjcHNe;
-        "neoforge-26.3" = _OqItKHGF;
+        "fabric-26.4" = _aCYlaU4O;
+        "neoforge-26.3" = _i8MpPrKD;
         "neoforge-1.21.11" = _RXz12LU1;
         "neoforge-26.2" = _raoiQwdp;
         "neoforge-1.21.1" = _U36Rkjyp;
         "neoforge-26.1.2" = _doGSQFRx;
+        "neoforge-26.4" = _vig4gS3w;
         "pkg-0.1.0" = _WX1hFA0E;
         "pkg-1.0.0" = _IzpsWhe4;
         "pkg-1.1.0" = _f3gRf3C2;
@@ -411,7 +437,8 @@ let
         "pkg-1.3.0" = _q7qrSMrq;
         "pkg-1.3.1" = _vakHtuIa;
         "pkg-1.3.2" = _4P8gyOPV;
-        "default" = _4P8gyOPV;
+        "pkg-1.3.3" = _aCYlaU4O;
+        "default" = _aCYlaU4O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "optimized-cushions";

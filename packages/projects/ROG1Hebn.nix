@@ -96,6 +96,11 @@ let
             "file" = "SpawnEggDrops_v1.4.2.jar";
             "hash" = "sha512-EvhZuEx8RvdRbHfL42faxaMmFVQlq0scKahZs+uxvK2xmJR8naG7u3ihBrCqFwMC+Ewdc82GkydL45Qj2mJf5w==";
         };
+        _v1m52hzB = {
+            "id" = "v1m52hzB";
+            "file" = "SpawnEggDrops_v1.4.3.jar";
+            "hash" = "sha512-89N5MxCZqsMLePcc88ppS/r4C+EM9isPtLE73ryHS7MsXVZCNB4hUjTrXmDgRkMWqYUGw9WYyizkUXecvGbNog==";
+        };
     in {
         "kRbtBm8Z" = _kRbtBm8Z;
         "jYQeXpqs" = _jYQeXpqs;
@@ -116,6 +121,7 @@ let
         "qIShe02p" = _qIShe02p;
         "djxWETRA" = _djxWETRA;
         "cGwJY540" = _cGwJY540;
+        "v1m52hzB" = _v1m52hzB;
         "bukkit-1.21" = _qIShe02p;
         "bukkit-1.21.1" = _qIShe02p;
         "bukkit-1.21.2" = _qIShe02p;
@@ -133,6 +139,7 @@ let
         "bukkit-26.1.2" = _9a7f4xyF;
         "bukkit-26.2" = _djxWETRA;
         "bukkit-26.3" = _cGwJY540;
+        "bukkit-26.4" = _v1m52hzB;
         "paper-1.21" = _qIShe02p;
         "paper-1.21.1" = _qIShe02p;
         "paper-1.21.2" = _qIShe02p;
@@ -150,6 +157,7 @@ let
         "paper-26.1.2" = _9a7f4xyF;
         "paper-26.2" = _djxWETRA;
         "paper-26.3" = _cGwJY540;
+        "paper-26.4" = _v1m52hzB;
         "spigot-1.21" = _qIShe02p;
         "spigot-1.21.1" = _qIShe02p;
         "spigot-1.21.2" = _qIShe02p;
@@ -167,6 +175,7 @@ let
         "spigot-26.1.2" = _9a7f4xyF;
         "spigot-26.2" = _djxWETRA;
         "spigot-26.3" = _cGwJY540;
+        "spigot-26.4" = _v1m52hzB;
         "folia-1.21" = _qIShe02p;
         "folia-1.21.1" = _qIShe02p;
         "folia-1.21.2" = _qIShe02p;
@@ -184,6 +193,7 @@ let
         "folia-26.1.2" = _9a7f4xyF;
         "folia-26.2" = _djxWETRA;
         "folia-26.3" = _cGwJY540;
+        "folia-26.4" = _v1m52hzB;
         "pkg-v1.0" = _kRbtBm8Z;
         "pkg-v1.0.1" = _jYQeXpqs;
         "pkg-v1.1" = _5poaSFBI;
@@ -201,7 +211,8 @@ let
         "pkg-v1.4" = _qIShe02p;
         "pkg-v1.4.1" = _djxWETRA;
         "pkg-v1.4.2" = _cGwJY540;
-        "default" = _cGwJY540;
+        "pkg-v1.4.3" = _v1m52hzB;
+        "default" = _v1m52hzB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spawneggdrops";

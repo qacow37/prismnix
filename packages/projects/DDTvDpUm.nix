@@ -791,6 +791,11 @@ let
             "file" = "better_carpets-1.2.0-mc26.3.zip";
             "hash" = "sha512-U/uqzLvo87vFDgf+yxQruH0Ih7m6wVlptMbVIzNpQZEGHvq5p/d8+AtVjirYLqraDuuRRGKkYgYDPh1W7IBAyA==";
         };
+        _FF11hxVo = {
+            "id" = "FF11hxVo";
+            "file" = "Better Carpets 1.2.0 MC26.4.zip";
+            "hash" = "sha512-zJOB6i7HlIl3ealroyiyCoBOhmZvcP6WuJfZa4INnv20OLGUErqpb79fl2MJegm3tN/N7QTvpQiSoUojkvG78w==";
+        };
     in {
         "Eqq0lHLT" = _Eqq0lHLT;
         "XNN3rBkd" = _XNN3rBkd;
@@ -950,6 +955,7 @@ let
         "EKtG0NBM" = _EKtG0NBM;
         "l54KYTlI" = _l54KYTlI;
         "KFs1bWct" = _KFs1bWct;
+        "FF11hxVo" = _FF11hxVo;
         "minecraft-1.19.4" = _jp2zpaIX;
         "minecraft-1.19.3" = _6WgG9RQA;
         "minecraft-1.19" = _B7nDNvl4;
@@ -1001,6 +1007,7 @@ let
         "minecraft-26.1" = _jJpL7Hpl;
         "minecraft-26.2" = _l54KYTlI;
         "minecraft-26.3" = _KFs1bWct;
+        "minecraft-26.4" = _FF11hxVo;
         "pkg-0.1" = _iAQfRuP3;
         "pkg-1.0" = _hDH8kY2F;
         "pkg-1.1.0-mc.1.13" = _ad3DrJ3r;
@@ -1105,7 +1112,8 @@ let
         "pkg-1.2.0-mc26.1.2" = _EKtG0NBM;
         "pkg-1.2.0-mc26.2" = _l54KYTlI;
         "pkg-1.2.0-mc26.3" = _KFs1bWct;
-        "default" = _KFs1bWct;
+        "pkg-1.2.0-mc26.4" = _FF11hxVo;
+        "default" = _FF11hxVo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-carpets";

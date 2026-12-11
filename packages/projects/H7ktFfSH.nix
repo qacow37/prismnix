@@ -76,6 +76,46 @@ let
             "file" = "darkwindowbar-2.0.0+26.4-fabric.jar";
             "hash" = "sha512-dGDpdxkDm76mRr2477smLpcaqeazuEoSl5M8PR4UzYgfIYBLgyyjA6ieESI7MW+++5qTQZsckq1Bl8+GqRHDVg==";
         };
+        _d94g9i21 = {
+            "id" = "d94g9i21";
+            "file" = "darkwindowbar-2.1.0+1.20.1-forge.jar";
+            "hash" = "sha512-pQ3VvIJ5eIawPCSqATGy+IpBSAV6+OJBXuDp0YNJdM4dQouQijSLVL3T2Y9ukfD2GCSAbM1ujv6msoZ788szWA==";
+        };
+        _K5IlgPjo = {
+            "id" = "K5IlgPjo";
+            "file" = "darkwindowbar-2.1.0+1.21.1-neoforge.jar";
+            "hash" = "sha512-Yq0IjigZbm86an2oN4uHO5T+VEvB9lQL1GGPXwWLjtelEawvQaoWnia6MZB2MC1uv0f5bZN/d4n70t1RweUmrQ==";
+        };
+        _NAjaFr0p = {
+            "id" = "NAjaFr0p";
+            "file" = "darkwindowbar-2.1.0+26.4-fabric.jar";
+            "hash" = "sha512-ICVrx9+eCpgW+8XiBBVOk1/ZSmCpt0XSemDklhBQ5/K4wL1PUgD461/NpDGe3ZwOVMy+I2UPpDYVpLMVectGrA==";
+        };
+        _uBaq9ZnZ = {
+            "id" = "uBaq9ZnZ";
+            "file" = "darkwindowbar-2.1.0+26.1.2-fabric.jar";
+            "hash" = "sha512-chr8i256QLLISXL0oubs8ooIG8oZWKu0xVDLPfsDXOqfEMfeCxDUCxisPBOh6LWKd8SCmNUJNn2Vwuzxdur3MA==";
+        };
+        _n4uPSvXT = {
+            "id" = "n4uPSvXT";
+            "file" = "darkwindowbar-2.1.0+1.21.1-fabric.jar";
+            "hash" = "sha512-x0zouJ3ALh2iDYCQP46bE6IcrDaB3079tsO1n6TbJp6TeBTkLiDghqgXOW0Ox+mAwxY1lbqc4I12omTo9nm/JQ==";
+        };
+        _Oj8y9NHt = {
+            "id" = "Oj8y9NHt";
+            "file" = "darkwindowbar-2.1.0+26.1.2-neoforge.jar";
+            "hash" = "sha512-FTLYtvkF2+63sXHdV/iifjgczeB9ZdU06eJe1skGzl5cI2u+ViZ315nD7Tp8uL89PoRl/gfAbV68JPdU5q/q5w==";
+        };
+        _DUGU5x52 = {
+            "id" = "DUGU5x52";
+            "file" = "darkwindowbar-2.1.0+1.20.1-fabric.jar";
+            "hash" = "sha512-bSD2D01DM3zVCuXjVdSCAiLCxIX15s/4M0low5yHwQQWJTjcVfNeJIyEWBJ53K1+f6CV4wRfA65G7M/kCuz/Qg==";
+        };
+        _ciP6HFcq = {
+            "id" = "ciP6HFcq";
+            "file" = "darkwindowbar-2.1.0+26.4-neoforge.jar";
+            "hash" = "sha512-wk7zERWXRy/tGpNJPCfI6Fs5LMSu89PmDJbdrIlYu6H5A6RdVsPmvpmDl4jaCqIqYkCVMzvENRfD+Q3GL5IqFw==";
+        };
     in {
         "DUBcnLqI" = _DUBcnLqI;
         "EAP4MoR7" = _EAP4MoR7;
@@ -92,19 +132,27 @@ let
         "z4qqlt1n" = _z4qqlt1n;
         "Lu75zFNW" = _Lu75zFNW;
         "z6vqvNvA" = _z6vqvNvA;
+        "d94g9i21" = _d94g9i21;
+        "K5IlgPjo" = _K5IlgPjo;
+        "NAjaFr0p" = _NAjaFr0p;
+        "uBaq9ZnZ" = _uBaq9ZnZ;
+        "n4uPSvXT" = _n4uPSvXT;
+        "Oj8y9NHt" = _Oj8y9NHt;
+        "DUGU5x52" = _DUGU5x52;
+        "ciP6HFcq" = _ciP6HFcq;
         "forge-1.20" = _DUBcnLqI;
-        "forge-1.20.1" = _LbwWuzWK;
+        "forge-1.20.1" = _d94g9i21;
         "fabric-1.20" = _EAP4MoR7;
-        "fabric-1.20.1" = _QYgsQrme;
-        "fabric-1.21.1" = _rYz3tJf6;
+        "fabric-1.20.1" = _DUGU5x52;
+        "fabric-1.21.1" = _n4uPSvXT;
         "fabric-1.21.4" = _qjIoXoWW;
         "fabric-1.21.7" = _fYcNLq71;
         "fabric-1.21.5" = _3VT37L8v;
-        "fabric-26.1.2" = _pSvTFtQg;
-        "fabric-26.4" = _z6vqvNvA;
-        "neoforge-1.21.1" = _UcY0pbkW;
-        "neoforge-26.4" = _z4qqlt1n;
-        "neoforge-26.1.2" = _Lu75zFNW;
+        "fabric-26.1.2" = _uBaq9ZnZ;
+        "fabric-26.4" = _NAjaFr0p;
+        "neoforge-1.21.1" = _K5IlgPjo;
+        "neoforge-26.4" = _ciP6HFcq;
+        "neoforge-26.1.2" = _Oj8y9NHt;
         "pkg-forge-1.20.1-1.0.0" = _DUBcnLqI;
         "pkg-fabric-1.20.1-1.0.0" = _EAP4MoR7;
         "pkg-neoforge-1.21.1-1.0.0" = _W4Al2lHo;
@@ -120,7 +168,15 @@ let
         "pkg-2.0.0+26.4-neoforge" = _z4qqlt1n;
         "pkg-2.0.0+26.1.2-neoforge" = _Lu75zFNW;
         "pkg-2.0.0+26.4-fabric" = _z6vqvNvA;
-        "default" = _z6vqvNvA;
+        "pkg-2.1.0+1.20.1-forge" = _d94g9i21;
+        "pkg-2.1.0+1.21.1-neoforge" = _K5IlgPjo;
+        "pkg-2.1.0+26.4-fabric" = _NAjaFr0p;
+        "pkg-2.1.0+26.1.2-fabric" = _uBaq9ZnZ;
+        "pkg-2.1.0+1.21.1-fabric" = _n4uPSvXT;
+        "pkg-2.1.0+26.1.2-neoforge" = _Oj8y9NHt;
+        "pkg-2.1.0+1.20.1-fabric" = _DUGU5x52;
+        "pkg-2.1.0+26.4-neoforge" = _ciP6HFcq;
+        "default" = _ciP6HFcq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dark-window-bar";

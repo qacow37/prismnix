@@ -41,6 +41,11 @@ let
             "file" = "easyreplant-forge-1.21-1.21.1.jar";
             "hash" = "sha512-bzGHOwsbIbFD2+h6VggYj2V1n8CM/xoZDSQn/ZZd+I4gJFImDJaWol39WEt8tJLThMuqiEze5WoxxH3kXVHeBw==";
         };
+        _nfXPEc11 = {
+            "id" = "nfXPEc11";
+            "file" = "easyreplant-26.4.jar";
+            "hash" = "sha512-uIjGVEIxZIVbw10iX3uMVZvxLa/y/lYZPgDrnNEopCpqD65pA4Etw7ahE5IdCE4K3OgxVr17wKEAFq5W2uEgEg==";
+        };
     in {
         "wX8Z1NdM" = _wX8Z1NdM;
         "bLVTr5Hc" = _bLVTr5Hc;
@@ -50,6 +55,7 @@ let
         "eo9UxzzK" = _eo9UxzzK;
         "Lbi8X7DS" = _Lbi8X7DS;
         "N8l10NLg" = _N8l10NLg;
+        "nfXPEc11" = _nfXPEc11;
         "fabric-1.21" = _wX8Z1NdM;
         "fabric-1.21.1" = _wX8Z1NdM;
         "fabric-1.21.2" = _bLVTr5Hc;
@@ -67,6 +73,7 @@ let
         "fabric-26.1.2" = _ULGmKfew;
         "fabric-26.2" = _ULGmKfew;
         "fabric-26.3" = _eo9UxzzK;
+        "fabric-26.4" = _nfXPEc11;
         "forge-1.20.4" = _Lbi8X7DS;
         "forge-1.21" = _N8l10NLg;
         "forge-1.21.1" = _N8l10NLg;
@@ -77,7 +84,8 @@ let
         "pkg-26.1-26.2" = _ULGmKfew;
         "pkg-26.3" = _eo9UxzzK;
         "pkg-1.20.4" = _Lbi8X7DS;
-        "default" = _N8l10NLg;
+        "pkg-26.4" = _nfXPEc11;
+        "default" = _nfXPEc11;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easyreplant";

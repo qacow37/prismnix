@@ -141,6 +141,11 @@ let
             "file" = "DirTNT-1.9.0-26.3.jar";
             "hash" = "sha512-Rqfwcr07Bb9fy8JJNv87FYPICuHY3D8j+ceU8aGBjqctxrAKTKbQlPwUK7zfowGo/fNU12oR8g3/mMh8X9XBYA==";
         };
+        _77vFCigU = {
+            "id" = "77vFCigU";
+            "file" = "DirTNT-1.10.0-26.4.jar";
+            "hash" = "sha512-el8dVdmAf2Y6i6twa/YqCmCZ3hXKPZnIOiqlKpKNJvwvGqdaHE00NZZZ7/IP/PolvoK2xDZBZtbWC6Uo7U1KDA==";
+        };
     in {
         "8PY7gtfs" = _8PY7gtfs;
         "3aRv46Gs" = _3aRv46Gs;
@@ -170,6 +175,7 @@ let
         "vXRtVtOm" = _vXRtVtOm;
         "o3A29HiG" = _o3A29HiG;
         "DgEmI8w5" = _DgEmI8w5;
+        "77vFCigU" = _77vFCigU;
         "fabric-1.16" = _C3mzZAKW;
         "fabric-1.16.1" = _C3mzZAKW;
         "fabric-1.16.2" = _C3mzZAKW;
@@ -209,6 +215,7 @@ let
         "fabric-26.1.2" = _cFEKodQE;
         "fabric-26.2" = _o3A29HiG;
         "fabric-26.3" = _DgEmI8w5;
+        "fabric-26.4" = _77vFCigU;
         "pkg-1.0-1.16" = _8PY7gtfs;
         "pkg-1.0-1.17" = _3aRv46Gs;
         "pkg-1.1-1.16" = _wsBpRN3j;
@@ -232,7 +239,8 @@ let
         "pkg-1.8.0" = _vXRtVtOm;
         "pkg-1.8.1" = _o3A29HiG;
         "pkg-1.9.0" = _DgEmI8w5;
-        "default" = _DgEmI8w5;
+        "pkg-1.10.0" = _77vFCigU;
+        "default" = _77vFCigU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dirtnt";

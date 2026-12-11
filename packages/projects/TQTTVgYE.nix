@@ -671,6 +671,46 @@ let
             "file" = "fabric-carpet-26.3+v260915.jar";
             "hash" = "sha512-ekebpp61BJy5Q2XVBEvVjJ+XDFCzSEhh/jZ18ZF/fJnBsfUKXgG92d7ZQNdqmVU5AJo2VuBb4vUT8g7BTemRpw==";
         };
+        _l0gkad06 = {
+            "id" = "l0gkad06";
+            "file" = "fabric-carpet-26.4-beta-1+v261001.jar";
+            "hash" = "sha512-K4zZDPG8Vc1Sn4Jo68zO+CTq5H8EyFUSpSzJcIavnue46jBnmzXMxY5GgmPdZgJ1BJQrOkR99Nhtl+NwVmZthQ==";
+        };
+        _o74bSbGf = {
+            "id" = "o74bSbGf";
+            "file" = "fabric-carpet-26.4-beta-2+v261008.jar";
+            "hash" = "sha512-bUxjJQDTqISt/Y0HKhjG8TQi/vmMlCmU948Vc2SKDo1oxYIOmVRbZZW2ezZmgHbTMXvgl+4cg9/krhAlGPNxPA==";
+        };
+        _NsNBfMcP = {
+            "id" = "NsNBfMcP";
+            "file" = "fabric-carpet-26.4-beta-3+v261013.jar";
+            "hash" = "sha512-MvfmM/XLOyIiT7zVGG6V6lr+7/9sinADLc1jV64FY5jo8/SzmZE2yY6bK6jfBL2qsPVizL4w8t4W8RWgu5NvVg==";
+        };
+        _MqBhA4c1 = {
+            "id" = "MqBhA4c1";
+            "file" = "fabric-carpet-26.4-beta-4+v261021.jar";
+            "hash" = "sha512-WhlcDnfnU8Cqqu24vMQD12X4L/RPGeZkCr8dNDFxk5XW3/n/NXs5REtVSNMRFqmOiUYe6xV9D/iVf2bEPidVBw==";
+        };
+        _QWjA6gHj = {
+            "id" = "QWjA6gHj";
+            "file" = "fabric-carpet-26.4-beta-5+v261104.jar";
+            "hash" = "sha512-H84d4JXIrEHWcsuZHqtQxAqYiFh4W1LQgv0ZvtiU3KsGib5AoZTZ6m1S07OL6H6DnHZkwNi80Nc47OeIgsq0Aw==";
+        };
+        _lRFx5sfP = {
+            "id" = "lRFx5sfP";
+            "file" = "fabric-carpet-26.4-beta-6+v261112.jar";
+            "hash" = "sha512-5a5ArMwGshVRe1aY1gfRxC4K8N1JQu8oeM+U0yVrCi69ExmJI4rkSbGg6Uo0mwH97buT9lhfusmS6aS8tkA3rw==";
+        };
+        _xJb3bzM9 = {
+            "id" = "xJb3bzM9";
+            "file" = "fabric-carpet-26.4-beta-7+v261119.jar";
+            "hash" = "sha512-PYir8H2wBWt+3RCW8OkukDvK1+TfgFXCddJY07e/C/tqNkA7Yc3kTifDzS19F12NZecPICtF+xfZb12v840OXQ==";
+        };
+        _njLz4gX0 = {
+            "id" = "njLz4gX0";
+            "file" = "fabric-carpet-26.4+v261209.jar";
+            "hash" = "sha512-Unky+AK8xTmKS5FjEJ9R1rCaREHbrXN6nsI/yjgbwpqGNyEo+0+kIWkTPQ0AJvCNXheEwPW9L3LLNRHVgeD0yQ==";
+        };
     in {
         "jzERAhet" = _jzERAhet;
         "AL0o28FC" = _AL0o28FC;
@@ -806,6 +846,14 @@ let
         "ZqIciRZr" = _ZqIciRZr;
         "r0NurCct" = _r0NurCct;
         "yt9oDFOj" = _yt9oDFOj;
+        "l0gkad06" = _l0gkad06;
+        "o74bSbGf" = _o74bSbGf;
+        "NsNBfMcP" = _NsNBfMcP;
+        "MqBhA4c1" = _MqBhA4c1;
+        "QWjA6gHj" = _QWjA6gHj;
+        "lRFx5sfP" = _lRFx5sfP;
+        "xJb3bzM9" = _xJb3bzM9;
+        "njLz4gX0" = _njLz4gX0;
         "fabric-1.14.4" = _NLwOaUCY;
         "fabric-1.15" = _AL0o28FC;
         "fabric-1.15.1" = _AL0o28FC;
@@ -985,6 +1033,16 @@ let
         "fabric-26.3-snapshot-3" = _ZqIciRZr;
         "fabric-26.3-snapshot-9" = _r0NurCct;
         "fabric-26.3" = _yt9oDFOj;
+        "fabric-26.4-snapshot-2" = _l0gkad06;
+        "fabric-26.4-snapshot-3" = _o74bSbGf;
+        "fabric-26.4-snapshot-4" = _NsNBfMcP;
+        "fabric-26.4-snapshot-5" = _MqBhA4c1;
+        "fabric-26.4-snapshot-6" = _MqBhA4c1;
+        "fabric-26.4-snapshot-7" = _QWjA6gHj;
+        "fabric-26.4-snapshot-8" = _lRFx5sfP;
+        "fabric-26.4-snapshot-10" = _xJb3bzM9;
+        "fabric-26.4-pre-1" = _xJb3bzM9;
+        "fabric-26.4" = _njLz4gX0;
         "pkg-1.1.3" = _jzERAhet;
         "pkg-1.4.8" = _AL0o28FC;
         "pkg-1.4.44" = _WwXcEAQl;
@@ -1117,7 +1175,15 @@ let
         "pkg-26.3-beta-2" = _ZqIciRZr;
         "pkg-26.3-beta-3" = _r0NurCct;
         "pkg-26.3" = _yt9oDFOj;
-        "default" = _yt9oDFOj;
+        "pkg-26.4-beta-1" = _l0gkad06;
+        "pkg-26.4-beta-2" = _o74bSbGf;
+        "pkg-26.4-beta-3" = _NsNBfMcP;
+        "pkg-26.4-beta-4" = _MqBhA4c1;
+        "pkg-26.4-beta-5" = _QWjA6gHj;
+        "pkg-26.4-beta-6" = _lRFx5sfP;
+        "pkg-26.4-beta-7" = _xJb3bzM9;
+        "pkg-26.4" = _njLz4gX0;
+        "default" = _njLz4gX0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "carpet";

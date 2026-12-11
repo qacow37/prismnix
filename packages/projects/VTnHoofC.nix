@@ -1576,6 +1576,21 @@ let
             "file" = "liteminer-neoforge-3.5.0+1.21.11.jar";
             "hash" = "sha512-GYx/vgB+DQKie79RfQSvHu47mGM+8FyRjvrF5zC5eKQ/BfGNYhpz4rhVaozJm4skjDnG+bkh2D9UR/HLt6jRJg==";
         };
+        _TeYGLanv = {
+            "id" = "TeYGLanv";
+            "file" = "liteminer-fabric-4.9.0+26.4.jar";
+            "hash" = "sha512-Oc7EN91GlHlJYAHGTx5a67Y3VRAuBY1uamPHIgErk1bPSXeHD5p0fEfSLI1TJdyzA0cTXsfOE2Ym5Ub3AhSWqA==";
+        };
+        _WDYpSkU3 = {
+            "id" = "WDYpSkU3";
+            "file" = "liteminer-forge-4.9.0+26.4.jar";
+            "hash" = "sha512-RudVYWc0pNDK2g+R3SLdf945XFJ8G36HmkHoSHQ/yd10yuFkJ1BsA9hqXr6MWgFM/pXwmNVrDJ3MJXVL5SsnqQ==";
+        };
+        _hjJjCEMo = {
+            "id" = "hjJjCEMo";
+            "file" = "liteminer-neoforge-4.9.0+26.4.jar";
+            "hash" = "sha512-8wzcczOjqDup8D51vORAA293ECcM+OzheeX7BTfHGXmkz5giskbfCKb1sQ6plM4GRKztaKdzLVBWzrtfqoHDSg==";
+        };
     in {
         "lS7qoUiA" = _lS7qoUiA;
         "JEkY5vQT" = _JEkY5vQT;
@@ -1892,6 +1907,9 @@ let
         "HYWZzr6u" = _HYWZzr6u;
         "Aq6ch44j" = _Aq6ch44j;
         "rQwwbLCs" = _rQwwbLCs;
+        "TeYGLanv" = _TeYGLanv;
+        "WDYpSkU3" = _WDYpSkU3;
+        "hjJjCEMo" = _hjJjCEMo;
         "fabric-1.21.1" = _yTgtihjD;
         "fabric-1.21" = _vwDNJu8S;
         "fabric-1.20.1" = _31m30uK3;
@@ -1909,7 +1927,7 @@ let
         "fabric-26.1.2" = _ICpEXpsi;
         "fabric-26.2" = _GOKYYXu7;
         "fabric-26.3" = _ZFfP70qM;
-        "fabric-26.4" = _kBtSjtFH;
+        "fabric-26.4" = _TeYGLanv;
         "neoforge-1.21.1" = _me0ONVph;
         "neoforge-1.21" = _wSPMIU4E;
         "neoforge-1.21.4" = _WhGY93va;
@@ -1925,7 +1943,7 @@ let
         "neoforge-26.1.2" = _ITxoFQXj;
         "neoforge-26.2" = _lVStV94o;
         "neoforge-26.3" = _rWSbUw3I;
-        "neoforge-26.4" = _Vcvwe8tW;
+        "neoforge-26.4" = _hjJjCEMo;
         "quilt-1.21" = _vkqpxrfu;
         "quilt-1.21.1" = _vkqpxrfu;
         "quilt-1.20.1" = _6NNbqHko;
@@ -1943,6 +1961,7 @@ let
         "forge-26.2" = _ZDFV2KrO;
         "forge-26.3" = _rC1H9p3C;
         "forge-1.21.1" = _NSJTLgEf;
+        "forge-26.4" = _WDYpSkU3;
         "pkg-0.1.0-alpha.2" = _JEkY5vQT;
         "pkg-0.2.0-beta.1" = _YBtm9Fzl;
         "pkg-0.2.1-beta.1" = _jh7axgNE;
@@ -2062,7 +2081,8 @@ let
         "pkg-3.5.0+26.1.1" = _Qi7DP8ug;
         "pkg-3.5.0+26.1.2" = _ITxoFQXj;
         "pkg-3.5.0+1.21.11" = _rQwwbLCs;
-        "default" = _rQwwbLCs;
+        "pkg-4.9.0+26.4" = _hjJjCEMo;
+        "default" = _hjJjCEMo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "liteminer";

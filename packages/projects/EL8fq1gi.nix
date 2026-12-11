@@ -391,6 +391,11 @@ let
             "file" = "setworldspawnpoint-26.3.0-4.1.jar";
             "hash" = "sha512-S58yg2VWCL16tzS7X8Jer+Vc97k5sTl2zVcbv7jYb2o0GzbmhKP8rzK8iFPgeezAYhUfA71sXJecA7BW8pNu/A==";
         };
+        _TP3DQUhC = {
+            "id" = "TP3DQUhC";
+            "file" = "setworldspawnpoint-26.4.0-4.1.jar";
+            "hash" = "sha512-av+KCXh4g0K0hwgmUfak1j10GMOJerHWskSltVqWhAdZTNF76c9Cyf290D65D10XYv+0yKDLbP4VtGEvylYl6w==";
+        };
     in {
         "ETjGoZO5" = _ETjGoZO5;
         "Npee0yuJ" = _Npee0yuJ;
@@ -470,6 +475,7 @@ let
         "zy1LLMZK" = _zy1LLMZK;
         "gcBVCIlZ" = _gcBVCIlZ;
         "Eb6FNA46" = _Eb6FNA46;
+        "TP3DQUhC" = _TP3DQUhC;
         "fabric-1.16.5" = _TAI4bXED;
         "fabric-1.18.2" = _QSXrLGYT;
         "fabric-1.19.2" = _BC2UAtbN;
@@ -499,6 +505,7 @@ let
         "fabric-26.1.2" = _gcBVCIlZ;
         "fabric-26.2" = _zcg5r00F;
         "fabric-26.3" = _Eb6FNA46;
+        "fabric-26.4" = _TP3DQUhC;
         "forge-1.16.5" = _AsPdJDAB;
         "forge-1.18.2" = _QSXrLGYT;
         "forge-1.19.2" = _BC2UAtbN;
@@ -526,6 +533,7 @@ let
         "forge-26.1.2" = _gcBVCIlZ;
         "forge-26.2" = _zcg5r00F;
         "forge-26.3" = _Eb6FNA46;
+        "forge-26.4" = _TP3DQUhC;
         "quilt-1.18.2" = _QSXrLGYT;
         "quilt-1.19.2" = _BC2UAtbN;
         "quilt-1.19.3" = _aMwiNMrV;
@@ -554,6 +562,7 @@ let
         "quilt-26.1.2" = _gcBVCIlZ;
         "quilt-26.2" = _zcg5r00F;
         "quilt-26.3" = _Eb6FNA46;
+        "quilt-26.4" = _TP3DQUhC;
         "neoforge-1.20.2" = _6JsPFnLa;
         "neoforge-1.20.1" = _1MaiMYd4;
         "neoforge-1.20.3" = _Qxhd47gS;
@@ -577,6 +586,7 @@ let
         "neoforge-26.1.2" = _gcBVCIlZ;
         "neoforge-26.2" = _zcg5r00F;
         "neoforge-26.3" = _Eb6FNA46;
+        "neoforge-26.4" = _TP3DQUhC;
         "pkg-1.16.5-2.5-fabric" = _ETjGoZO5;
         "pkg-1.18.2-2.5-fabric" = _Npee0yuJ;
         "pkg-1.19.2-2.5-fabric" = _rKQ3coQj;
@@ -655,7 +665,8 @@ let
         "pkg-1.21.1-4.1-fabric+forge+neo" = _zy1LLMZK;
         "pkg-26.1.2-4.1-fabric+forge+neo" = _gcBVCIlZ;
         "pkg-26.3.0-4.1-fabric+forge+neo" = _Eb6FNA46;
-        "default" = _Eb6FNA46;
+        "pkg-26.4.0-4.1-fabric+forge+neo" = _TP3DQUhC;
+        "default" = _TP3DQUhC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "set-world-spawn-point";

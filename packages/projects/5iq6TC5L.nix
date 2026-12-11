@@ -456,6 +456,11 @@ let
             "file" = "luxury_building_pack-1.10.1-fabric-26.3.jar";
             "hash" = "sha512-uvZqC+Yf/JsIzjxVVMkoon4WpZRUuTIRo+hWhFFr+gZXwHDmG8cGDS+BDSqDFW8QIw45eZI5xwHprQcSRmFZ9w==";
         };
+        _I9JpHL5r = {
+            "id" = "I9JpHL5r";
+            "file" = "luxury_building_pack-1.10.1-fabric-26.4.jar";
+            "hash" = "sha512-X3VOCziNrioYbTAreFNuA0KrphLCr+tGGdpNFSXWc1r1rwH1FM7FStELUD3DbjwW8IeDWcGtguQgCWdD210Zfw==";
+        };
     in {
         "mEFP43Yc" = _mEFP43Yc;
         "btExHV7r" = _btExHV7r;
@@ -548,6 +553,7 @@ let
         "R9x0juzQ" = _R9x0juzQ;
         "WytkLRNe" = _WytkLRNe;
         "905U1p6M" = _905U1p6M;
+        "I9JpHL5r" = _I9JpHL5r;
         "forge-1.19.2" = _NNqlgWEk;
         "forge-1.20.1" = _lIpJyjK5;
         "neoforge-1.21.1" = _S2Zr66AC;
@@ -570,6 +576,7 @@ let
         "fabric-1.21.1" = _9qezyVQg;
         "fabric-26.2" = _R9x0juzQ;
         "fabric-26.3" = _905U1p6M;
+        "fabric-26.4" = _I9JpHL5r;
         "pkg-1.1.0" = _j4Lb1sIX;
         "pkg-1.2.0" = _on7F53P2;
         "pkg-1.3.0" = _NNWRmb1P;
@@ -580,8 +587,8 @@ let
         "pkg-1.8.0" = _P6DUEiCu;
         "pkg-1.9.0" = _ySPnDwez;
         "pkg-1.10.0" = _nfamtrL4;
-        "pkg-1.10.1" = _905U1p6M;
-        "default" = _905U1p6M;
+        "pkg-1.10.1" = _I9JpHL5r;
+        "default" = _I9JpHL5r;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "luxury-building-pack";

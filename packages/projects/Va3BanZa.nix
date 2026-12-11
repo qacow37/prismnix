@@ -286,6 +286,16 @@ let
             "file" = "E19 Cobblemon Minimap Icons.zip";
             "hash" = "sha512-Rh8LrJKcYbjnrog6yK9pqdbqEWHFdDMx03fQzhZLC0gOWLPP6PukV1WuzQ++ocmppwtoIfpYpV3zjUQ8PHvqQQ==";
         };
+        _1P5AXKDZ = {
+            "id" = "1P5AXKDZ";
+            "file" = "E19 Big Icon Version.zip";
+            "hash" = "sha512-3THoCLsO/qEnSgi6gIE8+kFS1b96tSTirzO6Z8Q4yR994G1sScjouM4adhI5sllQcBz0eTPZ+WOEvxew84LBHA==";
+        };
+        _nBMLgN1L = {
+            "id" = "nBMLgN1L";
+            "file" = "E19 Cobblemon Minimap Icons.zip";
+            "hash" = "sha512-DryZ/aioxvCxbxWPiKKPva5y4pMQYpdLP2rmS4d5MY3Eg54ypjFXwn1/gQVnC6Dm25gnFjg8DQDDloK2ZmyMmg==";
+        };
     in {
         "50M8yPQp" = _50M8yPQp;
         "CPfFNkjI" = _CPfFNkjI;
@@ -344,10 +354,12 @@ let
         "FLog2wM0" = _FLog2wM0;
         "KeTYyafI" = _KeTYyafI;
         "juyktUvN" = _juyktUvN;
+        "1P5AXKDZ" = _1P5AXKDZ;
+        "nBMLgN1L" = _nBMLgN1L;
         "minecraft-1.20.1" = _BS06iQwN;
-        "minecraft-1.21.1" = _juyktUvN;
+        "minecraft-1.21.1" = _nBMLgN1L;
         "minecraft-1.20" = _BS06iQwN;
-        "minecraft-1.21" = _juyktUvN;
+        "minecraft-1.21" = _nBMLgN1L;
         "pkg-1.0.1" = _50M8yPQp;
         "pkg-1.0.2" = _CPfFNkjI;
         "pkg-1.0.3" = _8JjogEof;
@@ -405,7 +417,9 @@ let
         "pkg-1.5.9a" = _FLog2wM0;
         "pkg-1.5.9b" = _KeTYyafI;
         "pkg-1.5.9" = _juyktUvN;
-        "default" = _juyktUvN;
+        "pkg-1.5.10b" = _1P5AXKDZ;
+        "pkg-1.5.10" = _nBMLgN1L;
+        "default" = _nBMLgN1L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "e19_cobblemon_minimap_icons";

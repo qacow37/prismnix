@@ -261,6 +261,26 @@ let
             "file" = "fishnostuck-mc26.3-v26.3.1-fabric.jar";
             "hash" = "sha512-nJe7YT2uch6SXVREthFQNGQlS1eJkCWOp4wsKefGiMzHwBboBN2kxfvqvex4ve6/2X5BWL9ajQJoxcBi87Dy3w==";
         };
+        _117P4uHU = {
+            "id" = "117P4uHU";
+            "file" = "fishnostuck-mc26.3-v26.3.2-neoforge.jar";
+            "hash" = "sha512-lQW9Qu7uaZthHpo3GsnDivCitRl7x6nfwv8beBeDqMYZMXYSZ1bcmr36+wyu8RB652kouVj9RmYJmMfkyWmqyQ==";
+        };
+        _4lHP3xzj = {
+            "id" = "4lHP3xzj";
+            "file" = "fishnostuck-mc26.3-v26.3.2-fabric.jar";
+            "hash" = "sha512-mq15VWBtajwrKp3nzMJxG9EVryR+D58uXb8fVkpwDXbO0iK9Cijj9xO5jQdM261yj77eA8YlmKDZZsPBiW/UMg==";
+        };
+        _McOnFpGg = {
+            "id" = "McOnFpGg";
+            "file" = "fishnostuck-mc26.4-v26.4.0-fabric.jar";
+            "hash" = "sha512-d4LTnaWpbPvcj6J7LqKFQPPF0OBiBsDr9jVx731ARCjtRY8BrLArGu3s1uEjEUVIwVDFdTxHuXYYn0nNLlFBGg==";
+        };
+        _aRWAbjpi = {
+            "id" = "aRWAbjpi";
+            "file" = "fishnostuck-mc26.4-v26.4.0-neoforge.jar";
+            "hash" = "sha512-xwbr+BQFE4qGzDmAktGHAVN25cdsHJc7r1jzeMtfsdBv7Zayzru6kshuHCVDUNC2hTIqoMtyQM07/Ad4MT83kA==";
+        };
     in {
         "OnSxrlIX" = _OnSxrlIX;
         "JVbLPj4m" = _JVbLPj4m;
@@ -314,6 +334,10 @@ let
         "nQDCKgv4" = _nQDCKgv4;
         "6i4wEj6C" = _6i4wEj6C;
         "hTcGr808" = _hTcGr808;
+        "117P4uHU" = _117P4uHU;
+        "4lHP3xzj" = _4lHP3xzj;
+        "McOnFpGg" = _McOnFpGg;
+        "aRWAbjpi" = _aRWAbjpi;
         "forge-1.17.1" = _spzZNbcP;
         "forge-1.18.2" = _1mY7wBXa;
         "forge-1.19.2" = _B0sYibCQ;
@@ -345,7 +369,8 @@ let
         "neoforge-26.1.1" = _FmVQVhaT;
         "neoforge-26.1.2" = _FmVQVhaT;
         "neoforge-26.2" = _UBlToN5f;
-        "neoforge-26.3" = _6i4wEj6C;
+        "neoforge-26.3" = _117P4uHU;
+        "neoforge-26.4" = _aRWAbjpi;
         "fabric-1.17.1" = _BVXTDzh2;
         "fabric-1.18.2" = _ZoNDxTXk;
         "fabric-1.19.2" = _jcbCw5SM;
@@ -370,7 +395,8 @@ let
         "fabric-26.1.1" = _zYBO1Vfx;
         "fabric-26.1.2" = _zYBO1Vfx;
         "fabric-26.2" = _dkq3ikgj;
-        "fabric-26.3" = _hTcGr808;
+        "fabric-26.3" = _4lHP3xzj;
+        "fabric-26.4" = _McOnFpGg;
         "quilt-1.17.1" = _BVXTDzh2;
         "quilt-1.18.2" = _ZoNDxTXk;
         "quilt-1.19.2" = _jcbCw5SM;
@@ -417,7 +443,11 @@ let
         "pkg-26.3.0-neoforge" = _nQDCKgv4;
         "pkg-26.3.1-neoforge" = _6i4wEj6C;
         "pkg-26.3.1-fabric" = _hTcGr808;
-        "default" = _hTcGr808;
+        "pkg-26.3.2-neoforge" = _117P4uHU;
+        "pkg-26.3.2-fabric" = _4lHP3xzj;
+        "pkg-26.4.0-fabric" = _McOnFpGg;
+        "pkg-26.4.0-neoforge" = _aRWAbjpi;
+        "default" = _aRWAbjpi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fish-no-stuck";

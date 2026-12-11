@@ -196,6 +196,11 @@ let
             "file" = "optimized_fullbright-2.0.1+1.20.1-fabric.jar";
             "hash" = "sha512-1+75jqk1f2YTRySJwc9+sifakvz16XKzyLMM1XT9wfeB5bbPvrNVX8ljesqC1wvfWzgdFDl9EMjhALeCxy4Wvg==";
         };
+        _RtNVgzJ6 = {
+            "id" = "RtNVgzJ6";
+            "file" = "optimized_fullbright-2.0.1+26.4-fabric.jar";
+            "hash" = "sha512-fUMdsi9ueVFJR1Ogzyq3Y7B3KoTpaRM4G3RNbngc5gug+4F5OFb99cQiai3xtVwIEI7tpLKGXL3q8c51QR1L0Q==";
+        };
     in {
         "dW1Li5NR" = _dW1Li5NR;
         "VlYS0igC" = _VlYS0igC;
@@ -236,6 +241,7 @@ let
         "dr8Ndl5n" = _dr8Ndl5n;
         "BpscLVnj" = _BpscLVnj;
         "WIz2kJUG" = _WIz2kJUG;
+        "RtNVgzJ6" = _RtNVgzJ6;
         "forge-1.20.1" = _dr8Ndl5n;
         "forge-1.20" = _Q9bsGOUF;
         "forge-1.20.2" = _Q9bsGOUF;
@@ -281,6 +287,7 @@ let
         "fabric-26.1.2" = _eowuz78j;
         "fabric-26.2" = _h5ngoHK7;
         "fabric-26.3" = _h5ngoHK7;
+        "fabric-26.4" = _RtNVgzJ6;
         "pkg-1.0.0" = _VlYS0igC;
         "pkg-1.0.1" = _wVNEXjLb;
         "pkg-1.1.0" = _vpJsb6cE;
@@ -301,7 +308,8 @@ let
         "pkg-2.0.1+1.20.1-forge" = _dr8Ndl5n;
         "pkg-2.0.1+1.21.1-fabric" = _BpscLVnj;
         "pkg-2.0.1+1.20.1-fabric" = _WIz2kJUG;
-        "default" = _WIz2kJUG;
+        "pkg-2.0.1+26.4-fabric" = _RtNVgzJ6;
+        "default" = _RtNVgzJ6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "optimized-fullbright";

@@ -166,6 +166,11 @@ let
             "file" = "texture-builder - 26.2 - 1.1.0.jar";
             "hash" = "sha512-TdE9ZKZcaURnvoORiLpgLrd1FpQ3MeS3hhSFUI5i8JYxLhMgbrflC4mQJ1G4bQYHtkizDx8VLbywAXO+Jh5ZNA==";
         };
+        _Ym95Di1y = {
+            "id" = "Ym95Di1y";
+            "file" = "texture-builder - 26.4 - 1.1.0.jar";
+            "hash" = "sha512-rkoosiy/mlpJA03FJZm463bz+IfV9BubmFEleUwuH2Vi7JqcU4icIkv9abu+5r08oVPhxLuIeoeB1nDV0hGnew==";
+        };
     in {
         "lc5L57OL" = _lc5L57OL;
         "uctbSBx4" = _uctbSBx4;
@@ -200,6 +205,7 @@ let
         "a0wFavwf" = _a0wFavwf;
         "QLbVKUwp" = _QLbVKUwp;
         "nybOVGN6" = _nybOVGN6;
+        "Ym95Di1y" = _Ym95Di1y;
         "fabric-26.2" = _nybOVGN6;
         "fabric-26.3" = _s4y6rZYU;
         "fabric-1.20.1" = _xZMZj0tj;
@@ -229,10 +235,11 @@ let
         "fabric-1.19.2" = _WyiaNFzT;
         "fabric-1.19.3" = _hHa6586m;
         "fabric-1.19.4" = _hiYfs9Yn;
+        "fabric-26.4" = _Ym95Di1y;
         "pkg-1.0.0" = _uctbSBx4;
         "pkg-1.0.1" = _tOJLXxyi;
-        "pkg-1.1.0" = _nybOVGN6;
-        "default" = _nybOVGN6;
+        "pkg-1.1.0" = _Ym95Di1y;
+        "default" = _Ym95Di1y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "texture-builder";

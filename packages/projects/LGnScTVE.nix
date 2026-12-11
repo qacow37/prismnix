@@ -41,6 +41,11 @@ let
             "file" = "Glowing 3D Totem.zip";
             "hash" = "sha512-VGYHcLVf+u/ZSEMuFsTU38CUUcl8loCI1OqGrT8r05WRDQO9WYU1xIH7Jsux8/TVf4agOEqah/It8o8Oyk857g==";
         };
+        _Lo3Uy022 = {
+            "id" = "Lo3Uy022";
+            "file" = "Glowing 3D Totem.zip";
+            "hash" = "sha512-lmrQJrxz0X2J18a7tcmkajlsghJfD8CZM056dYr3b5iKb/UEtqu/z0lJ5eYnpITbk67bQvmpmrmwwz4iRL8zEg==";
+        };
     in {
         "gZjB3Eq6" = _gZjB3Eq6;
         "4nrW85ZV" = _4nrW85ZV;
@@ -50,26 +55,29 @@ let
         "gfEFIgf7" = _gfEFIgf7;
         "nXRYkgY5" = _nXRYkgY5;
         "wecQLOUJ" = _wecQLOUJ;
-        "minecraft-1.21.6" = _wecQLOUJ;
-        "minecraft-1.21.7" = _wecQLOUJ;
-        "minecraft-1.21.8" = _wecQLOUJ;
-        "minecraft-1.21.9" = _wecQLOUJ;
+        "Lo3Uy022" = _Lo3Uy022;
+        "minecraft-1.21.6" = _Lo3Uy022;
+        "minecraft-1.21.7" = _Lo3Uy022;
+        "minecraft-1.21.8" = _Lo3Uy022;
+        "minecraft-1.21.9" = _Lo3Uy022;
         "minecraft-1.21.4" = _wecQLOUJ;
-        "minecraft-1.21.5" = _wecQLOUJ;
-        "minecraft-1.21.10" = _wecQLOUJ;
-        "minecraft-1.21.11" = _wecQLOUJ;
-        "minecraft-26.1" = _wecQLOUJ;
-        "minecraft-26.1.1" = _wecQLOUJ;
-        "minecraft-26.1.2" = _wecQLOUJ;
-        "minecraft-26.2" = _wecQLOUJ;
-        "minecraft-26.3" = _wecQLOUJ;
+        "minecraft-1.21.5" = _Lo3Uy022;
+        "minecraft-1.21.10" = _Lo3Uy022;
+        "minecraft-1.21.11" = _Lo3Uy022;
+        "minecraft-26.1" = _Lo3Uy022;
+        "minecraft-26.1.1" = _Lo3Uy022;
+        "minecraft-26.1.2" = _Lo3Uy022;
+        "minecraft-26.2" = _Lo3Uy022;
+        "minecraft-26.3" = _Lo3Uy022;
+        "minecraft-26.4" = _Lo3Uy022;
         "pkg-1.0" = _gZjB3Eq6;
         "pkg-1.1" = _4nrW85ZV;
         "pkg-1.2" = _R3Jx1C1U;
         "pkg-1.3" = _Ms0h3iSZ;
         "pkg-1.3.1" = _gfEFIgf7;
         "pkg-1.3.2" = _wecQLOUJ;
-        "default" = _wecQLOUJ;
+        "pkg-1.3.3" = _Lo3Uy022;
+        "default" = _Lo3Uy022;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glowing-3d-totem";

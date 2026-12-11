@@ -951,6 +951,106 @@ let
             "file" = "fire_extinguisher-fabric-26.3-8.4.1.jar";
             "hash" = "sha512-Vr2tQdjU+n+5XflTHNj0LC4DtdSvj4QfadI5KmQKlV3pztWQJLhh14MM8wVdDoRSjl1eUYwjuzhFqNVmsWjucg==";
         };
+        _lXSY4PaL = {
+            "id" = "lXSY4PaL";
+            "file" = "fire_extinguisher-fabric-1.20.1-9.2.0.jar";
+            "hash" = "sha512-54jE3PIS5ixXymcdsjAs7EMr5F4SuNJJQhjV5b6KheB4cNIbFUNPlXLqaKDoN+8mzwggaT5CjaRMULBvzCLLiw==";
+        };
+        _g7fnTCZX = {
+            "id" = "g7fnTCZX";
+            "file" = "fire_extinguisher-forge-1.20.1-9.2.0.jar";
+            "hash" = "sha512-AWyfpEhC3puCWU/aO0JugCTaqzVctlFW6Fd4DmG9sLF9zVAWJ9gb9SmN3Vz5G8L1VnSFzNROwxxckj34w3Am+w==";
+        };
+        _VDylBlNK = {
+            "id" = "VDylBlNK";
+            "file" = "fire_extinguisher-fabric-1.21.1-9.2.0.jar";
+            "hash" = "sha512-ldSsrF4e2duoF72K0ZWIPep/zVnpl3cMHW0idq+4mE9E2S+fh8yJBuKig1Q1KG4rDBEx5dJO5EBzHUu/ZaJ1Qg==";
+        };
+        _AbPu2eax = {
+            "id" = "AbPu2eax";
+            "file" = "fire_extinguisher-forge-1.21.1-9.2.0.jar";
+            "hash" = "sha512-2WVf/gE8k1B24/oBasW51SmuNZP5Rp8JPsBkxFT2v+9UYdIiWleYLEwypAWQq6Tcf5FyBCUgyWxCAUq2AnVZYw==";
+        };
+        _Rz0E8SyP = {
+            "id" = "Rz0E8SyP";
+            "file" = "fire_extinguisher-neoforge-1.21.1-9.2.0.jar";
+            "hash" = "sha512-Po+wbPa2aIb52RY0ZWdR4Lhv7HGHRQ3ll8IxwoEpUAYMFHO20Ah6cEo/ZRUM2bvFbgNoLbmHdHhNGCc2m25TPQ==";
+        };
+        _FWnpQw2N = {
+            "id" = "FWnpQw2N";
+            "file" = "fire_extinguisher-fabric-1.21.11-9.2.0.jar";
+            "hash" = "sha512-viBvrVx5PTmJSbkA/BIFCchg++WAyZfZFtGPAUoq72v4UrTx4cdBWoj15GxsY0TNv6Q1QmTvbZOLJ4VcaTiMHw==";
+        };
+        _PkgxvX0s = {
+            "id" = "PkgxvX0s";
+            "file" = "fire_extinguisher-forge-1.21.11-9.2.0.jar";
+            "hash" = "sha512-VflLYNeuIeRoznCw3/Fgp+k6b0+9GU+dlbY8ewZehbuaZAS4fho0UDMYi/TqwX1jJjNIXUF0VHN8c767lVn3oA==";
+        };
+        _vJI6cpb9 = {
+            "id" = "vJI6cpb9";
+            "file" = "fire_extinguisher-neoforge-1.21.11-9.2.0.jar";
+            "hash" = "sha512-SgGFBGRmae1cCMl3clREKaGlOc+KqDOl6K6R4GCyTiugg3h8R2OThrm/MP8+5vzqzRXitX1WsilGHG7pKEHFjQ==";
+        };
+        _KtG3GyTp = {
+            "id" = "KtG3GyTp";
+            "file" = "fire_extinguisher-fabric-26.1.2-9.2.0.jar";
+            "hash" = "sha512-ZQ1fARLPBTIh3lhQHyqhJVKFDxyhgFGuEwYVXzhNT5W8vwI8141Iel7ud2Nai4aQYsODpdZJlfb2WtW87Y9vBQ==";
+        };
+        _gzfLqVrn = {
+            "id" = "gzfLqVrn";
+            "file" = "fire_extinguisher-forge-26.1.2-9.2.0.jar";
+            "hash" = "sha512-Z0/yWf5jai7B3/DAeMkX6NTbE2RKqx+/it/jq4CgA99mGNFWEmG7q5zeQd4wm/8eXqYWptsLRoUUQMa4kPVO8g==";
+        };
+        _X68TPxjZ = {
+            "id" = "X68TPxjZ";
+            "file" = "fire_extinguisher-neoforge-26.1.2-9.2.0.jar";
+            "hash" = "sha512-Jw9+4LMTQntXGP+Q/Lm+TU/UGU+mZeOhdOKST07YM22ze2RFztUQ6SAA8jnZJ6j2NPZvbdi5wyBk63AHbJW3wA==";
+        };
+        _85rAKOVH = {
+            "id" = "85rAKOVH";
+            "file" = "fire_extinguisher-forge-26.3-9.2.0.jar";
+            "hash" = "sha512-J98/DlzyT7p3SeL/7ERbDx2tzeAVztE9tDOq6amQ85GaFdIzPCXMKs1BnLQqySQQ74ZdeoZ8R+mAJTurJmVgSw==";
+        };
+        _zGX5MeRf = {
+            "id" = "zGX5MeRf";
+            "file" = "fire_extinguisher-neoforge-26.3-9.2.0.jar";
+            "hash" = "sha512-B40r1mrZMJw1yraXQk80M3cosIA0tBi/Zci5J5hDpw04RIKUV9PCa0ILsE4YKrP6LYQ5ELpKMbnFAUS7Saek3w==";
+        };
+        _nO34dUsQ = {
+            "id" = "nO34dUsQ";
+            "file" = "fire_extinguisher-fabric-26.3-9.2.0.jar";
+            "hash" = "sha512-OmbTqSiX3ll5pxDQv3Fu8BHfobwODCM20lsNBOj7tuKHfiQ9MW9flBC125CgQ2C/6vpevhys9wrcMYwN2SaOKA==";
+        };
+        _UKerP4qE = {
+            "id" = "UKerP4qE";
+            "file" = "fire_extinguisher-neoforge-26.2-9.2.0.jar";
+            "hash" = "sha512-qN+Mw16U78QXgZibJvwREJkr1YVaJkbxpIEmmM01Ck36jyLauC8yPgATRtNFLNRmyJ6R8V5giJaGweCEA5rbDw==";
+        };
+        _aOaD7Uuy = {
+            "id" = "aOaD7Uuy";
+            "file" = "fire_extinguisher-forge-26.2-9.2.0.jar";
+            "hash" = "sha512-Vrvzq7D0J7IiaWGoifJ83Zh+aTbznMVA9RDvCcP1qbxShgcA8pOQr4Ssh1jk3A2+f3sopOJmLTgYgULgG4zQbA==";
+        };
+        _ijnZfdC4 = {
+            "id" = "ijnZfdC4";
+            "file" = "fire_extinguisher-fabric-26.2-9.2.0.jar";
+            "hash" = "sha512-ro1z1MzRooY2uIEnNdKqL2RYFERlfDvPD7EPloEB0jxg7Z/6THJJOlh1Jtg77oOc0xHuwreq0qPXYmtZME9XxA==";
+        };
+        _BvJGSBvE = {
+            "id" = "BvJGSBvE";
+            "file" = "fire_extinguisher-forge-26.4-9.2.0.jar";
+            "hash" = "sha512-SsXwbsbDwa/9FDi0kC78coNugylMSzXuyN95QoZyHRiltm6FbbA8TdlohdrfgLqavRxETC+uTNPL1SOeIo5LUQ==";
+        };
+        _FlrjszqW = {
+            "id" = "FlrjszqW";
+            "file" = "fire_extinguisher-neoforge-26.4-9.2.0.jar";
+            "hash" = "sha512-pNQaEliJhVwqh51wVQUAJsZM5vxrJ93DaCGjoh6stMjMMNGovnXhdtzEV1tGvWi8kOly0N/snTdkivdCb/xvWQ==";
+        };
+        _1fuNCcrK = {
+            "id" = "1fuNCcrK";
+            "file" = "fire_extinguisher-fabric-26.4-9.2.0.jar";
+            "hash" = "sha512-MIdIG6WVLay1syGuBxPcQm27yqX6CdhpHWfoLwNedGT3jTxHHQBCETfUYd27VJSBWaMD67UIJcSTMHoB5ETICg==";
+        };
     in {
         "FuUleULk" = _FuUleULk;
         "UX9GUsNA" = _UX9GUsNA;
@@ -1142,20 +1242,40 @@ let
         "PuKxgqqK" = _PuKxgqqK;
         "LisDq4Yn" = _LisDq4Yn;
         "Zrq4qLOP" = _Zrq4qLOP;
+        "lXSY4PaL" = _lXSY4PaL;
+        "g7fnTCZX" = _g7fnTCZX;
+        "VDylBlNK" = _VDylBlNK;
+        "AbPu2eax" = _AbPu2eax;
+        "Rz0E8SyP" = _Rz0E8SyP;
+        "FWnpQw2N" = _FWnpQw2N;
+        "PkgxvX0s" = _PkgxvX0s;
+        "vJI6cpb9" = _vJI6cpb9;
+        "KtG3GyTp" = _KtG3GyTp;
+        "gzfLqVrn" = _gzfLqVrn;
+        "X68TPxjZ" = _X68TPxjZ;
+        "85rAKOVH" = _85rAKOVH;
+        "zGX5MeRf" = _zGX5MeRf;
+        "nO34dUsQ" = _nO34dUsQ;
+        "UKerP4qE" = _UKerP4qE;
+        "aOaD7Uuy" = _aOaD7Uuy;
+        "ijnZfdC4" = _ijnZfdC4;
+        "BvJGSBvE" = _BvJGSBvE;
+        "FlrjszqW" = _FlrjszqW;
+        "1fuNCcrK" = _1fuNCcrK;
         "forge-1.16.5" = _FuUleULk;
         "forge-1.18.2" = _kn1t9cp4;
         "forge-1.19.2" = _C8Vytkgl;
         "forge-1.19.3" = _BzeVSwXj;
         "forge-1.19.4" = _rBMyAbR5;
         "forge-1.20" = _jkySeIhc;
-        "forge-1.20.1" = _NWioDH7h;
+        "forge-1.20.1" = _g7fnTCZX;
         "forge-1.19" = _ytQt8zKj;
         "forge-1.19.1" = _otj7ZonJ;
         "forge-1.20.2" = _wFAmXyDT;
         "forge-1.20.4" = _8q1qOl0U;
         "forge-1.20.6" = _SSxcoTLe;
         "forge-1.21" = _9dbn5nbV;
-        "forge-1.21.1" = _2inkX2fb;
+        "forge-1.21.1" = _AbPu2eax;
         "forge-1.21.3" = _Hqizbekl;
         "forge-1.21.4" = _B5PXROiW;
         "forge-1.21.5" = _GA14SPlM;
@@ -1163,10 +1283,11 @@ let
         "forge-1.21.7" = _vnr4R4Md;
         "forge-1.21.8" = _JsaIuMwq;
         "forge-1.21.10" = _qSlzUcMX;
-        "forge-1.21.11" = _SBIH5i4A;
-        "forge-26.1.2" = _kbMmQveC;
-        "forge-26.2" = _SU2bIMNR;
-        "forge-26.3" = _LisDq4Yn;
+        "forge-1.21.11" = _PkgxvX0s;
+        "forge-26.1.2" = _gzfLqVrn;
+        "forge-26.2" = _aOaD7Uuy;
+        "forge-26.3" = _85rAKOVH;
+        "forge-26.4" = _BvJGSBvE;
         "fabric-1.18.2" = _ivWHGluG;
         "fabric-1.19" = _BiSqSSOY;
         "fabric-1.19.1" = _2nqjmMlE;
@@ -1174,12 +1295,12 @@ let
         "fabric-1.19.3" = _372MDuDN;
         "fabric-1.19.4" = _td4i3GUf;
         "fabric-1.20" = _hkdVbJaC;
-        "fabric-1.20.1" = _N9yZrjJs;
+        "fabric-1.20.1" = _lXSY4PaL;
         "fabric-1.20.2" = _kGzCaU6A;
         "fabric-1.20.4" = _5VwKR9lk;
         "fabric-1.20.6" = _bqxZPSJi;
         "fabric-1.21" = _ULrln7Zg;
-        "fabric-1.21.1" = _Da2lEdID;
+        "fabric-1.21.1" = _VDylBlNK;
         "fabric-1.21.3" = _GDcQxHCX;
         "fabric-1.21.4" = _cYoJ8GyE;
         "fabric-1.21.5" = _QF1GChoU;
@@ -1187,10 +1308,11 @@ let
         "fabric-1.21.7" = _GQjIO2fj;
         "fabric-1.21.8" = _wId8UbOa;
         "fabric-1.21.10" = _92n1pk1N;
-        "fabric-1.21.11" = _kDtIps70;
-        "fabric-26.1.2" = _ieWeAneg;
-        "fabric-26.2" = _QxWkH01G;
-        "fabric-26.3" = _Zrq4qLOP;
+        "fabric-1.21.11" = _FWnpQw2N;
+        "fabric-26.1.2" = _KtG3GyTp;
+        "fabric-26.2" = _ijnZfdC4;
+        "fabric-26.3" = _nO34dUsQ;
+        "fabric-26.4" = _1fuNCcrK;
         "quilt-1.18.2" = _ivWHGluG;
         "quilt-1.19" = _BiSqSSOY;
         "quilt-1.19.1" = _2nqjmMlE;
@@ -1198,12 +1320,12 @@ let
         "quilt-1.19.3" = _372MDuDN;
         "quilt-1.19.4" = _td4i3GUf;
         "quilt-1.20" = _hkdVbJaC;
-        "quilt-1.20.1" = _N9yZrjJs;
+        "quilt-1.20.1" = _lXSY4PaL;
         "quilt-1.20.2" = _kGzCaU6A;
         "quilt-1.20.4" = _5VwKR9lk;
         "quilt-1.20.6" = _bqxZPSJi;
         "quilt-1.21" = _ULrln7Zg;
-        "quilt-1.21.1" = _Da2lEdID;
+        "quilt-1.21.1" = _VDylBlNK;
         "quilt-1.21.3" = _GDcQxHCX;
         "quilt-1.21.4" = _cYoJ8GyE;
         "quilt-1.21.5" = _QF1GChoU;
@@ -1211,15 +1333,16 @@ let
         "quilt-1.21.7" = _GQjIO2fj;
         "quilt-1.21.8" = _wId8UbOa;
         "quilt-1.21.10" = _92n1pk1N;
-        "quilt-1.21.11" = _kDtIps70;
-        "quilt-26.1.2" = _ieWeAneg;
-        "quilt-26.2" = _QxWkH01G;
-        "quilt-26.3" = _Zrq4qLOP;
-        "neoforge-1.20.1" = _NWioDH7h;
+        "quilt-1.21.11" = _FWnpQw2N;
+        "quilt-26.1.2" = _KtG3GyTp;
+        "quilt-26.2" = _ijnZfdC4;
+        "quilt-26.3" = _nO34dUsQ;
+        "quilt-26.4" = _1fuNCcrK;
+        "neoforge-1.20.1" = _g7fnTCZX;
         "neoforge-1.20.4" = _J8ec2OQf;
         "neoforge-1.20.6" = _pHVtcjFT;
         "neoforge-1.21" = _FlO0wqsY;
-        "neoforge-1.21.1" = _MMcvDAdf;
+        "neoforge-1.21.1" = _Rz0E8SyP;
         "neoforge-1.21.3" = _tNUBkIom;
         "neoforge-1.21.4" = _Ba3d56nR;
         "neoforge-1.21.5" = _649XBQS0;
@@ -1227,10 +1350,11 @@ let
         "neoforge-1.21.7" = _dLy9Vf96;
         "neoforge-1.21.8" = _kUhd2CP4;
         "neoforge-1.21.10" = _5IQ5ozT9;
-        "neoforge-1.21.11" = _j9XOGA4x;
-        "neoforge-26.1.2" = _Y1isDHmr;
-        "neoforge-26.2" = _hpD404d1;
-        "neoforge-26.3" = _PuKxgqqK;
+        "neoforge-1.21.11" = _vJI6cpb9;
+        "neoforge-26.1.2" = _X68TPxjZ;
+        "neoforge-26.2" = _UKerP4qE;
+        "neoforge-26.3" = _zGX5MeRf;
+        "neoforge-26.4" = _FlrjszqW;
         "pkg-1.8.1" = _FuUleULk;
         "pkg-1.9.0" = _UX9GUsNA;
         "pkg-4.2.1" = _yqVPYJ0t;
@@ -1252,7 +1376,8 @@ let
         "pkg-9.1.0" = _UoTZZUSP;
         "pkg-9.1.1" = _QxWkH01G;
         "pkg-8.4.1" = _Zrq4qLOP;
-        "default" = _Zrq4qLOP;
+        "pkg-9.2.0" = _1fuNCcrK;
+        "default" = _1fuNCcrK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fire-extinguisher";

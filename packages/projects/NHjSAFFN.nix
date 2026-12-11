@@ -391,6 +391,11 @@ let
             "file" = "sleepsooner-26.1.2-5.2.jar";
             "hash" = "sha512-MWQxzKu8HKgKiyzidIDNR1aZyeSXRYf5m1ZuvUHd0i05i66iYR3xBWPuX8GhY5WLhk1kaMx7f/fL41Gg0A8r2Q==";
         };
+        _MbFqVlm1 = {
+            "id" = "MbFqVlm1";
+            "file" = "sleepsooner-26.4.0-5.2.jar";
+            "hash" = "sha512-2JjptASFZJY7KbmpbRLzXqWvNJVYjL2MSrUyJm2zWoIIAMZwcuq1GGUVPT9ELme04ZlX3VpuRz+bpN3SQ0ABTw==";
+        };
     in {
         "gZjFdnbo" = _gZjFdnbo;
         "ggFGehck" = _ggFGehck;
@@ -470,6 +475,7 @@ let
         "JaizXVV1" = _JaizXVV1;
         "nbG9aUg6" = _nbG9aUg6;
         "JP7jBdZD" = _JP7jBdZD;
+        "MbFqVlm1" = _MbFqVlm1;
         "fabric-1.16.5" = _u5ZdGSyD;
         "fabric-1.18.2" = _eaY2eAkM;
         "fabric-1.19.2" = _NwkSJv4i;
@@ -499,6 +505,7 @@ let
         "fabric-26.1.2" = _JP7jBdZD;
         "fabric-26.2" = _JaizXVV1;
         "fabric-26.3" = _nbG9aUg6;
+        "fabric-26.4" = _MbFqVlm1;
         "forge-1.16.5" = _IrDaHcCT;
         "forge-1.18.2" = _eaY2eAkM;
         "forge-1.19.2" = _NwkSJv4i;
@@ -526,6 +533,7 @@ let
         "forge-26.1.2" = _JP7jBdZD;
         "forge-26.2" = _JaizXVV1;
         "forge-26.3" = _nbG9aUg6;
+        "forge-26.4" = _MbFqVlm1;
         "quilt-1.18.2" = _eaY2eAkM;
         "quilt-1.19.2" = _NwkSJv4i;
         "quilt-1.19.3" = _ZMTqpZns;
@@ -554,6 +562,7 @@ let
         "quilt-26.1.2" = _JP7jBdZD;
         "quilt-26.2" = _JaizXVV1;
         "quilt-26.3" = _nbG9aUg6;
+        "quilt-26.4" = _MbFqVlm1;
         "neoforge-1.20.2" = _Ux2xl85r;
         "neoforge-1.20.1" = _KOXv0w33;
         "neoforge-1.20.3" = _OawBGkVf;
@@ -577,6 +586,7 @@ let
         "neoforge-26.1.2" = _JP7jBdZD;
         "neoforge-26.2" = _JaizXVV1;
         "neoforge-26.3" = _nbG9aUg6;
+        "neoforge-26.4" = _MbFqVlm1;
         "pkg-1.16.5-3.0-fabric" = _gZjFdnbo;
         "pkg-1.18.2-3.0-fabric" = _ggFGehck;
         "pkg-1.19.2-3.2-fabric" = _Be7Kt5yr;
@@ -655,7 +665,8 @@ let
         "pkg-26.2.0-5.2-fabric+forge+neo" = _JaizXVV1;
         "pkg-26.3.0-5.2-fabric+forge+neo" = _nbG9aUg6;
         "pkg-26.1.2-5.2-fabric+forge+neo" = _JP7jBdZD;
-        "default" = _JP7jBdZD;
+        "pkg-26.4.0-5.2-fabric+forge+neo" = _MbFqVlm1;
+        "default" = _MbFqVlm1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sleep-sooner";

@@ -361,6 +361,21 @@ let
             "file" = "Spice of Life Onion_FABRIC_v1.6.1_mc26.3.jar";
             "hash" = "sha512-tQ/CX26/ll3HQ0n9StEF4N6akKVM/z2jeMjQWf560scda64+5ymdwnBsHsMb08hfZrEaOOWXKVJOPqg+pxYl5g==";
         };
+        _BIqx3H6I = {
+            "id" = "BIqx3H6I";
+            "file" = "Spice of Life Onion_NEOFORGE_v1.6.1_mc26.4.jar";
+            "hash" = "sha512-BZ0I24niaNZ/ROwVIsplFSSClAmFqNyvG5mRsUjmQhtxkNchHE3MGuOVV6tokCvZnOdGYzoOmaeAFdmIy/clfQ==";
+        };
+        _LJkobit1 = {
+            "id" = "LJkobit1";
+            "file" = "Spice of Life Onion_NEOFORGE_v1.6.2_mc26.4.jar";
+            "hash" = "sha512-tdQu+RDIajjccBaN4P7ppl4QRbYNJ93p1iKGDDn5h1aum6Jii7MpwYe/lBSqwN9hZsi8a+6nhA/pFTCsoIm+jA==";
+        };
+        _66YzMPWQ = {
+            "id" = "66YzMPWQ";
+            "file" = "Spice of Life Onion_FABRIC_v1.6.2_mc26.4.jar";
+            "hash" = "sha512-V+8dCPhKfVvGdPw1Uld4TUloeq5QaAS/PxVpMgX2I8Y5lcPEBSDJb7+kd6YZ38lz/QURvVKZXsiUtthujwAuBw==";
+        };
     in {
         "Pg2OHsCt" = _Pg2OHsCt;
         "2q5pj1B7" = _2q5pj1B7;
@@ -434,6 +449,9 @@ let
         "7cQsyOVR" = _7cQsyOVR;
         "wOJZ6HoV" = _wOJZ6HoV;
         "FHmAyktg" = _FHmAyktg;
+        "BIqx3H6I" = _BIqx3H6I;
+        "LJkobit1" = _LJkobit1;
+        "66YzMPWQ" = _66YzMPWQ;
         "forge-1.20.1" = _kMmavFVY;
         "forge-1.20.2" = _9LwPmWGn;
         "neoforge-1.20.1" = _kMmavFVY;
@@ -450,7 +468,9 @@ let
         "neoforge-26.1.2" = _K4uDHMWQ;
         "neoforge-26.2" = _sOFsb6B4;
         "neoforge-26.3" = _wOJZ6HoV;
+        "neoforge-26.4" = _LJkobit1;
         "fabric-26.3" = _FHmAyktg;
+        "fabric-26.4" = _66YzMPWQ;
         "pkg-1.0.0" = _Pg2OHsCt;
         "pkg-1.1.0" = _2q5pj1B7;
         "pkg-1.1.1" = _ceKPCtd3;
@@ -490,8 +510,9 @@ let
         "pkg-1.5.6" = _K4uDHMWQ;
         "pkg-1.5.7" = _oByLFoqy;
         "pkg-1.6.0" = _7cQsyOVR;
-        "pkg-1.6.1" = _FHmAyktg;
-        "default" = _FHmAyktg;
+        "pkg-1.6.1" = _BIqx3H6I;
+        "pkg-1.6.2" = _66YzMPWQ;
+        "default" = _66YzMPWQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spice-of-life-onion";

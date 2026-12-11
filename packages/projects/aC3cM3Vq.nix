@@ -286,6 +286,11 @@ let
             "file" = "MouseTweaks-neoforge-mc26.4-2.32.jar";
             "hash" = "sha512-olR2QzoUSWA5ymL/EUnGskImf0Cg7lzU+eTm2zEqNUjzONHmRYVDGeN7XEiAwHS3ppCYi/gZ+/NI6Metf1QeTA==";
         };
+        _6SvIXPoV = {
+            "id" = "6SvIXPoV";
+            "file" = "MouseTweaks-forge-mc26.4-2.32.jar";
+            "hash" = "sha512-FPxv0XdvnnewK+iCJbxQCr64h9qmo/MJafD+OwuGn7P2utlnzh5lS2InBMFPa0E7ZTi3UXWUZF+V+WN6u7CC5w==";
+        };
     in {
         "RNWLd5dh" = _RNWLd5dh;
         "VmXwwpoa" = _VmXwwpoa;
@@ -344,6 +349,7 @@ let
         "nDrx0Wkc" = _nDrx0Wkc;
         "pzdze2tj" = _pzdze2tj;
         "s17Qw4xN" = _s17Qw4xN;
+        "6SvIXPoV" = _6SvIXPoV;
         "forge-1.16.2" = _RNWLd5dh;
         "forge-1.16.3" = _RNWLd5dh;
         "forge-1.16.4" = _RNWLd5dh;
@@ -379,6 +385,7 @@ let
         "forge-26.1.2" = _aVJiOMeh;
         "forge-26.2" = _A88Ep3CF;
         "forge-26.3" = _nDrx0Wkc;
+        "forge-26.4" = _6SvIXPoV;
         "fabric-1.17.1" = _7F7mEY80;
         "fabric-1.18" = _475fj6e8;
         "fabric-1.16.5" = _ILp7UQip;
@@ -489,7 +496,8 @@ let
         "pkg-26.3-2.31-forge" = _nDrx0Wkc;
         "pkg-26.4-2.32-fabric" = _pzdze2tj;
         "pkg-26.4-2.32-neoforge" = _s17Qw4xN;
-        "default" = _s17Qw4xN;
+        "pkg-26.4-2.32-forge" = _6SvIXPoV;
+        "default" = _6SvIXPoV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mouse-tweaks";

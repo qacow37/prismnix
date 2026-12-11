@@ -411,6 +411,16 @@ let
             "file" = "ohmymeteors-1.6.2+1.20.1+forge.jar";
             "hash" = "sha512-wfZj06qY3cEAvSnJfOVVvEFGXCtcS1MDo9/66R9LVMM7Q7dyHjh3ULML1MZY2oCNgW64NFjs9QXOda2SlBTyUQ==";
         };
+        _bfwc6VMz = {
+            "id" = "bfwc6VMz";
+            "file" = "ohmymeteors-1.6.2+26.3.jar";
+            "hash" = "sha512-DUNGDHsXtcSl2f+MKrFspdzkYTjmXGKMt7CWF5PerxJ+z8iVfbfy6lcLzcmisOt9mRid8dhF6sVKVpfNO1jWoA==";
+        };
+        _dNqO6O1A = {
+            "id" = "dNqO6O1A";
+            "file" = "ohmymeteors-1.6.2+26.3+neo.jar";
+            "hash" = "sha512-eabV/wEJQh6w4zWJTYm18Fte8+ALjWXJ+7b6IROEAeJMumgHQVv07k9K2ANHqToI/xnSZF5QfVWtXNWCE1ZlXg==";
+        };
     in {
         "btx5bgpQ" = _btx5bgpQ;
         "pVzyF60M" = _pVzyF60M;
@@ -494,6 +504,8 @@ let
         "4FK2EYed" = _4FK2EYed;
         "6mG7xKpO" = _6mG7xKpO;
         "2acNkZkw" = _2acNkZkw;
+        "bfwc6VMz" = _bfwc6VMz;
+        "dNqO6O1A" = _dNqO6O1A;
         "fabric-1.21" = _uSwhUqms;
         "fabric-1.21.1" = _uSwhUqms;
         "fabric-1.19.2" = _MiwAugtN;
@@ -513,7 +525,7 @@ let
         "fabric-26.1.1" = _KDLlSZ1p;
         "fabric-26.1.2" = _KDLlSZ1p;
         "fabric-26.2" = _VBdAJ9F2;
-        "fabric-26.3" = _fiFbpy4K;
+        "fabric-26.3" = _bfwc6VMz;
         "quilt-1.21" = _uSwhUqms;
         "quilt-1.21.1" = _uSwhUqms;
         "quilt-1.19.2" = _MiwAugtN;
@@ -533,11 +545,11 @@ let
         "quilt-26.1.1" = _KDLlSZ1p;
         "quilt-26.1.2" = _KDLlSZ1p;
         "quilt-26.2" = _VBdAJ9F2;
-        "quilt-26.3" = _fiFbpy4K;
+        "quilt-26.3" = _bfwc6VMz;
         "neoforge-1.21" = _4FK2EYed;
         "neoforge-1.21.1" = _4FK2EYed;
         "neoforge-26.1.2" = _6vnnPEn5;
-        "neoforge-26.3" = _JDW592Di;
+        "neoforge-26.3" = _dNqO6O1A;
         "forge-1.20" = _2acNkZkw;
         "forge-1.20.1" = _2acNkZkw;
         "pkg-0.1.0+1.21.1" = _btx5bgpQ;
@@ -621,7 +633,9 @@ let
         "pkg-1.6.2+1.21+neo" = _4FK2EYed;
         "pkg-1.6.2+1.20.1" = _6mG7xKpO;
         "pkg-1.6.2+1.20.1+forge" = _2acNkZkw;
-        "default" = _2acNkZkw;
+        "pkg-1.6.2+26.3" = _bfwc6VMz;
+        "pkg-1.6.2+26.3+neo" = _dNqO6O1A;
+        "default" = _dNqO6O1A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ohmymeteors";

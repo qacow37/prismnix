@@ -1026,6 +1026,21 @@ let
             "file" = "trade-cycling-fabric-1.0.23+26.3.jar";
             "hash" = "sha512-WhoprAFfGg7nAtskwo35GRYX4/HgDzGvXkC6VaBcMwiNb0JikGhOSPg7MtF97ZKh22vTVfavIxYJ+Efl/kg6og==";
         };
+        _WYIyRrsG = {
+            "id" = "WYIyRrsG";
+            "file" = "trade-cycling-forge-1.0.23+26.4.jar";
+            "hash" = "sha512-+S0fhL31VwdCQwzuIF/oaF36ZSkyyTxriLXIrB0bkAW7nv1GJrGQEzJUBE/FVrIXPXPF1kenNlSfv/BjYk/Bdw==";
+        };
+        _VOsCBdoq = {
+            "id" = "VOsCBdoq";
+            "file" = "trade-cycling-neoforge-1.0.23+26.4.jar";
+            "hash" = "sha512-83jxEf4x1RhBVSrzjMrU1xol62w8FJOtQkbgHvarOULMScbW8G8Ej/2s19//iUBxCch4WKB76bcZYWGJJFwSrQ==";
+        };
+        _H1ITEXvW = {
+            "id" = "H1ITEXvW";
+            "file" = "trade-cycling-fabric-1.0.23+26.4.jar";
+            "hash" = "sha512-6l7VBa58+His5qCzoM2m2bZxbsSwkDWNOKgHQy4J/dOxz0aFumftCbTUQkJ/LdFeeO3zF4BP2sVPCBKb5jEH2Q==";
+        };
     in {
         "uln12aLh" = _uln12aLh;
         "Y3iysAX2" = _Y3iysAX2;
@@ -1232,6 +1247,9 @@ let
         "lJJbhz7o" = _lJJbhz7o;
         "WerXmCp4" = _WerXmCp4;
         "FKbMeHEw" = _FKbMeHEw;
+        "WYIyRrsG" = _WYIyRrsG;
+        "VOsCBdoq" = _VOsCBdoq;
+        "H1ITEXvW" = _H1ITEXvW;
         "forge-1.19" = _Jz5v0hv9;
         "forge-1.19.1" = _iPWZ2dnK;
         "forge-1.19.2" = _ZH5GrE5Q;
@@ -1258,6 +1276,7 @@ let
         "forge-26.1.2" = _12BFEsTv;
         "forge-26.2" = _CF3r5BAz;
         "forge-26.3" = _lJJbhz7o;
+        "forge-26.4" = _WYIyRrsG;
         "fabric-1.19" = _sZxERsgm;
         "fabric-1.19.1" = _Aj39Eyxz;
         "fabric-1.19.2" = _Hcju6Vth;
@@ -1284,6 +1303,7 @@ let
         "fabric-26.1.2" = _xWYUI8bE;
         "fabric-26.2" = _TtF324s9;
         "fabric-26.3" = _FKbMeHEw;
+        "fabric-26.4" = _H1ITEXvW;
         "neoforge-1.20.1" = _xLra6bEB;
         "neoforge-1.20.2" = _VwrTNqqM;
         "neoforge-1.20.4" = _UKkPqIR6;
@@ -1305,6 +1325,7 @@ let
         "neoforge-26.1.2" = _nPBBou4F;
         "neoforge-26.2" = _OtS3dCuM;
         "neoforge-26.3" = _WerXmCp4;
+        "neoforge-26.4" = _VOsCBdoq;
         "quilt-1.20.1" = _oKfFaQGY;
         "quilt-1.20.2" = _KQjLNqMe;
         "quilt-1.20.4" = _LIpX6qiq;
@@ -1327,6 +1348,7 @@ let
         "quilt-26.1.2" = _xWYUI8bE;
         "quilt-26.2" = _TtF324s9;
         "quilt-26.3" = _FKbMeHEw;
+        "quilt-26.4" = _H1ITEXvW;
         "pkg-forge-1.19-1.0.2" = _uln12aLh;
         "pkg-fabric-1.19-1.0.2" = _Y3iysAX2;
         "pkg-forge-1.19-1.0.3" = _pFj8kDZr;
@@ -1529,7 +1551,10 @@ let
         "pkg-forge-1.0.23+26.3" = _lJJbhz7o;
         "pkg-neoforge-1.0.23+26.3" = _WerXmCp4;
         "pkg-fabric-1.0.23+26.3" = _FKbMeHEw;
-        "default" = _FKbMeHEw;
+        "pkg-forge-1.0.23+26.4" = _WYIyRrsG;
+        "pkg-neoforge-1.0.23+26.4" = _VOsCBdoq;
+        "pkg-fabric-1.0.23+26.4" = _H1ITEXvW;
+        "default" = _H1ITEXvW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trade-cycling";

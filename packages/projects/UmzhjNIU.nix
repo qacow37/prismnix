@@ -126,6 +126,11 @@ let
             "file" = "shadowmounts-26.1.2-1.5.jar";
             "hash" = "sha512-Z9tIfCIrmac6QPBs8PPIgIt/tqhdVNKx6+1lWd/JVnwRU2kchgu/kUrdA5qqfK5zxXwlhqkqgoNCfLQqnGHGRg==";
         };
+        _fYsMvTLj = {
+            "id" = "fYsMvTLj";
+            "file" = "shadowmounts-26.4.0-1.5.jar";
+            "hash" = "sha512-szfKgZ3f8MtJhFjL/b6vyesls4koapkaQX+30QpLnUoFss8byH0KbJw/YSD7slYyg8BON52qSM6suvIEfats0g==";
+        };
     in {
         "BR6KSNeQ" = _BR6KSNeQ;
         "b1iRg4HL" = _b1iRg4HL;
@@ -152,6 +157,7 @@ let
         "NvrKOhlk" = _NvrKOhlk;
         "CdtlGIqp" = _CdtlGIqp;
         "NYUAtDwZ" = _NYUAtDwZ;
+        "fYsMvTLj" = _fYsMvTLj;
         "fabric-1.21" = _2yr4h79i;
         "fabric-1.21.1" = _2yr4h79i;
         "fabric-1.20.1" = _2YQ0kNFS;
@@ -169,6 +175,7 @@ let
         "fabric-26.1.2" = _NYUAtDwZ;
         "fabric-26.2" = _NvrKOhlk;
         "fabric-26.3" = _CdtlGIqp;
+        "fabric-26.4" = _fYsMvTLj;
         "forge-1.21" = _2yr4h79i;
         "forge-1.21.1" = _2yr4h79i;
         "forge-1.20.1" = _2YQ0kNFS;
@@ -186,6 +193,7 @@ let
         "forge-26.1.2" = _NYUAtDwZ;
         "forge-26.2" = _NvrKOhlk;
         "forge-26.3" = _CdtlGIqp;
+        "forge-26.4" = _fYsMvTLj;
         "neoforge-1.21" = _2yr4h79i;
         "neoforge-1.21.1" = _2yr4h79i;
         "neoforge-1.20.1" = _2YQ0kNFS;
@@ -203,6 +211,7 @@ let
         "neoforge-26.1.2" = _NYUAtDwZ;
         "neoforge-26.2" = _NvrKOhlk;
         "neoforge-26.3" = _CdtlGIqp;
+        "neoforge-26.4" = _fYsMvTLj;
         "quilt-1.21" = _2yr4h79i;
         "quilt-1.21.1" = _2yr4h79i;
         "quilt-1.20.1" = _2YQ0kNFS;
@@ -220,6 +229,7 @@ let
         "quilt-26.1.2" = _NYUAtDwZ;
         "quilt-26.2" = _NvrKOhlk;
         "quilt-26.3" = _CdtlGIqp;
+        "quilt-26.4" = _fYsMvTLj;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _BR6KSNeQ;
         "pkg-1.20.1-1.1-fabric+forge+neo" = _b1iRg4HL;
         "pkg-1.21.1-1.1-fabric+forge+neo" = _6gK2sRxP;
@@ -245,7 +255,8 @@ let
         "pkg-26.2.0-1.5-fabric+forge+neo" = _NvrKOhlk;
         "pkg-26.3.0-1.5-fabric+forge+neo" = _CdtlGIqp;
         "pkg-26.1.2-1.5-fabric+forge+neo" = _NYUAtDwZ;
-        "default" = _NYUAtDwZ;
+        "pkg-26.4.0-1.5-fabric+forge+neo" = _fYsMvTLj;
+        "default" = _fYsMvTLj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shadow-mounts";

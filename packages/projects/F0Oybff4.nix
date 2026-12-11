@@ -71,6 +71,16 @@ let
             "file" = "stackraft-v2.4+mod.jar";
             "hash" = "sha512-f/xvEYLRrvpyuNYQRrbBCD2gXMtO/n5JMBnvb7f7U/T+HJu9zKqAHMQycNELp9FocSC6zNAZbZ7CEwujkYFmjg==";
         };
+        _oDL3yagl = {
+            "id" = "oDL3yagl";
+            "file" = "stackraft-v2.5.zip";
+            "hash" = "sha512-q2qWFJS+Cfss1df1ZDdjd8uJna9j1x7K0Z522IQWzn/NtC0esCbf7lF3dvATGBPAXCyo5DtFM8TTENKl164X7w==";
+        };
+        _MeRfQ5K5 = {
+            "id" = "MeRfQ5K5";
+            "file" = "stackraft-v2.5+mod.jar";
+            "hash" = "sha512-0Od1iJ7UmRR6bWV6869RYXblxSGR9NwhIcBQPqq4UwlXkO9BNz4kzslpi/0qaljv/O2FfzApdbJx+hUCzp90lw==";
+        };
     in {
         "OQPKINCX" = _OQPKINCX;
         "OYszOfFH" = _OYszOfFH;
@@ -86,6 +96,8 @@ let
         "aGxnTNJE" = _aGxnTNJE;
         "N1dv9fyB" = _N1dv9fyB;
         "fQOpr2ar" = _fQOpr2ar;
+        "oDL3yagl" = _oDL3yagl;
+        "MeRfQ5K5" = _MeRfQ5K5;
         "datapack-1.21" = _zCYrVcu7;
         "datapack-1.21.2" = _KLEY0lFL;
         "datapack-1.21.3" = _KLEY0lFL;
@@ -95,7 +107,8 @@ let
         "datapack-26.1.1" = _H2A6Efmn;
         "datapack-26.1.2" = _H2A6Efmn;
         "datapack-26.2" = _H2A6Efmn;
-        "datapack-26.3" = _N1dv9fyB;
+        "datapack-26.3" = _oDL3yagl;
+        "datapack-26.4" = _oDL3yagl;
         "fabric-1.21" = _2wvbRUu8;
         "fabric-1.21.2" = _DObJ7UWY;
         "fabric-1.21.3" = _DObJ7UWY;
@@ -105,7 +118,8 @@ let
         "fabric-26.1.1" = _aGxnTNJE;
         "fabric-26.1.2" = _aGxnTNJE;
         "fabric-26.2" = _aGxnTNJE;
-        "fabric-26.3" = _fQOpr2ar;
+        "fabric-26.3" = _MeRfQ5K5;
+        "fabric-26.4" = _MeRfQ5K5;
         "forge-1.21" = _2wvbRUu8;
         "forge-1.21.2" = _DObJ7UWY;
         "forge-1.21.3" = _DObJ7UWY;
@@ -115,7 +129,8 @@ let
         "forge-26.1.1" = _aGxnTNJE;
         "forge-26.1.2" = _aGxnTNJE;
         "forge-26.2" = _aGxnTNJE;
-        "forge-26.3" = _fQOpr2ar;
+        "forge-26.3" = _MeRfQ5K5;
+        "forge-26.4" = _MeRfQ5K5;
         "quilt-1.21" = _2wvbRUu8;
         "quilt-1.21.2" = _DObJ7UWY;
         "quilt-1.21.3" = _DObJ7UWY;
@@ -125,7 +140,8 @@ let
         "quilt-26.1.1" = _aGxnTNJE;
         "quilt-26.1.2" = _aGxnTNJE;
         "quilt-26.2" = _aGxnTNJE;
-        "quilt-26.3" = _fQOpr2ar;
+        "quilt-26.3" = _MeRfQ5K5;
+        "quilt-26.4" = _MeRfQ5K5;
         "neoforge-1.21.2" = _DObJ7UWY;
         "neoforge-1.21.3" = _DObJ7UWY;
         "neoforge-1.21.4" = _DObJ7UWY;
@@ -134,7 +150,8 @@ let
         "neoforge-26.1.1" = _aGxnTNJE;
         "neoforge-26.1.2" = _aGxnTNJE;
         "neoforge-26.2" = _aGxnTNJE;
-        "neoforge-26.3" = _fQOpr2ar;
+        "neoforge-26.3" = _MeRfQ5K5;
+        "neoforge-26.4" = _MeRfQ5K5;
         "pkg-0.1" = _OQPKINCX;
         "pkg-0.1+mod" = _OYszOfFH;
         "pkg-1.1" = _zCYrVcu7;
@@ -149,7 +166,9 @@ let
         "pkg-2.3+mod" = _aGxnTNJE;
         "pkg-2.4" = _N1dv9fyB;
         "pkg-2.4+mod" = _fQOpr2ar;
-        "default" = _fQOpr2ar;
+        "pkg-2.5" = _oDL3yagl;
+        "pkg-2.5+mod" = _MeRfQ5K5;
+        "default" = _MeRfQ5K5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stackraft";

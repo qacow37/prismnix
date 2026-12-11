@@ -966,6 +966,16 @@ let
             "file" = "craft_config-1.1.15+26.4-fabric.jar";
             "hash" = "sha512-IJQU/RPGm11GwPSXfeg7XDg6KHj3+gMc0mBuiRUChYUExdy5UXJGKIc2GzV+Qk/yImUqC26hrnk76ATc2fxqUw==";
         };
+        _2IU1nSFn = {
+            "id" = "2IU1nSFn";
+            "file" = "craft_config-1.1.16+26.4-fabric.jar";
+            "hash" = "sha512-t802aOVABG+iac6BsrdjDqgWNyNIDQS0Y/ecm2Vl4G1pyCIzxUYbXD9uohUE37Foclnnf6wA/vS2RGUQ78beOw==";
+        };
+        _FZ699BSy = {
+            "id" = "FZ699BSy";
+            "file" = "craft_config-1.1.17+26.3-fabric.jar";
+            "hash" = "sha512-olGH7Wmi2k0Fx4HQWo/Qf15VojrV6Nnv0yJsKxVv/L0QEV/ExjPuHeSlS961oDnUJ6L+IsmgOYljvI7mRLFAvQ==";
+        };
     in {
         "e6y95wGC" = _e6y95wGC;
         "5hKkKVt9" = _5hKkKVt9;
@@ -1160,6 +1170,8 @@ let
         "eC3ql3xz" = _eC3ql3xz;
         "fOYNDBFK" = _fOYNDBFK;
         "zfZ3ubGI" = _zfZ3ubGI;
+        "2IU1nSFn" = _2IU1nSFn;
+        "FZ699BSy" = _FZ699BSy;
         "fabric-1.21.11" = _OD5PhZeG;
         "fabric-1.20.1" = _ZzuPnsvb;
         "fabric-1.21.6" = _8ePxxZaO;
@@ -1176,8 +1188,8 @@ let
         "fabric-26.1.1" = _6xbqAnTs;
         "fabric-26.1.2" = _6xbqAnTs;
         "fabric-26.2" = _fpPeVLBv;
-        "fabric-26.3" = _uZrFIHcm;
-        "fabric-26.4" = _zfZ3ubGI;
+        "fabric-26.3" = _FZ699BSy;
+        "fabric-26.4" = _2IU1nSFn;
         "neoforge-1.21.1" = _JJAHhzfZ;
         "neoforge-26.1" = _Ge0W68g5;
         "neoforge-26.1.1" = _Ge0W68g5;
@@ -1371,7 +1383,9 @@ let
         "pkg-1.1.13+26.3-fabric" = _uZrFIHcm;
         "pkg-1.1.14+26.4-fabric" = _eC3ql3xz;
         "pkg-1.1.15+26.4-fabric" = _zfZ3ubGI;
-        "default" = _zfZ3ubGI;
+        "pkg-1.1.16+26.4-fabric" = _2IU1nSFn;
+        "pkg-1.1.17+26.3-fabric" = _FZ699BSy;
+        "default" = _FZ699BSy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craft-config";

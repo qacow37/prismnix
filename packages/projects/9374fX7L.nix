@@ -46,6 +46,16 @@ let
             "file" = "ImmersiveCinematics-fabric-1.20.1-0.3.5.jar";
             "hash" = "sha512-Z81dv4RXGNMy8dhY4E1QqndYT05WP3wgI4GHT37KAKblTGhpWCzxdOszc19sNVyM8YAV2jHpijAQiOm5yuEE0A==";
         };
+        _FyCdnqLE = {
+            "id" = "FyCdnqLE";
+            "file" = "ImmersiveCinematics-forge-1.20.1-0.4.0.jar";
+            "hash" = "sha512-g9mLfrVIacrioyJ634MXuqs8aCCSlSwgXBld4A0wI9nx+84mOfaxE2Ro+hlvTSYelsvkjV5Zp1ikk+FtnwrWQg==";
+        };
+        _PUB90bUg = {
+            "id" = "PUB90bUg";
+            "file" = "ImmersiveCinematics-fabric-1.20.1-0.4.0.jar";
+            "hash" = "sha512-4HO/LW5Pte5gqXhgbvzn0Olsfzf674EvBxs776pXpKvQ+tgxDTNeO0fY/f1jEtDtkeiq6aqBdzYXJQhVTaUDLw==";
+        };
     in {
         "SZhBNdYO" = _SZhBNdYO;
         "w1pnresX" = _w1pnresX;
@@ -56,15 +66,18 @@ let
         "UILWsVXt" = _UILWsVXt;
         "vuLBHSJu" = _vuLBHSJu;
         "Arm1yp1a" = _Arm1yp1a;
-        "forge-1.20.1" = _vuLBHSJu;
-        "fabric-1.20.1" = _Arm1yp1a;
+        "FyCdnqLE" = _FyCdnqLE;
+        "PUB90bUg" = _PUB90bUg;
+        "forge-1.20.1" = _FyCdnqLE;
+        "fabric-1.20.1" = _PUB90bUg;
         "pkg-0.3.0" = _SZhBNdYO;
         "pkg-0.3.1" = _w1pnresX;
         "pkg-0.3.2" = _i3nhoi05;
         "pkg-0.3.3" = _fbcFTFvw;
         "pkg-0.3.4" = _UILWsVXt;
         "pkg-0.3.5" = _Arm1yp1a;
-        "default" = _Arm1yp1a;
+        "pkg-0.4.0" = _PUB90bUg;
+        "default" = _PUB90bUg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersivecinematics";

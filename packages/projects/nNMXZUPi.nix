@@ -291,6 +291,21 @@ let
             "file" = "Infinity-Water-Bucket-NeoForge-26.3-3.0.0.jar";
             "hash" = "sha512-GBwotb5hqd9bamrRDymKCoksWSndjcWvY0otqLcab/DT5FrdiVOx8l9Snz7BLsl+SxB92zJDoDYxyKI+gxHPqQ==";
         };
+        _Nvf9TVho = {
+            "id" = "Nvf9TVho";
+            "file" = "Infinity-Water-Bucket-Fabric-26.4-3.0.1.jar";
+            "hash" = "sha512-r/1/ExcNoMM67taZkuvi+2XI0qXu1t1MqCkP7p8HEhfBVp09F2yXnr3qv2TE+xvrCFVpj1LASmdDF7SsaixgYA==";
+        };
+        _Y2RG6HAT = {
+            "id" = "Y2RG6HAT";
+            "file" = "Infinity-Water-Bucket-Forge-26.4-3.0.1.jar";
+            "hash" = "sha512-oFqE07gbct6L8tWv8eXPJTt0o6hM67EivrQIUITPIRfeAMDkWsEq4DaBYFEF2VyNoULQ0dj00f83it12zBIEHA==";
+        };
+        _k8xphf6V = {
+            "id" = "k8xphf6V";
+            "file" = "Infinity-Water-Bucket-NeoForge-26.4-3.0.1.jar";
+            "hash" = "sha512-Bc5yCRiKT1Sb2jeDn0Ees36b3JSeL08mQR5BzxX3pPv9ZIUMIpJmS/pAdoJVjD7uV+7Lj3bZxoL7+NSljKsXUw==";
+        };
     in {
         "SJdUYwxX" = _SJdUYwxX;
         "4gDKZEeW" = _4gDKZEeW;
@@ -350,6 +365,9 @@ let
         "QpPDooWw" = _QpPDooWw;
         "WHjtwuRj" = _WHjtwuRj;
         "vptwsxjV" = _vptwsxjV;
+        "Nvf9TVho" = _Nvf9TVho;
+        "Y2RG6HAT" = _Y2RG6HAT;
+        "k8xphf6V" = _k8xphf6V;
         "fabric-1.17" = _4gDKZEeW;
         "fabric-1.17.1" = _VPUKSdLD;
         "fabric-1.4.1" = _R8qRcuLy;
@@ -530,6 +548,7 @@ let
         "fabric-26.1.1" = _LkV9VN2o;
         "fabric-26.1.2" = _LkV9VN2o;
         "fabric-26.2" = _LkV9VN2o;
+        "fabric-26.4" = _Nvf9TVho;
         "forge-1.7.10" = _yOmwoZJ3;
         "forge-1.8.9" = _cbbiLigu;
         "forge-1.9.4" = _7QoLYAB7;
@@ -568,6 +587,7 @@ let
         "forge-26.1.1" = _QpPDooWw;
         "forge-26.1.2" = _QpPDooWw;
         "forge-26.2" = _QpPDooWw;
+        "forge-26.4" = _Y2RG6HAT;
         "quilt-1.19.4" = _jygdQgvj;
         "quilt-1.20.1" = _9prllKDn;
         "quilt-1.20.2" = _g30PcP8e;
@@ -588,6 +608,7 @@ let
         "quilt-26.1.1" = _LkV9VN2o;
         "quilt-26.1.2" = _LkV9VN2o;
         "quilt-26.2" = _LkV9VN2o;
+        "quilt-26.4" = _Nvf9TVho;
         "neoforge-1.20.2" = _hRBeyFSa;
         "neoforge-1.20.3" = _hRBeyFSa;
         "neoforge-1.20.4" = _hRBeyFSa;
@@ -607,6 +628,7 @@ let
         "neoforge-26.1.2" = _WHjtwuRj;
         "neoforge-26.2" = _WHjtwuRj;
         "neoforge-26.3" = _vptwsxjV;
+        "neoforge-26.4" = _k8xphf6V;
         "pkg-1.4-mc1.17-fabric" = _SJdUYwxX;
         "pkg-1.4.1-mc1.17-fabric" = _4gDKZEeW;
         "pkg-1.4.7-2.0.0-fabric" = _R8qRcuLy;
@@ -665,7 +687,10 @@ let
         "pkg-26.1-3.0.0-forge" = _QpPDooWw;
         "pkg-26.1-3.0.0-neoforge" = _WHjtwuRj;
         "pkg-26.3-3.0.0-neoforge" = _vptwsxjV;
-        "default" = _vptwsxjV;
+        "pkg-26.4-3.0.1-fabric" = _Nvf9TVho;
+        "pkg-26.4-3.0.1-forge" = _Y2RG6HAT;
+        "pkg-26.4-3.0.1-neoforge" = _k8xphf6V;
+        "default" = _k8xphf6V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "infinity-water-bucket";

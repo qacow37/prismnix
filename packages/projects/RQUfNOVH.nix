@@ -31,6 +31,11 @@ let
             "file" = "AL's Piglins Revamped+FA 1.2.zip";
             "hash" = "sha512-oTPOh0WjdBaVp/t5RxZajgcQlHryi1VFppEuHuaD+/3gqP33fZuvLPTxMxMdzls3kZcwD5NNfvQhHJXsVMrtRA==";
         };
+        _Z62GFapP = {
+            "id" = "Z62GFapP";
+            "file" = "AL's Piglins Revamped+FA 2.0.zip";
+            "hash" = "sha512-YMk6QVl7vqZWwvjdADUL9XPJSKf0Fz4IaKaiOknU6U2XZFwLjibv04Vt/BgJ6VKgkVLK16hjG+NhhUlcmz0yfw==";
+        };
     in {
         "aNE4TBbR" = _aNE4TBbR;
         "dPnYtguJ" = _dPnYtguJ;
@@ -38,6 +43,7 @@ let
         "70WNSaSk" = _70WNSaSk;
         "kxPIFnVU" = _kxPIFnVU;
         "WogeFltv" = _WogeFltv;
+        "Z62GFapP" = _Z62GFapP;
         "minecraft-1.21.2" = _aNE4TBbR;
         "minecraft-1.21.3" = _aNE4TBbR;
         "minecraft-1.21.4" = _aNE4TBbR;
@@ -46,13 +52,20 @@ let
         "minecraft-1.21.8" = _kxPIFnVU;
         "minecraft-1.21.5" = _kxPIFnVU;
         "minecraft-1.21.11" = _WogeFltv;
+        "minecraft-26.4" = _Z62GFapP;
+        "minecraft-26.3" = _Z62GFapP;
+        "minecraft-26.2" = _Z62GFapP;
+        "minecraft-26.1.2" = _Z62GFapP;
+        "minecraft-26.1.1" = _Z62GFapP;
+        "minecraft-26.1" = _Z62GFapP;
         "pkg-1.0" = _aNE4TBbR;
         "pkg-1.1" = _dPnYtguJ;
         "pkg-1.1.1" = _7JI5etPO;
         "pkg-1.1.2" = _70WNSaSk;
         "pkg-1.1.3" = _kxPIFnVU;
         "pkg-1.2" = _WogeFltv;
-        "default" = _WogeFltv;
+        "pkg-2.0" = _Z62GFapP;
+        "default" = _Z62GFapP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "als-piglins-revamped-x-fresh-animations";

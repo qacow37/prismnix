@@ -96,6 +96,11 @@ let
             "file" = "DyeAllTheThings-1.11.0-26.3.jar";
             "hash" = "sha512-JNBVpr+TPNTmpTIafAb9zpU/g3kBSm4cwvWCqk6aVCDhVmLqMDadJCza7snK4T1wS0Japnb7twskNHdg1sLPSQ==";
         };
+        _L8wdv7ju = {
+            "id" = "L8wdv7ju";
+            "file" = "DyeAllTheThings-1.12.0-26.4.jar";
+            "hash" = "sha512-oP6yaPWH2Yp9MIGw9hdKdcKavJ2iNkp8RdHQ9XzqzaHCxtJURxNLme/aenYoopDgCQlyfDcIpRf4d+7aubpgsw==";
+        };
     in {
         "NXpiZ5xk" = _NXpiZ5xk;
         "E0iS8TsL" = _E0iS8TsL;
@@ -116,6 +121,7 @@ let
         "7tWbPcjZ" = _7tWbPcjZ;
         "wmiZAN3t" = _wmiZAN3t;
         "NgUYxGjy" = _NgUYxGjy;
+        "L8wdv7ju" = _L8wdv7ju;
         "fabric-1.16" = _Bb4fEqaV;
         "fabric-1.16.1" = _Bb4fEqaV;
         "fabric-1.16.2" = _Bb4fEqaV;
@@ -156,6 +162,7 @@ let
         "fabric-26.1.2" = _7tWbPcjZ;
         "fabric-26.2" = _wmiZAN3t;
         "fabric-26.3" = _NgUYxGjy;
+        "fabric-26.4" = _L8wdv7ju;
         "pkg-1.2.0" = _NXpiZ5xk;
         "pkg-1.2.1" = _E0iS8TsL;
         "pkg-1.3.0" = _MjSzt0UE;
@@ -175,7 +182,8 @@ let
         "pkg-1.9.0" = _7tWbPcjZ;
         "pkg-1.10.0" = _wmiZAN3t;
         "pkg-1.11.0" = _NgUYxGjy;
-        "default" = _NgUYxGjy;
+        "pkg-1.12.0" = _L8wdv7ju;
+        "default" = _L8wdv7ju;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dyeallthethings";

@@ -1721,6 +1721,21 @@ let
             "file" = "critterarmory-26.3-0.6.5-forge.jar";
             "hash" = "sha512-PHiY4OjOKTlOiTAAwhT1EZMeD9V2kM877JJylELpFYh1WqwYV2nUdADVeS93NWvTvp4/Zb2ey+ii8B+R36lqpQ==";
         };
+        _ops4LSXG = {
+            "id" = "ops4LSXG";
+            "file" = "critterarmory-26.4-0.6.5-fabric.jar";
+            "hash" = "sha512-IUp4HOuW4WGntwGvYMvTzioynQVCB8H1p+31PVunKDLMeGYxUbld02IgfiYJhI31/w8dIWEMcvTXTL/u6rYjyw==";
+        };
+        _QzA7c7PX = {
+            "id" = "QzA7c7PX";
+            "file" = "critterarmory-26.4-0.6.5-forge.jar";
+            "hash" = "sha512-0d2fNOB9ho+R7GwvoKgfJv2BioZ+0dvhbiwwZECyI3KlG434CONDV/SjgBjqQbjTQdqwiT0XQjFk+7Taa+zyQA==";
+        };
+        _HSEKspgs = {
+            "id" = "HSEKspgs";
+            "file" = "critterarmory-26.4-0.6.5-neoforge.jar";
+            "hash" = "sha512-EqdzfQ7pW7zyM+hMZ2Hym9fLjHka5qlE77jhywKzqaEwJ29VjN7IriNPkOzX+E/AVuvGZa/2ZszRwgnAAGestg==";
+        };
     in {
         "Nb64smST" = _Nb64smST;
         "g3xxrNdp" = _g3xxrNdp;
@@ -2066,6 +2081,9 @@ let
         "Qcu5lZ5g" = _Qcu5lZ5g;
         "hIjum6NY" = _hIjum6NY;
         "FN5q9Ctj" = _FN5q9Ctj;
+        "ops4LSXG" = _ops4LSXG;
+        "QzA7c7PX" = _QzA7c7PX;
+        "HSEKspgs" = _HSEKspgs;
         "fabric-1.21.4" = _GVr4vfGm;
         "fabric-1.21.2" = _3ZdwrYWL;
         "fabric-1.21.3" = _3ZdwrYWL;
@@ -2094,6 +2112,7 @@ let
         "fabric-26.1.2" = _Y5AigU8I;
         "fabric-26.2" = _9YdQnzUw;
         "fabric-26.3" = _Qcu5lZ5g;
+        "fabric-26.4" = _ops4LSXG;
         "quilt-1.21.4" = _GVr4vfGm;
         "quilt-1.21.2" = _3ZdwrYWL;
         "quilt-1.21.3" = _3ZdwrYWL;
@@ -2122,6 +2141,7 @@ let
         "quilt-26.1.2" = _Y5AigU8I;
         "quilt-26.2" = _9YdQnzUw;
         "quilt-26.3" = _Qcu5lZ5g;
+        "quilt-26.4" = _ops4LSXG;
         "forge-1.21.4" = _6WNYh7aV;
         "forge-1.21.3" = _JN8RlLGV;
         "forge-1.21.1" = _xCpraSMc;
@@ -2147,6 +2167,7 @@ let
         "forge-26.1.2" = _dZIy4k2R;
         "forge-26.2" = _9o7mBY6n;
         "forge-26.3" = _FN5q9Ctj;
+        "forge-26.4" = _QzA7c7PX;
         "neoforge-1.21.4" = _EFodpkjq;
         "neoforge-1.21.3" = _5u2zFrLK;
         "neoforge-1.21" = _r6dnL61T;
@@ -2169,6 +2190,7 @@ let
         "neoforge-26.1.2" = _kCItBkwf;
         "neoforge-26.2" = _T83KrVyQ;
         "neoforge-26.3" = _hIjum6NY;
+        "neoforge-26.4" = _HSEKspgs;
         "pkg-1.21.4-0.1.0-fabric" = _Nb64smST;
         "pkg-1.21.4-0.1.0-forge" = _g3xxrNdp;
         "pkg-1.21.4-0.1.0-neoforge" = _M9NT2GUI;
@@ -2513,7 +2535,10 @@ let
         "pkg-26.3-0.6.5-fabric" = _Qcu5lZ5g;
         "pkg-26.3-0.6.5-neoforge" = _hIjum6NY;
         "pkg-26.3-0.6.5-forge" = _FN5q9Ctj;
-        "default" = _FN5q9Ctj;
+        "pkg-26.4-0.6.5-fabric" = _ops4LSXG;
+        "pkg-26.4-0.6.5-forge" = _QzA7c7PX;
+        "pkg-26.4-0.6.5-neoforge" = _HSEKspgs;
+        "default" = _HSEKspgs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "critter-armory";

@@ -41,6 +41,11 @@ let
             "file" = "NoteBlockTuner-2.0.2-1.26.3.jar";
             "hash" = "sha512-w7nC4rlBAhqC1yqIKUBL4L30NDvUAD4B9rrLW04th8RLe2B3JdHJZnZ422yOf+kSJpZ/PgNcSH5qvxKzua6yGg==";
         };
+        _Ap6zSv9R = {
+            "id" = "Ap6zSv9R";
+            "file" = "NoteBlockTuner-2.0.2-1.26.4.jar";
+            "hash" = "sha512-LK1EatsQ5ci+HgzpR08N9Ud6bo1XNkxy4VbAzWyFXoTaPtuH6ykFaJb5C5gSnIfil+mFiQp2+190VBdQhlfzKg==";
+        };
     in {
         "NubMIAv0" = _NubMIAv0;
         "ZnW1SUrz" = _ZnW1SUrz;
@@ -50,6 +55,7 @@ let
         "NcIQqwOG" = _NcIQqwOG;
         "o7VlakNZ" = _o7VlakNZ;
         "B8qu7myq" = _B8qu7myq;
+        "Ap6zSv9R" = _Ap6zSv9R;
         "fabric-1.21.8" = _Zikro2bV;
         "fabric-1.21" = _ZnW1SUrz;
         "fabric-1.21.1" = _ZnW1SUrz;
@@ -67,6 +73,7 @@ let
         "fabric-26.1.2" = _NcIQqwOG;
         "fabric-26.2" = _o7VlakNZ;
         "fabric-26.3" = _B8qu7myq;
+        "fabric-26.4" = _Ap6zSv9R;
         "pkg-1.0.0-1.21.8" = _NubMIAv0;
         "pkg-1.0.0-1.21.0" = _ZnW1SUrz;
         "pkg-1.0.0-1.21.2" = _Zikro2bV;
@@ -75,7 +82,8 @@ let
         "pkg-2.0.1-1.26.1" = _NcIQqwOG;
         "pkg-2.0.1-1.26.2" = _o7VlakNZ;
         "pkg-2.0.2-1.26.3" = _B8qu7myq;
-        "default" = _B8qu7myq;
+        "pkg-2.0.2-1.26.4" = _Ap6zSv9R;
+        "default" = _Ap6zSv9R;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "note-block-tuner";

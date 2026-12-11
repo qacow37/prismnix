@@ -61,6 +61,26 @@ let
             "file" = "betterp2p-1.5.2.jar";
             "hash" = "sha512-l9aMgRnbwaNTT9XC/3RCip3el9KuNQOItB4c+x/ki5UWHmJ2NbNdcy7TmFE7tACoamvwZ54dY9AjGPZe+ufALQ==";
         };
+        _fgRnFDZA = {
+            "id" = "fgRnFDZA";
+            "file" = "betterp2p-1.5.3.jar";
+            "hash" = "sha512-pC8H3rP6ZHcWjVjuyJYnF3Pfbx7oO+TB1az/xXJQpo4FyoOmFyXvKvUSiKEWa+CXHdlrY6DeOPyet80hDLSdeA==";
+        };
+        _MckBFM4V = {
+            "id" = "MckBFM4V";
+            "file" = "betterp2p-1.6.0.jar";
+            "hash" = "sha512-0OQk4+3GKySMRo1yoFTaRNPqS+FLTM5s04xZrdC6BcWvrMCHGY56cSnZCNcsgKuyhaWr+56DxS+dnWk1Uyx3UA==";
+        };
+        _3nu1LOpG = {
+            "id" = "3nu1LOpG";
+            "file" = "betterp2p-1.6.0-fabric.jar";
+            "hash" = "sha512-e8dO+XyL5wWGvQDjECZUOgcTgB0LeDe0HSDMv+UWs6lfdBBKgWgXOfbqRqKwlChoA8Hl7XIAyYL0/11QwGZCDA==";
+        };
+        _Up0wI2Hw = {
+            "id" = "Up0wI2Hw";
+            "file" = "betterp2p-1.6.0-forge.jar";
+            "hash" = "sha512-MMGoYqeeCiL6FCQKUVgPIKUsRNnRjWWrtylNojjIoz71Brl6AHGWQhNgbINE92W5qmj4A3RyEnubtGwznUIuDA==";
+        };
     in {
         "V7LNV4LT" = _V7LNV4LT;
         "rMKqzOup" = _rMKqzOup;
@@ -74,10 +94,14 @@ let
         "9fICjMvt" = _9fICjMvt;
         "TKc92rIP" = _TKc92rIP;
         "NdUFCPLe" = _NdUFCPLe;
-        "forge-1.20.1" = _9fICjMvt;
-        "fabric-1.20.1" = _1IxkhVuG;
+        "fgRnFDZA" = _fgRnFDZA;
+        "MckBFM4V" = _MckBFM4V;
+        "3nu1LOpG" = _3nu1LOpG;
+        "Up0wI2Hw" = _Up0wI2Hw;
+        "forge-1.20.1" = _Up0wI2Hw;
+        "fabric-1.20.1" = _3nu1LOpG;
         "neoforge-1.20.1" = _9fICjMvt;
-        "neoforge-1.21.1" = _NdUFCPLe;
+        "neoforge-1.21.1" = _MckBFM4V;
         "pkg-1.4.0" = _rMKqzOup;
         "pkg-1.4.1" = _8rJ0to1t;
         "pkg-1.4.2" = _nTVuQjRK;
@@ -85,7 +109,9 @@ let
         "pkg-1.5.0" = _9fICjMvt;
         "pkg-1.5.1" = _TKc92rIP;
         "pkg-1.5.2" = _NdUFCPLe;
-        "default" = _NdUFCPLe;
+        "pkg-1.5.3" = _fgRnFDZA;
+        "pkg-1.6.0" = _Up0wI2Hw;
+        "default" = _Up0wI2Hw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterp2p";

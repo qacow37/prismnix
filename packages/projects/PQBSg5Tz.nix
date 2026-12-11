@@ -156,6 +156,16 @@ let
             "file" = "dungeons_reborn-0.2.2-1.21.1.jar";
             "hash" = "sha512-61Rj21BEVZocPGkVJ61FGuuDyjvN5R0dK/1j4274UAiRR7jtNy4aDheNEAzxFNNhEqI1Ds4DMVC7wCeKz6kDSw==";
         };
+        _gQfCNDbk = {
+            "id" = "gQfCNDbk";
+            "file" = "dungeons_reborn-0.2.3-1.21.1.jar";
+            "hash" = "sha512-UAhTxIJubSw2OV6sz+G1lztUaLOMcnHQ/jVzHTfiasieIwdZoq63JUw4R97cCY9S7B4RRrrbjb6lKnU4GDqAlA==";
+        };
+        _XH6bxdni = {
+            "id" = "XH6bxdni";
+            "file" = "dungeons_reborn-0.2.3-26.4.jar";
+            "hash" = "sha512-MkXKulCrFvJBAEzN2w9UR9Bit3RMD2jTsmQZyw7s9qMJ5MUM0bOrF8MWp3l94+UN19Y/STVnz1CEXs9gXMN+gw==";
+        };
     in {
         "rLHg6ymq" = _rLHg6ymq;
         "z4Reabdt" = _z4Reabdt;
@@ -188,7 +198,9 @@ let
         "jQT5PXgy" = _jQT5PXgy;
         "QV0ynNzr" = _QV0ynNzr;
         "usrvIZxM" = _usrvIZxM;
-        "fabric-1.21.1" = _usrvIZxM;
+        "gQfCNDbk" = _gQfCNDbk;
+        "XH6bxdni" = _XH6bxdni;
+        "fabric-1.21.1" = _gQfCNDbk;
         "fabric-1.21.3" = _z4Reabdt;
         "fabric-1.21.4" = _DRb2Jthi;
         "fabric-1.21.5" = _F2TTE4SW;
@@ -203,6 +215,7 @@ let
         "fabric-26.1.2" = _yb7hD1Ef;
         "fabric-26.2" = _jQT5PXgy;
         "fabric-26.3" = _QV0ynNzr;
+        "fabric-26.4" = _XH6bxdni;
         "pkg-0.0.1" = _z4Reabdt;
         "pkg-0.0.2" = _39PCRnqM;
         "pkg-0.0.3" = _pSVvc3h5;
@@ -218,7 +231,8 @@ let
         "pkg-0.2.0" = _PIK4U4ip;
         "pkg-0.2.1" = _QV0ynNzr;
         "pkg-0.2.2" = _usrvIZxM;
-        "default" = _usrvIZxM;
+        "pkg-0.2.3" = _XH6bxdni;
+        "default" = _XH6bxdni;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dungeonsreborn";

@@ -91,6 +91,11 @@ let
             "file" = "Better Side Shield 1.21+.zip";
             "hash" = "sha512-pJQBKu5nVs8pFsDkGaKOzp2q9QdudVHmSjFA0C9yIWh4jnzoCBYQ6CxsUOi5k61/pV4I4BRAWASympPft5iTjA==";
         };
+        _hPYW9UBG = {
+            "id" = "hPYW9UBG";
+            "file" = "Better Side Shield 26.4.zip";
+            "hash" = "sha512-0HVN5/Hlu0wvxh0SsWWuSt1Tu72FgD0lC3+Kw5SpGUGSOQUiEIsyHn1xriO4Blj47F8q+PrIqAxlO07Zzp+7gw==";
+        };
     in {
         "ZvJzdel5" = _ZvJzdel5;
         "X6wVfImC" = _X6wVfImC;
@@ -110,6 +115,7 @@ let
         "NamM1xN5" = _NamM1xN5;
         "4qlPvuXB" = _4qlPvuXB;
         "Su3nWaV8" = _Su3nWaV8;
+        "hPYW9UBG" = _hPYW9UBG;
         "minecraft-1.20" = _ZvJzdel5;
         "minecraft-1.20.1" = _ZvJzdel5;
         "minecraft-1.20.2" = _X6wVfImC;
@@ -134,6 +140,7 @@ let
         "minecraft-26.1.2" = _xciLvtYh;
         "minecraft-26.2" = _NamM1xN5;
         "minecraft-26.3" = _Su3nWaV8;
+        "minecraft-26.4" = _hPYW9UBG;
         "pkg-v1-1.20-1.20.1" = _ZvJzdel5;
         "pkg-1.20.2" = _X6wVfImC;
         "pkg-1.20.3-1.20.4" = _LaLrSQok;
@@ -151,7 +158,8 @@ let
         "pkg-1.21-1.21.11" = _Rld4NAnr;
         "pkg-26.2" = _NamM1xN5;
         "pkg-26.3" = _Su3nWaV8;
-        "default" = _Su3nWaV8;
+        "pkg-26.4" = _hPYW9UBG;
+        "default" = _hPYW9UBG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-side-shield";

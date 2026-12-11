@@ -801,6 +801,16 @@ let
             "file" = "largefluidtank-fabric-26.30.4.jar";
             "hash" = "sha512-cs+ZkM3OVMnYOygEJjQNb6iuHsWxN24/sj4yux0vfa2ExjCdrP9YuDpfIU1MCpIOP8xn80jNYnSEwPq7Gre2ew==";
         };
+        _w6nYgMJO = {
+            "id" = "w6nYgMJO";
+            "file" = "largefluidtank-neoforge-26.40.0.jar";
+            "hash" = "sha512-HS1r1hbW/mra5v3qYhwiAXryn9ClqC93g/a8Ca3wTt3xE59OAd530PNfpLH6SMJuEKuUw71HH9T264gEApEWuQ==";
+        };
+        _pWltllZe = {
+            "id" = "pWltllZe";
+            "file" = "largefluidtank-fabric-26.40.0.jar";
+            "hash" = "sha512-mH/SfKJy87xZFCl3PCdktwIqpWjokEGlYckVCIaBto+TNR98dbKkmFVTyoDpsYrqotan4yjrvYvgOs1PCqeGvQ==";
+        };
     in {
         "jn4tQYL1" = _jn4tQYL1;
         "GYXkC4Kg" = _GYXkC4Kg;
@@ -962,6 +972,8 @@ let
         "z1JQG0eH" = _z1JQG0eH;
         "8ou1GhAz" = _8ou1GhAz;
         "Yo3VeKNg" = _Yo3VeKNg;
+        "w6nYgMJO" = _w6nYgMJO;
+        "pWltllZe" = _pWltllZe;
         "fabric-1.19.4" = _kF9zphxS;
         "fabric-1.20.1" = _ovwod0Uq;
         "fabric-1.20.2" = _Py47UbdF;
@@ -981,6 +993,7 @@ let
         "fabric-26.1.2" = _1QamGc2g;
         "fabric-26.2" = _Hu4rTHHF;
         "fabric-26.3" = _Yo3VeKNg;
+        "fabric-26.4" = _pWltllZe;
         "forge-1.19.4" = _G9KwkQPB;
         "forge-1.20.1" = _RXUKseli;
         "forge-1.20.2" = _EPWczJbw;
@@ -1008,6 +1021,7 @@ let
         "neoforge-26.1.2" = _U1siSPCo;
         "neoforge-26.2" = _CJObir9h;
         "neoforge-26.3" = _8ou1GhAz;
+        "neoforge-26.4" = _w6nYgMJO;
         "pkg-1.0.0" = _GYXkC4Kg;
         "pkg-1.0.1" = _G9KwkQPB;
         "pkg-20.1.0" = _MIObWun4;
@@ -1081,7 +1095,9 @@ let
         "pkg-26.30.3-fabric" = _z1JQG0eH;
         "pkg-26.30.4-neoforge" = _8ou1GhAz;
         "pkg-26.30.4-fabric" = _Yo3VeKNg;
-        "default" = _Yo3VeKNg;
+        "pkg-26.40.0-neoforge" = _w6nYgMJO;
+        "pkg-26.40.0-fabric" = _pWltllZe;
+        "default" = _pWltllZe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "large-fluid-tank";

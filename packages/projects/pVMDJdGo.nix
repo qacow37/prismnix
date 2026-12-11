@@ -151,6 +151,11 @@ let
             "file" = "EnchantedBooks26.3.zip";
             "hash" = "sha512-QHvv7HwaugdZHX0y116wkJFrKFBQx6n2j7dJnuHOJkgp2yJ58e+18YaJtsVuTRaE2bllhJ5BuaUK/2FXPNxXdg==";
         };
+        _QI7ZO745 = {
+            "id" = "QI7ZO745";
+            "file" = "EnchantedBooks26.4.zip";
+            "hash" = "sha512-fGzpOvDl1Jqvk5vsyY2mvl4kvJc5sYJ+eoGHaowUM+YclHwJka41Vfqzv/c7l7o8HPrR8TooV1azyecC4RddvQ==";
+        };
     in {
         "B7RggzNQ" = _B7RggzNQ;
         "u2v4ALTt" = _u2v4ALTt;
@@ -182,6 +187,7 @@ let
         "ggFFuQyo" = _ggFFuQyo;
         "IjnsXSya" = _IjnsXSya;
         "AqjaWekE" = _AqjaWekE;
+        "QI7ZO745" = _QI7ZO745;
         "minecraft-1.13" = _yoepDeRw;
         "minecraft-1.13.1" = _yoepDeRw;
         "minecraft-1.13.2" = _yoepDeRw;
@@ -233,6 +239,7 @@ let
         "minecraft-26.1.2" = _ggFFuQyo;
         "minecraft-26.2" = _IjnsXSya;
         "minecraft-26.3" = _AqjaWekE;
+        "minecraft-26.4" = _QI7ZO745;
         "pkg-1.19-8" = _B7RggzNQ;
         "pkg-1.13-1.20.4" = _u2v4ALTt;
         "pkg-1.13-1.20.1" = _FokJ4z0g;
@@ -263,7 +270,8 @@ let
         "pkg-26.1-26.1.2" = _ggFFuQyo;
         "pkg-26.2" = _IjnsXSya;
         "pkg-26.3" = _AqjaWekE;
-        "default" = _AqjaWekE;
+        "pkg-26.4" = _QI7ZO745;
+        "default" = _QI7ZO745;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "different-textures-for-enchanted-books";

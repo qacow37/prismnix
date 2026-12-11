@@ -176,6 +176,11 @@ let
             "file" = "YeeteriteExtras-2.1.2-1.26.3.jar";
             "hash" = "sha512-y6WtDAVTJKq3HTPAgoQOudYDGwCycT3mzslTsPQIINhOJk7aYAaUDFTUd8hqRjxqhehmipb7t3dvF7OoZroeXQ==";
         };
+        _G872vVPI = {
+            "id" = "G872vVPI";
+            "file" = "YeeteriteExtras-2.1.2-1.26.4.jar";
+            "hash" = "sha512-Oqlb5M18PSK1IYUdPhZosZecBn1aFuEaMNUjybLKcOdclr52E4Z7ry5A5RGdgHGS+a9EqBF7zjJp4idAh32DSg==";
+        };
     in {
         "vUQjCL4Q" = _vUQjCL4Q;
         "lWScjU8n" = _lWScjU8n;
@@ -212,6 +217,7 @@ let
         "LbXisihH" = _LbXisihH;
         "fFdRZkaP" = _fFdRZkaP;
         "Z4zkSepG" = _Z4zkSepG;
+        "G872vVPI" = _G872vVPI;
         "fabric-1.20" = _bRxzUleH;
         "fabric-1.20.1" = _bRxzUleH;
         "fabric-1.20.2" = _bRxzUleH;
@@ -236,6 +242,7 @@ let
         "fabric-26.1.2" = _lcKH94pl;
         "fabric-26.2" = _fFdRZkaP;
         "fabric-26.3" = _Z4zkSepG;
+        "fabric-26.4" = _G872vVPI;
         "pkg-1.0.0-1.20+" = _vUQjCL4Q;
         "pkg-1.0.0-1.20.3+" = _lWScjU8n;
         "pkg-1.0.0-1.20.5+" = _kJc3F5f9;
@@ -271,7 +278,8 @@ let
         "pkg-2.1.0-1.26.2" = _LbXisihH;
         "pkg-2.1.1-1.26.2" = _fFdRZkaP;
         "pkg-2.1.2-1.26.3" = _Z4zkSepG;
-        "default" = _Z4zkSepG;
+        "pkg-2.1.2-1.26.4" = _G872vVPI;
+        "default" = _G872vVPI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yeeterite-extras";

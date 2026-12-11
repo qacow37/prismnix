@@ -511,6 +511,21 @@ let
             "file" = "ForceCraft-26.4-10.0.1.jar";
             "hash" = "sha512-aNMtJfZQVIWmkOAEYdXaXLmwj0KNcfhw3G56fdxwSjQcU1z6wSlXvcuZUj10qoiSy0FTak8mHOmcQJtdSAKGTw==";
         };
+        _Lgn1OF7y = {
+            "id" = "Lgn1OF7y";
+            "file" = "forcecraft-1.21.1-6.2.9.jar";
+            "hash" = "sha512-xwAQv4AIk8RV4kTpZ6Ow6PwzUldzQcOWFfn00RmZ+y8Zy/Kgw4T7zpE5jzrmQiOZcWRC3FG4AFElsr9Qrde+zQ==";
+        };
+        _zrGryQ08 = {
+            "id" = "zrGryQ08";
+            "file" = "ForceCraft-26.4-10.0.2.jar";
+            "hash" = "sha512-0HQOIC1Jx0FVcZ+liE77SSpkYvfSGn4PM9NENIBH1Bc7rJtjYoP2i/4A7d3G3qDs+66QSp2SIp/Tg2jC2lU2xg==";
+        };
+        _YliPXnFD = {
+            "id" = "YliPXnFD";
+            "file" = "ForceCraft-26.4-10.0.3.jar";
+            "hash" = "sha512-cJFkM9kc4MnBlvLCp/JmK7XkVqVmLXUiE8fYpsEsvLC1Pro4hG4g42qK3J8Ch39iCUk0S2RW5w8vBZGqmsqwqA==";
+        };
     in {
         "lCPw4gpe" = _lCPw4gpe;
         "OgKrbWBJ" = _OgKrbWBJ;
@@ -614,6 +629,9 @@ let
         "LXus7Vzw" = _LXus7Vzw;
         "ih7BqHk6" = _ih7BqHk6;
         "zLLsTTtx" = _zLLsTTtx;
+        "Lgn1OF7y" = _Lgn1OF7y;
+        "zrGryQ08" = _zrGryQ08;
+        "YliPXnFD" = _YliPXnFD;
         "forge-1.16.5" = _7pfQIMtA;
         "forge-1.18.1" = _OgKrbWBJ;
         "forge-1.18.2" = _jmZvatVf;
@@ -625,10 +643,10 @@ let
         "neoforge-1.20" = _C2RFaAC9;
         "neoforge-1.20.1" = _C2RFaAC9;
         "neoforge-1.20.4" = _LTvXlApO;
-        "neoforge-1.21.1" = _roWfi5Si;
+        "neoforge-1.21.1" = _Lgn1OF7y;
         "neoforge-26.1.2" = _yR2FTiX5;
         "neoforge-26.3" = _LXus7Vzw;
-        "neoforge-26.4" = _zLLsTTtx;
+        "neoforge-26.4" = _YliPXnFD;
         "pkg-1.0.8.4" = _lCPw4gpe;
         "pkg-2.1.2" = _OgKrbWBJ;
         "pkg-2.2.0" = _behK4YhZ;
@@ -728,7 +746,10 @@ let
         "pkg-9.0.1" = _LXus7Vzw;
         "pkg-10.0.0" = _ih7BqHk6;
         "pkg-10.0.1" = _zLLsTTtx;
-        "default" = _zLLsTTtx;
+        "pkg-6.2.9" = _Lgn1OF7y;
+        "pkg-10.0.2" = _zrGryQ08;
+        "pkg-10.0.3" = _YliPXnFD;
+        "default" = _YliPXnFD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forcecraft";

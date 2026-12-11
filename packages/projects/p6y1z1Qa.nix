@@ -386,6 +386,11 @@ let
             "file" = "grindstonesharpertools-26.1.2-4.3.jar";
             "hash" = "sha512-4p5ML9SU7TJXBE1lVRynW5DS8qdM4yCppgLtQ0Y2LqvyMik3MHhiaLn9xNPzO4OezqypkMbB0tdPNhTzlEBwTg==";
         };
+        _B0sVF4MK = {
+            "id" = "B0sVF4MK";
+            "file" = "grindstonesharpertools-26.4.0-4.3.jar";
+            "hash" = "sha512-gZctmQqKiN0oM2e2y3SRcdeWfbdB1ajHUX3jNFbtFbdMi+eChxBqYS71NHzCSvg92mWd4FCUKG5kVwfoqZUTqA==";
+        };
     in {
         "1VZ6df1N" = _1VZ6df1N;
         "evAzaJHw" = _evAzaJHw;
@@ -464,6 +469,7 @@ let
         "GgxA3cae" = _GgxA3cae;
         "L4PcjMdo" = _L4PcjMdo;
         "qeirXPTj" = _qeirXPTj;
+        "B0sVF4MK" = _B0sVF4MK;
         "fabric-1.16.5" = _rhlehYbS;
         "fabric-1.18.2" = _edOVXzaw;
         "fabric-1.19.2" = _z8KfF07r;
@@ -493,6 +499,7 @@ let
         "fabric-26.1.2" = _qeirXPTj;
         "fabric-26.2" = _GgxA3cae;
         "fabric-26.3" = _L4PcjMdo;
+        "fabric-26.4" = _B0sVF4MK;
         "forge-1.16.5" = _MZcVkDNo;
         "forge-1.18.2" = _edOVXzaw;
         "forge-1.19.2" = _z8KfF07r;
@@ -520,6 +527,7 @@ let
         "forge-26.1.2" = _qeirXPTj;
         "forge-26.2" = _GgxA3cae;
         "forge-26.3" = _L4PcjMdo;
+        "forge-26.4" = _B0sVF4MK;
         "quilt-1.18.2" = _edOVXzaw;
         "quilt-1.19.2" = _z8KfF07r;
         "quilt-1.19.3" = _SlWvQmJm;
@@ -548,6 +556,7 @@ let
         "quilt-26.1.2" = _qeirXPTj;
         "quilt-26.2" = _GgxA3cae;
         "quilt-26.3" = _L4PcjMdo;
+        "quilt-26.4" = _B0sVF4MK;
         "neoforge-1.20.2" = _ull6syu7;
         "neoforge-1.20.1" = _bVrVP8Dh;
         "neoforge-1.20.3" = _76TiymBX;
@@ -571,6 +580,7 @@ let
         "neoforge-26.1.2" = _qeirXPTj;
         "neoforge-26.2" = _GgxA3cae;
         "neoforge-26.3" = _L4PcjMdo;
+        "neoforge-26.4" = _B0sVF4MK;
         "pkg-1.16.5-2.2-fabric" = _1VZ6df1N;
         "pkg-1.18.2-2.2-fabric" = _evAzaJHw;
         "pkg-1.19.2-2.2-fabric" = _9qPjGdB9;
@@ -648,7 +658,8 @@ let
         "pkg-26.2.0-4.3-fabric+forge+neo" = _GgxA3cae;
         "pkg-26.3.0-4.3-fabric+forge+neo" = _L4PcjMdo;
         "pkg-26.1.2-4.3-fabric+forge+neo" = _qeirXPTj;
-        "default" = _qeirXPTj;
+        "pkg-26.4.0-4.3-fabric+forge+neo" = _B0sVF4MK;
+        "default" = _B0sVF4MK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "grindstone-sharper-tools";

@@ -1226,6 +1226,16 @@ let
             "file" = "NBTac-FABRIC-26.3-2.1.jar";
             "hash" = "sha512-/YsXOxo+HmFHfNMf/uAQ9jBf7+9k+eRv4Hr3Txl+5zUOP5fhvQ2vBJw8s74CmpQ2HjLzHSMyD+gqYUinBR8tEg==";
         };
+        _H6FtSSPO = {
+            "id" = "H6FtSSPO";
+            "file" = "NBTac-NEOFORGE-26.4-2.1.jar";
+            "hash" = "sha512-9h2ifeBY6EvRo20Q3KUCnQfHAj0cC9St7kjXSlt2fuIl8QdL/Z5n4WUV4ZeF6v1AoiTtrX1v8QNZBG4wpueaEQ==";
+        };
+        _XgwNNyXi = {
+            "id" = "XgwNNyXi";
+            "file" = "NBTac-FABRIC-26.4-2.1.jar";
+            "hash" = "sha512-1Ub7VZLvHFy1ajSkUd9D95UDegU8lVwB5IRCYgii/jKs+7VMuIl3PS3/sACLjNCQ1SBituSx/+ftRpnueTGvkw==";
+        };
     in {
         "97W8lhqX" = _97W8lhqX;
         "mLKHMwUI" = _mLKHMwUI;
@@ -1472,6 +1482,8 @@ let
         "www41BUb" = _www41BUb;
         "WXGVW4qu" = _WXGVW4qu;
         "oyCeoqzt" = _oyCeoqzt;
+        "H6FtSSPO" = _H6FtSSPO;
+        "XgwNNyXi" = _XgwNNyXi;
         "forge-1.16.5" = _UMDYv6Cx;
         "forge-1.18.2" = _12enKftL;
         "forge-1.19.2" = _9VxVtSNx;
@@ -1517,6 +1529,7 @@ let
         "fabric-26.1.2" = _5uIfYSEB;
         "fabric-26.2" = _www41BUb;
         "fabric-26.3" = _oyCeoqzt;
+        "fabric-26.4" = _XgwNNyXi;
         "neoforge-1.21" = _2Qvhsbeo;
         "neoforge-1.21.1" = _2Qvhsbeo;
         "neoforge-1.21.2" = _PBjgBRO2;
@@ -1534,6 +1547,7 @@ let
         "neoforge-26.1.2" = _yQKDfflh;
         "neoforge-26.2" = _NfZ2szGX;
         "neoforge-26.3" = _WXGVW4qu;
+        "neoforge-26.4" = _H6FtSSPO;
         "pkg-1.1" = _UikA9sDS;
         "pkg-1.1.1" = _F4nIyUMG;
         "pkg-1.1.2" = _gXK46WRy;
@@ -1614,7 +1628,9 @@ let
         "pkg-2.1-fabric-26.2" = _www41BUb;
         "pkg-2.1-neoforge-26.3" = _WXGVW4qu;
         "pkg-2.1-fabric-26.3" = _oyCeoqzt;
-        "default" = _oyCeoqzt;
+        "pkg-2.1-neoforge-26.4" = _H6FtSSPO;
+        "pkg-2.1-fabric-26.4" = _XgwNNyXi;
+        "default" = _XgwNNyXi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nbt-autocomplete";

@@ -721,6 +721,21 @@ let
             "file" = "kuromaterials-26.3-1.0.5-forge.jar";
             "hash" = "sha512-ZqO5VTwRzLzndcbMvsVU3F8qHRDDUCYntbKLVWLZZOL6daVkFIM8nvUveqEpdWG8wQrpE4FlCG7yo9wrtQ6qCg==";
         };
+        _qCdqyBmA = {
+            "id" = "qCdqyBmA";
+            "file" = "kuromaterials-26.4-1.0.5-fabric.jar";
+            "hash" = "sha512-Z10lBG7PWs+Iu1Itgs7vyVbkZkEyNAHE4DkaBiHQOc3joyJkylqRoheBN/0S2ek73ZIMChwjxIfpUHCw43+FcQ==";
+        };
+        _DmlQvPBH = {
+            "id" = "DmlQvPBH";
+            "file" = "kuromaterials-26.4-1.0.5-forge.jar";
+            "hash" = "sha512-7fwsZfTYi+1SUYAnGa4e66cRQcNbzZV2sQ+hH5gRlNpsyU+Opc6btwsVmYjA+huh3s/pgmJ6brKd3gkSppNX2g==";
+        };
+        _pUaysRVO = {
+            "id" = "pUaysRVO";
+            "file" = "kuromaterials-26.4-1.0.5-neoforge.jar";
+            "hash" = "sha512-Esrvrm/4hekXnEzWa9DwCpoN9GHZISicAyfEAmdmB3fvZawdOsL24oEdxasgKf9RkBIerQkneF6RUNhaGIY5tA==";
+        };
     in {
         "53bMS3aa" = _53bMS3aa;
         "qYvlJbgT" = _qYvlJbgT;
@@ -866,6 +881,9 @@ let
         "ZeFRKMKu" = _ZeFRKMKu;
         "1KFRZpMs" = _1KFRZpMs;
         "9vdFlMAD" = _9vdFlMAD;
+        "qCdqyBmA" = _qCdqyBmA;
+        "DmlQvPBH" = _DmlQvPBH;
+        "pUaysRVO" = _pUaysRVO;
         "fabric-1.18.2" = _thu4s1NO;
         "fabric-1.19" = _maZQj7CY;
         "fabric-1.19.1" = _maZQj7CY;
@@ -894,6 +912,7 @@ let
         "fabric-26.1.2" = _r6gPtLxf;
         "fabric-26.2" = _Z53B1WyP;
         "fabric-26.3" = _ZeFRKMKu;
+        "fabric-26.4" = _qCdqyBmA;
         "quilt-1.18.2" = _thu4s1NO;
         "quilt-1.19" = _maZQj7CY;
         "quilt-1.19.1" = _maZQj7CY;
@@ -922,6 +941,7 @@ let
         "quilt-26.1.2" = _r6gPtLxf;
         "quilt-26.2" = _Z53B1WyP;
         "quilt-26.3" = _ZeFRKMKu;
+        "quilt-26.4" = _qCdqyBmA;
         "forge-1.18.2" = _C7yKJI2a;
         "forge-1.19" = _Vyyhly2b;
         "forge-1.19.1" = _Vyyhly2b;
@@ -947,6 +967,7 @@ let
         "forge-26.1.2" = _6RXcjvcS;
         "forge-26.2" = _usiTaFZ0;
         "forge-26.3" = _9vdFlMAD;
+        "forge-26.4" = _DmlQvPBH;
         "neoforge-1.20" = _RuDRP3if;
         "neoforge-1.20.1" = _RuDRP3if;
         "neoforge-1.20.3" = _HTTGRUb9;
@@ -969,6 +990,7 @@ let
         "neoforge-26.1.2" = _ZotZFELu;
         "neoforge-26.2" = _SPtGmyKw;
         "neoforge-26.3" = _1KFRZpMs;
+        "neoforge-26.4" = _pUaysRVO;
         "pkg-1.18.2-1.0.0-fabric" = _53bMS3aa;
         "pkg-1.18.2-1.0.0-forge" = _qYvlJbgT;
         "pkg-1.19.2-1.0.0-fabric" = _Dl0DLyRa;
@@ -1113,7 +1135,10 @@ let
         "pkg-26.3-1.0.5-fabric" = _ZeFRKMKu;
         "pkg-26.3-1.0.5-neoforge" = _1KFRZpMs;
         "pkg-26.3-1.0.5-forge" = _9vdFlMAD;
-        "default" = _9vdFlMAD;
+        "pkg-26.4-1.0.5-fabric" = _qCdqyBmA;
+        "pkg-26.4-1.0.5-forge" = _DmlQvPBH;
+        "pkg-26.4-1.0.5-neoforge" = _pUaysRVO;
+        "default" = _pUaysRVO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kuro-materials";

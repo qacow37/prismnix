@@ -41,6 +41,16 @@ let
             "file" = "BetterPingDisplay-26.3-1.6.1-Dappled_Forest.jar";
             "hash" = "sha512-dHGNgXV6cPuEGyfWv89Ov1YOEW2K4+UDX29z5T/cnCvv7Ng25iCh0vUuY9qh4DXk8Q5uW3JNPiJL4Zev2ZooZQ==";
         };
+        _2CDuJfuv = {
+            "id" = "2CDuJfuv";
+            "file" = "Better Ping Display Remake-26.4-.Deep_Freeze.1.7.0.jar";
+            "hash" = "sha512-2AE00TON+WQgK9q+tNN8XH1ySt9mSaTrM5P2mHnd1OeywYBQAgYp+VyXSG3I1Amxn4j6HVzaRQBhAi7XFXX1uQ==";
+        };
+        _O4PYkx34 = {
+            "id" = "O4PYkx34";
+            "file" = "BetterPingDisplayRemake-26.4-1.7.0-Deep_Freeze.jar";
+            "hash" = "sha512-Uv1ATXkMT61SCc7H3QJZQdyqUwF8QNrKqQ1HL63/ycSxLJsXquiqCt5HPwbjzCmbJQknvmkpB30SIJhjBQwyaw==";
+        };
     in {
         "jgmCeGO6" = _jgmCeGO6;
         "M0SqEonP" = _M0SqEonP;
@@ -50,10 +60,14 @@ let
         "CXPXLZSD" = _CXPXLZSD;
         "dn4QhBGN" = _dn4QhBGN;
         "zQbWbNyL" = _zQbWbNyL;
+        "2CDuJfuv" = _2CDuJfuv;
+        "O4PYkx34" = _O4PYkx34;
         "fabric-26.2" = _QzWQVLBr;
         "fabric-26.3" = _dn4QhBGN;
+        "fabric-26.4" = _2CDuJfuv;
         "neoforge-26.2" = _CXPXLZSD;
         "neoforge-26.3" = _zQbWbNyL;
+        "neoforge-26.4" = _O4PYkx34;
         "pkg-.sulfurcube.1.4.0" = _jgmCeGO6;
         "pkg-1.4.0-sulfurcube" = _M0SqEonP;
         "pkg-.Dappled_Forest.1.6.0" = _3YLDMaQI;
@@ -62,7 +76,9 @@ let
         "pkg-1.5.0-warden" = _CXPXLZSD;
         "pkg-.Dappled_Forest.1.6.1" = _dn4QhBGN;
         "pkg-1.6.1-Dappled_Forest" = _zQbWbNyL;
-        "default" = _zQbWbNyL;
+        "pkg-.Deep_Freeze.1.7.0" = _2CDuJfuv;
+        "pkg-1.7.0-Deep_Freeze" = _O4PYkx34;
+        "default" = _O4PYkx34;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-ping-display-remake";

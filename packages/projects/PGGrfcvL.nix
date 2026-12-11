@@ -111,6 +111,11 @@ let
             "file" = "Better Lanterns v1.4.0 - 26.2+26.3.zip";
             "hash" = "sha512-H5IXUNRQfQp+vMwMWzlzc+kNHxHJ2UtsKgBs9hw6HipZfJQS61vt0h+7636vpL99ANZ33SB9KURP+jiXvtXHhw==";
         };
+        _WinXZxj9 = {
+            "id" = "WinXZxj9";
+            "file" = "Better Lanterns v1.4.1 - 26.4.zip";
+            "hash" = "sha512-2u7/66SBadnSzqAZa9/9+WBnykjYol7UN3TNsdLk5uZRu+HO9NdUiv4eD353IAQmV65usWwn+3Hr4vpFPP6uJg==";
+        };
     in {
         "ECvKRwfX" = _ECvKRwfX;
         "1HO0CtN0" = _1HO0CtN0;
@@ -134,6 +139,7 @@ let
         "wfM00H4G" = _wfM00H4G;
         "7jOhk8jT" = _7jOhk8jT;
         "QTHWcFmF" = _QTHWcFmF;
+        "WinXZxj9" = _WinXZxj9;
         "minecraft-1.19" = _ECvKRwfX;
         "minecraft-1.19.1" = _ECvKRwfX;
         "minecraft-1.19.2" = _ECvKRwfX;
@@ -163,6 +169,7 @@ let
         "minecraft-26.1.2" = _wfM00H4G;
         "minecraft-26.2" = _QTHWcFmF;
         "minecraft-26.3" = _QTHWcFmF;
+        "minecraft-26.4" = _WinXZxj9;
         "pkg-1.0" = _ECvKRwfX;
         "pkg-1.1" = _kBExFXdj;
         "pkg-1.1.1" = _R7iIzyn9;
@@ -183,7 +190,8 @@ let
         "pkg-1.3.2-mc26.1" = _wfM00H4G;
         "pkg-1.3.2-mc26.2" = _7jOhk8jT;
         "pkg-1.4.0-mc26.2+26.3" = _QTHWcFmF;
-        "default" = _QTHWcFmF;
+        "pkg-1.4.1-mc26.4" = _WinXZxj9;
+        "default" = _WinXZxj9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-lanterns";

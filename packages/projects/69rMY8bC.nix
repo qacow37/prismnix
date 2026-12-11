@@ -3331,6 +3331,21 @@ let
             "file" = "tofucraft-26.3-28.5.3.0.jar";
             "hash" = "sha512-xDEnFmOVIvjACwNR2vPCq+oyS84E4bYxuoJ0Tcyzdpsdc/B7gVO8V8BhDMAhJeW7Rt+3eWHUQPjZiVgvOFwI3A==";
         };
+        _cNrJOScH = {
+            "id" = "cNrJOScH";
+            "file" = "tofucraft-26.4-29.0.0.0.jar";
+            "hash" = "sha512-wsGLmydJXPpSgUbnKVuBlp6IX2HZZ9zfvFeZjPA5r7fTHogTLW0FLNGgGWIeV5wFT6HmeRVEYUIV/vGVEDIUGw==";
+        };
+        _pgNu5Llb = {
+            "id" = "pgNu5Llb";
+            "file" = "tofucraft-26.4-29.0.1.0.jar";
+            "hash" = "sha512-2/qUwzn+w4uY50iLJpLQwPNxD5/vNUOjABNJ8Bfr+VqxlKLvt+uLkiBF5eE0l05nAfCMOzQ2zsa8W4/pe2wFGw==";
+        };
+        _qhk1oUy4 = {
+            "id" = "qhk1oUy4";
+            "file" = "tofucraft-26.4-29.0.3.0.jar";
+            "hash" = "sha512-dsPt89Uk0nHP5+tUl6nRLpc5zUbPOJbBqaH/P/277+zmQA7ukMwqvFKYCaYjWPcals7w/5DFKmg2tVL4oLtuCA==";
+        };
     in {
         "OF6fzUdX" = _OF6fzUdX;
         "7txqHZCY" = _7txqHZCY;
@@ -3998,6 +4013,9 @@ let
         "rQmUcUaT" = _rQmUcUaT;
         "PeszZljn" = _PeszZljn;
         "atIF3zgy" = _atIF3zgy;
+        "cNrJOScH" = _cNrJOScH;
+        "pgNu5Llb" = _pgNu5Llb;
+        "qhk1oUy4" = _qhk1oUy4;
         "forge-1.19.2" = _eUK2pr22;
         "forge-1.19.3" = _8IRIXH49;
         "forge-1.18.2" = _FgGfLtTy;
@@ -4033,6 +4051,7 @@ let
         "neoforge-26.1.2" = _rQmUcUaT;
         "neoforge-26.2" = _WwusEhqD;
         "neoforge-26.3" = _atIF3zgy;
+        "neoforge-26.4" = _qhk1oUy4;
         "pkg-2.7.4.2" = _OF6fzUdX;
         "pkg-2.7.4.3" = _7txqHZCY;
         "pkg-2.7.5.0" = _JLOy0FLR;
@@ -4694,7 +4713,10 @@ let
         "pkg-26.1.2-26.12.2.1" = _rQmUcUaT;
         "pkg-26.3-28.5.2.1" = _PeszZljn;
         "pkg-26.3-28.5.3.0" = _atIF3zgy;
-        "default" = _atIF3zgy;
+        "pkg-26.4-29.0.0.0" = _cNrJOScH;
+        "pkg-26.4-29.0.1.0" = _pgNu5Llb;
+        "pkg-26.4-29.0.3.0" = _qhk1oUy4;
+        "default" = _qhk1oUy4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tofucraftreload";

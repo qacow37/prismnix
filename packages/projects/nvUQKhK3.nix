@@ -51,6 +51,26 @@ let
             "file" = "sitandlay-1.6-fabric+26.3.jar";
             "hash" = "sha512-ziMQBQn4r1imG4QoJjXObuRRo2P+1h15tV89MOp3Y6zIyTm151tPrEiiEm2nTqEY+yExjh3opHBhLmOpW+BZtw==";
         };
+        _60B3cHqz = {
+            "id" = "60B3cHqz";
+            "file" = "sitandlay-1.7-fabric+1.20.1.jar";
+            "hash" = "sha512-RNM74AtIH6dixm2rZ/hXwqsY70hVoxuw/FpctLlJVtKU6TOU+A50QNU4V00D3wlThWgsvH9ZjsPUObaVfjJhog==";
+        };
+        _EMpKM81W = {
+            "id" = "EMpKM81W";
+            "file" = "sitandlay-1.7-fabric+26.3.jar";
+            "hash" = "sha512-C8OGW2UekkoenwSTrVvAMmstzLaTaEWqN0/V1FByrKMB7GxWuSUbhgdgBiAfRph3LTqdFWeYs6hTZoenFYHNWw==";
+        };
+        _351pZS9J = {
+            "id" = "351pZS9J";
+            "file" = "sitandlay-1.7-forge+1.20.1.jar";
+            "hash" = "sha512-i9DE/O3xHVbhE9NAxA/sPEEwXMOQtMqTBAr3SAcOvnEfunU3zQTvZPAkBEWzFxB42UZWcn3V2riMN0TVF34gHQ==";
+        };
+        _3XzTOlGh = {
+            "id" = "3XzTOlGh";
+            "file" = "sitandlay-1.7-neoforge+1.21.1.jar";
+            "hash" = "sha512-cllt7xDz826kxcG6/A5zX5f9gjR7mYs9RL55hUah5Uz+XOgp/oQsuNKNTPitwQBMfrsdM/fjPMoybgz2bHx4zQ==";
+        };
     in {
         "ylM9G1ld" = _ylM9G1ld;
         "XJ7ocGMO" = _XJ7ocGMO;
@@ -62,11 +82,15 @@ let
         "B9y6JYGc" = _B9y6JYGc;
         "ULoS7wGO" = _ULoS7wGO;
         "YH8JEuAm" = _YH8JEuAm;
-        "neoforge-1.21.1" = _hspZyTrN;
-        "forge-1.20.1" = _B9y6JYGc;
-        "fabric-1.20.1" = _ULoS7wGO;
-        "fabric-26.3" = _YH8JEuAm;
-        "quilt-1.20.1" = _ULoS7wGO;
+        "60B3cHqz" = _60B3cHqz;
+        "EMpKM81W" = _EMpKM81W;
+        "351pZS9J" = _351pZS9J;
+        "3XzTOlGh" = _3XzTOlGh;
+        "neoforge-1.21.1" = _3XzTOlGh;
+        "forge-1.20.1" = _351pZS9J;
+        "fabric-1.20.1" = _60B3cHqz;
+        "fabric-26.3" = _EMpKM81W;
+        "quilt-1.20.1" = _60B3cHqz;
         "pkg-1.0" = _ylM9G1ld;
         "pkg-1.1" = _XJ7ocGMO;
         "pkg-1.2" = _lpuWPC5g;
@@ -77,7 +101,11 @@ let
         "pkg-sitandlay-1.6-forge+1.20.1" = _B9y6JYGc;
         "pkg-sitandlay-1.6-fabric+1.20.1" = _ULoS7wGO;
         "pkg-sitandlay-1.6-fabric+26.3" = _YH8JEuAm;
-        "default" = _YH8JEuAm;
+        "pkg-sitandlay-1.7-fabric+1.20.1" = _60B3cHqz;
+        "pkg-sitandlay-1.7-fabric+26.3" = _EMpKM81W;
+        "pkg-sitandlay-1.7-forge+1.20.1" = _351pZS9J;
+        "pkg-sitandlay-1.7-neoforge+1.21.1" = _3XzTOlGh;
+        "default" = _3XzTOlGh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sit-and-lay";

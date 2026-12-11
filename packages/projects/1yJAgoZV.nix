@@ -136,6 +136,11 @@ let
             "file" = "headbrowser-3.0.0+26.3.jar";
             "hash" = "sha512-jm2dtpa4bgHx2gveH+Fl2dQ5YP39k4iDEeatIUcEQ2PPb3SzKoDEWD2i7r99ofy/DmN+P78LlJpx7DDvSeor3Q==";
         };
+        _s8pBWBVW = {
+            "id" = "s8pBWBVW";
+            "file" = "headbrowser-3.0.0+26.4.jar";
+            "hash" = "sha512-4ucJp1OFRYyFG0hh8+/MkVfyyifDlF9QdFAE5IEl78Fppjsn3SQj1jtky2qOC5Y1/6m+QLJ860KK8xpFnSDOrQ==";
+        };
     in {
         "1pOx65cS" = _1pOx65cS;
         "AvAKHZzE" = _AvAKHZzE;
@@ -164,6 +169,7 @@ let
         "eNkN2QOZ" = _eNkN2QOZ;
         "L6qTz3rU" = _L6qTz3rU;
         "P6VAG2KJ" = _P6VAG2KJ;
+        "s8pBWBVW" = _s8pBWBVW;
         "fabric-1.21" = _FqxuGwqE;
         "fabric-1.21.1" = _Oxsuc67X;
         "fabric-1.21.3" = _l8svrmXu;
@@ -178,6 +184,7 @@ let
         "fabric-26.1.2" = _eNkN2QOZ;
         "fabric-26.2" = _L6qTz3rU;
         "fabric-26.3" = _P6VAG2KJ;
+        "fabric-26.4" = _s8pBWBVW;
         "pkg-1.0-Beta.1+1.21" = _1pOx65cS;
         "pkg-1.0-Beta.1+1.21.1" = _AvAKHZzE;
         "pkg-1.0-Beta.1+1.21.3" = _qPViq5yw;
@@ -205,7 +212,8 @@ let
         "pkg-2.6.4+26.1.x" = _eNkN2QOZ;
         "pkg-2.6.4+26.2" = _L6qTz3rU;
         "pkg-3.0.0+26.3" = _P6VAG2KJ;
-        "default" = _P6VAG2KJ;
+        "pkg-3.0.0+26.4" = _s8pBWBVW;
+        "default" = _s8pBWBVW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "headbrowser";

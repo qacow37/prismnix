@@ -71,6 +71,16 @@ let
             "file" = "horrorchatmessages-2.1.0-mc1.19.2-forge.jar";
             "hash" = "sha512-MzcamF9M8EhsNVgBhTaeB0lnUkNDrro3wnOgyisIdG7qIeQEKPAZ8mf5irZMIp0Og8Jclf0e1Iqjc97X9taAcg==";
         };
+        _kO4fLKb3 = {
+            "id" = "kO4fLKb3";
+            "file" = "horrorchatmessages-2.1.1-mc1.19.2-forge.jar";
+            "hash" = "sha512-Orxo8ntuLNraxV5KVsQyJcYA2eW3kVUULSZSfFD1vVsYB9gt2wNrdrCC+fZvdwqG0XHhRfqjc/AUbXA6LYCO7w==";
+        };
+        _wWZUUmIJ = {
+            "id" = "wWZUUmIJ";
+            "file" = "horrorchatmessages-2.1.1-mc1.20.1-forge.jar";
+            "hash" = "sha512-RZsSF8POxlhe3ybGgTX+p2Zh99Lz0T5c6IV3G71UcGun9GB1/mel/6Q1q0G8++mZfDW3IiKUe3pGyTusXMB+MA==";
+        };
     in {
         "3MMXV91L" = _3MMXV91L;
         "m0un63bV" = _m0un63bV;
@@ -86,10 +96,12 @@ let
         "ZlGsWHIa" = _ZlGsWHIa;
         "qETve4qC" = _qETve4qC;
         "2wO4GXD1" = _2wO4GXD1;
+        "kO4fLKb3" = _kO4fLKb3;
+        "wWZUUmIJ" = _wWZUUmIJ;
         "neoforge-1.21.1" = _oiYs7p8m;
         "neoforge-26.3" = _ZlGsWHIa;
-        "forge-1.19.2" = _2wO4GXD1;
-        "forge-1.20.1" = _qETve4qC;
+        "forge-1.19.2" = _kO4fLKb3;
+        "forge-1.20.1" = _wWZUUmIJ;
         "pkg-1.0.0" = _3MMXV91L;
         "pkg-2.0.0" = _m0un63bV;
         "pkg-2.0.1" = _VmoWWwCv;
@@ -100,7 +112,9 @@ let
         "pkg-2.1.0+mc26.3" = _ZlGsWHIa;
         "pkg-2.1.0+mc1.20.1" = _qETve4qC;
         "pkg-2.1.0+mc1.19.2" = _2wO4GXD1;
-        "default" = _2wO4GXD1;
+        "pkg-2.1.1+mc1.19.2" = _kO4fLKb3;
+        "pkg-2.1.1+mc1.20.1" = _wWZUUmIJ;
+        "default" = _wWZUUmIJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "haunted-chat";

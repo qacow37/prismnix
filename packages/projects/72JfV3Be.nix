@@ -1081,6 +1081,16 @@ let
             "file" = "insanesurvivaloverhaul-5.17.3.0.jar";
             "hash" = "sha512-FNVcxZYT6/whjocY6k2G5os+qYg1WLkHgsWYhL4ctY+SvkRStBzOxfLgtvcON5o2vXP6YtoQDrTkgyVP01pHGA==";
         };
+        _q5MucWwp = {
+            "id" = "q5MucWwp";
+            "file" = "insanesurvivaloverhaul-5.17.4.0.jar";
+            "hash" = "sha512-WqyfE5pBqU2ofNkjK7cISOGuhuA4sAiKHMPXUIPAixj+x2oShQY/g2Y4UDI5eSTzUkgP7uG7SfMYZ66yfPPPzA==";
+        };
+        _mdrfRZKx = {
+            "id" = "mdrfRZKx";
+            "file" = "insanesurvivaloverhaul-5.17.4.0.jar";
+            "hash" = "sha512-ugyr5oP4v6/oiHndhCQ91dB+ybuus+y6MJq22x49HJVupknnDWU3ToIS5i/kPiHXgBIl0OPp+g1sP5bTOHVFbQ==";
+        };
     in {
         "SzffhwC1" = _SzffhwC1;
         "pfzWiFvb" = _pfzWiFvb;
@@ -1298,13 +1308,15 @@ let
         "H6B6vzbU" = _H6B6vzbU;
         "PFukrVBo" = _PFukrVBo;
         "xqXhBija" = _xqXhBija;
+        "q5MucWwp" = _q5MucWwp;
+        "mdrfRZKx" = _mdrfRZKx;
         "forge-1.18.2" = _SzffhwC1;
         "forge-1.19.4" = _pfzWiFvb;
         "forge-1.20.1" = _EOsoy020;
         "forge-1.19.2" = _kpc80kKK;
         "forge-1.12.2" = _MCHmu8jt;
         "neoforge-1.20.1" = _WelTMcOS;
-        "neoforge-1.21.1" = _xqXhBija;
+        "neoforge-1.21.1" = _mdrfRZKx;
         "pkg-2.12.12" = _SzffhwC1;
         "pkg-2.15.0" = _pfzWiFvb;
         "pkg-3.7.1" = _PPvtsUVs;
@@ -1515,7 +1527,8 @@ let
         "pkg-5.17.1.2" = _H6B6vzbU;
         "pkg-5.17.2.0" = _PFukrVBo;
         "pkg-5.17.3.0" = _xqXhBija;
-        "default" = _xqXhBija;
+        "pkg-5.17.4.0" = _mdrfRZKx;
+        "default" = _mdrfRZKx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iguanatweaks-reborn";

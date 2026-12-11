@@ -116,6 +116,11 @@ let
             "file" = "ExcellentCrates-7.3.0.jar";
             "hash" = "sha512-S/QcMk9cc0sikwqMgVSU5gnjr4adpKhHV2uEGg4VEK4gi/N0uN8s38Sld8N6vxs+xDijurXx2A2Ba7sN/seC3Q==";
         };
+        _6TzzIeSy = {
+            "id" = "6TzzIeSy";
+            "file" = "ExcellentCrates-7.3.1.jar";
+            "hash" = "sha512-1NxjYvbK4MOXvWLfBWhQhj1dnMBj6/Q2MlSS8c18XP31thnI4dfljeC3Ym7Z7e1klL83bePtXZb/Vomrvc3wNw==";
+        };
     in {
         "9hmg1aTU" = _9hmg1aTU;
         "UhnWNKYs" = _UhnWNKYs;
@@ -140,6 +145,7 @@ let
         "UHEBnRQ1" = _UHEBnRQ1;
         "yH5WRVLi" = _yH5WRVLi;
         "1VU1GJWR" = _1VU1GJWR;
+        "6TzzIeSy" = _6TzzIeSy;
         "paper-1.21.3" = _7EPzpwrK;
         "paper-1.21.4" = _iJd1UFnP;
         "paper-1.21.5" = _iJd1UFnP;
@@ -148,12 +154,13 @@ let
         "paper-1.21.8" = _UHEBnRQ1;
         "paper-1.21.9" = _UHEBnRQ1;
         "paper-1.21.10" = _UHEBnRQ1;
-        "paper-1.21.11" = _1VU1GJWR;
-        "paper-26.1" = _1VU1GJWR;
-        "paper-26.1.1" = _1VU1GJWR;
-        "paper-26.1.2" = _1VU1GJWR;
-        "paper-26.2" = _1VU1GJWR;
-        "paper-26.3" = _1VU1GJWR;
+        "paper-1.21.11" = _6TzzIeSy;
+        "paper-26.1" = _6TzzIeSy;
+        "paper-26.1.1" = _6TzzIeSy;
+        "paper-26.1.2" = _6TzzIeSy;
+        "paper-26.2" = _6TzzIeSy;
+        "paper-26.3" = _6TzzIeSy;
+        "paper-26.4" = _6TzzIeSy;
         "purpur-1.21.3" = _7EPzpwrK;
         "purpur-1.21.4" = _iJd1UFnP;
         "purpur-1.21.5" = _iJd1UFnP;
@@ -162,12 +169,13 @@ let
         "purpur-1.21.8" = _UHEBnRQ1;
         "purpur-1.21.9" = _UHEBnRQ1;
         "purpur-1.21.10" = _UHEBnRQ1;
-        "purpur-1.21.11" = _1VU1GJWR;
-        "purpur-26.1" = _1VU1GJWR;
-        "purpur-26.1.1" = _1VU1GJWR;
-        "purpur-26.1.2" = _1VU1GJWR;
-        "purpur-26.2" = _1VU1GJWR;
-        "purpur-26.3" = _1VU1GJWR;
+        "purpur-1.21.11" = _6TzzIeSy;
+        "purpur-26.1" = _6TzzIeSy;
+        "purpur-26.1.1" = _6TzzIeSy;
+        "purpur-26.1.2" = _6TzzIeSy;
+        "purpur-26.2" = _6TzzIeSy;
+        "purpur-26.3" = _6TzzIeSy;
+        "purpur-26.4" = _6TzzIeSy;
         "spigot-1.21.3" = _7EPzpwrK;
         "spigot-1.21.4" = _iJd1UFnP;
         "spigot-1.21.5" = _iJd1UFnP;
@@ -176,12 +184,13 @@ let
         "spigot-1.21.8" = _UHEBnRQ1;
         "spigot-1.21.9" = _UHEBnRQ1;
         "spigot-1.21.10" = _UHEBnRQ1;
-        "spigot-1.21.11" = _1VU1GJWR;
-        "spigot-26.1" = _1VU1GJWR;
-        "spigot-26.1.1" = _1VU1GJWR;
-        "spigot-26.1.2" = _1VU1GJWR;
-        "spigot-26.2" = _1VU1GJWR;
-        "spigot-26.3" = _1VU1GJWR;
+        "spigot-1.21.11" = _6TzzIeSy;
+        "spigot-26.1" = _6TzzIeSy;
+        "spigot-26.1.1" = _6TzzIeSy;
+        "spigot-26.1.2" = _6TzzIeSy;
+        "spigot-26.2" = _6TzzIeSy;
+        "spigot-26.3" = _6TzzIeSy;
+        "spigot-26.4" = _6TzzIeSy;
         "pkg-6.0.0" = _9hmg1aTU;
         "pkg-6.0.1" = _UhnWNKYs;
         "pkg-6.1.0" = _7EPzpwrK;
@@ -205,7 +214,8 @@ let
         "pkg-7.1.0" = _UHEBnRQ1;
         "pkg-7.2.0" = _yH5WRVLi;
         "pkg-7.3.0" = _1VU1GJWR;
-        "default" = _1VU1GJWR;
+        "pkg-7.3.1" = _6TzzIeSy;
+        "default" = _6TzzIeSy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "excellentcrates";

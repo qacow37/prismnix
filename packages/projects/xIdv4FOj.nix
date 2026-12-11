@@ -71,6 +71,11 @@ let
             "file" = "fabric-26.3-mumblelink-mod-0.13.3.jar";
             "hash" = "sha512-C+7tCX2TZPve6DUv5014r1lsyTtj+Iw1ISyYTQ80V0erG10EJu9LKr+3nhrEV3pvModPYhcRkLsHYNl746OKyg==";
         };
+        _jxFs4lB9 = {
+            "id" = "jxFs4lB9";
+            "file" = "fabric-26.4-mumblelink-mod-0.13.4.jar";
+            "hash" = "sha512-75LTYXnmfkE0dHlvd76Oj3DrY7FKSKQJIrq7O6TAZlGLumag6Y61syEZW18QkAPYsgm4vwc00ayvyafBneJ7rQ==";
+        };
     in {
         "QKnQfEtV" = _QKnQfEtV;
         "ooUZ5XrI" = _ooUZ5XrI;
@@ -86,6 +91,7 @@ let
         "rUFjtH60" = _rUFjtH60;
         "vLJ9REmV" = _vLJ9REmV;
         "r4UXh19O" = _r4UXh19O;
+        "jxFs4lB9" = _jxFs4lB9;
         "fabric-1.20.4" = _QKnQfEtV;
         "fabric-1.21" = _ooUZ5XrI;
         "fabric-1.21.1" = _ooUZ5XrI;
@@ -104,6 +110,7 @@ let
         "fabric-26.1.2" = _TuJotvFY;
         "fabric-26.2" = _vLJ9REmV;
         "fabric-26.3" = _r4UXh19O;
+        "fabric-26.4" = _jxFs4lB9;
         "pkg-0.10.8" = _QKnQfEtV;
         "pkg-0.10.10" = _ooUZ5XrI;
         "pkg-0.11.0" = _m3fnxFmc;
@@ -118,7 +125,8 @@ let
         "pkg-0.13.1" = _rUFjtH60;
         "pkg-0.13.2" = _vLJ9REmV;
         "pkg-0.13.3" = _r4UXh19O;
-        "default" = _r4UXh19O;
+        "pkg-0.13.4" = _jxFs4lB9;
+        "default" = _jxFs4lB9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mumble-link-fabric";

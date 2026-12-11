@@ -381,6 +381,11 @@ let
             "file" = "healingcampfire-26.3.0-7.1.jar";
             "hash" = "sha512-y4g5Fhq+sbEpCqIjM3hJdW+YLgzc2QSmq6s40Kg/09omMhBZPaxl2aAGuKiCdhNKpaTJkwjPACt6Vi2hLI8NFw==";
         };
+        _3vHt7ldt = {
+            "id" = "3vHt7ldt";
+            "file" = "healingcampfire-26.4.0-7.1.jar";
+            "hash" = "sha512-ZML1y+GtQ9M+Pra/CXtWUxdXr8rizI5HzY4cmkenXm0xxK+htMXyZxZCFNxQZNUfcwel0WMZsoLn4bFg1xKLFQ==";
+        };
     in {
         "xuC4AmwA" = _xuC4AmwA;
         "sy8BePKg" = _sy8BePKg;
@@ -458,6 +463,7 @@ let
         "E9jEONlE" = _E9jEONlE;
         "WiQWUAYc" = _WiQWUAYc;
         "cSdyeAve" = _cSdyeAve;
+        "3vHt7ldt" = _3vHt7ldt;
         "fabric-1.16.5" = _S7ZuhODI;
         "fabric-1.18.2" = _hcigUwew;
         "fabric-1.19.2" = _GaNg5Wb9;
@@ -487,6 +493,7 @@ let
         "fabric-26.1.2" = _WiQWUAYc;
         "fabric-26.2" = _rZFsIKqh;
         "fabric-26.3" = _cSdyeAve;
+        "fabric-26.4" = _3vHt7ldt;
         "forge-1.16.5" = _cdVOVic6;
         "forge-1.18.2" = _hcigUwew;
         "forge-1.19.2" = _GaNg5Wb9;
@@ -514,6 +521,7 @@ let
         "forge-26.1.2" = _WiQWUAYc;
         "forge-26.2" = _rZFsIKqh;
         "forge-26.3" = _cSdyeAve;
+        "forge-26.4" = _3vHt7ldt;
         "quilt-1.18.2" = _hcigUwew;
         "quilt-1.19.2" = _GaNg5Wb9;
         "quilt-1.19.3" = _XD0slKRQ;
@@ -542,6 +550,7 @@ let
         "quilt-26.1.2" = _WiQWUAYc;
         "quilt-26.2" = _rZFsIKqh;
         "quilt-26.3" = _cSdyeAve;
+        "quilt-26.4" = _3vHt7ldt;
         "neoforge-1.20.2" = _xIJKkSTJ;
         "neoforge-1.20.1" = _IzQmvbYC;
         "neoforge-1.20.3" = _zdCU92Tj;
@@ -565,6 +574,7 @@ let
         "neoforge-26.1.2" = _WiQWUAYc;
         "neoforge-26.2" = _rZFsIKqh;
         "neoforge-26.3" = _cSdyeAve;
+        "neoforge-26.4" = _3vHt7ldt;
         "pkg-1.16.5-3.9-fabric" = _xuC4AmwA;
         "pkg-1.18.2-3.9-fabric" = _sy8BePKg;
         "pkg-1.19.2-3.9-fabric" = _RAuge3RE;
@@ -641,7 +651,8 @@ let
         "pkg-1.21.1-7.1-fabric+forge+neo" = _E9jEONlE;
         "pkg-26.1.2-7.1-fabric+forge+neo" = _WiQWUAYc;
         "pkg-26.3.0-7.1-fabric+forge+neo" = _cSdyeAve;
-        "default" = _cSdyeAve;
+        "pkg-26.4.0-7.1-fabric+forge+neo" = _3vHt7ldt;
+        "default" = _3vHt7ldt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "healing-campfire";

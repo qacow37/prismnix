@@ -331,6 +331,11 @@ let
             "file" = "playerdeathkick-26.1.2-3.7.jar";
             "hash" = "sha512-1fW4SkXZec7vopQkaTOgaIcRzI2kK9T1Xds9WrWwtuew1kZ2q8j2QHYnCXZZUBMaG+A9802mTWPGIV/NeyZIxQ==";
         };
+        _E3ip0Uai = {
+            "id" = "E3ip0Uai";
+            "file" = "playerdeathkick-26.4.0-3.7.jar";
+            "hash" = "sha512-x9meOvHQnAJ7KUxhcEZl6HkfMLrAZHSaeRCuEYMJIQxyPhows0ryV4snhbm8XyBBKZK9RtjQJ8dBxFUkQSB+nw==";
+        };
     in {
         "N3qwD0Yi" = _N3qwD0Yi;
         "822DgYEN" = _822DgYEN;
@@ -398,6 +403,7 @@ let
         "41TSby7Q" = _41TSby7Q;
         "gsJieDAP" = _gsJieDAP;
         "WQyzZlRv" = _WQyzZlRv;
+        "E3ip0Uai" = _E3ip0Uai;
         "fabric-1.16.5" = _krW5Mqvr;
         "fabric-1.18.2" = _rdpRzZ4C;
         "fabric-1.19.2" = _d0SLBPj3;
@@ -427,6 +433,7 @@ let
         "fabric-26.1.2" = _WQyzZlRv;
         "fabric-26.2" = _41TSby7Q;
         "fabric-26.3" = _gsJieDAP;
+        "fabric-26.4" = _E3ip0Uai;
         "forge-1.16.5" = _1QrN37wh;
         "forge-1.18.2" = _rdpRzZ4C;
         "forge-1.19.2" = _d0SLBPj3;
@@ -454,6 +461,7 @@ let
         "forge-26.1.2" = _WQyzZlRv;
         "forge-26.2" = _41TSby7Q;
         "forge-26.3" = _gsJieDAP;
+        "forge-26.4" = _E3ip0Uai;
         "quilt-1.18.2" = _rdpRzZ4C;
         "quilt-1.19.2" = _d0SLBPj3;
         "quilt-1.19.3" = _fd8NOX3j;
@@ -482,6 +490,7 @@ let
         "quilt-26.1.2" = _WQyzZlRv;
         "quilt-26.2" = _41TSby7Q;
         "quilt-26.3" = _gsJieDAP;
+        "quilt-26.4" = _E3ip0Uai;
         "neoforge-1.20.2" = _cCR0mAAd;
         "neoforge-1.20.1" = _9z9SnaR6;
         "neoforge-1.20.3" = _DDIJXE1l;
@@ -505,6 +514,7 @@ let
         "neoforge-26.1.2" = _WQyzZlRv;
         "neoforge-26.2" = _41TSby7Q;
         "neoforge-26.3" = _gsJieDAP;
+        "neoforge-26.4" = _E3ip0Uai;
         "pkg-1.16.5-1.9-fabric" = _N3qwD0Yi;
         "pkg-1.18.2-1.9-fabric" = _822DgYEN;
         "pkg-1.19.2-2.1-fabric" = _KMk5du1Z;
@@ -571,7 +581,8 @@ let
         "pkg-26.2.0-3.7-fabric+forge+neo" = _41TSby7Q;
         "pkg-26.3.0-3.7-fabric+forge+neo" = _gsJieDAP;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _WQyzZlRv;
-        "default" = _WQyzZlRv;
+        "pkg-26.4.0-3.7-fabric+forge+neo" = _E3ip0Uai;
+        "default" = _E3ip0Uai;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "player-death-kick";

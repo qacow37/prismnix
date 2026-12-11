@@ -266,6 +266,11 @@ let
             "file" = "CMDCam_NEOFORGE_v2.2.8_mc26.1.2.jar";
             "hash" = "sha512-Wj8yn+jRiOnO2qFeDtOrMKHGpWYa40z2oiKhucuQgKSi9C/axRMAh2dm2lhoXaxrLT7uJgrpagtp+t1xm9wXQg==";
         };
+        _B5qZiTBQ = {
+            "id" = "B5qZiTBQ";
+            "file" = "CMDCam_NEOFORGE_v2.2.11_mc26.4.jar";
+            "hash" = "sha512-N9c/k46N0n1WeEmZ0pSaO3EsHpBN/K6vC9hepVFVvBivUroQn0alpriQ0JkbDYEgMbyDTJ+z2mUtiB+YPHM9aQ==";
+        };
     in {
         "7lNBUnNE" = _7lNBUnNE;
         "GbhJofTY" = _GbhJofTY;
@@ -320,6 +325,7 @@ let
         "j6CcGyVE" = _j6CcGyVE;
         "eBVYGtet" = _eBVYGtet;
         "hZ3XDbb5" = _hZ3XDbb5;
+        "B5qZiTBQ" = _B5qZiTBQ;
         "forge-1.18.2" = _9eGKfwxF;
         "forge-1.19.2" = _FeVeKmKI;
         "forge-1.19.3" = _PJApOW1L;
@@ -345,6 +351,7 @@ let
         "neoforge-26.1.2" = _hZ3XDbb5;
         "neoforge-26.2" = _I44NG29j;
         "neoforge-26.3" = _eBVYGtet;
+        "neoforge-26.4" = _B5qZiTBQ;
         "pkg-2.0.15" = _DsGTTkDv;
         "pkg-2.0.16" = _PJApOW1L;
         "pkg-2.0.17" = _HJsR4D91;
@@ -367,8 +374,8 @@ let
         "pkg-2.2.8" = _hZ3XDbb5;
         "pkg-2.2.9" = _ZibX3UR8;
         "pkg-2.2.10" = _j6CcGyVE;
-        "pkg-2.2.11" = _eBVYGtet;
-        "default" = _hZ3XDbb5;
+        "pkg-2.2.11" = _B5qZiTBQ;
+        "default" = _B5qZiTBQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cmdcam";

@@ -321,6 +321,16 @@ let
             "file" = "3.2.2+1.21-fabric.jar";
             "hash" = "sha512-Bt8Ea6SEmd/6aIpALN02M+U58k//V8q6ImSp9hSRafTI1TcSe3n0AtWjp8oCQF2lrDtV9Lm9AP8kr65L1mY8Og==";
         };
+        _ITgpeH5k = {
+            "id" = "ITgpeH5k";
+            "file" = "6.0.0-beta+26.4-neoforge.jar";
+            "hash" = "sha512-7oV8+HqBgPJJMyDuKf00/1xevpU7w15UG4jENjl7raYYAQedSqVjN2Y7lLrFC3/f7wbsJJKbMAj6JhlBHHTwRA==";
+        };
+        _CuYDBtaG = {
+            "id" = "CuYDBtaG";
+            "file" = "12.0.0-beta+26.4-fabric.jar";
+            "hash" = "sha512-DKO/cU/q3EW0Ap8m1H2ODDoZEjNWXCxnYKeNCffYlsUu7Q5L1SGYM3w/I25sx7VOnKjeytRKVYwGWBIc4LdSbg==";
+        };
     in {
         "fNSKWENE" = _fNSKWENE;
         "dFn7ySkV" = _dFn7ySkV;
@@ -386,6 +396,8 @@ let
         "fP8mo52F" = _fP8mo52F;
         "CZbKWphX" = _CZbKWphX;
         "axnUt5DT" = _axnUt5DT;
+        "ITgpeH5k" = _ITgpeH5k;
+        "CuYDBtaG" = _CuYDBtaG;
         "fabric-1.20" = _EZmz2pd7;
         "fabric-1.20.1" = _UMF8MnF3;
         "fabric-1.20.2" = _UMF8MnF3;
@@ -415,6 +427,7 @@ let
         "fabric-26.2" = _Zxr6XBCO;
         "fabric-26.3-snapshot-1" = _DzDmW0VM;
         "fabric-26.3" = _utOy5mTH;
+        "fabric-26.4" = _CuYDBtaG;
         "neoforge-1.21" = _CZbKWphX;
         "neoforge-1.21.1" = _CZbKWphX;
         "neoforge-1.21.11" = _iHIYSsOi;
@@ -423,6 +436,7 @@ let
         "neoforge-26.1.2" = _jvAYjRRD;
         "neoforge-26.2" = _kp4KVYue;
         "neoforge-26.3" = _fP8mo52F;
+        "neoforge-26.4" = _ITgpeH5k;
         "pkg-1.0.0" = _fNSKWENE;
         "pkg-1.1.0" = _dFn7ySkV;
         "pkg-1.2.0" = _WYA1WF25;
@@ -487,7 +501,9 @@ let
         "pkg-5.0.0-beta+26.3-neoforge" = _fP8mo52F;
         "pkg-1.1.2+1.21-neoforge" = _CZbKWphX;
         "pkg-3.2.2+1.21-fabric" = _axnUt5DT;
-        "default" = _axnUt5DT;
+        "pkg-6.0.0-beta+26.4-neoforge" = _ITgpeH5k;
+        "pkg-12.0.0-beta+26.4-fabric" = _CuYDBtaG;
+        "default" = _CuYDBtaG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "realistic-campfires";

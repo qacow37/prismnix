@@ -211,6 +211,11 @@ let
             "file" = "CoordinateOffset-Paper-6.2.1.jar";
             "hash" = "sha512-2kew8OgicFc1bwVXHbFK3CM2CRER4OLmsPt/1V8JqXWYTqOboqiIZz/FkCL3RgbO4HP9c/Kuqi3c4vTNAUrfOA==";
         };
+        _v0EB3T75 = {
+            "id" = "v0EB3T75";
+            "file" = "CoordinateOffset-Paper-6.2.2.jar";
+            "hash" = "sha512-awEFa1Kz7Ry3gHib3EUN7MwB9e/1TDCkMBT65G9FudRlVsp+ldEbGdYA//6I1aA1FUmUU/scKXVKImqVhXAvRA==";
+        };
     in {
         "txdBDZBI" = _txdBDZBI;
         "ihnWwDZn" = _ihnWwDZn;
@@ -254,6 +259,7 @@ let
         "euyhHhpQ" = _euyhHhpQ;
         "J7rFzjql" = _J7rFzjql;
         "HdZhcDJs" = _HdZhcDJs;
+        "v0EB3T75" = _v0EB3T75;
         "bukkit-1.20.1" = _yNGuSYTR;
         "bukkit-1.19.4" = _yNGuSYTR;
         "bukkit-1.20" = _yNGuSYTR;
@@ -311,9 +317,10 @@ let
         "paper-1.21.11" = _euyhHhpQ;
         "paper-26.1" = _euyhHhpQ;
         "paper-26.1.1" = _euyhHhpQ;
-        "paper-26.1.2" = _HdZhcDJs;
-        "paper-26.2" = _HdZhcDJs;
-        "paper-26.3" = _HdZhcDJs;
+        "paper-26.1.2" = _v0EB3T75;
+        "paper-26.2" = _v0EB3T75;
+        "paper-26.3" = _v0EB3T75;
+        "paper-26.4" = _v0EB3T75;
         "spigot-1.20.1" = _yNGuSYTR;
         "spigot-1.19.4" = _yNGuSYTR;
         "spigot-1.20" = _yNGuSYTR;
@@ -371,9 +378,10 @@ let
         "purpur-1.21.11" = _euyhHhpQ;
         "purpur-26.1" = _euyhHhpQ;
         "purpur-26.1.1" = _euyhHhpQ;
-        "purpur-26.1.2" = _HdZhcDJs;
-        "purpur-26.2" = _HdZhcDJs;
-        "purpur-26.3" = _HdZhcDJs;
+        "purpur-26.1.2" = _v0EB3T75;
+        "purpur-26.2" = _v0EB3T75;
+        "purpur-26.3" = _v0EB3T75;
+        "purpur-26.4" = _v0EB3T75;
         "pkg-v2.0.0" = _txdBDZBI;
         "pkg-v2.1.0" = _ihnWwDZn;
         "pkg-v2.1.1" = _ApzYnUwb;
@@ -416,7 +424,8 @@ let
         "pkg-6.1.7" = _euyhHhpQ;
         "pkg-6.2.0" = _J7rFzjql;
         "pkg-6.2.1" = _HdZhcDJs;
-        "default" = _HdZhcDJs;
+        "pkg-6.2.2" = _v0EB3T75;
+        "default" = _v0EB3T75;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coordinateoffset";

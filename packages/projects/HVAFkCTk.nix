@@ -186,6 +186,31 @@ let
             "file" = "pipez_optimizer-1.0.1-26.1.2.jar";
             "hash" = "sha512-J5dJOW9ZPzDKJHVFpSjTA2ThCEnZGJnoYy0ZMU/MjgS7k4j9p84Fosam4SkX2rnzyVEBf9wLz+6J4/q0ukDZcQ==";
         };
+        _IFwpcqCh = {
+            "id" = "IFwpcqCh";
+            "file" = "pipez_optimizer-1.0.4-1.19.2.jar";
+            "hash" = "sha512-HBtGHrczTVwTUVeMAc5L7rq5dA/epmkxE6Y75fEi9MptT2mf/VR4VJYc/HfDo2cWHU5WsUHZBXOLJb4wLWEU2g==";
+        };
+        _1cJ68okf = {
+            "id" = "1cJ68okf";
+            "file" = "pipez_optimizer-1.0.2-26.1.2.jar";
+            "hash" = "sha512-DRtzGjNepiABq7KmfwXGTLc/7ZWqtjgA4k15b5HTfyQq8HdtBo5HxigYDQDjIkFWzt+pgw952AqglyXEYTf3xQ==";
+        };
+        _7g2jYjku = {
+            "id" = "7g2jYjku";
+            "file" = "pipez_optimizer-1.0.12-1.20.1.jar";
+            "hash" = "sha512-EkXaOtqeKisMfGYJoodGaqe9Ph1aNJVXRR5x1Ro4JopQHKSIx1lCKP+M8KlPWUXWy9YTtVZv1O8ib5r2z4KiUQ==";
+        };
+        _iNM8xrNn = {
+            "id" = "iNM8xrNn";
+            "file" = "pipez_optimizer-1.0.17-1.21.1.jar";
+            "hash" = "sha512-VQCLSP5hTLe8lkJZ4tcHwz52QAm4nmfJxiIzwjOCWcyatrolp1b0VvaDkglcSF2H+4nWXDeKfbcja7RmgxPllQ==";
+        };
+        _Crh4b5c7 = {
+            "id" = "Crh4b5c7";
+            "file" = "pipez_optimizer-1.0.2-26.2.jar";
+            "hash" = "sha512-CXiqjI+EHzh9/Qif9B7fi3VZV33M8Of1BRvXJdaFcPF/H0LkB92j6qjDN26yMjG+lRTkVNhZvfWFJ70eAwf0hg==";
+        };
     in {
         "OVXKZgVD" = _OVXKZgVD;
         "jq4VYbGA" = _jq4VYbGA;
@@ -224,13 +249,18 @@ let
         "8cXdXJ4u" = _8cXdXJ4u;
         "LiwLf3n3" = _LiwLf3n3;
         "bM00zTLD" = _bM00zTLD;
-        "neoforge-1.21.1" = _BtK1QUpN;
+        "IFwpcqCh" = _IFwpcqCh;
+        "1cJ68okf" = _1cJ68okf;
+        "7g2jYjku" = _7g2jYjku;
+        "iNM8xrNn" = _iNM8xrNn;
+        "Crh4b5c7" = _Crh4b5c7;
+        "neoforge-1.21.1" = _iNM8xrNn;
         "neoforge-26.1" = _bM00zTLD;
         "neoforge-26.1.1" = _bM00zTLD;
-        "neoforge-26.1.2" = _bM00zTLD;
-        "neoforge-26.2" = _LiwLf3n3;
-        "forge-1.20.1" = _8cXdXJ4u;
-        "forge-1.19.2" = _CHrBQDAi;
+        "neoforge-26.1.2" = _1cJ68okf;
+        "neoforge-26.2" = _Crh4b5c7;
+        "forge-1.20.1" = _7g2jYjku;
+        "forge-1.19.2" = _IFwpcqCh;
         "pkg-1.0.0-1.21.1" = _OVXKZgVD;
         "pkg-1.0.0-1.20.1" = _jq4VYbGA;
         "pkg-1.0.1-1.21.1" = _wDkCfYZe;
@@ -268,7 +298,12 @@ let
         "pkg-1.0.11-1.20.1" = _8cXdXJ4u;
         "pkg-1.0.1-26.2" = _LiwLf3n3;
         "pkg-1.0.1-26.1.2" = _bM00zTLD;
-        "default" = _bM00zTLD;
+        "pkg-1.0.4-1.19.2" = _IFwpcqCh;
+        "pkg-1.0.2-26.1.2" = _1cJ68okf;
+        "pkg-1.0.12-1.20.1" = _7g2jYjku;
+        "pkg-1.0.17-1.21.1" = _iNM8xrNn;
+        "pkg-1.0.2-26.2" = _Crh4b5c7;
+        "default" = _Crh4b5c7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pipez-optimizer";

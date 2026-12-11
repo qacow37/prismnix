@@ -751,6 +751,16 @@ let
             "file" = "sclp-neoforge-5.6.8-snapshot+mc26.1-local.jar";
             "hash" = "sha512-T04s4F2qqp6YDBKEfn7x7Awb2udQcyNVokvr+9y94aAdbWkM07cmmc5wYJyHuWCZ8cxEZ98AFn7Ex3TQowMrAg==";
         };
+        _WO5Z1CjS = {
+            "id" = "WO5Z1CjS";
+            "file" = "sclp-neoforge-5.6.9.jar";
+            "hash" = "sha512-mN9ORQfud32awhiwi734GzJy8m1YEnmToresN6nQHjgLOWpKwRk6JDk+sdoL9rlMp3ovjH9eBbLbL68b/ou9DQ==";
+        };
+        _ipq6vU7p = {
+            "id" = "ipq6vU7p";
+            "file" = "sclp-fabric-5.6.9.jar";
+            "hash" = "sha512-mvm5k5w6CukZXvOLnqxM0ajcavvMmkNBMLDHNpHZCfyUBVD2bxT3TJTwYH13xRGypPEGhHeIxWZeRpySRJXmTw==";
+        };
     in {
         "nwqAWW9x" = _nwqAWW9x;
         "kte10jxG" = _kte10jxG;
@@ -902,6 +912,8 @@ let
         "91rSNjTX" = _91rSNjTX;
         "zOEggKky" = _zOEggKky;
         "w9mMopyB" = _w9mMopyB;
+        "WO5Z1CjS" = _WO5Z1CjS;
+        "ipq6vU7p" = _ipq6vU7p;
         "fabric-1.16.3" = _sY8wCf2a;
         "fabric-1.16.4" = _sY8wCf2a;
         "fabric-1.16.5" = _sY8wCf2a;
@@ -934,11 +946,12 @@ let
         "fabric-1.21.9" = _Efdv3nyn;
         "fabric-1.21.10" = _Efdv3nyn;
         "fabric-1.21.11" = _PiZiKcBv;
-        "fabric-26.1" = _zOEggKky;
-        "fabric-26.1.1" = _zOEggKky;
-        "fabric-26.1.2" = _zOEggKky;
-        "fabric-26.2" = _zOEggKky;
-        "fabric-26.3" = _zOEggKky;
+        "fabric-26.1" = _ipq6vU7p;
+        "fabric-26.1.1" = _ipq6vU7p;
+        "fabric-26.1.2" = _ipq6vU7p;
+        "fabric-26.2" = _ipq6vU7p;
+        "fabric-26.3" = _ipq6vU7p;
+        "fabric-26.4" = _ipq6vU7p;
         "neoforge-1.21" = _sQvXzPjB;
         "neoforge-1.21.1" = _sQvXzPjB;
         "neoforge-1.21.2" = _sQvXzPjB;
@@ -957,12 +970,13 @@ let
         "neoforge-1.20.5" = _sQvXzPjB;
         "neoforge-1.20.6" = _sQvXzPjB;
         "neoforge-1.21.11" = _szOg32nN;
-        "neoforge-26.1" = _w9mMopyB;
-        "neoforge-26.1.1" = _w9mMopyB;
-        "neoforge-26.1.2" = _w9mMopyB;
-        "neoforge-26.2" = _w9mMopyB;
+        "neoforge-26.1" = _WO5Z1CjS;
+        "neoforge-26.1.1" = _WO5Z1CjS;
+        "neoforge-26.1.2" = _WO5Z1CjS;
+        "neoforge-26.2" = _WO5Z1CjS;
         "neoforge-1.20" = _8NgvQF2l;
-        "neoforge-26.3" = _w9mMopyB;
+        "neoforge-26.3" = _WO5Z1CjS;
+        "neoforge-26.4" = _WO5Z1CjS;
         "quilt-1.21" = _uq1kkF43;
         "quilt-1.21.1" = _uq1kkF43;
         "quilt-1.21.2" = _uq1kkF43;
@@ -1109,7 +1123,8 @@ let
         "pkg-5.6.6" = _wVCv9y0Z;
         "pkg-5.6.7" = _91rSNjTX;
         "pkg-5.6.8" = _w9mMopyB;
-        "default" = _w9mMopyB;
+        "pkg-5.6.9" = _ipq6vU7p;
+        "default" = _ipq6vU7p;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mc1.16.5-sodium-chinese-localization-pack";

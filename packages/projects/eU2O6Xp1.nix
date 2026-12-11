@@ -321,6 +321,11 @@ let
             "file" = "tntbreaksbedrock-26.3.0-4.0.jar";
             "hash" = "sha512-DVNpmPFZEwHD6v+rMXUPygqXQ2PAvV0NvQ1ugza3kvK7KFwOrXOHVYrtHLWTE7awdHvAT5UKVzq402hf+B5SSA==";
         };
+        _40vo6ixA = {
+            "id" = "40vo6ixA";
+            "file" = "tntbreaksbedrock-26.4.0-4.0.jar";
+            "hash" = "sha512-2AvjVYA1iWXOj36SrXSd9s12ESND3dE/w9hbPArcbW1jsmDq/oFDyLKa9dH8gfg0CaeZvTol9I7NRTpnzKdL5g==";
+        };
     in {
         "yAR27mqp" = _yAR27mqp;
         "WwxIyXr4" = _WwxIyXr4;
@@ -386,6 +391,7 @@ let
         "EwGPZMiV" = _EwGPZMiV;
         "mvxMNN7f" = _mvxMNN7f;
         "RFFF39hp" = _RFFF39hp;
+        "40vo6ixA" = _40vo6ixA;
         "fabric-1.16.5" = _iA4Et8ad;
         "fabric-1.18.2" = _12y5Y9LV;
         "fabric-1.19.2" = _pQNyFLMD;
@@ -415,6 +421,7 @@ let
         "fabric-26.1.2" = _mvxMNN7f;
         "fabric-26.2" = _Eq4KUCGA;
         "fabric-26.3" = _RFFF39hp;
+        "fabric-26.4" = _40vo6ixA;
         "forge-1.16.5" = _fnxyfyP8;
         "forge-1.18.2" = _12y5Y9LV;
         "forge-1.19.2" = _pQNyFLMD;
@@ -442,6 +449,7 @@ let
         "forge-26.1.2" = _mvxMNN7f;
         "forge-26.2" = _Eq4KUCGA;
         "forge-26.3" = _RFFF39hp;
+        "forge-26.4" = _40vo6ixA;
         "quilt-1.18.2" = _12y5Y9LV;
         "quilt-1.19.2" = _pQNyFLMD;
         "quilt-1.19.3" = _dBmhHR6t;
@@ -470,6 +478,7 @@ let
         "quilt-26.1.2" = _mvxMNN7f;
         "quilt-26.2" = _Eq4KUCGA;
         "quilt-26.3" = _RFFF39hp;
+        "quilt-26.4" = _40vo6ixA;
         "neoforge-1.20.2" = _ySRZXFN8;
         "neoforge-1.20.1" = _B99UVb8g;
         "neoforge-1.20.3" = _eU3Z6eXO;
@@ -493,6 +502,7 @@ let
         "neoforge-26.1.2" = _mvxMNN7f;
         "neoforge-26.2" = _Eq4KUCGA;
         "neoforge-26.3" = _RFFF39hp;
+        "neoforge-26.4" = _40vo6ixA;
         "pkg-1.16.5-2.2-fabric" = _yAR27mqp;
         "pkg-1.18.2-2.2-fabric" = _WwxIyXr4;
         "pkg-1.19.2-2.4-fabric" = _hGrEvPzr;
@@ -557,7 +567,8 @@ let
         "pkg-1.21.1-4.0-fabric+forge+neo" = _EwGPZMiV;
         "pkg-26.1.2-4.0-fabric+forge+neo" = _mvxMNN7f;
         "pkg-26.3.0-4.0-fabric+forge+neo" = _RFFF39hp;
-        "default" = _RFFF39hp;
+        "pkg-26.4.0-4.0-fabric+forge+neo" = _40vo6ixA;
+        "default" = _40vo6ixA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tnt-breaks-bedrock";

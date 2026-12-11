@@ -381,6 +381,11 @@ let
             "file" = "modernfix-5.27.21-build.1.jar";
             "hash" = "sha512-dvciKZMiwtAzzC0NnRTKK5I2DavB3xZ3YdMb7L96FYiIGtS0C43f9pM+gCuFq2E5r1XY6m4/8Ch610rktGiBaQ==";
         };
+        _lB1uuXj7 = {
+            "id" = "lB1uuXj7";
+            "file" = "modernfix-5.27.21-build.2.jar";
+            "hash" = "sha512-eBOuu2PDTugEXVP3v2datVH6QfKrLuHmPEUi5xVgOfmjn6fDpVigFnskijZyLNJvNWYII3kV2te/5L27kysfBQ==";
+        };
     in {
         "1hUYQbO1" = _1hUYQbO1;
         "6y7vk6OJ" = _6y7vk6OJ;
@@ -458,6 +463,7 @@ let
         "L57PZeYe" = _L57PZeYe;
         "ZZxMH54x" = _ZZxMH54x;
         "L3cohm1v" = _L3cohm1v;
+        "lB1uuXj7" = _lB1uuXj7;
         "fabric-1.21.5" = _omNF5V4a;
         "fabric-1.21.6" = _ve3rdBen;
         "fabric-1.21.7" = _jUkOKuZd;
@@ -487,6 +493,7 @@ let
         "fabric-26.4-snapshot-1" = _yoaUd1cG;
         "fabric-26.4-snapshot-2" = _n3kCqGn7;
         "fabric-26.4-rc-1" = _L3cohm1v;
+        "fabric-26.4" = _lB1uuXj7;
         "neoforge-1.21.5" = _ubTim9kP;
         "neoforge-1.21.6" = _ftrCkhGL;
         "neoforge-1.21.7" = _28HpmKig;
@@ -536,7 +543,8 @@ let
         "pkg-5.27.20-build.2" = _n3kCqGn7;
         "pkg-5.26.3-build.2" = _QrRIY2rV;
         "pkg-5.27.21-build.1" = _L3cohm1v;
-        "default" = _L3cohm1v;
+        "pkg-5.27.21-build.2" = _lB1uuXj7;
+        "default" = _lB1uuXj7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modernfix-mvus";

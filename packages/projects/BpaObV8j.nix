@@ -281,6 +281,11 @@ let
             "file" = "shorterswords.zip";
             "hash" = "sha512-XSerODcyV6Ly8hzgXqRCpjYlTOMpGc0NUUAh2LJqdwFJPexcuFi4JtSoIdFPe/pctOL3Pd2M+ZbCewWTvlPadw==";
         };
+        _2OVvYAK5 = {
+            "id" = "2OVvYAK5";
+            "file" = "shorterswords.zip";
+            "hash" = "sha512-IN/zomyuLCCv0bZa2M8QF7bq64IdLDYh8ZGKLhNb9l51XQVsUwz5GlpPBL3QVwUK8VB99HaI/vhIcQxDZc+IxA==";
+        };
     in {
         "4zM4Pwc9" = _4zM4Pwc9;
         "G7emav7J" = _G7emav7J;
@@ -338,6 +343,7 @@ let
         "lWNyG440" = _lWNyG440;
         "1znM09ry" = _1znM09ry;
         "TSnvYpcx" = _TSnvYpcx;
+        "2OVvYAK5" = _2OVvYAK5;
         "minecraft-1.16.2" = _lXDWQ21T;
         "minecraft-1.16.3" = _lXDWQ21T;
         "minecraft-1.16.4" = _lXDWQ21T;
@@ -417,13 +423,15 @@ let
         "minecraft-1.21.6" = _5L56Q8oq;
         "minecraft-1.21.7" = _lWNyG440;
         "minecraft-1.21.8" = _lWNyG440;
-        "minecraft-1.21.9" = _TSnvYpcx;
-        "minecraft-1.21.10" = _TSnvYpcx;
-        "minecraft-1.21.11" = _TSnvYpcx;
-        "minecraft-26.1" = _TSnvYpcx;
-        "minecraft-26.1.1" = _TSnvYpcx;
-        "minecraft-26.1.2" = _TSnvYpcx;
-        "minecraft-26.2" = _TSnvYpcx;
+        "minecraft-1.21.9" = _2OVvYAK5;
+        "minecraft-1.21.10" = _2OVvYAK5;
+        "minecraft-1.21.11" = _2OVvYAK5;
+        "minecraft-26.1" = _2OVvYAK5;
+        "minecraft-26.1.1" = _2OVvYAK5;
+        "minecraft-26.1.2" = _2OVvYAK5;
+        "minecraft-26.2" = _2OVvYAK5;
+        "minecraft-26.3" = _2OVvYAK5;
+        "minecraft-26.4" = _2OVvYAK5;
         "pkg-0.0.1" = _5yIfVOm4;
         "pkg-0.0.2" = _zh0HjFPI;
         "pkg-1.0.0" = _Hxu4QD5G;
@@ -432,7 +440,8 @@ let
         "pkg-1.0.3" = _lWNyG440;
         "pkg-1.0.4" = _1znM09ry;
         "pkg-1.0.5" = _TSnvYpcx;
-        "default" = _TSnvYpcx;
+        "pkg-1.0.6" = _2OVvYAK5;
+        "default" = _2OVvYAK5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "short-pvp-swords";

@@ -76,6 +76,11 @@ let
             "file" = "brandnewday-26.1.2-1.2.jar";
             "hash" = "sha512-mvhWxVSzE3CGG7KYasItGU6PyuSpHE7Hhow2SJxlfIqZwmkqJ2PfTGNK9XQvdhm5mtmyM31oVOcaS4e91s6zeA==";
         };
+        _D4s2hroV = {
+            "id" = "D4s2hroV";
+            "file" = "brandnewday-26.4.0-1.2.jar";
+            "hash" = "sha512-/IPn4SzsPyBsOoDFuhrUuko2/yNIjmYRH1MfkCRQldf7aolTgMyPfFlAucGgbdFLMle7F7wK31K6/Cp9SZFWJQ==";
+        };
     in {
         "r3jVVseC" = _r3jVVseC;
         "Eyu0yjNU" = _Eyu0yjNU;
@@ -92,6 +97,7 @@ let
         "EUEUexH3" = _EUEUexH3;
         "qLyGTvLu" = _qLyGTvLu;
         "a7jL5TuW" = _a7jL5TuW;
+        "D4s2hroV" = _D4s2hroV;
         "fabric-1.20.1" = _APM2T2YU;
         "fabric-1.21" = _3k2FjXTE;
         "fabric-1.21.1" = _3k2FjXTE;
@@ -99,6 +105,7 @@ let
         "fabric-26.1.2" = _a7jL5TuW;
         "fabric-26.2" = _EUEUexH3;
         "fabric-26.3" = _qLyGTvLu;
+        "fabric-26.4" = _D4s2hroV;
         "forge-1.20.1" = _APM2T2YU;
         "forge-1.21" = _3k2FjXTE;
         "forge-1.21.1" = _3k2FjXTE;
@@ -106,6 +113,7 @@ let
         "forge-26.1.2" = _a7jL5TuW;
         "forge-26.2" = _EUEUexH3;
         "forge-26.3" = _qLyGTvLu;
+        "forge-26.4" = _D4s2hroV;
         "neoforge-1.20.1" = _APM2T2YU;
         "neoforge-1.21" = _3k2FjXTE;
         "neoforge-1.21.1" = _3k2FjXTE;
@@ -113,6 +121,7 @@ let
         "neoforge-26.1.2" = _a7jL5TuW;
         "neoforge-26.2" = _EUEUexH3;
         "neoforge-26.3" = _qLyGTvLu;
+        "neoforge-26.4" = _D4s2hroV;
         "quilt-1.20.1" = _APM2T2YU;
         "quilt-1.21" = _3k2FjXTE;
         "quilt-1.21.1" = _3k2FjXTE;
@@ -120,6 +129,7 @@ let
         "quilt-26.1.2" = _a7jL5TuW;
         "quilt-26.2" = _EUEUexH3;
         "quilt-26.3" = _qLyGTvLu;
+        "quilt-26.4" = _D4s2hroV;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _r3jVVseC;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _Eyu0yjNU;
         "pkg-1.21.11-1.0-fabric+forge+neo" = _5b1Voomb;
@@ -135,7 +145,8 @@ let
         "pkg-26.2.0-1.2-fabric+forge+neo" = _EUEUexH3;
         "pkg-26.3.0-1.2-fabric+forge+neo" = _qLyGTvLu;
         "pkg-26.1.2-1.2-fabric+forge+neo" = _a7jL5TuW;
-        "default" = _a7jL5TuW;
+        "pkg-26.4.0-1.2-fabric+forge+neo" = _D4s2hroV;
+        "default" = _D4s2hroV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "brand-new-day";

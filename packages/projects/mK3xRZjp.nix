@@ -36,6 +36,11 @@ let
             "file" = "Katters Structures Resource Pack v3.0.zip";
             "hash" = "sha512-TzeuDo16lHZeWrwWWPdeqofBYL/A7uACO9jDYXH4wKLGCFDi0Uxy+3UddqtwmjdM2Dk5uueLIgH6OLQxsr5v+w==";
         };
+        _27Uy49Rc = {
+            "id" = "27Uy49Rc";
+            "file" = "Katters Structures Resource Pack v9.1.zip";
+            "hash" = "sha512-AZzdAUXu/NEvG7YWCCmWKz7vlWAPNUdeo+JcQtIKNjv5P8RSJ/WE9STvseCyFMaqLBihkVQzdn5pfXWXGxanBQ==";
+        };
     in {
         "p2TQyRG4" = _p2TQyRG4;
         "azsDcZXD" = _azsDcZXD;
@@ -44,6 +49,7 @@ let
         "IwSQZ1hk" = _IwSQZ1hk;
         "ZhDgtTby" = _ZhDgtTby;
         "urvKPQEI" = _urvKPQEI;
+        "27Uy49Rc" = _27Uy49Rc;
         "minecraft-1.21.4" = _p2TQyRG4;
         "minecraft-1.21.5" = _p2TQyRG4;
         "minecraft-1.21.6" = _p2TQyRG4;
@@ -57,7 +63,7 @@ let
         "minecraft-26.1.2" = _p2TQyRG4;
         "minecraft-26.2" = _azsDcZXD;
         "minecraft-26.3" = _ZhDgtTby;
-        "minecraft-26.4" = _urvKPQEI;
+        "minecraft-26.4" = _27Uy49Rc;
         "pkg-1.0" = _p2TQyRG4;
         "pkg-2.5" = _azsDcZXD;
         "pkg-2.6" = _yDcxq3ep;
@@ -65,7 +71,8 @@ let
         "pkg-2.8" = _IwSQZ1hk;
         "pkg-2.9" = _ZhDgtTby;
         "pkg-3.0" = _urvKPQEI;
-        "default" = _urvKPQEI;
+        "pkg-2.10" = _27Uy49Rc;
+        "default" = _27Uy49Rc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "katters-structures-resource-pack";

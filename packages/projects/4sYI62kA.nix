@@ -811,6 +811,11 @@ let
             "file" = "oritech-2.0.0-exp16.jar";
             "hash" = "sha512-6cOwWSnZC6/8Pwtgkq/ZWJ+uhWoUXwPknFlaNHYph7Uh6SHOCN8sIAkNfnNM3yw497dcX19ymMispEe1O/FIsA==";
         };
+        _ZJ7bP5Jm = {
+            "id" = "ZJ7bP5Jm";
+            "file" = "oritech-2.0.0-exp17.jar";
+            "hash" = "sha512-WTtAr4BuRsg79D5PoN/3VyDXr8Zs6km9Lm6G0NN9vR77k5afkjViAi7hyN/nEX3+7MjnOUvkK58WexJG8N4kig==";
+        };
     in {
         "mtOyJsNT" = _mtOyJsNT;
         "bAgJ4UBb" = _bAgJ4UBb;
@@ -974,13 +979,14 @@ let
         "tFKESmg1" = _tFKESmg1;
         "ktXwClJB" = _ktXwClJB;
         "SlwK0Ny3" = _SlwK0Ny3;
+        "ZJ7bP5Jm" = _ZJ7bP5Jm;
         "fabric-1.20.4" = _Fz5w3V0S;
         "fabric-1.21" = _ktXwClJB;
         "fabric-1.21.1" = _ktXwClJB;
         "neoforge-1.21" = _tFKESmg1;
         "neoforge-1.21.1" = _tFKESmg1;
-        "neoforge-26.1" = _SlwK0Ny3;
-        "neoforge-26.1.2" = _SlwK0Ny3;
+        "neoforge-26.1" = _ZJ7bP5Jm;
+        "neoforge-26.1.2" = _ZJ7bP5Jm;
         "pkg-0.4.1" = _mtOyJsNT;
         "pkg-0.5.0" = _bAgJ4UBb;
         "pkg-0.6.0" = _aIAiqf9b;
@@ -1077,7 +1083,8 @@ let
         "pkg-2.0.0-exp15" = _LxazcVpO;
         "pkg-1.2.14" = _ktXwClJB;
         "pkg-2.0.0-exp16" = _SlwK0Ny3;
-        "default" = _SlwK0Ny3;
+        "pkg-2.0.0-exp17" = _ZJ7bP5Jm;
+        "default" = _ZJ7bP5Jm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oritech";

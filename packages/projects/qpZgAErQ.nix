@@ -166,6 +166,16 @@ let
             "file" = "nofrills-26.3-0.4.17.jar";
             "hash" = "sha512-ZyfkyUlkyUCB3oalGv5wn8X4JqkAL1rg/ztlTn7bEHpteW6BsMXHzwknmldL/BGXMxfEcxbEqZ8boFPbQLk0Dg==";
         };
+        _xNAyFRPS = {
+            "id" = "xNAyFRPS";
+            "file" = "nofrills-26.2-0.5.0.jar";
+            "hash" = "sha512-0k79+wPmEDb6lLP9rLgiNopFc60hgLaLnxvwgxIqd01O0/c8aVRGcPxwY9hRXRzLrlS5xSdYgxFl3lZxqDyCTA==";
+        };
+        _w5pQ49FL = {
+            "id" = "w5pQ49FL";
+            "file" = "nofrills-26.3-0.5.0.jar";
+            "hash" = "sha512-fM1kEA1ya96CAhSAXMh+e3STv7b/wSYraTu3QBXUGz9Kp+Sg0zUINcjSWeIeTMlr3ZgrCQV4UUMdnPvkTLhZDQ==";
+        };
     in {
         "DwlSOlQb" = _DwlSOlQb;
         "rDI0871b" = _rDI0871b;
@@ -200,6 +210,8 @@ let
         "gerF3bJn" = _gerF3bJn;
         "ijHVEoRB" = _ijHVEoRB;
         "Isy8vPlV" = _Isy8vPlV;
+        "xNAyFRPS" = _xNAyFRPS;
+        "w5pQ49FL" = _w5pQ49FL;
         "fabric-1.21.5" = _urHgAX72;
         "fabric-1.21.6" = _NRPWvCt4;
         "fabric-1.21.7" = _NRPWvCt4;
@@ -210,8 +222,8 @@ let
         "fabric-26.1" = _gswbcoyf;
         "fabric-26.1.1" = _gswbcoyf;
         "fabric-26.1.2" = _gswbcoyf;
-        "fabric-26.2" = _ijHVEoRB;
-        "fabric-26.3" = _Isy8vPlV;
+        "fabric-26.2" = _xNAyFRPS;
+        "fabric-26.3" = _w5pQ49FL;
         "pkg-0.4.0" = _DwlSOlQb;
         "pkg-0.4.1" = _rDI0871b;
         "pkg-0.4.2" = _gtT615m3;
@@ -230,7 +242,8 @@ let
         "pkg-0.4.15" = _X47s2XFf;
         "pkg-0.4.16" = _gerF3bJn;
         "pkg-0.4.17" = _Isy8vPlV;
-        "default" = _Isy8vPlV;
+        "pkg-0.5.0" = _w5pQ49FL;
+        "default" = _w5pQ49FL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nofrills";

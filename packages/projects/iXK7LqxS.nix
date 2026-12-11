@@ -121,6 +121,11 @@ let
             "file" = "chorusfruitdropsnearby-26.1.2-1.3.jar";
             "hash" = "sha512-Hd4m1SxPTFbZo7vn9/JMie+l7UVD+Hnz+fDXGirQTBt7Y/mK0i7AU222ZMO1suq3m4U+cPSSOSwOjwyGaLXfcQ==";
         };
+        _r0TEqXso = {
+            "id" = "r0TEqXso";
+            "file" = "chorusfruitdropsnearby-26.4.0-1.3.jar";
+            "hash" = "sha512-qAhko3cj7+/PQEoYMqroZtCt2iBWzAh/d5ElmN8/uN8xmUGTFuThFfqArP+a6L2XsoUhzcxzSy/effzv8mjJ6g==";
+        };
     in {
         "C4OoVpwO" = _C4OoVpwO;
         "7yPSY0nm" = _7yPSY0nm;
@@ -146,6 +151,7 @@ let
         "gA0gO0xc" = _gA0gO0xc;
         "cztsvcvr" = _cztsvcvr;
         "LCIaHtff" = _LCIaHtff;
+        "r0TEqXso" = _r0TEqXso;
         "fabric-1.20.1" = _K1t3nxe8;
         "fabric-1.21" = _lQanTRnT;
         "fabric-1.21.1" = _lQanTRnT;
@@ -162,6 +168,7 @@ let
         "fabric-26.1.2" = _LCIaHtff;
         "fabric-26.2" = _gA0gO0xc;
         "fabric-26.3" = _cztsvcvr;
+        "fabric-26.4" = _r0TEqXso;
         "forge-1.20.1" = _K1t3nxe8;
         "forge-1.21" = _lQanTRnT;
         "forge-1.21.1" = _lQanTRnT;
@@ -178,6 +185,7 @@ let
         "forge-26.1.2" = _LCIaHtff;
         "forge-26.2" = _gA0gO0xc;
         "forge-26.3" = _cztsvcvr;
+        "forge-26.4" = _r0TEqXso;
         "neoforge-1.20.1" = _K1t3nxe8;
         "neoforge-1.21" = _lQanTRnT;
         "neoforge-1.21.1" = _lQanTRnT;
@@ -194,6 +202,7 @@ let
         "neoforge-26.1.2" = _LCIaHtff;
         "neoforge-26.2" = _gA0gO0xc;
         "neoforge-26.3" = _cztsvcvr;
+        "neoforge-26.4" = _r0TEqXso;
         "quilt-1.20.1" = _K1t3nxe8;
         "quilt-1.21" = _lQanTRnT;
         "quilt-1.21.1" = _lQanTRnT;
@@ -210,6 +219,7 @@ let
         "quilt-26.1.2" = _LCIaHtff;
         "quilt-26.2" = _gA0gO0xc;
         "quilt-26.3" = _cztsvcvr;
+        "quilt-26.4" = _r0TEqXso;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _C4OoVpwO;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _7yPSY0nm;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _BfzOckcR;
@@ -234,7 +244,8 @@ let
         "pkg-26.2.0-1.3-fabric+forge+neo" = _gA0gO0xc;
         "pkg-26.3.0-1.3-fabric+forge+neo" = _cztsvcvr;
         "pkg-26.1.2-1.3-fabric+forge+neo" = _LCIaHtff;
-        "default" = _LCIaHtff;
+        "pkg-26.4.0-1.3-fabric+forge+neo" = _r0TEqXso;
+        "default" = _r0TEqXso;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chorus-fruit-drops-nearby";

@@ -86,6 +86,16 @@ let
             "file" = "tiered-neoforge-1.4.0+26.3.jar";
             "hash" = "sha512-xPQFhsVpO6ZtQ68DU1czVE321R7YEswX8QI8LPm9vTp7ctaXtN39aC+jB9UtQt6oXuBbcTENjB8Q7WrfMfzehQ==";
         };
+        _AvSpkP3C = {
+            "id" = "AvSpkP3C";
+            "file" = "tiered-fabric-1.4.1+26.3.jar";
+            "hash" = "sha512-w4GQMTv3A49OLd0M0thofNfECIXyh0gzhxn1FxEjyn+0DDJTLXW3XwAdrH3eDKK+vTtj/kFCdf7+u3sSzHVXdg==";
+        };
+        _Y2nYySzb = {
+            "id" = "Y2nYySzb";
+            "file" = "tiered-neoforge-1.4.1+26.3.jar";
+            "hash" = "sha512-0veE9fuqw32Sawj2rM0L57O+1bnEoHJIp9pUFQVjo/dc8pNlQ4bVlTystSOSIRxOrb9XPA1Lj8EvKyI6FBSfXA==";
+        };
     in {
         "ks3NpqRt" = _ks3NpqRt;
         "p6O5T5sE" = _p6O5T5sE;
@@ -104,11 +114,13 @@ let
         "4i8UQziV" = _4i8UQziV;
         "TYKmRz1f" = _TYKmRz1f;
         "d6qFs1nc" = _d6qFs1nc;
+        "AvSpkP3C" = _AvSpkP3C;
+        "Y2nYySzb" = _Y2nYySzb;
         "fabric-1.19.2" = _p6O5T5sE;
         "fabric-1.20.1" = _GFUW7N2P;
         "fabric-1.21.1" = _4i8UQziV;
-        "fabric-26.3" = _TYKmRz1f;
-        "neoforge-26.3" = _d6qFs1nc;
+        "fabric-26.3" = _AvSpkP3C;
+        "neoforge-26.3" = _Y2nYySzb;
         "pkg-1.2.6" = _ks3NpqRt;
         "pkg-1.2.7" = _p6O5T5sE;
         "pkg-1.2.7+1.20.1" = _frMnqIvd;
@@ -126,7 +138,9 @@ let
         "pkg-1.3.9+1.21.1" = _4i8UQziV;
         "pkg-1.4.0+26.3-fabric" = _TYKmRz1f;
         "pkg-1.4.0+26.3-neoforge" = _d6qFs1nc;
-        "default" = _d6qFs1nc;
+        "pkg-1.4.1+26.3-fabric" = _AvSpkP3C;
+        "pkg-1.4.1+26.3-neoforge" = _Y2nYySzb;
+        "default" = _Y2nYySzb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tieredz";

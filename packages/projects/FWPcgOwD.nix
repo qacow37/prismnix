@@ -371,6 +371,11 @@ let
             "file" = "stationbuilder-NEOFORGE-1.0.1+1.21.4.jar";
             "hash" = "sha512-ihlf/HiSYtaLf5DxWlgVI/0hjeNZgkfdMWAhSph5vu5+3B1OpbuYQxOd9il1L91OfLytc7E4vArZyiVOA0M7Sg==";
         };
+        _2n5CWUEj = {
+            "id" = "2n5CWUEj";
+            "file" = "stationbuilder-NEOFORGE-1.0.1-hotfix.1+1.21.1.jar";
+            "hash" = "sha512-U80SYfJcKgcUc0lTOtOO1JCEiiZ29piYBhMjjO3g1+YlvuCONPZ+J/pZuZf9zGUXKLirV0RG0NRM/Q8kdA07QA==";
+        };
     in {
         "Ps2zlh29" = _Ps2zlh29;
         "EL5U8AGE" = _EL5U8AGE;
@@ -446,13 +451,14 @@ let
         "5oxYNzLt" = _5oxYNzLt;
         "CEBTncMP" = _CEBTncMP;
         "9Ch1osOo" = _9Ch1osOo;
+        "2n5CWUEj" = _2n5CWUEj;
         "fabric-1.20.4" = _Fe2i49dT;
         "fabric-1.20.1" = _QcVGrgqK;
         "fabric-1.21.4" = _YXdI9opQ;
         "fabric-1.21.1" = _Ims6MHBl;
         "forge-1.20.1" = _zC7zkXu5;
         "forge-1.20.4" = _5oxYNzLt;
-        "neoforge-1.21.1" = _CEBTncMP;
+        "neoforge-1.21.1" = _2n5CWUEj;
         "neoforge-1.21.4" = _9Ch1osOo;
         "pkg-FABRIC-0.1.0+1.20.4" = _Ps2zlh29;
         "pkg-FABRIC-0.1.0+1.20.1" = _EL5U8AGE;
@@ -528,7 +534,8 @@ let
         "pkg-FORGE-1.0.1+1.20.4" = _5oxYNzLt;
         "pkg-NEOFORGE-1.0.1+1.21.1" = _CEBTncMP;
         "pkg-NEOFORGE-1.0.1+1.21.4" = _9Ch1osOo;
-        "default" = _9Ch1osOo;
+        "pkg-NEOFORGE-1.0.1-hotfix.1+1.21.1" = _2n5CWUEj;
+        "default" = _2n5CWUEj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "station-builder";

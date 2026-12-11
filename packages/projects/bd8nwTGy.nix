@@ -296,6 +296,11 @@ let
             "file" = "anvilrestoration-26.1.2-2.6.jar";
             "hash" = "sha512-xfRkTKFAy4YSbUbWyqGO2dLRDjnF+L5+atJmGSEmcJkxqPRLAq5BPU59/Awh933Y07f7L4nPd7uUEd1+dqSZ9A==";
         };
+        _hcIl9TIZ = {
+            "id" = "hcIl9TIZ";
+            "file" = "anvilrestoration-26.4.0-2.6.jar";
+            "hash" = "sha512-9br3cnuveU6zBJUkp9Y4sdaYJHybchBSwssaLRq21WQi+4sF/FaruCV1NeqfgS8QBfhpl1a2nKw0FOGvVVhxkw==";
+        };
     in {
         "KcuiLueX" = _KcuiLueX;
         "KpXbL8FX" = _KpXbL8FX;
@@ -356,6 +361,7 @@ let
         "3mEIjzkd" = _3mEIjzkd;
         "cafRex2N" = _cafRex2N;
         "xL64LO1J" = _xL64LO1J;
+        "hcIl9TIZ" = _hcIl9TIZ;
         "fabric-1.16.5" = _Kg7qy60M;
         "fabric-1.18.2" = _rak5Mt27;
         "fabric-1.19.2" = _EON9WgRS;
@@ -385,6 +391,7 @@ let
         "fabric-26.1.2" = _xL64LO1J;
         "fabric-26.2" = _3mEIjzkd;
         "fabric-26.3" = _cafRex2N;
+        "fabric-26.4" = _hcIl9TIZ;
         "forge-1.16.5" = _xf0SDdgd;
         "forge-1.18.2" = _rak5Mt27;
         "forge-1.19.2" = _EON9WgRS;
@@ -412,6 +419,7 @@ let
         "forge-26.1.2" = _xL64LO1J;
         "forge-26.2" = _3mEIjzkd;
         "forge-26.3" = _cafRex2N;
+        "forge-26.4" = _hcIl9TIZ;
         "quilt-1.18.2" = _rak5Mt27;
         "quilt-1.19.2" = _EON9WgRS;
         "quilt-1.19.3" = _uNj0EuYG;
@@ -440,6 +448,7 @@ let
         "quilt-26.1.2" = _xL64LO1J;
         "quilt-26.2" = _3mEIjzkd;
         "quilt-26.3" = _cafRex2N;
+        "quilt-26.4" = _hcIl9TIZ;
         "neoforge-1.20.2" = _ORpQSzSH;
         "neoforge-1.20.1" = _YoZQOY0h;
         "neoforge-1.20.3" = _wGYSSq2i;
@@ -463,6 +472,7 @@ let
         "neoforge-26.1.2" = _xL64LO1J;
         "neoforge-26.2" = _3mEIjzkd;
         "neoforge-26.3" = _cafRex2N;
+        "neoforge-26.4" = _hcIl9TIZ;
         "pkg-1.16.5-1.5-fabric" = _KcuiLueX;
         "pkg-1.18.2-1.5-fabric" = _KpXbL8FX;
         "pkg-1.19.2-1.6-fabric" = _JOPuPhQ1;
@@ -522,7 +532,8 @@ let
         "pkg-26.2.0-2.6-fabric+forge+neo" = _3mEIjzkd;
         "pkg-26.3.0-2.6-fabric+forge+neo" = _cafRex2N;
         "pkg-26.1.2-2.6-fabric+forge+neo" = _xL64LO1J;
-        "default" = _xL64LO1J;
+        "pkg-26.4.0-2.6-fabric+forge+neo" = _hcIl9TIZ;
+        "default" = _hcIl9TIZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anvil-restoration";

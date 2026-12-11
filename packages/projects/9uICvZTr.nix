@@ -341,6 +341,11 @@ let
             "file" = "villagerdeathmessages-26.1.2-4.0.jar";
             "hash" = "sha512-8XkyHyNu2vxYv/CzFNtJukxaJOJ9bjIeVF8fmzqAeSWisbQIRGu0NH6LQerhy1dAh+T7RcxnT13UCj3CQygMrw==";
         };
+        _c9uzQFSz = {
+            "id" = "c9uzQFSz";
+            "file" = "villagerdeathmessages-26.4.0-4.0.jar";
+            "hash" = "sha512-SoCU3yZDmq5Zd2Upo19duUC8p7WMuX88bZvJkZgMwAaPReJwQQegWXiYU9u5Z7p4Bsp0M6srAJsFR5GZJKcxAA==";
+        };
     in {
         "yCeF0qQf" = _yCeF0qQf;
         "zQJEBWjX" = _zQJEBWjX;
@@ -410,6 +415,7 @@ let
         "3Z3WvXzz" = _3Z3WvXzz;
         "s3BoWmpB" = _s3BoWmpB;
         "IeNavLSU" = _IeNavLSU;
+        "c9uzQFSz" = _c9uzQFSz;
         "fabric-1.16.5" = _QZsOxlvC;
         "fabric-1.18.2" = _8ujJ9374;
         "fabric-1.19.2" = _vEfN9gwI;
@@ -439,6 +445,7 @@ let
         "fabric-26.1.2" = _IeNavLSU;
         "fabric-26.2" = _3Z3WvXzz;
         "fabric-26.3" = _s3BoWmpB;
+        "fabric-26.4" = _c9uzQFSz;
         "forge-1.16.5" = _tLHJNTuc;
         "forge-1.18.2" = _8ujJ9374;
         "forge-1.19.2" = _vEfN9gwI;
@@ -466,6 +473,7 @@ let
         "forge-26.1.2" = _IeNavLSU;
         "forge-26.2" = _3Z3WvXzz;
         "forge-26.3" = _s3BoWmpB;
+        "forge-26.4" = _c9uzQFSz;
         "quilt-1.18.2" = _8ujJ9374;
         "quilt-1.19.2" = _vEfN9gwI;
         "quilt-1.19.3" = _209A4AfT;
@@ -494,6 +502,7 @@ let
         "quilt-26.1.2" = _IeNavLSU;
         "quilt-26.2" = _3Z3WvXzz;
         "quilt-26.3" = _s3BoWmpB;
+        "quilt-26.4" = _c9uzQFSz;
         "neoforge-1.20.2" = _6cMc1o4u;
         "neoforge-1.20.1" = _WfhSAZNP;
         "neoforge-1.20.3" = _ai9jFV8p;
@@ -517,6 +526,7 @@ let
         "neoforge-26.1.2" = _IeNavLSU;
         "neoforge-26.2" = _3Z3WvXzz;
         "neoforge-26.3" = _s3BoWmpB;
+        "neoforge-26.4" = _c9uzQFSz;
         "pkg-1.16.5-2.5-fabric" = _yCeF0qQf;
         "pkg-1.18.2-2.5-fabric" = _zQJEBWjX;
         "pkg-1.19.2-2.7-fabric" = _9MhKZuZD;
@@ -585,7 +595,8 @@ let
         "pkg-26.2.0-4.0-fabric+forge+neo" = _3Z3WvXzz;
         "pkg-26.3.0-4.0-fabric+forge+neo" = _s3BoWmpB;
         "pkg-26.1.2-4.0-fabric+forge+neo" = _IeNavLSU;
-        "default" = _IeNavLSU;
+        "pkg-26.4.0-4.0-fabric+forge+neo" = _c9uzQFSz;
+        "default" = _c9uzQFSz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-death-messages";

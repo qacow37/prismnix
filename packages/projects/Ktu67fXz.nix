@@ -501,6 +501,16 @@ let
             "file" = "doublejumpenchant-neoforge-26.3-1.4.1.jar";
             "hash" = "sha512-FTC3ebS8neXmgpVDcXBF9TTIPaO9NPPpx8KidyTte9Lvtv8ZKKXmsrAtZ9eXPisYwlGX4y21jZPMP1vjhpeGFw==";
         };
+        _iw8OmPjN = {
+            "id" = "iw8OmPjN";
+            "file" = "doublejumpenchant-fabric-26.4-1.4.1.jar";
+            "hash" = "sha512-FoBhCI4B3DQetgFh9ZIY1PhRfLtuGIRjhd0KObgL8iFes8jxqklkdLF5aiFbKV1QD9dQfkTkmF4NaKB6Nqywxg==";
+        };
+        _WS7BfXWF = {
+            "id" = "WS7BfXWF";
+            "file" = "doublejumpenchant-neoforge-26.4-1.4.1.jar";
+            "hash" = "sha512-7f9NKlp+H9ROVtXH5CMyhG1tCYqwsdo+tvmrIqrNuaK3hrc5kzyBrcxKgtwiK5x+w4ZRsYCZDve//dbjU9Hfig==";
+        };
     in {
         "o9DJGsHN" = _o9DJGsHN;
         "dO6jLnBR" = _dO6jLnBR;
@@ -602,6 +612,8 @@ let
         "MtPZ3PHE" = _MtPZ3PHE;
         "4wuoBoe6" = _4wuoBoe6;
         "SHkSqeye" = _SHkSqeye;
+        "iw8OmPjN" = _iw8OmPjN;
+        "WS7BfXWF" = _WS7BfXWF;
         "forge-1.20.1" = _1YieF8Gk;
         "forge-1.19.2" = _JrUs5PLF;
         "forge-1.21.1" = _kQFpTYGl;
@@ -613,6 +625,7 @@ let
         "neoforge-1.21.11" = _Fdi64sxh;
         "neoforge-26.2" = _4wuoBoe6;
         "neoforge-26.3" = _SHkSqeye;
+        "neoforge-26.4" = _WS7BfXWF;
         "fabric-1.20.1" = _pOAu9be6;
         "fabric-1.21.1" = _cmqTObCd;
         "fabric-1.21.11" = _O8aQr2qD;
@@ -622,14 +635,15 @@ let
         "fabric-26.2" = _yoA88yhd;
         "fabric-26.3" = _sctZs2Wq;
         "fabric-1.19.2" = _67Ggmf15;
+        "fabric-26.4" = _iw8OmPjN;
         "pkg-1.0.0" = _LM5swPB4;
         "pkg-1.1.0" = _G9muLmaS;
         "pkg-1.2.0" = _Tdr3kaar;
         "pkg-1.3.0" = _5Ln8f8Cv;
         "pkg-1.3.1" = _laonuXnX;
         "pkg-1.4.0" = _NRZTpc52;
-        "pkg-1.4.1" = _SHkSqeye;
-        "default" = _SHkSqeye;
+        "pkg-1.4.1" = _WS7BfXWF;
+        "default" = _WS7BfXWF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "double-jump-enchant";

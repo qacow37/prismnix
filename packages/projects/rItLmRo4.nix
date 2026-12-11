@@ -1466,6 +1466,11 @@ let
             "file" = "mishanguc-1.6.7-beta.3+mc26.2.jar";
             "hash" = "sha512-J9sFvtIHrgT5K/ayV56KfOYbQ+Xr6rSUSzwX+vCbhSw4YXepJmPs/ZWGRTn7u+GI2Vq4D6Z+pewin01xrCrNXA==";
         };
+        _ApPcjZuy = {
+            "id" = "ApPcjZuy";
+            "file" = "mishanguc-1.6.7-beta.5+mc26.3.jar";
+            "hash" = "sha512-cjQ4NldLPjO8cYZfM++1MXzL/285eMvCZlnmeSQuXZRt8PE6YgLSbgojFaXZnY16xe5j2Q4w0tISkaHXafvcRA==";
+        };
     in {
         "7XAAuCEs" = _7XAAuCEs;
         "eNd8jYRK" = _eNd8jYRK;
@@ -1760,6 +1765,7 @@ let
         "VdbtS3yI" = _VdbtS3yI;
         "DzWpjkUG" = _DzWpjkUG;
         "Bo8vhfmj" = _Bo8vhfmj;
+        "ApPcjZuy" = _ApPcjZuy;
         "fabric-1.16.5" = _ApcKMiNW;
         "fabric-1.17.1" = _B8fwovbI;
         "fabric-1.18.1" = _wY3ASevW;
@@ -1802,7 +1808,7 @@ let
         "fabric-26.1.1" = _Mi5kuVeq;
         "fabric-26.1" = _Mi5kuVeq;
         "fabric-26.1.2" = _Mi5kuVeq;
-        "fabric-26.3" = _DzWpjkUG;
+        "fabric-26.3" = _ApPcjZuy;
         "fabric-26.2" = _Bo8vhfmj;
         "pkg-0.1.4" = _7XAAuCEs;
         "pkg-0.1.5" = _eNd8jYRK;
@@ -2096,7 +2102,8 @@ let
         "pkg-1.6.7-beta.2+mc26.3" = _VdbtS3yI;
         "pkg-1.6.7-beta.3+mc26.3" = _DzWpjkUG;
         "pkg-1.6.7-beta.3+mc26.2" = _Bo8vhfmj;
-        "default" = _Bo8vhfmj;
+        "pkg-1.6.7-beta.5+mc26.3" = _ApPcjZuy;
+        "default" = _ApPcjZuy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mishang-urban-construction";

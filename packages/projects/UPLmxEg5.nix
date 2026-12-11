@@ -111,6 +111,11 @@ let
             "file" = "Shadify 26.3+.zip";
             "hash" = "sha512-8lhnoNFDoAX9O6zHUvEJBzv64Lkij31tXO0485QJbOfgK8YxRiVbNUNRD6WrUk41PABZAHvnrLIw0phlhqL4Bw==";
         };
+        _bAk35QPG = {
+            "id" = "bAk35QPG";
+            "file" = "Shadify 26.4.zip";
+            "hash" = "sha512-doUI3dth0bs8o2OrBnAApkRSmfnTSmGGUM/nxkZHsJaLQz2OjuYez7W2PCbWvnOer+eXugb+IW74cazn5Soxgg==";
+        };
     in {
         "GdgClff7" = _GdgClff7;
         "2fmnNlQ6" = _2fmnNlQ6;
@@ -134,6 +139,7 @@ let
         "MHzwp4zx" = _MHzwp4zx;
         "GIZXdm85" = _GIZXdm85;
         "4eCfkVla" = _4eCfkVla;
+        "bAk35QPG" = _bAk35QPG;
         "minecraft-1.20" = _HChdZiCP;
         "minecraft-1.20.1" = _HChdZiCP;
         "minecraft-1.20.2" = _HChdZiCP;
@@ -189,6 +195,7 @@ let
         "minecraft-1.18.1" = _kyQuldaw;
         "minecraft-1.18.2" = _kyQuldaw;
         "minecraft-26.3" = _4eCfkVla;
+        "minecraft-26.4" = _bAk35QPG;
         "pkg-1.20" = _HChdZiCP;
         "pkg-1.19" = _qc0BUvuz;
         "pkg-1.21" = _zJU0jpMk;
@@ -205,7 +212,8 @@ let
         "pkg-1.17" = _meefnUXs;
         "pkg-1.18" = _kyQuldaw;
         "pkg-26.3" = _4eCfkVla;
-        "default" = _4eCfkVla;
+        "pkg-26.4" = _bAk35QPG;
+        "default" = _bAk35QPG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shadify";

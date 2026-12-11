@@ -86,6 +86,11 @@ let
             "file" = "friends-and-foes-patch-5.0.4-0+26.3.jar";
             "hash" = "sha512-btEDRMxcotKzAwdwymDoN27vXDrumKzy4eboZIir7xGcCYhBTbk3mzJC6boRzfJl/kNHzvNOjAJXuqMIurmNSw==";
         };
+        _RSK7LCfY = {
+            "id" = "RSK7LCfY";
+            "file" = "friends-and-foes-patch-5.0.7-0+26.4.jar";
+            "hash" = "sha512-u/PlpJF3ZgqbA+ajp0WuJx0H348z6F1Sn4Tm7HRjj6WQ493MoKamsKSczhqN/vwNYAqqAEeHO59LjzWbjqMtnQ==";
+        };
     in {
         "61rZxeMv" = _61rZxeMv;
         "dDahZhRL" = _dDahZhRL;
@@ -104,6 +109,7 @@ let
         "hHx5E9AQ" = _hHx5E9AQ;
         "WTRaHThp" = _WTRaHThp;
         "2GKmK801" = _2GKmK801;
+        "RSK7LCfY" = _RSK7LCfY;
         "fabric-1.21.6" = _GpFZKJus;
         "fabric-1.21.7" = _GpFZKJus;
         "fabric-1.21.8" = _zDHm4zAi;
@@ -115,6 +121,7 @@ let
         "fabric-26.1.2" = _RWUKVifE;
         "fabric-26.2" = _y8QEg0TR;
         "fabric-26.3" = _2GKmK801;
+        "fabric-26.4" = _RSK7LCfY;
         "quilt-1.21.6" = _GpFZKJus;
         "quilt-1.21.7" = _GpFZKJus;
         "quilt-1.21.8" = _zDHm4zAi;
@@ -126,6 +133,7 @@ let
         "quilt-26.1.2" = _RWUKVifE;
         "quilt-26.2" = _y8QEg0TR;
         "quilt-26.3" = _2GKmK801;
+        "quilt-26.4" = _RSK7LCfY;
         "pkg-4.0.7-0+1.21.6" = _61rZxeMv;
         "pkg-4.0.7-1+1.21.6" = _dDahZhRL;
         "pkg-4.0.7-2+1.21.6" = _yOM2CFLv;
@@ -143,7 +151,8 @@ let
         "pkg-5.0.1-0+26.3" = _hHx5E9AQ;
         "pkg-5.0.3-0+26.3" = _WTRaHThp;
         "pkg-5.0.4-0+26.3" = _2GKmK801;
-        "default" = _2GKmK801;
+        "pkg-5.0.7-0+26.4" = _RSK7LCfY;
+        "default" = _RSK7LCfY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "friends-and-foes-polymer";

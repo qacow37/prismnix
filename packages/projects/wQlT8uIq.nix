@@ -386,6 +386,11 @@ let
             "file" = "zombievillagersfromspawner-26.1.2-4.2.jar";
             "hash" = "sha512-lPO18SPMSwvK6H1p3WS1th9XKF2bmwj+Emotr05qKZWYgldQkVQsMPT3Q2nd39EBgt0baAtZd3+mW7mkUzbxhg==";
         };
+        _stEhl8Bq = {
+            "id" = "stEhl8Bq";
+            "file" = "zombievillagersfromspawner-26.4.0-4.2.jar";
+            "hash" = "sha512-UH5pOyTM/CX+6aIfR/MSKXELYRmuN1rPc6mKYhxtZB8ZvevKMUF60nCn1duED7vErffpu9G+LVo+/jfA6VVgRQ==";
+        };
     in {
         "Upz1BVtA" = _Upz1BVtA;
         "oouTHoD6" = _oouTHoD6;
@@ -464,6 +469,7 @@ let
         "wm0hfLi2" = _wm0hfLi2;
         "wmJuAcj3" = _wmJuAcj3;
         "VKeFf4KX" = _VKeFf4KX;
+        "stEhl8Bq" = _stEhl8Bq;
         "fabric-1.16.5" = _Vf24PNhj;
         "fabric-1.18.2" = _7ubsD7VK;
         "fabric-1.19.2" = _9WhrA8QB;
@@ -493,6 +499,7 @@ let
         "fabric-26.1.2" = _VKeFf4KX;
         "fabric-26.2" = _wm0hfLi2;
         "fabric-26.3" = _wmJuAcj3;
+        "fabric-26.4" = _stEhl8Bq;
         "forge-1.16.5" = _jjUc8aMy;
         "forge-1.18.2" = _7ubsD7VK;
         "forge-1.19.2" = _9WhrA8QB;
@@ -520,6 +527,7 @@ let
         "forge-26.1.2" = _VKeFf4KX;
         "forge-26.2" = _wm0hfLi2;
         "forge-26.3" = _wmJuAcj3;
+        "forge-26.4" = _stEhl8Bq;
         "quilt-1.18.2" = _7ubsD7VK;
         "quilt-1.19.2" = _9WhrA8QB;
         "quilt-1.19.3" = _nya9AJLg;
@@ -548,6 +556,7 @@ let
         "quilt-26.1.2" = _VKeFf4KX;
         "quilt-26.2" = _wm0hfLi2;
         "quilt-26.3" = _wmJuAcj3;
+        "quilt-26.4" = _stEhl8Bq;
         "neoforge-1.20.2" = _qk6UcvEk;
         "neoforge-1.20.1" = _LBPo5G8i;
         "neoforge-1.20.3" = _b2WEj56U;
@@ -571,6 +580,7 @@ let
         "neoforge-26.1.2" = _VKeFf4KX;
         "neoforge-26.2" = _wm0hfLi2;
         "neoforge-26.3" = _wmJuAcj3;
+        "neoforge-26.4" = _stEhl8Bq;
         "pkg-1.16.5-2.0-fabric" = _Upz1BVtA;
         "pkg-1.18.2-2.0-fabric" = _oouTHoD6;
         "pkg-1.19.2-2.2-fabric" = _hXaHSDeR;
@@ -647,7 +657,8 @@ let
         "pkg-26.2.0-4.2-fabric+forge+neo" = _wm0hfLi2;
         "pkg-26.3.0-4.2-fabric+forge+neo" = _wmJuAcj3;
         "pkg-26.1.2-4.2-fabric+forge+neo" = _VKeFf4KX;
-        "default" = _VKeFf4KX;
+        "pkg-26.4.0-4.2-fabric+forge+neo" = _stEhl8Bq;
+        "default" = _stEhl8Bq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombie-villagers-from-spawner";

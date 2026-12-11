@@ -326,6 +326,11 @@ let
             "file" = "deathbackup-26.1.2-3.7.jar";
             "hash" = "sha512-HefQjCh+FSauykjAFa9mpnmaESEHGV4qQpNBgjC1ZMu4358nVDXvofaHPzY9EJjYPAIUMNEvSOhKsDcCXKFbKA==";
         };
+        _WVNQWP0s = {
+            "id" = "WVNQWP0s";
+            "file" = "deathbackup-26.4.0-3.7.jar";
+            "hash" = "sha512-nQAE81/VD+jbFKy0QKbqcfl3dbsteaXgpQbqBxqfG0pH0AyPF0V6p89Oy7l10ALy+G1MaCMHF6iY7wp2tpLEtQ==";
+        };
     in {
         "ZMLEfveu" = _ZMLEfveu;
         "fTjt6Kbr" = _fTjt6Kbr;
@@ -392,6 +397,7 @@ let
         "M8WC4IJj" = _M8WC4IJj;
         "7D7laRNA" = _7D7laRNA;
         "S5B8xfTl" = _S5B8xfTl;
+        "WVNQWP0s" = _WVNQWP0s;
         "fabric-1.16.5" = _n6XBGRdx;
         "fabric-1.18.2" = _g3oZniXr;
         "fabric-1.19.2" = _nG3X5aPp;
@@ -421,6 +427,7 @@ let
         "fabric-26.1.2" = _S5B8xfTl;
         "fabric-26.2" = _M8WC4IJj;
         "fabric-26.3" = _7D7laRNA;
+        "fabric-26.4" = _WVNQWP0s;
         "forge-1.16.5" = _gWSnZ3U0;
         "forge-1.18.2" = _g3oZniXr;
         "forge-1.19.2" = _nG3X5aPp;
@@ -448,6 +455,7 @@ let
         "forge-26.1.2" = _S5B8xfTl;
         "forge-26.2" = _M8WC4IJj;
         "forge-26.3" = _7D7laRNA;
+        "forge-26.4" = _WVNQWP0s;
         "quilt-1.18.2" = _g3oZniXr;
         "quilt-1.19.2" = _nG3X5aPp;
         "quilt-1.19.3" = _HpzRvMtP;
@@ -476,6 +484,7 @@ let
         "quilt-26.1.2" = _S5B8xfTl;
         "quilt-26.2" = _M8WC4IJj;
         "quilt-26.3" = _7D7laRNA;
+        "quilt-26.4" = _WVNQWP0s;
         "neoforge-1.20.2" = _lopvhzf8;
         "neoforge-1.20.1" = _m9vhXq0T;
         "neoforge-1.20.3" = _kFKU5DKz;
@@ -499,6 +508,7 @@ let
         "neoforge-26.1.2" = _S5B8xfTl;
         "neoforge-26.2" = _M8WC4IJj;
         "neoforge-26.3" = _7D7laRNA;
+        "neoforge-26.4" = _WVNQWP0s;
         "pkg-1.16.5-1.9-fabric" = _ZMLEfveu;
         "pkg-1.18.2-1.9-fabric" = _fTjt6Kbr;
         "pkg-1.19.2-2.0-fabric" = _A3MtebaO;
@@ -564,7 +574,8 @@ let
         "pkg-26.2.0-3.7-fabric+forge+neo" = _M8WC4IJj;
         "pkg-26.3.0-3.7-fabric+forge+neo" = _7D7laRNA;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _S5B8xfTl;
-        "default" = _S5B8xfTl;
+        "pkg-26.4.0-3.7-fabric+forge+neo" = _WVNQWP0s;
+        "default" = _WVNQWP0s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "death-backup";

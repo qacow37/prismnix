@@ -121,6 +121,21 @@ let
             "file" = "treefeller-mc26.4-pre-2-fabric-1.4.0-pre.2.jar";
             "hash" = "sha512-p7scG7SORK8awg3mYxoxLAM5gQm3eAXscPCWl7cO/DiS19/SRkCGMfD3xvyksScw3ZICbcTtB5tvCgqiWEj/lA==";
         };
+        _gfSrg3je = {
+            "id" = "gfSrg3je";
+            "file" = "treefeller-mc26.4-fabric-1.4.0.jar";
+            "hash" = "sha512-wVTkvTssm19mLgT8tAuLNCHvdfNmMr90bDmR5gMeJcBeexoUU9JxvTySahTp2lqa/gPdsMN4WiLWpSF9WF6atg==";
+        };
+        _tt3cwFs4 = {
+            "id" = "tt3cwFs4";
+            "file" = "treefeller-mc26.4-forge-1.4.0.jar";
+            "hash" = "sha512-2Qw0ZtrE8OmaBahO7B03hRlnr+3nNuTfhRXt1Gc8+Y7MmdG/qzoegegPSVpTCoXLy0eYm90ymqIBbV9kbrQQvA==";
+        };
+        _WPLSQHSE = {
+            "id" = "WPLSQHSE";
+            "file" = "treefeller-mc26.4-neoforge-1.4.0.jar";
+            "hash" = "sha512-WwrDDZXU7SudlwhYT/dE2b/jV4I3qKexFHJ/MBSdvJo5hR5kkgIztGzl0Wg/zPPyT1Iv4pqKDCNJtOdE3Bagwg==";
+        };
     in {
         "mksHdLWs" = _mksHdLWs;
         "Qmx4HUdD" = _Qmx4HUdD;
@@ -146,6 +161,9 @@ let
         "hlMwMQGe" = _hlMwMQGe;
         "hcdOKYa1" = _hcdOKYa1;
         "qOCYAvbt" = _qOCYAvbt;
+        "gfSrg3je" = _gfSrg3je;
+        "tt3cwFs4" = _tt3cwFs4;
+        "WPLSQHSE" = _WPLSQHSE;
         "forge-1.12.2" = _mksHdLWs;
         "forge-1.20.1" = _Qmx4HUdD;
         "forge-1.16.5" = _X1En7mxP;
@@ -158,6 +176,7 @@ let
         "forge-26.1.2" = _LAicMO7Y;
         "forge-26.2" = _SkedpK1k;
         "forge-26.3" = _hlMwMQGe;
+        "forge-26.4" = _tt3cwFs4;
         "neoforge-1.21.1" = _xfkHAox4;
         "neoforge-1.21.11" = _MHY3EP88;
         "neoforge-1.20.1" = _3nt2XRn2;
@@ -166,6 +185,7 @@ let
         "neoforge-26.1.2" = _xTwAFtnT;
         "neoforge-26.2" = _GYfX2waN;
         "neoforge-26.3" = _hcdOKYa1;
+        "neoforge-26.4" = _WPLSQHSE;
         "fabric-1.20.1" = _cGO9ULnk;
         "fabric-1.21.1" = _3RkwA4fH;
         "fabric-1.21.11" = _ccOUZqGb;
@@ -176,6 +196,7 @@ let
         "fabric-26.2" = _c5UcGeB9;
         "fabric-26.3" = _jXd4fq4B;
         "fabric-26.4-pre-2" = _qOCYAvbt;
+        "fabric-26.4" = _gfSrg3je;
         "quilt-1.20.1" = _cGO9ULnk;
         "quilt-1.21.1" = _3RkwA4fH;
         "quilt-1.21.11" = _ccOUZqGb;
@@ -206,7 +227,10 @@ let
         "pkg-1.1.0+26.3-forge" = _hlMwMQGe;
         "pkg-1.1.0+26.3-neoforge" = _hcdOKYa1;
         "pkg-1.1.0+26.4-pre-2-fabric" = _qOCYAvbt;
-        "default" = _qOCYAvbt;
+        "pkg-1.1.0+26.4-fabric" = _gfSrg3je;
+        "pkg-1.1.0+26.4-forge" = _tt3cwFs4;
+        "pkg-1.1.0+26.4-neoforge" = _WPLSQHSE;
+        "default" = _WPLSQHSE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "server-tree-feller";

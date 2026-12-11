@@ -96,6 +96,21 @@ let
             "file" = "MoreSpearEnchantments-fabric-1.1.2+26.2.jar";
             "hash" = "sha512-Wn2rW4OXq1ppoBDpeJWX/lXcGfplbUxxLN2kUoJnoQCL4QEfiRGqQsmJNzPcSbo9VaAxtHNqRKnzI2Na2v34aQ==";
         };
+        _DFsGmXmu = {
+            "id" = "DFsGmXmu";
+            "file" = "MoreSpearEnchantments-fabric-1.2.0.jar";
+            "hash" = "sha512-Qsh+gv9xEPuLaUW+B5Z+02qsq5p8dOEjZma3giPhIWyHw3EkunA9WWNAv9EYRbRD7UFOR3wj5Q8Xtpgntc5yYA==";
+        };
+        _9ArApIW8 = {
+            "id" = "9ArApIW8";
+            "file" = "MoreSpearEnchantments-neoforge-1.2.0.jar";
+            "hash" = "sha512-RFIZ/t+OrtcCHuInXq5LhIRNGj7uWu6t9apOyBEJ58SYvxPNTY8dfO7zm7eYG0ciC7KxuMppml+axtNB0JFqdg==";
+        };
+        _ORAph1Np = {
+            "id" = "ORAph1Np";
+            "file" = "more_spear_enchantments-forge-1.2.0.jar";
+            "hash" = "sha512-+rfcb6lchQ4t3+AsLnM9iRuYqFDIG+nDW90JHE1ktzBo4b1vqd/CG9UxWkMDWv/1tcurYWNCt2CVoT/KGcrMxg==";
+        };
     in {
         "Lc4wXug6" = _Lc4wXug6;
         "H1YrafqT" = _H1YrafqT;
@@ -116,21 +131,27 @@ let
         "avKiPxmj" = _avKiPxmj;
         "xb0FysHG" = _xb0FysHG;
         "BB5WJDvy" = _BB5WJDvy;
+        "DFsGmXmu" = _DFsGmXmu;
+        "9ArApIW8" = _9ArApIW8;
+        "ORAph1Np" = _ORAph1Np;
         "fabric-1.21.11" = _ZCz1oitY;
         "fabric-26.1" = _7TGGCYqT;
         "fabric-26.1.1" = _7TGGCYqT;
         "fabric-26.1.2" = _7TGGCYqT;
         "fabric-26.2" = _BB5WJDvy;
+        "fabric-26.3" = _DFsGmXmu;
         "neoforge-1.21.11" = _ZDRKyLm3;
         "neoforge-26.1" = _tskfHzBC;
         "neoforge-26.1.1" = _tskfHzBC;
         "neoforge-26.1.2" = _tskfHzBC;
         "neoforge-26.2" = _avKiPxmj;
+        "neoforge-26.3" = _9ArApIW8;
         "forge-1.21.11" = _9IX6k5Ne;
         "forge-26.1" = _dxY4VPAS;
         "forge-26.1.1" = _dxY4VPAS;
         "forge-26.1.2" = _dxY4VPAS;
         "forge-26.2" = _xb0FysHG;
+        "forge-26.3" = _ORAph1Np;
         "folia-1.21.11" = _2itzZMrk;
         "paper-1.21.11" = _2itzZMrk;
         "purpur-1.21.11" = _2itzZMrk;
@@ -142,7 +163,9 @@ let
         "pkg-1.1.1a2+1.21.11" = _2itzZMrk;
         "pkg-1.1.1+26.1" = _tskfHzBC;
         "pkg-1.1.2+26.2" = _BB5WJDvy;
-        "default" = _BB5WJDvy;
+        "pkg-1.2.0+26.3" = _ORAph1Np;
+        "pkg-1.20+26.3" = _9ArApIW8;
+        "default" = _ORAph1Np;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-spear-enchantments";

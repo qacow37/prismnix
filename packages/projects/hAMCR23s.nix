@@ -226,6 +226,16 @@ let
             "file" = "MoveLearner-1.6.1-1.21.1-Cobblemon-Fabric.jar";
             "hash" = "sha512-Pde6fzXVysuRkHaP480Kus9d2Zi8nbv85/9RP30FaWWRwDFlKH+4vZHp6hvOqfBp2AtWgsPazyWTFxs/QvmPeg==";
         };
+        _yPneG2VE = {
+            "id" = "yPneG2VE";
+            "file" = "MoveLearner-1.6.2-1.21.1-Cobblemon-Fabric.jar";
+            "hash" = "sha512-1oghBEBoziovQO3XhJLNBBBx0qUsMWjzZSdWj9Uy8teBz7NYNyi6wJiS7tTjcp7HEhpTC6KzSD57hG0XkqjX7A==";
+        };
+        _RxVBtJx5 = {
+            "id" = "RxVBtJx5";
+            "file" = "MoveLearner-1.6.2-1.21.1-NeoForge.jar";
+            "hash" = "sha512-BXzUMjfd9MVAFu6iPuvQzV1c8j0C/I5KheuwLUMP4PxNwwuRo1c4+vV1pubOfIljD8WVzWzaz4RkGV3fGrCzbA==";
+        };
     in {
         "zeVdmaam" = _zeVdmaam;
         "UwP2hVdm" = _UwP2hVdm;
@@ -272,9 +282,11 @@ let
         "Hl0peFzQ" = _Hl0peFzQ;
         "BS1rOvM7" = _BS1rOvM7;
         "F5aiX1O9" = _F5aiX1O9;
+        "yPneG2VE" = _yPneG2VE;
+        "RxVBtJx5" = _RxVBtJx5;
         "forge-1.16.5" = _G7yaQksE;
-        "neoforge-1.21.1" = _BS1rOvM7;
-        "fabric-1.21.1" = _F5aiX1O9;
+        "neoforge-1.21.1" = _RxVBtJx5;
+        "fabric-1.21.1" = _yPneG2VE;
         "pkg-1.0.0" = _zeVdmaam;
         "pkg-1.1.0" = _UwP2hVdm;
         "pkg-1.1.1" = _RDTQdT4o;
@@ -300,7 +312,8 @@ let
         "pkg-1.5.2" = _UzCUwf0c;
         "pkg-1.6.0" = _s9LMWstn;
         "pkg-1.6.1" = _F5aiX1O9;
-        "default" = _F5aiX1O9;
+        "pkg-1.6.2" = _RxVBtJx5;
+        "default" = _RxVBtJx5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "movelearner";

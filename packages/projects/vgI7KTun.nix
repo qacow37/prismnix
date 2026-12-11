@@ -361,6 +361,11 @@ let
             "file" = "firespreadtweaks-26.3.0-3.0.jar";
             "hash" = "sha512-oW1xq1oSxzIji/uqE6MkzsOJs9UWNbHXupoEG3HMNy16DJfYK4NjHg2orY99YG8RbZI+MH4mzDCNMA26iHrUmQ==";
         };
+        _uzQidld2 = {
+            "id" = "uzQidld2";
+            "file" = "firespreadtweaks-26.4.0-3.0.jar";
+            "hash" = "sha512-mZ6C2TPKpzu2LW3cXKGvjqOvzwsqPsKC52q6nb4QFuIiXxG3sd+8okBRDVshQstrV0XDQsSaP6bJjDq8WFZq5Q==";
+        };
     in {
         "RDDYTutG" = _RDDYTutG;
         "yMF3YQmP" = _yMF3YQmP;
@@ -434,6 +439,7 @@ let
         "sBj6I6TY" = _sBj6I6TY;
         "GDnaDxZx" = _GDnaDxZx;
         "tGIYCKrj" = _tGIYCKrj;
+        "uzQidld2" = _uzQidld2;
         "fabric-1.16.5" = _wHIghfeN;
         "fabric-1.18.2" = _miYj11HU;
         "fabric-1.19.2" = _Jwk2gH4j;
@@ -463,6 +469,7 @@ let
         "fabric-26.1.2" = _GDnaDxZx;
         "fabric-26.2" = _dLmojefe;
         "fabric-26.3" = _tGIYCKrj;
+        "fabric-26.4" = _uzQidld2;
         "forge-1.16.5" = _l2UAZ5ZC;
         "forge-1.18.2" = _miYj11HU;
         "forge-1.19.2" = _Jwk2gH4j;
@@ -490,6 +497,7 @@ let
         "forge-26.1.2" = _GDnaDxZx;
         "forge-26.2" = _dLmojefe;
         "forge-26.3" = _tGIYCKrj;
+        "forge-26.4" = _uzQidld2;
         "quilt-1.18.2" = _miYj11HU;
         "quilt-1.19.2" = _Jwk2gH4j;
         "quilt-1.19.3" = _msGoswYQ;
@@ -518,6 +526,7 @@ let
         "quilt-26.1.2" = _GDnaDxZx;
         "quilt-26.2" = _dLmojefe;
         "quilt-26.3" = _tGIYCKrj;
+        "quilt-26.4" = _uzQidld2;
         "neoforge-1.20.2" = _9kpjkFzE;
         "neoforge-1.20.1" = _lzEVwcyU;
         "neoforge-1.20.3" = _mDqDV15R;
@@ -541,6 +550,7 @@ let
         "neoforge-26.1.2" = _GDnaDxZx;
         "neoforge-26.2" = _dLmojefe;
         "neoforge-26.3" = _tGIYCKrj;
+        "neoforge-26.4" = _uzQidld2;
         "pkg-1.16.5-1.6-fabric" = _RDDYTutG;
         "pkg-1.18.2-1.6-fabric" = _yMF3YQmP;
         "pkg-1.19.2-1.7-fabric" = _UHqMvuWs;
@@ -613,7 +623,8 @@ let
         "pkg-1.21.1-3.0-fabric+forge+neo" = _sBj6I6TY;
         "pkg-26.1.2-3.0-fabric+forge+neo" = _GDnaDxZx;
         "pkg-26.3.0-3.0-fabric+forge+neo" = _tGIYCKrj;
-        "default" = _tGIYCKrj;
+        "pkg-26.4.0-3.0-fabric+forge+neo" = _uzQidld2;
+        "default" = _uzQidld2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fire-spread-tweaks";

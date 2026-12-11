@@ -81,6 +81,11 @@ let
             "file" = "B - Simply Weapons 1.0.14.jar";
             "hash" = "sha512-+2m1r36/52L2rlllYKS/SmC9fdK4YGY6DNNhavIEATmiclCDebzTZXoWHzpW5pIxOW0Ws0F1FeCqrWZZaOZLkA==";
         };
+        _zmqCH4Db = {
+            "id" = "zmqCH4Db";
+            "file" = "simplyweapons-1.0.0.jar";
+            "hash" = "sha512-VPC5AaQb+44kE88dhnQYNBFsnXfelSvhGgn8Cece2GtOmk8BLpFQTxZwKZT1Lt1/UQSJ5xlEqMdu6HUZNk+adw==";
+        };
     in {
         "1yVeknTF" = _1yVeknTF;
         "wun8lQr1" = _wun8lQr1;
@@ -98,12 +103,14 @@ let
         "gfWM6otq" = _gfWM6otq;
         "RJqcH42M" = _RJqcH42M;
         "3H3itSYW" = _3H3itSYW;
+        "zmqCH4Db" = _zmqCH4Db;
         "fabric-1.21.11" = _lFHijeaO;
         "fabric-26.1" = _gfWM6otq;
         "fabric-26.1.1" = _gfWM6otq;
         "fabric-26.1.2" = _gfWM6otq;
         "fabric-26.2" = _RJqcH42M;
         "fabric-26.3" = _3H3itSYW;
+        "fabric-26.4" = _zmqCH4Db;
         "pkg-1.0.0" = _1yVeknTF;
         "pkg-1.0.1" = _wun8lQr1;
         "pkg-1.0.2" = _fSeo5K7G;
@@ -119,7 +126,8 @@ let
         "pkg-1.0.12" = _gfWM6otq;
         "pkg-1.0.13" = _RJqcH42M;
         "pkg-1.0.14" = _3H3itSYW;
-        "default" = _3H3itSYW;
+        "pkg-1.0.15" = _zmqCH4Db;
+        "default" = _zmqCH4Db;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simply-pvp-hlh";

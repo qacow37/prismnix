@@ -336,6 +336,11 @@ let
             "file" = "bottledair-26.1.2-2.6.jar";
             "hash" = "sha512-i/BfrA6//Ce1PPtLE6qSDNeFgQaiLYPWFxrBqz7RjGcJbtlpzQOiKBXSy66BAr6iVk/xcJ0lb/MUrYghuEODPg==";
         };
+        _X6KRnHqZ = {
+            "id" = "X6KRnHqZ";
+            "file" = "bottledair-26.4.0-2.6.jar";
+            "hash" = "sha512-RTmuh463Mn91TpmQHDAkv1oaTh9jF1BKZpGIKHkfXCY2xgVryb/weBTDvEoJhvJCYRGLgpbvTcg81riZy6Ew7g==";
+        };
     in {
         "4Pxf24fF" = _4Pxf24fF;
         "KEBHGJqg" = _KEBHGJqg;
@@ -404,6 +409,7 @@ let
         "oWBWWsc2" = _oWBWWsc2;
         "yA3lALD0" = _yA3lALD0;
         "vK6dqzw1" = _vK6dqzw1;
+        "X6KRnHqZ" = _X6KRnHqZ;
         "fabric-1.16.5" = _7arNQCdn;
         "fabric-1.18.2" = _YR4lJaZs;
         "fabric-1.19.2" = _iU00AmRJ;
@@ -433,6 +439,7 @@ let
         "fabric-26.1.2" = _vK6dqzw1;
         "fabric-26.2" = _oWBWWsc2;
         "fabric-26.3" = _yA3lALD0;
+        "fabric-26.4" = _X6KRnHqZ;
         "forge-1.16.5" = _AIC9yb53;
         "forge-1.18.2" = _YR4lJaZs;
         "forge-1.19.2" = _iU00AmRJ;
@@ -460,6 +467,7 @@ let
         "forge-26.1.2" = _vK6dqzw1;
         "forge-26.2" = _oWBWWsc2;
         "forge-26.3" = _yA3lALD0;
+        "forge-26.4" = _X6KRnHqZ;
         "quilt-1.18.2" = _YR4lJaZs;
         "quilt-1.19.2" = _iU00AmRJ;
         "quilt-1.19.3" = _BxBUJKc5;
@@ -488,6 +496,7 @@ let
         "quilt-26.1.2" = _vK6dqzw1;
         "quilt-26.2" = _oWBWWsc2;
         "quilt-26.3" = _yA3lALD0;
+        "quilt-26.4" = _X6KRnHqZ;
         "neoforge-1.20.2" = _SonJAg2c;
         "neoforge-1.20.1" = _v96bm660;
         "neoforge-1.20.3" = _m30hADuu;
@@ -511,6 +520,7 @@ let
         "neoforge-26.1.2" = _vK6dqzw1;
         "neoforge-26.2" = _oWBWWsc2;
         "neoforge-26.3" = _yA3lALD0;
+        "neoforge-26.4" = _X6KRnHqZ;
         "pkg-1.16.5-1.4-fabric" = _4Pxf24fF;
         "pkg-1.18.2-1.4-fabric" = _KEBHGJqg;
         "pkg-1.19.2-1.5-fabric" = _JsJWHDG7;
@@ -578,7 +588,8 @@ let
         "pkg-26.2.0-2.6-fabric+forge+neo" = _oWBWWsc2;
         "pkg-26.3.0-2.6-fabric+forge+neo" = _yA3lALD0;
         "pkg-26.1.2-2.6-fabric+forge+neo" = _vK6dqzw1;
-        "default" = _vK6dqzw1;
+        "pkg-26.4.0-2.6-fabric+forge+neo" = _X6KRnHqZ;
+        "default" = _X6KRnHqZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bottled-air";

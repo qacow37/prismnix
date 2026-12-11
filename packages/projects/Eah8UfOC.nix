@@ -51,6 +51,16 @@ let
             "file" = "glimbing-talent-enchantment-mcmeta-95-107_26.1-26.2.jar";
             "hash" = "sha512-tguhSNJDHOsA9UDFrhv/ejeOCDy1HIX7pgfC6v3ZDWSf1U/qodX6CxeS1Z/49x1Izrnkxz0/OVwv67ZGY49TgQ==";
         };
+        _aZLwhsV4 = {
+            "id" = "aZLwhsV4";
+            "file" = "Glimbing Talent Enchantment-mcmeta-95-129_26.1-26.4.zip";
+            "hash" = "sha512-PGvxcJda3iLCCfxVhdJW2vpJ+5Eea1qrEAXMHGByrvq9B2rHA9j12HmhWWf+uVmhmnnd4nMCd3ACKSFhAcrZtQ==";
+        };
+        _UHoq2GLk = {
+            "id" = "UHoq2GLk";
+            "file" = "glimbing-talent-enchantment-mcmeta-95-129_26.1-26.4.jar";
+            "hash" = "sha512-b1kaOH1FA2h2wAA2uYv5Hhh9sfB5sdiPHaNQTfNyRCJLM9iTPutz94Kse4LruyvFWo3h/RcSczs0MYP/CJg+yw==";
+        };
     in {
         "h0C4gUEz" = _h0C4gUEz;
         "6eXQZEwI" = _6eXQZEwI;
@@ -62,6 +72,8 @@ let
         "vahZvIPk" = _vahZvIPk;
         "SzBCY1o3" = _SzBCY1o3;
         "kBgTYg7C" = _kBgTYg7C;
+        "aZLwhsV4" = _aZLwhsV4;
+        "UHoq2GLk" = _UHoq2GLk;
         "datapack-1.21" = _b7tWBe38;
         "datapack-1.21.1" = _b7tWBe38;
         "datapack-1.21.2" = _b7tWBe38;
@@ -74,10 +86,12 @@ let
         "datapack-1.21.9" = _aCBFmeAT;
         "datapack-1.21.10" = _aCBFmeAT;
         "datapack-1.21.11" = _aCBFmeAT;
-        "datapack-26.1" = _SzBCY1o3;
-        "datapack-26.1.1" = _SzBCY1o3;
-        "datapack-26.1.2" = _SzBCY1o3;
-        "datapack-26.2" = _SzBCY1o3;
+        "datapack-26.1" = _aZLwhsV4;
+        "datapack-26.1.1" = _aZLwhsV4;
+        "datapack-26.1.2" = _aZLwhsV4;
+        "datapack-26.2" = _aZLwhsV4;
+        "datapack-26.3" = _aZLwhsV4;
+        "datapack-26.4" = _aZLwhsV4;
         "fabric-1.21" = _qNz6vxSm;
         "fabric-1.21.1" = _qNz6vxSm;
         "fabric-1.21.2" = _qNz6vxSm;
@@ -90,10 +104,12 @@ let
         "fabric-1.21.9" = _IvlPMIlo;
         "fabric-1.21.10" = _IvlPMIlo;
         "fabric-1.21.11" = _IvlPMIlo;
-        "fabric-26.1" = _kBgTYg7C;
-        "fabric-26.1.1" = _kBgTYg7C;
-        "fabric-26.1.2" = _kBgTYg7C;
-        "fabric-26.2" = _kBgTYg7C;
+        "fabric-26.1" = _UHoq2GLk;
+        "fabric-26.1.1" = _UHoq2GLk;
+        "fabric-26.1.2" = _UHoq2GLk;
+        "fabric-26.2" = _UHoq2GLk;
+        "fabric-26.3" = _UHoq2GLk;
+        "fabric-26.4" = _UHoq2GLk;
         "forge-1.21" = _qNz6vxSm;
         "forge-1.21.1" = _qNz6vxSm;
         "forge-1.21.2" = _qNz6vxSm;
@@ -106,10 +122,12 @@ let
         "forge-1.21.9" = _IvlPMIlo;
         "forge-1.21.10" = _IvlPMIlo;
         "forge-1.21.11" = _IvlPMIlo;
-        "forge-26.1" = _kBgTYg7C;
-        "forge-26.1.1" = _kBgTYg7C;
-        "forge-26.1.2" = _kBgTYg7C;
-        "forge-26.2" = _kBgTYg7C;
+        "forge-26.1" = _UHoq2GLk;
+        "forge-26.1.1" = _UHoq2GLk;
+        "forge-26.1.2" = _UHoq2GLk;
+        "forge-26.2" = _UHoq2GLk;
+        "forge-26.3" = _UHoq2GLk;
+        "forge-26.4" = _UHoq2GLk;
         "neoforge-1.21" = _qNz6vxSm;
         "neoforge-1.21.1" = _qNz6vxSm;
         "neoforge-1.21.2" = _qNz6vxSm;
@@ -122,10 +140,12 @@ let
         "neoforge-1.21.9" = _IvlPMIlo;
         "neoforge-1.21.10" = _IvlPMIlo;
         "neoforge-1.21.11" = _IvlPMIlo;
-        "neoforge-26.1" = _kBgTYg7C;
-        "neoforge-26.1.1" = _kBgTYg7C;
-        "neoforge-26.1.2" = _kBgTYg7C;
-        "neoforge-26.2" = _kBgTYg7C;
+        "neoforge-26.1" = _UHoq2GLk;
+        "neoforge-26.1.1" = _UHoq2GLk;
+        "neoforge-26.1.2" = _UHoq2GLk;
+        "neoforge-26.2" = _UHoq2GLk;
+        "neoforge-26.3" = _UHoq2GLk;
+        "neoforge-26.4" = _UHoq2GLk;
         "quilt-1.21" = _qNz6vxSm;
         "quilt-1.21.1" = _qNz6vxSm;
         "quilt-1.21.2" = _qNz6vxSm;
@@ -138,10 +158,12 @@ let
         "quilt-1.21.9" = _IvlPMIlo;
         "quilt-1.21.10" = _IvlPMIlo;
         "quilt-1.21.11" = _IvlPMIlo;
-        "quilt-26.1" = _kBgTYg7C;
-        "quilt-26.1.1" = _kBgTYg7C;
-        "quilt-26.1.2" = _kBgTYg7C;
-        "quilt-26.2" = _kBgTYg7C;
+        "quilt-26.1" = _UHoq2GLk;
+        "quilt-26.1.1" = _UHoq2GLk;
+        "quilt-26.1.2" = _UHoq2GLk;
+        "quilt-26.2" = _UHoq2GLk;
+        "quilt-26.3" = _UHoq2GLk;
+        "quilt-26.4" = _UHoq2GLk;
         "pkg-mcmeta-45-57_1.21-1.21.4" = _h0C4gUEz;
         "pkg-mcmeta-45-57_1.21-1.21.4+mod" = _6eXQZEwI;
         "pkg-mcmeta-45-71_1.21-1.21.5" = _b7tWBe38;
@@ -152,7 +174,9 @@ let
         "pkg-mcmeta-95-101_26.1+mod" = _vahZvIPk;
         "pkg-mcmeta-95-107_26.1-26.2" = _SzBCY1o3;
         "pkg-mcmeta-95-107_26.1-26.2+mod" = _kBgTYg7C;
-        "default" = _kBgTYg7C;
+        "pkg-mcmeta-95-129_26.1-26.4" = _aZLwhsV4;
+        "pkg-mcmeta-95-129_26.1-26.4+mod" = _UHoq2GLk;
+        "default" = _UHoq2GLk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glimbing-talent-enchantment";

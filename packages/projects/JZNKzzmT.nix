@@ -216,6 +216,21 @@ let
             "file" = "ariente-fabric-26.3-5.0.2-fabric.jar";
             "hash" = "sha512-e2L95o+M818jfEM1860nGQc0rU+Fmz89jCItGc4KrxoKluBdVvcuhlspABXve1wbHzMEbAjC0DCwSXxkJAAzwg==";
         };
+        _KGIWVv2a = {
+            "id" = "KGIWVv2a";
+            "file" = "ariente-fabric-26.1.2-3.0.3-fabric.jar";
+            "hash" = "sha512-/y4rgUbn56YhC8qN/gkI3BZ8LZEHzvpOUCAKUpLxNmFowDurvm90laBXJaxBHwu5Hv6nOl8gF6i2TQkYkv+j4Q==";
+        };
+        _VSvMR88q = {
+            "id" = "VSvMR88q";
+            "file" = "ariente-fabric-26.2-4.0.3-fabric.jar";
+            "hash" = "sha512-FGRuBB+c5o4Ymw7rk0kQuaczyh9PLFJUZYEtzCIp7ijl1OIN6827Tu70IP+xvmTC2uGEULNObeZ74Y2SdP2jPQ==";
+        };
+        _d33mMpXf = {
+            "id" = "d33mMpXf";
+            "file" = "ariente-fabric-26.3-5.0.3-fabric.jar";
+            "hash" = "sha512-IKzhiV4VA181kTiV+kLYBefD8oYeAySYXeHLvzyqXN//0zFVsJGSDO6hSYi8FGfMUGxo0Ae5drTc156N6Y0Y1A==";
+        };
     in {
         "p8BPpP5Z" = _p8BPpP5Z;
         "GJxw3nkR" = _GJxw3nkR;
@@ -260,15 +275,18 @@ let
         "kMTK2uXA" = _kMTK2uXA;
         "KKcGyX6M" = _KKcGyX6M;
         "bhXvU8lT" = _bhXvU8lT;
+        "KGIWVv2a" = _KGIWVv2a;
+        "VSvMR88q" = _VSvMR88q;
+        "d33mMpXf" = _d33mMpXf;
         "forge-1.12.2" = _d1GsKztD;
         "forge-1.20.1" = _gxEH28G3;
         "neoforge-1.21.1" = _JHx6VnKL;
         "neoforge-26.1.2" = _dBrupNPd;
         "neoforge-26.2" = _VLR9PyT8;
         "neoforge-26.3" = _KKcGyX6M;
-        "fabric-26.1.2" = _RM6p2K3l;
-        "fabric-26.2" = _kMTK2uXA;
-        "fabric-26.3" = _bhXvU8lT;
+        "fabric-26.1.2" = _KGIWVv2a;
+        "fabric-26.2" = _VSvMR88q;
+        "fabric-26.3" = _d33mMpXf;
         "fabric-1.21.1" = _A8wEnM8O;
         "pkg-1.12-0.0.1-alpha" = _p8BPpP5Z;
         "pkg-1.12-0.0.2-alpha" = _GJxw3nkR;
@@ -313,7 +331,10 @@ let
         "pkg-26.2-4.0.2-fabric" = _kMTK2uXA;
         "pkg-26.3-5.0.2" = _KKcGyX6M;
         "pkg-26.3-5.0.2-fabric" = _bhXvU8lT;
-        "default" = _bhXvU8lT;
+        "pkg-26.1.2-3.0.3-fabric" = _KGIWVv2a;
+        "pkg-26.2-4.0.3-fabric" = _VSvMR88q;
+        "pkg-26.3-5.0.3-fabric" = _d33mMpXf;
+        "default" = _d33mMpXf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ariente";

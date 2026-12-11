@@ -1676,6 +1676,11 @@ let
             "file" = "battleroyale-0.5.7.1-neoforge-26.4.jar";
             "hash" = "sha512-8qk3ri/VdT2JCPshaVldPBLMYESNyaR7eCoghT93rb2w9nz+U4FcQZYW1MGZ/5NkyDhR7njOryM2xoRMFzr6uA==";
         };
+        _N9egZCfJ = {
+            "id" = "N9egZCfJ";
+            "file" = "battleroyale-0.5.7.2-neoforge-26.4.jar";
+            "hash" = "sha512-+J+FUNPIBFNCPcHQ64l1bq1SpA2zbV/CcE8c42KnmksYHII81ixt/r3iGmLG3xZ2MjB0v4Ai+WoxHWaGjwgs9w==";
+        };
     in {
         "Wbaj92iS" = _Wbaj92iS;
         "of4jYx0I" = _of4jYx0I;
@@ -2012,6 +2017,7 @@ let
         "1lIDrr1j" = _1lIDrr1j;
         "iC59z3DM" = _iC59z3DM;
         "Vzi992eK" = _Vzi992eK;
+        "N9egZCfJ" = _N9egZCfJ;
         "forge-1.20" = _hBBO4YIn;
         "forge-1.20.1" = _RVpLRIaS;
         "forge-1.20.2" = _msXmbmwm;
@@ -2029,7 +2035,7 @@ let
         "neoforge-26.1.2" = _BfUoLx53;
         "neoforge-26.2" = _1lIDrr1j;
         "neoforge-26.3" = _iC59z3DM;
-        "neoforge-26.4" = _Vzi992eK;
+        "neoforge-26.4" = _N9egZCfJ;
         "fabric-1.20.1" = _F1hcjyjx;
         "pkg-0.1.1" = _Wbaj92iS;
         "pkg-0.1.3" = _of4jYx0I;
@@ -2126,7 +2132,8 @@ let
         "pkg-0.5.7-dev3" = _RrlXG1Va;
         "pkg-0.5.7" = _iC59z3DM;
         "pkg-0.5.7.1" = _Vzi992eK;
-        "default" = _Vzi992eK;
+        "pkg-0.5.7.2" = _N9egZCfJ;
+        "default" = _N9egZCfJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-battleroyale";

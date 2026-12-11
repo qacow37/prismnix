@@ -61,6 +61,11 @@ let
             "file" = "peptics-atlas-map-1.7.4+26.3.jar";
             "hash" = "sha512-lPXTKUucmHrsCb/L2Zg9Eoi+DuAUWQ6sBWH2fGZ5djebKEyqHWEMHdtNXhzoG28q7Dz/QZbDVpdePa5Kd+ikkQ==";
         };
+        _12gaQcoj = {
+            "id" = "12gaQcoj";
+            "file" = "peptics-atlas-map-1.7.4+26.4.jar";
+            "hash" = "sha512-O1uFlk361rvBaNC78Q0z5AK6SGPhWUT7WHwo+MSUVjx+g7MxBtJtaRDll6GXIiT5ZPeaFEdcpJ75zDNBoKNn2w==";
+        };
     in {
         "5eldTbfp" = _5eldTbfp;
         "22Sw2L19" = _22Sw2L19;
@@ -74,6 +79,7 @@ let
         "1q1ZRsPU" = _1q1ZRsPU;
         "ETZDTuqs" = _ETZDTuqs;
         "4AEXdA9d" = _4AEXdA9d;
+        "12gaQcoj" = _12gaQcoj;
         "fabric-26.3" = _4AEXdA9d;
         "fabric-26.2" = _f4mtZQVJ;
         "fabric-26.1.2" = _ZSH1J6OJ;
@@ -84,6 +90,7 @@ let
         "fabric-1.21" = _30LHHTpg;
         "fabric-1.20.1" = _2k1f2Me9;
         "fabric-1.20" = _2k1f2Me9;
+        "fabric-26.4" = _12gaQcoj;
         "pkg-1.2.4" = _5eldTbfp;
         "pkg-1.3.12" = _22Sw2L19;
         "pkg-1.6.2+26.3" = _tIu86oU9;
@@ -96,7 +103,8 @@ let
         "pkg-1.6.4+26.3" = _1q1ZRsPU;
         "pkg-1.7.3+26.3" = _ETZDTuqs;
         "pkg-1.7.4+26.3" = _4AEXdA9d;
-        "default" = _4AEXdA9d;
+        "pkg-1.7.4+26.4" = _12gaQcoj;
+        "default" = _12gaQcoj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "peptics-atlas-map";

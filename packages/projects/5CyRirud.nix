@@ -81,6 +81,11 @@ let
             "file" = "litematicaWand-1.4.0+26.3.jar";
             "hash" = "sha512-E+7fyJ3n2i/6GTz/kE6QTdZM6amZZ+2jCyYDsVyB3+9NAzL/IWMygX1LhhW5qB5b+kWkWpF0OJz4n9vz0LeNMg==";
         };
+        _e7E2nUF9 = {
+            "id" = "e7E2nUF9";
+            "file" = "litematicaWand-1.4.0+26.4.jar";
+            "hash" = "sha512-ISp7J1BY4J4pFCM8m+iOjqyAwrMLe8HiYQ+WCOjjIkoTz5oKDg7kZxf47ZdgFqSGej85djuLxPuA4hHrR33EfQ==";
+        };
     in {
         "7Iro5Hoe" = _7Iro5Hoe;
         "6YW7x8vE" = _6YW7x8vE;
@@ -98,6 +103,7 @@ let
         "qzzrewGA" = _qzzrewGA;
         "PiQBlsLD" = _PiQBlsLD;
         "VYy0Tiia" = _VYy0Tiia;
+        "e7E2nUF9" = _e7E2nUF9;
         "fabric-1.20.4" = _7Iro5Hoe;
         "fabric-1.20.6" = _6YW7x8vE;
         "fabric-1.21" = _S1m9pSNr;
@@ -115,6 +121,7 @@ let
         "fabric-26.1.2" = _oMtm65iE;
         "fabric-26.2" = _PiQBlsLD;
         "fabric-26.3" = _VYy0Tiia;
+        "fabric-26.4" = _e7E2nUF9;
         "pkg-1.0" = _7Iro5Hoe;
         "pkg-1.0+1.20.6" = _6YW7x8vE;
         "pkg-1.0+1.21" = _S1m9pSNr;
@@ -131,7 +138,8 @@ let
         "pkg-1.3.0+26.2" = _qzzrewGA;
         "pkg-1.4.0+26.2" = _PiQBlsLD;
         "pkg-1.4.0+26.3" = _VYy0Tiia;
-        "default" = _VYy0Tiia;
+        "pkg-1.4.0+26.4" = _e7E2nUF9;
+        "default" = _e7E2nUF9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematicawand";

@@ -91,6 +91,11 @@ let
             "file" = "frycparry-6.5.0+1.21.jar";
             "hash" = "sha512-6TX8ZC9Jb+IkuWw3+aBI/19mzGm6XoSRCPq1OF03BgcnH3b5Uz73jBFpXsMRJS3cSILuKkuWuAXR7nVx8KrQnA==";
         };
+        _yMogPAqk = {
+            "id" = "yMogPAqk";
+            "file" = "frycparry-6.5.1+1.21.jar";
+            "hash" = "sha512-jUU0OqikVYtzUD3l10vVyt7nsEAH+ZmrRa0KKPsX3/3pZdEye1+lHzxSHDoSGSWdY38FdiqgFNEvTTTmwVmprw==";
+        };
     in {
         "LPpI7WMs" = _LPpI7WMs;
         "cR5zQ1OR" = _cR5zQ1OR;
@@ -110,11 +115,12 @@ let
         "M6oz2Owu" = _M6oz2Owu;
         "6cl8jbem" = _6cl8jbem;
         "u9Oc7iKN" = _u9Oc7iKN;
+        "yMogPAqk" = _yMogPAqk;
         "fabric-1.20" = _M6oz2Owu;
         "fabric-1.20.1" = _M6oz2Owu;
         "fabric-1.20.2" = _8Zqqx4IL;
-        "fabric-1.21" = _u9Oc7iKN;
-        "fabric-1.21.1" = _u9Oc7iKN;
+        "fabric-1.21" = _yMogPAqk;
+        "fabric-1.21.1" = _yMogPAqk;
         "fabric-1.21.2" = _krwKtEOq;
         "pkg-4.2.4+1.20" = _LPpI7WMs;
         "pkg-5.2.4+1.20.2" = _cR5zQ1OR;
@@ -134,7 +140,8 @@ let
         "pkg-4.4.0+1.20" = _M6oz2Owu;
         "pkg-6.4.0+1.21" = _6cl8jbem;
         "pkg-6.5.0+1.21" = _u9Oc7iKN;
-        "default" = _u9Oc7iKN;
+        "pkg-6.5.1+1.21" = _yMogPAqk;
+        "default" = _yMogPAqk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sword-parry";

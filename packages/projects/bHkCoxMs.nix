@@ -351,6 +351,11 @@ let
             "file" = "extendedbonemeal-26.3.0-3.8.jar";
             "hash" = "sha512-owHAp+blTNek8bip7l63o63E1+ZvzUc6xEyrBj0wTcRReEU9jmQ2xoXNBU6ePZGPbIwNhW1aDtXHyqFUDsJSzQ==";
         };
+        _zJKSb3nV = {
+            "id" = "zJKSb3nV";
+            "file" = "extendedbonemeal-26.4.0-3.8.jar";
+            "hash" = "sha512-bBLtFJdndKTC71oZskVHbHAEKCAshCLFUsg4HQAwyx0HxEaVvPawtb5a56HrdTQD4EbB2BYqxzTrb5BPOX8pBQ==";
+        };
     in {
         "kA802ua6" = _kA802ua6;
         "NGgHFCL9" = _NGgHFCL9;
@@ -422,6 +427,7 @@ let
         "KEPs3dsg" = _KEPs3dsg;
         "xm8CxtzE" = _xm8CxtzE;
         "vYblQbNZ" = _vYblQbNZ;
+        "zJKSb3nV" = _zJKSb3nV;
         "fabric-1.16.5" = _lncD13fD;
         "fabric-1.18.2" = _vPBmANl8;
         "fabric-1.19.2" = _z4bZjSsw;
@@ -451,6 +457,7 @@ let
         "fabric-26.1.2" = _xm8CxtzE;
         "fabric-26.2" = _a99sh7lY;
         "fabric-26.3" = _vYblQbNZ;
+        "fabric-26.4" = _zJKSb3nV;
         "forge-1.16.5" = _nKTNLs8V;
         "forge-1.18.2" = _vPBmANl8;
         "forge-1.19.2" = _z4bZjSsw;
@@ -478,6 +485,7 @@ let
         "forge-26.1.2" = _xm8CxtzE;
         "forge-26.2" = _a99sh7lY;
         "forge-26.3" = _vYblQbNZ;
+        "forge-26.4" = _zJKSb3nV;
         "quilt-1.18.2" = _vPBmANl8;
         "quilt-1.19.2" = _z4bZjSsw;
         "quilt-1.19.3" = _7np4wyZP;
@@ -506,6 +514,7 @@ let
         "quilt-26.1.2" = _xm8CxtzE;
         "quilt-26.2" = _a99sh7lY;
         "quilt-26.3" = _vYblQbNZ;
+        "quilt-26.4" = _zJKSb3nV;
         "neoforge-1.20.2" = _J7zvHPoS;
         "neoforge-1.20.1" = _DYWHy2uH;
         "neoforge-1.20.3" = _CWdQZAnM;
@@ -529,6 +538,7 @@ let
         "neoforge-26.1.2" = _xm8CxtzE;
         "neoforge-26.2" = _a99sh7lY;
         "neoforge-26.3" = _vYblQbNZ;
+        "neoforge-26.4" = _zJKSb3nV;
         "pkg-1.16.5-1.9-fabric" = _kA802ua6;
         "pkg-1.18.2-1.9-fabric" = _NGgHFCL9;
         "pkg-1.19.2-2.0-fabric" = _8sR6bmIP;
@@ -598,7 +608,8 @@ let
         "pkg-1.21.1-3.8-fabric+forge+neo" = _KEPs3dsg;
         "pkg-26.1.2-3.8-fabric+forge+neo" = _xm8CxtzE;
         "pkg-26.3.0-3.8-fabric+forge+neo" = _vYblQbNZ;
-        "default" = _vYblQbNZ;
+        "pkg-26.4.0-3.8-fabric+forge+neo" = _zJKSb3nV;
+        "default" = _zJKSb3nV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extended-bone-meal";

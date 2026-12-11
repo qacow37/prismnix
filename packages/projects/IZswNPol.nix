@@ -191,6 +191,16 @@ let
             "file" = "crystaldepths-1.5.0-fabric-26.3.jar";
             "hash" = "sha512-1swQnIarNYEGXyvrqD+DKybcwEKgDyBGtjf5Q5elIR+hB6cszUDYc6adxTBBmDsG/MAIgQ3ijroiM/aKUduF9w==";
         };
+        _Sg73UkZB = {
+            "id" = "Sg73UkZB";
+            "file" = "crystaldepths-1.5.0-fabric-26.4.jar";
+            "hash" = "sha512-+l/AjxZM3Nie8QcmIfM5BwN/Ow/NrLOA5nEIcDU/2ZYnL9So2k6lGhW6VO5JbDwTuTmQZ3tFuqlHWdnhACfOVA==";
+        };
+        _EfgSbt9Z = {
+            "id" = "EfgSbt9Z";
+            "file" = "crystaldepths-1.5.0-neoforge-26.4.jar";
+            "hash" = "sha512-vRdCNMTZ4bONbL8XTWVFJSxJIwUC1MD98bZYUiUo6xUTfuE+aGbQBagjsjCsujF8ROoo13jtoFjoJe+fwvFZWQ==";
+        };
     in {
         "HLRCZUgM" = _HLRCZUgM;
         "7r0X2O5S" = _7r0X2O5S;
@@ -230,6 +240,8 @@ let
         "pRhnHTPv" = _pRhnHTPv;
         "AAwo3KJs" = _AAwo3KJs;
         "gK4fEmtX" = _gK4fEmtX;
+        "Sg73UkZB" = _Sg73UkZB;
+        "EfgSbt9Z" = _EfgSbt9Z;
         "fabric-1.21.8" = _HLRCZUgM;
         "fabric-1.21.10" = _7r0X2O5S;
         "fabric-1.21.11" = _8GLEQJkY;
@@ -239,6 +251,7 @@ let
         "fabric-26.1.2" = _WuGfRQAX;
         "fabric-26.2" = _pRhnHTPv;
         "fabric-26.3" = _gK4fEmtX;
+        "fabric-26.4" = _Sg73UkZB;
         "neoforge-1.21.10" = _Xoj2aCrg;
         "neoforge-1.21.11" = _1t09ROGF;
         "neoforge-1.21.8" = _Xoj2aCrg;
@@ -248,14 +261,15 @@ let
         "neoforge-26.1.2" = _YDMQrQNy;
         "neoforge-26.2" = _4SO3YR64;
         "neoforge-26.3" = _AAwo3KJs;
+        "neoforge-26.4" = _EfgSbt9Z;
         "pkg-1.0.0" = _EEbmHNw2;
         "pkg-1.0.1" = _4XuJODlx;
         "pkg-1.1.0" = _WYzGYfNx;
         "pkg-1.2.0" = _TdamVINi;
         "pkg-1.3.0" = _CtDkrcuS;
         "pkg-1.4.0" = _Wl2Ox1Mg;
-        "pkg-1.5.0" = _gK4fEmtX;
-        "default" = _gK4fEmtX;
+        "pkg-1.5.0" = _EfgSbt9Z;
+        "default" = _EfgSbt9Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crystal-depths-new-geode-types";

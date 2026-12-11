@@ -196,6 +196,11 @@ let
             "file" = "witchery_forbidden_magic-0.6.0+mc26.1.2.jar";
             "hash" = "sha512-iVc4mqO9Vr/c5qeS8ToqbUxnJ0CceKKpDTF59d0UiivySBbOxoA7nCF26v+l0zd2xCCs6ZdkkHOeb/JRHmnIvw==";
         };
+        _lWBXxQgp = {
+            "id" = "lWBXxQgp";
+            "file" = "witchery_forbidden_magic-0.6.2+mc26.1.2.jar";
+            "hash" = "sha512-ZaDvOcf973SeKrcrjMDt1yVDz5fGHUbewpQazcc2bN/oUfa6XAtM1g6IqTPDwxL0wI9FY37ONg9xGhjNgWLo+Q==";
+        };
     in {
         "cJV54FtM" = _cJV54FtM;
         "IoXINb3N" = _IoXINb3N;
@@ -236,10 +241,11 @@ let
         "xxb6QggR" = _xxb6QggR;
         "CE3XBUXp" = _CE3XBUXp;
         "ndm2byLz" = _ndm2byLz;
+        "lWBXxQgp" = _lWBXxQgp;
         "neoforge-1.21.1" = _CE3XBUXp;
         "neoforge-26.1" = _IoXINb3N;
         "neoforge-26.1.1" = _IoXINb3N;
-        "neoforge-26.1.2" = _ndm2byLz;
+        "neoforge-26.1.2" = _lWBXxQgp;
         "pkg-0.5.0" = _IoXINb3N;
         "pkg-0.5.2" = _x2bhYvj5;
         "pkg-0.5.4" = _XDPxmy3q;
@@ -261,7 +267,8 @@ let
         "pkg-0.5.37" = _xxb6QggR;
         "pkg-0.5.42" = _CE3XBUXp;
         "pkg-0.6.0" = _ndm2byLz;
-        "default" = _ndm2byLz;
+        "pkg-0.6.2" = _lWBXxQgp;
+        "default" = _lWBXxQgp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jawr-forbidden-magic";

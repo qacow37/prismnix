@@ -296,6 +296,36 @@ let
             "file" = "phases-discord-rich-presence-2.8.1-26.3.jar";
             "hash" = "sha512-BokLkLgc7Km9GdwEOY3ZBKgW9J4Fm2N65IRq+8JIuDQ4EzeB6h+Yz9yJpioaKmhvceaMlOqT1MpPGp3vnVwnmw==";
         };
+        _4YUSYIeR = {
+            "id" = "4YUSYIeR";
+            "file" = "phases-discord-rich-presence-3.0-1.21.1.jar";
+            "hash" = "sha512-nQWSh/aSVB3Jx0cY/4JI2iAqv9KmP3HvhdGqL8iU0OuFUp78yaltXUhEOUlo0BrByQhXTAzQcmnKGmUY6KwWsw==";
+        };
+        _ZQBtrE81 = {
+            "id" = "ZQBtrE81";
+            "file" = "phases-discord-rich-presence-3.0-1.21.11.jar";
+            "hash" = "sha512-zAUMJVVn38mjlKZXNmrFq42b+a2KcSpW90PBRsdS5cwWcRl2Lf31X2FTC+k3fXqjmgOpQ1vfm9Uta2Fd1Yc8JQ==";
+        };
+        _YHCrLS4k = {
+            "id" = "YHCrLS4k";
+            "file" = "phases-discord-rich-presence-3.0-26.1.jar";
+            "hash" = "sha512-7frtE7ppxx/CAkyKnssqBntLCRyo8YvqyvZ8vHPRuut2xgRiGAwcVaE3dHYE/cUL8lUUW1H2D7TzSD88cVYAQg==";
+        };
+        _LyeNj31s = {
+            "id" = "LyeNj31s";
+            "file" = "phases-discord-rich-presence-3.0-26.2.jar";
+            "hash" = "sha512-ohoR8fYiVujKwSZOAh1tyqeaKMW4ZBjVkB2Rd58OOsL0RbzibXskqzwVre2q27Cgv2+nxcIT56tM/dwUIqXBOg==";
+        };
+        _RqesJpha = {
+            "id" = "RqesJpha";
+            "file" = "phases-discord-rich-presence-3.0-26.3.jar";
+            "hash" = "sha512-ciripLYhf3xh3SxfUwpzVKVwKwXOU7bGn8reKvzWpZZUCy0JdLy6p2/yFPoDGQQ+7xJZmgIlYyZ3PQpRV6HuTQ==";
+        };
+        _FpzXB1qA = {
+            "id" = "FpzXB1qA";
+            "file" = "phases-discord-rich-presence-3.0-26.4.jar";
+            "hash" = "sha512-rS42Yo0sHaGjQpTHL8VR58gZNkhtTNyxJAUgej3IfTCGXT/8diopdVq7TWw+QTfTqaY/nJCOdaFhJqA0fk6y9Q==";
+        };
     in {
         "Fh3gQOnL" = _Fh3gQOnL;
         "n3jxR6T9" = _n3jxR6T9;
@@ -356,12 +386,18 @@ let
         "Lc3V607a" = _Lc3V607a;
         "1Gjmtm4c" = _1Gjmtm4c;
         "HkVFfgF6" = _HkVFfgF6;
+        "4YUSYIeR" = _4YUSYIeR;
+        "ZQBtrE81" = _ZQBtrE81;
+        "YHCrLS4k" = _YHCrLS4k;
+        "LyeNj31s" = _LyeNj31s;
+        "RqesJpha" = _RqesJpha;
+        "FpzXB1qA" = _FpzXB1qA;
         "fabric-1.20.2" = _Fh3gQOnL;
         "fabric-1.20.4" = _Wgq75RlU;
         "fabric-1.20.5" = _Wgq75RlU;
         "fabric-1.20.6" = _Wgq75RlU;
         "fabric-1.21" = _tK14MLTG;
-        "fabric-1.21.1" = _CoNiq2VM;
+        "fabric-1.21.1" = _4YUSYIeR;
         "fabric-1.21.2" = _tK14MLTG;
         "fabric-1.21.3" = _tK14MLTG;
         "fabric-1.21.4" = _VBB2LLGK;
@@ -371,12 +407,13 @@ let
         "fabric-1.21.8" = _YVBxOuVp;
         "fabric-1.21.9" = _9jcLNy55;
         "fabric-1.21.10" = _9jcLNy55;
-        "fabric-1.21.11" = _T0bo8Zfw;
-        "fabric-26.1" = _Lc3V607a;
-        "fabric-26.1.1" = _Lc3V607a;
-        "fabric-26.1.2" = _Lc3V607a;
-        "fabric-26.2" = _1Gjmtm4c;
-        "fabric-26.3" = _HkVFfgF6;
+        "fabric-1.21.11" = _ZQBtrE81;
+        "fabric-26.1" = _YHCrLS4k;
+        "fabric-26.1.1" = _YHCrLS4k;
+        "fabric-26.1.2" = _YHCrLS4k;
+        "fabric-26.2" = _LyeNj31s;
+        "fabric-26.3" = _RqesJpha;
+        "fabric-26.4" = _FpzXB1qA;
         "pkg-1.0.0" = _Fh3gQOnL;
         "pkg-1.0.1" = _n3jxR6T9;
         "pkg-1.1.0" = _6kfXhsQb;
@@ -436,7 +473,13 @@ let
         "pkg-2.8.1-26.1" = _Lc3V607a;
         "pkg-2.8.1-26.2" = _1Gjmtm4c;
         "pkg-2.8.1-26.3" = _HkVFfgF6;
-        "default" = _HkVFfgF6;
+        "pkg-3.0-1.21.1" = _4YUSYIeR;
+        "pkg-3.0-1.21.11" = _ZQBtrE81;
+        "pkg-3.0-26.1" = _YHCrLS4k;
+        "pkg-3.0-26.2" = _LyeNj31s;
+        "pkg-3.0-26.3" = _RqesJpha;
+        "pkg-3.0-26.4" = _FpzXB1qA;
+        "default" = _FpzXB1qA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "phases-discord-rich-presence";

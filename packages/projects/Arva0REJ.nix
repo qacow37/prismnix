@@ -71,6 +71,11 @@ let
             "file" = "FBA-1.4-RC3-MC26.2-Port3.jar";
             "hash" = "sha512-q8YFMvEa5ETuqRvaZdFd5JIFlPWILZOwNWgUrhWeL+R4mRDw1TBLtYiArgq0k1EeSmuuby6/P1e8JKaGVCjUdw==";
         };
+        _qSC15dWC = {
+            "id" = "qSC15dWC";
+            "file" = "FBA-1.4.1-MC26.4.jar";
+            "hash" = "sha512-vUf1qp4Ou779N2npNGuDmAF6crjlj4+4L7IJyGERB/e9k4DIcskupRDQSGaAC6MUDZb2LS8l0jP4kCF1wpXMZg==";
+        };
     in {
         "X2x8qTyr" = _X2x8qTyr;
         "6XLyuOLI" = _6XLyuOLI;
@@ -86,9 +91,11 @@ let
         "n1IW9AjT" = _n1IW9AjT;
         "OkXLw0LO" = _OkXLw0LO;
         "UvXSz55z" = _UvXSz55z;
+        "qSC15dWC" = _qSC15dWC;
         "fabric-26.1.2" = _puRezmjQ;
         "fabric-26.2" = _UvXSz55z;
         "fabric-26.3" = _OkXLw0LO;
+        "fabric-26.4" = _qSC15dWC;
         "pkg-1.0" = _X2x8qTyr;
         "pkg-1.0.1" = _6XLyuOLI;
         "pkg-1.1" = _fLiA6JDK;
@@ -103,7 +110,8 @@ let
         "pkg-1.4" = _n1IW9AjT;
         "pkg-1.4-rc.3-hotfix" = _OkXLw0LO;
         "pkg-1.4-rc.3-26.2" = _UvXSz55z;
-        "default" = _UvXSz55z;
+        "pkg-1.4.1" = _qSC15dWC;
+        "default" = _qSC15dWC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fresh-block-animations";

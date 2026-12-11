@@ -291,6 +291,11 @@ let
             "file" = "paperbooks-26.1.2-3.7.jar";
             "hash" = "sha512-fifLWegCT2EQvhh/yr8aSgiKNH9TNpzEf112TbFgLSTS1/V+E6TIz1+wu6EHNc+5DH5ZPyP3MgkK1e2LQOLROw==";
         };
+        _51HRXKNx = {
+            "id" = "51HRXKNx";
+            "file" = "paperbooks-26.4.0-3.7.jar";
+            "hash" = "sha512-q0842BdaFrVW5UEnN3oVMakX/hddbO0GwL2AdZ1rprlUp0nHcru6ItLId/L1WlvpwKOyZ1sCzlxj37yxbPLwDQ==";
+        };
     in {
         "iFEKNBDD" = _iFEKNBDD;
         "8inJ89GU" = _8inJ89GU;
@@ -350,6 +355,7 @@ let
         "uHzbBq7l" = _uHzbBq7l;
         "AlMIYUhG" = _AlMIYUhG;
         "o49YudID" = _o49YudID;
+        "51HRXKNx" = _51HRXKNx;
         "fabric-1.16.5" = _BFlpLtKW;
         "fabric-1.18.2" = _A81HS4WH;
         "fabric-1.19.2" = _X9z8omoQ;
@@ -379,6 +385,7 @@ let
         "fabric-26.1.2" = _o49YudID;
         "fabric-26.2" = _uHzbBq7l;
         "fabric-26.3" = _AlMIYUhG;
+        "fabric-26.4" = _51HRXKNx;
         "forge-1.16.5" = _sxEcvoJc;
         "forge-1.18.2" = _A81HS4WH;
         "forge-1.19.2" = _X9z8omoQ;
@@ -406,6 +413,7 @@ let
         "forge-26.1.2" = _o49YudID;
         "forge-26.2" = _uHzbBq7l;
         "forge-26.3" = _AlMIYUhG;
+        "forge-26.4" = _51HRXKNx;
         "quilt-1.18.2" = _A81HS4WH;
         "quilt-1.19.2" = _X9z8omoQ;
         "quilt-1.19.3" = _ysKXr32E;
@@ -434,6 +442,7 @@ let
         "quilt-26.1.2" = _o49YudID;
         "quilt-26.2" = _uHzbBq7l;
         "quilt-26.3" = _AlMIYUhG;
+        "quilt-26.4" = _51HRXKNx;
         "neoforge-1.20.2" = _BOHkt1Fp;
         "neoforge-1.20.1" = _EI0GTFil;
         "neoforge-1.20.3" = _lgOC8sP9;
@@ -457,6 +466,7 @@ let
         "neoforge-26.1.2" = _o49YudID;
         "neoforge-26.2" = _uHzbBq7l;
         "neoforge-26.3" = _AlMIYUhG;
+        "neoforge-26.4" = _51HRXKNx;
         "pkg-1.16.5-1.8-fabric" = _iFEKNBDD;
         "pkg-1.18.2-1.8-fabric" = _8inJ89GU;
         "pkg-1.19.2-2.1-fabric" = _FXsKFLPp;
@@ -515,7 +525,8 @@ let
         "pkg-26.2.0-3.7-fabric+forge+neo" = _uHzbBq7l;
         "pkg-26.3.0-3.7-fabric+forge+neo" = _AlMIYUhG;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _o49YudID;
-        "default" = _o49YudID;
+        "pkg-26.4.0-3.7-fabric+forge+neo" = _51HRXKNx;
+        "default" = _51HRXKNx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "paper-books";

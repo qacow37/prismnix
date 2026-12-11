@@ -56,6 +56,11 @@ let
             "file" = "foragersinsight-1.20.1-ITW2-3.65.jar";
             "hash" = "sha512-0X4zKnMRCZOcc67H1ye7lq+4b0glptRDV7vRydAnukjgl0QangmsJ1xiB4VWhpPDzntYD/saXezG5how9j0fVA==";
         };
+        _6gc4yoe0 = {
+            "id" = "6gc4yoe0";
+            "file" = "foragersinsight-1.20.1-ITW2-3.7.jar";
+            "hash" = "sha512-ncgIuA5C6mxbdFcjXC0KAn1yM+DWjmdBy6HzC5VQRAds6SnCwFTfLkNbKamIubSCjF0tWhkAgBnaN/MpGNVOCg==";
+        };
     in {
         "ptu7auLU" = _ptu7auLU;
         "45iphnU2" = _45iphnU2;
@@ -68,7 +73,8 @@ let
         "BJKgUbqU" = _BJKgUbqU;
         "rUVlE2JJ" = _rUVlE2JJ;
         "X885rxpR" = _X885rxpR;
-        "forge-1.20.1" = _X885rxpR;
+        "6gc4yoe0" = _6gc4yoe0;
+        "forge-1.20.1" = _6gc4yoe0;
         "pkg-1.20.1-0.3" = _ptu7auLU;
         "pkg-1.20.1-0.5(TnT)" = _45iphnU2;
         "pkg-1.20.1-1.0(TnT)" = _b36MLn8h;
@@ -80,7 +86,8 @@ let
         "pkg-1.20.1-3.5(ITW2)" = _BJKgUbqU;
         "pkg-1.20.1-3.55(ITW2)" = _rUVlE2JJ;
         "pkg-1.20.1-3.65(ITW2)" = _X885rxpR;
-        "default" = _X885rxpR;
+        "pkg-1.20.1-3.7(ITW2)" = _6gc4yoe0;
+        "default" = _6gc4yoe0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "foragers-insight";

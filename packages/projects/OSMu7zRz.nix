@@ -106,6 +106,11 @@ let
             "file" = "bettertab-2.3.0+26.3.jar";
             "hash" = "sha512-P9Bz5EKnrxOyygnREdJjHs9Of9/ooLH2KocU9Xm9E5Fm9z55qcusmM5So5LBHvosghDK/7vJp9gmFh0jxrvaxg==";
         };
+        _8ZEIAN99 = {
+            "id" = "8ZEIAN99";
+            "file" = "bettertab-2.3.0+26.4.jar";
+            "hash" = "sha512-hDCkod0PSH37ShAc5EmrLZwF4P8AZZdSKy4D57PNFoty4z+PjiBZm0QZitMpfxKahaCBJI32RudVprn0nGTmcQ==";
+        };
     in {
         "VxEOsxgJ" = _VxEOsxgJ;
         "kczOAU9q" = _kczOAU9q;
@@ -128,6 +133,7 @@ let
         "trYHo6So" = _trYHo6So;
         "4C7vJeTJ" = _4C7vJeTJ;
         "oOUd5fkv" = _oOUd5fkv;
+        "8ZEIAN99" = _8ZEIAN99;
         "fabric-1.20.3" = _VxEOsxgJ;
         "fabric-1.20.4" = _VxEOsxgJ;
         "fabric-1.20.5" = _Wyw4PCGX;
@@ -153,6 +159,7 @@ let
         "fabric-26.1.2" = _trYHo6So;
         "fabric-26.2" = _4C7vJeTJ;
         "fabric-26.3" = _oOUd5fkv;
+        "fabric-26.4" = _8ZEIAN99;
         "pkg-1.0.0+1.20.4" = _VxEOsxgJ;
         "pkg-1.0.0+1.20.5-1.21.x" = _kczOAU9q;
         "pkg-1.0.0+1.21.2" = _HodMwYJ3;
@@ -174,7 +181,8 @@ let
         "pkg-2.2.1+26.1.2" = _trYHo6So;
         "pkg-2.2.1+26.2" = _4C7vJeTJ;
         "pkg-2.3.0+26.3" = _oOUd5fkv;
-        "default" = _oOUd5fkv;
+        "pkg-2.3.0+26.4" = _8ZEIAN99;
+        "default" = _8ZEIAN99;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bettertab";

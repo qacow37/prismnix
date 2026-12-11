@@ -181,6 +181,16 @@ let
             "file" = "nies_improved_recipes-1.12.1.jar";
             "hash" = "sha512-ed/BIBfD8Zb6lRMZvLI+r9PSys84xdGNEh68ee8ecvG8ao8qdvicNfujAJMbODpu7oYUS8WKWvdiPCVXfIB62w==";
         };
+        _LgtlPmcD = {
+            "id" = "LgtlPmcD";
+            "file" = "Nie's Improved Recipes 26.3 - 26.4.zip";
+            "hash" = "sha512-ljwRpREqiyIqpC1W2X52+ibJYs47S/57aD2g25jndsUGx6ReJOTPGTBv0ldTePKWldIf3+rL0JAX0qqferFRSw==";
+        };
+        _Qlq1BE4L = {
+            "id" = "Qlq1BE4L";
+            "file" = "nies_improved_recipes-1.12.2.jar";
+            "hash" = "sha512-Z/LpXiqFF2o1ydwWCK2X9ghJtdeYbRI1z6qvdhb6C+S0ba37A1iL+pyJRYFkfmw06lkWmfGxn4WXZ+mezxWyoA==";
+        };
     in {
         "GNX7ipsN" = _GNX7ipsN;
         "agAIrjhR" = _agAIrjhR;
@@ -218,6 +228,8 @@ let
         "W3earlt1" = _W3earlt1;
         "PHbLi9jw" = _PHbLi9jw;
         "HNH4wzUr" = _HNH4wzUr;
+        "LgtlPmcD" = _LgtlPmcD;
+        "Qlq1BE4L" = _Qlq1BE4L;
         "datapack-1.20.5" = _ruLY8HJH;
         "datapack-1.20.6" = _ruLY8HJH;
         "datapack-1.13" = _4rPfniYh;
@@ -259,7 +271,8 @@ let
         "datapack-1.21.9" = _t7JVHobz;
         "datapack-1.21.10" = _t7JVHobz;
         "datapack-1.21.11" = _t7JVHobz;
-        "datapack-26.3" = _PHbLi9jw;
+        "datapack-26.3" = _LgtlPmcD;
+        "datapack-26.4" = _LgtlPmcD;
         "fabric-1.20.5" = _dYqScLM6;
         "fabric-1.20.6" = _dYqScLM6;
         "fabric-1.13" = _jO8s1hdc;
@@ -301,7 +314,8 @@ let
         "fabric-1.21.9" = _GUgTynfl;
         "fabric-1.21.10" = _GUgTynfl;
         "fabric-1.21.11" = _GUgTynfl;
-        "fabric-26.3" = _HNH4wzUr;
+        "fabric-26.3" = _Qlq1BE4L;
+        "fabric-26.4" = _Qlq1BE4L;
         "forge-1.20.5" = _dYqScLM6;
         "forge-1.20.6" = _dYqScLM6;
         "forge-1.13" = _jO8s1hdc;
@@ -343,7 +357,8 @@ let
         "forge-1.21.9" = _GUgTynfl;
         "forge-1.21.10" = _GUgTynfl;
         "forge-1.21.11" = _GUgTynfl;
-        "forge-26.3" = _HNH4wzUr;
+        "forge-26.3" = _Qlq1BE4L;
+        "forge-26.4" = _Qlq1BE4L;
         "quilt-1.20.5" = _dYqScLM6;
         "quilt-1.20.6" = _dYqScLM6;
         "quilt-1.13" = _jO8s1hdc;
@@ -385,7 +400,8 @@ let
         "quilt-1.21.9" = _GUgTynfl;
         "quilt-1.21.10" = _GUgTynfl;
         "quilt-1.21.11" = _GUgTynfl;
-        "quilt-26.3" = _HNH4wzUr;
+        "quilt-26.3" = _Qlq1BE4L;
+        "quilt-26.4" = _Qlq1BE4L;
         "neoforge-1.20.5" = _dYqScLM6;
         "neoforge-1.20.6" = _dYqScLM6;
         "neoforge-1.21" = _sreO9z98;
@@ -400,7 +416,8 @@ let
         "neoforge-1.21.9" = _GUgTynfl;
         "neoforge-1.21.10" = _GUgTynfl;
         "neoforge-1.21.11" = _GUgTynfl;
-        "neoforge-26.3" = _HNH4wzUr;
+        "neoforge-26.3" = _Qlq1BE4L;
+        "neoforge-26.4" = _Qlq1BE4L;
         "pkg-1.0" = _GNX7ipsN;
         "pkg-1.0+mod" = _agAIrjhR;
         "pkg-1.1" = _4rPfniYh;
@@ -433,7 +450,9 @@ let
         "pkg-1.12+mod" = _W3earlt1;
         "pkg-1.12.1" = _PHbLi9jw;
         "pkg-1.12.1+mod" = _HNH4wzUr;
-        "default" = _HNH4wzUr;
+        "pkg-1.12.2" = _LgtlPmcD;
+        "pkg-1.12.2+mod" = _Qlq1BE4L;
+        "default" = _Qlq1BE4L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nies_improved_recipes";

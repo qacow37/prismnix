@@ -91,6 +91,16 @@ let
             "file" = "BetterPV-1.2.2+26.3.jar";
             "hash" = "sha512-duqr96dqbQdtZ1zhVzvPr+Rm6nzoOFr/uwIoGwfockOV193gay5uGGi4X0QSNZStwUlbRECD2DF0Dhb/e81k2g==";
         };
+        _J0MihJBv = {
+            "id" = "J0MihJBv";
+            "file" = "BetterPV-1.3.0+26.2.jar";
+            "hash" = "sha512-+tR/j8NapQgaSEIIm5JYXTg8tSpZ98tEFg4nj4aWmIa3fjZUDqfgafszM+fNbg1Ntg1fvn1sh8RxUcrbKNYZtg==";
+        };
+        _LSZq6sWw = {
+            "id" = "LSZq6sWw";
+            "file" = "BetterPV-1.3.0+26.3.jar";
+            "hash" = "sha512-gDryV1zhG9YuNcBGXQj3aLJ6gs/szfAZPhX/RqY7fTZ4EHabC7488Akm/iDnKbVEPYJbVhGnEikMKtcNUK1Fng==";
+        };
     in {
         "Tt0DNGft" = _Tt0DNGft;
         "V2rBeWKO" = _V2rBeWKO;
@@ -110,9 +120,11 @@ let
         "LZTrQMQe" = _LZTrQMQe;
         "wxbJkogp" = _wxbJkogp;
         "ZfB7guYI" = _ZfB7guYI;
+        "J0MihJBv" = _J0MihJBv;
+        "LSZq6sWw" = _LSZq6sWw;
         "fabric-26.1.2" = _mtKYfTgD;
-        "fabric-26.2" = _wxbJkogp;
-        "fabric-26.3" = _ZfB7guYI;
+        "fabric-26.2" = _J0MihJBv;
+        "fabric-26.3" = _LSZq6sWw;
         "pkg-1.0.0+26.1.2" = _Tt0DNGft;
         "pkg-1.0.0+26.2" = _V2rBeWKO;
         "pkg-1.0.1+26.1.2" = _CUA4ytyV;
@@ -131,7 +143,9 @@ let
         "pkg-1.2.1+26.2" = _LZTrQMQe;
         "pkg-1.2.2+26.2" = _wxbJkogp;
         "pkg-1.2.2+26.3" = _ZfB7guYI;
-        "default" = _ZfB7guYI;
+        "pkg-1.3.0+26.2" = _J0MihJBv;
+        "pkg-1.3.0+26.3" = _LSZq6sWw;
+        "default" = _LSZq6sWw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterpv";

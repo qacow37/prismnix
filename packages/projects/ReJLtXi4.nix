@@ -36,6 +36,11 @@ let
             "file" = "IrisExtension-fabric-1.1.0-mc26.3.jar";
             "hash" = "sha512-Vev3PgBzwEFXtyWMuQiIRQLTMCrKIfLSE7S8vtUGCWsQGzy08S2gKx5vUoXTbk7PgFSaEIYk0AUWykwbOK+OSg==";
         };
+        _UkVCwgj7 = {
+            "id" = "UkVCwgj7";
+            "file" = "IrisExtension-fabric-1.1.0-mc26.4.jar";
+            "hash" = "sha512-OG2KDZisbuv2rX7+HVFDECSaFNAR2eY7YP1P2WW9yPBxPGuZiG6Ts+jUmTjuHpXUNzt9qg6KS9NMq8bGVOBDBQ==";
+        };
     in {
         "vfmRdBZX" = _vfmRdBZX;
         "9iIe1X6U" = _9iIe1X6U;
@@ -44,6 +49,7 @@ let
         "SvQyLW8H" = _SvQyLW8H;
         "lutVew4b" = _lutVew4b;
         "Sms0aF3e" = _Sms0aF3e;
+        "UkVCwgj7" = _UkVCwgj7;
         "fabric-1.21.11" = _9iIe1X6U;
         "fabric-26.1" = _Mn1qbGY6;
         "fabric-26.1.1" = _Mn1qbGY6;
@@ -51,6 +57,7 @@ let
         "fabric-26.2" = _fxABOMOX;
         "fabric-1.21.1" = _SvQyLW8H;
         "fabric-26.3" = _Sms0aF3e;
+        "fabric-26.4" = _UkVCwgj7;
         "neoforge-1.21.1" = _SvQyLW8H;
         "pkg-1.0.1+1.21.11" = _vfmRdBZX;
         "pkg-1.0.2+1.21.11" = _9iIe1X6U;
@@ -59,7 +66,8 @@ let
         "pkg-1.0.2+1.21.1-fabric-neoforge" = _SvQyLW8H;
         "pkg-1.0.3+26.3" = _lutVew4b;
         "pkg-1.1.0+26.3" = _Sms0aF3e;
-        "default" = _Sms0aF3e;
+        "pkg-1.1.0+26.4" = _UkVCwgj7;
+        "default" = _UkVCwgj7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iris-extension";

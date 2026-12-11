@@ -46,6 +46,11 @@ let
             "file" = "flashback-extras-1.3.3-MC26.3.x.jar";
             "hash" = "sha512-HmPgcukkXXElWLv9Gxkm9h8nEpcOIfAFIgBfp4fOY5RCmDCWk1oPXIgJMPuZQP2dqZmjTJBjE6zf/878Rb8lwQ==";
         };
+        _hwwEXFgG = {
+            "id" = "hwwEXFgG";
+            "file" = "flashback-extras-1.4.0-MC26.4.x.jar";
+            "hash" = "sha512-GtXRJda8ZpLle3ofEfldw4pvuCFHHox/xg38egxfAKF80uRXhmudkzh4nHFBQaVpdullrm/b/E7hQv7bPlp7Yg==";
+        };
     in {
         "KsgIsk7C" = _KsgIsk7C;
         "OtYu7Dc0" = _OtYu7Dc0;
@@ -56,6 +61,7 @@ let
         "lcARSLER" = _lcARSLER;
         "KNkIKVDR" = _KNkIKVDR;
         "Wket1kdX" = _Wket1kdX;
+        "hwwEXFgG" = _hwwEXFgG;
         "fabric-1.21.11" = _KsgIsk7C;
         "fabric-1.21.8" = _2ESLMe3K;
         "fabric-1.21.9" = _2ESLMe3K;
@@ -67,6 +73,7 @@ let
         "fabric-26.1.2" = _FZoA2T8E;
         "fabric-26.2" = _aUTpZweH;
         "fabric-26.3" = _Wket1kdX;
+        "fabric-26.4" = _hwwEXFgG;
         "pkg-1.0.0" = _2ESLMe3K;
         "pkg-1.1.0" = _FZoA2T8E;
         "pkg-1.2.0" = _aUTpZweH;
@@ -74,7 +81,8 @@ let
         "pkg-1.3.1" = _lcARSLER;
         "pkg-1.3.2" = _KNkIKVDR;
         "pkg-1.3.3" = _Wket1kdX;
-        "default" = _Wket1kdX;
+        "pkg-1.4.0" = _hwwEXFgG;
+        "default" = _hwwEXFgG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flashback-extras";
