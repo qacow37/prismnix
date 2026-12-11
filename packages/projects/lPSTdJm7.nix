@@ -1406,6 +1406,21 @@ let
             "file" = "expcounter-1.18.2-fabric-2.6.jar";
             "hash" = "sha512-japyP8xhbyfHL97BRmB70z+qZm7fXUWveOuqm6CQCB5z8NrKNNE60fI6GQRGL+OIuNyav3N8VOhIPyazSK0sFw==";
         };
+        _Rwalqs4p = {
+            "id" = "Rwalqs4p";
+            "file" = "expcounter-26.4-fabric-2.6.jar";
+            "hash" = "sha512-aIkFXb3cOtYJJ/6YKL9ULCiQ9eLMyywJV+Le1sc4YhNapKgB9rQLtsbPTeGAX9b9+qlhzlicZ5ANttGm1uClFg==";
+        };
+        _fQEegAiO = {
+            "id" = "fQEegAiO";
+            "file" = "expcounter-26.4-forge-2.6.jar";
+            "hash" = "sha512-iaDDbrSfYigMaB+w10w5JL6kv1W1gscBmQp/khE1x7i3S5W93DNy0ZNTyJMJK+Sf9dwTjGW67RkuxKVJmXazSw==";
+        };
+        _3PQxGf26 = {
+            "id" = "3PQxGf26";
+            "file" = "expcounter-26.4-neoforge-2.6.jar";
+            "hash" = "sha512-8IScme3ZDd+/e/o79nkvGYDivSqIch+NG2hr6khD19CB5+5DsI6lwRdGs9JsbN2E29CQ+YoxEu/7DKsAMT+c+w==";
+        };
     in {
         "F2pAgckf" = _F2pAgckf;
         "jxzDKn6d" = _jxzDKn6d;
@@ -1688,6 +1703,9 @@ let
         "lzTCP4tt" = _lzTCP4tt;
         "heXkRiXU" = _heXkRiXU;
         "6HPbMiLj" = _6HPbMiLj;
+        "Rwalqs4p" = _Rwalqs4p;
+        "fQEegAiO" = _fQEegAiO;
+        "3PQxGf26" = _3PQxGf26;
         "fabric-1.18.2" = _6HPbMiLj;
         "fabric-1.19.2" = _fZVA2kVx;
         "fabric-1.19.3" = _b5fnxbWQ;
@@ -1720,6 +1738,7 @@ let
         "fabric-26.2" = _IaKVmTHV;
         "fabric-26.3" = _NIcCYzwa;
         "fabric-1.19" = _fZVA2kVx;
+        "fabric-26.4" = _Rwalqs4p;
         "quilt-1.18.2" = _6HPbMiLj;
         "quilt-1.19.2" = _fZVA2kVx;
         "quilt-1.19.3" = _fcr0ykqv;
@@ -1752,6 +1771,7 @@ let
         "quilt-26.2" = _IaKVmTHV;
         "quilt-26.3" = _NIcCYzwa;
         "quilt-1.19" = _fZVA2kVx;
+        "quilt-26.4" = _Rwalqs4p;
         "forge-1.18.2" = _CNTtsCtE;
         "forge-1.19" = _r075pxMi;
         "forge-1.19.1" = _r075pxMi;
@@ -1784,6 +1804,7 @@ let
         "forge-26.1.2" = _kEirrNnb;
         "forge-26.2" = _JdZwkatf;
         "forge-26.3" = _lzTCP4tt;
+        "forge-26.4" = _fQEegAiO;
         "neoforge-1.20.1" = _gAWBCRpm;
         "neoforge-1.20.4" = _7i5jEtgq;
         "neoforge-1.20.6" = _46Xsxbi0;
@@ -1806,6 +1827,7 @@ let
         "neoforge-26.1.2" = _2uGM74yz;
         "neoforge-26.2" = _k6KLYmJ2;
         "neoforge-26.3" = _heXkRiXU;
+        "neoforge-26.4" = _3PQxGf26;
         "pkg-1.18.2-0-fabric" = _F2pAgckf;
         "pkg-1.19.2-0-fabric" = _jxzDKn6d;
         "pkg-1.19.3-0-fabric" = _c2f3QPxD;
@@ -2071,7 +2093,10 @@ let
         "pkg-26.3-forge-2.6" = _lzTCP4tt;
         "pkg-26.3-neoforge-2.6" = _heXkRiXU;
         "pkg-1.18.2-fabric-2.6" = _6HPbMiLj;
-        "default" = _6HPbMiLj;
+        "pkg-26.4-fabric-2.6" = _Rwalqs4p;
+        "pkg-26.4-forge-2.6" = _fQEegAiO;
+        "pkg-26.4-neoforge-2.6" = _3PQxGf26;
+        "default" = _3PQxGf26;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exp-counter";

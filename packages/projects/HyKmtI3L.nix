@@ -296,6 +296,11 @@ let
             "file" = "furnacerecycle-26.1.2-2.8.jar";
             "hash" = "sha512-4vhA6tmAjYg6K3YQGa+HvDPJY4r/0a7FoeNV0Ib0gcTWY6+hb5hGgoPv1ms7nSQwMfl9MsZsEZRM9KGUvRuWfA==";
         };
+        _kbkCRX05 = {
+            "id" = "kbkCRX05";
+            "file" = "furnacerecycle-26.4.0-2.8.jar";
+            "hash" = "sha512-iu0YuU/kkTqYrnSVHHRwOcnxal0umFpXCwCXb1A9DrKR93XC/7EmrlcxJPFKM81BGUIy+X7jBd3SilmkP6mqrA==";
+        };
     in {
         "yt5D7pLb" = _yt5D7pLb;
         "eCsaooS7" = _eCsaooS7;
@@ -356,6 +361,7 @@ let
         "vL8sc760" = _vL8sc760;
         "TNXRmylh" = _TNXRmylh;
         "zJDjUBRO" = _zJDjUBRO;
+        "kbkCRX05" = _kbkCRX05;
         "fabric-1.16.5" = _nzC0wkGt;
         "fabric-1.18.2" = _CkfiXK1U;
         "fabric-1.19.2" = _SX0jjroc;
@@ -385,6 +391,7 @@ let
         "fabric-26.1.2" = _zJDjUBRO;
         "fabric-26.2" = _vL8sc760;
         "fabric-26.3" = _TNXRmylh;
+        "fabric-26.4" = _kbkCRX05;
         "forge-1.16.5" = _W5XmgEkm;
         "forge-1.18.2" = _CkfiXK1U;
         "forge-1.19.2" = _SX0jjroc;
@@ -412,6 +419,7 @@ let
         "forge-26.1.2" = _zJDjUBRO;
         "forge-26.2" = _vL8sc760;
         "forge-26.3" = _TNXRmylh;
+        "forge-26.4" = _kbkCRX05;
         "quilt-1.18.2" = _CkfiXK1U;
         "quilt-1.19.2" = _SX0jjroc;
         "quilt-1.19.3" = _hlcBffYk;
@@ -440,6 +448,7 @@ let
         "quilt-26.1.2" = _zJDjUBRO;
         "quilt-26.2" = _vL8sc760;
         "quilt-26.3" = _TNXRmylh;
+        "quilt-26.4" = _kbkCRX05;
         "neoforge-1.20.2" = _IAhxX4Sl;
         "neoforge-1.20.1" = _vPqbVgOA;
         "neoforge-1.20.3" = _IH4PrdCV;
@@ -463,6 +472,7 @@ let
         "neoforge-26.1.2" = _zJDjUBRO;
         "neoforge-26.2" = _vL8sc760;
         "neoforge-26.3" = _TNXRmylh;
+        "neoforge-26.4" = _kbkCRX05;
         "pkg-1.16.5-1.5-fabric" = _yt5D7pLb;
         "pkg-1.18.2-1.5-fabric" = _eCsaooS7;
         "pkg-1.19.2-1.6-fabric" = _aXrFHjzu;
@@ -522,7 +532,8 @@ let
         "pkg-26.2.0-2.8-fabric+forge+neo" = _vL8sc760;
         "pkg-26.3.0-2.8-fabric+forge+neo" = _TNXRmylh;
         "pkg-26.1.2-2.8-fabric+forge+neo" = _zJDjUBRO;
-        "default" = _zJDjUBRO;
+        "pkg-26.4.0-2.8-fabric+forge+neo" = _kbkCRX05;
+        "default" = _kbkCRX05;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "furnace-recycle";

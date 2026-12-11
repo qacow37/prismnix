@@ -26,12 +26,18 @@ let
             "file" = "fovtoggle-2.0.1-1.26.3.jar";
             "hash" = "sha512-pUEDC3wQCQYAXVpY2jAMpZ8VPSB5Kvajh8w3zajJHIv1wG0ByD5VzTvFTTM42Jj5IyCKrur6x4qL4qq+Eex9Yw==";
         };
+        _iAgAbUdh = {
+            "id" = "iAgAbUdh";
+            "file" = "fovtoggle-2.0.1-1.26.4.jar";
+            "hash" = "sha512-XhmDxvbr/iMCeG9ArC0b5SbazlE0fEeMwJ3aHXBlAdkGyqxryF1JbJx/Uoi9xI0tsLU5HvVfQgEchEYlIxfmjQ==";
+        };
     in {
         "gcz9wGKM" = _gcz9wGKM;
         "gRo98Al7" = _gRo98Al7;
         "attIpft3" = _attIpft3;
         "3vuwtkmX" = _3vuwtkmX;
         "scRXfZzw" = _scRXfZzw;
+        "iAgAbUdh" = _iAgAbUdh;
         "fabric-1.21" = _gcz9wGKM;
         "fabric-1.21.1" = _gcz9wGKM;
         "fabric-1.21.2" = _gcz9wGKM;
@@ -49,12 +55,14 @@ let
         "fabric-26.1.2" = _attIpft3;
         "fabric-26.2" = _3vuwtkmX;
         "fabric-26.3" = _scRXfZzw;
+        "fabric-26.4" = _iAgAbUdh;
         "pkg-1.0.0" = _gcz9wGKM;
         "pkg-1.0.0-1.21.9" = _gRo98Al7;
         "pkg-2.0.0-1.26.1" = _attIpft3;
         "pkg-2.0.0-1.26.2" = _3vuwtkmX;
         "pkg-2.0.1-1.26.3" = _scRXfZzw;
-        "default" = _scRXfZzw;
+        "pkg-2.0.1-1.26.4" = _iAgAbUdh;
+        "default" = _iAgAbUdh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fov-toggle";

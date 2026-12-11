@@ -396,6 +396,11 @@ let
             "file" = "enderscape-fabric-3.0.6+mc26.4.jar";
             "hash" = "sha512-zKO2Lx8a6vrdAsQpa2xYkk+wskKvECHOpxsx9m/bEa2xHBQK4JejajEF1A0Z+sIR1zrVS623VS2HAK1jxtnrzQ==";
         };
+        _8CCGzttJ = {
+            "id" = "8CCGzttJ";
+            "file" = "enderscape-fabric-3.0.7+mc26.4.jar";
+            "hash" = "sha512-Jtwl0vJIbder5rPCrdYGV8LNrYiRhXJNE5iohtgAR4fBQKmHZPc/IJhNnemvGuTW1sYBluSxuDiH1Fj1pRy0AA==";
+        };
     in {
         "fYwKzoeM" = _fYwKzoeM;
         "umNWD7Iq" = _umNWD7Iq;
@@ -476,6 +481,7 @@ let
         "D3G0MA8K" = _D3G0MA8K;
         "hXjjI2M9" = _hXjjI2M9;
         "VeqYlH9u" = _VeqYlH9u;
+        "8CCGzttJ" = _8CCGzttJ;
         "fabric-1.17" = _AAzKtpHL;
         "fabric-1.17.1" = _AAzKtpHL;
         "fabric-1.18.2" = _DtwVbgrW;
@@ -496,7 +502,7 @@ let
         "fabric-26.1.2" = _4fXlD8Zp;
         "fabric-26.2" = _D3G0MA8K;
         "fabric-26.3" = _hXjjI2M9;
-        "fabric-26.4" = _VeqYlH9u;
+        "fabric-26.4" = _8CCGzttJ;
         "neoforge-1.21.1" = _K3Vz3uXn;
         "pkg-0.1.0" = _fYwKzoeM;
         "pkg-0.1.1" = _umNWD7Iq;
@@ -546,7 +552,8 @@ let
         "pkg-3.0.6+mc26.2" = _D3G0MA8K;
         "pkg-3.0.6+mc26.3" = _hXjjI2M9;
         "pkg-3.0.6+mc26.4" = _VeqYlH9u;
-        "default" = _VeqYlH9u;
+        "pkg-3.0.7+mc26.4" = _8CCGzttJ;
+        "default" = _8CCGzttJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enderscape";

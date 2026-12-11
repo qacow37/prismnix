@@ -386,6 +386,21 @@ let
             "file" = "VestigesOfThePresent 26.1.2-1.8.0.jar";
             "hash" = "sha512-KbFg6X9Wfv5Y4M/cjehMhaPAZqzWhQYVnfJddrYySIxZgZ48VJG+ho1iQi0ebsV/yg/UMJoMyJ0CqkgpLY7DLg==";
         };
+        _ixQwYMvX = {
+            "id" = "ixQwYMvX";
+            "file" = "VestigesOfThePresent-Fabric-1.20.1-1.8.0.jar";
+            "hash" = "sha512-BF6xzj3UDne1QICgA9f6p0k/B4r1NAkcDlpXUvtszTy48DNKAksXTOimRZVXWEbWF8nGmBKlaseMI+2Wz2S9gQ==";
+        };
+        _7KTLdcSw = {
+            "id" = "7KTLdcSw";
+            "file" = "VestigesOfThePresent 1.20.1-1.8.1.jar";
+            "hash" = "sha512-5q7etRGAUoN5pgFdXnrWS0N7WTp6xv/+RSUA6UhgBeP7mSPKfeo03/T/V58tuzrKp5qqr2ye6p1OsDbrBL1gjw==";
+        };
+        _SXjOEyfk = {
+            "id" = "SXjOEyfk";
+            "file" = "VestigesOfThePresent-Fabric-1.21.1-1.8.0.jar";
+            "hash" = "sha512-MEMFwlXOcnUPEbhXoIZehSda7VdUg2xDuwV0g7Ff6Wc8wQaCE4xUNAm789gF13iSHa6GzZ6oUrofdkG1k2oOpg==";
+        };
     in {
         "tHVihDVw" = _tHVihDVw;
         "C4EL305V" = _C4EL305V;
@@ -464,13 +479,18 @@ let
         "57FDjLGn" = _57FDjLGn;
         "wr1TWKkU" = _wr1TWKkU;
         "JI8DURZE" = _JI8DURZE;
+        "ixQwYMvX" = _ixQwYMvX;
+        "7KTLdcSw" = _7KTLdcSw;
+        "SXjOEyfk" = _SXjOEyfk;
         "forge-1.19.2" = _RhBRXAsI;
-        "forge-1.20.1" = _wr1TWKkU;
+        "forge-1.20.1" = _7KTLdcSw;
         "forge-1.21.1" = _Nvxk90Ru;
         "neoforge-1.20.1" = _voQ8xfRh;
         "neoforge-1.19.2" = _RhBRXAsI;
         "neoforge-1.21.1" = _57FDjLGn;
         "neoforge-26.1.2" = _JI8DURZE;
+        "fabric-1.20.1" = _ixQwYMvX;
+        "fabric-1.21.1" = _SXjOEyfk;
         "pkg-1.0.2" = _tHVihDVw;
         "pkg-1.0.3" = _C4EL305V;
         "pkg-1.0.4" = _9VxHNFdQ;
@@ -534,8 +554,9 @@ let
         "pkg-1.7.5" = _Nvxk90Ru;
         "pkg-1.7.6" = _wQMgzYIm;
         "pkg-1.7.8" = _olc4raVG;
-        "pkg-1.8.0" = _JI8DURZE;
-        "default" = _JI8DURZE;
+        "pkg-1.8.0" = _SXjOEyfk;
+        "pkg-1.8.1" = _7KTLdcSw;
+        "default" = _SXjOEyfk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vestiges-of-the-present";

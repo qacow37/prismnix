@@ -46,6 +46,11 @@ let
             "file" = "LotTweaks-mc26.3-fabric-2.4.6.jar";
             "hash" = "sha512-sDVd/Cj6M5WopT7NlPox7hQenfnSgqcOU8CnyCKRiMMeGmL5naGI6m/xa3jame2e8l69bdJTr+XAia8MJvp0WQ==";
         };
+        _m42Pv3e5 = {
+            "id" = "m42Pv3e5";
+            "file" = "LotTweaks-mc26.4-fabric-2.5.0.jar";
+            "hash" = "sha512-6QkLHYSEBXmqCj3PpM2b9TmhsTwPuwoYh/Hq/nId579Vhw3GONCGdD6dKjPoKLpoYf1+jW8Cu1HNI+CNjC8qIw==";
+        };
     in {
         "loQ5wRMV" = _loQ5wRMV;
         "SmxWncvn" = _SmxWncvn;
@@ -56,16 +61,19 @@ let
         "MfXhE8xa" = _MfXhE8xa;
         "59toRG61" = _59toRG61;
         "1S0ufNxc" = _1S0ufNxc;
+        "m42Pv3e5" = _m42Pv3e5;
         "fabric-26.1.2" = _MfXhE8xa;
         "fabric-1.21.11" = _SmxWncvn;
         "fabric-26.2" = _59toRG61;
         "fabric-26.3" = _1S0ufNxc;
+        "fabric-26.4" = _m42Pv3e5;
         "pkg-2.4.3" = _VD39GVCE;
         "pkg-2.4.2" = _SmxWncvn;
         "pkg-2.4.4" = _FnbZDnkM;
         "pkg-2.4.5" = _q0bZ8umF;
         "pkg-2.4.6" = _1S0ufNxc;
-        "default" = _1S0ufNxc;
+        "pkg-2.5.0" = _m42Pv3e5;
+        "default" = _m42Pv3e5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lottweaks";

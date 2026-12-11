@@ -1296,6 +1296,16 @@ let
             "file" = "chunksfadein-neoforge-3.0.30-26.4.jar";
             "hash" = "sha512-zbRdcv+4QfJEaa6nfnZmFWuM68XQNdwK39D/saShEbHHPU0d/74WACJG1HE/qiy68kioBoCRPDhlXQ0JDjEBOQ==";
         };
+        _DEl8C7P8 = {
+            "id" = "DEl8C7P8";
+            "file" = "chunksfadein-fabric-3.0.31-26.4.jar";
+            "hash" = "sha512-XshkLrNJZtUiU3Pupwf9rDDNJujIV54oFXaAtxp8bumw4q1TsNTJQy+R7AhZZLUfc9YzUg9pa7VPlJyddmUjug==";
+        };
+        _yODk7JYW = {
+            "id" = "yODk7JYW";
+            "file" = "chunksfadein-neoforge-3.0.31-26.4.jar";
+            "hash" = "sha512-x/XjtHJrSIRX7YoINKMw2u3utCt8jCdMazZpSmQZz55HFDKIdtIgnb0MZHwRLTJuD1LKdJmSXkG3jtEg8uRKCg==";
+        };
     in {
         "hEplZtg0" = _hEplZtg0;
         "KJNlvXs4" = _KJNlvXs4;
@@ -1556,6 +1566,8 @@ let
         "cINKrEi1" = _cINKrEi1;
         "6bpmi9ov" = _6bpmi9ov;
         "zyTvLXct" = _zyTvLXct;
+        "DEl8C7P8" = _DEl8C7P8;
+        "yODk7JYW" = _yODk7JYW;
         "fabric-1.19" = _FHldinWI;
         "fabric-1.19.1" = _FHldinWI;
         "fabric-1.19.2" = _FHldinWI;
@@ -1588,7 +1600,7 @@ let
         "fabric-26.1.2" = _cINKrEi1;
         "fabric-26.2" = _5ko2U1AT;
         "fabric-26.3" = _6x2cbDbG;
-        "fabric-26.4" = _6bpmi9ov;
+        "fabric-26.4" = _DEl8C7P8;
         "quilt-1.20.1" = _539uzmSd;
         "quilt-1.20.2" = _16SoZEWM;
         "quilt-1.20.3" = _QrVXrdT3;
@@ -1613,7 +1625,7 @@ let
         "quilt-26.1.2" = _cINKrEi1;
         "quilt-26.2" = _5ko2U1AT;
         "quilt-26.3" = _6x2cbDbG;
-        "quilt-26.4" = _6bpmi9ov;
+        "quilt-26.4" = _DEl8C7P8;
         "neoforge-1.21.2" = _mZLnZ7MG;
         "neoforge-1.21.3" = _mZLnZ7MG;
         "neoforge-1.21" = _QEJbupfX;
@@ -1631,7 +1643,7 @@ let
         "neoforge-26.1.2" = _GAYZZAo0;
         "neoforge-26.2" = _vgg0Q9b7;
         "neoforge-26.3" = _E6Zm3ppL;
-        "neoforge-26.4" = _zyTvLXct;
+        "neoforge-26.4" = _yODk7JYW;
         "forge-1.20" = _NvAjiNUA;
         "forge-1.20.1" = _NvAjiNUA;
         "pkg-v1.1.0" = _hEplZtg0;
@@ -1893,7 +1905,9 @@ let
         "pkg-v3.0.30-26.1-fabric" = _cINKrEi1;
         "pkg-v3.0.30-26.4-fabric" = _6bpmi9ov;
         "pkg-v3.0.30-26.4-neoforge" = _zyTvLXct;
-        "default" = _zyTvLXct;
+        "pkg-v3.0.31-26.4-fabric" = _DEl8C7P8;
+        "pkg-v3.0.31-26.4-neoforge" = _yODk7JYW;
+        "default" = _yODk7JYW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chunks-fade-in";

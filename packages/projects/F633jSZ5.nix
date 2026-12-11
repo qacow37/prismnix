@@ -71,6 +71,16 @@ let
             "file" = "better-stonecutter-2.4.jar";
             "hash" = "sha512-Ton5qJnuH1F97iAf5S0/CQB7xtn22VQ+RjARLeOd4DU6ifta4Y8zCur17SQQuFcx4CO+JHDNCyijcmDhcT4xNw==";
         };
+        _BqoALYJt = {
+            "id" = "BqoALYJt";
+            "file" = "better_stonecutter_v2.5-balanced.zip";
+            "hash" = "sha512-2yRJPJ0Q6LwBxh5SazfCdeWFNTruaT4QH9RUc+iQLUjp+WgrjzBQdufLWfmpla/rl41wgft4HHLsnWPJQWYerQ==";
+        };
+        _RF88U8cz = {
+            "id" = "RF88U8cz";
+            "file" = "better-stonecutter-2.5.jar";
+            "hash" = "sha512-sRQVzPNqVY13IzcfcXMuiSYZHr3vwgVvFjU6sKWF0MHY5o68TPzUK2/EwuzF5n7OzqXvKaCY/A7akb7DgHNTpQ==";
+        };
     in {
         "KZ9Tedu2" = _KZ9Tedu2;
         "qzPwPaoE" = _qzPwPaoE;
@@ -86,6 +96,8 @@ let
         "ddhmDnmX" = _ddhmDnmX;
         "f183h7HY" = _f183h7HY;
         "LEFgkuqb" = _LEFgkuqb;
+        "BqoALYJt" = _BqoALYJt;
+        "RF88U8cz" = _RF88U8cz;
         "datapack-1.21" = _KZ9Tedu2;
         "datapack-1.21.1" = _KZ9Tedu2;
         "datapack-1.21.2" = _qzPwPaoE;
@@ -103,6 +115,7 @@ let
         "datapack-26.1.2" = _9Qzl4RxA;
         "datapack-26.2" = _9Qzl4RxA;
         "datapack-26.3" = _f183h7HY;
+        "datapack-26.4" = _BqoALYJt;
         "fabric-1.21" = _1X0KUVwX;
         "fabric-1.21.1" = _1X0KUVwX;
         "fabric-1.21.2" = _biAOpTZ1;
@@ -120,6 +133,7 @@ let
         "fabric-26.1.2" = _ddhmDnmX;
         "fabric-26.2" = _ddhmDnmX;
         "fabric-26.3" = _LEFgkuqb;
+        "fabric-26.4" = _RF88U8cz;
         "forge-1.21" = _1X0KUVwX;
         "forge-1.21.1" = _1X0KUVwX;
         "forge-1.21.2" = _biAOpTZ1;
@@ -137,6 +151,7 @@ let
         "forge-26.1.2" = _ddhmDnmX;
         "forge-26.2" = _ddhmDnmX;
         "forge-26.3" = _LEFgkuqb;
+        "forge-26.4" = _RF88U8cz;
         "neoforge-1.21" = _1X0KUVwX;
         "neoforge-1.21.1" = _1X0KUVwX;
         "neoforge-1.21.2" = _biAOpTZ1;
@@ -154,6 +169,7 @@ let
         "neoforge-26.1.2" = _ddhmDnmX;
         "neoforge-26.2" = _ddhmDnmX;
         "neoforge-26.3" = _LEFgkuqb;
+        "neoforge-26.4" = _RF88U8cz;
         "quilt-1.21" = _1X0KUVwX;
         "quilt-1.21.1" = _1X0KUVwX;
         "quilt-1.21.2" = _biAOpTZ1;
@@ -171,6 +187,7 @@ let
         "quilt-26.1.2" = _ddhmDnmX;
         "quilt-26.2" = _ddhmDnmX;
         "quilt-26.3" = _LEFgkuqb;
+        "quilt-26.4" = _RF88U8cz;
         "pkg-2.0.1" = _KZ9Tedu2;
         "pkg-2.0.2" = _qzPwPaoE;
         "pkg-2.1.0" = _V7yi2seI;
@@ -185,7 +202,9 @@ let
         "pkg-2.3+mod" = _ddhmDnmX;
         "pkg-2.4" = _f183h7HY;
         "pkg-2.4+mod" = _LEFgkuqb;
-        "default" = _LEFgkuqb;
+        "pkg-2.5" = _BqoALYJt;
+        "pkg-2.5+mod" = _RF88U8cz;
+        "default" = _RF88U8cz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-stonecutter";

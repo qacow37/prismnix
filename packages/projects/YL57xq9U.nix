@@ -1231,6 +1231,11 @@ let
             "file" = "iris-fabric-1.12.3+mc26.4.jar";
             "hash" = "sha512-6X5wvNIGrjTDVS7sjIXriAbELJ7dWT7zuBGOWPOhDM1engoUzEOdMsjdvsW09mogOup1DKlnH86yE89jFVD8Mg==";
         };
+        _ZPKMScvh = {
+            "id" = "ZPKMScvh";
+            "file" = "iris-fabric-1.12.4+mc26.4.jar";
+            "hash" = "sha512-+m1XDqIzROGK6UEfptFaa9UnHerRokbqamUWBVWzmdBdpETU7kSj8usaCK9PMn44xiHFckeylt7aPtNv92Gcrg==";
+        };
     in {
         "BKUpdPtO" = _BKUpdPtO;
         "7ULwjID9" = _7ULwjID9;
@@ -1478,6 +1483,7 @@ let
         "fvZhQOqk" = _fvZhQOqk;
         "FXnlSFOS" = _FXnlSFOS;
         "azsy2hvt" = _azsy2hvt;
+        "ZPKMScvh" = _ZPKMScvh;
         "fabric-1.16.5" = _1turazSM;
         "fabric-1.17" = _lAEtBzCu;
         "fabric-1.17.1" = _pkGrlTNQ;
@@ -1513,7 +1519,7 @@ let
         "fabric-26.1.2" = _sZbVsl2Q;
         "fabric-26.2" = _gxZWWnKH;
         "fabric-26.3" = _fvZhQOqk;
-        "fabric-26.4" = _azsy2hvt;
+        "fabric-26.4" = _ZPKMScvh;
         "quilt-1.18.2" = _ogIRhnAJ;
         "quilt-1.17.1" = _pkGrlTNQ;
         "quilt-1.19" = _LgOJIpIS;
@@ -1803,7 +1809,8 @@ let
         "pkg-1.12.3+26.3-fabric" = _fvZhQOqk;
         "pkg-1.12.3+26.3-neoforge" = _FXnlSFOS;
         "pkg-1.12.3+26.4-fabric" = _azsy2hvt;
-        "default" = _azsy2hvt;
+        "pkg-1.12.4+26.4-fabric" = _ZPKMScvh;
+        "default" = _ZPKMScvh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iris";

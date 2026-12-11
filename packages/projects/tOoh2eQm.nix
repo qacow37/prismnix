@@ -311,6 +311,11 @@ let
             "file" = "petnames-26.1.2-3.6.jar";
             "hash" = "sha512-5xf3rqbRQVgT1dBbRtY/kKEwk/MqoARV35NT1wQuKdI9Dk2DrNqiKKfuGaewHTToGuMxHTzRMLAwTx4HhZg01A==";
         };
+        _BuEkTsy8 = {
+            "id" = "BuEkTsy8";
+            "file" = "petnames-26.4.0-3.6.jar";
+            "hash" = "sha512-d68GZiLKUU2xQrdrboNsF6IDjnd9p2UHBG3bEhNrDP6BH3IjXIK1lp3R4Dnzjc7ft+A/VZP7lBrtu9hiKT3gDg==";
+        };
     in {
         "lUIzV5Pn" = _lUIzV5Pn;
         "Q7X4VEjj" = _Q7X4VEjj;
@@ -374,6 +379,7 @@ let
         "FFCTDebu" = _FFCTDebu;
         "wN0PCGmP" = _wN0PCGmP;
         "xb6jHpb4" = _xb6jHpb4;
+        "BuEkTsy8" = _BuEkTsy8;
         "fabric-1.16.5" = _S5vuG9KN;
         "fabric-1.18.2" = _J2PXJt8y;
         "fabric-1.19.2" = _URJYJwAc;
@@ -403,6 +409,7 @@ let
         "fabric-26.1.2" = _xb6jHpb4;
         "fabric-26.2" = _FFCTDebu;
         "fabric-26.3" = _wN0PCGmP;
+        "fabric-26.4" = _BuEkTsy8;
         "forge-1.16.5" = _FdLyUsCr;
         "forge-1.18.2" = _J2PXJt8y;
         "forge-1.19.2" = _URJYJwAc;
@@ -430,6 +437,7 @@ let
         "forge-26.1.2" = _xb6jHpb4;
         "forge-26.2" = _FFCTDebu;
         "forge-26.3" = _wN0PCGmP;
+        "forge-26.4" = _BuEkTsy8;
         "quilt-1.18.2" = _J2PXJt8y;
         "quilt-1.19.2" = _URJYJwAc;
         "quilt-1.19.3" = _ZEY5RQ5p;
@@ -458,6 +466,7 @@ let
         "quilt-26.1.2" = _xb6jHpb4;
         "quilt-26.2" = _FFCTDebu;
         "quilt-26.3" = _wN0PCGmP;
+        "quilt-26.4" = _BuEkTsy8;
         "neoforge-1.20.2" = _zbWEDfjF;
         "neoforge-1.20.1" = _k9lec3mj;
         "neoforge-1.20.3" = _zzBJhmOZ;
@@ -481,6 +490,7 @@ let
         "neoforge-26.1.2" = _xb6jHpb4;
         "neoforge-26.2" = _FFCTDebu;
         "neoforge-26.3" = _wN0PCGmP;
+        "neoforge-26.4" = _BuEkTsy8;
         "pkg-1.16.5-2.0-fabric" = _lUIzV5Pn;
         "pkg-1.18.2-2.0-fabric" = _Q7X4VEjj;
         "pkg-1.19.2-2.2-fabric" = _6sQty5Ip;
@@ -543,7 +553,8 @@ let
         "pkg-26.2.0-3.6-fabric+forge+neo" = _FFCTDebu;
         "pkg-26.3.0-3.6-fabric+forge+neo" = _wN0PCGmP;
         "pkg-26.1.2-3.6-fabric+forge+neo" = _xb6jHpb4;
-        "default" = _xb6jHpb4;
+        "pkg-26.4.0-3.6-fabric+forge+neo" = _BuEkTsy8;
+        "default" = _BuEkTsy8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pet-names";

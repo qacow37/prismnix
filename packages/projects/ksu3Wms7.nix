@@ -66,6 +66,11 @@ let
             "file" = "jlme-1.20.1forge-ver1.8-all.jar";
             "hash" = "sha512-fDgQi0gSlZEmMg7IjSbiJGte82JSS7qZsBIMrohL3Ycpceox/22NMqtrLhLYXgTytYFj7f54DIXQh1LUMLbwZg==";
         };
+        _MnjQ7pev = {
+            "id" = "MnjQ7pev";
+            "file" = "jlme-1.20.1forge-ver3b-all.jar";
+            "hash" = "sha512-HFnIsNAhSo7od9rVSqhqwG0TicNOe2Ai/4HmxuIAlVUy2JDwT+mYD8nRTlj/agimVQhdHIyu1/zexX7o7d+eMg==";
+        };
     in {
         "eA5VVgfJ" = _eA5VVgfJ;
         "GWCgF8Ly" = _GWCgF8Ly;
@@ -80,10 +85,11 @@ let
         "2VrkVjBT" = _2VrkVjBT;
         "GXythJZl" = _GXythJZl;
         "9UINCivW" = _9UINCivW;
+        "MnjQ7pev" = _MnjQ7pev;
         "neoforge-1.20.4" = _eA5VVgfJ;
         "neoforge-1.21" = _E1CV5HFb;
         "neoforge-1.21.1" = _E1CV5HFb;
-        "forge-1.20.1" = _9UINCivW;
+        "forge-1.20.1" = _MnjQ7pev;
         "forge-1.20.2" = _g4AcnHEY;
         "forge-1.20.3" = _g4AcnHEY;
         "forge-1.20.4" = _g4AcnHEY;
@@ -101,7 +107,8 @@ let
         "pkg-1.20.1forge-ver1.4b" = _2VrkVjBT;
         "pkg-1.20.1forge-ver1.6d" = _GXythJZl;
         "pkg-1.20.1forge-ver1.8" = _9UINCivW;
-        "default" = _9UINCivW;
+        "pkg-1.20.1forge-ver3b" = _MnjQ7pev;
+        "default" = _MnjQ7pev;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-a-lot-more-enchantments";

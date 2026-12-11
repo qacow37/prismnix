@@ -476,6 +476,11 @@ let
             "file" = "pv-voice-changer-neoforge-1.8.0-neoforge-26.3.jar";
             "hash" = "sha512-jAG8w5fnAdk34lFAFl/zJ5jTlDnD4SMb1cBac2OvEUtZPp7c0ONx4oStXIDcKzYJDl4OQN/n9QBMnP2qpco6vQ==";
         };
+        _hareqEV7 = {
+            "id" = "hareqEV7";
+            "file" = "pv-voice-changer-1.8.0-fabric-26.4.jar";
+            "hash" = "sha512-JKPB3qrFa6cO2wSBBX6Dnaq920AQswZ2yCRKKOx34k8jP82wiShkWP6cLx1H79R6/oMHa51UgCiKBTLDGFMMOA==";
+        };
     in {
         "dEZSfJ8G" = _dEZSfJ8G;
         "JmSCtFYM" = _JmSCtFYM;
@@ -572,6 +577,7 @@ let
         "H9QKeDfW" = _H9QKeDfW;
         "3mPxkuyR" = _3mPxkuyR;
         "pOm4TRAj" = _pOm4TRAj;
+        "hareqEV7" = _hareqEV7;
         "fabric-1.21" = _DPwiIbA5;
         "fabric-1.21.1" = _DPwiIbA5;
         "fabric-1.21.2" = _DPwiIbA5;
@@ -589,6 +595,7 @@ let
         "fabric-26.1.2" = _sCWtxeDk;
         "fabric-26.2" = _RIjrUfFR;
         "fabric-26.3" = _KY84WtWJ;
+        "fabric-26.4" = _hareqEV7;
         "neoforge-1.21" = _UEV5RRUh;
         "neoforge-1.21.1" = _UEV5RRUh;
         "neoforge-1.21.2" = _UEV5RRUh;
@@ -619,8 +626,8 @@ let
         "pkg-1.7.3" = _J3Y4NrxF;
         "pkg-1.7.4" = _SxeBrTlA;
         "pkg-1.7.5" = _LdMsnuMK;
-        "pkg-1.8.0" = _pOm4TRAj;
-        "default" = _pOm4TRAj;
+        "pkg-1.8.0" = _hareqEV7;
+        "default" = _hareqEV7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "plasmo-voice-voice-changer";

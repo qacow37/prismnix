@@ -571,6 +571,11 @@ let
             "file" = "spotify_controller-4.6+mc26.3.jar";
             "hash" = "sha512-7neuzyJVMhbqotiws5v4SxSmezgfYWYqUIsGoLDf9ppBxJ2E092dj/YGYw+lQmo7ukVoIvuW+reeINjO19tUtA==";
         };
+        _pHNoB9vv = {
+            "id" = "pHNoB9vv";
+            "file" = "spotify_controller-4.6+mc26.4.jar";
+            "hash" = "sha512-6500Kw+oClPUvttDxsNKJztvTwQ5m0ZPBumfN3mX8XvXlW1Ovlxw7yvMkFalJk9Hh6PT4BlVa+zK0fq4orLAyw==";
+        };
     in {
         "7uz30HYv" = _7uz30HYv;
         "pZ9w3j6G" = _pZ9w3j6G;
@@ -686,6 +691,7 @@ let
         "rbYUgIbw" = _rbYUgIbw;
         "kJrT6MXg" = _kJrT6MXg;
         "ITPtfJCb" = _ITPtfJCb;
+        "pHNoB9vv" = _pHNoB9vv;
         "fabric-1.21.1" = _ghr5mQdW;
         "fabric-1.21.2" = _6WxJER2S;
         "fabric-1.21.3" = _6WxJER2S;
@@ -703,6 +709,7 @@ let
         "fabric-26.1.2" = _rbYUgIbw;
         "fabric-26.2" = _kJrT6MXg;
         "fabric-26.3" = _ITPtfJCb;
+        "fabric-26.4" = _pHNoB9vv;
         "pkg-1.0" = _7uz30HYv;
         "pkg-2.0" = _pZ9w3j6G;
         "pkg-2.1" = _VwdOu9ov;
@@ -722,8 +729,8 @@ let
         "pkg-4.4" = _ZmlqNv9q;
         "pkg-4.5" = _hAZBE2nZ;
         "pkg-4.5.1" = _e77U1WNO;
-        "pkg-4.6" = _ITPtfJCb;
-        "default" = _ITPtfJCb;
+        "pkg-4.6" = _pHNoB9vv;
+        "default" = _pHNoB9vv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spotify-controller";

@@ -61,6 +61,11 @@ let
             "file" = "logstripper - 1.19.4 - 1.0.0.jar";
             "hash" = "sha512-muR2z8P4szUrmtfJTe4M8zvbLlngWlg6/ckTm6uD/WDIaNva5SERFaD5+6ShSTk/4jgUpWVemTq0wTRQFLI0LQ==";
         };
+        _YiJsDWfs = {
+            "id" = "YiJsDWfs";
+            "file" = "logstripper - 26.4 - 1.0.0.jar";
+            "hash" = "sha512-ArCPxxVQMUtd0niTp0L8XznEpgddwMt8xHsQgY57h2yrakBSePIiLOTtvrH/xZov3NLQ+fr8JB+Yz54ff43WmQ==";
+        };
     in {
         "AVR1AfO4" = _AVR1AfO4;
         "NKtW4hj1" = _NKtW4hj1;
@@ -74,6 +79,7 @@ let
         "yjDfR5D1" = _yjDfR5D1;
         "v00HepS8" = _v00HepS8;
         "v9WGQdkt" = _v9WGQdkt;
+        "YiJsDWfs" = _YiJsDWfs;
         "fabric-26.2" = _AVR1AfO4;
         "fabric-26.3" = _NKtW4hj1;
         "fabric-26.1" = _cjHoE55Z;
@@ -103,8 +109,9 @@ let
         "fabric-1.19.2" = _yjDfR5D1;
         "fabric-1.19.3" = _v00HepS8;
         "fabric-1.19.4" = _v9WGQdkt;
-        "pkg-1.0.0" = _v9WGQdkt;
-        "default" = _v9WGQdkt;
+        "fabric-26.4" = _YiJsDWfs;
+        "pkg-1.0.0" = _YiJsDWfs;
+        "default" = _YiJsDWfs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-log-stripper";

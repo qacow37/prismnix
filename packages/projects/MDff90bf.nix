@@ -111,6 +111,11 @@ let
             "file" = "ametrin-1.21.1-1.2.3.jar";
             "hash" = "sha512-xYNlf/WrISTTQfgytUHIC0zLMUxNh/JmtMGgMaJkdysvAtLFpHA7ZBt27nWSbTxXC2GT5dePct/xCrgZZ1q66Q==";
         };
+        _4yQiNCC8 = {
+            "id" = "4yQiNCC8";
+            "file" = "ametrin-26.4-1.3.0.jar";
+            "hash" = "sha512-865vdUD+qkYvWqj24J+UTVubAgHHVVQwINwJt1lLxPyBlVlHhN/M+ldzVxzxXRgTqgoQfkntP/AEiO4OApoBvQ==";
+        };
     in {
         "Ju2g4Maf" = _Ju2g4Maf;
         "zlvBtCOU" = _zlvBtCOU;
@@ -134,6 +139,7 @@ let
         "XYcd8a6g" = _XYcd8a6g;
         "QSUzNvPN" = _QSUzNvPN;
         "NmNgA0OX" = _NmNgA0OX;
+        "4yQiNCC8" = _4yQiNCC8;
         "forge-1.19.4" = _Ju2g4Maf;
         "forge-1.20.4" = _zgC1QfeM;
         "neoforge-1.20.4" = _zlvBtCOU;
@@ -153,6 +159,7 @@ let
         "neoforge-26.1.2" = _XYcd8a6g;
         "neoforge-26.2" = _ihQrD3gE;
         "neoforge-26.3" = _QSUzNvPN;
+        "neoforge-26.4" = _4yQiNCC8;
         "pkg-0.0.39" = _Ju2g4Maf;
         "pkg-0.1.8" = _zlvBtCOU;
         "pkg-0.1.6" = _zgC1QfeM;
@@ -171,7 +178,8 @@ let
         "pkg-1.2.1" = _OEwb0fb9;
         "pkg-1.2.2" = _QSUzNvPN;
         "pkg-1.2.3" = _NmNgA0OX;
-        "default" = _NmNgA0OX;
+        "pkg-26.4-1.3.0" = _4yQiNCC8;
+        "default" = _4yQiNCC8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ametrin";

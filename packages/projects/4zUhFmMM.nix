@@ -71,6 +71,11 @@ let
             "file" = "RLMixins-1.4.7.jar";
             "hash" = "sha512-6gOYhdJCxBUq4mOD1LWOSFlRu8Ts/88G2hrsaCjkUOPbPqbewkDbHI0E0TxV2c+Fz2aPFiuQ1h/w7cJ58CVIew==";
         };
+        _SOE00HL5 = {
+            "id" = "SOE00HL5";
+            "file" = "RLMixins-1.4.8.jar";
+            "hash" = "sha512-d5ZOF0BFU2j9W0FmuTF76Rn8vvPM94ULym9JMbhsUrRTlPmvhZ+Q0T/4UXOnNyc4WaPd9ra8FPZ4hFk1C/U3Tw==";
+        };
     in {
         "RRD4Csst" = _RRD4Csst;
         "E6amPjwj" = _E6amPjwj;
@@ -86,7 +91,8 @@ let
         "8d9mqkuc" = _8d9mqkuc;
         "eZ3Mxo8p" = _eZ3Mxo8p;
         "1ahPgUNe" = _1ahPgUNe;
-        "forge-1.12.2" = _1ahPgUNe;
+        "SOE00HL5" = _SOE00HL5;
+        "forge-1.12.2" = _SOE00HL5;
         "pkg-1.2.2" = _RRD4Csst;
         "pkg-1.2.3" = _E6amPjwj;
         "pkg-1.2.4" = _LRB8s6ty;
@@ -101,7 +107,8 @@ let
         "pkg-1.4.3" = _8d9mqkuc;
         "pkg-1.4.4" = _eZ3Mxo8p;
         "pkg-1.4.7" = _1ahPgUNe;
-        "default" = _1ahPgUNe;
+        "pkg-1.4.8" = _SOE00HL5;
+        "default" = _SOE00HL5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rlmixins";

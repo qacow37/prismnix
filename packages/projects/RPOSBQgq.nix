@@ -1111,6 +1111,21 @@ let
             "file" = "itemswapper-fabric-1.0.0-beta.3-mc26.2.jar";
             "hash" = "sha512-vs/QDOoIsLYe20ahY1hPGnGcZy3LsnNRwu+aoKHZacW5y4JHeL0kVVAqTJjK3K7dUHxQEshaw4Otk7kiUImkgw==";
         };
+        _L12b99p2 = {
+            "id" = "L12b99p2";
+            "file" = "itemswapper-fabric-1.0.0-beta.4-mc26.4.jar";
+            "hash" = "sha512-pH8OXPODx5hVLgmDkHdOS7QkH6K0n0GKqEKoU67iKXj8jh6nKfbAHtEdnwUOw92Wjqw5nEH0anofRmFcr5jJXQ==";
+        };
+        _M0SPsXEU = {
+            "id" = "M0SPsXEU";
+            "file" = "itemswapper-fabric-1.0.0-beta.4-mc26.3.jar";
+            "hash" = "sha512-JcwRD3VlGrVzeuLVR4Ae/eSdxdrsjp5PXROSKRl8K4GJKxG9FdLzYUKhORwNPy5HGudRM6rKeVmDD43rhELhNA==";
+        };
+        _eFEdwrp7 = {
+            "id" = "eFEdwrp7";
+            "file" = "itemswapper-fabric-1.0.0-beta.4-mc26.2.jar";
+            "hash" = "sha512-B3eioCpvi11ODoVKcQpOMBLIEJ+Mw8vuObWzjf3sfXLNZX0wWFTlWUnqvR+8p6T9rN4mzNK2NVSz2QJatvnItg==";
+        };
     in {
         "X24q2iia" = _X24q2iia;
         "O2KOHSPJ" = _O2KOHSPJ;
@@ -1334,6 +1349,9 @@ let
         "5IoWjg4u" = _5IoWjg4u;
         "xuDEChlT" = _xuDEChlT;
         "8z7xr6jz" = _8z7xr6jz;
+        "L12b99p2" = _L12b99p2;
+        "M0SPsXEU" = _M0SPsXEU;
+        "eFEdwrp7" = _eFEdwrp7;
         "fabric-1.19" = _WZU4j0Uk;
         "fabric-1.19.1" = _WZU4j0Uk;
         "fabric-1.19.2" = _WZU4j0Uk;
@@ -1363,8 +1381,9 @@ let
         "fabric-26.1" = _cCKtg8fs;
         "fabric-26.1.1" = _cCKtg8fs;
         "fabric-26.1.2" = _cCKtg8fs;
-        "fabric-26.2" = _8z7xr6jz;
-        "fabric-26.3" = _xuDEChlT;
+        "fabric-26.2" = _eFEdwrp7;
+        "fabric-26.3" = _M0SPsXEU;
+        "fabric-26.4" = _L12b99p2;
         "bukkit-1.19" = _E7jCNr0p;
         "bukkit-1.19.1" = _E7jCNr0p;
         "bukkit-1.19.2" = _E7jCNr0p;
@@ -1512,7 +1531,10 @@ let
         "pkg-1.0.0-beta.2" = _5IoWjg4u;
         "pkg-1.0.0-beta.3-26.3" = _xuDEChlT;
         "pkg-1.0.0-beta.3-26.2" = _8z7xr6jz;
-        "default" = _8z7xr6jz;
+        "pkg-1.0.0-beta.4-26.4" = _L12b99p2;
+        "pkg-1.0.0-beta.4-26.3" = _M0SPsXEU;
+        "pkg-1.0.0-beta.4-26.2" = _eFEdwrp7;
+        "default" = _eFEdwrp7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "itemswapper";

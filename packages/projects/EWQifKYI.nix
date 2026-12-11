@@ -216,6 +216,11 @@ let
             "file" = "improvedsignediting-26.1.2-1.7.jar";
             "hash" = "sha512-pwrbqUbaDdpREMUU7Mb4ZKfBmNvJROV2vq+5BIEdArcJNfJ8YaOGgsPESXG3fdRoAS60fUOCsuRsgp+pzJO2UQ==";
         };
+        _gUaPy4jZ = {
+            "id" = "gUaPy4jZ";
+            "file" = "improvedsignediting-26.4.0-1.7.jar";
+            "hash" = "sha512-Ilrz55aBTeiUcmWV98BcMqeYZmqDOnxivScbcH8jtzQFOtcxxqJLsJh9Wng15l0BcsLmRTxlQOjka/RiUsnl5Q==";
+        };
     in {
         "aSQn7LjY" = _aSQn7LjY;
         "Gmelz8Dl" = _Gmelz8Dl;
@@ -260,6 +265,7 @@ let
         "wmqmJ6Pz" = _wmqmJ6Pz;
         "SjslP8Lj" = _SjslP8Lj;
         "xGtj1EZK" = _xGtj1EZK;
+        "gUaPy4jZ" = _gUaPy4jZ;
         "fabric-1.19.2" = _IWpENXyP;
         "fabric-1.20.1" = _bfXj7jAJ;
         "fabric-1.20.2" = _3OvxWAbV;
@@ -283,6 +289,7 @@ let
         "fabric-26.1.2" = _xGtj1EZK;
         "fabric-26.2" = _wmqmJ6Pz;
         "fabric-26.3" = _SjslP8Lj;
+        "fabric-26.4" = _gUaPy4jZ;
         "forge-1.19.2" = _IWpENXyP;
         "forge-1.20.1" = _bfXj7jAJ;
         "forge-1.20.2" = _3OvxWAbV;
@@ -304,6 +311,7 @@ let
         "forge-26.1.2" = _xGtj1EZK;
         "forge-26.2" = _wmqmJ6Pz;
         "forge-26.3" = _SjslP8Lj;
+        "forge-26.4" = _gUaPy4jZ;
         "quilt-1.19.2" = _IWpENXyP;
         "quilt-1.20.1" = _bfXj7jAJ;
         "quilt-1.20.2" = _3OvxWAbV;
@@ -327,6 +335,7 @@ let
         "quilt-26.1.2" = _xGtj1EZK;
         "quilt-26.2" = _wmqmJ6Pz;
         "quilt-26.3" = _SjslP8Lj;
+        "quilt-26.4" = _gUaPy4jZ;
         "neoforge-1.20.1" = _bfXj7jAJ;
         "neoforge-1.20.2" = _3OvxWAbV;
         "neoforge-1.20.4" = _vDNZG6Py;
@@ -349,6 +358,7 @@ let
         "neoforge-26.1.2" = _xGtj1EZK;
         "neoforge-26.2" = _wmqmJ6Pz;
         "neoforge-26.3" = _SjslP8Lj;
+        "neoforge-26.4" = _gUaPy4jZ;
         "pkg-1.19.2-1.0-fabric+forge+neo" = _aSQn7LjY;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _Gmelz8Dl;
         "pkg-1.20.2-1.0-fabric+forge+neo" = _bgvKjU6I;
@@ -392,7 +402,8 @@ let
         "pkg-26.2.0-1.7-fabric+forge+neo" = _wmqmJ6Pz;
         "pkg-26.3.0-1.7-fabric+forge+neo" = _SjslP8Lj;
         "pkg-26.1.2-1.7-fabric+forge+neo" = _xGtj1EZK;
-        "default" = _xGtj1EZK;
+        "pkg-26.4.0-1.7-fabric+forge+neo" = _gUaPy4jZ;
+        "default" = _gUaPy4jZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "improved-sign-editing";

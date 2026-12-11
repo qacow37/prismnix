@@ -131,6 +131,11 @@ let
             "file" = "Anti_Cords_Leaker(2).zip";
             "hash" = "sha512-VCESA2VMdWjwBB98C9Lw1Obcv7O+mNFTKqPxD0ixDq1DdyOppggaVVZLtoGZX/2in03VMnL9AKsK8B9ECxbDkg==";
         };
+        _yPmGQcAN = {
+            "id" = "yPmGQcAN";
+            "file" = "Anti_Cords_Leaker.zip";
+            "hash" = "sha512-GyetDwYWDNWmC/okK8EsbK2DKuM+yAyFi3ggCWGL9A4xMH5AUGd+vcg6m5JIJboY49aBOyarCXCyRqEEwb4AeA==";
+        };
     in {
         "P7dVdgRL" = _P7dVdgRL;
         "pAtvmC4d" = _pAtvmC4d;
@@ -158,6 +163,7 @@ let
         "wWleeQfQ" = _wWleeQfQ;
         "jvOsZUdQ" = _jvOsZUdQ;
         "RuBRkub9" = _RuBRkub9;
+        "yPmGQcAN" = _yPmGQcAN;
         "minecraft-1.21.7" = _pAtvmC4d;
         "minecraft-1.21.8" = _pAtvmC4d;
         "minecraft-1.21.11" = _1AqKZSru;
@@ -202,12 +208,13 @@ let
         "minecraft-26.1.2" = _GbIs1OsY;
         "minecraft-26.2" = _RuBRkub9;
         "minecraft-26.3" = _RuBRkub9;
+        "minecraft-26.4" = _yPmGQcAN;
         "pkg-v1.0.0" = _P7dVdgRL;
         "pkg-v1.1.0" = _wWleeQfQ;
         "pkg-V1.1.0" = _GbIs1OsY;
         "pkg-v2.0" = _jvOsZUdQ;
-        "pkg-v2.0.1" = _RuBRkub9;
-        "default" = _RuBRkub9;
+        "pkg-v2.0.1" = _yPmGQcAN;
+        "default" = _yPmGQcAN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anti-cords-leaker";

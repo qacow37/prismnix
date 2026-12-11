@@ -366,6 +366,21 @@ let
             "file" = "torchtoss-neoforge-5.5.0+26.4.jar";
             "hash" = "sha512-tBNPSd448dzg0kPmDupclRmAqjUcEQBF2xlLDEUHU4BtcpNj8TOwaFjXjCjAoBa90/9MphvfxYvuCdXk3Y5ZCg==";
         };
+        _gLhYtJft = {
+            "id" = "gLhYtJft";
+            "file" = "torchtoss-fabric-5.6.0+26.4.jar";
+            "hash" = "sha512-vCJMzfZqtZeOQOqre/rkSxr86hmUev4c2zoPFXJ6bvjsQ9BDAyfwjpUuXs99DpjwDx4dPsB2tDNafztFPvE/RA==";
+        };
+        _UD9bqtu1 = {
+            "id" = "UD9bqtu1";
+            "file" = "torchtoss-forge-5.6.0+26.4.jar";
+            "hash" = "sha512-WNMi6pWGMsyXq3KhB2BZ7Thwutwgm/4LgPp36sQ9e0zbYAo9LCYp16VHy02C6wXyCbz9+/aV0cGSWoR/iVyPgw==";
+        };
+        _RNu7zLpt = {
+            "id" = "RNu7zLpt";
+            "file" = "torchtoss-neoforge-5.6.0+26.4.jar";
+            "hash" = "sha512-EYSbGXczuG0c+ZnU8zEYPXXCIspZ1oicBNBjyTgQ7eqdhY+abKwBI/PmhN24EmY0WfOczUcsBhdhZ0B223wovw==";
+        };
     in {
         "bxLx1bnv" = _bxLx1bnv;
         "YVIg5jON" = _YVIg5jON;
@@ -440,6 +455,9 @@ let
         "FbpUmIuj" = _FbpUmIuj;
         "OQG0Z019" = _OQG0Z019;
         "J1aQ7lQX" = _J1aQ7lQX;
+        "gLhYtJft" = _gLhYtJft;
+        "UD9bqtu1" = _UD9bqtu1;
+        "RNu7zLpt" = _RNu7zLpt;
         "neoforge-1.21.4" = _gaQi8j7n;
         "neoforge-1.21.1" = _FbpUmIuj;
         "neoforge-1.21.5" = _mvTJ8L9U;
@@ -453,7 +471,7 @@ let
         "neoforge-26.1.2" = _sqh8zlVv;
         "neoforge-26.2" = _1JcS2PFI;
         "neoforge-26.3" = _RbErSJHJ;
-        "neoforge-26.4" = _J1aQ7lQX;
+        "neoforge-26.4" = _RNu7zLpt;
         "fabric-1.21.4" = _A8zHLpUz;
         "fabric-1.21.1" = _ecVw9nIS;
         "fabric-1.21.5" = _Z9iznIe4;
@@ -467,7 +485,7 @@ let
         "fabric-26.1.2" = _FqJXkYxn;
         "fabric-26.2" = _C720b3sP;
         "fabric-26.3" = _vjPuqVHC;
-        "fabric-26.4" = _OQG0Z019;
+        "fabric-26.4" = _gLhYtJft;
         "forge-1.21.10" = _B3Z81YS3;
         "forge-26.1" = _UL4Ed9hg;
         "forge-26.1.1" = _XHbTeiNN;
@@ -476,6 +494,7 @@ let
         "forge-1.21.11" = _XRScSucO;
         "forge-26.3" = _97FTL2Kk;
         "forge-1.21.1" = _WltjlFWF;
+        "forge-26.4" = _UD9bqtu1;
         "pkg-1.0.0+1.21.4" = _YVIg5jON;
         "pkg-1.0.1+1.21.4" = _ESosoGpH;
         "pkg-1.1.0+1.21.4" = _VYSPDXvq;
@@ -505,7 +524,8 @@ let
         "pkg-5.4.0+1.21.1" = _v4bkcwom;
         "pkg-5.4.1+1.21.1" = _FbpUmIuj;
         "pkg-5.5.0+26.4" = _J1aQ7lQX;
-        "default" = _J1aQ7lQX;
+        "pkg-5.6.0+26.4" = _RNu7zLpt;
+        "default" = _RNu7zLpt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "torch-toss";

@@ -256,6 +256,16 @@ let
             "file" = "er-1.2.8-forge-1.20.1.jar";
             "hash" = "sha512-dx0y29lI/6SOqB1+uaH2NhsC3iHt1d9jXR3wBLy7t6vttGfNi1OxNHI0XeN+v5xJmWrrI0XAZRAe3qIlS4Knjw==";
         };
+        _Zp6OLjgA = {
+            "id" = "Zp6OLjgA";
+            "file" = "er-1.2.9-neoforge-1.21.1.jar";
+            "hash" = "sha512-cFuKb93gEqqwNGBKpxXNvbgumIOjz494BjjKAl7B/5IicRdjKkxf4D4JcyhWE3xJHxnFOLcVu8p83vUQvjGt7Q==";
+        };
+        _7LOxMqKi = {
+            "id" = "7LOxMqKi";
+            "file" = "er-1.2.9-forge-1.20.1.jar";
+            "hash" = "sha512-cJeOlqI2ga6RHjZaI1ZufKVKIuTO9Q5mvABS6mBkX5eV+T7CZQxwrrmL81A/WhtOKPyKoqrsHlBSL7BtrzuC7w==";
+        };
     in {
         "66qOAzoV" = _66qOAzoV;
         "VTNGC3bQ" = _VTNGC3bQ;
@@ -308,8 +318,10 @@ let
         "SZx72MA0" = _SZx72MA0;
         "c6hLj3WG" = _c6hLj3WG;
         "XkKqKFRL" = _XkKqKFRL;
-        "neoforge-1.21.1" = _c6hLj3WG;
-        "forge-1.20.1" = _XkKqKFRL;
+        "Zp6OLjgA" = _Zp6OLjgA;
+        "7LOxMqKi" = _7LOxMqKi;
+        "neoforge-1.21.1" = _Zp6OLjgA;
+        "forge-1.20.1" = _7LOxMqKi;
         "pkg-1.0.17" = _66qOAzoV;
         "pkg-1.0.18" = _VTNGC3bQ;
         "pkg-1.0.19" = _pjcztaLu;
@@ -337,7 +349,8 @@ let
         "pkg-1.2.6" = _a5P7wgmY;
         "pkg-1.2.7" = _SZx72MA0;
         "pkg-1.2.8" = _XkKqKFRL;
-        "default" = _XkKqKFRL;
+        "pkg-1.2.9" = _7LOxMqKi;
+        "default" = _7LOxMqKi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elemental-reaction";

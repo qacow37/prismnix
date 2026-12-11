@@ -381,6 +381,11 @@ let
             "file" = "automaticdoors-26.3.0-5.2.jar";
             "hash" = "sha512-mAnSfMbRixE5Y6SwNQ6E1MHEMD+h3Z3JExMQAqn6H8TNUAuvQkyDpuAVRN7995Lg00R6WohVdLwsENuW3p8uKQ==";
         };
+        _Duc8x4Hm = {
+            "id" = "Duc8x4Hm";
+            "file" = "automaticdoors-26.4.0-5.2.jar";
+            "hash" = "sha512-NW9E4Giv9MM8DinBOjg9Dmz/CXqfKJn38EGJkEVcazAVCp4ZCTAvw4a34XNdUEwXiWEvcxXTzZxBoOULRXbEJw==";
+        };
     in {
         "b6b20uEe" = _b6b20uEe;
         "lQY3hbcc" = _lQY3hbcc;
@@ -458,6 +463,7 @@ let
         "tV9pn9Ga" = _tV9pn9Ga;
         "jmkkKLHk" = _jmkkKLHk;
         "xL2iU6Xy" = _xL2iU6Xy;
+        "Duc8x4Hm" = _Duc8x4Hm;
         "fabric-1.16.5" = _vKlyto2l;
         "fabric-1.18.2" = _YsmUruO6;
         "fabric-1.19.2" = _WSJAmfTG;
@@ -487,6 +493,7 @@ let
         "fabric-26.1.2" = _jmkkKLHk;
         "fabric-26.2" = _lINIfiJW;
         "fabric-26.3" = _xL2iU6Xy;
+        "fabric-26.4" = _Duc8x4Hm;
         "forge-1.16.5" = _9D06KEyT;
         "forge-1.18.2" = _YsmUruO6;
         "forge-1.19.2" = _WSJAmfTG;
@@ -514,6 +521,7 @@ let
         "forge-26.1.2" = _jmkkKLHk;
         "forge-26.2" = _lINIfiJW;
         "forge-26.3" = _xL2iU6Xy;
+        "forge-26.4" = _Duc8x4Hm;
         "quilt-1.18.2" = _YsmUruO6;
         "quilt-1.19.2" = _WSJAmfTG;
         "quilt-1.19.3" = _asFsxb2M;
@@ -542,6 +550,7 @@ let
         "quilt-26.1.2" = _jmkkKLHk;
         "quilt-26.2" = _lINIfiJW;
         "quilt-26.3" = _xL2iU6Xy;
+        "quilt-26.4" = _Duc8x4Hm;
         "neoforge-1.20.2" = _cc5WwowA;
         "neoforge-1.20.1" = _rPoSpd33;
         "neoforge-1.20.3" = _sHeCkKcs;
@@ -565,6 +574,7 @@ let
         "neoforge-26.1.2" = _jmkkKLHk;
         "neoforge-26.2" = _lINIfiJW;
         "neoforge-26.3" = _xL2iU6Xy;
+        "neoforge-26.4" = _Duc8x4Hm;
         "pkg-1.16.5-2.7-fabric" = _b6b20uEe;
         "pkg-1.18.2-2.7-fabric" = _lQY3hbcc;
         "pkg-1.19.2-2.8-fabric" = _sBEENGlb;
@@ -641,7 +651,8 @@ let
         "pkg-1.21.1-5.2-fabric+forge+neo" = _tV9pn9Ga;
         "pkg-26.1.2-5.2-fabric+forge+neo" = _jmkkKLHk;
         "pkg-26.3.0-5.2-fabric+forge+neo" = _xL2iU6Xy;
-        "default" = _xL2iU6Xy;
+        "pkg-26.4.0-5.2-fabric+forge+neo" = _Duc8x4Hm;
+        "default" = _Duc8x4Hm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "automatic-doors";

@@ -116,6 +116,16 @@ let
             "file" = "brighter-1.2.0.jar";
             "hash" = "sha512-9MP6N0Y2PcGliBR/bLQtGP5LxT3pr6fZJFq0oku03Kbeyu6Zs/iBTDmclE82o6Ct6eVfdTfTrVHzJUrLs2yD/w==";
         };
+        _cFhJymsl = {
+            "id" = "cFhJymsl";
+            "file" = "brighter-1.4.0-26.4.jar";
+            "hash" = "sha512-oknOVNcmlXqLq7KrKdx9lS2JlL3x7CZMHTlvR35ICKcgjieBqoV421n6tfQ+XN4C5CfK6CNa6oetf6s7IjQqqg==";
+        };
+        _LYY66LSN = {
+            "id" = "LYY66LSN";
+            "file" = "brighter-1.3.0.jar";
+            "hash" = "sha512-74HWplFlPim3UM3jVpjJUMkiuFtdHY3dzcjXpW0rzPa2CjNoVgK5vjSn4tID3IyNdx/qcLCT1wkkLsQjvZnsLw==";
+        };
     in {
         "sGEqFCkE" = _sGEqFCkE;
         "sVWY97qV" = _sVWY97qV;
@@ -140,6 +150,8 @@ let
         "gfB0Tngi" = _gfB0Tngi;
         "yzrSDZc2" = _yzrSDZc2;
         "ZbhVSLLF" = _ZbhVSLLF;
+        "cFhJymsl" = _cFhJymsl;
+        "LYY66LSN" = _LYY66LSN;
         "fabric-1.21" = _sGEqFCkE;
         "fabric-1.21.1" = _sVWY97qV;
         "fabric-1.21.2" = _Zsd1mCe7;
@@ -157,11 +169,13 @@ let
         "fabric-26.1.2" = _gz2FSsNM;
         "fabric-26.2" = _6AOy2r4n;
         "fabric-26.3" = _yzrSDZc2;
+        "fabric-26.4" = _cFhJymsl;
         "neoforge-26.1" = _MEkVJ0Nx;
         "neoforge-26.1.1" = _BsYjsK2o;
         "neoforge-26.1.2" = _NFz9Zf3Z;
         "neoforge-26.2" = _gfB0Tngi;
         "neoforge-26.3" = _ZbhVSLLF;
+        "neoforge-26.4" = _LYY66LSN;
         "pkg-1.0.0" = _MEkVJ0Nx;
         "pkg-1.0.1" = _BsYjsK2o;
         "pkg-1.0.2" = _tkMxGz9G;
@@ -181,7 +195,9 @@ let
         "pkg-1.2.0-26.2" = _6AOy2r4n;
         "pkg-1.3.0-26.3" = _yzrSDZc2;
         "pkg-1.2.0-26.3" = _ZbhVSLLF;
-        "default" = _ZbhVSLLF;
+        "pkg-1.4.0-26.4" = _cFhJymsl;
+        "pkg-1.3.0-26.4" = _LYY66LSN;
+        "default" = _LYY66LSN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "brighter";

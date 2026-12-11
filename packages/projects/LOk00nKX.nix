@@ -66,6 +66,16 @@ let
             "file" = "phantomsteps-1.1.0-mc1.19.2-forge.jar";
             "hash" = "sha512-9bWJ0IQj+WzJ9djMH6dmQqZhUjctrrJ2uSSnEuFMPS9OC3bTypyQCRNIoM6hvbVPj9g9qSLhI6dj/Ti3E8HzGQ==";
         };
+        _V6t5M7E1 = {
+            "id" = "V6t5M7E1";
+            "file" = "phantomsteps-1.1.1-mc1.19.2-forge.jar";
+            "hash" = "sha512-86aOpQCjV0Ba6GHlR1Z0LeBcZyVmZEfpxxIv0EglTQaZPU3/k0ZxRylxtyRdaym7kP6mZiGxGS3jikbvTeV6Bg==";
+        };
+        _1jtde2YJ = {
+            "id" = "1jtde2YJ";
+            "file" = "phantomsteps-1.1.1-mc1.20.1-forge.jar";
+            "hash" = "sha512-GyABrXQqYxVcZZDWqqk0GoocAlwDqy09WzU5WJDEM4K6HH2pJ0jfbaVxme4DCXJ/cwL3TkojJdh0718Enm6B8A==";
+        };
     in {
         "lFofIYA7" = _lFofIYA7;
         "HWX68BNo" = _HWX68BNo;
@@ -80,10 +90,12 @@ let
         "VxlUdqmt" = _VxlUdqmt;
         "y8vneOfP" = _y8vneOfP;
         "RUqFE4yb" = _RUqFE4yb;
+        "V6t5M7E1" = _V6t5M7E1;
+        "1jtde2YJ" = _1jtde2YJ;
         "neoforge-1.21.1" = _Fpo4j33X;
         "neoforge-26.3" = _VxlUdqmt;
-        "forge-1.19.2" = _RUqFE4yb;
-        "forge-1.20.1" = _y8vneOfP;
+        "forge-1.19.2" = _V6t5M7E1;
+        "forge-1.20.1" = _1jtde2YJ;
         "pkg-1.0.0" = _lFofIYA7;
         "pkg-1.0.1" = _gEUgwniC;
         "pkg-1.0.2" = _Uqm2oaD9;
@@ -93,7 +105,9 @@ let
         "pkg-1.1.0+mc26.3" = _VxlUdqmt;
         "pkg-1.1.0+mc1.20.1" = _y8vneOfP;
         "pkg-1.1.0+mc1.19.2" = _RUqFE4yb;
-        "default" = _RUqFE4yb;
+        "pkg-1.1.1+mc1.19.2" = _V6t5M7E1;
+        "pkg-1.1.1+mc1.20.1" = _1jtde2YJ;
+        "default" = _1jtde2YJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "someones-there";

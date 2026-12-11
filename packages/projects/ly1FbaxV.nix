@@ -141,6 +141,16 @@ let
             "file" = "air-gap-fix-2.jar";
             "hash" = "sha512-S1RMXsENWNaQhlTWsBz/8CA/b3FYe+cxmEHYzdFFbTZX3uN+KQozrZJtWG/Z32m3M5CGU9wbHztBoaFsSsXeNA==";
         };
+        _3hyQoD9h = {
+            "id" = "3hyQoD9h";
+            "file" = "air-gap-fix-v2-26.4.zip";
+            "hash" = "sha512-nMjh5DCw99tMkSoW4gBWDmeg/bHnds6xDwUZCKT1WaSJV9JZfO1Wihlb+3EewIxBdlL8H4y1P4pcueLM+bh2Xg==";
+        };
+        _oU9CNCl8 = {
+            "id" = "oU9CNCl8";
+            "file" = "air-gap-fix-2.jar";
+            "hash" = "sha512-fzCzlVdYrKK2DM/7nkrhq4C9UrIjx4Q9eqAX9P6o9O4BRqVgrRlpaEb43wZhSaQxFkrskZT2LWKSvGIZ9DxVuQ==";
+        };
     in {
         "Fvq3i8Ks" = _Fvq3i8Ks;
         "zx57kiCe" = _zx57kiCe;
@@ -170,6 +180,8 @@ let
         "bJeQItcf" = _bJeQItcf;
         "lzdLiyhi" = _lzdLiyhi;
         "fwJbzGEN" = _fwJbzGEN;
+        "3hyQoD9h" = _3hyQoD9h;
+        "oU9CNCl8" = _oU9CNCl8;
         "datapack-1.20.2" = _6cN05T5D;
         "datapack-23w40a" = _6cN05T5D;
         "datapack-23w41a" = _6cN05T5D;
@@ -214,6 +226,7 @@ let
         "datapack-1.21.3" = _MVTJgxk1;
         "datapack-26.2" = _V0s6BhXz;
         "datapack-26.3" = _b5FJGRH8;
+        "datapack-26.4" = _3hyQoD9h;
         "fabric-1.20.2" = _h6LJZJU1;
         "fabric-23w40a" = _h6LJZJU1;
         "fabric-23w41a" = _h6LJZJU1;
@@ -258,6 +271,7 @@ let
         "fabric-1.21.3" = _bJeQItcf;
         "fabric-26.2" = _lzdLiyhi;
         "fabric-26.3" = _fwJbzGEN;
+        "fabric-26.4" = _oU9CNCl8;
         "forge-1.20.2" = _h6LJZJU1;
         "forge-23w40a" = _h6LJZJU1;
         "forge-23w41a" = _h6LJZJU1;
@@ -302,6 +316,7 @@ let
         "forge-1.21.3" = _bJeQItcf;
         "forge-26.2" = _lzdLiyhi;
         "forge-26.3" = _fwJbzGEN;
+        "forge-26.4" = _oU9CNCl8;
         "neoforge-1.20.2" = _h6LJZJU1;
         "neoforge-23w40a" = _h6LJZJU1;
         "neoforge-23w41a" = _h6LJZJU1;
@@ -346,6 +361,7 @@ let
         "neoforge-1.21.3" = _bJeQItcf;
         "neoforge-26.2" = _lzdLiyhi;
         "neoforge-26.3" = _fwJbzGEN;
+        "neoforge-26.4" = _oU9CNCl8;
         "quilt-1.20.2" = _h6LJZJU1;
         "quilt-23w40a" = _h6LJZJU1;
         "quilt-23w41a" = _h6LJZJU1;
@@ -390,11 +406,12 @@ let
         "quilt-1.21.3" = _bJeQItcf;
         "quilt-26.2" = _lzdLiyhi;
         "quilt-26.3" = _fwJbzGEN;
+        "quilt-26.4" = _oU9CNCl8;
         "pkg-1" = _9Pw799MJ;
         "pkg-1+mod" = _uQNOsOIk;
-        "pkg-2" = _b5FJGRH8;
-        "pkg-2+mod" = _fwJbzGEN;
-        "default" = _fwJbzGEN;
+        "pkg-2" = _3hyQoD9h;
+        "pkg-2+mod" = _oU9CNCl8;
+        "default" = _oU9CNCl8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "air-gap-fix";

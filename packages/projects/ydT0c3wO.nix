@@ -151,6 +151,26 @@ let
             "file" = "better-wither-skull-rates-1.7.1.jar";
             "hash" = "sha512-vK+F6DMJ9Px/MWUTo/SIbfOTFa40edGKa05olnRiE5hpjIwVk2t1rpdSRXrZe6pGBRDmnUi6BQSoJIbMNfo8hA==";
         };
+        _o1dgoizq = {
+            "id" = "o1dgoizq";
+            "file" = "Better Wither Skull Rates.zip";
+            "hash" = "sha512-Ca7hYxPSkOp2oxE2kP+vkTTBhKK8JFZUr0WRoAU/H5wmx135kXmr1gvHKqPH3rYcuBkWA0HCZgsH69FSpdK7aA==";
+        };
+        _DIg982Ze = {
+            "id" = "DIg982Ze";
+            "file" = "better-wither-skull-rates-1.8.jar";
+            "hash" = "sha512-E5LETy3tZFgHxLiTp54OeHOKASh7mpD6VzRh1c6+/o72K5gdAsu8yFqrOuzHAZkfXLcMuT3gIg+YciQ1ymCXgw==";
+        };
+        _1sxqeg3w = {
+            "id" = "1sxqeg3w";
+            "file" = "Better Wither Skull Rates.zip";
+            "hash" = "sha512-cKs9TMp4nUVjr06MnYHPcy9jS4k7zC29q3C6adjnHW+O+9AtNV2b04H2b2RSYv/7+WhtmG9bi4fEpix/dK4aqA==";
+        };
+        _NhlVxw9i = {
+            "id" = "NhlVxw9i";
+            "file" = "better-wither-skull-rates-1.8.jar";
+            "hash" = "sha512-fwhlqIoqIOqQcFJe/OgW6hICyBsrIbuY51DHi0Ftk1HG26UjKIJSS2LOAbdW/BT0LnWts19DYVu0h/1YtBnvVA==";
+        };
     in {
         "xDwCDL0L" = _xDwCDL0L;
         "wK1J06EZ" = _wK1J06EZ;
@@ -182,7 +202,11 @@ let
         "mfT5iEx4" = _mfT5iEx4;
         "zBfqPysF" = _zBfqPysF;
         "RfKwIFVD" = _RfKwIFVD;
-        "datapack-1.21" = _wK1J06EZ;
+        "o1dgoizq" = _o1dgoizq;
+        "DIg982Ze" = _DIg982Ze;
+        "1sxqeg3w" = _1sxqeg3w;
+        "NhlVxw9i" = _NhlVxw9i;
+        "datapack-1.21" = _1sxqeg3w;
         "datapack-1.21.3" = _oEPOeHhf;
         "datapack-1.21.4" = _acsgUYV1;
         "datapack-1.20.1" = _ja1dSemr;
@@ -196,6 +220,8 @@ let
         "datapack-26.1" = _iM2YmT6w;
         "datapack-26.2" = _KJLQfj41;
         "datapack-26.3" = _zBfqPysF;
+        "datapack-26.4" = _o1dgoizq;
+        "datapack-1.21.1" = _1sxqeg3w;
         "fabric-1.21.4" = _YN3cXwzt;
         "fabric-1.20.1" = _fpy0md8a;
         "fabric-1.21.5" = _IKonkgv1;
@@ -205,10 +231,12 @@ let
         "fabric-1.21.9" = _zlWrNeIg;
         "fabric-1.21.10" = _fElgzneH;
         "fabric-1.21.11" = _F6Xe7Dnd;
-        "fabric-1.21.1" = _iICCLIrt;
+        "fabric-1.21.1" = _NhlVxw9i;
         "fabric-26.1" = _czudpqtX;
         "fabric-26.2" = _jjFpEvNp;
         "fabric-26.3" = _RfKwIFVD;
+        "fabric-26.4" = _DIg982Ze;
+        "fabric-1.21" = _NhlVxw9i;
         "forge-1.21.4" = _YN3cXwzt;
         "forge-1.20.1" = _fpy0md8a;
         "forge-1.21.5" = _IKonkgv1;
@@ -218,18 +246,25 @@ let
         "forge-1.21.9" = _zlWrNeIg;
         "forge-1.21.10" = _fElgzneH;
         "forge-1.21.11" = _F6Xe7Dnd;
-        "forge-1.21.1" = _iICCLIrt;
+        "forge-1.21.1" = _NhlVxw9i;
         "forge-26.1" = _czudpqtX;
         "forge-26.2" = _jjFpEvNp;
         "forge-26.3" = _RfKwIFVD;
+        "forge-26.4" = _DIg982Ze;
+        "forge-1.21" = _NhlVxw9i;
         "neoforge-1.21.10" = _fElgzneH;
         "neoforge-1.21.11" = _F6Xe7Dnd;
-        "neoforge-1.21.1" = _iICCLIrt;
+        "neoforge-1.21.1" = _NhlVxw9i;
         "neoforge-26.1" = _czudpqtX;
         "neoforge-26.2" = _jjFpEvNp;
         "neoforge-26.3" = _RfKwIFVD;
+        "neoforge-26.4" = _DIg982Ze;
+        "neoforge-1.21" = _NhlVxw9i;
         "quilt-26.2" = _jjFpEvNp;
         "quilt-26.3" = _RfKwIFVD;
+        "quilt-26.4" = _DIg982Ze;
+        "quilt-1.21" = _NhlVxw9i;
+        "quilt-1.21.1" = _NhlVxw9i;
         "pkg-1.0" = _xDwCDL0L;
         "pkg-1.1" = _wK1J06EZ;
         "pkg-1.2" = _IKonkgv1;
@@ -245,7 +280,9 @@ let
         "pkg-1.7+mod" = _mfT5iEx4;
         "pkg-1.7.1" = _zBfqPysF;
         "pkg-1.7.1+mod" = _RfKwIFVD;
-        "default" = _RfKwIFVD;
+        "pkg-1.8" = _1sxqeg3w;
+        "pkg-1.8+mod" = _NhlVxw9i;
+        "default" = _NhlVxw9i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-wither-skull-rates";

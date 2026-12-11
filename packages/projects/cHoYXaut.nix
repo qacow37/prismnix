@@ -71,6 +71,11 @@ let
             "file" = "MoreShulkerShells_v1.1.11.jar";
             "hash" = "sha512-bXbARNe9WnBYOdDyqy8IyQM9wtx3lo3SiQ/XJACAB2tR0bb8g6eYYw7669U47J2bITABr2WTuPP16jZFS46IeA==";
         };
+        _OCE4zh2u = {
+            "id" = "OCE4zh2u";
+            "file" = "MoreShulkerShells_v1.1.12.jar";
+            "hash" = "sha512-JF2+mhw6ZcrXwT6VVoa885zyDzBIrzZ66NIyaWYORVyg7Py5rw/VB4qvyNP0Q2+SDaOymWwh73qwoTXPXlWDdQ==";
+        };
     in {
         "5qyR8kKe" = _5qyR8kKe;
         "1afgAFZW" = _1afgAFZW;
@@ -86,6 +91,7 @@ let
         "GEmkad7B" = _GEmkad7B;
         "ziQVDmRt" = _ziQVDmRt;
         "iUxvW3dm" = _iUxvW3dm;
+        "OCE4zh2u" = _OCE4zh2u;
         "bukkit-1.21" = _LfE9iRIj;
         "bukkit-1.21.1" = _LfE9iRIj;
         "bukkit-1.21.2" = _LfE9iRIj;
@@ -103,6 +109,7 @@ let
         "bukkit-26.1.2" = _GEmkad7B;
         "bukkit-26.2" = _ziQVDmRt;
         "bukkit-26.3" = _iUxvW3dm;
+        "bukkit-26.4" = _OCE4zh2u;
         "paper-1.21" = _LfE9iRIj;
         "paper-1.21.1" = _LfE9iRIj;
         "paper-1.21.2" = _LfE9iRIj;
@@ -120,6 +127,7 @@ let
         "paper-26.1.2" = _GEmkad7B;
         "paper-26.2" = _ziQVDmRt;
         "paper-26.3" = _iUxvW3dm;
+        "paper-26.4" = _OCE4zh2u;
         "spigot-1.21" = _LfE9iRIj;
         "spigot-1.21.1" = _LfE9iRIj;
         "spigot-1.21.2" = _LfE9iRIj;
@@ -137,6 +145,7 @@ let
         "spigot-26.1.2" = _GEmkad7B;
         "spigot-26.2" = _ziQVDmRt;
         "spigot-26.3" = _iUxvW3dm;
+        "spigot-26.4" = _OCE4zh2u;
         "folia-1.21" = _LfE9iRIj;
         "folia-1.21.1" = _LfE9iRIj;
         "folia-1.21.2" = _LfE9iRIj;
@@ -154,6 +163,7 @@ let
         "folia-26.1.2" = _GEmkad7B;
         "folia-26.2" = _ziQVDmRt;
         "folia-26.3" = _iUxvW3dm;
+        "folia-26.4" = _OCE4zh2u;
         "pkg-v1.0" = _5qyR8kKe;
         "pkg-v1.0.1" = _1afgAFZW;
         "pkg-v1.1" = _dD9vHNQR;
@@ -168,7 +178,8 @@ let
         "pkg-v1.1.9" = _GEmkad7B;
         "pkg-v1.1.10" = _ziQVDmRt;
         "pkg-v1.1.11" = _iUxvW3dm;
-        "default" = _iUxvW3dm;
+        "pkg-v1.1.12" = _OCE4zh2u;
+        "default" = _OCE4zh2u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-shulker-shells";

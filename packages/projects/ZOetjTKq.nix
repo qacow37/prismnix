@@ -221,6 +221,31 @@ let
             "file" = "adrenaline-debug-fabric-1.21.1-0.1.4.3.jar";
             "hash" = "sha512-IsRpJUrzs3qiCyOaxxMOla/a+O0QsM/lun8wJ4gVQpSCH+qZoxuVOyNcbRMEy4nj06ooDTQzgcfN2N2379skNg==";
         };
+        _DK2TnsCH = {
+            "id" = "DK2TnsCH";
+            "file" = "adrenaline-forge-1.20.1-0.1.4.3.jar";
+            "hash" = "sha512-3OzAo2aHxH+LogJHQH4kfICD/8jqOYEI5QeaLT5O+ygp8ESPTePEul9i5YS5uTfDF+5+foD1pa5OxTcljcEGQg==";
+        };
+        _p1ddjuT2 = {
+            "id" = "p1ddjuT2";
+            "file" = "adrenaline-fabric-1.20.1-0.1.4.3.jar";
+            "hash" = "sha512-pD9cOE9t8NkTMLpaMT3FUpUoJhCu2nCCgaeumHBnVnJSZBaMlWqdPkpLEGqqhaPS3bKQJcx/WYu/kmccwFYL/A==";
+        };
+        _Hvgfm0Rb = {
+            "id" = "Hvgfm0Rb";
+            "file" = "adrenaline-neoforge-1.21.1-0.1.4.3.jar";
+            "hash" = "sha512-+Rr2xgvsPcOrhtdrLGJwGVl0XsjJTfebvzJiD4ltHl2O6Q6l8nh9x8lDVlg4YpKaaDfzNoAktmvX6XIDK+m1Tg==";
+        };
+        _DbH79qLw = {
+            "id" = "DbH79qLw";
+            "file" = "adrenaline-forge-1.21.1-0.1.4.3.jar";
+            "hash" = "sha512-P4vvF26CSJ2CjmmSDayZkvIU5UuLl2euSEBnrmQUPETr6BYK73bSc91cd+pS2aLf7XaE030p50qzRyN9etWH/g==";
+        };
+        _wHlAYL6r = {
+            "id" = "wHlAYL6r";
+            "file" = "adrenaline-fabric-1.21.1-0.1.4.3.jar";
+            "hash" = "sha512-P0C+5XHHygvc7J0+H7n7ZAdgGjv6HLw/6P4wmaQjdJqqh9bSyJyTGmhYmE6L7EN7/LcJHcBEN0cLVhFM9YuTdw==";
+        };
     in {
         "rqWHo2Fu" = _rqWHo2Fu;
         "HlEzMq3Y" = _HlEzMq3Y;
@@ -266,16 +291,21 @@ let
         "uf84qLaA" = _uf84qLaA;
         "qHIUmLiF" = _qHIUmLiF;
         "OFp8RwCr" = _OFp8RwCr;
-        "forge-1.20.1" = _hNVik9ay;
+        "DK2TnsCH" = _DK2TnsCH;
+        "p1ddjuT2" = _p1ddjuT2;
+        "Hvgfm0Rb" = _Hvgfm0Rb;
+        "DbH79qLw" = _DbH79qLw;
+        "wHlAYL6r" = _wHlAYL6r;
+        "forge-1.20.1" = _DK2TnsCH;
         "forge-1.20.2" = _CvwzBVOq;
         "forge-1.20.3" = _CvwzBVOq;
         "forge-1.20.4" = _CvwzBVOq;
         "forge-1.20.5" = _CvwzBVOq;
         "forge-1.20.6" = _CvwzBVOq;
-        "forge-1.21.1" = _qHIUmLiF;
-        "fabric-1.20.1" = _K4bsXJg4;
-        "fabric-1.21.1" = _OFp8RwCr;
-        "neoforge-1.21.1" = _uf84qLaA;
+        "forge-1.21.1" = _DbH79qLw;
+        "fabric-1.20.1" = _p1ddjuT2;
+        "fabric-1.21.1" = _wHlAYL6r;
+        "neoforge-1.21.1" = _Hvgfm0Rb;
         "pkg-0.0.1" = _rqWHo2Fu;
         "pkg-0.0.2" = _HlEzMq3Y;
         "pkg-0.0.3" = _IKjV4U5u;
@@ -296,8 +326,8 @@ let
         "pkg-0.1.4" = _whpTcKno;
         "pkg-0.1.4.1" = _SxhdvZIC;
         "pkg-0.1.4.2" = _f1zzfuFj;
-        "pkg-0.1.4.3" = _OFp8RwCr;
-        "default" = _OFp8RwCr;
+        "pkg-0.1.4.3" = _wHlAYL6r;
+        "default" = _wHlAYL6r;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flys-adrenaline";

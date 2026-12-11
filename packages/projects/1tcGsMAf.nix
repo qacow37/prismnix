@@ -161,6 +161,26 @@ let
             "file" = "spacialspuds-advancements-2.4.jar";
             "hash" = "sha512-D+FK2aybCLRXqeeOBvQkUmU1qXbhw4DrUT5J5rbo8UX7XzRDzRbI3sgzIg8g9OH/JwOOdeD4wBOci/8/W4Co4g==";
         };
+        _5ubNO56T = {
+            "id" = "5ubNO56T";
+            "file" = "Experience More Advancements.zip";
+            "hash" = "sha512-vL4EQvMhdXXJVnybH084xKduRi0Ruw1ywynZVHEkbRhJcu++jJM9jztucXAqRbGMStKqT0BBJoAcy7UB2dNtQg==";
+        };
+        _Epu20tG9 = {
+            "id" = "Epu20tG9";
+            "file" = "spacialspuds-advancements-2.5.jar";
+            "hash" = "sha512-KE5MogdnYpZYbZLzL9dT9cAkp1t7Rnyg3wtvfsNuCfRoqCItYT34KPtBsLsWmbToi8qVLOz6BYtbG0kxiNs0Kw==";
+        };
+        _dVpIXTGb = {
+            "id" = "dVpIXTGb";
+            "file" = "Experience More Advancements.zip";
+            "hash" = "sha512-HgaTqz8O+2ssV2XdoRN4Pdtz0NdzoupyqkyEw71oph5Da6/a5+05JddKat+ezYqMu3fx6v+grmAVTOrrBwe0bg==";
+        };
+        _QV6oU3Vh = {
+            "id" = "QV6oU3Vh";
+            "file" = "spacialspuds-advancements-2.5.jar";
+            "hash" = "sha512-fCs8lQ5OnIvAGStoDSf6ISaxEAySw11vVGbi+6Hp64IPoIUWoivJk1kW6nLbrb9QoXb7yf6vI+YO5cPhmCkDCg==";
+        };
     in {
         "df4pPqrI" = _df4pPqrI;
         "QyK2zAhg" = _QyK2zAhg;
@@ -194,8 +214,12 @@ let
         "QFFWfmaH" = _QFFWfmaH;
         "bBHyTrCp" = _bBHyTrCp;
         "oermCJrf" = _oermCJrf;
-        "datapack-1.21" = _df4pPqrI;
-        "datapack-1.21.1" = _df4pPqrI;
+        "5ubNO56T" = _5ubNO56T;
+        "Epu20tG9" = _Epu20tG9;
+        "dVpIXTGb" = _dVpIXTGb;
+        "QV6oU3Vh" = _QV6oU3Vh;
+        "datapack-1.21" = _dVpIXTGb;
+        "datapack-1.21.1" = _dVpIXTGb;
         "datapack-1.21.2" = _QyK2zAhg;
         "datapack-1.21.3" = _QyK2zAhg;
         "datapack-1.21.4" = _q2IiVMg0;
@@ -211,8 +235,9 @@ let
         "datapack-26.1.2" = _urir4WcD;
         "datapack-26.2" = _2sX2Tgim;
         "datapack-26.3" = _bBHyTrCp;
-        "fabric-1.21" = _34oDcxvA;
-        "fabric-1.21.1" = _34oDcxvA;
+        "datapack-26.4" = _5ubNO56T;
+        "fabric-1.21" = _QV6oU3Vh;
+        "fabric-1.21.1" = _QV6oU3Vh;
         "fabric-1.21.2" = _HP3QlWnb;
         "fabric-1.21.3" = _HP3QlWnb;
         "fabric-1.21.4" = _Cn7oKBpd;
@@ -228,8 +253,9 @@ let
         "fabric-26.1.2" = _VqAngcmu;
         "fabric-26.2" = _vkjVgpKk;
         "fabric-26.3" = _oermCJrf;
-        "forge-1.21" = _34oDcxvA;
-        "forge-1.21.1" = _34oDcxvA;
+        "fabric-26.4" = _Epu20tG9;
+        "forge-1.21" = _QV6oU3Vh;
+        "forge-1.21.1" = _QV6oU3Vh;
         "forge-1.21.2" = _HP3QlWnb;
         "forge-1.21.3" = _HP3QlWnb;
         "forge-1.21.4" = _Cn7oKBpd;
@@ -245,8 +271,9 @@ let
         "forge-26.1.2" = _VqAngcmu;
         "forge-26.2" = _vkjVgpKk;
         "forge-26.3" = _oermCJrf;
-        "neoforge-1.21" = _34oDcxvA;
-        "neoforge-1.21.1" = _34oDcxvA;
+        "forge-26.4" = _Epu20tG9;
+        "neoforge-1.21" = _QV6oU3Vh;
+        "neoforge-1.21.1" = _QV6oU3Vh;
         "neoforge-1.21.2" = _HP3QlWnb;
         "neoforge-1.21.3" = _HP3QlWnb;
         "neoforge-1.21.4" = _Cn7oKBpd;
@@ -262,8 +289,9 @@ let
         "neoforge-26.1.2" = _VqAngcmu;
         "neoforge-26.2" = _vkjVgpKk;
         "neoforge-26.3" = _oermCJrf;
-        "quilt-1.21" = _34oDcxvA;
-        "quilt-1.21.1" = _34oDcxvA;
+        "neoforge-26.4" = _Epu20tG9;
+        "quilt-1.21" = _QV6oU3Vh;
+        "quilt-1.21.1" = _QV6oU3Vh;
         "quilt-1.21.2" = _HP3QlWnb;
         "quilt-1.21.3" = _HP3QlWnb;
         "quilt-1.21.4" = _Cn7oKBpd;
@@ -279,6 +307,7 @@ let
         "quilt-26.1.2" = _VqAngcmu;
         "quilt-26.2" = _vkjVgpKk;
         "quilt-26.3" = _oermCJrf;
+        "quilt-26.4" = _Epu20tG9;
         "pkg-2.0" = _Lz2tlQNA;
         "pkg-2.0+mod" = _ezGWxPW3;
         "pkg-2.1" = _dkmjkRYQ;
@@ -291,7 +320,9 @@ let
         "pkg-2.3+mod" = _QFFWfmaH;
         "pkg-2.4" = _bBHyTrCp;
         "pkg-2.4+mod" = _oermCJrf;
-        "default" = _oermCJrf;
+        "pkg-2.5" = _dVpIXTGb;
+        "pkg-2.5+mod" = _QV6oU3Vh;
+        "default" = _QV6oU3Vh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spacialspuds-advancements";

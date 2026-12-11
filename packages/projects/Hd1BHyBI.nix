@@ -451,6 +451,11 @@ let
             "file" = "ImageOverlay-26.3-1.1.3.jar";
             "hash" = "sha512-VoPdr70vkjvR+MRZxHYNhuBG0gNiKtp5gISoFsGa1m4of7pvK+UWvxXdaQnW8JyGl07dCbY2qFkcjJk5riJt6Q==";
         };
+        _Avnq7rcb = {
+            "id" = "Avnq7rcb";
+            "file" = "ImageOverlay-26.4-1.1.3.jar";
+            "hash" = "sha512-rdsaWHr0H9ja8OEJhrbFG1u9VBasQjCxkoKqx22l47ENfCGdQDtcHoQQ+jp16O2lwFeC7XRgwdHXmiwlYGPOXg==";
+        };
     in {
         "57hQB69I" = _57hQB69I;
         "r6vczKWq" = _r6vczKWq;
@@ -542,6 +547,7 @@ let
         "YGqseMyP" = _YGqseMyP;
         "I7Xk9Ias" = _I7Xk9Ias;
         "w2DtVGdT" = _w2DtVGdT;
+        "Avnq7rcb" = _Avnq7rcb;
         "fabric-1.21.4" = _rDBM5JUi;
         "fabric-1.21.5" = _Nf1ZjwVd;
         "fabric-1.21.3" = _37pMHajR;
@@ -560,6 +566,7 @@ let
         "fabric-26.1.2" = _YGqseMyP;
         "fabric-26.2" = _I7Xk9Ias;
         "fabric-26.3" = _w2DtVGdT;
+        "fabric-26.4" = _Avnq7rcb;
         "pkg-1.0" = _57hQB69I;
         "pkg-1.0.2" = _r6vczKWq;
         "pkg-1.0.3" = _42iFUDPc;
@@ -643,7 +650,8 @@ let
         "pkg-26.1.2-1.1.3" = _YGqseMyP;
         "pkg-26.2-1.1.3" = _I7Xk9Ias;
         "pkg-26.3-1.1.3" = _w2DtVGdT;
-        "default" = _w2DtVGdT;
+        "pkg-26.4-1.1.3" = _Avnq7rcb;
+        "default" = _Avnq7rcb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "imageoverlay";

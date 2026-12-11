@@ -56,6 +56,11 @@ let
             "file" = "reroll_enchants_trades-1.2.jar";
             "hash" = "sha512-lGFTWtA8PX2yu4s8BwyyDQh4HNzZ3SBVEauFJ+ctRFmT9q+YsEOyFBV6V2O658MgPyWbx/zW7IO9b/KnQ9TCWg==";
         };
+        _DiJyxrsj = {
+            "id" = "DiJyxrsj";
+            "file" = "reroll_enchants_trades-neoforge-26.4-1.1.0.jar";
+            "hash" = "sha512-kN8RKPE1DQwmVnUIhsHwO0Fs48vtqKNQuRW1QXGZSY2O7Dya6aTKeNPQuy3/qkBjJ/6ANoU4kyEREorUiAXiYw==";
+        };
     in {
         "LCKOXvQz" = _LCKOXvQz;
         "Fk4rkvGN" = _Fk4rkvGN;
@@ -68,6 +73,7 @@ let
         "AvS7vCyv" = _AvS7vCyv;
         "6jCn9L7m" = _6jCn9L7m;
         "9kQ9uy8I" = _9kQ9uy8I;
+        "DiJyxrsj" = _DiJyxrsj;
         "forge-1.20.1" = _9kQ9uy8I;
         "forge-1.21.1" = _Fk4rkvGN;
         "forge-1.21.11" = _X1hg2r1z;
@@ -78,12 +84,13 @@ let
         "neoforge-26.1.2" = _AvS7vCyv;
         "neoforge-26.2" = _AvS7vCyv;
         "neoforge-26.3" = _6jCn9L7m;
+        "neoforge-26.4" = _DiJyxrsj;
         "pkg-1.0" = _LCKOXvQz;
         "pkg-1.0.0" = _X1hg2r1z;
         "pkg-1.1" = _sljv3hfm;
-        "pkg-1.1.0" = _6jCn9L7m;
+        "pkg-1.1.0" = _DiJyxrsj;
         "pkg-1.2" = _9kQ9uy8I;
-        "default" = _9kQ9uy8I;
+        "default" = _DiJyxrsj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reroll-enchants-and-trades";

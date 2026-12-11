@@ -231,6 +231,21 @@ let
             "file" = "indestructible-blocks-fabric-1.0.5-26.1.2.jar";
             "hash" = "sha512-V4zCeO0kHir5hEc+73A2wpBUob038kw9t6vhkKaCzFduSxjVYumhMOaqjjGPilhs1IXm3v6SUpLWaWU+pl5mJQ==";
         };
+        _djR2r5p9 = {
+            "id" = "djR2r5p9";
+            "file" = "indestructible-blocks-fabric-1.0.5-26.4.jar";
+            "hash" = "sha512-AAIylgHY5N8Au6L1WjoLvN5lXxOo4/OpjXjRyF4SpZjDiqI0Cx5y1/Wqt0+ZbSx7Wp4quf3VQIVU845yaRXrYQ==";
+        };
+        _MNyA1Kcu = {
+            "id" = "MNyA1Kcu";
+            "file" = "indestructible-blocks-neoforge-1.0.5-26.4.jar";
+            "hash" = "sha512-nVU6lXkpEBghayOtTfd0Gd6v44TYQcNTLYrhhPr6MGX0Nsehs+3i8hOgO1uO0FBCNrlNE/ajAhInnqn0ER5Liw==";
+        };
+        _XGi0eerW = {
+            "id" = "XGi0eerW";
+            "file" = "indestructible-blocks-forge-1.0.5-26.4.jar";
+            "hash" = "sha512-SnAaqKyBYHWf65QO5h6hvgk80N6XI4XATDP3KL5ucDc+6YObN6KGVzoBxp596yYQ1ERLqSOGd1AKmMhNEHHkPQ==";
+        };
     in {
         "AAYsZl6x" = _AAYsZl6x;
         "dT9WiqL3" = _dT9WiqL3;
@@ -278,6 +293,9 @@ let
         "ROEU0rvJ" = _ROEU0rvJ;
         "JcwRykEi" = _JcwRykEi;
         "MWGX1vLX" = _MWGX1vLX;
+        "djR2r5p9" = _djR2r5p9;
+        "MNyA1Kcu" = _MNyA1Kcu;
+        "XGi0eerW" = _XGi0eerW;
         "fabric-1.21.1" = _ZjCRrRvH;
         "fabric-1.20.1" = _dfP3PnZQ;
         "fabric-1.21.3" = _HuFNwBDL;
@@ -290,6 +308,7 @@ let
         "fabric-26.1.1" = _DpqyAfDv;
         "fabric-26.1.2" = _MWGX1vLX;
         "fabric-26.2" = _MWGX1vLX;
+        "fabric-26.4" = _djR2r5p9;
         "neoforge-1.21.1" = _SWzsGv5x;
         "neoforge-1.21.3" = _jpDNohXo;
         "neoforge-1.21.4" = _l9HE1sXw;
@@ -301,6 +320,7 @@ let
         "neoforge-26.1.1" = _Gg0ogwEM;
         "neoforge-26.1.2" = _JcwRykEi;
         "neoforge-26.2" = _JcwRykEi;
+        "neoforge-26.4" = _MNyA1Kcu;
         "forge-1.20.1" = _paGbf7jZ;
         "forge-1.21.1" = _VR4WhWJH;
         "forge-1.21.3" = _ryX2ew4g;
@@ -313,6 +333,7 @@ let
         "forge-26.1.1" = _OhOz91Cg;
         "forge-26.1.2" = _ROEU0rvJ;
         "forge-26.2" = _ROEU0rvJ;
+        "forge-26.4" = _XGi0eerW;
         "pkg-1.0.0" = _pWOuNocL;
         "pkg-1.0.1" = _y6RC0FPK;
         "pkg-1.0.2" = _jK56sLjj;
@@ -328,7 +349,10 @@ let
         "pkg-forge-1.0.5-26.1.2" = _ROEU0rvJ;
         "pkg-neoforge-1.0.5-26.1.2" = _JcwRykEi;
         "pkg-fabric-1.0.5-26.1.2" = _MWGX1vLX;
-        "default" = _MWGX1vLX;
+        "pkg-fabric-1.0.5-26.4" = _djR2r5p9;
+        "pkg-neoforge-1.0.5-26.4" = _MNyA1Kcu;
+        "pkg-forge-1.0.5-26.4" = _XGi0eerW;
+        "default" = _XGi0eerW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "indestructible-blocks";

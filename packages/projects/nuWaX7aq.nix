@@ -131,6 +131,11 @@ let
             "file" = "sparetheanimals-3.3.0+mc26.3.jar";
             "hash" = "sha512-P5UUiuRxdlu9Rc8D1L8QSW3gwHDeVBzCSlNJJLCbu2DfvkTOMep2ETjboW7lYlBlkn2nv6QenrEcajsv1MwfoA==";
         };
+        _rMK6d9ml = {
+            "id" = "rMK6d9ml";
+            "file" = "sparetheanimals-3.4.0-mc26.4-data-pack.zip";
+            "hash" = "sha512-2yx0xg2EfgUKIsC8lKh/22GzXkabRpPZbk7DzqwBgkI5sEe0npzyJ4kB7RtrdKLsrH7oZlS43vsyxRuKJbs38Q==";
+        };
     in {
         "Cdo3UV0m" = _Cdo3UV0m;
         "TIBd9V4e" = _TIBd9V4e;
@@ -158,6 +163,7 @@ let
         "imV1I3s8" = _imV1I3s8;
         "LwpFSVZ5" = _LwpFSVZ5;
         "ZEqGNQaV" = _ZEqGNQaV;
+        "rMK6d9ml" = _rMK6d9ml;
         "datapack-1.16" = _Cdo3UV0m;
         "datapack-1.16.1" = _Cdo3UV0m;
         "datapack-1.16.2" = _314JariK;
@@ -195,6 +201,7 @@ let
         "datapack-26.1.2" = _aWKDXDBl;
         "datapack-26.2" = _EM24Je4J;
         "datapack-26.3" = _LwpFSVZ5;
+        "datapack-26.4" = _rMK6d9ml;
         "forge-1.20" = _5UTMECt1;
         "forge-1.20.1" = _5UTMECt1;
         "forge-1.20.2" = _5UTMECt1;
@@ -250,7 +257,8 @@ let
         "pkg-3.1.0+mc26.1" = _k8mb9t52;
         "pkg-3.2.0+mc26.2" = _imV1I3s8;
         "pkg-3.3.0+mc26.3" = _ZEqGNQaV;
-        "default" = _ZEqGNQaV;
+        "pkg-3.4.0+mc26.4" = _rMK6d9ml;
+        "default" = _rMK6d9ml;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spare-the-animals";

@@ -51,6 +51,11 @@ let
             "file" = "tankstorage-1.1.1+1.21.jar";
             "hash" = "sha512-cqBabBuYEp0ZxNnBAVmdO8IX63LLy8/8M+koeIEir7AsCf6hfHxJq76haeZ3L1Z+1thdshUsbNy5OHN8WM+Okg==";
         };
+        _VMN8SnnQ = {
+            "id" = "VMN8SnnQ";
+            "file" = "tankstorage-1.1.2+1.21.jar";
+            "hash" = "sha512-hyxF0IX7HHI1vgRDVXEZdcHKYmpXWjLIMpnKtlm8Z+RAgF9CMjsMum+jON3kCl+k1OpWlOX8wn7U5nTuox8w7Q==";
+        };
     in {
         "lOo7TarD" = _lOo7TarD;
         "LhPgbvus" = _LhPgbvus;
@@ -62,9 +67,10 @@ let
         "KG1Hj6K0" = _KG1Hj6K0;
         "ZwAlbCkm" = _ZwAlbCkm;
         "uYBoEv1K" = _uYBoEv1K;
+        "VMN8SnnQ" = _VMN8SnnQ;
         "fabric-1.20.1" = _zZyTdM4c;
         "neoforge-1.21" = _KG1Hj6K0;
-        "neoforge-1.21.1" = _uYBoEv1K;
+        "neoforge-1.21.1" = _VMN8SnnQ;
         "pkg-0.1.0+1.20.1" = _lOo7TarD;
         "pkg-1.0.0+1.21" = _LhPgbvus;
         "pkg-1.0.1+1.21" = _mXsV7fq3;
@@ -75,7 +81,8 @@ let
         "pkg-1.0.4+1.21" = _KG1Hj6K0;
         "pkg-1.1.0+1.21" = _ZwAlbCkm;
         "pkg-1.1.1+1.21" = _uYBoEv1K;
-        "default" = _uYBoEv1K;
+        "pkg-1.1.2+1.21" = _VMN8SnnQ;
+        "default" = _VMN8SnnQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tank-storage";

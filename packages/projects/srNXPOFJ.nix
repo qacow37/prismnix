@@ -2486,6 +2486,21 @@ let
             "file" = "cp_lib-5.1.9-beta-neoforge-26.2.jar";
             "hash" = "sha512-x7XC1jyRHzBx/DYUtE5GgpbyQA4bIyEzRs0Mi+L24TajbMQlVK5jwZ3RxgPrjc3mx+N0gkgSGjeBOJVJnIvfzA==";
         };
+        _diCQa1p9 = {
+            "id" = "diCQa1p9";
+            "file" = "cp_lib-5.1.9-beta-fabric-26.4.jar";
+            "hash" = "sha512-AT17vbqIWSfBVAX3rTTDi8pXLmsHWDUyvo9dNqG/ZZQemAuPASbaNjfL5ZwHnae/gWFugxc84ncBSWJO+ZdPqg==";
+        };
+        _L3zQ3NVh = {
+            "id" = "L3zQ3NVh";
+            "file" = "cp_lib-5.1.9-beta-neoforge-1.21.10.jar";
+            "hash" = "sha512-Qi1XAT5qufgqg5a9uEYdGlIrmZfT+ArKzKM3dv63vhHe7isTCtfAV1GweqnqKAK5K2L3qZhvbeM2+3yQfJxaMg==";
+        };
+        _PmYwou7v = {
+            "id" = "PmYwou7v";
+            "file" = "cp_lib-5.1.11-beta-fabric-26.4.jar";
+            "hash" = "sha512-WTaJw4gKIO5JFdJnmNXC/aAbumg4xrs1+x3OEnf/UW/QKujdKAsmTAM4Anl/kzfjJttW5qYIPEf4Pwdz7nb5AQ==";
+        };
     in {
         "U3i96tXQ" = _U3i96tXQ;
         "FHBio7se" = _FHBio7se;
@@ -2984,6 +2999,9 @@ let
         "FXBHVpVT" = _FXBHVpVT;
         "qGum9tnB" = _qGum9tnB;
         "tlmV3FPO" = _tlmV3FPO;
+        "diCQa1p9" = _diCQa1p9;
+        "L3zQ3NVh" = _L3zQ3NVh;
+        "PmYwou7v" = _PmYwou7v;
         "forge-1.20.1" = _BuYqDf7Z;
         "forge-1.19.4" = _Ha12aOrd;
         "forge-1.19.2" = _JO1AodyB;
@@ -3007,6 +3025,8 @@ let
         "neoforge-1.20.1" = _Y082UbmO;
         "neoforge-26.2" = _tlmV3FPO;
         "neoforge-26.3" = _p0LYTXm2;
+        "neoforge-1.21.10" = _L3zQ3NVh;
+        "neoforge-1.21.9" = _L3zQ3NVh;
         "fabric-1.21.6" = _w8w8nKlr;
         "fabric-1.21.7" = _w8w8nKlr;
         "fabric-1.21.8" = _w8w8nKlr;
@@ -3019,6 +3039,7 @@ let
         "fabric-1.21.1" = _jbNIAqkt;
         "fabric-1.20.1" = _fK1NbOR0;
         "fabric-1.20" = _fK1NbOR0;
+        "fabric-26.4" = _PmYwou7v;
         "quilt-1.21.6" = _w8w8nKlr;
         "quilt-1.21.7" = _w8w8nKlr;
         "quilt-1.21.8" = _w8w8nKlr;
@@ -3031,6 +3052,7 @@ let
         "quilt-1.21.1" = _jbNIAqkt;
         "quilt-1.20.1" = _fK1NbOR0;
         "quilt-1.20" = _fK1NbOR0;
+        "quilt-26.4" = _PmYwou7v;
         "pkg-0.1" = _U3i96tXQ;
         "pkg-25w38a-1201" = _FHBio7se;
         "pkg-25w38b-1201" = _iI459YAa;
@@ -3249,9 +3271,10 @@ let
         "pkg-5.1.6-beta" = _7wFnGZoE;
         "pkg-5.1.7-beta" = _FJmWhuih;
         "pkg-5.1.8-beta" = _NXyWiwR7;
-        "pkg-5.1.9-beta" = _tlmV3FPO;
+        "pkg-5.1.9-beta" = _L3zQ3NVh;
         "pkg-5.1.10-beta" = _qGum9tnB;
-        "default" = _tlmV3FPO;
+        "pkg-5.1.11-beta" = _PmYwou7v;
+        "default" = _PmYwou7v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "croparium";

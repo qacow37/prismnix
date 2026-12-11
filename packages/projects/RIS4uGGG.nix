@@ -661,6 +661,16 @@ let
             "file" = "simple_chess-neoforge-1.21.1-1.2.2.jar";
             "hash" = "sha512-1bATtGA11ax+UT/mgiT2ZA9iiRq2LSxw+cBdpCX1wWxaU2pmtBD/pL5PtpAaNQfEyxIUAK/5Xqsc71p1bbaGWg==";
         };
+        _ORw3N6e8 = {
+            "id" = "ORw3N6e8";
+            "file" = "simple_chess-fabric-26.4-1.2.2.jar";
+            "hash" = "sha512-1OX/j+03tkjnF2JVxCDpj61ZmmMxNBzkCY57BM7Poz0pCgO+OsTd+LHCvKxQUoDAU97pzq3iblDwqMb68TsfUA==";
+        };
+        _9i4o153M = {
+            "id" = "9i4o153M";
+            "file" = "simple_chess-neoforge-26.4-1.2.2.jar";
+            "hash" = "sha512-0M4R0DFtCPuXJPGrNoosn/B1Mimk45VhxjgglccmHqpkyBufXJ3iX91pkw8fuT8i5zT6Wy8RxxUqoa7+pES+ow==";
+        };
     in {
         "5WhP9IzG" = _5WhP9IzG;
         "9XBzaSpG" = _9XBzaSpG;
@@ -794,6 +804,8 @@ let
         "FhDzjuUI" = _FhDzjuUI;
         "xuRI85Ds" = _xuRI85Ds;
         "ptKfts4q" = _ptKfts4q;
+        "ORw3N6e8" = _ORw3N6e8;
+        "9i4o153M" = _9i4o153M;
         "neoforge-26.2" = _rUsWXrqG;
         "neoforge-1.21.1" = _ptKfts4q;
         "neoforge-1.21" = _90855Maj;
@@ -814,6 +826,7 @@ let
         "neoforge-1.20.5" = _XGgYYU0b;
         "neoforge-1.20.4" = _oOXxCtsv;
         "neoforge-26.3" = _36fmAifX;
+        "neoforge-26.4" = _9i4o153M;
         "fabric-26.1" = _1E5b8Q3J;
         "fabric-26.1.1" = _1E5b8Q3J;
         "fabric-26.1.2" = _1E5b8Q3J;
@@ -843,6 +856,7 @@ let
         "fabric-1.19.1" = _pdoEOgjL;
         "fabric-1.19" = _Z8rqVAM4;
         "fabric-26.3" = _k4vSZ875;
+        "fabric-26.4" = _ORw3N6e8;
         "forge-1.20.4" = _oOXxCtsv;
         "pkg-1.0.0" = _9XBzaSpG;
         "pkg-1.1.0" = _2HaXZaGE;
@@ -916,8 +930,8 @@ let
         "pkg-fabric-1.21.10-1.2.1" = _PZjiiSkH;
         "pkg-fabric-1.21.11-1.2.1" = _OOnCfmqx;
         "pkg-fabric-26.1-1.2.1" = _egj95kyY;
-        "pkg-1.2.2" = _ptKfts4q;
-        "default" = _ptKfts4q;
+        "pkg-1.2.2" = _9i4o153M;
+        "default" = _9i4o153M;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple_chess";

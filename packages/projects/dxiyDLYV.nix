@@ -101,6 +101,16 @@ let
             "file" = "vanilla-fireflies-5.1.jar";
             "hash" = "sha512-30PqJiJR8KNSJqYSyiKCkHcVwruNZ2sZkTs0P5xBYG/24zH1j+HM93hhfKmFQAqrlTOZyWlWS1QwxC6Disg4Cg==";
         };
+        _dPMjerPc = {
+            "id" = "dPMjerPc";
+            "file" = "Vanilla Fireflies.zip";
+            "hash" = "sha512-oQRq2N0tRqSxXl+c6fAlAcIwg2bU03ryg/C2aevWLk9r11B64gEC9NX2Z9bZhJwUiogBdmMDwZjbwf1wkfG07g==";
+        };
+        _CGqiBKDM = {
+            "id" = "CGqiBKDM";
+            "file" = "vanilla-fireflies-5.1.1.jar";
+            "hash" = "sha512-2aPLEeZSjr+P4LMHRDArzVIfVk5j6l0xrATK7WZO3+8hzamHP7pwEhVggJzLc6BvSYtJpQRRA8ZWWNzq00RtxA==";
+        };
     in {
         "FNjUgOrs" = _FNjUgOrs;
         "dMjeajkd" = _dMjeajkd;
@@ -122,6 +132,8 @@ let
         "34zcHVAX" = _34zcHVAX;
         "yCnXtp6t" = _yCnXtp6t;
         "f9FE4diA" = _f9FE4diA;
+        "dPMjerPc" = _dPMjerPc;
+        "CGqiBKDM" = _CGqiBKDM;
         "datapack-1.20.6" = _FNjUgOrs;
         "datapack-1.21" = _1VK9PGZr;
         "datapack-1.21.1" = _1VK9PGZr;
@@ -140,6 +152,7 @@ let
         "datapack-1.21.6" = _icHfTnyx;
         "datapack-26.2" = _GIUDa8TR;
         "datapack-26.3" = _yCnXtp6t;
+        "datapack-26.4" = _dPMjerPc;
         "fabric-1.20.6" = _dMjeajkd;
         "fabric-1.21" = _5qSXJH5D;
         "fabric-1.21.1" = _5qSXJH5D;
@@ -159,6 +172,7 @@ let
         "fabric-1.21.6" = _1ruBBmYy;
         "fabric-26.2" = _34zcHVAX;
         "fabric-26.3" = _f9FE4diA;
+        "fabric-26.4" = _CGqiBKDM;
         "quilt-1.20.6" = _dMjeajkd;
         "quilt-1.21" = _5qSXJH5D;
         "quilt-1.21.1" = _5qSXJH5D;
@@ -178,6 +192,7 @@ let
         "quilt-1.21.6" = _1ruBBmYy;
         "quilt-26.2" = _34zcHVAX;
         "quilt-26.3" = _f9FE4diA;
+        "quilt-26.4" = _CGqiBKDM;
         "forge-1.21" = _5qSXJH5D;
         "forge-1.21.1" = _5qSXJH5D;
         "forge-1.21.2" = _5qSXJH5D;
@@ -196,6 +211,7 @@ let
         "forge-1.21.6" = _1ruBBmYy;
         "forge-26.2" = _34zcHVAX;
         "forge-26.3" = _f9FE4diA;
+        "forge-26.4" = _CGqiBKDM;
         "neoforge-1.21" = _5qSXJH5D;
         "neoforge-1.21.1" = _5qSXJH5D;
         "neoforge-1.21.2" = _5qSXJH5D;
@@ -214,6 +230,7 @@ let
         "neoforge-1.21.6" = _1ruBBmYy;
         "neoforge-26.2" = _34zcHVAX;
         "neoforge-26.3" = _f9FE4diA;
+        "neoforge-26.4" = _CGqiBKDM;
         "pkg-1.0" = _FNjUgOrs;
         "pkg-1.0+mod" = _dMjeajkd;
         "pkg-1.0.1" = _X6BtKB9x;
@@ -234,7 +251,9 @@ let
         "pkg-5.0+mod" = _34zcHVAX;
         "pkg-5.1" = _yCnXtp6t;
         "pkg-5.1+mod" = _f9FE4diA;
-        "default" = _f9FE4diA;
+        "pkg-5.1.1" = _dPMjerPc;
+        "pkg-5.1.1+mod" = _CGqiBKDM;
+        "default" = _CGqiBKDM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-fireflies";

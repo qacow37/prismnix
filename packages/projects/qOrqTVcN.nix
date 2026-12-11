@@ -31,6 +31,16 @@ let
             "file" = "ride-dash-airbikes-0.3.0.jar";
             "hash" = "sha512-+M5nDmXzXmz5s76chndhkrNk5oOVfhwBWbeDAru6tbtJ8ArS/AqTdwcYI5ZuuRmF7xtWMLDYrVtZaPBuyEFw+Q==";
         };
+        _SX2Ih8gB = {
+            "id" = "SX2Ih8gB";
+            "file" = "rida_0.4.0.zip";
+            "hash" = "sha512-w4nD77b/umVr0336mw7bj+hb1r5io6QRLV05fEAracdGZ1C5r/hZykzwnZjJlF5+eabC79j5hIro2OS9fkLuTw==";
+        };
+        _eQlvlGFy = {
+            "id" = "eQlvlGFy";
+            "file" = "ride-dash-airbikes-0.4.0.jar";
+            "hash" = "sha512-nbxQKzcx+wex2sgoiJVyAMgYhKZETcc95Cm1P1A14EQz61e5qXcaU2JsWodTtzI/aN4atCCOybPfER356zmIwA==";
+        };
     in {
         "dSy9w9XT" = _dSy9w9XT;
         "PEMX1YBK" = _PEMX1YBK;
@@ -38,28 +48,37 @@ let
         "pF6QHXJN" = _pF6QHXJN;
         "aRdU4m61" = _aRdU4m61;
         "jEKbozZR" = _jEKbozZR;
+        "SX2Ih8gB" = _SX2Ih8gB;
+        "eQlvlGFy" = _eQlvlGFy;
         "datapack-1.21.11" = _dSy9w9XT;
         "datapack-26.2" = _qQUeILny;
         "datapack-26.3" = _aRdU4m61;
+        "datapack-26.4" = _SX2Ih8gB;
         "fabric-1.21.11" = _PEMX1YBK;
         "fabric-26.2" = _pF6QHXJN;
         "fabric-26.3" = _jEKbozZR;
+        "fabric-26.4" = _eQlvlGFy;
         "forge-1.21.11" = _PEMX1YBK;
         "forge-26.2" = _pF6QHXJN;
         "forge-26.3" = _jEKbozZR;
+        "forge-26.4" = _eQlvlGFy;
         "neoforge-1.21.11" = _PEMX1YBK;
         "neoforge-26.2" = _pF6QHXJN;
         "neoforge-26.3" = _jEKbozZR;
+        "neoforge-26.4" = _eQlvlGFy;
         "quilt-1.21.11" = _PEMX1YBK;
         "quilt-26.2" = _pF6QHXJN;
         "quilt-26.3" = _jEKbozZR;
+        "quilt-26.4" = _eQlvlGFy;
         "pkg-0.1.0" = _dSy9w9XT;
         "pkg-0.1.0+mod" = _PEMX1YBK;
         "pkg-0.2.0" = _qQUeILny;
         "pkg-0.2.0+mod" = _pF6QHXJN;
         "pkg-0.3.0" = _aRdU4m61;
         "pkg-0.3.0+mod" = _jEKbozZR;
-        "default" = _jEKbozZR;
+        "pkg-0.4.0" = _SX2Ih8gB;
+        "pkg-0.4.0+mod" = _eQlvlGFy;
+        "default" = _eQlvlGFy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ride-dash-airbikes";

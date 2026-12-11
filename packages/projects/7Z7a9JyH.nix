@@ -361,6 +361,16 @@ let
             "file" = "prometheus-neoforge-26.3-1.2.5.jar";
             "hash" = "sha512-/MNEZs5bOfwAU5VKsyy6UUKKecPe4nznbgUL7c7EENCwpVdSNKf7o2Hh/SPUqlIk9oJT7kor1DOvwirAmo6O9Q==";
         };
+        _iFj0HHJr = {
+            "id" = "iFj0HHJr";
+            "file" = "prometheus-fabric-26.4-1.2.5.jar";
+            "hash" = "sha512-P6w1iS8cZjLt/QQ6CAD8vARMM9zKijAD2x6uh1B45mQ49NSdYPXwhFzxdDwwHf+BGHJboNjWZIHuqDDZhXU1KA==";
+        };
+        _ruWTx3r2 = {
+            "id" = "ruWTx3r2";
+            "file" = "prometheus-neoforge-26.4-1.2.5.jar";
+            "hash" = "sha512-BKdaGu+Wl3vgd6BkmCrlG/x8mxlceu0IKC/q93rBiBapVM/vWFTvVClSpAg9ztU22kNM46MxnUwFwol3Xik5Lw==";
+        };
     in {
         "kh4RKoX4" = _kh4RKoX4;
         "OosqCOIp" = _OosqCOIp;
@@ -434,6 +444,8 @@ let
         "zedA2rPJ" = _zedA2rPJ;
         "YMP6hu6G" = _YMP6hu6G;
         "ztcRKfu8" = _ztcRKfu8;
+        "iFj0HHJr" = _iFj0HHJr;
+        "ruWTx3r2" = _ruWTx3r2;
         "neoforge-1.21" = _sGtURzAz;
         "neoforge-1.21.1" = _zedA2rPJ;
         "neoforge-1.21.6" = _X1NizI18;
@@ -446,6 +458,7 @@ let
         "neoforge-26.1.2" = _Is5lqplQ;
         "neoforge-26.2" = _orW6oGNx;
         "neoforge-26.3" = _ztcRKfu8;
+        "neoforge-26.4" = _ruWTx3r2;
         "fabric-1.21" = _4LXAY72L;
         "fabric-1.21.1" = _qVmpy9CO;
         "fabric-1.21.6" = _HMWqgE5Z;
@@ -458,6 +471,7 @@ let
         "fabric-26.1.2" = _Z1OpPHuo;
         "fabric-26.2" = _3U8piTZS;
         "fabric-26.3" = _YMP6hu6G;
+        "fabric-26.4" = _iFj0HHJr;
         "pkg-1.0.0" = _XQ4Gp8RT;
         "pkg-1.1.0" = _7dEA44p0;
         "pkg-1.1.1" = _IrcKtVnB;
@@ -467,8 +481,8 @@ let
         "pkg-1.2.2" = _ImEiW2kx;
         "pkg-1.2.3" = _lNGpEeIq;
         "pkg-1.2.4" = _anOFZAK6;
-        "pkg-1.2.5" = _ztcRKfu8;
-        "default" = _ztcRKfu8;
+        "pkg-1.2.5" = _ruWTx3r2;
+        "default" = _ruWTx3r2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "prometheus-api";

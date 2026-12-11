@@ -226,6 +226,16 @@ let
             "file" = "resizeablesubtitles-neoforge-26.3-1.1.1.jar";
             "hash" = "sha512-kgb3nq5ycaJuIW6zt7KMoD6gCmNdtnNzhpRRHVUq5Myx9ewlGuBRDFcELTANvYF2mxAVYKLlfEFU7PCRmUELbQ==";
         };
+        _zlFF9iEw = {
+            "id" = "zlFF9iEw";
+            "file" = "resizeablesubtitles-fabric-26.4-1.1.1.jar";
+            "hash" = "sha512-JjN2Li0Qln/bRlfOALzGoSqeWLBVa+8Sw2q+TdwUnIUePRr4HesAZPyEbPlasfiydWNo+q/DUAEdORVpFjeVvA==";
+        };
+        _wkVtk7wm = {
+            "id" = "wkVtk7wm";
+            "file" = "resizeablesubtitles-neoforge-26.4-1.1.1.jar";
+            "hash" = "sha512-9g0OeRNXtNDKkdOCX8viDfy6y4L5PIt4SLX9RtVt9m9g1EiA/x5ZnIBvuyrsWTrQK3tG0SdCXJPSir7DQis6kg==";
+        };
     in {
         "HlKlrHZp" = _HlKlrHZp;
         "tO9zqCcb" = _tO9zqCcb;
@@ -272,6 +282,8 @@ let
         "8tdKGnEH" = _8tdKGnEH;
         "MQ03Ynl6" = _MQ03Ynl6;
         "ksjzVeMZ" = _ksjzVeMZ;
+        "zlFF9iEw" = _zlFF9iEw;
+        "wkVtk7wm" = _wkVtk7wm;
         "fabric-1.20.1" = _1RN4kVSj;
         "fabric-1.21.1" = _7H5uN6Xt;
         "fabric-1.21.11" = _qoXSP4Y6;
@@ -280,6 +292,7 @@ let
         "fabric-26.2" = _g2Fhz2nO;
         "fabric-1.19.2" = _5blTCmo2;
         "fabric-26.3" = _TjvJ9LHD;
+        "fabric-26.4" = _zlFF9iEw;
         "forge-1.19.2" = _g0iHn1pp;
         "forge-1.20.1" = _c5KzNlmi;
         "forge-1.21.1" = _Bis9GWwb;
@@ -290,10 +303,11 @@ let
         "neoforge-26.1" = _Hb03MHV7;
         "neoforge-26.2" = _MQ03Ynl6;
         "neoforge-26.3" = _ksjzVeMZ;
+        "neoforge-26.4" = _wkVtk7wm;
         "pkg-1.0.0" = _zKAsAA45;
         "pkg-1.1.0" = _nSpDUMhW;
-        "pkg-1.1.1" = _ksjzVeMZ;
-        "default" = _ksjzVeMZ;
+        "pkg-1.1.1" = _wkVtk7wm;
+        "default" = _wkVtk7wm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "resizeablesubtitles";

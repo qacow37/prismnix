@@ -146,6 +146,11 @@ let
             "file" = "RandomTeleporter-0.5.4 mc26.3.jar";
             "hash" = "sha512-ZZ5brB2okdAV7LREf+0QA7dmfnaqlMz6a6iaBRqywbOtKrh7idXYA7vqwO1x6lvtcO4+jns3LDE/gikeTKNJwg==";
         };
+        _hsYWMEj1 = {
+            "id" = "hsYWMEj1";
+            "file" = "RandomTeleporter-0.5.5 mc26.4.jar";
+            "hash" = "sha512-pU3UGG85BSzEu5KA9sVbEc8lbXStdKeSR0lQdvQR7j0oX9bpkwtCO4+hnq/khzQWegKTeaS5ojUjrk91ehsCEw==";
+        };
     in {
         "z2SoYzRp" = _z2SoYzRp;
         "tZQasLeQ" = _tZQasLeQ;
@@ -176,6 +181,7 @@ let
         "Wo26WicS" = _Wo26WicS;
         "CtvWJbvv" = _CtvWJbvv;
         "B3zXoLy1" = _B3zXoLy1;
+        "hsYWMEj1" = _hsYWMEj1;
         "fabric-1.20.4" = _qLecs1Kz;
         "fabric-1.20.5" = _qLecs1Kz;
         "fabric-1.20.6" = _qLecs1Kz;
@@ -196,6 +202,7 @@ let
         "fabric-26.1.2" = _P3P04OWX;
         "fabric-26.2" = _CtvWJbvv;
         "fabric-26.3" = _B3zXoLy1;
+        "fabric-26.4" = _hsYWMEj1;
         "pkg-0.2.1" = _z2SoYzRp;
         "pkg-0.2.2" = _tZQasLeQ;
         "pkg-0.2.3" = _xjEzb3zI;
@@ -214,7 +221,8 @@ let
         "pkg-0.5.2" = _8qOvoa9K;
         "pkg-0.5.3" = _Wo26WicS;
         "pkg-0.5.4" = _B3zXoLy1;
-        "default" = _B3zXoLy1;
+        "pkg-0.5.5" = _hsYWMEj1;
+        "default" = _hsYWMEj1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "randomteleporter";

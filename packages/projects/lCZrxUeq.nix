@@ -46,6 +46,11 @@ let
             "file" = "containeritemfinder-0.2.jar";
             "hash" = "sha512-c7I6HWXuLTmK1DhmGsSUpPisXVorbwvaX1Pcj/Zv+gxwuz2bzQ6Akvu2kFEV+gJe785nBPpPISI3NLJt7P4c5A==";
         };
+        _Q4eR2T01 = {
+            "id" = "Q4eR2T01";
+            "file" = "containeritemfinder-0.2.jar";
+            "hash" = "sha512-cp2EAenNOrifTb+w5KjNDtDmbNYzNtnGUHZ7KFB8MtNeBLaLes6Y7uPrR5/gL/2RZIfWu6XZsKTY37S7D6PhNw==";
+        };
     in {
         "OVWIyZSp" = _OVWIyZSp;
         "6pGLFS81" = _6pGLFS81;
@@ -56,6 +61,7 @@ let
         "88MNzlwt" = _88MNzlwt;
         "UeGlj2Gk" = _UeGlj2Gk;
         "rl4tV4de" = _rl4tV4de;
+        "Q4eR2T01" = _Q4eR2T01;
         "fabric-1.21.5" = _OVWIyZSp;
         "fabric-1.21.7" = _M7JwYQQH;
         "fabric-1.21.8" = _M7JwYQQH;
@@ -64,12 +70,13 @@ let
         "fabric-1.21.11" = _KjwXHw8u;
         "fabric-26.1.2" = _88MNzlwt;
         "fabric-26.3" = _rl4tV4de;
+        "fabric-26.4" = _Q4eR2T01;
         "datapack-1.21.7" = _IFbf3UD6;
         "datapack-1.21.8" = _IFbf3UD6;
         "pkg-0.1" = _6pGLFS81;
         "pkg-0.2" = _UeGlj2Gk;
-        "pkg-0.2.f1" = _rl4tV4de;
-        "default" = _rl4tV4de;
+        "pkg-0.2.f1" = _Q4eR2T01;
+        "default" = _Q4eR2T01;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cif";

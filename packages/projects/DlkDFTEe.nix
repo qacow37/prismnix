@@ -136,6 +136,11 @@ let
             "file" = "simplegrinder-26_3.2.jar";
             "hash" = "sha512-iKjFHC1DJC3nd2PylWSyZnwtzOpas+TqaMU7Rp1EoONGs20Y0BRdzErVHpKDgge1mQlg/fJNaCLPx9rGXrwolw==";
         };
+        _8hrxtBhn = {
+            "id" = "8hrxtBhn";
+            "file" = "simplegrinder-1.0.0.jar";
+            "hash" = "sha512-qw3pSb3TyC98IWMzrCcBWoMnk+ZWOjjph727WE8auPFNT4pK5NZhn9/5WNY+gtLBbNMnJCNKpx1X3+vf7AKu3Q==";
+        };
     in {
         "lvA7GdqJ" = _lvA7GdqJ;
         "HWhaVjAq" = _HWhaVjAq;
@@ -164,6 +169,7 @@ let
         "gutQSLPX" = _gutQSLPX;
         "UeGdEWZM" = _UeGdEWZM;
         "fcYHj1n9" = _fcYHj1n9;
+        "8hrxtBhn" = _8hrxtBhn;
         "forge-1.18.2" = _lvA7GdqJ;
         "forge-1.19.4" = _HWhaVjAq;
         "forge-1.20" = _3MBklAKk;
@@ -186,6 +192,7 @@ let
         "neoforge-26.1.2" = _gutQSLPX;
         "neoforge-26.2" = _UeGdEWZM;
         "neoforge-26.3" = _fcYHj1n9;
+        "neoforge-26.4" = _8hrxtBhn;
         "pkg-0.2" = _lvA7GdqJ;
         "pkg-2.0" = _HWhaVjAq;
         "pkg-1.0.0" = _UVd9CIIz;
@@ -195,7 +202,8 @@ let
         "pkg-0.3" = _QIOAZjrr;
         "pkg-26_1.4" = _UeGdEWZM;
         "pkg-26_3" = _fcYHj1n9;
-        "default" = _fcYHj1n9;
+        "pkg-26_4" = _8hrxtBhn;
+        "default" = _8hrxtBhn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplegrinder";

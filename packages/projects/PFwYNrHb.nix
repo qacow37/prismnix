@@ -961,6 +961,16 @@ let
             "file" = "ArmorPoser-neoforge-26.4-17.0.0.jar";
             "hash" = "sha512-evsxaFjkTzjHyD2d+Hqj3uG7UcQlHTG/7hlfLnM6wJ9R2udDqBCsu2JgjzjExv2JuSDFcGtcUKFsME/dW2pjNA==";
         };
+        _WPVoBNp3 = {
+            "id" = "WPVoBNp3";
+            "file" = "ArmorPoser-fabric-26.4-17.0.1.jar";
+            "hash" = "sha512-GftORDCUO1zS3I15QJzrp0sSnasqNxq5rhGVhEQMixqcQ/jupdLtyHuSAV9VbV6bH8xo1DxqHuPW8JhNc1GF+Q==";
+        };
+        _PcOiHxca = {
+            "id" = "PcOiHxca";
+            "file" = "ArmorPoser-neoforge-26.4-17.0.1.jar";
+            "hash" = "sha512-qSNXnnZQ1hMt3SVZvQwXnPfpa8yOrJM0buDF8J8dTm07zytqWINLxagKRdrNsTGpARZ+0aravKzb4f41XhkbWg==";
+        };
     in {
         "pqxsDThc" = _pqxsDThc;
         "DQUQgjkj" = _DQUQgjkj;
@@ -1154,6 +1164,8 @@ let
         "GvaYYITY" = _GvaYYITY;
         "j6Xh7Gb4" = _j6Xh7Gb4;
         "bAu8IKfc" = _bAu8IKfc;
+        "WPVoBNp3" = _WPVoBNp3;
+        "PcOiHxca" = _PcOiHxca;
         "forge-1.18.2" = _hJ7COX8B;
         "forge-1.18.1" = _rFWOiaZL;
         "forge-1.17.1" = _n89ecp9R;
@@ -1192,7 +1204,7 @@ let
         "fabric-26.1.2" = _l1mAfNMP;
         "fabric-26.2" = _kAojpcBr;
         "fabric-26.3" = _FEbXiDhg;
-        "fabric-26.4" = _j6Xh7Gb4;
+        "fabric-26.4" = _WPVoBNp3;
         "neoforge-1.20.1" = _zhJ8sCJh;
         "neoforge-1.20.4" = _FD2uXmGG;
         "neoforge-1.20.5" = _1ePcmGhn;
@@ -1213,7 +1225,7 @@ let
         "neoforge-26.1.2" = _bqNsQ6jG;
         "neoforge-26.2" = _yq517k9r;
         "neoforge-26.3" = _GvaYYITY;
-        "neoforge-26.4" = _bAu8IKfc;
+        "neoforge-26.4" = _PcOiHxca;
         "pkg-1.0.3.2" = _pqxsDThc;
         "pkg-1.0.3.1" = _DQUQgjkj;
         "pkg-1.0.2.2" = _rFWOiaZL;
@@ -1315,7 +1327,8 @@ let
         "pkg-16.0.1" = _l4DsCldf;
         "pkg-16.0.2" = _GvaYYITY;
         "pkg-17.0.0" = _bAu8IKfc;
-        "default" = _bAu8IKfc;
+        "pkg-17.0.1" = _PcOiHxca;
+        "default" = _PcOiHxca;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-poser";

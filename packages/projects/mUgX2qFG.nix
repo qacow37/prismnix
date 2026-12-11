@@ -236,6 +236,16 @@ let
             "file" = "rope-neoforge-26.3-1.1.1.jar";
             "hash" = "sha512-hljqq9WN7WpWMkJaKYWQPWcH5Zmlyx5eJpkmA0LU52fWhBfA9X5Dbjtv4IGBTSvf1lwm8qkvhML219hTZM/8yw==";
         };
+        _tGkui0mg = {
+            "id" = "tGkui0mg";
+            "file" = "rope-fabric-26.4-1.1.1.jar";
+            "hash" = "sha512-WQIg5plzgWwkdpiuvIqklYscvE7l1UDUxBjemA/+a+DH5Ojj9kx6p/npDFyKIG3cWGJQAG6K/TRxg60y+YwdYA==";
+        };
+        _hT23rdG5 = {
+            "id" = "hT23rdG5";
+            "file" = "rope-neoforge-26.4-1.1.1.jar";
+            "hash" = "sha512-zfI9vWG/w6DJk17Q+timkx0AMY6tqUs3RaAA6bHPE/1u7qIkSXCW+eM0coG+f8/zqrjGtFE0G4gc9xhgvAFGzA==";
+        };
     in {
         "v6IigqtK" = _v6IigqtK;
         "5VfP1224" = _5VfP1224;
@@ -284,6 +294,8 @@ let
         "CS8lX6uO" = _CS8lX6uO;
         "eBcXRnpE" = _eBcXRnpE;
         "CsZwHdgr" = _CsZwHdgr;
+        "tGkui0mg" = _tGkui0mg;
+        "hT23rdG5" = _hT23rdG5;
         "neoforge-1.21.1" = _wYXvMa52;
         "neoforge-26.1" = _5VfP1224;
         "neoforge-26.1.2" = _CS8lX6uO;
@@ -291,6 +303,7 @@ let
         "neoforge-26.2" = _eBcXRnpE;
         "neoforge-1.21.11" = _39Ef0pbB;
         "neoforge-26.3" = _CsZwHdgr;
+        "neoforge-26.4" = _hT23rdG5;
         "forge-1.20.1" = _qSgeKoZG;
         "forge-1.19.2" = _ndE91vj9;
         "forge-1.21.1" = _vL477eU6;
@@ -304,10 +317,11 @@ let
         "fabric-26.2" = _6wbmuNum;
         "fabric-1.19.2" = _8gY4lcLu;
         "fabric-26.3" = _xAzmnEIX;
+        "fabric-26.4" = _tGkui0mg;
         "pkg-1.0.0" = _pPEcYu0Y;
         "pkg-1.1.0" = _Op9NyNx6;
-        "pkg-1.1.1" = _CsZwHdgr;
-        "default" = _CsZwHdgr;
+        "pkg-1.1.1" = _hT23rdG5;
+        "default" = _hT23rdG5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rope";

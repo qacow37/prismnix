@@ -96,6 +96,21 @@ let
             "file" = "customcrafting-5.0-alpha.5-paper-26.3.jar";
             "hash" = "sha512-hdLgLb5mhhOWi4H+cobKqI3odw92paaYpa6vg9+1Z/I1XDkkR4kmwduaEMMyPkQ+MKoaOqzB/6FZR5zzPmKnow==";
         };
+        _Cs6V7Ckn = {
+            "id" = "Cs6V7Ckn";
+            "file" = "customcrafting-5.0-alpha.6-spigot-26.4.jar";
+            "hash" = "sha512-pzZ+PYQiCFL8wcOLEv+apG9OUp7IyXwNqMVCHjU+TxAn9vO359F+7J2+GgSPdxr1pOI2EAZjceooKSrGf3Zyhw==";
+        };
+        _i30vxjtd = {
+            "id" = "i30vxjtd";
+            "file" = "customcrafting-5.0-alpha.6-paper-26.4.jar";
+            "hash" = "sha512-uuc2CLQ2ZbOSkf9+HunPI/ckGMR6HmHUMKKqQ6QdV1LnCxu+pSJm0k9CUmJ/4+AKt3N/gNmc02CXLFAFkrMPWw==";
+        };
+        _qO5mB5PK = {
+            "id" = "qO5mB5PK";
+            "file" = "customcrafting-5.0-alpha.6-fabric-26.4.jar";
+            "hash" = "sha512-jPtU/TxY+5i54Jy1idGqqClTUojfkXHXKkecLEbnxIVnXvbFw9drjC1FVLtEhkIViT5b6QP4rFj+gQYIROE6QQ==";
+        };
     in {
         "eIsj5Pts" = _eIsj5Pts;
         "pG3wT2eN" = _pG3wT2eN;
@@ -116,6 +131,9 @@ let
         "fgH5uKdf" = _fgH5uKdf;
         "nQm5BN9X" = _nQm5BN9X;
         "1KQvJSHU" = _1KQvJSHU;
+        "Cs6V7Ckn" = _Cs6V7Ckn;
+        "i30vxjtd" = _i30vxjtd;
+        "qO5mB5PK" = _qO5mB5PK;
         "paper-1.16.5" = _fri9OTZe;
         "paper-1.17" = _DY0tXZBA;
         "paper-1.17.1" = _3j631JSQ;
@@ -142,6 +160,7 @@ let
         "paper-1.21.8" = _6IfsAObT;
         "paper-26.2" = _HRIppvt2;
         "paper-26.3" = _1KQvJSHU;
+        "paper-26.4" = _i30vxjtd;
         "purpur-1.16.5" = _fri9OTZe;
         "purpur-1.17" = _DY0tXZBA;
         "purpur-1.17.1" = _3j631JSQ;
@@ -168,6 +187,7 @@ let
         "purpur-1.21.8" = _6IfsAObT;
         "purpur-26.2" = _HRIppvt2;
         "purpur-26.3" = _1KQvJSHU;
+        "purpur-26.4" = _i30vxjtd;
         "spigot-1.16.5" = _fri9OTZe;
         "spigot-1.17" = _DY0tXZBA;
         "spigot-1.17.1" = _3j631JSQ;
@@ -194,6 +214,7 @@ let
         "spigot-1.21.8" = _6IfsAObT;
         "spigot-26.2" = _gVIcAgdB;
         "spigot-26.3" = _nQm5BN9X;
+        "spigot-26.4" = _Cs6V7Ckn;
         "bukkit-1.16.5" = _fri9OTZe;
         "bukkit-1.17" = _DY0tXZBA;
         "bukkit-1.17.1" = _3j631JSQ;
@@ -220,8 +241,10 @@ let
         "bukkit-1.21.8" = _6IfsAObT;
         "bukkit-26.2" = _gVIcAgdB;
         "bukkit-26.3" = _nQm5BN9X;
+        "bukkit-26.4" = _Cs6V7Ckn;
         "fabric-26.2" = _3rXpCSez;
         "fabric-26.3" = _fgH5uKdf;
+        "fabric-26.4" = _qO5mB5PK;
         "pkg-4.16.8.0" = _eIsj5Pts;
         "pkg-4.16.8.2" = _pG3wT2eN;
         "pkg-4.16.8.3" = _aKCP20mA;
@@ -239,7 +262,10 @@ let
         "pkg-5.0-alpha.5+fabric" = _fgH5uKdf;
         "pkg-5.0-alpha.5+spigot" = _nQm5BN9X;
         "pkg-5.0-alpha.5+paper" = _1KQvJSHU;
-        "default" = _1KQvJSHU;
+        "pkg-5.0-alpha.6+spigot" = _Cs6V7Ckn;
+        "pkg-5.0-alpha.6+paper" = _i30vxjtd;
+        "pkg-5.0-alpha.6+fabric" = _qO5mB5PK;
+        "default" = _qO5mB5PK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "customcrafting";

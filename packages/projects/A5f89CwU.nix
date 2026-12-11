@@ -116,6 +116,16 @@ let
             "file" = "elotiers-fabric-26.3-1.1.2.jar";
             "hash" = "sha512-B39nx9FHbIWqzBma8wLNWYDdtOuxOuWuMkU4cBgaWQ9j+N0vanILMxbwqDpPh7r9URHIgIwb88KDhyEpKKeRDw==";
         };
+        _ZAwumaVL = {
+            "id" = "ZAwumaVL";
+            "file" = "elotiers-fabric-26.4.jar";
+            "hash" = "sha512-RwRXG6d6neA8JY79va31oXluK/pzLwQKtNv6wwEbUBLQXeRxrRBbDlsjckZ5vRZDB59vbFUCIguGyrORqoe+yg==";
+        };
+        _1rlNx9kN = {
+            "id" = "1rlNx9kN";
+            "file" = "elotiers-fabric-26.3.jar";
+            "hash" = "sha512-w/aYZPmCkhx2od8t+7QUTyzfrwkxZ8yPcxPkCO+E+nhxm3xbMQl63jcoZeikuaps04KzeUp5W8O/GKVJJxdYsA==";
+        };
     in {
         "djwDAk91" = _djwDAk91;
         "VJDBeyFF" = _VJDBeyFF;
@@ -140,10 +150,13 @@ let
         "Fpca97XB" = _Fpca97XB;
         "zKOoR0cm" = _zKOoR0cm;
         "KvViw2D1" = _KvViw2D1;
+        "ZAwumaVL" = _ZAwumaVL;
+        "1rlNx9kN" = _1rlNx9kN;
         "fabric-1.21.11" = _UCSQ17ha;
         "fabric-26.1.2" = _Fpca97XB;
         "fabric-26.2" = _zKOoR0cm;
-        "fabric-26.3" = _KvViw2D1;
+        "fabric-26.3" = _1rlNx9kN;
+        "fabric-26.4" = _ZAwumaVL;
         "pkg-1.0.0" = _djwDAk91;
         "pkg-1.0.1" = _MSsmGi9D;
         "pkg-1.0.2" = _Lr4TuwkX;
@@ -154,7 +167,8 @@ let
         "pkg-1.1.0" = _1nZ4N4oM;
         "pkg-1.1.1" = _qUGBUmg5;
         "pkg-1.1.2" = _KvViw2D1;
-        "default" = _KvViw2D1;
+        "pkg-1.1.8" = _1rlNx9kN;
+        "default" = _1rlNx9kN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elotiers";

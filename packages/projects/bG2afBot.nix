@@ -306,6 +306,11 @@ let
             "file" = "bottleyourxp-26.1.2-3.6.jar";
             "hash" = "sha512-kV+/OlofaGjaFPEhra7eDuX1V3/iKURnd0+UBF13KIGJn6tjYXOONOMtdxnDfCqwGT5KOk61q4HOC+t+0aZQeg==";
         };
+        _lKUVwmQW = {
+            "id" = "lKUVwmQW";
+            "file" = "bottleyourxp-26.4.0-3.6.jar";
+            "hash" = "sha512-P/PdxaK0R8BmKrtd9CbuSHxNlnLYeun5G0kfHz2vvJ4L+WcNIxxc9DVYqIazGqqa77Ro9r/51c+EyOAwmm/UPw==";
+        };
     in {
         "BaxJH9vM" = _BaxJH9vM;
         "JiD08fVz" = _JiD08fVz;
@@ -368,6 +373,7 @@ let
         "Yzf78Ygg" = _Yzf78Ygg;
         "4XcpMWY3" = _4XcpMWY3;
         "rzhBOzgc" = _rzhBOzgc;
+        "lKUVwmQW" = _lKUVwmQW;
         "fabric-1.16.5" = _xTb8rjDX;
         "fabric-1.18.2" = _nkUIm15c;
         "fabric-1.19.2" = _vWzC8pwH;
@@ -397,6 +403,7 @@ let
         "fabric-26.1.2" = _rzhBOzgc;
         "fabric-26.2" = _Yzf78Ygg;
         "fabric-26.3" = _4XcpMWY3;
+        "fabric-26.4" = _lKUVwmQW;
         "forge-1.16.5" = _lClUFgCI;
         "forge-1.18.2" = _nkUIm15c;
         "forge-1.19.2" = _vWzC8pwH;
@@ -424,6 +431,7 @@ let
         "forge-26.1.2" = _rzhBOzgc;
         "forge-26.2" = _Yzf78Ygg;
         "forge-26.3" = _4XcpMWY3;
+        "forge-26.4" = _lKUVwmQW;
         "quilt-1.18.2" = _nkUIm15c;
         "quilt-1.19.2" = _vWzC8pwH;
         "quilt-1.19.3" = _DYwbsm5x;
@@ -452,6 +460,7 @@ let
         "quilt-26.1.2" = _rzhBOzgc;
         "quilt-26.2" = _Yzf78Ygg;
         "quilt-26.3" = _4XcpMWY3;
+        "quilt-26.4" = _lKUVwmQW;
         "neoforge-1.20.2" = _TfCHpLEP;
         "neoforge-1.20.1" = _Wjh5jMUQ;
         "neoforge-1.20.3" = _PENNO9Cm;
@@ -475,6 +484,7 @@ let
         "neoforge-26.1.2" = _rzhBOzgc;
         "neoforge-26.2" = _Yzf78Ygg;
         "neoforge-26.3" = _4XcpMWY3;
+        "neoforge-26.4" = _lKUVwmQW;
         "pkg-1.16.5-2.0-fabric" = _BaxJH9vM;
         "pkg-1.18.2-2.0-fabric" = _JiD08fVz;
         "pkg-1.19.2-2.1-fabric" = _xyLCUJhr;
@@ -536,7 +546,8 @@ let
         "pkg-26.2.0-3.6-fabric+forge+neo" = _Yzf78Ygg;
         "pkg-26.3.0-3.6-fabric+forge+neo" = _4XcpMWY3;
         "pkg-26.1.2-3.6-fabric+forge+neo" = _rzhBOzgc;
-        "default" = _rzhBOzgc;
+        "pkg-26.4.0-3.6-fabric+forge+neo" = _lKUVwmQW;
+        "default" = _lKUVwmQW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bottle-your-xp";

@@ -506,6 +506,16 @@ let
             "file" = "torohealth-continued-neoforge-26.3-1.5.2.jar";
             "hash" = "sha512-XRmGEwTF55D0WVPBbIy5kxzNcHrkovXiqRMAdpZTfnqPI+zRg+BpX1lhn2Pu7JoIXDLpZxg8MghxYOkfn2CGjQ==";
         };
+        _oJqCKcHf = {
+            "id" = "oJqCKcHf";
+            "file" = "torohealth-continued-fabric-26.4-1.5.2.jar";
+            "hash" = "sha512-EIbTJQh6rdi4tg2aN4gkvTY4awkx7wCQG7/CgZbsigSGG3o9qSokqcoBE83Z9mB2dACUDJ+II0smUfeCjpbcaw==";
+        };
+        _Qjasbf2Z = {
+            "id" = "Qjasbf2Z";
+            "file" = "torohealth-continued-neoforge-26.4-1.5.2.jar";
+            "hash" = "sha512-xqsJZ799Yt9tkmPMX6VbGri1X4gQtAlPcwolori/MBCdnjYlBG/Ur57fV5ynFSFK5e8315WesACsC4RlJ9OX4A==";
+        };
     in {
         "UBKyt62g" = _UBKyt62g;
         "1Hd2OrEx" = _1Hd2OrEx;
@@ -608,6 +618,8 @@ let
         "6Q2DE2k6" = _6Q2DE2k6;
         "vAFqu2Mr" = _vAFqu2Mr;
         "g1KLGu1W" = _g1KLGu1W;
+        "oJqCKcHf" = _oJqCKcHf;
+        "Qjasbf2Z" = _Qjasbf2Z;
         "fabric-1.19" = _jZS6d83b;
         "fabric-1.19.1" = _jZS6d83b;
         "fabric-1.19.2" = _jZS6d83b;
@@ -637,6 +649,7 @@ let
         "fabric-26.1.2" = _Z2BydPYr;
         "fabric-26.2" = _RUlb9s6Q;
         "fabric-26.3" = _vAFqu2Mr;
+        "fabric-26.4" = _oJqCKcHf;
         "quilt-1.19" = _jZS6d83b;
         "quilt-1.19.1" = _jZS6d83b;
         "quilt-1.19.2" = _jZS6d83b;
@@ -666,6 +679,7 @@ let
         "quilt-26.1.2" = _Z2BydPYr;
         "quilt-26.2" = _RUlb9s6Q;
         "quilt-26.3" = _vAFqu2Mr;
+        "quilt-26.4" = _oJqCKcHf;
         "neoforge-1.20.4" = _q4VIUfEU;
         "neoforge-1.20.5" = _iYJhzbRi;
         "neoforge-1.20.6" = _iYJhzbRi;
@@ -688,6 +702,7 @@ let
         "neoforge-26.1.2" = _tpPpNupI;
         "neoforge-26.2" = _6Q2DE2k6;
         "neoforge-26.3" = _g1KLGu1W;
+        "neoforge-26.4" = _Qjasbf2Z;
         "pkg-1.2.1" = _Dhc0BvCf;
         "pkg-1.2.2" = _c6qKTFAO;
         "pkg-1.2.3" = _DpMaPUSj;
@@ -701,8 +716,8 @@ let
         "pkg-1.5.0" = _hu2iaIjc;
         "pkg-1.5.1" = _F3v43XCA;
         "pkg-1.5.1-beta" = _tpPpNupI;
-        "pkg-1.5.2" = _g1KLGu1W;
-        "default" = _g1KLGu1W;
+        "pkg-1.5.2" = _Qjasbf2Z;
+        "default" = _Qjasbf2Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "torohealth-continued";

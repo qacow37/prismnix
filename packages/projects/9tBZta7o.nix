@@ -216,6 +216,16 @@ let
             "file" = "deathcompass-neoforge-26.3-1.1.1.jar";
             "hash" = "sha512-d2Jyc2OMWeUsBxPXB4mtE+jjhjCb0aZhjzPZXjHGIr5KdJbUj92MebanBozcNpqBOU7SccJhn97mYPROfGl2Ew==";
         };
+        _eQqITs43 = {
+            "id" = "eQqITs43";
+            "file" = "deathcompass-fabric-26.4-1.1.1.jar";
+            "hash" = "sha512-8svRetovOrcrHIirIX8DE/ZsC7UdF41r8Vph41iCyA33J2O6IXSLfRjzIX3OQrJN1QrzJ81dVOc76DP4LYcaTA==";
+        };
+        _xWGmqEkR = {
+            "id" = "xWGmqEkR";
+            "file" = "deathcompass-neoforge-26.4-1.1.1.jar";
+            "hash" = "sha512-Kqj5YX2UZVBH8ZwN0wyloYYsToFD35AJgF2hVp5KW4fisFvFfIw+X4FCDDpDItSoHoZPDY0u7kG+mUOo0OSNyw==";
+        };
     in {
         "efZEa2CZ" = _efZEa2CZ;
         "N7xINZfo" = _N7xINZfo;
@@ -260,6 +270,8 @@ let
         "nJSoQfOU" = _nJSoQfOU;
         "wWHf8y56" = _wWHf8y56;
         "Dc1dpkfL" = _Dc1dpkfL;
+        "eQqITs43" = _eQqITs43;
+        "xWGmqEkR" = _xWGmqEkR;
         "fabric-1.20.1" = _ItbPQfmS;
         "fabric-1.21.1" = _GbravZ0L;
         "fabric-1.21.11" = _68jqW8HL;
@@ -267,6 +279,7 @@ let
         "fabric-1.19.2" = _X58ScXAb;
         "fabric-26.2" = _rO4pUyi4;
         "fabric-26.3" = _NP795zO3;
+        "fabric-26.4" = _eQqITs43;
         "forge-1.20.1" = _FvLUsgJA;
         "forge-1.19.2" = _ypHBpL4T;
         "forge-1.21.1" = _fzhdSpmS;
@@ -277,10 +290,11 @@ let
         "neoforge-26.1.2" = _nJSoQfOU;
         "neoforge-26.2" = _wWHf8y56;
         "neoforge-26.3" = _Dc1dpkfL;
+        "neoforge-26.4" = _xWGmqEkR;
         "pkg-1.0.0" = _55U42YYR;
         "pkg-1.1.0" = _B5pgtT7V;
-        "pkg-1.1.1" = _Dc1dpkfL;
-        "default" = _Dc1dpkfL;
+        "pkg-1.1.1" = _xWGmqEkR;
+        "default" = _xWGmqEkR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deathcompass";

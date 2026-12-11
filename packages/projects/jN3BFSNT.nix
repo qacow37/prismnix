@@ -126,6 +126,11 @@ let
             "file" = "Amend-1.9.1--V.26.3.jar";
             "hash" = "sha512-e4gm61+aUKmofQ4psLxxOsrL3iUEWJEbPJSjOjsbxMZMmll6SaqCeDKOSD/LlkLJfn1+ed66bmImNoUyVIW3UQ==";
         };
+        _gba54ZQW = {
+            "id" = "gba54ZQW";
+            "file" = "Amend-1.9.2--V.26.4.jar";
+            "hash" = "sha512-FW9a3n9P5Xq1m+hc/7nSQfuU/uQSS8DjVrsniMu6c7x2dvzGrIWWnAhylcuZcIuEnUSthjRnVLW+wRqeNhrWnw==";
+        };
     in {
         "vnZ5CBUg" = _vnZ5CBUg;
         "WVvAndiI" = _WVvAndiI;
@@ -152,6 +157,7 @@ let
         "R1GrOhxK" = _R1GrOhxK;
         "tsxsim29" = _tsxsim29;
         "96ThSC0t" = _96ThSC0t;
+        "gba54ZQW" = _gba54ZQW;
         "paper-1.19.2" = _AmSMRlar;
         "paper-1.19.3" = _5P43DDdy;
         "paper-1.19.4" = _MSura7u4;
@@ -171,6 +177,7 @@ let
         "paper-1.21.11" = _R1GrOhxK;
         "paper-26.1.2" = _tsxsim29;
         "paper-26.3" = _96ThSC0t;
+        "paper-26.4" = _gba54ZQW;
         "purpur-1.19.2" = _AmSMRlar;
         "purpur-1.19.3" = _5P43DDdy;
         "purpur-1.19.4" = _MSura7u4;
@@ -190,6 +197,7 @@ let
         "purpur-1.21.11" = _R1GrOhxK;
         "purpur-26.1.2" = _tsxsim29;
         "purpur-26.3" = _96ThSC0t;
+        "purpur-26.4" = _gba54ZQW;
         "pkg-1.4--V.1.19.2" = _vnZ5CBUg;
         "pkg-1.4.1--V.1.19.2" = _WVvAndiI;
         "pkg-1.4.2--V.1.19.2" = _AmSMRlar;
@@ -215,7 +223,8 @@ let
         "pkg-1.8.6--V.1.21.11" = _R1GrOhxK;
         "pkg-1.9.0--V.26.1.2" = _tsxsim29;
         "pkg-1.9.1--V.26.3" = _96ThSC0t;
-        "default" = _96ThSC0t;
+        "pkg-1.9.2--V.26.4" = _gba54ZQW;
+        "default" = _gba54ZQW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "amend";

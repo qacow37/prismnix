@@ -4301,6 +4301,21 @@ let
             "file" = "energizedpower-3.0.13+26.4.x-neoforge.jar";
             "hash" = "sha512-vLpEzVQbLDvAgQlfU9ZnmgUzKj3lijwf69Rz2UE0rLZcaiJRi7t5WrnV+NG6YVIKIXN0dMN6smjKBeflUETz+A==";
         };
+        _JqTkceMK = {
+            "id" = "JqTkceMK";
+            "file" = "energizedpower-3.0.14+26.4.x-neoforge.jar";
+            "hash" = "sha512-1koRTlZoy8IzzPtzuMERqTKDFhXB7Op9Whu1mmPuF/rZ64I1/j63wnTuYTuJ3MotPLn2EUPl17p/RMIdhsU61A==";
+        };
+        _cnNtIaF8 = {
+            "id" = "cnNtIaF8";
+            "file" = "energizedpower-3.0.15+26.4.x-neoforge.jar";
+            "hash" = "sha512-gOswlcH0ia5qxDqabx2V5uaY90XweNgc0PmU605C1/ruZvlkWuygROH5+MDBn44e+S1O3FFqQtTkszJC1vLTFw==";
+        };
+        _lJicOByt = {
+            "id" = "lJicOByt";
+            "file" = "energizedpower-3.0.16+26.4.x-neoforge.jar";
+            "hash" = "sha512-HfJhLxjUl451i8QeNlCj54CiEVdF0MjahKVTn3eDn1HHUj5nTuSR5m68QtaOIOGRtc6j6yggnnkIjx0v4baRrA==";
+        };
     in {
         "ufl1t7pM" = _ufl1t7pM;
         "ZmElEEUE" = _ZmElEEUE;
@@ -5162,6 +5177,9 @@ let
         "xClQ2mFW" = _xClQ2mFW;
         "SYmOEI74" = _SYmOEI74;
         "asJyOCm8" = _asJyOCm8;
+        "JqTkceMK" = _JqTkceMK;
+        "cnNtIaF8" = _cnNtIaF8;
+        "lJicOByt" = _lJicOByt;
         "forge-1.19.3" = _T7MPIuso;
         "forge-1.19.2" = _cTh0wOtn;
         "forge-1.18.2" = _ZD5n22WT;
@@ -5225,7 +5243,7 @@ let
         "neoforge-26.1.2" = _UVvEGGdh;
         "neoforge-26.2" = _5J0XBI4l;
         "neoforge-26.3" = _xClQ2mFW;
-        "neoforge-26.4" = _asJyOCm8;
+        "neoforge-26.4" = _lJicOByt;
         "pkg-1.19.3-1.0-alpha" = _ufl1t7pM;
         "pkg-1.19.3-1.0.1-alpha" = _ZmElEEUE;
         "pkg-1.19.3-1.0.2-alpha" = _3PKBJnSJ;
@@ -6085,7 +6103,10 @@ let
         "pkg-3.0.13+26.3.x-neoforge" = _xClQ2mFW;
         "pkg-3.0.13+26.4.x-fabric" = _SYmOEI74;
         "pkg-3.0.13+26.4.x-neoforge" = _asJyOCm8;
-        "default" = _asJyOCm8;
+        "pkg-3.0.14+26.4.x-neoforge" = _JqTkceMK;
+        "pkg-3.0.15+26.4.x-neoforge" = _cnNtIaF8;
+        "pkg-3.0.16+26.4.x-neoforge" = _lJicOByt;
+        "default" = _lJicOByt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "energized-power";

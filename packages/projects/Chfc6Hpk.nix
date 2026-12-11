@@ -126,6 +126,11 @@ let
             "file" = "modern-keystrokes v3.1.0 26.3.jar";
             "hash" = "sha512-dF++K/zttUP6eK8065JfoOKnJuygKo5vc3MIFtXoAw1uBvaZfg+zL4VgQsL4XE3lv9ucP+03JceB7dYMUcsrkA==";
         };
+        _IJJbn3H8 = {
+            "id" = "IJJbn3H8";
+            "file" = "modern-keystrokes v3.1.0 26.4.jar";
+            "hash" = "sha512-4Hui+PXmSorTCeB0e1Xe4RGFYWTiv+6/w59g0N5cU13ebFB55F8SZSaN0/VrtJwbbqpwwfjC5jG9o68kJe6jmQ==";
+        };
     in {
         "g5eOGEiJ" = _g5eOGEiJ;
         "Kw0uIyaa" = _Kw0uIyaa;
@@ -152,6 +157,7 @@ let
         "QxOeh0oZ" = _QxOeh0oZ;
         "1sgw3DPF" = _1sgw3DPF;
         "Fnfcpiui" = _Fnfcpiui;
+        "IJJbn3H8" = _IJJbn3H8;
         "fabric-1.21.11" = _jgCxX5L6;
         "fabric-1.21.10" = _7QWsGB96;
         "fabric-1.21.9" = _5YahnwuZ;
@@ -163,12 +169,13 @@ let
         "fabric-26.3" = _Fnfcpiui;
         "fabric-1.21.4" = _QxOeh0oZ;
         "fabric-1.21.1" = _1sgw3DPF;
+        "fabric-26.4" = _IJJbn3H8;
         "pkg-v1.0.0" = _ZCrirFnz;
         "pkg-v2.0.0" = _b2DydQUd;
         "pkg-v2.0.1" = _s7Ic4WAn;
         "pkg-v3.0.0" = _1sgw3DPF;
-        "pkg-v3.1.0" = _Fnfcpiui;
-        "default" = _Fnfcpiui;
+        "pkg-v3.1.0" = _IJJbn3H8;
+        "default" = _IJJbn3H8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modern-keystrokes";

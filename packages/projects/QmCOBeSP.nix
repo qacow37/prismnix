@@ -2506,6 +2506,21 @@ let
             "file" = "ironbookshelves-26.3-1.4.13-forge.jar";
             "hash" = "sha512-TYSsuiUuGHPwAFtMInwjnAeM10YzVHssJ2ayC+vwBH83rqEMGZcLItNqVtVozYz7K6/o0zZRwKXmQrzUvpSY6g==";
         };
+        _ZeDRycDU = {
+            "id" = "ZeDRycDU";
+            "file" = "ironbookshelves-26.4-1.4.13-fabric.jar";
+            "hash" = "sha512-lYV026KxpcF/u1rJNrg2uvY44TcGqXM6bLsiIhOXpAUYtQ3KkwzU+3i3itRdLiZ2loMpCXPYZtXIhoL+WnojUQ==";
+        };
+        _wvo6nY1y = {
+            "id" = "wvo6nY1y";
+            "file" = "ironbookshelves-26.4-1.4.13-forge.jar";
+            "hash" = "sha512-5ElhxLYIa/Ku37c9saKlfgYhJS884NdnLKstR20Db/tFkOgX9tAxn52+KrHMjBe9LXWv9aNSE6aPGdWQpSzCpg==";
+        };
+        _IZa7y5pX = {
+            "id" = "IZa7y5pX";
+            "file" = "ironbookshelves-26.4-1.4.13-neoforge.jar";
+            "hash" = "sha512-NLhL47AADXzFWk+A1dj1Hn9x87xem2cCbkJZHglxFt7nsL8ueP6FegbXyngs5yN0QF7bLpSXpJn4XVKbRrZ84A==";
+        };
     in {
         "7en4k2Yb" = _7en4k2Yb;
         "4CY6Dv7F" = _4CY6Dv7F;
@@ -3008,6 +3023,9 @@ let
         "9MmBJVGN" = _9MmBJVGN;
         "hdqo0X1R" = _hdqo0X1R;
         "IcwMz6WW" = _IcwMz6WW;
+        "ZeDRycDU" = _ZeDRycDU;
+        "wvo6nY1y" = _wvo6nY1y;
+        "IZa7y5pX" = _IZa7y5pX;
         "forge-1.16.5" = _C927Q7hp;
         "forge-1.17.1" = _6ccKFobt;
         "forge-1.18.2" = _tneufUZb;
@@ -3039,6 +3057,7 @@ let
         "forge-26.1.2" = _lEfTmIQ0;
         "forge-26.2" = _Obm7NQbr;
         "forge-26.3" = _IcwMz6WW;
+        "forge-26.4" = _wvo6nY1y;
         "neoforge-1.20" = _2wERqS5q;
         "neoforge-1.20.1" = _2wERqS5q;
         "neoforge-1.20.2" = _KcNGo3Rr;
@@ -3063,6 +3082,7 @@ let
         "neoforge-26.1.2" = _fWOwqIvN;
         "neoforge-26.2" = _RJDfAqh7;
         "neoforge-26.3" = _hdqo0X1R;
+        "neoforge-26.4" = _IZa7y5pX;
         "fabric-1.18.2" = _BJwAzAVb;
         "fabric-1.19" = _FPI8Kqms;
         "fabric-1.19.1" = _FPI8Kqms;
@@ -3092,6 +3112,7 @@ let
         "fabric-26.1.2" = _eD0InRSa;
         "fabric-26.2" = _1nmhyD8y;
         "fabric-26.3" = _9MmBJVGN;
+        "fabric-26.4" = _ZeDRycDU;
         "quilt-1.18.2" = _BJwAzAVb;
         "quilt-1.19" = _FPI8Kqms;
         "quilt-1.19.1" = _FPI8Kqms;
@@ -3121,6 +3142,7 @@ let
         "quilt-26.1.2" = _eD0InRSa;
         "quilt-26.2" = _1nmhyD8y;
         "quilt-26.3" = _9MmBJVGN;
+        "quilt-26.4" = _ZeDRycDU;
         "pkg-1.16.5-1.0.0" = _7en4k2Yb;
         "pkg-1.17.1-1.0.0" = _4CY6Dv7F;
         "pkg-1.18.2-1.1.0-forge" = _gYlS9dvE;
@@ -3619,7 +3641,10 @@ let
         "pkg-26.3-1.4.13-fabric" = _9MmBJVGN;
         "pkg-26.3-1.4.13-neoforge" = _hdqo0X1R;
         "pkg-26.3-1.4.13-forge" = _IcwMz6WW;
-        "default" = _IcwMz6WW;
+        "pkg-26.4-1.4.13-fabric" = _ZeDRycDU;
+        "pkg-26.4-1.4.13-forge" = _wvo6nY1y;
+        "pkg-26.4-1.4.13-neoforge" = _IZa7y5pX;
+        "default" = _IZa7y5pX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iron-bookshelves";

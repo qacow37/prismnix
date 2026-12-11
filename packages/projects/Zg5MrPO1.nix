@@ -71,6 +71,11 @@ let
             "file" = "OutlinedOres 26.3.zip";
             "hash" = "sha512-wLfBVC7fNR4gmHC9NIwPpkmk/VO2A+cN9bsqQw5As5bTNcPB6spCJfnMU9fWc/ZER6EUITCtmekEZyJeOopAsA==";
         };
+        _vEcBFYFi = {
+            "id" = "vEcBFYFi";
+            "file" = "Outlined Ores [26.4].zip";
+            "hash" = "sha512-O7yN038vN4ebBcTOnURjAx7kVb29VcmJjvX+Fs3eRwktE8eO5zZTvaxiP5mMMfH0ZUDRMTuDgiqgWqx5HLAbAw==";
+        };
     in {
         "t4EsqCYz" = _t4EsqCYz;
         "zOULsMmx" = _zOULsMmx;
@@ -86,6 +91,7 @@ let
         "ztVn9WfD" = _ztVn9WfD;
         "ju3YDOW7" = _ju3YDOW7;
         "8gUYl1oZ" = _8gUYl1oZ;
+        "vEcBFYFi" = _vEcBFYFi;
         "minecraft-1.20" = _ju3YDOW7;
         "minecraft-1.20.1" = _ju3YDOW7;
         "minecraft-1.20.2" = _ju3YDOW7;
@@ -126,6 +132,7 @@ let
         "minecraft-26.1.2" = _ju3YDOW7;
         "minecraft-26.2" = _ju3YDOW7;
         "minecraft-26.3" = _8gUYl1oZ;
+        "minecraft-26.4" = _vEcBFYFi;
         "pkg-1.20-1.20.1" = _t4EsqCYz;
         "pkg-1.20.2" = _zOULsMmx;
         "pkg-1.20.3-1.20.4" = _5CLt0S3a;
@@ -140,7 +147,8 @@ let
         "pkg-1.21.11" = _ztVn9WfD;
         "pkg-1.16-26.3" = _ju3YDOW7;
         "pkg-26.3" = _8gUYl1oZ;
-        "default" = _8gUYl1oZ;
+        "pkg-26.4" = _vEcBFYFi;
+        "default" = _vEcBFYFi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "outlinedores";

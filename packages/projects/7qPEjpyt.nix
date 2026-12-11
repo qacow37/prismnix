@@ -271,6 +271,11 @@ let
             "file" = "moveboats-26.1.2-3.8.jar";
             "hash" = "sha512-pzw0yaBMw7KDH/5ylGguAHKik2uyfjEbGB8qcgwNyW72gKITfGH1YKjC3LjRJJhS24e6+Gk5+kbojMcYWyFWuQ==";
         };
+        _fzVYdg3o = {
+            "id" = "fzVYdg3o";
+            "file" = "moveboats-26.4.0-3.8.jar";
+            "hash" = "sha512-xH++1tmQMdxOU6xwnj2Kd0/18PVyLUlMtYIQoN31sY/g2KMwTsyNKoa+B9EkttUmGWCzv6cO+hxuXNIwQpuAtw==";
+        };
     in {
         "t88wsdRT" = _t88wsdRT;
         "tZ9YQioh" = _tZ9YQioh;
@@ -326,6 +331,7 @@ let
         "b7VpjVnJ" = _b7VpjVnJ;
         "wdXZzFgn" = _wdXZzFgn;
         "TPziow2W" = _TPziow2W;
+        "fzVYdg3o" = _fzVYdg3o;
         "forge-1.16.5" = _t88wsdRT;
         "forge-1.18.2" = _SwvwgVUM;
         "forge-1.19.2" = _SLnGlTGF;
@@ -353,6 +359,7 @@ let
         "forge-26.1.2" = _TPziow2W;
         "forge-26.2" = _b7VpjVnJ;
         "forge-26.3" = _wdXZzFgn;
+        "forge-26.4" = _fzVYdg3o;
         "fabric-1.18.2" = _SwvwgVUM;
         "fabric-1.19.2" = _SLnGlTGF;
         "fabric-1.19.3" = _VQXJxBcJ;
@@ -381,6 +388,7 @@ let
         "fabric-26.1.2" = _TPziow2W;
         "fabric-26.2" = _b7VpjVnJ;
         "fabric-26.3" = _wdXZzFgn;
+        "fabric-26.4" = _fzVYdg3o;
         "quilt-1.18.2" = _SwvwgVUM;
         "quilt-1.19.2" = _SLnGlTGF;
         "quilt-1.19.3" = _VQXJxBcJ;
@@ -409,6 +417,7 @@ let
         "quilt-26.1.2" = _TPziow2W;
         "quilt-26.2" = _b7VpjVnJ;
         "quilt-26.3" = _wdXZzFgn;
+        "quilt-26.4" = _fzVYdg3o;
         "neoforge-1.20.2" = _dJjfjCyV;
         "neoforge-1.20.1" = _rVsaD5Ol;
         "neoforge-1.20.3" = _IIy6XBsp;
@@ -432,6 +441,7 @@ let
         "neoforge-26.1.2" = _TPziow2W;
         "neoforge-26.2" = _b7VpjVnJ;
         "neoforge-26.3" = _wdXZzFgn;
+        "neoforge-26.4" = _fzVYdg3o;
         "pkg-1.16.5-1.8-forge" = _t88wsdRT;
         "pkg-1.18.2-1.9-forge" = _tZ9YQioh;
         "pkg-1.19.2-2.0-forge" = _CwryHfBH;
@@ -486,7 +496,8 @@ let
         "pkg-26.2.0-3.8-fabric+forge+neo" = _b7VpjVnJ;
         "pkg-26.3.0-3.8-fabric+forge+neo" = _wdXZzFgn;
         "pkg-26.1.2-3.8-fabric+forge+neo" = _TPziow2W;
-        "default" = _TPziow2W;
+        "pkg-26.4.0-3.8-fabric+forge+neo" = _fzVYdg3o;
+        "default" = _fzVYdg3o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "move-boats";

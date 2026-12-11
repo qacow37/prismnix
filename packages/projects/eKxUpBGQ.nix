@@ -291,6 +291,11 @@ let
             "file" = "kelpfertilizer-26.1.2-3.5.jar";
             "hash" = "sha512-q2QV6S/OJyP2Qpus/axmB+qGlbh+nhyf5h2POf3ghIKZeebf7l7mYWl6MXxl4wfXXpZUiBdajo8iztxKrR9QXQ==";
         };
+        _ZMuoYOFw = {
+            "id" = "ZMuoYOFw";
+            "file" = "kelpfertilizer-26.4.0-3.5.jar";
+            "hash" = "sha512-WczKE7e5Vn70UJpqZfFByZFYLsIzhFH7ZfAWmysFfCh4ziEz18/BRYJETRnTSd3caREFijxLWJMMwZHudx0q6g==";
+        };
     in {
         "dSBQ7t1v" = _dSBQ7t1v;
         "AIacHlSb" = _AIacHlSb;
@@ -350,6 +355,7 @@ let
         "53nPl37n" = _53nPl37n;
         "GD6zAtxQ" = _GD6zAtxQ;
         "Dg0WbHte" = _Dg0WbHte;
+        "ZMuoYOFw" = _ZMuoYOFw;
         "fabric-1.16.5" = _qkpEYgcY;
         "fabric-1.18.2" = _24Exwchz;
         "fabric-1.19.2" = _qEvDeQhB;
@@ -379,6 +385,7 @@ let
         "fabric-26.1.2" = _Dg0WbHte;
         "fabric-26.2" = _53nPl37n;
         "fabric-26.3" = _GD6zAtxQ;
+        "fabric-26.4" = _ZMuoYOFw;
         "forge-1.16.5" = _ZRgqQu4g;
         "forge-1.18.2" = _24Exwchz;
         "forge-1.19.2" = _qEvDeQhB;
@@ -406,6 +413,7 @@ let
         "forge-26.1.2" = _Dg0WbHte;
         "forge-26.2" = _53nPl37n;
         "forge-26.3" = _GD6zAtxQ;
+        "forge-26.4" = _ZMuoYOFw;
         "quilt-1.18.2" = _24Exwchz;
         "quilt-1.19.2" = _qEvDeQhB;
         "quilt-1.19.3" = _WauME4nY;
@@ -434,6 +442,7 @@ let
         "quilt-26.1.2" = _Dg0WbHte;
         "quilt-26.2" = _53nPl37n;
         "quilt-26.3" = _GD6zAtxQ;
+        "quilt-26.4" = _ZMuoYOFw;
         "neoforge-1.20.2" = _vLdDzleu;
         "neoforge-1.20.1" = _Sy0EY6Bz;
         "neoforge-1.20.3" = _DiQ65BEf;
@@ -457,6 +466,7 @@ let
         "neoforge-26.1.2" = _Dg0WbHte;
         "neoforge-26.2" = _53nPl37n;
         "neoforge-26.3" = _GD6zAtxQ;
+        "neoforge-26.4" = _ZMuoYOFw;
         "pkg-1.16.5-2.1-fabric" = _dSBQ7t1v;
         "pkg-1.18.2-2.1-fabric" = _AIacHlSb;
         "pkg-1.19.2-2.2-fabric" = _VUGvyoAG;
@@ -515,7 +525,8 @@ let
         "pkg-26.2.0-3.5-fabric+forge+neo" = _53nPl37n;
         "pkg-26.3.0-3.5-fabric+forge+neo" = _GD6zAtxQ;
         "pkg-26.1.2-3.5-fabric+forge+neo" = _Dg0WbHte;
-        "default" = _Dg0WbHte;
+        "pkg-26.4.0-3.5-fabric+forge+neo" = _ZMuoYOFw;
+        "default" = _ZMuoYOFw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kelp-fertilizer";

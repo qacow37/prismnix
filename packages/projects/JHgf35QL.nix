@@ -1591,6 +1591,16 @@ let
             "file" = "nemos-inventory-sorting-NeoForge-26.3-1.22.3.jar";
             "hash" = "sha512-nFl+uSKsgdWoDmW2IJyeAo2YjRbRQk2dRo80PhqmamapB3No2DnvWh4pvQE0CRhz9IaPepSWoOfQ9QybDnelsg==";
         };
+        _8KOyfKRW = {
+            "id" = "8KOyfKRW";
+            "file" = "nemos-inventory-sorting-Fabric-26.4-1.22.3.jar";
+            "hash" = "sha512-2arji+aAHbYDFpTs0JPZkhSnHNXj47g0xim4val72Wp7aOzzDdYr332HSw8NR56wAlhVmxR6X925E42KAiEsGw==";
+        };
+        _VXhotwck = {
+            "id" = "VXhotwck";
+            "file" = "nemos-inventory-sorting-NeoForge-26.4-1.22.3.jar";
+            "hash" = "sha512-Nat+tfxgYP8JpRuzka3X7WByH4qymW7ca13ND9i4XyVYbzUi5E70ckNdDGbmoRT9ykwxBv7dMPRVSdjxQFOQJw==";
+        };
     in {
         "eTXE5Twl" = _eTXE5Twl;
         "1srmjknH" = _1srmjknH;
@@ -1910,6 +1920,8 @@ let
         "GUIpXbet" = _GUIpXbet;
         "ph7GBfUN" = _ph7GBfUN;
         "orf1ASuf" = _orf1ASuf;
+        "8KOyfKRW" = _8KOyfKRW;
+        "VXhotwck" = _VXhotwck;
         "fabric-1.21.2" = _YybNPHJE;
         "fabric-1.21.3" = _YybNPHJE;
         "fabric-1.21.4" = _7A0VD7ww;
@@ -1928,6 +1940,7 @@ let
         "fabric-26.1.2" = _RTIABN0x;
         "fabric-26.2" = _pqEIf8Ia;
         "fabric-26.3" = _ph7GBfUN;
+        "fabric-26.4" = _8KOyfKRW;
         "forge-1.21.2" = _ela881Iu;
         "forge-1.21.3" = _ela881Iu;
         "forge-1.21.4" = _F34jxcJX;
@@ -1957,6 +1970,7 @@ let
         "neoforge-26.1.2" = _W1MKHHJ8;
         "neoforge-26.2" = _xZw8OX0N;
         "neoforge-26.3" = _orf1ASuf;
+        "neoforge-26.4" = _VXhotwck;
         "pkg-1.21.3-1.0" = _swXTs4ip;
         "pkg-1.21.3-1.0.1" = _px9O3Sor;
         "pkg-1.21.3-1.0.2" = _ooHI9pTF;
@@ -2085,7 +2099,8 @@ let
         "pkg-1.20.1-1.22.1" = _eB1GcOMu;
         "pkg-26.3-1.22.2" = _GUIpXbet;
         "pkg-26.3-1.22.3" = _orf1ASuf;
-        "default" = _orf1ASuf;
+        "pkg-26.4-1.22.3" = _VXhotwck;
+        "default" = _VXhotwck;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nemos-inventory-sorting";

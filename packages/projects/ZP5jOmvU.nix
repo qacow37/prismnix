@@ -41,6 +41,16 @@ let
             "file" = "the-return-of-the-killer-rabbit-of-caerbannog-1.2.1.jar";
             "hash" = "sha512-+hKQv9BZ1VFdTsKXMMpJDL7FuSPEH99i9yaze1h7ykAx4n0YP69hEjiG+2KFOMkn7zMORf+5sEXh4AlqG8dxWw==";
         };
+        _qqJKyynn = {
+            "id" = "qqJKyynn";
+            "file" = "Killer Rabbit of Caerbannog 26.3 - 26.4.zip";
+            "hash" = "sha512-+BsmczkKk04UR6CPVsPNN2gkPu63AB1/4nengvnbZIOpSEonxqD/J2UhfJ0srtSUagHUtFbuxIrubyby/CJ1Vg==";
+        };
+        _7YeOfyYp = {
+            "id" = "7YeOfyYp";
+            "file" = "the-return-of-the-killer-rabbit-of-caerbannog-1.2.2.jar";
+            "hash" = "sha512-brOHEEoGQacZnQklMqznxy2gENghiRq5arJjvzOwOZJQUd9HDE9v75wmnWs+QMnd5SCHdGp0APafKbuFeRfvyw==";
+        };
     in {
         "hypmzYoW" = _hypmzYoW;
         "EiCieJm0" = _EiCieJm0;
@@ -50,6 +60,8 @@ let
         "1iqVgELP" = _1iqVgELP;
         "r2wR5xaK" = _r2wR5xaK;
         "nkrmpRuR" = _nkrmpRuR;
+        "qqJKyynn" = _qqJKyynn;
+        "7YeOfyYp" = _7YeOfyYp;
         "datapack-1.21" = _JeA1nuBu;
         "datapack-1.21.1" = _JeA1nuBu;
         "datapack-1.21.2" = _JeA1nuBu;
@@ -66,7 +78,8 @@ let
         "datapack-26.1.1" = _JeA1nuBu;
         "datapack-26.1.2" = _JeA1nuBu;
         "datapack-26.2" = _JeA1nuBu;
-        "datapack-26.3" = _r2wR5xaK;
+        "datapack-26.3" = _qqJKyynn;
+        "datapack-26.4" = _qqJKyynn;
         "fabric-1.21" = _1iqVgELP;
         "fabric-1.21.1" = _1iqVgELP;
         "fabric-1.21.2" = _1iqVgELP;
@@ -83,7 +96,8 @@ let
         "fabric-26.1.1" = _1iqVgELP;
         "fabric-26.1.2" = _1iqVgELP;
         "fabric-26.2" = _1iqVgELP;
-        "fabric-26.3" = _nkrmpRuR;
+        "fabric-26.3" = _7YeOfyYp;
+        "fabric-26.4" = _7YeOfyYp;
         "forge-1.21" = _1iqVgELP;
         "forge-1.21.1" = _1iqVgELP;
         "forge-1.21.2" = _1iqVgELP;
@@ -100,7 +114,8 @@ let
         "forge-26.1.1" = _1iqVgELP;
         "forge-26.1.2" = _1iqVgELP;
         "forge-26.2" = _1iqVgELP;
-        "forge-26.3" = _nkrmpRuR;
+        "forge-26.3" = _7YeOfyYp;
+        "forge-26.4" = _7YeOfyYp;
         "neoforge-1.21" = _1iqVgELP;
         "neoforge-1.21.1" = _1iqVgELP;
         "neoforge-1.21.2" = _1iqVgELP;
@@ -117,7 +132,8 @@ let
         "neoforge-26.1.1" = _1iqVgELP;
         "neoforge-26.1.2" = _1iqVgELP;
         "neoforge-26.2" = _1iqVgELP;
-        "neoforge-26.3" = _nkrmpRuR;
+        "neoforge-26.3" = _7YeOfyYp;
+        "neoforge-26.4" = _7YeOfyYp;
         "quilt-1.21" = _1iqVgELP;
         "quilt-1.21.1" = _1iqVgELP;
         "quilt-1.21.2" = _1iqVgELP;
@@ -134,7 +150,8 @@ let
         "quilt-26.1.1" = _1iqVgELP;
         "quilt-26.1.2" = _1iqVgELP;
         "quilt-26.2" = _1iqVgELP;
-        "quilt-26.3" = _nkrmpRuR;
+        "quilt-26.3" = _7YeOfyYp;
+        "quilt-26.4" = _7YeOfyYp;
         "pkg-1.0" = _hypmzYoW;
         "pkg-1.0+mod" = _EiCieJm0;
         "pkg-1.1" = _GYE6cKrE;
@@ -143,7 +160,9 @@ let
         "pkg-1.2+mod" = _1iqVgELP;
         "pkg-1.2.1" = _r2wR5xaK;
         "pkg-1.2.1+mod" = _nkrmpRuR;
-        "default" = _nkrmpRuR;
+        "pkg-1.2.2" = _qqJKyynn;
+        "pkg-1.2.2+mod" = _7YeOfyYp;
+        "default" = _7YeOfyYp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-return-of-the-killer-rabbit-of-caerbannog";

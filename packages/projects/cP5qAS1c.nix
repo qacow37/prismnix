@@ -101,6 +101,11 @@ let
             "file" = "AFKFish-0.2.jar";
             "hash" = "sha512-h7oswUWcpOG1nUmpH+1efGGrZYeBKKb/7iujc5511ErVnQdHldEYsXDXBv7Ri6ri/2aeyDKxKbkXkxSThmCc7A==";
         };
+        _e0Y0ul7a = {
+            "id" = "e0Y0ul7a";
+            "file" = "AFKFish-0.21.jar";
+            "hash" = "sha512-UZ3tM2YkOVYUwRj12S/0m+KpmDqo+bVQ8TBgWHcy/V4vz9sLWsxJgnuLW42NC1V7iO8w1V5lKkpAKq5jFB+Kdw==";
+        };
     in {
         "B0AKt7hE" = _B0AKt7hE;
         "H1y4wbXn" = _H1y4wbXn;
@@ -122,6 +127,7 @@ let
         "OfylGirR" = _OfylGirR;
         "Pz1ghMCh" = _Pz1ghMCh;
         "dHuMgjI9" = _dHuMgjI9;
+        "e0Y0ul7a" = _e0Y0ul7a;
         "fabric-1.20.1" = _B0AKt7hE;
         "fabric-1.20.2" = _H1y4wbXn;
         "fabric-1.20.4" = _iKL62AwI;
@@ -144,6 +150,7 @@ let
         "fabric-26.1.2" = _OfylGirR;
         "fabric-26.2" = _Pz1ghMCh;
         "fabric-26.3" = _dHuMgjI9;
+        "fabric-26.4" = _e0Y0ul7a;
         "pkg-0.1" = _B0AKt7hE;
         "pkg-0.2" = _dHuMgjI9;
         "pkg-0.3" = _iKL62AwI;
@@ -163,7 +170,8 @@ let
         "pkg-0.17" = _RJgFNmCe;
         "pkg-0.18" = _OfylGirR;
         "pkg-0.19" = _Pz1ghMCh;
-        "default" = _dHuMgjI9;
+        "pkg-0.21" = _e0Y0ul7a;
+        "default" = _e0Y0ul7a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "afkfish";

@@ -166,6 +166,11 @@ let
             "file" = "EntityCount-multiloader-0.6.2-26.3.jar";
             "hash" = "sha512-TLkoFtaa0AV7LrC0Jep8SCZZd5es+AqaQCtiu7nAnx/ileSSAbEbY5+m/Fx9YTdWmr3H1LbJgkA1AigTFyVjJg==";
         };
+        _LsgZravS = {
+            "id" = "LsgZravS";
+            "file" = "EntityCount-multiloader-0.6.2-26.4.jar";
+            "hash" = "sha512-UbsDk8krBUm48Oz7PZzCPqxFXn5KIBkBtdLC40GoZtqoxD0BijHLJos0kfbWAtJp1SsENDHLkzxoVCAd2QrN+A==";
+        };
     in {
         "OAjfRalQ" = _OAjfRalQ;
         "sNGalJzs" = _sNGalJzs;
@@ -200,6 +205,7 @@ let
         "NnC3hUK4" = _NnC3hUK4;
         "AoGfNj5q" = _AoGfNj5q;
         "jLRzKzWh" = _jLRzKzWh;
+        "LsgZravS" = _LsgZravS;
         "fabric-1.21.7" = _V19mHNEB;
         "fabric-1.21.8" = _V19mHNEB;
         "fabric-1.21.4" = _lGiSvrkj;
@@ -217,6 +223,7 @@ let
         "fabric-26.1.2" = _NnC3hUK4;
         "fabric-26.2" = _AoGfNj5q;
         "fabric-26.3" = _jLRzKzWh;
+        "fabric-26.4" = _LsgZravS;
         "neoforge-1.21.6" = _1Tcgbwie;
         "neoforge-1.21.7" = _1Tcgbwie;
         "neoforge-1.21.8" = _1Tcgbwie;
@@ -228,6 +235,7 @@ let
         "neoforge-26.1.2" = _NnC3hUK4;
         "neoforge-26.2" = _AoGfNj5q;
         "neoforge-26.3" = _jLRzKzWh;
+        "neoforge-26.4" = _LsgZravS;
         "pkg-0.1.3-1.21.7" = _OAjfRalQ;
         "pkg-0.1.4-1.21.7" = _sNGalJzs;
         "pkg-0.1.5-1.21.4" = _kxFLwfb5;
@@ -261,7 +269,8 @@ let
         "pkg-0.6.1-26.1.2" = _NnC3hUK4;
         "pkg-0.6.1-26.2" = _AoGfNj5q;
         "pkg-0.6.2-26.3" = _jLRzKzWh;
-        "default" = _jLRzKzWh;
+        "pkg-0.6.2-26.4" = _LsgZravS;
+        "default" = _LsgZravS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "entitycount-client";

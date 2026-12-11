@@ -51,6 +51,11 @@ let
             "file" = "PartyFlames-2.0.1-1.26.3.jar";
             "hash" = "sha512-tpRDJ7LolHL++2u2ng2nkPaMHGbocpBPtdpNOcvTRYgIFDk9dUH1g5Dg/SN7LPKYhcf/iOYwEXorr9NVGelqcg==";
         };
+        _xnJh4mOC = {
+            "id" = "xnJh4mOC";
+            "file" = "PartyFlames-2.0.1-1.26.4.jar";
+            "hash" = "sha512-Fe2R8IoLYM5w230oTqS3snWBkwiLUTYlHTjXDcAnMcxYjiasLqwOAmarYRKGmQ7RsXD6Nt8AH+mOZKOGNfsVuw==";
+        };
     in {
         "JfBw8OIv" = _JfBw8OIv;
         "BupsHKKg" = _BupsHKKg;
@@ -62,6 +67,7 @@ let
         "mrZT7Dee" = _mrZT7Dee;
         "SvBrkxk3" = _SvBrkxk3;
         "r12iojTB" = _r12iojTB;
+        "xnJh4mOC" = _xnJh4mOC;
         "fabric-1.21" = _JfBw8OIv;
         "fabric-1.21.1" = _JfBw8OIv;
         "fabric-1.21.2" = _BupsHKKg;
@@ -79,6 +85,7 @@ let
         "fabric-26.1.2" = _mrZT7Dee;
         "fabric-26.2" = _SvBrkxk3;
         "fabric-26.3" = _r12iojTB;
+        "fabric-26.4" = _xnJh4mOC;
         "pkg-1.0.0-1.21" = _JfBw8OIv;
         "pkg-1.1.0-1.21.2" = _BupsHKKg;
         "pkg-1.2.0-1.21.4" = _eiK7ouuY;
@@ -89,7 +96,8 @@ let
         "pkg-2.0.0-1.26.1" = _mrZT7Dee;
         "pkg-2.0.0-1.26.2" = _SvBrkxk3;
         "pkg-2.0.1-1.26.3" = _r12iojTB;
-        "default" = _r12iojTB;
+        "pkg-2.0.1-1.26.4" = _xnJh4mOC;
+        "default" = _xnJh4mOC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "party-flames";

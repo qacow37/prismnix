@@ -171,6 +171,11 @@ let
             "file" = "auto-fisher-26.3.jar";
             "hash" = "sha512-+Oxui2S3m85sJxmzIuA3peSIddAOuuGNKtsgFYix0GOCGSQmComb07hmbG6rQkpTKP7D8Yi+vNeCqRLqZf8ldQ==";
         };
+        _G4eNLFoq = {
+            "id" = "G4eNLFoq";
+            "file" = "auto-fisher-26.4.jar";
+            "hash" = "sha512-T05q3lAoDCGt0BW7R/8On69tcE4/FcpG5/GEWhsoRNFyuJGe0q1Qv/rMz0JgdknjFv0hFUnXd/uL86TVa940kA==";
+        };
     in {
         "RuUsMn1l" = _RuUsMn1l;
         "UNI2nFnj" = _UNI2nFnj;
@@ -206,6 +211,7 @@ let
         "aZmxVit5" = _aZmxVit5;
         "sYgHAfCH" = _sYgHAfCH;
         "Qm4J9m3h" = _Qm4J9m3h;
+        "G4eNLFoq" = _G4eNLFoq;
         "fabric-1.21" = _RuUsMn1l;
         "fabric-1.21.1" = _UNI2nFnj;
         "fabric-1.21.2" = _NRZfa01f;
@@ -223,6 +229,7 @@ let
         "fabric-26.1.2" = _mhCjiYfO;
         "fabric-26.2" = _LTWhPXKA;
         "fabric-26.3" = _Qm4J9m3h;
+        "fabric-26.4" = _G4eNLFoq;
         "forge-1.20.1" = _5EcOr9Cx;
         "neoforge-1.21" = _S417nddm;
         "neoforge-1.21.1" = _M36emykv;
@@ -273,7 +280,8 @@ let
         "pkg-26.1.1" = _faj27j7t;
         "pkg-26.1.2" = _aZmxVit5;
         "pkg-26.3" = _Qm4J9m3h;
-        "default" = _Qm4J9m3h;
+        "pkg-26.4" = _G4eNLFoq;
+        "default" = _G4eNLFoq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "afkfishing";

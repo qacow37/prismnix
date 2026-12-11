@@ -241,6 +241,11 @@ let
             "file" = "overworldpiglins-26.1.2-1.7.jar";
             "hash" = "sha512-d3slhra9k4NL3Y8MCZTkbZDuYnUOtf2LzC3guJJALaiqsDk9FFI5FsZSpycDKD+QnNGzDwTw8oHBv+/pPGrBdA==";
         };
+        _T4G0pliV = {
+            "id" = "T4G0pliV";
+            "file" = "overworldpiglins-26.4.0-1.7.jar";
+            "hash" = "sha512-QwkAMJYpkNJKKpINO9kxTnMEE6kVCCRPxvwsgqbK0sGY6FsRqo6uK4BoWTLu4V9kvW6SAEH5RfTE2W2i7D7H1w==";
+        };
     in {
         "vGQDP12E" = _vGQDP12E;
         "cGoEXVRG" = _cGoEXVRG;
@@ -290,6 +295,7 @@ let
         "pyvYbZVi" = _pyvYbZVi;
         "z9WwvKHp" = _z9WwvKHp;
         "csE37IQW" = _csE37IQW;
+        "T4G0pliV" = _T4G0pliV;
         "fabric-1.18.2" = _tvIXKhVy;
         "fabric-1.19.2" = _ehAlOmd4;
         "fabric-1.19.4" = _pqCFmnzw;
@@ -316,6 +322,7 @@ let
         "fabric-26.1.2" = _csE37IQW;
         "fabric-26.2" = _pyvYbZVi;
         "fabric-26.3" = _z9WwvKHp;
+        "fabric-26.4" = _T4G0pliV;
         "forge-1.18.2" = _tvIXKhVy;
         "forge-1.19.2" = _ehAlOmd4;
         "forge-1.19.4" = _pqCFmnzw;
@@ -340,6 +347,7 @@ let
         "forge-26.1.2" = _csE37IQW;
         "forge-26.2" = _pyvYbZVi;
         "forge-26.3" = _z9WwvKHp;
+        "forge-26.4" = _T4G0pliV;
         "quilt-1.18.2" = _tvIXKhVy;
         "quilt-1.19.2" = _ehAlOmd4;
         "quilt-1.19.4" = _pqCFmnzw;
@@ -366,6 +374,7 @@ let
         "quilt-26.1.2" = _csE37IQW;
         "quilt-26.2" = _pyvYbZVi;
         "quilt-26.3" = _z9WwvKHp;
+        "quilt-26.4" = _T4G0pliV;
         "neoforge-1.20.2" = _zSBBf4SJ;
         "neoforge-1.20.1" = _D3XwLWnx;
         "neoforge-1.20.3" = _TwyU47YG;
@@ -389,6 +398,7 @@ let
         "neoforge-26.1.2" = _csE37IQW;
         "neoforge-26.2" = _pyvYbZVi;
         "neoforge-26.3" = _z9WwvKHp;
+        "neoforge-26.4" = _T4G0pliV;
         "pkg-1.18.2-1.0-forge+fabric" = _vGQDP12E;
         "pkg-1.19.2-1.0-forge+fabric" = _cGoEXVRG;
         "pkg-1.19.4-1.0-forge+fabric" = _pqCFmnzw;
@@ -437,7 +447,8 @@ let
         "pkg-26.2.0-1.7-fabric+forge+neo" = _pyvYbZVi;
         "pkg-26.3.0-1.7-fabric+forge+neo" = _z9WwvKHp;
         "pkg-26.1.2-1.7-fabric+forge+neo" = _csE37IQW;
-        "default" = _csE37IQW;
+        "pkg-26.4.0-1.7-fabric+forge+neo" = _T4G0pliV;
+        "default" = _T4G0pliV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "overworld-piglins";

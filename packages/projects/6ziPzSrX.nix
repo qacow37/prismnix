@@ -206,6 +206,16 @@ let
             "file" = "tokorotenslime-neoforge-mc26.3-1.4.2.jar";
             "hash" = "sha512-kBNUsTgBfJ6GGQO/hIX+USxlvVu9fZ66JOZqCmw1GCkX+Guqt2fo/gBO9poqhqaH7Y0nAw/rnZ3HruwHivLXGg==";
         };
+        _PmtiHFSs = {
+            "id" = "PmtiHFSs";
+            "file" = "tokorotenslime-fabric-mc26.4-1.4.2.jar";
+            "hash" = "sha512-9C9No3wDxbiHOY7tAPCeIWSl51WvLEMOVz9O+IMtLM54mau7dQP3kBHHzJImL1nQMNTEJmAp2VRfeHE7+EdZug==";
+        };
+        _OjOTPioT = {
+            "id" = "OjOTPioT";
+            "file" = "tokorotenslime-neoforge-mc26.4-1.4.2.jar";
+            "hash" = "sha512-R9wsRN2lPJ3jF1W5P/bsw1Ei36XVXOIXxyYbFkdMgevpVSxyvQ4twb9L2fRusdCD4gba/XuArK1KtUmTI9wNHA==";
+        };
     in {
         "iw0Xcuuk" = _iw0Xcuuk;
         "uOcBtlaA" = _uOcBtlaA;
@@ -248,6 +258,8 @@ let
         "IBXiVF0T" = _IBXiVF0T;
         "Jwup3Hjc" = _Jwup3Hjc;
         "Rra0X5Ke" = _Rra0X5Ke;
+        "PmtiHFSs" = _PmtiHFSs;
+        "OjOTPioT" = _OjOTPioT;
         "fabric-1.21.8" = _v8ewcgdY;
         "fabric-1.21.9" = _YNJV3GYB;
         "fabric-1.21.10" = _YNJV3GYB;
@@ -259,12 +271,14 @@ let
         "fabric-1.20.1" = _AGac66Cu;
         "fabric-1.21.1" = _kS64ArtJ;
         "fabric-26.3" = _Jwup3Hjc;
+        "fabric-26.4" = _PmtiHFSs;
         "neoforge-26.1" = _2vDRyQkh;
         "neoforge-26.1.1" = _2vDRyQkh;
         "neoforge-26.1.2" = _2vDRyQkh;
         "neoforge-26.2" = _IBXiVF0T;
         "neoforge-1.21.1" = _UL2AFyRR;
         "neoforge-26.3" = _Rra0X5Ke;
+        "neoforge-26.4" = _OjOTPioT;
         "forge-1.20.1" = _7uMJ74rD;
         "pkg-1.0.0+mc1.21.8" = _iw0Xcuuk;
         "pkg-1.0.0+mc1.21.9-11" = _uOcBtlaA;
@@ -307,7 +321,9 @@ let
         "pkg-1.4.2+26.2-neoforge" = _IBXiVF0T;
         "pkg-1.4.2+26.3-fabric" = _Jwup3Hjc;
         "pkg-1.4.2+26.3-neoforge" = _Rra0X5Ke;
-        "default" = _Rra0X5Ke;
+        "pkg-1.4.2+26.4-fabric" = _PmtiHFSs;
+        "pkg-1.4.2+26.4-neoforge" = _OjOTPioT;
+        "default" = _OjOTPioT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tokorotenslime";

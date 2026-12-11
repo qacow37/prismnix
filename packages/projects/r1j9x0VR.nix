@@ -36,6 +36,11 @@ let
             "file" = "farmersassortment-1.20.1-1.6-HH.jar";
             "hash" = "sha512-yDldQ+J9xY5X+CllGLS1Zz5Wd83+LzXDdX0aXttrJYyVZrTMsboHbBtKOJ2pTJwktqGAFrjykOkEnINv2zeqXA==";
         };
+        _W8nEns2j = {
+            "id" = "W8nEns2j";
+            "file" = "farmersassortment-1.20.1-1.65-HH.jar";
+            "hash" = "sha512-zX2jHIQ5KNYKRwkGkXDlyCkyz6Urqh3EQEypm8MhrRtupQAlifpqUjOZb5QOgoAQdsvdMIBKxfRYdkBvQ8DahA==";
+        };
     in {
         "4NebyCcN" = _4NebyCcN;
         "ypj9BEnN" = _ypj9BEnN;
@@ -44,7 +49,8 @@ let
         "oI17eBVO" = _oI17eBVO;
         "3hfHlAYH" = _3hfHlAYH;
         "WJ2DJ4Vy" = _WJ2DJ4Vy;
-        "forge-1.20.1" = _WJ2DJ4Vy;
+        "W8nEns2j" = _W8nEns2j;
+        "forge-1.20.1" = _W8nEns2j;
         "pkg-1.20.1-0.5" = _4NebyCcN;
         "pkg-1.20.1-0.75" = _ypj9BEnN;
         "pkg-1.20.1-1.0" = _yN27URdN;
@@ -52,7 +58,8 @@ let
         "pkg-1.20.1-1.5" = _oI17eBVO;
         "pkg-1.20.1-1.55" = _3hfHlAYH;
         "pkg-1.20.1-1.6" = _WJ2DJ4Vy;
-        "default" = _WJ2DJ4Vy;
+        "pkg-1.20.1-1.65" = _W8nEns2j;
+        "default" = _W8nEns2j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "farmers-assortment";

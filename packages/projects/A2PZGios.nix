@@ -481,6 +481,21 @@ let
             "file" = "worldportal-neoforge-0.0.14+26.3.jar";
             "hash" = "sha512-lH92ZDPI5tf25zAzg8MQKPkvGqPG8jgrDcpGS4SSqUo1/42pwyd7CMBAVjYqM1Ix60WUX8Y4pdRRYFlcVP4J7g==";
         };
+        _StNKg1wQ = {
+            "id" = "StNKg1wQ";
+            "file" = "worldportal-fabric-0.0.14+26.4.jar";
+            "hash" = "sha512-6qF2+jRx6GeUfnqrgsP1Mh6rv1UimUCQcQ+dd3tie8I6+PNgqL011zHaYj9hrT/8u2SkZIFH3ONtnjQ2Ggdv9w==";
+        };
+        _J1gSu7Pc = {
+            "id" = "J1gSu7Pc";
+            "file" = "worldportal-neoforge-0.0.14+26.4.jar";
+            "hash" = "sha512-LEYPqXRhR1uhYW6+tbvTpCe6p1ZfYgrgKb95Fpc2lhWLaWB5vPrA9UMoKvmvDJkO4LJtWVKEkNrxYUfIZEhIkg==";
+        };
+        _GSOMau6e = {
+            "id" = "GSOMau6e";
+            "file" = "worldportal-neoforge-0.0.14+hotfix+1.21.1.jar";
+            "hash" = "sha512-hZAAs16I4xTuEQgUpnnKlzWJAAjpj/1ScpI9KcQa4Uc/7OzQ4EitJkULYo+Tv2rSIF463lGNXNInTdgkWQRqLA==";
+        };
     in {
         "zAIpb2Y3" = _zAIpb2Y3;
         "ylP9ciFX" = _ylP9ciFX;
@@ -578,6 +593,9 @@ let
         "6dU8gFCB" = _6dU8gFCB;
         "Sp01eVM2" = _Sp01eVM2;
         "4bR0EE7w" = _4bR0EE7w;
+        "StNKg1wQ" = _StNKg1wQ;
+        "J1gSu7Pc" = _J1gSu7Pc;
+        "GSOMau6e" = _GSOMau6e;
         "fabric-1.20.1" = _JaeG6Fdq;
         "fabric-1.21" = _VP9a1CTk;
         "fabric-1.21.1" = _1Yu1knmP;
@@ -596,10 +614,11 @@ let
         "fabric-26.1.2" = _3t5f1XjO;
         "fabric-26.2" = _3t5f1XjO;
         "fabric-26.3" = _Sp01eVM2;
+        "fabric-26.4" = _StNKg1wQ;
         "forge-1.20.1" = _FtAu1baS;
         "neoforge-1.20.1" = _d5mlMqGh;
         "neoforge-1.21" = _kitApnnw;
-        "neoforge-1.21.1" = _ZPkglMHM;
+        "neoforge-1.21.1" = _GSOMau6e;
         "neoforge-1.21.2" = _5EqRE3bd;
         "neoforge-1.21.3" = _5EqRE3bd;
         "neoforge-1.21.5" = _Bc5BFB0Y;
@@ -615,6 +634,7 @@ let
         "neoforge-26.1.2" = _6dU8gFCB;
         "neoforge-26.2" = _6dU8gFCB;
         "neoforge-26.3" = _4bR0EE7w;
+        "neoforge-26.4" = _J1gSu7Pc;
         "pkg-0.0.1" = _ylP9ciFX;
         "pkg-0.0.2" = _10qdUiea;
         "pkg-0.0.3" = _7voXPMf9;
@@ -657,7 +677,9 @@ let
         "pkg-0.0.14+1.21.1" = _ZPkglMHM;
         "pkg-0.0.14+26.1" = _6dU8gFCB;
         "pkg-0.0.14+26.3" = _4bR0EE7w;
-        "default" = _4bR0EE7w;
+        "pkg-0.0.14+26.4" = _J1gSu7Pc;
+        "pkg-0.0.14+hotfix+1.21.1" = _GSOMau6e;
+        "default" = _GSOMau6e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "worldportal";

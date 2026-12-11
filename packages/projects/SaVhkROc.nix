@@ -196,6 +196,21 @@ let
             "file" = "uncraftablenomore-fabric-26.2-1.0.8.jar";
             "hash" = "sha512-k5QH+oNp/EZvA55zMkNRHfI3P7eJ1UOoRrVJBDkkbpby+NDvbhksDxoylZDcrO5/FANHEoYVjmuCOA71P3qEEg==";
         };
+        _bikPrrRB = {
+            "id" = "bikPrrRB";
+            "file" = "uncraftablenomore-fabric-26.4-1.0.8.jar";
+            "hash" = "sha512-KwIsXR6Buzn5yskr8HGFcSxgmQWEJbyohAi4/opFu7fU1uKXoNjwv4ac+X7I/ZCp1K6eSSkcGp9CQ8gJqH7v/A==";
+        };
+        _yV6FDccs = {
+            "id" = "yV6FDccs";
+            "file" = "uncraftablenomore-forge-26.4-1.0.8.jar";
+            "hash" = "sha512-zqpX/dSFjNOQO4ZKrGt6sZx8xYHGLPcPXNuWF1aB+gt8qvGKDXGoEPM6SEoffWTjPhUNJEPLed2xTcjx7psCww==";
+        };
+        _AO4eJXVY = {
+            "id" = "AO4eJXVY";
+            "file" = "uncraftablenomore-neoforge-26.4-1.0.8.jar";
+            "hash" = "sha512-EzJL3IRAkn0RBQboxgvefoe7j461QbYKrd8gXDxC/s6zSZtb0h7GxtL7vLLAFIdZoqjiF9Gl1oEUBZFAlFT7JA==";
+        };
     in {
         "rQO7lkHj" = _rQO7lkHj;
         "NjccOA87" = _NjccOA87;
@@ -236,20 +251,26 @@ let
         "GDMdCy0h" = _GDMdCy0h;
         "6xtuAn0y" = _6xtuAn0y;
         "5FDHGN7G" = _5FDHGN7G;
+        "bikPrrRB" = _bikPrrRB;
+        "yV6FDccs" = _yV6FDccs;
+        "AO4eJXVY" = _AO4eJXVY;
         "forge-1.20.1" = _jKtNA77C;
         "forge-1.21.1" = _UcgY9cRK;
         "forge-26.1.2" = _gy6rVflx;
         "forge-26.2" = _3dMj34oh;
         "forge-26.3" = _Ki3ID3De;
+        "forge-26.4" = _yV6FDccs;
         "neoforge-1.21.1" = _ZlZhMKou;
         "neoforge-26.1.2" = _8ZXUYHk1;
         "neoforge-26.2" = _GDMdCy0h;
         "neoforge-26.3" = _VoQlL7d4;
+        "neoforge-26.4" = _AO4eJXVY;
         "fabric-1.20.1" = _6iD5USjx;
         "fabric-1.21.1" = _xGLhtwxO;
         "fabric-26.1.2" = _6xtuAn0y;
         "fabric-26.2" = _5FDHGN7G;
         "fabric-26.3" = _HY8AZi1j;
+        "fabric-26.4" = _bikPrrRB;
         "pkg-v1.0.0" = _rQO7lkHj;
         "pkg-v1.0.1" = _NjccOA87;
         "pkg-v1.0.2" = _Cn2dhrhn;
@@ -258,8 +279,8 @@ let
         "pkg-v1.0.5" = _ugV1lKA8;
         "pkg-v1.0.6" = _OIeIn4FP;
         "pkg-v1.0.7" = _HY8AZi1j;
-        "pkg-v1.0.8" = _5FDHGN7G;
-        "default" = _5FDHGN7G;
+        "pkg-v1.0.8" = _AO4eJXVY;
+        "default" = _AO4eJXVY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "uncraftable-no-more";

@@ -71,6 +71,11 @@ let
             "file" = "GuidePackLitematica_26.3.zip";
             "hash" = "sha512-7F8NqS/Zrf0gmwh5xdfBbJXGpqdOyOI3VTVw5BYljVgeFYLoRc2jE9N9HXAEUOp8BPmMJIH5Wp0wFpNFYrWVsg==";
         };
+        _EBtLimTd = {
+            "id" = "EBtLimTd";
+            "file" = "GuidePackLitematica_26.4.zip";
+            "hash" = "sha512-ll3jvhlwIOhngkylHNa+eX0ZkfpluhP7SM/nCikhNwKkMpwyGJybZdnYcsil3pywpT8CTR298FMnn/5R0Q41oQ==";
+        };
     in {
         "bGUjTlqL" = _bGUjTlqL;
         "5AQkziQL" = _5AQkziQL;
@@ -86,6 +91,7 @@ let
         "hc22wVnB" = _hc22wVnB;
         "88qXEoTE" = _88qXEoTE;
         "z80TcLtX" = _z80TcLtX;
+        "EBtLimTd" = _EBtLimTd;
         "minecraft-1.20.2" = _BtcRBFHb;
         "minecraft-1.20" = _BtcRBFHb;
         "minecraft-1.20.1" = _BtcRBFHb;
@@ -115,6 +121,7 @@ let
         "minecraft-26.1.2" = _hc22wVnB;
         "minecraft-26.2" = _88qXEoTE;
         "minecraft-26.3" = _z80TcLtX;
+        "minecraft-26.4" = _EBtLimTd;
         "pkg-1" = _Mj6lRTbf;
         "pkg-1.5" = _mHGzznGT;
         "pkg-1.5.1" = _R1Wko4PS;
@@ -127,7 +134,8 @@ let
         "pkg-26.1" = _hc22wVnB;
         "pkg-26.2" = _88qXEoTE;
         "pkg-26.3" = _z80TcLtX;
-        "default" = _z80TcLtX;
+        "pkg-26.4" = _EBtLimTd;
+        "default" = _EBtLimTd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "guidepacklitematica";

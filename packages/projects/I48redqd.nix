@@ -76,6 +76,11 @@ let
             "file" = "vulkanflow-1.1.2.jar";
             "hash" = "sha512-RSGxQCbIdb8/XToPsOQE+QRyQaGdh9RewiATofZlzJSRC4RZjmJv6JYh/uW5LSOb9PFLLM7NpaCUDWm12/P3wg==";
         };
+        _NZXjcNL6 = {
+            "id" = "NZXjcNL6";
+            "file" = "vulkanflow-1.1.2.jar";
+            "hash" = "sha512-KOVtN10PBwlm3rUCwqukp9+DSjFViIebQY+67tMlDnp4pH0jybDJlP9G8ZzTiBprSWA17IH1SEpUvnhRiB6feg==";
+        };
     in {
         "qyLiKlzg" = _qyLiKlzg;
         "aaqg4pDN" = _aaqg4pDN;
@@ -92,11 +97,13 @@ let
         "2Q1Wm8Hm" = _2Q1Wm8Hm;
         "cECV72vc" = _cECV72vc;
         "jHQ7yM8y" = _jHQ7yM8y;
+        "NZXjcNL6" = _NZXjcNL6;
         "fabric-26.2" = _e1LxKEYw;
         "fabric-26.3" = _jHQ7yM8y;
         "fabric-26.1.2" = _cECV72vc;
         "fabric-26.1.1" = _cECV72vc;
         "fabric-26.1" = _cECV72vc;
+        "fabric-26.4" = _NZXjcNL6;
         "pkg-0.1.0-alpha" = _qyLiKlzg;
         "pkg-0.1.1-alpha" = _aaqg4pDN;
         "pkg-0.1.11-alpha" = _61rw3ElR;
@@ -111,8 +118,8 @@ let
         "pkg-1.1.1+26.1" = _FzTga2ZM;
         "pkg-1.1.1" = _2Q1Wm8Hm;
         "pkg-1.1.1+26.1.r5" = _cECV72vc;
-        "pkg-1.1.2" = _jHQ7yM8y;
-        "default" = _jHQ7yM8y;
+        "pkg-1.1.2" = _NZXjcNL6;
+        "default" = _NZXjcNL6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vulkanflow";

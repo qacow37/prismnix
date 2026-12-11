@@ -376,6 +376,11 @@ let
             "file" = "betterallay-NEOFORGE-1.6.0-26.4.jar";
             "hash" = "sha512-dXZ7pg3QNVQ202PSmzXW+q7rMU0UZ20XRpvBUzuR1KDS3PibubpAWbeiyQrojdTwM6C8r9vsD/Er1lE6w6wKkQ==";
         };
+        _5UnXbwVy = {
+            "id" = "5UnXbwVy";
+            "file" = "betterallay-FORGE-1.6.0-26.4.jar";
+            "hash" = "sha512-PCQi1tyroAIkLVTbQGaiNBzkbRqxogQlgP9bqJvznYbF7gVPiOBkoS5qLfF+UOwObJR6Gk2E8+Wnrhqs94wnRA==";
+        };
     in {
         "fjmNS58j" = _fjmNS58j;
         "yk53ESm4" = _yk53ESm4;
@@ -452,6 +457,7 @@ let
         "1rZLauOJ" = _1rZLauOJ;
         "cqZSAsgX" = _cqZSAsgX;
         "lTRNqbtu" = _lTRNqbtu;
+        "5UnXbwVy" = _5UnXbwVy;
         "fabric-1.19" = _fjmNS58j;
         "fabric-1.19.1" = _gBXWhVlR;
         "fabric-1.19.2" = _9k6GZWQl;
@@ -495,6 +501,7 @@ let
         "forge-26.1" = _sjv94EIv;
         "forge-26.2" = _SyJRhvHC;
         "forge-26.3" = _NKXqMbpS;
+        "forge-26.4" = _5UnXbwVy;
         "quilt-1.21" = _YPXwMDYV;
         "quilt-1.21.1" = _VouqcBwV;
         "quilt-1.21.4" = _Rj3T7Mqv;
@@ -573,7 +580,8 @@ let
         "pkg-1.6.0+neoforge-26.3" = _1rZLauOJ;
         "pkg-1.6.0+fabric-26.4" = _cqZSAsgX;
         "pkg-1.6.0+neoforge-26.4" = _lTRNqbtu;
-        "default" = _lTRNqbtu;
+        "pkg-1.6.0+forge-26.4" = _5UnXbwVy;
+        "default" = _5UnXbwVy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-allay";

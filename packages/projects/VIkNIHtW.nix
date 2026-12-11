@@ -1126,6 +1126,16 @@ let
             "file" = "PTS-Deco-2026.17.0-Fabric26.3.jar";
             "hash" = "sha512-NI7zx6m1H6/jXHz2CoxHhgfpYpWxYMU+o3Aj2M6N/UF0q2W5aIsaRZi3YcTr72ciKhyA1kzBh8MPBHydg4xaMg==";
         };
+        _iGrD1WUb = {
+            "id" = "iGrD1WUb";
+            "file" = "PTS-Deco-18.0-NeoForge26.4.jar";
+            "hash" = "sha512-YNGtWP3gdbUfHEQ9xYTEoHDjrRHGXvfD9NkpwXkv2l4b0OGNntEUAirFFBDgzYMQj2U6apAuiOJonnZamUNbiw==";
+        };
+        _zFVlG0wG = {
+            "id" = "zFVlG0wG";
+            "file" = "PTS-Deco-18.0-Fabric26.4.jar";
+            "hash" = "sha512-cjHMjj7Oxb+E4vIORdNAauIT0KVhTBhQgeoEDcgo8/XXtODO4HNBYcnyDQejbIfNNbmtoITy/JZT+BNg26pyRg==";
+        };
     in {
         "gXwvTDUc" = _gXwvTDUc;
         "AFD7ZtJ7" = _AFD7ZtJ7;
@@ -1352,6 +1362,8 @@ let
         "gQr9XKtI" = _gQr9XKtI;
         "gcl6DyKJ" = _gcl6DyKJ;
         "a0d8u7zU" = _a0d8u7zU;
+        "iGrD1WUb" = _iGrD1WUb;
+        "zFVlG0wG" = _zFVlG0wG;
         "forge-1.19.2" = _RKmFZqQy;
         "forge-1.19.4" = _OzYSzRhy;
         "forge-1.20.1" = _A442ExRC;
@@ -1414,6 +1426,7 @@ let
         "fabric-26.1.2" = _gVmVZfyD;
         "fabric-26.2" = _tcZ2rzPh;
         "fabric-26.3" = _a0d8u7zU;
+        "fabric-26.4" = _zFVlG0wG;
         "neoforge-1.20.4" = _NoxCyjkF;
         "neoforge-1.21.1" = _NBkrRFFg;
         "neoforge-1.21.8" = _EsRsbvrB;
@@ -1436,6 +1449,7 @@ let
         "neoforge-26.1.2" = _12kBzErC;
         "neoforge-26.2" = _H8AxSHIO;
         "neoforge-26.3" = _gcl6DyKJ;
+        "neoforge-26.4" = _iGrD1WUb;
         "pkg-forge3.0.9-1.19.2" = _gXwvTDUc;
         "pkg-fabric3.0.9-1.19.2" = _AFD7ZtJ7;
         "pkg-forge3.0.9-1.19.4" = _PU2Rfs72;
@@ -1654,7 +1668,9 @@ let
         "pkg-2026.16.0-fabric26.3" = _gQr9XKtI;
         "pkg-2026.17.0-neoforge26.3" = _gcl6DyKJ;
         "pkg-2026.17.0-fabric26.3" = _a0d8u7zU;
-        "default" = _a0d8u7zU;
+        "pkg-18.0-neoforge26.4" = _iGrD1WUb;
+        "pkg-18-fabric26.4" = _zFVlG0wG;
+        "default" = _zFVlG0wG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pts-deco";

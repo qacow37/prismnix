@@ -141,6 +141,11 @@ let
             "file" = "ender-eyes-14.0.0+26.3.jar";
             "hash" = "sha512-bqaNAD7jwUiq8Hte8yVwIcJf9b4hgY30lDri1GmofQaqQXJS6eEQMNpUWyqUAf8hXQknucsMGWsPK2QMM3ZcYQ==";
         };
+        _KqMGU3EQ = {
+            "id" = "KqMGU3EQ";
+            "file" = "ender-eyes-15.0.0+26.4.jar";
+            "hash" = "sha512-jq2LLYxXudpy9f7rgMeQfjlmk4R/VEoZnJwD+G2S53jsdoc9xtTOjftg3lUrdjCbMQKsdlv8kTVq/5C9T+JbiQ==";
+        };
     in {
         "3aTQFcFM" = _3aTQFcFM;
         "lpkFMa7C" = _lpkFMa7C;
@@ -170,6 +175,7 @@ let
         "mqRiCc7Y" = _mqRiCc7Y;
         "ycP7Tjmr" = _ycP7Tjmr;
         "7XYMyoPR" = _7XYMyoPR;
+        "KqMGU3EQ" = _KqMGU3EQ;
         "fabric-1.20" = _lcT1xB0L;
         "fabric-1.20.1" = _lcT1xB0L;
         "fabric-1.20.2" = _nVUtA9dp;
@@ -196,6 +202,7 @@ let
         "fabric-26.2" = _mqRiCc7Y;
         "fabric-26.3-snapshot-7" = _ycP7Tjmr;
         "fabric-26.3" = _7XYMyoPR;
+        "fabric-26.4" = _KqMGU3EQ;
         "pkg-1.0.0" = _3aTQFcFM;
         "pkg-2.0.0" = _lpkFMa7C;
         "pkg-2.1.0" = _uYCO9r8y;
@@ -223,7 +230,8 @@ let
         "pkg-13.0.0+26.2" = _mqRiCc7Y;
         "pkg-14.0.0-beta+26.3" = _ycP7Tjmr;
         "pkg-14.0.0+26.3" = _7XYMyoPR;
-        "default" = _7XYMyoPR;
+        "pkg-15.0.0+26.4" = _KqMGU3EQ;
+        "default" = _KqMGU3EQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ender-eyes";

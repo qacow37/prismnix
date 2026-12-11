@@ -46,6 +46,16 @@ let
             "file" = "retroauth-1.3.1+mcb1.7.3-babric.jar";
             "hash" = "sha512-/0dCOjmHNC4PKfqV9u/iyfH63e1DbKYd2gDtPUfT0VLjb+AK4PNUvFgXTGkTaEuEAD9pKgu7/br8s1Xtvm5poA==";
         };
+        _9qHPNhIm = {
+            "id" = "9qHPNhIm";
+            "file" = "retroauth-1.3.2+mcb1.7.3.jar";
+            "hash" = "sha512-DUdKAZYdUSFuxZHERGyB2J2hJh/APe7V3xWuUXdVS4sNuuB9+QzrHWkGcd1xrdCsJvjTa6Rt8xfHC8sQq/9cdw==";
+        };
+        _VZYBwjLN = {
+            "id" = "VZYBwjLN";
+            "file" = "retroauth-1.3.2+mcb1.7.3-babric.jar";
+            "hash" = "sha512-z1KZmexB6kISmExftF/JoAILkvpGuZa5vNZVCB4dbka0iTUhNa4NwgcBPCS7tiE3pwsmozeWOasmpnckfswI+w==";
+        };
     in {
         "7wHHQp3x" = _7wHHQp3x;
         "Wi9dFRsC" = _Wi9dFRsC;
@@ -56,8 +66,10 @@ let
         "rMUEMN5C" = _rMUEMN5C;
         "yggi0Pjy" = _yggi0Pjy;
         "APWOe78q" = _APWOe78q;
-        "babric-b1.7.3" = _APWOe78q;
-        "ornithe-b1.7.3" = _yggi0Pjy;
+        "9qHPNhIm" = _9qHPNhIm;
+        "VZYBwjLN" = _VZYBwjLN;
+        "babric-b1.7.3" = _VZYBwjLN;
+        "ornithe-b1.7.3" = _9qHPNhIm;
         "pkg-1.0.0" = _7wHHQp3x;
         "pkg-1.0.1" = _Wi9dFRsC;
         "pkg-1.1.0" = _zoGQ6eiL;
@@ -67,7 +79,9 @@ let
         "pkg-1.3.0+mcb1.7.3+babric" = _rMUEMN5C;
         "pkg-1.3.1+mcb1.7.3" = _yggi0Pjy;
         "pkg-1.3.1+mcb1.7.3+babric" = _APWOe78q;
-        "default" = _APWOe78q;
+        "pkg-1.3.2+mcb1.7.3" = _9qHPNhIm;
+        "pkg-1.3.2+mcb1.7.3+babric" = _VZYBwjLN;
+        "default" = _VZYBwjLN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "retroauth";

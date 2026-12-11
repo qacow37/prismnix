@@ -36,6 +36,11 @@ let
             "file" = "endermans-null-1.5.jar";
             "hash" = "sha512-p38ab56p+uGXdvTqj5oVnRqYUgQznEI0jEzJo/Us5+yu6WQ/LiT/RwbvxhfHu8TVXVOjNqjCygBE+/5M7n7eBA==";
         };
+        _noUYsQXV = {
+            "id" = "noUYsQXV";
+            "file" = "endermans-null-1.5.1-server-side-unique.jar";
+            "hash" = "sha512-rR+EucHM6vaKbrpKTvoN7bLc1VqUd6QvpmrZfgjHgZao/HMippb1DArQVOr/vBuaU9u5Uekrklgk75vgUBxf+A==";
+        };
     in {
         "jYRMjFrf" = _jYRMjFrf;
         "ZNTvvtUA" = _ZNTvvtUA;
@@ -44,7 +49,8 @@ let
         "EDHoo7Z1" = _EDHoo7Z1;
         "wNUgXnGD" = _wNUgXnGD;
         "7RWfPt13" = _7RWfPt13;
-        "fabric-26.3" = _wNUgXnGD;
+        "noUYsQXV" = _noUYsQXV;
+        "fabric-26.3" = _noUYsQXV;
         "fabric-1.21.11" = _7RWfPt13;
         "pkg-1.1" = _jYRMjFrf;
         "pkg-1.2" = _ZNTvvtUA;
@@ -53,7 +59,8 @@ let
         "pkg-1.4-1.21.11" = _EDHoo7Z1;
         "pkg-1.5" = _wNUgXnGD;
         "pkg-1.5-1.21.11" = _7RWfPt13;
-        "default" = _7RWfPt13;
+        "pkg-1.5.1-server-side-unique" = _noUYsQXV;
+        "default" = _noUYsQXV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "endermans-null";

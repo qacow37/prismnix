@@ -521,6 +521,21 @@ let
             "file" = "LegacySkyblock-2.10.1-26.3+_fabric.jar";
             "hash" = "sha512-W7GNPETuehlFTWalqUOpmfMYoyQiOQKe+qblnTzVTF3rWqLDfIlNT4OS1ZpClFtuPYIMwqX/Iatmz7Ux4zObjw==";
         };
+        _5K3UZwqF = {
+            "id" = "5K3UZwqF";
+            "file" = "LegacySkyblock-2.10.2-26.2+_fabric.jar";
+            "hash" = "sha512-+hvV7dZflVWSi6WPL6HwdC4BxQTi+diJ7CUMm8LqOwAbMk4PWILEn6bG+M3/1OuKbMtZ+HO4nNHwO9dbegoEWQ==";
+        };
+        _qSr8V8sr = {
+            "id" = "qSr8V8sr";
+            "file" = "LegacySkyblock-2.10.2-26.3+_fabric.jar";
+            "hash" = "sha512-jQ+oqJb8R2lV5L6mx/qpOGzRVfyh5zNZDC1vvLL2kGSsZN0z5eEXN3InJcwejOXFZVsmq3IQZoLIR/AS8iwAlA==";
+        };
+        _cK3N7ce9 = {
+            "id" = "cK3N7ce9";
+            "file" = "LegacySkyblock-2.10.2-26.4+_fabric.jar";
+            "hash" = "sha512-BrWo1Mhir5hlwJigr0WRXZKkYLmLN8Mq0sU+qAXVoY9gcjJ2Vyu4midjiKCJbiSu8cmHcwDd54nD/Uak1XmBKA==";
+        };
     in {
         "eZumbtm9" = _eZumbtm9;
         "IexQ8tcL" = _IexQ8tcL;
@@ -626,6 +641,9 @@ let
         "plRHDJ6r" = _plRHDJ6r;
         "xIhavBHi" = _xIhavBHi;
         "6klk1RPc" = _6klk1RPc;
+        "5K3UZwqF" = _5K3UZwqF;
+        "qSr8V8sr" = _qSr8V8sr;
+        "cK3N7ce9" = _cK3N7ce9;
         "fabric-1.21.5" = _xUDP9j5l;
         "fabric-1.21.6" = _JQLsJQWC;
         "fabric-1.21.7" = _JQLsJQWC;
@@ -636,8 +654,9 @@ let
         "fabric-1.21.9" = _atL8ssMi;
         "fabric-26.1.1" = _plRHDJ6r;
         "fabric-26.1.2" = _plRHDJ6r;
-        "fabric-26.2" = _xIhavBHi;
-        "fabric-26.3" = _6klk1RPc;
+        "fabric-26.2" = _5K3UZwqF;
+        "fabric-26.3" = _qSr8V8sr;
+        "fabric-26.4" = _cK3N7ce9;
         "pkg-1.0.0" = _eZumbtm9;
         "pkg-1.1.0" = _IexQ8tcL;
         "pkg-1.1.1" = _DIQB3R1c;
@@ -742,7 +761,10 @@ let
         "pkg-2.10.1-26.1+" = _plRHDJ6r;
         "pkg-2.10.1-26.2+" = _xIhavBHi;
         "pkg-2.10.1-26.3+" = _6klk1RPc;
-        "default" = _6klk1RPc;
+        "pkg-2.10.2-26.2+" = _5K3UZwqF;
+        "pkg-2.10.2-26.3+" = _qSr8V8sr;
+        "pkg-2.10.2-26.4+" = _cK3N7ce9;
+        "default" = _cK3N7ce9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "legacyskyblock";

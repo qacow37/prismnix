@@ -71,6 +71,11 @@ let
             "file" = "extended-enchanting-2.0.0+26.3.jar";
             "hash" = "sha512-i5Gpg1mf4YJpDxDoIkoeM9YWZQPNwaqN7vOwcDy257BVPXgMZ+82zQFTM+wKwCyOhDOiw/Fa+uSu1mfVIPZPvQ==";
         };
+        _7rUGhKKb = {
+            "id" = "7rUGhKKb";
+            "file" = "extended-enchanting-2.0.0+26.4.jar";
+            "hash" = "sha512-1SlOlfawhHVll3DwipeH9yg04Hgzk1tTMkId0VJreAzYX1EZ3aNC5E5tqoIoeJahrYGgb5oVjufokTL8C1v3Gg==";
+        };
     in {
         "PdEXVQbz" = _PdEXVQbz;
         "yrQZi4wZ" = _yrQZi4wZ;
@@ -86,6 +91,7 @@ let
         "5xdEpe6t" = _5xdEpe6t;
         "A2O2OpiY" = _A2O2OpiY;
         "PL1dYL9f" = _PL1dYL9f;
+        "7rUGhKKb" = _7rUGhKKb;
         "fabric-1.20" = _gOfLa49A;
         "fabric-1.20.1" = _gOfLa49A;
         "fabric-1.20.2" = _gOfLa49A;
@@ -110,6 +116,7 @@ let
         "fabric-26.1.2" = _5xdEpe6t;
         "fabric-26.2" = _A2O2OpiY;
         "fabric-26.3" = _PL1dYL9f;
+        "fabric-26.4" = _7rUGhKKb;
         "quilt-1.20" = _gOfLa49A;
         "quilt-1.20.1" = _gOfLa49A;
         "quilt-1.20.2" = _gOfLa49A;
@@ -134,6 +141,7 @@ let
         "quilt-26.1.2" = _5xdEpe6t;
         "quilt-26.2" = _A2O2OpiY;
         "quilt-26.3" = _PL1dYL9f;
+        "quilt-26.4" = _7rUGhKKb;
         "pkg-1.0.0+1.20.1" = _PdEXVQbz;
         "pkg-1.0.1+1.20.6" = _yrQZi4wZ;
         "pkg-1.0.2+1.20.6" = _o33raGjI;
@@ -148,7 +156,8 @@ let
         "pkg-2.0.0+26.1" = _5xdEpe6t;
         "pkg-2.0.0+26.2" = _A2O2OpiY;
         "pkg-2.0.0+26.3" = _PL1dYL9f;
-        "default" = _PL1dYL9f;
+        "pkg-2.0.0+26.4" = _7rUGhKKb;
+        "default" = _7rUGhKKb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extended-enchanting";

@@ -136,6 +136,11 @@ let
             "file" = "Blastcraft-1.20.1-0.8.0.jar";
             "hash" = "sha512-jC1c/hCRND+IyA5wZ4lEmDIIN0IRyw5HGyGIvj7zqZNsQFhsWQdNmPmLvcO2oswRMrZ6WgUnAFC3X1bgDV7nxA==";
         };
+        _1Ue8KheH = {
+            "id" = "1Ue8KheH";
+            "file" = "blastcraft-1.21.4-0.8.0.jar";
+            "hash" = "sha512-/SA0wUeK+/bSE17MSENrEArC78Eq56WVveehVz+siTO77M8dYk38BsUj3BydVb0UJ6MY1wKagaxRPsb1U6879g==";
+        };
     in {
         "Eb37SyB9" = _Eb37SyB9;
         "sSE1ZwxS" = _sSE1ZwxS;
@@ -164,6 +169,7 @@ let
         "i1MFAE4T" = _i1MFAE4T;
         "80eFBw5o" = _80eFBw5o;
         "YK74moRY" = _YK74moRY;
+        "1Ue8KheH" = _1Ue8KheH;
         "forge-1.16.5" = _9k9uSmNC;
         "forge-1.17.1" = _sSE1ZwxS;
         "forge-1.18.2" = _8ZGPrA0L;
@@ -171,6 +177,7 @@ let
         "forge-1.20.1" = _YK74moRY;
         "neoforge-1.20.1" = _YK74moRY;
         "neoforge-1.21.1" = _80eFBw5o;
+        "neoforge-1.21.4" = _1Ue8KheH;
         "pkg-1.16.5-0.2.0-0" = _Eb37SyB9;
         "pkg-1.17.1-0.2.1-0" = _sSE1ZwxS;
         "pkg-1.18.2-0.2.7-2" = _HNFucJYn;
@@ -198,7 +205,8 @@ let
         "pkg-1.21.1-0.7.0" = _i1MFAE4T;
         "pkg-1.21.1-0.8.0" = _80eFBw5o;
         "pkg-1.20.1-0.8.0" = _YK74moRY;
-        "default" = _YK74moRY;
+        "pkg-1.21.4-0.8.0" = _1Ue8KheH;
+        "default" = _1Ue8KheH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blastcraft";

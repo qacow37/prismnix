@@ -321,6 +321,21 @@ let
             "file" = "SkyCofl-2.0.2-Fabric-26.3.jar";
             "hash" = "sha512-8N3tJsWPpLtAQxe8R6FFE2vOWyM0xECQ6basKOznlW4dCaP1ku3BmD5zhS0KDUcp/U0wPl88P4NuComl+Ou5yA==";
         };
+        _fvDgIJJN = {
+            "id" = "fvDgIJJN";
+            "file" = "SkyCofl-2.0.3-Fabric-26.4.jar";
+            "hash" = "sha512-lV4uLqyT6f2vQ4fqt96OOIvBA5csz25W9XsQzFMrwj+p/nJfefIvEzJjrpLyduW4XezWD5yu+PAr44MQ4tbpNQ==";
+        };
+        _zrreuDk8 = {
+            "id" = "zrreuDk8";
+            "file" = "SkyCofl-2.0.3-Fabric-26.3.jar";
+            "hash" = "sha512-9EJUxmoHUp7KZmK2dh0GizQ5L92pfuWvxndyqNtldlf2e7buas7NMdxvn3T30t7mxJyX42VAe9V+UmXbS+qSEQ==";
+        };
+        _HKq7VRgd = {
+            "id" = "HKq7VRgd";
+            "file" = "SkyCofl-2.0.3-Fabric-26.2.jar";
+            "hash" = "sha512-CavrAyY2z2eRnnYWgAdvHsBHVwIEp3V06gBxQeFImLH5mqj9wmDDsn8Ewwg1Xu7UbKTkduPrtDgweDWnBBj+CQ==";
+        };
     in {
         "2G4lIGE4" = _2G4lIGE4;
         "tjfBX0Gk" = _tjfBX0Gk;
@@ -386,6 +401,9 @@ let
         "aPyDh3z5" = _aPyDh3z5;
         "guqnijCZ" = _guqnijCZ;
         "osFrD9X2" = _osFrD9X2;
+        "fvDgIJJN" = _fvDgIJJN;
+        "zrreuDk8" = _zrreuDk8;
+        "HKq7VRgd" = _HKq7VRgd;
         "fabric-1.21.10" = _ArO5BGIS;
         "fabric-1.21.5" = _4mZQxzzy;
         "fabric-1.21.8" = _v2jcUyjE;
@@ -394,8 +412,9 @@ let
         "fabric-26.1" = _2Ibp5Voi;
         "fabric-26.1.2" = _bq40AuzS;
         "fabric-26.1.1" = _EsFzkzBK;
-        "fabric-26.2" = _guqnijCZ;
-        "fabric-26.3" = _osFrD9X2;
+        "fabric-26.2" = _HKq7VRgd;
+        "fabric-26.3" = _zrreuDk8;
+        "fabric-26.4" = _fvDgIJJN;
         "forge-1.8.9" = _zUODh032;
         "neoforge-1.8.9" = _d1rGVnz6;
         "pkg-1.7.8" = _FfJ3fmse;
@@ -448,7 +467,10 @@ let
         "pkg-2.0.1_Fabric_26.2" = _aPyDh3z5;
         "pkg-2.0.2_Fabric_26.2" = _guqnijCZ;
         "pkg-2.0.2_Fabric_26.3" = _osFrD9X2;
-        "default" = _osFrD9X2;
+        "pkg-2.0.3_Fabric_26.4" = _fvDgIJJN;
+        "pkg-2.0.3_Fabric_26.3" = _zrreuDk8;
+        "pkg-2.0.3_Fabric_26.2" = _HKq7VRgd;
+        "default" = _HKq7VRgd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skycofl";

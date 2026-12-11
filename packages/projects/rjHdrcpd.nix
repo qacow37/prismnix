@@ -26,12 +26,18 @@ let
             "file" = "Mob_Cards_Nether_v15.zip";
             "hash" = "sha512-BBQPWbyUX7xoZsd6HgYIft0p0pGnHn+Vy135QRYQKLhnM1iyC/MCbcdnNP33iI8WDnZxF6lghgPH2tALdguAVg==";
         };
+        _D1ZucxxC = {
+            "id" = "D1ZucxxC";
+            "file" = "Mob_Cards_Nether_v17.zip";
+            "hash" = "sha512-OxwlLuq2l7vOc+JWE1FKQ06XStAEHVhN4gakP0hvA5lfUBHfwjyy8P+HliErvItL5xP3XRiTh3ZBO5LgMsMEcg==";
+        };
     in {
         "CnASgkyF" = _CnASgkyF;
         "3qj3wWeE" = _3qj3wWeE;
         "a5whBiiW" = _a5whBiiW;
         "U7T7fCbk" = _U7T7fCbk;
         "RfsqPIBe" = _RfsqPIBe;
+        "D1ZucxxC" = _D1ZucxxC;
         "minecraft-1.21.6" = _CnASgkyF;
         "minecraft-1.21.7" = _CnASgkyF;
         "minecraft-1.21.8" = _CnASgkyF;
@@ -42,12 +48,15 @@ let
         "minecraft-26.1.1" = _RfsqPIBe;
         "minecraft-26.1.2" = _RfsqPIBe;
         "minecraft-26.2" = _RfsqPIBe;
+        "minecraft-26.4" = _D1ZucxxC;
+        "minecraft-26.3" = _D1ZucxxC;
         "pkg-1.0" = _CnASgkyF;
         "pkg-1.2" = _3qj3wWeE;
         "pkg-1.3" = _a5whBiiW;
         "pkg-1.4" = _U7T7fCbk;
         "pkg-1.5" = _RfsqPIBe;
-        "default" = _RfsqPIBe;
+        "pkg-1.7" = _D1ZucxxC;
+        "default" = _D1ZucxxC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-cards-nether";

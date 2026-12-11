@@ -536,6 +536,11 @@ let
             "file" = "Better Cake Slices 1.1.0 MC26.3.zip";
             "hash" = "sha512-MeuW1xFzppk4po5xUbVhgKqNVA4HNngf/xfr3U4YANgqvGxwZa1awnpGFIanzhJuH2O5TkHlB5n7Apb/bSoCzw==";
         };
+        _ZwmtFv0b = {
+            "id" = "ZwmtFv0b";
+            "file" = "Better Cake Slices 1.1.0 MC26.4.zip";
+            "hash" = "sha512-VwjN6ws1jr5MjIO+5HDqFl01Xcu1PZT9siG+8xcg5DTSxuLfVx0Y7a+X/TquaHgENnGSEt6TxdGs8Uh4oehF0w==";
+        };
     in {
         "9USNQGmF" = _9USNQGmF;
         "HwcjUoXu" = _HwcjUoXu;
@@ -644,6 +649,7 @@ let
         "Oks1onBd" = _Oks1onBd;
         "PoQj9lf6" = _PoQj9lf6;
         "DHvNgu4s" = _DHvNgu4s;
+        "ZwmtFv0b" = _ZwmtFv0b;
         "minecraft-1.19.4" = _PEBI67DR;
         "minecraft-1.19.3" = _eBwW8EIZ;
         "minecraft-1.19" = _o8MNJNxO;
@@ -695,6 +701,7 @@ let
         "minecraft-26.1.2" = _Oks1onBd;
         "minecraft-26.2" = _PoQj9lf6;
         "minecraft-26.3" = _DHvNgu4s;
+        "minecraft-26.4" = _ZwmtFv0b;
         "pkg-0.1" = _2NrPmse4;
         "pkg-1.0.0-mc.1.13" = _9t5zLdGe;
         "pkg-1.0.0-mc.1.13.1" = _KSRTqXrG;
@@ -798,7 +805,8 @@ let
         "pkg-1.1.0-mc26.1.2" = _Oks1onBd;
         "pkg-1.1.0-mc26.2" = _PoQj9lf6;
         "pkg-1.1.0-mc26.3" = _DHvNgu4s;
-        "default" = _DHvNgu4s;
+        "pkg-1.1.0-mc26.4" = _ZwmtFv0b;
+        "default" = _ZwmtFv0b;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-cake-slices";

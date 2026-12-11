@@ -361,6 +361,11 @@ let
             "file" = "vanillazoom-26.1.2-3.3.jar";
             "hash" = "sha512-SY4O+rdUvpaj82T1kFI5WIUDn8eI+pVdxQnnzjwP0HBHq3+oPvd20onkOn8syvbs4M3zD2vtPr7MO1xmWxSrqg==";
         };
+        _SeTAaVyr = {
+            "id" = "SeTAaVyr";
+            "file" = "vanillazoom-26.4.0-3.3.jar";
+            "hash" = "sha512-iZgcIdkVFyYLR6+awLgCKya8pmbLnG63rZiORPWsDxJ0IykpICmv0AYCc7WeqLn1a6T0ClBFOBzBGwN+OQKn2w==";
+        };
     in {
         "FXzEf3LC" = _FXzEf3LC;
         "IJdV4vHv" = _IJdV4vHv;
@@ -434,6 +439,7 @@ let
         "FpEmYwcY" = _FpEmYwcY;
         "dvw8QIwu" = _dvw8QIwu;
         "SGRhkwcA" = _SGRhkwcA;
+        "SeTAaVyr" = _SeTAaVyr;
         "fabric-1.18.2" = _IHMbmFUf;
         "fabric-1.19.2" = _efuy0qup;
         "fabric-1.19.3" = _ze3iGKM8;
@@ -462,6 +468,7 @@ let
         "fabric-26.1.2" = _SGRhkwcA;
         "fabric-26.2" = _FpEmYwcY;
         "fabric-26.3" = _dvw8QIwu;
+        "fabric-26.4" = _SeTAaVyr;
         "forge-1.18.2" = _IHMbmFUf;
         "forge-1.19.2" = _efuy0qup;
         "forge-1.19.3" = _ze3iGKM8;
@@ -488,6 +495,7 @@ let
         "forge-26.1.2" = _SGRhkwcA;
         "forge-26.2" = _FpEmYwcY;
         "forge-26.3" = _dvw8QIwu;
+        "forge-26.4" = _SeTAaVyr;
         "quilt-1.18.2" = _IHMbmFUf;
         "quilt-1.19.2" = _efuy0qup;
         "quilt-1.19.3" = _ze3iGKM8;
@@ -516,6 +524,7 @@ let
         "quilt-26.1.2" = _SGRhkwcA;
         "quilt-26.2" = _FpEmYwcY;
         "quilt-26.3" = _dvw8QIwu;
+        "quilt-26.4" = _SeTAaVyr;
         "neoforge-1.20.2" = _hEchLNGH;
         "neoforge-1.20.1" = _zNowdLBK;
         "neoforge-1.20.3" = _zATgJ8jE;
@@ -539,6 +548,7 @@ let
         "neoforge-26.1.2" = _SGRhkwcA;
         "neoforge-26.2" = _FpEmYwcY;
         "neoforge-26.3" = _dvw8QIwu;
+        "neoforge-26.4" = _SeTAaVyr;
         "pkg-1.18.2-1.0-fabric" = _FXzEf3LC;
         "pkg-1.19.2-1.0-fabric" = _IJdV4vHv;
         "pkg-1.18.2-1.0-forge" = _iAjgtvYv;
@@ -611,7 +621,8 @@ let
         "pkg-26.2.0-3.3-fabric+forge+neo" = _FpEmYwcY;
         "pkg-26.3.0-3.3-fabric+forge+neo" = _dvw8QIwu;
         "pkg-26.1.2-3.3-fabric+forge+neo" = _SGRhkwcA;
-        "default" = _SGRhkwcA;
+        "pkg-26.4.0-3.3-fabric+forge+neo" = _SeTAaVyr;
+        "default" = _SeTAaVyr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-zoom";

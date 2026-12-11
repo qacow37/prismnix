@@ -311,6 +311,11 @@ let
             "file" = "nutritiousmilk-26.1.2-3.6.jar";
             "hash" = "sha512-uQD7FFLQwLOcFPwQNrPxQb4zRqymNy7zyXOUKC+vgN3wL6h2KDRVqELAuGSmpotQJhCfGifV11+2Ffa1klFFpw==";
         };
+        _u5mTfXtF = {
+            "id" = "u5mTfXtF";
+            "file" = "nutritiousmilk-26.4.0-3.6.jar";
+            "hash" = "sha512-CRsZaorn7E8oNqFd/rynJQHjDjed262WS4SDDq2jV3Z7TRY9+bPjc89qnXNa7a6oQ39tKQt3t5Bu0qYvp7gqyw==";
+        };
     in {
         "5eEbhuJS" = _5eEbhuJS;
         "S0NyrQF7" = _S0NyrQF7;
@@ -374,6 +379,7 @@ let
         "3d8BKpk6" = _3d8BKpk6;
         "lSyNIuDI" = _lSyNIuDI;
         "qQ683qLi" = _qQ683qLi;
+        "u5mTfXtF" = _u5mTfXtF;
         "forge-1.16.5" = _jZqxNyxx;
         "forge-1.18.2" = _Q39qiAOx;
         "forge-1.19.2" = _iDZibzuO;
@@ -401,6 +407,7 @@ let
         "forge-26.1.2" = _qQ683qLi;
         "forge-26.2" = _3d8BKpk6;
         "forge-26.3" = _lSyNIuDI;
+        "forge-26.4" = _u5mTfXtF;
         "fabric-1.18.2" = _Q39qiAOx;
         "fabric-1.19.2" = _iDZibzuO;
         "fabric-1.19.3" = _AIHJCf7j;
@@ -429,6 +436,7 @@ let
         "fabric-26.1.2" = _qQ683qLi;
         "fabric-26.2" = _3d8BKpk6;
         "fabric-26.3" = _lSyNIuDI;
+        "fabric-26.4" = _u5mTfXtF;
         "quilt-1.18.2" = _Q39qiAOx;
         "quilt-1.19.2" = _iDZibzuO;
         "quilt-1.19.3" = _AIHJCf7j;
@@ -457,6 +465,7 @@ let
         "quilt-26.1.2" = _qQ683qLi;
         "quilt-26.2" = _3d8BKpk6;
         "quilt-26.3" = _lSyNIuDI;
+        "quilt-26.4" = _u5mTfXtF;
         "neoforge-1.20.2" = _PnYhsw2G;
         "neoforge-1.20.1" = _V58jvUe9;
         "neoforge-1.20.3" = _I5ZdECBN;
@@ -480,6 +489,7 @@ let
         "neoforge-26.1.2" = _qQ683qLi;
         "neoforge-26.2" = _3d8BKpk6;
         "neoforge-26.3" = _lSyNIuDI;
+        "neoforge-26.4" = _u5mTfXtF;
         "pkg-1.16.5-1.8-forge" = _5eEbhuJS;
         "pkg-1.18.2-1.9-forge" = _S0NyrQF7;
         "pkg-1.19.2-2.0-forge" = _x4jtzpYW;
@@ -542,7 +552,8 @@ let
         "pkg-26.2.0-3.6-fabric+forge+neo" = _3d8BKpk6;
         "pkg-26.3.0-3.6-fabric+forge+neo" = _lSyNIuDI;
         "pkg-26.1.2-3.6-fabric+forge+neo" = _qQ683qLi;
-        "default" = _qQ683qLi;
+        "pkg-26.4.0-3.6-fabric+forge+neo" = _u5mTfXtF;
+        "default" = _u5mTfXtF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nutritious-milk";

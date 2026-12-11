@@ -81,6 +81,26 @@ let
             "file" = "handson_letsdo-fabric-1.21.1-1.3.2.jar";
             "hash" = "sha512-TCwdXfYUvuXvMn8G0OsopA9znhJ9iA25jxaAZPX1rRw5lh3KCo43ML2GW+RnRZZUW9LWDxKAgLoPxSZRZrZJgQ==";
         };
+        _pNLKLWrn = {
+            "id" = "pNLKLWrn";
+            "file" = "handson_letsdo-forge-1.20.1-1.3.1.jar";
+            "hash" = "sha512-YMHQL7WPX45ozCRubnXLgPCS9p5FbtqR8RF4WQrxD2WYixh/dJWrQe1jcizu0kibyueW9d0KCKkZeqI5QqSROA==";
+        };
+        _Gao6M3l5 = {
+            "id" = "Gao6M3l5";
+            "file" = "handson_letsdo-fabric-1.20.1-1.3.1.jar";
+            "hash" = "sha512-cVZXHZLPChL5TJ825yNit5SvEIjPY4uhALxXMmSjwdHYluDtmm8WwwdEJZSTbMWfLI66VsRML1pVVCZbySQ4zw==";
+        };
+        _kxziQLvb = {
+            "id" = "kxziQLvb";
+            "file" = "handson_letsdo-neoforge-1.21.1-1.3.3.jar";
+            "hash" = "sha512-rrEnX+2YB/+CR/nXk9rkzy4woeWjUM4feS1mXsYnfxZYksfY9R5PeSK6adqDB2SdUVYc3eMxcG8CQCIh7fVtUA==";
+        };
+        _rp0pvXXm = {
+            "id" = "rp0pvXXm";
+            "file" = "handson_letsdo-fabric-1.21.1-1.3.3.jar";
+            "hash" = "sha512-Wk9w6AGtYFl8cn67UDEoO/CVc6tp16OeOnOVyJ9gaK6IjTwKto83uYC9dm0xwhlghA6xgb9RV3qf5DMcCYGI0w==";
+        };
     in {
         "3bociaW6" = _3bociaW6;
         "aeW02mw3" = _aeW02mw3;
@@ -98,10 +118,14 @@ let
         "yCnjQ5kQ" = _yCnjQ5kQ;
         "FHAp1Xdm" = _FHAp1Xdm;
         "FUL93QOb" = _FUL93QOb;
-        "fabric-1.20.1" = _FQhr1lex;
-        "fabric-1.21.1" = _FUL93QOb;
-        "forge-1.20.1" = _WenCETi8;
-        "neoforge-1.21.1" = _FHAp1Xdm;
+        "pNLKLWrn" = _pNLKLWrn;
+        "Gao6M3l5" = _Gao6M3l5;
+        "kxziQLvb" = _kxziQLvb;
+        "rp0pvXXm" = _rp0pvXXm;
+        "fabric-1.20.1" = _Gao6M3l5;
+        "fabric-1.21.1" = _rp0pvXXm;
+        "forge-1.20.1" = _pNLKLWrn;
+        "neoforge-1.21.1" = _kxziQLvb;
         "pkg-1.1.0-fabric" = _3bociaW6;
         "pkg-1.1.0-forge" = _aeW02mw3;
         "pkg-1.1.0+1.21.1-fabric" = _lHPPy66N;
@@ -118,7 +142,11 @@ let
         "pkg-1.3.1+1.21.1-fabric" = _yCnjQ5kQ;
         "pkg-1.3.2+1.21.1-neoforge" = _FHAp1Xdm;
         "pkg-1.3.2+1.21.1-fabric" = _FUL93QOb;
-        "default" = _FUL93QOb;
+        "pkg-1.3.1-forge" = _pNLKLWrn;
+        "pkg-1.3.1-fabric" = _Gao6M3l5;
+        "pkg-1.3.3+1.21.1-neoforge" = _kxziQLvb;
+        "pkg-1.3.3+1.21.1-fabric" = _rp0pvXXm;
+        "default" = _rp0pvXXm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "handson-letsdo";

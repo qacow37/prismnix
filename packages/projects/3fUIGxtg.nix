@@ -131,6 +131,11 @@ let
             "file" = "Simple Structures Caves 26.3.jar";
             "hash" = "sha512-Stex0xtNVWRmt/xhwEyZ7Wyscw82Un9Hy+B0xbmPmfBQ+nWXM8tW4IOXwWZs02Z4W/8UTBH95j7nbx9B4ae+zg==";
         };
+        _xMZ504iQ = {
+            "id" = "xMZ504iQ";
+            "file" = "Simple Structures Caves 26.4.jar";
+            "hash" = "sha512-vGx4njrVknV1DxmM8AHLS8rWH7t1fIun2eiqTQr/pDJWfv+XT81etVY9cKD8b7Q/BDpSeVyb8yc9sXGyZRzE0A==";
+        };
     in {
         "l9vmLWWa" = _l9vmLWWa;
         "VpdjullE" = _VpdjullE;
@@ -158,6 +163,7 @@ let
         "2vny5MNs" = _2vny5MNs;
         "2GujgA8Q" = _2GujgA8Q;
         "RaIthDjG" = _RaIthDjG;
+        "xMZ504iQ" = _xMZ504iQ;
         "fabric-1.19.2" = _l9vmLWWa;
         "fabric-1.20" = _U6qEve0D;
         "fabric-1.20.1" = _ZRZ09APa;
@@ -182,6 +188,7 @@ let
         "fabric-26.2-pre-6" = _zui4FJBZ;
         "fabric-26.2" = _2GujgA8Q;
         "fabric-26.3" = _RaIthDjG;
+        "fabric-26.4" = _xMZ504iQ;
         "forge-1.19.2" = _l9vmLWWa;
         "forge-1.20" = _U6qEve0D;
         "forge-1.20.1" = _ZRZ09APa;
@@ -206,6 +213,7 @@ let
         "forge-26.2-pre-6" = _zui4FJBZ;
         "forge-26.2" = _2GujgA8Q;
         "forge-26.3" = _RaIthDjG;
+        "forge-26.4" = _xMZ504iQ;
         "datapack-1.19.2" = _VpdjullE;
         "datapack-1.20" = _FDziEY87;
         "datapack-1.20.1" = _FDziEY87;
@@ -240,13 +248,14 @@ let
         "neoforge-1.21.10" = _NRrglCXr;
         "neoforge-1.21.11" = _NRrglCXr;
         "neoforge-26.3" = _RaIthDjG;
+        "neoforge-26.4" = _xMZ504iQ;
         "quilt-1.20.1" = _ZRZ09APa;
         "pkg-1.0" = _ZWzB9Tjt;
         "pkg-1.0.1" = _zui4FJBZ;
         "pkg-1.1" = _PPYdQc4B;
         "pkg-1.2" = _b65caZzc;
-        "pkg-1.3" = _RaIthDjG;
-        "default" = _RaIthDjG;
+        "pkg-1.3" = _xMZ504iQ;
+        "default" = _xMZ504iQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-structures-caves";

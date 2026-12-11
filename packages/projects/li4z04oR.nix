@@ -61,6 +61,11 @@ let
             "file" = "Nebulous-Nights-4.0-26.3.zip";
             "hash" = "sha512-7pwI4zUfMKyXGbjAalcnXI1rv4bHszYVxfhUM2xeoNDDhYJxOs/yKjlIqJrKN2Fu1qXuzA4K7MtA6hzNA4R9wA==";
         };
+        _1z3BsazT = {
+            "id" = "1z3BsazT";
+            "file" = "Nebulous-Nights-4.0.zip";
+            "hash" = "sha512-XoBSetYVrHAdkgzHpEe93rOBP1ARJIctI0qRDTTcgcOarTfZ6O9Onanx7zkUNkc3Jf97fms+VgGUNIs2x9ez5A==";
+        };
     in {
         "ozjOAvHT" = _ozjOAvHT;
         "ctiUEQ7a" = _ctiUEQ7a;
@@ -74,6 +79,7 @@ let
         "U1avf9X3" = _U1avf9X3;
         "Mq1H6IzE" = _Mq1H6IzE;
         "o0GSFtcm" = _o0GSFtcm;
+        "1z3BsazT" = _1z3BsazT;
         "minecraft-1.20.6" = _CUAy7RGl;
         "minecraft-1.21" = _CUAy7RGl;
         "minecraft-1.21.1" = _CUAy7RGl;
@@ -82,20 +88,21 @@ let
         "minecraft-1.21.6" = _ac0wxKLH;
         "minecraft-1.21.7" = _ac0wxKLH;
         "minecraft-1.21.8" = _ac0wxKLH;
-        "minecraft-1.21.9" = _o0GSFtcm;
-        "minecraft-1.21.10" = _o0GSFtcm;
-        "minecraft-1.21.11" = _o0GSFtcm;
-        "minecraft-26.1" = _o0GSFtcm;
-        "minecraft-26.1.1" = _o0GSFtcm;
-        "minecraft-26.1.2" = _o0GSFtcm;
-        "minecraft-26.2" = _o0GSFtcm;
-        "minecraft-26.3" = _o0GSFtcm;
+        "minecraft-1.21.9" = _1z3BsazT;
+        "minecraft-1.21.10" = _1z3BsazT;
+        "minecraft-1.21.11" = _1z3BsazT;
+        "minecraft-26.1" = _1z3BsazT;
+        "minecraft-26.1.1" = _1z3BsazT;
+        "minecraft-26.1.2" = _1z3BsazT;
+        "minecraft-26.2" = _1z3BsazT;
+        "minecraft-26.3" = _1z3BsazT;
+        "minecraft-26.4" = _1z3BsazT;
         "pkg-3.0" = _CUAy7RGl;
         "pkg-2.0" = _ktrBZJ9Z;
         "pkg-3.1" = _3hvx0p8c;
         "pkg-3.2" = _f0BqrZ93;
-        "pkg-4.0" = _o0GSFtcm;
-        "default" = _o0GSFtcm;
+        "pkg-4.0" = _1z3BsazT;
+        "default" = _1z3BsazT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lads-skybox";

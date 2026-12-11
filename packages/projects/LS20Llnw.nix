@@ -351,6 +351,21 @@ let
             "file" = "better_tab-2.2.3+26.2-fabric.jar";
             "hash" = "sha512-kWA0pZclsJPKVdbsQ4jfM36CssZPehq+4u9ldPrRvVmDfsXe4AppLAP5zhCcFOd2vSdrF4O+MwRL5PUABqe0DQ==";
         };
+        _d5bjxbaN = {
+            "id" = "d5bjxbaN";
+            "file" = "better_tab-2.2.3+26.4-fabric.jar";
+            "hash" = "sha512-8JfloPM1396rDyY3gW6ihrx6ky7WblD+zdRvAeP7HJl2ribxOFD6zuBcDMk30qAvHPGHkzhWppKwa2eH0K38SA==";
+        };
+        _i9zUYZ3t = {
+            "id" = "i9zUYZ3t";
+            "file" = "better_tab-2.2.3+26.4-fabric.jar";
+            "hash" = "sha512-Mzw4hHDNyy0mjPy6cohzjay9SoKTyFFnnIC5v9u9jyzk8be1XJSzneOwromDpZGnunDZvgC/d/fQIXcPAfMi/Q==";
+        };
+        _5EMR1vtJ = {
+            "id" = "5EMR1vtJ";
+            "file" = "better_tab-2.2.3+26.2-fabric.jar";
+            "hash" = "sha512-dzNATibskhYIvRPkHGd/x5UfDaG0BTi/zsrKMb0mNZOisCUkBs37jcE00oPsxEraz8byHzCRqEHerwsxL9XeXQ==";
+        };
     in {
         "oZ1D9b97" = _oZ1D9b97;
         "5jQD1vZI" = _5jQD1vZI;
@@ -422,6 +437,9 @@ let
         "Iw1985el" = _Iw1985el;
         "UybL8z0D" = _UybL8z0D;
         "a8DZQrYZ" = _a8DZQrYZ;
+        "d5bjxbaN" = _d5bjxbaN;
+        "i9zUYZ3t" = _i9zUYZ3t;
+        "5EMR1vtJ" = _5EMR1vtJ;
         "forge-1.20.1" = _BDQjNw8O;
         "neoforge-1.21" = _5jQD1vZI;
         "neoforge-1.21.1" = _DnF5IgN7;
@@ -462,8 +480,9 @@ let
         "fabric-26.1" = _jPlBpNz9;
         "fabric-26.1.1" = _jPlBpNz9;
         "fabric-26.1.2" = _jPlBpNz9;
-        "fabric-26.2" = _a8DZQrYZ;
-        "fabric-26.3" = _a8DZQrYZ;
+        "fabric-26.2" = _5EMR1vtJ;
+        "fabric-26.3" = _5EMR1vtJ;
+        "fabric-26.4" = _i9zUYZ3t;
         "pkg-1.0.6" = _oZ1D9b97;
         "pkg-1.0.0" = _5jQD1vZI;
         "pkg-1.1.1" = _4PQlVYof;
@@ -514,8 +533,9 @@ let
         "pkg-2.2.2+26.2-neoforge" = _s4CX3jUo;
         "pkg-2.2.2+26.2-fabric" = _Iw1985el;
         "pkg-2.2.3+26.2-neoforge" = _UybL8z0D;
-        "pkg-2.2.3+26.2-fabric" = _a8DZQrYZ;
-        "default" = _a8DZQrYZ;
+        "pkg-2.2.3+26.2-fabric" = _5EMR1vtJ;
+        "pkg-2.2.3+26.4-fabric" = _i9zUYZ3t;
+        "default" = _5EMR1vtJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bettertabinfo";

@@ -166,6 +166,16 @@ let
             "file" = "SlimeThroneExtras-fabric-2.1.4.jar";
             "hash" = "sha512-V3EsODMRgyxkx8+PFblwuZJwbGxq9JVwMDIDzxKknWRFoRgLHWw0JTFnyvPkqidWlzw1zPLgGgo1sEXatXdbTw==";
         };
+        _D3Q91b0Y = {
+            "id" = "D3Q91b0Y";
+            "file" = "SlimeThroneExtras-fabric-2.1.5.jar";
+            "hash" = "sha512-8FPHPM4cpcjCzR1+SLQ4E0OtyuYLlFO2dATSOyZuE8ZqNLtyYy04qt3IienSrCtB7bXrkgO8Jwll+WTYHT2kqw==";
+        };
+        _XazMvvj5 = {
+            "id" = "XazMvvj5";
+            "file" = "SlimeThroneExtras-neoforge-2.1.5.jar";
+            "hash" = "sha512-pMVjWKj+hsdcVIf5+KUnQGQUYaTz/75nDiSmJSYavlymsxc/70yWbC4zkLf3sxki8g1HFOuyRvUCN/e+fJ5ZSA==";
+        };
     in {
         "dd9abOi1" = _dd9abOi1;
         "koLfhYBo" = _koLfhYBo;
@@ -200,9 +210,11 @@ let
         "BY8sE5oj" = _BY8sE5oj;
         "PIvsc01D" = _PIvsc01D;
         "NSDd1BAf" = _NSDd1BAf;
+        "D3Q91b0Y" = _D3Q91b0Y;
+        "XazMvvj5" = _XazMvvj5;
         "forge-1.19.2" = _koLfhYBo;
-        "fabric-1.21.1" = _NSDd1BAf;
-        "neoforge-1.21.1" = _PIvsc01D;
+        "fabric-1.21.1" = _D3Q91b0Y;
+        "neoforge-1.21.1" = _XazMvvj5;
         "pkg-1.2.2" = _dd9abOi1;
         "pkg-1.2.3" = _koLfhYBo;
         "pkg-2.0.2" = _mdgn4rDs;
@@ -221,7 +233,8 @@ let
         "pkg-2.1.2.1" = _8u8FzhZK;
         "pkg-2.1.3" = _BY8sE5oj;
         "pkg-2.1.4" = _NSDd1BAf;
-        "default" = _NSDd1BAf;
+        "pkg-2.1.5" = _XazMvvj5;
+        "default" = _XazMvvj5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tensura-slimethrone-extras";

@@ -96,6 +96,16 @@ let
             "file" = "BestSaturation §4Test-2 §2(26.3).zip";
             "hash" = "sha512-c9f0beU0R3UwXgAJq0+orQgP0Q2+97D7Tv6mS0t6DK6PvgLP+6wmLyxsNtZ1KGYYGu03iOEKeAtQZVJd1EnzCQ==";
         };
+        _oAaI2goC = {
+            "id" = "oAaI2goC";
+            "file" = "BestSaturation_pack (26.4).zip";
+            "hash" = "sha512-Nhuz8edk0duCiIGHM+nwVZ8Exs18kALhFqdykLY7/F1dzprzCKtsTMJdUMbtlbO4EaI2HxYQ2iSYT2m4xXzchA==";
+        };
+        _KGPmU4Kt = {
+            "id" = "KGPmU4Kt";
+            "file" = "BestSaturation §4Test-3 §2(26.4).zip";
+            "hash" = "sha512-4IZqSUwQ5HUdwl6ix/CCQEzmuKCMvRU59k1xYVeeagSOrYpjsLArCIGxLX3laopP9zj2s71yXbsk9KTL+uMhow==";
+        };
     in {
         "Xy4ySi7y" = _Xy4ySi7y;
         "hUtfKuRC" = _hUtfKuRC;
@@ -116,6 +126,8 @@ let
         "V10PlH8v" = _V10PlH8v;
         "d6FZZzVl" = _d6FZZzVl;
         "GUoRAIBM" = _GUoRAIBM;
+        "oAaI2goC" = _oAaI2goC;
+        "KGPmU4Kt" = _KGPmU4Kt;
         "minecraft-1.21" = _hUtfKuRC;
         "minecraft-1.21.1" = _hUtfKuRC;
         "minecraft-1.20" = _hUtfKuRC;
@@ -174,6 +186,7 @@ let
         "minecraft-26.3-snapshot-7" = _i4HlxVhP;
         "minecraft-26.3-snapshot-8" = _i4HlxVhP;
         "minecraft-26.3" = _GUoRAIBM;
+        "minecraft-26.4" = _KGPmU4Kt;
         "pkg-Ready_1.21v1" = _Xy4ySi7y;
         "pkg-CBC-0.1" = _hUtfKuRC;
         "pkg-Ready_1.21v3" = _WPcuTTGm;
@@ -193,7 +206,9 @@ let
         "pkg-Ready_v26.3" = _V10PlH8v;
         "pkg-Test-Almost1" = _d6FZZzVl;
         "pkg-Test-Almost2" = _GUoRAIBM;
-        "default" = _GUoRAIBM;
+        "pkg-Ready_26.4" = _oAaI2goC;
+        "pkg-Test-Almost3" = _KGPmU4Kt;
+        "default" = _KGPmU4Kt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "best-saturation-pack";

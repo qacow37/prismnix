@@ -416,6 +416,16 @@ let
             "file" = "ctd-core-neo-26.2-2.9.6b.jar";
             "hash" = "sha512-OSZFdsOHyu9K2axaisejR0y2WbhhqeZdFFklCOHBCBQo3ZkxSTvo+JZzXZ4KnpokGZuQzT1hb2aqNXTm/xg0AA==";
         };
+        _FmDd6VDA = {
+            "id" = "FmDd6VDA";
+            "file" = "CTD-Core-26.3-2.9.7.jar";
+            "hash" = "sha512-hW2Gxj4b5vjW/NCm1//TfNMlCxrDOaoJuXioXhouMRUzgM1uVGfREifI2LoRtu91xjiRno5L3F8L9cEiBvnojg==";
+        };
+        _EFD0owDp = {
+            "id" = "EFD0owDp";
+            "file" = "CTD-Core-26.4-2.9.7.jar";
+            "hash" = "sha512-qqlCxNZ2XY71fBFv8+Co864fj9TestMhLxBq5rU1IFINKHcuIhgBKl5L8D83kF4B5Lt2uN6lCFI13wknJiu01g==";
+        };
     in {
         "3oLGpgmw" = _3oLGpgmw;
         "Ueaw8w73" = _Ueaw8w73;
@@ -500,6 +510,8 @@ let
         "5tdBeabs" = _5tdBeabs;
         "ZS5xulVo" = _ZS5xulVo;
         "sRIM7wHd" = _sRIM7wHd;
+        "FmDd6VDA" = _FmDd6VDA;
+        "EFD0owDp" = _EFD0owDp;
         "forge-1.18.2" = _3oLGpgmw;
         "forge-1.19.3" = _Ueaw8w73;
         "forge-1.17.1" = _OqEdUjZy;
@@ -560,7 +572,8 @@ let
         "neoforge-26.1.1" = _4V2WEbyF;
         "neoforge-26.1.2" = _q0Tk1QBn;
         "neoforge-26.2" = _sRIM7wHd;
-        "neoforge-26.3" = _ZS5xulVo;
+        "neoforge-26.3" = _FmDd6VDA;
+        "neoforge-26.4" = _EFD0owDp;
         "pkg-2.1.3" = _3oLGpgmw;
         "pkg-2.2.2b" = _Ueaw8w73;
         "pkg-2.1.1b" = _LjPi6c7h;
@@ -616,7 +629,9 @@ let
         "pkg-26.3-2.9.6" = _5tdBeabs;
         "pkg-26.3-2.9.6b" = _ZS5xulVo;
         "pkg-26.2-2.9.6b" = _sRIM7wHd;
-        "default" = _sRIM7wHd;
+        "pkg-26.3-2.9.7" = _FmDd6VDA;
+        "pkg-26.4-2.9.7" = _EFD0owDp;
+        "default" = _EFD0owDp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ctd-core";

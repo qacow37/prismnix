@@ -101,6 +101,11 @@ let
             "file" = "Simple Structures Desert 26.3.jar";
             "hash" = "sha512-oGjebR4QhY1ab80YBjOFUIhNmul96qb30Ityxc3wXW+yrHqKpINLdkhpvRo9PfNmiDfbGu4phXx5ngDptSDAfQ==";
         };
+        _61p9pDm4 = {
+            "id" = "61p9pDm4";
+            "file" = "Simple Structures Desert 26.4.jar";
+            "hash" = "sha512-6eI+FFrhA/Bgxv0CxMyGKuPD6NQYywSYjIK6l+QMU2xSDnMW5c08j1kncbEbWqvkd59+ualYGX8C2UIxoTxDmQ==";
+        };
     in {
         "zJIImsIy" = _zJIImsIy;
         "GlJ7rnBU" = _GlJ7rnBU;
@@ -122,6 +127,7 @@ let
         "kVDrpB1y" = _kVDrpB1y;
         "MF5esj5t" = _MF5esj5t;
         "dTRWUcCo" = _dTRWUcCo;
+        "61p9pDm4" = _61p9pDm4;
         "datapack-1.20" = _zJIImsIy;
         "datapack-1.20.1" = _zJIImsIy;
         "datapack-1.21.10" = _xnpyQvTr;
@@ -147,6 +153,7 @@ let
         "fabric-26.2-snapshot-6" = _SnfDsbLI;
         "fabric-26.2" = _MF5esj5t;
         "fabric-26.3" = _dTRWUcCo;
+        "fabric-26.4" = _61p9pDm4;
         "forge-1.21" = _Wxs59jwH;
         "forge-1.21.1" = _Wxs59jwH;
         "forge-1.20" = _iige2l6d;
@@ -163,6 +170,7 @@ let
         "forge-26.2-snapshot-6" = _SnfDsbLI;
         "forge-26.2" = _MF5esj5t;
         "forge-26.3" = _dTRWUcCo;
+        "forge-26.4" = _61p9pDm4;
         "neoforge-1.20" = _iige2l6d;
         "neoforge-1.20.1" = _ZZ1SMKZS;
         "neoforge-1.21.10" = _SRE5EYzX;
@@ -177,14 +185,15 @@ let
         "neoforge-26.2-snapshot-6" = _SnfDsbLI;
         "neoforge-26.2" = _MF5esj5t;
         "neoforge-26.3" = _dTRWUcCo;
+        "neoforge-26.4" = _61p9pDm4;
         "quilt-1.20" = _iige2l6d;
         "quilt-1.20.1" = _ZZ1SMKZS;
         "pkg-1.0" = _TXl8k4ho;
         "pkg-1.1" = _4YNYmfme;
         "pkg-1.2" = _KlQoz3O3;
         "pkg-1.3" = _MF5esj5t;
-        "pkg-1.3.1" = _dTRWUcCo;
-        "default" = _dTRWUcCo;
+        "pkg-1.3.1" = _61p9pDm4;
+        "default" = _61p9pDm4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-structuretest-by-pv";

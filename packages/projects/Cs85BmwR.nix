@@ -221,6 +221,16 @@ let
             "file" = "various-starting-loot-5.3.jar";
             "hash" = "sha512-rIV5bXAjW8e1HjQ+NhjQMoWuWE/oH5PShLk7cmKoULpCEUq8vw0A9mBSVlnfQn+RKlSHUGZnOYqtHxEGZp9v0Q==";
         };
+        _prwASOKA = {
+            "id" = "prwASOKA";
+            "file" = "Various Starting Loot.zip";
+            "hash" = "sha512-yTft2kwyfUzsxB1v6Gge7lqUW9XUh9oB2EDgaZ223KRCU53dqt0WH9LTkOLWf+Dtyo0uYP+hbwpTCuKBt2b/gQ==";
+        };
+        _Wr47xqDx = {
+            "id" = "Wr47xqDx";
+            "file" = "various-starting-loot-5.4.jar";
+            "hash" = "sha512-1DNscK2jl3RProXROtt9bnn/pF9F8/Bg3Ll8hqlMgJL5dRYAWFzaVywkJ8tjpdfFpA/U0sYtowV17wcTWQ0EEA==";
+        };
     in {
         "SCzhkfa2" = _SCzhkfa2;
         "TMxtZagN" = _TMxtZagN;
@@ -266,6 +276,8 @@ let
         "e1ugN64o" = _e1ugN64o;
         "xSTqQCLX" = _xSTqQCLX;
         "8HDZsMMw" = _8HDZsMMw;
+        "prwASOKA" = _prwASOKA;
+        "Wr47xqDx" = _Wr47xqDx;
         "datapack-1.19" = _s5NfWuPd;
         "datapack-1.19.1" = _s5NfWuPd;
         "datapack-1.19.2" = _s5NfWuPd;
@@ -295,6 +307,7 @@ let
         "datapack-1.21.6" = _SCO7mIdG;
         "datapack-26.2" = _gJOcLM3d;
         "datapack-26.3" = _xSTqQCLX;
+        "datapack-26.4" = _prwASOKA;
         "fabric-1.19" = _qz5ptGcP;
         "fabric-1.19.1" = _qz5ptGcP;
         "fabric-1.19.2" = _qz5ptGcP;
@@ -324,6 +337,7 @@ let
         "fabric-1.21.6" = _CFROeDYW;
         "fabric-26.2" = _e1ugN64o;
         "fabric-26.3" = _8HDZsMMw;
+        "fabric-26.4" = _Wr47xqDx;
         "forge-1.19" = _qz5ptGcP;
         "forge-1.19.1" = _qz5ptGcP;
         "forge-1.19.2" = _qz5ptGcP;
@@ -348,6 +362,7 @@ let
         "forge-1.21.6" = _CFROeDYW;
         "forge-26.2" = _e1ugN64o;
         "forge-26.3" = _8HDZsMMw;
+        "forge-26.4" = _Wr47xqDx;
         "quilt-1.19" = _qz5ptGcP;
         "quilt-1.19.1" = _qz5ptGcP;
         "quilt-1.19.2" = _qz5ptGcP;
@@ -377,6 +392,7 @@ let
         "quilt-1.21.6" = _CFROeDYW;
         "quilt-26.2" = _e1ugN64o;
         "quilt-26.3" = _8HDZsMMw;
+        "quilt-26.4" = _Wr47xqDx;
         "neoforge-1.21" = _uWNSYsRB;
         "neoforge-1.21.1" = _c23UqE0O;
         "neoforge-1.21.2" = _c23UqE0O;
@@ -394,6 +410,7 @@ let
         "neoforge-1.21.6" = _CFROeDYW;
         "neoforge-26.2" = _e1ugN64o;
         "neoforge-26.3" = _8HDZsMMw;
+        "neoforge-26.4" = _Wr47xqDx;
         "pkg-1.0" = _SCzhkfa2;
         "pkg-1.0+mod" = _TMxtZagN;
         "pkg-1.1" = _s5NfWuPd;
@@ -438,7 +455,9 @@ let
         "pkg-5.2+mod" = _e1ugN64o;
         "pkg-5.3" = _xSTqQCLX;
         "pkg-5.3+mod" = _8HDZsMMw;
-        "default" = _8HDZsMMw;
+        "pkg-5.4" = _prwASOKA;
+        "pkg-5.4+mod" = _Wr47xqDx;
+        "default" = _Wr47xqDx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "various-starting-loot";

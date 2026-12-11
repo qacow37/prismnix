@@ -361,6 +361,11 @@ let
             "file" = "huskspawn-26.1.2-3.9.jar";
             "hash" = "sha512-jxQvVcgabx18r1hMFdIShpdcksh4GHuEXof8cxEAjqxN8sr3X+WkiQ3J5TT6puk6HzZvD6oE5pWXaUHfkJ2DMw==";
         };
+        _O5OXS8TY = {
+            "id" = "O5OXS8TY";
+            "file" = "huskspawn-26.4.0-3.9.jar";
+            "hash" = "sha512-omdLTN5t7DP3Lkhj3z4LR0xjhSCrqtVoYx4erumUcfYevrk82jg8XSaxD0wGdaM66Wt/DzqKev4KN0GRXgj4fA==";
+        };
     in {
         "mxjHQDuN" = _mxjHQDuN;
         "BCrwofWA" = _BCrwofWA;
@@ -434,6 +439,7 @@ let
         "DWUyP5LK" = _DWUyP5LK;
         "hPFqTOMQ" = _hPFqTOMQ;
         "egzVPM2R" = _egzVPM2R;
+        "O5OXS8TY" = _O5OXS8TY;
         "fabric-1.16.5" = _1NVB6hVR;
         "fabric-1.18.2" = _hK3i2Rxk;
         "fabric-1.19.2" = _RStwrcx8;
@@ -463,6 +469,7 @@ let
         "fabric-26.1.2" = _egzVPM2R;
         "fabric-26.2" = _DWUyP5LK;
         "fabric-26.3" = _hPFqTOMQ;
+        "fabric-26.4" = _O5OXS8TY;
         "forge-1.16.5" = _rDQ4JK9t;
         "forge-1.18.2" = _hK3i2Rxk;
         "forge-1.19.2" = _RStwrcx8;
@@ -490,6 +497,7 @@ let
         "forge-26.1.2" = _egzVPM2R;
         "forge-26.2" = _DWUyP5LK;
         "forge-26.3" = _hPFqTOMQ;
+        "forge-26.4" = _O5OXS8TY;
         "quilt-1.18.2" = _hK3i2Rxk;
         "quilt-1.19.2" = _RStwrcx8;
         "quilt-1.19.3" = _J2KYcHVd;
@@ -518,6 +526,7 @@ let
         "quilt-26.1.2" = _egzVPM2R;
         "quilt-26.2" = _DWUyP5LK;
         "quilt-26.3" = _hPFqTOMQ;
+        "quilt-26.4" = _O5OXS8TY;
         "neoforge-1.20.2" = _9nzH3z0c;
         "neoforge-1.20.1" = _aUEeTXwb;
         "neoforge-1.20.3" = _7rf40cDS;
@@ -541,6 +550,7 @@ let
         "neoforge-26.1.2" = _egzVPM2R;
         "neoforge-26.2" = _DWUyP5LK;
         "neoforge-26.3" = _hPFqTOMQ;
+        "neoforge-26.4" = _O5OXS8TY;
         "pkg-1.16.5-1.8-fabric" = _mxjHQDuN;
         "pkg-1.18.2-1.8-fabric" = _BCrwofWA;
         "pkg-1.19.2-1.9-fabric" = _QDLpeebE;
@@ -613,7 +623,8 @@ let
         "pkg-26.2.0-3.9-fabric+forge+neo" = _DWUyP5LK;
         "pkg-26.3.0-3.9-fabric+forge+neo" = _hPFqTOMQ;
         "pkg-26.1.2-3.9-fabric+forge+neo" = _egzVPM2R;
-        "default" = _egzVPM2R;
+        "pkg-26.4.0-3.9-fabric+forge+neo" = _O5OXS8TY;
+        "default" = _O5OXS8TY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "husk-spawn";

@@ -16,20 +16,49 @@ let
             "file" = "VillagerViewer-1.0.0+1.21.9.jar";
             "hash" = "sha512-fnyc6g6XSQjLJxbfZcDCPUK+hwEgky23x/yHaTwxhwmDIGdUpbSrjUC0r5G54GnMtc8oRDS8L2vJtqQoVhSGRg==";
         };
+        _lyldTJq4 = {
+            "id" = "lyldTJq4";
+            "file" = "VillagerViewer-1.0.1+26.2.jar";
+            "hash" = "sha512-WIdOG3bmw6ZufUFIxLnhZxCP81rcCETtf5M1kvONgTz3A2gN+u0OqHU5wpjWtpXMBHasR682Q5YSOIO/jIIO1g==";
+        };
+        _q4ZslWUi = {
+            "id" = "q4ZslWUi";
+            "file" = "VillagerViewer-1.0.1+26.3.jar";
+            "hash" = "sha512-cNs9dOC95XxXKRSD2Ir06jhEo6GGe1uJvCpNPs2l79xmwZNFg0ngkIPpDuO4icGswxlRGUo6dC+HCBvfSxQuHw==";
+        };
+        _I8UYW6FT = {
+            "id" = "I8UYW6FT";
+            "file" = "VillagerViewer-1.0.1+26.4.jar";
+            "hash" = "sha512-358BaguL9sDP98/c4qxVopHg9suGxsvq5UUyXiaCw0IATD0xTk34+F8FMGX5L8XFReVM90gGWeEOmUNl7NrTPg==";
+        };
+        _ZHB6VKSf = {
+            "id" = "ZHB6VKSf";
+            "file" = "VillagerViewer-1.0.1+1.21.11.jar";
+            "hash" = "sha512-4DnWcV4bD+TMWS1Efc9koUgoqvkZogfteyF6ROsgOPFvkaWyGKAHvn977fNcBLp4z97lkHxWiyIUqzPcUAkOiw==";
+        };
     in {
         "4VzqVGRa" = _4VzqVGRa;
         "9eYRThOS" = _9eYRThOS;
         "ZKgkHLkj" = _ZKgkHLkj;
+        "lyldTJq4" = _lyldTJq4;
+        "q4ZslWUi" = _q4ZslWUi;
+        "I8UYW6FT" = _I8UYW6FT;
+        "ZHB6VKSf" = _ZHB6VKSf;
         "fabric-1.21.7" = _4VzqVGRa;
         "fabric-1.21.8" = _4VzqVGRa;
         "fabric-1.21.4" = _9eYRThOS;
         "fabric-1.21.5" = _9eYRThOS;
         "fabric-1.21.9" = _ZKgkHLkj;
         "fabric-1.21.10" = _ZKgkHLkj;
+        "fabric-26.2" = _lyldTJq4;
+        "fabric-26.3" = _q4ZslWUi;
+        "fabric-26.4" = _I8UYW6FT;
+        "fabric-1.21.11" = _ZHB6VKSf;
         "pkg-1.0.0" = _4VzqVGRa;
         "pkg-1.21.4-1.21.5" = _9eYRThOS;
         "pkg-1.21.9" = _ZKgkHLkj;
-        "default" = _ZKgkHLkj;
+        "pkg-1.0.1" = _ZHB6VKSf;
+        "default" = _ZHB6VKSf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villagerviewer";

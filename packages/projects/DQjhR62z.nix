@@ -641,6 +641,21 @@ let
             "file" = "rftoolscontrol-fabric-26.3-11.0.3-fabric.jar";
             "hash" = "sha512-AvcYvTjnEyYE2vZuk30T/9FlTCS5/dcm0Fs6uLmJi6ODMIqG+vZSZ6G4JFS1Xv9oIapi2yOG+p4q3hKwDPvehQ==";
         };
+        _bMYE52p0 = {
+            "id" = "bMYE52p0";
+            "file" = "rftoolscontrol-fabric-26.1.2-9.0.4-fabric.jar";
+            "hash" = "sha512-t5F8xU4ITP3TxdfpN7lxOheuMMh4gzkamaLUN0MWZ1ukLZl9zAdHmm1LQLdSCwRXggfHK0jsY/T9wI2Ndg/9SQ==";
+        };
+        _AxnsIUHL = {
+            "id" = "AxnsIUHL";
+            "file" = "rftoolscontrol-fabric-26.2-10.0.4-fabric.jar";
+            "hash" = "sha512-AWIifJxGOwxWRMylgzNmbMCFM8wuDGsEBhSK+RySyfYMzqUzKksX6zLxloQNLRORyg94w7P9TJTqMvtI1cBF6A==";
+        };
+        _fPxm7CRR = {
+            "id" = "fPxm7CRR";
+            "file" = "rftoolscontrol-fabric-26.3-11.0.4-fabric.jar";
+            "hash" = "sha512-8jAboYSES2TfzXUcbJ13AvMCDTBMNU388D8KBNXhk5DwfW7a0dFa61YS0+ZLaI2syLuckDMjaJPpQvw/1tjJvg==";
+        };
     in {
         "P1hfPwA7" = _P1hfPwA7;
         "tCjspBjF" = _tCjspBjF;
@@ -770,6 +785,9 @@ let
         "5PLNbNqr" = _5PLNbNqr;
         "Tvqe4OPn" = _Tvqe4OPn;
         "yyjREe3E" = _yyjREe3E;
+        "bMYE52p0" = _bMYE52p0;
+        "AxnsIUHL" = _AxnsIUHL;
+        "fPxm7CRR" = _fPxm7CRR;
         "forge-1.10.2" = _cT2zOcua;
         "forge-1.11" = _XqsQTjmM;
         "forge-1.11.2" = _cT2zOcua;
@@ -793,9 +811,9 @@ let
         "neoforge-26.1.2" = _W3x1RvzT;
         "neoforge-26.2" = _o6q8eAlw;
         "neoforge-26.3" = _Tvqe4OPn;
-        "fabric-26.1.2" = _RI1n2RsA;
-        "fabric-26.2" = _5PLNbNqr;
-        "fabric-26.3" = _yyjREe3E;
+        "fabric-26.1.2" = _bMYE52p0;
+        "fabric-26.2" = _AxnsIUHL;
+        "fabric-26.3" = _fPxm7CRR;
         "pkg-1.10-0.0.1beta1" = _P1hfPwA7;
         "pkg-1.10-0.0.1beta2" = _tCjspBjF;
         "pkg-1.10-0.1.0beta3" = _keMSedxA;
@@ -924,7 +942,10 @@ let
         "pkg-26.2-10.0.3-fabric" = _5PLNbNqr;
         "pkg-26.3-11.0.2" = _Tvqe4OPn;
         "pkg-26.3-11.0.3-fabric" = _yyjREe3E;
-        "default" = _yyjREe3E;
+        "pkg-26.1.2-9.0.4-fabric" = _bMYE52p0;
+        "pkg-26.2-10.0.4-fabric" = _AxnsIUHL;
+        "pkg-26.3-11.0.4-fabric" = _fPxm7CRR;
+        "default" = _fPxm7CRR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rftools-control";

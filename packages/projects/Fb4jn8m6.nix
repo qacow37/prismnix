@@ -1271,6 +1271,16 @@ let
             "file" = "FallingTree-26.3-25.jar";
             "hash" = "sha512-0AvB7Rk8yAnHXxT8yKVdVBd4K2pBz1vBrXGYqbnT7Mn1tqj/n6bM74M7ERkkgFPQGsjCo7Ukm7epXAmIJi0V7g==";
         };
+        _ew03LviA = {
+            "id" = "ew03LviA";
+            "file" = "FallingTree-26.4-25.jar";
+            "hash" = "sha512-uMkzEcZ+RO+IwVrHcCmszxtVRzoSzSJQiZwHn/TbABqkr9GpBHOSCirIvGBBxB2id4FsPKxifEXfyG1kXmR5+g==";
+        };
+        _H1fmWfMa = {
+            "id" = "H1fmWfMa";
+            "file" = "FallingTree-26.4-25.jar";
+            "hash" = "sha512-j2Rv4LPI0OduYOluNePmOPtiGQ8uIAMGczFV8zWXQR4c4uqK1t0/3xoWi9ODD0RjLqlYZNLm5ssh4v2iec2GrA==";
+        };
     in {
         "ClS5aGDu" = _ClS5aGDu;
         "by7f3jqu" = _by7f3jqu;
@@ -1526,6 +1536,8 @@ let
         "9d55G3Q0" = _9d55G3Q0;
         "HQ8q2wyQ" = _HQ8q2wyQ;
         "8f8067Sq" = _8f8067Sq;
+        "ew03LviA" = _ew03LviA;
+        "H1fmWfMa" = _H1fmWfMa;
         "fabric-1.16.5" = _rK4GkUX6;
         "fabric-1.17" = _nDc9P6UR;
         "fabric-1.17.1" = _59SG26Fv;
@@ -1575,6 +1587,7 @@ let
         "fabric-26.1.2" = _87iHk1lF;
         "fabric-26.2" = _6wMhF5Oq;
         "fabric-26.3" = _8f8067Sq;
+        "fabric-26.4" = _H1fmWfMa;
         "forge-1.16.5" = _rK4GkUX6;
         "forge-1.17.1" = _59SG26Fv;
         "forge-1.18" = _jHljfMeN;
@@ -1607,6 +1620,7 @@ let
         "forge-26.1.2" = _87iHk1lF;
         "forge-26.2" = _6wMhF5Oq;
         "forge-26.3" = _8f8067Sq;
+        "forge-26.4" = _H1fmWfMa;
         "neoforge-1.20.6" = _9d55G3Q0;
         "neoforge-1.21" = _HQ8q2wyQ;
         "neoforge-1.21.1" = _wxGXaJMA;
@@ -1625,6 +1639,7 @@ let
         "neoforge-26.1.2" = _87iHk1lF;
         "neoforge-26.2" = _6wMhF5Oq;
         "neoforge-26.3" = _8f8067Sq;
+        "neoforge-26.4" = _H1fmWfMa;
         "pkg-1.16.5-2.10.0-Fabric" = _ClS5aGDu;
         "pkg-1.16.5-2.10.0-Forge" = _by7f3jqu;
         "pkg-1.16.5-2.10.1-Forge" = _wYPHBZnq;
@@ -1879,7 +1894,9 @@ let
         "pkg-1.20.6-1.20.6.9" = _9d55G3Q0;
         "pkg-1.21-1.21.0.9" = _HQ8q2wyQ;
         "pkg-26.3-26.3.0.5" = _8f8067Sq;
-        "default" = _8f8067Sq;
+        "pkg-26.4-26.4.0.1" = _ew03LviA;
+        "pkg-26.4-26.4.0.2" = _H1fmWfMa;
+        "default" = _H1fmWfMa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fallingtree";

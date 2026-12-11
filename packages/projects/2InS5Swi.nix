@@ -731,6 +731,16 @@ let
             "file" = "naraka-neoforge-1.21.1-1.1.6_4.jar";
             "hash" = "sha512-0JrlfphbFe8hQndvUr0RPna2BSmNjvcANMV2YZQ0/CbIyWKtDsPJUNeQ26B2dtOXMTQBzuEOZ+MSVQUjINIOmg==";
         };
+        _3sG2UNmL = {
+            "id" = "3sG2UNmL";
+            "file" = "naraka-fabric-26.4-1.1.6.jar";
+            "hash" = "sha512-mZNiBLVNm2R3kQEK3JcCmv6D62i/C2RlqN0Wa500lCKy6S7f+HblTgMQ7wsBrd3LVUz/WUFq+H8cCx0W93MUPw==";
+        };
+        _v4N7r19c = {
+            "id" = "v4N7r19c";
+            "file" = "naraka-neoforge-26.4-1.1.6.jar";
+            "hash" = "sha512-PYs9ekfYDubgp1N2nNOySjVzJlpCcVXNWhUp3Gf/0a7GZHcjPqVYlTmw/IAGJmjA2RtZhlwqOu+DU5QZ8HgPIA==";
+        };
     in {
         "lzGNmAyp" = _lzGNmAyp;
         "HcOAzYFB" = _HcOAzYFB;
@@ -878,6 +888,8 @@ let
         "6hq9QKj8" = _6hq9QKj8;
         "6djCT7GD" = _6djCT7GD;
         "iNYieXF3" = _iNYieXF3;
+        "3sG2UNmL" = _3sG2UNmL;
+        "v4N7r19c" = _v4N7r19c;
         "neoforge-1.21.5" = _rvEUY8LW;
         "neoforge-1.21.9" = _VZJOLAx2;
         "neoforge-1.21.10" = _P8MTkoAg;
@@ -887,6 +899,7 @@ let
         "neoforge-26.2" = _kLgJYKix;
         "neoforge-26.1.2" = _eAX0mqwj;
         "neoforge-26.3" = _HVaiF9LJ;
+        "neoforge-26.4" = _v4N7r19c;
         "fabric-1.21.5" = _i9m6RL2s;
         "fabric-1.21.9" = _p7k1YSKF;
         "fabric-1.21.10" = _pNMPNPJW;
@@ -897,6 +910,7 @@ let
         "fabric-1.20.1" = _BcVEUNdc;
         "fabric-26.1.2" = _kwoREFZu;
         "fabric-26.3" = _btG71i5t;
+        "fabric-26.4" = _3sG2UNmL;
         "forge-1.20.1" = _UDOSNmIz;
         "pkg-0.1-alpha" = _rvEUY8LW;
         "pkg-a4a3" = _XWdNuErp;
@@ -986,7 +1000,9 @@ let
         "pkg-neoforge-1.21.1-1.1.6_1" = _6hq9QKj8;
         "pkg-fabric-1.21.1-1.1.6_4" = _6djCT7GD;
         "pkg-neoforge-1.21.1-1.1.6_4" = _iNYieXF3;
-        "default" = _iNYieXF3;
+        "pkg-fabric-26.4-1.1.6" = _3sG2UNmL;
+        "pkg-neoforge-26.4-1.1.6" = _v4N7r19c;
+        "default" = _v4N7r19c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "naraka";

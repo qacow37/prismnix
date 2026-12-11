@@ -51,6 +51,16 @@ let
             "file" = "fakeachievementtoast-1.1.0-mc1.19.2-forge.jar";
             "hash" = "sha512-R6mZQuLJXWnyK/ZvJHdhagOSATTRv+KiAQLNka/LEGJy7oRoprNPYd8OBNz5vNX2BZzEYXto5bWvDsbIEcmiNA==";
         };
+        _8Buirk9r = {
+            "id" = "8Buirk9r";
+            "file" = "fakeachievementtoast-1.1.1-mc1.19.2-forge.jar";
+            "hash" = "sha512-M5+veguy5JWu1I+h7bAJH/SFi8mt1eWpJE9KHcgxwH1J4LA322JfDAWmnulvd0MiM9pGgQ0xQod5Y4UM8ONFiw==";
+        };
+        _OlOxwv2O = {
+            "id" = "OlOxwv2O";
+            "file" = "fakeachievementtoast-1.1.1-mc1.20.1-forge.jar";
+            "hash" = "sha512-ap/fBTLhnVuIx2pzr/Q0u9Pj6V408JmT5X1lPbSl8nt/6FmqxV4ofvnUFA4/Xc77hFebTMi1kaNtwNg3PIdpIg==";
+        };
     in {
         "EgDv0B1F" = _EgDv0B1F;
         "pNFbuiVN" = _pNFbuiVN;
@@ -62,10 +72,12 @@ let
         "ze487Unk" = _ze487Unk;
         "O3SuG1ph" = _O3SuG1ph;
         "6fDOFAOd" = _6fDOFAOd;
+        "8Buirk9r" = _8Buirk9r;
+        "OlOxwv2O" = _OlOxwv2O;
         "neoforge-1.21.1" = _fSDx2BsB;
         "neoforge-26.3" = _ze487Unk;
-        "forge-1.19.2" = _6fDOFAOd;
-        "forge-1.20.1" = _O3SuG1ph;
+        "forge-1.19.2" = _8Buirk9r;
+        "forge-1.20.1" = _OlOxwv2O;
         "pkg-1.0.0" = _EgDv0B1F;
         "pkg-1.0.1" = _2Vhutyu5;
         "pkg-1.0.2" = _WN1XI597;
@@ -74,7 +86,9 @@ let
         "pkg-1.1.0+mc26.3" = _ze487Unk;
         "pkg-1.1.0+mc1.20.1" = _O3SuG1ph;
         "pkg-1.1.0+mc1.19.2" = _6fDOFAOd;
-        "default" = _6fDOFAOd;
+        "pkg-1.1.1+mc1.19.2" = _8Buirk9r;
+        "pkg-1.1.1+mc1.20.1" = _OlOxwv2O;
+        "default" = _OlOxwv2O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "congratulations";

@@ -171,6 +171,16 @@ let
             "file" = "elytra_physics-fabric-2.6.3_mc26.3.jar";
             "hash" = "sha512-E+PggH6oYHSV9176WNAPvloMKRC88dsfdX4C7u+CNnAoW3dAJZG+qUIRztIouSjSNe3D6dK0X4ZIftvbQ4nMkw==";
         };
+        _24wC0JKn = {
+            "id" = "24wC0JKn";
+            "file" = "elytra_physics-fabric-2.6.4_mc26.4.jar";
+            "hash" = "sha512-Ixu/eNBVuHR65OM8tQ0Bj8R65WgZmatzkmPiAlWMomN1wJKtBixSPzkDn6CwdgmQNka4wpaOAx6lbFTw3DYTQw==";
+        };
+        _r5lWMoOd = {
+            "id" = "r5lWMoOd";
+            "file" = "elytra_physics-neoforge-2.6.4_mc26.4.jar";
+            "hash" = "sha512-jOCqZW1Xm8Qoqi/w+bE1FKJ38UhvzRgpXKQ65xSsPGrGIIBj+kvci6rFx1+8u1ZmXQwomC1ze4EkkiW9UshAeA==";
+        };
     in {
         "uiihaj2v" = _uiihaj2v;
         "btsBRRLa" = _btsBRRLa;
@@ -206,6 +216,8 @@ let
         "FALV3Yz5" = _FALV3Yz5;
         "izD1FgSi" = _izD1FgSi;
         "gWeGx7Ew" = _gWeGx7Ew;
+        "24wC0JKn" = _24wC0JKn;
+        "r5lWMoOd" = _r5lWMoOd;
         "fabric-1.19.3" = _yAUOaj4e;
         "fabric-1.19.4" = _yAUOaj4e;
         "fabric-1.20" = _LjiOYh5s;
@@ -240,6 +252,7 @@ let
         "fabric-26.1.2" = _dgN7yrvj;
         "fabric-26.2" = _FALV3Yz5;
         "fabric-26.3" = _gWeGx7Ew;
+        "fabric-26.4" = _24wC0JKn;
         "forge-1.20.1" = _O5WBZsjC;
         "forge-1.20.2" = _f7h654DL;
         "forge-1.20.3" = _f7h654DL;
@@ -285,6 +298,7 @@ let
         "neoforge-1.20" = _O5WBZsjC;
         "neoforge-1.20.1" = _O5WBZsjC;
         "neoforge-26.3" = _izD1FgSi;
+        "neoforge-26.4" = _r5lWMoOd;
         "pkg-2.0" = _btsBRRLa;
         "pkg-1.1.1" = _CcYl7Pnu;
         "pkg-2.1_mc1.19.3-1.20.4" = _bKktSqKA;
@@ -303,7 +317,8 @@ let
         "pkg-2.6.2_mc1.21.1" = _qBoDyl55;
         "pkg-2.6.2_mc26.2" = _FALV3Yz5;
         "pkg-2.6.3_mc26.3" = _gWeGx7Ew;
-        "default" = _gWeGx7Ew;
+        "pkg-2.6.4_mc26.4" = _r5lWMoOd;
+        "default" = _r5lWMoOd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-physics";

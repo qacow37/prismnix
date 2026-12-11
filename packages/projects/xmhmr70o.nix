@@ -421,6 +421,11 @@ let
             "file" = "Electrodynamics-1.20.1-1.1.1.jar";
             "hash" = "sha512-Ub5eubvGlc5pUXLacfM7/CZCdABJfgo87VbwKXZPy+gaQUhLi/1Du+c/rV0Qoq1j1NE3lZ38yDFVYCh3acCT9A==";
         };
+        _DiahlX62 = {
+            "id" = "DiahlX62";
+            "file" = "electrodynamics-1.21.4-1.1.1.jar";
+            "hash" = "sha512-pdTnF9OZC2tKsOphw7i8xn0kD1UapM1sALEQkdlZDxw1agdjvaTUrJkKLB8y0xaR+ChuikBl/jOrjpzpZ1dtUA==";
+        };
     in {
         "VmXqBaON" = _VmXqBaON;
         "MHscCVOD" = _MHscCVOD;
@@ -506,6 +511,7 @@ let
         "PIMi40Ga" = _PIMi40Ga;
         "NX8yAjYd" = _NX8yAjYd;
         "QUN7FYd7" = _QUN7FYd7;
+        "DiahlX62" = _DiahlX62;
         "forge-1.19.2" = _SuiMXKAg;
         "forge-1.18.2" = _1BJo79gu;
         "forge-1.18.1" = _CbrG4S3u;
@@ -515,6 +521,7 @@ let
         "forge-1.20.1" = _QUN7FYd7;
         "neoforge-1.20.1" = _QUN7FYd7;
         "neoforge-1.21.1" = _NX8yAjYd;
+        "neoforge-1.21.4" = _DiahlX62;
         "pkg-1.19.2-0.8.0-5" = _VmXqBaON;
         "pkg-1.18.2-0.6.4-0" = _MHscCVOD;
         "pkg-1.18.1-0.6.2-4" = _CbrG4S3u;
@@ -599,7 +606,8 @@ let
         "pkg-1.21.1-1.1.0" = _PIMi40Ga;
         "pkg-1.21.1-1.1.1" = _NX8yAjYd;
         "pkg-1.20.1-1.1.1" = _QUN7FYd7;
-        "default" = _QUN7FYd7;
+        "pkg-1.21.4-1.1.1" = _DiahlX62;
+        "default" = _DiahlX62;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "electrodynamics";

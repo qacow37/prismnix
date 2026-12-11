@@ -161,6 +161,11 @@ let
             "file" = "Odin-0.4.1.jar";
             "hash" = "sha512-skz79HLJCTIrgZAE4TuL+sIs+W2LaOqfJA3DhTDwIQ8hdcxvffe0ctALWZmsEb/b52jBZ7YDiq+GGSCvNM9hUA==";
         };
+        _lY5pGqso = {
+            "id" = "lY5pGqso";
+            "file" = "Odin-0.4.2.jar";
+            "hash" = "sha512-TRb8bnUYkpmlpgY9nyxHnxn1a30+wGGbCCDvj4NliuIHeT9h8vD+dIXzjprP7vfJbVlA0j1plekf+ZARByqXFg==";
+        };
     in {
         "R2oitlUn" = _R2oitlUn;
         "q9znLguL" = _q9znLguL;
@@ -194,6 +199,7 @@ let
         "iaUj8pGx" = _iaUj8pGx;
         "WLYVuC9y" = _WLYVuC9y;
         "V6tRxIj8" = _V6tRxIj8;
+        "lY5pGqso" = _lY5pGqso;
         "fabric-1.21.8" = _2NxKcruZ;
         "fabric-1.21.10" = _b1wkliTK;
         "fabric-1.21.11" = _SezFv8VL;
@@ -201,7 +207,7 @@ let
         "fabric-26.1" = _7FcnBdo7;
         "fabric-26.1.1" = _7FcnBdo7;
         "fabric-26.2" = _9bsBi70Z;
-        "fabric-26.3" = _V6tRxIj8;
+        "fabric-26.3" = _lY5pGqso;
         "pkg-0.0.4" = _R2oitlUn;
         "pkg-0.0.5-1.21.8" = _q9znLguL;
         "pkg-0.0.5-1.21.10" = _LkrTP870;
@@ -232,7 +238,8 @@ let
         "pkg-0.3.7" = _LCBBWkQx;
         "pkg-0.4.0" = _iaUj8pGx;
         "pkg-0.4.1" = _V6tRxIj8;
-        "default" = _V6tRxIj8;
+        "pkg-0.4.2" = _lY5pGqso;
+        "default" = _lY5pGqso;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "odin";

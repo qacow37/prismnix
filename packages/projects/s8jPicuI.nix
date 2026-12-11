@@ -731,6 +731,16 @@ let
             "file" = "invsearch-storage-indexer-1.3.5+26.3-neoforge.jar";
             "hash" = "sha512-ZYTz/GmG6bOaa3AMeL/VNyyKjFrOlFtmYuOV/l6ggIj5GM5DmT/2rOKfKW06HhZdVLrys80va/Pik2rwl2VLnQ==";
         };
+        _5mVDtOS0 = {
+            "id" = "5mVDtOS0";
+            "file" = "invsearch-storage-indexer-1.3.6-dev.1+26.4-fabric.jar";
+            "hash" = "sha512-C63+6TjIEKa9L/InA1CjUM2yO5MRkjfipJNjvGXpS7+ayPYKmjI5tfTk/bhTM9e5zTsaDKMvfBsXZyfwLPlmXA==";
+        };
+        _R9GdezBE = {
+            "id" = "R9GdezBE";
+            "file" = "invsearch-storage-indexer-1.3.6-dev.1+26.4-neoforge.jar";
+            "hash" = "sha512-DbtnIgy5SO19hYXdixA5mOJ+1HUnVFxpJlfDPDvfj+yekOGkWZZ//shaB28LIxmf5Tld0xRRkRFgh74tccXprA==";
+        };
     in {
         "VxZuQFkh" = _VxZuQFkh;
         "rEYIYQYi" = _rEYIYQYi;
@@ -878,6 +888,8 @@ let
         "letws5E1" = _letws5E1;
         "wmrACeUq" = _wmrACeUq;
         "OYGXhdto" = _OYGXhdto;
+        "5mVDtOS0" = _5mVDtOS0;
+        "R9GdezBE" = _R9GdezBE;
         "fabric-26.1.2" = _5q5ujZRe;
         "fabric-26.2" = _JolC0gbw;
         "fabric-26.3" = _vcbcjoz0;
@@ -888,6 +900,7 @@ let
         "fabric-1.21.10" = _29ghlPyp;
         "fabric-26.1" = _FkVknaGn;
         "fabric-1.21.11" = _qlyaqKR8;
+        "fabric-26.4" = _5mVDtOS0;
         "neoforge-26.1.2" = _oFc9oUcZ;
         "neoforge-26.2" = _wmrACeUq;
         "neoforge-26.3" = _OYGXhdto;
@@ -897,6 +910,7 @@ let
         "neoforge-1.21.10" = _buAtYgVs;
         "neoforge-1.21.11" = _WmTm1GME;
         "neoforge-26.1" = _l6wBrVgN;
+        "neoforge-26.4" = _R9GdezBE;
         "forge-26.1.2" = _WK1pAbXa;
         "forge-26.2" = _lvMvTc8H;
         "forge-26.3" = _uFxfANVC;
@@ -1022,7 +1036,9 @@ let
         "pkg-1.3.4-dev.2+1.20.1-forge" = _letws5E1;
         "pkg-1.3.5+26.2-neoforge" = _wmrACeUq;
         "pkg-1.3.5+26.3-neoforge" = _OYGXhdto;
-        "default" = _OYGXhdto;
+        "pkg-1.3.6-dev.1+26.4-fabric" = _5mVDtOS0;
+        "pkg-1.3.6-dev.1+26.4-neoforge" = _R9GdezBE;
+        "default" = _R9GdezBE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "invsearch";

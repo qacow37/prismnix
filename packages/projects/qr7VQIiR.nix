@@ -171,6 +171,11 @@ let
             "file" = "shulkerfix-1.7.10+26.3.jar";
             "hash" = "sha512-RmsEB919VLcsHrLtcfC1TK7CQSxFuf5Cu9C8F6adT2RTpWF8PEgk62/4moGPoFV7Bxj2KyseAZFoy32okKbdNg==";
         };
+        _BzXV1LoH = {
+            "id" = "BzXV1LoH";
+            "file" = "shulkerfix-1.7.10+26.4.jar";
+            "hash" = "sha512-xUdHxru1PaGyNtnpPFRzbt0TkGRcA+/1yAPJgzeSQl7a1jjuEPt2pIC3NqbUbnic8KgH8nL5WzifQE0F/wibhQ==";
+        };
     in {
         "e7t6BQBR" = _e7t6BQBR;
         "5IJx8Umd" = _5IJx8Umd;
@@ -206,6 +211,7 @@ let
         "7wOkk2Wj" = _7wOkk2Wj;
         "hmmgsEVy" = _hmmgsEVy;
         "k1hlE6PR" = _k1hlE6PR;
+        "BzXV1LoH" = _BzXV1LoH;
         "fabric-1.20.5" = _cT9gvZtf;
         "fabric-1.20.6" = _cT9gvZtf;
         "fabric-1.21" = _cT9gvZtf;
@@ -220,11 +226,12 @@ let
         "fabric-1.21.9" = _7wOkk2Wj;
         "fabric-1.21.10" = _7wOkk2Wj;
         "fabric-1.21.11" = _hmmgsEVy;
-        "fabric-26.1" = _k1hlE6PR;
-        "fabric-26.1.1" = _k1hlE6PR;
-        "fabric-26.1.2" = _k1hlE6PR;
-        "fabric-26.2" = _k1hlE6PR;
-        "fabric-26.3" = _k1hlE6PR;
+        "fabric-26.1" = _BzXV1LoH;
+        "fabric-26.1.1" = _BzXV1LoH;
+        "fabric-26.1.2" = _BzXV1LoH;
+        "fabric-26.2" = _BzXV1LoH;
+        "fabric-26.3" = _BzXV1LoH;
+        "fabric-26.4" = _BzXV1LoH;
         "pkg-1.1" = _e7t6BQBR;
         "pkg-1.2" = _5IJx8Umd;
         "pkg-1.3" = _WK0wTYZp;
@@ -243,8 +250,8 @@ let
         "pkg-1.7.7" = _N8iEfeSH;
         "pkg-1.7.8" = _umnE7SKQ;
         "pkg-1.7.9" = _Y0kX4oap;
-        "pkg-1.7.10" = _k1hlE6PR;
-        "default" = _k1hlE6PR;
+        "pkg-1.7.10" = _BzXV1LoH;
+        "default" = _BzXV1LoH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stackable-shulkers-fix";

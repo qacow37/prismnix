@@ -211,6 +211,11 @@ let
             "file" = "AutoElytra-2.0.0U26.1.X.jar";
             "hash" = "sha512-qKvusgAnkd76G6Uzxdw4cIp7zjTDCgw8KFA7fw0WCTv9B/Wf18fPY6pZqQLFAfNlTyZZtg2NYpHYitnrP15eaQ==";
         };
+        _nZzfmP0S = {
+            "id" = "nZzfmP0S";
+            "file" = "AE_2.0.0U26.4.jar";
+            "hash" = "sha512-iUuxUwnE4BeqJFXwcuO8EPu7nZ6/a5pxpaVlksEWNMRj6Z8UdjPTYMZwMB5PokLZF5XqxBa4nR3oR4Iw+UwCXg==";
+        };
     in {
         "s9TzGEqI" = _s9TzGEqI;
         "nnPNXN8s" = _nnPNXN8s;
@@ -254,6 +259,7 @@ let
         "jJjAPzVR" = _jJjAPzVR;
         "G3S4hJbn" = _G3S4hJbn;
         "HqcUmFnX" = _HqcUmFnX;
+        "nZzfmP0S" = _nZzfmP0S;
         "fabric-1.21" = _dZZXB5w8;
         "fabric-1.21.1" = _dZZXB5w8;
         "fabric-1.21.2" = _dZZXB5w8;
@@ -294,16 +300,19 @@ let
         "fabric-1.20.6" = _papCK9Cq;
         "fabric-26.2" = _G3S4hJbn;
         "fabric-26.3" = _jJjAPzVR;
+        "fabric-26.4" = _nZzfmP0S;
         "forge-26.3" = _jJjAPzVR;
         "forge-26.2" = _G3S4hJbn;
         "forge-26.1.2" = _HqcUmFnX;
         "forge-26.1.1" = _HqcUmFnX;
         "forge-26.1" = _HqcUmFnX;
+        "forge-26.4" = _nZzfmP0S;
         "neoforge-26.3" = _jJjAPzVR;
         "neoforge-26.2" = _G3S4hJbn;
         "neoforge-26.1.2" = _HqcUmFnX;
         "neoforge-26.1.1" = _HqcUmFnX;
         "neoforge-26.1" = _HqcUmFnX;
+        "neoforge-26.4" = _nZzfmP0S;
         "pkg-0.3.3" = _nnPNXN8s;
         "pkg-0.3.4" = _MHM2yBkC;
         "pkg-1.0.1" = _aKUCZp1a;
@@ -335,7 +344,8 @@ let
         "pkg-2.0.0U26.3.X" = _jJjAPzVR;
         "pkg-2.0.0U26.2" = _G3S4hJbn;
         "pkg-2.0.0U26.1.X" = _HqcUmFnX;
-        "default" = _HqcUmFnX;
+        "pkg-2.0.0U26.4" = _nZzfmP0S;
+        "default" = _nZzfmP0S;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto_elytra";

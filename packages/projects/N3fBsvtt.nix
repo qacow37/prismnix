@@ -86,6 +86,11 @@ let
             "file" = "Renewed Bookshelf v1.0.2 - 26.3.zip";
             "hash" = "sha512-+QOErLXAErI6rLe3APdAaY/3OSK7jsss7RR86wihngsI1eq+ahTdNKXnox97Mv1E/lrXgMrp1Pygxup6CxYQaQ==";
         };
+        _Mw5RFHFq = {
+            "id" = "Mw5RFHFq";
+            "file" = "Renewed Bookshelf v1.0.3 - 26.4.zip";
+            "hash" = "sha512-g+L9asYHhBlX6Zo0GyrXnK1toWQnOfc5bp+/sVrdUIMQjovZDOZxhquIareoIt5wvSytXKZTp4ssjx3Z6llPeA==";
+        };
     in {
         "vEuhvEqm" = _vEuhvEqm;
         "C3j583fL" = _C3j583fL;
@@ -104,6 +109,7 @@ let
         "ITp7PZPc" = _ITp7PZPc;
         "qEq3fvZk" = _qEq3fvZk;
         "QnIJXFts" = _QnIJXFts;
+        "Mw5RFHFq" = _Mw5RFHFq;
         "minecraft-1.19" = _vEuhvEqm;
         "minecraft-1.19.1" = _vEuhvEqm;
         "minecraft-1.19.2" = _vEuhvEqm;
@@ -133,6 +139,7 @@ let
         "minecraft-26.1.2" = _ITp7PZPc;
         "minecraft-26.2" = _qEq3fvZk;
         "minecraft-26.3" = _QnIJXFts;
+        "minecraft-26.4" = _Mw5RFHFq;
         "pkg-1.0" = _G6Zx0tu5;
         "pkg-1.0.1" = _9XfmU73C;
         "pkg-1.0.1+1.20.5" = _t1aBG6Av;
@@ -147,7 +154,8 @@ let
         "pkg-1.0.1-mc26.1" = _ITp7PZPc;
         "pkg-1.0.1-mc26.2" = _qEq3fvZk;
         "pkg-1.0.2-mc26.3" = _QnIJXFts;
-        "default" = _QnIJXFts;
+        "pkg-1.0.3-mc26.4" = _Mw5RFHFq;
+        "default" = _Mw5RFHFq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "renewed-bookshelf";

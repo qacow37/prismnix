@@ -131,6 +131,21 @@ let
             "file" = "CosmeticWeapons - 1.2.0.1 - 26.1.2 - NeoForge.jar";
             "hash" = "sha512-blIdzKOugz7ikmBtVnvybvus1GAEzKgIQML5VtkfBpzXIbhtVV3KQIhOySKdi73rkQPXLXyjvQYmIfE++MlyUw==";
         };
+        _M5H22gOK = {
+            "id" = "M5H22gOK";
+            "file" = "CosmeticWeapons - 1.2.0.2 - 1.20.1 - Forge.jar";
+            "hash" = "sha512-+Vq1SGJpHlJPyFXbVzMx6Cwhia0Zqw0DoCs2h9wgU5YJQRiJL65oM5kDB6g8BV/saOvz03bWIaXS6bY4RTrsiw==";
+        };
+        _mlpOnYkf = {
+            "id" = "mlpOnYkf";
+            "file" = "CosmeticWeapons - 1.2.0.2 - 1.21.1 - NeoForge.jar";
+            "hash" = "sha512-FZSw+1lp1IeKuESk+HelHXVzI2hhQlJX+18DZ5F+zhx13r8vMBLktbqjmOrgr+mwzK1SFv4QsZMIziVmy1DS4g==";
+        };
+        _d7WbGfdP = {
+            "id" = "d7WbGfdP";
+            "file" = "CosmeticWeapons - 1.2.0.2 - 26.1.2 - NeoForge.jar";
+            "hash" = "sha512-jrfmd4zqOkZ3s//s6NFhOWYHq5touUAbe+acO8id1yM7XuBf7UuyRMAtMAVv8dGENExyy5ud41rjxVmViHR7zQ==";
+        };
     in {
         "oD3F5NW6" = _oD3F5NW6;
         "f0XfxZ5K" = _f0XfxZ5K;
@@ -158,18 +173,22 @@ let
         "ueddCdrI" = _ueddCdrI;
         "qpCEXt00" = _qpCEXt00;
         "CvBkpsCY" = _CvBkpsCY;
-        "forge-1.20.1" = _iekIEZE2;
+        "M5H22gOK" = _M5H22gOK;
+        "mlpOnYkf" = _mlpOnYkf;
+        "d7WbGfdP" = _d7WbGfdP;
+        "forge-1.20.1" = _M5H22gOK;
         "neoforge-1.20.4" = _Fct04Dre;
         "neoforge-1.20.6" = _ueddCdrI;
-        "neoforge-1.21.1" = _qpCEXt00;
-        "neoforge-26.1.2" = _CvBkpsCY;
+        "neoforge-1.21.1" = _mlpOnYkf;
+        "neoforge-26.1.2" = _d7WbGfdP;
         "pkg-1.0.0.0" = _R1SZNfHO;
         "pkg-1.0.0.1" = _foKBhyNT;
         "pkg-1.1.0.0" = _j5DVL573;
         "pkg-1.1.0.1" = _yBaqfqkV;
         "pkg-1.2.0.0" = _scqRAbmQ;
         "pkg-1.2.0.1" = _CvBkpsCY;
-        "default" = _CvBkpsCY;
+        "pkg-1.2.0.2" = _d7WbGfdP;
+        "default" = _d7WbGfdP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cosmeticweapons";

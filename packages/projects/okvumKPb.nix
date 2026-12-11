@@ -196,6 +196,16 @@ let
             "file" = "farmtweaks-2.3a-26.1-patch.jar";
             "hash" = "sha512-nBMebYMkV0QVivnPw96LwkUmi4g5y79E99qwLxlmepvgVtZgy9TJvxo1gqU69gN5FtuIsyytiPX+zhnc6A8Uyg==";
         };
+        _dgTj9NNV = {
+            "id" = "dgTj9NNV";
+            "file" = "farmtweaks-2.3b.jar";
+            "hash" = "sha512-Q6xPLkAaHhdLddiOdPN9ZABf4hQuYe3NFaqaIj2EtCb4OA+/wkBDdipYhs+zDRpGpZGSH4mycR5lQK3yTqiQGA==";
+        };
+        _hprEz3Xw = {
+            "id" = "hprEz3Xw";
+            "file" = "farmtweaks-2.3b-26.1.jar";
+            "hash" = "sha512-rtdj4oVHAFh3eORKSV8OzQonwwQP297wnBGGgEtueIw3p3GWqzZIRlQsXjq8VO45uPh/y2HIe31s2GXh4Fuqew==";
+        };
     in {
         "vgFwCTpy" = _vgFwCTpy;
         "J8pVNLes" = _J8pVNLes;
@@ -236,6 +246,8 @@ let
         "1Rwl4l40" = _1Rwl4l40;
         "H3pt7jDS" = _H3pt7jDS;
         "3MoE0Aj6" = _3MoE0Aj6;
+        "dgTj9NNV" = _dgTj9NNV;
+        "hprEz3Xw" = _hprEz3Xw;
         "fabric-1.20" = _sDmGL71X;
         "fabric-1.20.1" = _sDmGL71X;
         "fabric-1.20.2" = _pSJpJKTi;
@@ -255,11 +267,11 @@ let
         "fabric-1.21.9" = _zPiBsWzJ;
         "fabric-1.21.10" = _zPiBsWzJ;
         "fabric-1.21.11" = _8WyJW1mZ;
-        "fabric-26.1" = _3MoE0Aj6;
-        "fabric-26.1.1" = _3MoE0Aj6;
-        "fabric-26.1.2" = _3MoE0Aj6;
-        "fabric-26.2" = _3MoE0Aj6;
-        "fabric-26.3" = _1Rwl4l40;
+        "fabric-26.1" = _hprEz3Xw;
+        "fabric-26.1.1" = _hprEz3Xw;
+        "fabric-26.1.2" = _hprEz3Xw;
+        "fabric-26.2" = _hprEz3Xw;
+        "fabric-26.3" = _dgTj9NNV;
         "pkg-1.0+1.20" = _vgFwCTpy;
         "pkg-1.0+1.20.1" = _J8pVNLes;
         "pkg-1.0+1.20.2" = _XcMtpVKr;
@@ -299,7 +311,9 @@ let
         "pkg-2.3a" = _1Rwl4l40;
         "pkg-2.3a-26.1" = _H3pt7jDS;
         "pkg-2.3a-26.1-patch" = _3MoE0Aj6;
-        "default" = _3MoE0Aj6;
+        "pkg-2.3b" = _dgTj9NNV;
+        "pkg-2.3b-26.1" = _hprEz3Xw;
+        "default" = _hprEz3Xw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "farmtweaks";

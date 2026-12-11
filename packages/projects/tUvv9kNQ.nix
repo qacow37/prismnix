@@ -371,6 +371,16 @@ let
             "file" = "better_furnaces-2.0.7.jar";
             "hash" = "sha512-y21qzaBVU3oVgjvzFjerG7xdJ/AyXyMM6LWYcJ2UkuRxVscPBzmITCYm/L6YMbalJ2zYOJUagutwkJdCva3adg==";
         };
+        _te2BjdFp = {
+            "id" = "te2BjdFp";
+            "file" = "[DP] Better Furnaces 2.1.0.zip";
+            "hash" = "sha512-6HWnKonJjBL9Vxg8zWuoJJIyrvS6/wlJgQ0HiK+otm4vWoR9z74SLDUxWsNCvRFHptBbksI7Gs0DjEDtvN10TQ==";
+        };
+        _UhnvHNhs = {
+            "id" = "UhnvHNhs";
+            "file" = "better_furnaces-2.1.0.jar";
+            "hash" = "sha512-mjX6sy2vfmu1wXNsA/AfxN6pvdj+NfNvoex27769l/8gjvg/ibFgAWhx/adtGHXD6evPslN8ekSllhcuy46n5A==";
+        };
     in {
         "QKOMNKEe" = _QKOMNKEe;
         "6awdE1wx" = _6awdE1wx;
@@ -446,10 +456,12 @@ let
         "OaRXocI1" = _OaRXocI1;
         "qY2CS9cu" = _qY2CS9cu;
         "euKkpc7M" = _euKkpc7M;
-        "datapack-1.21.11" = _qY2CS9cu;
-        "datapack-26.1" = _qY2CS9cu;
-        "datapack-26.1.1" = _qY2CS9cu;
-        "datapack-26.1.2" = _qY2CS9cu;
+        "te2BjdFp" = _te2BjdFp;
+        "UhnvHNhs" = _UhnvHNhs;
+        "datapack-1.21.11" = _te2BjdFp;
+        "datapack-26.1" = _te2BjdFp;
+        "datapack-26.1.1" = _te2BjdFp;
+        "datapack-26.1.2" = _te2BjdFp;
         "datapack-26.2-snapshot-3" = _QKOMNKEe;
         "datapack-26.2-snapshot-4" = _QbiCoan3;
         "datapack-26.2-snapshot-5" = _suJrOXHz;
@@ -457,7 +469,7 @@ let
         "datapack-26.2-snapshot-7" = _5m45E01l;
         "datapack-26.2-snapshot-8" = _7jeR1EFW;
         "datapack-26.2-pre-1" = _WsVRL9UA;
-        "datapack-26.2" = _qY2CS9cu;
+        "datapack-26.2" = _te2BjdFp;
         "datapack-26.3-snapshot-1" = _7ep3WGpX;
         "datapack-26.3-snapshot-2" = _7ep3WGpX;
         "datapack-26.3-snapshot-3" = _7ep3WGpX;
@@ -471,7 +483,7 @@ let
         "datapack-26.3-pre-1" = _7ep3WGpX;
         "datapack-26.3-pre-2" = _7ep3WGpX;
         "datapack-26.3-pre-3" = _7ep3WGpX;
-        "datapack-26.3" = _qY2CS9cu;
+        "datapack-26.3" = _te2BjdFp;
         "datapack-26.4-snapshot-1" = _qY2CS9cu;
         "datapack-26.4-snapshot-2" = _qY2CS9cu;
         "datapack-26.4-snapshot-3" = _qY2CS9cu;
@@ -486,10 +498,11 @@ let
         "datapack-26.4-pre-3" = _qY2CS9cu;
         "datapack-26.4-pre-2" = _qY2CS9cu;
         "datapack-26.4-pre-1" = _qY2CS9cu;
-        "fabric-1.21.11" = _euKkpc7M;
-        "fabric-26.1" = _euKkpc7M;
-        "fabric-26.1.1" = _euKkpc7M;
-        "fabric-26.1.2" = _euKkpc7M;
+        "datapack-26.4" = _te2BjdFp;
+        "fabric-1.21.11" = _UhnvHNhs;
+        "fabric-26.1" = _UhnvHNhs;
+        "fabric-26.1.1" = _UhnvHNhs;
+        "fabric-26.1.2" = _UhnvHNhs;
         "fabric-26.2-snapshot-3" = _6awdE1wx;
         "fabric-26.2-snapshot-4" = _I3h860L9;
         "fabric-26.2-snapshot-5" = _AFlQNyfv;
@@ -497,7 +510,7 @@ let
         "fabric-26.2-snapshot-7" = _jPsHldGl;
         "fabric-26.2-snapshot-8" = _NV1BGhF9;
         "fabric-26.2-pre-1" = _r0ir8yEt;
-        "fabric-26.2" = _euKkpc7M;
+        "fabric-26.2" = _UhnvHNhs;
         "fabric-26.3-snapshot-1" = _pBqgPI2z;
         "fabric-26.3-snapshot-2" = _pBqgPI2z;
         "fabric-26.3-snapshot-3" = _pBqgPI2z;
@@ -511,7 +524,7 @@ let
         "fabric-26.3-pre-1" = _pBqgPI2z;
         "fabric-26.3-pre-2" = _pBqgPI2z;
         "fabric-26.3-pre-3" = _pBqgPI2z;
-        "fabric-26.3" = _euKkpc7M;
+        "fabric-26.3" = _UhnvHNhs;
         "fabric-26.4-snapshot-1" = _euKkpc7M;
         "fabric-26.4-snapshot-2" = _euKkpc7M;
         "fabric-26.4-snapshot-3" = _euKkpc7M;
@@ -526,10 +539,11 @@ let
         "fabric-26.4-pre-3" = _euKkpc7M;
         "fabric-26.4-pre-2" = _euKkpc7M;
         "fabric-26.4-pre-1" = _euKkpc7M;
-        "forge-1.21.11" = _euKkpc7M;
-        "forge-26.1" = _euKkpc7M;
-        "forge-26.1.1" = _euKkpc7M;
-        "forge-26.1.2" = _euKkpc7M;
+        "fabric-26.4" = _UhnvHNhs;
+        "forge-1.21.11" = _UhnvHNhs;
+        "forge-26.1" = _UhnvHNhs;
+        "forge-26.1.1" = _UhnvHNhs;
+        "forge-26.1.2" = _UhnvHNhs;
         "forge-26.2-snapshot-3" = _6awdE1wx;
         "forge-26.2-snapshot-4" = _I3h860L9;
         "forge-26.2-snapshot-5" = _AFlQNyfv;
@@ -537,7 +551,7 @@ let
         "forge-26.2-snapshot-7" = _jPsHldGl;
         "forge-26.2-snapshot-8" = _NV1BGhF9;
         "forge-26.2-pre-1" = _r0ir8yEt;
-        "forge-26.2" = _euKkpc7M;
+        "forge-26.2" = _UhnvHNhs;
         "forge-26.3-snapshot-1" = _pBqgPI2z;
         "forge-26.3-snapshot-2" = _pBqgPI2z;
         "forge-26.3-snapshot-3" = _pBqgPI2z;
@@ -551,7 +565,7 @@ let
         "forge-26.3-pre-1" = _pBqgPI2z;
         "forge-26.3-pre-2" = _pBqgPI2z;
         "forge-26.3-pre-3" = _pBqgPI2z;
-        "forge-26.3" = _euKkpc7M;
+        "forge-26.3" = _UhnvHNhs;
         "forge-26.4-snapshot-1" = _euKkpc7M;
         "forge-26.4-snapshot-2" = _euKkpc7M;
         "forge-26.4-snapshot-3" = _euKkpc7M;
@@ -566,10 +580,11 @@ let
         "forge-26.4-pre-3" = _euKkpc7M;
         "forge-26.4-pre-2" = _euKkpc7M;
         "forge-26.4-pre-1" = _euKkpc7M;
-        "neoforge-1.21.11" = _euKkpc7M;
-        "neoforge-26.1" = _euKkpc7M;
-        "neoforge-26.1.1" = _euKkpc7M;
-        "neoforge-26.1.2" = _euKkpc7M;
+        "forge-26.4" = _UhnvHNhs;
+        "neoforge-1.21.11" = _UhnvHNhs;
+        "neoforge-26.1" = _UhnvHNhs;
+        "neoforge-26.1.1" = _UhnvHNhs;
+        "neoforge-26.1.2" = _UhnvHNhs;
         "neoforge-26.2-snapshot-3" = _6awdE1wx;
         "neoforge-26.2-snapshot-4" = _I3h860L9;
         "neoforge-26.2-snapshot-5" = _AFlQNyfv;
@@ -577,7 +592,7 @@ let
         "neoforge-26.2-snapshot-7" = _jPsHldGl;
         "neoforge-26.2-snapshot-8" = _NV1BGhF9;
         "neoforge-26.2-pre-1" = _r0ir8yEt;
-        "neoforge-26.2" = _euKkpc7M;
+        "neoforge-26.2" = _UhnvHNhs;
         "neoforge-26.3-snapshot-1" = _pBqgPI2z;
         "neoforge-26.3-snapshot-2" = _pBqgPI2z;
         "neoforge-26.3-snapshot-3" = _pBqgPI2z;
@@ -591,7 +606,7 @@ let
         "neoforge-26.3-pre-1" = _pBqgPI2z;
         "neoforge-26.3-pre-2" = _pBqgPI2z;
         "neoforge-26.3-pre-3" = _pBqgPI2z;
-        "neoforge-26.3" = _euKkpc7M;
+        "neoforge-26.3" = _UhnvHNhs;
         "neoforge-26.4-snapshot-1" = _euKkpc7M;
         "neoforge-26.4-snapshot-2" = _euKkpc7M;
         "neoforge-26.4-snapshot-3" = _euKkpc7M;
@@ -606,10 +621,11 @@ let
         "neoforge-26.4-pre-3" = _euKkpc7M;
         "neoforge-26.4-pre-2" = _euKkpc7M;
         "neoforge-26.4-pre-1" = _euKkpc7M;
-        "quilt-1.21.11" = _euKkpc7M;
-        "quilt-26.1" = _euKkpc7M;
-        "quilt-26.1.1" = _euKkpc7M;
-        "quilt-26.1.2" = _euKkpc7M;
+        "neoforge-26.4" = _UhnvHNhs;
+        "quilt-1.21.11" = _UhnvHNhs;
+        "quilt-26.1" = _UhnvHNhs;
+        "quilt-26.1.1" = _UhnvHNhs;
+        "quilt-26.1.2" = _UhnvHNhs;
         "quilt-26.2-snapshot-3" = _6awdE1wx;
         "quilt-26.2-snapshot-4" = _I3h860L9;
         "quilt-26.2-snapshot-5" = _AFlQNyfv;
@@ -617,7 +633,7 @@ let
         "quilt-26.2-snapshot-7" = _jPsHldGl;
         "quilt-26.2-snapshot-8" = _NV1BGhF9;
         "quilt-26.2-pre-1" = _r0ir8yEt;
-        "quilt-26.2" = _euKkpc7M;
+        "quilt-26.2" = _UhnvHNhs;
         "quilt-26.3-snapshot-1" = _pBqgPI2z;
         "quilt-26.3-snapshot-2" = _pBqgPI2z;
         "quilt-26.3-snapshot-3" = _pBqgPI2z;
@@ -631,7 +647,7 @@ let
         "quilt-26.3-pre-1" = _pBqgPI2z;
         "quilt-26.3-pre-2" = _pBqgPI2z;
         "quilt-26.3-pre-3" = _pBqgPI2z;
-        "quilt-26.3" = _euKkpc7M;
+        "quilt-26.3" = _UhnvHNhs;
         "quilt-26.4-snapshot-1" = _euKkpc7M;
         "quilt-26.4-snapshot-2" = _euKkpc7M;
         "quilt-26.4-snapshot-3" = _euKkpc7M;
@@ -646,6 +662,7 @@ let
         "quilt-26.4-pre-3" = _euKkpc7M;
         "quilt-26.4-pre-2" = _euKkpc7M;
         "quilt-26.4-pre-1" = _euKkpc7M;
+        "quilt-26.4" = _UhnvHNhs;
         "pkg-1.0.0snapshot-1" = _QKOMNKEe;
         "pkg-1.0.0snapshot-1+mod" = _6awdE1wx;
         "pkg-1.0.0snapshot-2" = _XkIbhRlQ;
@@ -720,7 +737,9 @@ let
         "pkg-2.0.6+mod" = _OaRXocI1;
         "pkg-2.0.7" = _qY2CS9cu;
         "pkg-2.0.7+mod" = _euKkpc7M;
-        "default" = _euKkpc7M;
+        "pkg-2.1.0" = _te2BjdFp;
+        "pkg-2.1.0+mod" = _UhnvHNhs;
+        "default" = _UhnvHNhs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better_furnaces";

@@ -426,6 +426,11 @@ let
             "file" = "florum-sporum-4.0.1+26.3.jar";
             "hash" = "sha512-6Drm3aHGvSj008ckUkmpFA5C2HaR/BPTVOvOqGwGM8k+MeibSvh8ZyzV2m7AeaCs1AdOszjthrO6zNpY8M50Ow==";
         };
+        _dzOMs1Xj = {
+            "id" = "dzOMs1Xj";
+            "file" = "florum-sporum-4.1.0+26.4.jar";
+            "hash" = "sha512-F0CDSH98zM4YvFCcpfIFMtvOLM0NN6XH3Se0pIsmzoI0MffE9Ty0rBGs5msibM9ardntwV75w93evpfgeGdbXA==";
+        };
     in {
         "mhvCKv0n" = _mhvCKv0n;
         "nCU8sMYQ" = _nCU8sMYQ;
@@ -512,6 +517,7 @@ let
         "a6uwPi8o" = _a6uwPi8o;
         "lPrvSjpo" = _lPrvSjpo;
         "2EIVm2td" = _2EIVm2td;
+        "dzOMs1Xj" = _dzOMs1Xj;
         "fabric-1.17" = _EdG3dqzn;
         "fabric-1.17.1" = _EdG3dqzn;
         "fabric-1.18" = _nCU8sMYQ;
@@ -546,6 +552,7 @@ let
         "fabric-26.1.2" = _a6uwPi8o;
         "fabric-26.2" = _lPrvSjpo;
         "fabric-26.3" = _2EIVm2td;
+        "fabric-26.4" = _dzOMs1Xj;
         "pkg-1.0.0+1.17.1" = _mhvCKv0n;
         "pkg-1.0.0+1.18.2" = _nCU8sMYQ;
         "pkg-1.0.0+1.19.2" = _iUrzzmdO;
@@ -600,7 +607,8 @@ let
         "pkg-3.0.0" = _a6uwPi8o;
         "pkg-4.0.0" = _lPrvSjpo;
         "pkg-4.0.1" = _2EIVm2td;
-        "default" = _2EIVm2td;
+        "pkg-4.1.0+26.4" = _dzOMs1Xj;
+        "default" = _dzOMs1Xj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "florum-sporum";

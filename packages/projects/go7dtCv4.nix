@@ -306,6 +306,11 @@ let
             "file" = "trampleeverything-26.1.2-3.8.jar";
             "hash" = "sha512-8CdWKHl0K4S+BHhChSRysrWNi98PnuXTZ5Rt0gNnvdF8Ob4nOODCew37r7RMtNMCc4wwr8dMBcAKPmzo9cFz0g==";
         };
+        _ZQvT0kD1 = {
+            "id" = "ZQvT0kD1";
+            "file" = "trampleeverything-26.4.0-3.8.jar";
+            "hash" = "sha512-3AUP8iRhPLtH/24pXxRugFE062EvKihseweiG6jXM1t7P8EFuZClwA46kW3zQLvcaawkRJf2027b53b3IK80Nw==";
+        };
     in {
         "2O7bCswg" = _2O7bCswg;
         "OMESQWNm" = _OMESQWNm;
@@ -368,6 +373,7 @@ let
         "VXdlTYK5" = _VXdlTYK5;
         "IApOvwyo" = _IApOvwyo;
         "h4mvCDKQ" = _h4mvCDKQ;
+        "ZQvT0kD1" = _ZQvT0kD1;
         "fabric-1.16.5" = _SLnsPzV5;
         "fabric-1.18.2" = _33vOBG3s;
         "fabric-1.19.2" = _b7xA3gRi;
@@ -397,6 +403,7 @@ let
         "fabric-26.1.2" = _h4mvCDKQ;
         "fabric-26.2" = _VXdlTYK5;
         "fabric-26.3" = _IApOvwyo;
+        "fabric-26.4" = _ZQvT0kD1;
         "forge-1.16.5" = _jWFB9pm7;
         "forge-1.18.2" = _33vOBG3s;
         "forge-1.19.2" = _b7xA3gRi;
@@ -424,6 +431,7 @@ let
         "forge-26.1.2" = _h4mvCDKQ;
         "forge-26.2" = _VXdlTYK5;
         "forge-26.3" = _IApOvwyo;
+        "forge-26.4" = _ZQvT0kD1;
         "quilt-1.18.2" = _33vOBG3s;
         "quilt-1.19.2" = _b7xA3gRi;
         "quilt-1.19.3" = _kSEsIIky;
@@ -452,6 +460,7 @@ let
         "quilt-26.1.2" = _h4mvCDKQ;
         "quilt-26.2" = _VXdlTYK5;
         "quilt-26.3" = _IApOvwyo;
+        "quilt-26.4" = _ZQvT0kD1;
         "neoforge-1.20.2" = _44ZKVF7N;
         "neoforge-1.20.1" = _suNNbJuv;
         "neoforge-1.20.3" = _XF9N6DT1;
@@ -475,6 +484,7 @@ let
         "neoforge-26.1.2" = _h4mvCDKQ;
         "neoforge-26.2" = _VXdlTYK5;
         "neoforge-26.3" = _IApOvwyo;
+        "neoforge-26.4" = _ZQvT0kD1;
         "pkg-1.16.5-1.7-fabric" = _2O7bCswg;
         "pkg-1.18.2-1.7-fabric" = _OMESQWNm;
         "pkg-1.19.2-1.9-fabric" = _XCAwsM1F;
@@ -536,7 +546,8 @@ let
         "pkg-26.2.0-3.8-fabric+forge+neo" = _VXdlTYK5;
         "pkg-26.3.0-3.8-fabric+forge+neo" = _IApOvwyo;
         "pkg-26.1.2-3.8-fabric+forge+neo" = _h4mvCDKQ;
-        "default" = _h4mvCDKQ;
+        "pkg-26.4.0-3.8-fabric+forge+neo" = _ZQvT0kD1;
+        "default" = _ZQvT0kD1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trample-everything";

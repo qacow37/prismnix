@@ -241,6 +241,21 @@ let
             "file" = "resource_gamma_util-fabric-26.3-2.0.3.jar";
             "hash" = "sha512-H2GBga+LCJnJBZr3ZQuTAljGZ8SPs6RvJ8ZP/ogpcJ+hkTKoVhf60cdmwvm2LsMklgtFzD77RZ/Q0a66b/X6dg==";
         };
+        _nvz01wSt = {
+            "id" = "nvz01wSt";
+            "file" = "resource_gamma_util-forge-26.4-2.0.4.jar";
+            "hash" = "sha512-hlt9OOLAcPC4pP95yrOX8N0o6lwGKHMH4/2SZZCCX6yf/EI/cazCsWe6M/M284m8QMZi/sYPtMhS8m8JnuUt8w==";
+        };
+        _LA4soTni = {
+            "id" = "LA4soTni";
+            "file" = "resource_gamma_util-fabric-26.4-2.0.4.jar";
+            "hash" = "sha512-LhP1wMvUkEvGvp+3WfQv7RukTvbygIawS2lU2/KW8f0PW62JyKSIA7uEDxTVGuN3UXmSZDnWWq2K3mH95Ijw5g==";
+        };
+        _isa1VM2n = {
+            "id" = "isa1VM2n";
+            "file" = "resource_gamma_util-neoforge-26.4-2.0.4.jar";
+            "hash" = "sha512-0gYk5zvRoImE3fUoJHorC28+ZQfY25mJUEQWxPvnb7XJ6tPm4H4ywPvVPOWnBDeRy3H930A5eHXtOai2Fpi4oA==";
+        };
     in {
         "DBneXV4s" = _DBneXV4s;
         "PFp9wmQe" = _PFp9wmQe;
@@ -290,6 +305,9 @@ let
         "LsTlfp7W" = _LsTlfp7W;
         "2ZoD6rkq" = _2ZoD6rkq;
         "6DIQbCBt" = _6DIQbCBt;
+        "nvz01wSt" = _nvz01wSt;
+        "LA4soTni" = _LA4soTni;
+        "isa1VM2n" = _isa1VM2n;
         "neoforge-1.21" = _wn9s0A6p;
         "neoforge-1.21.1" = _Nx6kXJFH;
         "neoforge-1.21.2" = _wn9s0A6p;
@@ -307,6 +325,7 @@ let
         "neoforge-26.1.2" = _hsKmB6Dk;
         "neoforge-26.2" = _6rsL4N1g;
         "neoforge-26.3" = _LsTlfp7W;
+        "neoforge-26.4" = _isa1VM2n;
         "forge-1.21" = _jokar2SA;
         "forge-1.21.1" = _4bOdr041;
         "forge-1.21.2" = _jokar2SA;
@@ -322,6 +341,7 @@ let
         "forge-26.1.2" = _OJS3R0NR;
         "forge-26.2" = _yJUfRp6r;
         "forge-26.3" = _2ZoD6rkq;
+        "forge-26.4" = _nvz01wSt;
         "fabric-1.21" = _GeO1yoEr;
         "fabric-1.21.1" = _aGP9SLVq;
         "fabric-1.21.2" = _GeO1yoEr;
@@ -339,6 +359,7 @@ let
         "fabric-26.1.2" = _qmSXn5s1;
         "fabric-26.2" = _qFLYSiK9;
         "fabric-26.3" = _6DIQbCBt;
+        "fabric-26.4" = _LA4soTni;
         "quilt-1.21" = _GeO1yoEr;
         "quilt-1.21.1" = _aGP9SLVq;
         "quilt-1.21.2" = _GeO1yoEr;
@@ -373,7 +394,8 @@ let
         "pkg-26.3-2.0.1" = _5YfXsTq7;
         "pkg-26.3-2.0.2" = _354azrJW;
         "pkg-26.3-2.0.3" = _6DIQbCBt;
-        "default" = _6DIQbCBt;
+        "pkg-26.4-2.0.4" = _isa1VM2n;
+        "default" = _isa1VM2n;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "resource-gamma-utils";

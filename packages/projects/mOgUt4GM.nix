@@ -1086,6 +1086,26 @@ let
             "file" = "modmenu-22.0.0-rc.1.jar";
             "hash" = "sha512-si8RUzhoYk4p4tUSfmg7jwvIXxaStAoYx4MPIwu55a5Pu28lM57vXOVfFWKP0l91+vRcRiDq00y13GZtV5hHYw==";
         };
+        _l3vdx2pJ = {
+            "id" = "l3vdx2pJ";
+            "file" = "modmenu-21.0.3.jar";
+            "hash" = "sha512-Vx5kJsWxwe+Uin2Y1CpXwk2xFayV7p2pyrakjNFTaH/VHSSFZatQG2sEKm+7Q27jYrZHoa2siHMT8MNkkrYAWw==";
+        };
+        _tYTaNv6M = {
+            "id" = "tYTaNv6M";
+            "file" = "modmenu-20.0.5.jar";
+            "hash" = "sha512-KzPXl3V1QoIRqe2cmibaaOhiR10uO6ZDl1hVfNlXnEhnJUmnIbSXjpU7WrQgzB/J3oRkL3HvXku9LZe1b6cqXw==";
+        };
+        _CKhti9T9 = {
+            "id" = "CKhti9T9";
+            "file" = "modmenu-18.1.0-beta.2.jar";
+            "hash" = "sha512-IZtkm8uvmf8SYkS7evg75kcTLtI7MNVrxI501lnrTVVpeKForBs+yvTAC9SXlk6YzqQChBD11lnOXTNE4sRn1A==";
+        };
+        _fgxpDAZu = {
+            "id" = "fgxpDAZu";
+            "file" = "modmenu-17.1.0-beta.2.jar";
+            "hash" = "sha512-/pfUhW0nSXhm2m5drprEJuW5kiQm+eLY8+QbZR4f3ZMtKMcvy1OzJs4JdeGF8x4JEgGdgyaXb0IzfLJvayOoVg==";
+        };
     in {
         "M3KFXLhq" = _M3KFXLhq;
         "DgzrfgAZ" = _DgzrfgAZ;
@@ -1304,6 +1324,10 @@ let
         "5xASz6Ap" = _5xASz6Ap;
         "zgoBtnjP" = _zgoBtnjP;
         "hlDwy5VJ" = _hlDwy5VJ;
+        "l3vdx2pJ" = _l3vdx2pJ;
+        "tYTaNv6M" = _tYTaNv6M;
+        "CKhti9T9" = _CKhti9T9;
+        "fgxpDAZu" = _fgxpDAZu;
         "fabric-1.16.5" = _aShj7736;
         "fabric-1.16.4" = _DgzrfgAZ;
         "fabric-1.15.2" = _3umfHb6R;
@@ -1467,22 +1491,22 @@ let
         "fabric-1.21.11-rc1" = _fP9olSIC;
         "fabric-1.21.11-rc2" = _fP9olSIC;
         "fabric-1.21.11-rc3" = _fP9olSIC;
-        "fabric-1.21.11" = _apQqV0t1;
+        "fabric-1.21.11" = _fgxpDAZu;
         "fabric-26.1-snapshot-1" = _KL1bxkAs;
         "fabric-26.1-snapshot-2" = _QkuQWh6y;
         "fabric-26.1-snapshot-4" = _DNADU7oH;
         "fabric-26.1-snapshot-5" = _DNADU7oH;
         "fabric-26.1-pre-2" = _lWZE38V3;
-        "fabric-26.1" = _we5pcIec;
-        "fabric-26.1.1" = _we5pcIec;
-        "fabric-26.1.2" = _we5pcIec;
+        "fabric-26.1" = _CKhti9T9;
+        "fabric-26.1.1" = _CKhti9T9;
+        "fabric-26.1.2" = _CKhti9T9;
         "fabric-26.2-snapshot-6" = _XWjeEU9h;
         "fabric-26.2-pre-2" = _A1KYIXpK;
         "fabric-26.2-rc-2" = _TLnEHUyx;
-        "fabric-26.2" = _6Y7arWuG;
+        "fabric-26.2" = _tYTaNv6M;
         "fabric-26.3-snapshot-5" = _9DznhFoj;
         "fabric-26.3-rc-1" = _lcxkZSq6;
-        "fabric-26.3" = _Gu63yAGP;
+        "fabric-26.3" = _l3vdx2pJ;
         "fabric-26.4-snapshot-1" = _B6sJIqHK;
         "fabric-26.4-snapshot-3" = _78N35pJi;
         "fabric-26.4-snapshot-6" = _3IyNcgNA;
@@ -1618,22 +1642,22 @@ let
         "quilt-1.21.11-rc1" = _fP9olSIC;
         "quilt-1.21.11-rc2" = _fP9olSIC;
         "quilt-1.21.11-rc3" = _fP9olSIC;
-        "quilt-1.21.11" = _apQqV0t1;
+        "quilt-1.21.11" = _fgxpDAZu;
         "quilt-26.1-snapshot-1" = _KL1bxkAs;
         "quilt-26.1-snapshot-2" = _QkuQWh6y;
         "quilt-26.1-snapshot-4" = _DNADU7oH;
         "quilt-26.1-snapshot-5" = _DNADU7oH;
         "quilt-26.1-pre-2" = _lWZE38V3;
-        "quilt-26.1" = _we5pcIec;
-        "quilt-26.1.1" = _we5pcIec;
-        "quilt-26.1.2" = _we5pcIec;
+        "quilt-26.1" = _CKhti9T9;
+        "quilt-26.1.1" = _CKhti9T9;
+        "quilt-26.1.2" = _CKhti9T9;
         "quilt-26.2-snapshot-6" = _XWjeEU9h;
         "quilt-26.2-pre-2" = _A1KYIXpK;
         "quilt-26.2-rc-2" = _TLnEHUyx;
-        "quilt-26.2" = _6Y7arWuG;
+        "quilt-26.2" = _tYTaNv6M;
         "quilt-26.3-snapshot-5" = _9DznhFoj;
         "quilt-26.3-rc-1" = _lcxkZSq6;
-        "quilt-26.3" = _Gu63yAGP;
+        "quilt-26.3" = _l3vdx2pJ;
         "quilt-26.4-snapshot-1" = _B6sJIqHK;
         "quilt-26.4-snapshot-3" = _78N35pJi;
         "quilt-26.4-snapshot-6" = _3IyNcgNA;
@@ -1859,7 +1883,11 @@ let
         "pkg-22.0.0-beta.1" = _5xASz6Ap;
         "pkg-22.0.0-beta.2" = _zgoBtnjP;
         "pkg-22.0.0-rc.1" = _hlDwy5VJ;
-        "default" = _hlDwy5VJ;
+        "pkg-21.0.3" = _l3vdx2pJ;
+        "pkg-20.0.5" = _tYTaNv6M;
+        "pkg-18.1.0-beta.2" = _CKhti9T9;
+        "pkg-17.1.0-beta.2" = _fgxpDAZu;
+        "default" = _fgxpDAZu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modmenu";

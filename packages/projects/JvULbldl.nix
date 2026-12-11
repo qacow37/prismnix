@@ -26,25 +26,32 @@ let
             "file" = "create_individual_train_speeds-1.1.0.jar";
             "hash" = "sha512-Cdw2W8H/9eTn68j6PZ69ZpC32pwMDyEe+INr5CM7M/ysKjunMfw+bkKFMmvfDvZZs4AYWP7OPFKfj7ZQSsZ3gQ==";
         };
+        _ifCNfKrA = {
+            "id" = "ifCNfKrA";
+            "file" = "create_individual_train_speeds-1.1.1.jar";
+            "hash" = "sha512-AJ165T1mDZgbcb/vdzRTUKCZPyE3EysffYZLMo8YNdpwvmlyfjncS/L/FFtfor4DwkHhs448n1QE88+KG4P4ew==";
+        };
     in {
         "ampH7hoc" = _ampH7hoc;
         "L1kCZwyR" = _L1kCZwyR;
         "B75PVZAP" = _B75PVZAP;
         "RFMm8hTx" = _RFMm8hTx;
         "ApbWnN2h" = _ApbWnN2h;
+        "ifCNfKrA" = _ifCNfKrA;
         "forge-1.20.1" = _RFMm8hTx;
         "forge-1.20.2" = _RFMm8hTx;
         "forge-1.20.3" = _RFMm8hTx;
         "forge-1.20.4" = _RFMm8hTx;
         "forge-1.20.5" = _RFMm8hTx;
         "forge-1.20.6" = _RFMm8hTx;
-        "neoforge-1.21.1" = _ApbWnN2h;
+        "neoforge-1.21.1" = _ifCNfKrA;
         "pkg-0.1.0" = _ampH7hoc;
         "pkg-0.1.1" = _L1kCZwyR;
         "pkg-0.2.0" = _B75PVZAP;
         "pkg-1.0.0" = _RFMm8hTx;
         "pkg-1.1.0" = _ApbWnN2h;
-        "default" = _ApbWnN2h;
+        "pkg-1.1.1" = _ifCNfKrA;
+        "default" = _ifCNfKrA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-individual-train-speeds";

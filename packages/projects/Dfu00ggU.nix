@@ -101,6 +101,46 @@ let
             "file" = "YungsBetterCaves-1.21.1-Fabric-3.1.6.jar";
             "hash" = "sha512-Sa/Z0QDEwyeLQfQ5LnR2uWEnV9fsJV4q39emHQD4wtsXrcmj09ICYvORKF7skds1jnUHoC/A4cYzf11kRTOXEA==";
         };
+        _EngsPDWM = {
+            "id" = "EngsPDWM";
+            "file" = "YUNGs-Better-Caves-Forge-1.20.1-2.0.8.jar";
+            "hash" = "sha512-awd24qor3htkAgnYjtuzTZR266X1IIpWY1md4jgYWTbBd8iWd1w6xTC//ZhGsn98XgfXiXy22G7ikV/oUxREcg==";
+        };
+        _6pRsXZW7 = {
+            "id" = "6pRsXZW7";
+            "file" = "YUNGs-Better-Caves-Fabric-1.20.1-2.0.8-dev.jar";
+            "hash" = "sha512-E8fS8R+CV8y4bxegn6IaB/5vBK+G9RYVz7smO7flRr2GhJ8LwrUA+ll8dYzI2oJs1U4lhnY04mOhQF02USNM/Q==";
+        };
+        _YKDGe84F = {
+            "id" = "YKDGe84F";
+            "file" = "YUNGs-Better-Caves-NeoForge-1.21.1-3.1.7.jar";
+            "hash" = "sha512-r6tJWeZq5e1Rx9L1zCdhSHBZbNeX9FFOQlK96lWxLGu7dDaTO6l7zs/9vPB4enDF9vIrPTDMAP4dH9AMghMdSQ==";
+        };
+        _X3OGEWyU = {
+            "id" = "X3OGEWyU";
+            "file" = "YUNGs-Better-Caves-Fabric-1.21.1-3.1.7-dev.jar";
+            "hash" = "sha512-W7gMda263FqdEAUqwrUUiuKX5tczgQ511L6Ku+MJCCxyzHEQwrx+gv6nNGNQGM7G0aImqDH2bHCRxae5sowDtA==";
+        };
+        _cresQFgf = {
+            "id" = "cresQFgf";
+            "file" = "YUNGs-Better-Caves-Fabric-26.1.2-4.1.3.jar";
+            "hash" = "sha512-SvM8Xk02Jc5aWM5bhH/gdYsZ6ANuOhTrc3fk+3AzQpQKYDKXq/fl0vpNhl5SivMAaoW8DJ48sOLbnADWlXn9ow==";
+        };
+        _MYAwXH3u = {
+            "id" = "MYAwXH3u";
+            "file" = "YUNGs-Better-Caves-NeoForge-26.1.2-4.1.3.jar";
+            "hash" = "sha512-ew5x3PWTtCUQrCkhsyOSNLfaRZIYL3EUfjSW7g/AVJT9Lxl/345fbtgZF5nwjSr+tLr42W4fFrbA+DYVTyv3mg==";
+        };
+        _FsglltMk = {
+            "id" = "FsglltMk";
+            "file" = "YUNGs-Better-Caves-Forge-1.20.1-2.0.9.jar";
+            "hash" = "sha512-A0dmjcWzpQ4eUq83y7lBke7f34OUgzhPuvq9pl8DjaFwt9UC2nZ5sI2+ogc69ZtrAwoJwRdwj/isURSWk/Ulfw==";
+        };
+        _aMBlisgh = {
+            "id" = "aMBlisgh";
+            "file" = "YUNGs-Better-Caves-Fabric-1.20.1-2.0.9-dev.jar";
+            "hash" = "sha512-NYSMwK+Mno6VlbYls5DqnYNBnHn8S0SSuXwro6Ap5h1uFKH5/ohYhVktgPWiIkDwH8NYsMeXq5xznZOwLhM3vg==";
+        };
     in {
         "8Lb7JFDb" = _8Lb7JFDb;
         "DbqXYQu3" = _DbqXYQu3;
@@ -122,16 +162,24 @@ let
         "u7AHWTq9" = _u7AHWTq9;
         "Feo6YOjN" = _Feo6YOjN;
         "E2kXKiNY" = _E2kXKiNY;
-        "forge-1.20.1" = _BO1vVvun;
-        "fabric-1.20.1" = _vIYfXCs1;
+        "EngsPDWM" = _EngsPDWM;
+        "6pRsXZW7" = _6pRsXZW7;
+        "YKDGe84F" = _YKDGe84F;
+        "X3OGEWyU" = _X3OGEWyU;
+        "cresQFgf" = _cresQFgf;
+        "MYAwXH3u" = _MYAwXH3u;
+        "FsglltMk" = _FsglltMk;
+        "aMBlisgh" = _aMBlisgh;
+        "forge-1.20.1" = _FsglltMk;
+        "fabric-1.20.1" = _aMBlisgh;
         "fabric-1.21" = _E2kXKiNY;
-        "fabric-1.21.1" = _E2kXKiNY;
-        "fabric-26.1.1" = _u7AHWTq9;
-        "fabric-26.1.2" = _u7AHWTq9;
+        "fabric-1.21.1" = _X3OGEWyU;
+        "fabric-26.1.1" = _cresQFgf;
+        "fabric-26.1.2" = _cresQFgf;
         "neoforge-1.21" = _Feo6YOjN;
-        "neoforge-1.21.1" = _Feo6YOjN;
-        "neoforge-26.1.1" = _nrpuWkJL;
-        "neoforge-26.1.2" = _nrpuWkJL;
+        "neoforge-1.21.1" = _YKDGe84F;
+        "neoforge-26.1.1" = _MYAwXH3u;
+        "neoforge-26.1.2" = _MYAwXH3u;
         "pkg-1.20.1-Forge-2.0.4" = _8Lb7JFDb;
         "pkg-1.20.1-Fabric-2.0.4" = _DbqXYQu3;
         "pkg-1.21.1-NeoForge-3.1.4" = _ygKiHadA;
@@ -152,7 +200,15 @@ let
         "pkg-26.1.2-Fabric-4.1.2" = _u7AHWTq9;
         "pkg-1.21.1-NeoForge-3.1.6" = _Feo6YOjN;
         "pkg-1.21.1-Fabric-3.1.6" = _E2kXKiNY;
-        "default" = _E2kXKiNY;
+        "pkg-1.20.1-Forge-2.0.8" = _EngsPDWM;
+        "pkg-1.20.1-Fabric-2.0.8" = _6pRsXZW7;
+        "pkg-1.21.1-NeoForge-3.1.7" = _YKDGe84F;
+        "pkg-1.21.1-Fabric-3.1.7" = _X3OGEWyU;
+        "pkg-26.1.2-Fabric-4.1.3" = _cresQFgf;
+        "pkg-26.1.2-NeoForge-4.1.3" = _MYAwXH3u;
+        "pkg-1.20.1-Forge-2.0.9" = _FsglltMk;
+        "pkg-1.20.1-Fabric-2.0.9" = _aMBlisgh;
+        "default" = _aMBlisgh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yungs-better-caves";

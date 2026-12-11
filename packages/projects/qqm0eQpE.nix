@@ -16,10 +16,16 @@ let
             "file" = "Better Invisible Lava 26.3.zip";
             "hash" = "sha512-hxqznJ/HxUsc/6Esi5M+xsMLXBcwhh3IITKyz4heZWvyX+RmwFdyRzBEv0Yt8Q7a8kWI//3p3PAblbTD5RvRlA==";
         };
+        _ZX6XGzAB = {
+            "id" = "ZX6XGzAB";
+            "file" = "invisible lava.zip";
+            "hash" = "sha512-5W7uypgCaGUBsamteFeJO1dwm6f7V0ZqeCj69QGN//8jfjyYDIosNeOca4lqa2y4JAm+kBqSd7CEQMKJhMoOWQ==";
+        };
     in {
         "VGrUa2mQ" = _VGrUa2mQ;
         "aaJtqFmZ" = _aaJtqFmZ;
         "ODkmLn3m" = _ODkmLn3m;
+        "ZX6XGzAB" = _ZX6XGzAB;
         "minecraft-26.2" = _VGrUa2mQ;
         "minecraft-1.20" = _aaJtqFmZ;
         "minecraft-1.20.1" = _aaJtqFmZ;
@@ -86,10 +92,12 @@ let
         "minecraft-1.21.10" = _aaJtqFmZ;
         "minecraft-1.21.11" = _aaJtqFmZ;
         "minecraft-26.3" = _ODkmLn3m;
+        "minecraft-26.4" = _ZX6XGzAB;
         "pkg-1.0" = _VGrUa2mQ;
         "pkg-1.1" = _aaJtqFmZ;
         "pkg-26.3" = _ODkmLn3m;
-        "default" = _ODkmLn3m;
+        "pkg-26.4" = _ZX6XGzAB;
+        "default" = _ZX6XGzAB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "invisible-lava";

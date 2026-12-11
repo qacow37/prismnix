@@ -366,6 +366,11 @@ let
             "file" = "weakerspiderwebs-26.1.2-4.0.jar";
             "hash" = "sha512-QpQ4AU+gcDmKIKrSeT1nOlVFtuaJU5LJy+2FwsapCLlfPz+0VOhOQ7aWBAlTvn4WtKeHYW7Jsh1mx+7ansePDw==";
         };
+        _mb12oCAO = {
+            "id" = "mb12oCAO";
+            "file" = "weakerspiderwebs-26.4.0-4.0.jar";
+            "hash" = "sha512-dQl2onaycIDrdiccAQ1y3VaMOpEdb7cFyP1chWMHpd/XJB6OpX24xhy1TP1UZHMVY4dfyMb+jAHsvMo1i0DXWg==";
+        };
     in {
         "LLdcSXS6" = _LLdcSXS6;
         "wUZRfoDE" = _wUZRfoDE;
@@ -440,6 +445,7 @@ let
         "Tq7jhUlp" = _Tq7jhUlp;
         "596P5Uhe" = _596P5Uhe;
         "MyGrQKHX" = _MyGrQKHX;
+        "mb12oCAO" = _mb12oCAO;
         "fabric-1.16.5" = _iI5mN8PD;
         "fabric-1.18.2" = _PMP984TA;
         "fabric-1.19.2" = _P23h60QI;
@@ -469,6 +475,7 @@ let
         "fabric-26.1.2" = _MyGrQKHX;
         "fabric-26.2" = _Tq7jhUlp;
         "fabric-26.3" = _596P5Uhe;
+        "fabric-26.4" = _mb12oCAO;
         "forge-1.16.5" = _XRCAhZ8J;
         "forge-1.18.2" = _PMP984TA;
         "forge-1.19.2" = _P23h60QI;
@@ -496,6 +503,7 @@ let
         "forge-26.1.2" = _MyGrQKHX;
         "forge-26.2" = _Tq7jhUlp;
         "forge-26.3" = _596P5Uhe;
+        "forge-26.4" = _mb12oCAO;
         "quilt-1.18.2" = _PMP984TA;
         "quilt-1.19.2" = _P23h60QI;
         "quilt-1.19.3" = _NHIlW8U3;
@@ -524,6 +532,7 @@ let
         "quilt-26.1.2" = _MyGrQKHX;
         "quilt-26.2" = _Tq7jhUlp;
         "quilt-26.3" = _596P5Uhe;
+        "quilt-26.4" = _mb12oCAO;
         "neoforge-1.20.2" = _Ef2LJTi6;
         "neoforge-1.20.1" = _WjYOtsyQ;
         "neoforge-1.20.3" = _BQ6u8HSL;
@@ -547,6 +556,7 @@ let
         "neoforge-26.1.2" = _MyGrQKHX;
         "neoforge-26.2" = _Tq7jhUlp;
         "neoforge-26.3" = _596P5Uhe;
+        "neoforge-26.4" = _mb12oCAO;
         "pkg-1.16.5-2.4-fabric" = _LLdcSXS6;
         "pkg-1.18.2-2.4-fabric" = _wUZRfoDE;
         "pkg-1.19.2-2.6-fabric" = _UsyCP5IB;
@@ -620,7 +630,8 @@ let
         "pkg-26.2.0-4.0-fabric+forge+neo" = _Tq7jhUlp;
         "pkg-26.3.0-4.0-fabric+forge+neo" = _596P5Uhe;
         "pkg-26.1.2-4.0-fabric+forge+neo" = _MyGrQKHX;
-        "default" = _MyGrQKHX;
+        "pkg-26.4.0-4.0-fabric+forge+neo" = _mb12oCAO;
+        "default" = _mb12oCAO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "weaker-spiderwebs";

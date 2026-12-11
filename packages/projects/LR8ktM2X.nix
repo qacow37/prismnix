@@ -76,6 +76,11 @@ let
             "file" = "CqsAnimation.zip";
             "hash" = "sha512-BsbT9G1TEOVd61UKp14v/zEI961tiL5wNoyu5snLCj1Z1zCsi8sR0h00zneBMWUJW1iEipeoe4cp/gc3Q3pBpg==";
         };
+        _Ai64MoBu = {
+            "id" = "Ai64MoBu";
+            "file" = "CqsAnimation.zip";
+            "hash" = "sha512-BrqSV9loecL73hu6UGY0Ws983Xsmch3dZSHMUuhEhchos/ndDvL3p6ZeYH/c0qBpcCWxSu5hjNNM2CZZPgxKPA==";
+        };
     in {
         "2X6gDwGu" = _2X6gDwGu;
         "xuRlqzP2" = _xuRlqzP2;
@@ -92,7 +97,8 @@ let
         "DuD3MUr7" = _DuD3MUr7;
         "y217sNDv" = _y217sNDv;
         "OYKw67Xc" = _OYKw67Xc;
-        "minecraft-1.21.1" = _OYKw67Xc;
+        "Ai64MoBu" = _Ai64MoBu;
+        "minecraft-1.21.1" = _Ai64MoBu;
         "pkg-1.0.0" = _2X6gDwGu;
         "pkg-2.0.0" = _xuRlqzP2;
         "pkg-2.3.0" = _cujhDdEE;
@@ -108,7 +114,8 @@ let
         "pkg-6.1.0" = _DuD3MUr7;
         "pkg-6.3.0" = _y217sNDv;
         "pkg-7.0.0" = _OYKw67Xc;
-        "default" = _OYKw67Xc;
+        "pkg-8.0.0" = _Ai64MoBu;
+        "default" = _Ai64MoBu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemoncqsanimation";

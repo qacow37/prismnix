@@ -791,6 +791,11 @@ let
             "file" = "enhancedbiomesmusic-fabric-2.2.4+26.1-26.1.2.jar";
             "hash" = "sha512-1Ea7PGcQ4q7PwUppzjj3j7oGGL8b1pND9om8L/BPpfnQD/Mv//EeL1nFJA5HDBKWsPvbp+uw8u3A3yLyRPJk8A==";
         };
+        _q6pOK0y5 = {
+            "id" = "q6pOK0y5";
+            "file" = "enhancedbiomemusic-fabric-2.2.7+26.4.jar";
+            "hash" = "sha512-EEKVJs7Ji7s1I7Ge2NzqZDgqD40rbO3OarObM9R92F2EVr5+LYdplyZ1sFk6pEi25xWvhhidayMN7rDRpX2Nsg==";
+        };
     in {
         "HCucmSgI" = _HCucmSgI;
         "kS0X0fjc" = _kS0X0fjc;
@@ -950,6 +955,7 @@ let
         "8TuTaICI" = _8TuTaICI;
         "nuiIKyFM" = _nuiIKyFM;
         "4CRpf7r3" = _4CRpf7r3;
+        "q6pOK0y5" = _q6pOK0y5;
         "fabric-26.1" = _4CRpf7r3;
         "fabric-26.1.1" = _4CRpf7r3;
         "fabric-26.1.2" = _4CRpf7r3;
@@ -981,6 +987,7 @@ let
         "fabric-1.19.3" = _AM507BQB;
         "fabric-1.19.4" = _YGifazyX;
         "fabric-26.3" = _8TuTaICI;
+        "fabric-26.4" = _q6pOK0y5;
         "neoforge-26.1" = _iCY3sLmj;
         "neoforge-26.1.1" = _iCY3sLmj;
         "neoforge-26.1.2" = _iCY3sLmj;
@@ -1047,6 +1054,7 @@ let
         "quilt-1.19.3" = _AM507BQB;
         "quilt-1.19.4" = _YGifazyX;
         "quilt-26.3" = _8TuTaICI;
+        "quilt-26.4" = _q6pOK0y5;
         "pkg-1.0.0" = _fcYUJ0u9;
         "pkg-1.0.1" = _jCMqIevy;
         "pkg-1.0.2" = _jOpkhf7T;
@@ -1064,7 +1072,8 @@ let
         "pkg-2.2.1-hotfix" = _2JYXIxHv;
         "pkg-2.2.5" = _nuiIKyFM;
         "pkg-2.2.4" = _4CRpf7r3;
-        "default" = _4CRpf7r3;
+        "pkg-2.2.7" = _q6pOK0y5;
+        "default" = _q6pOK0y5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhancedbiomemusic";

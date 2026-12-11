@@ -226,6 +226,16 @@ let
             "file" = "auto_attack-neoforge-3.1.1.jar";
             "hash" = "sha512-lVyoMZsdnf7IrukLs0glfjB5jbhY9NW+4REtGh8A96pxjbwW85uMZKoEiwmlGPWnIjtKWz0HZ2hh+mKxRw4JWA==";
         };
+        _DJbvCM7h = {
+            "id" = "DJbvCM7h";
+            "file" = "auto_attack-fabric-3.1.1.jar";
+            "hash" = "sha512-p5ERLz4uAYouzYKLlpMQeeIxchR1qQ4RZMUY9kg2alJKV77NEgLmIMhPIgbON59FVYJYdL7wwwt1QZEsjqnINg==";
+        };
+        _EhCcjyNu = {
+            "id" = "EhCcjyNu";
+            "file" = "auto_attack-neoforge-3.1.1.jar";
+            "hash" = "sha512-hutBnZ/a+GDuxl7FEzm29obqZWwCXRSSQAGQvII4ljcf7LhKwxzkT2FPcfoQLr1/d5aBR8oau46mO4MAYNlrtA==";
+        };
     in {
         "KXYxlqFl" = _KXYxlqFl;
         "yQjY18gd" = _yQjY18gd;
@@ -272,6 +282,8 @@ let
         "BtZCpCwF" = _BtZCpCwF;
         "JOM0sTcl" = _JOM0sTcl;
         "Mlc23Ai6" = _Mlc23Ai6;
+        "DJbvCM7h" = _DJbvCM7h;
+        "EhCcjyNu" = _EhCcjyNu;
         "fabric-1.21" = _yQjY18gd;
         "fabric-1.21.1" = _NekZLKec;
         "fabric-1.21.3" = _H7lGBBos;
@@ -287,6 +299,7 @@ let
         "fabric-26.1.2" = _mP2r1xlc;
         "fabric-26.2" = _2YTltUuh;
         "fabric-26.3" = _JOM0sTcl;
+        "fabric-26.4" = _DJbvCM7h;
         "neoforge-1.21.7" = _3RAvOR0l;
         "neoforge-1.21.8" = _3RAvOR0l;
         "neoforge-1.21.9" = _xsXWVJrh;
@@ -298,6 +311,7 @@ let
         "neoforge-26.2" = _TlaXcwTN;
         "neoforge-1.21.1" = _BtZCpCwF;
         "neoforge-26.3" = _Mlc23Ai6;
+        "neoforge-26.4" = _EhCcjyNu;
         "pkg-2.0.0" = _KXYxlqFl;
         "pkg-2.0.1" = _yQjY18gd;
         "pkg-mc1.21.3-fabric" = _H7lGBBos;
@@ -343,7 +357,9 @@ let
         "pkg-mc1.21.1-neoforge-v3.1.1" = _BtZCpCwF;
         "pkg-mc26.3-fabric-v3.1.1" = _JOM0sTcl;
         "pkg-mc26.3-neoforge-v3.1.1" = _Mlc23Ai6;
-        "default" = _Mlc23Ai6;
+        "pkg-mc26.4-fabric-v3.1.1" = _DJbvCM7h;
+        "pkg-mc26.4-neoforge-v3.1.1" = _EhCcjyNu;
+        "default" = _EhCcjyNu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-attack";

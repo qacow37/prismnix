@@ -296,6 +296,16 @@ let
             "file" = "InstrumentalMobs-neoforge-26.3-14.0.2.jar";
             "hash" = "sha512-dys4EvSFU/XoWcLoqE+a7RmIJH8/b0EhUzpX1gNPrjaJ14xqel3bllIek97PoodIVCAHg/RxcDGB8xnU+wP2BQ==";
         };
+        _buP72ske = {
+            "id" = "buP72ske";
+            "file" = "InstrumentalMobs-fabric-26.4-15.0.0.jar";
+            "hash" = "sha512-Om7R8z+PTNUpM02Q0jQsr3u4slN8iz29z2l2PsdRplyjAcSuRT62d8zIJ4Vc7Je24dJyCcAK7CqlS3iimVdjwQ==";
+        };
+        _BA2QS3CM = {
+            "id" = "BA2QS3CM";
+            "file" = "InstrumentalMobs-neoforge-26.4-15.0.0.jar";
+            "hash" = "sha512-Re0ZDhswxnIRLOjIsONBJCiDm5MKf/NWNKfIOCcwqGp7HjM8SzrcWyVbNXL+nwFwXG6uhJIHhi49y0hfSyNNkg==";
+        };
     in {
         "ctwfG7cm" = _ctwfG7cm;
         "1vI3mD9R" = _1vI3mD9R;
@@ -356,6 +366,8 @@ let
         "ObubdpQs" = _ObubdpQs;
         "57TXPLN3" = _57TXPLN3;
         "ceHlSSgU" = _ceHlSSgU;
+        "buP72ske" = _buP72ske;
+        "BA2QS3CM" = _BA2QS3CM;
         "forge-1.18" = _ctwfG7cm;
         "forge-1.18.1" = _ctwfG7cm;
         "forge-1.18.2" = _MlaQl9Fi;
@@ -380,6 +392,7 @@ let
         "neoforge-26.1.1" = _1SeE95mz;
         "neoforge-26.2" = _bbr8sF3j;
         "neoforge-26.3" = _ceHlSSgU;
+        "neoforge-26.4" = _BA2QS3CM;
         "fabric-1.20.1" = _ofN0Ehm7;
         "fabric-1.20.4" = _R7zJXXQK;
         "fabric-1.20.6" = _PuaQRjoc;
@@ -392,6 +405,7 @@ let
         "fabric-26.1.1" = _O7kPovd1;
         "fabric-26.2" = _9hk8YyLQ;
         "fabric-26.3" = _57TXPLN3;
+        "fabric-26.4" = _buP72ske;
         "pkg-1.3.4.2" = _ctwfG7cm;
         "pkg-1.3.4.1" = _1vI3mD9R;
         "pkg-1.3.3" = _kAW5eTpB;
@@ -431,7 +445,8 @@ let
         "pkg-14.0.0" = _2I3z6DPf;
         "pkg-14.0.1" = _ObubdpQs;
         "pkg-14.0.2" = _ceHlSSgU;
-        "default" = _ceHlSSgU;
+        "pkg-15.0.0" = _BA2QS3CM;
+        "default" = _BA2QS3CM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "instrumental-mobs";

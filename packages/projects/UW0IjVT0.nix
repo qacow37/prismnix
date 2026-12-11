@@ -161,6 +161,16 @@ let
             "file" = "create_biotech-1.21.1-2.0.1.jar";
             "hash" = "sha512-NhH6hruBG4ahI6hcrD17drb7JAPNfNTSzK1pvbQUKvSGU3+8a000PUFFbBcSK26pmflitCgSPXA+sewQIOR69Q==";
         };
+        _LIzreJDJ = {
+            "id" = "LIzreJDJ";
+            "file" = "create_biotech-1.21.1-2.1.0.jar";
+            "hash" = "sha512-44ga0LD59RRF7gNpjY9HZ6jw0d25Wsak5QyiP426EfAJ0bCvnFjq1O12VHtv3nVC8BLIBfhdkI11iwMz/ImqPQ==";
+        };
+        _RL0TY54H = {
+            "id" = "RL0TY54H";
+            "file" = "create_biotech-1.21.1-2.1.1.jar";
+            "hash" = "sha512-Gl21+nTragXqJWBJ0op6iUDSYCXnx2WKGh+SF4dHK8KREJuQsq7z7p+O9Zphzo53ufUU6kOpfSD6W1sC3Eauiw==";
+        };
     in {
         "Qq2gSZRC" = _Qq2gSZRC;
         "b8cTREO2" = _b8cTREO2;
@@ -194,8 +204,10 @@ let
         "exGZMIgK" = _exGZMIgK;
         "HwFFLGrz" = _HwFFLGrz;
         "trH2kDWS" = _trH2kDWS;
+        "LIzreJDJ" = _LIzreJDJ;
+        "RL0TY54H" = _RL0TY54H;
         "forge-1.20.1" = _2xbUchfU;
-        "neoforge-1.21.1" = _trH2kDWS;
+        "neoforge-1.21.1" = _RL0TY54H;
         "pkg-0.1.0" = _Qq2gSZRC;
         "pkg-1.0.1" = _b8cTREO2;
         "pkg-1.0.2" = _agibO3N8;
@@ -220,7 +232,9 @@ let
         "pkg-2.0.0-beta.3" = _exGZMIgK;
         "pkg-2.0.0" = _HwFFLGrz;
         "pkg-2.0.1" = _trH2kDWS;
-        "default" = _trH2kDWS;
+        "pkg-2.1.0" = _LIzreJDJ;
+        "pkg-2.1.1" = _RL0TY54H;
+        "default" = _RL0TY54H;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-biotech";

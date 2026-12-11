@@ -161,6 +161,11 @@ let
             "file" = "infinite-saved-hotbars-1.3.1.jar";
             "hash" = "sha512-6UifmiuWl9gFTuJDQi7oTt6XXNGyvtvUOLg1OrjTUrGPgRhaWxto5VTCMgF2u3bFf4Ve2Vj1rjKEx9rSFYLsHg==";
         };
+        _ITTYwLFw = {
+            "id" = "ITTYwLFw";
+            "file" = "infinite-saved-hotbars-1.3.1.jar";
+            "hash" = "sha512-PVVdNeFcsyEn28uGaCENvI2VmW/67tZcDEP/TXFrJ/X+ey0vW6z5/CkB/4xJNstnDIuIGI2KBEUcmktyU2ZxHQ==";
+        };
     in {
         "wSqQogJA" = _wSqQogJA;
         "9pzdL61k" = _9pzdL61k;
@@ -194,6 +199,7 @@ let
         "ej459TBe" = _ej459TBe;
         "zkp9VKxy" = _zkp9VKxy;
         "2wG4MjZa" = _2wG4MjZa;
+        "ITTYwLFw" = _ITTYwLFw;
         "fabric-1.21.1" = _luwkRI5r;
         "fabric-1.21.2" = _hQlxr2kI;
         "fabric-1.21.3" = _hQlxr2kI;
@@ -211,6 +217,7 @@ let
         "fabric-26.1.2" = _ej459TBe;
         "fabric-26.2" = _zkp9VKxy;
         "fabric-26.3" = _2wG4MjZa;
+        "fabric-26.4" = _ITTYwLFw;
         "pkg-1.0.0" = _9pzdL61k;
         "pkg-1.1.0" = _5VH0381T;
         "pkg-1.1.1" = _ldz0tqvs;
@@ -219,8 +226,8 @@ let
         "pkg-1.2.1" = _Mhn4DXq0;
         "pkg-1.2.2" = _mTNe7GWl;
         "pkg-1.3.0" = _rAF6BZYr;
-        "pkg-1.3.1" = _2wG4MjZa;
-        "default" = _2wG4MjZa;
+        "pkg-1.3.1" = _ITTYwLFw;
+        "default" = _ITTYwLFw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "infinite-saved-hotbars";

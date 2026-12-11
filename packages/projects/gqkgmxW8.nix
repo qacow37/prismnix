@@ -31,6 +31,11 @@ let
             "file" = "chiseled-fabric-26.3-1.4.0-alpha.jar";
             "hash" = "sha512-FfI/WdoCXyu656h3Dx4l3U7quatGj/74x6eMqR5N5tM7PwUGRVf6AqAJwZqDrK4a6Bkeof43R7Xn0Xr3zBvp1w==";
         };
+        _ucnFA2nZ = {
+            "id" = "ucnFA2nZ";
+            "file" = "chiseled-fabric-26.4-1.5.0-alpha.jar";
+            "hash" = "sha512-KFku/gsEj92wh0Jht3FdjtMASrZal/evOgJ3yk559jC5jKCBO3Eu+df2zC2XFi8ybLYQANzVmoQM97mNsuWD/w==";
+        };
     in {
         "4W1y8cGx" = _4W1y8cGx;
         "kegWkySw" = _kegWkySw;
@@ -38,16 +43,19 @@ let
         "bRm3FOGK" = _bRm3FOGK;
         "raIW97HG" = _raIW97HG;
         "19dKNAgO" = _19dKNAgO;
+        "ucnFA2nZ" = _ucnFA2nZ;
         "fabric-1.21.8" = _bRm3FOGK;
         "fabric-26.2" = _raIW97HG;
         "fabric-26.3" = _19dKNAgO;
+        "fabric-26.4" = _ucnFA2nZ;
         "pkg-1.0.1-alpha" = _4W1y8cGx;
         "pkg-1.1.0-alpha" = _kegWkySw;
         "pkg-1.2.0-alpha" = _Z3L1xEeP;
         "pkg-1.2.1-alpha" = _bRm3FOGK;
         "pkg-1.3.0-alpha" = _raIW97HG;
         "pkg-1.4.0-alpha" = _19dKNAgO;
-        "default" = _19dKNAgO;
+        "pkg-1.5.0-alpha" = _ucnFA2nZ;
+        "default" = _ucnFA2nZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chiseled-mod";

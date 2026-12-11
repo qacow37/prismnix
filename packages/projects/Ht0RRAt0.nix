@@ -91,6 +91,11 @@ let
             "file" = "FastTrading-0.2.5+26.3.jar";
             "hash" = "sha512-LrTvLGUGWl402XJ8/fGUUr18M0+ml5PS2u4I79WojfFH9kc3+URup9Zn5gEesNuTBf/z+bkcH/Jy6TUSQMewcg==";
         };
+        _azyBnN8J = {
+            "id" = "azyBnN8J";
+            "file" = "FastTrading-0.2.5+26.4.jar";
+            "hash" = "sha512-mWBVdq9vN4W6JDX38FGaRKwNkjJ1gz7BVa73+7OArtQH8icj9BMPY8vsZWPcr3q5aP+fjTLrXdkoVf4FzVb+8g==";
+        };
     in {
         "xCX1Gnxr" = _xCX1Gnxr;
         "gFh6cl1u" = _gFh6cl1u;
@@ -110,6 +115,7 @@ let
         "dGFbjuqu" = _dGFbjuqu;
         "zqV1KmW2" = _zqV1KmW2;
         "U0I6kWma" = _U0I6kWma;
+        "azyBnN8J" = _azyBnN8J;
         "fabric-1.19.3" = _xCX1Gnxr;
         "fabric-1.19.4" = _xCX1Gnxr;
         "fabric-1.20" = _gFh6cl1u;
@@ -138,6 +144,7 @@ let
         "fabric-26.2" = _Smb0pfqe;
         "fabric-26.3-rc-2" = _dGFbjuqu;
         "fabric-26.3" = _U0I6kWma;
+        "fabric-26.4" = _azyBnN8J;
         "quilt-1.19.3" = _xCX1Gnxr;
         "quilt-1.19.4" = _xCX1Gnxr;
         "quilt-1.20" = _gFh6cl1u;
@@ -165,6 +172,7 @@ let
         "quilt-26.1.2" = _d0v2GvHz;
         "quilt-26.3-rc-2" = _dGFbjuqu;
         "quilt-26.3" = _U0I6kWma;
+        "quilt-26.4" = _azyBnN8J;
         "pkg-0.1.0+1.19.3" = _xCX1Gnxr;
         "pkg-0.1.1+1.20" = _gFh6cl1u;
         "pkg-0.1.2+1.20.3" = _rwmqPxpo;
@@ -183,7 +191,8 @@ let
         "pkg-0.2.4+26.3-rc2" = _dGFbjuqu;
         "pkg-0.2.4+26.3" = _zqV1KmW2;
         "pkg-0.2.5+26.3" = _U0I6kWma;
-        "default" = _U0I6kWma;
+        "pkg-0.2.5+26.4" = _azyBnN8J;
+        "default" = _azyBnN8J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fast-trading";

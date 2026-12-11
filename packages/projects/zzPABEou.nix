@@ -156,6 +156,11 @@ let
             "file" = "more-lucky-blocks-2-too-much-lucky-blocks-1.6.0-26.3.jar";
             "hash" = "sha512-0hqZPMWRrjaOjya4aL36Jpm8nckxGRJgmyPcRxi20UyhZGarLzUhjPiAnZsSpyLBOK/nc+uUPIWWtZccOGPK9g==";
         };
+        _c9A7Sg4W = {
+            "id" = "c9A7Sg4W";
+            "file" = "more-lucky-blocks-2-too-much-lucky-blocks-1.0.0.jar";
+            "hash" = "sha512-RItpvS3HOclW1aoWn+wh/NvAsOYha7AznLTdWlGJwpyjjRgAREUVIOkM/+5GciMbRnZNLcpVuCgeTIsECPAOPA==";
+        };
     in {
         "ZnsJGIwN" = _ZnsJGIwN;
         "KRMulzqH" = _KRMulzqH;
@@ -188,11 +193,13 @@ let
         "BBkn8HJg" = _BBkn8HJg;
         "sSMfURaR" = _sSMfURaR;
         "jI5vZRlz" = _jI5vZRlz;
+        "c9A7Sg4W" = _c9A7Sg4W;
         "forge-1.20.1" = _sSMfURaR;
         "forge-1.19.2" = _BBkn8HJg;
         "forge-1.18.2" = _ZyObtw2I;
         "fabric-1.21.8" = _57TNoox4;
         "fabric-26.3" = _jI5vZRlz;
+        "fabric-26.4" = _c9A7Sg4W;
         "neoforge-1.21.1" = _H4j3gEem;
         "neoforge-1.21.8" = _jbbpxMxu;
         "pkg-1.0.0" = _KRMulzqH;
@@ -202,8 +209,8 @@ let
         "pkg-1.4.0" = _OApIlJVa;
         "pkg-1.4.1" = _dwWT5yCG;
         "pkg-1.5" = _ts1ouvkN;
-        "pkg-1.6" = _jI5vZRlz;
-        "default" = _jI5vZRlz;
+        "pkg-1.6" = _c9A7Sg4W;
+        "default" = _c9A7Sg4W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-lucky-blocks-2";

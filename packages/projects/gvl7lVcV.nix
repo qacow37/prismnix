@@ -131,6 +131,16 @@ let
             "file" = "pingview-forge-1.7.jar";
             "hash" = "sha512-9pxprOAPlhxxjBYh/NVu8nJP/TrPt4wGNAjctw2w05IjBqqhDjyA4UWj4rogI3gXOJRqs4BVhr3ooOkvj/p7Mg==";
         };
+        _GMy44H4S = {
+            "id" = "GMy44H4S";
+            "file" = "pingview-fabric-1.8.jar";
+            "hash" = "sha512-yXv/0NQOP43Q8gw7r5Zd376ZjVQDGylfR6asvIeMpXbutqvV9o9oBhA/zGnY5k7GIquNpmapVoWb8nAuzecGKg==";
+        };
+        _YALyMcHl = {
+            "id" = "YALyMcHl";
+            "file" = "pingview-neoforge-1.8.jar";
+            "hash" = "sha512-PKdTgWCJ1eSQhVl3NEPtqZM+6zSYRQ331IrWcUET/ukGnW9hfVEDoXkE2hPhwa8YewuPzVaZqhk504g63fqthg==";
+        };
     in {
         "tMs1gsUN" = _tMs1gsUN;
         "rwfsZrDz" = _rwfsZrDz;
@@ -158,6 +168,8 @@ let
         "EQmOBAxV" = _EQmOBAxV;
         "PLlyVAvL" = _PLlyVAvL;
         "Y41W7Wq6" = _Y41W7Wq6;
+        "GMy44H4S" = _GMy44H4S;
+        "YALyMcHl" = _YALyMcHl;
         "fabric-1.21.6" = _MJvLIu4N;
         "fabric-1.21.7" = _MJvLIu4N;
         "fabric-1.21.8" = _MJvLIu4N;
@@ -169,6 +181,7 @@ let
         "fabric-26.1.2" = _C9VPqSKD;
         "fabric-26.2" = _EQmOBAxV;
         "fabric-26.3" = _EQmOBAxV;
+        "fabric-26.4" = _GMy44H4S;
         "neoforge-1.21.6" = _IdvS82uf;
         "neoforge-1.21.7" = _IdvS82uf;
         "neoforge-1.21.8" = _IdvS82uf;
@@ -180,6 +193,7 @@ let
         "neoforge-26.1.2" = _DbIjG4G7;
         "neoforge-26.2" = _PLlyVAvL;
         "neoforge-26.3" = _PLlyVAvL;
+        "neoforge-26.4" = _YALyMcHl;
         "forge-26.1.1" = _94RXeiVj;
         "forge-26.1.2" = _94RXeiVj;
         "forge-26.1" = _94RXeiVj;
@@ -197,7 +211,8 @@ let
         "pkg-1.5.2" = _stP4iaon;
         "pkg-1.6" = _94RXeiVj;
         "pkg-1.7" = _Y41W7Wq6;
-        "default" = _Y41W7Wq6;
+        "pkg-1.8" = _YALyMcHl;
+        "default" = _YALyMcHl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ping-view";

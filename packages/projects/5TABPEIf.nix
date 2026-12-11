@@ -46,6 +46,26 @@ let
             "file" = "glass-1.0.0-experimental.sable+1.21.1-neoforge.jar";
             "hash" = "sha512-DawxGAcoLhz6SpgFwLmf5ycRn3nZmqkRF41/VCud0P5aPV/6580u6P/sYs1j87IIeA9/MpnwFuHkM835eaJzhg==";
         };
+        _fN2yAk0U = {
+            "id" = "fN2yAk0U";
+            "file" = "glass-1.1.0+26.2-fabric.jar";
+            "hash" = "sha512-7QDDlXv7iSgkIoKdS2joYa9SbicdVHhZ4p1+s1WPxr6z3H/evCIttab65FhPXto3zmizbJpTg1tBnedelq294g==";
+        };
+        _tw2OwR33 = {
+            "id" = "tw2OwR33";
+            "file" = "glass-1.1.0+26.4-fabric.jar";
+            "hash" = "sha512-r7Wd+uQ2c530YD0dq7Dh7xAfLeF4PUgtS9oqqhvRfx15QxHzeoFAgBK3uSM4Y+2JPU9P+g5HJC8S1hdHFHv3Zg==";
+        };
+        _YY4svfQ9 = {
+            "id" = "YY4svfQ9";
+            "file" = "glass-1.1.0+26.2-neoforge.jar";
+            "hash" = "sha512-1+tHIB4sZATXiu+1CaaoQg4VFzYSOi/4y7g/X6TuCapuVdQj/s438C6S5HOZ6iAd6pmtknfjZn//QlQvJPh7ow==";
+        };
+        _1YczYPcG = {
+            "id" = "1YczYPcG";
+            "file" = "glass-1.1.0+26.4-neoforge.jar";
+            "hash" = "sha512-rPERzK32C7Tt/Rcoi//Gg0rFLMltorrkyBfarCe/5pUbVz3HxhjUlNgFTYM/A3PosKWsybcDcCxTWoz1p6NOmw==";
+        };
     in {
         "5GqfRzxS" = _5GqfRzxS;
         "75mihtGc" = _75mihtGc;
@@ -56,11 +76,17 @@ let
         "xHLubJ5w" = _xHLubJ5w;
         "rM0RXyly" = _rM0RXyly;
         "hSDwnXJr" = _hSDwnXJr;
+        "fN2yAk0U" = _fN2yAk0U;
+        "tw2OwR33" = _tw2OwR33;
+        "YY4svfQ9" = _YY4svfQ9;
+        "1YczYPcG" = _1YczYPcG;
         "fabric-1.21.1" = _rM0RXyly;
         "fabric-1.20.1" = _wEFp0avd;
-        "fabric-26.2" = _pfHbU8hs;
-        "neoforge-26.2" = _xHLubJ5w;
+        "fabric-26.2" = _fN2yAk0U;
+        "fabric-26.4" = _tw2OwR33;
+        "neoforge-26.2" = _YY4svfQ9;
         "neoforge-1.21.1" = _hSDwnXJr;
+        "neoforge-26.4" = _1YczYPcG;
         "pkg-0.1.0+alpha" = _5GqfRzxS;
         "pkg-0.1.1+alpha" = _75mihtGc;
         "pkg-0.1.1+alpha+1.20.1" = _wEFp0avd;
@@ -70,7 +96,11 @@ let
         "pkg-1.0.1+26.2-neoforge" = _xHLubJ5w;
         "pkg-1.0.0-experimental.sable-fabric" = _rM0RXyly;
         "pkg-1.0.0-experimental.sable-neo" = _hSDwnXJr;
-        "default" = _hSDwnXJr;
+        "pkg-1.1.0+26.2-fabric" = _fN2yAk0U;
+        "pkg-1.1.0+26.4-fabric" = _tw2OwR33;
+        "pkg-1.1.0+26.2-neoforge" = _YY4svfQ9;
+        "pkg-1.1.0+26.4-neoforge" = _1YczYPcG;
+        "default" = _1YczYPcG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glass-remastered";

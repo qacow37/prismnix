@@ -181,6 +181,21 @@ let
             "file" = "happyghastimprovements-neoforge-2.3.0+26.4.jar";
             "hash" = "sha512-qRVe8yg3aIOixov02yQcOTpdyDBdUAtFeIJw+BQ8O2fQy5CaudR7gKKyaPVTvdGkJtfyYmRbga5hEVL+WFoddQ==";
         };
+        _SHGZLcHf = {
+            "id" = "SHGZLcHf";
+            "file" = "happyghastimprovements-fabric-2.4.0+26.4.jar";
+            "hash" = "sha512-NaVqD6Tn9k/Uxdgwra1uaxeU3qOhXBkwwA8BQza30yla5ZntblQ0CAYJYTVbLsc+ep4AfB3JL32t9O+gjiflYA==";
+        };
+        _XuJwaJy6 = {
+            "id" = "XuJwaJy6";
+            "file" = "happyghastimprovements-forge-2.4.0+26.4.jar";
+            "hash" = "sha512-Ve6ywrOL9sfihbiQu8GNEX4jnhj356W/GNsjnuBKPXiSh7LAGvJQl9LtnjNnFTuLpQwEQ061RbyLhZSPMrOSuw==";
+        };
+        _ngSdDIEd = {
+            "id" = "ngSdDIEd";
+            "file" = "happyghastimprovements-neoforge-2.4.0+26.4.jar";
+            "hash" = "sha512-Rs/HNhmUtreXcGceDLldWaDlVfcyaHQDfV8BLBM9gvjpMWxRe8xg/5tQgX8rthdnMyVjKT7sNm1SAU4n7yhNCw==";
+        };
     in {
         "L9jhApXf" = _L9jhApXf;
         "tmN1BByV" = _tmN1BByV;
@@ -218,6 +233,9 @@ let
         "bCtyhQQG" = _bCtyhQQG;
         "cO92zXdy" = _cO92zXdy;
         "Tyic3kSK" = _Tyic3kSK;
+        "SHGZLcHf" = _SHGZLcHf;
+        "XuJwaJy6" = _XuJwaJy6;
+        "ngSdDIEd" = _ngSdDIEd;
         "fabric-1.21.10" = _L9jhApXf;
         "fabric-1.21.11" = _CtaUAgCZ;
         "fabric-26.1" = _fIqjspWX;
@@ -225,7 +243,7 @@ let
         "fabric-26.1.2" = _DmWiwCox;
         "fabric-26.2" = _wM7BDXB9;
         "fabric-26.3" = _E9INDTpw;
-        "fabric-26.4" = _cO92zXdy;
+        "fabric-26.4" = _SHGZLcHf;
         "neoforge-1.21.10" = _tmN1BByV;
         "neoforge-1.21.11" = _UkcXfFIZ;
         "neoforge-26.1" = _4yis1GAO;
@@ -233,13 +251,14 @@ let
         "neoforge-26.1.2" = _MoncGonD;
         "neoforge-26.2" = _NEbtLLJy;
         "neoforge-26.3" = _K0Szc7K5;
-        "neoforge-26.4" = _Tyic3kSK;
+        "neoforge-26.4" = _ngSdDIEd;
         "forge-26.1" = _bs1zVW8X;
         "forge-26.1.1" = _MSV0qBtb;
         "forge-26.1.2" = _yXkkjYbV;
         "forge-1.21.11" = _sDQgishJ;
         "forge-26.2" = _chTqjtmu;
         "forge-26.3" = _bCtyhQQG;
+        "forge-26.4" = _XuJwaJy6;
         "pkg-1.0.0+1.21.10" = _tmN1BByV;
         "pkg-1.0.0+1.21.11" = _XarG1ZwK;
         "pkg-2.0.0+26.1" = _CWK3Cj4g;
@@ -253,7 +272,8 @@ let
         "pkg-2.1.0+26.1.2" = _MoncGonD;
         "pkg-2.2.0+26.3" = _bCtyhQQG;
         "pkg-2.3.0+26.4" = _Tyic3kSK;
-        "default" = _Tyic3kSK;
+        "pkg-2.4.0+26.4" = _ngSdDIEd;
+        "default" = _ngSdDIEd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "happyghastimprovements";

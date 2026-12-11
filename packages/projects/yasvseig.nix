@@ -126,6 +126,26 @@ let
             "file" = "always_eat-2.1.1.jar";
             "hash" = "sha512-dhIRAh218UwGq5o/NBr/CwTbq3Kr2Wc01U8s5Lu6MZje5ZuHezAJ8R6sPfZO2cUdASUDgwjLSyCge8I1j770tw==";
         };
+        _ZDIeeEK8 = {
+            "id" = "ZDIeeEK8";
+            "file" = "always_eat-3.1.1.jar";
+            "hash" = "sha512-0FsUprYPG6woylAovCau36wO7RUBkYm3KZECzzJOznXaWPbzefuxYbtsuxSZZw0/LEAm3wFGv8T6EIECgEX+6g==";
+        };
+        _SkbtIS23 = {
+            "id" = "SkbtIS23";
+            "file" = "always_eat-3.1.1.jar";
+            "hash" = "sha512-+5DFlEpqfDujK33cR0kqIqqRgLofF2aRt9gse40R9ZV9SQxd/uII+BP29XJ7w1vaSUfNkJ/6zJ5biq0cKGtgQw==";
+        };
+        _wl96DnKq = {
+            "id" = "wl96DnKq";
+            "file" = "always_eat-fabric-1.0.1.jar";
+            "hash" = "sha512-rE+o0fEh6qeEpLLUObNmUL3yb16f4SiZAiljqYiH9DMf+8qi4I1oFHSVSXpsOnnji7UUG6HfVUVJSCkvda8TfQ==";
+        };
+        _eDTmxuzw = {
+            "id" = "eDTmxuzw";
+            "file" = "always_eat-neoforge-1.0.1.jar";
+            "hash" = "sha512-sPHXdgBEU+sSJNtUeSIfYbN0If3HzAHjOffNQ1woAQC+6pf5oqM+TWSdqMevooGY8nv4JhwdoQtsHA+fF3ZlbA==";
+        };
     in {
         "8qtPbGnq" = _8qtPbGnq;
         "pANmjAAt" = _pANmjAAt;
@@ -152,7 +172,11 @@ let
         "9xNTF2bB" = _9xNTF2bB;
         "Cgs0UZQA" = _Cgs0UZQA;
         "Y3vMgZu1" = _Y3vMgZu1;
-        "neoforge-1.21.1" = _8qtPbGnq;
+        "ZDIeeEK8" = _ZDIeeEK8;
+        "SkbtIS23" = _SkbtIS23;
+        "wl96DnKq" = _wl96DnKq;
+        "eDTmxuzw" = _eDTmxuzw;
+        "neoforge-1.21.1" = _eDTmxuzw;
         "neoforge-1.21.5" = _JsEFqkoK;
         "neoforge-1.21.6" = _TrOAArOT;
         "neoforge-1.21.7" = _Flmy3VDr;
@@ -164,9 +188,9 @@ let
         "neoforge-26.1.1" = _Y3vMgZu1;
         "neoforge-26.1.2" = _Y3vMgZu1;
         "neoforge-26.2" = _S4KX6J4B;
-        "neoforge-26.3" = _1AdTZasb;
+        "neoforge-26.3" = _SkbtIS23;
         "neoforge-26.4" = _9xNTF2bB;
-        "fabric-1.21.1" = _pANmjAAt;
+        "fabric-1.21.1" = _wl96DnKq;
         "fabric-1.21.5" = _Go3BPE2r;
         "fabric-1.21.6" = _Go3BPE2r;
         "fabric-1.21.7" = _Go3BPE2r;
@@ -178,7 +202,7 @@ let
         "fabric-26.1.1" = _Cgs0UZQA;
         "fabric-26.1.2" = _Cgs0UZQA;
         "fabric-26.2" = _ytgL3CA8;
-        "fabric-26.3" = _XHV4iFMs;
+        "fabric-26.3" = _ZDIeeEK8;
         "fabric-26.4" = _J4i0k9wC;
         "pkg-1.0.0+neoforge" = _mqh9S5jH;
         "pkg-1.0.0+fabric" = _STDMHgAU;
@@ -195,7 +219,11 @@ let
         "pkg-4.0.0+neoforge" = _9xNTF2bB;
         "pkg-2.1.1+fabric" = _Cgs0UZQA;
         "pkg-2.1.1+neoforge" = _Y3vMgZu1;
-        "default" = _Y3vMgZu1;
+        "pkg-3.1.1+fabric" = _ZDIeeEK8;
+        "pkg-3.1.1+neoforge" = _SkbtIS23;
+        "pkg-1.0.1+1.21.1-fabric" = _wl96DnKq;
+        "pkg-1.0.1+1.21.1-neoforge" = _eDTmxuzw;
+        "default" = _eDTmxuzw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "always-eat";

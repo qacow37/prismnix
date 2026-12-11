@@ -131,6 +131,16 @@ let
             "file" = "CompatLib-1.8.9.jar";
             "hash" = "sha512-CrAVuR3HIK7eGM5JQ0pcaX/PPbSkr7M3HYTtYuDqd6O0RKa90EmsFh4/trGvj7tzDpw+xV3IF1bKeXPZH4FCcQ==";
         };
+        _QL4mkD90 = {
+            "id" = "QL4mkD90";
+            "file" = "compatlib-1.7.10.jar";
+            "hash" = "sha512-hSAtZFhrz7uVBDreKd2qAlyOw8JGh5zfkv4QTbybre78mWRgnhqa4EQzBuH/dDdvll15N4CZyq7WMisLRtmR3g==";
+        };
+        _5Xsj9Q3n = {
+            "id" = "5Xsj9Q3n";
+            "file" = "CompatLib-1.12.2.jar";
+            "hash" = "sha512-ngjAoqScNrsfYm3l+RF5tUlp7e5FKn+5O6iQO3WrSMyrFw7Lr6Cd3NrkAuSLYQth7Fzfh1EMHvTEWRnS3OZivw==";
+        };
     in {
         "SWbXH5Pg" = _SWbXH5Pg;
         "p8ArDevC" = _p8ArDevC;
@@ -158,8 +168,11 @@ let
         "WAV1efKp" = _WAV1efKp;
         "hbbuaCL3" = _hbbuaCL3;
         "a1KNZDyT" = _a1KNZDyT;
-        "forge-1.7.10" = _tvBv023l;
+        "QL4mkD90" = _QL4mkD90;
+        "5Xsj9Q3n" = _5Xsj9Q3n;
+        "forge-1.7.10" = _QL4mkD90;
         "forge-1.8.9" = _a1KNZDyT;
+        "forge-1.12.2" = _5Xsj9Q3n;
         "pkg-0.2" = _SWbXH5Pg;
         "pkg-0.3" = _p8ArDevC;
         "pkg-0.4" = _vEmdhcUL;
@@ -186,7 +199,9 @@ let
         "pkg-1.8.9+build14" = _WAV1efKp;
         "pkg-1.8.9+build15" = _hbbuaCL3;
         "pkg-1.8.9+build16" = _a1KNZDyT;
-        "default" = _a1KNZDyT;
+        "pkg-1.0-RC-1" = _QL4mkD90;
+        "pkg-1.12.2-0.0.1" = _5Xsj9Q3n;
+        "default" = _5Xsj9Q3n;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "compatlib";

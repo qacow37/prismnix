@@ -506,6 +506,21 @@ let
             "file" = "AutoPlanter-NeoForge-26.3-26.3.3.jar";
             "hash" = "sha512-poiWOkws7jGC4IhnjUw4l8Sfn81gVi2/5U08tl4prnanOepav/gem+jdyWaGVb/bAWUQquazxlFoJeXrnuP79Q==";
         };
+        _HaqfVbPK = {
+            "id" = "HaqfVbPK";
+            "file" = "AutoPlanter-Fabric-26.4-26.4.0.jar";
+            "hash" = "sha512-1TcCMLZM5s6H/KrKsOP0ZP20M//YeZ/YirOXMduAA5llBiT0XpbZhbLAhhHYqXKsFmkecmA6Rbz9Hq5sTFbLhQ==";
+        };
+        _87muCmjl = {
+            "id" = "87muCmjl";
+            "file" = "AutoPlanter-Forge-26.4-26.4.0.jar";
+            "hash" = "sha512-IcsuQsbKXlrPgnMjsCxfp2MCStXEyU0s4dwEZYwZ8WGeW1Emq7BsLLva0RY0fxQ4VMMGYHm0f1xLP1hv1qVE5w==";
+        };
+        _eHCGLCKo = {
+            "id" = "eHCGLCKo";
+            "file" = "AutoPlanter-NeoForge-26.4-26.4.0.jar";
+            "hash" = "sha512-ZrS0RXeLKHQElktU8QBJjVrnfwJB6W6REtGNU2IdXf5KuLUd8hRFdvkKFmE9xHUb1ENwp7vPVYbsyqMyz2/ckg==";
+        };
     in {
         "AKEg9aZd" = _AKEg9aZd;
         "SDsXzUd2" = _SDsXzUd2;
@@ -608,6 +623,9 @@ let
         "Nb1JgFDd" = _Nb1JgFDd;
         "coWx42p3" = _coWx42p3;
         "x9NxjFUJ" = _x9NxjFUJ;
+        "HaqfVbPK" = _HaqfVbPK;
+        "87muCmjl" = _87muCmjl;
+        "eHCGLCKo" = _eHCGLCKo;
         "fabric-1.20" = _AKEg9aZd;
         "fabric-1.20.1" = _nsGHIsCe;
         "fabric-1.20.2" = _mRZfhfOR;
@@ -627,6 +645,7 @@ let
         "fabric-26.1.2" = _Abhwx56Y;
         "fabric-26.2" = _s8k6v5FO;
         "fabric-26.3" = _coWx42p3;
+        "fabric-26.4" = _HaqfVbPK;
         "forge-1.20" = _SDsXzUd2;
         "forge-1.20.1" = _lqeOTYNn;
         "forge-1.20.2" = _VGMjLsxE;
@@ -644,6 +663,7 @@ let
         "forge-26.1.2" = _5vj3BnKt;
         "forge-26.2" = _VZO05XuI;
         "forge-26.3" = _Nb1JgFDd;
+        "forge-26.4" = _87muCmjl;
         "neoforge-1.20.2" = _4t4knoNM;
         "neoforge-1.20.3" = _PEOuGFCM;
         "neoforge-1.20.4" = _Ae0kDl1P;
@@ -661,6 +681,7 @@ let
         "neoforge-26.1.2" = _aSV1hURi;
         "neoforge-26.2" = _zXrsuqmn;
         "neoforge-26.3" = _x9NxjFUJ;
+        "neoforge-26.4" = _eHCGLCKo;
         "pkg-20.0" = _SDsXzUd2;
         "pkg-20.1" = _xX40wlTy;
         "pkg-20.2" = _lqeOTYNn;
@@ -710,7 +731,10 @@ let
         "pkg-26.3.3-forge" = _Nb1JgFDd;
         "pkg-26.3.3-fabric" = _coWx42p3;
         "pkg-26.3.3-neoforge" = _x9NxjFUJ;
-        "default" = _x9NxjFUJ;
+        "pkg-26.4.0-fabric" = _HaqfVbPK;
+        "pkg-26.4.0-forge" = _87muCmjl;
+        "pkg-26.4.0-neoforge" = _eHCGLCKo;
+        "default" = _eHCGLCKo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-planter";

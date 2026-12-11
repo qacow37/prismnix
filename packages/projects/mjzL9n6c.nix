@@ -151,6 +151,11 @@ let
             "file" = "block_variants-1.21.1-6.1.2.jar";
             "hash" = "sha512-w43BtzG9r3wZkNgqyqgfdHZtpUecfU3pI3+FBgvVthRmA7Tqe4inP+DOidIuEa6vl5ISlfbRS10RDxnIjrxU+w==";
         };
+        _3uBYqvFM = {
+            "id" = "3uBYqvFM";
+            "file" = "block_variants-26.4-7.2.0.jar";
+            "hash" = "sha512-WwUBRq4QE4ER5EqjAXdUQ0JczKE7q0GX7Sf2jlonc/KeYRJ90NKwL+aieHtTgXTpN3bt1ES+Q8Tg80pNhTxZsA==";
+        };
     in {
         "Qos2RvGt" = _Qos2RvGt;
         "9qcXfxvU" = _9qcXfxvU;
@@ -182,6 +187,7 @@ let
         "xxK34kc3" = _xxK34kc3;
         "6lCvOaYL" = _6lCvOaYL;
         "FoEC4xbN" = _FoEC4xbN;
+        "3uBYqvFM" = _3uBYqvFM;
         "neoforge-1.20.4" = _Qos2RvGt;
         "neoforge-1.20.6" = _nywZ4aa7;
         "neoforge-1.21" = _VAq8p7U5;
@@ -200,6 +206,7 @@ let
         "neoforge-26.1.2" = _6lCvOaYL;
         "neoforge-26.2" = _xKVjsxUv;
         "neoforge-26.3" = _xxK34kc3;
+        "neoforge-26.4" = _3uBYqvFM;
         "forge-1.19.4" = _9qcXfxvU;
         "forge-1.16.5" = _1LlDVJWC;
         "forge-1.20.4" = _3xijlFlz;
@@ -227,7 +234,8 @@ let
         "pkg-7.1.1" = _xxK34kc3;
         "pkg-7.0.1" = _6lCvOaYL;
         "pkg-6.1.2" = _FoEC4xbN;
-        "default" = _FoEC4xbN;
+        "pkg-26.4-7.2.0" = _3uBYqvFM;
+        "default" = _3uBYqvFM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "block-variants";

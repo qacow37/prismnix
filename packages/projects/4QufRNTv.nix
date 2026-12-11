@@ -86,6 +86,11 @@ let
             "file" = "NoFortuneChest-2.0.0+26.3.jar";
             "hash" = "sha512-oOjnTzUz1COIt4wk9a50tzSe9cSJ0kLuVVsNnOzMbYynwFWmewQHl5WCv1uPJ/KCv1Z9tflRkkA4DmctrwtdLQ==";
         };
+        _f7SKNlQg = {
+            "id" = "f7SKNlQg";
+            "file" = "NoFortuneChest-2.0.0+26.4.jar";
+            "hash" = "sha512-dCkG8M0LshUReYPzl+S77SOJqQ/GUSFB5QnlmsOlq7r4JLJrWQF4GshXgDZGt42Mfr11Ka4vM1hk4waY6AkiUQ==";
+        };
     in {
         "qHI9lhGp" = _qHI9lhGp;
         "ErXNdWXv" = _ErXNdWXv;
@@ -104,6 +109,7 @@ let
         "1yextvOS" = _1yextvOS;
         "o5OMIUo3" = _o5OMIUo3;
         "lBPhWLYl" = _lBPhWLYl;
+        "f7SKNlQg" = _f7SKNlQg;
         "fabric-1.20.4" = _ErXNdWXv;
         "fabric-1.20.6" = _vcrnzkw0;
         "fabric-1.21" = _45oxzQZc;
@@ -122,6 +128,7 @@ let
         "fabric-26.1.2" = _1yextvOS;
         "fabric-26.2" = _o5OMIUo3;
         "fabric-26.3" = _lBPhWLYl;
+        "fabric-26.4" = _f7SKNlQg;
         "pkg-1.0" = _qHI9lhGp;
         "pkg-1.0.1" = _ErXNdWXv;
         "pkg-1.0.2" = _vcrnzkw0;
@@ -139,7 +146,8 @@ let
         "pkg-2.0.0+26.1.x" = _1yextvOS;
         "pkg-2.0.0+26.2" = _o5OMIUo3;
         "pkg-2.0.0+26.3" = _lBPhWLYl;
-        "default" = _lBPhWLYl;
+        "pkg-2.0.0+26.4" = _f7SKNlQg;
+        "default" = _f7SKNlQg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nofortunechest";

@@ -31,6 +31,11 @@ let
             "file" = "howhighisit-fabric-26.2-1.0.1.jar";
             "hash" = "sha512-ytULXqMmhCYl2hKzTSw10bX2EYvKDgXmiil2AZ5cft7bak3UoXbdNTOjQOVLAoTmzSN/WqUhmwgJ2NAAox7aCA==";
         };
+        _41ON7IhN = {
+            "id" = "41ON7IhN";
+            "file" = "howhighisit-fabric-26.4-1.0.1.jar";
+            "hash" = "sha512-19r9CHnPc92B403qQD5WOgCiQ5FszVvJhNBkawAJd6gCSb5CkTD4jQQ3jmE7G3JBefA5l+rxpUfa6aZvjL/ikg==";
+        };
     in {
         "b8jldpAh" = _b8jldpAh;
         "rBxpB4QM" = _rBxpB4QM;
@@ -38,6 +43,7 @@ let
         "7TLQUkBT" = _7TLQUkBT;
         "TE9iZIfq" = _TE9iZIfq;
         "Q6iOJocE" = _Q6iOJocE;
+        "41ON7IhN" = _41ON7IhN;
         "fabric-1.21" = _b8jldpAh;
         "fabric-1.21.1" = _b8jldpAh;
         "fabric-1.21.5" = _rBxpB4QM;
@@ -51,9 +57,10 @@ let
         "fabric-26.1.1" = _TE9iZIfq;
         "fabric-26.1.2" = _TE9iZIfq;
         "fabric-26.2" = _Q6iOJocE;
+        "fabric-26.4" = _41ON7IhN;
         "pkg-1.0.0" = _7TLQUkBT;
-        "pkg-1.0.1" = _Q6iOJocE;
-        "default" = _Q6iOJocE;
+        "pkg-1.0.1" = _41ON7IhN;
+        "default" = _41ON7IhN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "how-high-is-it";

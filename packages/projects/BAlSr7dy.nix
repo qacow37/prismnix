@@ -411,6 +411,21 @@ let
             "file" = "kafvalentine-neoforge-5.6.0+26.4.jar";
             "hash" = "sha512-Ij/00oFUxAEn1iCr1D4nDM2rqEYprRfFT0J7XgZj4lPdvnokEcZvlDBdnu1sdq2XJdMe0L4/LyPL4xDy8Lgfwg==";
         };
+        _9KtqaJZ0 = {
+            "id" = "9KtqaJZ0";
+            "file" = "kafvalentine-fabric-5.7.0+26.4.jar";
+            "hash" = "sha512-702QbBajV0JlO0SQ1LVIoqaImDwZ5qKOCkIJnYBeKxFts8ISIZIXfqCUmLYaY31az+meKxAp1vn60s7JOLRcJw==";
+        };
+        _XfEBx0Uz = {
+            "id" = "XfEBx0Uz";
+            "file" = "kafvalentine-forge-5.7.0+26.4.jar";
+            "hash" = "sha512-S7TQkwb9u04BtIJqMKQQbLCXvKHW5i7F4bIcSYuKyH1Pu2PzF0qfZtQKVevvRyuHGQVxkRXYHeOrrLUyHIxZyw==";
+        };
+        _jVdoF8fH = {
+            "id" = "jVdoF8fH";
+            "file" = "kafvalentine-neoforge-5.7.0+26.4.jar";
+            "hash" = "sha512-Eo3QQpDwiazTD9Nl8TF0AoAwLqToOcKlXjN8yEO0MjQPeUnDPdGTQnRmXJi1bgns3qcisK/Na+vi95NjKfcFTg==";
+        };
     in {
         "EoM0CndK" = _EoM0CndK;
         "agVvEHOo" = _agVvEHOo;
@@ -494,6 +509,9 @@ let
         "hvwB0ksK" = _hvwB0ksK;
         "zys3UYRw" = _zys3UYRw;
         "LhWeqn0C" = _LhWeqn0C;
+        "9KtqaJZ0" = _9KtqaJZ0;
+        "XfEBx0Uz" = _XfEBx0Uz;
+        "jVdoF8fH" = _jVdoF8fH;
         "fabric-1.20.1" = _YRG8MW4y;
         "fabric-1.21" = _GZnohreI;
         "fabric-1.21.1" = _1pzjNWKr;
@@ -507,7 +525,7 @@ let
         "fabric-26.2" = _UkdyYBft;
         "fabric-1.21.11" = _L0gw4F8P;
         "fabric-26.3" = _KT4YbqsT;
-        "fabric-26.4" = _zys3UYRw;
+        "fabric-26.4" = _9KtqaJZ0;
         "neoforge-1.21" = _HVFElFzj;
         "neoforge-1.21.1" = _hvwB0ksK;
         "neoforge-1.21.4" = _jzmpjJws;
@@ -520,7 +538,7 @@ let
         "neoforge-26.2" = _p5HMpea6;
         "neoforge-1.21.11" = _5OTl8ZIM;
         "neoforge-26.3" = _qinJuMIB;
-        "neoforge-26.4" = _LhWeqn0C;
+        "neoforge-26.4" = _jVdoF8fH;
         "forge-26.1" = _XkcrvbKo;
         "forge-26.1.1" = _Jsw4nXXY;
         "forge-26.1.2" = _uhgj0Zwg;
@@ -529,6 +547,7 @@ let
         "forge-26.3" = _JqpZxF66;
         "forge-1.20.1" = _IxlmXmnt;
         "forge-1.21.1" = _lopJRIS2;
+        "forge-26.4" = _XfEBx0Uz;
         "pkg-1.2.1-1.20.1" = _EoM0CndK;
         "pkg-1.2.2+1.20.1" = _agVvEHOo;
         "pkg-1.3.0+1.20.1" = _TjzmBJbG;
@@ -563,7 +582,8 @@ let
         "pkg-5.5.0+1.21.1" = _blar1EaT;
         "pkg-5.5.1+1.21.1" = _hvwB0ksK;
         "pkg-5.6.0+26.4" = _LhWeqn0C;
-        "default" = _LhWeqn0C;
+        "pkg-5.7.0+26.4" = _jVdoF8fH;
+        "default" = _jVdoF8fH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kafs-valentine-special";

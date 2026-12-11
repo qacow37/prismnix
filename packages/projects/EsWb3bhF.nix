@@ -26,12 +26,18 @@ let
             "file" = "explosiveenhancement-5.0.0.jar";
             "hash" = "sha512-OI0IfCYiVd6p+H46VgOPxejHIOezlAza6zxHjNfzojQA/bZpranq88d5jFpH6E0N+1Mz4JXpOwebQjnsJmGXeg==";
         };
+        _MuqjT1Iu = {
+            "id" = "MuqjT1Iu";
+            "file" = "explosiveenhancement-6.0.0.jar";
+            "hash" = "sha512-UT9LQXC30ML7pM8Yn52MvSBvnQ5ovRR5vnI+/8cmq/R/qa3w35dU1rclDn5TqHLyf77uKMBOrmbxVvAo7O2xRA==";
+        };
     in {
         "GRwRm7RX" = _GRwRm7RX;
         "3vhUYQHK" = _3vhUYQHK;
         "9RqAJnBK" = _9RqAJnBK;
         "UCZ1utTB" = _UCZ1utTB;
         "IatBjclO" = _IatBjclO;
+        "MuqjT1Iu" = _MuqjT1Iu;
         "neoforge-1.21.9" = _GRwRm7RX;
         "neoforge-1.21.10" = _GRwRm7RX;
         "neoforge-1.21.1" = _3vhUYQHK;
@@ -40,12 +46,14 @@ let
         "neoforge-26.1.1" = _UCZ1utTB;
         "neoforge-26.1.2" = _UCZ1utTB;
         "neoforge-26.2" = _IatBjclO;
+        "neoforge-26.3" = _MuqjT1Iu;
         "pkg-1.0.0+neoforge" = _GRwRm7RX;
         "pkg-2.0.1+neoforge" = _3vhUYQHK;
         "pkg-3.0.0+neoforge" = _9RqAJnBK;
         "pkg-4.0.0+neoforge" = _UCZ1utTB;
         "pkg-5.0.0+neoforge" = _IatBjclO;
-        "default" = _IatBjclO;
+        "pkg-6.0.0+neoforge" = _MuqjT1Iu;
+        "default" = _MuqjT1Iu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "explosive-enhancement-neoforge";

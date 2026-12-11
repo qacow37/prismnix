@@ -381,6 +381,11 @@ let
             "file" = "respawningshulkers-26.1.2-4.3.jar";
             "hash" = "sha512-CDgQQh7kIAIdErKsJnexJ3VRhKgnVcleL9dYZIFbIE833z0ABt29GJVgP3Va/nxi5LKIRdIu81YiyUexpW37IQ==";
         };
+        _36bPbly7 = {
+            "id" = "36bPbly7";
+            "file" = "respawningshulkers-26.4.0-4.3.jar";
+            "hash" = "sha512-MTtUySuiLaqsvOPwt4Kn8NCgEG8hNWgj5DTkzQBbYiI2L7UVPX6LbSCDZCT47b05hQJAT41sM/J1BRe5SWYd6w==";
+        };
     in {
         "OIU2E9ix" = _OIU2E9ix;
         "PRwEtZxX" = _PRwEtZxX;
@@ -458,6 +463,7 @@ let
         "eeuwI2yx" = _eeuwI2yx;
         "uNJig7tO" = _uNJig7tO;
         "yPgGu4ak" = _yPgGu4ak;
+        "36bPbly7" = _36bPbly7;
         "fabric-1.16.5" = _cM9Nt88U;
         "fabric-1.18.2" = _Dg1r8GwI;
         "fabric-1.19.2" = _D3LU9a1F;
@@ -487,6 +493,7 @@ let
         "fabric-26.1.2" = _yPgGu4ak;
         "fabric-26.2" = _eeuwI2yx;
         "fabric-26.3" = _uNJig7tO;
+        "fabric-26.4" = _36bPbly7;
         "forge-1.16.5" = _13x6626r;
         "forge-1.18.2" = _Dg1r8GwI;
         "forge-1.19.2" = _D3LU9a1F;
@@ -514,6 +521,7 @@ let
         "forge-26.1.2" = _yPgGu4ak;
         "forge-26.2" = _eeuwI2yx;
         "forge-26.3" = _uNJig7tO;
+        "forge-26.4" = _36bPbly7;
         "quilt-1.18.2" = _Dg1r8GwI;
         "quilt-1.19.2" = _D3LU9a1F;
         "quilt-1.19.3" = _CjFYcZDr;
@@ -542,6 +550,7 @@ let
         "quilt-26.1.2" = _yPgGu4ak;
         "quilt-26.2" = _eeuwI2yx;
         "quilt-26.3" = _uNJig7tO;
+        "quilt-26.4" = _36bPbly7;
         "neoforge-1.20.2" = _HrJruvL1;
         "neoforge-1.20.1" = _8Sm54pIt;
         "neoforge-1.20.3" = _BmIxPcJG;
@@ -565,6 +574,7 @@ let
         "neoforge-26.1.2" = _yPgGu4ak;
         "neoforge-26.2" = _eeuwI2yx;
         "neoforge-26.3" = _uNJig7tO;
+        "neoforge-26.4" = _36bPbly7;
         "pkg-1.16.5-2.0-fabric" = _OIU2E9ix;
         "pkg-1.18.2-2.0-fabric" = _PRwEtZxX;
         "pkg-1.19.2-2.2-fabric" = _FbS0T6iW;
@@ -641,7 +651,8 @@ let
         "pkg-26.2.0-4.3-fabric+forge+neo" = _eeuwI2yx;
         "pkg-26.3.0-4.3-fabric+forge+neo" = _uNJig7tO;
         "pkg-26.1.2-4.3-fabric+forge+neo" = _yPgGu4ak;
-        "default" = _yPgGu4ak;
+        "pkg-26.4.0-4.3-fabric+forge+neo" = _36bPbly7;
+        "default" = _36bPbly7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "respawning-shulkers";

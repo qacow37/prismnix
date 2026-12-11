@@ -86,6 +86,16 @@ let
             "file" = "metalrender-v2.1.1.jar";
             "hash" = "sha512-eO2Q8YlNvWVQRU9rWfPK8OQrbPZH3M3KZdkbH9jOGOhTLI6eQECYLqzT47Vco5cQ50P7A1biTqB5T4l2anfWzA==";
         };
+        _KdJUCh3A = {
+            "id" = "KdJUCh3A";
+            "file" = "metalrender-v2.1.1.jar";
+            "hash" = "sha512-IKw3hmxXMxGVYgLkZu/ijwzIVCcMkgKCCILZbydkHqSR0lcnshbAAa6J1JRRDd/YGGAQRb0UquIxUwoUqITBSg==";
+        };
+        _eJftgJzB = {
+            "id" = "eJftgJzB";
+            "file" = "metalrender-v2.1.2.jar";
+            "hash" = "sha512-jNhI4Zxnezot2KqhNUmhsXu9WcC8lAMKKOU7NMO5sf0k05dHekPdCGBydhOJSdPkj83ANoDKgCjG7MuQLrtilg==";
+        };
     in {
         "w0nf6rMc" = _w0nf6rMc;
         "6ryWhau2" = _6ryWhau2;
@@ -104,6 +114,8 @@ let
         "1SE1shbZ" = _1SE1shbZ;
         "jQ5nnUUT" = _jQ5nnUUT;
         "BrxXEOjY" = _BrxXEOjY;
+        "KdJUCh3A" = _KdJUCh3A;
+        "eJftgJzB" = _eJftgJzB;
         "fabric-1.21.8" = _P2aqzYS5;
         "fabric-1.21.9" = _P2aqzYS5;
         "fabric-1.21.10" = _P2aqzYS5;
@@ -111,10 +123,10 @@ let
         "fabric-26.1.1" = _W9Oo1tRC;
         "fabric-26.1.2" = _W9Oo1tRC;
         "fabric-26.2" = _FBfgrwcc;
-        "fabric-26.3" = _BrxXEOjY;
-        "fabric-26.4" = _jQ5nnUUT;
-        "fabric-26.4-rc-2" = _jQ5nnUUT;
-        "fabric-26.4-rc-1" = _jQ5nnUUT;
+        "fabric-26.3" = _KdJUCh3A;
+        "fabric-26.4" = _eJftgJzB;
+        "fabric-26.4-rc-2" = _eJftgJzB;
+        "fabric-26.4-rc-1" = _eJftgJzB;
         "pkg-v0.1" = _w0nf6rMc;
         "pkg-v0.1.2" = _6ryWhau2;
         "pkg-v0.1.3" = _wGVjiezx;
@@ -130,9 +142,10 @@ let
         "pkg-v2.0.3+1" = _hIXcWIdS;
         "pkg-2.0.3+2" = _jlGPLmmb;
         "pkg-v2.1" = _1SE1shbZ;
-        "pkg-v2.1.1" = _jQ5nnUUT;
+        "pkg-v2.1.1" = _KdJUCh3A;
         "pkg-2.1.1" = _BrxXEOjY;
-        "default" = _BrxXEOjY;
+        "pkg-v2.1.2" = _eJftgJzB;
+        "default" = _eJftgJzB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "metalrender";

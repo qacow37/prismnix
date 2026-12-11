@@ -2746,6 +2746,21 @@ let
             "file" = "skinrestorer-2.11.1+26.3-fabric.jar";
             "hash" = "sha512-VCDKmMAY1LHvYDKcmDuOc8ywNOKRdadmBELKKyTnBsZKFdCvpUo9xVsYjWdiPpga715hvjbMV9L8EdYXe5NdOw==";
         };
+        _GYv4Vlds = {
+            "id" = "GYv4Vlds";
+            "file" = "skinrestorer-2.11.1+26.4-neoforge.jar";
+            "hash" = "sha512-h90KNDwtK0VPrtY9KlBh/1LpLHY+VhPGs4c0c8A7p+dwpQTbcjex+cl0ecxuiI4qEf4rPSrKKZpsQDkCpEWWsQ==";
+        };
+        _1Dz77FrC = {
+            "id" = "1Dz77FrC";
+            "file" = "skinrestorer-2.11.1+26.4-forge.jar";
+            "hash" = "sha512-zJwHBbgpCc8BCLqQbzk1iqwqewNUeLIpiTXaY2KSQFseCjaHOqF/36LyBFHZ1PS0Cwb2axmLH/N1Kifzptk7zw==";
+        };
+        _EqgLiOFw = {
+            "id" = "EqgLiOFw";
+            "file" = "skinrestorer-2.11.1+26.4-fabric.jar";
+            "hash" = "sha512-/SQ8hgsc0296zEFOs4xrjqG+V6vVKT4dzyNYk3+FK4aUkGpmHW1/ZUhUxuGARHkUwzFT1lOUHGmmHseWghyfWA==";
+        };
     in {
         "kpyeSFpl" = _kpyeSFpl;
         "ZWHRrrBx" = _ZWHRrrBx;
@@ -3296,6 +3311,9 @@ let
         "jOyTXuXd" = _jOyTXuXd;
         "DHZFEAfS" = _DHZFEAfS;
         "uPYFkQMi" = _uPYFkQMi;
+        "GYv4Vlds" = _GYv4Vlds;
+        "1Dz77FrC" = _1Dz77FrC;
+        "EqgLiOFw" = _EqgLiOFw;
         "fabric-1.20" = _ycz7WffZ;
         "fabric-1.20.1" = _ycz7WffZ;
         "fabric-1.19.4" = _j6B56xN4;
@@ -3326,6 +3344,7 @@ let
         "fabric-26.2" = _70iSqmJY;
         "fabric-26.3" = _uPYFkQMi;
         "fabric-1.18.2" = _ZrhGO4cQ;
+        "fabric-26.4" = _EqgLiOFw;
         "neoforge-1.20.3" = _mmSsPrmg;
         "neoforge-1.20.4" = _mmSsPrmg;
         "neoforge-1.20.5" = _U5lrKNr4;
@@ -3348,6 +3367,7 @@ let
         "neoforge-26.1.2" = _OSrkXtjI;
         "neoforge-26.2" = _OSrkXtjI;
         "neoforge-26.3" = _jOyTXuXd;
+        "neoforge-26.4" = _GYv4Vlds;
         "quilt-1.20.3" = _Sd3d7Y34;
         "quilt-1.20.4" = _Sd3d7Y34;
         "quilt-1.20.5" = _4R8A5TMw;
@@ -3378,6 +3398,7 @@ let
         "quilt-26.2" = _70iSqmJY;
         "quilt-26.3" = _uPYFkQMi;
         "quilt-1.18.2" = _ZrhGO4cQ;
+        "quilt-26.4" = _EqgLiOFw;
         "forge-1.20" = _1Z5DYMhm;
         "forge-1.20.1" = _1Z5DYMhm;
         "forge-1.20.2" = _FZJplIqe;
@@ -3407,6 +3428,7 @@ let
         "forge-26.2" = _xLizCuj5;
         "forge-26.3" = _DHZFEAfS;
         "forge-1.18.2" = _95VXahPG;
+        "forge-26.4" = _1Dz77FrC;
         "pkg-1.2.3" = _kpyeSFpl;
         "pkg-1.2.2" = _ZWHRrrBx;
         "pkg-1.2.4+1.20.2" = _SMwzLRyJ;
@@ -3938,7 +3960,10 @@ let
         "pkg-2.11.1+26.3-neoforge" = _jOyTXuXd;
         "pkg-2.11.1+26.3-forge" = _DHZFEAfS;
         "pkg-2.11.1+26.3-fabric" = _uPYFkQMi;
-        "default" = _uPYFkQMi;
+        "pkg-2.11.1+26.4-neoforge" = _GYv4Vlds;
+        "pkg-2.11.1+26.4-forge" = _1Dz77FrC;
+        "pkg-2.11.1+26.4-fabric" = _EqgLiOFw;
+        "default" = _EqgLiOFw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skinrestorer";

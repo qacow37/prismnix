@@ -221,6 +221,16 @@ let
             "file" = "world-editor-v2.6.1.jar";
             "hash" = "sha512-Bi3J7HiLSKeYXb/jE36+MXydXOs7s7lCtEMp/KUgOIsEIYICh816UausRLikgh4l49NwW2BDq3tQeJIDj0g7pw==";
         };
+        _BGcAu68T = {
+            "id" = "BGcAu68T";
+            "file" = "World Editor 2.6.2.zip";
+            "hash" = "sha512-V9C2xP9Rnn4zVRMK9CteyTU9uBiaa1dSHjPIynNTlLB9jRFoVxRjM5pvoLI4kRIrQfNyWelsWtXBp5TZpxEBxA==";
+        };
+        _ZccqeZFJ = {
+            "id" = "ZccqeZFJ";
+            "file" = "world-editor-2.6.2.jar";
+            "hash" = "sha512-Mng7USa0/lO0o43In/tuaJY+VKKtwPytNVcbbzvylQbgejV/GXG7WEsSzgdarq0ECcRSnGUXjMyhxNGpAqtXCA==";
+        };
     in {
         "KGOutLpT" = _KGOutLpT;
         "3tFYxiJ4" = _3tFYxiJ4;
@@ -266,6 +276,8 @@ let
         "WLOSvGrL" = _WLOSvGrL;
         "kT9L5VEr" = _kT9L5VEr;
         "JSxNvn9g" = _JSxNvn9g;
+        "BGcAu68T" = _BGcAu68T;
+        "ZccqeZFJ" = _ZccqeZFJ;
         "datapack-1.20.2" = _3tFYxiJ4;
         "datapack-1.20.3" = _3tFYxiJ4;
         "datapack-1.20.4" = _3tFYxiJ4;
@@ -283,7 +295,8 @@ let
         "datapack-26.1.1" = _Q8Td2jPX;
         "datapack-26.1.2" = _Q8Td2jPX;
         "datapack-26.2" = _Q8Td2jPX;
-        "datapack-26.3" = _kT9L5VEr;
+        "datapack-26.3" = _BGcAu68T;
+        "datapack-26.4" = _BGcAu68T;
         "fabric-1.21.2" = _mzFH9oV4;
         "fabric-1.21.3" = _mzFH9oV4;
         "fabric-1.21.4" = _iwsilr0f;
@@ -298,7 +311,8 @@ let
         "fabric-26.1.1" = _WLOSvGrL;
         "fabric-26.1.2" = _WLOSvGrL;
         "fabric-26.2" = _WLOSvGrL;
-        "fabric-26.3" = _JSxNvn9g;
+        "fabric-26.3" = _ZccqeZFJ;
+        "fabric-26.4" = _ZccqeZFJ;
         "forge-1.21.2" = _mzFH9oV4;
         "forge-1.21.3" = _mzFH9oV4;
         "forge-1.21.4" = _iwsilr0f;
@@ -313,7 +327,8 @@ let
         "forge-26.1.1" = _WLOSvGrL;
         "forge-26.1.2" = _WLOSvGrL;
         "forge-26.2" = _WLOSvGrL;
-        "forge-26.3" = _JSxNvn9g;
+        "forge-26.3" = _ZccqeZFJ;
+        "forge-26.4" = _ZccqeZFJ;
         "neoforge-1.21.2" = _mzFH9oV4;
         "neoforge-1.21.3" = _mzFH9oV4;
         "neoforge-1.21.4" = _iwsilr0f;
@@ -328,7 +343,8 @@ let
         "neoforge-26.1.1" = _WLOSvGrL;
         "neoforge-26.1.2" = _WLOSvGrL;
         "neoforge-26.2" = _WLOSvGrL;
-        "neoforge-26.3" = _JSxNvn9g;
+        "neoforge-26.3" = _ZccqeZFJ;
+        "neoforge-26.4" = _ZccqeZFJ;
         "quilt-1.21.2" = _mzFH9oV4;
         "quilt-1.21.3" = _mzFH9oV4;
         "quilt-1.21.4" = _iwsilr0f;
@@ -343,7 +359,8 @@ let
         "quilt-26.1.1" = _WLOSvGrL;
         "quilt-26.1.2" = _WLOSvGrL;
         "quilt-26.2" = _WLOSvGrL;
-        "quilt-26.3" = _JSxNvn9g;
+        "quilt-26.3" = _ZccqeZFJ;
+        "quilt-26.4" = _ZccqeZFJ;
         "pkg-v1.0.0" = _KGOutLpT;
         "pkg-v1.0.1" = _3tFYxiJ4;
         "pkg-v1.2.1" = _21ffgKD4;
@@ -376,7 +393,9 @@ let
         "pkg-v2.6.0+mod" = _kOk5Ze9L;
         "pkg-v2.6.1" = _kT9L5VEr;
         "pkg-v2.6.1+mod" = _JSxNvn9g;
-        "default" = _JSxNvn9g;
+        "pkg-2.6.2" = _BGcAu68T;
+        "pkg-2.6.2+mod" = _ZccqeZFJ;
+        "default" = _ZccqeZFJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "world-editor";

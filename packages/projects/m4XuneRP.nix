@@ -81,6 +81,11 @@ let
             "file" = "DontHideTheTooltip-1.0.0+26.3.jar";
             "hash" = "sha512-13TuFOkFmx9GO0QO8ZrFBA8Bl1+Y4FnKB49J59g5b8ge7q2/4L7ctVWmosr+WiEuUs4+P7XAWZYDupTxvSBwcQ==";
         };
+        _pyjdEvi2 = {
+            "id" = "pyjdEvi2";
+            "file" = "DontHideTheTooltip-1.0.0+26.4.jar";
+            "hash" = "sha512-3zKux5EvgddcCfoaNOmCkh6C9GoJ9t8kHtU5O1QVypP7J3yDi1fRKBPAiANC34k8b2vDMpd5SUMnxuE9dms7sg==";
+        };
     in {
         "jE9i3d1R" = _jE9i3d1R;
         "brxnqeZY" = _brxnqeZY;
@@ -98,6 +103,7 @@ let
         "C3SEF2Cm" = _C3SEF2Cm;
         "MCKRW6By" = _MCKRW6By;
         "SondM1Yb" = _SondM1Yb;
+        "pyjdEvi2" = _pyjdEvi2;
         "fabric-1.20.6" = _jE9i3d1R;
         "fabric-1.20.4" = _brxnqeZY;
         "fabric-1.21" = _1KWmxt1M;
@@ -116,6 +122,7 @@ let
         "fabric-26.1.2" = _C3SEF2Cm;
         "fabric-26.2" = _MCKRW6By;
         "fabric-26.3" = _SondM1Yb;
+        "fabric-26.4" = _pyjdEvi2;
         "pkg-1.0+1.20.6" = _jE9i3d1R;
         "pkg-1.0+1.20.4" = _brxnqeZY;
         "pkg-1.0+1.21" = _1KWmxt1M;
@@ -132,7 +139,8 @@ let
         "pkg-1.0+26.1.x" = _C3SEF2Cm;
         "pkg-1.0+26.2" = _MCKRW6By;
         "pkg-1.0.0+26.3" = _SondM1Yb;
-        "default" = _SondM1Yb;
+        "pkg-1.0.0+26.4" = _pyjdEvi2;
+        "default" = _pyjdEvi2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "donthidethetooltip";

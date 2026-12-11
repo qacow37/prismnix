@@ -121,6 +121,16 @@ let
             "file" = "improved-weather-26.3v1-mod.jar";
             "hash" = "sha512-Oa1VDITp4CD4SlQC1g7TPrK+ia+FmdkN3vMcQ7taaW1qSyzfvmRfS9n4CsSuSbMJYUm3RrlpQbmAwCoMGvhSag==";
         };
+        _g2iYIB8s = {
+            "id" = "g2iYIB8s";
+            "file" = "improved-weather-26.4v1-dp.zip";
+            "hash" = "sha512-djABPMZ0BoXkHSMm3l1DccAyfU1LKeO2CT7PdDB4Y/1XbU2XcGsXFUCEoJYcSuuxJQqwgh1VSJ8kM30hs/pC0Q==";
+        };
+        _u4JLaN83 = {
+            "id" = "u4JLaN83";
+            "file" = "improved-weather-26.4v1-mod.jar";
+            "hash" = "sha512-Q7IFlMqEvTBsXcIgM9PxtG2scalgi21F/pjSUVaM1Ba3NedOp63RvaQ+4etzBKJfWwRyfdtPORVDTsgusk+7Wg==";
+        };
     in {
         "89PSl2G0" = _89PSl2G0;
         "cxMMQ4hN" = _cxMMQ4hN;
@@ -146,6 +156,8 @@ let
         "s9zPh9Qf" = _s9zPh9Qf;
         "baJODrvD" = _baJODrvD;
         "8eaioPyL" = _8eaioPyL;
+        "g2iYIB8s" = _g2iYIB8s;
+        "u4JLaN83" = _u4JLaN83;
         "datapack-1.19.4" = _89PSl2G0;
         "datapack-1.20" = _cxMMQ4hN;
         "datapack-1.20.1" = _cxMMQ4hN;
@@ -168,6 +180,7 @@ let
         "datapack-26.1.1" = _Mzq5ByPV;
         "datapack-26.2" = _ljhEajVx;
         "datapack-26.3" = _baJODrvD;
+        "datapack-26.4" = _g2iYIB8s;
         "fabric-1.21" = _vFNV4SF9;
         "fabric-1.21.1" = _vFNV4SF9;
         "fabric-1.21.2" = _AleOi3hp;
@@ -184,6 +197,7 @@ let
         "fabric-26.1.1" = _LB3pwqZg;
         "fabric-26.2" = _s9zPh9Qf;
         "fabric-26.3" = _8eaioPyL;
+        "fabric-26.4" = _u4JLaN83;
         "forge-1.21" = _vFNV4SF9;
         "forge-1.21.1" = _vFNV4SF9;
         "forge-1.21.2" = _AleOi3hp;
@@ -200,6 +214,7 @@ let
         "forge-26.1.1" = _LB3pwqZg;
         "forge-26.2" = _s9zPh9Qf;
         "forge-26.3" = _8eaioPyL;
+        "forge-26.4" = _u4JLaN83;
         "neoforge-1.21" = _vFNV4SF9;
         "neoforge-1.21.1" = _vFNV4SF9;
         "neoforge-1.21.2" = _AleOi3hp;
@@ -216,6 +231,7 @@ let
         "neoforge-26.1.1" = _LB3pwqZg;
         "neoforge-26.2" = _s9zPh9Qf;
         "neoforge-26.3" = _8eaioPyL;
+        "neoforge-26.4" = _u4JLaN83;
         "quilt-1.21" = _vFNV4SF9;
         "quilt-1.21.1" = _vFNV4SF9;
         "quilt-1.21.2" = _AleOi3hp;
@@ -232,6 +248,7 @@ let
         "quilt-26.1.1" = _LB3pwqZg;
         "quilt-26.2" = _s9zPh9Qf;
         "quilt-26.3" = _8eaioPyL;
+        "quilt-26.4" = _u4JLaN83;
         "pkg-v1.4" = _89PSl2G0;
         "pkg-v1.6" = _cxMMQ4hN;
         "pkg-v1.7" = _OE5ipzBk;
@@ -255,7 +272,9 @@ let
         "pkg-26.2v1-mod" = _s9zPh9Qf;
         "pkg-26.3v1-dp" = _baJODrvD;
         "pkg-26.3v1-mod" = _8eaioPyL;
-        "default" = _8eaioPyL;
+        "pkg-26.4v1-dp" = _g2iYIB8s;
+        "pkg-26.4v1-mod" = _u4JLaN83;
+        "default" = _u4JLaN83;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "improved-weather";

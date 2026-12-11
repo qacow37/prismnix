@@ -616,6 +616,16 @@ let
             "file" = "better-compatability-checker-fabric-26.4.0.0.jar";
             "hash" = "sha512-L6tFqrPhZNIyeMYZ5xYbKQSL+4C8rWehClIiMxPmJDJDSjKgZmW1HQY/fFmIBcm80/TdhqQ/rbiVgM1Lu83jsw==";
         };
+        _vFotkHoF = {
+            "id" = "vFotkHoF";
+            "file" = "better-compatability-checker-fabric-26.4.0.0.jar";
+            "hash" = "sha512-L6tFqrPhZNIyeMYZ5xYbKQSL+4C8rWehClIiMxPmJDJDSjKgZmW1HQY/fFmIBcm80/TdhqQ/rbiVgM1Lu83jsw==";
+        };
+        _V25Mms30 = {
+            "id" = "V25Mms30";
+            "file" = "better-compatability-checker-neoforge-26.4.0.0.jar";
+            "hash" = "sha512-Z61h12iKe4PlXpi/bxc+VzJUxG3ZEmmig/qbwkoMxPzAFfD078GLnxz1h+P4drCXTxt2v6i5RNM7tjYRXmxbqA==";
+        };
     in {
         "MfQOjSEz" = _MfQOjSEz;
         "JLHWe1rf" = _JLHWe1rf;
@@ -740,6 +750,8 @@ let
         "oW0YYfkC" = _oW0YYfkC;
         "EsiQUNuE" = _EsiQUNuE;
         "MkaBAE2z" = _MkaBAE2z;
+        "vFotkHoF" = _vFotkHoF;
+        "V25Mms30" = _V25Mms30;
         "fabric-1.20.1" = _gatP97QZ;
         "fabric-1.19.3" = _Iwv4XDBS;
         "fabric-1.19.1" = _kACizCIT;
@@ -766,7 +778,7 @@ let
         "fabric-26.1.2" = _7SDUWDbZ;
         "fabric-26.2" = _b5WspQfI;
         "fabric-26.3" = _oW0YYfkC;
-        "fabric-26.4" = _MkaBAE2z;
+        "fabric-26.4" = _vFotkHoF;
         "forge-1.20.1" = _auZ4x8at;
         "forge-1.20" = _6M34kBHk;
         "forge-1.19.4" = _YnODIsDe;
@@ -798,6 +810,7 @@ let
         "neoforge-26.1.2" = _iY8RgLXn;
         "neoforge-26.2" = _keY4ktzj;
         "neoforge-26.3" = _EsiQUNuE;
+        "neoforge-26.4" = _V25Mms30;
         "pkg-4.0.3" = _JLHWe1rf;
         "pkg-4.0.4" = _gVyeHzVv;
         "pkg-4.0.7" = _MjyEVlHS;
@@ -886,8 +899,8 @@ let
         "pkg-26.1.2.1" = _iY8RgLXn;
         "pkg-26.2.0.1" = _keY4ktzj;
         "pkg-26.3.0.1" = _EsiQUNuE;
-        "pkg-26.4.0.0" = _MkaBAE2z;
-        "default" = _MkaBAE2z;
+        "pkg-26.4.0.0" = _V25Mms30;
+        "default" = _V25Mms30;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-compatibility-checker";

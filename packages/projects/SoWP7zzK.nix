@@ -156,6 +156,16 @@ let
             "file" = "assemblyline-1.21.1-0.9.0.jar";
             "hash" = "sha512-5U+OvibFQVULndrGTGC21+F6APyjhFGF0fmlIlYxIGga5lYDLnUJVniROclcz0u3VZE9hcGPuDgRgcfb+l9KHA==";
         };
+        _ymeykjVy = {
+            "id" = "ymeykjVy";
+            "file" = "assemblyline-1.21.1-0.9.2.jar";
+            "hash" = "sha512-K+4VWkFgpfRwqZT/3wFf5IYXAGUT9E2GveMZYJe9tXKJV7RodlcWdw03uyCRFWOGZeFKFW8dk9Y1FxF7MWTeiA==";
+        };
+        _1jg5YYJu = {
+            "id" = "1jg5YYJu";
+            "file" = "assemblyline-1.21.4-0.9.2.jar";
+            "hash" = "sha512-/9CTvquBYXaYlAlFTe/+t7gc38OQlbRunzHPF/TWXYmgQdUu4pICNBXi37VbVBCivm+tvLOW2TWep10JYH3ugw==";
+        };
     in {
         "aZNlUbdj" = _aZNlUbdj;
         "ZmvRn6I7" = _ZmvRn6I7;
@@ -188,13 +198,16 @@ let
         "3hp810cK" = _3hp810cK;
         "HnAsoorz" = _HnAsoorz;
         "jxhD2P5G" = _jxhD2P5G;
+        "ymeykjVy" = _ymeykjVy;
+        "1jg5YYJu" = _1jg5YYJu;
         "forge-1.16.5" = _1IJZ3psx;
         "forge-1.17.1" = _ZmvRn6I7;
         "forge-1.18.2" = _YAzxn8wi;
         "forge-1.19.2" = _HnAsoorz;
         "forge-1.20.1" = _3hp810cK;
         "neoforge-1.20.1" = _3hp810cK;
-        "neoforge-1.21.1" = _jxhD2P5G;
+        "neoforge-1.21.1" = _ymeykjVy;
+        "neoforge-1.21.4" = _1jg5YYJu;
         "pkg-1.16.5-0.3.0-0" = _aZNlUbdj;
         "pkg-1.17.1-0.3.1-0" = _ZmvRn6I7;
         "pkg-1.18.2-0.4.2-5" = _9Ds1iTS7;
@@ -226,7 +239,8 @@ let
         "pkg-1.20.1-0.8.2" = _3hp810cK;
         "pkg-1.19.2-0.8.2" = _HnAsoorz;
         "pkg-1.21.1-0.9.0" = _jxhD2P5G;
-        "default" = _jxhD2P5G;
+        "pkg-1.21.1-0.9.2" = _1jg5YYJu;
+        "default" = _1jg5YYJu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "assembly-lines";

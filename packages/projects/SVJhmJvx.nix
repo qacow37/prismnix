@@ -946,6 +946,11 @@ let
             "file" = "indypets-1.5.8-26.3.jar";
             "hash" = "sha512-1iy8RnQYjXb21OQZgsx+reVMSeJL9FqVRlBFmhyouAFN0dr1HVGN4COdafKyobfl0kVwS2eoaAbb/S+mjLmkrQ==";
         };
+        _ymDTNlK2 = {
+            "id" = "ymDTNlK2";
+            "file" = "indypets-1.5.9-26.4.jar";
+            "hash" = "sha512-OGOG3MeIa2igW/nsZc+eqyMNMB8DykaP4a9evc2/sctXxaO019MkVfltAoJmoJkbWGEc0kgb44+rXEjHKR7f+w==";
+        };
     in {
         "TOrWO44t" = _TOrWO44t;
         "PfBcUbEZ" = _PfBcUbEZ;
@@ -1136,6 +1141,7 @@ let
         "KDaWPxfp" = _KDaWPxfp;
         "UzVVpNbV" = _UzVVpNbV;
         "GmIpvZaA" = _GmIpvZaA;
+        "ymDTNlK2" = _ymDTNlK2;
         "fabric-1.16" = _9ncj4uvi;
         "fabric-1.16.1" = _9ncj4uvi;
         "fabric-1.16.2" = _9ncj4uvi;
@@ -1176,6 +1182,7 @@ let
         "fabric-26.1.2" = _KDaWPxfp;
         "fabric-26.2" = _UzVVpNbV;
         "fabric-26.3" = _GmIpvZaA;
+        "fabric-26.4" = _ymDTNlK2;
         "pkg-0.5.0" = _TOrWO44t;
         "pkg-0.5.1" = _PfBcUbEZ;
         "pkg-0.5.2" = _RLT7yMjw;
@@ -1362,7 +1369,8 @@ let
         "pkg-1.5.8-26.1.1" = _KDaWPxfp;
         "pkg-1.5.8-26.2" = _UzVVpNbV;
         "pkg-1.5.8-26.3" = _GmIpvZaA;
-        "default" = _GmIpvZaA;
+        "pkg-1.5.9-26.4" = _ymDTNlK2;
+        "default" = _ymDTNlK2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "indypets";

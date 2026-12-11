@@ -351,6 +351,11 @@ let
             "file" = "hoetweaks-26.1.2-3.7.jar";
             "hash" = "sha512-rriEo0sBvOY2CcjQRSuXbzqxabdI76tT/OSwSAZFoHn5FshFrG+M7/5+JgxQb3+lZ15jaKLkpYoaTDYAtlFn5g==";
         };
+        _H30mXDpC = {
+            "id" = "H30mXDpC";
+            "file" = "hoetweaks-26.4.0-3.7.jar";
+            "hash" = "sha512-NWUJmmhg41gWUf5jPScGzXowDUMjqgoMs8674nncTWtATzqbzewas2fDYwxlAYih1eaWZZ5ulXotyfAYKL1NkA==";
+        };
     in {
         "clPSyZ6p" = _clPSyZ6p;
         "8mISjksv" = _8mISjksv;
@@ -422,6 +427,7 @@ let
         "hzBwOfuS" = _hzBwOfuS;
         "k1cwOJnj" = _k1cwOJnj;
         "9ER2VYdr" = _9ER2VYdr;
+        "H30mXDpC" = _H30mXDpC;
         "fabric-1.16.5" = _xlCOuEAi;
         "fabric-1.18.2" = _ySVqgtHw;
         "fabric-1.19.2" = _bAyDOvl9;
@@ -451,6 +457,7 @@ let
         "fabric-26.1.2" = _9ER2VYdr;
         "fabric-26.2" = _hzBwOfuS;
         "fabric-26.3" = _k1cwOJnj;
+        "fabric-26.4" = _H30mXDpC;
         "forge-1.16.5" = _SBtxsHqk;
         "forge-1.18.2" = _ySVqgtHw;
         "forge-1.19.2" = _bAyDOvl9;
@@ -478,6 +485,7 @@ let
         "forge-26.1.2" = _9ER2VYdr;
         "forge-26.2" = _hzBwOfuS;
         "forge-26.3" = _k1cwOJnj;
+        "forge-26.4" = _H30mXDpC;
         "quilt-1.18.2" = _ySVqgtHw;
         "quilt-1.19.2" = _bAyDOvl9;
         "quilt-1.19.3" = _hZNeBoSR;
@@ -506,6 +514,7 @@ let
         "quilt-26.1.2" = _9ER2VYdr;
         "quilt-26.2" = _hzBwOfuS;
         "quilt-26.3" = _k1cwOJnj;
+        "quilt-26.4" = _H30mXDpC;
         "neoforge-1.20.2" = _7cDzDUQl;
         "neoforge-1.20.1" = _AoIq4Srg;
         "neoforge-1.20.3" = _WQyldrP2;
@@ -529,6 +538,7 @@ let
         "neoforge-26.1.2" = _9ER2VYdr;
         "neoforge-26.2" = _hzBwOfuS;
         "neoforge-26.3" = _k1cwOJnj;
+        "neoforge-26.4" = _H30mXDpC;
         "pkg-1.16.5-1.7-fabric" = _clPSyZ6p;
         "pkg-1.18.2-1.7-fabric" = _8mISjksv;
         "pkg-1.19.2-1.8-fabric" = _ZLxIlNoU;
@@ -599,7 +609,8 @@ let
         "pkg-26.2.0-3.7-fabric+forge+neo" = _hzBwOfuS;
         "pkg-26.3.0-3.7-fabric+forge+neo" = _k1cwOJnj;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _9ER2VYdr;
-        "default" = _9ER2VYdr;
+        "pkg-26.4.0-3.7-fabric+forge+neo" = _H30mXDpC;
+        "default" = _H30mXDpC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hoe-tweaks";

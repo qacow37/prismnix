@@ -381,6 +381,11 @@ let
             "file" = "breedablekillerrabbit-26.1.2-4.3.jar";
             "hash" = "sha512-YnkmGbLSoQMGye4hOLIQz7Nw8ubEkarroVxwZIrUbeHnaGulMJFia7ncZ7FRyZkYZZ33gVzP8va+v99O0ktKWw==";
         };
+        _iinRc6gA = {
+            "id" = "iinRc6gA";
+            "file" = "breedablekillerrabbit-26.4.0-4.3.jar";
+            "hash" = "sha512-ZrsqqqSAsRunoFbJ5duKH2rfy+vPbyooXG1GagcWcLjg4pWY6Ftrmtc131d87UjqYKYRlBalq6QgxbWfqav7zw==";
+        };
     in {
         "s0nUlILp" = _s0nUlILp;
         "mM4Sflu0" = _mM4Sflu0;
@@ -458,6 +463,7 @@ let
         "Q11Ylxiy" = _Q11Ylxiy;
         "I6fXVzAs" = _I6fXVzAs;
         "XKz31X5R" = _XKz31X5R;
+        "iinRc6gA" = _iinRc6gA;
         "fabric-1.16.5" = _XpxT6kVC;
         "fabric-1.18.2" = _aOaqF8DI;
         "fabric-1.19.2" = _MRwMqCA2;
@@ -487,6 +493,7 @@ let
         "fabric-26.1.2" = _XKz31X5R;
         "fabric-26.2" = _Q11Ylxiy;
         "fabric-26.3" = _I6fXVzAs;
+        "fabric-26.4" = _iinRc6gA;
         "forge-1.16.5" = _LJtv9n84;
         "forge-1.18.2" = _aOaqF8DI;
         "forge-1.19.2" = _MRwMqCA2;
@@ -514,6 +521,7 @@ let
         "forge-26.1.2" = _XKz31X5R;
         "forge-26.2" = _Q11Ylxiy;
         "forge-26.3" = _I6fXVzAs;
+        "forge-26.4" = _iinRc6gA;
         "quilt-1.18.2" = _aOaqF8DI;
         "quilt-1.19.2" = _MRwMqCA2;
         "quilt-1.19.3" = _lXJ9ARtV;
@@ -542,6 +550,7 @@ let
         "quilt-26.1.2" = _XKz31X5R;
         "quilt-26.2" = _Q11Ylxiy;
         "quilt-26.3" = _I6fXVzAs;
+        "quilt-26.4" = _iinRc6gA;
         "neoforge-1.20.2" = _FH40veb1;
         "neoforge-1.20.1" = _nLJJPCLi;
         "neoforge-1.20.3" = _i500jte1;
@@ -565,6 +574,7 @@ let
         "neoforge-26.1.2" = _XKz31X5R;
         "neoforge-26.2" = _Q11Ylxiy;
         "neoforge-26.3" = _I6fXVzAs;
+        "neoforge-26.4" = _iinRc6gA;
         "pkg-1.16.5-2.0-fabric" = _s0nUlILp;
         "pkg-1.18.2-2.0-fabric" = _mM4Sflu0;
         "pkg-1.19.2-2.1-fabric" = _62LahsQq;
@@ -641,7 +651,8 @@ let
         "pkg-26.2.0-4.3-fabric+forge+neo" = _Q11Ylxiy;
         "pkg-26.3.0-4.3-fabric+forge+neo" = _I6fXVzAs;
         "pkg-26.1.2-4.3-fabric+forge+neo" = _XKz31X5R;
-        "default" = _XKz31X5R;
+        "pkg-26.4.0-4.3-fabric+forge+neo" = _iinRc6gA;
+        "default" = _iinRc6gA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "breedable-killer-rabbit";

@@ -426,6 +426,11 @@ let
             "file" = "campfirespawnandtweaks-26.3.0-5.0.jar";
             "hash" = "sha512-AbN58VOEJmZcQANGqAmMKhOpZm3aSTf6Fz3xQc7dB+p5mFD2VfrwbqL8eIL0hmIEuDveBXanDSoXO0SErhXAnw==";
         };
+        _ApKwD2Lz = {
+            "id" = "ApKwD2Lz";
+            "file" = "campfirespawnandtweaks-26.4.0-5.0.jar";
+            "hash" = "sha512-qYNuF0TtViGBqhy7l/2DkEepqXeHqS2v8/kcNTsmxaxnrZbK6dUKQFBQLzzl0XA33HAJnWN2nq4J7jBnlbhVaQ==";
+        };
     in {
         "9NW0CANg" = _9NW0CANg;
         "3EBAL1Az" = _3EBAL1Az;
@@ -512,6 +517,7 @@ let
         "2meQ8ksz" = _2meQ8ksz;
         "OpGa1clc" = _OpGa1clc;
         "5MutVXn4" = _5MutVXn4;
+        "ApKwD2Lz" = _ApKwD2Lz;
         "fabric-1.16.5" = _p0mL3FSW;
         "fabric-1.18.2" = _WEbZlGvQ;
         "fabric-1.19.2" = _THnU5ms2;
@@ -541,6 +547,7 @@ let
         "fabric-26.1.2" = _OpGa1clc;
         "fabric-26.2" = _nkMXBzz7;
         "fabric-26.3" = _5MutVXn4;
+        "fabric-26.4" = _ApKwD2Lz;
         "forge-1.16.5" = _QsU6Cxhx;
         "forge-1.18.2" = _WEbZlGvQ;
         "forge-1.19.2" = _THnU5ms2;
@@ -568,6 +575,7 @@ let
         "forge-26.1.2" = _OpGa1clc;
         "forge-26.2" = _nkMXBzz7;
         "forge-26.3" = _5MutVXn4;
+        "forge-26.4" = _ApKwD2Lz;
         "quilt-1.18.2" = _WEbZlGvQ;
         "quilt-1.19.2" = _THnU5ms2;
         "quilt-1.19.3" = _r1Vq7J1p;
@@ -596,6 +604,7 @@ let
         "quilt-26.1.2" = _OpGa1clc;
         "quilt-26.2" = _nkMXBzz7;
         "quilt-26.3" = _5MutVXn4;
+        "quilt-26.4" = _ApKwD2Lz;
         "neoforge-1.20.2" = _tcgtsPMh;
         "neoforge-1.20.1" = _seT8tsMf;
         "neoforge-1.20.3" = _iX0de1Jx;
@@ -619,6 +628,7 @@ let
         "neoforge-26.1.2" = _OpGa1clc;
         "neoforge-26.2" = _nkMXBzz7;
         "neoforge-26.3" = _5MutVXn4;
+        "neoforge-26.4" = _ApKwD2Lz;
         "pkg-1.16.5-1.9-fabric" = _9NW0CANg;
         "pkg-1.18.2-1.9-fabric" = _3EBAL1Az;
         "pkg-1.19.2-2.0-fabric" = _kJRVefHd;
@@ -703,7 +713,8 @@ let
         "pkg-1.21.1-5.0-fabric+forge+neo" = _2meQ8ksz;
         "pkg-26.1.2-5.0-fabric+forge+neo" = _OpGa1clc;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _5MutVXn4;
-        "default" = _5MutVXn4;
+        "pkg-26.4.0-5.0-fabric+forge+neo" = _ApKwD2Lz;
+        "default" = _ApKwD2Lz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "campfire-spawn-and-tweaks";

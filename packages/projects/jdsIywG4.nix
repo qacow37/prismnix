@@ -41,6 +41,16 @@ let
             "file" = "op-dirt-2.0.jar";
             "hash" = "sha512-61SXhkWvgG65EvASvUrMa7wIQNgBpsu2nn6mZRVNK/uk9HNHC0Hoh80gg4HMGEuw4ZdTRHttZgXlxt7ruEy9aw==";
         };
+        _FfO9GERK = {
+            "id" = "FfO9GERK";
+            "file" = "OP_Dirt_26.3-26.4.zip";
+            "hash" = "sha512-LG0PDytymYnYhsuH6+eT181A8Vu6fO+CeLM+m6uFCEBQN6RWmEVNGEU2SU7SmWHl8IF1IV1/rvPQ/ekogTJOtA==";
+        };
+        _aJ8cRZ0T = {
+            "id" = "aJ8cRZ0T";
+            "file" = "op-dirt-2.0.jar";
+            "hash" = "sha512-uwPv28VAGy3USBVCM380THLMjeUNMt45LnhK914diAKTHQ2tdHfgHdIlGDnq54pwUMS4PU2g7FQhNlkt7KEgnw==";
+        };
     in {
         "2KEGqxqw" = _2KEGqxqw;
         "PvH3fDq5" = _PvH3fDq5;
@@ -50,6 +60,8 @@ let
         "vHJHyyPe" = _vHJHyyPe;
         "wJZN2qiv" = _wJZN2qiv;
         "M9vg8DVO" = _M9vg8DVO;
+        "FfO9GERK" = _FfO9GERK;
+        "aJ8cRZ0T" = _aJ8cRZ0T;
         "datapack-1.21" = _vHJHyyPe;
         "datapack-1.21.1" = _vHJHyyPe;
         "datapack-24w33a" = _vHJHyyPe;
@@ -197,6 +209,8 @@ let
         "datapack-26.2-pre-6" = _vHJHyyPe;
         "datapack-26.2-rc-1" = _vHJHyyPe;
         "datapack-26.2-rc-2" = _vHJHyyPe;
+        "datapack-26.3" = _FfO9GERK;
+        "datapack-26.4" = _FfO9GERK;
         "fabric-1.21" = _M9vg8DVO;
         "fabric-1.21.1" = _M9vg8DVO;
         "fabric-1.21.2" = _M9vg8DVO;
@@ -344,6 +358,8 @@ let
         "fabric-26.2-pre-6" = _M9vg8DVO;
         "fabric-26.2-rc-1" = _M9vg8DVO;
         "fabric-26.2-rc-2" = _M9vg8DVO;
+        "fabric-26.3" = _aJ8cRZ0T;
+        "fabric-26.4" = _aJ8cRZ0T;
         "forge-1.21" = _M9vg8DVO;
         "forge-1.21.1" = _M9vg8DVO;
         "forge-1.21.2" = _M9vg8DVO;
@@ -491,6 +507,8 @@ let
         "forge-26.2-pre-6" = _M9vg8DVO;
         "forge-26.2-rc-1" = _M9vg8DVO;
         "forge-26.2-rc-2" = _M9vg8DVO;
+        "forge-26.3" = _aJ8cRZ0T;
+        "forge-26.4" = _aJ8cRZ0T;
         "neoforge-1.21" = _M9vg8DVO;
         "neoforge-1.21.1" = _M9vg8DVO;
         "neoforge-1.21.2" = _M9vg8DVO;
@@ -638,6 +656,8 @@ let
         "neoforge-26.2-pre-6" = _M9vg8DVO;
         "neoforge-26.2-rc-1" = _M9vg8DVO;
         "neoforge-26.2-rc-2" = _M9vg8DVO;
+        "neoforge-26.3" = _aJ8cRZ0T;
+        "neoforge-26.4" = _aJ8cRZ0T;
         "quilt-1.21" = _M9vg8DVO;
         "quilt-1.21.1" = _M9vg8DVO;
         "quilt-1.21.2" = _M9vg8DVO;
@@ -785,13 +805,15 @@ let
         "quilt-26.2-pre-6" = _M9vg8DVO;
         "quilt-26.2-rc-1" = _M9vg8DVO;
         "quilt-26.2-rc-2" = _M9vg8DVO;
+        "quilt-26.3" = _aJ8cRZ0T;
+        "quilt-26.4" = _aJ8cRZ0T;
         "pkg-1.21" = _2KEGqxqw;
         "pkg-1.1.2" = _PvH3fDq5;
         "pkg-26.2" = _q0tTts6m;
         "pkg-26.2+mod" = _MhEwCWxW;
-        "pkg-2.0" = _vHJHyyPe;
-        "pkg-2.0+mod" = _M9vg8DVO;
-        "default" = _M9vg8DVO;
+        "pkg-2.0" = _FfO9GERK;
+        "pkg-2.0+mod" = _aJ8cRZ0T;
+        "default" = _aJ8cRZ0T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "op-dirt";

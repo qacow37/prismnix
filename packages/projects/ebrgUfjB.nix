@@ -111,6 +111,21 @@ let
             "file" = "easiernetherite-fabric-26.3-1.1.0.jar";
             "hash" = "sha512-pvmTpooV8IM+zFE+EYg/VSCvzv2mHrppQmSL9mAhBTpdpF9crgA4wwR4mZ5M8YHo5lGYogznXZqrr30US0d9Sg==";
         };
+        _N7wSB1Lm = {
+            "id" = "N7wSB1Lm";
+            "file" = "easiernetherite-fabric-26.4-1.1.0.jar";
+            "hash" = "sha512-Iiet8YrnbqfX4X9gsCuBPSu1fGihXVLpZbiwILeODeUsgxq1SDKldmEflLqQ5j+CBldFs13VF74ba6UqBrv/1g==";
+        };
+        _Yw38e036 = {
+            "id" = "Yw38e036";
+            "file" = "easiernetherite-forge-26.4-1.1.0.jar";
+            "hash" = "sha512-jEp8z68YwvUY4mAfJhD3SsEBimkkTWTIntIjcmL6BGfCwu4O4izehpAETBBMa//ArSvt+Q0Oqs1SXWDTEfzZYA==";
+        };
+        _nDu5KVnZ = {
+            "id" = "nDu5KVnZ";
+            "file" = "easiernetherite-neoforge-26.4-1.1.0.jar";
+            "hash" = "sha512-ON861jZZ80ZUi4d0x57KtNoe+taNnDah/Wp8cUVWmHG5mlcXhNVxTJbfz9QN1cziP1zHTmIESXtXwf7H1mh1nQ==";
+        };
     in {
         "MQWrL6Sq" = _MQWrL6Sq;
         "IkyA5iNj" = _IkyA5iNj;
@@ -134,23 +149,29 @@ let
         "IPjwX8TM" = _IPjwX8TM;
         "pHX4Llwv" = _pHX4Llwv;
         "5nkDjisv" = _5nkDjisv;
+        "N7wSB1Lm" = _N7wSB1Lm;
+        "Yw38e036" = _Yw38e036;
+        "nDu5KVnZ" = _nDu5KVnZ;
         "fabric-1.20.1" = _jPwMu1qt;
         "fabric-1.21.1" = _CHDz86qr;
         "fabric-26.1.2" = _Oou2Bhwl;
         "fabric-26.2" = _DjM0twJE;
         "fabric-26.3" = _5nkDjisv;
+        "fabric-26.4" = _N7wSB1Lm;
         "forge-1.20.1" = _KPGWyLuG;
         "forge-1.21.1" = _Yj4G7tCE;
         "forge-26.1.2" = _EOyR3VWC;
         "forge-26.2" = _XhTD8JL8;
         "forge-26.3" = _IPjwX8TM;
+        "forge-26.4" = _Yw38e036;
         "neoforge-1.21.1" = _uCgThXN2;
         "neoforge-26.1.2" = _o0x1UeU7;
         "neoforge-26.2" = _MotaiKhs;
         "neoforge-26.3" = _pHX4Llwv;
+        "neoforge-26.4" = _nDu5KVnZ;
         "pkg-v1.0.0" = _DWlhwuF3;
-        "pkg-v1.1.0" = _5nkDjisv;
-        "default" = _5nkDjisv;
+        "pkg-v1.1.0" = _nDu5KVnZ;
+        "default" = _nDu5KVnZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easiernetherite-mod";

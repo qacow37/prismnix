@@ -181,6 +181,11 @@ let
             "file" = "SkyBlockSimpleChat-1.17.jar";
             "hash" = "sha512-adCV3x7I+zHKblYv5AcZ6H4ejJ86lhiq8+fGGiVtwXJK+fCdo/jmpUkIw5r2/nrpVB8Jjvqsz0bKjt/gBGyHVA==";
         };
+        _1Ogf7UmG = {
+            "id" = "1Ogf7UmG";
+            "file" = "SkyBlockSimpleChat-1.18.jar";
+            "hash" = "sha512-UAvhJkNIZEiFbFJ5XMxIoTq5E0BlTNunjDjaZmTzPhdydkQjWcDofdFqdNbqr22FqQWOjUz6Lr22cEduGyqIhg==";
+        };
     in {
         "5fiY3VZ2" = _5fiY3VZ2;
         "7a0AOkOs" = _7a0AOkOs;
@@ -218,6 +223,7 @@ let
         "d8udZtXU" = _d8udZtXU;
         "W22GlZaV" = _W22GlZaV;
         "eoPT15fu" = _eoPT15fu;
+        "1Ogf7UmG" = _1Ogf7UmG;
         "fabric-1.21" = _kdI5hA2H;
         "fabric-1.21.1" = _kdI5hA2H;
         "fabric-1.21.2" = _kdI5hA2H;
@@ -233,8 +239,8 @@ let
         "fabric-26.1" = _Ouhy4BSg;
         "fabric-26.1.1" = _Ouhy4BSg;
         "fabric-26.1.2" = _d9BJOD3A;
-        "fabric-26.2" = _eoPT15fu;
-        "fabric-26.3" = _eoPT15fu;
+        "fabric-26.2" = _1Ogf7UmG;
+        "fabric-26.3" = _1Ogf7UmG;
         "pkg-1.1.1" = _5fiY3VZ2;
         "pkg-1.1.2" = _7a0AOkOs;
         "pkg-1.2.1" = _FlnSCKE6;
@@ -270,7 +276,8 @@ let
         "pkg-1.14" = _d8udZtXU;
         "pkg-1.15" = _W22GlZaV;
         "pkg-1.17" = _eoPT15fu;
-        "default" = _eoPT15fu;
+        "pkg-1.18" = _1Ogf7UmG;
+        "default" = _1Ogf7UmG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hypixelsimplechat";

@@ -7641,6 +7641,21 @@ let
             "file" = "sophisticatedcore-26.1.2-1.5.47.2525.jar";
             "hash" = "sha512-jxEmcxAAKgjL1qm8hr9uTxAfH6/Lvunp6Dr5Z1T3flrq8wn29ZCzEMHEgvZKZlF/REUy0TR9e899LRVOUi2b2g==";
         };
+        _oqN7VOWT = {
+            "id" = "oqN7VOWT";
+            "file" = "sophisticatedcore-26.1.2-1.5.48.2536.jar";
+            "hash" = "sha512-uz3Nr93chWLEa9t6z02QU/JeR450WUbAZTe46/8m2zrnsKZiI9qF2zETUcB6EJtxE+XMoeK/xuK8wt3T1qFVRQ==";
+        };
+        _8VFGxz5m = {
+            "id" = "8VFGxz5m";
+            "file" = "sophisticatedcore-26.3-1.5.48.2535.jar";
+            "hash" = "sha512-yViG5Yd0UhA2QpcP43VomIy1YinH7VmLg433/xanRCCPEZPiBt2D9EvXG5Y2+5OkH3MobQzBO/N1BSIr6kpX1w==";
+        };
+        _UAPQQX5L = {
+            "id" = "UAPQQX5L";
+            "file" = "sophisticatedcore-26.2-1.5.46.2537.jar";
+            "hash" = "sha512-QYGa4U48kgtFnz7FgtcVpNzWN1Kqx8ztSUObetidDFM/K/NCd/+aU04PkjdL48IHrOrToEeBCOMFr6v7M/D/Vw==";
+        };
     in {
         "FQ8ZaES1" = _FQ8ZaES1;
         "utS0HjT3" = _utS0HjT3;
@@ -9170,6 +9185,9 @@ let
         "t1BArdRy" = _t1BArdRy;
         "xJgIKQqi" = _xJgIKQqi;
         "mKaklINN" = _mKaklINN;
+        "oqN7VOWT" = _oqN7VOWT;
+        "8VFGxz5m" = _8VFGxz5m;
+        "UAPQQX5L" = _UAPQQX5L;
         "forge-1.20.1" = _dhjpc9g6;
         "forge-1.19.2" = _LRDUyYPU;
         "forge-1.18.2" = _V4IQWqjA;
@@ -9183,9 +9201,9 @@ let
         "neoforge-1.21.11" = _IkmqeDh0;
         "neoforge-26.1" = _vs1lexI2;
         "neoforge-26.1.1" = _vs1lexI2;
-        "neoforge-26.1.2" = _mKaklINN;
-        "neoforge-26.2" = _xJgIKQqi;
-        "neoforge-26.3" = _t1BArdRy;
+        "neoforge-26.1.2" = _oqN7VOWT;
+        "neoforge-26.2" = _UAPQQX5L;
+        "neoforge-26.3" = _8VFGxz5m;
         "pkg-1.20.1-0.6.27.687" = _FQ8ZaES1;
         "pkg-1.21-0.6.36.688" = _utS0HjT3;
         "pkg-1.20.1-0.6.28.691" = _kBIcEE8L;
@@ -10711,7 +10729,10 @@ let
         "pkg-26.3-1.5.47.2527" = _t1BArdRy;
         "pkg-26.2-1.5.45.2526" = _xJgIKQqi;
         "pkg-26.1.2-1.5.47.2525" = _mKaklINN;
-        "default" = _mKaklINN;
+        "pkg-26.1.2-1.5.48.2536" = _oqN7VOWT;
+        "pkg-26.3-1.5.48.2535" = _8VFGxz5m;
+        "pkg-26.2-1.5.46.2537" = _UAPQQX5L;
+        "default" = _UAPQQX5L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-core";

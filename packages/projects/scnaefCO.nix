@@ -66,6 +66,11 @@ let
             "file" = "CottageCraftEggs-2.0.1-1.26.3.jar";
             "hash" = "sha512-AjTys6cy3DDdFnSF9OYvDjfNH0XTW2Ttwl8sCWtUYqTQKDm/mM/1k6tgPqcdPggDbUCbbMnu6eMLlNY958miFw==";
         };
+        _BZBZOSWc = {
+            "id" = "BZBZOSWc";
+            "file" = "CottageCraftEggs-2.0.1-1.26.4.jar";
+            "hash" = "sha512-WHwQ4QP/EaVkjUiSV3VxSQ4MuV4Bdm4cg6flv+gsM6iypU+Ts+vpHYbfrVeE0MrAkW3I3Y4aEIhskSntnsJ85w==";
+        };
     in {
         "lQhMc2nC" = _lQhMc2nC;
         "weLH42In" = _weLH42In;
@@ -80,6 +85,7 @@ let
         "5bcSRKC9" = _5bcSRKC9;
         "ncbZbw8J" = _ncbZbw8J;
         "igWF4ftq" = _igWF4ftq;
+        "BZBZOSWc" = _BZBZOSWc;
         "fabric-1.20" = _weLH42In;
         "fabric-1.20.1" = _weLH42In;
         "fabric-1.20.2" = _weLH42In;
@@ -104,6 +110,7 @@ let
         "fabric-26.1.2" = _5bcSRKC9;
         "fabric-26.2" = _ncbZbw8J;
         "fabric-26.3" = _igWF4ftq;
+        "fabric-26.4" = _BZBZOSWc;
         "pkg-1.0.0" = _lQhMc2nC;
         "pkg-1.1.0" = _weLH42In;
         "pkg-1.1.0-1.20.5" = _3mrMS2ZI;
@@ -117,7 +124,8 @@ let
         "pkg-2.0.0-1.26.1" = _5bcSRKC9;
         "pkg-2.0.0-1.26.2" = _ncbZbw8J;
         "pkg-2.0.1-1.26.3" = _igWF4ftq;
-        "default" = _igWF4ftq;
+        "pkg-2.0.1-1.26.4" = _BZBZOSWc;
+        "default" = _BZBZOSWc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cottagecraft-festive-eggs";

@@ -36,6 +36,11 @@ let
             "file" = "chattextselect-1.0.1.jar";
             "hash" = "sha512-CbT9pNuzUmJJY9eBCn17saUuMsRdP5cmBgFs72v7SylYL97w01+Wq0+aW9rZREKL/5wBZC/CEzLdDCfOwTuj3g==";
         };
+        _1Fr3sd8I = {
+            "id" = "1Fr3sd8I";
+            "file" = "chattextselect-1.0.1.jar";
+            "hash" = "sha512-roN7wuGkc9GpEjnY+GXFR0sCqSks9lIqNbXsmm5JbBuZuq/psnchP6Vdd0dX9ElqtFY1wgP/eYJftQ/kgHC1cA==";
+        };
     in {
         "iFIP9pWL" = _iFIP9pWL;
         "PAxm7o4Z" = _PAxm7o4Z;
@@ -44,6 +49,7 @@ let
         "oUQILxGK" = _oUQILxGK;
         "P46sxa8T" = _P46sxa8T;
         "hggMq1Dq" = _hggMq1Dq;
+        "1Fr3sd8I" = _1Fr3sd8I;
         "fabric-26.1" = _B0bJZ49m;
         "fabric-26.1.1" = _B0bJZ49m;
         "fabric-26.1.2" = _B0bJZ49m;
@@ -51,10 +57,11 @@ let
         "fabric-1.21.11" = _PAxm7o4Z;
         "fabric-26.2" = _oUQILxGK;
         "fabric-26.3" = _hggMq1Dq;
+        "fabric-26.4" = _1Fr3sd8I;
         "pkg-1.0.0" = _P46sxa8T;
-        "pkg-1.0.1" = _hggMq1Dq;
+        "pkg-1.0.1" = _1Fr3sd8I;
         "pkg-1.1.0" = _oUQILxGK;
-        "default" = _hggMq1Dq;
+        "default" = _1Fr3sd8I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-chat-copy";

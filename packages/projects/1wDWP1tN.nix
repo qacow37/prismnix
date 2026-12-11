@@ -241,6 +241,11 @@ let
             "file" = "ThaumicHorizons-1.9.2.jar";
             "hash" = "sha512-TSw6y6eKKtNqyK22gvDV1cIrNuOPR0oxE+S0XkHoFmZoDIO9KtIMn1Vql5Qfx4Uw07v/l+3Dc21V36CjSAD7qQ==";
         };
+        _1GY1PukE = {
+            "id" = "1GY1PukE";
+            "file" = "ThaumicHorizons-1.9.3.jar";
+            "hash" = "sha512-LuIiDOeXY+v4jj/R4FPTOo/WrWi+xNy70OrrZMkNvMz3WR7cQm/IfxyxuKbPv/k0QeJkmwNdLG+cNGuJEcRbiw==";
+        };
     in {
         "Hmg5SE1K" = _Hmg5SE1K;
         "p5zpAgDj" = _p5zpAgDj;
@@ -290,7 +295,8 @@ let
         "mahoxdRH" = _mahoxdRH;
         "IOgc9ii3" = _IOgc9ii3;
         "sKQnTn2a" = _sKQnTn2a;
-        "forge-1.7.10" = _sKQnTn2a;
+        "1GY1PukE" = _1GY1PukE;
+        "forge-1.7.10" = _1GY1PukE;
         "pkg-1.3.2" = _Hmg5SE1K;
         "pkg-1.3.4" = _p5zpAgDj;
         "pkg-1.3.5" = _4v2m9MXY;
@@ -339,7 +345,8 @@ let
         "pkg-1.9.0" = _mahoxdRH;
         "pkg-1.9.1" = _IOgc9ii3;
         "pkg-1.9.2" = _sKQnTn2a;
-        "default" = _sKQnTn2a;
+        "pkg-1.9.3" = _1GY1PukE;
+        "default" = _1GY1PukE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thaumic-horizons";

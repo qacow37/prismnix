@@ -171,6 +171,16 @@ let
             "file" = "easy-install-neoforge-1.2.0.jar";
             "hash" = "sha512-3lV4jdOwII/Or1nWDmT+YOvqgzebUpvHfnzXn2HZBkWV2DDY2gOQWzKSj8gkQ5wkfVGMzYWf5aHC4tyvSbxipg==";
         };
+        _zWE84adb = {
+            "id" = "zWE84adb";
+            "file" = "easy-install-fabric-1.2.1.jar";
+            "hash" = "sha512-BO+hnM9mwModXzyXMboHVukp7BuLyqB8sTl1Zv+mUoh1BQvoq6VB/0DV86A8rYQeqvJPxEf7kn27cYXvSqVFgQ==";
+        };
+        _c4DHvEN8 = {
+            "id" = "c4DHvEN8";
+            "file" = "easy-install-neoforge-1.2.1.jar";
+            "hash" = "sha512-D8RRFxMsbjIpfcbB2ESrhth80HDPopDUFrxhISK2r67FmvN/A2N44xM32g750U4jE4kX4HGZKbbmrr7JbsW8Cg==";
+        };
     in {
         "kiJpFJJJ" = _kiJpFJJJ;
         "AwV7h7Fi" = _AwV7h7Fi;
@@ -206,6 +216,8 @@ let
         "Ypex1ddu" = _Ypex1ddu;
         "uYDQa4nU" = _uYDQa4nU;
         "jQrlEVUR" = _jQrlEVUR;
+        "zWE84adb" = _zWE84adb;
+        "c4DHvEN8" = _c4DHvEN8;
         "fabric-1.21.2" = _kiJpFJJJ;
         "fabric-1.21.3" = _kiJpFJJJ;
         "fabric-1.21.4" = _CYru1lLl;
@@ -222,6 +234,7 @@ let
         "fabric-26.1.2" = _Eol9KO24;
         "fabric-26.2" = _cHgDcPCZ;
         "fabric-26.3" = _uYDQa4nU;
+        "fabric-26.4" = _zWE84adb;
         "quilt-1.21.2" = _kiJpFJJJ;
         "quilt-1.21.3" = _kiJpFJJJ;
         "quilt-1.21.4" = _CYru1lLl;
@@ -238,6 +251,7 @@ let
         "quilt-26.1.2" = _Eol9KO24;
         "quilt-26.2" = _cHgDcPCZ;
         "quilt-26.3" = _uYDQa4nU;
+        "quilt-26.4" = _zWE84adb;
         "neoforge-1.21.4" = _IDYiLMNS;
         "neoforge-1.21.5" = _jSTXMA0E;
         "neoforge-1.21.6" = _mdBtuNRi;
@@ -251,6 +265,7 @@ let
         "neoforge-26.1.2" = _Pek28zSe;
         "neoforge-26.2" = _3GRvBt6u;
         "neoforge-26.3" = _jQrlEVUR;
+        "neoforge-26.4" = _c4DHvEN8;
         "pkg-1.0.0" = _kiJpFJJJ;
         "pkg-1.0.1" = _AwV7h7Fi;
         "pkg-1.1.0" = _9tp53OfR;
@@ -268,7 +283,8 @@ let
         "pkg-1.1.12" = _vkqjvITD;
         "pkg-1.1.13" = _Ypex1ddu;
         "pkg-1.2.0" = _jQrlEVUR;
-        "default" = _jQrlEVUR;
+        "pkg-1.2.1" = _c4DHvEN8;
+        "default" = _c4DHvEN8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-install";

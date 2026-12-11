@@ -371,6 +371,11 @@ let
             "file" = "replantingcrops-26.1.2-5.7.jar";
             "hash" = "sha512-Za8k5HZHoWZHFaZFfkLeDFglKmJXyfa/+7NoDzdUt9N7Y/KkcdYWiVM0qPluIurlkecvP8X6k5PnOdGr5UdpJg==";
         };
+        _351sYf8g = {
+            "id" = "351sYf8g";
+            "file" = "replantingcrops-26.4.0-5.7.jar";
+            "hash" = "sha512-VAz0ABUwtK8mNsaIXLMsN4QDqZpgBvyHVbG082uo7nJux96YA1wFNTtB9R4fwcHyW2MAkfH5Z7G3rJ5L1Xtemg==";
+        };
     in {
         "WBPZadAh" = _WBPZadAh;
         "cdwNV3QA" = _cdwNV3QA;
@@ -446,6 +451,7 @@ let
         "ubfiNYOw" = _ubfiNYOw;
         "rTb70pLv" = _rTb70pLv;
         "dP8UQjXi" = _dP8UQjXi;
+        "351sYf8g" = _351sYf8g;
         "fabric-1.16.5" = _U3vcTUbs;
         "fabric-1.18.2" = _kagOKGGw;
         "fabric-1.19.2" = _EYBDB7U3;
@@ -475,6 +481,7 @@ let
         "fabric-26.1.2" = _dP8UQjXi;
         "fabric-26.2" = _ubfiNYOw;
         "fabric-26.3" = _rTb70pLv;
+        "fabric-26.4" = _351sYf8g;
         "forge-1.16.5" = _4MVXzLho;
         "forge-1.18.2" = _kagOKGGw;
         "forge-1.19.2" = _EYBDB7U3;
@@ -502,6 +509,7 @@ let
         "forge-26.1.2" = _dP8UQjXi;
         "forge-26.2" = _ubfiNYOw;
         "forge-26.3" = _rTb70pLv;
+        "forge-26.4" = _351sYf8g;
         "quilt-1.18.2" = _kagOKGGw;
         "quilt-1.19.2" = _EYBDB7U3;
         "quilt-1.19.3" = _xsuDTBd6;
@@ -530,6 +538,7 @@ let
         "quilt-26.1.2" = _dP8UQjXi;
         "quilt-26.2" = _ubfiNYOw;
         "quilt-26.3" = _rTb70pLv;
+        "quilt-26.4" = _351sYf8g;
         "neoforge-1.20.2" = _VCyff53J;
         "neoforge-1.20.1" = _hAWmm6tM;
         "neoforge-1.20.3" = _N7hcvnrd;
@@ -553,6 +562,7 @@ let
         "neoforge-26.1.2" = _dP8UQjXi;
         "neoforge-26.2" = _ubfiNYOw;
         "neoforge-26.3" = _rTb70pLv;
+        "neoforge-26.4" = _351sYf8g;
         "pkg-1.16.5-2.9-fabric" = _WBPZadAh;
         "pkg-1.18.2-2.9-fabric" = _cdwNV3QA;
         "pkg-1.19.2-3.1-fabric" = _il04qa3y;
@@ -627,7 +637,8 @@ let
         "pkg-26.2.0-5.7-fabric+forge+neo" = _ubfiNYOw;
         "pkg-26.3.0-5.7-fabric+forge+neo" = _rTb70pLv;
         "pkg-26.1.2-5.7-fabric+forge+neo" = _dP8UQjXi;
-        "default" = _dP8UQjXi;
+        "pkg-26.4.0-5.7-fabric+forge+neo" = _351sYf8g;
+        "default" = _351sYf8g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "replanting-crops";

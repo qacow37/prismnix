@@ -96,6 +96,11 @@ let
             "file" = "scripts-chunk-loaders-mc26.3-0.12.0.jar";
             "hash" = "sha512-2iGhofu8Jqs71BLhkE0745gW1bW+BISenBBJkmtmZ4DkgHAK+7f4GHLiswKMAzeillDqL+H5vN9P+Dd/uiIUyQ==";
         };
+        _PsTXRtr4 = {
+            "id" = "PsTXRtr4";
+            "file" = "scripts-chunk-loaders-mc26.4-0.13.0.jar";
+            "hash" = "sha512-vbRnPYGloUy+cKtKNdcSAt8f7BtS8xbfMa9GCz0v4wufcUU2k5JiyHwCrL1LgA7XHhqjAnftwfQLrnwxZUbsmQ==";
+        };
     in {
         "akYx4Eqr" = _akYx4Eqr;
         "7ralYtvR" = _7ralYtvR;
@@ -116,6 +121,7 @@ let
         "B71MCQDo" = _B71MCQDo;
         "586WV8GE" = _586WV8GE;
         "U3XqTRGk" = _U3XqTRGk;
+        "PsTXRtr4" = _PsTXRtr4;
         "fabric-1.19.4" = _akYx4Eqr;
         "fabric-1.20" = _7ralYtvR;
         "fabric-1.20.1" = _v6LUNHDK;
@@ -132,6 +138,7 @@ let
         "fabric-26.1.2" = _B71MCQDo;
         "fabric-26.2" = _586WV8GE;
         "fabric-26.3" = _U3XqTRGk;
+        "fabric-26.4" = _PsTXRtr4;
         "pkg-mc1.19.4-0.1.1" = _akYx4Eqr;
         "pkg-mc1.20-0.2.0" = _7ralYtvR;
         "pkg-mc1.20.1-0.2.1" = _v6LUNHDK;
@@ -151,7 +158,8 @@ let
         "pkg-mc26.1.2-0.10.1" = _B71MCQDo;
         "pkg-mc26.2-0.11.0" = _586WV8GE;
         "pkg-mc26.3-0.12.0" = _U3XqTRGk;
-        "default" = _U3XqTRGk;
+        "pkg-mc26.4-0.13.0" = _PsTXRtr4;
+        "default" = _PsTXRtr4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scripts-chunk-loaders";

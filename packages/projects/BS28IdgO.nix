@@ -101,6 +101,11 @@ let
             "file" = "fabric-elytra-autopilot-26.3-3.8.3.jar";
             "hash" = "sha512-SLeMXFn3L5FAM9zch/CNCfn513ojfyrU8oGpjmjODBNJt8pE58S/qKzjiio+WhMx8Vbt5GtI5ZshY+lvB+ZkGw==";
         };
+        _fFrSdjdq = {
+            "id" = "fFrSdjdq";
+            "file" = "fabric-elytra-autopilot-26.4-3.8.4.jar";
+            "hash" = "sha512-X19Ovtse20rdoD8wZ4ycqeEEUmSGu/0OPeAXABSmvOqj80FXBVo2nmmuRYqFBoB5TWd0bFpPKRInCbzlBSfkhQ==";
+        };
     in {
         "HY4WwwwD" = _HY4WwwwD;
         "1IpQ5F6M" = _1IpQ5F6M;
@@ -122,6 +127,7 @@ let
         "I08akRDL" = _I08akRDL;
         "8KvUAXQK" = _8KvUAXQK;
         "SqIPrEDS" = _SqIPrEDS;
+        "fFrSdjdq" = _fFrSdjdq;
         "fabric-1.21" = _1IpQ5F6M;
         "fabric-1.21.1" = _1IpQ5F6M;
         "fabric-1.21.4" = _DdmlpN19;
@@ -137,6 +143,7 @@ let
         "fabric-26.1.2" = _SJgaoiIq;
         "fabric-26.2" = _3Sv7n7N0;
         "fabric-26.3" = _SqIPrEDS;
+        "fabric-26.4" = _fFrSdjdq;
         "pkg-3.0.0" = _HY4WwwwD;
         "pkg-3.0.1" = _1IpQ5F6M;
         "pkg-3.1.0" = _fBzK2Jr9;
@@ -156,7 +163,8 @@ let
         "pkg-3.8.1" = _I08akRDL;
         "pkg-3.8.2" = _8KvUAXQK;
         "pkg-3.8.3" = _SqIPrEDS;
-        "default" = _SqIPrEDS;
+        "pkg-3.8.4" = _fFrSdjdq;
+        "default" = _fFrSdjdq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-autopilot";

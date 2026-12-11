@@ -396,6 +396,11 @@ let
             "file" = "followersteleporttoo-26.1.2-3.2.jar";
             "hash" = "sha512-jrpi6el9YKP41YC6gDZkIaPXSvOpzo55Wbc4RwqCKwPucRjhdLa8+SwBJpoeYP5SpdmwmCpiD8Z5VVCPUnVB1g==";
         };
+        _GXMa8ohd = {
+            "id" = "GXMa8ohd";
+            "file" = "followersteleporttoo-26.4.0-3.2.jar";
+            "hash" = "sha512-jrqtykjpPTkpSAJqAsv2LOPKopQURUc3LStikl43ExUeTQ3+x4DaSp+afuQ8igplKNlmUa+fF2Bev1EMWPGtCg==";
+        };
     in {
         "Gt89yv3M" = _Gt89yv3M;
         "177jUkPo" = _177jUkPo;
@@ -476,6 +481,7 @@ let
         "Ej8UCP3O" = _Ej8UCP3O;
         "aEPnGv0z" = _aEPnGv0z;
         "iHEOErWH" = _iHEOErWH;
+        "GXMa8ohd" = _GXMa8ohd;
         "fabric-1.16.5" = _msO5v19x;
         "fabric-1.18.2" = _B5VJgwIH;
         "fabric-1.19.2" = _G82Q4jHK;
@@ -505,6 +511,7 @@ let
         "fabric-26.1.2" = _iHEOErWH;
         "fabric-26.2" = _Ej8UCP3O;
         "fabric-26.3" = _aEPnGv0z;
+        "fabric-26.4" = _GXMa8ohd;
         "forge-1.16.5" = _kSXEhXi3;
         "forge-1.18.2" = _B5VJgwIH;
         "forge-1.19.2" = _G82Q4jHK;
@@ -532,6 +539,7 @@ let
         "forge-26.1.2" = _iHEOErWH;
         "forge-26.2" = _Ej8UCP3O;
         "forge-26.3" = _aEPnGv0z;
+        "forge-26.4" = _GXMa8ohd;
         "quilt-1.18.2" = _B5VJgwIH;
         "quilt-1.19.2" = _G82Q4jHK;
         "quilt-1.19.3" = _gYZjPD8V;
@@ -560,6 +568,7 @@ let
         "quilt-26.1.2" = _iHEOErWH;
         "quilt-26.2" = _Ej8UCP3O;
         "quilt-26.3" = _aEPnGv0z;
+        "quilt-26.4" = _GXMa8ohd;
         "neoforge-1.20.2" = _eY4wHKnq;
         "neoforge-1.20.1" = _ooG4RG25;
         "neoforge-1.20.3" = _bD4dplAm;
@@ -583,6 +592,7 @@ let
         "neoforge-26.1.2" = _iHEOErWH;
         "neoforge-26.2" = _Ej8UCP3O;
         "neoforge-26.3" = _aEPnGv0z;
+        "neoforge-26.4" = _GXMa8ohd;
         "pkg-1.16.5-1.0-fabric" = _Gt89yv3M;
         "pkg-1.18.2-1.0-fabric" = _177jUkPo;
         "pkg-1.19.2-1.0-fabric" = _mFMm99WT;
@@ -662,7 +672,8 @@ let
         "pkg-26.2.0-3.2-fabric+forge+neo" = _Ej8UCP3O;
         "pkg-26.3.0-3.2-fabric+forge+neo" = _aEPnGv0z;
         "pkg-26.1.2-3.2-fabric+forge+neo" = _iHEOErWH;
-        "default" = _iHEOErWH;
+        "pkg-26.4.0-3.2-fabric+forge+neo" = _GXMa8ohd;
+        "default" = _GXMa8ohd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "followers-teleport-too";

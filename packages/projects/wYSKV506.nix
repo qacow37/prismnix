@@ -121,6 +121,46 @@ let
             "file" = "screenshot_overhaul-0.2.3-26.3-neoforge.jar";
             "hash" = "sha512-P/sFoM3na2WKCc+yOY/XVPBpchPg5vgsLjekVhoFGkMCJ5J+s4xyv5s/Ri8c2IbCimZgIoJKu/8ly7LcHm38Yg==";
         };
+        _VFLMDdkw = {
+            "id" = "VFLMDdkw";
+            "file" = "screenshot_overhaul-0.2.4-26.1-neoforge.jar";
+            "hash" = "sha512-58nwizrAPKypPIShYPzvlJK1H+BvOD9RSqgIndFXqV/PUxOMdUw9Xlhv2Fge3/OtYFku6p90BJTEWmqCFAxX8g==";
+        };
+        _A21c863f = {
+            "id" = "A21c863f";
+            "file" = "screenshot_overhaul-0.2.4-26.1-fabric.jar";
+            "hash" = "sha512-fzld4vMq26bRFP6fwmsbbaHuFwZc9b6BKvOd98Xtek1o1pDllhKMVrIyhag2H3O1ULcot8C4DdvDo0AqRrTpRA==";
+        };
+        _HR1zWCJg = {
+            "id" = "HR1zWCJg";
+            "file" = "screenshot_overhaul-0.2.4-26.2-neoforge.jar";
+            "hash" = "sha512-zzB/5rVOjjauTkaovog5TrryiX396UXsHEsz9oowJ9GwiBG/U/0TFaNWcWxtkFH7elwmyClxmQBQ79H4M4CsOQ==";
+        };
+        _Y4ru2msX = {
+            "id" = "Y4ru2msX";
+            "file" = "screenshot_overhaul-0.2.4-26.2-fabric.jar";
+            "hash" = "sha512-8zSgMLv4qp0Cw4WCRa2N52y/AdfMstlqvTu8T11Z2YRqfeh+o1XVG3NsDHB2UfN/yG0sGbJwBlpU+ECkrTcdXQ==";
+        };
+        _TGcauBzi = {
+            "id" = "TGcauBzi";
+            "file" = "screenshot_overhaul-0.2.4-26.3-neoforge.jar";
+            "hash" = "sha512-biIzZyyvHod5UiQ/bvh8U3qRlT3zQ23gGB7xMdbrDt9ZdEXLoNlY1Y2uDKzU1MET1OQP6p1D1OPSYeKzSMI1Dw==";
+        };
+        _E7XoaCGt = {
+            "id" = "E7XoaCGt";
+            "file" = "screenshot_overhaul-0.2.4-26.3-fabric.jar";
+            "hash" = "sha512-wfeLB6zG5zWNEbftH4bdk1buOuy0/KJL12x3FizKhsDMJzZqDSmzi2BXycDNhYRyJCBuepa8+Ezd1UWz28HimQ==";
+        };
+        _UJ9VGGPP = {
+            "id" = "UJ9VGGPP";
+            "file" = "screenshot_overhaul-0.2.4-26.4-neoforge.jar";
+            "hash" = "sha512-PXO6tE3RquWgN8EyTtqaWjyJWnRzz8B10ZQAW3KeE0/sC+EAz63i2ukOM48B6tzVK5OjANVLLqH0IXuxfUhSJw==";
+        };
+        _F9NhmCgK = {
+            "id" = "F9NhmCgK";
+            "file" = "screenshot_overhaul-0.2.4-26.4-fabric.jar";
+            "hash" = "sha512-pJrbKodg7Ajrm13pHfkiDK/R894GeyPWl0WX33eB7dOMBYj2YBaPBgrq5ObSeVDELlOwRZOVewduxoR+ItE42Q==";
+        };
     in {
         "9NZoiRR1" = _9NZoiRR1;
         "anIB1FET" = _anIB1FET;
@@ -146,16 +186,26 @@ let
         "H592Npj8" = _H592Npj8;
         "YtMiDBDQ" = _YtMiDBDQ;
         "385B2JIE" = _385B2JIE;
-        "fabric-26.1" = _cgT099Ke;
-        "fabric-26.1.1" = _cgT099Ke;
-        "fabric-26.1.2" = _cgT099Ke;
-        "fabric-26.2" = _H592Npj8;
-        "fabric-26.3" = _YtMiDBDQ;
-        "neoforge-26.1" = _Xod14Siu;
-        "neoforge-26.1.1" = _Xod14Siu;
-        "neoforge-26.1.2" = _Xod14Siu;
-        "neoforge-26.2" = _lyfkhmUn;
-        "neoforge-26.3" = _385B2JIE;
+        "VFLMDdkw" = _VFLMDdkw;
+        "A21c863f" = _A21c863f;
+        "HR1zWCJg" = _HR1zWCJg;
+        "Y4ru2msX" = _Y4ru2msX;
+        "TGcauBzi" = _TGcauBzi;
+        "E7XoaCGt" = _E7XoaCGt;
+        "UJ9VGGPP" = _UJ9VGGPP;
+        "F9NhmCgK" = _F9NhmCgK;
+        "fabric-26.1" = _A21c863f;
+        "fabric-26.1.1" = _A21c863f;
+        "fabric-26.1.2" = _A21c863f;
+        "fabric-26.2" = _Y4ru2msX;
+        "fabric-26.3" = _E7XoaCGt;
+        "fabric-26.4" = _F9NhmCgK;
+        "neoforge-26.1" = _VFLMDdkw;
+        "neoforge-26.1.1" = _VFLMDdkw;
+        "neoforge-26.1.2" = _VFLMDdkw;
+        "neoforge-26.2" = _HR1zWCJg;
+        "neoforge-26.3" = _TGcauBzi;
+        "neoforge-26.4" = _UJ9VGGPP;
         "pkg-0.1-26.1" = _anIB1FET;
         "pkg-0.1-26.2" = _qCTcMsEN;
         "pkg-0.2-26.1" = _nkkpGjoq;
@@ -168,7 +218,11 @@ let
         "pkg-0.2.3-26.1" = _Xod14Siu;
         "pkg-0.2.3-26.2" = _H592Npj8;
         "pkg-0.2.3-26.3" = _385B2JIE;
-        "default" = _385B2JIE;
+        "pkg-0.2.4-26.1" = _A21c863f;
+        "pkg-0.2.4-26.2" = _Y4ru2msX;
+        "pkg-0.2.4-26.3" = _E7XoaCGt;
+        "pkg-0.2.4-26.4" = _F9NhmCgK;
+        "default" = _F9NhmCgK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "screenshot-overhaul";

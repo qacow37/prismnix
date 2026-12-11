@@ -396,6 +396,11 @@ let
             "file" = "justplayerheads-26.1.2-4.5.jar";
             "hash" = "sha512-8wRWndy3Sb6JhygyA4pRgQ88H5DgkgpMTfrvTFcaQFPYjMZKoBX2k4CGIsJluEiyyAg4/nt3DyXYf6Ch8oXa1Q==";
         };
+        _lF7bEBpZ = {
+            "id" = "lF7bEBpZ";
+            "file" = "justplayerheads-26.4.0-4.5.jar";
+            "hash" = "sha512-mm/RKRXRQmVeW0MZXHe+I/SwptZSoYelfVVdJZ8+kuEX4jwzGMHURMS/TQ+Rr4+vqJVRx2KvkwiaG1oDr4hZbA==";
+        };
     in {
         "IJDK1DB2" = _IJDK1DB2;
         "Whpe42Rj" = _Whpe42Rj;
@@ -476,6 +481,7 @@ let
         "ghDpHy5n" = _ghDpHy5n;
         "6OLPhNHu" = _6OLPhNHu;
         "dioV3bsR" = _dioV3bsR;
+        "lF7bEBpZ" = _lF7bEBpZ;
         "fabric-1.16.5" = _dV0kt551;
         "fabric-1.18.2" = _C95xto2U;
         "fabric-1.19.2" = _cA7V7gzZ;
@@ -505,6 +511,7 @@ let
         "fabric-26.1.2" = _dioV3bsR;
         "fabric-26.2" = _ghDpHy5n;
         "fabric-26.3" = _6OLPhNHu;
+        "fabric-26.4" = _lF7bEBpZ;
         "forge-1.16.5" = _caXnuq99;
         "forge-1.18.2" = _C95xto2U;
         "forge-1.19.2" = _cA7V7gzZ;
@@ -532,6 +539,7 @@ let
         "forge-26.1.2" = _dioV3bsR;
         "forge-26.2" = _ghDpHy5n;
         "forge-26.3" = _6OLPhNHu;
+        "forge-26.4" = _lF7bEBpZ;
         "quilt-1.18.2" = _C95xto2U;
         "quilt-1.19.2" = _cA7V7gzZ;
         "quilt-1.19.3" = _AMTKG9hs;
@@ -560,6 +568,7 @@ let
         "quilt-26.1.2" = _dioV3bsR;
         "quilt-26.2" = _ghDpHy5n;
         "quilt-26.3" = _6OLPhNHu;
+        "quilt-26.4" = _lF7bEBpZ;
         "neoforge-1.20.2" = _G0TgoK3R;
         "neoforge-1.20.1" = _JpYMby3z;
         "neoforge-1.20.3" = _C8oQrb0M;
@@ -583,6 +592,7 @@ let
         "neoforge-26.1.2" = _dioV3bsR;
         "neoforge-26.2" = _ghDpHy5n;
         "neoforge-26.3" = _6OLPhNHu;
+        "neoforge-26.4" = _lF7bEBpZ;
         "pkg-1.16.5-2.3-fabric" = _IJDK1DB2;
         "pkg-1.18.2-2.3-fabric" = _Whpe42Rj;
         "pkg-1.19.2-2.4-fabric" = _FxJ1eo1X;
@@ -662,7 +672,8 @@ let
         "pkg-26.2.0-4.5-fabric+forge+neo" = _ghDpHy5n;
         "pkg-26.3.0-4.5-fabric+forge+neo" = _6OLPhNHu;
         "pkg-26.1.2-4.5-fabric+forge+neo" = _dioV3bsR;
-        "default" = _dioV3bsR;
+        "pkg-26.4.0-4.5-fabric+forge+neo" = _lF7bEBpZ;
+        "default" = _lF7bEBpZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-player-heads";

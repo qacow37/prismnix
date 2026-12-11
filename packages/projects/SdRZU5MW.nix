@@ -96,6 +96,16 @@ let
             "file" = "nies-british-weather-1.5.1.jar";
             "hash" = "sha512-62rjT5kDBZqkdOb0MrGxj8YOjVq1m7y9oqG1Pz9f96gi5w97HbCyrGB8o53R6on8X2PmbGPZhx+llP8Pf2hrxg==";
         };
+        _RD7qS5Cx = {
+            "id" = "RD7qS5Cx";
+            "file" = "Nie's British Weather 26.3 - 26.4.zip";
+            "hash" = "sha512-ZiI4me+VhXMp/J49KuX6NCmOW/l6TvSFI6aMIY4qqfUex4q7OcaDBV/sXOqqkf3vwIn0rpphRX1jj33Z2TEtDg==";
+        };
+        _awXwW4wD = {
+            "id" = "awXwW4wD";
+            "file" = "nies-british-weather-1.5.2.jar";
+            "hash" = "sha512-2F2l424Lm3hldftA2Hg9WUgxo+e6gEm4OVUyH6zjmEo/pO+1VbaYiJK2Fpc/irwZi1eN9yhBkRXnvJZYPP9krQ==";
+        };
     in {
         "c9xdM7wH" = _c9xdM7wH;
         "60wy1Ovq" = _60wy1Ovq;
@@ -116,6 +126,8 @@ let
         "7F6xJJOE" = _7F6xJJOE;
         "KS3uLcTx" = _KS3uLcTx;
         "Bhe8v6PL" = _Bhe8v6PL;
+        "RD7qS5Cx" = _RD7qS5Cx;
+        "awXwW4wD" = _awXwW4wD;
         "datapack-1.21" = _WJayNwL4;
         "datapack-1.21.1" = _WJayNwL4;
         "datapack-1.15" = _jtM6WbIR;
@@ -179,7 +191,8 @@ let
         "datapack-26.1" = _ivmfbfiZ;
         "datapack-26.1.1" = _ivmfbfiZ;
         "datapack-26.1.2" = _ivmfbfiZ;
-        "datapack-26.3" = _KS3uLcTx;
+        "datapack-26.3" = _RD7qS5Cx;
+        "datapack-26.4" = _RD7qS5Cx;
         "fabric-1.15" = _3DQyzJFE;
         "fabric-1.15.1" = _3DQyzJFE;
         "fabric-1.15.2" = _3DQyzJFE;
@@ -219,7 +232,8 @@ let
         "fabric-26.1" = _7F6xJJOE;
         "fabric-26.1.1" = _7F6xJJOE;
         "fabric-26.1.2" = _7F6xJJOE;
-        "fabric-26.3" = _Bhe8v6PL;
+        "fabric-26.3" = _awXwW4wD;
+        "fabric-26.4" = _awXwW4wD;
         "forge-1.15" = _3DQyzJFE;
         "forge-1.15.1" = _3DQyzJFE;
         "forge-1.15.2" = _3DQyzJFE;
@@ -259,7 +273,8 @@ let
         "forge-26.1" = _7F6xJJOE;
         "forge-26.1.1" = _7F6xJJOE;
         "forge-26.1.2" = _7F6xJJOE;
-        "forge-26.3" = _Bhe8v6PL;
+        "forge-26.3" = _awXwW4wD;
+        "forge-26.4" = _awXwW4wD;
         "neoforge-1.15" = _3DQyzJFE;
         "neoforge-1.15.1" = _3DQyzJFE;
         "neoforge-1.15.2" = _3DQyzJFE;
@@ -299,7 +314,8 @@ let
         "neoforge-26.1" = _7F6xJJOE;
         "neoforge-26.1.1" = _7F6xJJOE;
         "neoforge-26.1.2" = _7F6xJJOE;
-        "neoforge-26.3" = _Bhe8v6PL;
+        "neoforge-26.3" = _awXwW4wD;
+        "neoforge-26.4" = _awXwW4wD;
         "quilt-1.15" = _3DQyzJFE;
         "quilt-1.15.1" = _3DQyzJFE;
         "quilt-1.15.2" = _3DQyzJFE;
@@ -339,7 +355,8 @@ let
         "quilt-26.1" = _7F6xJJOE;
         "quilt-26.1.1" = _7F6xJJOE;
         "quilt-26.1.2" = _7F6xJJOE;
-        "quilt-26.3" = _Bhe8v6PL;
+        "quilt-26.3" = _awXwW4wD;
+        "quilt-26.4" = _awXwW4wD;
         "pkg-1.0" = _c9xdM7wH;
         "pkg-1.1" = _60wy1Ovq;
         "pkg-1.2" = _xvvsvg5O;
@@ -353,7 +370,9 @@ let
         "pkg-1.5+mod" = _7F6xJJOE;
         "pkg-1.5.1" = _KS3uLcTx;
         "pkg-1.5.1+mod" = _Bhe8v6PL;
-        "default" = _Bhe8v6PL;
+        "pkg-1.5.2" = _RD7qS5Cx;
+        "pkg-1.5.2+mod" = _awXwW4wD;
+        "default" = _awXwW4wD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nies-british-weather";

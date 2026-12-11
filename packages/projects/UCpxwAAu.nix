@@ -926,6 +926,11 @@ let
             "file" = "bigsignwriter-3.1.1+26.3.jar";
             "hash" = "sha512-t+S260f5z7YVX00CRe2dZutxbaP2xWqIQEYM3PfccjMR0rMY014AZbifJhlmTBzwlEUzR6h755BSCjv8NJboSw==";
         };
+        _l9FVHiKc = {
+            "id" = "l9FVHiKc";
+            "file" = "bigsignwriter-3.1.2+26.4.jar";
+            "hash" = "sha512-6kUyY2bWDnXAnJevL5AZ1D3JImsfEJvq48DJOS3gNf9fRbcCebRgHRrwmVUVOsNJw4i53qmKImdNUZV5F2PRkA==";
+        };
     in {
         "ermd4WCx" = _ermd4WCx;
         "In0Ygj23" = _In0Ygj23;
@@ -1112,6 +1117,7 @@ let
         "ICxGmSij" = _ICxGmSij;
         "2LVlw5ct" = _2LVlw5ct;
         "ics7z6RR" = _ics7z6RR;
+        "l9FVHiKc" = _l9FVHiKc;
         "fabric-1.20" = _N7BiVkDy;
         "fabric-1.20.1" = _N7BiVkDy;
         "fabric-1.20.2" = _N7BiVkDy;
@@ -1137,6 +1143,7 @@ let
         "fabric-26.1.1" = _2LVlw5ct;
         "fabric-26.1.2" = _2LVlw5ct;
         "fabric-26.3" = _ics7z6RR;
+        "fabric-26.4" = _l9FVHiKc;
         "forge-1.20" = _Dot8eOwj;
         "forge-1.20.1" = _wqlaxhze;
         "neoforge-1.21" = _1we2h27T;
@@ -1155,6 +1162,7 @@ let
         "neoforge-26.1.1" = _2LVlw5ct;
         "neoforge-26.1.2" = _2LVlw5ct;
         "neoforge-26.3" = _ics7z6RR;
+        "neoforge-26.4" = _l9FVHiKc;
         "pkg-1.0+1.20" = _ermd4WCx;
         "pkg-1.0+1.21" = _In0Ygj23;
         "pkg-1.0+1.21.2" = _opcuGlMq;
@@ -1340,7 +1348,8 @@ let
         "pkg-3.1.1+1.21.11-fabric" = _ICxGmSij;
         "pkg-3.1.1+26.1" = _2LVlw5ct;
         "pkg-3.1.1+26.3" = _ics7z6RR;
-        "default" = _ics7z6RR;
+        "pkg-3.1.2+26.4" = _l9FVHiKc;
+        "default" = _l9FVHiKc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bigsignwriter";

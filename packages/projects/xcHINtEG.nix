@@ -836,6 +836,16 @@ let
             "file" = "awakened-1.25.7+1.21.1.jar";
             "hash" = "sha512-W1H/3DccKq/C6sFzQuzxWFjfcAw98vmbf48vKERVPNHnTRf5WW1dkjncMUZlJtmREgyoSKefihEwgJpmb4Aq7w==";
         };
+        _GunbmoW4 = {
+            "id" = "GunbmoW4";
+            "file" = "awakened-1.25.11+1.21.1.jar";
+            "hash" = "sha512-5MIy/zMh+eWvoi7SzySOoB+i1S49OJB+/urq8YF/m04roPkmfFhQh+Iu2Rjdjc+KY0PTj4jPvDvHnIPx+NitJw==";
+        };
+        _wQY5ubbZ = {
+            "id" = "wQY5ubbZ";
+            "file" = "awakened-1.25.11+1.21.11.jar";
+            "hash" = "sha512-1eTDvVVMz3kEnL4OcUPQsh7gSXaB6W2g6ExRT+R5n52/P/+s8Pjw3Gj7UHhIF12WBzKfXUzUioReIcz+UA033w==";
+        };
     in {
         "w05CXVeZ" = _w05CXVeZ;
         "HdiEHc6q" = _HdiEHc6q;
@@ -1004,8 +1014,10 @@ let
         "64z1sqZ6" = _64z1sqZ6;
         "IPxfPkAI" = _IPxfPkAI;
         "GQm3hBjx" = _GQm3hBjx;
-        "neoforge-1.21.11" = _IPxfPkAI;
-        "neoforge-1.21.1" = _GQm3hBjx;
+        "GunbmoW4" = _GunbmoW4;
+        "wQY5ubbZ" = _wQY5ubbZ;
+        "neoforge-1.21.11" = _wQY5ubbZ;
+        "neoforge-1.21.1" = _GunbmoW4;
         "neoforge-1.21" = _8FIPskpc;
         "pkg-0.2.0" = _w05CXVeZ;
         "pkg-0.3.0" = _HdiEHc6q;
@@ -1093,7 +1105,8 @@ let
         "pkg-1.25.4" = _KPaCz1En;
         "pkg-1.25.5" = _64z1sqZ6;
         "pkg-1.25.7" = _GQm3hBjx;
-        "default" = _GQm3hBjx;
+        "pkg-1.25.11" = _wQY5ubbZ;
+        "default" = _wQY5ubbZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-awakening";

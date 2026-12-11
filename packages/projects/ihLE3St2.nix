@@ -51,6 +51,16 @@ let
             "file" = "minecraft-but-jumping-enchants-1.1.0.jar";
             "hash" = "sha512-79u4kdvyUZdUvh7pZpiLf1j4dr8vPeWiUPK7wdDBMvQcS6zfdWmFjT4B6JafPS/9ca4flJ1mhi89lKCf2pocNQ==";
         };
+        _J1g9QnOi = {
+            "id" = "J1g9QnOi";
+            "file" = "Jumping Enchants 1.2.0.zip";
+            "hash" = "sha512-L/TIPKyIClLpRW0I5Dj/1qT/AfFKirCN188nHNRTLGntUtCAY+VhxovnGDsKIhk9aN7qiXIgbKcLU+rTjOjZ8Q==";
+        };
+        _paRpCcgF = {
+            "id" = "paRpCcgF";
+            "file" = "minecraft-but-jumping-enchants-1.2.0.jar";
+            "hash" = "sha512-nNHpNK4a3e5zKzHlvuOwgo3Cca2taww41UdZdr0qJmUtu28VTnZ6PTGFcRJM/yzbHzLRNg7BoAKxgxDgUNtbUA==";
+        };
     in {
         "bEfSrKgC" = _bEfSrKgC;
         "elL434Oe" = _elL434Oe;
@@ -62,29 +72,35 @@ let
         "vbDe4s4Q" = _vbDe4s4Q;
         "6t5Dz2jD" = _6t5Dz2jD;
         "hso2tYJM" = _hso2tYJM;
+        "J1g9QnOi" = _J1g9QnOi;
+        "paRpCcgF" = _paRpCcgF;
         "datapack-26.1" = _acNlBWx9;
         "datapack-26.1.1" = _acNlBWx9;
         "datapack-26.1.2" = _acNlBWx9;
         "datapack-26.2" = _acNlBWx9;
         "datapack-26.3" = _6t5Dz2jD;
+        "datapack-26.4" = _J1g9QnOi;
         "fabric-1.21.11" = _elL434Oe;
         "fabric-26.1" = _vbDe4s4Q;
         "fabric-26.1.1" = _vbDe4s4Q;
         "fabric-26.1.2" = _vbDe4s4Q;
         "fabric-26.2" = _vbDe4s4Q;
         "fabric-26.3" = _hso2tYJM;
+        "fabric-26.4" = _paRpCcgF;
         "forge-1.21.11" = _elL434Oe;
         "forge-26.1" = _vbDe4s4Q;
         "forge-26.1.1" = _vbDe4s4Q;
         "forge-26.1.2" = _vbDe4s4Q;
         "forge-26.2" = _vbDe4s4Q;
         "forge-26.3" = _hso2tYJM;
+        "forge-26.4" = _paRpCcgF;
         "neoforge-1.21.11" = _elL434Oe;
         "neoforge-26.1" = _vbDe4s4Q;
         "neoforge-26.1.1" = _vbDe4s4Q;
         "neoforge-26.1.2" = _vbDe4s4Q;
         "neoforge-26.2" = _vbDe4s4Q;
         "neoforge-26.3" = _hso2tYJM;
+        "neoforge-26.4" = _paRpCcgF;
         "pkg-1.0.0" = _elL434Oe;
         "pkg-1.0.1" = _pDpJlF8f;
         "pkg-1.0.1+mod" = _4dRP3IJL;
@@ -94,7 +110,9 @@ let
         "pkg-1.0.3+mod" = _vbDe4s4Q;
         "pkg-1.1.0" = _6t5Dz2jD;
         "pkg-1.1.0+mod" = _hso2tYJM;
-        "default" = _hso2tYJM;
+        "pkg-1.2.0" = _J1g9QnOi;
+        "pkg-1.2.0+mod" = _paRpCcgF;
+        "default" = _paRpCcgF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecraft-but-jumping-enchants";

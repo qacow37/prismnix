@@ -206,6 +206,26 @@ let
             "file" = "twilight_lib-1.20.1-forge-dev261110a.jar";
             "hash" = "sha512-lKUS/roaPgyqJ0EPL+xCILBxeZX6Jm90rBPSxSouX3L5JyBoE9mmOiTL/4q5OwjlJ0vcuxtIsrplR436i0Vv7w==";
         };
+        _XSVZEBPY = {
+            "id" = "XSVZEBPY";
+            "file" = "twilight_lib-1.21.1-fabric-dev261210a.jar";
+            "hash" = "sha512-/1OA4TGJ8EoXjWu+bi4CA53hH2cfSIC+G+5g6WMsv4UChMgXQEJD4C4JGntxs2GVJrvddqxIh9j1Y3RreMmHtA==";
+        };
+        _FNIp8UD0 = {
+            "id" = "FNIp8UD0";
+            "file" = "twilight_lib-1.21.1-neoforge-dev261210a.jar";
+            "hash" = "sha512-MhXPZGwJIM6dtP7vJhdPYzLdkzhQgLAQdTFRTR9tJxqbw1METlFz+N3KOYL9BKKf5Cd4zxAxLsEeS1DzN9lRgQ==";
+        };
+        _WTm8d4QI = {
+            "id" = "WTm8d4QI";
+            "file" = "twilight_lib-1.20.1-fabric-dev261210a.jar";
+            "hash" = "sha512-H4hP0ac9hDTyCtt/Xabku2a7cN79eLJWu/qinoadoRhENBJqjBta/3l2d+pRj0/mFsW638dAU9dT9qRy2SeAew==";
+        };
+        _dUMnhKOI = {
+            "id" = "dUMnhKOI";
+            "file" = "twilight_lib-1.20.1-forge-dev261210a.jar";
+            "hash" = "sha512-y3aKd/m6tOgMIOMviKYo1FxObyKfrRVdZnYW0HukBQ92nasZfVstbdcLqxjSqJLrPZc8UEwFXcAMqGZUlsS2aA==";
+        };
     in {
         "mTTzkGUN" = _mTTzkGUN;
         "gKbVvOta" = _gKbVvOta;
@@ -248,15 +268,19 @@ let
         "Z6nqystm" = _Z6nqystm;
         "YdbkwhlY" = _YdbkwhlY;
         "GXHpB4T8" = _GXHpB4T8;
+        "XSVZEBPY" = _XSVZEBPY;
+        "FNIp8UD0" = _FNIp8UD0;
+        "WTm8d4QI" = _WTm8d4QI;
+        "dUMnhKOI" = _dUMnhKOI;
         "forge-1.19.2" = _U1e2aQCz;
         "forge-1.19.4" = _oZEUScCT;
-        "forge-1.20.1" = _GXHpB4T8;
-        "neoforge-1.20.1" = _GXHpB4T8;
+        "forge-1.20.1" = _dUMnhKOI;
+        "neoforge-1.20.1" = _dUMnhKOI;
         "neoforge-1.20.4" = _Sgc2CNxs;
         "neoforge-1.20.6" = _EELy1yjK;
-        "neoforge-1.21.1" = _Z6nqystm;
-        "fabric-1.20.1" = _YdbkwhlY;
-        "fabric-1.21.1" = _jow2QwqG;
+        "neoforge-1.21.1" = _FNIp8UD0;
+        "fabric-1.20.1" = _WTm8d4QI;
+        "fabric-1.21.1" = _XSVZEBPY;
         "pkg-1.1.0.0" = _njb7RYUf;
         "pkg-1.1.1.1" = _XoiesgbT;
         "pkg-dev251106a" = _BuMKS6kv;
@@ -269,7 +293,8 @@ let
         "pkg-dev260818a" = _q4lXmeYt;
         "pkg-dev260819a" = _CIhSyz3E;
         "pkg-dev261110a" = _GXHpB4T8;
-        "default" = _GXHpB4T8;
+        "pkg-dev261210a" = _dUMnhKOI;
+        "default" = _dUMnhKOI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "twilight-lib";

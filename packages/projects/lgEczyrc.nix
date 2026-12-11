@@ -321,6 +321,11 @@ let
             "file" = "fastercrouching-26.1.2-2.8.jar";
             "hash" = "sha512-qQbwSimGuojNZYDZe1xK5RAByll1G/8VfE0r+HfqpT39BKZb+BTocR40Ru2MizfK3RFr0Pu3aG307lK24eCIeA==";
         };
+        _ZM3XCcnS = {
+            "id" = "ZM3XCcnS";
+            "file" = "fastercrouching-26.4.0-2.8.jar";
+            "hash" = "sha512-GKh+sPGmeRKr2fFCrHgu+SqoA4wAJUCWk/pscZoPg1uFAieyXXRUqKotgsvSaAxYuID3W/qHrI+ToMu+44cY8g==";
+        };
     in {
         "I7zuHEER" = _I7zuHEER;
         "29PgR2rW" = _29PgR2rW;
@@ -386,6 +391,7 @@ let
         "avV6dKmh" = _avV6dKmh;
         "c5HCUo8i" = _c5HCUo8i;
         "Q3KcqcjW" = _Q3KcqcjW;
+        "ZM3XCcnS" = _ZM3XCcnS;
         "fabric-1.16.5" = _p3en8kuQ;
         "fabric-1.18.2" = _8w4juONg;
         "fabric-1.19.2" = _UhLT97u9;
@@ -415,6 +421,7 @@ let
         "fabric-26.1.2" = _Q3KcqcjW;
         "fabric-26.2" = _avV6dKmh;
         "fabric-26.3" = _c5HCUo8i;
+        "fabric-26.4" = _ZM3XCcnS;
         "forge-1.16.5" = _73aCbUrB;
         "forge-1.18.2" = _8w4juONg;
         "forge-1.19.2" = _UhLT97u9;
@@ -442,6 +449,7 @@ let
         "forge-26.1.2" = _Q3KcqcjW;
         "forge-26.2" = _avV6dKmh;
         "forge-26.3" = _c5HCUo8i;
+        "forge-26.4" = _ZM3XCcnS;
         "quilt-1.18.2" = _8w4juONg;
         "quilt-1.19.2" = _UhLT97u9;
         "quilt-1.19.3" = _cAZfLDUC;
@@ -470,6 +478,7 @@ let
         "quilt-26.1.2" = _Q3KcqcjW;
         "quilt-26.2" = _avV6dKmh;
         "quilt-26.3" = _c5HCUo8i;
+        "quilt-26.4" = _ZM3XCcnS;
         "neoforge-1.20.2" = _tjiWZUJv;
         "neoforge-1.20.1" = _WqB47mbA;
         "neoforge-1.20.3" = _HiXMD7Gg;
@@ -493,6 +502,7 @@ let
         "neoforge-26.1.2" = _Q3KcqcjW;
         "neoforge-26.2" = _avV6dKmh;
         "neoforge-26.3" = _c5HCUo8i;
+        "neoforge-26.4" = _ZM3XCcnS;
         "pkg-1.16.5-1.0-fabric" = _I7zuHEER;
         "pkg-1.18.2-1.0-fabric" = _29PgR2rW;
         "pkg-1.19.2-1.0-fabric" = _MfozroyG;
@@ -557,7 +567,8 @@ let
         "pkg-26.2.0-2.8-fabric+forge+neo" = _avV6dKmh;
         "pkg-26.3.0-2.8-fabric+forge+neo" = _c5HCUo8i;
         "pkg-26.1.2-2.8-fabric+forge+neo" = _Q3KcqcjW;
-        "default" = _Q3KcqcjW;
+        "pkg-26.4.0-2.8-fabric+forge+neo" = _ZM3XCcnS;
+        "default" = _ZM3XCcnS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "faster-crouching";

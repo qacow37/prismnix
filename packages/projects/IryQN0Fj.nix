@@ -81,6 +81,31 @@ let
             "file" = "skyblock_translator-1.3.0+mc26.3.jar";
             "hash" = "sha512-BvIOI03nci9WUPEZburkZGJm8TVCF6iIANQKm6i4gvkP0AChZ1bM6PpOo7uhGVFr5wriXup8lB9fYXCVuIGSUw==";
         };
+        _qVL160hn = {
+            "id" = "qVL160hn";
+            "file" = "skyblock_translator-1.4.0+mc26.2.jar";
+            "hash" = "sha512-bIuctMk0aKGkG4XWU71rgnI+s+oI/JjEkpWdc8nhTxDESkbLYZjpgXGe0TnPuXQMR7APOE4rDM0UwyJhIw57fA==";
+        };
+        _dGq94wU4 = {
+            "id" = "dGq94wU4";
+            "file" = "skyblock_translator-1.4.0+mc26.4.jar";
+            "hash" = "sha512-0+d7EOg8sRRq/jTexzBAv9Kf4gxtE9rvssbNdnsw2i9J/0oZFzsJS3OJQtPHiHV1SXab/S8gN5TaC5eJl5N/Cg==";
+        };
+        _vVjnv3zH = {
+            "id" = "vVjnv3zH";
+            "file" = "skyblock_translator-1.4.0+mc26.1.2.jar";
+            "hash" = "sha512-JcoCBtFtWzISMoesmthRZ7bsHL3ODJ9xEkUHnPcU6Sa/cnZE4fwr59YxEJYxMZY3PeimpHfqJssNugqPtDvgSw==";
+        };
+        _aE3I2x5k = {
+            "id" = "aE3I2x5k";
+            "file" = "skyblock_translator-1.4.0+mc26.3.jar";
+            "hash" = "sha512-c3jGJEzEeJ+AQ26iyfA0XO21O2ZrRejgRrdPkb+SIzZfbh0Zqr4JoL4p3Bkg8DQIG3agdpskdjnySWng69j8ag==";
+        };
+        _hzQD5hMn = {
+            "id" = "hzQD5hMn";
+            "file" = "skyblock_translator-1.4.0+mc1.21.11.jar";
+            "hash" = "sha512-yJyJ7CKOEqwbc99okkGk1vjX0YZFo8cDnpp9Y3a52KaqxEe1sgZJfrfrmyfWJgxt5KewPQHIZ6hNNFQjrGoeMw==";
+        };
     in {
         "L6HmvWTh" = _L6HmvWTh;
         "Mh5JG6nC" = _Mh5JG6nC;
@@ -98,12 +123,18 @@ let
         "MGxeNWzX" = _MGxeNWzX;
         "UPVf1qxS" = _UPVf1qxS;
         "CRLn21Zf" = _CRLn21Zf;
-        "fabric-1.21.11" = _SUVGpkXH;
+        "qVL160hn" = _qVL160hn;
+        "dGq94wU4" = _dGq94wU4;
+        "vVjnv3zH" = _vVjnv3zH;
+        "aE3I2x5k" = _aE3I2x5k;
+        "hzQD5hMn" = _hzQD5hMn;
+        "fabric-1.21.11" = _hzQD5hMn;
         "fabric-26.1" = _OHDj3eim;
         "fabric-26.1.1" = _OHDj3eim;
-        "fabric-26.1.2" = _UPVf1qxS;
-        "fabric-26.2" = _MGxeNWzX;
-        "fabric-26.3" = _CRLn21Zf;
+        "fabric-26.1.2" = _vVjnv3zH;
+        "fabric-26.2" = _qVL160hn;
+        "fabric-26.3" = _aE3I2x5k;
+        "fabric-26.4" = _dGq94wU4;
         "pkg-1.0.0" = _L6HmvWTh;
         "pkg-1.1.0" = _Gm9u8CxX;
         "pkg-1.2.0" = _LkuIinoT;
@@ -115,7 +146,12 @@ let
         "pkg-v1.3.0+mc26.2" = _MGxeNWzX;
         "pkg-v1.3.0+mc26.1.2" = _UPVf1qxS;
         "pkg-v1.3.0+mc26.3" = _CRLn21Zf;
-        "default" = _CRLn21Zf;
+        "pkg-v1.4.0+mc26.2" = _qVL160hn;
+        "pkg-v1.4.0+mc26.4" = _dGq94wU4;
+        "pkg-v1.4.0+mc26.1.2" = _vVjnv3zH;
+        "pkg-v1.4.0+mc26.3" = _aE3I2x5k;
+        "pkg-v1.4.0+mc1.21.11" = _hzQD5hMn;
+        "default" = _hzQD5hMn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblock-translator";

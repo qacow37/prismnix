@@ -301,6 +301,11 @@ let
             "file" = "superflatworldnoslimes-26.1.2-3.7.jar";
             "hash" = "sha512-ult+jdngbJ1heA0v7e5GVdmk5t/xsDiXebcdRbnH53dwQa7502QUdkiI66yHaleR9GK6ZmJvBh69sNnWde4wdA==";
         };
+        _bw1eW4wu = {
+            "id" = "bw1eW4wu";
+            "file" = "superflatworldnoslimes-26.4.0-3.7.jar";
+            "hash" = "sha512-/xDAOdKRFQCixhsayc0yvfrxw34SwbYAmCC3KRghEQhZB9mUIOt+7e8k29s4dXoVL5bUWoXWvOaI/2jKDNQyTw==";
+        };
     in {
         "EqGgJVv6" = _EqGgJVv6;
         "QFq29QTR" = _QFq29QTR;
@@ -362,6 +367,7 @@ let
         "U2qBVy09" = _U2qBVy09;
         "lcthLGSn" = _lcthLGSn;
         "JqWo8Gjl" = _JqWo8Gjl;
+        "bw1eW4wu" = _bw1eW4wu;
         "fabric-1.16.5" = _ziUZGr9j;
         "fabric-1.18.2" = _YLqkNXfO;
         "fabric-1.19.2" = _dVr87WJX;
@@ -391,6 +397,7 @@ let
         "fabric-26.1.2" = _JqWo8Gjl;
         "fabric-26.2" = _U2qBVy09;
         "fabric-26.3" = _lcthLGSn;
+        "fabric-26.4" = _bw1eW4wu;
         "forge-1.16.5" = _qsdvgE18;
         "forge-1.18.2" = _YLqkNXfO;
         "forge-1.19.2" = _dVr87WJX;
@@ -418,6 +425,7 @@ let
         "forge-26.1.2" = _JqWo8Gjl;
         "forge-26.2" = _U2qBVy09;
         "forge-26.3" = _lcthLGSn;
+        "forge-26.4" = _bw1eW4wu;
         "quilt-1.18.2" = _YLqkNXfO;
         "quilt-1.19.2" = _dVr87WJX;
         "quilt-1.19.3" = _XHJ1NXAV;
@@ -446,6 +454,7 @@ let
         "quilt-26.1.2" = _JqWo8Gjl;
         "quilt-26.2" = _U2qBVy09;
         "quilt-26.3" = _lcthLGSn;
+        "quilt-26.4" = _bw1eW4wu;
         "neoforge-1.20.2" = _WA6nMLtP;
         "neoforge-1.20.1" = _I6QPoepF;
         "neoforge-1.20.3" = _n1amuTBe;
@@ -469,6 +478,7 @@ let
         "neoforge-26.1.2" = _JqWo8Gjl;
         "neoforge-26.2" = _U2qBVy09;
         "neoforge-26.3" = _lcthLGSn;
+        "neoforge-26.4" = _bw1eW4wu;
         "pkg-1.16.5-1.9-fabric" = _EqGgJVv6;
         "pkg-1.18.2-1.9-fabric" = _QFq29QTR;
         "pkg-1.19.2-2.1-fabric" = _8tHUtac5;
@@ -529,7 +539,8 @@ let
         "pkg-26.2.0-3.7-fabric+forge+neo" = _U2qBVy09;
         "pkg-26.3.0-3.7-fabric+forge+neo" = _lcthLGSn;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _JqWo8Gjl;
-        "default" = _JqWo8Gjl;
+        "pkg-26.4.0-3.7-fabric+forge+neo" = _bw1eW4wu;
+        "default" = _bw1eW4wu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "superflat-world-no-slimes";

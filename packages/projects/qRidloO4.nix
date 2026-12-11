@@ -296,6 +296,11 @@ let
             "file" = "milkallthemobs-26.1.2-3.6.jar";
             "hash" = "sha512-G0xFxNmyg0pa8+LBOc5T5Q5A3c9q3mHgPgvdo0dJCLTFeRGhSdzN3Uit4H92IB+WeCBOtORfPKE6lGGxiKZ57w==";
         };
+        _X1Fn7TcI = {
+            "id" = "X1Fn7TcI";
+            "file" = "milkallthemobs-26.4.0-3.6.jar";
+            "hash" = "sha512-FRb+vGWWmJ6nu14vw8SwMZW7PoDhkbw+taVRneMKVHR7GZ4ngYgo7TVlCnKq6R+TyyxA91p/QFB5DTSoA8HjTA==";
+        };
     in {
         "EwaeVIkB" = _EwaeVIkB;
         "7FucSHSl" = _7FucSHSl;
@@ -356,6 +361,7 @@ let
         "UDQXjGDf" = _UDQXjGDf;
         "bvkU7SVx" = _bvkU7SVx;
         "EmrwcKxu" = _EmrwcKxu;
+        "X1Fn7TcI" = _X1Fn7TcI;
         "fabric-1.16.5" = _cKJKl9zy;
         "fabric-1.18.2" = _Bor9LcH0;
         "fabric-1.19.2" = _Lrk3W6WJ;
@@ -385,6 +391,7 @@ let
         "fabric-26.1.2" = _EmrwcKxu;
         "fabric-26.2" = _UDQXjGDf;
         "fabric-26.3" = _bvkU7SVx;
+        "fabric-26.4" = _X1Fn7TcI;
         "forge-1.16.5" = _1WHfIfWn;
         "forge-1.18.2" = _Bor9LcH0;
         "forge-1.19.2" = _Lrk3W6WJ;
@@ -412,6 +419,7 @@ let
         "forge-26.1.2" = _EmrwcKxu;
         "forge-26.2" = _UDQXjGDf;
         "forge-26.3" = _bvkU7SVx;
+        "forge-26.4" = _X1Fn7TcI;
         "quilt-1.18.2" = _Bor9LcH0;
         "quilt-1.19.2" = _Lrk3W6WJ;
         "quilt-1.19.3" = _PL9Ybjtn;
@@ -440,6 +448,7 @@ let
         "quilt-26.1.2" = _EmrwcKxu;
         "quilt-26.2" = _UDQXjGDf;
         "quilt-26.3" = _bvkU7SVx;
+        "quilt-26.4" = _X1Fn7TcI;
         "neoforge-1.20.2" = _NYIHz3Z1;
         "neoforge-1.20.1" = _Amxvp9Am;
         "neoforge-1.20.3" = _pI4nwgXW;
@@ -463,6 +472,7 @@ let
         "neoforge-26.1.2" = _EmrwcKxu;
         "neoforge-26.2" = _UDQXjGDf;
         "neoforge-26.3" = _bvkU7SVx;
+        "neoforge-26.4" = _X1Fn7TcI;
         "pkg-1.16.5-2.0-fabric" = _EwaeVIkB;
         "pkg-1.18.2-2.0-fabric" = _7FucSHSl;
         "pkg-1.19.2-2.1-fabric" = _Zeevz4m2;
@@ -522,7 +532,8 @@ let
         "pkg-26.2.0-3.6-fabric+forge+neo" = _UDQXjGDf;
         "pkg-26.3.0-3.6-fabric+forge+neo" = _bvkU7SVx;
         "pkg-26.1.2-3.6-fabric+forge+neo" = _EmrwcKxu;
-        "default" = _EmrwcKxu;
+        "pkg-26.4.0-3.6-fabric+forge+neo" = _X1Fn7TcI;
+        "default" = _X1Fn7TcI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "milk-all-the-mobs";

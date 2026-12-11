@@ -716,6 +716,16 @@ let
             "file" = "myluckyblock-neoforge-26.3-2.9.0.jar";
             "hash" = "sha512-aRYGZ9g97xpLuqlXg5IyBxlmNeGnKEKod3/RNmgPJsufYIf/V5UooXfgDXbAC1ODMJKunlh1ypiEVBTXty1kKw==";
         };
+        _nt9e6waz = {
+            "id" = "nt9e6waz";
+            "file" = "myluckyblock-fabric-26.4-2.9.0.jar";
+            "hash" = "sha512-GyM1ITjq1Vp4z5J00bElWDscVufT0PkaIuevwpHSuDelfWxUfm2Jo5u/95/HdZL6c2qoCX1rKMUs3AVnGJ69Pg==";
+        };
+        _H11ZPIva = {
+            "id" = "H11ZPIva";
+            "file" = "myluckyblock-neoforge-26.4-2.9.0.jar";
+            "hash" = "sha512-XvULgiBAPZmLuOCG/vTLsJt0RF6p/L/4bNYEcSJqC+FifUYnOCq7oQMnnHDwEwTV0edykSaBl5DxQQi+JrgWAg==";
+        };
     in {
         "p7MIH88D" = _p7MIH88D;
         "ek7i1pd0" = _ek7i1pd0;
@@ -860,6 +870,8 @@ let
         "p7YMexUB" = _p7YMexUB;
         "u4wuBvgd" = _u4wuBvgd;
         "u0M67Auh" = _u0M67Auh;
+        "nt9e6waz" = _nt9e6waz;
+        "H11ZPIva" = _H11ZPIva;
         "fabric-1.21" = _9EXM2RCe;
         "fabric-1.21.1" = _9EXM2RCe;
         "fabric-1.21.2" = _PXb6tkzX;
@@ -907,6 +919,7 @@ let
         "fabric-26.2-snapshot-6" = _vCpim2v9;
         "fabric-26.2" = _zajoCXp9;
         "fabric-26.3" = _lEiRbmSH;
+        "fabric-26.4" = _nt9e6waz;
         "neoforge-1.21" = _QeuUtJgB;
         "neoforge-1.21.1" = _QeuUtJgB;
         "neoforge-1.21.2" = _d3JtdBzh;
@@ -944,6 +957,7 @@ let
         "neoforge-26.2-snapshot-6" = _iy31SYCs;
         "neoforge-26.2" = _u4wuBvgd;
         "neoforge-26.3" = _u0M67Auh;
+        "neoforge-26.4" = _H11ZPIva;
         "pkg-1.2.0-1.21-Fabric" = _p7MIH88D;
         "pkg-1.2.0-1.21.2-Fabric" = _ek7i1pd0;
         "pkg-1.2.0-1.21.4-Fabric" = _buJeZXWI;
@@ -1087,7 +1101,9 @@ let
         "pkg-2.9.0-26.1-NeoForge" = _p7YMexUB;
         "pkg-2.9.0-26.2-NeoForge" = _u4wuBvgd;
         "pkg-2.9.0-26.3-NeoForge" = _u0M67Auh;
-        "default" = _u0M67Auh;
+        "pkg-2.9.0-26.4-Fabric" = _nt9e6waz;
+        "pkg-2.9.0-26.4-NeoForge" = _H11ZPIva;
+        "default" = _H11ZPIva;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "myluckyblock";

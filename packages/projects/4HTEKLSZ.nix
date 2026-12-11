@@ -156,6 +156,11 @@ let
             "file" = "FlameFrags Essentials 26.3.zip";
             "hash" = "sha512-qYPxsHKGvcbX7a1ofT4wu7zYyFUAox3t0jdN89GLaHMbCB/Mb6ifSjZSf9DVn4o+DnCgVvzq9qxkO+q6g6dbOA==";
         };
+        _Y3zCHC8d = {
+            "id" = "Y3zCHC8d";
+            "file" = "FlameFrags Essentials 26.4.zip";
+            "hash" = "sha512-c4/LODdanBdWbG6RBM9XsXWeYIWfEKadStQGJfUPstuCvWpEFyZBR8GtehBCndFHJDk/c4TIUegcOUK17GbGHw==";
+        };
     in {
         "KIdcp1YK" = _KIdcp1YK;
         "fo6rqpAL" = _fo6rqpAL;
@@ -188,6 +193,7 @@ let
         "O6jdEy72" = _O6jdEy72;
         "iZ7e23Z8" = _iZ7e23Z8;
         "EAvtOtxO" = _EAvtOtxO;
+        "Y3zCHC8d" = _Y3zCHC8d;
         "minecraft-1.21.5" = _frKg1Nrq;
         "minecraft-1.21.6" = _xQOdshUo;
         "minecraft-1.21.7" = _rHXPlDvN;
@@ -252,6 +258,7 @@ let
         "minecraft-1.21.2" = _8wMCOwke;
         "minecraft-1.21.3" = _8wMCOwke;
         "minecraft-1.21.4" = _vkCLdDWW;
+        "minecraft-26.4" = _Y3zCHC8d;
         "pkg-1.21.5" = _frKg1Nrq;
         "pkg-1.21.6" = _xQOdshUo;
         "pkg-1.21.7-8" = _rHXPlDvN;
@@ -275,7 +282,8 @@ let
         "pkg-1.21-1.21.1" = _qkCVs30R;
         "pkg-1.21.2-3" = _8wMCOwke;
         "pkg-1.21.4" = _vkCLdDWW;
-        "default" = _EAvtOtxO;
+        "pkg-26.4" = _Y3zCHC8d;
+        "default" = _Y3zCHC8d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flamefrags-essentials";

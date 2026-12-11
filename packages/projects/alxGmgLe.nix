@@ -146,6 +146,16 @@ let
             "file" = "verticalscroll-1.3.0+26.3.x-neoforge.jar";
             "hash" = "sha512-264I4TrqO34N+dobnoMfn1Dhy4P4HLQ6VgZUehNLn7ow+9yQABAWfcwv+1hV8siWqmskbl6niH2w1DcLSdoIJA==";
         };
+        _1EiQmnwV = {
+            "id" = "1EiQmnwV";
+            "file" = "verticalscroll-1.3.0+26.4.x.jar";
+            "hash" = "sha512-VbWuzxCj1RYv8RpbTgNSMgrofUSzUYHEsuMQupKNq7n0ioLK6/XhS/c7uBfMxzda1JMzp5+RlIzBneLhsah1XA==";
+        };
+        _NEurC1tz = {
+            "id" = "NEurC1tz";
+            "file" = "verticalscroll-1.3.0+26.4.x-neoforge.jar";
+            "hash" = "sha512-sncMMg10r7KnnNNTGYtiMSRgDplFI40k1zf3ZJiRQk1kOou5M28bG93uEQxB/bQTnxQEPAG+OjRI0W7R28SZlw==";
+        };
     in {
         "zPmDlRZD" = _zPmDlRZD;
         "GBWG15Xr" = _GBWG15Xr;
@@ -176,6 +186,8 @@ let
         "OFAp5D2x" = _OFAp5D2x;
         "RoxjVKUD" = _RoxjVKUD;
         "SHR8UqDV" = _SHR8UqDV;
+        "1EiQmnwV" = _1EiQmnwV;
+        "NEurC1tz" = _NEurC1tz;
         "fabric-1.21.9" = _ajKjsvnT;
         "fabric-1.21.10" = _ajKjsvnT;
         "fabric-1.21.11" = _ajKjsvnT;
@@ -193,12 +205,14 @@ let
         "fabric-1.21.1" = _MbMBbH10;
         "fabric-26.2" = _H0KgJojF;
         "fabric-26.3" = _RoxjVKUD;
+        "fabric-26.4" = _1EiQmnwV;
         "neoforge-1.21.1" = _OFAp5D2x;
         "neoforge-26.1" = _23HgI1Kk;
         "neoforge-26.1.1" = _23HgI1Kk;
         "neoforge-26.1.2" = _23HgI1Kk;
         "neoforge-26.2" = _I0OlrQWA;
         "neoforge-26.3" = _SHR8UqDV;
+        "neoforge-26.4" = _NEurC1tz;
         "pkg-1.0.0" = _GBWG15Xr;
         "pkg-1.1.0" = _CDtzNu3X;
         "pkg-1.1.1" = _SPQFceh6;
@@ -206,8 +220,8 @@ let
         "pkg-1.1.3" = _Fjai3sva;
         "pkg-1.2.0" = _7dw3qNIn;
         "pkg-1.2.1" = _OFAp5D2x;
-        "pkg-1.3.0" = _SHR8UqDV;
-        "default" = _SHR8UqDV;
+        "pkg-1.3.0" = _NEurC1tz;
+        "default" = _NEurC1tz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vertical-scroll";
