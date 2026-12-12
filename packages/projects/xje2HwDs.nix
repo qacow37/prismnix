@@ -131,6 +131,11 @@ let
             "file" = "admincommandtool-2.0.1-26.3-neoforge.jar";
             "hash" = "sha512-NcK3r6lt1hCvSoJ8a5wEhwc7akedp48CjntW+54LHSXlQn+E12c2T8KCMi2AGyAuMgD8Nn/cd3QKP5ja7oqlmQ==";
         };
+        _C8bT6CnH = {
+            "id" = "C8bT6CnH";
+            "file" = "admincommandtool-2.0.1-26.4.jar";
+            "hash" = "sha512-YH5nndWOyGJtJsv9iFNHPbd5ojCB/QHR2FRMVnptVbrcnvBECO2059j8gtbkHgrX4YhkmYbVNOee7gb8kSvfiQ==";
+        };
     in {
         "klN4iwVb" = _klN4iwVb;
         "pab0p3lI" = _pab0p3lI;
@@ -158,12 +163,14 @@ let
         "boO2816U" = _boO2816U;
         "12n0cyXx" = _12n0cyXx;
         "9v1ResJR" = _9v1ResJR;
+        "C8bT6CnH" = _C8bT6CnH;
         "fabric-1.21.11" = _RINbK4EY;
         "fabric-26.1" = _FjH8ypfX;
         "fabric-26.1.1" = _FjH8ypfX;
         "fabric-26.1.2" = _FjH8ypfX;
         "fabric-26.2" = _boO2816U;
         "fabric-26.3" = _12n0cyXx;
+        "fabric-26.4" = _C8bT6CnH;
         "neoforge-26.3" = _9v1ResJR;
         "pkg-1.0.6" = _tMwbagUL;
         "pkg-1.0.7" = _Vrt7TXeN;
@@ -174,8 +181,8 @@ let
         "pkg-1.1.2" = _vEoYyw1t;
         "pkg-1.1.3" = _YEDoPOyA;
         "pkg-2.0.0" = _mZHAia44;
-        "pkg-2.0.1" = _9v1ResJR;
-        "default" = _9v1ResJR;
+        "pkg-2.0.1" = _C8bT6CnH;
+        "default" = _C8bT6CnH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "admin-command-tool";

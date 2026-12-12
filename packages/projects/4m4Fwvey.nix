@@ -486,6 +486,11 @@ let
             "file" = "Alternative Nether Portal Color 1.1.0 MC26.3.zip";
             "hash" = "sha512-3vBKYYGp/2G9KFjOApKnqv7nqmFfjRVi6S+3UgJ0+1RrwVMbuTQRxtRG0F/9MxSbPRPTNDthouSOFhcn85Qz+A==";
         };
+        _bGoLdM9u = {
+            "id" = "bGoLdM9u";
+            "file" = "Alternative Nether Portal Color 1.1.0 MC26.4.zip";
+            "hash" = "sha512-7TwwuG2/i+6fuU8iyLI8YTvVsmboQzggsgM2lGABuSJETlcic84u6WoBsxNhjZgK56izgRcIC7QDO/4INHheXw==";
+        };
     in {
         "IhS4Kduj" = _IhS4Kduj;
         "XL2Wu81f" = _XL2Wu81f;
@@ -584,6 +589,7 @@ let
         "a86QgbUt" = _a86QgbUt;
         "TTSuBBM6" = _TTSuBBM6;
         "RB0l4Idx" = _RB0l4Idx;
+        "bGoLdM9u" = _bGoLdM9u;
         "minecraft-1.19.4" = _sUd40Ufc;
         "minecraft-1.14" = _SrjXqX8J;
         "minecraft-1.14.1" = _WwtPs3Fh;
@@ -632,6 +638,7 @@ let
         "minecraft-26.1.2" = _a86QgbUt;
         "minecraft-26.2" = _TTSuBBM6;
         "minecraft-26.3" = _RB0l4Idx;
+        "minecraft-26.4" = _bGoLdM9u;
         "pkg-0.1" = _IhS4Kduj;
         "pkg-1.0.0-mc.1.14" = _XL2Wu81f;
         "pkg-1.0.0-mc.1.14.1" = _OTQr8FAz;
@@ -729,7 +736,8 @@ let
         "pkg-1.1.0-mc26.1.2" = _a86QgbUt;
         "pkg-1.1.0-mc26.2" = _TTSuBBM6;
         "pkg-1.1.0-mc26.3" = _RB0l4Idx;
-        "default" = _RB0l4Idx;
+        "pkg-1.1.0-mc26.4" = _bGoLdM9u;
+        "default" = _bGoLdM9u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "alternative-nether-portal-color";

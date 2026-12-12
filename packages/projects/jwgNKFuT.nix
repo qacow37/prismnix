@@ -56,6 +56,11 @@ let
             "file" = "gravity_changer-1.5.3-beta.1-mc26.3.jar";
             "hash" = "sha512-29YHwprEllRHdHQ9HT87ppzEbLnwJHNkdQpOGMN/akNVRsANLwjcIfpamjmBRZInJVflmAT7GLvYHosti2varQ==";
         };
+        _3nrO0PUF = {
+            "id" = "3nrO0PUF";
+            "file" = "gravity_changer-1.5.4-beta.1-mc26.4.jar";
+            "hash" = "sha512-VSzNzdNuuTNxeKEOVKVhOa3B0rlM/mQvveSlfERflv+NGu6qOXGdIj75JPQ0lJF9iSuH/vFB6BL9AyQRZQ2HWg==";
+        };
     in {
         "GLVukkMw" = _GLVukkMw;
         "SVlRLzPE" = _SVlRLzPE;
@@ -68,9 +73,11 @@ let
         "w6Rpk9JZ" = _w6Rpk9JZ;
         "vpktEkWn" = _vpktEkWn;
         "eog8A80e" = _eog8A80e;
+        "3nrO0PUF" = _3nrO0PUF;
         "fabric-1.21.1" = _SVlRLzPE;
         "fabric-26.2" = _vpktEkWn;
         "fabric-26.3" = _eog8A80e;
+        "fabric-26.4" = _3nrO0PUF;
         "pkg-1.4.0+mc1.21.1" = _GLVukkMw;
         "pkg-1.4.1-beta+mc1.21.1" = _SVlRLzPE;
         "pkg-1.5.0-beta.1-mc26.2" = _dkPjbUvI;
@@ -82,7 +89,8 @@ let
         "pkg-1.5.2-beta.3-mc26.2" = _w6Rpk9JZ;
         "pkg-1.5.2-beta.5-mc26.2" = _vpktEkWn;
         "pkg-1.5.3-beta.1-mc26.3" = _eog8A80e;
-        "default" = _eog8A80e;
+        "pkg-1.5.4-beta.1-mc26.4" = _3nrO0PUF;
+        "default" = _3nrO0PUF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gravity-changer-unofficial-port";

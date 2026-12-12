@@ -26,12 +26,18 @@ let
             "file" = "Mob_Cards_End_v15.zip";
             "hash" = "sha512-DzEC8skmUA71VAEyvuSyD+0ANewfckkK+WE4XpPf4//CDYQNSoDQt8AkJv9UA60rVImAAHxsm6NthB+goT+hjQ==";
         };
+        _OFAePxAH = {
+            "id" = "OFAePxAH";
+            "file" = "Mob_Cards_End_17.zip";
+            "hash" = "sha512-dowEkELpiMRvV4/8hcCsIWU1LtRJ43BsAt58NpyYViyc89q+jUU9vo5Ikac3s1DOxz9SSoxcFohaW3w4fJdUqA==";
+        };
     in {
         "xrk3HHCV" = _xrk3HHCV;
         "G093KXnR" = _G093KXnR;
         "Nv93Z6aZ" = _Nv93Z6aZ;
         "XjezZpL2" = _XjezZpL2;
         "10QNSvqd" = _10QNSvqd;
+        "OFAePxAH" = _OFAePxAH;
         "minecraft-1.21.6" = _xrk3HHCV;
         "minecraft-1.21.7" = _xrk3HHCV;
         "minecraft-1.21.8" = _xrk3HHCV;
@@ -42,12 +48,15 @@ let
         "minecraft-26.1.1" = _10QNSvqd;
         "minecraft-26.1.2" = _10QNSvqd;
         "minecraft-26.2" = _10QNSvqd;
+        "minecraft-26.3" = _OFAePxAH;
+        "minecraft-26.4" = _OFAePxAH;
         "pkg-1.0" = _xrk3HHCV;
         "pkg-1.2" = _G093KXnR;
         "pkg-1.3" = _Nv93Z6aZ;
         "pkg-1.4" = _XjezZpL2;
         "pkg-1.5" = _10QNSvqd;
-        "default" = _10QNSvqd;
+        "pkg-1.7" = _OFAePxAH;
+        "default" = _OFAePxAH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-cards-end";

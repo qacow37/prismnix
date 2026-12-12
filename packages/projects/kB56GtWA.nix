@@ -266,6 +266,26 @@ let
             "file" = "JustEnoughProfessions-neoforge-26.3-130.0.jar";
             "hash" = "sha512-gUp6KkVE9wa7/tdiVfLhiCSK7EPm0Fl57qT+jutK5hs73iOMoq5at2msMSzeP/v91ZK5dekeROgBLL0IjgumHQ==";
         };
+        _k0Laxf3h = {
+            "id" = "k0Laxf3h";
+            "file" = "JustEnoughProfessions-fabric-26.4-14.0.0.jar";
+            "hash" = "sha512-m0t7mQ67QHsdZz6XsOMcVnVJX76TyGtNlDpo/GIYJjNYeIIvP4oP+OWYivIf2uBwbPBkz05ht/4w6m/BHzDmqA==";
+        };
+        _ROdadiO8 = {
+            "id" = "ROdadiO8";
+            "file" = "JustEnoughProfessions-neoforge-26.4-14.0.0.jar";
+            "hash" = "sha512-BVuZjMICXoP0dBcaGIlUqtcFgGH64OyvScfFhR1dVnO3SDluwJlQU4CuhUltBFhulCTwvG0WDcSCFE3jopbc4A==";
+        };
+        _MCg7izq6 = {
+            "id" = "MCg7izq6";
+            "file" = "JustEnoughProfessions-fabric-26.3-13.0.0.jar";
+            "hash" = "sha512-BaAGWc2q2MvT77GNRZOBQxh64H+CjCXPiwLNjHWEGKfPjm6U6U3P5iahTNq9cw48RylxBZ9FzY7GpLTPKRT68w==";
+        };
+        _pYYwOsF3 = {
+            "id" = "pYYwOsF3";
+            "file" = "JustEnoughProfessions-neoforge-26.3-13.0.0.jar";
+            "hash" = "sha512-q3TrIJdDSAQYyEdPPcBTpbtm0gwAVAwR3CLlkKY0brPW4+zIxcxk9IA5RQWcQifCLt4GRyAVk6GwSuBVuT4xNw==";
+        };
     in {
         "OnLlkOCY" = _OnLlkOCY;
         "vA6s0bNJ" = _vA6s0bNJ;
@@ -320,6 +340,10 @@ let
         "bAUsW5Dv" = _bAUsW5Dv;
         "846p7ETu" = _846p7ETu;
         "Hb1THZGR" = _Hb1THZGR;
+        "k0Laxf3h" = _k0Laxf3h;
+        "ROdadiO8" = _ROdadiO8;
+        "MCg7izq6" = _MCg7izq6;
+        "pYYwOsF3" = _pYYwOsF3;
         "forge-1.18.2" = _EorQAPnD;
         "forge-1.17.1" = _vA6s0bNJ;
         "forge-1.16.5" = _mtyuNJXV;
@@ -349,7 +373,8 @@ let
         "fabric-26.1.1" = _h5xycz6j;
         "fabric-26.1.2" = _ue6fHHJQ;
         "fabric-26.2" = _G7JNaL0M;
-        "fabric-26.3" = _846p7ETu;
+        "fabric-26.3" = _MCg7izq6;
+        "fabric-26.4" = _k0Laxf3h;
         "neoforge-1.20.4" = _GqiJ8BmU;
         "neoforge-1.20.6" = _lqMg4Tgr;
         "neoforge-1.21" = _3HEGknDa;
@@ -363,7 +388,8 @@ let
         "neoforge-26.1.1" = _lJaTVM5G;
         "neoforge-26.1.2" = _aTSBRr3o;
         "neoforge-26.2" = _bAUsW5Dv;
-        "neoforge-26.3" = _Hb1THZGR;
+        "neoforge-26.3" = _pYYwOsF3;
+        "neoforge-26.4" = _ROdadiO8;
         "pkg-1.2.2.3" = _OnLlkOCY;
         "pkg-1.2.2.2" = _vA6s0bNJ;
         "pkg-1.2.2.1" = _mtyuNJXV;
@@ -394,7 +420,9 @@ let
         "pkg-11.0.2" = _aTSBRr3o;
         "pkg-12.0.0" = _bAUsW5Dv;
         "pkg-130.0" = _Hb1THZGR;
-        "default" = _Hb1THZGR;
+        "pkg-14.0.0" = _ROdadiO8;
+        "pkg-13.0.0" = _pYYwOsF3;
+        "default" = _pYYwOsF3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-enough-professions-jep";

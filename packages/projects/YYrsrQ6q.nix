@@ -481,6 +481,16 @@ let
             "file" = "jeiworldgen-neoforge-26.3-1.4.6.jar";
             "hash" = "sha512-3leXjTP02KsCK3N2JwRYDBlUjBkaev28p1/fbD86oV6xg7VXVeDoJMMUomZSZP25Q5dhRRXu/UjaXmHwHngDwQ==";
         };
+        _6IK0qYUx = {
+            "id" = "6IK0qYUx";
+            "file" = "jeiworldgen-fabric-26.4-1.4.6.jar";
+            "hash" = "sha512-GKyPVKU4q6xbnafuiKDdd6DQWSnARJ4pYkCg3UhTtOpYjBXrFLgY8fWSwkSzrvitMH+e3/wcxtmDZLkwR5n7Ww==";
+        };
+        _Qzd1WtqJ = {
+            "id" = "Qzd1WtqJ";
+            "file" = "jeiworldgen-neoforge-26.4-1.4.6.jar";
+            "hash" = "sha512-hq0CHrsG8PADn/EJdc64M0HJDatdzDSN4rUgOPY9uHHNodLXzdttb6Yg7A9cvvj+H3tDZK89i/iwTNXiRhVGBQ==";
+        };
     in {
         "RQsFj6Hu" = _RQsFj6Hu;
         "KKtdwxag" = _KKtdwxag;
@@ -578,6 +588,8 @@ let
         "GcE1HX4l" = _GcE1HX4l;
         "OZ4iQd0e" = _OZ4iQd0e;
         "ToMtqtyu" = _ToMtqtyu;
+        "6IK0qYUx" = _6IK0qYUx;
+        "Qzd1WtqJ" = _Qzd1WtqJ;
         "forge-1.20.1" = _GVElfR28;
         "fabric-1.20.1" = _DysGG5jX;
         "fabric-1.21" = _YCbU4oNq;
@@ -587,6 +599,7 @@ let
         "fabric-26.1.2" = _SRHYJw1K;
         "fabric-26.2" = _bO8tgBCi;
         "fabric-26.3" = _OZ4iQd0e;
+        "fabric-26.4" = _6IK0qYUx;
         "neoforge-1.21" = _oKAbbsF3;
         "neoforge-1.21.1" = _oKAbbsF3;
         "neoforge-26.1" = _Ekw9PNK9;
@@ -594,6 +607,7 @@ let
         "neoforge-26.1.2" = _Ekw9PNK9;
         "neoforge-26.2" = _O5aJfUgI;
         "neoforge-26.3" = _ToMtqtyu;
+        "neoforge-26.4" = _Qzd1WtqJ;
         "pkg-1.0.0-beta+forge-1.20.1" = _RQsFj6Hu;
         "pkg-1.0.0-beta+fabric-1.20.1" = _KKtdwxag;
         "pkg-1.0.0+forge-1.20.1" = _m4NuSftm;
@@ -690,7 +704,9 @@ let
         "pkg-1.4.5+neoforge-26.3" = _GcE1HX4l;
         "pkg-1.4.6+fabric-26.3" = _OZ4iQd0e;
         "pkg-1.4.6+neoforge-26.3" = _ToMtqtyu;
-        "default" = _ToMtqtyu;
+        "pkg-1.4.6+fabric-26.4" = _6IK0qYUx;
+        "pkg-1.4.6+neoforge-26.4" = _Qzd1WtqJ;
+        "default" = _Qzd1WtqJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jei-worldgen";

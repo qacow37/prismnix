@@ -146,6 +146,26 @@ let
             "file" = "shields-1.4.4+26.3-neoforge.jar";
             "hash" = "sha512-bfce+vogN9PWG2sD7pxm3p15p9UUcmQ6aUDxQCU1L9uyZdwkPH9ZrVUjiUPe9q+KDZgaV6KELpADzGAWWG466Q==";
         };
+        _KEVnxNZb = {
+            "id" = "KEVnxNZb";
+            "file" = "shields-1.5.0+26.2-neoforge.jar";
+            "hash" = "sha512-yx/Knh7+UFfSk18AaEA0KsZxacjMqT4TZ+5qrndRe1+R85LjBzerTilxNTIZA0EFScUT6CuMB4jwYod4hZruzw==";
+        };
+        _OtZyf2hp = {
+            "id" = "OtZyf2hp";
+            "file" = "shields-1.5.0+26.2-fabric.jar";
+            "hash" = "sha512-LpWkwBa1zCRKVd7RV33a0JpgiZB0e9TdIc0E7jbGz/aJhX4+eZbedVhLLQgsA1a9oSpjG+0LB6dlEedqBBSyjA==";
+        };
+        _ISRMIwIV = {
+            "id" = "ISRMIwIV";
+            "file" = "shields-1.5.0+26.4-fabric.jar";
+            "hash" = "sha512-hhhg81wyrZZ9nz/fIy7GykJ6nfrXghbmD3iRxBERCt9TDHIzH0HSfkcIZ+eqH4wK6kF5OY1sWT+rrFd5/XAbNQ==";
+        };
+        _TZQgEPZJ = {
+            "id" = "TZQgEPZJ";
+            "file" = "shields-1.5.0+26.4-neoforge.jar";
+            "hash" = "sha512-9jlGs8x4IALPOUSWJlLnjF94wF5c3MEWVnseG9ZNPTg5u2hJ7poDosSUInetF81c5/a+qdTdMK7XStFScyQXRA==";
+        };
     in {
         "XB7PvxIK" = _XB7PvxIK;
         "LGUV3Iqf" = _LGUV3Iqf;
@@ -176,6 +196,10 @@ let
         "hAEWTcWW" = _hAEWTcWW;
         "RU1T8UXe" = _RU1T8UXe;
         "Uq6UbcZH" = _Uq6UbcZH;
+        "KEVnxNZb" = _KEVnxNZb;
+        "OtZyf2hp" = _OtZyf2hp;
+        "ISRMIwIV" = _ISRMIwIV;
+        "TZQgEPZJ" = _TZQgEPZJ;
         "fabric-1.21.1" = _nqZ7d2u4;
         "fabric-1.21" = _nqZ7d2u4;
         "fabric-1.21.6" = _BgcaMAUa;
@@ -184,12 +208,14 @@ let
         "fabric-26.1" = _3qcPP4iC;
         "fabric-26.1.1" = _3qcPP4iC;
         "fabric-26.1.2" = _3qcPP4iC;
-        "fabric-26.2" = _hAEWTcWW;
+        "fabric-26.2" = _OtZyf2hp;
         "fabric-26.3" = _RU1T8UXe;
+        "fabric-26.4" = _ISRMIwIV;
         "neoforge-1.21.8" = _dcTXOyhb;
         "neoforge-26.1.2" = _Rca9I32H;
-        "neoforge-26.2" = _Y9FgrlOR;
+        "neoforge-26.2" = _KEVnxNZb;
         "neoforge-26.3" = _Uq6UbcZH;
+        "neoforge-26.4" = _TZQgEPZJ;
         "pkg-1.0.0+1.21.1+fabric" = _XB7PvxIK;
         "pkg-1.1.0+1.21.1+fabric" = _LGUV3Iqf;
         "pkg-1.2.0+1.21.1" = _LghMDisA;
@@ -219,7 +245,11 @@ let
         "pkg-1.4.4+26.2-fabric" = _hAEWTcWW;
         "pkg-1.4.4+26.3-fabric" = _RU1T8UXe;
         "pkg-1.4.4+26.3-neoforge" = _Uq6UbcZH;
-        "default" = _Uq6UbcZH;
+        "pkg-1.5.0+26.2-neoforge" = _KEVnxNZb;
+        "pkg-1.5.0+26.2-fabric" = _OtZyf2hp;
+        "pkg-1.5.0+26.4-fabric" = _ISRMIwIV;
+        "pkg-1.5.0+26.4-neoforge" = _TZQgEPZJ;
+        "default" = _TZQgEPZJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shields";

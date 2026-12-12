@@ -336,6 +336,11 @@ let
             "file" = "passiveshield-26.1.2-4.0.jar";
             "hash" = "sha512-r8bDkwBBN+6l+ktNbEW+EBdyAymFxyxRt1Ne1OKzGP4/SNjPN/mB4z8wD4BWunWF1t4GJTmiLOBhyRflrOwDgQ==";
         };
+        _9SRF9GGo = {
+            "id" = "9SRF9GGo";
+            "file" = "passiveshield-26.4.0-4.0.jar";
+            "hash" = "sha512-WsDBEmftLQi7UwBNB+Q3ytgoQvs7dnWmPMYStwD9uejxHzjACdGY6S609QltfYZFVOgktKhHhySYJdonCqSujg==";
+        };
     in {
         "wxypOusk" = _wxypOusk;
         "k6gdAhF0" = _k6gdAhF0;
@@ -404,6 +409,7 @@ let
         "WIeHIcMe" = _WIeHIcMe;
         "ih2WFeUv" = _ih2WFeUv;
         "wXQX60pB" = _wXQX60pB;
+        "9SRF9GGo" = _9SRF9GGo;
         "fabric-1.16.5" = _Z9vT1dkx;
         "fabric-1.18.2" = _Ctw7pwzg;
         "fabric-1.19.2" = _uuBHMdCX;
@@ -433,6 +439,7 @@ let
         "fabric-26.1.2" = _wXQX60pB;
         "fabric-26.2" = _WIeHIcMe;
         "fabric-26.3" = _ih2WFeUv;
+        "fabric-26.4" = _9SRF9GGo;
         "forge-1.16.5" = _c5KiZDvF;
         "forge-1.18.2" = _Ctw7pwzg;
         "forge-1.19.2" = _uuBHMdCX;
@@ -460,6 +467,7 @@ let
         "forge-26.1.2" = _wXQX60pB;
         "forge-26.2" = _WIeHIcMe;
         "forge-26.3" = _ih2WFeUv;
+        "forge-26.4" = _9SRF9GGo;
         "quilt-1.18.2" = _Ctw7pwzg;
         "quilt-1.19.2" = _uuBHMdCX;
         "quilt-1.19.3" = _lbBzHy80;
@@ -488,6 +496,7 @@ let
         "quilt-26.1.2" = _wXQX60pB;
         "quilt-26.2" = _WIeHIcMe;
         "quilt-26.3" = _ih2WFeUv;
+        "quilt-26.4" = _9SRF9GGo;
         "neoforge-1.20.2" = _FFwBmdh4;
         "neoforge-1.20.1" = _zw06UG5Y;
         "neoforge-1.20.3" = _aGDaqm76;
@@ -511,6 +520,7 @@ let
         "neoforge-26.1.2" = _wXQX60pB;
         "neoforge-26.2" = _WIeHIcMe;
         "neoforge-26.3" = _ih2WFeUv;
+        "neoforge-26.4" = _9SRF9GGo;
         "pkg-1.16.5-2.6-fabric" = _wxypOusk;
         "pkg-1.18.2-2.6-fabric" = _k6gdAhF0;
         "pkg-1.19.2-2.6-fabric" = _pn1eVBL1;
@@ -578,7 +588,8 @@ let
         "pkg-26.2.0-4.0-fabric+forge+neo" = _WIeHIcMe;
         "pkg-26.3.0-4.0-fabric+forge+neo" = _ih2WFeUv;
         "pkg-26.1.2-4.0-fabric+forge+neo" = _wXQX60pB;
-        "default" = _wXQX60pB;
+        "pkg-26.4.0-4.0-fabric+forge+neo" = _9SRF9GGo;
+        "default" = _9SRF9GGo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "passive-shield";

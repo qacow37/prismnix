@@ -711,6 +711,11 @@ let
             "file" = "deactivateriptideflight-NEOFORGE-1.3.0-26.4.jar";
             "hash" = "sha512-RHlnpK0KVarGLe2erWDtlbr7VqJ/pmRGDxjHKWaDev8cnhECPyDOCQP6E2IXpGTU3UfGhwAIdhIhkbipwHAc9Q==";
         };
+        _Iq5i9kKT = {
+            "id" = "Iq5i9kKT";
+            "file" = "deactivateriptideflight-FORGE-1.3.0-26.4.jar";
+            "hash" = "sha512-29id3hogf9uPw/oD7Kb18XjJXLI5WJvms7tsLUYACOZBnn20VM3ehY8M8G7G9tPCkyRImfnlA13wCP9tiY+Jiw==";
+        };
     in {
         "kxrBny2b" = _kxrBny2b;
         "aQrKQqoP" = _aQrKQqoP;
@@ -854,6 +859,7 @@ let
         "fqclNVRj" = _fqclNVRj;
         "7dSYkRBk" = _7dSYkRBk;
         "9HwQWXWJ" = _9HwQWXWJ;
+        "Iq5i9kKT" = _Iq5i9kKT;
         "fabric-1.14" = _kxrBny2b;
         "fabric-1.14.1" = _kxrBny2b;
         "fabric-1.14.2" = _kxrBny2b;
@@ -924,6 +930,7 @@ let
         "forge-26.1" = _nvjiq0d0;
         "forge-26.2" = _7GsZGTSz;
         "forge-26.3" = _hc90R4qk;
+        "forge-26.4" = _Iq5i9kKT;
         "quilt-1.21" = _wqqDb1hB;
         "quilt-1.21.1" = _Bmbw2dwS;
         "quilt-1.21.4" = _LrH7bpQR;
@@ -1063,7 +1070,8 @@ let
         "pkg-1.3.0+neoforge-26.2" = _fqclNVRj;
         "pkg-1.3.0+neoforge-26.3" = _7dSYkRBk;
         "pkg-1.3.0+neoforge-26.4" = _9HwQWXWJ;
-        "default" = _9HwQWXWJ;
+        "pkg-1.3.0+forge-26.4" = _Iq5i9kKT;
+        "default" = _Iq5i9kKT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deactivate-riptide-flight";

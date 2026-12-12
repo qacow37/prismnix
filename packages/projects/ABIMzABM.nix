@@ -331,6 +331,11 @@ let
             "file" = "PlayerRevive_NEOFORGE_v2.1.4_mc26.3.jar";
             "hash" = "sha512-HtLsIFriPWy80qpeoyTeVcHW09Kb6JEXVymYX9XtIZvVpYIn1b3NWVN3jXcu74cGIMhzrRMUyk+WygmJsw9SGg==";
         };
+        _J92QqxVe = {
+            "id" = "J92QqxVe";
+            "file" = "PlayerRevive_NEOFORGE_v2.1.4_mc26.4.jar";
+            "hash" = "sha512-xcEWGen+/wI7I093yAhla+LiQmHSOCtSFdasAeNWyDuJ1Ss8VZP03TBBj8zgwDaxrBSt9biy5VjS0EqAaEHtQQ==";
+        };
     in {
         "e4oiSYFw" = _e4oiSYFw;
         "E34gNXMb" = _E34gNXMb;
@@ -398,6 +403,7 @@ let
         "jGQAgoLA" = _jGQAgoLA;
         "WkALsK2l" = _WkALsK2l;
         "sbc0bBN0" = _sbc0bBN0;
+        "J92QqxVe" = _J92QqxVe;
         "forge-1.18.2" = _xAZGMuV1;
         "forge-1.19.2" = _toPTsfcD;
         "forge-1.19.3" = _JQcZVd3x;
@@ -425,6 +431,7 @@ let
         "neoforge-26.1.2" = _2xdBrH21;
         "neoforge-26.2" = _irF42vxI;
         "neoforge-26.3" = _sbc0bBN0;
+        "neoforge-26.4" = _J92QqxVe;
         "pkg-2.0.13" = _E34gNXMb;
         "pkg-2.0.14" = _xAZGMuV1;
         "pkg-2.0.15" = _1v6iLpGT;
@@ -454,8 +461,8 @@ let
         "pkg-2.1.1" = _er4EcBdZ;
         "pkg-2.1.2" = _WIzp0ga0;
         "pkg-2.1.3" = _WkALsK2l;
-        "pkg-2.1.4" = _sbc0bBN0;
-        "default" = _sbc0bBN0;
+        "pkg-2.1.4" = _J92QqxVe;
+        "default" = _J92QqxVe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "playerrevive";

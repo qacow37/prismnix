@@ -321,6 +321,16 @@ let
             "file" = "survivalfly-1.4_fabric-mc26.4.jar";
             "hash" = "sha512-ZQQWmpP7TaK+V6l8A/OK6v0dk/ZOIG2MaXzRcjqpSSHaRRp7Dtujm2ZobRHYEU3AJH80fyDml3rnG1Y2OQuyEQ==";
         };
+        _c0GmBkkP = {
+            "id" = "c0GmBkkP";
+            "file" = "survivalfly-1.4.1_fabric-mc26.4.jar";
+            "hash" = "sha512-XBgqTduEUXNRJXhn0kMaVDgVbqwNSRATpBdkG5TAL7tRz9E9g34VhJAgTAl/x3ngjrGyBwjN5npZdeRRH/LDTg==";
+        };
+        _OvHBlIxu = {
+            "id" = "OvHBlIxu";
+            "file" = "survivalfly-1.4.1_neoforge-mc26.4.jar";
+            "hash" = "sha512-XUL4QqSFDBDfK1bZyavVH/17PYXS3tiBKW9oqLRlLnajbJ55592Sb/Pm8FabwLaNzZqF/E4fEDhT6MSY6iseXg==";
+        };
     in {
         "7cRtJYpM" = _7cRtJYpM;
         "QljDvzo3" = _QljDvzo3;
@@ -386,6 +396,8 @@ let
         "oPgw2pZi" = _oPgw2pZi;
         "NePAIwfg" = _NePAIwfg;
         "mJOx8dbp" = _mJOx8dbp;
+        "c0GmBkkP" = _c0GmBkkP;
+        "OvHBlIxu" = _OvHBlIxu;
         "fabric-1.21.5" = _tVhwgYtn;
         "fabric-1.21" = _MHtvyhZQ;
         "fabric-1.21.1" = _czoOe7R7;
@@ -405,7 +417,7 @@ let
         "fabric-26.1.2" = _vb6Lbs4h;
         "fabric-26.2" = _Jl7O1USl;
         "fabric-26.3" = _NePAIwfg;
-        "fabric-26.4" = _mJOx8dbp;
+        "fabric-26.4" = _c0GmBkkP;
         "forge-1.20.1" = _g1d5fx0i;
         "forge-1.21.1" = _B4AA3a4W;
         "forge-1.21.3" = _olvCb2u6;
@@ -425,6 +437,7 @@ let
         "neoforge-1.21.1" = _jXkcIHtb;
         "neoforge-26.2" = _KNfcG0ZP;
         "neoforge-26.3" = _oPgw2pZi;
+        "neoforge-26.4" = _OvHBlIxu;
         "pkg-1.0.0" = _QljDvzo3;
         "pkg-1.1.0" = _NxKq98Hp;
         "pkg-1.1.1" = _MHtvyhZQ;
@@ -446,7 +459,8 @@ let
         "pkg-1.3.7" = _OMfLtIjl;
         "pkg-1.3.8" = _NePAIwfg;
         "pkg-1.4" = _mJOx8dbp;
-        "default" = _mJOx8dbp;
+        "pkg-1.4.1" = _OvHBlIxu;
+        "default" = _OvHBlIxu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "survival-fly";

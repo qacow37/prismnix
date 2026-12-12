@@ -16,15 +16,22 @@ let
             "file" = "large_meals-1.21.1-1.0.2.jar";
             "hash" = "sha512-ODmmj26LXsqvR4WuC4ZumHgpkSjZtZd3n/rDuYEcQmL1nV9FkRRty8ipTtMHEdiS8rFh5ZqP7xtmqpcbAuJf9g==";
         };
+        _KnB4sZGS = {
+            "id" = "KnB4sZGS";
+            "file" = "large_meals-1.21.1-1.1.0.jar";
+            "hash" = "sha512-zeL8iUtM+P3MrXTnohzawcp0sxoQQsDgMntS50Z5EXIkOCbqr8lK8rSvEZw4PMLzPy4bniPV9bQ+UMwoBr0ATA==";
+        };
     in {
         "5QhFfxID" = _5QhFfxID;
         "BFdQ9aqQ" = _BFdQ9aqQ;
         "HyK2Lnme" = _HyK2Lnme;
-        "neoforge-1.21.1" = _HyK2Lnme;
+        "KnB4sZGS" = _KnB4sZGS;
+        "neoforge-1.21.1" = _KnB4sZGS;
         "pkg-1.21.1-1.0.0" = _5QhFfxID;
         "pkg-1.21.1-1.0.1" = _BFdQ9aqQ;
         "pkg-1.21.1-1.0.2" = _HyK2Lnme;
-        "default" = _HyK2Lnme;
+        "pkg-1.21.1-1.1.0" = _KnB4sZGS;
+        "default" = _KnB4sZGS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "large-meals";

@@ -71,6 +71,11 @@ let
             "file" = "!        §f§lSMOOTH SMP PACK !!.zip";
             "hash" = "sha512-xqtBipySVCkyGTAu1htxWO5WbMd+5WmUFDJVntRuV2Bb8oFZa35Mgf5mXr16Dm1FchwC+6NzRFZWRcA5wQ0aYw==";
         };
+        _oWvov4Qc = {
+            "id" = "oWvov4Qc";
+            "file" = "!        §f§lSMOOTH SMP PACK !! 26.4.zip";
+            "hash" = "sha512-Y+UQIJkv7G76l4zrnVWWyyrL3O9EPAARAs6n0wRCMaakSJv0xbNF2/JuwrJe6rACQBZkBAhwZJLv0lpi1xhKQg==";
+        };
     in {
         "hqGQgggS" = _hqGQgggS;
         "bQHPLliQ" = _bQHPLliQ;
@@ -86,6 +91,7 @@ let
         "pcfztlvS" = _pcfztlvS;
         "G9S3Ray0" = _G9S3Ray0;
         "ktqrfT36" = _ktqrfT36;
+        "oWvov4Qc" = _oWvov4Qc;
         "minecraft-1.19" = _hqGQgggS;
         "minecraft-1.19.1" = _hqGQgggS;
         "minecraft-1.19.2" = _hqGQgggS;
@@ -114,6 +120,7 @@ let
         "minecraft-26.1.2" = _95q3gbT6;
         "minecraft-26.2" = _pcfztlvS;
         "minecraft-26.3" = _ktqrfT36;
+        "minecraft-26.4" = _oWvov4Qc;
         "pkg-1.0" = _hqGQgggS;
         "pkg-1.21.1" = _bQHPLliQ;
         "pkg-1.21.2" = _1vxKNvV5;
@@ -128,7 +135,8 @@ let
         "pkg-26.2" = _pcfztlvS;
         "pkg-1.21-1.21.11" = _G9S3Ray0;
         "pkg-26.3" = _ktqrfT36;
-        "default" = _ktqrfT36;
+        "pkg-26.4" = _oWvov4Qc;
+        "default" = _oWvov4Qc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-smp-pack";

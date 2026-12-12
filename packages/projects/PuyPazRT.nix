@@ -911,6 +911,21 @@ let
             "file" = "smartbrainlib-neoforge-26.1.2-2.0.3.jar";
             "hash" = "sha512-IAsTtQxuLnQJz9uUhSqy07nS47CB8uW/PJ43ar0yON3YrCECObYQ6EO6na/6V5h6J9obzEtcfUZov91QB/o3XA==";
         };
+        _KutKbOuk = {
+            "id" = "KutKbOuk";
+            "file" = "smartbrainlib-fabric-26.4-2.0.3.jar";
+            "hash" = "sha512-X6N45b5G3+QRs1GxJEie3vtSBbqxx+Rmx1s12CDcvW7en/i1s+UKutONUbj+sD+lwH2awz3Jwt0h0yEsyM6sow==";
+        };
+        _leXm4dYv = {
+            "id" = "leXm4dYv";
+            "file" = "smartbrainlib-forge-26.4-2.0.3-slim.jar";
+            "hash" = "sha512-8hViDtvX3utTxTaWCqUt1bxjqYaaR0sl1zjIIzQbe1/1TLozfcaAlcuKqIq/6hw44MgHzxPMYAYsOkvFg3sHWw==";
+        };
+        _p5EJGKsb = {
+            "id" = "p5EJGKsb";
+            "file" = "smartbrainlib-neoforge-26.4-2.0.3.jar";
+            "hash" = "sha512-QicbUC2QY8nI3afT+0rNr9KVBRUx87eDL5L3jAYr7GqejWthSM8XXj98+j3OY9QeF/Yo5VJf/fAd10/lmivlzQ==";
+        };
     in {
         "exjazZDg" = _exjazZDg;
         "71op6HqT" = _71op6HqT;
@@ -1094,6 +1109,9 @@ let
         "KwJE2YXe" = _KwJE2YXe;
         "NANtrlMi" = _NANtrlMi;
         "qcqMdYOK" = _qcqMdYOK;
+        "KutKbOuk" = _KutKbOuk;
+        "leXm4dYv" = _leXm4dYv;
+        "p5EJGKsb" = _p5EJGKsb;
         "forge-1.19.2" = _R8SV4kEf;
         "forge-1.16.5" = _71op6HqT;
         "forge-1.19.3" = _TQ4ys3Av;
@@ -1117,6 +1135,7 @@ let
         "forge-26.1.2" = _NANtrlMi;
         "forge-26.2" = _3RwHNQqa;
         "forge-26.3" = _D8wNEkqO;
+        "forge-26.4" = _leXm4dYv;
         "fabric-1.19.3" = _diQfXwzz;
         "fabric-1.19.2" = _61jQHgGB;
         "fabric-1.18.2" = _FH1MNWFQ;
@@ -1144,6 +1163,7 @@ let
         "fabric-26.1.2" = _KwJE2YXe;
         "fabric-26.2" = _Q3cVSf97;
         "fabric-26.3" = _cwerutUM;
+        "fabric-26.4" = _KutKbOuk;
         "quilt-1.19.3" = _ItbW1raD;
         "quilt-1.19.2" = _iKI7O10v;
         "quilt-1.18.2" = _eyTnm1To;
@@ -1166,6 +1186,7 @@ let
         "neoforge-26.1.2" = _qcqMdYOK;
         "neoforge-26.2" = _sBdm4rDL;
         "neoforge-26.3" = _7Lf18LcC;
+        "neoforge-26.4" = _p5EJGKsb;
         "pkg-1.19.2-1.5" = _exjazZDg;
         "pkg-1.16.5-1.4" = _71op6HqT;
         "pkg-1.19.3-1.7.1" = _yg06oOBL;
@@ -1207,8 +1228,8 @@ let
         "pkg-1.17-alpha-1" = _EaGY6CWL;
         "pkg-2.0.0" = _bgCj57IJ;
         "pkg-2.0.2" = _4rv11n2Z;
-        "pkg-2.0.3" = _qcqMdYOK;
-        "default" = _qcqMdYOK;
+        "pkg-2.0.3" = _p5EJGKsb;
+        "default" = _p5EJGKsb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smartbrainlib";

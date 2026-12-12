@@ -101,6 +101,16 @@ let
             "file" = "exposure-fabric-26.4-26.4.1.jar";
             "hash" = "sha512-XQi8oei1Gp+bDXXJkrTUatwcMiGw9gwBDEu993mLqmhfxfpR4IHhuKfM77wgeeA3fpwkUxfQ8HH17AzCYRhTFg==";
         };
+        _ilYPO25s = {
+            "id" = "ilYPO25s";
+            "file" = "exposure-fabric-26.1-26.1.5.jar";
+            "hash" = "sha512-2X/dP9Ygn0Kx1n00cHmh/qQuE1TTD036bVZ8FGQ44f44kwbieEi389BJmvZH0OVkRzl19HJxnUyrh8NAL8B45A==";
+        };
+        _TEV8lmrz = {
+            "id" = "TEV8lmrz";
+            "file" = "exposure-forge-26.4-26.4.1.jar";
+            "hash" = "sha512-TvaMY3EWp5aiJpWy7hWh2o63H5ktq8KM1gRRMYbp4fkhpcdT+yCzku9lOaINFMSSFwebfyCIA9VQzAkn2Sui+Q==";
+        };
     in {
         "W8hNwjHy" = _W8hNwjHy;
         "rDedPqoF" = _rDedPqoF;
@@ -122,11 +132,13 @@ let
         "IUin9U5G" = _IUin9U5G;
         "cfDmwnV8" = _cfDmwnV8;
         "im1IKWA9" = _im1IKWA9;
+        "ilYPO25s" = _ilYPO25s;
+        "TEV8lmrz" = _TEV8lmrz;
         "fabric-1.21.11" = _R4N0tkij;
         "fabric-26.3" = _nyyMf4qY;
-        "fabric-26.1.2" = _cfDmwnV8;
-        "fabric-26.1.1" = _cfDmwnV8;
-        "fabric-26.1" = _cfDmwnV8;
+        "fabric-26.1.2" = _ilYPO25s;
+        "fabric-26.1.1" = _ilYPO25s;
+        "fabric-26.1" = _ilYPO25s;
         "fabric-26.2" = _IUin9U5G;
         "fabric-26.4" = _im1IKWA9;
         "neoforge-26.3" = _NP56Nn6M;
@@ -141,6 +153,7 @@ let
         "forge-26.1.1" = _watNgPNm;
         "forge-26.1" = _watNgPNm;
         "forge-1.21.11" = _NafBd23q;
+        "forge-26.4" = _TEV8lmrz;
         "pkg-1.9.60" = _W8hNwjHy;
         "pkg-26.3.1" = _AudumNWT;
         "pkg-26.1.1" = _watNgPNm;
@@ -153,8 +166,9 @@ let
         "pkg-1.21.11.1" = _NafBd23q;
         "pkg-26.2.2" = _IUin9U5G;
         "pkg-26.1.4" = _cfDmwnV8;
-        "pkg-26.4.1" = _im1IKWA9;
-        "default" = _im1IKWA9;
+        "pkg-26.4.1" = _TEV8lmrz;
+        "pkg-26.1.5" = _ilYPO25s;
+        "default" = _TEV8lmrz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exposure-new-port";

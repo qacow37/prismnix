@@ -446,6 +446,11 @@ let
             "file" = "manure-26.3.0-5.0.jar";
             "hash" = "sha512-x/03cMYIQzE7vWZEF7PLMdEe45YBxqlsl0ve7AZ0aMaDwBNiih3Ttwmrc9/UGdWH9WK0pmoEimpSr5AmgMF+Ow==";
         };
+        _uvDk1v40 = {
+            "id" = "uvDk1v40";
+            "file" = "manure-26.4.0-5.0.jar";
+            "hash" = "sha512-dDqBJqrKhJKyMmGyrR1ZlUz7HL63rF1VfgoqgibTMDz9YAEc1zHZWVE+o0np7IZLWBrXsLcDJfCfaTwqj316hw==";
+        };
     in {
         "4F64mQdj" = _4F64mQdj;
         "kUi9ZBeh" = _kUi9ZBeh;
@@ -536,6 +541,7 @@ let
         "NEDKC1iU" = _NEDKC1iU;
         "10Cxknt4" = _10Cxknt4;
         "GExQWhjs" = _GExQWhjs;
+        "uvDk1v40" = _uvDk1v40;
         "fabric-1.16.5" = _M4Ym9rQG;
         "fabric-1.18.2" = _bQg9Qoi1;
         "fabric-1.19.2" = _YxYT5w5G;
@@ -565,6 +571,7 @@ let
         "fabric-26.1.2" = _10Cxknt4;
         "fabric-26.2" = _Zi1qE8xd;
         "fabric-26.3" = _GExQWhjs;
+        "fabric-26.4" = _uvDk1v40;
         "forge-1.16.5" = _DjhQgKWc;
         "forge-1.18.2" = _bQg9Qoi1;
         "forge-1.19.2" = _YxYT5w5G;
@@ -592,6 +599,7 @@ let
         "forge-26.1.2" = _10Cxknt4;
         "forge-26.2" = _Zi1qE8xd;
         "forge-26.3" = _GExQWhjs;
+        "forge-26.4" = _uvDk1v40;
         "quilt-1.18.2" = _bQg9Qoi1;
         "quilt-1.19.2" = _YxYT5w5G;
         "quilt-1.19.3" = _MQGwLyR3;
@@ -620,6 +628,7 @@ let
         "quilt-26.1.2" = _10Cxknt4;
         "quilt-26.2" = _Zi1qE8xd;
         "quilt-26.3" = _GExQWhjs;
+        "quilt-26.4" = _uvDk1v40;
         "neoforge-1.20.2" = _AJaVcexC;
         "neoforge-1.20.1" = _hrZQPlYo;
         "neoforge-1.20.3" = _4bwejp6k;
@@ -643,6 +652,7 @@ let
         "neoforge-26.1.2" = _10Cxknt4;
         "neoforge-26.2" = _Zi1qE8xd;
         "neoforge-26.3" = _GExQWhjs;
+        "neoforge-26.4" = _uvDk1v40;
         "pkg-1.16.5-1.0-fabric" = _4F64mQdj;
         "pkg-1.18.2-1.0-fabric" = _kUi9ZBeh;
         "pkg-1.19.2-1.0-fabric" = _LmQXkZ2L;
@@ -732,7 +742,8 @@ let
         "pkg-1.21.1-5.0-fabric+forge+neo" = _NEDKC1iU;
         "pkg-26.1.2-5.0-fabric+forge+neo" = _10Cxknt4;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _GExQWhjs;
-        "default" = _GExQWhjs;
+        "pkg-26.4.0-5.0-fabric+forge+neo" = _uvDk1v40;
+        "default" = _uvDk1v40;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "manure";

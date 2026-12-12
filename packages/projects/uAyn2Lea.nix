@@ -21,17 +21,24 @@ let
             "file" = "attributeswap-26.3-v1.0.0.jar";
             "hash" = "sha512-vyL0MclqMWRUsh1SAgtguevKDl+6BciNa/pSf7Brkuj2KfZR4dtjWcJVldIQo1kkbDjxgTo7/25aMqi1CXPcVA==";
         };
+        _IoF1Y3WB = {
+            "id" = "IoF1Y3WB";
+            "file" = "attributeswap-26.4-v1.0.0.jar";
+            "hash" = "sha512-oH2Rqm5aJ0eoDk7B9ygat75MN78dNh0FQIALii5Q6rwgjWOQC4yusbA+pcUDly2Y8udPL1/pt+tIddmS2caNuw==";
+        };
     in {
         "QHpUoPeo" = _QHpUoPeo;
         "6qyl9BSi" = _6qyl9BSi;
         "zoqcH2k4" = _zoqcH2k4;
         "RWScN6YW" = _RWScN6YW;
+        "IoF1Y3WB" = _IoF1Y3WB;
         "fabric-26.2" = _QHpUoPeo;
         "fabric-1.21.6" = _6qyl9BSi;
         "fabric-1.21.11" = _zoqcH2k4;
         "fabric-26.3" = _RWScN6YW;
-        "pkg-1.0.0" = _RWScN6YW;
-        "default" = _RWScN6YW;
+        "fabric-26.4" = _IoF1Y3WB;
+        "pkg-1.0.0" = _IoF1Y3WB;
+        "default" = _IoF1Y3WB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autoattributeswap";

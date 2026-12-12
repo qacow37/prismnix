@@ -196,6 +196,11 @@ let
             "file" = "schematicpreview-0.0.17+26.3.jar";
             "hash" = "sha512-ERIlQvMZzBPvq77/vo6ZuPjk/ZMDX2T6IYElxHOlC7wZkftUqcUNF8k7+DIUdn5hOiqdMk5dO+ZValla4yFx7A==";
         };
+        _yf9lg3g6 = {
+            "id" = "yf9lg3g6";
+            "file" = "schematicpreview-0.0.17+26.4.jar";
+            "hash" = "sha512-u/NvYdGabGMqAHPu0tfEGOKo5FZcAjTahDVU8RZHXE74izcdqmOdNNcZiPNnR2lOeVO6J2j1Lmgm0UqZH5+qNw==";
+        };
     in {
         "o6vksGq3" = _o6vksGq3;
         "MTgFZlzS" = _MTgFZlzS;
@@ -236,6 +241,7 @@ let
         "RrTL5ZxO" = _RrTL5ZxO;
         "ZtNv1tgJ" = _ZtNv1tgJ;
         "h6RajAPd" = _h6RajAPd;
+        "yf9lg3g6" = _yf9lg3g6;
         "fabric-1.21" = _xHBTK6gT;
         "fabric-1.21.1" = _xHBTK6gT;
         "fabric-1.21.3" = _wrgRC89H;
@@ -246,6 +252,7 @@ let
         "fabric-26.1.2" = _RrTL5ZxO;
         "fabric-26.2" = _ZtNv1tgJ;
         "fabric-26.3" = _h6RajAPd;
+        "fabric-26.4" = _yf9lg3g6;
         "pkg-0.0.5+1.21" = _o6vksGq3;
         "pkg-0.0.5+1.21.3" = _MTgFZlzS;
         "pkg-0.0.5+1.21.4" = _hMOI2sE4;
@@ -285,7 +292,8 @@ let
         "pkg-0.0.17+26.1.2" = _RrTL5ZxO;
         "pkg-0.0.17+26.2" = _ZtNv1tgJ;
         "pkg-0.0.17+26.3" = _h6RajAPd;
-        "default" = _h6RajAPd;
+        "pkg-0.0.17+26.4" = _yf9lg3g6;
+        "default" = _yf9lg3g6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "schematicpreview";

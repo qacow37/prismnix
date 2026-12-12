@@ -21,20 +21,28 @@ let
             "file" = "vteamplus-0.0.6.jar";
             "hash" = "sha512-Tt2fpr5VJ48gRwU5JddFcsM2V5r2hpWz3i5hQ9NuyaRCWqGzeayQQ+Qwlw8TZkMwNPLuRMoj6mM5Pr3uinnnSQ==";
         };
+        _qxS7fGLO = {
+            "id" = "qxS7fGLO";
+            "file" = "vteamplus-0.0.7.jar";
+            "hash" = "sha512-cwqoRnflo0RBSEgBG5jHxFUuDQKLzRsAe+q6JIgb7PFu06eBYSMUkbVVVSOlcBy7U32tBtlpy4CogQpylSVMIw==";
+        };
     in {
         "WJwr4BWm" = _WJwr4BWm;
         "pEcEUEOZ" = _pEcEUEOZ;
         "XDwn7os8" = _XDwn7os8;
         "ZObHHyl3" = _ZObHHyl3;
+        "qxS7fGLO" = _qxS7fGLO;
         "fabric-1.21.11" = _pEcEUEOZ;
         "fabric-26.1" = _XDwn7os8;
         "fabric-26.1.1" = _XDwn7os8;
         "fabric-26.3" = _ZObHHyl3;
+        "fabric-26.4" = _qxS7fGLO;
         "pkg-0.0.3" = _WJwr4BWm;
         "pkg-0.0.4" = _pEcEUEOZ;
         "pkg-0.0.5" = _XDwn7os8;
         "pkg-0.0.6" = _ZObHHyl3;
-        "default" = _ZObHHyl3;
+        "pkg-0.0.7" = _qxS7fGLO;
+        "default" = _qxS7fGLO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vteamplus";

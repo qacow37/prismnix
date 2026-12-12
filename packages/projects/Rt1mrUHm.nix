@@ -181,6 +181,11 @@ let
             "file" = "player-roles-1.11.0.jar";
             "hash" = "sha512-l5Gr7bZW4CXcgc8oMfjz/hJfBtqtlH/WnJZputW3ldehyqYT5UPlpCsMZQXdO5UPyu87AToA98in14JWlzgLtQ==";
         };
+        _BI2C3mep = {
+            "id" = "BI2C3mep";
+            "file" = "player-roles-1.12.0.jar";
+            "hash" = "sha512-Lgvxqz4UywQZzyuIxrD4kCoSBt5B3GdQm5QQG+uzfVGjLeBoMDVyiyQM3uXS2vI3utEzIv2KY26zuDp51jvYDw==";
+        };
     in {
         "lCvjmdiI" = _lCvjmdiI;
         "800lcXvQ" = _800lcXvQ;
@@ -218,6 +223,7 @@ let
         "sUiL9n9i" = _sUiL9n9i;
         "julmkCrl" = _julmkCrl;
         "CMb2UHlv" = _CMb2UHlv;
+        "BI2C3mep" = _BI2C3mep;
         "fabric-1.16.4" = _Tt45XsQa;
         "fabric-1.16.5" = _Tt45XsQa;
         "fabric-1.17" = _CizIPFCP;
@@ -251,6 +257,7 @@ let
         "fabric-26.1.2" = _sUiL9n9i;
         "fabric-26.2" = _julmkCrl;
         "fabric-26.3" = _CMb2UHlv;
+        "fabric-26.4" = _BI2C3mep;
         "pkg-1.2.0" = _lCvjmdiI;
         "pkg-1.2.1" = _800lcXvQ;
         "pkg-1.3.0" = _rLdv7Wq8;
@@ -287,7 +294,8 @@ let
         "pkg-1.9.0+26.1.2" = _sUiL9n9i;
         "pkg-1.10.0+26.2" = _julmkCrl;
         "pkg-1.11.0+26.3" = _CMb2UHlv;
-        "default" = _CMb2UHlv;
+        "pkg-1.12.0+26.4" = _BI2C3mep;
+        "default" = _BI2C3mep;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "player-roles";

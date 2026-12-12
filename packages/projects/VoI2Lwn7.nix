@@ -76,6 +76,11 @@ let
             "file" = "Enderman Muted 26.3.zip";
             "hash" = "sha512-rh1LUyt2zqKzrlOFw10g4j5QnWC+cNq9MoPNBgraMnW6xXOy+ye7TTI5NWle1dXtph4mqmKU7dkFg8Xq/qxPeg==";
         };
+        _lFXhldHm = {
+            "id" = "lFXhldHm";
+            "file" = "Enderman Muted 26.4.zip";
+            "hash" = "sha512-tqwb+D0/wQt/cfoSrjnYoElwo/Nh4AlwPqpt4vcv2sVZ0Bp1zhwf+U072xoSajoTD2iqSW2FkL9Dv/pTxfpGtw==";
+        };
     in {
         "DaDeWzH5" = _DaDeWzH5;
         "QjKsnmmA" = _QjKsnmmA;
@@ -92,6 +97,7 @@ let
         "jeF7b7ru" = _jeF7b7ru;
         "VwaHQA2K" = _VwaHQA2K;
         "YbhObnNW" = _YbhObnNW;
+        "lFXhldHm" = _lFXhldHm;
         "minecraft-1.20" = _DaDeWzH5;
         "minecraft-1.20.1" = _DaDeWzH5;
         "minecraft-1.20.2" = _QjKsnmmA;
@@ -117,6 +123,7 @@ let
         "minecraft-26.1.2" = _jeF7b7ru;
         "minecraft-26.2" = _VwaHQA2K;
         "minecraft-26.3" = _YbhObnNW;
+        "minecraft-26.4" = _lFXhldHm;
         "pkg-1.20" = _DaDeWzH5;
         "pkg-1.20.2" = _QjKsnmmA;
         "pkg-1.20.3.4" = _N1bAyvPg;
@@ -132,7 +139,8 @@ let
         "pkg-26.1" = _jeF7b7ru;
         "pkg-26.2" = _VwaHQA2K;
         "pkg-26.3" = _YbhObnNW;
-        "default" = _YbhObnNW;
+        "pkg-26.4" = _lFXhldHm;
+        "default" = _lFXhldHm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enderman-muted";

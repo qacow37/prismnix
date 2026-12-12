@@ -331,6 +331,11 @@ let
             "file" = "kinetic_minecart-2.6.1+1.20.forge.jar";
             "hash" = "sha512-n7uODHTRt8L0aQrxQDp06+uk2VTlCxlNj21+l4UyfLObbJ5w4p15GMXGcEuCRnlUnIFXNXgzs4VdZGVvvTqbGQ==";
         };
+        _SR0WfKol = {
+            "id" = "SR0WfKol";
+            "file" = "kinetic-minecart-2.6.1+26.4.jar";
+            "hash" = "sha512-TiX1VuoDXhe1g9fnME/zVMQBaHxeXezVDN2s79len6ibfFaU6p+0IJ+XSkFU95NOue+DYR0goz99NQVmOml47g==";
+        };
     in {
         "18rmlbQp" = _18rmlbQp;
         "SNHvOrmR" = _SNHvOrmR;
@@ -398,6 +403,7 @@ let
         "d3ICeVzJ" = _d3ICeVzJ;
         "fMYWEdyT" = _fMYWEdyT;
         "M2R7FvvF" = _M2R7FvvF;
+        "SR0WfKol" = _SR0WfKol;
         "fabric-1.21.9" = _neJJjBik;
         "fabric-1.21.10" = _neJJjBik;
         "fabric-1.20.5" = _ZipppL3d;
@@ -441,6 +447,7 @@ let
         "fabric-26.1.2" = _Fo1Nk9gv;
         "fabric-26.2" = _jNxOEGih;
         "fabric-26.3" = _bJVfGWOF;
+        "fabric-26.4" = _SR0WfKol;
         "neoforge-1.21.11" = _PVe23TD8;
         "neoforge-1.21" = _d3ICeVzJ;
         "neoforge-1.21.1" = _d3ICeVzJ;
@@ -515,7 +522,8 @@ let
         "pkg-2.6.1+1.21.neoforge" = _d3ICeVzJ;
         "pkg-2.6.1+1.20" = _fMYWEdyT;
         "pkg-2.6.1+1.20.forge" = _M2R7FvvF;
-        "default" = _M2R7FvvF;
+        "pkg-2.6.1+26.4" = _SR0WfKol;
+        "default" = _SR0WfKol;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kinetic-minecart";

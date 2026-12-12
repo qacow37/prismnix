@@ -881,6 +881,21 @@ let
             "file" = "cookedcarrots-26.3-neoforge-0.4.jar";
             "hash" = "sha512-f+bdEUJA2wxwmH8ANMPSXGG9/IM0IUeFnUBR+tGEWfO7OG7wDYXan2CfFiopJ3+vSmDpo7qXg1JibKcuWDJhjQ==";
         };
+        _bIQcdNWf = {
+            "id" = "bIQcdNWf";
+            "file" = "cookedcarrots-26.4-fabric-0.4.jar";
+            "hash" = "sha512-TCxbQ7o+1ZC5vRNM+AQ7Qcdvioqaag/xLs50+6oNink9Hck+DmhBzsElHdJ8sVmkFqRKehc6o+k15T/l/l++vQ==";
+        };
+        _6E4bITWa = {
+            "id" = "6E4bITWa";
+            "file" = "cookedcarrots-26.4-forge-0.4.jar";
+            "hash" = "sha512-Qx6QsvoxrCtA3oJZC3zlS+P+DZpquIYSFMhAz60s8LjjUMDnatPrlIPKnEghCK1LSIMgkwhGGxB0cuxuXH3mMg==";
+        };
+        _JPxbJ8yM = {
+            "id" = "JPxbJ8yM";
+            "file" = "cookedcarrots-26.4-neoforge-0.4.jar";
+            "hash" = "sha512-DAwJPDZMeJR8wgG7NN5jBO6VSNMKDZkQk3u+s36mZPRzEU7GYGziTf+3YTdG4zlsmE7Zca2CX9Pvl6N+giQNdg==";
+        };
     in {
         "6Q60XO9j" = _6Q60XO9j;
         "4IQ6BFRs" = _4IQ6BFRs;
@@ -1058,6 +1073,9 @@ let
         "mLqIh1xM" = _mLqIh1xM;
         "DieceP2e" = _DieceP2e;
         "bpIIws60" = _bpIIws60;
+        "bIQcdNWf" = _bIQcdNWf;
+        "6E4bITWa" = _6E4bITWa;
+        "JPxbJ8yM" = _JPxbJ8yM;
         "fabric-1.16.5" = _6Q60XO9j;
         "fabric-1.18.2" = _Zo7jncZW;
         "fabric-1.19" = _mCD4gVyA;
@@ -1091,6 +1109,7 @@ let
         "fabric-26.1.2" = _jVQlbUMV;
         "fabric-26.2" = _QATVfr3Y;
         "fabric-26.3" = _mLqIh1xM;
+        "fabric-26.4" = _bIQcdNWf;
         "quilt-1.16.5" = _6Q60XO9j;
         "quilt-1.18.2" = _Zo7jncZW;
         "quilt-1.19" = _mCD4gVyA;
@@ -1124,6 +1143,7 @@ let
         "quilt-26.1.2" = _jVQlbUMV;
         "quilt-26.2" = _QATVfr3Y;
         "quilt-26.3" = _mLqIh1xM;
+        "quilt-26.4" = _bIQcdNWf;
         "forge-1.16.5" = _CoMAfSZ7;
         "forge-1.17.1" = _A7xwLYLA;
         "forge-1.18" = _LkB8O1VU;
@@ -1158,6 +1178,7 @@ let
         "forge-26.1.2" = _enmZWgPE;
         "forge-26.2" = _IvYmPezG;
         "forge-26.3" = _DieceP2e;
+        "forge-26.4" = _6E4bITWa;
         "neoforge-1.20.4" = _BIq6tfSF;
         "neoforge-1.20.6" = _qtowHFZi;
         "neoforge-1.21" = _r6WE93hC;
@@ -1180,6 +1201,7 @@ let
         "neoforge-26.1.2" = _kf8FSE9L;
         "neoforge-26.2" = _2yDY64te;
         "neoforge-26.3" = _bpIIws60;
+        "neoforge-26.4" = _JPxbJ8yM;
         "pkg-1.16.5-6" = _6Q60XO9j;
         "pkg-1.18.2-2" = _4IQ6BFRs;
         "pkg-1.19-3" = _AbGrKkW2;
@@ -1356,7 +1378,10 @@ let
         "pkg-26.3-fabric-0.4" = _mLqIh1xM;
         "pkg-26.3-forge-0.4" = _DieceP2e;
         "pkg-26.3-neoforge-0.4" = _bpIIws60;
-        "default" = _bpIIws60;
+        "pkg-26.4-fabric-0.4" = _bIQcdNWf;
+        "pkg-26.4-forge-0.4" = _6E4bITWa;
+        "pkg-26.4-neoforge-0.4" = _JPxbJ8yM;
+        "default" = _JPxbJ8yM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cooked-carrots";

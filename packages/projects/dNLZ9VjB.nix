@@ -411,6 +411,11 @@ let
             "file" = "xaeros-playerposition-fabric-26.4-1.0.0.jar";
             "hash" = "sha512-Yh6M0MQYT28fM1zgl1kqC/18a7zWmaKl1wpLcWNkK3zZpoCV56SV7Hslpzfgr4SBIhkn+2n7qy+Pwt6wKasR4A==";
         };
+        _lrFyemxq = {
+            "id" = "lrFyemxq";
+            "file" = "xaeros-playerposition-forge-1.12.2-1.0.0.jar";
+            "hash" = "sha512-/PAcMwQOAM1w9x8hbGkKBxVGojpPaSEynpNkCICM4lQ4BXA1G1r0ZlYLFoDHYxJi5RGWdf5wCMkQJNSArdrXig==";
+        };
     in {
         "woCcKFwG" = _woCcKFwG;
         "eapbgnCH" = _eapbgnCH;
@@ -494,6 +499,7 @@ let
         "5dCx7STx" = _5dCx7STx;
         "xNB5s6CD" = _xNB5s6CD;
         "X7r0eiiN" = _X7r0eiiN;
+        "lrFyemxq" = _lrFyemxq;
         "fabric-1.21.11" = _66qOnfpj;
         "fabric-1.20.1" = _NrSAwxwa;
         "fabric-26.2" = _tinmPwEu;
@@ -535,6 +541,7 @@ let
         "forge-26.1.2" = _3ggBMmot;
         "forge-26.2" = _5dCx7STx;
         "forge-26.3" = _xNB5s6CD;
+        "forge-1.12.2" = _lrFyemxq;
         "pkg-fabric-1.0.0+mc1.21.11" = _woCcKFwG;
         "pkg-fabric-1.0.0+mc1.20.1" = _eapbgnCH;
         "pkg-neoforge-1.0.0+mc1.21.1" = _RyyM9dm3;
@@ -609,7 +616,8 @@ let
         "pkg-forge-1.3.0+mc26.2" = _5dCx7STx;
         "pkg-forge-1.3.0+mc26.3" = _xNB5s6CD;
         "pkg-fabric-1.0.0+mc26.4" = _X7r0eiiN;
-        "default" = _X7r0eiiN;
+        "pkg-forge-1.0.0+mc1.12.2" = _lrFyemxq;
+        "default" = _lrFyemxq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaeros-playerposition";

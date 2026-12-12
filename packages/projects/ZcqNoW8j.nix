@@ -446,6 +446,11 @@ let
             "file" = "skeletonhorsespawn-26.1.2-4.5.jar";
             "hash" = "sha512-+md9IJvzWexnAjnSlRP3ExTNswKt48q8tDCsWJu+O1zpzaT8lGMjyt5ezMgATdbo+4j+BuPPmuqevXdDPdFsRA==";
         };
+        _NwGVzN9n = {
+            "id" = "NwGVzN9n";
+            "file" = "skeletonhorsespawn-26.4.0-4.5.jar";
+            "hash" = "sha512-a4Yj6MFibj4jpn9iyY7oYjFo1lqG+I3dKhd1nYXiWxOVfyFpBOpsXvNjSw1nKtHp5wi0ZzLABn7guVNa42OPGA==";
+        };
     in {
         "4cmVha2O" = _4cmVha2O;
         "R6CtjGFE" = _R6CtjGFE;
@@ -536,6 +541,7 @@ let
         "cuTJvk2S" = _cuTJvk2S;
         "7jS2KBeL" = _7jS2KBeL;
         "fge46iiz" = _fge46iiz;
+        "NwGVzN9n" = _NwGVzN9n;
         "fabric-1.16.5" = _fIAtr0DQ;
         "fabric-1.18.2" = _V905zClb;
         "fabric-1.19.2" = _HiTCGHfW;
@@ -565,6 +571,7 @@ let
         "fabric-26.1.2" = _fge46iiz;
         "fabric-26.2" = _cuTJvk2S;
         "fabric-26.3" = _7jS2KBeL;
+        "fabric-26.4" = _NwGVzN9n;
         "forge-1.16.5" = _z54iXzeP;
         "forge-1.18.2" = _V905zClb;
         "forge-1.19.2" = _HiTCGHfW;
@@ -592,6 +599,7 @@ let
         "forge-26.1.2" = _fge46iiz;
         "forge-26.2" = _cuTJvk2S;
         "forge-26.3" = _7jS2KBeL;
+        "forge-26.4" = _NwGVzN9n;
         "quilt-1.18.2" = _V905zClb;
         "quilt-1.19.2" = _HiTCGHfW;
         "quilt-1.19.3" = _vMCKv8Hi;
@@ -620,6 +628,7 @@ let
         "quilt-26.1.2" = _fge46iiz;
         "quilt-26.2" = _cuTJvk2S;
         "quilt-26.3" = _7jS2KBeL;
+        "quilt-26.4" = _NwGVzN9n;
         "neoforge-1.20.2" = _MDah7CdE;
         "neoforge-1.20.1" = _C61zT2wC;
         "neoforge-1.20.3" = _v6xoMUB6;
@@ -643,6 +652,7 @@ let
         "neoforge-26.1.2" = _fge46iiz;
         "neoforge-26.2" = _cuTJvk2S;
         "neoforge-26.3" = _7jS2KBeL;
+        "neoforge-26.4" = _NwGVzN9n;
         "pkg-1.16.5-2.3-fabric" = _4cmVha2O;
         "pkg-1.18.2-2.3-fabric" = _R6CtjGFE;
         "pkg-1.19.2-2.5-fabric" = _gIbMdVPf;
@@ -732,7 +742,8 @@ let
         "pkg-26.2.0-4.5-fabric+forge+neo" = _cuTJvk2S;
         "pkg-26.3.0-4.5-fabric+forge+neo" = _7jS2KBeL;
         "pkg-26.1.2-4.5-fabric+forge+neo" = _fge46iiz;
-        "default" = _fge46iiz;
+        "pkg-26.4.0-4.5-fabric+forge+neo" = _NwGVzN9n;
+        "default" = _NwGVzN9n;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skeleton-horse-spawn";

@@ -311,6 +311,16 @@ let
             "file" = "hand-shaker-paper-7.0.1-1.21+.jar";
             "hash" = "sha512-1X8l5BskiPKhR7vgUaiAqHHYK/Uf22MxjLN9sUUEQSjANmfgwwQxIyqwNSgEcjW0Gd6pc9yaD2c5FY5nkkAQkw==";
         };
+        _pnLjfVaC = {
+            "id" = "pnLjfVaC";
+            "file" = "hand-shaker-fabric-7.0.1-26.4-s.jar";
+            "hash" = "sha512-4Tvh+f3riOvpEija8biJtqkI9xgf0XRUV0XSnmpaP24h6cGYGSv6LggCmLDPdMjwTTXBQlO0p7Kd+n3hg9j99g==";
+        };
+        _UUdNE0wu = {
+            "id" = "UUdNE0wu";
+            "file" = "hand_shaker-neo-7.0.1-26.4.jar";
+            "hash" = "sha512-knVYaNDRFnw2dRvGY0jX248jZv1kTPpDmGhOWta8iH3gsNfmLAPE0mO594jza0G9TTpl26QMPFsFqfbQV7W3KQ==";
+        };
     in {
         "LoGAUbRk" = _LoGAUbRk;
         "cpYtodg1" = _cpYtodg1;
@@ -374,6 +384,8 @@ let
         "jMuV9ydH" = _jMuV9ydH;
         "y2XDrM6h" = _y2XDrM6h;
         "748FrgCN" = _748FrgCN;
+        "pnLjfVaC" = _pnLjfVaC;
+        "UUdNE0wu" = _UUdNE0wu;
         "fabric-1.21.8" = _jMuV9ydH;
         "fabric-1.21.9" = _jMuV9ydH;
         "fabric-1.21.10" = _jMuV9ydH;
@@ -390,6 +402,7 @@ let
         "fabric-26.1.1" = _AZZM7QwQ;
         "fabric-26.1.2" = _AZZM7QwQ;
         "fabric-26.2" = _AZZM7QwQ;
+        "fabric-26.4" = _pnLjfVaC;
         "paper-1.21.8" = _748FrgCN;
         "paper-1.21.9" = _748FrgCN;
         "paper-1.21" = _748FrgCN;
@@ -456,6 +469,7 @@ let
         "neoforge-26.1.1" = _kCc1XqvU;
         "neoforge-26.1.2" = _kCc1XqvU;
         "neoforge-26.2" = _kCc1XqvU;
+        "neoforge-26.4" = _UUdNE0wu;
         "pkg-1.0.0" = _nxfKrIjI;
         "pkg-1.0.0-1.21.10" = _xCR8JPTP;
         "pkg-1.0.0-1.21.x" = _pWckcrzV;
@@ -505,7 +519,9 @@ let
         "pkg-7.0.1-1.21+Fabric" = _jMuV9ydH;
         "pkg-7.0.1-1.21+NeoForge" = _y2XDrM6h;
         "pkg-7.0.1-u" = _748FrgCN;
-        "default" = _748FrgCN;
+        "pkg-7.0.1-26.4+Fabric" = _pnLjfVaC;
+        "pkg-7.0.1-26.4+Neoforge" = _UUdNE0wu;
+        "default" = _UUdNE0wu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hand-shaker";

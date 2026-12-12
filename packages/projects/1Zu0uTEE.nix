@@ -1546,6 +1546,21 @@ let
             "file" = "mcjtylib-1.20-8.0.12.jar";
             "hash" = "sha512-jEarp+85LxkiIZNk38QQlBawnZGjJlAisTxRPPJoeOv+sSAX6DB70tIbIvl0u8EKsGmy1u7lEL1IUKL/9bNwOw==";
         };
+        _rmFAB1C3 = {
+            "id" = "rmFAB1C3";
+            "file" = "mcjtylib-fabric-26.1.2-10.0.6-fabric.jar";
+            "hash" = "sha512-UquIJnl7K/Gbb5DEs9ojMZp20o1x3mlGgfDP7JJLz2kt72xlwaxJ9S1CuN8AIeUNxgsllcm9re4Jkz7U5S3Klw==";
+        };
+        _bevUmpqX = {
+            "id" = "bevUmpqX";
+            "file" = "mcjtylib-fabric-26.2-10.0.6-fabric.jar";
+            "hash" = "sha512-OPSISixv9HBcw9K+Tt26j/Pb+0chpO48Fun7yntJm2NPFg4RFAv/5OEEwsScmxjsQjYVcMNMkOIw2+71N2JhqA==";
+        };
+        _PQFrJ8Uc = {
+            "id" = "PQFrJ8Uc";
+            "file" = "mcjtylib-fabric-26.3-11.0.7-fabric.jar";
+            "hash" = "sha512-8xujO8X33jQCi3pkn0ytdE7P+SZ30EqnRXLDaMzMDHwEUFcgDjIW+si5T3FvCbUFS/tTQLyhPLqqSAkjHJnT6Q==";
+        };
     in {
         "FL0pJfDF" = _FL0pJfDF;
         "KIprrl1c" = _KIprrl1c;
@@ -1856,6 +1871,9 @@ let
         "hA9PZcsN" = _hA9PZcsN;
         "qNhzLEG4" = _qNhzLEG4;
         "SsRjAEiL" = _SsRjAEiL;
+        "rmFAB1C3" = _rmFAB1C3;
+        "bevUmpqX" = _bevUmpqX;
+        "PQFrJ8Uc" = _PQFrJ8Uc;
         "forge-1.7.10" = _EIS07pmm;
         "forge-1.8.8" = _EKFMTX5J;
         "forge-1.8.9" = _wk2tNvFw;
@@ -1888,9 +1906,9 @@ let
         "neoforge-26.2" = _5dN0TRCN;
         "neoforge-26.3" = _3Zqq4ael;
         "neoforge-26.1.2" = _YdnVxL2E;
-        "fabric-26.2" = _oU06ZgXi;
-        "fabric-26.3" = _hA9PZcsN;
-        "fabric-26.1.2" = _yvWTafcM;
+        "fabric-26.2" = _bevUmpqX;
+        "fabric-26.3" = _PQFrJ8Uc;
+        "fabric-26.1.2" = _rmFAB1C3;
         "fabric-1.21.1" = _FdMHrmmN;
         "pkg-1.00beta1" = _FL0pJfDF;
         "pkg-1.00" = _KIprrl1c;
@@ -2201,7 +2219,10 @@ let
         "pkg-26.3-11.0.6-fabric" = _hA9PZcsN;
         "pkg-1.20-8.0.11" = _qNhzLEG4;
         "pkg-1.20-8.0.12" = _SsRjAEiL;
-        "default" = _SsRjAEiL;
+        "pkg-26.1.2-10.0.6-fabric" = _rmFAB1C3;
+        "pkg-26.2-10.0.6-fabric" = _bevUmpqX;
+        "pkg-26.3-11.0.7-fabric" = _PQFrJ8Uc;
+        "default" = _PQFrJ8Uc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mcjtylib";

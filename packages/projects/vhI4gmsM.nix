@@ -421,6 +421,11 @@ let
             "file" = "torosautoattack-1.20.1+1.5.jar";
             "hash" = "sha512-VqO3aMxO/xlydwbqqY5lCK/ZNl2FRu4iUOOCIQlhcZd/a98B4qnIbWmvGXChDhYDy/ewYjkOLEH+dwJ88awVQw==";
         };
+        _fTQnbtXb = {
+            "id" = "fTQnbtXb";
+            "file" = "torosautoattack-26.4+1.0.jar";
+            "hash" = "sha512-mzPP/nviQ1o6q3L3rnq3qYVqWKhYFygidqmFg3bhD27NZ4y/pF525OK8XkX+cAKyOpSHRsMwXMkMIJw353bgpw==";
+        };
     in {
         "S8AU5Gkc" = _S8AU5Gkc;
         "NP6Vtxry" = _NP6Vtxry;
@@ -506,6 +511,7 @@ let
         "WM11tNDm" = _WM11tNDm;
         "hee0oTIt" = _hee0oTIt;
         "8le839o9" = _8le839o9;
+        "fTQnbtXb" = _fTQnbtXb;
         "fabric-1.20.4" = _AucCPbzm;
         "fabric-1.18.2" = _B0kZae0Z;
         "fabric-1.19.4" = _uoImynC0;
@@ -528,6 +534,7 @@ let
         "fabric-26.1.2" = _8p9VqyWK;
         "fabric-26.2" = _ftcnnCQY;
         "fabric-26.3" = _z9XvgNEu;
+        "fabric-26.4" = _fTQnbtXb;
         "pkg-1.0" = _A7qeZWfF;
         "pkg-1.1" = _f3jgc2Bn;
         "pkg-1.2" = _mftHM0Xq;
@@ -573,7 +580,8 @@ let
         "pkg-1.21.1+1.9" = _WM11tNDm;
         "pkg-1.21.10+1.2" = _hee0oTIt;
         "pkg-1.20.1+1.5" = _8le839o9;
-        "default" = _8le839o9;
+        "pkg-26.4+1.0" = _fTQnbtXb;
+        "default" = _fTQnbtXb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "toros-auto-attack";

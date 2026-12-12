@@ -26,12 +26,18 @@ let
             "file" = "leash-villager-1.0.1+mc26.3.jar";
             "hash" = "sha512-hFwytNraHiquzdsA3F3u4Fco0msPP35qV8WNdrRlr5O1G84IWhVO0oZRSHJeKxRwCiHY5m0OsmNfk5K/jNgRgA==";
         };
+        _6YB2sEnM = {
+            "id" = "6YB2sEnM";
+            "file" = "leash-villager-1.0.2+mc26.4.jar";
+            "hash" = "sha512-h0DfoNydU8tHO/OziNZMLYEM30sza3/gxRbBdk6V5HDMf/vDBGHpO51SokxkNwEklUQRXHRTh3rNqjyLlvtNCw==";
+        };
     in {
         "TTOnRdmD" = _TTOnRdmD;
         "jI5OQJlK" = _jI5OQJlK;
         "e5g5rm48" = _e5g5rm48;
         "ffXenVVO" = _ffXenVVO;
         "OyKWmsnA" = _OyKWmsnA;
+        "6YB2sEnM" = _6YB2sEnM;
         "fabric-1.21.9" = _TTOnRdmD;
         "fabric-1.21.10" = _TTOnRdmD;
         "fabric-1.21.11" = _jI5OQJlK;
@@ -40,12 +46,14 @@ let
         "fabric-26.1.2" = _e5g5rm48;
         "fabric-26.2" = _ffXenVVO;
         "fabric-26.3" = _OyKWmsnA;
+        "fabric-26.4" = _6YB2sEnM;
         "pkg-1.0.0+mc1.21.9" = _TTOnRdmD;
         "pkg-1.0.0+mc1.21.11" = _jI5OQJlK;
         "pkg-1.0.0+mc26.1" = _e5g5rm48;
         "pkg-1.0.0+mc26.2" = _ffXenVVO;
         "pkg-1.0.1+mc26.3" = _OyKWmsnA;
-        "default" = _OyKWmsnA;
+        "pkg-1.0.2+mc26.4" = _6YB2sEnM;
+        "default" = _6YB2sEnM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "leash-villager";

@@ -61,6 +61,11 @@ let
             "file" = "FazRoleplayClothes-1.20.1-2.4.jar";
             "hash" = "sha512-dAbc67IZQdlKVUArnCyRzWNrRoR81s4V/ddm3TLzWs9dSbB7oxJrpZS1u0eqRKtK7LHk1cyO5FY4BCenrkiJfA==";
         };
+        _UMqWK7QO = {
+            "id" = "UMqWK7QO";
+            "file" = "FazRoleplayClothes-1.20.1-2.5.jar";
+            "hash" = "sha512-+qCLknvTO5aqLj1l9rhbtWClYMnSIFinDGtzNbWw+lScPP3CKILL81nnSI1oiNM46lkVEFF02luwBFR9eRILkw==";
+        };
     in {
         "JeM7YTSe" = _JeM7YTSe;
         "YGYxlfQv" = _YGYxlfQv;
@@ -74,7 +79,8 @@ let
         "VCvp7qRD" = _VCvp7qRD;
         "i8pFWVXh" = _i8pFWVXh;
         "ADWMsZR2" = _ADWMsZR2;
-        "forge-1.20.1" = _ADWMsZR2;
+        "UMqWK7QO" = _UMqWK7QO;
+        "forge-1.20.1" = _UMqWK7QO;
         "forge-1.18.2" = _XlCulVfv;
         "forge-1.19.2" = _Ci5FRArK;
         "neoforge-1.21.1" = _urYgvUDy;
@@ -89,7 +95,8 @@ let
         "pkg-2.2" = _VCvp7qRD;
         "pkg-2.3" = _i8pFWVXh;
         "pkg-2.4" = _ADWMsZR2;
-        "default" = _ADWMsZR2;
+        "pkg-2.5" = _UMqWK7QO;
+        "default" = _UMqWK7QO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fazs-roleplay-clothes";

@@ -116,6 +116,11 @@ let
             "file" = "MoogsVoyagerStructures-datapack-1.21-5.2.0.zip";
             "hash" = "sha512-tMp4U6rC2ol0p4PmvwjYXDZehknZgGqqov8/5WJ1LkElz4SUARq1YT7NYZ6ceQlArJT47u68N59bEardgvOEwA==";
         };
+        _mvcgeKnp = {
+            "id" = "mvcgeKnp";
+            "file" = "MoogsVoyagerStructures-datapack-1.21-5.2.1.zip";
+            "hash" = "sha512-3j+8kDDGMrYlk4RVPo+Rf8C+KRiKlT5KNsFAhp5G7ZzbKMGx8UZ5r6l1IwZnH5z4x/SsI0vcKOhSTIlcKVpfLQ==";
+        };
     in {
         "UATBPqnz" = _UATBPqnz;
         "pDSqHv82" = _pDSqHv82;
@@ -140,6 +145,7 @@ let
         "XfVactlS" = _XfVactlS;
         "HNiEUQHR" = _HNiEUQHR;
         "kKWmW3pl" = _kKWmW3pl;
+        "mvcgeKnp" = _mvcgeKnp;
         "datapack-1.18.2" = _UATBPqnz;
         "datapack-1.19" = _TF4zIaTS;
         "datapack-1.19.1" = _TF4zIaTS;
@@ -153,23 +159,24 @@ let
         "datapack-1.20.4" = _HNiEUQHR;
         "datapack-1.20.5" = _HNiEUQHR;
         "datapack-1.20.6" = _HNiEUQHR;
-        "datapack-1.21" = _kKWmW3pl;
-        "datapack-1.21.1" = _kKWmW3pl;
-        "datapack-1.21.2" = _kKWmW3pl;
-        "datapack-1.21.3" = _kKWmW3pl;
-        "datapack-1.21.4" = _kKWmW3pl;
-        "datapack-1.21.5" = _kKWmW3pl;
-        "datapack-1.21.6" = _kKWmW3pl;
-        "datapack-1.21.7" = _kKWmW3pl;
-        "datapack-1.21.8" = _kKWmW3pl;
-        "datapack-1.21.9" = _kKWmW3pl;
-        "datapack-1.21.10" = _kKWmW3pl;
-        "datapack-1.21.11" = _kKWmW3pl;
-        "datapack-26.1" = _kKWmW3pl;
-        "datapack-26.1.1" = _kKWmW3pl;
-        "datapack-26.1.2" = _kKWmW3pl;
-        "datapack-26.2" = _kKWmW3pl;
-        "datapack-26.3" = _kKWmW3pl;
+        "datapack-1.21" = _mvcgeKnp;
+        "datapack-1.21.1" = _mvcgeKnp;
+        "datapack-1.21.2" = _mvcgeKnp;
+        "datapack-1.21.3" = _mvcgeKnp;
+        "datapack-1.21.4" = _mvcgeKnp;
+        "datapack-1.21.5" = _mvcgeKnp;
+        "datapack-1.21.6" = _mvcgeKnp;
+        "datapack-1.21.7" = _mvcgeKnp;
+        "datapack-1.21.8" = _mvcgeKnp;
+        "datapack-1.21.9" = _mvcgeKnp;
+        "datapack-1.21.10" = _mvcgeKnp;
+        "datapack-1.21.11" = _mvcgeKnp;
+        "datapack-26.1" = _mvcgeKnp;
+        "datapack-26.1.1" = _mvcgeKnp;
+        "datapack-26.1.2" = _mvcgeKnp;
+        "datapack-26.2" = _mvcgeKnp;
+        "datapack-26.3" = _mvcgeKnp;
+        "datapack-26.4" = _mvcgeKnp;
         "fabric-1.19" = _nTHVa4Gg;
         "fabric-1.19.1" = _nTHVa4Gg;
         "fabric-1.19.2" = _nTHVa4Gg;
@@ -190,7 +197,8 @@ let
         "pkg-5.1.2" = _9NfpOLYJ;
         "pkg-5.1.3" = _XfVactlS;
         "pkg-5.2.0" = _kKWmW3pl;
-        "default" = _kKWmW3pl;
+        "pkg-5.2.1" = _mvcgeKnp;
+        "default" = _mvcgeKnp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mvs-moogs-voyager-structure-config-pack";

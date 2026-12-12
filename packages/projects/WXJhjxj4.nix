@@ -156,6 +156,16 @@ let
             "file" = "riverinjungle-neoforge-26.3-1.1.0.jar";
             "hash" = "sha512-b0y3eLHH5btvqa5ThBOQv/2+OiHyqrsIcICi/yqX0P6z+ooQWDF/DKS4TAaQswXN2mWk/Fg4bin9P6XYrFOnlw==";
         };
+        _1wxar20Q = {
+            "id" = "1wxar20Q";
+            "file" = "riverinjungle-fabric-26.4-1.1.0.jar";
+            "hash" = "sha512-pWyag3nPXXRCn2k7RolP1gArJcS03SWmdnYMqUUfAjez48il2qoRSfjdhqa1teBU2X2h+ZETK1zkJsyhg2Ku8Q==";
+        };
+        _wiXtWOhF = {
+            "id" = "wiXtWOhF";
+            "file" = "riverinjungle-neoforge-26.4-1.1.0.jar";
+            "hash" = "sha512-5zZAprwGqFzBXEhV/1a7jSiqB23qpzNCdNlOF/s15N8vpvpeTAPD2ffNbk+PU49sgG/AWqQGuh7qEtIk36mgMw==";
+        };
     in {
         "jYOaDGrr" = _jYOaDGrr;
         "bOvnrdE8" = _bOvnrdE8;
@@ -188,6 +198,8 @@ let
         "SWcLQgnm" = _SWcLQgnm;
         "h02BpGNM" = _h02BpGNM;
         "VIww4EKQ" = _VIww4EKQ;
+        "1wxar20Q" = _1wxar20Q;
+        "wiXtWOhF" = _wiXtWOhF;
         "fabric-1.20.1" = _bZTNDTv9;
         "fabric-1.21.1" = _E8eIsfqD;
         "fabric-1.21.11" = _Nm83wEci;
@@ -196,6 +208,7 @@ let
         "fabric-26.2" = _Z3paxlxU;
         "fabric-26.3" = _eSfElPYO;
         "fabric-1.19.2" = _OrUdhOOc;
+        "fabric-26.4" = _1wxar20Q;
         "forge-1.19.2" = _xGMLjo02;
         "forge-1.20.1" = _rfy3eoKa;
         "forge-1.21.1" = _nNvJ1zbe;
@@ -206,9 +219,10 @@ let
         "neoforge-26.1.2" = _SWcLQgnm;
         "neoforge-26.2" = _h02BpGNM;
         "neoforge-26.3" = _VIww4EKQ;
+        "neoforge-26.4" = _wiXtWOhF;
         "pkg-1.0.0" = _uEX83QZk;
-        "pkg-1.1.0" = _VIww4EKQ;
-        "default" = _VIww4EKQ;
+        "pkg-1.1.0" = _wiXtWOhF;
+        "default" = _wiXtWOhF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "riverinjungle";

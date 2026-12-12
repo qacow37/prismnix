@@ -531,6 +531,31 @@ let
             "file" = "deepslateinstamine-2.6.2.jar";
             "hash" = "sha512-yP2Mt1lYM0GW7twpMHdn0YMHP4Kc/jEHnVWRSKWXsXi2I15WY2guzbUX5pN5+r0joRo5Hphz686TJdtxP0MEBw==";
         };
+        _Jk9PrmaJ = {
+            "id" = "Jk9PrmaJ";
+            "file" = "deepslateinstamine-2.6.3.jar";
+            "hash" = "sha512-lZl/aZkvedIUcFEjZoKIW0soqkn6aXTH0ZGZgal+KdUI1jXSp+r99SdT9d/90iBBMWcHwX2P52smXgMxEmWrfQ==";
+        };
+        _Yh32N8YN = {
+            "id" = "Yh32N8YN";
+            "file" = "DeepslateInstamine_2.6.3_release_fabric_26.3.jar";
+            "hash" = "sha512-lZl/aZkvedIUcFEjZoKIW0soqkn6aXTH0ZGZgal+KdUI1jXSp+r99SdT9d/90iBBMWcHwX2P52smXgMxEmWrfQ==";
+        };
+        _1blFz638 = {
+            "id" = "1blFz638";
+            "file" = "DeepslateInstamine_2.6.3_release_neoforge_26.3.jar";
+            "hash" = "sha512-+Pbj5pHTXoWd1YxUDo9VlUXVyiJxmUnmXDEj1e+gz2XrEsPOuBjWSHqNsWNwMFzrbQp26N9sqYP1yjfQVcV1YQ==";
+        };
+        _YaXrtzzn = {
+            "id" = "YaXrtzzn";
+            "file" = "DeepslateInstamine_2.6.3_release_fabric_26.4.jar";
+            "hash" = "sha512-A0N8NuZy6cp8scWZgDE9XUP/Yfq2cz2oZOOPFza0AZIxMDuNFXKeib8UcMx3xjnDhUXm+RxwtiklprZ8q5y9qg==";
+        };
+        _nSFdZSPo = {
+            "id" = "nSFdZSPo";
+            "file" = "DeepslateInstamine_2.6.3_release_neoforge_26.4.jar";
+            "hash" = "sha512-jYbprNonpTdppoF9KczDOaEaSGbysXBfg92F3B2Gp/Dw4uJnbYeyZDX8OOhaBX1pyQsRCpYC3qkBcu0TSFDxbA==";
+        };
     in {
         "x5zrjRnS" = _x5zrjRnS;
         "vAQw0aTc" = _vAQw0aTc;
@@ -638,6 +663,11 @@ let
         "AJbaKY6E" = _AJbaKY6E;
         "zNPbHZLE" = _zNPbHZLE;
         "pKzF8jbq" = _pKzF8jbq;
+        "Jk9PrmaJ" = _Jk9PrmaJ;
+        "Yh32N8YN" = _Yh32N8YN;
+        "1blFz638" = _1blFz638;
+        "YaXrtzzn" = _YaXrtzzn;
+        "nSFdZSPo" = _nSFdZSPo;
         "forge-1.19" = _SDLMvDPY;
         "forge-1.17.1" = _CZr9iv9n;
         "forge-1.18.1" = _abOyjnS9;
@@ -676,6 +706,8 @@ let
         "fabric-1.21.11" = _JvUaCIjy;
         "fabric-26.1.2" = _1CjFJPJu;
         "fabric-26.2" = _zNPbHZLE;
+        "fabric-26.3" = _Yh32N8YN;
+        "fabric-26.4" = _YaXrtzzn;
         "neoforge-1.20.6" = _bCOF9nE1;
         "neoforge-1.21" = _y1h3Jc1y;
         "neoforge-1.21.3" = _eVsNoSh6;
@@ -690,6 +722,8 @@ let
         "neoforge-1.21.11" = _mFmwCyDn;
         "neoforge-26.1.2" = _AJbaKY6E;
         "neoforge-26.2" = _pKzF8jbq;
+        "neoforge-26.3" = _1blFz638;
+        "neoforge-26.4" = _nSFdZSPo;
         "pkg-1.5.1" = _x5zrjRnS;
         "pkg-2.0_release_fabric_1.17.1" = _vAQw0aTc;
         "pkg-2.0_release_forge_1.17.1" = _wapUe52R;
@@ -785,7 +819,12 @@ let
         "pkg-2.6.0" = _cxonJOZK;
         "pkg-2.6.1" = _JNy5iIEv;
         "pkg-2.6.2" = _pKzF8jbq;
-        "default" = _pKzF8jbq;
+        "pkg-2.6.3" = _Jk9PrmaJ;
+        "pkg-2.6.3_release_fabric_26.3" = _Yh32N8YN;
+        "pkg-2.6.3_release_neoforge_26.3" = _1blFz638;
+        "pkg-2.6.3_release_fabric_26.4" = _YaXrtzzn;
+        "pkg-2.6.3_release_neoforge_26.4" = _nSFdZSPo;
+        "default" = _nSFdZSPo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deepslate-instamine";

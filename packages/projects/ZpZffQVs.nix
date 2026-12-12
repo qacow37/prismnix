@@ -296,6 +296,156 @@ let
             "file" = "rosegoldequipment-fabric-1.21.11-1.11.0.jar";
             "hash" = "sha512-qmmy2zpLO1GNrZwI64kkjt9IUpz8gIj4YTTTeRxVgIHDQ0NjXT/C/aPt5FLGv6sR+KTuUBlaiUIhnKzIdioPnw==";
         };
+        _mjf7E6tc = {
+            "id" = "mjf7E6tc";
+            "file" = "rosegoldequipment-fabric-mc1.19-1.19.2-1.12.0.jar";
+            "hash" = "sha512-7E84XnpNvPJWnM5oPRqYt87Q4vTTiHF4onTWPpSWmNL+BsHXcbiCcrxoeFN0uL3fKhYKeKdvR5BC/t7iUxI/0Q==";
+        };
+        _Suq8O86U = {
+            "id" = "Suq8O86U";
+            "file" = "rosegoldequipment-forge-mc1.19-1.19.2-1.12.0.jar";
+            "hash" = "sha512-u4NkwslRCMRU6qJgX6/51CD4ELlhAaK1PIhDMeKiQDjiCfz2TktZ0Mpx1HjV0pOQDa4lO6uA236cAmEkh7xuRA==";
+        };
+        _mfkXXlGM = {
+            "id" = "mfkXXlGM";
+            "file" = "rosegoldequipment-fabric-mc1.19.4-1.12.0.jar";
+            "hash" = "sha512-cdiCvqTdRXmAhBM/3EigIO9ZJzFWKHrenC3trpsSer/G+cR9/paQkxz1LOtxP92zRjRdvRg3ClK5hYvSh0v8uQ==";
+        };
+        _lLMemD8I = {
+            "id" = "lLMemD8I";
+            "file" = "rosegoldequipment-forge-mc1.19.4-1.12.0.jar";
+            "hash" = "sha512-+XIFlU8eGOnIgfZ8iJZrQgb7iAQzwIZKeHAUC2eoHMqhCiCXi32FV6XbCFEQxN9Q/5+ScZJ+mf2y4rTVpdc3Ig==";
+        };
+        _Gen087RR = {
+            "id" = "Gen087RR";
+            "file" = "rosegoldequipment-fabric-mc1.20-1.20.1-1.12.0.jar";
+            "hash" = "sha512-/QKFr8W5uuDyEd3gn+WW1VJ/46njEISczgT91etSMoEaXWVb83l7sAY5U22iwdxzPBoSpeu/2fhQiT8rswovVg==";
+        };
+        _NxbL3TPP = {
+            "id" = "NxbL3TPP";
+            "file" = "rosegoldequipment-forge-mc1.20-1.20.1-1.12.0.jar";
+            "hash" = "sha512-JX5pJJQf9qa7Ibcy9X5Q4w28l1Adp8ehAXqV4BY+yW9BVz24NkZBwCVhN4u8Jd7/zRqAKBKqsKYEdKuw8LKx2g==";
+        };
+        _VBlRDT6e = {
+            "id" = "VBlRDT6e";
+            "file" = "rosegoldequipment-fabric-mc1.20.3-1.20.4-1.12.0.jar";
+            "hash" = "sha512-XoCoBdbXQO29DMMHnudrcJrMydx3Tg+SeyG1ttE/cCOnDK5b3Xl+ZV1WZzYdO/ox4+KCW3Q0c7eonwtWn19mjw==";
+        };
+        _EkKRLAVn = {
+            "id" = "EkKRLAVn";
+            "file" = "rosegoldequipment-neoforge-mc1.20.4-1.12.0.jar";
+            "hash" = "sha512-iZE047HF6LGjRpPjZKL+SR9CED7Mu4beCnzJuwSMbjLMQiSC/wCgry41XyFJ2vNpbu2zvb3mU8rG+wi9nNtfag==";
+        };
+        _8G1OH7Dv = {
+            "id" = "8G1OH7Dv";
+            "file" = "rosegoldequipment-fabric-mc1.20.5-1.20.6-1.12.0.jar";
+            "hash" = "sha512-AVX1IEI7RQZ1yHxc6B1fYZq1pYRRsziC1YtFXIw5iH5+iIwDT7LCYlkjjpNvoSGvgdo3OnffA1nyYKhzYOgGTg==";
+        };
+        _q2eBu1eW = {
+            "id" = "q2eBu1eW";
+            "file" = "rosegoldequipment-neoforge-mc1.20.6-1.12.0.jar";
+            "hash" = "sha512-FxE0mHIISfPu+1b8JiXyCwCvV3b7EBdfSiDYfghMNppygS3tTfko03bn4IrEzq7mMwHmnrReYqru4chlMx8cQg==";
+        };
+        _OJA2txAz = {
+            "id" = "OJA2txAz";
+            "file" = "rosegoldequipment-fabric-mc1.21-1.21.1-1.12.0.jar";
+            "hash" = "sha512-0sgM+mfUET5iLC4kWzQMeE93t44OcVBx0Xq4F02Pse5AhDxR852+l5HJgjppW0BqiyAgT6gE94Yj3cN9dxTajg==";
+        };
+        _D2UrARZO = {
+            "id" = "D2UrARZO";
+            "file" = "rosegoldequipment-neoforge-mc1.21.1-1.12.0.jar";
+            "hash" = "sha512-GLUroq+4ZTsSaphnBQlmuruWNwfrV6qmxkRGNkUb/vUJNhHZQQ+3mjojEm42chIuwtn1j4jHmOpr1TOsjfWT0w==";
+        };
+        _clBTthqg = {
+            "id" = "clBTthqg";
+            "file" = "rosegoldequipment-fabric-mc1.21.2-1.21.3-1.12.0.jar";
+            "hash" = "sha512-CT+gv4Vw+P6Rf5+XM7ZbliKlPoKjAizeioL+oDON+gjgdkLssw0NYTPPVIe4XA6TBIQyQchGzWnI/0ITQVlwhg==";
+        };
+        _9CjGENl1 = {
+            "id" = "9CjGENl1";
+            "file" = "rosegoldequipment-neoforge-mc1.21.3-1.12.0.jar";
+            "hash" = "sha512-vp/ajQSr5mr2z4F3P99Upv10pIkggtJdFO5Z8pRXxyz1xleKCkb1paRHbSzU5pHsaevkuNbLrkmYMxYJg0mY1w==";
+        };
+        _6Bfzh9fJ = {
+            "id" = "6Bfzh9fJ";
+            "file" = "rosegoldequipment-fabric-mc1.21.4-1.12.0.jar";
+            "hash" = "sha512-ZW1ASMTx+BG7FEzKxICOqfBJSamaRt8QyfAQCecue8bjuW0gd8bjPqg73y4qfBB20gaPV0wu5vbRXefK/eVehw==";
+        };
+        _n4NpgKGG = {
+            "id" = "n4NpgKGG";
+            "file" = "rosegoldequipment-neoforge-mc1.21.4-1.12.0.jar";
+            "hash" = "sha512-KH2TbcuYas4Pp36nq9fRgw3/2yI+W222JllTXIxINcBuAC9hAji8cTcJZB81yVNt85CLd2bG7vBDQMSYL7mrgw==";
+        };
+        _6kGjwStO = {
+            "id" = "6kGjwStO";
+            "file" = "rosegoldequipment-fabric-mc1.21.5-1.12.0.jar";
+            "hash" = "sha512-pyKnXl+1JuHK439fyKsLeUgZkqjLfgT7+BJtQ9ri8WKssR1O2tlrrjKR6s2QQPOocLogtJg/S8Qqjp/uv/fkmA==";
+        };
+        _lApnFEHF = {
+            "id" = "lApnFEHF";
+            "file" = "rosegoldequipment-neoforge-mc1.21.5-1.12.0.jar";
+            "hash" = "sha512-Em8zAYQELCLwlFr+Rjyc72RLNVXJdbOzjJPc2anf7r39rf1BHsU7RKflIkCpgDByUBNRddy5WeA03Jecq3vmhg==";
+        };
+        _S2ONvo4g = {
+            "id" = "S2ONvo4g";
+            "file" = "rosegoldequipment-fabric-mc1.21.6-1.21.8-1.12.0.jar";
+            "hash" = "sha512-ZS5uW71Kov/45zRsadKY8cXiLWaK+KxP77NJSYk6Bqy70aWF1KuGFvcvGimsgCyYIRuv1CIaKiISkZLVG96xzg==";
+        };
+        _MZ9r23zZ = {
+            "id" = "MZ9r23zZ";
+            "file" = "rosegoldequipment-neoforge-mc1.21.8-1.12.0.jar";
+            "hash" = "sha512-6LmzGK7tkjTtx7PY41NgHvH+TMm+UA3GvTMKii2ZqJLI+56KEISyEuoba3gTEbhgPbwSCvhl0qPX4do+V3KyWA==";
+        };
+        _ISN51ntv = {
+            "id" = "ISN51ntv";
+            "file" = "rosegoldequipment-fabric-mc1.21.9-1.21.10-1.12.0.jar";
+            "hash" = "sha512-1+f9IuEZh6mT0sJcyIEDdTGUG+bWnAQ10HyXrx194NzAKZGr6e4svWOT1WSymBwvJB6y8K4hh3CvqlRwOqE6kg==";
+        };
+        _Rm3fvD85 = {
+            "id" = "Rm3fvD85";
+            "file" = "rosegoldequipment-neoforge-mc1.21.10-1.12.0.jar";
+            "hash" = "sha512-9vyDUwRtZxUSp77kBxhe21sijoFF4hrUI+UGRAngwLDkiqu1U4wgUoiW4kx5fu58/EbuIZZtHPBPNrF/sLT3hg==";
+        };
+        _sewXBCxB = {
+            "id" = "sewXBCxB";
+            "file" = "rosegoldequipment-fabric-mc1.21.11-1.12.0.jar";
+            "hash" = "sha512-PlGOEcCerQ8jQ3voOmqiGlJieHrqYPt0ZwLUFcIKsaTh6jwKWtDuzfvE3cAbw5sc+uNM/Kodqk9OondRrAQHjA==";
+        };
+        _O76EsrcZ = {
+            "id" = "O76EsrcZ";
+            "file" = "rosegoldequipment-neoforge-mc1.21.11-1.12.0.jar";
+            "hash" = "sha512-mCTH7nhjYsfexVqZW4xtkIwJotjV2LatHPSbjR8TP0gYF1/W+YV2oHMjgxZfF1L8BTv5PotRts2Z97z0efwvsg==";
+        };
+        _nt41QYF0 = {
+            "id" = "nt41QYF0";
+            "file" = "rosegoldequipment-fabric-mc26.1-1.12.0.jar";
+            "hash" = "sha512-no4fYjOIWtz9EilNUq89y3JVfDpcDyKrFp1SaBUjDfSohSLs8bs9eQj47R4A2P8u4sNG1LriZJcZKqwoPRyBCA==";
+        };
+        _uqe1HL64 = {
+            "id" = "uqe1HL64";
+            "file" = "rosegoldequipment-neoforge-mc26.1-1.12.0.jar";
+            "hash" = "sha512-9elnbgd80Wxl9puryEEX1Qf7GYmpvJVuJyBMcKa4jiJMdM5emu52uOm6X85Vn/LP/Zqhonw7WIZvZ3kUG8fRBw==";
+        };
+        _SV1ENWUZ = {
+            "id" = "SV1ENWUZ";
+            "file" = "rosegoldequipment-fabric-mc26.2-1.12.0.jar";
+            "hash" = "sha512-PTUwckkJ+s6HaFM42n47wWz2nX1/9bxTnZctnrku5Hj89ELA8L8TMKd8/CKUM/OHQ0bt2/KasDxhcLq7EBfZzA==";
+        };
+        _88GohHZs = {
+            "id" = "88GohHZs";
+            "file" = "rosegoldequipment-neoforge-mc26.2-1.12.0.jar";
+            "hash" = "sha512-2IFJ5z75/orpvMwyPXb7cXgUninWDnJMs5A3go0DJGR3Y4l57n3YGkkt0eajkHxp5EgMaNch9r7Jy9RdQuSGSA==";
+        };
+        _J8Feix0h = {
+            "id" = "J8Feix0h";
+            "file" = "rosegoldequipment-fabric-mc26.3-1.12.0.jar";
+            "hash" = "sha512-SVJNr+3tvR1OiDWnG0BNOym0zOS9phZoWaa+pwU110Xziqqr9KBuzSMaqiCQh44O6o0EotY1o/Z1t30941E83Q==";
+        };
+        _P8AXDUsq = {
+            "id" = "P8AXDUsq";
+            "file" = "rosegoldequipment-neoforge-mc26.3-1.12.0.jar";
+            "hash" = "sha512-JslQ+YHFFBzLbu8Q2lWZ2ajmSaL8Z7wBSbWHA8S8FewiOqKZG5u/YJ70sKbOseRUTiHZqmYX2zU18Z7ffwmHpQ==";
+        };
     in {
         "EmjDGQDc" = _EmjDGQDc;
         "sqYxoxu9" = _sqYxoxu9;
@@ -356,36 +506,87 @@ let
         "wreJuCWm" = _wreJuCWm;
         "2hSLcy5S" = _2hSLcy5S;
         "iEJSwcD1" = _iEJSwcD1;
-        "fabric-1.20" = _uswiNwoW;
-        "fabric-1.20.1" = _uswiNwoW;
-        "fabric-1.21" = _XZMlToRo;
-        "fabric-1.21.1" = _XZMlToRo;
-        "fabric-1.21.6" = _LLEI8jcf;
-        "fabric-1.21.7" = _LLEI8jcf;
-        "fabric-1.21.8" = _LLEI8jcf;
-        "fabric-1.21.9" = _LLEI8jcf;
-        "fabric-1.21.10" = _LLEI8jcf;
-        "fabric-1.21.11" = _iEJSwcD1;
-        "fabric-26.3" = _QsDlCbIn;
-        "fabric-26.1.2" = _wreJuCWm;
-        "fabric-26.2" = _7DtveBEI;
+        "mjf7E6tc" = _mjf7E6tc;
+        "Suq8O86U" = _Suq8O86U;
+        "mfkXXlGM" = _mfkXXlGM;
+        "lLMemD8I" = _lLMemD8I;
+        "Gen087RR" = _Gen087RR;
+        "NxbL3TPP" = _NxbL3TPP;
+        "VBlRDT6e" = _VBlRDT6e;
+        "EkKRLAVn" = _EkKRLAVn;
+        "8G1OH7Dv" = _8G1OH7Dv;
+        "q2eBu1eW" = _q2eBu1eW;
+        "OJA2txAz" = _OJA2txAz;
+        "D2UrARZO" = _D2UrARZO;
+        "clBTthqg" = _clBTthqg;
+        "9CjGENl1" = _9CjGENl1;
+        "6Bfzh9fJ" = _6Bfzh9fJ;
+        "n4NpgKGG" = _n4NpgKGG;
+        "6kGjwStO" = _6kGjwStO;
+        "lApnFEHF" = _lApnFEHF;
+        "S2ONvo4g" = _S2ONvo4g;
+        "MZ9r23zZ" = _MZ9r23zZ;
+        "ISN51ntv" = _ISN51ntv;
+        "Rm3fvD85" = _Rm3fvD85;
+        "sewXBCxB" = _sewXBCxB;
+        "O76EsrcZ" = _O76EsrcZ;
+        "nt41QYF0" = _nt41QYF0;
+        "uqe1HL64" = _uqe1HL64;
+        "SV1ENWUZ" = _SV1ENWUZ;
+        "88GohHZs" = _88GohHZs;
+        "J8Feix0h" = _J8Feix0h;
+        "P8AXDUsq" = _P8AXDUsq;
+        "fabric-1.20" = _Gen087RR;
+        "fabric-1.20.1" = _Gen087RR;
+        "fabric-1.21" = _OJA2txAz;
+        "fabric-1.21.1" = _OJA2txAz;
+        "fabric-1.21.6" = _S2ONvo4g;
+        "fabric-1.21.7" = _S2ONvo4g;
+        "fabric-1.21.8" = _S2ONvo4g;
+        "fabric-1.21.9" = _ISN51ntv;
+        "fabric-1.21.10" = _ISN51ntv;
+        "fabric-1.21.11" = _sewXBCxB;
+        "fabric-26.3" = _J8Feix0h;
+        "fabric-26.1.2" = _nt41QYF0;
+        "fabric-26.2" = _SV1ENWUZ;
         "fabric-26.1.1" = _wreJuCWm;
         "fabric-26.1" = _wreJuCWm;
+        "fabric-1.19" = _mjf7E6tc;
+        "fabric-1.19.1" = _mjf7E6tc;
+        "fabric-1.19.2" = _mjf7E6tc;
+        "fabric-1.19.4" = _mfkXXlGM;
+        "fabric-1.20.3" = _VBlRDT6e;
+        "fabric-1.20.4" = _VBlRDT6e;
+        "fabric-1.20.5" = _8G1OH7Dv;
+        "fabric-1.20.6" = _8G1OH7Dv;
+        "fabric-1.21.2" = _clBTthqg;
+        "fabric-1.21.3" = _clBTthqg;
+        "fabric-1.21.4" = _6Bfzh9fJ;
+        "fabric-1.21.5" = _6kGjwStO;
         "neoforge-1.21" = _a1qbn1Fo;
-        "neoforge-1.21.1" = _a1qbn1Fo;
-        "neoforge-1.21.11" = _2hSLcy5S;
+        "neoforge-1.21.1" = _D2UrARZO;
+        "neoforge-1.21.11" = _O76EsrcZ;
         "neoforge-1.21.6" = _O8BtkiBe;
         "neoforge-1.21.7" = _O8BtkiBe;
-        "neoforge-1.21.8" = _O8BtkiBe;
+        "neoforge-1.21.8" = _MZ9r23zZ;
         "neoforge-1.21.9" = _O8BtkiBe;
-        "neoforge-1.21.10" = _O8BtkiBe;
-        "neoforge-26.1.2" = _MTq5Zzkf;
-        "neoforge-26.2" = _RSaDKvII;
-        "neoforge-26.3" = _PhYCbQFr;
+        "neoforge-1.21.10" = _Rm3fvD85;
+        "neoforge-26.1.2" = _uqe1HL64;
+        "neoforge-26.2" = _88GohHZs;
+        "neoforge-26.3" = _P8AXDUsq;
         "neoforge-26.1.1" = _MTq5Zzkf;
         "neoforge-26.1" = _MTq5Zzkf;
-        "forge-1.20" = _2Lkp0yEw;
-        "forge-1.20.1" = _2Lkp0yEw;
+        "neoforge-1.20.4" = _EkKRLAVn;
+        "neoforge-1.20.6" = _q2eBu1eW;
+        "neoforge-1.21.3" = _9CjGENl1;
+        "neoforge-1.21.4" = _n4NpgKGG;
+        "neoforge-1.21.5" = _lApnFEHF;
+        "forge-1.20" = _NxbL3TPP;
+        "forge-1.20.1" = _NxbL3TPP;
+        "forge-1.19" = _Suq8O86U;
+        "forge-1.19.1" = _Suq8O86U;
+        "forge-1.19.2" = _Suq8O86U;
+        "forge-1.19.4" = _lLMemD8I;
         "pkg-1.0" = _EmjDGQDc;
         "pkg-1.1" = _sqYxoxu9;
         "pkg-1.2" = _EuQ16Hya;
@@ -414,7 +615,8 @@ let
         "pkg-1.8.9" = _LLEI8jcf;
         "pkg-1.10.0" = _cWc4FHdP;
         "pkg-1.11.0" = _iEJSwcD1;
-        "default" = _iEJSwcD1;
+        "pkg-1.12.0" = _P8AXDUsq;
+        "default" = _P8AXDUsq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rose-gold-equipment";

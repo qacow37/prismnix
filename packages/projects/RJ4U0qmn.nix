@@ -1196,6 +1196,21 @@ let
             "file" = "serversidehorror-26.3-neoforge-5.3.jar";
             "hash" = "sha512-goArfg/rBYxsiERMgbIKX+A+qAO7EVnVzJSXoIjJzJNuPzqB4wBKbwVC3zl6BpV9Ags1u6LWEqYh/NwzJj4Cwg==";
         };
+        _bsktx73r = {
+            "id" = "bsktx73r";
+            "file" = "serversidehorror-26.4-fabric-5.3.jar";
+            "hash" = "sha512-kXFDdr3WfLzxMDvL9OEXX9UOgRr6w4SaCuoLkBhLSMi7u6DKRhut4M9MEslANml8oWJUdjvMd0MJwM/FBDsAPg==";
+        };
+        _biNY9UHT = {
+            "id" = "biNY9UHT";
+            "file" = "serversidehorror-26.4-forge-5.3.jar";
+            "hash" = "sha512-QnkoCFVdFUZKaurigtpLI26Z3HVje2Y+qCneax96CtIhLy2qJHV2ch7U1H6V3zkD4deFYzOFj6xOo0Wq8bxtxA==";
+        };
+        _RlUN9kPB = {
+            "id" = "RlUN9kPB";
+            "file" = "serversidehorror-26.4-neoforge-5.3.jar";
+            "hash" = "sha512-q53qlcNtkNi5uke90PaTITYHyB06lgrIihnf1Qnz2tqB4XHteU4k+xYY5Bo+0q+SO/QYP3TZVzwjqiy9SqBAeg==";
+        };
     in {
         "FPUYLnPg" = _FPUYLnPg;
         "n5ZGu3F3" = _n5ZGu3F3;
@@ -1436,6 +1451,9 @@ let
         "qa5o8qNC" = _qa5o8qNC;
         "o8tHuP5D" = _o8tHuP5D;
         "Ydb8fHWV" = _Ydb8fHWV;
+        "bsktx73r" = _bsktx73r;
+        "biNY9UHT" = _biNY9UHT;
+        "RlUN9kPB" = _RlUN9kPB;
         "fabric-1.19.2" = _ZfvPWniD;
         "fabric-1.19.4" = _MneGelOV;
         "fabric-1.20" = _TpWlmD00;
@@ -1464,6 +1482,7 @@ let
         "fabric-26.3" = _qa5o8qNC;
         "fabric-1.19" = _ZfvPWniD;
         "fabric-1.19.1" = _ZfvPWniD;
+        "fabric-26.4" = _bsktx73r;
         "quilt-1.19.2" = _ZfvPWniD;
         "quilt-1.19.4" = _MneGelOV;
         "quilt-1.20" = _TpWlmD00;
@@ -1492,6 +1511,7 @@ let
         "quilt-26.3" = _qa5o8qNC;
         "quilt-1.19" = _ZfvPWniD;
         "quilt-1.19.1" = _ZfvPWniD;
+        "quilt-26.4" = _bsktx73r;
         "forge-1.19" = _GhpURdAf;
         "forge-1.19.1" = _GhpURdAf;
         "forge-1.19.2" = _GhpURdAf;
@@ -1520,6 +1540,7 @@ let
         "forge-26.1.2" = _rmT8aJYZ;
         "forge-26.2" = _VWnTxGCJ;
         "forge-26.3" = _o8tHuP5D;
+        "forge-26.4" = _biNY9UHT;
         "neoforge-1.20" = _YXxHlX2A;
         "neoforge-1.20.1" = _YXxHlX2A;
         "neoforge-1.20.5" = _MbtsEQWa;
@@ -1541,6 +1562,7 @@ let
         "neoforge-26.1.2" = _2VPsytFb;
         "neoforge-26.2" = _2M0uI2bz;
         "neoforge-26.3" = _Ydb8fHWV;
+        "neoforge-26.4" = _RlUN9kPB;
         "pkg-1.19.2-fabric-2" = _FPUYLnPg;
         "pkg-1.19.2-forge-2" = _n5ZGu3F3;
         "pkg-1.19.4-fabric-2" = _JbO45Ds2;
@@ -1779,7 +1801,10 @@ let
         "pkg-26.3-fabric-5.3" = _qa5o8qNC;
         "pkg-26.3-forge-5.3" = _o8tHuP5D;
         "pkg-26.3-neoforge-5.3" = _Ydb8fHWV;
-        "default" = _Ydb8fHWV;
+        "pkg-26.4-fabric-5.3" = _bsktx73r;
+        "pkg-26.4-forge-5.3" = _biNY9UHT;
+        "pkg-26.4-neoforge-5.3" = _RlUN9kPB;
+        "default" = _RlUN9kPB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "server-side-horror";

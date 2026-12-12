@@ -306,6 +306,16 @@ let
             "file" = "kotlinforforge-4.13.0-all.jar";
             "hash" = "sha512-Gkm6w03rN7sh+CON6xIasLzT3QPEIy2n+0nX+eFII8Yi9wx4LTIGm4VSg3HFNK6B29wXvlpXio/MY1cJ4XkvkA==";
         };
+        _XGrr806v = {
+            "id" = "XGrr806v";
+            "file" = "kotlinforforge-6.6.0-all.jar";
+            "hash" = "sha512-J4WFi2vklOlKK139Cntf15jOcYN3eBK8+7PMhgr/UW29fzwJm7bfZd2gofWvBmztym70v36kUd7BpIHG6Bh8eA==";
+        };
+        _mgARHmaN = {
+            "id" = "mgARHmaN";
+            "file" = "kotlinforforge-4.13.0-all.jar";
+            "hash" = "sha512-Gkm6w03rN7sh+CON6xIasLzT3QPEIy2n+0nX+eFII8Yi9wx4LTIGm4VSg3HFNK6B29wXvlpXio/MY1cJ4XkvkA==";
+        };
     in {
         "zpPkJKgQ" = _zpPkJKgQ;
         "V7V7Pvv8" = _V7V7Pvv8;
@@ -368,6 +378,8 @@ let
         "sGsRJU5e" = _sGsRJU5e;
         "9ZlVvei8" = _9ZlVvei8;
         "rEEVAG1w" = _rEEVAG1w;
+        "XGrr806v" = _XGrr806v;
+        "mgARHmaN" = _mgARHmaN;
         "forge-1.14" = _ELlLPLYg;
         "forge-1.14.1" = _ELlLPLYg;
         "forge-1.14.2" = _ELlLPLYg;
@@ -390,13 +402,13 @@ let
         "forge-1.19" = _NBn3sEQk;
         "forge-1.19.1" = _NBn3sEQk;
         "forge-1.19.2" = _NBn3sEQk;
-        "forge-1.19.3" = _rEEVAG1w;
-        "forge-1.19.4" = _rEEVAG1w;
-        "forge-1.20" = _rEEVAG1w;
-        "forge-1.20.1" = _rEEVAG1w;
-        "forge-1.20.2" = _rEEVAG1w;
-        "forge-1.20.3" = _rEEVAG1w;
-        "forge-1.20.4" = _rEEVAG1w;
+        "forge-1.19.3" = _mgARHmaN;
+        "forge-1.19.4" = _mgARHmaN;
+        "forge-1.20" = _mgARHmaN;
+        "forge-1.20.1" = _mgARHmaN;
+        "forge-1.20.2" = _mgARHmaN;
+        "forge-1.20.3" = _mgARHmaN;
+        "forge-1.20.4" = _mgARHmaN;
         "forge-1.20.6" = _9ZlVvei8;
         "forge-1.21" = _9ZlVvei8;
         "forge-1.21.1" = _9ZlVvei8;
@@ -410,13 +422,13 @@ let
         "forge-1.21.9" = _KNsvqa2M;
         "forge-1.21.10" = _KNsvqa2M;
         "forge-1.21.11" = _KNsvqa2M;
-        "neoforge-1.19.3" = _rEEVAG1w;
-        "neoforge-1.19.4" = _rEEVAG1w;
-        "neoforge-1.20" = _rEEVAG1w;
-        "neoforge-1.20.1" = _rEEVAG1w;
-        "neoforge-1.20.2" = _rEEVAG1w;
-        "neoforge-1.20.3" = _rEEVAG1w;
-        "neoforge-1.20.4" = _rEEVAG1w;
+        "neoforge-1.19.3" = _mgARHmaN;
+        "neoforge-1.19.4" = _mgARHmaN;
+        "neoforge-1.20" = _mgARHmaN;
+        "neoforge-1.20.1" = _mgARHmaN;
+        "neoforge-1.20.2" = _mgARHmaN;
+        "neoforge-1.20.3" = _mgARHmaN;
+        "neoforge-1.20.4" = _mgARHmaN;
         "neoforge-1.20.5" = _bTzmIDY7;
         "neoforge-1.20.6" = _9ZlVvei8;
         "neoforge-1.21" = _9ZlVvei8;
@@ -428,14 +440,15 @@ let
         "neoforge-1.21.6" = _9ZlVvei8;
         "neoforge-1.21.7" = _9ZlVvei8;
         "neoforge-1.21.8" = _9ZlVvei8;
-        "neoforge-1.21.9" = _sGsRJU5e;
-        "neoforge-1.21.10" = _sGsRJU5e;
-        "neoforge-1.21.11" = _sGsRJU5e;
-        "neoforge-26.1" = _sGsRJU5e;
-        "neoforge-26.1.1" = _sGsRJU5e;
-        "neoforge-26.1.2" = _sGsRJU5e;
-        "neoforge-26.2" = _sGsRJU5e;
-        "neoforge-26.3" = _sGsRJU5e;
+        "neoforge-1.21.9" = _XGrr806v;
+        "neoforge-1.21.10" = _XGrr806v;
+        "neoforge-1.21.11" = _XGrr806v;
+        "neoforge-26.1" = _XGrr806v;
+        "neoforge-26.1.1" = _XGrr806v;
+        "neoforge-26.1.2" = _XGrr806v;
+        "neoforge-26.2" = _XGrr806v;
+        "neoforge-26.3" = _XGrr806v;
+        "neoforge-26.4" = _XGrr806v;
         "pkg-1.8.0" = _zpPkJKgQ;
         "pkg-1.9.0" = _V7V7Pvv8;
         "pkg-1.10.0" = _rtxN6hbp;
@@ -496,8 +509,9 @@ let
         "pkg-6.4.0" = _9fo5CJQk;
         "pkg-6.5.0" = _sGsRJU5e;
         "pkg-5.13.0" = _9ZlVvei8;
-        "pkg-4.13.0" = _rEEVAG1w;
-        "default" = _rEEVAG1w;
+        "pkg-4.13.0" = _mgARHmaN;
+        "pkg-6.6.0" = _XGrr806v;
+        "default" = _mgARHmaN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kotlin-for-forge";

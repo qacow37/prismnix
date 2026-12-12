@@ -1066,6 +1066,16 @@ let
             "file" = "ResourcefulConfig-5.0.1.jar";
             "hash" = "sha512-BlTWpKzaOIlgIGdJV3WHX0l0roPxm0mbAIvlirOREUEFYLOD5iuDkmcs4OiwZq4zi8Wnno9HVydocyNIjxnmmg==";
         };
+        _WhQAdsyj = {
+            "id" = "WhQAdsyj";
+            "file" = "ResourcefulConfig-7.0.0.jar";
+            "hash" = "sha512-d/suS4YinP0RFau119cUmRMTrPiGrsUtz9opMTi3s6KITenvmISX4rok+JpHHTJflaJh+/3uuxl0Hn6sPcaJIw==";
+        };
+        _wgWQV1e7 = {
+            "id" = "wgWQV1e7";
+            "file" = "ResourcefulConfig-7.0.0.jar";
+            "hash" = "sha512-ma59+WyamCLTGTo1uVNQDHvgUynJZGZx7zosXTGhaurWgCMWAMYo70ZNbdjdifGMyQlW990xj2OLLIqv3270Zg==";
+        };
     in {
         "1sMRhcfE" = _1sMRhcfE;
         "CJ1EQWAX" = _CJ1EQWAX;
@@ -1280,6 +1290,8 @@ let
         "t3odHyFJ" = _t3odHyFJ;
         "yYU5o14K" = _yYU5o14K;
         "WcCx1Mqe" = _WcCx1Mqe;
+        "WhQAdsyj" = _WhQAdsyj;
+        "wgWQV1e7" = _wgWQV1e7;
         "fabric-1.19.2" = _TIzyR4bY;
         "fabric-1.19.3" = _zrSzjHIt;
         "fabric-1.19.4" = _CDqoVuzU;
@@ -1305,6 +1317,7 @@ let
         "fabric-26.1.2" = _GMW14IUd;
         "fabric-26.2" = _WcCx1Mqe;
         "fabric-26.3" = _t3odHyFJ;
+        "fabric-26.4" = _wgWQV1e7;
         "forge-1.19.2" = _6k0hdREk;
         "forge-1.19.3" = _yEcynctB;
         "forge-1.19.4" = _Gv8qpOL7;
@@ -1333,6 +1346,7 @@ let
         "neoforge-26.1.2" = _BLREkCgZ;
         "neoforge-26.2" = _yYU5o14K;
         "neoforge-26.3" = _qT3EZMil;
+        "neoforge-26.4" = _WhQAdsyj;
         "quilt-1.20.1" = _2gStMKhM;
         "quilt-1.20.4" = _1yfzKLu6;
         "quilt-1.20.5" = _cvBK0GEw;
@@ -1453,7 +1467,8 @@ let
         "pkg-6.0.1" = _IFB0XCI9;
         "pkg-6.0.2" = _t3odHyFJ;
         "pkg-5.0.1" = _WcCx1Mqe;
-        "default" = _WcCx1Mqe;
+        "pkg-7.0.0" = _wgWQV1e7;
+        "default" = _wgWQV1e7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "resourceful-config";

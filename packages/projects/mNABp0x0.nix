@@ -361,6 +361,16 @@ let
             "file" = "composter_compat-fabric-26.3-2.1.0.jar";
             "hash" = "sha512-D5cuC9iuLRHBwvXKh1xZ3dNGZr+BfawVOjDfRmmVUzyR2xFugE4ez1u1DfBSwZXOstDYVktCmLJMM78NwGXN4g==";
         };
+        _anjQySzr = {
+            "id" = "anjQySzr";
+            "file" = "composter_compat-neoforge-26.3-4-2.1.0.jar";
+            "hash" = "sha512-bS486YXNk/u35O9EC9M4yToBuD7mssbhFz8ZitC6CUYYK5pM8hkKP3tOcZn6JRDm3vs5y6lcZYe0sSY9ifXj7g==";
+        };
+        _WhMVzdiH = {
+            "id" = "WhMVzdiH";
+            "file" = "composter_compat-fabric-26.3-4-2.1.0.jar";
+            "hash" = "sha512-D5cuC9iuLRHBwvXKh1xZ3dNGZr+BfawVOjDfRmmVUzyR2xFugE4ez1u1DfBSwZXOstDYVktCmLJMM78NwGXN4g==";
+        };
     in {
         "8SUFnYmA" = _8SUFnYmA;
         "KmB5qmhG" = _KmB5qmhG;
@@ -434,6 +444,8 @@ let
         "tTvG48qM" = _tTvG48qM;
         "ZNzjboVQ" = _ZNzjboVQ;
         "nqz7iwob" = _nqz7iwob;
+        "anjQySzr" = _anjQySzr;
+        "WhMVzdiH" = _WhMVzdiH;
         "fabric-1.21.1" = _pN4Xh5W2;
         "fabric-26.1" = _tTvG48qM;
         "fabric-26.1.1" = _tTvG48qM;
@@ -441,14 +453,16 @@ let
         "fabric-26.2" = _tTvG48qM;
         "fabric-1.21.11" = _zVGfXzaP;
         "fabric-1.20.1" = _YgoepSwo;
-        "fabric-26.3" = _nqz7iwob;
+        "fabric-26.3" = _WhMVzdiH;
+        "fabric-26.4" = _WhMVzdiH;
         "neoforge-1.21.1" = _4OEdIaMI;
         "neoforge-26.1" = _F5LKkt7y;
         "neoforge-26.1.1" = _F5LKkt7y;
         "neoforge-26.1.2" = _F5LKkt7y;
         "neoforge-26.2" = _F5LKkt7y;
         "neoforge-1.21.11" = _28fqz89H;
-        "neoforge-26.3" = _ZNzjboVQ;
+        "neoforge-26.3" = _anjQySzr;
+        "neoforge-26.4" = _anjQySzr;
         "forge-1.20.1" = _s92SEnp9;
         "pkg-1.0.4" = _KmB5qmhG;
         "pkg-1.0.5" = _rHA3dNkh;
@@ -462,8 +476,8 @@ let
         "pkg-1.2.0" = _VTXjCNwM;
         "pkg-1.2.1" = _87gI1rrP;
         "pkg-2.0.0" = _jHfcK1Zd;
-        "pkg-2.1.0" = _nqz7iwob;
-        "default" = _nqz7iwob;
+        "pkg-2.1.0" = _WhMVzdiH;
+        "default" = _WhMVzdiH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "composter-compatibilities";

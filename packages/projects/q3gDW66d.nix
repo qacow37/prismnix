@@ -151,6 +151,16 @@ let
             "file" = "vanilla-structure-update-V2.12.jar";
             "hash" = "sha512-zV1iCqW5zl6EPAxUVB/G687M68z9PwYcdP2H2ESXkgV99XviXWlW1LVtr8rBcqmREuxvP40t6mkALRN22d3Vbw==";
         };
+        _UF9IN823 = {
+            "id" = "UF9IN823";
+            "file" = "Vanilla Structure Update 26.4.zip";
+            "hash" = "sha512-xvDUHVDcxJZ/6m9iutPh+mq8shfHYb/iUb7CFOjlCxUaXEt0Chfa6p74cBMWz3epMRD7BdkdIjueC9YHeC2MYQ==";
+        };
+        _qSuyjVaj = {
+            "id" = "qSuyjVaj";
+            "file" = "vanilla-structure-update-v2.13.jar";
+            "hash" = "sha512-EZoJc5qKEyhYrNLo5KjhRWM5hqPi2wz07oZiAFg4DW3s/+wzA8oQZdN45ix+ecLIenGSvfGpj+8+DwksQIWQmQ==";
+        };
     in {
         "vSJPbdpD" = _vSJPbdpD;
         "1BsUQP0w" = _1BsUQP0w;
@@ -182,6 +192,8 @@ let
         "d7oecEE7" = _d7oecEE7;
         "3feQ0lMb" = _3feQ0lMb;
         "HuZeK6D6" = _HuZeK6D6;
+        "UF9IN823" = _UF9IN823;
+        "qSuyjVaj" = _qSuyjVaj;
         "datapack-1.21" = _vSJPbdpD;
         "datapack-1.21.1" = _vSJPbdpD;
         "datapack-1.21.2" = _1BsUQP0w;
@@ -199,6 +211,7 @@ let
         "datapack-26.1.2" = _d8UeLKhF;
         "datapack-26.2" = _ySLTQ0sj;
         "datapack-26.3" = _3feQ0lMb;
+        "datapack-26.4" = _UF9IN823;
         "fabric-1.21.4" = _4RuB6lyb;
         "fabric-1.21.5" = _rDch2W7h;
         "fabric-1.21.6" = _dSSkqMl4;
@@ -212,6 +225,7 @@ let
         "fabric-26.1.2" = _zTXmkLiD;
         "fabric-26.2" = _n8ArfF1A;
         "fabric-26.3" = _HuZeK6D6;
+        "fabric-26.4" = _qSuyjVaj;
         "neoforge-1.21.4" = _4RuB6lyb;
         "neoforge-1.21.5" = _rDch2W7h;
         "neoforge-1.21.6" = _dSSkqMl4;
@@ -225,6 +239,7 @@ let
         "neoforge-26.1.2" = _zTXmkLiD;
         "neoforge-26.2" = _n8ArfF1A;
         "neoforge-26.3" = _HuZeK6D6;
+        "neoforge-26.4" = _qSuyjVaj;
         "forge-1.21.6" = _dSSkqMl4;
         "forge-1.21.7" = _mjHSojUv;
         "forge-1.21.8" = _mjHSojUv;
@@ -236,6 +251,7 @@ let
         "forge-26.1.2" = _zTXmkLiD;
         "forge-26.2" = _n8ArfF1A;
         "forge-26.3" = _HuZeK6D6;
+        "forge-26.4" = _qSuyjVaj;
         "pkg-v1.0" = _vSJPbdpD;
         "pkg-v1.1" = _1BsUQP0w;
         "pkg-v1.2" = _9i6zo2Nr;
@@ -266,7 +282,9 @@ let
         "pkg-V2.11+mod" = _d7oecEE7;
         "pkg-V2.12" = _3feQ0lMb;
         "pkg-V2.12+mod" = _HuZeK6D6;
-        "default" = _HuZeK6D6;
+        "pkg-v2.13" = _UF9IN823;
+        "pkg-v2.13+mod" = _qSuyjVaj;
+        "default" = _qSuyjVaj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-structure-update";

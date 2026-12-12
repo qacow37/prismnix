@@ -281,6 +281,11 @@ let
             "file" = "alternative_birch_leaves-26.3.zip";
             "hash" = "sha512-WEprxQPHOwk6Ew+OB12Lzg9Cfljy6UTSZHZ0Dqi7AXdKCsBe1Gz2JHXVt5k8i0d+WN1gTdPs8+bqlEFtQ0ZRDg==";
         };
+        _MmeZ8LGW = {
+            "id" = "MmeZ8LGW";
+            "file" = "Alternative Birch Leaves 1.0.0 MC26.4.zip";
+            "hash" = "sha512-FwuGpeIWSML7j+xUF1u8yNbHjSnY7aK2Or//pWCfF9qJ0GIziJ2DVXg9tv00xFkbzUANvkmbgK7UryEETGS4Mw==";
+        };
     in {
         "sMzgwV90" = _sMzgwV90;
         "A7DQVLG7" = _A7DQVLG7;
@@ -338,6 +343,7 @@ let
         "5QbLzsyB" = _5QbLzsyB;
         "rKtP88bj" = _rKtP88bj;
         "epcUgQbu" = _epcUgQbu;
+        "MmeZ8LGW" = _MmeZ8LGW;
         "minecraft-1.19.4" = _bWEBQuek;
         "minecraft-1.19.3" = _POt0NlhO;
         "minecraft-1.19" = _zXsz8PJ2;
@@ -389,6 +395,7 @@ let
         "minecraft-26.1.2" = _5QbLzsyB;
         "minecraft-26.2" = _rKtP88bj;
         "minecraft-26.3" = _epcUgQbu;
+        "minecraft-26.4" = _MmeZ8LGW;
         "pkg-0.1" = _loGLYJwN;
         "pkg-1.0.0-mc.1.13" = _DM9L3TVD;
         "pkg-1.0.0-mc.1.13.1" = _d5JQNqgS;
@@ -441,7 +448,8 @@ let
         "pkg-1.0.0-mc.26.1.2" = _5QbLzsyB;
         "pkg-1.0.0-mc.26.2" = _rKtP88bj;
         "pkg-1.0.0-mc.26.3" = _epcUgQbu;
-        "default" = _epcUgQbu;
+        "pkg-1.0.0-mc26.4" = _MmeZ8LGW;
+        "default" = _MmeZ8LGW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "alternative-birch-leaves";

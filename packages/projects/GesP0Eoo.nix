@@ -56,6 +56,11 @@ let
             "file" = "THC's Fast Armor .zip";
             "hash" = "sha512-1HN16DBXmBXEq9jlkcQ9xDS2/F+EdQ56tZBSJ4VMy5FguSTYvdJHPp8NwFVHZNJLm8EMTdE2WMS72EmY9ZF7Aw==";
         };
+        _jCrv4XuZ = {
+            "id" = "jCrv4XuZ";
+            "file" = "THC's Fast Armor.zip";
+            "hash" = "sha512-kpxgPKpXhmM/Cm9HNsBhFwlkSfchGs7fMhXQCRiNCvixm84oZlwTgNxLhkBJ+E9cpo9iyNDRxltP0C5/zW91yw==";
+        };
     in {
         "IoCtO480" = _IoCtO480;
         "RKC3teXq" = _RKC3teXq;
@@ -68,6 +73,7 @@ let
         "xKU9yeiC" = _xKU9yeiC;
         "IOtHPknj" = _IOtHPknj;
         "RgeaO3Vc" = _RgeaO3Vc;
+        "jCrv4XuZ" = _jCrv4XuZ;
         "minecraft-1.21.11" = _wDepk3e2;
         "minecraft-26.1" = _IOtHPknj;
         "minecraft-26.1.1" = _IOtHPknj;
@@ -95,6 +101,7 @@ let
         "minecraft-1.8.9" = _eNqyJqxk;
         "minecraft-1.21.9" = _RgeaO3Vc;
         "minecraft-1.21.10" = _RgeaO3Vc;
+        "minecraft-26.4" = _jCrv4XuZ;
         "pkg-1.0.0" = _IoCtO480;
         "pkg-1.0.1" = _RKC3teXq;
         "pkg-1.0.2" = _d1lWZGjt;
@@ -105,7 +112,8 @@ let
         "pkg-1.06" = _eNqyJqxk;
         "pkg-1.0.7" = _IOtHPknj;
         "pkg-1.0.8" = _RgeaO3Vc;
-        "default" = _RgeaO3Vc;
+        "pkg-1.0.9" = _jCrv4XuZ;
+        "default" = _jCrv4XuZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thcs-fast-armor";

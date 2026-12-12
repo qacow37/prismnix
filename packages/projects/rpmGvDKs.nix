@@ -361,6 +361,11 @@ let
             "file" = "silencemobs-26.1.2-4.1.jar";
             "hash" = "sha512-IAJhk6nSwW6MsCrxHkqYEd0vfN9DYIIiqTuLmm2gLqHuIyLxolACmvRwZw6pCCIA9/rAaHA+sKgpTjQAsv0Z+w==";
         };
+        _CED4zQK1 = {
+            "id" = "CED4zQK1";
+            "file" = "silencemobs-26.4.0-4.1.jar";
+            "hash" = "sha512-vUImVSnqY2TiDHoGmX4bRAv0klP3Q6FtHZHZwFvbgzxQ9tyNfBUKTSVP7JPZ2EXlYQvK+pj5h0+2iaVlKFSP0w==";
+        };
     in {
         "sEb6mmcX" = _sEb6mmcX;
         "Ucvl6m6R" = _Ucvl6m6R;
@@ -434,6 +439,7 @@ let
         "GGZ3e046" = _GGZ3e046;
         "6gpAnjUY" = _6gpAnjUY;
         "JrgeogwU" = _JrgeogwU;
+        "CED4zQK1" = _CED4zQK1;
         "fabric-1.16.5" = _Nb0Ul3im;
         "fabric-1.18.2" = _7fJnGcKP;
         "fabric-1.19.2" = _hAPEBtXP;
@@ -463,6 +469,7 @@ let
         "fabric-26.1.2" = _JrgeogwU;
         "fabric-26.2" = _GGZ3e046;
         "fabric-26.3" = _6gpAnjUY;
+        "fabric-26.4" = _CED4zQK1;
         "forge-1.16.5" = _1hPtrm7p;
         "forge-1.18.2" = _7fJnGcKP;
         "forge-1.19.2" = _hAPEBtXP;
@@ -490,6 +497,7 @@ let
         "forge-26.1.2" = _JrgeogwU;
         "forge-26.2" = _GGZ3e046;
         "forge-26.3" = _6gpAnjUY;
+        "forge-26.4" = _CED4zQK1;
         "quilt-1.18.2" = _7fJnGcKP;
         "quilt-1.19.2" = _hAPEBtXP;
         "quilt-1.19.3" = _mH3kdMdB;
@@ -518,6 +526,7 @@ let
         "quilt-26.1.2" = _JrgeogwU;
         "quilt-26.2" = _GGZ3e046;
         "quilt-26.3" = _6gpAnjUY;
+        "quilt-26.4" = _CED4zQK1;
         "neoforge-1.20.2" = _XYHuI9mc;
         "neoforge-1.20.1" = _4WCaE7ht;
         "neoforge-1.20.3" = _2vtGfM92;
@@ -541,6 +550,7 @@ let
         "neoforge-26.1.2" = _JrgeogwU;
         "neoforge-26.2" = _GGZ3e046;
         "neoforge-26.3" = _6gpAnjUY;
+        "neoforge-26.4" = _CED4zQK1;
         "pkg-1.16.5-2.4-fabric" = _sEb6mmcX;
         "pkg-1.18.2-2.4-fabric" = _Ucvl6m6R;
         "pkg-1.19.2-2.6-fabric" = _w5xdV7Ki;
@@ -613,7 +623,8 @@ let
         "pkg-26.2.0-4.1-fabric+forge+neo" = _GGZ3e046;
         "pkg-26.3.0-4.1-fabric+forge+neo" = _6gpAnjUY;
         "pkg-26.1.2-4.1-fabric+forge+neo" = _JrgeogwU;
-        "default" = _JrgeogwU;
+        "pkg-26.4.0-4.1-fabric+forge+neo" = _CED4zQK1;
+        "default" = _CED4zQK1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silence-mobs";

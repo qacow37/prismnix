@@ -1311,6 +1311,21 @@ let
             "file" = "ingotcraft-26.3-2.4.11-forge.jar";
             "hash" = "sha512-KCJCx/RYjzn0nG8x3tK7dpOmVTNe0Dg/AKyNYevJipR6cFtGidTrtRlpm3jLBvdwaC7AkkiWCvSrt/NYzWW4oQ==";
         };
+        _UCzZC6my = {
+            "id" = "UCzZC6my";
+            "file" = "ingotcraft-26.4-2.4.11-fabric.jar";
+            "hash" = "sha512-UoBWnktHF85QRAy+cQbRrR+jvoFk4hxqdS8VJYa0sCJ3WbqrV9DsRSdozraJHy3eIV3N38g42rS8A3vz1NU8/g==";
+        };
+        _hiX8LfPT = {
+            "id" = "hiX8LfPT";
+            "file" = "ingotcraft-26.4-2.4.11-forge.jar";
+            "hash" = "sha512-+1v/UCxoFiz0CuQYA+NShoVrx9QiHVxkdsh2Cqx56BNO4eu7/xwUHEzKeZ2x7347jIksESec+JoH8bAsn7qTgw==";
+        };
+        _RIeD08OZ = {
+            "id" = "RIeD08OZ";
+            "file" = "ingotcraft-26.4-2.4.11-neoforge.jar";
+            "hash" = "sha512-fquxM97NhWgOG5ad/lD+Kp5O8aX1TJ+8ZRvAZd4eLrH/dNAobN3tIvGr5KXkQrOZA72NLRGjAh0H46KBAz+tLw==";
+        };
     in {
         "GG2wZciL" = _GG2wZciL;
         "Gjezk03D" = _Gjezk03D;
@@ -1574,6 +1589,9 @@ let
         "f8wq33VA" = _f8wq33VA;
         "Ozhd46vF" = _Ozhd46vF;
         "yBzAChfa" = _yBzAChfa;
+        "UCzZC6my" = _UCzZC6my;
+        "hiX8LfPT" = _hiX8LfPT;
+        "RIeD08OZ" = _RIeD08OZ;
         "forge-1.12.2" = _JIy19H1D;
         "forge-1.16.5" = _3NmXYtom;
         "forge-1.17.1" = _EfsBx8cK;
@@ -1606,6 +1624,7 @@ let
         "forge-26.1.2" = _Wtbdc3xF;
         "forge-26.2" = _7rZl8pBo;
         "forge-26.3" = _yBzAChfa;
+        "forge-26.4" = _hiX8LfPT;
         "neoforge-1.20" = _qUQmpZbT;
         "neoforge-1.20.1" = _qUQmpZbT;
         "neoforge-1.20.2" = _3nXLrgKY;
@@ -1629,6 +1648,7 @@ let
         "neoforge-26.1.2" = _dp0EVjRg;
         "neoforge-26.2" = _CickACH4;
         "neoforge-26.3" = _Ozhd46vF;
+        "neoforge-26.4" = _RIeD08OZ;
         "fabric-1.19" = _3LHaz7FC;
         "fabric-1.19.1" = _3LHaz7FC;
         "fabric-1.19.2" = _3LHaz7FC;
@@ -1660,6 +1680,7 @@ let
         "fabric-26.1.2" = _Dc1vl6r4;
         "fabric-26.2" = _2muFgFPA;
         "fabric-26.3" = _f8wq33VA;
+        "fabric-26.4" = _UCzZC6my;
         "quilt-1.19" = _3LHaz7FC;
         "quilt-1.19.1" = _3LHaz7FC;
         "quilt-1.19.2" = _3LHaz7FC;
@@ -1691,6 +1712,7 @@ let
         "quilt-26.1.2" = _Dc1vl6r4;
         "quilt-26.2" = _2muFgFPA;
         "quilt-26.3" = _f8wq33VA;
+        "quilt-26.4" = _UCzZC6my;
         "pkg-1.12.2-2.1.3" = _GG2wZciL;
         "pkg-1.16.5-2.3.1" = _Gjezk03D;
         "pkg-1.17.1-2.3.1" = _pXptFgLj;
@@ -1945,7 +1967,10 @@ let
         "pkg-26.3-2.4.11-fabric" = _f8wq33VA;
         "pkg-26.3-2.4.11-neoforge" = _Ozhd46vF;
         "pkg-26.3-2.4.11-forge" = _yBzAChfa;
-        "default" = _yBzAChfa;
+        "pkg-26.4-2.4.11-fabric" = _UCzZC6my;
+        "pkg-26.4-2.4.11-forge" = _hiX8LfPT;
+        "pkg-26.4-2.4.11-neoforge" = _RIeD08OZ;
+        "default" = _RIeD08OZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ingotcraft";

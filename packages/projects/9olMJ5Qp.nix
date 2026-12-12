@@ -386,6 +386,11 @@ let
             "file" = "configurabledespawntimer-26.3.0-4.9.jar";
             "hash" = "sha512-x+vGygIvl4FYmig91mCo1tycD9Uqcr7eeoNbt/5+EKDTdROYLj76WGdlcFCfPIUb2Kgb7GF3vMTzlLs/hv6gLg==";
         };
+        _bVXw7L5a = {
+            "id" = "bVXw7L5a";
+            "file" = "configurabledespawntimer-26.4.0-4.9.jar";
+            "hash" = "sha512-pzEVzkkVNpOCu5kVXlfOvOYh6PEMm1hdbDTfAAOz6aKA4AlaS1e94lUyFVV18etp2JyIRsDwQK+Gv2sWYA6jzQ==";
+        };
     in {
         "QGHk0Slm" = _QGHk0Slm;
         "AtHtWZS2" = _AtHtWZS2;
@@ -464,6 +469,7 @@ let
         "Jvek0mvN" = _Jvek0mvN;
         "D7NAt0Nk" = _D7NAt0Nk;
         "U268bK7h" = _U268bK7h;
+        "bVXw7L5a" = _bVXw7L5a;
         "forge-1.16.5" = _QGHk0Slm;
         "forge-1.18.2" = _jgvI32MZ;
         "forge-1.19.2" = _q6Y7EFZi;
@@ -491,6 +497,7 @@ let
         "forge-26.1.2" = _D7NAt0Nk;
         "forge-26.2" = _S1SGhURk;
         "forge-26.3" = _U268bK7h;
+        "forge-26.4" = _bVXw7L5a;
         "fabric-1.18.2" = _jgvI32MZ;
         "fabric-1.19.2" = _q6Y7EFZi;
         "fabric-1.19.3" = _YTSfYiHd;
@@ -519,6 +526,7 @@ let
         "fabric-26.1.2" = _D7NAt0Nk;
         "fabric-26.2" = _S1SGhURk;
         "fabric-26.3" = _U268bK7h;
+        "fabric-26.4" = _bVXw7L5a;
         "quilt-1.18.2" = _jgvI32MZ;
         "quilt-1.19.2" = _q6Y7EFZi;
         "quilt-1.19.3" = _YTSfYiHd;
@@ -547,6 +555,7 @@ let
         "quilt-26.1.2" = _D7NAt0Nk;
         "quilt-26.2" = _S1SGhURk;
         "quilt-26.3" = _U268bK7h;
+        "quilt-26.4" = _bVXw7L5a;
         "neoforge-1.20.2" = _vQr85Ggp;
         "neoforge-1.20.1" = _eGHsgjho;
         "neoforge-1.20.3" = _T5qiPsGu;
@@ -570,6 +579,7 @@ let
         "neoforge-26.1.2" = _D7NAt0Nk;
         "neoforge-26.2" = _S1SGhURk;
         "neoforge-26.3" = _U268bK7h;
+        "neoforge-26.4" = _bVXw7L5a;
         "pkg-1.16.5-2.4-forge" = _QGHk0Slm;
         "pkg-1.18.2-2.5-forge" = _AtHtWZS2;
         "pkg-1.19.2-2.6-forge" = _FDd6y3ZX;
@@ -647,7 +657,8 @@ let
         "pkg-1.21.1-4.9-fabric+forge+neo" = _Jvek0mvN;
         "pkg-26.1.2-4.9-fabric+forge+neo" = _D7NAt0Nk;
         "pkg-26.3.0-4.9-fabric+forge+neo" = _U268bK7h;
-        "default" = _U268bK7h;
+        "pkg-26.4.0-4.9-fabric+forge+neo" = _bVXw7L5a;
+        "default" = _bVXw7L5a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "configurable-despawn-timer";

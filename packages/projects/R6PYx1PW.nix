@@ -321,6 +321,11 @@ let
             "file" = "fishontheline-26.1.2-3.6.jar";
             "hash" = "sha512-P0wmalivhmc3hx4JKKllJ8uVVVrRsBwrx3NMER0NhkiOsV4vOzwT+psDThe0NWHkVwd6nEGhbcZQmghNuetXJA==";
         };
+        _fviLLmsQ = {
+            "id" = "fviLLmsQ";
+            "file" = "fishontheline-26.4.0-3.6.jar";
+            "hash" = "sha512-q1tK8lKoYht6vrl9B0oW307Wedi3flzhp963OtBQunQ85LEyy7q16jR16yo1POs9QcXovl838Tg4P7FMeRDNAg==";
+        };
     in {
         "2T2zf4I5" = _2T2zf4I5;
         "b8NTRlat" = _b8NTRlat;
@@ -386,6 +391,7 @@ let
         "ACBlKOFn" = _ACBlKOFn;
         "QrRu5GgV" = _QrRu5GgV;
         "2nzXYdud" = _2nzXYdud;
+        "fviLLmsQ" = _fviLLmsQ;
         "fabric-1.16.5" = _n3ScyPHf;
         "fabric-1.18.2" = _nXhHqXlJ;
         "fabric-1.19.2" = _73s2K38W;
@@ -415,6 +421,7 @@ let
         "fabric-26.1.2" = _2nzXYdud;
         "fabric-26.2" = _ACBlKOFn;
         "fabric-26.3" = _QrRu5GgV;
+        "fabric-26.4" = _fviLLmsQ;
         "forge-1.16.5" = _vTyLu9WA;
         "forge-1.18.2" = _nXhHqXlJ;
         "forge-1.19.2" = _73s2K38W;
@@ -442,6 +449,7 @@ let
         "forge-26.1.2" = _2nzXYdud;
         "forge-26.2" = _ACBlKOFn;
         "forge-26.3" = _QrRu5GgV;
+        "forge-26.4" = _fviLLmsQ;
         "quilt-1.18.2" = _nXhHqXlJ;
         "quilt-1.19.2" = _73s2K38W;
         "quilt-1.19.3" = _TFKmnnrI;
@@ -470,6 +478,7 @@ let
         "quilt-26.1.2" = _2nzXYdud;
         "quilt-26.2" = _ACBlKOFn;
         "quilt-26.3" = _QrRu5GgV;
+        "quilt-26.4" = _fviLLmsQ;
         "neoforge-1.20.2" = _WID2QkRt;
         "neoforge-1.20.1" = _48Ie0VRH;
         "neoforge-1.20.3" = _TFPeO0w0;
@@ -493,6 +502,7 @@ let
         "neoforge-26.1.2" = _2nzXYdud;
         "neoforge-26.2" = _ACBlKOFn;
         "neoforge-26.3" = _QrRu5GgV;
+        "neoforge-26.4" = _fviLLmsQ;
         "pkg-1.16.5-1.7-fabric" = _2T2zf4I5;
         "pkg-1.18.2-1.7-fabric" = _b8NTRlat;
         "pkg-1.19.2-1.8-fabric" = _60lSGNN8;
@@ -557,7 +567,8 @@ let
         "pkg-26.2.0-3.6-fabric+forge+neo" = _ACBlKOFn;
         "pkg-26.3.0-3.6-fabric+forge+neo" = _QrRu5GgV;
         "pkg-26.1.2-3.6-fabric+forge+neo" = _2nzXYdud;
-        "default" = _2nzXYdud;
+        "pkg-26.4.0-3.6-fabric+forge+neo" = _fviLLmsQ;
+        "default" = _fviLLmsQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fish-on-the-line";

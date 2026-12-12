@@ -121,6 +121,21 @@ let
             "file" = "doomsmarkers-forge-1.20.1-1.4.3-HOTFIX.jar";
             "hash" = "sha512-UTTJ8AxT8jrZiKwHs/J3lSo2+CWvFrzJXkXnSM6xjCi3id/j/IXccfEYSA7Va87QTF8JdcQfx6y4oGMJoWfUyQ==";
         };
+        _76XgiC6Y = {
+            "id" = "76XgiC6Y";
+            "file" = "Doom's Markers-forge-1.21.1-1.0.0.jar";
+            "hash" = "sha512-WpdfpDV6gkqMnvDi8KY+IKeGIdCnAghZgWYu+stZKSXYMoVH9U0Bkhv+Y7WA8XosEQamLnQoVchmcTlIAnebXg==";
+        };
+        _N7hL7PMI = {
+            "id" = "N7hL7PMI";
+            "file" = "doomsmarkers-fabric-1.21.1-1.0.0.jar";
+            "hash" = "sha512-BQ7ck7P/OZ4fkEfXhotnxITtPy6HOXzxGtaNiuhPiAgrLNwwVrGmGIA/5NydDcQddMLmfxDznZA0zmvo9RMiRg==";
+        };
+        _MuIv0aLL = {
+            "id" = "MuIv0aLL";
+            "file" = "doomsmarkers-neoforge-1.21.1-1.0.0.jar";
+            "hash" = "sha512-4JD81W+6rpYG2OAnUO8aB8GaacmodNfI/WFVVP57xeK991ppdz2AzLeVYu+VrmkvA1Lj/lmX6dz2CTR0MZJYhw==";
+        };
     in {
         "iPGQZONN" = _iPGQZONN;
         "pV7vQP82" = _pV7vQP82;
@@ -146,9 +161,15 @@ let
         "XNbaikJO" = _XNbaikJO;
         "hxKexJv9" = _hxKexJv9;
         "5l5x3ZAf" = _5l5x3ZAf;
+        "76XgiC6Y" = _76XgiC6Y;
+        "N7hL7PMI" = _N7hL7PMI;
+        "MuIv0aLL" = _MuIv0aLL;
         "fabric-1.20.1" = _tB3iCePn;
+        "fabric-1.21.1" = _N7hL7PMI;
         "forge-1.20.1" = _5l5x3ZAf;
-        "pkg-1.0.0" = _pV7vQP82;
+        "forge-1.21.1" = _76XgiC6Y;
+        "neoforge-1.21.1" = _MuIv0aLL;
+        "pkg-1.0.0" = _MuIv0aLL;
         "pkg-1.0.1" = _PN6ljkcF;
         "pkg-1.0.2" = _NNGSqt8L;
         "pkg-1.1.0" = _Gbv4k9ak;
@@ -161,7 +182,7 @@ let
         "pkg-1.4.2" = _XNbaikJO;
         "pkg-1.4.3" = _hxKexJv9;
         "pkg-1.4.3-HOTFIX" = _5l5x3ZAf;
-        "default" = _5l5x3ZAf;
+        "default" = _MuIv0aLL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dooms-markers";

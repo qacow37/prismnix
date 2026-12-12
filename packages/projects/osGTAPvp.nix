@@ -41,6 +41,11 @@ let
             "file" = "stfudisconnect-4.0.0.jar";
             "hash" = "sha512-o2qg8EfHK5+pX+nFogWmNx32UBLdpz8DbZfwgmw7OoK0TNbgA/G0P8LZfeeYpgw82VGY65AHlE9bv0NDAAeIOg==";
         };
+        _iUdmFMtE = {
+            "id" = "iUdmFMtE";
+            "file" = "stfudisconnect-5.0.0.jar";
+            "hash" = "sha512-qkQo+L5KEclcPRHXfeuqXt8h42zY5n1lVgivcU0s30SioPCHSBKThGk6hr8LD/+IVt1jjWKRapHEY/Mp7HRHUg==";
+        };
     in {
         "KAD40cA7" = _KAD40cA7;
         "vKvCwvdn" = _vKvCwvdn;
@@ -50,6 +55,7 @@ let
         "MeMNn54J" = _MeMNn54J;
         "RMtJ8zXF" = _RMtJ8zXF;
         "4CULLlta" = _4CULLlta;
+        "iUdmFMtE" = _iUdmFMtE;
         "fabric-1.21" = _KAD40cA7;
         "fabric-1.21.1" = _KAD40cA7;
         "fabric-1.21.2" = _KAD40cA7;
@@ -67,6 +73,7 @@ let
         "fabric-26.1.2" = _fFHI92Wz;
         "fabric-26.2" = _P1A9G8C9;
         "fabric-26.3" = _4CULLlta;
+        "fabric-26.4" = _iUdmFMtE;
         "neoforge-1.21.1" = _vKvCwvdn;
         "neoforge-1.21.2" = _vKvCwvdn;
         "neoforge-1.21.3" = _vKvCwvdn;
@@ -83,11 +90,13 @@ let
         "neoforge-26.1.2" = _oIujGUmb;
         "neoforge-26.2" = _MeMNn54J;
         "neoforge-26.3" = _RMtJ8zXF;
+        "neoforge-26.4" = _iUdmFMtE;
         "pkg-1.0.0" = _vKvCwvdn;
         "pkg-2.0.0" = _fFHI92Wz;
         "pkg-3.0.0" = _MeMNn54J;
         "pkg-4.0.0" = _4CULLlta;
-        "default" = _4CULLlta;
+        "pkg-5.0.0" = _iUdmFMtE;
+        "default" = _iUdmFMtE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stfudisconnect";

@@ -291,6 +291,11 @@ let
             "file" = "oreharvester-26.3.0-2.2.jar";
             "hash" = "sha512-IJ7yvVQ0P8/THeThF6D5pZvXNGud5h5QPhdr/FGKLkOCqZzgy9oQ7ss/dck7VM1bNLZ0oT3pyDWY8AOVtgt3xQ==";
         };
+        _6oIzWeCr = {
+            "id" = "6oIzWeCr";
+            "file" = "oreharvester-26.4.0-2.2.jar";
+            "hash" = "sha512-3g+YnlG6rCg2zD8y71WbvPFIRc1sRUAvVMN/8TGj4YpFqp5bQjxDoKU3MtT3bh2RVvR35lyZsJKuGIYGEU3cFQ==";
+        };
     in {
         "2yJhogpY" = _2yJhogpY;
         "flrz0fNo" = _flrz0fNo;
@@ -350,6 +355,7 @@ let
         "ry7rGvDv" = _ry7rGvDv;
         "gNiVHjzt" = _gNiVHjzt;
         "X7DDD1LF" = _X7DDD1LF;
+        "6oIzWeCr" = _6oIzWeCr;
         "fabric-1.19.2" = _eKmDTM6m;
         "fabric-1.20.1" = _UdBcqpyC;
         "fabric-1.20.4" = _QZPMTXMO;
@@ -371,6 +377,7 @@ let
         "fabric-26.1.2" = _gNiVHjzt;
         "fabric-26.2" = _RxjvGG4Y;
         "fabric-26.3" = _X7DDD1LF;
+        "fabric-26.4" = _6oIzWeCr;
         "forge-1.19.2" = _eKmDTM6m;
         "forge-1.20.1" = _UdBcqpyC;
         "forge-1.20.4" = _QZPMTXMO;
@@ -391,6 +398,7 @@ let
         "forge-26.1.2" = _gNiVHjzt;
         "forge-26.2" = _RxjvGG4Y;
         "forge-26.3" = _X7DDD1LF;
+        "forge-26.4" = _6oIzWeCr;
         "quilt-1.19.2" = _eKmDTM6m;
         "quilt-1.20.1" = _UdBcqpyC;
         "quilt-1.20.4" = _QZPMTXMO;
@@ -412,6 +420,7 @@ let
         "quilt-26.1.2" = _gNiVHjzt;
         "quilt-26.2" = _RxjvGG4Y;
         "quilt-26.3" = _X7DDD1LF;
+        "quilt-26.4" = _6oIzWeCr;
         "neoforge-1.20.1" = _UdBcqpyC;
         "neoforge-1.20.4" = _QZPMTXMO;
         "neoforge-1.20.6" = _oZkoUw17;
@@ -432,6 +441,7 @@ let
         "neoforge-26.1.2" = _gNiVHjzt;
         "neoforge-26.2" = _RxjvGG4Y;
         "neoforge-26.3" = _X7DDD1LF;
+        "neoforge-26.4" = _6oIzWeCr;
         "pkg-1.19.2-1.0-fabric+forge" = _2yJhogpY;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _flrz0fNo;
         "pkg-1.20.4-1.0-fabric+forge+neo" = _rJnt2KNt;
@@ -490,7 +500,8 @@ let
         "pkg-1.21.1-2.2-fabric+forge+neo" = _ry7rGvDv;
         "pkg-26.1.2-2.2-fabric+forge+neo" = _gNiVHjzt;
         "pkg-26.3.0-2.2-fabric+forge+neo" = _X7DDD1LF;
-        "default" = _X7DDD1LF;
+        "pkg-26.4.0-2.2-fabric+forge+neo" = _6oIzWeCr;
+        "default" = _6oIzWeCr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ore-harvester";

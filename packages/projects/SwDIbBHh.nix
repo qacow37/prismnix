@@ -1176,6 +1176,16 @@ let
             "file" = "enchantwithmob-26.4-38.0.0.jar";
             "hash" = "sha512-6OGIi54Y78OIeMB+vnZmuMLpZ75HwBj0pm6mv3AX1CWE1GUCv2SjN9D3qV3gifNUw09t6SQGGNiDCEazm3L34Q==";
         };
+        _8KBWkYXH = {
+            "id" = "8KBWkYXH";
+            "file" = "enchantwithmob-26.4-38.1.0.jar";
+            "hash" = "sha512-jq1dimKg5kLWc9pxZQFQg8khvSXc3PFBww+nF+FOj6WXGDrP/kncjeuQDoC7yj8PhNGDxtS1kROcNYIk/L+l+A==";
+        };
+        _4Scxo6Ug = {
+            "id" = "4Scxo6Ug";
+            "file" = "enchantwithmob-26.4-38.2.0.jar";
+            "hash" = "sha512-U4Q0ouCg/XX4la8suIjtXKTUigYnO0RApwXoeAD/nzPHrNe3gyFab0kUdMSUtPqeJrjzjrdcHCvQWGAV+o2Faw==";
+        };
     in {
         "713fyJ1M" = _713fyJ1M;
         "xPi7XQvO" = _xPi7XQvO;
@@ -1412,6 +1422,8 @@ let
         "Zq8Vi4rc" = _Zq8Vi4rc;
         "jCSRvMb3" = _jCSRvMb3;
         "TQwuzF4a" = _TQwuzF4a;
+        "8KBWkYXH" = _8KBWkYXH;
+        "4Scxo6Ug" = _4Scxo6Ug;
         "forge-1.20.1" = _1UcKN8Qz;
         "forge-1.19.2" = _tzcrsKzv;
         "forge-1.18.2" = _LQQJAPgf;
@@ -1445,7 +1457,7 @@ let
         "neoforge-26.1.2" = _Zq8Vi4rc;
         "neoforge-26.2" = _CG79xU7h;
         "neoforge-26.3" = _jCSRvMb3;
-        "neoforge-26.4" = _TQwuzF4a;
+        "neoforge-26.4" = _4Scxo6Ug;
         "pkg-1.20.1-11.0.1" = _713fyJ1M;
         "pkg-1.19.2-7.10.1" = _xPi7XQvO;
         "pkg-1.20.1-11.1.0" = _V0JqVUtb;
@@ -1680,7 +1692,9 @@ let
         "pkg-26.1.2-35.1.0" = _Zq8Vi4rc;
         "pkg-26.3-37.1.0" = _jCSRvMb3;
         "pkg-26.4-38.0.0" = _TQwuzF4a;
-        "default" = _TQwuzF4a;
+        "pkg-26.4-38.1.0" = _8KBWkYXH;
+        "pkg-26.4-38.2.0" = _4Scxo6Ug;
+        "default" = _4Scxo6Ug;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantwithmob";

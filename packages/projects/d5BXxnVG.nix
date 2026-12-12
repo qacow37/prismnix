@@ -201,6 +201,16 @@ let
             "file" = "highlightitem-fabric-26.3-3.0.0.jar";
             "hash" = "sha512-Q0u04NHjL5kDsVE9m9J3T/vKp9576P7lYFXaoXJKd0NJ/PpF9NAjR+kq/WqBiDj+zHYF3Imv8v1R5ncnrUrX8w==";
         };
+        _3E4jXxv7 = {
+            "id" = "3E4jXxv7";
+            "file" = "highlightitem-neoforge-26.4-3.1.0-SNAPSHOT-1.jar";
+            "hash" = "sha512-UzJhlAZzfhKef6lAqctnXHNJ/jSKG0LkuA3HaWxdmKkU8Dip0LegwT9ggGxB4wPheBccZI1LZYVKg2L36ZEP1Q==";
+        };
+        _X92uSkzh = {
+            "id" = "X92uSkzh";
+            "file" = "highlightitem-fabric-26.4-3.1.0-SNAPSHOT-1.jar";
+            "hash" = "sha512-inLlJge4S7qCJkGph00WwK8lXLQqFSMKUgRKzAeDFqeuM5cA4yBG8+hD3Jq0WHXb4W19XK+ivVTtgNDyDC/puw==";
+        };
     in {
         "CkPSiYkm" = _CkPSiYkm;
         "gReTX0rY" = _gReTX0rY;
@@ -242,6 +252,8 @@ let
         "8wqd7swT" = _8wqd7swT;
         "v9ktDpKc" = _v9ktDpKc;
         "kFqDz36d" = _kFqDz36d;
+        "3E4jXxv7" = _3E4jXxv7;
+        "X92uSkzh" = _X92uSkzh;
         "fabric-1.20" = _CkPSiYkm;
         "fabric-1.20.1" = _CkPSiYkm;
         "fabric-1.20.2" = _DfKd8Alr;
@@ -266,6 +278,7 @@ let
         "fabric-26.1.2" = _xF6qdYSc;
         "fabric-26.2" = _8wqd7swT;
         "fabric-26.3" = _kFqDz36d;
+        "fabric-26.4" = _X92uSkzh;
         "quilt-1.20" = _CkPSiYkm;
         "quilt-1.20.1" = _CkPSiYkm;
         "quilt-1.20.2" = _DfKd8Alr;
@@ -290,12 +303,14 @@ let
         "quilt-26.1.2" = _xF6qdYSc;
         "quilt-26.2" = _8wqd7swT;
         "quilt-26.3" = _kFqDz36d;
+        "quilt-26.4" = _X92uSkzh;
         "neoforge-26.2" = _Y2mZOZaM;
         "neoforge-26.1" = _fSuGH78f;
         "neoforge-26.1.1" = _fSuGH78f;
         "neoforge-26.1.2" = _fSuGH78f;
         "neoforge-26.3" = _v9ktDpKc;
         "neoforge-1.21.11" = _9JO9kkrp;
+        "neoforge-26.4" = _3E4jXxv7;
         "pkg-0.3.1" = _CkPSiYkm;
         "pkg-1.0.0" = _gReTX0rY;
         "pkg-1.0.1" = _DfKd8Alr;
@@ -335,7 +350,9 @@ let
         "pkg-fabric-3.0.0+26.2" = _8wqd7swT;
         "pkg-neoforge-3.0.0" = _v9ktDpKc;
         "pkg-fabric-3.0.0" = _kFqDz36d;
-        "default" = _kFqDz36d;
+        "pkg-neoforge-3.1.0-SNAPSHOT-1" = _3E4jXxv7;
+        "pkg-fabric-3.1.0-SNAPSHOT-1" = _X92uSkzh;
+        "default" = _X92uSkzh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "highlightitem";

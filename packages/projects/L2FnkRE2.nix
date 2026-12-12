@@ -121,6 +121,11 @@ let
             "file" = "hide-hud-1.2.1-neoforge+26.2.jar";
             "hash" = "sha512-eKaKgFmYFob+EQZZkNc3XtZqYXVTZiFmJSrq7LScz9OFP4I33DsL0SHcPXfPjTDm5fgPEIS0pT3K1H2AcCyBCQ==";
         };
+        _NU7w6tTW = {
+            "id" = "NU7w6tTW";
+            "file" = "hide-hud-1.2.2+26.4.jar";
+            "hash" = "sha512-YK2+4r7YE2PYXy2ThLqdIQ5vh01IHPZc1Je5/OGygbLzpUkG35U/ntZI8vXWC2PdDmayPUAs1g5YLzVfBf6e0g==";
+        };
     in {
         "gzyCPqFz" = _gzyCPqFz;
         "8sA24r6w" = _8sA24r6w;
@@ -146,6 +151,7 @@ let
         "w66YqTov" = _w66YqTov;
         "xiJBZKlg" = _xiJBZKlg;
         "UtBKHuTF" = _UtBKHuTF;
+        "NU7w6tTW" = _NU7w6tTW;
         "fabric-1.16.5" = _IufaoKS2;
         "fabric-1.17" = _IufaoKS2;
         "fabric-1.17.1" = _IufaoKS2;
@@ -474,6 +480,7 @@ let
         "fabric-26.1.2-rc-1" = _l9dPdxRv;
         "fabric-26.1.2" = _l9dPdxRv;
         "fabric-26.2" = _xiJBZKlg;
+        "fabric-26.4" = _NU7w6tTW;
         "quilt-1.16.5" = _IufaoKS2;
         "quilt-1.17" = _IufaoKS2;
         "quilt-1.17.1" = _IufaoKS2;
@@ -802,6 +809,7 @@ let
         "quilt-26.1.2-rc-1" = _l9dPdxRv;
         "quilt-26.1.2" = _l9dPdxRv;
         "quilt-26.2" = _xiJBZKlg;
+        "quilt-26.4" = _NU7w6tTW;
         "forge-1.18.2" = _jSgLEh6q;
         "forge-22w11a" = _jSgLEh6q;
         "forge-22w12a" = _jSgLEh6q;
@@ -1075,6 +1083,7 @@ let
         "forge-26.1.2-rc-1" = _QHTiRst2;
         "forge-26.1.2" = _QHTiRst2;
         "forge-26.2" = _w66YqTov;
+        "forge-26.4" = _NU7w6tTW;
         "neoforge-1.21" = _QwHM2orG;
         "neoforge-1.21.1-rc1" = _QwHM2orG;
         "neoforge-1.21.1" = _QwHM2orG;
@@ -1196,6 +1205,7 @@ let
         "neoforge-26.1.2-rc-1" = _5wTyTVWu;
         "neoforge-26.1.2" = _5wTyTVWu;
         "neoforge-26.2" = _UtBKHuTF;
+        "neoforge-26.4" = _NU7w6tTW;
         "pkg-1.0" = _gzyCPqFz;
         "pkg-1.1" = _VK0WKgYR;
         "pkg-1.1.1" = _xS76SXw6;
@@ -1204,7 +1214,8 @@ let
         "pkg-1.2.1-forge+26.2" = _w66YqTov;
         "pkg-1.2.1-fabric+26.2" = _xiJBZKlg;
         "pkg-1.2.1-neoforge+26.2" = _UtBKHuTF;
-        "default" = _UtBKHuTF;
+        "pkg-1.2.2+26.4" = _NU7w6tTW;
+        "default" = _NU7w6tTW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hide-hud-third-person";

@@ -81,6 +81,11 @@ let
             "file" = "Extended Tools-1.19.2-0.7.3-0.jar";
             "hash" = "sha512-tD0yYbAp7JvNPIX3tA9Oyh/lT0p+RgFv4sKG3Pin8km6XCspgcwRV0Hfo+ezOg11slNCVDn4+SvgsgoyohU8pg==";
         };
+        _mBj3oFbC = {
+            "id" = "mBj3oFbC";
+            "file" = "extendedtools-1.21.4-0.7.3.jar";
+            "hash" = "sha512-wZuu7joAw6nY9xuzCATqYjRIoAcJCXZWf7YGuol2x9NUzdD5MRNCOhQuNim0wt+t0FG447GYdUY99WIhxHgzjQ==";
+        };
     in {
         "HSdJD5Ea" = _HSdJD5Ea;
         "u1fAydk0" = _u1fAydk0;
@@ -98,6 +103,7 @@ let
         "G1R8Q7SQ" = _G1R8Q7SQ;
         "2SO1tvjQ" = _2SO1tvjQ;
         "HDiLltOZ" = _HDiLltOZ;
+        "mBj3oFbC" = _mBj3oFbC;
         "forge-1.16.5" = _w4IlrED5;
         "forge-1.17.1" = _u1fAydk0;
         "forge-1.18.2" = _SJ7IibuY;
@@ -105,6 +111,7 @@ let
         "forge-1.20.1" = _2SO1tvjQ;
         "neoforge-1.20.1" = _2SO1tvjQ;
         "neoforge-1.21.1" = _G1R8Q7SQ;
+        "neoforge-1.21.4" = _mBj3oFbC;
         "pkg-1.16.5-0.3.0" = _HSdJD5Ea;
         "pkg-1.17.1-0.3.0-0" = _u1fAydk0;
         "pkg-0.3.6-1" = _SJ7IibuY;
@@ -120,7 +127,8 @@ let
         "pkg-1.21.1-0.7.3" = _G1R8Q7SQ;
         "pkg-1.20.1-0.7.3" = _2SO1tvjQ;
         "pkg-1.19.2-0.7.3" = _HDiLltOZ;
-        "default" = _HDiLltOZ;
+        "pkg-1.21.4-0.7.3" = _mBj3oFbC;
+        "default" = _mBj3oFbC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extended-tools";

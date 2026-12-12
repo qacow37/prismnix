@@ -496,6 +496,16 @@ let
             "file" = "structure_layout_optimizer-1.1.5+26.3-neoforge.jar";
             "hash" = "sha512-ILL0OwuAvFFMtHy1hmpf8Gf6hZ+9SGAKaFTFm3F+XWgqjvdYXunDzB/5op+U6pHMs0higlGqVJ6cTxC5TITQQg==";
         };
+        _nqTY9WBp = {
+            "id" = "nqTY9WBp";
+            "file" = "structure_layout_optimizer-1.1.6+26.4-fabric.jar";
+            "hash" = "sha512-aXryJDXqql9mfljFmHFYPoeq0tSZgweYesZVwWXLUhSOw16Ee5YEFUR5qaSRWIlgxLQNgNV71dMhxiVuv7eDmg==";
+        };
+        _NgXmAqoA = {
+            "id" = "NgXmAqoA";
+            "file" = "structure_layout_optimizer-1.1.6+26.4-neoforge.jar";
+            "hash" = "sha512-cplKHfza9WA50nF5o2wqKYy9ilroxABzS2fl9KMuFEnaDrygi0qIR15+aNLIIxb3boB6DeMZRL9uWMRooVYJYw==";
+        };
     in {
         "i3mYjHXc" = _i3mYjHXc;
         "tyiHVUXJ" = _tyiHVUXJ;
@@ -596,6 +606,8 @@ let
         "J9CQkpWb" = _J9CQkpWb;
         "TNDMLvM0" = _TNDMLvM0;
         "R4Ik6KlW" = _R4Ik6KlW;
+        "nqTY9WBp" = _nqTY9WBp;
+        "NgXmAqoA" = _NgXmAqoA;
         "neoforge-1.21.1" = _cn0D1llp;
         "neoforge-1.21" = _tyiHVUXJ;
         "neoforge-1.21.4" = _eDF0meWQ;
@@ -611,6 +623,7 @@ let
         "neoforge-26.1.2" = _J9CQkpWb;
         "neoforge-26.2" = _KghJNqLx;
         "neoforge-26.3" = _R4Ik6KlW;
+        "neoforge-26.4" = _NgXmAqoA;
         "forge-1.16.5" = _HVJnzbjE;
         "forge-1.18.2" = _nJBJCXI6;
         "forge-1.19.2" = _wpAWKJ20;
@@ -635,6 +648,7 @@ let
         "fabric-26.1.2" = _x4Rp75wy;
         "fabric-26.2" = _JwbecFqq;
         "fabric-26.3" = _TNDMLvM0;
+        "fabric-26.4" = _nqTY9WBp;
         "pkg-1.0.0+1.21.1" = _i3mYjHXc;
         "pkg-1.0.1+1.21.1" = _tyiHVUXJ;
         "pkg-1.0.2+1.21.1" = _TBa2YcZi;
@@ -725,7 +739,9 @@ let
         "pkg-1.1.5+26.1-neoforge" = _J9CQkpWb;
         "pkg-1.1.5+26.3-fabric" = _TNDMLvM0;
         "pkg-1.1.5+26.3-neoforge" = _R4Ik6KlW;
-        "default" = _R4Ik6KlW;
+        "pkg-1.1.6+26.4-fabric" = _nqTY9WBp;
+        "pkg-1.1.6+26.4-neoforge" = _NgXmAqoA;
+        "default" = _NgXmAqoA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "structure-layout-optimizer";

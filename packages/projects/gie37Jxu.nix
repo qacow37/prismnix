@@ -1171,6 +1171,11 @@ let
             "file" = "upgraded-iron-chests-1.5.1.jar";
             "hash" = "sha512-fHyruda7MQ30hkSGQLzwaFWtGcN3azAjvdfRBBzLrqUzt9JJWETl2X/XaFp31eNbUC/9qWCnKni/yEVeFKr9Bw==";
         };
+        _gQkiyTO8 = {
+            "id" = "gQkiyTO8";
+            "file" = "upgraded-iron-chests-1.5.1.jar";
+            "hash" = "sha512-EF1/CO7qLs1eGbmLgb1YjdfCRvIn0UDlIEuuoa1RI+/gDbpS3DtIhdqpff8b4EAsoAdtTX49LIdQ0L23I6MZcQ==";
+        };
     in {
         "ojbS7WEV" = _ojbS7WEV;
         "pDWlCrje" = _pDWlCrje;
@@ -1406,6 +1411,7 @@ let
         "6trMtmuW" = _6trMtmuW;
         "bnAVZ9K6" = _bnAVZ9K6;
         "M2BH9Plh" = _M2BH9Plh;
+        "gQkiyTO8" = _gQkiyTO8;
         "neoforge-26.1" = _wcYiefBP;
         "neoforge-26.1.1" = _Knm7k8Qo;
         "neoforge-26.1.2" = _sFtQvYPb;
@@ -1452,6 +1458,7 @@ let
         "forge-1.20.3" = _4kW2xHh2;
         "forge-1.20.4" = _iBls8EZc;
         "forge-1.20.6" = _TDldpnNJ;
+        "forge-26.4" = _gQkiyTO8;
         "fabric-26.1" = _M9NX1gw3;
         "fabric-26.1.1" = _fYqjxdc6;
         "fabric-26.1.2" = _GYoITxVr;
@@ -1489,8 +1496,8 @@ let
         "pkg-1.7" = _Wae105Eh;
         "pkg-1.8" = _NZH4tZkc;
         "pkg-1.9" = _MLwLOGQm;
-        "pkg-1.5.1" = _M2BH9Plh;
-        "default" = _M2BH9Plh;
+        "pkg-1.5.1" = _gQkiyTO8;
+        "default" = _gQkiyTO8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "upgraded-iron-chests";

@@ -61,6 +61,11 @@ let
             "file" = "DeathChest-26.4-2.0-pre.zip";
             "hash" = "sha512-cuxTmEIvMedCR1PaZ4OqUMntmPENlCLjaH4bBLF4KHbc7KAeOg5JpSqX4ZldyiIs9TVfoZrDoQ3F9TX5cIWp2g==";
         };
+        _8D3gHszl = {
+            "id" = "8D3gHszl";
+            "file" = "DeathChest-26.4-2.0-pre2.zip";
+            "hash" = "sha512-vdPLzz6niBJf4Fe9VHrP0K0qOwxss//1kYDoNOrDwNyuRabOHVqqSdmJHnMnpRgwLahG9UG0q+tdZ3NwX2P2Bg==";
+        };
     in {
         "7bXT7h9d" = _7bXT7h9d;
         "UC0yn3AH" = _UC0yn3AH;
@@ -74,6 +79,7 @@ let
         "MRi6DxZ8" = _MRi6DxZ8;
         "stYRiKfI" = _stYRiKfI;
         "HHi5u9sH" = _HHi5u9sH;
+        "8D3gHszl" = _8D3gHszl;
         "datapack-1.21" = _k6Hp2Y1j;
         "datapack-1.21.1" = _k6Hp2Y1j;
         "datapack-1.21.2" = _k6Hp2Y1j;
@@ -86,12 +92,12 @@ let
         "datapack-1.21.9" = _giIvXH9h;
         "datapack-1.21.10" = _giIvXH9h;
         "datapack-1.21.11" = _MRi6DxZ8;
-        "datapack-26.4" = _HHi5u9sH;
-        "datapack-26.3" = _HHi5u9sH;
-        "datapack-26.2" = _HHi5u9sH;
-        "datapack-26.1.2" = _HHi5u9sH;
-        "datapack-26.1.1" = _HHi5u9sH;
-        "datapack-26.1" = _HHi5u9sH;
+        "datapack-26.4" = _8D3gHszl;
+        "datapack-26.3" = _8D3gHszl;
+        "datapack-26.2" = _8D3gHszl;
+        "datapack-26.1.2" = _8D3gHszl;
+        "datapack-26.1.1" = _8D3gHszl;
+        "datapack-26.1" = _8D3gHszl;
         "fabric-1.21.11" = _stYRiKfI;
         "forge-1.21.11" = _stYRiKfI;
         "neoforge-1.21.11" = _stYRiKfI;
@@ -108,7 +114,8 @@ let
         "pkg-1.21.11-1.6" = _MRi6DxZ8;
         "pkg-1.21.11-1.6+mod" = _stYRiKfI;
         "pkg-26.4-2.0-pre" = _HHi5u9sH;
-        "default" = _HHi5u9sH;
+        "pkg-26.4-2.0-pre2" = _8D3gHszl;
+        "default" = _8D3gHszl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deathchest";

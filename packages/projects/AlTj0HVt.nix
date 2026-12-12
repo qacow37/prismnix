@@ -286,6 +286,16 @@ let
             "file" = "autoshield-reborn-1.5.0+26.4.jar";
             "hash" = "sha512-RAV0vdz3i7+3CNczFWLrNKH73MnGhvd1GdwjMvCOzYllo1FG3rAYYpIyYvpzsFzZCS5BXLow4lYEoZ6jtOztzQ==";
         };
+        _pXVV0OoI = {
+            "id" = "pXVV0OoI";
+            "file" = "autoshield-reborn-1.5.1+26.4-neoforge.jar";
+            "hash" = "sha512-ao4Tsc+ngsZq/aZA7MfXlzM8paP9dlRNzYs4lY8VvIrdtifknYpDXtmgV6Gl16jrRma6X106Gz6Wr6L6onYi+w==";
+        };
+        _PF41st1Q = {
+            "id" = "PF41st1Q";
+            "file" = "autoshield-reborn-1.5.1+26.4.jar";
+            "hash" = "sha512-x9seHDRIsCwRhxU2Kcme19Pu5PpbS8m4jScsgBna4MQsAuwzYRp9T7xUL8NK/fL3ouaILaxvnpRXy5KmrV7G5Q==";
+        };
     in {
         "qrPIPiOl" = _qrPIPiOl;
         "KF3PDMLI" = _KF3PDMLI;
@@ -344,6 +354,8 @@ let
         "Pkocwq4m" = _Pkocwq4m;
         "hWo4NJyK" = _hWo4NJyK;
         "syubpWZv" = _syubpWZv;
+        "pXVV0OoI" = _pXVV0OoI;
+        "PF41st1Q" = _PF41st1Q;
         "fabric-26.1" = _nPMHngrM;
         "fabric-26.1.1" = _nPMHngrM;
         "fabric-26.1.2" = _nPMHngrM;
@@ -377,7 +389,7 @@ let
         "fabric-26.3-snapshot-6" = _U2WoVkj2;
         "fabric-26.3-snapshot-7" = _O6S7WpwN;
         "fabric-26.3" = _Pkocwq4m;
-        "fabric-26.4" = _syubpWZv;
+        "fabric-26.4" = _PF41st1Q;
         "neoforge-26.1" = _j35S7eFA;
         "neoforge-26.1.1" = _j35S7eFA;
         "neoforge-26.1.2" = _j35S7eFA;
@@ -406,7 +418,7 @@ let
         "neoforge-1.21.7" = _xHf2dc8h;
         "neoforge-1.21.8" = _xHf2dc8h;
         "neoforge-26.3" = _m0x7LIoW;
-        "neoforge-26.4" = _hWo4NJyK;
+        "neoforge-26.4" = _pXVV0OoI;
         "forge-1.20.1" = _imFg4tlo;
         "forge-1.20.5" = _5r7IrvK9;
         "forge-1.20.6" = _5r7IrvK9;
@@ -495,7 +507,9 @@ let
         "pkg-1.3.0+26.3" = _Pkocwq4m;
         "pkg-1.5.0+26.4-neoforge" = _hWo4NJyK;
         "pkg-1.5.0+26.4" = _syubpWZv;
-        "default" = _syubpWZv;
+        "pkg-1.5.1+26.4-neoforge" = _pXVV0OoI;
+        "pkg-1.5.1+26.4" = _PF41st1Q;
+        "default" = _PF41st1Q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autoshield-reborn";

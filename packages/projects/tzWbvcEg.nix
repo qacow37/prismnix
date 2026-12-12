@@ -231,6 +231,16 @@ let
             "file" = "Katters Structures Only Villages v3.0.jar";
             "hash" = "sha512-i/oylxjfMUDYZ7M6ogzsfnPgloASsil01RQHk67una3zYGjbCgVs+443VqYSll6vHana4u9YgiANaOgOXxIcWg==";
         };
+        _DdTwZosS = {
+            "id" = "DdTwZosS";
+            "file" = "Katters Structures Only Villages v9.1.zip";
+            "hash" = "sha512-c/Imp2rtohjT1x3UnvuBsd6QMB4xu1qERGSIMIZbAaWl2rKxMXUfDgJN1gVtGiw7RIPUIURsX75xcBiaxO3oJQ==";
+        };
+        _spsu9XPa = {
+            "id" = "spsu9XPa";
+            "file" = "Katters Structures Only Villages v9.1.jar";
+            "hash" = "sha512-c26HmiYu2phtO9ywm5so/UQaxrUfsOMnxUuNBH9nsrXKzhykjRObI4TORWFkqO3nLt5U9v48LwlNXPyfgsFfZA==";
+        };
     in {
         "qjfBKyvn" = _qjfBKyvn;
         "dhLJQUA5" = _dhLJQUA5;
@@ -278,6 +288,8 @@ let
         "qAm1JAgg" = _qAm1JAgg;
         "rbNMcLQe" = _rbNMcLQe;
         "JOOV0jSb" = _JOOV0jSb;
+        "DdTwZosS" = _DdTwZosS;
+        "spsu9XPa" = _spsu9XPa;
         "datapack-23w31a" = _sksyYxmM;
         "datapack-1.20.2" = _sksyYxmM;
         "datapack-1.20.3" = _sksyYxmM;
@@ -300,7 +312,7 @@ let
         "datapack-26.1.2" = _znxGzfTH;
         "datapack-26.2" = _7QInQOrB;
         "datapack-26.3" = _PQOjOJrp;
-        "datapack-26.4" = _rbNMcLQe;
+        "datapack-26.4" = _DdTwZosS;
         "fabric-23w31a" = _ERg7JyHO;
         "fabric-1.20.2" = _ERg7JyHO;
         "fabric-1.20.3" = _ERg7JyHO;
@@ -323,7 +335,7 @@ let
         "fabric-26.1.2" = _kDCP9HCt;
         "fabric-26.2" = _1xU8yduG;
         "fabric-26.3" = _qAm1JAgg;
-        "fabric-26.4" = _JOOV0jSb;
+        "fabric-26.4" = _spsu9XPa;
         "forge-23w31a" = _ERg7JyHO;
         "forge-1.20.2" = _ERg7JyHO;
         "forge-1.20.3" = _ERg7JyHO;
@@ -346,7 +358,7 @@ let
         "forge-26.1.2" = _kDCP9HCt;
         "forge-26.2" = _1xU8yduG;
         "forge-26.3" = _qAm1JAgg;
-        "forge-26.4" = _JOOV0jSb;
+        "forge-26.4" = _spsu9XPa;
         "quilt-23w31a" = _ERg7JyHO;
         "quilt-1.20.2" = _ERg7JyHO;
         "quilt-1.20.3" = _ERg7JyHO;
@@ -369,7 +381,7 @@ let
         "quilt-26.1.2" = _kDCP9HCt;
         "quilt-26.2" = _1xU8yduG;
         "quilt-26.3" = _qAm1JAgg;
-        "quilt-26.4" = _JOOV0jSb;
+        "quilt-26.4" = _spsu9XPa;
         "neoforge-1.21" = _9ckQOHbI;
         "neoforge-1.21.1" = _9ckQOHbI;
         "neoforge-1.21.2" = _E867Lsdg;
@@ -386,7 +398,7 @@ let
         "neoforge-26.1.2" = _kDCP9HCt;
         "neoforge-26.2" = _1xU8yduG;
         "neoforge-26.3" = _qAm1JAgg;
-        "neoforge-26.4" = _JOOV0jSb;
+        "neoforge-26.4" = _spsu9XPa;
         "pkg-1.7" = _qjfBKyvn;
         "pkg-1.7+mod" = _dhLJQUA5;
         "pkg-1.8" = _a3sJrvmV;
@@ -433,7 +445,9 @@ let
         "pkg-2.9-mod" = _qAm1JAgg;
         "pkg-3.0" = _rbNMcLQe;
         "pkg-3.0-mod" = _JOOV0jSb;
-        "default" = _JOOV0jSb;
+        "pkg-2.10" = _DdTwZosS;
+        "pkg-2.10-mod" = _spsu9XPa;
+        "default" = _spsu9XPa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "katters-structures-only-village";

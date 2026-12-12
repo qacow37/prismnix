@@ -661,6 +661,11 @@ let
             "file" = "MoreBannerFeatures-2.4.2+26.4-neoforge.jar";
             "hash" = "sha512-rxRRTaIb2WJ6TbmdqIXX8HPqdOWE8QUzyxBXNLR7kaQmk8XgFr1HhdRQj2TqPuCbnb6pMZK7WRgfVI5iPuKOYQ==";
         };
+        _DzHENJaa = {
+            "id" = "DzHENJaa";
+            "file" = "MoreBannerFeatures-2.4.2+26.4-forge.jar";
+            "hash" = "sha512-pJ4hymVfsmErZbB5wTxCymihViIzeCKnaDyelpCDZRLpWcIvrrk9Yv0tMMa/uYPyHFYx1IW2h01kr+8lKsI9Ww==";
+        };
     in {
         "rTqe7x2p" = _rTqe7x2p;
         "rIEsy4FZ" = _rIEsy4FZ;
@@ -794,6 +799,7 @@ let
         "kv7cAmVJ" = _kv7cAmVJ;
         "15RTKSwO" = _15RTKSwO;
         "vR2YaBC4" = _vR2YaBC4;
+        "DzHENJaa" = _DzHENJaa;
         "fabric-1.17" = _rTqe7x2p;
         "fabric-1.17.1" = _rTqe7x2p;
         "fabric-1.18" = _rIEsy4FZ;
@@ -847,6 +853,7 @@ let
         "forge-1.20.1" = _sdIvpJgQ;
         "forge-1.18.2" = _3DWK7Rl7;
         "forge-1.19.2" = _S4aurF5P;
+        "forge-26.4" = _DzHENJaa;
         "pkg-1.1.3" = _JKwAxWiv;
         "pkg-1.2.0" = _2F5ydUqN;
         "pkg-2.0" = _39dBA8dP;
@@ -969,7 +976,8 @@ let
         "pkg-2.4.2+1.21.1-forge" = _kv7cAmVJ;
         "pkg-2.4.2+26.4-fabric" = _15RTKSwO;
         "pkg-2.4.2+26.4-neoforge" = _vR2YaBC4;
-        "default" = _vR2YaBC4;
+        "pkg-2.4.2+26.4-forge" = _DzHENJaa;
+        "default" = _DzHENJaa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-banner-features";

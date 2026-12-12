@@ -31,6 +31,11 @@ let
             "file" = "True Skin Armor 26.3.zip";
             "hash" = "sha512-4zre6Tv9TPbS/wFrxiEak9zkb6TFHp3GM+4glo1rz9V+24JN4ewa6MStiYpghHJEtkjANRPSeBP8oDfwPB3zdw==";
         };
+        _slYVLVIA = {
+            "id" = "slYVLVIA";
+            "file" = "True Skin Armor 26.4.zip";
+            "hash" = "sha512-lA6mCxvYONsJxOZT/u3WfMY9GjTm82ThDkBsDuWVuRCgsrqyLhScps6wWaCtMrd5kYWjo/+kxxKVPQQ1QC1ofg==";
+        };
     in {
         "bCbSOLfK" = _bCbSOLfK;
         "j4EmpOyW" = _j4EmpOyW;
@@ -38,6 +43,7 @@ let
         "vIGvUf1V" = _vIGvUf1V;
         "MzjXcpH6" = _MzjXcpH6;
         "WHQa3KVT" = _WHQa3KVT;
+        "slYVLVIA" = _slYVLVIA;
         "minecraft-1.21.7" = _bCbSOLfK;
         "minecraft-1.21.8" = _bCbSOLfK;
         "minecraft-1.21.9" = _j4EmpOyW;
@@ -47,13 +53,15 @@ let
         "minecraft-26.1.2" = _vIGvUf1V;
         "minecraft-26.2" = _MzjXcpH6;
         "minecraft-26.3" = _WHQa3KVT;
+        "minecraft-26.4" = _slYVLVIA;
         "pkg-1.0" = _bCbSOLfK;
         "pkg-1.1" = _j4EmpOyW;
         "pkg-1.2" = _IRpc9F97;
         "pkg-26.1-26.1.2" = _vIGvUf1V;
         "pkg-26.2" = _MzjXcpH6;
         "pkg-26.3" = _WHQa3KVT;
-        "default" = _WHQa3KVT;
+        "pkg-26.4" = _slYVLVIA;
+        "default" = _slYVLVIA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "true-skin-armor";

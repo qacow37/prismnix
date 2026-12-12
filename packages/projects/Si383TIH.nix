@@ -1321,6 +1321,16 @@ let
             "file" = "flan-26.3-1.12.9-neoforge.jar";
             "hash" = "sha512-oeWeFNsHTKy+XXRb5NTelx9Co+syRAJvJw8GT/z5oGw85SADK+huGoCCvh+/PYrs8uK9hNP3stNXdfh5K9qclQ==";
         };
+        _729Y93ds = {
+            "id" = "729Y93ds";
+            "file" = "flan-26.4-1.12.9-fabric.jar";
+            "hash" = "sha512-BwVBY5ORuznsW6ml6I15w0E4tuhRMbYPSO6LmCR85d0rjS2eckytlduZ3PboysBjYSqe1U/Z1W9CMoNLwFDsEQ==";
+        };
+        _Iq2hRpbm = {
+            "id" = "Iq2hRpbm";
+            "file" = "flan-26.4-1.12.9-neoforge.jar";
+            "hash" = "sha512-zmpTShoT5BzJKMS6aYGQ6ZBgtS/kL/8wA9GLQQMwoRCDpay/ARNNt5UmZITK4hETfXmch7R7zcnmxDDc5YGRxA==";
+        };
     in {
         "jzFrliuY" = _jzFrliuY;
         "tTVK5uYF" = _tTVK5uYF;
@@ -1586,6 +1596,8 @@ let
         "OUFv1zwF" = _OUFv1zwF;
         "8PVcH9Li" = _8PVcH9Li;
         "TL00Frpw" = _TL00Frpw;
+        "729Y93ds" = _729Y93ds;
+        "Iq2hRpbm" = _Iq2hRpbm;
         "fabric-1.18.2" = _22UlyM3j;
         "fabric-1.19.4" = _5Gij1x9A;
         "fabric-1.20.1" = _Tc08lTqp;
@@ -1602,6 +1614,7 @@ let
         "fabric-26.1.2" = _2Bv82VYI;
         "fabric-26.2" = _qJDOZxe5;
         "fabric-26.3" = _8PVcH9Li;
+        "fabric-26.4" = _729Y93ds;
         "forge-1.18.2" = _s6eSPmQi;
         "forge-1.19.4" = _tw6K2tYX;
         "forge-1.20.1" = _Gh42Sknw;
@@ -1618,6 +1631,7 @@ let
         "neoforge-26.1.2" = _McqGkNc0;
         "neoforge-26.2" = _H9NbCnik;
         "neoforge-26.3" = _TL00Frpw;
+        "neoforge-26.4" = _Iq2hRpbm;
         "pkg-1.18.2-1.8.5" = _tTVK5uYF;
         "pkg-1.19.4-1.8.5" = _h20hi0PP;
         "pkg-1.18.2-1.8.6" = _PqY4wW7l;
@@ -1808,7 +1822,9 @@ let
         "pkg-1.21.1-1.12.9-fabric" = _OUFv1zwF;
         "pkg-26.3-1.12.9-fabric" = _8PVcH9Li;
         "pkg-26.3-1.12.9-neoforge" = _TL00Frpw;
-        "default" = _TL00Frpw;
+        "pkg-26.4-1.12.9-fabric" = _729Y93ds;
+        "pkg-26.4-1.12.9-neoforge" = _Iq2hRpbm;
+        "default" = _Iq2hRpbm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flan";

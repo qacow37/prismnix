@@ -31,6 +31,11 @@ let
             "file" = "bobby-legacy.jar";
             "hash" = "sha512-JeEB0f50b29TabpG8lkexuuxwnuIT6TmwiJWMpI9NdOtp42K/IIjwyT1kbLPyXyPzYsW0AYhWyr6CxfP5mRDJw==";
         };
+        _90uxxxWD = {
+            "id" = "90uxxxWD";
+            "file" = "bobby-legacy.jar";
+            "hash" = "sha512-MDofdao4j8TsfFJtuX21enoU8+B5RMLu3sXn7NlFGVJFiGWe7mRxp9uh9GDYiHhcrSwOd5fwoEn0MrhFHG2zNA==";
+        };
     in {
         "RgWzj5Ix" = _RgWzj5Ix;
         "znMh1i5Q" = _znMh1i5Q;
@@ -38,14 +43,16 @@ let
         "7j2CROy7" = _7j2CROy7;
         "ItKaoNli" = _ItKaoNli;
         "TR3Kepbv" = _TR3Kepbv;
-        "forge-1.12.2" = _TR3Kepbv;
+        "90uxxxWD" = _90uxxxWD;
+        "forge-1.12.2" = _90uxxxWD;
         "pkg-V1" = _RgWzj5Ix;
         "pkg-V2" = _znMh1i5Q;
         "pkg-V3" = _ePhGjWUU;
         "pkg-V4" = _7j2CROy7;
         "pkg-V5" = _ItKaoNli;
         "pkg-V6" = _TR3Kepbv;
-        "default" = _TR3Kepbv;
+        "pkg-V7" = _90uxxxWD;
+        "default" = _90uxxxWD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bobby-legacy";

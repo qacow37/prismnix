@@ -186,6 +186,16 @@ let
             "file" = "tab-list-neoforge-2.3.0+mc26.3.jar";
             "hash" = "sha512-9nGaEac0DNaXtkZ6AG0kwJw3JyxdZK7iAsYj2Le7+QNpdrZw6Fn5yCSD8xFwAu+uITGpZUXYf6cjEvgzdZG+2Q==";
         };
+        _695AAQe1 = {
+            "id" = "695AAQe1";
+            "file" = "tab-list-fabric-2.4.0+mc26.4.jar";
+            "hash" = "sha512-B24o6hdcWEYoo2ekCe1gy9FHh4Mk8ESXbIT8qXlKrTtMgZgs+YxXDWL19Mnpfa3Dq/T7n10Mck/0X6dHIuTzzw==";
+        };
+        _2upkz9Mw = {
+            "id" = "2upkz9Mw";
+            "file" = "tab-list-neoforge-2.4.0+mc26.4.jar";
+            "hash" = "sha512-qhm/TERdtb1urKMfGH8/t2vnYU4JZeP9sxItuvTimFTWYm4qiTk6Je7A1aV4Mk6/857sUl7HA+w5LUvbUvWkUA==";
+        };
     in {
         "uTyqkx5B" = _uTyqkx5B;
         "8lxyOl6S" = _8lxyOl6S;
@@ -224,6 +234,8 @@ let
         "xoebYFq0" = _xoebYFq0;
         "xlam4lFk" = _xlam4lFk;
         "dQd2jGWu" = _dQd2jGWu;
+        "695AAQe1" = _695AAQe1;
+        "2upkz9Mw" = _2upkz9Mw;
         "fabric-1.19.4" = _1J75Ide6;
         "fabric-1.19.3" = _1J75Ide6;
         "fabric-1.19.2" = _1J75Ide6;
@@ -252,6 +264,7 @@ let
         "fabric-26.1.2" = _MZsfERhP;
         "fabric-26.2" = _PrD8WVg1;
         "fabric-26.3" = _9h4LTKdo;
+        "fabric-26.4" = _695AAQe1;
         "neoforge-1.21.1" = _JMhGdJHw;
         "neoforge-1.21.4" = _bTLCU3gU;
         "neoforge-1.21.8" = _tQj5Jkzt;
@@ -259,6 +272,7 @@ let
         "neoforge-26.1.2" = _xlam4lFk;
         "neoforge-26.2" = _UgAR8Tf5;
         "neoforge-26.3" = _dQd2jGWu;
+        "neoforge-26.4" = _2upkz9Mw;
         "pkg-1.4.0" = _ajxjP0h6;
         "pkg-2.0.0" = _XpUd6Y6N;
         "pkg-2.0.1" = _IPWOUiDh;
@@ -287,7 +301,9 @@ let
         "pkg-2.3.0+1.21.11-neoforge" = _xoebYFq0;
         "pkg-2.3.0+26.1.2-neoforge" = _xlam4lFk;
         "pkg-2.3.0+26.3-neoforge" = _dQd2jGWu;
-        "default" = _dQd2jGWu;
+        "pkg-2.4.0+26.4-fabric" = _695AAQe1;
+        "pkg-2.4.0+26.4-neoforge" = _2upkz9Mw;
+        "default" = _2upkz9Mw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tab";

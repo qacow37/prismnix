@@ -141,6 +141,26 @@ let
             "file" = "minecartspawnerrevived-mc26.3-v26.3.0-neoforge.jar";
             "hash" = "sha512-og5li5NKPVUA0wOZZs64miZHV5iM4QhW2lHOXkpxUUtSxq6M6DYDLCmANHafjlM5sI+JzNCk2+5Nyp4Bt78GoQ==";
         };
+        _joIA03b2 = {
+            "id" = "joIA03b2";
+            "file" = "minecartspawnerrevived-mc26.3-v26.3.1-fabric.jar";
+            "hash" = "sha512-N7xiqJRBx7ZDMIh9ExbgUqnBr/EgQKIvg0KNDyRqDAbEBO5MTGYiDGzPpeuNizT9wAsH6Mq9EjSWXDBtNvLLoQ==";
+        };
+        _DCHkMh07 = {
+            "id" = "DCHkMh07";
+            "file" = "minecartspawnerrevived-mc26.3-v26.3.1-neoforge.jar";
+            "hash" = "sha512-j+uM+IPqJcUuFxU8qbCWhv+S7zeG/V9yUU6kXndxcOvFmE0lvBkZFTjN7ISmRd2oA8huDMz4gKHGKwC5IzinSQ==";
+        };
+        _8KTGiOY7 = {
+            "id" = "8KTGiOY7";
+            "file" = "minecartspawnerrevived-mc26.4-v26.4.0-fabric.jar";
+            "hash" = "sha512-rQPuxISr1rFSJctzcCrsK0mT4AgYNq9eHnw4o5pi/0k+Jnrhi8f8E9/n116WWTC40br0fx9Qu9aj56lqLxGv5g==";
+        };
+        _9jVii5TB = {
+            "id" = "9jVii5TB";
+            "file" = "minecartspawnerrevived-mc26.4-v26.4.0-neoforge.jar";
+            "hash" = "sha512-bKhb9XWNbyIik3KYOYxoH2+9q9Mx/6VIzPOAgQFJdTAyOkhugUN1549/7mk5B6KgDA9Reo5t3Kf3fwv8MB035Q==";
+        };
     in {
         "LU9xwXKx" = _LU9xwXKx;
         "2BbnwGd2" = _2BbnwGd2;
@@ -170,6 +190,10 @@ let
         "D7RR3Trq" = _D7RR3Trq;
         "OZIVcchp" = _OZIVcchp;
         "2n5zo8t6" = _2n5zo8t6;
+        "joIA03b2" = _joIA03b2;
+        "DCHkMh07" = _DCHkMh07;
+        "8KTGiOY7" = _8KTGiOY7;
+        "9jVii5TB" = _9jVii5TB;
         "forge-1.20.1" = _LU9xwXKx;
         "fabric-1.20.1" = _2BbnwGd2;
         "fabric-1.20.4" = _WrFC55GL;
@@ -187,7 +211,8 @@ let
         "fabric-26.1.1" = _S3ff2pB9;
         "fabric-26.1.2" = _S3ff2pB9;
         "fabric-26.2" = _D7RR3Trq;
-        "fabric-26.3" = _OZIVcchp;
+        "fabric-26.3" = _joIA03b2;
+        "fabric-26.4" = _8KTGiOY7;
         "quilt-1.20.1" = _2BbnwGd2;
         "quilt-1.20.4" = _WrFC55GL;
         "quilt-1.20.6" = _LAE3oSXI;
@@ -216,7 +241,8 @@ let
         "neoforge-26.1.1" = _HSeSZSPa;
         "neoforge-26.1.2" = _HSeSZSPa;
         "neoforge-26.2" = _cZQFhBch;
-        "neoforge-26.3" = _2n5zo8t6;
+        "neoforge-26.3" = _DCHkMh07;
+        "neoforge-26.4" = _9jVii5TB;
         "pkg-0.0.1-forge" = _LU9xwXKx;
         "pkg-0.0.1-fabric" = _S3ff2pB9;
         "pkg-0.0.1-neoforge" = _HSeSZSPa;
@@ -226,7 +252,11 @@ let
         "pkg-26.2.1-fabric" = _D7RR3Trq;
         "pkg-26.3.0-fabric" = _OZIVcchp;
         "pkg-26.3.0-neoforge" = _2n5zo8t6;
-        "default" = _2n5zo8t6;
+        "pkg-26.3.1-fabric" = _joIA03b2;
+        "pkg-26.3.1-neoforge" = _DCHkMh07;
+        "pkg-26.4.0-fabric" = _8KTGiOY7;
+        "pkg-26.4.0-neoforge" = _9jVii5TB;
+        "default" = _9jVii5TB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecart-spawner-revived";

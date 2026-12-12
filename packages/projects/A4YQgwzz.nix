@@ -746,6 +746,16 @@ let
             "file" = "musicnotification-neoforge-3.4.0+mc26.3.jar";
             "hash" = "sha512-Q3RGcnjBNsfZw0KmD3d5PENzXciV/TWw6TeCnNt3u2bduFaEA/u4ZRVE0o8GmeqXPbABibSgVfIfNkOeljbImA==";
         };
+        _hIVcOd7f = {
+            "id" = "hIVcOd7f";
+            "file" = "musicnotification-fabric-3.5.0-pre+mc26.4.jar";
+            "hash" = "sha512-LWLGKws8DhfmB/TAnNtqWrO/XNEt6SN60zFzY8t8rKdLZ9c+9xIx7JF1fWAhfZilAj0cVuYi+9hYT9XfJnI/Kw==";
+        };
+        _BA8mHmHM = {
+            "id" = "BA8mHmHM";
+            "file" = "musicnotification-neoforge-3.5.0-pre+mc26.4.jar";
+            "hash" = "sha512-KDhCANW6OGW8dT3mXlB7f2dECcoEtD7xihUjez7fDu0TrnBX0tf9jILxsE9IKDYtgAyu4+BvG0Eryot12odyZQ==";
+        };
     in {
         "LIArjRfI" = _LIArjRfI;
         "fRLmnFgp" = _fRLmnFgp;
@@ -896,6 +906,8 @@ let
         "ycXsbPWx" = _ycXsbPWx;
         "NUepdYa2" = _NUepdYa2;
         "jQgTq56n" = _jQgTq56n;
+        "hIVcOd7f" = _hIVcOd7f;
+        "BA8mHmHM" = _BA8mHmHM;
         "fabric-1.19.2" = _LIArjRfI;
         "fabric-1.19.3" = _fRLmnFgp;
         "fabric-1.19.4" = _kwRaGQhY;
@@ -922,6 +934,7 @@ let
         "fabric-26.1.2" = _Vuoy6vwK;
         "fabric-26.2" = _i0Bl5sgG;
         "fabric-26.3" = _WxJXkQ5G;
+        "fabric-26.4" = _hIVcOd7f;
         "neoforge-1.21" = _g7KPtHJ6;
         "neoforge-1.21.1" = _2cX6HlBp;
         "neoforge-1.21.2" = _RsNbYiYl;
@@ -938,6 +951,7 @@ let
         "neoforge-26.1.2" = _ycXsbPWx;
         "neoforge-26.2" = _NUepdYa2;
         "neoforge-26.3" = _jQgTq56n;
+        "neoforge-26.4" = _BA8mHmHM;
         "pkg-1.0.0" = _fRLmnFgp;
         "pkg-1.1" = _kjoz2m4M;
         "pkg-1.2" = _dLt8im6Y;
@@ -968,7 +982,8 @@ let
         "pkg-3.3.2" = _9wnqlcrJ;
         "pkg-3.4.0-alpha.1" = _XRu9Os3f;
         "pkg-3.4.0" = _jQgTq56n;
-        "default" = _jQgTq56n;
+        "pkg-3.5.0-pre" = _BA8mHmHM;
+        "default" = _BA8mHmHM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "music-notification";

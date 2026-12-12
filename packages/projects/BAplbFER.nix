@@ -171,6 +171,16 @@ let
             "file" = "trydeas_meleez-1.5.1-1.21.1-fabric.jar";
             "hash" = "sha512-G5Gm+ULYnVtxlMKDqHeiDA/ZV9POa+TUXdY7V1V46K6XhAQuZ2xKs7t/WZhSaK15ZcNYJHm7JLyc69SE2Zha8w==";
         };
+        _dS4hO4Vf = {
+            "id" = "dS4hO4Vf";
+            "file" = "trydeas_meleez-1.5.2-forge-1.20.1.jar";
+            "hash" = "sha512-5NoQ0L7LPdq8BgGo1x1NQ/diNTr2WE5KLukjGzzsmjlodxmr51rQbtT1raFRyEbJZH8fRknA3MZNuyBva4Y8Bg==";
+        };
+        _o8f9FK56 = {
+            "id" = "o8f9FK56";
+            "file" = "trydeas_meleez-1.5.2-neoforge-1.21.1.jar";
+            "hash" = "sha512-z+Vav0RliUJ8EBf4WWKuRXcVz+phJuMGMgwf9Ur/zQ4XAkPW9a6cwRjLGxvQ5gu1BvqaffF2ggy1ftp9xApsbg==";
+        };
     in {
         "DHDEPtE9" = _DHDEPtE9;
         "nEKLqghK" = _nEKLqghK;
@@ -206,9 +216,11 @@ let
         "X1GOYVO6" = _X1GOYVO6;
         "IKroaUkb" = _IKroaUkb;
         "fExQh4dw" = _fExQh4dw;
+        "dS4hO4Vf" = _dS4hO4Vf;
+        "o8f9FK56" = _o8f9FK56;
         "forge-1.19.2" = _hSOchMT9;
-        "forge-1.20.1" = _UaSenlxP;
-        "neoforge-1.21.1" = _IKroaUkb;
+        "forge-1.20.1" = _dS4hO4Vf;
+        "neoforge-1.21.1" = _o8f9FK56;
         "fabric-1.20.1" = _X1GOYVO6;
         "fabric-1.21.1" = _fExQh4dw;
         "pkg-1.0.0" = _1HAyW4lq;
@@ -234,7 +246,8 @@ let
         "pkg-1.4.7" = _JryEprAb;
         "pkg-1.5.0" = _SoFCPqLm;
         "pkg-1.5.1" = _fExQh4dw;
-        "default" = _fExQh4dw;
+        "pkg-1.5.2" = _o8f9FK56;
+        "default" = _o8f9FK56;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trydeas-meleez";

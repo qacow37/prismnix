@@ -141,6 +141,11 @@ let
             "file" = "breezespawn-26.1.2-1.4.jar";
             "hash" = "sha512-g3MbptyFfoa7db3IoMc7etVfnKYm6WILEX1LIEoA7OPkiOHr+i/ASCEmTW9lbzCrjPjeLXQd4BjN9rplJKWkPg==";
         };
+        _4zamsmU7 = {
+            "id" = "4zamsmU7";
+            "file" = "breezespawn-26.4.0-1.4.jar";
+            "hash" = "sha512-+MfQ29XGn8fkFAyI5Zyf5908U3B++czNJl8/7gdNbTTxkDc0DD3SsT3cwR+Y2ribB5fPE5A6wvBw70d+Fo86JQ==";
+        };
     in {
         "ARsFfR9s" = _ARsFfR9s;
         "xMt9chnN" = _xMt9chnN;
@@ -170,6 +175,7 @@ let
         "f4XPuea0" = _f4XPuea0;
         "TKVa1SIo" = _TKVa1SIo;
         "DKyK6DS1" = _DKyK6DS1;
+        "4zamsmU7" = _4zamsmU7;
         "fabric-1.21" = _LLVq8azJ;
         "fabric-1.21.1" = _LLVq8azJ;
         "fabric-1.21.2" = _96rP05wU;
@@ -187,6 +193,7 @@ let
         "fabric-26.1.2" = _DKyK6DS1;
         "fabric-26.2" = _f4XPuea0;
         "fabric-26.3" = _TKVa1SIo;
+        "fabric-26.4" = _4zamsmU7;
         "forge-1.21" = _LLVq8azJ;
         "forge-1.21.1" = _LLVq8azJ;
         "forge-1.21.3" = _Luu6ANr8;
@@ -203,6 +210,7 @@ let
         "forge-26.1.2" = _DKyK6DS1;
         "forge-26.2" = _f4XPuea0;
         "forge-26.3" = _TKVa1SIo;
+        "forge-26.4" = _4zamsmU7;
         "neoforge-1.21" = _LLVq8azJ;
         "neoforge-1.21.1" = _LLVq8azJ;
         "neoforge-1.21.2" = _96rP05wU;
@@ -220,6 +228,7 @@ let
         "neoforge-26.1.2" = _DKyK6DS1;
         "neoforge-26.2" = _f4XPuea0;
         "neoforge-26.3" = _TKVa1SIo;
+        "neoforge-26.4" = _4zamsmU7;
         "quilt-1.21" = _LLVq8azJ;
         "quilt-1.21.1" = _LLVq8azJ;
         "quilt-1.21.2" = _96rP05wU;
@@ -237,6 +246,7 @@ let
         "quilt-26.1.2" = _DKyK6DS1;
         "quilt-26.2" = _f4XPuea0;
         "quilt-26.3" = _TKVa1SIo;
+        "quilt-26.4" = _4zamsmU7;
         "pkg-1.21.0-1.0-fabric+forge+neo" = _ARsFfR9s;
         "pkg-1.21.0-1.1-fabric+forge+neo" = _xMt9chnN;
         "pkg-1.21.1-1.1-fabric+forge+neo" = _xT6MPrf2;
@@ -265,7 +275,8 @@ let
         "pkg-26.2.0-1.4-fabric+forge+neo" = _f4XPuea0;
         "pkg-26.3.0-1.4-fabric+forge+neo" = _TKVa1SIo;
         "pkg-26.1.2-1.4-fabric+forge+neo" = _DKyK6DS1;
-        "default" = _DKyK6DS1;
+        "pkg-26.4.0-1.4-fabric+forge+neo" = _4zamsmU7;
+        "default" = _4zamsmU7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "breeze-spawn";

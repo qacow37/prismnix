@@ -76,6 +76,16 @@ let
             "file" = "bigwater-1.2.0-neoforge+mc26.3.jar";
             "hash" = "sha512-fRXgVIBaouqyCVkEqPRMjs4VtRdTX/3+i5DdQQxbLJgmv440kI5aindfr7+sbhmGTeZL/yGPh5pSLItaMDybiQ==";
         };
+        _yys1ResN = {
+            "id" = "yys1ResN";
+            "file" = "bigwater-1.2.1-fabric+mc26.4.jar";
+            "hash" = "sha512-ilOD1KsqdkQN2tG2uUmCwaN5nw2Efqt91wC12JM74Etvf0Iwji+1zbutF7l5ahof1F8wa+gQaRWRvZ0KrGqe5Q==";
+        };
+        _FjlnC5eV = {
+            "id" = "FjlnC5eV";
+            "file" = "bigwater-1.2.1-neoforge+mc26.4.jar";
+            "hash" = "sha512-0WilAyF2UBKdOlF+m5ViIYWPXCWu1xbGUSuv+1puq0wLeKOmN5imslPTlaEnfbqmsz8Uf9zAjmoxf7NnIseUgg==";
+        };
     in {
         "NibqDLZf" = _NibqDLZf;
         "zqvT7UyU" = _zqvT7UyU;
@@ -92,12 +102,15 @@ let
         "c1g5yXhZ" = _c1g5yXhZ;
         "fnihkug0" = _fnihkug0;
         "pSZHj28g" = _pSZHj28g;
+        "yys1ResN" = _yys1ResN;
+        "FjlnC5eV" = _FjlnC5eV;
         "fabric-26.1.1" = _7uOx15Np;
         "fabric-26.1.2" = _7uOx15Np;
         "fabric-1.21.11" = _gBU4xN38;
         "fabric-1.21.1" = _ZpL7pTyc;
         "fabric-26.2" = _c1g5yXhZ;
         "fabric-26.3" = _fnihkug0;
+        "fabric-26.4" = _yys1ResN;
         "neoforge-26.1" = _IHloRfTu;
         "neoforge-26.1.1" = _IHloRfTu;
         "neoforge-26.1.2" = _IHloRfTu;
@@ -105,6 +118,7 @@ let
         "neoforge-1.21.1" = _pjxmFC9D;
         "neoforge-26.2" = _hjd6qBDP;
         "neoforge-26.3" = _pSZHj28g;
+        "neoforge-26.4" = _FjlnC5eV;
         "pkg-1.0.0" = _NibqDLZf;
         "pkg-1.1.0" = _47Z7GEmu;
         "pkg-1.1.1" = _UivRVqMV;
@@ -118,7 +132,9 @@ let
         "pkg-1.2.0-fabric+mc26.2" = _c1g5yXhZ;
         "pkg-1.2.0-fabric+mc26.3" = _fnihkug0;
         "pkg-1.2.0-neoforge+mc26.3" = _pSZHj28g;
-        "default" = _pSZHj28g;
+        "pkg-1.2.1-fabric+mc26.4" = _yys1ResN;
+        "pkg-1.2.1-neoforge+mc26.4" = _FjlnC5eV;
+        "default" = _FjlnC5eV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "big-water";

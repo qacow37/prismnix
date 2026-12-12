@@ -1596,6 +1596,11 @@ let
             "file" = "simple-datapacks-2.9.1-forge+1.20.2-srg.jar";
             "hash" = "sha512-BrfvmZRyHoYXvLdhSyEbSmRTRKo+UtO8/ncXqutQvWZl/2wC1kIafzX/GvKikDslX8WKj1J8ywqEUgs9B4AthQ==";
         };
+        _EIKWcI9y = {
+            "id" = "EIKWcI9y";
+            "file" = "simple-datapacks-2.10+26.4.jar";
+            "hash" = "sha512-zfGOr5MVIMMAa6C0q8TNYxtowhyMssP2xpl2I4KV5OCqefqHaeOhvrwtSJ1X8FQe/SzXvRqIj+9jVti7I5ivIg==";
+        };
     in {
         "NKJSOtHL" = _NKJSOtHL;
         "QzuWiQDx" = _QzuWiQDx;
@@ -1916,6 +1921,7 @@ let
         "llXWb3Oq" = _llXWb3Oq;
         "Lvi5h9pC" = _Lvi5h9pC;
         "hCy6vCF1" = _hCy6vCF1;
+        "EIKWcI9y" = _EIKWcI9y;
         "fabric-1.19.4" = _jUZFUSRE;
         "fabric-23w12a" = _jUZFUSRE;
         "fabric-23w13a" = _jUZFUSRE;
@@ -2238,6 +2244,7 @@ let
         "fabric-26.3-rc-2" = _kqa5n2o9;
         "fabric-26.3-rc-3" = _kqa5n2o9;
         "fabric-26.3" = _kqa5n2o9;
+        "fabric-26.4" = _EIKWcI9y;
         "quilt-1.19.4" = _jUZFUSRE;
         "quilt-23w12a" = _jUZFUSRE;
         "quilt-23w13a" = _jUZFUSRE;
@@ -2560,6 +2567,7 @@ let
         "quilt-26.3-rc-2" = _kqa5n2o9;
         "quilt-26.3-rc-3" = _kqa5n2o9;
         "quilt-26.3" = _kqa5n2o9;
+        "quilt-26.4" = _EIKWcI9y;
         "forge-1.19.4" = _jZ3wlUkq;
         "forge-23w12a" = _jZ3wlUkq;
         "forge-23w13a" = _jZ3wlUkq;
@@ -2806,6 +2814,7 @@ let
         "forge-26.3-rc-2" = _M9wAaqBk;
         "forge-26.3-rc-3" = _M9wAaqBk;
         "forge-26.3" = _M9wAaqBk;
+        "forge-26.4" = _EIKWcI9y;
         "neoforge-24w18a" = _TuaecooK;
         "neoforge-24w19a" = _TuaecooK;
         "neoforge-24w19b" = _TuaecooK;
@@ -2971,6 +2980,7 @@ let
         "neoforge-26.3-rc-2" = _zXBosUCf;
         "neoforge-26.3-rc-3" = _zXBosUCf;
         "neoforge-26.3" = _zXBosUCf;
+        "neoforge-26.4" = _EIKWcI9y;
         "pkg-1.0" = _TuaecooK;
         "pkg-2.0" = _3UR9BfUI;
         "pkg-2.0.1" = _VzwttIxc;
@@ -3057,7 +3067,8 @@ let
         "pkg-2.9.1-neoforge+1.21" = _llXWb3Oq;
         "pkg-2.9.1-forge+1.20.6" = _Lvi5h9pC;
         "pkg-2.9.1-forge+1.20.2" = _hCy6vCF1;
-        "default" = _hCy6vCF1;
+        "pkg-2.10+26.4" = _EIKWcI9y;
+        "default" = _EIKWcI9y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-datapacks";

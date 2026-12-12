@@ -96,6 +96,11 @@ let
             "file" = "MESpawner-2.0.0.jar";
             "hash" = "sha512-sdYczjuNyqZzlg1x3nDcCCRtEeX23dfsWUQSkaXOaBxiGNu1M8gYZWQBbnr4ay0bcwRAiaZJc8xgCPoj5tDsfw==";
         };
+        _KgTH93nW = {
+            "id" = "KgTH93nW";
+            "file" = "MESpawner-2.0.1.jar";
+            "hash" = "sha512-/DBcP2DCUUua7Rtu5TZU0300/j4Ej7JRdIzniuE/ueWWP6EH+Dh0iHKo+n5t8mEEU+U879kZsYohIJPAGSQMRg==";
+        };
     in {
         "TrYKx4Qm" = _TrYKx4Qm;
         "uNo8DG06" = _uNo8DG06;
@@ -116,7 +121,8 @@ let
         "GwSf8PWe" = _GwSf8PWe;
         "HLot5gMp" = _HLot5gMp;
         "qEVSvW0v" = _qEVSvW0v;
-        "neoforge-1.21.1" = _qEVSvW0v;
+        "KgTH93nW" = _KgTH93nW;
+        "neoforge-1.21.1" = _KgTH93nW;
         "forge-1.20.1" = _ulfyTvf5;
         "pkg-0.1.0" = _TrYKx4Qm;
         "pkg-0.2.0" = _uNo8DG06;
@@ -137,7 +143,8 @@ let
         "pkg-1.9.0" = _GwSf8PWe;
         "pkg-1.9.1" = _HLot5gMp;
         "pkg-2.0.0" = _qEVSvW0v;
-        "default" = _qEVSvW0v;
+        "pkg-2.0.1" = _KgTH93nW;
+        "default" = _KgTH93nW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "me-spawner";

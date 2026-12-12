@@ -46,6 +46,11 @@ let
             "file" = "Theone's Eating Animation Pack v1.0.zip";
             "hash" = "sha512-zIis/jE2yqOKjsROGRLpU0v5wbDZBPkP15b0a+Rkd1CjeLWiwXOLPblTl70l0a7JjpWchZdsWqR1ee3povHSaA==";
         };
+        _KJVlvG1j = {
+            "id" = "KJVlvG1j";
+            "file" = "Theone's Eating Animation Pack v1.0.zip";
+            "hash" = "sha512-OyJyfzYVLdjZJA02G0s8Dm/wgxa5BHz3dY6SZ3nWHbEogdxV3Voo5AMve/jDOrUhRthVIq79tGwuyHN5lt7LaA==";
+        };
     in {
         "hz3muwN0" = _hz3muwN0;
         "MDMgOFMJ" = _MDMgOFMJ;
@@ -56,24 +61,26 @@ let
         "4if0gBBN" = _4if0gBBN;
         "Hbd6vTCJ" = _Hbd6vTCJ;
         "laDCvp3K" = _laDCvp3K;
+        "KJVlvG1j" = _KJVlvG1j;
         "minecraft-24w45a" = _hz3muwN0;
-        "minecraft-1.21.4" = _laDCvp3K;
-        "minecraft-1.21.5" = _laDCvp3K;
-        "minecraft-1.21.6" = _laDCvp3K;
-        "minecraft-1.21.7" = _laDCvp3K;
-        "minecraft-1.21.8" = _laDCvp3K;
-        "minecraft-1.21.9" = _laDCvp3K;
-        "minecraft-1.21.10" = _laDCvp3K;
-        "minecraft-1.21.11" = _laDCvp3K;
-        "minecraft-26.1" = _laDCvp3K;
-        "minecraft-26.1.1" = _laDCvp3K;
-        "minecraft-26.1.2" = _laDCvp3K;
-        "minecraft-26.2" = _laDCvp3K;
-        "minecraft-26.3" = _laDCvp3K;
+        "minecraft-1.21.4" = _KJVlvG1j;
+        "minecraft-1.21.5" = _KJVlvG1j;
+        "minecraft-1.21.6" = _KJVlvG1j;
+        "minecraft-1.21.7" = _KJVlvG1j;
+        "minecraft-1.21.8" = _KJVlvG1j;
+        "minecraft-1.21.9" = _KJVlvG1j;
+        "minecraft-1.21.10" = _KJVlvG1j;
+        "minecraft-1.21.11" = _KJVlvG1j;
+        "minecraft-26.1" = _KJVlvG1j;
+        "minecraft-26.1.1" = _KJVlvG1j;
+        "minecraft-26.1.2" = _KJVlvG1j;
+        "minecraft-26.2" = _KJVlvG1j;
+        "minecraft-26.3" = _KJVlvG1j;
+        "minecraft-26.4" = _KJVlvG1j;
         "pkg-0.85" = _hz3muwN0;
         "pkg-0.95" = _MDMgOFMJ;
-        "pkg-1.0" = _laDCvp3K;
-        "default" = _laDCvp3K;
+        "pkg-1.0" = _KJVlvG1j;
+        "default" = _KJVlvG1j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "theones-eating-animation-pack";

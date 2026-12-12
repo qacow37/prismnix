@@ -441,6 +441,11 @@ let
             "file" = "guifollowers-26.1.2-5.1.jar";
             "hash" = "sha512-4/efp3H5HwcA5CypAqWgkMjrbtoyTY/QdUBxgjlFYzMrVVvGfmEEioTal2ACjyvQaI5GlAEh15Qhq43CcwjDAQ==";
         };
+        _I2lr0sMv = {
+            "id" = "I2lr0sMv";
+            "file" = "guifollowers-26.4.0-5.1.jar";
+            "hash" = "sha512-iGYMHsuPamYsn5jZq8XurfotFy5pN1HHZua3IFXqJveMyD4kztfEfUpMywX0JU3s+PzzYQU0uxDjNBGWjUpGog==";
+        };
     in {
         "ZYjhnq07" = _ZYjhnq07;
         "Fa7enIZL" = _Fa7enIZL;
@@ -530,6 +535,7 @@ let
         "rn9Me4t4" = _rn9Me4t4;
         "2JoouKAF" = _2JoouKAF;
         "MLGhs4zW" = _MLGhs4zW;
+        "I2lr0sMv" = _I2lr0sMv;
         "fabric-1.16.5" = _SKeAZxLl;
         "fabric-1.18.2" = _RE27q4g9;
         "fabric-1.19.2" = _z25EtlhO;
@@ -559,6 +565,7 @@ let
         "fabric-26.1.2" = _MLGhs4zW;
         "fabric-26.2" = _rn9Me4t4;
         "fabric-26.3" = _2JoouKAF;
+        "fabric-26.4" = _I2lr0sMv;
         "forge-1.16.5" = _mCCsj2oj;
         "forge-1.18.2" = _RE27q4g9;
         "forge-1.19.2" = _z25EtlhO;
@@ -586,6 +593,7 @@ let
         "forge-26.1.2" = _MLGhs4zW;
         "forge-26.2" = _rn9Me4t4;
         "forge-26.3" = _2JoouKAF;
+        "forge-26.4" = _I2lr0sMv;
         "quilt-1.18.2" = _RE27q4g9;
         "quilt-1.19.2" = _z25EtlhO;
         "quilt-1.19.3" = _yfpae46N;
@@ -614,6 +622,7 @@ let
         "quilt-26.1.2" = _MLGhs4zW;
         "quilt-26.2" = _rn9Me4t4;
         "quilt-26.3" = _2JoouKAF;
+        "quilt-26.4" = _I2lr0sMv;
         "neoforge-1.20.2" = _IfJ0uYk6;
         "neoforge-1.20.1" = _YKHC347M;
         "neoforge-1.20.3" = _uOqqcbig;
@@ -637,6 +646,7 @@ let
         "neoforge-26.1.2" = _MLGhs4zW;
         "neoforge-26.2" = _rn9Me4t4;
         "neoforge-26.3" = _2JoouKAF;
+        "neoforge-26.4" = _I2lr0sMv;
         "pkg-1.16.5-2.2-fabric" = _ZYjhnq07;
         "pkg-1.18.2-2.2-fabric" = _Fa7enIZL;
         "pkg-1.19.2-2.3-fabric" = _pWii1GfB;
@@ -725,7 +735,8 @@ let
         "pkg-26.2.0-5.1-fabric+forge+neo" = _rn9Me4t4;
         "pkg-26.3.0-5.1-fabric+forge+neo" = _2JoouKAF;
         "pkg-26.1.2-5.1-fabric+forge+neo" = _MLGhs4zW;
-        "default" = _MLGhs4zW;
+        "pkg-26.4.0-5.1-fabric+forge+neo" = _I2lr0sMv;
+        "default" = _I2lr0sMv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gui-followers";

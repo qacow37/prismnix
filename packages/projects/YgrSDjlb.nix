@@ -271,6 +271,36 @@ let
             "file" = "bountifulfares-neoforge-1.21.1-3.0.13.jar";
             "hash" = "sha512-OsRQJc7XoGNuK69ZjXJdAu/vOUZJf3LD94wSrQkpWkLxjun6D33ut/AAkXNI2TuCbo7xK3rsLbbPgE7tv/dhtA==";
         };
+        _RMB1SUiX = {
+            "id" = "RMB1SUiX";
+            "file" = "bountifulfares-fabric-1.21.1-3.1.0.jar";
+            "hash" = "sha512-rJ27rKQjqw39T948l1NZJ3GazFtZ4hr279SMIKwv3QuMW32+LNEbykLnN4uhbthb3qZag7ZdhO1En9ijijapGw==";
+        };
+        _4m676X86 = {
+            "id" = "4m676X86";
+            "file" = "bountifulfares-neoforge-1.21.1-3.1.0.jar";
+            "hash" = "sha512-5B3WXCI3CpunGnmfSO7NUdbVMyrDkvhfYzamfY5pmYqTO+ObFgcjC1B6N1VVId0KGRs1mf11pQ0Vuhmck8ivNg==";
+        };
+        _g7Dciz5l = {
+            "id" = "g7Dciz5l";
+            "file" = "bountifulfares-fabric-1.21.1-3.1.1.jar";
+            "hash" = "sha512-OGwXM0FisiCptd+8ggHdhZA/Q23xQMciGVNzYb2Sd9Ol69rv6H6pNuzyRVFE7vkgkTrMSUH6Y1UWb8gOPwiA/Q==";
+        };
+        _hC1siptd = {
+            "id" = "hC1siptd";
+            "file" = "bountifulfares-neoforge-1.21.1-3.1.1.jar";
+            "hash" = "sha512-vV2Jj/P87kwUeHr550OoSwW1Zter/72dsiUQmL4GkVb7Md7viITtMRIIlSIJkeExd+sXlcKeRT/KTGTgGN9/PA==";
+        };
+        _Fg1yEBsj = {
+            "id" = "Fg1yEBsj";
+            "file" = "bountifulfares-fabric-1.21.1-3.1.2.jar";
+            "hash" = "sha512-jNqu1ls7Jcws63T2RL5dkgJzvGNnlDRQIH7FcbfENpmUWvAf7YiEfHgJocNOw/UYRFI4LrIceFtZ/d5gWcvA8A==";
+        };
+        _S8WJQLG4 = {
+            "id" = "S8WJQLG4";
+            "file" = "bountifulfares-neoforge-1.21.1-3.1.2.jar";
+            "hash" = "sha512-JQcIqiU8B2uVDg+DJVDjhNv+epcjsrXONIreW5589UD4U70ZNvpMW4EsL/WW1fHkh/ejzz5W7sygeuh1LblQvw==";
+        };
     in {
         "jGajDi3M" = _jGajDi3M;
         "onYBPvRG" = _onYBPvRG;
@@ -326,13 +356,19 @@ let
         "mobA3Cfl" = _mobA3Cfl;
         "7SStqCZU" = _7SStqCZU;
         "w8uM2PS4" = _w8uM2PS4;
+        "RMB1SUiX" = _RMB1SUiX;
+        "4m676X86" = _4m676X86;
+        "g7Dciz5l" = _g7Dciz5l;
+        "hC1siptd" = _hC1siptd;
+        "Fg1yEBsj" = _Fg1yEBsj;
+        "S8WJQLG4" = _S8WJQLG4;
         "fabric-1.20.1" = _H4COb7fF;
         "fabric-1.20.2" = _iWYuIorG;
         "fabric-1.20.3" = _TbgXPVq9;
         "fabric-1.20.4" = _TbgXPVq9;
         "fabric-1.21" = _2J3zYkPc;
-        "fabric-1.21.1" = _7SStqCZU;
-        "neoforge-1.21.1" = _w8uM2PS4;
+        "fabric-1.21.1" = _Fg1yEBsj;
+        "neoforge-1.21.1" = _S8WJQLG4;
         "pkg-1.0.0" = _6AeuveU6;
         "pkg-1.0.1" = _eXdkKxJE;
         "pkg-1.0.2" = _sOxCapv7;
@@ -360,7 +396,10 @@ let
         "pkg-3.0.11" = _3EC8C1GU;
         "pkg-3.0.12" = _mobA3Cfl;
         "pkg-3.0.13" = _w8uM2PS4;
-        "default" = _w8uM2PS4;
+        "pkg-3.1.0" = _4m676X86;
+        "pkg-3.1.1" = _hC1siptd;
+        "pkg-3.1.2" = _S8WJQLG4;
+        "default" = _S8WJQLG4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bountiful-fares";

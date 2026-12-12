@@ -61,6 +61,16 @@ let
             "file" = "Stashlight-1.0.2.jar";
             "hash" = "sha512-axWNhAr6eHYFj5JGT1nNB9/B8SEwc+qC3cZvDL/Cz/SSRdqjWRuZ6krAX24vVuafGlLlWEuaiE0W6L0+ic1xEg==";
         };
+        _NKLCqhjn = {
+            "id" = "NKLCqhjn";
+            "file" = "Stashlight-2.0.0.jar";
+            "hash" = "sha512-srJsQLUDjC2rYqiB4gLuqeO+tlwE+MjaYo4sh0JVJUjAHojhP1AUrAHp5GXkp+ukIqgrTVAAmQcAypaCoFsVAw==";
+        };
+        _zJsne7v6 = {
+            "id" = "zJsne7v6";
+            "file" = "Stashlight-2.0.0.jar";
+            "hash" = "sha512-cKJDm0GK+dy2ASApWevgbOIWeeY7C1ISCs2hB2JVEN+f+FvZJRA6C/I3yZS3zIYCQ4bYh3huQUw0jgAFdj+NmQ==";
+        };
     in {
         "DjaCjrUy" = _DjaCjrUy;
         "N15CsoGk" = _N15CsoGk;
@@ -74,18 +84,24 @@ let
         "41jbBRtN" = _41jbBRtN;
         "EtSeTbHq" = _EtSeTbHq;
         "CMSuU5wG" = _CMSuU5wG;
+        "NKLCqhjn" = _NKLCqhjn;
+        "zJsne7v6" = _zJsne7v6;
         "fabric-1.21.10" = _vtDh656r;
         "fabric-1.21.11" = _CMSuU5wG;
         "fabric-26.1" = _EtSeTbHq;
         "fabric-26.1.1" = _EtSeTbHq;
         "fabric-26.1.2" = _EtSeTbHq;
         "fabric-26.2" = _41jbBRtN;
+        "fabric-26.3" = _NKLCqhjn;
+        "fabric-26.4" = _zJsne7v6;
         "quilt-1.21.10" = _vtDh656r;
         "quilt-1.21.11" = _CMSuU5wG;
         "quilt-26.1" = _EtSeTbHq;
         "quilt-26.1.1" = _EtSeTbHq;
         "quilt-26.1.2" = _EtSeTbHq;
         "quilt-26.2" = _41jbBRtN;
+        "quilt-26.3" = _NKLCqhjn;
+        "quilt-26.4" = _zJsne7v6;
         "pkg-0.1.0-beta" = _N15CsoGk;
         "pkg-0.2.0-beta" = _wPBDZCsM;
         "pkg-0.3.0-beta" = _lLLMdAFZ;
@@ -93,7 +109,8 @@ let
         "pkg-1.0.0" = _7lsc7fjQ;
         "pkg-1.0.1" = _VXvW0GvU;
         "pkg-1.0.2" = _CMSuU5wG;
-        "default" = _CMSuU5wG;
+        "pkg-2.0.0" = _zJsne7v6;
+        "default" = _zJsne7v6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stashlight";

@@ -81,6 +81,11 @@ let
             "file" = "extra-animations-1.0.1-fabric+26.2.jar";
             "hash" = "sha512-jUxiWvvwUr2RiCnykFZWYuepBazS5tBpnT4e5WXCzJ963rJjLrSsvPSjUjKljMteSl+ddssNnI59O9+6Le0dug==";
         };
+        _fR9gD83A = {
+            "id" = "fR9gD83A";
+            "file" = "extra-animations-1.1+26.4.jar";
+            "hash" = "sha512-o2au0YXW5H517iT9Rrj90prBBCzTIAe7Yq221zUtcxcmjOtIDvdTh4DjmkE/ZLLqoMSqcgs1rjD2UUKJiBlBhA==";
+        };
     in {
         "SewHY1yg" = _SewHY1yg;
         "1879LCG4" = _1879LCG4;
@@ -98,6 +103,7 @@ let
         "ZIfpwObi" = _ZIfpwObi;
         "KpuhNdM5" = _KpuhNdM5;
         "EDA7J0tO" = _EDA7J0tO;
+        "fR9gD83A" = _fR9gD83A;
         "neoforge-1.21.7" = _TkUhsx5n;
         "neoforge-1.21.8-rc1" = _TkUhsx5n;
         "neoforge-1.21.8" = _TkUhsx5n;
@@ -141,6 +147,7 @@ let
         "neoforge-26.1.2" = _ZIfpwObi;
         "neoforge-26.2" = _KpuhNdM5;
         "neoforge-26.2-snapshot-1" = _ZIfpwObi;
+        "neoforge-26.4" = _fR9gD83A;
         "fabric-26.1" = _eGf0elim;
         "fabric-26.1.1-rc-1" = _eGf0elim;
         "fabric-26.1.1" = _eGf0elim;
@@ -184,6 +191,7 @@ let
         "fabric-1.21.11" = _N7nOiWC6;
         "fabric-26.2" = _EDA7J0tO;
         "fabric-26.2-snapshot-1" = _eGf0elim;
+        "fabric-26.4" = _fR9gD83A;
         "quilt-26.1" = _eGf0elim;
         "quilt-26.1.1-rc-1" = _eGf0elim;
         "quilt-26.1.1" = _eGf0elim;
@@ -227,6 +235,7 @@ let
         "quilt-1.21.11" = _N7nOiWC6;
         "quilt-26.2" = _EDA7J0tO;
         "quilt-26.2-snapshot-1" = _eGf0elim;
+        "quilt-26.4" = _fR9gD83A;
         "pkg-1.0-neoforge+1.21.7" = _SewHY1yg;
         "pkg-1.0-fabric+26.1" = _1879LCG4;
         "pkg-1.0-neoforge+26.1" = _QVlvyZDU;
@@ -243,7 +252,8 @@ let
         "pkg-1.0.1-neoforge+26.1" = _ZIfpwObi;
         "pkg-1.0.1-neoforge+26.2" = _KpuhNdM5;
         "pkg-1.0.1-fabric+26.2" = _EDA7J0tO;
-        "default" = _EDA7J0tO;
+        "pkg-1.1+26.4" = _fR9gD83A;
+        "default" = _fR9gD83A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extra-animations";

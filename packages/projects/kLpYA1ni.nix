@@ -101,6 +101,11 @@ let
             "file" = "odyssey-lite-12.0.0-beta+26.4.jar";
             "hash" = "sha512-zMFrIfvr3uTfuTFBxsxU/ovtWMSsz5rN4toB7ZbJ5b+mXQ+DkylJVUHxEggQVJfFcFhRf13ku26Xs799DilsGg==";
         };
+        _VNUE2ZhU = {
+            "id" = "VNUE2ZhU";
+            "file" = "odyssey-lite-12.0.0+26.4.jar";
+            "hash" = "sha512-0rgC0D/JMhTr7133dgwjbq1Oc4Id7t7ggGRtGKq0E/nCQ9LFJLCeKzbwbeRfSxkCoj8qLXoP0SBYraYhV2IfsA==";
+        };
     in {
         "t32Tz7JQ" = _t32Tz7JQ;
         "SXCnWGSm" = _SXCnWGSm;
@@ -122,6 +127,7 @@ let
         "7ivGIG2M" = _7ivGIG2M;
         "qbsSLkAS" = _qbsSLkAS;
         "3jcHO5qT" = _3jcHO5qT;
+        "VNUE2ZhU" = _VNUE2ZhU;
         "fabric-1.20" = _jTlxCa6J;
         "fabric-1.20.1" = _jTlxCa6J;
         "fabric-1.20.2" = _jTlxCa6J;
@@ -148,6 +154,7 @@ let
         "fabric-26.2" = _7ivGIG2M;
         "fabric-26.3" = _qbsSLkAS;
         "fabric-26.4-snapshot-10" = _3jcHO5qT;
+        "fabric-26.4" = _VNUE2ZhU;
         "pkg-1.0.0+1.20" = _t32Tz7JQ;
         "pkg-2.0.0+1.20.5" = _SXCnWGSm;
         "pkg-3.0.0+1.21" = _dpz4kzhi;
@@ -168,7 +175,8 @@ let
         "pkg-10.0.0+26.2" = _7ivGIG2M;
         "pkg-11.0.0+26.3" = _qbsSLkAS;
         "pkg-12.0.0-beta+26.4" = _3jcHO5qT;
-        "default" = _3jcHO5qT;
+        "pkg-12.0.0+26.4" = _VNUE2ZhU;
+        "default" = _VNUE2ZhU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "odyssey-lite";

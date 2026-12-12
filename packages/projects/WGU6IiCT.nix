@@ -81,6 +81,11 @@ let
             "file" = "FlashbackInstantrecord26.2-8.0.jar";
             "hash" = "sha512-txNt4dvd8l2SPC+pRIuNF6BZzCnhoJt+WvKBbkwz49+f8okNEmpxkV8tmwhHADxUzybxPceJd8Yt0HqFp0Y1Cw==";
         };
+        _k2c3M9BU = {
+            "id" = "k2c3M9BU";
+            "file" = "flashbackrecord-8.0+26.4.jar";
+            "hash" = "sha512-CEP2nVTQJZuUqcGO+dH9bIbafUQBmy2KMQADwHNe86ewzAreEpKD+m/XdBJILcC6xTYluNGzPm9UT/24B/rMbA==";
+        };
     in {
         "UCiIbIvX" = _UCiIbIvX;
         "VdaHnOKj" = _VdaHnOKj;
@@ -98,6 +103,7 @@ let
         "sT68Lg6U" = _sT68Lg6U;
         "ffyB44Ve" = _ffyB44Ve;
         "BTOw0zsT" = _BTOw0zsT;
+        "k2c3M9BU" = _k2c3M9BU;
         "fabric-1.21.11" = _tn5hi1XK;
         "fabric-26.1" = _Zwqm6Ave;
         "fabric-26.1.1" = _Zwqm6Ave;
@@ -105,6 +111,7 @@ let
         "fabric-26.2" = _BTOw0zsT;
         "fabric-1.21.4" = _sT68Lg6U;
         "fabric-26.3" = _ffyB44Ve;
+        "fabric-26.4" = _k2c3M9BU;
         "pkg-1+1.21.11" = _UCiIbIvX;
         "pkg-1.0+1.21.11" = _VdaHnOKj;
         "pkg-1.0.1+1.21.11" = _b8EHv34J;
@@ -121,7 +128,8 @@ let
         "pkg-8.0+1.21.4" = _sT68Lg6U;
         "pkg-8.0+26.3" = _ffyB44Ve;
         "pkg-8.0+26.2" = _BTOw0zsT;
-        "default" = _BTOw0zsT;
+        "pkg-8.0+26.4" = _k2c3M9BU;
+        "default" = _k2c3M9BU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flashbackinstantrecord";

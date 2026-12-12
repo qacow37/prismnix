@@ -321,6 +321,16 @@ let
             "file" = "spacecatasb-fabric-26.17.1.jar";
             "hash" = "sha512-XnMHkyJA3/Y1+kEMRxl3lnUx+CnpjkOJwpJFbFLU0jtswEOU2ZE9CNa15dNN1gpn1bomTZX35JBeMbRa2+kpwg==";
         };
+        _BEqzllT7 = {
+            "id" = "BEqzllT7";
+            "file" = "spacecatasb-neoforge-26.17.1.jar";
+            "hash" = "sha512-pTz0cyaEnYFr1JPOR7nfUeFHpv+H0dxkNFZxVf4cKSAJTpfcJIVc9/Dfc0whr36L+CMiZZpPgGQ31ouAcVmTKA==";
+        };
+        _U5vHZv6N = {
+            "id" = "U5vHZv6N";
+            "file" = "spacecatasb-fabric-26.17.1.jar";
+            "hash" = "sha512-TtMU5fg0v1QQx8sQmncMjpUFRhoFY/2Lf7DR2p7MEv6yli3nrVl65Kyggf5Uq6b6KYNt6JVCDwq8wnMq3Wd/9g==";
+        };
     in {
         "xSuiDssK" = _xSuiDssK;
         "EHBP3f1b" = _EHBP3f1b;
@@ -386,6 +396,8 @@ let
         "xBZbi65D" = _xBZbi65D;
         "NNxeKVT9" = _NNxeKVT9;
         "cpqSlTlr" = _cpqSlTlr;
+        "BEqzllT7" = _BEqzllT7;
+        "U5vHZv6N" = _U5vHZv6N;
         "forge-1.16.5" = _9ynPeljU;
         "forge-1.18.2" = _YnxpbDqX;
         "forge-1.19.2" = _daegDxcu;
@@ -414,6 +426,7 @@ let
         "fabric-26.1.2" = _Qha6JpSR;
         "fabric-26.2" = _xBZbi65D;
         "fabric-26.3" = _cpqSlTlr;
+        "fabric-26.4" = _U5vHZv6N;
         "neoforge-1.21.1" = _IvERd8ak;
         "neoforge-1.21.2" = _hPS7L1fH;
         "neoforge-1.20.2" = _y1PxYtts;
@@ -429,6 +442,7 @@ let
         "neoforge-26.1.2" = _H5rkbTzO;
         "neoforge-26.2" = _TTOgHLya;
         "neoforge-26.3" = _NNxeKVT9;
+        "neoforge-26.4" = _BEqzllT7;
         "pkg-16.10.1" = _4nIL4rlV;
         "pkg-18.10.1" = _ZhW3z5og;
         "pkg-19.10.1" = _ENs42Kzw;
@@ -453,8 +467,8 @@ let
         "pkg-21.16.1" = _C7jcMOw7;
         "pkg-20.17.1" = _ppddnZJL;
         "pkg-21.17.1" = _Hyyavxiw;
-        "pkg-26.17.1" = _cpqSlTlr;
-        "default" = _cpqSlTlr;
+        "pkg-26.17.1" = _U5vHZv6N;
+        "default" = _U5vHZv6N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-set-bonuses";

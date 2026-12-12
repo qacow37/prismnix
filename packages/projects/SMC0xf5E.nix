@@ -126,6 +126,11 @@ let
             "file" = "undergroundbeacons-26.3.0-1.3.jar";
             "hash" = "sha512-ZFU9kMJ2k0k3IKgGDgHF4FBicnnnZgBALy05eQm7vau/WvfraOYxxev+POCtCwRajXQMOez7N0nH+fPoUHmldQ==";
         };
+        _7YZXlktA = {
+            "id" = "7YZXlktA";
+            "file" = "undergroundbeacons-26.4.0-1.3.jar";
+            "hash" = "sha512-gvnYGdaKtbi32W/9acv02Xh5xRMTwcz/NOQHj4mhB8cK3vf9Lc74b5/lNVxdB/Re5kI4A65mqoTqaHhDcaT5bw==";
+        };
     in {
         "HLQ2SIMB" = _HLQ2SIMB;
         "LHTttXOg" = _LHTttXOg;
@@ -152,6 +157,7 @@ let
         "Cm6SE52J" = _Cm6SE52J;
         "EgAj97A8" = _EgAj97A8;
         "AHqpue6q" = _AHqpue6q;
+        "7YZXlktA" = _7YZXlktA;
         "fabric-1.20.1" = _PEqRraLk;
         "fabric-1.21" = _Cm6SE52J;
         "fabric-1.21.1" = _Cm6SE52J;
@@ -168,6 +174,7 @@ let
         "fabric-26.1.2" = _EgAj97A8;
         "fabric-26.2" = _LaP4i8bw;
         "fabric-26.3" = _AHqpue6q;
+        "fabric-26.4" = _7YZXlktA;
         "forge-1.20.1" = _PEqRraLk;
         "forge-1.21" = _Cm6SE52J;
         "forge-1.21.1" = _Cm6SE52J;
@@ -184,6 +191,7 @@ let
         "forge-26.1.2" = _EgAj97A8;
         "forge-26.2" = _LaP4i8bw;
         "forge-26.3" = _AHqpue6q;
+        "forge-26.4" = _7YZXlktA;
         "neoforge-1.20.1" = _PEqRraLk;
         "neoforge-1.21" = _Cm6SE52J;
         "neoforge-1.21.1" = _Cm6SE52J;
@@ -200,6 +208,7 @@ let
         "neoforge-26.1.2" = _EgAj97A8;
         "neoforge-26.2" = _LaP4i8bw;
         "neoforge-26.3" = _AHqpue6q;
+        "neoforge-26.4" = _7YZXlktA;
         "quilt-1.20.1" = _PEqRraLk;
         "quilt-1.21" = _Cm6SE52J;
         "quilt-1.21.1" = _Cm6SE52J;
@@ -216,6 +225,7 @@ let
         "quilt-26.1.2" = _EgAj97A8;
         "quilt-26.2" = _LaP4i8bw;
         "quilt-26.3" = _AHqpue6q;
+        "quilt-26.4" = _7YZXlktA;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _HLQ2SIMB;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _LHTttXOg;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _MbrQK1mp;
@@ -241,7 +251,8 @@ let
         "pkg-1.21.1-1.3-fabric+forge+neo" = _Cm6SE52J;
         "pkg-26.1.2-1.3-fabric+forge+neo" = _EgAj97A8;
         "pkg-26.3.0-1.3-fabric+forge+neo" = _AHqpue6q;
-        "default" = _AHqpue6q;
+        "pkg-26.4.0-1.3-fabric+forge+neo" = _7YZXlktA;
+        "default" = _7YZXlktA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "underground-beacons";

@@ -1681,6 +1681,21 @@ let
             "file" = "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar";
             "hash" = "sha512-4cdmwiETKlzK3UprbtvvHSGB7teZApzXOnvzakK/VdlPIoAI+xXWoowWuVVicALd8g+gi+4jVPVKABKlx1bl8Q==";
         };
+        _OGvmunIG = {
+            "id" = "OGvmunIG";
+            "file" = "CreativeCore_NEOFORGE_v2.14.25_mc26.4.jar";
+            "hash" = "sha512-RXepuGbDbTL5RxQBcbujKuoMO6dO2NBagZsJ2xHPLyGuRH7I5bb0cjvj5lE4oQhMKJRBUtaCsUU89M4EqsV0vQ==";
+        };
+        _PaD0Z1Mz = {
+            "id" = "PaD0Z1Mz";
+            "file" = "CreativeCore_FABRIC_v2.14.25_mc26.4.jar";
+            "hash" = "sha512-mPAIYxa5o7nhYB/y/5uph5TW/v0dylwt0tN4vrs4IsEOX0EwK0WN1A4O5FxEwbsnBdYg+d+8w0kknx83SMOxjg==";
+        };
+        _7vkRUaIC = {
+            "id" = "7vkRUaIC";
+            "file" = "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar";
+            "hash" = "sha512-H+FwJ0EtQIJByDTkIlQHdQKxWqhdSEWegZOpO3mkm49fsYK+YbTXOgqckHd40Jce1IPyFPN3MwgO69eI87+ZoA==";
+        };
     in {
         "KQPGT13V" = _KQPGT13V;
         "fV0nS6Hk" = _fV0nS6Hk;
@@ -2018,6 +2033,9 @@ let
         "aoWQBRG8" = _aoWQBRG8;
         "addF5vig" = _addF5vig;
         "LjSfJJpW" = _LjSfJJpW;
+        "OGvmunIG" = _OGvmunIG;
+        "PaD0Z1Mz" = _PaD0Z1Mz;
+        "7vkRUaIC" = _7vkRUaIC;
         "forge-1.12.2" = _KQPGT13V;
         "forge-1.16.5" = _fV0nS6Hk;
         "forge-1.17.1" = _L9bEkcLq;
@@ -2053,13 +2071,14 @@ let
         "fabric-26.1.2" = _atlpYjof;
         "fabric-26.2" = _SI6rsPDj;
         "fabric-26.3" = _pB8O6fTf;
+        "fabric-26.4" = _PaD0Z1Mz;
         "neoforge-1.20" = _T7kYEKfo;
         "neoforge-1.20.1" = _m9VEcxwz;
         "neoforge-1.20.4" = _tEZ8zqTM;
         "neoforge-1.20.6" = _k7nEB7oU;
         "neoforge-1.21" = _XhbN7Hjf;
         "neoforge-1.19.2" = _FHuLs5LQ;
-        "neoforge-1.21.1" = _LjSfJJpW;
+        "neoforge-1.21.1" = _7vkRUaIC;
         "neoforge-1.21.3" = _9NJsNwZi;
         "neoforge-1.21.4" = _TBspwP11;
         "neoforge-1.21.5" = _WGyC3FK5;
@@ -2072,6 +2091,7 @@ let
         "neoforge-26.1.2" = _OqoUKynf;
         "neoforge-26.2" = _Mwk5iw3d;
         "neoforge-26.3" = _vAuq0QA4;
+        "neoforge-26.4" = _OGvmunIG;
         "pkg-1.10.62" = _KQPGT13V;
         "pkg-2.2.1" = _fV0nS6Hk;
         "pkg-2.2.2" = _L9bEkcLq;
@@ -2266,11 +2286,12 @@ let
         "pkg-2.13.53" = _M3URMOz9;
         "pkg-2.13.54" = _Ise84NW9;
         "pkg-2.12.42" = _6RGWec5b;
-        "pkg-2.14.25" = _pB8O6fTf;
+        "pkg-2.14.25" = _PaD0Z1Mz;
         "pkg-2.13.55" = _aoWQBRG8;
         "pkg-2.13.56" = _addF5vig;
         "pkg-2.13.57" = _LjSfJJpW;
-        "default" = _LjSfJJpW;
+        "pkg-2.13.58" = _7vkRUaIC;
+        "default" = _7vkRUaIC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "creativecore";

@@ -46,6 +46,11 @@ let
             "file" = "hotbarlagfixer-1.1.1.jar";
             "hash" = "sha512-PacUl3Mf1i2iVUaVsc1eW8e+1DrPSHD/ErWmU05vbovgKWqTl0i74XNMxI3gKM5NtN9CkCpqpeLNH3lBZBel6Q==";
         };
+        _gELvkZxx = {
+            "id" = "gELvkZxx";
+            "file" = "hotbarlagfixer-1.1.1.jar";
+            "hash" = "sha512-MF45z2VlOHDgaEecBXmtLZ5yUUoC4FmKPyO94JQ4SUQYhq387b8nWKv1sL3DrzHeqdEp6G5atHoHQaAcbLgJ8A==";
+        };
     in {
         "3SkLkN4h" = _3SkLkN4h;
         "lv6QEmOf" = _lv6QEmOf;
@@ -56,6 +61,7 @@ let
         "sfNLjH6G" = _sfNLjH6G;
         "1xxXGpcH" = _1xxXGpcH;
         "f9ivejb0" = _f9ivejb0;
+        "gELvkZxx" = _gELvkZxx;
         "fabric-1.21.6" = _lv6QEmOf;
         "fabric-1.21.5" = _lv6QEmOf;
         "fabric-1.21.7" = _lv6QEmOf;
@@ -66,12 +72,13 @@ let
         "fabric-26.2" = _sfNLjH6G;
         "fabric-26.3" = _1xxXGpcH;
         "fabric-26.1.2" = _f9ivejb0;
+        "fabric-26.4" = _gELvkZxx;
         "pkg-1.0.2" = _EIIDFjFu;
         "pkg-1.0.1" = _lv6QEmOf;
         "pkg-1.0.3" = _8svhijFc;
         "pkg-1.1.0" = _HGfZFflg;
-        "pkg-1.1.1" = _f9ivejb0;
-        "default" = _f9ivejb0;
+        "pkg-1.1.1" = _gELvkZxx;
+        "default" = _gELvkZxx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hotbar-lag-fixer";

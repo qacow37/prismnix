@@ -51,6 +51,11 @@ let
             "file" = "cursed-spawners-2.0.0+26.3.jar";
             "hash" = "sha512-u/F93HGeFskTQMB+G+CFheZ91EwfjegJ1Bt5NPuygVHM4miY84dMZ0cjZ+KT4n95b9F7yymQBImfW+XqU7Lqyw==";
         };
+        _H5UhNZf3 = {
+            "id" = "H5UhNZf3";
+            "file" = "cursed-spawners-2.0.0+26.4.jar";
+            "hash" = "sha512-/s4Sz3C4T5BmXij40cxqXuZv0xWU5QcI+dboHIdOSHdjKdB8IPwHfO18drld+IafkFu9i1y/STLVZ7dQkKC40w==";
+        };
     in {
         "fcTSl1BC" = _fcTSl1BC;
         "YQEpYLRi" = _YQEpYLRi;
@@ -62,6 +67,7 @@ let
         "pFpi3zNi" = _pFpi3zNi;
         "TC0xIfkK" = _TC0xIfkK;
         "fFRwcAZx" = _fFRwcAZx;
+        "H5UhNZf3" = _H5UhNZf3;
         "fabric-1.21" = _fcTSl1BC;
         "fabric-1.21.1" = _fcTSl1BC;
         "fabric-1.21.2" = _YQEpYLRi;
@@ -79,6 +85,7 @@ let
         "fabric-26.1.2" = _pFpi3zNi;
         "fabric-26.2" = _TC0xIfkK;
         "fabric-26.3" = _fFRwcAZx;
+        "fabric-26.4" = _H5UhNZf3;
         "quilt-1.21" = _fcTSl1BC;
         "quilt-1.21.1" = _fcTSl1BC;
         "quilt-1.21.2" = _YQEpYLRi;
@@ -96,6 +103,7 @@ let
         "quilt-26.1.2" = _pFpi3zNi;
         "quilt-26.2" = _TC0xIfkK;
         "quilt-26.3" = _fFRwcAZx;
+        "quilt-26.4" = _H5UhNZf3;
         "pkg-1.0.0+1.21" = _fcTSl1BC;
         "pkg-1.0.0+1.21.3" = _YQEpYLRi;
         "pkg-1.0.0+1.21.4" = _Dmf4STFD;
@@ -106,7 +114,8 @@ let
         "pkg-2.0.0+26.1" = _pFpi3zNi;
         "pkg-2.0.0+26.2" = _TC0xIfkK;
         "pkg-2.0.0+26.3" = _fFRwcAZx;
-        "default" = _fFRwcAZx;
+        "pkg-2.0.0+26.4" = _H5UhNZf3;
+        "default" = _H5UhNZf3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cursed-spawners";

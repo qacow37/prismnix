@@ -1956,6 +1956,11 @@ let
             "file" = "bettercoppergolem-NEOFORGE-2.8.2-26.4.jar";
             "hash" = "sha512-2as10H3iLHaEh54l3/FMpBi+FdCaNiBXo4OoCWcFUCKoliQKEj4WIX9V9fRCGeF/U+8FvKVDl+RnRLmR/9QfSw==";
         };
+        _KlS25cgq = {
+            "id" = "KlS25cgq";
+            "file" = "bettercoppergolem-FORGE-2.8.2-26.4.jar";
+            "hash" = "sha512-YwZrjWlcncUbychlaRzRVwqt8rRaoJ4LpdI01WFc2z0Cxk3cVLnxSYslXyBpA5h+whD838cJKusSoG8KugXvvg==";
+        };
     in {
         "OXonldrw" = _OXonldrw;
         "QH8WohQ0" = _QH8WohQ0;
@@ -2348,6 +2353,7 @@ let
         "7iTz3KUj" = _7iTz3KUj;
         "qG8KtCpt" = _qG8KtCpt;
         "Qc9H99fp" = _Qc9H99fp;
+        "KlS25cgq" = _KlS25cgq;
         "fabric-1.21.10" = _GHxgz7rC;
         "fabric-1.21.11" = _malluUGD;
         "fabric-26.1.2" = _XaobFTE5;
@@ -2376,6 +2382,7 @@ let
         "forge-26.1" = _uf6DqIGY;
         "forge-26.2" = _r28gibJo;
         "forge-26.3" = _aUlZc0KR;
+        "forge-26.4" = _KlS25cgq;
         "neoforge-1.21.10" = _yLLS6mMx;
         "neoforge-1.21.11" = _eauUDFLW;
         "neoforge-26.2" = _FJcldnYO;
@@ -2766,7 +2773,8 @@ let
         "pkg-2.8.2+neoforge-26.3" = _7iTz3KUj;
         "pkg-2.8.2+fabric-26.4" = _qG8KtCpt;
         "pkg-2.8.2+neoforge-26.4" = _Qc9H99fp;
-        "default" = _Qc9H99fp;
+        "pkg-2.8.2+forge-26.4" = _KlS25cgq;
+        "default" = _KlS25cgq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-copper-golem";

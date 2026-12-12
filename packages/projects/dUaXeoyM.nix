@@ -136,6 +136,11 @@ let
             "file" = "silkiertouch-26.1.2-1.4.jar";
             "hash" = "sha512-I7kgX5M9Ar2LehJPjR6A0i++uCmQnch0IEKf/1V045TbVNni0WB4d/ax57KA2wH9+2uXom29hXrBaSAsTOtvRw==";
         };
+        _1EZRagkB = {
+            "id" = "1EZRagkB";
+            "file" = "silkiertouch-26.4.0-1.4.jar";
+            "hash" = "sha512-AxmpKqfTHhCGlnrYBScA8G5m79Nbddc5iH1nptTaDjSp7eq9jb5P3FIG0L4wCOJp0W1dE2Ov6P/FR+mDaxP6Dw==";
+        };
     in {
         "QzG6pi6d" = _QzG6pi6d;
         "TngkMccX" = _TngkMccX;
@@ -164,6 +169,7 @@ let
         "bsuLfYly" = _bsuLfYly;
         "PXWYKVsw" = _PXWYKVsw;
         "8n7V2fZZ" = _8n7V2fZZ;
+        "1EZRagkB" = _1EZRagkB;
         "fabric-1.20.1" = _f2Jtji6H;
         "fabric-1.21" = _Frqk2g6B;
         "fabric-1.21.1" = _Frqk2g6B;
@@ -180,6 +186,7 @@ let
         "fabric-26.1.2" = _8n7V2fZZ;
         "fabric-26.2" = _bsuLfYly;
         "fabric-26.3" = _PXWYKVsw;
+        "fabric-26.4" = _1EZRagkB;
         "forge-1.20.1" = _f2Jtji6H;
         "forge-1.21" = _Frqk2g6B;
         "forge-1.21.1" = _Frqk2g6B;
@@ -196,6 +203,7 @@ let
         "forge-26.1.2" = _8n7V2fZZ;
         "forge-26.2" = _bsuLfYly;
         "forge-26.3" = _PXWYKVsw;
+        "forge-26.4" = _1EZRagkB;
         "neoforge-1.20.1" = _f2Jtji6H;
         "neoforge-1.21" = _Frqk2g6B;
         "neoforge-1.21.1" = _Frqk2g6B;
@@ -212,6 +220,7 @@ let
         "neoforge-26.1.2" = _8n7V2fZZ;
         "neoforge-26.2" = _bsuLfYly;
         "neoforge-26.3" = _PXWYKVsw;
+        "neoforge-26.4" = _1EZRagkB;
         "quilt-1.20.1" = _f2Jtji6H;
         "quilt-1.21" = _Frqk2g6B;
         "quilt-1.21.1" = _Frqk2g6B;
@@ -228,6 +237,7 @@ let
         "quilt-26.1.2" = _8n7V2fZZ;
         "quilt-26.2" = _bsuLfYly;
         "quilt-26.3" = _PXWYKVsw;
+        "quilt-26.4" = _1EZRagkB;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _QzG6pi6d;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _TngkMccX;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _Br6NJPqm;
@@ -255,7 +265,8 @@ let
         "pkg-26.2.0-1.4-fabric+forge+neo" = _bsuLfYly;
         "pkg-26.3.0-1.4-fabric+forge+neo" = _PXWYKVsw;
         "pkg-26.1.2-1.4-fabric+forge+neo" = _8n7V2fZZ;
-        "default" = _8n7V2fZZ;
+        "pkg-26.4.0-1.4-fabric+forge+neo" = _1EZRagkB;
+        "default" = _1EZRagkB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silkier-touch";

@@ -796,6 +796,51 @@ let
             "file" = "carpetajiaddition-v2.3.1-mc26.3.jar";
             "hash" = "sha512-6YbTNpEM6RNRHUp+aJFTfnrGgeL0nfM6FOC9aTjaTmvXt2Gbf5kncMQ9Hg/MIe2DUtHEkDIOM5/BPvKLw87mrA==";
         };
+        _rouf1f9z = {
+            "id" = "rouf1f9z";
+            "file" = "carpetajiaddition-v2.4.0-mc1.21.jar";
+            "hash" = "sha512-bOGk6AArZ3vTDhBCSXr9tvINurp0O9WJu+XPi3u+ts5oF2qOC1qPF+FrdPAHgS1A/zdKmsfVA6dhc9YOpxf0cQ==";
+        };
+        _8UG9lplz = {
+            "id" = "8UG9lplz";
+            "file" = "carpetajiaddition-v2.4.0-mc1.21.2.jar";
+            "hash" = "sha512-IyP1PGogXjczI81Z1e4Z+D6zx5/G0EkP1O5Q1Vv8rlPyUgmCb3zyJdtXrWiW53hf+kl9HizusjENQXhSthTjIw==";
+        };
+        _sPOyzOJ1 = {
+            "id" = "sPOyzOJ1";
+            "file" = "carpetajiaddition-v2.4.0-mc1.21.5.jar";
+            "hash" = "sha512-h+MbvCcp4Sb9pOWht3N3Qok2LVLkGQEqZvSWxmxNvnNgQX/wLAMl3mNvcnNWvyLFOV2lm+GzMsBucPuMCfwBfA==";
+        };
+        _a7bu9hih = {
+            "id" = "a7bu9hih";
+            "file" = "carpetajiaddition-v2.4.0-mc1.21.9.jar";
+            "hash" = "sha512-e0GTxsmmFf0q96BkoWcuT/nTeBKSXMCWHANQQyb1Evyf4fuD4qgf/wWxqHBVGJTlTnokteO8YtLUjnhRAWKHQw==";
+        };
+        _L6oe4JS5 = {
+            "id" = "L6oe4JS5";
+            "file" = "carpetajiaddition-v2.4.0-mc1.21.11.jar";
+            "hash" = "sha512-vYKB5ViYm3yPSEdV9tOhVEUFPP3+tv6KHXEDx3TgpoDlyqrMjwIfNf+O3HAl3I1Z03+a7XkD/VFi79fpPee/OA==";
+        };
+        _BzQrsVf5 = {
+            "id" = "BzQrsVf5";
+            "file" = "carpetajiaddition-v2.4.0-mc26.1.jar";
+            "hash" = "sha512-4GTolCQVmU6nShj/g9h18WfOC0166q2eqj2Tl88nVw+62pMEGLMa5uIi2Jyu4vuKcNZP6yxII/sMFYobB6R2yQ==";
+        };
+        _BaTCehqW = {
+            "id" = "BaTCehqW";
+            "file" = "carpetajiaddition-v2.4.0-mc26.2.jar";
+            "hash" = "sha512-SWlRmenDGtH+guy2/rsOdtpJfMRT/O6NQhJzHLfOMkVBkBPm/a+KgJ0sAEz3QTZqA51s1fwdxVMMVr4/uf0ekA==";
+        };
+        _m8NrYNrL = {
+            "id" = "m8NrYNrL";
+            "file" = "carpetajiaddition-v2.4.0-mc26.3.jar";
+            "hash" = "sha512-p9kehhDggY1YyVQZ/4QqmzkMbid2MEUPZ6KErnleUrkmJ1deeIb4asv+BakEtsKoaL6PIRudGHcWDULmjZ1Vcg==";
+        };
+        _nEKwFxyB = {
+            "id" = "nEKwFxyB";
+            "file" = "carpetajiaddition-v2.4.0-mc26.4.jar";
+            "hash" = "sha512-veBiz7kU4r2wQePtlgkRw9/I2k3MuRc/xw0yjZyit88WbG9+wVDkejifkp1I6XAjsKhAnpyPRUB7hiUYKR3UHw==";
+        };
     in {
         "jhwbn9at" = _jhwbn9at;
         "PHPt2Tur" = _PHPt2Tur;
@@ -956,23 +1001,33 @@ let
         "agNCeyTW" = _agNCeyTW;
         "a8TK2wdd" = _a8TK2wdd;
         "Qau1t2KU" = _Qau1t2KU;
-        "fabric-1.21" = _VtuFL2uZ;
-        "fabric-1.21.1" = _VtuFL2uZ;
-        "fabric-1.21.2" = _Qypmskn2;
-        "fabric-1.21.3" = _Qypmskn2;
-        "fabric-1.21.4" = _Qypmskn2;
-        "fabric-1.21.5" = _BwBwmUxb;
-        "fabric-1.21.6" = _BwBwmUxb;
-        "fabric-1.21.7" = _BwBwmUxb;
-        "fabric-1.21.8" = _BwBwmUxb;
-        "fabric-1.21.9" = _K6vBErzm;
-        "fabric-1.21.10" = _K6vBErzm;
-        "fabric-1.21.11" = _plVvoSvZ;
-        "fabric-26.1" = _agNCeyTW;
-        "fabric-26.1.1" = _agNCeyTW;
-        "fabric-26.1.2" = _agNCeyTW;
-        "fabric-26.2" = _a8TK2wdd;
-        "fabric-26.3" = _Qau1t2KU;
+        "rouf1f9z" = _rouf1f9z;
+        "8UG9lplz" = _8UG9lplz;
+        "sPOyzOJ1" = _sPOyzOJ1;
+        "a7bu9hih" = _a7bu9hih;
+        "L6oe4JS5" = _L6oe4JS5;
+        "BzQrsVf5" = _BzQrsVf5;
+        "BaTCehqW" = _BaTCehqW;
+        "m8NrYNrL" = _m8NrYNrL;
+        "nEKwFxyB" = _nEKwFxyB;
+        "fabric-1.21" = _rouf1f9z;
+        "fabric-1.21.1" = _rouf1f9z;
+        "fabric-1.21.2" = _8UG9lplz;
+        "fabric-1.21.3" = _8UG9lplz;
+        "fabric-1.21.4" = _8UG9lplz;
+        "fabric-1.21.5" = _sPOyzOJ1;
+        "fabric-1.21.6" = _sPOyzOJ1;
+        "fabric-1.21.7" = _sPOyzOJ1;
+        "fabric-1.21.8" = _sPOyzOJ1;
+        "fabric-1.21.9" = _a7bu9hih;
+        "fabric-1.21.10" = _a7bu9hih;
+        "fabric-1.21.11" = _L6oe4JS5;
+        "fabric-26.1" = _BzQrsVf5;
+        "fabric-26.1.1" = _BzQrsVf5;
+        "fabric-26.1.2" = _BzQrsVf5;
+        "fabric-26.2" = _BaTCehqW;
+        "fabric-26.3" = _m8NrYNrL;
+        "fabric-26.4" = _nEKwFxyB;
         "pkg-v1.0.0-mc1.21" = _jhwbn9at;
         "pkg-v1.0.0-mc1.21.1" = _PHPt2Tur;
         "pkg-v1.0.0-mc1.21.2" = _9yHmQ7fr;
@@ -1132,7 +1187,16 @@ let
         "pkg-v2.3.1-mc26.1" = _agNCeyTW;
         "pkg-v2.3.1-mc26.2" = _a8TK2wdd;
         "pkg-v2.3.1-mc26.3" = _Qau1t2KU;
-        "default" = _Qau1t2KU;
+        "pkg-v2.4.0-mc1.21" = _rouf1f9z;
+        "pkg-v2.4.0-mc1.21.2" = _8UG9lplz;
+        "pkg-v2.4.0-mc1.21.5" = _sPOyzOJ1;
+        "pkg-v2.4.0-mc1.21.9" = _a7bu9hih;
+        "pkg-v2.4.0-mc1.21.11" = _L6oe4JS5;
+        "pkg-v2.4.0-mc26.1" = _BzQrsVf5;
+        "pkg-v2.4.0-mc26.2" = _BaTCehqW;
+        "pkg-v2.4.0-mc26.3" = _m8NrYNrL;
+        "pkg-v2.4.0-mc26.4" = _nEKwFxyB;
+        "default" = _nEKwFxyB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "carpet-aji-addition";

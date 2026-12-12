@@ -156,6 +156,11 @@ let
             "file" = "NetherCoords 2.0.3 for 26.3.jar";
             "hash" = "sha512-3hoVDgGksPiegxuG06MAUrN2CvVVxy5+qeAE+BTVetpN8/dIJWm6ydicO3ysN5kHje0e9Rk5jOYF25Re3hQHJA==";
         };
+        _iFf77nDa = {
+            "id" = "iFf77nDa";
+            "file" = "NetherCoords 2.0.3 for 26.4.jar";
+            "hash" = "sha512-c8aDlAuSnMCtEtkducMzQik4mFOjbmGD7EFyNQm1tpq3ePCKM7v/IBQntdJ5aiBKCpCHjqYdd3d7DYdaveYn2w==";
+        };
     in {
         "70kZljSP" = _70kZljSP;
         "dUgkXP3L" = _dUgkXP3L;
@@ -188,6 +193,7 @@ let
         "Tp9WHLl4" = _Tp9WHLl4;
         "8SZqWGRr" = _8SZqWGRr;
         "grmnXlSQ" = _grmnXlSQ;
+        "iFf77nDa" = _iFf77nDa;
         "fabric-1.19" = _ixY9FsHM;
         "fabric-1.19.1" = _ixY9FsHM;
         "fabric-1.19.2" = _ixY9FsHM;
@@ -217,6 +223,7 @@ let
         "fabric-26.1.2" = _Tp9WHLl4;
         "fabric-26.2" = _8SZqWGRr;
         "fabric-26.3" = _grmnXlSQ;
+        "fabric-26.4" = _iFf77nDa;
         "pkg-1.0" = _wq4apcM3;
         "pkg-1.1.0" = _UtdTDeXv;
         "pkg-1.1.1" = _96GOZc2t;
@@ -224,8 +231,8 @@ let
         "pkg-2.0.0" = _FPFfn9Hh;
         "pkg-2.0.1" = _Wyrbotnb;
         "pkg-2.0.2" = _yxxJ1Pgy;
-        "pkg-2.0.3" = _grmnXlSQ;
-        "default" = _grmnXlSQ;
+        "pkg-2.0.3" = _iFf77nDa;
+        "default" = _iFf77nDa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nether-coords";

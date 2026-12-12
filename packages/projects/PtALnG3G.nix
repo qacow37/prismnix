@@ -536,6 +536,11 @@ let
             "file" = "minecart_trains_fork-2.5.0+26.3.neoforge.jar";
             "hash" = "sha512-YMbObLZtA1ahDtjA7uOzgZGkngRxr6NWclalyYCl7sIzaSjQ6uVK0dReoxFPlrRLkbLRLhKwploY3bebC1dQ2A==";
         };
+        _hUvpJBIm = {
+            "id" = "hUvpJBIm";
+            "file" = "minecart-trains-fork-2.5.0+26.4.jar";
+            "hash" = "sha512-BlWtJcoi0ohb1eiMuw2rYSzZxKXlKGqFC/7BOkoMkj+/+7QNKLvIYeBXMPLOFv0blk5bNlVc4mP0XY5TZ2qMsQ==";
+        };
     in {
         "UR3nUJIF" = _UR3nUJIF;
         "yoKrRrE9" = _yoKrRrE9;
@@ -644,6 +649,7 @@ let
         "ob4Ns9kd" = _ob4Ns9kd;
         "YXsDZU2I" = _YXsDZU2I;
         "roMUPLYF" = _roMUPLYF;
+        "hUvpJBIm" = _hUvpJBIm;
         "fabric-1.21.9" = _w8Yq8yvH;
         "fabric-1.21.10" = _w8Yq8yvH;
         "fabric-1.21.6" = _k71tUBQb;
@@ -678,6 +684,7 @@ let
         "fabric-26.1.2" = _hgfjdGDB;
         "fabric-26.2" = _ob4Ns9kd;
         "fabric-26.3" = _YXsDZU2I;
+        "fabric-26.4" = _hUvpJBIm;
         "neoforge-26.1" = _3VE9R1PJ;
         "neoforge-26.1.1" = _3VE9R1PJ;
         "neoforge-26.1.2" = _3VE9R1PJ;
@@ -794,7 +801,8 @@ let
         "pkg-2.5.0+26.2" = _ob4Ns9kd;
         "pkg-2.5.0+26.3" = _YXsDZU2I;
         "pkg-2.5.0+26.3.neoforge" = _roMUPLYF;
-        "default" = _roMUPLYF;
+        "pkg-2.5.0+26.4" = _hUvpJBIm;
+        "default" = _hUvpJBIm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecart-trains-fork";

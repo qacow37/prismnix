@@ -176,6 +176,11 @@ let
             "file" = "BetterSkyblockDrops_v2.6.3.jar";
             "hash" = "sha512-NNWtG2J/ty2iFE4HRfllfr15xB1KwCCeP3m9P7nAjVjdHfMrhR37u2epfALKruFF+0XLVqNsRlIxqb6A4ex5TQ==";
         };
+        _lnVkWNJk = {
+            "id" = "lnVkWNJk";
+            "file" = "BetterSkyblockDrops_v2.6.4.jar";
+            "hash" = "sha512-J4KfveTjsV3DLPjU4Syml+AGPouZoZ0UPduvi8Nt+WCRdDcASp3z47sAZqalEhKQTsav1Zh6ohTzN2vLNgtXRQ==";
+        };
     in {
         "ocbJxIcP" = _ocbJxIcP;
         "RmOduSdD" = _RmOduSdD;
@@ -212,6 +217,7 @@ let
         "O91DiuaQ" = _O91DiuaQ;
         "bwehxEw0" = _bwehxEw0;
         "qeQrJECl" = _qeQrJECl;
+        "lnVkWNJk" = _lnVkWNJk;
         "bukkit-1.20" = _RmOduSdD;
         "bukkit-1.20.1" = _RmOduSdD;
         "bukkit-1.20.2" = _RmOduSdD;
@@ -287,6 +293,7 @@ let
         "bukkit-26.1.2" = _O91DiuaQ;
         "bukkit-26.2" = _bwehxEw0;
         "bukkit-26.3" = _qeQrJECl;
+        "bukkit-26.4" = _lnVkWNJk;
         "paper-1.20" = _RmOduSdD;
         "paper-1.20.1" = _RmOduSdD;
         "paper-1.20.2" = _RmOduSdD;
@@ -362,6 +369,7 @@ let
         "paper-26.1.2" = _O91DiuaQ;
         "paper-26.2" = _bwehxEw0;
         "paper-26.3" = _qeQrJECl;
+        "paper-26.4" = _lnVkWNJk;
         "spigot-1.20" = _RmOduSdD;
         "spigot-1.20.1" = _RmOduSdD;
         "spigot-1.20.2" = _RmOduSdD;
@@ -437,6 +445,7 @@ let
         "spigot-26.1.2" = _O91DiuaQ;
         "spigot-26.2" = _bwehxEw0;
         "spigot-26.3" = _qeQrJECl;
+        "spigot-26.4" = _lnVkWNJk;
         "folia-1.21" = _1R4nFCBR;
         "folia-1.21.1" = _1R4nFCBR;
         "folia-1.21.2" = _1R4nFCBR;
@@ -454,6 +463,7 @@ let
         "folia-26.1.2" = _O91DiuaQ;
         "folia-26.2" = _bwehxEw0;
         "folia-26.3" = _qeQrJECl;
+        "folia-26.4" = _lnVkWNJk;
         "pkg-v1.3" = _sFTQxJf0;
         "pkg-v2" = _FYWInosL;
         "pkg-v2.1" = _MSIOa2Mx;
@@ -474,7 +484,8 @@ let
         "pkg-v2.6.1" = _O91DiuaQ;
         "pkg-v2.6.2" = _bwehxEw0;
         "pkg-v2.6.3" = _qeQrJECl;
-        "default" = _qeQrJECl;
+        "pkg-v2.6.4" = _lnVkWNJk;
+        "default" = _lnVkWNJk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-skyblock-drops";

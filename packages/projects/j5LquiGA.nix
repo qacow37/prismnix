@@ -316,6 +316,11 @@ let
             "file" = "naturallychargedcreepers-26.1.2-3.7.jar";
             "hash" = "sha512-03hxr2IHHv2SB4arHup4gk+UEpILL3uHMU4gYrjMgA0N3vip+0Av31Ba3sf6L5km8WWVQqBvOAilf5+v7xw0MQ==";
         };
+        _t3VliElI = {
+            "id" = "t3VliElI";
+            "file" = "naturallychargedcreepers-26.4.0-3.7.jar";
+            "hash" = "sha512-ZHxezoc3C9WtyN3CxYykavYTwZgK2Oc0fowMNw/j24W3spygunepKCy5TaX02hySSEr8BMEJIZKUJDljXYzr3w==";
+        };
     in {
         "UpNcqbTH" = _UpNcqbTH;
         "cfdc1cS0" = _cfdc1cS0;
@@ -380,6 +385,7 @@ let
         "o9AgJ4tD" = _o9AgJ4tD;
         "sJBZBlWS" = _sJBZBlWS;
         "NKIatd61" = _NKIatd61;
+        "t3VliElI" = _t3VliElI;
         "fabric-1.16.5" = _Cixmjsu6;
         "fabric-1.18.2" = _L6dvF2sg;
         "fabric-1.19.2" = _pcAj6rJ2;
@@ -409,6 +415,7 @@ let
         "fabric-26.1.2" = _NKIatd61;
         "fabric-26.2" = _o9AgJ4tD;
         "fabric-26.3" = _sJBZBlWS;
+        "fabric-26.4" = _t3VliElI;
         "forge-1.16.5" = _Kiq6bLP9;
         "forge-1.18.2" = _L6dvF2sg;
         "forge-1.19.2" = _pcAj6rJ2;
@@ -436,6 +443,7 @@ let
         "forge-26.1.2" = _NKIatd61;
         "forge-26.2" = _o9AgJ4tD;
         "forge-26.3" = _sJBZBlWS;
+        "forge-26.4" = _t3VliElI;
         "quilt-1.18.2" = _L6dvF2sg;
         "quilt-1.19.2" = _pcAj6rJ2;
         "quilt-1.19.3" = _6DkQHspL;
@@ -464,6 +472,7 @@ let
         "quilt-26.1.2" = _NKIatd61;
         "quilt-26.2" = _o9AgJ4tD;
         "quilt-26.3" = _sJBZBlWS;
+        "quilt-26.4" = _t3VliElI;
         "neoforge-1.20.2" = _lK9scDa0;
         "neoforge-1.20.1" = _3sHZviZh;
         "neoforge-1.20.3" = _ER0Ynaxc;
@@ -487,6 +496,7 @@ let
         "neoforge-26.1.2" = _NKIatd61;
         "neoforge-26.2" = _o9AgJ4tD;
         "neoforge-26.3" = _sJBZBlWS;
+        "neoforge-26.4" = _t3VliElI;
         "pkg-1.16.5-2.3-fabric" = _UpNcqbTH;
         "pkg-1.18.2-2.3-fabric" = _cfdc1cS0;
         "pkg-1.19.2-2.3-fabric" = _15hN3yTR;
@@ -550,7 +560,8 @@ let
         "pkg-26.2.0-3.7-fabric+forge+neo" = _o9AgJ4tD;
         "pkg-26.3.0-3.7-fabric+forge+neo" = _sJBZBlWS;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _NKIatd61;
-        "default" = _NKIatd61;
+        "pkg-26.4.0-3.7-fabric+forge+neo" = _t3VliElI;
+        "default" = _t3VliElI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "naturally-charged-creepers";

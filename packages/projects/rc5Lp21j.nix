@@ -151,6 +151,16 @@ let
             "file" = "lightningmod-2.4-neoforge-mc26.3.jar";
             "hash" = "sha512-h6U0DumNHIYbTA8a01gLunfCEvnXm6FtqQntRRtkMeVVvOZukAd+U7ulRNim+mkEB0axB37RZ0v1BYYF1O3eJw==";
         };
+        _3sIJt0Hh = {
+            "id" = "3sIJt0Hh";
+            "file" = "lightningmod-2.4-mc26.4.jar";
+            "hash" = "sha512-Midc3jA1pnH0n5fh1McEjT9gpzbP7+50GKrhAHVoTcs4Rr4HftDj9T3Y2EiCnFtqBXgQiu6Hw4oLJcIDmzY7vg==";
+        };
+        _des8aVGN = {
+            "id" = "des8aVGN";
+            "file" = "lightningmod-2.4-neoforge-mc26.4.jar";
+            "hash" = "sha512-4MoYplrNwDThqowii7iYHKVVJ//Ks/5ct1NLRXYyLLEo8xDY4T7J1m2o7WwCCAciP1Um4OeoQQ7vQNIOaZYWHg==";
+        };
     in {
         "PPFP0Qzs" = _PPFP0Qzs;
         "qdIIJYw9" = _qdIIJYw9;
@@ -182,6 +192,8 @@ let
         "Lew4Mfuh" = _Lew4Mfuh;
         "iqpo2Axt" = _iqpo2Axt;
         "r3p6eHjz" = _r3p6eHjz;
+        "3sIJt0Hh" = _3sIJt0Hh;
+        "des8aVGN" = _des8aVGN;
         "fabric-1.20.1" = _zvjUpOYh;
         "fabric-1.20.2" = _zvjUpOYh;
         "fabric-1.20.3" = _zvjUpOYh;
@@ -205,6 +217,7 @@ let
         "fabric-26.1.2" = _AUhUMZB7;
         "fabric-26.2" = _Lew4Mfuh;
         "fabric-26.3" = _iqpo2Axt;
+        "fabric-26.4" = _3sIJt0Hh;
         "paper-1.21.1" = _lWNlHKxn;
         "paper-1.21.3" = _KZSow4KQ;
         "paper-1.21.4" = _8NUkjVcU;
@@ -226,6 +239,7 @@ let
         "bukkit-1.21.10" = _Q3UgmABz;
         "bukkit-1.21.11" = _Q3UgmABz;
         "neoforge-26.3" = _r3p6eHjz;
+        "neoforge-26.4" = _des8aVGN;
         "pkg-1.0" = _hQzhjjKA;
         "pkg-1.1" = _lWNlHKxn;
         "pkg-1.2" = _KZSow4KQ;
@@ -251,7 +265,9 @@ let
         "pkg-2.4-mc26.2" = _Lew4Mfuh;
         "pkg-2.4-mc26.3" = _iqpo2Axt;
         "pkg-2.4-neoforge-mc26.3" = _r3p6eHjz;
-        "default" = _r3p6eHjz;
+        "pkg-2.4-mc26.4" = _3sIJt0Hh;
+        "pkg-2.4-neoforge-mc26.4" = _des8aVGN;
+        "default" = _des8aVGN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lightingmod";

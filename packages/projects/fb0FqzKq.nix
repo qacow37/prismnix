@@ -171,6 +171,16 @@ let
             "file" = "pumpkin-spice-latte-neo-26.2-1.2.11b.jar";
             "hash" = "sha512-/A18AR8eBcdAezBB8Xu+qha465dJlbcA8/oopjzQKX9kDqnAIDT5Ar0IYfWrgqglkzLhmmjn3ZA/xUGTJIjW3Q==";
         };
+        _2n8ffUKj = {
+            "id" = "2n8ffUKj";
+            "file" = "Pumpkin-Spice-Latte-26.3-1.3.0b.jar";
+            "hash" = "sha512-n7apomGQX30/96yDpQA1t54YanbAMWVblpXf9l7bFW5qbb6hfotybiRByguwFIqKdOhYPGVEWEizYW24EWv12A==";
+        };
+        _qqaSQbwk = {
+            "id" = "qqaSQbwk";
+            "file" = "Pumpkin-Spice-Latte-26.4-1.3.0b.jar";
+            "hash" = "sha512-xUkZsSHLbxjaMYUpMaUbOKjIVZ2Hdgp2DsNSkRXf5vDhb163vIWavKmxZcG+bZmzsTCR1FH6KbjxrS6DzTSozw==";
+        };
     in {
         "bOvey8HQ" = _bOvey8HQ;
         "HFJVgs7v" = _HFJVgs7v;
@@ -206,6 +216,8 @@ let
         "LzelfKJ9" = _LzelfKJ9;
         "isC1VpKb" = _isC1VpKb;
         "iXZZPlbn" = _iXZZPlbn;
+        "2n8ffUKj" = _2n8ffUKj;
+        "qqaSQbwk" = _qqaSQbwk;
         "forge-1.10" = _bOvey8HQ;
         "forge-1.10.1" = _bOvey8HQ;
         "forge-1.10.2" = _bOvey8HQ;
@@ -259,7 +271,8 @@ let
         "neoforge-26.1.1" = _rN4aM7Pf;
         "neoforge-26.1.2" = _3vY5UAmI;
         "neoforge-26.2" = _iXZZPlbn;
-        "neoforge-26.3" = _isC1VpKb;
+        "neoforge-26.3" = _2n8ffUKj;
+        "neoforge-26.4" = _qqaSQbwk;
         "pkg-1.10.2-1.0.0" = _bOvey8HQ;
         "pkg-1.11.2-1.0.0" = _HFJVgs7v;
         "pkg-1.12.1-1.0.0" = _vArQMTfX;
@@ -291,7 +304,9 @@ let
         "pkg-26.1-1.2.9" = _LzelfKJ9;
         "pkg-26.3-1.3.0" = _isC1VpKb;
         "pkg-26.2-1.2.11b" = _iXZZPlbn;
-        "default" = _iXZZPlbn;
+        "pkg-26.3-1.3.0b" = _2n8ffUKj;
+        "pkg-26.4-1.3.0b" = _qqaSQbwk;
+        "default" = _qqaSQbwk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pumpkin-spice-latte";

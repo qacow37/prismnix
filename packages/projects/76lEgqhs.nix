@@ -1126,6 +1126,31 @@ let
             "file" = "BedrockSkins-26.4-2.3.0.jar";
             "hash" = "sha512-5TeJUIrKw+mKokEdsgrkbprzf8g0PCe+Q7l3EsXLasQKwiXh+djJ7VgRhAZcb6wZM+ZfDK3CiQtE+ZGBd+u8wA==";
         };
+        _CSAne1ns = {
+            "id" = "CSAne1ns";
+            "file" = "BedrockSkins-26.4-2.3.1.jar";
+            "hash" = "sha512-8JK8tCaHtqibHv+Vk5tgzygJb2FITMBS3MDeuBboa7/e/xPQ/3blYodK9TsRy68GR9qJA5Ia2eiVboan/Km//Q==";
+        };
+        _ypvLkzEB = {
+            "id" = "ypvLkzEB";
+            "file" = "BedrockSkins-26.2-2.3.1.jar";
+            "hash" = "sha512-K50ALl9PszKvrHtz5EvLf1JmplVr91NqMPJNz551Wifun1gr02Vj50enwGv/6dpIfThshxvxGu+P6ySg+JgHbg==";
+        };
+        _qHkMTLxt = {
+            "id" = "qHkMTLxt";
+            "file" = "BedrockSkins-1.21.11-2.3.1.jar";
+            "hash" = "sha512-lpbO0kl+mDh11K5qlanYfKeWeY76bwyMlLP7CsJlsGB0ISHVA1lr5bEWA06+WbnBRmJ27GbVsUCE9WpjeWtDGQ==";
+        };
+        _BRP00V0U = {
+            "id" = "BRP00V0U";
+            "file" = "BedrockSkins-26.1-2.3.1.jar";
+            "hash" = "sha512-HRIPdnP+0uZay5mARNwTUABMZs/4FmAmOHTKq/AwkOayw+lVj9o+IHci7O5Qr8FUYwPtvwx64+6bB/zg/vE7BQ==";
+        };
+        _4e2dkCfa = {
+            "id" = "4e2dkCfa";
+            "file" = "BedrockSkins-26.3-2.3.1.jar";
+            "hash" = "sha512-Go4UHhhnl/mYJ/4fZvCwyp/EnI5aT/LetyEqC3bQtt7Z224oqYi0cxKf8YmbOnOSzTbCu2uROMuQUisNn2hGqw==";
+        };
     in {
         "XRPsKKP5" = _XRPsKKP5;
         "60IJXAaU" = _60IJXAaU;
@@ -1352,15 +1377,20 @@ let
         "FnxTW4Lg" = _FnxTW4Lg;
         "AII0UxUi" = _AII0UxUi;
         "SujcR9rM" = _SujcR9rM;
-        "fabric-1.21.11" = _AII0UxUi;
+        "CSAne1ns" = _CSAne1ns;
+        "ypvLkzEB" = _ypvLkzEB;
+        "qHkMTLxt" = _qHkMTLxt;
+        "BRP00V0U" = _BRP00V0U;
+        "4e2dkCfa" = _4e2dkCfa;
+        "fabric-1.21.11" = _qHkMTLxt;
         "fabric-1.21.9" = _T1yHo9wo;
         "fabric-1.21.10" = _OjJDsgLf;
-        "fabric-26.1" = _hWjlN9vX;
-        "fabric-26.1.1" = _hWjlN9vX;
-        "fabric-26.1.2" = _hWjlN9vX;
-        "fabric-26.2" = _8H3HTfur;
-        "fabric-26.3" = _FnxTW4Lg;
-        "fabric-26.4" = _SujcR9rM;
+        "fabric-26.1" = _BRP00V0U;
+        "fabric-26.1.1" = _BRP00V0U;
+        "fabric-26.1.2" = _BRP00V0U;
+        "fabric-26.2" = _ypvLkzEB;
+        "fabric-26.3" = _4e2dkCfa;
+        "fabric-26.4" = _CSAne1ns;
         "quilt-1.21.11" = _Oemmp8Ir;
         "quilt-1.21.9" = _T1yHo9wo;
         "quilt-1.21.10" = _OjJDsgLf;
@@ -1371,13 +1401,13 @@ let
         "quilt-26.3" = _xrvpajSt;
         "neoforge-1.21.9" = _jVnk9x9P;
         "neoforge-1.21.10" = _1m9UjXDp;
-        "neoforge-1.21.11" = _AII0UxUi;
-        "neoforge-26.1" = _hWjlN9vX;
-        "neoforge-26.1.1" = _hWjlN9vX;
-        "neoforge-26.1.2" = _hWjlN9vX;
-        "neoforge-26.2" = _8H3HTfur;
-        "neoforge-26.3" = _FnxTW4Lg;
-        "neoforge-26.4" = _SujcR9rM;
+        "neoforge-1.21.11" = _qHkMTLxt;
+        "neoforge-26.1" = _BRP00V0U;
+        "neoforge-26.1.1" = _BRP00V0U;
+        "neoforge-26.1.2" = _BRP00V0U;
+        "neoforge-26.2" = _ypvLkzEB;
+        "neoforge-26.3" = _4e2dkCfa;
+        "neoforge-26.4" = _CSAne1ns;
         "pkg-1.0.0" = _XRPsKKP5;
         "pkg-1.1.0" = _60IJXAaU;
         "pkg-1.2.0" = _ar4sbpN1;
@@ -1589,7 +1619,12 @@ let
         "pkg-26.3-2.3.0+fabric+neoforge" = _FnxTW4Lg;
         "pkg-1.21.11-2.3.0+fabric+neoforge" = _AII0UxUi;
         "pkg-26.4-2.3.0+fabric+neoforge" = _SujcR9rM;
-        "default" = _SujcR9rM;
+        "pkg-26.4-2.3.1+fabric+neoforge" = _CSAne1ns;
+        "pkg-26.2-2.3.1+fabric+neoforge" = _ypvLkzEB;
+        "pkg-1.21.11-2.3.1+fabric+neoforge" = _qHkMTLxt;
+        "pkg-26.1-2.3.1+fabric+neoforge" = _BRP00V0U;
+        "pkg-26.3-2.3.1+fabric+neoforge" = _4e2dkCfa;
+        "default" = _4e2dkCfa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bedrock-skins";

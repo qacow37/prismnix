@@ -2301,6 +2301,21 @@ let
             "file" = "healthindicatortxf-1.21.10-1.3.13-neoforge.jar";
             "hash" = "sha512-DJ7kI3JSEVaRFtLQEKo9ond1/yv9k9O3GT+6SB/Ea9XctYj3MOYai1OjY9h7Ss/hxFQgFJCB5njOVRa8YqjUUg==";
         };
+        _T3NjNcdo = {
+            "id" = "T3NjNcdo";
+            "file" = "healthindicatortxf-26.4-1.3.13-fabric.jar";
+            "hash" = "sha512-WidD0axcCukYUHgR69opQ33wlyfs+s2Fg3X+u9Wands6f9U6JkBN0PHqxkxToj0covuawkqRN4ZNr2I1h2eh5A==";
+        };
+        _RLNYUhJd = {
+            "id" = "RLNYUhJd";
+            "file" = "healthindicatortxf-26.4-1.3.13-forge.jar";
+            "hash" = "sha512-knM7xNxS5wGXWCUCNa31KbjvfgF5OxhO0y2w2PMWXFXfjOgDujYVT1VCUdAGc67pHfit8lhQfo+tjZz3PkIpYg==";
+        };
+        _tHHWrYq5 = {
+            "id" = "tHHWrYq5";
+            "file" = "healthindicatortxf-26.4-1.3.13-neoforge.jar";
+            "hash" = "sha512-oEK5F2ywzUQi9tCQCINdGkzlSGPkbTkGg9fBl7DQ47qyjK3UBG+/8zsYI+A/gN1KE1oaJZKaNXWuDZANuCEZrQ==";
+        };
     in {
         "6dE2tUSl" = _6dE2tUSl;
         "rcYQlAqe" = _rcYQlAqe;
@@ -2762,6 +2777,9 @@ let
         "ye589sZk" = _ye589sZk;
         "HvgOg8u4" = _HvgOg8u4;
         "xUGb3aJr" = _xUGb3aJr;
+        "T3NjNcdo" = _T3NjNcdo;
+        "RLNYUhJd" = _RLNYUhJd;
+        "tHHWrYq5" = _tHHWrYq5;
         "forge-1.18.2" = _StINFdgI;
         "forge-1.19" = _Y4vxw6ZM;
         "forge-1.19.1" = _Y4vxw6ZM;
@@ -2789,6 +2807,7 @@ let
         "forge-26.1.2" = _YTz1ZOZt;
         "forge-26.2" = _mCsxzZlk;
         "forge-26.3" = _fT6emHaB;
+        "forge-26.4" = _RLNYUhJd;
         "neoforge-1.20" = _2WnUYKf5;
         "neoforge-1.20.1" = _2WnUYKf5;
         "neoforge-1.20.2" = _o3TNwXBT;
@@ -2813,6 +2832,7 @@ let
         "neoforge-26.1.2" = _YRHMK8cc;
         "neoforge-26.2" = _A3R4M989;
         "neoforge-26.3" = _itxKxCBI;
+        "neoforge-26.4" = _tHHWrYq5;
         "fabric-1.18.2" = _ot3cXzgh;
         "fabric-1.19" = _Sk1GqX4s;
         "fabric-1.19.1" = _Sk1GqX4s;
@@ -2842,6 +2862,7 @@ let
         "fabric-26.1.2" = _Uoe9n4FZ;
         "fabric-26.2" = _owHwpVxR;
         "fabric-26.3" = _tG6KUUcW;
+        "fabric-26.4" = _T3NjNcdo;
         "quilt-1.18.2" = _ot3cXzgh;
         "quilt-1.19" = _Sk1GqX4s;
         "quilt-1.19.1" = _Sk1GqX4s;
@@ -2871,6 +2892,7 @@ let
         "quilt-26.1.2" = _Uoe9n4FZ;
         "quilt-26.2" = _owHwpVxR;
         "quilt-26.3" = _tG6KUUcW;
+        "quilt-26.4" = _T3NjNcdo;
         "pkg-1.18.2-1.0.0-forge" = _6dE2tUSl;
         "pkg-1.19.2-1.0.0-forge" = _rcYQlAqe;
         "pkg-1.19.4-1.0.0-forge" = _cvm6HLOA;
@@ -3331,7 +3353,10 @@ let
         "pkg-1.21.10-1.3.13-fabric" = _ye589sZk;
         "pkg-1.21.10-1.3.13-forge" = _HvgOg8u4;
         "pkg-1.21.10-1.3.13-neoforge" = _xUGb3aJr;
-        "default" = _xUGb3aJr;
+        "pkg-26.4-1.3.13-fabric" = _T3NjNcdo;
+        "pkg-26.4-1.3.13-forge" = _RLNYUhJd;
+        "pkg-26.4-1.3.13-neoforge" = _tHHWrYq5;
+        "default" = _tHHWrYq5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "health-indicator-txf";

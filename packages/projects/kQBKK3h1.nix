@@ -956,6 +956,11 @@ let
             "file" = "hide-item-frame-1.5.2-forge+26.3.jar";
             "hash" = "sha512-4FYXTFXgHpBUF7mfef3diu9qXOQ3l9GVFESMruBoKXMxlSQZkPSZGzFcyoHhJGB4nY/fDseonIP+JATzCSbaeQ==";
         };
+        _Bb5M2Dyf = {
+            "id" = "Bb5M2Dyf";
+            "file" = "hide-item-frame-1.5.3+26.4.jar";
+            "hash" = "sha512-msEi/tSrf5LVbU1DHFoH/XQTckHXvgE+/X3oDbQdxgf3TYv3B8z/jTs5eGC1klHibaBTNNlidPxO5M+vRyjGDw==";
+        };
     in {
         "SCWf8iLQ" = _SCWf8iLQ;
         "hjm5tEj4" = _hjm5tEj4;
@@ -1148,6 +1153,7 @@ let
         "CLWx2uaF" = _CLWx2uaF;
         "BgYePDbE" = _BgYePDbE;
         "rPBhMgl8" = _rPBhMgl8;
+        "Bb5M2Dyf" = _Bb5M2Dyf;
         "fabric-1.21.4" = _xKNGalGn;
         "fabric-1.16" = _bgZm1LeE;
         "fabric-1.16.1" = _DOMHnHgs;
@@ -1479,6 +1485,7 @@ let
         "fabric-26.2-rc-1" = _k4YHQdQL;
         "fabric-26.2-rc-2" = _k4YHQdQL;
         "fabric-26.3" = _BgYePDbE;
+        "fabric-26.4" = _Bb5M2Dyf;
         "quilt-1.21.4" = _xKNGalGn;
         "quilt-1.16" = _bgZm1LeE;
         "quilt-1.16.1" = _DOMHnHgs;
@@ -1810,6 +1817,7 @@ let
         "quilt-26.2-rc-1" = _k4YHQdQL;
         "quilt-26.2-rc-2" = _k4YHQdQL;
         "quilt-26.3" = _BgYePDbE;
+        "quilt-26.4" = _Bb5M2Dyf;
         "forge-1.18.2" = _y7OTFEPK;
         "forge-22w11a" = _DTPIP45h;
         "forge-22w12a" = _DTPIP45h;
@@ -2084,6 +2092,7 @@ let
         "forge-26.2-rc-1" = _x4R1dtMg;
         "forge-26.2-rc-2" = _x4R1dtMg;
         "forge-26.3" = _rPBhMgl8;
+        "forge-26.4" = _Bb5M2Dyf;
         "neoforge-1.21" = _m57PGBhE;
         "neoforge-1.21.1-rc1" = _m57PGBhE;
         "neoforge-1.21.1" = _m57PGBhE;
@@ -2184,6 +2193,7 @@ let
         "neoforge-26.2-rc-1" = _p9lSGsID;
         "neoforge-26.2-rc-2" = _p9lSGsID;
         "neoforge-26.3" = _CLWx2uaF;
+        "neoforge-26.4" = _Bb5M2Dyf;
         "pkg-1.0" = _rGk67163;
         "pkg-1.1" = _3GGCOY9u;
         "pkg-1.1.1" = _4gM3cWzr;
@@ -2250,7 +2260,8 @@ let
         "pkg-1.5.2-neoforge+26.3" = _CLWx2uaF;
         "pkg-1.5.2-fabric+26.3" = _BgYePDbE;
         "pkg-1.5.2-forge+26.3" = _rPBhMgl8;
-        "default" = _rPBhMgl8;
+        "pkg-1.5.3+26.4" = _Bb5M2Dyf;
+        "default" = _Bb5M2Dyf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hide-item-frame";

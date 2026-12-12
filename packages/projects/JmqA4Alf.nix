@@ -781,6 +781,11 @@ let
             "file" = "litematica-material-hud-1.0.49+26.3.jar";
             "hash" = "sha512-3UQtY3mia2kFe3z4YFhZRjaORhPHgO1S+8PTyM/3E/BNGaOOwl4Tgq+k+gaQdxVZN8qReptZeTmOeT41fesKEw==";
         };
+        _U8b43GcR = {
+            "id" = "U8b43GcR";
+            "file" = "litematica-material-hud-1.0.49+26.4.jar";
+            "hash" = "sha512-TLsLIQuabPelgQP2/oMdgzyKHYH8lNd9Iy21kXxiyB34iU4nY5CUTFHi6XAgEH8Fgx77U7l7Ly88ll7KPkznJA==";
+        };
     in {
         "z2IZqkAA" = _z2IZqkAA;
         "WtOCkLpA" = _WtOCkLpA;
@@ -938,12 +943,14 @@ let
         "ZXU9iZhT" = _ZXU9iZhT;
         "WR0hYAvQ" = _WR0hYAvQ;
         "PdEQZCFN" = _PdEQZCFN;
+        "U8b43GcR" = _U8b43GcR;
         "fabric-26.2" = _ZXU9iZhT;
         "fabric-1.21.11" = _WR0hYAvQ;
         "fabric-26.1" = _8wVTpizB;
         "fabric-26.1.1" = _8wVTpizB;
         "fabric-26.1.2" = _8wVTpizB;
         "fabric-26.3" = _PdEQZCFN;
+        "fabric-26.4" = _U8b43GcR;
         "pkg-0.0.1+26.2" = _z2IZqkAA;
         "pkg-0.0.2+26.2" = _WtOCkLpA;
         "pkg-0.0.2+1.21.11" = _S45x0GGc;
@@ -1100,7 +1107,8 @@ let
         "pkg-1.0.48+26.2" = _ZXU9iZhT;
         "pkg-1.0.48+1.21.11" = _WR0hYAvQ;
         "pkg-1.0.49+26.3" = _PdEQZCFN;
-        "default" = _PdEQZCFN;
+        "pkg-1.0.49+26.4" = _U8b43GcR;
+        "default" = _U8b43GcR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "material-hud";

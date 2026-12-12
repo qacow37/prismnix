@@ -71,6 +71,16 @@ let
             "file" = "betterpunching-1.20.1-forge-1.0.1.jar";
             "hash" = "sha512-9uUQGmzQ/PqQoLnkqwu41qmbn1PIpQN4HiN9wQFh6siE7J9aA9cLEcSu2LbTvOQ5yVTP0pNHU/j+mpT1/qPUjg==";
         };
+        _QEvhPQel = {
+            "id" = "QEvhPQel";
+            "file" = "betterpunching-1.20.1-fabric-1.0.2.jar";
+            "hash" = "sha512-cuIVYo/H1rPIL9Vlt/Cl7PooKGNwj3xlmRP/gyZN1lGXigy+Ig/eeiNZ77iw7yWFOE1jhJCHEFgUkvf9FvirRQ==";
+        };
+        _Y4GbXn5J = {
+            "id" = "Y4GbXn5J";
+            "file" = "betterpunching-1.20.1-forge-1.0.2.jar";
+            "hash" = "sha512-MRu6lxX1Yi7nwYp5/fWu+NJSP07tHwOAVQtr2yYisjCXSnSebdtATMMv88zjhsXW1xFuImEHUTP3q37zxXYAig==";
+        };
     in {
         "yiTcuX72" = _yiTcuX72;
         "2kBYVQWW" = _2kBYVQWW;
@@ -86,12 +96,14 @@ let
         "SgZ7GESN" = _SgZ7GESN;
         "dCUqu6jR" = _dCUqu6jR;
         "XHAzBlkT" = _XHAzBlkT;
+        "QEvhPQel" = _QEvhPQel;
+        "Y4GbXn5J" = _Y4GbXn5J;
         "forge-1.12.2" = _yiTcuX72;
         "forge-1.16.5" = _9CHU7Nrv;
         "forge-1.18.2" = _mzf0COoo;
         "forge-1.19.2" = _PddrtZ0Y;
-        "forge-1.20.1" = _XHAzBlkT;
-        "fabric-1.20.1" = _dCUqu6jR;
+        "forge-1.20.1" = _Y4GbXn5J;
+        "fabric-1.20.1" = _QEvhPQel;
         "pkg-1.0.0-1.12.2" = _yiTcuX72;
         "pkg-1.16.5-1.0.0" = _2kBYVQWW;
         "pkg-1.16.5-1.0.1" = _XjMKRPFd;
@@ -104,7 +116,8 @@ let
         "pkg-2.0.0-1.16.5" = _9CHU7Nrv;
         "pkg-1.0.0" = _SgZ7GESN;
         "pkg-1.0.1" = _XHAzBlkT;
-        "default" = _XHAzBlkT;
+        "pkg-1.0.2" = _Y4GbXn5J;
+        "default" = _Y4GbXn5J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterpunching";

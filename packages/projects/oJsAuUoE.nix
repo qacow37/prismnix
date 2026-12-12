@@ -176,6 +176,21 @@ let
             "file" = "Sapixcraft 32x r1.9a 1.20.zip";
             "hash" = "sha512-dayWrt1LKmz768HHn/9lXMEtg53+B1KhbLG4UG/VYlnvPrDhNluCWSabTxtvzQcdUuo+tRCXygBDltlcX4ZSMQ==";
         };
+        _xjxGDRdG = {
+            "id" = "xjxGDRdG";
+            "file" = "Sapixcraft 32x r1.9a 26.2.zip";
+            "hash" = "sha512-xkpHN99dsLC0BIGgq3HHYwoOQOat0YfLp+WaAt6JoiIABhX8jkZ/T2FCMoupjXaeNVCNhrtNTITJVp/kzWOKDw==";
+        };
+        _5KQhaPR5 = {
+            "id" = "5KQhaPR5";
+            "file" = "Sapixcraft 32x r1.9 26.1.zip";
+            "hash" = "sha512-d8MI+sdNxDGnrjpIqC6Z/oU1Sa42X6xcOh9TCWLPQupAFDg8zOBvWSN3gFpxoMDVkvJwtp9uMCNo5koGosXjfg==";
+        };
+        _GZXGzVmT = {
+            "id" = "GZXGzVmT";
+            "file" = "Sapixcraft 32x r1.9a 1.19.zip";
+            "hash" = "sha512-zWbf3wiyYAfDj8TVv4P+9RxEEOysefUEAepYktYdCOus/HAUCWggU0Z925GSUiU//yPtXL0gNxcBFZE3a+w9aw==";
+        };
     in {
         "lYslTVWE" = _lYslTVWE;
         "KdlX1k4H" = _KdlX1k4H;
@@ -212,14 +227,17 @@ let
         "4Rir400V" = _4Rir400V;
         "1JA2TTZi" = _1JA2TTZi;
         "a6ZIIPzu" = _a6ZIIPzu;
-        "minecraft-1.19" = _lYslTVWE;
-        "minecraft-1.19.1" = _lYslTVWE;
-        "minecraft-1.19.2" = _lYslTVWE;
+        "xjxGDRdG" = _xjxGDRdG;
+        "5KQhaPR5" = _5KQhaPR5;
+        "GZXGzVmT" = _GZXGzVmT;
+        "minecraft-1.19" = _GZXGzVmT;
+        "minecraft-1.19.1" = _GZXGzVmT;
+        "minecraft-1.19.2" = _GZXGzVmT;
         "minecraft-1.18" = _KdlX1k4H;
         "minecraft-1.18.1" = _KdlX1k4H;
         "minecraft-1.18.2" = _KdlX1k4H;
-        "minecraft-1.19.3" = _EtbZr5tj;
-        "minecraft-1.19.4" = _WNgrWwIW;
+        "minecraft-1.19.3" = _GZXGzVmT;
+        "minecraft-1.19.4" = _GZXGzVmT;
         "minecraft-1.17" = _IkyBQEe9;
         "minecraft-1.17.1" = _IkyBQEe9;
         "minecraft-1.16" = _oEtPvtNY;
@@ -242,15 +260,15 @@ let
         "minecraft-1.21.4" = _wiceFnV2;
         "minecraft-1.21.5" = _wiceFnV2;
         "minecraft-1.21.11" = _mR2UCxhR;
-        "minecraft-26.1" = _l6bD65fO;
-        "minecraft-26.1.1" = _l6bD65fO;
-        "minecraft-26.1.2" = _l6bD65fO;
+        "minecraft-26.1" = _5KQhaPR5;
+        "minecraft-26.1.1" = _5KQhaPR5;
+        "minecraft-26.1.2" = _5KQhaPR5;
         "minecraft-1.21.6" = _wiceFnV2;
         "minecraft-1.21.7" = _wiceFnV2;
         "minecraft-1.21.8" = _wiceFnV2;
         "minecraft-1.21.9" = _wiceFnV2;
         "minecraft-1.21.10" = _wiceFnV2;
-        "minecraft-26.2" = _4Rir400V;
+        "minecraft-26.2" = _xjxGDRdG;
         "minecraft-26.3-snapshot-1" = _eJKD3bGC;
         "minecraft-26.3-snapshot-2" = _eJKD3bGC;
         "minecraft-26.3-snapshot-3" = _eJKD3bGC;
@@ -289,9 +307,9 @@ let
         "pkg-r1.6" = _4hwTRpJ5;
         "pkg-r1.7" = _tqJ5LO5R;
         "pkg-r1.8" = _cmFRNTVr;
-        "pkg-r1.9a" = _a6ZIIPzu;
-        "pkg-r1.9" = _4Rir400V;
-        "default" = _a6ZIIPzu;
+        "pkg-r1.9a" = _GZXGzVmT;
+        "pkg-r1.9" = _5KQhaPR5;
+        "default" = _GZXGzVmT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sapixcraft";

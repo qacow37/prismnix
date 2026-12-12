@@ -81,6 +81,26 @@ let
             "file" = "dungeons-and-taverns-mineshaft-overhaul-2.0.1.jar";
             "hash" = "sha512-fnNVLwpNNoQfEe7b3LOgcv3a3+/x176SMsTkhzqvxDEjQljGkC9Gd3xDocNKzKTWN5McBXR0sDd/6yrFuSEDIw==";
         };
+        _YvVJYSI7 = {
+            "id" = "YvVJYSI7";
+            "file" = "DnT Mineshaft Overhaul v2.1.zip";
+            "hash" = "sha512-ekVRjUf0lhwq03fGXyMgK8nrv+BarjHl5ByI4w2wGdQsl4xPuRnBdsl8iPC64Ooom7JUbxZN0HL91i66+7KB3w==";
+        };
+        _CnxpNFQ2 = {
+            "id" = "CnxpNFQ2";
+            "file" = "dungeons-and-taverns-mineshaft-overhaul-2.1.jar";
+            "hash" = "sha512-ZgvdfJORT3DgvOEAftYEmARuNvXof4xW4XdtxLjF/HBHhEpnsWnPV7E8GjAcaFG2wW9kciOH717TCrvuScUH3Q==";
+        };
+        _9DTGPCPG = {
+            "id" = "9DTGPCPG";
+            "file" = "dungeons-and-taverns-mineshaft-overhaul-2.1.jar";
+            "hash" = "sha512-4j5ooriA2XIpmlJDT6qImAF2GeXlukXa0GofQaaNybUG0Pdwj09q2mvfQl65gDCcbkvK3bHCVgZKIqLBAYLdHA==";
+        };
+        _MIVzvMBh = {
+            "id" = "MIVzvMBh";
+            "file" = "dungeons-and-taverns-mineshaft-overhaul-2.1.jar";
+            "hash" = "sha512-KoaQiuECT347uY4A8B+A4TwDtW1gJ9qLn29LceQJ08QHrwNgJwVFkC8Pk69UVJ0oh2CJl2yuos2IwdCPJwMJmQ==";
+        };
     in {
         "ptokDzoL" = _ptokDzoL;
         "m7aJOeDj" = _m7aJOeDj;
@@ -98,6 +118,10 @@ let
         "4kvqc3O1" = _4kvqc3O1;
         "PxlD1PsE" = _PxlD1PsE;
         "aek3XPbH" = _aek3XPbH;
+        "YvVJYSI7" = _YvVJYSI7;
+        "CnxpNFQ2" = _CnxpNFQ2;
+        "9DTGPCPG" = _9DTGPCPG;
+        "MIVzvMBh" = _MIVzvMBh;
         "datapack-1.21.9" = _ptokDzoL;
         "datapack-1.21.10" = _ptokDzoL;
         "datapack-1.21.11" = _ptokDzoL;
@@ -106,6 +130,7 @@ let
         "datapack-26.1.2" = _ptokDzoL;
         "datapack-26.2" = _86yJFqzT;
         "datapack-26.3" = _rVEyRdCT;
+        "datapack-26.4" = _YvVJYSI7;
         "fabric-1.21.9" = _m7aJOeDj;
         "fabric-1.21.10" = _m7aJOeDj;
         "fabric-1.21.11" = _m7aJOeDj;
@@ -114,6 +139,7 @@ let
         "fabric-26.1.2" = _m7aJOeDj;
         "fabric-26.2" = _7zo1nTm8;
         "fabric-26.3" = _4kvqc3O1;
+        "fabric-26.4" = _CnxpNFQ2;
         "forge-1.21.9" = _rx2kUXjc;
         "forge-1.21.10" = _rx2kUXjc;
         "forge-1.21.11" = _rx2kUXjc;
@@ -122,6 +148,7 @@ let
         "forge-26.1.2" = _rx2kUXjc;
         "forge-26.2" = _1045dyH3;
         "forge-26.3" = _PxlD1PsE;
+        "forge-26.4" = _9DTGPCPG;
         "neoforge-1.21.9" = _xQRSZDrC;
         "neoforge-1.21.10" = _xQRSZDrC;
         "neoforge-1.21.11" = _xQRSZDrC;
@@ -130,6 +157,7 @@ let
         "neoforge-26.1.2" = _xQRSZDrC;
         "neoforge-26.2" = _yBSXWVaS;
         "neoforge-26.3" = _aek3XPbH;
+        "neoforge-26.4" = _MIVzvMBh;
         "pkg-1" = _ptokDzoL;
         "pkg-1+mod" = _xQRSZDrC;
         "pkg-1.1" = _86yJFqzT;
@@ -138,7 +166,9 @@ let
         "pkg-2+mod" = _Z0n52kHr;
         "pkg-2.0.1" = _rVEyRdCT;
         "pkg-2.0.1+mod" = _aek3XPbH;
-        "default" = _aek3XPbH;
+        "pkg-2.1" = _YvVJYSI7;
+        "pkg-2.1+mod" = _MIVzvMBh;
+        "default" = _MIVzvMBh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dungeons-and-taverns-mineshaft-overhaul";

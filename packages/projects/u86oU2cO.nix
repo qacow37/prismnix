@@ -451,6 +451,11 @@ let
             "file" = "Excavar-26.3.2.jar";
             "hash" = "sha512-6Rzo7Sqo1/jftomTJkIhgXqcFAZhCPuYYA/4woO9oN4g87vvaQJR+l3liU8brs8y97B+CxNEMeXAr+JHt6mOSA==";
         };
+        _DhZY9gUS = {
+            "id" = "DhZY9gUS";
+            "file" = "Excavar-26.4.0.jar";
+            "hash" = "sha512-vOPTYC4ydh4eAtnlR63Hi1w/x79u9k6xmmkqaJLJLt6BRHiU+Pc/w1+V7Kg5YiPLQ5Vf1HSB1V9lhiOK8XTytQ==";
+        };
     in {
         "Tb189S7R" = _Tb189S7R;
         "CD8B3TjX" = _CD8B3TjX;
@@ -542,6 +547,7 @@ let
         "lVizqf0J" = _lVizqf0J;
         "GCfhb8dB" = _GCfhb8dB;
         "W68n44ja" = _W68n44ja;
+        "DhZY9gUS" = _DhZY9gUS;
         "forge-1.18.1" = _c8ttTE7X;
         "forge-1.16.5" = _PuBJ084Y;
         "forge-1.17.1" = _zwpzy5Hm;
@@ -568,6 +574,7 @@ let
         "neoforge-26.1.2" = _mtdP5wlG;
         "neoforge-26.2" = _XY56bLpJ;
         "neoforge-26.3" = _W68n44ja;
+        "neoforge-26.4" = _DhZY9gUS;
         "pkg-1.18.1-1.0.0" = _Tb189S7R;
         "pkg-1.18.1-1.0.1" = _CD8B3TjX;
         "pkg-1.18.1-1.0.2" = _BKoIJRmV;
@@ -658,7 +665,8 @@ let
         "pkg-21.5.2" = _lVizqf0J;
         "pkg-21.9.8" = _GCfhb8dB;
         "pkg-26.3.2" = _W68n44ja;
-        "default" = _W68n44ja;
+        "pkg-26.4.0" = _DhZY9gUS;
+        "default" = _DhZY9gUS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "excavar";

@@ -131,6 +131,11 @@ let
             "file" = "GlassCarpet-2.0.1-1.26.3.jar";
             "hash" = "sha512-03yh79i4InmYxv5/UX6M8tirdIzYL4KyMseY7FRpPAJTLa4d4Vs/BHJcpfV0oHfhwiZQTC+NAd+YkDnF/qSxWg==";
         };
+        _tlBmBRYq = {
+            "id" = "tlBmBRYq";
+            "file" = "GlassCarpet-2.1.0-1.26.4.jar";
+            "hash" = "sha512-8j3sakchJqRROudZOU79aLQr+TuTgRE/vVJD60VMZzJQXZqRwjqY8/qPM4n83QznVMjfSLn6bwKnrWiqKk8HAA==";
+        };
     in {
         "hCvxKX39" = _hCvxKX39;
         "qUoi88JM" = _qUoi88JM;
@@ -158,6 +163,7 @@ let
         "NNxjdiXI" = _NNxjdiXI;
         "iICfi19v" = _iICfi19v;
         "2byUVl2I" = _2byUVl2I;
+        "tlBmBRYq" = _tlBmBRYq;
         "fabric-1.20.1" = _vzDBC3Ku;
         "fabric-1.20" = _vzDBC3Ku;
         "fabric-1.20.2" = _1YuV7Xr7;
@@ -182,6 +188,7 @@ let
         "fabric-26.1.2" = _NNxjdiXI;
         "fabric-26.2" = _iICfi19v;
         "fabric-26.3" = _2byUVl2I;
+        "fabric-26.4" = _tlBmBRYq;
         "pkg-1.0.0-1.20.1" = _hCvxKX39;
         "pkg-1.1.0-1.20" = _qUoi88JM;
         "pkg-1.1.0-1.20.2" = _YU590s4d;
@@ -208,7 +215,8 @@ let
         "pkg-2.0.0-1.26.1" = _NNxjdiXI;
         "pkg-2.0.0-1.26.2" = _iICfi19v;
         "pkg-2.0.1-1.26.3" = _2byUVl2I;
-        "default" = _2byUVl2I;
+        "pkg-2.1.0-1.26.4" = _tlBmBRYq;
+        "default" = _tlBmBRYq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glass-carpet";

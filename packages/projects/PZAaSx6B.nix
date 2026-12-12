@@ -446,6 +446,21 @@ let
             "file" = "shulkerbox-fabric-2.0.5+26.3.jar";
             "hash" = "sha512-yn+l39Kl70CQsGZS5vgqZRJOcZZQpsmgI1ToeDjXmQfXBD5RRm6VcZGGizW2cf4qO3WbCgWDT2qkhnZ+owV3tw==";
         };
+        _9jr67IIK = {
+            "id" = "9jr67IIK";
+            "file" = "shulkerbox-forge-2.0.5+26.4.jar";
+            "hash" = "sha512-9Uu5Gy9p9rbLCFZ2WOJ/6a622oCD52perHjGqkKUndYiw0QDIGUnNsq2m3EGSuu2O6XYclzItDwg1QEIl/KL0Q==";
+        };
+        _44ExQPER = {
+            "id" = "44ExQPER";
+            "file" = "shulkerbox-neoforge-2.0.5+26.4.jar";
+            "hash" = "sha512-/8UYO28MLFngSwrs2uRYS6E23fLJRYNzL+OfLFyy55pLMTVyzmuSzUBFmYCEMg3qiXGmCTYNAfCS3L3lTr7cOQ==";
+        };
+        _KpVDtxKV = {
+            "id" = "KpVDtxKV";
+            "file" = "shulkerbox-fabric-2.0.5+26.4.jar";
+            "hash" = "sha512-VDpB55v+hIt1j6ur+VkKtP5QWW37fVZxHL2q6wRiomiDCilAfSza6XjcjeW9VZTcCDT3tiR0mIblj0p6HAnJhA==";
+        };
     in {
         "XJptSnHa" = _XJptSnHa;
         "qJw2GaN1" = _qJw2GaN1;
@@ -536,6 +551,9 @@ let
         "WWtumUX3" = _WWtumUX3;
         "OLpCMwc1" = _OLpCMwc1;
         "UZObXDRN" = _UZObXDRN;
+        "9jr67IIK" = _9jr67IIK;
+        "44ExQPER" = _44ExQPER;
+        "KpVDtxKV" = _KpVDtxKV;
         "forge-1.19" = _qJw2GaN1;
         "forge-1.19.1" = _MwYMqyG3;
         "forge-1.19.2" = _Yk3dZvOu;
@@ -561,6 +579,7 @@ let
         "forge-26.1.1" = _zXZvq5VE;
         "forge-26.1.2" = _zXZvq5VE;
         "forge-26.2" = _WWtumUX3;
+        "forge-26.4" = _9jr67IIK;
         "neoforge-1.20.1" = _ZkKPGnYI;
         "neoforge-1.20.2" = _rbNpKpvq;
         "neoforge-1.20.4" = _uJoramkI;
@@ -581,6 +600,7 @@ let
         "neoforge-26.1.1" = _cicbQTU7;
         "neoforge-26.1.2" = _cicbQTU7;
         "neoforge-26.2" = _OLpCMwc1;
+        "neoforge-26.4" = _44ExQPER;
         "fabric-1.20.2" = _HpUGUWhP;
         "fabric-1.20.4" = _DA9Qmt5H;
         "fabric-1.20.5" = _GEN0atoJ;
@@ -600,6 +620,7 @@ let
         "fabric-26.1.1" = _hO8yONQQ;
         "fabric-26.1.2" = _hO8yONQQ;
         "fabric-26.2" = _UZObXDRN;
+        "fabric-26.4" = _KpVDtxKV;
         "quilt-1.20.2" = _HpUGUWhP;
         "quilt-1.20.4" = _DA9Qmt5H;
         "quilt-1.20.5" = _GEN0atoJ;
@@ -619,6 +640,7 @@ let
         "quilt-26.1.1" = _hO8yONQQ;
         "quilt-26.1.2" = _hO8yONQQ;
         "quilt-26.2" = _UZObXDRN;
+        "quilt-26.4" = _KpVDtxKV;
         "pkg-forge-1.19-1.0.0" = _XJptSnHa;
         "pkg-forge-1.19-1.0.1" = _qJw2GaN1;
         "pkg-forge-1.19.1-1.0.0" = _MwYMqyG3;
@@ -708,7 +730,10 @@ let
         "pkg-forge-2.0.5+26.3" = _WWtumUX3;
         "pkg-neoforge-2.0.5+26.3" = _OLpCMwc1;
         "pkg-fabric-2.0.5+26.3" = _UZObXDRN;
-        "default" = _UZObXDRN;
+        "pkg-forge-2.0.5+26.4" = _9jr67IIK;
+        "pkg-neoforge-2.0.5+26.4" = _44ExQPER;
+        "pkg-fabric-2.0.5+26.4" = _KpVDtxKV;
+        "default" = _KpVDtxKV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-shulkerboxes";

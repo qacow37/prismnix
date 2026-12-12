@@ -21,22 +21,30 @@ let
             "file" = "Vanilla Panorama [Lite].zip";
             "hash" = "sha512-SRoX6/fuP8xqC+HUs26Mca+fLeKIxGOS6IFfYOHRyBv+OuNfD30oKe8bGs+j07AbHrKmDcxTzQch+c0P4YyPjw==";
         };
+        _jDEU3ipH = {
+            "id" = "jDEU3ipH";
+            "file" = "Vanilla panorama + [Lite] 26.4.zip";
+            "hash" = "sha512-0qQrppT6FIq0oL1Z+ryhWixxPM4D9pfTKWPwEPqC/ROTZMnuuysoq59OXHVxDE/UxQhy7P9iSAK9Kci9xhxETQ==";
+        };
     in {
         "OUEenBG1" = _OUEenBG1;
         "nP9dc6hd" = _nP9dc6hd;
         "iazywMsF" = _iazywMsF;
         "UPac7JCJ" = _UPac7JCJ;
+        "jDEU3ipH" = _jDEU3ipH;
         "minecraft-26.2" = _OUEenBG1;
         "minecraft-26.1" = _nP9dc6hd;
         "minecraft-26.1.1" = _nP9dc6hd;
         "minecraft-26.1.2" = _nP9dc6hd;
         "minecraft-1.21.11" = _iazywMsF;
         "minecraft-26.3" = _UPac7JCJ;
+        "minecraft-26.4" = _jDEU3ipH;
         "pkg-26.2" = _OUEenBG1;
         "pkg-26.1" = _nP9dc6hd;
         "pkg-1.21.11" = _iazywMsF;
         "pkg-26.3" = _UPac7JCJ;
-        "default" = _UPac7JCJ;
+        "pkg-26.4" = _jDEU3ipH;
+        "default" = _jDEU3ipH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-panorama-lite";

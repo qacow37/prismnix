@@ -1741,6 +1741,11 @@ let
             "file" = "PacketFixer-fabric-3.3.7.jar";
             "hash" = "sha512-CwH3j7Of01ntwxdQj1DdzyHqRCghoV5yDNN/YKx9o9STMzqlBMid+UrYFu2cbf/XhyIyHSTe8qQwsE4XmssrlA==";
         };
+        _qmSdmNkn = {
+            "id" = "qmSdmNkn";
+            "file" = "PacketFixer-neoforge-3.3.7.jar";
+            "hash" = "sha512-TXMQn145HEAGYSpIsprGR3ybes5jh+Ei0A4uImZpLKgpO+gHMOmpxBVBQwgRPyZyBBXSJvXZf6/xOLDHESMPYQ==";
+        };
     in {
         "KrYK51hs" = _KrYK51hs;
         "rumABPUL" = _rumABPUL;
@@ -2090,6 +2095,7 @@ let
         "dTKbGYbb" = _dTKbGYbb;
         "Fq2YuqLr" = _Fq2YuqLr;
         "a5bcUIut" = _a5bcUIut;
+        "qmSdmNkn" = _qmSdmNkn;
         "forge-1.15.2" = _SxbVTgCQ;
         "forge-1.17.1" = _AnLM61ML;
         "forge-1.18" = _9F4NGhGR;
@@ -2210,6 +2216,7 @@ let
         "neoforge-26.1.2" = _pUoH1oJA;
         "neoforge-26.2" = _p904LRVx;
         "neoforge-26.3" = _Fq2YuqLr;
+        "neoforge-26.4" = _qmSdmNkn;
         "pkg-1.0.2" = _VCeh21Yo;
         "pkg-1.0.3" = _kS2f9ZHt;
         "pkg-1.0.4" = _y9mjVgll;
@@ -2282,8 +2289,8 @@ let
         "pkg-3.3.4" = _M8PqPQr4;
         "pkg-3.3.5" = _6e5jpTai;
         "pkg-3.3.6" = _dTKbGYbb;
-        "pkg-3.3.7" = _a5bcUIut;
-        "default" = _a5bcUIut;
+        "pkg-3.3.7" = _qmSdmNkn;
+        "default" = _qmSdmNkn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packet-fixer";

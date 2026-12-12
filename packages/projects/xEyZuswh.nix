@@ -106,6 +106,26 @@ let
             "file" = "animatica-0.7.0+beta.4+26.4-fabric.jar";
             "hash" = "sha512-ZDteMBtQV9NOZUPOYLtuiEEb53V0kmCzXwQ3LOUevLIiJUeXgQr+SQn1AecbI/QFVafh0lq0NwQzAL78+PVJQA==";
         };
+        _wNkjqMbi = {
+            "id" = "wNkjqMbi";
+            "file" = "animatica-0.7.1+beta.1+26.3-fabric.jar";
+            "hash" = "sha512-JZEU3/KgAgAUl07DMhHgyLebm09oWLsb4vG8DIaiefjYzkhoyN4w/vwOII4VYgMeHsdVfrpe9V1XuLd4XQGJdQ==";
+        };
+        _ad6dW3YZ = {
+            "id" = "ad6dW3YZ";
+            "file" = "animatica-0.7.1+beta.1+26.3-neoforge.jar";
+            "hash" = "sha512-yKBG1/n3A5Q4qOd0483iMdLiag/LJy77hgqgeAjx9Mf+IvECovEoavSFToApc6oJ+RZNOJNQSB2zlpV+EXKmxg==";
+        };
+        _iyi0CbQ7 = {
+            "id" = "iyi0CbQ7";
+            "file" = "animatica-0.7.1+beta.1+26.4-fabric.jar";
+            "hash" = "sha512-GyOY/8h580NC+oCNdCrj3ThO2yBBH5xUmHqy0HXlCo6t3gKMrjXccs1i3fh0Kboz4Of9cTusFEGgmO1GZhNIiw==";
+        };
+        _I0xjjSq1 = {
+            "id" = "I0xjjSq1";
+            "file" = "animatica-0.7.1+beta.1+26.4-neoforge.jar";
+            "hash" = "sha512-kAFmcz8a0GZ7tTGnxg/r4qY+jmd/35SNQeAaNHDbxUeEWseuPyH19hceOWz10VxNpGhuzxjN0r2s87eZrWzvQQ==";
+        };
     in {
         "JX3Uw3pT" = _JX3Uw3pT;
         "AcnOTlcL" = _AcnOTlcL;
@@ -128,6 +148,10 @@ let
         "sdqQyzcc" = _sdqQyzcc;
         "XBI0dmkz" = _XBI0dmkz;
         "f2Kx9AqB" = _f2Kx9AqB;
+        "wNkjqMbi" = _wNkjqMbi;
+        "ad6dW3YZ" = _ad6dW3YZ;
+        "iyi0CbQ7" = _iyi0CbQ7;
+        "I0xjjSq1" = _I0xjjSq1;
         "fabric-26.1" = _SpPyOOmv;
         "fabric-26.1.1" = _SpPyOOmv;
         "fabric-26.1.2" = _SpPyOOmv;
@@ -145,14 +169,16 @@ let
         "fabric-26.2-rc-2" = _ucYrcZ8n;
         "fabric-26.2" = _z1hPMQvl;
         "fabric-26.3-snapshot-1" = _1Ss9B78j;
-        "fabric-26.3" = _pNFpFu4g;
+        "fabric-26.3" = _wNkjqMbi;
         "fabric-26.4-snapshot-5" = _XBI0dmkz;
         "fabric-26.4-rc-1" = _f2Kx9AqB;
-        "neoforge-26.3" = _sdqQyzcc;
+        "fabric-26.4" = _iyi0CbQ7;
+        "neoforge-26.3" = _ad6dW3YZ;
         "neoforge-26.1" = _xHcnr3Dp;
         "neoforge-26.1.1" = _xHcnr3Dp;
         "neoforge-26.1.2" = _xHcnr3Dp;
         "neoforge-26.2" = _uJBG8x8c;
+        "neoforge-26.4" = _I0xjjSq1;
         "pkg-0.6.1+26.1" = _JX3Uw3pT;
         "pkg-0.6.1+1.21.8" = _AcnOTlcL;
         "pkg-0.6.2+26.1" = _cGCn2LMg;
@@ -173,7 +199,11 @@ let
         "pkg-0.7.0+beta.4+26.3-neoforge" = _sdqQyzcc;
         "pkg-0.7.0+beta.4+26.4-snap-5-fabric" = _XBI0dmkz;
         "pkg-0.7.0+beta.4+26.4-rc-1-fabric" = _f2Kx9AqB;
-        "default" = _f2Kx9AqB;
+        "pkg-0.7.1+beta.1+26.3-fabric" = _wNkjqMbi;
+        "pkg-0.7.1+beta.1+26.3-neoforge" = _ad6dW3YZ;
+        "pkg-0.7.1+beta.1+26.4-fabric" = _iyi0CbQ7;
+        "pkg-0.7.1+beta.1+26.4-neoforge" = _I0xjjSq1;
+        "default" = _I0xjjSq1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animaticarefabricated";

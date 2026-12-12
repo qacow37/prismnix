@@ -481,6 +481,16 @@ let
             "file" = "SlimyBoyos-neoforge-26.3-26.3.1.jar";
             "hash" = "sha512-oK+LaqaAq1HcDXqFC8VVcRITX4pSmXP9PJV2E1x/9GuoJoGSiJghwghZFEVDtmnCd6feaZASNxV4RTzVLuVLEQ==";
         };
+        _D6AdGeFr = {
+            "id" = "D6AdGeFr";
+            "file" = "SlimyBoyos-fabric-26.4-26.4.1.jar";
+            "hash" = "sha512-jcmA6IfPRGuMJBZv/mP6H9YBlSSFVsTRzwHpLLRy+WIx8ayxWvwdeEfofH5puGjvNs7ssl76xgcB5fYmralMJA==";
+        };
+        _nGmSy8ip = {
+            "id" = "nGmSy8ip";
+            "file" = "SlimyBoyos-neoforge-26.4-26.4.1.jar";
+            "hash" = "sha512-6BMLeTlpwIVfQQk9KcsJXy57XqbC8OawSXjIHA3MJoqU6Yc2mWIU97xNjXAYskrQq5hAzVLKfuhalYoPuss3ng==";
+        };
     in {
         "OE07AA0K" = _OE07AA0K;
         "k5AcH5Lk" = _k5AcH5Lk;
@@ -578,6 +588,8 @@ let
         "pnLei2ik" = _pnLei2ik;
         "yHXZS7gV" = _yHXZS7gV;
         "H0q8PCFG" = _H0q8PCFG;
+        "D6AdGeFr" = _D6AdGeFr;
+        "nGmSy8ip" = _nGmSy8ip;
         "forge-1.12" = _OE07AA0K;
         "forge-1.12.1" = _OE07AA0K;
         "forge-1.12.2" = _OE07AA0K;
@@ -621,6 +633,7 @@ let
         "fabric-26.1.2" = _4raQtj7F;
         "fabric-26.2" = _pnLei2ik;
         "fabric-26.3" = _yHXZS7gV;
+        "fabric-26.4" = _D6AdGeFr;
         "neoforge-1.20.2" = _lRaqLM6h;
         "neoforge-1.20.5" = _XmuhAZCZ;
         "neoforge-1.20.6" = _QjG6kLA0;
@@ -640,6 +653,7 @@ let
         "neoforge-26.1.2" = _r2rE3SPW;
         "neoforge-26.2" = _wUNTXBhc;
         "neoforge-26.3" = _H0q8PCFG;
+        "neoforge-26.4" = _nGmSy8ip;
         "pkg-1.0.0" = _OE07AA0K;
         "pkg-2.0.0" = _k5AcH5Lk;
         "pkg-2.0.1" = _PZXVuNTi;
@@ -697,7 +711,8 @@ let
         "pkg-26.1.2.1" = _4raQtj7F;
         "pkg-26.2.1" = _pnLei2ik;
         "pkg-26.3.1" = _H0q8PCFG;
-        "default" = _H0q8PCFG;
+        "pkg-26.4.1" = _nGmSy8ip;
+        "default" = _nGmSy8ip;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "slimyboyos";

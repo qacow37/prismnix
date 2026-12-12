@@ -566,6 +566,16 @@ let
             "file" = "traverse-9.1.0-beta.1.jar";
             "hash" = "sha512-/fsktxST1lbmWC3Ij5eJJQs6w4c4JCbW+epX3Hij7UkzQnQgiVOVBqZO/iuDGncIITCt2UZvyoaUhq4p9FMaSQ==";
         };
+        _1gz1MBDC = {
+            "id" = "1gz1MBDC";
+            "file" = "traverse-9.0.4.jar";
+            "hash" = "sha512-45nn/u25kznebkz5BmwRDouDDL/uYeoNxdJVAFd9JJNAW/61jUkkNSVKXFv3cojR8NUEP8P4v7NjtlNK5LFoow==";
+        };
+        _N1tvwwN8 = {
+            "id" = "N1tvwwN8";
+            "file" = "traverse-9.1.0.jar";
+            "hash" = "sha512-RXt7SgmF8h+G5eT3Dev+YXYDOV8ro3z12TRAfecGTTfc7G+UpM8hjt3/sH8dn7dR6PpE5ZWBu83/dil5NtiWHQ==";
+        };
     in {
         "GBNQyNhJ" = _GBNQyNhJ;
         "kofyoIOe" = _kofyoIOe;
@@ -680,6 +690,8 @@ let
         "7leFysz9" = _7leFysz9;
         "IZQhhMAo" = _IZQhhMAo;
         "tOPsMZRR" = _tOPsMZRR;
+        "1gz1MBDC" = _1gz1MBDC;
+        "N1tvwwN8" = _N1tvwwN8;
         "fabric-1.16.4" = _kofyoIOe;
         "fabric-1.16.5" = _PkqvWn07;
         "fabric-1.17" = _UrpoezS5;
@@ -754,10 +766,10 @@ let
         "fabric-25w43a" = _y2UgH3hw;
         "fabric-25w45a" = _TL5DWquU;
         "fabric-1.21.11" = _B25TVxea;
-        "fabric-26.1" = _IZQhhMAo;
-        "fabric-26.1.1" = _IZQhhMAo;
-        "fabric-26.1.2" = _IZQhhMAo;
-        "fabric-26.2" = _tOPsMZRR;
+        "fabric-26.1" = _1gz1MBDC;
+        "fabric-26.1.1" = _1gz1MBDC;
+        "fabric-26.1.2" = _1gz1MBDC;
+        "fabric-26.2" = _N1tvwwN8;
         "quilt-1.20-pre2" = _XKDacpgq;
         "quilt-1.20-pre3" = _XKDacpgq;
         "quilt-1.20-pre4" = _XKDacpgq;
@@ -817,10 +829,10 @@ let
         "quilt-25w43a" = _y2UgH3hw;
         "quilt-25w45a" = _TL5DWquU;
         "quilt-1.21.11" = _B25TVxea;
-        "quilt-26.1" = _IZQhhMAo;
-        "quilt-26.1.1" = _IZQhhMAo;
-        "quilt-26.1.2" = _IZQhhMAo;
-        "quilt-26.2" = _tOPsMZRR;
+        "quilt-26.1" = _1gz1MBDC;
+        "quilt-26.1.1" = _1gz1MBDC;
+        "quilt-26.1.2" = _1gz1MBDC;
+        "quilt-26.2" = _N1tvwwN8;
         "pkg-3.3.0" = _GBNQyNhJ;
         "pkg-3.3.1" = _kofyoIOe;
         "pkg-3.3.2" = _3aLwT9Fp;
@@ -934,7 +946,9 @@ let
         "pkg-9.1.0-alpha.2" = _7leFysz9;
         "pkg-9.0.3" = _IZQhhMAo;
         "pkg-9.1.0-beta.1" = _tOPsMZRR;
-        "default" = _tOPsMZRR;
+        "pkg-9.0.4" = _1gz1MBDC;
+        "pkg-9.1.0" = _N1tvwwN8;
+        "default" = _N1tvwwN8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "traverse";

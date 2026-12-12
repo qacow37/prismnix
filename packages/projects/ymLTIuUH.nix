@@ -886,6 +886,21 @@ let
             "file" = "TARDIS-7.1.5-b923f7d924.jar";
             "hash" = "sha512-J3j86YX+1BOLPT66gHxQd6tKGczq9FGfxmGgjtGSk3Lh3R+8f08qQtZkTLgOX9EKQxB1k5njJFLy7lz27mtUGg==";
         };
+        _1Sdy0iNe = {
+            "id" = "1Sdy0iNe";
+            "file" = "TARDIS-7.2.0-bc17b8991f.jar";
+            "hash" = "sha512-5cG5QkXrgfKoQOLWD8TawP5hzhRTaSH+t1RRa4YJW+Rw6BSLFVn8r3BemRHKZpcwtG4ZFHRmn/XoSBAELKjKzg==";
+        };
+        _ZyLCpksP = {
+            "id" = "ZyLCpksP";
+            "file" = "TARDIS-7.2.0-b8321ba34f.jar";
+            "hash" = "sha512-D8/av0WUbwuqmv6WdMk7ulD8+lfOs0ZNgA79KerNHY2gs0SAqk18UfXUiMf+0NyRoPbNkWVXXejypAta32oXDw==";
+        };
+        _ttmOTxGh = {
+            "id" = "ttmOTxGh";
+            "file" = "TARDIS-7.2.0-b851ff5708.jar";
+            "hash" = "sha512-SfSmHY0chomENu4cdqDoJUcEs1i4MY/seUvcuQDmchhZkQCKPx7zOlUi+w/l2mE53aBdRcjO+DcjFkFYw5HQ4A==";
+        };
     in {
         "xQYwkd3l" = _xQYwkd3l;
         "cdnqF5er" = _cdnqF5er;
@@ -1064,6 +1079,9 @@ let
         "VH9at5MD" = _VH9at5MD;
         "wF3zAhN4" = _wF3zAhN4;
         "dfaF39xH" = _dfaF39xH;
+        "1Sdy0iNe" = _1Sdy0iNe;
+        "ZyLCpksP" = _ZyLCpksP;
+        "ttmOTxGh" = _ttmOTxGh;
         "paper-1.19.2" = _xQYwkd3l;
         "paper-1.19.3" = _cdnqF5er;
         "paper-1.19.4" = _QhnjXSdv;
@@ -1077,6 +1095,7 @@ let
         "paper-26.1.2" = _auFoDMAu;
         "paper-26.2" = _QY7sIDpt;
         "paper-26.3" = _dfaF39xH;
+        "paper-26.4" = _ttmOTxGh;
         "purpur-1.19.2" = _xQYwkd3l;
         "purpur-1.19.3" = _cdnqF5er;
         "purpur-1.19.4" = _QhnjXSdv;
@@ -1264,7 +1283,10 @@ let
         "pkg-7.1.5-bf807fe135" = _VH9at5MD;
         "pkg-7.1.5-b0bdec0c7f" = _wF3zAhN4;
         "pkg-7.1.5-b923f7d924" = _dfaF39xH;
-        "default" = _dfaF39xH;
+        "pkg-7.2.0-bc17b8991f" = _1Sdy0iNe;
+        "pkg-7.2.0-b8321ba34f" = _ZyLCpksP;
+        "pkg-7.2.0-b851ff5708" = _ttmOTxGh;
+        "default" = _ttmOTxGh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tardis";

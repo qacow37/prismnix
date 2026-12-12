@@ -281,6 +281,26 @@ let
             "file" = "showbiz-0.6.2-beta+1.21.1.jar";
             "hash" = "sha512-3gj3hn6SpKaMr1STDDY86KeiFz21w306+d2DMQgeVPDiIDmNEciMj15nNolMFpCdqYRX0W4rvlHqxWMDPGvbVw==";
         };
+        _k6s47GsN = {
+            "id" = "k6s47GsN";
+            "file" = "showbiz-0.6.3-beta+1.21.1.jar";
+            "hash" = "sha512-A84zHR3Kyz9MOFLby9yiAfsUl1xYdHliZ5HfE2w4lzaOcTfjrhrabd1MRrfdPP7FFn24yEtBLdMl3Nufd051iQ==";
+        };
+        _mH9Joelu = {
+            "id" = "mH9Joelu";
+            "file" = "showbiz-0.6.3-beta+1.21.1.jar";
+            "hash" = "sha512-A84zHR3Kyz9MOFLby9yiAfsUl1xYdHliZ5HfE2w4lzaOcTfjrhrabd1MRrfdPP7FFn24yEtBLdMl3Nufd051iQ==";
+        };
+        _elOUQvPq = {
+            "id" = "elOUQvPq";
+            "file" = "showbiz-0.6.4-beta+1.21.1.jar";
+            "hash" = "sha512-ZGJcTH/tUOehN9/UR+SWBQtnL+rH9FULmzeqquidg/+o5P29cTe+PnuG3bS/jqER6RLsTU9XIoo1VCCl2y43/Q==";
+        };
+        _SsKno12s = {
+            "id" = "SsKno12s";
+            "file" = "showbiz-0.6.4-beta+1.21.1.jar";
+            "hash" = "sha512-ZGJcTH/tUOehN9/UR+SWBQtnL+rH9FULmzeqquidg/+o5P29cTe+PnuG3bS/jqER6RLsTU9XIoo1VCCl2y43/Q==";
+        };
     in {
         "Z6u7ighZ" = _Z6u7ighZ;
         "L6ZYAfvu" = _L6ZYAfvu;
@@ -338,8 +358,12 @@ let
         "Ww7ZB6hY" = _Ww7ZB6hY;
         "diqZZ8g8" = _diqZZ8g8;
         "iBLTgJaL" = _iBLTgJaL;
-        "fabric-1.21.1" = _diqZZ8g8;
-        "neoforge-1.21.1" = _iBLTgJaL;
+        "k6s47GsN" = _k6s47GsN;
+        "mH9Joelu" = _mH9Joelu;
+        "elOUQvPq" = _elOUQvPq;
+        "SsKno12s" = _SsKno12s;
+        "fabric-1.21.1" = _elOUQvPq;
+        "neoforge-1.21.1" = _SsKno12s;
         "pkg-0.1.0-alpha+1.21.1" = _Z6u7ighZ;
         "pkg-0.1.1-alpha+1.21.1" = _L6ZYAfvu;
         "pkg-0.1.2-alpha+1.21.1" = _wCdw6SF8;
@@ -374,7 +398,9 @@ let
         "pkg-0.6.0-beta+1.21.1" = _a63mg9gZ;
         "pkg-0.6.1-beta+1.21.1" = _Ww7ZB6hY;
         "pkg-0.6.2-beta+1.21.1" = _iBLTgJaL;
-        "default" = _iBLTgJaL;
+        "pkg-0.6.3-beta+1.21.1" = _mH9Joelu;
+        "pkg-0.6.4-beta+1.21.1" = _SsKno12s;
+        "default" = _SsKno12s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "showbiz";

@@ -321,6 +321,16 @@ let
             "file" = "squidnoglitch-mc1.20.1-v20.1.0-forge.jar";
             "hash" = "sha512-zztESe/3yp4cmUUgO6Jcyu8YGUIxHrUAR7JMoFYkdE5YZaWFpnyXGE6DXUsFS28r/xPEmp4OhW2YyN1I/syknw==";
         };
+        _qFBsti4L = {
+            "id" = "qFBsti4L";
+            "file" = "squidnoglitch-mc26.4-v26.4.0-fabric.jar";
+            "hash" = "sha512-JlsF4vgSnSzJIUGe0v1CDpx3nQ5AchGXls3BFEdbLz00iG9D7f0+GSdN4Y/1gz89xbxmnFmZowaHqozUthGaLg==";
+        };
+        _7mLNGy74 = {
+            "id" = "7mLNGy74";
+            "file" = "squidnoglitch-mc26.4-v26.4.0-neoforge.jar";
+            "hash" = "sha512-SDMgE77TSSXN3hTKtLOfErQ6dv4Gwf5o3zyel32pQgmjTAPNqnvnzuDCSXNy9VX0w0YFu0nqWcXNaow+h43s6w==";
+        };
     in {
         "GvdB5pup" = _GvdB5pup;
         "TGw6CFX8" = _TGw6CFX8;
@@ -386,6 +396,8 @@ let
         "EhONQkzv" = _EhONQkzv;
         "VDmnCluq" = _VDmnCluq;
         "mUbVTSXn" = _mUbVTSXn;
+        "qFBsti4L" = _qFBsti4L;
+        "7mLNGy74" = _7mLNGy74;
         "forge-1.18.2" = _E856hFEp;
         "forge-1.19.2" = _pnbHX6J0;
         "forge-1.19.4" = _BTmggx6T;
@@ -418,6 +430,7 @@ let
         "fabric-26.1.2" = _mVw4wqLt;
         "fabric-26.2" = _WQNaKMcx;
         "fabric-26.3" = _cIg6mEZR;
+        "fabric-26.4" = _qFBsti4L;
         "quilt-1.18.2" = _PbtFEopu;
         "quilt-1.19.2" = _Rz7qucgM;
         "quilt-1.19.3" = _yx9nWyiA;
@@ -452,6 +465,7 @@ let
         "neoforge-26.1.2" = _OXYsEcYW;
         "neoforge-26.2" = _sTDoerB2;
         "neoforge-26.3" = _EhONQkzv;
+        "neoforge-26.4" = _7mLNGy74;
         "pkg-1.0.0-forge" = _vT3L1jKt;
         "pkg-1.0.0-fabric" = _ofnKg8J4;
         "pkg-1.0.1-forge" = _ISKPJhb6;
@@ -484,7 +498,9 @@ let
         "pkg-26.3.1-neoforge" = _EhONQkzv;
         "pkg-20.1.0-fabric" = _VDmnCluq;
         "pkg-20.1.0-forge" = _mUbVTSXn;
-        "default" = _mUbVTSXn;
+        "pkg-26.4.0-fabric" = _qFBsti4L;
+        "pkg-26.4.0-neoforge" = _7mLNGy74;
+        "default" = _7mLNGy74;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "squid-no-glitch";

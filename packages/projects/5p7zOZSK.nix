@@ -101,6 +101,11 @@ let
             "file" = "Old Vanilla Glint.zip";
             "hash" = "sha512-Yam72NeugKuvkioWwB3qjRcNYZd9KuLxL09GUlRCXzAmxmF3OWyBIctkM85qdzHebXZREKgu+I/d4bIhrXh89Q==";
         };
+        _5dJW2hJ0 = {
+            "id" = "5dJW2hJ0";
+            "file" = "Old Vanilla Glint 26.4.zip";
+            "hash" = "sha512-sayuAouOYxtr0GS9eyNFxQ+e1aY3excI8e1ttByuTHeQclg5OnXjbIiYDHoZW611EQ1hHre+zBhQk2CxvvqlMQ==";
+        };
     in {
         "lPwW5Dn5" = _lPwW5Dn5;
         "NhQYWkY0" = _NhQYWkY0;
@@ -122,6 +127,7 @@ let
         "OWzY3izD" = _OWzY3izD;
         "8VUzHszD" = _8VUzHszD;
         "4Z4gZonI" = _4Z4gZonI;
+        "5dJW2hJ0" = _5dJW2hJ0;
         "minecraft-1.19" = _lPwW5Dn5;
         "minecraft-1.19.1" = _NhQYWkY0;
         "minecraft-1.19.2" = _NhQYWkY0;
@@ -151,6 +157,7 @@ let
         "minecraft-26.1.2" = _bJsvYsjs;
         "minecraft-26.2" = _OWzY3izD;
         "minecraft-26.3" = _8VUzHszD;
+        "minecraft-26.4" = _5dJW2hJ0;
         "pkg-1.19" = _lPwW5Dn5;
         "pkg-1.19.1-1.19.2" = _NhQYWkY0;
         "pkg-1.19.3-1.19.4" = _AixdE33r;
@@ -171,7 +178,8 @@ let
         "pkg-26.2" = _OWzY3izD;
         "pkg-26.3" = _8VUzHszD;
         "pkg-1.21-1.21.11" = _4Z4gZonI;
-        "default" = _4Z4gZonI;
+        "pkg-26.4" = _5dJW2hJ0;
+        "default" = _5dJW2hJ0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-old-glint";

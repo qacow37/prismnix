@@ -411,6 +411,11 @@ let
             "file" = "hiddenrecipebook-26.3.0-6.0.jar";
             "hash" = "sha512-Zj9/Oymaoh4KpM/3SLqfNq7VezgC3vbVvnW+jqJoo055vJr/gjNs19oGhEU4UI+7vqTD0QCa9Z7H0O6ahPGU8g==";
         };
+        _zhtYEk9q = {
+            "id" = "zhtYEk9q";
+            "file" = "hiddenrecipebook-26.4.0-6.0.jar";
+            "hash" = "sha512-/uVAY1HdiZ1eeMnqC3RLRJ8dmJTKuFm/dl3V8FEFTQe29ZKZlA3GaI0gelavcxlINB8eoUo7HI0skWDzqrxsBw==";
+        };
     in {
         "nuBDWkqI" = _nuBDWkqI;
         "yjUXlxI4" = _yjUXlxI4;
@@ -494,6 +499,7 @@ let
         "6bxXZL8G" = _6bxXZL8G;
         "syzkFeJ5" = _syzkFeJ5;
         "PSZZwQv1" = _PSZZwQv1;
+        "zhtYEk9q" = _zhtYEk9q;
         "forge-1.16.5" = _6R68p8WS;
         "forge-1.18.2" = _aWrkTeF2;
         "forge-1.19.2" = _xfW7M3DG;
@@ -521,6 +527,7 @@ let
         "forge-26.1.2" = _syzkFeJ5;
         "forge-26.2" = _Cx2lFOgU;
         "forge-26.3" = _PSZZwQv1;
+        "forge-26.4" = _zhtYEk9q;
         "fabric-1.18.2" = _aWrkTeF2;
         "fabric-1.19.2" = _xfW7M3DG;
         "fabric-1.19.3" = _eGo81M2X;
@@ -549,6 +556,7 @@ let
         "fabric-26.1.2" = _syzkFeJ5;
         "fabric-26.2" = _Cx2lFOgU;
         "fabric-26.3" = _PSZZwQv1;
+        "fabric-26.4" = _zhtYEk9q;
         "quilt-1.18.2" = _aWrkTeF2;
         "quilt-1.19.2" = _xfW7M3DG;
         "quilt-1.19.3" = _eGo81M2X;
@@ -577,6 +585,7 @@ let
         "quilt-26.1.2" = _syzkFeJ5;
         "quilt-26.2" = _Cx2lFOgU;
         "quilt-26.3" = _PSZZwQv1;
+        "quilt-26.4" = _zhtYEk9q;
         "neoforge-1.20.2" = _JiAAfug0;
         "neoforge-1.20.1" = _tYU5MWJk;
         "neoforge-1.20.3" = _Y8ynDmB5;
@@ -600,6 +609,7 @@ let
         "neoforge-26.1.2" = _syzkFeJ5;
         "neoforge-26.2" = _Cx2lFOgU;
         "neoforge-26.3" = _PSZZwQv1;
+        "neoforge-26.4" = _zhtYEk9q;
         "pkg-1.16.5-2.3-forge" = _nuBDWkqI;
         "pkg-1.18.2-2.4-forge" = _yjUXlxI4;
         "pkg-1.19.2-2.5-forge" = _DsnVLBnk;
@@ -682,7 +692,8 @@ let
         "pkg-1.21.1-6.0-fabric+forge+neo" = _6bxXZL8G;
         "pkg-26.1.2-6.0-fabric+forge+neo" = _syzkFeJ5;
         "pkg-26.3.0-6.0-fabric+forge+neo" = _PSZZwQv1;
-        "default" = _PSZZwQv1;
+        "pkg-26.4.0-6.0-fabric+forge+neo" = _zhtYEk9q;
+        "default" = _zhtYEk9q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hidden-recipe-book";

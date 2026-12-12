@@ -281,6 +281,11 @@ let
             "file" = "dailyquests-26.3.0-5.0.jar";
             "hash" = "sha512-XcCWnWPhx1rfgsAVZ8zhHvlg5reltHHc3YkFnT8FjpUjYxlXZVxooNjc2YFWvc+iCJvVgoJs02cXlQSioJwXLQ==";
         };
+        _cLmYK5mG = {
+            "id" = "cLmYK5mG";
+            "file" = "dailyquests-26.4.0-5.0.jar";
+            "hash" = "sha512-6+waTQD4A4TKhkoNLiJdSxftmTknIbD+oLfwir5EHxg2yag1YgPbMN/JQMbspUUQSgvq0X5ZgsuPGGtnGw9oOA==";
+        };
     in {
         "9vmj8U5d" = _9vmj8U5d;
         "kfVcm4NN" = _kfVcm4NN;
@@ -338,6 +343,7 @@ let
         "PekATpEM" = _PekATpEM;
         "567yP92Q" = _567yP92Q;
         "kDsBbsz9" = _kDsBbsz9;
+        "cLmYK5mG" = _cLmYK5mG;
         "fabric-1.21" = _PekATpEM;
         "fabric-1.21.1" = _PekATpEM;
         "fabric-1.21.2" = _Rj6zVHPv;
@@ -356,6 +362,7 @@ let
         "fabric-26.2" = _vgK92YLu;
         "fabric-26.3" = _kDsBbsz9;
         "fabric-1.20.1" = _Zr2X9Ypp;
+        "fabric-26.4" = _cLmYK5mG;
         "forge-1.21" = _PekATpEM;
         "forge-1.21.1" = _PekATpEM;
         "forge-1.21.3" = _BLWPExTN;
@@ -373,6 +380,7 @@ let
         "forge-26.2" = _vgK92YLu;
         "forge-26.3" = _kDsBbsz9;
         "forge-1.20.1" = _Zr2X9Ypp;
+        "forge-26.4" = _cLmYK5mG;
         "neoforge-1.21" = _PekATpEM;
         "neoforge-1.21.1" = _PekATpEM;
         "neoforge-1.21.2" = _Rj6zVHPv;
@@ -391,6 +399,7 @@ let
         "neoforge-26.2" = _vgK92YLu;
         "neoforge-26.3" = _kDsBbsz9;
         "neoforge-1.20.1" = _Zr2X9Ypp;
+        "neoforge-26.4" = _cLmYK5mG;
         "quilt-1.21" = _PekATpEM;
         "quilt-1.21.1" = _PekATpEM;
         "quilt-1.21.2" = _Rj6zVHPv;
@@ -409,6 +418,7 @@ let
         "quilt-26.2" = _vgK92YLu;
         "quilt-26.3" = _kDsBbsz9;
         "quilt-1.20.1" = _Zr2X9Ypp;
+        "quilt-26.4" = _cLmYK5mG;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _9vmj8U5d;
         "pkg-1.21.1-1.1-fabric+forge+neo" = _kfVcm4NN;
         "pkg-1.21.1-1.2-fabric+forge+neo" = _aSdD9IZZ;
@@ -465,7 +475,8 @@ let
         "pkg-1.21.1-5.0-fabric+forge+neo" = _PekATpEM;
         "pkg-26.1.2-5.0-fabric+forge+neo" = _567yP92Q;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _kDsBbsz9;
-        "default" = _kDsBbsz9;
+        "pkg-26.4.0-5.0-fabric+forge+neo" = _cLmYK5mG;
+        "default" = _cLmYK5mG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "daily-quests";

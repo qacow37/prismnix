@@ -421,6 +421,11 @@ let
             "file" = "message-display-time-1.2.1-forge+1.20-srg.jar";
             "hash" = "sha512-wBlZP63F7xz+g8IcNr6Lh9FkCqiCB+iR2kx2BFNFjcW0RldHC8KL5/xhtVi+wMiZnK+8aa8rz5PtnYj+ZDWVmQ==";
         };
+        _qVH0EGnb = {
+            "id" = "qVH0EGnb";
+            "file" = "message-display-time-1.2.2+26.4.jar";
+            "hash" = "sha512-n0c36GQMR1i7WN/zmN2VZpsNQ7nlJjz73V1QrXCsIutVNxcPyOufo1OEDoo3XUfFwToAJR+EPOZ98HXKaedKEQ==";
+        };
     in {
         "4TK8RwsG" = _4TK8RwsG;
         "KO1sdcGg" = _KO1sdcGg;
@@ -506,6 +511,7 @@ let
         "svpyqFMp" = _svpyqFMp;
         "41xkSdf7" = _41xkSdf7;
         "lH6t4NFO" = _lH6t4NFO;
+        "qVH0EGnb" = _qVH0EGnb;
         "fabric-1.16.5" = _MgtSoQ5b;
         "fabric-21w03a" = _MgtSoQ5b;
         "fabric-21w05a" = _MgtSoQ5b;
@@ -796,6 +802,7 @@ let
         "fabric-26.1.2" = _UbYAr36m;
         "fabric-26.2-snapshot-1" = _UbYAr36m;
         "fabric-26.2" = _6Csym0qd;
+        "fabric-26.4" = _qVH0EGnb;
         "quilt-1.16.5" = _MgtSoQ5b;
         "quilt-21w03a" = _MgtSoQ5b;
         "quilt-21w05a" = _MgtSoQ5b;
@@ -1086,6 +1093,7 @@ let
         "quilt-26.1.2" = _UbYAr36m;
         "quilt-26.2-snapshot-1" = _UbYAr36m;
         "quilt-26.2" = _6Csym0qd;
+        "quilt-26.4" = _qVH0EGnb;
         "forge-1.16.5" = _hP2ZbZvz;
         "forge-1.17.1" = _kWmbQBSM;
         "forge-1.18" = _RLV72gNG;
@@ -1305,6 +1313,7 @@ let
         "forge-26.1.2" = _wzbaGDAZ;
         "forge-26.2-snapshot-1" = _wzbaGDAZ;
         "forge-26.2" = _svpyqFMp;
+        "forge-26.4" = _qVH0EGnb;
         "neoforge-1.21" = _lyXqpeMz;
         "neoforge-1.21.1-rc1" = _lyXqpeMz;
         "neoforge-1.21.1" = _lyXqpeMz;
@@ -1413,6 +1422,7 @@ let
         "neoforge-26.1.2" = _5jVBXO62;
         "neoforge-26.2-snapshot-1" = _5jVBXO62;
         "neoforge-26.2" = _41xkSdf7;
+        "neoforge-26.4" = _qVH0EGnb;
         "pkg-1.0" = _CWuLNDMx;
         "pkg-1.0.1" = _25TI4Sms;
         "pkg-1.0.2" = _Dy9Clpn5;
@@ -1448,7 +1458,8 @@ let
         "pkg-1.2.1-forge+26.2" = _svpyqFMp;
         "pkg-1.2.1-neoforge+26.2" = _41xkSdf7;
         "pkg-1.2.1-forge+1.20" = _lH6t4NFO;
-        "default" = _lH6t4NFO;
+        "pkg-1.2.2+26.4" = _qVH0EGnb;
+        "default" = _qVH0EGnb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "message-display-time";

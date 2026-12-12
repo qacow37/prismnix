@@ -751,6 +751,81 @@ let
             "file" = "BuildCraft-Community-Edition-8.0.33+26.3+fabric.jar";
             "hash" = "sha512-/mDS3bGcqQJ9WbDqGVbFTTwQ01x2rC2rHOrWcUOMfLOKIP/xFHS5tVq6EYuLo0VeMLvfl51jynhW3vd0TEBpgA==";
         };
+        _2Ky6Qee0 = {
+            "id" = "2Ky6Qee0";
+            "file" = "BuildCraft-Community-Edition-8.0.34+1.19.2+forge.jar";
+            "hash" = "sha512-Fo7pCrVIZy2wl0aX/o/XixNp7ZvGD/In3rKyY4In7/i5hulXTuVQuyxMm8RDTXzorZ2Ag0F8KeydBAGUTGtIJQ==";
+        };
+        _RKXBMB8o = {
+            "id" = "RKXBMB8o";
+            "file" = "BuildCraft-Community-Edition-8.0.34+1.20.1+forge.jar";
+            "hash" = "sha512-gbKSmXCaM7TJSxGCBK8BkswseSMmfrOHkCbgA6NSH4MTmC0r3K6d/flsIznVIJcnPsdlD2JEjarfyYhByx7Q1w==";
+        };
+        _6D3YzGOY = {
+            "id" = "6D3YzGOY";
+            "file" = "BuildCraft-Community-Edition-8.0.34+1.21.1+neoforge.jar";
+            "hash" = "sha512-FCvIJEjrbxXdCM6yX3mjoTVWIEBtRE5oNuNcq3rLuwMBFhvpi12jCp7buVyvm9eM7S+Xm62Bo+01tSvE0R9GNw==";
+        };
+        _NWWXfXyt = {
+            "id" = "NWWXfXyt";
+            "file" = "BuildCraft-Community-Edition-8.0.34+1.21.11+neoforge.jar";
+            "hash" = "sha512-A2lm4oP7GDwQslSHPXru+oW8s/gPqojYZ+VvLddwBLzeg7x6Zc1fMwhqDtLJD54tQRDotiWKX1lTAtAsPB374w==";
+        };
+        _oY53INjB = {
+            "id" = "oY53INjB";
+            "file" = "BuildCraft-Community-Edition-8.0.34+26.1.2+neoforge.jar";
+            "hash" = "sha512-PBGGUffe55Q1SMHvfc2vmqzprJx8EF6kf62P4NImS7qXhKKkUYrIJSwo8GU/0uJRuUfPP0Xudqsmu+YklElEIQ==";
+        };
+        _czVJzEtN = {
+            "id" = "czVJzEtN";
+            "file" = "BuildCraft-Community-Edition-8.0.34+26.2+neoforge.jar";
+            "hash" = "sha512-AZDan6jnCtXa3E7mA9R5EnNuqanp42/VU4z1yXYlDtXyiCkYkP7kX88sbu8/9P3jR07ZMKcTI8ppd6fhUctS2w==";
+        };
+        _t87X2A2G = {
+            "id" = "t87X2A2G";
+            "file" = "BuildCraft-Community-Edition-8.0.34+26.3+neoforge.jar";
+            "hash" = "sha512-O63DCHF9HS7NKRDl+kdrjb8eTBdkWzqRF7GXiv3c5nx+soTLmkv0Tet0aS9JRiSGt4QzL5GDaF6/mRBmAf0O4w==";
+        };
+        _JMDPynZC = {
+            "id" = "JMDPynZC";
+            "file" = "BuildCraft-Community-Edition-8.0.34+1.20.1+fabric.jar";
+            "hash" = "sha512-WjG0DCLnduhCw5yEvgdXX6qh9BWJKJfIGCkJCFnTqTBlQKEBRBd0q2AHSj5YKzrKySWZDfKfJ9lTFbvdLNKjaQ==";
+        };
+        _J0zTnQOX = {
+            "id" = "J0zTnQOX";
+            "file" = "BuildCraft-Community-Edition-8.0.34+1.21.1+fabric.jar";
+            "hash" = "sha512-AQ3FeNhzYZqVcU1TaN4d90v9ccmMj7gzQr+142JdPCCun4GCTq9OfEhgTrY9D1AyLQV7Xy0C0FqLjvqU3kJP/w==";
+        };
+        _BHBNWLMD = {
+            "id" = "BHBNWLMD";
+            "file" = "BuildCraft-Community-Edition-8.0.34+1.21.11+fabric.jar";
+            "hash" = "sha512-U0O75L+o+0lvaUyhYw/1IDlHRmRJim7Aj3uQrfwFMJnsJuMuX5ZbQYuVPtmRcSnPua0L3Cbl4kRMFKbBNet7cw==";
+        };
+        _3mzxAskO = {
+            "id" = "3mzxAskO";
+            "file" = "BuildCraft-Community-Edition-8.0.34+26.1.2+fabric.jar";
+            "hash" = "sha512-pyqPQmXm42U6MUHCm9NMtfbneD19OKRH7T6qf/iY+IbOyMxxDTn7Yx1w/PqgL1HgB07rgh8N5iw0COhYTDSdeg==";
+        };
+        _iEQsmqt2 = {
+            "id" = "iEQsmqt2";
+            "file" = "BuildCraft-Community-Edition-8.0.34+26.2+fabric.jar";
+            "hash" = "sha512-DaQJZ2Gt5m5SveBAy9T6KUUYAyRQQuOF7Z+4ddyWcM3ETsvtohFlTOEbEJoSNj/W92ac/EkeBtgSuvez01zlfw==";
+        };
+        _87FAUjk5 = {
+            "id" = "87FAUjk5";
+            "file" = "BuildCraft-Community-Edition-8.0.34+26.3+fabric.jar";
+            "hash" = "sha512-nXAhEzcBTdNuORgx/T13o+0TOgrD7yHJEnmtcJzs3w3klyyo5N/FmsdmbdaAduH1aW9MnCiihevJAJjPMsIxyA==";
+        };
+        _nK4PT8CW = {
+            "id" = "nK4PT8CW";
+            "file" = "BuildCraft-Community-Edition-8.0.34+26.4+neoforge.jar";
+            "hash" = "sha512-TOM9JEAYKhApKT1pAYBRnp92jQYO/3IjjJr3v53GOldGXXC5kvA0iXtX12n/dRTB2EszRUd44YVZq8cVhMoMpA==";
+        };
+        _SLcgm4fv = {
+            "id" = "SLcgm4fv";
+            "file" = "BuildCraft-Community-Edition-8.0.34+26.4+fabric.jar";
+            "hash" = "sha512-6fa7MWtgVKLMDPZNd950uvYLqxUuFc+Fw3D6MVbF1gRBnkH2/4Y23DT5S2/3IY02oh7AhgT0W96fIp0AGdTAzA==";
+        };
     in {
         "arK5zOLs" = _arK5zOLs;
         "LVF7ij7D" = _LVF7ij7D;
@@ -902,27 +977,45 @@ let
         "mHJXVTFT" = _mHJXVTFT;
         "NHz1tCzo" = _NHz1tCzo;
         "Sg0swO0r" = _Sg0swO0r;
-        "forge-1.19.2" = _WmBP7DQX;
-        "forge-1.20.1" = _yLecjFiS;
+        "2Ky6Qee0" = _2Ky6Qee0;
+        "RKXBMB8o" = _RKXBMB8o;
+        "6D3YzGOY" = _6D3YzGOY;
+        "NWWXfXyt" = _NWWXfXyt;
+        "oY53INjB" = _oY53INjB;
+        "czVJzEtN" = _czVJzEtN;
+        "t87X2A2G" = _t87X2A2G;
+        "JMDPynZC" = _JMDPynZC;
+        "J0zTnQOX" = _J0zTnQOX;
+        "BHBNWLMD" = _BHBNWLMD;
+        "3mzxAskO" = _3mzxAskO;
+        "iEQsmqt2" = _iEQsmqt2;
+        "87FAUjk5" = _87FAUjk5;
+        "nK4PT8CW" = _nK4PT8CW;
+        "SLcgm4fv" = _SLcgm4fv;
+        "forge-1.19.2" = _2Ky6Qee0;
+        "forge-1.20.1" = _RKXBMB8o;
         "forge-1.12.2" = _KvVY5NsF;
         "forge-1.21.1" = _elLX0gTO;
-        "neoforge-1.21.1" = _i8TAEV3c;
-        "neoforge-1.21.11" = _yVmJYSQg;
-        "neoforge-26.1.2" = _5LKS0gY7;
-        "neoforge-26.2" = _zQ2EqiMJ;
-        "neoforge-26.3" = _RQNWfBPH;
-        "fabric-26.3" = _Sg0swO0r;
-        "fabric-1.20.1" = _rvAvDiPk;
-        "fabric-1.21.1" = _kCKzJz5w;
-        "fabric-1.21.11" = _vPciurAr;
-        "fabric-26.1.2" = _mHJXVTFT;
-        "fabric-26.2" = _NHz1tCzo;
-        "quilt-26.3" = _Sg0swO0r;
-        "quilt-1.20.1" = _rvAvDiPk;
-        "quilt-1.21.1" = _kCKzJz5w;
-        "quilt-1.21.11" = _vPciurAr;
-        "quilt-26.1.2" = _mHJXVTFT;
-        "quilt-26.2" = _NHz1tCzo;
+        "neoforge-1.21.1" = _6D3YzGOY;
+        "neoforge-1.21.11" = _NWWXfXyt;
+        "neoforge-26.1.2" = _oY53INjB;
+        "neoforge-26.2" = _czVJzEtN;
+        "neoforge-26.3" = _t87X2A2G;
+        "neoforge-26.4" = _nK4PT8CW;
+        "fabric-26.3" = _87FAUjk5;
+        "fabric-1.20.1" = _JMDPynZC;
+        "fabric-1.21.1" = _J0zTnQOX;
+        "fabric-1.21.11" = _BHBNWLMD;
+        "fabric-26.1.2" = _3mzxAskO;
+        "fabric-26.2" = _iEQsmqt2;
+        "fabric-26.4" = _SLcgm4fv;
+        "quilt-26.3" = _87FAUjk5;
+        "quilt-1.20.1" = _JMDPynZC;
+        "quilt-1.21.1" = _J0zTnQOX;
+        "quilt-1.21.11" = _BHBNWLMD;
+        "quilt-26.1.2" = _3mzxAskO;
+        "quilt-26.2" = _iEQsmqt2;
+        "quilt-26.4" = _SLcgm4fv;
         "pkg-8.0+beta1+1.19.2" = _arK5zOLs;
         "pkg-8.0+beta2+1.19.2" = _LVF7ij7D;
         "pkg-8.0+beta3+1.19.2" = _bVWVJ4DD;
@@ -1073,7 +1166,22 @@ let
         "pkg-8.0.33+26.1.2+fabric" = _mHJXVTFT;
         "pkg-8.0.33+26.2+fabric" = _NHz1tCzo;
         "pkg-8.0.33+26.3+fabric" = _Sg0swO0r;
-        "default" = _Sg0swO0r;
+        "pkg-8.0.34+1.19.2+forge" = _2Ky6Qee0;
+        "pkg-8.0.34+1.20.1+forge" = _RKXBMB8o;
+        "pkg-8.0.34+1.21.1+neoforge" = _6D3YzGOY;
+        "pkg-8.0.34+1.21.11+neoforge" = _NWWXfXyt;
+        "pkg-8.0.34+26.1.2+neoforge" = _oY53INjB;
+        "pkg-8.0.34+26.2+neoforge" = _czVJzEtN;
+        "pkg-8.0.34+26.3+neoforge" = _t87X2A2G;
+        "pkg-8.0.34+1.20.1+fabric" = _JMDPynZC;
+        "pkg-8.0.34+1.21.1+fabric" = _J0zTnQOX;
+        "pkg-8.0.34+1.21.11+fabric" = _BHBNWLMD;
+        "pkg-8.0.34+26.1.2+fabric" = _3mzxAskO;
+        "pkg-8.0.34+26.2+fabric" = _iEQsmqt2;
+        "pkg-8.0.34+26.3+fabric" = _87FAUjk5;
+        "pkg-8.0.34+26.4+neoforge" = _nK4PT8CW;
+        "pkg-8.0.34+26.4+fabric" = _SLcgm4fv;
+        "default" = _SLcgm4fv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "buildcraft-community-edition";

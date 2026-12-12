@@ -8466,6 +8466,11 @@ let
             "file" = "CrashAssistant-neoforge-26.4-1.11.15.jar";
             "hash" = "sha512-BElsEVZss+QYZIyDFqEZtAej5ZHupjKDZpEKZBuQmi9Y4uxhz/gUWMQhhDB/xnkNRu97d5NWMzkEj2uva2rTfw==";
         };
+        _BQByAOvJ = {
+            "id" = "BQByAOvJ";
+            "file" = "CrashAssistant-forge-26.4-1.11.16.jar";
+            "hash" = "sha512-Nfps55NQe1iGYg9VS15ibFHXKE8x1LIC2YErj4gJON+Fn7/BuhJk1J4oaQSKaOrXNMBNxhMFty/oQ/dnypuFqQ==";
+        };
     in {
         "hWpStWXF" = _hWpStWXF;
         "xi5DzJ7q" = _xi5DzJ7q;
@@ -10160,6 +10165,7 @@ let
         "b1ry6azL" = _b1ry6azL;
         "3WIzMiZI" = _3WIzMiZI;
         "ZXy4GKNs" = _ZXy4GKNs;
+        "BQByAOvJ" = _BQByAOvJ;
         "fabric-1.19.2" = _lUVoOA8s;
         "fabric-1.19.3" = _lUVoOA8s;
         "fabric-1.19.4" = _lUVoOA8s;
@@ -10289,6 +10295,7 @@ let
         "forge-26.1.2" = _xZViEiHv;
         "forge-26.2" = _yukIZT32;
         "forge-26.3" = _yukIZT32;
+        "forge-26.4" = _BQByAOvJ;
         "neoforge-1.19.2" = _1UfKorj6;
         "neoforge-1.19.3" = _1UfKorj6;
         "neoforge-1.19.4" = _1UfKorj6;
@@ -10554,7 +10561,8 @@ let
         "pkg-1.11.13" = _euJz5yPX;
         "pkg-1.11.14" = _b1ry6azL;
         "pkg-1.11.15" = _ZXy4GKNs;
-        "default" = _ZXy4GKNs;
+        "pkg-1.11.16" = _BQByAOvJ;
+        "default" = _BQByAOvJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crash-assistant";

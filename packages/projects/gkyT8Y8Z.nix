@@ -256,6 +256,16 @@ let
             "file" = "physicsswapping-neoforge-1.4.0+26.3.jar";
             "hash" = "sha512-Cvt4CBqfX7pslSGtznBGCaHDpeig6U2wS5GzF3lzyOVDyVeUxwCVQYqg7d9KaXhzixQM8U43yxixtefg0kvM1w==";
         };
+        _qpyvO3iB = {
+            "id" = "qpyvO3iB";
+            "file" = "physicsswapping-fabric-1.5.0+26.4.jar";
+            "hash" = "sha512-9DdeQT749gCuUWfipoNVmxCF+W2+VFOu+kJjaDa6cdpgTRvhg9H70mhnHPeoP19RL4VbbYzSk8J3DjEWufc2BA==";
+        };
+        _V7AqviKq = {
+            "id" = "V7AqviKq";
+            "file" = "physicsswapping-neoforge-1.5.0+26.4.jar";
+            "hash" = "sha512-iqQTTSX0TgOXmT1gcMRU7uJI71PW9o0xUCE4X2fEYtlbh+Q5cZSclKSci+m3ViarwzlqT4zhwfsIeRPNGE0pvg==";
+        };
     in {
         "LwfUxv67" = _LwfUxv67;
         "fQtT9hOw" = _fQtT9hOw;
@@ -308,6 +318,8 @@ let
         "OVAETWMH" = _OVAETWMH;
         "okAmu7bH" = _okAmu7bH;
         "c7xHSxTI" = _c7xHSxTI;
+        "qpyvO3iB" = _qpyvO3iB;
+        "V7AqviKq" = _V7AqviKq;
         "fabric-1.20" = _6LoIYk7V;
         "fabric-1.20.1" = _8jFGAWm7;
         "fabric-1.21.1" = _mKJ2wMVq;
@@ -318,6 +330,7 @@ let
         "fabric-26.2" = _2UdQ4wue;
         "fabric-1.21" = _iQDgGJfw;
         "fabric-26.3" = _okAmu7bH;
+        "fabric-26.4" = _qpyvO3iB;
         "neoforge-1.21.1" = _EHabYlHN;
         "neoforge-1.21.11" = _XwVKpk5F;
         "neoforge-26.1" = _VsLvduP8;
@@ -325,6 +338,7 @@ let
         "neoforge-26.1.2" = _VsLvduP8;
         "neoforge-26.2" = _OVAETWMH;
         "neoforge-26.3" = _c7xHSxTI;
+        "neoforge-26.4" = _V7AqviKq;
         "pkg-1.0.0" = _K9ivYTVK;
         "pkg-1.0.1" = _x6wUHhsu;
         "pkg-1.0.2" = _WPIuP4M5;
@@ -332,7 +346,8 @@ let
         "pkg-1.2.0" = _ilzNC5f1;
         "pkg-1.3.0" = _3qGGmCFs;
         "pkg-1.4.0" = _c7xHSxTI;
-        "default" = _c7xHSxTI;
+        "pkg-1.5.0" = _V7AqviKq;
+        "default" = _V7AqviKq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "physics-swapping";

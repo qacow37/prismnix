@@ -331,6 +331,46 @@ let
             "file" = "cadeditor-paper-26.3-0.100.3.jar";
             "hash" = "sha512-IKU3/swLq6h+uCIKN774AwWvuMXDwSzDcJNwTTBvB+SouYn9vrFUUbWNLIY5gz7QwClXs9MYwR/CcKa0ALlR2A==";
         };
+        _Wge9stuj = {
+            "id" = "Wge9stuj";
+            "file" = "cadeditor-fabric-26.1.2-0.101.1.jar";
+            "hash" = "sha512-GnCHL6guYlL0AituXSvvYmKswhM8s54QqnkGgsspdpvO4Kh7Dd9aKIfTauC/z5zz2fK6P7Fjsu4qfhWRzl8YlQ==";
+        };
+        _E2w3iE0G = {
+            "id" = "E2w3iE0G";
+            "file" = "cadeditor-fabric-26.2-0.101.1.jar";
+            "hash" = "sha512-xPZe2+37H0SBMrkchADh7r0xFpLN9hgoeNzLh0QEGtVgnZJO1SWjG1/zT4jM+EIeMCHJMkcVyNsGvPAEM18zaA==";
+        };
+        _JQtDPd0G = {
+            "id" = "JQtDPd0G";
+            "file" = "cadeditor-fabric-26.3-0.101.1.jar";
+            "hash" = "sha512-fX9FPR4gU1FBlvj4FDj1KvQLD/rhgvwe7RNf1aQYKWuRBKV7hPmqFddfSm7PAHX/awzLKXYUJnfjmMnYoOa1vA==";
+        };
+        _K73gy1pm = {
+            "id" = "K73gy1pm";
+            "file" = "cadeditor-fabric-26.4-0.101.1.jar";
+            "hash" = "sha512-z+iHfDaddFhe2RuFVjRG+1KwYn9UxYfaOKh2tjhJnSN/1/+8l7gsFNKlzH2p5Ltmq21Ozre23lR9yybITMA7IA==";
+        };
+        _8rDUqndj = {
+            "id" = "8rDUqndj";
+            "file" = "cadeditor-neoforge-26.1.2-0.101.1.jar";
+            "hash" = "sha512-E3ih1tfKRE8iDr1Wq/x/HSvIdmtUNJiVmwxELfnHoVZIwUmByj1ky1PB8yzMuXj1mJza/eTFhxIweofDzUrZtw==";
+        };
+        _StbscyG8 = {
+            "id" = "StbscyG8";
+            "file" = "cadeditor-neoforge-26.2-0.101.1.jar";
+            "hash" = "sha512-ZUYCyE3BacmADCiyJNIY5M6uZHO2TNo4yEo/8p6305XKu4hjufV7warwL39JslkcW6NFks3PgPwMFm7/js5PPQ==";
+        };
+        _BUhma4B9 = {
+            "id" = "BUhma4B9";
+            "file" = "cadeditor-neoforge-26.3-0.101.1.jar";
+            "hash" = "sha512-s0RZIO+QohmBiccfs0liESZ+bDq4f3FqckReM72PKQqz6LVtsz71IOEHdj/CNeV1PqdcWvCpOUdLX4iMnYv61g==";
+        };
+        _g26ewReF = {
+            "id" = "g26ewReF";
+            "file" = "cadeditor-neoforge-26.4-0.101.1.jar";
+            "hash" = "sha512-zvxzsIq4NOXgcPwic/G7TlEzWkd1ozLxqJMwy44jPEYYhqDYUAyium1LmI+qrxssz0aPlT2tuuBbeZHBISfZIw==";
+        };
     in {
         "zgw1MiTE" = _zgw1MiTE;
         "9FbPXuRY" = _9FbPXuRY;
@@ -398,24 +438,34 @@ let
         "5sCB6aos" = _5sCB6aos;
         "rpSL4URZ" = _rpSL4URZ;
         "peiOSEkw" = _peiOSEkw;
+        "Wge9stuj" = _Wge9stuj;
+        "E2w3iE0G" = _E2w3iE0G;
+        "JQtDPd0G" = _JQtDPd0G;
+        "K73gy1pm" = _K73gy1pm;
+        "8rDUqndj" = _8rDUqndj;
+        "StbscyG8" = _StbscyG8;
+        "BUhma4B9" = _BUhma4B9;
+        "g26ewReF" = _g26ewReF;
         "neoforge-1.21.1" = _5qgNO9fQ;
         "neoforge-1.21.4" = _LAjRGLSU;
         "neoforge-1.21.8" = _M06idNsk;
         "neoforge-1.21.10" = _OkRoN18G;
         "neoforge-1.21.11" = _leIdR9aF;
         "neoforge-26.1" = _AjuZ6AO4;
-        "neoforge-26.1.2" = _IHaWzGx8;
-        "neoforge-26.2" = _rwhfFota;
-        "neoforge-26.3" = _bqdxh84b;
+        "neoforge-26.1.2" = _8rDUqndj;
+        "neoforge-26.2" = _StbscyG8;
+        "neoforge-26.3" = _BUhma4B9;
+        "neoforge-26.4" = _g26ewReF;
         "fabric-1.21.1" = _9zFqxgjW;
         "fabric-1.21.4" = _kBKQnT6q;
         "fabric-1.21.8" = _qEE09Gml;
         "fabric-1.21.10" = _O3RUYiPM;
         "fabric-1.21.11" = _ddluRldu;
         "fabric-26.1" = _GDY5dqHs;
-        "fabric-26.1.2" = _tJGpzdqt;
-        "fabric-26.2" = _erEIXDx6;
-        "fabric-26.3" = _A6ckHtuZ;
+        "fabric-26.1.2" = _Wge9stuj;
+        "fabric-26.2" = _E2w3iE0G;
+        "fabric-26.3" = _JQtDPd0G;
+        "fabric-26.4" = _K73gy1pm;
         "forge-1.21.11" = _leIdR9aF;
         "paper-26.1.2" = _5sCB6aos;
         "paper-26.2" = _rpSL4URZ;
@@ -460,7 +510,15 @@ let
         "pkg-0.100.3+paper-26.1.2" = _5sCB6aos;
         "pkg-0.100.3+paper-26.2" = _rpSL4URZ;
         "pkg-0.100.3+paper-26.3" = _peiOSEkw;
-        "default" = _peiOSEkw;
+        "pkg-0.101.1+fabric-26.1.2" = _Wge9stuj;
+        "pkg-0.101.1+fabric-26.2" = _E2w3iE0G;
+        "pkg-0.101.1+fabric-26.3" = _JQtDPd0G;
+        "pkg-0.101.1+fabric-26.4" = _K73gy1pm;
+        "pkg-0.101.1+neoforge-26.1.2" = _8rDUqndj;
+        "pkg-0.101.1+neoforge-26.2" = _StbscyG8;
+        "pkg-0.101.1+neoforge-26.3" = _BUhma4B9;
+        "pkg-0.101.1+neoforge-26.4" = _g26ewReF;
+        "default" = _g26ewReF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cad-editor";

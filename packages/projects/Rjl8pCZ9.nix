@@ -306,6 +306,11 @@ let
             "file" = "edibles-26.1.2-4.6.jar";
             "hash" = "sha512-eJdjjNgK4u8YmsyyuGt3fPInGL4YUsiGpR4LV9c4gAqFDrKZiMXWDZwDeKbfSbD1ozQJGZW/bFGXJIyR5sWeIA==";
         };
+        _eGYjvNBW = {
+            "id" = "eGYjvNBW";
+            "file" = "edibles-26.4.0-4.6.jar";
+            "hash" = "sha512-Vx5X8VKgk9jx00tYanmwX7rIjWh7/6CSGGRZUS0RHoEK5UU9jLU1Vw6yIQMLouDGSHlec+8Os8y5qcyihEYEcQ==";
+        };
     in {
         "lutN4uP0" = _lutN4uP0;
         "70nyxlos" = _70nyxlos;
@@ -368,6 +373,7 @@ let
         "RnbPTbsv" = _RnbPTbsv;
         "NfuBmsMf" = _NfuBmsMf;
         "g5BYi0Y2" = _g5BYi0Y2;
+        "eGYjvNBW" = _eGYjvNBW;
         "fabric-1.16.5" = _UPkevIOJ;
         "fabric-1.18.2" = _6TObxulB;
         "fabric-1.19.2" = _r5XRUIKb;
@@ -397,6 +403,7 @@ let
         "fabric-26.1.2" = _g5BYi0Y2;
         "fabric-26.2" = _RnbPTbsv;
         "fabric-26.3" = _NfuBmsMf;
+        "fabric-26.4" = _eGYjvNBW;
         "forge-1.16.5" = _RtPvKtxU;
         "forge-1.18.2" = _6TObxulB;
         "forge-1.19.2" = _r5XRUIKb;
@@ -424,6 +431,7 @@ let
         "forge-26.1.2" = _g5BYi0Y2;
         "forge-26.2" = _RnbPTbsv;
         "forge-26.3" = _NfuBmsMf;
+        "forge-26.4" = _eGYjvNBW;
         "quilt-1.18.2" = _6TObxulB;
         "quilt-1.19.2" = _r5XRUIKb;
         "quilt-1.19.3" = _e12SrC1F;
@@ -452,6 +460,7 @@ let
         "quilt-26.1.2" = _g5BYi0Y2;
         "quilt-26.2" = _RnbPTbsv;
         "quilt-26.3" = _NfuBmsMf;
+        "quilt-26.4" = _eGYjvNBW;
         "neoforge-1.20.2" = _HkUdYb1N;
         "neoforge-1.20.1" = _csPMiqr8;
         "neoforge-1.20.3" = _es3kqdoA;
@@ -475,6 +484,7 @@ let
         "neoforge-26.1.2" = _g5BYi0Y2;
         "neoforge-26.2" = _RnbPTbsv;
         "neoforge-26.3" = _NfuBmsMf;
+        "neoforge-26.4" = _eGYjvNBW;
         "pkg-1.16.5-2.8-fabric" = _lutN4uP0;
         "pkg-1.18.2-2.8-fabric" = _70nyxlos;
         "pkg-1.19.2-2.9-fabric" = _PXN7aBCY;
@@ -536,7 +546,8 @@ let
         "pkg-26.2.0-4.6-fabric+forge+neo" = _RnbPTbsv;
         "pkg-26.3.0-4.6-fabric+forge+neo" = _NfuBmsMf;
         "pkg-26.1.2-4.6-fabric+forge+neo" = _g5BYi0Y2;
-        "default" = _g5BYi0Y2;
+        "pkg-26.4.0-4.6-fabric+forge+neo" = _eGYjvNBW;
+        "default" = _eGYjvNBW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "edibles";

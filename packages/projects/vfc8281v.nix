@@ -141,6 +141,16 @@ let
             "file" = "synchromachine-fabric-1.9.0.jar";
             "hash" = "sha512-pDBFJlxKyvW73Dg5GxNyS8GIbr4MoIlqbPW0hdKgnFRW71e5+aSZCBosG+fjZ98jomsJZCfgcYNyiEoZWBzjtg==";
         };
+        _C1aoSpju = {
+            "id" = "C1aoSpju";
+            "file" = "synchromachine-fabric-1.9.1.jar";
+            "hash" = "sha512-YIvkrzdvLR1POPGtb/Kl0xKHtXPQZ6/ATKSK/sQG9H5pOlwXg1MVYGko59H6RrDP/1w4lWjYAmG8QcZqhgR/ww==";
+        };
+        _d9e7pWya = {
+            "id" = "d9e7pWya";
+            "file" = "synchromachine-neoforge-1.9.1.jar";
+            "hash" = "sha512-5pJuWnh5e+M2RkqT0vvgTNR/N0amxor2sE+0ihGPAd2H28VlprgrWspK1jeRMMuYTZJQ6ovfPuAXOKicqxmPbw==";
+        };
     in {
         "DgkM2FcH" = _DgkM2FcH;
         "ZH1YM36R" = _ZH1YM36R;
@@ -170,8 +180,10 @@ let
         "Dac2vPzK" = _Dac2vPzK;
         "DIs6Ir3S" = _DIs6Ir3S;
         "Io2Eytm4" = _Io2Eytm4;
-        "fabric-1.21.1" = _Io2Eytm4;
-        "neoforge-1.21.1" = _DIs6Ir3S;
+        "C1aoSpju" = _C1aoSpju;
+        "d9e7pWya" = _d9e7pWya;
+        "fabric-1.21.1" = _C1aoSpju;
+        "neoforge-1.21.1" = _d9e7pWya;
         "pkg-1.0.0" = _DgkM2FcH;
         "pkg-1.0.1" = _ZH1YM36R;
         "pkg-1.0.2" = _rUuwUFTU;
@@ -191,7 +203,8 @@ let
         "pkg-1.8.1" = _cylQlkm7;
         "pkg-1.8.2" = _Dac2vPzK;
         "pkg-1.9.0" = _Io2Eytm4;
-        "default" = _Io2Eytm4;
+        "pkg-1.9.1" = _d9e7pWya;
+        "default" = _d9e7pWya;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-synchro-machine";

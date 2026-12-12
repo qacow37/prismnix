@@ -511,6 +511,11 @@ let
             "file" = "Discord-MC-Chat-3.0.0-beta.3.jar";
             "hash" = "sha512-3EuYl+vlqZ4u605qKqdKEFUYSksH0q4dBzo//iAsDGJT3e+/visLu+/+/ubOF+x4zLwcAsaIGTaahw1VNXMkKA==";
         };
+        _xgR3xGQw = {
+            "id" = "xgR3xGQw";
+            "file" = "Discord-MC-Chat-2.7.1.jar";
+            "hash" = "sha512-v+4p6cXsODg9H3wJ4dxs2xt4L9Lg4HT3Ou6iBGTpnu1TEkU4FuI8aZPvM9UReCkYg3SY3hhqi9h2yBJVOKs81g==";
+        };
     in {
         "5FmpOTie" = _5FmpOTie;
         "WJLcJX69" = _WJLcJX69;
@@ -614,6 +619,7 @@ let
         "c5iLOOdK" = _c5iLOOdK;
         "49RyYYsL" = _49RyYYsL;
         "JQiiOSl4" = _JQiiOSl4;
+        "xgR3xGQw" = _xgR3xGQw;
         "fabric-1.16.4" = _aWxpt7iY;
         "fabric-1.16.5" = _aWxpt7iY;
         "fabric-1.17" = _aWxpt7iY;
@@ -652,6 +658,7 @@ let
         "fabric-26.1.2" = _c5iLOOdK;
         "fabric-26.2" = _c5iLOOdK;
         "fabric-26.3" = _JQiiOSl4;
+        "fabric-26.4" = _xgR3xGQw;
         "quilt-1.14.4" = _aWxpt7iY;
         "quilt-1.15.2" = _aWxpt7iY;
         "quilt-1.16.4" = _aWxpt7iY;
@@ -690,6 +697,7 @@ let
         "quilt-26.1.2" = _c5iLOOdK;
         "quilt-26.2" = _c5iLOOdK;
         "quilt-26.3" = _JQiiOSl4;
+        "quilt-26.4" = _xgR3xGQw;
         "pkg-1.5.3" = _5FmpOTie;
         "pkg-1.6.0" = _WJLcJX69;
         "pkg-1.7.0" = _qUoVndXC;
@@ -792,7 +800,8 @@ let
         "pkg-3.0.0-beta.2" = _c5iLOOdK;
         "pkg-2.7.1-compat.3" = _49RyYYsL;
         "pkg-3.0.0-beta.3" = _JQiiOSl4;
-        "default" = _JQiiOSl4;
+        "pkg-2.7.1-compat.4" = _xgR3xGQw;
+        "default" = _xgR3xGQw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "discord-mc-chat";

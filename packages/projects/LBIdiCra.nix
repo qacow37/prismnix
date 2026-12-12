@@ -771,6 +771,11 @@ let
             "file" = "customizedtridents-NEOFORGE-1.3.0-26.4.jar";
             "hash" = "sha512-MF+/PgHMZP8Mijy91ZxrUHZh1PCm6nThZloh8G/0liCSd3CeV4aYcbyicDJZry/gjoewLrav0L+jHz+dfWtnyA==";
         };
+        _zQpdTu5b = {
+            "id" = "zQpdTu5b";
+            "file" = "customizedtridents-FORGE-1.3.0-26.4.jar";
+            "hash" = "sha512-AtaOwd1jgocKWy+wBfZuvkJ8PHk5jhtsi6WofmbAe8X3/v0sNjB9MxyD5dRx5RmSWyMNbc18HWnvgsssVxDo7Q==";
+        };
     in {
         "BcLLZAfv" = _BcLLZAfv;
         "22yR6214" = _22yR6214;
@@ -926,6 +931,7 @@ let
         "TnbnAmFT" = _TnbnAmFT;
         "qku7rjik" = _qku7rjik;
         "e0s0J6Hm" = _e0s0J6Hm;
+        "zQpdTu5b" = _zQpdTu5b;
         "fabric-1.15.2" = _BcLLZAfv;
         "fabric-1.16.2" = _53tLJ0e0;
         "fabric-1.16.3" = _Ivy3R7Mh;
@@ -986,6 +992,7 @@ let
         "forge-26.1" = _zHfj9kjt;
         "forge-26.2" = _4ZQNymzQ;
         "forge-26.3" = _9wQXfL40;
+        "forge-26.4" = _zQpdTu5b;
         "quilt-1.21" = _fBzeTboK;
         "quilt-1.21.1" = _FCOvGAGZ;
         "quilt-1.21.4" = _XLdu4WTN;
@@ -1135,7 +1142,8 @@ let
         "pkg-1.3.0+neoforge-26.2" = _TnbnAmFT;
         "pkg-1.3.0+neoforge-26.3" = _qku7rjik;
         "pkg-1.3.0+neoforge-26.4" = _e0s0J6Hm;
-        "default" = _e0s0J6Hm;
+        "pkg-1.3.0+forge-26.4" = _zQpdTu5b;
+        "default" = _zQpdTu5b;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "customized-tridents";

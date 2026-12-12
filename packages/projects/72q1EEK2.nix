@@ -466,6 +466,21 @@ let
             "file" = "simplehammers-neoforge-26.3-1.0.6.jar";
             "hash" = "sha512-MIt/IyM+ykEWrtgAYVrMFce76ao8PrP8NylFe4CrRqunBzOfMFwlV5knRczcIaD6Hsu9uYJakY27PXxr64i+ig==";
         };
+        _XVVBVAzD = {
+            "id" = "XVVBVAzD";
+            "file" = "simplehammers-fabric-26.4-1.0.6.jar";
+            "hash" = "sha512-WLtvxsSmdcpEz+jbhv2FZ7nEqz/RKDuGGp0TU/E/aADpqZMdS1nkJUV4udIo8uYI5NSHFVfFbzj46nowl4cSQA==";
+        };
+        _oAjUM0cg = {
+            "id" = "oAjUM0cg";
+            "file" = "simplehammers-forge-26.4-1.0.6.jar";
+            "hash" = "sha512-rk/i1wBdm7a8Jed7tfTvspNattgmzsQCTxrSFrL1RHv4HaExNJjuw7mxDw0uQMZQYabvLnbloZcSfR4LB5QaWQ==";
+        };
+        _HLXQriJ8 = {
+            "id" = "HLXQriJ8";
+            "file" = "simplehammers-neoforge-26.4-1.0.6.jar";
+            "hash" = "sha512-4yCeB9vOAFXV+1gKOBbTQdFSeVCtiG/+ts3L4+f6RPayu9uau3VOEflUHNQgToL8vzwgGjDMwSijPReuXMMqrA==";
+        };
     in {
         "HYGibQXt" = _HYGibQXt;
         "L5gtO6t4" = _L5gtO6t4;
@@ -560,6 +575,9 @@ let
         "dJ9Po1q8" = _dJ9Po1q8;
         "1bdjorXy" = _1bdjorXy;
         "bTZP7aGI" = _bTZP7aGI;
+        "XVVBVAzD" = _XVVBVAzD;
+        "oAjUM0cg" = _oAjUM0cg;
+        "HLXQriJ8" = _HLXQriJ8;
         "fabric-1.20.1" = _DrKAgmjc;
         "fabric-1.20.4" = _jz1YM70f;
         "fabric-1.20.6" = _venApDoN;
@@ -574,6 +592,7 @@ let
         "fabric-26.1.2" = _ugkFVOpw;
         "fabric-26.2" = _2XPkvgQ3;
         "fabric-26.3" = _9uh2WaTN;
+        "fabric-26.4" = _XVVBVAzD;
         "forge-1.20.1" = _Cf4fsQKv;
         "forge-1.21.1" = _FTWnzENW;
         "forge-1.21.11" = _897hTzRE;
@@ -582,6 +601,7 @@ let
         "forge-26.1.2" = _ikLAPw3Q;
         "forge-26.2" = _AlxiNSW8;
         "forge-26.3" = _OYkBLTW9;
+        "forge-26.4" = _oAjUM0cg;
         "neoforge-1.21.1" = _8jPShOTg;
         "neoforge-1.21.11" = _fQM9vKN5;
         "neoforge-26.1" = _GzE6kz8H;
@@ -589,14 +609,15 @@ let
         "neoforge-26.1.2" = _dJ9Po1q8;
         "neoforge-26.2" = _1bdjorXy;
         "neoforge-26.3" = _bTZP7aGI;
+        "neoforge-26.4" = _HLXQriJ8;
         "pkg-v1.0.0" = _5SuWs2Ba;
         "pkg-v1.0.1" = _QZgGoIW4;
         "pkg-v1.0.2" = _NpKQ7aWb;
         "pkg-v1.0.3" = _hGeZvEmo;
         "pkg-v1.0.4" = _gQPTx6v9;
         "pkg-v1.0.5" = _VR7XFerD;
-        "pkg-v1.0.6" = _bTZP7aGI;
-        "default" = _bTZP7aGI;
+        "pkg-v1.0.6" = _HLXQriJ8;
+        "default" = _HLXQriJ8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplehammers";

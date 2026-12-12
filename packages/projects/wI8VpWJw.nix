@@ -611,6 +611,11 @@ let
             "file" = "minebackup-neoforge-26.1-4.0.1.jar";
             "hash" = "sha512-+j5D8DaFlPP1FoLFbKjegHK05Efe8852clXgZEopt9yCthl19D14PKfgTPfSOoZtsUBEzFYgNLezym1eaSv+tg==";
         };
+        _5MM74YUH = {
+            "id" = "5MM74YUH";
+            "file" = "minebackup-fabric-26.4-4.0.1.jar";
+            "hash" = "sha512-V/oI3VmplRM6xUN9H0FYyB+WyHiMjv43sjppfHjBjbXXt0QmBn87KM5RGiT6CCrH+9f74sDTMBiQ/dv0JCNmOg==";
+        };
     in {
         "tdlWoz0C" = _tdlWoz0C;
         "iTIdRrwI" = _iTIdRrwI;
@@ -734,6 +739,7 @@ let
         "cXCBDjCY" = _cXCBDjCY;
         "zePgbEG0" = _zePgbEG0;
         "HMA146aL" = _HMA146aL;
+        "5MM74YUH" = _5MM74YUH;
         "neoforge-1.21.1" = _zePgbEG0;
         "neoforge-1.21.2" = _zePgbEG0;
         "neoforge-1.21.3" = _zePgbEG0;
@@ -789,6 +795,7 @@ let
         "fabric-26.1.2" = _bvnpacmh;
         "fabric-26.2" = _lmDvMOka;
         "fabric-26.3" = _liAS7DR5;
+        "fabric-26.4" = _5MM74YUH;
         "pkg-0.0.5" = _UzXF8CRH;
         "pkg-0.1.0" = _SG4qiKXj;
         "pkg-0.2.0" = _FdztSh9Q;
@@ -810,8 +817,8 @@ let
         "pkg-3.4.0" = _ng16exL7;
         "pkg-3.4.1" = _itWJI9pC;
         "pkg-4.0.0" = _g5vDtYFm;
-        "pkg-4.0.1" = _HMA146aL;
-        "default" = _HMA146aL;
+        "pkg-4.0.1" = _5MM74YUH;
+        "default" = _5MM74YUH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minebackup";

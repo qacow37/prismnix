@@ -21,11 +21,17 @@ let
             "file" = "3D Rail.zip";
             "hash" = "sha512-Rk7udFVrighjfWn1XQFpqr0Iw5jLo3t5Ee2O39WfcKuAE33yh8X6C25LY62kJgpd4+V2ecUaREenpkd8PGTL0g==";
         };
+        _o02D3Veb = {
+            "id" = "o02D3Veb";
+            "file" = "3D Rail.zip";
+            "hash" = "sha512-1uPvOvOTTfMP7/8DJDP8Qqy2FAsm/FZLbfG2wz0VVli63KUnepdEiNdjW3hRQkScQ1j2W6pNbA1AR2XhkJe0iQ==";
+        };
     in {
         "xgk7elPn" = _xgk7elPn;
         "3ggGkqjb" = _3ggGkqjb;
         "6xqbAbaF" = _6xqbAbaF;
         "21tlpka6" = _21tlpka6;
+        "o02D3Veb" = _o02D3Veb;
         "minecraft-1.21" = _xgk7elPn;
         "minecraft-1.21.1" = _xgk7elPn;
         "minecraft-1.21.2" = _xgk7elPn;
@@ -43,11 +49,13 @@ let
         "minecraft-26.1.2" = _6xqbAbaF;
         "minecraft-26.2" = _6xqbAbaF;
         "minecraft-26.3" = _21tlpka6;
+        "minecraft-26.4" = _o02D3Veb;
         "pkg-1.0" = _xgk7elPn;
         "pkg-2.0" = _3ggGkqjb;
         "pkg-3.0" = _6xqbAbaF;
         "pkg-4.0" = _21tlpka6;
-        "default" = _21tlpka6;
+        "pkg-5.0" = _o02D3Veb;
+        "default" = _o02D3Veb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rails-3d";

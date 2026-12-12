@@ -156,6 +156,16 @@ let
             "file" = "tlsywen+mc1.21.1-neoforge-0.1.17.1.jar";
             "hash" = "sha512-YGKpG6tMq9Pbl4cLYApPFvPtVWpVbu7smQzjFnB8NvZ2vEUn95EQQgHgVksldtKnaq26jkhqKU9vfuw1VPyiyQ==";
         };
+        _alDCU7AB = {
+            "id" = "alDCU7AB";
+            "file" = "tlsywen+mc1.21.1-neoforge-0.1.17.2.jar";
+            "hash" = "sha512-zokxC1A7EYtTe3g7jacnRi7bme9gWaR/Y9vjcFbUIu3NMjQAOZOaMfmk37+WAUsAjyAWLrfhP8ON6+bbkrCC5A==";
+        };
+        _gORrKB84 = {
+            "id" = "gORrKB84";
+            "file" = "tlsywen-fabric-0.1.17+mc1.21.1.jar";
+            "hash" = "sha512-aRa0MROGYDO1Sjr9qWGdevVgyJgIA2VqfCvsaU8ZVAknVHUY5w3LaJXK1t1cfiKxCO+q1lBVWSCqZx4WPb/VRg==";
+        };
     in {
         "U7IqJsjf" = _U7IqJsjf;
         "gmAe8vq3" = _gmAe8vq3;
@@ -188,19 +198,21 @@ let
         "QFFTZ0DP" = _QFFTZ0DP;
         "3WAnJXzx" = _3WAnJXzx;
         "nnZIHP6Y" = _nnZIHP6Y;
+        "alDCU7AB" = _alDCU7AB;
+        "gORrKB84" = _gORrKB84;
         "fabric-1.20.1" = _QFFTZ0DP;
         "fabric-1.20.4" = _tXkvsdPP;
         "fabric-1.20.6" = _m56tP3lj;
-        "fabric-1.21.1" = _RZkR2WEQ;
+        "fabric-1.21.1" = _gORrKB84;
         "quilt-1.20.1" = _QFFTZ0DP;
         "quilt-1.20.4" = _tXkvsdPP;
         "quilt-1.20.6" = _m56tP3lj;
-        "quilt-1.21.1" = _RZkR2WEQ;
+        "quilt-1.21.1" = _gORrKB84;
         "forge-1.20.1" = _A3ul2W5z;
         "neoforge-1.20.1" = _A3ul2W5z;
         "neoforge-1.20.4" = _I4KTTBOa;
         "neoforge-1.20.6" = _QCuavx9s;
-        "neoforge-1.21.1" = _nnZIHP6Y;
+        "neoforge-1.21.1" = _alDCU7AB;
         "pkg-fabric-0.1.0+mc1.20.1" = _U7IqJsjf;
         "pkg-fabric-0.1.1+mc1.20.1" = _gmAe8vq3;
         "pkg-fabric-0.1.2+mc1.20.1" = _D68R863f;
@@ -232,7 +244,9 @@ let
         "pkg-fabric-0.1.17+mc1.20.1" = _QFFTZ0DP;
         "pkg-neoforge-0.1.17+mc1.21.1" = _3WAnJXzx;
         "pkg-neoforge-0.1.17.1+mc1.21.1" = _nnZIHP6Y;
-        "default" = _nnZIHP6Y;
+        "pkg-neoforge-0.1.17.2+mc1.21.1" = _alDCU7AB;
+        "pkg-fabric-0.1.17+mc1.21.1" = _gORrKB84;
+        "default" = _gORrKB84;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-last-sword-you-will-ever-need-remastered";

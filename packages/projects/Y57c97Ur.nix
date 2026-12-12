@@ -86,6 +86,11 @@ let
             "file" = "VisibleSculk-1.3.3.26.3.zip";
             "hash" = "sha512-DiVM1TC+7y3lBthDpDqAemE4y8TJpuqC4+Z4Xvc4Yl82L/M2UZTqn3Vb9fxqrpzZkdxRBINO9GHNRB93wRF/nw==";
         };
+        _8OSfG0od = {
+            "id" = "8OSfG0od";
+            "file" = "VisibleSculk-1.3.3.26.4.zip";
+            "hash" = "sha512-9lI41TpyEyO61EsU/zo6NDS2OA8hW0w0yW8c6yBGt3a+IlByhPEwHJFHr4gyERDN3Yd+AIh8TREI6wgS2DEb3w==";
+        };
     in {
         "J8K1pyfr" = _J8K1pyfr;
         "t7SO2NwB" = _t7SO2NwB;
@@ -104,6 +109,7 @@ let
         "bl6Mm11r" = _bl6Mm11r;
         "43W7ouBK" = _43W7ouBK;
         "rUPWtNCu" = _rUPWtNCu;
+        "8OSfG0od" = _8OSfG0od;
         "minecraft-1.19" = _PjtqiANS;
         "minecraft-1.19.1" = _PjtqiANS;
         "minecraft-1.19.2" = _PjtqiANS;
@@ -133,6 +139,7 @@ let
         "minecraft-26.1.2" = _rUPWtNCu;
         "minecraft-26.2" = _rUPWtNCu;
         "minecraft-26.3" = _rUPWtNCu;
+        "minecraft-26.4" = _8OSfG0od;
         "pkg-1.0" = _J8K1pyfr;
         "pkg-1.1" = _t7SO2NwB;
         "pkg-1.2" = _PjtqiANS;
@@ -150,7 +157,8 @@ let
         "pkg-1.3.2-26.2" = _bl6Mm11r;
         "pkg-1.3.3.26.2" = _43W7ouBK;
         "pkg-1.3.3.26.3" = _rUPWtNCu;
-        "default" = _rUPWtNCu;
+        "pkg-1.3.3.26.4" = _8OSfG0od;
+        "default" = _8OSfG0od;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "visible-sculk";

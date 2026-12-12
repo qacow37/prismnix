@@ -161,6 +161,11 @@ let
             "file" = "stickyenchantinglapis-26.1.2-1.6.jar";
             "hash" = "sha512-2CdlB4chPpsgHzkigNEd11/GP89XeJxA0yksxngLBt0vEem69s4NHnjIh7zlUyQPGfK+ILepa4/yOYnB0UUCVg==";
         };
+        _yoWPV3mG = {
+            "id" = "yoWPV3mG";
+            "file" = "stickyenchantinglapis-26.4.0-1.6.jar";
+            "hash" = "sha512-wwWGOkEEBrnBYZ7WFcfJ+jypdu4j/lbvGhs4QYo3ytK2KzhDXVmgWPceGRn4rqsLn+UVU945uLGmVkwelJdsXw==";
+        };
     in {
         "d94li3Ay" = _d94li3Ay;
         "T22hUjK6" = _T22hUjK6;
@@ -194,6 +199,7 @@ let
         "zczpp128" = _zczpp128;
         "nY1SuMft" = _nY1SuMft;
         "2YngAlNY" = _2YngAlNY;
+        "yoWPV3mG" = _yoWPV3mG;
         "fabric-1.20.6" = _eKflKv7U;
         "fabric-1.21" = _UY3wLKk0;
         "fabric-1.21.1" = _UY3wLKk0;
@@ -212,6 +218,7 @@ let
         "fabric-26.1.2" = _2YngAlNY;
         "fabric-26.2" = _zczpp128;
         "fabric-26.3" = _nY1SuMft;
+        "fabric-26.4" = _yoWPV3mG;
         "forge-1.20.6" = _eKflKv7U;
         "forge-1.21" = _UY3wLKk0;
         "forge-1.21.1" = _UY3wLKk0;
@@ -229,6 +236,7 @@ let
         "forge-26.1.2" = _2YngAlNY;
         "forge-26.2" = _zczpp128;
         "forge-26.3" = _nY1SuMft;
+        "forge-26.4" = _yoWPV3mG;
         "neoforge-1.20.6" = _eKflKv7U;
         "neoforge-1.21" = _UY3wLKk0;
         "neoforge-1.21.1" = _UY3wLKk0;
@@ -247,6 +255,7 @@ let
         "neoforge-26.1.2" = _2YngAlNY;
         "neoforge-26.2" = _zczpp128;
         "neoforge-26.3" = _nY1SuMft;
+        "neoforge-26.4" = _yoWPV3mG;
         "quilt-1.20.6" = _eKflKv7U;
         "quilt-1.21" = _UY3wLKk0;
         "quilt-1.21.1" = _UY3wLKk0;
@@ -265,6 +274,7 @@ let
         "quilt-26.1.2" = _2YngAlNY;
         "quilt-26.2" = _zczpp128;
         "quilt-26.3" = _nY1SuMft;
+        "quilt-26.4" = _yoWPV3mG;
         "pkg-1.20.6-1.0-fabric+forge+neo" = _d94li3Ay;
         "pkg-1.21.0-1.0-fabric+forge+neo" = _T22hUjK6;
         "pkg-1.20.6-1.1-fabric+forge+neo" = _TraQ2avp;
@@ -297,7 +307,8 @@ let
         "pkg-26.2.0-1.6-fabric+forge+neo" = _zczpp128;
         "pkg-26.3.0-1.6-fabric+forge+neo" = _nY1SuMft;
         "pkg-26.1.2-1.6-fabric+forge+neo" = _2YngAlNY;
-        "default" = _2YngAlNY;
+        "pkg-26.4.0-1.6-fabric+forge+neo" = _yoWPV3mG;
+        "default" = _yoWPV3mG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sticky-enchanting-lapis";

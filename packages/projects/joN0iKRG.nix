@@ -41,6 +41,11 @@ let
             "file" = "marksman-1.3.1.jar";
             "hash" = "sha512-ffJgMQWQHSHsuSw9WQp9+Q7GWWT9SCEKn9cNYgBcC+ty1jCeH5xVoVNzgNvqQWLGCOvQWWh6F6LbnNtj/lDLWg==";
         };
+        _a8Gd6He2 = {
+            "id" = "a8Gd6He2";
+            "file" = "marksman-1.3.2.jar";
+            "hash" = "sha512-+ZwhG7zRbqcvjHB2PoUfPb3jwzWPHOWX7+lzCn2zZD6W9aizR6Nv6Qo49nUfHKzqmLU3/zeRCb7WgICwPUAIzQ==";
+        };
     in {
         "uSvUUPnR" = _uSvUUPnR;
         "STTSujP7" = _STTSujP7;
@@ -50,7 +55,8 @@ let
         "7e95kDjl" = _7e95kDjl;
         "fVGQhAsa" = _fVGQhAsa;
         "QzkwwAm2" = _QzkwwAm2;
-        "fabric-1.21.1" = _QzkwwAm2;
+        "a8Gd6He2" = _a8Gd6He2;
+        "fabric-1.21.1" = _a8Gd6He2;
         "quilt-1.21.1" = _7e95kDjl;
         "pkg-1.0.0" = _uSvUUPnR;
         "pkg-1.0.1" = _STTSujP7;
@@ -60,7 +66,8 @@ let
         "pkg-1.2.2" = _7e95kDjl;
         "pkg-1.3.0" = _fVGQhAsa;
         "pkg-1.3.1" = _QzkwwAm2;
-        "default" = _QzkwwAm2;
+        "pkg-1.3.2" = _a8Gd6He2;
+        "default" = _a8Gd6He2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "marksman";

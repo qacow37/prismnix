@@ -41,6 +41,11 @@ let
             "file" = "advancedfakeplayers-neoforge-1.21.1-1.0.0.jar";
             "hash" = "sha512-oArqrdZGjjgtbkJiVDyfgzJjV5O9UBRRUbqHVWB25MtkKIx1dmaMcpmghzJ/HEgQiy7REUt6pBywvEN+7CaklA==";
         };
+        _JNoFBNnb = {
+            "id" = "JNoFBNnb";
+            "file" = "advancedfakeplayers-forge-26.1.2-1.0.0.jar";
+            "hash" = "sha512-JPjtm4EDxH4OtqDTvGN6kb6GHZdRvJtvIqd986psUhsbq6OEjHy68IeK8oxRCa4KOqIWxDZkHP/VD7n6VVpB5w==";
+        };
     in {
         "bUFHwCdI" = _bUFHwCdI;
         "wArU3eZf" = _wArU3eZf;
@@ -50,8 +55,10 @@ let
         "JlBFh7ZD" = _JlBFh7ZD;
         "6B5esxXn" = _6B5esxXn;
         "288MXvje" = _288MXvje;
+        "JNoFBNnb" = _JNoFBNnb;
         "forge-1.20.1" = _OlNBpVFE;
         "forge-1.21.1" = _6B5esxXn;
+        "forge-26.1.2" = _JNoFBNnb;
         "fabric-1.20.1" = _JlBFh7ZD;
         "neoforge-1.21.1" = _288MXvje;
         "pkg-1.0.0-forge-beta.1" = _bUFHwCdI;
@@ -62,7 +69,8 @@ let
         "pkg-1.0.0-1.20.1-fabric" = _JlBFh7ZD;
         "pkg-1.0.0-1.21.1-forge" = _6B5esxXn;
         "pkg-1.0.0-1.21.1-neoforge" = _288MXvje;
-        "default" = _288MXvje;
+        "pkg-1.0.0-26.1.2-forge" = _JNoFBNnb;
+        "default" = _JNoFBNnb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-fake-player";

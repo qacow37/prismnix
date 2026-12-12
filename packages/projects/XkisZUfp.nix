@@ -1436,6 +1436,16 @@ let
             "file" = "BuildingWands_3.3.4_release_neoforge_26.3.jar";
             "hash" = "sha512-SPEps0wXJi8TDjLT37CFVRdjoloqhLpce2mqe7NMwkhm+YxW9e1hWQLwKy+R8A3yiV4cdMuPnSHvLePH2k2+Xg==";
         };
+        _1G2j5wrV = {
+            "id" = "1G2j5wrV";
+            "file" = "BuildingWands_3.3.5_release_neoforge_26.4.jar";
+            "hash" = "sha512-AhVWFY3OYzJXbZLknY7mfzQu72/EkrT5zqAo9E3PgElBj9SOD0yt4Ajs0QOvRQcH1LFPQt9tMZSD+XAx76CtJg==";
+        };
+        _wSIlP6bV = {
+            "id" = "wSIlP6bV";
+            "file" = "BuildingWands_3.3.5_release_fabric_26.4.jar";
+            "hash" = "sha512-dIXn0Tst4vGhjnXIhAZIjBtElpkDlFJqN8+i7lb+zyIYr0HxzP+XDq9Mhwr0Go4oNuz9Ux1D7WcKkKxfmfzpYw==";
+        };
     in {
         "55JbJV9M" = _55JbJV9M;
         "8hLXuagU" = _8hLXuagU;
@@ -1724,6 +1734,8 @@ let
         "DHa5XkYf" = _DHa5XkYf;
         "Ynbzvshx" = _Ynbzvshx;
         "no8yqPKL" = _no8yqPKL;
+        "1G2j5wrV" = _1G2j5wrV;
+        "wSIlP6bV" = _wSIlP6bV;
         "fabric-1.19" = _A0TGmpgS;
         "fabric-1.16.5" = _kjOBS7bR;
         "fabric-1.17.1" = _C6x7kDCV;
@@ -1750,6 +1762,7 @@ let
         "fabric-26.1.2" = _31iTPgRP;
         "fabric-26.2" = _7qOtacCk;
         "fabric-26.3" = _Ynbzvshx;
+        "fabric-26.4" = _wSIlP6bV;
         "forge-1.16.5" = _ACvW4cQb;
         "forge-1.17.1" = _U3b1ZuDy;
         "forge-1.18.1" = _pfJhaU4I;
@@ -1776,6 +1789,7 @@ let
         "neoforge-26.1.2" = _pDByzEx8;
         "neoforge-26.2" = _DHa5XkYf;
         "neoforge-26.3" = _no8yqPKL;
+        "neoforge-26.4" = _1G2j5wrV;
         "pkg-2.6_beta0_fabric_1.19" = _55JbJV9M;
         "pkg-2.6_beta_fabric_1.16.5" = _8hLXuagU;
         "pkg-2.6_beta_forge_1.16.5" = _ZwTgBWMs;
@@ -2058,7 +2072,9 @@ let
         "pkg-3.3.4_release_neoforge_26.2" = _DHa5XkYf;
         "pkg-3.3.4_release_fabric_26.3" = _Ynbzvshx;
         "pkg-3.3.4_release_neoforge_26.3" = _no8yqPKL;
-        "default" = _no8yqPKL;
+        "pkg-3.3.5_release_neoforge_26.4" = _1G2j5wrV;
+        "pkg-3.3.5_release_fabric_26.4" = _wSIlP6bV;
+        "default" = _wSIlP6bV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "building-wands";

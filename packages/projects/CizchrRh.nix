@@ -76,6 +76,11 @@ let
             "file" = "immortal-pulse-1.3.jar";
             "hash" = "sha512-IpvnDHP8F8v2PbxvFaIY4790F/U+2Gs1NMn3SB3JvxKV4+VgQhfx6L/OQi3u6Q94lfjA+4cuKKgxs/SUSphPsw==";
         };
+        _j9lvFLxU = {
+            "id" = "j9lvFLxU";
+            "file" = "Impossible to Die_26.4.zip";
+            "hash" = "sha512-05gmmr/V/2XdIA4It2Orwr+UZZGGx/A9kTtlvw9BWcCYoLCp0Mp7glPGGCvnhAf7vrkhABbd5Tlw0SmtAbIbiA==";
+        };
     in {
         "oE3SByI5" = _oE3SByI5;
         "KEjZjKm0" = _KEjZjKm0;
@@ -92,6 +97,7 @@ let
         "iM0QG9kE" = _iM0QG9kE;
         "E1vHOJQU" = _E1vHOJQU;
         "Qf5fyFoa" = _Qf5fyFoa;
+        "j9lvFLxU" = _j9lvFLxU;
         "datapack-1.21" = _swT2mxQ4;
         "datapack-1.21.1" = _swT2mxQ4;
         "datapack-24w33a" = _swT2mxQ4;
@@ -199,6 +205,7 @@ let
         "datapack-1.20.5" = _SIDTawxx;
         "datapack-1.20.6" = _SIDTawxx;
         "datapack-26.2" = _SYem5j3H;
+        "datapack-26.4" = _j9lvFLxU;
         "fabric-1.21.11" = _Qf5fyFoa;
         "fabric-26.1" = _Qf5fyFoa;
         "fabric-26.1.1" = _Qf5fyFoa;
@@ -630,9 +637,9 @@ let
         "pkg-1.1" = _oE3SByI5;
         "pkg-1.2" = _i75voDOx;
         "pkg-1.2+mod" = _Fl1hbQkw;
-        "pkg-1.3" = _SYem5j3H;
+        "pkg-1.3" = _j9lvFLxU;
         "pkg-1.3+mod" = _Qf5fyFoa;
-        "default" = _Qf5fyFoa;
+        "default" = _j9lvFLxU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immortal-pulse";

@@ -236,6 +236,16 @@ let
             "file" = "GeOre-26.3-9.0.0.jar";
             "hash" = "sha512-3b/fnhza0V0sCkKkqPEA+l5s4+Q9fMFhSzk6HsAX6TdyByHCOsOTnZoy7bEF4WBFqJiXp8X3NlJQjMPzW3fraA==";
         };
+        _89AY9B6j = {
+            "id" = "89AY9B6j";
+            "file" = "GeOre-26.4-10.0.0.jar";
+            "hash" = "sha512-zxhH2xC4mwQIUu4t8YYOgqrGWxzdU2T/62aPvn/nIMXtK0nRTrWDCGQyCyEIggGYsyaKgrlI3gglxZ72qnmsYQ==";
+        };
+        _T7Y4QGDq = {
+            "id" = "T7Y4QGDq";
+            "file" = "GeOre-26.4-10.0.1.jar";
+            "hash" = "sha512-yxsQWraFGLprKhXvSTnjlp/VlbpWCitFVNZ+cDmmVglHIql5+2cFLz2kSin80rrppwspot80s77EkGRW8fetxA==";
+        };
     in {
         "PntlZxjb" = _PntlZxjb;
         "14CF7A6D" = _14CF7A6D;
@@ -284,6 +294,8 @@ let
         "73hXLxdm" = _73hXLxdm;
         "Pwl7e857" = _Pwl7e857;
         "Kq33EMpo" = _Kq33EMpo;
+        "89AY9B6j" = _89AY9B6j;
+        "T7Y4QGDq" = _T7Y4QGDq;
         "forge-1.18.2" = _4Uz81xFx;
         "forge-1.17.1" = _14CF7A6D;
         "forge-1.19" = _ihsiN5tb;
@@ -303,6 +315,7 @@ let
         "neoforge-26.1" = _hZ5tkb9Y;
         "neoforge-26.1.2" = _Pwl7e857;
         "neoforge-26.3" = _Kq33EMpo;
+        "neoforge-26.4" = _T7Y4QGDq;
         "pkg-1.3.0" = _PntlZxjb;
         "pkg-1.0.0" = _14CF7A6D;
         "pkg-2.0.0.0" = _7fBeEjpE;
@@ -348,7 +361,9 @@ let
         "pkg-6.2.4" = _73hXLxdm;
         "pkg-8.1.0" = _Pwl7e857;
         "pkg-9.0.0" = _Kq33EMpo;
-        "default" = _Kq33EMpo;
+        "pkg-10.0.0" = _89AY9B6j;
+        "pkg-10.0.1" = _T7Y4QGDq;
+        "default" = _T7Y4QGDq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "geore";

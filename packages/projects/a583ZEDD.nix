@@ -66,6 +66,11 @@ let
             "file" = "WhoIsIt-1.2-26.3.jar";
             "hash" = "sha512-iSKn6AAd4imCJtP0fV46MsndjQKCwPypbqDyphNv3148ujIe65E043HGxKjujM3sDs48xxGScR5YLxJSI4z3Xg==";
         };
+        _WiCRNp7P = {
+            "id" = "WiCRNp7P";
+            "file" = "WhoIsIt-1.2-26.4.jar";
+            "hash" = "sha512-4ilGnLPTjDDDiCeKRpZwvofuhk48uWrcGCVMkvz/2ACtc7jECsjoZdjIl6JTUPPMxz5MZv7seTTGxF8/jFFH3g==";
+        };
     in {
         "bv9zihyq" = _bv9zihyq;
         "phqztsnQ" = _phqztsnQ;
@@ -80,6 +85,7 @@ let
         "wJgHkbaj" = _wJgHkbaj;
         "1npLEg7j" = _1npLEg7j;
         "gnfEyjl5" = _gnfEyjl5;
+        "WiCRNp7P" = _WiCRNp7P;
         "fabric-1.21" = _LnWEOULX;
         "fabric-1.21.1" = _LnWEOULX;
         "fabric-1.21.2" = _OBji0L5M;
@@ -97,10 +103,11 @@ let
         "fabric-26.1.2" = _wJgHkbaj;
         "fabric-26.2" = _1npLEg7j;
         "fabric-26.3" = _gnfEyjl5;
+        "fabric-26.4" = _WiCRNp7P;
         "pkg-1.0" = _x318ZbYY;
         "pkg-1.1" = _lEnicw2e;
-        "pkg-1.2" = _gnfEyjl5;
-        "default" = _gnfEyjl5;
+        "pkg-1.2" = _WiCRNp7P;
+        "default" = _WiCRNp7P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "whoisit";

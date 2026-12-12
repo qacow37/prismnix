@@ -41,6 +41,11 @@ let
             "file" = "animated_xp_bar_v1.4_26.3.zip";
             "hash" = "sha512-zmzEFcvw2LywK/XuVkmjZpBLlJ0AJQsAxs5bh39jw3Lrk5BBYgJFDswZsoNJqrPon4psvbShuRtwdXr1Uh/H0A==";
         };
+        _m7hQ1cfs = {
+            "id" = "m7hQ1cfs";
+            "file" = "animated_xp_bar_v1.4_26.4.zip";
+            "hash" = "sha512-BfVrCEivq8mZHq6Ovj1RgGKZmWa1Lb71z6DSvi8/ksVElEefqKSzt+YOWF9gCHKt4rOtZ3ISsC9tZtEw/sslwA==";
+        };
     in {
         "pfBO8RTS" = _pfBO8RTS;
         "ZAYlJDXX" = _ZAYlJDXX;
@@ -50,6 +55,7 @@ let
         "vksVd2jU" = _vksVd2jU;
         "bhxfHJRz" = _bhxfHJRz;
         "yYjG6Ojq" = _yYjG6Ojq;
+        "m7hQ1cfs" = _m7hQ1cfs;
         "minecraft-1.20.2" = _bhxfHJRz;
         "minecraft-1.20.3" = _bhxfHJRz;
         "minecraft-1.20.4" = _bhxfHJRz;
@@ -72,13 +78,15 @@ let
         "minecraft-26.1.2" = _bhxfHJRz;
         "minecraft-26.2" = _bhxfHJRz;
         "minecraft-26.3" = _yYjG6Ojq;
+        "minecraft-26.4" = _m7hQ1cfs;
         "pkg-1.0" = _pfBO8RTS;
         "pkg-1.1" = _eYUI80Vq;
         "pkg-1.2" = _n7DgSTsB;
         "pkg-1.3" = _vksVd2jU;
         "pkg-1.4" = _bhxfHJRz;
         "pkg-v1.4" = _yYjG6Ojq;
-        "default" = _yYjG6Ojq;
+        "pkg-v1.4+26.4" = _m7hQ1cfs;
+        "default" = _m7hQ1cfs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animated-xp-bar";

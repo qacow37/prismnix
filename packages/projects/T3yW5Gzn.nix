@@ -261,6 +261,11 @@ let
             "file" = "orediscoverybroadcast-26.3.0-2.6.jar";
             "hash" = "sha512-FDgVK/wZH8HUgvE+DXnvlTDmZlfkKd1YRqIG11SmBXGymqNFXxnQQ/tcNXxMkHlLh1ug60d7fp+CRT9T5pKzPA==";
         };
+        _tu4qS5ni = {
+            "id" = "tu4qS5ni";
+            "file" = "orediscoverybroadcast-26.4.0-2.6.jar";
+            "hash" = "sha512-juMgNCc98vSsuXTM3uThn3DCtgc59aHxQ+yjTR7K0/nT0dnz38sJpAsaRtidTK9oyUCAionvy5E4bNeXjhlTBg==";
+        };
     in {
         "d2r2rkZz" = _d2r2rkZz;
         "evD342ew" = _evD342ew;
@@ -314,6 +319,7 @@ let
         "Jv8Mv5UI" = _Jv8Mv5UI;
         "Lvt2afaQ" = _Lvt2afaQ;
         "DzvKfDyN" = _DzvKfDyN;
+        "tu4qS5ni" = _tu4qS5ni;
         "fabric-1.19.2" = _rIrxaAtp;
         "fabric-1.20.1" = _eUPlEa39;
         "fabric-1.20.2" = _KuyKMVIh;
@@ -338,6 +344,7 @@ let
         "fabric-26.1.2" = _Lvt2afaQ;
         "fabric-26.2" = _cXWHnAD7;
         "fabric-26.3" = _DzvKfDyN;
+        "fabric-26.4" = _tu4qS5ni;
         "forge-1.19.2" = _rIrxaAtp;
         "forge-1.20.1" = _eUPlEa39;
         "forge-1.20.2" = _KuyKMVIh;
@@ -360,6 +367,7 @@ let
         "forge-26.1.2" = _Lvt2afaQ;
         "forge-26.2" = _cXWHnAD7;
         "forge-26.3" = _DzvKfDyN;
+        "forge-26.4" = _tu4qS5ni;
         "quilt-1.19.2" = _rIrxaAtp;
         "quilt-1.20.1" = _eUPlEa39;
         "quilt-1.20.2" = _KuyKMVIh;
@@ -384,6 +392,7 @@ let
         "quilt-26.1.2" = _Lvt2afaQ;
         "quilt-26.2" = _cXWHnAD7;
         "quilt-26.3" = _DzvKfDyN;
+        "quilt-26.4" = _tu4qS5ni;
         "neoforge-1.20.1" = _eUPlEa39;
         "neoforge-1.20.2" = _KuyKMVIh;
         "neoforge-1.20.3" = _nyFCKZk1;
@@ -407,6 +416,7 @@ let
         "neoforge-26.1.2" = _Lvt2afaQ;
         "neoforge-26.2" = _cXWHnAD7;
         "neoforge-26.3" = _DzvKfDyN;
+        "neoforge-26.4" = _tu4qS5ni;
         "pkg-1.19.2-1.0-fabric+forge+neo" = _d2r2rkZz;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _evD342ew;
         "pkg-1.20.2-1.0-fabric+forge+neo" = _K7wShrNq;
@@ -459,7 +469,8 @@ let
         "pkg-1.21.1-2.6-fabric+forge+neo" = _Jv8Mv5UI;
         "pkg-26.1.2-2.6-fabric+forge+neo" = _Lvt2afaQ;
         "pkg-26.3.0-2.6-fabric+forge+neo" = _DzvKfDyN;
-        "default" = _DzvKfDyN;
+        "pkg-26.4.0-2.6-fabric+forge+neo" = _tu4qS5ni;
+        "default" = _tu4qS5ni;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ore-discovery-broadcast";

@@ -386,6 +386,21 @@ let
             "file" = "simpleexcavators-forge-26.3-1.0.5.jar";
             "hash" = "sha512-yUeM/e4mDFzi2RvjMUGbcfmmLJFV2hlWpE1G3fKih5EMNdELwyV2ZuudSHW5GgH9meiO3POdHRO2uzmoX7EYrQ==";
         };
+        _25SCYRMo = {
+            "id" = "25SCYRMo";
+            "file" = "simpleexcavators-fabric-26.4-1.0.5.jar";
+            "hash" = "sha512-syRM+hb+iWKIemfQaZp3vq58jMSNC+lbV4zsWCQeTjcZ3c6+FdZvPn7L17qA8qp4mZcHtD989vJB0HzrM3ln1w==";
+        };
+        _s4zBIQgO = {
+            "id" = "s4zBIQgO";
+            "file" = "simpleexcavators-forge-26.4-1.0.5.jar";
+            "hash" = "sha512-oY4wU93w365AybHytKDZAyDlhaai2cwVBNxOtlM9XGB0zKIPFvImwpA/EhXUTn32QLG8QZaX9L6lh2nt9qYMgw==";
+        };
+        _DhV3Ylxv = {
+            "id" = "DhV3Ylxv";
+            "file" = "simpleexcavators-neoforge-26.4-1.0.5.jar";
+            "hash" = "sha512-Pz6PCpU3FQ5+sI3BD5MEqcVLj25u8oAQWuSTQ4Z1DHCqJRoToHhJqd35+/XsZ8jrgiBltAxVjG7WoI2uoIU1Lg==";
+        };
     in {
         "TUFSJswh" = _TUFSJswh;
         "QYyCvA26" = _QYyCvA26;
@@ -464,6 +479,9 @@ let
         "cIcDR8cq" = _cIcDR8cq;
         "akfDIEyx" = _akfDIEyx;
         "3O6fwGxP" = _3O6fwGxP;
+        "25SCYRMo" = _25SCYRMo;
+        "s4zBIQgO" = _s4zBIQgO;
+        "DhV3Ylxv" = _DhV3Ylxv;
         "fabric-1.20.1" = _VfPBb0Ha;
         "fabric-1.20.2" = _TUFSJswh;
         "fabric-1.20.3" = _TUFSJswh;
@@ -481,6 +499,7 @@ let
         "fabric-26.1.2" = _wvt92VI6;
         "fabric-26.2" = _tJvps8rV;
         "fabric-26.3" = _cIcDR8cq;
+        "fabric-26.4" = _25SCYRMo;
         "forge-1.20.1" = _Wx80n6gI;
         "forge-1.21.1" = _2wtJtrTO;
         "forge-1.21.11" = _b0rkYWNx;
@@ -489,6 +508,7 @@ let
         "forge-26.1.2" = _HOcEfkPi;
         "forge-26.2" = _6YTZc2qc;
         "forge-26.3" = _3O6fwGxP;
+        "forge-26.4" = _s4zBIQgO;
         "neoforge-1.21.1" = _135F6iia;
         "neoforge-1.21.11" = _hKT8LEED;
         "neoforge-26.1" = _PBZjWAul;
@@ -496,13 +516,14 @@ let
         "neoforge-26.1.2" = _weDJpzJB;
         "neoforge-26.2" = _lFr8pNXk;
         "neoforge-26.3" = _akfDIEyx;
+        "neoforge-26.4" = _DhV3Ylxv;
         "pkg-v1.0.0" = _BDaQSpS5;
         "pkg-v1.0.1" = _x78nCFTB;
         "pkg-v1.0.2" = _d8bocyAy;
         "pkg-v1.0.3" = _7iLVyb6o;
         "pkg-v1.0.4" = _YNmZSymL;
-        "pkg-v1.0.5" = _3O6fwGxP;
-        "default" = _3O6fwGxP;
+        "pkg-v1.0.5" = _DhV3Ylxv;
+        "default" = _DhV3Ylxv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simpleexcavators";

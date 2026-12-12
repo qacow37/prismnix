@@ -36,6 +36,11 @@ let
             "file" = "truehealth-26.3-2.0.jar";
             "hash" = "sha512-N3D0rnaXX421sfI47L2NwRatFfeL1KW+MKLpiAhzm35gPSvzsjS5zJiKjxqJqt4NRSsSzWWZKSbGWdYaugnb9Q==";
         };
+        _wtiqljQ0 = {
+            "id" = "wtiqljQ0";
+            "file" = "truehealth-1.21.11-2.0.jar";
+            "hash" = "sha512-yaLlTmf30YooK/7rG69moDcLVj6Cnrcr9wMuvj7HYeYwYBuIqDcbMkXDysdb77qNHddsxJXi5OegJZhzUZ6nng==";
+        };
     in {
         "hk1jjkDD" = _hk1jjkDD;
         "RMe4rQy9" = _RMe4rQy9;
@@ -44,7 +49,8 @@ let
         "dPK7Z5rR" = _dPK7Z5rR;
         "sqp3rQV8" = _sqp3rQV8;
         "g0uPrfPG" = _g0uPrfPG;
-        "fabric-1.21.11" = _yUDf1W2d;
+        "wtiqljQ0" = _wtiqljQ0;
+        "fabric-1.21.11" = _wtiqljQ0;
         "fabric-26.2" = _sqp3rQV8;
         "fabric-26.1.2" = _dPK7Z5rR;
         "fabric-26.1.1" = _dPK7Z5rR;
@@ -53,7 +59,8 @@ let
         "pkg-1.0" = _hk1jjkDD;
         "pkg-1.1" = _PgH7noqY;
         "pkg-2.0" = _g0uPrfPG;
-        "default" = _g0uPrfPG;
+        "pkg-2.0.1" = _wtiqljQ0;
+        "default" = _wtiqljQ0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dropkeys-true-health";

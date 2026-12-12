@@ -56,6 +56,11 @@ let
             "file" = "Revaulting-0.5.0.jar";
             "hash" = "sha512-wqFnlJ4RXVcquSC1tacqE7B6dCFSDgQV0uL1OfJlhCMrO1MqkOkAJ8LTs8xxY1uhSQveaVbBpY/CfJ+p+mBvIQ==";
         };
+        _hMlMGPga = {
+            "id" = "hMlMGPga";
+            "file" = "Revaulting-0.5.1.jar";
+            "hash" = "sha512-TziAWH+l4IoV8b/Mj7v84tNq3M7BqBiY/Pm7Ho1ks/r2QpsxtbdhrE5c4oPOFn/mG6/O5NoR9FJhRl/MNK9NCA==";
+        };
     in {
         "CTCynpvo" = _CTCynpvo;
         "ED4wSk1V" = _ED4wSk1V;
@@ -68,6 +73,7 @@ let
         "aXshkzLe" = _aXshkzLe;
         "7d24vspp" = _7d24vspp;
         "PXZGwJUi" = _PXZGwJUi;
+        "hMlMGPga" = _hMlMGPga;
         "paper-1.21" = _X0QzBTFa;
         "paper-1.21.1" = _X0QzBTFa;
         "paper-1.21.2" = _X0QzBTFa;
@@ -80,8 +86,12 @@ let
         "paper-1.21.9" = _7d24vspp;
         "paper-1.21.10" = _7d24vspp;
         "paper-1.21.11" = _7d24vspp;
-        "paper-26.1" = _PXZGwJUi;
-        "paper-26.1.1" = _PXZGwJUi;
+        "paper-26.1" = _hMlMGPga;
+        "paper-26.1.1" = _hMlMGPga;
+        "paper-26.1.2" = _hMlMGPga;
+        "paper-26.2" = _hMlMGPga;
+        "paper-26.3" = _hMlMGPga;
+        "paper-26.4" = _hMlMGPga;
         "purpur-1.21" = _X0QzBTFa;
         "purpur-1.21.1" = _X0QzBTFa;
         "purpur-1.21.2" = _X0QzBTFa;
@@ -94,8 +104,12 @@ let
         "purpur-1.21.9" = _7d24vspp;
         "purpur-1.21.10" = _7d24vspp;
         "purpur-1.21.11" = _7d24vspp;
-        "purpur-26.1" = _PXZGwJUi;
-        "purpur-26.1.1" = _PXZGwJUi;
+        "purpur-26.1" = _hMlMGPga;
+        "purpur-26.1.1" = _hMlMGPga;
+        "purpur-26.1.2" = _hMlMGPga;
+        "purpur-26.2" = _hMlMGPga;
+        "purpur-26.3" = _hMlMGPga;
+        "purpur-26.4" = _hMlMGPga;
         "folia-1.21.5" = _7d24vspp;
         "folia-1.21.6" = _7d24vspp;
         "folia-1.21.7" = _7d24vspp;
@@ -103,8 +117,12 @@ let
         "folia-1.21.9" = _7d24vspp;
         "folia-1.21.10" = _7d24vspp;
         "folia-1.21.11" = _7d24vspp;
-        "folia-26.1" = _PXZGwJUi;
-        "folia-26.1.1" = _PXZGwJUi;
+        "folia-26.1" = _hMlMGPga;
+        "folia-26.1.1" = _hMlMGPga;
+        "folia-26.1.2" = _hMlMGPga;
+        "folia-26.2" = _hMlMGPga;
+        "folia-26.3" = _hMlMGPga;
+        "folia-26.4" = _hMlMGPga;
         "pkg-0.1.1" = _CTCynpvo;
         "pkg-0.2.0" = _ED4wSk1V;
         "pkg-0.2.1" = _K1dTta7p;
@@ -116,7 +134,8 @@ let
         "pkg-0.3.1" = _aXshkzLe;
         "pkg-0.4.0" = _7d24vspp;
         "pkg-0.5.0" = _PXZGwJUi;
-        "default" = _PXZGwJUi;
+        "pkg-0.5.1" = _hMlMGPga;
+        "default" = _hMlMGPga;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "revaulting";

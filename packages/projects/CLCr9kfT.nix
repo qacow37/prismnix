@@ -51,6 +51,11 @@ let
             "file" = "HitParticles-1.4.4-SNAPSHOT.jar";
             "hash" = "sha512-UTPRjL3I7NDWoo85p+PB8DkA0EGNbNd+gypzIJhwBIVcIh7uW0V0nOUTbH0rSUpHK3stdlPSbvwgOX/b7m/xsw==";
         };
+        _bqa7WiVs = {
+            "id" = "bqa7WiVs";
+            "file" = "HitParticles-1.5-SNAPSHOT.jar";
+            "hash" = "sha512-7Mv+qZ5LyKsL+yvIINTXZNMcwpIFzDSUtObSS84GiatLzz3S6Se22KvFjABPsmh7U+HznzzBcnuhF7Vt06LV6g==";
+        };
     in {
         "D5Xt16zS" = _D5Xt16zS;
         "4pb0UYV2" = _4pb0UYV2;
@@ -62,6 +67,7 @@ let
         "2TRrRENA" = _2TRrRENA;
         "zWUVHWUD" = _zWUVHWUD;
         "ehxipu5H" = _ehxipu5H;
+        "bqa7WiVs" = _bqa7WiVs;
         "fabric-1.19.4" = _4pb0UYV2;
         "fabric-1.19" = _4pb0UYV2;
         "fabric-1.19.1" = _4pb0UYV2;
@@ -88,6 +94,7 @@ let
         "fabric-26.1.2" = _Pbrov5xn;
         "fabric-26.2" = _zWUVHWUD;
         "fabric-26.3" = _ehxipu5H;
+        "fabric-26.4" = _bqa7WiVs;
         "pkg-1.0-SNAPSHOT" = _D5Xt16zS;
         "pkg-1.1-SNAPSHOT" = _4pb0UYV2;
         "pkg-1.2-SNAPSHOT" = _XqM782Xk;
@@ -98,7 +105,8 @@ let
         "pkg-1.4.2-SNAPSHOT" = _2TRrRENA;
         "pkg-1.4.3-SNAPSHOT" = _zWUVHWUD;
         "pkg-1.4.4-SNAPSHOT" = _ehxipu5H;
-        "default" = _ehxipu5H;
+        "pkg-1.5-SNAPSHOT" = _bqa7WiVs;
+        "default" = _bqa7WiVs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hit_particles";

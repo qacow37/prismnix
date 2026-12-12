@@ -371,6 +371,11 @@ let
             "file" = "cryingportals-26.3.0-3.1.jar";
             "hash" = "sha512-8yBwzSKvkK/NNaOkVAu+4IjJA9MxV6mxOZ3QbBz1EzdgjTFfeePmMHRQzg/2/jj6PATr4pM3TYTyMdlqe7JV8g==";
         };
+        _YnSpuNs1 = {
+            "id" = "YnSpuNs1";
+            "file" = "cryingportals-26.4.0-3.1.jar";
+            "hash" = "sha512-DAfXJFI4ViLeDM4HjbfCwcjAkC4bE/wUuLmuaEh3zxf1PuMhaK7LwCWRLQRVPpXYwx/ebT23OO/tomhHeWyLKw==";
+        };
     in {
         "zgVALaxw" = _zgVALaxw;
         "2QRPrw2S" = _2QRPrw2S;
@@ -446,6 +451,7 @@ let
         "rG3ZcFzk" = _rG3ZcFzk;
         "pqwvuc1T" = _pqwvuc1T;
         "qcw6ArJ5" = _qcw6ArJ5;
+        "YnSpuNs1" = _YnSpuNs1;
         "fabric-1.16.5" = _ZI731c9s;
         "fabric-1.18.2" = _Lmekw3aS;
         "fabric-1.19.2" = _D6NPcI90;
@@ -475,6 +481,7 @@ let
         "fabric-26.1.2" = _pqwvuc1T;
         "fabric-26.2" = _3oOJQHko;
         "fabric-26.3" = _qcw6ArJ5;
+        "fabric-26.4" = _YnSpuNs1;
         "forge-1.16.5" = _rUuW8gKG;
         "forge-1.18.2" = _Lmekw3aS;
         "forge-1.19.2" = _D6NPcI90;
@@ -502,6 +509,7 @@ let
         "forge-26.1.2" = _pqwvuc1T;
         "forge-26.2" = _3oOJQHko;
         "forge-26.3" = _qcw6ArJ5;
+        "forge-26.4" = _YnSpuNs1;
         "quilt-1.18.2" = _Lmekw3aS;
         "quilt-1.19.2" = _D6NPcI90;
         "quilt-1.19.3" = _wvTrbGhe;
@@ -530,6 +538,7 @@ let
         "quilt-26.1.2" = _pqwvuc1T;
         "quilt-26.2" = _3oOJQHko;
         "quilt-26.3" = _qcw6ArJ5;
+        "quilt-26.4" = _YnSpuNs1;
         "neoforge-1.20.2" = _cjWd43yL;
         "neoforge-1.20.1" = _r2qeW3Io;
         "neoforge-1.20.3" = _KpjuOB9J;
@@ -553,6 +562,7 @@ let
         "neoforge-26.1.2" = _pqwvuc1T;
         "neoforge-26.2" = _3oOJQHko;
         "neoforge-26.3" = _qcw6ArJ5;
+        "neoforge-26.4" = _YnSpuNs1;
         "pkg-1.16.5-1.5-fabric" = _zgVALaxw;
         "pkg-1.18.2-1.5-fabric" = _2QRPrw2S;
         "pkg-1.19.2-1.6-fabric" = _5RGpsNRI;
@@ -627,7 +637,8 @@ let
         "pkg-1.21.1-3.1-fabric+forge+neo" = _rG3ZcFzk;
         "pkg-26.1.2-3.1-fabric+forge+neo" = _pqwvuc1T;
         "pkg-26.3.0-3.1-fabric+forge+neo" = _qcw6ArJ5;
-        "default" = _qcw6ArJ5;
+        "pkg-26.4.0-3.1-fabric+forge+neo" = _YnSpuNs1;
+        "default" = _YnSpuNs1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crying-portals";

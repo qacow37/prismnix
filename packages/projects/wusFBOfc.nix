@@ -76,6 +76,16 @@ let
             "file" = "matchas-delight-1.7.1.jar";
             "hash" = "sha512-Cgf4DraIUWh2kTrlj0LYOPBYaySt4GJdbP68yHGUEsGcbril0fVntL80i3Lbrgfci8nvQEt+2Xa+VMDZFBxW9g==";
         };
+        _EfyWHFwD = {
+            "id" = "EfyWHFwD";
+            "file" = "MatchaDelight.zip";
+            "hash" = "sha512-pfDbSmNRxo/ySQVtCzSlSL9nn6LXiaQN71QVvJ+cj5dmyXLZMaPQ5K84Ib03oguntdaKFxD9HKdOHj8viy7IIQ==";
+        };
+        _5xDQMkYQ = {
+            "id" = "5xDQMkYQ";
+            "file" = "matchas-delight-1.8.jar";
+            "hash" = "sha512-MNJHT/rZcNjUGAl0A7eociFAv7KdpA36pphCUGEyKEQNYANREdv3CWJhnVUdXoJtoG/wEUtNA9/VlwU9fKz02w==";
+        };
     in {
         "aNINboHn" = _aNINboHn;
         "QHLhflXw" = _QHLhflXw;
@@ -92,9 +102,11 @@ let
         "nAcS1ZAW" = _nAcS1ZAW;
         "Kx3y7ohw" = _Kx3y7ohw;
         "GnSNEm5P" = _GnSNEm5P;
+        "EfyWHFwD" = _EfyWHFwD;
+        "5xDQMkYQ" = _5xDQMkYQ;
         "datapack-26.2" = _nAcS1ZAW;
-        "datapack-26.3" = _nAcS1ZAW;
-        "fabric-26.3" = _GnSNEm5P;
+        "datapack-26.3" = _EfyWHFwD;
+        "fabric-26.3" = _5xDQMkYQ;
         "neoforge-26.3" = _Kx3y7ohw;
         "quilt-26.3" = _Kx3y7ohw;
         "pkg-1.1" = _QHLhflXw;
@@ -109,7 +121,9 @@ let
         "pkg-1.7" = _nAcS1ZAW;
         "pkg-1.7+mod" = _Kx3y7ohw;
         "pkg-1.7.1+mod" = _GnSNEm5P;
-        "default" = _GnSNEm5P;
+        "pkg-1.8" = _EfyWHFwD;
+        "pkg-1.8+mod" = _5xDQMkYQ;
+        "default" = _5xDQMkYQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "matcha-flavoured-x-farmers-delight-compat";

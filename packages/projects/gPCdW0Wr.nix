@@ -161,6 +161,16 @@ let
             "file" = "make_bubbles_pop-0.4.0-beta.3-neoforge-mc26.2+.jar";
             "hash" = "sha512-pFbjCM4aGfqKxZ36JrhadYrNvtXS9LJKDhI/kTfyeXRAnAFM35H3gusQfP82ULhMbtWHBA3SMkEJXhoq14ykWQ==";
         };
+        _pDp9Wqxc = {
+            "id" = "pDp9Wqxc";
+            "file" = "make_bubbles_pop-0.4.0-beta.4-neoforge-mc26.2+.jar";
+            "hash" = "sha512-lmoBNZe5n43Pk/gFeH0d7OrprH4NFDWTViUm+pNpTWEpIjLHd7JY4qz/jrP5KPn8SNYNeLN7bgcDCXobFoH16Q==";
+        };
+        _UeiTmMuA = {
+            "id" = "UeiTmMuA";
+            "file" = "make_bubbles_pop-0.4.0-beta.4-fabric-mc26.3+.jar";
+            "hash" = "sha512-xbsgeGeXyC5BA2oYgjYZiX19v5fpUGNyvtO4pOvX1smk095UOYiqoEW3NvTMYLDNacr6o31p3GupxaRoH71d3w==";
+        };
     in {
         "9w2TMjsI" = _9w2TMjsI;
         "Lx3YYG6X" = _Lx3YYG6X;
@@ -194,6 +204,8 @@ let
         "6RAYmfM6" = _6RAYmfM6;
         "o4aupTp0" = _o4aupTp0;
         "GqAK9Bmd" = _GqAK9Bmd;
+        "pDp9Wqxc" = _pDp9Wqxc;
+        "UeiTmMuA" = _UeiTmMuA;
         "fabric-1.18" = _VIu5oLuy;
         "fabric-1.18.1" = _VIu5oLuy;
         "fabric-1.18.2" = _VIu5oLuy;
@@ -227,6 +239,8 @@ let
         "fabric-26.1.1" = _i2xetCBK;
         "fabric-26.1.2" = _i2xetCBK;
         "fabric-26.2" = _CAFPNCYd;
+        "fabric-26.4" = _UeiTmMuA;
+        "fabric-26.3" = _UeiTmMuA;
         "quilt-1.17" = _Lx3YYG6X;
         "quilt-1.17.1" = _Lx3YYG6X;
         "quilt-1.18" = _VIu5oLuy;
@@ -289,8 +303,9 @@ let
         "neoforge-26.1" = _6RAYmfM6;
         "neoforge-26.1.1" = _6RAYmfM6;
         "neoforge-26.1.2" = _6RAYmfM6;
-        "neoforge-26.2" = _GqAK9Bmd;
-        "neoforge-26.3" = _GqAK9Bmd;
+        "neoforge-26.2" = _pDp9Wqxc;
+        "neoforge-26.3" = _pDp9Wqxc;
+        "neoforge-26.4" = _pDp9Wqxc;
         "pkg-0.0.1" = _9w2TMjsI;
         "pkg-0.0.2" = _Lx3YYG6X;
         "pkg-0.1.0-fabric" = _JHZtMWHD;
@@ -310,7 +325,8 @@ let
         "pkg-0.3.4-fabric" = _CAFPNCYd;
         "pkg-0.4.0-beta.2" = _o4aupTp0;
         "pkg-0.4.0-beta.3" = _GqAK9Bmd;
-        "default" = _GqAK9Bmd;
+        "pkg-0.4.0-beta.4" = _UeiTmMuA;
+        "default" = _UeiTmMuA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "make_bubbles_pop";

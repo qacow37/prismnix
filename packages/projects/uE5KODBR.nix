@@ -86,6 +86,11 @@ let
             "file" = "Friendermite_NEOFORGE_v1.0.6_mc26.3.jar";
             "hash" = "sha512-b2dBF4jsVPq4bZMpcdZZhf3Q/YonLtl3+DSM38U4llPaiPatqGlOcqvPlpHhuu/3SIU09MSzHd4FJ3XOMLXNHw==";
         };
+        _mGquIh0J = {
+            "id" = "mGquIh0J";
+            "file" = "Friendermite_NEOFORGE_v1.0.6_mc26.4.jar";
+            "hash" = "sha512-AqSiDxy+8KHUg9IPlgOw/izaT3sPvNOLwPZhVVm+vAwTLQMvIE+1h6a3HaU6jJAKTMvp6I74yxFrpmjW1k7exA==";
+        };
     in {
         "679wB1yE" = _679wB1yE;
         "kKJkPL2v" = _kKJkPL2v;
@@ -104,6 +109,7 @@ let
         "qkHqfyes" = _qkHqfyes;
         "nBcl4MjG" = _nBcl4MjG;
         "L1uVEyxo" = _L1uVEyxo;
+        "mGquIh0J" = _mGquIh0J;
         "forge-1.18.2" = _679wB1yE;
         "forge-1.19.2" = _kKJkPL2v;
         "forge-1.19.3" = _uWmL7OBQ;
@@ -124,9 +130,10 @@ let
         "neoforge-26.1.2" = _qkHqfyes;
         "neoforge-26.2" = _nBcl4MjG;
         "neoforge-26.3" = _L1uVEyxo;
+        "neoforge-26.4" = _mGquIh0J;
         "pkg-1.0.4" = _679wB1yE;
-        "pkg-1.0.6" = _L1uVEyxo;
-        "default" = _L1uVEyxo;
+        "pkg-1.0.6" = _mGquIh0J;
+        "default" = _mGquIh0J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "friendermite";

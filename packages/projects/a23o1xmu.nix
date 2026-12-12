@@ -176,6 +176,16 @@ let
             "file" = "talentium-1.1.jar";
             "hash" = "sha512-MAS5xLkwi2M005O9fgqUbjStWZ6cc3qro3FK9jGqmjI5l+r8jcbpnJMN1lLdntHv90Le5f0k26odKUuBgdlRBw==";
         };
+        _NAGW6a9r = {
+            "id" = "NAGW6a9r";
+            "file" = "talentium-1.1.1.zip";
+            "hash" = "sha512-rRWiwFG3u7CvYxnfxZKpl4D9yf/3UE4mudeTiG0pWhZQ9R9TpX6R4oduszB/RZKTz9sbMaJ5weAkoAJ0AEARoQ==";
+        };
+        _zeHbiiwe = {
+            "id" = "zeHbiiwe";
+            "file" = "talentium-1.1.1.jar";
+            "hash" = "sha512-O2cDKAdAtHWwtAaPKk6XDjDgO+wc1YZF16J6OKboA9xa8zjXuD9iLnHaBnJvBhjtnNtloSTVpcanmTKpLiBxPg==";
+        };
     in {
         "ksVEwnmJ" = _ksVEwnmJ;
         "2pkUP9y8" = _2pkUP9y8;
@@ -212,6 +222,8 @@ let
         "VuF3h7wD" = _VuF3h7wD;
         "T6XSVyce" = _T6XSVyce;
         "RUOQlcPU" = _RUOQlcPU;
+        "NAGW6a9r" = _NAGW6a9r;
+        "zeHbiiwe" = _zeHbiiwe;
         "datapack-1.20" = _r8EpmrTT;
         "datapack-1.20.1" = _r8EpmrTT;
         "datapack-1.20.2" = _kTB1hTuF;
@@ -231,6 +243,7 @@ let
         "datapack-26.1.2" = _p4MWHMPb;
         "datapack-26.2" = _Fn4TRQmH;
         "datapack-26.3" = _T6XSVyce;
+        "datapack-26.4" = _NAGW6a9r;
         "fabric-1.20" = _RdWWPZMo;
         "fabric-1.20.1" = _RdWWPZMo;
         "fabric-1.20.2" = _1YTYoPPs;
@@ -250,6 +263,7 @@ let
         "fabric-26.1.2" = _f1OKB3dV;
         "fabric-26.2" = _VuF3h7wD;
         "fabric-26.3" = _RUOQlcPU;
+        "fabric-26.4" = _zeHbiiwe;
         "forge-1.20" = _RdWWPZMo;
         "forge-1.20.1" = _RdWWPZMo;
         "forge-1.20.2" = _1YTYoPPs;
@@ -269,6 +283,7 @@ let
         "forge-26.1.2" = _f1OKB3dV;
         "forge-26.2" = _VuF3h7wD;
         "forge-26.3" = _RUOQlcPU;
+        "forge-26.4" = _zeHbiiwe;
         "quilt-1.20" = _RdWWPZMo;
         "quilt-1.20.1" = _RdWWPZMo;
         "quilt-1.20.2" = _1YTYoPPs;
@@ -288,6 +303,7 @@ let
         "quilt-26.1.2" = _f1OKB3dV;
         "quilt-26.2" = _VuF3h7wD;
         "quilt-26.3" = _RUOQlcPU;
+        "quilt-26.4" = _zeHbiiwe;
         "neoforge-1.21.2" = _J28MgkvI;
         "neoforge-1.21.3" = _Y70ZBfBv;
         "neoforge-1.21.4" = _ALsp6iHb;
@@ -302,6 +318,7 @@ let
         "neoforge-26.1.2" = _f1OKB3dV;
         "neoforge-26.2" = _VuF3h7wD;
         "neoforge-26.3" = _RUOQlcPU;
+        "neoforge-26.4" = _zeHbiiwe;
         "pkg-0.21" = _ksVEwnmJ;
         "pkg-0.22" = _2pkUP9y8;
         "pkg-0.22+mod" = _VMyTvM0D;
@@ -337,7 +354,9 @@ let
         "pkg-1.0.7+mod" = _VuF3h7wD;
         "pkg-1.1" = _T6XSVyce;
         "pkg-1.1+mod" = _RUOQlcPU;
-        "default" = _RUOQlcPU;
+        "pkg-1.1.1" = _NAGW6a9r;
+        "pkg-1.1.1+mod" = _zeHbiiwe;
+        "default" = _zeHbiiwe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "talentium";

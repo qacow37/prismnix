@@ -321,6 +321,66 @@ let
             "file" = "modifiedbiomesource-neoforge-0.0.5+26.3.jar";
             "hash" = "sha512-lB0Dr3hI4vvOOBUIGS/WrMa4pQO7d3IlLfxNAK+xT0Kg/t7qRvhHD1fX2AMfMlQi2+/dMO1bmEh29MM8JIf+yA==";
         };
+        _HV4iEIdV = {
+            "id" = "HV4iEIdV";
+            "file" = "modifiedbiomesource-fabric-0.0.6+1.20.1.jar";
+            "hash" = "sha512-qubAxDQsS7IV5ySrbIqYIEMY4Yp2hLZaxGgas2huanHVjLxPy6jkbG9hcW2rQs2HQ4sWmHrmHg+/3I19jUWLmg==";
+        };
+        _Gvk5JnIO = {
+            "id" = "Gvk5JnIO";
+            "file" = "modifiedbiomesource-forge-0.0.6+1.20.1.jar";
+            "hash" = "sha512-hAGTG3XoYkbpp1FsQ7PN/SWtoz83a9fAGhN0xXtXa3zf/htxPUpwn2pMDBhxuhAf4C09ql46h3lJduMD++LEUw==";
+        };
+        _K2wfMp1s = {
+            "id" = "K2wfMp1s";
+            "file" = "modifiedbiomesource-fabric-0.0.6+1.21.1.jar";
+            "hash" = "sha512-nws4HmVgkx9bCY0BHaErnczm2A+yutloinAtv61heIKBJL5JqKk0vkjMr+gOpFfAyA4yc3eLzf4/hYpPq2I3LQ==";
+        };
+        _cckLf9Ui = {
+            "id" = "cckLf9Ui";
+            "file" = "modifiedbiomesource-neoforge-0.0.6+1.21.1.jar";
+            "hash" = "sha512-SjXiZ66MONSgU2pQCgBS/WIP1KsJTcOQ6mLUm9mn5sS7yu+Xvk/O+4lXEjWcFJQU9rz94fq4Dz85oQ9EeaE32g==";
+        };
+        _oKbBoQI0 = {
+            "id" = "oKbBoQI0";
+            "file" = "modifiedbiomesource-fabric-0.0.6+26.1.jar";
+            "hash" = "sha512-AwhulkewqEMY5HSwD4XBbS1+pSKgsYNcDCQHsdL5aTUxih29MQMrySAD3huIxVZ6j0G7ywqKxBu5JT+33h0jBg==";
+        };
+        _GVKj9V6j = {
+            "id" = "GVKj9V6j";
+            "file" = "modifiedbiomesource-neoforge-0.0.6+26.1.jar";
+            "hash" = "sha512-iKqCYE7RR/ba9hcHGXQomMlVV+5euVB294D8WtFO7peb428/Y05ydQps9/QMn4zXbpa2bwHDtjNmp5hNJ9FFOQ==";
+        };
+        _ZLm3nFhS = {
+            "id" = "ZLm3nFhS";
+            "file" = "modifiedbiomesource-fabric-0.0.6+26.2.jar";
+            "hash" = "sha512-Br68LJelGnDRgtL0mW06VqmaXKj1qmBEsBzb9iOgSvPbv7pVgzvMr0P59+xAwgKhjmSmPyg1bO7c2DxdV1Wtkg==";
+        };
+        _Y4sfTpR0 = {
+            "id" = "Y4sfTpR0";
+            "file" = "modifiedbiomesource-neoforge-0.0.6+26.2.jar";
+            "hash" = "sha512-GmQRLh17kcbG8jCTn1rSFs8aU6Q/upMQ92iB7G/3z0IjWNtfB3KuGHJ3h6JRyhIj+pVazjUlM5k4wV/EllIFuA==";
+        };
+        _L2q2XzW5 = {
+            "id" = "L2q2XzW5";
+            "file" = "modifiedbiomesource-fabric-0.0.6+26.3.jar";
+            "hash" = "sha512-RlvhOOPePb/jJuWXEL8KE/IJzAuTeqn/lBiV6DakDeL4FS6pqFmJOnWWAuaVvgnw+lVPFOVxumGgho0H/+r4fg==";
+        };
+        _GCfBisXz = {
+            "id" = "GCfBisXz";
+            "file" = "modifiedbiomesource-neoforge-0.0.6+26.3.jar";
+            "hash" = "sha512-PvIXTTyiVm3sYuA2cnXl8W+On1KNsAjz+cGTSc/UfRMdsWvaj0K0bnH7QBeu7aRr623Bhfr/dtiLA1jW+PoY7A==";
+        };
+        _V1UibaPr = {
+            "id" = "V1UibaPr";
+            "file" = "modifiedbiomesource-fabric-0.0.6+26.4.jar";
+            "hash" = "sha512-Jng3qVCdT2mseBo78gP5hh5jPXYonACoOTaR3PTwdIx9W4QFyniIzeWAPpeDhtJ38H9kyft2DZPRKXnSVJJjMA==";
+        };
+        _dKkLP76E = {
+            "id" = "dKkLP76E";
+            "file" = "modifiedbiomesource-neoforge-0.0.6+26.4.jar";
+            "hash" = "sha512-XEwUzMp4Uk2qWF2b0AtBRQa0oqkMRm1vk2bC+kbrTVK5D9iohyQIa3WI77kB7s3+A/nvPrM+zEI+xty87Ikb2g==";
+        };
     in {
         "zUSSluW2" = _zUSSluW2;
         "o9pxehBc" = _o9pxehBc;
@@ -386,9 +446,21 @@ let
         "nFNTnL2D" = _nFNTnL2D;
         "2XcbHgfE" = _2XcbHgfE;
         "ySrvboUn" = _ySrvboUn;
-        "fabric-1.20.1" = _Qeq2S9zL;
+        "HV4iEIdV" = _HV4iEIdV;
+        "Gvk5JnIO" = _Gvk5JnIO;
+        "K2wfMp1s" = _K2wfMp1s;
+        "cckLf9Ui" = _cckLf9Ui;
+        "oKbBoQI0" = _oKbBoQI0;
+        "GVKj9V6j" = _GVKj9V6j;
+        "ZLm3nFhS" = _ZLm3nFhS;
+        "Y4sfTpR0" = _Y4sfTpR0;
+        "L2q2XzW5" = _L2q2XzW5;
+        "GCfBisXz" = _GCfBisXz;
+        "V1UibaPr" = _V1UibaPr;
+        "dKkLP76E" = _dKkLP76E;
+        "fabric-1.20.1" = _HV4iEIdV;
         "fabric-1.21" = _r6i2qPRK;
-        "fabric-1.21.1" = _408HegmQ;
+        "fabric-1.21.1" = _K2wfMp1s;
         "fabric-1.21.2" = _Rf7vLifh;
         "fabric-1.21.3" = _Rf7vLifh;
         "fabric-1.21.4" = _Rf7vLifh;
@@ -399,15 +471,16 @@ let
         "fabric-1.21.9" = _wxAMra7O;
         "fabric-1.21.10" = _wxAMra7O;
         "fabric-1.21.11" = _pyo3cexF;
-        "fabric-26.1" = _MsTNSVjY;
-        "fabric-26.1.1" = _MsTNSVjY;
-        "fabric-26.1.2" = _MsTNSVjY;
-        "fabric-26.2" = _Xh6vbY7v;
-        "fabric-26.3" = _2XcbHgfE;
-        "forge-1.20.1" = _lC55qJjU;
-        "neoforge-1.20.1" = _lC55qJjU;
+        "fabric-26.1" = _oKbBoQI0;
+        "fabric-26.1.1" = _oKbBoQI0;
+        "fabric-26.1.2" = _oKbBoQI0;
+        "fabric-26.2" = _ZLm3nFhS;
+        "fabric-26.3" = _L2q2XzW5;
+        "fabric-26.4" = _V1UibaPr;
+        "forge-1.20.1" = _Gvk5JnIO;
+        "neoforge-1.20.1" = _Gvk5JnIO;
         "neoforge-1.21" = _WjQEIMVZ;
-        "neoforge-1.21.1" = _UHWTUM9l;
+        "neoforge-1.21.1" = _cckLf9Ui;
         "neoforge-1.21.2" = _f6T8Sjx9;
         "neoforge-1.21.3" = _f6T8Sjx9;
         "neoforge-1.21.4" = _f6T8Sjx9;
@@ -418,11 +491,12 @@ let
         "neoforge-1.21.9" = _cNSeiNVX;
         "neoforge-1.21.10" = _cNSeiNVX;
         "neoforge-1.21.11" = _XzrQWiVR;
-        "neoforge-26.1" = _LS4OkapI;
-        "neoforge-26.1.1" = _LS4OkapI;
-        "neoforge-26.1.2" = _LS4OkapI;
-        "neoforge-26.2" = _nFNTnL2D;
-        "neoforge-26.3" = _ySrvboUn;
+        "neoforge-26.1" = _GVKj9V6j;
+        "neoforge-26.1.1" = _GVKj9V6j;
+        "neoforge-26.1.2" = _GVKj9V6j;
+        "neoforge-26.2" = _Y4sfTpR0;
+        "neoforge-26.3" = _GCfBisXz;
+        "neoforge-26.4" = _dKkLP76E;
         "pkg-0.0.1+1.20.1" = _o9pxehBc;
         "pkg-0.0.1+1.21" = _PUWdJ5Jb;
         "pkg-0.0.1+1.21.2" = _smYiO1CZ;
@@ -455,7 +529,13 @@ let
         "pkg-0.0.5+26.1" = _LS4OkapI;
         "pkg-0.0.5+26.2" = _nFNTnL2D;
         "pkg-0.0.5+26.3" = _ySrvboUn;
-        "default" = _ySrvboUn;
+        "pkg-0.0.6+1.20.1" = _Gvk5JnIO;
+        "pkg-0.0.6+1.21.1" = _cckLf9Ui;
+        "pkg-0.0.6+26.1" = _GVKj9V6j;
+        "pkg-0.0.6+26.2" = _Y4sfTpR0;
+        "pkg-0.0.6+26.3" = _GCfBisXz;
+        "pkg-0.0.6+26.4" = _dKkLP76E;
+        "default" = _dKkLP76E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modifiedbiomesource";

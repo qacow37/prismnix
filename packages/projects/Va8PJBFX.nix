@@ -306,6 +306,16 @@ let
             "file" = "renderscale-2.0.0-beta.1-neoforge+1.21.1.jar";
             "hash" = "sha512-8lrErMZYogP+QHrnm+JgwFPeAdGLLkc1pCr2CkYFBGvfrHMsPfLQrDCUacr0cZ1aQvodf7vaF/aW1nP+J4OuDg==";
         };
+        _DvdpYMTE = {
+            "id" = "DvdpYMTE";
+            "file" = "renderscale-2.0.0-beta.2-fabric+26.4.jar";
+            "hash" = "sha512-LLflF8YtaUZx/YjqWCYWr5jffo9+aS+P4E75eb5JJeJQ4tb2GR06MmOraOBZBs4Tyu0y0OekYyTurCt6KEH5JA==";
+        };
+        _m46XZslB = {
+            "id" = "m46XZslB";
+            "file" = "renderscale-2.0.0-beta.2-neoforge+26.4.jar";
+            "hash" = "sha512-rAMM7f75yoZD3WVyw/674I9H/jvDC6xJMwb2eKDBPpEjkDVE22GAZjdsYdc1Mf73BtBfHip9CFJ4s5hnkSQ7jA==";
+        };
     in {
         "7ljaYSV1" = _7ljaYSV1;
         "PXdpgdd9" = _PXdpgdd9;
@@ -368,6 +378,8 @@ let
         "mRUJy2KE" = _mRUJy2KE;
         "E7lWEtXn" = _E7lWEtXn;
         "PrBFeF1E" = _PrBFeF1E;
+        "DvdpYMTE" = _DvdpYMTE;
+        "m46XZslB" = _m46XZslB;
         "fabric-1.21.4" = _9Ka6PhI5;
         "fabric-1.21" = _mRUJy2KE;
         "fabric-1.21.1" = _mRUJy2KE;
@@ -384,6 +396,7 @@ let
         "fabric-1.20.1" = _6PR3KNM6;
         "fabric-26.2" = _EJ7KZw6k;
         "fabric-26.3" = _5vAF6Ow0;
+        "fabric-26.4" = _DvdpYMTE;
         "neoforge-1.21.4" = _yvpdyyJg;
         "neoforge-1.21" = _PrBFeF1E;
         "neoforge-1.21.1" = _PrBFeF1E;
@@ -394,6 +407,7 @@ let
         "neoforge-26.1.2" = _ZPJEoAwy;
         "neoforge-26.2" = _chLvB6d5;
         "neoforge-26.3" = _2G84PrpX;
+        "neoforge-26.4" = _m46XZslB;
         "forge-1.20.1" = _E7lWEtXn;
         "pkg-1.0" = _wzrQQ6Z9;
         "pkg-1.1" = _yvpdyyJg;
@@ -441,7 +455,9 @@ let
         "pkg-2.0.0-beta.1-fabric+1.21.1" = _mRUJy2KE;
         "pkg-2.0.0-beta.1-forge+1.20.1" = _E7lWEtXn;
         "pkg-2.0.0-beta.1-neoforge+1.21.1" = _PrBFeF1E;
-        "default" = _PrBFeF1E;
+        "pkg-2.0.0-beta.2-fabric+26.4" = _DvdpYMTE;
+        "pkg-2.0.0-beta.2-neoforge+26.4" = _m46XZslB;
+        "default" = _m46XZslB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "renderscale";

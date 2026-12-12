@@ -91,6 +91,11 @@ let
             "file" = "Smooth PvP Overlay 26.3.zip";
             "hash" = "sha512-nnrtAxtrns/RRek/OjaS52ou5P/74BssJ/JVxgwB4IFxl2Bg/rZHTUhWInFZ2jtG4w8XnRsJ07Blq0niFUNleA==";
         };
+        _ZdFUQjEF = {
+            "id" = "ZdFUQjEF";
+            "file" = "Smooth PvP Overlay 26.4.zip";
+            "hash" = "sha512-RkjALpEUTmZ0VymJA08ZXLO93dp5ajVnyQasUb/AART+7FVu6a4MxpuebICoBBtcj+sxaVz3fb65sFkR8Y5/5Q==";
+        };
     in {
         "5S5cbcMQ" = _5S5cbcMQ;
         "537ojF3K" = _537ojF3K;
@@ -110,6 +115,7 @@ let
         "s6e6r5KJ" = _s6e6r5KJ;
         "GMcSBL6n" = _GMcSBL6n;
         "weTkGkbj" = _weTkGkbj;
+        "ZdFUQjEF" = _ZdFUQjEF;
         "minecraft-1.19" = _537ojF3K;
         "minecraft-1.19.1" = _OVd6OOye;
         "minecraft-1.19.2" = _OVd6OOye;
@@ -138,6 +144,7 @@ let
         "minecraft-26.1.2" = _s6e6r5KJ;
         "minecraft-26.2" = _GMcSBL6n;
         "minecraft-26.3" = _weTkGkbj;
+        "minecraft-26.4" = _ZdFUQjEF;
         "pkg-1.19" = _537ojF3K;
         "pkg-1.19.1-1.19.2" = _OVd6OOye;
         "pkg-1.19.3-1.19.4" = _g1WUFg8v;
@@ -155,7 +162,8 @@ let
         "pkg-26.1.1-26.1.2" = _s6e6r5KJ;
         "pkg-26.2" = _GMcSBL6n;
         "pkg-26.3" = _weTkGkbj;
-        "default" = _weTkGkbj;
+        "pkg-26.4" = _ZdFUQjEF;
+        "default" = _ZdFUQjEF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-pvp-default";

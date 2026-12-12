@@ -2021,6 +2021,21 @@ let
             "file" = "Ping-Wheel-1.12.2-fabric-26.3.jar";
             "hash" = "sha512-cZXSg6b9oV2lycPAnCpoe7fsrJ+0d5idOOR0x/2IYLcqOdB5ZELamxuQc+JSftQzldRrK2kAhrUSqSLfcm2eHA==";
         };
+        _1VJbB8nQ = {
+            "id" = "1VJbB8nQ";
+            "file" = "Ping-Wheel-1.12.1-forge-26.4.jar";
+            "hash" = "sha512-HQC6sAk4UgIZ0WMFyJlrRI1PLda+aUpttx+weH1unq0KuosrVqHq/QfBMrYjrLWOjFNra+cN2XmE3XBfP7ppDA==";
+        };
+        _wWPGMZRZ = {
+            "id" = "wWPGMZRZ";
+            "file" = "Ping-Wheel-1.12.1-neoforge-26.4.jar";
+            "hash" = "sha512-uJD735eA9AXCoGzTRuXR5rEfCsrzGG8ScTP3JH5fG5AgT/qgm/6UBZB1AUHzK078nVGgMEUS89XbFs5hdaFP3w==";
+        };
+        _wUufFQM9 = {
+            "id" = "wUufFQM9";
+            "file" = "Ping-Wheel-1.12.1-fabric-26.4.jar";
+            "hash" = "sha512-Hj0uW+1YTUXAAWXG7D2S5fiAlfUbQgwz+iLcqdP4+OA81jlGwr1RTl7jegWYazRqFXzT/z6hLt3AE/TLiJaMRA==";
+        };
     in {
         "GoaYrJtq" = _GoaYrJtq;
         "la76KSVr" = _la76KSVr;
@@ -2426,6 +2441,9 @@ let
         "vD9wdhgD" = _vD9wdhgD;
         "cuksLtI4" = _cuksLtI4;
         "3o7Yk0qP" = _3o7Yk0qP;
+        "1VJbB8nQ" = _1VJbB8nQ;
+        "wWPGMZRZ" = _wWPGMZRZ;
+        "wUufFQM9" = _wUufFQM9;
         "fabric-1.19.2" = _YZq9qCKW;
         "fabric-1.18" = _r6boRKMS;
         "fabric-1.18.1" = _r6boRKMS;
@@ -2458,6 +2476,7 @@ let
         "fabric-26.1.2" = _J96qMveQ;
         "fabric-26.2" = _lsH1el9E;
         "fabric-26.3" = _3o7Yk0qP;
+        "fabric-26.4" = _wUufFQM9;
         "forge-1.18" = _fskCFJer;
         "forge-1.18.1" = _fskCFJer;
         "forge-1.18.2" = _fskCFJer;
@@ -2488,6 +2507,7 @@ let
         "forge-26.1.2" = _AKq7AxKu;
         "forge-26.2" = _3IWWPPZR;
         "forge-26.3" = _vD9wdhgD;
+        "forge-26.4" = _1VJbB8nQ;
         "neoforge-1.21.1" = _Zrh2Fmn9;
         "neoforge-1.21.3" = _Mbn8rUwq;
         "neoforge-1.21.4" = _eSTRYtah;
@@ -2505,6 +2525,7 @@ let
         "neoforge-26.1.2" = _8m8a3CmD;
         "neoforge-26.2" = _GpkuKrbi;
         "neoforge-26.3" = _cuksLtI4;
+        "neoforge-26.4" = _wWPGMZRZ;
         "pkg-1.1.0" = _la76KSVr;
         "pkg-1.1.1" = _LyWcobRx;
         "pkg-1.2.0" = _GEBuWKXt;
@@ -2528,9 +2549,9 @@ let
         "pkg-1.11.0" = _DYlGFwQ1;
         "pkg-1.11.1" = _qGBUbFtb;
         "pkg-1.12.0" = _Cews9c21;
-        "pkg-1.12.1" = _lsH1el9E;
+        "pkg-1.12.1" = _wUufFQM9;
         "pkg-1.12.2" = _3o7Yk0qP;
-        "default" = _3o7Yk0qP;
+        "default" = _wUufFQM9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ping-wheel";

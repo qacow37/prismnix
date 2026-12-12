@@ -86,6 +86,16 @@ let
             "file" = "end_villager_trader-1.0.1-neoforge-26.2.jar";
             "hash" = "sha512-XXYHh+lvsy6vdv4cWuMjW1Mi2X29qr5J9n50zDR+TenyBmyMCwyEkoZJSCo3S+v2gabWazo+ycYay3LFjBTLJw==";
         };
+        _SSO9RVoU = {
+            "id" = "SSO9RVoU";
+            "file" = "end_villager_trader-1.0.1 Fabric 26.4.jar";
+            "hash" = "sha512-czmpxwUjXTXDt/iTy7XUs7re5OhQwjJMKdS1IO3bbLpfRVioK5jASNSLljUj52qYyHTTl47xvBBPo+BxopjzOw==";
+        };
+        _4epoSJoT = {
+            "id" = "4epoSJoT";
+            "file" = "end_villager_trader-1.0.1 Neoforge 26.4.jar";
+            "hash" = "sha512-f/kEWhKpdsiACefuPd/F7V84rdXZ+Fnv5ey51lVNBfWDhHtP901orCdL3tHda8JiVai4MMqFVQMYxgO8/bzSZQ==";
+        };
     in {
         "up0VlTa2" = _up0VlTa2;
         "Ulxcy9ES" = _Ulxcy9ES;
@@ -104,6 +114,8 @@ let
         "KfCipTJs" = _KfCipTJs;
         "jTXsQM4L" = _jTXsQM4L;
         "rTuSS3UT" = _rTuSS3UT;
+        "SSO9RVoU" = _SSO9RVoU;
+        "4epoSJoT" = _4epoSJoT;
         "forge-1.20.1" = _pFyAkhSR;
         "neoforge-1.20.6" = _HTTQXFNf;
         "neoforge-1.21.1" = _AeUm3GSA;
@@ -112,12 +124,14 @@ let
         "neoforge-26.1.2" = _XKwaYjQw;
         "neoforge-26.3" = _bM50aoBn;
         "neoforge-26.2" = _rTuSS3UT;
+        "neoforge-26.4" = _4epoSJoT;
         "fabric-1.20.1" = _KfCipTJs;
         "fabric-1.21.1" = _jTXsQM4L;
         "fabric-26.3" = _rzmwKLHP;
+        "fabric-26.4" = _SSO9RVoU;
         "pkg-1.0.0" = _DUOjyzXO;
-        "pkg-1.0.1" = _rTuSS3UT;
-        "default" = _rTuSS3UT;
+        "pkg-1.0.1" = _4epoSJoT;
+        "default" = _4epoSJoT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "end-villager-trader";

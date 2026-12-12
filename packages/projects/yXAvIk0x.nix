@@ -576,6 +576,11 @@ let
             "file" = "scribble-2.1.0+mc26.3.jar";
             "hash" = "sha512-F0c13MvkmGdWDUC6hNMEgA5Jsfb7vaSSQym9At/MYv8BOCR/p5EELKf8insuW6IEYa0XP2rSsXS+0wyJ/fxRfg==";
         };
+        _eIt5gp1A = {
+            "id" = "eIt5gp1A";
+            "file" = "scribble-2.1.0+mc26.4.jar";
+            "hash" = "sha512-a4XGsDyazNfsb1pM2O1Jc0yztSWwO4KvPRd79Bn3iz3JobKmeYFiGhH0rM9I+OihcNhJ0Wf/DYOB4gVsgbfy8w==";
+        };
     in {
         "8JHY6bdP" = _8JHY6bdP;
         "a924mZ1T" = _a924mZ1T;
@@ -692,6 +697,7 @@ let
         "loqKaasF" = _loqKaasF;
         "GPdSyg7Y" = _GPdSyg7Y;
         "aXAUZoEb" = _aXAUZoEb;
+        "eIt5gp1A" = _eIt5gp1A;
         "fabric-1.20" = _JfU9T1bG;
         "fabric-1.20.1" = _JfU9T1bG;
         "fabric-1.20.2" = _8JHY6bdP;
@@ -716,6 +722,7 @@ let
         "fabric-26.1.2" = _GPdSyg7Y;
         "fabric-26.2" = _lHq8aTGm;
         "fabric-26.3" = _aXAUZoEb;
+        "fabric-26.4" = _eIt5gp1A;
         "quilt-1.20" = _JfU9T1bG;
         "quilt-1.20.1" = _JfU9T1bG;
         "quilt-1.20.2" = _8JHY6bdP;
@@ -740,6 +747,7 @@ let
         "quilt-26.1.2" = _GPdSyg7Y;
         "quilt-26.2" = _lHq8aTGm;
         "quilt-26.3" = _aXAUZoEb;
+        "quilt-26.4" = _eIt5gp1A;
         "neoforge-1.21.2" = _NClj53kg;
         "neoforge-1.21.3" = _NClj53kg;
         "neoforge-1.21" = _I0KbSlL9;
@@ -759,6 +767,7 @@ let
         "neoforge-26.1.2" = _GPdSyg7Y;
         "neoforge-26.2" = _lHq8aTGm;
         "neoforge-26.3" = _aXAUZoEb;
+        "neoforge-26.4" = _eIt5gp1A;
         "forge-1.20" = _aiNs4ig8;
         "forge-1.20.1" = _aiNs4ig8;
         "pkg-0.1.0-beta" = _8JHY6bdP;
@@ -876,7 +885,8 @@ let
         "pkg-2.1.0-beta1+mc26.3" = _loqKaasF;
         "pkg-2.1.0+mc26.1.2" = _GPdSyg7Y;
         "pkg-2.1.0+mc26.3" = _aXAUZoEb;
-        "default" = _aXAUZoEb;
+        "pkg-2.1.0+mc26.4" = _eIt5gp1A;
+        "default" = _eIt5gp1A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scribble";

@@ -141,6 +141,11 @@ let
             "file" = "Visible Ores 26.3.zip";
             "hash" = "sha512-+m0Sg0yuixg6D+3LslHvD+8Audk4yV1o9hgfTg4Qm5iMXGTvOFtleWz2Z6zGEq/4Ja8x5gLbbXb3HSeQsqFvtw==";
         };
+        _jYIhmLBN = {
+            "id" = "jYIhmLBN";
+            "file" = "Visible Ores 26.4.zip";
+            "hash" = "sha512-HUTrtqvFRCu+9lvQYiIzlDmg9zDnIEHPRDfv9cawn27EQ3j9Gr6i8q+aURuKh5+ebOv3x2I7HL5M7FUSZYqWmQ==";
+        };
     in {
         "LywxYWgw" = _LywxYWgw;
         "XJZf4ik0" = _XJZf4ik0;
@@ -170,6 +175,7 @@ let
         "ZWu9hlbd" = _ZWu9hlbd;
         "sgGeG4Qx" = _sgGeG4Qx;
         "CS7DgWYn" = _CS7DgWYn;
+        "jYIhmLBN" = _jYIhmLBN;
         "minecraft-1.21.5" = _LRW0FtF5;
         "minecraft-1.21.6" = _OHWGQ51Z;
         "minecraft-1.21.7" = _OvhpTPkM;
@@ -204,6 +210,7 @@ let
         "minecraft-1.21.2" = _noiIj3yb;
         "minecraft-1.21.3" = _noiIj3yb;
         "minecraft-1.21.4" = _G8csDrh0;
+        "minecraft-26.4" = _jYIhmLBN;
         "pkg-1.21.5" = _LRW0FtF5;
         "pkg-1.21.6" = _OHWGQ51Z;
         "pkg-1.21.7-8" = _OvhpTPkM;
@@ -224,7 +231,8 @@ let
         "pkg-1.21-1.21.1" = _yFKblrMT;
         "pkg-1.21.2-3" = _noiIj3yb;
         "pkg-1.21.4" = _G8csDrh0;
-        "default" = _CS7DgWYn;
+        "pkg-26.4" = _jYIhmLBN;
+        "default" = _jYIhmLBN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "visible-ores-legend242900";

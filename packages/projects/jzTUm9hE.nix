@@ -651,6 +651,11 @@ let
             "file" = "justmobheads-26.3.0-9.7.jar";
             "hash" = "sha512-bl8wvs7c4IxWhBzgydZylXCrnXfhXQ4ONnmXE1+sUVta1WOSDo+hyrXkCKrmvlVG1SDxRrgIlPCDE4/rei7JEA==";
         };
+        _5ew2Cqj3 = {
+            "id" = "5ew2Cqj3";
+            "file" = "justmobheads-26.4.0-9.7.jar";
+            "hash" = "sha512-uDfCZcOU09EY61Nq9vW2Rny1LmWNkod8mGgBNIgf3ZY26P+R1m6EF1uCkUiBu1BnJbgovYtiwppYX7pYjd+fdQ==";
+        };
     in {
         "DzJtFutk" = _DzJtFutk;
         "eWQgyDXr" = _eWQgyDXr;
@@ -782,6 +787,7 @@ let
         "B2kIPB5a" = _B2kIPB5a;
         "ctDE2apx" = _ctDE2apx;
         "QASt1IJx" = _QASt1IJx;
+        "5ew2Cqj3" = _5ew2Cqj3;
         "fabric-1.16.5" = _L4mKsIWI;
         "fabric-1.18.2" = _eLj2gDSz;
         "fabric-1.19.2" = _uLYmLqGg;
@@ -811,6 +817,7 @@ let
         "fabric-26.1.2" = _ctDE2apx;
         "fabric-26.2" = _ET6xd2Qy;
         "fabric-26.3" = _QASt1IJx;
+        "fabric-26.4" = _5ew2Cqj3;
         "forge-1.16.5" = _GfB4aGcL;
         "forge-1.18.2" = _eLj2gDSz;
         "forge-1.19.2" = _uLYmLqGg;
@@ -838,6 +845,7 @@ let
         "forge-26.1.2" = _ctDE2apx;
         "forge-26.2" = _ET6xd2Qy;
         "forge-26.3" = _QASt1IJx;
+        "forge-26.4" = _5ew2Cqj3;
         "quilt-1.18.2" = _eLj2gDSz;
         "quilt-1.19.2" = _uLYmLqGg;
         "quilt-1.19.3" = _Eqr9XjZN;
@@ -866,6 +874,7 @@ let
         "quilt-26.1.2" = _ctDE2apx;
         "quilt-26.2" = _ET6xd2Qy;
         "quilt-26.3" = _QASt1IJx;
+        "quilt-26.4" = _5ew2Cqj3;
         "neoforge-1.20.2" = _irWUYls4;
         "neoforge-1.20.1" = _IvzONc7h;
         "neoforge-1.20.3" = _j3oxfUW6;
@@ -889,6 +898,7 @@ let
         "neoforge-26.1.2" = _ctDE2apx;
         "neoforge-26.2" = _ET6xd2Qy;
         "neoforge-26.3" = _QASt1IJx;
+        "neoforge-26.4" = _5ew2Cqj3;
         "pkg-1.16.5-5.9-fabric" = _DzJtFutk;
         "pkg-1.18.2-5.9-fabric" = _eWQgyDXr;
         "pkg-1.19.2-5.9-fabric" = _Wdhxk4Pc;
@@ -1017,7 +1027,8 @@ let
         "pkg-1.21.1-9.7-fabric+forge+neo" = _B2kIPB5a;
         "pkg-26.1.2-9.7-fabric+forge+neo" = _ctDE2apx;
         "pkg-26.3.0-9.7-fabric+forge+neo" = _QASt1IJx;
-        "default" = _QASt1IJx;
+        "pkg-26.4.0-9.7-fabric+forge+neo" = _5ew2Cqj3;
+        "default" = _5ew2Cqj3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-mob-heads";

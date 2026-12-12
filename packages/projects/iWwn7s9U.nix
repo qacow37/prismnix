@@ -456,6 +456,11 @@ let
             "file" = "giantspawn-26.1.2-5.6.jar";
             "hash" = "sha512-b/vKXTSAoYEn9pBWaWKj82o/GfTJ5FWHg4yPh7jBALKYOznpckbFTRvW9PYNKN65YRmrQfw9+OCh8iUcfosTgQ==";
         };
+        _u1d4VBFe = {
+            "id" = "u1d4VBFe";
+            "file" = "giantspawn-26.4.0-5.6.jar";
+            "hash" = "sha512-JYPK/W54fWczT99IA6MpvG6dWUrani1LZoznBmIgTJ6dMUZNaipDnaSwPn3oYsU5pEubBW3oyjCuRvOXXWzkLA==";
+        };
     in {
         "fazFLUeU" = _fazFLUeU;
         "nep0eNW3" = _nep0eNW3;
@@ -548,6 +553,7 @@ let
         "XPQwYWZO" = _XPQwYWZO;
         "BUT6Fcn2" = _BUT6Fcn2;
         "h0zS7dQn" = _h0zS7dQn;
+        "u1d4VBFe" = _u1d4VBFe;
         "fabric-1.16.5" = _SO3GziaG;
         "fabric-1.18.2" = _HxpfOibn;
         "fabric-1.19.2" = _tNoZRemN;
@@ -577,6 +583,7 @@ let
         "fabric-26.1.2" = _h0zS7dQn;
         "fabric-26.2" = _XPQwYWZO;
         "fabric-26.3" = _BUT6Fcn2;
+        "fabric-26.4" = _u1d4VBFe;
         "forge-1.16.5" = _60ka3x61;
         "forge-1.18.2" = _HxpfOibn;
         "forge-1.19.2" = _tNoZRemN;
@@ -604,6 +611,7 @@ let
         "forge-26.1.2" = _h0zS7dQn;
         "forge-26.2" = _XPQwYWZO;
         "forge-26.3" = _BUT6Fcn2;
+        "forge-26.4" = _u1d4VBFe;
         "quilt-1.18.2" = _HxpfOibn;
         "quilt-1.19.2" = _tNoZRemN;
         "quilt-1.19.3" = _nE82hfsy;
@@ -632,6 +640,7 @@ let
         "quilt-26.1.2" = _h0zS7dQn;
         "quilt-26.2" = _XPQwYWZO;
         "quilt-26.3" = _BUT6Fcn2;
+        "quilt-26.4" = _u1d4VBFe;
         "neoforge-1.20.2" = _ZOtbaw5e;
         "neoforge-1.20.1" = _PLFB5cfo;
         "neoforge-1.20.3" = _d0gJ6mAs;
@@ -655,6 +664,7 @@ let
         "neoforge-26.1.2" = _h0zS7dQn;
         "neoforge-26.2" = _XPQwYWZO;
         "neoforge-26.3" = _BUT6Fcn2;
+        "neoforge-26.4" = _u1d4VBFe;
         "pkg-1.16.5-3.1-fabric" = _fazFLUeU;
         "pkg-1.18.2-3.1-fabric" = _nep0eNW3;
         "pkg-1.19.2-3.2-fabric" = _yV223ens;
@@ -746,7 +756,8 @@ let
         "pkg-26.2.0-5.6-fabric+forge+neo" = _XPQwYWZO;
         "pkg-26.3.0-5.6-fabric+forge+neo" = _BUT6Fcn2;
         "pkg-26.1.2-5.6-fabric+forge+neo" = _h0zS7dQn;
-        "default" = _h0zS7dQn;
+        "pkg-26.4.0-5.6-fabric+forge+neo" = _u1d4VBFe;
+        "default" = _u1d4VBFe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "giant-spawn";

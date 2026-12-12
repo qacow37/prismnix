@@ -341,6 +341,11 @@ let
             "file" = "passiveendermen-26.1.2-5.0.jar";
             "hash" = "sha512-OM5KmvjmkFAq/S/J3bKtHw9Dq8Vdg7xRwud1Vsf7VBE/ABU+GGpGjuCs0OBme+OhdNjuuRe6mrFfpqzMI2GlKw==";
         };
+        _2STMciFA = {
+            "id" = "2STMciFA";
+            "file" = "passiveendermen-26.4.0-5.0.jar";
+            "hash" = "sha512-D/Uxu0HHDknd2S9Fnw7Yi0QqgQoaFfBZ+9HNE/Rk0QIXQsv23Ep5gMq+B6siFO36z5nN7BoRz8ZhiBHpHoXcxQ==";
+        };
     in {
         "JnxwA0Jq" = _JnxwA0Jq;
         "sZLelu1S" = _sZLelu1S;
@@ -410,6 +415,7 @@ let
         "rKTkT729" = _rKTkT729;
         "9uNGydui" = _9uNGydui;
         "Cm2Ipim4" = _Cm2Ipim4;
+        "2STMciFA" = _2STMciFA;
         "fabric-1.16.5" = _CBbdGdmD;
         "fabric-1.18.2" = _Ha41vnMn;
         "fabric-1.19.2" = _KU4eJjJ3;
@@ -439,6 +445,7 @@ let
         "fabric-26.1.2" = _Cm2Ipim4;
         "fabric-26.2" = _rKTkT729;
         "fabric-26.3" = _9uNGydui;
+        "fabric-26.4" = _2STMciFA;
         "forge-1.16.5" = _sKlCpDCJ;
         "forge-1.18.2" = _Ha41vnMn;
         "forge-1.19.2" = _KU4eJjJ3;
@@ -466,6 +473,7 @@ let
         "forge-26.1.2" = _Cm2Ipim4;
         "forge-26.2" = _rKTkT729;
         "forge-26.3" = _9uNGydui;
+        "forge-26.4" = _2STMciFA;
         "quilt-1.18.2" = _Ha41vnMn;
         "quilt-1.19.2" = _KU4eJjJ3;
         "quilt-1.19.3" = _YbKEPIG5;
@@ -494,6 +502,7 @@ let
         "quilt-26.1.2" = _Cm2Ipim4;
         "quilt-26.2" = _rKTkT729;
         "quilt-26.3" = _9uNGydui;
+        "quilt-26.4" = _2STMciFA;
         "neoforge-1.20.2" = _QveVMXYx;
         "neoforge-1.20.1" = _xLe9Ly7j;
         "neoforge-1.20.3" = _e6jEqQuZ;
@@ -517,6 +526,7 @@ let
         "neoforge-26.1.2" = _Cm2Ipim4;
         "neoforge-26.2" = _rKTkT729;
         "neoforge-26.3" = _9uNGydui;
+        "neoforge-26.4" = _2STMciFA;
         "pkg-1.16.5-3.0-fabric" = _JnxwA0Jq;
         "pkg-1.18.2-3.0-fabric" = _sZLelu1S;
         "pkg-1.19.2-3.1-fabric" = _w07ObQXU;
@@ -585,7 +595,8 @@ let
         "pkg-26.2.0-5.0-fabric+forge+neo" = _rKTkT729;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _9uNGydui;
         "pkg-26.1.2-5.0-fabric+forge+neo" = _Cm2Ipim4;
-        "default" = _Cm2Ipim4;
+        "pkg-26.4.0-5.0-fabric+forge+neo" = _2STMciFA;
+        "default" = _2STMciFA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "passive-endermen";

@@ -541,6 +541,21 @@ let
             "file" = "Contagion-2.3.0-NeoForge-mc26.3.jar";
             "hash" = "sha512-rCMkPq6Xtxe3pLuIZ/zZhjBy6LJf0sl+FpZIswyhuk1Vsi4fthUlLSi6DPdB55TLQvv3Th2a0xVw/U4MoouFWg==";
         };
+        _KZYNhk8G = {
+            "id" = "KZYNhk8G";
+            "file" = "Contagion-2.3.0-NeoForge-mc26.4.jar";
+            "hash" = "sha512-8PHOVMX332PAGF9pUq8yMIXFt/qrp38zM9oluEeOkKvj5w67myvzLfrNswXKmbnvxViJImVqZerwinznBNf99A==";
+        };
+        _scXsatE0 = {
+            "id" = "scXsatE0";
+            "file" = "Contagion-2.3.0-Fabric-mc26.4.jar";
+            "hash" = "sha512-2qXQFZSw8eGRWuNzdLCjfVP3q8mgYNujPc309fzjZVHUdlsIRsx0mZjq2n+P6v6pl0LL8IMZ5oq9Xwu+nT6/uA==";
+        };
+        _QTiEfMVg = {
+            "id" = "QTiEfMVg";
+            "file" = "Contagion-2.3.1-NeoForge-mc26.4.jar";
+            "hash" = "sha512-cXxZh7g3AIiPLB1EHbeY7lKQrgV/dqR0OZRdz5QY8mILQp0GsFqOcl2Qwkg2valOOY/S62wHD2IrqlyyqJNoCQ==";
+        };
     in {
         "9pbDOkKe" = _9pbDOkKe;
         "UhvEyfSk" = _UhvEyfSk;
@@ -650,6 +665,9 @@ let
         "6Ug5AbsH" = _6Ug5AbsH;
         "plaQH81B" = _plaQH81B;
         "cT0542t3" = _cT0542t3;
+        "KZYNhk8G" = _KZYNhk8G;
+        "scXsatE0" = _scXsatE0;
+        "QTiEfMVg" = _QTiEfMVg;
         "fabric-1.20.4" = _GyWrPsNE;
         "fabric-1.20.1" = _OnWwdoFB;
         "fabric-1.20.2" = _GyWrPsNE;
@@ -672,6 +690,7 @@ let
         "fabric-26.1.2" = _6Ug5AbsH;
         "fabric-26.2" = _YwXcavPn;
         "fabric-26.3" = _plaQH81B;
+        "fabric-26.4" = _scXsatE0;
         "neoforge-1.21" = _cfXwZRgs;
         "neoforge-1.21.1" = _cfXwZRgs;
         "neoforge-1.21.3" = _9giOkg79;
@@ -688,6 +707,7 @@ let
         "neoforge-26.1.2" = _BiakW12U;
         "neoforge-26.2" = _6JcceoC2;
         "neoforge-26.3" = _cT0542t3;
+        "neoforge-26.4" = _QTiEfMVg;
         "forge-1.20.1" = _KBG0HRiF;
         "forge-1.19.2" = _yzqmCR7e;
         "pkg-0.9-1.20.4" = _9pbDOkKe;
@@ -798,7 +818,10 @@ let
         "pkg-2.3.0-Fabric-mc26.1" = _6Ug5AbsH;
         "pkg-2.3.0-Fabric-mc26.3" = _plaQH81B;
         "pkg-2.3.0-NeoForge-mc26.3" = _cT0542t3;
-        "default" = _cT0542t3;
+        "pkg-2.3.0-NeoForge-mc26.4" = _KZYNhk8G;
+        "pkg-2.3.0-Fabric-mc26.4" = _scXsatE0;
+        "pkg-2.3.1-NeoForge-mc26.4" = _QTiEfMVg;
+        "default" = _QTiEfMVg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "contagion";

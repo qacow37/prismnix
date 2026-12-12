@@ -731,6 +731,16 @@ let
             "file" = "voicemessages-paper-1.0.14.jar";
             "hash" = "sha512-6JFMczSVbcDMpr3eZuCxVBJY754aDO1zJ7+lGBiiWe/zug3twaKnYlzUeiPAilNjbn3dPKIAAQ1u9XPt4kKHLg==";
         };
+        _UgX0uXIE = {
+            "id" = "UgX0uXIE";
+            "file" = "voicemessages-neoforge-1.0.14-26.4.jar";
+            "hash" = "sha512-Zswnn9g003k3jNdMGBljJO+d9yzivt4G1272qhs5m5gCDdLnKuRBg6h0KZTlhQbFym9iOEKUxIDEoUNzmbyY2A==";
+        };
+        _c1PO1GD4 = {
+            "id" = "c1PO1GD4";
+            "file" = "voicemessages-fabric-1.0.14-26.4.jar";
+            "hash" = "sha512-mrbtuIXcoxxSEJMxKDwg4GNbMz+a+SGbgZAg7L2irknHHEp8q0uYJoZYPkULhWLhYTc7JPym8BvWfkmFNp2iRQ==";
+        };
     in {
         "kq92QxKQ" = _kq92QxKQ;
         "d2g5jQyg" = _d2g5jQyg;
@@ -878,6 +888,8 @@ let
         "8c308tx4" = _8c308tx4;
         "rmIJamSQ" = _rmIJamSQ;
         "ih88DLMd" = _ih88DLMd;
+        "UgX0uXIE" = _UgX0uXIE;
+        "c1PO1GD4" = _c1PO1GD4;
         "neoforge-1.21.4" = _ABoqdGmt;
         "neoforge-1.21.5" = _ABoqdGmt;
         "neoforge-1.21.6" = _ROpCqJyp;
@@ -893,6 +905,7 @@ let
         "neoforge-26.1.2" = _8t3h0UoU;
         "neoforge-26.2" = _OlWBSlyv;
         "neoforge-26.3" = _8c308tx4;
+        "neoforge-26.4" = _UgX0uXIE;
         "fabric-1.21.4" = _gMu6df7E;
         "fabric-1.21.5" = _gMu6df7E;
         "fabric-1.21.6" = _INP7Xl1Y;
@@ -908,6 +921,7 @@ let
         "fabric-26.1.2" = _1YVe7BHj;
         "fabric-26.2" = _Puf8Ds18;
         "fabric-26.3" = _rmIJamSQ;
+        "fabric-26.4" = _c1PO1GD4;
         "quilt-1.21.4" = _gMu6df7E;
         "quilt-1.21.5" = _gMu6df7E;
         "quilt-1.21.6" = _INP7Xl1Y;
@@ -923,6 +937,7 @@ let
         "quilt-26.1.2" = _1YVe7BHj;
         "quilt-26.2" = _Puf8Ds18;
         "quilt-26.3" = _rmIJamSQ;
+        "quilt-26.4" = _c1PO1GD4;
         "bukkit-1.21.4" = _ih88DLMd;
         "bukkit-1.21.5" = _ih88DLMd;
         "bukkit-1.21.6" = _EY8BXhTB;
@@ -1144,7 +1159,9 @@ let
         "pkg-neoforge-1.0.14-26.3" = _8c308tx4;
         "pkg-fabric-1.0.14-26.3" = _rmIJamSQ;
         "pkg-paper-1.0.14" = _ih88DLMd;
-        "default" = _ih88DLMd;
+        "pkg-neoforge-1.0.14-26.4" = _UgX0uXIE;
+        "pkg-fabric-1.0.14-26.4" = _c1PO1GD4;
+        "default" = _c1PO1GD4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voicemessages";

@@ -356,6 +356,16 @@ let
             "file" = "accessible-step-neoforge-26.3-2.4.1+26.3.jar";
             "hash" = "sha512-Bcwi52v7rwarheiBPEnb1hkbfuR4jMCt6mfNOlMAxl2f8mvav7+P4TYmT08u/n+qonhfvkLOKPu1DyGSN+VVSg==";
         };
+        _pevrn6fy = {
+            "id" = "pevrn6fy";
+            "file" = "accessible-step-fabric-26.4-2.4.2+26.4.jar";
+            "hash" = "sha512-uEkpAUPyWEd3HSAcjg/RqYWWQyBwD65URhY/W/xFwtizpnUdK53N7z3QfjOOAdylvFDWLbO3R3oByvUvM7TqGw==";
+        };
+        _3BWiXzO6 = {
+            "id" = "3BWiXzO6";
+            "file" = "accessible-step-neoforge-26.4-2.4.2+26.4.jar";
+            "hash" = "sha512-QhRvoo8NAYu3vc99MvhjfuzA7vNSudxClnV/j1I4pbYymcbsGsOfdQwe8HKtko5HFMI+ODJ4T8MIbM/zTssRXQ==";
+        };
     in {
         "WZhtieRD" = _WZhtieRD;
         "jpHJZm2w" = _jpHJZm2w;
@@ -428,6 +438,8 @@ let
         "1LG17Awq" = _1LG17Awq;
         "yiILSJoZ" = _yiILSJoZ;
         "X5LUcB1A" = _X5LUcB1A;
+        "pevrn6fy" = _pevrn6fy;
+        "3BWiXzO6" = _3BWiXzO6;
         "fabric-1.20.6" = _Lza6aO0h;
         "fabric-1.20" = _kPJFPcjH;
         "fabric-1.20.1" = _YD4bgA7v;
@@ -452,6 +464,7 @@ let
         "fabric-26.1.2" = _VO45jMuY;
         "fabric-26.2" = _fIv1msqH;
         "fabric-26.3" = _yiILSJoZ;
+        "fabric-26.4" = _pevrn6fy;
         "neoforge-1.21.5" = _IAcdZjft;
         "neoforge-1.20.3" = _3rmWPRlh;
         "neoforge-1.20.4" = _3rmWPRlh;
@@ -473,6 +486,7 @@ let
         "neoforge-26.1.2" = _1rcaX3L5;
         "neoforge-26.2" = _1LG17Awq;
         "neoforge-26.3" = _X5LUcB1A;
+        "neoforge-26.4" = _3BWiXzO6;
         "forge-1.20.1" = _Kj6aoOev;
         "forge-1.20.4" = _mwbxO4DR;
         "pkg-v1.0.0" = _WZhtieRD;
@@ -546,7 +560,9 @@ let
         "pkg-v2.4.0+26.2-neoforge" = _1LG17Awq;
         "pkg-v2.4.1+26.3-fabric" = _yiILSJoZ;
         "pkg-v2.4.1+26.3-neoforge" = _X5LUcB1A;
-        "default" = _X5LUcB1A;
+        "pkg-v2.4.2+26.4-fabric" = _pevrn6fy;
+        "pkg-v2.4.2+26.4-neoforge" = _3BWiXzO6;
+        "default" = _3BWiXzO6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "accessible-step";

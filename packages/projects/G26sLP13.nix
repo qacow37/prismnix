@@ -421,6 +421,11 @@ let
             "file" = "CrystalCarpetAddition-v1.15.0+mc26.3.jar";
             "hash" = "sha512-ib2uKaUerFyxrEUgyaGzqB1N3Sbtqj7LenYcHUBbUPK2DO3vUtCv177nXiO3Lt98gvldAsUdsVQgfK/5BWTKkQ==";
         };
+        _ptla8gjQ = {
+            "id" = "ptla8gjQ";
+            "file" = "CrystalCarpetAddition-v1.15.1+mc26.4.jar";
+            "hash" = "sha512-AFry5aFO9BYDZsySh7xaiGEEkhM8iHfFFbFYXGabbYzyx2I4rmOj6NPAZGE+dFcEtKB/IL7x0OZkqxfjp1GBwg==";
+        };
     in {
         "1Ag6SsYC" = _1Ag6SsYC;
         "nTLY67zB" = _nTLY67zB;
@@ -506,6 +511,7 @@ let
         "O5IBQnuM" = _O5IBQnuM;
         "JUaHcQZc" = _JUaHcQZc;
         "JiB8MS3Y" = _JiB8MS3Y;
+        "ptla8gjQ" = _ptla8gjQ;
         "fabric-1.19.4" = _cnklNfwm;
         "fabric-1.20.1" = _BOTA6ONZ;
         "fabric-1.20.2" = _nTLY67zB;
@@ -530,6 +536,7 @@ let
         "fabric-26.1.2" = _O5IBQnuM;
         "fabric-26.2" = _JUaHcQZc;
         "fabric-26.3" = _JiB8MS3Y;
+        "fabric-26.4" = _ptla8gjQ;
         "pkg-0.1.1" = _1Ag6SsYC;
         "pkg-0.2.1" = _nTLY67zB;
         "pkg-1.0.1" = _yljuEgqY;
@@ -612,7 +619,8 @@ let
         "pkg-1.14.0+mc26.1.2" = _O5IBQnuM;
         "pkg-1.14.0+mc26.2" = _JUaHcQZc;
         "pkg-1.15.0+mc26.3" = _JiB8MS3Y;
-        "default" = _JiB8MS3Y;
+        "pkg-1.15.1+mc26.4" = _ptla8gjQ;
+        "default" = _ptla8gjQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crystalcarpetaddition";

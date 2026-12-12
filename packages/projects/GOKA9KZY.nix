@@ -341,6 +341,11 @@ let
             "file" = "betterbeaconplacement-26.1.2-3.7.jar";
             "hash" = "sha512-b2MLFULTCnk8xNv9UBg7qOVkylnFkXi4AeY5MACtQms5p2t9HyDjsbizRqbiL1Eiiu++odvksQ4V8ZvunfjKlw==";
         };
+        _UCDm3wqh = {
+            "id" = "UCDm3wqh";
+            "file" = "betterbeaconplacement-26.4.0-3.7.jar";
+            "hash" = "sha512-Fy1DOh3692UCqBEJwYMGmyRG4xxbbxnuEbH8kc+A/+uZOcAXxJri5SCCB1uSFd5QIg3JhpA0wo4K1X69lIpbPQ==";
+        };
     in {
         "WbNSzle5" = _WbNSzle5;
         "oHqwcDXE" = _oHqwcDXE;
@@ -410,6 +415,7 @@ let
         "IXYzRdoo" = _IXYzRdoo;
         "efUfwDaO" = _efUfwDaO;
         "KZzifbHU" = _KZzifbHU;
+        "UCDm3wqh" = _UCDm3wqh;
         "fabric-1.16.5" = _NblDMtHr;
         "fabric-1.18.2" = _6450CFu3;
         "fabric-1.19.2" = _QdA6xfhR;
@@ -439,6 +445,7 @@ let
         "fabric-26.1.2" = _KZzifbHU;
         "fabric-26.2" = _IXYzRdoo;
         "fabric-26.3" = _efUfwDaO;
+        "fabric-26.4" = _UCDm3wqh;
         "forge-1.16.5" = _oxFDjnaS;
         "forge-1.18.2" = _6450CFu3;
         "forge-1.19.2" = _QdA6xfhR;
@@ -466,6 +473,7 @@ let
         "forge-26.1.2" = _KZzifbHU;
         "forge-26.2" = _IXYzRdoo;
         "forge-26.3" = _efUfwDaO;
+        "forge-26.4" = _UCDm3wqh;
         "quilt-1.18.2" = _6450CFu3;
         "quilt-1.19.2" = _QdA6xfhR;
         "quilt-1.19.3" = _A9ly5xqD;
@@ -494,6 +502,7 @@ let
         "quilt-26.1.2" = _KZzifbHU;
         "quilt-26.2" = _IXYzRdoo;
         "quilt-26.3" = _efUfwDaO;
+        "quilt-26.4" = _UCDm3wqh;
         "neoforge-1.20.2" = _XV6nDNyf;
         "neoforge-1.20.1" = _P5EvD8L0;
         "neoforge-1.20.3" = _lZXj3s0r;
@@ -517,6 +526,7 @@ let
         "neoforge-26.1.2" = _KZzifbHU;
         "neoforge-26.2" = _IXYzRdoo;
         "neoforge-26.3" = _efUfwDaO;
+        "neoforge-26.4" = _UCDm3wqh;
         "pkg-1.16.5-1.8-fabric" = _WbNSzle5;
         "pkg-1.18.2-1.8-fabric" = _oHqwcDXE;
         "pkg-1.19.2-1.9-fabric" = _pr8J48ts;
@@ -585,7 +595,8 @@ let
         "pkg-26.2.0-3.7-fabric+forge+neo" = _IXYzRdoo;
         "pkg-26.3.0-3.7-fabric+forge+neo" = _efUfwDaO;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _KZzifbHU;
-        "default" = _KZzifbHU;
+        "pkg-26.4.0-3.7-fabric+forge+neo" = _UCDm3wqh;
+        "default" = _UCDm3wqh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-beacon-placement";

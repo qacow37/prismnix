@@ -76,6 +76,21 @@ let
             "file" = "scafall-1.0-alpha.3.0-spigot-26.3.jar";
             "hash" = "sha512-liJt270XrVG82q84Qq5363nLpL76x1/Ndg2cEfQVXiyx2tv4RtSj0NpiwpgM5wdsiBKQJZjJgbpp1dfAF1CmZg==";
         };
+        _GZuOMQPS = {
+            "id" = "GZuOMQPS";
+            "file" = "scafall-1.0-alpha.4.0-fabric-26.4.jar";
+            "hash" = "sha512-l6SLfSCOszrm5I5iLrSkBG8fd1tHcgJiMxxK2z8W28laXoZR9EV0Mo7ZSBGpde4O+cTW70r8dhYrL4kmrEm2kw==";
+        };
+        _uipLMRk4 = {
+            "id" = "uipLMRk4";
+            "file" = "scafall-1.0-alpha.4.0-paper-26.4.jar";
+            "hash" = "sha512-/GLY4Suv2IxF02/8a4lC5TRLpwl2pfTYuB9f2YAGpuwu+nUg6ZluRIP0/Ev4wsIXRQBe1nWbUtgEuuk8pimLcA==";
+        };
+        _pnAfJZKT = {
+            "id" = "pnAfJZKT";
+            "file" = "scafall-1.0-alpha.4.0-spigot-26.4.jar";
+            "hash" = "sha512-jOUoEUsQBINouyY6MKir668H9BYEw5MDPBuS49DPnRactpqwzZjb6rBZD9GxmMntr3Hou1LSUwyhGA/B5Ie78g==";
+        };
     in {
         "yUnYqNlb" = _yUnYqNlb;
         "7dqAqZrn" = _7dqAqZrn;
@@ -92,20 +107,27 @@ let
         "JLeUB4Ft" = _JLeUB4Ft;
         "FVyLRcB6" = _FVyLRcB6;
         "DGDu215r" = _DGDu215r;
+        "GZuOMQPS" = _GZuOMQPS;
+        "uipLMRk4" = _uipLMRk4;
+        "pnAfJZKT" = _pnAfJZKT;
         "paper-26.1.2" = _43VIWUlH;
         "paper-26.2" = _6LCpL8nI;
         "paper-26.3" = _FVyLRcB6;
+        "paper-26.4" = _uipLMRk4;
         "purpur-26.1.2" = _43VIWUlH;
         "purpur-26.2" = _6LCpL8nI;
         "purpur-26.3" = _FVyLRcB6;
+        "purpur-26.4" = _uipLMRk4;
         "bukkit-26.1.2" = _7rfIXpxY;
         "bukkit-26.2" = _VZZ2MXLy;
         "spigot-26.1.2" = _7rfIXpxY;
         "spigot-26.2" = _VZZ2MXLy;
         "spigot-26.3" = _DGDu215r;
+        "spigot-26.4" = _pnAfJZKT;
         "fabric-26.1.2" = _Ij8FxGV1;
         "fabric-26.2" = _NnK3FaCh;
         "fabric-26.3" = _JLeUB4Ft;
+        "fabric-26.4" = _GZuOMQPS;
         "pkg-1.0-alpha.0.4" = _rpSC7KaN;
         "pkg-1.0-alpha.0.5" = _43VIWUlH;
         "pkg-1.0-alpha.1.0" = _PDxowXu3;
@@ -115,7 +137,10 @@ let
         "pkg-1.0-alpha.3.0+fabric" = _JLeUB4Ft;
         "pkg-1.0-alpha.3.0+paper" = _FVyLRcB6;
         "pkg-1.0-alpha.3.0+spigot" = _DGDu215r;
-        "default" = _DGDu215r;
+        "pkg-1.0-alpha.4.0+fabric" = _GZuOMQPS;
+        "pkg-1.0-alpha.4.0+paper" = _uipLMRk4;
+        "pkg-1.0-alpha.4.0+spigot" = _pnAfJZKT;
+        "default" = _pnAfJZKT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scafall";

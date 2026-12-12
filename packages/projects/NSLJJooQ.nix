@@ -136,6 +136,11 @@ let
             "file" = "WorldEditCUI-26.3+01.jar";
             "hash" = "sha512-Jy74mqMyste5FSDD7rSZC80CyAR0qcUpQ7pQC1YyfFSeMaThHoW2wqA+Pb4iQoi4UTR0YN8bRNa5W86rA2zsEA==";
         };
+        _MzT4GtSc = {
+            "id" = "MzT4GtSc";
+            "file" = "WorldEditCUI-26.4+01.jar";
+            "hash" = "sha512-8K30lD8K45H10bbN4ealP8nJyr/imVmn0i+XvyFsUF2Wd6wSksKpK/pfcbsMZ/suuwYgd4xhLBsbeUSlJq38fQ==";
+        };
     in {
         "3vT3odiy" = _3vT3odiy;
         "txotsMuM" = _txotsMuM;
@@ -164,6 +169,7 @@ let
         "DXW8m2gO" = _DXW8m2gO;
         "4mgnmSBN" = _4mgnmSBN;
         "JqjhE0fW" = _JqjhE0fW;
+        "MzT4GtSc" = _MzT4GtSc;
         "fabric-1.16.2" = _dy1Nk0ab;
         "fabric-1.16.3" = _dy1Nk0ab;
         "fabric-1.16.4" = _dstHJwW8;
@@ -198,6 +204,7 @@ let
         "fabric-26.1.2" = _ATxdcInV;
         "fabric-26.2" = _4mgnmSBN;
         "fabric-26.3" = _JqjhE0fW;
+        "fabric-26.4" = _MzT4GtSc;
         "quilt-1.19" = _5kdnAu2N;
         "quilt-1.19.1" = _5kdnAu2N;
         "quilt-1.19.2" = _firuKLWB;
@@ -230,7 +237,8 @@ let
         "pkg-26.2+02" = _DXW8m2gO;
         "pkg-26.2+03" = _4mgnmSBN;
         "pkg-26.3+01" = _JqjhE0fW;
-        "default" = _JqjhE0fW;
+        "pkg-26.4+01" = _MzT4GtSc;
+        "default" = _MzT4GtSc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "worldedit-cui";

@@ -2041,6 +2041,11 @@ let
             "file" = "All-in-One-VeinMiner-TreeFelle-1.1.9.jar";
             "hash" = "sha512-77LeOO8w0z3XldstuAiwGfShDUsWgkU4t9GKv6YWS9tjSAUgWRULaYwslv98kKr/0T7x9qbj29uGE8bF/QCA8w==";
         };
+        _tK5XywcK = {
+            "id" = "tK5XywcK";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.1.9.jar";
+            "hash" = "sha512-0G4IZpCCavKmNjuc65TTqUkaaQmCH5IIfE8NwcI/1dZUTISfx27YdWFaDh6myM0H7BGZ8WaRTU1RCVyWVrhfpg==";
+        };
     in {
         "FRmZT7lN" = _FRmZT7lN;
         "P17qcn18" = _P17qcn18;
@@ -2450,6 +2455,7 @@ let
         "dusdi6U3" = _dusdi6U3;
         "Sn2wcy86" = _Sn2wcy86;
         "bPFHIcDk" = _bPFHIcDk;
+        "tK5XywcK" = _tK5XywcK;
         "fabric-1.21" = _2XhitMaC;
         "fabric-1.21.1" = _jQ0sjL4z;
         "fabric-1.21.2" = _4jfuBlbx;
@@ -2522,6 +2528,7 @@ let
         "forge-1.20.4" = _AEU0lBDW;
         "forge-1.20.6" = _2CvytDfi;
         "forge-26.3" = _4jHKCj6a;
+        "forge-26.4" = _tK5XywcK;
         "quilt-1.21.9" = _lWWDnhoC;
         "quilt-1.21.10" = _lWWDnhoC;
         "quilt-1.21.11" = _lWWDnhoC;
@@ -2704,8 +2711,8 @@ let
         "pkg-1.1.7" = _weX0Ykga;
         "pkg-1.1.8" = _J2YSWPGB;
         "pkg-1.1.8.1" = _uGMbXWPd;
-        "pkg-1.1.9" = _bPFHIcDk;
-        "default" = _bPFHIcDk;
+        "pkg-1.1.9" = _tK5XywcK;
+        "default" = _tK5XywcK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "all-in-one-veinminer";

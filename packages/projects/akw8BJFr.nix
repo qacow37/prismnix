@@ -291,6 +291,46 @@ let
             "file" = "handson_delight-fabric-26.3-1.8.0.jar";
             "hash" = "sha512-WB9KuZXO4dVj9KaqF2kmkBKUexhhnNK/0Gwc2ZIq7qaOyMt7FOf9G21Yi6uEniXzIwXGcmIVmbXbpfSvgyqlZA==";
         };
+        _I92eebMh = {
+            "id" = "I92eebMh";
+            "file" = "handson_delight-forge-1.20.1-1.8.1.jar";
+            "hash" = "sha512-EjBChYxa2ST0PrnakgXVQPHIGJJmNjbvl05KNwBQ7n3BnZwul7QXmuLPedKK9uokvDb7NHVCwCce8a3H48h4XQ==";
+        };
+        _F5nmcvoa = {
+            "id" = "F5nmcvoa";
+            "file" = "handson_delight-fabric-1.20.1-1.8.1.jar";
+            "hash" = "sha512-0+ixBpUAC84fPXUa0pASYLNc82LSquauFLIzjuBXFc2Dp1tkTU4jepQ6Wi3/ehvXbDzO49lJ7s/WKPbgKUF2dg==";
+        };
+        _z5FSufgp = {
+            "id" = "z5FSufgp";
+            "file" = "handson_delight-neoforge-1.21.1-1.9.1.jar";
+            "hash" = "sha512-TKkvtcpr2xUcY+rJEisVrab07S1ky0/XcPb5FsXUSyKe/L9W2GU3dIeuCDUYuZOV7AuLfaFLfVIv2Lx2hHDARw==";
+        };
+        _dkiEcUyV = {
+            "id" = "dkiEcUyV";
+            "file" = "handson_delight-fabric-1.21.1-1.9.1.jar";
+            "hash" = "sha512-d+ATzNFVrpiUpiyG47JCvbpBgIYFxcULlfiLfqaR4pPwBiK6XFFoM68M7lNY94+X1DDa4xreaYzOiSh2zZ3qRg==";
+        };
+        _WHApNUlS = {
+            "id" = "WHApNUlS";
+            "file" = "handson_delight-fabric-1.21.11-1.8.1.jar";
+            "hash" = "sha512-SF7PaY88lJ8pjlj3nU8r+mh1wvQDA8rrKCnRa38r2vt8cnYhkAloFAk//YNDQrlqCcqO5p7eAv+XTrzjh6wMVg==";
+        };
+        _cdPITEje = {
+            "id" = "cdPITEje";
+            "file" = "handson_delight-fabric-26.1.2-1.8.1.jar";
+            "hash" = "sha512-MPsxwMLVXXNDhsB9ZcZtuy32jiSuwpF55w2ogsvJbq4laio706o7oATJKaTta237N1rba3DZa9oHV+wgL/h/6w==";
+        };
+        _V23va6Zx = {
+            "id" = "V23va6Zx";
+            "file" = "handson_delight-fabric-26.2-1.8.1.jar";
+            "hash" = "sha512-GOgLwm1Hm7CztVePRqO+23Wq2IdifbxJ9Z8rsVDjUhxw23jBOlcn/ahPW/rZTxXp459cfWRxtJDLpg8ylhp4Eg==";
+        };
+        _Oy9PJaZH = {
+            "id" = "Oy9PJaZH";
+            "file" = "handson_delight-fabric-26.3-1.8.1.jar";
+            "hash" = "sha512-n/aNUX9Hq+YaZuebRbq3jEuJM199KilciqvTDJWZ77/06+LaWo+jtoL8Yo/inV5B7DrdCikODJ8nXWLaEuKOcA==";
+        };
     in {
         "sewgt6QD" = _sewgt6QD;
         "UqRnCacs" = _UqRnCacs;
@@ -350,14 +390,22 @@ let
         "Bm2WWlZl" = _Bm2WWlZl;
         "z2YPrxZQ" = _z2YPrxZQ;
         "qVeaZCkY" = _qVeaZCkY;
-        "fabric-1.20.1" = _QNb4cMGj;
-        "fabric-1.21.1" = _W9rYhe8e;
-        "fabric-26.3" = _qVeaZCkY;
-        "fabric-26.1.2" = _Bm2WWlZl;
-        "fabric-1.21.11" = _pJJyl2PA;
-        "fabric-26.2" = _z2YPrxZQ;
-        "forge-1.20.1" = _ZiB9EbBa;
-        "neoforge-1.21.1" = _c4xEMHT4;
+        "I92eebMh" = _I92eebMh;
+        "F5nmcvoa" = _F5nmcvoa;
+        "z5FSufgp" = _z5FSufgp;
+        "dkiEcUyV" = _dkiEcUyV;
+        "WHApNUlS" = _WHApNUlS;
+        "cdPITEje" = _cdPITEje;
+        "V23va6Zx" = _V23va6Zx;
+        "Oy9PJaZH" = _Oy9PJaZH;
+        "fabric-1.20.1" = _F5nmcvoa;
+        "fabric-1.21.1" = _dkiEcUyV;
+        "fabric-26.3" = _Oy9PJaZH;
+        "fabric-26.1.2" = _cdPITEje;
+        "fabric-1.21.11" = _WHApNUlS;
+        "fabric-26.2" = _V23va6Zx;
+        "forge-1.20.1" = _I92eebMh;
+        "neoforge-1.21.1" = _z5FSufgp;
         "pkg-1.4.0-fabric" = _sewgt6QD;
         "pkg-1.4.0-forge" = _UqRnCacs;
         "pkg-1.4.0+1.21.1-fabric" = _hNFuJdDs;
@@ -416,7 +464,15 @@ let
         "pkg-1.8.0+26.1.2-fabric" = _Bm2WWlZl;
         "pkg-1.8.0+26.2-fabric" = _z2YPrxZQ;
         "pkg-1.8.0+26.3-fabric" = _qVeaZCkY;
-        "default" = _qVeaZCkY;
+        "pkg-1.8.1-forge" = _I92eebMh;
+        "pkg-1.8.1-fabric" = _F5nmcvoa;
+        "pkg-1.9.1+1.21.1-neoforge" = _z5FSufgp;
+        "pkg-1.9.1+1.21.1-fabric" = _dkiEcUyV;
+        "pkg-1.8.1+1.21.11-fabric" = _WHApNUlS;
+        "pkg-1.8.1+26.1.2-fabric" = _cdPITEje;
+        "pkg-1.8.1+26.2-fabric" = _V23va6Zx;
+        "pkg-1.8.1+26.3-fabric" = _Oy9PJaZH;
+        "default" = _Oy9PJaZH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "handson-delight";

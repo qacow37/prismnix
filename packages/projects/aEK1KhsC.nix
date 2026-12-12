@@ -436,6 +436,11 @@ let
             "file" = "fullbrightnesstoggle-26.1.2-4.9.jar";
             "hash" = "sha512-MaCi2WPHsh2c1JCekKWoRFOY1IwP9fHFE3J9pJGWCo3xoJQCpmMs9BgeKUx1MBDBEzeq+k/IrgaPuHGhecehTQ==";
         };
+        _ZYnS1nXk = {
+            "id" = "ZYnS1nXk";
+            "file" = "fullbrightnesstoggle-26.4.0-4.9.jar";
+            "hash" = "sha512-lSafDesFwj1rZF6eAQ/xRac8YL3NFCA8yDgNOmel7qTb55eoRA6QlpwYsjTqNhfuieYYcON4Zt+tck44wGMqXQ==";
+        };
     in {
         "Yz6yqCuR" = _Yz6yqCuR;
         "5JrxeDF6" = _5JrxeDF6;
@@ -524,6 +529,7 @@ let
         "FTkUNa7c" = _FTkUNa7c;
         "F6w1i2oV" = _F6w1i2oV;
         "ObvYensA" = _ObvYensA;
+        "ZYnS1nXk" = _ZYnS1nXk;
         "fabric-1.16.5" = _21dXaQqv;
         "fabric-1.18.2" = _eicFvWGM;
         "fabric-1.19.2" = _lAzcc0Dt;
@@ -553,6 +559,7 @@ let
         "fabric-26.1.2" = _ObvYensA;
         "fabric-26.2" = _FTkUNa7c;
         "fabric-26.3" = _F6w1i2oV;
+        "fabric-26.4" = _ZYnS1nXk;
         "forge-1.16.5" = _EH9ELsIL;
         "forge-1.18.2" = _eicFvWGM;
         "forge-1.19.2" = _lAzcc0Dt;
@@ -580,6 +587,7 @@ let
         "forge-26.1.2" = _ObvYensA;
         "forge-26.2" = _FTkUNa7c;
         "forge-26.3" = _F6w1i2oV;
+        "forge-26.4" = _ZYnS1nXk;
         "quilt-1.18.2" = _eicFvWGM;
         "quilt-1.19.2" = _lAzcc0Dt;
         "quilt-1.19.3" = _zJVqkOTt;
@@ -608,6 +616,7 @@ let
         "quilt-26.1.2" = _ObvYensA;
         "quilt-26.2" = _FTkUNa7c;
         "quilt-26.3" = _F6w1i2oV;
+        "quilt-26.4" = _ZYnS1nXk;
         "neoforge-1.20.2" = _WOCDMOnD;
         "neoforge-1.20.1" = _s6PfvvqB;
         "neoforge-1.20.3" = _RTyWF9p5;
@@ -631,6 +640,7 @@ let
         "neoforge-26.1.2" = _ObvYensA;
         "neoforge-26.2" = _FTkUNa7c;
         "neoforge-26.3" = _F6w1i2oV;
+        "neoforge-26.4" = _ZYnS1nXk;
         "pkg-1.16.5-1.5-fabric" = _Yz6yqCuR;
         "pkg-1.18.2-1.5-fabric" = _5JrxeDF6;
         "pkg-1.16.5-1.3-forge" = _nZwhA32l;
@@ -718,7 +728,8 @@ let
         "pkg-26.2.0-4.9-fabric+forge+neo" = _FTkUNa7c;
         "pkg-26.3.0-4.9-fabric+forge+neo" = _F6w1i2oV;
         "pkg-26.1.2-4.9-fabric+forge+neo" = _ObvYensA;
-        "default" = _ObvYensA;
+        "pkg-26.4.0-4.9-fabric+forge+neo" = _ZYnS1nXk;
+        "default" = _ZYnS1nXk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "full-brightness-toggle";

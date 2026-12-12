@@ -101,6 +101,11 @@ let
             "file" = "Simple Structures Nostalgia 26.3.jar";
             "hash" = "sha512-pG2YUhv1PwnEqfiM90C11j2JRfI5rrK3yQPLzV9ikG7ao5/6XR3wdJ5jy9mb8ivBAUqKCzvVOfOgMwj7z2Vw5w==";
         };
+        _8gFyjpgc = {
+            "id" = "8gFyjpgc";
+            "file" = "Simple Structures Nostalgia 26.4.jar";
+            "hash" = "sha512-RZWzyjK5rR99kC5n6r4gY5aUq8WvfZMcy4SWotFmx6402vhIGodh93pBGE3kJCROJhzHnXTJ6ugjCRMvP5vVTA==";
+        };
     in {
         "t4PMEhT5" = _t4PMEhT5;
         "2EjX26hb" = _2EjX26hb;
@@ -122,6 +127,7 @@ let
         "Zug4izxy" = _Zug4izxy;
         "wN5BBme1" = _wN5BBme1;
         "gW3T9P4H" = _gW3T9P4H;
+        "8gFyjpgc" = _8gFyjpgc;
         "datapack-1.20" = _ytvkOLyq;
         "datapack-1.20.1" = _ytvkOLyq;
         "datapack-1.21.10" = _CIWlau78;
@@ -146,6 +152,7 @@ let
         "fabric-26.2-snapshot-6" = _okjcYDoY;
         "fabric-26.2" = _wN5BBme1;
         "fabric-26.3" = _gW3T9P4H;
+        "fabric-26.4" = _8gFyjpgc;
         "forge-1.20" = _2EjX26hb;
         "forge-1.20.1" = _DmkqS41l;
         "forge-1.21.10" = _iItIBxFe;
@@ -160,6 +167,7 @@ let
         "forge-26.2-snapshot-6" = _okjcYDoY;
         "forge-26.2" = _wN5BBme1;
         "forge-26.3" = _gW3T9P4H;
+        "forge-26.4" = _8gFyjpgc;
         "neoforge-26.1" = _Zug4izxy;
         "neoforge-26.1.1" = _Zug4izxy;
         "neoforge-26.1.2" = _Zug4izxy;
@@ -170,11 +178,13 @@ let
         "neoforge-26.2-snapshot-6" = _okjcYDoY;
         "neoforge-26.2" = _wN5BBme1;
         "neoforge-26.3" = _gW3T9P4H;
+        "neoforge-26.4" = _8gFyjpgc;
         "pkg-1.0" = _eJfWrKXE;
         "pkg-1.1" = _okjcYDoY;
         "pkg-1.2" = _wN5BBme1;
         "pkg-1.2.1" = _gW3T9P4H;
-        "default" = _gW3T9P4H;
+        "pkg-1.2.2" = _8gFyjpgc;
+        "default" = _8gFyjpgc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-structure-nostalgia";

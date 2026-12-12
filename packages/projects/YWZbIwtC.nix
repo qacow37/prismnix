@@ -331,6 +331,11 @@ let
             "file" = "currentgamemusictrack-26.1.2-2.7.jar";
             "hash" = "sha512-ahSk/wRXg5hUHPnEBKC0Jq5kHiDVqj7IG1tdf2lhLPLvYqHKrVUPdz9apcGwY+Ujbx7mKHP9jCZh9AupmCMjVw==";
         };
+        _IKtVFsi2 = {
+            "id" = "IKtVFsi2";
+            "file" = "currentgamemusictrack-26.4.0-2.7.jar";
+            "hash" = "sha512-Q3f6LYTyXsKOSvWvwIyGBMC4pPY4gXQZeyYxHmTAsrmnhP81ZEqSRgqXChWum2LsYDfWGw9B5vi6fIEGbS6xBw==";
+        };
     in {
         "jY9BWUBb" = _jY9BWUBb;
         "W2tna3Db" = _W2tna3Db;
@@ -398,6 +403,7 @@ let
         "bQHnynor" = _bQHnynor;
         "JFSS1HV4" = _JFSS1HV4;
         "AXZHo0L4" = _AXZHo0L4;
+        "IKtVFsi2" = _IKtVFsi2;
         "fabric-1.18.2" = _jB3AE3gK;
         "fabric-1.19.2" = _ahIi4B0h;
         "fabric-1.20.1" = _urCVMlhG;
@@ -423,6 +429,7 @@ let
         "fabric-26.1.2" = _AXZHo0L4;
         "fabric-26.2" = _bQHnynor;
         "fabric-26.3" = _JFSS1HV4;
+        "fabric-26.4" = _IKtVFsi2;
         "forge-1.18.2" = _jB3AE3gK;
         "forge-1.19.2" = _ahIi4B0h;
         "forge-1.20.1" = _urCVMlhG;
@@ -446,6 +453,7 @@ let
         "forge-26.1.2" = _AXZHo0L4;
         "forge-26.2" = _bQHnynor;
         "forge-26.3" = _JFSS1HV4;
+        "forge-26.4" = _IKtVFsi2;
         "quilt-1.18.2" = _jB3AE3gK;
         "quilt-1.19.2" = _ahIi4B0h;
         "quilt-1.20.1" = _urCVMlhG;
@@ -471,6 +479,7 @@ let
         "quilt-26.1.2" = _AXZHo0L4;
         "quilt-26.2" = _bQHnynor;
         "quilt-26.3" = _JFSS1HV4;
+        "quilt-26.4" = _IKtVFsi2;
         "neoforge-1.20.1" = _urCVMlhG;
         "neoforge-1.20.2" = _UGWOe5eL;
         "neoforge-1.20.3" = _7ZuCTiPP;
@@ -494,6 +503,7 @@ let
         "neoforge-26.1.2" = _AXZHo0L4;
         "neoforge-26.2" = _bQHnynor;
         "neoforge-26.3" = _JFSS1HV4;
+        "neoforge-26.4" = _IKtVFsi2;
         "pkg-1.18.2-1.0-forge+fabric" = _jY9BWUBb;
         "pkg-1.19.2-1.0-forge+fabric" = _W2tna3Db;
         "pkg-1.20.1-1.0-forge+fabric" = _ZLTIm2Uc;
@@ -560,7 +570,8 @@ let
         "pkg-26.2.0-2.7-fabric+forge+neo" = _bQHnynor;
         "pkg-26.3.0-2.7-fabric+forge+neo" = _JFSS1HV4;
         "pkg-26.1.2-2.7-fabric+forge+neo" = _AXZHo0L4;
-        "default" = _AXZHo0L4;
+        "pkg-26.4.0-2.7-fabric+forge+neo" = _IKtVFsi2;
+        "default" = _IKtVFsi2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "current-game-music-track";

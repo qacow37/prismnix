@@ -411,6 +411,11 @@ let
             "file" = "realisticbees-26.3.0-5.1.jar";
             "hash" = "sha512-SCcH2Mpw/WE1oDm6opANwu9UhnRtcei/eRXjZ1vPv2sCzueyhDFxOfHLNtJk0uvXX9KoEwoILM1M8F7MTlttHg==";
         };
+        _OyL9gPKR = {
+            "id" = "OyL9gPKR";
+            "file" = "realisticbees-26.4.0-5.1.jar";
+            "hash" = "sha512-D6RHOIbp8aDMT651PUaILEVRaRhYsnYHUCpLqQfJ9ybra72p3F2tHxM8ECHXCIM7oBuVg9cZPZ498TjsaJL5og==";
+        };
     in {
         "UkIyDcLB" = _UkIyDcLB;
         "YtAYxhoP" = _YtAYxhoP;
@@ -494,6 +499,7 @@ let
         "m7kX0Amf" = _m7kX0Amf;
         "Y6bhNg1N" = _Y6bhNg1N;
         "kJABRQSY" = _kJABRQSY;
+        "OyL9gPKR" = _OyL9gPKR;
         "forge-1.16.5" = _oOGFxK3U;
         "forge-1.18.2" = _lgglmUUI;
         "forge-1.19.2" = _9IoOxyqe;
@@ -521,6 +527,7 @@ let
         "forge-26.1.2" = _Y6bhNg1N;
         "forge-26.2" = _x7QmKlw2;
         "forge-26.3" = _kJABRQSY;
+        "forge-26.4" = _OyL9gPKR;
         "fabric-1.18.2" = _lgglmUUI;
         "fabric-1.19.2" = _9IoOxyqe;
         "fabric-1.19.3" = _xTw7KdMj;
@@ -549,6 +556,7 @@ let
         "fabric-26.1.2" = _Y6bhNg1N;
         "fabric-26.2" = _x7QmKlw2;
         "fabric-26.3" = _kJABRQSY;
+        "fabric-26.4" = _OyL9gPKR;
         "quilt-1.18.2" = _lgglmUUI;
         "quilt-1.19.2" = _9IoOxyqe;
         "quilt-1.19.3" = _xTw7KdMj;
@@ -577,6 +585,7 @@ let
         "quilt-26.1.2" = _Y6bhNg1N;
         "quilt-26.2" = _x7QmKlw2;
         "quilt-26.3" = _kJABRQSY;
+        "quilt-26.4" = _OyL9gPKR;
         "neoforge-1.20.2" = _jwlt4J7k;
         "neoforge-1.20.1" = _yBBeXRzA;
         "neoforge-1.20.3" = _oMAdCMho;
@@ -600,6 +609,7 @@ let
         "neoforge-26.1.2" = _Y6bhNg1N;
         "neoforge-26.2" = _x7QmKlw2;
         "neoforge-26.3" = _kJABRQSY;
+        "neoforge-26.4" = _OyL9gPKR;
         "pkg-1.16.5-2.7-forge" = _UkIyDcLB;
         "pkg-1.18.2-2.7-forge" = _YtAYxhoP;
         "pkg-1.19.2-2.7-forge" = _OEra4FVS;
@@ -682,7 +692,8 @@ let
         "pkg-1.21.1-5.1-fabric+forge+neo" = _m7kX0Amf;
         "pkg-26.1.2-5.1-fabric+forge+neo" = _Y6bhNg1N;
         "pkg-26.3.0-5.1-fabric+forge+neo" = _kJABRQSY;
-        "default" = _kJABRQSY;
+        "pkg-26.4.0-5.1-fabric+forge+neo" = _OyL9gPKR;
+        "default" = _OyL9gPKR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "realistic-bees";

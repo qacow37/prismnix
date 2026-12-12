@@ -511,6 +511,16 @@ let
             "file" = "sv-voice-changer-neoforge-1.3.0+26.3.jar";
             "hash" = "sha512-K83iyfDcENXJtQqfF0F7jWJysV7AWOYp36q2tHKo99+mZOPnxv0UUN0tKSoyKJlhcw7ooX+SaUiSyqxAd6HXfg==";
         };
+        _Ih0voZ4v = {
+            "id" = "Ih0voZ4v";
+            "file" = "sv-voice-changer-fabric-1.3.0+26.4.jar";
+            "hash" = "sha512-5zkJ5xRWc5rHTkmHsQWeD5Qp8k0nv5+Va0zGk/vd1opjwJyj8aaw71yDju7Sn5MM4uQoGMEtxa3D43ZVJ+Qd9g==";
+        };
+        _D8zgFkY1 = {
+            "id" = "D8zgFkY1";
+            "file" = "sv-voice-changer-neoforge-1.3.0+26.4.jar";
+            "hash" = "sha512-iES6j4RRr3Af8t5nfSScEW4fGnZeeAnQF3N997umwN7hVIVsn8Pt+CKlpW6BdnXlGpOb/dgu5qQPjKGzc5sTEQ==";
+        };
     in {
         "JnUF5aKe" = _JnUF5aKe;
         "9liiMaEN" = _9liiMaEN;
@@ -614,6 +624,8 @@ let
         "LaoXB73d" = _LaoXB73d;
         "PBP4OJpK" = _PBP4OJpK;
         "MI3iZwIe" = _MI3iZwIe;
+        "Ih0voZ4v" = _Ih0voZ4v;
+        "D8zgFkY1" = _D8zgFkY1;
         "fabric-1.21" = _MKP87LMQ;
         "fabric-1.21.1" = _MKP87LMQ;
         "fabric-1.21.2" = _MKP87LMQ;
@@ -631,6 +643,7 @@ let
         "fabric-26.1.2" = _aiyIRpUX;
         "fabric-26.2" = _qKSVH98X;
         "fabric-26.3" = _V2OgNZeZ;
+        "fabric-26.4" = _Ih0voZ4v;
         "neoforge-1.21" = _9Pqeeifm;
         "neoforge-1.21.1" = _9Pqeeifm;
         "neoforge-1.21.2" = _9Pqeeifm;
@@ -648,6 +661,7 @@ let
         "neoforge-26.1.2" = _LaoXB73d;
         "neoforge-26.2" = _PBP4OJpK;
         "neoforge-26.3" = _MI3iZwIe;
+        "neoforge-26.4" = _D8zgFkY1;
         "pkg-1.0" = _sQOQbJkA;
         "pkg-1.0.1" = _B2DXiyRu;
         "pkg-1.1.0" = _LB6k4mPz;
@@ -657,8 +671,8 @@ let
         "pkg-1.2.3" = _UfL1Bsx3;
         "pkg-1.2.4" = _cbTgXYm8;
         "pkg-1.2.5" = _x1KmBMrQ;
-        "pkg-1.3.0" = _MI3iZwIe;
-        "default" = _MI3iZwIe;
+        "pkg-1.3.0" = _D8zgFkY1;
+        "default" = _D8zgFkY1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-voice-voice-changer";

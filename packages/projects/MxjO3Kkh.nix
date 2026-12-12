@@ -1176,6 +1176,11 @@ let
             "file" = "OneKeyMiner-26.3-1.10.2.jar";
             "hash" = "sha512-n7WTgLDI2NtE81sE9UlG+jVJra8KJEqbul6u0lqdcRp2gQiV564N2URnFCg4mAZ63B/Vkg6+2vE/9wAnpQvR5A==";
         };
+        _5yaAlRwB = {
+            "id" = "5yaAlRwB";
+            "file" = "OneKeyMiner-26.4-1.10.2.jar";
+            "hash" = "sha512-VLLehfbrEdjD6lQ9XVt5SUE7VkqNGPxzM8jLoHThAmmQvN41IY6qlyTaF5TTKlROGfr+CQSoY+IqyFHplB1ebw==";
+        };
     in {
         "5Mj3j9We" = _5Mj3j9We;
         "8tIJY9Fh" = _8tIJY9Fh;
@@ -1412,6 +1417,7 @@ let
         "r2YS94X0" = _r2YS94X0;
         "2Q6bft2K" = _2Q6bft2K;
         "KuGFLBjU" = _KuGFLBjU;
+        "5yaAlRwB" = _5yaAlRwB;
         "fabric-1.18" = _3fdpbwms;
         "fabric-1.18.1" = _3fdpbwms;
         "fabric-1.18.2" = _MSb3deQf;
@@ -1480,6 +1486,7 @@ let
         "fabric-26.2" = _2Q6bft2K;
         "fabric-26.3" = _KuGFLBjU;
         "fabric-26.1.2" = _r2YS94X0;
+        "fabric-26.4" = _5yaAlRwB;
         "legacy-fabric-1.11.2" = _Hsa2Z3cT;
         "legacy-fabric-1.10.2" = _Z3DerLLx;
         "legacy-fabric-1.12.2" = _YeijZTZ6;
@@ -1713,7 +1720,8 @@ let
         "pkg-26.1.2-1.10.2" = _r2YS94X0;
         "pkg-26.2-1.10.2" = _2Q6bft2K;
         "pkg-26.3-1.10.2" = _KuGFLBjU;
-        "default" = _KuGFLBjU;
+        "pkg-26.4-1.10.2" = _5yaAlRwB;
+        "default" = _5yaAlRwB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "onekeyminer";

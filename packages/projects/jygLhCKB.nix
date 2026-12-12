@@ -171,6 +171,16 @@ let
             "file" = "NopoMod-2.8.0-26.3.jar";
             "hash" = "sha512-qQEaLFpC7zEdCKM3rj8mKEzZxq8EpiVa6IF91R+WO3kjeaC2tpAWMUVbV+HE8BB3gbcJ/HMUOHvU1x6LxhhYfw==";
         };
+        _lwSYUmLN = {
+            "id" = "lwSYUmLN";
+            "file" = "NopoMod-2.9.0-26.2.jar";
+            "hash" = "sha512-6u5F+vdymGpBkXxiq35aVhRjj3pOu5dk/oNp5Np1513QIDH/v8rbPFqPLZHP2+wjGnT/o/iGNuJeX60umYCIrw==";
+        };
+        _TS2iOH9P = {
+            "id" = "TS2iOH9P";
+            "file" = "NopoMod-2.9.0-26.3.jar";
+            "hash" = "sha512-x9tZqeqhEwhF9ROvqm9vrRsVo15dVIpUK86wcQ4OirD2xcmrDF6TR4X0/h6VZGGt8QCGSUJY5aIP9JTBjJiz9Q==";
+        };
     in {
         "w6ABotdU" = _w6ABotdU;
         "q2Dxn6Xn" = _q2Dxn6Xn;
@@ -206,12 +216,14 @@ let
         "v93akpCm" = _v93akpCm;
         "JPChr8pl" = _JPChr8pl;
         "vbhsOqUK" = _vbhsOqUK;
+        "lwSYUmLN" = _lwSYUmLN;
+        "TS2iOH9P" = _TS2iOH9P;
         "fabric-1.21.11" = _o0jFsChn;
         "fabric-26.1" = _v93akpCm;
         "fabric-26.1.1" = _v93akpCm;
         "fabric-26.1.2" = _v93akpCm;
-        "fabric-26.2" = _JPChr8pl;
-        "fabric-26.3" = _vbhsOqUK;
+        "fabric-26.2" = _lwSYUmLN;
+        "fabric-26.3" = _TS2iOH9P;
         "pkg-1.0.0" = _w6ABotdU;
         "pkg-1.1.0" = _q2Dxn6Xn;
         "pkg-1.1.1" = _WsscwYg8;
@@ -237,7 +249,8 @@ let
         "pkg-2.6.0" = _5Qh9sdj6;
         "pkg-2.7.0" = _v93akpCm;
         "pkg-2.8.0" = _vbhsOqUK;
-        "default" = _vbhsOqUK;
+        "pkg-2.9.0" = _TS2iOH9P;
+        "default" = _TS2iOH9P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nopo-mod";

@@ -501,6 +501,21 @@ let
             "file" = "ZombiesBreak&Build-neoforge-26.3-1.7.0.jar";
             "hash" = "sha512-2H1RlKV1M7DBVsfwKbGLY4SK/7MxCDUDcblwX5cYmKdJzEWC4k1XOmIKLIKcDuxZp9bOwXGjUaIRyOgKUNdF9w==";
         };
+        _CVNlKMzj = {
+            "id" = "CVNlKMzj";
+            "file" = "ZombiesBreak&Build-forge-26.4-1.7.0.jar";
+            "hash" = "sha512-RajAznaHzu+SgUGYAHkBFzSw5lfhQEDkbVdYlIYzXD3LuzJpiqNjGbSViK/8tmwnY901r+DsB6sTjhjrGXvT4w==";
+        };
+        _xLDJAF0m = {
+            "id" = "xLDJAF0m";
+            "file" = "ZombiesBreak&Build-fabric-26.4-1.7.0.jar";
+            "hash" = "sha512-B4eqK8ZVKIZjv8OTyaGCfm0SbXdc8M2DwstHrBsxGS7rArrXaQ/1lTs9qhXzrm6q551PWMkB7ynrr/DPypKr4w==";
+        };
+        _SeFDWXw9 = {
+            "id" = "SeFDWXw9";
+            "file" = "ZombiesBreak&Build-neoforge-26.4-1.7.0.jar";
+            "hash" = "sha512-5QWNLFtZjZTPLrW+iQoVK9QOhYta0NRcqXOAw/xyJq/RNGx9NH/pkxkfkPt2ltA5jB2J09aDRjFa0qoMBBZD4w==";
+        };
     in {
         "6uDhNTFp" = _6uDhNTFp;
         "KgQnLljm" = _KgQnLljm;
@@ -602,6 +617,9 @@ let
         "tmfGkW8y" = _tmfGkW8y;
         "9eCq1eqL" = _9eCq1eqL;
         "GcbJS7qN" = _GcbJS7qN;
+        "CVNlKMzj" = _CVNlKMzj;
+        "xLDJAF0m" = _xLDJAF0m;
+        "SeFDWXw9" = _SeFDWXw9;
         "forge-1.20.1" = _QHBqoQTd;
         "forge-1.21.1" = _X39XAqhR;
         "forge-1.21.11" = _hd9Qg7v1;
@@ -610,6 +628,7 @@ let
         "forge-26.1.2" = _lVNyilpS;
         "forge-26.2" = _825bWYQf;
         "forge-26.3" = _tmfGkW8y;
+        "forge-26.4" = _CVNlKMzj;
         "fabric-1.20.1" = _LBrptZS1;
         "fabric-1.21.1" = _DswbY0PI;
         "fabric-1.21.11" = _R6WJx4eu;
@@ -618,6 +637,7 @@ let
         "fabric-26.1.2" = _3rcLE0QA;
         "fabric-26.2" = _a3zUJlVu;
         "fabric-26.3" = _9eCq1eqL;
+        "fabric-26.4" = _xLDJAF0m;
         "neoforge-1.21.1" = _OyzwivCD;
         "neoforge-1.21.11" = _VM02kUzJ;
         "neoforge-26.1" = _y0a2US18;
@@ -625,6 +645,7 @@ let
         "neoforge-26.1.2" = _Io4oj2Bb;
         "neoforge-26.2" = _VOS5qBZp;
         "neoforge-26.3" = _GcbJS7qN;
+        "neoforge-26.4" = _SeFDWXw9;
         "pkg-1.20.1-1.4.0-forge" = _6uDhNTFp;
         "pkg-1.20.1-1.4.0-fabric" = _KgQnLljm;
         "pkg-1.21.1-1.4.0-forge" = _UryGQH9S;
@@ -725,7 +746,10 @@ let
         "pkg-26.3-1.7.0-forge" = _tmfGkW8y;
         "pkg-26.3-1.7.0-fabric" = _9eCq1eqL;
         "pkg-26.3-1.7.0-neoforge" = _GcbJS7qN;
-        "default" = _GcbJS7qN;
+        "pkg-26.4-1.7.0-forge" = _CVNlKMzj;
+        "pkg-26.4-1.7.0-fabric" = _xLDJAF0m;
+        "pkg-26.4-1.7.0-neoforge" = _SeFDWXw9;
+        "default" = _SeFDWXw9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombies-break-and-build";

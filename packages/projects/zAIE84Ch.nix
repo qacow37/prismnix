@@ -2431,6 +2431,16 @@ let
             "file" = "Quick Skin - NeoForge - 26.3-5.0.3.jar";
             "hash" = "sha512-SOAUw1ESC0rlc7fwmKhX4T+q96x5OAzyrFOfifHoTxTUExTL1YG97DlPzcunNGcjI02G8CgMAKoLC7CNC/ONLg==";
         };
+        _CQmD6Q8v = {
+            "id" = "CQmD6Q8v";
+            "file" = "Quick Skin - Fabric - 26.4-5.0.4.jar";
+            "hash" = "sha512-93oaP9fJy/NiBjnE+12lJ9JVxktWyZwozb7lIWp9Y8e3L5qcInzLbnc8/9T5lYYQcLyvhHPsvvAhMQECkQO2ig==";
+        };
+        _mrh7J2nH = {
+            "id" = "mrh7J2nH";
+            "file" = "Quick Skin - NeoForge - 26.4-5.0.4.jar";
+            "hash" = "sha512-+nnCRObAHeWsTTt35xWEcqtv/pcdoj0hqxsdopg8zH0bDvOdrAUn5PsDP04dFRl2R3xBZTYqgoZN225fhR5tiw==";
+        };
     in {
         "ltawFpYV" = _ltawFpYV;
         "Xi78qa4W" = _Xi78qa4W;
@@ -2918,6 +2928,8 @@ let
         "VmB3EK6a" = _VmB3EK6a;
         "HE9V3Qfp" = _HE9V3Qfp;
         "aa02CrQE" = _aa02CrQE;
+        "CQmD6Q8v" = _CQmD6Q8v;
+        "mrh7J2nH" = _mrh7J2nH;
         "forge-1.20.1" = _Ifk14kLL;
         "fabric-1.20.1" = _F3IyoyWj;
         "fabric-1.21.1" = _QdI9zwph;
@@ -2939,6 +2951,7 @@ let
         "fabric-1.20.4" = _G46XAAoA;
         "fabric-1.20.6" = _AAKoGqqA;
         "fabric-1.21" = _PnPG8W82;
+        "fabric-26.4" = _CQmD6Q8v;
         "neoforge-1.21.1" = _l1800Ggq;
         "neoforge-1.21.4" = _3gnVri7E;
         "neoforge-1.21.5" = _oQmUNqKg;
@@ -2957,6 +2970,7 @@ let
         "neoforge-26.3" = _aa02CrQE;
         "neoforge-1.20.6" = _zXxsF8qE;
         "neoforge-1.21" = _TooS0jfC;
+        "neoforge-26.4" = _mrh7J2nH;
         "pkg-1.1.0" = _ltawFpYV;
         "pkg-1.2.0" = _Xi78qa4W;
         "pkg-2.0.0" = _27pTA6DN;
@@ -3373,7 +3387,9 @@ let
         "pkg-mc26.2-v5.0.3-neoforge" = _VmB3EK6a;
         "pkg-mc26.3-v5.0.3-fabric" = _HE9V3Qfp;
         "pkg-mc26.3-v5.0.3-neoforge" = _aa02CrQE;
-        "default" = _aa02CrQE;
+        "pkg-mc26.4-v5.0.4-fabric" = _CQmD6Q8v;
+        "pkg-mc26.4-v5.0.4-neoforge" = _mrh7J2nH;
+        "default" = _mrh7J2nH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quick-skin";

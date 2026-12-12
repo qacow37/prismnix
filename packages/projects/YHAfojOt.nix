@@ -76,6 +76,11 @@ let
             "file" = "Simple Structures Pale Garden 26.3.jar";
             "hash" = "sha512-/8Wow5NKqAgAjrsimBtJyXomycBeFBbZgTHpQu5gwpDpwQ+4iOVXJ+gZXNnVcl0KhbJM5u9IkUexoKmySdl66g==";
         };
+        _RQVUWHmI = {
+            "id" = "RQVUWHmI";
+            "file" = "Simple Structures Pale Garden 26.4.jar";
+            "hash" = "sha512-5ATAk96kdO5IF4MGk+kMjekAuxun7t1Ted7PotWfK4n2nxdvND5o2qoLQXbPf/r+1jlUeCuihJ2jQj3g4ZomAQ==";
+        };
     in {
         "5AcJYo9c" = _5AcJYo9c;
         "Rmlksy45" = _Rmlksy45;
@@ -92,6 +97,7 @@ let
         "wwm5SlAm" = _wwm5SlAm;
         "F7kQZTCP" = _F7kQZTCP;
         "TTrw2CMZ" = _TTrw2CMZ;
+        "RQVUWHmI" = _RQVUWHmI;
         "fabric-1.21.11" = _CIVthnEz;
         "fabric-26.1" = _wwm5SlAm;
         "fabric-26.1.1" = _wwm5SlAm;
@@ -106,6 +112,7 @@ let
         "fabric-1.21.1" = _PUBEIhgp;
         "fabric-1.21.10" = _CIVthnEz;
         "fabric-26.3" = _TTrw2CMZ;
+        "fabric-26.4" = _RQVUWHmI;
         "forge-1.21.11" = _CIVthnEz;
         "forge-26.1" = _wwm5SlAm;
         "forge-26.1.1" = _wwm5SlAm;
@@ -119,6 +126,7 @@ let
         "forge-1.20.1" = _FJLmgIZ1;
         "forge-1.21.10" = _CIVthnEz;
         "forge-26.3" = _TTrw2CMZ;
+        "forge-26.4" = _RQVUWHmI;
         "neoforge-1.21.11" = _CIVthnEz;
         "neoforge-26.1" = _wwm5SlAm;
         "neoforge-26.1.1" = _wwm5SlAm;
@@ -132,6 +140,7 @@ let
         "neoforge-1.21.1" = _PUBEIhgp;
         "neoforge-1.21.10" = _CIVthnEz;
         "neoforge-26.3" = _TTrw2CMZ;
+        "neoforge-26.4" = _RQVUWHmI;
         "datapack-1.21.11" = _Rmlksy45;
         "datapack-26.1-pre-2" = _lcFJd6iW;
         "datapack-26.1-pre-3" = _a6437LgI;
@@ -140,8 +149,8 @@ let
         "datapack-26.1.1" = _iuoDFfbz;
         "pkg-1.0" = _T8H8zzC3;
         "pkg-1.1" = _F7kQZTCP;
-        "pkg-1.1.1" = _TTrw2CMZ;
-        "default" = _TTrw2CMZ;
+        "pkg-1.1.1" = _RQVUWHmI;
+        "default" = _RQVUWHmI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-structure-pale-garden";

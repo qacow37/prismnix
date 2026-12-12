@@ -111,6 +111,16 @@ let
             "file" = "blessingofpandora-neoforge-1.21.1-1.7.7.jar";
             "hash" = "sha512-0Fn+1gTwhZrtYLXmbScRNIY2bmmdRhyF0qv+/npjir09mayXPDF1DMWtdoW2JcBPaQc8+KVrB3hWzZY7BA0IRw==";
         };
+        _t3yqAKCr = {
+            "id" = "t3yqAKCr";
+            "file" = "blessingofpandora-1.7.8.jar";
+            "hash" = "sha512-cvfKXnJPrhcMubqaYPfxCxL4bIwQ+tBwPW3ZZH1sOUhHFaLFFwM2mxdSON7Qd/XvfyC0RgEH6ufrdnWAhGH8Yw==";
+        };
+        _bJ0kGj5z = {
+            "id" = "bJ0kGj5z";
+            "file" = "blessingofpandora-neoforge-1.21.1-1.7.8.jar";
+            "hash" = "sha512-U/3KUaR9V7EMKiDtNqbeJqlzbGpRcET1BLW5tOE/nghI/Vxeo7tvgS7hnCf88oOx/M/lM8auuw8OpdduxIgurQ==";
+        };
     in {
         "iEEvJ8nD" = _iEEvJ8nD;
         "1X9PgEse" = _1X9PgEse;
@@ -134,8 +144,10 @@ let
         "ZkW65oAG" = _ZkW65oAG;
         "JIESDclM" = _JIESDclM;
         "s7YrWJU6" = _s7YrWJU6;
-        "forge-1.20.1" = _JIESDclM;
-        "neoforge-1.21.1" = _s7YrWJU6;
+        "t3yqAKCr" = _t3yqAKCr;
+        "bJ0kGj5z" = _bJ0kGj5z;
+        "forge-1.20.1" = _t3yqAKCr;
+        "neoforge-1.21.1" = _bJ0kGj5z;
         "pkg-0.1.0" = _iEEvJ8nD;
         "pkg-0.1.1" = _1X9PgEse;
         "pkg-0.1.2" = _Hkpz3DLf;
@@ -155,7 +167,8 @@ let
         "pkg-1.7.5" = _7cbmBLR2;
         "pkg-1.7.6" = _ZkW65oAG;
         "pkg-1.7.7" = _s7YrWJU6;
-        "default" = _s7YrWJU6;
+        "pkg-1.7.8" = _bJ0kGj5z;
+        "default" = _bJ0kGj5z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blessingofpandora";

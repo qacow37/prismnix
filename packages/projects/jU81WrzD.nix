@@ -116,6 +116,16 @@ let
             "file" = "unfinite-freecam-2.0.5.jar";
             "hash" = "sha512-rq1zmVdHvfTTT4hvX8pkSaHo0p19siKlw2Htl1MfIAI/ibGlIs+XFYEIjjSZo8l8mRHQ4n95bxphBj+1Rxt/WA==";
         };
+        _NmOkWn5c = {
+            "id" = "NmOkWn5c";
+            "file" = "unfinite-freecam.zip";
+            "hash" = "sha512-s6GWrCNV583h6MPALm6gKV+oSW1EVv1LhrtreI8vJ5N1kS3JJ1WY7KYZzRdxLB6/WgfxDRhl9NzRN/XXCRkMdA==";
+        };
+        _bo59BJ8P = {
+            "id" = "bo59BJ8P";
+            "file" = "unfinite-freecam-2.0.5.jar";
+            "hash" = "sha512-fBgEmUtVv/gHPOHhat/EHPGkux5CnaLKP9R03cfqsL+mx9xWvM9SEo9kK1gxJMhemDfQdSkXY1YuwwMwJZY6JQ==";
+        };
     in {
         "QpMbWk37" = _QpMbWk37;
         "1RwY4Mg4" = _1RwY4Mg4;
@@ -140,6 +150,8 @@ let
         "QoQHoNQh" = _QoQHoNQh;
         "wNryUQiH" = _wNryUQiH;
         "NCBQkpDU" = _NCBQkpDU;
+        "NmOkWn5c" = _NmOkWn5c;
+        "bo59BJ8P" = _bo59BJ8P;
         "datapack-1.21.5" = _zVwplTGH;
         "datapack-1.21.4" = _o6eQZ0v3;
         "datapack-1.21.6" = _2gfuxT5N;
@@ -154,6 +166,7 @@ let
         "datapack-26.1.2" = _yIypBq4j;
         "datapack-26.2" = _hR6I1P10;
         "datapack-26.3" = _wNryUQiH;
+        "datapack-26.4" = _NmOkWn5c;
         "fabric-1.21.9" = _5sij23fV;
         "fabric-1.21.10" = _5sij23fV;
         "fabric-1.21.11" = _Le2VlyWa;
@@ -162,6 +175,7 @@ let
         "fabric-26.1.2" = _Le2VlyWa;
         "fabric-26.2" = _QoQHoNQh;
         "fabric-26.3" = _NCBQkpDU;
+        "fabric-26.4" = _bo59BJ8P;
         "neoforge-1.21.9" = _5sij23fV;
         "neoforge-1.21.10" = _5sij23fV;
         "neoforge-1.21.11" = _Le2VlyWa;
@@ -170,6 +184,7 @@ let
         "neoforge-26.1.2" = _Le2VlyWa;
         "neoforge-26.2" = _QoQHoNQh;
         "neoforge-26.3" = _NCBQkpDU;
+        "neoforge-26.4" = _bo59BJ8P;
         "quilt-1.21.9" = _5sij23fV;
         "quilt-1.21.10" = _5sij23fV;
         "quilt-1.21.11" = _Le2VlyWa;
@@ -178,12 +193,14 @@ let
         "quilt-26.1.2" = _Le2VlyWa;
         "quilt-26.2" = _QoQHoNQh;
         "quilt-26.3" = _NCBQkpDU;
+        "quilt-26.4" = _bo59BJ8P;
         "forge-1.21.11" = _Le2VlyWa;
         "forge-26.1" = _Le2VlyWa;
         "forge-26.1.1" = _Le2VlyWa;
         "forge-26.1.2" = _Le2VlyWa;
         "forge-26.2" = _QoQHoNQh;
         "forge-26.3" = _NCBQkpDU;
+        "forge-26.4" = _bo59BJ8P;
         "pkg-1.0.0" = _QpMbWk37;
         "pkg-1.0.1" = _1RwY4Mg4;
         "pkg-1.0.2" = _zVwplTGH;
@@ -197,9 +214,9 @@ let
         "pkg-2.0.3+mod" = _ToAID38m;
         "pkg-2.0.4" = _qdwIEtD8;
         "pkg-2.0.4+mod" = _hnVX4a0E;
-        "pkg-2.0.5" = _wNryUQiH;
-        "pkg-2.0.5+mod" = _NCBQkpDU;
-        "default" = _NCBQkpDU;
+        "pkg-2.0.5" = _NmOkWn5c;
+        "pkg-2.0.5+mod" = _bo59BJ8P;
+        "default" = _bo59BJ8P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unfinite-freecam";

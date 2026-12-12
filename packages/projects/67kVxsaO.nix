@@ -161,6 +161,11 @@ let
             "file" = "lmft-1.1.1+1.21.11-fabric.jar";
             "hash" = "sha512-57I3KVmbnqQdxStoTc3f4Kj01iSDNBiQHrjlODJYvWcL0jNG8ybPO4tVjhsi0dpoM4oyyTG6jtd5QsJceVpBfQ==";
         };
+        _tIfbfkIr = {
+            "id" = "tIfbfkIr";
+            "file" = "lmft-1.1.2+26.1.2.jar";
+            "hash" = "sha512-GzoK+uhfm9Rjml4vGbTQsllfyZOEz/N+xserxEthChhtaAqPsxHJNq3fYOJPxejgZ1CIkMEBStsOAcqN8WeBSQ==";
+        };
     in {
         "A5wEWxlR" = _A5wEWxlR;
         "rNZ0t6Uw" = _rNZ0t6Uw;
@@ -194,6 +199,7 @@ let
         "poGMd0AE" = _poGMd0AE;
         "bxSu3GbH" = _bxSu3GbH;
         "CvwvsqaY" = _CvwvsqaY;
+        "tIfbfkIr" = _tIfbfkIr;
         "fabric-1.19" = _mn7K4mkS;
         "fabric-1.19.1" = _mn7K4mkS;
         "fabric-1.19.2" = _mn7K4mkS;
@@ -222,6 +228,12 @@ let
         "fabric-1.21.9" = _mn7K4mkS;
         "fabric-1.21.10" = _mn7K4mkS;
         "fabric-1.21.11" = _CvwvsqaY;
+        "fabric-26.4" = _tIfbfkIr;
+        "fabric-26.3" = _tIfbfkIr;
+        "fabric-26.2" = _tIfbfkIr;
+        "fabric-26.1.2" = _tIfbfkIr;
+        "fabric-26.1.1" = _tIfbfkIr;
+        "fabric-26.1" = _tIfbfkIr;
         "forge-1.19.4" = _Eei63n9t;
         "forge-1.20" = _XJdD8eB6;
         "forge-1.20.1" = _XJdD8eB6;
@@ -231,6 +243,12 @@ let
         "forge-1.19.2" = _D7tQvUmL;
         "forge-1.18.2" = _uNo4PuMq;
         "forge-1.20.2" = _wtPd74Rj;
+        "forge-26.4" = _tIfbfkIr;
+        "forge-26.3" = _tIfbfkIr;
+        "forge-26.2" = _tIfbfkIr;
+        "forge-26.1.2" = _tIfbfkIr;
+        "forge-26.1.1" = _tIfbfkIr;
+        "forge-26.1" = _tIfbfkIr;
         "neoforge-1.20.3" = _poGMd0AE;
         "neoforge-1.20.4" = _poGMd0AE;
         "neoforge-1.20" = _XJdD8eB6;
@@ -250,6 +268,12 @@ let
         "neoforge-1.21.9" = _poGMd0AE;
         "neoforge-1.21.10" = _poGMd0AE;
         "neoforge-1.21.11" = _bxSu3GbH;
+        "neoforge-26.4" = _tIfbfkIr;
+        "neoforge-26.3" = _tIfbfkIr;
+        "neoforge-26.2" = _tIfbfkIr;
+        "neoforge-26.1.2" = _tIfbfkIr;
+        "neoforge-26.1.1" = _tIfbfkIr;
+        "neoforge-26.1" = _tIfbfkIr;
         "pkg-1.0.0+1.19.2" = _A5wEWxlR;
         "pkg-1.0.0+1.18.2" = _rNZ0t6Uw;
         "pkg-1.0.0+1.19.3" = _aZVAynWJ;
@@ -271,7 +295,8 @@ let
         "pkg-1.1.0+1.21.9" = _uvoZP3eK;
         "pkg-1.1.1+1.21.9" = _poGMd0AE;
         "pkg-1.1.1+1.21.11" = _CvwvsqaY;
-        "default" = _CvwvsqaY;
+        "pkg-1.1.2+26.x" = _tIfbfkIr;
+        "default" = _tIfbfkIr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lmft";

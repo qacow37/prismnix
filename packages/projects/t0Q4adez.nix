@@ -116,6 +116,11 @@ let
             "file" = "soundboardplus-26.3-2.0.jar";
             "hash" = "sha512-XGWqf63PPzoJD0DPxWdHTYRshwOqNRsQ59C9kyYUVIgOKG8FatqLDn59tzIdfo8KbAD5hMdN5Abiv4D5PoGzBw==";
         };
+        _j1z2Ap1i = {
+            "id" = "j1z2Ap1i";
+            "file" = "soundboardplus-26.4-2.0.jar";
+            "hash" = "sha512-OkMe5mfDD5XuDa+tNW4wZFGTDbiGuWXwiDdjoe/FenVvbkYi136oigFAisFeQZ7FH5NReS1NUB0H0buVE8pcJA==";
+        };
     in {
         "YD6gnP3x" = _YD6gnP3x;
         "aU2bUInb" = _aU2bUInb;
@@ -140,12 +145,14 @@ let
         "rlTer7kf" = _rlTer7kf;
         "viF6JchI" = _viF6JchI;
         "kpu9FmRQ" = _kpu9FmRQ;
+        "j1z2Ap1i" = _j1z2Ap1i;
         "fabric-1.21.11" = _Yj69Gsyz;
         "fabric-26.1" = _rlTer7kf;
         "fabric-26.1.1" = _rlTer7kf;
         "fabric-26.1.2" = _rlTer7kf;
         "fabric-26.2" = _viF6JchI;
         "fabric-26.3" = _kpu9FmRQ;
+        "fabric-26.4" = _j1z2Ap1i;
         "pkg-1.0-1.21.11" = _YD6gnP3x;
         "pkg-26.1-1.0.1" = _aU2bUInb;
         "pkg-26.1.1-1.0.1" = _cDkgSa7h;
@@ -169,7 +176,8 @@ let
         "pkg-26.1.x-2.0" = _rlTer7kf;
         "pkg-26.2-2.0" = _viF6JchI;
         "pkg-26.3-2.0" = _kpu9FmRQ;
-        "default" = _kpu9FmRQ;
+        "pkg-26.4-2.0" = _j1z2Ap1i;
+        "default" = _j1z2Ap1i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "soundboardplus";

@@ -26,12 +26,18 @@ let
             "file" = "pv-volume-booster-1.1.0-neoforge.jar";
             "hash" = "sha512-zxUfw270k3TbdU7mB7PEGP8EWlquXpRzsZTV3jWreRzhjnM1f1M4S88ILPjtb/dt70CGBfAseWYUptaVshythw==";
         };
+        _o477GzTD = {
+            "id" = "o477GzTD";
+            "file" = "pv-volume-booster-1.1.0-fabric-26.4.jar";
+            "hash" = "sha512-RwsMRt+cSo4KroCc5JCM4N0nJUVdHivFsAN5s70zqv1OF27Aw+390MJhbyOizQoweG9BXjL7bg4WlQNvbZOE4g==";
+        };
     in {
         "jVKRGmmi" = _jVKRGmmi;
         "COUKK3pF" = _COUKK3pF;
         "mlF5HAtS" = _mlF5HAtS;
         "TDlBrhm0" = _TDlBrhm0;
         "8fmCbzsn" = _8fmCbzsn;
+        "o477GzTD" = _o477GzTD;
         "fabric-1.21" = _TDlBrhm0;
         "fabric-1.21.1" = _TDlBrhm0;
         "fabric-1.21.2" = _TDlBrhm0;
@@ -49,6 +55,7 @@ let
         "fabric-26.1.2" = _TDlBrhm0;
         "fabric-26.2" = _TDlBrhm0;
         "fabric-26.3" = _TDlBrhm0;
+        "fabric-26.4" = _o477GzTD;
         "neoforge-1.21" = _8fmCbzsn;
         "neoforge-1.21.1" = _8fmCbzsn;
         "neoforge-1.21.2" = _8fmCbzsn;
@@ -67,8 +74,8 @@ let
         "neoforge-26.2" = _8fmCbzsn;
         "neoforge-26.3" = _8fmCbzsn;
         "pkg-1.0" = _jVKRGmmi;
-        "pkg-1.1.0" = _8fmCbzsn;
-        "default" = _8fmCbzsn;
+        "pkg-1.1.0" = _o477GzTD;
+        "default" = _o477GzTD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "plasmo-voice-volume-booster";

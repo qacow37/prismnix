@@ -346,6 +346,11 @@ let
             "file" = "alllootdrops-26.1.2-4.1.jar";
             "hash" = "sha512-SAKP+cnxXX0MIVDYEJTDkGEQEpClJ1+UeB3xxb418co0E/2fllcZMRJkBYeR6E2M55CyFovGVD4hUBT0jCmuew==";
         };
+        _T7k9gQG6 = {
+            "id" = "T7k9gQG6";
+            "file" = "alllootdrops-26.4.0-4.1.jar";
+            "hash" = "sha512-15f+KmCTn2U0Q+tAg2u1GnWkB/JvCNs15jao5UdLG2ATYDycHJ5WiftgCb1rT09qtz9KGr/38DYNEK4RZue/Ig==";
+        };
     in {
         "SV5mYDee" = _SV5mYDee;
         "Wk6PdtEW" = _Wk6PdtEW;
@@ -416,6 +421,7 @@ let
         "V0Ok5nqs" = _V0Ok5nqs;
         "5jgXtTl1" = _5jgXtTl1;
         "J5geM7M5" = _J5geM7M5;
+        "T7k9gQG6" = _T7k9gQG6;
         "forge-1.16.5" = _QS8Ffjpt;
         "forge-1.18.2" = _Ug0OEL5J;
         "forge-1.19.2" = _p2h7VsyB;
@@ -443,6 +449,7 @@ let
         "forge-26.1.2" = _J5geM7M5;
         "forge-26.2" = _V0Ok5nqs;
         "forge-26.3" = _5jgXtTl1;
+        "forge-26.4" = _T7k9gQG6;
         "fabric-1.18.2" = _Ug0OEL5J;
         "fabric-1.19.2" = _p2h7VsyB;
         "fabric-1.19.3" = _H7l6CnJq;
@@ -471,6 +478,7 @@ let
         "fabric-26.1.2" = _J5geM7M5;
         "fabric-26.2" = _V0Ok5nqs;
         "fabric-26.3" = _5jgXtTl1;
+        "fabric-26.4" = _T7k9gQG6;
         "quilt-1.18.2" = _Ug0OEL5J;
         "quilt-1.19.2" = _p2h7VsyB;
         "quilt-1.19.3" = _H7l6CnJq;
@@ -499,6 +507,7 @@ let
         "quilt-26.1.2" = _J5geM7M5;
         "quilt-26.2" = _V0Ok5nqs;
         "quilt-26.3" = _5jgXtTl1;
+        "quilt-26.4" = _T7k9gQG6;
         "neoforge-1.20.1" = _bQ2d7UXq;
         "neoforge-1.20.2" = _jyjly9YS;
         "neoforge-1.20.3" = _ZxaE0WFU;
@@ -522,6 +531,7 @@ let
         "neoforge-26.1.2" = _J5geM7M5;
         "neoforge-26.2" = _V0Ok5nqs;
         "neoforge-26.3" = _5jgXtTl1;
+        "neoforge-26.4" = _T7k9gQG6;
         "pkg-1.16.5-2.2-forge" = _SV5mYDee;
         "pkg-1.18.2-2.4-forge" = _Wk6PdtEW;
         "pkg-1.19.2-2.5-forge" = _xGXbncd1;
@@ -591,7 +601,8 @@ let
         "pkg-26.2.0-4.1-fabric+forge+neo" = _V0Ok5nqs;
         "pkg-26.3.0-4.1-fabric+forge+neo" = _5jgXtTl1;
         "pkg-26.1.2-4.1-fabric+forge+neo" = _J5geM7M5;
-        "default" = _J5geM7M5;
+        "pkg-26.4.0-4.1-fabric+forge+neo" = _T7k9gQG6;
+        "default" = _T7k9gQG6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "all-loot-drops";

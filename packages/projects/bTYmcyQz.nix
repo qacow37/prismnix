@@ -441,6 +441,11 @@ let
             "file" = "tiertag-forge-3.0.1+1.8.9.jar";
             "hash" = "sha512-8iYfKiLor0/1fZ/NFmbbHgy/rd8CCXk2Ra1jOz7qQNYxMyg6Q7u6CnShg79fZP0M8xZ/leq8H2MZ7dsmVQvCIQ==";
         };
+        _I5v2TsDE = {
+            "id" = "I5v2TsDE";
+            "file" = "tiertag-3.0.1+26.4.jar";
+            "hash" = "sha512-2cRq/Qdkrvvi0LVIyvWFW4jXYLV7g5AUg/o9f2gOK+QBbTMo41wXl5qSzWICtmtBQW6tIR2UGdej6MoroZqKWA==";
+        };
     in {
         "nkJTMOBw" = _nkJTMOBw;
         "b5EENTpH" = _b5EENTpH;
@@ -530,6 +535,7 @@ let
         "QdgQhEuK" = _QdgQhEuK;
         "jY5WkY84" = _jY5WkY84;
         "lGPjRFsJ" = _lGPjRFsJ;
+        "I5v2TsDE" = _I5v2TsDE;
         "fabric-1.21" = _fOitBQs6;
         "fabric-1.21.1" = _fOitBQs6;
         "fabric-1.21.2" = _C7kiF1B2;
@@ -547,6 +553,7 @@ let
         "fabric-26.1.2" = _zzXzcLYZ;
         "fabric-26.2" = _uZP8TVOm;
         "fabric-26.3" = _TEXJHWDU;
+        "fabric-26.4" = _I5v2TsDE;
         "forge-1.8.8" = _2j9paxii;
         "forge-1.8.9" = _lGPjRFsJ;
         "quilt-1.21" = _SnGp6b0b;
@@ -574,8 +581,8 @@ let
         "pkg-1.3.2" = _a5j9D732;
         "pkg-2.0.0" = _SQyiWHE7;
         "pkg-3.0.0" = _KnmBQw4T;
-        "pkg-3.0.1" = _lGPjRFsJ;
-        "default" = _lGPjRFsJ;
+        "pkg-3.0.1" = _I5v2TsDE;
+        "default" = _I5v2TsDE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tiertests";

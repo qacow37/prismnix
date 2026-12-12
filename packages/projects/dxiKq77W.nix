@@ -126,6 +126,11 @@ let
             "file" = "VillagerReroll-Universal-4.1.2.jar";
             "hash" = "sha512-IhfzkFyFtCXcB8AA37oB9qoYR4hO5HE9fslLw7TDdF/q78Rmj/XdGZMvReAnx8lHK6CGoCktZzBj404J5Izs8Q==";
         };
+        _GDPivXPm = {
+            "id" = "GDPivXPm";
+            "file" = "VillagerReroll-Universal-4.1.3.jar";
+            "hash" = "sha512-CkUiTZn0GzqHmSgv0AQqBiF10phqb+GMqxoc3LK1NMuB7eghqt9k4VbF5GKJeQ+n1nD8ORFUld0ntn9RgT+lkA==";
+        };
     in {
         "r5qapdMF" = _r5qapdMF;
         "Jyqhjoe1" = _Jyqhjoe1;
@@ -152,17 +157,19 @@ let
         "XOkSdDwh" = _XOkSdDwh;
         "rj7oDCsB" = _rj7oDCsB;
         "tD5AJnvz" = _tD5AJnvz;
-        "fabric-26.1.2" = _tD5AJnvz;
-        "fabric-26.2" = _tD5AJnvz;
-        "fabric-1.21.11" = _tD5AJnvz;
-        "fabric-26.3" = _tD5AJnvz;
-        "fabric-26.1" = _tD5AJnvz;
-        "fabric-26.1.1" = _tD5AJnvz;
-        "fabric-1.20.1" = _tD5AJnvz;
-        "fabric-1.21.1" = _tD5AJnvz;
-        "fabric-1.21.5" = _tD5AJnvz;
-        "fabric-1.21.8" = _tD5AJnvz;
-        "fabric-1.21.10" = _tD5AJnvz;
+        "GDPivXPm" = _GDPivXPm;
+        "fabric-26.1.2" = _GDPivXPm;
+        "fabric-26.2" = _GDPivXPm;
+        "fabric-1.21.11" = _GDPivXPm;
+        "fabric-26.3" = _GDPivXPm;
+        "fabric-26.1" = _GDPivXPm;
+        "fabric-26.1.1" = _GDPivXPm;
+        "fabric-1.20.1" = _GDPivXPm;
+        "fabric-1.21.1" = _GDPivXPm;
+        "fabric-1.21.5" = _GDPivXPm;
+        "fabric-1.21.8" = _GDPivXPm;
+        "fabric-1.21.10" = _GDPivXPm;
+        "fabric-26.4" = _GDPivXPm;
         "pkg-1.0.0" = _r5qapdMF;
         "pkg-1.1.0" = _Jyqhjoe1;
         "pkg-1.2.0" = _5wyAg95A;
@@ -175,7 +182,8 @@ let
         "pkg-4.1.0" = _XOkSdDwh;
         "pkg-4.1.1" = _rj7oDCsB;
         "pkg-4.1.2" = _tD5AJnvz;
-        "default" = _tD5AJnvz;
+        "pkg-4.1.3" = _GDPivXPm;
+        "default" = _GDPivXPm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-reroller";

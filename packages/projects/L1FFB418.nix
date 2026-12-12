@@ -221,6 +221,16 @@ let
             "file" = "yamlconfig-neoforge-22.1.0.jar";
             "hash" = "sha512-/90B6rV8mJfybt99ZM9V/ukncr+vjyNGv6zk4dgDtow/EgJRzLdPV5id8q6VAawY305pKy2JS04Q+APe66YzeQ==";
         };
+        _pFyOXiS8 = {
+            "id" = "pFyOXiS8";
+            "file" = "yamlconfig-fabric-22.1.1.jar";
+            "hash" = "sha512-EtHjS3fFWPkdBpjOF20SkTT3/1R/iOxxw6ztWuWi4M00RJPBVJ9FP3FqUdzv/MQKyE4o4M0VZbZpuFuUcWfmZw==";
+        };
+        _K26gsiaV = {
+            "id" = "K26gsiaV";
+            "file" = "yamlconfig-neoforge-22.1.1.jar";
+            "hash" = "sha512-n07JqGvEwBERa7qFexAjyZmdJDcX0sqe0nPFQ+EXdK8WYa6s+O17gPDsc6mrNgAnnZ2UVZnbFRbEwdRqxskBhw==";
+        };
     in {
         "REPjjcMT" = _REPjjcMT;
         "JtVezp9z" = _JtVezp9z;
@@ -266,6 +276,8 @@ let
         "LH2eYVtM" = _LH2eYVtM;
         "inwgGPVs" = _inwgGPVs;
         "Hex2qzTq" = _Hex2qzTq;
+        "pFyOXiS8" = _pFyOXiS8;
+        "K26gsiaV" = _K26gsiaV;
         "fabric-1.21" = _ZkxIJR6Z;
         "fabric-1.21.1" = _ZkxIJR6Z;
         "fabric-1.21.5" = _vCie21NC;
@@ -278,7 +290,7 @@ let
         "fabric-26.1.1" = _DCaWQ8DE;
         "fabric-26.1.2" = _DCaWQ8DE;
         "fabric-26.2" = _LH2eYVtM;
-        "fabric-26.3" = _inwgGPVs;
+        "fabric-26.3" = _pFyOXiS8;
         "neoforge-1.21" = _KDUgkC1O;
         "neoforge-1.21.1" = _KDUgkC1O;
         "neoforge-1.21.5" = _cA3AzDHx;
@@ -291,7 +303,7 @@ let
         "neoforge-26.1.1" = _3n1ue28Z;
         "neoforge-26.1.2" = _3n1ue28Z;
         "neoforge-26.2" = _ju3VMjkh;
-        "neoforge-26.3" = _Hex2qzTq;
+        "neoforge-26.3" = _K26gsiaV;
         "pkg-0.1-1.21" = _JtVezp9z;
         "pkg-1.0-1.21" = _2mVMPhCk;
         "pkg-1.0-1.21.5" = _wXHb1RnH;
@@ -314,7 +326,8 @@ let
         "pkg-19.1.2" = _D9FwmqmG;
         "pkg-21.1.0" = _LH2eYVtM;
         "pkg-22.1.0" = _Hex2qzTq;
-        "default" = _Hex2qzTq;
+        "pkg-22.1.1" = _K26gsiaV;
+        "default" = _K26gsiaV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yaml-config";

@@ -36,6 +36,11 @@ let
             "file" = "Blooming Armor 26.3.zip";
             "hash" = "sha512-hzhKRkJvn1+n4qhTvViC7g8FRiHcjXCT1Joh9LbLXuTnEzNS8w4HNrOGZjLBNq0kNlpS2n2pMsdAkq3PjjXX5Q==";
         };
+        _trfcRVQ5 = {
+            "id" = "trfcRVQ5";
+            "file" = "Blooming Armor 26.4.zip";
+            "hash" = "sha512-RzwX5SkjUfQs+VDDuamfLksdsG/Lak7YPoWjToydEwEvKpwYPVUFA2hQPtLUexQnptFdxiH7+eAZu0m6hDhKog==";
+        };
     in {
         "eGlQyqJv" = _eGlQyqJv;
         "bjCAcYVF" = _bjCAcYVF;
@@ -44,6 +49,7 @@ let
         "KvrQiLjy" = _KvrQiLjy;
         "Tt92CeEn" = _Tt92CeEn;
         "Mgkmclhv" = _Mgkmclhv;
+        "trfcRVQ5" = _trfcRVQ5;
         "minecraft-1.21.9" = _eGlQyqJv;
         "minecraft-1.21.10" = _eGlQyqJv;
         "minecraft-1.21.11" = _bjCAcYVF;
@@ -56,6 +62,7 @@ let
         "minecraft-1.20" = _Tt92CeEn;
         "minecraft-1.20.1" = _Tt92CeEn;
         "minecraft-26.3" = _Mgkmclhv;
+        "minecraft-26.4" = _trfcRVQ5;
         "pkg-1.0" = _eGlQyqJv;
         "pkg-1.1" = _bjCAcYVF;
         "pkg-1.21-1.21.1" = _G1fWx5lN;
@@ -63,7 +70,8 @@ let
         "pkg-26.2" = _KvrQiLjy;
         "pkg-1.20-1.20.1" = _Tt92CeEn;
         "pkg-26.3" = _Mgkmclhv;
-        "default" = _Mgkmclhv;
+        "pkg-26.4" = _trfcRVQ5;
+        "default" = _trfcRVQ5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blooming-armor";

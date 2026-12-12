@@ -396,6 +396,21 @@ let
             "file" = "simple-crosshair-editor-4.4.1-mc1.21.11.jar";
             "hash" = "sha512-aEfm+xb2Ncsti6ahZyzsiYtG8wV9sWQY10mVKuHXnxeKbIz9ksj2NHgRZ5yebzswKRjTwuhFD0TqAEcY0sFkCQ==";
         };
+        _Tk2CVMsP = {
+            "id" = "Tk2CVMsP";
+            "file" = "simple-crosshair-editor-4.4.1-mc26.2.jar";
+            "hash" = "sha512-YadyvdLod1TzPRfvw4XkP+DBEEq/JQzxdoW/A0ggU4ZxFKmfDyqaimdBbk9gvrFwQo6lpXG6GXdM6ypWyiO9gg==";
+        };
+        _sz5jXP3P = {
+            "id" = "sz5jXP3P";
+            "file" = "simple-crosshair-editor-4.4.1-mc26.3.jar";
+            "hash" = "sha512-8vvVryj2NB4BIAtw/QZ8/Lo4SC+CqZjiOh5ZAorJ1jXguIGa2QgeXn0Nv6ZP7Y3psGjXvXclbp55z3VxOAZL6g==";
+        };
+        _dlnVLSM9 = {
+            "id" = "dlnVLSM9";
+            "file" = "simple-crosshair-editor-4.4.1-mc26.4.jar";
+            "hash" = "sha512-rPe6atPsw+KOJjuav23/XBHQx3/uIe9Q+xaqC43/gFfvdUiFFbuYeQlfaSuGTLJM05JGEb09a5KXdA1aVTi/uA==";
+        };
     in {
         "PUAg70VB" = _PUAg70VB;
         "lyG2ntzf" = _lyG2ntzf;
@@ -476,6 +491,9 @@ let
         "HlwVxQ50" = _HlwVxQ50;
         "gi8A48Bq" = _gi8A48Bq;
         "Py0685hb" = _Py0685hb;
+        "Tk2CVMsP" = _Tk2CVMsP;
+        "sz5jXP3P" = _sz5jXP3P;
+        "dlnVLSM9" = _dlnVLSM9;
         "fabric-1.21" = _iOP8jRzg;
         "fabric-1.21.1" = _XHF65cMY;
         "fabric-1.21.4" = _9kAgyqnL;
@@ -491,7 +509,7 @@ let
         "fabric-1.21.5" = _yPQ2bUNL;
         "fabric-1.21.2" = _6sGY89Ja;
         "fabric-1.21.3" = _XtWfzATd;
-        "fabric-26.2" = _LjW7klSW;
+        "fabric-26.2" = _Tk2CVMsP;
         "fabric-26.3-snapshot-1" = _HighvL1Y;
         "fabric-26.3-snapshot-2" = _HighvL1Y;
         "fabric-26.3-snapshot-3" = _HighvL1Y;
@@ -501,18 +519,23 @@ let
         "fabric-26.3-snapshot-7" = _HighvL1Y;
         "fabric-26.3-snapshot-8" = _HighvL1Y;
         "fabric-26.3-snapshot-9" = _HighvL1Y;
-        "fabric-26.3" = _ekuE017O;
-        "fabric-26.4-snapshot-1" = _HlwVxQ50;
-        "fabric-26.4-snapshot-2" = _HlwVxQ50;
-        "fabric-26.4-snapshot-3" = _HlwVxQ50;
-        "fabric-26.4-snapshot-4" = _HlwVxQ50;
-        "fabric-26.4-snapshot-5" = _HlwVxQ50;
-        "fabric-26.4-snapshot-6" = _HlwVxQ50;
-        "fabric-26.4-snapshot-7" = _HlwVxQ50;
-        "fabric-26.4-snapshot-8" = _HlwVxQ50;
-        "fabric-26.4-snapshot-9" = _HlwVxQ50;
-        "fabric-26.4-snapshot-10" = _HlwVxQ50;
-        "fabric-26.4-pre-1" = _HlwVxQ50;
+        "fabric-26.3" = _sz5jXP3P;
+        "fabric-26.4-snapshot-1" = _dlnVLSM9;
+        "fabric-26.4-snapshot-2" = _dlnVLSM9;
+        "fabric-26.4-snapshot-3" = _dlnVLSM9;
+        "fabric-26.4-snapshot-4" = _dlnVLSM9;
+        "fabric-26.4-snapshot-5" = _dlnVLSM9;
+        "fabric-26.4-snapshot-6" = _dlnVLSM9;
+        "fabric-26.4-snapshot-7" = _dlnVLSM9;
+        "fabric-26.4-snapshot-8" = _dlnVLSM9;
+        "fabric-26.4-snapshot-9" = _dlnVLSM9;
+        "fabric-26.4-snapshot-10" = _dlnVLSM9;
+        "fabric-26.4-pre-1" = _dlnVLSM9;
+        "fabric-26.4" = _dlnVLSM9;
+        "fabric-26.4-rc-2" = _dlnVLSM9;
+        "fabric-26.4-rc-1" = _dlnVLSM9;
+        "fabric-26.4-pre-3" = _dlnVLSM9;
+        "fabric-26.4-pre-2" = _dlnVLSM9;
         "pkg-1.0.0.1.21" = _lyG2ntzf;
         "pkg-1.0.0.1.21.4" = _5Hc82ob5;
         "pkg-1.0.0.1.21.10" = _952TVzDY;
@@ -587,7 +610,10 @@ let
         "pkg-4.4.0-mc26.4" = _HlwVxQ50;
         "pkg-4.4.1-mc26.1" = _gi8A48Bq;
         "pkg-4.4.1-mc1.21.11" = _Py0685hb;
-        "default" = _Py0685hb;
+        "pkg-4.4.1-mc26.2" = _Tk2CVMsP;
+        "pkg-4.4.1-mc26.3" = _sz5jXP3P;
+        "pkg-4.4.1-mc26.4" = _dlnVLSM9;
+        "default" = _dlnVLSM9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-crosshair-editor";

@@ -446,6 +446,11 @@ let
             "file" = "guiclock-26.3.0-5.1.jar";
             "hash" = "sha512-p9ETIyWDk1ZFge9W3aVo9DwgZPMhewOMPp+MKJJM+XFjaebrp0H5B8GqbfZzPwDWNb1DIn2G6LUBIhzHsuqtIg==";
         };
+        _H0F5wOUH = {
+            "id" = "H0F5wOUH";
+            "file" = "guiclock-26.4.0-5.1.jar";
+            "hash" = "sha512-7ibybXIAnHcOGRyTS9nbc1o5kKOCPZh3FfwbFw/fkFdVMAX/oMhwrrhWIdefeF7u1ZSyjZOa2WQ4JiRkCTeLHg==";
+        };
     in {
         "U0muPKnp" = _U0muPKnp;
         "yRWViYUx" = _yRWViYUx;
@@ -536,6 +541,7 @@ let
         "sH6zEoEV" = _sH6zEoEV;
         "qKroVTBn" = _qKroVTBn;
         "I7sqgKxY" = _I7sqgKxY;
+        "H0F5wOUH" = _H0F5wOUH;
         "fabric-1.16.5" = _HFuz7Os6;
         "fabric-1.18.2" = _vLKkrzoW;
         "fabric-1.19.2" = _b9EEhQp1;
@@ -565,6 +571,7 @@ let
         "fabric-26.1.2" = _qKroVTBn;
         "fabric-26.2" = _dHUzSTj1;
         "fabric-26.3" = _I7sqgKxY;
+        "fabric-26.4" = _H0F5wOUH;
         "forge-1.16.5" = _Rk58cPdX;
         "forge-1.18.2" = _vLKkrzoW;
         "forge-1.19.2" = _b9EEhQp1;
@@ -592,6 +599,7 @@ let
         "forge-26.1.2" = _qKroVTBn;
         "forge-26.2" = _dHUzSTj1;
         "forge-26.3" = _I7sqgKxY;
+        "forge-26.4" = _H0F5wOUH;
         "quilt-1.18.2" = _vLKkrzoW;
         "quilt-1.19.2" = _b9EEhQp1;
         "quilt-1.19.3" = _2KgaQmEB;
@@ -620,6 +628,7 @@ let
         "quilt-26.1.2" = _qKroVTBn;
         "quilt-26.2" = _dHUzSTj1;
         "quilt-26.3" = _I7sqgKxY;
+        "quilt-26.4" = _H0F5wOUH;
         "neoforge-1.20.2" = _rnqOndu8;
         "neoforge-1.20.1" = _shU9FqNx;
         "neoforge-1.20.3" = _QPfpXIFq;
@@ -643,6 +652,7 @@ let
         "neoforge-26.1.2" = _qKroVTBn;
         "neoforge-26.2" = _dHUzSTj1;
         "neoforge-26.3" = _I7sqgKxY;
+        "neoforge-26.4" = _H0F5wOUH;
         "pkg-1.16.5-3.4-fabric" = _U0muPKnp;
         "pkg-1.18.2-3.4-fabric" = _yRWViYUx;
         "pkg-1.19.2-3.5-fabric" = _VlF3n1s9;
@@ -732,7 +742,8 @@ let
         "pkg-1.21.1-5.1-fabric+forge+neo" = _sH6zEoEV;
         "pkg-26.1.2-5.1-fabric+forge+neo" = _qKroVTBn;
         "pkg-26.3.0-5.1-fabric+forge+neo" = _I7sqgKxY;
-        "default" = _I7sqgKxY;
+        "pkg-26.4.0-5.1-fabric+forge+neo" = _H0F5wOUH;
+        "default" = _H0F5wOUH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gui-clock";
