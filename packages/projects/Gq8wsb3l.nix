@@ -71,6 +71,11 @@ let
             "file" = "xxlenderchest-neoforge-1.2.0.jar";
             "hash" = "sha512-uOXHDhkI7dTh0dBsMFUA1eh3LXH0i4EVkigEaU7QGlMj8acANFZreHYTJrQ8tehUAMflcZnUPqB427+AIV93LQ==";
         };
+        _4olCzvXk = {
+            "id" = "4olCzvXk";
+            "file" = "xxlenderchest-fabric-1.2.1.jar";
+            "hash" = "sha512-I3bpDinlZZGtWda6DL/4G5RYpGV1+mmUBhjD8HpSDLhjhxWCa9nNYsZWYjef4O6ABANIvI8oyUBqAeHXHJwXPw==";
+        };
     in {
         "WDwzxwmC" = _WDwzxwmC;
         "iEfVgTKy" = _iEfVgTKy;
@@ -86,13 +91,15 @@ let
         "Bvkv8UZl" = _Bvkv8UZl;
         "dmfE9pfT" = _dmfE9pfT;
         "2ygorB8K" = _2ygorB8K;
+        "4olCzvXk" = _4olCzvXk;
         "fabric-1.21.11" = _WDwzxwmC;
         "fabric-26.1" = _KEVwkbJx;
         "fabric-26.1.1" = _cXoiIcqq;
         "fabric-26.1.2" = _LEjWGjrr;
         "fabric-26.2" = _16J7zdIl;
         "fabric-26.3" = _1TzjbNpe;
-        "fabric-26.4" = _dmfE9pfT;
+        "fabric-26.4" = _4olCzvXk;
+        "fabric-26.4.1-rc-1" = _4olCzvXk;
         "neoforge-26.3" = _Bvkv8UZl;
         "neoforge-26.4" = _2ygorB8K;
         "pkg-1.0.0" = _WDwzxwmC;
@@ -106,7 +113,8 @@ let
         "pkg-1.1.7" = _Xbge2ySl;
         "pkg-1.1.8" = _Bvkv8UZl;
         "pkg-1.2.0" = _2ygorB8K;
-        "default" = _2ygorB8K;
+        "pkg-1.2.1" = _4olCzvXk;
+        "default" = _4olCzvXk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xxlenderchest";

@@ -136,6 +136,11 @@ let
             "file" = "strayskins-26.3-fabric-1.2.2.jar";
             "hash" = "sha512-fmEBe1l8MtEb/X4VJqysGhFcHfjMN+MsG0VcX2ZcRuetsZlmTEdn4gqnYNsy/sq+nmXlsishmLw62hdPbspkVg==";
         };
+        _jnJ1YaEb = {
+            "id" = "jnJ1YaEb";
+            "file" = "strayskins-26.4-fabric-1.2.2.jar";
+            "hash" = "sha512-zSwyYmECyanc6ihPR1G5AF/p9apW5kwpZs/Se1IxrHDcNklaiNhjap5y0n0Y5bQApyiscqKV55p7knnjadNp/Q==";
+        };
     in {
         "NHpLxyND" = _NHpLxyND;
         "DLXvLmJm" = _DLXvLmJm;
@@ -164,11 +169,13 @@ let
         "ls3Fulrf" = _ls3Fulrf;
         "UcDAIkNH" = _UcDAIkNH;
         "9IW6wSGg" = _9IW6wSGg;
+        "jnJ1YaEb" = _jnJ1YaEb;
         "fabric-1.21.11" = _TTUyfqnZ;
         "fabric-1.21.1" = _cCqTEDDA;
         "fabric-26.2" = _UcDAIkNH;
         "fabric-1.20.1" = _ZR7oWhPd;
         "fabric-26.3" = _9IW6wSGg;
+        "fabric-26.4" = _jnJ1YaEb;
         "pkg-1.21.11-fabric-1.0.5" = _NHpLxyND;
         "pkg-1.21.1-fabric-1.0.5" = _DLXvLmJm;
         "pkg-26.2-fabric-1.0.5" = _FUL1xHEa;
@@ -196,7 +203,8 @@ let
         "pkg-26.3-fabric-1.2.1" = _ls3Fulrf;
         "pkg-26.2-fabric-1.2.2" = _UcDAIkNH;
         "pkg-26.3-fabric-1.2.2" = _9IW6wSGg;
-        "default" = _9IW6wSGg;
+        "pkg-26.4-fabric-1.2.2" = _jnJ1YaEb;
+        "default" = _jnJ1YaEb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "strayskins";

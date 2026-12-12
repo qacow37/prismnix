@@ -31,6 +31,11 @@ let
             "file" = "spotify-lyrics-1.0.0.jar";
             "hash" = "sha512-Kj3Eo1oIPJtOdDG9JxRaFE/YlA7u+ZDPuv4MJbG4EbBqa4HmqCIqZBcP/Bl+cbYEjGcADgNVSU3P3y9DoYZWsw==";
         };
+        _Fb87R3y1 = {
+            "id" = "Fb87R3y1";
+            "file" = "spotify-lyrics-1.2.2.jar";
+            "hash" = "sha512-Z3zDLMuxYXKc48lP2Wm99FWPqoHIDp4PwGvu+OAn0XYx8Ry+1Gn6RdOtVWiGLEp578i09DrQRHJ/6OZ++6OuAw==";
+        };
     in {
         "Ra4wVJqJ" = _Ra4wVJqJ;
         "HeblY21g" = _HeblY21g;
@@ -38,17 +43,20 @@ let
         "hTilFLtL" = _hTilFLtL;
         "x04QcA75" = _x04QcA75;
         "jf3yWYCQ" = _jf3yWYCQ;
-        "fabric-26.2" = _jf3yWYCQ;
-        "fabric-26.3" = _x04QcA75;
-        "fabric-26.1.2" = _jf3yWYCQ;
-        "fabric-26.1.1" = _jf3yWYCQ;
-        "fabric-26.1" = _jf3yWYCQ;
+        "Fb87R3y1" = _Fb87R3y1;
+        "fabric-26.2" = _Fb87R3y1;
+        "fabric-26.3" = _Fb87R3y1;
+        "fabric-26.1.2" = _Fb87R3y1;
+        "fabric-26.1.1" = _Fb87R3y1;
+        "fabric-26.1" = _Fb87R3y1;
+        "fabric-26.4" = _Fb87R3y1;
         "pkg-1.0.0" = _Ra4wVJqJ;
         "pkg-1.1.0" = _HeblY21g;
         "pkg-1.2.0" = _yCjSZMtm;
         "pkg-1.2.1" = _hTilFLtL;
         "pkg-1.2.1HFX1" = _jf3yWYCQ;
-        "default" = _jf3yWYCQ;
+        "pkg-1.2.2" = _Fb87R3y1;
+        "default" = _Fb87R3y1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spotify-lyrics";

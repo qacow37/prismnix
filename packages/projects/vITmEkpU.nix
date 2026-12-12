@@ -321,6 +321,16 @@ let
             "file" = "ElytraSwapper-fabric-26.3-2.1.0+26.3.jar";
             "hash" = "sha512-QcCoi3JcFx2U03RbwqT/DwY2x/XRIzAbSp8pjcoA2qeZloYJkBucX26Ihq5Y94U+RzCuPZBVUHCJ8LciJnOyxw==";
         };
+        _FcQlT14V = {
+            "id" = "FcQlT14V";
+            "file" = "ElytraSwapper-neoforge-26.4-2.2.0+26.4.jar";
+            "hash" = "sha512-tof40Xi7emT41pOLtkEfUARXbcS7QR7KxEI1/Aaq7dAJ7M5bNY7ooNNI/Rv9qdzhhNEBogbcDUtmPkZrVCxg6w==";
+        };
+        _Txo3KsKC = {
+            "id" = "Txo3KsKC";
+            "file" = "ElytraSwapper-fabric-26.4-2.2.0+26.4.jar";
+            "hash" = "sha512-SY+1EDgbeeAkJBCn/t+8Sxesr68Bfg2w0VXxpSMvZyLbpXyHUFsm2ohzj+nS5IBpgqu6Ly2jou+8eYYWvsxu2Q==";
+        };
     in {
         "GHvjmKbL" = _GHvjmKbL;
         "ujlwTHYJ" = _ujlwTHYJ;
@@ -386,6 +396,8 @@ let
         "6Z7b2ZC8" = _6Z7b2ZC8;
         "IabHppP3" = _IabHppP3;
         "FHf5ysTt" = _FHf5ysTt;
+        "FcQlT14V" = _FcQlT14V;
+        "Txo3KsKC" = _Txo3KsKC;
         "fabric-1.21" = _F2PKfizW;
         "fabric-1.21.1" = _Jywlr2ZD;
         "fabric-1.21.5" = _ZhDmtWGK;
@@ -410,6 +422,7 @@ let
         "fabric-1.20.5" = _IjRQc6qz;
         "fabric-1.20.6" = _4zOk7mt3;
         "fabric-26.3" = _FHf5ysTt;
+        "fabric-26.4" = _Txo3KsKC;
         "quilt-1.20" = _Epgts2f8;
         "quilt-1.20.1" = _q77HkMY0;
         "quilt-1.20.2" = _sdPLHgUU;
@@ -434,6 +447,7 @@ let
         "quilt-26.1.2" = _BxQHz8vp;
         "quilt-26.2" = _6Z7b2ZC8;
         "quilt-26.3" = _FHf5ysTt;
+        "quilt-26.4" = _Txo3KsKC;
         "neoforge-1.20.2" = _eqperLdt;
         "neoforge-1.20.3" = _v1FRpuPM;
         "neoforge-1.20.4" = _IGZgJaOc;
@@ -456,6 +470,7 @@ let
         "neoforge-26.1.2" = _4gghUHYc;
         "neoforge-26.2" = _HS8Kctap;
         "neoforge-26.3" = _IabHppP3;
+        "neoforge-26.4" = _FcQlT14V;
         "pkg-1.3" = _GHvjmKbL;
         "pkg-1.4" = _ujlwTHYJ;
         "pkg-1.5" = _ihN6q07t;
@@ -520,7 +535,9 @@ let
         "pkg-2.0.0+26.2-fabric" = _6Z7b2ZC8;
         "pkg-2.1.0+26.3-neoforge" = _IabHppP3;
         "pkg-2.1.0+26.3-fabric" = _FHf5ysTt;
-        "default" = _FHf5ysTt;
+        "pkg-2.2.0+26.4-neoforge" = _FcQlT14V;
+        "pkg-2.2.0+26.4-fabric" = _Txo3KsKC;
+        "default" = _Txo3KsKC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-swapper";

@@ -51,6 +51,16 @@ let
             "file" = "better-death-V1.0.3-[26.3].jar";
             "hash" = "sha512-bwOcfwD3b+1G2fOO4xPzxYOgng/HzqBVFcMV3lu/7yFXAtW3BrjbP6WOGkdZBX1dKQbhCdXRwq57AlCrWwsduw==";
         };
+        _WC0itsjG = {
+            "id" = "WC0itsjG";
+            "file" = "better-death-V1.0.3-[26.4].zip";
+            "hash" = "sha512-LJSm2F1sMD8cfamNYNrshtIOJr69EWF43vBA/KfTpuaiq3EFYR1wq7DNNZe7fJRqgBKj+IcEpKibWfovgCeGZw==";
+        };
+        _XryHgZ2D = {
+            "id" = "XryHgZ2D";
+            "file" = "better-death-V1.0.3-[26.4].jar";
+            "hash" = "sha512-lKKXldHpeVK3bfnkwaqrDc9a/PbUXtjuR9V0uT/9v3Pt/FIY5TOkTKXOCa6Os3MVO9twgZMrHx/w/X4e6Cc+2Q==";
+        };
     in {
         "Qhub51tX" = _Qhub51tX;
         "OXxe0Uts" = _OXxe0Uts;
@@ -62,6 +72,8 @@ let
         "xlvyo2jm" = _xlvyo2jm;
         "crwvfeoO" = _crwvfeoO;
         "P7IzsI2j" = _P7IzsI2j;
+        "WC0itsjG" = _WC0itsjG;
+        "XryHgZ2D" = _XryHgZ2D;
         "datapack-1.21" = _LPrrY1vy;
         "datapack-1.21.1" = _LPrrY1vy;
         "datapack-1.21.2" = _LPrrY1vy;
@@ -81,6 +93,7 @@ let
         "datapack-1.21.2-pre1" = _LPrrY1vy;
         "datapack-1.21.2-pre2" = _LPrrY1vy;
         "datapack-26.3" = _crwvfeoO;
+        "datapack-26.4" = _WC0itsjG;
         "fabric-1.21" = _xlvyo2jm;
         "fabric-1.21.1" = _xlvyo2jm;
         "fabric-1.21.2" = _xlvyo2jm;
@@ -98,6 +111,7 @@ let
         "fabric-26.1.2" = _xlvyo2jm;
         "fabric-26.2" = _xlvyo2jm;
         "fabric-26.3" = _P7IzsI2j;
+        "fabric-26.4" = _XryHgZ2D;
         "forge-1.21" = _xlvyo2jm;
         "forge-1.21.1" = _xlvyo2jm;
         "forge-1.21.2" = _xlvyo2jm;
@@ -115,6 +129,7 @@ let
         "forge-26.1.2" = _xlvyo2jm;
         "forge-26.2" = _xlvyo2jm;
         "forge-26.3" = _P7IzsI2j;
+        "forge-26.4" = _XryHgZ2D;
         "neoforge-1.21" = _xlvyo2jm;
         "neoforge-1.21.1" = _xlvyo2jm;
         "neoforge-1.21.2" = _xlvyo2jm;
@@ -132,6 +147,7 @@ let
         "neoforge-26.1.2" = _xlvyo2jm;
         "neoforge-26.2" = _xlvyo2jm;
         "neoforge-26.3" = _P7IzsI2j;
+        "neoforge-26.4" = _XryHgZ2D;
         "quilt-1.21" = _xlvyo2jm;
         "quilt-1.21.1" = _xlvyo2jm;
         "quilt-1.21.2" = _xlvyo2jm;
@@ -149,13 +165,15 @@ let
         "quilt-26.1.2" = _xlvyo2jm;
         "quilt-26.2" = _xlvyo2jm;
         "quilt-26.3" = _P7IzsI2j;
+        "quilt-26.4" = _XryHgZ2D;
         "pkg-1.21-1.21.10-V1.0.0" = _OXxe0Uts;
         "pkg-1.21.x-V1.0.1" = _YmX8KiY3;
         "pkg-1.21.x-26.x-V1.0.2" = _8KxKmLlX;
         "pkg-26.x-1.0.2" = _qUcz6dnX;
         "pkg-1.21.x-26.2-V1.0.3" = _xlvyo2jm;
         "pkg-26.3-V1.0.3" = _P7IzsI2j;
-        "default" = _P7IzsI2j;
+        "pkg-V1.0.3" = _XryHgZ2D;
+        "default" = _XryHgZ2D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-death-by-widder";

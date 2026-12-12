@@ -181,6 +181,16 @@ let
             "file" = "recolor-1.1+26.3-neoforge.jar";
             "hash" = "sha512-4UsZBwRHYnaCJxq7ExfLaqp1KzETXZEFH9m469mY9dB8dJyGi9A55cGimzcYgQ6VYJ5RaVtvUpNnIGSOfqrkJQ==";
         };
+        _YgkAmCgR = {
+            "id" = "YgkAmCgR";
+            "file" = "recolor-1.1+26.4-neoforge.jar";
+            "hash" = "sha512-h0v8l6em869vmxfLo28vFy/+clHkyM0/1ov4gUjPzxJK/qIjeuup+GI7GyvcrgZmHhZePGXFV0rgWNQtxL0C7w==";
+        };
+        _G5LK8vRF = {
+            "id" = "G5LK8vRF";
+            "file" = "recolor-1.1+26.4-fabric.jar";
+            "hash" = "sha512-oc5buUYrd7nscs+8vPnVu3/xCGsqDMQ9PZd7UVXWdUSTbd45LQnz7BfyfEo11aETCsvZLwblBgOfXw5+n+rJfw==";
+        };
     in {
         "XXFNHws9" = _XXFNHws9;
         "7A2HbdAr" = _7A2HbdAr;
@@ -218,6 +228,8 @@ let
         "g95DL3Um" = _g95DL3Um;
         "d9JT7Tei" = _d9JT7Tei;
         "YFIgDK6G" = _YFIgDK6G;
+        "YgkAmCgR" = _YgkAmCgR;
+        "G5LK8vRF" = _G5LK8vRF;
         "fabric-1.21" = _A6WJiTHw;
         "fabric-1.21.1" = _A6WJiTHw;
         "fabric-1.21.2" = _K8H3gE8B;
@@ -235,6 +247,7 @@ let
         "fabric-26.1.2" = _nr3Bmpov;
         "fabric-26.2" = _g95DL3Um;
         "fabric-26.3" = _d9JT7Tei;
+        "fabric-26.4" = _G5LK8vRF;
         "forge-1.21" = _RqFN6uYF;
         "forge-1.21.1" = _RqFN6uYF;
         "forge-1.21.2" = _pM7t8XFO;
@@ -267,6 +280,7 @@ let
         "neoforge-26.1.2" = _gZtfBPWa;
         "neoforge-26.2" = _GbDzseTY;
         "neoforge-26.3" = _YFIgDK6G;
+        "neoforge-26.4" = _YgkAmCgR;
         "quilt-1.21" = _A6WJiTHw;
         "quilt-1.21.1" = _A6WJiTHw;
         "quilt-1.21.2" = _K8H3gE8B;
@@ -284,6 +298,7 @@ let
         "quilt-26.1.2" = _nr3Bmpov;
         "quilt-26.2" = _g95DL3Um;
         "quilt-26.3" = _d9JT7Tei;
+        "quilt-26.4" = _G5LK8vRF;
         "pkg-1.0-1.21" = _XXFNHws9;
         "pkg-1.0-1.21.3" = _7A2HbdAr;
         "pkg-1.0-1.21.4" = _Tb9Yl7lw;
@@ -320,7 +335,9 @@ let
         "pkg-1.1+26.2-fabric" = _g95DL3Um;
         "pkg-1.1+26.3-fabric" = _d9JT7Tei;
         "pkg-1.1+26.3-neoforge" = _YFIgDK6G;
-        "default" = _YFIgDK6G;
+        "pkg-1.1+26.4-neoforge" = _YgkAmCgR;
+        "pkg-1.1+26.4-fabric" = _G5LK8vRF;
+        "default" = _G5LK8vRF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "recolor";

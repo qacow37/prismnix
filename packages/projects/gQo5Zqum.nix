@@ -16,15 +16,22 @@ let
             "file" = "Bed Spawn Backport-1.1.0.jar";
             "hash" = "sha512-0mGD8Lb3s5lpt/rnX8zI3BGbrDZXbUJWKrO3ZrgRd3j0Kg13tWs1jFvbxEkbNuTM9qivYQ+4E6EznPVGUixLSw==";
         };
+        _mU2xIhZ6 = {
+            "id" = "mU2xIhZ6";
+            "file" = "Bed Spawn Backport-1.2.0.jar";
+            "hash" = "sha512-x2WBb8ZNihyGS0wu+pdUos4bzmx0JYtl9h91GJjiqrEELQhjHIyjHfH9rlo+KXTlHHok+m121qPL09PWCt114Q==";
+        };
     in {
         "22ErJy59" = _22ErJy59;
         "NDEB8MTw" = _NDEB8MTw;
         "SPSDy0Zj" = _SPSDy0Zj;
-        "forge-1.12.2" = _SPSDy0Zj;
+        "mU2xIhZ6" = _mU2xIhZ6;
+        "forge-1.12.2" = _mU2xIhZ6;
         "pkg-1.0.1" = _22ErJy59;
         "pkg-1.0.2" = _NDEB8MTw;
         "pkg-1.1.0" = _SPSDy0Zj;
-        "default" = _SPSDy0Zj;
+        "pkg-1.2.0" = _mU2xIhZ6;
+        "default" = _mU2xIhZ6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bed-spawn-backport";

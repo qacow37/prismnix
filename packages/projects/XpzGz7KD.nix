@@ -2476,6 +2476,11 @@ let
             "file" = "elytratrims-datapack-4.9.6.zip";
             "hash" = "sha512-qNX+xk23sZ9iJ+9ALyBNZRnf4ob898zPyt1ILCkpBcwM6KHbMSZgsUFa2rTOCK5qOd/g22GL3h1f5E6UZQ4dxw==";
         };
+        _pFRMxZxl = {
+            "id" = "pFRMxZxl";
+            "file" = "elytratrims-datapack-4.9.7.zip";
+            "hash" = "sha512-yRQggHFLcG23e86OQ5H0JzcgqPu+OzxILopJS2em41p+Wg9NkeGY9wdwNCq1+Jd35z54low0QHvDp/yvVKIPug==";
+        };
     in {
         "7va3yOBQ" = _7va3yOBQ;
         "9TQnMw0W" = _9TQnMw0W;
@@ -2972,6 +2977,7 @@ let
         "4yYyRHRR" = _4yYyRHRR;
         "KGFvKQY2" = _KGFvKQY2;
         "J2gQYUmO" = _J2gQYUmO;
+        "pFRMxZxl" = _pFRMxZxl;
         "fabric-1.19.4" = _dUDEzKit;
         "fabric-23w12a" = _9TQnMw0W;
         "fabric-23w13a" = _9TQnMw0W;
@@ -3058,13 +3064,20 @@ let
         "neoforge-26.2" = _IH02zMYp;
         "neoforge-26.3" = _8pOEquFp;
         "neoforge-26.4" = _KGFvKQY2;
-        "datapack-1.21.11" = _J2gQYUmO;
-        "datapack-26.1" = _J2gQYUmO;
-        "datapack-26.1.1" = _J2gQYUmO;
-        "datapack-26.1.2" = _J2gQYUmO;
-        "datapack-26.2" = _J2gQYUmO;
-        "datapack-26.3" = _J2gQYUmO;
-        "datapack-26.4" = _J2gQYUmO;
+        "datapack-1.21.11" = _pFRMxZxl;
+        "datapack-26.1" = _pFRMxZxl;
+        "datapack-26.1.1" = _pFRMxZxl;
+        "datapack-26.1.2" = _pFRMxZxl;
+        "datapack-26.2" = _pFRMxZxl;
+        "datapack-26.3" = _pFRMxZxl;
+        "datapack-26.4" = _pFRMxZxl;
+        "datapack-1.21.4" = _pFRMxZxl;
+        "datapack-1.21.5" = _pFRMxZxl;
+        "datapack-1.21.6" = _pFRMxZxl;
+        "datapack-1.21.7" = _pFRMxZxl;
+        "datapack-1.21.8" = _pFRMxZxl;
+        "datapack-1.21.9" = _pFRMxZxl;
+        "datapack-1.21.10" = _pFRMxZxl;
         "pkg-1.0.0+1.19.4" = _7va3yOBQ;
         "pkg-1.0.0+1.20" = _9TQnMw0W;
         "pkg-1.1.0+1.19.4" = _JtH7CecY;
@@ -3208,7 +3221,8 @@ let
         "pkg-4.9.6" = _KGFvKQY2;
         "pkg-3.10.1" = _VVAaILiF;
         "pkg-4.9.6+vanilla" = _J2gQYUmO;
-        "default" = _J2gQYUmO;
+        "pkg-4.9.7+vanilla" = _pFRMxZxl;
+        "default" = _pFRMxZxl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-trims";

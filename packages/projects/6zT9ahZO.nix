@@ -191,6 +191,11 @@ let
             "file" = "simplefullbright-neoforge-26.4-1.5.0.jar";
             "hash" = "sha512-3dFv1teqp9c7ZayB3DBSe/0/WIYRGkS7MYgADrIyz3TORLhwM8mlTxzd7uPwEBsD+Wxi2E6tbMEBSYZVI12pdA==";
         };
+        _hJXvYpNi = {
+            "id" = "hJXvYpNi";
+            "file" = "simplefullbright-forge-26.4-1.5.0.jar";
+            "hash" = "sha512-dNc9rwQ5GltrAFtSpyHOfn3GAuYVnul/TvrSv8tzRnpOwK2TvvVkeEB46M5/82rEVSaoqkyTqpN+WhhtKA+S+A==";
+        };
     in {
         "skKAGBMl" = _skKAGBMl;
         "dVB3ixiP" = _dVB3ixiP;
@@ -230,6 +235,7 @@ let
         "xkavkFxu" = _xkavkFxu;
         "kAU9KxpS" = _kAU9KxpS;
         "AUWTKV8T" = _AUWTKV8T;
+        "hJXvYpNi" = _hJXvYpNi;
         "fabric-1.21.9" = _rHBbDxtG;
         "fabric-1.21.10" = _rHBbDxtG;
         "fabric-1.21.11" = _LcbeCcrw;
@@ -254,6 +260,7 @@ let
         "forge-26.1.2" = _TeV5aChE;
         "forge-26.2" = _VDt2Sf8j;
         "forge-26.3" = _xkavkFxu;
+        "forge-26.4" = _hJXvYpNi;
         "neoforge-1.21.9" = _Cz7hZDvx;
         "neoforge-1.21.10" = _Cz7hZDvx;
         "neoforge-1.21.11" = _j1BWrQe2;
@@ -273,8 +280,8 @@ let
         "pkg-1.1.3" = _LcbeCcrw;
         "pkg-1.3.0" = _VDt2Sf8j;
         "pkg-1.4.0" = _xkavkFxu;
-        "pkg-1.5.0" = _AUWTKV8T;
-        "default" = _AUWTKV8T;
+        "pkg-1.5.0" = _hJXvYpNi;
+        "default" = _hJXvYpNi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fullbright-simple";

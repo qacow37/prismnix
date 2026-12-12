@@ -56,6 +56,11 @@ let
             "file" = "distance_travel-1.2.0-26.3.jar";
             "hash" = "sha512-e+MNrPGyi5peL8lNdturIg76hQFvjtNxsV/uy6eHvP1ziK8PiqbXMbx9hK7nnNO0hoOv23lh+9Td0vUAW3iICA==";
         };
+        _JrznTCqI = {
+            "id" = "JrznTCqI";
+            "file" = "distance_travel-1.2.0-26.4.jar";
+            "hash" = "sha512-YSEMMytSSfpF3+zNqwJp5w4Qwy3mAgkt1XnDDkOHXO/gZWq3Wnhm6aPXl+el4U3JdqboIag0RVm3UUDngI+Oug==";
+        };
     in {
         "ZCIp5lpl" = _ZCIp5lpl;
         "xqwWdiLk" = _xqwWdiLk;
@@ -68,6 +73,7 @@ let
         "TvvSNgRf" = _TvvSNgRf;
         "uodoR66I" = _uodoR66I;
         "eeqfD2o6" = _eeqfD2o6;
+        "JrznTCqI" = _JrznTCqI;
         "fabric-1.21" = _3wMfyyGU;
         "fabric-1.21.1" = _3wMfyyGU;
         "fabric-1.21.2" = _3wMfyyGU;
@@ -91,6 +97,7 @@ let
         "fabric-26.1.2" = _TvvSNgRf;
         "fabric-26.2" = _uodoR66I;
         "fabric-26.3" = _eeqfD2o6;
+        "fabric-26.4" = _JrznTCqI;
         "pkg-1.0.0" = _ZCIp5lpl;
         "pkg-1.0.1" = _xqwWdiLk;
         "pkg-1.0.2" = _Lz9WziBB;
@@ -102,7 +109,8 @@ let
         "pkg-1.2.0-26.1" = _TvvSNgRf;
         "pkg-1.2.0-26.2" = _uodoR66I;
         "pkg-1.2.0-26.3" = _eeqfD2o6;
-        "default" = _eeqfD2o6;
+        "pkg-1.2.0-26.4" = _JrznTCqI;
+        "default" = _JrznTCqI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "distance-travel";

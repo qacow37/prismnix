@@ -46,6 +46,11 @@ let
             "file" = "pixelBlocks.zip";
             "hash" = "sha512-7mmOU8AJPtjYBUlgOdrFXQ70yEAq8NJq2dDSIR+BF8Cyb1M2syFXubf3TEBq35tPX2eTKIZVR1z3grsuCYw60A==";
         };
+        _xHAPVAgs = {
+            "id" = "xHAPVAgs";
+            "file" = "pixelBlocks.zip";
+            "hash" = "sha512-eQk4lDrMcri+qCyIMjVxTiPkllQyiDBJhvku+hzMvRH6MB4U6+eM1MASUdUqtzN/TsCTv8908WST/59+xmR11Q==";
+        };
     in {
         "IWlpUTXS" = _IWlpUTXS;
         "VIPfEYOU" = _VIPfEYOU;
@@ -56,6 +61,7 @@ let
         "QLFn1iSO" = _QLFn1iSO;
         "i8Thz4e9" = _i8Thz4e9;
         "2ORd2Lg4" = _2ORd2Lg4;
+        "xHAPVAgs" = _xHAPVAgs;
         "minecraft-1.17" = _IWlpUTXS;
         "minecraft-1.17.1" = _IWlpUTXS;
         "minecraft-1.21.4" = _vLfFGxHH;
@@ -68,6 +74,7 @@ let
         "minecraft-26.1.2" = _QLFn1iSO;
         "minecraft-26.2" = _i8Thz4e9;
         "minecraft-26.3" = _2ORd2Lg4;
+        "minecraft-26.4" = _xHAPVAgs;
         "pkg-1.1.0" = _IWlpUTXS;
         "pkg-2.0.0" = _VIPfEYOU;
         "pkg-2.1.0" = _vLfFGxHH;
@@ -77,7 +84,8 @@ let
         "pkg-2.5.0" = _QLFn1iSO;
         "pkg-2.6.0" = _i8Thz4e9;
         "pkg-2.7.0" = _2ORd2Lg4;
-        "default" = _2ORd2Lg4;
+        "pkg-2.8.0" = _xHAPVAgs;
+        "default" = _xHAPVAgs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pixelblocks";

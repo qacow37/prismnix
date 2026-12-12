@@ -76,6 +76,16 @@ let
             "file" = "playercorpse-2.1.0-mc1.19.2-forge.jar";
             "hash" = "sha512-mqT7ph9HuswbC/9bqedCdp/DVvoThKokZwzfqa/f4vwo4DWkikvSma12tU5tDBCa3PwYdW9w4M0kTqhMD7uVQg==";
         };
+        _Pae1dM7D = {
+            "id" = "Pae1dM7D";
+            "file" = "playercorpse-2.1.1-mc1.19.2-forge.jar";
+            "hash" = "sha512-4FH9RMyxT2W4lqaihEGNtnlouLYiWm48dVYejUoYhuRbvzXw07yZIjlEQrkmGaqYFlE26oHKL1nMMvVuKKSf9A==";
+        };
+        _lqmCJVzX = {
+            "id" = "lqmCJVzX";
+            "file" = "playercorpse-2.1.1-mc1.20.1-forge.jar";
+            "hash" = "sha512-sMfmaK54uOfD4ug5u4LLHrXj192hu+N3Amd2NatpITbGPZgr/bfYvqhi0KsolIGvhPAeyvIdSlas/L5jVpCAyw==";
+        };
     in {
         "CtnaQ4ZF" = _CtnaQ4ZF;
         "M4ZgC5PP" = _M4ZgC5PP;
@@ -92,10 +102,12 @@ let
         "99WuESlL" = _99WuESlL;
         "oeAb35pz" = _oeAb35pz;
         "rtfKmmvf" = _rtfKmmvf;
+        "Pae1dM7D" = _Pae1dM7D;
+        "lqmCJVzX" = _lqmCJVzX;
         "neoforge-1.21.1" = _9LoH2d1D;
         "neoforge-26.3" = _99WuESlL;
-        "forge-1.19.2" = _rtfKmmvf;
-        "forge-1.20.1" = _oeAb35pz;
+        "forge-1.19.2" = _Pae1dM7D;
+        "forge-1.20.1" = _lqmCJVzX;
         "pkg-1.0.0" = _CtnaQ4ZF;
         "pkg-2.0.0" = _M4ZgC5PP;
         "pkg-2.0.1" = _3pY0ZU5y;
@@ -107,7 +119,9 @@ let
         "pkg-2.1.0+mc26.3" = _99WuESlL;
         "pkg-2.1.0+mc1.20.1" = _oeAb35pz;
         "pkg-2.1.0+mc1.19.2" = _rtfKmmvf;
-        "default" = _rtfKmmvf;
+        "pkg-2.1.1+mc1.19.2" = _Pae1dM7D;
+        "pkg-2.1.1+mc1.20.1" = _lqmCJVzX;
+        "default" = _lqmCJVzX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "corpse-refined";

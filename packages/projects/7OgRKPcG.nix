@@ -401,6 +401,26 @@ let
             "file" = "furnicraft-v7.6+mod.jar";
             "hash" = "sha512-AHz7diVOu6BbgqxNkPacpoflScTgD/j2Stqavb7gg7K3ZMDLba3ugl8h6GSIgvUPbrkHcAcj1WfokBKZfvc2dA==";
         };
+        _tMQWXQS1 = {
+            "id" = "tMQWXQS1";
+            "file" = "furnicraft-v7.7.zip";
+            "hash" = "sha512-cKhSeGWfEnjFL1YUfdemPAeKGI5Ze/0L4JKj6vz4OLIiU71kjUKKP7+1bwQMJUyA9gvHvLMzQFrpnyaDDoVfGw==";
+        };
+        _sCuI3Tlc = {
+            "id" = "sCuI3Tlc";
+            "file" = "furnicraft-v7.7+mod.jar";
+            "hash" = "sha512-E7wSnU+YveuUmfiU4zLf/bNNy5Za6MnoXH4Ii50LDtlutB5tYFnrpqCYU/fHwZY0BTtDtKD/Rn3ihnKteFuq3g==";
+        };
+        _PIEajLd4 = {
+            "id" = "PIEajLd4";
+            "file" = "furnicraft-v7.8.zip";
+            "hash" = "sha512-FYGxvl3/iLV+kBcooOoyeYf4fuN3KFCPm84nVQD41444toY6XhRwV3QCcFCjP2EhHgcShq5zNn0s0f8tQh60hA==";
+        };
+        _DHFYNKkj = {
+            "id" = "DHFYNKkj";
+            "file" = "furnicraft-v7.8+mod.jar";
+            "hash" = "sha512-pWwRliA3xMeInarDYCfyzE5miEG1cAiWPDJrExdmmRb6TvhcsmEr9j3XVetiH5KXJlfd29QZEmUezj1avwtgaQ==";
+        };
     in {
         "G2noYbFf" = _G2noYbFf;
         "dHl9dMr2" = _dHl9dMr2;
@@ -482,6 +502,10 @@ let
         "oP198ylb" = _oP198ylb;
         "C68DUZ13" = _C68DUZ13;
         "qqC3ORNw" = _qqC3ORNw;
+        "tMQWXQS1" = _tMQWXQS1;
+        "sCuI3Tlc" = _sCuI3Tlc;
+        "PIEajLd4" = _PIEajLd4;
+        "DHFYNKkj" = _DHFYNKkj;
         "datapack-1.19.4" = _bYlwc9mu;
         "datapack-1.20" = _sHQqL9Rm;
         "datapack-1.20.1" = _sHQqL9Rm;
@@ -506,7 +530,8 @@ let
         "datapack-26.1.1" = _uu7r0ZZ8;
         "datapack-26.1.2" = _uu7r0ZZ8;
         "datapack-26.2" = _WofCEP9C;
-        "datapack-26.3" = _C68DUZ13;
+        "datapack-26.3" = _PIEajLd4;
+        "datapack-26.4" = _PIEajLd4;
         "forge-1.20" = _TLdw5pxB;
         "forge-1.20.1" = _TLdw5pxB;
         "forge-1.20.2" = _TLdw5pxB;
@@ -530,7 +555,8 @@ let
         "forge-26.1.1" = _LLPHuON9;
         "forge-26.1.2" = _LLPHuON9;
         "forge-26.2" = _pTsJOSvm;
-        "forge-26.3" = _qqC3ORNw;
+        "forge-26.3" = _DHFYNKkj;
+        "forge-26.4" = _DHFYNKkj;
         "fabric-1.20" = _TLdw5pxB;
         "fabric-1.20.1" = _TLdw5pxB;
         "fabric-1.20.2" = _TLdw5pxB;
@@ -554,7 +580,8 @@ let
         "fabric-26.1.1" = _LLPHuON9;
         "fabric-26.1.2" = _LLPHuON9;
         "fabric-26.2" = _pTsJOSvm;
-        "fabric-26.3" = _qqC3ORNw;
+        "fabric-26.3" = _DHFYNKkj;
+        "fabric-26.4" = _DHFYNKkj;
         "quilt-1.20" = _TLdw5pxB;
         "quilt-1.20.1" = _TLdw5pxB;
         "quilt-1.20.2" = _TLdw5pxB;
@@ -578,7 +605,8 @@ let
         "quilt-26.1.1" = _LLPHuON9;
         "quilt-26.1.2" = _LLPHuON9;
         "quilt-26.2" = _pTsJOSvm;
-        "quilt-26.3" = _qqC3ORNw;
+        "quilt-26.3" = _DHFYNKkj;
+        "quilt-26.4" = _DHFYNKkj;
         "neoforge-1.21" = _nqkLY3mr;
         "neoforge-1.21.1" = _nqkLY3mr;
         "neoforge-1.21.2" = _SeN3Upjn;
@@ -595,7 +623,8 @@ let
         "neoforge-26.1.1" = _LLPHuON9;
         "neoforge-26.1.2" = _LLPHuON9;
         "neoforge-26.2" = _pTsJOSvm;
-        "neoforge-26.3" = _qqC3ORNw;
+        "neoforge-26.3" = _DHFYNKkj;
+        "neoforge-26.4" = _DHFYNKkj;
         "pkg-0.4" = _G2noYbFf;
         "pkg-0.5" = _dHl9dMr2;
         "pkg-1" = _MipO9nFG;
@@ -676,7 +705,11 @@ let
         "pkg-7.5+mod" = _oP198ylb;
         "pkg-7.6" = _C68DUZ13;
         "pkg-7.6+mod" = _qqC3ORNw;
-        "default" = _qqC3ORNw;
+        "pkg-7.7" = _tMQWXQS1;
+        "pkg-7.7+mod" = _sCuI3Tlc;
+        "pkg-7.8" = _PIEajLd4;
+        "pkg-7.8+mod" = _DHFYNKkj;
+        "default" = _DHFYNKkj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ketkets-furnicraft";

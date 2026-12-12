@@ -376,6 +376,11 @@ let
             "file" = "wooltweaks-26.1.2-4.1.jar";
             "hash" = "sha512-gijkqiht6sUGIuEBTnuFNGlXVZQ6vyzESO90g334wNuPoMIvOqAasDrHYIhDInb456Ix0fkAS+yN6O7Pz0O4RA==";
         };
+        _PZmLmeu4 = {
+            "id" = "PZmLmeu4";
+            "file" = "wooltweaks-26.4.0-4.1.jar";
+            "hash" = "sha512-6aMwcyUeRHN/lnre5bURY2u3sp2d1rvQT92FMDoiaJGkq6ybLRw6jD9cOoB2jJ1516ZWHQrWEd5wShzlf+eqbQ==";
+        };
     in {
         "XLhZcEP7" = _XLhZcEP7;
         "jT9UXwu8" = _jT9UXwu8;
@@ -452,6 +457,7 @@ let
         "g3hpfwwl" = _g3hpfwwl;
         "IsPTj1vQ" = _IsPTj1vQ;
         "Q1HmI6ye" = _Q1HmI6ye;
+        "PZmLmeu4" = _PZmLmeu4;
         "fabric-1.16.5" = _zvshY9U3;
         "fabric-1.18.2" = _1wR2pZIY;
         "fabric-1.19.2" = _k5NE7JsV;
@@ -481,6 +487,7 @@ let
         "fabric-26.1.2" = _Q1HmI6ye;
         "fabric-26.2" = _g3hpfwwl;
         "fabric-26.3" = _IsPTj1vQ;
+        "fabric-26.4" = _PZmLmeu4;
         "forge-1.16.5" = _yrmKgf8s;
         "forge-1.18.2" = _1wR2pZIY;
         "forge-1.19.2" = _k5NE7JsV;
@@ -508,6 +515,7 @@ let
         "forge-26.1.2" = _Q1HmI6ye;
         "forge-26.2" = _g3hpfwwl;
         "forge-26.3" = _IsPTj1vQ;
+        "forge-26.4" = _PZmLmeu4;
         "quilt-1.18.2" = _1wR2pZIY;
         "quilt-1.19.2" = _k5NE7JsV;
         "quilt-1.19.3" = _EOv4gA9E;
@@ -536,6 +544,7 @@ let
         "quilt-26.1.2" = _Q1HmI6ye;
         "quilt-26.2" = _g3hpfwwl;
         "quilt-26.3" = _IsPTj1vQ;
+        "quilt-26.4" = _PZmLmeu4;
         "neoforge-1.20.2" = _osgog7SY;
         "neoforge-1.20.1" = _yS7fqvke;
         "neoforge-1.20.3" = _VacUb22D;
@@ -559,6 +568,7 @@ let
         "neoforge-26.1.2" = _Q1HmI6ye;
         "neoforge-26.2" = _g3hpfwwl;
         "neoforge-26.3" = _IsPTj1vQ;
+        "neoforge-26.4" = _PZmLmeu4;
         "pkg-1.16.5-1.9-fabric" = _XLhZcEP7;
         "pkg-1.18.2-1.9-fabric" = _jT9UXwu8;
         "pkg-1.19.2-2.1-fabric" = _1edYtxOA;
@@ -634,7 +644,8 @@ let
         "pkg-26.2.0-4.1-fabric+forge+neo" = _g3hpfwwl;
         "pkg-26.3.0-4.1-fabric+forge+neo" = _IsPTj1vQ;
         "pkg-26.1.2-4.1-fabric+forge+neo" = _Q1HmI6ye;
-        "default" = _Q1HmI6ye;
+        "pkg-26.4.0-4.1-fabric+forge+neo" = _PZmLmeu4;
+        "default" = _PZmLmeu4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wool-tweaks";

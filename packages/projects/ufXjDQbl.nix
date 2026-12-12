@@ -36,6 +36,16 @@ let
             "file" = "loqors-weeping-angels-1.1.5.jar";
             "hash" = "sha512-vDigHAF2oTqWKD3uGqq5eMQri7RTEdJ9OOGp1xNae4Y/bi7BSkiB1mNsgI9pc/vyc2Zvl2VfUb+PHh76c5RkLw==";
         };
+        _KYuiHb4h = {
+            "id" = "KYuiHb4h";
+            "file" = "loqors-weeping-angels-1.1.6.jar";
+            "hash" = "sha512-5yOas5j5ZwZyn+NzKy2QjhtHcVeB8EIqakA1aNJPMB6t2YzM+c1IIyEissKkhrN6O6QMENqLFMxXWu8n0bEdzA==";
+        };
+        _ODet8N4g = {
+            "id" = "ODet8N4g";
+            "file" = "loqors-weeping-angels-1.1.7.jar";
+            "hash" = "sha512-LbYR+sGaQNWksuCfiGuMIfEV4FOYTdZ1HcwgUrm04ndkFJysy0jvosKLgQ6tN0/RAofVOpDlw+HDMGCXTufRXQ==";
+        };
     in {
         "PfUCSso9" = _PfUCSso9;
         "dhgxPjuF" = _dhgxPjuF;
@@ -44,7 +54,9 @@ let
         "JlEwLCPD" = _JlEwLCPD;
         "MBQ5qzli" = _MBQ5qzli;
         "Ca1i1kiF" = _Ca1i1kiF;
-        "fabric-1.20.1" = _Ca1i1kiF;
+        "KYuiHb4h" = _KYuiHb4h;
+        "ODet8N4g" = _ODet8N4g;
+        "fabric-1.20.1" = _ODet8N4g;
         "pkg-1.0.0" = _PfUCSso9;
         "pkg-1.1.0" = _dhgxPjuF;
         "pkg-1.1.1" = _aC81x1ii;
@@ -52,7 +64,9 @@ let
         "pkg-1.1.3" = _JlEwLCPD;
         "pkg-1.1.4" = _MBQ5qzli;
         "pkg-1.1.5" = _Ca1i1kiF;
-        "default" = _Ca1i1kiF;
+        "pkg-1.1.6" = _KYuiHb4h;
+        "pkg-1.1.7" = _ODet8N4g;
+        "default" = _ODet8N4g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "loqors-weeping-angels";

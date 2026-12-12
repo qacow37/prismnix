@@ -5846,6 +5846,26 @@ let
             "file" = "sophisticatedstorage-1.21.1-1.6.27.2261.jar";
             "hash" = "sha512-E6Z4Q5pwacKK8p770wYBWi/Ov51RpdBVO7f40u+6aYSgWnM0tnVEVwNB2i0NvCoDOUqD5Jw5Vtdvz6e/uL6Rpg==";
         };
+        _O68qXE0b = {
+            "id" = "O68qXE0b";
+            "file" = "sophisticatedstorage-26.3-1.5.140.2274.jar";
+            "hash" = "sha512-NX38xIvQXPO2M9xQlz+6S3HshXvSQlX82iZsiSyFs0oHV2dHM6agnxwyPf18Wl+c3Pr4HgZaCG8xYrPVlqPALA==";
+        };
+        _TJ9zZeeW = {
+            "id" = "TJ9zZeeW";
+            "file" = "sophisticatedstorage-26.1.2-1.5.139.2275.jar";
+            "hash" = "sha512-8njmWsJAFjPrVyarG5JpCXCbp01feP/pU67wT9SrOxT+bi6rpa6UAempbIdOx1vtKsBjFjG7bEkAOETSDh/c1Q==";
+        };
+        _Yhv4E2nI = {
+            "id" = "Yhv4E2nI";
+            "file" = "sophisticatedstorage-26.2-1.5.139.2276.jar";
+            "hash" = "sha512-tWqO4iIP4Yd3ShjHhISqLMjiUNIcOdQMs5NWKzD7fafSpNJe4GK9qarIMt002ax3+3lTRenp3LzKMzCVmsArUQ==";
+        };
+        _i41v0lcg = {
+            "id" = "i41v0lcg";
+            "file" = "sophisticatedstorage-1.20.1-1.5.29.2277.jar";
+            "hash" = "sha512-9hV6ZKNk9EZh4ITxyUpDe0HbshpqEpN42UJG7hAGKDMlbNSPI2ZXgO+9Uh7aTNFoEAfKHUvtlvGsGAnsXwdMNw==";
+        };
     in {
         "DPn8eRTh" = _DPn8eRTh;
         "RXe8DxOX" = _RXe8DxOX;
@@ -7016,9 +7036,13 @@ let
         "JXaWIvgb" = _JXaWIvgb;
         "Zh1lP6aA" = _Zh1lP6aA;
         "FX2sZ99G" = _FX2sZ99G;
+        "O68qXE0b" = _O68qXE0b;
+        "TJ9zZeeW" = _TJ9zZeeW;
+        "Yhv4E2nI" = _Yhv4E2nI;
+        "i41v0lcg" = _i41v0lcg;
         "neoforge-1.21" = _E1mq466c;
         "neoforge-1.21.1" = _FX2sZ99G;
-        "neoforge-1.20.1" = _Zh1lP6aA;
+        "neoforge-1.20.1" = _i41v0lcg;
         "neoforge-1.21.4" = _L7NhuTP0;
         "neoforge-1.21.5" = _tAgTEfUZ;
         "neoforge-1.21.8" = _sikhnpwK;
@@ -7026,10 +7050,10 @@ let
         "neoforge-1.21.11" = _Y6cTQFva;
         "neoforge-26.1" = _WXpGSu2r;
         "neoforge-26.1.1" = _WXpGSu2r;
-        "neoforge-26.1.2" = _ax6pBxzu;
-        "neoforge-26.2" = _gFBFi4Ee;
-        "neoforge-26.3" = _JXaWIvgb;
-        "forge-1.20.1" = _Zh1lP6aA;
+        "neoforge-26.1.2" = _TJ9zZeeW;
+        "neoforge-26.2" = _Yhv4E2nI;
+        "neoforge-26.3" = _O68qXE0b;
+        "forge-1.20.1" = _i41v0lcg;
         "forge-1.18.2" = _6JKSnOXi;
         "forge-1.19.2" = _CaDoXF6o;
         "pkg-1.21-0.10.35.862" = _DPn8eRTh;
@@ -8200,7 +8224,11 @@ let
         "pkg-26.3-1.5.139.2263" = _JXaWIvgb;
         "pkg-1.20.1-1.5.28.2262" = _Zh1lP6aA;
         "pkg-1.21.1-1.6.27.2261" = _FX2sZ99G;
-        "default" = _FX2sZ99G;
+        "pkg-26.3-1.5.140.2274" = _O68qXE0b;
+        "pkg-26.1.2-1.5.139.2275" = _TJ9zZeeW;
+        "pkg-26.2-1.5.139.2276" = _Yhv4E2nI;
+        "pkg-1.20.1-1.5.29.2277" = _i41v0lcg;
+        "default" = _i41v0lcg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-storage";

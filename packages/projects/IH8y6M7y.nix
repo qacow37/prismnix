@@ -231,6 +231,21 @@ let
             "file" = "shape-shifter-curse-addon-8.0.0.jar";
             "hash" = "sha512-hcpyUT+y9q/9bAXuhWuKiSC5jViHbyHwGZMXYAXIAqGA93ThHRESbmmv6s50LHLv1xOL1V7jmzJBDfrp0/Wkaw==";
         };
+        _KIvdvuTg = {
+            "id" = "KIvdvuTg";
+            "file" = "shape-shifter-curse-addon-8.0.1-dev.173+1.21.1.jar";
+            "hash" = "sha512-s4hegim47M58loqi8nUsfJNpvL2aLUacmN+PVwOHi04BHiZKR778gddBYGSmtA1lyRoDjdvhqEQUV+zk8RnuYg==";
+        };
+        _zlapfXMb = {
+            "id" = "zlapfXMb";
+            "file" = "shape-shifter-curse-addon-8.0.1-dev.173+1.21.1.jar";
+            "hash" = "sha512-PZyLnGCqwYn8mXKekCb/dFKrwo2bRS//REQUvKb2gQpKOh84O34IoTac8XakFWaq1okKYPZAv90fddsKnCmIZg==";
+        };
+        _OSCfa5pV = {
+            "id" = "OSCfa5pV";
+            "file" = "shape-shifter-curse-addon-8.0.1-dev.173+1.21.1.jar";
+            "hash" = "sha512-D0rVGLXFyWToqlRgXX0EhmNKZl56gbGFcyIBv0l4fsFDdg5mE/hPuCl/qimIV4VxBv6GUh7gGDE5H/w9HL5RYg==";
+        };
     in {
         "LworypNJ" = _LworypNJ;
         "zWsJexDC" = _zWsJexDC;
@@ -278,9 +293,12 @@ let
         "3qqQAZxh" = _3qqQAZxh;
         "1mNReeEo" = _1mNReeEo;
         "KWtJteVj" = _KWtJteVj;
+        "KIvdvuTg" = _KIvdvuTg;
+        "zlapfXMb" = _zlapfXMb;
+        "OSCfa5pV" = _OSCfa5pV;
         "fabric-1.20.1" = _KWtJteVj;
-        "fabric-1.21.1" = _bTCxBm3J;
-        "neoforge-1.21.1" = _bTCxBm3J;
+        "fabric-1.21.1" = _OSCfa5pV;
+        "neoforge-1.21.1" = _OSCfa5pV;
         "pkg-1.0.0" = _LworypNJ;
         "pkg-1.1.3" = _zWsJexDC;
         "pkg-1.1.3.1" = _b3HreUln;
@@ -327,7 +345,10 @@ let
         "pkg-8.0.0-neomagic.55" = _3qqQAZxh;
         "pkg-8.0.0-beta.5" = _1mNReeEo;
         "pkg-8.0.0" = _KWtJteVj;
-        "default" = _KWtJteVj;
+        "pkg-8.0.1-dev.173+1.21.1" = _KIvdvuTg;
+        "pkg-8.0.1-dev.173+1.21.1-hotfix" = _zlapfXMb;
+        "pkg-8.0.1-dev.173+1.21.1-hotfix2" = _OSCfa5pV;
+        "default" = _OSCfa5pV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shape-shifter-curse-addon";

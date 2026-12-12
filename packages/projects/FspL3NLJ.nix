@@ -396,6 +396,11 @@ let
             "file" = "configurablemobpotioneffects-26.3.0-4.1.jar";
             "hash" = "sha512-23FXl6xe7KGmJLQ7qbKwqTRAtMo+wDlJp3yos3LaXsY5m4twwZQ9YUneYKBRD3MFwflxdZUippJyGIf3ertn7Q==";
         };
+        _L1fUPc8B = {
+            "id" = "L1fUPc8B";
+            "file" = "configurablemobpotioneffects-26.4.0-4.1.jar";
+            "hash" = "sha512-IF35EJgwzA3z6Q3EGXEXzET6OD4ytP2c1VlKYGyYMQzSr6ahCrkLNRCGHyzTy1vxZax/XVTkh9nX9wu6QHqcsw==";
+        };
     in {
         "mTUQcLLm" = _mTUQcLLm;
         "DFDMUDKX" = _DFDMUDKX;
@@ -476,6 +481,7 @@ let
         "97NOJvDD" = _97NOJvDD;
         "zM2xoQz0" = _zM2xoQz0;
         "QeXy372e" = _QeXy372e;
+        "L1fUPc8B" = _L1fUPc8B;
         "fabric-1.16.5" = _MdIskpPL;
         "fabric-1.18.2" = _FxmnO5cO;
         "fabric-1.19.2" = _12Mdj5gJ;
@@ -505,6 +511,7 @@ let
         "fabric-26.1.2" = _zM2xoQz0;
         "fabric-26.2" = _wFwHb8M3;
         "fabric-26.3" = _QeXy372e;
+        "fabric-26.4" = _L1fUPc8B;
         "forge-1.16.5" = _6H57upUK;
         "forge-1.18.2" = _FxmnO5cO;
         "forge-1.19.2" = _12Mdj5gJ;
@@ -532,6 +539,7 @@ let
         "forge-26.1.2" = _zM2xoQz0;
         "forge-26.2" = _wFwHb8M3;
         "forge-26.3" = _QeXy372e;
+        "forge-26.4" = _L1fUPc8B;
         "quilt-1.18.2" = _FxmnO5cO;
         "quilt-1.19.2" = _12Mdj5gJ;
         "quilt-1.19.3" = _HB20Se8M;
@@ -560,6 +568,7 @@ let
         "quilt-26.1.2" = _zM2xoQz0;
         "quilt-26.2" = _wFwHb8M3;
         "quilt-26.3" = _QeXy372e;
+        "quilt-26.4" = _L1fUPc8B;
         "neoforge-1.20.2" = _KTBVx4Bu;
         "neoforge-1.20.1" = _Cm4SE1YZ;
         "neoforge-1.20.3" = _v1vgEo8H;
@@ -583,6 +592,7 @@ let
         "neoforge-26.1.2" = _zM2xoQz0;
         "neoforge-26.2" = _wFwHb8M3;
         "neoforge-26.3" = _QeXy372e;
+        "neoforge-26.4" = _L1fUPc8B;
         "pkg-1.16.5-1.8-fabric" = _mTUQcLLm;
         "pkg-1.18.2-1.8-fabric" = _DFDMUDKX;
         "pkg-1.19.2-1.9-fabric" = _RTCSlV6p;
@@ -662,7 +672,8 @@ let
         "pkg-1.21.1-4.1-fabric+forge+neo" = _97NOJvDD;
         "pkg-26.1.2-4.1-fabric+forge+neo" = _zM2xoQz0;
         "pkg-26.3.0-4.1-fabric+forge+neo" = _QeXy372e;
-        "default" = _QeXy372e;
+        "pkg-26.4.0-4.1-fabric+forge+neo" = _L1fUPc8B;
+        "default" = _L1fUPc8B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "configurable-mob-potion-effects";

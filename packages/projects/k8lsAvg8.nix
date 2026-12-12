@@ -41,6 +41,11 @@ let
             "file" = "villagerlinker-1.3.1.jar";
             "hash" = "sha512-ZotdmzgXaDD1/7H2uL39gfsAqrL560cQXw4GAkUOyxweP3zIA4FQHG0ZibdlSLxc+gojVVOIXe0XlXvIYdAEdQ==";
         };
+        _qMqypnnF = {
+            "id" = "qMqypnnF";
+            "file" = "villagerlinker-1.3.2.jar";
+            "hash" = "sha512-kYWOb5Wdnag4Nlp25Y+kRUcHJ90ikI9/g9Ypj+IHQDqvVC3ezcQQahYT5vbqM24ixi1BjkeEOjw+DSc4Elb0hw==";
+        };
     in {
         "8rE04kor" = _8rE04kor;
         "jQAJ2E2O" = _jQAJ2E2O;
@@ -50,9 +55,11 @@ let
         "wiaESpkJ" = _wiaESpkJ;
         "ugYhora1" = _ugYhora1;
         "KpMSOcw2" = _KpMSOcw2;
+        "qMqypnnF" = _qMqypnnF;
         "fabric-26.1.2" = _jQAJ2E2O;
         "fabric-26.2" = _ugYhora1;
         "fabric-26.3" = _KpMSOcw2;
+        "fabric-26.4" = _qMqypnnF;
         "pkg-1.1.0" = _8rE04kor;
         "pkg-1.1.1" = _jQAJ2E2O;
         "pkg-1.1.2" = _5bE2qn21;
@@ -61,7 +68,8 @@ let
         "pkg-1.2.2" = _wiaESpkJ;
         "pkg-1.3.0" = _ugYhora1;
         "pkg-1.3.1" = _KpMSOcw2;
-        "default" = _KpMSOcw2;
+        "pkg-1.3.2" = _qMqypnnF;
+        "default" = _qMqypnnF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-linker";

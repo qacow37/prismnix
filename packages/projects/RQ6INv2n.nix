@@ -436,6 +436,16 @@ let
             "file" = "fancy-entity-renderer-neoforge-26.3-0.6.1.jar";
             "hash" = "sha512-2rGUYMlP+5odHfU9G5NzvVKfJebNS4slIVNsrHn39cogj41fAU+sGHlDOcQS5rzxaFdBTd+H57zLXSLiBlRmVg==";
         };
+        _ZaVAlFot = {
+            "id" = "ZaVAlFot";
+            "file" = "fancy-entity-renderer-fabric-26.4-0.6.1.jar";
+            "hash" = "sha512-lQuBgTbZRCo2VhFphzum81fHvddhH9HZ2swlvMgCelLGoYeuBu9v2bUjOOOs2LA+BN6s6fR2Osut1ESkbnCWtw==";
+        };
+        _DCBErdip = {
+            "id" = "DCBErdip";
+            "file" = "fancy-entity-renderer-neoforge-26.4-0.6.1.jar";
+            "hash" = "sha512-LEjKZpkb6128mjL4pE/n+syKKIminAfuHI1Llx8Vxjxxye164+XAHFH8+Udsq2A3prgRlPOXvqcdDa5MofPRmA==";
+        };
     in {
         "Rsa0M0In" = _Rsa0M0In;
         "2QEdO16L" = _2QEdO16L;
@@ -524,6 +534,8 @@ let
         "VAcw5np6" = _VAcw5np6;
         "nZvXKSKm" = _nZvXKSKm;
         "1CvNu4or" = _1CvNu4or;
+        "ZaVAlFot" = _ZaVAlFot;
+        "DCBErdip" = _DCBErdip;
         "fabric-1.21.4" = _RrlMlqMi;
         "fabric-1.21.5" = _KYdU75IL;
         "fabric-1.21.6" = _zzrZL9hO;
@@ -539,6 +551,7 @@ let
         "fabric-1.20.1" = _YIutsTi7;
         "fabric-26.2" = _raiwOyD8;
         "fabric-26.3" = _nZvXKSKm;
+        "fabric-26.4" = _ZaVAlFot;
         "forge-1.21.4" = _gaST0XXT;
         "forge-1.20.1" = _nC3OBHwC;
         "neoforge-1.21.4" = _UX3IK9ag;
@@ -555,6 +568,7 @@ let
         "neoforge-26.1.2" = _UtDDJOhW;
         "neoforge-26.2" = _VAcw5np6;
         "neoforge-26.3" = _1CvNu4or;
+        "neoforge-26.4" = _DCBErdip;
         "pkg-0.1.0" = _NhmRSfZu;
         "pkg-0.2.0" = _iwzPWfpD;
         "pkg-0.3.0" = _wMElCprD;
@@ -576,11 +590,11 @@ let
         "pkg-0.5.4" = _cnIizklO;
         "pkg-0.6.0" = _KVwfuEY8;
         "pkg-0.4.6" = _YIutsTi7;
-        "pkg-0.6.1" = _1CvNu4or;
+        "pkg-0.6.1" = _DCBErdip;
         "pkg-0.4.7" = _8FV2GyZr;
         "pkg-0.4.8" = _J8mZlX7X;
         "pkg-0.4.9" = _CvqmA5Q7;
-        "default" = _1CvNu4or;
+        "default" = _DCBErdip;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancy-entity-renderer";

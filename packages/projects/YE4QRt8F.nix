@@ -686,6 +686,11 @@ let
             "file" = "useless-reptile-0.15.1+26.3.jar";
             "hash" = "sha512-ewblhgd3CyhYUa/BKJjigig6TxQ9fUbRyEKa9pzAEDZYXYee7yR8yWbs3Fb0EbmtuLpZ0Dd02ChK3hG6XIWvcA==";
         };
+        _N7a4DDqt = {
+            "id" = "N7a4DDqt";
+            "file" = "useless-reptile-0.15.1+26.4.jar";
+            "hash" = "sha512-s5ujwQkzMh2Grvc6K+o5fWFWok44p6PZR0JqyHTbbg4YR+J0KMHC825NCteaOAGQAsA0P2FEd9wilKbAd6+XzA==";
+        };
     in {
         "4eaOxuh0" = _4eaOxuh0;
         "t60ZvxNk" = _t60ZvxNk;
@@ -824,6 +829,7 @@ let
         "BnhKyJFO" = _BnhKyJFO;
         "1eEpfc1w" = _1eEpfc1w;
         "LVUf0pJF" = _LVUf0pJF;
+        "N7a4DDqt" = _N7a4DDqt;
         "fabric-1.19.2" = _RXjiSNPs;
         "fabric-22w43a" = _OzNTeRf6;
         "fabric-22w45a" = _h8NFeMCI;
@@ -848,6 +854,7 @@ let
         "fabric-26.1.2" = _1eEpfc1w;
         "fabric-26.2" = _VFNShszQ;
         "fabric-26.3" = _LVUf0pJF;
+        "fabric-26.4" = _N7a4DDqt;
         "pkg-0.1.0" = _4eaOxuh0;
         "pkg-0.1.1" = _t60ZvxNk;
         "pkg-0.1.2" = _6nxmqEiR;
@@ -985,7 +992,8 @@ let
         "pkg-0.15.0+26.3" = _BnhKyJFO;
         "pkg-0.15.1+26.1.2" = _1eEpfc1w;
         "pkg-0.15.1+26.3" = _LVUf0pJF;
-        "default" = _LVUf0pJF;
+        "pkg-0.15.1+26.4" = _N7a4DDqt;
+        "default" = _N7a4DDqt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "useless-reptile";

@@ -166,6 +166,11 @@ let
             "file" = "seedatlas-xaero-2.1.0-mc26.4-fabric.jar";
             "hash" = "sha512-5uw6ScqGSR1qs5NMz1r18m0jFMUbeBkUEde1tSssezDNagqpO3dRN7TosAEZPaGG0n4K8i3KNf3L0X3Y7CL7fQ==";
         };
+        _qivm66SX = {
+            "id" = "qivm66SX";
+            "file" = "seedatlas-xaero-2.1.0-mc26.4-neoforge.jar";
+            "hash" = "sha512-6q01P1P3inSx2HxFnLhd4OA2rOzMbo+mttJ1vkqsmzLMB0yMQgGgB1RD9i5AN1+cps+WvBbOwA2BKiM7R1tREA==";
+        };
     in {
         "YVVcKP7y" = _YVVcKP7y;
         "4dKB7pWW" = _4dKB7pWW;
@@ -200,6 +205,7 @@ let
         "9fI46K2x" = _9fI46K2x;
         "sQP2OZvG" = _sQP2OZvG;
         "q6nj33HA" = _q6nj33HA;
+        "qivm66SX" = _qivm66SX;
         "fabric-26.2" = _9fI46K2x;
         "fabric-26.1.2" = _eeh1c69y;
         "fabric-26.3" = _sQP2OZvG;
@@ -207,6 +213,7 @@ let
         "neoforge-26.2" = _AUoVDKxr;
         "neoforge-26.3" = _tswHdJEv;
         "neoforge-26.1.2" = _FV1tqCJd;
+        "neoforge-26.4" = _qivm66SX;
         "forge-26.2" = _okFwEH6f;
         "forge-26.3" = _3ZH3rbWV;
         "forge-26.1.2" = _dhXzCQvW;
@@ -236,7 +243,8 @@ let
         "pkg-2.0.1-mc26.2-fabric" = _9fI46K2x;
         "pkg-2.0.1-mc26.3-fabric" = _sQP2OZvG;
         "pkg-2.1.0-mc26.4-fabric" = _q6nj33HA;
-        "default" = _q6nj33HA;
+        "pkg-2.1.0-mc26.4-neoforge" = _qivm66SX;
+        "default" = _qivm66SX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seed-atlas";

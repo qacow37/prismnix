@@ -141,6 +141,11 @@ let
             "file" = "VisualKeys-0.0.11+26.3.jar";
             "hash" = "sha512-hPMDFAmy0oMSJT/Ph7zlGzrfQIAJGWl56zk/SybBftmWk/dzVA8THejNsy8vG5F0wO379J0ZcD5oHAIkO+s1TQ==";
         };
+        _SLRX4dem = {
+            "id" = "SLRX4dem";
+            "file" = "VisualKeys-0.0.11+26.4.jar";
+            "hash" = "sha512-nMzirFMMkEhwkNI24QIAFybLdeD9ThYceolduFEbLEF0ClL1CNeSGA8UDAZfJ5l+VFik/HxkVCWKoxPADfeADA==";
+        };
     in {
         "nqdpVKMj" = _nqdpVKMj;
         "J6klQGmP" = _J6klQGmP;
@@ -170,6 +175,7 @@ let
         "vjaVDgRj" = _vjaVDgRj;
         "kD9VNjoP" = _kD9VNjoP;
         "i9cZEMlQ" = _i9cZEMlQ;
+        "SLRX4dem" = _SLRX4dem;
         "fabric-1.21" = _fxD8AOmU;
         "fabric-1.21.1" = _fxD8AOmU;
         "fabric-1.21.3" = _FB2KPVCH;
@@ -186,6 +192,7 @@ let
         "fabric-26.1.2" = _vjaVDgRj;
         "fabric-26.2" = _kD9VNjoP;
         "fabric-26.3" = _i9cZEMlQ;
+        "fabric-26.4" = _SLRX4dem;
         "pkg-0.0.3" = _nqdpVKMj;
         "pkg-0.0.4" = _J6klQGmP;
         "pkg-0.0.4-1.21.3" = _ao297KDv;
@@ -214,7 +221,8 @@ let
         "pkg-0.0.11+26.1" = _vjaVDgRj;
         "pkg-0.0.11+26.2" = _kD9VNjoP;
         "pkg-0.0.11+26.3" = _i9cZEMlQ;
-        "default" = _i9cZEMlQ;
+        "pkg-0.0.11+26.4" = _SLRX4dem;
+        "default" = _SLRX4dem;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "visualkeys";

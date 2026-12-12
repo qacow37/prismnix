@@ -616,6 +616,21 @@ let
             "file" = "overlaytweaks-2.0.4-hotfix.1+1.21.11-fabric.jar";
             "hash" = "sha512-qnBa5BmcNbYb1lPD7Rgcn7uWNdi8hTnRX8kYQ3Jj/Jpt+eN//gcbi1zmZC5UecBPbSrJFDhGzsDCizDufA44oA==";
         };
+        _iz6DbwD2 = {
+            "id" = "iz6DbwD2";
+            "file" = "overlaytweaks-2.0.5+26.3-fabric.jar";
+            "hash" = "sha512-H8mK93dXxUu2ZN9DCVOrsy3YP8Y3nsCEzejQRMuL3uATuufpJnb0S3Ao9q+8bFPbz68uM9Ag2EmwiaerPu/ggA==";
+        };
+        _qGScMXcp = {
+            "id" = "qGScMXcp";
+            "file" = "overlaytweaks-2.0.5+26.4-fabric.jar";
+            "hash" = "sha512-P+AaNBaiuPYdHrPv1rYworIW+Mf5s5uhLvSYUhwJCWVNkjlcas6QiVcLqNHMB+oRBbvlpZipLOQntVBP+GZK/Q==";
+        };
+        _uDX97HsE = {
+            "id" = "uDX97HsE";
+            "file" = "overlaytweaks-2.0.5+1.21.11-fabric.jar";
+            "hash" = "sha512-xRCwx81j1ATUOghy3mRUEf30/NgBhWSJmOf67NIVDe7qSCKlLynVQs3ZJBtwe3HbTJK7w9pYjojGO5vDo5whEA==";
+        };
     in {
         "L7w9qQAM" = _L7w9qQAM;
         "flV2OfCE" = _flV2OfCE;
@@ -740,6 +755,9 @@ let
         "QN67fUro" = _QN67fUro;
         "Itu0Zb8I" = _Itu0Zb8I;
         "3byB04mf" = _3byB04mf;
+        "iz6DbwD2" = _iz6DbwD2;
+        "qGScMXcp" = _qGScMXcp;
+        "uDX97HsE" = _uDX97HsE;
         "fabric-1.20" = _Ji1T2nDr;
         "fabric-1.20.1" = _Ji1T2nDr;
         "fabric-1.19.4" = _BABL65wU;
@@ -756,12 +774,13 @@ let
         "fabric-1.21.5" = _V9HkYo9e;
         "fabric-1.21.8" = _EeVWox7E;
         "fabric-1.21.10" = _EzUKKoPG;
-        "fabric-1.21.11" = _3byB04mf;
+        "fabric-1.21.11" = _uDX97HsE;
         "fabric-26.1" = _NyMngkvZ;
         "fabric-26.1.1" = _NyMngkvZ;
         "fabric-26.1.2" = _NyMngkvZ;
         "fabric-26.2" = _zGr3h6F1;
-        "fabric-26.3" = _QN67fUro;
+        "fabric-26.3" = _iz6DbwD2;
+        "fabric-26.4" = _qGScMXcp;
         "neoforge-1.21.2" = _6jlNZxKJ;
         "neoforge-1.21.3" = _6jlNZxKJ;
         "neoforge-1.21.4" = _esjQ7lUT;
@@ -836,7 +855,8 @@ let
         "pkg-2.0.3" = _IZ6HxNHo;
         "pkg-2.0.4" = _Itu0Zb8I;
         "pkg-2.0.4-hotfix.1" = _3byB04mf;
-        "default" = _3byB04mf;
+        "pkg-2.0.5" = _uDX97HsE;
+        "default" = _uDX97HsE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "overlaytweaks";

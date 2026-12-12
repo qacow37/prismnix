@@ -296,6 +296,16 @@ let
             "file" = "wavify-1.5.0-26.3-fab.jar";
             "hash" = "sha512-mMoXoKthf76/bl1xA8us1NjbaddG68eISklx8eYL1v+L++bP31fHUvM1U/1Osp4su5z7cfxC9DpNx3SMqK/GuA==";
         };
+        _fwgl2xa5 = {
+            "id" = "fwgl2xa5";
+            "file" = "wavify-1.5.0.jar";
+            "hash" = "sha512-M+Hd9iX9coKdJsgVlxmUk1hoM+hf0UewaIu6SxDo5gsAlbfPHKxomdFhjzu0ByMr7g/WnT1k0YccEua7n63WIg==";
+        };
+        _Evv2RT77 = {
+            "id" = "Evv2RT77";
+            "file" = "wavify-1.5.0.jar";
+            "hash" = "sha512-AkgtFz2SrKFFnEqYNzvmqLsmsEZyi8QPvRfuZhYilAmoyEW+3kvRZR8ZJiWqcvCkZk1Y0PQw4Dw+dRsXL7Wj9Q==";
+        };
     in {
         "4buaGnEn" = _4buaGnEn;
         "NoYzQQPU" = _NoYzQQPU;
@@ -356,16 +366,20 @@ let
         "qSJs9Irc" = _qSJs9Irc;
         "EzTT3BRx" = _EzTT3BRx;
         "HSmR8XbP" = _HSmR8XbP;
+        "fwgl2xa5" = _fwgl2xa5;
+        "Evv2RT77" = _Evv2RT77;
         "fabric-26.1.2" = _xcnCae7h;
         "fabric-1.21.11" = _MCGUgaFv;
         "fabric-1.21.1" = _ItglJmoU;
         "fabric-26.2" = _qSJs9Irc;
         "fabric-1.20.1" = _VoGxEGxZ;
         "fabric-26.3" = _HSmR8XbP;
+        "fabric-26.4" = _fwgl2xa5;
         "neoforge-26.1.2" = _mM4irAlF;
         "neoforge-1.21.11" = _Btzys85H;
         "neoforge-1.21.1" = _K2vDjnTn;
         "neoforge-26.2" = _EzTT3BRx;
+        "neoforge-26.4" = _Evv2RT77;
         "forge-1.20.1" = _laA5j2lX;
         "pkg-1.0.0" = _4buaGnEn;
         "pkg-1.0.1" = _NoYzQQPU;
@@ -376,8 +390,8 @@ let
         "pkg-1.1.2" = _ZHdG0pD6;
         "pkg-1.2.0" = _NykbcMGw;
         "pkg-1.2.1" = _RRkgSD0e;
-        "pkg-1.5.0" = _HSmR8XbP;
-        "default" = _HSmR8XbP;
+        "pkg-1.5.0" = _Evv2RT77;
+        "default" = _Evv2RT77;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wavify";

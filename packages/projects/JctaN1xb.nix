@@ -181,6 +181,16 @@ let
             "file" = "mo-glowstone-lamps-neo-26.2-1.7.4b.jar";
             "hash" = "sha512-KLxpYCbJhr59NR/4rYTlN3iiv7GRU6QrY/DpS9g1AzH+g2pGQ43JTVl067ncTF3trc2ZtgpJipvHwA6r6sZMrA==";
         };
+        _tciaJdPM = {
+            "id" = "tciaJdPM";
+            "file" = "Mo-Glowstone-Lamps-26.3-1.7.4b.jar";
+            "hash" = "sha512-xZYZVqsHUMtRQ7Dg0ShmUAWc1+iiDce3/xGhZDRBwRkNt6lfeFnURTRjB7wpRGKV7Ml8nIQABe/yqnu0iqJ0eA==";
+        };
+        _ftfxOeKC = {
+            "id" = "ftfxOeKC";
+            "file" = "Mo-Glowstone-Lamps-26.4-1.7.4b.jar";
+            "hash" = "sha512-uTW+DO2bKA8sJp2a4JBibat2QKR09heTitTPZsPZ0dSnEcCLDEoS6tegJV//cqdzSESSp7DnXQZSMjfxF4/mdw==";
+        };
     in {
         "apiDe6TE" = _apiDe6TE;
         "XdPG9GrM" = _XdPG9GrM;
@@ -218,6 +228,8 @@ let
         "djgChgzi" = _djgChgzi;
         "Rc5afdyi" = _Rc5afdyi;
         "7cWSgk1H" = _7cWSgk1H;
+        "tciaJdPM" = _tciaJdPM;
+        "ftfxOeKC" = _ftfxOeKC;
         "forge-1.16.4" = _apiDe6TE;
         "forge-1.16.5" = _XdPG9GrM;
         "forge-1.17.1" = _Cmu0QeIA;
@@ -243,7 +255,8 @@ let
         "neoforge-26.1.1" = _3K7iN7Ok;
         "neoforge-26.1.2" = _z4edlxtY;
         "neoforge-26.2" = _7cWSgk1H;
-        "neoforge-26.3" = _Rc5afdyi;
+        "neoforge-26.3" = _tciaJdPM;
+        "neoforge-26.4" = _ftfxOeKC;
         "pkg-1.1.0" = _apiDe6TE;
         "pkg-1.1.2" = _XdPG9GrM;
         "pkg-1.1.3" = _7odsqo9C;
@@ -269,7 +282,9 @@ let
         "pkg-26.2-1.7.4" = _djgChgzi;
         "pkg-26.3-1.7.4" = _Rc5afdyi;
         "pkg-26.2-1.7.4b" = _7cWSgk1H;
-        "default" = _7cWSgk1H;
+        "pkg-26.3-1.7.4b" = _tciaJdPM;
+        "pkg-26.4-1.7.4b" = _ftfxOeKC;
+        "default" = _ftfxOeKC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mo-glowstone-lamps";

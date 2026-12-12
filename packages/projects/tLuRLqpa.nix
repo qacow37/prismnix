@@ -281,6 +281,16 @@ let
             "file" = "advancements_reloaded-0.15.1-neoforge-26.3.jar";
             "hash" = "sha512-CYO2wOOKxT1K5a0pL8gbJTKgm3VYunO2KDdGk9+/UHjWaT3evcnuf36esogUJ8iLlxYciIgtAp9t7+KOIRs4Dw==";
         };
+        _doi4usqB = {
+            "id" = "doi4usqB";
+            "file" = "advancements_reloaded-0.16.0-fabric-26.4.jar";
+            "hash" = "sha512-9VfOgJW+eDJ+wWLKzLrWzOwNL1nOWq1T2w8U/QRcG7r84vwZMKqD8oXkK6g2tyXw2ad9HyHmcwgsdqrQKxUbjw==";
+        };
+        _jBORNchs = {
+            "id" = "jBORNchs";
+            "file" = "advancements_reloaded-0.16.0-neoforge-26.4.jar";
+            "hash" = "sha512-UGaapKsS6XEcB/X9OCRblBUxHXT3ZhGudpQZ3dv+n2/7p5GZu+Ek+HZsgxPRaGjwgwNq4SNSEI7YSHSyfMWmaA==";
+        };
     in {
         "jjjQ0QEB" = _jjjQ0QEB;
         "U0iA760u" = _U0iA760u;
@@ -338,6 +348,8 @@ let
         "190IGYIe" = _190IGYIe;
         "TehZqrot" = _TehZqrot;
         "ZNoDISpd" = _ZNoDISpd;
+        "doi4usqB" = _doi4usqB;
+        "jBORNchs" = _jBORNchs;
         "fabric-1.21" = _vssWABzG;
         "fabric-1.21.1" = _vssWABzG;
         "fabric-1.21.2" = _LO8sNMcg;
@@ -355,6 +367,7 @@ let
         "fabric-26.1.2" = _padTP1d1;
         "fabric-26.2" = _padTP1d1;
         "fabric-26.3" = _TehZqrot;
+        "fabric-26.4" = _doi4usqB;
         "quilt-1.21" = _vssWABzG;
         "quilt-1.21.1" = _vssWABzG;
         "quilt-1.21.2" = _LO8sNMcg;
@@ -372,6 +385,7 @@ let
         "quilt-26.1.2" = _padTP1d1;
         "quilt-26.2" = _padTP1d1;
         "quilt-26.3" = _TehZqrot;
+        "quilt-26.4" = _doi4usqB;
         "forge-1.21" = _R2wlqWqy;
         "forge-1.21.1" = _R2wlqWqy;
         "forge-1.21.2" = _rFs4qV0t;
@@ -395,6 +409,7 @@ let
         "neoforge-26.1.2" = _Y8UiER6v;
         "neoforge-26.2" = _Y8UiER6v;
         "neoforge-26.3" = _ZNoDISpd;
+        "neoforge-26.4" = _jBORNchs;
         "pkg-0.1.0-1.21" = _jjjQ0QEB;
         "pkg-0.2.0-1.21" = _U0iA760u;
         "pkg-0.2.1-1.21" = _n8sCMS14;
@@ -449,7 +464,9 @@ let
         "pkg-0.15.0+neoforge-26.3" = _190IGYIe;
         "pkg-0.15.1+fabric-26.3" = _TehZqrot;
         "pkg-0.15.1+neoforge-26.3" = _ZNoDISpd;
-        "default" = _ZNoDISpd;
+        "pkg-0.16.0+fabric-26.4" = _doi4usqB;
+        "pkg-0.16.0+neoforge-26.4" = _jBORNchs;
+        "default" = _jBORNchs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advancements-reloaded";

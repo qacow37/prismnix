@@ -816,6 +816,16 @@ let
             "file" = "witchery-0.6.1+mc26.1.2.jar";
             "hash" = "sha512-056YxeI59UL9jlOaI2iTu9CYStLwaST/LXHXV9O++NjGxVDiPR1qdDyc9mL16NH7Dv85veIBtmN9+l9lw/Gpjw==";
         };
+        _8LyiSXSh = {
+            "id" = "8LyiSXSh";
+            "file" = "witchery-0.6.2+mc26.1.2.jar";
+            "hash" = "sha512-lCHN0nQsU03EXdearEXqh1qxNUHL1vgoDobLuzcYa/v0C51Umc7gxnz+be+ej3Fspm0ECS59PHIVtShIC/s3ZQ==";
+        };
+        _94mvPYDj = {
+            "id" = "94mvPYDj";
+            "file" = "witchery-0.6.3+mc26.1.2.jar";
+            "hash" = "sha512-IEJk5PG4nDYQpzh4doyK2+PLLwiZPOyLxcqgt4mxBXeiL/WyWhPd5jVHTqSCYemKfSN4e0+0P8v/eTX+sEFo6g==";
+        };
     in {
         "ooy3LAyx" = _ooy3LAyx;
         "noScuzuz" = _noScuzuz;
@@ -980,11 +990,13 @@ let
         "ekhci1G3" = _ekhci1G3;
         "C9MGTqBB" = _C9MGTqBB;
         "ZJcoN1qZ" = _ZJcoN1qZ;
+        "8LyiSXSh" = _8LyiSXSh;
+        "94mvPYDj" = _94mvPYDj;
         "fabric-1.21.1" = _UollMwVJ;
         "neoforge-1.21.1" = _CiFDLZF3;
         "neoforge-1.21.2" = _LoRKrTYv;
         "neoforge-1.21.3" = _LoRKrTYv;
-        "neoforge-26.1.2" = _ZJcoN1qZ;
+        "neoforge-26.1.2" = _94mvPYDj;
         "pkg-0.1.0" = _ooy3LAyx;
         "pkg-0.1.1b" = _dEY6QYWA;
         "pkg-0.1.2" = _Yq5gQ0uh;
@@ -1086,7 +1098,9 @@ let
         "pkg-0.5.42" = _ekhci1G3;
         "pkg-0.6.0" = _C9MGTqBB;
         "pkg-0.6.1" = _ZJcoN1qZ;
-        "default" = _ZJcoN1qZ;
+        "pkg-0.6.2" = _8LyiSXSh;
+        "pkg-0.6.3" = _94mvPYDj;
+        "default" = _94mvPYDj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-another-witchery-remake";

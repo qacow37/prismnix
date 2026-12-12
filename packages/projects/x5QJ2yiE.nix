@@ -96,6 +96,11 @@ let
             "file" = "Small Blocks.zip";
             "hash" = "sha512-BY4ZqpHZ0buQ8bwVaf8S71r8UIuMlQ2672n+Eu8ySjaFZfyDGNyptbXzv6w83K5pnORxpOof12jCAYku/eWoAw==";
         };
+        _BHod2klb = {
+            "id" = "BHod2klb";
+            "file" = "Small Blocks 26.4.zip";
+            "hash" = "sha512-P6mJ9yskLIIe5nDldmXlx5pVY+lw3B97B+Grzxzu/DHLuN2paadsAzNfoqPkwifrb8o9lI+BaWgAVAEb93/hHQ==";
+        };
     in {
         "hnHvS3Ls" = _hnHvS3Ls;
         "R9zhZhOw" = _R9zhZhOw;
@@ -116,6 +121,7 @@ let
         "J8Na7ITs" = _J8Na7ITs;
         "URFEqXeH" = _URFEqXeH;
         "tYfsXOrU" = _tYfsXOrU;
+        "BHod2klb" = _BHod2klb;
         "minecraft-1.19" = _hnHvS3Ls;
         "minecraft-1.19.1" = _R9zhZhOw;
         "minecraft-1.19.2" = _R9zhZhOw;
@@ -145,6 +151,7 @@ let
         "minecraft-26.1.2" = _J8Na7ITs;
         "minecraft-26.2" = _URFEqXeH;
         "minecraft-26.3" = _tYfsXOrU;
+        "minecraft-26.4" = _BHod2klb;
         "pkg-1.19" = _hnHvS3Ls;
         "pkg-1.19.1-1.19.2" = _R9zhZhOw;
         "pkg-1.19.3-1.19.4" = _ZsKEznQH;
@@ -164,7 +171,8 @@ let
         "pkg-26.1.2" = _J8Na7ITs;
         "pkg-26.2" = _URFEqXeH;
         "pkg-26.3" = _tYfsXOrU;
-        "default" = _tYfsXOrU;
+        "pkg-26.4" = _BHod2klb;
+        "default" = _BHod2klb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "small-hand-blocks";

@@ -276,6 +276,21 @@ let
             "file" = "Doungeons Crit Sound REMAKE 26.1.zip";
             "hash" = "sha512-C6oKnTW8HCR2uRoJyQFj1T4eAW+bQByDeqvM77OG71Voiuv4SrKRTrPTi78nnRwWRcEVuyHu6F9pPgrSAxqxbg==";
         };
+        _TdzyHzlI = {
+            "id" = "TdzyHzlI";
+            "file" = "Dungeons Crit Sound REMAKE 26.2.zip";
+            "hash" = "sha512-6Tco9N3S2FKfDFzNjAtj9zSXz27S+xmPiu2Zrl+JOhgPKOwnurOCXANUoHFu3++rWKr09TPHzQFYrXdyZkeXhg==";
+        };
+        _LFWOI8iL = {
+            "id" = "LFWOI8iL";
+            "file" = "Dungeons Crit Sound REMAKE 26.3.zip";
+            "hash" = "sha512-hYps7W0sBCDXkAKSu7qXNXmOAC+vJkUI1ZPYDXIFVhB1fKxEvkkhpyG9mNobexF1dvKq1JwEhDGvMIX5n+n9ig==";
+        };
+        _5QCCyuPi = {
+            "id" = "5QCCyuPi";
+            "file" = "Dungeons Crit Sound REMAKE 26.4.zip";
+            "hash" = "sha512-I8ot8mnDNRPzIjqRkG0FFHX69SY9baRZXHAr4NZI5QE8z1Nej+gLR/s0Yp4E1EaCDF+mExv0OuBpUxt0/J4AMg==";
+        };
     in {
         "1KlkB5bm" = _1KlkB5bm;
         "NttSI9pe" = _NttSI9pe;
@@ -332,6 +347,9 @@ let
         "DL4ie9dK" = _DL4ie9dK;
         "pVONGJEs" = _pVONGJEs;
         "qZcB5gub" = _qZcB5gub;
+        "TdzyHzlI" = _TdzyHzlI;
+        "LFWOI8iL" = _LFWOI8iL;
+        "5QCCyuPi" = _5QCCyuPi;
         "minecraft-1.20" = _NXIks26c;
         "minecraft-1.20.1" = _NXIks26c;
         "minecraft-1.20.2" = _RDao90IV;
@@ -368,6 +386,9 @@ let
         "minecraft-26.1" = _qZcB5gub;
         "minecraft-26.1.1" = _qZcB5gub;
         "minecraft-26.1.2" = _qZcB5gub;
+        "minecraft-26.2" = _TdzyHzlI;
+        "minecraft-26.3" = _LFWOI8iL;
+        "minecraft-26.4" = _5QCCyuPi;
         "pkg-V1-1.20+1.20.1" = _1KlkB5bm;
         "pkg-V1-1.20.2+1.20.3" = _NttSI9pe;
         "pkg-V1-1.20.4" = _DfrEjF2U;
@@ -423,7 +444,10 @@ let
         "pkg-V3-1.21.9+1.21.10" = _DL4ie9dK;
         "pkg-V3-1.21.11" = _pVONGJEs;
         "pkg-V3-26.1-26.1.2" = _qZcB5gub;
-        "default" = _qZcB5gub;
+        "pkg-V3-26.2" = _TdzyHzlI;
+        "pkg-V3-26.3" = _LFWOI8iL;
+        "pkg-V3-26.4" = _5QCCyuPi;
+        "default" = _5QCCyuPi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dungeons-crit-sound-remake";

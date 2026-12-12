@@ -111,6 +111,16 @@ let
             "file" = "qshulkerboxes-v1.4+mod.jar";
             "hash" = "sha512-j+2AL3Lt15UFVGz4okWFgdY6haBeu2D6+yDC1b2ilbzrvNo6M4rIfHeLVeauWZU58KLEFQXWNh6bDnYuna9L7A==";
         };
+        _bVkZV70Y = {
+            "id" = "bVkZV70Y";
+            "file" = "qshulkerboxes-v1.5.zip";
+            "hash" = "sha512-PfhgTaFL4CBJSCUyUjL24WcUPugrn7uVKgn1dsgPHEgfm6hY/7o8Ne/INGR7j+vmnSxoHyq2+kpMJ9917AQz8w==";
+        };
+        _y1Hlrd0T = {
+            "id" = "y1Hlrd0T";
+            "file" = "qshulkerboxes-v1.5+mod.jar";
+            "hash" = "sha512-pw6d6Kcl8A5/qLVe0g86dBjQS8Lx4a/T7uop7MyojGWCdg416npAGgflo6jOUx/tOdAplsceILhJr24P+ouKhA==";
+        };
     in {
         "CUxqBL6N" = _CUxqBL6N;
         "1kk9cEgP" = _1kk9cEgP;
@@ -134,6 +144,8 @@ let
         "DoU2acin" = _DoU2acin;
         "pUgIArhp" = _pUgIArhp;
         "ISFttKBs" = _ISFttKBs;
+        "bVkZV70Y" = _bVkZV70Y;
+        "y1Hlrd0T" = _y1Hlrd0T;
         "datapack-1.21.2" = _7uEgX27x;
         "datapack-1.21.3" = _7uEgX27x;
         "datapack-1.21.4" = _7uEgX27x;
@@ -146,7 +158,8 @@ let
         "datapack-1.21.11" = _Ysp7qGpM;
         "datapack-26.1" = _Qw0KvWfu;
         "datapack-26.2" = _Vj0K6umY;
-        "datapack-26.3" = _pUgIArhp;
+        "datapack-26.3" = _bVkZV70Y;
+        "datapack-26.4" = _bVkZV70Y;
         "fabric-1.21.2" = _Ic072i4k;
         "fabric-1.21.3" = _Ic072i4k;
         "fabric-1.21.4" = _Ic072i4k;
@@ -159,7 +172,8 @@ let
         "fabric-1.21.11" = _9twHkFam;
         "fabric-26.1" = _BQsMBRph;
         "fabric-26.2" = _DoU2acin;
-        "fabric-26.3" = _ISFttKBs;
+        "fabric-26.3" = _y1Hlrd0T;
+        "fabric-26.4" = _y1Hlrd0T;
         "forge-1.21.2" = _Ic072i4k;
         "forge-1.21.3" = _Ic072i4k;
         "forge-1.21.4" = _Ic072i4k;
@@ -172,7 +186,8 @@ let
         "forge-1.21.11" = _9twHkFam;
         "forge-26.1" = _BQsMBRph;
         "forge-26.2" = _DoU2acin;
-        "forge-26.3" = _ISFttKBs;
+        "forge-26.3" = _y1Hlrd0T;
+        "forge-26.4" = _y1Hlrd0T;
         "neoforge-1.21.2" = _Ic072i4k;
         "neoforge-1.21.3" = _Ic072i4k;
         "neoforge-1.21.4" = _Ic072i4k;
@@ -185,7 +200,8 @@ let
         "neoforge-1.21.11" = _9twHkFam;
         "neoforge-26.1" = _BQsMBRph;
         "neoforge-26.2" = _DoU2acin;
-        "neoforge-26.3" = _ISFttKBs;
+        "neoforge-26.3" = _y1Hlrd0T;
+        "neoforge-26.4" = _y1Hlrd0T;
         "quilt-1.21.2" = _Ic072i4k;
         "quilt-1.21.3" = _Ic072i4k;
         "quilt-1.21.4" = _Ic072i4k;
@@ -198,7 +214,8 @@ let
         "quilt-1.21.11" = _9twHkFam;
         "quilt-26.1" = _BQsMBRph;
         "quilt-26.2" = _DoU2acin;
-        "quilt-26.3" = _ISFttKBs;
+        "quilt-26.3" = _y1Hlrd0T;
+        "quilt-26.4" = _y1Hlrd0T;
         "pkg-0.1" = _CUxqBL6N;
         "pkg-0.1+mod" = _1kk9cEgP;
         "pkg-0.2" = _TdR5Sago;
@@ -221,7 +238,9 @@ let
         "pkg-1.3+mod" = _DoU2acin;
         "pkg-1.4" = _pUgIArhp;
         "pkg-1.4+mod" = _ISFttKBs;
-        "default" = _ISFttKBs;
+        "pkg-1.5" = _bVkZV70Y;
+        "pkg-1.5+mod" = _y1Hlrd0T;
+        "default" = _y1Hlrd0T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quick-shulker-boxes";

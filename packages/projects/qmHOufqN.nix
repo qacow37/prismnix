@@ -1516,6 +1516,21 @@ let
             "file" = "wishfulrecipes-26.3-neoforge-2.jar";
             "hash" = "sha512-5mkAgknAReT1ceWqivaHq8QmU3aFdkclF5RQ9WwfW5v0EL+FNXGfDKSlByZF5SWO1qUoT1MpgygtZgz+NpeiCA==";
         };
+        _yKRMznlG = {
+            "id" = "yKRMznlG";
+            "file" = "wishfulrecipes-26.4-fabric-2.jar";
+            "hash" = "sha512-Rl7SN5N4gT1JOqP4f5eQ1ZYX4sriEbMJHlOSfKaNGqjFNuYhrj+UwTCFuwSg5lxO8Hf5KLilpgv8qLu8sQOd8A==";
+        };
+        _DEt0v0t0 = {
+            "id" = "DEt0v0t0";
+            "file" = "wishfulrecipes-26.4-forge-2.jar";
+            "hash" = "sha512-Hb9wACZto5tf2nQME++1Eq8SnBYuHPqIeuSZAymxuY8VCStXjplYXQhGM0nSQS4RVxiJdFx0jhkv5MVibekkYA==";
+        };
+        _QC4WOtts = {
+            "id" = "QC4WOtts";
+            "file" = "wishfulrecipes-26.4-neoforge-2.jar";
+            "hash" = "sha512-RgIuIRq+3Kir2RT9zfqOWcWJ1DNCWwo0Jxg3fCtDz/MfjvqgAL6QLkOdroryywmdsJGpCOxoZWL1FWNMqtzlbQ==";
+        };
     in {
         "OvZmubIc" = _OvZmubIc;
         "eRnM3MPb" = _eRnM3MPb;
@@ -1820,6 +1835,9 @@ let
         "AxRC7DYJ" = _AxRC7DYJ;
         "GXiGC7V0" = _GXiGC7V0;
         "E9WKs2z4" = _E9WKs2z4;
+        "yKRMznlG" = _yKRMznlG;
+        "DEt0v0t0" = _DEt0v0t0;
+        "QC4WOtts" = _QC4WOtts;
         "fabric-1.18" = _NnapQ52l;
         "fabric-1.18.1" = _NnapQ52l;
         "fabric-1.18.2" = _NnapQ52l;
@@ -1851,6 +1869,7 @@ let
         "fabric-1.19" = _W1CbyBRh;
         "fabric-1.19.1" = _W1CbyBRh;
         "fabric-26.3" = _AxRC7DYJ;
+        "fabric-26.4" = _yKRMznlG;
         "quilt-1.18" = _NnapQ52l;
         "quilt-1.18.1" = _NnapQ52l;
         "quilt-1.18.2" = _NnapQ52l;
@@ -1882,6 +1901,7 @@ let
         "quilt-1.19" = _W1CbyBRh;
         "quilt-1.19.1" = _W1CbyBRh;
         "quilt-26.3" = _AxRC7DYJ;
+        "quilt-26.4" = _yKRMznlG;
         "forge-1.18" = _QTKula6I;
         "forge-1.18.1" = _QTKula6I;
         "forge-1.18.2" = _QTKula6I;
@@ -1913,6 +1933,7 @@ let
         "forge-26.1.2" = _wkSjZNU5;
         "forge-26.2" = _nj6ZtbFV;
         "forge-26.3" = _GXiGC7V0;
+        "forge-26.4" = _DEt0v0t0;
         "neoforge-1.20" = _7mP4zaff;
         "neoforge-1.20.1" = _7mP4zaff;
         "neoforge-1.20.5" = _5SzOThm4;
@@ -1934,6 +1955,7 @@ let
         "neoforge-26.1.2" = _ldWXh6pV;
         "neoforge-26.2" = _gC8ctHiM;
         "neoforge-26.3" = _E9WKs2z4;
+        "neoforge-26.4" = _QC4WOtts;
         "pkg-1.18.2-fabric-0" = _OvZmubIc;
         "pkg-1.18.2-forge-0" = _eRnM3MPb;
         "pkg-1.19.2-fabric-0" = _KHmHWqQm;
@@ -2237,7 +2259,10 @@ let
         "pkg-26.3-fabric-2" = _AxRC7DYJ;
         "pkg-26.3-forge-2" = _GXiGC7V0;
         "pkg-26.3-neoforge-2" = _E9WKs2z4;
-        "default" = _E9WKs2z4;
+        "pkg-26.4-fabric-2" = _yKRMznlG;
+        "pkg-26.4-forge-2" = _DEt0v0t0;
+        "pkg-26.4-neoforge-2" = _QC4WOtts;
+        "default" = _QC4WOtts;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wishful-recipes";

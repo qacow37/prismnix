@@ -206,6 +206,11 @@ let
             "file" = "OrthoCamera-0.1.11+26.3.jar";
             "hash" = "sha512-FQ2H3uGDgUEC4ytWdmMSmKdJH5XnW3XxYvwElAexTPVKhCQ5Ed7OJJnUDe87cYw3g5Rzbxf7meFRxJe9vzWdYg==";
         };
+        _8Uda9McQ = {
+            "id" = "8Uda9McQ";
+            "file" = "OrthoCamera-0.1.11+26.4.jar";
+            "hash" = "sha512-yNuyj46TiZHeNVZ1ewB6bH6g0lvt8JbuILYE5ygRTQLkLgHi1sdcbWDjCkOL7HMLgdpf8UzNdeUraojGEzGRBw==";
+        };
     in {
         "k9frdXA9" = _k9frdXA9;
         "RA5n9ugP" = _RA5n9ugP;
@@ -248,6 +253,7 @@ let
         "xarWdq5u" = _xarWdq5u;
         "nURmQGL6" = _nURmQGL6;
         "OnJacAbN" = _OnJacAbN;
+        "8Uda9McQ" = _8Uda9McQ;
         "fabric-1.20.1" = _Xafz6dMj;
         "fabric-1.20.2" = _Xafz6dMj;
         "fabric-1.20.3" = _Xafz6dMj;
@@ -273,6 +279,7 @@ let
         "fabric-26.1.2" = _xarWdq5u;
         "fabric-26.2" = _nURmQGL6;
         "fabric-26.3" = _OnJacAbN;
+        "fabric-26.4" = _8Uda9McQ;
         "pkg-0.0.1" = _k9frdXA9;
         "pkg-0.0.2" = _RA5n9ugP;
         "pkg-0.0.3+1.19.2" = _Z4QSFCsi;
@@ -314,7 +321,8 @@ let
         "pkg-0.1.10+26.1" = _xarWdq5u;
         "pkg-0.1.11+26.2" = _nURmQGL6;
         "pkg-0.1.11+26.3" = _OnJacAbN;
-        "default" = _OnJacAbN;
+        "pkg-0.1.11+26.4" = _8Uda9McQ;
+        "default" = _8Uda9McQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "orthocamera";

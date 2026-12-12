@@ -351,6 +351,11 @@ let
             "file" = "PepeLand Helper-fabric-2.0.0-beta.5+mc26.3.jar";
             "hash" = "sha512-Pem3+e7/FP1duh99BB62Lq12CdFSSCVwjDs7QZnVQtXwMFwLZ/99fIPVbxRjjYqb94r+uZ5hQo7s20U9xTsjpQ==";
         };
+        _XwVVmDoy = {
+            "id" = "XwVVmDoy";
+            "file" = "PepeLand Helper-fabric-2.0.0-beta.5.1+mc26.3.jar";
+            "hash" = "sha512-ZvufK5SZ9NVE7/zzXQDgihrUny5ro8+u4IC8cEShIzrUozoPPQb+8SnA0CBMu9IBWeY45lOccbySg5VcZWtUuA==";
+        };
     in {
         "TCfUj1SF" = _TCfUj1SF;
         "YnRHGO7t" = _YnRHGO7t;
@@ -422,6 +427,7 @@ let
         "hdrHSgxe" = _hdrHSgxe;
         "PfNNoZLF" = _PfNNoZLF;
         "QiSBejkb" = _QiSBejkb;
+        "XwVVmDoy" = _XwVVmDoy;
         "fabric-1.21.3" = _Rm8f6ZWG;
         "fabric-1.21.4" = _Rm8f6ZWG;
         "fabric-1.21.5" = _9oNXeANd;
@@ -430,7 +436,7 @@ let
         "fabric-1.21.8" = _CwFVW550;
         "fabric-25w31a" = _qaOmebF8;
         "fabric-26.2" = _hdrHSgxe;
-        "fabric-26.3" = _QiSBejkb;
+        "fabric-26.3" = _XwVVmDoy;
         "quilt-1.21.3" = _Rm8f6ZWG;
         "quilt-1.21.4" = _Rm8f6ZWG;
         "quilt-1.21.5" = _9oNXeANd;
@@ -439,7 +445,7 @@ let
         "quilt-1.21.8" = _CwFVW550;
         "quilt-25w31a" = _qaOmebF8;
         "quilt-26.2" = _hdrHSgxe;
-        "quilt-26.3" = _QiSBejkb;
+        "quilt-26.3" = _XwVVmDoy;
         "pkg-1.0.0-beta.1" = _TCfUj1SF;
         "pkg-1.0.0-beta.2" = _YnRHGO7t;
         "pkg-1.0.0-beta.3" = _mgvzMLUB;
@@ -498,7 +504,8 @@ let
         "pkg-2.0.0-beta.3.1" = _hdrHSgxe;
         "pkg-2.0.0-beta.4" = _PfNNoZLF;
         "pkg-2.0.0-beta.5" = _QiSBejkb;
-        "default" = _QiSBejkb;
+        "pkg-2.0.0-beta.5.1" = _XwVVmDoy;
+        "default" = _XwVVmDoy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ppl-helper";

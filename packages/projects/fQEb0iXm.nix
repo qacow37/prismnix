@@ -116,6 +116,11 @@ let
             "file" = "krypton-0.3.2.jar";
             "hash" = "sha512-0dV+vUE5W3WwHxMM2VA+uNIIISQko5n/nzZ/UL6PvBxkckQrM8aG53fDFI9qYJUg6PtzLHVRV8NYyyB/1NESOg==";
         };
+        _2nI9XGAq = {
+            "id" = "2nI9XGAq";
+            "file" = "krypton-0.3.3.jar";
+            "hash" = "sha512-vHFsk0QZx671XV1CEzLPp3FPNx1WzL+Zkk90SOLClI1DyVni60+3bU8a3qPmg45GCQ8u8NXjKvf93OFrg1nEXw==";
+        };
     in {
         "tO4HJpLA" = _tO4HJpLA;
         "19624YsD" = _19624YsD;
@@ -140,6 +145,7 @@ let
         "kYAGItyj" = _kYAGItyj;
         "5WeL0Nkz" = _5WeL0Nkz;
         "UugdIYJw" = _UugdIYJw;
+        "2nI9XGAq" = _2nI9XGAq;
         "fabric-1.16.2" = _7AwqDL7J;
         "fabric-1.16.3" = _7AwqDL7J;
         "fabric-1.16.4" = _7AwqDL7J;
@@ -177,6 +183,7 @@ let
         "fabric-26.1.2" = _kYAGItyj;
         "fabric-26.2" = _5WeL0Nkz;
         "fabric-26.3" = _UugdIYJw;
+        "fabric-26.4" = _2nI9XGAq;
         "pkg-0.1.0" = _tO4HJpLA;
         "pkg-0.1.1" = _19624YsD;
         "pkg-0.1.2" = _7AwqDL7J;
@@ -200,7 +207,8 @@ let
         "pkg-0.3.0" = _kYAGItyj;
         "pkg-0.3.1" = _5WeL0Nkz;
         "pkg-0.3.2" = _UugdIYJw;
-        "default" = _UugdIYJw;
+        "pkg-0.3.3" = _2nI9XGAq;
+        "default" = _2nI9XGAq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "krypton";

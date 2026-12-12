@@ -391,6 +391,66 @@ let
             "file" = "rustling_leaves-fabric-1.21.1-2.9.1.jar";
             "hash" = "sha512-EFGawZpbsgAZHV3/PD8hW9EVjQOpOPYr9P1UoeX409sqeVXEinfAz5/XfkvJQJg5qx7S/m5PZuUXQTLC8hkhQw==";
         };
+        _5UcGVWuv = {
+            "id" = "5UcGVWuv";
+            "file" = "rustling_leaves-forge-1.20.1-2.9.2.jar";
+            "hash" = "sha512-jtGgkJMLhFiJuaAavkiI7cBCdn7VQweCyfn5qpnWJF422p/uXfs4zk9mU6OXaSxCAJgeE0mJR9sBr0HfkU3dbA==";
+        };
+        _dj6Of63B = {
+            "id" = "dj6Of63B";
+            "file" = "rustling_leaves-fabric-1.20.1-2.9.2.jar";
+            "hash" = "sha512-8Ry5b2uC1ejHRYagy6FNEPEH/4RZls3tuZlI9rLeqesR5cQrMLdtyG6iKQ6AMAmLq3Go5+P+NHp/FrOWqc67SA==";
+        };
+        _hzmh64ZX = {
+            "id" = "hzmh64ZX";
+            "file" = "rustling_leaves-neoforge-1.21.1-2.9.2.jar";
+            "hash" = "sha512-jV7XBNgIryDh4amLRppSJz0zQuUO1ay5g6u65uNhU+6yhyp/xcL0C89ZfMaPdwz/k9aTe0SzhhACq5xdpb7A+Q==";
+        };
+        _e9Mve1C1 = {
+            "id" = "e9Mve1C1";
+            "file" = "rustling_leaves-fabric-1.21.1-2.9.2.jar";
+            "hash" = "sha512-XC6i5c8r6h0BqmUe6mz2xWWinWr3J8mZSD3LGkvq05eGTs+HAOID5P2y41qcLyQO5PXJah+djaAYyFvL6u+DEA==";
+        };
+        _KI88ZThy = {
+            "id" = "KI88ZThy";
+            "file" = "rustling_leaves-neoforge-1.21.11-2.9.2.jar";
+            "hash" = "sha512-1yhX/2ORTBCQmc4D8mTzPA/1xv1e0t94tvqjpaVV3oTja9531tCgurXfIklw4X8rYUonQ2G/ChebcSCBo523lw==";
+        };
+        _bqmGyl5u = {
+            "id" = "bqmGyl5u";
+            "file" = "rustling_leaves-fabric-1.21.11-2.9.2.jar";
+            "hash" = "sha512-KFbfgGbJX4nj0p7CzGPEdQflEjVQdLv557O52Xarq36X9V4rPv0IH+dWTBaX7ZM0iVt+TsOJf97HJ7xIO9hhDg==";
+        };
+        _a83Jr7ml = {
+            "id" = "a83Jr7ml";
+            "file" = "rustling_leaves-neoforge-26.1.2-2.9.2.jar";
+            "hash" = "sha512-m63kiCtYjan3wKh0l9Au6g1AGHOa/XeW2FkEX8Rgf3hk1lexe62SAMExAS4OsQYL9nuRbhAaNsfCOngukSPwWw==";
+        };
+        _fpA4nNiJ = {
+            "id" = "fpA4nNiJ";
+            "file" = "rustling_leaves-fabric-26.1.2-2.9.2.jar";
+            "hash" = "sha512-nkMV8W/ygA6xS9SQnPSHt3oBDmK3kQwrHtwnNkU3jdnZrSN6+sdfgltoTGZZdsjZEzu5AaiyRVm8UeD25NzJrw==";
+        };
+        _4HwH4NNG = {
+            "id" = "4HwH4NNG";
+            "file" = "rustling_leaves-neoforge-26.2-2.9.2.jar";
+            "hash" = "sha512-hdGb5HGbc1N3MJet2zRzpLcfblJD89XModlQ2S+A3AsUoKngWNgFJnRS8diUpbb+OLCkYM2UJEN0oQWunLYBLQ==";
+        };
+        _n5foVBEl = {
+            "id" = "n5foVBEl";
+            "file" = "rustling_leaves-fabric-26.2-2.9.2.jar";
+            "hash" = "sha512-6J4cDmLog5TI1ghUpKsL9q1Otx3SwYZdBn1DT07vRwtn4HTlq92uT76Cnvlw9s/1jMfGTrPIu6G6TePnOrXp7A==";
+        };
+        _eHgJt3B1 = {
+            "id" = "eHgJt3B1";
+            "file" = "rustling_leaves-neoforge-26.3-2.9.2.jar";
+            "hash" = "sha512-4o2qspAxhVxeK/dL4s9UxLu7FoITUN2Kqn2WZfhdvtWywjz20E7RW2XezS3YRE9Ur4DQhSQpy9/8Oulvi/ZRNg==";
+        };
+        _hZNIgEOO = {
+            "id" = "hZNIgEOO";
+            "file" = "rustling_leaves-fabric-26.3-2.9.2.jar";
+            "hash" = "sha512-aDVU3ryYS6QkGiuzgh3EebT+iKZla2eIrBrPj/7IpsK85muI3m4apH7lbvtwRU4r+kK4S2bGnuL8GrFtcXVt2A==";
+        };
     in {
         "WhQCepUZ" = _WhQCepUZ;
         "WG5HiN7V" = _WG5HiN7V;
@@ -470,18 +530,30 @@ let
         "ZoDhUKXd" = _ZoDhUKXd;
         "RoGgJmx3" = _RoGgJmx3;
         "5HIeTsbt" = _5HIeTsbt;
-        "neoforge-1.21.1" = _RoGgJmx3;
-        "neoforge-1.21.11" = _eXlBIASl;
-        "neoforge-26.2" = _Zp5JXdxC;
-        "neoforge-26.3" = _JrFBE0Eu;
-        "neoforge-26.1.2" = _J6GR8KkC;
-        "forge-1.20.1" = _Pbm8qmAd;
-        "fabric-1.20.1" = _ZoDhUKXd;
-        "fabric-1.21.11" = _qPTqPpvd;
-        "fabric-26.2" = _f38LBf6E;
-        "fabric-1.21.1" = _5HIeTsbt;
-        "fabric-26.1.2" = _obD9zdqY;
-        "fabric-26.3" = _AW0eZoyd;
+        "5UcGVWuv" = _5UcGVWuv;
+        "dj6Of63B" = _dj6Of63B;
+        "hzmh64ZX" = _hzmh64ZX;
+        "e9Mve1C1" = _e9Mve1C1;
+        "KI88ZThy" = _KI88ZThy;
+        "bqmGyl5u" = _bqmGyl5u;
+        "a83Jr7ml" = _a83Jr7ml;
+        "fpA4nNiJ" = _fpA4nNiJ;
+        "4HwH4NNG" = _4HwH4NNG;
+        "n5foVBEl" = _n5foVBEl;
+        "eHgJt3B1" = _eHgJt3B1;
+        "hZNIgEOO" = _hZNIgEOO;
+        "neoforge-1.21.1" = _hzmh64ZX;
+        "neoforge-1.21.11" = _KI88ZThy;
+        "neoforge-26.2" = _4HwH4NNG;
+        "neoforge-26.3" = _eHgJt3B1;
+        "neoforge-26.1.2" = _a83Jr7ml;
+        "forge-1.20.1" = _5UcGVWuv;
+        "fabric-1.20.1" = _dj6Of63B;
+        "fabric-1.21.11" = _bqmGyl5u;
+        "fabric-26.2" = _n5foVBEl;
+        "fabric-1.21.1" = _e9Mve1C1;
+        "fabric-26.1.2" = _fpA4nNiJ;
+        "fabric-26.3" = _hZNIgEOO;
         "pkg-2.7.0" = _WhQCepUZ;
         "pkg-2.5.0+1.20.1" = _WG5HiN7V;
         "pkg-2.8.0" = _n2IiPx1M;
@@ -560,7 +632,19 @@ let
         "pkg-2.9.1+1.20.1-fabric" = _ZoDhUKXd;
         "pkg-2.9.1-neoforge" = _RoGgJmx3;
         "pkg-2.9.1-fabric" = _5HIeTsbt;
-        "default" = _5HIeTsbt;
+        "pkg-2.9.2+1.20.1-forge" = _5UcGVWuv;
+        "pkg-2.9.2+1.20.1-fabric" = _dj6Of63B;
+        "pkg-2.9.2-neoforge" = _hzmh64ZX;
+        "pkg-2.9.2-fabric" = _e9Mve1C1;
+        "pkg-2.9.2+1.21.11-neoforge" = _KI88ZThy;
+        "pkg-2.9.2+1.21.11-fabric" = _bqmGyl5u;
+        "pkg-2.9.2+26.1.2-neoforge" = _a83Jr7ml;
+        "pkg-2.9.2+26.1.2-fabric" = _fpA4nNiJ;
+        "pkg-2.9.2+26.2-neoforge" = _4HwH4NNG;
+        "pkg-2.9.2+26.2-fabric" = _n5foVBEl;
+        "pkg-2.9.2+26.3-neoforge" = _eHgJt3B1;
+        "pkg-2.9.2+26.3-fabric" = _hZNIgEOO;
+        "default" = _hZNIgEOO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rustling-leaves";

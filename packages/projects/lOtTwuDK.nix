@@ -166,6 +166,11 @@ let
             "file" = "advanced-mouse-sensitivity-mc26.3-1.0.1.jar";
             "hash" = "sha512-KxLjp10YS76WiM30FwFDdvjUHhIFhDKlPgonSNEHLLR4SVE4QZb3e2C1t6Vb9qfzpN9UsgCdiqc0Aa+DHGvozA==";
         };
+        _LStlzssU = {
+            "id" = "LStlzssU";
+            "file" = "advanced-mouse-sensitivity-mc26.4-1.0.1.jar";
+            "hash" = "sha512-ceSXQYPhrI2hsod5qa6jWbsisEB7CwpvjUbcMbHlDZTSkPHBAiPMkevGvEA1fOPTuIzF+zjgOnHwh/EFj5LZYA==";
+        };
     in {
         "HCtIrTMz" = _HCtIrTMz;
         "vjnYbzYT" = _vjnYbzYT;
@@ -200,6 +205,7 @@ let
         "mi6Sru3G" = _mi6Sru3G;
         "r95Vw82I" = _r95Vw82I;
         "sYggPA8Q" = _sYggPA8Q;
+        "LStlzssU" = _LStlzssU;
         "fabric-1.20" = _56jz5lf0;
         "fabric-1.20.1" = _56jz5lf0;
         "fabric-1.20.2" = _56jz5lf0;
@@ -238,12 +244,13 @@ let
         "fabric-26.1" = _mi6Sru3G;
         "fabric-26.1.1" = _mi6Sru3G;
         "fabric-26.1.2" = _mi6Sru3G;
-        "fabric-26.2" = _sYggPA8Q;
-        "fabric-26.3" = _sYggPA8Q;
+        "fabric-26.2" = _LStlzssU;
+        "fabric-26.3" = _LStlzssU;
+        "fabric-26.4" = _LStlzssU;
         "pkg-1.0.0" = _66SrrJRm;
-        "pkg-1.0.1" = _sYggPA8Q;
+        "pkg-1.0.1" = _LStlzssU;
         "pkg-1.0.2" = _aRjshIJr;
-        "default" = _sYggPA8Q;
+        "default" = _LStlzssU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-mouse-sensitivity";

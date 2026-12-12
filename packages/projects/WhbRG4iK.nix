@@ -271,6 +271,36 @@ let
             "file" = "fallingleaves-2.0.8+26.3.jar";
             "hash" = "sha512-Q+U2saeg9kLhsPBw2C70Vyo5C1QwmK8300fqs7bAQIwf94qADK/CEbsFaOlHZGjWB/V/CKjEXqNJVVrqROBbfw==";
         };
+        _vBbOXiqt = {
+            "id" = "vBbOXiqt";
+            "file" = "fallingleaves-2.0.9+1.21.5.jar";
+            "hash" = "sha512-eF0WkJ0pEckDvaWcWPSIBTvrx9buzlWPuuVKc9eSyZCvNkTQHjgAf+qmdub8e3Yf+DLBj74Sj/l6EoiU8lQcxA==";
+        };
+        _imCuDbIn = {
+            "id" = "imCuDbIn";
+            "file" = "fallingleaves-2.0.9+1.21.11.jar";
+            "hash" = "sha512-S19yOOYrwLD0HsT8Duoz9LTE3LY6OeUJ7jf9X+8n0P7fqRNPQHLoBu8X8jkIhcgr0rpq9ArWLyRRl4NXmHT6LQ==";
+        };
+        _3wAdpgXr = {
+            "id" = "3wAdpgXr";
+            "file" = "fallingleaves-2.0.9+26.1.jar";
+            "hash" = "sha512-seZRdGok3ewSsFUYuiXSiYidjw3PM2ES91k8sbbyMGzRM6MkgpA6YP8t5A8j0gpIJshA+xI75q1BtyaLYJgTjw==";
+        };
+        _2mGKMscV = {
+            "id" = "2mGKMscV";
+            "file" = "fallingleaves-2.0.9+26.3.jar";
+            "hash" = "sha512-PsvZh/IeKP4tmn17kgP88IKA30SMyKk7EA4gRa81nh6O3I77PpwmtM/SmE3BPMypmCcPVeFMcqQO/IzJoeM24A==";
+        };
+        _mIFsev2F = {
+            "id" = "mIFsev2F";
+            "file" = "fallingleaves-2.0.9+26.4.jar";
+            "hash" = "sha512-Fxs2Hhkgjvr8pAondGKC77AJbrbNTkoA8cZP5RrIsaKDdWdUIHpC0jcBsJa1R5wuvQHKBZnz16PdJjA+avCe3A==";
+        };
+        _bhuMT2M8 = {
+            "id" = "bhuMT2M8";
+            "file" = "fallingleaves-2.0.9+1.21.9.jar";
+            "hash" = "sha512-7LVTqyVIAPnN2VSlX22ou5tligMFNejteAdpDQeiaj/95WfOjQfnsxSTMnYx7q17PWZn1+6nosuDhla0LX4xpw==";
+        };
     in {
         "Lz5UGUqe" = _Lz5UGUqe;
         "qBn758ZA" = _qBn758ZA;
@@ -326,6 +356,12 @@ let
         "GQZblC1k" = _GQZblC1k;
         "JYRSvzQW" = _JYRSvzQW;
         "5i0SxXxj" = _5i0SxXxj;
+        "vBbOXiqt" = _vBbOXiqt;
+        "imCuDbIn" = _imCuDbIn;
+        "3wAdpgXr" = _3wAdpgXr;
+        "2mGKMscV" = _2mGKMscV;
+        "mIFsev2F" = _mIFsev2F;
+        "bhuMT2M8" = _bhuMT2M8;
         "fabric-1.16" = _Lz5UGUqe;
         "fabric-1.16.2" = _qBn758ZA;
         "fabric-1.16.3" = _qBn758ZA;
@@ -354,18 +390,19 @@ let
         "fabric-1.21.2" = _TCCuyvLw;
         "fabric-1.21.3" = _TCCuyvLw;
         "fabric-1.21.4" = _TfbakxnW;
-        "fabric-1.21.5" = _Fee5709g;
-        "fabric-1.21.6" = _Fee5709g;
-        "fabric-1.21.7" = _Fee5709g;
-        "fabric-1.21.8" = _Fee5709g;
-        "fabric-1.21.9" = _otYjflTL;
-        "fabric-1.21.10" = _otYjflTL;
-        "fabric-1.21.11" = _U7hPBr6x;
-        "fabric-26.1" = _JYRSvzQW;
-        "fabric-26.1.1" = _JYRSvzQW;
-        "fabric-26.1.2" = _JYRSvzQW;
-        "fabric-26.2" = _JYRSvzQW;
-        "fabric-26.3" = _5i0SxXxj;
+        "fabric-1.21.5" = _vBbOXiqt;
+        "fabric-1.21.6" = _vBbOXiqt;
+        "fabric-1.21.7" = _vBbOXiqt;
+        "fabric-1.21.8" = _vBbOXiqt;
+        "fabric-1.21.9" = _bhuMT2M8;
+        "fabric-1.21.10" = _bhuMT2M8;
+        "fabric-1.21.11" = _imCuDbIn;
+        "fabric-26.1" = _3wAdpgXr;
+        "fabric-26.1.1" = _3wAdpgXr;
+        "fabric-26.1.2" = _3wAdpgXr;
+        "fabric-26.2" = _3wAdpgXr;
+        "fabric-26.3" = _2mGKMscV;
+        "fabric-26.4" = _mIFsev2F;
         "pkg-1.5.0" = _Lz5UGUqe;
         "pkg-1.6.0" = _qBn758ZA;
         "pkg-1.7.0" = _xQRdGvDT;
@@ -420,7 +457,13 @@ let
         "pkg-2.0.6+26.1" = _GQZblC1k;
         "pkg-2.0.7+26.1" = _JYRSvzQW;
         "pkg-2.0.8+26.3" = _5i0SxXxj;
-        "default" = _5i0SxXxj;
+        "pkg-2.0.9+1.21.5" = _vBbOXiqt;
+        "pkg-2.0.9+1.21.11" = _imCuDbIn;
+        "pkg-2.0.9+26.1" = _3wAdpgXr;
+        "pkg-2.0.9+26.3" = _2mGKMscV;
+        "pkg-2.0.9+26.4" = _mIFsev2F;
+        "pkg-2.0.9+1.21.9" = _bhuMT2M8;
+        "default" = _bhuMT2M8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fallingleaves";

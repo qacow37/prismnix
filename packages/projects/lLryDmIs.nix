@@ -61,6 +61,11 @@ let
             "file" = "TACZ-Refabricated-26.3-0.8.7-beta2+fabric26.3.jar";
             "hash" = "sha512-vQ0oDmMwuIFghwv9lCg5UiUdvODedm3dE3zRwjtqwtr0Nh5EHaD9WZty6KWAP5qe9lFgTbsC1AUqwOs/X04Gsg==";
         };
+        _aPiOQiFX = {
+            "id" = "aPiOQiFX";
+            "file" = "TACZ-Refabricated-0.8.7+fabric26.4.jar";
+            "hash" = "sha512-XSQMj+U5RMTQ++a4dPE9HCq8xAk2a4dEdZqrmoAUW2DSe/8d25w0VKw4pQ/hqs9cSxSs4gKP1KdIBRqyNAxMWw==";
+        };
     in {
         "G9k4Okqt" = _G9k4Okqt;
         "ACYWQtcy" = _ACYWQtcy;
@@ -74,8 +79,10 @@ let
         "LrPBPYx9" = _LrPBPYx9;
         "Kb2Gxnpn" = _Kb2Gxnpn;
         "xEbxf1SK" = _xEbxf1SK;
+        "aPiOQiFX" = _aPiOQiFX;
         "fabric-26.2" = _JGxXP0Ol;
         "fabric-26.3" = _xEbxf1SK;
+        "fabric-26.4" = _aPiOQiFX;
         "pkg-0.8.0+fabric26.2" = _G9k4Okqt;
         "pkg-0.8.1+fabric26.2" = _ACYWQtcy;
         "pkg-0.8.1-hotfix1+fabric26.2" = _d2bHlEFc;
@@ -88,7 +95,8 @@ let
         "pkg-0.8.6+fabric26.3" = _LrPBPYx9;
         "pkg-0.8.7-beta1+fabric26.3" = _Kb2Gxnpn;
         "pkg-0.8.7-beta2+fabric26.3" = _xEbxf1SK;
-        "default" = _xEbxf1SK;
+        "pkg-0.8.7+fabric26.4.fix2" = _aPiOQiFX;
+        "default" = _aPiOQiFX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-refabricated-unofficial-port";

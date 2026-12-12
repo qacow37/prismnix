@@ -131,6 +131,21 @@ let
             "file" = "packrule-menus-3.0.0+26.3.jar";
             "hash" = "sha512-iUX8L7x45UJe4X+07poYJxYZWS9H4/MgXiknGDhqDpjNIlpwSyZgxZyZn26hVhWo71Z6Rf0P4RKoLEajnnFcRw==";
         };
+        _aIdwZX0o = {
+            "id" = "aIdwZX0o";
+            "file" = "packrule-menus-3.0.1+26.1.jar";
+            "hash" = "sha512-f2KucaBYjJgqq03TsPp42hLB/V2fVJ29HaQCXBqBb2Ks1KorbxFQaXs1xa0gGv4Bt8EoWFdW3KKSDmLW7A9bOg==";
+        };
+        _CWd7Syct = {
+            "id" = "CWd7Syct";
+            "file" = "packrule-menus-3.0.1+26.2.jar";
+            "hash" = "sha512-dBbmXwsVKokTKn/j+C1pJh5NuESsO5CF5xnA/2tSIkwfjCP3Ky9DbLHnv4vK9pmEmwbdq0J75sLicnbhvXeR5A==";
+        };
+        _TuPO1AXb = {
+            "id" = "TuPO1AXb";
+            "file" = "packrule-menus-3.0.1+26.3.jar";
+            "hash" = "sha512-FY/S36ehtrPAwo10wR1hulp1YV8EEDD86q8J3bHA2YV1Ohn0P8ZumzaCWP7mMaIrZ5UYrYnmoeiDWCu5uuAJVg==";
+        };
     in {
         "TxfHuaj9" = _TxfHuaj9;
         "xo0Earo4" = _xo0Earo4;
@@ -158,6 +173,9 @@ let
         "GO9cVldX" = _GO9cVldX;
         "Dct8q0mH" = _Dct8q0mH;
         "yl4bsXMH" = _yl4bsXMH;
+        "aIdwZX0o" = _aIdwZX0o;
+        "CWd7Syct" = _CWd7Syct;
+        "TuPO1AXb" = _TuPO1AXb;
         "fabric-1.19.4" = _SpR7VjcV;
         "fabric-1.20" = _YsXaWKXD;
         "fabric-1.20.1" = _YsXaWKXD;
@@ -178,9 +196,12 @@ let
         "fabric-1.21.9" = _BLTfJ82S;
         "fabric-1.21.10" = _BLTfJ82S;
         "fabric-1.21.11" = _iQwHLLy2;
-        "fabric-26.1" = _GO9cVldX;
-        "fabric-26.2" = _Dct8q0mH;
-        "fabric-26.3" = _yl4bsXMH;
+        "fabric-26.1" = _aIdwZX0o;
+        "fabric-26.2" = _CWd7Syct;
+        "fabric-26.3" = _TuPO1AXb;
+        "fabric-26.1.2" = _aIdwZX0o;
+        "fabric-26.1.1" = _aIdwZX0o;
+        "fabric-26.4" = _TuPO1AXb;
         "pkg-1.0.0+1.19.4" = _TxfHuaj9;
         "pkg-1.0.1+1.19.4" = _xo0Earo4;
         "pkg-1.1.0+1.19.4" = _W55zFanf;
@@ -207,7 +228,10 @@ let
         "pkg-3.0.0+26.1" = _GO9cVldX;
         "pkg-v3.0.0+26.2" = _Dct8q0mH;
         "pkg-3.0.0+26.3" = _yl4bsXMH;
-        "default" = _yl4bsXMH;
+        "pkg-3.0.1+26.1" = _aIdwZX0o;
+        "pkg-3.0.1+26.2" = _CWd7Syct;
+        "pkg-3.0.1+26.3" = _TuPO1AXb;
+        "default" = _TuPO1AXb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packrule-menus";

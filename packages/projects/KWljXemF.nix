@@ -206,6 +206,16 @@ let
             "file" = "rbrctai-fabric-1.21.1-0.16.2-beta.jar";
             "hash" = "sha512-i24tGwAW6D/Z/BAeKRGcAKoy+df/0cD8fww/QDOOC/1m77VX4qKlBqpGHAea8ri2rDM99mrTtL3cUi6m/jLk6g==";
         };
+        _3KdyxABi = {
+            "id" = "3KdyxABi";
+            "file" = "rbrctai-neoforge-1.21.1-0.17.0-beta.jar";
+            "hash" = "sha512-oxLefiXZt/URbqYRVTdXB8WBkY/wNQhWvx4KNcgMh9qG71JrSW5VLTi5XhR4f3dYT2b7tumPGI3huCOjj+8sKQ==";
+        };
+        _3pNLpk8j = {
+            "id" = "3pNLpk8j";
+            "file" = "rbrctai-fabric-1.21.1-0.17.0-beta.jar";
+            "hash" = "sha512-Pojf3i3oXYkgLl7vKq8QDDzawTiTIs0cIImP60K70arI4i8kR3JVtAJglPom+YcfZwdpvT8IGRMkSUdJwqdW5Q==";
+        };
     in {
         "qR4xvHez" = _qR4xvHez;
         "XojEx8GM" = _XojEx8GM;
@@ -248,8 +258,10 @@ let
         "uH1gKTI8" = _uH1gKTI8;
         "P2wvmTwr" = _P2wvmTwr;
         "uIYkCTJB" = _uIYkCTJB;
-        "fabric-1.21.1" = _uIYkCTJB;
-        "neoforge-1.21.1" = _P2wvmTwr;
+        "3KdyxABi" = _3KdyxABi;
+        "3pNLpk8j" = _3pNLpk8j;
+        "fabric-1.21.1" = _3pNLpk8j;
+        "neoforge-1.21.1" = _3KdyxABi;
         "pkg-0.13.8-beta" = _gG4OPI9i;
         "pkg-0.13.9-beta" = _cwfI02Jw;
         "pkg-0.14.1-beta" = _1JZqSp18;
@@ -270,7 +282,8 @@ let
         "pkg-0.16.1-beta-hotfix" = _2FubwNtl;
         "pkg-0.16.1-beta-hotfix2" = _uH1gKTI8;
         "pkg-0.16.2-beta" = _uIYkCTJB;
-        "default" = _uIYkCTJB;
+        "pkg-0.17.0-beta" = _3pNLpk8j;
+        "default" = _3pNLpk8j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-recobbled-(advanced-trainer-ai)";

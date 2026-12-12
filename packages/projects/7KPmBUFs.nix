@@ -331,6 +331,11 @@ let
             "file" = "torosautomine-26.3+1.2.jar";
             "hash" = "sha512-hwklhpalCQSdGtDpLJGSLGend8pNGhE+Pq+4kiFDLEzQNUb/4kikwH16Vj56qbwTaF3us0Zg7o3iA2cSmcZiAQ==";
         };
+        _KjYoWH9o = {
+            "id" = "KjYoWH9o";
+            "file" = "torosautomine-26.4+1.0.jar";
+            "hash" = "sha512-azMVl9+esA+D8NOFO8GtcVApqh4TV2On/JMEFnQXzS/GHKbTTXZFXPX8xJ1Cd1QO53R95A09iMHhoCDhf0MWNw==";
+        };
     in {
         "n8WdCwBX" = _n8WdCwBX;
         "JTIm2o3m" = _JTIm2o3m;
@@ -398,6 +403,7 @@ let
         "73cww1fi" = _73cww1fi;
         "6bpmVucM" = _6bpmVucM;
         "hujIz28H" = _hujIz28H;
+        "KjYoWH9o" = _KjYoWH9o;
         "fabric-1.20.5" = _n8WdCwBX;
         "fabric-1.18.2" = _oPqfHtUa;
         "fabric-1.19.2" = _zrOuccVN;
@@ -420,6 +426,7 @@ let
         "fabric-26.1.2" = _73cww1fi;
         "fabric-26.2" = _6bpmVucM;
         "fabric-26.3" = _hujIz28H;
+        "fabric-26.4" = _KjYoWH9o;
         "pkg-1.0" = _IjFE1hUe;
         "pkg-1.1" = _gKowL517;
         "pkg-1.2" = _1FD13d2t;
@@ -448,7 +455,8 @@ let
         "pkg-26.1.2+1.3" = _73cww1fi;
         "pkg-26.2+1.2" = _6bpmVucM;
         "pkg-26.3+1.2" = _hujIz28H;
-        "default" = _hujIz28H;
+        "pkg-26.4+1.0" = _KjYoWH9o;
+        "default" = _KjYoWH9o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "toros-auto-mine";

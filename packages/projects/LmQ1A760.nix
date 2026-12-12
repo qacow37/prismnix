@@ -171,6 +171,16 @@ let
             "file" = "notalone-neoforge-26.3-1.2.0.jar";
             "hash" = "sha512-NyiSFy0fBkFGpxZAD4uTDXsXGg4K9K6qRK7IG1CWRBrOy2yVoXg6qAGiSLfMVVB8qsZG9aw5uwW7r7TR2QpRCA==";
         };
+        _MyuhaqeO = {
+            "id" = "MyuhaqeO";
+            "file" = "notalone-fabric-26.4-1.2.0.jar";
+            "hash" = "sha512-aR67IuEJ7xTrqwvBtSmw8etyswSXcuYBaiNo4XK9W5LZsuxb9z6GBZYbmZoyNeg4VFeZJO8N3Tu4O8zvUKgUqA==";
+        };
+        _6B2x76Q6 = {
+            "id" = "6B2x76Q6";
+            "file" = "notalone-neoforge-26.4-1.2.0.jar";
+            "hash" = "sha512-G90BCu7OhqOUiVmtNw9fBNOSYsqK3ntl3oToukA/4bK5pQOf0/jtykoqQIqqTMoooimQVrSvm7I62BWhhbyHtg==";
+        };
     in {
         "rfbE0FAt" = _rfbE0FAt;
         "TbruAHEc" = _TbruAHEc;
@@ -206,6 +216,8 @@ let
         "7gMEZdN7" = _7gMEZdN7;
         "1lf1m15u" = _1lf1m15u;
         "wo9vkqO1" = _wo9vkqO1;
+        "MyuhaqeO" = _MyuhaqeO;
+        "6B2x76Q6" = _6B2x76Q6;
         "fabric-1.21.1" = _rH2bSs8m;
         "fabric-1.21.11" = _brGOgEi3;
         "fabric-1.21.5" = _Q5NR5XpU;
@@ -214,6 +226,7 @@ let
         "fabric-26.1.2" = _LVBvdg5R;
         "fabric-26.2" = _xOMx0x8F;
         "fabric-26.3" = _1lf1m15u;
+        "fabric-26.4" = _MyuhaqeO;
         "neoforge-1.21.1" = _YWjmAGlg;
         "neoforge-1.21.11" = _o1pEwLbm;
         "neoforge-1.21.5" = _R4z5AUB0;
@@ -222,6 +235,7 @@ let
         "neoforge-26.1.2" = _qJaXT63C;
         "neoforge-26.2" = _7gMEZdN7;
         "neoforge-26.3" = _wo9vkqO1;
+        "neoforge-26.4" = _6B2x76Q6;
         "pkg-1.0.0" = _rfbE0FAt;
         "pkg-1.0.1" = _TbruAHEc;
         "pkg-1.0.2" = _m9oRSuea;
@@ -243,7 +257,9 @@ let
         "pkg-mc26.2-1.2.0-neoforge" = _7gMEZdN7;
         "pkg-mc26.3-1.2.0-fabric" = _1lf1m15u;
         "pkg-mc26.3-1.2.0-neoforge" = _wo9vkqO1;
-        "default" = _wo9vkqO1;
+        "pkg-mc26.4-1.2.0-fabric" = _MyuhaqeO;
+        "pkg-mc26.4-1.2.0-neoforge" = _6B2x76Q6;
+        "default" = _6B2x76Q6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "notalone";

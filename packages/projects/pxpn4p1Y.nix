@@ -76,6 +76,11 @@ let
             "file" = "Dark GUI Enhanced v4.3.zip";
             "hash" = "sha512-2vvwfZ+ZEZ3vYXY8mobQnXQ4YqbqQQCSArGChVWWmCgD3qdcSI0OCEgHvNH+QdmIx9uLd7CEkA66wtt7obTMKQ==";
         };
+        _6i76vHAt = {
+            "id" = "6i76vHAt";
+            "file" = "Dark GUI Enhanced v5.0.zip";
+            "hash" = "sha512-9zCpz/Sn82R3Ds4cGe61QPINSULd/hJ2+ZAk5uhQGYJDaIv2PvJWdATZD+38nabV7MbtKg8xvAzTkbxdi3BgxA==";
+        };
     in {
         "9vsiJDog" = _9vsiJDog;
         "4F9RorgI" = _4F9RorgI;
@@ -92,6 +97,7 @@ let
         "HPnB7tpf" = _HPnB7tpf;
         "DtBEYfgc" = _DtBEYfgc;
         "nq6ek5IK" = _nq6ek5IK;
+        "6i76vHAt" = _6i76vHAt;
         "minecraft-1.21" = _9vsiJDog;
         "minecraft-1.21.1" = _9vsiJDog;
         "minecraft-1.21.4" = _vBkmUZI7;
@@ -104,6 +110,7 @@ let
         "minecraft-26.1.2" = _SO4zPv2W;
         "minecraft-26.2" = _nq6ek5IK;
         "minecraft-26.3" = _nq6ek5IK;
+        "minecraft-26.4" = _6i76vHAt;
         "pkg-1.0" = _9vsiJDog;
         "pkg-2.0" = _4F9RorgI;
         "pkg-2.0c" = _vBkmUZI7;
@@ -118,7 +125,8 @@ let
         "pkg-4.1" = _HPnB7tpf;
         "pkg-4.2" = _DtBEYfgc;
         "pkg-4.3" = _nq6ek5IK;
-        "default" = _nq6ek5IK;
+        "pkg-5.0" = _6i76vHAt;
+        "default" = _6i76vHAt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dark-gui-enhanced";

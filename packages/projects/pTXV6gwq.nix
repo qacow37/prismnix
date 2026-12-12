@@ -1976,6 +1976,16 @@ let
             "file" = "easy_mob_spawn_control-1.8.0.jar";
             "hash" = "sha512-ZpSJbQMowwMQ5gh9vvG30Lgcn7/uhTjg1SxALroD/sz9D4XR6S1HjzwcQ7k2JD9dVqsZB1Y06jlqBJmi0T5z0g==";
         };
+        _y6oVGwkC = {
+            "id" = "y6oVGwkC";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-9G+5nKfUtx7HIgx4AfwDA5OxrgT82Oi5jwLCt9ivQpf2ygO78DZLccTxjxd7szye8g550CD0ABlElfGO/nFekQ==";
+        };
+        _fAsezVcg = {
+            "id" = "fAsezVcg";
+            "file" = "easy_mob_spawn_control-1.8.0.jar";
+            "hash" = "sha512-W+hgNX8bDqkiIVCDL0nHAjfxOHBXBFiiXbqPGM0zjOBPs0UJS7pssKr5sKQT4PpRd4EMQxfS9NMlWrTe08YXPw==";
+        };
     in {
         "f5em2Lr6" = _f5em2Lr6;
         "S6YXclM6" = _S6YXclM6;
@@ -2372,6 +2382,8 @@ let
         "aqfxS0oL" = _aqfxS0oL;
         "iR8vuTCi" = _iR8vuTCi;
         "yAzWxCcL" = _yAzWxCcL;
+        "y6oVGwkC" = _y6oVGwkC;
+        "fAsezVcg" = _fAsezVcg;
         "forge-1.20.1" = _xDhfXAqk;
         "forge-1.19.2" = _eTH97Zun;
         "neoforge-1.21.1" = _CWzQlFgT;
@@ -2383,6 +2395,7 @@ let
         "neoforge-26.1.2" = _aQrrT0wa;
         "neoforge-1.21.4" = _nzDvKw8w;
         "neoforge-1.21.8" = _iR8vuTCi;
+        "neoforge-26.4" = _fAsezVcg;
         "fabric-1.21.11" = _M5xWCDVg;
         "fabric-26.1" = _32OdKAup;
         "fabric-26.1.1" = _32OdKAup;
@@ -2393,6 +2406,7 @@ let
         "fabric-26.3" = _oHExoYhk;
         "fabric-1.21.4" = _D6HljgJ3;
         "fabric-1.21.8" = _aqfxS0oL;
+        "fabric-26.4" = _y6oVGwkC;
         "pkg-1.0.0" = _f5em2Lr6;
         "pkg-1.0.1" = _S6YXclM6;
         "pkg-1.0.2" = _Ocl0e495;
@@ -2468,8 +2482,8 @@ let
         "pkg-1.7.7" = _37d958n6;
         "pkg-1.7.8" = _VtK82i8L;
         "pkg-1.7.9" = _vyDX8iBB;
-        "pkg-1.8.0" = _yAzWxCcL;
-        "default" = _yAzWxCcL;
+        "pkg-1.8.0" = _fAsezVcg;
+        "default" = _fAsezVcg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-mob-spawn-control";

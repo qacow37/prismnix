@@ -156,6 +156,26 @@ let
             "file" = "per-player-starter-shulker-2.2.1.jar";
             "hash" = "sha512-/Ei+S42QjMk1xb1PxoPI7pLDfNqHt0lNQrd1Ik4M+7B4Q6U8MU+b//QJQZuzTMxA6oi11+W+mh8QAyceASi4ng==";
         };
+        _Z52MqLhv = {
+            "id" = "Z52MqLhv";
+            "file" = "Per Player Starter Bundle.zip";
+            "hash" = "sha512-o1Alrk1HGq3z+Z4lAOBUAccWsPPekxxtR95tg5Sas7fjEFGDYVjx419q2/e3auMH7x19Jfpd5nCu2H3FdHYQGA==";
+        };
+        _iMDAnJSQ = {
+            "id" = "iMDAnJSQ";
+            "file" = "per-player-starter-shulker-2.3.jar";
+            "hash" = "sha512-/6+6ujeeJk5mVaRGBAjqGxJFDDmNKk4GdBAaGO/qQS42ZT+AeF1ltUcD6j+iT2itNgy6Sa9PKY4/oqgRA1nDDw==";
+        };
+        _1jFfHa3p = {
+            "id" = "1jFfHa3p";
+            "file" = "Per Player Starter Bundle.zip";
+            "hash" = "sha512-cMdqalNcYVB3unHivS5p21lSYuK92qIZrcW6QGZ4YmBZcgQZMx47xAHSIWz3twat4zugLQrN+R5XWwZJhsmgiQ==";
+        };
+        _LdBumqMq = {
+            "id" = "LdBumqMq";
+            "file" = "per-player-starter-shulker-2.3.jar";
+            "hash" = "sha512-vJGw8HOMexDD98XCca3E4R+/TNY9xPFyt7AQex+JWxOcn9KbYHJT343c8h86tf3UVjHHpOB8Z5ac1YZqI+7C0g==";
+        };
     in {
         "A4noEKxC" = _A4noEKxC;
         "9papG6vx" = _9papG6vx;
@@ -188,7 +208,11 @@ let
         "HqB7zqnQ" = _HqB7zqnQ;
         "pJCeYG7X" = _pJCeYG7X;
         "T0UIiqv0" = _T0UIiqv0;
-        "datapack-1.21" = _A4noEKxC;
+        "Z52MqLhv" = _Z52MqLhv;
+        "iMDAnJSQ" = _iMDAnJSQ;
+        "1jFfHa3p" = _1jFfHa3p;
+        "LdBumqMq" = _LdBumqMq;
+        "datapack-1.21" = _1jFfHa3p;
         "datapack-1.21.3" = _9papG6vx;
         "datapack-1.21.4" = _8VyX5x1h;
         "datapack-1.20.1" = _4SHfnIbU;
@@ -202,6 +226,8 @@ let
         "datapack-26.1" = _MPR1RRgf;
         "datapack-26.2" = _wpLL1sxr;
         "datapack-26.3" = _pJCeYG7X;
+        "datapack-26.4" = _Z52MqLhv;
+        "datapack-1.21.1" = _1jFfHa3p;
         "fabric-1.21.4" = _9PwX3tZM;
         "fabric-1.20.1" = _3BidqQja;
         "fabric-1.21.5" = _xTRDIdB9;
@@ -211,10 +237,12 @@ let
         "fabric-1.21.9" = _K3Mkgm2U;
         "fabric-1.21.10" = _DZz0aLDg;
         "fabric-1.21.11" = _DT6oETmX;
-        "fabric-1.21.1" = _Xpfk29Mo;
+        "fabric-1.21.1" = _LdBumqMq;
         "fabric-26.1" = _okW3FJbH;
         "fabric-26.2" = _RDka9ZrT;
         "fabric-26.3" = _T0UIiqv0;
+        "fabric-26.4" = _iMDAnJSQ;
+        "fabric-1.21" = _LdBumqMq;
         "forge-1.21.4" = _9PwX3tZM;
         "forge-1.20.1" = _3BidqQja;
         "forge-1.21.5" = _xTRDIdB9;
@@ -224,17 +252,24 @@ let
         "forge-1.21.9" = _K3Mkgm2U;
         "forge-1.21.10" = _DZz0aLDg;
         "forge-1.21.11" = _DT6oETmX;
-        "forge-1.21.1" = _Xpfk29Mo;
+        "forge-1.21.1" = _LdBumqMq;
         "forge-26.1" = _okW3FJbH;
         "forge-26.2" = _RDka9ZrT;
         "forge-26.3" = _T0UIiqv0;
+        "forge-26.4" = _iMDAnJSQ;
+        "forge-1.21" = _LdBumqMq;
         "neoforge-1.21.11" = _DT6oETmX;
-        "neoforge-1.21.1" = _Xpfk29Mo;
+        "neoforge-1.21.1" = _LdBumqMq;
         "neoforge-26.1" = _okW3FJbH;
         "neoforge-26.2" = _RDka9ZrT;
         "neoforge-26.3" = _T0UIiqv0;
+        "neoforge-26.4" = _iMDAnJSQ;
+        "neoforge-1.21" = _LdBumqMq;
         "quilt-26.2" = _RDka9ZrT;
         "quilt-26.3" = _T0UIiqv0;
+        "quilt-26.4" = _iMDAnJSQ;
+        "quilt-1.21" = _LdBumqMq;
+        "quilt-1.21.1" = _LdBumqMq;
         "pkg-1.1" = _A4noEKxC;
         "pkg-1.3" = _9papG6vx;
         "pkg-1.4" = _xTRDIdB9;
@@ -252,7 +287,9 @@ let
         "pkg-2.2+mod" = _HqB7zqnQ;
         "pkg-2.2.1" = _pJCeYG7X;
         "pkg-2.2.1+mod" = _T0UIiqv0;
-        "default" = _T0UIiqv0;
+        "pkg-2.3" = _1jFfHa3p;
+        "pkg-2.3+mod" = _LdBumqMq;
+        "default" = _LdBumqMq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "per-player-starter-shulker";

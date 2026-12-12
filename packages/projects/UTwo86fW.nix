@@ -26,26 +26,34 @@ let
             "file" = "Cherry Blossom Iron Golem.zip";
             "hash" = "sha512-TY6khCuNfiURz4zt/KuF+0iJV5UoSypTEJhtr6KWEjZALV3m7RXAfebGMojOmg5790GMto6fF2Qsi+FDIApn/A==";
         };
+        _gC1NXiYV = {
+            "id" = "gC1NXiYV";
+            "file" = "Cherry Blossom Iron Golem.zip";
+            "hash" = "sha512-+y8Yh3HvW30cTWti+lB9kNvIutGQn0UheiM8GIrv7AICUBlYKtLEffZtNvm+Z9WhsVQtjDOsyBzEISxuMxzLOQ==";
+        };
     in {
         "rTB32Zsl" = _rTB32Zsl;
         "kXb1882x" = _kXb1882x;
         "NdXBgy0v" = _NdXBgy0v;
         "9yTrg0DM" = _9yTrg0DM;
         "Hf9BjQbL" = _Hf9BjQbL;
-        "minecraft-1.21.9" = _Hf9BjQbL;
-        "minecraft-1.21.10" = _Hf9BjQbL;
-        "minecraft-1.21.11" = _Hf9BjQbL;
-        "minecraft-26.1" = _Hf9BjQbL;
-        "minecraft-26.1.1" = _Hf9BjQbL;
-        "minecraft-26.1.2" = _Hf9BjQbL;
-        "minecraft-26.2" = _Hf9BjQbL;
-        "minecraft-26.3" = _Hf9BjQbL;
+        "gC1NXiYV" = _gC1NXiYV;
+        "minecraft-1.21.9" = _gC1NXiYV;
+        "minecraft-1.21.10" = _gC1NXiYV;
+        "minecraft-1.21.11" = _gC1NXiYV;
+        "minecraft-26.1" = _gC1NXiYV;
+        "minecraft-26.1.1" = _gC1NXiYV;
+        "minecraft-26.1.2" = _gC1NXiYV;
+        "minecraft-26.2" = _gC1NXiYV;
+        "minecraft-26.3" = _gC1NXiYV;
+        "minecraft-26.4" = _gC1NXiYV;
         "pkg-1.0" = _rTB32Zsl;
         "pkg-1.1" = _kXb1882x;
         "pkg-1.2" = _NdXBgy0v;
         "pkg-1.3" = _9yTrg0DM;
         "pkg-1.3.1" = _Hf9BjQbL;
-        "default" = _Hf9BjQbL;
+        "pkg-1.5" = _gC1NXiYV;
+        "default" = _gC1NXiYV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cherry-blossom-iron-golem";

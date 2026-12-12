@@ -31,6 +31,11 @@ let
             "file" = "whostoppedthemusic-1.3.0.jar";
             "hash" = "sha512-X/fD6N2AdCfxm4bgtFKcbnH07XTbiq/IN7ojGMvGi4t1fSmRwSpEPnQKbRZI7TsxKB2oEVgF1kwtyI2bqmFhSQ==";
         };
+        _cTQOy4ME = {
+            "id" = "cTQOy4ME";
+            "file" = "whostoppedthemusic-1.3.1.jar";
+            "hash" = "sha512-UMO6Wx9+KiinHMGX5oqOFizpt1qLIIcowU1E64ZTlYM/jjyFguMu8+f4yREQHskkslArxKp3iujsck6tgb4d/w==";
+        };
     in {
         "QHN2vc9e" = _QHN2vc9e;
         "B9FywhnW" = _B9FywhnW;
@@ -38,6 +43,7 @@ let
         "MEQVMOQ0" = _MEQVMOQ0;
         "HgYTuuSA" = _HgYTuuSA;
         "jbaVwhLC" = _jbaVwhLC;
+        "cTQOy4ME" = _cTQOy4ME;
         "fabric-1.21" = _QHN2vc9e;
         "fabric-1.21.1" = _QHN2vc9e;
         "fabric-1.21.2" = _QHN2vc9e;
@@ -50,11 +56,12 @@ let
         "fabric-1.21.9" = _QHN2vc9e;
         "fabric-1.21.10" = _QHN2vc9e;
         "fabric-1.21.11" = _QHN2vc9e;
-        "fabric-26.1.2" = _jbaVwhLC;
-        "fabric-26.2" = _jbaVwhLC;
-        "fabric-26.3" = _jbaVwhLC;
-        "fabric-26.1" = _jbaVwhLC;
-        "fabric-26.1.1" = _jbaVwhLC;
+        "fabric-26.1.2" = _cTQOy4ME;
+        "fabric-26.2" = _cTQOy4ME;
+        "fabric-26.3" = _cTQOy4ME;
+        "fabric-26.1" = _cTQOy4ME;
+        "fabric-26.1.1" = _cTQOy4ME;
+        "fabric-26.4" = _cTQOy4ME;
         "neoforge-1.21" = _QHN2vc9e;
         "neoforge-1.21.1" = _QHN2vc9e;
         "neoforge-1.21.2" = _QHN2vc9e;
@@ -67,18 +74,20 @@ let
         "neoforge-1.21.9" = _QHN2vc9e;
         "neoforge-1.21.10" = _QHN2vc9e;
         "neoforge-1.21.11" = _QHN2vc9e;
-        "neoforge-26.1" = _jbaVwhLC;
-        "neoforge-26.3" = _jbaVwhLC;
-        "neoforge-26.2" = _jbaVwhLC;
-        "neoforge-26.1.2" = _jbaVwhLC;
-        "neoforge-26.1.1" = _jbaVwhLC;
+        "neoforge-26.1" = _cTQOy4ME;
+        "neoforge-26.3" = _cTQOy4ME;
+        "neoforge-26.2" = _cTQOy4ME;
+        "neoforge-26.1.2" = _cTQOy4ME;
+        "neoforge-26.1.1" = _cTQOy4ME;
+        "neoforge-26.4" = _cTQOy4ME;
         "pkg-1.0.0" = _QHN2vc9e;
         "pkg-1.1.1" = _B9FywhnW;
         "pkg-1.1.2" = _3KTSeAhl;
         "pkg-1.1.3" = _MEQVMOQ0;
         "pkg-1.2.0" = _HgYTuuSA;
         "pkg-1.3.0" = _jbaVwhLC;
-        "default" = _jbaVwhLC;
+        "pkg-1.3.1" = _cTQOy4ME;
+        "default" = _cTQOy4ME;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "whostoppedthemusic";

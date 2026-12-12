@@ -171,6 +171,11 @@ let
             "file" = "compactf3plus-1.2.5-neoforge-26.x.jar";
             "hash" = "sha512-hcrSl+V8/STklafufUDyMOvKZLZMq99MNYBiFQO9YkAoYS5rvg9e1yS0ZuxVwmlsIuIsFA+qQbo3NdLPz6s/ug==";
         };
+        _pc6l6isQ = {
+            "id" = "pc6l6isQ";
+            "file" = "compactf3plus-1.2.6-neoforge-1.21.1.jar";
+            "hash" = "sha512-QF4ugqtYkEWnHdFRLbJxPYAdGOw9Of3ioHmFO+l8Z5bIEeebV2RqLfio4wboDVeQODFm/NI3yqCZpJ9lGzjLwQ==";
+        };
     in {
         "sfET0Zv9" = _sfET0Zv9;
         "KGdyMhv8" = _KGdyMhv8;
@@ -206,7 +211,8 @@ let
         "nXTeUPlW" = _nXTeUPlW;
         "cG4CetWB" = _cG4CetWB;
         "SQ61p4H1" = _SQ61p4H1;
-        "neoforge-1.21.1" = _756OcHe6;
+        "pc6l6isQ" = _pc6l6isQ;
+        "neoforge-1.21.1" = _pc6l6isQ;
         "neoforge-1.21.2" = _5YfxQcL7;
         "neoforge-1.21.3" = _5YfxQcL7;
         "neoforge-1.21.4" = _5YfxQcL7;
@@ -292,7 +298,8 @@ let
         "pkg-1.2.5-1.21.1-fabric" = _nXTeUPlW;
         "pkg-1.2.5-26.x-fabric" = _cG4CetWB;
         "pkg-1.2.5-26.x-neoforge" = _SQ61p4H1;
-        "default" = _SQ61p4H1;
+        "pkg-1.2.6-1.21.1-neoforge" = _pc6l6isQ;
+        "default" = _pc6l6isQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "compact-f3-plus";

@@ -51,6 +51,11 @@ let
             "file" = "xpgui-1.1+mc26.3-fabric.jar";
             "hash" = "sha512-oSrWi1+4G9Ch2boEaY/r/6XEU94UfPp6/CbAYjGYWvabMQ17eQyEirmlaNlwQucfNKqOJ/4Xkbeg+fRk+MAEHA==";
         };
+        _3vEdVack = {
+            "id" = "3vEdVack";
+            "file" = "xpgui-1.2+mc26.3-fabric.jar";
+            "hash" = "sha512-iQJgN/Ad2iBEsaNDI55YFvvzVjSFpaUW9RhrqfsDRiKFXNuIXdb50XN/RMCWBeAglPAxvK6nR2IFlLv5ev5Xsw==";
+        };
     in {
         "cq02yGN6" = _cq02yGN6;
         "c4wY9Eaj" = _c4wY9Eaj;
@@ -62,6 +67,7 @@ let
         "tQSUCMWR" = _tQSUCMWR;
         "D4PK2AlU" = _D4PK2AlU;
         "kgS4GxmE" = _kgS4GxmE;
+        "3vEdVack" = _3vEdVack;
         "fabric-1.20.5" = _cq02yGN6;
         "fabric-1.20.6" = _cq02yGN6;
         "fabric-1.20.1" = _c4wY9Eaj;
@@ -72,7 +78,7 @@ let
         "fabric-26.1" = _Dt4GNqcV;
         "fabric-26.1.1" = _Dt4GNqcV;
         "fabric-26.2" = _tQSUCMWR;
-        "fabric-26.3" = _kgS4GxmE;
+        "fabric-26.3" = _3vEdVack;
         "neoforge-26.2" = _D4PK2AlU;
         "neoforge-26.3" = _D4PK2AlU;
         "pkg-1.0.1" = _Dt4GNqcV;
@@ -80,7 +86,8 @@ let
         "pkg-1.0.2" = _tQSUCMWR;
         "pkg-1.0.2+mc26.3-neoforge" = _D4PK2AlU;
         "pkg-1.1+mc26.3-fabric" = _kgS4GxmE;
-        "default" = _kgS4GxmE;
+        "pkg-1.2+mc26.3-fabric" = _3vEdVack;
+        "default" = _3vEdVack;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xpgui";

@@ -276,6 +276,11 @@ let
             "file" = "onlyzoom-1.2.3-[1.8.9-1.12.2]-forge.jar";
             "hash" = "sha512-rOpX7NwfQpapRC0bnj3YUgyINowNIaI1y4VPOoHK6CULOGeWp2hGiXK7L1FhwGWhOO/rzdjulPAmh4djjCBJGQ==";
         };
+        _hm1PGnq4 = {
+            "id" = "hm1PGnq4";
+            "file" = "onlyzoom-1.2.4-[26.3-26.4]-neoforge.jar";
+            "hash" = "sha512-x4rCaRnstIntanPunSwuR4IYrDZDCKHiQNB7zcq5TB8jcijCBBs4AsKf2IHlqKsS/mm0q7GEVmtXvaUSuuPuPQ==";
+        };
     in {
         "XzHVJ1Ua" = _XzHVJ1Ua;
         "jQ9MNy9O" = _jQ9MNy9O;
@@ -332,6 +337,7 @@ let
         "hi3sZcxf" = _hi3sZcxf;
         "XIQDPago" = _XIQDPago;
         "1monBFDj" = _1monBFDj;
+        "hm1PGnq4" = _hm1PGnq4;
         "forge-1.14.4" = _PQWBHPBm;
         "forge-1.15" = _PQWBHPBm;
         "forge-1.15.1" = _PQWBHPBm;
@@ -1099,14 +1105,16 @@ let
         "neoforge-26.1.1" = _Xug55MXh;
         "neoforge-26.1.2" = _Xug55MXh;
         "neoforge-26.2" = _Xug55MXh;
-        "neoforge-26.3" = _Qzdp4c6X;
+        "neoforge-26.3" = _hm1PGnq4;
+        "neoforge-26.4" = _hm1PGnq4;
         "pkg-1.0" = _QzRAeSU3;
         "pkg-1.1" = _Acv20oxs;
         "pkg-1.2" = _gCy9avsi;
         "pkg-1.2.1" = _Qzdp4c6X;
         "pkg-1.2.2" = _hi3sZcxf;
         "pkg-1.2.3" = _1monBFDj;
-        "default" = _1monBFDj;
+        "pkg-1.2.4" = _hm1PGnq4;
+        "default" = _hm1PGnq4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "onlyzoom";

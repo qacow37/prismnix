@@ -216,6 +216,26 @@ let
             "file" = "confirmdisconnect-1.1.9+1.8.9-fabric.jar";
             "hash" = "sha512-KaHPcv8v1BKonSZEd+jtRCV86rWNwlmB9Fk9rae7KNuaM5RMPW2DXRENMEEGVdqHoNpxT2IG78rjIvEF1c27FA==";
         };
+        _FMaUhCfq = {
+            "id" = "FMaUhCfq";
+            "file" = "confirmdisconnect-1.1.10+26.1-fabric.jar";
+            "hash" = "sha512-hcDv7TCLrrgjlL540FQTAmMGWraSQKR9XI7sOCQ6MeIdWgF8v02enkRxruLcqYLEzpHJXMIcZ56Xr5SWPMijzg==";
+        };
+        _Y6aBQEPp = {
+            "id" = "Y6aBQEPp";
+            "file" = "confirmdisconnect-1.1.10+26.2-fabric.jar";
+            "hash" = "sha512-eoNvgz2WM+ark0wAvR6fkICsa3GXu6Qv2iSZrrGX9Inf6Qu8wkx/2remunecIvxpCIcJXJJJSr+Fe0soA2qdKg==";
+        };
+        _Y7dH9YN1 = {
+            "id" = "Y7dH9YN1";
+            "file" = "confirmdisconnect-1.1.10+26.3-fabric.jar";
+            "hash" = "sha512-Pyw8F0nvngIXfAeKv96SGqUtzPxoJVhXFxe87cgiWVE4RIlzRkrUaUzBzeeaRc2tlzSK6XddXS2Gd1Id2bJjzQ==";
+        };
+        _ihbqT7eG = {
+            "id" = "ihbqT7eG";
+            "file" = "confirmdisconnect-1.1.10+26.4-fabric.jar";
+            "hash" = "sha512-Uv6NjXsO8sixgNWJkPbmkeZJ+ysT3RP1/u5TydFpHpFeKMiCiZDU+IbdVkfmAuPAIOdMl19us3NBvHTM9FdkkQ==";
+        };
     in {
         "poKbQWEH" = _poKbQWEH;
         "y9l8GlcH" = _y9l8GlcH;
@@ -260,6 +280,10 @@ let
         "sNOlI9Yl" = _sNOlI9Yl;
         "n54Q2c1y" = _n54Q2c1y;
         "FcHLLU4p" = _FcHLLU4p;
+        "FMaUhCfq" = _FMaUhCfq;
+        "Y6aBQEPp" = _Y6aBQEPp;
+        "Y7dH9YN1" = _Y7dH9YN1;
+        "ihbqT7eG" = _ihbqT7eG;
         "neoforge-1.21.4" = _XgCgQix8;
         "neoforge-1.21.5" = _XgCgQix8;
         "neoforge-1.21.6" = _wJlrppqq;
@@ -283,11 +307,12 @@ let
         "fabric-1.21.8" = _8YnsJSaj;
         "fabric-1.21.10" = _nnX0WSow;
         "fabric-1.21.11" = _nnX0WSow;
-        "fabric-26.1" = _oFUKTFxZ;
-        "fabric-26.1.1" = _oFUKTFxZ;
-        "fabric-26.1.2" = _oFUKTFxZ;
-        "fabric-26.2" = _sNOlI9Yl;
-        "fabric-26.3" = _n54Q2c1y;
+        "fabric-26.1" = _FMaUhCfq;
+        "fabric-26.1.1" = _FMaUhCfq;
+        "fabric-26.1.2" = _FMaUhCfq;
+        "fabric-26.2" = _Y6aBQEPp;
+        "fabric-26.3" = _Y7dH9YN1;
+        "fabric-26.4" = _ihbqT7eG;
         "ornithe-1.8.9" = _FcHLLU4p;
         "pkg-1.0.0" = _y9l8GlcH;
         "pkg-1.0.1" = _whCcV6UJ;
@@ -302,7 +327,8 @@ let
         "pkg-1.1.7" = _Ntvitw7A;
         "pkg-1.1.8" = _kZPJxCMz;
         "pkg-1.1.9" = _FcHLLU4p;
-        "default" = _FcHLLU4p;
+        "pkg-1.1.10" = _ihbqT7eG;
+        "default" = _ihbqT7eG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "confirm-disconnect";

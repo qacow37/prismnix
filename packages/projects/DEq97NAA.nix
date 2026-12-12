@@ -451,6 +451,21 @@ let
             "file" = "infinity-cave-0.92-neoforge.jar";
             "hash" = "sha512-gWwnj/SZTBox0RTZQ88uQd4auGBIzVbMAdaObDC01lmXnJGY17LC/zAgsUOZyg2RiH7TLEQB4LHUPl19GEJNhw==";
         };
+        _L9o7T6IL = {
+            "id" = "L9o7T6IL";
+            "file" = "infinity-cave-0.93.zip";
+            "hash" = "sha512-ehtw2h/NGxWhD1RGGsunLpm7VE1jNGFbd2TMtlYLNONn7dcp+dXAuobCa1ch/aRE8dj8FxH66cO9W0a4CQYddA==";
+        };
+        _WIc6ieDs = {
+            "id" = "WIc6ieDs";
+            "file" = "infinity-cave-0.93-fabric.jar";
+            "hash" = "sha512-tMKTMJEpyJZp+np2f36j5Zxyl/B3ws0jFLthsEZj5A1k2Che1XpfAxzhmNEvJdSFN5BEiocdR28svNTppS1jIQ==";
+        };
+        _hwWAvuw5 = {
+            "id" = "hwWAvuw5";
+            "file" = "infinity_cave-0.93-neoforge.jar";
+            "hash" = "sha512-5D25tC308RNfcRfkdkhp/EKkuV28baaYLYU9oAu8lubGKBJkWfrHSSyTl0yhl2/FOee0KjjTxrtpJA4B3XCcKw==";
+        };
     in {
         "aEmqvKBT" = _aEmqvKBT;
         "bGQrsaAM" = _bGQrsaAM;
@@ -542,6 +557,9 @@ let
         "BmUcgOYH" = _BmUcgOYH;
         "JfWqMWQT" = _JfWqMWQT;
         "By3LtoHn" = _By3LtoHn;
+        "L9o7T6IL" = _L9o7T6IL;
+        "WIc6ieDs" = _WIc6ieDs;
+        "hwWAvuw5" = _hwWAvuw5;
         "fabric-1.20.2" = _nBxoemwa;
         "fabric-1.20.3" = _nBxoemwa;
         "fabric-1.20.4" = _nBxoemwa;
@@ -560,6 +578,7 @@ let
         "fabric-1.21.11" = _YZmbXtlW;
         "fabric-26.1.2" = _Mvhdb2rm;
         "fabric-26.2" = _JfWqMWQT;
+        "fabric-26.3" = _WIc6ieDs;
         "forge-1.20.2" = _In1Np0qF;
         "forge-1.20.3" = _In1Np0qF;
         "forge-1.20.4" = _In1Np0qF;
@@ -586,6 +605,7 @@ let
         "datapack-1.21.11" = _SG5m7xDq;
         "datapack-26.1.2" = _bfcURQJu;
         "datapack-26.2" = _BmUcgOYH;
+        "datapack-26.3" = _L9o7T6IL;
         "neoforge-1.20.2" = _sVNkitX0;
         "neoforge-1.20.3" = _sVNkitX0;
         "neoforge-1.20.4" = _sVNkitX0;
@@ -601,6 +621,7 @@ let
         "neoforge-1.21.11" = _m4XH5wuk;
         "neoforge-26.1.2" = _cQu1liPX;
         "neoforge-26.2" = _By3LtoHn;
+        "neoforge-26.3" = _hwWAvuw5;
         "pkg-0.1" = _bGQrsaAM;
         "pkg-0.11" = _20ZV87hw;
         "pkg-0.2" = _AEMUwMCT;
@@ -631,7 +652,8 @@ let
         "pkg-0.9" = _bfcURQJu;
         "pkg-0.91" = _IdRYsMDb;
         "pkg-0.92" = _By3LtoHn;
-        "default" = _By3LtoHn;
+        "pkg-0.93" = _hwWAvuw5;
+        "default" = _hwWAvuw5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "infinity-cave";

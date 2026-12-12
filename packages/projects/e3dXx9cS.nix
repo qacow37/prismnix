@@ -66,6 +66,11 @@ let
             "file" = "LoomRemastered-2.1.1-1.26.3.jar";
             "hash" = "sha512-qy+3Kkdq+3+/b9Yl2BveYgfsgBhYdf7IuugDkwGhKPLqywVbqsbdHASok0ojO4ukswcMRYB1msaMUsnDyCtkEg==";
         };
+        _zYh9bPQG = {
+            "id" = "zYh9bPQG";
+            "file" = "LoomRemastered-2.1.1-1.26.4.jar";
+            "hash" = "sha512-PKDo6z8qmoOfxPC4oeUywisD+TWzUerqLdQuGQ2qk9L1VTsyc33WkKO0OboWCg2LNPOYeRu5MGBhomSSvi5Q6w==";
+        };
     in {
         "yTPa4Urx" = _yTPa4Urx;
         "B5Bq0PgF" = _B5Bq0PgF;
@@ -80,6 +85,7 @@ let
         "pzqNhtP3" = _pzqNhtP3;
         "MHTFbUwy" = _MHTFbUwy;
         "IxEOTRjD" = _IxEOTRjD;
+        "zYh9bPQG" = _zYh9bPQG;
         "fabric-1.20" = _MX2VUl01;
         "fabric-1.20.1" = _MX2VUl01;
         "fabric-1.20.2" = _QTQEChPS;
@@ -104,6 +110,7 @@ let
         "fabric-26.1.2" = _pzqNhtP3;
         "fabric-26.2" = _MHTFbUwy;
         "fabric-26.3" = _IxEOTRjD;
+        "fabric-26.4" = _zYh9bPQG;
         "pkg-1.0.0-1.20" = _yTPa4Urx;
         "pkg-1.0.0-1.20.2" = _B5Bq0PgF;
         "pkg-1.0.0-1.20.5" = _EBEAxPQY;
@@ -117,7 +124,8 @@ let
         "pkg-2.0.0-1.26.1" = _pzqNhtP3;
         "pkg-2.1.0-1.26.2" = _MHTFbUwy;
         "pkg-2.1.1-1.26.3" = _IxEOTRjD;
-        "default" = _IxEOTRjD;
+        "pkg-2.1.1-1.26.4" = _zYh9bPQG;
+        "default" = _zYh9bPQG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "loom-gui-remastered";

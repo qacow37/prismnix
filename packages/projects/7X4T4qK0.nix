@@ -2611,6 +2611,46 @@ let
             "file" = "angelblock-26.3-3.15.0.jar";
             "hash" = "sha512-7rZTqCLmX1Fwyd0/rq5gYMRsnrXRgIlXXlk5SPhuDs+1cmHfDj6srdHPOmwzo9oIGwDwQi2tezsSUxEKU9GZ3g==";
         };
+        _5DRfHN1K = {
+            "id" = "5DRfHN1K";
+            "file" = "angelblock-1.21.1-3.15.1.jar";
+            "hash" = "sha512-An0vvGH86E19BsRLz042CPEmWf24i/sKrsgk/s+q1y5D66nwE0L1ZlJirrn1YC1JbNZbv0tUknyOR1Hc1HHsVQ==";
+        };
+        _TfemE6It = {
+            "id" = "TfemE6It";
+            "file" = "angelblock-1.21.11-3.15.1.jar";
+            "hash" = "sha512-S3FSWnsfLx2wVX9PpYV2UlymxDXnpBFY7cP4svzU/0g7s7eS9xSSVExjLtlMDYmOvhyQ74DldtsLEy1l5mGobQ==";
+        };
+        _yfI33kml = {
+            "id" = "yfI33kml";
+            "file" = "angelblock-1.21.10-3.15.1.jar";
+            "hash" = "sha512-bvjBx7Y7dGHCPdsC/sIwJ2wnnay6+XG8fz62fe5+uJSlPU1F+JVzQhrHqEZXrNb2biTdxl4UKIS8fOYtuNt7Jg==";
+        };
+        _rDfCIE5S = {
+            "id" = "rDfCIE5S";
+            "file" = "angelblock-26.1.2-3.15.1.jar";
+            "hash" = "sha512-beJow9SCmUmv8spdcTqj2skuUVBUrqvxrS7azg/+893GNB/tO1KQ+Jg0+PfD8Ak819v7HroOkxUGonJ6/tS4Ew==";
+        };
+        _NKp9B9gy = {
+            "id" = "NKp9B9gy";
+            "file" = "angelblock-26.1.1-3.15.1.jar";
+            "hash" = "sha512-D9FHD05VGpK0NnsWxJ6jS2NHWg+f8iCY21VQpH8+dhPGfeOUFIFtdEuJ3xDvXbWU6vZ2uFALSA0kUbzrXNv7KQ==";
+        };
+        _28U4sRju = {
+            "id" = "28U4sRju";
+            "file" = "angelblock-26.2-3.15.1.jar";
+            "hash" = "sha512-uEP6jnGIf0WblO90yeu0QmPrL+HwNyg8Z7xycce+qM+UQBhEAKyQQHzRx3ayydZT/BFtqFuIOkwjg2zHEd039Q==";
+        };
+        _EzMjFXGN = {
+            "id" = "EzMjFXGN";
+            "file" = "angelblock-26.3-3.15.1.jar";
+            "hash" = "sha512-uduL3Esqizid0ZvlOfWbChufzro83QjLILcAHDYxvW133pzqDrPsXB/igePi+xPAV4+aQuaP5b5kmltxxmamXg==";
+        };
+        _8PyJ4eql = {
+            "id" = "8PyJ4eql";
+            "file" = "angelblock-26.4-3.15.1-beta.jar";
+            "hash" = "sha512-YvXy8yownMAn9Iq02czuOp3D9II2UuORsrj7QDVSpOpTJamqZ5uupQU3mF13i4TCuo3dMdoVAYWHU+Lew6GYmA==";
+        };
     in {
         "XU4vhKxb" = _XU4vhKxb;
         "24sZAWEc" = _24sZAWEc;
@@ -3134,21 +3174,30 @@ let
         "1XbEzhwt" = _1XbEzhwt;
         "ZR6v8DNC" = _ZR6v8DNC;
         "qythLGXY" = _qythLGXY;
+        "5DRfHN1K" = _5DRfHN1K;
+        "TfemE6It" = _TfemE6It;
+        "yfI33kml" = _yfI33kml;
+        "rDfCIE5S" = _rDfCIE5S;
+        "NKp9B9gy" = _NKp9B9gy;
+        "28U4sRju" = _28U4sRju;
+        "EzMjFXGN" = _EzMjFXGN;
+        "8PyJ4eql" = _8PyJ4eql;
         "neoforge-1.21.4" = _GRCbjnPr;
         "neoforge-1.21.5" = _tK0BTyBs;
-        "neoforge-1.21.1" = _k4DM8Wb0;
+        "neoforge-1.21.1" = _5DRfHN1K;
         "neoforge-1.21.6" = _RINB4Tk8;
         "neoforge-1.21.7" = _aivIxdG0;
         "neoforge-1.21.3" = _s9Vqa5Cr;
         "neoforge-1.21.8" = _jUpooTE3;
         "neoforge-1.21.9" = _QFFU8KNX;
-        "neoforge-1.21.10" = _VJtWZcJK;
-        "neoforge-1.21.11" = _MgP88ELh;
-        "neoforge-26.1" = _ijhPyLCD;
-        "neoforge-26.1.1" = _ijhPyLCD;
-        "neoforge-26.1.2" = _1XbEzhwt;
-        "neoforge-26.2" = _ZR6v8DNC;
-        "neoforge-26.3" = _qythLGXY;
+        "neoforge-1.21.10" = _yfI33kml;
+        "neoforge-1.21.11" = _TfemE6It;
+        "neoforge-26.1" = _NKp9B9gy;
+        "neoforge-26.1.1" = _NKp9B9gy;
+        "neoforge-26.1.2" = _rDfCIE5S;
+        "neoforge-26.2" = _28U4sRju;
+        "neoforge-26.3" = _EzMjFXGN;
+        "neoforge-26.4" = _8PyJ4eql;
         "pkg-1.21.4-1.1.5" = _XU4vhKxb;
         "pkg-1.21.5-1.0.3-beta" = _24sZAWEc;
         "pkg-1.21.4-1.1.6" = _zSyCrZtf;
@@ -3671,7 +3720,15 @@ let
         "pkg-26.1.2-3.15.0" = _1XbEzhwt;
         "pkg-26.2-3.15.0" = _ZR6v8DNC;
         "pkg-26.3-3.15.0" = _qythLGXY;
-        "default" = _qythLGXY;
+        "pkg-1.21.1-3.15.1" = _5DRfHN1K;
+        "pkg-1.21.11-3.15.1" = _TfemE6It;
+        "pkg-1.21.10-3.15.1" = _yfI33kml;
+        "pkg-26.1.2-3.15.1" = _rDfCIE5S;
+        "pkg-26.1.1-3.15.1" = _NKp9B9gy;
+        "pkg-26.2-3.15.1" = _28U4sRju;
+        "pkg-26.3-3.15.1" = _EzMjFXGN;
+        "pkg-26.4-3.15.1-beta" = _8PyJ4eql;
+        "default" = _8PyJ4eql;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "angel-block-mod";

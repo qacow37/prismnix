@@ -66,6 +66,21 @@ let
             "file" = "namedloot-1.2.9+26.3.jar";
             "hash" = "sha512-w5kwy87SE/YxawBEpuescmJoSIC/AHpObKmFun8JwRJkVvZdCSYl3gGgtuaVoTp0QwWwakadMQNVEB9ypMEC9Q==";
         };
+        _FIlqGhgU = {
+            "id" = "FIlqGhgU";
+            "file" = "namedloot-1.2.10+26.2.jar";
+            "hash" = "sha512-65hnV8qftZjFuB9cl6VNXOvYH90gXgLKiRvn9/F6/Xc9CN93ByPzqYdgNI/OCtiZlck2ngAZbhCOBINaaXMISQ==";
+        };
+        _erbE0RKk = {
+            "id" = "erbE0RKk";
+            "file" = "namedloot-1.2.10+26.3.jar";
+            "hash" = "sha512-BzL/GhxF3Woe72jIGMXrhe+8MA0uN7tOUTfGzXWC63kJqz/xip5eaqx4GYv9/zpgP8VRNN6TuBg7OwuJMpXjEg==";
+        };
+        _mwyBZMs0 = {
+            "id" = "mwyBZMs0";
+            "file" = "namedloot-1.2.10+26.4.jar";
+            "hash" = "sha512-8ruVtm+0UGA0zOyI+xGyP453auq8tqTneodmh3mxLNnHb6VTWXfXRW2g1HBh8RYeoxSphABr4PhnnHqso50Ggw==";
+        };
     in {
         "5Ro29rSy" = _5Ro29rSy;
         "pPUitBb2" = _pPUitBb2;
@@ -80,12 +95,16 @@ let
         "V1d2eNW6" = _V1d2eNW6;
         "jNg3LHPg" = _jNg3LHPg;
         "2ehfXWiE" = _2ehfXWiE;
+        "FIlqGhgU" = _FIlqGhgU;
+        "erbE0RKk" = _erbE0RKk;
+        "mwyBZMs0" = _mwyBZMs0;
         "fabric-1.21.4" = _pZddAuyd;
         "fabric-1.21.5" = _uR4329Ui;
         "fabric-1.21.10" = _QyB0SU5c;
         "fabric-1.21.11" = _3KHPLtgp;
-        "fabric-26.2" = _jNg3LHPg;
-        "fabric-26.3" = _2ehfXWiE;
+        "fabric-26.2" = _FIlqGhgU;
+        "fabric-26.3" = _erbE0RKk;
+        "fabric-26.4" = _mwyBZMs0;
         "pkg-1.0.0+1.21.4" = _5Ro29rSy;
         "pkg-1.0.0+1.21.5" = _pPUitBb2;
         "pkg-1.1.9+1.21.10+beta" = _Cv9MSbpH;
@@ -99,7 +118,10 @@ let
         "pkg-1.2.8+26.2" = _V1d2eNW6;
         "pkg-1.2.9+26.2" = _jNg3LHPg;
         "pkg-1.2.9+26.3" = _2ehfXWiE;
-        "default" = _2ehfXWiE;
+        "pkg-1.2.10+26.2" = _FIlqGhgU;
+        "pkg-1.2.10+26.3" = _erbE0RKk;
+        "pkg-1.2.10+26.4" = _mwyBZMs0;
+        "default" = _mwyBZMs0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "namedloot";

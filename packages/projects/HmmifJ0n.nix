@@ -81,6 +81,11 @@ let
             "file" = "coordinatesplus-2.0.0+mc26.2.jar";
             "hash" = "sha512-fSO7aFihjhFBIwK/tpiDmAXdaCaA+I/cEDXFMEJJ88Hwx76i/hsgPrwIKp0laLqGC0L5eitnaWHKTfo03F455g==";
         };
+        _1jns0oqS = {
+            "id" = "1jns0oqS";
+            "file" = "coordinatesplus-2.0.0+mc26.4.jar";
+            "hash" = "sha512-e6hH/Ov0mvbL9UbI/QMVcefn3zXeg8Q97NC1QqJlOl42Ti9LJIMo9wkC3JmlAYuF9eLlh0gJ7EdeIsN/vYEz6w==";
+        };
     in {
         "sglNNoA7" = _sglNNoA7;
         "MJaf4dlO" = _MJaf4dlO;
@@ -98,6 +103,7 @@ let
         "DHLUYfmY" = _DHLUYfmY;
         "gTOeWSkp" = _gTOeWSkp;
         "b4JXio2D" = _b4JXio2D;
+        "1jns0oqS" = _1jns0oqS;
         "fabric-1.21" = _31V1pptD;
         "fabric-1.21.1" = _31V1pptD;
         "fabric-1.21.2" = _6rMklhVC;
@@ -115,11 +121,12 @@ let
         "fabric-26.1.1" = _gTOeWSkp;
         "fabric-26.1.2" = _gTOeWSkp;
         "fabric-26.2" = _b4JXio2D;
+        "fabric-26.4" = _1jns0oqS;
         "pkg-1.0.0" = _MJaf4dlO;
         "pkg-1.0.1" = _qZ257xzF;
         "pkg-1.0.2" = _VXCBnSNt;
-        "pkg-2.0.0" = _b4JXio2D;
-        "default" = _b4JXio2D;
+        "pkg-2.0.0" = _1jns0oqS;
+        "default" = _1jns0oqS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coordinatesplus";

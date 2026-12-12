@@ -361,6 +361,11 @@ let
             "file" = "hidehands-26.1.2-4.8.jar";
             "hash" = "sha512-cgrhL+T8NKDc+PQIzFar4kUhqPflrJBtAAd9XhRFXXytWOrf0Xhm7dn/0qKZ3poSJmcm+hvO5uZck1G7A08fKw==";
         };
+        _XgSid9M8 = {
+            "id" = "XgSid9M8";
+            "file" = "hidehands-26.4.0-4.8.jar";
+            "hash" = "sha512-SH/zwGWOhztCsjDX/3nApqNRaOoDRJYoG/SA0ORz1tSdamMUOL0i9XzP8m2fEm30vYvtBmrWe8kpuW66OfO/lw==";
+        };
     in {
         "9NMYfWub" = _9NMYfWub;
         "JHdorQaj" = _JHdorQaj;
@@ -434,6 +439,7 @@ let
         "87aCNS3o" = _87aCNS3o;
         "yyVaBi7f" = _yyVaBi7f;
         "L4FwbSeF" = _L4FwbSeF;
+        "XgSid9M8" = _XgSid9M8;
         "fabric-1.16.5" = _ZWlMNfNg;
         "fabric-1.18.2" = _1kCUbZZ1;
         "fabric-1.19.2" = _Ph5aNjXP;
@@ -463,6 +469,7 @@ let
         "fabric-26.1.2" = _L4FwbSeF;
         "fabric-26.2" = _87aCNS3o;
         "fabric-26.3" = _yyVaBi7f;
+        "fabric-26.4" = _XgSid9M8;
         "forge-1.16.5" = _53FyPdTN;
         "forge-1.18.2" = _1kCUbZZ1;
         "forge-1.19.2" = _Ph5aNjXP;
@@ -490,6 +497,7 @@ let
         "forge-26.1.2" = _L4FwbSeF;
         "forge-26.2" = _87aCNS3o;
         "forge-26.3" = _yyVaBi7f;
+        "forge-26.4" = _XgSid9M8;
         "quilt-1.18.2" = _1kCUbZZ1;
         "quilt-1.19.2" = _Ph5aNjXP;
         "quilt-1.19.3" = _KxP4oG6u;
@@ -518,6 +526,7 @@ let
         "quilt-26.1.2" = _L4FwbSeF;
         "quilt-26.2" = _87aCNS3o;
         "quilt-26.3" = _yyVaBi7f;
+        "quilt-26.4" = _XgSid9M8;
         "neoforge-1.20.2" = _XwpbiofZ;
         "neoforge-1.20.1" = _oE1srilO;
         "neoforge-1.20.3" = _wuiztH4v;
@@ -541,6 +550,7 @@ let
         "neoforge-26.1.2" = _L4FwbSeF;
         "neoforge-26.2" = _87aCNS3o;
         "neoforge-26.3" = _yyVaBi7f;
+        "neoforge-26.4" = _XgSid9M8;
         "pkg-1.16.5-1.8-fabric" = _9NMYfWub;
         "pkg-1.18.2-1.8-fabric" = _JHdorQaj;
         "pkg-1.19.2-1.9-fabric" = _clNbgCFp;
@@ -613,7 +623,8 @@ let
         "pkg-26.2.0-4.8-fabric+forge+neo" = _87aCNS3o;
         "pkg-26.3.0-4.8-fabric+forge+neo" = _yyVaBi7f;
         "pkg-26.1.2-4.8-fabric+forge+neo" = _L4FwbSeF;
-        "default" = _L4FwbSeF;
+        "pkg-26.4.0-4.8-fabric+forge+neo" = _XgSid9M8;
+        "default" = _XgSid9M8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hide-hands";

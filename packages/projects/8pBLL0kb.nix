@@ -596,6 +596,11 @@ let
             "file" = "weaponsexpanded_26.3_2.1.2.2_fabric.jar";
             "hash" = "sha512-taaN3qMQ9w+92wVcQdFHMoB87y3MnFKcvBLdlrml8F9GPsbIiXJj0dt/ryT8zmqBRhAP0L3FQCG7aSuYJTcFyw==";
         };
+        _O8V5kr2G = {
+            "id" = "O8V5kr2G";
+            "file" = "weaponsexpanded-2.1.3.jar";
+            "hash" = "sha512-MX7fgRQVIDOLY1wmrkjSnXLxUg3kej0eE3HXhYgi8xeXTzjza1iApjMNOmbK1xbQ621jnlZAQxX86EvYvXl24g==";
+        };
     in {
         "cAr6T7RL" = _cAr6T7RL;
         "UoYuxe5K" = _UoYuxe5K;
@@ -716,6 +721,7 @@ let
         "eR3ipqEY" = _eR3ipqEY;
         "DHzAogC2" = _DHzAogC2;
         "FLx4ZXuF" = _FLx4ZXuF;
+        "O8V5kr2G" = _O8V5kr2G;
         "fabric-1.20.1" = _v0JAcGtw;
         "fabric-1.21.4" = _loC4JZ4Z;
         "fabric-1.21.5" = _VspbQQSu;
@@ -737,6 +743,7 @@ let
         "fabric-1.20.3" = _v0JAcGtw;
         "fabric-1.20.4" = _v0JAcGtw;
         "fabric-26.3" = _FLx4ZXuF;
+        "fabric-26.4" = _O8V5kr2G;
         "forge-1.20.1" = _PKsmwcip;
         "forge-26.1" = _jRwGwsfT;
         "forge-26.1.1" = _jRwGwsfT;
@@ -759,6 +766,7 @@ let
         "quilt-1.21.9" = _5dOEEyfL;
         "quilt-1.21.10" = _5dOEEyfL;
         "quilt-26.3" = _FLx4ZXuF;
+        "quilt-26.4" = _O8V5kr2G;
         "neoforge-26.1" = _trbLsOMv;
         "neoforge-26.1.1" = _trbLsOMv;
         "neoforge-26.1.2" = _trbLsOMv;
@@ -815,7 +823,8 @@ let
         "pkg-2.1.2" = _eR3ipqEY;
         "pkg-2.1.2.1" = _DHzAogC2;
         "pkg-2.1.2.2" = _FLx4ZXuF;
-        "default" = _FLx4ZXuF;
+        "pkg-2.1.3" = _O8V5kr2G;
+        "default" = _O8V5kr2G;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "weaponsexpanded";

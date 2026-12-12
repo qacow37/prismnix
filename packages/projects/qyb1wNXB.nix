@@ -196,6 +196,16 @@ let
             "file" = "TeleportCakes-forge-1.20.1-v3.0.2.jar";
             "hash" = "sha512-UxFSZXZ7TUBd8n0YJNbNkkWqK6BP/ZWIlQAWto8VOufx+/kMNr3rlE9HJ8ZL1C2hC2tPbN6Da57w0aExzB38qg==";
         };
+        _s1mSHezB = {
+            "id" = "s1mSHezB";
+            "file" = "TeleportCakes-fabric-26.4-v3.0.2.jar";
+            "hash" = "sha512-+yAx23w+MkGGldXamFl6s71Zr75xJvHyXt6xI7iKdVlECHpJCwi4jLqjGb6LtlU8QSF8LKu83MtjOvkMX6Ym3g==";
+        };
+        _ra0VbBO6 = {
+            "id" = "ra0VbBO6";
+            "file" = "TeleportCakes-neoforge-26.4-v3.0.2.jar";
+            "hash" = "sha512-5eUpuevLzkPfLRNiGGOqQlOc+DriaDRDy3W1CaiwJh3ZxXnwMVbUvJd4Bkncyx6XH/y8dLF9L/+UqFW8WHl59A==";
+        };
     in {
         "JL7WZ3FQ" = _JL7WZ3FQ;
         "LGYbUs13" = _LGYbUs13;
@@ -236,6 +246,8 @@ let
         "gk4cQbCJ" = _gk4cQbCJ;
         "nX1bDYNt" = _nX1bDYNt;
         "XcY0BR8i" = _XcY0BR8i;
+        "s1mSHezB" = _s1mSHezB;
+        "ra0VbBO6" = _ra0VbBO6;
         "fabric-1.20.1" = _nX1bDYNt;
         "fabric-1.21.1" = _v7vEqhSl;
         "fabric-1.21.5" = _qj8DRWzJ;
@@ -251,6 +263,7 @@ let
         "fabric-26.1.1" = _PSfVPtwF;
         "fabric-26.1.2" = _PSfVPtwF;
         "fabric-26.2" = _qVxGfwwD;
+        "fabric-26.4" = _s1mSHezB;
         "neoforge-1.21.1" = _762U8AHF;
         "neoforge-1.21.5" = _MovpFNH3;
         "neoforge-1.21.6" = _MovpFNH3;
@@ -262,6 +275,7 @@ let
         "neoforge-26.1.1" = _UTVfj8j0;
         "neoforge-26.1.2" = _gk4cQbCJ;
         "neoforge-26.2" = _pQlynQci;
+        "neoforge-26.4" = _ra0VbBO6;
         "forge-1.20.1" = _XcY0BR8i;
         "pkg-1.20.1-v1.0.0" = _JL7WZ3FQ;
         "pkg-1.21.1-v2.0.0" = _kJIIt40K;
@@ -284,7 +298,8 @@ let
         "pkg-1.21.1-v3.0.2" = _762U8AHF;
         "pkg-26.1.2-v3.0.2" = _gk4cQbCJ;
         "pkg-1.20.1-v3.0.2" = _XcY0BR8i;
-        "default" = _XcY0BR8i;
+        "pkg-26.4-v3.0.2" = _ra0VbBO6;
+        "default" = _ra0VbBO6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "teleportcakes";

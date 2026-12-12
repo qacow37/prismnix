@@ -191,6 +191,11 @@ let
             "file" = "energizedpowerfd-3.0.5+1.21.1-neoforge.jar";
             "hash" = "sha512-SDgdH7b+4+wDuvVhLkU8CjI1cNCrTLe/ZBCx9MsWTErfkjVvGKkBZBip5oK6sXhhMpDaGDtJ2ANhdL8ZGcP8Yw==";
         };
+        _SXTZUghX = {
+            "id" = "SXTZUghX";
+            "file" = "energizedpowerfd-3.0.4+26.4.x-fabric.jar";
+            "hash" = "sha512-vdvilh/4Loklt0dZeydQKmXsSwZABx2mvNVG21kOps0teb1KWVXIBPwbmjuOy2ztajoLtWOl73D9HAHLZab7Vg==";
+        };
     in {
         "xP5sN9lh" = _xP5sN9lh;
         "ww431Ime" = _ww431Ime;
@@ -230,6 +235,7 @@ let
         "iFDkLmJe" = _iFDkLmJe;
         "cK8DAiQo" = _cK8DAiQo;
         "QYG6etki" = _QYG6etki;
+        "SXTZUghX" = _SXTZUghX;
         "neoforge-1.21.1" = _QYG6etki;
         "neoforge-1.20.1" = _IoAw12Lt;
         "fabric-1.21.1" = _Us7FTcVZ;
@@ -241,6 +247,7 @@ let
         "fabric-26.1.2" = _Fl9XBYuz;
         "fabric-26.2" = _M6HvTYHg;
         "fabric-26.3" = _iFDkLmJe;
+        "fabric-26.4" = _SXTZUghX;
         "forge-1.20.1" = _IoAw12Lt;
         "pkg-1.21.1-1.0.0-neoforge" = _xP5sN9lh;
         "pkg-1.21.1-1.0.0-fabric" = _ww431Ime;
@@ -280,7 +287,8 @@ let
         "pkg-3.0.4+26.3.x-fabric" = _iFDkLmJe;
         "pkg-3.0.4+1.21.1-neoforge" = _cK8DAiQo;
         "pkg-3.0.5+1.21.1-neoforge" = _QYG6etki;
-        "default" = _QYG6etki;
+        "pkg-3.0.4+26.4.x-fabric" = _SXTZUghX;
+        "default" = _SXTZUghX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "energized-power-fd";

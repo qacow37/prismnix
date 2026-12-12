@@ -21,17 +21,24 @@ let
             "file" = "Sarcio-1.2.0.jar";
             "hash" = "sha512-cT06FviyrtSH0OEJ8pimNdYzvqwVgvwkKuxNZbbQehPZU9u9VrEwrP+fUxnOG/VNaTWekB8S4yrIyxivXb80pA==";
         };
+        _hYWAFIpP = {
+            "id" = "hYWAFIpP";
+            "file" = "Sarcio-1.2.1.jar";
+            "hash" = "sha512-J/w5yn0hhzECmNbP6T1rtUghR1xhKhEC7QXCOAx5r2t9CuBprdC09VQ4I7eENx8d62q+XlECZOfhFDgULudwVA==";
+        };
     in {
         "xJFmuCqI" = _xJFmuCqI;
         "eZ2Ujh4y" = _eZ2Ujh4y;
         "E6WmarzS" = _E6WmarzS;
         "9ORhjcez" = _9ORhjcez;
-        "ornithe-1.8.9" = _9ORhjcez;
+        "hYWAFIpP" = _hYWAFIpP;
+        "ornithe-1.8.9" = _hYWAFIpP;
         "pkg-1.0.0" = _xJFmuCqI;
         "pkg-1.1.0" = _eZ2Ujh4y;
         "pkg-1.1.1" = _E6WmarzS;
         "pkg-1.2.0" = _9ORhjcez;
-        "default" = _9ORhjcez;
+        "pkg-1.2.1" = _hYWAFIpP;
+        "default" = _hYWAFIpP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sarcio";

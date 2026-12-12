@@ -281,6 +281,11 @@ let
             "file" = "swords_to_lightsabers-1.0.0-mc.26.3.zip";
             "hash" = "sha512-k6d4YQEhGrf3qiFFDm0SXz9kXwzgRVHP3olwffXiMEzDW1CU5zGOgdu1Ts96kZo0qqw44jiJ5uxPmEbArzlHxA==";
         };
+        _oq3sCQ0o = {
+            "id" = "oq3sCQ0o";
+            "file" = "Swords to Lightsabers 1.0.0 MC26.4.zip";
+            "hash" = "sha512-4L84jTXMR5PriE/Bhzy3m5y9EdeUDqlayi4UR0ARZjvJjEkDqLQl3MTY+d9nj782MJZHM5hKk0mznsmebPZqgQ==";
+        };
     in {
         "LVZNgsPV" = _LVZNgsPV;
         "6DzRKlCU" = _6DzRKlCU;
@@ -338,6 +343,7 @@ let
         "Ux1rFFIy" = _Ux1rFFIy;
         "hL0iZsOj" = _hL0iZsOj;
         "quILmUIB" = _quILmUIB;
+        "oq3sCQ0o" = _oq3sCQ0o;
         "minecraft-1.19.4" = _RbATVpRe;
         "minecraft-1.19.3" = _h4oioiBX;
         "minecraft-1.19" = _mspbk32n;
@@ -389,6 +395,7 @@ let
         "minecraft-26.1.2" = _Ux1rFFIy;
         "minecraft-26.2" = _hL0iZsOj;
         "minecraft-26.3" = _quILmUIB;
+        "minecraft-26.4" = _oq3sCQ0o;
         "pkg-0.1" = _n7WiHWTx;
         "pkg-1.0.0-mc.1.13" = _EDQydL94;
         "pkg-1.0.0-mc.1.13.1" = _M2Ta8F5V;
@@ -441,7 +448,8 @@ let
         "pkg-1.0.0-mc.26.1.2" = _Ux1rFFIy;
         "pkg-1.0.0-mc.26.2" = _hL0iZsOj;
         "pkg-1.0.0-mc.26.3" = _quILmUIB;
-        "default" = _quILmUIB;
+        "pkg-1.0.0-mc26.4" = _oq3sCQ0o;
+        "default" = _oq3sCQ0o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "swords-to-lightsabers";

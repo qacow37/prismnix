@@ -96,6 +96,11 @@ let
             "file" = "SpongeSucc (Lava Sponge)-3.2.0-1.26.3.jar";
             "hash" = "sha512-k0HckkA8vV3GGWsOp86bFJvy+c70+8gu6glYXRBlTBI4KmvaUIVwgEKuv1665a9h4KhzXlU0fUBWLAss6U+6wQ==";
         };
+        _2BoOL2G1 = {
+            "id" = "2BoOL2G1";
+            "file" = "SpongeSucc (Lava Sponge)-3.2.0-1.26.4.jar";
+            "hash" = "sha512-r+nIFjlSfWA+h6gA3T+0nCwOUpts9c8D/ckJeW/CoSJ7kpyd7FvW07gbW6uxE7XtUUZH4pbw9Mw7hfZ6XAMAVw==";
+        };
     in {
         "Mm7ilojY" = _Mm7ilojY;
         "q3ZNoVSd" = _q3ZNoVSd;
@@ -116,6 +121,7 @@ let
         "uvgI91HY" = _uvgI91HY;
         "9UW1muPQ" = _9UW1muPQ;
         "svH4urKp" = _svH4urKp;
+        "2BoOL2G1" = _2BoOL2G1;
         "fabric-1.19.2" = _Mm7ilojY;
         "fabric-1.19.3" = _q3ZNoVSd;
         "fabric-1.19.4" = _mwK1aoyR;
@@ -143,6 +149,7 @@ let
         "fabric-26.1.2" = _8VWUKdaz;
         "fabric-26.2" = _uvgI91HY;
         "fabric-26.3" = _svH4urKp;
+        "fabric-26.4" = _2BoOL2G1;
         "pkg-1.0.0" = _q3ZNoVSd;
         "pkg-1.0.1" = _mwK1aoyR;
         "pkg-1.0.2-1.20" = _YBmxA5yQ;
@@ -161,7 +168,8 @@ let
         "pkg-3.1.1-1.26.2" = _uvgI91HY;
         "pkg-3.1.2-1.26.3" = _9UW1muPQ;
         "pkg-3.2.0-1.26.3" = _svH4urKp;
-        "default" = _svH4urKp;
+        "pkg-3.2.0-1.26.4" = _2BoOL2G1;
+        "default" = _2BoOL2G1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spongesucc";

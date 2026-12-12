@@ -81,6 +81,11 @@ let
             "file" = "smoothjoin-fabric-26.3-1.3.2.jar";
             "hash" = "sha512-J1/xzqIsPgTkztLjZBYbCbyEBLmzULzr+cvgmBPGc3nFIp4RjdX2mR+vvoHWWWQEjV9JfuCIe6XL89D8t/DQcg==";
         };
+        _JvW9GyfV = {
+            "id" = "JvW9GyfV";
+            "file" = "smoothjoin-fabric-26.3-1.3.3.jar";
+            "hash" = "sha512-LZlgVbpj3QMxBl32EJ1j+PATOARxj0J/ojwgi20+wU82ROqc/9XdCllEy8QlRco5eYwkc3WWNByOccAmrpr4ZQ==";
+        };
     in {
         "QhJD17Zo" = _QhJD17Zo;
         "pyFGUUfe" = _pyFGUUfe;
@@ -98,6 +103,7 @@ let
         "J4TjUD8v" = _J4TjUD8v;
         "dO1padLX" = _dO1padLX;
         "2bLZ6FBM" = _2bLZ6FBM;
+        "JvW9GyfV" = _JvW9GyfV;
         "fabric-1.21" = _cz33kCJ8;
         "fabric-1.21.1" = _cz33kCJ8;
         "fabric-1.21.2" = _cz33kCJ8;
@@ -127,6 +133,7 @@ let
         "fabric-26.1.2" = _rI3hfMCy;
         "fabric-26.2" = _ctJzU3DC;
         "fabric-26.3" = _2bLZ6FBM;
+        "fabric-26.4" = _JvW9GyfV;
         "neoforge-26.2" = _J4TjUD8v;
         "neoforge-1.21" = _dO1padLX;
         "neoforge-1.21.1" = _dO1padLX;
@@ -150,7 +157,8 @@ let
         "pkg-1.3.1-NeoForge" = _J4TjUD8v;
         "pkg-1.0.3-NeoForge" = _dO1padLX;
         "pkg-1.3.2" = _2bLZ6FBM;
-        "default" = _2bLZ6FBM;
+        "pkg-1.3.3" = _JvW9GyfV;
+        "default" = _JvW9GyfV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-join";

@@ -86,6 +86,11 @@ let
             "file" = "§d§lA§5n§di§5§lm§da§5t§d§le§5d §4R§6a§ei§an§bb§9o§dw §2§lX§a§lP §rBar.zip";
             "hash" = "sha512-U27Hz4N+2rO7jZxf9N7q9K7NwNA2Skc2+6nRnyzjwiVeYA9/vMlwhUQEbwJtbtWh33WZdRKpQXTgOVl/aHU+ng==";
         };
+        _bltPKH6Z = {
+            "id" = "bltPKH6Z";
+            "file" = "§d§lA§5n§di§5§lm§da§5t§d§le§5d §4R§6a§ei§an§bb§9o§dw §2§lX§a§lP §rBar.zip";
+            "hash" = "sha512-cB26vdkGJXWaQGIDkYZHBc2BItY9Yayl1I6ZVz2CD45GfbnWCWGXlG+MqF0AMMAjuhUyFCym5vTZct5szgHfgQ==";
+        };
     in {
         "X7igcO7K" = _X7igcO7K;
         "7Copo80I" = _7Copo80I;
@@ -104,6 +109,7 @@ let
         "aPpijiXK" = _aPpijiXK;
         "LCFs7GaT" = _LCFs7GaT;
         "cXtdfltU" = _cXtdfltU;
+        "bltPKH6Z" = _bltPKH6Z;
         "minecraft-1.20.2" = _edphNd5v;
         "minecraft-1.20.3" = _sur6GY8N;
         "minecraft-1.20.4" = _sur6GY8N;
@@ -126,11 +132,12 @@ let
         "minecraft-26.1.2" = _aPpijiXK;
         "minecraft-26.2" = _LCFs7GaT;
         "minecraft-26.3" = _cXtdfltU;
+        "minecraft-26.4" = _bltPKH6Z;
         "pkg-1.0" = _X7igcO7K;
         "pkg-1.1" = _7Copo80I;
         "pkg-1.2" = _k5IK57FG;
-        "pkg-1.3" = _cXtdfltU;
-        "default" = _cXtdfltU;
+        "pkg-1.3" = _bltPKH6Z;
+        "default" = _bltPKH6Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animated-rainbow-experience-bar";

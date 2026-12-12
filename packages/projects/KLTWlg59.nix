@@ -441,6 +441,16 @@ let
             "file" = "webcam-fabric-4.4.1-26.3.jar";
             "hash" = "sha512-tiAA/VbI+O7T3RHjzTZICeF0o19DZTRMCznG66Lw7e0RFrgCeBZ6KU1nXiYBnB6c8HySW5cn2UWWBTOJz/fFRQ==";
         };
+        _W1EnJJyB = {
+            "id" = "W1EnJJyB";
+            "file" = "webcam-neoforge-4.4.1-26.4.jar";
+            "hash" = "sha512-21gMGyIDXWRUUn6wOAR4qKvS6EiyArQfxMeR5psNfsJI8Dhdp4bUmKA1DwjS3iB2xKvou10K+TaiJk9knb1dOw==";
+        };
+        _cbQiA7h9 = {
+            "id" = "cbQiA7h9";
+            "file" = "webcam-fabric-4.4.1-26.4.jar";
+            "hash" = "sha512-RiYEDAO6lYgbz3lAgE9rYu5KThrhaYVUX0yAtWHtJB8Z+2zT++7PdW81ckaI1fIGMYgyDwViSpKML4WlQGNrcw==";
+        };
     in {
         "IJIRKIpa" = _IJIRKIpa;
         "YoDYp2vf" = _YoDYp2vf;
@@ -530,6 +540,8 @@ let
         "MqXn7ovo" = _MqXn7ovo;
         "T5Q0DYyg" = _T5Q0DYyg;
         "SOF9XznV" = _SOF9XznV;
+        "W1EnJJyB" = _W1EnJJyB;
+        "cbQiA7h9" = _cbQiA7h9;
         "fabric-1.21.4" = _nJHlNqis;
         "fabric-1.21.5" = _t5Zrkkjd;
         "fabric-1.21.6" = _ehiVMGwk;
@@ -545,6 +557,7 @@ let
         "fabric-26.1.2" = _ElV9e1Vb;
         "fabric-26.2" = _TXsyZakL;
         "fabric-26.3" = _SOF9XznV;
+        "fabric-26.4" = _cbQiA7h9;
         "quilt-1.21.4" = _nJHlNqis;
         "quilt-1.21.5" = _t5Zrkkjd;
         "quilt-1.21.6" = _ehiVMGwk;
@@ -560,6 +573,7 @@ let
         "quilt-26.1.2" = _ElV9e1Vb;
         "quilt-26.2" = _TXsyZakL;
         "quilt-26.3" = _SOF9XznV;
+        "quilt-26.4" = _cbQiA7h9;
         "bukkit-1.21.4" = _ytZ6pvYZ;
         "bukkit-1.21.5" = _ytZ6pvYZ;
         "bukkit-1.21.6" = _Gf2C5QGe;
@@ -658,6 +672,7 @@ let
         "neoforge-26.1.2" = _maNT0RF6;
         "neoforge-26.2" = _MqXn7ovo;
         "neoforge-26.3" = _T5Q0DYyg;
+        "neoforge-26.4" = _W1EnJJyB;
         "pkg-fabric-1.0.0-1.21.4" = _IJIRKIpa;
         "pkg-spigot-1.0.0" = _YoDYp2vf;
         "pkg-fabric-1.0.1-1.21.4" = _O4IHDAjW;
@@ -746,7 +761,9 @@ let
         "pkg-neoforge-4.4.1-26.2" = _MqXn7ovo;
         "pkg-neoforge-4.4.1-26.3" = _T5Q0DYyg;
         "pkg-fabric-4.4.1-26.3" = _SOF9XznV;
-        "default" = _SOF9XznV;
+        "pkg-neoforge-4.4.1-26.4" = _W1EnJJyB;
+        "pkg-fabric-4.4.1-26.4" = _cbQiA7h9;
+        "default" = _cbQiA7h9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "webcam-mod";

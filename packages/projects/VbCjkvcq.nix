@@ -356,6 +356,11 @@ let
             "file" = "endportalrecipe-26.1.2-5.9.jar";
             "hash" = "sha512-rZPk9wMpb/v8e4/KzEP0TXGByKp+5ph/EYv9h3v1B6HRhYmpcWvCnDULlLQCKBrhD+F2IDxqo20p0qNezxseVw==";
         };
+        _olAEDHqi = {
+            "id" = "olAEDHqi";
+            "file" = "endportalrecipe-26.4.0-5.9.jar";
+            "hash" = "sha512-NJ+hLFDObpfc4YXAw/z6gObmiwO6noTM93SE4z2rDSoSFU/P+rbIL4QawMkQLpMlEiv0+EDW7GDtdMhpp/fBDA==";
+        };
     in {
         "sILlgqgj" = _sILlgqgj;
         "jjYapRn0" = _jjYapRn0;
@@ -428,6 +433,7 @@ let
         "J96c6WKU" = _J96c6WKU;
         "JS9yWiis" = _JS9yWiis;
         "mn24gfHz" = _mn24gfHz;
+        "olAEDHqi" = _olAEDHqi;
         "fabric-1.16.5" = _VbnJkKdj;
         "fabric-1.18.2" = _C3MI3hXU;
         "fabric-1.19.2" = _IuU1ixfB;
@@ -457,6 +463,7 @@ let
         "fabric-26.1.2" = _mn24gfHz;
         "fabric-26.2" = _J96c6WKU;
         "fabric-26.3" = _JS9yWiis;
+        "fabric-26.4" = _olAEDHqi;
         "forge-1.16.5" = _wuepvQsj;
         "forge-1.18.2" = _C3MI3hXU;
         "forge-1.19.2" = _IuU1ixfB;
@@ -484,6 +491,7 @@ let
         "forge-26.1.2" = _mn24gfHz;
         "forge-26.2" = _J96c6WKU;
         "forge-26.3" = _JS9yWiis;
+        "forge-26.4" = _olAEDHqi;
         "quilt-1.18.2" = _C3MI3hXU;
         "quilt-1.19.2" = _IuU1ixfB;
         "quilt-1.19.3" = _8akfXAPD;
@@ -512,6 +520,7 @@ let
         "quilt-26.1.2" = _mn24gfHz;
         "quilt-26.2" = _J96c6WKU;
         "quilt-26.3" = _JS9yWiis;
+        "quilt-26.4" = _olAEDHqi;
         "neoforge-1.20.2" = _XoSy9oOO;
         "neoforge-1.20.1" = _fp3QgoTM;
         "neoforge-1.20.3" = _u4sx74dE;
@@ -535,6 +544,7 @@ let
         "neoforge-26.1.2" = _mn24gfHz;
         "neoforge-26.2" = _J96c6WKU;
         "neoforge-26.3" = _JS9yWiis;
+        "neoforge-26.4" = _olAEDHqi;
         "pkg-1.16.5-2.9-fabric" = _sILlgqgj;
         "pkg-1.18.2-2.9-fabric" = _jjYapRn0;
         "pkg-1.19.2-3.0-fabric" = _ZoANWicZ;
@@ -606,7 +616,8 @@ let
         "pkg-26.2.0-5.9-fabric+forge+neo" = _J96c6WKU;
         "pkg-26.3.0-5.9-fabric+forge+neo" = _JS9yWiis;
         "pkg-26.1.2-5.9-fabric+forge+neo" = _mn24gfHz;
-        "default" = _mn24gfHz;
+        "pkg-26.4.0-5.9-fabric+forge+neo" = _olAEDHqi;
+        "default" = _olAEDHqi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "end-portal-recipe";

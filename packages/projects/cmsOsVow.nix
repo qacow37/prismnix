@@ -106,6 +106,11 @@ let
             "file" = "Small Hand Tools .zip";
             "hash" = "sha512-IcesH/zuWPjzALJu+A/GBFwo3K4XFnExNaQJtnR1wLa4tQxyoieC6NUpBi35YP1cDrx9gLFs1PAXfiFLGwJJdw==";
         };
+        _9gr9uM4g = {
+            "id" = "9gr9uM4g";
+            "file" = "Small Hand Tools 26.4.zip";
+            "hash" = "sha512-VlE/c+reoTBcFtZexXDphRpkyiJ0x9fn7NW1m9jfo65ItrS+uXB+R3c303tFpzyDco9Vny+JXvCoFmMAGwqnzA==";
+        };
     in {
         "peXDf2QK" = _peXDf2QK;
         "S00VADfQ" = _S00VADfQ;
@@ -128,6 +133,7 @@ let
         "EvIho2NY" = _EvIho2NY;
         "eF3MY3qJ" = _eF3MY3qJ;
         "LPOGSJWF" = _LPOGSJWF;
+        "9gr9uM4g" = _9gr9uM4g;
         "minecraft-1.19" = _peXDf2QK;
         "minecraft-1.19.1" = _S00VADfQ;
         "minecraft-1.19.2" = _S00VADfQ;
@@ -157,6 +163,7 @@ let
         "minecraft-26.1.2" = _hpoal5Y7;
         "minecraft-26.2" = _9Mxns8eh;
         "minecraft-26.3" = _eF3MY3qJ;
+        "minecraft-26.4" = _9gr9uM4g;
         "pkg-1.19" = _peXDf2QK;
         "pkg-1.19.1-1.19.2" = _S00VADfQ;
         "pkg-1.19.3-1.19.4" = _SIwzZJQz;
@@ -176,7 +183,8 @@ let
         "pkg-26.2" = _9Mxns8eh;
         "pkg-1.21-1.21.11" = _LPOGSJWF;
         "pkg-26.3" = _eF3MY3qJ;
-        "default" = _LPOGSJWF;
+        "pkg-26.4" = _9gr9uM4g;
+        "default" = _9gr9uM4g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "small-hand-tools";

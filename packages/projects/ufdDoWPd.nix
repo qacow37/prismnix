@@ -941,6 +941,11 @@ let
             "file" = "Kiwi-mc26.4-Fabric-26.4.2.jar";
             "hash" = "sha512-XONL5NiSsMAOx79G+MnVr6hrexi/l4yCCoFnCrfuXbmJU4lFT/lmWt4RucSrFyN1t8F8yoDahSxmk8EgiTHzPg==";
         };
+        _snxtNpZX = {
+            "id" = "snxtNpZX";
+            "file" = "Kiwi-mc26.3-Fabric-26.3.3.jar";
+            "hash" = "sha512-v8K1Z/yLe8Lx+QwFZmdbDXcqgVasmlFffi9BgFz9IytowTRfrFSMKEcRCN+HzDhM5meqAoy7p0Zva9mN5AHdtg==";
+        };
     in {
         "f4ESvoJk" = _f4ESvoJk;
         "Ni8wQDla" = _Ni8wQDla;
@@ -1130,6 +1135,7 @@ let
         "XAdxRTgI" = _XAdxRTgI;
         "WEZse60E" = _WEZse60E;
         "axD41CRQ" = _axD41CRQ;
+        "snxtNpZX" = _snxtNpZX;
         "fabric-1.19.1" = _8hHupPeX;
         "fabric-1.19.2" = _8hHupPeX;
         "fabric-1.18.2" = _9wTJWlgz;
@@ -1153,7 +1159,7 @@ let
         "fabric-26.1.1" = _WEZse60E;
         "fabric-26.1.2" = _WEZse60E;
         "fabric-26.2" = _C5TlP3an;
-        "fabric-26.3" = _3avPaSIG;
+        "fabric-26.3" = _snxtNpZX;
         "fabric-26.4" = _axD41CRQ;
         "forge-1.19.1" = _yQbhR062;
         "forge-1.19.2" = _yQbhR062;
@@ -1178,7 +1184,7 @@ let
         "quilt-26.1.1" = _WEZse60E;
         "quilt-26.1.2" = _WEZse60E;
         "quilt-26.2" = _C5TlP3an;
-        "quilt-26.3" = _3avPaSIG;
+        "quilt-26.3" = _snxtNpZX;
         "quilt-26.4" = _axD41CRQ;
         "neoforge-1.20.1" = _NSxwah05;
         "neoforge-1.21.1" = _YOY80nwg;
@@ -1360,7 +1366,8 @@ let
         "pkg-26.0.22+neoforge" = _XAdxRTgI;
         "pkg-26.0.22+fabric" = _WEZse60E;
         "pkg-26.4.2+fabric" = _axD41CRQ;
-        "default" = _axD41CRQ;
+        "pkg-26.3.3+fabric" = _snxtNpZX;
+        "default" = _snxtNpZX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kiwi";

@@ -446,6 +446,56 @@ let
             "file" = "hqtiers-5.7-26.3.jar";
             "hash" = "sha512-Qt4i86jIjpXGuTH0j35BLRg/3h/EmdQyl37e719JStzcG+QGuJOQ6PuRylaR7iVfQi7I4NcDY3Zf21P5xB6VCw==";
         };
+        _JHrIK0R6 = {
+            "id" = "JHrIK0R6";
+            "file" = "hqtiers-5.8-1.21.11.jar";
+            "hash" = "sha512-KVVDgqP8YnSdyi2uhOiuWiYgJ3FIa8DdFtYmwEVApWnrun/WWM+DplFqyMtTjcjjrbfNeJEL+/Zx4kzMs/Wzug==";
+        };
+        _W1s1DqHF = {
+            "id" = "W1s1DqHF";
+            "file" = "hqtiers-5.8-26.1.2.jar";
+            "hash" = "sha512-6Snojn4MIGe0nGrk5KG43y7eKW0yisw9e53DdKeE7PzuYnG4xv22XIA+QBcD1r/HHgEta0APB50KXiniMTbLVA==";
+        };
+        _EbXjYOTo = {
+            "id" = "EbXjYOTo";
+            "file" = "hqtiers-5.8-26.2.jar";
+            "hash" = "sha512-Bg4Ua2v68NfvVdcQ+VZCOETXw+VXq+Z14hhaD8II4Pu9nqNB7ugOiOKstFknf+nkzKF6voupe7RXUCSH8wJUxA==";
+        };
+        _dJqiycHO = {
+            "id" = "dJqiycHO";
+            "file" = "hqtiers-5.8-26.3.jar";
+            "hash" = "sha512-K2rDjAcifUkRqQJhWKHdIuJSZmAJzj+DY8sIruX1z8NJEDhQm1RjcrsT83W54JDd9dm18o4kVFvNxJLNyZiTgw==";
+        };
+        _T3skRMkz = {
+            "id" = "T3skRMkz";
+            "file" = "hqtiers-5.8-26.4.jar";
+            "hash" = "sha512-YjyXlFgxuDRBsVEJRO2kjmVjKdzJB0mei8meZKuXd70g49VCOVni19ii0G3NQxUynY7a2ctmsKcAt/fy5F6okw==";
+        };
+        _PCoXGBl7 = {
+            "id" = "PCoXGBl7";
+            "file" = "hqtiers-5.9-1.21.11.jar";
+            "hash" = "sha512-oDz9I/PmNBb9+Jvsh07xzGLv87c7H8hjBNxMoaLi4DmpJPM13CkzrkXytjc+YttbnFonCoMMi6naucIXHErARA==";
+        };
+        _VruLjQvI = {
+            "id" = "VruLjQvI";
+            "file" = "hqtiers-5.9-26.1.2.jar";
+            "hash" = "sha512-tHgv9Ki8alsqiSg961KnSqgsKoWV/piyDWgTLBdQDeBEpSGW7g6YMOgndxii77RNM/iT4egDzJOFEvGvzgMh/g==";
+        };
+        _a9VUhWSR = {
+            "id" = "a9VUhWSR";
+            "file" = "hqtiers-5.9-26.2.jar";
+            "hash" = "sha512-JBzoON5fTQ+5kKLf+AmPjh+XmG3d/B7nNJKY09+3xxE/eIafrSBwhI6ybhwHRDCxP2dGGtovzw04ckwxw7qXSA==";
+        };
+        _n5R1x4Z4 = {
+            "id" = "n5R1x4Z4";
+            "file" = "hqtiers-5.9-26.3.jar";
+            "hash" = "sha512-4ilQE/kVWaKb/gIFDOOQ+60wXNXjGFRbl4IwgdHAQhzbyEqJGrW5zz65DAHcn5zdCh8xz2LQL7zcG3ibxZdwMA==";
+        };
+        _ymEn2JIZ = {
+            "id" = "ymEn2JIZ";
+            "file" = "hqtiers-5.9-26.4.jar";
+            "hash" = "sha512-d5dAMiaLKq9Xa+f86C0pqcj0Qo4iHp+L9a7U2VR1LNlS4mIhVox0XUw7YRVUgY2pQvAmavYxcte29a1WySTDAw==";
+        };
     in {
         "g23D56kP" = _g23D56kP;
         "MxT86lBl" = _MxT86lBl;
@@ -536,12 +586,23 @@ let
         "wW2JwDAY" = _wW2JwDAY;
         "tGOZBVyf" = _tGOZBVyf;
         "E0tJjRJI" = _E0tJjRJI;
-        "fabric-1.21.11" = _RVB0jI4T;
-        "fabric-26.1" = _wW2JwDAY;
-        "fabric-26.1.1" = _wW2JwDAY;
-        "fabric-26.1.2" = _wW2JwDAY;
-        "fabric-26.2" = _tGOZBVyf;
-        "fabric-26.3" = _E0tJjRJI;
+        "JHrIK0R6" = _JHrIK0R6;
+        "W1s1DqHF" = _W1s1DqHF;
+        "EbXjYOTo" = _EbXjYOTo;
+        "dJqiycHO" = _dJqiycHO;
+        "T3skRMkz" = _T3skRMkz;
+        "PCoXGBl7" = _PCoXGBl7;
+        "VruLjQvI" = _VruLjQvI;
+        "a9VUhWSR" = _a9VUhWSR;
+        "n5R1x4Z4" = _n5R1x4Z4;
+        "ymEn2JIZ" = _ymEn2JIZ;
+        "fabric-1.21.11" = _PCoXGBl7;
+        "fabric-26.1" = _VruLjQvI;
+        "fabric-26.1.1" = _VruLjQvI;
+        "fabric-26.1.2" = _VruLjQvI;
+        "fabric-26.2" = _a9VUhWSR;
+        "fabric-26.3" = _n5R1x4Z4;
+        "fabric-26.4" = _ymEn2JIZ;
         "pkg-1.0-1.21.11" = _g23D56kP;
         "pkg-2.0-1.21.11" = _MxT86lBl;
         "pkg-2.1-1.21.11" = _bwG3sYjX;
@@ -631,7 +692,17 @@ let
         "pkg-5.7-26.1.2" = _wW2JwDAY;
         "pkg-5.7-26.2" = _tGOZBVyf;
         "pkg-5.7-26.3" = _E0tJjRJI;
-        "default" = _E0tJjRJI;
+        "pkg-5.8-1.21.11" = _JHrIK0R6;
+        "pkg-5.8-26.1.2" = _W1s1DqHF;
+        "pkg-5.8-26.2" = _EbXjYOTo;
+        "pkg-5.8-26.3" = _dJqiycHO;
+        "pkg-5.8-26.4" = _T3skRMkz;
+        "pkg-5.9-1.21.11" = _PCoXGBl7;
+        "pkg-5.9-26.1.2" = _VruLjQvI;
+        "pkg-5.9-26.2" = _a9VUhWSR;
+        "pkg-5.9-26.3" = _n5R1x4Z4;
+        "pkg-5.9-26.4" = _ymEn2JIZ;
+        "default" = _ymEn2JIZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hqtiers";

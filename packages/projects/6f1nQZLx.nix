@@ -131,6 +131,11 @@ let
             "file" = "crossarms-1.5.jar";
             "hash" = "sha512-RRNbQW3g0mLVBFw3NsP8zTnW+HeJaQjLN3Oh7m4uOHK4U9h17k5ErtnfLYhcJTe4CQYunUE7FFeW4YbOEHQlTw==";
         };
+        _YBmbnyBE = {
+            "id" = "YBmbnyBE";
+            "file" = "crossarms-1.5.jar";
+            "hash" = "sha512-Bje94Q5MY0LmOtxDlt6iYSG1whyLVX3hvy5KVVtSreUQPl18R6srRLeXWQDRXoAUJ12iors4kCMp9CWzfRnogQ==";
+        };
     in {
         "WhmP8UJP" = _WhmP8UJP;
         "JEJYqRUN" = _JEJYqRUN;
@@ -158,22 +163,27 @@ let
         "SJszFp7i" = _SJszFp7i;
         "SJHZ8ZYJ" = _SJHZ8ZYJ;
         "qysclsOX" = _qysclsOX;
+        "YBmbnyBE" = _YBmbnyBE;
         "datapack-1.21.11" = _mtXSf9OA;
         "datapack-26.1" = _mtXSf9OA;
         "datapack-26.2" = _FvtPbiLm;
         "datapack-26.3" = _SJHZ8ZYJ;
         "fabric-1.21.11" = _Vn9bD3Nw;
         "fabric-26.2" = _SJszFp7i;
-        "fabric-26.3" = _qysclsOX;
+        "fabric-26.3" = _YBmbnyBE;
+        "fabric-26.4" = _YBmbnyBE;
         "forge-1.21.11" = _Vn9bD3Nw;
         "forge-26.2" = _SJszFp7i;
-        "forge-26.3" = _qysclsOX;
+        "forge-26.3" = _YBmbnyBE;
+        "forge-26.4" = _YBmbnyBE;
         "neoforge-1.21.11" = _Vn9bD3Nw;
         "neoforge-26.2" = _SJszFp7i;
-        "neoforge-26.3" = _qysclsOX;
+        "neoforge-26.3" = _YBmbnyBE;
+        "neoforge-26.4" = _YBmbnyBE;
         "quilt-1.21.11" = _Vn9bD3Nw;
         "quilt-26.2" = _SJszFp7i;
-        "quilt-26.3" = _qysclsOX;
+        "quilt-26.3" = _YBmbnyBE;
+        "quilt-26.4" = _YBmbnyBE;
         "pkg-0.1" = _WhmP8UJP;
         "pkg-0.1_mod" = _JEJYqRUN;
         "pkg-0.2" = _CjB7JSI8;
@@ -200,7 +210,8 @@ let
         "pkg-1.4_mod" = _SJszFp7i;
         "pkg-1.5" = _SJHZ8ZYJ;
         "pkg-1.5_mod" = _qysclsOX;
-        "default" = _qysclsOX;
+        "pkg-1.5.1_mod" = _YBmbnyBE;
+        "default" = _YBmbnyBE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crossarms";

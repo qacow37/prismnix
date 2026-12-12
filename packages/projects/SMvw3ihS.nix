@@ -26,12 +26,18 @@ let
             "file" = "extended-time-potion-26.3-1.1.0.jar";
             "hash" = "sha512-rqCyJ/EA4Fmx9BlcKhpU2O1Y9SYiw7DSu5mP1ouy/SaDoAoeRnKrnru1RUppn83yD3AFkk68pQULQZ4MERbdfg==";
         };
+        _1pFDRnu2 = {
+            "id" = "1pFDRnu2";
+            "file" = "extended-time-potion-26.4-1.2.0.jar";
+            "hash" = "sha512-ec9DbOkonlERZAFw6L5nASsY+JnmbKOuU5WBOHMKcVf1J51GbV2zhrV7Q2+zcdG0LKlEEwE8a70uEIHzpb68hA==";
+        };
     in {
         "MI00Rv7v" = _MI00Rv7v;
         "Dpo6WZcQ" = _Dpo6WZcQ;
         "cnO1Dutt" = _cnO1Dutt;
         "EjAKjNRN" = _EjAKjNRN;
         "IZSxpIec" = _IZSxpIec;
+        "1pFDRnu2" = _1pFDRnu2;
         "fabric-1.19" = _MI00Rv7v;
         "fabric-1.19.1" = _MI00Rv7v;
         "fabric-1.19.2" = _MI00Rv7v;
@@ -53,12 +59,14 @@ let
         "fabric-26.1.2" = _cnO1Dutt;
         "fabric-26.2" = _EjAKjNRN;
         "fabric-26.3" = _IZSxpIec;
+        "fabric-26.4" = _1pFDRnu2;
         "pkg-1.19.4-1.0.0" = _MI00Rv7v;
         "pkg-1.21.x-1.1.0" = _Dpo6WZcQ;
         "pkg-26.1.x-1.1.0" = _cnO1Dutt;
         "pkg-26.2-1.1.0" = _EjAKjNRN;
         "pkg-26.3-1.1.0" = _IZSxpIec;
-        "default" = _IZSxpIec;
+        "pkg-26.4-1.2.0" = _1pFDRnu2;
+        "default" = _1pFDRnu2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extended_time_potion";

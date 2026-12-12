@@ -261,6 +261,21 @@ let
             "file" = "allstacksinfinite-14.3.0.11.jar";
             "hash" = "sha512-pLM08Pz/5lwMoUxI3lCuW3rux+ab95Dwv2iqqp4jdLo/+VXQ9Hdw+BVfZHoJtH8tDY6yErCWotmgMmoEfkldJA==";
         };
+        _EcbBNxQh = {
+            "id" = "EcbBNxQh";
+            "file" = "allstacksinfinite-17.3.1.11.jar";
+            "hash" = "sha512-kOysDX8uxTMRgyBbS4BHJX2sJ96xFD7xCM/RyK9z3WGtbILcVcYpGbCs7R61ijETGAJVBVoBf8gHyl23YTp/zg==";
+        };
+        _OPYzJ7Od = {
+            "id" = "OPYzJ7Od";
+            "file" = "allstacksinfinite-17.1.2.11.jar";
+            "hash" = "sha512-xTXU4REtOBUBEPbdriXGZENkGKdjqZp++aDDSbTT8uTl3xzah9ubyxL/FXbNzTl6cl0l/MesXj4bD9GAM7eTGg==";
+        };
+        _7Rx0MNrf = {
+            "id" = "7Rx0MNrf";
+            "file" = "allstacksinfinite-17.0.3.13.jar";
+            "hash" = "sha512-aJDmD5bWCgZ993cVCIk/SkXvjljJYKBydtwy+F6wh8rkJEIvA2J9ecNIOkb0lijRJG5ZTgwRBpsTzyk94q1LaA==";
+        };
     in {
         "icQYNBu4" = _icQYNBu4;
         "PkKu4D5X" = _PkKu4D5X;
@@ -314,27 +329,33 @@ let
         "ZylDduje" = _ZylDduje;
         "t9tvcm9E" = _t9tvcm9E;
         "GRTbF5AV" = _GRTbF5AV;
+        "EcbBNxQh" = _EcbBNxQh;
+        "OPYzJ7Od" = _OPYzJ7Od;
+        "7Rx0MNrf" = _7Rx0MNrf;
         "forge-1.20.1" = _GRTbF5AV;
         "forge-26.1" = _fqPcSPce;
         "forge-26.1.1" = _fqPcSPce;
-        "forge-26.1.2" = _35UOoaB3;
-        "forge-26.2" = _35UOoaB3;
-        "forge-26.3" = _35UOoaB3;
+        "forge-26.1.2" = _EcbBNxQh;
+        "forge-26.2" = _EcbBNxQh;
+        "forge-26.3" = _EcbBNxQh;
+        "forge-26.4" = _EcbBNxQh;
         "neoforge-26.1" = _aKpPQXFW;
         "neoforge-26.1.1" = _aKpPQXFW;
-        "neoforge-26.1.2" = _VEvr505C;
-        "neoforge-26.2" = _VEvr505C;
-        "neoforge-26.3" = _VEvr505C;
+        "neoforge-26.1.2" = _OPYzJ7Od;
+        "neoforge-26.2" = _OPYzJ7Od;
+        "neoforge-26.3" = _OPYzJ7Od;
         "neoforge-1.21.1" = _ZylDduje;
         "neoforge-1.21.11" = _LUPzBvfs;
+        "neoforge-26.4" = _OPYzJ7Od;
         "fabric-26.1" = _W9kiclxX;
         "fabric-26.1.1" = _W9kiclxX;
-        "fabric-26.1.2" = _HZgGoXum;
-        "fabric-26.2" = _HZgGoXum;
-        "fabric-26.3" = _HZgGoXum;
+        "fabric-26.1.2" = _7Rx0MNrf;
+        "fabric-26.2" = _7Rx0MNrf;
+        "fabric-26.3" = _7Rx0MNrf;
         "fabric-1.21.11" = _yJnhY1EQ;
         "fabric-1.21.1" = _ma1GdTwL;
         "fabric-1.20.1" = _t9tvcm9E;
+        "fabric-26.4" = _7Rx0MNrf;
         "quilt-26.1" = _yBAF4OpK;
         "quilt-26.1.1" = _yBAF4OpK;
         "quilt-26.1.2" = _yBAF4OpK;
@@ -389,7 +410,10 @@ let
         "pkg-14.1.0.11" = _ZylDduje;
         "pkg-14.0.0.11" = _t9tvcm9E;
         "pkg-14.3.0.11" = _GRTbF5AV;
-        "default" = _GRTbF5AV;
+        "pkg-17.3.1.11" = _EcbBNxQh;
+        "pkg-17.1.2.11" = _OPYzJ7Od;
+        "pkg-17.0.3.13" = _7Rx0MNrf;
+        "default" = _7Rx0MNrf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "all-stacks-infinite";

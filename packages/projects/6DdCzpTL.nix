@@ -761,6 +761,36 @@ let
             "file" = "mclogs-velocity-26.1-3.3.4-all.jar";
             "hash" = "sha512-anY77NpLqgoROl040U5ZJIg5UZjqiP13E70tPqvC2A3AbtXIKAJa7u876P8GJvNwZgZC/Z66trgJLdFpPIcGRg==";
         };
+        _5KE5pEiD = {
+            "id" = "5KE5pEiD";
+            "file" = "mclogs-bukkit-26.4-3.4.0-all.jar";
+            "hash" = "sha512-TDIHxrIGJgUwC92I9JIpk/l131vlJ5QXS5foKc1JZ0jQTq5QXPU1DUIYD84v+miK9aQulgFLTtRXtMs9ck7oSQ==";
+        };
+        _uCAnFc5x = {
+            "id" = "uCAnFc5x";
+            "file" = "mclogs-bungeecord-26.4-3.4.0-all.jar";
+            "hash" = "sha512-X7fJ1nH7BtziKTWWmihDqheZiCZ7nLapHyz+7tNlYVRAmeSR/c8QRB5housXlmZ5eF88IbMCKAb1i49vij5QPw==";
+        };
+        _MeTTtAlt = {
+            "id" = "MeTTtAlt";
+            "file" = "mclo.gs-forge-26.4-3.4.0.jar";
+            "hash" = "sha512-LIlX87DwfFE+9CyndifcUV1UF8nejc49JXFRQ256+F4SxrA4APbq8b8urShzWK79kURjAixLo2f/1gbfov3brA==";
+        };
+        _fU1GQ1GA = {
+            "id" = "fU1GQ1GA";
+            "file" = "mclogs-fabric-26.4-3.4.0.jar";
+            "hash" = "sha512-B/jm1fPwnA3TP48m0Hkxma+ORvIwCl0AWqxBZsix+3AsagSJfSsIyppzLcTprRA8NBEY59+GU9SUN8shiWMOnA==";
+        };
+        _JZQgk9ix = {
+            "id" = "JZQgk9ix";
+            "file" = "mclogs-neoforge-26.4-3.4.0.jar";
+            "hash" = "sha512-rDgfGJPJTlmq7zrofMtRjTyMqIg4gpMWi2I6DDQTdF9ae89dmfbbpOqz+lI61ZfoFhFV1trHn0KMWB64MPWXvw==";
+        };
+        _Pgx8vBnt = {
+            "id" = "Pgx8vBnt";
+            "file" = "mclogs-velocity-26.4-3.4.0-all.jar";
+            "hash" = "sha512-DS9HyrkrZtIBtppwVbDXmfmWQedMwpQBFogEFxFXJKbiCcLpy4Oo9r8FydIaxXMUVBFIpqVjfPWDOZmFZnizUw==";
+        };
     in {
         "MJJfOfo3" = _MJJfOfo3;
         "HPmoOgco" = _HPmoOgco;
@@ -914,6 +944,12 @@ let
         "rurrlSyu" = _rurrlSyu;
         "EAkkN1tM" = _EAkkN1tM;
         "ELBMshXW" = _ELBMshXW;
+        "5KE5pEiD" = _5KE5pEiD;
+        "uCAnFc5x" = _uCAnFc5x;
+        "MeTTtAlt" = _MeTTtAlt;
+        "fU1GQ1GA" = _fU1GQ1GA;
+        "JZQgk9ix" = _JZQgk9ix;
+        "Pgx8vBnt" = _Pgx8vBnt;
         "paper-1.13" = _eBwr2AoS;
         "paper-1.13.1" = _eBwr2AoS;
         "paper-1.13.2" = _eBwr2AoS;
@@ -975,11 +1011,12 @@ let
         "paper-1.21.9" = _YlFaWFJE;
         "paper-1.21.10" = _YlFaWFJE;
         "paper-1.21.11" = _tHAotmyE;
-        "paper-26.1" = _qcEfO2oc;
-        "paper-26.1.1" = _qcEfO2oc;
-        "paper-26.1.2" = _qcEfO2oc;
-        "paper-26.2" = _qcEfO2oc;
-        "paper-26.3" = _qcEfO2oc;
+        "paper-26.1" = _5KE5pEiD;
+        "paper-26.1.1" = _5KE5pEiD;
+        "paper-26.1.2" = _5KE5pEiD;
+        "paper-26.2" = _5KE5pEiD;
+        "paper-26.3" = _5KE5pEiD;
+        "paper-26.4" = _5KE5pEiD;
         "purpur-1.13" = _eBwr2AoS;
         "purpur-1.13.1" = _eBwr2AoS;
         "purpur-1.13.2" = _eBwr2AoS;
@@ -1041,11 +1078,12 @@ let
         "purpur-1.21.9" = _YlFaWFJE;
         "purpur-1.21.10" = _YlFaWFJE;
         "purpur-1.21.11" = _tHAotmyE;
-        "purpur-26.1" = _qcEfO2oc;
-        "purpur-26.1.1" = _qcEfO2oc;
-        "purpur-26.1.2" = _qcEfO2oc;
-        "purpur-26.2" = _qcEfO2oc;
-        "purpur-26.3" = _qcEfO2oc;
+        "purpur-26.1" = _5KE5pEiD;
+        "purpur-26.1.1" = _5KE5pEiD;
+        "purpur-26.1.2" = _5KE5pEiD;
+        "purpur-26.2" = _5KE5pEiD;
+        "purpur-26.3" = _5KE5pEiD;
+        "purpur-26.4" = _5KE5pEiD;
         "spigot-1.13" = _eBwr2AoS;
         "spigot-1.13.1" = _eBwr2AoS;
         "spigot-1.13.2" = _eBwr2AoS;
@@ -1107,11 +1145,12 @@ let
         "spigot-1.21.9" = _YlFaWFJE;
         "spigot-1.21.10" = _YlFaWFJE;
         "spigot-1.21.11" = _tHAotmyE;
-        "spigot-26.1" = _qcEfO2oc;
-        "spigot-26.1.1" = _qcEfO2oc;
-        "spigot-26.1.2" = _qcEfO2oc;
-        "spigot-26.2" = _qcEfO2oc;
-        "spigot-26.3" = _qcEfO2oc;
+        "spigot-26.1" = _5KE5pEiD;
+        "spigot-26.1.1" = _5KE5pEiD;
+        "spigot-26.1.2" = _5KE5pEiD;
+        "spigot-26.2" = _5KE5pEiD;
+        "spigot-26.3" = _5KE5pEiD;
+        "spigot-26.4" = _5KE5pEiD;
         "fabric-1.16" = _r7y0s4Nr;
         "fabric-1.16.1" = _r7y0s4Nr;
         "fabric-1.16.2" = _r7y0s4Nr;
@@ -1164,6 +1203,7 @@ let
         "fabric-26.1.2" = _rurrlSyu;
         "fabric-26.2" = _rurrlSyu;
         "fabric-26.3" = _rurrlSyu;
+        "fabric-26.4" = _fU1GQ1GA;
         "quilt-1.16" = _r7y0s4Nr;
         "quilt-1.16.1" = _r7y0s4Nr;
         "quilt-1.16.2" = _r7y0s4Nr;
@@ -1235,6 +1275,7 @@ let
         "forge-26.1.2" = _1by0xmaS;
         "forge-26.2" = _1by0xmaS;
         "forge-26.3" = _1by0xmaS;
+        "forge-26.4" = _MeTTtAlt;
         "folia-1.13" = _mKxYNXaw;
         "folia-1.13.1" = _mKxYNXaw;
         "folia-1.13.2" = _mKxYNXaw;
@@ -1263,6 +1304,12 @@ let
         "folia-1.19.3" = _mKxYNXaw;
         "folia-1.19.4" = _mKxYNXaw;
         "folia-1.20" = _mKxYNXaw;
+        "folia-26.1" = _5KE5pEiD;
+        "folia-26.1.1" = _5KE5pEiD;
+        "folia-26.1.2" = _5KE5pEiD;
+        "folia-26.2" = _5KE5pEiD;
+        "folia-26.3" = _5KE5pEiD;
+        "folia-26.4" = _5KE5pEiD;
         "neoforge-1.21.4" = _8DQook9v;
         "neoforge-1.21.5" = _uHOmATwC;
         "neoforge-1.21.6" = _Z511jG0L;
@@ -1280,6 +1327,7 @@ let
         "neoforge-26.1.2" = _EAkkN1tM;
         "neoforge-26.2" = _EAkkN1tM;
         "neoforge-26.3" = _EAkkN1tM;
+        "neoforge-26.4" = _JZQgk9ix;
         "bungeecord-1.21" = _ZgTi5Lx5;
         "bungeecord-1.21.1" = _ZgTi5Lx5;
         "bungeecord-1.21.2" = _ZgTi5Lx5;
@@ -1292,11 +1340,12 @@ let
         "bungeecord-1.21.9" = _FPA85kLP;
         "bungeecord-1.21.10" = _FPA85kLP;
         "bungeecord-1.21.11" = _oUFvREuW;
-        "bungeecord-26.1" = _fbXNHzIk;
-        "bungeecord-26.1.1" = _fbXNHzIk;
-        "bungeecord-26.1.2" = _fbXNHzIk;
-        "bungeecord-26.2" = _fbXNHzIk;
-        "bungeecord-26.3" = _fbXNHzIk;
+        "bungeecord-26.1" = _uCAnFc5x;
+        "bungeecord-26.1.1" = _uCAnFc5x;
+        "bungeecord-26.1.2" = _uCAnFc5x;
+        "bungeecord-26.2" = _uCAnFc5x;
+        "bungeecord-26.3" = _uCAnFc5x;
+        "bungeecord-26.4" = _uCAnFc5x;
         "waterfall-1.21" = _ZgTi5Lx5;
         "waterfall-1.21.1" = _ZgTi5Lx5;
         "waterfall-1.21.2" = _ZgTi5Lx5;
@@ -1318,11 +1367,12 @@ let
         "velocity-1.21.9" = _Bg9jyrfy;
         "velocity-1.21.10" = _Bg9jyrfy;
         "velocity-1.21.11" = _9oHtz4Rt;
-        "velocity-26.1" = _ELBMshXW;
-        "velocity-26.1.1" = _ELBMshXW;
-        "velocity-26.1.2" = _ELBMshXW;
-        "velocity-26.2" = _ELBMshXW;
-        "velocity-26.3" = _ELBMshXW;
+        "velocity-26.1" = _Pgx8vBnt;
+        "velocity-26.1.1" = _Pgx8vBnt;
+        "velocity-26.1.2" = _Pgx8vBnt;
+        "velocity-26.2" = _Pgx8vBnt;
+        "velocity-26.3" = _Pgx8vBnt;
+        "velocity-26.4" = _Pgx8vBnt;
         "pkg-2.3.1" = _MJJfOfo3;
         "pkg-2.4.0" = _HPmoOgco;
         "pkg-2.4.1" = _94jqrkYw;
@@ -1376,7 +1426,8 @@ let
         "pkg-3.3.2" = _dmQyDSIv;
         "pkg-3.3.3" = _bwi8FZP6;
         "pkg-3.3.4" = _ELBMshXW;
-        "default" = _ELBMshXW;
+        "pkg-3.4.0" = _Pgx8vBnt;
+        "default" = _Pgx8vBnt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mclogs";

@@ -26,12 +26,18 @@ let
             "file" = "DualBar-1.2.jar";
             "hash" = "sha512-/gt84C022y3H+UQEkfUzVNeB1euSjMY+scm0T69B8w9l73iA+qravOGCzqes7gq8cPVyPKNERhPH7wDum6LQaA==";
         };
+        _Wq1XomCr = {
+            "id" = "Wq1XomCr";
+            "file" = "DualBar-1.2.jar";
+            "hash" = "sha512-Na4GU546u2/7qTOScrgmroPrsG68eEx2fYRNLXjopaLvHCcgoga/s8pRAgB52x/FbIfkzcCyxLrl7YNGupdiOg==";
+        };
     in {
         "qLXDeSPT" = _qLXDeSPT;
         "yOURjwGm" = _yOURjwGm;
         "qMMxfROu" = _qMMxfROu;
         "zLajWfp8" = _zLajWfp8;
         "xFvCY48b" = _xFvCY48b;
+        "Wq1XomCr" = _Wq1XomCr;
         "fabric-1.21.7" = _qMMxfROu;
         "fabric-1.21.8" = _qMMxfROu;
         "fabric-1.21.9" = _qMMxfROu;
@@ -41,6 +47,7 @@ let
         "fabric-26.1.1" = _zLajWfp8;
         "fabric-26.1.2" = _zLajWfp8;
         "fabric-26.2" = _xFvCY48b;
+        "fabric-26.4" = _Wq1XomCr;
         "quilt-1.21.7" = _qMMxfROu;
         "quilt-1.21.8" = _qMMxfROu;
         "quilt-1.21.9" = _qMMxfROu;
@@ -49,10 +56,11 @@ let
         "quilt-26.1" = _zLajWfp8;
         "quilt-26.1.1" = _zLajWfp8;
         "quilt-26.1.2" = _zLajWfp8;
+        "quilt-26.4" = _Wq1XomCr;
         "pkg-1.0" = _qLXDeSPT;
         "pkg-1.1" = _yOURjwGm;
-        "pkg-1.2" = _xFvCY48b;
-        "default" = _xFvCY48b;
+        "pkg-1.2" = _Wq1XomCr;
+        "default" = _Wq1XomCr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dualbar";

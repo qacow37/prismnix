@@ -341,6 +341,11 @@ let
             "file" = "antiblocksrechiseled-fabric-26.4.1.1.jar";
             "hash" = "sha512-rSy1VCS3aY0GY6GKnqAuQxu2NeyiaxFxAUv6CLUfi8dKAL0Q4U2iuxO7U1I2xYzWLIn1jxRF/TRPkRNUfqLspg==";
         };
+        _zzx2mIWl = {
+            "id" = "zzx2mIWl";
+            "file" = "antiblocksrechiseled-forge-26.4.1.1.jar";
+            "hash" = "sha512-5kfPajWsbUhimAgEq+8xGLJwANT5qX9tcri7rkk3CM+kmi2YaCjX2HiCvXsnzosVY1E1X/Cn+YZUN1RTMKppXQ==";
+        };
     in {
         "hfJpQQ6C" = _hfJpQQ6C;
         "aj7xrMCZ" = _aj7xrMCZ;
@@ -410,6 +415,7 @@ let
         "hH4S3p1x" = _hH4S3p1x;
         "2YNRBPpF" = _2YNRBPpF;
         "uDfeH7DY" = _uDfeH7DY;
+        "zzx2mIWl" = _zzx2mIWl;
         "forge-1.20.1" = _T8ekM3pE;
         "forge-1.20.2" = _sB8qRRpO;
         "forge-1.20.3" = _R8AAL5QA;
@@ -423,6 +429,7 @@ let
         "forge-26.1.2" = _GKBsjbEn;
         "forge-26.2" = _OlFxTjgj;
         "forge-26.3" = _hH4S3p1x;
+        "forge-26.4" = _zzx2mIWl;
         "fabric-1.20.1" = _aj7xrMCZ;
         "fabric-1.20.2" = _BaMHzeUX;
         "fabric-1.20.3" = _eDULSFwj;
@@ -491,8 +498,8 @@ let
         "pkg-26.1.1.1" = _4tukU9Bd;
         "pkg-26.2.1.1" = _OlFxTjgj;
         "pkg-26.3.1.1" = _hH4S3p1x;
-        "pkg-26.4.1.1" = _uDfeH7DY;
-        "default" = _uDfeH7DY;
+        "pkg-26.4.1.1" = _zzx2mIWl;
+        "default" = _zzx2mIWl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "antiblocksrechiseled";

@@ -296,6 +296,11 @@ let
             "file" = "scaffoldingdropsnearby-26.1.2-3.6.jar";
             "hash" = "sha512-v0iOUDXXlV6cHV67k1cVV0j9IDD2Y4AAqkgh8hPUQ155G9R/uJepjMXshkqjWhBeMmmKsYipdToB7VJ7CM6CiA==";
         };
+        _iMH9KAl4 = {
+            "id" = "iMH9KAl4";
+            "file" = "scaffoldingdropsnearby-26.4.0-3.6.jar";
+            "hash" = "sha512-q8eTgYA+B9UoT5HJcy/6Otl7rbxHXUeNsyqHPKKYeLSe79fpmsM+pV0MWS+Bqs08Qm2gHRkxo2VLkr5RiKmmqA==";
+        };
     in {
         "LCaqWi3c" = _LCaqWi3c;
         "JB7ERqex" = _JB7ERqex;
@@ -356,6 +361,7 @@ let
         "SOPOTKcB" = _SOPOTKcB;
         "HIDO8lTR" = _HIDO8lTR;
         "tQYpmhMo" = _tQYpmhMo;
+        "iMH9KAl4" = _iMH9KAl4;
         "fabric-1.16.5" = _S4rUVOzv;
         "fabric-1.18.2" = _ZfMXVxxd;
         "fabric-1.19.2" = _wmgHQrOJ;
@@ -385,6 +391,7 @@ let
         "fabric-26.1.2" = _tQYpmhMo;
         "fabric-26.2" = _SOPOTKcB;
         "fabric-26.3" = _HIDO8lTR;
+        "fabric-26.4" = _iMH9KAl4;
         "forge-1.16.5" = _xVaqGq22;
         "forge-1.18.2" = _ZfMXVxxd;
         "forge-1.19.2" = _wmgHQrOJ;
@@ -412,6 +419,7 @@ let
         "forge-26.1.2" = _tQYpmhMo;
         "forge-26.2" = _SOPOTKcB;
         "forge-26.3" = _HIDO8lTR;
+        "forge-26.4" = _iMH9KAl4;
         "quilt-1.18.2" = _ZfMXVxxd;
         "quilt-1.19.2" = _wmgHQrOJ;
         "quilt-1.19.3" = _78Tl2e8e;
@@ -440,6 +448,7 @@ let
         "quilt-26.1.2" = _tQYpmhMo;
         "quilt-26.2" = _SOPOTKcB;
         "quilt-26.3" = _HIDO8lTR;
+        "quilt-26.4" = _iMH9KAl4;
         "neoforge-1.20.2" = _SPyw7ntt;
         "neoforge-1.20.1" = _7qwvCiFS;
         "neoforge-1.20.3" = _zk1iu1iH;
@@ -463,6 +472,7 @@ let
         "neoforge-26.1.2" = _tQYpmhMo;
         "neoforge-26.2" = _SOPOTKcB;
         "neoforge-26.3" = _HIDO8lTR;
+        "neoforge-26.4" = _iMH9KAl4;
         "pkg-1.16.5-1.9-fabric" = _LCaqWi3c;
         "pkg-1.18.2-1.9-fabric" = _JB7ERqex;
         "pkg-1.19.2-2.1-fabric" = _dW2tYzQm;
@@ -522,7 +532,8 @@ let
         "pkg-26.2.0-3.6-fabric+forge+neo" = _SOPOTKcB;
         "pkg-26.3.0-3.6-fabric+forge+neo" = _HIDO8lTR;
         "pkg-26.1.2-3.6-fabric+forge+neo" = _tQYpmhMo;
-        "default" = _tQYpmhMo;
+        "pkg-26.4.0-3.6-fabric+forge+neo" = _iMH9KAl4;
+        "default" = _iMH9KAl4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scaffolding-drops-nearby";

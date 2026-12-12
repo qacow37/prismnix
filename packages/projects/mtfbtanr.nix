@@ -446,6 +446,11 @@ let
             "file" = "biomespawnpoint-26.3.0-4.1.jar";
             "hash" = "sha512-CffH3PDh837A4S5/m1/1g3M2NIoXEw6QAMS6xZSu49V71REw9KaAnueDUP+kNuQ1v2uxwKEuvh1uVkV4486bAQ==";
         };
+        _7eDxYIau = {
+            "id" = "7eDxYIau";
+            "file" = "biomespawnpoint-26.4.0-4.1.jar";
+            "hash" = "sha512-h9tnbO0hwNWtqu8jutVH/RuWgmG1O5r85tTnOlpP9xZcd/oyFrxyx01OKYY2e3cbcP7z1UUpDg0d3l2jdwHcqQ==";
+        };
     in {
         "70IMoo2X" = _70IMoo2X;
         "HSB59z7r" = _HSB59z7r;
@@ -536,6 +541,7 @@ let
         "WtWc9RGZ" = _WtWc9RGZ;
         "XGKHmkkJ" = _XGKHmkkJ;
         "St5V0Xgm" = _St5V0Xgm;
+        "7eDxYIau" = _7eDxYIau;
         "fabric-1.16.5" = _dLxzDsAH;
         "fabric-1.18.2" = _dfR6WOXv;
         "fabric-1.19.2" = _DWINMfBG;
@@ -565,6 +571,7 @@ let
         "fabric-26.1.2" = _XGKHmkkJ;
         "fabric-26.2" = _K0nqmskQ;
         "fabric-26.3" = _St5V0Xgm;
+        "fabric-26.4" = _7eDxYIau;
         "forge-1.16.5" = _xDcHoUkb;
         "forge-1.18.2" = _dfR6WOXv;
         "forge-1.19.2" = _DWINMfBG;
@@ -592,6 +599,7 @@ let
         "forge-26.1.2" = _XGKHmkkJ;
         "forge-26.2" = _K0nqmskQ;
         "forge-26.3" = _St5V0Xgm;
+        "forge-26.4" = _7eDxYIau;
         "quilt-1.18.2" = _dfR6WOXv;
         "quilt-1.19.2" = _DWINMfBG;
         "quilt-1.19.3" = _eyjDIBed;
@@ -620,6 +628,7 @@ let
         "quilt-26.1.2" = _XGKHmkkJ;
         "quilt-26.2" = _K0nqmskQ;
         "quilt-26.3" = _St5V0Xgm;
+        "quilt-26.4" = _7eDxYIau;
         "neoforge-1.20.2" = _zohBtc20;
         "neoforge-1.20.1" = _ABBcFu9c;
         "neoforge-1.20.3" = _tthrD6A8;
@@ -643,6 +652,7 @@ let
         "neoforge-26.1.2" = _XGKHmkkJ;
         "neoforge-26.2" = _K0nqmskQ;
         "neoforge-26.3" = _St5V0Xgm;
+        "neoforge-26.4" = _7eDxYIau;
         "pkg-1.16.5-1.0-fabric" = _70IMoo2X;
         "pkg-1.18.2-1.0-fabric" = _HSB59z7r;
         "pkg-1.19.2-1.0-fabric" = _PL9MJfPk;
@@ -732,7 +742,8 @@ let
         "pkg-1.21.1-4.1-fabric+forge+neo" = _WtWc9RGZ;
         "pkg-26.1.2-4.1-fabric+forge+neo" = _XGKHmkkJ;
         "pkg-26.3.0-4.1-fabric+forge+neo" = _St5V0Xgm;
-        "default" = _St5V0Xgm;
+        "pkg-26.4.0-4.1-fabric+forge+neo" = _7eDxYIau;
+        "default" = _7eDxYIau;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biome-spawn-point";

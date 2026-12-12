@@ -416,6 +416,11 @@ let
             "file" = "healingsoup-26.1.2-5.5.jar";
             "hash" = "sha512-nJKQ87CoJoyXhuP7ic+HmXVJDivOi3HbHJb8gkP1CWoVZGpZp/Ou6IvxZqbm/NUN3ryajBbMJwaK1ZGb0R+H2Q==";
         };
+        _b837kHdm = {
+            "id" = "b837kHdm";
+            "file" = "healingsoup-26.4.0-5.5.jar";
+            "hash" = "sha512-6fInEKInGaPAO/wREVAzd9eLiiV4BXVp6Bl5gJ0QphbbFU6rJFknwzwTRPjyowUKgRfhwIoU3MuJNxIc8VyPrg==";
+        };
     in {
         "fB7UkYXe" = _fB7UkYXe;
         "oEqUHdCL" = _oEqUHdCL;
@@ -500,6 +505,7 @@ let
         "dU9IdtdB" = _dU9IdtdB;
         "g06jjnar" = _g06jjnar;
         "SdL4MCCu" = _SdL4MCCu;
+        "b837kHdm" = _b837kHdm;
         "fabric-1.16.5" = _ztUQ0Bu8;
         "fabric-1.18.2" = _GyblKL05;
         "fabric-1.19.2" = _L5nhs3eK;
@@ -529,6 +535,7 @@ let
         "fabric-26.1.2" = _SdL4MCCu;
         "fabric-26.2" = _dU9IdtdB;
         "fabric-26.3" = _g06jjnar;
+        "fabric-26.4" = _b837kHdm;
         "forge-1.16.5" = _R6TdJxUn;
         "forge-1.18.2" = _GyblKL05;
         "forge-1.19.2" = _L5nhs3eK;
@@ -556,6 +563,7 @@ let
         "forge-26.1.2" = _SdL4MCCu;
         "forge-26.2" = _dU9IdtdB;
         "forge-26.3" = _g06jjnar;
+        "forge-26.4" = _b837kHdm;
         "quilt-1.18.2" = _GyblKL05;
         "quilt-1.19.2" = _L5nhs3eK;
         "quilt-1.19.3" = _lqLCG8TO;
@@ -584,6 +592,7 @@ let
         "quilt-26.1.2" = _SdL4MCCu;
         "quilt-26.2" = _dU9IdtdB;
         "quilt-26.3" = _g06jjnar;
+        "quilt-26.4" = _b837kHdm;
         "neoforge-1.20.2" = _SyV7lEU7;
         "neoforge-1.20.1" = _be3SzKBg;
         "neoforge-1.20.3" = _pZrwWBHJ;
@@ -607,6 +616,7 @@ let
         "neoforge-26.1.2" = _SdL4MCCu;
         "neoforge-26.2" = _dU9IdtdB;
         "neoforge-26.3" = _g06jjnar;
+        "neoforge-26.4" = _b837kHdm;
         "pkg-1.16.5-2.7-fabric" = _fB7UkYXe;
         "pkg-1.18.2-2.7-fabric" = _oEqUHdCL;
         "pkg-1.19.2-2.8-fabric" = _H2zP7viW;
@@ -690,7 +700,8 @@ let
         "pkg-26.2.0-5.5-fabric+forge+neo" = _dU9IdtdB;
         "pkg-26.3.0-5.5-fabric+forge+neo" = _g06jjnar;
         "pkg-26.1.2-5.5-fabric+forge+neo" = _SdL4MCCu;
-        "default" = _SdL4MCCu;
+        "pkg-26.4.0-5.5-fabric+forge+neo" = _b837kHdm;
+        "default" = _b837kHdm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "healing-soup";

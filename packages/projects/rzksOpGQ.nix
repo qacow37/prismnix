@@ -86,6 +86,16 @@ let
             "file" = "ticket-of-eternal-keep-1.3.7-26.3.jar";
             "hash" = "sha512-HYX6y3ZWgSDjrkws2ZIajdElmJjsLNmRcC308VIP56ntMQKaFtjbrSPvrp9fHBbDRG8T1rA0FQcGZmL6fwPLbA==";
         };
+        _HZuLrtL6 = {
+            "id" = "HZuLrtL6";
+            "file" = "ticket-of-eternal-keep-1.3.7-26.4.jar";
+            "hash" = "sha512-mhVcdetWbgrmV84H9qbukxjDRmc/OnRLmB9PnEoY6+1a7k7TnUM0VyxNjOieVev6cvfhrSs0Tyi1y6yeHqXRiw==";
+        };
+        _uSKIyuuh = {
+            "id" = "uSKIyuuh";
+            "file" = "ticket-of-eternal-keep-1.3.8-26.4.jar";
+            "hash" = "sha512-7gnD6+7W2s8FmkPGv2fCjSlJ6OHg0dzsDzPeImGTsqQOF5vl/h5kUkg7GztgboS/qA+I4Y7JxrOAalzjS6rNkw==";
+        };
     in {
         "lfnLE41q" = _lfnLE41q;
         "Rj4q6wXD" = _Rj4q6wXD;
@@ -104,6 +114,8 @@ let
         "QVDt0hgn" = _QVDt0hgn;
         "IyzIaT2S" = _IyzIaT2S;
         "slvT4h4s" = _slvT4h4s;
+        "HZuLrtL6" = _HZuLrtL6;
+        "uSKIyuuh" = _uSKIyuuh;
         "fabric-1.20.4" = _Rj4q6wXD;
         "fabric-1.20.1" = _wGhy4wCl;
         "fabric-1.21" = _abJ34j45;
@@ -123,6 +135,7 @@ let
         "fabric-26.1.2" = _YZiG6aox;
         "fabric-26.2" = _QVDt0hgn;
         "fabric-26.3" = _slvT4h4s;
+        "fabric-26.4" = _uSKIyuuh;
         "pkg-1.1.0" = _lfnLE41q;
         "pkg-1.2.0" = _Rj4q6wXD;
         "pkg-1.2.1-1.20.1" = _wGhy4wCl;
@@ -139,7 +152,9 @@ let
         "pkg-1.3.6-26.2" = _Q5klma0o;
         "pkg-1.3.7-26.2" = _QVDt0hgn;
         "pkg-1.3.7-26.3" = _slvT4h4s;
-        "default" = _slvT4h4s;
+        "pkg-1.3.7-26.4" = _HZuLrtL6;
+        "pkg-1.3.8-26.4" = _uSKIyuuh;
+        "default" = _uSKIyuuh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ticket-of-eternal-keep";

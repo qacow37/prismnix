@@ -441,6 +441,11 @@ let
             "file" = "movement-in-gui-v1.1.1-mc26.3+build.19.jar";
             "hash" = "sha512-RSMVIi08aaNF+vgmKJL4r1cxvenP3UQcLVTfq+UWVrXt47WjZwwLWhiY+afZYkJqlZ5MSI1keKqp5nHj2qEFCw==";
         };
+        _tEGfZBT0 = {
+            "id" = "tEGfZBT0";
+            "file" = "movement-in-gui-v1.1.1-mc26.4+build.20.jar";
+            "hash" = "sha512-iPUCzrj/hfKUKr0/Zi0+/dEa/C/t5S44SQBoCDGBpsvrfZDMGNZaplR6oHgZ0mKp1nIto+FFyq6r+OopZW6RrQ==";
+        };
     in {
         "liJwwekp" = _liJwwekp;
         "B6Tsj1iU" = _B6Tsj1iU;
@@ -530,6 +535,7 @@ let
         "JdoNaQDJ" = _JdoNaQDJ;
         "gIaEtd5n" = _gIaEtd5n;
         "1gzAZp5N" = _1gzAZp5N;
+        "tEGfZBT0" = _tEGfZBT0;
         "fabric-1.14" = _Z64weMij;
         "fabric-1.14.1" = _Z64weMij;
         "fabric-1.14.2" = _Z64weMij;
@@ -578,6 +584,7 @@ let
         "fabric-26.1.2" = _JdoNaQDJ;
         "fabric-26.2" = _gIaEtd5n;
         "fabric-26.3" = _1gzAZp5N;
+        "fabric-26.4" = _tEGfZBT0;
         "pkg-1.0.0" = _QvvViqeJ;
         "pkg-1.0.1" = _oZ6omky5;
         "pkg-1.0.2" = _tEtC59iZ;
@@ -594,7 +601,8 @@ let
         "pkg-1.1.1+build.16" = _JdoNaQDJ;
         "pkg-1.1.1+build.18" = _gIaEtd5n;
         "pkg-1.1.1+build.19" = _1gzAZp5N;
-        "default" = _1gzAZp5N;
+        "pkg-1.1.1+build.20" = _tEGfZBT0;
+        "default" = _tEGfZBT0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "movement-in-gui";

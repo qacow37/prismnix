@@ -256,6 +256,26 @@ let
             "file" = "simplemusket-fabric-26.1.2-1.12.0.jar";
             "hash" = "sha512-pLKkrKslcf8OTiF7j6GeQo/EEDZYMsDB/g42kqQJdutnJgkply/u9yNa75y6gQ/Y8fnkJ+24HeTEo3XqKGXVPg==";
         };
+        _vp9xfnfg = {
+            "id" = "vp9xfnfg";
+            "file" = "simplemusket-neoforge-26.1.2-1.12.1.jar";
+            "hash" = "sha512-hDuRNjxIyNqCBiahZEFp3R7KAXkHEaflIn3uuWREWYjewjKrH/hAMrecvn8SaWiAfmrwmOkRsXiJH5qGD045Qw==";
+        };
+        _bPk5hUVY = {
+            "id" = "bPk5hUVY";
+            "file" = "simplemusket-fabric-26.1.2-1.12.1.jar";
+            "hash" = "sha512-2tLJ8SKxX+qIGxxowMI40Pv644eqJMsQ1gNXjVoyqaGuYNEBOVxulkG1qtrtRqgNzSCaJgagEhsdyU63ZLBafA==";
+        };
+        _4S1IXcxm = {
+            "id" = "4S1IXcxm";
+            "file" = "simplemusket-neoforge-26.4-1.12.1.jar";
+            "hash" = "sha512-+1de/uGX/UYrVZ3vCmx4uyb0njNY5vnUBzu94yUFczAlWM/MyNsEZEKQzhEKNAT2jjWj8lPkynMeDzIrJud+kw==";
+        };
+        _p5iljVAd = {
+            "id" = "p5iljVAd";
+            "file" = "simplemusket-fabric-26.4-1.12.1.jar";
+            "hash" = "sha512-1rdH+DRqv71DsDAs7ov1RhymUaMGfm1tVy+/Yrt7hXL53LuqAFb0o6USGoLgJmwVarSbbnWWMAUIgWrW8f4f2w==";
+        };
     in {
         "Z52ufDHr" = _Z52ufDHr;
         "pDXTpP30" = _pDXTpP30;
@@ -308,17 +328,23 @@ let
         "fAC5u9Du" = _fAC5u9Du;
         "Nv1j8hgc" = _Nv1j8hgc;
         "suJ1f2BS" = _suJ1f2BS;
+        "vp9xfnfg" = _vp9xfnfg;
+        "bPk5hUVY" = _bPk5hUVY;
+        "4S1IXcxm" = _4S1IXcxm;
+        "p5iljVAd" = _p5iljVAd;
         "forge-1.18.2" = _3PtlhORm;
         "forge-1.19.2" = _rVVgL9N2;
         "forge-1.20.1" = _JLRrfESC;
         "neoforge-1.20.1" = _xZfHLikD;
         "neoforge-1.21" = _XtnJRjGf;
         "neoforge-1.21.1" = _H7UmG0PN;
-        "neoforge-26.1.2" = _Nv1j8hgc;
+        "neoforge-26.1.2" = _vp9xfnfg;
+        "neoforge-26.4" = _4S1IXcxm;
         "fabric-1.20.1" = _Hxvl0Y5E;
         "fabric-1.21" = _5Oyxgd3U;
         "fabric-1.21.1" = _fAC5u9Du;
-        "fabric-26.1.2" = _suJ1f2BS;
+        "fabric-26.1.2" = _bPk5hUVY;
+        "fabric-26.4" = _p5iljVAd;
         "pkg-1.1.0" = _pDXTpP30;
         "pkg-1.2.0" = _pgLVGKKk;
         "pkg-1.3.0" = _Waz46Pgs;
@@ -338,7 +364,8 @@ let
         "pkg-1.10.0" = _qeaBdHYR;
         "pkg-1.11.0" = _fAC5u9Du;
         "pkg-1.12.0" = _suJ1f2BS;
-        "default" = _suJ1f2BS;
+        "pkg-1.12.1" = _p5iljVAd;
+        "default" = _p5iljVAd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-musket";

@@ -56,6 +56,21 @@ let
             "file" = "moarconcrete-2.0.0+mc26.3.jar";
             "hash" = "sha512-tMk5TPmclQN8Py8Kf9M8rVgjtkSs5fFAqObvn0Q4eYbVL5YQNZRgaJ57MVjm5BGt05prLK/QUfSVnF6NaOvq1g==";
         };
+        _y85rPi5o = {
+            "id" = "y85rPi5o";
+            "file" = "moarconcrete-neoforge-2.1.0-mc26.1.x.jar";
+            "hash" = "sha512-jkEfJKaOZUo8aZm7X5FumRUl5pW+riqy57Bg7yUXNDJkP8M5baXGAYKG8WTbalshSr7KLoth/ILgbCzylMRj/w==";
+        };
+        _aBtRxwqM = {
+            "id" = "aBtRxwqM";
+            "file" = "moarconcrete-neoforge-2.1.0-mc26.2.jar";
+            "hash" = "sha512-7TPQ6Lzypvc6mv38PgaXktnebpYPtdYHTBo+omB/juRqRVagkvYb29UzEY6U7xNL0dcKW/6DJhLMkizcLMgN5A==";
+        };
+        _8Z7pYGxt = {
+            "id" = "8Z7pYGxt";
+            "file" = "moarconcrete-neoforge-2.1.0-mc26.3-26.4.jar";
+            "hash" = "sha512-GYkKFjZwpxIwaSzree6UMl2biYxGKs9/J4Bj9RJvQ/qHN9CesyPBT4Vn7HhVhEYURdwMwVkObZ0RxeCjkUhNyw==";
+        };
     in {
         "o1Fn2BFU" = _o1Fn2BFU;
         "6u0yGH1J" = _6u0yGH1J;
@@ -68,6 +83,9 @@ let
         "qUY5VNEL" = _qUY5VNEL;
         "2tTHooIt" = _2tTHooIt;
         "ttEh4E8a" = _ttEh4E8a;
+        "y85rPi5o" = _y85rPi5o;
+        "aBtRxwqM" = _aBtRxwqM;
+        "8Z7pYGxt" = _8Z7pYGxt;
         "fabric-1.21" = _hG50ZysI;
         "fabric-1.21.1" = _hG50ZysI;
         "fabric-1.21.2" = _PR1k3M6W;
@@ -86,6 +104,12 @@ let
         "fabric-26.2" = _2tTHooIt;
         "fabric-26.3" = _ttEh4E8a;
         "fabric-26.4" = _ttEh4E8a;
+        "neoforge-26.1.2" = _y85rPi5o;
+        "neoforge-26.1.1" = _y85rPi5o;
+        "neoforge-26.1" = _y85rPi5o;
+        "neoforge-26.2" = _aBtRxwqM;
+        "neoforge-26.4" = _8Z7pYGxt;
+        "neoforge-26.3" = _8Z7pYGxt;
         "pkg-1.1.0" = _o1Fn2BFU;
         "pkg-1.2.0" = _6u0yGH1J;
         "pkg-1.3.0" = _DZD438nK;
@@ -97,7 +121,10 @@ let
         "pkg-2.0.0+mc26.1" = _qUY5VNEL;
         "pkg-2.0.0+mc26.2" = _2tTHooIt;
         "pkg-2.0.0+mc26.3-4" = _ttEh4E8a;
-        "default" = _ttEh4E8a;
+        "pkg-2.1.0+mc26.1" = _y85rPi5o;
+        "pkg-2.1.0+mc26.2" = _aBtRxwqM;
+        "pkg-2.1.0+mc26.3" = _8Z7pYGxt;
+        "default" = _8Z7pYGxt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moar-concrete";

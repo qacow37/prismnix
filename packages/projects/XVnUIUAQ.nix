@@ -336,6 +336,26 @@ let
             "file" = "snow-3.0.1+26.3-neoforge.jar";
             "hash" = "sha512-wpFZEMB1ESnZ3wUAIiHaJhtexWzGNv31069yTRRkes0pS2vh2D2802JBHkzXRduaQtKFJk2dY5XEVHPR+NSNxQ==";
         };
+        _6YJbFWKU = {
+            "id" = "6YJbFWKU";
+            "file" = "snow-3.1.0+26.2-neoforge.jar";
+            "hash" = "sha512-Z3H+26r6dOLffeWuh6KROWq8t4KbMk3tKvnuen2sGo3EF/W9aE1OVuCOtm5r9XZO51+8VNvBJrVA4sEyz/0Hyg==";
+        };
+        _aA642B6T = {
+            "id" = "aA642B6T";
+            "file" = "snow-3.1.0+26.2-fabric.jar";
+            "hash" = "sha512-4qJfmzdYUlrz35w9DzmJldj4/yUhiLenoRTwUvsBMb0XvagbMYeXC7KX6hsOl4OS9bXnOniHZDiL/TlnMb1N5A==";
+        };
+        _xSoD1oHV = {
+            "id" = "xSoD1oHV";
+            "file" = "snow-3.1.0+26.4-fabric.jar";
+            "hash" = "sha512-GreEpVMJWcLkbH3BnwNCPTbRQgBODQcmMGJG3YvaHt1zIbK6+9pY1QlF4eROJdFWiUMSHEOcps1bVIc7yn9Yxw==";
+        };
+        _mF3553Cg = {
+            "id" = "mF3553Cg";
+            "file" = "snow-3.1.0+26.4-neoforge.jar";
+            "hash" = "sha512-zQR1xuyvJpduNTyzLxaqrKzXH3nRx824eB+VsvosYGsxsLFAqLxt2CxFyC2JCdyX7ipK8CHiRgTHE5wzaFR6gg==";
+        };
     in {
         "OZ3jA9SN" = _OZ3jA9SN;
         "VyauBw6t" = _VyauBw6t;
@@ -404,6 +424,10 @@ let
         "tWyjPQYS" = _tWyjPQYS;
         "GjZ80tzy" = _GjZ80tzy;
         "yHbuz2y8" = _yHbuz2y8;
+        "6YJbFWKU" = _6YJbFWKU;
+        "aA642B6T" = _aA642B6T;
+        "xSoD1oHV" = _xSoD1oHV;
+        "mF3553Cg" = _mF3553Cg;
         "fabric-1.18" = _OZ3jA9SN;
         "fabric-1.18.1" = _OZ3jA9SN;
         "fabric-1.18.2" = _OZ3jA9SN;
@@ -437,10 +461,12 @@ let
         "fabric-26.1.2" = _Z8lQvzF4;
         "fabric-26.2-rc-1" = _Z8lQvzF4;
         "fabric-26.2-rc-2" = _Z8lQvzF4;
-        "fabric-26.2" = _eAaPci2N;
+        "fabric-26.2" = _aA642B6T;
         "fabric-26.3" = _GjZ80tzy;
-        "neoforge-26.2" = _tWyjPQYS;
+        "fabric-26.4" = _xSoD1oHV;
+        "neoforge-26.2" = _6YJbFWKU;
         "neoforge-26.3" = _yHbuz2y8;
+        "neoforge-26.4" = _mF3553Cg;
         "pkg-1.0.0+1.18.2" = _OZ3jA9SN;
         "pkg-1.0.0+1.19.2" = _VyauBw6t;
         "pkg-1.0.0+1.19.3" = _WNdhHm3J;
@@ -508,7 +534,11 @@ let
         "pkg-3.0.1+26.2-neoforge" = _tWyjPQYS;
         "pkg-3.0.1+26.3-fabric" = _GjZ80tzy;
         "pkg-3.0.1+26.3-neoforge" = _yHbuz2y8;
-        "default" = _yHbuz2y8;
+        "pkg-3.1.0+26.2-neoforge" = _6YJbFWKU;
+        "pkg-3.1.0+26.2-fabric" = _aA642B6T;
+        "pkg-3.1.0+26.4-fabric" = _xSoD1oHV;
+        "pkg-3.1.0+26.4-neoforge" = _mF3553Cg;
+        "default" = _mF3553Cg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snow-under-trees-remastered";

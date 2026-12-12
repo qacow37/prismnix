@@ -561,6 +561,11 @@ let
             "file" = "enchantonce-26.3-2.7.1.jar";
             "hash" = "sha512-lORgew1b0rDyg9Vp3kFcVqRMyo8rQ4aC4THcbm9IgiqDYKs73U7/H+6pmO+ATUKsmJMPOSCFIREfZpvVCY+hQA==";
         };
+        _80ih8xzh = {
+            "id" = "80ih8xzh";
+            "file" = "enchantonce-26.4-2.7.1-beta.jar";
+            "hash" = "sha512-cpYmCUafkClFJjwASYrY/GmD8270QdLDMEOsHBfjFQm+vh2HKhjwyzbIgow8tcMgzuuPMVC+w1/PMQUIZZOxqw==";
+        };
     in {
         "sBckdwjD" = _sBckdwjD;
         "48zD7zT5" = _48zD7zT5;
@@ -674,6 +679,7 @@ let
         "UJJeLdmC" = _UJJeLdmC;
         "XOV2gTq9" = _XOV2gTq9;
         "wM7zqXCP" = _wM7zqXCP;
+        "80ih8xzh" = _80ih8xzh;
         "neoforge-1.21.4" = _oyoNDYr6;
         "neoforge-1.21.1" = _dfazvrAq;
         "neoforge-1.21.5" = _Bo5Z5tkn;
@@ -692,6 +698,7 @@ let
         "neoforge-26.1.2" = _nvtTnUI6;
         "neoforge-26.2" = _uhPag506;
         "neoforge-26.3" = _wM7zqXCP;
+        "neoforge-26.4" = _80ih8xzh;
         "forge-1.21" = _4aNrCPnu;
         "forge-1.21.1" = _4aNrCPnu;
         "forge-1.21.3" = _H9tpMJuV;
@@ -812,7 +819,8 @@ let
         "pkg-1.20.1-forge-2.7.0" = _UJJeLdmC;
         "pkg-26.3-2.7.0" = _XOV2gTq9;
         "pkg-26.3-2.7.1" = _wM7zqXCP;
-        "default" = _wM7zqXCP;
+        "pkg-26.4-2.7.1-beta" = _80ih8xzh;
+        "default" = _80ih8xzh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantonce";

@@ -506,6 +506,11 @@ let
             "file" = "netherportalspread-26.3.0-8.8.jar";
             "hash" = "sha512-1QH0jNjiBNSPrRfPH2KfGCjyYPoiEhcJMq75DAe93Z4FXcBz02S4DqfBoyZqugfbBy6ky56m+j+EbL3vRCkr6w==";
         };
+        _mzTi0exo = {
+            "id" = "mzTi0exo";
+            "file" = "netherportalspread-26.4.0-8.8.jar";
+            "hash" = "sha512-mFDZms5QAvYcLFfszMfTP06gvF8un/GylzjyRo9KjtsrUtEhX+uH7TbsdacqDDhzPHgD8viuUjuX4S/e9OMIUw==";
+        };
     in {
         "Qs1W8ECr" = _Qs1W8ECr;
         "WdJNnmgw" = _WdJNnmgw;
@@ -608,6 +613,7 @@ let
         "pA9GlNP5" = _pA9GlNP5;
         "74kZaFA9" = _74kZaFA9;
         "bQ6IqRSu" = _bQ6IqRSu;
+        "mzTi0exo" = _mzTi0exo;
         "fabric-1.16.5" = _IjkKiZnN;
         "fabric-1.18.2" = _Z0wnB2CW;
         "fabric-1.19.2" = _3IpJ3l1D;
@@ -637,6 +643,7 @@ let
         "fabric-26.1.2" = _74kZaFA9;
         "fabric-26.2" = _jNTTKZBH;
         "fabric-26.3" = _bQ6IqRSu;
+        "fabric-26.4" = _mzTi0exo;
         "forge-1.16.5" = _tv898Bzv;
         "forge-1.18.2" = _Z0wnB2CW;
         "forge-1.19.2" = _3IpJ3l1D;
@@ -664,6 +671,7 @@ let
         "forge-26.1.2" = _74kZaFA9;
         "forge-26.2" = _jNTTKZBH;
         "forge-26.3" = _bQ6IqRSu;
+        "forge-26.4" = _mzTi0exo;
         "quilt-1.18.2" = _Z0wnB2CW;
         "quilt-1.19.2" = _3IpJ3l1D;
         "quilt-1.19.3" = _rQZDLBz7;
@@ -692,6 +700,7 @@ let
         "quilt-26.1.2" = _74kZaFA9;
         "quilt-26.2" = _jNTTKZBH;
         "quilt-26.3" = _bQ6IqRSu;
+        "quilt-26.4" = _mzTi0exo;
         "neoforge-1.20.2" = _tQTiD4yT;
         "neoforge-1.20.1" = _k8qhd8Wb;
         "neoforge-1.20.3" = _PTRHXraz;
@@ -715,6 +724,7 @@ let
         "neoforge-26.1.2" = _74kZaFA9;
         "neoforge-26.2" = _jNTTKZBH;
         "neoforge-26.3" = _bQ6IqRSu;
+        "neoforge-26.4" = _mzTi0exo;
         "pkg-1.16.5-6.1-fabric" = _Qs1W8ECr;
         "pkg-1.18.2-6.1-fabric" = _WdJNnmgw;
         "pkg-1.19.2-6.3-fabric" = _f1AHRXxW;
@@ -816,7 +826,8 @@ let
         "pkg-1.21.1-8.8-fabric+forge+neo" = _pA9GlNP5;
         "pkg-26.1.2-8.8-fabric+forge+neo" = _74kZaFA9;
         "pkg-26.3.0-8.8-fabric+forge+neo" = _bQ6IqRSu;
-        "default" = _bQ6IqRSu;
+        "pkg-26.4.0-8.8-fabric+forge+neo" = _mzTi0exo;
+        "default" = _mzTi0exo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nether-portal-spread";

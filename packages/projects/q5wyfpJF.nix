@@ -131,6 +131,16 @@ let
             "file" = "RaLP-Paper-0.7.5-1.17.1-26.x.jar";
             "hash" = "sha512-3CroUYmYF7/se8S0TUPe5QlgxwCUEaSwiJclPFHNDWBSPSRss4L4Y+SRE0VbTL8nUZr66mWp2Ww//7j4JEqNLA==";
         };
+        _fiF5pBRt = {
+            "id" = "fiF5pBRt";
+            "file" = "RaLM-0.1.jar";
+            "hash" = "sha512-r/c0CO3EgipS7Aow5O2jjVbOgra/MOOizs7a3J131MkZL7l3Hk7aXxJobX05vFqSpkTI6xk0ZnZWnejH2AV/3A==";
+        };
+        _y3gQ18VI = {
+            "id" = "y3gQ18VI";
+            "file" = "RaLM-0.1.jar";
+            "hash" = "sha512-r/c0CO3EgipS7Aow5O2jjVbOgra/MOOizs7a3J131MkZL7l3Hk7aXxJobX05vFqSpkTI6xk0ZnZWnejH2AV/3A==";
+        };
     in {
         "uDtdzbwc" = _uDtdzbwc;
         "68bp4nN2" = _68bp4nN2;
@@ -158,6 +168,8 @@ let
         "ebixUc39" = _ebixUc39;
         "xAqbOyre" = _xAqbOyre;
         "AhKxmaJx" = _AhKxmaJx;
+        "fiF5pBRt" = _fiF5pBRt;
+        "y3gQ18VI" = _y3gQ18VI;
         "spigot-1.21.5" = _xAqbOyre;
         "spigot-1.21.6" = _xAqbOyre;
         "spigot-1.21.7" = _xAqbOyre;
@@ -224,7 +236,7 @@ let
         "paper-26.1.2" = _AhKxmaJx;
         "paper-26.2" = _AhKxmaJx;
         "paper-26.3" = _AhKxmaJx;
-        "forge-1.20.1" = _x2alvpsJ;
+        "forge-1.20.1" = _y3gQ18VI;
         "purpur-1.17.1" = _AhKxmaJx;
         "purpur-1.18" = _AhKxmaJx;
         "purpur-1.18.1" = _AhKxmaJx;
@@ -258,7 +270,8 @@ let
         "purpur-26.1.2" = _AhKxmaJx;
         "purpur-26.2" = _AhKxmaJx;
         "purpur-26.3" = _AhKxmaJx;
-        "pkg-0.1" = _uDtdzbwc;
+        "neoforge-1.21.1" = _fiF5pBRt;
+        "pkg-0.1" = _y3gQ18VI;
         "pkg-0.2" = _68bp4nN2;
         "pkg-0.3" = _nATzED5H;
         "pkg-0.4" = _spQBY0jF;
@@ -273,7 +286,7 @@ let
         "pkg-0.7.4" = _9fnmc81I;
         "pkg-0.7.4.1" = _ebixUc39;
         "pkg-0.7.5" = _AhKxmaJx;
-        "default" = _AhKxmaJx;
+        "default" = _y3gQ18VI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ralp";

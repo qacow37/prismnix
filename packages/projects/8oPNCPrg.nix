@@ -206,6 +206,16 @@ let
             "file" = "anything-in-sulfur-cubes-0.6.1.jar";
             "hash" = "sha512-/iuxvgGiMkUOx7BrMXl5s3jZQ4th8lzIuPywXysUjV/O7VfKS1g5B6qxmVGq9z4tnTIe1TLuVTYHWClts+Rp5w==";
         };
+        _V19QZiKP = {
+            "id" = "V19QZiKP";
+            "file" = "anything-in-sulfur-cubes-0.6.1+26.4.zip";
+            "hash" = "sha512-dC6ciCdsgZPBQ6YXid6IPubb8Mzlz46MsE2GDvCCy8Rkj5khN8y2P+RuTHZAyWJVT9GnIhJb3nPMrYjamrWjMQ==";
+        };
+        _DkMMszHU = {
+            "id" = "DkMMszHU";
+            "file" = "anything-in-sulfur-cubes-0.6.1.jar";
+            "hash" = "sha512-tlvWQzXuzp2z4q+HXuq5bo5Ho2jpiFssB44CjlFxRFtG+jxbPz3fFFCD4pFw3wcmV+SrUsU4EQx0KxoOwp6XKQ==";
+        };
     in {
         "Tgms9P5a" = _Tgms9P5a;
         "EPA7D1lJ" = _EPA7D1lJ;
@@ -248,6 +258,8 @@ let
         "LyU6PliQ" = _LyU6PliQ;
         "we6oQt5M" = _we6oQt5M;
         "psUoATcr" = _psUoATcr;
+        "V19QZiKP" = _V19QZiKP;
+        "DkMMszHU" = _DkMMszHU;
         "datapack-26.2-snapshot-1" = _EPA7D1lJ;
         "datapack-26.2-snapshot-2" = _zdsVRPvU;
         "datapack-26.2-snapshot-3" = _rRweHBJT;
@@ -265,6 +277,7 @@ let
         "datapack-26.2-rc-2" = _n1ReKIoB;
         "datapack-26.2" = _cB6NCNL1;
         "datapack-26.3" = _we6oQt5M;
+        "datapack-26.4" = _V19QZiKP;
         "fabric-26.2-snapshot-1" = _79T1FkDP;
         "fabric-26.2-snapshot-2" = _v9k5GCO7;
         "fabric-26.2-snapshot-3" = _g5h8SBvT;
@@ -282,6 +295,7 @@ let
         "fabric-26.2-rc-2" = _cUcHGEA7;
         "fabric-26.2" = _LyU6PliQ;
         "fabric-26.3" = _psUoATcr;
+        "fabric-26.4" = _DkMMszHU;
         "forge-26.2-snapshot-1" = _79T1FkDP;
         "forge-26.2-snapshot-2" = _v9k5GCO7;
         "forge-26.2-snapshot-3" = _g5h8SBvT;
@@ -299,6 +313,7 @@ let
         "forge-26.2-rc-2" = _cUcHGEA7;
         "forge-26.2" = _LyU6PliQ;
         "forge-26.3" = _psUoATcr;
+        "forge-26.4" = _DkMMszHU;
         "neoforge-26.2-snapshot-1" = _79T1FkDP;
         "neoforge-26.2-snapshot-2" = _v9k5GCO7;
         "neoforge-26.2-snapshot-3" = _g5h8SBvT;
@@ -316,6 +331,7 @@ let
         "neoforge-26.2-rc-2" = _cUcHGEA7;
         "neoforge-26.2" = _LyU6PliQ;
         "neoforge-26.3" = _psUoATcr;
+        "neoforge-26.4" = _DkMMszHU;
         "quilt-26.2-snapshot-1" = _79T1FkDP;
         "quilt-26.2-snapshot-2" = _v9k5GCO7;
         "quilt-26.2-snapshot-3" = _g5h8SBvT;
@@ -333,6 +349,7 @@ let
         "quilt-26.2-rc-2" = _cUcHGEA7;
         "quilt-26.2" = _LyU6PliQ;
         "quilt-26.3" = _psUoATcr;
+        "quilt-26.4" = _DkMMszHU;
         "pkg-0.1.0" = _Tgms9P5a;
         "pkg-0.2.0" = _EPA7D1lJ;
         "pkg-0.2.0+mod" = _79T1FkDP;
@@ -346,9 +363,9 @@ let
         "pkg-0.5.0+mod" = _2xScHwrn;
         "pkg-0.6.0" = _wdIrXoC3;
         "pkg-0.6.0+mod" = _93bf3pdm;
-        "pkg-0.6.1" = _we6oQt5M;
-        "pkg-0.6.1+mod" = _psUoATcr;
-        "default" = _psUoATcr;
+        "pkg-0.6.1" = _V19QZiKP;
+        "pkg-0.6.1+mod" = _DkMMszHU;
+        "default" = _DkMMszHU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anything-in-sulfur-cubes";

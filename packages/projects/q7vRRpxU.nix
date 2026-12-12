@@ -246,6 +246,16 @@ let
             "file" = "emoji-type-3.2.0-26.2-fabric.jar";
             "hash" = "sha512-FkSNs/vwZktPV460dI3vbhPF3OJRRJTJSGAvvH24WuKPUfaB8bTzzKnEqRnDwtL0H1pqIztChlVfVcw+DdpGgg==";
         };
+        _TO8ureOM = {
+            "id" = "TO8ureOM";
+            "file" = "emoji-type-3.3.0-26.4-fabric.jar";
+            "hash" = "sha512-chyQ+8DwQM31VicHZ4RW4xuPwBDgFo8mWYWnT+EWSHCAvPm5xdYwl7Ocaih7b4R5ewXbiA5DKoNPQ1wMyNIm1Q==";
+        };
+        _p1jLXwpw = {
+            "id" = "p1jLXwpw";
+            "file" = "emoji-type-3.3.0-26.4-neoforge.jar";
+            "hash" = "sha512-4YaGGWlsOb0lwsWX0KmR8wRkU90FfDshcovnoqFKqr2Elka8mZRrOEK0A77IFvehp0nof6xMHO0BiFi4+tYQ4g==";
+        };
     in {
         "XdckHhpz" = _XdckHhpz;
         "Ht2hM8Xq" = _Ht2hM8Xq;
@@ -296,6 +306,8 @@ let
         "vNtJ2Av8" = _vNtJ2Av8;
         "QBBx3gHe" = _QBBx3gHe;
         "fzYIw18U" = _fzYIw18U;
+        "TO8ureOM" = _TO8ureOM;
+        "p1jLXwpw" = _p1jLXwpw;
         "fabric-1.18.1" = _OClBPG5J;
         "fabric-1.19" = _qfTOKc0t;
         "fabric-1.16.5" = _q3ICvlUh;
@@ -329,6 +341,7 @@ let
         "fabric-26.1.2" = _vNtJ2Av8;
         "fabric-26.2" = _fzYIw18U;
         "fabric-26.3" = _fzYIw18U;
+        "fabric-26.4" = _TO8ureOM;
         "quilt-1.19" = _qfTOKc0t;
         "quilt-1.19.1" = _qfTOKc0t;
         "quilt-1.19.2" = _qfTOKc0t;
@@ -357,6 +370,7 @@ let
         "quilt-26.1.1" = _vNtJ2Av8;
         "quilt-26.1.2" = _vNtJ2Av8;
         "quilt-26.2" = _vNtJ2Av8;
+        "quilt-26.4" = _TO8ureOM;
         "forge-1.20" = _bOTB1mD7;
         "forge-1.20.1" = _bOTB1mD7;
         "forge-1.18.2" = _56RYN3J9;
@@ -387,6 +401,7 @@ let
         "neoforge-26.1.2" = _zQDAcmDX;
         "neoforge-26.2" = _QBBx3gHe;
         "neoforge-26.3" = _QBBx3gHe;
+        "neoforge-26.4" = _p1jLXwpw;
         "pkg-1.0.0" = _XdckHhpz;
         "pkg-1.0.1" = _Ht2hM8Xq;
         "pkg-1.0.2" = _UOUu888G;
@@ -425,7 +440,9 @@ let
         "pkg-3.1.0-26.2-fabric" = _vNtJ2Av8;
         "pkg-3.2.0-26.2-neoforge" = _QBBx3gHe;
         "pkg-3.2.0-26.2-fabric" = _fzYIw18U;
-        "default" = _fzYIw18U;
+        "pkg-3.3.0-26.4-fabric" = _TO8ureOM;
+        "pkg-3.3.0-26.4-neoforge" = _p1jLXwpw;
+        "default" = _p1jLXwpw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "emoji-type";

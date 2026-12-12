@@ -41,6 +41,11 @@ let
             "file" = "26.3.zip";
             "hash" = "sha512-+cVcXgEhiJXkYflidEzcSq4DhGpHY+nkwPbZT8KXpy95daLKQtkKXrVOTRhzm0jscDceFndU5Oi0ZTLTy0C2cQ==";
         };
+        _b4731HLv = {
+            "id" = "b4731HLv";
+            "file" = "26.4.zip";
+            "hash" = "sha512-+cVcXgEhiJXkYflidEzcSq4DhGpHY+nkwPbZT8KXpy95daLKQtkKXrVOTRhzm0jscDceFndU5Oi0ZTLTy0C2cQ==";
+        };
     in {
         "q30sHJNU" = _q30sHJNU;
         "b9ojdhC2" = _b9ojdhC2;
@@ -50,6 +55,7 @@ let
         "XDplIFEU" = _XDplIFEU;
         "g62uRObl" = _g62uRObl;
         "QjUDWIW3" = _QjUDWIW3;
+        "b4731HLv" = _b4731HLv;
         "minecraft-1.21.2" = _q30sHJNU;
         "minecraft-1.21.3" = _q30sHJNU;
         "minecraft-1.21.4" = _q30sHJNU;
@@ -65,6 +71,7 @@ let
         "minecraft-26.1.2" = _XDplIFEU;
         "minecraft-26.2" = _g62uRObl;
         "minecraft-26.3" = _QjUDWIW3;
+        "minecraft-26.4" = _b4731HLv;
         "pkg-1.0" = _q30sHJNU;
         "pkg-1.1" = _b9ojdhC2;
         "pkg-1.2" = _2pBWrC6k;
@@ -73,7 +80,8 @@ let
         "pkg-1.5" = _XDplIFEU;
         "pkg-1.6" = _g62uRObl;
         "pkg-1.7" = _QjUDWIW3;
-        "default" = _QjUDWIW3;
+        "pkg-1.8" = _b4731HLv;
+        "default" = _b4731HLv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "purple-sky-inventory";

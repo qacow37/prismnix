@@ -5631,6 +5631,16 @@ let
             "file" = "polytone-26.3-6.9.0-fabric.jar";
             "hash" = "sha512-lKPYuSyvj4rSdd/fjaJ0IB046AKwr4BOFNfmk8xTDvpSXr8RM0hcfDRfUmMoDQB5fu5x8lV+XKK26I56ciyfiw==";
         };
+        _RkSQFxwx = {
+            "id" = "RkSQFxwx";
+            "file" = "polytone-26.3-6.9.1-neoforge.jar";
+            "hash" = "sha512-5TtHReZc757tor+aMkIJU0fLGFYlrNpUmD7JRG7rECHulzOJ+Nc28UdpuWQjIEYT+ma49AkgplydFGabXbN0CA==";
+        };
+        _yAdrA45K = {
+            "id" = "yAdrA45K";
+            "file" = "polytone-26.3-6.9.1-fabric.jar";
+            "hash" = "sha512-Uv4kDAzp/7uUZCTqDZHNWqDCXbdI8/tXCe5qHbC9oMvFCrPF3IfeDDLYPDjuyTpyGR7wz8nQrT21Dr/zUbHF4w==";
+        };
     in {
         "mB6nZzWZ" = _mB6nZzWZ;
         "Tx03b2mF" = _Tx03b2mF;
@@ -6758,6 +6768,8 @@ let
         "MErpfayo" = _MErpfayo;
         "g8FjkFeY" = _g8FjkFeY;
         "M1v5q9id" = _M1v5q9id;
+        "RkSQFxwx" = _RkSQFxwx;
+        "yAdrA45K" = _yAdrA45K;
         "forge-1.20" = _mB6nZzWZ;
         "forge-1.20.1" = _keUL5Iuv;
         "forge-1.19.2" = _oVGa6Ebi;
@@ -6781,7 +6793,7 @@ let
         "fabric-1.21.11" = _ZM2SxE1Q;
         "fabric-26.1.2" = _1mwOQC9K;
         "fabric-26.2" = _7umVUVy9;
-        "fabric-26.3" = _M1v5q9id;
+        "fabric-26.3" = _yAdrA45K;
         "neoforge-1.20.4" = _kAOtg5Jp;
         "neoforge-1.20.1" = _YtyajnmT;
         "neoforge-1.19.2" = _HCGS7CeV;
@@ -6796,7 +6808,7 @@ let
         "neoforge-1.21.11" = _NqKH8Ajs;
         "neoforge-26.1.2" = _MErpfayo;
         "neoforge-26.2" = _TICW4871;
-        "neoforge-26.3" = _g8FjkFeY;
+        "neoforge-26.3" = _RkSQFxwx;
         "pkg-1.5.0" = _mB6nZzWZ;
         "pkg-1.2.1" = _BHkWt7ND;
         "pkg-1.6.0" = _bhztozuz;
@@ -7419,7 +7431,8 @@ let
         "pkg-26.2-6.11.0" = _TICW4871;
         "pkg-26.1.2-6.9.4" = _MErpfayo;
         "pkg-26.3-6.9.0" = _M1v5q9id;
-        "default" = _M1v5q9id;
+        "pkg-26.3-6.9.1" = _yAdrA45K;
+        "default" = _yAdrA45K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polytone";

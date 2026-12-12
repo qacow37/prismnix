@@ -131,6 +131,11 @@ let
             "file" = "enbeons_custom_books-1.0.5+26.3.jar";
             "hash" = "sha512-J3Ad1fjrcRYOPA901RCrpd3xN48iLrYxgWE36OHcPA+NyXBrTuJSuDwizAXHrRnmX3qhe0RWaeV5n4Fo3qiLBQ==";
         };
+        _XSfr0doK = {
+            "id" = "XSfr0doK";
+            "file" = "enbeons_custom_books-1.0.5+26.4.jar";
+            "hash" = "sha512-pjK0t0GqGbhjZyUedeast09J4Fo+jEgOLW0rz2z7FR1yvuyoLV0Riu4jc23FbCt3DcQn3gXgiS2VQ+txybI3dA==";
+        };
     in {
         "Q9d57fal" = _Q9d57fal;
         "zRXbIL3I" = _zRXbIL3I;
@@ -158,6 +163,7 @@ let
         "5REFugrK" = _5REFugrK;
         "2axq5I5j" = _2axq5I5j;
         "J7TWKcqR" = _J7TWKcqR;
+        "XSfr0doK" = _XSfr0doK;
         "fabric-1.21.4" = _V5xzgLtD;
         "fabric-1.21.5" = _TYQL5NrM;
         "fabric-1.21.6" = _pNs0Repw;
@@ -186,6 +192,7 @@ let
         "fabric-26.1.2" = _2axq5I5j;
         "fabric-26.2" = _2axq5I5j;
         "fabric-26.3" = _J7TWKcqR;
+        "fabric-26.4" = _XSfr0doK;
         "quilt-1.21.4" = _V5xzgLtD;
         "quilt-1.21.5" = _TYQL5NrM;
         "quilt-1.21.6" = _pNs0Repw;
@@ -214,6 +221,7 @@ let
         "quilt-26.1.2" = _2axq5I5j;
         "quilt-26.2" = _2axq5I5j;
         "quilt-26.3" = _J7TWKcqR;
+        "quilt-26.4" = _XSfr0doK;
         "pkg-0.1.0-beta" = _Q9d57fal;
         "pkg-0.1.1-beta" = _zRXbIL3I;
         "pkg-0.2.0-beta+1.21.4" = _Fl3rwjii;
@@ -240,7 +248,8 @@ let
         "pkg-1.0.5+1.21.9" = _5REFugrK;
         "pkg-1.0.5+26.1" = _2axq5I5j;
         "pkg-1.0.5+26.3" = _J7TWKcqR;
-        "default" = _J7TWKcqR;
+        "pkg-1.0.5+26.4" = _XSfr0doK;
+        "default" = _XSfr0doK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enbeons-custom-books";

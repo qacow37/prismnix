@@ -186,6 +186,11 @@ let
             "file" = "more-ores-1.1.0.jar";
             "hash" = "sha512-LniCLRgZLChHhCjr8cnTWStpFAK5Pc7MmxWPMezwx1o1W3lgVzFnLt9r79p2NIW4JU39QYQfJAbZ4qsC0tweyQ==";
         };
+        _Qm2amxGq = {
+            "id" = "Qm2amxGq";
+            "file" = "more-ores-1.1.0.jar";
+            "hash" = "sha512-ml5tGeDUx1bhBw3f6ccXvThcqa0unw/5I1du4ZmxIprVD4UbkaC7uIFZwroqqy8LYafxbyPSTx0fCUNx9EM7Sw==";
+        };
     in {
         "3ah3BfOP" = _3ah3BfOP;
         "cdU9FDOu" = _cdU9FDOu;
@@ -224,6 +229,7 @@ let
         "M7ShHzdm" = _M7ShHzdm;
         "IuVxD9FW" = _IuVxD9FW;
         "axl072gV" = _axl072gV;
+        "Qm2amxGq" = _Qm2amxGq;
         "fabric-1.20.6" = _iA0kRKTP;
         "fabric-1.21" = _QUn7fRaS;
         "fabric-1.20.1" = _8VumGLmA;
@@ -248,15 +254,16 @@ let
         "fabric-26.1.2" = _M7ShHzdm;
         "fabric-26.2" = _IuVxD9FW;
         "fabric-26.3" = _axl072gV;
+        "fabric-26.4" = _Qm2amxGq;
         "pkg-1.0.0" = _cdU9FDOu;
         "pkg-1.0.1" = _nZamNiAj;
         "pkg-1.0.2" = _SJA3ol4q;
         "pkg-1.0.3" = _pPrlciBR;
         "pkg-1.0.4" = _MT9LtPY2;
-        "pkg-1.1.0" = _axl072gV;
+        "pkg-1.1.0" = _Qm2amxGq;
         "pkg-1.1.1" = _FjaendWG;
         "pkg-1.1.2" = _IuVxD9FW;
-        "default" = _axl072gV;
+        "default" = _Qm2amxGq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rayvaxmodmore_ores";

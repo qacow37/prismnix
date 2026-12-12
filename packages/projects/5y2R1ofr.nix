@@ -506,6 +506,16 @@ let
             "file" = "mine-treasure-1.4.6-hf01.jar";
             "hash" = "sha512-QgoskdlQx/C1hctfTQHdqHuVb7VYx2EW1/kNY4gTo+2qKZjKhbAx0Gvegg4gxv9MZQbNYzmcbj8L8nW11wCGVw==";
         };
+        _MgjbpGAD = {
+            "id" = "MgjbpGAD";
+            "file" = "mine-treasure-1.6.6.zip";
+            "hash" = "sha512-sdtkTp3lJUmSHIIFt4UXypDl8k5RgT6Ufsbls3m7T7z3RCYNcg+Jtxob73Rbl0H4MDe3+Cpdq58eTnsktGfpYQ==";
+        };
+        _JwJMUdKn = {
+            "id" = "JwJMUdKn";
+            "file" = "mine-treasure-1.6.6.jar";
+            "hash" = "sha512-6tiymCbQXbQKMb53Dtltvy18kNg1Qv04FSCTq1bEWkRnaRsleLkwFLgiNf4eGmUH+CdVPXjmAAegJXklwgfoUw==";
+        };
     in {
         "SXIO0BdD" = _SXIO0BdD;
         "yi1eF7DG" = _yi1eF7DG;
@@ -608,6 +618,8 @@ let
         "gmXStium" = _gmXStium;
         "mkW3jjKe" = _mkW3jjKe;
         "9w50TAPM" = _9w50TAPM;
+        "MgjbpGAD" = _MgjbpGAD;
+        "JwJMUdKn" = _JwJMUdKn;
         "datapack-1.19" = _WPUgOpru;
         "datapack-1.19.1" = _WPUgOpru;
         "datapack-1.19.2" = _WPUgOpru;
@@ -638,6 +650,7 @@ let
         "datapack-26.1.2" = _MWHewG07;
         "datapack-26.2" = _RrJfWPw6;
         "datapack-26.3" = _gmXStium;
+        "datapack-26.4" = _MgjbpGAD;
         "fabric-1.19" = _Pxhzw1iN;
         "fabric-1.19.1" = _Pxhzw1iN;
         "fabric-1.19.2" = _Pxhzw1iN;
@@ -668,6 +681,7 @@ let
         "fabric-26.1.2" = _FoXF7dXg;
         "fabric-26.2" = _W9z1MH3f;
         "fabric-26.3" = _mkW3jjKe;
+        "fabric-26.4" = _JwJMUdKn;
         "forge-1.19" = _Pxhzw1iN;
         "forge-1.19.1" = _Pxhzw1iN;
         "forge-1.19.2" = _Pxhzw1iN;
@@ -698,6 +712,7 @@ let
         "forge-26.1.2" = _FoXF7dXg;
         "forge-26.2" = _W9z1MH3f;
         "forge-26.3" = _mkW3jjKe;
+        "forge-26.4" = _JwJMUdKn;
         "quilt-1.19" = _Pxhzw1iN;
         "quilt-1.19.1" = _Pxhzw1iN;
         "quilt-1.19.2" = _Pxhzw1iN;
@@ -728,6 +743,7 @@ let
         "quilt-26.1.2" = _FoXF7dXg;
         "quilt-26.2" = _W9z1MH3f;
         "quilt-26.3" = _mkW3jjKe;
+        "quilt-26.4" = _JwJMUdKn;
         "neoforge-1.21.2" = _ELgY1zsZ;
         "neoforge-1.21.3" = _lVGQwFo2;
         "neoforge-1.21.4" = _lVGQwFo2;
@@ -745,6 +761,7 @@ let
         "neoforge-26.3" = _mkW3jjKe;
         "neoforge-1.21" = _9w50TAPM;
         "neoforge-1.21.1" = _9w50TAPM;
+        "neoforge-26.4" = _JwJMUdKn;
         "pkg-1.0.2" = _SXIO0BdD;
         "pkg-0.0.91" = _yi1eF7DG;
         "pkg-1.0.3+dp" = _eKopxRBm;
@@ -846,7 +863,9 @@ let
         "pkg-1.6.5" = _gmXStium;
         "pkg-1.6.5+mod" = _mkW3jjKe;
         "pkg-1.4.6-hf01+mod" = _9w50TAPM;
-        "default" = _9w50TAPM;
+        "pkg-1.6.6" = _MgjbpGAD;
+        "pkg-1.6.6+mod" = _JwJMUdKn;
+        "default" = _JwJMUdKn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mine-treasure";

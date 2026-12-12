@@ -76,6 +76,11 @@ let
             "file" = "fluidloggable-3.1.3-beta.4-mc26.3.jar";
             "hash" = "sha512-qRUGHMPRILbgrK0L6MPbCyCCjo6j0EF016dlIvRfozL2hq2dhyvI/AsKlpI2Gas2QCDABAGVkxW5UTuWPmz6sQ==";
         };
+        _5jbnHcdQ = {
+            "id" = "5jbnHcdQ";
+            "file" = "fluidloggable-3.1.4-beta.1-mc26.4.jar";
+            "hash" = "sha512-ZtNWApyVHZTpPXdT72YNRgrFhnT4MTQ2m/H6/821MjRsVT57N6JeD3zuSDf4C86cSbx3pPnDQ8zZywjKuNkclQ==";
+        };
     in {
         "uNiPjkf3" = _uNiPjkf3;
         "HaQgtFLq" = _HaQgtFLq;
@@ -92,9 +97,11 @@ let
         "k4GYzcQS" = _k4GYzcQS;
         "TBzUPeUt" = _TBzUPeUt;
         "bDUChk2w" = _bDUChk2w;
+        "5jbnHcdQ" = _5jbnHcdQ;
         "fabric-1.21.1" = _uNiPjkf3;
         "fabric-26.2" = _pk41tnsA;
         "fabric-26.3" = _bDUChk2w;
+        "fabric-26.4" = _5jbnHcdQ;
         "neoforge-1.21.1" = _HaQgtFLq;
         "pkg-2.0.1-beta.8" = _HaQgtFLq;
         "pkg-3.0.0-beta.6-mc26.2" = _8xA0cS0n;
@@ -110,7 +117,8 @@ let
         "pkg-3.1.3-beta.2-mc26.3" = _k4GYzcQS;
         "pkg-3.1.3-beta.3-mc26.3" = _TBzUPeUt;
         "pkg-3.1.3-beta.4-mc26.3" = _bDUChk2w;
-        "default" = _bDUChk2w;
+        "pkg-3.1.4-beta.1-mc26.4" = _5jbnHcdQ;
+        "default" = _5jbnHcdQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fluidloggable";

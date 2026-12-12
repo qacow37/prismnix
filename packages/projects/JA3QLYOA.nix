@@ -226,6 +226,16 @@ let
             "file" = "OpticManager_FABRIC_v1.3.6_mc26.3.jar";
             "hash" = "sha512-8yMUuNG0E7hpXCnOeeIrkVYtiY96cf5ue0jGRIFznojO3kpRg6Yzq0EhzYl9A1qqnqGTKtvUnR7AXpjkeiATXQ==";
         };
+        _bdpKAX5y = {
+            "id" = "bdpKAX5y";
+            "file" = "OpticManager_NEOFORGE_v1.3.6_mc26.4.jar";
+            "hash" = "sha512-F/LlgXt2mdCoO8ylT6QAr+3sg2tWxog0U6DP/IozmftnKc40FRr8RvFM87vZY1X3UC6PbCq6e77cVWhnQCP0ZQ==";
+        };
+        _cI94aXyT = {
+            "id" = "cI94aXyT";
+            "file" = "OpticManager_FABRIC_v1.3.6_mc26.4.jar";
+            "hash" = "sha512-bTUBSCjfd2NSaPxVAHhNCe62DaIK24p18+h/3gNqtoYJ43a/+bX4AqcANuGPuHgp3ycFp2sOPZEQ1HomCFXa2A==";
+        };
     in {
         "sZNtPQlE" = _sZNtPQlE;
         "VXD4cK1p" = _VXD4cK1p;
@@ -272,6 +282,8 @@ let
         "ek4uvnSp" = _ek4uvnSp;
         "pNJFmYat" = _pNJFmYat;
         "oHa9dXqZ" = _oHa9dXqZ;
+        "bdpKAX5y" = _bdpKAX5y;
+        "cI94aXyT" = _cI94aXyT;
         "forge-1.18" = _sZNtPQlE;
         "forge-1.18.1" = _sZNtPQlE;
         "forge-1.18.2" = _29PcDWjW;
@@ -302,6 +314,7 @@ let
         "fabric-26.1.2" = _ob5Ez91M;
         "fabric-26.2" = _ek4uvnSp;
         "fabric-26.3" = _oHa9dXqZ;
+        "fabric-26.4" = _cI94aXyT;
         "neoforge-1.20.4" = _H4voyzU9;
         "neoforge-1.20.6" = _pJ93gDa3;
         "neoforge-1.18.2" = _29PcDWjW;
@@ -318,6 +331,7 @@ let
         "neoforge-26.1.2" = _DVMstctu;
         "neoforge-26.2" = _BaM0r8lC;
         "neoforge-26.3" = _pNJFmYat;
+        "neoforge-26.4" = _bdpKAX5y;
         "pkg-1.2.1" = _sZNtPQlE;
         "pkg-1.3.0" = _IZoNMq8T;
         "pkg-1.3.1" = _gRyGZGvc;
@@ -326,8 +340,8 @@ let
         "pkg-1.3.3" = _x63R74Of;
         "pkg-1.3.4" = _6FM908si;
         "pkg-1.3.5" = _nWQeRuQr;
-        "pkg-1.3.6" = _oHa9dXqZ;
-        "default" = _oHa9dXqZ;
+        "pkg-1.3.6" = _cI94aXyT;
+        "default" = _cI94aXyT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "opticmanager";

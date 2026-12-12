@@ -71,6 +71,21 @@ let
             "file" = "threedspawneggs-fabric-26.2-1.0.3.jar";
             "hash" = "sha512-lIOmkEdY1yaoJAcifGQbHfNB8gbruZCGaPZG5e6KV9R/WfeYrwrGdi1ZBrVd/8dLyNPJCo/xt53QsD0qPA2Jbw==";
         };
+        _dQR9jcHV = {
+            "id" = "dQR9jcHV";
+            "file" = "threedspawneggs-forge-26.4-1.0.3.jar";
+            "hash" = "sha512-QkG5gHvgTh3taFECfCTMGC8oId0VQ8QiJZPVnNHjMVLs/qPVV6G2KX/I3uPUgNcaRd1HOer/YNnibikBKhZMdg==";
+        };
+        _CHbM1fQB = {
+            "id" = "CHbM1fQB";
+            "file" = "threedspawneggs-neoforge-26.4-1.0.3.jar";
+            "hash" = "sha512-VWZ9HiF1jEL72+SaQLGnH9Q3zaIYya2Kl9e8kdB9O+wWmhKsSllQ6Qd8IRp1If4IbWHuH3ImBsN8yIuPlcE6Ig==";
+        };
+        _VMJoJLks = {
+            "id" = "VMJoJLks";
+            "file" = "threedspawneggs-fabric-26.4-1.0.3.jar";
+            "hash" = "sha512-4+KOLe2VjWNdBFxjJCF31Dh115o225vE6fGBDMNzRMe8ouom1hFeh2amUc+WM5D5h8+A0C6X/y6GW+Jpck1Qwg==";
+        };
     in {
         "S2cLIqNm" = _S2cLIqNm;
         "qlXqSRaT" = _qlXqSRaT;
@@ -86,6 +101,9 @@ let
         "7rblKcte" = _7rblKcte;
         "Nf3HiNhq" = _Nf3HiNhq;
         "P4jYeP20" = _P4jYeP20;
+        "dQR9jcHV" = _dQR9jcHV;
+        "CHbM1fQB" = _CHbM1fQB;
+        "VMJoJLks" = _VMJoJLks;
         "fabric-1.21" = _S2cLIqNm;
         "fabric-1.21.1" = _S2cLIqNm;
         "fabric-1.21.4" = _qlXqSRaT;
@@ -100,19 +118,22 @@ let
         "fabric-26.1.1" = _4ZtoFdr4;
         "fabric-26.1.2" = _4ZtoFdr4;
         "fabric-26.2" = _P4jYeP20;
+        "fabric-26.4" = _VMJoJLks;
         "forge-26.1" = _h31IYbmu;
         "forge-26.1.1" = _h31IYbmu;
         "forge-26.1.2" = _h31IYbmu;
         "forge-26.2" = _7rblKcte;
+        "forge-26.4" = _dQR9jcHV;
         "neoforge-26.1" = _VzT1C7mK;
         "neoforge-26.1.1" = _VzT1C7mK;
         "neoforge-26.1.2" = _VzT1C7mK;
         "neoforge-26.2" = _Nf3HiNhq;
+        "neoforge-26.4" = _CHbM1fQB;
         "pkg-1.0.0" = _5HfYUnHD;
         "pkg-1.0.1" = _NEjdZthj;
         "pkg-1.0.2" = _E1xaSKnf;
-        "pkg-1.0.3" = _P4jYeP20;
-        "default" = _P4jYeP20;
+        "pkg-1.0.3" = _VMJoJLks;
+        "default" = _VMJoJLks;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spawn-egg-models";

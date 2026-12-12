@@ -171,6 +171,21 @@ let
             "file" = "gentlehurtcam-neoforge-2.3.0+26.4.jar";
             "hash" = "sha512-8+q3+MIZEvzAGQgZkNFLzZQnxHhU4ID2M+Q9orse5x6qBgPUinJMdCICqRm2MyzK2vemobmXQbBQ8VTNg6d9Kw==";
         };
+        _X6ymKlBh = {
+            "id" = "X6ymKlBh";
+            "file" = "gentlehurtcam-fabric-2.4.0+26.4.jar";
+            "hash" = "sha512-8UDHQjWTUv3Rpt5AYYdeOa6JEnPsoxkc3VbNPmkghLJWbmrJMf7oQtdDFif5f0agSwi7yuK0EwgNV177cWaoVQ==";
+        };
+        _awCUKvfH = {
+            "id" = "awCUKvfH";
+            "file" = "gentlehurtcam-forge-2.4.0+26.4.jar";
+            "hash" = "sha512-SXVdAo1+ZLu0xwh8NteoEvoTk3GN/PFJPYKny1IIX3wFqZeiCs/VSu3qYYv9iLhc3olHG+iMNz1B9zg//EpBgw==";
+        };
+        _q2KO0Xx6 = {
+            "id" = "q2KO0Xx6";
+            "file" = "gentlehurtcam-neoforge-2.4.0+26.4.jar";
+            "hash" = "sha512-XMA4e+imoOh/h0HmKf18j/PIHdN8RD865Tb2mfOQw7KX08UVQir5S75mj4SvPnFC0ciUdhf422GkXdC9MDpAtw==";
+        };
     in {
         "2WpVDEgf" = _2WpVDEgf;
         "k0TFF0lw" = _k0TFF0lw;
@@ -206,6 +221,9 @@ let
         "3ezvnMS4" = _3ezvnMS4;
         "HfiTtES8" = _HfiTtES8;
         "k4VGECAP" = _k4VGECAP;
+        "X6ymKlBh" = _X6ymKlBh;
+        "awCUKvfH" = _awCUKvfH;
+        "q2KO0Xx6" = _q2KO0Xx6;
         "fabric-1.21.10" = _2WpVDEgf;
         "fabric-1.21.11" = _W6Abr6o0;
         "fabric-26.1" = _TxcZSfvZ;
@@ -213,7 +231,7 @@ let
         "fabric-26.1.2" = _3Ynq9CVW;
         "fabric-26.2" = _5xEWPAMu;
         "fabric-26.3" = _AIXEmANd;
-        "fabric-26.4" = _HfiTtES8;
+        "fabric-26.4" = _X6ymKlBh;
         "forge-1.21.10" = _k0TFF0lw;
         "forge-26.1" = _cR72g6Xh;
         "forge-26.1.1" = _aVLwR7rO;
@@ -221,6 +239,7 @@ let
         "forge-26.2" = _SZNCw4gq;
         "forge-1.21.11" = _t5XYUnLs;
         "forge-26.3" = _3ezvnMS4;
+        "forge-26.4" = _awCUKvfH;
         "neoforge-1.21.10" = _ShW3lZj5;
         "neoforge-1.21.11" = _5bNnaGik;
         "neoforge-26.1" = _5hOhtap4;
@@ -228,7 +247,7 @@ let
         "neoforge-26.1.2" = _OaOlS606;
         "neoforge-26.2" = _WX9nL2hs;
         "neoforge-26.3" = _eUV48zNZ;
-        "neoforge-26.4" = _k4VGECAP;
+        "neoforge-26.4" = _q2KO0Xx6;
         "pkg-1.0.0+1.21.10" = _ShW3lZj5;
         "pkg-1.0.0+1.21.11" = _y7PKxtlo;
         "pkg-2.0.0+26.1" = _8mqbEkMc;
@@ -241,7 +260,8 @@ let
         "pkg-2.1.0+26.1.2" = _OaOlS606;
         "pkg-2.2.0+26.3" = _3ezvnMS4;
         "pkg-2.3.0+26.4" = _k4VGECAP;
-        "default" = _k4VGECAP;
+        "pkg-2.4.0+26.4" = _q2KO0Xx6;
+        "default" = _q2KO0Xx6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gentlehurtcam";

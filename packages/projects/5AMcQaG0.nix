@@ -136,6 +136,11 @@ let
             "file" = "Hardcore Hearts - v28.zip";
             "hash" = "sha512-zbJEpfOEyn/Do+Y8Eg1eWyX/ItMYgrSp/6/UwX/lxYZ2c2jJR29xzYfJHVHORePAC0spLADo/dtZquED0nYUCA==";
         };
+        _lzKA5Fpg = {
+            "id" = "lzKA5Fpg";
+            "file" = "Hardcore Hearts - v29.zip";
+            "hash" = "sha512-N4YQP9bUFPr9VLUoNwHXigT8Pe2TKWQiaA/peH794aUmoRWWw93TRfUbdwhjarxNm6b+Le9HdKid/7SkFA8N/A==";
+        };
     in {
         "rbMLzKds" = _rbMLzKds;
         "4pZekRQ9" = _4pZekRQ9;
@@ -164,6 +169,7 @@ let
         "dl0m6p0g" = _dl0m6p0g;
         "9IAm1c6r" = _9IAm1c6r;
         "iQzlDB1y" = _iQzlDB1y;
+        "lzKA5Fpg" = _lzKA5Fpg;
         "minecraft-1.6.1" = _rbMLzKds;
         "minecraft-1.6.2" = _rbMLzKds;
         "minecraft-1.6.4" = _rbMLzKds;
@@ -311,6 +317,7 @@ let
         "minecraft-26.2-rc-2" = _9IAm1c6r;
         "minecraft-26.2" = _9IAm1c6r;
         "minecraft-26.3" = _iQzlDB1y;
+        "minecraft-26.4" = _lzKA5Fpg;
         "pkg-1" = _rbMLzKds;
         "pkg-2" = _4pZekRQ9;
         "pkg-3" = _am5dNDEM;
@@ -338,7 +345,8 @@ let
         "pkg-26" = _dl0m6p0g;
         "pkg-27" = _9IAm1c6r;
         "pkg-28" = _iQzlDB1y;
-        "default" = _iQzlDB1y;
+        "pkg-29" = _lzKA5Fpg;
+        "default" = _lzKA5Fpg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hardcore-hearts";

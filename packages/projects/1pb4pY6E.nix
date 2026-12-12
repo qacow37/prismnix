@@ -151,6 +151,26 @@ let
             "file" = "debris-of-fortune-1.7.1.jar";
             "hash" = "sha512-YQ2w4KLK612clCX0XjhPFMlr5mbsNsg6h653EE334qT9m8FpBuOsf+8RqgsgVxu6WcEfYLCvvqtMkplVcoQUCA==";
         };
+        _3K5NfYMv = {
+            "id" = "3K5NfYMv";
+            "file" = "Debris of Fortune.zip";
+            "hash" = "sha512-DTB045QVMTUqtpVxbpZ7SB6lCjJyt3jtw0GlowINPfGHeJJm0sap4juxpC5dbmd0KTq3Y9dq4+DnwEAMpmtaFg==";
+        };
+        _oLASmbBH = {
+            "id" = "oLASmbBH";
+            "file" = "debris-of-fortune-1.8.jar";
+            "hash" = "sha512-weOvoWQA4JFMLeNKS/EVTUvew8+QiWQhNh2KLKzXhTiMKiG89eDLbDSrYGk29yIitPhxI5XmAGdwEJcVNLShTg==";
+        };
+        _Ve6UdNfe = {
+            "id" = "Ve6UdNfe";
+            "file" = "Debris of Fortune.zip";
+            "hash" = "sha512-JaO3bzXCntFuMGpA067lJfDAgmnh+SuowfKOHqdRpX71ud9ZEUHFxL9tK4zDu3yX88PtbMfZtav7oPtZomj61A==";
+        };
+        _diU79nuY = {
+            "id" = "diU79nuY";
+            "file" = "debris-of-fortune-1.8.jar";
+            "hash" = "sha512-e1BuaIryfZ7yUCDxLoF7WsEiGUttQBgvSgxjLx+RT1qPyzcAufigltolp6WOMAsZCvzWINjtv0Y2ULsgs+1alQ==";
+        };
     in {
         "gSqArCV3" = _gSqArCV3;
         "rInqgdRw" = _rInqgdRw;
@@ -182,7 +202,11 @@ let
         "nQiasMwW" = _nQiasMwW;
         "87Lt2xYO" = _87Lt2xYO;
         "a4yRRo2c" = _a4yRRo2c;
-        "datapack-1.21" = _gSqArCV3;
+        "3K5NfYMv" = _3K5NfYMv;
+        "oLASmbBH" = _oLASmbBH;
+        "Ve6UdNfe" = _Ve6UdNfe;
+        "diU79nuY" = _diU79nuY;
+        "datapack-1.21" = _Ve6UdNfe;
         "datapack-1.21.3" = _rInqgdRw;
         "datapack-1.20" = _Tmt7oWQh;
         "datapack-1.21.4" = _3BU0s1MD;
@@ -197,6 +221,8 @@ let
         "datapack-26.1" = _TBAZpdWd;
         "datapack-26.2" = _QROqVb2f;
         "datapack-26.3" = _87Lt2xYO;
+        "datapack-26.4" = _3K5NfYMv;
+        "datapack-1.21.1" = _Ve6UdNfe;
         "fabric-1.21.4" = _CweH4z2E;
         "fabric-1.20.1" = _znenxs7u;
         "fabric-1.21.5" = _V7rMz6Kd;
@@ -206,10 +232,12 @@ let
         "fabric-1.21.9" = _9JwVcag7;
         "fabric-1.21.10" = _SIHctdRI;
         "fabric-1.21.11" = _G7UGwo4m;
-        "fabric-1.21.1" = _Nwq9Jttm;
+        "fabric-1.21.1" = _diU79nuY;
         "fabric-26.1" = _EeZFQX28;
         "fabric-26.2" = _lBwtXyk4;
         "fabric-26.3" = _a4yRRo2c;
+        "fabric-26.4" = _oLASmbBH;
+        "fabric-1.21" = _diU79nuY;
         "forge-1.21.4" = _CweH4z2E;
         "forge-1.20.1" = _znenxs7u;
         "forge-1.21.5" = _V7rMz6Kd;
@@ -219,17 +247,24 @@ let
         "forge-1.21.9" = _9JwVcag7;
         "forge-1.21.10" = _SIHctdRI;
         "forge-1.21.11" = _G7UGwo4m;
-        "forge-1.21.1" = _Nwq9Jttm;
+        "forge-1.21.1" = _diU79nuY;
         "forge-26.1" = _EeZFQX28;
         "forge-26.2" = _lBwtXyk4;
         "forge-26.3" = _a4yRRo2c;
+        "forge-26.4" = _oLASmbBH;
+        "forge-1.21" = _diU79nuY;
         "neoforge-1.21.11" = _G7UGwo4m;
-        "neoforge-1.21.1" = _Nwq9Jttm;
+        "neoforge-1.21.1" = _diU79nuY;
         "neoforge-26.1" = _EeZFQX28;
         "neoforge-26.2" = _lBwtXyk4;
         "neoforge-26.3" = _a4yRRo2c;
+        "neoforge-26.4" = _oLASmbBH;
+        "neoforge-1.21" = _diU79nuY;
         "quilt-26.2" = _lBwtXyk4;
         "quilt-26.3" = _a4yRRo2c;
+        "quilt-26.4" = _oLASmbBH;
+        "quilt-1.21" = _diU79nuY;
+        "quilt-1.21.1" = _diU79nuY;
         "pkg-1.0" = _gSqArCV3;
         "pkg-1.1" = _znenxs7u;
         "pkg-1.2" = _V7rMz6Kd;
@@ -245,7 +280,9 @@ let
         "pkg-1.7+mod" = _nQiasMwW;
         "pkg-1.7.1" = _87Lt2xYO;
         "pkg-1.7.1+mod" = _a4yRRo2c;
-        "default" = _a4yRRo2c;
+        "pkg-1.8" = _Ve6UdNfe;
+        "pkg-1.8+mod" = _diU79nuY;
+        "default" = _diU79nuY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "debris-of-fortune";

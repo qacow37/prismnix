@@ -656,6 +656,11 @@ let
             "file" = "builds_n_barrens-23.32-neoforge-26.1.2.jar";
             "hash" = "sha512-L4QosHfwIIMv2JYQH4M0dL+/vu9bYZ8QCPAiLia6kSHaLntbuMpYvGS/TH1Qz7vpF5iXDKFYP05VDF3xSnGknQ==";
         };
+        _5faEItfc = {
+            "id" = "5faEItfc";
+            "file" = "builds_n_barrens-23.33-neoforge-26.1.2.jar";
+            "hash" = "sha512-NaXudqV4vkcOthyPmEOeTDOlRd2Fpdjn+2j1lCBYzr9MV1j18uB3C+ZbgTLZOYBmLcSMuqvFKbGxECQktv3qEQ==";
+        };
     in {
         "o5Kn0bRg" = _o5Kn0bRg;
         "ya68VEcS" = _ya68VEcS;
@@ -788,9 +793,10 @@ let
         "pBiqtvmc" = _pBiqtvmc;
         "fEHuh8Qm" = _fEHuh8Qm;
         "dPcNdMrz" = _dPcNdMrz;
+        "5faEItfc" = _5faEItfc;
         "neoforge-1.21.8" = _jsk5Dknf;
         "neoforge-1.21.1" = _xTUYM66l;
-        "neoforge-26.1.2" = _dPcNdMrz;
+        "neoforge-26.1.2" = _5faEItfc;
         "pkg-1.b" = _o5Kn0bRg;
         "pkg-1.1.b" = _ya68VEcS;
         "pkg-1.2.b" = _k26xZF7D;
@@ -922,7 +928,8 @@ let
         "pkg-23.30" = _pBiqtvmc;
         "pkg-23.31" = _fEHuh8Qm;
         "pkg-23.32" = _dPcNdMrz;
-        "default" = _dPcNdMrz;
+        "pkg-23.33" = _5faEItfc;
+        "default" = _5faEItfc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "buildsnbarrens";

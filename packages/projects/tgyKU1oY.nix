@@ -661,6 +661,11 @@ let
             "file" = "caerula_arbor-0.13.5.2-forge-1.20.1.jar";
             "hash" = "sha512-JLKqT5L+L5VxRRqkboB8zApu8jM1RsvFU6wJlgZVgTP8aES3leIGjyVkCEHICAF+RZBUEJlgVt7RdVbuZFYCFQ==";
         };
+        _yQfZYoCu = {
+            "id" = "yQfZYoCu";
+            "file" = "caerula_arbor-0.13.5.4-forge-1.20.1.jar";
+            "hash" = "sha512-TVcrQyBYOU2S2fLdWk82O4Vfwc/XldKSZb2IcS6gHuTEnur3Y0YXOQ9GoyULHskGQIxnl+GRcph/Tgw51TvMFg==";
+        };
     in {
         "zPurswGt" = _zPurswGt;
         "ExHPUYdu" = _ExHPUYdu;
@@ -794,7 +799,8 @@ let
         "ZJ64Rxx9" = _ZJ64Rxx9;
         "q1mLZ4Wb" = _q1mLZ4Wb;
         "C3eb898P" = _C3eb898P;
-        "forge-1.20.1" = _C3eb898P;
+        "yQfZYoCu" = _yQfZYoCu;
+        "forge-1.20.1" = _yQfZYoCu;
         "pkg-0.4Dev" = _zPurswGt;
         "pkg-0.5Dev" = _ExHPUYdu;
         "pkg-0.6Dev" = _GnvLCmNR;
@@ -926,7 +932,8 @@ let
         "pkg-0.13.4.6" = _ZJ64Rxx9;
         "pkg-0.13.5" = _q1mLZ4Wb;
         "pkg-0.13.5.2" = _C3eb898P;
-        "default" = _C3eb898P;
+        "pkg-0.13.5.4" = _yQfZYoCu;
+        "default" = _yQfZYoCu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "caerula-arbor";

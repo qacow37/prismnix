@@ -241,6 +241,16 @@ let
             "file" = "swingthroughgrass-neoforge-26.3-1.1.0.jar";
             "hash" = "sha512-gJq7a+GiPslHs+9H4UZEr2X5om449XLDCh3jFpRBtDyT1uG9sU20TThbD4Se6YS+1wcFmBE0gY0X9aVbaHkc9w==";
         };
+        _bAwYPPkO = {
+            "id" = "bAwYPPkO";
+            "file" = "swingthroughgrass-fabric-26.4-1.1.0.jar";
+            "hash" = "sha512-68fTzn6H8i+GPhHLQ4IBhx3xIZ9idrOcbh7BDbn5P5hVcUJ2/DKHir3DD20xae0hKg3bnPbekX5fGp/RIXBAnA==";
+        };
+        _vTvPngJG = {
+            "id" = "vTvPngJG";
+            "file" = "swingthroughgrass-neoforge-26.4-1.1.0.jar";
+            "hash" = "sha512-mn/MCr6rgWynTeJV5C7san2qRSGA2QxyHJeXvyHzzu/RkU3ZNMQQ9X5y2vEtXo6UKRzYMHc+UYDXrevM9ch4jQ==";
+        };
     in {
         "pVB6oiZ7" = _pVB6oiZ7;
         "LIeK07d7" = _LIeK07d7;
@@ -290,6 +300,8 @@ let
         "aq7pfQB8" = _aq7pfQB8;
         "dPFxlxme" = _dPFxlxme;
         "NIFIz9Id" = _NIFIz9Id;
+        "bAwYPPkO" = _bAwYPPkO;
+        "vTvPngJG" = _vTvPngJG;
         "neoforge-1.21.1" = _5TneGG4x;
         "neoforge-1.21.11" = _OvVpsd1Z;
         "neoforge-26.1" = _uOQGUMOl;
@@ -297,6 +309,7 @@ let
         "neoforge-26.1.2" = _aq7pfQB8;
         "neoforge-26.2" = _dPFxlxme;
         "neoforge-26.3" = _NIFIz9Id;
+        "neoforge-26.4" = _vTvPngJG;
         "forge-1.20.1" = _YzLy6GFc;
         "forge-1.19.2" = _UYbsZYSe;
         "forge-1.21.1" = _RzFM2oql;
@@ -310,10 +323,11 @@ let
         "fabric-26.2" = _8RuhZHJL;
         "fabric-26.3" = _GuHHQjY8;
         "fabric-1.19.2" = _wQbJ6Sox;
+        "fabric-26.4" = _bAwYPPkO;
         "pkg-1.0.0" = _N1GEibiN;
         "pkg-1.0.1" = _jBYIthJc;
-        "pkg-1.1.0" = _NIFIz9Id;
-        "default" = _NIFIz9Id;
+        "pkg-1.1.0" = _vTvPngJG;
+        "default" = _vTvPngJG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "swing-through-grass";

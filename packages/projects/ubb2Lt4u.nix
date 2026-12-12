@@ -196,6 +196,11 @@ let
             "file" = "cycletitlescreensplash-26.1.2-1.4.jar";
             "hash" = "sha512-sj2CmzujcfiTONH77vE/WOP00n48bIFZyA47wEtFcCpZT0oft4Jm83iHxW1Gf3Xo3jJho507AHRgz/WzSEGqiw==";
         };
+        _vRWueXGZ = {
+            "id" = "vRWueXGZ";
+            "file" = "cycletitlescreensplash-26.4.0-1.4.jar";
+            "hash" = "sha512-RRmXmApPPTkyzUhM4T2XVwmubquagTEEdsR06wfCwwRtoarTDS4rLqcmFMhmkS+/KzsxyoyfZ+jL7lyM0BB13w==";
+        };
     in {
         "7ZabyFm6" = _7ZabyFm6;
         "8f1YkUWK" = _8f1YkUWK;
@@ -236,6 +241,7 @@ let
         "Kte0zDOF" = _Kte0zDOF;
         "rHhqu09c" = _rHhqu09c;
         "9YPy6Svt" = _9YPy6Svt;
+        "vRWueXGZ" = _vRWueXGZ;
         "fabric-1.19.2" = _ViKEo79k;
         "fabric-1.20.1" = _Dzxhxj9Y;
         "fabric-1.20.2" = _I6qr2xQZ;
@@ -259,6 +265,7 @@ let
         "fabric-26.1.2" = _9YPy6Svt;
         "fabric-26.2" = _Kte0zDOF;
         "fabric-26.3" = _rHhqu09c;
+        "fabric-26.4" = _vRWueXGZ;
         "forge-1.19.2" = _ViKEo79k;
         "forge-1.20.1" = _Dzxhxj9Y;
         "forge-1.20.2" = _I6qr2xQZ;
@@ -280,6 +287,7 @@ let
         "forge-26.1.2" = _9YPy6Svt;
         "forge-26.2" = _Kte0zDOF;
         "forge-26.3" = _rHhqu09c;
+        "forge-26.4" = _vRWueXGZ;
         "quilt-1.19.2" = _ViKEo79k;
         "quilt-1.20.1" = _Dzxhxj9Y;
         "quilt-1.20.2" = _I6qr2xQZ;
@@ -303,6 +311,7 @@ let
         "quilt-26.1.2" = _9YPy6Svt;
         "quilt-26.2" = _Kte0zDOF;
         "quilt-26.3" = _rHhqu09c;
+        "quilt-26.4" = _vRWueXGZ;
         "neoforge-1.20.1" = _Dzxhxj9Y;
         "neoforge-1.20.2" = _I6qr2xQZ;
         "neoforge-1.20.4" = _yTki4aby;
@@ -325,6 +334,7 @@ let
         "neoforge-26.1.2" = _9YPy6Svt;
         "neoforge-26.2" = _Kte0zDOF;
         "neoforge-26.3" = _rHhqu09c;
+        "neoforge-26.4" = _vRWueXGZ;
         "pkg-1.19.2-1.0-fabric+forge+neo" = _7ZabyFm6;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _8f1YkUWK;
         "pkg-1.20.2-1.0-fabric+forge+neo" = _gHNR9qB9;
@@ -364,7 +374,8 @@ let
         "pkg-26.2.0-1.4-fabric+forge+neo" = _Kte0zDOF;
         "pkg-26.3.0-1.4-fabric+forge+neo" = _rHhqu09c;
         "pkg-26.1.2-1.4-fabric+forge+neo" = _9YPy6Svt;
-        "default" = _9YPy6Svt;
+        "pkg-26.4.0-1.4-fabric+forge+neo" = _vRWueXGZ;
+        "default" = _vRWueXGZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cycle-title-screen-splash";

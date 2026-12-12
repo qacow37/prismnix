@@ -2736,6 +2736,11 @@ let
             "file" = "obe+26.4-1.2.17.jar";
             "hash" = "sha512-bFhjGrfUEfjEWaJWyYG3p6K7sAZoX26YjN+iMUObRZoLUEtna8WcjRaHAeVMFg9tW9uhvzV+lt4/DuNZfZiL8Q==";
         };
+        _5jQSPDqm = {
+            "id" = "5jQSPDqm";
+            "file" = "obe+1.21.1-neoforge-1.2.16-patch.1.jar";
+            "hash" = "sha512-3LpreXXDUyvJaM0pHvhurLKR0+5G+dYP5KHV6AGa1R1kQYXfqi+rL29wkjR7GTVVsBD6B6GOc266bacdgkwCaA==";
+        };
     in {
         "UR5glDGz" = _UR5glDGz;
         "MRW9CuTX" = _MRW9CuTX;
@@ -3284,6 +3289,7 @@ let
         "UoRE9e4a" = _UoRE9e4a;
         "F09tNHkg" = _F09tNHkg;
         "YtHDGpQd" = _YtHDGpQd;
+        "5jQSPDqm" = _5jQSPDqm;
         "fabric-26.1" = _Bv5UAnLA;
         "fabric-26.1.1" = _Bv5UAnLA;
         "fabric-26.1.2" = _Bv5UAnLA;
@@ -3334,8 +3340,8 @@ let
         "quilt-26.3" = _pmQRQFwZ;
         "quilt-26.4-rc-1" = _F09tNHkg;
         "quilt-26.4" = _YtHDGpQd;
-        "neoforge-1.21" = _6Tkl8nyo;
-        "neoforge-1.21.1" = _6Tkl8nyo;
+        "neoforge-1.21" = _5jQSPDqm;
+        "neoforge-1.21.1" = _5jQSPDqm;
         "neoforge-1.20.1" = _P5YV6Zi3;
         "neoforge-26.1" = _nEe9Mz58;
         "neoforge-26.1.1" = _nEe9Mz58;
@@ -3459,7 +3465,8 @@ let
         "pkg-1.2.16" = _P5YV6Zi3;
         "pkg-1.2.17" = _YtHDGpQd;
         "pkg-1.2.17-beta.1" = _F09tNHkg;
-        "default" = _YtHDGpQd;
+        "pkg-1.2.16-patch.1" = _5jQSPDqm;
+        "default" = _5jQSPDqm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "obe";

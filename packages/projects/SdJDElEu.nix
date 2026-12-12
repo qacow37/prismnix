@@ -101,6 +101,26 @@ let
             "file" = "immersive-storms-2.0.0+26.1.x-beta.3.jar";
             "hash" = "sha512-ioJvzwCJVbqjfOvPoynAARP6y0tR3zONwJrKF0oao5ILv9DxI0tuaBPClRnWRTcGMKmNHYoj9FcLtNlDfesVMQ==";
         };
+        _Z00e78zZ = {
+            "id" = "Z00e78zZ";
+            "file" = "immersive-storms-2.0.0+26.4.x-beta.4.jar";
+            "hash" = "sha512-JG4NQSXSxs0em7jAYmPP3y4/AE8gGhtq96JvXaL/hvVmj6lPoDRzpmEOkf4IU086kTlwBRI6CXWBTpaBt0m1ZA==";
+        };
+        _hCpZC0NK = {
+            "id" = "hCpZC0NK";
+            "file" = "immersive-storms-2.0.0+26.1.x-beta.4.jar";
+            "hash" = "sha512-tisaXXj1Flxj/t+4qmQ0ap8dD7+3PWCv3LlGBZaQFwLVpbg0Jn6GSSO/LdjHZxDhTrD4Xblv2g5ODCQ2ngVUxA==";
+        };
+        _ISzie0V5 = {
+            "id" = "ISzie0V5";
+            "file" = "immersive-storms-1.8.1+26.2.jar";
+            "hash" = "sha512-0j2DJW6pkrEdumFe+ABU7xXmbDUwIqOz/fUCu4OTg4HU8KGxzl+XM+OeXTflh+Pb+3S7w7GUPAwLCJz7JEO5qA==";
+        };
+        _Lz6vKnle = {
+            "id" = "Lz6vKnle";
+            "file" = "immersive-storms-1.8.1+26.3.jar";
+            "hash" = "sha512-H9hobqEUp6Qy/Hjb4qJo3jDGWaBX0KBW3nYe0jNikazAGmydjmx2S2c0A0eqWPfEE9+oCn69AJ4j1ctPqu3PYQ==";
+        };
     in {
         "VKsOam42" = _VKsOam42;
         "5MCkiSQZ" = _5MCkiSQZ;
@@ -122,6 +142,10 @@ let
         "8ckgv4RY" = _8ckgv4RY;
         "l0dqpSTL" = _l0dqpSTL;
         "iRQgQpgH" = _iRQgQpgH;
+        "Z00e78zZ" = _Z00e78zZ;
+        "hCpZC0NK" = _hCpZC0NK;
+        "ISzie0V5" = _ISzie0V5;
+        "Lz6vKnle" = _Lz6vKnle;
         "fabric-1.21.5" = _VKsOam42;
         "fabric-1.21.6" = _7ER9eIwK;
         "fabric-1.21.7" = _7ER9eIwK;
@@ -129,11 +153,13 @@ let
         "fabric-1.21.9" = _FrbWed93;
         "fabric-1.21.10" = _FrbWed93;
         "fabric-1.21.11" = _x2JFd9xZ;
-        "fabric-26.1" = _iRQgQpgH;
-        "fabric-26.1.1" = _iRQgQpgH;
-        "fabric-26.1.2" = _iRQgQpgH;
-        "fabric-26.2" = _H52O6tyT;
-        "fabric-26.3" = _iArYgr87;
+        "fabric-26.1" = _hCpZC0NK;
+        "fabric-26.1.1" = _hCpZC0NK;
+        "fabric-26.1.2" = _hCpZC0NK;
+        "fabric-26.2" = _ISzie0V5;
+        "fabric-26.3" = _Lz6vKnle;
+        "fabric-26.4" = _Z00e78zZ;
+        "fabric-26.4.1-rc-1" = _Z00e78zZ;
         "quilt-1.21.5" = _VKsOam42;
         "quilt-1.21.6" = _7ER9eIwK;
         "quilt-1.21.7" = _7ER9eIwK;
@@ -141,14 +167,18 @@ let
         "quilt-1.21.9" = _FrbWed93;
         "quilt-1.21.10" = _FrbWed93;
         "quilt-1.21.11" = _x2JFd9xZ;
-        "quilt-26.1" = _iRQgQpgH;
-        "quilt-26.1.1" = _iRQgQpgH;
-        "quilt-26.1.2" = _iRQgQpgH;
-        "quilt-26.2" = _H52O6tyT;
-        "quilt-26.3" = _iArYgr87;
-        "neoforge-26.1" = _iRQgQpgH;
-        "neoforge-26.1.1" = _iRQgQpgH;
-        "neoforge-26.1.2" = _iRQgQpgH;
+        "quilt-26.1" = _hCpZC0NK;
+        "quilt-26.1.1" = _hCpZC0NK;
+        "quilt-26.1.2" = _hCpZC0NK;
+        "quilt-26.2" = _ISzie0V5;
+        "quilt-26.3" = _Lz6vKnle;
+        "quilt-26.4" = _Z00e78zZ;
+        "quilt-26.4.1-rc-1" = _Z00e78zZ;
+        "neoforge-26.1" = _hCpZC0NK;
+        "neoforge-26.1.1" = _hCpZC0NK;
+        "neoforge-26.1.2" = _hCpZC0NK;
+        "neoforge-26.4" = _Z00e78zZ;
+        "neoforge-26.4.1-rc-1" = _Z00e78zZ;
         "pkg-1.0.0" = _VKsOam42;
         "pkg-1.1.0" = _5MCkiSQZ;
         "pkg-1.1.1" = _6YcdwejQ;
@@ -169,7 +199,11 @@ let
         "pkg-2.0.0+26.1.x-beta.1" = _8ckgv4RY;
         "pkg-2.0.0+26.1.x-beta.2" = _l0dqpSTL;
         "pkg-2.0.0+26.1.x-beta.3" = _iRQgQpgH;
-        "default" = _iRQgQpgH;
+        "pkg-2.0.0+26.4.x-beta.4" = _Z00e78zZ;
+        "pkg-2.0.0+26.1.x-beta.4" = _hCpZC0NK;
+        "pkg-1.8.1+26.2" = _ISzie0V5;
+        "pkg-1.8.1+26.3" = _Lz6vKnle;
+        "default" = _Lz6vKnle;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-storms";

@@ -36,6 +36,11 @@ let
             "file" = "Stone Brick Overlay.zip";
             "hash" = "sha512-t6lfTVNjZAKm/nN00yCndknBDDNFcofEyilr9FWtk2D5gr06vNS/9KUYjZtWxejMFzCapTIbsMCVe77Gcxd8SQ==";
         };
+        _z7hIcq0B = {
+            "id" = "z7hIcq0B";
+            "file" = "Stone Brick Overlay.zip";
+            "hash" = "sha512-MwlKk15dn+l4QdNVloxTEL6/ZxGnCrVTyY6wScGTliF8hpKdVoKC7yDgTgcPkalG6f3qcfvAkl0ncd2DXxDqFg==";
+        };
     in {
         "1fhZ51nM" = _1fhZ51nM;
         "jsHrkqxx" = _jsHrkqxx;
@@ -44,6 +49,7 @@ let
         "fMBjpIZ4" = _fMBjpIZ4;
         "WvpqFur6" = _WvpqFur6;
         "F2ZAaL5T" = _F2ZAaL5T;
+        "z7hIcq0B" = _z7hIcq0B;
         "minecraft-1.20" = _fMBjpIZ4;
         "minecraft-1.20.1" = _fMBjpIZ4;
         "minecraft-1.20.2" = _fMBjpIZ4;
@@ -51,23 +57,24 @@ let
         "minecraft-1.20.4" = _fMBjpIZ4;
         "minecraft-1.20.5" = _fMBjpIZ4;
         "minecraft-1.20.6" = _fMBjpIZ4;
-        "minecraft-1.21" = _F2ZAaL5T;
-        "minecraft-1.21.1" = _F2ZAaL5T;
-        "minecraft-1.21.2" = _F2ZAaL5T;
-        "minecraft-1.21.3" = _F2ZAaL5T;
-        "minecraft-1.21.4" = _F2ZAaL5T;
-        "minecraft-1.21.5" = _F2ZAaL5T;
-        "minecraft-1.21.6" = _F2ZAaL5T;
-        "minecraft-1.21.7" = _F2ZAaL5T;
-        "minecraft-1.21.8" = _F2ZAaL5T;
-        "minecraft-1.21.9" = _F2ZAaL5T;
-        "minecraft-1.21.10" = _F2ZAaL5T;
-        "minecraft-1.21.11" = _F2ZAaL5T;
-        "minecraft-26.1" = _F2ZAaL5T;
-        "minecraft-26.1.1" = _F2ZAaL5T;
-        "minecraft-26.1.2" = _F2ZAaL5T;
-        "minecraft-26.2" = _F2ZAaL5T;
-        "minecraft-26.3" = _F2ZAaL5T;
+        "minecraft-1.21" = _z7hIcq0B;
+        "minecraft-1.21.1" = _z7hIcq0B;
+        "minecraft-1.21.2" = _z7hIcq0B;
+        "minecraft-1.21.3" = _z7hIcq0B;
+        "minecraft-1.21.4" = _z7hIcq0B;
+        "minecraft-1.21.5" = _z7hIcq0B;
+        "minecraft-1.21.6" = _z7hIcq0B;
+        "minecraft-1.21.7" = _z7hIcq0B;
+        "minecraft-1.21.8" = _z7hIcq0B;
+        "minecraft-1.21.9" = _z7hIcq0B;
+        "minecraft-1.21.10" = _z7hIcq0B;
+        "minecraft-1.21.11" = _z7hIcq0B;
+        "minecraft-26.1" = _z7hIcq0B;
+        "minecraft-26.1.1" = _z7hIcq0B;
+        "minecraft-26.1.2" = _z7hIcq0B;
+        "minecraft-26.2" = _z7hIcq0B;
+        "minecraft-26.3" = _z7hIcq0B;
+        "minecraft-26.4" = _z7hIcq0B;
         "pkg-1.1" = _1fhZ51nM;
         "pkg-1.2" = _jsHrkqxx;
         "pkg-1.3" = _RCZODOJw;
@@ -75,7 +82,8 @@ let
         "pkg-1.5" = _fMBjpIZ4;
         "pkg-1.5.1" = _WvpqFur6;
         "pkg-1.5.2" = _F2ZAaL5T;
-        "default" = _F2ZAaL5T;
+        "pkg-1.5.3" = _z7hIcq0B;
+        "default" = _z7hIcq0B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stone-brick-overlay";

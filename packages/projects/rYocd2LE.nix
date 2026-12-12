@@ -281,6 +281,26 @@ let
             "file" = "dungeons-and-taverns-stronghold-overhaul-3.0.1.jar";
             "hash" = "sha512-Bq4S9+OZKDXpV1eBSe6EqLFPUFynfdaU+y8YhMeHPq4nMRLUgKRxjeRjWRyAC2csShKTekVdkc3DGBuGKAEeRw==";
         };
+        _jV1vMIxV = {
+            "id" = "jV1vMIxV";
+            "file" = "DnT Stronghold Overhaul v3.1.zip";
+            "hash" = "sha512-XOiRpOOtpINcaLAxhnkyIxU3Z0JbmvlRCQGNuyTBwzM2AOQeTvrz4TyZO0pR8Q76Z7bVYmhr9lnOoYZznZpgKw==";
+        };
+        _JUIiirsK = {
+            "id" = "JUIiirsK";
+            "file" = "dungeons-and-taverns-stronghold-overhaul-3.1.jar";
+            "hash" = "sha512-Z8Cekc98KbJrkHtTfBqA2JqhfuP9SbhLRh+CtM6oyfQYSe8xCCtRoTedTcO3PgcQOYuu2KhH0uPpHuhIhlACzg==";
+        };
+        _PfuCNdoM = {
+            "id" = "PfuCNdoM";
+            "file" = "dungeons-and-taverns-stronghold-overhaul-3.1.jar";
+            "hash" = "sha512-WuH0jJey0RzURMJjnylWKriogNixOY6YCa8bBp2ABx16GVJew2YSazcX0MHh/wrBCzvofMUF6xSU0uFN+jn63A==";
+        };
+        _AX0boBQd = {
+            "id" = "AX0boBQd";
+            "file" = "dungeons-and-taverns-stronghold-overhaul-3.1.jar";
+            "hash" = "sha512-I50OO3Ox6OVKV+wsysTup83gsk1BRT2GMyFslqCJ3xxjZ70XGkuqJazCP/TsAM6/KAqKoOLM3xIV5tgPwXBD5g==";
+        };
     in {
         "joE0OpmS" = _joE0OpmS;
         "XcN77mjg" = _XcN77mjg;
@@ -338,6 +358,10 @@ let
         "hNKbQ85c" = _hNKbQ85c;
         "3FcIXvlK" = _3FcIXvlK;
         "WHOM04Na" = _WHOM04Na;
+        "jV1vMIxV" = _jV1vMIxV;
+        "JUIiirsK" = _JUIiirsK;
+        "PfuCNdoM" = _PfuCNdoM;
+        "AX0boBQd" = _AX0boBQd;
         "datapack-1.20" = _FvrTLmTF;
         "datapack-1.20.1" = _FvrTLmTF;
         "datapack-1.20.2" = _FvrTLmTF;
@@ -363,6 +387,7 @@ let
         "datapack-26.1.2" = _L1ylllq1;
         "datapack-26.2" = _L1ylllq1;
         "datapack-26.3" = _EMq9fV3X;
+        "datapack-26.4" = _jV1vMIxV;
         "forge-1.20" = _XcN77mjg;
         "forge-1.20.1" = _XcN77mjg;
         "forge-1.20.2" = _XcN77mjg;
@@ -387,6 +412,7 @@ let
         "forge-26.1.2" = _2WUuvWMB;
         "forge-26.2" = _2WUuvWMB;
         "forge-26.3" = _3FcIXvlK;
+        "forge-26.4" = _PfuCNdoM;
         "fabric-1.20" = _BBsnGqrp;
         "fabric-1.20.1" = _BBsnGqrp;
         "fabric-1.20.2" = _BBsnGqrp;
@@ -411,6 +437,7 @@ let
         "fabric-26.1.2" = _PhiBm7he;
         "fabric-26.2" = _PhiBm7he;
         "fabric-26.3" = _hNKbQ85c;
+        "fabric-26.4" = _JUIiirsK;
         "neoforge-1.21" = _6PYBSejs;
         "neoforge-1.21.2" = _xKjqcQKi;
         "neoforge-1.21.3" = _xKjqcQKi;
@@ -428,6 +455,7 @@ let
         "neoforge-26.1.2" = _1Ykp8VRG;
         "neoforge-26.2" = _1Ykp8VRG;
         "neoforge-26.3" = _WHOM04Na;
+        "neoforge-26.4" = _AX0boBQd;
         "pkg-1" = _joE0OpmS;
         "pkg-1+mod" = _BBsnGqrp;
         "pkg-v1.1" = _FvrTLmTF;
@@ -459,7 +487,9 @@ let
         "pkg-3+mod" = _epvXJ75s;
         "pkg-3.0.1" = _EMq9fV3X;
         "pkg-3.0.1+mod" = _WHOM04Na;
-        "default" = _WHOM04Na;
+        "pkg-3.1" = _jV1vMIxV;
+        "pkg-3.1+mod" = _AX0boBQd;
+        "default" = _AX0boBQd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dungeons-and-taverns-stronghold-overhaul";

@@ -316,6 +316,11 @@ let
             "file" = "spidersproducewebs-26.1.2-3.8.jar";
             "hash" = "sha512-bu5KN2QzmQjzBMN0PCRIaWZ/rM4N/ybFkEPf6OdZR51IuDheFALdsUjP/reHalTsZC4ai+zvoFEl1p5K3cQaQQ==";
         };
+        _BVUNMjhF = {
+            "id" = "BVUNMjhF";
+            "file" = "spidersproducewebs-26.4.0-3.8.jar";
+            "hash" = "sha512-ZTL3oTja85+6/9EInnwaTC/CA9fi0xSJ5QSYLDCOfKC956Cx/dSZ4ttLaajonu1521ccKwtufzysbl3Pq4/1ZA==";
+        };
     in {
         "1cE9yM5g" = _1cE9yM5g;
         "850bg1Qz" = _850bg1Qz;
@@ -380,6 +385,7 @@ let
         "3E7BHchX" = _3E7BHchX;
         "FbXhTa8J" = _FbXhTa8J;
         "LOC5sfBb" = _LOC5sfBb;
+        "BVUNMjhF" = _BVUNMjhF;
         "fabric-1.16.5" = _L5YZkjqX;
         "fabric-1.18.2" = _z1pfAMSA;
         "fabric-1.19.2" = _zcu02qC3;
@@ -409,6 +415,7 @@ let
         "fabric-26.1.2" = _LOC5sfBb;
         "fabric-26.2" = _3E7BHchX;
         "fabric-26.3" = _FbXhTa8J;
+        "fabric-26.4" = _BVUNMjhF;
         "forge-1.16.5" = _7BhxZvKv;
         "forge-1.18.2" = _z1pfAMSA;
         "forge-1.19.2" = _zcu02qC3;
@@ -436,6 +443,7 @@ let
         "forge-26.1.2" = _LOC5sfBb;
         "forge-26.2" = _3E7BHchX;
         "forge-26.3" = _FbXhTa8J;
+        "forge-26.4" = _BVUNMjhF;
         "quilt-1.18.2" = _z1pfAMSA;
         "quilt-1.19.2" = _zcu02qC3;
         "quilt-1.19.3" = _z3r49exV;
@@ -464,6 +472,7 @@ let
         "quilt-26.1.2" = _LOC5sfBb;
         "quilt-26.2" = _3E7BHchX;
         "quilt-26.3" = _FbXhTa8J;
+        "quilt-26.4" = _BVUNMjhF;
         "neoforge-1.20.2" = _rYtRiS0y;
         "neoforge-1.20.1" = _h7R81Akk;
         "neoforge-1.20.3" = _pdP9KlE1;
@@ -487,6 +496,7 @@ let
         "neoforge-26.1.2" = _LOC5sfBb;
         "neoforge-26.2" = _3E7BHchX;
         "neoforge-26.3" = _FbXhTa8J;
+        "neoforge-26.4" = _BVUNMjhF;
         "pkg-1.16.5-1.9-fabric" = _1cE9yM5g;
         "pkg-1.18.2-1.9-fabric" = _850bg1Qz;
         "pkg-1.19.2-2.1-fabric" = _rJLDuqEj;
@@ -550,7 +560,8 @@ let
         "pkg-26.2.0-3.8-fabric+forge+neo" = _3E7BHchX;
         "pkg-26.3.0-3.8-fabric+forge+neo" = _FbXhTa8J;
         "pkg-26.1.2-3.8-fabric+forge+neo" = _LOC5sfBb;
-        "default" = _LOC5sfBb;
+        "pkg-26.4.0-3.8-fabric+forge+neo" = _BVUNMjhF;
+        "default" = _BVUNMjhF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spiders-produce-webs";

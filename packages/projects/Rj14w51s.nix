@@ -471,6 +471,56 @@ let
             "file" = "citymod-26.3-neoforge-2.4.3-hotfix.jar";
             "hash" = "sha512-kmlGiR8ue+u+cwxQsLsJBEA3YHUQkQ5A4lWE54L1yyKCT6rgytO5+dZi5jt8YNK4emjqC6yUH0kGbcpA6rKxwg==";
         };
+        _aChjAdC1 = {
+            "id" = "aChjAdC1";
+            "file" = "citymod-1.20.1-forge-2.5.0.jar";
+            "hash" = "sha512-CuzDIPaCthHV9HWrkW83MnhnIMoyxw4bOr32ciiZL7dHfGZpPHVI3uzKxIPtDD2wejJv41KF2JAeMUacFuS61w==";
+        };
+        _FW7y7SRC = {
+            "id" = "FW7y7SRC";
+            "file" = "citymod-1.21.1-neoforge-2.5.0.jar";
+            "hash" = "sha512-ROWbbQJKJshKI/J4D+/elLgwldQ/Eyx4ThoXo285dfvrLRTh4tJ1WTA78OPe3AA0YNGfmPnMOF9tUVsQHoG2JA==";
+        };
+        _ifvvfYYU = {
+            "id" = "ifvvfYYU";
+            "file" = "citymod-26.1.x-26.2-neoforge-2.5.0.jar";
+            "hash" = "sha512-t88RXIF0QWrQMNBMYn2ta6Ezbt2QeJfBcJ+hmE1Y3Cu9HlMVR3vqcvs5EV6k+FvZfWEkCf/nbNPdh6nLiF/5/A==";
+        };
+        _yQVjwsIS = {
+            "id" = "yQVjwsIS";
+            "file" = "citymod-26.3-neoforge-2.5.0.jar";
+            "hash" = "sha512-ExHR9dkiQL3YWtZoQPE5C/nbQZIuVe0g/L5ntBtNYxpUP2PscD30wAa7NsKlUjAX3vFONr3BNxrILzGMuOchsw==";
+        };
+        _IGlBHyzv = {
+            "id" = "IGlBHyzv";
+            "file" = "citymod-26.4-neoforge-2.5.0.jar";
+            "hash" = "sha512-DJ5HkJ3P9AVn42eP6qCbc4V/9cYfRZBqXNvhU4xZX2Vucl6/5rDq314CEhYQP2cEOIF870COamEPCtwAh+yKzw==";
+        };
+        _b8cGTbqn = {
+            "id" = "b8cGTbqn";
+            "file" = "citymod-1.20.1-fabric-2.5.0.jar";
+            "hash" = "sha512-mIk9/E2+UCN+/6zrDSAW9ouJ1mBDgP0fcE2y8sCkSC2uSKOT7lkuo+IrA6brP0FKwnkCwLU3mStulmirXWVG6w==";
+        };
+        _aq7Ic0ZM = {
+            "id" = "aq7Ic0ZM";
+            "file" = "citymod-1.21.1-fabric-2.5.0.jar";
+            "hash" = "sha512-GNo7dSpTAFBEvhqHA4L8r5Ocv1IwhDkYXIksayGmF0Es4GyLLSh5jjVD2UbZI070GNZNBmV/B2GF/n60i58DjA==";
+        };
+        _IESgDwS2 = {
+            "id" = "IESgDwS2";
+            "file" = "citymod-26.1.x-26.2-fabric-2.5.0.jar";
+            "hash" = "sha512-VmTDreq3X3mnceuFpIj6HHBBNrkME1ob6drSmtRFAKwNq7tH4ZN+f2Dxh+FdV3m/G1ivwwM4MH0N7bKhyVszeQ==";
+        };
+        _2F1JQPKa = {
+            "id" = "2F1JQPKa";
+            "file" = "citymod-26.3-fabric-2.5.0.jar";
+            "hash" = "sha512-s4+1RJzOn4cKpnUoRSknl4gnFx+TDBuxwfdPXNkZlt5CuDCcOXLua748X5akzNBlD8P3Zwd84LkQk7XTwNNrcQ==";
+        };
+        _GxsIgjnR = {
+            "id" = "GxsIgjnR";
+            "file" = "citymod-26.4-fabric-2.5.0.jar";
+            "hash" = "sha512-7J4qn6G5631RiiBjRQIBp3aOpDu7pN3ooTNbSNMOyeKasajD6fRX8wssq8WngOJ/9GmhjMI3lKxYdPknQSQ1zA==";
+        };
     in {
         "2mJDpseG" = _2mJDpseG;
         "tAAiupfk" = _tAAiupfk;
@@ -566,31 +616,44 @@ let
         "iYI5PXtc" = _iYI5PXtc;
         "fHdUefVC" = _fHdUefVC;
         "DQsc27if" = _DQsc27if;
-        "forge-1.20.1" = _Pr1ecbdg;
+        "aChjAdC1" = _aChjAdC1;
+        "FW7y7SRC" = _FW7y7SRC;
+        "ifvvfYYU" = _ifvvfYYU;
+        "yQVjwsIS" = _yQVjwsIS;
+        "IGlBHyzv" = _IGlBHyzv;
+        "b8cGTbqn" = _b8cGTbqn;
+        "aq7Ic0ZM" = _aq7Ic0ZM;
+        "IESgDwS2" = _IESgDwS2;
+        "2F1JQPKa" = _2F1JQPKa;
+        "GxsIgjnR" = _GxsIgjnR;
+        "forge-1.20.1" = _aChjAdC1;
         "forge-1.19.2" = _BPnC9KbH;
         "forge-1.18.2" = _6kJaav5o;
-        "fabric-1.20.1" = _sbXvCW3J;
+        "fabric-1.20.1" = _b8cGTbqn;
         "fabric-1.21.8" = _QWujuq3q;
-        "fabric-1.21.1" = _wfOK1IA5;
+        "fabric-1.21.1" = _aq7Ic0ZM;
         "fabric-1.21.6" = _QWujuq3q;
         "fabric-1.21.7" = _QWujuq3q;
         "fabric-1.21.11" = _xMNuHVzo;
-        "fabric-1.21" = _v8ZnAXL5;
-        "fabric-26.1" = _iYI5PXtc;
-        "fabric-26.1.1" = _iYI5PXtc;
-        "fabric-26.1.2" = _iYI5PXtc;
-        "fabric-26.2" = _iYI5PXtc;
-        "fabric-26.3" = _fHdUefVC;
+        "fabric-1.21" = _aq7Ic0ZM;
+        "fabric-26.1" = _IESgDwS2;
+        "fabric-26.1.1" = _IESgDwS2;
+        "fabric-26.1.2" = _IESgDwS2;
+        "fabric-26.2" = _IESgDwS2;
+        "fabric-26.3" = _2F1JQPKa;
+        "fabric-1.20" = _b8cGTbqn;
+        "fabric-26.4" = _GxsIgjnR;
         "neoforge-1.20.1" = _GjMLz8Xh;
         "neoforge-1.20.4" = _IJHG1GSy;
-        "neoforge-1.21.1" = _nkI8OITK;
+        "neoforge-1.21.1" = _FW7y7SRC;
         "neoforge-1.21" = _L1CuMoyx;
         "neoforge-1.21.11" = _g8cAr4hm;
-        "neoforge-26.1" = _VhVDGbSC;
-        "neoforge-26.1.1" = _VhVDGbSC;
-        "neoforge-26.1.2" = _VhVDGbSC;
-        "neoforge-26.2" = _VhVDGbSC;
-        "neoforge-26.3" = _DQsc27if;
+        "neoforge-26.1" = _ifvvfYYU;
+        "neoforge-26.1.1" = _ifvvfYYU;
+        "neoforge-26.1.2" = _ifvvfYYU;
+        "neoforge-26.2" = _ifvvfYYU;
+        "neoforge-26.3" = _yQVjwsIS;
+        "neoforge-26.4" = _IGlBHyzv;
         "pkg-0.1.1.2" = _JGGENmAY;
         "pkg-0.1.2.0" = _Ujn9wxeV;
         "pkg-0.1.3.2" = _skLAxqLI;
@@ -620,7 +683,8 @@ let
         "pkg-2.3.0" = _O1cAaal0;
         "pkg-2.4.2" = _npumB7nE;
         "pkg-2.4.3" = _DQsc27if;
-        "default" = _DQsc27if;
+        "pkg-2.5.0" = _GxsIgjnR;
+        "default" = _GxsIgjnR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "citymod";

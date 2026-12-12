@@ -21,17 +21,25 @@ let
             "file" = "imageframe-1.0.3.jar";
             "hash" = "sha512-s74GdNEZErgdqkytBPtjNmgl4qkB+5oESmEnZtSqHYAk7VGQIQYeT2FE9Wd0ogJbknru/fVHGeqC8svBR/8UFg==";
         };
+        _msbu8Hoc = {
+            "id" = "msbu8Hoc";
+            "file" = "imageframe-universal-1.0.6.jar";
+            "hash" = "sha512-whhjtJPHzUNxrwCOiqF2WnJgEeprOkdfwgXHJjUARmMguuWaRgi/f5BNDIT90ZAoLH9COowTjTQZvo1gxynnqg==";
+        };
     in {
         "bVFRsD8a" = _bVFRsD8a;
         "ARr8j2kl" = _ARr8j2kl;
         "IBGzFVnx" = _IBGzFVnx;
         "6f0bFvga" = _6f0bFvga;
-        "neoforge-1.21.1" = _6f0bFvga;
+        "msbu8Hoc" = _msbu8Hoc;
+        "neoforge-1.21.1" = _msbu8Hoc;
+        "fabric-1.21.1" = _msbu8Hoc;
         "pkg-1.0.0b" = _bVFRsD8a;
         "pkg-1.0.1" = _ARr8j2kl;
         "pkg-1.0.2" = _IBGzFVnx;
         "pkg-1.0.3" = _6f0bFvga;
-        "default" = _6f0bFvga;
+        "pkg-1.0.6" = _msbu8Hoc;
+        "default" = _msbu8Hoc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "imageframes";

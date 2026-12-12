@@ -216,6 +216,16 @@ let
             "file" = "better-shulker-boxes-quilt-1.6.5.jar";
             "hash" = "sha512-MHsbjR8dnr/l8QqhMD0es1yb0fouBfTpVcmSm11A8EoGKuHi3FIZS8kRqDcRUo1blmw/+IyFdsCYLX9NIWBRTg==";
         };
+        _nPf0UCAq = {
+            "id" = "nPf0UCAq";
+            "file" = "better-shulker-boxes-fabric-1.6.7.jar";
+            "hash" = "sha512-f6Xxzcw9yYSjMPgh3Zll9B4ENwpJuNYEDJz8vRrLIr1mF9fSes9RPpdxRkHN9iPzuZiMqkfLse+fzUathmh7aA==";
+        };
+        _kxFdRgxl = {
+            "id" = "kxFdRgxl";
+            "file" = "better-shulker-boxes-neoforge-1.6.7.jar";
+            "hash" = "sha512-QnLtOGWA6CjOgitWYDNnt2BPwuCjhagNUEnRKvHP1VwweanX2nDrDyjc98J91lGQ2Uc9UBjTfZlJfIEY/nTMVA==";
+        };
     in {
         "AwyqInSq" = _AwyqInSq;
         "al4kOKNp" = _al4kOKNp;
@@ -260,13 +270,17 @@ let
         "MKSuHFKl" = _MKSuHFKl;
         "eIUjNltz" = _eIUjNltz;
         "8TDY3xdX" = _8TDY3xdX;
+        "nPf0UCAq" = _nPf0UCAq;
+        "kxFdRgxl" = _kxFdRgxl;
         "fabric-26.1" = _AwyqInSq;
         "fabric-26.1.1" = _AwyqInSq;
         "fabric-26.1.2" = _AwyqInSq;
         "fabric-26.2" = _pJ71I2I1;
         "fabric-26.3" = _MKSuHFKl;
+        "fabric-26.4" = _nPf0UCAq;
         "neoforge-26.2" = _ymaJKaIf;
         "neoforge-26.3" = _eIUjNltz;
+        "neoforge-26.4" = _kxFdRgxl;
         "quilt-26.2" = _Uqm244un;
         "quilt-26.3" = _8TDY3xdX;
         "pkg-1.0.0" = _AwyqInSq;
@@ -287,7 +301,8 @@ let
         "pkg-1.6.3" = _hncMSlzu;
         "pkg-1.6.4" = _ZLyP5HsD;
         "pkg-1.6.5" = _8TDY3xdX;
-        "default" = _8TDY3xdX;
+        "pkg-1.6.7" = _kxFdRgxl;
+        "default" = _kxFdRgxl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-shulker-boxes";

@@ -341,6 +341,11 @@ let
             "file" = "betterspawnercontrol-26.1.2-4.9.jar";
             "hash" = "sha512-ip0aaP4A2fGBACJnldwWXPDbQHKIhEKuVhtAln8NBj0Bo6WmGaXnvQJ4rm29t5Z/CJOu7HLYWR4tAf9HhUl4Cg==";
         };
+        _3ifCTq2c = {
+            "id" = "3ifCTq2c";
+            "file" = "betterspawnercontrol-26.4.0-4.9.jar";
+            "hash" = "sha512-1V5ezoSTBbfWgB6UJIDQA8sqpA7QYSXBwAZKN1nHUvw0nbtPbo9qAr58zDnmGMdJnPoYNxz5ouETu+OUc8BAyA==";
+        };
     in {
         "MJ4Z4o2C" = _MJ4Z4o2C;
         "GzWxhuVG" = _GzWxhuVG;
@@ -410,6 +415,7 @@ let
         "gG2kTTrN" = _gG2kTTrN;
         "dbVBs1Zh" = _dbVBs1Zh;
         "svjQzVp0" = _svjQzVp0;
+        "3ifCTq2c" = _3ifCTq2c;
         "fabric-1.16.5" = _rbns0AuT;
         "fabric-1.18.2" = _CsDY3pf9;
         "fabric-1.19.2" = _14nstXwm;
@@ -439,6 +445,7 @@ let
         "fabric-26.1.2" = _svjQzVp0;
         "fabric-26.2" = _gG2kTTrN;
         "fabric-26.3" = _dbVBs1Zh;
+        "fabric-26.4" = _3ifCTq2c;
         "forge-1.16.5" = _HLglgQu9;
         "forge-1.18.2" = _CsDY3pf9;
         "forge-1.19.2" = _14nstXwm;
@@ -466,6 +473,7 @@ let
         "forge-26.1.2" = _svjQzVp0;
         "forge-26.2" = _gG2kTTrN;
         "forge-26.3" = _dbVBs1Zh;
+        "forge-26.4" = _3ifCTq2c;
         "quilt-1.18.2" = _CsDY3pf9;
         "quilt-1.19.2" = _14nstXwm;
         "quilt-1.19.3" = _aIkiiTWN;
@@ -494,6 +502,7 @@ let
         "quilt-26.1.2" = _svjQzVp0;
         "quilt-26.2" = _gG2kTTrN;
         "quilt-26.3" = _dbVBs1Zh;
+        "quilt-26.4" = _3ifCTq2c;
         "neoforge-1.20.2" = _jsIFfKsY;
         "neoforge-1.20.1" = _cco1dxpq;
         "neoforge-1.20.3" = _azsIxblz;
@@ -517,6 +526,7 @@ let
         "neoforge-26.1.2" = _svjQzVp0;
         "neoforge-26.2" = _gG2kTTrN;
         "neoforge-26.3" = _dbVBs1Zh;
+        "neoforge-26.4" = _3ifCTq2c;
         "pkg-1.16.5-1.9-fabric" = _MJ4Z4o2C;
         "pkg-1.18.2-1.9-fabric" = _GzWxhuVG;
         "pkg-1.19.2-2.0-fabric" = _Do0NhbvF;
@@ -585,7 +595,8 @@ let
         "pkg-26.2.0-4.9-fabric+forge+neo" = _gG2kTTrN;
         "pkg-26.3.0-4.9-fabric+forge+neo" = _dbVBs1Zh;
         "pkg-26.1.2-4.9-fabric+forge+neo" = _svjQzVp0;
-        "default" = _svjQzVp0;
+        "pkg-26.4.0-4.9-fabric+forge+neo" = _3ifCTq2c;
+        "default" = _3ifCTq2c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-spawner-control";

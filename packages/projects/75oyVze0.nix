@@ -91,6 +91,16 @@ let
             "file" = "craftbound_oneblock-1.2.1-mc1.19.2-forge.jar";
             "hash" = "sha512-tSOFa/ayAV0W2F2Rk8SGf9EOeU1urzgJFogBstLiz/VYYpJXAEshZRku/HrK5rXi6SHZKdGSEENriId+JS2M+A==";
         };
+        _urJERf4p = {
+            "id" = "urJERf4p";
+            "file" = "craftbound_oneblock-1.2.2-mc1.19.2-forge.jar";
+            "hash" = "sha512-uqeyq6xSZHi0JuBSEVDWquSsHKIKeqzGyWiJNZPI6v8JZ1B+RUP+THO4rbplMeQC5gjuC7k0vHl6N+KqpSM1QA==";
+        };
+        _thL9kZS0 = {
+            "id" = "thL9kZS0";
+            "file" = "craftbound_oneblock-1.2.2-mc1.20.1-forge.jar";
+            "hash" = "sha512-gsRNp9JrMXmE3Q5oe1buVB8DT6vlCkzQiZX/uhDcA+55rTZREox6wEO72AXLQYV3HrBT5XiUWvZy/OJN4NvKqQ==";
+        };
     in {
         "3N8W0QMc" = _3N8W0QMc;
         "hq7rr4mF" = _hq7rr4mF;
@@ -110,10 +120,12 @@ let
         "q3SsbRgO" = _q3SsbRgO;
         "sH51U9EO" = _sH51U9EO;
         "2xlxVhSw" = _2xlxVhSw;
+        "urJERf4p" = _urJERf4p;
+        "thL9kZS0" = _thL9kZS0;
         "neoforge-1.21.1" = _2nEJnj3p;
         "neoforge-26.3" = _q3SsbRgO;
-        "forge-1.19.2" = _2xlxVhSw;
-        "forge-1.20.1" = _sH51U9EO;
+        "forge-1.19.2" = _urJERf4p;
+        "forge-1.20.1" = _thL9kZS0;
         "pkg-0.1.0-beta.1" = _3N8W0QMc;
         "pkg-0.1.0-beta.2" = _hq7rr4mF;
         "pkg-0.1.0-beta.3" = _irU7EP0L;
@@ -130,7 +142,9 @@ let
         "pkg-1.2.1+mc26.3" = _q3SsbRgO;
         "pkg-1.2.1+mc1.20.1" = _sH51U9EO;
         "pkg-1.2.1+mc1.19.2" = _2xlxVhSw;
-        "default" = _2xlxVhSw;
+        "pkg-1.2.2+mc1.19.2" = _urJERf4p;
+        "pkg-1.2.2+mc1.20.1" = _thL9kZS0;
+        "default" = _thL9kZS0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftbound-oneblock";

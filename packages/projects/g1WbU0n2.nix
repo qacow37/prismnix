@@ -231,6 +231,21 @@ let
             "file" = "tortmod-neoforge-2.5.0+26.3.jar";
             "hash" = "sha512-XzC+qIkjRP3JKlYz/Gw7beNtH136HgZ3fMVtXJjnEMHTvrhfZhZ/Bboc1wiL4pp3OC9MceAMF3efNxK0WIYn8Q==";
         };
+        _wofECJes = {
+            "id" = "wofECJes";
+            "file" = "tortmod-neoforge-2.5.1+1.21.1.jar";
+            "hash" = "sha512-ixVcsx6l7g+oA1wSyx1C7J9+X43A2123r6ZbtAkod5O+C0o21I35Co41rdnE6vRWX98fhsbqf7sBRZ9WGzBD/w==";
+        };
+        _MOaGjIoV = {
+            "id" = "MOaGjIoV";
+            "file" = "tortmod-neoforge-2.5.1+26.3.jar";
+            "hash" = "sha512-AqszOnqxiBAWjb8NxvLH8JbSjmT5F/wiX4x8CV+704Br+lNEn0H6y1x0xpCffqPI2i8L7No3TovzmOtQw7/d3A==";
+        };
+        _a2ovZSwp = {
+            "id" = "a2ovZSwp";
+            "file" = "tortmod-neoforge-2.5.1+26.4.jar";
+            "hash" = "sha512-IFNpZTwh8rhdRT13+Mm1nxuKp1mPoGE9Q0/4MES9A21C35jQ4Q3RAphEBQa+krycCnJLkhFzEDYRA9zrmkvDDQ==";
+        };
     in {
         "9ZPWnJJK" = _9ZPWnJJK;
         "o6xzp9y3" = _o6xzp9y3;
@@ -278,14 +293,18 @@ let
         "ntFRbhYA" = _ntFRbhYA;
         "ljIwhUW3" = _ljIwhUW3;
         "W6O7OSeu" = _W6O7OSeu;
+        "wofECJes" = _wofECJes;
+        "MOaGjIoV" = _MOaGjIoV;
+        "a2ovZSwp" = _a2ovZSwp;
         "forge-1.20.1" = _iykPOuoL;
         "forge-1.19.4" = _Qcnmj2HS;
         "forge-1.12.2" = _4ij0zRs6;
         "forge-1.19.2" = _CnnSBLEc;
         "forge-1.18.2" = _4js0cyqK;
         "forge-1.21.1" = _mqJzrCoq;
-        "neoforge-1.21.1" = _ljIwhUW3;
-        "neoforge-26.3" = _W6O7OSeu;
+        "neoforge-1.21.1" = _wofECJes;
+        "neoforge-26.3" = _MOaGjIoV;
+        "neoforge-26.4" = _a2ovZSwp;
         "pkg-2.1" = _9ZPWnJJK;
         "pkg-2.1.1" = _qpsM7ShB;
         "pkg-2.1.2" = _kJjlK5FE;
@@ -326,7 +345,10 @@ let
         "pkg-2.4.0+26.3+beta" = _ntFRbhYA;
         "pkg-2.5.0+1.21.1" = _ljIwhUW3;
         "pkg-2.5.0+26.3" = _W6O7OSeu;
-        "default" = _W6O7OSeu;
+        "pkg-2.5.1+1.21.1" = _wofECJes;
+        "pkg-2.5.1+26.3" = _MOaGjIoV;
+        "pkg-2.5.1+26.4" = _a2ovZSwp;
+        "default" = _a2ovZSwp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tortmodtm";

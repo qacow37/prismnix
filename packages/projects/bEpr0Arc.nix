@@ -2486,6 +2486,11 @@ let
             "file" = "litematica-fabric-26.3-0.29.2.jar";
             "hash" = "sha512-X/FzEQbbX1gOzNOnbUsjXaeIdWb03D3ueWXeDBG68/YIbxhibYBpxCz/TCkMQlLPi+zbbooHc7NnI1oHJNx/ZQ==";
         };
+        _HY9kZb7x = {
+            "id" = "HY9kZb7x";
+            "file" = "litematica-fabric-26.4-0.30.0.jar";
+            "hash" = "sha512-ZySEV+rN5PCQmllQ7TBN+iOu5gVVQvPkM3Qb6LyyYL3glExAYsTWWAkmIiKe5LGunLxWN6lbw8iHSw/6G/91Cw==";
+        };
     in {
         "JGl47jWP" = _JGl47jWP;
         "gYbp92ti" = _gYbp92ti;
@@ -2984,6 +2989,7 @@ let
         "aH9GKnoY" = _aH9GKnoY;
         "6SxL1vUL" = _6SxL1vUL;
         "wY6SgUwn" = _wY6SgUwn;
+        "HY9kZb7x" = _HY9kZb7x;
         "liteloader-1.12" = _q9Igz9e9;
         "liteloader-1.12.2" = _XS3VIQDt;
         "liteloader-1.12.1" = _w7gIqB54;
@@ -3064,6 +3070,7 @@ let
         "fabric-1.21.7" = _GJMDd9Zq;
         "fabric-1.21.8" = _GJMDd9Zq;
         "fabric-26.3" = _wY6SgUwn;
+        "fabric-26.4" = _HY9kZb7x;
         "forge-1.12.2" = _puzJfE7s;
         "forge-1.16.5" = _4KPFnWo3;
         "ornithe-1.12.2" = _iqj6EsbG;
@@ -3446,7 +3453,7 @@ let
         "pkg-0.11.2-pre.1" = _zaOhn6HN;
         "pkg-0.0.0-dev.20220331.231112" = _FtBana9J;
         "pkg-0.0.0-dev.20210917" = _4KPFnWo3;
-        "pkg-0.30.0" = _1o5coYgD;
+        "pkg-0.30.0" = _HY9kZb7x;
         "pkg-0.11.2" = _KVl7WGHx;
         "pkg-0.11.3" = _iDCSFyus;
         "pkg-0.11.4-pre.1" = _UtghFxrS;
@@ -3559,7 +3566,7 @@ let
         "pkg-0.27.15" = _aH9GKnoY;
         "pkg-0.28.9" = _6SxL1vUL;
         "pkg-0.29.2" = _wY6SgUwn;
-        "default" = _wY6SgUwn;
+        "default" = _HY9kZb7x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematica";

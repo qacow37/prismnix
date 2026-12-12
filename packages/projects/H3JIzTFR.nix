@@ -356,6 +356,21 @@ let
             "file" = "CosmeticArmours - 1.6.0.2 - 26.1.2 - NeoForge.jar";
             "hash" = "sha512-gr8e46PKr2Ab6MuchlvnNAQXdvKijlZCNahYrXyEXmVrLOlm/t2/nuE662yKrdyrMbRgaIAp3XI9/CCtAmcnxw==";
         };
+        _c4QemFeV = {
+            "id" = "c4QemFeV";
+            "file" = "CosmeticArmours - 1.6.0.3 - 1.20.1 - Forge.jar";
+            "hash" = "sha512-yylQyHO5ZiNDQ5uDnlCqIYLtFAWUnxAjAwz7lPmoRukglE0WfBJB61ylJqcC4h4C5SwORgMsndarFHseMmSdFQ==";
+        };
+        _ysoafXdi = {
+            "id" = "ysoafXdi";
+            "file" = "CosmeticArmours - 1.6.0.3 - 1.21.1 - NeoForge.jar";
+            "hash" = "sha512-g8wRgxqXJd9WwdGKglxTmRu5QKgVrtFls6UWDQBk41q6GMfIVRQ5QILEypkXIpNiN5s0vTuCnPAtH+Oe8LHH3A==";
+        };
+        _G6Km87m4 = {
+            "id" = "G6Km87m4";
+            "file" = "CosmeticArmours - 1.6.0.3 - 26.1.2 - NeoForge.jar";
+            "hash" = "sha512-6MCps2V2IzfzbF4LTSO4IZGGpJDde0mgJbzd1XAQ5jOhHkG+5QE6i8ylWbFF1YDWjuemnCJpdaTfYeiBam2e3A==";
+        };
     in {
         "U2aFC7jF" = _U2aFC7jF;
         "AumOrTqs" = _AumOrTqs;
@@ -428,12 +443,15 @@ let
         "PmFG1gse" = _PmFG1gse;
         "s61pZrP5" = _s61pZrP5;
         "oVSrmbUO" = _oVSrmbUO;
+        "c4QemFeV" = _c4QemFeV;
+        "ysoafXdi" = _ysoafXdi;
+        "G6Km87m4" = _G6Km87m4;
         "forge-1.20" = _U2aFC7jF;
-        "forge-1.20.1" = _qM79QKst;
+        "forge-1.20.1" = _c4QemFeV;
         "neoforge-1.20.4" = _HFnyrkEj;
         "neoforge-1.20.6" = _PmFG1gse;
-        "neoforge-1.21.1" = _s61pZrP5;
-        "neoforge-26.1.2" = _oVSrmbUO;
+        "neoforge-1.21.1" = _ysoafXdi;
+        "neoforge-26.1.2" = _G6Km87m4;
         "pkg-1.4.0.1" = _HmSga96D;
         "pkg-1.4.1.0" = _fLK9VJbt;
         "pkg-1.4.2.0" = _9bX5sQJE;
@@ -451,7 +469,8 @@ let
         "pkg-1.6.0.0" = _xkx6jJ0b;
         "pkg-1.6.0.1" = _MgeCBNPh;
         "pkg-1.6.0.2" = _oVSrmbUO;
-        "default" = _oVSrmbUO;
+        "pkg-1.6.0.3" = _G6Km87m4;
+        "default" = _G6Km87m4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cosmeticarmours";

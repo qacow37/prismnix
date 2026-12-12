@@ -166,6 +166,21 @@ let
             "file" = "fancytrinkets-fabric-26.1.2-4.5.0-fabric.jar";
             "hash" = "sha512-ZQVPi9xZqn7Oeqvt7fDJpVqD/oR23RSoKnD4kQoGFPlLjV96tn+QPSn0la9GiMd0vQ1S29TZs3XADf5vNAvZjg==";
         };
+        _H22nD4uL = {
+            "id" = "H22nD4uL";
+            "file" = "fancytrinkets-fabric-26.1.2-4.5.1-fabric.jar";
+            "hash" = "sha512-LANy09+rRWRbR4jjbbLMZCH0yIJ4MJyR6ONBtrG0bto34pyDUpyH/SkwYdXvZoriFPvaGELox0oxFQ/l+jDhFg==";
+        };
+        _b2Qvp7j5 = {
+            "id" = "b2Qvp7j5";
+            "file" = "fancytrinkets-fabric-26.2-5.0.2-fabric.jar";
+            "hash" = "sha512-xBvMGsAaEDIjKYQcgtW4MbWI+7HezP/GneUl/ubE1sjdmx8OnbX35hawjKBPYLl+DlD+fZGngkkff1YsHAYoWw==";
+        };
+        _DisAwtEp = {
+            "id" = "DisAwtEp";
+            "file" = "fancytrinkets-fabric-26.3-6.0.2-fabric.jar";
+            "hash" = "sha512-cdrSRyJ/YgdxladbhLzAxX+RoMB/NHm7re4biUR5FLWyv5CYPKY/SYdfZ9KH3ZjXCsklgUiaIFybustpJX3xBA==";
+        };
     in {
         "RIRFmVDX" = _RIRFmVDX;
         "wDVY99Va" = _wDVY99Va;
@@ -200,6 +215,9 @@ let
         "MHmlqEsu" = _MHmlqEsu;
         "kzGiE2ZD" = _kzGiE2ZD;
         "P4Qbtt37" = _P4Qbtt37;
+        "H22nD4uL" = _H22nD4uL;
+        "b2Qvp7j5" = _b2Qvp7j5;
+        "DisAwtEp" = _DisAwtEp;
         "forge-1.18.2" = _u6jeV1TS;
         "forge-1.19.2" = _dL9lH0Nk;
         "forge-1.19.3" = _dL9lH0Nk;
@@ -209,9 +227,9 @@ let
         "neoforge-26.2" = _GLS4i0Cy;
         "neoforge-26.3" = _sJkesa5i;
         "neoforge-26.1.2" = _kzGiE2ZD;
-        "fabric-26.2" = _zutrPqRX;
-        "fabric-26.3" = _MHmlqEsu;
-        "fabric-26.1.2" = _P4Qbtt37;
+        "fabric-26.2" = _b2Qvp7j5;
+        "fabric-26.3" = _DisAwtEp;
+        "fabric-26.1.2" = _H22nD4uL;
         "pkg-1.18-1.0.0" = _RIRFmVDX;
         "pkg-1.19-2.0.0" = _wDVY99Va;
         "pkg-1.19-2.0.1" = _2Ip4flLR;
@@ -244,7 +262,10 @@ let
         "pkg-26.3-6.0.1-fabric" = _MHmlqEsu;
         "pkg-26.1.2-4.5.0" = _kzGiE2ZD;
         "pkg-26.1.2-4.5.0-fabric" = _P4Qbtt37;
-        "default" = _P4Qbtt37;
+        "pkg-26.1.2-4.5.1-fabric" = _H22nD4uL;
+        "pkg-26.2-5.0.2-fabric" = _b2Qvp7j5;
+        "pkg-26.3-6.0.2-fabric" = _DisAwtEp;
+        "default" = _DisAwtEp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancy-trinkets";

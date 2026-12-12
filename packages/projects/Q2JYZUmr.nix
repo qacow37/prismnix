@@ -86,6 +86,21 @@ let
             "file" = "MC_Dungeons_Crit 26.1.zip";
             "hash" = "sha512-cM4+FX201/DpAKmz/o3hxX9Sn/Jxia7tRUELcVnDs2mEjihFAEEdb1CjIhJ8mfx6sOu48bukaHx6K94Mr+qlsg==";
         };
+        _nmrxiWiN = {
+            "id" = "nmrxiWiN";
+            "file" = "MC_Dungeons_Crit_26.4.zip";
+            "hash" = "sha512-AVZH1UkZ4YBLElxhRJ/tWEq4Hi/942gDlI4XZnj5UptYgtfMOKvLf3gDU+AiD1WaSXE58w58wUgu42rq5BSEPQ==";
+        };
+        _lkF3oH6q = {
+            "id" = "lkF3oH6q";
+            "file" = "MC_Dungeons_Crit_26.3.zip";
+            "hash" = "sha512-slE+kKEyG53ustOL132lj7I306M14xRynMPRfpw5myzT/8n3GeEgigGZ2pOryUaKFXoyuBbJmxBJe5pRQiLF8w==";
+        };
+        _oo2EFwV0 = {
+            "id" = "oo2EFwV0";
+            "file" = "MC_Dungeons_Crit_26.2.zip";
+            "hash" = "sha512-WhcJ5KyrTSQ8NYqYTnAmkLbfsNZ98hyAs8hu3Nv5RYCso2+bASUey+P+zPL37MwN30vbNuzEzSuV9p/rydWCww==";
+        };
     in {
         "tQ729b8N" = _tQ729b8N;
         "yPHXZe8Z" = _yPHXZe8Z;
@@ -104,6 +119,9 @@ let
         "I4mziJ5s" = _I4mziJ5s;
         "poikhubm" = _poikhubm;
         "3COcYIxG" = _3COcYIxG;
+        "nmrxiWiN" = _nmrxiWiN;
+        "lkF3oH6q" = _lkF3oH6q;
+        "oo2EFwV0" = _oo2EFwV0;
         "minecraft-1.19" = _tQ729b8N;
         "minecraft-1.19.1" = _tQ729b8N;
         "minecraft-1.19.2" = _tQ729b8N;
@@ -130,11 +148,14 @@ let
         "minecraft-1.21.11" = _poikhubm;
         "minecraft-26.1" = _3COcYIxG;
         "minecraft-26.1.1" = _3COcYIxG;
+        "minecraft-26.4" = _nmrxiWiN;
+        "minecraft-26.3" = _lkF3oH6q;
+        "minecraft-26.2" = _oo2EFwV0;
         "pkg-1" = _VU6St9JP;
         "pkg-2" = _XU3ZaWVQ;
         "pkg-3" = _DDzgShTP;
-        "pkg-4" = _3COcYIxG;
-        "default" = _3COcYIxG;
+        "pkg-4" = _oo2EFwV0;
+        "default" = _oo2EFwV0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dungeons-crit-sound";

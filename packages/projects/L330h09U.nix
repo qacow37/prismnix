@@ -56,6 +56,11 @@ let
             "file" = "getspawners-1.2.0.jar";
             "hash" = "sha512-SjOhRra8tzhCH8F8C4IaFaRZrdsItVK3unfI3cvCcjkTm1FXa8EmUczdqOw+hpcC+qLL2lgwfQ46AxZmxEjKzw==";
         };
+        _FAWVsftI = {
+            "id" = "FAWVsftI";
+            "file" = "getspawners-1.2.1.jar";
+            "hash" = "sha512-7TdVZFGdyHJHUP+ZZJk5ZZph7Xfzs6t8IP2uOfYr6RftDvJs89nj5sWCmlXRJsgpSNNbeasGKkfJ2fZL4fuumQ==";
+        };
     in {
         "7uhzQ1st" = _7uhzQ1st;
         "pdTXAuMa" = _pdTXAuMa;
@@ -68,13 +73,15 @@ let
         "iMG0iQuq" = _iMG0iQuq;
         "4tWBo1SL" = _4tWBo1SL;
         "3oBO92Ey" = _3oBO92Ey;
+        "FAWVsftI" = _FAWVsftI;
         "fabric-1.21.11" = _7uhzQ1st;
         "fabric-26.1" = _5U10xJxK;
         "fabric-26.1.1" = _PGw8Q6NK;
         "fabric-26.1.2" = _EcOC7uxq;
         "fabric-26.2" = _2iAxDrCo;
         "fabric-26.3" = _4tWBo1SL;
-        "fabric-26.4" = _3oBO92Ey;
+        "fabric-26.4" = _FAWVsftI;
+        "fabric-26.4.1-rc-1" = _FAWVsftI;
         "pkg-1.0.0" = _7uhzQ1st;
         "pkg-1.1.0" = _pdTXAuMa;
         "pkg-1.1.1" = _5U10xJxK;
@@ -85,7 +92,8 @@ let
         "pkg-1.1.6" = _iMG0iQuq;
         "pkg-1.1.7" = _4tWBo1SL;
         "pkg-1.2.0" = _3oBO92Ey;
-        "default" = _3oBO92Ey;
+        "pkg-1.2.1" = _FAWVsftI;
+        "default" = _FAWVsftI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "getspawners";

@@ -101,6 +101,11 @@ let
             "file" = "dual-swords-2.2.0+26.3.jar";
             "hash" = "sha512-Kh+76zZBODce4Iaq6QnyIXW27ckpeaC2G8t1dMmh09Iz1on4wHQcX2RNEocbOyUM285zoT4Nd85DikXY83L+zg==";
         };
+        _PG6hB7tu = {
+            "id" = "PG6hB7tu";
+            "file" = "dual-swords-2.2.0+26.4.jar";
+            "hash" = "sha512-5XuEkzmgvwfvUQ+Ttntdo/0CK6FCBYGmPQ6unlvOQPl0vi0wXk/CcJifQhwdzQC/VFHO1AXui68dvF8GtsGgkg==";
+        };
     in {
         "cSdmaLIc" = _cSdmaLIc;
         "2rniJ2pE" = _2rniJ2pE;
@@ -122,6 +127,7 @@ let
         "pAeGdJ3t" = _pAeGdJ3t;
         "K1EaosDE" = _K1EaosDE;
         "h0zvQiSI" = _h0zvQiSI;
+        "PG6hB7tu" = _PG6hB7tu;
         "fabric-1.20" = _kPOYRcot;
         "fabric-1.20.1" = _kPOYRcot;
         "fabric-1.20.2" = _kPOYRcot;
@@ -146,6 +152,7 @@ let
         "fabric-26.1.2" = _pAeGdJ3t;
         "fabric-26.2" = _K1EaosDE;
         "fabric-26.3" = _h0zvQiSI;
+        "fabric-26.4" = _PG6hB7tu;
         "quilt-1.20" = _kPOYRcot;
         "quilt-1.20.1" = _kPOYRcot;
         "quilt-1.20.2" = _kPOYRcot;
@@ -170,6 +177,7 @@ let
         "quilt-26.1.2" = _pAeGdJ3t;
         "quilt-26.2" = _K1EaosDE;
         "quilt-26.3" = _h0zvQiSI;
+        "quilt-26.4" = _PG6hB7tu;
         "pkg-1.0.0" = _cSdmaLIc;
         "pkg-1.0.1" = _2rniJ2pE;
         "pkg-1.0.2" = _7KDebPb5;
@@ -190,7 +198,8 @@ let
         "pkg-2.2.0+26.1" = _pAeGdJ3t;
         "pkg-2.2.0+26.2" = _K1EaosDE;
         "pkg-2.2.0+26.3" = _h0zvQiSI;
-        "default" = _h0zvQiSI;
+        "pkg-2.2.0+26.4" = _PG6hB7tu;
+        "default" = _PG6hB7tu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dual-swords";

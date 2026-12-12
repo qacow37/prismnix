@@ -311,6 +311,16 @@ let
             "file" = "mo-glowstone-neo-26.2-2.8.2b.jar";
             "hash" = "sha512-4OwS6y0XJXLEFrdZD4lmaspq44j8V6hZ1jL1mXp/9U7oYqSNkk8Rcz06uLl2t6aoh8+RbJ6JJUvHcWXNs/XiuQ==";
         };
+        _R24jt2is = {
+            "id" = "R24jt2is";
+            "file" = "MoGlowstone-26.3-2.8.2b.jar";
+            "hash" = "sha512-SEapxqhBao44xlIHQiWHxl5JxZVazB6cJvIwONH1lxSTBKiWHsSmRtQ3jeCvw2pkL16ME/zKOUaplxz0Ps3RKw==";
+        };
+        _QIY6wSrD = {
+            "id" = "QIY6wSrD";
+            "file" = "MoGlowstone-26.4-2.8.2b.jar";
+            "hash" = "sha512-DEvkqTnnM5fuMhCuvO/ZjkqK5WIR6lTGwyponZavO9WeQUqLjq6K4XQrIb8YIaN8mCykFOMoZBGamVASoTr2Iw==";
+        };
     in {
         "RgSEJ07v" = _RgSEJ07v;
         "UmeA9wSj" = _UmeA9wSj;
@@ -374,6 +384,8 @@ let
         "IZihXETt" = _IZihXETt;
         "hvnESjab" = _hvnESjab;
         "N4m6MYjH" = _N4m6MYjH;
+        "R24jt2is" = _R24jt2is;
+        "QIY6wSrD" = _QIY6wSrD;
         "forge-1.19.4" = _RgSEJ07v;
         "forge-1.20" = _xPEWzYn5;
         "forge-1.20.1" = _Hm7q4Pds;
@@ -425,7 +437,8 @@ let
         "neoforge-26.1.1" = _bsb1lstJ;
         "neoforge-26.1.2" = _hvnESjab;
         "neoforge-26.2" = _N4m6MYjH;
-        "neoforge-26.3" = _IZihXETt;
+        "neoforge-26.3" = _R24jt2is;
+        "neoforge-26.4" = _QIY6wSrD;
         "pkg-2.3.5" = _RgSEJ07v;
         "pkg-2.4.1b" = _UmeA9wSj;
         "pkg-2.4.1c" = _xPEWzYn5;
@@ -474,7 +487,9 @@ let
         "pkg-26.3-2.8.2" = _IZihXETt;
         "pkg-26.1.2-2.8.2b" = _hvnESjab;
         "pkg-26.2-2.8.2b" = _N4m6MYjH;
-        "default" = _N4m6MYjH;
+        "pkg-26.3-2.8.2b" = _R24jt2is;
+        "pkg-26.4-2.8.2b" = _QIY6wSrD;
+        "default" = _QIY6wSrD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mo-glowstone";

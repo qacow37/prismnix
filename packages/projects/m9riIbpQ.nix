@@ -51,6 +51,16 @@ let
             "file" = "reach-enchantment-mcmeta-95-107_26.1-26.2.jar";
             "hash" = "sha512-B0wSy2GNJhA702QY+qMsyGG/NQsjSpMGukTpFPhF8kQ8b9734glfhckHeVfK4rCJigrEwLO604R+FpIF1EgvaA==";
         };
+        _S7CtoRfO = {
+            "id" = "S7CtoRfO";
+            "file" = "Reach Enchantment-mcmeta-95-129_26.1-26.4.zip";
+            "hash" = "sha512-2fxA4bG+Q8OqgfL6eBU0GJf0tSO/6+NnBcrNJ37BEoAkThrmz7S8e24CGbVHb0o5zECvxN7Nh72Lm7YzeNBEHg==";
+        };
+        _sEv5qdiq = {
+            "id" = "sEv5qdiq";
+            "file" = "reach-enchantment-mcmeta-95-129_26.1-26.4.jar";
+            "hash" = "sha512-GjyuPkiyiTNENakuPYrc3oOcfJaQqotpUyRpauStRJ01WJBGZlVEL2geuj5pwpufHIkyS2Czn4vXxgc/3kqYbQ==";
+        };
     in {
         "ycMqW3HU" = _ycMqW3HU;
         "TUs12opH" = _TUs12opH;
@@ -62,6 +72,8 @@ let
         "njW5nhu0" = _njW5nhu0;
         "gU3KbyJ7" = _gU3KbyJ7;
         "b6sfAqlq" = _b6sfAqlq;
+        "S7CtoRfO" = _S7CtoRfO;
+        "sEv5qdiq" = _sEv5qdiq;
         "datapack-1.21" = _ceNLkEjk;
         "datapack-1.21.1" = _ceNLkEjk;
         "datapack-1.21.2" = _ceNLkEjk;
@@ -74,10 +86,12 @@ let
         "datapack-1.21.9" = _QHNZjNV4;
         "datapack-1.21.10" = _QHNZjNV4;
         "datapack-1.21.11" = _QHNZjNV4;
-        "datapack-26.1" = _gU3KbyJ7;
-        "datapack-26.1.1" = _gU3KbyJ7;
-        "datapack-26.1.2" = _gU3KbyJ7;
-        "datapack-26.2" = _gU3KbyJ7;
+        "datapack-26.1" = _S7CtoRfO;
+        "datapack-26.1.1" = _S7CtoRfO;
+        "datapack-26.1.2" = _S7CtoRfO;
+        "datapack-26.2" = _S7CtoRfO;
+        "datapack-26.4" = _S7CtoRfO;
+        "datapack-26.3" = _S7CtoRfO;
         "fabric-1.21" = _BFiQiuiq;
         "fabric-1.21.1" = _BFiQiuiq;
         "fabric-1.21.2" = _BFiQiuiq;
@@ -90,10 +104,12 @@ let
         "fabric-1.21.9" = _27oRzxeG;
         "fabric-1.21.10" = _27oRzxeG;
         "fabric-1.21.11" = _27oRzxeG;
-        "fabric-26.1" = _b6sfAqlq;
-        "fabric-26.1.1" = _b6sfAqlq;
-        "fabric-26.1.2" = _b6sfAqlq;
-        "fabric-26.2" = _b6sfAqlq;
+        "fabric-26.1" = _sEv5qdiq;
+        "fabric-26.1.1" = _sEv5qdiq;
+        "fabric-26.1.2" = _sEv5qdiq;
+        "fabric-26.2" = _sEv5qdiq;
+        "fabric-26.4" = _sEv5qdiq;
+        "fabric-26.3" = _sEv5qdiq;
         "forge-1.21" = _BFiQiuiq;
         "forge-1.21.1" = _BFiQiuiq;
         "forge-1.21.2" = _BFiQiuiq;
@@ -106,10 +122,12 @@ let
         "forge-1.21.9" = _27oRzxeG;
         "forge-1.21.10" = _27oRzxeG;
         "forge-1.21.11" = _27oRzxeG;
-        "forge-26.1" = _b6sfAqlq;
-        "forge-26.1.1" = _b6sfAqlq;
-        "forge-26.1.2" = _b6sfAqlq;
-        "forge-26.2" = _b6sfAqlq;
+        "forge-26.1" = _sEv5qdiq;
+        "forge-26.1.1" = _sEv5qdiq;
+        "forge-26.1.2" = _sEv5qdiq;
+        "forge-26.2" = _sEv5qdiq;
+        "forge-26.4" = _sEv5qdiq;
+        "forge-26.3" = _sEv5qdiq;
         "neoforge-1.21" = _BFiQiuiq;
         "neoforge-1.21.1" = _BFiQiuiq;
         "neoforge-1.21.2" = _BFiQiuiq;
@@ -122,10 +140,12 @@ let
         "neoforge-1.21.9" = _27oRzxeG;
         "neoforge-1.21.10" = _27oRzxeG;
         "neoforge-1.21.11" = _27oRzxeG;
-        "neoforge-26.1" = _b6sfAqlq;
-        "neoforge-26.1.1" = _b6sfAqlq;
-        "neoforge-26.1.2" = _b6sfAqlq;
-        "neoforge-26.2" = _b6sfAqlq;
+        "neoforge-26.1" = _sEv5qdiq;
+        "neoforge-26.1.1" = _sEv5qdiq;
+        "neoforge-26.1.2" = _sEv5qdiq;
+        "neoforge-26.2" = _sEv5qdiq;
+        "neoforge-26.4" = _sEv5qdiq;
+        "neoforge-26.3" = _sEv5qdiq;
         "quilt-1.21" = _BFiQiuiq;
         "quilt-1.21.1" = _BFiQiuiq;
         "quilt-1.21.2" = _BFiQiuiq;
@@ -138,10 +158,12 @@ let
         "quilt-1.21.9" = _27oRzxeG;
         "quilt-1.21.10" = _27oRzxeG;
         "quilt-1.21.11" = _27oRzxeG;
-        "quilt-26.1" = _b6sfAqlq;
-        "quilt-26.1.1" = _b6sfAqlq;
-        "quilt-26.1.2" = _b6sfAqlq;
-        "quilt-26.2" = _b6sfAqlq;
+        "quilt-26.1" = _sEv5qdiq;
+        "quilt-26.1.1" = _sEv5qdiq;
+        "quilt-26.1.2" = _sEv5qdiq;
+        "quilt-26.2" = _sEv5qdiq;
+        "quilt-26.4" = _sEv5qdiq;
+        "quilt-26.3" = _sEv5qdiq;
         "pkg-mcmeta-45-57_1.21-1.21.4" = _ycMqW3HU;
         "pkg-mcmeta-45-57_1.21-1.21.4+mod" = _TUs12opH;
         "pkg-mcmeta-45-71_1.21-1.21.5" = _ceNLkEjk;
@@ -152,7 +174,9 @@ let
         "pkg-mcmeta-95-101_26.1+mod" = _njW5nhu0;
         "pkg-mcmeta-95-107_26.1-26.2" = _gU3KbyJ7;
         "pkg-mcmeta-95-107_26.1-26.2+mod" = _b6sfAqlq;
-        "default" = _b6sfAqlq;
+        "pkg-mcmeta-95-129_26.1-26.4" = _S7CtoRfO;
+        "pkg-mcmeta-95-129_26.1-26.4+mod" = _sEv5qdiq;
+        "default" = _sEv5qdiq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reach-enchantment";

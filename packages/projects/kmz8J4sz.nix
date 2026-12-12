@@ -431,6 +431,16 @@ let
             "file" = "deathlogplus-neoforge-26.3-1.2.0.jar";
             "hash" = "sha512-9FEDipwr//8u+50it2lWA1Tf/seUZHRM4d8zHB+Ex2mW7FHMo3cFx6EaFAUarkizdFM5kKroQYGEexBO50ekWA==";
         };
+        _nlYuh80v = {
+            "id" = "nlYuh80v";
+            "file" = "deathlogplus-fabric-26.4-1.2.0.jar";
+            "hash" = "sha512-mt60oFpVPSqk4Jp1VtDhSnd6A6EVtl91A5JE6uCXbBHWsl5JpsGKPsSSzn4Lm7xTjKDw9VyMyBr2Uu8+NkDwYQ==";
+        };
+        _QdCm9qJ0 = {
+            "id" = "QdCm9qJ0";
+            "file" = "deathlogplus-neoforge-26.4-1.2.0.jar";
+            "hash" = "sha512-szu+v9/W0fzLUrEHWMJ1vXGgkBVwC5S8AdQ328tdUUrv4AfxfsiYLuDUDD0SCuvKEYKDlX1BYdHh3URPrnQB8w==";
+        };
     in {
         "Bbd27z3t" = _Bbd27z3t;
         "ddqM1Huw" = _ddqM1Huw;
@@ -518,6 +528,8 @@ let
         "ykXG4lhT" = _ykXG4lhT;
         "ogjJoDvQ" = _ogjJoDvQ;
         "dlYoU3UN" = _dlYoU3UN;
+        "nlYuh80v" = _nlYuh80v;
+        "QdCm9qJ0" = _QdCm9qJ0;
         "neoforge-1.21.1" = _tLP3G6jF;
         "neoforge-1.21.11" = _OOYGd1kn;
         "neoforge-26.1" = _GSOA1OcW;
@@ -525,6 +537,7 @@ let
         "neoforge-26.1.1" = _5NqxovYr;
         "neoforge-26.2" = _ogjJoDvQ;
         "neoforge-26.3" = _dlYoU3UN;
+        "neoforge-26.4" = _QdCm9qJ0;
         "forge-1.20.1" = _HBmcWqZq;
         "forge-1.19.2" = _KaorkZhJ;
         "forge-1.21.1" = _3XbFyGai;
@@ -538,13 +551,14 @@ let
         "fabric-26.2" = _1KiH05XT;
         "fabric-1.19.2" = _boPsHiKl;
         "fabric-26.3" = _Dxf6bHyF;
+        "fabric-26.4" = _nlYuh80v;
         "pkg-1.0.0" = _FvjUTdta;
         "pkg-1.0.1" = _if3L3e7U;
         "pkg-1.0.2" = _qjBM7n4A;
         "pkg-1.1.0" = _SLqIJADt;
         "pkg-1.1.1" = _r56Yorvp;
-        "pkg-1.2.0" = _dlYoU3UN;
-        "default" = _dlYoU3UN;
+        "pkg-1.2.0" = _QdCm9qJ0;
+        "default" = _QdCm9qJ0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deathlogplus";

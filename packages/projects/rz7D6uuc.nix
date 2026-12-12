@@ -151,6 +151,16 @@ let
             "file" = "BiomeShaderSwitch-2.3.jar";
             "hash" = "sha512-xQwW48OJl7GHkhLUuFK+JeURpgynHwGxk2rYIcVsXpbaFAXM2b4tlgCukL6cjZvoblOA8/zwT9nM5T8tKc2UoA==";
         };
+        _lmox8wTv = {
+            "id" = "lmox8wTv";
+            "file" = "BiomeShaderSwitch-2.3.jar";
+            "hash" = "sha512-CezgEYP87tc5Dv/4hkXBRIispvFg1KC8SBQTC5axb2MnpKSg8bbNC0nBca6W0ZA7syA4N+nm5y863HnDbUUMDQ==";
+        };
+        _UYmhg7Kc = {
+            "id" = "UYmhg7Kc";
+            "file" = "BiomeShaderSwitch-2.3.jar";
+            "hash" = "sha512-5wYFqnfhgXrG7ooewt8CL0yZ55Uhoc1HgoMem76FhPCHh0x0G1SBjkmqBzTWBC6nwAfw6APLZUqX2wGiRWrgYg==";
+        };
     in {
         "NOZRdKZg" = _NOZRdKZg;
         "q8gfqesk" = _q8gfqesk;
@@ -182,6 +192,8 @@ let
         "JzisAZue" = _JzisAZue;
         "GzHM3Yhl" = _GzHM3Yhl;
         "9vTGS4O0" = _9vTGS4O0;
+        "lmox8wTv" = _lmox8wTv;
+        "UYmhg7Kc" = _UYmhg7Kc;
         "fabric-1.16.5" = _NOZRdKZg;
         "fabric-1.20.1" = _lkMKCuIg;
         "fabric-1.21.1" = _QF1gUVDT;
@@ -189,18 +201,20 @@ let
         "fabric-26.3" = _9vTGS4O0;
         "fabric-26.2" = _JzisAZue;
         "fabric-1.21.4" = _GAQivv49;
+        "fabric-26.4" = _lmox8wTv;
         "forge-1.20.1" = _lU8cpHGK;
         "neoforge-1.21.1" = _VdeWnbT8;
         "neoforge-1.21.11" = _SIdxYWkA;
         "neoforge-26.2" = _oOINJURH;
         "neoforge-1.21.4" = _LZG1ugMu;
         "neoforge-26.3" = _GzHM3Yhl;
+        "neoforge-26.4" = _UYmhg7Kc;
         "pkg-1.0" = _q8gfqesk;
         "pkg-2.0" = _KvCUshZq;
         "pkg-2.1" = _ofABemzn;
         "pkg-2.2" = _iI5HFNvD;
-        "pkg-2.3" = _9vTGS4O0;
-        "default" = _9vTGS4O0;
+        "pkg-2.3" = _UYmhg7Kc;
+        "default" = _UYmhg7Kc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biome-shader-switch";

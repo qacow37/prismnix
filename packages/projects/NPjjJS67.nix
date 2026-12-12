@@ -171,6 +171,16 @@ let
             "file" = "QuintMenu-1.4.2-Fabric-1.21.11.jar";
             "hash" = "sha512-3HUd2bVm1uwTXEJUr1dsjT1lCtSnwQzJMRx36et80hlMiNWg2P3QHzu7XUU098iLRLjevjtMHdZl6wYl320LnQ==";
         };
+        _xhgvQ3Cq = {
+            "id" = "xhgvQ3Cq";
+            "file" = "QuintMenu-1.4.2-Fabric-1.21.11.jar";
+            "hash" = "sha512-3HUd2bVm1uwTXEJUr1dsjT1lCtSnwQzJMRx36et80hlMiNWg2P3QHzu7XUU098iLRLjevjtMHdZl6wYl320LnQ==";
+        };
+        _w2aA1nO0 = {
+            "id" = "w2aA1nO0";
+            "file" = "QuintMenu-1.4.2-Fabric-26.4.jar";
+            "hash" = "sha512-P0/hYdHC+RFYA+Mw35NSqeBU2truT/n52dgi9vTjXiluAgjKwGKRQSZU0vURSvyPf7NY01V/tXvkf0OQsgY8FA==";
+        };
     in {
         "xD7ydZ3r" = _xD7ydZ3r;
         "Xk7j0ev4" = _Xk7j0ev4;
@@ -206,7 +216,9 @@ let
         "ItijhHAI" = _ItijhHAI;
         "uGo6FP8X" = _uGo6FP8X;
         "Co9sCCR6" = _Co9sCCR6;
-        "fabric-1.21.11" = _Co9sCCR6;
+        "xhgvQ3Cq" = _xhgvQ3Cq;
+        "w2aA1nO0" = _w2aA1nO0;
+        "fabric-1.21.11" = _xhgvQ3Cq;
         "fabric-1.21.4" = _CtP9RXOI;
         "fabric-1.21.5" = _CtP9RXOI;
         "fabric-26.1" = _gN8I87iN;
@@ -223,6 +235,7 @@ let
         "fabric-1.21.3" = _OxtZzuUm;
         "fabric-26.2" = _ItijhHAI;
         "fabric-26.3" = _uGo6FP8X;
+        "fabric-26.4" = _w2aA1nO0;
         "forge-26.1" = _jm7B2n98;
         "forge-26.1.1" = _jm7B2n98;
         "forge-26.1.2" = _jm7B2n98;
@@ -244,8 +257,8 @@ let
         "pkg-1.2.17" = _GKJu2UVq;
         "pkg-1.2.18" = _a8dVkwo9;
         "pkg-1.4.0" = _8ihHkT0v;
-        "pkg-1.4.2" = _Co9sCCR6;
-        "default" = _Co9sCCR6;
+        "pkg-1.4.2" = _w2aA1nO0;
+        "default" = _w2aA1nO0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quintessential-quintuplets-theme";

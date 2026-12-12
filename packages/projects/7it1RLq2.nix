@@ -626,6 +626,16 @@ let
             "file" = "gankura-7.8.1+26.3.jar";
             "hash" = "sha512-6N8yZWNL46l2Nq5ozzYyAym3zQ5VD3XG5Ip6qGBSBvdfQYu7P5g0ui0TiLnJLuTW7We8wLQCbct7alzRR29kWg==";
         };
+        _9RuiqiGI = {
+            "id" = "9RuiqiGI";
+            "file" = "gankura-7.9.0+26.2.jar";
+            "hash" = "sha512-88sawPC7tOETZpslGKDxSfBD4qxyMOtAoSK+Xtqbnmz2hFiLjBzJmJ6pJiYa9pKGhAquqNaGKkr7Exp3P+xm8w==";
+        };
+        _p6kIvNoJ = {
+            "id" = "p6kIvNoJ";
+            "file" = "gankura-7.9.0+26.3.jar";
+            "hash" = "sha512-1xMWW4LdIe7BYo2kmID71ou3PmPF5OSszVEshHyC4gmUMAkh3FheSFwsSM7YYjrzK/49R9On3ycP8hstsFDXyA==";
+        };
     in {
         "r458dNXi" = _r458dNXi;
         "GwleJ7ub" = _GwleJ7ub;
@@ -752,12 +762,14 @@ let
         "9z0fxOG8" = _9z0fxOG8;
         "uqeIp2Gf" = _uqeIp2Gf;
         "2KFrb2TS" = _2KFrb2TS;
+        "9RuiqiGI" = _9RuiqiGI;
+        "p6kIvNoJ" = _p6kIvNoJ;
         "fabric-1.21.11" = _ZJLm23l4;
         "fabric-26.1" = _2IOKuGb6;
         "fabric-26.1.1" = _2IOKuGb6;
         "fabric-26.1.2" = _2IOKuGb6;
-        "fabric-26.2" = _uqeIp2Gf;
-        "fabric-26.3" = _2KFrb2TS;
+        "fabric-26.2" = _9RuiqiGI;
+        "fabric-26.3" = _p6kIvNoJ;
         "pkg-1.0.0" = _r458dNXi;
         "pkg-1.0.1" = _GwleJ7ub;
         "pkg-1.0.2" = _B8NpR1h2;
@@ -883,7 +895,9 @@ let
         "pkg-7.8.0+26.3" = _9z0fxOG8;
         "pkg-7.8.1+26.2" = _uqeIp2Gf;
         "pkg-7.8.1+26.3" = _2KFrb2TS;
-        "default" = _2KFrb2TS;
+        "pkg-7.9.0+26.2" = _9RuiqiGI;
+        "pkg-7.9.0+26.3" = _p6kIvNoJ;
+        "default" = _p6kIvNoJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gankura";

@@ -531,6 +531,51 @@ let
             "file" = "antos-neoforge-26.3-1.7.0.jar";
             "hash" = "sha512-hvqEln/QOGGI4fgDZ8X2toU212AqEnIj1n2eYhcxC1fE5Cj5KGYoqeZglTACHoFt1AxHifORRaaD8E7AqgTqPg==";
         };
+        _odtvV6z7 = {
+            "id" = "odtvV6z7";
+            "file" = "antos-forge-1.20.1-1.7.1.jar";
+            "hash" = "sha512-dOR71EyGGFr+IxbaLn8onya3PypOiaSSfh/ymjnEjgT3/5LabErJ9IIuTJvmX7E9NhMz1dEWyFUA/o84hjClrQ==";
+        };
+        _knx8VGkt = {
+            "id" = "knx8VGkt";
+            "file" = "antos-neoforge-1.21.1-1.7.1.jar";
+            "hash" = "sha512-gn7DO0bWyvDjxNhw5TaJihjDILemcdqGrNYEQlqODWAYIzZXTpKu5L9vxYWqAnINH3Et+NsOv3t56F5ezxM+5g==";
+        };
+        _cwSVNKFU = {
+            "id" = "cwSVNKFU";
+            "file" = "antos-neoforge-26.1-1.7.1.jar";
+            "hash" = "sha512-GlAAehv3gBtqSIoWs/BIf6LYDAVCUnAlRlIQbQxVKv+tG74s8D1eCzetu0isk23a0cA7j9qAc3hKXHuDsgyFag==";
+        };
+        _9vrC5Ww4 = {
+            "id" = "9vrC5Ww4";
+            "file" = "antos-neoforge-26.2-1.7.1.jar";
+            "hash" = "sha512-Fuf1BdyhOMW9g6F1FJD2HNwa4yT1Hoj1a5yQiZYRN++udo+RYNYq3R96YKb75RE2XBcYl+Rsz0hQujHVcWy9Wg==";
+        };
+        _OPvbchdN = {
+            "id" = "OPvbchdN";
+            "file" = "antos-neoforge-26.3-1.7.1.jar";
+            "hash" = "sha512-6Qls6tqqiEaK+UxAZfbQ2EjcrTIFdXkJrs1/+zWKlpn741+PeocTaBfsYd2Md8Qdk+Z1Thn0VsAOgro7y5SL8g==";
+        };
+        _odjzTOU1 = {
+            "id" = "odjzTOU1";
+            "file" = "antos-fabric-1.21.1-1.7.1.jar";
+            "hash" = "sha512-TOSRKtPW4tJvq+Cl4feFTUnkAm9bXNKk/L8W3MTDWo5sFFeQtYeDW6noCtS5sTQBlmMdS28JoLnqAW2VycQKmw==";
+        };
+        _RJOT3XLV = {
+            "id" = "RJOT3XLV";
+            "file" = "antos-fabric-26.1-1.7.1.jar";
+            "hash" = "sha512-etnh9MtS6Ov4Mr0TTNrjtg+p84ArMv6r+NsHXKs4vQOVICX1MwcGO2Kal/oMH+wPRUggcRWRHaox5eAIQ2g2kA==";
+        };
+        _mVXOJ4nf = {
+            "id" = "mVXOJ4nf";
+            "file" = "antos-fabric-26.2-1.7.1.jar";
+            "hash" = "sha512-I+RhRzLSICT5iit0JJoYImxjxUOxO1QWtu4k7Wl1t+X6JCOGXzPYMjxiHUPXJ6auhQ9Hzjj/FVYPvlX++yanRA==";
+        };
+        _b0dJIWiJ = {
+            "id" = "b0dJIWiJ";
+            "file" = "antos-fabric-26.3-1.7.1.jar";
+            "hash" = "sha512-BDHV6bSC7GkTBpsePmIu5CmRQ4Ema03AmuWRc9jtwpOdoHm1pw+FBM2sqakWPP8dopc1rHG5aYcKw4N7wTe7lw==";
+        };
     in {
         "wXA8Z4N3" = _wXA8Z4N3;
         "wh77H1tX" = _wh77H1tX;
@@ -638,17 +683,26 @@ let
         "bRgC4Bq0" = _bRgC4Bq0;
         "r8ga3lV1" = _r8ga3lV1;
         "QLthNet7" = _QLthNet7;
-        "neoforge-1.21.1" = _IXyicmgn;
-        "neoforge-26.1" = _bRgC4Bq0;
-        "neoforge-26.1.1" = _bRgC4Bq0;
-        "neoforge-26.1.2" = _bRgC4Bq0;
-        "neoforge-26.2" = _r8ga3lV1;
-        "neoforge-26.3" = _QLthNet7;
-        "fabric-1.21.1" = _G0fkJXbP;
-        "fabric-26.2" = _myvBsDG5;
-        "fabric-26.1.2" = _tKexU9FZ;
-        "fabric-26.3" = _vbfZCsyR;
-        "forge-1.20.1" = _vF3dKtYb;
+        "odtvV6z7" = _odtvV6z7;
+        "knx8VGkt" = _knx8VGkt;
+        "cwSVNKFU" = _cwSVNKFU;
+        "9vrC5Ww4" = _9vrC5Ww4;
+        "OPvbchdN" = _OPvbchdN;
+        "odjzTOU1" = _odjzTOU1;
+        "RJOT3XLV" = _RJOT3XLV;
+        "mVXOJ4nf" = _mVXOJ4nf;
+        "b0dJIWiJ" = _b0dJIWiJ;
+        "neoforge-1.21.1" = _knx8VGkt;
+        "neoforge-26.1" = _cwSVNKFU;
+        "neoforge-26.1.1" = _cwSVNKFU;
+        "neoforge-26.1.2" = _cwSVNKFU;
+        "neoforge-26.2" = _9vrC5Ww4;
+        "neoforge-26.3" = _OPvbchdN;
+        "fabric-1.21.1" = _odjzTOU1;
+        "fabric-26.2" = _mVXOJ4nf;
+        "fabric-26.1.2" = _RJOT3XLV;
+        "fabric-26.3" = _b0dJIWiJ;
+        "forge-1.20.1" = _odtvV6z7;
         "pkg-1.1.0" = _wh77H1tX;
         "pkg-1.1.1" = _aOZ2En8v;
         "pkg-1.2.1" = _KWQdVXd4;
@@ -673,7 +727,8 @@ let
         "pkg-1.6.7" = _3ZhXItS4;
         "pkg-1.6.8" = _2OBlSgWI;
         "pkg-1.7.0" = _QLthNet7;
-        "default" = _QLthNet7;
+        "pkg-1.7.1" = _b0dJIWiJ;
+        "default" = _b0dJIWiJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "antos";

@@ -331,6 +331,26 @@ let
             "file" = "dungeons-and-taverns-ancient-city-overhaul-4.jar";
             "hash" = "sha512-ZDML/YM4hbeC+u1X++cCNw6hPIP6j89T3XerxX04nrAmVMoh+FfcYpsAK4yrFeMfFNXAVrAvTK+VPu44PL5NsA==";
         };
+        _DmyLJ4VX = {
+            "id" = "DmyLJ4VX";
+            "file" = "DnT Ancient City Overhaul v4.1.zip";
+            "hash" = "sha512-cpvHmLGuDBCUB56T0+ipgCFpdjWnpXIQ1Dn968MbwsobBLsNkUn34L1hRIhc62rrHa/N5fjUCwjsYWI0Os4WAg==";
+        };
+        _efFARV2B = {
+            "id" = "efFARV2B";
+            "file" = "dungeons-and-taverns-ancient-city-overhaul-4.1.jar";
+            "hash" = "sha512-oi06seVXuBvkoELEwFHCeGZg07f0T+aGS76zyW0tJq6RZpzIYOnclpiw6HbRpUDwTaIWNUSGDTSbpUdj+VG3vA==";
+        };
+        _Ef3yqwve = {
+            "id" = "Ef3yqwve";
+            "file" = "dungeons-and-taverns-ancient-city-overhaul-4.1.jar";
+            "hash" = "sha512-FsMk+clsY1KE7r1fuNCcFe14l13Ag4d3BQAbeSG4pkRR4/82Whjf6tLpvwj163ANunGY03owQhSE8Kj6r4LSEA==";
+        };
+        _Fk9WCGpH = {
+            "id" = "Fk9WCGpH";
+            "file" = "dungeons-and-taverns-ancient-city-overhaul-4.1.jar";
+            "hash" = "sha512-5uXJqVH1E4Y0CibEWRusGZw4KzhhQShWrRuMhP/vj3KNIwqi2L0qpyUgtv2qxmqMdketu+PIf/j7sDIvShrIyg==";
+        };
     in {
         "f5Ud271w" = _f5Ud271w;
         "E9Fv5kp6" = _E9Fv5kp6;
@@ -398,6 +418,10 @@ let
         "Zt3x0n1M" = _Zt3x0n1M;
         "NXNmxPbM" = _NXNmxPbM;
         "SkMntcTq" = _SkMntcTq;
+        "DmyLJ4VX" = _DmyLJ4VX;
+        "efFARV2B" = _efFARV2B;
+        "Ef3yqwve" = _Ef3yqwve;
+        "Fk9WCGpH" = _Fk9WCGpH;
         "datapack-1.20" = _uJnNm1LG;
         "datapack-1.20.1" = _uJnNm1LG;
         "datapack-1.20.2" = _uJnNm1LG;
@@ -422,6 +446,7 @@ let
         "datapack-26.1.2" = _1AQICtEv;
         "datapack-26.2" = _CaqYtto5;
         "datapack-26.3" = _Fns9y171;
+        "datapack-26.4" = _DmyLJ4VX;
         "forge-1.20" = _E9Fv5kp6;
         "forge-1.20.1" = _E9Fv5kp6;
         "forge-1.20.2" = _E9Fv5kp6;
@@ -445,6 +470,7 @@ let
         "forge-26.1.2" = _fTB3igX5;
         "forge-26.2" = _hxLkZZrZ;
         "forge-26.3" = _NXNmxPbM;
+        "forge-26.4" = _Ef3yqwve;
         "fabric-1.20" = _C8aSNQk1;
         "fabric-1.20.1" = _C8aSNQk1;
         "fabric-1.20.2" = _C8aSNQk1;
@@ -468,6 +494,7 @@ let
         "fabric-26.1.2" = _qlqjG40V;
         "fabric-26.2" = _LdVOQBQG;
         "fabric-26.3" = _Zt3x0n1M;
+        "fabric-26.4" = _efFARV2B;
         "neoforge-1.21" = _sI52k2jg;
         "neoforge-1.21.1" = _sI52k2jg;
         "neoforge-1.21.2" = _7K9BSuMV;
@@ -485,6 +512,7 @@ let
         "neoforge-26.1.2" = _Ouzht90u;
         "neoforge-26.2" = _rqmj1SPX;
         "neoforge-26.3" = _SkMntcTq;
+        "neoforge-26.4" = _Fk9WCGpH;
         "pkg-1" = _f5Ud271w;
         "pkg-1+mod" = _C8aSNQk1;
         "pkg-v1.1" = _uJnNm1LG;
@@ -520,7 +548,9 @@ let
         "pkg-3.5.1+mod" = _E2wR6mnh;
         "pkg-4" = _Fns9y171;
         "pkg-4+mod" = _SkMntcTq;
-        "default" = _SkMntcTq;
+        "pkg-4.1" = _DmyLJ4VX;
+        "pkg-4.1+mod" = _Fk9WCGpH;
+        "default" = _Fk9WCGpH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dungeons-and-taverns-ancient-city-overhaul";

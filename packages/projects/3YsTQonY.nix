@@ -196,6 +196,11 @@ let
             "file" = "explosionbreaksnoblock-26.3-0.3.2.jar";
             "hash" = "sha512-k5rggXiEQG/7F/r7bAxmqZe2SEtIFvQUBevQGbY90ueBJVJHSVwRWHw0kJdXZWxIdMm+DT5xacF744NLPakt7A==";
         };
+        _F7SbZ717 = {
+            "id" = "F7SbZ717";
+            "file" = "explosionbreaksnoblock-26.4-0.3.3.jar";
+            "hash" = "sha512-CDR9L26x9zFiORykd2pcyBjPABSMajirGpimWUNwiUmoJzKl5QBtsH0U4UKiLw0mrgRX0jjEEKnn3OJ2NVHBRQ==";
+        };
     in {
         "eInpGyRE" = _eInpGyRE;
         "5oMHq5p2" = _5oMHq5p2;
@@ -236,6 +241,7 @@ let
         "NpuCQnMK" = _NpuCQnMK;
         "Vmq1ypHg" = _Vmq1ypHg;
         "BEMVs7Ei" = _BEMVs7Ei;
+        "F7SbZ717" = _F7SbZ717;
         "fabric-1.20" = _NsEYe4YY;
         "fabric-1.20.1" = _9WKUJagW;
         "fabric-1.20.4" = _5oMHq5p2;
@@ -253,11 +259,12 @@ let
         "fabric-1.21.10" = _xHNDsRFt;
         "fabric-1.21.11" = _Q2c3lVvr;
         "fabric-26.1-snapshot-1" = _NpuCQnMK;
-        "fabric-26.1" = _BEMVs7Ei;
-        "fabric-26.1.1" = _BEMVs7Ei;
-        "fabric-26.1.2" = _BEMVs7Ei;
-        "fabric-26.2" = _BEMVs7Ei;
-        "fabric-26.3" = _BEMVs7Ei;
+        "fabric-26.1" = _F7SbZ717;
+        "fabric-26.1.1" = _F7SbZ717;
+        "fabric-26.1.2" = _F7SbZ717;
+        "fabric-26.2" = _F7SbZ717;
+        "fabric-26.3" = _F7SbZ717;
+        "fabric-26.4" = _F7SbZ717;
         "neoforge-1.21" = _LBid9fPB;
         "neoforge-1.21.1" = _CjVuW2Eq;
         "neoforge-1.21.3" = _iZqQcQ5m;
@@ -271,11 +278,12 @@ let
         "neoforge-1.21.10" = _k16SelQU;
         "neoforge-1.21.11" = _TFuxebwO;
         "neoforge-26.1-snapshot-1" = _NpuCQnMK;
-        "neoforge-26.1" = _BEMVs7Ei;
-        "neoforge-26.1.1" = _BEMVs7Ei;
-        "neoforge-26.1.2" = _BEMVs7Ei;
-        "neoforge-26.2" = _BEMVs7Ei;
-        "neoforge-26.3" = _BEMVs7Ei;
+        "neoforge-26.1" = _F7SbZ717;
+        "neoforge-26.1.1" = _F7SbZ717;
+        "neoforge-26.1.2" = _F7SbZ717;
+        "neoforge-26.2" = _F7SbZ717;
+        "neoforge-26.3" = _F7SbZ717;
+        "neoforge-26.4" = _F7SbZ717;
         "forge-1.20.1" = _jWE1CeYs;
         "pkg-0.1.0" = _7amLWM2Z;
         "pkg-0.2" = _l8AaglxZ;
@@ -287,7 +295,8 @@ let
         "pkg-0.3.2" = _BEMVs7Ei;
         "pkg-0.3.2+1.21.11-fabric" = _Q2c3lVvr;
         "pkg-0.3.2+1.21.11-neoforge" = _TFuxebwO;
-        "default" = _BEMVs7Ei;
+        "pkg-0.3.3" = _F7SbZ717;
+        "default" = _F7SbZ717;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "explosion-breaks-no-block";

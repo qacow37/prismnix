@@ -396,6 +396,16 @@ let
             "file" = "ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar";
             "hash" = "sha512-MA0nk7WFttrdFquNzAppZ79ITZC2mo46oV0wP1wOejnMLrsMQaQoc3GceC6tdYakpSjVDpwJvaBHCz89j1tskA==";
         };
+        _WMbkMtK0 = {
+            "id" = "WMbkMtK0";
+            "file" = "ItemPhysicLite_NEOFORGE_v1.6.13_mc26.4.jar";
+            "hash" = "sha512-iUQVtdcMtfJ2rMVDOVrxzyFKwFThA9cETqc96cV2Ydu7iNFJTX/UmhhG3WGDNTaUlEChsaBlk2/elp5n6IhSbQ==";
+        };
+        _zeSCv7un = {
+            "id" = "zeSCv7un";
+            "file" = "ItemPhysicLite_FABRIC_v1.6.13_mc26.4.jar";
+            "hash" = "sha512-86g3oq/rNZCfBkXP7ZTmbML7+LX4IFnliP8sVpi7Pgn89WG38EWp35zUizVJADR1gCTlvXiwqCZ6sH3//y9pEg==";
+        };
     in {
         "FADta4u0" = _FADta4u0;
         "DOnKc3wX" = _DOnKc3wX;
@@ -476,6 +486,8 @@ let
         "ZoEtecc4" = _ZoEtecc4;
         "LQs3Ting" = _LQs3Ting;
         "1olTsx7b" = _1olTsx7b;
+        "WMbkMtK0" = _WMbkMtK0;
+        "zeSCv7un" = _zeSCv7un;
         "forge-1.18" = _FADta4u0;
         "forge-1.18.1" = _FADta4u0;
         "forge-1.18.2" = _JOn8o9nz;
@@ -511,6 +523,7 @@ let
         "fabric-26.1.2" = _6y7IMwm6;
         "fabric-26.2" = _Bfg0KHO5;
         "fabric-26.3" = _1olTsx7b;
+        "fabric-26.4" = _zeSCv7un;
         "neoforge-1.20.4" = _CcGXoq5h;
         "neoforge-1.20.1" = _Zh7HJ29w;
         "neoforge-1.20.6" = _UOyngOWR;
@@ -529,6 +542,7 @@ let
         "neoforge-26.1.2" = _wezHOV2I;
         "neoforge-26.2" = _K57CPLvo;
         "neoforge-26.3" = _LQs3Ting;
+        "neoforge-26.4" = _WMbkMtK0;
         "pkg-1.4.8" = _FADta4u0;
         "pkg-1.5.2" = _fwipUyHp;
         "pkg-1.5.2+1.19.3" = _Tnn1oFiq;
@@ -547,8 +561,8 @@ let
         "pkg-1.6.10" = _8mTkDkiF;
         "pkg-1.6.11" = _FzAwhEG5;
         "pkg-1.6.12" = _cMe5iyI0;
-        "pkg-1.6.13" = _1olTsx7b;
-        "default" = _1olTsx7b;
+        "pkg-1.6.13" = _zeSCv7un;
+        "default" = _zeSCv7un;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "itemphysic-lite";

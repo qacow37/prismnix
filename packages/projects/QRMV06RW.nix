@@ -31,6 +31,11 @@ let
             "file" = "argentum-1.1.2.jar";
             "hash" = "sha512-26b5otLV/ahFH3wMZzmBKWhlg6l6wO0xpDJehjGa9Fm6vOz9nqHJIWsVMcVdrRoSEnc1VUNnTem4gxJEnMSJGA==";
         };
+        _qsl3OHJv = {
+            "id" = "qsl3OHJv";
+            "file" = "argentum-1.2.0.jar";
+            "hash" = "sha512-JDyt5Y8QdYYqoGXvN6+JZ7JHIL+GDiZP8QdXGaso/pCMFx31xOf0IAkK4X3u4Ybq/n/T+rmLS/IhbCtRjm7CwQ==";
+        };
     in {
         "eD0a2cPD" = _eD0a2cPD;
         "X6fQxSsK" = _X6fQxSsK;
@@ -38,14 +43,16 @@ let
         "A9Knvoc8" = _A9Knvoc8;
         "n5n13QsR" = _n5n13QsR;
         "H3ai4KE8" = _H3ai4KE8;
-        "ornithe-1.8.9" = _H3ai4KE8;
+        "qsl3OHJv" = _qsl3OHJv;
+        "ornithe-1.8.9" = _qsl3OHJv;
         "pkg-1.0.0" = _eD0a2cPD;
         "pkg-1.0.1" = _X6fQxSsK;
         "pkg-1.0.2" = _RxzOYPTx;
         "pkg-1.1.0" = _A9Knvoc8;
         "pkg-1.1.1" = _n5n13QsR;
         "pkg-1.1.2" = _H3ai4KE8;
-        "default" = _H3ai4KE8;
+        "pkg-1.2.0" = _qsl3OHJv;
+        "default" = _qsl3OHJv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "argentum";

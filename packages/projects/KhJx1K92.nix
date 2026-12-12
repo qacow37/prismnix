@@ -656,6 +656,11 @@ let
             "file" = "pumpkillagersquest-26.1.2-5.8.jar";
             "hash" = "sha512-neGI8f9HovySPPpqEzxVGJ76f0/+GDCACiOQSYSYC4pAOnX4uAb+tR0lCr7CNvYZG/JMaAURQJwqF1Hdi2H18g==";
         };
+        _H5OMqIkp = {
+            "id" = "H5OMqIkp";
+            "file" = "pumpkillagersquest-26.4.0-5.8.jar";
+            "hash" = "sha512-wW/YWoE52+iemSv/7PoLjl+4hoOWH9WAZasiue8p06M0j0ez5r5RZkim4i25m04ts6l3Po+8k8julHjriXDGnw==";
+        };
     in {
         "arjH1TF3" = _arjH1TF3;
         "F7DzFvQE" = _F7DzFvQE;
@@ -788,6 +793,7 @@ let
         "lyXUV8Vb" = _lyXUV8Vb;
         "J9Fxlati" = _J9Fxlati;
         "c8kYUpWY" = _c8kYUpWY;
+        "H5OMqIkp" = _H5OMqIkp;
         "forge-1.18.2" = _HqlYkaPv;
         "forge-1.19.2" = _9xPl35A9;
         "forge-1.19.3" = _e01aS82o;
@@ -814,6 +820,7 @@ let
         "forge-26.1.2" = _c8kYUpWY;
         "forge-26.2" = _lyXUV8Vb;
         "forge-26.3" = _J9Fxlati;
+        "forge-26.4" = _H5OMqIkp;
         "fabric-1.18.2" = _HqlYkaPv;
         "fabric-1.19.2" = _9xPl35A9;
         "fabric-1.19.3" = _e01aS82o;
@@ -842,6 +849,7 @@ let
         "fabric-26.1.2" = _c8kYUpWY;
         "fabric-26.2" = _lyXUV8Vb;
         "fabric-26.3" = _J9Fxlati;
+        "fabric-26.4" = _H5OMqIkp;
         "quilt-1.18.2" = _HqlYkaPv;
         "quilt-1.19.2" = _9xPl35A9;
         "quilt-1.19.3" = _e01aS82o;
@@ -870,6 +878,7 @@ let
         "quilt-26.1.2" = _c8kYUpWY;
         "quilt-26.2" = _lyXUV8Vb;
         "quilt-26.3" = _J9Fxlati;
+        "quilt-26.4" = _H5OMqIkp;
         "neoforge-1.20.2" = _ZYkN3Nl4;
         "neoforge-1.20.1" = _ai1ARNTo;
         "neoforge-1.20.3" = _PMS3F6Za;
@@ -893,6 +902,7 @@ let
         "neoforge-26.1.2" = _c8kYUpWY;
         "neoforge-26.2" = _lyXUV8Vb;
         "neoforge-26.3" = _J9Fxlati;
+        "neoforge-26.4" = _H5OMqIkp;
         "pkg-1.18.2-1.0-forge" = _arjH1TF3;
         "pkg-1.19.2-1.0-forge" = _F7DzFvQE;
         "pkg-1.18.2-1.1-forge" = _454No6p9;
@@ -1024,7 +1034,8 @@ let
         "pkg-26.2.0-5.8-fabric+forge+neo" = _lyXUV8Vb;
         "pkg-26.3.0-5.8-fabric+forge+neo" = _J9Fxlati;
         "pkg-26.1.2-5.8-fabric+forge+neo" = _c8kYUpWY;
-        "default" = _c8kYUpWY;
+        "pkg-26.4.0-5.8-fabric+forge+neo" = _H5OMqIkp;
+        "default" = _H5OMqIkp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pumpkillagers-quest";

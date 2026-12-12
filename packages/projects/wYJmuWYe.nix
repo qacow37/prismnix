@@ -1921,6 +1921,16 @@ let
             "file" = "native-nicknames-fabric-1.1.0+26.3.jar";
             "hash" = "sha512-7y6vJcnqnClNNpT6WyVqecJKZurt0qe2o5Yh/D5+pj2YSl4lT9Bw1vczX9KTYxenljeYsELuaxUiep/FGtf5BA==";
         };
+        _T86U7UBe = {
+            "id" = "T86U7UBe";
+            "file" = "native-nicknames-neoforge-1.1.0+26.4.jar";
+            "hash" = "sha512-jY6ZJdLb0n15eddkPNTS1mY9a1lB1qfWlafk9lRAhSIcezIUHRdYvEXeVQVnJHLSUHfKb3mWb9Sy4VegDKod0Q==";
+        };
+        _yNYzRHtA = {
+            "id" = "yNYzRHtA";
+            "file" = "native-nicknames-fabric-1.1.0+26.4.jar";
+            "hash" = "sha512-KLVcbv2UPQaA4sh+XjRxpBvLmlF76MnctrGpC6FXqb0rRJi4ays6A0hpIbYepWNiyQ6/U6rydKnzVc67C8SKTg==";
+        };
     in {
         "ASlsie1d" = _ASlsie1d;
         "tQKq040Z" = _tQKq040Z;
@@ -2306,6 +2316,8 @@ let
         "IhDwtcb1" = _IhDwtcb1;
         "PffB8aCb" = _PffB8aCb;
         "7itUzyh6" = _7itUzyh6;
+        "T86U7UBe" = _T86U7UBe;
+        "yNYzRHtA" = _yNYzRHtA;
         "fabric-1.21.1" = _7Mx1Bg8A;
         "fabric-1.18.2" = _t26QKB2c;
         "fabric-1.21.8" = _pPt2y3Xh;
@@ -2350,6 +2362,7 @@ let
         "fabric-26.1" = _8cQ2zWgh;
         "fabric-26.2" = _IhDwtcb1;
         "fabric-26.3" = _7itUzyh6;
+        "fabric-26.4" = _yNYzRHtA;
         "quilt-1.21.1" = _7Mx1Bg8A;
         "quilt-1.18.2" = _t26QKB2c;
         "quilt-1.21.8" = _pPt2y3Xh;
@@ -2394,6 +2407,7 @@ let
         "quilt-26.1" = _8cQ2zWgh;
         "quilt-26.2" = _IhDwtcb1;
         "quilt-26.3" = _7itUzyh6;
+        "quilt-26.4" = _yNYzRHtA;
         "neoforge-1.21.1" = _O3HpPZe6;
         "neoforge-1.21.8" = _R5XbtKLY;
         "neoforge-1.21.9" = _uaIONXXf;
@@ -2416,6 +2430,7 @@ let
         "neoforge-26.1.1" = _EUPERTDK;
         "neoforge-26.2" = _BwqOrgmZ;
         "neoforge-26.3" = _PffB8aCb;
+        "neoforge-26.4" = _T86U7UBe;
         "forge-1.20.1" = _vhKbY3xD;
         "forge-1.20.4" = _PHyXvxdA;
         "forge-1.20.2" = _mbtzcl5o;
@@ -2642,7 +2657,8 @@ let
         "pkg-1.1.0+26.1.1" = _d61AZdvh;
         "pkg-1.1.0+26.2" = _IhDwtcb1;
         "pkg-1.1.0+26.3" = _7itUzyh6;
-        "default" = _7itUzyh6;
+        "pkg-1.1.0+26.4" = _yNYzRHtA;
+        "default" = _yNYzRHtA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "native-nicknames";

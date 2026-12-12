@@ -71,6 +71,16 @@ let
             "file" = "EcologicalReplenishmentStation-1.21.1-1.2.2.jar";
             "hash" = "sha512-RXEd2XZVFpn1Y0sRSWpZyVMHg0wRu9tx/VrnanuZODjYVS/rQfiLQToP1KAnX8bgD0wE3uCG986SX39bUXFYcw==";
         };
+        _cJ2dcKjF = {
+            "id" = "cJ2dcKjF";
+            "file" = "EcologicalReplenishmentStation-1.21.1-1.2.3.jar";
+            "hash" = "sha512-MikPrNWpKwFZeMB6wevhx3WbKYcAs54uiTDllJYDdTL2DwLUHmIvTvmYzWHkF3OfrHgPCrssag9NnHl/iQzNHA==";
+        };
+        _XBBSCw4A = {
+            "id" = "XBBSCw4A";
+            "file" = "EcologicalReplenishmentStation-1.20.1-1.2.3.jar";
+            "hash" = "sha512-CmBqTVAgVFl9+Bg/1lLNQojTo+icAuUryo0RHaO/jzlCufCBqcjkmi/27TE/+66W+QM7H4FVv3jNujTcv/Jy7A==";
+        };
     in {
         "LxGbVbQ3" = _LxGbVbQ3;
         "wcLtLLer" = _wcLtLLer;
@@ -86,8 +96,10 @@ let
         "eIIUMBYY" = _eIIUMBYY;
         "YUMpGvdM" = _YUMpGvdM;
         "qTnvh3xQ" = _qTnvh3xQ;
-        "forge-1.20.1" = _YUMpGvdM;
-        "neoforge-1.21.1" = _qTnvh3xQ;
+        "cJ2dcKjF" = _cJ2dcKjF;
+        "XBBSCw4A" = _XBBSCw4A;
+        "forge-1.20.1" = _XBBSCw4A;
+        "neoforge-1.21.1" = _cJ2dcKjF;
         "pkg-1.1.3" = _LxGbVbQ3;
         "pkg-1.1.5" = _wcLtLLer;
         "pkg-1.1.9" = _ikqAdUJj;
@@ -102,7 +114,9 @@ let
         "pkg-1.2.1" = _eIIUMBYY;
         "pkg-1.20.1-1.2.2" = _YUMpGvdM;
         "pkg-1.21.1-1.2.2" = _qTnvh3xQ;
-        "default" = _qTnvh3xQ;
+        "pkg-1.21.1-1.2.3" = _cJ2dcKjF;
+        "pkg-1.20.1-1.2.3" = _XBBSCw4A;
+        "default" = _XBBSCw4A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ecological-replenishment-station";

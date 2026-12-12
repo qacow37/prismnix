@@ -46,6 +46,11 @@ let
             "file" = "prizrak-1.3.0.jar";
             "hash" = "sha512-G0FrGsMxZbEw79mlFZaBuufRx4yVtuY2Qq5KzL9/G7zQOGEIdszSyjSp+/UPfYzw5Blz9jJ8CsrQM4GnTsOP4g==";
         };
+        _cOmbofG9 = {
+            "id" = "cOmbofG9";
+            "file" = "prizrak-1.3.1.jar";
+            "hash" = "sha512-cCkXEbGItu6OgM0vRQKCrpzMzezh0Z5lurULTrMlectl4Nn472Rn3PB02UUPcx/VCXJY+eALBG95sI2/sHdaJg==";
+        };
     in {
         "GAW8EDXg" = _GAW8EDXg;
         "kkyjiQKs" = _kkyjiQKs;
@@ -56,9 +61,11 @@ let
         "knn5RVW3" = _knn5RVW3;
         "TeLJsV7J" = _TeLJsV7J;
         "uCweTWKs" = _uCweTWKs;
+        "cOmbofG9" = _cOmbofG9;
         "fabric-1.21.11" = _TLTGeAVT;
         "fabric-26.2" = _knn5RVW3;
         "fabric-26.3" = _uCweTWKs;
+        "fabric-26.4" = _cOmbofG9;
         "pkg-1.0.0" = _GAW8EDXg;
         "pkg-1.0.1" = _kkyjiQKs;
         "pkg-1.0.2" = _8aceOsjI;
@@ -68,7 +75,8 @@ let
         "pkg-1.2" = _knn5RVW3;
         "pkg-1.2.1" = _TeLJsV7J;
         "pkg-1.3.0" = _uCweTWKs;
-        "default" = _uCweTWKs;
+        "pkg-1.3.1" = _cOmbofG9;
+        "default" = _cOmbofG9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "prizrak";

@@ -136,6 +136,11 @@ let
             "file" = "titletweaks-1.1.11+26.2-fabric.jar";
             "hash" = "sha512-xF1CQmxwwexRtYG74T7fWeheGOqo3XapNLEUDdvQgZfsRexzXA+c2HjLNm47eOZWneBWSraFd81rJeZSj+T0HQ==";
         };
+        _Xe0hgOQl = {
+            "id" = "Xe0hgOQl";
+            "file" = "titletweaks-1.1.12+26.4-fabric.jar";
+            "hash" = "sha512-Alb8tRMIZhUMLNtlHrwFrHMlvqWLVkC59xSZHloawTLGTGfl7L/auS3ZRTZ7ldPsSsGbEbHngXr3EYK8ppe28A==";
+        };
     in {
         "YAowa0yW" = _YAowa0yW;
         "r9PGlusr" = _r9PGlusr;
@@ -164,6 +169,7 @@ let
         "322YtmcY" = _322YtmcY;
         "wqIcDYki" = _wqIcDYki;
         "CFO0XqRL" = _CFO0XqRL;
+        "Xe0hgOQl" = _Xe0hgOQl;
         "fabric-1.20" = _zSiXMqtO;
         "fabric-1.20.1" = _zSiXMqtO;
         "fabric-1.20.2" = _zSiXMqtO;
@@ -184,6 +190,7 @@ let
         "fabric-26.1.1" = _wqIcDYki;
         "fabric-26.1.2" = _wqIcDYki;
         "fabric-26.2" = _CFO0XqRL;
+        "fabric-26.4" = _Xe0hgOQl;
         "neoforge-1.21" = _eHQkaW85;
         "neoforge-1.21.1" = _eHQkaW85;
         "neoforge-1.21.2" = _eHQkaW85;
@@ -206,7 +213,8 @@ let
         "pkg-1.1.9" = _322YtmcY;
         "pkg-1.1.10" = _wqIcDYki;
         "pkg-1.1.11" = _CFO0XqRL;
-        "default" = _CFO0XqRL;
+        "pkg-1.1.12" = _Xe0hgOQl;
+        "default" = _Xe0hgOQl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "titletweaks";

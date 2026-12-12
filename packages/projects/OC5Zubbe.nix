@@ -341,6 +341,11 @@ let
             "file" = "keepmysoiltilled-26.1.2-2.7.jar";
             "hash" = "sha512-bRxgL4d+d04H6mMxKLjW9fj+g/93Gu0dZZKFmpOQUA8ds6ThWzVfSl4AMdVqE+sMbnhmxsXgg8yZWgUcLrPcKw==";
         };
+        _PjLYYiFP = {
+            "id" = "PjLYYiFP";
+            "file" = "keepmysoiltilled-26.4.0-2.7.jar";
+            "hash" = "sha512-34b3ziAn08zkR8jdQmRFkt2Pwf1knXHZFzltD9y3xYHsswZhiU7BUnV/GzVzdkQU8zswX2BrCoE/QAZjlyp99g==";
+        };
     in {
         "WbHketBj" = _WbHketBj;
         "ZN5ze6zu" = _ZN5ze6zu;
@@ -410,6 +415,7 @@ let
         "SyrXV3Ve" = _SyrXV3Ve;
         "PsZXPMw2" = _PsZXPMw2;
         "M7iiq8QJ" = _M7iiq8QJ;
+        "PjLYYiFP" = _PjLYYiFP;
         "fabric-1.16.5" = _10UGQvXN;
         "fabric-1.18.2" = _xX3j5FMI;
         "fabric-1.19.2" = _CiuqKbEu;
@@ -439,6 +445,7 @@ let
         "fabric-26.1.2" = _M7iiq8QJ;
         "fabric-26.2" = _SyrXV3Ve;
         "fabric-26.3" = _PsZXPMw2;
+        "fabric-26.4" = _PjLYYiFP;
         "forge-1.16.5" = _plukjRR1;
         "forge-1.18.2" = _xX3j5FMI;
         "forge-1.19.2" = _CiuqKbEu;
@@ -466,6 +473,7 @@ let
         "forge-26.1.2" = _M7iiq8QJ;
         "forge-26.2" = _SyrXV3Ve;
         "forge-26.3" = _PsZXPMw2;
+        "forge-26.4" = _PjLYYiFP;
         "quilt-1.18.2" = _xX3j5FMI;
         "quilt-1.19.2" = _CiuqKbEu;
         "quilt-1.19.3" = _5OoFnRW1;
@@ -494,6 +502,7 @@ let
         "quilt-26.1.2" = _M7iiq8QJ;
         "quilt-26.2" = _SyrXV3Ve;
         "quilt-26.3" = _PsZXPMw2;
+        "quilt-26.4" = _PjLYYiFP;
         "neoforge-1.20.2" = _1zWjPg3f;
         "neoforge-1.20.1" = _uHkXW9cw;
         "neoforge-1.20.3" = _hmp0AcaV;
@@ -517,6 +526,7 @@ let
         "neoforge-26.1.2" = _M7iiq8QJ;
         "neoforge-26.2" = _SyrXV3Ve;
         "neoforge-26.3" = _PsZXPMw2;
+        "neoforge-26.4" = _PjLYYiFP;
         "pkg-1.16.5-1.4-fabric" = _WbHketBj;
         "pkg-1.18.2-1.4-fabric" = _ZN5ze6zu;
         "pkg-1.19.2-1.5-fabric" = _rTAN6cJr;
@@ -585,7 +595,8 @@ let
         "pkg-26.2.0-2.7-fabric+forge+neo" = _SyrXV3Ve;
         "pkg-26.3.0-2.7-fabric+forge+neo" = _PsZXPMw2;
         "pkg-26.1.2-2.7-fabric+forge+neo" = _M7iiq8QJ;
-        "default" = _M7iiq8QJ;
+        "pkg-26.4.0-2.7-fabric+forge+neo" = _PjLYYiFP;
+        "default" = _PjLYYiFP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keep-my-soil-tilled";

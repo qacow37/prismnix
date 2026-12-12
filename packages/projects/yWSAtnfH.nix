@@ -871,6 +871,16 @@ let
             "file" = "bhmenu-neoforge-26.4-3.0.0.jar";
             "hash" = "sha512-vSXfxWfWi1wMCF22syU+nsDVwKFKP4DA8oAKqnY+ga6xBZB8HRCikISt/AovEzuvkRn3dToz9zdVLEVPESxbaQ==";
         };
+        _wHJuqWLf = {
+            "id" = "wHJuqWLf";
+            "file" = "BHMenu-Forge-1.12.2-2.4.9.jar";
+            "hash" = "sha512-8ps2AUnCtqMo3Bn9oL+lrUz0j8QkjZoVmKfY1OmIiH4jpYi/2hPw9EwJl5qVXT0WGDAKjDayGCLIQw+1mpBVTA==";
+        };
+        _XeKhpEQr = {
+            "id" = "XeKhpEQr";
+            "file" = "bhmenu-forge-26.4-3.0.0.jar";
+            "hash" = "sha512-rJA2ZLwZxcXKbGWxte+2C6BmDTI1OmbMobLlVdet/SvZWYtSRRrVKLpqm6TSFF2YIYpTbIuzIZYPKCUPlU4P1A==";
+        };
     in {
         "5yuZc9ZO" = _5yuZc9ZO;
         "DLXfi5mx" = _DLXfi5mx;
@@ -1046,9 +1056,11 @@ let
         "Czpihdus" = _Czpihdus;
         "PjekLYvx" = _PjekLYvx;
         "MVGuXStk" = _MVGuXStk;
+        "wHJuqWLf" = _wHJuqWLf;
+        "XeKhpEQr" = _XeKhpEQr;
         "forge-1.12" = _n64nrOMS;
         "forge-1.12.1" = _n64nrOMS;
-        "forge-1.12.2" = _Czpihdus;
+        "forge-1.12.2" = _wHJuqWLf;
         "forge-1.13" = _DLXfi5mx;
         "forge-1.13.1" = _DLXfi5mx;
         "forge-1.13.2" = _Arjcyc4M;
@@ -1099,6 +1111,7 @@ let
         "forge-26.2" = _qq9IJsC3;
         "forge-26.3" = _yGZZNHh2;
         "forge-1.7.10" = _85ivIcpj;
+        "forge-26.4" = _XeKhpEQr;
         "fabric-1.14.4" = _XY1XCzP7;
         "fabric-1.15.2" = _3GaYbjVy;
         "fabric-1.16.5" = _NZnNVGL9;
@@ -1179,10 +1192,11 @@ let
         "pkg-2.5.3" = _lhJ7xU8k;
         "pkg-2.4.6" = _n64nrOMS;
         "pkg-2.5.4" = _iLFmg6WM;
-        "pkg-3.0.0" = _MVGuXStk;
+        "pkg-3.0.0" = _XeKhpEQr;
         "pkg-2.4.7" = _85ivIcpj;
         "pkg-2.4.8" = _Czpihdus;
-        "default" = _MVGuXStk;
+        "pkg-2.4.9" = _wHJuqWLf;
+        "default" = _XeKhpEQr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bisect-mod";

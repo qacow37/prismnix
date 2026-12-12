@@ -376,6 +376,21 @@ let
             "file" = "thetruepaxels-forge-1.20.1-1.1.3.jar";
             "hash" = "sha512-RV9FG7/8Natljo4g+MeC8kIKepEzCYtq6X4uQc3lskReTxtR4U5KfoTyHiaPbywS6ak5Leuen7laRNHBLrm3jw==";
         };
+        _XkZwoLGI = {
+            "id" = "XkZwoLGI";
+            "file" = "thetruepaxels-fabric-26.4-1.1.3.jar";
+            "hash" = "sha512-ZM6gZ5u/6gWtkz9u03uLGQj5ATi4s/0Ps9OD5kMcAuErFT1UvHwfE/zfBjMZdOVunWCmtx9zkb2Zd0LvDvuWnQ==";
+        };
+        _uH7JYz2u = {
+            "id" = "uH7JYz2u";
+            "file" = "thetruepaxels-forge-26.4-1.1.3.jar";
+            "hash" = "sha512-i7zOZHblSv8eyOZ6VWRMLoA5u/geeI10/QEiEDu6SsVN3GDmzfHd42CRPzxRamEuD1MAPbf6Deoj/PC36jiRZw==";
+        };
+        _4sPM1fDc = {
+            "id" = "4sPM1fDc";
+            "file" = "thetruepaxels-neoforge-26.4-1.1.3.jar";
+            "hash" = "sha512-CozNTLlDO7Nt9c4gBotyvce/iQgh2UnwFG9KKbPKqHZzq7I8gUTWuo4HQmCFLdgqUcY+Qb8a5z/ioKsWnB4vfg==";
+        };
     in {
         "IhrHQCl5" = _IhrHQCl5;
         "eIB9zD4p" = _eIB9zD4p;
@@ -452,6 +467,9 @@ let
         "uSNjfveL" = _uSNjfveL;
         "ryvECoR9" = _ryvECoR9;
         "jd07COt9" = _jd07COt9;
+        "XkZwoLGI" = _XkZwoLGI;
+        "uH7JYz2u" = _uH7JYz2u;
+        "4sPM1fDc" = _4sPM1fDc;
         "fabric-1.20.1" = _OqoVEjg7;
         "fabric-1.20.4" = _sZIrIeNz;
         "fabric-1.20.6" = _uH8nW5VZ;
@@ -466,6 +484,7 @@ let
         "fabric-26.1.2" = _CFUmBM1Z;
         "fabric-26.2" = _SHHY6qKl;
         "fabric-26.3" = _WQV4kIUj;
+        "fabric-26.4" = _XkZwoLGI;
         "forge-1.20.1" = _jd07COt9;
         "forge-1.21.1" = _yNr32LnB;
         "forge-1.21.11" = _PIoV9Qle;
@@ -474,6 +493,7 @@ let
         "forge-26.1.2" = _pnweLC0B;
         "forge-26.2" = _EjiMH1Sl;
         "forge-26.3" = _ryvECoR9;
+        "forge-26.4" = _uH7JYz2u;
         "neoforge-1.21.1" = _ILTGjwF7;
         "neoforge-1.21.11" = _MLqZ73wv;
         "neoforge-26.1" = _sC0kr6Ir;
@@ -481,12 +501,13 @@ let
         "neoforge-26.1.2" = _EeOCWqRs;
         "neoforge-26.2" = _81PreZ3U;
         "neoforge-26.3" = _uSNjfveL;
+        "neoforge-26.4" = _4sPM1fDc;
         "pkg-v1.0.0" = _GQVMk8XM;
         "pkg-v1.1.0" = _pkU9sv4P;
         "pkg-v1.1.1" = _U3ieEGw8;
         "pkg-v1.1.2" = _ryvECoR9;
-        "pkg-v1.1.3" = _jd07COt9;
-        "default" = _jd07COt9;
+        "pkg-v1.1.3" = _4sPM1fDc;
+        "default" = _4sPM1fDc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thetruepaxels";

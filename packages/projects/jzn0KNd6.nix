@@ -111,6 +111,16 @@ let
             "file" = "stonecutter-damage-mcmeta-95-107_26.1-26.2.jar";
             "hash" = "sha512-utuy0DRLYB2lqD2j2iBOQI34bW/rrniA740PR1TE/WZvHwKyLcC7s6dlOPH/c1ZikiJg1Jb7Imow9UPS6yzzCA==";
         };
+        _A0V9ikxQ = {
+            "id" = "A0V9ikxQ";
+            "file" = "Stonecutter Damage-mcmeta-95-129_26.1-26.4.zip";
+            "hash" = "sha512-XcJLvVzAKeAxo9Tif5TbjXH2yl6hH7EI8VjNMTdL3sZyjh9O83aHmDuANTfELEdQYL2Gjjk/aU8Qje5ZA7eHqw==";
+        };
+        _nl2boAYG = {
+            "id" = "nl2boAYG";
+            "file" = "stonecutter-damage-mcmeta-95-129_26.1-26.4.jar";
+            "hash" = "sha512-UdM3mD+uRJGn1FMkCmUo0pPH6Eu9mCCa7ay75K6DOLEQzfmJOhVYJx7C/cvxZjgoz4vroa1LG8dGlhJmwLmmEg==";
+        };
     in {
         "xiQu5e73" = _xiQu5e73;
         "vp8JTVm4" = _vp8JTVm4;
@@ -134,6 +144,8 @@ let
         "EHhw5eiC" = _EHhw5eiC;
         "9g72HdSl" = _9g72HdSl;
         "kOvkjueu" = _kOvkjueu;
+        "A0V9ikxQ" = _A0V9ikxQ;
+        "nl2boAYG" = _nl2boAYG;
         "datapack-1.14" = _xiQu5e73;
         "datapack-1.14.1" = _xiQu5e73;
         "datapack-1.14.2" = _xiQu5e73;
@@ -177,10 +189,12 @@ let
         "datapack-1.21.9" = _1l1yFZpx;
         "datapack-1.21.10" = _1l1yFZpx;
         "datapack-1.21.11" = _1l1yFZpx;
-        "datapack-26.1" = _9g72HdSl;
-        "datapack-26.1.1" = _9g72HdSl;
-        "datapack-26.1.2" = _9g72HdSl;
-        "datapack-26.2" = _9g72HdSl;
+        "datapack-26.1" = _A0V9ikxQ;
+        "datapack-26.1.1" = _A0V9ikxQ;
+        "datapack-26.1.2" = _A0V9ikxQ;
+        "datapack-26.2" = _A0V9ikxQ;
+        "datapack-26.3" = _A0V9ikxQ;
+        "datapack-26.4" = _A0V9ikxQ;
         "fabric-1.14" = _vp8JTVm4;
         "fabric-1.14.1" = _vp8JTVm4;
         "fabric-1.14.2" = _vp8JTVm4;
@@ -224,10 +238,12 @@ let
         "fabric-1.21.9" = _HZoaDI8T;
         "fabric-1.21.10" = _HZoaDI8T;
         "fabric-1.21.11" = _HZoaDI8T;
-        "fabric-26.1" = _kOvkjueu;
-        "fabric-26.1.1" = _kOvkjueu;
-        "fabric-26.1.2" = _kOvkjueu;
-        "fabric-26.2" = _kOvkjueu;
+        "fabric-26.1" = _nl2boAYG;
+        "fabric-26.1.1" = _nl2boAYG;
+        "fabric-26.1.2" = _nl2boAYG;
+        "fabric-26.2" = _nl2boAYG;
+        "fabric-26.3" = _nl2boAYG;
+        "fabric-26.4" = _nl2boAYG;
         "forge-1.14" = _vp8JTVm4;
         "forge-1.14.1" = _vp8JTVm4;
         "forge-1.14.2" = _vp8JTVm4;
@@ -271,10 +287,12 @@ let
         "forge-1.21.9" = _HZoaDI8T;
         "forge-1.21.10" = _HZoaDI8T;
         "forge-1.21.11" = _HZoaDI8T;
-        "forge-26.1" = _kOvkjueu;
-        "forge-26.1.1" = _kOvkjueu;
-        "forge-26.1.2" = _kOvkjueu;
-        "forge-26.2" = _kOvkjueu;
+        "forge-26.1" = _nl2boAYG;
+        "forge-26.1.1" = _nl2boAYG;
+        "forge-26.1.2" = _nl2boAYG;
+        "forge-26.2" = _nl2boAYG;
+        "forge-26.3" = _nl2boAYG;
+        "forge-26.4" = _nl2boAYG;
         "quilt-1.14" = _vp8JTVm4;
         "quilt-1.14.1" = _vp8JTVm4;
         "quilt-1.14.2" = _vp8JTVm4;
@@ -318,10 +336,12 @@ let
         "quilt-1.21.9" = _HZoaDI8T;
         "quilt-1.21.10" = _HZoaDI8T;
         "quilt-1.21.11" = _HZoaDI8T;
-        "quilt-26.1" = _kOvkjueu;
-        "quilt-26.1.1" = _kOvkjueu;
-        "quilt-26.1.2" = _kOvkjueu;
-        "quilt-26.2" = _kOvkjueu;
+        "quilt-26.1" = _nl2boAYG;
+        "quilt-26.1.1" = _nl2boAYG;
+        "quilt-26.1.2" = _nl2boAYG;
+        "quilt-26.2" = _nl2boAYG;
+        "quilt-26.3" = _nl2boAYG;
+        "quilt-26.4" = _nl2boAYG;
         "neoforge-1.21" = _D1UpmBWk;
         "neoforge-1.21.1" = _D1UpmBWk;
         "neoforge-1.21.2" = _D1UpmBWk;
@@ -334,10 +354,12 @@ let
         "neoforge-1.21.9" = _HZoaDI8T;
         "neoforge-1.21.10" = _HZoaDI8T;
         "neoforge-1.21.11" = _HZoaDI8T;
-        "neoforge-26.1" = _kOvkjueu;
-        "neoforge-26.1.1" = _kOvkjueu;
-        "neoforge-26.1.2" = _kOvkjueu;
-        "neoforge-26.2" = _kOvkjueu;
+        "neoforge-26.1" = _nl2boAYG;
+        "neoforge-26.1.1" = _nl2boAYG;
+        "neoforge-26.1.2" = _nl2boAYG;
+        "neoforge-26.2" = _nl2boAYG;
+        "neoforge-26.3" = _nl2boAYG;
+        "neoforge-26.4" = _nl2boAYG;
         "pkg-mcmeta-4" = _xiQu5e73;
         "pkg-mcmeta-4+mod" = _vp8JTVm4;
         "pkg-mcmeta-5" = _MzEOO8mH;
@@ -360,7 +382,9 @@ let
         "pkg-mcmeta-95-101_26.1+mod" = _EHhw5eiC;
         "pkg-mcmeta-95-107_26.1-26.2" = _9g72HdSl;
         "pkg-mcmeta-95-107_26.1-26.2+mod" = _kOvkjueu;
-        "default" = _kOvkjueu;
+        "pkg-mcmeta-95-129_26.1-26.4" = _A0V9ikxQ;
+        "pkg-mcmeta-95-129_26.1-26.4+mod" = _nl2boAYG;
+        "default" = _nl2boAYG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stonecutter-damage";

@@ -3436,6 +3436,16 @@ let
             "file" = "animal_pen-neoforge-26.3-2.5.2.jar";
             "hash" = "sha512-M2pWLGnxvAV32dG/E1guD2KNE4YEUZydp/QedpYZLWundcl6FpkHkbNGbz+khSfxHd0YU2oAGVY6q40iomla6g==";
         };
+        _wkvkt9Kp = {
+            "id" = "wkvkt9Kp";
+            "file" = "animal_pen-fabric-26.4-2.5.2.jar";
+            "hash" = "sha512-i2hURhupwrmBqoGY6zRa0Aj0bbqL30UwxoxBrHdNb0TxD+QDlN/KBNSGlXyTvstYg2U0pv0SSvmSjfLIYV51GQ==";
+        };
+        _vv1TC6kv = {
+            "id" = "vv1TC6kv";
+            "file" = "animal_pen-neoforge-26.4-2.5.2.jar";
+            "hash" = "sha512-bwKz7JqE5S9EVwrbHsePJKyXQpa2e6KlXu2dtbo1Yxxp3EiHPNuQRaqXfbJXq8c5Ct9x4QIONv55HnbX/0ahsg==";
+        };
     in {
         "8ttMZfeR" = _8ttMZfeR;
         "ZuCPqJ2y" = _ZuCPqJ2y;
@@ -4124,6 +4134,8 @@ let
         "pqGYO21H" = _pqGYO21H;
         "rSCIfZbX" = _rSCIfZbX;
         "Hnj0XoFe" = _Hnj0XoFe;
+        "wkvkt9Kp" = _wkvkt9Kp;
+        "vv1TC6kv" = _vv1TC6kv;
         "fabric-1.18.2" = _X6fVdeQn;
         "fabric-1.19" = _Sl08LxWL;
         "fabric-1.19.3" = _qHgVvt1j;
@@ -4154,6 +4166,7 @@ let
         "fabric-26.1.2" = _1WteBjMq;
         "fabric-26.2" = _yTC11p4n;
         "fabric-26.3" = _rSCIfZbX;
+        "fabric-26.4" = _wkvkt9Kp;
         "forge-1.18.2" = _KCrR5lV6;
         "forge-1.19" = _Y6xxF7uO;
         "forge-1.19.3" = _ycP5l3Rn;
@@ -4184,6 +4197,7 @@ let
         "neoforge-26.1.2" = _iaZSay67;
         "neoforge-26.2" = _pqGYO21H;
         "neoforge-26.3" = _Hnj0XoFe;
+        "neoforge-26.4" = _vv1TC6kv;
         "pkg-1.1-1.18.2" = _3rsTa1V5;
         "pkg-1.1-1.19" = _BB0oHGI7;
         "pkg-1.1-1.19.3" = _crUuodti;
@@ -4565,7 +4579,9 @@ let
         "pkg-2.5.2-26.2+NeoForge" = _pqGYO21H;
         "pkg-2.5.2-26.3+Fabric" = _rSCIfZbX;
         "pkg-2.5.2-26.3+NeoForge" = _Hnj0XoFe;
-        "default" = _Hnj0XoFe;
+        "pkg-2.5.2-26.4+Fabric" = _wkvkt9Kp;
+        "pkg-2.5.2-26.4+NeoForge" = _vv1TC6kv;
+        "default" = _vv1TC6kv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animalpens";

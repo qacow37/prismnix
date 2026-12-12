@@ -2171,6 +2171,21 @@ let
             "file" = "walljump-26.3-1.3.8-forge.jar";
             "hash" = "sha512-jcvf/aDUhJIbQMhzTXax3nukdZkIbL1qBIaJRjFlfPMZh8mmDS100DSffOmbaIUupxoRxsrqJS5NbVTOiACTNw==";
         };
+        _jICmh5rP = {
+            "id" = "jICmh5rP";
+            "file" = "walljump-26.4-1.3.8-fabric.jar";
+            "hash" = "sha512-n16RUfOp+XygvwTlypk0RihBRLe5MG4rkfJV040bZzvB2gTcGBiNa0zhM7hY/KKuM/zfTQJWadgKhyB50g9Xtg==";
+        };
+        _d9GaNoWr = {
+            "id" = "d9GaNoWr";
+            "file" = "walljump-26.4-1.3.8-forge.jar";
+            "hash" = "sha512-SgjyI6Gxi9mwh2ACkaJmfZJJJclXzRrvJB0Xzs1m4grbFP4pm3MMZus5qGvbf8O9YPXxYKtjidw3xshivhFszA==";
+        };
+        _m6TeKbXD = {
+            "id" = "m6TeKbXD";
+            "file" = "walljump-26.4-1.3.8-neoforge.jar";
+            "hash" = "sha512-1KVSho26Yj2gXqRWr7k4DBFfDtZbViuO+9kN6/SkjJ6X6u9seeWncAwUzEHsGpeHt+zNi9jRFTNpqnRBai779Q==";
+        };
     in {
         "h9ycsAAH" = _h9ycsAAH;
         "CgOhVbcz" = _CgOhVbcz;
@@ -2606,6 +2621,9 @@ let
         "ezUc5tZk" = _ezUc5tZk;
         "EtZru8Mv" = _EtZru8Mv;
         "wRXLIha6" = _wRXLIha6;
+        "jICmh5rP" = _jICmh5rP;
+        "d9GaNoWr" = _d9GaNoWr;
+        "m6TeKbXD" = _m6TeKbXD;
         "forge-1.18" = _SiOgKcwD;
         "forge-1.18.1" = _SiOgKcwD;
         "forge-1.18.2" = _kVGEtsxB;
@@ -2636,6 +2654,7 @@ let
         "forge-26.1.2" = _hzSeN8qw;
         "forge-26.2" = _wE2wfJ1G;
         "forge-26.3" = _wRXLIha6;
+        "forge-26.4" = _d9GaNoWr;
         "neoforge-1.20" = _o8mmZj04;
         "neoforge-1.20.1" = _o8mmZj04;
         "neoforge-1.20.2" = _zMKBCONX;
@@ -2660,6 +2679,7 @@ let
         "neoforge-26.1.2" = _jaqjw5wT;
         "neoforge-26.2" = _rgBTFiNv;
         "neoforge-26.3" = _EtZru8Mv;
+        "neoforge-26.4" = _m6TeKbXD;
         "fabric-1.18" = _qBCmtB2U;
         "fabric-1.18.1" = _qBCmtB2U;
         "fabric-1.18.2" = _o0M6vFmE;
@@ -2691,6 +2711,7 @@ let
         "fabric-26.1.2" = _UI1cPzAb;
         "fabric-26.2" = _USvdhBa1;
         "fabric-26.3" = _ezUc5tZk;
+        "fabric-26.4" = _jICmh5rP;
         "quilt-1.18" = _qBCmtB2U;
         "quilt-1.18.1" = _qBCmtB2U;
         "quilt-1.18.2" = _o0M6vFmE;
@@ -2722,6 +2743,7 @@ let
         "quilt-26.1.2" = _UI1cPzAb;
         "quilt-26.2" = _USvdhBa1;
         "quilt-26.3" = _ezUc5tZk;
+        "quilt-26.4" = _jICmh5rP;
         "pkg-1.18.2-1.0.0-forge" = _h9ycsAAH;
         "pkg-1.19.2-1.0.0-forge" = _CgOhVbcz;
         "pkg-1.19.4-1.0.0-forge" = _BsM4a7pu;
@@ -3156,7 +3178,10 @@ let
         "pkg-26.3-1.3.8-fabric" = _ezUc5tZk;
         "pkg-26.3-1.3.8-neoforge" = _EtZru8Mv;
         "pkg-26.3-1.3.8-forge" = _wRXLIha6;
-        "default" = _wRXLIha6;
+        "pkg-26.4-1.3.8-fabric" = _jICmh5rP;
+        "pkg-26.4-1.3.8-forge" = _d9GaNoWr;
+        "pkg-26.4-1.3.8-neoforge" = _m6TeKbXD;
+        "default" = _m6TeKbXD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wall-jump-txf";

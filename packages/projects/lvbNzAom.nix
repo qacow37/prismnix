@@ -66,6 +66,11 @@ let
             "file" = "villager-trade-tweaks-26.1-1.2.2.jar";
             "hash" = "sha512-M4pxy/m6DjB+nFfTqpHV5Bl21lQb6SsU90jsNL30gCox78c6IS2S18fKhxlUpUfxth6LWzYPJPEDnFQOvaWI/g==";
         };
+        _ftou3IcB = {
+            "id" = "ftou3IcB";
+            "file" = "villager-trade-tweaks-26.4-1.2.2.jar";
+            "hash" = "sha512-HCxvVvQjJG6wXcCCBe0gLcexXBGAryLWOxH/U5T3zJZXh2mGRJfnmH8sZSerxfpV4yaEaeX4VnlPECspjTTvPQ==";
+        };
     in {
         "iOro6rNl" = _iOro6rNl;
         "FBWEc0Oa" = _FBWEc0Oa;
@@ -80,6 +85,7 @@ let
         "zCYYzIuJ" = _zCYYzIuJ;
         "VkmoJ5F1" = _VkmoJ5F1;
         "J1QZ4s91" = _J1QZ4s91;
+        "ftou3IcB" = _ftou3IcB;
         "fabric-26.1.2" = _iOro6rNl;
         "fabric-26.2" = _FBWEc0Oa;
         "fabric-26.3" = _p6subSGX;
@@ -109,8 +115,9 @@ let
         "fabric-1.21.11" = _VkmoJ5F1;
         "fabric-26.1" = _J1QZ4s91;
         "fabric-26.1.1" = _J1QZ4s91;
-        "pkg-1.2.2" = _J1QZ4s91;
-        "default" = _J1QZ4s91;
+        "fabric-26.4" = _ftou3IcB;
+        "pkg-1.2.2" = _ftou3IcB;
+        "default" = _ftou3IcB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-trade-tweaks";

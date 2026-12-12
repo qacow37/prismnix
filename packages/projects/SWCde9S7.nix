@@ -131,6 +131,11 @@ let
             "file" = "Lively by Alexio 26.3.zip";
             "hash" = "sha512-rWohR1EErdcsuMYBemGc5PC4Q7hsE63zS2YBc82bkIGMSj/z/I7Hqiysew94MF6zpogl+wZAsKOxVuz9GdShVg==";
         };
+        _mb6BgUWd = {
+            "id" = "mb6BgUWd";
+            "file" = "Lively by Alexio 26.4.zip";
+            "hash" = "sha512-VcOWivys+qNT3FcAMV/dKnlnI1iGuiyVsIfe7rB5WGXeU8XeEOwX4QMHpEGLpMq9xt5O7BFb2q2O37PQBrD7Bg==";
+        };
     in {
         "m9vAfNni" = _m9vAfNni;
         "DdxFt6HQ" = _DdxFt6HQ;
@@ -158,6 +163,7 @@ let
         "gHQFp5hn" = _gHQFp5hn;
         "bNP3khsK" = _bNP3khsK;
         "AtPoqw5S" = _AtPoqw5S;
+        "mb6BgUWd" = _mb6BgUWd;
         "minecraft-1.6.1" = _m9vAfNni;
         "minecraft-1.6.2" = _m9vAfNni;
         "minecraft-1.6.4" = _m9vAfNni;
@@ -245,6 +251,7 @@ let
         "minecraft-26.1.2" = _gHQFp5hn;
         "minecraft-26.2" = _bNP3khsK;
         "minecraft-26.3" = _AtPoqw5S;
+        "minecraft-26.4" = _mb6BgUWd;
         "pkg-1.0.0" = _m9vAfNni;
         "pkg-1.0.1" = _DdxFt6HQ;
         "pkg-1.0.2" = _38hLQTUA;
@@ -271,7 +278,8 @@ let
         "pkg-26.1.0" = _gHQFp5hn;
         "pkg-26.2.0" = _bNP3khsK;
         "pkg-26.3.0" = _AtPoqw5S;
-        "default" = _AtPoqw5S;
+        "pkg-26.4.0" = _mb6BgUWd;
+        "default" = _mb6BgUWd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lively-by-alexio";

@@ -241,6 +241,11 @@ let
             "file" = "syncmatica-fabric-26.3-0.3.20.jar";
             "hash" = "sha512-frBntFcSOiIb4n8aQeokgLg4CsB9OrpNljNDQFuDzPuib4wpLGgOSLjVK5fds3/KTr2OV+hsWria9Y89Ip+vqg==";
         };
+        _cSox2CYJ = {
+            "id" = "cSox2CYJ";
+            "file" = "syncmatica-fabric-26.4-0.3.21.jar";
+            "hash" = "sha512-El8FRKW/YXDIQVcIArH0hV7i+XYh+5J1fvboFj+MVSB1wM2rfDDdwKknhAQuW0FWfc9hc0bGOiEKNuIkMxb4CA==";
+        };
     in {
         "ZJm4UbPV" = _ZJm4UbPV;
         "8kQVaVYx" = _8kQVaVYx;
@@ -290,6 +295,7 @@ let
         "wsFbuMkX" = _wsFbuMkX;
         "POv0nHxV" = _POv0nHxV;
         "uT7TJ2Wp" = _uT7TJ2Wp;
+        "cSox2CYJ" = _cSox2CYJ;
         "fabric-1.19.1" = _4GaJKJoH;
         "fabric-1.16.5" = _YCpraFCt;
         "fabric-1.17.1" = _YCpraFCt;
@@ -330,6 +336,7 @@ let
         "fabric-26.1.2" = _wsFbuMkX;
         "fabric-26.2" = _POv0nHxV;
         "fabric-26.3" = _uT7TJ2Wp;
+        "fabric-26.4" = _cSox2CYJ;
         "quilt-1.18" = _4GaJKJoH;
         "quilt-1.18.1" = _4GaJKJoH;
         "quilt-1.18.2" = _4GaJKJoH;
@@ -378,7 +385,8 @@ let
         "pkg-0.3.18" = _qeU4LUwM;
         "pkg-0.3.19" = _f74T22XS;
         "pkg-0.3.20" = _uT7TJ2Wp;
-        "default" = _uT7TJ2Wp;
+        "pkg-0.3.21" = _cSox2CYJ;
+        "default" = _cSox2CYJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "syncmatica";

@@ -31,6 +31,16 @@ let
             "file" = "productiveslimes-neoforge-26.1.2-26.1.2.0.jar";
             "hash" = "sha512-amYS+o9gdu/VxplowSsaD5kFbvQuVrDb+f5vS/gw5cpvIMuYGtHDAhs76HboJ835Evf+VjdePeBuGGsKz+tGBg==";
         };
+        _kVeSpQpb = {
+            "id" = "kVeSpQpb";
+            "file" = "productiveslimes-neoforge-26.4-26.4.0.0.jar";
+            "hash" = "sha512-BofluMHo1AU/2u/WgBUsBLreRFQC5mE5cU4kxsLv0sv720p9lU316FS2Oju8itMqfoPL43Oajl992bjlCZ2JQQ==";
+        };
+        _EFA0ldWL = {
+            "id" = "EFA0ldWL";
+            "file" = "productiveslimes-fabric-26.4-26.4.0.0.jar";
+            "hash" = "sha512-RojgCjZ/7XnW23lcjV1U4f+eKs07RCKXKvQAbAvMp+EvX+I4CORq5Wf+EakVRQZJFnFL+di2fuu4I+RcQxsTKw==";
+        };
     in {
         "uug5UJvk" = _uug5UJvk;
         "BOKLaTWP" = _BOKLaTWP;
@@ -38,16 +48,21 @@ let
         "cHbhU2t0" = _cHbhU2t0;
         "XnlP6iuH" = _XnlP6iuH;
         "wBYIf2nZ" = _wBYIf2nZ;
+        "kVeSpQpb" = _kVeSpQpb;
+        "EFA0ldWL" = _EFA0ldWL;
         "fabric-26.3" = _uug5UJvk;
         "fabric-26.2" = _cHbhU2t0;
         "fabric-26.1.2" = _XnlP6iuH;
+        "fabric-26.4" = _EFA0ldWL;
         "neoforge-26.3" = _BOKLaTWP;
         "neoforge-26.2" = _pml8zGDl;
         "neoforge-26.1.2" = _wBYIf2nZ;
+        "neoforge-26.4" = _kVeSpQpb;
         "pkg-26.3.0.0" = _BOKLaTWP;
         "pkg-26.2.0.0" = _cHbhU2t0;
         "pkg-26.1.2.0" = _wBYIf2nZ;
-        "default" = _wBYIf2nZ;
+        "pkg-26.4.0.0" = _EFA0ldWL;
+        "default" = _EFA0ldWL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "productive-slimes";

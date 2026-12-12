@@ -286,6 +286,11 @@ let
             "file" = "timeless-26.3-1.4.1.jar";
             "hash" = "sha512-+tF524mfn1fKL152M6UVFbHZVcww9xseAJbJLvHWRFVj+VVEb1fNtXcN6pXUBNFkHizSFt9B8Mh5PQBBcO6DaQ==";
         };
+        _GeIe1Joc = {
+            "id" = "GeIe1Joc";
+            "file" = "timeless-26.4-1.4.1.jar";
+            "hash" = "sha512-rgKHepDYaj9XTx+Pf+HBGFScYMX+1OvYsrLWz6oMMFU1FwGMa2dZif6OTTzj7upU7dtjmVoEllAs8xnTXkxM0g==";
+        };
     in {
         "UQKShjkG" = _UQKShjkG;
         "uF7jBV9k" = _uF7jBV9k;
@@ -344,6 +349,7 @@ let
         "8vUc4ai6" = _8vUc4ai6;
         "KqHwL0E5" = _KqHwL0E5;
         "YXxSK5Cm" = _YXxSK5Cm;
+        "GeIe1Joc" = _GeIe1Joc;
         "fabric-1.19.4" = _WSBsDuTj;
         "fabric-1.20" = _V6MwcZpE;
         "fabric-1.20.1" = _V6MwcZpE;
@@ -369,6 +375,7 @@ let
         "fabric-26.1.2" = _WJpuF3zC;
         "fabric-26.2" = _8vUc4ai6;
         "fabric-26.3" = _YXxSK5Cm;
+        "fabric-26.4" = _GeIe1Joc;
         "pkg-1.0.0" = _uF7jBV9k;
         "pkg-1.0.1" = _qIydwkdU;
         "pkg-1.19.4-1.1.0" = _mqfuyNWY;
@@ -425,7 +432,8 @@ let
         "pkg-26.2-1.3.8" = _8vUc4ai6;
         "pkg-26.3-1.4.0" = _KqHwL0E5;
         "pkg-26.3-1.4.1" = _YXxSK5Cm;
-        "default" = _YXxSK5Cm;
+        "pkg-26.4-1.4.1" = _GeIe1Joc;
+        "default" = _GeIe1Joc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "timeless";

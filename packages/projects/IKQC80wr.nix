@@ -101,6 +101,11 @@ let
             "file" = "fais-mythical-monstrosities-0.1.8.3.jar";
             "hash" = "sha512-NgVEcfwy4kreAr4BO63w6+CE0flYppCUdDxWX39sas+rzyq5ZZqaUkTdndXNR+S+3Tc8H3xwgyBnIaBwCYK9pA==";
         };
+        _imIUk8Gp = {
+            "id" = "imIUk8Gp";
+            "file" = "fais-mythical-monstrosities-0.1.9.0.jar";
+            "hash" = "sha512-y00h7ZcWiL61N6V+O1ilfcgSlUTkm4mkOxLFceChFL795rR+oM0xdjp16pIYJQjkhtfk0Ffbdga2vt5LMs+3Wg==";
+        };
     in {
         "jyDyWG49" = _jyDyWG49;
         "rY0r7vo5" = _rY0r7vo5;
@@ -122,7 +127,18 @@ let
         "GeU159yj" = _GeU159yj;
         "JTx5wh9C" = _JTx5wh9C;
         "xi9XlyfX" = _xi9XlyfX;
-        "fabric-1.21.1" = _xi9XlyfX;
+        "imIUk8Gp" = _imIUk8Gp;
+        "fabric-1.21.1" = _imIUk8Gp;
+        "fabric-1.21.11" = _imIUk8Gp;
+        "fabric-1.21.10" = _imIUk8Gp;
+        "fabric-1.21.9" = _imIUk8Gp;
+        "fabric-1.21.8" = _imIUk8Gp;
+        "fabric-1.21.7" = _imIUk8Gp;
+        "fabric-1.21.6" = _imIUk8Gp;
+        "fabric-1.21.5" = _imIUk8Gp;
+        "fabric-1.21.4" = _imIUk8Gp;
+        "fabric-1.21.3" = _imIUk8Gp;
+        "fabric-1.21.2" = _imIUk8Gp;
         "pkg-0.0.2" = _jyDyWG49;
         "pkg-0.0.3" = _rY0r7vo5;
         "pkg-0.0.4" = _12TayNsA;
@@ -143,7 +159,8 @@ let
         "pkg-0.1.8.1" = _GeU159yj;
         "pkg-0.1.8.2" = _JTx5wh9C;
         "pkg-0.1.8.3" = _xi9XlyfX;
-        "default" = _xi9XlyfX;
+        "pkg-0.1.9.0" = _imIUk8Gp;
+        "default" = _imIUk8Gp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fais-mythical-monstrosities";

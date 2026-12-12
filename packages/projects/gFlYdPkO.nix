@@ -1771,6 +1771,11 @@ let
             "file" = "the_deep_void-1.99.5-forge-1.20.1.jar";
             "hash" = "sha512-9rvKt9T5hVnFQD7oBYedSi5Z9o/rswd+vqdo97qWeZMkQ6PfibR8gS409z9no1EaamCJ0Z4KRYgOHGStTNGQ3g==";
         };
+        _cLBb1Zsf = {
+            "id" = "cLBb1Zsf";
+            "file" = "the_deep_void-1.99.6-forge-1.20.1.jar";
+            "hash" = "sha512-IA/MePpSxFkISgKfRd5g+Nq9yRN8YoCl/YSSAYbTv6AUjuX+CYlOEHWpg/OU/olZFawMHOag/Jr4TLbmZmMfmw==";
+        };
     in {
         "wvISFKsn" = _wvISFKsn;
         "ckkd0Upi" = _ckkd0Upi;
@@ -2126,7 +2131,8 @@ let
         "lgJEd5D6" = _lgJEd5D6;
         "EgYEEFhp" = _EgYEEFhp;
         "pJORoRzo" = _pJORoRzo;
-        "forge-1.20.1" = _pJORoRzo;
+        "cLBb1Zsf" = _cLBb1Zsf;
+        "forge-1.20.1" = _cLBb1Zsf;
         "forge-1.19.4" = _4ehazqnb;
         "forge-1.19.2" = _uewylNzo;
         "neoforge-1.20.4" = _WPvcdaNZ;
@@ -2263,7 +2269,8 @@ let
         "pkg-1.99.3.1" = _lgJEd5D6;
         "pkg-1.99.4" = _EgYEEFhp;
         "pkg-1.99.5" = _pJORoRzo;
-        "default" = _pJORoRzo;
+        "pkg-1.99.6" = _cLBb1Zsf;
+        "default" = _cLBb1Zsf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "(mortius)-the-deep-void";

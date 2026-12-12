@@ -186,6 +186,26 @@ let
             "file" = "survivors-elegy-1.1.3.jar";
             "hash" = "sha512-YLn3hW6IAaOpsqjPi1w5cPUCf/ivwUTkBKn+oV1LiNAxseK8Kvfy5UmP7gRLqu+KPGtizocLj33oFL2e5asY2A==";
         };
+        _8BZT2RuW = {
+            "id" = "8BZT2RuW";
+            "file" = "Datapack_Survivors_Elegy_v1.1.4.zip";
+            "hash" = "sha512-WqM+Z3af8KZnowB7rlPIshIt2BmeAz+2kff+gH+pFTXu7FK5MXojZfvmlH831fVLWutSXQ1V+vIutEF9nXcURA==";
+        };
+        _jyCl6fzC = {
+            "id" = "jyCl6fzC";
+            "file" = "survivors-elegy-1.1.4.jar";
+            "hash" = "sha512-FVdZLdRpwkhVFwSMMtXEguLgbjucnWXLE/s5FyTP5L4G4YcO6D3I00BPMqrwod8x3FNI/cctXwgba6VLnUI3tA==";
+        };
+        _v6Zb8UTN = {
+            "id" = "v6Zb8UTN";
+            "file" = "Datapack_Survivors_Elegy_v1.1.5.zip";
+            "hash" = "sha512-N2RYlXFgY13a+CXIJUQK+yUFM8ISR3IDXU9LaOjyyHO1zxDq/x+MugSEu0+wLZHZ3+RIYTo3FvuVPn/KPuFpjw==";
+        };
+        _Ju7dPOh5 = {
+            "id" = "Ju7dPOh5";
+            "file" = "survivors-elegy-1.1.5.jar";
+            "hash" = "sha512-HqIyipRzAxcOurYuClscn9Ubihq2JN3Rmaas37164MRsbFL7PNE55kXmePKhP0t4zjGYhq4GBArUoLk0tUioeA==";
+        };
     in {
         "Iw8iezBp" = _Iw8iezBp;
         "VHCXWZZ7" = _VHCXWZZ7;
@@ -224,6 +244,10 @@ let
         "6WkkU78m" = _6WkkU78m;
         "xo6AMIep" = _xo6AMIep;
         "SxcPtzWw" = _SxcPtzWw;
+        "8BZT2RuW" = _8BZT2RuW;
+        "jyCl6fzC" = _jyCl6fzC;
+        "v6Zb8UTN" = _v6Zb8UTN;
+        "Ju7dPOh5" = _Ju7dPOh5;
         "datapack-1.20.1" = _3ahISYMw;
         "datapack-1.20" = _3ahISYMw;
         "datapack-1.20.2" = _cnsaj75z;
@@ -240,11 +264,16 @@ let
         "datapack-1.21.11" = _fIrUZX2o;
         "datapack-26.1.2" = _O2gP9pTe;
         "datapack-26.2" = _SIgK3rjN;
-        "datapack-26.3" = _xo6AMIep;
-        "fabric-26.3" = _SxcPtzWw;
-        "forge-26.3" = _SxcPtzWw;
-        "neoforge-26.3" = _SxcPtzWw;
-        "quilt-26.3" = _SxcPtzWw;
+        "datapack-26.3" = _v6Zb8UTN;
+        "datapack-26.4" = _v6Zb8UTN;
+        "fabric-26.3" = _Ju7dPOh5;
+        "fabric-26.4" = _Ju7dPOh5;
+        "forge-26.3" = _Ju7dPOh5;
+        "forge-26.4" = _Ju7dPOh5;
+        "neoforge-26.3" = _Ju7dPOh5;
+        "neoforge-26.4" = _Ju7dPOh5;
+        "quilt-26.3" = _Ju7dPOh5;
+        "quilt-26.4" = _Ju7dPOh5;
         "pkg-0.8.2" = _Iw8iezBp;
         "pkg-0.8.3" = _VHCXWZZ7;
         "pkg-0.8.4" = _3ahISYMw;
@@ -282,7 +311,11 @@ let
         "pkg-1.1.2+mod" = _6WkkU78m;
         "pkg-1.1.3" = _xo6AMIep;
         "pkg-1.1.3+mod" = _SxcPtzWw;
-        "default" = _SxcPtzWw;
+        "pkg-1.1.4" = _8BZT2RuW;
+        "pkg-1.1.4+mod" = _jyCl6fzC;
+        "pkg-1.1.5" = _v6Zb8UTN;
+        "pkg-1.1.5+mod" = _Ju7dPOh5;
+        "default" = _Ju7dPOh5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "survivors-elegy";

@@ -396,6 +396,16 @@ let
             "file" = "unstriplog-26.4-fabric-26.4.0.0.jar";
             "hash" = "sha512-MFbpGaZKWz985IN5jugZx8H9WpDzOSnV17eyL7mlc53v9nHiebzZLlLrGrpAr8stw3oeJMJqztEqbLJilzttfg==";
         };
+        _LQgIjewR = {
+            "id" = "LQgIjewR";
+            "file" = "unstriplog-26.4-neoforge-26.4.0.1.jar";
+            "hash" = "sha512-7M+eOfvcGKDqXAEGNNWQrCryuDDrTGaWY4TjMoMjfbPJgILO1idCfhDyyxvVawyFJATptibTTwXhAw6C46FeBA==";
+        };
+        _APZG0vK2 = {
+            "id" = "APZG0vK2";
+            "file" = "unstriplog-26.4-fabric-26.4.0.1.jar";
+            "hash" = "sha512-SBIPsPFgUQiVabjCMBFl5AFktgefAxt2tFnBKchsUJTGGyqxnAxRbfh1VKluKRMR2xdVLXPIycOqsXzpoVdkqQ==";
+        };
     in {
         "EfJaaeOj" = _EfJaaeOj;
         "siPB7OOg" = _siPB7OOg;
@@ -476,6 +486,8 @@ let
         "64pjCbXO" = _64pjCbXO;
         "dYAanpu5" = _dYAanpu5;
         "qH3qSZIB" = _qH3qSZIB;
+        "LQgIjewR" = _LQgIjewR;
+        "APZG0vK2" = _APZG0vK2;
         "fabric-1.21.1" = _jttQtvpt;
         "fabric-1.21.5" = _iNDZTgPj;
         "fabric-1.21.3" = _iXCbbeQm;
@@ -492,7 +504,7 @@ let
         "fabric-26.1.2" = _U44Jv3bg;
         "fabric-26.2" = _MYR4HgJC;
         "fabric-26.3" = _LDbjtzOg;
-        "fabric-26.4" = _qH3qSZIB;
+        "fabric-26.4" = _APZG0vK2;
         "neoforge-1.21.1" = _RLrOdegE;
         "neoforge-1.21.5" = _GbOo10iv;
         "neoforge-1.21.3" = _BIvXeuYR;
@@ -509,7 +521,7 @@ let
         "neoforge-26.1.2" = _GJQf38Dg;
         "neoforge-26.2" = _5UfE1Jnp;
         "neoforge-26.3" = _64pjCbXO;
-        "neoforge-26.4" = _dYAanpu5;
+        "neoforge-26.4" = _LQgIjewR;
         "pkg-1.0.0-1.21.1-fabric" = _EfJaaeOj;
         "pkg-1.0.0-1.21.1-NeoForge" = _siPB7OOg;
         "pkg-1.0.0-1.21.5-fabric" = _gGgtusKC;
@@ -574,7 +586,8 @@ let
         "pkg-26.1.2.3" = _U44Jv3bg;
         "pkg-26.3.0.3" = _64pjCbXO;
         "pkg-26.4.0.0" = _qH3qSZIB;
-        "default" = _qH3qSZIB;
+        "pkg-26.4.0.1" = _APZG0vK2;
+        "default" = _APZG0vK2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unstriplog";

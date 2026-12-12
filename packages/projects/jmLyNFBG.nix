@@ -326,6 +326,11 @@ let
             "file" = "fixedanvilrepaircost-26.3.0-4.0.jar";
             "hash" = "sha512-j+2/XYBZZs0e2R6pEFWGNHmm5hN/MZIMCiO+kUuKAvNvJg3TSrPiys5Ze/6dRGzEMStJ/FPJ1hSTMinYyYXEQw==";
         };
+        _a26GNSQ3 = {
+            "id" = "a26GNSQ3";
+            "file" = "fixedanvilrepaircost-26.4.0-4.0.jar";
+            "hash" = "sha512-Byew5hf9wPNaYBX4LzKs1BDvBYin3J+SClFVFcBrcsLsIrXux72Uqpr2w0vSSgP/gpZAoHB4Bf4Woa1SSDbtzg==";
+        };
     in {
         "ThR1dBiA" = _ThR1dBiA;
         "WFJ4sKXL" = _WFJ4sKXL;
@@ -392,6 +397,7 @@ let
         "YRMbjIxz" = _YRMbjIxz;
         "f1nV663w" = _f1nV663w;
         "nrfT40v1" = _nrfT40v1;
+        "a26GNSQ3" = _a26GNSQ3;
         "fabric-1.16.5" = _lDxoYoft;
         "fabric-1.18.2" = _KOBtBPbK;
         "fabric-1.19.2" = _NZ4rPeLj;
@@ -421,6 +427,7 @@ let
         "fabric-26.1.2" = _f1nV663w;
         "fabric-26.2" = _JgOjTEBu;
         "fabric-26.3" = _nrfT40v1;
+        "fabric-26.4" = _a26GNSQ3;
         "forge-1.16.5" = _wDhFy4uy;
         "forge-1.18.2" = _KOBtBPbK;
         "forge-1.19.2" = _NZ4rPeLj;
@@ -448,6 +455,7 @@ let
         "forge-26.1.2" = _f1nV663w;
         "forge-26.2" = _JgOjTEBu;
         "forge-26.3" = _nrfT40v1;
+        "forge-26.4" = _a26GNSQ3;
         "quilt-1.18.2" = _KOBtBPbK;
         "quilt-1.19.2" = _NZ4rPeLj;
         "quilt-1.19.3" = _qJN7GILR;
@@ -476,6 +484,7 @@ let
         "quilt-26.1.2" = _f1nV663w;
         "quilt-26.2" = _JgOjTEBu;
         "quilt-26.3" = _nrfT40v1;
+        "quilt-26.4" = _a26GNSQ3;
         "neoforge-1.20.2" = _QzSxzaHX;
         "neoforge-1.20.1" = _a91WUCMb;
         "neoforge-1.20.3" = _I1Fbx1rJ;
@@ -499,6 +508,7 @@ let
         "neoforge-26.1.2" = _f1nV663w;
         "neoforge-26.2" = _JgOjTEBu;
         "neoforge-26.3" = _nrfT40v1;
+        "neoforge-26.4" = _a26GNSQ3;
         "pkg-1.16.5-2.0-fabric" = _ThR1dBiA;
         "pkg-1.18.2-2.0-fabric" = _WFJ4sKXL;
         "pkg-1.19.2-2.1-fabric" = _Ymyd6q2g;
@@ -564,7 +574,8 @@ let
         "pkg-1.21.1-4.0-fabric+forge+neo" = _YRMbjIxz;
         "pkg-26.1.2-4.0-fabric+forge+neo" = _f1nV663w;
         "pkg-26.3.0-4.0-fabric+forge+neo" = _nrfT40v1;
-        "default" = _nrfT40v1;
+        "pkg-26.4.0-4.0-fabric+forge+neo" = _a26GNSQ3;
+        "default" = _a26GNSQ3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fixed-anvil-repair-cost";

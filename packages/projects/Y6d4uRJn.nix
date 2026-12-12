@@ -296,6 +296,11 @@ let
             "file" = "grassseeds-26.1.2-3.5.jar";
             "hash" = "sha512-hk4HLBdMHIfpPvbWw7nwHvv3tmqL3GZvtbS2aMeMYsmii9wuVGGwnPB5lcIDNnJEFladOjmiDZT5uzf3pDhuHA==";
         };
+        _t1PSH6zu = {
+            "id" = "t1PSH6zu";
+            "file" = "grassseeds-26.4.0-3.5.jar";
+            "hash" = "sha512-4Ra1vwo0327KGpMjCrM27DcSrPovgUTOPFr/xFWHXYDQemgAIYcZIonVkzR08BYw1noYH1aZNc0r5faIFbUciA==";
+        };
     in {
         "yJeKxhkG" = _yJeKxhkG;
         "sS4zfzCW" = _sS4zfzCW;
@@ -356,6 +361,7 @@ let
         "ZY76N7bu" = _ZY76N7bu;
         "Iyr2sbHo" = _Iyr2sbHo;
         "gN18ZQC7" = _gN18ZQC7;
+        "t1PSH6zu" = _t1PSH6zu;
         "fabric-1.16.5" = _5ld8jmaM;
         "fabric-1.18.2" = _R54LrJnx;
         "fabric-1.19.2" = _dXF3Kd3W;
@@ -385,6 +391,7 @@ let
         "fabric-26.1.2" = _gN18ZQC7;
         "fabric-26.2" = _ZY76N7bu;
         "fabric-26.3" = _Iyr2sbHo;
+        "fabric-26.4" = _t1PSH6zu;
         "forge-1.16.5" = _1oF9FKA5;
         "forge-1.18.2" = _R54LrJnx;
         "forge-1.19.2" = _dXF3Kd3W;
@@ -412,6 +419,7 @@ let
         "forge-26.1.2" = _gN18ZQC7;
         "forge-26.2" = _ZY76N7bu;
         "forge-26.3" = _Iyr2sbHo;
+        "forge-26.4" = _t1PSH6zu;
         "quilt-1.18.2" = _R54LrJnx;
         "quilt-1.19.2" = _dXF3Kd3W;
         "quilt-1.19.3" = _5WsboMqN;
@@ -440,6 +448,7 @@ let
         "quilt-26.1.2" = _gN18ZQC7;
         "quilt-26.2" = _ZY76N7bu;
         "quilt-26.3" = _Iyr2sbHo;
+        "quilt-26.4" = _t1PSH6zu;
         "neoforge-1.20.2" = _nxSTk0Ny;
         "neoforge-1.20.1" = _M8hnyvzF;
         "neoforge-1.20.3" = _9zFAHVrz;
@@ -463,6 +472,7 @@ let
         "neoforge-26.1.2" = _gN18ZQC7;
         "neoforge-26.2" = _ZY76N7bu;
         "neoforge-26.3" = _Iyr2sbHo;
+        "neoforge-26.4" = _t1PSH6zu;
         "pkg-1.16.5-2.2-fabric" = _yJeKxhkG;
         "pkg-1.18.2-2.2-fabric" = _sS4zfzCW;
         "pkg-1.19.2-2.2-fabric" = _R98qDKHw;
@@ -521,7 +531,8 @@ let
         "pkg-26.2.0-3.5-fabric+forge+neo" = _ZY76N7bu;
         "pkg-26.3.0-3.5-fabric+forge+neo" = _Iyr2sbHo;
         "pkg-26.1.2-3.5-fabric+forge+neo" = _gN18ZQC7;
-        "default" = _gN18ZQC7;
+        "pkg-26.4.0-3.5-fabric+forge+neo" = _t1PSH6zu;
+        "default" = _t1PSH6zu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "grass-seeds";

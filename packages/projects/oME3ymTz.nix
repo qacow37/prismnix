@@ -81,6 +81,21 @@ let
             "file" = "playabledragons-1.21.1-3.7.0.jar";
             "hash" = "sha512-1oUKwB+DB+nq72EfSfX2fsm1YxUbqIYS3CV9WCJ4c2uyCe4iuEA2BiKYmn2soCc6TZvfgF59s8mc6TACS9iZOQ==";
         };
+        _kqoLRUWe = {
+            "id" = "kqoLRUWe";
+            "file" = "playabledragons-1.20.1-3.11.0.jar";
+            "hash" = "sha512-5ro6VrtoXrqi8jI7XIwwPbkYRlaLQtLGR5+sudCFjyMimo7TvxmXhI6muuQyY6YhCQuS1ihEkHfqtXpTMOU3Pw==";
+        };
+        _p1vo1xQ0 = {
+            "id" = "p1vo1xQ0";
+            "file" = "playabledragons-1.21.1-3.11.0.jar";
+            "hash" = "sha512-Bl5HofEfPr4fcNti7+KJB+lcuUGUFkUstcNdMj0Ey2hLK3uN0YQrJn07ba8tHoB96heGs1L8B5q2G4zo+eY4zg==";
+        };
+        _vkTenlKX = {
+            "id" = "vkTenlKX";
+            "file" = "playabledragons-1.21.1-3.11.0.jar";
+            "hash" = "sha512-Bl5HofEfPr4fcNti7+KJB+lcuUGUFkUstcNdMj0Ey2hLK3uN0YQrJn07ba8tHoB96heGs1L8B5q2G4zo+eY4zg==";
+        };
     in {
         "OPVLX7cV" = _OPVLX7cV;
         "SJ9G4jVS" = _SJ9G4jVS;
@@ -98,13 +113,16 @@ let
         "sWGBklYs" = _sWGBklYs;
         "IxKIvlF9" = _IxKIvlF9;
         "eEJHmTH5" = _eEJHmTH5;
-        "forge-1.20.1" = _zwl5g8ro;
-        "forge-1.20.6" = _zwl5g8ro;
-        "forge-1.20.5" = _zwl5g8ro;
-        "forge-1.20.4" = _zwl5g8ro;
-        "forge-1.20.3" = _zwl5g8ro;
-        "forge-1.20.2" = _zwl5g8ro;
-        "neoforge-1.21.1" = _eEJHmTH5;
+        "kqoLRUWe" = _kqoLRUWe;
+        "p1vo1xQ0" = _p1vo1xQ0;
+        "vkTenlKX" = _vkTenlKX;
+        "forge-1.20.1" = _kqoLRUWe;
+        "forge-1.20.6" = _kqoLRUWe;
+        "forge-1.20.5" = _kqoLRUWe;
+        "forge-1.20.4" = _kqoLRUWe;
+        "forge-1.20.3" = _kqoLRUWe;
+        "forge-1.20.2" = _kqoLRUWe;
+        "neoforge-1.21.1" = _vkTenlKX;
         "pkg-0.7.1" = _OPVLX7cV;
         "pkg-0.7.3" = _SJ9G4jVS;
         "pkg-0.11.0" = _pKRi6WQE;
@@ -119,7 +137,8 @@ let
         "pkg-3.3.0" = _sWGBklYs;
         "pkg-3.5.1" = _IxKIvlF9;
         "pkg-3.7.0" = _eEJHmTH5;
-        "default" = _eEJHmTH5;
+        "pkg-3.11.0" = _vkTenlKX;
+        "default" = _vkTenlKX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bodplayabledragons";

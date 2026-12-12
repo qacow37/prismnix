@@ -1746,6 +1746,11 @@ let
             "file" = "random-item-speedrun-2.2.3-forge+26.3.jar";
             "hash" = "sha512-6eZl3bYUDqur+bXTQU3LigLNo5eWXq0LEx2Ij6orZ9UZIVslTgdlNK12VP2dZFeK5ODPPcCSteqdusRlcz+3nw==";
         };
+        _UQrZpl9l = {
+            "id" = "UQrZpl9l";
+            "file" = "random-item-speedrun-2.2.4+26.4.jar";
+            "hash" = "sha512-OSReG876vb1FnWm3geo0N5BRqmlS2kCuGDG6jQLvgyz78Fat0TQ3Bwt8aN3mAgZ6/E2YdtVRZ5LTlP6sGTrudQ==";
+        };
     in {
         "jx13ooSx" = _jx13ooSx;
         "vGUpgkLS" = _vGUpgkLS;
@@ -2096,6 +2101,7 @@ let
         "pvsNvXjw" = _pvsNvXjw;
         "BdfFm75L" = _BdfFm75L;
         "qFBsrgYp" = _qFBsrgYp;
+        "UQrZpl9l" = _UQrZpl9l;
         "neoforge-1.21" = _yAm3mSsJ;
         "neoforge-1.21.1-rc1" = _yAm3mSsJ;
         "neoforge-1.21.1" = _yAm3mSsJ;
@@ -2139,6 +2145,7 @@ let
         "neoforge-26.2-snapshot-1" = _ShQrSbLh;
         "neoforge-26.2" = _i9lwGinE;
         "neoforge-26.3" = _pvsNvXjw;
+        "neoforge-26.4" = _UQrZpl9l;
         "forge-1.21-pre1" = _VjpMCsMN;
         "forge-1.21-pre2" = _VjpMCsMN;
         "forge-1.21-pre3" = _VjpMCsMN;
@@ -2203,6 +2210,7 @@ let
         "forge-26.2-snapshot-1" = _ddEs6Aqd;
         "forge-26.2" = _DXiNdsOH;
         "forge-26.3" = _qFBsrgYp;
+        "forge-26.4" = _UQrZpl9l;
         "fabric-1.21.11" = _Feu5mHac;
         "fabric-1.21" = _PPJ7Nc4E;
         "fabric-1.21.1" = _PPJ7Nc4E;
@@ -2267,6 +2275,7 @@ let
         "fabric-26.2-snapshot-1" = _tubG3MNW;
         "fabric-26.2" = _vL8Mwukl;
         "fabric-26.3" = _BdfFm75L;
+        "fabric-26.4" = _UQrZpl9l;
         "quilt-1.21.11" = _Feu5mHac;
         "quilt-1.21" = _PPJ7Nc4E;
         "quilt-1.21.1" = _PPJ7Nc4E;
@@ -2331,6 +2340,7 @@ let
         "quilt-26.2-snapshot-1" = _tubG3MNW;
         "quilt-26.2" = _vL8Mwukl;
         "quilt-26.3" = _BdfFm75L;
+        "quilt-26.4" = _UQrZpl9l;
         "pkg-1.0" = _78JNPSC7;
         "pkg-1.0.1" = _cpkxAkgo;
         "pkg-1.0.2" = _tJzJJK1S;
@@ -2522,7 +2532,8 @@ let
         "pkg-2.2.3-neoforge+26.3" = _pvsNvXjw;
         "pkg-2.2.3-fabric+26.3" = _BdfFm75L;
         "pkg-2.2.3-forge+26.3" = _qFBsrgYp;
-        "default" = _qFBsrgYp;
+        "pkg-2.2.4+26.4" = _UQrZpl9l;
+        "default" = _UQrZpl9l;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "random-item-speedrun";

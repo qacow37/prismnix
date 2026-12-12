@@ -306,6 +306,16 @@ let
             "file" = "xplus-autofish-2.0.0-neoforged-mc26.3.jar";
             "hash" = "sha512-Lyl2m/n0q3VHFQyz7xj3KC1QJYACiWlQ3RAFypLyiYXoSonI3l2PJIZ45iB2jM6o6ZvLijgeu3Og1mDsj48ofg==";
         };
+        _ylpY2Ud1 = {
+            "id" = "ylpY2Ud1";
+            "file" = "xplus-autofish-2.0.0-fabric-mc26.4.jar";
+            "hash" = "sha512-fFbsXADF9T1qy6PBH0caYwRWeeVnTBhUaNkY7tBCPdraguoS8I3Egk3EA3CwNDpjgYje5EtllRWlzXS1l1XXtA==";
+        };
+        _wttOvPpr = {
+            "id" = "wttOvPpr";
+            "file" = "xplus-autofish-2.0.0-neoforged-mc26.4.jar";
+            "hash" = "sha512-Uaxp2rNEy8vxiw5oiRYQ6zlwzkZU0MZymQI5vJNVdIrytXQZbNNfvYdfFWcHCaVj3HHmnskGo/REoK2nZ5EqKQ==";
+        };
     in {
         "16J8KN0O" = _16J8KN0O;
         "hcbVhC1r" = _hcbVhC1r;
@@ -368,6 +378,8 @@ let
         "lL8FJ9ok" = _lL8FJ9ok;
         "md0tT0BB" = _md0tT0BB;
         "yf67Zvve" = _yf67Zvve;
+        "ylpY2Ud1" = _ylpY2Ud1;
+        "wttOvPpr" = _wttOvPpr;
         "fabric-1.20" = _16J8KN0O;
         "fabric-1.20.1" = _XJuipL0d;
         "fabric-1.20.2" = _hCxoV1bj;
@@ -393,6 +405,7 @@ let
         "fabric-26.1.2" = _UbcBmXJY;
         "fabric-26.2" = _9oembctj;
         "fabric-26.3" = _lL8FJ9ok;
+        "fabric-26.4" = _ylpY2Ud1;
         "quilt-1.20.5" = _DBPCNTny;
         "quilt-1.20.6" = _DBPCNTny;
         "quilt-1.19.4" = _jHWDzF8e;
@@ -417,6 +430,7 @@ let
         "neoforge-26.1.2" = _md0tT0BB;
         "neoforge-26.2" = _SGAGzyHT;
         "neoforge-26.3" = _yf67Zvve;
+        "neoforge-26.4" = _wttOvPpr;
         "pkg-0.9.10-fabric-mc1.20.1" = _16J8KN0O;
         "pkg-0.9.11-SNAPSHOT" = _hcbVhC1r;
         "pkg-0.9.9-SNAPSHOT" = _TzzM1Zq6;
@@ -478,7 +492,9 @@ let
         "pkg-2.0.0-fabric-mc26.3" = _lL8FJ9ok;
         "pkg-2.0.0-neoforged-mc26.1.2" = _md0tT0BB;
         "pkg-2.0.0-neoforged-mc26.3" = _yf67Zvve;
-        "default" = _yf67Zvve;
+        "pkg-2.0.0-fabric-mc26.4" = _ylpY2Ud1;
+        "pkg-2.0.0-neoforged-mc26.4" = _wttOvPpr;
+        "default" = _wttOvPpr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "x+-autofish";

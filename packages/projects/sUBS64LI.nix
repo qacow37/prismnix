@@ -81,6 +81,11 @@ let
             "file" = "stonks-fabric-2.2.2+26.3.jar";
             "hash" = "sha512-etElMbnO7ihBMWm2DA65ywH4O2WMTBzqbRYNk2HMMH0OzVoY1zpwWyI/7hxtx9OQVwT3tMDOG3UBwiA632QLAw==";
         };
+        _xHPXBC7b = {
+            "id" = "xHPXBC7b";
+            "file" = "stonks-fabric-2.2.3+26.4.jar";
+            "hash" = "sha512-/zWyHVPbLN0V+jZqa/9GmrQdxjmi5yohZ1GMVCXEHoHBrM8KyqVfN9k9i5AkiNwLMD0AMPXkaxWUXRuYfk4PQg==";
+        };
     in {
         "ztzczaci" = _ztzczaci;
         "y2TklOKk" = _y2TklOKk;
@@ -98,6 +103,7 @@ let
         "hwuuLx1P" = _hwuuLx1P;
         "Z6OS2YeA" = _Z6OS2YeA;
         "h5HIx0av" = _h5HIx0av;
+        "xHPXBC7b" = _xHPXBC7b;
         "fabric-1.20.1" = _y2TklOKk;
         "fabric-1.20.2" = _PFxAKqzJ;
         "fabric-1.20.3" = _ZgYuwMRx;
@@ -122,6 +128,7 @@ let
         "fabric-26.1.2" = _hwuuLx1P;
         "fabric-26.2" = _Z6OS2YeA;
         "fabric-26.3" = _h5HIx0av;
+        "fabric-26.4" = _xHPXBC7b;
         "pkg-2.0.1+1.20.1" = _ztzczaci;
         "pkg-2.0.2+1.20.1" = _y2TklOKk;
         "pkg-2.0.3+1.20.2" = _PFxAKqzJ;
@@ -138,7 +145,8 @@ let
         "pkg-2.2.0+26.1" = _hwuuLx1P;
         "pkg-2.2.1+26.2" = _Z6OS2YeA;
         "pkg-2.2.2+26.3" = _h5HIx0av;
-        "default" = _h5HIx0av;
+        "pkg-2.2.3+26.4" = _xHPXBC7b;
+        "default" = _xHPXBC7b;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nahkd-stonks";

@@ -86,6 +86,11 @@ let
             "file" = "oniononion-3.1.0+1.21.1-neoforge.jar";
             "hash" = "sha512-CNB7I1XHFgG/RjeaXGVVhW3oYBHtPDMvy/VdzKnos3rknwgUKz7k59QxjNbRE7KprHOBvG3hprNJ5XbViP0a4w==";
         };
+        _63lPJNSe = {
+            "id" = "63lPJNSe";
+            "file" = "oniononion-3.1.1+1.21.1-neoforge.jar";
+            "hash" = "sha512-dMsdRSX3JUxlt7bsdJJpDUQWByVfO92X+gqYhybc0HPUo3sULb2OXz9zCyZAVUG3LPq5KwvS7ztlAL4fcUclYQ==";
+        };
     in {
         "KnnxOk1J" = _KnnxOk1J;
         "iVndD0YE" = _iVndD0YE;
@@ -104,9 +109,10 @@ let
         "kxqbZ1fL" = _kxqbZ1fL;
         "HMO9Fh9R" = _HMO9Fh9R;
         "P0cjFqM9" = _P0cjFqM9;
+        "63lPJNSe" = _63lPJNSe;
         "forge-1.19.2" = _vMR6rlr2;
         "forge-1.20.1" = _HMO9Fh9R;
-        "neoforge-1.21.1" = _P0cjFqM9;
+        "neoforge-1.21.1" = _63lPJNSe;
         "fabric-1.21.1" = _asbTr0cJ;
         "pkg-1.0.0" = _KnnxOk1J;
         "pkg-1.0.1" = _iVndD0YE;
@@ -123,7 +129,8 @@ let
         "pkg-3.0.3" = _kxqbZ1fL;
         "pkg-2.0.5" = _HMO9Fh9R;
         "pkg-3.1.0" = _P0cjFqM9;
-        "default" = _P0cjFqM9;
+        "pkg-3.1.1" = _63lPJNSe;
+        "default" = _63lPJNSe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "onion-onion";

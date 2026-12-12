@@ -71,6 +71,11 @@ let
             "file" = "biomas_vanilla_renovados_v2.0.1-neoforge_1.21.1.jar";
             "hash" = "sha512-aXU6TgOCHe3NbABiTvHhpUAR22aNhs8ktRDh633G1+jWuKR2v3Htxv2UybZf4C59ekZDkm6BgoKw3oOAQj5F6g==";
         };
+        _lTDtyRx0 = {
+            "id" = "lTDtyRx0";
+            "file" = "biomas_vanilla_renovados_v2.0.1-forge_1.20.1.jar";
+            "hash" = "sha512-WsOJt8tA4jWf4O/kpqxQNrnbpyGLdT7MAzYosIEbKyBZWaJOBAtcpAmf32nySpicU84Nt6WcuEppzcXcw1sTAQ==";
+        };
     in {
         "jlGHbNym" = _jlGHbNym;
         "IWzNwP2Z" = _IWzNwP2Z;
@@ -86,7 +91,8 @@ let
         "wkDQUiZ7" = _wkDQUiZ7;
         "Tk7mzZ08" = _Tk7mzZ08;
         "xfFjVzUb" = _xfFjVzUb;
-        "forge-1.20.1" = _Tk7mzZ08;
+        "lTDtyRx0" = _lTDtyRx0;
+        "forge-1.20.1" = _lTDtyRx0;
         "neoforge-1.21.1" = _xfFjVzUb;
         "pkg-1.0.0" = _jlGHbNym;
         "pkg-1.1.0" = _IWzNwP2Z;
@@ -101,8 +107,8 @@ let
         "pkg-1.8.0" = _PzP1WVyV;
         "pkg-1.9.0" = _wkDQUiZ7;
         "pkg-2.0.0" = _Tk7mzZ08;
-        "pkg-2.0.1" = _xfFjVzUb;
-        "default" = _xfFjVzUb;
+        "pkg-2.0.1" = _lTDtyRx0;
+        "default" = _lTDtyRx0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biomas-vanilla-renovados";

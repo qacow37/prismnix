@@ -1241,6 +1241,21 @@ let
             "file" = "bagus_lib-26.4-29.1.0.jar";
             "hash" = "sha512-6Vq3KfQXJS3p/AwBIZQweGINWEoirs5//JIJmnyGzQddsMwpJCypJk513S+OjIJUMAXA4+r4JOof+A5s/LCuYA==";
         };
+        _7vnprUww = {
+            "id" = "7vnprUww";
+            "file" = "bagus_lib-26.4-29.2.0.jar";
+            "hash" = "sha512-Xmp7SGytkTuBl36v2mtY24/pCzcE+LpPl6x4pNeGZaLVsXZGXLQB7UZCg5SBgM1ETl9QOUVKKvZDn6aOhJTRbg==";
+        };
+        _9CtybIri = {
+            "id" = "9CtybIri";
+            "file" = "bagus_lib-26.4-29.3.0.jar";
+            "hash" = "sha512-7ESZyQzGOTt+vnA0dkgGlZO5vr3SEVaduO14wzmbQrfPLC4mgdYdQwLsr2Kbpy25Go4J+2Yyh1ETOW+T1MknAg==";
+        };
+        _k7Obv8Ft = {
+            "id" = "k7Obv8Ft";
+            "file" = "bagus_lib-26.4-29.4.0.jar";
+            "hash" = "sha512-b8YaqUSbS6QhlcG91zqxg+0bYfQRLNKdbMsXlD7AjlPCG+MWUc3MD7ut6zcaxbk0if8zQGhYTScFkmkT7jsaxw==";
+        };
     in {
         "Hh01XuYV" = _Hh01XuYV;
         "b3CS9pTW" = _b3CS9pTW;
@@ -1490,6 +1505,9 @@ let
         "POMCx9Wb" = _POMCx9Wb;
         "D08gBtb7" = _D08gBtb7;
         "KQyTLQtI" = _KQyTLQtI;
+        "7vnprUww" = _7vnprUww;
+        "9CtybIri" = _9CtybIri;
+        "k7Obv8Ft" = _k7Obv8Ft;
         "forge-1.19.4" = _hLY9G3tt;
         "forge-1.20" = _9e0xLP7V;
         "forge-1.20.1" = _EutpppUn;
@@ -1528,7 +1546,7 @@ let
         "neoforge-26.1.2" = _eOOdpCgK;
         "neoforge-26.2" = _i2gAtgcj;
         "neoforge-26.3" = _POMCx9Wb;
-        "neoforge-26.4" = _KQyTLQtI;
+        "neoforge-26.4" = _k7Obv8Ft;
         "pkg-1.19.4-1.3.0" = _Hh01XuYV;
         "pkg-1.19.4-1.4.0" = _b3CS9pTW;
         "pkg-1.19.4-1.4.1" = _hLY9G3tt;
@@ -1776,7 +1794,10 @@ let
         "pkg-26.3-28.5.0" = _POMCx9Wb;
         "pkg-26.4-29.0.0" = _D08gBtb7;
         "pkg-26.4-29.1.0" = _KQyTLQtI;
-        "default" = _KQyTLQtI;
+        "pkg-26.4-29.2.0" = _7vnprUww;
+        "pkg-26.4-29.3.0" = _9CtybIri;
+        "pkg-26.4-29.4.0" = _k7Obv8Ft;
+        "default" = _k7Obv8Ft;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bagus-lib";

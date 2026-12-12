@@ -51,6 +51,11 @@ let
             "file" = "FermiumMixins-1.0.15.jar";
             "hash" = "sha512-1f0eAW3loDftyDavvFq7o6AfAnJhW1bpCImVV/QAp3FYw75MYDcr9x+3l3Bou7wV0/Iq4oyssixocE/82ZJBjg==";
         };
+        _XR1BRi1N = {
+            "id" = "XR1BRi1N";
+            "file" = "FermiumMixins-1.0.16.jar";
+            "hash" = "sha512-VxrfbKY4AyStIaKRoI5a4eNSeeswtaWny+OB++s1GZRMTVemCiiklpXLQqfhOLZ+FSBBM45UdVvYDJOncZxqAg==";
+        };
     in {
         "oqas988N" = _oqas988N;
         "FXsS3269" = _FXsS3269;
@@ -62,7 +67,8 @@ let
         "CUEhzdPh" = _CUEhzdPh;
         "QhfkSkqS" = _QhfkSkqS;
         "DTSkwk80" = _DTSkwk80;
-        "forge-1.12.2" = _DTSkwk80;
+        "XR1BRi1N" = _XR1BRi1N;
+        "forge-1.12.2" = _XR1BRi1N;
         "pkg-1.0.0" = _oqas988N;
         "pkg-1.0.1" = _FXsS3269;
         "pkg-1.0.2" = _6H4STwyt;
@@ -73,7 +79,8 @@ let
         "pkg-1.0.13" = _CUEhzdPh;
         "pkg-1.0.14" = _QhfkSkqS;
         "pkg-1.0.15" = _DTSkwk80;
-        "default" = _DTSkwk80;
+        "pkg-1.0.16" = _XR1BRi1N;
+        "default" = _XR1BRi1N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fermiummixins";

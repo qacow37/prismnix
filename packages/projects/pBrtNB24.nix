@@ -61,6 +61,11 @@ let
             "file" = "echovoids-2.0.3b-forge-1.20.1.jar";
             "hash" = "sha512-004ndE6/Yat7ymoI8ZTRZqyDTX1ed8zFu7HDd5LbM6JPdHuECkJ2GyqFrn619T4mlX5awgml/diuMSqCx9iiwQ==";
         };
+        _mwXC40n4 = {
+            "id" = "mwXC40n4";
+            "file" = "echovoids-2.0.3_beta-neoforge-1.21.1.jar";
+            "hash" = "sha512-Bkc3SxUGc/f5zifVP7rq6Qd9XdDuiDmHqM8riUj3N7uTu/4vZQNDqPRwSKf4Wc6K6uOQy3TXp3Xe4lO5+dv4uw==";
+        };
     in {
         "7VGynMBN" = _7VGynMBN;
         "l8cy3hJt" = _l8cy3hJt;
@@ -74,7 +79,9 @@ let
         "l5CfvPRu" = _l5CfvPRu;
         "Ds3p9bkR" = _Ds3p9bkR;
         "B7luDqgf" = _B7luDqgf;
+        "mwXC40n4" = _mwXC40n4;
         "forge-1.20.1" = _B7luDqgf;
+        "neoforge-1.21.1" = _mwXC40n4;
         "pkg-1.0.0" = _7VGynMBN;
         "pkg-1.0.1" = _l8cy3hJt;
         "pkg-1.1.0" = _yZcH2Y2s;
@@ -87,7 +94,8 @@ let
         "pkg-2.0.2" = _l5CfvPRu;
         "pkg-2.0.3a" = _Ds3p9bkR;
         "pkg-2.0.3b" = _B7luDqgf;
-        "default" = _B7luDqgf;
+        "pkg-2.0.3_beta" = _mwXC40n4;
+        "default" = _mwXC40n4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "echovoids";

@@ -111,6 +111,11 @@ let
             "file" = "ThirstWasReclaimed-1.21.1-3.0.7.jar";
             "hash" = "sha512-w6fEEKn6+rqw3iCctu8vhsXyXVPhXrGw6S4muI80+ztmBm7pbtLOZs91AMKomFq1OZBBit8RYTvb6PLRq5DGiA==";
         };
+        _r1xUhkod = {
+            "id" = "r1xUhkod";
+            "file" = "ThirstWasReclaimed-1.21.1-3.0.8.jar";
+            "hash" = "sha512-btpggPwD33PXEi+1caScvwVrTpvlGuPfEXu/mFs+AFINqDIkngM6uCGFa1uG55E2ERdtNKfc5qv/f3PSSr8Tig==";
+        };
     in {
         "ZIYXkwXW" = _ZIYXkwXW;
         "nApEFj0u" = _nApEFj0u;
@@ -134,7 +139,8 @@ let
         "Y7Tm4V7W" = _Y7Tm4V7W;
         "h9TgwNXX" = _h9TgwNXX;
         "iu10nUY0" = _iu10nUY0;
-        "neoforge-1.21.1" = _iu10nUY0;
+        "r1xUhkod" = _r1xUhkod;
+        "neoforge-1.21.1" = _r1xUhkod;
         "neoforge-26.1.2" = _h9TgwNXX;
         "forge-1.20.1" = _gnEJzQTu;
         "forge-1.19.2" = _VmvNC9Pc;
@@ -161,7 +167,8 @@ let
         "pkg-1.21.1-3.0.6" = _Y7Tm4V7W;
         "pkg-26.1.2-3.0.6" = _h9TgwNXX;
         "pkg-1.21.1-3.0.7" = _iu10nUY0;
-        "default" = _iu10nUY0;
+        "pkg-1.21.1-3.0.8" = _r1xUhkod;
+        "default" = _r1xUhkod;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thirst-was-reclaimed";

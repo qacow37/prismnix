@@ -46,6 +46,11 @@ let
             "file" = "Teamviewer-2.0-release+26.3.jar";
             "hash" = "sha512-H52BP0IPdJT3Q9a8TRT2FlvyEX2dB6Xl6gZzQc16Y3um86AwOYQnwPwjzmMRjxWF3on+DSFICmqBuog51CxEKg==";
         };
+        _2SSkVPdr = {
+            "id" = "2SSkVPdr";
+            "file" = "Teamviewer-2.0-release+26.4-sources.jar";
+            "hash" = "sha512-s7WDK+qLYazudHRub+qbb7OWeV/UvYtPUNKu/29WES4mG27MJFoKdwg6m4ngTLtiZfwJ4ATNYo4RTlky11X3IQ==";
+        };
     in {
         "bq1MK2kb" = _bq1MK2kb;
         "V4N7msPa" = _V4N7msPa;
@@ -56,6 +61,7 @@ let
         "Ke25PmSB" = _Ke25PmSB;
         "gOav5lnl" = _gOav5lnl;
         "Kx6SjCgw" = _Kx6SjCgw;
+        "2SSkVPdr" = _2SSkVPdr;
         "fabric-1.21.6" = _W8zY16TA;
         "fabric-1.21.7" = _W8zY16TA;
         "fabric-1.21.8" = _W8zY16TA;
@@ -65,6 +71,7 @@ let
         "fabric-26.1.2" = _Ke25PmSB;
         "fabric-26.2" = _gOav5lnl;
         "fabric-26.3" = _Kx6SjCgw;
+        "fabric-26.4" = _2SSkVPdr;
         "pkg-1.0-release+1.21.8" = _bq1MK2kb;
         "pkg-1.1-release+1.21.8" = _V4N7msPa;
         "pkg-1.2-release+1.21.8" = _Yqu4MgNp;
@@ -74,7 +81,8 @@ let
         "pkg-2.0-release+26.1" = _Ke25PmSB;
         "pkg-2.0-release+26.2" = _gOav5lnl;
         "pkg-2.0-release+26.3" = _Kx6SjCgw;
-        "default" = _Kx6SjCgw;
+        "pkg-2.0-release+26.4" = _2SSkVPdr;
+        "default" = _2SSkVPdr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "teamviewer";

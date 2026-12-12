@@ -51,6 +51,16 @@ let
             "file" = "tacz_eo-1.5.0+1.21.1-neoforge.jar";
             "hash" = "sha512-MMsCYydEJ0FjmzGvuvKYYcKzPBGlfQX5RqR+mwgTA1NbXzTD79FAYZV4tHBvAWtJWy6HYIHwYCz4ktbBvmptLQ==";
         };
+        _PfzgYgRb = {
+            "id" = "PfzgYgRb";
+            "file" = "tacz_eo-1.5.1+1.20.1-forge.jar";
+            "hash" = "sha512-MY/Gxon9/cHEGpS6fhlNJbtaUQii68ii6CytINRBJRGGyxXUWY5Fvl2ht5UNkIQxaaFYpRAQovwZjbcn45E87Q==";
+        };
+        _zL5NNEmE = {
+            "id" = "zL5NNEmE";
+            "file" = "tacz_eo-1.5.1+1.21.1-neoforge.jar";
+            "hash" = "sha512-Jbmg0n1PfzoEx2WRAx9CRcH8t8ry+SxpmS/LcTPLyM2N1bTDsmwZ9Qk/Bi3cp7jGK3jtEl2TIHxSjXEx0z4whw==";
+        };
     in {
         "2GSvs9bz" = _2GSvs9bz;
         "JtJWH7Mr" = _JtJWH7Mr;
@@ -62,8 +72,10 @@ let
         "7BFhuRWG" = _7BFhuRWG;
         "E5t6Dx4s" = _E5t6Dx4s;
         "EUb3k1P2" = _EUb3k1P2;
-        "forge-1.20.1" = _E5t6Dx4s;
-        "neoforge-1.21.1" = _EUb3k1P2;
+        "PfzgYgRb" = _PfzgYgRb;
+        "zL5NNEmE" = _zL5NNEmE;
+        "forge-1.20.1" = _PfzgYgRb;
+        "neoforge-1.21.1" = _zL5NNEmE;
         "pkg-1.0.4" = _2GSvs9bz;
         "pkg-1.0.5" = _JtJWH7Mr;
         "pkg-1.1.0" = _ILhzLEmy;
@@ -73,7 +85,9 @@ let
         "pkg-1.4.0+1.20.1-forge" = _7BFhuRWG;
         "pkg-1.5.0+1.20.1-forge" = _E5t6Dx4s;
         "pkg-1.5.0+1.21.1-neoforge" = _EUb3k1P2;
-        "default" = _EUb3k1P2;
+        "pkg-1.5.1+1.20.1-forge" = _PfzgYgRb;
+        "pkg-1.5.1+1.21.1-neoforge" = _zL5NNEmE;
+        "default" = _zL5NNEmE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "taczeo";

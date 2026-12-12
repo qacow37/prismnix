@@ -526,6 +526,16 @@ let
             "file" = "PrickleMC-neoforge-MC26.3-26.3.0.2.jar";
             "hash" = "sha512-iuldF5zlykPNC0S0rUxS1gCBk7xTkTgHdnpgleCwOX3Ln460VWNRUftypScWFMso8C/EY7fjfd0qnxYY00loYg==";
         };
+        _JfuZZbET = {
+            "id" = "JfuZZbET";
+            "file" = "PrickleMC-fabric-MC26.4-26.4.0.1.jar";
+            "hash" = "sha512-zqyEib7VSuIsEFukizOlADzxEAFpfh0FcxpO0PDlWPtVDIvMnigma8SrYfddR5wEyjhK01kEnXghmvO0Ulf4rA==";
+        };
+        _D0Hfyaz5 = {
+            "id" = "D0Hfyaz5";
+            "file" = "PrickleMC-neoforge-MC26.4-26.4.0.1.jar";
+            "hash" = "sha512-imPIAQvK2MWGddILivG51OQ93/ljKWplH0VHYEfrCNO2KWWpWzxR1soUaCUX/QCLLQCI/SYpFQDgjPrWMOZHlA==";
+        };
     in {
         "wa4144eQ" = _wa4144eQ;
         "QN71wzDR" = _QN71wzDR;
@@ -632,6 +642,8 @@ let
         "XdvtdRYJ" = _XdvtdRYJ;
         "aPdekuq6" = _aPdekuq6;
         "DeR1vFsN" = _DeR1vFsN;
+        "JfuZZbET" = _JfuZZbET;
+        "D0Hfyaz5" = _D0Hfyaz5;
         "fabric-1.21" = _FmTbvivp;
         "fabric-1.21.1" = _Ef7P6Rb7;
         "fabric-1.21.2" = _zb9UvElw;
@@ -649,6 +661,7 @@ let
         "fabric-26.1.2" = _Sr3cVd3n;
         "fabric-26.2" = _XdvtdRYJ;
         "fabric-26.3" = _aPdekuq6;
+        "fabric-26.4" = _JfuZZbET;
         "forge-1.21" = _KzvMibIm;
         "forge-1.21.1" = _jJsVYjnQ;
         "quilt-1.21" = _FmTbvivp;
@@ -680,6 +693,7 @@ let
         "neoforge-26.1.2" = _FzfKD3xX;
         "neoforge-26.2" = _txRctW4d;
         "neoforge-26.3" = _DeR1vFsN;
+        "neoforge-26.4" = _D0Hfyaz5;
         "pkg-21.0.1" = _QN71wzDR;
         "pkg-21.0.3" = _w6vhofa4;
         "pkg-21.0.5" = _1BQoGgdg;
@@ -725,7 +739,8 @@ let
         "pkg-26.1.2.6" = _Sr3cVd3n;
         "pkg-26.2.0.3" = _XdvtdRYJ;
         "pkg-26.3.0.2" = _DeR1vFsN;
-        "default" = _DeR1vFsN;
+        "pkg-26.4.0.1" = _D0Hfyaz5;
+        "default" = _D0Hfyaz5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "prickle";

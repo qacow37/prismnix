@@ -121,6 +121,16 @@ let
             "file" = "crafting_on_a_stick-fabric-26.3-1.0.jar";
             "hash" = "sha512-m8ha71+S90nuqsDmLyucT9jvF/vCHF72kGd4s2sTXqgjXXEvowpWseQBYIWAb9v4DyHAYUj2KKiobyZrRoIVVg==";
         };
+        _rDBkF0x1 = {
+            "id" = "rDBkF0x1";
+            "file" = "crafting_on_a_stick-neoforge-26.4-1.0.jar";
+            "hash" = "sha512-AJ8TTz9LPmWHoSP8upvpB7e5f50sAHwvcG2w9D1vvEXqvXWpEcDw3Ns3LXWGacmhDnhdxwMx2VCvgmH/UWP1hg==";
+        };
+        _xdfhYyjj = {
+            "id" = "xdfhYyjj";
+            "file" = "crafting_on_a_stick-fabric-26.4-1.0.jar";
+            "hash" = "sha512-Xl6My3cxBMmSJ7nKrPNpctmFmss2W4AFJPMTh0bcGYVH6g70KTMd6tGsjOPzh94/DaoIcYJtJux8O6C8hB6RSg==";
+        };
     in {
         "Y8lScn2B" = _Y8lScn2B;
         "toyPJQDb" = _toyPJQDb;
@@ -146,6 +156,8 @@ let
         "834gh6zx" = _834gh6zx;
         "OzpWqkpM" = _OzpWqkpM;
         "s8hLiLT2" = _s8hLiLT2;
+        "rDBkF0x1" = _rDBkF0x1;
+        "xdfhYyjj" = _xdfhYyjj;
         "forge-1.16.5" = _Y8lScn2B;
         "forge-1.18" = _toyPJQDb;
         "forge-1.18.1" = _toyPJQDb;
@@ -174,11 +186,13 @@ let
         "neoforge-26.1.2" = _fPpwvoHK;
         "neoforge-26.2" = _3wWN9mOd;
         "neoforge-26.3" = _OzpWqkpM;
+        "neoforge-26.4" = _rDBkF0x1;
         "fabric-26.1" = _lIoAbael;
         "fabric-26.1.1" = _lIoAbael;
         "fabric-26.1.2" = _lIoAbael;
         "fabric-26.2" = _834gh6zx;
         "fabric-26.3" = _s8hLiLT2;
+        "fabric-26.4" = _xdfhYyjj;
         "pkg-1.1.0" = _Y8lScn2B;
         "pkg-1.1.1" = _toyPJQDb;
         "pkg-1.1.2" = _UBt6tlvM;
@@ -198,7 +212,8 @@ let
         "pkg-1.21.0.6" = _qDVmBLqp;
         "pkg-26.2-1.1" = _834gh6zx;
         "pkg-26.3-1.0" = _s8hLiLT2;
-        "default" = _s8hLiLT2;
+        "pkg-26.4-1.0" = _xdfhYyjj;
+        "default" = _xdfhYyjj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crafting-on-a-stick";

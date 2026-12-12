@@ -116,6 +116,11 @@ let
             "file" = "experiencebottler-26.3+build.1.jar";
             "hash" = "sha512-V34dZ/d2RNFIAbo5f7YnUbBgf1tybdyphlsz5HHRwaCrbDSOonUkhmtgUxemy6inEMOvBWQsGBd86t8MwgHmKw==";
         };
+        _yGS8V6nx = {
+            "id" = "yGS8V6nx";
+            "file" = "experiencebottler-26.4+build.1.jar";
+            "hash" = "sha512-chJBMmylQiuGb2NdW4bQjkgMViCFjCInCeigqSci1naJshKYZP704Wn4YmPY/JjVova9tYHtiIaqOzrnIZGx3A==";
+        };
     in {
         "vlTSH2z1" = _vlTSH2z1;
         "R1MSvTBa" = _R1MSvTBa;
@@ -140,6 +145,7 @@ let
         "q0wnITR8" = _q0wnITR8;
         "rTt5H4KP" = _rTt5H4KP;
         "rNR7dlYE" = _rNR7dlYE;
+        "yGS8V6nx" = _yGS8V6nx;
         "fabric-1.17.1" = _tBxQCxAB;
         "fabric-1.18" = _tcDqwV7Q;
         "fabric-1.18.1" = _WmIjizWr;
@@ -158,6 +164,7 @@ let
         "fabric-26.1" = _q0wnITR8;
         "fabric-26.2" = _rTt5H4KP;
         "fabric-26.3" = _rNR7dlYE;
+        "fabric-26.4" = _yGS8V6nx;
         "pkg-1.17.1-1" = _vlTSH2z1;
         "pkg-1.17.1-2" = _R1MSvTBa;
         "pkg-1.17.1-3" = _ql1pKncE;
@@ -181,7 +188,8 @@ let
         "pkg-26.1+build.1" = _q0wnITR8;
         "pkg-26.2+build.1" = _rTt5H4KP;
         "pkg-26.3+build.1" = _rNR7dlYE;
-        "default" = _rNR7dlYE;
+        "pkg-26.4+build.1" = _yGS8V6nx;
+        "default" = _yGS8V6nx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "experience-bottler";

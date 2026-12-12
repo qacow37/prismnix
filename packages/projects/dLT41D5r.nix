@@ -136,6 +136,26 @@ let
             "file" = "craftcorelib-neoforge-26.4-1.1.2.jar";
             "hash" = "sha512-LSFKiJy7ebAKXl6ZVl7MNo7Uzsw+HNP3w30AC+dIV8sGn8dophPFpeHH7spveD64swmJhW/ZAjriVanYPgpUbA==";
         };
+        _OrjCRapl = {
+            "id" = "OrjCRapl";
+            "file" = "craftcorelib-fabric-26.4-1.1.3.jar";
+            "hash" = "sha512-1FnFhyJW1ZoBhd2uv3CurKbxTf6Do1/41qq8IpL5rNx4seMISU0ichOJgWIZyNvNAREe1gYT+42bg29RMpaA/Q==";
+        };
+        _sTrvvpys = {
+            "id" = "sTrvvpys";
+            "file" = "craftcorelib-neoforge-26.4-1.1.3.jar";
+            "hash" = "sha512-bbE65v1UGMiANaG0QPp2BsK+bX36Wk7f0hZohPOYxTKqPOXF00ZVjVivwp1HDX+WnM6dcncIg2O5pxBNLDuUiw==";
+        };
+        _YGMqo90z = {
+            "id" = "YGMqo90z";
+            "file" = "craftcorelib-fabric-26.4-1.1.3.1.jar";
+            "hash" = "sha512-O4zUWXGxO7bGKGDk66dWARZX9BZxNc1wZqWXToCO25cVCvQ7l3kLEgvscvVM1OKYToBYw6AiqZag7Tq54gyecw==";
+        };
+        _FLrSWLX4 = {
+            "id" = "FLrSWLX4";
+            "file" = "craftcorelib-neoforge-26.4-1.1.3.1.jar";
+            "hash" = "sha512-6E0CIbIvqZvAoRppb8tnqSTCBQp4wD8pIHMhjAuGpsoUQl58SH2+YPZ+Gc7/dpWLtXXHziM77eaQQabz44fKSQ==";
+        };
     in {
         "bLaeKyju" = _bLaeKyju;
         "lxoD2FjY" = _lxoD2FjY;
@@ -164,16 +184,20 @@ let
         "66YVjbuB" = _66YVjbuB;
         "fLMF2w0M" = _fLMF2w0M;
         "d8Ppnbad" = _d8Ppnbad;
+        "OrjCRapl" = _OrjCRapl;
+        "sTrvvpys" = _sTrvvpys;
+        "YGMqo90z" = _YGMqo90z;
+        "FLrSWLX4" = _FLrSWLX4;
         "neoforge-1.21.1" = _66YVjbuB;
         "neoforge-26.1.2" = _ptKRzapP;
         "neoforge-26.2" = _Shp4x2WN;
         "neoforge-26.3" = _tVCE1QKW;
-        "neoforge-26.4" = _d8Ppnbad;
+        "neoforge-26.4" = _FLrSWLX4;
         "fabric-1.21.1" = _JUk8ePG4;
         "fabric-26.1.2" = _IxFkvZj1;
         "fabric-26.2" = _DkzSKjAy;
         "fabric-26.3" = _pXaTxD7s;
-        "fabric-26.4" = _fLMF2w0M;
+        "fabric-26.4" = _YGMqo90z;
         "pkg-1.0" = _lxoD2FjY;
         "pkg-1.1.0" = _iOx9KSWW;
         "pkg-1.1.1" = _cqRWpBlp;
@@ -182,7 +206,11 @@ let
         "pkg-1.1.2.1" = _DkzSKjAy;
         "pkg-1.1.2+fabric" = _fLMF2w0M;
         "pkg-1.1.2+neoforge" = _d8Ppnbad;
-        "default" = _d8Ppnbad;
+        "pkg-1.1.3+fabric" = _OrjCRapl;
+        "pkg-1.1.3+neoforge" = _sTrvvpys;
+        "pkg-1.1.3.1+fabric" = _YGMqo90z;
+        "pkg-1.1.3.1+neoforge" = _FLrSWLX4;
+        "default" = _FLrSWLX4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftcorelib";

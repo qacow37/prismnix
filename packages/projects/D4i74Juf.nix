@@ -181,6 +181,36 @@ let
             "file" = "OneHitTreeChopper-Quilt-3.0.2.jar";
             "hash" = "sha512-z4C9MHFXbAiuEFTrUKLFh1/SI6RpweHj+ZWAZxE+GEcsRZKeepuzR5RVYvEZlXNmFcGg1F6iSoBlkKhngScvcA==";
         };
+        _dJQYqq91 = {
+            "id" = "dJQYqq91";
+            "file" = "OneHitTreeChopper-NeoForge-26.4-2.1.0.jar";
+            "hash" = "sha512-0u2wXMkNFcNm/CXYJ7s1W5Vk0SLvEP9TbC4waYhdUGiT43/AHZa2Qkyz/umnvwLTgEN5dpkcwY80RqGUuH8fcg==";
+        };
+        _TJwhmZgn = {
+            "id" = "TJwhmZgn";
+            "file" = "OneHitTreeChopper-Fabric-26.4-3.1.0.jar";
+            "hash" = "sha512-CYnwQXZeWzFIX/i+uJbh0FOukf1XJAGCS7zd1is43g8rqlfQq0zJrOVIRcg2nozEhXM2ntTc+AIQLp+DjZPKgQ==";
+        };
+        _SfmLp3xw = {
+            "id" = "SfmLp3xw";
+            "file" = "OneHitTreeChopper-Quilt-26.3-3.0.2.jar";
+            "hash" = "sha512-yeq5VTw7bsbOMUKYPPp6vq2MXEKFByeGPHrgB79yqJFZCBDzThvO/ad2RWssbwT3ppaT1edT1380uCHaHkNtFw==";
+        };
+        _13L4hivq = {
+            "id" = "13L4hivq";
+            "file" = "OneHitTreeChopper-Quilt-26.4-3.1.0.jar";
+            "hash" = "sha512-/ZngkBUoHAWpOUsp7oRLUd1M5mSN6buMUI3J1VXF5DAWK2FTVFvj5s17nv9zWLqX0EOd9fyPgQrlnVULaeIM6w==";
+        };
+        _ZLQOYXYF = {
+            "id" = "ZLQOYXYF";
+            "file" = "OneHitTreeChopper-NeoForge-26.3-2.0.15.jar";
+            "hash" = "sha512-r7yp+iaK2cEpwn48KzAtWa4ENLqb8wkY8j1Tf7vjDQvEQ2ut6SR5mfuBDOkQAM2CZ/ON8OExJrnOKrJ/mQaU+w==";
+        };
+        _1cLoPbrf = {
+            "id" = "1cLoPbrf";
+            "file" = "OneHitTreeChopper-Fabric-26.3-3.0.1.jar";
+            "hash" = "sha512-dDntJGPIPhjc+PqaBv2skkzR9JTZPI9FUw/IxCYNHH+IsmvZWCE3aK/Hi+3fKXHpgiMNu04I7ukue/TaaJ+YXg==";
+        };
     in {
         "wwe3aH9d" = _wwe3aH9d;
         "NwjNoX3P" = _NwjNoX3P;
@@ -218,6 +248,12 @@ let
         "hZzZIxnN" = _hZzZIxnN;
         "EegXSgLg" = _EegXSgLg;
         "jSPAA8nD" = _jSPAA8nD;
+        "dJQYqq91" = _dJQYqq91;
+        "TJwhmZgn" = _TJwhmZgn;
+        "SfmLp3xw" = _SfmLp3xw;
+        "13L4hivq" = _13L4hivq;
+        "ZLQOYXYF" = _ZLQOYXYF;
+        "1cLoPbrf" = _1cLoPbrf;
         "fabric-1.20.1" = _wwe3aH9d;
         "fabric-1.20.2" = _NwjNoX3P;
         "fabric-1.20.3" = _HFLaWHRW;
@@ -240,7 +276,8 @@ let
         "fabric-26.1.1" = _jSPAA8nD;
         "fabric-26.1.2" = _jSPAA8nD;
         "fabric-26.2" = _jSPAA8nD;
-        "fabric-26.3" = _jSPAA8nD;
+        "fabric-26.3" = _1cLoPbrf;
+        "fabric-26.4" = _TJwhmZgn;
         "forge-1.20.1" = _AMIJOYk3;
         "forge-1.20.2" = _aHzNL1ea;
         "neoforge-1.20.3" = _7FO5xwq0;
@@ -261,7 +298,8 @@ let
         "neoforge-1.21.11" = _Y5F9ZavN;
         "neoforge-26.1.2" = _mZfPQJXv;
         "neoforge-26.2" = _R7U9u45R;
-        "neoforge-26.3" = _WKATNWdu;
+        "neoforge-26.3" = _ZLQOYXYF;
+        "neoforge-26.4" = _dJQYqq91;
         "paper-1.8" = _aI4iUT9U;
         "paper-1.8.1" = _aI4iUT9U;
         "paper-1.8.2" = _aI4iUT9U;
@@ -605,7 +643,8 @@ let
         "quilt-26.1.1" = _jSPAA8nD;
         "quilt-26.1.2" = _jSPAA8nD;
         "quilt-26.2" = _jSPAA8nD;
-        "quilt-26.3" = _jSPAA8nD;
+        "quilt-26.3" = _SfmLp3xw;
+        "quilt-26.4" = _13L4hivq;
         "pkg-Fabric-1.0.0" = _wwe3aH9d;
         "pkg-Fabric-1.1.0" = _NwjNoX3P;
         "pkg-Fabric-1.2.0" = _HFLaWHRW;
@@ -613,7 +652,7 @@ let
         "pkg-Fabric-1.4.0" = _X7lRlXee;
         "pkg-Fabric-1.5.0" = _RMmw5aQU;
         "pkg-Fabric-2.0.0" = _TL92rEO4;
-        "pkg-2.1.0" = _WywPPA13;
+        "pkg-2.1.0" = _dJQYqq91;
         "pkg-2.4.0" = _JOX7bY2q;
         "pkg-3.0.0" = _POXkj4Nr;
         "pkg-1.0.0" = _jSPAA8nD;
@@ -637,10 +676,12 @@ let
         "pkg-2.0.12" = _mZfPQJXv;
         "pkg-2.0.13" = _j2ZEvyKa;
         "pkg-2.0.14" = _R7U9u45R;
-        "pkg-2.0.15" = _WKATNWdu;
-        "pkg-3.0.1" = _hZzZIxnN;
+        "pkg-2.0.15" = _ZLQOYXYF;
+        "pkg-3.0.1" = _1cLoPbrf;
         "pkg-1.1.0" = _EegXSgLg;
-        "default" = _jSPAA8nD;
+        "pkg-3.1.0" = _13L4hivq;
+        "pkg-3.0.2" = _SfmLp3xw;
+        "default" = _1cLoPbrf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "onehittreechopper";

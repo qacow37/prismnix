@@ -426,6 +426,36 @@ let
             "file" = "Tick Sync-2.1.1.jar";
             "hash" = "sha512-KoQu2zT43VzCBuseHBKKhahsGTezj/wmAtdXJynrPniiCmoG9ks0hDHoIEiZhHgDnWUJsWFqqP9lPLUmAPin1w==";
         };
+        _sxZzbUmF = {
+            "id" = "sxZzbUmF";
+            "file" = "Tick Sync-2.1.1.jar";
+            "hash" = "sha512-kUJZ8lpPQjC1nSt5c7VttPa1PySB+A2mQN7DiGJUgVCP7j7HVCZpjVME0R9AYkxeYdpRMxb+xRw/o28AgYsCqw==";
+        };
+        _5SaT6igy = {
+            "id" = "5SaT6igy";
+            "file" = "Tick Sync-2.1.2.jar";
+            "hash" = "sha512-0aTIV8vl/pq60zOgRbspsr3lO5G4YpQOd4cpePfJT59Atoiw1LjSQG+fODCx1yFlIs0918EA8a9DEJqNPg0tIg==";
+        };
+        _cXoSSB2m = {
+            "id" = "cXoSSB2m";
+            "file" = "Tick Sync-2.1.3.jar";
+            "hash" = "sha512-1Sn8260hFUWmjsZ4QdBNI/geUOLbRZY/GwNcUm5ZH1Xa87Bkb5+eg7yi/9nojqTB7Vl3V4MjS8Ov6feYfbkY6g==";
+        };
+        _Ji76mrHX = {
+            "id" = "Ji76mrHX";
+            "file" = "Tick Sync-2.1.4.jar";
+            "hash" = "sha512-v6f1bgfgL2Y/fti+nRJg7wXRW/0+61n4PY5D9hXjUMq2HqxV7ylkRJxDDNIkj5HQ05QOFzjD8MhaBvEu8ace5Q==";
+        };
+        _Mr3KUWj5 = {
+            "id" = "Mr3KUWj5";
+            "file" = "Tick Sync-2.2.0.jar";
+            "hash" = "sha512-ZLI0ufR1X1ys2H6KFVx7Q767Os+RFMvtPP0q0F/nc2ooWHyABpYzVI44vOhVM4JLVjFHleXO2nW5SuEWubjZNQ==";
+        };
+        _AZf2KONs = {
+            "id" = "AZf2KONs";
+            "file" = "Tick Sync-2.2.1.jar";
+            "hash" = "sha512-h9dJdvG5XDhp09Cp+bcUHPkCZ9M6KB+VUaU8X9EkargV9rrMuiErrFoNol2yBKjWJNNp6vJe4yHleD7Di7Nhjg==";
+        };
     in {
         "eSneX6Lb" = _eSneX6Lb;
         "7modZMfd" = _7modZMfd;
@@ -512,24 +542,30 @@ let
         "VfAziWzp" = _VfAziWzp;
         "qsJm82KO" = _qsJm82KO;
         "4khoK1Mm" = _4khoK1Mm;
-        "fabric-1.21.4" = _4khoK1Mm;
-        "fabric-1.21.5" = _4khoK1Mm;
-        "fabric-1.21.6" = _4khoK1Mm;
-        "fabric-1.21.7" = _4khoK1Mm;
-        "fabric-1.21.8" = _4khoK1Mm;
-        "fabric-1.21.9" = _4khoK1Mm;
-        "fabric-1.21.10" = _4khoK1Mm;
-        "fabric-1.21.11" = _4khoK1Mm;
-        "fabric-1.21.2" = _4khoK1Mm;
-        "fabric-1.21.3" = _4khoK1Mm;
-        "fabric-1.21.1" = _4khoK1Mm;
-        "fabric-26.2" = _4khoK1Mm;
-        "fabric-26.1" = _4khoK1Mm;
-        "fabric-26.1.1" = _4khoK1Mm;
-        "fabric-26.1.2" = _4khoK1Mm;
-        "fabric-26.3" = _4khoK1Mm;
-        "fabric-26.4" = _4khoK1Mm;
-        "fabric-1.21" = _4khoK1Mm;
+        "sxZzbUmF" = _sxZzbUmF;
+        "5SaT6igy" = _5SaT6igy;
+        "cXoSSB2m" = _cXoSSB2m;
+        "Ji76mrHX" = _Ji76mrHX;
+        "Mr3KUWj5" = _Mr3KUWj5;
+        "AZf2KONs" = _AZf2KONs;
+        "fabric-1.21.4" = _AZf2KONs;
+        "fabric-1.21.5" = _AZf2KONs;
+        "fabric-1.21.6" = _AZf2KONs;
+        "fabric-1.21.7" = _AZf2KONs;
+        "fabric-1.21.8" = _AZf2KONs;
+        "fabric-1.21.9" = _AZf2KONs;
+        "fabric-1.21.10" = _AZf2KONs;
+        "fabric-1.21.11" = _AZf2KONs;
+        "fabric-1.21.2" = _AZf2KONs;
+        "fabric-1.21.3" = _AZf2KONs;
+        "fabric-1.21.1" = _AZf2KONs;
+        "fabric-26.2" = _AZf2KONs;
+        "fabric-26.1" = _AZf2KONs;
+        "fabric-26.1.1" = _AZf2KONs;
+        "fabric-26.1.2" = _AZf2KONs;
+        "fabric-26.3" = _AZf2KONs;
+        "fabric-26.4" = _AZf2KONs;
+        "fabric-1.21" = _AZf2KONs;
         "pkg-1.0.3" = _7modZMfd;
         "pkg-1.0.4" = _SzdS72bL;
         "pkg-1.0.5" = _WCGllkqH;
@@ -557,8 +593,13 @@ let
         "pkg-2.0.1-beta" = _ehK0KVnv;
         "pkg-2.0.2-beta" = _VfAziWzp;
         "pkg-2.1.0" = _qsJm82KO;
-        "pkg-2.1.1" = _4khoK1Mm;
-        "default" = _4khoK1Mm;
+        "pkg-2.1.1" = _sxZzbUmF;
+        "pkg-2.1.2" = _5SaT6igy;
+        "pkg-2.1.3" = _cXoSSB2m;
+        "pkg-2.1.4" = _Ji76mrHX;
+        "pkg-2.2.0" = _Mr3KUWj5;
+        "pkg-2.2.1" = _AZf2KONs;
+        "default" = _AZf2KONs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tick-sync";

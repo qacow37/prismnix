@@ -571,6 +571,26 @@ let
             "file" = "ponderer-1.21.1-fabric-1.12.1.jar";
             "hash" = "sha512-Pgl6WP/JYtD7rM16jvSaFLCWDMlcuX2z0pg1ur8Wc98eSCp03V0Yk6Lmp0MhwdRJedKsUhB8bbXs2sbtDTyjtA==";
         };
+        _oFsQX1Af = {
+            "id" = "oFsQX1Af";
+            "file" = "ponderer-1.21.1-fabric-1.12.2.jar";
+            "hash" = "sha512-GZPjjBhnTLPo8XBo/usZjp2ukwllw6hhrb6gSej2ViYiFu5dwK2XElhqfcWdtoSJMdxdAH9sJiL7esQrbWXODA==";
+        };
+        _jYQaXhuY = {
+            "id" = "jYQaXhuY";
+            "file" = "ponderer-1.21.1-neoforge-1.12.2.jar";
+            "hash" = "sha512-5Y9/hMrYkcTBpzwUYcNr8PLKYGngHddCxZgpyT3qw4nhyLsiAz8o4JfuIyJoA8ZNEZ2QZVaFmJR3nRdRXu8qMw==";
+        };
+        _7ruBoDjP = {
+            "id" = "7ruBoDjP";
+            "file" = "ponderer-1.21.1-neoforge-1.12.3.jar";
+            "hash" = "sha512-bZL9vK/GTI8tpStWoc/CSbXvPCALTnLotIyRfJusjggb+5m7YSodPMFKCmWLzEnddymk9myi5UIPaia605xhAQ==";
+        };
+        _rY4X8Vup = {
+            "id" = "rY4X8Vup";
+            "file" = "ponderer-1.21.1-fabric-1.12.3.jar";
+            "hash" = "sha512-RkXW1HZdF+OcOqG64cC492MBwb/PSutZxwLY2EzB/jnMDvlApc3SYYzxnaWRvkzWgudF7IKZWpkfQxX6DXOXqw==";
+        };
     in {
         "F87iKeTi" = _F87iKeTi;
         "KwGlLjL7" = _KwGlLjL7;
@@ -686,10 +706,14 @@ let
         "nIMhePBz" = _nIMhePBz;
         "Ab5Sq3Vo" = _Ab5Sq3Vo;
         "fcxuIfLQ" = _fcxuIfLQ;
-        "neoforge-1.21.1" = _nIMhePBz;
+        "oFsQX1Af" = _oFsQX1Af;
+        "jYQaXhuY" = _jYQaXhuY;
+        "7ruBoDjP" = _7ruBoDjP;
+        "rY4X8Vup" = _rY4X8Vup;
+        "neoforge-1.21.1" = _7ruBoDjP;
         "forge-1.20.1" = _uTS55Mx3;
         "fabric-1.20.1" = _ElxBKTXf;
-        "fabric-1.21.1" = _fcxuIfLQ;
+        "fabric-1.21.1" = _rY4X8Vup;
         "minecraft-1.20.1" = _eAnONipp;
         "minecraft-1.21.1" = _eAnONipp;
         "pkg-1.0.0" = _eAnONipp;
@@ -738,7 +762,9 @@ let
         "pkg-lib-0.1.2-1.21.1-neoforge" = _7K48osQe;
         "pkg-1.12.1" = _fcxuIfLQ;
         "pkg-lib-0.1.2-1.21.1-fabric" = _Ab5Sq3Vo;
-        "default" = _fcxuIfLQ;
+        "pkg-1.12.2" = _jYQaXhuY;
+        "pkg-1.12.3" = _rY4X8Vup;
+        "default" = _rY4X8Vup;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-ponderer";

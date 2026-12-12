@@ -121,6 +121,11 @@ let
             "file" = "itempeek-mc26.3-1.2.1.jar";
             "hash" = "sha512-1kIlyrBt1P82nXvny5ngsY3jCivyebnXV0SA908MGa1kWPmcwc4eerU5GMz4UAGBnM3Hm/ZfPYQI7VVuN3KTsQ==";
         };
+        _tWIBEkfw = {
+            "id" = "tWIBEkfw";
+            "file" = "itempeek-mc26.4-1.2.1.jar";
+            "hash" = "sha512-drCG0uD+Z1bte6V09haz7guS53rxY+PkhmQ84kx8YTIY1TVA/zRE2hqJ0u7OeHh0ap3UPw1bC/jx9aUnWQyMQQ==";
+        };
     in {
         "osXkhXNL" = _osXkhXNL;
         "XgUD5MBN" = _XgUD5MBN;
@@ -146,12 +151,14 @@ let
         "n1TMdddt" = _n1TMdddt;
         "dsrVw4u1" = _dsrVw4u1;
         "lWtyrvoP" = _lWtyrvoP;
+        "tWIBEkfw" = _tWIBEkfw;
         "neoforge-1.21.1" = _nyl7wrF7;
         "neoforge-1.21.5" = _fl3ZlBeR;
         "neoforge-1.21.11" = _T4LKKSB8;
         "neoforge-26.1.2" = _n1TMdddt;
         "neoforge-26.2" = _dsrVw4u1;
         "neoforge-26.3" = _lWtyrvoP;
+        "neoforge-26.4" = _tWIBEkfw;
         "forge-1.20.1" = _MxjVd6ct;
         "pkg-1.0.0" = _XgUD5MBN;
         "pkg-1.0.1" = _mwzfszIa;
@@ -159,8 +166,8 @@ let
         "pkg-1.1.2" = _rPFlLVe5;
         "pkg-1.1.3" = _rV4rPeGd;
         "pkg-1.2.0" = _aQNvNjxC;
-        "pkg-1.2.1" = _lWtyrvoP;
-        "default" = _lWtyrvoP;
+        "pkg-1.2.1" = _tWIBEkfw;
+        "default" = _tWIBEkfw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "itempeek";

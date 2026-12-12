@@ -231,6 +231,11 @@ let
             "file" = "JustAnEndAnchor-1.2+26.3-forge.jar";
             "hash" = "sha512-Fc+wt0ko/FFFjLBHwcG1L7YTDdqL41oxd7Ef0pdKPx38au4+0JZmCTgH+2kl2HRJOmADPxYXzFpRdJn966IszQ==";
         };
+        _DBdtE7RA = {
+            "id" = "DBdtE7RA";
+            "file" = "JustAnEndAnchor-1.2+26.4-forge.jar";
+            "hash" = "sha512-LaclvWZs3Z6g+/OjQbH8GyXdnFaPSG30inJ2U25TsRMaHcQrXsT7bUOgZGUkTQXQeFbRjaKYKHQa0OAoA4UX5g==";
+        };
     in {
         "88E7RsIl" = _88E7RsIl;
         "gtlNl1Al" = _gtlNl1Al;
@@ -278,6 +283,7 @@ let
         "j2sUH6cR" = _j2sUH6cR;
         "5C17IaBZ" = _5C17IaBZ;
         "EsqHaHiZ" = _EsqHaHiZ;
+        "DBdtE7RA" = _DBdtE7RA;
         "fabric-1.17" = _88E7RsIl;
         "fabric-1.17.1" = _88E7RsIl;
         "fabric-1.18" = _gtlNl1Al;
@@ -331,6 +337,7 @@ let
         "forge-1.20.6" = _gDVvNO58;
         "forge-1.18.2" = _5C17IaBZ;
         "forge-26.3" = _EsqHaHiZ;
+        "forge-26.4" = _DBdtE7RA;
         "pkg-1.0.2" = _9nsAaXTK;
         "pkg-1.1" = _Zbr4gPp7;
         "pkg-1.2+26.4-neoforge" = _kdpc2KA7;
@@ -373,7 +380,8 @@ let
         "pkg-1.2+26.4-fabric" = _j2sUH6cR;
         "pkg-1.2+1.18.2-forge" = _5C17IaBZ;
         "pkg-1.2+26.3-forge" = _EsqHaHiZ;
-        "default" = _EsqHaHiZ;
+        "pkg-1.2+26.4-forge" = _DBdtE7RA;
+        "default" = _DBdtE7RA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-an-end-anchor";

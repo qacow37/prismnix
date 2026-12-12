@@ -1686,6 +1686,11 @@ let
             "file" = "malilib-fabric-26.3-0.30.3.jar";
             "hash" = "sha512-De9xZLMRAd+AABHFeiyXqP2Gx1dUO2CInWiuJvKHGLph1gUNM5d3hLuo3TnVwSlCcoImUti6qctyp6pNgNA3Ag==";
         };
+        _gWgYWYFw = {
+            "id" = "gWgYWYFw";
+            "file" = "malilib-fabric-26.4-0.31.0.jar";
+            "hash" = "sha512-yCDExeNP0j89Xem0MK+dyCMY+/oiL+93PliPSPtPHrVT9sqP6WP9IaNSlCPWC1LQaPoeVvcwiu0zVGG4ion1gw==";
+        };
     in {
         "xpR792B4" = _xpR792B4;
         "JOreljE2" = _JOreljE2;
@@ -2024,6 +2029,7 @@ let
         "DbwDFxI9" = _DbwDFxI9;
         "BnTeF91q" = _BnTeF91q;
         "231JjEDd" = _231JjEDd;
+        "gWgYWYFw" = _gWgYWYFw;
         "liteloader-1.12" = _BU2oeYjc;
         "liteloader-1.12.2" = _3zGlToR7;
         "liteloader-1.12.1" = _SjGToM73;
@@ -2116,6 +2122,7 @@ let
         "fabric-26.1.2" = _DbwDFxI9;
         "fabric-26.2" = _BnTeF91q;
         "fabric-26.3" = _231JjEDd;
+        "fabric-26.4" = _gWgYWYFw;
         "forge-1.12.2" = _6PDV12GO;
         "forge-1.14.4" = _nVIcj6u9;
         "forge-1.15.2" = _AXxe1CWD;
@@ -2348,7 +2355,8 @@ let
         "pkg-0.28.13" = _DbwDFxI9;
         "pkg-0.29.7" = _BnTeF91q;
         "pkg-0.30.3" = _231JjEDd;
-        "default" = _231JjEDd;
+        "pkg-0.31.0" = _gWgYWYFw;
+        "default" = _gWgYWYFw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "malilib";

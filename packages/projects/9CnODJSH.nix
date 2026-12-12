@@ -166,6 +166,11 @@ let
             "file" = "coloredslime-1.13.0+mc26.3.jar";
             "hash" = "sha512-fhhrd8fjASi36h6VuNn7IeWl2TfelBL7gMdAPjb4wwx98pHnlY9r2P2sBwAkhzJ3kxB1yMq5b/c20rrJ/0De7g==";
         };
+        _LezSaHJb = {
+            "id" = "LezSaHJb";
+            "file" = "coloredslime-1.14.0+mc26.4.jar";
+            "hash" = "sha512-TQOm/MZy/TOtX4Pj1yc7/93OgrJimi1Z2Zn1Z5tvqSLzSYH8jq1mcps1Y/ylfaIF4d1EB3R1mnU5qrnFusUw2Q==";
+        };
     in {
         "zXKzxYln" = _zXKzxYln;
         "muAGIDyt" = _muAGIDyt;
@@ -200,6 +205,7 @@ let
         "Ksb2IsL8" = _Ksb2IsL8;
         "UGqPAq4q" = _UGqPAq4q;
         "HBaLdWCn" = _HBaLdWCn;
+        "LezSaHJb" = _LezSaHJb;
         "fabric-1.16.1" = _zXKzxYln;
         "fabric-1.16.2" = _zXKzxYln;
         "fabric-1.16.3" = _zXKzxYln;
@@ -237,6 +243,7 @@ let
         "fabric-26.1.2" = _UGqPAq4q;
         "fabric-26.2" = _UGqPAq4q;
         "fabric-26.3" = _HBaLdWCn;
+        "fabric-26.4" = _LezSaHJb;
         "pkg-v1.0.0" = _zXKzxYln;
         "pkg-v1.1.0" = _muAGIDyt;
         "pkg-v1.3.1" = _wand90Gw;
@@ -270,7 +277,8 @@ let
         "pkg-1.11.3" = _Ksb2IsL8;
         "pkg-1.12.0" = _UGqPAq4q;
         "pkg-1.13.0" = _HBaLdWCn;
-        "default" = _HBaLdWCn;
+        "pkg-1.14.0" = _LezSaHJb;
+        "default" = _LezSaHJb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coloredslime";

@@ -1406,6 +1406,21 @@ let
             "file" = "laserbridges-26.3-neoforge-6.3.jar";
             "hash" = "sha512-f15H+Nsdv5RyZGvrEa4M7JvyKsflBXv6/5rt92mCxTYJrGhDv4nowZq6+P+89kwYQ51z6yePGhxMQ8xzsOpDpg==";
         };
+        _hxczNuJs = {
+            "id" = "hxczNuJs";
+            "file" = "laserbridges-26.4-fabric-6.3.jar";
+            "hash" = "sha512-6eT7GJVX5H3oBKjlDVTBw3jXG8Z9/cSGNRqWATcYgIql7X/fWljDO1xwFZuGUvsY3SqglloV6tqbZ7ij6Hs70Q==";
+        };
+        _v3HKedSN = {
+            "id" = "v3HKedSN";
+            "file" = "laserbridges-26.4-forge-6.3.jar";
+            "hash" = "sha512-KrsiKbDKsRoB2KwXpn2rMYWBtoUvS697gym4yA1sXaRhpfzJibvu6OOe2i3UsCOUSjRZFXm9ilpK6bJSGM0zDQ==";
+        };
+        _QD9qlwni = {
+            "id" = "QD9qlwni";
+            "file" = "laserbridges-26.4-neoforge-6.3.jar";
+            "hash" = "sha512-91RQY+U3T0dV5rh3JpZn2zYXN2xv5OdmHfMIQexh/9+5sYalgDGOKYru7o++0tcgPlxre2b7Y8gG7Qt86tmlYg==";
+        };
     in {
         "8Iy7z0VI" = _8Iy7z0VI;
         "DF26z1o9" = _DF26z1o9;
@@ -1688,6 +1703,9 @@ let
         "6P9U8maX" = _6P9U8maX;
         "gZ86YZFc" = _gZ86YZFc;
         "zlhiphme" = _zlhiphme;
+        "hxczNuJs" = _hxczNuJs;
+        "v3HKedSN" = _v3HKedSN;
+        "QD9qlwni" = _QD9qlwni;
         "fabric-1.18" = _Q7MrIPww;
         "fabric-1.18.1" = _Q7MrIPww;
         "fabric-1.18.2" = _Q7MrIPww;
@@ -1720,6 +1738,7 @@ let
         "fabric-26.1.2" = _KFw7oiKu;
         "fabric-26.2" = _i5Qd5f1o;
         "fabric-26.3" = _6P9U8maX;
+        "fabric-26.4" = _hxczNuJs;
         "quilt-1.18" = _Q7MrIPww;
         "quilt-1.18.1" = _Q7MrIPww;
         "quilt-1.18.2" = _Q7MrIPww;
@@ -1752,6 +1771,7 @@ let
         "quilt-26.1.2" = _KFw7oiKu;
         "quilt-26.2" = _i5Qd5f1o;
         "quilt-26.3" = _6P9U8maX;
+        "quilt-26.4" = _hxczNuJs;
         "forge-1.19" = _vPhYZaOS;
         "forge-1.19.1" = _vPhYZaOS;
         "forge-1.19.2" = _vPhYZaOS;
@@ -1784,6 +1804,7 @@ let
         "forge-26.1.2" = _gpmxi2bQ;
         "forge-26.2" = _GIFvCMdX;
         "forge-26.3" = _gZ86YZFc;
+        "forge-26.4" = _v3HKedSN;
         "neoforge-1.20.4" = _rWJwqMRQ;
         "neoforge-1.20.6" = _S6Gw19S7;
         "neoforge-1.21" = _RFLXXZpa;
@@ -1806,6 +1827,7 @@ let
         "neoforge-26.1.2" = _hYxFyk2Z;
         "neoforge-26.2" = _FG5CnSsT;
         "neoforge-26.3" = _zlhiphme;
+        "neoforge-26.4" = _QD9qlwni;
         "pkg-1.18-0" = _8Iy7z0VI;
         "pkg-1.18.1-0" = _DF26z1o9;
         "pkg-1.18.2-0" = _dRbOlyqV;
@@ -2087,7 +2109,10 @@ let
         "pkg-26.3-fabric-6.3" = _6P9U8maX;
         "pkg-26.3-forge-6.3" = _gZ86YZFc;
         "pkg-26.3-neoforge-6.3" = _zlhiphme;
-        "default" = _zlhiphme;
+        "pkg-26.4-fabric-6.3" = _hxczNuJs;
+        "pkg-26.4-forge-6.3" = _v3HKedSN;
+        "pkg-26.4-neoforge-6.3" = _QD9qlwni;
+        "default" = _QD9qlwni;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "laser-bridges-and-doors";
