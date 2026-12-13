@@ -51,6 +51,11 @@ let
             "file" = "rickcore-neoforge-26.4-1.2.0.jar";
             "hash" = "sha512-AZp/1AjTo55zs1xV7Uti8ki9vQB0WgiZHJyFSlfQE6KSKMmhDZbbla/rngVCcOVDXk28rEbJuY+ZsmhIK6veRw==";
         };
+        _QALlQxEY = {
+            "id" = "QALlQxEY";
+            "file" = "rickcore-fabric-26.4-1.2.0.jar";
+            "hash" = "sha512-7oR3LNQ/l1W2zkJpPNLVg8FcWrsfDMB2G6KiJZlLjJi05xO1pBHtf4SEiQ2dnI+aEsdMW2YvpYGqlNG4XGp2QQ==";
+        };
     in {
         "uU8WRp7A" = _uU8WRp7A;
         "6vLKE0uH" = _6vLKE0uH;
@@ -62,6 +67,7 @@ let
         "seOHh4Zd" = _seOHh4Zd;
         "jUSW0Ijo" = _jUSW0Ijo;
         "stshCu2o" = _stshCu2o;
+        "QALlQxEY" = _QALlQxEY;
         "forge-1.20.1" = _uU8WRp7A;
         "neoforge-1.21.1" = _6vLKE0uH;
         "neoforge-26.1.2" = _tWqmjZRs;
@@ -71,12 +77,13 @@ let
         "fabric-26.1.2" = _lY53WgRo;
         "fabric-26.2" = _lY53WgRo;
         "fabric-26.3" = _rAAOOvYy;
+        "fabric-26.4" = _QALlQxEY;
         "pkg-1.1.0" = _bkofxpV7;
         "pkg-1.1.1" = _YoAxbNrz;
         "pkg-1.1.2" = _tWqmjZRs;
         "pkg-1.1.3" = _seOHh4Zd;
-        "pkg-1.2.0" = _stshCu2o;
-        "default" = _stshCu2o;
+        "pkg-1.2.0" = _QALlQxEY;
+        "default" = _QALlQxEY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rickcore";

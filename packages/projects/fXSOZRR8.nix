@@ -86,6 +86,31 @@ let
             "file" = "bunny_girl_senpai_paintings-1.0.0 Fabric 26.2.jar";
             "hash" = "sha512-zlbB1t4j88n0qP7W28Zh3wQ2P5xoagaXioZJo3QnALqNvNwbNEJ3v7cN9xqQLabTwYoEqrrRrwPA4TSqWpE7zA==";
         };
+        _T3DiMuGX = {
+            "id" = "T3DiMuGX";
+            "file" = "bunny_girl_senpai_paintings-1.0.0_NeoForge_26.2.jar";
+            "hash" = "sha512-SPYXGAK6bBUzgDpYMWVGrtatX1Z/mn33VMMNqGm+uAGCgMrPy6YgKV67/eRpLOr5Yd3k+CtKB8ksrf1CqP4qMw==";
+        };
+        _tyzu5Swm = {
+            "id" = "tyzu5Swm";
+            "file" = "bunny_girl_senpai_paintings-1.0.0_Fabric_26.3.jar";
+            "hash" = "sha512-7OoMRzcNtI0ck+Vwq8XG1+GdTfHwuOso+Q7RCYo2ecbHLmA9iYhujNn9nlHAqvVEkwk7m/0a/cxZajBhCPWmgg==";
+        };
+        _RpUrLfyK = {
+            "id" = "RpUrLfyK";
+            "file" = "bunny_girl_senpai_paintings-1.0.0_NeoForge_26.3.jar";
+            "hash" = "sha512-3IJsm1QrDbRD09QCZBwF1tH8EU8DmLuhMYOSr6gJDIoOepQzycIgaIiBgsTp3G8f0soToYjwUYsB31hSs8Ltog==";
+        };
+        _gbpAtJdQ = {
+            "id" = "gbpAtJdQ";
+            "file" = "bunny_girl_senpai_paintings-1.0.0_Fabric_26.4.jar";
+            "hash" = "sha512-C2uvMTO/YUCS1rbL8cvioNSMmgsCXRJ4C0T6OHuhL/cdzLGzLenPGSuWtpm6A999HnG2Ug62owZHslGKdaUDsQ==";
+        };
+        _i33DuIC7 = {
+            "id" = "i33DuIC7";
+            "file" = "bunny_girl_senpai_paintings-1.0.0_NeoForge_26.4.jar";
+            "hash" = "sha512-FekLxuW6jA588u+Nl8xvM3V8tiyNorlnXGYHl2mD+MohQ3xKtwYoO4BIfQqLIIDASI2uxFPpw0M2NTFe7wQxww==";
+        };
     in {
         "WhyyMYkd" = _WhyyMYkd;
         "gkmrJ5gk" = _gkmrJ5gk;
@@ -104,6 +129,11 @@ let
         "IYeRvOam" = _IYeRvOam;
         "pnruCgjz" = _pnruCgjz;
         "EL02UhOF" = _EL02UhOF;
+        "T3DiMuGX" = _T3DiMuGX;
+        "tyzu5Swm" = _tyzu5Swm;
+        "RpUrLfyK" = _RpUrLfyK;
+        "gbpAtJdQ" = _gbpAtJdQ;
+        "i33DuIC7" = _i33DuIC7;
         "forge-1.16.5" = _WhyyMYkd;
         "forge-1.17.1" = _gkmrJ5gk;
         "forge-1.18.2" = _CznycdWU;
@@ -118,13 +148,18 @@ let
         "fabric-26.1.1" = _cmaUTmtJ;
         "fabric-26.1.2" = _cmaUTmtJ;
         "fabric-26.2" = _EL02UhOF;
+        "fabric-26.3" = _tyzu5Swm;
+        "fabric-26.4" = _gbpAtJdQ;
         "neoforge-1.21.1" = _RLef6F9i;
         "neoforge-1.21.4" = _WLrJz2we;
         "neoforge-1.21.8" = _hCu4uyOR;
         "neoforge-1.21.11" = _IYeRvOam;
         "neoforge-26.1.2" = _pnruCgjz;
-        "pkg-1.0.0" = _EL02UhOF;
-        "default" = _EL02UhOF;
+        "neoforge-26.2" = _T3DiMuGX;
+        "neoforge-26.3" = _RpUrLfyK;
+        "neoforge-26.4" = _i33DuIC7;
+        "pkg-1.0.0" = _i33DuIC7;
+        "default" = _i33DuIC7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bunny-girl-senpai-paintings";

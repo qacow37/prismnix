@@ -96,6 +96,11 @@ let
             "file" = "platter-26.2-1.0.0.jar";
             "hash" = "sha512-Cx5/eLGf+o6cHlNYY7lziLoTEFoJqSER2INDPnUIZlFmCboYz51z6MC/8TbPPaLrJq0eAC5HPcPprmvpdJdZPQ==";
         };
+        _kJjpEwS8 = {
+            "id" = "kJjpEwS8";
+            "file" = "platter-26.3-1.0.0.jar";
+            "hash" = "sha512-pt1tOyOuFl/kCQ4XoLKjT8qKrVTyeNbXwzIbUQvHIwRdm/Cnq7f3yF2/IbAY97QIJdJfSiZbzOfbBU3eVFziOA==";
+        };
     in {
         "XpWEFEPQ" = _XpWEFEPQ;
         "hIxTT7PH" = _hIxTT7PH;
@@ -116,6 +121,7 @@ let
         "wGCJhtRT" = _wGCJhtRT;
         "usLgSbXV" = _usLgSbXV;
         "l4MSgEjW" = _l4MSgEjW;
+        "kJjpEwS8" = _kJjpEwS8;
         "forge-1.16" = _XpWEFEPQ;
         "forge-1.16.1" = _XpWEFEPQ;
         "forge-1.16.2" = _XpWEFEPQ;
@@ -142,15 +148,16 @@ let
         "neoforge-1.21.5" = _Hnws4qmO;
         "neoforge-26.1.2" = _usLgSbXV;
         "neoforge-26.2" = _l4MSgEjW;
+        "neoforge-26.3" = _kJjpEwS8;
         "pkg-1.0" = _hIxTT7PH;
         "pkg-1.1" = _YpRbT4Lm;
         "pkg-1" = _LvlFR7Ig;
         "pkg-v1" = _6rtTgnxg;
         "pkg-v2" = _rctclLrE;
-        "pkg-1.0.0" = _l4MSgEjW;
+        "pkg-1.0.0" = _kJjpEwS8;
         "pkg-2.0.0" = _pVlGPNNC;
         "pkg-1.0.1" = _usLgSbXV;
-        "default" = _l4MSgEjW;
+        "default" = _kJjpEwS8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "platter";

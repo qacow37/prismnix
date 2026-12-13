@@ -171,6 +171,11 @@ let
             "file" = "kielsonsapi-1.4.3-1.21.1.jar";
             "hash" = "sha512-WA4WwLOTqcAE32VFb5jiH2bFsvLQYKoFkOawqQJv5BaKnomv9S+igErLjNxBihZnyNnSLkhbEL/7X06zQjE9Yw==";
         };
+        _oLpSDy17 = {
+            "id" = "oLpSDy17";
+            "file" = "kielsonsapi-1.5.0-26.3.jar";
+            "hash" = "sha512-98NlHE14lngyAP8WaMANb48VgU6AddQ5SIj1de+VHTSjtHur1ouNrujhePFdfwgMxKfCwkcn5+K9pTWjqxm4rQ==";
+        };
     in {
         "Ukrb7tDV" = _Ukrb7tDV;
         "JMFEHd4o" = _JMFEHd4o;
@@ -206,6 +211,7 @@ let
         "D7H3LUC7" = _D7H3LUC7;
         "Ai8QQeKq" = _Ai8QQeKq;
         "WN33YnrG" = _WN33YnrG;
+        "oLpSDy17" = _oLpSDy17;
         "fabric-1.21" = _7vUSXA3e;
         "fabric-1.21.1" = _WN33YnrG;
         "fabric-1.21.5" = _ZQIvVbNb;
@@ -214,7 +220,7 @@ let
         "fabric-1.21.8" = _ADpfGeZH;
         "fabric-1.21.11" = _Ai8QQeKq;
         "fabric-26.2" = _eLGaQkgF;
-        "fabric-26.3" = _D7H3LUC7;
+        "fabric-26.3" = _oLpSDy17;
         "pkg-0.1" = _Ukrb7tDV;
         "pkg-0.2" = _JMFEHd4o;
         "pkg-0.3" = _ob2aqGwc;
@@ -246,7 +252,8 @@ let
         "pkg-1.4.1-26.2" = _bFWaFnaB;
         "pkg-1.4.2-26.2" = _eLGaQkgF;
         "pkg-1.4.3" = _WN33YnrG;
-        "default" = _WN33YnrG;
+        "pkg-1.5.0" = _oLpSDy17;
+        "default" = _oLpSDy17;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kielsons-api";

@@ -241,6 +241,11 @@ let
             "file" = "FSMM-3.2.1.jar";
             "hash" = "sha512-089zqafmPujbykitmg6X+SM3nAmnJfSU0ha0EeqInRtTrWY3lJQqZwvxH3vXhar9JIyyzXVtRAoRCX9YUKydEQ==";
         };
+        _d9o6RKjS = {
+            "id" = "d9o6RKjS";
+            "file" = "fsmm-3.2.1.jar";
+            "hash" = "sha512-VR20taunko3ZZIvKxxnqA7u9xkF6PZ+fXrH16OZJeUCVnXwPk4G+UkQkVRU4Eu9Hva2M8EaLYFq7C6xbTt/BIw==";
+        };
     in {
         "daRA8VFa" = _daRA8VFa;
         "5KSMaEMy" = _5KSMaEMy;
@@ -290,6 +295,7 @@ let
         "4mibI6ZL" = _4mibI6ZL;
         "mmLVeCqP" = _mmLVeCqP;
         "Tmj6l0qm" = _Tmj6l0qm;
+        "d9o6RKjS" = _d9o6RKjS;
         "forge-1.12.2" = _Tmj6l0qm;
         "forge-1.20.1" = _mmLVeCqP;
         "neoforge-1.20.4" = _1pU7XxwU;
@@ -298,6 +304,7 @@ let
         "fabric-26.1" = _4mibI6ZL;
         "fabric-26.1.1" = _4mibI6ZL;
         "fabric-26.1.2" = _4mibI6ZL;
+        "fabric-26.4" = _d9o6RKjS;
         "pkg-2.8.1" = _daRA8VFa;
         "pkg-2.9.0" = _1pU7XxwU;
         "pkg-2.9.0b" = _1WaMifXy;
@@ -319,8 +326,8 @@ let
         "pkg-3.1.1" = _eRFAjLKV;
         "pkg-3.1.2" = _44gO8QZN;
         "pkg-3.2.0" = _bksaD1Hk;
-        "pkg-3.2.1" = _Tmj6l0qm;
-        "default" = _Tmj6l0qm;
+        "pkg-3.2.1" = _d9o6RKjS;
+        "default" = _d9o6RKjS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fsmm";

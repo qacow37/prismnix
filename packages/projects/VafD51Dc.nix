@@ -1961,6 +1961,11 @@ let
             "file" = "UsefulFoodReborn-1.5.5-26.4-Neoforge.jar";
             "hash" = "sha512-B/HAg/dxK+MtuWLJjyneAPidFlob5jmDDfqlE2ugwwfT3fBDkIYnvDkqqgNHUHumoTyn89bdu3qochtA93CCaA==";
         };
+        _QcQqiHxK = {
+            "id" = "QcQqiHxK";
+            "file" = "UsefulFoodReborn-1.5.5-26.4-Forge.jar";
+            "hash" = "sha512-ynXnfAY2QEcLE7xip9XUeLOLJLIZdwZz0WNoJiKqYYrAR9n3BSns/lzeAsK3/kbEBuPox7ZJxg/ZhbrTk/oMFg==";
+        };
     in {
         "uxCp0vIk" = _uxCp0vIk;
         "5JpRik7G" = _5JpRik7G;
@@ -2354,6 +2359,7 @@ let
         "iQFwCTtN" = _iQFwCTtN;
         "xzr6Yn8Z" = _xzr6Yn8Z;
         "SzpJxGQD" = _SzpJxGQD;
+        "QcQqiHxK" = _QcQqiHxK;
         "fabric-1.19.2" = _ZSWLYS9r;
         "fabric-1.20" = _W3fCZ0RB;
         "fabric-1.20.1" = _BXIB1erh;
@@ -2409,6 +2415,7 @@ let
         "forge-26.1.2" = _rnigLlHx;
         "forge-26.2" = _ENfL0l8Q;
         "forge-26.3" = _iQFwCTtN;
+        "forge-26.4" = _QcQqiHxK;
         "neoforge-1.21" = _O8A77fvb;
         "neoforge-1.21.1" = _ZR8r31x5;
         "neoforge-1.21.2" = _8XntAbLM;
@@ -2818,7 +2825,8 @@ let
         "pkg-1.5.5-26.3-Forge" = _iQFwCTtN;
         "pkg-1.5.5-26.4-Fabric" = _xzr6Yn8Z;
         "pkg-1.5.5-26.4-Neoforge" = _SzpJxGQD;
-        "default" = _SzpJxGQD;
+        "pkg-1.5.5-26.4-Forge" = _QcQqiHxK;
+        "default" = _QcQqiHxK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "usefulfood-reborn";

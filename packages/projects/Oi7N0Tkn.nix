@@ -96,6 +96,16 @@ let
             "file" = "EpicFight-AnnoyingVillagers-1.21.1-2.0.2.jar";
             "hash" = "sha512-AOgMFLEx9crqybATmEdjHgDvi1jm2bHMYoXr0bex2gBxTFjM1+MZ77ebqbnfEARGlbu3PnH/U6X0ppXMbYLatw==";
         };
+        _uboIHeiE = {
+            "id" = "uboIHeiE";
+            "file" = "EpicFight-AnnoyingVillagers-1.20.1-1.5.3.jar";
+            "hash" = "sha512-kbzrihJDrKM10cQJTomk0WSmP3Lc/o9CPCLLWH/IfQdxYEyqelFFkBmtE27po7LnJf406zh8muhRtBkk7sboig==";
+        };
+        _mD8al8or = {
+            "id" = "mD8al8or";
+            "file" = "EpicFight-AnnoyingVillagers-1.20.1-1.5.4.jar";
+            "hash" = "sha512-l7IWMWqTW/dOFAVpxD9jjGa/xMvZG/z/61DcUlxnx/IdxY90ONkEFZin+SwAcbI9xz0YEBFqLkUyZfGWn507nQ==";
+        };
     in {
         "A3wuuSTx" = _A3wuuSTx;
         "1kJppYdM" = _1kJppYdM;
@@ -116,7 +126,9 @@ let
         "FukvEeRA" = _FukvEeRA;
         "lhVYyIRT" = _lhVYyIRT;
         "XSM5kyau" = _XSM5kyau;
-        "forge-1.20.1" = _lhVYyIRT;
+        "uboIHeiE" = _uboIHeiE;
+        "mD8al8or" = _mD8al8or;
+        "forge-1.20.1" = _mD8al8or;
         "neoforge-1.21.1" = _XSM5kyau;
         "pkg-1.2" = _A3wuuSTx;
         "pkg-1.3.1" = _1kJppYdM;
@@ -136,7 +148,9 @@ let
         "pkg-2.0.1" = _FukvEeRA;
         "pkg-1.5.2" = _lhVYyIRT;
         "pkg-2.0.2" = _XSM5kyau;
-        "default" = _XSM5kyau;
+        "pkg-1.5.3" = _uboIHeiE;
+        "pkg-1.5.4" = _mD8al8or;
+        "default" = _mD8al8or;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "annoying-villagers";

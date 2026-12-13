@@ -251,6 +251,16 @@ let
             "file" = "flatbedrock-fabric-26.3.0.1.jar";
             "hash" = "sha512-v/BPRDAIrK9vgX4QA2r61Bfy3NN41GY33Iuj94AaTrCu1YBUGvsBslAdWb54b4Q/D7cdrxe4ee5xvdALXGZTVQ==";
         };
+        _LcXGzFc6 = {
+            "id" = "LcXGzFc6";
+            "file" = "flatbedrock-neoforge-26.4.0.1.jar";
+            "hash" = "sha512-vUmsgRNFEe/PycQhQWOdRR8d2Knyhaz2+JkGGxk39JCArKrCpwahVQM30yls9Zx2dSgvkiJd+xWS+GgLTqm+YA==";
+        };
+        _UlBWlm13 = {
+            "id" = "UlBWlm13";
+            "file" = "flatbedrock-fabric-26.4.0.1.jar";
+            "hash" = "sha512-OIiY4ZxliIFyM6g+vzDm3l6JsMu920JSeN0GbyzqXPDfm8Z/FqY4KY7naddqHMsKuF6ZE4gQuC3chtg+ERs6Xg==";
+        };
     in {
         "1ydyq6kS" = _1ydyq6kS;
         "583ObsPa" = _583ObsPa;
@@ -302,6 +312,8 @@ let
         "n9AiR9Mi" = _n9AiR9Mi;
         "ld8wwx9j" = _ld8wwx9j;
         "YpOl2dCl" = _YpOl2dCl;
+        "LcXGzFc6" = _LcXGzFc6;
+        "UlBWlm13" = _UlBWlm13;
         "forge-1.19.2" = _SQQdP4jS;
         "forge-1.18.2" = _rCHX0xbw;
         "forge-1.16.4" = _1Ivg9igB;
@@ -329,6 +341,7 @@ let
         "fabric-26.1" = _OCZRqTgY;
         "fabric-26.2" = _n9AiR9Mi;
         "fabric-26.3" = _YpOl2dCl;
+        "fabric-26.4" = _UlBWlm13;
         "neoforge-1.20.4" = _esadCwGA;
         "neoforge-1.20.5" = _Lg7svhET;
         "neoforge-1.20.6" = _OwR9duv7;
@@ -337,6 +350,7 @@ let
         "neoforge-26.1" = _VJ9jYcpm;
         "neoforge-26.2" = _I5INvu5R;
         "neoforge-26.3" = _ld8wwx9j;
+        "neoforge-26.4" = _LcXGzFc6;
         "pkg-2.0.0-build.14" = _583ObsPa;
         "pkg-1.4.2-build.10" = _9nt37M7N;
         "pkg-1.16.4-1.1.6" = _oTbQI1bL;
@@ -369,7 +383,8 @@ let
         "pkg-99.0.0" = _OCZRqTgY;
         "pkg-102.0.0" = _n9AiR9Mi;
         "pkg-26.3.0.1" = _YpOl2dCl;
-        "default" = _YpOl2dCl;
+        "pkg-26.4.0.1" = _UlBWlm13;
+        "default" = _UlBWlm13;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flat-bedrock";

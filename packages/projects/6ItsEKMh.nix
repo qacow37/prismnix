@@ -456,6 +456,11 @@ let
             "file" = "homesteads-3.0.1-for-forge-1.21.1.jar";
             "hash" = "sha512-K2q0IL7OQ5j+UKZJW+cIrOjV7zE2syFyRSaMwbUzTnVBhFcwcwfiX8PGIjow5C2pUDkBqwwzJOwX+B4wXwVKRA==";
         };
+        _lWTo3zbO = {
+            "id" = "lWTo3zbO";
+            "file" = "homesteads-3.0.1-for-fabric-26.4.jar";
+            "hash" = "sha512-gAqBvKg/2jbvM3ECdC9R0e253pg1pZTGfHh+WyPhJEN6SnFOT0RgVHFd1E0fk20dKE3zeou95Ps5cpi6JgZy0Q==";
+        };
     in {
         "MGqMdIzV" = _MGqMdIzV;
         "kTr4cdgj" = _kTr4cdgj;
@@ -548,6 +553,7 @@ let
         "2PH8AmMZ" = _2PH8AmMZ;
         "x2sLvrpx" = _x2sLvrpx;
         "g78p9nZe" = _g78p9nZe;
+        "lWTo3zbO" = _lWTo3zbO;
         "forge-1.20.1" = _TPgdBHFI;
         "forge-1.20.4" = _EgxY8wiZ;
         "forge-1.18.2" = _Z8xtlRqM;
@@ -584,6 +590,7 @@ let
         "fabric-26.3" = _aFhoa5XF;
         "fabric-1.20.1" = _bNCVKWhW;
         "fabric-1.21.4" = _nLFuZ8t6;
+        "fabric-26.4" = _lWTo3zbO;
         "quilt-1.21.1" = _SeqqKQPI;
         "quilt-26.1.2" = _SpGpkOPh;
         "quilt-1.21.11" = _4rMJ8ixK;
@@ -596,8 +603,8 @@ let
         "pkg-2.0.2" = _f5JC3TEH;
         "pkg-2.0.3" = _nVy350zS;
         "pkg-3.0.0" = _XQGVvztJ;
-        "pkg-3.0.1" = _g78p9nZe;
-        "default" = _g78p9nZe;
+        "pkg-3.0.1" = _lWTo3zbO;
+        "default" = _lWTo3zbO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "homesteads";

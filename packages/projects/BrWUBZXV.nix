@@ -41,6 +41,11 @@ let
             "file" = "ParticlePlus-26.3.jar";
             "hash" = "sha512-Ttmi5OGJ6A6TyKf12m4yFu0icHu+rj23qBztKviHP9AGkcrcmt+WpXXEPUx9JP2Dpg54rjbSXTNq+7KVfraRww==";
         };
+        _DgWCAF00 = {
+            "id" = "DgWCAF00";
+            "file" = "ParticlePlus-26.4.jar";
+            "hash" = "sha512-wAHQ8xpHaGRIpjtr215EqiiJvdwzla5+jJqPZKIB/e+OVY5T6Zg4LWgd59hgbHD0E1av8MPDKvgen4YHnPlykw==";
+        };
     in {
         "j2zRjOq0" = _j2zRjOq0;
         "umAX7fg1" = _umAX7fg1;
@@ -50,6 +55,7 @@ let
         "eiYVOyvT" = _eiYVOyvT;
         "ygDqXqzF" = _ygDqXqzF;
         "lOEK9n4Y" = _lOEK9n4Y;
+        "DgWCAF00" = _DgWCAF00;
         "fabric-1.20" = _7f1kCLvR;
         "fabric-1.20.1" = _7f1kCLvR;
         "fabric-1.20.2" = _7f1kCLvR;
@@ -74,10 +80,11 @@ let
         "fabric-26.1.2" = _eiYVOyvT;
         "fabric-26.2" = _ygDqXqzF;
         "fabric-26.3" = _lOEK9n4Y;
+        "fabric-26.4" = _DgWCAF00;
         "pkg-1.0" = _j2zRjOq0;
         "pkg-1.0.0" = _umAX7fg1;
-        "pkg-1.1" = _lOEK9n4Y;
-        "default" = _lOEK9n4Y;
+        "pkg-1.1" = _DgWCAF00;
+        "default" = _DgWCAF00;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "particle-plus";

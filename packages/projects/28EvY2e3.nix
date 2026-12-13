@@ -26,22 +26,30 @@ let
             "file" = "OptiZoom-1.3.jar";
             "hash" = "sha512-YC8+K0uNQYzcdkGugfO/r95i5bu4AIphx8BoMo39mTWLO14FjeT/GXyseLY0/5llrvi8utuN0Wx8tuOPQGacGQ==";
         };
+        _nZl7SxJ7 = {
+            "id" = "nZl7SxJ7";
+            "file" = "OptiZoom-1.4.jar";
+            "hash" = "sha512-crAGnkXZPh+G65whW1TgjFZPjF4F5TgsH3UuECxeyT7H16/aMLeE95/RQvlvQaPvz0eux1HeOrRT9ubtemPJvw==";
+        };
     in {
         "LQyDOJKw" = _LQyDOJKw;
         "CfRp7lid" = _CfRp7lid;
         "d6YkSWn1" = _d6YkSWn1;
         "2JMrSR4f" = _2JMrSR4f;
         "1bcpiBgg" = _1bcpiBgg;
+        "nZl7SxJ7" = _nZl7SxJ7;
         "fabric-1.21.11" = _LQyDOJKw;
         "fabric-26.1" = _d6YkSWn1;
         "fabric-26.1.1" = _d6YkSWn1;
         "fabric-26.2" = _2JMrSR4f;
         "fabric-26.3" = _1bcpiBgg;
+        "fabric-26.4" = _nZl7SxJ7;
         "pkg-1.0-SNAPSHOT" = _LQyDOJKw;
         "pkg-1.1" = _d6YkSWn1;
         "pkg-1.2" = _2JMrSR4f;
         "pkg-1.3" = _1bcpiBgg;
-        "default" = _1bcpiBgg;
+        "pkg-1.4" = _nZl7SxJ7;
+        "default" = _nZl7SxJ7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "opti-zoom";

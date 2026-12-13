@@ -181,6 +181,11 @@ let
             "file" = "SaveMod-1.5.0-fabric-mc26.3.jar";
             "hash" = "sha512-LWdPTVPnHe/MxpeGvW8wA8kXDP+Or41zOwy0+YESGUqhlh98iP42x3TcF0cwuNoBkpMYRtmPvJLIRf0v/y1y8w==";
         };
+        _ctp3SS1U = {
+            "id" = "ctp3SS1U";
+            "file" = "SaveMod-1.5.0-fabric-mc26.4.jar";
+            "hash" = "sha512-fNgq8Z3FD4qRGcsWqimYW3gjqbt+yoSFos+4K7CgKCb3Xr75N5gpKz+G64rS8TegQebDVSX5CPKvUWArcI1WNg==";
+        };
     in {
         "soookb7f" = _soookb7f;
         "gnCeLCGz" = _gnCeLCGz;
@@ -218,6 +223,7 @@ let
         "HVaBv7oc" = _HVaBv7oc;
         "tQvIcAXj" = _tQvIcAXj;
         "wpo4Q9cL" = _wpo4Q9cL;
+        "ctp3SS1U" = _ctp3SS1U;
         "fabric-1.19.4" = _i0eYnFU3;
         "fabric-1.20.1" = _UCJsD68g;
         "fabric-1.20.2" = _tl82IYgT;
@@ -239,6 +245,7 @@ let
         "fabric-26.1.2" = _HVaBv7oc;
         "fabric-26.2" = _tQvIcAXj;
         "fabric-26.3" = _wpo4Q9cL;
+        "fabric-26.4" = _ctp3SS1U;
         "pkg-1.0.0+mc1.19.4" = _soookb7f;
         "pkg-1.1.0+mc1.19.4" = _gnCeLCGz;
         "pkg-1.2.0+mc1.19.4" = _I1fNCTdu;
@@ -275,7 +282,8 @@ let
         "pkg-1.5.0+mc26.1" = _HVaBv7oc;
         "pkg-1.5.0+mc26.2" = _tQvIcAXj;
         "pkg-1.5.0+mc26.3" = _wpo4Q9cL;
-        "default" = _wpo4Q9cL;
+        "pkg-1.5.0+mc26.4" = _ctp3SS1U;
+        "default" = _ctp3SS1U;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "savemod";

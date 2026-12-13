@@ -371,6 +371,156 @@ let
             "file" = "mercurizer-fabric-0.9.2+mc26.3-1.2.jar";
             "hash" = "sha512-qeAuBNh7lC0seUBBpARi1GFAvsuxgB2ookvmaHNLrUYWvz4Dj4WzOQB1bfr/HCCrtzK/v/uRRNVb2UW6zOtTjg==";
         };
+        _7cTDMdBV = {
+            "id" = "7cTDMdBV";
+            "file" = "mercurizer-1.21-1.0+0.6.13.jar";
+            "hash" = "sha512-N5sBrgz1kK2Ueg6ReORpy3TkkCcXmrWEupOGM1M7EpjiRBi6pBhcWyfJYLFZFbhw2wzzbugt9rCrm4Y0XgVFeQ==";
+        };
+        _pwXsWQTV = {
+            "id" = "pwXsWQTV";
+            "file" = "mercurizer-1.21.1-1.0+0.8.15.jar";
+            "hash" = "sha512-La4oXL1+/6XfdZODmbLtWgu61uvGCKHApQHjzqp7slXETICXuAqQf/kIjYwzVJ75sqJbdK43K3RUT0dQQPvE1w==";
+        };
+        _NeoBskyl = {
+            "id" = "NeoBskyl";
+            "file" = "mercurizer-1.21.3-1.0+0.6.13.jar";
+            "hash" = "sha512-ZFX6lS9ucCzC74iJa1QVa7p5pMBpnpE9n8St1il8t6pvsmyNxGMZKjrIkNyltFU47aXZWOuMbXrI8bwWcLZVeg==";
+        };
+        _16ZzPjJB = {
+            "id" = "16ZzPjJB";
+            "file" = "mercurizer-1.21.4-1.0+0.6.13.jar";
+            "hash" = "sha512-K57RJ+9Tw/74UTLdhBK6ajNOXK8V7uOH8QOvrt+A8dvPaoM/FwtgLyBXLX5rvX/ktVsRewYJGZtrb4uFx0eR0g==";
+        };
+        _P2AwHQUC = {
+            "id" = "P2AwHQUC";
+            "file" = "mercurizer-1.21.5-1.0+0.6.13.jar";
+            "hash" = "sha512-wJaUTu+/jftE1wh2P0Ik57v0x1Y90O/bI+Qt0a9DDLZe3vCPWU6NTImICzCzee3QF1YrrJC/3TyEGRC8QyaADQ==";
+        };
+        _2TrSa6vF = {
+            "id" = "2TrSa6vF";
+            "file" = "mercurizer-1.21.8-1.0+0.7.3.jar";
+            "hash" = "sha512-vaBRFY0OvokCvRNkywuAzPA3x3gdZjMOwU989HItcFOfFZsIBLLKXxSqo+9VasMLC6SrEV29tjXiAaCHkGQcCg==";
+        };
+        _z4GQ0vgA = {
+            "id" = "z4GQ0vgA";
+            "file" = "mercurizer-1.21.10-1.0+0.7.3.jar";
+            "hash" = "sha512-MiytTvEV3uzzgwvR6TyNXqCoogwX+r35LAqmleRDLcGohgMeO6WGsJkn8xynfhbWT2D+WmdW9/WyIYwerXOuQg==";
+        };
+        _K4X8jqLl = {
+            "id" = "K4X8jqLl";
+            "file" = "mercurizer-1.21.11-1.0+0.8.15.jar";
+            "hash" = "sha512-Ef5qWngeLr8nCMYY3U4I4aLRXt5JMTt/atkeVieCgCf/wB39xVgOpIxiXnKdty613cIWyQY0rpxeoFqWrK/qng==";
+        };
+        _YL7QgDo4 = {
+            "id" = "YL7QgDo4";
+            "file" = "mercurizer-26.1-1.0+0.8.9.jar";
+            "hash" = "sha512-41OHSQWDNcaZlM26JqZCZl5YsqIjBQQb9tuX2YcKdj0trbr8poW4edkpQUvemtUGiKuBsz8Aet9hW3W7DraNtg==";
+        };
+        _zta3KKjW = {
+            "id" = "zta3KKjW";
+            "file" = "mercurizer-26.1.1-1.0+0.8.9.jar";
+            "hash" = "sha512-aqQvy7I4elYL0NwG/WoHKgSbBFAEJ9dvIO9t58hR/yMb7QXPAhbV6c7Q+aHs5xUQ3GYpr5d1RuxVxf1jbzbZBA==";
+        };
+        _UoJHqLa3 = {
+            "id" = "UoJHqLa3";
+            "file" = "mercurizer-26.1.2-1.0+0.9.4.jar";
+            "hash" = "sha512-lQ2nSLvzWX1MlbWC5I84ffv8NdyEh/CQpaYujIc0KxqDZaU+mpzJVGpFkput9pYjePrKAW3HM8iJ1zcXRA11ZQ==";
+        };
+        _K616XYkx = {
+            "id" = "K616XYkx";
+            "file" = "mercurizer-26.2-1.0+0.9.4.jar";
+            "hash" = "sha512-ix4SU2pvqf4fDmaog437kQueHB80/CLs8vNy9im6KUNKgw2jcjcV73C9ANOqeAJoIxNwvX0/8kKYlgficvQBVA==";
+        };
+        _TVFHEGob = {
+            "id" = "TVFHEGob";
+            "file" = "mercurizer-26.3-1.0+0.9.4.jar";
+            "hash" = "sha512-uHAn2kg6YpJqcBuKGR/iDk+F9otU4KUqs/L6LWqR3Sr7FwvsNGL3YZkU8uc7ej7CM2GNDk1mVacwnsmMw+yIpw==";
+        };
+        _8PPJJcKR = {
+            "id" = "8PPJJcKR";
+            "file" = "mercurizer-26.4-1.0+0.9.4.jar";
+            "hash" = "sha512-nhABzWrN/u1hkSYJMrbhUlFeabZKJPpgpertDfefMf9o75JKkbeGBB1orzYURycl1PQFoP5Lb55U1QpjKj0XZw==";
+        };
+        _Me2awezu = {
+            "id" = "Me2awezu";
+            "file" = "mercurizer-1.21-1.0.1+0.6.13.jar";
+            "hash" = "sha512-uaTeXf95B986dqLMvf9kPjw9Wu0X9GT/Rh5EVHxS19qt95/VLOP9C5JQqjn2lItkxvwzSdqqa2sn2ViIbwvyLA==";
+        };
+        _E3dsQyIa = {
+            "id" = "E3dsQyIa";
+            "file" = "mercurizer-1.21.1-1.0.1+0.8.15.jar";
+            "hash" = "sha512-sdTOb9A/swViChwHWhSiVt/VhFLREwOc8OiINRWmkxFDB6c7wOhIS5Cb4B7dT6m8rFk7cJecpMoX2bFccegGFg==";
+        };
+        _lAW2iKWb = {
+            "id" = "lAW2iKWb";
+            "file" = "mercurizer-1.21.3-1.0.1+0.6.13.jar";
+            "hash" = "sha512-UGmYwh2WmpZQQLSjWezyY0qBccxcZkeZjRr1nP8bnVKJeBESZNQRL5v5WxPS0DhAzG/XQltnXTpCmcUct64Kzg==";
+        };
+        _KSoRwwio = {
+            "id" = "KSoRwwio";
+            "file" = "mercurizer-1.21.4-1.0.1+0.6.13.jar";
+            "hash" = "sha512-g9Qei/uGklKPddX0CJoNmflHm7r7vGxJ1vTyZEoo4iX9CknkX43+k9/CM/9cR9HUZ/zZKq70LmN1bTD1cAp8MQ==";
+        };
+        _YBcd9ky2 = {
+            "id" = "YBcd9ky2";
+            "file" = "mercurizer-1.21.5-1.0.1+0.6.13.jar";
+            "hash" = "sha512-taNOPHUv42zqSwHs6mXM0IX6bS9Lp5db9zXGA7aRqLfmM5uJTloigyu7mi4Xoid1qtQypfJvVCdhBfi0PjXBTg==";
+        };
+        _Bf7bVslV = {
+            "id" = "Bf7bVslV";
+            "file" = "mercurizer-1.21.8-1.0.1+0.7.3.jar";
+            "hash" = "sha512-XpcKCAyFgMBkAbPk4GsKK5wonbifh4OjCFtVcBhacCZvHJzWPp6otpo8QJqyshnuLG2/gMkKxojM6u1iRztkQg==";
+        };
+        _oUNaPJNM = {
+            "id" = "oUNaPJNM";
+            "file" = "mercurizer-1.21.10-1.0.1+0.7.3.jar";
+            "hash" = "sha512-O9MMwnkIUAlf9XateX5yuisetgP6B3NM1A6aTdNTlQb166yIid+Ua6W0to9SiKxu6A5/EKVHYMizov/D1lQctw==";
+        };
+        _qYGJ5GXG = {
+            "id" = "qYGJ5GXG";
+            "file" = "mercurizer-1.21.11-1.0.1+0.8.15.jar";
+            "hash" = "sha512-S67+hwGWMS/IhBwaFj5gA4SSfV8Q4XuAWFjvdaoisNMsIcKjPWiCezpQnJRy+eA097tZ61JcOaS2PjlPrCCNnA==";
+        };
+        _3Kfqxbdi = {
+            "id" = "3Kfqxbdi";
+            "file" = "mercurizer-26.1-1.0.1+0.8.9.jar";
+            "hash" = "sha512-pBwL8K9GVXbFSne5M4LBW/1Y7xMAQGUsU+CRqlfrehqylhVeLKlumVaIIVbGXpc98GAHtm13iYxv20a9vsOP1A==";
+        };
+        _XmIHhbBR = {
+            "id" = "XmIHhbBR";
+            "file" = "mercurizer-26.1.1-1.0.1+0.8.9.jar";
+            "hash" = "sha512-gVq0DyHhsGIoOL+mASB7cm/dwzJad4T7VuFHIfpuzO7nOu/OTn9GEFd/HkAYy2vNWRwx/gF0x/gEMh2nFymJdQ==";
+        };
+        _ibD4n9JT = {
+            "id" = "ibD4n9JT";
+            "file" = "mercurizer-26.1.2-1.0.1+0.9.4.jar";
+            "hash" = "sha512-AlVWlppIXvCE3LJgL68PssBnu0MmS5Mdj6bxlz9507bWhcQeVM5eb3D1hQQ9VosNPnE8JW6mfFN7wxhudEIWHQ==";
+        };
+        _83q5wUYC = {
+            "id" = "83q5wUYC";
+            "file" = "mercurizer-26.2-1.0.1+0.9.4.jar";
+            "hash" = "sha512-wSe85fGVHWQilrr5c/Yh6mt1Dlft4A9695jvWTHz91ruRVFbUJCnhjd12OmRMwirCfZd6USjeUxAFXRn2lWuwA==";
+        };
+        _REwWkvpy = {
+            "id" = "REwWkvpy";
+            "file" = "mercurizer-26.3-1.0.1+0.9.4.jar";
+            "hash" = "sha512-j0X/R+83nwchzd9cStjV566b1b7Gjdz/N4O1P6qNj62cQxCMtKFqrxMKM7GZvh5dNcysHvvcgUNnC06i6S1EBw==";
+        };
+        _uhjuWCCu = {
+            "id" = "uhjuWCCu";
+            "file" = "mercurizer-26.4-1.0.1+0.9.4.jar";
+            "hash" = "sha512-7S18wAzNgPrflEr1/gWDTNaSWpwRBhPbBkPypS6vYFFISzmrIiMnskC59ZTJztQ4GlJXjr/KEpdiliJxzZ7UMw==";
+        };
+        _7vBbOAal = {
+            "id" = "7vBbOAal";
+            "file" = "mercurizer-26.3-1.0.2+0.9.4.jar";
+            "hash" = "sha512-ESIudQb5n6qaggGQ5e9onICN1eXQfF6Ga0ugRNjXzLX7cjJ/X5kaL8xNzRjT0OTsJ9vJUkAL/FwoHek8w50Tzw==";
+        };
+        _TZozTDmW = {
+            "id" = "TZozTDmW";
+            "file" = "mercurizer-26.4-1.0.2+0.9.4.jar";
+            "hash" = "sha512-waLkIeo6uXAw1gNj7az/KaK5cjq2wf3SIJ0x/AM61hTAdn/vc0TxJJrLFzxP9v/6avbiz+oZhPI1XlHQIbKwLg==";
+        };
     in {
         "xM8bZKsK" = _xM8bZKsK;
         "cw0hZthz" = _cw0hZthz;
@@ -446,23 +596,54 @@ let
         "iblTDwle" = _iblTDwle;
         "eicP0LQL" = _eicP0LQL;
         "rB7uH1Dy" = _rB7uH1Dy;
-        "fabric-1.21.11" = _hP6Zbh6e;
-        "fabric-26.1" = _SJrDiJH3;
-        "fabric-26.1.1" = _RK2hPc9x;
-        "fabric-26.1.2" = _RzFnSMpx;
-        "fabric-26.2" = _eicP0LQL;
-        "fabric-26.3" = _rB7uH1Dy;
-        "fabric-1.21" = _GAFL5GLP;
-        "fabric-1.21.1" = _BNG2qe5d;
-        "fabric-1.21.2" = _6OS5GxGN;
-        "fabric-1.21.3" = _6OS5GxGN;
-        "fabric-1.21.4" = _yFtVNSUD;
-        "fabric-1.21.5" = _kSkyan9E;
-        "fabric-1.21.6" = _cETrc4Gi;
-        "fabric-1.21.7" = _cETrc4Gi;
-        "fabric-1.21.8" = _cETrc4Gi;
-        "fabric-1.21.9" = _iblTDwle;
-        "fabric-1.21.10" = _iblTDwle;
+        "7cTDMdBV" = _7cTDMdBV;
+        "pwXsWQTV" = _pwXsWQTV;
+        "NeoBskyl" = _NeoBskyl;
+        "16ZzPjJB" = _16ZzPjJB;
+        "P2AwHQUC" = _P2AwHQUC;
+        "2TrSa6vF" = _2TrSa6vF;
+        "z4GQ0vgA" = _z4GQ0vgA;
+        "K4X8jqLl" = _K4X8jqLl;
+        "YL7QgDo4" = _YL7QgDo4;
+        "zta3KKjW" = _zta3KKjW;
+        "UoJHqLa3" = _UoJHqLa3;
+        "K616XYkx" = _K616XYkx;
+        "TVFHEGob" = _TVFHEGob;
+        "8PPJJcKR" = _8PPJJcKR;
+        "Me2awezu" = _Me2awezu;
+        "E3dsQyIa" = _E3dsQyIa;
+        "lAW2iKWb" = _lAW2iKWb;
+        "KSoRwwio" = _KSoRwwio;
+        "YBcd9ky2" = _YBcd9ky2;
+        "Bf7bVslV" = _Bf7bVslV;
+        "oUNaPJNM" = _oUNaPJNM;
+        "qYGJ5GXG" = _qYGJ5GXG;
+        "3Kfqxbdi" = _3Kfqxbdi;
+        "XmIHhbBR" = _XmIHhbBR;
+        "ibD4n9JT" = _ibD4n9JT;
+        "83q5wUYC" = _83q5wUYC;
+        "REwWkvpy" = _REwWkvpy;
+        "uhjuWCCu" = _uhjuWCCu;
+        "7vBbOAal" = _7vBbOAal;
+        "TZozTDmW" = _TZozTDmW;
+        "fabric-1.21.11" = _qYGJ5GXG;
+        "fabric-26.1" = _3Kfqxbdi;
+        "fabric-26.1.1" = _XmIHhbBR;
+        "fabric-26.1.2" = _ibD4n9JT;
+        "fabric-26.2" = _83q5wUYC;
+        "fabric-26.3" = _7vBbOAal;
+        "fabric-1.21" = _Me2awezu;
+        "fabric-1.21.1" = _E3dsQyIa;
+        "fabric-1.21.2" = _lAW2iKWb;
+        "fabric-1.21.3" = _lAW2iKWb;
+        "fabric-1.21.4" = _KSoRwwio;
+        "fabric-1.21.5" = _YBcd9ky2;
+        "fabric-1.21.6" = _Bf7bVslV;
+        "fabric-1.21.7" = _Bf7bVslV;
+        "fabric-1.21.8" = _Bf7bVslV;
+        "fabric-1.21.9" = _oUNaPJNM;
+        "fabric-1.21.10" = _oUNaPJNM;
+        "fabric-26.4" = _TZozTDmW;
         "pkg-0.8.12-SNAPSHOT+mc1.21.11-local" = _xM8bZKsK;
         "pkg-0.8.12-SNAPSHOT+mc26.1-local" = _cw0hZthz;
         "pkg-0.8.12-SNAPSHOT+mc26.1.1-local" = _YQfahRJt;
@@ -537,7 +718,37 @@ let
         "pkg-0.7.3+mc1.21.10-1.0.1" = _iblTDwle;
         "pkg-0.9.2+mc26.2-1.2" = _eicP0LQL;
         "pkg-0.9.2+mc26.3-1.2" = _rB7uH1Dy;
-        "default" = _rB7uH1Dy;
+        "pkg-1.21-1.0+0.6.13" = _7cTDMdBV;
+        "pkg-1.21.1-1.0+0.8.15" = _pwXsWQTV;
+        "pkg-1.21.3-1.0+0.6.13" = _NeoBskyl;
+        "pkg-1.21.4-1.0+0.6.13" = _16ZzPjJB;
+        "pkg-1.21.5-1.0+0.6.13" = _P2AwHQUC;
+        "pkg-1.21.8-1.0+0.7.3" = _2TrSa6vF;
+        "pkg-1.21.10-1.0+0.7.3" = _z4GQ0vgA;
+        "pkg-1.21.11-1.0+0.8.15" = _K4X8jqLl;
+        "pkg-26.1-1.0+0.8.9" = _YL7QgDo4;
+        "pkg-26.1.1-1.0+0.8.9" = _zta3KKjW;
+        "pkg-26.1.2-1.0+0.9.4" = _UoJHqLa3;
+        "pkg-26.2-1.0+0.9.4" = _K616XYkx;
+        "pkg-26.3-1.0+0.9.4" = _TVFHEGob;
+        "pkg-26.4-1.0+0.9.4" = _8PPJJcKR;
+        "pkg-1.21-1.0.1+0.6.13" = _Me2awezu;
+        "pkg-1.21.1-1.0.1+0.8.15" = _E3dsQyIa;
+        "pkg-1.21.3-1.0.1+0.6.13" = _lAW2iKWb;
+        "pkg-1.21.4-1.0.1+0.6.13" = _KSoRwwio;
+        "pkg-1.21.5-1.0.1+0.6.13" = _YBcd9ky2;
+        "pkg-1.21.8-1.0.1+0.7.3" = _Bf7bVslV;
+        "pkg-1.21.10-1.0.1+0.7.3" = _oUNaPJNM;
+        "pkg-1.21.11-1.0.1+0.8.15" = _qYGJ5GXG;
+        "pkg-26.1-1.0.1+0.8.9" = _3Kfqxbdi;
+        "pkg-26.1.1-1.0.1+0.8.9" = _XmIHhbBR;
+        "pkg-26.1.2-1.0.1+0.9.4" = _ibD4n9JT;
+        "pkg-26.2-1.0.1+0.9.4" = _83q5wUYC;
+        "pkg-26.3-1.0.1+0.9.4" = _REwWkvpy;
+        "pkg-26.4-1.0.1+0.9.4" = _uhjuWCCu;
+        "pkg-26.3-1.0.2+0.9.4" = _7vBbOAal;
+        "pkg-26.4-1.0.2+0.9.4" = _TZozTDmW;
+        "default" = _TZozTDmW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mercurizer";

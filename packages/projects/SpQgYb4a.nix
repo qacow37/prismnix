@@ -61,6 +61,11 @@ let
             "file" = "HeartMod 3.2 26.3.jar";
             "hash" = "sha512-KByrnhIrHIoFPkhzb0uMVyD3LPlQkb3PVCV/vCV/44v4sGjPej6jNV6olFVL7bV07W74vw/fT+K0b9GDF/kPtg==";
         };
+        _jtB3FZOF = {
+            "id" = "jtB3FZOF";
+            "file" = "HeartMod 3.3.jar";
+            "hash" = "sha512-y3+FhFqI3EInpagHcbS7fP73g7AId/59q7gnQ/hRbpUlj4SvBbHsIRHVRg4zAA1Dl3vD+urxlSaRxNqZ16oawA==";
+        };
     in {
         "YBkwRl0g" = _YBkwRl0g;
         "M2ZocMrB" = _M2ZocMrB;
@@ -74,6 +79,7 @@ let
         "fIirsMBh" = _fIirsMBh;
         "N2xfNZc4" = _N2xfNZc4;
         "ZPxOzJps" = _ZPxOzJps;
+        "jtB3FZOF" = _jtB3FZOF;
         "fabric-1.18.1" = _YBkwRl0g;
         "fabric-1.21" = _M2ZocMrB;
         "fabric-1.21.1" = _M2ZocMrB;
@@ -89,6 +95,7 @@ let
         "fabric-26.1.2" = _N2xfNZc4;
         "fabric-26.2" = _N2xfNZc4;
         "fabric-26.3" = _ZPxOzJps;
+        "fabric-26.4" = _jtB3FZOF;
         "pkg-1.0" = _5LhPGvIv;
         "pkg-2.0" = _dVg1rmy3;
         "pkg-2.1" = _DfVsSWiT;
@@ -99,7 +106,8 @@ let
         "pkg-3.1" = _fIirsMBh;
         "pkg-3.2-26.2" = _N2xfNZc4;
         "pkg-3.2-26.3" = _ZPxOzJps;
-        "default" = _ZPxOzJps;
+        "pkg-3.3" = _jtB3FZOF;
+        "default" = _jtB3FZOF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "heart-mod";

@@ -51,6 +51,16 @@ let
             "file" = "stretchy-leash-3.0.0+26.1.2.jar";
             "hash" = "sha512-Ax8ScwKSsh6A0ypfAGDaCTau2tUp+YRDFf9DtE8We6h628sCkiLuHcU1fskhDJfnfD/QbozrsP2zJ4RgKxA2MA==";
         };
+        _wvArDxcV = {
+            "id" = "wvArDxcV";
+            "file" = "stretchy-leash-3.0.1+26.1.2.jar";
+            "hash" = "sha512-X70UHYuSIUrLl9s9T37YksDkRrLqN5vL+FBuzY6JvtAH1COylN6Ipg52WlzgVEPIfgGgHFnRUXLJmb6+htNj2Q==";
+        };
+        _NN4JaQyS = {
+            "id" = "NN4JaQyS";
+            "file" = "stretchy-leash-3.0.1+26.4.jar";
+            "hash" = "sha512-46XOyqDzYi26/+Xa/EedDvQ6rdKUem00c8pQXc7Mnx66xCuDh9bWaSFUnWkquEQCU+BdGHYHet4DXT7KcVp/gA==";
+        };
     in {
         "f3iGYmEm" = _f3iGYmEm;
         "ydnBRguL" = _ydnBRguL;
@@ -62,6 +72,8 @@ let
         "C0KQLzTx" = _C0KQLzTx;
         "PwZcrAbt" = _PwZcrAbt;
         "yewvryEP" = _yewvryEP;
+        "wvArDxcV" = _wvArDxcV;
+        "NN4JaQyS" = _NN4JaQyS;
         "fabric-1.19.4" = _71KAOwcT;
         "fabric-1.20" = _71KAOwcT;
         "fabric-1.20.1" = _71KAOwcT;
@@ -82,11 +94,12 @@ let
         "fabric-1.21.9" = _C0KQLzTx;
         "fabric-1.21.10" = _C0KQLzTx;
         "fabric-1.21.11" = _PwZcrAbt;
-        "fabric-26.1" = _yewvryEP;
-        "fabric-26.1.1" = _yewvryEP;
-        "fabric-26.1.2" = _yewvryEP;
-        "fabric-26.2" = _yewvryEP;
-        "fabric-26.3" = _yewvryEP;
+        "fabric-26.1" = _wvArDxcV;
+        "fabric-26.1.1" = _wvArDxcV;
+        "fabric-26.1.2" = _wvArDxcV;
+        "fabric-26.2" = _wvArDxcV;
+        "fabric-26.3" = _wvArDxcV;
+        "fabric-26.4" = _NN4JaQyS;
         "pkg-1.0.0+1.20.6" = _f3iGYmEm;
         "pkg-1.0.1+1.20.6" = _ydnBRguL;
         "pkg-2.0.0+1.21" = _P0ovmkOk;
@@ -97,7 +110,9 @@ let
         "pkg-3.0.0+1.21.8" = _C0KQLzTx;
         "pkg-3.0.0+1.21.11" = _PwZcrAbt;
         "pkg-3.0.0+26.1.2" = _yewvryEP;
-        "default" = _yewvryEP;
+        "pkg-3.0.1+26.1.2" = _wvArDxcV;
+        "pkg-3.0.1+26.4" = _NN4JaQyS;
+        "default" = _NN4JaQyS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stretchy-leash";

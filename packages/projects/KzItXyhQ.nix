@@ -71,6 +71,16 @@ let
             "file" = "Tooniverse_64x_v1.5.0_for_26.3-26.4.zip";
             "hash" = "sha512-2Mi8/QmUziJDBKRxyARMVf6AIcTUGGL/2sVQW5qOgCdhQiWvEGpJBkJKEpk56Atl1pn6mQU6LF8wa3ji5Mgo+A==";
         };
+        _zUgkMH8R = {
+            "id" = "zUgkMH8R";
+            "file" = "Tooniverse_64x_v1.5.1_for_26.3-26.4.zip";
+            "hash" = "sha512-tQXsKbkveTpMeVE1WswcsGK4XMO7qQeyp5Zx2fe0pDxr9MSh37SRyDozdQoeTOD+IIxSSdLAmS2r4bTcgTv1pQ==";
+        };
+        _Z9uMMGwD = {
+            "id" = "Z9uMMGwD";
+            "file" = "Tooniverse_64x_v1.5.2_for_26.3-26.4.zip";
+            "hash" = "sha512-sorMQjVIIA12NTa3RmMcMVf2DUo3KRdWIJVmJOHRfI1Y6N88nJGQ22bj8dWtoyEC6tu/JNl1+TIqYGdJCAD+ag==";
+        };
     in {
         "JE9w19Uk" = _JE9w19Uk;
         "hsemS7Jq" = _hsemS7Jq;
@@ -86,6 +96,8 @@ let
         "rQTgtr2V" = _rQTgtr2V;
         "YeQH2hIC" = _YeQH2hIC;
         "C5QFAcqc" = _C5QFAcqc;
+        "zUgkMH8R" = _zUgkMH8R;
+        "Z9uMMGwD" = _Z9uMMGwD;
         "minecraft-1.21.4" = _9q85lSrw;
         "minecraft-1.17" = _hsemS7Jq;
         "minecraft-1.17.1" = _hsemS7Jq;
@@ -113,7 +125,8 @@ let
         "minecraft-1.21.9" = _4v8wGfi4;
         "minecraft-1.21.10" = _4v8wGfi4;
         "minecraft-1.21.11" = _YeQH2hIC;
-        "minecraft-26.3" = _C5QFAcqc;
+        "minecraft-26.3" = _Z9uMMGwD;
+        "minecraft-26.4" = _Z9uMMGwD;
         "pkg-1.4.0" = _JE9w19Uk;
         "pkg-1.2.7" = _hsemS7Jq;
         "pkg-1.3.0" = _6QRNoB6T;
@@ -128,7 +141,9 @@ let
         "pkg-1.4.8" = _rQTgtr2V;
         "pkg-1.4.9" = _YeQH2hIC;
         "pkg-1.5.0" = _C5QFAcqc;
-        "default" = _C5QFAcqc;
+        "pkg-1.5.1" = _zUgkMH8R;
+        "pkg-1.5.2" = _Z9uMMGwD;
+        "default" = _Z9uMMGwD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tooniverse-64x";

@@ -176,6 +176,16 @@ let
             "file" = "auroral-26.1.2-1.5.12.jar";
             "hash" = "sha512-jS+d+ysbwiuFMmtmMGy4KFS5CntHlpEWrvUZFxXCirRqzYa4cy44NJhY2HECh2ZV7AQ2ZQENjga7mmaTf8zobQ==";
         };
+        _AGzf9GDB = {
+            "id" = "AGzf9GDB";
+            "file" = "auroral-26.3-1.5.12.jar";
+            "hash" = "sha512-SjlcbIIfgp/wxTjmUKikZRUFqyHOsHYgyg8ohFGj70h6tSTFkeNgS2UhPfEHqPNQ9eUtY52TNi1Z9M1QSgEdhQ==";
+        };
+        _WNIjzrxV = {
+            "id" = "WNIjzrxV";
+            "file" = "auroral-26.4-1.5.12.jar";
+            "hash" = "sha512-VwGPvdDTv2aJxzjATABWb+HP8U7R4LbSGupT69z8frenPJmW4IwA2F5Bu8TS6HjWt7i0hQvPE3nV/LT0N9YB/g==";
+        };
     in {
         "G5h0KbON" = _G5h0KbON;
         "km4r1TOl" = _km4r1TOl;
@@ -212,10 +222,14 @@ let
         "TLLDWdBr" = _TLLDWdBr;
         "fc6HJfQ7" = _fc6HJfQ7;
         "VxRPEwCr" = _VxRPEwCr;
+        "AGzf9GDB" = _AGzf9GDB;
+        "WNIjzrxV" = _WNIjzrxV;
         "neoforge-1.21.11" = _VWSfa2HW;
         "neoforge-1.21.1" = _fc6HJfQ7;
         "neoforge-26.1.1" = _hxn2CUjP;
         "neoforge-26.1.2" = _VxRPEwCr;
+        "neoforge-26.3" = _AGzf9GDB;
+        "neoforge-26.4" = _WNIjzrxV;
         "pkg-1.21.11-1.0.2" = _G5h0KbON;
         "pkg-1.21.11-1.0.3" = _km4r1TOl;
         "pkg-1.0.4" = _VWSfa2HW;
@@ -251,7 +265,9 @@ let
         "pkg-1.21.1-1.1.5" = _TLLDWdBr;
         "pkg-1.21.1-1.1.6" = _fc6HJfQ7;
         "pkg-26.1.2-1.5.12" = _VxRPEwCr;
-        "default" = _VxRPEwCr;
+        "pkg-26.3-1.5.12" = _AGzf9GDB;
+        "pkg-26.4-1.5.12" = _WNIjzrxV;
+        "default" = _WNIjzrxV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auroral";

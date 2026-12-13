@@ -26,19 +26,33 @@ let
             "file" = "createcardboardthings-1.21.1-1.0.2.jar";
             "hash" = "sha512-g0Jtbo9Oai1pWF5wdbL4HEDBmrS9TnmGunSgr0yciG6bfT0eL2zPl1IaTYieeCI/fp0uUYHvIaowkcCh5VbS4g==";
         };
+        _zLN1HvE1 = {
+            "id" = "zLN1HvE1";
+            "file" = "createcardboardthings-1.20.1-1.0.3a.jar";
+            "hash" = "sha512-9Y3WrUOe/bQdecaTiTjJBLd/vOKfLvt9owGtAjb/6oY61ft1RN2zeIXpAsputaBms/b0A8RySPeIkah/qZ7Xtw==";
+        };
+        _WdaNbkWJ = {
+            "id" = "WdaNbkWJ";
+            "file" = "createcardboardthings-1.21.1-1.0.3a.jar";
+            "hash" = "sha512-k0QRSrkn1TOKDl0isZDpz5e9xy+wZRigT5YR33iPo1viBINkDDXgGtz9a9d9c980FmZGhcmHMJEsr84M7F5SIw==";
+        };
     in {
         "qriHTQRd" = _qriHTQRd;
         "VPsyhJIe" = _VPsyhJIe;
         "qxU8vBRl" = _qxU8vBRl;
         "JtKqioBF" = _JtKqioBF;
         "bFj62Y6L" = _bFj62Y6L;
-        "forge-1.20.1" = _JtKqioBF;
-        "neoforge-1.21.1" = _bFj62Y6L;
+        "zLN1HvE1" = _zLN1HvE1;
+        "WdaNbkWJ" = _WdaNbkWJ;
+        "forge-1.20.1" = _zLN1HvE1;
+        "neoforge-1.21.1" = _WdaNbkWJ;
         "pkg-1.0.0-1.20.1" = _qriHTQRd;
         "pkg-1.0.1-1.20.1" = _VPsyhJIe;
         "pkg-1.21.1-1.0.2" = _bFj62Y6L;
         "pkg-1.20.1-1.0.2" = _JtKqioBF;
-        "default" = _bFj62Y6L;
+        "pkg-1.20.1-1.0.3a" = _zLN1HvE1;
+        "pkg-1.21.1-1.0.3a" = _WdaNbkWJ;
+        "default" = _WdaNbkWJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-cardboard-things";

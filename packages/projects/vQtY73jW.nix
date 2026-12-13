@@ -71,6 +71,16 @@ let
             "file" = "night-vision-datapack-26.3.jar";
             "hash" = "sha512-ClIH5VNeY6fFM3qDEN15pGsacXs3kImkRexYISa2I+UCYN6eV1TArAvZ+MgpF1HmZE9G/1f6rHkdvw4aH74uSg==";
         };
+        _7fqETVkl = {
+            "id" = "7fqETVkl";
+            "file" = "night-vision-dp_1.0.0-26.4.zip";
+            "hash" = "sha512-fBq9vsgtyRlFOxmvF8vZx47DNL4kJ4DkXFabjefEr3Uvgw87HSwNQo6xmr34XU31S06gMjYWW/uW0k8a1A73qQ==";
+        };
+        _yeY1synC = {
+            "id" = "yeY1synC";
+            "file" = "night-vision-datapack-1.0.0.jar";
+            "hash" = "sha512-3jnfetGLuM0dQpbTrToyF666hXM5Y/yPoiFSC3unR8IMCy/Cgv7KhNr5E2h5D3Sf0SrkqEs6Ib3J69AAfMG6Xg==";
+        };
     in {
         "PR5LZZ4X" = _PR5LZZ4X;
         "QGvbqXLh" = _QGvbqXLh;
@@ -86,6 +96,8 @@ let
         "30PEaEii" = _30PEaEii;
         "F8DvoVXf" = _F8DvoVXf;
         "haBx5w8p" = _haBx5w8p;
+        "7fqETVkl" = _7fqETVkl;
+        "yeY1synC" = _yeY1synC;
         "datapack-1.21" = _fMVMMKfg;
         "datapack-1.21.1" = _fMVMMKfg;
         "datapack-1.21.2" = _fMVMMKfg;
@@ -116,6 +128,7 @@ let
         "datapack-24w45a" = _fMVMMKfg;
         "datapack-24w46a" = _fMVMMKfg;
         "datapack-26.3" = _F8DvoVXf;
+        "datapack-26.4" = _7fqETVkl;
         "fabric-1.21" = _30PEaEii;
         "fabric-1.21.1" = _30PEaEii;
         "fabric-1.21.2" = _30PEaEii;
@@ -146,6 +159,7 @@ let
         "fabric-24w45a" = _30PEaEii;
         "fabric-24w46a" = _30PEaEii;
         "fabric-26.3" = _haBx5w8p;
+        "fabric-26.4" = _yeY1synC;
         "forge-1.21" = _30PEaEii;
         "forge-1.21.1" = _30PEaEii;
         "forge-1.21.2" = _30PEaEii;
@@ -176,6 +190,7 @@ let
         "forge-24w45a" = _30PEaEii;
         "forge-24w46a" = _30PEaEii;
         "forge-26.3" = _haBx5w8p;
+        "forge-26.4" = _yeY1synC;
         "neoforge-1.21" = _30PEaEii;
         "neoforge-1.21.1" = _30PEaEii;
         "neoforge-1.21.2" = _30PEaEii;
@@ -206,6 +221,7 @@ let
         "neoforge-24w45a" = _30PEaEii;
         "neoforge-24w46a" = _30PEaEii;
         "neoforge-26.3" = _haBx5w8p;
+        "neoforge-26.4" = _yeY1synC;
         "quilt-1.21" = _30PEaEii;
         "quilt-1.21.1" = _30PEaEii;
         "quilt-1.21.2" = _30PEaEii;
@@ -236,15 +252,16 @@ let
         "quilt-24w45a" = _30PEaEii;
         "quilt-24w46a" = _30PEaEii;
         "quilt-26.3" = _haBx5w8p;
+        "quilt-26.4" = _yeY1synC;
         "pkg-0.0.0" = _PR5LZZ4X;
         "pkg-0.0.0-MOD" = _QGvbqXLh;
         "pkg-0.1.0" = _RveNppuh;
         "pkg-0.1.0-MOD" = _oj2JGQB7;
         "pkg-0.2.0" = _P0CLZRyM;
         "pkg-0.2.0-MOD" = _Q8MViqW0;
-        "pkg-1.0.0" = _F8DvoVXf;
-        "pkg-1.0.0-mod" = _haBx5w8p;
-        "default" = _haBx5w8p;
+        "pkg-1.0.0" = _7fqETVkl;
+        "pkg-1.0.0-mod" = _yeY1synC;
+        "default" = _yeY1synC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "night-vision-datapack";

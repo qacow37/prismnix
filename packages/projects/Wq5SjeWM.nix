@@ -3741,6 +3741,16 @@ let
             "file" = "fancymenu_neoforge_3.11.2_MC_26.3.jar";
             "hash" = "sha512-pz3IClHx7fAFu6wc9jeQM26qP3r7e0zSlZcFvxKlhNrH82V58Et5bov86nWvqjHKlJyYs7fNIdRNNeDSrBNNPw==";
         };
+        _cLOj8Pui = {
+            "id" = "cLOj8Pui";
+            "file" = "fancymenu_fabric_3.11.3_MC_26.4.jar";
+            "hash" = "sha512-hVZFBd/Ki5YjSfgiD48YBHwA0yp0lC/Y3NXXg33jxJl9SQmQIXnzt0WmYsNhPV0fIP3H8+yBCRKgBsvyps9Z9A==";
+        };
+        _j0Hjzfa2 = {
+            "id" = "j0Hjzfa2";
+            "file" = "fancymenu_neoforge_3.11.3_MC_26.4.jar";
+            "hash" = "sha512-4NB6sPgAYa3ntSiNQyFbvvCOukHKWhmkUbrfy6jA6/VSxKoMfd/Tv5o0iLUXjG+xVJuCT0ZFMOGDYs4VpbSbOg==";
+        };
     in {
         "C5a37yo2" = _C5a37yo2;
         "s3QAe6wC" = _s3QAe6wC;
@@ -4490,6 +4500,8 @@ let
         "fHMM8HIP" = _fHMM8HIP;
         "xnOSA1R4" = _xnOSA1R4;
         "bEMdCbdW" = _bEMdCbdW;
+        "cLOj8Pui" = _cLOj8Pui;
+        "j0Hjzfa2" = _j0Hjzfa2;
         "forge-1.12" = _VCIrxpB6;
         "forge-1.12.1" = _VCIrxpB6;
         "forge-1.12.2" = _VCIrxpB6;
@@ -4540,6 +4552,7 @@ let
         "fabric-26.1.2" = _b5ZEJIYj;
         "fabric-26.2" = _Y9nzPNvf;
         "fabric-26.3" = _xnOSA1R4;
+        "fabric-26.4" = _cLOj8Pui;
         "neoforge-1.20.4" = _EX9HJeRD;
         "neoforge-1.20.5" = _KYFojaDG;
         "neoforge-1.20.6" = _P4T8YHjz;
@@ -4556,6 +4569,7 @@ let
         "neoforge-26.1.2" = _pt5eo5SH;
         "neoforge-26.2" = _fHMM8HIP;
         "neoforge-26.3" = _bEMdCbdW;
+        "neoforge-26.4" = _j0Hjzfa2;
         "pkg-2.12.9-1.12-1.12.2-forge" = _C5a37yo2;
         "pkg-2.12.9-1.16.2-1.16.5-forge" = _s3QAe6wC;
         "pkg-2.12.9-1.18.2-forge" = _YFqkqHgX;
@@ -5304,7 +5318,9 @@ let
         "pkg-3.11.2-26.2-neoforge" = _fHMM8HIP;
         "pkg-3.11.2-26.3-fabric" = _xnOSA1R4;
         "pkg-3.11.2-26.3-neoforge" = _bEMdCbdW;
-        "default" = _bEMdCbdW;
+        "pkg-3.11.3-26.4-fabric" = _cLOj8Pui;
+        "pkg-3.11.3-26.4-neoforge" = _j0Hjzfa2;
+        "default" = _j0Hjzfa2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancymenu";

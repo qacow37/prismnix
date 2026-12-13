@@ -321,6 +321,26 @@ let
             "file" = "novoatlas-fabric-1.8.2+1.21.1.jar";
             "hash" = "sha512-tYWp1rxRPOf/muW2b2W5Jbbjyjs1G0jvn+OkVSJO243wG+AUeND9ti3akcA8P6uwifS0kYRcKd8eBNSY0j+epw==";
         };
+        _E0aVnC0i = {
+            "id" = "E0aVnC0i";
+            "file" = "novoatlas-neoforge-1.9.2+26.3.x.jar";
+            "hash" = "sha512-dZTrb6faSp0SowE9aW7bQx1KUlb7nhCvzhrueEIdqsFS/8ne2OXt++GHnc9i3cTFbmXisbjw7iqTEB1xnGLAqw==";
+        };
+        _CqYGmjCy = {
+            "id" = "CqYGmjCy";
+            "file" = "novoatlas-fabric-1.9.2+26.3.x.jar";
+            "hash" = "sha512-vEfePWhF7S6Dqa7M4/X+0ngmly4GaZ3DBDp/cw9XbAs/hanSKQVc+33iq/SFlA6PcunlaXI/7upZlAKbuq7E4w==";
+        };
+        _T1pUiyYb = {
+            "id" = "T1pUiyYb";
+            "file" = "novoatlas-neoforge-1.9.2+26.4.x.jar";
+            "hash" = "sha512-D2IVYpioqRAUd8pAt0q8qY20nosTBYzhTH8y8KMiK5/k3nhX5X72IUdeCKrRuJ0FImpHqScPnpVyGIOa6o8Jug==";
+        };
+        _htuJ4L7Z = {
+            "id" = "htuJ4L7Z";
+            "file" = "novoatlas-fabric-1.9.2+26.4.x.jar";
+            "hash" = "sha512-7EeQMtG1ZV4n+RisZfDOZ5KUbcinPLvycICaIAN8kXPueBhF1VjolS+jeu2wC53naIXqJXe1+c47qeACws+9cA==";
+        };
     in {
         "SZpX9uRC" = _SZpX9uRC;
         "uitAcYtc" = _uitAcYtc;
@@ -386,6 +406,10 @@ let
         "mbQdDkQa" = _mbQdDkQa;
         "oHWwM5sN" = _oHWwM5sN;
         "y7Eknkzh" = _y7Eknkzh;
+        "E0aVnC0i" = _E0aVnC0i;
+        "CqYGmjCy" = _CqYGmjCy;
+        "T1pUiyYb" = _T1pUiyYb;
+        "htuJ4L7Z" = _htuJ4L7Z;
         "fabric-1.21.2" = _kzPjb90g;
         "fabric-1.21.3" = _kzPjb90g;
         "fabric-1.21.4" = _kzPjb90g;
@@ -405,7 +429,9 @@ let
         "fabric-26.1.1" = _GypyiPxF;
         "fabric-26.1.2" = _GypyiPxF;
         "fabric-26.2" = _mbQdDkQa;
-        "fabric-26.3" = _S3JujDfo;
+        "fabric-26.3" = _CqYGmjCy;
+        "fabric-26.4" = _htuJ4L7Z;
+        "fabric-26.4.1-rc-1" = _htuJ4L7Z;
         "quilt-1.21.2" = _kzPjb90g;
         "quilt-1.21.3" = _kzPjb90g;
         "quilt-1.21.4" = _kzPjb90g;
@@ -425,7 +451,9 @@ let
         "quilt-26.1.1" = _GypyiPxF;
         "quilt-26.1.2" = _GypyiPxF;
         "quilt-26.2" = _mbQdDkQa;
-        "quilt-26.3" = _S3JujDfo;
+        "quilt-26.3" = _CqYGmjCy;
+        "quilt-26.4" = _htuJ4L7Z;
+        "quilt-26.4.1-rc-1" = _htuJ4L7Z;
         "neoforge-1.21.4" = _J2r4obFj;
         "neoforge-1.21.5" = _J2r4obFj;
         "neoforge-1.21.6" = _J2r4obFj;
@@ -440,7 +468,9 @@ let
         "neoforge-26.1.1" = _zRL73Mkh;
         "neoforge-26.1.2" = _zRL73Mkh;
         "neoforge-26.2" = _vMYsP3JE;
-        "neoforge-26.3" = _5Cbb7MJX;
+        "neoforge-26.3" = _E0aVnC0i;
+        "neoforge-26.4" = _T1pUiyYb;
+        "neoforge-26.4.1-rc-1" = _T1pUiyYb;
         "forge-1.20" = _utAV0AEA;
         "forge-1.20.1" = _utAV0AEA;
         "pkg-1.0.0+fabric" = _SZpX9uRC;
@@ -476,7 +506,9 @@ let
         "pkg-1.8.1+1.21.1" = _JqO9H8Ws;
         "pkg-1.8.2+26.2.x" = _mbQdDkQa;
         "pkg-1.8.2+1.21.1" = _y7Eknkzh;
-        "default" = _y7Eknkzh;
+        "pkg-1.9.2+26.3.x" = _CqYGmjCy;
+        "pkg-1.9.2+26.4.x" = _htuJ4L7Z;
+        "default" = _htuJ4L7Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "novoatlas";

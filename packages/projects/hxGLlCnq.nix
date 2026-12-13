@@ -706,6 +706,16 @@ let
             "file" = "jobsplus-fabric-21.2.5.jar";
             "hash" = "sha512-NWreI3rFgCeqJggc8uuPcLWdWR3HeWeedup4bk5+i1LlCp4bjKv+6utH0d0zxX8shL7cCORVYdMxsrrkLdqWHw==";
         };
+        _dzLtmkXi = {
+            "id" = "dzLtmkXi";
+            "file" = "jobsplus-fabric-22.2.0.jar";
+            "hash" = "sha512-60fFtOYJa10NHYw2aT3hlte234Lz7b54Aysp7EH77kcWq9QxrxbJAmu8eNf6G5jh6gK8a1JBoviN+/lTcFYW7A==";
+        };
+        _HY8CYVI7 = {
+            "id" = "HY8CYVI7";
+            "file" = "jobsplus-neoforge-22.2.0.jar";
+            "hash" = "sha512-7R0znamkqtGopKD8tKPgHIfUwwUdnMJIpfn6Dju0brv4dkRxcQPi0VW0OiRlyd6qZsxPATczZOx3ZgRqjuoVsA==";
+        };
     in {
         "HGC4xRKD" = _HGC4xRKD;
         "HzPPbz28" = _HzPPbz28;
@@ -848,6 +858,8 @@ let
         "HHK264G0" = _HHK264G0;
         "7IfdEG8v" = _7IfdEG8v;
         "8v0484qJ" = _8v0484qJ;
+        "dzLtmkXi" = _dzLtmkXi;
+        "HY8CYVI7" = _HY8CYVI7;
         "fabric-1.20.1" = _5pRuEOKD;
         "fabric-1.21" = _vzzpdCl9;
         "fabric-1.21.1" = _vzzpdCl9;
@@ -861,6 +873,7 @@ let
         "fabric-26.1.1" = _M3uT9eBR;
         "fabric-26.1.2" = _Xl4qxhj0;
         "fabric-26.2" = _8v0484qJ;
+        "fabric-26.3" = _dzLtmkXi;
         "forge-1.20.1" = _UIxSglQx;
         "neoforge-1.21" = _HHK264G0;
         "neoforge-1.21.1" = _HHK264G0;
@@ -874,6 +887,7 @@ let
         "neoforge-26.1.1" = _NmYyEzpB;
         "neoforge-26.1.2" = _j8e0bLhO;
         "neoforge-26.2" = _7IfdEG8v;
+        "neoforge-26.3" = _HY8CYVI7;
         "pkg-1.3" = _HzPPbz28;
         "pkg-1.3.2" = _S1RZqd7U;
         "pkg-1.3.3" = _QWM2Lzxg;
@@ -943,7 +957,8 @@ let
         "pkg-19.1.2" = _OwdOmog1;
         "pkg-9.0.2" = _HHK264G0;
         "pkg-21.2.5" = _8v0484qJ;
-        "default" = _8v0484qJ;
+        "pkg-22.2.0" = _HY8CYVI7;
+        "default" = _HY8CYVI7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jobsplus";

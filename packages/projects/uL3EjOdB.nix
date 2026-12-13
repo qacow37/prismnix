@@ -111,6 +111,11 @@ let
             "file" = "TextTunnels-1.4.0+1.21.11.jar";
             "hash" = "sha512-xV5LwvzXBZuuE5WtsrlnH0OMmoXKdyMlciW8+GoNE1lzc9T6/mRYWFI6UWEb9xNXPZ1WkI9XMBjiATooiPaX4Q==";
         };
+        _CbCUlhmY = {
+            "id" = "CbCUlhmY";
+            "file" = "TextTunnels-1.4.1+26.4.jar";
+            "hash" = "sha512-F9UtFBVZDDHMySS9D7czBEcefAbfwRlMJcAhUCXa5MEurTx5DUnll40E55SpvN9VmUrwq22k7sERuMDxI3MBWQ==";
+        };
     in {
         "ik5fw6jy" = _ik5fw6jy;
         "S6Wnv3du" = _S6Wnv3du;
@@ -134,6 +139,7 @@ let
         "FIc7zs9c" = _FIc7zs9c;
         "UTIXiaZN" = _UTIXiaZN;
         "7Wj5y9jK" = _7Wj5y9jK;
+        "CbCUlhmY" = _CbCUlhmY;
         "fabric-1.21.3" = _zKs8NewY;
         "fabric-1.21" = _zKs8NewY;
         "fabric-1.21.1" = _zKs8NewY;
@@ -151,6 +157,7 @@ let
         "fabric-26.1.2" = _YswR72ze;
         "fabric-26.2" = _oUMejNDy;
         "fabric-26.3" = _UTIXiaZN;
+        "fabric-26.4" = _CbCUlhmY;
         "pkg-1.0.0" = _S6Wnv3du;
         "pkg-1.0.1" = _X6oAh7cb;
         "pkg-1.0.2" = _6tig6CF5;
@@ -171,7 +178,8 @@ let
         "pkg-1.3.5+26.3" = _FIc7zs9c;
         "pkg-1.4.0+26.3" = _UTIXiaZN;
         "pkg-1.4.0+1.21.11" = _7Wj5y9jK;
-        "default" = _7Wj5y9jK;
+        "pkg-1.4.1+26.4" = _CbCUlhmY;
+        "default" = _CbCUlhmY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "text-tunnels";

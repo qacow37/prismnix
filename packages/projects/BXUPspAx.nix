@@ -481,6 +481,376 @@ let
             "file" = "apple-enchant-1.3.3+1.20.1-forge.jar";
             "hash" = "sha512-UANZLYe7HZrfQorQRyXlQUv4BY93aOXQOe1IzyFpkqdIqBHQEqR1rc/9BY4jd6tsP1QdjC+zW1FLV+Ewe7fZTw==";
         };
+        _hA1XBw3B = {
+            "id" = "hA1XBw3B";
+            "file" = "apple-enchant-1.3.4+mc26.4-datapack.zip";
+            "hash" = "sha512-PV7nzuZCc5Wnf0eCTui81MN/EVmn3qPKiBa49mBa1X1m8qJe1dBhtR2Bom7AigndXjLYx3VPmiEOF7oBLy17yg==";
+        };
+        _6UrGpV4U = {
+            "id" = "6UrGpV4U";
+            "file" = "apple-enchant-1.3.4+mc1.20.1-forge.jar";
+            "hash" = "sha512-g4DSiQwa21yq5KayPGkFJOhBNxGHd9NKcd8xkwirTzholbvyYJ4J3WD99LRXco/ZChWQ9nDY6nctIMAi7ea/vA==";
+        };
+        _VUrzXBLH = {
+            "id" = "VUrzXBLH";
+            "file" = "apple-enchant-1.3.4+mc26.4-fabric.jar";
+            "hash" = "sha512-xRIreXhms8A1b0DA7AuaWaak7jjNztPKyxxWj0NFvOQrc6JqRZlvcJTyn4pJUZe1tHEYq4mCeJZ6qWoXFHN19Q==";
+        };
+        _vZ8w5X1d = {
+            "id" = "vZ8w5X1d";
+            "file" = "apple-enchant-1.3.4+mc1.21.3-datapack.zip";
+            "hash" = "sha512-4WX1XapJBheV42LuWDn3hi+4kaApdrfXjdsZNUsnK+xLFMr5C2EXK5ooHcbNOnMWncGjNdzfmIuePRrVB0YIng==";
+        };
+        _5y9fkJHH = {
+            "id" = "5y9fkJHH";
+            "file" = "apple-enchant-1.3.4+mc1.20.1-fabric-quilt.jar";
+            "hash" = "sha512-pn8W6ye27JVh03r0AyvThn7g12s1A2yZzdgmreiahPZ+kccxfZOj+GAD7h6qjXfoUg3UYT/OGyDhRbyCioiYkA==";
+        };
+        _uiPAAfAo = {
+            "id" = "uiPAAfAo";
+            "file" = "apple-enchant-1.3.4+mc1.21.3-neoforge.jar";
+            "hash" = "sha512-ZAXw8ytmJ5PL/inYbkG8ilBNqyfgdJBk8PCwSsPM8jtC3qn1dGJjUIFbDBPA4N0sjBSnbueTMUPh9Z9gee/C5Q==";
+        };
+        _UiCYC8BM = {
+            "id" = "UiCYC8BM";
+            "file" = "apple-enchant-1.3.4+mc1.21.3-forge.jar";
+            "hash" = "sha512-fuGBusBRKU0KPr8fyrSfKGK0cfujBRB+GF7jSGFKnCAWLxjtqR664TIf3KCvCFbM1JTbl4zSjGTyF4I5FCQdWw==";
+        };
+        _wuqTqQhK = {
+            "id" = "wuqTqQhK";
+            "file" = "apple-enchant-1.3.4+mc1.21.2-datapack.zip";
+            "hash" = "sha512-4WX1XapJBheV42LuWDn3hi+4kaApdrfXjdsZNUsnK+xLFMr5C2EXK5ooHcbNOnMWncGjNdzfmIuePRrVB0YIng==";
+        };
+        _3aybLQo7 = {
+            "id" = "3aybLQo7";
+            "file" = "apple-enchant-1.3.4+mc1.21.3-fabric-quilt.jar";
+            "hash" = "sha512-0BG+5LEVuysD8Py1wC5bDxBPcCM0I+I5g59Da7hok7nUh6Tkqj4DnoXuB0TWnUYKmz+vkzcsJs1BtRUuHZYD2w==";
+        };
+        _e7fkOAMU = {
+            "id" = "e7fkOAMU";
+            "file" = "apple-enchant-1.3.4+mc1.21.2-neoforge.jar";
+            "hash" = "sha512-BRHaPEI3WtwADs88w1wkIJ3ncGmQwENqrJVrBHOel27aSynDMMdLErb8Sbwbd/tnbhj5rsA57J0KS7H2h0dPVg==";
+        };
+        _VRhvpkOZ = {
+            "id" = "VRhvpkOZ";
+            "file" = "apple-enchant-1.3.4+mc1.21.2-fabric-quilt.jar";
+            "hash" = "sha512-UAdCugp9YRUQh1WVUfbsjSW4Rh/NZVMDzjeK3v7JNa5wNv+vS/vbnN19orhwRipvo8bQHEqO8AWq4JjW+1+qqQ==";
+        };
+        _L2Rsl023 = {
+            "id" = "L2Rsl023";
+            "file" = "apple-enchant-1.3.4+mc1.21.1-datapack.zip";
+            "hash" = "sha512-2JiLFY4bIWzqr7IkSMi9QYJCcaaed4kMLSz04mKOVD8rQ6BZm1B84Xuyb2G7w/R3hubO3yn8evSW2/Te/4C7JA==";
+        };
+        _ynIaCwbX = {
+            "id" = "ynIaCwbX";
+            "file" = "apple-enchant-1.3.4+mc1.21.1-neoforge.jar";
+            "hash" = "sha512-q/Za17XTP8qaGuJqq5fJ2LtzHCeZANuRRB/N04CP6xr9GJpFMczc8AJTQQ62XbmLN6wdvk7GNmkTrklL7Bl7AA==";
+        };
+        _gIacGMq2 = {
+            "id" = "gIacGMq2";
+            "file" = "apple-enchant-1.3.4+mc1.21.1-forge.jar";
+            "hash" = "sha512-NYCFOOpJY7103mInXBiPdSAnhqDKTEDgd9WCtXLzJqFzU/EpNJttblLthf2QBWXwueYiFqAjXW0ubxjIxYVfpA==";
+        };
+        _wqI2U1u2 = {
+            "id" = "wqI2U1u2";
+            "file" = "apple-enchant-1.3.4+mc1.21.1-fabric-quilt.jar";
+            "hash" = "sha512-BPsRCSoCcE1pGkLJRvVYb46hCP9vlC2k0/CUdpFw5LcbWC8uF08sKXQUb/lAtySyQzl7D17vHt9adCISqncDsg==";
+        };
+        _oNlImYpr = {
+            "id" = "oNlImYpr";
+            "file" = "apple-enchant-1.3.4+mc1.21-datapack.zip";
+            "hash" = "sha512-2JiLFY4bIWzqr7IkSMi9QYJCcaaed4kMLSz04mKOVD8rQ6BZm1B84Xuyb2G7w/R3hubO3yn8evSW2/Te/4C7JA==";
+        };
+        _6nPoCuDh = {
+            "id" = "6nPoCuDh";
+            "file" = "apple-enchant-1.3.4+mc1.21-neoforge.jar";
+            "hash" = "sha512-h/7cJM16IK+Td96yKVy61fxpco5NG9JSK0O9xcDkCjx0BQgiu5Vj1qNVwp1BLrvK8jXRuftpsac/J2MII8fweQ==";
+        };
+        _Ow0ycfTp = {
+            "id" = "Ow0ycfTp";
+            "file" = "apple-enchant-1.3.4+mc1.21-forge.jar";
+            "hash" = "sha512-n4tQimaOxJ4v8b0Pmwbf/63AdrDG9E9wwnUz9nwPpm6g4TBpwP3AYpIOMxVJEGi6kbSucx6KZfp5N9u8C8A7YA==";
+        };
+        _hZn9R92R = {
+            "id" = "hZn9R92R";
+            "file" = "apple-enchant-1.3.4+mc1.21-fabric-quilt.jar";
+            "hash" = "sha512-qdkHgchDaXyBGHsOABV3e0t9B0c5Fhw+efXi9ZcV9yV7ngbl8Ik67U2ici6Ox+AXiweqapfD56lx2a/9pBo7rQ==";
+        };
+        _jSWgdQnP = {
+            "id" = "jSWgdQnP";
+            "file" = "apple-enchant-1.3.4+mc1.20.6-datapack.zip";
+            "hash" = "sha512-g9N0LBK94APsrNeh2crsrQRbDrYPdEM8q85hCRleQJM+T1bnGF/4nb8lfeEHO5unKPg0a/XSZ/ammTtbBQXfLQ==";
+        };
+        _gxK1RuHy = {
+            "id" = "gxK1RuHy";
+            "file" = "apple-enchant-1.3.4+mc1.20.6-neoforge.jar";
+            "hash" = "sha512-B5JYCFB8lqKtD2vkSgzhLOyQKe63Zb43UrHazJoL2eT17gOIiNtSBnTrOpeL1Wr6pUb86hrtJxpxzyqK3CIGeg==";
+        };
+        _8jvZMqbc = {
+            "id" = "8jvZMqbc";
+            "file" = "apple-enchant-1.3.4+mc1.20.6-forge.jar";
+            "hash" = "sha512-/eRTOHbH5OQb/Fqj8WPd6FRUY4nTkkKA0d1esgqzyZPtetqzjvMGEMt+NrN92OQi4feDRnrcx5YNZgustPgmMw==";
+        };
+        _ZD4bi4QD = {
+            "id" = "ZD4bi4QD";
+            "file" = "apple-enchant-1.3.4+mc1.20.5-datapack.zip";
+            "hash" = "sha512-g9N0LBK94APsrNeh2crsrQRbDrYPdEM8q85hCRleQJM+T1bnGF/4nb8lfeEHO5unKPg0a/XSZ/ammTtbBQXfLQ==";
+        };
+        _wsidE5B7 = {
+            "id" = "wsidE5B7";
+            "file" = "apple-enchant-1.3.4+mc1.20.6-fabric-quilt.jar";
+            "hash" = "sha512-0n1KDyW+Pd+JTG3eXfvrvefIBARposVpACGjKxdrXKmNjbJ+dG/l3dpDWY22Nr/C/XL7nAtTDaGqcCJH2H/ieA==";
+        };
+        _K8luucJs = {
+            "id" = "K8luucJs";
+            "file" = "apple-enchant-1.3.4+mc1.20.5-neoforge.jar";
+            "hash" = "sha512-7knfazt9JOsQ6NId6z1RzhCqLwwcurgY+/C4SXuI5r3deMn7aaLbKGDmIPKzaEK4I4bnkDQAB00rxI/jeX+tkg==";
+        };
+        _C1jjfswV = {
+            "id" = "C1jjfswV";
+            "file" = "apple-enchant-1.3.4+mc1.20.5-fabric-quilt.jar";
+            "hash" = "sha512-dAc2MCvUycP0UAcDkR23OGhjQf7LHve/lYTedIb7GG3eVi4hs5BNvJhmLXSt7ZOFx0wWmy84E8F7m0ti7Kl7uw==";
+        };
+        _iZt0Pr9Z = {
+            "id" = "iZt0Pr9Z";
+            "file" = "apple-enchant-1.3.4+mc26.3-neoforge.jar";
+            "hash" = "sha512-+WUzGEIqK4fx3wo5Lp3wxqcQzkCZL2Yo6OC8vz4vxv2BNE2IB0D4XkCVsJYWTU8xGnTfOJFZMYJ6NLbNbKO6vQ==";
+        };
+        _JYWZj7vQ = {
+            "id" = "JYWZj7vQ";
+            "file" = "apple-enchant-1.3.4+mc26.3-forge.jar";
+            "hash" = "sha512-UhCOQSu1Bi/rCjt7MyTVDydAjQYgvv9kf3srHp6udadjART5QErGbw9zBmwamA/r17l4e1REKosjRrnpL3GysA==";
+        };
+        _84X90TkA = {
+            "id" = "84X90TkA";
+            "file" = "apple-enchant-1.3.4+mc26.2-neoforge.jar";
+            "hash" = "sha512-jS5/HqOkBDQt4Z5PcGIRY/NAvlVfdZzMMX+m6umcws/wg0dI+Gp7dc300snb1vPxBudmSqO+ZD7o6uDK+Fo/bQ==";
+        };
+        _KOlt3C7i = {
+            "id" = "KOlt3C7i";
+            "file" = "apple-enchant-1.3.4+mc26.2-forge.jar";
+            "hash" = "sha512-PKTjxIqOLGSdOFtyxd7fYXhzgdrN7aQSpCggSt4tzqT7m3Jn1d3mo4tDz8tOMUQhcRtMxE95wogiHdwy7Fo6+A==";
+        };
+        _sEoVhkhK = {
+            "id" = "sEoVhkhK";
+            "file" = "apple-enchant-1.3.4+mc26.1.2-neoforge.jar";
+            "hash" = "sha512-OtNrRkJEXf+WsBLLPud2QTGJrGTPkO/z4R57ej8Z4MFHyQEScO/3FVXiw9kIP7fSMS2jRhtQReLiE/tCAy25RA==";
+        };
+        _16O0wFg4 = {
+            "id" = "16O0wFg4";
+            "file" = "apple-enchant-1.3.4+mc26.1.2-forge.jar";
+            "hash" = "sha512-gHkY5u+6ZuRajMex8cBnGvERW5YJvnNxFJg/0ALewjsBRwZiTOCAtM/M3tV76CEMYUmLye3F906WImao1+hr8w==";
+        };
+        _fc9q7vew = {
+            "id" = "fc9q7vew";
+            "file" = "apple-enchant-1.3.4+mc26.1.1-neoforge.jar";
+            "hash" = "sha512-e4b21CW4Bds7K3NzsvSk+pNep2QT8w0ZUyNVyS1vubp7CUa2t4gI+zw0mjOC3/3hUBALW7j3u4eU15yeQ9c4SQ==";
+        };
+        _l7aesc1K = {
+            "id" = "l7aesc1K";
+            "file" = "apple-enchant-1.3.4+mc26.1.1-forge.jar";
+            "hash" = "sha512-aLEeaAuzl08CE7cH9l93kb0Z2bcBGV3VFeO3a4W0MTzIj5NPAVVKaGzNmjmS4jFDJHBSJ3Z6Mg1MQAHSk73JWg==";
+        };
+        _jul3L3mM = {
+            "id" = "jul3L3mM";
+            "file" = "apple-enchant-1.3.4+mc26.1-neoforge.jar";
+            "hash" = "sha512-E/5s6R+k034zWAiHsjNeIpSgicdJZiUMc4r01YO4LBvgjN+L72thax37omQLqGyMMxkfZ5OTk1DzPV8mzqYu5Q==";
+        };
+        _RWOV1G9i = {
+            "id" = "RWOV1G9i";
+            "file" = "apple-enchant-1.3.4+mc26.1-forge.jar";
+            "hash" = "sha512-KnFie17cCdpUOq00ZOQdttiIz+K6Olxbs4UJz0zzdvztQlTh0jsEBnxyJovEzuX/CzlEWgGkIHqp3HwoJgBUlA==";
+        };
+        _NfVHD4gV = {
+            "id" = "NfVHD4gV";
+            "file" = "apple-enchant-1.3.4+mc1.21.11-neoforge.jar";
+            "hash" = "sha512-arzgkR+IedZJvSFYxAmqy5xEgQROljJ9hiEOwQZm0ewxKqwl/pk56f4aQ6ZehZZ2EopwLIao4Io7y07NjlmE8A==";
+        };
+        _nsh1xCor = {
+            "id" = "nsh1xCor";
+            "file" = "apple-enchant-1.3.4+mc1.21.11-forge.jar";
+            "hash" = "sha512-30OuHnZdoEN6/JUITnbTPCVdnlok2FjVs66YvEY9xo3ckzKUgscmRHfwYAqP/3e/QXuWr/peGmU38LdHalMwLg==";
+        };
+        _ucWK1hyu = {
+            "id" = "ucWK1hyu";
+            "file" = "apple-enchant-1.3.4+mc1.21.10-neoforge.jar";
+            "hash" = "sha512-ug0psmna9A7VRa3uWEAoEMpiRmSjULOgKFClG8gq3aLKSOFTT6oRUZsr+TLJnV8IjsNRg84aH9sskgGx7YoO6A==";
+        };
+        _4GBqBKg7 = {
+            "id" = "4GBqBKg7";
+            "file" = "apple-enchant-1.3.4+mc1.21.10-forge.jar";
+            "hash" = "sha512-8MZCbg4/60G5x/JnLUpu6MQcPXbTNj7v56QB4XWYIWMmXq665Dw1CuyIkw77HyvWUnYFuFhYXEI761ByN6wAeg==";
+        };
+        _f5fBHybS = {
+            "id" = "f5fBHybS";
+            "file" = "apple-enchant-1.3.4+mc1.21.9-neoforge.jar";
+            "hash" = "sha512-z9J8fpxCh5/2V2aXLVs+wBQI1+xUcRGi6Du70wGKR0gRux5RVl4hSl8V4SaHJIyalstoVIiEurI4nlrn8UHpSg==";
+        };
+        _zrwA03C0 = {
+            "id" = "zrwA03C0";
+            "file" = "apple-enchant-1.3.4+mc1.21.9-forge.jar";
+            "hash" = "sha512-4ZDdxYAjs+YgEKIW/9xHmtzfaPoUdHVTmA99nsj44us3gsphXrH2Gb0ZB8peJKalxlN1DF/eO0Mv/qYs+et2Ww==";
+        };
+        _FXLpIc4y = {
+            "id" = "FXLpIc4y";
+            "file" = "apple-enchant-1.3.4+mc1.21.8-neoforge.jar";
+            "hash" = "sha512-zCpXtXvfNKE+h+xN6LJARIkX2ttiW6zELPkpb0TNOsyQw3OpjJFszbcfNgtZS3OfOpU+vIrcYDDWF3gFnHWj7w==";
+        };
+        _XepmXpno = {
+            "id" = "XepmXpno";
+            "file" = "apple-enchant-1.3.4+mc1.21.8-forge.jar";
+            "hash" = "sha512-d/Wos3HHtOuYItvNOdKc+bdypbP4jKI2IAdpab39dWBlggfE02VLsXLSH2UJO+4DlsN9lk0Rp/cvAzqvMkpBdw==";
+        };
+        _wchfcf6f = {
+            "id" = "wchfcf6f";
+            "file" = "apple-enchant-1.3.4+mc1.21.7-neoforge.jar";
+            "hash" = "sha512-elsBKMsA7JgP5yJjP4vKHzZ9sYfnm9RVCNhQeFl/eVRQMF/6hxReInSV0DsO0w85afd9p/psfjC4LeKIVfY/fg==";
+        };
+        _4YHQg6FG = {
+            "id" = "4YHQg6FG";
+            "file" = "apple-enchant-1.3.4+mc1.21.7-forge.jar";
+            "hash" = "sha512-R0507FALvw/xIIqzgebBADazokAW+rmNAFCRaxsPzzRmJVr/LT6xhyUHyZu3qaxTm9fPsUremIfiN2cMtHtJcA==";
+        };
+        _KlIh3syb = {
+            "id" = "KlIh3syb";
+            "file" = "apple-enchant-1.3.4+mc1.21.6-neoforge.jar";
+            "hash" = "sha512-8eXNkVEnkJdnD5AhdC5mqNoluCjnkcfb/TTuqZw0vvcZUthPwiJgDzKNQdIoBgZF7sx+ANNNh5IThVvgTbN5vg==";
+        };
+        _NyY0fq61 = {
+            "id" = "NyY0fq61";
+            "file" = "apple-enchant-1.3.4+mc1.21.6-forge.jar";
+            "hash" = "sha512-RnK0EqD4PIH+N3Y81VVWHtSXBpsFZY7vMhNXwMUcEp6epKA0JpstrhiTnWy/4avLXx7dhNMb2XdcqlNJ89c3lw==";
+        };
+        _H43sCZVR = {
+            "id" = "H43sCZVR";
+            "file" = "apple-enchant-1.3.4+mc1.21.5-neoforge.jar";
+            "hash" = "sha512-LEZ17HfLN6slwE6oD/D4Sb0rjP6kCnnKE2DgRp7nKYTqrs/4LIIyZ8HRAs4avluQNVc7ykbFJXrhUtno3G4sFw==";
+        };
+        _xBooq6TZ = {
+            "id" = "xBooq6TZ";
+            "file" = "apple-enchant-1.3.4+mc1.21.5-forge.jar";
+            "hash" = "sha512-E17m6aloAfSMyMLmL/ie/mp4hcuHPLDKxc1AS+vhPcJb2uQB1HTNMCmd58UmxmfnD/F2vYe07mzg/pMfJJKDgg==";
+        };
+        _xjEkpdqi = {
+            "id" = "xjEkpdqi";
+            "file" = "apple-enchant-1.3.4+mc1.21.4-neoforge.jar";
+            "hash" = "sha512-eyN2vAJNbxwt+xRGIZHuJV4QeKSG+XXM3XGvvZuC/IKnubRA5rJuIDgGiiUnve6Zz7BKhKXuljBPs9rmUSvrtg==";
+        };
+        _IhznyCqA = {
+            "id" = "IhznyCqA";
+            "file" = "apple-enchant-1.3.4+mc1.21.4-forge.jar";
+            "hash" = "sha512-3JsrL0UyCSCv5QXj8jqXOlzb1LCvG4zSo1vrmijehOtXwQ4bdl/yOW8+AeqsVZ+ziXlscGlEf2lAM/u3UJrP/Q==";
+        };
+        _PzE7nJlz = {
+            "id" = "PzE7nJlz";
+            "file" = "apple-enchant-1.3.4+mc26.3-fabric-quilt.jar";
+            "hash" = "sha512-4JXqFvRBA9h5Z9j1SyRJOVJCFcrpdPjiyxzQgvBve3qN9uLeRf96HFrZzJJekHT/f2X0XYxzDCMlgOT+5jJT+w==";
+        };
+        _U1uH1Kc5 = {
+            "id" = "U1uH1Kc5";
+            "file" = "apple-enchant-1.3.4+mc26.2-fabric-quilt.jar";
+            "hash" = "sha512-clZy1XXc2CO6SYZAU06xVj0I9HRPe1fUqZsZ4J4TkIvbqxcUSuomiYih6mZJgs8BBLzRsDH6sxoF450zl/uYaQ==";
+        };
+        _yBOGvjD6 = {
+            "id" = "yBOGvjD6";
+            "file" = "apple-enchant-1.3.4+mc26.1.2-fabric-quilt.jar";
+            "hash" = "sha512-+3XHrMmymA6E3rEB113Yz5fiyDWHhP0cNTxIzzAY9muO1TedmKq8gag8lJJkCrafT0EF/UTEOzIYRt5NU+DZQg==";
+        };
+        _2my4v1iq = {
+            "id" = "2my4v1iq";
+            "file" = "apple-enchant-1.3.4+mc26.1.1-fabric-quilt.jar";
+            "hash" = "sha512-wGzEbCEn9/4RgyGp1Q4Qlcw0+2JBGW9SvQFyi0WMDVLrxiEAeCcvRDgKsVzHt6f0XXlhDNrzhuD/X10LOoOIAg==";
+        };
+        _UjrPzYYK = {
+            "id" = "UjrPzYYK";
+            "file" = "apple-enchant-1.3.4+mc26.1-fabric-quilt.jar";
+            "hash" = "sha512-SNQZdb0UxBvKjR6109oZ87aZtbjAKbMW5xt0ErBgWuEUA7otsub5uT6DHitubFNodxSRtY4KuTVV1gtj+/R8YQ==";
+        };
+        _CedOmK78 = {
+            "id" = "CedOmK78";
+            "file" = "apple-enchant-1.3.4+mc1.21.11-fabric-quilt.jar";
+            "hash" = "sha512-ffr4GK9qMj3qy+0VbkUcP6E5hgjEqedefWhItpVvMXNOa5hpJD/TWcGzeJHxb4qG3nWa5N5Y4bPY8lkHFkp/Mg==";
+        };
+        _fLuZkSpG = {
+            "id" = "fLuZkSpG";
+            "file" = "apple-enchant-1.3.4+mc1.21.10-fabric-quilt.jar";
+            "hash" = "sha512-cXYJss8QmBlYi3Jtjxw2aZeoeFk4F94IX47PfrKbMaCp06G9RKdXnoVNk5iWBtw3ju8xwwKbFW4ESrgL9DLrgA==";
+        };
+        _KGF0EA1e = {
+            "id" = "KGF0EA1e";
+            "file" = "apple-enchant-1.3.4+mc1.21.9-fabric-quilt.jar";
+            "hash" = "sha512-B6a9g6gWG15HBHY6XL6AD5hhxAOoQqYSdT+aDvi95Z9UYbPKrr9qErgYgcwZfKHN411wMAxOgnMeBIKzlm7tpg==";
+        };
+        _JVfld42d = {
+            "id" = "JVfld42d";
+            "file" = "apple-enchant-1.3.4+mc1.21.8-fabric-quilt.jar";
+            "hash" = "sha512-He4u/aB37Esc4comtyyVgMygpN0JqynbUhBiBBEcnHTwgp5trY6yEBh59DdMbjwJJ/+qmDnLcWa4+3KSfh8aFw==";
+        };
+        _UpzOot49 = {
+            "id" = "UpzOot49";
+            "file" = "apple-enchant-1.3.4+mc1.21.7-fabric-quilt.jar";
+            "hash" = "sha512-t5agc0zFcoHfJCoj3fSXqFHCp5SiFGBeB1FJ2pL16MNYZHFzbFF72y+rN1cGYkUqs0k1I1Ni1q7g78vX5AoDhg==";
+        };
+        _w3qVkTaQ = {
+            "id" = "w3qVkTaQ";
+            "file" = "apple-enchant-1.3.4+mc1.21.6-fabric-quilt.jar";
+            "hash" = "sha512-ZfojhPE9IJ797fpEeIy68LO7nlzh2sSrE3NkDKY0GPXddIrfSjkwrlW/9rOcSj0xmlH/D3sUcTTsAwcjI1MJpg==";
+        };
+        _CD3V203x = {
+            "id" = "CD3V203x";
+            "file" = "apple-enchant-1.3.4+mc1.21.5-fabric-quilt.jar";
+            "hash" = "sha512-fHOTsJe68ekvDCS5ZL+8dk384lP+nHnlJUfKxaXDUJ6TUvAGvcBq9UuaM7KzbYCsT9qXpx0LICwqWQP8mAoGyQ==";
+        };
+        _yp1y9tVN = {
+            "id" = "yp1y9tVN";
+            "file" = "apple-enchant-1.3.4+mc1.21.4-fabric-quilt.jar";
+            "hash" = "sha512-gsF86DEXHkB+xOEoALXelkod9MIpeXt1/hJ3HNcNrkrV72Ht/IdIc2qOcBPJog44dh/FGPxDb9+0lQoaosA6sQ==";
+        };
+        _3dyEvd1n = {
+            "id" = "3dyEvd1n";
+            "file" = "apple-enchant-1.3.4+mc26.3-datapack.zip";
+            "hash" = "sha512-g1sOSb/g3iyScgd3gi/7wVVf1eNTzAUlTesREp986bAlfxncuC7qrixQdplBPYOeKHiUkZJQN0Mh5tm/YMaNww==";
+        };
+        _Ayn1896k = {
+            "id" = "Ayn1896k";
+            "file" = "apple-enchant-1.3.4+mc26.2-datapack.zip";
+            "hash" = "sha512-eEPWz7auDWJqlTEBbPj5WPJOt9wKFsuX/6OG9q1CDivyFEPP7AxNR5h4rdLckG0/RsJ7vmDuGULvFHrGaBXRaA==";
+        };
+        _opbO2iPv = {
+            "id" = "opbO2iPv";
+            "file" = "apple-enchant-1.3.4+mc26.1-datapack.zip";
+            "hash" = "sha512-2Q6n1WiyiGmVD2YJbtkoElu6IsyqoU3CF6/t0RhD8FQfTv+dMjgckmR+kj9r4NC3HQ2zG0MCati7YdpbcnOmWg==";
+        };
+        _a7hWZHYu = {
+            "id" = "a7hWZHYu";
+            "file" = "apple-enchant-1.3.4+mc1.21.11-datapack.zip";
+            "hash" = "sha512-DBDT8miZKZSX74c/tjioWbsLItLvJyETC1ag0LS3tSGhKE+vrO4Dvd3Ay85/bjqf2diM6Pj+HrtI2Y+j70UtQw==";
+        };
+        _iVsWcml9 = {
+            "id" = "iVsWcml9";
+            "file" = "apple-enchant-1.3.4+mc1.21.9-datapack.zip";
+            "hash" = "sha512-sNQt0wGjPoa8gcqDPK/W0jOCxcinb5AoSjO7hZDobBqo5QJsgO6IHc9fytyfpb/eijAZtBzrnmmPtah45XRdGQ==";
+        };
+        _yzFnkje8 = {
+            "id" = "yzFnkje8";
+            "file" = "apple-enchant-1.3.4+mc1.21.7-datapack.zip";
+            "hash" = "sha512-8AKQQe/jqRYlWcM5+v0QUfeqaQWNzqyvORlqu1Z6nsmFn1N6Byhj/Kf0GtXcv/WKKrgVUu9YSDKJm8ibJ1YvLg==";
+        };
+        _JQ9yAEKS = {
+            "id" = "JQ9yAEKS";
+            "file" = "apple-enchant-1.3.4+mc1.21.6-datapack.zip";
+            "hash" = "sha512-WUQMIhuyyl6EGpAe0EAMR1HjfLHvObXUUS8kysFcDHracqsZRWCaFgKpx+fEAzwVU8aC7eb05t6ew1dPooa5qQ==";
+        };
+        _xKvXvH7Y = {
+            "id" = "xKvXvH7Y";
+            "file" = "apple-enchant-1.3.4+mc1.21.4-datapack.zip";
+            "hash" = "sha512-TWVfLYb9o87j99hG4zYVYvwchHnAdUFdoWEk1wX6HH5Cm4hxShDg8PtLo/SOQq3cGziaOgMuvP0gdwzlThwdZw==";
+        };
+        _EeGqxvPJ = {
+            "id" = "EeGqxvPJ";
+            "file" = "apple-enchant-1.3.4+mc1.21.5-datapack.zip";
+            "hash" = "sha512-iMqV7RK1oQ4MLzwghpfUhE/Vysbf4/WyPZV0yUQdis9/wKEjl3/JW0XrAhZdei6RMU82mX1XOSePIUf/4UI1rg==";
+        };
     in {
         "MFQTWDNi" = _MFQTWDNi;
         "LHLf9cHp" = _LHLf9cHp;
@@ -578,104 +948,180 @@ let
         "PkL9JG5G" = _PkL9JG5G;
         "gKVPfW0I" = _gKVPfW0I;
         "Aeh7FYxk" = _Aeh7FYxk;
-        "datapack-1.20.5" = _MTUPWrtH;
-        "datapack-1.20.6" = _VPJoyo8m;
-        "datapack-1.21" = _UQVCL1XZ;
-        "datapack-1.21.1" = _v8HPjibD;
-        "datapack-1.21.2" = _dCteJayq;
-        "datapack-1.21.3" = _PkL9JG5G;
-        "datapack-1.21.4" = _68o2NBul;
-        "datapack-1.21.5" = _Su3P0OsE;
-        "datapack-1.21.6" = _209826jn;
-        "datapack-1.21.7" = _M804QAVs;
-        "datapack-1.21.8" = _M804QAVs;
-        "datapack-1.21.9" = _luPGlxcD;
-        "datapack-1.21.10" = _luPGlxcD;
-        "datapack-1.21.11" = _FlEaNxyU;
-        "datapack-26.1" = _XKjrpSKA;
-        "datapack-26.1.1" = _XKjrpSKA;
-        "datapack-26.1.2" = _XKjrpSKA;
-        "datapack-26.2" = _JuDfVGRH;
-        "datapack-26.3" = _7x0RtsJY;
-        "fabric-1.21.4" = _aWQG809P;
-        "fabric-1.21.5" = _yIGaJDRG;
-        "fabric-1.21.6" = _jtKI6SzZ;
-        "fabric-1.21.7" = _iwxurk94;
-        "fabric-1.21.8" = _CJwAWh0m;
-        "fabric-1.21.9" = _EQbPo9xP;
-        "fabric-1.21.10" = _VPM00w9I;
-        "fabric-1.21.11" = _YBetctkY;
-        "fabric-26.1" = _XZ85tVIm;
-        "fabric-26.1.1" = _JVBhgGtl;
-        "fabric-26.1.2" = _7dKPjZ6v;
-        "fabric-26.2" = _aUPLry55;
-        "fabric-1.21" = _FEFirDIt;
-        "fabric-1.21.1" = _Jis1w01o;
-        "fabric-1.21.2" = _jnComGXe;
-        "fabric-1.21.3" = _EDNxKXUh;
-        "fabric-1.20.5" = _zg0JjZC8;
-        "fabric-1.20.6" = _2blDjDDu;
-        "fabric-26.3" = _O8zSqRmg;
-        "fabric-1.20.1" = _gKVPfW0I;
-        "forge-1.21.4" = _mwOtEqGZ;
-        "forge-1.21.5" = _Gy8weOxH;
-        "forge-1.21.6" = _amadXJ3l;
-        "forge-1.21.7" = _YFTK10KN;
-        "forge-1.21.8" = _GCkbpg9K;
-        "forge-1.21.9" = _KYCP3d5P;
-        "forge-1.21.10" = _CrT3UQSb;
-        "forge-1.21.11" = _IAbNapfc;
-        "forge-26.1" = _e15PGm5r;
-        "forge-26.1.1" = _bHcw6f5b;
-        "forge-26.1.2" = _8cSeJUa9;
-        "forge-26.2" = _RlcvQvO8;
-        "forge-1.21" = _Z7Z6Izu2;
-        "forge-1.21.1" = _kuQDSA4g;
+        "hA1XBw3B" = _hA1XBw3B;
+        "6UrGpV4U" = _6UrGpV4U;
+        "VUrzXBLH" = _VUrzXBLH;
+        "vZ8w5X1d" = _vZ8w5X1d;
+        "5y9fkJHH" = _5y9fkJHH;
+        "uiPAAfAo" = _uiPAAfAo;
+        "UiCYC8BM" = _UiCYC8BM;
+        "wuqTqQhK" = _wuqTqQhK;
+        "3aybLQo7" = _3aybLQo7;
+        "e7fkOAMU" = _e7fkOAMU;
+        "VRhvpkOZ" = _VRhvpkOZ;
+        "L2Rsl023" = _L2Rsl023;
+        "ynIaCwbX" = _ynIaCwbX;
+        "gIacGMq2" = _gIacGMq2;
+        "wqI2U1u2" = _wqI2U1u2;
+        "oNlImYpr" = _oNlImYpr;
+        "6nPoCuDh" = _6nPoCuDh;
+        "Ow0ycfTp" = _Ow0ycfTp;
+        "hZn9R92R" = _hZn9R92R;
+        "jSWgdQnP" = _jSWgdQnP;
+        "gxK1RuHy" = _gxK1RuHy;
+        "8jvZMqbc" = _8jvZMqbc;
+        "ZD4bi4QD" = _ZD4bi4QD;
+        "wsidE5B7" = _wsidE5B7;
+        "K8luucJs" = _K8luucJs;
+        "C1jjfswV" = _C1jjfswV;
+        "iZt0Pr9Z" = _iZt0Pr9Z;
+        "JYWZj7vQ" = _JYWZj7vQ;
+        "84X90TkA" = _84X90TkA;
+        "KOlt3C7i" = _KOlt3C7i;
+        "sEoVhkhK" = _sEoVhkhK;
+        "16O0wFg4" = _16O0wFg4;
+        "fc9q7vew" = _fc9q7vew;
+        "l7aesc1K" = _l7aesc1K;
+        "jul3L3mM" = _jul3L3mM;
+        "RWOV1G9i" = _RWOV1G9i;
+        "NfVHD4gV" = _NfVHD4gV;
+        "nsh1xCor" = _nsh1xCor;
+        "ucWK1hyu" = _ucWK1hyu;
+        "4GBqBKg7" = _4GBqBKg7;
+        "f5fBHybS" = _f5fBHybS;
+        "zrwA03C0" = _zrwA03C0;
+        "FXLpIc4y" = _FXLpIc4y;
+        "XepmXpno" = _XepmXpno;
+        "wchfcf6f" = _wchfcf6f;
+        "4YHQg6FG" = _4YHQg6FG;
+        "KlIh3syb" = _KlIh3syb;
+        "NyY0fq61" = _NyY0fq61;
+        "H43sCZVR" = _H43sCZVR;
+        "xBooq6TZ" = _xBooq6TZ;
+        "xjEkpdqi" = _xjEkpdqi;
+        "IhznyCqA" = _IhznyCqA;
+        "PzE7nJlz" = _PzE7nJlz;
+        "U1uH1Kc5" = _U1uH1Kc5;
+        "yBOGvjD6" = _yBOGvjD6;
+        "2my4v1iq" = _2my4v1iq;
+        "UjrPzYYK" = _UjrPzYYK;
+        "CedOmK78" = _CedOmK78;
+        "fLuZkSpG" = _fLuZkSpG;
+        "KGF0EA1e" = _KGF0EA1e;
+        "JVfld42d" = _JVfld42d;
+        "UpzOot49" = _UpzOot49;
+        "w3qVkTaQ" = _w3qVkTaQ;
+        "CD3V203x" = _CD3V203x;
+        "yp1y9tVN" = _yp1y9tVN;
+        "3dyEvd1n" = _3dyEvd1n;
+        "Ayn1896k" = _Ayn1896k;
+        "opbO2iPv" = _opbO2iPv;
+        "a7hWZHYu" = _a7hWZHYu;
+        "iVsWcml9" = _iVsWcml9;
+        "yzFnkje8" = _yzFnkje8;
+        "JQ9yAEKS" = _JQ9yAEKS;
+        "xKvXvH7Y" = _xKvXvH7Y;
+        "EeGqxvPJ" = _EeGqxvPJ;
+        "datapack-1.20.5" = _ZD4bi4QD;
+        "datapack-1.20.6" = _jSWgdQnP;
+        "datapack-1.21" = _oNlImYpr;
+        "datapack-1.21.1" = _L2Rsl023;
+        "datapack-1.21.2" = _wuqTqQhK;
+        "datapack-1.21.3" = _vZ8w5X1d;
+        "datapack-1.21.4" = _xKvXvH7Y;
+        "datapack-1.21.5" = _EeGqxvPJ;
+        "datapack-1.21.6" = _JQ9yAEKS;
+        "datapack-1.21.7" = _yzFnkje8;
+        "datapack-1.21.8" = _yzFnkje8;
+        "datapack-1.21.9" = _iVsWcml9;
+        "datapack-1.21.10" = _iVsWcml9;
+        "datapack-1.21.11" = _a7hWZHYu;
+        "datapack-26.1" = _opbO2iPv;
+        "datapack-26.1.1" = _opbO2iPv;
+        "datapack-26.1.2" = _opbO2iPv;
+        "datapack-26.2" = _Ayn1896k;
+        "datapack-26.3" = _3dyEvd1n;
+        "datapack-26.4" = _hA1XBw3B;
+        "fabric-1.21.4" = _yp1y9tVN;
+        "fabric-1.21.5" = _CD3V203x;
+        "fabric-1.21.6" = _w3qVkTaQ;
+        "fabric-1.21.7" = _UpzOot49;
+        "fabric-1.21.8" = _JVfld42d;
+        "fabric-1.21.9" = _KGF0EA1e;
+        "fabric-1.21.10" = _fLuZkSpG;
+        "fabric-1.21.11" = _CedOmK78;
+        "fabric-26.1" = _UjrPzYYK;
+        "fabric-26.1.1" = _2my4v1iq;
+        "fabric-26.1.2" = _yBOGvjD6;
+        "fabric-26.2" = _U1uH1Kc5;
+        "fabric-1.21" = _hZn9R92R;
+        "fabric-1.21.1" = _wqI2U1u2;
+        "fabric-1.21.2" = _VRhvpkOZ;
+        "fabric-1.21.3" = _3aybLQo7;
+        "fabric-1.20.5" = _C1jjfswV;
+        "fabric-1.20.6" = _wsidE5B7;
+        "fabric-26.3" = _PzE7nJlz;
+        "fabric-1.20.1" = _5y9fkJHH;
+        "fabric-26.4" = _VUrzXBLH;
+        "forge-1.21.4" = _IhznyCqA;
+        "forge-1.21.5" = _xBooq6TZ;
+        "forge-1.21.6" = _NyY0fq61;
+        "forge-1.21.7" = _4YHQg6FG;
+        "forge-1.21.8" = _XepmXpno;
+        "forge-1.21.9" = _zrwA03C0;
+        "forge-1.21.10" = _4GBqBKg7;
+        "forge-1.21.11" = _nsh1xCor;
+        "forge-26.1" = _RWOV1G9i;
+        "forge-26.1.1" = _l7aesc1K;
+        "forge-26.1.2" = _16O0wFg4;
+        "forge-26.2" = _KOlt3C7i;
+        "forge-1.21" = _Ow0ycfTp;
+        "forge-1.21.1" = _gIacGMq2;
         "forge-1.21.2" = _70LBlZ47;
-        "forge-1.21.3" = _8c9QLmOl;
+        "forge-1.21.3" = _UiCYC8BM;
         "forge-1.20.5" = _DJABPBgh;
-        "forge-1.20.6" = _l4QaHCHo;
-        "forge-26.3" = _QjQv3m1H;
-        "forge-1.20.1" = _Aeh7FYxk;
-        "neoforge-1.21.4" = _KrQsSdkE;
-        "neoforge-1.21.5" = _vf93pHEo;
-        "neoforge-1.21.6" = _IfhuxHdl;
-        "neoforge-1.21.7" = _hlC8KivJ;
-        "neoforge-1.21.8" = _GwHE8GKp;
-        "neoforge-1.21.9" = _O81RSv4W;
-        "neoforge-1.21.10" = _ApHI0geY;
-        "neoforge-1.21.11" = _bxkzysB6;
-        "neoforge-26.1" = _EejF3UvL;
-        "neoforge-26.1.1" = _prNebxAO;
-        "neoforge-26.1.2" = _GFODPNv5;
-        "neoforge-26.2" = _jY5Y8iIB;
-        "neoforge-1.21" = _Rg0MYCPq;
-        "neoforge-1.21.1" = _HVPsMDDt;
-        "neoforge-1.21.2" = _4x5dD5q0;
-        "neoforge-1.21.3" = _nn0VgxCq;
-        "neoforge-1.20.5" = _oU7NxrLM;
-        "neoforge-1.20.6" = _fNoLggdU;
-        "neoforge-26.3" = _oexDVfWf;
-        "quilt-1.21.4" = _aWQG809P;
-        "quilt-1.21.5" = _yIGaJDRG;
-        "quilt-1.21.6" = _jtKI6SzZ;
-        "quilt-1.21.7" = _iwxurk94;
-        "quilt-1.21.8" = _CJwAWh0m;
-        "quilt-1.21.9" = _EQbPo9xP;
-        "quilt-1.21.10" = _VPM00w9I;
-        "quilt-1.21.11" = _YBetctkY;
-        "quilt-26.1" = _XZ85tVIm;
-        "quilt-26.1.1" = _JVBhgGtl;
-        "quilt-26.1.2" = _7dKPjZ6v;
-        "quilt-26.2" = _aUPLry55;
-        "quilt-1.21" = _FEFirDIt;
-        "quilt-1.21.1" = _Jis1w01o;
-        "quilt-1.21.2" = _jnComGXe;
-        "quilt-1.21.3" = _EDNxKXUh;
-        "quilt-1.20.5" = _zg0JjZC8;
-        "quilt-1.20.6" = _2blDjDDu;
-        "quilt-26.3" = _O8zSqRmg;
-        "quilt-1.20.1" = _gKVPfW0I;
+        "forge-1.20.6" = _8jvZMqbc;
+        "forge-26.3" = _JYWZj7vQ;
+        "forge-1.20.1" = _6UrGpV4U;
+        "neoforge-1.21.4" = _xjEkpdqi;
+        "neoforge-1.21.5" = _H43sCZVR;
+        "neoforge-1.21.6" = _KlIh3syb;
+        "neoforge-1.21.7" = _wchfcf6f;
+        "neoforge-1.21.8" = _FXLpIc4y;
+        "neoforge-1.21.9" = _f5fBHybS;
+        "neoforge-1.21.10" = _ucWK1hyu;
+        "neoforge-1.21.11" = _NfVHD4gV;
+        "neoforge-26.1" = _jul3L3mM;
+        "neoforge-26.1.1" = _fc9q7vew;
+        "neoforge-26.1.2" = _sEoVhkhK;
+        "neoforge-26.2" = _84X90TkA;
+        "neoforge-1.21" = _6nPoCuDh;
+        "neoforge-1.21.1" = _ynIaCwbX;
+        "neoforge-1.21.2" = _e7fkOAMU;
+        "neoforge-1.21.3" = _uiPAAfAo;
+        "neoforge-1.20.5" = _K8luucJs;
+        "neoforge-1.20.6" = _gxK1RuHy;
+        "neoforge-26.3" = _iZt0Pr9Z;
+        "quilt-1.21.4" = _yp1y9tVN;
+        "quilt-1.21.5" = _CD3V203x;
+        "quilt-1.21.6" = _w3qVkTaQ;
+        "quilt-1.21.7" = _UpzOot49;
+        "quilt-1.21.8" = _JVfld42d;
+        "quilt-1.21.9" = _KGF0EA1e;
+        "quilt-1.21.10" = _fLuZkSpG;
+        "quilt-1.21.11" = _CedOmK78;
+        "quilt-26.1" = _UjrPzYYK;
+        "quilt-26.1.1" = _2my4v1iq;
+        "quilt-26.1.2" = _yBOGvjD6;
+        "quilt-26.2" = _U1uH1Kc5;
+        "quilt-1.21" = _hZn9R92R;
+        "quilt-1.21.1" = _wqI2U1u2;
+        "quilt-1.21.2" = _VRhvpkOZ;
+        "quilt-1.21.3" = _3aybLQo7;
+        "quilt-1.20.5" = _C1jjfswV;
+        "quilt-1.20.6" = _wsidE5B7;
+        "quilt-26.3" = _PzE7nJlz;
+        "quilt-1.20.1" = _5y9fkJHH;
         "pkg-1.0.0" = _MFQTWDNi;
         "pkg-1.0.1" = _LHLf9cHp;
         "pkg-1.0.2" = _GwMKVDpO;
@@ -772,7 +1218,81 @@ let
         "pkg-1.3.2+mc1.21.3-datapack" = _PkL9JG5G;
         "pkg-1.3.3+mc1.20.1-fabric-quilt" = _gKVPfW0I;
         "pkg-1.3.3+mc1.20.1-forge" = _Aeh7FYxk;
-        "default" = _Aeh7FYxk;
+        "pkg-1.3.4+mc26.4-datapack" = _hA1XBw3B;
+        "pkg-1.3.4+mc1.20.1-forge" = _6UrGpV4U;
+        "pkg-1.3.4+mc26.4-fabric" = _VUrzXBLH;
+        "pkg-1.3.4+mc1.21.3-datapack" = _vZ8w5X1d;
+        "pkg-1.3.4+mc1.20.1-fabric-quilt" = _5y9fkJHH;
+        "pkg-1.3.4+mc1.21.3-neoforge" = _uiPAAfAo;
+        "pkg-1.3.4+mc1.21.3-forge" = _UiCYC8BM;
+        "pkg-1.3.4+mc1.21.2-datapack" = _wuqTqQhK;
+        "pkg-1.3.4+mc1.21.3-fabric-quilt" = _3aybLQo7;
+        "pkg-1.3.4+mc1.21.2-neoforge" = _e7fkOAMU;
+        "pkg-1.3.4+mc1.21.2-fabric-quilt" = _VRhvpkOZ;
+        "pkg-1.3.4+mc1.21.1-datapack" = _L2Rsl023;
+        "pkg-1.3.4+mc1.21.1-neoforge" = _ynIaCwbX;
+        "pkg-1.3.4+mc1.21.1-forge" = _gIacGMq2;
+        "pkg-1.3.4+mc1.21.1-fabric-quilt" = _wqI2U1u2;
+        "pkg-1.3.4+mc1.21-datapack" = _oNlImYpr;
+        "pkg-1.3.4+mc1.21-neoforge" = _6nPoCuDh;
+        "pkg-1.3.4+mc1.21-forge" = _Ow0ycfTp;
+        "pkg-1.3.4+mc1.21-fabric-quilt" = _hZn9R92R;
+        "pkg-1.3.4+mc1.20.6-datapack" = _jSWgdQnP;
+        "pkg-1.3.4+mc1.20.6-neoforge" = _gxK1RuHy;
+        "pkg-1.3.4+mc1.20.6-forge" = _8jvZMqbc;
+        "pkg-1.3.4+mc1.20.5-datapack" = _ZD4bi4QD;
+        "pkg-1.3.4+mc1.20.6-fabric-quilt" = _wsidE5B7;
+        "pkg-1.3.4+mc1.20.5-neoforge" = _K8luucJs;
+        "pkg-1.3.4+mc1.20.5-fabric-quilt" = _C1jjfswV;
+        "pkg-1.3.4+mc26.3-neoforge" = _iZt0Pr9Z;
+        "pkg-1.3.4+mc26.3-forge" = _JYWZj7vQ;
+        "pkg-1.3.4+mc26.2-neoforge" = _84X90TkA;
+        "pkg-1.3.4+mc26.2-forge" = _KOlt3C7i;
+        "pkg-1.3.4+mc26.1.2-neoforge" = _sEoVhkhK;
+        "pkg-1.3.4+mc26.1.2-forge" = _16O0wFg4;
+        "pkg-1.3.4+mc26.1.1-neoforge" = _fc9q7vew;
+        "pkg-1.3.4+mc26.1.1-forge" = _l7aesc1K;
+        "pkg-1.3.4+mc26.1-neoforge" = _jul3L3mM;
+        "pkg-1.3.4+mc26.1-forge" = _RWOV1G9i;
+        "pkg-1.3.4+mc1.21.11-neoforge" = _NfVHD4gV;
+        "pkg-1.3.4+mc1.21.11-forge" = _nsh1xCor;
+        "pkg-1.3.4+mc1.21.10-neoforge" = _ucWK1hyu;
+        "pkg-1.3.4+mc1.21.10-forge" = _4GBqBKg7;
+        "pkg-1.3.4+mc1.21.9-neoforge" = _f5fBHybS;
+        "pkg-1.3.4+mc1.21.9-forge" = _zrwA03C0;
+        "pkg-1.3.4+mc1.21.8-neoforge" = _FXLpIc4y;
+        "pkg-1.3.4+mc1.21.8-forge" = _XepmXpno;
+        "pkg-1.3.4+mc1.21.7-neoforge" = _wchfcf6f;
+        "pkg-1.3.4+mc1.21.7-forge" = _4YHQg6FG;
+        "pkg-1.3.4+mc1.21.6-neoforge" = _KlIh3syb;
+        "pkg-1.3.4+mc1.21.6-forge" = _NyY0fq61;
+        "pkg-1.3.4+mc1.21.5-neoforge" = _H43sCZVR;
+        "pkg-1.3.4+mc1.21.5-forge" = _xBooq6TZ;
+        "pkg-1.3.4+mc1.21.4-neoforge" = _xjEkpdqi;
+        "pkg-1.3.4+mc1.21.4-forge" = _IhznyCqA;
+        "pkg-1.3.4+mc26.3-fabric-quilt" = _PzE7nJlz;
+        "pkg-1.3.4+mc26.2-fabric-quilt" = _U1uH1Kc5;
+        "pkg-1.3.4+mc26.1.2-fabric-quilt" = _yBOGvjD6;
+        "pkg-1.3.4+mc26.1.1-fabric-quilt" = _2my4v1iq;
+        "pkg-1.3.4+mc26.1-fabric-quilt" = _UjrPzYYK;
+        "pkg-1.3.4+mc1.21.11-fabric-quilt" = _CedOmK78;
+        "pkg-1.3.4+mc1.21.10-fabric-quilt" = _fLuZkSpG;
+        "pkg-1.3.4+mc1.21.9-fabric-quilt" = _KGF0EA1e;
+        "pkg-1.3.4+mc1.21.8-fabric-quilt" = _JVfld42d;
+        "pkg-1.3.4+mc1.21.7-fabric-quilt" = _UpzOot49;
+        "pkg-1.3.4+mc1.21.6-fabric-quilt" = _w3qVkTaQ;
+        "pkg-1.3.4+mc1.21.5-fabric-quilt" = _CD3V203x;
+        "pkg-1.3.4+mc1.21.4-fabric-quilt" = _yp1y9tVN;
+        "pkg-1.3.4+mc26.3-datapack" = _3dyEvd1n;
+        "pkg-1.3.4+mc26.2-datapack" = _Ayn1896k;
+        "pkg-1.3.4+mc26.1-datapack" = _opbO2iPv;
+        "pkg-1.3.4+mc1.21.11-datapack" = _a7hWZHYu;
+        "pkg-1.3.4+mc1.21.9-datapack" = _iVsWcml9;
+        "pkg-1.3.4+mc1.21.7-datapack" = _yzFnkje8;
+        "pkg-1.3.4+mc1.21.6-datapack" = _JQ9yAEKS;
+        "pkg-1.3.4+mc1.21.4-datapack" = _xKvXvH7Y;
+        "pkg-1.3.4+mc1.21.5-datapack" = _EeGqxvPJ;
+        "default" = _EeGqxvPJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apple-enchant";

@@ -316,6 +316,21 @@ let
             "file" = "inventoryhud.forge.26.3-3.4.37.jar";
             "hash" = "sha512-khRo+szVEsVWzJ5HspJf+EZ1xUR2Kl2yNM2NR/80u4MV9wmLNv0Sfo/AdO2Mh23Se49dtopUb0ug/TAGUzJeBw==";
         };
+        _7AcP6jcR = {
+            "id" = "7AcP6jcR";
+            "file" = "inventoryhud.neoforge.26.4-3.4.38.jar";
+            "hash" = "sha512-AzLVMdrVbIPowVLemcBuhdF7ATWuBzxSqMuUWLpNwV3BUsgPFAoCVnTskQmSP/WXKIjSAgaMoOLwOqMNMNPK7w==";
+        };
+        _yD0PuO8r = {
+            "id" = "yD0PuO8r";
+            "file" = "inventoryhud.fabric.26.4-3.4.38.jar";
+            "hash" = "sha512-bIoAwDod9UhOXsboTKinZ1skGM2mPSPkeZ1vWDUo2xVtFRJ8p1C6ncyUO/LXBU9+RZ4nqTzL//IiKT2hLQILPw==";
+        };
+        _ttEFExhu = {
+            "id" = "ttEFExhu";
+            "file" = "inventoryhud.forge.26.4-3.4.38.jar";
+            "hash" = "sha512-0gFlZ613DR2gto7KgIXyRlAvt4HVlqqJzv83FKRE9HNye2ldNdbnEypLWq1r1lcn9tFlhco0IJ6QuEOi58IJqw==";
+        };
     in {
         "vCIPqEwA" = _vCIPqEwA;
         "7jtQLO3B" = _7jtQLO3B;
@@ -380,6 +395,9 @@ let
         "5fJqE65j" = _5fJqE65j;
         "9pX9Znqf" = _9pX9Znqf;
         "Om8hfqo3" = _Om8hfqo3;
+        "7AcP6jcR" = _7AcP6jcR;
+        "yD0PuO8r" = _yD0PuO8r;
+        "ttEFExhu" = _ttEFExhu;
         "forge-1.8.9" = _vCIPqEwA;
         "forge-1.12.2" = _7jtQLO3B;
         "forge-1.16.2" = _4gVx1cad;
@@ -405,6 +423,7 @@ let
         "forge-26.1.2" = _5Hyra9VY;
         "forge-26.2" = _TxZPyhBC;
         "forge-26.3" = _Om8hfqo3;
+        "forge-26.4" = _ttEFExhu;
         "fabric-1.16.2" = _1aJcme43;
         "fabric-1.16.3" = _1aJcme43;
         "fabric-1.16.4" = _1aJcme43;
@@ -429,6 +448,7 @@ let
         "fabric-26.1.2" = _BPXVcOZd;
         "fabric-26.2" = _eh33xWYP;
         "fabric-26.3" = _9pX9Znqf;
+        "fabric-26.4" = _yD0PuO8r;
         "neoforge-1.20" = _xnDlNpNS;
         "neoforge-1.20.1" = _xnDlNpNS;
         "neoforge-1.20.6" = _NSqkUGNi;
@@ -445,6 +465,7 @@ let
         "neoforge-26.1.2" = _75AwlbZ1;
         "neoforge-26.2" = _UrFPVHXz;
         "neoforge-26.3" = _5fJqE65j;
+        "neoforge-26.4" = _7AcP6jcR;
         "pkg-3.2.1" = _vCIPqEwA;
         "pkg-3.4.4" = _7jtQLO3B;
         "pkg-3.4.1" = _m6BIp17d;
@@ -459,7 +480,8 @@ let
         "pkg-3.4.34" = _TxZPyhBC;
         "pkg-3.4.36" = _U5fluwfU;
         "pkg-3.4.37" = _Om8hfqo3;
-        "default" = _Om8hfqo3;
+        "pkg-3.4.38" = _ttEFExhu;
+        "default" = _ttEFExhu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "inventoryhudplus";

@@ -151,6 +151,36 @@ let
             "file" = "sodium-shadowy-path-blocks-neoforge-8.0.0.jar";
             "hash" = "sha512-eqL8BpiOiEoc44R2dYXjadIs20zCYDTptsAnKVCLhJIbSJq39jSmVCrcEcbG1rgUIU4cQ0mKtlINuLS4PWmyUw==";
         };
+        _1Zp2r6zw = {
+            "id" = "1Zp2r6zw";
+            "file" = "sodium-shadowy-path-blocks-fabric-6.0.1.jar";
+            "hash" = "sha512-Z1Ba/TmU4TvPdYDyFluE2KZYMoIUcEA1ptfe9uoWqgHwJprN84L2PkenKJrQLwsWth95LgFUW80iCj3vkvFuDg==";
+        };
+        _ZvAFNLr0 = {
+            "id" = "ZvAFNLr0";
+            "file" = "sodium-shadowy-path-blocks-neoforge-6.0.1.jar";
+            "hash" = "sha512-HH/5pRvC4U3ZIz5w3vryF/SJwQNiAME+2bG17qT4AYfa4UL1Xa8wQUmftsWL7AElaNCR0hOcwL2CvpDvZKUCQw==";
+        };
+        _RuObFGbA = {
+            "id" = "RuObFGbA";
+            "file" = "sodium-shadowy-path-blocks-fabric-7.0.1.jar";
+            "hash" = "sha512-YT0/GPy+sco32qmMHxr+DYpy63PTIR5dAigKE418bSQYjTo+RxazuP3XixKogkeZrdCy1fxEn1S/2neiVt76dw==";
+        };
+        _Cul2hWim = {
+            "id" = "Cul2hWim";
+            "file" = "sodium-shadowy-path-blocks-neoforge-7.0.1.jar";
+            "hash" = "sha512-mVP5b1q7Vh6WqyMffnSV84EUfk61iqcEmMGGrm/aaOPKa5LLRuJLZTRdRPR3wsWxErbOFp9NmjBqYmy7Opw3Cw==";
+        };
+        _EQRZPfUE = {
+            "id" = "EQRZPfUE";
+            "file" = "sodium-shadowy-path-blocks-fabric-8.1.0.jar";
+            "hash" = "sha512-fe5QVnDfJWT0LLFBR8iw0KyQx6iFjvakyqc6HNVVf+RSBQxVjoex5bhUts4Pq95nvJhTq9G9B/z8MEjcoAyrKw==";
+        };
+        _bWAxPF5J = {
+            "id" = "bWAxPF5J";
+            "file" = "sodium-shadowy-path-blocks-neoforge-8.1.0.jar";
+            "hash" = "sha512-n/wOleH4e+LML4+47D1hrY7wbGW4FoC7eTj/EXxv2GvNvECZpSxDNkq6lF/fBkjPFfAQHP4Eb6LnwnmacUa2ew==";
+        };
     in {
         "iQr9EvfW" = _iQr9EvfW;
         "Wm06cbRI" = _Wm06cbRI;
@@ -182,6 +212,12 @@ let
         "FpMmigWq" = _FpMmigWq;
         "gobiZrtK" = _gobiZrtK;
         "MQdulj3H" = _MQdulj3H;
+        "1Zp2r6zw" = _1Zp2r6zw;
+        "ZvAFNLr0" = _ZvAFNLr0;
+        "RuObFGbA" = _RuObFGbA;
+        "Cul2hWim" = _Cul2hWim;
+        "EQRZPfUE" = _EQRZPfUE;
+        "bWAxPF5J" = _bWAxPF5J;
         "fabric-1.16.1" = _iQr9EvfW;
         "fabric-1.16.2" = _iQr9EvfW;
         "fabric-1.16.3" = _iQr9EvfW;
@@ -214,12 +250,13 @@ let
         "fabric-1.21.8" = _yFDGAR6C;
         "fabric-1.21.9" = _yFDGAR6C;
         "fabric-1.21.10" = _yFDGAR6C;
-        "fabric-1.21.11" = _LpF3DIUM;
-        "fabric-26.1" = _ygm51jhU;
-        "fabric-26.1.1" = _ygm51jhU;
-        "fabric-26.1.2" = _ygm51jhU;
-        "fabric-26.2" = _ygm51jhU;
-        "fabric-26.3" = _gobiZrtK;
+        "fabric-1.21.11" = _1Zp2r6zw;
+        "fabric-26.1" = _RuObFGbA;
+        "fabric-26.1.1" = _RuObFGbA;
+        "fabric-26.1.2" = _RuObFGbA;
+        "fabric-26.2" = _RuObFGbA;
+        "fabric-26.3" = _EQRZPfUE;
+        "fabric-26.4" = _EQRZPfUE;
         "quilt-1.19" = _PD6Nlt01;
         "quilt-1.19.1" = _PD6Nlt01;
         "quilt-1.19.2" = _PD6Nlt01;
@@ -243,12 +280,13 @@ let
         "quilt-1.21.8" = _yFDGAR6C;
         "quilt-1.21.9" = _yFDGAR6C;
         "quilt-1.21.10" = _yFDGAR6C;
-        "quilt-1.21.11" = _LpF3DIUM;
-        "quilt-26.1" = _ygm51jhU;
-        "quilt-26.1.1" = _ygm51jhU;
-        "quilt-26.1.2" = _ygm51jhU;
-        "quilt-26.2" = _ygm51jhU;
-        "quilt-26.3" = _gobiZrtK;
+        "quilt-1.21.11" = _1Zp2r6zw;
+        "quilt-26.1" = _RuObFGbA;
+        "quilt-26.1.1" = _RuObFGbA;
+        "quilt-26.1.2" = _RuObFGbA;
+        "quilt-26.2" = _RuObFGbA;
+        "quilt-26.3" = _EQRZPfUE;
+        "quilt-26.4" = _EQRZPfUE;
         "neoforge-1.21" = _FpMmigWq;
         "neoforge-1.21.1" = _FpMmigWq;
         "neoforge-1.21.2" = _FpMmigWq;
@@ -260,12 +298,13 @@ let
         "neoforge-1.21.8" = _C2dMuQTP;
         "neoforge-1.21.9" = _C2dMuQTP;
         "neoforge-1.21.10" = _C2dMuQTP;
-        "neoforge-1.21.11" = _NVyxVXZE;
-        "neoforge-26.1" = _Y5u9AZj2;
-        "neoforge-26.1.1" = _Y5u9AZj2;
-        "neoforge-26.1.2" = _Y5u9AZj2;
-        "neoforge-26.2" = _Y5u9AZj2;
-        "neoforge-26.3" = _MQdulj3H;
+        "neoforge-1.21.11" = _ZvAFNLr0;
+        "neoforge-26.1" = _Cul2hWim;
+        "neoforge-26.1.1" = _Cul2hWim;
+        "neoforge-26.1.2" = _Cul2hWim;
+        "neoforge-26.2" = _Cul2hWim;
+        "neoforge-26.3" = _bWAxPF5J;
+        "neoforge-26.4" = _bWAxPF5J;
         "pkg-1.0.0" = _iQr9EvfW;
         "pkg-2.0.0" = _Wm06cbRI;
         "pkg-2.0.1" = _nfqMWwxE;
@@ -296,7 +335,13 @@ let
         "pkg-4.1.0-neoforge" = _FpMmigWq;
         "pkg-8.0.0-fabric" = _gobiZrtK;
         "pkg-8.0.0-neoforge" = _MQdulj3H;
-        "default" = _MQdulj3H;
+        "pkg-6.0.1-fabric" = _1Zp2r6zw;
+        "pkg-6.0.1-neoforge" = _ZvAFNLr0;
+        "pkg-7.0.1-fabric" = _RuObFGbA;
+        "pkg-7.0.1-neoforge" = _Cul2hWim;
+        "pkg-8.1.0-fabric" = _EQRZPfUE;
+        "pkg-8.1.0-neoforge" = _bWAxPF5J;
+        "default" = _bWAxPF5J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sodium-shadowy-path-blocks";

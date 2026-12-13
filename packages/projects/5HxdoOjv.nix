@@ -276,6 +276,11 @@ let
             "file" = "wynnmod-2.4.3.jar";
             "hash" = "sha512-Y6O4dT4qaSxhe0z+tfo+aC+CF7jEqTt185bcTM7zHKk+4a4LZWXejDLSDR71yHY/T4Xfv3abgWwkFH4F4ge6Hw==";
         };
+        _OG8E6Cu8 = {
+            "id" = "OG8E6Cu8";
+            "file" = "wynnmod-2.4.4.jar";
+            "hash" = "sha512-lF8ztwzkxGpZEIi5ikbkDo5BeAF+zGz7K1aTjMpEoOZ1LZsyq9PLLOY/cmhXri+OTQauYFW8PStaoUUZ7/ZKzQ==";
+        };
     in {
         "46nJZImG" = _46nJZImG;
         "gG8RhUhw" = _gG8RhUhw;
@@ -332,8 +337,9 @@ let
         "qUmk8BIp" = _qUmk8BIp;
         "qS8aP0tB" = _qS8aP0tB;
         "VtzynPYu" = _VtzynPYu;
+        "OG8E6Cu8" = _OG8E6Cu8;
         "fabric-1.21.4" = _RWKXYtFk;
-        "fabric-1.21.11" = _VtzynPYu;
+        "fabric-1.21.11" = _OG8E6Cu8;
         "pkg-1.13.0" = _46nJZImG;
         "pkg-1.13.1" = _gG8RhUhw;
         "pkg-1.13.2" = _dXRlgcSD;
@@ -389,7 +395,8 @@ let
         "pkg-2.4.1" = _qUmk8BIp;
         "pkg-2.4.2" = _qS8aP0tB;
         "pkg-2.4.3" = _VtzynPYu;
-        "default" = _VtzynPYu;
+        "pkg-2.4.4" = _OG8E6Cu8;
+        "default" = _OG8E6Cu8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynnmod";

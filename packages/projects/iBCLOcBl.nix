@@ -41,6 +41,16 @@ let
             "file" = "ad_astra_rocketed-forge-1.20.1-1.0.3.jar";
             "hash" = "sha512-EMVHAR19pLoNyea1LX5b2qX59Ye1yLG5UIbjP4LyFm98QaJ/rRRwF7pO32+cblFPs5DlAG1FP9Oy7C18Pumr4g==";
         };
+        _K41GsJpl = {
+            "id" = "K41GsJpl";
+            "file" = "ad_astra_rocketed-forge-1.20.1-1.0.6.jar";
+            "hash" = "sha512-yRy7IU16C4mWkjkhwUGt1CoEycH1TpQVaAwTw7xeiHdYFkO/6SQw+Z2qrLUjJ84P9eKbYSntvNJO2a6fyiPXQA==";
+        };
+        _khWRJKtl = {
+            "id" = "khWRJKtl";
+            "file" = "ad_astra_rocketed-fabric-1.20.1-1.0.6.jar";
+            "hash" = "sha512-otYXPuOMxs1pnJk9yKkhz2sbVmlpH4wdzw/4M3BkSkuSUaGkhk1f31AXI59HIaNziYhFH8IOctmgF38uftVcRQ==";
+        };
     in {
         "6y5Kg53F" = _6y5Kg53F;
         "xqAgcHrR" = _xqAgcHrR;
@@ -50,11 +60,13 @@ let
         "pElVS15s" = _pElVS15s;
         "BYs1fi4E" = _BYs1fi4E;
         "FnaAvgcD" = _FnaAvgcD;
-        "fabric-1.20.1" = _BYs1fi4E;
+        "K41GsJpl" = _K41GsJpl;
+        "khWRJKtl" = _khWRJKtl;
+        "fabric-1.20.1" = _khWRJKtl;
         "fabric-1.20.2" = _BYs1fi4E;
         "fabric-1.20.3" = _BYs1fi4E;
         "fabric-1.20.4" = _BYs1fi4E;
-        "forge-1.20.1" = _FnaAvgcD;
+        "forge-1.20.1" = _K41GsJpl;
         "forge-1.20.2" = _FnaAvgcD;
         "forge-1.20.3" = _FnaAvgcD;
         "forge-1.20.4" = _FnaAvgcD;
@@ -62,7 +74,9 @@ let
         "pkg-1.0.1" = _CLlqdRLT;
         "pkg-1.0.2" = _pElVS15s;
         "pkg-1.0.3" = _FnaAvgcD;
-        "default" = _FnaAvgcD;
+        "pkg-1.0.6-forge" = _K41GsJpl;
+        "pkg-1.0.6-fabric" = _khWRJKtl;
+        "default" = _khWRJKtl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ad-astra-rocketed";

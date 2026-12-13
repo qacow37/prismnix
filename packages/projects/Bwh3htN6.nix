@@ -256,6 +256,21 @@ let
             "file" = "maplescreepersseasonalvariants-fabric-26.3.0-2.0.jar";
             "hash" = "sha512-c2vXpijKz3ZJcfkaKRqH8FF3cXoL50tYZAKZLzCmTDlwR2tfhMwAiVobQQejXrON4KpqwlocX1vNCmCtSwDfbw==";
         };
+        _vkkDhnfO = {
+            "id" = "vkkDhnfO";
+            "file" = "maplescreepersseasonalvariants-neoforge-26.4.0-2.0.jar";
+            "hash" = "sha512-ewG1Dh9/ud6zuWh+b1snXCPefBMR88yvmvqtxMGUavJKAxgAoLNZxJxSw842ZIBW8qbpEiiaHi4QS5yE5A7zRA==";
+        };
+        _gUfs6dKx = {
+            "id" = "gUfs6dKx";
+            "file" = "maplescreepersseasonalvariants-forge-26.4.0-2.0.jar";
+            "hash" = "sha512-CRuquRwhbaMFUOOkBl57DurfH4Ekr6GITNK7pygKj/+fVnflVQzl1EKV2FX4WZmV9zRFgvcIPbahM2t5EXHFEQ==";
+        };
+        _OF7OK28I = {
+            "id" = "OF7OK28I";
+            "file" = "maplescreepersseasonalvariants-fabric-26.4.0-2.0.jar";
+            "hash" = "sha512-wBE4ZCkTZjFBEEMMEZjFa8QKLlFW0d5O1TB1aUxzo72CrW+8HrwL4q7BiPC1vHiWtQfzhIMhKvKE+Z9kq4r4pQ==";
+        };
     in {
         "bizxi451" = _bizxi451;
         "v9zjm8vw" = _v9zjm8vw;
@@ -308,6 +323,9 @@ let
         "Z9E3V6YQ" = _Z9E3V6YQ;
         "v6DRDWGS" = _v6DRDWGS;
         "2uTuvNyS" = _2uTuvNyS;
+        "vkkDhnfO" = _vkkDhnfO;
+        "gUfs6dKx" = _gUfs6dKx;
+        "OF7OK28I" = _OF7OK28I;
         "forge-1.20.1" = _LqhxWhr4;
         "forge-1.21.1" = _2aRPfjUy;
         "forge-1.21.11" = _6j6mjyZy;
@@ -316,6 +334,7 @@ let
         "forge-26.1.2" = _FTsSOITB;
         "forge-26.2" = _byK1dAi8;
         "forge-26.3" = _v6DRDWGS;
+        "forge-26.4" = _gUfs6dKx;
         "fabric-1.20.1" = _9KJDMxXB;
         "fabric-1.21.1" = _GF8jIRJv;
         "fabric-1.21.11" = _M6iQP1NJ;
@@ -324,6 +343,7 @@ let
         "fabric-26.1.2" = _vTuhASpU;
         "fabric-26.2" = _U0yPYpOo;
         "fabric-26.3" = _2uTuvNyS;
+        "fabric-26.4" = _OF7OK28I;
         "quilt-1.20.1" = _9KJDMxXB;
         "quilt-1.21.1" = _GF8jIRJv;
         "quilt-1.21.11" = _M6iQP1NJ;
@@ -332,6 +352,7 @@ let
         "quilt-26.1.2" = _vTuhASpU;
         "quilt-26.2" = _U0yPYpOo;
         "quilt-26.3" = _2uTuvNyS;
+        "quilt-26.4" = _OF7OK28I;
         "neoforge-1.21.1" = _xf3F4qQC;
         "neoforge-1.21.11" = _qj8pHdPu;
         "neoforge-26.1" = _90YSeIzr;
@@ -339,6 +360,7 @@ let
         "neoforge-26.1.2" = _3LSZkVFO;
         "neoforge-26.2" = _xNVky3ui;
         "neoforge-26.3" = _Z9E3V6YQ;
+        "neoforge-26.4" = _vkkDhnfO;
         "pkg-1.20.1-1.0-forge" = _bizxi451;
         "pkg-1.20.1-1.0-fabric" = _v9zjm8vw;
         "pkg-1.21.1-1.0-neoforge" = _hMq78y1l;
@@ -390,7 +412,10 @@ let
         "pkg-26.3-2.0-neoforge" = _Z9E3V6YQ;
         "pkg-26.3-2.0-forge" = _v6DRDWGS;
         "pkg-26.3-2.0-fabric" = _2uTuvNyS;
-        "default" = _2uTuvNyS;
+        "pkg-26.4-2.0-neoforge" = _vkkDhnfO;
+        "pkg-26.4-2.0-forge" = _gUfs6dKx;
+        "pkg-26.4-2.0-fabric" = _OF7OK28I;
+        "default" = _OF7OK28I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "maples-creeper-collection";

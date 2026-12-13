@@ -161,6 +161,16 @@ let
             "file" = "not-enough-buttons-forge-1.0.4+1.19.2.jar";
             "hash" = "sha512-6qQwKOwGrWFF+644OhRJzngMCQjzQf/7REzSptKQ5gpEgueQ8Jrw45OvUyvQFtlGqi66xBOG1FwsBNHaafzx2w==";
         };
+        _dRx7Gp9M = {
+            "id" = "dRx7Gp9M";
+            "file" = "not-enough-buttons-neoforge-1.0.4+26.4.jar";
+            "hash" = "sha512-qAH+O691IjDwHFuZXCygIYD1hpPa1JSwASbyD7k73T+4qt3st4ptHdSqfvHArLoEPzCExU/9gIfwnPWAg9ZWnQ==";
+        };
+        _Wpa9m2Tt = {
+            "id" = "Wpa9m2Tt";
+            "file" = "not-enough-buttons-fabric-1.0.4+26.4.jar";
+            "hash" = "sha512-fg5fN1FH+f5TFMyX2zrXhZY8V1P9+7iT4CxKlLZOMBHNcuXeNRfpWZVukRo5mkMIUJezaDYUA5GXJ5uNtX2cuA==";
+        };
     in {
         "GCyG3XsV" = _GCyG3XsV;
         "5aesRcGd" = _5aesRcGd;
@@ -194,6 +204,8 @@ let
         "J7xu9GFz" = _J7xu9GFz;
         "dKW2e5xG" = _dKW2e5xG;
         "vVCpdR0I" = _vVCpdR0I;
+        "dRx7Gp9M" = _dRx7Gp9M;
+        "Wpa9m2Tt" = _Wpa9m2Tt;
         "fabric-1.21.11" = _Wxi5VRIe;
         "fabric-26.1.2" = _sNo6c4V4;
         "fabric-26.2" = _Dlc4yvWm;
@@ -203,6 +215,7 @@ let
         "fabric-1.21.1" = _YYUmAXxF;
         "fabric-1.20.1" = _K95HyRg3;
         "fabric-1.19.2" = _dKW2e5xG;
+        "fabric-26.4" = _Wpa9m2Tt;
         "neoforge-26.1.2" = _GeO4KKSO;
         "neoforge-26.2" = _U56RIKfu;
         "neoforge-26.1" = _GeO4KKSO;
@@ -210,14 +223,15 @@ let
         "neoforge-26.3" = _J7xu9GFz;
         "neoforge-1.21.11" = _bOCZ2NLy;
         "neoforge-1.21.1" = _wVlYfbnQ;
+        "neoforge-26.4" = _dRx7Gp9M;
         "forge-1.20.1" = _8DK03Q3L;
         "forge-1.19.2" = _vVCpdR0I;
         "pkg-1.0.0" = _GCyG3XsV;
         "pkg-1.0.1" = _skjKAW5y;
         "pkg-1.0.2" = _Hup33MyM;
         "pkg-1.0.3" = _uiNeHjJx;
-        "pkg-1.0.4" = _vVCpdR0I;
-        "default" = _vVCpdR0I;
+        "pkg-1.0.4" = _Wpa9m2Tt;
+        "default" = _Wpa9m2Tt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "not-enough-buttons";

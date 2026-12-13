@@ -26,22 +26,30 @@ let
             "file" = "decentfreelook-1.3+26.3.jar";
             "hash" = "sha512-VPL58w02Gy7xL/fhcWSXax5R9uM5q1TLvQVw+00R1VDOu/x2rfAbUX1Xek0giY7hYR4OLdh9jKftbNzA4g1Q8w==";
         };
+        _CWOISLW2 = {
+            "id" = "CWOISLW2";
+            "file" = "decentfreelook-1.3+26.4.jar";
+            "hash" = "sha512-KTIGs3SS4kpEGaIjpvokMYef/BurZeEEBjpw/jEJdAsQXQ6aFz2yusdsAMDuFQbZegw7FPi0tyR6b29SoLBo4A==";
+        };
     in {
         "LaNWEBa6" = _LaNWEBa6;
         "QNOyoj7G" = _QNOyoj7G;
         "d3RhoABV" = _d3RhoABV;
         "bPtuybxb" = _bPtuybxb;
         "aarDEd0H" = _aarDEd0H;
+        "CWOISLW2" = _CWOISLW2;
         "fabric-1.21.11" = _QNOyoj7G;
         "fabric-26.1.2" = _d3RhoABV;
         "fabric-26.2" = _bPtuybxb;
         "fabric-26.3" = _aarDEd0H;
+        "fabric-26.4" = _CWOISLW2;
         "pkg-1.0+1.21.11" = _LaNWEBa6;
         "pkg-1.1+1.21.11" = _QNOyoj7G;
         "pkg-1.3+26.1.2" = _d3RhoABV;
         "pkg-1.3+26.2" = _bPtuybxb;
         "pkg-1.3+26.3" = _aarDEd0H;
-        "default" = _aarDEd0H;
+        "pkg-1.3+26.4" = _CWOISLW2;
+        "default" = _CWOISLW2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "decentfreelook";

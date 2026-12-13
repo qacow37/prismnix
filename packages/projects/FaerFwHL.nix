@@ -186,6 +186,11 @@ let
             "file" = "backslot-1.2.4.jar";
             "hash" = "sha512-j2GYWqdE3xa0Iqn1YgyDMZNrR8WDkUbIcQBN5IviNSHQLb3RfNbeJa94CdDUDJti+R0zmKCeCJEEZO+Tr6aY2g==";
         };
+        _4U6jUwPY = {
+            "id" = "4U6jUwPY";
+            "file" = "backslot-1.2.4.jar";
+            "hash" = "sha512-h7YuADiAhGZDb73aLrOdvlSIpA4Q2lIxJj13D3ZZYOoDCC9qow9NUUq0L7CEUEPhY8oaRkBcg09epSDDN6ZRbA==";
+        };
     in {
         "PfbfYCgZ" = _PfbfYCgZ;
         "f1tyX4M7" = _f1tyX4M7;
@@ -224,6 +229,7 @@ let
         "ZCIgfZ2X" = _ZCIgfZ2X;
         "1qLgdO7R" = _1qLgdO7R;
         "LzKICkGn" = _LzKICkGn;
+        "4U6jUwPY" = _4U6jUwPY;
         "fabric-1.21.5" = _m7Cwld1E;
         "fabric-1.20.1" = _3Fv5FnOc;
         "fabric-1.21.8" = _s5oTkrxG;
@@ -235,6 +241,7 @@ let
         "fabric-26.1.2" = _C6ODbx06;
         "fabric-26.2" = _ZCIgfZ2X;
         "fabric-26.3" = _LzKICkGn;
+        "fabric-26.4" = _4U6jUwPY;
         "quilt-1.21.5" = _m7Cwld1E;
         "quilt-1.20.1" = _3Fv5FnOc;
         "quilt-1.21.8" = _s5oTkrxG;
@@ -246,6 +253,7 @@ let
         "quilt-26.1.2" = _C6ODbx06;
         "quilt-26.2" = _ZCIgfZ2X;
         "quilt-26.3" = _LzKICkGn;
+        "quilt-26.4" = _4U6jUwPY;
         "pkg-1.0" = _PfbfYCgZ;
         "pkg-1.1.0" = _lLk5kzAh;
         "pkg-1.1.1" = _4k7wM0O6;
@@ -262,8 +270,8 @@ let
         "pkg-1.2.1" = _SZG2ulwC;
         "pkg-1.2.2" = _6JXl9Mfh;
         "pkg-1.2.3" = _1qLgdO7R;
-        "pkg-1.2.4" = _LzKICkGn;
-        "default" = _LzKICkGn;
+        "pkg-1.2.4" = _4U6jUwPY;
+        "default" = _4U6jUwPY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "backslot-mod";

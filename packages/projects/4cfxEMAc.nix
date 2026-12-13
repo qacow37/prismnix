@@ -356,6 +356,11 @@ let
             "file" = "spells_and_shields-1.21.1-3.1.0.0.jar";
             "hash" = "sha512-bWTquqEgvTHj/tb2aycBcBvwt0d843FBdy82EAmjS/bRrQJcgBaDcHAkD64xnvGkKIKdgznSi2ODymPBlQpuFQ==";
         };
+        _bFCNULKe = {
+            "id" = "bFCNULKe";
+            "file" = "spells_and_shields-1.21.1-3.2.0.0.jar";
+            "hash" = "sha512-lkRQR8fM7441/e4k3uNb2krFJL43QP9v8jyZrDsUb+NequR3+eCq2FZliYxFxkwKMCiyAJDB4r0AjB1z5wWKDw==";
+        };
     in {
         "4emmlnpU" = _4emmlnpU;
         "7We6k3dZ" = _7We6k3dZ;
@@ -428,12 +433,13 @@ let
         "qq5J2ASb" = _qq5J2ASb;
         "JDCRdDed" = _JDCRdDed;
         "6R5Y3eQ5" = _6R5Y3eQ5;
+        "bFCNULKe" = _bFCNULKe;
         "forge-1.19.2" = _DGxsXIVp;
         "forge-1.18.2" = _44z9tKFt;
         "forge-1.20.1" = _ufkAsVao;
         "neoforge-1.20.2" = _IEMItJnK;
         "neoforge-1.20.1" = _ufkAsVao;
-        "neoforge-1.21.1" = _6R5Y3eQ5;
+        "neoforge-1.21.1" = _bFCNULKe;
         "pkg-1.19.2-2.0.0-BETA" = _4emmlnpU;
         "pkg-1.19.2-2.0.1-BETA" = _7We6k3dZ;
         "pkg-1.19.2-2.0.2-BETA" = _WxoFaEdu;
@@ -505,7 +511,8 @@ let
         "pkg-1.21.1-2.19.0" = _qq5J2ASb;
         "pkg-1.21.1-3.0.0.0" = _JDCRdDed;
         "pkg-1.21.1-3.1.0.0" = _6R5Y3eQ5;
-        "default" = _6R5Y3eQ5;
+        "pkg-1.21.1-3.2.0.0" = _bFCNULKe;
+        "default" = _bFCNULKe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spells-shields";

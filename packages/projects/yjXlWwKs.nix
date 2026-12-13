@@ -126,6 +126,11 @@ let
             "file" = "Cherry_Village-common-26.4-unspecified.zip";
             "hash" = "sha512-k30fENo9bM9Ayw4CNG/343IBgI83Si7dGLvLVfTS+PDMBVaimvQlLspMIxQfYIz57leA6VYSrzAiaoiC48JTHQ==";
         };
+        _VISmC4H9 = {
+            "id" = "VISmC4H9";
+            "file" = "cherry_village-1.0.3-26.4-Forge.jar";
+            "hash" = "sha512-y3UyQX9TnG7pvVRjpWELUpHpJGjXvqQLY005eWerPnwMh+mEzP4zOmxZc4o/XsXujYsjiVzQNVMslRut0v33XQ==";
+        };
     in {
         "hWGsH2bM" = _hWGsH2bM;
         "jekgspxi" = _jekgspxi;
@@ -152,6 +157,7 @@ let
         "PtqoOdC8" = _PtqoOdC8;
         "hELdxhKY" = _hELdxhKY;
         "hfsUnrDf" = _hfsUnrDf;
+        "VISmC4H9" = _VISmC4H9;
         "datapack-1.20" = _hWGsH2bM;
         "datapack-1.20.1" = _hWGsH2bM;
         "datapack-1.20.2" = _hWGsH2bM;
@@ -226,6 +232,7 @@ let
         "forge-26.1.2" = _JGvtxw4T;
         "forge-26.2" = _JGvtxw4T;
         "forge-26.3" = _5xIyhDqe;
+        "forge-26.4" = _VISmC4H9;
         "neoforge-1.21" = _Lpa5jzqZ;
         "neoforge-1.21.1" = _Lpa5jzqZ;
         "neoforge-1.21.2" = _Lpa5jzqZ;
@@ -269,7 +276,8 @@ let
         "pkg-1.0.3-26.4-Fabric" = _PtqoOdC8;
         "pkg-1.0.3-26.4-NeoForge" = _hELdxhKY;
         "pkg-26.4" = _hfsUnrDf;
-        "default" = _hfsUnrDf;
+        "pkg-1.0.3-26.4-Forge" = _VISmC4H9;
+        "default" = _VISmC4H9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cherryvillage";

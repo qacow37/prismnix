@@ -4146,6 +4146,21 @@ let
             "file" = "ToughAsNails-neoforge-26.3-21.11.0.17.jar";
             "hash" = "sha512-1AGEgYPdd+3SMH+rG6SoBVln6UUS1tZ78GyksA8YtVrNNGx2Hn/y3DrJwkgL1idPnDmZDT2NhJFYbYjnP//GNA==";
         };
+        _xl9aM0VX = {
+            "id" = "xl9aM0VX";
+            "file" = "ToughAsNails-forge-26.4-21.11.0.13.jar";
+            "hash" = "sha512-GODB3fMBqP0WByMEqo6DUBri7SpwiEe5FlcDpgomsCBa+duxYhm5SpcH+swAkk5xCPkHCTf4gmWgYJ1HxYUwAQ==";
+        };
+        _I959L432 = {
+            "id" = "I959L432";
+            "file" = "ToughAsNails-fabric-26.4-21.11.0.13.jar";
+            "hash" = "sha512-LRaaMUCdLMmzKHdZD6LiVjBfMUtwx9bDevsuvoIoYESfgEL3f6KC4qV6NbTneoZt5XNYLVj0FAhIggYz3GC2aw==";
+        };
+        _UAPEHfDQ = {
+            "id" = "UAPEHfDQ";
+            "file" = "ToughAsNails-neoforge-26.4-21.11.0.13.jar";
+            "hash" = "sha512-jTXoasGT0L4735KS4U9XPtSLh4B5lCiL6l1HU1Zxpzd1CVk/mpMmMOfdZKYabBinPVbmXEYVtwEvwUz5ub31qw==";
+        };
     in {
         "L3hKQyd2" = _L3hKQyd2;
         "v8YYw6ax" = _v8YYw6ax;
@@ -4976,6 +4991,9 @@ let
         "DCALH2lH" = _DCALH2lH;
         "mS9YLbjr" = _mS9YLbjr;
         "WCCjyzuT" = _WCCjyzuT;
+        "xl9aM0VX" = _xl9aM0VX;
+        "I959L432" = _I959L432;
+        "UAPEHfDQ" = _UAPEHfDQ;
         "forge-1.9.4" = _8c0gHDpR;
         "forge-1.10" = _8c0gHDpR;
         "forge-1.10.2" = _8c0gHDpR;
@@ -5012,6 +5030,7 @@ let
         "forge-26.1.2" = _tzjXtg04;
         "forge-26.2" = _ZyR1cGYC;
         "forge-26.3" = _DCALH2lH;
+        "forge-26.4" = _xl9aM0VX;
         "neoforge-1.20.4" = _Spwn72MJ;
         "neoforge-1.20.6" = _ifQdupgp;
         "neoforge-1.21" = _6FU6Ag1x;
@@ -5028,6 +5047,7 @@ let
         "neoforge-26.1.2" = _VkY8qAjg;
         "neoforge-26.2" = _UEvvcLc2;
         "neoforge-26.3" = _WCCjyzuT;
+        "neoforge-26.4" = _UAPEHfDQ;
         "fabric-1.20.4" = _jEQh6AFV;
         "fabric-1.20.6" = _tR6QnBNY;
         "fabric-1.21" = _OunEN33z;
@@ -5045,6 +5065,7 @@ let
         "fabric-26.1.2" = _vCvDP82P;
         "fabric-26.2" = _bZ9oibj4;
         "fabric-26.3" = _mS9YLbjr;
+        "fabric-26.4" = _I959L432;
         "pkg-1.0.0" = _L3hKQyd2;
         "pkg-1.0.1" = _v8YYw6ax;
         "pkg-1.0.2" = _Q8k4NsM0;
@@ -5469,7 +5490,8 @@ let
         "pkg-21.11.0.11" = _8ABaOiQL;
         "pkg-21.11.0.12" = _xd2GFZiU;
         "pkg-21.11.0.17" = _WCCjyzuT;
-        "default" = _WCCjyzuT;
+        "pkg-21.11.0.13" = _UAPEHfDQ;
+        "default" = _UAPEHfDQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tough-as-nails";

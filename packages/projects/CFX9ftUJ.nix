@@ -856,6 +856,26 @@ let
             "file" = "advancednetherite-neoforge-2.4.4-26.3.jar";
             "hash" = "sha512-BtgA7SzDvMH/zq6FmPEZJx7rAhrIJsCt33Mz8WIONCnRMapH49gbkejBFmiXaffYSoMODJcQgdj8dusjJcsA9w==";
         };
+        _EL2XMmTr = {
+            "id" = "EL2XMmTr";
+            "file" = "advancednetherite-fabric-2.4.4-26.4.jar";
+            "hash" = "sha512-Fa0IpamH4aSIKzS6Gkcn6DBIS2TgGR55RDRuNZjlOp+ofU5puYShsky1IMPvTVT1Y2H7bJ7yvudS2T+52sNQtQ==";
+        };
+        _9q5gRQfO = {
+            "id" = "9q5gRQfO";
+            "file" = "advancednetherite-neoforge-2.4.4-26.4.jar";
+            "hash" = "sha512-UccwBvLXAkAHA/xtu90C79ec1p3kyYtBLP1ghkH+vGB1bxL/DJ91n22j0or1iUrmNAZ+ALX+6Oubev60FaSrEA==";
+        };
+        _N4yQHh5t = {
+            "id" = "N4yQHh5t";
+            "file" = "advancednetherite-fabric-2.4.5-26.4.jar";
+            "hash" = "sha512-1KVItAgkXqD3/QCGz3PvnPIArUlSvf3aEwgkfQCbg3NcxEVWgJBsmoUfXQ39ICbVJXn6fOzdH6Bx1qD2VSdjQA==";
+        };
+        _VD9kzsjO = {
+            "id" = "VD9kzsjO";
+            "file" = "advancednetherite-neoforge-2.4.5-26.4.jar";
+            "hash" = "sha512-Ar7NUMjMO22A20siiXcxLdGfeZAg8/Bs8+t/gcFU4aws+5+iJXUJYCJ58kI3306R9LiVM/m6Vro2e0zL8/Auyw==";
+        };
     in {
         "CAiwvwIU" = _CAiwvwIU;
         "nH7AsqWn" = _nH7AsqWn;
@@ -1028,6 +1048,10 @@ let
         "m1kiL86O" = _m1kiL86O;
         "B1BwWD6L" = _B1BwWD6L;
         "oTOE7dCV" = _oTOE7dCV;
+        "EL2XMmTr" = _EL2XMmTr;
+        "9q5gRQfO" = _9q5gRQfO;
+        "N4yQHh5t" = _N4yQHh5t;
+        "VD9kzsjO" = _VD9kzsjO;
         "forge-1.17.1" = _CAiwvwIU;
         "forge-1.18.1" = _nH7AsqWn;
         "forge-1.16.5" = _Bi7nYNRv;
@@ -1084,6 +1108,7 @@ let
         "fabric-26.1.2" = _vudH2Rjv;
         "fabric-26.2" = _5lXHbz4w;
         "fabric-26.3" = _B1BwWD6L;
+        "fabric-26.4" = _N4yQHh5t;
         "neoforge-1.20.4" = _Nu8sDOz7;
         "neoforge-1.20.5" = _Pc9NoX06;
         "neoforge-1.20.6" = _Pc9NoX06;
@@ -1101,6 +1126,7 @@ let
         "neoforge-26.1.2" = _yvbzX6CA;
         "neoforge-26.2" = _JBg5bHJd;
         "neoforge-26.3" = _oTOE7dCV;
+        "neoforge-26.4" = _VD9kzsjO;
         "pkg-forge-1.10.2-1.17.1" = _CAiwvwIU;
         "pkg-forge-1.10.2-1.18.1" = _nH7AsqWn;
         "pkg-fabric-1.4.1-1.18.x" = _eYDOmycK;
@@ -1272,7 +1298,11 @@ let
         "pkg-neoforge-2.4.3-mc26.3" = _m1kiL86O;
         "pkg-fabric-2.4.4-mc26.3" = _B1BwWD6L;
         "pkg-neoforge-2.4.4-mc26.3" = _oTOE7dCV;
-        "default" = _oTOE7dCV;
+        "pkg-fabric-2.4.4-mc26.4" = _EL2XMmTr;
+        "pkg-neoforge-2.4.4-mc26.4" = _9q5gRQfO;
+        "pkg-fabric-2.4.5-mc26.4" = _N4yQHh5t;
+        "pkg-neoforge-2.4.5-mc26.4" = _VD9kzsjO;
+        "default" = _VD9kzsjO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-netherite";

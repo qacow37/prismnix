@@ -41,6 +41,11 @@ let
             "file" = "adhooks-26.3.0.0-forge-build.0068.jar";
             "hash" = "sha512-SNCG4asGo38Q68jxJIacQzBJHbBpmpRZTft1LrpGY0jr9jfj/jJNP1s4Eg+DgCvJcAf2iOJ8EwvYFwAiss6QXw==";
         };
+        _Ax9KDYL0 = {
+            "id" = "Ax9KDYL0";
+            "file" = "adhooks-26.4.0.0-fabric-build.0084.jar";
+            "hash" = "sha512-aAkrmkSlPHLr/ve9g5IKQKKmbc90FJmcIjyuePavvb0VP3yMHjuapCTGdBjoCEFeRC6WTYZRQvgYSFOtW3cqFA==";
+        };
     in {
         "NM2vWiWC" = _NM2vWiWC;
         "FlKIp5EI" = _FlKIp5EI;
@@ -50,8 +55,10 @@ let
         "60HQT4DN" = _60HQT4DN;
         "rCBpapMG" = _rCBpapMG;
         "VcG7biCR" = _VcG7biCR;
+        "Ax9KDYL0" = _Ax9KDYL0;
         "fabric-26.2" = _NM2vWiWC;
         "fabric-26.3" = _60HQT4DN;
+        "fabric-26.4" = _Ax9KDYL0;
         "forge-26.2" = _FlKIp5EI;
         "forge-1.20.1" = _yFTImCbk;
         "forge-26.3" = _VcG7biCR;
@@ -62,7 +69,8 @@ let
         "pkg-11.1.1.1" = _v61aYHS7;
         "pkg-10.1.3.0" = _yFTImCbk;
         "pkg-26.3.0.0" = _VcG7biCR;
-        "default" = _VcG7biCR;
+        "pkg-26.4.0.0" = _Ax9KDYL0;
+        "default" = _Ax9KDYL0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-hook-launchers";

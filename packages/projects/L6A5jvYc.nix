@@ -116,6 +116,11 @@ let
             "file" = "Anti_Xray_Full_26.3.zip";
             "hash" = "sha512-EG6mE8+y9JSXUpVJPB2TBfjwUCmdzSar5PhVI40WlSkuxuk5L9ee9Qkpz4uEXsgTq94ygveesYgMJ41hwIpYJA==";
         };
+        _fFCdNjd7 = {
+            "id" = "fFCdNjd7";
+            "file" = "Anti_Xray_Full_26.4.zip";
+            "hash" = "sha512-1Genh6pjpEQUVRuY9TeJ52HgKaWjj4XKgMB6HjTVyHyBCuiHdgIn/+sEIG/o/xrv/8OBOX+5qGL7mMRWSONJIg==";
+        };
     in {
         "5tcMRtPk" = _5tcMRtPk;
         "5HMOLaRT" = _5HMOLaRT;
@@ -140,6 +145,7 @@ let
         "hW5Z5VsG" = _hW5Z5VsG;
         "zf7eURbA" = _zf7eURbA;
         "HEZbyr2t" = _HEZbyr2t;
+        "fFCdNjd7" = _fFCdNjd7;
         "minecraft-1.15" = _5tcMRtPk;
         "minecraft-1.15.1" = _5tcMRtPk;
         "minecraft-1.15.2" = _5tcMRtPk;
@@ -183,6 +189,7 @@ let
         "minecraft-26.1.2" = _zf7eURbA;
         "minecraft-26.2" = _hW5Z5VsG;
         "minecraft-26.3" = _HEZbyr2t;
+        "minecraft-26.4" = _fFCdNjd7;
         "pkg-1.15" = _5tcMRtPk;
         "pkg-1.16" = _5HMOLaRT;
         "pkg-1.17" = _lC34mqEb;
@@ -206,7 +213,8 @@ let
         "pkg-26.2" = _hW5Z5VsG;
         "pkg-26.1-fix-1" = _zf7eURbA;
         "pkg-26.3" = _HEZbyr2t;
-        "default" = _HEZbyr2t;
+        "pkg-26.4" = _fFCdNjd7;
+        "default" = _fFCdNjd7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anti-xray-pack";

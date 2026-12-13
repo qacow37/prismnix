@@ -56,6 +56,11 @@ let
             "file" = "smallhands-26.3.jar";
             "hash" = "sha512-+QCQTk2QAqOBdy7QJAASItTlU8k/B6x5Exb+oWXs5P9ZED6owurVShPADt7tf0EjDkA6RJ6P814cEhCWEEimiw==";
         };
+        _pR9lRbZx = {
+            "id" = "pR9lRbZx";
+            "file" = "smallhands-26.4.jar";
+            "hash" = "sha512-CK94bL8kyjZIMnDGHze+nWHFfcyAQWq8MfQJ+eDZkrtJaEVIcRygUK/wXtSCJLfXvGpbSV+9VEsOpBMcXdMY2Q==";
+        };
     in {
         "SeWF7JWQ" = _SeWF7JWQ;
         "n3JiwLQP" = _n3JiwLQP;
@@ -68,6 +73,7 @@ let
         "LHiTyCB7" = _LHiTyCB7;
         "PoBoyoBx" = _PoBoyoBx;
         "pbkKQxiC" = _pbkKQxiC;
+        "pR9lRbZx" = _pR9lRbZx;
         "fabric-1.21.8" = _bejCe0yl;
         "fabric-1.21.9" = _bejCe0yl;
         "fabric-1.21.10" = _bejCe0yl;
@@ -92,6 +98,7 @@ let
         "fabric-1.21.5" = _bejCe0yl;
         "fabric-1.21.6" = _bejCe0yl;
         "fabric-1.21.7" = _bejCe0yl;
+        "fabric-26.4" = _pR9lRbZx;
         "pkg-1.21.8" = _SeWF7JWQ;
         "pkg-1.21.9" = _n3JiwLQP;
         "pkg-1.21.10" = _u1xDOxVs;
@@ -102,7 +109,8 @@ let
         "pkg-1.20.2-1.21.11" = _bejCe0yl;
         "pkg-26.1-26.1.2" = _LHiTyCB7;
         "pkg-26.2" = _PoBoyoBx;
-        "default" = _pbkKQxiC;
+        "pkg-26.4" = _pR9lRbZx;
+        "default" = _pR9lRbZx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "small-items-mod";

@@ -216,6 +216,31 @@ let
             "file" = "reap-neoforge-1.1.5+26.4.jar";
             "hash" = "sha512-1J3LNAWdd7I6NrRWNjEsq55BrZxT44/nocew9/qqxkzDwHxuPlKRL0H69e4tbBL60WfTlkurmD/Mil8q6JdeHw==";
         };
+        _knq9WyiL = {
+            "id" = "knq9WyiL";
+            "file" = "reap-neoforge-1.21.1-1.2.0.jar";
+            "hash" = "sha512-99tmqsAf8rYN5232bNxP53k91AHEczLSK27o41cmj4pvOSQaGLdsiyF31T7sHZwTzuXzHy1vWqtFuUd/TdefLA==";
+        };
+        _7fDI7mfP = {
+            "id" = "7fDI7mfP";
+            "file" = "reap-neoforge-1.2.0+26.1.2.jar";
+            "hash" = "sha512-cPy+MWRwb14UZxX0Ep5PT0YMOJWg2/Dxhj7VmBSBDDAyzPaRsKuCYzh3SUJEOE4Er35IoB3DQU5BbkjaosVboA==";
+        };
+        _wJfMCxv7 = {
+            "id" = "wJfMCxv7";
+            "file" = "reap-neoforge-1.2.0+26.2.jar";
+            "hash" = "sha512-FIcJ2Th7EuoTnQF9RHVEXi0R2Ct+fMZDryvIWWhyiirP+CCvQaWF9Yxe9dgwKiujO1x5J2TZA0HZFdA4bq1gwQ==";
+        };
+        _TEeDB15E = {
+            "id" = "TEeDB15E";
+            "file" = "reap-neoforge-1.2.0+26.3.jar";
+            "hash" = "sha512-IMVfEKXTvDMZYn76OL4vXGJ08vvon0HbTViASgCqlHJWxgqNX7Q2cAtAN/No22ygoRZNu8NYGg8a52Iei53+qQ==";
+        };
+        _BXx9Ddp1 = {
+            "id" = "BXx9Ddp1";
+            "file" = "reap-neoforge-1.2.0+26.4.jar";
+            "hash" = "sha512-YsKajJjpxwt+hVG0dx733+zHYsaMhn9llpcXGUlAl0rnP7bMxWFLQL2sZLixjnZPPjdA5GmNzYI3+VlXuRa+aQ==";
+        };
     in {
         "qJykumKt" = _qJykumKt;
         "GSWA8MlK" = _GSWA8MlK;
@@ -260,6 +285,11 @@ let
         "axZncwOV" = _axZncwOV;
         "chB5qDQk" = _chB5qDQk;
         "YW4mO15i" = _YW4mO15i;
+        "knq9WyiL" = _knq9WyiL;
+        "7fDI7mfP" = _7fDI7mfP;
+        "wJfMCxv7" = _wJfMCxv7;
+        "TEeDB15E" = _TEeDB15E;
+        "BXx9Ddp1" = _BXx9Ddp1;
         "forge-1.19" = _GSWA8MlK;
         "forge-1.19.1" = _YH5wIrxC;
         "forge-1.19.2" = _L2WioUxf;
@@ -273,8 +303,8 @@ let
         "neoforge-1.20.4" = _gw7WkH2Q;
         "neoforge-1.20.5" = _48lzJ1jb;
         "neoforge-1.20.6" = _S23k24e7;
-        "neoforge-1.21" = _oC58wEgs;
-        "neoforge-1.21.1" = _oC58wEgs;
+        "neoforge-1.21" = _knq9WyiL;
+        "neoforge-1.21.1" = _knq9WyiL;
         "neoforge-1.21.2" = _5cNgdbxS;
         "neoforge-1.21.3" = _h4IvNylv;
         "neoforge-1.21.4" = _hMenpUqP;
@@ -287,10 +317,10 @@ let
         "neoforge-1.21.11" = _rVBsiugG;
         "neoforge-26.1" = _w8BdzPB1;
         "neoforge-26.1.1" = _w8BdzPB1;
-        "neoforge-26.1.2" = _UoVVuKQQ;
-        "neoforge-26.2" = _MGtocDwT;
-        "neoforge-26.3" = _chB5qDQk;
-        "neoforge-26.4" = _YW4mO15i;
+        "neoforge-26.1.2" = _7fDI7mfP;
+        "neoforge-26.2" = _wJfMCxv7;
+        "neoforge-26.3" = _TEeDB15E;
+        "neoforge-26.4" = _BXx9Ddp1;
         "pkg-forge-1.19-1.0.0" = _qJykumKt;
         "pkg-forge-1.19-1.0.1" = _GSWA8MlK;
         "pkg-forge-1.19.1-1.0.0" = _YH5wIrxC;
@@ -334,7 +364,12 @@ let
         "pkg-neoforge-1.1.4+26.3" = _axZncwOV;
         "pkg-neoforge-1.1.5+26.3" = _chB5qDQk;
         "pkg-neoforge-1.1.5+26.4" = _YW4mO15i;
-        "default" = _YW4mO15i;
+        "pkg-neoforge-1.21.1-1.2.0" = _knq9WyiL;
+        "pkg-neoforge-1.2.0+26.1.2" = _7fDI7mfP;
+        "pkg-neoforge-1.2.0+26.2" = _wJfMCxv7;
+        "pkg-neoforge-1.2.0+26.3" = _TEeDB15E;
+        "pkg-neoforge-1.2.0+26.4" = _BXx9Ddp1;
+        "default" = _BXx9Ddp1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reap-mod";

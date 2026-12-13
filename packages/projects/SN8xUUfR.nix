@@ -191,6 +191,16 @@ let
             "file" = "AdPother-1.21.1-9.1.17.0-NeoForge-build.1496.jar";
             "hash" = "sha512-8MQxT0GegRMMdLYnkyjSrU3JdM8zLY8QSZbEoXJJBZgaRHnDAmcFp0PTKEWtYZqG3fEEubyWGOnhgptQ2xj5kw==";
         };
+        _k3CghXbO = {
+            "id" = "k3CghXbO";
+            "file" = "AdPother-1.21.1-9.1.18.0-NeoForge-build.1517.jar";
+            "hash" = "sha512-kVm2OBX2UJWa5TegM7AjKQZkXYfuciDLG7rUkohaFrKMgHyPcSTYW59rwwOk2w2iNJJ/UPDw7q5goGLDZ3x1Rw==";
+        };
+        _wHgK0Bx5 = {
+            "id" = "wHgK0Bx5";
+            "file" = "adpother-26.4.0.0-fabric-build.0084.jar";
+            "hash" = "sha512-zSEitnUkWD9m78+UzZXUyl3QWltNOUEr70oC+EBMZ9fvZ1K6sno/P7EH2mkBhnRzD7d7hN7ooc3ZlzU8k2/HGg==";
+        };
     in {
         "OhXpN84v" = _OhXpN84v;
         "D2L4WQIM" = _D2L4WQIM;
@@ -230,13 +240,16 @@ let
         "IINqICSZ" = _IINqICSZ;
         "Z1CuTmmT" = _Z1CuTmmT;
         "wlhtWml6" = _wlhtWml6;
+        "k3CghXbO" = _k3CghXbO;
+        "wHgK0Bx5" = _wHgK0Bx5;
         "fabric-26.2" = _s7kB7wTY;
         "fabric-26.3" = _bzioWbum;
+        "fabric-26.4" = _wHgK0Bx5;
         "forge-26.2" = _CNQgjjJV;
         "forge-1.20.1" = _Z1CuTmmT;
         "forge-26.3" = _INyAnCyF;
         "neoforge-26.2" = _WfD0R3Lx;
-        "neoforge-1.21.1" = _wlhtWml6;
+        "neoforge-1.21.1" = _k3CghXbO;
         "neoforge-26.3" = _mogBTwaI;
         "pkg-26.2.0.0" = _TcTYIqsW;
         "pkg-9.1.8.0" = _tDUTQWaM;
@@ -263,7 +276,9 @@ let
         "pkg-9.1.16.0" = _IINqICSZ;
         "pkg-8.1.54.0" = _Z1CuTmmT;
         "pkg-9.1.17.0" = _wlhtWml6;
-        "default" = _wlhtWml6;
+        "pkg-9.1.18.0" = _k3CghXbO;
+        "pkg-26.4.0.0" = _wHgK0Bx5;
+        "default" = _wHgK0Bx5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pollution-of-the-realms";

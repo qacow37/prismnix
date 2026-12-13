@@ -131,6 +131,16 @@ let
             "file" = "smooth-hover-neoforge-1.5.jar";
             "hash" = "sha512-nemN7C1fuCikOPFxI8C40nhhoSHbcQJLaqUWyrHl/k9jm7z4PP4kjBZ7h3IfPMwH8Tfq+JBxO7RoTc37+tD5Tw==";
         };
+        _rpR5tNoY = {
+            "id" = "rpR5tNoY";
+            "file" = "smooth-hover-fabric-1.5.jar";
+            "hash" = "sha512-B7dg+NwT7jqG0YG5xsf93qdKPaZCRSq5nikVC5WR1yXgtvy5ZDaf5mbwfyTM4ZbaWhB7VtS00OO+Kd/rLA00qw==";
+        };
+        _hxHrIgf7 = {
+            "id" = "hxHrIgf7";
+            "file" = "smooth-hover-neoforge-1.5.jar";
+            "hash" = "sha512-guXDvgSD+Auy/Nqk9b3jqypefWPXaXratArKzdCH7g2FktPWalfnRtbgCYIXqJbIT0eLCqW+0RL7a5etufs6dA==";
+        };
     in {
         "swoyRmMj" = _swoyRmMj;
         "jEeBcK87" = _jEeBcK87;
@@ -158,6 +168,8 @@ let
         "XNhOL8BI" = _XNhOL8BI;
         "NWtrwLed" = _NWtrwLed;
         "657kB8Te" = _657kB8Te;
+        "rpR5tNoY" = _rpR5tNoY;
+        "hxHrIgf7" = _hxHrIgf7;
         "fabric-1.21" = _swoyRmMj;
         "fabric-1.21.1" = _swoyRmMj;
         "fabric-1.21.2" = _yJhbfZT9;
@@ -175,6 +187,7 @@ let
         "fabric-26.1.2" = _XNhOL8BI;
         "fabric-26.2" = _XNhOL8BI;
         "fabric-26.3" = _NWtrwLed;
+        "fabric-26.4" = _rpR5tNoY;
         "neoforge-1.21" = _jEeBcK87;
         "neoforge-1.21.1" = _jEeBcK87;
         "neoforge-1.21.2" = _PNiyK7SN;
@@ -192,14 +205,15 @@ let
         "neoforge-26.1.2" = _dKddADN8;
         "neoforge-26.2" = _dKddADN8;
         "neoforge-26.3" = _657kB8Te;
+        "neoforge-26.4" = _hxHrIgf7;
         "pkg-1.0" = _jEeBcK87;
         "pkg-1.0.1" = _gxztc2oi;
         "pkg-1.1" = _ItW4j34j;
         "pkg-1.2" = _4YoL6TKr;
         "pkg-1.3" = _YjjDgrn2;
         "pkg-1.4" = _XNhOL8BI;
-        "pkg-1.5" = _657kB8Te;
-        "default" = _657kB8Te;
+        "pkg-1.5" = _hxHrIgf7;
+        "default" = _hxHrIgf7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-hover";

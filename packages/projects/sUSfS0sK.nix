@@ -281,6 +281,16 @@ let
             "file" = "moreconcrete-neoforge-1.7.0-26.3.jar";
             "hash" = "sha512-cThF4IgBSdh0TPblsmWgy+yY4kGkxC+mliAYEu6zGV38YAMautHWq0usMX/LCQeu29yWmtPcGQAm+Uj7iOWYPg==";
         };
+        _jplNchvu = {
+            "id" = "jplNchvu";
+            "file" = "moreconcrete-fabric-1.7.0-26.4.jar";
+            "hash" = "sha512-JkEpZNElUY9eh3cMzvW3HlFg/B5tuxhHAoFG2JoIIwBNOKJ78xHBFT9eN86z42rikWhJPeUTOFeVJ4ALJl4jAw==";
+        };
+        _8Jpt2pHG = {
+            "id" = "8Jpt2pHG";
+            "file" = "moreconcrete-neoforge-1.7.0-26.4.jar";
+            "hash" = "sha512-nhUH7CFsqA6Qo0ko7JA7wAO3k9Hj25KNeh3o8ecNvYLqzxwoPE7bBgf9cPhtd0uA6c6c2v88SKlLpOlayfcAUA==";
+        };
     in {
         "m2Zc6oJD" = _m2Zc6oJD;
         "KnAIjz1L" = _KnAIjz1L;
@@ -338,6 +348,8 @@ let
         "4C356gUG" = _4C356gUG;
         "i3DMKPdz" = _i3DMKPdz;
         "OsOkLO3k" = _OsOkLO3k;
+        "jplNchvu" = _jplNchvu;
+        "8Jpt2pHG" = _8Jpt2pHG;
         "forge-1.16.5" = _m2Zc6oJD;
         "forge-1.18.1" = _KnAIjz1L;
         "forge-1.18.2" = _TiD3OgEp;
@@ -374,6 +386,7 @@ let
         "neoforge-26.1.2" = _UJ1UrYAN;
         "neoforge-26.2" = _4C356gUG;
         "neoforge-26.3" = _OsOkLO3k;
+        "neoforge-26.4" = _8Jpt2pHG;
         "fabric-1.21.1" = _rjyzCLuK;
         "fabric-1.21.4" = _CZvnyHy0;
         "fabric-1.21.5" = _BJ3afdXZ;
@@ -386,6 +399,7 @@ let
         "fabric-26.1.2" = _m92ZUIso;
         "fabric-26.2" = _iaKVPJVp;
         "fabric-26.3" = _i3DMKPdz;
+        "fabric-26.4" = _jplNchvu;
         "pkg-forge-1.4.0-mc1.16.5" = _m2Zc6oJD;
         "pkg-forge-1.4.0-mc1.18.1" = _KnAIjz1L;
         "pkg-forge-1.4.0-mc1.18.2" = _TiD3OgEp;
@@ -442,7 +456,9 @@ let
         "pkg-neoforge-1.6.2-mc26.2" = _4C356gUG;
         "pkg-fabric-1.7.0-mc26.3" = _i3DMKPdz;
         "pkg-neoforge-1.7.0-mc26.3" = _OsOkLO3k;
-        "default" = _OsOkLO3k;
+        "pkg-fabric-1.7.0-mc26.4" = _jplNchvu;
+        "pkg-neoforge-1.7.0-mc26.4" = _8Jpt2pHG;
+        "default" = _8Jpt2pHG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-concrete";

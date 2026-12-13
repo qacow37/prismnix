@@ -146,6 +146,11 @@ let
             "file" = "TotemPopChams-1.1.1+26.3.jar";
             "hash" = "sha512-MKOyKnusrdloJD72l828aIHirrv6I4bXqL9+T3qH+faxKKaxnTjBpM/dGV+0tpmg0YQdHoI1bOCZ0YVUohiwJw==";
         };
+        _a4KN2Ulb = {
+            "id" = "a4KN2Ulb";
+            "file" = "TotemPopChams-1.1.1+26.4.jar";
+            "hash" = "sha512-HTYOEzegoTRiSTj3lXE6DT9Bbnffxxb/Tebikz+m5KC0ifvuyKq0qG5xtIaiGLWQ0XKQWozKZfnX6YNdonXRTQ==";
+        };
     in {
         "gs290DQa" = _gs290DQa;
         "7JWc8ZPo" = _7JWc8ZPo;
@@ -176,6 +181,7 @@ let
         "uem3JD74" = _uem3JD74;
         "9C3Sd5fV" = _9C3Sd5fV;
         "Ba7QiV4U" = _Ba7QiV4U;
+        "a4KN2Ulb" = _a4KN2Ulb;
         "fabric-1.21.4" = _qniIDS3n;
         "fabric-1.21.3" = _W8E7l2NF;
         "fabric-1.21.2" = _W8E7l2NF;
@@ -193,6 +199,7 @@ let
         "fabric-26.1.2" = _uem3JD74;
         "fabric-26.2" = _9C3Sd5fV;
         "fabric-26.3" = _Ba7QiV4U;
+        "fabric-26.4" = _a4KN2Ulb;
         "pkg-1.0.0" = _2gAbJgLo;
         "pkg-1.0.0+1.21.11" = _yqS3CeYo;
         "pkg-1.0.1+1.21.11" = _x1GroFIy;
@@ -218,7 +225,8 @@ let
         "pkg-1.1.1+26.1-26.1.2" = _uem3JD74;
         "pkg-1.1.1+26.2" = _9C3Sd5fV;
         "pkg-1.1.1+26.3" = _Ba7QiV4U;
-        "default" = _Ba7QiV4U;
+        "pkg-1.1.1+26.4" = _a4KN2Ulb;
+        "default" = _a4KN2Ulb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "totem-pop-chams";

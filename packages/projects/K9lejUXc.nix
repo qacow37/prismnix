@@ -461,6 +461,16 @@ let
             "file" = "keyboard-wizard-community-edition-neoforge-26.3-1.1.2.jar";
             "hash" = "sha512-68/JvIhTIdp0rO7p6ijT7d64fPLd+FPPDpJWUSv8FbI62/Sp/EsSKPnlsbK4LMPz8K7AsqjX3K0JOrbWH80AeA==";
         };
+        _gA01JD7c = {
+            "id" = "gA01JD7c";
+            "file" = "keyboard-wizard-community-edition-neoforge-26.4-1.1.2.jar";
+            "hash" = "sha512-FNqv8jeifKAfEBobOX+75Rc9Tk1SwaB4NtxAioetDT1v5i4lhC1x5dBehlAf+1lYd5tIw7Y1No6jPpFAtRdXfg==";
+        };
+        _OJlm83FD = {
+            "id" = "OJlm83FD";
+            "file" = "keyboard-wizard-community-edition-fabric-26.4-1.1.2.jar";
+            "hash" = "sha512-FuCkdwmCgIUIks/O6SZFA3nvxHiLJDrQoUkvu8IARizuCaKXptvjLHfg7/YECpAOPh/4peGRubrf/zv0sKUq1g==";
+        };
     in {
         "kRUWkZBU" = _kRUWkZBU;
         "YCk2gFVS" = _YCk2gFVS;
@@ -554,6 +564,8 @@ let
         "G32LTL3x" = _G32LTL3x;
         "GIxl3NBU" = _GIxl3NBU;
         "A7vBa8ES" = _A7vBa8ES;
+        "gA01JD7c" = _gA01JD7c;
+        "OJlm83FD" = _OJlm83FD;
         "forge-1.20.1" = _a0vg5gFv;
         "forge-1.18.2" = _naLQjGJt;
         "forge-1.16.5" = _KTtKB3tF;
@@ -563,6 +575,7 @@ let
         "neoforge-26.2" = _GIxl3NBU;
         "neoforge-26.3" = _A7vBa8ES;
         "neoforge-1.21.4" = _pkrBYWjF;
+        "neoforge-26.4" = _gA01JD7c;
         "fabric-26.1.2" = _kxO06wqy;
         "fabric-1.20.1" = _lrN4QBxn;
         "fabric-26.2" = _402eVTDX;
@@ -592,13 +605,14 @@ let
         "fabric-1.21.9" = _vOk8DsVv;
         "fabric-26.1" = _L4KrJ6hr;
         "fabric-26.1.1" = _CvmDQDLQ;
+        "fabric-26.4" = _OJlm83FD;
         "pkg-1.0.0" = _nti7tzsH;
         "pkg-1.0.1" = _1q4Ef89s;
         "pkg-1.0.2" = _h3Fu6jBF;
         "pkg-1.1.0" = _5DGIuxw7;
         "pkg-1.1.1" = _miGcmvox;
-        "pkg-1.1.2" = _A7vBa8ES;
-        "default" = _A7vBa8ES;
+        "pkg-1.1.2" = _OJlm83FD;
+        "default" = _OJlm83FD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keyboard-wizard-ce";

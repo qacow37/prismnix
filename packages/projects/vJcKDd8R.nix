@@ -21,11 +21,17 @@ let
             "file" = "forager-bow-ench-1.1.0.jar";
             "hash" = "sha512-7eXsRTciJC1a/ZYYtopUWRb3TKrMvahITwJscXiWiXqNDKVcmIf28iUCRgRqYtEQUn4QsofPAF0DjMd4LZoVAw==";
         };
+        _zhbVnwWv = {
+            "id" = "zhbVnwWv";
+            "file" = "forager-bow-ench-1.2.0.jar";
+            "hash" = "sha512-hqQ5wunaHcAK9NqtJdfw0NE33u8JiyFxoRmsa048kybv0tCt/lbqx6jzPwqj9pW93e8zLRcPNpwirncFaTgHsQ==";
+        };
     in {
         "JlDHRGSH" = _JlDHRGSH;
         "ymDfqwE6" = _ymDfqwE6;
         "vWedtxhl" = _vWedtxhl;
         "oTSiafAq" = _oTSiafAq;
+        "zhbVnwWv" = _zhbVnwWv;
         "fabric-1.19.4" = _JlDHRGSH;
         "fabric-1.20" = _vWedtxhl;
         "fabric-1.20.1" = _vWedtxhl;
@@ -33,11 +39,13 @@ let
         "fabric-1.20.3" = _vWedtxhl;
         "fabric-1.20.4" = _vWedtxhl;
         "fabric-26.3" = _oTSiafAq;
+        "fabric-26.4" = _zhbVnwWv;
         "pkg-1.0.0+1.19.4" = _JlDHRGSH;
         "pkg-1.0.1" = _ymDfqwE6;
         "pkg-1.0.2" = _vWedtxhl;
         "pkg-1.1.0" = _oTSiafAq;
-        "default" = _oTSiafAq;
+        "pkg-1.2.0" = _zhbVnwWv;
+        "default" = _zhbVnwWv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forager-bow-enchantment";

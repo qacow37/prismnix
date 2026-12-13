@@ -346,6 +346,11 @@ let
             "file" = "footsteps-trail 1.5.6 26.3-neoforge.jar";
             "hash" = "sha512-fF1jafMcnsolWYBn6xDVlAj78ywYItDjY24RziHUsd/a/IbucxroaDYbvX1UzO3ZPKKietRz0HexxhG2r9Jisw==";
         };
+        _tBmgP2qa = {
+            "id" = "tBmgP2qa";
+            "file" = "footsteps-trail 1.5.6 26.4-fabric.jar";
+            "hash" = "sha512-skOdX7doO1O/QvNVBIhT4Y7fakDhIQEhqwXgZuR6VGCWgXKUAEJkBR6G7bvrYCTaTXLBIpytr6ECjQ8ro/M4vw==";
+        };
     in {
         "9hus7yGh" = _9hus7yGh;
         "zp59p3oa" = _zp59p3oa;
@@ -416,6 +421,7 @@ let
         "Pa2DiPOT" = _Pa2DiPOT;
         "W9Jm4UYO" = _W9Jm4UYO;
         "h6BRPNWb" = _h6BRPNWb;
+        "tBmgP2qa" = _tBmgP2qa;
         "fabric-1.20.1" = _yLa6Tdk9;
         "fabric-1.20.2" = _SL2qbEuI;
         "fabric-1.20.3" = _SL2qbEuI;
@@ -430,6 +436,7 @@ let
         "fabric-26.2" = _ObxDHknu;
         "fabric-26.3" = _W9Jm4UYO;
         "fabric-1.21.1" = _cZWbcaHq;
+        "fabric-26.4" = _tBmgP2qa;
         "forge-1.20.1" = _fdu1iXXR;
         "forge-1.21.11" = _jy3bzWGf;
         "forge-1.12.2" = _gjzmtxYK;
@@ -480,7 +487,8 @@ let
         "pkg-1.5.6+1.21.1-neoforge" = _Pa2DiPOT;
         "pkg-1.5.6+26.3-fabric" = _W9Jm4UYO;
         "pkg-1.5.6+26.3-neoforge" = _h6BRPNWb;
-        "default" = _h6BRPNWb;
+        "pkg-1.5.6+26.4-fabric" = _tBmgP2qa;
+        "default" = _tBmgP2qa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "footsteps-trail";

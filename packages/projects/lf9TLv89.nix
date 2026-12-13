@@ -46,6 +46,31 @@ let
             "file" = "hidearmormod-1.1.0+1.21.10.jar";
             "hash" = "sha512-x9y5S7PsvaErHBr6l4YoXJRr7tqCQY8L4w8HIV2/Op2Muv7ks/BW/crnQZtV2UdNFfnqtM74dTxoNmdNsBoEFw==";
         };
+        _ori8jHTc = {
+            "id" = "ori8jHTc";
+            "file" = "hidearmormod-1.1.1+1.21.10.jar";
+            "hash" = "sha512-EJCCNEdsVj6Do0oC0Kf9gIIgsoHlEKW0bZl9oVqkAPy8HXt6Wn6+1WB2+mv0lo6NmY4+C6maNZEvsY+EYYDVZA==";
+        };
+        _VXxm0KDM = {
+            "id" = "VXxm0KDM";
+            "file" = "hidearmormod-1.1.1+1.21.11.jar";
+            "hash" = "sha512-Qqn9NQmhgB2eka/zclOHzyUvCOo57JjJcZC/UALfMVX9LrXD/UFscV3Q7hdNlj8Kj3z1F+CfIFMRCwqQnILu5g==";
+        };
+        _3QbngAD7 = {
+            "id" = "3QbngAD7";
+            "file" = "hidearmormod-1.1.1+26.1.jar";
+            "hash" = "sha512-Nv0iopsYEC3/1vvOvZy1XmkVP4oZwweth77lif+cx5EbveiKPfU8X6+rmrYiAM6vjy/KvL6FP/TUrh1vbQ8rUQ==";
+        };
+        _B1qMsigv = {
+            "id" = "B1qMsigv";
+            "file" = "hidearmormod-1.1.1+26.2.jar";
+            "hash" = "sha512-isEWbJtGomVE6niJ6HpkTfZEEFvJLRTUvueXILmCCAuOtp5732gcMlGrAWd4OrzUMkNKSKl7h9G6Ssk+1TBywg==";
+        };
+        _opJBLRrW = {
+            "id" = "opJBLRrW";
+            "file" = "hidearmormod-1.1.1+26.3.jar";
+            "hash" = "sha512-DBi3Obyqlgox2Y51IBaDxQo0mDsAJMUsZ2nlkv4vauJiT2c2oF6/A2fhgtWPrEnxeJVB0YCq5v5C+6IuuziCeA==";
+        };
     in {
         "3dopRYry" = _3dopRYry;
         "xiUw6Ptw" = _xiUw6Ptw;
@@ -56,13 +81,18 @@ let
         "fvCho2Y5" = _fvCho2Y5;
         "Bxcd4Vnh" = _Bxcd4Vnh;
         "WT97sg3t" = _WT97sg3t;
-        "fabric-1.21.10" = _WT97sg3t;
-        "fabric-1.21.11" = _Bxcd4Vnh;
-        "fabric-26.3" = _nuEpLkJh;
-        "fabric-26.2" = _VsFFoeEE;
-        "fabric-26.1.2" = _fvCho2Y5;
-        "fabric-26.1.1" = _fvCho2Y5;
-        "fabric-26.1" = _fvCho2Y5;
+        "ori8jHTc" = _ori8jHTc;
+        "VXxm0KDM" = _VXxm0KDM;
+        "3QbngAD7" = _3QbngAD7;
+        "B1qMsigv" = _B1qMsigv;
+        "opJBLRrW" = _opJBLRrW;
+        "fabric-1.21.10" = _ori8jHTc;
+        "fabric-1.21.11" = _VXxm0KDM;
+        "fabric-26.3" = _opJBLRrW;
+        "fabric-26.2" = _B1qMsigv;
+        "fabric-26.1.2" = _3QbngAD7;
+        "fabric-26.1.1" = _3QbngAD7;
+        "fabric-26.1" = _3QbngAD7;
         "pkg-1.0.0" = _3dopRYry;
         "pkg-1.0.1" = _xiUw6Ptw;
         "pkg-1.0.2" = _UxflqOm8;
@@ -72,7 +102,12 @@ let
         "pkg-1.1.0+26.1" = _fvCho2Y5;
         "pkg-1.1.0+1.21.11" = _Bxcd4Vnh;
         "pkg-1.1.0+1.21.10" = _WT97sg3t;
-        "default" = _WT97sg3t;
+        "pkg-1.1.1+1.21.10" = _ori8jHTc;
+        "pkg-1.1.1+1.21.11" = _VXxm0KDM;
+        "pkg-1.1.1+26.1" = _3QbngAD7;
+        "pkg-1.1.1+26.2" = _B1qMsigv;
+        "pkg-1.1.1+26.3" = _opJBLRrW;
+        "default" = _opJBLRrW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hidearmormod";

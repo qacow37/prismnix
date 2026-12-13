@@ -176,6 +176,46 @@ let
             "file" = "rolling_gate-1.1.0+build.75-mc26.1.2.jar";
             "hash" = "sha512-tQ7oALbOZ6Mrxzqc1hdbuP+n/uEwcbduIiBSgKPHwMEkNfU5I/54+PSJavJ44QDzSQahFDMANF3029b2GISnqA==";
         };
+        _pmGWSSl9 = {
+            "id" = "pmGWSSl9";
+            "file" = "RollingGate-neoforge-1.21.1-1.1.0+build.76.jar";
+            "hash" = "sha512-VNYqipwvruz8gfmj1mOVqvAC2HfI3ZqBueu8Zjyd9X97ZEIkKVdcVNsVA7fixR+e3FeipPWzp+kpbpFJenJ8uA==";
+        };
+        _lnsEdLUb = {
+            "id" = "lnsEdLUb";
+            "file" = "RollingGate-neoforge-26.2-1.1.0+build.81.jar";
+            "hash" = "sha512-86H4rTnJ47x9aDQ5oBrvKUDg5CIwMwY20SyWalorNuaHngz1mm5kCbRghP2cVYLARYmp8smn88cpTfLK3yW7CQ==";
+        };
+        _pf88VZ0O = {
+            "id" = "pf88VZ0O";
+            "file" = "RollingGate-neoforge-26.3-1.1.0+build.82.jar";
+            "hash" = "sha512-qMgL8Vxkm7eQYce/yjaLSmxSLSt86ZHQ+78bLBNOFCxZ4wlOW02as5SZkI+HtK91grDxVPg7/xm2uQfocNWFPA==";
+        };
+        _3csYBSfG = {
+            "id" = "3csYBSfG";
+            "file" = "rolling_gate-1.1.0+build.78-mc1.21.10.jar";
+            "hash" = "sha512-sLLRkpBOgHwlx/92HWvcEXPz611VwxFV8lABX2wDWTS7l8BORDaJF6WYP+GBlDlMtH9cC0rlwZs9UsBrr3FaVA==";
+        };
+        _fkq1j7hT = {
+            "id" = "fkq1j7hT";
+            "file" = "rolling_gate-1.1.0+build.80-mc26.1.2.jar";
+            "hash" = "sha512-voSSWGEXIQY5tvmYWpJ6BQLHVoEZTk76a3C3CealVR/p9pu+8cJ039sur7yUuThTWCZZtInSfhuUiFLlT4OGdA==";
+        };
+        _CqNnMzNT = {
+            "id" = "CqNnMzNT";
+            "file" = "rolling_gate-1.1.0+build.79-mc1.21.11.jar";
+            "hash" = "sha512-abnIhX0NqhSTc8gOmwR/hFKa2RMCDcwwe6ffJKxionaxPR4S80E45LegxmMISsJC+GNMAD2nYUJoRXxf3x0oxQ==";
+        };
+        _NGowYyQr = {
+            "id" = "NGowYyQr";
+            "file" = "RollingGate-neoforge-1.21.8-1.1.0+build.77.jar";
+            "hash" = "sha512-9/P56evvFj7UkUVdFRFXZCZIagPuE073H0/AGoxxTVPXwk/dE5Y5mt9SNMHPov/NKqNlT87nEtxcgEm547sBLA==";
+        };
+        _9sjL1QWc = {
+            "id" = "9sjL1QWc";
+            "file" = "RollingGate-neoforge-26.4-1.1.0+build.83.jar";
+            "hash" = "sha512-Rk1OdWPtigjOwS+p2RdvE6NwEEiSev9EkHTTbg69ZenHk/WqMmEKOf8GdiTtbhwHRbjDqc8lpszwIcDa6twe+g==";
+        };
     in {
         "8Ll65Jvp" = _8Ll65Jvp;
         "czZATQpv" = _czZATQpv;
@@ -212,13 +252,22 @@ let
         "CxKzOe2b" = _CxKzOe2b;
         "hdBCukKV" = _hdBCukKV;
         "zYNeNSlh" = _zYNeNSlh;
-        "neoforge-1.21.1" = _LTcqijHi;
-        "neoforge-1.21.8" = _5aYC4Nbl;
-        "neoforge-1.21.10" = _hdBCukKV;
-        "neoforge-26.1.2" = _zYNeNSlh;
-        "neoforge-26.2" = _Yx3dpmoS;
-        "neoforge-26.3" = _giycESlu;
-        "neoforge-1.21.11" = _CxKzOe2b;
+        "pmGWSSl9" = _pmGWSSl9;
+        "lnsEdLUb" = _lnsEdLUb;
+        "pf88VZ0O" = _pf88VZ0O;
+        "3csYBSfG" = _3csYBSfG;
+        "fkq1j7hT" = _fkq1j7hT;
+        "CqNnMzNT" = _CqNnMzNT;
+        "NGowYyQr" = _NGowYyQr;
+        "9sjL1QWc" = _9sjL1QWc;
+        "neoforge-1.21.1" = _pmGWSSl9;
+        "neoforge-1.21.8" = _NGowYyQr;
+        "neoforge-1.21.10" = _3csYBSfG;
+        "neoforge-26.1.2" = _fkq1j7hT;
+        "neoforge-26.2" = _lnsEdLUb;
+        "neoforge-26.3" = _pf88VZ0O;
+        "neoforge-1.21.11" = _CqNnMzNT;
+        "neoforge-26.4" = _9sjL1QWc;
         "pkg-1.0.0+build.30" = _8Ll65Jvp;
         "pkg-1.0.0+build.40" = _czZATQpv;
         "pkg-1.0.0+build.41" = _58aihfK6;
@@ -254,7 +303,15 @@ let
         "pkg-1.1.0+build.73" = _CxKzOe2b;
         "pkg-1.1.0+build.74" = _hdBCukKV;
         "pkg-1.1.0+build.75" = _zYNeNSlh;
-        "default" = _zYNeNSlh;
+        "pkg-1.1.0+build.76" = _pmGWSSl9;
+        "pkg-1.1.0+build.81" = _lnsEdLUb;
+        "pkg-1.1.0+build.82" = _pf88VZ0O;
+        "pkg-1.1.0+build.78" = _3csYBSfG;
+        "pkg-1.1.0+build.80" = _fkq1j7hT;
+        "pkg-1.1.0+build.79" = _CqNnMzNT;
+        "pkg-1.1.0+build.77" = _NGowYyQr;
+        "pkg-1.1.0+build.83" = _9sjL1QWc;
+        "default" = _9sjL1QWc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rolling-gate";

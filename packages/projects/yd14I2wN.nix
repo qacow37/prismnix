@@ -371,6 +371,81 @@ let
             "file" = "atmospheric-fauna-0.6.2+26.3.jar";
             "hash" = "sha512-GDowWf2Vcjf4BwgxG8hSX+QguFImDqCkXWBtjQIwA+yW7XrW6RAy8UDXA100uIgqpQmg+mIzqJHDugmw4LJp5w==";
         };
+        _SjnJK28U = {
+            "id" = "SjnJK28U";
+            "file" = "atmospheric-fauna-0.6.3+1.20.jar";
+            "hash" = "sha512-/AX1NO2AzhkBfgSAW/hLIKwagdyKmmxdc9a3bD2mKTsduTTg+vMpP8vwv8rI1PGK6X3mWZKZc25pMZsYK/038Q==";
+        };
+        _2U06HE4W = {
+            "id" = "2U06HE4W";
+            "file" = "atmospheric-fauna-0.6.3+1.20.2.jar";
+            "hash" = "sha512-IwNsNIKO+zjr5yQrTIr1PI8wVXckBb5TXriGIStJhkPyLEpgFOnDP30VX3p+MmopglVhz7fx3RUGCzZu/O0G8Q==";
+        };
+        _UCMIMFIA = {
+            "id" = "UCMIMFIA";
+            "file" = "atmospheric-fauna-0.6.3+1.20.3.jar";
+            "hash" = "sha512-xRIhLJvICqalZ9a643Ho4GnOKsoLdE7GhmEeL1OtUJuGPSdTVrgMNV3PH9qLJfQdlbwzhJX4GNz/hSVPHmH0RA==";
+        };
+        _GVZq0Emf = {
+            "id" = "GVZq0Emf";
+            "file" = "atmospheric-fauna-0.6.3+1.20.5.jar";
+            "hash" = "sha512-+yM3/Ji4QeHo7yFV8wekIVX0ywTTK8bfuXV7mcwBxk+6k/m+cqlY/Z1CHH+xoxhVXqWNIHyGJVuLPfNTYw00Tg==";
+        };
+        _NG1VdMbb = {
+            "id" = "NG1VdMbb";
+            "file" = "atmospheric-fauna-0.6.3+1.21.jar";
+            "hash" = "sha512-SxbWEryqfMnYTUNb799s7z/Ih7gLYGUF+qoTW2yoNumfthrhRMTwnO2Hpka0xR31DVjcSBYmur0yC8Kp3irK3g==";
+        };
+        _REJr7oKV = {
+            "id" = "REJr7oKV";
+            "file" = "atmospheric-fauna-0.6.3+1.21.2.jar";
+            "hash" = "sha512-EyDMots3vNDAO0wC2+00wr5BKktCEt6XO6OF60ZYqylZnWjfjs3oeJC5bMYDCVJ1F7m/dMZneBtXDTEyRMVlnw==";
+        };
+        _Z2U8TYcm = {
+            "id" = "Z2U8TYcm";
+            "file" = "atmospheric-fauna-0.6.3+1.21.4.jar";
+            "hash" = "sha512-w4exovGdR2DCX/ygCmfa9I89DLk2UN0YRhXeHUJ4xzDvwVc3Na6l1EnlBZuLlG+FQNPXKYWNboj1vpW1js7Ggw==";
+        };
+        _GDgDI06w = {
+            "id" = "GDgDI06w";
+            "file" = "atmospheric-fauna-0.6.3+1.21.5.jar";
+            "hash" = "sha512-3f3+O7q+nsn4JCHs6i6Rg9qDxCLjffugwxyuS/myFaoAox2NDXQkfasFryuwKvKItXvjdF86ziN4QTxRxJww+A==";
+        };
+        _SSYTxKrN = {
+            "id" = "SSYTxKrN";
+            "file" = "atmospheric-fauna-0.6.3+1.21.6.jar";
+            "hash" = "sha512-OuRMhdOL3cSQXG76aZTZd0OSFa2hsVs5m9l5ZS+iWmE4k+xB82aTStGX9GnyLgmbgH7HSLGsqraaLwSBrrFtCg==";
+        };
+        _e0lkePrH = {
+            "id" = "e0lkePrH";
+            "file" = "atmospheric-fauna-0.6.3+1.21.9.jar";
+            "hash" = "sha512-ny2FOG9IJhV9KCZ4H+wds5YJlKwMLj7XLH3AiDzOKEtgx/PadHc+TR0Ij4U1UZQ6IofMParZ0zrCqFhMZAaEJg==";
+        };
+        _nV33mjhB = {
+            "id" = "nV33mjhB";
+            "file" = "atmospheric-fauna-0.6.3+1.21.11.jar";
+            "hash" = "sha512-lllmE7P4exvbVcy/5vXG1zPnsTfx6rm0KZPGj4rCyIfozxIkimwE5i0k47EQerfWxpvTYMrlagRq1vDW3LLWBA==";
+        };
+        _zg5YSPXO = {
+            "id" = "zg5YSPXO";
+            "file" = "atmospheric-fauna-0.6.3+26.1.jar";
+            "hash" = "sha512-QbLjRA8L+cxUZ4AlmgK4OAXd+hP7utQ/w9f1gxuYLKwIiKt9ycoSDhytY1JL0Mox4kA8QmbyBZuFI7lJL3e8Ew==";
+        };
+        _idVQZSAZ = {
+            "id" = "idVQZSAZ";
+            "file" = "atmospheric-fauna-0.6.3+26.2.jar";
+            "hash" = "sha512-8Lirhv+7Z/BbmlZ1aLPE/U1xAlBMCO4jqFtGkVrX2B/4A6tL9oh9pylA/vVQ2VKiAbuL0wSpQNGJGVqD/e4/Qg==";
+        };
+        _ZPGX5WuE = {
+            "id" = "ZPGX5WuE";
+            "file" = "atmospheric-fauna-0.6.3+26.3.jar";
+            "hash" = "sha512-et5RaIUyInh9kGEtKMe3eJUfXy6Hw+K+1TFP5HWf8+8ff+JhGWZnZe+5aYvHFRHmb/r3k2uoYRjoF4pHT6bb+g==";
+        };
+        _zFYM6h5y = {
+            "id" = "zFYM6h5y";
+            "file" = "atmospheric-fauna-0.6.3+26.4.jar";
+            "hash" = "sha512-pqy82ewGVc9m9itjgtg8KhWF5q9XbEN6dIFppOJxk7fa6xh+YMNyHRZR5YDpsKny2jZ+pltWTLfIDiljuzvIhQ==";
+        };
     in {
         "PptNooDr" = _PptNooDr;
         "WTuzM6xS" = _WTuzM6xS;
@@ -446,30 +521,46 @@ let
         "hDb3j3da" = _hDb3j3da;
         "fzhN6TOi" = _fzhN6TOi;
         "nH2MLj8M" = _nH2MLj8M;
-        "fabric-1.21.11" = _MTvzdteq;
-        "fabric-26.1" = _fzhN6TOi;
-        "fabric-26.1.1" = _fzhN6TOi;
-        "fabric-26.1.2" = _fzhN6TOi;
-        "fabric-26.2" = _hDb3j3da;
-        "fabric-1.21" = _3qfSqBaS;
-        "fabric-1.21.1" = _3qfSqBaS;
-        "fabric-1.21.2" = _j0h1U9mR;
-        "fabric-1.21.3" = _j0h1U9mR;
-        "fabric-1.21.4" = _rEEzOZM8;
-        "fabric-1.21.5" = _OM0kvqFO;
-        "fabric-1.21.6" = _ZafRQNhI;
-        "fabric-1.21.7" = _ZafRQNhI;
-        "fabric-1.21.8" = _ZafRQNhI;
-        "fabric-1.21.9" = _3YSVtzxf;
-        "fabric-1.21.10" = _3YSVtzxf;
-        "fabric-26.3" = _nH2MLj8M;
-        "fabric-1.20" = _5bPDOLKs;
-        "fabric-1.20.1" = _5bPDOLKs;
-        "fabric-1.20.2" = _56PJVoKR;
-        "fabric-1.20.3" = _9sAZw2iz;
-        "fabric-1.20.4" = _9sAZw2iz;
-        "fabric-1.20.5" = _UroxYjd6;
-        "fabric-1.20.6" = _UroxYjd6;
+        "SjnJK28U" = _SjnJK28U;
+        "2U06HE4W" = _2U06HE4W;
+        "UCMIMFIA" = _UCMIMFIA;
+        "GVZq0Emf" = _GVZq0Emf;
+        "NG1VdMbb" = _NG1VdMbb;
+        "REJr7oKV" = _REJr7oKV;
+        "Z2U8TYcm" = _Z2U8TYcm;
+        "GDgDI06w" = _GDgDI06w;
+        "SSYTxKrN" = _SSYTxKrN;
+        "e0lkePrH" = _e0lkePrH;
+        "nV33mjhB" = _nV33mjhB;
+        "zg5YSPXO" = _zg5YSPXO;
+        "idVQZSAZ" = _idVQZSAZ;
+        "ZPGX5WuE" = _ZPGX5WuE;
+        "zFYM6h5y" = _zFYM6h5y;
+        "fabric-1.21.11" = _nV33mjhB;
+        "fabric-26.1" = _zg5YSPXO;
+        "fabric-26.1.1" = _zg5YSPXO;
+        "fabric-26.1.2" = _zg5YSPXO;
+        "fabric-26.2" = _idVQZSAZ;
+        "fabric-1.21" = _NG1VdMbb;
+        "fabric-1.21.1" = _NG1VdMbb;
+        "fabric-1.21.2" = _REJr7oKV;
+        "fabric-1.21.3" = _REJr7oKV;
+        "fabric-1.21.4" = _Z2U8TYcm;
+        "fabric-1.21.5" = _GDgDI06w;
+        "fabric-1.21.6" = _SSYTxKrN;
+        "fabric-1.21.7" = _SSYTxKrN;
+        "fabric-1.21.8" = _SSYTxKrN;
+        "fabric-1.21.9" = _e0lkePrH;
+        "fabric-1.21.10" = _e0lkePrH;
+        "fabric-26.3" = _ZPGX5WuE;
+        "fabric-1.20" = _SjnJK28U;
+        "fabric-1.20.1" = _SjnJK28U;
+        "fabric-1.20.2" = _2U06HE4W;
+        "fabric-1.20.3" = _UCMIMFIA;
+        "fabric-1.20.4" = _UCMIMFIA;
+        "fabric-1.20.5" = _GVZq0Emf;
+        "fabric-1.20.6" = _GVZq0Emf;
+        "fabric-26.4" = _zFYM6h5y;
         "pkg-v0.1.0-alpha+1.21.11" = _PptNooDr;
         "pkg-v0.1.0+1.21.11" = _WTuzM6xS;
         "pkg-v0.2.0+1.21.11" = _32XxiF7n;
@@ -519,7 +610,8 @@ let
         "pkg-0.6.2+26.2" = _hDb3j3da;
         "pkg-0.6.2+26.1" = _fzhN6TOi;
         "pkg-0.6.2+26.3" = _nH2MLj8M;
-        "default" = _nH2MLj8M;
+        "pkg-0.6.3" = _zFYM6h5y;
+        "default" = _zFYM6h5y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "atmospheric-fauna";

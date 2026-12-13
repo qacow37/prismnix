@@ -236,6 +236,11 @@ let
             "file" = "mna-forge-1.20.1-3.1.11-all.jar";
             "hash" = "sha512-Glcb8dynpWx82a8xim+LRhqlWuKO3f2R80QEG9fyUqdrqc/vn/EjzmerOriI/8rToZmzT0igmetMzMnLGVWatA==";
         };
+        _WSfizFPV = {
+            "id" = "WSfizFPV";
+            "file" = "mna-forge-1.20.1-4.0.0-all.jar";
+            "hash" = "sha512-m4FEmxcEGPHHroRQpoP+Pzpi0xEsS1CRD2J6OAHH573PK9jMgS6qPLxcd8XssGvhTSy+sYpaDLDP84lAl2Sw6Q==";
+        };
     in {
         "65NBMSjg" = _65NBMSjg;
         "wj5b1Ejg" = _wj5b1Ejg;
@@ -284,9 +289,10 @@ let
         "L0phIDNd" = _L0phIDNd;
         "ktslypSP" = _ktslypSP;
         "odH1eB1x" = _odH1eB1x;
+        "WSfizFPV" = _WSfizFPV;
         "forge-1.18.2" = _ruKu2BKh;
         "forge-1.19.2" = _8BaTzs3Y;
-        "forge-1.20.1" = _odH1eB1x;
+        "forge-1.20.1" = _WSfizFPV;
         "neoforge-1.20.1" = _odH1eB1x;
         "pkg-1.7.2.9" = _65NBMSjg;
         "pkg-2.0.0.22" = _wj5b1Ejg;
@@ -334,7 +340,8 @@ let
         "pkg-3.1.0.8" = _L0phIDNd;
         "pkg-3.1.10" = _ktslypSP;
         "pkg-3.1.11" = _odH1eB1x;
-        "default" = _odH1eB1x;
+        "pkg-4.0.0" = _WSfizFPV;
+        "default" = _WSfizFPV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mana-and-artifice";

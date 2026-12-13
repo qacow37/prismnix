@@ -391,6 +391,26 @@ let
             "file" = "sequoia-1.17.2.jar";
             "hash" = "sha512-2UGwKdhyysYFtAh9Z6to1X9MN8XoMfWAm5useGWkmp72qZpfYx9REaiiNTUm8C3OjhcSIRELwqz0rVv/F1tnUg==";
         };
+        _csOOfh6k = {
+            "id" = "csOOfh6k";
+            "file" = "sequoia-1.18.0.jar";
+            "hash" = "sha512-vlvmdRwKoHnLPjMe1a31o/L4Zdpxtg+HgW1/cjIxz6zbPxaR9BJD7E5yb4wadENO0SBUYlcNPDJkdrI3tUyimA==";
+        };
+        _tuB6q44F = {
+            "id" = "tuB6q44F";
+            "file" = "sequoia-1.18.1.jar";
+            "hash" = "sha512-GtEgs++hwgIDxyjD4ZHkmTbSoM/1qz530Ekd+i8/hciBMdsV4Z4f4ss7/j9BLiJYkHgnXn6XM3bMXUGjKXQNVA==";
+        };
+        _gzEoPocZ = {
+            "id" = "gzEoPocZ";
+            "file" = "sequoia-1.19.0.jar";
+            "hash" = "sha512-exwnSQQ2icIs5PVXIIAN5rIQFyy1BAu5QElRqnQ90+k59A6nJOnvyxFRCRcyQmyI1nivOeOK2BQaZzFE61DyEw==";
+        };
+        _DBApdi89 = {
+            "id" = "DBApdi89";
+            "file" = "sequoia-1.20.0.jar";
+            "hash" = "sha512-kVSw79vd0F/9iJNW6hcAeFCFoWctRmQgHFiBOodrvMAq4c2mc20OdomIWEshyqmjPAl5GKiMEeLBdDNEuiEjUg==";
+        };
     in {
         "piwEClYd" = _piwEClYd;
         "hdxNBgjC" = _hdxNBgjC;
@@ -470,7 +490,11 @@ let
         "p8PoRxNe" = _p8PoRxNe;
         "CuGP4ImN" = _CuGP4ImN;
         "oi3pLQv6" = _oi3pLQv6;
-        "fabric-1.21.11" = _oi3pLQv6;
+        "csOOfh6k" = _csOOfh6k;
+        "tuB6q44F" = _tuB6q44F;
+        "gzEoPocZ" = _gzEoPocZ;
+        "DBApdi89" = _DBApdi89;
+        "fabric-1.21.11" = _DBApdi89;
         "pkg-0.1.0" = _piwEClYd;
         "pkg-0.6.0" = _hdxNBgjC;
         "pkg-0.6.1" = _AlnnsjSF;
@@ -549,7 +573,11 @@ let
         "pkg-1.17.0" = _p8PoRxNe;
         "pkg-1.17.1" = _CuGP4ImN;
         "pkg-1.17.2" = _oi3pLQv6;
-        "default" = _oi3pLQv6;
+        "pkg-1.18.0" = _csOOfh6k;
+        "pkg-1.18.1" = _tuB6q44F;
+        "pkg-1.19.0" = _gzEoPocZ;
+        "pkg-1.20.0" = _DBApdi89;
+        "default" = _DBApdi89;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sequoia";

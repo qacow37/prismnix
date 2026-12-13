@@ -86,6 +86,16 @@ let
             "file" = "LootSentinel-forge-1.20.1_v1.0.9.jar";
             "hash" = "sha512-qs1RS1B0SYXMfKnTZjsp+Gjst1TFdpLhi7qHFyB/m0EC44gR2x/raC5YkGaM6Mmz2FqSqTph05UIz3WXysuI6Q==";
         };
+        _CNYRTa8h = {
+            "id" = "CNYRTa8h";
+            "file" = "LootSentinel-neo-26.4_v1.0.0.jar";
+            "hash" = "sha512-+CMNpiwUVjEanY0zVo9tqoJAz25YZ8mu3b7gScY1u/22TGhVI5BDz4bkijLDxgP9RdFOH67sq/kOcyQbtFPsuA==";
+        };
+        _zwxznlqd = {
+            "id" = "zwxznlqd";
+            "file" = "LootSentinel-neo-26.3_v1.0.0.jar";
+            "hash" = "sha512-cudsXqoYVUU2du31hYkzlvYSdelLl9ElGrtcxjSb+K7d0X54KLEXDRcy/TJebh0QxkqfwYodalQRSUmC4q1EWw==";
+        };
     in {
         "Rvi3RK5V" = _Rvi3RK5V;
         "2RjAViuL" = _2RjAViuL;
@@ -104,6 +114,8 @@ let
         "bFpPkZnT" = _bFpPkZnT;
         "ve7yD06W" = _ve7yD06W;
         "IKCrDMYp" = _IKCrDMYp;
+        "CNYRTa8h" = _CNYRTa8h;
+        "zwxznlqd" = _zwxznlqd;
         "forge-1.20.1" = _IKCrDMYp;
         "neoforge-1.21.1" = _ve7yD06W;
         "neoforge-1.21.2" = _Zpd52GON;
@@ -117,7 +129,9 @@ let
         "neoforge-1.21.10" = _Zpd52GON;
         "neoforge-1.21.11" = _Zpd52GON;
         "neoforge-26.1.2" = _JdtIoqsZ;
-        "pkg-1.0.0" = _JdtIoqsZ;
+        "neoforge-26.4" = _CNYRTa8h;
+        "neoforge-26.3" = _zwxznlqd;
+        "pkg-1.0.0" = _zwxznlqd;
         "pkg-1.0.1" = _Zpd52GON;
         "pkg-1.0.2" = _Tf5vpLDU;
         "pkg-1.0.3" = _u430R6su;
@@ -127,7 +141,7 @@ let
         "pkg-1.0.7" = _mz5OQT9F;
         "pkg-1.0.8" = _vXZYGxjk;
         "pkg-1.0.9" = _IKCrDMYp;
-        "default" = _IKCrDMYp;
+        "default" = _zwxznlqd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "loot-sentinel";

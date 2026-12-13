@@ -81,6 +81,11 @@ let
             "file" = "CreateBitsnBobs-2.3.5.3+fly-mc26.3.jar";
             "hash" = "sha512-LSncqWtxtKEHUo/81KNbj0yd8C5MjeGHXggmYL5yj1qyFWsIg/xXOIMTWBr45ibhfGIw7tCEh2Fqblmh3nd2xw==";
         };
+        _oby1kLtP = {
+            "id" = "oby1kLtP";
+            "file" = "CreateBitsnBobs-2.3.5.4+fly-mc26.3.jar";
+            "hash" = "sha512-n6ZDF38nPe8pba64yD0KO1+NOkA7SzDGXpOipNp33Rnp8buyXD1bLFAw4qPTjmerfMc6pKIXvYCZyXykUuRFRQ==";
+        };
     in {
         "k5f0j318" = _k5f0j318;
         "v54xLnUO" = _v54xLnUO;
@@ -98,11 +103,12 @@ let
         "ZKUGYO82" = _ZKUGYO82;
         "IIABi30a" = _IIABi30a;
         "nqfvbyq4" = _nqfvbyq4;
+        "oby1kLtP" = _oby1kLtP;
         "fabric-26.2" = _ZKUGYO82;
         "fabric-26.1" = _IIABi30a;
         "fabric-26.1.1" = _IIABi30a;
         "fabric-26.1.2" = _IIABi30a;
-        "fabric-26.3" = _nqfvbyq4;
+        "fabric-26.3" = _oby1kLtP;
         "pkg-2.3.2-fly.26.2-beta.8" = _k5f0j318;
         "pkg-2.3.2-fly.26.1.2-beta.4" = _v54xLnUO;
         "pkg-2.3.2-fly.26.2-beta.9" = _JKrpxThe;
@@ -119,7 +125,8 @@ let
         "pkg-2.3.5.3+fly-mc26.2" = _ZKUGYO82;
         "pkg-2.3.5.3+fly-mc26.1" = _IIABi30a;
         "pkg-2.3.5.3+fly-mc26.3" = _nqfvbyq4;
-        "default" = _nqfvbyq4;
+        "pkg-2.3.5.4+fly-mc26.3" = _oby1kLtP;
+        "default" = _oby1kLtP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-bits-n-bobs-unofficial-port";

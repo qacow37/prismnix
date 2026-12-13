@@ -81,6 +81,26 @@ let
             "file" = "jademoddedentities-neoforge-1.21.1-1.3.2.jar";
             "hash" = "sha512-cho8cA57tVxvUD5wyIQI1m0aBifi3YPUiUkkpqy5PWuHyqHMO+Bj/COARn3NSbB2qd/vGuyQjV6a7L6DebZQPg==";
         };
+        _yIezj6Nr = {
+            "id" = "yIezj6Nr";
+            "file" = "jademoddedentities-fabric-1.21.1-1.4.0.jar";
+            "hash" = "sha512-EHDEQ/9Hk/PigZYoDJ4jjo0OgDhMwmEYKNYGzl74k9ZgxhmSZQqe2ugxKhq+dIz8Sh33nYKV5gw9QzqLRbdY2w==";
+        };
+        _vmQnIy4z = {
+            "id" = "vmQnIy4z";
+            "file" = "jademoddedentities-neoforge-1.21.1-1.4.0.jar";
+            "hash" = "sha512-3ZQ5iz3GDtyhyEwNshdGCt+a5zXzrHzECvgeFv/t1aqqONGmJKF5cmZoj/ywPkNL+PEUPvutsg0vuA/GKDlqNQ==";
+        };
+        _KbOOZqGu = {
+            "id" = "KbOOZqGu";
+            "file" = "jademoddedentities-fabric-1.20.1-1.3.2.jar";
+            "hash" = "sha512-nqVfLz/PU0Qe5DO3izYSU2BdEBwxhvJ7SkdFfmGNju8HuZH87yF5Yn3IuO7//bLZXsbCzHJxdknRDN+hr1CBYg==";
+        };
+        _L89mq6nB = {
+            "id" = "L89mq6nB";
+            "file" = "jademoddedentities-forge-1.20.1-1.3.2.jar";
+            "hash" = "sha512-P5TjlwdBglJSQpqfLGoF+OS1l8jJCCx2FmVbeIgGW1+nB4mNt8hxlYdySOJvVxktq9DJvjIbA9N77MXIiWIf5w==";
+        };
     in {
         "nKHvLS9g" = _nKHvLS9g;
         "Y5HeH8Vu" = _Y5HeH8Vu;
@@ -98,21 +118,26 @@ let
         "GlOm0XS0" = _GlOm0XS0;
         "T8jJlqHE" = _T8jJlqHE;
         "MK24a9vg" = _MK24a9vg;
-        "fabric-1.21.1" = _T8jJlqHE;
-        "fabric-1.20.1" = _lpPHcsRW;
-        "fabric-1.20.2" = _lpPHcsRW;
-        "fabric-1.20.3" = _lpPHcsRW;
+        "yIezj6Nr" = _yIezj6Nr;
+        "vmQnIy4z" = _vmQnIy4z;
+        "KbOOZqGu" = _KbOOZqGu;
+        "L89mq6nB" = _L89mq6nB;
+        "fabric-1.21.1" = _yIezj6Nr;
+        "fabric-1.20.1" = _KbOOZqGu;
+        "fabric-1.20.2" = _KbOOZqGu;
+        "fabric-1.20.3" = _KbOOZqGu;
         "fabric-1.21.11" = _BnX5KLKv;
-        "neoforge-1.21.1" = _MK24a9vg;
+        "neoforge-1.21.1" = _vmQnIy4z;
         "neoforge-1.21.11" = _DP0EL86t;
-        "forge-1.20.1" = _GlOm0XS0;
-        "forge-1.20.2" = _GlOm0XS0;
-        "forge-1.20.3" = _GlOm0XS0;
+        "forge-1.20.1" = _L89mq6nB;
+        "forge-1.20.2" = _L89mq6nB;
+        "forge-1.20.3" = _L89mq6nB;
         "pkg-1.2.0" = _E0UicuNl;
         "pkg-1.3.0" = _DP0EL86t;
         "pkg-1.3.1" = _GlOm0XS0;
-        "pkg-1.3.2" = _MK24a9vg;
-        "default" = _MK24a9vg;
+        "pkg-1.3.2" = _L89mq6nB;
+        "pkg-1.4.0" = _vmQnIy4z;
+        "default" = _L89mq6nB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jade-modded-entities";

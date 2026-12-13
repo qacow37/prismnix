@@ -96,6 +96,16 @@ let
             "file" = "pokemon_editor-neoforge-1.8.0.jar";
             "hash" = "sha512-WUTtsIgU0Fr6nhV3afvUBxJHJPJx+qy8gMZdh5yl31F2qNW6Uv4K632g6BaPrqx9cZmcTkwYxtglUArn/KGuPA==";
         };
+        _Nje1Fe1D = {
+            "id" = "Nje1Fe1D";
+            "file" = "pokemon_editor-fabric-1.11.0.jar";
+            "hash" = "sha512-Upnhdt3iqK+zb0nlOfT2F7Motrm9FZILllpLQDDc0RsrYo5lIGSJ/Dt7cghWJgZxsVCwlQM/BiRaOvECmqjTUw==";
+        };
+        _8sIXoUWK = {
+            "id" = "8sIXoUWK";
+            "file" = "pokemon_editor-neoforge-1.11.0.jar";
+            "hash" = "sha512-HJRZMu+wwNrkQ9Rs8CLbfHWI9yIbWZ02Laq3kmAT6IOJi+xuDhIQpNsRV1oIJ/AYqdyzM0oadN40yjUSqUssSw==";
+        };
     in {
         "tYNxnTDK" = _tYNxnTDK;
         "bqHpG6vL" = _bqHpG6vL;
@@ -116,18 +126,20 @@ let
         "PfUYsdlm" = _PfUYsdlm;
         "ylWNUDAS" = _ylWNUDAS;
         "QGTk6dJ9" = _QGTk6dJ9;
-        "neoforge-1.21.1" = _QGTk6dJ9;
-        "fabric-1.21.1" = _ylWNUDAS;
-        "fabric-1.21.2" = _ylWNUDAS;
-        "fabric-1.21.3" = _ylWNUDAS;
-        "fabric-1.21.4" = _ylWNUDAS;
-        "fabric-1.21.5" = _ylWNUDAS;
-        "fabric-1.21.6" = _ylWNUDAS;
-        "fabric-1.21.7" = _ylWNUDAS;
-        "fabric-1.21.8" = _ylWNUDAS;
-        "fabric-1.21.9" = _ylWNUDAS;
-        "fabric-1.21.10" = _ylWNUDAS;
-        "fabric-1.21.11" = _ylWNUDAS;
+        "Nje1Fe1D" = _Nje1Fe1D;
+        "8sIXoUWK" = _8sIXoUWK;
+        "neoforge-1.21.1" = _8sIXoUWK;
+        "fabric-1.21.1" = _Nje1Fe1D;
+        "fabric-1.21.2" = _Nje1Fe1D;
+        "fabric-1.21.3" = _Nje1Fe1D;
+        "fabric-1.21.4" = _Nje1Fe1D;
+        "fabric-1.21.5" = _Nje1Fe1D;
+        "fabric-1.21.6" = _Nje1Fe1D;
+        "fabric-1.21.7" = _Nje1Fe1D;
+        "fabric-1.21.8" = _Nje1Fe1D;
+        "fabric-1.21.9" = _Nje1Fe1D;
+        "fabric-1.21.10" = _Nje1Fe1D;
+        "fabric-1.21.11" = _Nje1Fe1D;
         "pkg-1.0.0" = _tYNxnTDK;
         "pkg-1.1.0" = _tJRxN0QB;
         "pkg-1.2.0" = _h4cPf1b7;
@@ -138,7 +150,8 @@ let
         "pkg-1.6.1" = _8w2a6gWZ;
         "pkg-1.7.0" = _PfUYsdlm;
         "pkg-1.8.0" = _QGTk6dJ9;
-        "default" = _QGTk6dJ9;
+        "pkg-1.11.0" = _8sIXoUWK;
+        "default" = _8sIXoUWK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pokemon-editor-cobblemon";

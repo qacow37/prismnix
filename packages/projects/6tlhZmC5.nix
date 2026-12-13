@@ -121,6 +121,21 @@ let
             "file" = "axolotlbuckets-forge-2.0.0+26.3.jar";
             "hash" = "sha512-Ml1Yq+R4WVpYY80CGmtNADWfyaohYmFIJcSAeMqbUF3A71Nb1LfVZdyEiYqcT+MT6yL2v65PjKuc1UaiY7sVMA==";
         };
+        _Rp3v5Lsm = {
+            "id" = "Rp3v5Lsm";
+            "file" = "axolotlbuckets-forge-2.0.0+26.4.jar";
+            "hash" = "sha512-q0Kl6FQonMTOpVj0lDgaPwlimKOSSFA2zqK+VTGTGgMfMnGJ2UWJ94ajw1mTHFtR0BPFT9HxJlwQ42Vl4jZWqg==";
+        };
+        _HSK9uiV8 = {
+            "id" = "HSK9uiV8";
+            "file" = "axolotlbuckets-neoforge-2.0.0+26.4.jar";
+            "hash" = "sha512-fVXkkLmu3DVWVAoQQxM0bvCQygH+emyWjFir7KBXOmalD78y3+tzVYxLcKVE/T0JqihA9UO7+SmKixfw1ZoXiw==";
+        };
+        _g4JabmOW = {
+            "id" = "g4JabmOW";
+            "file" = "axolotlbuckets-fabric-2.0.0+26.4.jar";
+            "hash" = "sha512-lqZMFmD6HicJ6r10RqB/ORRQ4yNiiTeyTGOJKhbcL0jpjKZ10PQApSCyba6QY+a9c4EJ8B0i3ptxzEIYViYNMA==";
+        };
     in {
         "946o3jbV" = _946o3jbV;
         "QjXL1BKU" = _QjXL1BKU;
@@ -146,6 +161,9 @@ let
         "faXD1hlm" = _faXD1hlm;
         "GG7SiKGo" = _GG7SiKGo;
         "QGMQ1a87" = _QGMQ1a87;
+        "Rp3v5Lsm" = _Rp3v5Lsm;
+        "HSK9uiV8" = _HSK9uiV8;
+        "g4JabmOW" = _g4JabmOW;
         "fabric-1.19" = _Wa4ZXi82;
         "fabric-1.18.2" = _QsAYiyOx;
         "fabric-1.19.1" = _Wa4ZXi82;
@@ -176,6 +194,7 @@ let
         "fabric-26.1.2" = _ZWyXtmj6;
         "fabric-26.2" = _YICxqC9k;
         "fabric-26.3" = _GG7SiKGo;
+        "fabric-26.4" = _g4JabmOW;
         "quilt-1.19" = _Wa4ZXi82;
         "quilt-1.19.1" = _Wa4ZXi82;
         "quilt-1.19.2" = _Wa4ZXi82;
@@ -204,16 +223,19 @@ let
         "quilt-26.1.1" = _ZWyXtmj6;
         "quilt-26.1.2" = _ZWyXtmj6;
         "quilt-26.3" = _GG7SiKGo;
+        "quilt-26.4" = _g4JabmOW;
         "forge-26.1" = _YliXAokM;
         "forge-26.1.1" = _YliXAokM;
         "forge-26.1.2" = _YliXAokM;
         "forge-26.2" = _f238cdnJ;
         "forge-26.3" = _QGMQ1a87;
+        "forge-26.4" = _Rp3v5Lsm;
         "neoforge-26.1" = _q6Qv9UHm;
         "neoforge-26.1.1" = _q6Qv9UHm;
         "neoforge-26.1.2" = _q6Qv9UHm;
         "neoforge-26.2" = _kALhoOW9;
         "neoforge-26.3" = _faXD1hlm;
+        "neoforge-26.4" = _HSK9uiV8;
         "pkg-1.0.0+1.19" = _946o3jbV;
         "pkg-1.0.0+1.18.2" = _QjXL1BKU;
         "pkg-1.1.0+1.18.2" = _QsAYiyOx;
@@ -238,7 +260,10 @@ let
         "pkg-2.0.0+26.3-neoforge" = _faXD1hlm;
         "pkg-2.0.0+26.3-fabric" = _GG7SiKGo;
         "pkg-2.0.0+26.3-forge" = _QGMQ1a87;
-        "default" = _QGMQ1a87;
+        "pkg-2.0.0+26.4-forge" = _Rp3v5Lsm;
+        "pkg-2.0.0+26.4-neoforge" = _HSK9uiV8;
+        "pkg-2.0.0+26.4-fabric" = _g4JabmOW;
+        "default" = _g4JabmOW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "axolotl-buckets";

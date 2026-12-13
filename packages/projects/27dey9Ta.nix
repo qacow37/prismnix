@@ -56,6 +56,16 @@ let
             "file" = "olympusmythology-forge-1.20.1-1.1.3.jar";
             "hash" = "sha512-m2FSRpRZmIx0B6+O03JoM8yi6R7TqVOXDiLd2I2iDK416yXp9YsI+F9QNX6dSn+n5jk3wQpgh9WtrkVgLbhUvQ==";
         };
+        _mAsIyPTw = {
+            "id" = "mAsIyPTw";
+            "file" = "olympusmythology-neoforge-1.21.1-1.1.4.jar";
+            "hash" = "sha512-Iio+TBF4A2sFcyV2cC3oedn8aDeE67MjeA5nyDy0m4c07tiyV6jYFaPaN2L8EY8/+cJi48tVvhDUS+uMjLaukg==";
+        };
+        _9T95MK5C = {
+            "id" = "9T95MK5C";
+            "file" = "olympusmythology-forge-1.20.1-1.1.4.jar";
+            "hash" = "sha512-VRluBukfyL82hN4JBAguMcvZkuuoh7GD1LeVDbHC0EzPiLMpaaWduveELA7XI2tpnk7aY9zy7WpWlr/QDOI1CQ==";
+        };
     in {
         "nRD5de6s" = _nRD5de6s;
         "pbiuqDVB" = _pbiuqDVB;
@@ -68,10 +78,12 @@ let
         "W5yl6osX" = _W5yl6osX;
         "2tMBELiG" = _2tMBELiG;
         "dZwnEVC7" = _dZwnEVC7;
-        "forge-1.20" = _dZwnEVC7;
-        "forge-1.20.1" = _dZwnEVC7;
+        "mAsIyPTw" = _mAsIyPTw;
+        "9T95MK5C" = _9T95MK5C;
+        "forge-1.20" = _9T95MK5C;
+        "forge-1.20.1" = _9T95MK5C;
         "neoforge-1.21" = _pbiuqDVB;
-        "neoforge-1.21.1" = _2tMBELiG;
+        "neoforge-1.21.1" = _mAsIyPTw;
         "neoforge-26.1.2" = _B20n7tfN;
         "pkg-1.0.4" = _pbiuqDVB;
         "pkg-1.0.0" = _B20n7tfN;
@@ -79,7 +91,8 @@ let
         "pkg-1.1.1" = _1xqPsmEV;
         "pkg-1.1.2" = _W5yl6osX;
         "pkg-1.1.3" = _dZwnEVC7;
-        "default" = _dZwnEVC7;
+        "pkg-1.1.4" = _9T95MK5C;
+        "default" = _9T95MK5C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "olympus";

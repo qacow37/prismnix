@@ -356,6 +356,31 @@ let
             "file" = "Advantimations-2.2.0+1.21.11-fabric.jar";
             "hash" = "sha512-b7AEIdB1Fg8GjWK+Ooo0Xkbx7Rb6Davm/oDy3UvkWDB1cHa7UdTiokmgLhlhNQz0t2UZNL4ot5O3sHAGBKPV9A==";
         };
+        _BOUiQ1vr = {
+            "id" = "BOUiQ1vr";
+            "file" = "Advantimations-2.2.1+26.3-26.4-fabric.jar";
+            "hash" = "sha512-eaI5qAHxiZ36E0KSb6WT+78DQVKKWsAZGQx8WL0FjcOP7VFw0LtVtNYvSVFw1Zb1Yg4QNbCE/GLsgVQf9Hmrrg==";
+        };
+        _mmSSGIhB = {
+            "id" = "mmSSGIhB";
+            "file" = "Advantimations-2.2.1+26.2-fabric.jar";
+            "hash" = "sha512-7R1ZO+PRSu9MnaOrNFluGt6G3BcT7BZqlSXXJqnw4g/uD4T0ZJ5jxVO2IesT1jUkXsrASmW2k5f7TTfxJQa6iQ==";
+        };
+        _lzLqO9Tp = {
+            "id" = "lzLqO9Tp";
+            "file" = "Advantimations-2.2.1+26.1-26.1.2-neoforge.jar";
+            "hash" = "sha512-y8xOcRwNHMO78XrdhoITEbBG7MIFIjHQGRd92itPqmWr5lwHuuKhpQ365EJS0fDSrNFDLVQA3EEwRZ+yT68Baw==";
+        };
+        _mJ2KnOCF = {
+            "id" = "mJ2KnOCF";
+            "file" = "Advantimations-2.2.1+26.1-26.1.2-fabric.jar";
+            "hash" = "sha512-TPUzCpUw0Fr0KoLhjEyx/dGzmsv7qhB7muYGlA0CEZWe47pjKms7VyWbm/WMA93UxA+vjHfr7d7XPuGKpaNKbw==";
+        };
+        _3YoHc1GV = {
+            "id" = "3YoHc1GV";
+            "file" = "Advantimations-2.2.1+1.21.11-fabric.jar";
+            "hash" = "sha512-2NVxRS9lo2PtSz6wlm8WBqSCcs4PCL2xn3+RaB2oHcesgkIhzw0Ik9ryEK2+DNQIZKHpznl9NzGo2zk8ixyzcA==";
+        };
     in {
         "GCsTMk3R" = _GCsTMk3R;
         "5oyqJ3Va" = _5oyqJ3Va;
@@ -428,6 +453,11 @@ let
         "k868QxXb" = _k868QxXb;
         "MWQFcXeO" = _MWQFcXeO;
         "l2QcVeIz" = _l2QcVeIz;
+        "BOUiQ1vr" = _BOUiQ1vr;
+        "mmSSGIhB" = _mmSSGIhB;
+        "lzLqO9Tp" = _lzLqO9Tp;
+        "mJ2KnOCF" = _mJ2KnOCF;
+        "3YoHc1GV" = _3YoHc1GV;
         "fabric-1.21.5" = _A3gDOe7B;
         "fabric-1.21.4" = _A3gDOe7B;
         "fabric-1.21.6" = _A3gDOe7B;
@@ -435,13 +465,13 @@ let
         "fabric-1.21.8" = _A3gDOe7B;
         "fabric-1.21.9" = _2V5c4ty5;
         "fabric-1.21.10" = _2V5c4ty5;
-        "fabric-1.21.11" = _l2QcVeIz;
-        "fabric-26.1" = _k868QxXb;
-        "fabric-26.1.1" = _k868QxXb;
-        "fabric-26.1.2" = _k868QxXb;
-        "fabric-26.2" = _xTy5UCeb;
-        "fabric-26.3" = _XfxE8qJY;
-        "fabric-26.4" = _XfxE8qJY;
+        "fabric-1.21.11" = _3YoHc1GV;
+        "fabric-26.1" = _mJ2KnOCF;
+        "fabric-26.1.1" = _mJ2KnOCF;
+        "fabric-26.1.2" = _mJ2KnOCF;
+        "fabric-26.2" = _mmSSGIhB;
+        "fabric-26.3" = _BOUiQ1vr;
+        "fabric-26.4" = _BOUiQ1vr;
         "neoforge-1.21.4" = _9J4YMcUZ;
         "neoforge-1.21.5" = _9J4YMcUZ;
         "neoforge-1.21.6" = _9J4YMcUZ;
@@ -451,9 +481,9 @@ let
         "neoforge-1.21.8" = _dT2zXlUh;
         "neoforge-1.21.11" = _UtFDxH94;
         "neoforge-26.2" = _AtMes15w;
-        "neoforge-26.1" = _MWQFcXeO;
-        "neoforge-26.1.1" = _MWQFcXeO;
-        "neoforge-26.1.2" = _MWQFcXeO;
+        "neoforge-26.1" = _lzLqO9Tp;
+        "neoforge-26.1.1" = _lzLqO9Tp;
+        "neoforge-26.1.2" = _lzLqO9Tp;
         "pkg-1.0.0" = _GCsTMk3R;
         "pkg-1.1.0" = _5oyqJ3Va;
         "pkg-1.2.0" = _feIqIqDt;
@@ -468,7 +498,8 @@ let
         "pkg-2.1.1" = _hspDks4g;
         "pkg-2.1.2" = _YO1XvRwv;
         "pkg-2.2.0" = _l2QcVeIz;
-        "default" = _l2QcVeIz;
+        "pkg-2.2.1" = _3YoHc1GV;
+        "default" = _3YoHc1GV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advantimations";

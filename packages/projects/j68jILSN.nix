@@ -91,6 +91,16 @@ let
             "file" = "realistic-torches-4.0.3+26.1.jar";
             "hash" = "sha512-Ocz2OxMUrbUylviHfwqvL8IEn6eVVy1WZy5TMC8zW2iatCcBMy1BvoWTyg7kXV3MELuSMY+/eaX5qADm7dRG3w==";
         };
+        _zbcQNcIu = {
+            "id" = "zbcQNcIu";
+            "file" = "realistic-torches-6.0.2+26.3.jar";
+            "hash" = "sha512-+40vyjwfxkb9aKKicOYDAvgk1/S9gjKjPHw0BeV0upqaHVaNcydS1BnJz9BOtPdzIz3jbm37vpvoeriCTm1/mA==";
+        };
+        _gav3J5vj = {
+            "id" = "gav3J5vj";
+            "file" = "realistic-torches-7.0.0-beta+26.4.jar";
+            "hash" = "sha512-ROL85XLs0j30HYwG7zh5dsptqaj/c3fYI8hbpoBiJ3PNicy0ARBsetWTLivy3P/GOGKkapueCaguGHzXxMlbyw==";
+        };
     in {
         "tXnn36mE" = _tXnn36mE;
         "b2Lkym8T" = _b2Lkym8T;
@@ -110,6 +120,8 @@ let
         "gHmPymVr" = _gHmPymVr;
         "KqBrpNHi" = _KqBrpNHi;
         "mB7v2YOQ" = _mB7v2YOQ;
+        "zbcQNcIu" = _zbcQNcIu;
+        "gav3J5vj" = _gav3J5vj;
         "fabric-1.20.1" = _fFOruCuJ;
         "fabric-1.21.1" = _uyecwyVf;
         "fabric-1.21.11" = _g1sc6u8k;
@@ -117,7 +129,8 @@ let
         "fabric-26.1.1" = _mB7v2YOQ;
         "fabric-26.1.2" = _mB7v2YOQ;
         "fabric-26.2" = _gHmPymVr;
-        "fabric-26.3" = _KqBrpNHi;
+        "fabric-26.3" = _zbcQNcIu;
+        "fabric-26.4" = _gav3J5vj;
         "pkg-0.1.0-beta+1.20.1" = _tXnn36mE;
         "pkg-0.2.0-beta+1.21.1" = _b2Lkym8T;
         "pkg-0.3.0-beta+1.21.11" = _6aozckgg;
@@ -136,7 +149,9 @@ let
         "pkg-5.0.3+26.2" = _gHmPymVr;
         "pkg-6.0.1+26.3" = _KqBrpNHi;
         "pkg-4.0.3+26.1" = _mB7v2YOQ;
-        "default" = _mB7v2YOQ;
+        "pkg-6.0.2+26.3" = _zbcQNcIu;
+        "pkg-7.0.0-beta+26.4" = _gav3J5vj;
+        "default" = _gav3J5vj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "realistic-torches-fabric";

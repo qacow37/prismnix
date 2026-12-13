@@ -241,6 +241,16 @@ let
             "file" = "configureddefaults-v26.1.1-mc26.1.x+neoforge.jar";
             "hash" = "sha512-Z1VrUmJ1qComGUi/NXa2Vcb+gD0DKt/YpFdJ80lpEFssTBH8MBHdAoTarlkJkhGq6j86xDCJvmb4VNjjYYdW0Q==";
         };
+        _vsrfHDGU = {
+            "id" = "vsrfHDGU";
+            "file" = "configureddefaults-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-5+21nDSTZ9qg7CQQu1rT2FdxpU4aDEWT8ulyEzKUiSuroyxSNhYBCBpkOq4PT1CgolPPW3gbs1iF1W8O3vWB6A==";
+        };
+        _iU2HKUKd = {
+            "id" = "iU2HKUKd";
+            "file" = "configureddefaults-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-k09/+h8Wjy5KRBKWLxL8YiIFdCckHvYd7EY0JKF0zLJ161QS1e4DVaEkKnjnH+6RpH2PStZWwJgelejlu5ReEQ==";
+        };
     in {
         "dM076Kdl" = _dM076Kdl;
         "P84iuu53" = _P84iuu53;
@@ -290,6 +300,8 @@ let
         "pfEowHru" = _pfEowHru;
         "RGA6Pnqb" = _RGA6Pnqb;
         "n59tNXR8" = _n59tNXR8;
+        "vsrfHDGU" = _vsrfHDGU;
+        "iU2HKUKd" = _iU2HKUKd;
         "forge-1.18" = _A2wzQZLe;
         "forge-1.18.1" = _A2wzQZLe;
         "forge-1.18.2" = _A2wzQZLe;
@@ -330,6 +342,7 @@ let
         "fabric-26.1.2" = _RGA6Pnqb;
         "fabric-26.2" = _oM0C4RRZ;
         "fabric-26.3" = _frAVVzBj;
+        "fabric-26.4" = _vsrfHDGU;
         "neoforge-1.21.1" = _HJxTPhTM;
         "neoforge-1.21.3" = _CPzink4Z;
         "neoforge-1.21.4" = _mAuWsrDx;
@@ -344,6 +357,7 @@ let
         "neoforge-26.1.2" = _n59tNXR8;
         "neoforge-26.2" = _3aZNz3Fl;
         "neoforge-26.3" = _pfEowHru;
+        "neoforge-26.4" = _iU2HKUKd;
         "pkg-v8.0.0-1.20.1-Forge" = _dM076Kdl;
         "pkg-v8.0.0-1.20.1-Fabric" = _P84iuu53;
         "pkg-v8.0.1-1.20.1-Fabric" = _hOcrPrzr;
@@ -385,7 +399,8 @@ let
         "pkg-26.2.0" = _3aZNz3Fl;
         "pkg-26.3.0" = _pfEowHru;
         "pkg-26.1.1" = _n59tNXR8;
-        "default" = _n59tNXR8;
+        "pkg-26.4.0" = _iU2HKUKd;
+        "default" = _iU2HKUKd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "configured-defaults";

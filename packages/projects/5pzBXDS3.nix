@@ -906,6 +906,46 @@ let
             "file" = "connectiblechains-2.6.1+1.21.1-fabric.jar";
             "hash" = "sha512-Sad9aJ0ZZQwyKwuYwS2v7iIuO4jTRUYLnkM1OqvYVSSFtOk5oJJt+UmcJosA3KBa4gwR5Fruyn4fTpteHN4vkA==";
         };
+        _UAITuNsU = {
+            "id" = "UAITuNsU";
+            "file" = "connectiblechains-2.7.0+1.21.1-neoforge.jar";
+            "hash" = "sha512-xLhaOGiac3r6ZVNytTKGSLDGSiWuRfLKPEQkFXtgD568gHBpbPwXgSkguPUiLT7nLEAVuzBBXLtj+J7QDMJrrA==";
+        };
+        _Z5hdBTDO = {
+            "id" = "Z5hdBTDO";
+            "file" = "connectiblechains-2.7.0+26.2-neoforge.jar";
+            "hash" = "sha512-eZCDgEdaOrvgYC2u8eH1NBvsFF8gIkrIy5zN/3V/oBvaZayMFgUdzEeYosw9Zb9p1AkfnUXNS/2yx/D+vL/hFQ==";
+        };
+        _vEKcV9ph = {
+            "id" = "vEKcV9ph";
+            "file" = "connectiblechains-2.7.0+26.2-fabric.jar";
+            "hash" = "sha512-ErHLrjGzLuOYHSI3vcI5VW7bkZEmeywDyes+i4hV1a5C7IfqRuNL/YXyD203Xkzztv5D+dpCrhX8Dsii6jLj8w==";
+        };
+        _ejwOd0Bg = {
+            "id" = "ejwOd0Bg";
+            "file" = "connectiblechains-2.7.0+26.3-neoforge.jar";
+            "hash" = "sha512-yD7Lmayco6IYJTA4XPVnuH5ZF1FwfcUvsItSXG1E6s9M5ZBDgmJ3RtgL3cCfo/1rQaNRk9dWzLjQysAhZ5Jpkg==";
+        };
+        _OaioFBLI = {
+            "id" = "OaioFBLI";
+            "file" = "connectiblechains-2.7.0+26.1.2-fabric.jar";
+            "hash" = "sha512-u36FmrEYGpgzn4jKiKMWGinQTXV+Hv1DV2M41f43hDsgsfB2TW+VrDBBbaL4jsFphauI2rST6i/f64GRGJUkEQ==";
+        };
+        _fOvyRRrf = {
+            "id" = "fOvyRRrf";
+            "file" = "connectiblechains-2.7.0+26.1.2-neoforge.jar";
+            "hash" = "sha512-Bh4VkDw/dOp1gt0emjohSYo78qGoUHbJVqnfzDplaGaZqge2fuadFDZOip677OzvMRM+ozjYSSvueiw56KuICQ==";
+        };
+        _eGCN2qEl = {
+            "id" = "eGCN2qEl";
+            "file" = "connectiblechains-2.7.0+1.21.1-fabric.jar";
+            "hash" = "sha512-jsIe3F6M9K3n7vn8F97DhkbbZIIrqf1xxFEB/WPYlYaggCl/AxpRaanA/LYihSFpIUj1XiQ13gnbaPy8mqGMrw==";
+        };
+        _O96qLIjW = {
+            "id" = "O96qLIjW";
+            "file" = "connectiblechains-2.7.0+26.3-fabric.jar";
+            "hash" = "sha512-TWXiCiBx3ku1i0gZXEVdysQheh1nJZmBzopJab21J97XTYjGSpoof4kxGBS67zsDPm85eWdg2btemGICYorNIw==";
+        };
     in {
         "7CuSZbNN" = _7CuSZbNN;
         "qFcVv59N" = _qFcVv59N;
@@ -1088,19 +1128,27 @@ let
         "9crUOSu2" = _9crUOSu2;
         "vMVjivCJ" = _vMVjivCJ;
         "CPebKwoN" = _CPebKwoN;
-        "neoforge-1.21.1" = _vMVjivCJ;
-        "neoforge-26.1" = _RbwcgiOY;
-        "neoforge-26.1.1" = _RbwcgiOY;
-        "neoforge-26.1.2" = _RbwcgiOY;
-        "neoforge-26.2" = _t6PYZYo8;
-        "neoforge-26.3" = _9crUOSu2;
-        "fabric-1.21.1" = _CPebKwoN;
+        "UAITuNsU" = _UAITuNsU;
+        "Z5hdBTDO" = _Z5hdBTDO;
+        "vEKcV9ph" = _vEKcV9ph;
+        "ejwOd0Bg" = _ejwOd0Bg;
+        "OaioFBLI" = _OaioFBLI;
+        "fOvyRRrf" = _fOvyRRrf;
+        "eGCN2qEl" = _eGCN2qEl;
+        "O96qLIjW" = _O96qLIjW;
+        "neoforge-1.21.1" = _UAITuNsU;
+        "neoforge-26.1" = _fOvyRRrf;
+        "neoforge-26.1.1" = _fOvyRRrf;
+        "neoforge-26.1.2" = _fOvyRRrf;
+        "neoforge-26.2" = _Z5hdBTDO;
+        "neoforge-26.3" = _ejwOd0Bg;
+        "fabric-1.21.1" = _eGCN2qEl;
         "fabric-1.20.1" = _qwVabtfy;
-        "fabric-26.1" = _kSVSNT9R;
-        "fabric-26.1.1" = _kSVSNT9R;
-        "fabric-26.1.2" = _kSVSNT9R;
-        "fabric-26.2" = _MQbGJMpt;
-        "fabric-26.3" = _4POtsow0;
+        "fabric-26.1" = _OaioFBLI;
+        "fabric-26.1.1" = _OaioFBLI;
+        "fabric-26.1.2" = _OaioFBLI;
+        "fabric-26.2" = _vEKcV9ph;
+        "fabric-26.3" = _O96qLIjW;
         "forge-1.20.1" = _nwJ6Xxt3;
         "pkg-1.0.0" = _hvz7wU1X;
         "pkg-1.0.1" = _UpQwdX7E;
@@ -1251,7 +1299,15 @@ let
         "pkg-2.6.1+26.3-neoforge" = _9crUOSu2;
         "pkg-2.6.1+1.21.1-neoforge" = _vMVjivCJ;
         "pkg-2.6.1+1.21.1-fabric" = _CPebKwoN;
-        "default" = _CPebKwoN;
+        "pkg-2.7.0+1.21.1-neoforge" = _UAITuNsU;
+        "pkg-2.7.0+26.2-neoforge" = _Z5hdBTDO;
+        "pkg-2.7.0+26.2-fabric" = _vEKcV9ph;
+        "pkg-2.7.0+26.3-neoforge" = _ejwOd0Bg;
+        "pkg-2.7.0+26.1.2-fabric" = _OaioFBLI;
+        "pkg-2.7.0+26.1.2-neoforge" = _fOvyRRrf;
+        "pkg-2.7.0+1.21.1-fabric" = _eGCN2qEl;
+        "pkg-2.7.0+26.3-fabric" = _O96qLIjW;
+        "default" = _O96qLIjW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reconnectible-chains";

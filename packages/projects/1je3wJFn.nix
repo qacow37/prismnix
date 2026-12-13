@@ -161,6 +161,21 @@ let
             "file" = "rendertweaks-2.4.1+26.4-fabric.jar";
             "hash" = "sha512-YwNY7oJYh70eRU7HMOl9D+NseE4DyFQDj1V0WmP2q8VIdvMP2/AlvYYtS9HQcHmbOnOLI5vg6Qra6d4rt/VAmw==";
         };
+        _37UZgubg = {
+            "id" = "37UZgubg";
+            "file" = "rendertweaks-2.2.1+1.8.9-fabric.jar";
+            "hash" = "sha512-pa4ShhiQ6MmDMQUYx8Lhp3IJWpwriAGW/tLjAYBe3CFSITMGNBqcGN0KbjNJ+CVARG/mWHE9teCLDhGVSIBUMA==";
+        };
+        _g6vJdgfJ = {
+            "id" = "g6vJdgfJ";
+            "file" = "rendertweaks-2.5.0+1.21.11-fabric.jar";
+            "hash" = "sha512-8m9QGG8a+EBYOXRN74lX1VB7O0jl1I8fHkkykfojuPQ/7WXPzl8eHnzXshCpcXgp29QKopk2XUDMb+qLmMZjSg==";
+        };
+        _vW5ojqf1 = {
+            "id" = "vW5ojqf1";
+            "file" = "rendertweaks-2.5.0+26.4-fabric.jar";
+            "hash" = "sha512-TRu6CMAEjglDU0JaGEvY1jG3KFXtks1PFFAAjkDR2GjAXcrrinlYzWsPUA3tlDICwJcaPvtHc1SJZkoY6IqaqA==";
+        };
     in {
         "Hm78sctZ" = _Hm78sctZ;
         "BU3lKMbJ" = _BU3lKMbJ;
@@ -194,6 +209,9 @@ let
         "7V7rEQ5D" = _7V7rEQ5D;
         "aXilFfRO" = _aXilFfRO;
         "oZMHFXte" = _oZMHFXte;
+        "37UZgubg" = _37UZgubg;
+        "g6vJdgfJ" = _g6vJdgfJ;
+        "vW5ojqf1" = _vW5ojqf1;
         "fabric-1.20.1" = _PHcfwYte;
         "fabric-1.20.3" = _PHcfwYte;
         "fabric-1.20.4" = _PHcfwYte;
@@ -203,14 +221,14 @@ let
         "fabric-1.21.5" = _hUKKtqW2;
         "fabric-1.21.8" = _hUKKtqW2;
         "fabric-1.21.10" = _up3QnANZ;
-        "fabric-1.21.11" = _7V7rEQ5D;
+        "fabric-1.21.11" = _g6vJdgfJ;
         "fabric-26.1" = _oZMHFXte;
         "fabric-26.1.1" = _oZMHFXte;
         "fabric-26.1.2" = _oZMHFXte;
         "fabric-26.2" = _oZMHFXte;
-        "fabric-26.3" = _oZMHFXte;
-        "fabric-26.4" = _oZMHFXte;
-        "ornithe-1.8.9" = _sd1v92qR;
+        "fabric-26.3" = _vW5ojqf1;
+        "fabric-26.4" = _vW5ojqf1;
+        "ornithe-1.8.9" = _37UZgubg;
         "pkg-1.0.0" = _8l0ybsOA;
         "pkg-1.0.1" = _mDzRZpAW;
         "pkg-1.1.0" = _XezwwDTC;
@@ -231,7 +249,9 @@ let
         "pkg-2.3.0" = _Cz4XXHIQ;
         "pkg-2.4.0" = _aXilFfRO;
         "pkg-2.4.1" = _oZMHFXte;
-        "default" = _oZMHFXte;
+        "pkg-2.2.1" = _37UZgubg;
+        "pkg-2.5.0" = _vW5ojqf1;
+        "default" = _vW5ojqf1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rendertweaks";

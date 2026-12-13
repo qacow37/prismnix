@@ -86,6 +86,11 @@ let
             "file" = "showfps-2.0.0.jar";
             "hash" = "sha512-xi6Kx5R4ccYzWtVm2AfkL/CUWDXedVZm5sFgABuIBjkSkQrIgYc/o66obbC5NB9HhvEYCna3BPEisAop+2xrbw==";
         };
+        _EhgQ10BI = {
+            "id" = "EhgQ10BI";
+            "file" = "showfps-2.1.0.jar";
+            "hash" = "sha512-4i33+/k4EOIKRcJ+6HTC+0CDIaPeiqqMahpexeuf8wOc9/c0IIXFp4LJ6BE7z8KaQX3V+dIAAeqQshY89QQp8w==";
+        };
     in {
         "Lr3Ub60P" = _Lr3Ub60P;
         "8hnLSxlk" = _8hnLSxlk;
@@ -104,6 +109,7 @@ let
         "fpz5IhHh" = _fpz5IhHh;
         "W3ApmZJa" = _W3ApmZJa;
         "Ibzfsq1O" = _Ibzfsq1O;
+        "EhgQ10BI" = _EhgQ10BI;
         "forge-1.20.1" = _mSDyAigZ;
         "fabric-1.21" = _52iTPzCL;
         "fabric-1.21.5" = _vsp2xb8H;
@@ -118,6 +124,7 @@ let
         "fabric-26.1.2" = _fpz5IhHh;
         "fabric-26.2" = _W3ApmZJa;
         "fabric-26.3" = _Ibzfsq1O;
+        "fabric-26.4" = _EhgQ10BI;
         "pkg-1.0.0" = _Lr3Ub60P;
         "pkg-1.1.0" = _8hnLSxlk;
         "pkg-1.1.1" = _dStH5pmP;
@@ -135,7 +142,8 @@ let
         "pkg-1.8.2" = _fpz5IhHh;
         "pkg-1.9.0" = _W3ApmZJa;
         "pkg-2.0.0" = _Ibzfsq1O;
-        "default" = _Ibzfsq1O;
+        "pkg-2.1.0" = _EhgQ10BI;
+        "default" = _EhgQ10BI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "showfps";

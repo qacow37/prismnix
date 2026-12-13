@@ -351,6 +351,11 @@ let
             "file" = "CrazyVouchers-26.1.2-f11f415.jar";
             "hash" = "sha512-rUWEJpOZoPjs+1+R4/xs56wVJvdgx6xM+5u7kH/7aQpKJU3pi76Le4SrzyiNIrsQGLM/hV1YBfkRcv5cZbeJCQ==";
         };
+        _olJf0kXr = {
+            "id" = "olJf0kXr";
+            "file" = "CrazyVouchers-6.0.0.jar";
+            "hash" = "sha512-ETJ0+O0jNpni1deU4yBGAExn+YVRTY65PDrE29nwpp6qdc4ClX7+OpoEMcVHiyLiezdDqA4e1FtjW3Y+Di5bFA==";
+        };
     in {
         "iomS50co" = _iomS50co;
         "pXXvyFk9" = _pXXvyFk9;
@@ -422,6 +427,7 @@ let
         "h9HueZ44" = _h9HueZ44;
         "FY7Rvi9f" = _FY7Rvi9f;
         "fVyI7eEx" = _fVyI7eEx;
+        "olJf0kXr" = _olJf0kXr;
         "paper-1.19.3" = _u5jLLmSw;
         "paper-1.18.2" = _u5jLLmSw;
         "paper-1.8.8" = _7UExuf2p;
@@ -444,7 +450,8 @@ let
         "paper-26.1.1" = _RnMHJUrc;
         "paper-26.1.2" = _fVyI7eEx;
         "paper-26.2" = _fVyI7eEx;
-        "paper-26.3" = _fVyI7eEx;
+        "paper-26.3" = _olJf0kXr;
+        "paper-26.4" = _olJf0kXr;
         "purpur-1.19.3" = _u5jLLmSw;
         "purpur-1.18.2" = _u5jLLmSw;
         "purpur-1.19.4" = _I48ArXsw;
@@ -464,7 +471,8 @@ let
         "purpur-26.1.1" = _RnMHJUrc;
         "purpur-26.1.2" = _fVyI7eEx;
         "purpur-26.2" = _fVyI7eEx;
-        "purpur-26.3" = _fVyI7eEx;
+        "purpur-26.3" = _olJf0kXr;
+        "purpur-26.4" = _olJf0kXr;
         "spigot-1.8.8" = _7UExuf2p;
         "spigot-1.12.2" = _7UExuf2p;
         "spigot-1.16.5" = _7UExuf2p;
@@ -481,7 +489,8 @@ let
         "folia-26.1.1" = _RnMHJUrc;
         "folia-26.1.2" = _fVyI7eEx;
         "folia-26.2" = _fVyI7eEx;
-        "folia-26.3" = _fVyI7eEx;
+        "folia-26.3" = _olJf0kXr;
+        "folia-26.4" = _olJf0kXr;
         "pkg-2.9.11" = _iomS50co;
         "pkg-2.9.12" = _pXXvyFk9;
         "pkg-2.9.13" = _rbleFNkY;
@@ -552,7 +561,8 @@ let
         "pkg-26.1.2-646da82" = _h9HueZ44;
         "pkg-26.1.2-1ac6b4f" = _FY7Rvi9f;
         "pkg-26.1.2-f11f415" = _fVyI7eEx;
-        "default" = _fVyI7eEx;
+        "pkg-6.0.0" = _olJf0kXr;
+        "default" = _olJf0kXr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crazyvouchers";

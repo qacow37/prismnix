@@ -546,6 +546,16 @@ let
             "file" = "speedcap-neoforge-1.1.3-26.2.jar";
             "hash" = "sha512-jfl9i+wW3AB3/CMhyZxky0R6pS7BYRrzh7+Q1K6VqqlHkvY9P07fbRQ11DbZ0lppjI1/JED0MA9n3vpnbYOceQ==";
         };
+        _xszY23FL = {
+            "id" = "xszY23FL";
+            "file" = "speedcap-fabric-1.1.4-26.3.jar";
+            "hash" = "sha512-9hpHXVjeH5MB2cnifnbKx8IC2ecPVlpMSC1K1ngBs7tyr7jgyMzhrFtHf9pHiR/lVh0viKFsMF489yIPRAHwYA==";
+        };
+        _YAYGIJzo = {
+            "id" = "YAYGIJzo";
+            "file" = "speedcap-neoforge-1.1.4-26.3.jar";
+            "hash" = "sha512-61aOgDfIrsb/xIwooKX62aaTe+B9Oc37Jg5e3SL4iTga8gfOvB1rdGhTT3/g90Jb/+TMHvh9NPhjAWo1qyxlKw==";
+        };
     in {
         "pCSB9HbP" = _pCSB9HbP;
         "YXtELQZH" = _YXtELQZH;
@@ -656,6 +666,8 @@ let
         "FLkWJSWb" = _FLkWJSWb;
         "I3OYMi50" = _I3OYMi50;
         "wuBWRcYG" = _wuBWRcYG;
+        "xszY23FL" = _xszY23FL;
+        "YAYGIJzo" = _YAYGIJzo;
         "fabric-1.20.1" = _mogxknDm;
         "fabric-1.20.2" = _ypRMA2yA;
         "fabric-1.20.3" = _gLSCFp9t;
@@ -676,6 +688,7 @@ let
         "fabric-26.1.1" = _m9CMYnFz;
         "fabric-26.1.2" = _m9CMYnFz;
         "fabric-26.2" = _I3OYMi50;
+        "fabric-26.3" = _xszY23FL;
         "forge-1.20.1" = _CSGwdLUi;
         "forge-1.20.2" = _B3rllCKa;
         "neoforge-1.20.2" = _mwqcpv4N;
@@ -697,6 +710,7 @@ let
         "neoforge-26.1.1" = _FLkWJSWb;
         "neoforge-26.1.2" = _FLkWJSWb;
         "neoforge-26.2" = _wuBWRcYG;
+        "neoforge-26.3" = _YAYGIJzo;
         "pkg-1.0.2-1.20.1" = _YXtELQZH;
         "pkg-1.0.2-1.20.2" = _4XCCINFY;
         "pkg-1.0.2-1.20.4" = _gMGh8IPZ;
@@ -748,7 +762,8 @@ let
         "pkg-1.1.3-1.21.11" = _1f2dC2cq;
         "pkg-1.1.3-26.1" = _FLkWJSWb;
         "pkg-1.1.3-26.2" = _wuBWRcYG;
-        "default" = _wuBWRcYG;
+        "pkg-1.1.4-26.3" = _YAYGIJzo;
+        "default" = _YAYGIJzo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "speed-cap";

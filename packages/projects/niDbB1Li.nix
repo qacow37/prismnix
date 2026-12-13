@@ -116,6 +116,11 @@ let
             "file" = "selling_bin-2.0-NEOFORGE-26.4.jar";
             "hash" = "sha512-L0I2gLTI9T+uJwM14vFck0Ab8N1bEJff5qc/Ye0lis97F/AKi1f7+cRySLy86HPqKg49cyJHdUHH/fuR5M9TXA==";
         };
+        _IBPN4yeV = {
+            "id" = "IBPN4yeV";
+            "file" = "selling_bin-2.1-NEOFORGE-26.4.jar";
+            "hash" = "sha512-kkOnQmxQ9Sm04LqICXF/yb+MymjHbQKAQuF6kxDUGZxKeYeHpzVNjzLPQOf4wX9r/VQhc7EAzbCBBVhsIAdlzg==";
+        };
     in {
         "M4DNGsaH" = _M4DNGsaH;
         "a1l06fUw" = _a1l06fUw;
@@ -140,13 +145,14 @@ let
         "lJNLVw8K" = _lJNLVw8K;
         "jCJveT5c" = _jCJveT5c;
         "fmRGgmUo" = _fmRGgmUo;
+        "IBPN4yeV" = _IBPN4yeV;
         "neoforge-1.21.1" = _lJNLVw8K;
         "neoforge-26.1" = _WNjZsP2i;
         "neoforge-26.1.1" = _WNjZsP2i;
         "neoforge-26.1.2" = _QHCD3VrX;
         "neoforge-26.2" = _KJoCZyRP;
         "neoforge-26.3" = _nmlTLlfY;
-        "neoforge-26.4" = _fmRGgmUo;
+        "neoforge-26.4" = _IBPN4yeV;
         "forge-1.20.1" = _jCJveT5c;
         "pkg-1.0-NEOFORGE-1.21.1" = _M4DNGsaH;
         "pkg-1.1-NEOFORGE-1.21.1" = _a1l06fUw;
@@ -171,7 +177,8 @@ let
         "pkg-2.0-NEOFORGE-1.21.1" = _lJNLVw8K;
         "pkg-2.0-FORGE-1.20.1" = _jCJveT5c;
         "pkg-2.0-NEOFORGE-26.4" = _fmRGgmUo;
-        "default" = _fmRGgmUo;
+        "pkg-2.1-NEOFORGE-26.4" = _IBPN4yeV;
+        "default" = _IBPN4yeV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wds-selling-bin";

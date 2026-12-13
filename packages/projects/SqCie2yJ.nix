@@ -81,6 +81,11 @@ let
             "file" = "AdFinders-1.20.1-9.1.16.0-build.2396.jar";
             "hash" = "sha512-D12l8VrBGPmau5BQZoR6iVJG6updIUpvwnkDKRKnFKPFDUA6V/WTBNUBAB67f9pcWmNSz0qUdnWeDUJBhG1mEQ==";
         };
+        _dwTEbtjf = {
+            "id" = "dwTEbtjf";
+            "file" = "adfinders-26.4.0.0-fabric-build.0084.jar";
+            "hash" = "sha512-eX6/He+mz7MLcuFWDfp2H4/bh1k19PP9I/VUSJUkRTBSNVuKeS58nEQDF/VU72/9W5cbcAQtWi7RfAnwAvmmEw==";
+        };
     in {
         "fCQXbF1m" = _fCQXbF1m;
         "bKHfraYK" = _bKHfraYK;
@@ -98,8 +103,10 @@ let
         "uc2Vxg9V" = _uc2Vxg9V;
         "Y8IKqZWT" = _Y8IKqZWT;
         "qlsajz7W" = _qlsajz7W;
+        "dwTEbtjf" = _dwTEbtjf;
         "fabric-26.2" = _jOxxVxDD;
         "fabric-26.3" = _SKYla4S9;
+        "fabric-26.4" = _dwTEbtjf;
         "neoforge-26.2" = _m0AJbIhS;
         "neoforge-1.21.1" = _Y8IKqZWT;
         "neoforge-26.3" = _3FxoKzGg;
@@ -116,7 +123,8 @@ let
         "pkg-26.3.0.0" = _uc2Vxg9V;
         "pkg-10.1.4.0" = _Y8IKqZWT;
         "pkg-9.1.16.0" = _qlsajz7W;
-        "default" = _qlsajz7W;
+        "pkg-26.4.0.0" = _dwTEbtjf;
+        "default" = _dwTEbtjf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-finders";

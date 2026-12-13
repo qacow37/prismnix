@@ -66,6 +66,11 @@ let
             "file" = "Voxy SeedGen 0.3.1 26.2 Fabric.jar";
             "hash" = "sha512-t6dtUapVWdgkocXHa+Gv3qYlxV05kIEEnIo+Xy3vd5J+Yh/4+xW7VdwLSL1fImJTarVYMhS7FFzF9KSwhd0KYA==";
         };
+        _rTy1nXtO = {
+            "id" = "rTy1nXtO";
+            "file" = "Voxy SeedGen 0.3.1 26.3 Fabric.jar";
+            "hash" = "sha512-2UOdoZiA4CROuJQGzw0GiKdJbt5mAQOxBzmT9tp71/L9DqNrMdvpLg+7aXmeEKEqfug/8VjONGjMMf056EnvWA==";
+        };
     in {
         "i5TNReOs" = _i5TNReOs;
         "GpPcJzVp" = _GpPcJzVp;
@@ -80,17 +85,19 @@ let
         "EMpmtpsM" = _EMpmtpsM;
         "InhlRUuR" = _InhlRUuR;
         "uCViFMIi" = _uCViFMIi;
+        "rTy1nXtO" = _rTy1nXtO;
         "fabric-1.21.11" = _EMpmtpsM;
         "fabric-26.1.2" = _InhlRUuR;
         "fabric-26.2" = _uCViFMIi;
         "fabric-1.20.1" = _4BU90T3a;
         "fabric-1.21.1" = _3E31ptyA;
+        "fabric-26.3" = _rTy1nXtO;
         "forge-1.20.1" = _ZSSNipjj;
         "neoforge-1.21.1" = _d4Wve2GS;
         "pkg-0.1.0" = _e95wD2EQ;
         "pkg-0.2.0" = _wGDw60zO;
-        "pkg-0.3.1" = _uCViFMIi;
-        "default" = _uCViFMIi;
+        "pkg-0.3.1" = _rTy1nXtO;
+        "default" = _rTy1nXtO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voxy-seedgen";

@@ -196,6 +196,21 @@ let
             "file" = "detexturify-0.1.4+26.3.jar";
             "hash" = "sha512-Y7uGB1UBtJZ6ndnjVLGO/UCY9/BZzN/ayZSDu6O1CEg9rApHrV1/xZnSUN+nVgAn7BLhmlSNt9V0w80gH6P+oA==";
         };
+        _BoesbzfT = {
+            "id" = "BoesbzfT";
+            "file" = "detexturify-0.1.5+26.2.jar";
+            "hash" = "sha512-SN8tiRzD2tAohlbg1Vr7l7I6ubhSY/oh1xQIp/57RqjBpFDbZepbH6smP3CLyt5lW+vFyEtWUbxfCRBHSFyDxw==";
+        };
+        _XHP6pgtT = {
+            "id" = "XHP6pgtT";
+            "file" = "detexturify-0.1.5+26.3.jar";
+            "hash" = "sha512-I3DEAenGLc5GiqMKEhN9k0RlKjiCBt5Ch2jlm/B4NYk/xhCo0sY0n3eVljavygQzy6LFylOVknxo+7EEUmz7MQ==";
+        };
+        _rnjRwKIj = {
+            "id" = "rnjRwKIj";
+            "file" = "detexturify-0.1.5+26.4.jar";
+            "hash" = "sha512-c1YRCrs2moL9FjkitbCvxjwOffRp3tjNrGg78oUnDWiR5+ERZsJqSdp2Y2fSvZEJZZYxRknahg0F4R5Fpp/vbg==";
+        };
     in {
         "eTnMbiNN" = _eTnMbiNN;
         "viENxcP8" = _viENxcP8;
@@ -236,12 +251,16 @@ let
         "FMkA2Upy" = _FMkA2Upy;
         "MLzUYlu9" = _MLzUYlu9;
         "h1r0vfrJ" = _h1r0vfrJ;
+        "BoesbzfT" = _BoesbzfT;
+        "XHP6pgtT" = _XHP6pgtT;
+        "rnjRwKIj" = _rnjRwKIj;
         "fabric-1.21.11" = _3ssSBP0n;
         "fabric-26.1" = _FMkA2Upy;
         "fabric-26.1.1" = _FMkA2Upy;
         "fabric-26.1.2" = _FMkA2Upy;
-        "fabric-26.2" = _MLzUYlu9;
-        "fabric-26.3" = _h1r0vfrJ;
+        "fabric-26.2" = _BoesbzfT;
+        "fabric-26.3" = _XHP6pgtT;
+        "fabric-26.4" = _rnjRwKIj;
         "pkg-0.0.1" = _nMJ0fcny;
         "pkg-0.0.2" = _VveoO8jC;
         "pkg-0.0.3" = _XGNx1lGw;
@@ -256,7 +275,8 @@ let
         "pkg-0.1.2" = _pyCMmWcp;
         "pkg-0.1.3" = _Mw1w4r0k;
         "pkg-0.1.4" = _h1r0vfrJ;
-        "default" = _h1r0vfrJ;
+        "pkg-0.1.5" = _rnjRwKIj;
+        "default" = _rnjRwKIj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "detexturify";

@@ -126,6 +126,16 @@ let
             "file" = "URLCustomDiscs-neoforge-1.0.2+26.4.jar";
             "hash" = "sha512-RABEBs6RfamywxU9HB6B232Vyue+LGHP5GCNq2IRIdtGzhySaRvDUGsosKMMXaJT4KawNCSkY3zRzEGKbPRCfA==";
         };
+        _Ss4RdKve = {
+            "id" = "Ss4RdKve";
+            "file" = "URLCustomDiscs-fabric-1.0.2+26.1.jar";
+            "hash" = "sha512-HnoJEKl1UJoOu0n+9ME/sxkUAsYl5Exfu9ujtp42etrlh4Y1ifduPJ0FofRfkbQoTserA2FnP8DBDapQ9MVWQA==";
+        };
+        _ND2RCkct = {
+            "id" = "ND2RCkct";
+            "file" = "URLCustomDiscs-neoforge-1.0.2+26.1.jar";
+            "hash" = "sha512-vnbRKRKsUxRciyiRaam0a9M29DHFlJgrvxcfQFaY1i5BrXYDXBIybjqtulpuaTZHMkOvgXj4Hs9TjxAIxpSawg==";
+        };
     in {
         "zpGZ4NPB" = _zpGZ4NPB;
         "3iGnhaOe" = _3iGnhaOe;
@@ -152,6 +162,8 @@ let
         "Elmnc0AI" = _Elmnc0AI;
         "dE64Wwph" = _dE64Wwph;
         "oH0VtfXa" = _oH0VtfXa;
+        "Ss4RdKve" = _Ss4RdKve;
+        "ND2RCkct" = _ND2RCkct;
         "spigot-1.21" = _OOVxcdpM;
         "spigot-1.21.1" = _OOVxcdpM;
         "spigot-1.21.2" = _OOVxcdpM;
@@ -220,14 +232,18 @@ let
         "purpur-26.2" = _Elmnc0AI;
         "purpur-26.3" = _Elmnc0AI;
         "purpur-26.4" = _Elmnc0AI;
-        "fabric-26.1.2" = _G5E6iBb4;
+        "fabric-26.1.2" = _Ss4RdKve;
         "fabric-26.2" = _GSdtoQto;
         "fabric-26.3" = _HAOkolMt;
         "fabric-26.4" = _dE64Wwph;
-        "neoforge-26.1.2" = _Sfejw2Mr;
+        "fabric-26.1.1" = _Ss4RdKve;
+        "fabric-26.1" = _Ss4RdKve;
+        "neoforge-26.1.2" = _ND2RCkct;
         "neoforge-26.2" = _KCCs4DQj;
         "neoforge-26.3" = _EDZEnJ9t;
         "neoforge-26.4" = _oH0VtfXa;
+        "neoforge-26.1.1" = _ND2RCkct;
+        "neoforge-26.1" = _ND2RCkct;
         "quilt-26.4" = _dE64Wwph;
         "pkg-1.0.0" = _zpGZ4NPB;
         "pkg-1.0.1" = _3iGnhaOe;
@@ -254,7 +270,9 @@ let
         "pkg-plugin-3.1.0" = _Elmnc0AI;
         "pkg-mod-1.0.2+26.4-fabric" = _dE64Wwph;
         "pkg-mod-1.0.2+26.4-neoforge" = _oH0VtfXa;
-        "default" = _oH0VtfXa;
+        "pkg-mod-1.0.2+26.1-fabric" = _Ss4RdKve;
+        "pkg-mod-1.0.2+26.1-neoforge" = _ND2RCkct;
+        "default" = _ND2RCkct;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "url-custom-discs";

@@ -541,6 +541,16 @@ let
             "file" = "mooshroom-energy-2.0.3+26.2-neoforge.jar";
             "hash" = "sha512-dL70jZsPBVQ1qXEuS4TkHdA5oHO/nDTW0KJvSbipjVScXa2EW3kHh6UGHRnuTAa5MLl/+Ke3/z1s+SwnukkEIQ==";
         };
+        _r9JEpGjk = {
+            "id" = "r9JEpGjk";
+            "file" = "mooshroom-energy-1.2+26.4.zip";
+            "hash" = "sha512-MxHtcaQhbBUJiMdC/A3tRRGEGGsMfzIOAEFoUv9nHZ1rr30DG820pJZrwN6dn0vuguKH/tFJl7Ni3DP7iT+VMA==";
+        };
+        _Zhev0nMp = {
+            "id" = "Zhev0nMp";
+            "file" = "mooshroom-energy-2.0.4+26.4.jar";
+            "hash" = "sha512-pwtIij1ZtogW2lQHSzlJF8DzjudKYpbXdBeW+a/fproS6mVke9h+WdCOkwsj9dXjy4m7EcFqYtrfWO2Q0KUupg==";
+        };
     in {
         "wAw4Vgd3" = _wAw4Vgd3;
         "tEYZ4JKw" = _tEYZ4JKw;
@@ -650,6 +660,8 @@ let
         "9vG5R8v4" = _9vG5R8v4;
         "LKWNP8pX" = _LKWNP8pX;
         "xNbkVoSF" = _xNbkVoSF;
+        "r9JEpGjk" = _r9JEpGjk;
+        "Zhev0nMp" = _Zhev0nMp;
         "datapack-1.21.5" = _wAw4Vgd3;
         "datapack-1.21.6" = _wAw4Vgd3;
         "datapack-1.21.7" = _wAw4Vgd3;
@@ -661,6 +673,7 @@ let
         "datapack-26.1.1" = _wAw4Vgd3;
         "datapack-26.1.2" = _wAw4Vgd3;
         "datapack-26.2" = _wAw4Vgd3;
+        "datapack-26.4" = _r9JEpGjk;
         "fabric-1.21.5" = _f6Qi5AaA;
         "fabric-1.21.6" = _cACsjgoF;
         "fabric-1.21.7" = _ATB4KJg2;
@@ -675,6 +688,7 @@ let
         "fabric-rd-132328" = _daOpycW3;
         "fabric-1.21.4" = _KoQn1jsO;
         "fabric-26.3" = _Gla8KT18;
+        "fabric-26.4" = _Zhev0nMp;
         "forge-1.21.5" = _VgQDsX7N;
         "forge-1.21.6" = _bwmeii7e;
         "forge-1.21.7" = _cykZMBOq;
@@ -822,7 +836,9 @@ let
         "pkg-2.0.3+26.1.1-neoforge" = _9vG5R8v4;
         "pkg-2.0.3+26.1.2-neoforge" = _LKWNP8pX;
         "pkg-2.0.3+26.2-neoforge" = _xNbkVoSF;
-        "default" = _xNbkVoSF;
+        "pkg-1.2+26.4-datapack" = _r9JEpGjk;
+        "pkg-2.0.4+26.4" = _Zhev0nMp;
+        "default" = _Zhev0nMp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "energy";

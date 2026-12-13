@@ -31,6 +31,16 @@ let
             "file" = "villagercycle-1.5.0+26.2.jar";
             "hash" = "sha512-aTjXJ6lxdHjd3LBOHM9QB48gBbFLG5MA7zEB6vfUycWhU5IDtttlXMMePYMbgS00z3NopZked1C8Zlmt4j3Yew==";
         };
+        _qsANlgPL = {
+            "id" = "qsANlgPL";
+            "file" = "villagercycle-1.6.0+26.3.jar";
+            "hash" = "sha512-WwDnhFXc42bojn1M+stNu1vF1fJxIW6uaeyGfatCYkjVgUsgT1LKISFDHkyostaeyyU8IQzMlrPrtpi4k4taEQ==";
+        };
+        _yT2k1wWq = {
+            "id" = "yT2k1wWq";
+            "file" = "villagercycle-1.7.0+26.4.jar";
+            "hash" = "sha512-cXwzVxc+DV399PDuJ3p7gvRUrTMccCdyqTdhjpU2tcvjjgW9yzlYSsJX7NxJZXq3kQPJk9AZ4QbHLu6PRiTBmA==";
+        };
     in {
         "jmc0wGCV" = _jmc0wGCV;
         "11g1iAAT" = _11g1iAAT;
@@ -38,17 +48,23 @@ let
         "qod5H9Vu" = _qod5H9Vu;
         "rcwq2Lhs" = _rcwq2Lhs;
         "IHbkLguL" = _IHbkLguL;
+        "qsANlgPL" = _qsANlgPL;
+        "yT2k1wWq" = _yT2k1wWq;
         "fabric-1.21.10" = _ntiCtLDa;
         "fabric-1.21.11" = _qod5H9Vu;
         "fabric-26.1" = _rcwq2Lhs;
         "fabric-26.2" = _IHbkLguL;
+        "fabric-26.3" = _qsANlgPL;
+        "fabric-26.4" = _yT2k1wWq;
         "pkg-1.0.0" = _jmc0wGCV;
         "pkg-1.1.0" = _11g1iAAT;
         "pkg-1.2.0" = _ntiCtLDa;
         "pkg-1.3.0" = _qod5H9Vu;
         "pkg-1.4.0" = _rcwq2Lhs;
         "pkg-1.5.0" = _IHbkLguL;
-        "default" = _IHbkLguL;
+        "pkg-1.6.0" = _qsANlgPL;
+        "pkg-1.7.0" = _yT2k1wWq;
+        "default" = _yT2k1wWq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villagercycle";

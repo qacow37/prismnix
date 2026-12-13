@@ -6,8 +6,14 @@ let
             "file" = "accurate inventory armor trims 1.0.zip";
             "hash" = "sha512-vmMTOI9PhQNo4/uu6EFs6vEDIzXRVfI7JcIfsmhdme4V0sqHyRVEKSuLcwpDR3FDFHB7cDyoTgegy1y2coADcQ==";
         };
+        _fPw31gQw = {
+            "id" = "fPw31gQw";
+            "file" = "accurate inventory armor trims 1.1.zip";
+            "hash" = "sha512-bb06teugrfskp5zsD6SHd0vvHYNYbBJUaUd4Cl1Zb22061MOc1RCQN+/dLJsEBpU9pLr75OEOr2m5jY8rmsSVQ==";
+        };
     in {
         "P4KQqpxM" = _P4KQqpxM;
+        "fPw31gQw" = _fPw31gQw;
         "minecraft-1.20" = _P4KQqpxM;
         "minecraft-1.20.1" = _P4KQqpxM;
         "minecraft-1.20.2" = _P4KQqpxM;
@@ -31,8 +37,11 @@ let
         "minecraft-26.1.1" = _P4KQqpxM;
         "minecraft-26.1.2" = _P4KQqpxM;
         "minecraft-26.2" = _P4KQqpxM;
+        "minecraft-26.4" = _fPw31gQw;
+        "minecraft-26.3" = _fPw31gQw;
         "pkg-1.0" = _P4KQqpxM;
-        "default" = _P4KQqpxM;
+        "pkg-1.1" = _fPw31gQw;
+        "default" = _fPw31gQw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "accurate-inventory-armor-trims";

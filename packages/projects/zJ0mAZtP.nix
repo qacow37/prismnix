@@ -41,6 +41,11 @@ let
             "file" = "ASTERRA 3D ORES 5.2.zip";
             "hash" = "sha512-6K8vOPy5WsHopz6hm9qZ6s19orDkq5LUlvTX3ZFA+kPtOV8SdtZk12JD1amvzNmfXTnRiIzxX3ZwTXUD9YSU3Q==";
         };
+        _MOFz62gI = {
+            "id" = "MOFz62gI";
+            "file" = "ASTERA 3D ORES 5.3.zip";
+            "hash" = "sha512-Oa2zgg2hcpDFLMDTkMTRMKTTTspbHsx7dyRZTZTP3EYhaLX7ZUWvkgXMJdXXJztPX23LtjVYQjMF5YGhuEESdw==";
+        };
     in {
         "jdIR6aVb" = _jdIR6aVb;
         "JUqal5LG" = _JUqal5LG;
@@ -50,23 +55,25 @@ let
         "TFHi0mHa" = _TFHi0mHa;
         "4wBDeGo8" = _4wBDeGo8;
         "ykOMuCgK" = _ykOMuCgK;
+        "MOFz62gI" = _MOFz62gI;
         "minecraft-1.21.6" = _f021kJK5;
         "minecraft-1.21.7" = _f021kJK5;
         "minecraft-1.21.8" = _f021kJK5;
-        "minecraft-1.21.9" = _ykOMuCgK;
-        "minecraft-1.21.10" = _ykOMuCgK;
-        "minecraft-1.21.11" = _ykOMuCgK;
-        "minecraft-26.1" = _ykOMuCgK;
-        "minecraft-26.1.1" = _ykOMuCgK;
-        "minecraft-26.1.2" = _ykOMuCgK;
-        "minecraft-26.2" = _ykOMuCgK;
+        "minecraft-1.21.9" = _MOFz62gI;
+        "minecraft-1.21.10" = _MOFz62gI;
+        "minecraft-1.21.11" = _MOFz62gI;
+        "minecraft-26.1" = _MOFz62gI;
+        "minecraft-26.1.1" = _MOFz62gI;
+        "minecraft-26.1.2" = _MOFz62gI;
+        "minecraft-26.2" = _MOFz62gI;
         "minecraft-1.21" = _f021kJK5;
         "minecraft-1.21.1" = _f021kJK5;
         "minecraft-1.21.2" = _f021kJK5;
         "minecraft-1.21.3" = _f021kJK5;
         "minecraft-1.21.4" = _f021kJK5;
         "minecraft-1.21.5" = _f021kJK5;
-        "minecraft-26.3" = _ykOMuCgK;
+        "minecraft-26.3" = _MOFz62gI;
+        "minecraft-26.4" = _MOFz62gI;
         "pkg-0.1" = _jdIR6aVb;
         "pkg-0.2" = _JUqal5LG;
         "pkg-0.3" = _TgKRo00S;
@@ -75,7 +82,8 @@ let
         "pkg-4.5" = _TFHi0mHa;
         "pkg-4.6" = _4wBDeGo8;
         "pkg-5.2" = _ykOMuCgK;
-        "default" = _ykOMuCgK;
+        "pkg-5.3" = _MOFz62gI;
+        "default" = _MOFz62gI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "astera-3d-ores";

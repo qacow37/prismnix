@@ -61,6 +61,11 @@ let
             "file" = "CreateReiViewer-1.0.3+fly-mc26.3.jar";
             "hash" = "sha512-BMu3rNA8rQ3vq/eCfNhn8vWYkIB4GdfJBVhIoHxV7jeEcApqJijEQJBkyO8rhwqkfW1xzamhgYyTUxeaormL6w==";
         };
+        _oaNpjWed = {
+            "id" = "oaNpjWed";
+            "file" = "CreateReiViewer-1.0.4+fly-mc26.3.jar";
+            "hash" = "sha512-yjaAnR1UOC7msnO2L+slSK2KjzpFHMXb3qZJn8QI8WCYTtghUk2eHAtCZBenNYcc8Qfe2xumWmWrR2bO8RdI/w==";
+        };
     in {
         "Vq8E2mrm" = _Vq8E2mrm;
         "VdEzC3g2" = _VdEzC3g2;
@@ -74,11 +79,12 @@ let
         "eVEDBrI1" = _eVEDBrI1;
         "BhSkyDr0" = _BhSkyDr0;
         "KyXrlkYD" = _KyXrlkYD;
+        "oaNpjWed" = _oaNpjWed;
         "fabric-26.2" = _eVEDBrI1;
         "fabric-26.1.2" = _BhSkyDr0;
         "fabric-26.1" = _BhSkyDr0;
         "fabric-26.1.1" = _BhSkyDr0;
-        "fabric-26.3" = _KyXrlkYD;
+        "fabric-26.3" = _oaNpjWed;
         "pkg-1.0.0-fly.26.2-beta.5" = _Vq8E2mrm;
         "pkg-1.0.0-fly.26.2-beta.7" = _VdEzC3g2;
         "pkg-1.0.0-fly.26.1-beta.1" = _n0EzVUeY;
@@ -91,7 +97,8 @@ let
         "pkg-1.0.3+fly-mc26.2" = _eVEDBrI1;
         "pkg-1.0.3+fly-mc26.1" = _BhSkyDr0;
         "pkg-1.0.3+fly-mc26.3" = _KyXrlkYD;
-        "default" = _KyXrlkYD;
+        "pkg-1.0.4+fly-mc26.3" = _oaNpjWed;
+        "default" = _oaNpjWed;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-recipe-viewer";

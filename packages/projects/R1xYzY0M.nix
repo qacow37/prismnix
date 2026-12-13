@@ -211,6 +211,16 @@ let
             "file" = "timechanger-fabric-1.4.0+1.21.11.jar";
             "hash" = "sha512-miUk/nMZzWJdDqXTOw0hdplnGmXnuUdNBaENP4DG4Y+Y7N3q2dfmiR2ir67nugKQzSc+Kob9fFBB5SYHG3ekXQ==";
         };
+        _LjAkCqbJ = {
+            "id" = "LjAkCqbJ";
+            "file" = "timechanger-fabric-1.4.0+26.4.jar";
+            "hash" = "sha512-QgoEtmHfvnkNzJ/h+6/fMeg0pVvZ1T2wSHoHReCA5ayV9dxV62pNWxIbUbalQPe2ZuCJGlk+0hxNF6P9OYPsFA==";
+        };
+        _6Z89ipI5 = {
+            "id" = "6Z89ipI5";
+            "file" = "timechanger-neoforge-1.4.0+26.4.jar";
+            "hash" = "sha512-gqBHHAiMN7wZVAxdESVjeXQe9RtGfHW078DigeFIFK58vey0T4qNtFuG/oBi136FwEpBgLdc8FjJVYUw5NyQZQ==";
+        };
     in {
         "Yw29ias4" = _Yw29ias4;
         "QRFKoSUB" = _QRFKoSUB;
@@ -254,6 +264,8 @@ let
         "vkToBMEf" = _vkToBMEf;
         "aW16u5Lb" = _aW16u5Lb;
         "z8XiSVgp" = _z8XiSVgp;
+        "LjAkCqbJ" = _LjAkCqbJ;
+        "6Z89ipI5" = _6Z89ipI5;
         "fabric-1.21.6" = _Yw29ias4;
         "fabric-1.21.7" = _ZtDwPMG1;
         "fabric-1.21.8" = _lNYpjXDQ;
@@ -264,6 +276,7 @@ let
         "fabric-26.1.2" = _6nLnzn7A;
         "fabric-26.2" = _ja7Gngut;
         "fabric-26.3" = _ql1QaaHg;
+        "fabric-26.4" = _LjAkCqbJ;
         "neoforge-1.21.6" = _QRFKoSUB;
         "neoforge-1.21.7" = _ErTjYIcH;
         "neoforge-1.21.8" = _1IDgqoEs;
@@ -274,6 +287,7 @@ let
         "neoforge-26.1.2" = _SVuesN5w;
         "neoforge-26.2" = _VIbet2U4;
         "neoforge-26.3" = _vkToBMEf;
+        "neoforge-26.4" = _6Z89ipI5;
         "pkg-1.0.0" = _Xdhbqqgh;
         "pkg-1.1.0" = _5EiHM7rv;
         "pkg-1.2.0" = _48asY6Dk;
@@ -294,7 +308,9 @@ let
         "pkg-1.4.0+26.3-neoforge" = _vkToBMEf;
         "pkg-1.4.0+1.21.11-neoforge" = _aW16u5Lb;
         "pkg-1.4.0+1.21.11-fabric" = _z8XiSVgp;
-        "default" = _z8XiSVgp;
+        "pkg-1.4.0+26.4-fabric" = _LjAkCqbJ;
+        "pkg-1.4.0+26.4-neoforge" = _6Z89ipI5;
+        "default" = _6Z89ipI5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "time-weather-changer";

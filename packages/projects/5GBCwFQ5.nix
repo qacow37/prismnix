@@ -356,6 +356,46 @@ let
             "file" = "taczfixes-3.3.0-neoforge.jar";
             "hash" = "sha512-3Zgda3KCuflpU7Jg7XGAbz+Ms/Lb3sm0SrPYBA9uE9wxQQ59UJ0MX1OegKTeWZxY8WSv5Ca2REhn3yu8wEupUw==";
         };
+        _UAFQpBlt = {
+            "id" = "UAFQpBlt";
+            "file" = "taczfixes-3.3.1-neoforge.jar";
+            "hash" = "sha512-HBmq1tFCwO2Q1Q6Lk0mgwVDLL9z1HslNuv8KNe9rDIsA3SfIta+/B3wv4X0xmRO4NyHUpNgW43w/OIci8qM6JA==";
+        };
+        _YFbo0XxL = {
+            "id" = "YFbo0XxL";
+            "file" = "taczfixes-3.3.1-forge.jar";
+            "hash" = "sha512-vbEsKAq0BKz4de7U2u9LRyBhpnJ7/oGS0JcoIgcJMaXa2YdA4VLNMJL2Is1E4qAItaypG+YNEpn617AVJcC1hA==";
+        };
+        _pxt18qJU = {
+            "id" = "pxt18qJU";
+            "file" = "taczfixes-3.4.0-neoforge.jar";
+            "hash" = "sha512-YYSB3o13gtvnWXyrqGPatghfXhVNpgLyLPLVscbBvtPMLyaoV2gjgxUuyFMnfNPDxqYcBkFnK9900c7rzgbCEA==";
+        };
+        _U7IccTSK = {
+            "id" = "U7IccTSK";
+            "file" = "taczfixes-3.4.0-forge.jar";
+            "hash" = "sha512-9EEhjgjAlEiFZFk8zC2A9HVtYWInoseB0FngaQOpDAXSIIhRBBnJkG1RBTmh9MTOs6w1Nah1b8wAxYC+O+YJTA==";
+        };
+        _LDITmhPn = {
+            "id" = "LDITmhPn";
+            "file" = "taczfixes-3.4.1-forge.jar";
+            "hash" = "sha512-e/wGXby7rA8BrCtN1uuyiOKjLMmBdg+T3vuVSHts+Wq231lssj8Cff6cG5UbEm2GYhTa8+ZdYZJNUXBM/nItag==";
+        };
+        _v6bcUv7G = {
+            "id" = "v6bcUv7G";
+            "file" = "taczfixes-3.4.1-neoforge.jar";
+            "hash" = "sha512-Yh0vUUIwxusAXVQ933sXskHPSfooqDxPnmvJBVSQ2V5FCwnyC2EJ1FwHyIcpXOliNt4YXEE+mEsH/LxbmefaZg==";
+        };
+        _bZq6o5T8 = {
+            "id" = "bZq6o5T8";
+            "file" = "taczfixes-3.4.2-forge.jar";
+            "hash" = "sha512-2rGYSDCps1v+Z2M9Bv8LtxqR8Wgagu39x7Vs32DHFZAKAdJVMaIsiRVchnafLPHHUkWAyfGPX72OPLHEE0R8IQ==";
+        };
+        _289tGfPI = {
+            "id" = "289tGfPI";
+            "file" = "taczfixes-3.4.2-neoforge.jar";
+            "hash" = "sha512-N5EcPVK54uo2JGLEhVY9cFHqMX5FD/cgP00l9IuatgZ27pgnzLXgvM/fVkyFpW3t8Om3gB82xRoN5u+Gd7tqFA==";
+        };
     in {
         "BtrXWP7P" = _BtrXWP7P;
         "ec42WyS6" = _ec42WyS6;
@@ -428,8 +468,16 @@ let
         "zVXcUmYZ" = _zVXcUmYZ;
         "NIb5sbpM" = _NIb5sbpM;
         "whzHn0Tp" = _whzHn0Tp;
-        "forge-1.20.1" = _NIb5sbpM;
-        "neoforge-1.21.1" = _whzHn0Tp;
+        "UAFQpBlt" = _UAFQpBlt;
+        "YFbo0XxL" = _YFbo0XxL;
+        "pxt18qJU" = _pxt18qJU;
+        "U7IccTSK" = _U7IccTSK;
+        "LDITmhPn" = _LDITmhPn;
+        "v6bcUv7G" = _v6bcUv7G;
+        "bZq6o5T8" = _bZq6o5T8;
+        "289tGfPI" = _289tGfPI;
+        "forge-1.20.1" = _bZq6o5T8;
+        "neoforge-1.21.1" = _289tGfPI;
         "pkg-2.0.0" = _BtrXWP7P;
         "pkg-1.9.6" = _ec42WyS6;
         "pkg-2.0.0.2" = _B78oudu8;
@@ -487,7 +535,11 @@ let
         "pkg-3.2.2-release" = _oN73IRXg;
         "pkg-3.3.0-release" = _zVXcUmYZ;
         "pkg-3.3.0-hotfix2" = _whzHn0Tp;
-        "default" = _whzHn0Tp;
+        "pkg-3.3.1-release" = _YFbo0XxL;
+        "pkg-3.4.0-release" = _U7IccTSK;
+        "pkg-3.4.1-release" = _v6bcUv7G;
+        "pkg-3.4.2-release" = _289tGfPI;
+        "default" = _289tGfPI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-fixes";

@@ -381,6 +381,16 @@ let
             "file" = "portablestorage-2.1.0-beta.jar";
             "hash" = "sha512-F1jzWvJ/bme844mxmIio+/QsEIU15fgBOHu+2iKjWdkibUzebG+HtWq5ZYqBzQWMCEYdC12Ef6yMKhv0jgc4Ug==";
         };
+        _gjCYX9Ut = {
+            "id" = "gjCYX9Ut";
+            "file" = "portablestorage-2.3.6.jar";
+            "hash" = "sha512-bODoU8EwI72RuCfnHIJknj7J5DZzEXk/S1s9s7cNs1vSpJjUXbkE+0yNK1S6LZANm/yF56tTcOpBBOROqZmYLw==";
+        };
+        _sJHnAqcu = {
+            "id" = "sJHnAqcu";
+            "file" = "portablestorage-2.3.7-beta.jar";
+            "hash" = "sha512-MJDVk9Zwl9HCztWVpsIbkTHIt+3oStgoo1zzIbXz5o20UFT+qgiLIN3hkXi95i1wgY6dVOwUBRcASKcsz7uqXQ==";
+        };
     in {
         "bUlf9sfa" = _bUlf9sfa;
         "109FfzCR" = _109FfzCR;
@@ -458,6 +468,8 @@ let
         "j27v5WBE" = _j27v5WBE;
         "ihPp38Va" = _ihPp38Va;
         "cS9eyqTY" = _cS9eyqTY;
+        "gjCYX9Ut" = _gjCYX9Ut;
+        "sJHnAqcu" = _sJHnAqcu;
         "fabric-1.21" = _Nw5dl7nA;
         "fabric-1.21.1" = _8jOB9PIV;
         "fabric-1.20.1" = _cS9eyqTY;
@@ -465,7 +477,7 @@ let
         "fabric-26.1" = _YzsGZmEf;
         "fabric-26.1.1" = _ElTgvC0z;
         "fabric-26.2" = _ih5RPGi6;
-        "fabric-26.3" = _ihPp38Va;
+        "fabric-26.3" = _sJHnAqcu;
         "pkg-1.3.3" = _bUlf9sfa;
         "pkg-1.3.4" = _109FfzCR;
         "pkg-1.3.5" = _mLi1q1Fi;
@@ -529,7 +541,9 @@ let
         "pkg-2.3.0" = _YzsGZmEf;
         "pkg-2.3.5" = _ihPp38Va;
         "pkg-2.1.0-beta" = _cS9eyqTY;
-        "default" = _cS9eyqTY;
+        "pkg-2.3.6" = _gjCYX9Ut;
+        "pkg-2.3.7-beta" = _sJHnAqcu;
+        "default" = _sJHnAqcu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "portable-storage";

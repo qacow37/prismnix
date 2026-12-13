@@ -46,6 +46,11 @@ let
             "file" = "brainium-1.2.1.jar";
             "hash" = "sha512-05z/cc+snp9A2kdgUPMizejJoRoHSaVIZO2LS8ngsykXAfYj2uhc8vwrfMqUgZgc8/Ge4Zfk9eQfsQofmOs7Uw==";
         };
+        _GuKAkm2j = {
+            "id" = "GuKAkm2j";
+            "file" = "brainium-1.12.22-local.jar";
+            "hash" = "sha512-p3hfH6KLtd9v6SmYLTs9ib5TRpIYRCFOSZ/ylTW8wjDnxlXjz4ptyEZuMmoEdtGQ6mvlD1mEVDw/ECTrgnYHMg==";
+        };
     in {
         "TnZ6I73m" = _TnZ6I73m;
         "ej0WxTSZ" = _ej0WxTSZ;
@@ -56,7 +61,8 @@ let
         "hK7zDX10" = _hK7zDX10;
         "FmDvWIkh" = _FmDvWIkh;
         "1B1Exqfh" = _1B1Exqfh;
-        "forge-1.20.1" = _1B1Exqfh;
+        "GuKAkm2j" = _GuKAkm2j;
+        "forge-1.20.1" = _GuKAkm2j;
         "neoforge-1.21.1" = _BXpQ211T;
         "pkg-1.0.0" = _ej0WxTSZ;
         "pkg-2.0.0" = _lBS2jQII;
@@ -64,7 +70,8 @@ let
         "pkg-4.0" = _hK7zDX10;
         "pkg-5" = _FmDvWIkh;
         "pkg-6" = _1B1Exqfh;
-        "default" = _1B1Exqfh;
+        "pkg-7" = _GuKAkm2j;
+        "default" = _GuKAkm2j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "brainium";

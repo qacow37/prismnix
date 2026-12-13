@@ -51,6 +51,11 @@ let
             "file" = "SpaceworldMons-4.0.1-1.21.1.jar";
             "hash" = "sha512-TXy4vV46Ln0ygBrGyba4Bd1SJ2fZIKShmkX/NLiVWTBJfFMZvyhQOS6jQMj1RPJEPGhKkJvh5onLm6d/UvLC0Q==";
         };
+        _DNdxb0X8 = {
+            "id" = "DNdxb0X8";
+            "file" = "SpaceworldMons-4.1-1.21.1.jar";
+            "hash" = "sha512-Meu0H5N8DxgS5M/3BXiYX7ptdokmDLo3T4VQvxT++KlOmZkgtcKl6kWJiqoUbtpAzUDbem29joduyoG99Sjefg==";
+        };
     in {
         "Ub4Bzysy" = _Ub4Bzysy;
         "gwKzhTEp" = _gwKzhTEp;
@@ -62,11 +67,12 @@ let
         "DYleS4O9" = _DYleS4O9;
         "gCOEI4AF" = _gCOEI4AF;
         "O9X2iLM3" = _O9X2iLM3;
+        "DNdxb0X8" = _DNdxb0X8;
         "datapack-1.20.1" = _VarAZIaa;
         "datapack-1.21.1" = _DYleS4O9;
         "fabric-1.20.1" = _VarAZIaa;
-        "fabric-1.21.1" = _O9X2iLM3;
-        "neoforge-1.21.1" = _O9X2iLM3;
+        "fabric-1.21.1" = _DNdxb0X8;
+        "neoforge-1.21.1" = _DNdxb0X8;
         "pkg-0.0.1" = _Ub4Bzysy;
         "pkg-1.0" = _gwKzhTEp;
         "pkg-2.0a" = _lL9ocFC8;
@@ -76,7 +82,8 @@ let
         "pkg-3.1" = _DYleS4O9;
         "pkg-4.0" = _gCOEI4AF;
         "pkg-4.0.1" = _O9X2iLM3;
-        "default" = _O9X2iLM3;
+        "pkg-4.1" = _DNdxb0X8;
+        "default" = _DNdxb0X8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spaceworldmons-cobblemon";

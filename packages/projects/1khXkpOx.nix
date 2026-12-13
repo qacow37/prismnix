@@ -241,6 +241,11 @@ let
             "file" = "onelayer-0.7.4.jar";
             "hash" = "sha512-vIL3F2em6vePaiylusDCMMdgWnuvJbJuSl63C1VG8vbDL+EmxVpDlJzJ6PoWW4oX9znex1TpSAFhQkSwLH381A==";
         };
+        _nqBfhcJr = {
+            "id" = "nqBfhcJr";
+            "file" = "onelayer-0.7.4.jar";
+            "hash" = "sha512-7oyG9ra+4em1y/SEsqunWEV7OkNkV4mE23TfUtDGBUtbKdJQnIoAUUSQpEG8PUsWiqtTvxih8D9fefkm3eg2TQ==";
+        };
     in {
         "p0Hy3CyX" = _p0Hy3CyX;
         "HWahTG44" = _HWahTG44;
@@ -290,6 +295,7 @@ let
         "XUpJTLVl" = _XUpJTLVl;
         "A9cDVwGR" = _A9cDVwGR;
         "MLBLorCV" = _MLBLorCV;
+        "nqBfhcJr" = _nqBfhcJr;
         "neoforge-1.21.1" = _XUpJTLVl;
         "neoforge-1.21.11" = _bleAoWUj;
         "neoforge-1.21" = _XUpJTLVl;
@@ -298,6 +304,7 @@ let
         "neoforge-26.1.2" = _JBhQpvRG;
         "neoforge-26.2" = _S6S1GW88;
         "neoforge-26.3" = _MLBLorCV;
+        "neoforge-26.4" = _nqBfhcJr;
         "forge-1.20.1" = _DzOUYHA6;
         "forge-1.20" = _DzOUYHA6;
         "pkg-0.3.0" = _HWahTG44;
@@ -318,8 +325,8 @@ let
         "pkg-0.7.1" = _nFiwUCQQ;
         "pkg-0.6.1" = _XUpJTLVl;
         "pkg-0.7.3" = _A9cDVwGR;
-        "pkg-0.7.4" = _MLBLorCV;
-        "default" = _MLBLorCV;
+        "pkg-0.7.4" = _nqBfhcJr;
+        "default" = _nqBfhcJr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "onelayer";

@@ -931,6 +931,21 @@ let
             "file" = "SuperApple-3.3.8-26.3-NeoForge.jar";
             "hash" = "sha512-N8w5G5kfEXTYCuhyfxaut8i3g86UUpr+k0+f+AlGCFjfkUSvdMcQcU8+LuVUP/yJrT+44lz0/hGu4KIGPcrUmA==";
         };
+        _ug6Q7DiQ = {
+            "id" = "ug6Q7DiQ";
+            "file" = "SuperApple-3.3.8-26.4-Fabric.jar";
+            "hash" = "sha512-4IE+CoxXRbYfZHyJMlAPolpEUD/kwVCJ9+M8Wd9RxVkldMPROkNMm9mVPnclEu4/irSlbXCikxeLht2g/BxkRg==";
+        };
+        _CEoJjVrk = {
+            "id" = "CEoJjVrk";
+            "file" = "SuperApple-3.3.8-26.4-Forge.jar";
+            "hash" = "sha512-yQ4+VIWgernKjmOxWOQ3gC3oEyiDUL22hS6TEeVt7Et1n7TSVyVX9iWt0+lLzVtmG8JD5BkqjpFNfOZfJdHN3A==";
+        };
+        _WwU4F3BM = {
+            "id" = "WwU4F3BM";
+            "file" = "SuperApple-3.3.8-26.4-NeoForge.jar";
+            "hash" = "sha512-OH9oMUYTq7FrMeRJKZyXP10mbh4oZYyYx4b13pNeO2dFA9JksNwYs9SbXQD51NYCb06vvoju0YgXIm2x6pLThg==";
+        };
     in {
         "DrijXkjT" = _DrijXkjT;
         "sKOpt03w" = _sKOpt03w;
@@ -1118,6 +1133,9 @@ let
         "inGhsJRi" = _inGhsJRi;
         "sptsUY2A" = _sptsUY2A;
         "kZsjx40R" = _kZsjx40R;
+        "ug6Q7DiQ" = _ug6Q7DiQ;
+        "CEoJjVrk" = _CEoJjVrk;
+        "WwU4F3BM" = _WwU4F3BM;
         "fabric-1.19.3" = _aW9BcD0u;
         "fabric-23w03a" = _WMHafvGi;
         "fabric-23w04a" = _WMHafvGi;
@@ -1165,6 +1183,7 @@ let
         "fabric-26.1.2" = _cgW4Yver;
         "fabric-26.2" = _ps4f57NX;
         "fabric-26.3" = _inGhsJRi;
+        "fabric-26.4" = _ug6Q7DiQ;
         "forge-1.20.1" = _f6G19e65;
         "forge-1.19.4" = _67QdtaRt;
         "forge-1.20.2" = _WgVh3BRm;
@@ -1186,6 +1205,7 @@ let
         "forge-26.1.2" = _kjoLdOUe;
         "forge-26.2" = _KxaGtCNf;
         "forge-26.3" = _sptsUY2A;
+        "forge-26.4" = _CEoJjVrk;
         "neoforge-1.20.1" = _bTLjqRH0;
         "neoforge-1.21" = _NYxSTsjA;
         "neoforge-1.21.1" = _WfiordC3;
@@ -1205,6 +1225,7 @@ let
         "neoforge-26.1.2" = _PF8yJBVo;
         "neoforge-26.2" = _2Gj1Fqt1;
         "neoforge-26.3" = _kZsjx40R;
+        "neoforge-26.4" = _WwU4F3BM;
         "pkg-1.0.0-SNAPSHOT" = _DrijXkjT;
         "pkg-1.0.1-1.19.3-SNAPSHOT" = _sKOpt03w;
         "pkg-1.0.2-1.19.3" = _5hfcBpF6;
@@ -1390,7 +1411,10 @@ let
         "pkg-3.3.7-26.3-Fabric" = _inGhsJRi;
         "pkg-3.3.7-26.3-Forge" = _sptsUY2A;
         "pkg-3.3.8-26.3-NeoForge" = _kZsjx40R;
-        "default" = _kZsjx40R;
+        "pkg-3.3.8-26.4-Fabric" = _ug6Q7DiQ;
+        "pkg-3.3.8-26.4-Forge" = _CEoJjVrk;
+        "pkg-3.3.8-26.4-NeoForge" = _WwU4F3BM;
+        "default" = _WwU4F3BM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "super-apple";

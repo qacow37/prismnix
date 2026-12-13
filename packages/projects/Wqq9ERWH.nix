@@ -421,6 +421,11 @@ let
             "file" = "MinigamesMod-1.3.3+mc-26.3.jar";
             "hash" = "sha512-qOozUVKa0wmiZOr9ujQBFzbT1cPu1p9YJR7U4kyzMszRNEFJTOBdQHThuTDVty4TkMBIpgvbpPRVS+1LJzoIoA==";
         };
+        _cOv1EPXW = {
+            "id" = "cOv1EPXW";
+            "file" = "MinigamesMod-1.3.4+mc-26.4.jar";
+            "hash" = "sha512-4R08T1d5kfIgsfZEUFLAouCmezbPUH1gYSnwzZ69Ni79/xVH2licZZlmtXfrtFdOZGn+FsYbT2RAKTvkH7dEwQ==";
+        };
     in {
         "2xtZCqNC" = _2xtZCqNC;
         "kSVwHLzw" = _kSVwHLzw;
@@ -506,6 +511,7 @@ let
         "4VGoBx0N" = _4VGoBx0N;
         "R3VmOQ3r" = _R3VmOQ3r;
         "Zn5P7wUJ" = _Zn5P7wUJ;
+        "cOv1EPXW" = _cOv1EPXW;
         "fabric-1.21" = _oHVa5tAU;
         "fabric-1.21.1" = _oHVa5tAU;
         "fabric-1.21.2" = _hCCLg2c7;
@@ -523,6 +529,7 @@ let
         "fabric-26.1.2" = _4VGoBx0N;
         "fabric-26.2" = _R3VmOQ3r;
         "fabric-26.3" = _Zn5P7wUJ;
+        "fabric-26.4" = _cOv1EPXW;
         "pkg-1.0.0+mc-1.21" = _2xtZCqNC;
         "pkg-1.0.0+mc-1.21.2" = _kSVwHLzw;
         "pkg-1.0.0+mc-1.21.5" = _G1q8Coa6;
@@ -606,7 +613,8 @@ let
         "pkg-1.3.3+mc-26.1" = _4VGoBx0N;
         "pkg-1.3.3+mc-26.2" = _R3VmOQ3r;
         "pkg-1.3.3+mc-26.3" = _Zn5P7wUJ;
-        "default" = _Zn5P7wUJ;
+        "pkg-1.3.4+mc-26.4" = _cOv1EPXW;
+        "default" = _cOv1EPXW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minigamesmod";

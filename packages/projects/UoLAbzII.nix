@@ -111,6 +111,11 @@ let
             "file" = "Fresh Food.zip";
             "hash" = "sha512-9EnLbC7765gTBbRB5ttNfI+M9a6bue68LbyWN6lqouJOuL8U2fH9+wbrDJlvqomXDLKcvoCD8kNU74WO9ZWDAw==";
         };
+        _pAHPKNRe = {
+            "id" = "pAHPKNRe";
+            "file" = "Fresh Food.zip";
+            "hash" = "sha512-vTm8bgvlPIKQmdV+YLrwEwVJ9x+/umcjoK41RmftqVSktz0qu1kPNC3l47os96spHYGU3UiknL+nxpfMnyMIWw==";
+        };
     in {
         "KtdT9fuF" = _KtdT9fuF;
         "rTBjufX4" = _rTBjufX4;
@@ -134,23 +139,25 @@ let
         "zgUA58EZ" = _zgUA58EZ;
         "ZlpG0Sbo" = _ZlpG0Sbo;
         "ghfAWfn6" = _ghfAWfn6;
-        "minecraft-1.21.4" = _ghfAWfn6;
-        "minecraft-1.21.5" = _ghfAWfn6;
-        "minecraft-1.21.6" = _ghfAWfn6;
-        "minecraft-1.21.7" = _ghfAWfn6;
-        "minecraft-1.21.8" = _ghfAWfn6;
-        "minecraft-1.21.9" = _ghfAWfn6;
-        "minecraft-1.21.10" = _ghfAWfn6;
-        "minecraft-1.21.11" = _ghfAWfn6;
-        "minecraft-1.20.1" = _ghfAWfn6;
-        "minecraft-1.21" = _ghfAWfn6;
-        "minecraft-1.21.1" = _ghfAWfn6;
-        "minecraft-1.21.2" = _ghfAWfn6;
-        "minecraft-26.1" = _ghfAWfn6;
-        "minecraft-26.1.1" = _ghfAWfn6;
-        "minecraft-26.1.2" = _ghfAWfn6;
-        "minecraft-26.2" = _ghfAWfn6;
-        "minecraft-26.3" = _ghfAWfn6;
+        "pAHPKNRe" = _pAHPKNRe;
+        "minecraft-1.21.4" = _pAHPKNRe;
+        "minecraft-1.21.5" = _pAHPKNRe;
+        "minecraft-1.21.6" = _pAHPKNRe;
+        "minecraft-1.21.7" = _pAHPKNRe;
+        "minecraft-1.21.8" = _pAHPKNRe;
+        "minecraft-1.21.9" = _pAHPKNRe;
+        "minecraft-1.21.10" = _pAHPKNRe;
+        "minecraft-1.21.11" = _pAHPKNRe;
+        "minecraft-1.20.1" = _pAHPKNRe;
+        "minecraft-1.21" = _pAHPKNRe;
+        "minecraft-1.21.1" = _pAHPKNRe;
+        "minecraft-1.21.2" = _pAHPKNRe;
+        "minecraft-26.1" = _pAHPKNRe;
+        "minecraft-26.1.1" = _pAHPKNRe;
+        "minecraft-26.1.2" = _pAHPKNRe;
+        "minecraft-26.2" = _pAHPKNRe;
+        "minecraft-26.3" = _pAHPKNRe;
+        "minecraft-26.4" = _pAHPKNRe;
         "pkg-1.0" = _rTBjufX4;
         "pkg-1.1" = _MhXgBda0;
         "pkg-1.2" = _KxdCpXm4;
@@ -169,7 +176,8 @@ let
         "pkg-1.3.6" = _zgUA58EZ;
         "pkg-1.3.7" = _ZlpG0Sbo;
         "pkg-1.3.8" = _ghfAWfn6;
-        "default" = _ghfAWfn6;
+        "pkg-1.3.9" = _pAHPKNRe;
+        "default" = _pAHPKNRe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fresh-food";

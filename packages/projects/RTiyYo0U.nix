@@ -191,6 +191,16 @@ let
             "file" = "maid_restaurant-0.5.5-1.20.1.jar";
             "hash" = "sha512-50PNWvdTpqfLpnEKwFsWCNkqp7f/D3/FWXZkk5ybNsDVP1a3AE4hVxj5S93M3T1uRT/Q7C70W+6yUJ5qgYSGbA==";
         };
+        _y59EIwK8 = {
+            "id" = "y59EIwK8";
+            "file" = "maid_restaurant-0.5.6-1.21.1.jar";
+            "hash" = "sha512-QzeLb4UA+wgJWXoFvKj4CP9HGL+QFjQYmoZIaI36wT+4ZrNSj05CANL1N0Wdv7VKKXhXiRApHhJzW0nfqIx6Rg==";
+        };
+        _plbu9DTB = {
+            "id" = "plbu9DTB";
+            "file" = "maid_restaurant-0.5.6-1.20.1.jar";
+            "hash" = "sha512-HESRgHUM11tI3xsrmrzTLx7E9SfAg7Vj/1+bwgCY3cVg0D37frSV647GnLRih9D/Zy8ztA9n5Gt6Hv1d3YD5cA==";
+        };
     in {
         "Onqxmq8A" = _Onqxmq8A;
         "FpgiLYUi" = _FpgiLYUi;
@@ -230,8 +240,10 @@ let
         "pOs7erjC" = _pOs7erjC;
         "bCA36d5q" = _bCA36d5q;
         "KbXYeUch" = _KbXYeUch;
-        "neoforge-1.21.1" = _bCA36d5q;
-        "forge-1.20.1" = _KbXYeUch;
+        "y59EIwK8" = _y59EIwK8;
+        "plbu9DTB" = _plbu9DTB;
+        "neoforge-1.21.1" = _y59EIwK8;
+        "forge-1.20.1" = _plbu9DTB;
         "pkg-0.1.3" = _Onqxmq8A;
         "pkg-0.1.4" = _T7493pID;
         "pkg-0.1.5" = _qVUMH83G;
@@ -253,7 +265,8 @@ let
         "pkg-0.5.3" = _ulNB2vli;
         "pkg-0.5.4" = _pOs7erjC;
         "pkg-0.5.5" = _KbXYeUch;
-        "default" = _KbXYeUch;
+        "pkg-0.5.6" = _plbu9DTB;
+        "default" = _plbu9DTB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "maid-restaurant";

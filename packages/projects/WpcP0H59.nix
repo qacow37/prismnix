@@ -261,6 +261,16 @@ let
             "file" = "FireFly-forge-1.20.1-1.0.2-1.20.1-forge.jar";
             "hash" = "sha512-3/2pCAYt1tHeqls7A1yilVYlTRNATWPOs1K57Zmfq/0aFy6Nx+nsKI9x5+KAyiIsVHGw6I+9CP+l1VcTZdl6AQ==";
         };
+        _nBTns2uG = {
+            "id" = "nBTns2uG";
+            "file" = "firefly-fabric-26.3-1.0.7-26.3.jar";
+            "hash" = "sha512-B9HCnhdPp5CJPTWsZ+ScEm+1hdLqqnpPBr1trsGRjq2VM6IfMMgID6G7X6e00G+R+e+206f7pB4+ZfsG/w5Jkg==";
+        };
+        _AqSjrOoG = {
+            "id" = "AqSjrOoG";
+            "file" = "firefly-fabric-26.4-1.0.0-26.4.jar";
+            "hash" = "sha512-ldJImJXJxTPD3fayQbbdkhb6GqpEtRhRar8yvIuKF+MtAQkupAmutZp38YpSevwFyyf4AO/KRcES09pimAKlUA==";
+        };
     in {
         "uO3PY1WO" = _uO3PY1WO;
         "jyfTBvc7" = _jyfTBvc7;
@@ -314,6 +324,8 @@ let
         "5TTCiF2a" = _5TTCiF2a;
         "TDHY95Dc" = _TDHY95Dc;
         "p3Bi52z3" = _p3Bi52z3;
+        "nBTns2uG" = _nBTns2uG;
+        "AqSjrOoG" = _AqSjrOoG;
         "fabric-1.21" = _5TTCiF2a;
         "fabric-1.21.1" = _5TTCiF2a;
         "fabric-1.21.2" = _FWobaBSL;
@@ -330,7 +342,8 @@ let
         "fabric-26.1.1" = _USutMCcm;
         "fabric-26.1.2" = _USutMCcm;
         "fabric-26.2" = _bqpibZLy;
-        "fabric-26.3" = _WgGKrCa8;
+        "fabric-26.3" = _nBTns2uG;
+        "fabric-26.4" = _AqSjrOoG;
         "quilt-1.21" = _5TTCiF2a;
         "quilt-1.21.1" = _5TTCiF2a;
         "quilt-1.21.2" = _FWobaBSL;
@@ -347,7 +360,8 @@ let
         "quilt-26.1.1" = _USutMCcm;
         "quilt-26.1.2" = _USutMCcm;
         "quilt-26.2" = _bqpibZLy;
-        "quilt-26.3" = _WgGKrCa8;
+        "quilt-26.3" = _nBTns2uG;
+        "quilt-26.4" = _AqSjrOoG;
         "neoforge-26.3" = _Jiljm8Cp;
         "neoforge-26.2" = _qw1dvIUA;
         "neoforge-26.1" = _vnfkZ4gW;
@@ -396,7 +410,9 @@ let
         "pkg-1.0.2-1.21.1" = _5TTCiF2a;
         "pkg-1.0.2-1.21.1-neoforge" = _TDHY95Dc;
         "pkg-1.0.2-1.20.1-forge" = _p3Bi52z3;
-        "default" = _p3Bi52z3;
+        "pkg-1.0.7-26.3" = _nBTns2uG;
+        "pkg-1.0.0-26.4" = _AqSjrOoG;
+        "default" = _AqSjrOoG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-firefliesbff";

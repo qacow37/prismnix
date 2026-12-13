@@ -181,6 +181,16 @@ let
             "file" = "simplemodsync-fabric-26.3-1.4.2.jar";
             "hash" = "sha512-12CHEfr8KAR3GTsnx2s499jFHmSSKQwbnUK1vXRHDJOPTqtP6/iszjo9eOkdoX/pBU3/hbiKgSuY+pcnwBm7iQ==";
         };
+        _vZ2TKqU5 = {
+            "id" = "vZ2TKqU5";
+            "file" = "simplemodsync-fabric-26.4-1.4.2.jar";
+            "hash" = "sha512-azLt0SlLKg6gjnOnhZ4sbQ87gWmHgLhP7iXHjLBM8eRFihiDk98AhdRRGxwLZScVTPLEWAV51FuGfFyihurNOg==";
+        };
+        _LdqUHoxn = {
+            "id" = "LdqUHoxn";
+            "file" = "simplemodsync-neoforge-26.4-1.4.2.jar";
+            "hash" = "sha512-QBEjvOuzcaEpqVLhYZYCkJwiCSUzuGRTh26dYCJ4WBvOo7sjdD58HmmA6YMzpgJrDtssT+J1FtsEBhJcnaWrMA==";
+        };
     in {
         "zxF66RGP" = _zxF66RGP;
         "HA5fET0r" = _HA5fET0r;
@@ -218,6 +228,8 @@ let
         "RlrasNLp" = _RlrasNLp;
         "gmtbTXjf" = _gmtbTXjf;
         "1UTGY01T" = _1UTGY01T;
+        "vZ2TKqU5" = _vZ2TKqU5;
+        "LdqUHoxn" = _LdqUHoxn;
         "fabric-1.21.1" = _O3btK1lz;
         "fabric-1.21.2" = _Jr3lRo0z;
         "fabric-1.21.3" = _Jr3lRo0z;
@@ -234,6 +246,7 @@ let
         "fabric-26.1.2" = _IKL0XEVz;
         "fabric-26.2" = _RlrasNLp;
         "fabric-26.3" = _1UTGY01T;
+        "fabric-26.4" = _vZ2TKqU5;
         "quilt-1.21.1" = _G3dnjhj4;
         "quilt-1.21.2" = _Jr3lRo0z;
         "quilt-1.21.3" = _Jr3lRo0z;
@@ -262,6 +275,7 @@ let
         "neoforge-26.1.2" = _lS7sXAKT;
         "neoforge-26.2" = _66arnevr;
         "neoforge-26.3" = _gmtbTXjf;
+        "neoforge-26.4" = _LdqUHoxn;
         "pkg-1.0.0" = _zxF66RGP;
         "pkg-1.1.0" = _HA5fET0r;
         "pkg-1.1.1" = _xU6C4Nvw;
@@ -271,8 +285,8 @@ let
         "pkg-1.3.1" = _dZqnjN4u;
         "pkg-1.4.0" = _ZmxsRL1r;
         "pkg-1.4.1" = _IrUljfYn;
-        "pkg-1.4.2" = _1UTGY01T;
-        "default" = _1UTGY01T;
+        "pkg-1.4.2" = _LdqUHoxn;
+        "default" = _LdqUHoxn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-mod-sync";

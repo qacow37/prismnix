@@ -186,6 +186,16 @@ let
             "file" = "KotlinMCUI-backend-1.0.0-alpha.19+fabric+26.1.2.jar";
             "hash" = "sha512-jSQnDJeN9YRAa7NIKNvqzQ2EE8WUrqQLJ3Bj7RZtOc5bYtr3E5jg2F3Nd4BpANoaXaRAsdDDUt1no6vdm/oS+A==";
         };
+        _hjx71GoT = {
+            "id" = "hjx71GoT";
+            "file" = "KotlinMCUI-backend-1.0.0-alpha.20+fabric+1.20.1.jar";
+            "hash" = "sha512-4DAvItpI0O0DuUF7sgw3RJBZZ6DX1olmEo/WcD0x42q/CjMijE/wcBk0byCJ6s3ynYUE5arTNVSbrFzk3UY1Og==";
+        };
+        _EPVyP3Bd = {
+            "id" = "EPVyP3Bd";
+            "file" = "KotlinMCUI-backend-1.0.0-alpha.21+fabric+1.20.1.jar";
+            "hash" = "sha512-8JeEuNbSdfHGpIFs2iGm1DdfDe8+BjT7I63quesA6MsmOFi7/5FTRIP+QR/b3/xaIMJZgvI/EG/z6E58rMyTDg==";
+        };
     in {
         "djrHpSVW" = _djrHpSVW;
         "8smQbsLP" = _8smQbsLP;
@@ -224,7 +234,9 @@ let
         "eGw2R7Ff" = _eGw2R7Ff;
         "OMnNLoCs" = _OMnNLoCs;
         "8mwthHJu" = _8mwthHJu;
-        "fabric-1.20.1" = _Z1KnFdL2;
+        "hjx71GoT" = _hjx71GoT;
+        "EPVyP3Bd" = _EPVyP3Bd;
+        "fabric-1.20.1" = _EPVyP3Bd;
         "fabric-26.1" = _g7SXCeIS;
         "fabric-26.2" = _IgkgxLfu;
         "fabric-1.21.1" = _faZNI7M5;
@@ -267,7 +279,9 @@ let
         "pkg-1.0.0-alpha.18+forge++kff+1.20.1" = _eGw2R7Ff;
         "pkg-1.0.0-alpha.18+forge++klf+1.20.1" = _OMnNLoCs;
         "pkg-1.0.0-alpha.19+fabric+26.1.2" = _8mwthHJu;
-        "default" = _8mwthHJu;
+        "pkg-1.0.0-alpha.20+fabric+1.20.1" = _hjx71GoT;
+        "pkg-1.0.0-alpha.21+fabric+1.20.1" = _EPVyP3Bd;
+        "default" = _EPVyP3Bd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kotlinmcui-backend";

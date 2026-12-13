@@ -481,6 +481,11 @@ let
             "file" = "DayCount-1.6.3-NeoForge-mc26.4.jar";
             "hash" = "sha512-E7FMBO0R9IYCdVG2SKVhQxeCH8VhJrK/LSPqCrHYnnLn7mzTeiyF2HP/XhntrAjE8qzEC0/M7OQbMY8cN3XfEw==";
         };
+        _QhFydkru = {
+            "id" = "QhFydkru";
+            "file" = "DayCount-1.6.2-Forge-mc26.4.jar";
+            "hash" = "sha512-nA8CacqHcnlA1x7g+gklA/T/OW/iZmh/CdW8w5HBMIqPM8HnGOgKxIYmysYLVlhxsn/wZmVXs6G6kWK0i65zdA==";
+        };
     in {
         "VJ5roQDG" = _VJ5roQDG;
         "9rgoN5ar" = _9rgoN5ar;
@@ -578,6 +583,7 @@ let
         "QyI4NXba" = _QyI4NXba;
         "HbSWn1hs" = _HbSWn1hs;
         "7D6xcO6b" = _7D6xcO6b;
+        "QhFydkru" = _QhFydkru;
         "forge-1.20.1" = _UAshYc2D;
         "forge-1.20" = _UAshYc2D;
         "forge-1.20.2" = _UAshYc2D;
@@ -606,6 +612,7 @@ let
         "forge-26.1.2" = _PbsRXCXZ;
         "forge-26.2" = _PbsRXCXZ;
         "forge-26.3" = _IX6c5eQZ;
+        "forge-26.4" = _QhFydkru;
         "neoforge-1.21" = _QyI4NXba;
         "neoforge-1.21.1" = _QyI4NXba;
         "neoforge-1.21.2" = _QyI4NXba;
@@ -750,7 +757,8 @@ let
         "pkg-1.6.2-NeoForge-mc1.21" = _QyI4NXba;
         "pkg-1.6.2-NeoForge-mc26.4" = _HbSWn1hs;
         "pkg-1.6.3-NeoForge-mc26.4" = _7D6xcO6b;
-        "default" = _7D6xcO6b;
+        "pkg-1.6.2-Forge-mc26.4" = _QhFydkru;
+        "default" = _QhFydkru;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "daycount";

@@ -346,6 +346,36 @@ let
             "file" = "squatgrow-fabric-26.1.2.2.jar";
             "hash" = "sha512-N3pFxOnCqZh+x6cJQXXAql+vc9Xs70vtr9M4gqUluohJwHC7TeEjGxybpRYEMLWuwC7rCgmuE/p4qA4GaQwVWA==";
         };
+        _iQEodtdy = {
+            "id" = "iQEodtdy";
+            "file" = "squatgrow-fabric-26.2.0.2.jar";
+            "hash" = "sha512-HZs/p/mVuFzZX/x5UJRaDSIsQ8bmBlwuwXAjXGzsI2KbK2L6DuU9kI7vZc9ITLneyUxq1EORxmZugyobk4rOIg==";
+        };
+        _mxgQXYFn = {
+            "id" = "mxgQXYFn";
+            "file" = "squatgrow-neoforge-26.2.0.2.jar";
+            "hash" = "sha512-j5zyLrm44mDm/ZMSYwX9IV9DQWrLfd7pmABdXoqn1By1MT7zWXNE5KvAptbISzGh8gV/UQNcLksECvFIuQ6cXg==";
+        };
+        _BunrwD1Q = {
+            "id" = "BunrwD1Q";
+            "file" = "squatgrow-fabric-26.3.0.1.jar";
+            "hash" = "sha512-wocHZEMEY+Vi3yX6VogQtJrXOYGKhRMXregMmOXLc0xf+wMsgaB9JAPDUV+bjZEcQ8OkPq6riBVpMy2MxU3ATg==";
+        };
+        _MZbHROIr = {
+            "id" = "MZbHROIr";
+            "file" = "squatgrow-neoforge-26.3.0.1.jar";
+            "hash" = "sha512-2S25xgOfmVNHZ1nhZJpSdmFaaEhK4IZnQPxsCSJG3siKnO2ujb4kSgIKzjhY0eGVmHMlKrV4kd+vfEd7mE4A0g==";
+        };
+        _EoRmGQcZ = {
+            "id" = "EoRmGQcZ";
+            "file" = "squatgrow-neoforge-26.4.0.1.jar";
+            "hash" = "sha512-B3HpYZBRWwjz3Bg5cCsF6a5cw3RzjvCbcqTqPwpxpisp/i56tk6RHatnRjvzkHtIGda1/SRHxzDVb3U8LK5ZAA==";
+        };
+        _AjsanQ9P = {
+            "id" = "AjsanQ9P";
+            "file" = "squatgrow-fabric-26.4.0.1.jar";
+            "hash" = "sha512-L+y08Y71u6sMqZeEt4I4XMKGJzvCWhteAsm0lJIcnqzBXZv1mnVDSsAQw4zqqeH7Vctf+AP1nombcCtV7UCxRw==";
+        };
     in {
         "oFcyZdd6" = _oFcyZdd6;
         "vFg9CqA2" = _vFg9CqA2;
@@ -416,6 +446,12 @@ let
         "NZp6wTbs" = _NZp6wTbs;
         "Ud7l2LCu" = _Ud7l2LCu;
         "YHBdo1RX" = _YHBdo1RX;
+        "iQEodtdy" = _iQEodtdy;
+        "mxgQXYFn" = _mxgQXYFn;
+        "BunrwD1Q" = _BunrwD1Q;
+        "MZbHROIr" = _MZbHROIr;
+        "EoRmGQcZ" = _EoRmGQcZ;
+        "AjsanQ9P" = _AjsanQ9P;
         "fabric-1.20.1" = _v3NqAdaq;
         "fabric-1.19.2" = _jkQfuYwb;
         "fabric-1.20.4" = _GsCEP5af;
@@ -433,7 +469,9 @@ let
         "fabric-26.1" = _YHBdo1RX;
         "fabric-26.1.1" = _YHBdo1RX;
         "fabric-26.1.2" = _YHBdo1RX;
-        "fabric-26.2" = _Gvh2Efqb;
+        "fabric-26.2" = _iQEodtdy;
+        "fabric-26.3" = _BunrwD1Q;
+        "fabric-26.4" = _AjsanQ9P;
         "forge-1.20.1" = _GqQjv0rk;
         "forge-1.19.2" = _vQNaTxlP;
         "forge-1.20.4" = _bBklvq5E;
@@ -453,7 +491,9 @@ let
         "neoforge-26.1" = _Ud7l2LCu;
         "neoforge-26.1.1" = _Ud7l2LCu;
         "neoforge-26.1.2" = _Ud7l2LCu;
-        "neoforge-26.2" = _dpM0UKcP;
+        "neoforge-26.2" = _mxgQXYFn;
+        "neoforge-26.3" = _MZbHROIr;
+        "neoforge-26.4" = _EoRmGQcZ;
         "pkg-5.0.1" = _vFg9CqA2;
         "pkg-5.0.2" = _qh0N7GaQ;
         "pkg-5.0.3" = _S9C8dWXq;
@@ -486,7 +526,10 @@ let
         "pkg-26.2.0.1" = _dpM0UKcP;
         "pkg-21.1.4" = _NZp6wTbs;
         "pkg-26.1.2.2" = _YHBdo1RX;
-        "default" = _YHBdo1RX;
+        "pkg-26.2.0.2" = _mxgQXYFn;
+        "pkg-26.3.0.1" = _MZbHROIr;
+        "pkg-26.4.0.1" = _AjsanQ9P;
+        "default" = _AjsanQ9P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "squat-grow";

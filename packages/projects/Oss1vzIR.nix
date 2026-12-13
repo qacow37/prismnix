@@ -126,6 +126,11 @@ let
             "file" = "[26.4-Snapshot-5]InfinityFullBright-1.0.jar";
             "hash" = "sha512-f9MmKIYXU0uh9xWGhvFcUvxPYIA2J5EzgiykEpUwas3CiRxGbfFv6FH5MXiTHIWcw9Y7XrdFWVVfCJlkdRkVwQ==";
         };
+        _2auLzdJV = {
+            "id" = "2auLzdJV";
+            "file" = "InfinityFullBright-1.0.jar";
+            "hash" = "sha512-UBKOD/67lYwoLDBkosmPdmVBMEhRDrwmVwfJRpQQMa1vNbEH0eE2o9C9yZaeTkFwvaphxjinYyze2IN2rTKseA==";
+        };
     in {
         "qQHBvxoa" = _qQHBvxoa;
         "rzknp253" = _rzknp253;
@@ -152,6 +157,7 @@ let
         "1BKKqyIz" = _1BKKqyIz;
         "QhkgtsUn" = _QhkgtsUn;
         "GK1aY382" = _GK1aY382;
+        "2auLzdJV" = _2auLzdJV;
         "fabric-1.20.1" = _qQHBvxoa;
         "fabric-1.21.11" = _rzknp253;
         "fabric-1.21.10" = _BVYRRp7V;
@@ -175,6 +181,7 @@ let
         "fabric-26.1.2" = _7YaUJZNe;
         "fabric-26.3" = _QhkgtsUn;
         "fabric-26.4-snapshot-5" = _GK1aY382;
+        "fabric-26.4" = _2auLzdJV;
         "forge-1.20.1" = _8bmHYocy;
         "forge-1.20.2" = _8bmHYocy;
         "forge-1.20.3" = _8bmHYocy;
@@ -193,8 +200,8 @@ let
         "neoforge-26.1.2" = _BO5A8kGg;
         "neoforge-26.1" = _Tyjl6dsI;
         "neoforge-26.1.1" = _1BKKqyIz;
-        "pkg-1.0" = _GK1aY382;
-        "default" = _GK1aY382;
+        "pkg-1.0" = _2auLzdJV;
+        "default" = _2auLzdJV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "infinity-full-bright";

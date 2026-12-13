@@ -321,6 +321,21 @@ let
             "file" = "Vanitas_97.1_1.4.zip";
             "hash" = "sha512-LnrWrUQyEY4Iq2sHR5arAseuwJaQky8tIX7yeOe3Ogu0zf8bQnJm1wC6zsKxEDEGBXDM1Mab1t7x0W3nFuP2PA==";
         };
+        _125j1RrN = {
+            "id" = "125j1RrN";
+            "file" = "Vanitas_88.0_1.5.zip";
+            "hash" = "sha512-KBiWzmxxD/0ZlwUxKyPTelpHuFQLsE2PULbfCnVFZqT/qymtwGqZg8vQQY18g4IXIlZnarTK1BIRWXcLCmOa8g==";
+        };
+        _UsVLwE40 = {
+            "id" = "UsVLwE40";
+            "file" = "Vanitas_97.1_1.5.zip";
+            "hash" = "sha512-cpC8uVRJa1guGUDHLEt1sYuQLdAsMDPMf0+H/7ZYflp511iYDdyxaFZFCNZGc2fd95h7M8DxJq/cjRsjdSYiug==";
+        };
+        _nDfOVqMl = {
+            "id" = "nDfOVqMl";
+            "file" = "Vanitas_104.0_1.5.zip";
+            "hash" = "sha512-PHupUJdqN/swYUIpN/OcnSKCzle7j66vtKebVcNUf/dSweNwiNBDFAAKmqBEENYaHRp68JrJdA4I/hcQIIHquA==";
+        };
     in {
         "i2Ub6R1a" = _i2Ub6R1a;
         "VBD9gSXh" = _VBD9gSXh;
@@ -386,6 +401,9 @@ let
         "JvmxIxHS" = _JvmxIxHS;
         "MbmOtXD7" = _MbmOtXD7;
         "Oj8eEnd8" = _Oj8eEnd8;
+        "125j1RrN" = _125j1RrN;
+        "UsVLwE40" = _UsVLwE40;
+        "nDfOVqMl" = _nDfOVqMl;
         "minecraft-1.6.1" = _tv6iZzqh;
         "minecraft-1.6.2" = _tv6iZzqh;
         "minecraft-1.6.4" = _tv6iZzqh;
@@ -441,8 +459,9 @@ let
         "minecraft-26.1" = _JvmxIxHS;
         "minecraft-26.1.1" = _JvmxIxHS;
         "minecraft-26.1.2" = _JvmxIxHS;
-        "minecraft-26.2" = _MbmOtXD7;
-        "minecraft-26.3" = _Oj8eEnd8;
+        "minecraft-26.2" = _125j1RrN;
+        "minecraft-26.3" = _UsVLwE40;
+        "minecraft-26.4" = _nDfOVqMl;
         "pkg-0.1" = _rmZycRqZ;
         "pkg-0.2" = _ZyiaxJfx;
         "pkg-0.2.1" = _IBpgU5C7;
@@ -452,7 +471,8 @@ let
         "pkg-1.2" = _AxEOLMM2;
         "pkg-1.3" = _WCPqxZAn;
         "pkg-1.4" = _Oj8eEnd8;
-        "default" = _Oj8eEnd8;
+        "pkg-1.5" = _nDfOVqMl;
+        "default" = _nDfOVqMl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanitas";

@@ -481,6 +481,26 @@ let
             "file" = "jecharacters-26.1.2-neoforge-4.6.9.jar";
             "hash" = "sha512-+DMgbTNOBSzesFumciTRW6KA0+3BP5i5fg0D3RoWHTijtP/SlPBM1GMJq3n92wSMJPx46RRGy/cF4j4bbbJH0g==";
         };
+        _8HAePFp2 = {
+            "id" = "8HAePFp2";
+            "file" = "jecharacters-1.21.1-fabric-5.0.0.jar";
+            "hash" = "sha512-p+WCfr7BSeAEkDm2gjGaK2zKxThEkyvbjYRB5usQfgeJ4hmmtLBLe/08BQw+KgkNsVtdnjp+o1opMAA3ab/LwA==";
+        };
+        _o2H7iu8M = {
+            "id" = "o2H7iu8M";
+            "file" = "jecharacters-1.21.1-neoforge-5.0.0.jar";
+            "hash" = "sha512-TNR5lEFo0Y2ytbmnbCrh8eGutkFyAV3L0oq//idkrw+g0SJww+c1oGgybwEFt8cWOaZxPE0+2/V4aOGCGJmUfw==";
+        };
+        _uRGUPEfb = {
+            "id" = "uRGUPEfb";
+            "file" = "jecharacters-1.21.1-neoforge-5.0.1.jar";
+            "hash" = "sha512-1upJANy9bzNkoLNeXQHy7nWtvdd1fQYFHlCUdMNEI64KHAzRt5RwakypaizFhxFTB33qjAFanOwyaAaGfev2wA==";
+        };
+        _gfP5Uf2K = {
+            "id" = "gfP5Uf2K";
+            "file" = "jecharacters-1.21.1-fabric-5.0.1.jar";
+            "hash" = "sha512-6CeHFBZmLVwn5hajz2HmnBM99rFX4oIXZi9PpVqaKInUphVcxj+pI56zaRwq+gjjPXgVOmuBhDxNTWWKvqgaiw==";
+        };
     in {
         "UeqdZ0zC" = _UeqdZ0zC;
         "o6aLisEm" = _o6aLisEm;
@@ -578,25 +598,29 @@ let
         "u7l1Jo9g" = _u7l1Jo9g;
         "fTpybBSu" = _fTpybBSu;
         "ozrs9zqT" = _ozrs9zqT;
+        "8HAePFp2" = _8HAePFp2;
+        "o2H7iu8M" = _o2H7iu8M;
+        "uRGUPEfb" = _uRGUPEfb;
+        "gfP5Uf2K" = _gfP5Uf2K;
         "fabric-1.20" = _TFUj4JAg;
         "fabric-1.20.1" = _6DwOKSTi;
         "fabric-1.20.2" = _TFUj4JAg;
         "fabric-1.21" = _TFUj4JAg;
-        "fabric-1.21.1" = _FSmEjYyr;
+        "fabric-1.21.1" = _gfP5Uf2K;
         "fabric-1.19.2" = _VF5oTtx5;
-        "fabric-1.21.4" = _FSmEjYyr;
-        "fabric-1.21.5" = _FSmEjYyr;
+        "fabric-1.21.4" = _gfP5Uf2K;
+        "fabric-1.21.5" = _gfP5Uf2K;
         "fabric-1.21.9" = _XmytGEik;
         "fabric-1.21.10" = _XmytGEik;
         "fabric-1.21.11" = _XmytGEik;
-        "fabric-1.21.6" = _FSmEjYyr;
-        "fabric-1.21.7" = _FSmEjYyr;
-        "fabric-1.21.8" = _FSmEjYyr;
+        "fabric-1.21.6" = _gfP5Uf2K;
+        "fabric-1.21.7" = _gfP5Uf2K;
+        "fabric-1.21.8" = _gfP5Uf2K;
         "fabric-26.1" = _fTpybBSu;
         "fabric-26.1.1" = _fTpybBSu;
         "fabric-26.1.2" = _fTpybBSu;
-        "fabric-1.21.2" = _FSmEjYyr;
-        "fabric-1.21.3" = _FSmEjYyr;
+        "fabric-1.21.2" = _gfP5Uf2K;
+        "fabric-1.21.3" = _gfP5Uf2K;
         "fabric-1.16.5" = _hGLOTVOj;
         "fabric-1.17" = _TFUj4JAg;
         "fabric-1.17.1" = _TFUj4JAg;
@@ -620,20 +644,20 @@ let
         "forge-1.12" = _VaZcd0s3;
         "forge-1.12.1" = _VaZcd0s3;
         "neoforge-1.21" = _3nbWpWyl;
-        "neoforge-1.21.1" = _iNnJuUnx;
-        "neoforge-1.21.4" = _iNnJuUnx;
-        "neoforge-1.21.5" = _iNnJuUnx;
-        "neoforge-1.21.6" = _iNnJuUnx;
-        "neoforge-1.21.7" = _iNnJuUnx;
-        "neoforge-1.21.8" = _iNnJuUnx;
+        "neoforge-1.21.1" = _uRGUPEfb;
+        "neoforge-1.21.4" = _uRGUPEfb;
+        "neoforge-1.21.5" = _uRGUPEfb;
+        "neoforge-1.21.6" = _uRGUPEfb;
+        "neoforge-1.21.7" = _uRGUPEfb;
+        "neoforge-1.21.8" = _uRGUPEfb;
         "neoforge-1.21.9" = _u7l1Jo9g;
         "neoforge-1.21.10" = _u7l1Jo9g;
         "neoforge-1.21.11" = _ozrs9zqT;
         "neoforge-26.1" = _ozrs9zqT;
         "neoforge-26.1.1" = _ozrs9zqT;
         "neoforge-26.1.2" = _ozrs9zqT;
-        "neoforge-1.21.2" = _iNnJuUnx;
-        "neoforge-1.21.3" = _iNnJuUnx;
+        "neoforge-1.21.2" = _uRGUPEfb;
+        "neoforge-1.21.3" = _uRGUPEfb;
         "neoforge-26.2" = _ozrs9zqT;
         "neoforge-26.3" = _ozrs9zqT;
         "pkg-4.5.4" = _o6aLisEm;
@@ -666,7 +690,9 @@ let
         "pkg-3.7.4" = _VaZcd0s3;
         "pkg-4.6.12" = _pdLyf9hN;
         "pkg-4.5.30" = _iNnJuUnx;
-        "default" = _ozrs9zqT;
+        "pkg-5.0.0" = _o2H7iu8M;
+        "pkg-5.0.1" = _gfP5Uf2K;
+        "default" = _gfP5Uf2K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "justenoughcharacters";

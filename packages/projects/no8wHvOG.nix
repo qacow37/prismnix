@@ -206,6 +206,11 @@ let
             "file" = "OreBerries-Replanted-26.3-0.13.0.jar";
             "hash" = "sha512-pv7iQWqSHoU494eRZGvdtU1L3EOXPfIvbgIHRB8RuKpoZpXJfkL660X0RzwQvOBB4SfQz4z1j7YaIJblAwiPGQ==";
         };
+        _J7Tg9wmj = {
+            "id" = "J7Tg9wmj";
+            "file" = "OreBerries-Replanted-1.21.1-0.9.8.jar";
+            "hash" = "sha512-rviD0TJslKdvhmcLNdXV5ZTq4unMnTwdTnDpjEYMmds8Xga/Ls+vdEAL482l+j7Bc62WrsbWryPOQU/ZkjGW4w==";
+        };
     in {
         "9guY9YLx" = _9guY9YLx;
         "VRzLDOab" = _VRzLDOab;
@@ -248,6 +253,7 @@ let
         "tmYlVzWe" = _tmYlVzWe;
         "xdLessdB" = _xdLessdB;
         "KyqgvoEg" = _KyqgvoEg;
+        "J7Tg9wmj" = _J7Tg9wmj;
         "forge-1.16.5" = _9guY9YLx;
         "forge-1.17.1" = _VRzLDOab;
         "forge-1.18.2" = _1P03mBnW;
@@ -260,7 +266,7 @@ let
         "neoforge-1.20.4" = _hHiJz9Zx;
         "neoforge-1.20.6" = _34kmsePv;
         "neoforge-1.21" = _9Nrw0GzC;
-        "neoforge-1.21.1" = _zDdYPxys;
+        "neoforge-1.21.1" = _J7Tg9wmj;
         "neoforge-1.21.4" = _UvDOnM5W;
         "neoforge-1.21.5" = _GoWwj8jD;
         "neoforge-1.21.8" = _w0bApaiO;
@@ -307,7 +313,8 @@ let
         "pkg-0.12.0" = _tmYlVzWe;
         "pkg-0.12.1" = _xdLessdB;
         "pkg-0.13.0" = _KyqgvoEg;
-        "default" = _KyqgvoEg;
+        "pkg-0.9.8" = _J7Tg9wmj;
+        "default" = _J7Tg9wmj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oreberries-replanted";

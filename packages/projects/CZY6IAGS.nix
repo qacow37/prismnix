@@ -146,6 +146,21 @@ let
             "file" = "xercafood-neoforge-26.1.2-1.0.1.jar";
             "hash" = "sha512-+d6TF0RYyEMkY4P2Rwj8Y+fxvPelrpgf24BBVNHJJIaOz7tkysPHXgpqpz65oQtUuLhvIEelSSAE//ymEVL4iw==";
         };
+        _jgfQ3x99 = {
+            "id" = "jgfQ3x99";
+            "file" = "xercafood-neoforge-1.21.1-1.0.3.jar";
+            "hash" = "sha512-7omdXlQJOakbjnQUEb/rdIMAghxqGxZt/L+H2nxHnrZWxbiuEyWpat2u//sywokpu+ilrbadFJXzeRuYSUbvDw==";
+        };
+        _2TR3Rcah = {
+            "id" = "2TR3Rcah";
+            "file" = "xercafood-neoforge-26.1.2-1.0.2.jar";
+            "hash" = "sha512-lyANkzxd74qryJTXRSu8JpDcNTW+S1FhDfIKiwkZiBGPhatl4nTXNICQNqd3DGYohnU5JNyt2Too3lSzP93Bcw==";
+        };
+        _6wG6mUqT = {
+            "id" = "6wG6mUqT";
+            "file" = "xercafood-26.3-1.0.0.jar";
+            "hash" = "sha512-ekvfCq1od56k1yE8H95fvMjGmNxUfWHd18pLxTRIEAh0pLAgk5duURTQoCoh7voLkPcG+cBobN3IBv/NJncbpw==";
+        };
     in {
         "Nf2lcVjn" = _Nf2lcVjn;
         "dn0nP9eH" = _dn0nP9eH;
@@ -176,6 +191,9 @@ let
         "vuRDRpO5" = _vuRDRpO5;
         "8E41OiYp" = _8E41OiYp;
         "Psq6JI1F" = _Psq6JI1F;
+        "jgfQ3x99" = _jgfQ3x99;
+        "2TR3Rcah" = _2TR3Rcah;
+        "6wG6mUqT" = _6wG6mUqT;
         "fabric-1.21.1" = _oJIP2TCL;
         "fabric-1.21.3" = _gZdYu0vt;
         "fabric-1.21.4" = _BKX3EzLJ;
@@ -185,8 +203,9 @@ let
         "fabric-1.21.11" = _GlgTgk6e;
         "fabric-26.1.2" = _vuRDRpO5;
         "fabric-26.2" = _8E41OiYp;
-        "neoforge-26.1.2" = _Psq6JI1F;
-        "neoforge-1.21.1" = _e0FFqmVT;
+        "fabric-26.3" = _6wG6mUqT;
+        "neoforge-26.1.2" = _2TR3Rcah;
+        "neoforge-1.21.1" = _jgfQ3x99;
         "pkg-1.21.1-1.0.0" = _Nf2lcVjn;
         "pkg-1.21.3-1.0.0" = _dn0nP9eH;
         "pkg-1.21.4-1.0.0" = _dkqIIHpU;
@@ -204,7 +223,7 @@ let
         "pkg-26.1.2-1.0.1" = _Psq6JI1F;
         "pkg-26.2-1.0.1" = _2YS4YILL;
         "pkg-26.2-1.0.2" = _ariH2ehN;
-        "pkg-26.1.2-1.0.2" = _UFuduJsV;
+        "pkg-26.1.2-1.0.2" = _2TR3Rcah;
         "pkg-1.21.11-1.0.2" = _E46T4vdZ;
         "pkg-1.21.10-1.0.2" = _1cQGKObL;
         "pkg-26.1.2-1.0.0" = _lC2I00HZ;
@@ -214,7 +233,9 @@ let
         "pkg-1.21.11-1.0.3" = _GlgTgk6e;
         "pkg-26.1.2-1.0.3" = _vuRDRpO5;
         "pkg-26.2-1.0.3" = _8E41OiYp;
-        "default" = _Psq6JI1F;
+        "pkg-1.21.1-1.0.3" = _jgfQ3x99;
+        "pkg-26.3-1.0.0" = _6wG6mUqT;
+        "default" = _6wG6mUqT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xercas-kitchen";

@@ -331,6 +331,16 @@ let
             "file" = "middle_key_ping-neoforge-1.21.1-2.0.0+build.83.jar";
             "hash" = "sha512-hMuuVIyCBvoX87pCwpnUriLHHQce8F9HAqyigyxjBn3ENrvcYHqAmXZo7K2GXgiyjg0JWrkUtVro7msAcf0FUA==";
         };
+        _SHasaVZQ = {
+            "id" = "SHasaVZQ";
+            "file" = "middle_key_ping-neoforge-26.4-2.0.0+build.84.jar";
+            "hash" = "sha512-INI99eCKhnpN5ojfcrIt1PxQIxort4+RgL2ZQjCSPNZV5y/FX0XH82BVRz45hHMAtHwpWlamcILbBgU3HbAhug==";
+        };
+        _HH121nCM = {
+            "id" = "HH121nCM";
+            "file" = "middle_key_ping-neoforge-26.4-2.0.0+build.85.jar";
+            "hash" = "sha512-n4A7JzqyZ5+fQhLExiGOdEBTJ7TMXNxtzVSQTzVgM5eD3RJ4lun9pWzgkWiiGaQh6Svci6SQ1C9CIYGzvPtQ2A==";
+        };
     in {
         "Noll45JJ" = _Noll45JJ;
         "LWItV5sF" = _LWItV5sF;
@@ -398,6 +408,8 @@ let
         "J7NrYuRz" = _J7NrYuRz;
         "t204jqzb" = _t204jqzb;
         "yo373aOb" = _yo373aOb;
+        "SHasaVZQ" = _SHasaVZQ;
+        "HH121nCM" = _HH121nCM;
         "neoforge-1.21.1" = _yo373aOb;
         "neoforge-1.21.8" = _J7NrYuRz;
         "neoforge-1.21.3" = _JfJpj9EO;
@@ -412,6 +424,7 @@ let
         "neoforge-26.1.2" = _t204jqzb;
         "neoforge-26.2" = _cD0oZeN2;
         "neoforge-26.3" = _VfeN7ynz;
+        "neoforge-26.4" = _HH121nCM;
         "pkg-1.0.0+build.6" = _Noll45JJ;
         "pkg-1.0.0+build.7" = _LWItV5sF;
         "pkg-1.0.0+build.8" = _tTddCZPy;
@@ -478,7 +491,9 @@ let
         "pkg-2.0.0+build.81" = _J7NrYuRz;
         "pkg-2.0.0+build.82" = _t204jqzb;
         "pkg-2.0.0+build.83" = _yo373aOb;
-        "default" = _yo373aOb;
+        "pkg-2.0.0+build.84" = _SHasaVZQ;
+        "pkg-2.0.0+build.85" = _HH121nCM;
+        "default" = _HH121nCM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "middle-key-ping";

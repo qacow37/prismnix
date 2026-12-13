@@ -121,6 +121,16 @@ let
             "file" = "ping-display-fabric-2.0.0.jar";
             "hash" = "sha512-VtN+OC8DSNqwS3yQJ+Paag4MfIaY7aN/W31DOypWHOzsWO0ceSdme6pQn6rwbu6Ah2HS2Q+sYlaFqTKbl9S6Kg==";
         };
+        _XgJvmmxU = {
+            "id" = "XgJvmmxU";
+            "file" = "ping-display-neoforge-3.0.0.jar";
+            "hash" = "sha512-tQ6XUGxQKKCO/S3XED3a2Qgwd6gla4yve1ZaqCDDRYJ3RPZhGUesidGx7e/pKJeFF+6Nw51G+ECiwRkzLY9XHg==";
+        };
+        _Afc5hSb2 = {
+            "id" = "Afc5hSb2";
+            "file" = "ping-display-fabric-3.0.0.jar";
+            "hash" = "sha512-jbktR9rXuiaUcjL1tJ9vc7eAonjLXgoVWWUW32uMj8ciTzjCz5qLHI8yS9v5dX11U4UtIvWRudae9oASdhrUlQ==";
+        };
     in {
         "x7MZJhv2" = _x7MZJhv2;
         "ceXUcQGq" = _ceXUcQGq;
@@ -146,12 +156,15 @@ let
         "eYswDoln" = _eYswDoln;
         "t9tpIVCv" = _t9tpIVCv;
         "59hXiLXR" = _59hXiLXR;
+        "XgJvmmxU" = _XgJvmmxU;
+        "Afc5hSb2" = _Afc5hSb2;
         "fabric-26.2" = _jBnikRD9;
         "fabric-26.3" = _59hXiLXR;
         "fabric-1.21.1" = _N3z1kHt3;
         "fabric-26.1" = _PjPQ0Yab;
         "fabric-26.1.1" = _NbIr8jCW;
         "fabric-26.1.2" = _gJN9Vtfe;
+        "fabric-26.4" = _Afc5hSb2;
         "forge-1.20.1" = _Pisa3fFb;
         "forge-1.21.1" = _u4C5vtOe;
         "forge-26.1" = _jXZ2v5xM;
@@ -165,6 +178,7 @@ let
         "neoforge-26.1.2" = _73dHyCF0;
         "neoforge-26.2" = _A3VGoR2Q;
         "neoforge-26.3" = _t9tpIVCv;
+        "neoforge-26.4" = _XgJvmmxU;
         "pkg-v0.1.18+26.2" = _x7MZJhv2;
         "pkg-v0.2.0+26.2" = _ceXUcQGq;
         "pkg-v0.2.0+26.3" = _W8K6LVvX;
@@ -176,7 +190,8 @@ let
         "pkg-1.0.0+26.2" = _jBnikRD9;
         "pkg-1.0.0+26.3" = _eYswDoln;
         "pkg-2.0.0" = _59hXiLXR;
-        "default" = _59hXiLXR;
+        "pkg-3.0.0" = _Afc5hSb2;
+        "default" = _Afc5hSb2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "avies-ping-display";

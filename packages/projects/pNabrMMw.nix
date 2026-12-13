@@ -1076,6 +1076,26 @@ let
             "file" = "ae2wtlib-26.1.3-beta.jar";
             "hash" = "sha512-WfQfxuLE/XjBkrolyluORdsN7fBYomsbsc8GljuECog1DkY2IhRQ7otqC4NB/2VppHYSdEABQJTVF4x0q5YSjA==";
         };
+        _da18jNAV = {
+            "id" = "da18jNAV";
+            "file" = "ae2wtlib-26.3.3-beta.jar";
+            "hash" = "sha512-JpOU4tKD/SGq4yI4ruP2kGVZbCgjeIAntismVqro7agt4IMLLwFNiC7Hm640eaGPGvy4fO5UHCcN7cZMSyeMag==";
+        };
+        _zMscYrVW = {
+            "id" = "zMscYrVW";
+            "file" = "ae2wtlib-26.1.4-beta.jar";
+            "hash" = "sha512-XLPAqjrFsj4SMyKULiKGFfQi/RLDUx2LdYYub20Xm1cE/t7nSSOfGA4JeAhzf1bpjdX+su5lL7qYaLcgUIf6LA==";
+        };
+        _HAv2wTRD = {
+            "id" = "HAv2wTRD";
+            "file" = "ae2wtlib-19.6.0.jar";
+            "hash" = "sha512-orMFt4bw/2BH+KgJfxVBsGYml0yBOpc5dXgRHFJFk7TMBM0ztDyGlZdFCze++Pc1lEaPQqP97ea3VrkarZkOQg==";
+        };
+        _2qu7ZbnL = {
+            "id" = "2qu7ZbnL";
+            "file" = "ae2wtlib-19.6.1.jar";
+            "hash" = "sha512-IVfp4mgqdQFTuMprU5p5HEtkGIT2Ypa7gpEdRugxBpvDx71AKFAKoLeS2QMGijqjGEEj2NF+DkDDUL4OIk3Hzw==";
+        };
     in {
         "kreHRWjE" = _kreHRWjE;
         "leFHWmnB" = _leFHWmnB;
@@ -1292,6 +1312,10 @@ let
         "oB0wuNDF" = _oB0wuNDF;
         "WdI8qZMR" = _WdI8qZMR;
         "cFIgbO20" = _cFIgbO20;
+        "da18jNAV" = _da18jNAV;
+        "zMscYrVW" = _zMscYrVW;
+        "HAv2wTRD" = _HAv2wTRD;
+        "2qu7ZbnL" = _2qu7ZbnL;
         "fabric-1.16.5" = _sf1mHLqO;
         "fabric-1.17.1" = _uUVK3ITc;
         "fabric-1.18" = _31o5U4Ht;
@@ -1310,10 +1334,10 @@ let
         "neoforge-1.20.4" = _bGX9IPwl;
         "neoforge-1.20.6" = _bePqAqEm;
         "neoforge-1.21" = _tL5vZeFg;
-        "neoforge-1.21.1" = _CxSEpEnO;
-        "neoforge-26.1.2" = _cFIgbO20;
+        "neoforge-1.21.1" = _2qu7ZbnL;
+        "neoforge-26.1.2" = _zMscYrVW;
         "neoforge-26.2" = _sFImQ4Hm;
-        "neoforge-26.3" = _WdI8qZMR;
+        "neoforge-26.3" = _da18jNAV;
         "pkg-1.0.0-alpha.662006877" = _kreHRWjE;
         "pkg-1.0.0-alpha.662043544" = _leFHWmnB;
         "pkg-1.0.0-alpha.670660002" = _eOS8jwH2;
@@ -1529,7 +1553,11 @@ let
         "pkg-26.1.2-beta" = _oB0wuNDF;
         "pkg-26.3.2-beta" = _WdI8qZMR;
         "pkg-26.1.3-beta" = _cFIgbO20;
-        "default" = _cFIgbO20;
+        "pkg-26.3.3-beta" = _da18jNAV;
+        "pkg-26.1.4-beta" = _zMscYrVW;
+        "pkg-19.6.0" = _HAv2wTRD;
+        "pkg-19.6.1" = _2qu7ZbnL;
+        "default" = _2qu7ZbnL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "applied-energistics-2-wireless-terminals";

@@ -121,6 +121,11 @@ let
             "file" = "additionz-1.4.1.jar";
             "hash" = "sha512-hGhrc9bTnlhPNO0pJIPSgW4lp3M1IgWL91kxSwn2qMNFqf2BLDly25HUrZN4i8zQI6o8WveRDMLNaNxLsU3lOg==";
         };
+        _QM4SaO0k = {
+            "id" = "QM4SaO0k";
+            "file" = "additionz-1.4.2.jar";
+            "hash" = "sha512-jIXDgtkbe+AkQ6gR9reiaJRn97oOsRmMCzAlzqt73zqbQxdBo3uHpNemgwWJeP3HVHMqIpyxutoct/8DJmdzJA==";
+        };
     in {
         "LtvTyvjG" = _LtvTyvjG;
         "3szWnqIp" = _3szWnqIp;
@@ -146,11 +151,12 @@ let
         "GrDQIcMi" = _GrDQIcMi;
         "6Wyt5Ybg" = _6Wyt5Ybg;
         "XvyBxEup" = _XvyBxEup;
+        "QM4SaO0k" = _QM4SaO0k;
         "fabric-1.19.2" = _K8dwBXKU;
         "fabric-1.20" = _4NcQDFbq;
         "fabric-1.20.1" = _uIBwQbWY;
         "fabric-1.21" = _eh7QwQ1t;
-        "fabric-1.21.1" = _XvyBxEup;
+        "fabric-1.21.1" = _QM4SaO0k;
         "pkg-1.1.6" = _LtvTyvjG;
         "pkg-1.1.7+1.19.2" = _3szWnqIp;
         "pkg-1.1.8+1.19.2" = _yBstQCD8;
@@ -175,7 +181,8 @@ let
         "pkg-1.3.9+1.21.1" = _GrDQIcMi;
         "pkg-1.4.0+1.21.1" = _6Wyt5Ybg;
         "pkg-1.4.1+1.21.1" = _XvyBxEup;
-        "default" = _XvyBxEup;
+        "pkg-1.4.2+1.21.1" = _QM4SaO0k;
+        "default" = _QM4SaO0k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "additionz";

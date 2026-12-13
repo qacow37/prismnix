@@ -161,6 +161,21 @@ let
             "file" = "automobility-1.3.1+26.3-fabric.jar";
             "hash" = "sha512-Vu/KsAlOM4yNbQy97z+1DdGUmkGwB+8rqJC8nESIWi2JIke4pQ5pBv26cxoLTi72KLlJsqGnFXbXUyxL5Xhmug==";
         };
+        _yfwQJjzK = {
+            "id" = "yfwQJjzK";
+            "file" = "automobility-1.3.2+26.3-fabric.jar";
+            "hash" = "sha512-DXYd0CCQ3PP8605EAp6JpLNCOn73rqL8AT9LR//KMCvMHnd44k8lqYS/99gre59o1hxJ2BE2ZcYjiSgKajhNug==";
+        };
+        _ALgaAH6A = {
+            "id" = "ALgaAH6A";
+            "file" = "automobility-1.3.2+26.2-fabric.jar";
+            "hash" = "sha512-FBXXTir+wbZNauBZ84H32T2WZs6TXv1XNdaacHOAqRdPgJ/ScxcAnMoNrk063YAqMWFAZ7kskHEh4+Ty7xphjw==";
+        };
+        _eeqvsTjh = {
+            "id" = "eeqvsTjh";
+            "file" = "automobility-1.3.2+26.1.2-fabric.jar";
+            "hash" = "sha512-qMo3onuV2G2Cqqd/SkTlHy4tWgpYEI+E2F6xqa0cpR2xcwVRszGfbDl4kZeJswO3VlyHCxUlYjjHjX1xZKPIbw==";
+        };
     in {
         "hLtsCYTw" = _hLtsCYTw;
         "PM380Ozo" = _PM380Ozo;
@@ -194,11 +209,14 @@ let
         "GPot8xFP" = _GPot8xFP;
         "Ijg2qqVg" = _Ijg2qqVg;
         "jwuGmUu9" = _jwuGmUu9;
+        "yfwQJjzK" = _yfwQJjzK;
+        "ALgaAH6A" = _ALgaAH6A;
+        "eeqvsTjh" = _eeqvsTjh;
         "fabric-26.1" = _8qn3OqtD;
         "fabric-26.1.1" = _8qn3OqtD;
-        "fabric-26.1.2" = _GPot8xFP;
-        "fabric-26.2" = _Ijg2qqVg;
-        "fabric-26.3" = _jwuGmUu9;
+        "fabric-26.1.2" = _eeqvsTjh;
+        "fabric-26.2" = _ALgaAH6A;
+        "fabric-26.3" = _yfwQJjzK;
         "pkg-0.5.0-unofficial.1+26.1.2" = _hLtsCYTw;
         "pkg-0.5.0-unofficial.2+26.1.2" = _PM380Ozo;
         "pkg-0.5.0-unofficial.24+26.1.2" = _TKECyKkz;
@@ -231,7 +249,10 @@ let
         "pkg-1.3.1+26.1.2-fabric" = _GPot8xFP;
         "pkg-1.3.1+26.2-fabric" = _Ijg2qqVg;
         "pkg-1.3.1+26.3-fabric" = _jwuGmUu9;
-        "default" = _jwuGmUu9;
+        "pkg-1.3.2+26.3-fabric" = _yfwQJjzK;
+        "pkg-1.3.2+26.2-fabric" = _ALgaAH6A;
+        "pkg-1.3.2+26.1.2-fabric" = _eeqvsTjh;
+        "default" = _eeqvsTjh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "automobility-unofficial-port";

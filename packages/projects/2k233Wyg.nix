@@ -76,6 +76,11 @@ let
             "file" = "voxy-hypixel-addon-1.4.0+mc26.3-voxy20.jar";
             "hash" = "sha512-3Ps6ep+UPGXXKNf3Tu5ssOqWuKW7/4FSzzWdhTT9pducOn6NJzxn+yMWxUWPpllgw68ju6XiLyQpCIDGwcZPqA==";
         };
+        _uixkW0GD = {
+            "id" = "uixkW0GD";
+            "file" = "voxy-hypixel-addon-1.4.1+mc26.3-voxy20.jar";
+            "hash" = "sha512-CIBqTJ0yw5zBr9EQN/M4AGGvIh0VXk9VDzYWpN+GYe/CLtRO2gomKcmqJCOzofq0RPhNPYjcEa1GXh7l7Ezq8Q==";
+        };
     in {
         "RydSblZa" = _RydSblZa;
         "yG7AYdxl" = _yG7AYdxl;
@@ -92,6 +97,7 @@ let
         "jNs0qpwT" = _jNs0qpwT;
         "J9zNhZht" = _J9zNhZht;
         "z2g4YfaK" = _z2g4YfaK;
+        "uixkW0GD" = _uixkW0GD;
         "fabric-1.21.1" = _hGCR1Ac7;
         "fabric-1.21.2" = _hGCR1Ac7;
         "fabric-1.21.3" = _hGCR1Ac7;
@@ -107,7 +113,7 @@ let
         "fabric-26.1.1" = _41rhUVS2;
         "fabric-26.1.2" = _jNs0qpwT;
         "fabric-26.2" = _J9zNhZht;
-        "fabric-26.3" = _z2g4YfaK;
+        "fabric-26.3" = _uixkW0GD;
         "pkg-1.0.0" = _RydSblZa;
         "pkg-1.0.1" = _yG7AYdxl;
         "pkg-1.1.0" = _zLInphPw;
@@ -121,7 +127,8 @@ let
         "pkg-1.3.1+mc26.1.2-voxy18" = _jNs0qpwT;
         "pkg-1.3.1+mc26.2-voxy18" = _J9zNhZht;
         "pkg-1.4.0+mc26.3-voxy20" = _z2g4YfaK;
-        "default" = _z2g4YfaK;
+        "pkg-1.4.1+mc26.3-voxy20" = _uixkW0GD;
+        "default" = _uixkW0GD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voxy-hypixel-addon";

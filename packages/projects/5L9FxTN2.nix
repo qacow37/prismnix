@@ -186,6 +186,11 @@ let
             "file" = "cookyourfood--mc26.3--neoforge--1.12.3.jar";
             "hash" = "sha512-y/0LAPoPRd/dph1cFt/PvQpF/ljgOru3jbdrFjsQEuXPNp6sln6We2ST5ExbKCoWFzLlz84zwrxKkRHkxLNIow==";
         };
+        _shxppj9Y = {
+            "id" = "shxppj9Y";
+            "file" = "cookyourfood--mc26.4--fabric--1.14.2.jar";
+            "hash" = "sha512-fMnKEQUnPHkdzzr3gjLSIPEZdNp/IXYFYHd8SUTnEKhfCC4IZLtm+U/64smyiFNnTNE533MkixGZM+UIlfqVQg==";
+        };
     in {
         "l2ciCs2h" = _l2ciCs2h;
         "S8KPdvm5" = _S8KPdvm5;
@@ -224,6 +229,7 @@ let
         "DtA50HzH" = _DtA50HzH;
         "D0jxlOG3" = _D0jxlOG3;
         "ii0Gep51" = _ii0Gep51;
+        "shxppj9Y" = _shxppj9Y;
         "forge-1.16.5" = _l2ciCs2h;
         "forge-1.18.2" = _OmFy5LN8;
         "forge-1.19.2" = _B5htLaAd;
@@ -264,6 +270,7 @@ let
         "fabric-26.1.2" = _vasUsd0S;
         "fabric-26.2" = _uS46xe0k;
         "fabric-26.3" = _DtA50HzH;
+        "fabric-26.4" = _shxppj9Y;
         "pkg-mc1.16--1.00" = _l2ciCs2h;
         "pkg-mc1.18--1.00" = _S8KPdvm5;
         "pkg-mc1.19--1.00" = _bVFo8neP;
@@ -284,9 +291,9 @@ let
         "pkg-1.14.1" = _E8wexdCd;
         "pkg-1.12.1" = _DqHsdvQ0;
         "pkg-1.12.2" = _Cq8nr9Ry;
-        "pkg-1.14.2" = _DtA50HzH;
+        "pkg-1.14.2" = _shxppj9Y;
         "pkg-1.12.3" = _ii0Gep51;
-        "default" = _ii0Gep51;
+        "default" = _shxppj9Y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cook-your-food";

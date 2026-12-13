@@ -81,6 +81,16 @@ let
             "file" = "(FABRIC) 26.3 AutoTool Switcher FIX.jar";
             "hash" = "sha512-Rzykj8FEsfBIaEg1JX2bFoBOzinSI6fOtAhDJKUOVt8TZ9hN2s3T4YUl5+NWvkEdPM35LeZQb7PT7Zlwj7RALw==";
         };
+        _IfCiwZOn = {
+            "id" = "IfCiwZOn";
+            "file" = "(FABRIC) 26.4 AutoTool Switcher.jar";
+            "hash" = "sha512-pj+hNMPqP7cUmj6NRyVkVj7J2NXXs9MGpukq/M76H4AVqeSvj+RnQXDD4/2A1ffqKUStOfTObx391c2j1A6sfw==";
+        };
+        _ZcXmY3Oz = {
+            "id" = "ZcXmY3Oz";
+            "file" = "(FORGE) 26.4 AutoTool Switcher.jar";
+            "hash" = "sha512-f6yHUsEy7WjBpQRXY+d6t6FnotqJy3yHgS+v82tlZwGcjg0EZlVtm7jDpKp3mROkrcS2X9gHaW4dp0Iir5CkcQ==";
+        };
     in {
         "pf6pKR6Z" = _pf6pKR6Z;
         "UjgQQdyA" = _UjgQQdyA;
@@ -98,25 +108,30 @@ let
         "clHsZFcX" = _clHsZFcX;
         "B7sZOIBY" = _B7sZOIBY;
         "BbxHLadx" = _BbxHLadx;
+        "IfCiwZOn" = _IfCiwZOn;
+        "ZcXmY3Oz" = _ZcXmY3Oz;
         "forge-1.21.11" = _pf6pKR6Z;
         "forge-26.1" = _rcBdQGpc;
         "forge-26.1.1" = _4sKnWUuL;
         "forge-26.1.2" = _uLZ5jb1n;
         "forge-26.2" = _yGZ3vtWN;
         "forge-26.3" = _B7sZOIBY;
+        "forge-26.4" = _ZcXmY3Oz;
         "fabric-1.21.11" = _UjgQQdyA;
         "fabric-26.1" = _Fu2ZPsHc;
         "fabric-26.1.1" = _Fu2ZPsHc;
         "fabric-26.1.2" = _Fu2ZPsHc;
         "fabric-26.2" = _mu114RSt;
         "fabric-26.3" = _BbxHLadx;
+        "fabric-26.4" = _IfCiwZOn;
         "pkg-1.21.11" = _UjgQQdyA;
         "pkg-26.1" = _rcBdQGpc;
         "pkg-26.1.1" = _4sKnWUuL;
         "pkg-26.1.2" = _uLZ5jb1n;
         "pkg-26.2" = _yGZ3vtWN;
         "pkg-26.3" = _BbxHLadx;
-        "default" = _BbxHLadx;
+        "pkg-26.4" = _ZcXmY3Oz;
+        "default" = _ZcXmY3Oz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autotool-switcher";

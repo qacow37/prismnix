@@ -191,6 +191,16 @@ let
             "file" = "music-discs-1.0.jar";
             "hash" = "sha512-ZxHSe681/G5xBUMiLPb8km44FFu0lBKMejgr4qkm4XVQ+iSAdx1iLMYTifqoID2MKzpkh+QaMgxLcoCVj4TXvA==";
         };
+        _EXKM5k1u = {
+            "id" = "EXKM5k1u";
+            "file" = "music_disc-1.2-26.4.zip";
+            "hash" = "sha512-eWOW81iYHUtsSPkKOZ8cDjZWsIHJ3M7jU76jZDzjG7EanxSQHyh0ub7u4e7wiU1+4ocFgtNgg2GWkBRVT28lxg==";
+        };
+        _MgNJA0wj = {
+            "id" = "MgNJA0wj";
+            "file" = "music-discs-1.2.jar";
+            "hash" = "sha512-Ynp1Ew4ZTrZpCrfcLz+sk7HUH7I5sLFQnALmiFsCvzNec7Xt90r2h/eYsoabKg6virCQd607VmjQ3KSAnz19Kw==";
+        };
     in {
         "ffwxcwgl" = _ffwxcwgl;
         "FGhScImg" = _FGhScImg;
@@ -230,6 +240,8 @@ let
         "Md4O9SUA" = _Md4O9SUA;
         "A3ocs9tT" = _A3ocs9tT;
         "isfaYzNz" = _isfaYzNz;
+        "EXKM5k1u" = _EXKM5k1u;
+        "MgNJA0wj" = _MgNJA0wj;
         "datapack-1.21" = _ffwxcwgl;
         "datapack-1.21.1" = _ffwxcwgl;
         "datapack-1.21.2" = _FGhScImg;
@@ -278,6 +290,7 @@ let
         "datapack-26.3-pre-1" = _t19XBX1e;
         "datapack-26.3-pre-2" = _t19XBX1e;
         "datapack-26.3" = _A3ocs9tT;
+        "datapack-26.4" = _EXKM5k1u;
         "fabric-1.21" = _lNXthUZa;
         "fabric-1.21.1" = _lNXthUZa;
         "fabric-1.21.2" = _aiZZT1El;
@@ -326,6 +339,7 @@ let
         "fabric-26.3-pre-1" = _Md4O9SUA;
         "fabric-26.3-pre-2" = _Md4O9SUA;
         "fabric-26.3" = _isfaYzNz;
+        "fabric-26.4" = _MgNJA0wj;
         "forge-1.21" = _lNXthUZa;
         "forge-1.21.1" = _lNXthUZa;
         "forge-1.21.2" = _aiZZT1El;
@@ -374,6 +388,7 @@ let
         "forge-26.3-pre-1" = _Md4O9SUA;
         "forge-26.3-pre-2" = _Md4O9SUA;
         "forge-26.3" = _isfaYzNz;
+        "forge-26.4" = _MgNJA0wj;
         "neoforge-1.21" = _lNXthUZa;
         "neoforge-1.21.1" = _lNXthUZa;
         "neoforge-1.21.2" = _aiZZT1El;
@@ -422,6 +437,7 @@ let
         "neoforge-26.3-pre-1" = _Md4O9SUA;
         "neoforge-26.3-pre-2" = _Md4O9SUA;
         "neoforge-26.3" = _isfaYzNz;
+        "neoforge-26.4" = _MgNJA0wj;
         "quilt-1.21" = _lNXthUZa;
         "quilt-1.21.1" = _lNXthUZa;
         "quilt-1.21.2" = _aiZZT1El;
@@ -470,11 +486,14 @@ let
         "quilt-26.3-pre-1" = _Md4O9SUA;
         "quilt-26.3-pre-2" = _Md4O9SUA;
         "quilt-26.3" = _isfaYzNz;
+        "quilt-26.4" = _MgNJA0wj;
         "pkg-1.0" = _A3ocs9tT;
         "pkg-1.0+mod" = _isfaYzNz;
         "pkg-1.1" = _t19XBX1e;
         "pkg-1.1+mod" = _Md4O9SUA;
-        "default" = _isfaYzNz;
+        "pkg-1.2" = _EXKM5k1u;
+        "pkg-1.2+mod" = _MgNJA0wj;
+        "default" = _MgNJA0wj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "music-discs";

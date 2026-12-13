@@ -291,6 +291,16 @@ let
             "file" = "Retraining-neoforge-26.3-6.0.1.jar";
             "hash" = "sha512-2sALg4ZXfB8BytaL52T/Q3SYSfwuDuGcmUCdHkv21CABR3Dec4N9EZZmIshMUD4oynIOg3XXZ2KGUoS2eWHg1w==";
         };
+        _NTwm0kL9 = {
+            "id" = "NTwm0kL9";
+            "file" = "Retraining-fabric-26.4-7.0.0.jar";
+            "hash" = "sha512-gduVOIG/+k3dIpGpI2zrY5glITPyUM2D6zgr2WiPdmoGtaXgbeopojK5Y+2kj8oTrQzNY1ZZJJwUXrvTzuyn6Q==";
+        };
+        _zENeMnPN = {
+            "id" = "zENeMnPN";
+            "file" = "Retraining-neoforge-26.4-7.0.0.jar";
+            "hash" = "sha512-23L0/bpO/fDkrWxW60zzPKu+OxxyODctSuoFE/2z9Rm6MMHOMQ5Ywn7iwJErWIPMitckNcqxiSEAuMmq0yIjvw==";
+        };
     in {
         "2xLSd2dF" = _2xLSd2dF;
         "oT9IShs4" = _oT9IShs4;
@@ -350,6 +360,8 @@ let
         "GAkoptQS" = _GAkoptQS;
         "qlN5KgUn" = _qlN5KgUn;
         "oEc0Zk76" = _oEc0Zk76;
+        "NTwm0kL9" = _NTwm0kL9;
+        "zENeMnPN" = _zENeMnPN;
         "forge-1.18.2" = _2xLSd2dF;
         "forge-1.18.1" = _3TIw7N67;
         "forge-1.18" = _ukILyRNU;
@@ -386,6 +398,7 @@ let
         "fabric-26.1.2" = _DsLCNdJQ;
         "fabric-26.2" = _PPDvDGjW;
         "fabric-26.3" = _qlN5KgUn;
+        "fabric-26.4" = _NTwm0kL9;
         "neoforge-1.20.2" = _1X4icCoQ;
         "neoforge-1.20.4" = _wSd4BA19;
         "neoforge-1.20.6" = _Jmq8lOdf;
@@ -401,6 +414,7 @@ let
         "neoforge-26.1.2" = _od3l8Ef5;
         "neoforge-26.2" = _pSAktfgC;
         "neoforge-26.3" = _oEc0Zk76;
+        "neoforge-26.4" = _zENeMnPN;
         "pkg-1.1.0" = _oT9IShs4;
         "pkg-1.1.0.2" = _3TIw7N67;
         "pkg-1.1.0.1" = _sed0MsUK;
@@ -430,7 +444,8 @@ let
         "pkg-5.0.1" = _pSAktfgC;
         "pkg-6.0.0" = _GAkoptQS;
         "pkg-6.0.1" = _oEc0Zk76;
-        "default" = _oEc0Zk76;
+        "pkg-7.0.0" = _zENeMnPN;
+        "default" = _zENeMnPN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "retraining";

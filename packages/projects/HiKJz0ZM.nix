@@ -196,6 +196,11 @@ let
             "file" = "BetterTacticalPresentation-neoforge-1.2.0.jar";
             "hash" = "sha512-XimLUyGjlcE/h09FsVsMpW6U7T0xaDt3iEgZ6yFxyn+CRuNGiqxSVA65DXUaVA3yKJ0mWu9pNkmMR06ih4GCPg==";
         };
+        _6U93cdGS = {
+            "id" = "6U93cdGS";
+            "file" = "BetterTacticalPresentation-2.3.1.jar";
+            "hash" = "sha512-ebT1oBap4+o629MueBdC+vQgoO/lxPPgyOhiTWw1NGBLyY/TUeeOsvzEyTkZf1TcVpEoaqW9EdeVACNHrquzNA==";
+        };
     in {
         "lbde5QWN" = _lbde5QWN;
         "ulSiUrud" = _ulSiUrud;
@@ -236,7 +241,8 @@ let
         "53P1qtZK" = _53P1qtZK;
         "jjqdhmoa" = _jjqdhmoa;
         "YEZjKvRu" = _YEZjKvRu;
-        "forge-1.20.1" = _jjqdhmoa;
+        "6U93cdGS" = _6U93cdGS;
+        "forge-1.20.1" = _6U93cdGS;
         "neoforge-1.21.1" = _YEZjKvRu;
         "pkg-1.0.0" = _r9eSFdtB;
         "pkg-1.1.0" = _53P1qtZK;
@@ -274,7 +280,8 @@ let
         "pkg-2.1.1" = _Uwx38pJZ;
         "pkg-2.2.0" = _cFgRNoiQ;
         "pkg-2.3.0" = _jjqdhmoa;
-        "default" = _YEZjKvRu;
+        "pkg-2.3.1" = _6U93cdGS;
+        "default" = _6U93cdGS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "btpmod";

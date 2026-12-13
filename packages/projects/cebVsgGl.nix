@@ -71,6 +71,11 @@ let
             "file" = "free_look_neoforge 26.3 V11.jar";
             "hash" = "sha512-W9yXeNbdedC5lVpmMVYwqcDniMu+RACU5Du1+jsHjo7HesYgxIAygAdboKgr4oc5dhKuahMcHvl6kpCdWlq9VQ==";
         };
+        _ggKpLWiS = {
+            "id" = "ggKpLWiS";
+            "file" = "free_look_neoforge 26.4 V11.jar";
+            "hash" = "sha512-pLgqcIDHWVGbj11qEVtzaySe9UYb6fYm0BkpemSMalwlwzs0FS9Rzo1aS7KmyCtgw5SmzTWTDuyI2XmW++m0+A==";
+        };
     in {
         "wvq1YrRD" = _wvq1YrRD;
         "kd7Ty57x" = _kd7Ty57x;
@@ -86,6 +91,7 @@ let
         "2JKtDgXZ" = _2JKtDgXZ;
         "VFA4bV8p" = _VFA4bV8p;
         "fhprZsjZ" = _fhprZsjZ;
+        "ggKpLWiS" = _ggKpLWiS;
         "neoforge-1.20.2" = _wvq1YrRD;
         "neoforge-1.20.3" = _wvq1YrRD;
         "neoforge-1.20.4" = _wvq1YrRD;
@@ -108,8 +114,9 @@ let
         "neoforge-26.1.2" = _2JKtDgXZ;
         "neoforge-26.2" = _VFA4bV8p;
         "neoforge-26.3" = _fhprZsjZ;
-        "pkg-11" = _fhprZsjZ;
-        "default" = _fhprZsjZ;
+        "neoforge-26.4" = _ggKpLWiS;
+        "pkg-11" = _ggKpLWiS;
+        "default" = _ggKpLWiS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "free-look-perspective-mod";

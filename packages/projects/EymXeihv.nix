@@ -111,6 +111,11 @@ let
             "file" = "progression-overhaul-2.3.4.jar";
             "hash" = "sha512-/baKxT94v0f28f9L4cMLsNj2O3N4/YlnPZ6rAyNZvQGAo5xumTYDLTee5yLKzBPq3VFPYqy2jbQo0mA5jwuf5Q==";
         };
+        _M7jVqSKF = {
+            "id" = "M7jVqSKF";
+            "file" = "progression-overhaul-2.3.5.jar";
+            "hash" = "sha512-H5zCEfI0t3fznBiyXjIqyq2q4T64omojNi/JyAj3EClEBb0p+DHOR+iTpOoILfPYoD/CiIRVjU1h3o+CQx004Q==";
+        };
     in {
         "U6FLNjHp" = _U6FLNjHp;
         "3V8eyAhi" = _3V8eyAhi;
@@ -134,6 +139,7 @@ let
         "WrqLG4vo" = _WrqLG4vo;
         "DqvCXYlN" = _DqvCXYlN;
         "pAr3Lrpu" = _pAr3Lrpu;
+        "M7jVqSKF" = _M7jVqSKF;
         "fabric-1.20.1" = _jJFVSLIc;
         "fabric-1.21.1" = _6lOFUHEu;
         "fabric-1.21.5" = _Y2PIp3rU;
@@ -143,7 +149,7 @@ let
         "fabric-26.1.1" = _yWFTJcaL;
         "fabric-26.1.2" = _yWFTJcaL;
         "fabric-26.2" = _PVMg5PK0;
-        "fabric-26.3" = _pAr3Lrpu;
+        "fabric-26.3" = _M7jVqSKF;
         "pkg-1.0.0" = _U6FLNjHp;
         "pkg-1.1.0" = _3V8eyAhi;
         "pkg-1.2.0" = _jJFVSLIc;
@@ -166,7 +172,8 @@ let
         "pkg-2.3.2" = _WrqLG4vo;
         "pkg-2.3.3" = _DqvCXYlN;
         "pkg-2.3.4" = _pAr3Lrpu;
-        "default" = _pAr3Lrpu;
+        "pkg-2.3.5" = _M7jVqSKF;
+        "default" = _M7jVqSKF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "progression-mod";

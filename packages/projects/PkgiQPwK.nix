@@ -176,6 +176,11 @@ let
             "file" = "VerseCraft-7.2.0-mc26.4.jar";
             "hash" = "sha512-sOSEmFfZweLwZXGGWJrtjUTRDOnf2QSig8CcPxfkpX35kqBRssVL1bkWFFrsyAo+MF4dYA85m1RUYxw5pJJ6Zw==";
         };
+        _pp8tV0tY = {
+            "id" = "pp8tV0tY";
+            "file" = "VerseCraft-7.2.0-mc26.3.jar";
+            "hash" = "sha512-DRyJyCZnytyQsARnykwIW16hXrRsVcLo5o32iXoJVuGbgtwV1KJM1mqyoV7mZijov/3orZQiqOB6EwrwOUw+yQ==";
+        };
     in {
         "JEip4Um6" = _JEip4Um6;
         "ei7aN6Tc" = _ei7aN6Tc;
@@ -212,6 +217,7 @@ let
         "tPZLUnbo" = _tPZLUnbo;
         "W8uV1irF" = _W8uV1irF;
         "SM0S5m00" = _SM0S5m00;
+        "pp8tV0tY" = _pp8tV0tY;
         "fabric-1.20.6" = _ErQHAIYa;
         "fabric-1.21" = _AEklUQZZ;
         "fabric-1.21.1" = _LPMFcRDn;
@@ -229,7 +235,7 @@ let
         "fabric-26.1.1" = _ThpGMkkk;
         "fabric-26.1.2" = _ThpGMkkk;
         "fabric-26.2" = _BAnvgRdf;
-        "fabric-26.3" = _W8uV1irF;
+        "fabric-26.3" = _pp8tV0tY;
         "fabric-26.4" = _SM0S5m00;
         "pkg-1.0.1-Fabric+1.20.6" = _JEip4Um6;
         "pkg-1.0.2-Fabric+1.21" = _ei7aN6Tc;
@@ -266,7 +272,8 @@ let
         "pkg-7.0.1-mc26.3" = _tPZLUnbo;
         "pkg-7.1.0-mc26.3" = _W8uV1irF;
         "pkg-7.2.0-mc26.4" = _SM0S5m00;
-        "default" = _SM0S5m00;
+        "pkg-7.2.0-mc26.3" = _pp8tV0tY;
+        "default" = _pp8tV0tY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "versecraft";

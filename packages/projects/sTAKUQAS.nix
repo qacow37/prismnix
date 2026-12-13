@@ -76,6 +76,11 @@ let
             "file" = "keepsneak-2.0.1.jar";
             "hash" = "sha512-d3tl5Lvhq6V3TVfwSAzsrcxCAf1NB0vTIU3S3/Hpk1vbiUqfRRZ/xGZN5cuYwyHLgU9nqONEejkDCZlmAW0OnQ==";
         };
+        _wS92nKwn = {
+            "id" = "wS92nKwn";
+            "file" = "keepsneak-2.0.1.jar";
+            "hash" = "sha512-zobvqLQIu7xwlgvBIPIxJXXuPc8eqTfmIcBrWezfStDTAeLhr3XsmBTQ8bzJnwkzCSFddDQhgJ2wSxlaGYmh7g==";
+        };
     in {
         "MWqZmovx" = _MWqZmovx;
         "otC8Ww6k" = _otC8Ww6k;
@@ -92,17 +97,19 @@ let
         "W8JMYP9p" = _W8JMYP9p;
         "MtTYQqXI" = _MtTYQqXI;
         "qGG8pH1A" = _qGG8pH1A;
+        "wS92nKwn" = _wS92nKwn;
         "fabric-1.21.11" = _jnrrqPfW;
         "fabric-26.1" = _W8JMYP9p;
         "fabric-26.1.1" = _W8JMYP9p;
         "fabric-26.1.2" = _W8JMYP9p;
         "fabric-26.2" = _MtTYQqXI;
         "fabric-26.3" = _qGG8pH1A;
+        "fabric-26.4" = _wS92nKwn;
         "pkg-1.0.0" = _d8RPBDg3;
         "pkg-1.1.0" = _KGBQRvNS;
         "pkg-2.0.0" = _QhnvQEAR;
-        "pkg-2.0.1" = _qGG8pH1A;
-        "default" = _qGG8pH1A;
+        "pkg-2.0.1" = _wS92nKwn;
+        "default" = _wS92nKwn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keepsneak";

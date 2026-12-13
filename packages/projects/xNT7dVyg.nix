@@ -726,6 +726,11 @@ let
             "file" = "architectural-building-wand-1.3.2.jar";
             "hash" = "sha512-38evozJmV2l1UXJwskEf6S8zO/m5Cutw1DLVyua68tNZc3kds5+DAN7Df/eTIx6RnyUldBl7xwxjojwYut6ZXw==";
         };
+        _A4fxyihP = {
+            "id" = "A4fxyihP";
+            "file" = "architectural-building-wand-1.3.2.jar";
+            "hash" = "sha512-33uK1tmDQqVvW0/o072w4h/6Fgx3GspSv2ERDP4oOhOFafIl4MxlU2xwafYfn8OrFIxuKaYgwYgyTrp0Ey5SZA==";
+        };
     in {
         "hXVhbCyT" = _hXVhbCyT;
         "J21QoosH" = _J21QoosH;
@@ -872,6 +877,7 @@ let
         "nn8OkqCs" = _nn8OkqCs;
         "keavYbg8" = _keavYbg8;
         "aADbJNTz" = _aADbJNTz;
+        "A4fxyihP" = _A4fxyihP;
         "fabric-1.21.6" = _cb35CEVe;
         "fabric-1.21.7" = _msnw5nXD;
         "fabric-1.21.8" = _CcAiFVMh;
@@ -924,15 +930,15 @@ let
         "neoforge-1.21.9" = _2EyzwL4p;
         "neoforge-1.21.10" = _AlHA7OuZ;
         "neoforge-1.21.11" = _XehmQFhV;
-        "neoforge-26.4" = _nn8OkqCs;
+        "neoforge-26.4" = _A4fxyihP;
         "pkg-1.0.0" = _9Gh2Ybs9;
         "pkg-1.1" = _tJg42kaI;
         "pkg-1.2" = _hLQCNJ0s;
         "pkg-1.2.1" = _D7PH2r08;
         "pkg-1.3" = _wYkE1nBk;
         "pkg-1.3.1" = _vRqz2qyX;
-        "pkg-1.3.2" = _aADbJNTz;
-        "default" = _aADbJNTz;
+        "pkg-1.3.2" = _A4fxyihP;
+        "default" = _A4fxyihP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "architectural-building-wand";

@@ -271,6 +271,11 @@ let
             "file" = "cropsloverain-3.2.2.jar";
             "hash" = "sha512-2p95BMn9NnXJP+BPyBaXHllqByq6I/qAH1iwHmusDeF1xzcfJ81uhBhHbypDB8xx+TuyaRQF3MfJcU06Wr7ksA==";
         };
+        _KpDyn3n3 = {
+            "id" = "KpDyn3n3";
+            "file" = "cropsloverain-3.2.3.jar";
+            "hash" = "sha512-ZoaJR8IUf+GqZxbJkVGE+ThVssupJfcw5ZkCnrTc2sOOzZ37IPKM+An4qSzLRJAjgBCLZ3iextMYcx1I5ID+dQ==";
+        };
     in {
         "fO288U2B" = _fO288U2B;
         "lR5vcrni" = _lR5vcrni;
@@ -326,6 +331,7 @@ let
         "e4E3agOM" = _e4E3agOM;
         "uE2y1dCM" = _uE2y1dCM;
         "TVNh2YvR" = _TVNh2YvR;
+        "KpDyn3n3" = _KpDyn3n3;
         "fabric-1.18" = _HTt5tFfy;
         "fabric-1.18.1" = _HTt5tFfy;
         "fabric-1.18.2" = _HTt5tFfy;
@@ -367,6 +373,7 @@ let
         "fabric-26.1.2" = _2wR3dP9w;
         "fabric-26.2" = _2wR3dP9w;
         "fabric-26.3" = _2wR3dP9w;
+        "fabric-26.4" = _KpDyn3n3;
         "quilt-1.18" = _HTt5tFfy;
         "quilt-1.18.1-pre1" = _HTt5tFfy;
         "quilt-1.18.1-rc1" = _HTt5tFfy;
@@ -408,6 +415,7 @@ let
         "quilt-26.1.2" = _2wR3dP9w;
         "quilt-26.2" = _2wR3dP9w;
         "quilt-26.3" = _2wR3dP9w;
+        "quilt-26.4" = _KpDyn3n3;
         "neoforge-1.20.4" = _a7SGwes5;
         "neoforge-1.21" = _E1a1mySE;
         "neoforge-1.21.3" = _E1a1mySE;
@@ -480,7 +488,8 @@ let
         "pkg-3.2.2+1.21.10-neoforge" = _e4E3agOM;
         "pkg-3.2.2+26.2-neoforge" = _uE2y1dCM;
         "pkg-3.2.2+26.3-neoforge" = _TVNh2YvR;
-        "default" = _TVNh2YvR;
+        "pkg-3.2.3+26.4-fabric" = _KpDyn3n3;
+        "default" = _KpDyn3n3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crops-love-rain";

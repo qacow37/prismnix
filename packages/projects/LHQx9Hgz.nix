@@ -1321,6 +1321,21 @@ let
             "file" = "GrowableOres_Extension-1.3.11-26.3-Fabric.jar";
             "hash" = "sha512-fLehoGpme0/pklfypW5t+Ot55CAh6ZkRdoqP7YwLjdDnrTSNO0Kwk0Svx1gsbx9qFsO5cO1N400Ge/obsoKx5w==";
         };
+        _b4jYwJup = {
+            "id" = "b4jYwJup";
+            "file" = "GrowableOres_Extension-1.3.11-26.4-Fabric.jar";
+            "hash" = "sha512-A+aoDXYDQlU/0YxLuOOqHpR7T7vA7oXyGOHUssUqKEitYrhdKnf/srjfswueOnms87uPUsO8c2mT1/hWydRN7g==";
+        };
+        _G6u54C1V = {
+            "id" = "G6u54C1V";
+            "file" = "GrowableOres_Extension-1.3.11-26.4-Forge.jar";
+            "hash" = "sha512-OncKJ7qJAqf6yvmFyR71mOiuUQjp8TB6QPt48QoGorYTReG52Yk7cj9nGNfC07Hmr7rIeGzcXwIjenlyQNUEcQ==";
+        };
+        _jhshnApz = {
+            "id" = "jhshnApz";
+            "file" = "GrowableOres_Extension-1.3.11-26.4-NeoForge.jar";
+            "hash" = "sha512-4hgZRqt7xzfrfAs2GFy/nbM2e77YHhpUiWYIHk/yvnu0iBPrYX7wdYLUB9jYu6mkAk6wxwZCqBmcSPsqNooJAw==";
+        };
     in {
         "fXlLxxi1" = _fXlLxxi1;
         "F6jNJ6iy" = _F6jNJ6iy;
@@ -1586,6 +1601,9 @@ let
         "MpDaLIph" = _MpDaLIph;
         "QrMYEa4i" = _QrMYEa4i;
         "NXwLtW96" = _NXwLtW96;
+        "b4jYwJup" = _b4jYwJup;
+        "G6u54C1V" = _G6u54C1V;
+        "jhshnApz" = _jhshnApz;
         "fabric-1.21" = _HYeBl6po;
         "fabric-1.21.1" = _Fedq4ZOy;
         "fabric-1.20.4" = _hyMBZ5HZ;
@@ -1613,6 +1631,7 @@ let
         "fabric-26.1.2" = _yplsdRSY;
         "fabric-26.2" = _usaHblNb;
         "fabric-26.3" = _NXwLtW96;
+        "fabric-26.4" = _b4jYwJup;
         "forge-1.21" = _zi4Z18Nl;
         "forge-1.21.1" = _z2GEVn7K;
         "forge-1.20.4" = _h7BNmv3T;
@@ -1636,6 +1655,7 @@ let
         "forge-26.1.1" = _TWwM3wMJ;
         "forge-26.1.2" = _TWwM3wMJ;
         "forge-26.2" = _Njn82zxO;
+        "forge-26.4" = _G6u54C1V;
         "neoforge-1.21" = _JzegyXa8;
         "neoforge-1.21.1" = _s9lvdUQk;
         "neoforge-1.21.2" = _RLQGbd4N;
@@ -1653,6 +1673,7 @@ let
         "neoforge-26.1.2" = _grrmLcLD;
         "neoforge-26.2" = _Wo1g8I7U;
         "neoforge-26.3" = _QrMYEa4i;
+        "neoforge-26.4" = _jhshnApz;
         "pkg-1.0.0-1.21-Fabric" = _gneBi6MJ;
         "pkg-1.0.0-1.21-Forge" = _F6jNJ6iy;
         "pkg-1.0.0-1.20.4-Forge" = _SJaRxKuA;
@@ -1916,7 +1937,10 @@ let
         "pkg-1.4.14-1.20.1-Fabric" = _MpDaLIph;
         "pkg-1.3.11-26.3-NeoForge" = _QrMYEa4i;
         "pkg-1.3.11-26.3-Fabric" = _NXwLtW96;
-        "default" = _NXwLtW96;
+        "pkg-1.3.11-26.4-Fabric" = _b4jYwJup;
+        "pkg-1.3.11-26.4-Forge" = _G6u54C1V;
+        "pkg-1.3.11-26.4-NeoForge" = _jhshnApz;
+        "default" = _jhshnApz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "growableores-extension";
