@@ -321,6 +321,11 @@ let
             "file" = "SkniroNetherAndEndOres-1.2.1-26.4-NeoForge.jar";
             "hash" = "sha512-lVMmUlb9xizArly5Ppg8U2Rud5MhXteAdC4trrdaYlEJTguL8vJbStqpCRyt2dbu/bNfwWI71nJZYZqg5SH7Kw==";
         };
+        _rWKMhyrm = {
+            "id" = "rWKMhyrm";
+            "file" = "SkniroNetherAndEndOres-1.2.1-26.4-Forge.jar";
+            "hash" = "sha512-ARmDfVsAJ5eCUEGsY7o0qoEXJtlVZwxkzFgy1gN6uL3z7u9OHQKvUeEFwo+oRP1FhH+tmaKUiSlh+L0nvzoYbQ==";
+        };
     in {
         "tRLGYt2I" = _tRLGYt2I;
         "8iUlW61G" = _8iUlW61G;
@@ -386,6 +391,7 @@ let
         "PF5gspr4" = _PF5gspr4;
         "5x6NjP5M" = _5x6NjP5M;
         "Jp4GPbx1" = _Jp4GPbx1;
+        "rWKMhyrm" = _rWKMhyrm;
         "fabric-1.20" = _vChB1Gu4;
         "fabric-1.20.1" = _vChB1Gu4;
         "fabric-1.19.4" = _xN2Lg1Pm;
@@ -434,6 +440,7 @@ let
         "forge-26.1.2" = _55VzqRLa;
         "forge-26.2" = _5nkzZc99;
         "forge-26.3" = _PF5gspr4;
+        "forge-26.4" = _rWKMhyrm;
         "pkg-1.0.0-1.20.1" = _tRLGYt2I;
         "pkg-1.0.0-1.19.4-Fabric" = _8iUlW61G;
         "pkg-1.0.1-1.19.4-Fabric" = _a3mDZkwY;
@@ -498,7 +505,8 @@ let
         "pkg-1.2.1-26.3-Forge" = _PF5gspr4;
         "pkg-1.2.1-26.4-Fabric" = _5x6NjP5M;
         "pkg-1.2.1-26.4-NeoForge" = _Jp4GPbx1;
-        "default" = _Jp4GPbx1;
+        "pkg-1.2.1-26.4-Forge" = _rWKMhyrm;
+        "default" = _rWKMhyrm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skniros-nether-end-ores";

@@ -221,6 +221,16 @@ let
             "file" = "resourcepackoverrides-v26.3.0-mc26.3.x+fabric.jar";
             "hash" = "sha512-DNvRyhaGc0NRVvAoMBFoqwDbGuUGxJZ+hfBGPJeS073giE+I7FouzYVtaXIXFQLMrDAQOPQQHQSsKhNTyyNEYA==";
         };
+        _fm8mb267 = {
+            "id" = "fm8mb267";
+            "file" = "resourcepackoverrides-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-lFMGeGObM9wFN+eMctvN2uc82fhdO14PqIXNUL7/0o8QulqPww35+iNrvHL74V2hmzHLrGNIGvxbFv+HQupTFQ==";
+        };
+        _tpOnPWr9 = {
+            "id" = "tpOnPWr9";
+            "file" = "resourcepackoverrides-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-3PpgY6MIiHb9ml0LoXMHDhOHmU7G7oGqNtukRdSz9LY4RMacolZsNC28LGj9nufPykBWUcMgEu3upv2gbdsndg==";
+        };
     in {
         "75cP6OFf" = _75cP6OFf;
         "VURGnnOp" = _VURGnnOp;
@@ -266,6 +276,8 @@ let
         "5OLft2pU" = _5OLft2pU;
         "ASmjx5da" = _ASmjx5da;
         "SpIS4iHy" = _SpIS4iHy;
+        "fm8mb267" = _fm8mb267;
+        "tpOnPWr9" = _tpOnPWr9;
         "forge-1.20.1" = _fw5ouviG;
         "forge-1.20" = _BZk6Rpzr;
         "forge-1.20.4" = _ca1gtWor;
@@ -286,6 +298,7 @@ let
         "fabric-26.1.2" = _IBl86Vl9;
         "fabric-26.2" = _rzgCX4qP;
         "fabric-26.3" = _SpIS4iHy;
+        "fabric-26.4" = _fm8mb267;
         "neoforge-1.20.4" = _HNAkJD9z;
         "neoforge-1.21" = _NWSqgGWz;
         "neoforge-1.21.1" = _xf3H2eJV;
@@ -301,6 +314,7 @@ let
         "neoforge-26.1.2" = _CUBr5BFo;
         "neoforge-26.2" = _5OLft2pU;
         "neoforge-26.3" = _ASmjx5da;
+        "neoforge-26.4" = _tpOnPWr9;
         "pkg-v8.0.0-1.20.1-Forge" = _75cP6OFf;
         "pkg-v8.0.0-1.20.1-Fabric" = _VURGnnOp;
         "pkg-v7.0.0-1.20-Forge" = _BZk6Rpzr;
@@ -338,7 +352,8 @@ let
         "pkg-26.1.0" = _CUBr5BFo;
         "pkg-26.2.0" = _5OLft2pU;
         "pkg-26.3.0" = _SpIS4iHy;
-        "default" = _SpIS4iHy;
+        "pkg-26.4.0" = _tpOnPWr9;
+        "default" = _tpOnPWr9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "resource-pack-overrides";

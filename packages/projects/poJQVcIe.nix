@@ -141,6 +141,26 @@ let
             "file" = "CooParticlesAPI-Fabric-1.21.1-2.5.5.3.jar";
             "hash" = "sha512-RwWkf7VhDwk7rwzQR35/W8pseq/e3c1iAUmA5w/MaVy1HyKrsIXDOT12H45dw1px6n6rMg7WQCdu6YKn7SVpWA==";
         };
+        _9Wafp2Cc = {
+            "id" = "9Wafp2Cc";
+            "file" = "CooParticlesAPI-Fabric-1.21.1-2.5.9.jar";
+            "hash" = "sha512-N6DNpznYSZkOa73ywbFsI7VX1M3dlJq0YNQmMS12o9Epw/hRvUNX+Bw/RAaZ3DWkGd30qip6KIIrz7uVxoezTA==";
+        };
+        _RxQx87zh = {
+            "id" = "RxQx87zh";
+            "file" = "CooParticlesAPI-NeoForge-1.21.1-2.5.9.jar";
+            "hash" = "sha512-oEKyL5Ouz/A73204fKqj3H4UwiFBOvEPxhuqPpG+gRzcOHCFJznUBeMGTuMe7VyLTiY6QhU5ItjIRizQHyA6iQ==";
+        };
+        _w3ryfyQ3 = {
+            "id" = "w3ryfyQ3";
+            "file" = "CooParticlesAPI-Fabric-1.21.1-2.5.10.jar";
+            "hash" = "sha512-VNrJLPVMsKbX1WJ/Dg8vyeKrcbzBsaPG7TvqEDFt0fWGt/v0F0ChkeF/VSLNA6Z1/P9VukK3Qri8eGVIz0KVkQ==";
+        };
+        _DVWgFZwa = {
+            "id" = "DVWgFZwa";
+            "file" = "CooParticlesAPI-NeoForge-1.21.1-2.5.10.jar";
+            "hash" = "sha512-2f6txU0BbLs8PNGnx87SPc+Tl9OVbnGZcTSmhaqcaFfwHxRwUn/F/bnglNYmmAYI6t/quBznRZDrmTTBj/e8nA==";
+        };
     in {
         "FNL5sRCY" = _FNL5sRCY;
         "uUIT0fSX" = _uUIT0fSX;
@@ -170,8 +190,12 @@ let
         "2ndvEtFq" = _2ndvEtFq;
         "2fPzW7KM" = _2fPzW7KM;
         "wDmAuyRo" = _wDmAuyRo;
-        "fabric-1.21.1" = _wDmAuyRo;
-        "neoforge-1.21.1" = _2fPzW7KM;
+        "9Wafp2Cc" = _9Wafp2Cc;
+        "RxQx87zh" = _RxQx87zh;
+        "w3ryfyQ3" = _w3ryfyQ3;
+        "DVWgFZwa" = _DVWgFZwa;
+        "fabric-1.21.1" = _w3ryfyQ3;
+        "neoforge-1.21.1" = _DVWgFZwa;
         "pkg-1.9" = _FNL5sRCY;
         "pkg-1.9.2" = _uUIT0fSX;
         "pkg-1.9.3" = _66Lv3lnI;
@@ -190,7 +214,9 @@ let
         "pkg-2.4.3.3" = _7pOvWjMW;
         "pkg-2.4.3.4" = _2ndvEtFq;
         "pkg-2.5.5.3" = _wDmAuyRo;
-        "default" = _wDmAuyRo;
+        "pkg-2.5.9" = _RxQx87zh;
+        "pkg-2.5.10" = _DVWgFZwa;
+        "default" = _DVWgFZwa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cooparticlesapi";

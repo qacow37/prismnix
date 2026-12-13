@@ -116,6 +116,16 @@ let
             "file" = "BetterEnd-20.0.17.jar";
             "hash" = "sha512-8NPeGAWTuUPbYkYDgzI0+Ie1Hz+h5eQLYvYxMc/dFIEVG14SonTzWvjycjNi2n+peYi1zKBXFzOP4YMXtTBeYw==";
         };
+        _qK2KeeHh = {
+            "id" = "qK2KeeHh";
+            "file" = "better-end-20.0.17.jar";
+            "hash" = "sha512-FmDecwFQs4B3x639Mdfc4ZTG11epyZXoS5xE6vmX0k28x0WZ5HDdgky5SQmjCOKfObDIIj25sWM0pBCIHTEAsw==";
+        };
+        _cWAwR1nU = {
+            "id" = "cWAwR1nU";
+            "file" = "better-end-20.0.18.jar";
+            "hash" = "sha512-lyJ7h2xL1n6c0/O4fA1ikBUl78L/kjikzdvuKdCLTRxrqVjpeWL37KYdiQu5h1v9l186L4myW9mtpXBX3DlBqQ==";
+        };
     in {
         "78xw60e7" = _78xw60e7;
         "WrSuNRsc" = _WrSuNRsc;
@@ -140,10 +150,12 @@ let
         "qmizeQX0" = _qmizeQX0;
         "hNlHEbE1" = _hNlHEbE1;
         "gPtBZJko" = _gPtBZJko;
-        "forge-1.20.1" = _gPtBZJko;
+        "qK2KeeHh" = _qK2KeeHh;
+        "cWAwR1nU" = _cWAwR1nU;
+        "forge-1.20.1" = _cWAwR1nU;
         "forge-1.20" = _63KvGmOf;
         "fabric-1.20" = _Whmyz4eD;
-        "fabric-1.20.1" = _qmizeQX0;
+        "fabric-1.20.1" = _qK2KeeHh;
         "quilt-1.20" = _Whmyz4eD;
         "quilt-1.20.1" = _Whmyz4eD;
         "pkg-20.0.1" = _78xw60e7;
@@ -169,7 +181,9 @@ let
         "pkg-20.0.16-fabric" = _qmizeQX0;
         "pkg-20.0.16" = _hNlHEbE1;
         "pkg-20.0.17" = _gPtBZJko;
-        "default" = _gPtBZJko;
+        "pkg-20.0.17-fabric" = _qK2KeeHh;
+        "pkg-20.0.18" = _cWAwR1nU;
+        "default" = _cWAwR1nU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterend-forge";

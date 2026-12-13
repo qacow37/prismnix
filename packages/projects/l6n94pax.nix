@@ -371,6 +371,26 @@ let
             "file" = "easy-piglins-neoforge-1.1.8+26.4.jar";
             "hash" = "sha512-F9s0XhRZVkI3NRzDo2ndSzazCdZ4SJL8WbaAmvsvddFZS1or3aAhhyMDBPjlih7U2ZxltdzeoS29zB1nrVcOvQ==";
         };
+        _9GV0rBB6 = {
+            "id" = "9GV0rBB6";
+            "file" = "easy-piglins-neoforge-1.1.9+26.1.2.jar";
+            "hash" = "sha512-K0/R9OnYVk4mI/jZX/dgxlhsq9CZT8oc13YVpJz9BZjrQJiuRuypn/cpEe3abvPJU+xTeA2swGymIgiluPEBeA==";
+        };
+        _QKXy8aiO = {
+            "id" = "QKXy8aiO";
+            "file" = "easy-piglins-neoforge-1.1.9+26.2.jar";
+            "hash" = "sha512-8/RvpZM4uOsMKR1YOCOmo1qRF2P/VwtbplggcZXnWJewQY5UlSr89dd2touH9Pzdy+kth/AEQfXUph4ey3CKpA==";
+        };
+        _Xsph9Iv5 = {
+            "id" = "Xsph9Iv5";
+            "file" = "easy-piglins-neoforge-1.1.9+26.3.jar";
+            "hash" = "sha512-LfEkDmd58Iwb2YPyTqOLGTzC15D5IWL2kNF/5+8Ges+5SzTYm5VRqcm7MXzp6nIfL2mbQ1t+vek3Q827QNwwrw==";
+        };
+        _7p2IVwOL = {
+            "id" = "7p2IVwOL";
+            "file" = "easy-piglins-neoforge-1.1.9+26.4.jar";
+            "hash" = "sha512-xIvXdxbrvmC2IWi1WqlQ9VnPLUg1pG6PffQ/SviZG7MfxTmedR4gIp7VQKNQIHVBiTZ/UscUmSZazayHkVIcKg==";
+        };
     in {
         "JZn4MKpp" = _JZn4MKpp;
         "nyxHpLyY" = _nyxHpLyY;
@@ -446,6 +466,10 @@ let
         "FCT3lJax" = _FCT3lJax;
         "fYkV1K97" = _fYkV1K97;
         "Ecd9G3MM" = _Ecd9G3MM;
+        "9GV0rBB6" = _9GV0rBB6;
+        "QKXy8aiO" = _QKXy8aiO;
+        "Xsph9Iv5" = _Xsph9Iv5;
+        "7p2IVwOL" = _7p2IVwOL;
         "forge-1.19" = _aazBoPfX;
         "forge-1.19.1" = _ftymE4tl;
         "forge-1.19.2" = _erNoK6yU;
@@ -471,12 +495,12 @@ let
         "neoforge-1.21.9" = _AVEPG6HF;
         "neoforge-1.21.10" = _aaDa19Es;
         "neoforge-1.21.11" = _3oXQxP6b;
-        "neoforge-26.1" = _xfaJhTPC;
-        "neoforge-26.1.1" = _xfaJhTPC;
-        "neoforge-26.1.2" = _xfaJhTPC;
-        "neoforge-26.2" = _LYKn0PkW;
-        "neoforge-26.3" = _fYkV1K97;
-        "neoforge-26.4" = _Ecd9G3MM;
+        "neoforge-26.1" = _9GV0rBB6;
+        "neoforge-26.1.1" = _9GV0rBB6;
+        "neoforge-26.1.2" = _9GV0rBB6;
+        "neoforge-26.2" = _QKXy8aiO;
+        "neoforge-26.3" = _Xsph9Iv5;
+        "neoforge-26.4" = _7p2IVwOL;
         "pkg-forge-1.19-1.0.0" = _JZn4MKpp;
         "pkg-forge-1.19-1.0.1" = _nyxHpLyY;
         "pkg-forge-1.19-1.0.2" = _V52XeCv9;
@@ -550,7 +574,11 @@ let
         "pkg-neoforge-1.1.7+26.3" = _FCT3lJax;
         "pkg-neoforge-1.1.8+26.3" = _fYkV1K97;
         "pkg-neoforge-1.1.8+26.4" = _Ecd9G3MM;
-        "default" = _Ecd9G3MM;
+        "pkg-neoforge-1.1.9+26.1.2" = _9GV0rBB6;
+        "pkg-neoforge-1.1.9+26.2" = _QKXy8aiO;
+        "pkg-neoforge-1.1.9+26.3" = _Xsph9Iv5;
+        "pkg-neoforge-1.1.9+26.4" = _7p2IVwOL;
+        "default" = _7p2IVwOL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-piglins";

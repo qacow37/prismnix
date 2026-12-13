@@ -81,6 +81,16 @@ let
             "file" = "bbyj's Pet Bunny-1.5.2-fabric+26.3.jar";
             "hash" = "sha512-4MpCcgjZvQVR5ZHYnbCA8HJQ6GpBLCVfHkl0w8hJgyjyhY66kueNzb2ewqIAJcmX+a+K1u5gh9NblYC+/gZyEw==";
         };
+        _fuvABB8H = {
+            "id" = "fuvABB8H";
+            "file" = "bbyj's Pet Bunny-1.5.2-fabric+1.21.1.jar";
+            "hash" = "sha512-dV8HqBiuIulEubTTKOQdMks2DHhLQ//KmcHSVGBAO0FI0Kl/1tn0mJbe4E4yZGT/vSrwUO6cSIhuRC9c2YNN1g==";
+        };
+        _2ZYv5Vlq = {
+            "id" = "2ZYv5Vlq";
+            "file" = "bbyj's Pet Bunny-1.5.2-neoforge+1.21.1.jar";
+            "hash" = "sha512-Vde+3QDWvIrAVMbrj8/1cTHwz6MGChF8ccXzaDNQQF3LFWB/DoTj+vbr2oiZrQSKyHyznl0+H2Lxh+f9gUTWDw==";
+        };
     in {
         "3PwS63su" = _3PwS63su;
         "Gmxntihi" = _Gmxntihi;
@@ -98,11 +108,15 @@ let
         "pawPQRkG" = _pawPQRkG;
         "TNG8p5ac" = _TNG8p5ac;
         "JpMGxGnh" = _JpMGxGnh;
+        "fuvABB8H" = _fuvABB8H;
+        "2ZYv5Vlq" = _2ZYv5Vlq;
         "forge-1.20.1" = _TNG8p5ac;
         "fabric-1.21.8" = _hkQ2k9A3;
         "fabric-1.21.7" = _h9uMbqvV;
         "fabric-1.20.1" = _pawPQRkG;
         "fabric-26.3" = _JpMGxGnh;
+        "fabric-1.21.1" = _fuvABB8H;
+        "neoforge-1.21.1" = _2ZYv5Vlq;
         "pkg-1.0.0" = _3PwS63su;
         "pkg-1.1.0" = _Gmxntihi;
         "pkg-1.2.0" = _iayIZ0ar;
@@ -116,8 +130,8 @@ let
         "pkg-1.5.0-Preview-fabric+1.21.7" = _h9uMbqvV;
         "pkg-1.5.0r-Preview-fabric+1.20.1" = _oDmMslON;
         "pkg-1.5.1-Summer" = _DRVTnWKv;
-        "pkg-1.5.2" = _JpMGxGnh;
-        "default" = _JpMGxGnh;
+        "pkg-1.5.2" = _2ZYv5Vlq;
+        "default" = _2ZYv5Vlq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bbyjs-pet-bunny";

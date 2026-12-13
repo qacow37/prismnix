@@ -416,6 +416,11 @@ let
             "file" = "BetterSnowball-1.2.3-26.4-NeoForge.jar";
             "hash" = "sha512-/RvYB6dyg31a1lGYrJy4bQEeRdr5+X4HJdP6yrVKW7yhaE77PUfXALeJiJNKaQau3/8gqhtgDXlQXN90b0HoAw==";
         };
+        _mWCsOBnA = {
+            "id" = "mWCsOBnA";
+            "file" = "BetterSnowball-1.2.3-26.4-Forge.jar";
+            "hash" = "sha512-IKQoOSsv8aiOacRxhiPmwjsf6h+SEevFlYuhf6JXmUlSS79UnZrFmCFJXCOn6L63XshVs3/paK2M6UJs1Ns4sg==";
+        };
     in {
         "KWFc59Nk" = _KWFc59Nk;
         "aVd8N5iv" = _aVd8N5iv;
@@ -500,6 +505,7 @@ let
         "zqkA85OC" = _zqkA85OC;
         "uRhn1kCC" = _uRhn1kCC;
         "hTIJhfsx" = _hTIJhfsx;
+        "mWCsOBnA" = _mWCsOBnA;
         "fabric-1.20" = _m6dGga6c;
         "fabric-1.20.1" = _fAuCF4X3;
         "fabric-1.20.2" = _x9G74r2W;
@@ -545,6 +551,7 @@ let
         "forge-26.1.2" = _RGcyc3AH;
         "forge-26.2" = _UMWMBiRA;
         "forge-26.3" = _zqkA85OC;
+        "forge-26.4" = _mWCsOBnA;
         "neoforge-1.20" = _aVd8N5iv;
         "neoforge-1.20.1" = _aVd8N5iv;
         "neoforge-1.21" = _R0B4GEGN;
@@ -641,7 +648,8 @@ let
         "pkg-1.2.3-26.3-Forge" = _zqkA85OC;
         "pkg-1.2.3-26.4-Fabric" = _uRhn1kCC;
         "pkg-1.2.3-26.4-NeoForge" = _hTIJhfsx;
-        "default" = _hTIJhfsx;
+        "pkg-1.2.3-26.4-Forge" = _mWCsOBnA;
+        "default" = _mWCsOBnA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-snowball";

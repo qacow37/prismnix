@@ -221,6 +221,91 @@ let
             "file" = "better-party-x-waystones-neoforge-26.3-1.0.3.jar";
             "hash" = "sha512-c0XngbTE5plzTGfoL+yVzkq/i8UFdRXhYR+mqlO8lhlgbfUx4D6vnC4B7+VqVu6xddlZwdYDmIBUx8rHFStP9A==";
         };
+        _haWCr6Tj = {
+            "id" = "haWCr6Tj";
+            "file" = "better-party-x-waystones-fabric-26.4-1.0.4.jar";
+            "hash" = "sha512-5yYsq+n+7n9BTFfts+qyMisJxGGkJeFnh0IO28dS14ynw88nEpLO3CMK0vP52346j1QT7w3FDybuRaK9IgarpQ==";
+        };
+        _jTyxLysK = {
+            "id" = "jTyxLysK";
+            "file" = "better-party-x-waystones-fabric-26.3-1.0.4.jar";
+            "hash" = "sha512-d8WmCRR5mFQTPW6wG2kvbeKKKOF5C9dT6/u8sxbrEMmGYs/9UOjrIczt4/z236rAyfs57C03Wx1maynYIMvmTQ==";
+        };
+        _cjRjpVV9 = {
+            "id" = "cjRjpVV9";
+            "file" = "better-party-x-waystones-fabric-26.2-1.0.4.jar";
+            "hash" = "sha512-y1XPoF2tKBe6GhHUjirbuuoe4Yanc3YAJcZ2tEATDUAlw4XcqTJy68hhixm16ockT5Ydt9UkK0ZpCyqOTCWOHA==";
+        };
+        _O0cClS3J = {
+            "id" = "O0cClS3J";
+            "file" = "better-party-x-waystones-fabric-26.1.2-1.0.4.jar";
+            "hash" = "sha512-cErJC74q+J1RJnUm3fDDRmNhsdfq9c/1Xv6QOZMaOoDDCULgiv5VrI+I4HDc4wRPBLG56gtpkFY+4rHLpKw2oQ==";
+        };
+        _s4zXClzJ = {
+            "id" = "s4zXClzJ";
+            "file" = "better-party-x-waystones-fabric-26.1.1-1.0.4.jar";
+            "hash" = "sha512-/AbG13hTdCs9CWKckDa1jkN1HGbi/JRs2XraWk0WOpeX2ZuXbUITFqPn2CbqwZlURQ52ccDzNmeTbtNz31c/wA==";
+        };
+        _EUKKEPdi = {
+            "id" = "EUKKEPdi";
+            "file" = "better-party-x-waystones-fabric-26.1-1.0.4.jar";
+            "hash" = "sha512-MkRnpOvempouRv7fTQi0v76mPQIqlw138qpaJ5TZywO0ZHYaw0bfMvy5ZlFSY/F8p387QwwhwBPd4UwTh007wQ==";
+        };
+        _GWK3R7zi = {
+            "id" = "GWK3R7zi";
+            "file" = "better-party-x-waystones-fabric-1.21.1-1.0.4.jar";
+            "hash" = "sha512-4IGap56Y8LdxBzHRuz9fmR3Pvz5IorMF2+SEwGszMoZigL/6mHnyN9zghLNUG/35pgysTK/MBcQ3gkYKixTFrw==";
+        };
+        _EcAJh1CB = {
+            "id" = "EcAJh1CB";
+            "file" = "better-party-x-waystones-fabric-1.20.1-1.0.4.jar";
+            "hash" = "sha512-I8uuxYRyanpln6E4vU4HsjP893pK38YR7DTqSm4bxcA4kBb+3cPQtVJNGGF3FXZsawT40Sj6MDRRwpgMsarMlg==";
+        };
+        _dYDDeDYH = {
+            "id" = "dYDDeDYH";
+            "file" = "better-party-x-waystones-forge-1.21.1-1.0.4.jar";
+            "hash" = "sha512-iDOjRfJ5tBou/6Awu2RhDcRqeIq+XXvawXQc/joW5PMTqg6QnhwuIq31Ca2RZIiqROiXMQZ6hNO0VVXhj90A4g==";
+        };
+        _y4KH9S1p = {
+            "id" = "y4KH9S1p";
+            "file" = "better-party-x-waystones-forge-1.20.1-1.0.4.jar";
+            "hash" = "sha512-+ZUEQEa5LllAYNEatdMC+bTv8/1rsCQRTkk9znoyNqcGX4e0hkd6MtjA+nJca2o1zqIbhEcaOH0lnQCeOLG8Yg==";
+        };
+        _W9LVkBBw = {
+            "id" = "W9LVkBBw";
+            "file" = "better-party-x-waystones-neoforge-1.21.1-1.0.4.jar";
+            "hash" = "sha512-pPw5+8h6SmgIaevGks2i9p6pP152DT/+aqmxRzQ73SFy8BnrHJPfTQc4YedY3F5Sk5E8Vk7bJE41/HwEkdIayA==";
+        };
+        _mPQ5SX6v = {
+            "id" = "mPQ5SX6v";
+            "file" = "better-party-x-waystones-neoforge-26.1-1.0.4.jar";
+            "hash" = "sha512-mPSgPD2CsPeixV6gm1jBISRhZ9+JKNIVP8FGUpawkurHcg9mlcoEqzRZKao0xs8TiJYWyzE3lY3/bGGDOZ7stg==";
+        };
+        _8SC7T5Ta = {
+            "id" = "8SC7T5Ta";
+            "file" = "better-party-x-waystones-neoforge-26.1.1-1.0.4.jar";
+            "hash" = "sha512-cMbl1/HVlGI0JzDf2sg0sWLXhAh/xkULFjwI6GhhAjeZpwkO15SoM5vJwDIci/HemZBT1GEJfNPCm02ao8HGKA==";
+        };
+        _jCEF45jE = {
+            "id" = "jCEF45jE";
+            "file" = "better-party-x-waystones-neoforge-26.1.2-1.0.4.jar";
+            "hash" = "sha512-/gl33H3p307aOERJyCin/7xpdrLo8Vi8JgrmMc9DfCIpa7pdBHLyV7/pklTnOItmVpjxsrSVL9k+aevLXh8GNA==";
+        };
+        _UlvBjgzs = {
+            "id" = "UlvBjgzs";
+            "file" = "better-party-x-waystones-neoforge-26.2-1.0.4.jar";
+            "hash" = "sha512-QIOuHshwidpC7tnuTPqoAn6YAfSK3w4Sb6mpSOIHdoDZlT40NwNWUNk7yGaMYlbHyXUuYVGObR95aw3MJ2I76w==";
+        };
+        _J92ww5lV = {
+            "id" = "J92ww5lV";
+            "file" = "better-party-x-waystones-neoforge-26.3-1.0.4.jar";
+            "hash" = "sha512-P6/gMwEQg+VJ4hVkubliB4AxkdJrKX+9v1ciGxNMRdMJhDbStrgbp6gt1x/n6QSMmnkfpkHv0IZjSxYdvLMuAA==";
+        };
+        _50QON5CU = {
+            "id" = "50QON5CU";
+            "file" = "better-party-x-waystones-neoforge-26.4-1.0.4.jar";
+            "hash" = "sha512-PiWDN/Ap2JlpQo7rDFkRutfzLStdtUjS5ymA36VBKomhv6o0Zdgcamn7Qp69QNbhJH6rBm/Mbd6lT1th1jPLig==";
+        };
     in {
         "9Kl68c6l" = _9Kl68c6l;
         "2YltkOZy" = _2YltkOZy;
@@ -266,26 +351,46 @@ let
         "y5rNljrg" = _y5rNljrg;
         "HYdTIRqO" = _HYdTIRqO;
         "8vsA6ZeA" = _8vsA6ZeA;
-        "neoforge-26.2" = _HYdTIRqO;
-        "neoforge-26.1.2" = _y5rNljrg;
-        "neoforge-26.1.1" = _t7CFsxiJ;
-        "neoforge-26.1" = _iYNRiTpb;
-        "neoforge-1.21.1" = _ihhvPt6R;
-        "neoforge-26.3" = _8vsA6ZeA;
-        "fabric-1.20.1" = _r7Eiy8wW;
-        "fabric-1.21.1" = _5IZeqbpf;
-        "fabric-26.1" = _NGDh9jQj;
-        "fabric-26.1.1" = _bu5a5Tu4;
-        "fabric-26.1.2" = _H2UrlnzF;
-        "fabric-26.2" = _87hqmTES;
-        "fabric-26.3" = _HIQkqSVo;
-        "forge-1.20.1" = _nWhOc3t9;
-        "forge-1.21.1" = _4hcEkW0h;
+        "haWCr6Tj" = _haWCr6Tj;
+        "jTyxLysK" = _jTyxLysK;
+        "cjRjpVV9" = _cjRjpVV9;
+        "O0cClS3J" = _O0cClS3J;
+        "s4zXClzJ" = _s4zXClzJ;
+        "EUKKEPdi" = _EUKKEPdi;
+        "GWK3R7zi" = _GWK3R7zi;
+        "EcAJh1CB" = _EcAJh1CB;
+        "dYDDeDYH" = _dYDDeDYH;
+        "y4KH9S1p" = _y4KH9S1p;
+        "W9LVkBBw" = _W9LVkBBw;
+        "mPQ5SX6v" = _mPQ5SX6v;
+        "8SC7T5Ta" = _8SC7T5Ta;
+        "jCEF45jE" = _jCEF45jE;
+        "UlvBjgzs" = _UlvBjgzs;
+        "J92ww5lV" = _J92ww5lV;
+        "50QON5CU" = _50QON5CU;
+        "neoforge-26.2" = _UlvBjgzs;
+        "neoforge-26.1.2" = _jCEF45jE;
+        "neoforge-26.1.1" = _8SC7T5Ta;
+        "neoforge-26.1" = _mPQ5SX6v;
+        "neoforge-1.21.1" = _W9LVkBBw;
+        "neoforge-26.3" = _J92ww5lV;
+        "neoforge-26.4" = _50QON5CU;
+        "fabric-1.20.1" = _EcAJh1CB;
+        "fabric-1.21.1" = _GWK3R7zi;
+        "fabric-26.1" = _EUKKEPdi;
+        "fabric-26.1.1" = _s4zXClzJ;
+        "fabric-26.1.2" = _O0cClS3J;
+        "fabric-26.2" = _cjRjpVV9;
+        "fabric-26.3" = _jTyxLysK;
+        "fabric-26.4" = _haWCr6Tj;
+        "forge-1.20.1" = _y4KH9S1p;
+        "forge-1.21.1" = _dYDDeDYH;
         "pkg-1.0.0" = _CRsmlbRE;
         "pkg-1.0.1" = _KuD793tb;
         "pkg-1.0.2" = _IDuhgfWT;
         "pkg-1.0.3" = _8vsA6ZeA;
-        "default" = _8vsA6ZeA;
+        "pkg-1.0.4" = _50QON5CU;
+        "default" = _50QON5CU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-party-x-waystones";

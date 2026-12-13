@@ -216,6 +216,46 @@ let
             "file" = "SiliconeDolls-neoforge-26.3-1.0.0+build.72.jar";
             "hash" = "sha512-RZ3Pef077JkQg1A5WtxYHihqJjOI0bI/+NsEn2ibbdbQkXmDvvHrd4f8xcfW4rPwqrzkvjz5omc0izGAsjvTng==";
         };
+        _ITMMZiYJ = {
+            "id" = "ITMMZiYJ";
+            "file" = "SiliconeDolls-neoforge-1.21.1-1.0.0+build.76.jar";
+            "hash" = "sha512-3VUx6zeB3M8XrNnHPJXXOh4ptVVHxpRBCcAtBeQMnaEo/ozk9pa2QrEIF9gympdVsTLV4zogId3Y5HyEysa/Ow==";
+        };
+        _rKUWsKya = {
+            "id" = "rKUWsKya";
+            "file" = "silicone_dolls-1.0.0+build.79-mc1.21.11.jar";
+            "hash" = "sha512-o0oSqMNhDBJAUHRLUDk88/SbrSs+fZHK52gNPui/+8rXHTtOyiXfRQjGB8mtZGwurxn1NPRkuZRbWrjJ7XW8Cw==";
+        };
+        _ihukFFHm = {
+            "id" = "ihukFFHm";
+            "file" = "silicone_dolls-1.0.0+build.80-mc26.1.2.jar";
+            "hash" = "sha512-B13aknYb6kJRP29X6uR8ptRZ2d0vqG0nTXIxrirwEPCy6+wRmJy2zvnKScmZI7liBnbRfLRG5Ed5GfwvAJwkmA==";
+        };
+        _rh1prC1l = {
+            "id" = "rh1prC1l";
+            "file" = "SiliconeDolls-neoforge-26.3-1.0.0+build.82.jar";
+            "hash" = "sha512-sOCoIV0WrLafMXWgwD3blgmd745YN66TQDJb0KMwEpffeZ6yk+k2Xiw4F61IzkGRuGK8EK4u06aKynBa4JoXUA==";
+        };
+        _MYdw0c6I = {
+            "id" = "MYdw0c6I";
+            "file" = "SiliconeDolls-neoforge-26.2-1.0.0+build.81.jar";
+            "hash" = "sha512-bmj4JNlZTn5dcRgY3jKyo9x823/tRd2LaFxxt4Guxe7ppRABwsi3+ljTqp6mSuzV9qVIx8jWPm5iduvYWXqSaw==";
+        };
+        _q9qjHoOJ = {
+            "id" = "q9qjHoOJ";
+            "file" = "silicone_dolls-1.0.0+build.78-mc1.21.10.jar";
+            "hash" = "sha512-Ry522+6b8W2WjGUMRhGtgWmYXpx8yNk3bqc2bzmyMY7hqdwHQwdSEHE3+uLDQCEzIKLKiaVJILliXtqMqpQ3gw==";
+        };
+        _j9n6FUia = {
+            "id" = "j9n6FUia";
+            "file" = "SiliconeDolls-neoforge-1.21.8-1.0.0+build.77.jar";
+            "hash" = "sha512-6I23ZxEHslxcXZSds+fXVSZ1bXa+cuPdNvPhkubKX6HGTrO8qY/M4dRSK8/ELk9H39CtRsnfHGrnU/1QjduWLA==";
+        };
+        _8TvThsuT = {
+            "id" = "8TvThsuT";
+            "file" = "SiliconeDolls-neoforge-26.4-1.0.0+build.83.jar";
+            "hash" = "sha512-Qh7f5WR2vwVGKZqFbqlA2V8upbhtWN52mMxt2o8Ztwu0VSVDK2uPqGSg4+77F1H19HtHow9qqZvHGsaqRsQy/A==";
+        };
     in {
         "OOcfyWCH" = _OOcfyWCH;
         "1HLoO8ND" = _1HLoO8ND;
@@ -260,12 +300,22 @@ let
         "zlmAclQM" = _zlmAclQM;
         "Q1OaLXSG" = _Q1OaLXSG;
         "Z17JLQ3N" = _Z17JLQ3N;
-        "neoforge-1.21.1" = _Lif5JATe;
-        "neoforge-1.21.8" = _Q1OaLXSG;
-        "neoforge-1.21.10" = _zlmAclQM;
-        "neoforge-26.1.2" = _XRS7zU5d;
-        "neoforge-26.2" = _7L9R7Utc;
-        "neoforge-26.3" = _Z17JLQ3N;
+        "ITMMZiYJ" = _ITMMZiYJ;
+        "rKUWsKya" = _rKUWsKya;
+        "ihukFFHm" = _ihukFFHm;
+        "rh1prC1l" = _rh1prC1l;
+        "MYdw0c6I" = _MYdw0c6I;
+        "q9qjHoOJ" = _q9qjHoOJ;
+        "j9n6FUia" = _j9n6FUia;
+        "8TvThsuT" = _8TvThsuT;
+        "neoforge-1.21.1" = _ITMMZiYJ;
+        "neoforge-1.21.8" = _j9n6FUia;
+        "neoforge-1.21.10" = _q9qjHoOJ;
+        "neoforge-26.1.2" = _ihukFFHm;
+        "neoforge-26.2" = _MYdw0c6I;
+        "neoforge-26.3" = _rh1prC1l;
+        "neoforge-1.21.11" = _rKUWsKya;
+        "neoforge-26.4" = _8TvThsuT;
         "pkg-1.0.0+build.20" = _OOcfyWCH;
         "pkg-1.0.0+build.22" = _1HLoO8ND;
         "pkg-1.0.0+build.23" = _fGzTI2lg;
@@ -309,7 +359,15 @@ let
         "pkg-1.0.0+build.69" = _zlmAclQM;
         "pkg-1.0.0+build.70" = _Q1OaLXSG;
         "pkg-1.0.0+build.72" = _Z17JLQ3N;
-        "default" = _Z17JLQ3N;
+        "pkg-1.0.0+build.76" = _ITMMZiYJ;
+        "pkg-1.0.0+build.79" = _rKUWsKya;
+        "pkg-1.0.0+build.80" = _ihukFFHm;
+        "pkg-1.0.0+build.82" = _rh1prC1l;
+        "pkg-1.0.0+build.81" = _MYdw0c6I;
+        "pkg-1.0.0+build.78" = _q9qjHoOJ;
+        "pkg-1.0.0+build.77" = _j9n6FUia;
+        "pkg-1.0.0+build.83" = _8TvThsuT;
+        "default" = _8TvThsuT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silicone-dolls";

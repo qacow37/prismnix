@@ -61,6 +61,11 @@ let
             "file" = "EasyPlaceFix-0.6.7.jar";
             "hash" = "sha512-nZss0t8xYwmhxikxrJKpKdpAXDmnhd7++8McHFcGuulcd47SMXVbs2XL/DEv2sqn5C2npu+/pmB7CW9Jd4Sqzw==";
         };
+        _OuBAYAar = {
+            "id" = "OuBAYAar";
+            "file" = "EasyPlaceFix-0.6.8.jar";
+            "hash" = "sha512-qQg9xb107Qzs7H52RvCJuFSxIX4TLV2tBHdbzJaoHAX2tuY0wIW85yrKQi6ciWDzzTwkdZFEkvwYAD/9/ceZgg==";
+        };
     in {
         "sPL24sWX" = _sPL24sWX;
         "kk7E8U03" = _kk7E8U03;
@@ -74,11 +79,13 @@ let
         "oPdzRlj6" = _oPdzRlj6;
         "r8vbhoOz" = _r8vbhoOz;
         "NS9RZPGX" = _NS9RZPGX;
+        "OuBAYAar" = _OuBAYAar;
         "fabric-1.21.11" = _r8vbhoOz;
         "fabric-26.1.1" = _sHUZ8BNx;
         "fabric-26.1.2" = _oPdzRlj6;
         "fabric-26.2" = _oPdzRlj6;
         "fabric-26.3" = _NS9RZPGX;
+        "fabric-26.4" = _OuBAYAar;
         "pkg-0.5.7" = _sPL24sWX;
         "pkg-0.5.8" = _kk7E8U03;
         "pkg-0.5.9" = _sHUZ8BNx;
@@ -91,7 +98,8 @@ let
         "pkg-0.6.6" = _oPdzRlj6;
         "pkg-0.6.6-1.21.11" = _r8vbhoOz;
         "pkg-0.6.7" = _NS9RZPGX;
-        "default" = _NS9RZPGX;
+        "pkg-0.6.8" = _OuBAYAar;
+        "default" = _OuBAYAar;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easyplacefix-fork";

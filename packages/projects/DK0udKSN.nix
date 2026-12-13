@@ -36,6 +36,11 @@ let
             "file" = "alcohol_industry-2.2.3.jar";
             "hash" = "sha512-t3kYGhd+yy8mCYWVVtxe3yQa+MJoj8n/Ah7OA5ScmcjMLZv8ykhpRJ98V4HrtO/d/SfnWNQ/ewFt6FU3lwuupA==";
         };
+        _QpbGeMoQ = {
+            "id" = "QpbGeMoQ";
+            "file" = "alcohol_industry-3.0.jar";
+            "hash" = "sha512-PvhfhmRTKnYqt1HR9WGq83/wb4wUcYrY23EXpKlLcxVxW5go9ERyKrLtCGkOAmotRpior6dw2tiwZ/Mo7b04gA==";
+        };
     in {
         "iwi0ZPmG" = _iwi0ZPmG;
         "30sNmYOR" = _30sNmYOR;
@@ -44,7 +49,8 @@ let
         "td8PIlz1" = _td8PIlz1;
         "2YwopjIZ" = _2YwopjIZ;
         "yAiMVopq" = _yAiMVopq;
-        "neoforge-1.21.1" = _yAiMVopq;
+        "QpbGeMoQ" = _QpbGeMoQ;
+        "neoforge-1.21.1" = _QpbGeMoQ;
         "pkg-1.0" = _iwi0ZPmG;
         "pkg-2.0" = _30sNmYOR;
         "pkg-2.1" = _as7JJdxC;
@@ -52,7 +58,8 @@ let
         "pkg-2.2.1" = _td8PIlz1;
         "pkg-2.2.2" = _2YwopjIZ;
         "pkg-2.2.3" = _yAiMVopq;
-        "default" = _yAiMVopq;
+        "pkg-3.0" = _QpbGeMoQ;
+        "default" = _QpbGeMoQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-alcohol-industry";

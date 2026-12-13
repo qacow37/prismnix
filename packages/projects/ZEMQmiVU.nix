@@ -331,6 +331,26 @@ let
             "file" = "12.0.0-beta+26.4-fabric.jar";
             "hash" = "sha512-DKO/cU/q3EW0Ap8m1H2ODDoZEjNWXCxnYKeNCffYlsUu7Q5L1SGYM3w/I25sx7VOnKjeytRKVYwGWBIc4LdSbg==";
         };
+        _hWM7R1Ui = {
+            "id" = "hWM7R1Ui";
+            "file" = "5.0.1-beta+26.3-neoforge.jar";
+            "hash" = "sha512-1/f1rvhjyKiiYfl8V1277S6y+Rk1iOlMh5fs0Vapg/eoy7X5j/tfB13cIBPTpltmJUzhQpU+OX7pLkTYnFkdcA==";
+        };
+        _dk5ukVTW = {
+            "id" = "dk5ukVTW";
+            "file" = "11.0.1-beta+26.3-fabric.jar";
+            "hash" = "sha512-92cL8/60KmFhonz3BLDrP+Qt73ndK+aFRq6GYCKpySmUljsj3vfT8stiSe0RkU80F8ZQ5K0e6yaj+f+Te3TwsA==";
+        };
+        _xLV71v4n = {
+            "id" = "xLV71v4n";
+            "file" = "6.0.1-beta+26.4-neoforge.jar";
+            "hash" = "sha512-59UHgraYPBxsQS+YQIPvCcOxf63+bY+CnJrH2qPSNwD+7exn6MbtdPshiq77uGs0XGG9xoudWDPd76E5oxXIlg==";
+        };
+        _lTkS0yLN = {
+            "id" = "lTkS0yLN";
+            "file" = "12.0.1-beta+26.4-fabric.jar";
+            "hash" = "sha512-+aflqEZ5s/P3aXgIobkZSFb4jY64GFZgki30YWSsFjn3BmcmOeSzsjgOhl0yICOz8uRRa5zZX8B+aX7/Q+mS1g==";
+        };
     in {
         "fNSKWENE" = _fNSKWENE;
         "dFn7ySkV" = _dFn7ySkV;
@@ -398,6 +418,10 @@ let
         "axnUt5DT" = _axnUt5DT;
         "ITgpeH5k" = _ITgpeH5k;
         "CuYDBtaG" = _CuYDBtaG;
+        "hWM7R1Ui" = _hWM7R1Ui;
+        "dk5ukVTW" = _dk5ukVTW;
+        "xLV71v4n" = _xLV71v4n;
+        "lTkS0yLN" = _lTkS0yLN;
         "fabric-1.20" = _EZmz2pd7;
         "fabric-1.20.1" = _UMF8MnF3;
         "fabric-1.20.2" = _UMF8MnF3;
@@ -426,8 +450,8 @@ let
         "fabric-26.2-rc-2" = _lLARLOv0;
         "fabric-26.2" = _Zxr6XBCO;
         "fabric-26.3-snapshot-1" = _DzDmW0VM;
-        "fabric-26.3" = _utOy5mTH;
-        "fabric-26.4" = _CuYDBtaG;
+        "fabric-26.3" = _dk5ukVTW;
+        "fabric-26.4" = _lTkS0yLN;
         "neoforge-1.21" = _CZbKWphX;
         "neoforge-1.21.1" = _CZbKWphX;
         "neoforge-1.21.11" = _iHIYSsOi;
@@ -435,8 +459,8 @@ let
         "neoforge-26.1.1" = _jvAYjRRD;
         "neoforge-26.1.2" = _jvAYjRRD;
         "neoforge-26.2" = _kp4KVYue;
-        "neoforge-26.3" = _fP8mo52F;
-        "neoforge-26.4" = _ITgpeH5k;
+        "neoforge-26.3" = _hWM7R1Ui;
+        "neoforge-26.4" = _xLV71v4n;
         "pkg-1.0.0" = _fNSKWENE;
         "pkg-1.1.0" = _dFn7ySkV;
         "pkg-1.2.0" = _WYA1WF25;
@@ -503,7 +527,11 @@ let
         "pkg-3.2.2+1.21-fabric" = _axnUt5DT;
         "pkg-6.0.0-beta+26.4-neoforge" = _ITgpeH5k;
         "pkg-12.0.0-beta+26.4-fabric" = _CuYDBtaG;
-        "default" = _CuYDBtaG;
+        "pkg-5.0.1-beta+26.3-neoforge" = _hWM7R1Ui;
+        "pkg-11.0.1-beta+26.3-fabric" = _dk5ukVTW;
+        "pkg-6.0.1-beta+26.4-neoforge" = _xLV71v4n;
+        "pkg-12.0.1-beta+26.4-fabric" = _lTkS0yLN;
+        "default" = _lTkS0yLN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "realistic-campfires";

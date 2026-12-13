@@ -2101,6 +2101,21 @@ let
             "file" = "GlitchCore-neoforge-26.3-26.3.0.0.5.jar";
             "hash" = "sha512-gbWeVFv38Fc1GdGmIdaWGSBYyET8yow+unWg1lR/5v67F/83UsXQecvG9oUNC2YrEZ3FPwbRCdzUya5HWajXLg==";
         };
+        _O9DgdnTS = {
+            "id" = "O9DgdnTS";
+            "file" = "GlitchCore-fabric-26.4-26.3.0.0.6.jar";
+            "hash" = "sha512-v5DE9ewZuWbcjp+Sc1eQayHkSTmOS6kN0KBf2dfVz6KGrguvcQARcbeG2x4T8/Z70CpzICaB2VNkrQEX7vljAQ==";
+        };
+        _EwqaWcCI = {
+            "id" = "EwqaWcCI";
+            "file" = "GlitchCore-neoforge-26.4-26.3.0.0.6.jar";
+            "hash" = "sha512-mfESRJYOQCWZomoUqaYourP68QpkZZGGetVwv/3xAppFj24lbwjB+xyBLGKUU2V7KzFMhSSu72U4hQWX7hWvlQ==";
+        };
+        _tG1xlzbg = {
+            "id" = "tG1xlzbg";
+            "file" = "GlitchCore-forge-26.4-26.3.0.0.6.jar";
+            "hash" = "sha512-KvkhIqZ9vkSzpGPszwulHPlWCPbxJjyiLh2spHphKzeVGEZaYzfs+gpG4/HzvcHooGmat/DcMzWbraBRNmdwrA==";
+        };
     in {
         "rAlH9UVU" = _rAlH9UVU;
         "9XbvDOb3" = _9XbvDOb3;
@@ -2522,6 +2537,9 @@ let
         "kfFeDnrp" = _kfFeDnrp;
         "SKPPEwnV" = _SKPPEwnV;
         "pQgy3bfh" = _pQgy3bfh;
+        "O9DgdnTS" = _O9DgdnTS;
+        "EwqaWcCI" = _EwqaWcCI;
+        "tG1xlzbg" = _tG1xlzbg;
         "forge-1.20.4" = _5dJo9vem;
         "forge-1.20.6" = _VgEdUrLh;
         "forge-1.21" = _gRojlSfz;
@@ -2542,6 +2560,7 @@ let
         "forge-26.1.2" = _uyFrxu03;
         "forge-26.2" = _mWgn5z5M;
         "forge-26.3" = _SKPPEwnV;
+        "forge-26.4" = _tG1xlzbg;
         "fabric-1.20.4" = _OdIJPwzd;
         "fabric-1.20.6" = _MC3MbOsf;
         "fabric-1.21" = _2zGz6n4Q;
@@ -2561,6 +2580,7 @@ let
         "fabric-26.1.2" = _WNtSATXw;
         "fabric-26.2" = _SDUCBYRU;
         "fabric-26.3" = _kfFeDnrp;
+        "fabric-26.4" = _O9DgdnTS;
         "neoforge-1.20.4" = _fjNK5lKo;
         "neoforge-1.20.6" = _nDPHpliv;
         "neoforge-1.21" = _wSIqxYU7;
@@ -2579,6 +2599,7 @@ let
         "neoforge-26.1.2" = _mYUbCfgT;
         "neoforge-26.2" = _POAebwFo;
         "neoforge-26.3" = _pQgy3bfh;
+        "neoforge-26.4" = _EwqaWcCI;
         "pkg-1.0.0.3" = _u2Vbmcgy;
         "pkg-1.0.0.4" = _hUK79iFJ;
         "pkg-1.0.0.5" = _oyG0xasM;
@@ -2717,7 +2738,8 @@ let
         "pkg-26.3.0.0.2" = _Kq5x0CfC;
         "pkg-26.3.0.0.3" = _aaUghyGp;
         "pkg-26.3.0.0.5" = _pQgy3bfh;
-        "default" = _pQgy3bfh;
+        "pkg-26.3.0.0.6" = _tG1xlzbg;
+        "default" = _tG1xlzbg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glitchcore";

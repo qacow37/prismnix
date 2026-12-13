@@ -291,6 +291,106 @@ let
             "file" = "compact-bedwars-hud-1.21.11-forge-1.3.1.jar";
             "hash" = "sha512-K5xvqFxckdg0uoqPOjnyHo4afotBJpnRCh4bbwqKzheiSHJaDL8Pnr83aap0GulABiqbwhtllKsR+oEOO21KnQ==";
         };
+        _wbuHrzAw = {
+            "id" = "wbuHrzAw";
+            "file" = "compact-bedwars-hud-26.4-fabric-1.3.2.jar";
+            "hash" = "sha512-g3bWce+QWJ6Bz0jKwkg4L7PEWihtP5eTZgaAlWzKNgpTwGWkcLhjN6gJt4iKh8f/vAg6SbJYQPFaoQlBVB4S6g==";
+        };
+        _j1h93A7n = {
+            "id" = "j1h93A7n";
+            "file" = "compact-bedwars-hud-26.4-neoforge-1.3.2.jar";
+            "hash" = "sha512-616kzRQb1yimOcfIGGjN8Md5srNqtSxDyFR8FhANLjuMysEq1os6H3SUDAio9ANJnpY7qyxz0EcP4J/z/rhqrw==";
+        };
+        _J94FoMob = {
+            "id" = "J94FoMob";
+            "file" = "compact-bedwars-hud-1.20.1-fabric-1.3.2.jar";
+            "hash" = "sha512-KZouI23W/pWlJcib0aPVpAxTUumKerHY3a2papX4vqPo9zVVnIzUZVxR5ejXPr8cYP3s1/A3BT89VoBRcjH+Dw==";
+        };
+        _O03dEIUB = {
+            "id" = "O03dEIUB";
+            "file" = "compact-bedwars-hud-1.21.1-fabric-1.3.2.jar";
+            "hash" = "sha512-ZLyCOUJIk4rc9dh5ot4adDlvN6J0LCPVhPEvU9S6Vxib9PMQcJVV65YJbeM86iyybHHc8AaU/VC2b2WdbKSXPw==";
+        };
+        _7ZonK1Oz = {
+            "id" = "7ZonK1Oz";
+            "file" = "compact-bedwars-hud-1.21.4-fabric-1.3.2.jar";
+            "hash" = "sha512-4+2w1GF6H7V4dwbg4IfyDZlGn1Gu4OtcCfMmogW5ilGCfhBS5d2y8PfZCTpNAUaVGYlxAkevqvf5W4Cc0FQLdw==";
+        };
+        _P34xOwFi = {
+            "id" = "P34xOwFi";
+            "file" = "compact-bedwars-hud-26.1.x-fabric-1.3.2.jar";
+            "hash" = "sha512-n1LK/85PmjBwcyyMSZtOhH7qmLTcvjve7KDoyQ7XuNhd5kjVmJ97+NlsbmU3Dtag2Q+7wM8vxMeoFVUyTiM2Bw==";
+        };
+        _YAns63Yz = {
+            "id" = "YAns63Yz";
+            "file" = "compact-bedwars-hud-26.2-fabric-1.3.2.jar";
+            "hash" = "sha512-hDXZWTvH4LyjeiipzDC3ad/BmItBTDnPJrBHkQ9IDkNqU6b6jN9CSyz345pnZlTK5UAQ8bdJoTG1Ex3dUKUB7A==";
+        };
+        _A3ekx4hj = {
+            "id" = "A3ekx4hj";
+            "file" = "compact-bedwars-hud-26.3-fabric-1.3.2.jar";
+            "hash" = "sha512-yai64wa29tz738xymWGPzNfcq4eteiIyTIzqXNP70CTh0ID4RbVrnG0RMBQKemml9ZrDDufzjEIUzIRjWz43GA==";
+        };
+        _47PBNiEh = {
+            "id" = "47PBNiEh";
+            "file" = "compact-bedwars-hud-1.20.1-forge-1.3.2.jar";
+            "hash" = "sha512-mTqtBPJQp5yai6ufVOdXbA/0o5IEGlRYPUnxeb0bliwO0WknohlisfY5/mqpuFZBG49sHBxclhuLwOwDxmZk4Q==";
+        };
+        _DQugMRY3 = {
+            "id" = "DQugMRY3";
+            "file" = "compact-bedwars-hud-1.21.1-forge-1.3.2.jar";
+            "hash" = "sha512-Vpu0KHWECvnPhqB8m5aPC3rPoZSLMfL4RdesNZo2lxQmGyHoQfZ6WCZ4xLJClW4xLizOljWYDhZFJpD3K5F/6Q==";
+        };
+        _6DmPGD9q = {
+            "id" = "6DmPGD9q";
+            "file" = "compact-bedwars-hud-1.21.11-forge-1.3.2.jar";
+            "hash" = "sha512-gEzsR/Q63boZ3FXIIb2AZq9SIy5tLQafaTWSAEzqE49aQ4SS6SzH3PnGFKyvELsHUSRk29n0j3dTUXv/Dl6UlA==";
+        };
+        _1YwCJHed = {
+            "id" = "1YwCJHed";
+            "file" = "compact-bedwars-hud-1.8.9-forge-1.3.2.jar";
+            "hash" = "sha512-MOgbaNr1OQzJqSyi0wtCJQ1+m6iTFZrkCDKIpBiPM9W/Mhy1TsGSM1dQ+5CroJSXGclu6RA9/s5/D7l0rDmZUw==";
+        };
+        _9Zf6HH90 = {
+            "id" = "9Zf6HH90";
+            "file" = "compact-bedwars-hud-26.2-forge-1.3.2.jar";
+            "hash" = "sha512-fHJ3lBOs4vqFnzVwdoNrO7lpK8IudM+9ZWtUVv5OnZ7GwjJZVI56SN7KuGTRxqQK41zFGQahQfcsSCam3xbgcQ==";
+        };
+        _t1NldiCD = {
+            "id" = "t1NldiCD";
+            "file" = "compact-bedwars-hud-26.3-forge-1.3.2.jar";
+            "hash" = "sha512-nB8dD99Yp7M1xSRJdQsNqwT5a0CKaN2smiAsxtpY53NOORPr04xhAH3rUQ5n3J1mZpNBc4ljhPCuuhz85yhLOA==";
+        };
+        _5UBzdkbw = {
+            "id" = "5UBzdkbw";
+            "file" = "compact-bedwars-hud-1.20.1-neoforge-1.3.2.jar";
+            "hash" = "sha512-Ty1Phehevh8OIgjAAySkF2LoPMLH95H2BtiD0gViCSt112nw5c8EiYkChdwHAfmCbaS99JBiKGYUWo32Yb64/g==";
+        };
+        _wWLX6SI6 = {
+            "id" = "wWLX6SI6";
+            "file" = "compact-bedwars-hud-1.21.1-neoforge-1.3.2.jar";
+            "hash" = "sha512-g+q2uOiI7/XOYBoANykQ4oum3UubKsqGUrg92YQwG9QnUv4Uiko/0YzW0kZUEa2/03XNDFJWM7MWk2/Qf9a20w==";
+        };
+        _w9v7jVdr = {
+            "id" = "w9v7jVdr";
+            "file" = "compact-bedwars-hud-1.21.11-neoforge-1.3.2.jar";
+            "hash" = "sha512-JRnmnIPdiH04KRIjz5ydegSqBeQCvRqmIWyKG6DP/VN+mp7R9K7YtkPCmID8TPPX8bkyy7cqxwRbpzux9yYE0Q==";
+        };
+        _qJHRjNzD = {
+            "id" = "qJHRjNzD";
+            "file" = "compact-bedwars-hud-26.2-neoforge-1.3.2.jar";
+            "hash" = "sha512-wse/s9BpwZ7aBZwBa4qiELnJrcf3oTiNR1FJGM0jjc4R+rXMNLHJNfV3qRo2iCgW9iXatGHunhLlTlgdVFVNOg==";
+        };
+        _xqKoKo23 = {
+            "id" = "xqKoKo23";
+            "file" = "compact-bedwars-hud-26.3-neoforge-1.3.2.jar";
+            "hash" = "sha512-0gurzHQgbD3Uq9N14BTfKWA8YonpgnnXpbL5Y+mbP/QGMqplfkzV7INVzqPTnEblehIW4BRKZofdiIkcZ2XHWg==";
+        };
+        _5b1mxwtO = {
+            "id" = "5b1mxwtO";
+            "file" = "compact-bedwars-hud-1.21.11-fabric-1.3.2.jar";
+            "hash" = "sha512-xezPIf2PN0rwYfg2IYH8cmcncqeAOPn8ATf51rhVQB+oLH2kQiD/0eCfoj0x+DZzbDXmD6epMW2vXEmT/A7oIg==";
+        };
     in {
         "ewQD1Zxk" = _ewQD1Zxk;
         "ArA0gKKn" = _ArA0gKKn;
@@ -350,26 +450,48 @@ let
         "ARgDzakz" = _ARgDzakz;
         "9dlCivp5" = _9dlCivp5;
         "NunB69wp" = _NunB69wp;
-        "fabric-1.21.11" = _5sHaNVwk;
-        "fabric-1.21.1" = _wDdJZr8W;
-        "fabric-1.20.1" = _ivyqBStp;
-        "fabric-1.21.4" = _eIHjeByX;
-        "fabric-26.1" = _juqn65lT;
-        "fabric-26.1.1" = _juqn65lT;
-        "fabric-26.1.2" = _juqn65lT;
-        "fabric-26.2" = _LoiBgQOy;
-        "fabric-26.3" = _DoZijEuV;
-        "forge-1.21.1" = _wCdmWczC;
-        "forge-1.20.1" = _VpUyKZ26;
-        "forge-1.8.9" = _7JMFiYue;
-        "forge-26.3" = _r4MY1h13;
-        "forge-26.2" = _ARgDzakz;
-        "forge-1.21.11" = _NunB69wp;
-        "neoforge-1.20.1" = _vrZA18TQ;
-        "neoforge-1.21.1" = _CyGrllV2;
-        "neoforge-26.3" = _vTKrytHh;
-        "neoforge-26.2" = _xAuSysn0;
-        "neoforge-1.21.11" = _9dlCivp5;
+        "wbuHrzAw" = _wbuHrzAw;
+        "j1h93A7n" = _j1h93A7n;
+        "J94FoMob" = _J94FoMob;
+        "O03dEIUB" = _O03dEIUB;
+        "7ZonK1Oz" = _7ZonK1Oz;
+        "P34xOwFi" = _P34xOwFi;
+        "YAns63Yz" = _YAns63Yz;
+        "A3ekx4hj" = _A3ekx4hj;
+        "47PBNiEh" = _47PBNiEh;
+        "DQugMRY3" = _DQugMRY3;
+        "6DmPGD9q" = _6DmPGD9q;
+        "1YwCJHed" = _1YwCJHed;
+        "9Zf6HH90" = _9Zf6HH90;
+        "t1NldiCD" = _t1NldiCD;
+        "5UBzdkbw" = _5UBzdkbw;
+        "wWLX6SI6" = _wWLX6SI6;
+        "w9v7jVdr" = _w9v7jVdr;
+        "qJHRjNzD" = _qJHRjNzD;
+        "xqKoKo23" = _xqKoKo23;
+        "5b1mxwtO" = _5b1mxwtO;
+        "fabric-1.21.11" = _5b1mxwtO;
+        "fabric-1.21.1" = _O03dEIUB;
+        "fabric-1.20.1" = _J94FoMob;
+        "fabric-1.21.4" = _7ZonK1Oz;
+        "fabric-26.1" = _P34xOwFi;
+        "fabric-26.1.1" = _P34xOwFi;
+        "fabric-26.1.2" = _P34xOwFi;
+        "fabric-26.2" = _YAns63Yz;
+        "fabric-26.3" = _A3ekx4hj;
+        "fabric-26.4" = _wbuHrzAw;
+        "forge-1.21.1" = _DQugMRY3;
+        "forge-1.20.1" = _47PBNiEh;
+        "forge-1.8.9" = _1YwCJHed;
+        "forge-26.3" = _t1NldiCD;
+        "forge-26.2" = _9Zf6HH90;
+        "forge-1.21.11" = _6DmPGD9q;
+        "neoforge-1.20.1" = _5UBzdkbw;
+        "neoforge-1.21.1" = _wWLX6SI6;
+        "neoforge-26.3" = _xqKoKo23;
+        "neoforge-26.2" = _qJHRjNzD;
+        "neoforge-1.21.11" = _w9v7jVdr;
+        "neoforge-26.4" = _j1h93A7n;
         "pkg-1.0" = _ewQD1Zxk;
         "pkg-1.1" = _g4dRdqtC;
         "pkg-1.2" = _MoUKJZVm;
@@ -377,7 +499,8 @@ let
         "pkg-1.2.2" = _sNxe9Ag2;
         "pkg-1.3" = _lo34ByLX;
         "pkg-1.3.1" = _NunB69wp;
-        "default" = _NunB69wp;
+        "pkg-1.3.2" = _5b1mxwtO;
+        "default" = _5b1mxwtO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "compact-bedwars-hud";

@@ -161,6 +161,16 @@ let
             "file" = "lookme-1.3.6-mc26.3.jar";
             "hash" = "sha512-vOwT4acJyUd8u85CeqPCV79WFPzje+94jWudtz7qduw2hZYW0z8arugnkb24EuA9gCXgQZ9QJ3QnAgK4RVZOIg==";
         };
+        _1TLrxTy0 = {
+            "id" = "1TLrxTy0";
+            "file" = "Lookme+v1.3.7-mc26.4.zip";
+            "hash" = "sha512-6zIim3ZJy1q+O2YqNPNsu9EHreO6zNYsZ7OWyKx/E3qg4xcgivnntaK3G6i9cX4W+yZCicJQJt01HCvLD0x8oQ==";
+        };
+        _gyBCqnPl = {
+            "id" = "gyBCqnPl";
+            "file" = "lookme-1.3.7-mc26.4.jar";
+            "hash" = "sha512-cjG3kTjisD3/ayMrqyVhEgMImYjzbsPSAUH+Iip8c07JFd12xCyPje8eJR5/FxvFZADc8AUiFB3hbOE+ieZpQQ==";
+        };
     in {
         "vFQogdfI" = _vFQogdfI;
         "eicyFXr4" = _eicyFXr4;
@@ -194,6 +204,8 @@ let
         "JTKz8Xnm" = _JTKz8Xnm;
         "L38zhWEk" = _L38zhWEk;
         "kK4NcTjx" = _kK4NcTjx;
+        "1TLrxTy0" = _1TLrxTy0;
+        "gyBCqnPl" = _gyBCqnPl;
         "datapack-1.19" = _vFQogdfI;
         "datapack-1.19.1" = _vFQogdfI;
         "datapack-1.19.2" = _vFQogdfI;
@@ -222,6 +234,7 @@ let
         "datapack-26.1.2" = _zezz9cd4;
         "datapack-26.2" = _ec1BI9YD;
         "datapack-26.3" = _L38zhWEk;
+        "datapack-26.4" = _1TLrxTy0;
         "fabric-1.20.2" = _bmm34FG5;
         "fabric-1.20.3" = _cPZuBSw4;
         "fabric-1.20.4" = _cPZuBSw4;
@@ -244,6 +257,7 @@ let
         "fabric-26.1.2" = _HH4KlBOr;
         "fabric-26.2" = _JTKz8Xnm;
         "fabric-26.3" = _kK4NcTjx;
+        "fabric-26.4" = _gyBCqnPl;
         "forge-1.20.2" = _bmm34FG5;
         "forge-1.20.3" = _cPZuBSw4;
         "forge-1.20.4" = _cPZuBSw4;
@@ -266,6 +280,7 @@ let
         "forge-26.1.2" = _HH4KlBOr;
         "forge-26.2" = _JTKz8Xnm;
         "forge-26.3" = _kK4NcTjx;
+        "forge-26.4" = _gyBCqnPl;
         "quilt-1.20.2" = _bmm34FG5;
         "quilt-1.20.3" = _cPZuBSw4;
         "quilt-1.20.4" = _cPZuBSw4;
@@ -288,6 +303,7 @@ let
         "quilt-26.1.2" = _HH4KlBOr;
         "quilt-26.2" = _JTKz8Xnm;
         "quilt-26.3" = _kK4NcTjx;
+        "quilt-26.4" = _gyBCqnPl;
         "neoforge-1.21.2" = _2vx7Jrt9;
         "neoforge-1.21.3" = _2vx7Jrt9;
         "neoforge-1.21.4" = _9HTzcqvY;
@@ -303,6 +319,7 @@ let
         "neoforge-26.1.2" = _HH4KlBOr;
         "neoforge-26.2" = _JTKz8Xnm;
         "neoforge-26.3" = _kK4NcTjx;
+        "neoforge-26.4" = _gyBCqnPl;
         "pkg-1.2" = _eicyFXr4;
         "pkg-1.2.1" = _A7X8ovk0;
         "pkg-1.2.1+mod" = _bmm34FG5;
@@ -334,7 +351,9 @@ let
         "pkg-1.3.5-mc26.2+mod" = _JTKz8Xnm;
         "pkg-1.3.6-mc26.3" = _L38zhWEk;
         "pkg-1.3.6-mc26.3+mod" = _kK4NcTjx;
-        "default" = _kK4NcTjx;
+        "pkg-1.3.7-mc26.4" = _1TLrxTy0;
+        "pkg-1.3.7-mc26.4+mod" = _gyBCqnPl;
+        "default" = _gyBCqnPl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lookme";

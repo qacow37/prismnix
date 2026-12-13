@@ -236,6 +236,21 @@ let
             "file" = "nicerportals-forge-2.0.4+26.3.jar";
             "hash" = "sha512-8z6NzZAz+MnKTRXCGobu1+0csrcXDHQ+S/pMJSvJCSy8X9S9VNzAV98Os0S7HXeaywT6MFhmeQlnNjaLfTFsTw==";
         };
+        _kWEPHElT = {
+            "id" = "kWEPHElT";
+            "file" = "nicerportals-forge-2.0.4+26.4.jar";
+            "hash" = "sha512-Cim3TmXk1Jys+mVqHKTyx4s6CuQHn3Ir4rxHyKejByq9U5vQuQlVfSNtNdEMfiMxkjyLx3dVi9lgXaE5ynMeqA==";
+        };
+        _jGzVilAS = {
+            "id" = "jGzVilAS";
+            "file" = "nicerportals-neoforge-2.0.4+26.4.jar";
+            "hash" = "sha512-ybc/sKfSB9q1xm1hKE9SzkbWA7475Eigho6jDm9w7xB/2Kyeok9tutpd9yKGhWX5goxlWFGWG6Y1aSNXTJcLfw==";
+        };
+        _uGSHO8dL = {
+            "id" = "uGSHO8dL";
+            "file" = "nicerportals-fabric-2.0.4+26.4.jar";
+            "hash" = "sha512-p0jLXoH4NJyjWKBH1pY2VvzyWLxjrebIzrenTuTapED2QIa4tw6Ia7Mv+1tIIjYFN449opyQRr832VGPs1Qh3w==";
+        };
     in {
         "ghlb3eEO" = _ghlb3eEO;
         "OUxzhvBi" = _OUxzhvBi;
@@ -284,6 +299,9 @@ let
         "8anaF0S0" = _8anaF0S0;
         "prDIysgi" = _prDIysgi;
         "KZdT4bAD" = _KZdT4bAD;
+        "kWEPHElT" = _kWEPHElT;
+        "jGzVilAS" = _jGzVilAS;
+        "uGSHO8dL" = _uGSHO8dL;
         "fabric-1.19" = _NgJWVbuN;
         "fabric-1.18.2" = _OUxzhvBi;
         "fabric-1.19.1" = _NgJWVbuN;
@@ -314,6 +332,7 @@ let
         "fabric-26.1.2" = _eHLDgJYy;
         "fabric-26.2" = _JUXI08az;
         "fabric-26.3" = _prDIysgi;
+        "fabric-26.4" = _uGSHO8dL;
         "quilt-1.19" = _NgJWVbuN;
         "quilt-1.19.1" = _NgJWVbuN;
         "quilt-1.19.2" = _NgJWVbuN;
@@ -343,16 +362,19 @@ let
         "quilt-26.1.2" = _w9yYvwCM;
         "quilt-26.2" = _JUXI08az;
         "quilt-26.3" = _prDIysgi;
+        "quilt-26.4" = _uGSHO8dL;
         "forge-26.1" = _dCMFnc9q;
         "forge-26.1.1" = _dCMFnc9q;
         "forge-26.1.2" = _dCMFnc9q;
         "forge-26.2" = _TtJOSHUh;
         "forge-26.3" = _KZdT4bAD;
+        "forge-26.4" = _kWEPHElT;
         "neoforge-26.1" = _qNOsOV1W;
         "neoforge-26.1.1" = _qNOsOV1W;
         "neoforge-26.1.2" = _qNOsOV1W;
         "neoforge-26.2" = _ffJMdVHi;
         "neoforge-26.3" = _8anaF0S0;
+        "neoforge-26.4" = _jGzVilAS;
         "pkg-1.0.0+1.19" = _ghlb3eEO;
         "pkg-1.0.0+1.18.2" = _OUxzhvBi;
         "pkg-1.0.1+1.19" = _NgJWVbuN;
@@ -400,7 +422,10 @@ let
         "pkg-2.0.4+26.3-neoforge" = _8anaF0S0;
         "pkg-2.0.4+26.3-fabric" = _prDIysgi;
         "pkg-2.0.4+26.3-forge" = _KZdT4bAD;
-        "default" = _KZdT4bAD;
+        "pkg-2.0.4+26.4-forge" = _kWEPHElT;
+        "pkg-2.0.4+26.4-neoforge" = _jGzVilAS;
+        "pkg-2.0.4+26.4-fabric" = _uGSHO8dL;
+        "default" = _uGSHO8dL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nicer-portals";

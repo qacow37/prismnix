@@ -66,6 +66,16 @@ let
             "file" = "cobblemondungeon-3.0.1.jar";
             "hash" = "sha512-BJPMpyffbej1rJxk9TEfomMy2QwXtDIhCW1Sw1O12TU0PKTQv930SDRBXLoSKOfhXSd8MMRQZEjt/H+6ZJ1Zmw==";
         };
+        _NnQFXn9a = {
+            "id" = "NnQFXn9a";
+            "file" = "cobblemondungeon-fabric-1.21.1-3.1.0.jar";
+            "hash" = "sha512-2rxmf4lFUA6fArdf2Cxl+0zysajsjYwXMoXbBEbtlMvJuOmvItuUZMe9J52ElSrbfAO8yfEJthIyyxoF/Oe9xg==";
+        };
+        _Jn9MCPQp = {
+            "id" = "Jn9MCPQp";
+            "file" = "cobblemondungeon-neoforge-1.21.1-3.1.0.jar";
+            "hash" = "sha512-ONA2GPcj4EkhKZmz147e4KJnqGK4wKTD0TJWXZsCIcGFZG2lxBDxI56u38UlF9yJlZMwTWaRnc3xLyfLMP6uUg==";
+        };
     in {
         "rZfdDcFE" = _rZfdDcFE;
         "is4NBvqy" = _is4NBvqy;
@@ -80,7 +90,10 @@ let
         "aGuez406" = _aGuez406;
         "q3lwXKv5" = _q3lwXKv5;
         "UhclCCoK" = _UhclCCoK;
-        "fabric-1.21.1" = _UhclCCoK;
+        "NnQFXn9a" = _NnQFXn9a;
+        "Jn9MCPQp" = _Jn9MCPQp;
+        "fabric-1.21.1" = _NnQFXn9a;
+        "neoforge-1.21.1" = _Jn9MCPQp;
         "pkg-1.0" = _rZfdDcFE;
         "pkg-1.1" = _is4NBvqy;
         "pkg-1.2" = _8zETz7FN;
@@ -94,7 +107,8 @@ let
         "pkg-2.0.1" = _aGuez406;
         "pkg-3.0.0" = _q3lwXKv5;
         "pkg-3.0.1" = _UhclCCoK;
-        "default" = _UhclCCoK;
+        "pkg-3.1.0" = _Jn9MCPQp;
+        "default" = _Jn9MCPQp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-dungeon";

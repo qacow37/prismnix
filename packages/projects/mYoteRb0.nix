@@ -76,6 +76,11 @@ let
             "file" = "EasyNavigator+26.3-1.7.0.jar";
             "hash" = "sha512-o4tXNP/bJvKafEFR1M8bt9FmBnQgSQsKjJlTtX43jPgklp/1vgdmv57xvrkDgdOBXa0T1RCbZBRUhUM0eU8tzw==";
         };
+        _HFAV6d1y = {
+            "id" = "HFAV6d1y";
+            "file" = "EasyNavigator+26.4-1.8.0.jar";
+            "hash" = "sha512-VHr9XKiEUXAA+tIuUn0WOgnFavhqzWfpyRK6qV9ONLaxv5zwsrWKmkGFoKCw2I8rSv1V2MNuocecm7iZ4NLCqA==";
+        };
     in {
         "GBkmvZB9" = _GBkmvZB9;
         "8glLJORI" = _8glLJORI;
@@ -92,6 +97,7 @@ let
         "TtxbyAbX" = _TtxbyAbX;
         "E9aAHISD" = _E9aAHISD;
         "Cc7aaOF2" = _Cc7aaOF2;
+        "HFAV6d1y" = _HFAV6d1y;
         "fabric-1.20" = _wEhxJivj;
         "fabric-1.20.1" = _wEhxJivj;
         "fabric-1.20.2" = _wEhxJivj;
@@ -105,6 +111,7 @@ let
         "fabric-1.21.5" = _TtxbyAbX;
         "fabric-1.21.11" = _E9aAHISD;
         "fabric-26.3" = _Cc7aaOF2;
+        "fabric-26.4" = _HFAV6d1y;
         "pkg-1.0.3" = _GBkmvZB9;
         "pkg-1.0.4" = _8glLJORI;
         "pkg-1.0.5" = _suCSzJqy;
@@ -119,7 +126,8 @@ let
         "pkg-1.5.0" = _TtxbyAbX;
         "pkg-1.6.0" = _E9aAHISD;
         "pkg-1.7.0" = _Cc7aaOF2;
-        "default" = _Cc7aaOF2;
+        "pkg-1.8.0" = _HFAV6d1y;
+        "default" = _HFAV6d1y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easynavigator";

@@ -621,6 +621,31 @@ let
             "file" = "clifftree-4.0.3-neoforge-26.3.jar";
             "hash" = "sha512-gk8hHEUFWD2Chd2rGzF/9VzHZvEfbx1IxbpnDWj4RmLILneebq2akMCUVRCWWIMYPoVhP2P+D2R7OqnFzREhKg==";
         };
+        _Y4Qst86E = {
+            "id" = "Y4Qst86E";
+            "file" = "clifftree-4.0.4-datapack-26.3.zip";
+            "hash" = "sha512-Gv6uO5TpQlYNKgBD0W7v06cQbLlorc7qq/QRXAwu+Y+xoM9lWNWrpDDSB5YAN6txDxzLuu5ncu4Weol7cnuhQQ==";
+        };
+        _1yT3AF1H = {
+            "id" = "1yT3AF1H";
+            "file" = "clifftree-4.0.4-fabric-26.3.jar";
+            "hash" = "sha512-pM+etaEJNfgTO5683S/Vi0xV7nH3SVLjt8sxYH9X9mGTn3bhVVKPIv76/cYSRElrbeAi5R1v4H57CHkX615lVQ==";
+        };
+        _SwCppAUh = {
+            "id" = "SwCppAUh";
+            "file" = "clifftree-4.0.4-neoforge-26.3.jar";
+            "hash" = "sha512-Xlf+AbzMTr3qXFGMvRaSKqUyOimsHmLdKmQ7PHdSVQKfsIdTFE6d4Zbi5ZKuFpvqifOnT74wxV/4W6UBmnC3zw==";
+        };
+        _YC5Gxf9y = {
+            "id" = "YC5Gxf9y";
+            "file" = "clifftree-4.1.0-fabric-26.4.jar";
+            "hash" = "sha512-H3aIqkyMeoMnwaIYgHH9LzVzXSkFAI8RBRUYwagcVNEMvd17Nhykq+3cvz+I7CGBdB3zA+G09WtbjsQGjthiyw==";
+        };
+        _vcHFQcYa = {
+            "id" = "vcHFQcYa";
+            "file" = "clifftree-4.1.0-datapack-26.4.zip";
+            "hash" = "sha512-k1y1je6EiR54wymKdS4Ezn9inQM+RicaCZayvYlSsA2S/A94McySbCSNIHDO8Mnfx8uiYVn8HaHHoPUicy2mUA==";
+        };
     in {
         "1BnsKjXx" = _1BnsKjXx;
         "5QJa1kbV" = _5QJa1kbV;
@@ -746,6 +771,11 @@ let
         "ZzRlvlfd" = _ZzRlvlfd;
         "9fkOfcYE" = _9fkOfcYE;
         "upXJw45f" = _upXJw45f;
+        "Y4Qst86E" = _Y4Qst86E;
+        "1yT3AF1H" = _1yT3AF1H;
+        "SwCppAUh" = _SwCppAUh;
+        "YC5Gxf9y" = _YC5Gxf9y;
+        "vcHFQcYa" = _vcHFQcYa;
         "datapack-1.20.6" = _tunM4khR;
         "datapack-1.21" = _98ZAHkEw;
         "datapack-1.20" = _Md8He7V7;
@@ -769,7 +799,8 @@ let
         "datapack-26.1.1" = _XsHNvuCq;
         "datapack-26.1.2" = _XsHNvuCq;
         "datapack-26.2" = _7dJz6Ueu;
-        "datapack-26.3" = _ZzRlvlfd;
+        "datapack-26.3" = _Y4Qst86E;
+        "datapack-26.4" = _vcHFQcYa;
         "forge-1.20.6" = _W0iHVUXr;
         "forge-1.21" = _tKrr4oPS;
         "forge-1.20" = _lbI2bxcb;
@@ -812,7 +843,8 @@ let
         "fabric-26.1.1" = _ccmOs0V8;
         "fabric-26.1.2" = _ccmOs0V8;
         "fabric-26.2" = _IjSX8Uet;
-        "fabric-26.3" = _9fkOfcYE;
+        "fabric-26.3" = _1yT3AF1H;
+        "fabric-26.4" = _YC5Gxf9y;
         "quilt-1.20.6" = _3qqFq49T;
         "quilt-1.21" = _tKrr4oPS;
         "quilt-1.20" = _gXCqCFu7;
@@ -854,7 +886,7 @@ let
         "neoforge-26.1.1" = _ccmOs0V8;
         "neoforge-26.1.2" = _ccmOs0V8;
         "neoforge-26.2" = _fANniPNt;
-        "neoforge-26.3" = _upXJw45f;
+        "neoforge-26.3" = _SwCppAUh;
         "pkg-1.0" = _1BnsKjXx;
         "pkg-1.0+mod" = _yTPFuAqm;
         "pkg-1.1" = _Xcd6n37V;
@@ -935,7 +967,12 @@ let
         "pkg-4.0.3-datapack-26.3" = _ZzRlvlfd;
         "pkg-4.0.3-fabric-26.3" = _9fkOfcYE;
         "pkg-4.0.3-neoforge-26.3" = _upXJw45f;
-        "default" = _upXJw45f;
+        "pkg-4.0.4-datapack-26.3" = _Y4Qst86E;
+        "pkg-4.0.4-fabric-26.3" = _1yT3AF1H;
+        "pkg-4.0.4-neoforge-26.3" = _SwCppAUh;
+        "pkg-4.1.0-fabric-26.4" = _YC5Gxf9y;
+        "pkg-4.1.0-datapack-26.4" = _vcHFQcYa;
+        "default" = _vcHFQcYa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clifftree";

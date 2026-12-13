@@ -111,6 +111,11 @@ let
             "file" = "armored-elytra-1.15.1.jar";
             "hash" = "sha512-XyXQCigIknbFO4nHvKfnNnjjYUN/ECiOfvgvu/BHVyuzscnuhnZLj/xjZpvPoQyxqsC3ZTrBLBu0gBrxM5wDsg==";
         };
+        _vcyvFcV2 = {
+            "id" = "vcyvFcV2";
+            "file" = "armored-elytra-1.17.0.jar";
+            "hash" = "sha512-zvtEo1+GTDHJd0k44sYIMdhNRifMzJGytiWHl3YxaFF+ibhNoKb5CgVTjWsV7f6X5VHDzSBul9A4z9Cp4Gt2ww==";
+        };
     in {
         "T3LJWohg" = _T3LJWohg;
         "DEGWVZwj" = _DEGWVZwj;
@@ -134,6 +139,7 @@ let
         "OovAb5I5" = _OovAb5I5;
         "Oe6DS1BQ" = _Oe6DS1BQ;
         "ogOWP4Bv" = _ogOWP4Bv;
+        "vcyvFcV2" = _vcyvFcV2;
         "fabric-1.21" = _DEGWVZwj;
         "fabric-1.21.1" = _FUhz9xnX;
         "fabric-1.21.2" = _L0yShNav;
@@ -151,6 +157,7 @@ let
         "fabric-26.1.2" = _fYjUcMhW;
         "fabric-26.2" = _ogOWP4Bv;
         "fabric-26.3" = _Oe6DS1BQ;
+        "fabric-26.4" = _vcyvFcV2;
         "datapack-1.21.4" = _4WUlRc4K;
         "pkg-1.0.0" = _T3LJWohg;
         "pkg-1.0.1" = _DEGWVZwj;
@@ -174,7 +181,8 @@ let
         "pkg-1.15.0" = _OovAb5I5;
         "pkg-1.16.0" = _Oe6DS1BQ;
         "pkg-1.15.1" = _ogOWP4Bv;
-        "default" = _ogOWP4Bv;
+        "pkg-1.17.0" = _vcyvFcV2;
+        "default" = _vcyvFcV2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-armor";

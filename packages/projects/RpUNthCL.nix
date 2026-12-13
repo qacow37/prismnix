@@ -216,6 +216,26 @@ let
             "file" = "aggroindicator-neoforge-26.2-3.1.0.jar";
             "hash" = "sha512-yiuqQg5B9SAnw1rjIr8rjGRBPYb90nW8820igDcB2ww8qQ/0buHJKo8W+LEZLZRDHKSRIQ1EDTzRJ2tOzRZi2g==";
         };
+        _Mjh3HpwV = {
+            "id" = "Mjh3HpwV";
+            "file" = "aggroindicator-fabric-26.3-3.2.0.jar";
+            "hash" = "sha512-K6HJdo0jxt2nPKO/s6iBVC5fkYPkRmSd++VeLwqbdfcqL2qlvRBlalRDVL8Yn/GX91ZOCPIh2J1m3jxXYFD47g==";
+        };
+        _9spXS1LR = {
+            "id" = "9spXS1LR";
+            "file" = "aggroindicator-neoforge-26.3-3.2.0.jar";
+            "hash" = "sha512-H76g94iv4CaiXF1XAcC3Y5PbYP4NNdgRh0xAUMc1XxXk7+nju9Qmsat8OjN76PDkF0DOv4ISv3sj9b3V8oPfEA==";
+        };
+        _71C5WBz8 = {
+            "id" = "71C5WBz8";
+            "file" = "aggroindicator-fabric-26.4-3.3.1.jar";
+            "hash" = "sha512-gm9n1vshBNYoDq2NzYiI7bitQq2S3ulvcMF9dQF1UvgLiWna/f0w5A7q7IC1fTVs+PVE8/4ioN43KFtMxDWNpQ==";
+        };
+        _jVewHRHS = {
+            "id" = "jVewHRHS";
+            "file" = "aggroindicator-neoforge-26.4-3.3.1.jar";
+            "hash" = "sha512-RM+DCFls2cCJ+Nd0Fa46cHS7euivEbNYKwBPkYraJcJwBUQM59vHuY5/2i/hchNRp3FX8UFiZnOjdToCNs3Zbw==";
+        };
     in {
         "b66f6wfS" = _b66f6wfS;
         "nhaB2BTN" = _nhaB2BTN;
@@ -260,6 +280,10 @@ let
         "874IMhk9" = _874IMhk9;
         "RPDKADbB" = _RPDKADbB;
         "xTXUd6rs" = _xTXUd6rs;
+        "Mjh3HpwV" = _Mjh3HpwV;
+        "9spXS1LR" = _9spXS1LR;
+        "71C5WBz8" = _71C5WBz8;
+        "jVewHRHS" = _jVewHRHS;
         "forge-1.20" = _F025AvYN;
         "forge-1.20.1" = _wBZ89Dkf;
         "forge-1.16.5" = _Oe1R7eci;
@@ -284,6 +308,8 @@ let
         "neoforge-26.1.1" = _874IMhk9;
         "neoforge-26.1.2" = _874IMhk9;
         "neoforge-26.2" = _xTXUd6rs;
+        "neoforge-26.3" = _9spXS1LR;
+        "neoforge-26.4" = _jVewHRHS;
         "fabric-1.20.4" = _CnMa9XCs;
         "fabric-1.21.1" = _jtF4DCv6;
         "fabric-1.20.1" = _ay0zBxKj;
@@ -298,6 +324,8 @@ let
         "fabric-26.1.1" = _9IfrG3p8;
         "fabric-26.1.2" = _9IfrG3p8;
         "fabric-26.2" = _RPDKADbB;
+        "fabric-26.3" = _Mjh3HpwV;
+        "fabric-26.4" = _71C5WBz8;
         "pkg-1.1.1+forge1.20.1" = _b66f6wfS;
         "pkg-1.1.1+neoforge1.21" = _nhaB2BTN;
         "pkg-1.0.1-beta1+fabric1.20.4" = _R2aGQ4zl;
@@ -325,7 +353,9 @@ let
         "pkg-3.0.0" = _NatUg2q7;
         "pkg-3.0.1" = _874IMhk9;
         "pkg-3.1.0" = _xTXUd6rs;
-        "default" = _xTXUd6rs;
+        "pkg-3.2.0" = _9spXS1LR;
+        "pkg-3.3.1" = _jVewHRHS;
+        "default" = _jVewHRHS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aggroindicator";

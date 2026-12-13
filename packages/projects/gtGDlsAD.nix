@@ -896,6 +896,11 @@ let
             "file" = "modulargolems-2.7.8.jar";
             "hash" = "sha512-RFj9H2kaW46nxCZUTUuczm6f/UEMwqgl5WaCUXcpmyuUu7x9xEPBQo0Ang7gYbWOxaH+dDfRfkxsEHPO93isDQ==";
         };
+        _RAtrfHCZ = {
+            "id" = "RAtrfHCZ";
+            "file" = "modulargolems-2.7.9.jar";
+            "hash" = "sha512-RvkFKydnbljlsP41SnOP0ozXXzuGzO6WMfpYVazRbc44gQZvTw4E3mnaDOKS0yBShGs6ocNS9Z6SMTsYS5yZ+g==";
+        };
     in {
         "dc4kYsmc" = _dc4kYsmc;
         "g6KF90zn" = _g6KF90zn;
@@ -1076,10 +1081,11 @@ let
         "Bykkkixb" = _Bykkkixb;
         "fvEChUCI" = _fvEChUCI;
         "17YfNqh1" = _17YfNqh1;
+        "RAtrfHCZ" = _RAtrfHCZ;
         "forge-1.19.2" = _WwHMaYn2;
         "forge-1.20" = _kTYxiUdx;
-        "forge-1.20.1" = _17YfNqh1;
-        "neoforge-1.20.1" = _17YfNqh1;
+        "forge-1.20.1" = _RAtrfHCZ;
+        "neoforge-1.20.1" = _RAtrfHCZ;
         "neoforge-1.21" = _wOQN0L3r;
         "neoforge-1.21.1" = _fvEChUCI;
         "neoforge-26.1.2" = _po93hUme;
@@ -1262,7 +1268,8 @@ let
         "pkg-3.2.1" = _Bykkkixb;
         "pkg-3.2.2" = _fvEChUCI;
         "pkg-2.7.8" = _17YfNqh1;
-        "default" = _17YfNqh1;
+        "pkg-2.7.9" = _RAtrfHCZ;
+        "default" = _RAtrfHCZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modular-golems";

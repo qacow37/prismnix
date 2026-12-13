@@ -206,6 +206,11 @@ let
             "file" = "integrated-circuit-26.3-1.6.12.jar";
             "hash" = "sha512-3D5YMnQND1dMqwv7MArqqc38+zr75mun63r7JWCTkpkKDozq1ktYWbbn0UATgCNh8LNY5ib+kbdQlQfaXPWr3A==";
         };
+        _38Fb7LS5 = {
+            "id" = "38Fb7LS5";
+            "file" = "integrated-circuit-26.4-1.6.13.jar";
+            "hash" = "sha512-CCsrFskecVA5CnCp0iY+K0B1FNoRgTH2NV93LbxqztOqTP/AbMUjhXQ+B7rxSyB/W3lMulQfWdotStWRKLRsLQ==";
+        };
     in {
         "XnJJ9q4p" = _XnJJ9q4p;
         "4i4Ki3fa" = _4i4Ki3fa;
@@ -248,6 +253,7 @@ let
         "wE6EfKPM" = _wE6EfKPM;
         "SX7mgBNH" = _SX7mgBNH;
         "eNhVVF8T" = _eNhVVF8T;
+        "38Fb7LS5" = _38Fb7LS5;
         "fabric-1.19.2" = _VsveFjfp;
         "fabric-1.19.3" = _IXTT4Kmr;
         "fabric-1.19.4" = _V9wMcvoO;
@@ -272,6 +278,7 @@ let
         "fabric-26.1.2" = _GSdk27TD;
         "fabric-26.2" = _LGIEH2Gc;
         "fabric-26.3" = _eNhVVF8T;
+        "fabric-26.4" = _38Fb7LS5;
         "pkg-1.0.0" = _XnJJ9q4p;
         "pkg-1.1.0" = _4i4Ki3fa;
         "pkg-1.1.1" = _VsveFjfp;
@@ -312,7 +319,8 @@ let
         "pkg-1.6.10" = _wE6EfKPM;
         "pkg-1.6.11" = _SX7mgBNH;
         "pkg-1.6.12" = _eNhVVF8T;
-        "default" = _eNhVVF8T;
+        "pkg-1.6.13" = _38Fb7LS5;
+        "default" = _38Fb7LS5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-circuit";

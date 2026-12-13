@@ -10656,6 +10656,126 @@ let
             "file" = "BiomesOPlenty-neoforge-26.3-26.3.0.0.18.jar";
             "hash" = "sha512-XcF+oj2OOiB8T+Ie+WPrHbaV4132KT9kQkvU/cE7ie6vzxAD9Tl/+A4oupoFh3ak5xE88ekcbZtY31jyAYghxQ==";
         };
+        _kaxdnZaj = {
+            "id" = "kaxdnZaj";
+            "file" = "BiomesOPlenty-forge-26.4-26.3.0.0.20.jar";
+            "hash" = "sha512-LtD9a/5/n4T1A1ph1KoNiynV2zVZuBtDnWOPE/+O2biZCJYpVBsdJcsAUwAM5SaD2nlIfq+jLhHauGu8S75YhQ==";
+        };
+        _vMxgjT3q = {
+            "id" = "vMxgjT3q";
+            "file" = "BiomesOPlenty-neoforge-26.4-26.3.0.0.20.jar";
+            "hash" = "sha512-suFX+DRNG1IMcgAvqsNg7U91D5+swzJpDrpvbNKNf/GzZqqFzBwToVe5KDMO9Nus5soX7KxEUtsnkp/gpLnHjw==";
+        };
+        _EkEdaQYN = {
+            "id" = "EkEdaQYN";
+            "file" = "BiomesOPlenty-fabric-26.4-26.3.0.0.20.jar";
+            "hash" = "sha512-O7sFYEfhvRuA4476K8QZ0aMMUfC0QYXd8qf08qwUcdFE3ozIsHQCK2nuwCxbJE54kw1+pttD9wxVU/kRV/bkSg==";
+        };
+        _hcDRmrZ3 = {
+            "id" = "hcDRmrZ3";
+            "file" = "BiomesOPlenty-forge-26.4-26.3.0.0.21.jar";
+            "hash" = "sha512-3ojS1rl7uMx2iay7BV5p4MMJVZA0l9AzMyq8LZ0bB4WIUKe0+x8DebkKHYTgH3hDrO2Br9r0/dP4/4jkRAa/pA==";
+        };
+        _ByWYdZuR = {
+            "id" = "ByWYdZuR";
+            "file" = "BiomesOPlenty-neoforge-26.4-26.3.0.0.21.jar";
+            "hash" = "sha512-7cQb0vIqw5NBtkbftAaT0JCfDEy/L5IeA4gMLVQfakAsRrgsglCZXcMFjbQeW5oVNwBNPqWlt8EHpviSw68/8w==";
+        };
+        _aLjAiFao = {
+            "id" = "aLjAiFao";
+            "file" = "BiomesOPlenty-fabric-26.4-26.3.0.0.21.jar";
+            "hash" = "sha512-09jlxCyeltSiTgZvIshYoqA8ISJkncOxFJXSiKyIMscIDReXJeMaPeKMs3vGxmTNo2KE59IeXxB5sLrKW27IxQ==";
+        };
+        _3Go4cMlu = {
+            "id" = "3Go4cMlu";
+            "file" = "BiomesOPlenty-neoforge-26.4-26.3.0.0.23.jar";
+            "hash" = "sha512-qdLfY4qHKJgz/NKiuMH8hc5O0XF1vckQZGhIsBY8TsW/hM3EF3yLZxU6MlGimvN2+vA+obogG+Wt+NV2hxGRDg==";
+        };
+        _wuvTwrey = {
+            "id" = "wuvTwrey";
+            "file" = "BiomesOPlenty-forge-26.4-26.3.0.0.23.jar";
+            "hash" = "sha512-GrG8MXG2fCb80zosMFxaRx+TSUDevLUXdEq01K3NdLuv9ih7vt7NAzPGJgHoPZE9nlxkljFkUrFekXrK7DmoUg==";
+        };
+        _yHSRWBn8 = {
+            "id" = "yHSRWBn8";
+            "file" = "BiomesOPlenty-fabric-26.4-26.3.0.0.23.jar";
+            "hash" = "sha512-C1qt4kx/zferg7JWrV/14E8FN4tnA7WPcGgKKGXb4bxnLBJI0qTcEWokVu7N9RK0XWdCY4YYPTGByF+71eFucw==";
+        };
+        _vz6229iR = {
+            "id" = "vz6229iR";
+            "file" = "BiomesOPlenty-forge-26.3-26.3.0.0.19.jar";
+            "hash" = "sha512-9xCMOLn50gGOwxzp8V4VrUPI5MZYHvos/r49PJjUVWwADNg8mwsVwlZkjkHsrtywectQMPl4Koi06TyElIvN+w==";
+        };
+        _Hg6AJgGY = {
+            "id" = "Hg6AJgGY";
+            "file" = "BiomesOPlenty-neoforge-26.3-26.3.0.0.19.jar";
+            "hash" = "sha512-aOBhZ648+DbYtP1221fbkukyLz7grmDQoLMjtFs/0KwDIaV4gIEAy5I+gtUMRRfXta/s/c0dFZEbMJaMzH347Q==";
+        };
+        _sYOuw90J = {
+            "id" = "sYOuw90J";
+            "file" = "BiomesOPlenty-fabric-26.3-26.3.0.0.19.jar";
+            "hash" = "sha512-qm7ckP7nM8CYeSJ5f+NKla/TxjmjFbcTK5UmHZKowCV2k/EVpGJQMihJiUnyLqHfIpX0ysJfGeVhz16bGfNAhw==";
+        };
+        _HllgkX5V = {
+            "id" = "HllgkX5V";
+            "file" = "BiomesOPlenty-neoforge-26.3-26.3.0.0.20.jar";
+            "hash" = "sha512-CF31wdyhEQBsG4Eklv2axrro4ZbwSwuM9qcgjx3rPSGQat6WeepCvca96xzRNlFwluqinvxYrye/8FZKVuqQWA==";
+        };
+        _O5JB2OLP = {
+            "id" = "O5JB2OLP";
+            "file" = "BiomesOPlenty-forge-26.3-26.3.0.0.20.jar";
+            "hash" = "sha512-KJ+JenAqdDA1Py3BIYWckZHoRf7t0pFWfvp7Kha3pPWt91/nLUDqx5H+K1h3UPH4jPkxcA4XQNVzqMfRbqIrhQ==";
+        };
+        _sfqg5shq = {
+            "id" = "sfqg5shq";
+            "file" = "BiomesOPlenty-fabric-26.3-26.3.0.0.20.jar";
+            "hash" = "sha512-EPaDAN9RmzmcsTLn1dJHS7iaBGu2fHBAwEwa1Y/3eewXc7qOA/EGKo0g91m5WKKrs8rmd7qCWrOg3LPb9mbo0w==";
+        };
+        _DdHnfIrt = {
+            "id" = "DdHnfIrt";
+            "file" = "BiomesOPlenty-fabric-26.3-26.3.0.0.21.jar";
+            "hash" = "sha512-agsu0GNF8Uh+gCwSUaLJQac+j16mSfsyT7QiC7YwAomVG0AE+I9za3AKJCORE/+3R1L7Eqi/IakeXBWza5udEw==";
+        };
+        _3XPWb2Po = {
+            "id" = "3XPWb2Po";
+            "file" = "BiomesOPlenty-neoforge-26.3-26.3.0.0.21.jar";
+            "hash" = "sha512-ASHtjSs86YBSGNcRifnDpmPrjqqvBp/7upAS/7ZthuylFoTx2EKfUHNqh+ls1OETLJ4hVlUSa7+TEeWRzgzYiw==";
+        };
+        _D43dUFEv = {
+            "id" = "D43dUFEv";
+            "file" = "BiomesOPlenty-forge-26.3-26.3.0.0.21.jar";
+            "hash" = "sha512-o8XX0iSH/ml5ZZNfMCUrgB8xAB4h5qwhKCuWbmEDcg2C+ZMwLexksKILFrtS5DazNTORpVDHriG85wURV7NOcg==";
+        };
+        _dMiHitX2 = {
+            "id" = "dMiHitX2";
+            "file" = "BiomesOPlenty-forge-26.4-26.3.0.0.31.jar";
+            "hash" = "sha512-rxWJ7svh93PdJoYM6IJ27pk3KRRO9iWArBrFXaWqKTR9YEXEf5w6puNoSh6k13ldFAP/63tT1+UtEQe9mAEY2A==";
+        };
+        _9KJfxt0u = {
+            "id" = "9KJfxt0u";
+            "file" = "BiomesOPlenty-neoforge-26.4-26.3.0.0.31.jar";
+            "hash" = "sha512-9bfC56gkS3Nw+2LnX8f5dhSsgai+xT54x2SHoaEGP/NcMYegqqXixtxaCajln8iHOXboj8okq0vk2LoZP2eesw==";
+        };
+        _Gk4Mf9ak = {
+            "id" = "Gk4Mf9ak";
+            "file" = "BiomesOPlenty-fabric-26.4-26.3.0.0.31.jar";
+            "hash" = "sha512-aFbmov9zcQjWwHX2Koo4j8Mqqq2V9MvVfPGq4E65EjHy/3drSd/42XXV7IOTQJhjnEs5KgTXZkbRQRtZIXaREg==";
+        };
+        _hmIMxkT6 = {
+            "id" = "hmIMxkT6";
+            "file" = "BiomesOPlenty-forge-1.21.11-21.11.0.33.jar";
+            "hash" = "sha512-C7R5DeuBwLXvUokeXiXmXhzrFsnUGJSgNDYsVEu537l/cZOoYlU6SP641YWaYG6H2kB/e94Jz6FHu8ZOrZ9W8w==";
+        };
+        _USaMn9Wm = {
+            "id" = "USaMn9Wm";
+            "file" = "BiomesOPlenty-neoforge-1.21.11-21.11.0.33.jar";
+            "hash" = "sha512-CAbeMvpt1aIJRJQ2DS0+ytSVbrlgCKev7eWggsCiVskP7VPrMKfscq4wwD9ISAhepISt6QXhQCitwpfiA18Ojw==";
+        };
+        _ZVbrql2S = {
+            "id" = "ZVbrql2S";
+            "file" = "BiomesOPlenty-fabric-1.21.11-21.11.0.33.jar";
+            "hash" = "sha512-gpXL69JtlVJo3OHy9YlYY/UrdlCf+VY2fYveHBnI3/zqWztZveHukLH9lwGMYswfMBye8mQkNUNW/d0toCzl4A==";
+        };
     in {
         "qQSedQAe" = _qQSedQAe;
         "MHt23aM2" = _MHt23aM2;
@@ -12788,6 +12908,30 @@ let
         "H1QkhtHG" = _H1QkhtHG;
         "IdjmT3D3" = _IdjmT3D3;
         "Vh96Z5Yo" = _Vh96Z5Yo;
+        "kaxdnZaj" = _kaxdnZaj;
+        "vMxgjT3q" = _vMxgjT3q;
+        "EkEdaQYN" = _EkEdaQYN;
+        "hcDRmrZ3" = _hcDRmrZ3;
+        "ByWYdZuR" = _ByWYdZuR;
+        "aLjAiFao" = _aLjAiFao;
+        "3Go4cMlu" = _3Go4cMlu;
+        "wuvTwrey" = _wuvTwrey;
+        "yHSRWBn8" = _yHSRWBn8;
+        "vz6229iR" = _vz6229iR;
+        "Hg6AJgGY" = _Hg6AJgGY;
+        "sYOuw90J" = _sYOuw90J;
+        "HllgkX5V" = _HllgkX5V;
+        "O5JB2OLP" = _O5JB2OLP;
+        "sfqg5shq" = _sfqg5shq;
+        "DdHnfIrt" = _DdHnfIrt;
+        "3XPWb2Po" = _3XPWb2Po;
+        "D43dUFEv" = _D43dUFEv;
+        "dMiHitX2" = _dMiHitX2;
+        "9KJfxt0u" = _9KJfxt0u;
+        "Gk4Mf9ak" = _Gk4Mf9ak;
+        "hmIMxkT6" = _hmIMxkT6;
+        "USaMn9Wm" = _USaMn9Wm;
+        "ZVbrql2S" = _ZVbrql2S;
         "forge-1.8" = _Cjq4ELMv;
         "forge-1.7.10" = _YoWpRk0h;
         "forge-1.8.8" = _SCfPOXUR;
@@ -12833,10 +12977,11 @@ let
         "forge-1.21.8" = _g1JKwJ66;
         "forge-1.21.9" = _PKRFdeJb;
         "forge-1.21.10" = _mb90fd5E;
-        "forge-1.21.11" = _a3i8bZGT;
+        "forge-1.21.11" = _hmIMxkT6;
         "forge-26.1.2" = _QbPWS83T;
         "forge-26.2" = _DyL9yBDx;
-        "forge-26.3" = _IdjmT3D3;
+        "forge-26.3" = _D43dUFEv;
+        "forge-26.4" = _dMiHitX2;
         "neoforge-1.20.4" = _IsClCU50;
         "neoforge-1.20.6" = _sAWtkTFs;
         "neoforge-1.21" = _r2WRwsce;
@@ -12849,10 +12994,11 @@ let
         "neoforge-1.21.8" = _FOUzr0LS;
         "neoforge-1.21.9" = _SDAOimlk;
         "neoforge-1.21.10" = _GA1U3T4h;
-        "neoforge-1.21.11" = _cCnnnC72;
+        "neoforge-1.21.11" = _USaMn9Wm;
         "neoforge-26.1.2" = _mqkuMsI9;
         "neoforge-26.2" = _Kpuzuokl;
-        "neoforge-26.3" = _Vh96Z5Yo;
+        "neoforge-26.3" = _3XPWb2Po;
+        "neoforge-26.4" = _9KJfxt0u;
         "fabric-1.20.4" = _TCPjNaJ0;
         "fabric-1.20.6" = _J8FfkwPL;
         "fabric-1.21" = _qAKuAKD7;
@@ -12866,10 +13012,11 @@ let
         "fabric-1.21.8" = _N0tADljF;
         "fabric-1.21.9" = _SjdHdvSk;
         "fabric-1.21.10" = _pzUNs4s7;
-        "fabric-1.21.11" = _JJKbM72H;
+        "fabric-1.21.11" = _ZVbrql2S;
         "fabric-26.1.2" = _8MVwdPgG;
         "fabric-26.2" = _MNZPk6V0;
-        "fabric-26.3" = _H1QkhtHG;
+        "fabric-26.3" = _DdHnfIrt;
+        "fabric-26.4" = _Gk4Mf9ak;
         "pkg-3.0.0.1085" = _qQSedQAe;
         "pkg-3.0.0.1086" = _MHt23aM2;
         "pkg-3.0.0.1092" = _jZ9cNlNL;
@@ -14480,7 +14627,13 @@ let
         "pkg-26.3.0.0.16" = _sbAVJ5Mn;
         "pkg-26.3.0.0.17" = _mxeaB76I;
         "pkg-26.3.0.0.18" = _Vh96Z5Yo;
-        "default" = _Vh96Z5Yo;
+        "pkg-26.3.0.0.20" = _sfqg5shq;
+        "pkg-26.3.0.0.21" = _D43dUFEv;
+        "pkg-26.3.0.0.23" = _yHSRWBn8;
+        "pkg-26.3.0.0.19" = _sYOuw90J;
+        "pkg-26.3.0.0.31" = _Gk4Mf9ak;
+        "pkg-21.11.0.33" = _ZVbrql2S;
+        "default" = _ZVbrql2S;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biomes-o-plenty";

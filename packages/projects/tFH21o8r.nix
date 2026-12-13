@@ -71,6 +71,16 @@ let
             "file" = "mutant-skeleton-armor-tweaks-fabric-3.1.0+1.20.1.jar";
             "hash" = "sha512-ftF4mpVbmdz77UDQz/6A4IrCiE6P2ul/e2tPYEzYGQlLpuSJExI8GFG9uN3TyiI7tqcKDPU6ZNB0m2bwMRXXTA==";
         };
+        _BEkzGMyT = {
+            "id" = "BEkzGMyT";
+            "file" = "mutant-skeleton-armor-tweaks-fabric-4.0.0+1.20.1.jar";
+            "hash" = "sha512-05iJ9ZXnkqwPTHtUTjFFMllmmjMt/IkuKnDIwWBFU+/ErhdqLU5aPrPdDye/gzKGXY/JXiz1BeNL1ePrqARjeA==";
+        };
+        _6Y5vPatE = {
+            "id" = "6Y5vPatE";
+            "file" = "mutant-skeleton-armor-tweaks-forge-4.0.0+1.20.1.jar";
+            "hash" = "sha512-pFqa1UOWGcj26PQ72ikCvP7DfANuzCwJKqOjfpTAWdifiwqINusULhcC5YZFj47MeSkJuJzkUkBN+EaHbk9DVw==";
+        };
     in {
         "ziyhLUS0" = _ziyhLUS0;
         "R1eb8qjH" = _R1eb8qjH;
@@ -86,8 +96,10 @@ let
         "v7jb7oWq" = _v7jb7oWq;
         "cbKHdbMi" = _cbKHdbMi;
         "lQc6arOg" = _lQc6arOg;
-        "fabric-1.20.1" = _lQc6arOg;
-        "forge-1.20.1" = _cbKHdbMi;
+        "BEkzGMyT" = _BEkzGMyT;
+        "6Y5vPatE" = _6Y5vPatE;
+        "fabric-1.20.1" = _BEkzGMyT;
+        "forge-1.20.1" = _6Y5vPatE;
         "pkg-1.0.0" = _ziyhLUS0;
         "pkg-1.0.1" = _R1eb8qjH;
         "pkg-1.0.2" = _3SUjOVfk;
@@ -99,7 +111,9 @@ let
         "pkg-3.0.0+1.20.1" = _tt9QvFMf;
         "pkg-3.0.1+1.20.1" = _v7jb7oWq;
         "pkg-3.1.0+1.20.1" = _lQc6arOg;
-        "default" = _lQc6arOg;
+        "pkg-4.0.0+1.20.1-fabric" = _BEkzGMyT;
+        "pkg-4.0.0+1.20.1-forge" = _6Y5vPatE;
+        "default" = _6Y5vPatE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mutant-skeleton-armor-tweaks";

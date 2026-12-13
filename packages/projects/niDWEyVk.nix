@@ -41,6 +41,11 @@ let
             "file" = "targeted-0.3-snapshot-2.jar";
             "hash" = "sha512-fJBnP91cyAqJ+0G9ZjLjr9M8u3dyPoukhwU5KzOrD6JZ6mFVJd4uY1FQNIOriocfFJt+a/sFigcFRZZTt5q5MQ==";
         };
+        _7DDIvmDg = {
+            "id" = "7DDIvmDg";
+            "file" = "targeted-0.3-snapshot-3.jar";
+            "hash" = "sha512-4pIWW7e6/bXmZMkxXQk7bW3dPRcOoOTf69pLefBaKCDb3PqfwXA7a6pGcjFc6KkVJNIGi8ddzdjw+ZjX7/FaSQ==";
+        };
     in {
         "KHco3wAS" = _KHco3wAS;
         "FtnILoie" = _FtnILoie;
@@ -50,6 +55,7 @@ let
         "Cok6dpvY" = _Cok6dpvY;
         "D3VYaNhz" = _D3VYaNhz;
         "dYIe4wff" = _dYIe4wff;
+        "7DDIvmDg" = _7DDIvmDg;
         "fabric-1.21" = _hL1iNZA4;
         "fabric-1.21.4" = _FtnILoie;
         "fabric-1.21.6" = _vFXophGp;
@@ -63,13 +69,15 @@ let
         "fabric-26.1.2" = _Cok6dpvY;
         "fabric-26.2" = _D3VYaNhz;
         "fabric-26.3" = _dYIe4wff;
+        "fabric-26.4" = _7DDIvmDg;
         "pkg-0.1" = _KHco3wAS;
         "pkg-0.2+1.21.4" = _FtnILoie;
         "pkg-0.2+1.21.6" = _HX6GpJC7;
         "pkg-0.2" = _hL1iNZA4;
         "pkg-0.3-snapshot-1" = _D3VYaNhz;
         "pkg-0.3-snapshot-2" = _dYIe4wff;
-        "default" = _dYIe4wff;
+        "pkg-0.3-snapshot-3" = _7DDIvmDg;
+        "default" = _7DDIvmDg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "targeted";

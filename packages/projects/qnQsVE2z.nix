@@ -446,6 +446,11 @@ let
             "file" = "Quark-4.1-489.jar";
             "hash" = "sha512-fKBD65I4XNVv/D2jNEgCbmMm/nwww73Fo27OcOyFhXK7QHgAVda4tsMlm+umaXPePQBHxhVqrEajNN6m7d8wVQ==";
         };
+        _EAcIW3dC = {
+            "id" = "EAcIW3dC";
+            "file" = "Quark-4.1-490.jar";
+            "hash" = "sha512-IcputKlOxiu1jk1n1oXpxQVkaSFZdEyKafUmUGkcdbDwtwQKOTg/cpnK48GA4CCXzW22imlXq5shpGVJI1Q4og==";
+        };
     in {
         "hUHoJ8IU" = _hUHoJ8IU;
         "DWIopZ9p" = _DWIopZ9p;
@@ -536,6 +541,7 @@ let
         "18h0L19k" = _18h0L19k;
         "pMjjsBGF" = _pMjjsBGF;
         "PVhkl2hW" = _PVhkl2hW;
+        "EAcIW3dC" = _EAcIW3dC;
         "forge-1.9.4" = _hUHoJ8IU;
         "forge-1.10.2" = _DWIopZ9p;
         "forge-1.11.2" = _z07wlDPM;
@@ -547,7 +553,7 @@ let
         "forge-1.19.2" = _8po5DGR8;
         "forge-1.20.1" = _DijQLauD;
         "neoforge-1.21" = _hWrgyOs5;
-        "neoforge-1.21.1" = _PVhkl2hW;
+        "neoforge-1.21.1" = _EAcIW3dC;
         "pkg-beta-29" = _hUHoJ8IU;
         "pkg-r1.1-70" = _DWIopZ9p;
         "pkg-r1.2-93b" = _z07wlDPM;
@@ -637,7 +643,8 @@ let
         "pkg-4.1-487" = _18h0L19k;
         "pkg-4.1-488" = _pMjjsBGF;
         "pkg-4.1-489" = _PVhkl2hW;
-        "default" = _PVhkl2hW;
+        "pkg-4.1-490" = _EAcIW3dC;
+        "default" = _EAcIW3dC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quark";

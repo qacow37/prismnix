@@ -256,6 +256,16 @@ let
             "file" = "FpsOverlay-fabric-5.7.jar";
             "hash" = "sha512-980dhGZeanYxBZ7V3kLk77mcyqB9Bj6FvwCE/wPp9eC86t5ts14/AmLwuk6R8m+sPS1/I11s0YNNgcfrabI90w==";
         };
+        _ImiJ7P3k = {
+            "id" = "ImiJ7P3k";
+            "file" = "FpsOverlay-fabric-5.8.jar";
+            "hash" = "sha512-M1/zH/4d3mig0LneOMZU2N4o1qC0FM67gZzSUPE64kStde/av6I4PNDwejx4g3xlBDOcSvXst0XMVzbMp92h/A==";
+        };
+        _IsQ9gTvo = {
+            "id" = "IsQ9gTvo";
+            "file" = "FpsOverlay-forge-5.8.jar";
+            "hash" = "sha512-67r9NCDivnipiWKwUuxVwzVMp7ZL43vTPFV7z1Rq+r/HIWPEVgIg0x5jrV8M4MUSWkp9Fpw/rij/LUPVxrfH9g==";
+        };
     in {
         "ZNVgXrtd" = _ZNVgXrtd;
         "6UvxDKhM" = _6UvxDKhM;
@@ -308,6 +318,8 @@ let
         "1am3G4y7" = _1am3G4y7;
         "thcrhhB2" = _thcrhhB2;
         "kjgbxrqB" = _kjgbxrqB;
+        "ImiJ7P3k" = _ImiJ7P3k;
+        "IsQ9gTvo" = _IsQ9gTvo;
         "fabric-1.21.4" = _ZNVgXrtd;
         "fabric-1.21.5" = _6UvxDKhM;
         "fabric-1.21.8" = _d4FPNegI;
@@ -319,6 +331,7 @@ let
         "fabric-26.1.2" = _1am3G4y7;
         "fabric-26.2" = _peFsWKne;
         "fabric-26.3" = _kjgbxrqB;
+        "fabric-26.4" = _ImiJ7P3k;
         "quilt-1.21.11" = _kqImbAtV;
         "quilt-1.21.10" = _kh0FHMEY;
         "quilt-1.20.1" = _YgNw6lGX;
@@ -326,7 +339,7 @@ let
         "neoforge-1.21.1" = _o2Y164Xb;
         "neoforge-26.1.2" = _thcrhhB2;
         "neoforge-26.2" = _E2pvrnN0;
-        "forge-1.20.1" = _Pb17EN5p;
+        "forge-1.20.1" = _IsQ9gTvo;
         "pkg-1.2.0" = _ZNVgXrtd;
         "pkg-1.3.0" = _6UvxDKhM;
         "pkg-1.5.0" = _CwfEyKR4;
@@ -354,7 +367,9 @@ let
         "pkg-5.6+fabric" = _1am3G4y7;
         "pkg-5.6+neoforge" = _thcrhhB2;
         "pkg-5.7+fabric" = _kjgbxrqB;
-        "default" = _kjgbxrqB;
+        "pkg-5.8+fabric" = _ImiJ7P3k;
+        "pkg-5.8+forge" = _IsQ9gTvo;
+        "default" = _IsQ9gTvo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fps-overlay";

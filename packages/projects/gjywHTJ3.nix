@@ -131,6 +131,11 @@ let
             "file" = "youkaishomecoming-fabric-1.0.14.jar";
             "hash" = "sha512-0Wd/z3iHsT7XsfW0bd8zSyzTCThkq3hGahOOnzt6pUZFpKAVljwmxM+wqo34I/9UBXdmOkOH458o178AcPYzpA==";
         };
+        _4MZoH0Bc = {
+            "id" = "4MZoH0Bc";
+            "file" = "youkaishomecoming-4.2.19.jar";
+            "hash" = "sha512-EFCI94cbpjPSltiZMQE0TaL1xDcO0ykDygaycaeyhoFhkxz/Wu5H+e0+yLE92jIhS+c17IE5NJAh7wrF57qQFg==";
+        };
     in {
         "O4IrcJAl" = _O4IrcJAl;
         "myxcAA78" = _myxcAA78;
@@ -158,7 +163,8 @@ let
         "w6MRJ8k0" = _w6MRJ8k0;
         "SUxs9Vin" = _SUxs9Vin;
         "O8tXIxny" = _O8tXIxny;
-        "neoforge-1.21.1" = _SUxs9Vin;
+        "4MZoH0Bc" = _4MZoH0Bc;
+        "neoforge-1.21.1" = _4MZoH0Bc;
         "fabric-1.21.1" = _O8tXIxny;
         "pkg-4.1.49" = _O4IrcJAl;
         "pkg-4.1.50" = _myxcAA78;
@@ -186,7 +192,8 @@ let
         "pkg-4.2.17" = _w6MRJ8k0;
         "pkg-4.2.18" = _SUxs9Vin;
         "pkg-1.0.14" = _O8tXIxny;
-        "default" = _O8tXIxny;
+        "pkg-4.2.19" = _4MZoH0Bc;
+        "default" = _4MZoH0Bc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "youkaishomecoming-unofficial-port";

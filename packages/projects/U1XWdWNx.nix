@@ -91,6 +91,11 @@ let
             "file" = "placeholders-paper.jar";
             "hash" = "sha512-RqUrUoJLLmd7x2iFxfrvxWoU6Vaf/wO8mfpNfIxN2WZj9r+bemPkHhpLRRKuQsRWF8k1GENu7foQn+i3JfwCbA==";
         };
+        _DUYWLjN4 = {
+            "id" = "DUYWLjN4";
+            "file" = "placeholders-paper.jar";
+            "hash" = "sha512-OwG3PEG2onwkN5nbIrhk2wLtbCkh0fOb0Zn56yLOjKVDb3lFqEvucDjBQAP4sEIJK91NImP3xwC1NP2HBwQMtw==";
+        };
     in {
         "L7vnw52B" = _L7vnw52B;
         "dIgUOMSV" = _dIgUOMSV;
@@ -110,6 +115,7 @@ let
         "7h7i8mBb" = _7h7i8mBb;
         "skpjmhsx" = _skpjmhsx;
         "SZ6kwCO5" = _SZ6kwCO5;
+        "DUYWLjN4" = _DUYWLjN4;
         "paper-1.20" = _skpjmhsx;
         "paper-1.20.1" = _skpjmhsx;
         "paper-1.20.2" = _skpjmhsx;
@@ -128,12 +134,13 @@ let
         "paper-1.21.8" = _skpjmhsx;
         "paper-1.21.9" = _skpjmhsx;
         "paper-1.21.10" = _skpjmhsx;
-        "paper-1.21.11" = _SZ6kwCO5;
-        "paper-26.1" = _SZ6kwCO5;
-        "paper-26.1.1" = _SZ6kwCO5;
-        "paper-26.1.2" = _SZ6kwCO5;
-        "paper-26.2" = _SZ6kwCO5;
-        "paper-26.3" = _SZ6kwCO5;
+        "paper-1.21.11" = _DUYWLjN4;
+        "paper-26.1" = _DUYWLjN4;
+        "paper-26.1.1" = _DUYWLjN4;
+        "paper-26.1.2" = _DUYWLjN4;
+        "paper-26.2" = _DUYWLjN4;
+        "paper-26.3" = _DUYWLjN4;
+        "paper-26.4" = _DUYWLjN4;
         "purpur-1.20" = _skpjmhsx;
         "purpur-1.20.1" = _skpjmhsx;
         "purpur-1.20.2" = _skpjmhsx;
@@ -152,12 +159,13 @@ let
         "purpur-1.21.8" = _skpjmhsx;
         "purpur-1.21.9" = _skpjmhsx;
         "purpur-1.21.10" = _skpjmhsx;
-        "purpur-1.21.11" = _SZ6kwCO5;
-        "purpur-26.1" = _SZ6kwCO5;
-        "purpur-26.1.1" = _SZ6kwCO5;
-        "purpur-26.1.2" = _SZ6kwCO5;
-        "purpur-26.2" = _SZ6kwCO5;
-        "purpur-26.3" = _SZ6kwCO5;
+        "purpur-1.21.11" = _DUYWLjN4;
+        "purpur-26.1" = _DUYWLjN4;
+        "purpur-26.1.1" = _DUYWLjN4;
+        "purpur-26.1.2" = _DUYWLjN4;
+        "purpur-26.2" = _DUYWLjN4;
+        "purpur-26.3" = _DUYWLjN4;
+        "purpur-26.4" = _DUYWLjN4;
         "folia-1.20" = _skpjmhsx;
         "folia-1.20.1" = _skpjmhsx;
         "folia-1.20.2" = _skpjmhsx;
@@ -176,12 +184,13 @@ let
         "folia-1.21.8" = _skpjmhsx;
         "folia-1.21.9" = _skpjmhsx;
         "folia-1.21.10" = _skpjmhsx;
-        "folia-1.21.11" = _SZ6kwCO5;
-        "folia-26.1" = _SZ6kwCO5;
-        "folia-26.1.1" = _SZ6kwCO5;
-        "folia-26.1.2" = _SZ6kwCO5;
-        "folia-26.2" = _SZ6kwCO5;
-        "folia-26.3" = _SZ6kwCO5;
+        "folia-1.21.11" = _DUYWLjN4;
+        "folia-26.1" = _DUYWLjN4;
+        "folia-26.1.1" = _DUYWLjN4;
+        "folia-26.1.2" = _DUYWLjN4;
+        "folia-26.2" = _DUYWLjN4;
+        "folia-26.3" = _DUYWLjN4;
+        "folia-26.4" = _DUYWLjN4;
         "pkg-0.0.1-dev.0b0ac1a" = _dIgUOMSV;
         "pkg-0.0.1-dev.2fadd60" = _gTyq1yXH;
         "pkg-0.0.1-dev.ed8099c" = _6YlNiGJQ;
@@ -198,7 +207,8 @@ let
         "pkg-0.0.8-dev.dd0350e" = _7h7i8mBb;
         "pkg-0.0.9-dev.52b42e0" = _skpjmhsx;
         "pkg-1.2.0" = _SZ6kwCO5;
-        "default" = _SZ6kwCO5;
+        "pkg-1.2.1" = _DUYWLjN4;
+        "default" = _DUYWLjN4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "placeholder-plugin";

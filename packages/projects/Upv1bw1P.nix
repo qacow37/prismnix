@@ -36,6 +36,11 @@ let
             "file" = "KeyOverlay-26.3.jar";
             "hash" = "sha512-ZK/mt0hQtA9jpRyKwmS7OUzMhVyA6K0yj4BKtX6Sr6unB83vq5ulFOld+hL7n+E8qF9p2F59IObNZ3zZosvOCQ==";
         };
+        _jsBeHxVm = {
+            "id" = "jsBeHxVm";
+            "file" = "KeyOverlay-26.4.jar";
+            "hash" = "sha512-De0y3W2demhujvUqfNRjbTpb8eRft8534638x17aEXnzgCLOU15aJL8no00leFNYeOg4Vp4PS54cDH/UzXHp4g==";
+        };
     in {
         "gi4ZT7Mr" = _gi4ZT7Mr;
         "ufxf0Fod" = _ufxf0Fod;
@@ -44,6 +49,7 @@ let
         "MEvxB036" = _MEvxB036;
         "LvIRXvLO" = _LvIRXvLO;
         "mms4BnWK" = _mms4BnWK;
+        "jsBeHxVm" = _jsBeHxVm;
         "fabric-1.20" = _gi4ZT7Mr;
         "fabric-1.20.1" = _gi4ZT7Mr;
         "fabric-1.20.2" = _gi4ZT7Mr;
@@ -68,8 +74,9 @@ let
         "fabric-26.1.2" = _MEvxB036;
         "fabric-26.2" = _LvIRXvLO;
         "fabric-26.3" = _mms4BnWK;
-        "pkg-1.0" = _mms4BnWK;
-        "default" = _mms4BnWK;
+        "fabric-26.4" = _jsBeHxVm;
+        "pkg-1.0" = _jsBeHxVm;
+        "default" = _jsBeHxVm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keyoverlay";

@@ -36,6 +36,11 @@ let
             "file" = "FireworkHelper-26.3.jar";
             "hash" = "sha512-e8DGOU6+D1rwojlalRshNJbfADeCLbXjKwTbBBwzKzWXbZWZgGU/RjEptCk6eeOPgjEqEPWsfEIF5BrWWkl6nQ==";
         };
+        _NXsoi92x = {
+            "id" = "NXsoi92x";
+            "file" = "FireworkHelper-26.4.jar";
+            "hash" = "sha512-CEJ0RxpBOeeFCdTX3CHVpj1rKmJ8tsj4SCwMPNPXLk4wHY7ue57UYucQKlGjyJ5m6ScX+OHkAKhJQ+dnN7hdYQ==";
+        };
     in {
         "bNwerDGY" = _bNwerDGY;
         "7eJ3zpEH" = _7eJ3zpEH;
@@ -44,6 +49,7 @@ let
         "WDIrIxJi" = _WDIrIxJi;
         "sRI0oBY8" = _sRI0oBY8;
         "UyaB4ZBZ" = _UyaB4ZBZ;
+        "NXsoi92x" = _NXsoi92x;
         "fabric-1.20" = _bNwerDGY;
         "fabric-1.20.1" = _bNwerDGY;
         "fabric-1.20.2" = _bNwerDGY;
@@ -68,8 +74,9 @@ let
         "fabric-26.1.2" = _WDIrIxJi;
         "fabric-26.2" = _sRI0oBY8;
         "fabric-26.3" = _UyaB4ZBZ;
-        "pkg-1.0" = _UyaB4ZBZ;
-        "default" = _UyaB4ZBZ;
+        "fabric-26.4" = _NXsoi92x;
+        "pkg-1.0" = _NXsoi92x;
+        "default" = _NXsoi92x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "firework-helper";

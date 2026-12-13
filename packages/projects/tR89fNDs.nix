@@ -26,19 +26,33 @@ let
             "file" = "SafePets-forge-1.20.1_v1.0.4.jar";
             "hash" = "sha512-kM+zX3sCvJSrsOLmwaGhiX1YSh3M2ds7KsBQMkZIMLEWzMBQb3CXCDdh0KgLy/3N5jJRiPrEkLT1hkrtuKI2zw==";
         };
+        _dcm5Y0rf = {
+            "id" = "dcm5Y0rf";
+            "file" = "SafePets-neo-26.4_v1.0.0.jar";
+            "hash" = "sha512-jn3yn+Zbuysyb8cAqxD6iGIhwJXyKOyUcEthE+VzzDscHzJZdKE53VovLbdN5NB2HQq2E89X+XBOk/sdDHoK7w==";
+        };
+        _K7R30gjy = {
+            "id" = "K7R30gjy";
+            "file" = "SafePets-neo-1.21.1_v1.0.0.jar";
+            "hash" = "sha512-3V/YOKtq16p2xbpAiBw4WWXCNkE8OCMhF57htjUNJipLHpoUxpr9lT+zq+twONU4QuSqPJkcquBDKSJ5IBIiPg==";
+        };
     in {
         "YJIjcl91" = _YJIjcl91;
         "g9IEzqPM" = _g9IEzqPM;
         "zkvlHbqJ" = _zkvlHbqJ;
         "zGjBXyBB" = _zGjBXyBB;
         "G8BvqPht" = _G8BvqPht;
+        "dcm5Y0rf" = _dcm5Y0rf;
+        "K7R30gjy" = _K7R30gjy;
         "forge-1.20.1" = _G8BvqPht;
-        "pkg-1.0.0" = _YJIjcl91;
+        "neoforge-26.4" = _dcm5Y0rf;
+        "neoforge-1.21.1" = _K7R30gjy;
+        "pkg-1.0.0" = _K7R30gjy;
         "pkg-1.0.1" = _g9IEzqPM;
         "pkg-1.0.2" = _zkvlHbqJ;
         "pkg-1.0.3" = _zGjBXyBB;
         "pkg-1.0.4" = _G8BvqPht;
-        "default" = _G8BvqPht;
+        "default" = _K7R30gjy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "epic-rpg-safe-pets";

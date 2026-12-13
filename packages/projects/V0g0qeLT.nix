@@ -136,6 +136,46 @@ let
             "file" = "fishanywhere-neoforge-1.21.4-1.1.0.jar";
             "hash" = "sha512-ZB9GhhzaCjNd1erio+f2HCoM2yp/6hrudlHYdena9qq4bW/iDH/ftyBz+qlVXW9zDqVQmx4Li308KQDG8M8pZw==";
         };
+        _JNKYb5P2 = {
+            "id" = "JNKYb5P2";
+            "file" = "fishanywhere-neoforge-1.21.11-1.1.0.jar";
+            "hash" = "sha512-p5xNm2W7LcKlmI+UI+nyTXygLIKo9pICmok4wIOKujuS05qB4FTZinl8rO9lUnqxaWUoTUlW26PXK5V96h76yg==";
+        };
+        _36bhhd4N = {
+            "id" = "36bhhd4N";
+            "file" = "fishanywhere-fabric-1.21.11-1.1.0.jar";
+            "hash" = "sha512-/+yaFahCirlNrc+Z7q8sjWjHDJeNJH0gCgZgbq7qsXm9k2EnXNj2PIgC6+GmRgjSAi0PBp2kDGxHpxqxuPEp0Q==";
+        };
+        _eycEJnTF = {
+            "id" = "eycEJnTF";
+            "file" = "fishanywhere-neoforge-26.2-1.1.0.jar";
+            "hash" = "sha512-2Vo9V7RZTbRPe4BH+1M5EJOrDvbSd3GXTphddanPmu2/x4yEX7wIVZcr6fsiFPuDnaD18nKYciy7RlAPMtBzOA==";
+        };
+        _VxzGOE2n = {
+            "id" = "VxzGOE2n";
+            "file" = "fishanywhere-fabric-26.2-1.1.0.jar";
+            "hash" = "sha512-g3oHI4LiFyc+DFxOGHzgLe3ln3Hks5wUDkBT2uGyVoJJumgSHcoAWUyb/NBUed8+YKxqlge7qiqJxf7/kzsg6Q==";
+        };
+        _Uidwsttv = {
+            "id" = "Uidwsttv";
+            "file" = "fishanywhere-neoforge-26.3-1.1.0.jar";
+            "hash" = "sha512-6+x+zUIST1ZmxK0vhR/1thOkhcJ+jZIN5OGq1Rm1cNNAVVJs/8P5dvDyReuRjHQ2h6J6J4wBHhTY37j8ZasGGQ==";
+        };
+        _9PaQZrRu = {
+            "id" = "9PaQZrRu";
+            "file" = "fishanywhere-fabric-26.3-1.1.0.jar";
+            "hash" = "sha512-pbNZuYPtZY1NnelNhPEDiFUxpPmO9f1mKqgmaj2Jzf5/z4c+3mbeSm7zOxvHmBvrI6S+GVvYWtaBTO7sePEy9w==";
+        };
+        _8kVvJPxD = {
+            "id" = "8kVvJPxD";
+            "file" = "fishanywhere-neoforge-26.4-1.1.0.jar";
+            "hash" = "sha512-U88JMwx0rCa2V4cpHRxj6M+YBsOvxUdBqFqXob+AGGGaAimw+kIqPz+5zvzEFLSIV7fK80QAgAmG/i86yMnSIA==";
+        };
+        _kFidFlVK = {
+            "id" = "kFidFlVK";
+            "file" = "fishanywhere-fabric-26.4-1.1.0.jar";
+            "hash" = "sha512-I5B1cHtL3YGxwMKJTJuSUG6/dIUXgrPVsbjdPyh/cbyYRISF1uTO7AJlogLv7UqKK6d0rN3ldvHmadajr/MaEg==";
+        };
     in {
         "K9q454To" = _K9q454To;
         "hBUhlt0p" = _hBUhlt0p;
@@ -164,6 +204,14 @@ let
         "v1zQVz0x" = _v1zQVz0x;
         "DsOULL4s" = _DsOULL4s;
         "H5ZAVNfp" = _H5ZAVNfp;
+        "JNKYb5P2" = _JNKYb5P2;
+        "36bhhd4N" = _36bhhd4N;
+        "eycEJnTF" = _eycEJnTF;
+        "VxzGOE2n" = _VxzGOE2n;
+        "Uidwsttv" = _Uidwsttv;
+        "9PaQZrRu" = _9PaQZrRu;
+        "8kVvJPxD" = _8kVvJPxD;
+        "kFidFlVK" = _kFidFlVK;
         "fabric-1.18.2" = _iuoT548V;
         "fabric-1.19.2" = _BJgCIsyc;
         "fabric-1.20.1" = _LeLRODmf;
@@ -173,6 +221,10 @@ let
         "fabric-1.21.2" = _YvCZ6dBL;
         "fabric-1.21.3" = _YvCZ6dBL;
         "fabric-1.21.4" = _DsOULL4s;
+        "fabric-1.21.11" = _36bhhd4N;
+        "fabric-26.2" = _VxzGOE2n;
+        "fabric-26.3" = _9PaQZrRu;
+        "fabric-26.4" = _kFidFlVK;
         "forge-1.18.2" = _8Xp5WWe4;
         "forge-1.19.2" = _8nIqXlOD;
         "forge-1.20.1" = _xGTgeWYE;
@@ -187,11 +239,15 @@ let
         "neoforge-1.21.2" = _XZHzg4sV;
         "neoforge-1.21.3" = _XZHzg4sV;
         "neoforge-1.21.4" = _H5ZAVNfp;
+        "neoforge-1.21.11" = _JNKYb5P2;
+        "neoforge-26.2" = _eycEJnTF;
+        "neoforge-26.3" = _Uidwsttv;
+        "neoforge-26.4" = _8kVvJPxD;
         "pkg-1.0.0" = _Mlg6nxNH;
         "pkg-1.0.1" = _5G0TgQZA;
         "pkg-1.0.2" = _XZHzg4sV;
-        "pkg-1.1.0" = _H5ZAVNfp;
-        "default" = _H5ZAVNfp;
+        "pkg-1.1.0" = _kFidFlVK;
+        "default" = _kFidFlVK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fish-anywhere";

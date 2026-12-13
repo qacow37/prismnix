@@ -86,6 +86,11 @@ let
             "file" = "excessive-utilities-1.21.1-1.12.0-build.77.jar";
             "hash" = "sha512-zwflgdgL14j3qo6gLeSih9ZOw+qVrRApeLCV8xAUZ1vgcdruRaqsndThQKPPl6Ci9YKUvfXg+K2InFR/1fdgRw==";
         };
+        _IdOSJHAD = {
+            "id" = "IdOSJHAD";
+            "file" = "excessive-utilities-1.21.1-1.13.0-build.88.jar";
+            "hash" = "sha512-5PRVawpFEPQBteS8y/p8BemMOS2XjrOx3KLtDNRVWc02+VR1bvssNPTkwO5hvJJ5rQqtfOoeaae+gOLVOw9C0Q==";
+        };
     in {
         "IMyobxFK" = _IMyobxFK;
         "fIFLNBO6" = _fIFLNBO6;
@@ -104,7 +109,8 @@ let
         "NkZymTsn" = _NkZymTsn;
         "eCzEtY1x" = _eCzEtY1x;
         "bekfrB2h" = _bekfrB2h;
-        "neoforge-1.21.1" = _bekfrB2h;
+        "IdOSJHAD" = _IdOSJHAD;
+        "neoforge-1.21.1" = _IdOSJHAD;
         "pkg-1.0.0" = _IMyobxFK;
         "pkg-1.1.0-build.17" = _fIFLNBO6;
         "pkg-1.1.1-build.22" = _ZLCxI9Sc;
@@ -122,7 +128,8 @@ let
         "pkg-1.10.0-build.64" = _NkZymTsn;
         "pkg-1.11.0-build.69" = _eCzEtY1x;
         "pkg-1.12.0-build.77" = _bekfrB2h;
-        "default" = _bekfrB2h;
+        "pkg-1.13.0-build.88" = _IdOSJHAD;
+        "default" = _IdOSJHAD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "excessive-utilities";

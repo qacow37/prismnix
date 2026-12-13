@@ -196,6 +196,56 @@ let
             "file" = "handson_furniture-fabric-26.2-1.3.1.jar";
             "hash" = "sha512-z4sxO+h0piQYSdhfUD2BJiNagZMulXzHKwkQ6EAPOR/XaPf7xjCRjI2RPuj90QBal88RmjGYezDeg4Hmz+Qavg==";
         };
+        _xRbKNihU = {
+            "id" = "xRbKNihU";
+            "file" = "handson_furniture-forge-1.20.1-1.4.0.jar";
+            "hash" = "sha512-/4uk4Avqgdc7zoMHZDHm8DLPQ/6Tm8XvBtA08vollWa7cGI6BzgHtzEjLN8Z9JlPL81lk5UBKpI1+Se+33xXgA==";
+        };
+        _vwxML6IG = {
+            "id" = "vwxML6IG";
+            "file" = "handson_furniture-fabric-1.20.1-1.4.0.jar";
+            "hash" = "sha512-b6TIBEboQx8mlDHbWHr6tzWE6ouOvkDSbz5fsQP7CwugqSB/Apwa9Ca2wDcnUX+koozne+FDTUxrjWVqssPr1Q==";
+        };
+        _RFjrrvn6 = {
+            "id" = "RFjrrvn6";
+            "file" = "handson_furniture-neoforge-1.21.1-1.4.0.jar";
+            "hash" = "sha512-afbaGmvj2gkfc4ai4xpId727Ntpc1cvscTdFM+ANWaSXQPT599vxIujKj3mIHl+8j4m1FJxmG0t29d+7VDWPBw==";
+        };
+        _40iNSOqc = {
+            "id" = "40iNSOqc";
+            "file" = "handson_furniture-fabric-1.21.1-1.4.0.jar";
+            "hash" = "sha512-pALB37Iqx3BDCwgOCAK9Gfau2tHNB+u8AILjCqZkofK0CPvdcYP9KluBmVQ9su2ZFsMYDiRp9cCTZoU9nb1PMQ==";
+        };
+        _4yyAC3Wb = {
+            "id" = "4yyAC3Wb";
+            "file" = "handson_furniture-neoforge-1.21.11-1.4.0.jar";
+            "hash" = "sha512-D2uhOVvgMaGU9Agfiv5lM8eD3CNya3kU2apYrhTbJR5QXhrjQwdy5m6lOUg/FGld0b4iXl7Q5EH+5Jo/8uPu2A==";
+        };
+        _PtEvJpto = {
+            "id" = "PtEvJpto";
+            "file" = "handson_furniture-fabric-1.21.11-1.4.0.jar";
+            "hash" = "sha512-7V5una6NRI7XI9YdPGxjumtqllwcNoc3TbT0Gzqk/kvWs9EZHNLDDoaqnxEuUs+nPW3LQdWCOYFI3lIMUfV0bQ==";
+        };
+        _uTS5MLJY = {
+            "id" = "uTS5MLJY";
+            "file" = "handson_furniture-neoforge-26.1.2-1.4.0.jar";
+            "hash" = "sha512-/VuGjMtu6nMPHuDcKpqmvi7RoVjs3z/+N3ERLCpGo32GlAYuaA8Vhnv1/geCZT0sqlM9eZJwoGkTX24/LXgypw==";
+        };
+        _AezY37Xl = {
+            "id" = "AezY37Xl";
+            "file" = "handson_furniture-fabric-26.1.2-1.4.0.jar";
+            "hash" = "sha512-2q6tfdcMUPwJ9M0XA5JoOpaMHsBzTx7r6a7l7f8atZ8rhhGdvcR6FKIptRUDPhssIrFjFN3WwOCINWWgzi6S+A==";
+        };
+        _Ysbph9H3 = {
+            "id" = "Ysbph9H3";
+            "file" = "handson_furniture-neoforge-26.2-1.4.0.jar";
+            "hash" = "sha512-KVuJYSX41voj435WEVdy8otuGAbrOw9lkiYcIZn5DYE1M7LnQQLXnISsLVw/fn6xY0PPmiiWWTFIF1RgiY2GWg==";
+        };
+        _sE2d9KE3 = {
+            "id" = "sE2d9KE3";
+            "file" = "handson_furniture-fabric-26.2-1.4.0.jar";
+            "hash" = "sha512-+2iezSND3WocMrC/SwLL5KyRgqFvq8OCzx+2+MrDEtK5MQ0fjaeux44tdxLepVJSdRk7umkfaiCoeZO34rTotw==";
+        };
     in {
         "7d2qpcyM" = _7d2qpcyM;
         "oFGdlDZq" = _oFGdlDZq;
@@ -236,16 +286,26 @@ let
         "minQ3v2m" = _minQ3v2m;
         "MmRstKwT" = _MmRstKwT;
         "8lYPxl0k" = _8lYPxl0k;
-        "fabric-1.20.1" = _YNXN6DAP;
-        "fabric-1.21.1" = _zce9qVlm;
-        "fabric-1.21.11" = _xX0hOlT6;
-        "fabric-26.1.2" = _minQ3v2m;
-        "fabric-26.2" = _8lYPxl0k;
-        "forge-1.20.1" = _2DnEEu9g;
-        "neoforge-1.21.1" = _vcK9Z4h5;
-        "neoforge-1.21.11" = _8oy2sjKY;
-        "neoforge-26.1.2" = _HMV9mfe8;
-        "neoforge-26.2" = _MmRstKwT;
+        "xRbKNihU" = _xRbKNihU;
+        "vwxML6IG" = _vwxML6IG;
+        "RFjrrvn6" = _RFjrrvn6;
+        "40iNSOqc" = _40iNSOqc;
+        "4yyAC3Wb" = _4yyAC3Wb;
+        "PtEvJpto" = _PtEvJpto;
+        "uTS5MLJY" = _uTS5MLJY;
+        "AezY37Xl" = _AezY37Xl;
+        "Ysbph9H3" = _Ysbph9H3;
+        "sE2d9KE3" = _sE2d9KE3;
+        "fabric-1.20.1" = _vwxML6IG;
+        "fabric-1.21.1" = _40iNSOqc;
+        "fabric-1.21.11" = _PtEvJpto;
+        "fabric-26.1.2" = _AezY37Xl;
+        "fabric-26.2" = _sE2d9KE3;
+        "forge-1.20.1" = _xRbKNihU;
+        "neoforge-1.21.1" = _RFjrrvn6;
+        "neoforge-1.21.11" = _4yyAC3Wb;
+        "neoforge-26.1.2" = _uTS5MLJY;
+        "neoforge-26.2" = _Ysbph9H3;
         "pkg-1.1.0-fabric" = _7d2qpcyM;
         "pkg-1.1.0-forge" = _oFGdlDZq;
         "pkg-1.1.0+1.21.1-fabric" = _Cwt5pVxT;
@@ -285,7 +345,17 @@ let
         "pkg-1.3.1+26.1.2-fabric" = _minQ3v2m;
         "pkg-1.3.1+26.2-neoforge" = _MmRstKwT;
         "pkg-1.3.1+26.2-fabric" = _8lYPxl0k;
-        "default" = _8lYPxl0k;
+        "pkg-1.4.0-forge" = _xRbKNihU;
+        "pkg-1.4.0-fabric" = _vwxML6IG;
+        "pkg-1.4.0+1.21.1-neoforge" = _RFjrrvn6;
+        "pkg-1.4.0+1.21.1-fabric" = _40iNSOqc;
+        "pkg-1.4.0+1.21.11-neoforge" = _4yyAC3Wb;
+        "pkg-1.4.0+1.21.11-fabric" = _PtEvJpto;
+        "pkg-1.4.0+26.1.2-neoforge" = _uTS5MLJY;
+        "pkg-1.4.0+26.1.2-fabric" = _AezY37Xl;
+        "pkg-1.4.0+26.2-neoforge" = _Ysbph9H3;
+        "pkg-1.4.0+26.2-fabric" = _sE2d9KE3;
+        "default" = _sE2d9KE3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "handson-furniture";

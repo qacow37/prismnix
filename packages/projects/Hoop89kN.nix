@@ -1096,6 +1096,11 @@ let
             "file" = "sfcr-2.9.5.3+26.2-neobric.jar";
             "hash" = "sha512-vpOV5OD7B6kukid8YqwAf3nd9e+WI8qfTNJvmjLMtR9hvcM/S1QRKZdXTPN22K+G8q+2LnbqCWlBYQ+XDJbgnw==";
         };
+        _LSyhSuWi = {
+            "id" = "LSyhSuWi";
+            "file" = "sfcr-2.9.5.3+26.4-neobric.jar";
+            "hash" = "sha512-QZNOUCosJsaAe5buiikrvoNRwQq66zescjVPlqiMbfFK7Sbx4ZbYz2ivd1fba2kp2hCtPbNHYyePPGWcqvXH9Q==";
+        };
     in {
         "8Wj5rI2v" = _8Wj5rI2v;
         "rDT5N5dx" = _rDT5N5dx;
@@ -1316,6 +1321,7 @@ let
         "6HZeDztv" = _6HZeDztv;
         "cdIL6r2A" = _cdIL6r2A;
         "9DEmtW9g" = _9DEmtW9g;
+        "LSyhSuWi" = _LSyhSuWi;
         "fabric-1.19.2" = _KFIuo6Ep;
         "fabric-1.19.3" = _E49qmDOc;
         "fabric-1.19" = _hiVtV8jI;
@@ -1356,6 +1362,7 @@ let
         "fabric-26.3-snapshot-1" = _FKnclhfN;
         "fabric-26.2" = _9DEmtW9g;
         "fabric-26.3" = _6HZeDztv;
+        "fabric-26.4" = _LSyhSuWi;
         "forge-1.16.5" = _iaYENTuW;
         "forge-1.18.2" = _mqD2vgRN;
         "forge-1.19" = _hiVtV8jI;
@@ -1373,6 +1380,7 @@ let
         "neoforge-26.1.2" = _R2axUQEs;
         "neoforge-26.2" = _9DEmtW9g;
         "neoforge-26.3" = _6HZeDztv;
+        "neoforge-26.4" = _LSyhSuWi;
         "pkg-1.1.0" = _8Wj5rI2v;
         "pkg-1.2.0" = _rDT5N5dx;
         "pkg-1.2.0-1.19.3" = _VBKXDDtx;
@@ -1584,7 +1592,8 @@ let
         "pkg-2.9.5.3+26.3" = _6HZeDztv;
         "pkg-2.9.5.3+1.21.11-fabric" = _cdIL6r2A;
         "pkg-2.9.5.3+26.2" = _9DEmtW9g;
-        "default" = _9DEmtW9g;
+        "pkg-2.9.5.3+26.4-neobric" = _LSyhSuWi;
+        "default" = _LSyhSuWi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "superfancyclouds-refabricated";

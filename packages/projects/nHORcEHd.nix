@@ -121,6 +121,16 @@ let
             "file" = "dungeons+-1.13.1.jar";
             "hash" = "sha512-0kXXSN5jm6BpEUJqBAVDbXup3empZSMb6huvPDsxh6VFJE0BjW/zhTy4wSHBEeWP6mDMt3odsIZ2+auT5hEbnA==";
         };
+        _E4AI0n2D = {
+            "id" = "E4AI0n2D";
+            "file" = "Decubed Dungeons V1.14.0 [26.4].zip";
+            "hash" = "sha512-PwnHnwC5Jr3edngaPmagEQJ/oc54Ykby35oOjOnSchKVPCvqH2icRlBU51UMubp3ElPdr1Febr0fHvuMyaqT7g==";
+        };
+        _mwslPi0n = {
+            "id" = "mwslPi0n";
+            "file" = "decubed-dungeons-1.14.0.jar";
+            "hash" = "sha512-8qKegONoSte2Z4SmHmRZzTkq6jyRwORnGqI38cCK9jC4idhKHybrty1UitBSOoBD8Vhp99iCHFT0eolG+dZQAQ==";
+        };
     in {
         "GRe7u1sk" = _GRe7u1sk;
         "btkkMXYv" = _btkkMXYv;
@@ -146,6 +156,8 @@ let
         "kXxrRlxx" = _kXxrRlxx;
         "a6jp1ddM" = _a6jp1ddM;
         "iys4iiPH" = _iys4iiPH;
+        "E4AI0n2D" = _E4AI0n2D;
+        "mwslPi0n" = _mwslPi0n;
         "datapack-1.19" = _GRe7u1sk;
         "datapack-1.19.1" = _GRe7u1sk;
         "datapack-1.19.2" = _GRe7u1sk;
@@ -172,6 +184,7 @@ let
         "datapack-26.1" = _ATx0pWfN;
         "datapack-26.2" = _asaM4PZS;
         "datapack-26.3" = _a6jp1ddM;
+        "datapack-26.4" = _E4AI0n2D;
         "fabric-1.20" = _xUbdG5Sj;
         "fabric-1.20.1" = _xUbdG5Sj;
         "fabric-1.20.2" = _xUbdG5Sj;
@@ -196,6 +209,7 @@ let
         "fabric-26.1.2" = _QPE90ql7;
         "fabric-26.2" = _VT75yixL;
         "fabric-26.3" = _iys4iiPH;
+        "fabric-26.4" = _mwslPi0n;
         "forge-1.20" = _xUbdG5Sj;
         "forge-1.20.1" = _xUbdG5Sj;
         "forge-1.20.2" = _xUbdG5Sj;
@@ -220,6 +234,7 @@ let
         "forge-26.1.2" = _QPE90ql7;
         "forge-26.2" = _VT75yixL;
         "forge-26.3" = _iys4iiPH;
+        "forge-26.4" = _mwslPi0n;
         "quilt-1.20" = _xUbdG5Sj;
         "quilt-1.20.1" = _xUbdG5Sj;
         "quilt-1.20.2" = _xUbdG5Sj;
@@ -244,6 +259,7 @@ let
         "quilt-26.1.2" = _QPE90ql7;
         "quilt-26.2" = _VT75yixL;
         "quilt-26.3" = _iys4iiPH;
+        "quilt-26.4" = _mwslPi0n;
         "neoforge-1.21" = _m8RPwRlg;
         "neoforge-1.21.1" = _m8RPwRlg;
         "neoforge-1.21.2" = _m8RPwRlg;
@@ -261,6 +277,7 @@ let
         "neoforge-26.1.2" = _QPE90ql7;
         "neoforge-26.2" = _VT75yixL;
         "neoforge-26.3" = _iys4iiPH;
+        "neoforge-26.4" = _mwslPi0n;
         "pkg-1.8.1" = _GRe7u1sk;
         "pkg-1.8.3" = _btkkMXYv;
         "pkg-1.8.4" = _qDrFAady;
@@ -284,7 +301,9 @@ let
         "pkg-1.13.0+mod" = _kXxrRlxx;
         "pkg-1.13.1" = _a6jp1ddM;
         "pkg-1.13.1+mod" = _iys4iiPH;
-        "default" = _iys4iiPH;
+        "pkg-1.14.0" = _E4AI0n2D;
+        "pkg-1.14.0+mod" = _mwslPi0n;
+        "default" = _mwslPi0n;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dungeons+";

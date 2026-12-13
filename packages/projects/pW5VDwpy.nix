@@ -121,6 +121,11 @@ let
             "file" = "SimpleHud-2.2.jar";
             "hash" = "sha512-MCkxYkOUo4SNEe3qU2AMMthwEaPC6FPnByOepVz6fMfNEYsO5ivsGZQuE3AT5jJn8j2HzbL4Of3ezl5QOl8Ojw==";
         };
+        _pWvb5lSu = {
+            "id" = "pWvb5lSu";
+            "file" = "SimpleHud-2.3.jar";
+            "hash" = "sha512-iBRk70tqaHZpMHG+4VOuFJYfApEuEsv112LUhCIQs6po2OFcGKNF69/1/2pj8yhNeELnSE9Rg8u69gVlTqAHqg==";
+        };
     in {
         "bGUXqtFb" = _bGUXqtFb;
         "Zw47CcEZ" = _Zw47CcEZ;
@@ -146,6 +151,7 @@ let
         "zyXG85DC" = _zyXG85DC;
         "Nmh3ntJE" = _Nmh3ntJE;
         "7YIGrQyr" = _7YIGrQyr;
+        "pWvb5lSu" = _pWvb5lSu;
         "fabric-1.21.1" = _SnYgSZaI;
         "fabric-1.21.2" = _SnYgSZaI;
         "fabric-1.21.3" = _SnYgSZaI;
@@ -170,6 +176,7 @@ let
         "fabric-26.1.2" = _zyXG85DC;
         "fabric-26.2" = _Nmh3ntJE;
         "fabric-26.3" = _7YIGrQyr;
+        "fabric-26.4" = _pWvb5lSu;
         "pkg-1.0.0" = _wyjrEL01;
         "pkg-1.0.1" = _SLDIs2uA;
         "pkg-1.1" = _NFk0XE9e;
@@ -182,7 +189,8 @@ let
         "pkg-2.0" = _zyXG85DC;
         "pkg-2.1" = _Nmh3ntJE;
         "pkg-2.2" = _7YIGrQyr;
-        "default" = _7YIGrQyr;
+        "pkg-2.3" = _pWvb5lSu;
+        "default" = _pWvb5lSu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplehud";

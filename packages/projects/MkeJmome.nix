@@ -111,6 +111,26 @@ let
             "file" = "minecraft,-but-if-you-touch-grass-you-die-V1.2.4-data.jar";
             "hash" = "sha512-GIzg2mNh/XMM+rDZlva9sX4bvX7m6aqKyMwiMbQDKHC/lGiBPrHHuAirpIxyv8+LBSB67Dfq0tMdeRszPpXg9g==";
         };
+        _5AuGq0lw = {
+            "id" = "5AuGq0lw";
+            "file" = "Grass Die V1.2.5.zip";
+            "hash" = "sha512-Vf88rwkPifPjNq/ufbNSXcjVS4gp0rWkiC2HSFpJFHs/eZie+73WcNwId9rN6HBKML8A1LCSFEPXefxEdDBzrQ==";
+        };
+        _1Ah2epWJ = {
+            "id" = "1Ah2epWJ";
+            "file" = "minecraft-but-if-you-touch-grass-you-die-V1.2.5-data.jar";
+            "hash" = "sha512-9vTFt2W0mcPD1waFUpLuJ7GKO4Gn3PDuV69lFW4HDV5MvxtcciqqPr/nELnXRlxgfryxaSdzqVr4PHTwRbr55Q==";
+        };
+        _udHH4vHT = {
+            "id" = "udHH4vHT";
+            "file" = "Grass Die V1.2.6.zip";
+            "hash" = "sha512-HOdLdzWOmR3H7LiLwB7HXKBLqwKZCI6Tydv3m+6aOpxdxEiUx+bbK2X9+IC0xZ1DnVccO2/xerGD62EuGg4OJw==";
+        };
+        _qWyS3owh = {
+            "id" = "qWyS3owh";
+            "file" = "minecraft-but-if-you-touch-grass-you-die-V1.2.6-data.jar";
+            "hash" = "sha512-ur0LKNGzQRBmy3tPU24gag2NGeEZAMbtd1WO5K+Jh8jtEdnuqTYVB4bXoF6/Nus6QZFQx+RXFdvMjYDnPT9g2Q==";
+        };
     in {
         "buyLXPHY" = _buyLXPHY;
         "tqRtZnCi" = _tqRtZnCi;
@@ -134,6 +154,10 @@ let
         "akSmyorP" = _akSmyorP;
         "RkYg4qTp" = _RkYg4qTp;
         "988FihGJ" = _988FihGJ;
+        "5AuGq0lw" = _5AuGq0lw;
+        "1Ah2epWJ" = _1Ah2epWJ;
+        "udHH4vHT" = _udHH4vHT;
+        "qWyS3owh" = _qWyS3owh;
         "datapack-1.20.2" = _buyLXPHY;
         "datapack-1.20.4" = _tqRtZnCi;
         "datapack-1.21" = _NzBYU56m;
@@ -151,6 +175,8 @@ let
         "datapack-26.1.1" = _lGSBUEs0;
         "datapack-26.1.2" = _lGSBUEs0;
         "datapack-26.2" = _RkYg4qTp;
+        "datapack-26.3" = _5AuGq0lw;
+        "datapack-26.4" = _udHH4vHT;
         "fabric-1.21" = _xh3Xviko;
         "fabric-1.21.2" = _bRwJMzaY;
         "fabric-1.21.3" = _bRwJMzaY;
@@ -166,6 +192,8 @@ let
         "fabric-26.1.1" = _akSmyorP;
         "fabric-26.1.2" = _akSmyorP;
         "fabric-26.2" = _988FihGJ;
+        "fabric-26.3" = _1Ah2epWJ;
+        "fabric-26.4" = _qWyS3owh;
         "forge-1.21" = _xh3Xviko;
         "forge-1.21.2" = _bRwJMzaY;
         "forge-1.21.3" = _bRwJMzaY;
@@ -181,6 +209,8 @@ let
         "forge-26.1.1" = _akSmyorP;
         "forge-26.1.2" = _akSmyorP;
         "forge-26.2" = _988FihGJ;
+        "forge-26.3" = _1Ah2epWJ;
+        "forge-26.4" = _qWyS3owh;
         "quilt-1.21" = _xh3Xviko;
         "quilt-1.21.2" = _bRwJMzaY;
         "quilt-1.21.3" = _bRwJMzaY;
@@ -196,6 +226,8 @@ let
         "quilt-26.1.1" = _akSmyorP;
         "quilt-26.1.2" = _akSmyorP;
         "quilt-26.2" = _988FihGJ;
+        "quilt-26.3" = _1Ah2epWJ;
+        "quilt-26.4" = _qWyS3owh;
         "neoforge-1.21" = _xh3Xviko;
         "neoforge-1.21.2" = _bRwJMzaY;
         "neoforge-1.21.3" = _bRwJMzaY;
@@ -211,6 +243,8 @@ let
         "neoforge-26.1.1" = _akSmyorP;
         "neoforge-26.1.2" = _akSmyorP;
         "neoforge-26.2" = _988FihGJ;
+        "neoforge-26.3" = _1Ah2epWJ;
+        "neoforge-26.4" = _qWyS3owh;
         "pkg-V1.1" = _buyLXPHY;
         "pkg-V1.1.1" = _tqRtZnCi;
         "pkg-V1.1.2-data" = _VfolyZWp;
@@ -233,7 +267,11 @@ let
         "pkg-V1.2.3-mod" = _akSmyorP;
         "pkg-V1.2.4-data" = _RkYg4qTp;
         "pkg-V1.2.4-mod" = _988FihGJ;
-        "default" = _988FihGJ;
+        "pkg-V1.2.5-data" = _5AuGq0lw;
+        "pkg-V1.2.5-mod" = _1Ah2epWJ;
+        "pkg-V1.2.6-data" = _udHH4vHT;
+        "pkg-V1.2.6-mod" = _qWyS3owh;
+        "default" = _qWyS3owh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecraft,-but-if-you-touch-grass-you-die";

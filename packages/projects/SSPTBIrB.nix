@@ -51,6 +51,16 @@ let
             "file" = "letsdo-alpinewhispers-fabric-1.0.4.jar";
             "hash" = "sha512-7v+7yLzpLLmOo1oZWIQUrkZ7nZKL0Fyy+9EuS2oUbLv6e80jU/0zCNuDs82Ci4bRN2+cPhGrjd0ZUukPuruNyg==";
         };
+        _UBHOBoiw = {
+            "id" = "UBHOBoiw";
+            "file" = "letsdo-alpinewhispers-fabric-1.0.5.jar";
+            "hash" = "sha512-Kri2D8zMnxHDk8Mccx3cmtZYMvg3XjBp1QE2ecaCWnmvT92mgAeiVwGiylJll55n5OZUkHvTVN1JK8ox4bwkOA==";
+        };
+        _aa9lNUgD = {
+            "id" = "aa9lNUgD";
+            "file" = "letsdo-alpinewhispers-neoforge-1.0.5.jar";
+            "hash" = "sha512-YV/l3NzDOSy7x59iCAJg6qyy+AT4BVjgHqrvjaBw8KZVOHCXtH0hi/h52qr9lj/b0Dlkc7NzWno9u+gxglHS9Q==";
+        };
     in {
         "FlptiyEQ" = _FlptiyEQ;
         "4HmRkKKa" = _4HmRkKKa;
@@ -62,14 +72,17 @@ let
         "uhgLGuPe" = _uhgLGuPe;
         "2x7mdiTd" = _2x7mdiTd;
         "XWGZqoG4" = _XWGZqoG4;
-        "neoforge-1.21.1" = _2x7mdiTd;
-        "fabric-1.21.1" = _XWGZqoG4;
+        "UBHOBoiw" = _UBHOBoiw;
+        "aa9lNUgD" = _aa9lNUgD;
+        "neoforge-1.21.1" = _aa9lNUgD;
+        "fabric-1.21.1" = _UBHOBoiw;
         "pkg-1.0.0" = _4HmRkKKa;
         "pkg-1.0.1" = _IST9KkOz;
         "pkg-1.0.2" = _zNxGTDXB;
         "pkg-1.0.3" = _uhgLGuPe;
         "pkg-1.0.4" = _XWGZqoG4;
-        "default" = _XWGZqoG4;
+        "pkg-1.0.5" = _aa9lNUgD;
+        "default" = _aa9lNUgD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lets-do-alpine-whispers";

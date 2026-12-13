@@ -181,6 +181,21 @@ let
             "file" = "dimensional-inventories-2.2.2+26.3.jar";
             "hash" = "sha512-Ew2/Oa4pEYC4Er88p8u4xNDojl9wl2fRXJ0bdVv/S3C4qqrrCJmtwOGjIQ6NDpzPVjb4mA6gqV/BF6o4ShduUg==";
         };
+        _en6SuhIR = {
+            "id" = "en6SuhIR";
+            "file" = "dimensional-inventories-2.2.3+26.3.jar";
+            "hash" = "sha512-XOjJidCUeTuGguR93hwqhT2ScXXLIbOl2+Rd9kI/wsDpj4NKMVFXkiiT7kiB/xsDxKvGBlcWp+q296qUCmABcQ==";
+        };
+        _PE5i8cYs = {
+            "id" = "PE5i8cYs";
+            "file" = "dimensional-inventories-2.2.3+1.21.11.jar";
+            "hash" = "sha512-qlQHVhmmCvTqctqoz+qzgF2sqqiZGi1CmEmsBBisbiggD0JMgbIzYiXXi57Mczgx5Hkiiub801rmRlWwDjMYag==";
+        };
+        _Bdf2poRb = {
+            "id" = "Bdf2poRb";
+            "file" = "dimensional-inventories-2.2.3+26.4.jar";
+            "hash" = "sha512-oUDeU23eMD2zhN1sL1K3K6m8f89QFwi6EXeJYkK4dgnHWtTYUaGJk+zYuTJtzF1P9jk7FbLGpzj40zAeG4caSA==";
+        };
     in {
         "FTSTEBSy" = _FTSTEBSy;
         "iXxnqDyA" = _iXxnqDyA;
@@ -218,6 +233,9 @@ let
         "rinj5Ybd" = _rinj5Ybd;
         "O6P5q3tO" = _O6P5q3tO;
         "tBgDu9rn" = _tBgDu9rn;
+        "en6SuhIR" = _en6SuhIR;
+        "PE5i8cYs" = _PE5i8cYs;
+        "Bdf2poRb" = _Bdf2poRb;
         "fabric-1.19.3" = _YKfSAsoa;
         "fabric-1.19.4" = _W4Tr0Eod;
         "fabric-1.19.2" = _4Axx0gEj;
@@ -236,12 +254,13 @@ let
         "fabric-1.21.8" = _bJUxZUtz;
         "fabric-1.21.10" = _pHXIsTN8;
         "fabric-1.21.9" = _ojirF2Oj;
-        "fabric-1.21.11" = _v1W3vULz;
+        "fabric-1.21.11" = _PE5i8cYs;
         "fabric-26.1" = _UjEWmjks;
         "fabric-26.1.1" = _UjEWmjks;
         "fabric-26.1.2" = _UjEWmjks;
         "fabric-26.2" = _O6P5q3tO;
-        "fabric-26.3" = _tBgDu9rn;
+        "fabric-26.3" = _en6SuhIR;
+        "fabric-26.4" = _Bdf2poRb;
         "pkg-1.0.0+1.19.3" = _FTSTEBSy;
         "pkg-1.0.1+1.19.4" = _iXxnqDyA;
         "pkg-1.0.1+1.19.2" = _3GO1MQys;
@@ -278,7 +297,10 @@ let
         "pkg-2.2.1+26.2" = _rinj5Ybd;
         "pkg-2.2.2+26.2" = _O6P5q3tO;
         "pkg-2.2.2+26.3" = _tBgDu9rn;
-        "default" = _tBgDu9rn;
+        "pkg-2.2.3+26.3" = _en6SuhIR;
+        "pkg-2.2.3+1.21.11" = _PE5i8cYs;
+        "pkg-2.2.3+26.4" = _Bdf2poRb;
+        "default" = _Bdf2poRb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dimensional-inventories";

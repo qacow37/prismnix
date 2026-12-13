@@ -91,6 +91,11 @@ let
             "file" = "[26.3]CotCot.zip";
             "hash" = "sha512-gIi6eSyqApxxOSH0yeiqRzMgwpTF0VIO9ApBS4CIZpCRiQAbmH0Pe6aUiIT4eEN7mdk2JJy0wvild+DJSMybJw==";
         };
+        _n0KSV8T7 = {
+            "id" = "n0KSV8T7";
+            "file" = "[26.4]CotCot.zip";
+            "hash" = "sha512-GaPGCGl3Hj1EiTUdH3KVC/QEf5876m5zfPvKrWS/YpP3Gt1StajAPO9tTjP7VHpqM31iqEdBp9BNO0uU9mTt6A==";
+        };
     in {
         "EFt6R8Vt" = _EFt6R8Vt;
         "e9mPtSJZ" = _e9mPtSJZ;
@@ -110,6 +115,7 @@ let
         "5myRlU4g" = _5myRlU4g;
         "DYbZnDEd" = _DYbZnDEd;
         "NALCYlFW" = _NALCYlFW;
+        "n0KSV8T7" = _n0KSV8T7;
         "minecraft-1.7.2" = _DYbZnDEd;
         "minecraft-1.7.3" = _DYbZnDEd;
         "minecraft-1.7.4" = _DYbZnDEd;
@@ -189,11 +195,12 @@ let
         "minecraft-1.21.9" = _iSdQg3xR;
         "minecraft-1.21.10" = _iSdQg3xR;
         "minecraft-1.21.11" = _Ya3edDBm;
-        "minecraft-26.1" = _NALCYlFW;
-        "minecraft-26.1.1" = _NALCYlFW;
-        "minecraft-26.1.2" = _NALCYlFW;
-        "minecraft-26.2" = _NALCYlFW;
-        "minecraft-26.3" = _NALCYlFW;
+        "minecraft-26.1" = _n0KSV8T7;
+        "minecraft-26.1.1" = _n0KSV8T7;
+        "minecraft-26.1.2" = _n0KSV8T7;
+        "minecraft-26.2" = _n0KSV8T7;
+        "minecraft-26.3" = _n0KSV8T7;
+        "minecraft-26.4" = _n0KSV8T7;
         "pkg-2023.4.2" = _o8deQpfx;
         "pkg-2023.8.1" = _z02QvTbV;
         "pkg-2023.9.1" = _HkftZZwB;
@@ -208,7 +215,8 @@ let
         "pkg-2026.4.1" = _mCw3LjJd;
         "pkg-2026.6.1" = _5myRlU4g;
         "pkg-2026.9.1" = _NALCYlFW;
-        "default" = _NALCYlFW;
+        "pkg-2026.12" = _n0KSV8T7;
+        "default" = _n0KSV8T7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cotcotpack";

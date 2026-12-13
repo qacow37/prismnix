@@ -171,6 +171,21 @@ let
             "file" = "maplesparrotsseasonalvariants-fabric-26.3.0-2.0.jar";
             "hash" = "sha512-BdM7ZBmDeAl4ZdyuQRFRVUcedgJH01qMK608xhBdwoYC7bvqeb4S1MMgaGILkM1I9gqn1DN+ELSiwznBVeLUjg==";
         };
+        _kejESxH9 = {
+            "id" = "kejESxH9";
+            "file" = "maplesparrotsseasonalvariants-neoforge-26.4.0-2.0.jar";
+            "hash" = "sha512-LVMVOzSAsKC0f+sc0qRQZl51VdKWPWQ9dk7I7Gy9C/BBjbSpEPa1Sdxt6m/OJrkiHV4Ix8E72wCSi1pFipsSJA==";
+        };
+        _2np0abpG = {
+            "id" = "2np0abpG";
+            "file" = "maplesparrotsseasonalvariants-forge-26.4.0-2.0.jar";
+            "hash" = "sha512-XtcvkAqCZyvwHmRuH4aVxaCFmwaNvv3NMRJS708tSLrAj7FhH+mMtr9pshS2j/Ff1qiMkWAfbxf8uSwvf5zUEg==";
+        };
+        _oW4Vlg1i = {
+            "id" = "oW4Vlg1i";
+            "file" = "maplesparrotsseasonalvariants-fabric-26.4.0-2.0.jar";
+            "hash" = "sha512-mZvLJz1gPD1K8Mv+wUyo/t2OSYznG1men1FPNHN8Kt0te0GJMXC55OeXN9mTI1med9fNFAVY4sUcMT9XRclntA==";
+        };
     in {
         "CaGq2uo7" = _CaGq2uo7;
         "q84UYo43" = _q84UYo43;
@@ -206,29 +221,36 @@ let
         "fEWN8Mwj" = _fEWN8Mwj;
         "zchCruXA" = _zchCruXA;
         "Y31JhWI8" = _Y31JhWI8;
+        "kejESxH9" = _kejESxH9;
+        "2np0abpG" = _2np0abpG;
+        "oW4Vlg1i" = _oW4Vlg1i;
         "forge-1.20.1" = _5xWovUBS;
         "forge-1.21.1" = _YLZShhLF;
         "forge-1.21.11" = _CxeNALAL;
         "forge-26.1.2" = _J63pted0;
         "forge-26.2" = _DKPviVET;
         "forge-26.3" = _zchCruXA;
+        "forge-26.4" = _2np0abpG;
         "fabric-1.20.1" = _n8qk7RS7;
         "fabric-1.21.1" = _e2KpLa75;
         "fabric-1.21.11" = _AGeSWQoD;
         "fabric-26.1.2" = _1oMKPMOs;
         "fabric-26.2" = _IGFXOP2O;
         "fabric-26.3" = _Y31JhWI8;
+        "fabric-26.4" = _oW4Vlg1i;
         "quilt-1.20.1" = _n8qk7RS7;
         "quilt-1.21.1" = _e2KpLa75;
         "quilt-1.21.11" = _AGeSWQoD;
         "quilt-26.1.2" = _1oMKPMOs;
         "quilt-26.2" = _IGFXOP2O;
         "quilt-26.3" = _Y31JhWI8;
+        "quilt-26.4" = _oW4Vlg1i;
         "neoforge-1.21.1" = _LoFV6yQE;
         "neoforge-1.21.11" = _OaH4Ddf9;
         "neoforge-26.1.2" = _pkNNRcgm;
         "neoforge-26.2" = _FywJmHTr;
         "neoforge-26.3" = _fEWN8Mwj;
+        "neoforge-26.4" = _kejESxH9;
         "pkg-1.20.1-1.0-forge" = _CaGq2uo7;
         "pkg-1.20.1-1.0-fabric" = _q84UYo43;
         "pkg-1.21.1-1.0-neoforge" = _TBsTtHML;
@@ -263,7 +285,10 @@ let
         "pkg-26.3-2.0-neoforge" = _fEWN8Mwj;
         "pkg-26.3-2.0-forge" = _zchCruXA;
         "pkg-26.3-2.0-fabric" = _Y31JhWI8;
-        "default" = _Y31JhWI8;
+        "pkg-26.4-2.0-neoforge" = _kejESxH9;
+        "pkg-26.4-2.0-forge" = _2np0abpG;
+        "pkg-26.4-2.0-fabric" = _oW4Vlg1i;
+        "default" = _oW4Vlg1i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "maples-parrots-seasonal-variants";

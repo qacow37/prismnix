@@ -101,6 +101,11 @@ let
             "file" = "Ambience-2.2.0+26.3.jar";
             "hash" = "sha512-uQ+7NbmToYjGXvAsGN0JXoNtBNCtEJBAPNOctnrkHm8CfDipO0sf6CjmpZcKNjY+PO4sp1j4RSVbcLPu9ylU6w==";
         };
+        _SlAylnb9 = {
+            "id" = "SlAylnb9";
+            "file" = "Ambience-2.2.0+26.4.jar";
+            "hash" = "sha512-8moHFBr+Jf6wbaq+L+67E/4WC7fRl/0ccI32ipD703vYpEzrxUK+K/3Np1x+OgG+/dA2WVRuK8OIo+JGe668ZA==";
+        };
     in {
         "W70iWbMq" = _W70iWbMq;
         "WPUJsCbF" = _WPUJsCbF;
@@ -122,6 +127,7 @@ let
         "NN6RIq3s" = _NN6RIq3s;
         "bQJSkq5o" = _bQJSkq5o;
         "ZFnR9qgI" = _ZFnR9qgI;
+        "SlAylnb9" = _SlAylnb9;
         "fabric-1.21.4" = _Hj7DjjAi;
         "fabric-1.21.3" = _qMAVtc09;
         "fabric-1.21.2" = _qMAVtc09;
@@ -139,6 +145,7 @@ let
         "fabric-1.21.10" = _CLMowM9f;
         "fabric-26.2" = _bQJSkq5o;
         "fabric-26.3" = _ZFnR9qgI;
+        "fabric-26.4" = _SlAylnb9;
         "pkg-2.0.0" = _Y6jbGgyZ;
         "pkg-2.1.0-1.21.11" = _hPpGnjLk;
         "pkg-2.1.1-1.21.11" = _g0Z7hH8Y;
@@ -155,7 +162,8 @@ let
         "pkg-2.2.0+26.1-26.1.2" = _NN6RIq3s;
         "pkg-2.2.0+26.2" = _bQJSkq5o;
         "pkg-2.2.0+26.3" = _ZFnR9qgI;
-        "default" = _ZFnR9qgI;
+        "pkg-2.2.0+26.4" = _SlAylnb9;
+        "default" = _SlAylnb9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ambience-v2";

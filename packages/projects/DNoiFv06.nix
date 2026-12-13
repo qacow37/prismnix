@@ -81,6 +81,11 @@ let
             "file" = "fnc-1.3.1.jar";
             "hash" = "sha512-CcMSl1GccZQtZZ3zNkyQRprDcHHvkxa/wUQePSnScLyQ+kSu03mlabNbc8H+O3A//a1JDJWkbWkn+Q8p6t629Q==";
         };
+        _QQHO1zDo = {
+            "id" = "QQHO1zDo";
+            "file" = "fnc-1.3.2.jar";
+            "hash" = "sha512-ZJzxAezJ52Xn+F6VFg3ZACVmoETis9L3bB07wvOIJw9GmIjO7ZtAv6QaNMbmWKKdfC3DZ8XRf+1vnMJgoAVmYg==";
+        };
     in {
         "Vwf5mNkM" = _Vwf5mNkM;
         "CX8IkvXQ" = _CX8IkvXQ;
@@ -98,10 +103,11 @@ let
         "G7fDQAVQ" = _G7fDQAVQ;
         "GXUokp0r" = _GXUokp0r;
         "R8rz2le3" = _R8rz2le3;
+        "QQHO1zDo" = _QQHO1zDo;
         "forge-1.18.2" = _Y4KxMqjX;
         "forge-1.19.2" = _BFXioGOb;
-        "forge-1.20.1" = _R8rz2le3;
-        "neoforge-1.20.1" = _R8rz2le3;
+        "forge-1.20.1" = _QQHO1zDo;
+        "neoforge-1.20.1" = _QQHO1zDo;
         "pkg-1.18.2-1.0.0" = _Vwf5mNkM;
         "pkg-1.18.2-1.0.1" = _CX8IkvXQ;
         "pkg-1.19.2-1.1.0" = _zSz2pNUT;
@@ -118,7 +124,8 @@ let
         "pkg-1.2.10" = _G7fDQAVQ;
         "pkg-1.3.0" = _GXUokp0r;
         "pkg-1.3.1" = _R8rz2le3;
-        "default" = _R8rz2le3;
+        "pkg-1.3.2" = _QQHO1zDo;
+        "default" = _QQHO1zDo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "factions-and-curiosities";

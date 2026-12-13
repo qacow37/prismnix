@@ -1571,6 +1571,11 @@ let
             "file" = "RoughlyEnoughItems-26.3.824-server-only.jar";
             "hash" = "sha512-/nK+UQhDHxkHL0ZRibhZ+HkYFPFQj12ICJOinNJ5RZqs2sfWipVkaAsGGPuMQlfn+2ANL0IKzb14xEfnhV3iMA==";
         };
+        _K9H1q1e1 = {
+            "id" = "K9H1q1e1";
+            "file" = "RoughlyEnoughItems-26.3.825-server-only.jar";
+            "hash" = "sha512-u1x4J2gkzvfPwJ4/WHbcfgdjFLmbXkAh7R1GllS/U76p8Kwjl9kaiNtZJJdRQSH8tyJ65lmdOzGDXFR+/UvHUw==";
+        };
     in {
         "7DZ6atDa" = _7DZ6atDa;
         "LZ05Dm4W" = _LZ05Dm4W;
@@ -1886,6 +1891,7 @@ let
         "JsC8ptbl" = _JsC8ptbl;
         "XLBC27n1" = _XLBC27n1;
         "CHfGacd6" = _CHfGacd6;
+        "K9H1q1e1" = _K9H1q1e1;
         "forge-1.16.5" = _7DZ6atDa;
         "forge-1.17" = _LZ05Dm4W;
         "forge-1.17.1" = _LZ05Dm4W;
@@ -1914,7 +1920,7 @@ let
         "neoforge-1.21.11" = _LUoMUGJQ;
         "neoforge-26.1.2" = _M0MyKRUB;
         "neoforge-26.2" = _JsC8ptbl;
-        "neoforge-26.3" = _CHfGacd6;
+        "neoforge-26.3" = _K9H1q1e1;
         "pkg-6.5.436" = _7DZ6atDa;
         "pkg-6.5.433" = _LZ05Dm4W;
         "pkg-8.2.479+forge" = _yRCV483v;
@@ -2228,7 +2234,8 @@ let
         "pkg-26.2.820+neoforge" = _JsC8ptbl;
         "pkg-26.3.823+neoforge" = _XLBC27n1;
         "pkg-26.3.824+neoforge" = _CHfGacd6;
-        "default" = _CHfGacd6;
+        "pkg-26.3.825+neoforge" = _K9H1q1e1;
+        "default" = _K9H1q1e1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "roughly-enough-items-server-component";

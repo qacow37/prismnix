@@ -166,6 +166,11 @@ let
             "file" = "better-waypoints-4.1.0-mc26.3.jar";
             "hash" = "sha512-nuuJd6ZNd2xciNMY/FUcBK/3/sviMDMS0vd/1w7QK5GrMWzjiWPUgrFkYuhphKETHWsAR0FkWmNW2DqXAZN3lQ==";
         };
+        _1L661DD6 = {
+            "id" = "1L661DD6";
+            "file" = "better-waypoints-4.2.0-mc26.4.jar";
+            "hash" = "sha512-Cbz6Ulz4m6l4p/Y+oc5eZFdKieKVrwcJKeFSsOYt4Vf24t4JGrqWhjAkwJYJebSoH/yo4Ew/QrRanFxyCiElFA==";
+        };
     in {
         "2pbvpHuk" = _2pbvpHuk;
         "uKGlRy11" = _uKGlRy11;
@@ -200,6 +205,7 @@ let
         "8b0Zhdd5" = _8b0Zhdd5;
         "PElY0ddv" = _PElY0ddv;
         "2um2o640" = _2um2o640;
+        "1L661DD6" = _1L661DD6;
         "fabric-1.21.11" = _p60hvw62;
         "fabric-1.21" = _uKGlRy11;
         "fabric-1.21.1" = _WD59asMS;
@@ -232,13 +238,15 @@ let
         "fabric-1.18.1" = _8b0Zhdd5;
         "fabric-1.18.2" = _PElY0ddv;
         "fabric-26.3" = _2um2o640;
+        "fabric-26.4" = _1L661DD6;
         "pkg-3.1.1" = _2pbvpHuk;
         "pkg-3.2.0" = _p60hvw62;
         "pkg-4.0.0" = _CI7H4p3B;
         "pkg-3.3.0" = _rKKNg3DK;
         "pkg-3.4.0" = _PElY0ddv;
         "pkg-4.1.0" = _2um2o640;
-        "default" = _2um2o640;
+        "pkg-4.2.0" = _1L661DD6;
+        "default" = _1L661DD6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-waypoints-funnests-edition";

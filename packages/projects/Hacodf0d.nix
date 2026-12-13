@@ -481,6 +481,16 @@ let
             "file" = "ZombifiedPlayer-2.0.1-Forge-mc1.19.2.jar";
             "hash" = "sha512-kizNjgYx2EH9u1nQHteU1GweuO33IXWePc2JduOPCOMZiIlLIIHgBtvg2jiVWOj5j1SBqwr46dDGCuxM4Dk69w==";
         };
+        _j5EPtvI7 = {
+            "id" = "j5EPtvI7";
+            "file" = "ZombifiedPlayer-2.0.0-NeoForge-mc26.4.jar";
+            "hash" = "sha512-34E062kDfCgJHTt/kQuAUSgen2b7R4TQl4QSCXCf4F0nF4I5wOgLIKlP/oHqSDIy5eJZWEEVkPUNyISryaXxkg==";
+        };
+        _7ciTOs0d = {
+            "id" = "7ciTOs0d";
+            "file" = "ZombifiedPlayer-2.0.0-Fabric-mc26.4.jar";
+            "hash" = "sha512-fZ8E9XefHpM4R3rbKuDtpBG3oSFAfml/HkQ62YsSt0ZjXWiEMn/Rfsd+MQ40zHzL3d5mKiodZsiQmyeAIJ6jPw==";
+        };
     in {
         "dk55DMgF" = _dk55DMgF;
         "maYQUijY" = _maYQUijY;
@@ -578,6 +588,8 @@ let
         "oqAcYUKf" = _oqAcYUKf;
         "s6zrMsmT" = _s6zrMsmT;
         "fSLNyO4G" = _fSLNyO4G;
+        "j5EPtvI7" = _j5EPtvI7;
+        "7ciTOs0d" = _7ciTOs0d;
         "fabric-1.21" = _oqAcYUKf;
         "fabric-1.21.1" = _oqAcYUKf;
         "fabric-1.20" = _2nWXD5V7;
@@ -597,6 +609,7 @@ let
         "fabric-26.1.2" = _lUpffS0S;
         "fabric-26.2" = _eu68XI1l;
         "fabric-26.3" = _ABRjWQd4;
+        "fabric-26.4" = _7ciTOs0d;
         "forge-1.20.1" = _eeYrGTmt;
         "forge-1.19.2" = _fSLNyO4G;
         "neoforge-1.21" = _s6zrMsmT;
@@ -615,6 +628,7 @@ let
         "neoforge-26.1.2" = _WrAmcwqb;
         "neoforge-26.2" = _mVuaK53h;
         "neoforge-26.3" = _CqyMK6Ew;
+        "neoforge-26.4" = _j5EPtvI7;
         "pkg-0.9.0-1.21" = _dk55DMgF;
         "pkg-0.9.1-1.21" = _maYQUijY;
         "pkg-0.9.2-1.21" = _2fPwbTcT;
@@ -711,7 +725,9 @@ let
         "pkg-2.0.1-Fabric-mc1.21.1" = _oqAcYUKf;
         "pkg-2.0.1-NeoForge-mc1.21.1" = _s6zrMsmT;
         "pkg-2.0.1-Forge-mc1.19.2" = _fSLNyO4G;
-        "default" = _fSLNyO4G;
+        "pkg-2.0.0-NeoForge-mc26.4" = _j5EPtvI7;
+        "pkg-2.0.0-Fabric-mc26.4" = _7ciTOs0d;
+        "default" = _7ciTOs0d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombified-player";

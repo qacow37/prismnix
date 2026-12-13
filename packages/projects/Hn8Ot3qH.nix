@@ -116,6 +116,11 @@ let
             "file" = "Voices-of-Wynn-fabric-3.0.0-fabric+MC-1.21.11.jar";
             "hash" = "sha512-v8mEtlg2b1WMSxsu28eblT9xtyolLJ8A3VnJnHRS1qnoym7eZnPc5XB7WLFHh1IK2TSMrN4OEHfvOFJF6c+/7w==";
         };
+        _GQLnyOGG = {
+            "id" = "GQLnyOGG";
+            "file" = "Voices-of-Wynn-fabric-4.0.0-fabric+MC-26.4.jar";
+            "hash" = "sha512-SjgBxnEtYe6B32+rypg6YLt1FGSbCGxhbsADhyhY8XMLWhf14AYJfL/CyQeiopTykMk4UUpN3MwrdKRmV+xegA==";
+        };
     in {
         "DdEZd6km" = _DdEZd6km;
         "VDXnovcz" = _VDXnovcz;
@@ -140,8 +145,10 @@ let
         "IVETU5XN" = _IVETU5XN;
         "Zo7Hx5lx" = _Zo7Hx5lx;
         "3UP2Zs16" = _3UP2Zs16;
+        "GQLnyOGG" = _GQLnyOGG;
         "fabric-1.21.4" = _YxXlYQyB;
         "fabric-1.21.11" = _3UP2Zs16;
+        "fabric-26.4" = _GQLnyOGG;
         "pkg-1.10.2" = _DdEZd6km;
         "pkg-v1.10.3" = _VDXnovcz;
         "pkg-v1.10.4" = _btvbrZPX;
@@ -165,7 +172,8 @@ let
         "pkg-v2.2.0" = _IVETU5XN;
         "pkg-v2.2.1" = _Zo7Hx5lx;
         "pkg-v3.0.0" = _3UP2Zs16;
-        "default" = _3UP2Zs16;
+        "pkg-v4.0.0" = _GQLnyOGG;
+        "default" = _GQLnyOGG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vow";

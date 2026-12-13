@@ -106,6 +106,11 @@ let
             "file" = "solid-bar-0.1.6+26.1.jar";
             "hash" = "sha512-iAy+yNevJa2Va35VJYrimevlxVE2r3micbaSQfJw30/aRVuhJtQDzRrj69ZJ6SmtrrfSdfyN+9rXu/xGwMMI7Q==";
         };
+        _YZhRSLAe = {
+            "id" = "YZhRSLAe";
+            "file" = "solid-bar-0.1.6+26.4.jar";
+            "hash" = "sha512-3TfTLs5Jr9snTJwlyh6Hh/Q5jVeNDz1Ob4UG2MRuMJAHgKnQkI9IVskIuu6DKNG47uTA9/6YWpHmfuPMR1c+xg==";
+        };
     in {
         "8jwBAjt9" = _8jwBAjt9;
         "zvY5Q53T" = _zvY5Q53T;
@@ -128,11 +133,13 @@ let
         "RIhx2lou" = _RIhx2lou;
         "ibpFuBAe" = _ibpFuBAe;
         "Im4k0Eov" = _Im4k0Eov;
+        "YZhRSLAe" = _YZhRSLAe;
         "fabric-26.2" = _ibpFuBAe;
         "fabric-26.1" = _Im4k0Eov;
         "fabric-26.1.1" = _Im4k0Eov;
         "fabric-26.1.2" = _Im4k0Eov;
         "fabric-26.3" = _RIhx2lou;
+        "fabric-26.4" = _YZhRSLAe;
         "pkg-0.1.0+26.2" = _8jwBAjt9;
         "pkg-0.1.0+26.1" = _zvY5Q53T;
         "pkg-0.1.0+26.3" = _sspy96Se;
@@ -154,7 +161,8 @@ let
         "pkg-0.1.6+26.3" = _RIhx2lou;
         "pkg-0.1.6+26.2" = _ibpFuBAe;
         "pkg-0.1.6+26.1" = _Im4k0Eov;
-        "default" = _Im4k0Eov;
+        "pkg-0.1.6+26.4" = _YZhRSLAe;
+        "default" = _YZhRSLAe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "solid-bar";

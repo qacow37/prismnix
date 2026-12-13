@@ -41,6 +41,11 @@ let
             "file" = "direction-hud-5.0.2.jar";
             "hash" = "sha512-RXKTS9TaheZYwa7dfU4+lPeWnOzt/wLlHqDZHw5QxpJ6dnyWWQzjmaf75qaC8j75DpkaKNEQtrb0NlOomvP/cg==";
         };
+        _V9IoIJL0 = {
+            "id" = "V9IoIJL0";
+            "file" = "direction-hud-6.0.1.jar";
+            "hash" = "sha512-hSKNBWhWZYeGeB4acoAAAhW4mLlNFJm1/aUSPl1QWnxi60fxqUehinFhEwQMM4yWobJUZJyeLpnDLBHjtew5Vg==";
+        };
     in {
         "1V3rbOQc" = _1V3rbOQc;
         "gGg1eLpV" = _gGg1eLpV;
@@ -50,6 +55,7 @@ let
         "aWkndosq" = _aWkndosq;
         "mmsAkKlF" = _mmsAkKlF;
         "rnYncJnY" = _rnYncJnY;
+        "V9IoIJL0" = _V9IoIJL0;
         "fabric-1.21.8" = _1V3rbOQc;
         "fabric-1.21.9" = _1V3rbOQc;
         "fabric-1.21.10" = _1V3rbOQc;
@@ -57,6 +63,7 @@ let
         "fabric-26.1.2" = _JcwuzGNH;
         "fabric-26.2" = _aWkndosq;
         "fabric-26.3" = _rnYncJnY;
+        "fabric-26.4" = _V9IoIJL0;
         "pkg-1.0.0" = _1V3rbOQc;
         "pkg-1.3.1" = _gGg1eLpV;
         "pkg-2.2.1" = _61B6Foyu;
@@ -65,7 +72,8 @@ let
         "pkg-4.0.2" = _aWkndosq;
         "pkg-5.0.1" = _mmsAkKlF;
         "pkg-5.0.2" = _rnYncJnY;
-        "default" = _rnYncJnY;
+        "pkg-6.0.1" = _V9IoIJL0;
+        "default" = _V9IoIJL0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "direction-hud";

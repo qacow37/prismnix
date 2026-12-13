@@ -201,6 +201,11 @@ let
             "file" = "AdChimneys-1.20.1-10.1.36.0-build.2396.jar";
             "hash" = "sha512-PVDI07Kyip20oI9bMgVGVxfdOV0yoZdj4MHZHocaaFTryFKuqG1wHkYrba1bhYth4Ex/745zeWZMNZxCxypDEw==";
         };
+        _vdQQO4iN = {
+            "id" = "vdQQO4iN";
+            "file" = "adchimneys-26.4.0.0-fabric-build.0084.jar";
+            "hash" = "sha512-0tLr2B/ci06Gz6VpRTpJauyIU5Y5lmQEOPBC0UXXtEV579onvjfSxvXydpwrko1T5JFtOcGS8yUvqdZx7ItSqg==";
+        };
     in {
         "jvhEHBRv" = _jvhEHBRv;
         "DKAG5gSO" = _DKAG5gSO;
@@ -242,8 +247,10 @@ let
         "cbTISzb8" = _cbTISzb8;
         "PVk4x3AZ" = _PVk4x3AZ;
         "zGemnbDu" = _zGemnbDu;
+        "vdQQO4iN" = _vdQQO4iN;
         "fabric-26.2" = _OZURCoPq;
         "fabric-26.3" = _VpcvOCw3;
+        "fabric-26.4" = _vdQQO4iN;
         "forge-26.2" = _wsGyIcEm;
         "forge-1.20.1" = _zGemnbDu;
         "forge-26.3" = _syoulFH7;
@@ -275,7 +282,8 @@ let
         "pkg-10.1.35.0" = _cbTISzb8;
         "pkg-11.1.15.0" = _PVk4x3AZ;
         "pkg-10.1.36.0" = _zGemnbDu;
-        "default" = _zGemnbDu;
+        "pkg-26.4.0.0" = _vdQQO4iN;
+        "default" = _vdQQO4iN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-chimneys";

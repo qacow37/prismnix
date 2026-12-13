@@ -141,6 +141,16 @@ let
             "file" = "YUNGs-Better-Caves-Fabric-1.20.1-2.0.9-dev.jar";
             "hash" = "sha512-NYSMwK+Mno6VlbYls5DqnYNBnHn8S0SSuXwro6Ap5h1uFKH5/ohYhVktgPWiIkDwH8NYsMeXq5xznZOwLhM3vg==";
         };
+        _mFvKFFao = {
+            "id" = "mFvKFFao";
+            "file" = "YUNGs-Better-Caves-Forge-1.20.1-2.0.10.jar";
+            "hash" = "sha512-hYoQnK32zT5gmbSErG7zl1zUZUdS1R9nmXOpesnEzVPIEQvHej6Jg5IxT1sAM58j/J+yiEUQxINSfyt6CEQTeA==";
+        };
+        _dn5flifA = {
+            "id" = "dn5flifA";
+            "file" = "YUNGs-Better-Caves-Fabric-1.20.1-2.0.10.jar";
+            "hash" = "sha512-wQvfljLSL64+2QqiXDGful8d1Ay4QGZaowMAFaEyjJO43QzRIqyW/k5W0TjC4iPfmvyqfoPmdyMVV+kxiEYEQg==";
+        };
     in {
         "8Lb7JFDb" = _8Lb7JFDb;
         "DbqXYQu3" = _DbqXYQu3;
@@ -170,8 +180,10 @@ let
         "MYAwXH3u" = _MYAwXH3u;
         "FsglltMk" = _FsglltMk;
         "aMBlisgh" = _aMBlisgh;
-        "forge-1.20.1" = _FsglltMk;
-        "fabric-1.20.1" = _aMBlisgh;
+        "mFvKFFao" = _mFvKFFao;
+        "dn5flifA" = _dn5flifA;
+        "forge-1.20.1" = _mFvKFFao;
+        "fabric-1.20.1" = _dn5flifA;
         "fabric-1.21" = _E2kXKiNY;
         "fabric-1.21.1" = _X3OGEWyU;
         "fabric-26.1.1" = _cresQFgf;
@@ -208,7 +220,9 @@ let
         "pkg-26.1.2-NeoForge-4.1.3" = _MYAwXH3u;
         "pkg-1.20.1-Forge-2.0.9" = _FsglltMk;
         "pkg-1.20.1-Fabric-2.0.9" = _aMBlisgh;
-        "default" = _aMBlisgh;
+        "pkg-1.20.1-Forge-2.0.10" = _mFvKFFao;
+        "pkg-1.20.1-Fabric-2.0.10" = _dn5flifA;
+        "default" = _dn5flifA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yungs-better-caves";

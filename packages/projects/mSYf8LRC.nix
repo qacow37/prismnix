@@ -101,6 +101,11 @@ let
             "file" = "NuclearRadiation-1.21.1-1.0.24.jar";
             "hash" = "sha512-xJWpBf8ewZDJXBXpXIJoYVDY9VxInDyhgqbZxdq2EZjkixLDn283+prrCz1f+Y+D0a5Cth5w/wQJms7gY/wFDg==";
         };
+        _9NNuQyH5 = {
+            "id" = "9NNuQyH5";
+            "file" = "NuclearRadiation-1.21.1-1.0.25.jar";
+            "hash" = "sha512-Trd7rEU06n6k3Z4Z2AcuS9a7/usfyOIxFI1FGSnaEV9DrZBK0ENYykidYOQFQBoBCsRbldtAMwyBcclZXXztEA==";
+        };
     in {
         "U6vMBryy" = _U6vMBryy;
         "Cb46fHgq" = _Cb46fHgq;
@@ -122,7 +127,8 @@ let
         "7dy2v6Fn" = _7dy2v6Fn;
         "XzRmYN0j" = _XzRmYN0j;
         "mD7a5eLW" = _mD7a5eLW;
-        "neoforge-1.21.1" = _mD7a5eLW;
+        "9NNuQyH5" = _9NNuQyH5;
+        "neoforge-1.21.1" = _9NNuQyH5;
         "neoforge-26.1.2" = _7dy2v6Fn;
         "pkg-1.0.0-beta1" = _U6vMBryy;
         "pkg-1.0.0-beta8" = _Cb46fHgq;
@@ -144,7 +150,8 @@ let
         "pkg-1.0.1" = _7dy2v6Fn;
         "pkg-1.0.23" = _XzRmYN0j;
         "pkg-1.0.24" = _mD7a5eLW;
-        "default" = _mD7a5eLW;
+        "pkg-1.0.25" = _9NNuQyH5;
+        "default" = _9NNuQyH5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nuclear-radiation";

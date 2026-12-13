@@ -201,6 +201,21 @@ let
             "file" = "create_bitterballen+1.21.1-1.0.4.jar";
             "hash" = "sha512-REZxPOIhGQfU/E4S9oF2sGzTbYaa54PJgkGMY853lTwWUz/mjrEC0x8H/xw2TGOD9MCpQKC/WngSJ7qW/OSBDg==";
         };
+        _bes9nd9h = {
+            "id" = "bes9nd9h";
+            "file" = "create_bitterballen+1.21.1-1.0.4-terra5.jar";
+            "hash" = "sha512-T0RPU3CouSsrnTB6LETBc6BMy7pGDoZRgjZQLzHQnRB79X93kC0/kAP/4mUMKJoAaeYMcRBcpzLXZw3kCgHDJQ==";
+        };
+        _FUkEFX3y = {
+            "id" = "FUkEFX3y";
+            "file" = "create_bitterballen+1.21.1-1.0.4-terra6.jar";
+            "hash" = "sha512-64mtwNfCLvSgtn2IiaAuXZ4yx+LMheRARbung/EMTEqmmXeF2hQ7/MLgI6gPGuGUKSlDTGx6DwEYiYGXyExcUg==";
+        };
+        _7jdKkCeO = {
+            "id" = "7jdKkCeO";
+            "file" = "create_bitterballen+1.21.1-1.0.4-terra7.jar";
+            "hash" = "sha512-RntpyPTdAHlOiUaj9RLq7G12YBzTK0l+ySkMDCNxxKQ5DwJlnGB8nw8sN81Vj0fmviSM4egL5BiPx52RJAhwkg==";
+        };
     in {
         "fpVm4lp1" = _fpVm4lp1;
         "OKBkhARc" = _OKBkhARc;
@@ -242,13 +257,16 @@ let
         "1Pjo9Fow" = _1Pjo9Fow;
         "xzyCq3rq" = _xzyCq3rq;
         "ivtKd3YL" = _ivtKd3YL;
+        "bes9nd9h" = _bes9nd9h;
+        "FUkEFX3y" = _FUkEFX3y;
+        "7jdKkCeO" = _7jdKkCeO;
         "forge-1.20.1" = _1Pjo9Fow;
         "forge-1.19.2" = _wR7c69Rk;
         "fabric-1.20.1" = _xzyCq3rq;
         "fabric-1.20.2" = _GVZdlAuY;
         "fabric-1.20.3" = _GVZdlAuY;
         "fabric-1.20.4" = _GVZdlAuY;
-        "neoforge-1.21.1" = _ivtKd3YL;
+        "neoforge-1.21.1" = _7jdKkCeO;
         "pkg-0.0.55" = _OKBkhARc;
         "pkg-0.0.60" = _xuMVcO9M;
         "pkg-0.0.61" = _sxIehG5M;
@@ -277,7 +295,10 @@ let
         "pkg-1.0.4+1.20.1-forge" = _1Pjo9Fow;
         "pkg-1.0.4+1.20.1-fabric" = _xzyCq3rq;
         "pkg-1.0.4+1.21.1-neoforge" = _ivtKd3YL;
-        "default" = _ivtKd3YL;
+        "pkg-1.0.4-terra5" = _bes9nd9h;
+        "pkg-1.0.4-terra6" = _FUkEFX3y;
+        "pkg-1.0.4-terra7" = _7jdKkCeO;
+        "default" = _7jdKkCeO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-bitterballen";

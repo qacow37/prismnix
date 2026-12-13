@@ -171,6 +171,16 @@ let
             "file" = "spawn-egg-recipe-1.0.jar";
             "hash" = "sha512-bQ1dZDiw43+R4eRwnCcm8mhQvuwVYSavJH0V5IiyHWn6wbFnOGRJfPtbomkfyZbAeY2k94h/gmZxGOGENEJPCA==";
         };
+        _dVTRipEe = {
+            "id" = "dVTRipEe";
+            "file" = "spawn_egg-26.4.zip";
+            "hash" = "sha512-VAyP/Sfkr9ka5zPyEPblKzaBeiK52vf20GDBZYuUNKdr+n4jnKXxbEw63Vg0BBHvmFFGRdjv0/O/sMoA/z7tKA==";
+        };
+        _rLpM86JL = {
+            "id" = "rLpM86JL";
+            "file" = "spawn-egg-recipe-1.2.jar";
+            "hash" = "sha512-aggA4qNdDvD2RTp7fFOVAEGpH/KZG7s48nyHdurF67E0gptnefJG1Z8C1ciI1LbkETb9gx8woUdRaf8qE6+g7w==";
+        };
     in {
         "3qYIHZXq" = _3qYIHZXq;
         "OMxgryfz" = _OMxgryfz;
@@ -206,6 +216,8 @@ let
         "2HrgWhyV" = _2HrgWhyV;
         "m8DW6QYI" = _m8DW6QYI;
         "L9n9jyyE" = _L9n9jyyE;
+        "dVTRipEe" = _dVTRipEe;
+        "rLpM86JL" = _rLpM86JL;
         "datapack-1.21.2" = _No4VJBov;
         "datapack-1.21.3" = _No4VJBov;
         "datapack-1.21.4" = _No4VJBov;
@@ -242,6 +254,7 @@ let
         "datapack-26.2" = _HwSUmyYL;
         "datapack-26.3-snapshot-1" = _HwSUmyYL;
         "datapack-26.3" = _m8DW6QYI;
+        "datapack-26.4" = _dVTRipEe;
         "fabric-1.21.2" = _iTGAJAdo;
         "fabric-1.21.3" = _iTGAJAdo;
         "fabric-1.21.4" = _iTGAJAdo;
@@ -278,6 +291,7 @@ let
         "fabric-26.2" = _2HrgWhyV;
         "fabric-26.3-snapshot-1" = _2HrgWhyV;
         "fabric-26.3" = _L9n9jyyE;
+        "fabric-26.4" = _rLpM86JL;
         "forge-1.21.2" = _iTGAJAdo;
         "forge-1.21.3" = _iTGAJAdo;
         "forge-1.21.4" = _iTGAJAdo;
@@ -314,6 +328,7 @@ let
         "forge-26.2" = _2HrgWhyV;
         "forge-26.3-snapshot-1" = _2HrgWhyV;
         "forge-26.3" = _L9n9jyyE;
+        "forge-26.4" = _rLpM86JL;
         "neoforge-1.21.2" = _iTGAJAdo;
         "neoforge-1.21.3" = _iTGAJAdo;
         "neoforge-1.21.4" = _iTGAJAdo;
@@ -350,6 +365,7 @@ let
         "neoforge-26.2" = _2HrgWhyV;
         "neoforge-26.3-snapshot-1" = _2HrgWhyV;
         "neoforge-26.3" = _L9n9jyyE;
+        "neoforge-26.4" = _rLpM86JL;
         "quilt-1.21.2" = _iTGAJAdo;
         "quilt-1.21.3" = _iTGAJAdo;
         "quilt-1.21.4" = _iTGAJAdo;
@@ -386,15 +402,16 @@ let
         "quilt-26.2" = _2HrgWhyV;
         "quilt-26.3-snapshot-1" = _2HrgWhyV;
         "quilt-26.3" = _L9n9jyyE;
+        "quilt-26.4" = _rLpM86JL;
         "pkg-1.0" = _m8DW6QYI;
         "pkg-1.0+mod" = _L9n9jyyE;
         "pkg-1.1" = _rIBycXRY;
         "pkg-1.1+mod" = _CzgZTC8H;
-        "pkg-1.2" = _No4VJBov;
-        "pkg-1.2+mod" = _iTGAJAdo;
+        "pkg-1.2" = _dVTRipEe;
+        "pkg-1.2+mod" = _rLpM86JL;
         "pkg-1.3" = _HwSUmyYL;
         "pkg-1.3+mod" = _2HrgWhyV;
-        "default" = _L9n9jyyE;
+        "default" = _rLpM86JL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spawn-egg-recipe";

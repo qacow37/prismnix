@@ -806,6 +806,41 @@ let
             "file" = "starcatcher-4.4-NEOFORGE-1.21.1.jar";
             "hash" = "sha512-MPndewBy3wDeTwXSJdUKsztvKBkNJkFybCOKdq5ShzTF27lmeqVi18UX05seeEYlWyXm5x1AfSRNOAKuQdYlhw==";
         };
+        _MbRoSmyU = {
+            "id" = "MbRoSmyU";
+            "file" = "starcatcher-5.0-NEOFORGE-1.21.1.jar";
+            "hash" = "sha512-hpcavGJKWLXpsQr6SPruXnf1MHObQVnKN9H1zZYZZPGErO2GedvGdyCuD8hCDULL2MdJaQChXg7RivxgLMwPxA==";
+        };
+        _6vekIvRO = {
+            "id" = "6vekIvRO";
+            "file" = "starcatcher-5.0-NEOFORGE-26.1.2.jar";
+            "hash" = "sha512-a38NpKfc0oa0QuI6EkVhg8DnCM4P71kD/2TobJwD+Ya948DADnB31OVeTNmu+Fr3Io0LPli6T78tshRtagSkWw==";
+        };
+        _yMVrM4Ip = {
+            "id" = "yMVrM4Ip";
+            "file" = "starcatcher-5.0-NEOFORGE-26.2.jar";
+            "hash" = "sha512-rpRazd7Vl46tSVdNfYt8gW+Nl2SNgoFmmrpNJsBRousL/RIc8YqXBF1d9rLODvmHzgYLbR5GsQnBWBiQHq8ogg==";
+        };
+        _4EPqLPnq = {
+            "id" = "4EPqLPnq";
+            "file" = "starcatcher-5.0-NEOFORGE-26.3.jar";
+            "hash" = "sha512-m/Pf61sLbOKO6uX3EmnYb7usD3ZE8Ko8p1KuoIqu0DXHI1vM5IDYKPmFXehhfBZcJAvSxkZWKlQmzkE+v7DySg==";
+        };
+        _hU0kzEYq = {
+            "id" = "hU0kzEYq";
+            "file" = "starcatcher-5.0-NEOFORGE-26.4.jar";
+            "hash" = "sha512-zLXtjmc50tEqzglO0lTT/l8xITcI7mlF3m7u7M6fJhclffg/r0UXXdIRoyneBxJ3vzBuGM6aYMYXFmZ6aRIGqw==";
+        };
+        _ClTMLlSK = {
+            "id" = "ClTMLlSK";
+            "file" = "starcatcher-5.1-NEOFORGE-1.21.1.jar";
+            "hash" = "sha512-2RbADDeb3Ld80ZDSFU8FnZfRJiCdCDTkLPRpdV8Dq0l7xpx1zNo+DYOJuea8VNFC65ROR0sTum+nCUGeVaOmvA==";
+        };
+        _5UiJY0b1 = {
+            "id" = "5UiJY0b1";
+            "file" = "starcatcher-5.0-FORGE-1.20.1.jar";
+            "hash" = "sha512-VsfXqpnpHRkfweUlSz0y7GnblaDB3WsxG3Y/rdxO4jyKyYEY8mnVxh6mI259TeikSkQeChPewcUEtxDA64soRw==";
+        };
     in {
         "xDh2Rz0Z" = _xDh2Rz0Z;
         "n3dKQ8Yc" = _n3dKQ8Yc;
@@ -968,13 +1003,21 @@ let
         "9LV9ULJi" = _9LV9ULJi;
         "vzKUiPRC" = _vzKUiPRC;
         "RUmcTvmP" = _RUmcTvmP;
-        "neoforge-1.21.1" = _RUmcTvmP;
-        "neoforge-26.1.2" = _mi7YFUQl;
+        "MbRoSmyU" = _MbRoSmyU;
+        "6vekIvRO" = _6vekIvRO;
+        "yMVrM4Ip" = _yMVrM4Ip;
+        "4EPqLPnq" = _4EPqLPnq;
+        "hU0kzEYq" = _hU0kzEYq;
+        "ClTMLlSK" = _ClTMLlSK;
+        "5UiJY0b1" = _5UiJY0b1;
+        "neoforge-1.21.1" = _ClTMLlSK;
+        "neoforge-26.1.2" = _6vekIvRO;
         "neoforge-26.1" = _g8p9PuQX;
         "neoforge-26.1.1" = _g8p9PuQX;
-        "neoforge-26.2" = _CrXxV1XU;
-        "neoforge-26.3" = _GbFSLQ8f;
-        "forge-1.20.1" = _5prntqi9;
+        "neoforge-26.2" = _yMVrM4Ip;
+        "neoforge-26.3" = _4EPqLPnq;
+        "neoforge-26.4" = _hU0kzEYq;
+        "forge-1.20.1" = _5UiJY0b1;
         "forge-1.20.2" = _UC5hEOUf;
         "forge-1.20.3" = _UC5hEOUf;
         "forge-1.20.4" = _UC5hEOUf;
@@ -1136,7 +1179,14 @@ let
         "pkg-4.2-NEOFORGE-1.21.1" = _9LV9ULJi;
         "pkg-4.3-NEOFORGE-1.21.1" = _vzKUiPRC;
         "pkg-4.4-NEOFORGE-1.21.1" = _RUmcTvmP;
-        "default" = _RUmcTvmP;
+        "pkg-5.0-NEOFORGE-1.21.1" = _MbRoSmyU;
+        "pkg-5.0-NEOFORGE-26.1.2" = _6vekIvRO;
+        "pkg-5.0-NEOFORGE-26.2" = _yMVrM4Ip;
+        "pkg-5.0-NEOFORGE-26.3" = _4EPqLPnq;
+        "pkg-5.0-NEOFORGE-26.4" = _hU0kzEYq;
+        "pkg-5.1-NEOFORGE-1.21.1" = _ClTMLlSK;
+        "pkg-5.0-FORGE-1.20.1" = _5UiJY0b1;
+        "default" = _5UiJY0b1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "starcatcher";

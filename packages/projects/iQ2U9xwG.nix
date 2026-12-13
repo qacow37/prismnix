@@ -231,6 +231,16 @@ let
             "file" = "UndergroundVillages-neoforge-26.3-13.0.1.jar";
             "hash" = "sha512-od9+DPhThRnoCD6sEEqjYMlDRYOs45wERDNdxEZXDcahBENBZF8AVL/p99vuu7aMDg+50hcpdqAYX4oilmORfw==";
         };
+        _phR0J0mw = {
+            "id" = "phR0J0mw";
+            "file" = "UndergroundVillages-fabric-26.4-14.0.0.jar";
+            "hash" = "sha512-HUYzxO6JC1Fjht+R5+c1UDzXUFrmGVBcJs1DHNg3uv3+ugcVP2wr+Wwv9JswjaR78VOxwVIjj+84ZXY+iTzYXQ==";
+        };
+        _jdphHoNC = {
+            "id" = "jdphHoNC";
+            "file" = "UndergroundVillages-neoforge-26.4-14.0.0.jar";
+            "hash" = "sha512-lC6usj1YER0/HKRFAH7NH1qNY2nnEGX6ZGWXXbPUKIsfXte4HZEM04BflNEZu5nBzrBoYNOWvzt/hiwadAeMig==";
+        };
     in {
         "Qo8SeLRP" = _Qo8SeLRP;
         "7dDtakeD" = _7dDtakeD;
@@ -278,6 +288,8 @@ let
         "nnSmdvTl" = _nnSmdvTl;
         "pmfuwT4K" = _pmfuwT4K;
         "42OohKQG" = _42OohKQG;
+        "phR0J0mw" = _phR0J0mw;
+        "jdphHoNC" = _jdphHoNC;
         "forge-1.18.2" = _2Cx86y5w;
         "forge-1.19" = _7dDtakeD;
         "forge-1.19.1" = _7dDtakeD;
@@ -299,6 +311,7 @@ let
         "neoforge-26.1.2" = _IlDwbtDc;
         "neoforge-26.2" = _VWxbLWOr;
         "neoforge-26.3" = _42OohKQG;
+        "neoforge-26.4" = _jdphHoNC;
         "fabric-1.20.1" = _Xt5gPHu2;
         "fabric-1.20.4" = _BSu5przo;
         "fabric-1.21" = _MxvXCZXA;
@@ -312,6 +325,7 @@ let
         "fabric-26.1.2" = _ZG27xI3w;
         "fabric-26.2" = _q6BgMjT7;
         "fabric-26.3" = _pmfuwT4K;
+        "fabric-26.4" = _phR0J0mw;
         "pkg-1.0.1" = _Qo8SeLRP;
         "pkg-1.1.1" = _7dDtakeD;
         "pkg-1.2.0" = _2Cx86y5w;
@@ -338,7 +352,8 @@ let
         "pkg-12.0.0" = _VWxbLWOr;
         "pkg-13.0.0" = _nnSmdvTl;
         "pkg-13.0.1" = _42OohKQG;
-        "default" = _42OohKQG;
+        "pkg-14.0.0" = _jdphHoNC;
+        "default" = _jdphHoNC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "underground-villages";

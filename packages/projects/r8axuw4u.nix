@@ -266,6 +266,26 @@ let
             "file" = "autoclicker-neoforge-26.3.0.1.jar";
             "hash" = "sha512-urlCjVHcZR1DFmAPzc2zfimGdElo0o2vDXZdmRMgnAkeYfK/sVtfMCRUsZgxKCzhLC8iaWon4H4gHMAOJ9cHPQ==";
         };
+        _EkGHmx0p = {
+            "id" = "EkGHmx0p";
+            "file" = "autoclicker-fabric-26.3.0.2.jar";
+            "hash" = "sha512-XugnB0MkRgWSk4fir175edSaywAq9yhpoCjh6IV1lSvmtECS8WfjS906KORVDSs/cmGLpVHFKTm4hqUY2FN9xg==";
+        };
+        _Gvdmf0tw = {
+            "id" = "Gvdmf0tw";
+            "file" = "autoclicker-neoforge-26.3.0.2.jar";
+            "hash" = "sha512-11YUH9s5mC7GvcGSwDwmTzNkhMNjamiBmy7VRVkEIWewIrIK3GdjZyQir97z8mzod9z6wqp+S2jdh+Hpq5Hxuw==";
+        };
+        _GbXkVp87 = {
+            "id" = "GbXkVp87";
+            "file" = "autoclicker-fabric-26.4.0.1.jar";
+            "hash" = "sha512-NSj9CS8aHaP3qNtn3v9kwNjlIVMcrq3G13tD3o4VCxtK6+BuGzsoZbiLVtjK2Xza5IEpJiRwj7IUUU2j6p5f6Q==";
+        };
+        _FXiHXyKK = {
+            "id" = "FXiHXyKK";
+            "file" = "autoclicker-neoforge-26.4.0.1.jar";
+            "hash" = "sha512-b/fP2N99Ns7RPiP0sd1j1LNkt1ZRD9CAW+40rV6iirboZfyhNqYH+lB51kLPsBPT1J7qJym48Yr6Bl//tCG35Q==";
+        };
     in {
         "P9f6RMkn" = _P9f6RMkn;
         "PKauwGwR" = _PKauwGwR;
@@ -320,6 +340,10 @@ let
         "kd9pP0L3" = _kd9pP0L3;
         "tI8DJPen" = _tI8DJPen;
         "TmByOpDJ" = _TmByOpDJ;
+        "EkGHmx0p" = _EkGHmx0p;
+        "Gvdmf0tw" = _Gvdmf0tw;
+        "GbXkVp87" = _GbXkVp87;
+        "FXiHXyKK" = _FXiHXyKK;
         "fabric-1.20.1" = _P9f6RMkn;
         "fabric-1.20" = _PKauwGwR;
         "fabric-1.19.3" = _AEnik7gl;
@@ -351,7 +375,8 @@ let
         "fabric-1.21.11" = _IOrjk4pM;
         "fabric-26.1.2" = _m2sy0cPi;
         "fabric-26.2" = _rVtlxLRH;
-        "fabric-26.3" = _tI8DJPen;
+        "fabric-26.3" = _EkGHmx0p;
+        "fabric-26.4" = _GbXkVp87;
         "neoforge-1.21.1" = _Is0Gm0oj;
         "neoforge-1.21.3" = _Is0Gm0oj;
         "neoforge-1.21.4" = _Is0Gm0oj;
@@ -364,7 +389,8 @@ let
         "neoforge-1.21.11" = _hCRbZkQf;
         "neoforge-26.1.2" = _S3g5ZmPV;
         "neoforge-26.2" = _kd9pP0L3;
-        "neoforge-26.3" = _TmByOpDJ;
+        "neoforge-26.3" = _Gvdmf0tw;
+        "neoforge-26.4" = _FXiHXyKK;
         "pkg-build.25" = _P9f6RMkn;
         "pkg-build.24" = _PKauwGwR;
         "pkg-build.23" = _X8RsXNzy;
@@ -403,7 +429,9 @@ let
         "pkg-26.1.2.2" = _S3g5ZmPV;
         "pkg-26.2.0.1" = _kd9pP0L3;
         "pkg-26.3.0.1" = _TmByOpDJ;
-        "default" = _TmByOpDJ;
+        "pkg-26.3.0.2" = _Gvdmf0tw;
+        "pkg-26.4.0.1" = _FXiHXyKK;
+        "default" = _FXiHXyKK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-clicker";

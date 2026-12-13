@@ -116,6 +116,21 @@ let
             "file" = "quiver-neoforge-1.21.11-1.1.0.jar";
             "hash" = "sha512-qECZmpnJ0h+T8P0Pjbo1Qco76um3vP8zvIupzcAhD4xoKfRCAcI+ODB++SvC5mx1WvUM4vq0YWH48pMrNMog+Q==";
         };
+        _1cGfXzsw = {
+            "id" = "1cGfXzsw";
+            "file" = "quiver-fabric-26.4-1.1.0.jar";
+            "hash" = "sha512-HZcgV9MCh4KyFIu4ywnbcL4kV+94owvFK5r77y7I1C4QPSZ6XPRhgM43n2ZnMOrB+YZOWj5wxG374jTL5WAlyQ==";
+        };
+        _HWhBLb11 = {
+            "id" = "HWhBLb11";
+            "file" = "quiver-neoforge-26.4-1.1.0.jar";
+            "hash" = "sha512-MTSyKpzga8mh9zaOdIhy59EdrSvp46JtG5K4KSzHZG83glZvbRLMNn9fYacZTuXJ9QX+xNI7TlQGzzp4AnwL4g==";
+        };
+        _Pjfc2goP = {
+            "id" = "Pjfc2goP";
+            "file" = "quiver-forge-26.4-1.1.0.jar";
+            "hash" = "sha512-nHtnQCTElTT8roLuGxynRX5OX7WtVabDzIhLmH4onNFrueM0a+A66QSnhABbQkUIEoRgJ/Kb/H8RKHVzm3+w/A==";
+        };
     in {
         "Mpc9m5W1" = _Mpc9m5W1;
         "i6VIHRCo" = _i6VIHRCo;
@@ -140,6 +155,9 @@ let
         "RB0FsZhK" = _RB0FsZhK;
         "pYnB5g2b" = _pYnB5g2b;
         "ocFvLC6y" = _ocFvLC6y;
+        "1cGfXzsw" = _1cGfXzsw;
+        "HWhBLb11" = _HWhBLb11;
+        "Pjfc2goP" = _Pjfc2goP;
         "fabric-26.1" = _4bhPUe3L;
         "fabric-26.1.1" = _4bhPUe3L;
         "fabric-26.1.2" = _4bhPUe3L;
@@ -148,6 +166,7 @@ let
         "fabric-1.20.1" = _D3XVMNGq;
         "fabric-1.21.1" = _SAYJg1rH;
         "fabric-1.21.11" = _RB0FsZhK;
+        "fabric-26.4" = _1cGfXzsw;
         "forge-26.1" = _LZxFz2U5;
         "forge-26.1.1" = _LZxFz2U5;
         "forge-26.1.2" = _LZxFz2U5;
@@ -156,6 +175,7 @@ let
         "forge-1.20.1" = _ikyYcOiD;
         "forge-1.21.1" = _AxcLNFYb;
         "forge-1.21.11" = _pYnB5g2b;
+        "forge-26.4" = _Pjfc2goP;
         "neoforge-26.1" = _iiZd1wCt;
         "neoforge-26.1.1" = _iiZd1wCt;
         "neoforge-26.1.2" = _iiZd1wCt;
@@ -163,9 +183,10 @@ let
         "neoforge-26.3" = _VFweTJ4g;
         "neoforge-1.21.1" = _fGs95IyZ;
         "neoforge-1.21.11" = _ocFvLC6y;
+        "neoforge-26.4" = _HWhBLb11;
         "pkg-1.0.2" = _QPBB94Ic;
-        "pkg-1.1.0" = _ocFvLC6y;
-        "default" = _ocFvLC6y;
+        "pkg-1.1.0" = _Pjfc2goP;
+        "default" = _Pjfc2goP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quivers";

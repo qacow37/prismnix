@@ -981,6 +981,16 @@ let
             "file" = "IMBlocker-7.3.4-neoforge-26.1+.jar";
             "hash" = "sha512-cxdZ2HzNO8QNslWScZQ+SShDX629TOAMVzB8FSyd4T8X2jaiTas41Ar4FkWqF1O6cSTbdeqwgRFFshxInwCH2g==";
         };
+        _KMhrDgTi = {
+            "id" = "KMhrDgTi";
+            "file" = "IMBlocker-6.2.4-fabric+1.21.9-1.21.11.jar";
+            "hash" = "sha512-3rGkxQhdWxFb/Sbz5LDZEzE4ViX4ONnTJDD5srrbiHoHlwnIsDqSxnxbFzf/8ezfSSd6vkxU1AlIrSLaeSzQ1A==";
+        };
+        _Rjqbzh4l = {
+            "id" = "Rjqbzh4l";
+            "file" = "IMBlocker-6.2.4-neoforge+1.21.9-1.21.11.jar";
+            "hash" = "sha512-ZIz9C6zaUqv1tUeIlUKf1k1EJeD4sgxncGnZ3Q9g6hEwhm2cAiU7aXsk6s+CEJvPZV67A5NwUARVNFgUKSaRTw==";
+        };
     in {
         "E5Z3dhh2" = _E5Z3dhh2;
         "dPxGhD8g" = _dPxGhD8g;
@@ -1178,6 +1188,8 @@ let
         "eY0xRS1u" = _eY0xRS1u;
         "ItyT6CSP" = _ItyT6CSP;
         "orRJx1AB" = _orRJx1AB;
+        "KMhrDgTi" = _KMhrDgTi;
+        "Rjqbzh4l" = _Rjqbzh4l;
         "fabric-1.20" = _SeLiqCcI;
         "fabric-1.20.1" = _SeLiqCcI;
         "fabric-1.18.2" = _SeLiqCcI;
@@ -1204,9 +1216,9 @@ let
         "fabric-1.21.6" = _SeLiqCcI;
         "fabric-1.21.7" = _SeLiqCcI;
         "fabric-1.21.8" = _SeLiqCcI;
-        "fabric-1.21.9" = _oczHGQUy;
-        "fabric-1.21.10" = _oczHGQUy;
-        "fabric-1.21.11" = _oczHGQUy;
+        "fabric-1.21.9" = _KMhrDgTi;
+        "fabric-1.21.10" = _KMhrDgTi;
+        "fabric-1.21.11" = _KMhrDgTi;
         "fabric-26.1-snapshot-11" = _lzYtwTLb;
         "fabric-26.1" = _ItyT6CSP;
         "fabric-26.1.1" = _ItyT6CSP;
@@ -1253,9 +1265,9 @@ let
         "neoforge-1.21.6" = _8WsuiiAC;
         "neoforge-1.21.7" = _8WsuiiAC;
         "neoforge-1.21.8" = _8WsuiiAC;
-        "neoforge-1.21.9" = _eY0xRS1u;
-        "neoforge-1.21.10" = _eY0xRS1u;
-        "neoforge-1.21.11" = _eY0xRS1u;
+        "neoforge-1.21.9" = _Rjqbzh4l;
+        "neoforge-1.21.10" = _Rjqbzh4l;
+        "neoforge-1.21.11" = _Rjqbzh4l;
         "neoforge-26.1" = _orRJx1AB;
         "neoforge-26.1.1" = _orRJx1AB;
         "neoforge-26.2-snapshot-1" = _TOp0vTRK;
@@ -1347,7 +1359,8 @@ let
         "pkg-5.6.3" = _6E73vBKe;
         "pkg-6.2.3" = _eY0xRS1u;
         "pkg-7.3.4" = _orRJx1AB;
-        "default" = _orRJx1AB;
+        "pkg-6.2.4" = _Rjqbzh4l;
+        "default" = _Rjqbzh4l;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "imblocker-original";

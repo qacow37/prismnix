@@ -266,6 +266,26 @@ let
             "file" = "SimpleEco-Paper-3.3-Super-Bloated-Enhanced+26.3.jar";
             "hash" = "sha512-nBWPcmbysv4060vIwCru2yJEhNGiG8OHkTDZglzvrD2bcbKl894EDztoxBzipBvtSLDWzaAkcZrFn0lgJXhQ0w==";
         };
+        _BdxMwxCy = {
+            "id" = "BdxMwxCy";
+            "file" = "SimpleEco-Fabric-3.3-Super-Bloated-Enhanced+26.4.jar";
+            "hash" = "sha512-Ov/g+/+zLLNFt12+BbOt97KgYREZcXSoT0IXNU839FvF6/KMEflaY9uEORNCQJG1J6eWcullnOSU9O06HYu4jg==";
+        };
+        _dxjyvISj = {
+            "id" = "dxjyvISj";
+            "file" = "SimpleEco-Paper-3.3-Super-Bloated-Enhanced+26.4.jar";
+            "hash" = "sha512-B/g0Uu/CWybCzPrk8JrCh0vxIxa/s4fbvQicGOngsXKiiNp8xDHI9j7FqtpV4nx8B9iaTpip1yOvJ1dN6ckbfA==";
+        };
+        _ZkHzkl2J = {
+            "id" = "ZkHzkl2J";
+            "file" = "SimpleEco-Fabric-3.2-Enhanced+26.4.jar";
+            "hash" = "sha512-8S5Qyr/yPQvhltV6lpSOC1qDA3MtLkJWF5/RJSIA6fqAfeH+XB7Krsbr4jTBWeS2KP+VGWyEl/me54BEhudoAQ==";
+        };
+        _XlT5P8Ky = {
+            "id" = "XlT5P8Ky";
+            "file" = "SimpleEco-Paper-3.2-Enhanced+26.4.jar";
+            "hash" = "sha512-BAkLZ+W9+UeQjEgYP6++brdoTyx1+P2MCOG3W2yGhANYQsUL0QPA5Yb1lUFFIbA5y/AVo5sYq0kpVF5S4WZ/iA==";
+        };
     in {
         "Pakky68P" = _Pakky68P;
         "FoMDgoKr" = _FoMDgoKr;
@@ -320,12 +340,17 @@ let
         "KwLEWP4K" = _KwLEWP4K;
         "J48SwPTg" = _J48SwPTg;
         "NOqzvede" = _NOqzvede;
+        "BdxMwxCy" = _BdxMwxCy;
+        "dxjyvISj" = _dxjyvISj;
+        "ZkHzkl2J" = _ZkHzkl2J;
+        "XlT5P8Ky" = _XlT5P8Ky;
         "fabric-1.21.11" = _owyL6iZU;
         "fabric-26.2" = _3exIUPX6;
         "fabric-26.1.2" = _iyqCJ9Vv;
         "fabric-26.1" = _iyqCJ9Vv;
         "fabric-26.1.1" = _iyqCJ9Vv;
         "fabric-26.3" = _yyMGI5pd;
+        "fabric-26.4" = _ZkHzkl2J;
         "paper-1.21" = _CydJsSal;
         "paper-1.21.1" = _CydJsSal;
         "paper-1.21.2" = _CydJsSal;
@@ -340,6 +365,7 @@ let
         "paper-1.21.11" = _CydJsSal;
         "paper-26.2" = _J48SwPTg;
         "paper-26.3" = _NOqzvede;
+        "paper-26.4" = _XlT5P8Ky;
         "spigot-1.21" = _2Hsv4nHC;
         "spigot-1.21.1" = _2Hsv4nHC;
         "spigot-1.21.2" = _2Hsv4nHC;
@@ -373,6 +399,7 @@ let
         "bukkit-26.3" = _NOqzvede;
         "purpur-26.2" = _J48SwPTg;
         "purpur-26.3" = _NOqzvede;
+        "purpur-26.4" = _XlT5P8Ky;
         "pkg-1.0-SNAPSHOT" = _Pakky68P;
         "pkg-1.5.0" = _FoMDgoKr;
         "pkg-1.6.0" = _y7GwlszJ;
@@ -422,7 +449,11 @@ let
         "pkg-3.3-sb-enhanced+26.3-neoforge" = _KwLEWP4K;
         "pkg-3.3-sb-enhanced+26.2-bukkit" = _J48SwPTg;
         "pkg-3.3-sb-enhanced+26.3-bukkit" = _NOqzvede;
-        "default" = _NOqzvede;
+        "pkg-3.3-sb-enhanced+26.4-fabric" = _BdxMwxCy;
+        "pkg-3.3-sb-enhanced+26.4-paper" = _dxjyvISj;
+        "pkg-3.2-enhanced+26.4-fabric" = _ZkHzkl2J;
+        "pkg-3.2-enhanced-paper+26.4" = _XlT5P8Ky;
+        "default" = _XlT5P8Ky;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-eco";

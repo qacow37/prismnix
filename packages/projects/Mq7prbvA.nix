@@ -121,6 +121,16 @@ let
             "file" = "zombification-neoforge-1.21.1-1.3.jar";
             "hash" = "sha512-w+3R/ntcY5ox/X27H+sQYTCuTvvyFicZD4kYCMdybsKmFmjfY8n3rvDZTnS8VdrRZN/N+2ZuEHlw+XfvxvGzHA==";
         };
+        _bl8mKreI = {
+            "id" = "bl8mKreI";
+            "file" = "zombification-fabric-26.1-1.3-26.x.jar";
+            "hash" = "sha512-uRGWl+0ZlrZf+vy7CyeBpWUDluVHLecxeS3HoRnRhV0wnMJ4jxsL2VDDfX+p8ST2a4dZ7JQaxxIgQrZe/RA7MA==";
+        };
+        _JIvl2YM5 = {
+            "id" = "JIvl2YM5";
+            "file" = "zombification-neoforge-26.1-1.3-26.1.x.jar";
+            "hash" = "sha512-gBqQGjDLaAYqKWFPdlWm/3SGx+DM3UbABG6FRFQ6D1//7YamFMb4VvIe3ks7U+FWKeLwrBukTXpM6/NuVjoMDA==";
+        };
     in {
         "BfdB9IQ0" = _BfdB9IQ0;
         "qeNrmPiL" = _qeNrmPiL;
@@ -146,6 +156,8 @@ let
         "5Uls3UNs" = _5Uls3UNs;
         "u3SpmJbe" = _u3SpmJbe;
         "3O4JZR1G" = _3O4JZR1G;
+        "bl8mKreI" = _bl8mKreI;
+        "JIvl2YM5" = _JIvl2YM5;
         "forge-1.19.3" = _mMTYiQvn;
         "forge-1.19.4" = _dgLgIafF;
         "forge-1.20" = _qCTcSbR9;
@@ -168,6 +180,9 @@ let
         "fabric-1.20.6" = _6n4EKJHH;
         "fabric-1.21" = _G4jGgR59;
         "fabric-1.21.1" = _u3SpmJbe;
+        "fabric-26.1.2" = _bl8mKreI;
+        "fabric-26.1.1" = _bl8mKreI;
+        "fabric-26.1" = _bl8mKreI;
         "quilt-1.19.2" = _n2JEWXJe;
         "quilt-1.19.3" = _mMTYiQvn;
         "quilt-1.19.4" = _dgLgIafF;
@@ -178,13 +193,17 @@ let
         "quilt-1.20.4" = _qCTcSbR9;
         "neoforge-1.21" = _vBEZPakg;
         "neoforge-1.21.1" = _3O4JZR1G;
+        "neoforge-26.1.2" = _JIvl2YM5;
+        "neoforge-26.1.1" = _JIvl2YM5;
+        "neoforge-26.1" = _JIvl2YM5;
         "pkg-1.0.0" = _mdszuXn0;
         "pkg-1.1" = _c9SPnNbT;
         "pkg-1.1-1.19.4" = _xDc6a5YI;
         "pkg-1.1-1.20" = _uyvvC7q6;
         "pkg-1.2.0" = _WYDP9h3Q;
         "pkg-1.3" = _3O4JZR1G;
-        "default" = _3O4JZR1G;
+        "pkg-1.3-26.1.x" = _JIvl2YM5;
+        "default" = _JIvl2YM5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombification";

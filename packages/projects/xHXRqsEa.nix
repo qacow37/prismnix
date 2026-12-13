@@ -66,6 +66,16 @@ let
             "file" = "invisible-item-frame-recipe-1.1.jar";
             "hash" = "sha512-juovd+Ww9LmX6zn3XEOi9uEcfFTKBFk4L5b8E8NfvfPM1Uhpb7ieivhmsQF0q6aiRZ6vLUtG9vwDrNg8f49dww==";
         };
+        _GItxk52Q = {
+            "id" = "GItxk52Q";
+            "file" = "Invisible Item Frame 1.1+26.4.zip";
+            "hash" = "sha512-xzjcejb2ocgyacUlzuxUOicsEFxuurIVleHWN0il+7BV5CHwrJkrSWL1IFGdbrcm+wHiL3pY105/vJcEbnV78Q==";
+        };
+        _tYhdBxnE = {
+            "id" = "tYhdBxnE";
+            "file" = "invisible-item-frame-recipe-1.1.jar";
+            "hash" = "sha512-phhl0dPsXzauXHl4MwWSb7BWeUhbbTlOETjjY5vWtGBF81Tkt6DOhLq/vIA8GnuXqxR0aR3upYymL4nholsxcQ==";
+        };
     in {
         "l60DXpjw" = _l60DXpjw;
         "fBcODuai" = _fBcODuai;
@@ -80,6 +90,8 @@ let
         "X3a05LnE" = _X3a05LnE;
         "IBCnytY5" = _IBCnytY5;
         "7wGTlAjJ" = _7wGTlAjJ;
+        "GItxk52Q" = _GItxk52Q;
+        "tYhdBxnE" = _tYhdBxnE;
         "datapack-1.21.2" = _fBcODuai;
         "datapack-1.21.3" = _fBcODuai;
         "datapack-1.21.4" = _fBcODuai;
@@ -100,32 +112,37 @@ let
         "datapack-26.4-snapshot-1" = _IBCnytY5;
         "datapack-26.4-snapshot-2" = _IBCnytY5;
         "datapack-26.4-snapshot-3" = _IBCnytY5;
+        "datapack-26.4" = _GItxk52Q;
         "fabric-1.20.5" = _DldYZBJ4;
         "fabric-1.20.6" = _DldYZBJ4;
         "fabric-26.3" = _2eBv1Okp;
         "fabric-26.4-snapshot-1" = _7wGTlAjJ;
         "fabric-26.4-snapshot-2" = _7wGTlAjJ;
         "fabric-26.4-snapshot-3" = _7wGTlAjJ;
+        "fabric-26.4" = _tYhdBxnE;
         "neoforge-1.20.5" = _tVW5UYPO;
         "neoforge-1.20.6" = _tVW5UYPO;
         "neoforge-26.3" = _X3a05LnE;
         "neoforge-26.4-snapshot-1" = _7wGTlAjJ;
         "neoforge-26.4-snapshot-2" = _7wGTlAjJ;
         "neoforge-26.4-snapshot-3" = _7wGTlAjJ;
+        "neoforge-26.4" = _tYhdBxnE;
         "forge-1.20.5" = _TqMcSiUa;
         "forge-1.20.6" = _TqMcSiUa;
         "forge-26.3" = _X3a05LnE;
         "forge-26.4-snapshot-1" = _7wGTlAjJ;
         "forge-26.4-snapshot-2" = _7wGTlAjJ;
         "forge-26.4-snapshot-3" = _7wGTlAjJ;
+        "forge-26.4" = _tYhdBxnE;
         "quilt-26.3" = _2eBv1Okp;
         "quilt-26.4-snapshot-1" = _7wGTlAjJ;
         "quilt-26.4-snapshot-2" = _7wGTlAjJ;
         "quilt-26.4-snapshot-3" = _7wGTlAjJ;
+        "quilt-26.4" = _tYhdBxnE;
         "pkg-1.0.0" = _l60DXpjw;
         "pkg-1.0.1" = _tMdSKlsH;
-        "pkg-1.1" = _7wGTlAjJ;
-        "default" = _7wGTlAjJ;
+        "pkg-1.1" = _tYhdBxnE;
+        "default" = _tYhdBxnE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "invisible-item-frame-recipe";

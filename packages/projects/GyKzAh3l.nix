@@ -176,6 +176,16 @@ let
             "file" = "letsdo-beachparty-fabric-2.1.5.jar";
             "hash" = "sha512-yFSOA2WQ/0GKJbMj9YKmR63Ro7sfFOpqNgAlmm/0cnRLxzyKmqcIF0Lt2kzFW2O6hHBVNzFGccaQODvlDp9IrA==";
         };
+        _yTkouM18 = {
+            "id" = "yTkouM18";
+            "file" = "letsdo-beachparty-fabric-2.1.6.jar";
+            "hash" = "sha512-Z0Qboz+3771N5U0tDkLx4xqqoZRpoSEoTsgw33U/Po9L3V0JX0cQa9lyX03ZD+tUBhNzuEo785CvbYfC02idhw==";
+        };
+        _51YkdlB0 = {
+            "id" = "51YkdlB0";
+            "file" = "letsdo-beachparty-neoforge-2.1.6.jar";
+            "hash" = "sha512-SPcKErF79gmEefzamQyhTZlWrXNNmyPjaUcMkDBrjj3tPV1ShpUFLJZWkMhERVe5k2reEuUHEjg9TySoHV/JOw==";
+        };
     in {
         "JfLlsLtA" = _JfLlsLtA;
         "sMdCOFIS" = _sMdCOFIS;
@@ -212,15 +222,17 @@ let
         "RNyg6Yh4" = _RNyg6Yh4;
         "HN4rzKRl" = _HN4rzKRl;
         "jeZE0Qav" = _jeZE0Qav;
+        "yTkouM18" = _yTkouM18;
+        "51YkdlB0" = _51YkdlB0;
         "fabric-1.19.2" = _7EzFJCrV;
         "fabric-1.20.1" = _lTdx0SHO;
-        "fabric-1.21.1" = _jeZE0Qav;
+        "fabric-1.21.1" = _yTkouM18;
         "forge-1.19.2" = _sOh6zTdH;
         "forge-1.20.1" = _b3xwehb1;
         "quilt-1.19.2" = _Po7Tozvq;
         "quilt-1.20.1" = _lTdx0SHO;
         "neoforge-1.20.1" = _b3xwehb1;
-        "neoforge-1.21.1" = _HN4rzKRl;
+        "neoforge-1.21.1" = _51YkdlB0;
         "pkg-1.0.6" = _sMdCOFIS;
         "pkg-1.0.11" = _Po7Tozvq;
         "pkg-1.0.12" = _7EzFJCrV;
@@ -239,7 +251,8 @@ let
         "pkg-2.1.3" = _mTUlXiKN;
         "pkg-2.1.4" = _RNyg6Yh4;
         "pkg-2.1.5" = _jeZE0Qav;
-        "default" = _jeZE0Qav;
+        "pkg-2.1.6" = _51YkdlB0;
+        "default" = _51YkdlB0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lets-do-beachparty";

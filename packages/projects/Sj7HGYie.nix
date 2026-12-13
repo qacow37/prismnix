@@ -1076,6 +1076,16 @@ let
             "file" = "qualityofqueso-1.7.23_fabric-mc26.4.jar";
             "hash" = "sha512-jcCPKOfkaDyiobY6eO5wAFM74+zzFXI2tLxsPzj+S3CEGNHoG05ExGd/VkSJOWU3w6Yia0R8qF6LEikrTsBTqQ==";
         };
+        _BGyPL3C8 = {
+            "id" = "BGyPL3C8";
+            "file" = "qualityofqueso-1.7.24_fabric-mc26.4.jar";
+            "hash" = "sha512-5X3q6CLaZiF4/UblGJbRff4+4YhjzL1jp0HWBZ9gStuuOU+DncbBP1Dlols5fdHMjq7cRAsfEksrJWvm+7CoAw==";
+        };
+        _qleYB7dC = {
+            "id" = "qleYB7dC";
+            "file" = "qualityofqueso-1.7.24_neoforge-mc26.4.jar";
+            "hash" = "sha512-vdbr6GPjMP5oWiHukUdqMdDpLSK559TizIY/dgM4oOKZQzGFj+/JK8CeNBg2SbELatUG7wq4/Vy2S7mcf6PnzQ==";
+        };
     in {
         "io7SAb4a" = _io7SAb4a;
         "4OWjBKEu" = _4OWjBKEu;
@@ -1292,6 +1302,8 @@ let
         "hlbrJxJF" = _hlbrJxJF;
         "tsjheqEU" = _tsjheqEU;
         "sn7YIeV0" = _sn7YIeV0;
+        "BGyPL3C8" = _BGyPL3C8;
+        "qleYB7dC" = _qleYB7dC;
         "fabric-1.21.5" = _X5fpCqAK;
         "fabric-1.21.2" = _TCTxaExk;
         "fabric-1.21.3" = _TCTxaExk;
@@ -1311,7 +1323,7 @@ let
         "fabric-1.20.1" = _9ETMyFCF;
         "fabric-26.2" = _sFOCDW8l;
         "fabric-26.3" = _GZDIDMrg;
-        "fabric-26.4" = _sn7YIeV0;
+        "fabric-26.4" = _BGyPL3C8;
         "forge-1.20.1" = _bSQtDeje;
         "forge-1.21.1" = _Olp3KDgQ;
         "forge-1.21.4" = _vOC2Ls1r;
@@ -1330,7 +1342,7 @@ let
         "neoforge-1.21.11" = _bDaqFmZo;
         "neoforge-26.2" = _SKNfiUWE;
         "neoforge-26.3" = _tf1vvjN7;
-        "neoforge-26.4" = _tsjheqEU;
+        "neoforge-26.4" = _qleYB7dC;
         "pkg-1.0" = _io7SAb4a;
         "pkg-1.0.1" = _4OWjBKEu;
         "pkg-1.0.2" = _xkPEOIie;
@@ -1401,7 +1413,8 @@ let
         "pkg-1.7.21" = _GZDIDMrg;
         "pkg-1.7.22" = _hlbrJxJF;
         "pkg-1.7.23" = _sn7YIeV0;
-        "default" = _sn7YIeV0;
+        "pkg-1.7.24" = _qleYB7dC;
+        "default" = _qleYB7dC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quality-of-queso";

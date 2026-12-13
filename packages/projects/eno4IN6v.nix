@@ -31,6 +31,11 @@ let
             "file" = "ASTERA 3D SWORD 1.2.zip";
             "hash" = "sha512-za7rCZXexUtcg0u9BHphojjqxNSrYe0zcUA1Sxh8NtvEv8YL5nPh4LLpb9QQGTtdGfYEoYSsv0Qc3EgNoBZ9oA==";
         };
+        _ZZv8dzPD = {
+            "id" = "ZZv8dzPD";
+            "file" = "ASTERA 3D SWORD 1.0.zip";
+            "hash" = "sha512-nrHlBMM9PhDggfP0Hm8qnNzmQ4n2PwSb1AFemmKXM/CNDIonoqNPg5OvkMWPPfykCV6djLVTsLpJuJXCE/xbBA==";
+        };
     in {
         "fpPLpzHp" = _fpPLpzHp;
         "VIx1G2Hb" = _VIx1G2Hb;
@@ -38,6 +43,7 @@ let
         "vpl1Ep6t" = _vpl1Ep6t;
         "XNdLPgHQ" = _XNdLPgHQ;
         "jyoWC1wa" = _jyoWC1wa;
+        "ZZv8dzPD" = _ZZv8dzPD;
         "minecraft-1.21" = _XNdLPgHQ;
         "minecraft-1.21.1" = _XNdLPgHQ;
         "minecraft-1.21.2" = _XNdLPgHQ;
@@ -47,20 +53,23 @@ let
         "minecraft-1.21.6" = _XNdLPgHQ;
         "minecraft-1.21.7" = _XNdLPgHQ;
         "minecraft-1.21.8" = _XNdLPgHQ;
-        "minecraft-1.21.9" = _jyoWC1wa;
-        "minecraft-1.21.10" = _jyoWC1wa;
-        "minecraft-1.21.11" = _jyoWC1wa;
-        "minecraft-26.1" = _XNdLPgHQ;
-        "minecraft-26.1.1" = _XNdLPgHQ;
-        "minecraft-26.1.2" = _XNdLPgHQ;
-        "minecraft-26.2" = _XNdLPgHQ;
+        "minecraft-1.21.9" = _ZZv8dzPD;
+        "minecraft-1.21.10" = _ZZv8dzPD;
+        "minecraft-1.21.11" = _ZZv8dzPD;
+        "minecraft-26.1" = _ZZv8dzPD;
+        "minecraft-26.1.1" = _ZZv8dzPD;
+        "minecraft-26.1.2" = _ZZv8dzPD;
+        "minecraft-26.2" = _ZZv8dzPD;
+        "minecraft-26.3" = _ZZv8dzPD;
+        "minecraft-26.4" = _ZZv8dzPD;
         "pkg-0.1" = _fpPLpzHp;
         "pkg-0.3" = _VIx1G2Hb;
         "pkg-0.5" = _5u5BqTcS;
         "pkg-0.6" = _vpl1Ep6t;
         "pkg-0.7" = _XNdLPgHQ;
         "pkg-1.2" = _jyoWC1wa;
-        "default" = _jyoWC1wa;
+        "pkg-1.0" = _ZZv8dzPD;
+        "default" = _ZZv8dzPD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "astera-sword";

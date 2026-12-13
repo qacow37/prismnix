@@ -216,6 +216,11 @@ let
             "file" = "decocraft-nature-1.0.4.2-1.19.4.jar";
             "hash" = "sha512-k55yTzcDoyT+b6QNyW35I6C4tuHpOSjXXvkwh91sjAxMmJxCCsaOTyGzpUvsd0h1lRrS8Kk5nWCiN99OSV86vw==";
         };
+        _rHTwUFo1 = {
+            "id" = "rHTwUFo1";
+            "file" = "decocraft-nature-1.0.1-fabric-neoforge.jar";
+            "hash" = "sha512-TMqjwKNbG+Eb6ZBNoDaPIz8KaKqfTn9VsPmXmqyUJ9y8BqpxxUsG0iRJL5Tp2Gf7RJY0cC+gZngfhIumkkww/g==";
+        };
     in {
         "e8Mjyqoz" = _e8Mjyqoz;
         "eHMb1HXQ" = _eHMb1HXQ;
@@ -260,9 +265,16 @@ let
         "kHYpJuaz" = _kHYpJuaz;
         "ejXJlCyF" = _ejXJlCyF;
         "CzDSfie3" = _CzDSfie3;
+        "rHTwUFo1" = _rHTwUFo1;
         "fabric-1.20.1" = _iRvG0MFS;
         "fabric-1.21.1" = _5N9pn9ov;
         "fabric-1.21.11" = _IxmzmSdl;
+        "fabric-26.4" = _rHTwUFo1;
+        "fabric-26.3" = _rHTwUFo1;
+        "fabric-26.2" = _rHTwUFo1;
+        "fabric-26.1.2" = _rHTwUFo1;
+        "fabric-26.1.1" = _rHTwUFo1;
+        "fabric-26.1" = _rHTwUFo1;
         "forge-1.17.1" = _QhGAnKYE;
         "forge-1.18.2" = _kHYpJuaz;
         "forge-1.19.2" = _ejXJlCyF;
@@ -276,6 +288,12 @@ let
         "forge-1.20.6" = _lDxsv5Nu;
         "neoforge-1.21.1" = _gHdfTnBT;
         "neoforge-1.21.11" = _qy8skn6A;
+        "neoforge-26.4" = _rHTwUFo1;
+        "neoforge-26.3" = _rHTwUFo1;
+        "neoforge-26.2" = _rHTwUFo1;
+        "neoforge-26.1.2" = _rHTwUFo1;
+        "neoforge-26.1.1" = _rHTwUFo1;
+        "neoforge-26.1" = _rHTwUFo1;
         "pkg-1.0.0" = _e8Mjyqoz;
         "pkg-1.0.1-1.17.1" = _eHMb1HXQ;
         "pkg-1.0.1-1.18.2" = _qggyuzEF;
@@ -317,7 +335,8 @@ let
         "pkg-decocraft-nature-1.0.4.2-1.18.2" = _kHYpJuaz;
         "pkg-decocraft-nature-1.0.4.2-1.19.2" = _ejXJlCyF;
         "pkg-decocraft-nature-1.0.4.2-1.19.4" = _CzDSfie3;
-        "default" = _CzDSfie3;
+        "pkg-decocraft-nature-1.0.1-pack" = _rHTwUFo1;
+        "default" = _rHTwUFo1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deconature";

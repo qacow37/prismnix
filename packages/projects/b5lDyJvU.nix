@@ -186,6 +186,21 @@ let
             "file" = "shearablevines-fabric-3.0.0+26.3.jar";
             "hash" = "sha512-Rijh+mHeU4J+Voup7jc0+z1WkxZdMdSrzlwiG29N4PodKYY31Jjnzg7QQTmUvo5ewa2G/7Ixh7xgPb+bT2mtyg==";
         };
+        _faH7Gt3m = {
+            "id" = "faH7Gt3m";
+            "file" = "shearablevines-forge-3.0.0+26.4.jar";
+            "hash" = "sha512-sPTHnwiig3p4zUOiSObHQGvI2uJJkny9ebbNbq4Q9WcE065VX1acRf5c5TH16fwjJx1cTXAZvKxbnsOY3BP7OQ==";
+        };
+        _AOnTDWrg = {
+            "id" = "AOnTDWrg";
+            "file" = "shearablevines-neoforge-3.0.0+26.4.jar";
+            "hash" = "sha512-ylsPD1KkAqIRcRUd7NZS3zuumEMtR12ucQ2R1UD1ur45CtDwf7zvg/5oKbgJVOKRoiKhqoY656EJqdRbNYXkKA==";
+        };
+        _sDAd7l5f = {
+            "id" = "sDAd7l5f";
+            "file" = "shearablevines-fabric-3.0.0+26.4.jar";
+            "hash" = "sha512-0Mz+zqGK+rDlOuB+SLcr7yyQN/KKgNJI4XhsFSmN/KC5dqVk+YqVC9PDc7rATb3eidf5t7pni4+NPHrinc6I8w==";
+        };
     in {
         "aMegGIWg" = _aMegGIWg;
         "u2I5XYIT" = _u2I5XYIT;
@@ -224,6 +239,9 @@ let
         "MzLDYozh" = _MzLDYozh;
         "WaVuAhuD" = _WaVuAhuD;
         "SZvGRuy3" = _SZvGRuy3;
+        "faH7Gt3m" = _faH7Gt3m;
+        "AOnTDWrg" = _AOnTDWrg;
+        "sDAd7l5f" = _sDAd7l5f;
         "fabric-1.19" = _kGoc8Zs5;
         "fabric-1.19.1" = _kGoc8Zs5;
         "fabric-1.19.2" = _kGoc8Zs5;
@@ -254,6 +272,7 @@ let
         "fabric-26.2" = _tj2kBugr;
         "fabric-26.3" = _SZvGRuy3;
         "fabric-1.18.2" = _SloRDyMb;
+        "fabric-26.4" = _sDAd7l5f;
         "quilt-1.19" = _aMegGIWg;
         "quilt-1.19.1" = _aMegGIWg;
         "quilt-1.19.2" = _aMegGIWg;
@@ -283,16 +302,19 @@ let
         "quilt-26.1.2" = _imLzVBW2;
         "quilt-26.2" = _tj2kBugr;
         "quilt-26.3" = _SZvGRuy3;
+        "quilt-26.4" = _sDAd7l5f;
         "forge-26.1" = _XG71njlT;
         "forge-26.1.1" = _XG71njlT;
         "forge-26.1.2" = _XG71njlT;
         "forge-26.2" = _VyTzXv6D;
         "forge-26.3" = _MzLDYozh;
+        "forge-26.4" = _faH7Gt3m;
         "neoforge-26.1" = _e6sWE15i;
         "neoforge-26.1.1" = _e6sWE15i;
         "neoforge-26.1.2" = _e6sWE15i;
         "neoforge-26.2" = _NuPQoUF6;
         "neoforge-26.3" = _WaVuAhuD;
+        "neoforge-26.4" = _AOnTDWrg;
         "pkg-1.0.0+1.19" = _aMegGIWg;
         "pkg-1.0.0+1.19.3" = _u2I5XYIT;
         "pkg-1.1.0+1.20" = _cys0Ky86;
@@ -330,7 +352,10 @@ let
         "pkg-3.0.0+26.3-forge" = _MzLDYozh;
         "pkg-3.0.0+26.3-neoforge" = _WaVuAhuD;
         "pkg-3.0.0+26.3-fabric" = _SZvGRuy3;
-        "default" = _SZvGRuy3;
+        "pkg-3.0.0+26.4-forge" = _faH7Gt3m;
+        "pkg-3.0.0+26.4-neoforge" = _AOnTDWrg;
+        "pkg-3.0.0+26.4-fabric" = _sDAd7l5f;
+        "default" = _sDAd7l5f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shearable-vines";

@@ -521,6 +521,71 @@ let
             "file" = "bedrock-miner-2.0.11+26.3.jar";
             "hash" = "sha512-DjMS6HZIsxBIPkCBIWV+C9dLSB4O3ApfSxusTY9UJljctpC6M5rz81TQl4TaqMOQFGWwZPOO43hpotc0opyLIQ==";
         };
+        _C6YDXrMR = {
+            "id" = "C6YDXrMR";
+            "file" = "bedrock-miner-2.0.12+1.16.5.jar";
+            "hash" = "sha512-2+ZA7JSNrHEQIvqBm5diCswxpXAAjFeZDIcqDJVL7bvJYEhDoa78pxbE5Ufdl9caW+7QpBb1NfOU15diRiTwog==";
+        };
+        _1FzYnOYF = {
+            "id" = "1FzYnOYF";
+            "file" = "bedrock-miner-2.0.12+1.17.1.jar";
+            "hash" = "sha512-BX3P7yO6m0zPYmHrx5abiQNytj0Q+5tjbPu8Kb31bARTSrQaLOmoJPa/rpZD/xosrQa+nZ4ZfuxTelVRp/Meiw==";
+        };
+        _5rhEaH7Y = {
+            "id" = "5rhEaH7Y";
+            "file" = "bedrock-miner-2.0.12+1.18.2.jar";
+            "hash" = "sha512-v5POiSmcK5iJxAvz8FrCBEQbUCfWC5RK5GHpMZB4/nFXbzMhYMDtu4nEv/e5BHUJ/4oZ2vuoEXPTQWwj42JwEQ==";
+        };
+        _Mz5KSYQM = {
+            "id" = "Mz5KSYQM";
+            "file" = "bedrock-miner-2.0.12+1.19.2.jar";
+            "hash" = "sha512-q7QKILNz5SB63xRYIAbYlpNQ/LLhnxPaXAh/ZNU02+6igCCW0BiFU7dmNccJzIYIbTswOK7E8GoNNhmZb27rsg==";
+        };
+        _DUDxdbot = {
+            "id" = "DUDxdbot";
+            "file" = "bedrock-miner-2.0.12+1.19.4.jar";
+            "hash" = "sha512-lpEVSt9MF1moqjPSPwYMSiWvE8C7myKxs90X2RJInzX+LNpdarTRsoyqTpMH6baGLRqktDKxXWgwlIV5DHQPfg==";
+        };
+        _BDMukY5m = {
+            "id" = "BDMukY5m";
+            "file" = "bedrock-miner-2.0.12+1.20.1.jar";
+            "hash" = "sha512-x4Y3nH9ZgMbK0bsK8Zj/H6i14rn7+7ntETKpWexXWodDnn5Jzma9fpMFtDtu3k8Dg94q4fOhdTlwaZnp0BViFw==";
+        };
+        _s0iBXX0p = {
+            "id" = "s0iBXX0p";
+            "file" = "bedrock-miner-2.0.12+1.20.6.jar";
+            "hash" = "sha512-cGb5mAmLhWxMJ2DuNvZREXJmLI2drsZB2cS2OMnsp+J9F1VN6lbMui2qebilzjwxPzkzSMx7hv1jsrStFpu21g==";
+        };
+        _eKb9lapG = {
+            "id" = "eKb9lapG";
+            "file" = "bedrock-miner-2.0.12+1.21.1.jar";
+            "hash" = "sha512-sS+Orbyx/exTbSDe0xwWGSn4TPGYoNZQ117mYhdyMH5CABDTtoz05vsOD/m2SQ0CZtKyLVfZzJN/70MjqNSRsg==";
+        };
+        _GEWayRMY = {
+            "id" = "GEWayRMY";
+            "file" = "bedrock-miner-2.0.12+1.21.11.jar";
+            "hash" = "sha512-kGrRcjO1vUuiqdcxYZJjkd6t8lbd2zICuXMjpjtaHkmE1UkTSoCaOdLzmJ7y1h972Tb8ArAtd+LztmXFPTeR8Q==";
+        };
+        _z67sw3ut = {
+            "id" = "z67sw3ut";
+            "file" = "bedrock-miner-2.0.12+26.1.2.jar";
+            "hash" = "sha512-PqIhrasfWRaGkKwPINlZWm2e8IRHfYC4f5HW8oOYLO3/SVIiW9hMKMUh6WB0cq4oRSJX31OJySOdM76F39mTiA==";
+        };
+        _UoP0SFa2 = {
+            "id" = "UoP0SFa2";
+            "file" = "bedrock-miner-2.0.12+26.2.jar";
+            "hash" = "sha512-XtulHRlfYH4nQ/zgMO6p8sWg387PBsTfC2xFhPQVzS6K5QSeh7hJ2gXpjvJn3N8ZAeYxWWG6U2mI6uegCV8nQw==";
+        };
+        _3Q9lUv0k = {
+            "id" = "3Q9lUv0k";
+            "file" = "bedrock-miner-2.0.12+26.3.jar";
+            "hash" = "sha512-VCoKJMlHBxCX2bC6lS+/zEBHPJ+tqEVskRE+qhLTPuW8nzqK6V5oeG/dMXM++uywXsZGBc5rnVKth6514uN7ZA==";
+        };
+        _fXs0Q666 = {
+            "id" = "fXs0Q666";
+            "file" = "bedrock-miner-2.0.12+26.4.jar";
+            "hash" = "sha512-sXMmClWNcYPT1hByxqD7F5yO6RDnWXzwqrSdXXjNx0leBJRrPR3+0PnYAMtwb21jTvgsgdATYhO6XluM2a0ULQ==";
+        };
     in {
         "qHfqkOqv" = _qHfqkOqv;
         "cy177KUC" = _cy177KUC;
@@ -626,18 +691,32 @@ let
         "dd2fy7eP" = _dd2fy7eP;
         "QNMEyX6V" = _QNMEyX6V;
         "17tTXxy5" = _17tTXxy5;
-        "fabric-1.16.5" = _Bx60CFWC;
-        "fabric-1.17.1" = _dts4YpLv;
-        "fabric-1.18.2" = _amVlNf9N;
-        "fabric-1.19.2" = _7CpFKWXm;
-        "fabric-1.19.4" = _yFAfFrro;
-        "fabric-1.20.1" = _BKGxlwSB;
-        "fabric-1.20.6" = _9uVeOi3r;
-        "fabric-1.21.1" = _6QJuUODv;
-        "fabric-1.21.11" = _3h4YNmtb;
-        "fabric-26.2" = _QNMEyX6V;
-        "fabric-26.1.2" = _dd2fy7eP;
-        "fabric-26.3" = _17tTXxy5;
+        "C6YDXrMR" = _C6YDXrMR;
+        "1FzYnOYF" = _1FzYnOYF;
+        "5rhEaH7Y" = _5rhEaH7Y;
+        "Mz5KSYQM" = _Mz5KSYQM;
+        "DUDxdbot" = _DUDxdbot;
+        "BDMukY5m" = _BDMukY5m;
+        "s0iBXX0p" = _s0iBXX0p;
+        "eKb9lapG" = _eKb9lapG;
+        "GEWayRMY" = _GEWayRMY;
+        "z67sw3ut" = _z67sw3ut;
+        "UoP0SFa2" = _UoP0SFa2;
+        "3Q9lUv0k" = _3Q9lUv0k;
+        "fXs0Q666" = _fXs0Q666;
+        "fabric-1.16.5" = _C6YDXrMR;
+        "fabric-1.17.1" = _1FzYnOYF;
+        "fabric-1.18.2" = _5rhEaH7Y;
+        "fabric-1.19.2" = _Mz5KSYQM;
+        "fabric-1.19.4" = _DUDxdbot;
+        "fabric-1.20.1" = _BDMukY5m;
+        "fabric-1.20.6" = _s0iBXX0p;
+        "fabric-1.21.1" = _eKb9lapG;
+        "fabric-1.21.11" = _GEWayRMY;
+        "fabric-26.2" = _UoP0SFa2;
+        "fabric-26.1.2" = _z67sw3ut;
+        "fabric-26.3" = _3Q9lUv0k;
+        "fabric-26.4" = _fXs0Q666;
         "pkg-2.0.2+1.16.5" = _qHfqkOqv;
         "pkg-2.0.2+1.17.1" = _cy177KUC;
         "pkg-2.0.2+1.18.2" = _zzBhCTCr;
@@ -742,7 +821,20 @@ let
         "pkg-2.0.11+26.1.2" = _dd2fy7eP;
         "pkg-2.0.11+26.2" = _QNMEyX6V;
         "pkg-2.0.11+26.3" = _17tTXxy5;
-        "default" = _17tTXxy5;
+        "pkg-2.0.12+1.16.5" = _C6YDXrMR;
+        "pkg-2.0.12+1.17.1" = _1FzYnOYF;
+        "pkg-2.0.12+1.18.2" = _5rhEaH7Y;
+        "pkg-2.0.12+1.19.2" = _Mz5KSYQM;
+        "pkg-2.0.12+1.19.4" = _DUDxdbot;
+        "pkg-2.0.12+1.20.1" = _BDMukY5m;
+        "pkg-2.0.12+1.20.6" = _s0iBXX0p;
+        "pkg-2.0.12+1.21.1" = _eKb9lapG;
+        "pkg-2.0.12+1.21.11" = _GEWayRMY;
+        "pkg-2.0.12+26.1.2" = _z67sw3ut;
+        "pkg-2.0.12+26.2" = _UoP0SFa2;
+        "pkg-2.0.12+26.3" = _3Q9lUv0k;
+        "pkg-2.0.12+26.4" = _fXs0Q666;
+        "default" = _fXs0Q666;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fabric-bedrock-miner";

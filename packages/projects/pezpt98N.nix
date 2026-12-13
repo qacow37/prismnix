@@ -1321,6 +1321,21 @@ let
             "file" = "SkniroFurniture-1.7.0-26.3-Fabric.jar";
             "hash" = "sha512-iM3bqMpTttFNoPdyp4FqJKv4dZxWMoDISeTys3Mkzn3NVLSsIxlrjHGytdTFBcfHYvQDZZzvxRM7JLeSgJpIdQ==";
         };
+        _z3adnyYA = {
+            "id" = "z3adnyYA";
+            "file" = "SkniroFurniture-1.7.1-26.4-Fabric.jar";
+            "hash" = "sha512-pmE44i8oW4KMDXWGdnEchWRLUlGuksTJYf+5lYfLjTZ7pzqaoaz20K1wWVTXBd05kv5wPGjBrzOhsgODZS1CcQ==";
+        };
+        _oSAN82cX = {
+            "id" = "oSAN82cX";
+            "file" = "SkniroFurniture-1.7.1-26.4-Forge.jar";
+            "hash" = "sha512-koOCptjng+lBPgy0EVccQsrECCd7h5DM5Ma+QNzvqy4jFHNBtmjTh5FwPDDwJ2LnL13GfLINuQrOmLSzSCVHaA==";
+        };
+        _Ksqdu8ot = {
+            "id" = "Ksqdu8ot";
+            "file" = "SkniroFurniture-1.7.1-26.4-NeoForge.jar";
+            "hash" = "sha512-8dkAFx+87gaOIzFXRC5UMhqvVRd63tTKBp6wbadSRtbpf89Dq4K3fKn9uquFmmrOMm6T+GXcTkmj6gLU5PwJyA==";
+        };
     in {
         "KuGXdfY8" = _KuGXdfY8;
         "EtCef9oQ" = _EtCef9oQ;
@@ -1586,6 +1601,9 @@ let
         "b4qWUq4q" = _b4qWUq4q;
         "yQ8EOCCB" = _yQ8EOCCB;
         "drEdnjAZ" = _drEdnjAZ;
+        "z3adnyYA" = _z3adnyYA;
+        "oSAN82cX" = _oSAN82cX;
+        "Ksqdu8ot" = _Ksqdu8ot;
         "forge-1.21.6" = _XsFFMhyb;
         "forge-1.21.7" = _XsFFMhyb;
         "forge-1.21.8" = _XsFFMhyb;
@@ -1602,6 +1620,7 @@ let
         "forge-26.1.2" = _HE0pq6Bh;
         "forge-26.2" = _uEU2Dpkq;
         "forge-26.3" = _yQ8EOCCB;
+        "forge-26.4" = _oSAN82cX;
         "neoforge-1.21.6" = _bXZP3eVU;
         "neoforge-1.21.7" = _bXZP3eVU;
         "neoforge-1.21" = _QH6zm8gg;
@@ -1616,6 +1635,7 @@ let
         "neoforge-26.1.2" = _EQn0wv5b;
         "neoforge-26.2" = _ZcQdAlE3;
         "neoforge-26.3" = _b4qWUq4q;
+        "neoforge-26.4" = _Ksqdu8ot;
         "fabric-1.21.6" = _7MGuEOmy;
         "fabric-1.21.7" = _7MGuEOmy;
         "fabric-1.21" = _vhLM4guM;
@@ -1632,6 +1652,7 @@ let
         "fabric-26.1.2" = _iCpThSUs;
         "fabric-26.2" = _n6uG34xf;
         "fabric-26.3" = _drEdnjAZ;
+        "fabric-26.4" = _z3adnyYA;
         "pkg-1.0.0-1.21.7-Forge" = _KuGXdfY8;
         "pkg-1.0.1-1.21.7-NeoForge" = _EtCef9oQ;
         "pkg-1.0.1-1.21.7-Fabric" = _yntSkQQN;
@@ -1896,7 +1917,10 @@ let
         "pkg-1.7.0-26.3-NeoForge" = _b4qWUq4q;
         "pkg-1.7.0-26.3-Forge" = _yQ8EOCCB;
         "pkg-1.7.0-26.3-Fabric" = _drEdnjAZ;
-        "default" = _drEdnjAZ;
+        "pkg-1.7.1-26.4-Fabric" = _z3adnyYA;
+        "pkg-1.7.1-26.4-Forge" = _oSAN82cX;
+        "pkg-1.7.1-26.4-NeoForge" = _Ksqdu8ot;
+        "default" = _Ksqdu8ot;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skniros-furniture";

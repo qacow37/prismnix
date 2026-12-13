@@ -41,6 +41,11 @@ let
             "file" = "SpearEffects-1.1.3+26.3.jar";
             "hash" = "sha512-5J+F1KBpucKlsoWu7mk23NifOd8xKrvUPPFE5pHnbRVlclCdrT+Jh/ubg1GA5TP969dvj52zTD6PZsCma1NDuw==";
         };
+        _ZsZjuMMw = {
+            "id" = "ZsZjuMMw";
+            "file" = "SpearEffects-1.1.3+26.4.jar";
+            "hash" = "sha512-RXO42TlOdYn24wRGB6j2Y+HvT6YlUsKrewjDYmnAvXBZipwaNjSLcj4MPR0ADqcxxH6b+MmDZ4obW5lzSs74Qw==";
+        };
     in {
         "C1nhArdA" = _C1nhArdA;
         "ZvanGOQH" = _ZvanGOQH;
@@ -50,12 +55,14 @@ let
         "3AgGFuun" = _3AgGFuun;
         "OyETGyf5" = _OyETGyf5;
         "NjdGhHwd" = _NjdGhHwd;
+        "ZsZjuMMw" = _ZsZjuMMw;
         "fabric-1.21.11" = _5IE70t8G;
         "fabric-26.1" = _80UWTiSp;
         "fabric-26.1.1" = _80UWTiSp;
         "fabric-26.1.2" = _80UWTiSp;
         "fabric-26.2" = _OyETGyf5;
         "fabric-26.3" = _NjdGhHwd;
+        "fabric-26.4" = _ZsZjuMMw;
         "pkg-1.0.0+1.21.11" = _C1nhArdA;
         "pkg-1.0.1+1.21.11" = _ZvanGOQH;
         "pkg-1.1.0+1.21.11" = _5IE70t8G;
@@ -64,7 +71,8 @@ let
         "pkg-1.1.0+26.3" = _3AgGFuun;
         "pkg-1.1.3+26.2" = _OyETGyf5;
         "pkg-1.1.3+26.3" = _NjdGhHwd;
-        "default" = _NjdGhHwd;
+        "pkg-1.1.3+26.4" = _ZsZjuMMw;
+        "default" = _ZsZjuMMw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spear-effects";

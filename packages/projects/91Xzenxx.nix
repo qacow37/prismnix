@@ -121,6 +121,16 @@ let
             "file" = "ButterBee_datapack-1.1.3-26.3.zip";
             "hash" = "sha512-EthnlKTXySbyWhVPDNUh+f211C2+1k/Ns6zfPJLEDYbVllRP8bsztZnDaNdb973j9civdtkjMFYMnV/1+BsK4A==";
         };
+        _lCUZPtcO = {
+            "id" = "lCUZPtcO";
+            "file" = "butterbee-1.1.4-mod-26.4.jar";
+            "hash" = "sha512-zO2Hvbufu/jwWRhflcJLdLTuu5GXy2ViRh8rLJeO0/NpN1esNmLiHPTqe+8Unr4nvvksFg5YoFGhu6+NcpygYA==";
+        };
+        _orpPkpSa = {
+            "id" = "orpPkpSa";
+            "file" = "butterbee_1.1.4-datapack-26.4.zip";
+            "hash" = "sha512-QjHAblZ7ZBVJOZYdBg/LOkmpnQInqB+kqNf8NtwQP3WB65F9UmG+b1t7zci9f38sf7NSP/GwGK2Y6/L5OYBOhA==";
+        };
     in {
         "WqN0A4H4" = _WqN0A4H4;
         "I8kdGizZ" = _I8kdGizZ;
@@ -146,6 +156,8 @@ let
         "giirVYu2" = _giirVYu2;
         "JzKoVQ5O" = _JzKoVQ5O;
         "py802hiu" = _py802hiu;
+        "lCUZPtcO" = _lCUZPtcO;
+        "orpPkpSa" = _orpPkpSa;
         "datapack-1.21.5" = _wtCVo5v6;
         "datapack-1.21.6" = _wtCVo5v6;
         "datapack-1.21.7" = _wtCVo5v6;
@@ -158,6 +170,7 @@ let
         "datapack-26.1.2" = _pD2P7bel;
         "datapack-26.2" = _Q3qXiUFX;
         "datapack-26.3" = _py802hiu;
+        "datapack-26.4" = _orpPkpSa;
         "fabric-1.21.5" = _sR9Pij6h;
         "fabric-1.21.6" = _sR9Pij6h;
         "fabric-1.21.7" = _sR9Pij6h;
@@ -170,6 +183,7 @@ let
         "fabric-26.1.2" = _uxMkyfpa;
         "fabric-26.2" = _XPUjBM2U;
         "fabric-26.3" = _JzKoVQ5O;
+        "fabric-26.4" = _lCUZPtcO;
         "forge-1.21.5" = _sR9Pij6h;
         "forge-1.21.6" = _sR9Pij6h;
         "forge-1.21.7" = _sR9Pij6h;
@@ -188,6 +202,7 @@ let
         "neoforge-26.1.2" = _uxMkyfpa;
         "neoforge-26.2" = _XPUjBM2U;
         "neoforge-26.3" = _JzKoVQ5O;
+        "neoforge-26.4" = _lCUZPtcO;
         "quilt-1.21.5" = _sR9Pij6h;
         "quilt-1.21.6" = _sR9Pij6h;
         "quilt-1.21.7" = _sR9Pij6h;
@@ -215,7 +230,9 @@ let
         "pkg-1.1.2-datapack-26.3" = _giirVYu2;
         "pkg-1.1.3-mod-26.3" = _JzKoVQ5O;
         "pkg-1.1.3-datapack-26.3" = _py802hiu;
-        "default" = _py802hiu;
+        "pkg-1.1.4-mod-26.4" = _lCUZPtcO;
+        "pkg-1.1.4-datapack-26.4" = _orpPkpSa;
+        "default" = _orpPkpSa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "butterbee";

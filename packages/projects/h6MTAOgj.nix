@@ -21,11 +21,17 @@ let
             "file" = "velvettab-1.0.1.jar";
             "hash" = "sha512-Y5s2Yrcrdx7j0RUho2coMZtKIleGVNDkbpuiUI2HXnA0Z3tIM6HHcucjMi2N1AYVjCSNpuFJRkKCLXxksyddwQ==";
         };
+        _ewzgNjDN = {
+            "id" = "ewzgNjDN";
+            "file" = "velvettab-1.0.0-mc26.3.jar";
+            "hash" = "sha512-Srts5u28bz3D5RUrZz5B2/qmrHkxpm68idS0CfqkYEhvZ8eh7qccB0kAxm3D7sXe+/F4cIyqa5TQfNx0R9TTtw==";
+        };
     in {
         "pqcd98s5" = _pqcd98s5;
         "K5LPGDvu" = _K5LPGDvu;
         "NFdpPtSH" = _NFdpPtSH;
         "Mnr99UNM" = _Mnr99UNM;
+        "ewzgNjDN" = _ewzgNjDN;
         "fabric-1.21" = _pqcd98s5;
         "fabric-1.21.1" = _pqcd98s5;
         "fabric-1.21.2" = _K5LPGDvu;
@@ -36,9 +42,10 @@ let
         "fabric-1.21.7" = _NFdpPtSH;
         "fabric-1.21.8" = _NFdpPtSH;
         "fabric-1.21.11" = _Mnr99UNM;
-        "pkg-1.0.0" = _NFdpPtSH;
+        "fabric-26.3" = _ewzgNjDN;
+        "pkg-1.0.0" = _ewzgNjDN;
         "pkg-1.0.1" = _Mnr99UNM;
-        "default" = _Mnr99UNM;
+        "default" = _ewzgNjDN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "velvettab";

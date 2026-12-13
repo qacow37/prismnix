@@ -116,6 +116,56 @@ let
             "file" = "villagertradingoverhanful-0.2.0.263-neoforge-26.3.jar";
             "hash" = "sha512-4tbZs216ILZhsueMn4keIXIYAd9QwqewnKwRr9N0KGcwgsgsoDzwh8aRlIaEjqxsMRt2lBwirxf21e0xts22aA==";
         };
+        _ya434m6c = {
+            "id" = "ya434m6c";
+            "file" = "villagertradingoverhanful-0.2.1.1201-fabric-1.20.1.jar";
+            "hash" = "sha512-sTLNveS0NL3WtMjCmo7iF4mjZrQaobTx7wBPGQF9jYasS0EbOpUb/L/9TWq9BwV3rv178ib6Z4fpPCtAcg1UQg==";
+        };
+        _oIx7i7Ix = {
+            "id" = "oIx7i7Ix";
+            "file" = "villagertradingoverhanful-0.2.1.1201-forge-1.20.1.jar";
+            "hash" = "sha512-OvIaEgznkWBaSD/oZppm871GA+4b9nw/c8RknretS5g1h0sXTdYXHgx723X9mNkhzc/unqx8276ZqTIi9m0uPA==";
+        };
+        _lhT18VbS = {
+            "id" = "lhT18VbS";
+            "file" = "villagertradingoverhanful-0.2.1.1211-fabric-1.21.1.jar";
+            "hash" = "sha512-FUQ9q4P+qkM4Av7LAhMDZ91xw24p+b/W/iQOVN+12yMRPcLjytIXFIxemPkD1KsHCF/34JCaOtOtlcLc9OeyJA==";
+        };
+        _Pdj2mGPo = {
+            "id" = "Pdj2mGPo";
+            "file" = "villagertradingoverhanful-0.2.1.1211-neoforge-1.21.1.jar";
+            "hash" = "sha512-vV1va/qwlEui3ThT0llWZEmz3/rJoyqs0Z78EWzno3MOofQHPdK9BxAvxoR/1SwuwZTsLdXfyCvET5rgvjPu8g==";
+        };
+        _mLLsvVYX = {
+            "id" = "mLLsvVYX";
+            "file" = "villagertradingoverhanful-0.2.1.12111-fabric-1.21.11.jar";
+            "hash" = "sha512-i0zviV4e/PK8hxeJ5ybRtVNgEaot32bkYOHKCFJ9WtJsLQK9dPgcOErNDnrDOUyaLY3SZO6bJMeGgftPxHRw6w==";
+        };
+        _lCnGdG1e = {
+            "id" = "lCnGdG1e";
+            "file" = "villagertradingoverhanful-0.2.1.12111-neoforge-1.21.11.jar";
+            "hash" = "sha512-/cPutvnKX4E/EBCzTmDXO125i1lZPpkTOHLMRhy3VD2v/NPM4Com7XfI0vKSkj93+0/AciKTHLf4mFsWdy3lxw==";
+        };
+        _73u1TbYS = {
+            "id" = "73u1TbYS";
+            "file" = "villagertradingoverhanful-0.2.1.2612-fabric-26.1-26.2.jar";
+            "hash" = "sha512-cCdAL2xx5JrXh1dz2It7PohfnaGz7akdKWP5G05P0aZdpXiqnvpLOrgxC1D/Cy2iVsKXQveaEXpxIQLCbCZqTA==";
+        };
+        _ReOzZQ5Z = {
+            "id" = "ReOzZQ5Z";
+            "file" = "villagertradingoverhanful-0.2.1.2612-neoforge-26.1-26.2.jar";
+            "hash" = "sha512-rRy+WwELnqdd2Lp+yMGY53Naz0uucbKI6GPzky6yWv6Cqw2+uKj59RPYrva4T+ruqW4Y6ZprDREJML9GXPJ7Kw==";
+        };
+        _7a7FxHJg = {
+            "id" = "7a7FxHJg";
+            "file" = "villagertradingoverhanful-0.2.1.263-fabric-26.3.jar";
+            "hash" = "sha512-/4up9Ul5UZayMXVPhEKWx+4+0itZ5OWdBPdy+SULCZfdOtb8NEF6yPS/R6TLfOL4/YG6wx1xLwXAQiUdzfeqMA==";
+        };
+        _ciLrW389 = {
+            "id" = "ciLrW389";
+            "file" = "villagertradingoverhanful-0.2.1.263-neoforge-26.3.jar";
+            "hash" = "sha512-s6rvdreDItDP/TN4B4jS0BvSueKTUHhU5LqV1wG0tH6NWQznNUaTASsKgNyysTKz2zibLCfxPYnSNmeJ3rrrzg==";
+        };
     in {
         "3zRiV3OF" = _3zRiV3OF;
         "JNpJDnVA" = _JNpJDnVA;
@@ -140,18 +190,28 @@ let
         "CkePr7Bp" = _CkePr7Bp;
         "7gKiUzDK" = _7gKiUzDK;
         "Hai0kRmC" = _Hai0kRmC;
-        "fabric-26.2" = _rZFazm8g;
-        "fabric-26.1.2" = _rZFazm8g;
-        "fabric-1.21.11" = _aMTjYpjg;
-        "fabric-1.21.1" = _7F7Zlmp6;
-        "fabric-1.20.1" = _c0hBH2Xz;
-        "fabric-26.3" = _7gKiUzDK;
-        "neoforge-26.2" = _CkePr7Bp;
-        "neoforge-26.1.2" = _CkePr7Bp;
-        "neoforge-1.21.11" = _7JfEXysv;
-        "neoforge-1.21.1" = _VuOY3iNc;
-        "neoforge-26.3" = _Hai0kRmC;
-        "forge-1.20.1" = _8zSUmFKh;
+        "ya434m6c" = _ya434m6c;
+        "oIx7i7Ix" = _oIx7i7Ix;
+        "lhT18VbS" = _lhT18VbS;
+        "Pdj2mGPo" = _Pdj2mGPo;
+        "mLLsvVYX" = _mLLsvVYX;
+        "lCnGdG1e" = _lCnGdG1e;
+        "73u1TbYS" = _73u1TbYS;
+        "ReOzZQ5Z" = _ReOzZQ5Z;
+        "7a7FxHJg" = _7a7FxHJg;
+        "ciLrW389" = _ciLrW389;
+        "fabric-26.2" = _73u1TbYS;
+        "fabric-26.1.2" = _73u1TbYS;
+        "fabric-1.21.11" = _mLLsvVYX;
+        "fabric-1.21.1" = _lhT18VbS;
+        "fabric-1.20.1" = _ya434m6c;
+        "fabric-26.3" = _7a7FxHJg;
+        "neoforge-26.2" = _ReOzZQ5Z;
+        "neoforge-26.1.2" = _ReOzZQ5Z;
+        "neoforge-1.21.11" = _lCnGdG1e;
+        "neoforge-1.21.1" = _Pdj2mGPo;
+        "neoforge-26.3" = _ciLrW389;
+        "forge-1.20.1" = _oIx7i7Ix;
         "pkg-v0.1.0-fabric-mc26.2" = _3zRiV3OF;
         "pkg-v0.1.0-fabric-mc26.1.2" = _JNpJDnVA;
         "pkg-v0.1.0-fabric-mc1.21.11" = _z0iLxUtE;
@@ -170,7 +230,12 @@ let
         "pkg-0.2.0.12111" = _7JfEXysv;
         "pkg-0.2.0.2612" = _CkePr7Bp;
         "pkg-0.2.0.263" = _Hai0kRmC;
-        "default" = _Hai0kRmC;
+        "pkg-0.2.1.1201" = _oIx7i7Ix;
+        "pkg-0.2.1.1211" = _Pdj2mGPo;
+        "pkg-0.2.1.12111" = _lCnGdG1e;
+        "pkg-0.2.1.2612" = _ReOzZQ5Z;
+        "pkg-0.2.1.263" = _ciLrW389;
+        "default" = _ciLrW389;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-trading-overhaul";

@@ -56,6 +56,11 @@ let
             "file" = "panda-tnt-fusion-1.0.3+26.3.jar";
             "hash" = "sha512-J0/Gj+QdBOjPt4/PVa5IX7/no23/GTQ5+CqCMITbrVYMEkBQhP3PwaqXXqYZRWkabiEsu/n0UT5+6bx2kPsicw==";
         };
+        _O8PTOKKm = {
+            "id" = "O8PTOKKm";
+            "file" = "panda-tnt-fusion-1.1.0+26.3.jar";
+            "hash" = "sha512-kbZ1ozJ61N8iUaijOe/0UZthLsUX8YfHbShuPQ3mISorkM03GukZJOJT0SUjM+6oel/gqy61dUPkQfhDwhrQow==";
+        };
     in {
         "w3BLpAD5" = _w3BLpAD5;
         "zlq9aUHT" = _zlq9aUHT;
@@ -68,6 +73,7 @@ let
         "8gONJ7oR" = _8gONJ7oR;
         "mdu7Sdtc" = _mdu7Sdtc;
         "WgHhIkpW" = _WgHhIkpW;
+        "O8PTOKKm" = _O8PTOKKm;
         "fabric-1.21.4" = _w3BLpAD5;
         "fabric-1.21.5" = _zlq9aUHT;
         "fabric-1.21.6" = _i0dUuDPr;
@@ -80,7 +86,7 @@ let
         "fabric-26.1.1" = _2ZZDxl5L;
         "fabric-26.1.2" = _2ZZDxl5L;
         "fabric-26.2" = _VhfVP1Zo;
-        "fabric-26.3" = _WgHhIkpW;
+        "fabric-26.3" = _O8PTOKKm;
         "pkg-1.0.0_1.21.4" = _w3BLpAD5;
         "pkg-1.0.0_1.21.5" = _zlq9aUHT;
         "pkg-1.0.0_1.21.6+1.21.7" = _i0dUuDPr;
@@ -92,7 +98,8 @@ let
         "pkg-1.0.0+26.3" = _8gONJ7oR;
         "pkg-1.0.2+26.3" = _mdu7Sdtc;
         "pkg-1.0.3+26.3" = _WgHhIkpW;
-        "default" = _WgHhIkpW;
+        "pkg-1.1.0+26.3" = _O8PTOKKm;
+        "default" = _O8PTOKKm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pandatntfusion";

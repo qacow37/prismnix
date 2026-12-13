@@ -26,19 +26,26 @@ let
             "file" = "Chrono API-1.0.4+1.20.1-forge.jar";
             "hash" = "sha512-7km4lc/1EJJY9V5mTVc5RinbigKUdXepfpWkB3/2feLQJvzOuHd70DgxgkYjXdnFxb6flTwLs4eIWFwPiGf+dg==";
         };
+        _a8wmOOIT = {
+            "id" = "a8wmOOIT";
+            "file" = "Chrono API-1.0.5+1.20.1-forge.jar";
+            "hash" = "sha512-56jelbOcWgAeH0MFknNrsDIy/YdyOhaV3jslN7ZNRoAa6TCXwxIWs12SPOglLV3gujAueuHI8SZm+bb55k1RVg==";
+        };
     in {
         "ECw1oUo4" = _ECw1oUo4;
         "2cUfsssK" = _2cUfsssK;
         "sJClDuUH" = _sJClDuUH;
         "VAaiOsqL" = _VAaiOsqL;
         "ooB9fFIt" = _ooB9fFIt;
-        "forge-1.20.1" = _ooB9fFIt;
+        "a8wmOOIT" = _a8wmOOIT;
+        "forge-1.20.1" = _a8wmOOIT;
         "pkg-1.0.0" = _ECw1oUo4;
         "pkg-1.0.1" = _2cUfsssK;
         "pkg-1.0.2" = _sJClDuUH;
         "pkg-1.0.3" = _VAaiOsqL;
         "pkg-1.0.4" = _ooB9fFIt;
-        "default" = _ooB9fFIt;
+        "pkg-1.0.5" = _a8wmOOIT;
+        "default" = _a8wmOOIT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chronoapi";

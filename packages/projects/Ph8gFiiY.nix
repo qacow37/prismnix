@@ -76,6 +76,11 @@ let
             "file" = "create_connected-1.3.3.3+fly-mc26.3.jar";
             "hash" = "sha512-+AgwXALXDBX7tmWVlTkliRvpnVKPHgqf+pZ/M4D5Z1swv/JaEg+8wI+pzs41yVMl4v5D3bVAoV6P6ofc7WAVzQ==";
         };
+        _RDh148Qu = {
+            "id" = "RDh148Qu";
+            "file" = "create_connected-1.3.3.4+fly-mc26.3.jar";
+            "hash" = "sha512-SCoo1p/trs52r7CElBdfA9tD+z5UFPJl5xt2KvGsvSUBZtIhqOoHlLnoUz3B1+v8BVNLEVSMDxSZ9jhRaxc2KA==";
+        };
     in {
         "lSxBveV6" = _lSxBveV6;
         "b3K8ZmOo" = _b3K8ZmOo;
@@ -92,11 +97,12 @@ let
         "7XMpohty" = _7XMpohty;
         "bi4Gndci" = _bi4Gndci;
         "ZM3nwhCI" = _ZM3nwhCI;
+        "RDh148Qu" = _RDh148Qu;
         "fabric-26.2" = _7XMpohty;
         "fabric-26.1.2" = _bi4Gndci;
         "fabric-26.1" = _bi4Gndci;
         "fabric-26.1.1" = _bi4Gndci;
-        "fabric-26.3" = _ZM3nwhCI;
+        "fabric-26.3" = _RDh148Qu;
         "pkg-1.3.2-fly.26.2-beta.5" = _lSxBveV6;
         "pkg-1.3.2-fly.26.2-beta.6" = _b3K8ZmOo;
         "pkg-1.3.2-fly.26.2-beta.7" = _7HG5WrgB;
@@ -112,7 +118,8 @@ let
         "pkg-1.3.3.3+fly-mc26.2" = _7XMpohty;
         "pkg-1.3.3.3+fly-mc26.1" = _bi4Gndci;
         "pkg-1.3.3.3+fly-mc26.3" = _ZM3nwhCI;
-        "default" = _ZM3nwhCI;
+        "pkg-1.3.3.4+fly-mc26.3" = _RDh148Qu;
+        "default" = _RDh148Qu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-connected-unofficial-port";

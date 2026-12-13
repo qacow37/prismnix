@@ -71,6 +71,11 @@ let
             "file" = "oneauras-cps-counter-v1.1.0-26.1.jar";
             "hash" = "sha512-znRZw4RX00qX3E3CI9J8hCJAQADIUL6y8LkE1vqm00auZOiuVposTGkrkN/eXxoyd1yr9QImb/ohZsqONXYdjw==";
         };
+        _WJrMEyp3 = {
+            "id" = "WJrMEyp3";
+            "file" = "oneauras-cps-counter-v2.0.0.jar";
+            "hash" = "sha512-lg53jFpBnZnUVwHADh8jrEdj40cHGfNq+EgHCvF+LOKsy5z6qUxXCS6WVNTK2asGLvH2WaEbkeoIW744YozPHA==";
+        };
     in {
         "d0rDbfl3" = _d0rDbfl3;
         "wGD6YEZz" = _wGD6YEZz;
@@ -86,15 +91,25 @@ let
         "N53mIM6s" = _N53mIM6s;
         "Bc9qP50g" = _Bc9qP50g;
         "FjbyqpGZ" = _FjbyqpGZ;
-        "fabric-1.21.8" = _Bc9qP50g;
-        "fabric-1.21.6" = _Bc9qP50g;
-        "fabric-1.21.7" = _Bc9qP50g;
-        "fabric-1.21.10" = _Bc9qP50g;
-        "fabric-1.21.11" = _Bc9qP50g;
-        "fabric-1.21.9" = _Bc9qP50g;
-        "fabric-26.1" = _FjbyqpGZ;
-        "fabric-26.1.1" = _FjbyqpGZ;
-        "fabric-26.1.2" = _FjbyqpGZ;
+        "WJrMEyp3" = _WJrMEyp3;
+        "fabric-1.21.8" = _WJrMEyp3;
+        "fabric-1.21.6" = _WJrMEyp3;
+        "fabric-1.21.7" = _WJrMEyp3;
+        "fabric-1.21.10" = _WJrMEyp3;
+        "fabric-1.21.11" = _WJrMEyp3;
+        "fabric-1.21.9" = _WJrMEyp3;
+        "fabric-26.1" = _WJrMEyp3;
+        "fabric-26.1.1" = _WJrMEyp3;
+        "fabric-26.1.2" = _WJrMEyp3;
+        "fabric-26.4" = _WJrMEyp3;
+        "fabric-26.3" = _WJrMEyp3;
+        "fabric-26.2" = _WJrMEyp3;
+        "fabric-1.21.5" = _WJrMEyp3;
+        "fabric-1.21.4" = _WJrMEyp3;
+        "fabric-1.21.3" = _WJrMEyp3;
+        "fabric-1.21.2" = _WJrMEyp3;
+        "fabric-1.21.1" = _WJrMEyp3;
+        "fabric-1.21" = _WJrMEyp3;
         "pkg-1.0.0" = _d0rDbfl3;
         "pkg-1.0.1" = _wGD6YEZz;
         "pkg-1.0.2" = _ak1Hthdr;
@@ -106,7 +121,8 @@ let
         "pkg-1.0.8" = _TtYVyfGs;
         "pkg-1.0.9" = _N53mIM6s;
         "pkg-1.1.0" = _FjbyqpGZ;
-        "default" = _FjbyqpGZ;
+        "pkg-2.0.0" = _WJrMEyp3;
+        "default" = _WJrMEyp3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oneauras-cps-counter";

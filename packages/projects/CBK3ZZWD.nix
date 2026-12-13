@@ -601,6 +601,21 @@ let
             "file" = "nosigngui-fabric-4.2.0+26.3.jar";
             "hash" = "sha512-yzDS1r60UmngvFjY54zGvRsjSJIGqoQ+j60J8q9RzXAo38UuXLRfWS7i0hWmhJ2lV5LMTP2MGon+/HZbRuHAjw==";
         };
+        _XZdmWYB1 = {
+            "id" = "XZdmWYB1";
+            "file" = "nosigngui-forge-4.3.0+26.4.jar";
+            "hash" = "sha512-jcLjcYuUozWp+otvSK6zqfiv6FA0Jz259sSNa5hTMNdD1JOLJ6LMK5EK035bt0nZIivxz/ZNG7BGX3w8CzYF2g==";
+        };
+        _PCc8FODf = {
+            "id" = "PCc8FODf";
+            "file" = "nosigngui-fabric-4.3.0+26.4.jar";
+            "hash" = "sha512-7lqylWu0mX+O9uuMSzE/cWlJn6E2fvBQCFx5sNVUYT3n6gXPLX3V7VLCme4hNL9U4Fl06g6Lh6RZz2a5nxyHWQ==";
+        };
+        _QyzQWfvN = {
+            "id" = "QyzQWfvN";
+            "file" = "nosigngui-neoforge-4.3.0+26.4.jar";
+            "hash" = "sha512-lW/NcMPhVuL1MPlvBvbPU2AnM2A+vYsvxTfDq9ASbqzv2dxFR/OIbY8XOzWwVSHo31MlQtfjqKCJo2BlFoRsdA==";
+        };
     in {
         "nzfxgAFg" = _nzfxgAFg;
         "xaNK55qR" = _xaNK55qR;
@@ -722,6 +737,9 @@ let
         "2QktNtdx" = _2QktNtdx;
         "DdDciACI" = _DdDciACI;
         "yz4kITyf" = _yz4kITyf;
+        "XZdmWYB1" = _XZdmWYB1;
+        "PCc8FODf" = _PCc8FODf;
+        "QyzQWfvN" = _QyzQWfvN;
         "fabric-1.21.4" = _mkQGVM4h;
         "fabric-1.21.5" = _5rNcbNxL;
         "fabric-1.21.6" = _JyDc9gqA;
@@ -747,6 +765,7 @@ let
         "fabric-1.21.3" = _Ie1K0Jrq;
         "fabric-1.16.5" = _h63IUaLY;
         "fabric-26.3" = _yz4kITyf;
+        "fabric-26.4" = _PCc8FODf;
         "neoforge-1.21.4" = _oDkDPzxu;
         "neoforge-1.21.5" = _ZiyPWwNd;
         "neoforge-1.21.6" = _HyAPuDwG;
@@ -770,6 +789,7 @@ let
         "neoforge-1.21.2" = _TBvkc0R7;
         "neoforge-1.21.3" = _TBvkc0R7;
         "neoforge-26.3" = _DdDciACI;
+        "neoforge-26.4" = _QyzQWfvN;
         "quilt-1.21.4" = _Oxa3zsxt;
         "quilt-1.21.5" = _Oxa3zsxt;
         "quilt-1.21.6" = _Oxa3zsxt;
@@ -805,6 +825,7 @@ let
         "forge-26.1.2" = _RABwNV2A;
         "forge-26.2" = _ioOoLvHR;
         "forge-1.16.5" = _4Qk4OBZn;
+        "forge-26.4" = _XZdmWYB1;
         "pkg-0.1.0" = _nzfxgAFg;
         "pkg-1.0.0" = _i2ebBQ4G;
         "pkg-1.1.0" = _AZoWX6HQ;
@@ -910,7 +931,10 @@ let
         "pkg-4.2.0+26.2-neoforge" = _2QktNtdx;
         "pkg-4.2.0+26.3-neoforge" = _DdDciACI;
         "pkg-4.2.0+26.3-fabric" = _yz4kITyf;
-        "default" = _yz4kITyf;
+        "pkg-4.3.0+26.4-forge" = _XZdmWYB1;
+        "pkg-4.3.0+26.4-fabric" = _PCc8FODf;
+        "pkg-4.3.0+26.4-neoforge" = _QyzQWfvN;
+        "default" = _QyzQWfvN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "disablesigngui";

@@ -171,6 +171,11 @@ let
             "file" = "enchantment_lore-1.10.1+MC26.2-26.3.x.jar";
             "hash" = "sha512-UWqZ6ykufE5575frpqfrfZ4CYl/sLHXq7tXQ1rV/hqQmSDQUtPhGZ5vrq3ePymL+NYJBSpKusYNmVEkqaleVXA==";
         };
+        _BavgQLLn = {
+            "id" = "BavgQLLn";
+            "file" = "enchantment_lore-1.10.2+MC26.2-26.4.x.jar";
+            "hash" = "sha512-gEzW5xuKdYq7DFqBPTFbPMUIF/gneb6WfZnbm/I5uqpIEvQzslVG+p3rJV1NlcO6dBiuS+CighwevWm/SHEs9w==";
+        };
     in {
         "5Iw4sASQ" = _5Iw4sASQ;
         "lHQsmm3J" = _lHQsmm3J;
@@ -206,6 +211,7 @@ let
         "5NuFyqt0" = _5NuFyqt0;
         "13l2LckV" = _13l2LckV;
         "oG4kzUhm" = _oG4kzUhm;
+        "BavgQLLn" = _BavgQLLn;
         "fabric-1.17.1" = _lHQsmm3J;
         "fabric-1.18" = _55JGP4u4;
         "fabric-1.18.1" = _55JGP4u4;
@@ -237,8 +243,9 @@ let
         "fabric-26.1" = _5NuFyqt0;
         "fabric-26.1.1" = _5NuFyqt0;
         "fabric-26.1.2" = _5NuFyqt0;
-        "fabric-26.2" = _oG4kzUhm;
-        "fabric-26.3" = _oG4kzUhm;
+        "fabric-26.2" = _BavgQLLn;
+        "fabric-26.3" = _BavgQLLn;
+        "fabric-26.4" = _BavgQLLn;
         "quilt-1.19.1" = _7uXZ14c0;
         "quilt-1.19.2" = _7uXZ14c0;
         "quilt-1.19.3" = _NgFYK2KR;
@@ -265,8 +272,9 @@ let
         "quilt-26.1" = _5NuFyqt0;
         "quilt-26.1.1" = _5NuFyqt0;
         "quilt-26.1.2" = _5NuFyqt0;
-        "quilt-26.2" = _oG4kzUhm;
-        "quilt-26.3" = _oG4kzUhm;
+        "quilt-26.2" = _BavgQLLn;
+        "quilt-26.3" = _BavgQLLn;
+        "quilt-26.4" = _BavgQLLn;
         "pkg-1.2+MC1.17.1" = _5Iw4sASQ;
         "pkg-1.2.1+MC1.17.1" = _lHQsmm3J;
         "pkg-1.2.2+MC1.18" = _EALVmrcY;
@@ -301,7 +309,8 @@ let
         "pkg-1.9.0+MC26.1-26.1.x" = _5NuFyqt0;
         "pkg-1.10.0+MC26.2.x" = _13l2LckV;
         "pkg-1.10.1+MC26.2-26.3.x" = _oG4kzUhm;
-        "default" = _oG4kzUhm;
+        "pkg-1.10.2+MC26.2-26.4.x" = _BavgQLLn;
+        "default" = _BavgQLLn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-lore";

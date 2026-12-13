@@ -81,6 +81,11 @@ let
             "file" = "jline4mcdsrv-0.9.0.jar";
             "hash" = "sha512-tr4xeQjoh2zfdQsMh7XgVHMGKnQDLa4WZx7Wuo4Ux4SX0r4x5LDr6n9kHH3SgCigGpg8CWvwVokRGXyAPC+GAQ==";
         };
+        _HYOTA16E = {
+            "id" = "HYOTA16E";
+            "file" = "jline4mcdsrv-0.9.1.jar";
+            "hash" = "sha512-6YVj7HS5SAtUzAD5ao4Rj0TySQybJc8j724Q58cxvezIu+m2qtij//T2NUx31+ioJIDUqpI7mSDbpkZAbkumSw==";
+        };
     in {
         "YGVgE1NO" = _YGVgE1NO;
         "vCl2UKjv" = _vCl2UKjv;
@@ -98,6 +103,7 @@ let
         "7C7WUGFH" = _7C7WUGFH;
         "RBytRZYv" = _RBytRZYv;
         "WAbN8Hd7" = _WAbN8Hd7;
+        "HYOTA16E" = _HYOTA16E;
         "fabric-1.16.5" = _fj6vEpkO;
         "fabric-1.17" = _fj6vEpkO;
         "fabric-1.17.1" = _fj6vEpkO;
@@ -139,7 +145,7 @@ let
         "fabric-26.1.2" = _RBytRZYv;
         "fabric-26.2" = _RBytRZYv;
         "fabric-26.3" = _RBytRZYv;
-        "fabric-26.4" = _WAbN8Hd7;
+        "fabric-26.4" = _HYOTA16E;
         "pkg-0.1.1" = _YGVgE1NO;
         "pkg-0.4.2" = _vCl2UKjv;
         "pkg-0.4.3+1.16.5" = _LdTlK3kd;
@@ -156,7 +162,8 @@ let
         "pkg-0.8.0" = _7C7WUGFH;
         "pkg-0.8.1" = _RBytRZYv;
         "pkg-0.9.0" = _WAbN8Hd7;
-        "default" = _WAbN8Hd7;
+        "pkg-0.9.1" = _HYOTA16E;
+        "default" = _HYOTA16E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jline4mcdsrv";

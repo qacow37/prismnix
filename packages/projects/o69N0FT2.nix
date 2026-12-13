@@ -301,6 +301,11 @@ let
             "file" = "fabric-essentials+26.4-1.4.11.jar";
             "hash" = "sha512-t4akdHtpV9XzVjxFw3XY3OUdpbJk3moRcH3r1V0XxQW4os5qrxmLHmTxQp8rF4pkU4OQB0BXWnHrhprwxLXsMg==";
         };
+        _6rpHtpm0 = {
+            "id" = "6rpHtpm0";
+            "file" = "fabric-essentials+26.4-1.4.12.jar";
+            "hash" = "sha512-MbdjrMv+V7X0BwVS/FzS35mmJyO731TgRf8N8wVwaG7igAoqQD/pY7Kg94eM3pIx3HgIJDUP4fT7VwmVbaiaVw==";
+        };
     in {
         "tZLWvTuX" = _tZLWvTuX;
         "y4NOWEDX" = _y4NOWEDX;
@@ -362,6 +367,7 @@ let
         "qZebXUZm" = _qZebXUZm;
         "YYpq01xk" = _YYpq01xk;
         "irbDnBp6" = _irbDnBp6;
+        "6rpHtpm0" = _6rpHtpm0;
         "fabric-1.21" = _KVW2AIIf;
         "fabric-1.21.1" = _KVW2AIIf;
         "fabric-1.21.2-rc2" = _VUp9aVl4;
@@ -384,7 +390,7 @@ let
         "fabric-26.1.2" = _dRQhbixA;
         "fabric-26.2" = _qZebXUZm;
         "fabric-26.3" = _YYpq01xk;
-        "fabric-26.4" = _irbDnBp6;
+        "fabric-26.4" = _6rpHtpm0;
         "quilt-1.21" = _KVW2AIIf;
         "quilt-1.21.1" = _KVW2AIIf;
         "quilt-1.21.2-rc2" = _VUp9aVl4;
@@ -407,7 +413,7 @@ let
         "quilt-26.1.2" = _dRQhbixA;
         "quilt-26.2" = _qZebXUZm;
         "quilt-26.3" = _YYpq01xk;
-        "quilt-26.4" = _irbDnBp6;
+        "quilt-26.4" = _6rpHtpm0;
         "pkg-1.2.0+1.21.1" = _tZLWvTuX;
         "pkg-1.2.1+1.21.1" = _y4NOWEDX;
         "pkg-1.2.1+1.21.2-rc2" = _VUp9aVl4;
@@ -468,7 +474,8 @@ let
         "pkg-1.4.11+26.2" = _qZebXUZm;
         "pkg-1.4.11+26.3" = _YYpq01xk;
         "pkg-1.4.11+26.4" = _irbDnBp6;
-        "default" = _irbDnBp6;
+        "pkg-1.4.12" = _6rpHtpm0;
+        "default" = _6rpHtpm0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "melius-essentials";

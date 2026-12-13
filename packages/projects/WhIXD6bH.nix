@@ -96,6 +96,36 @@ let
             "file" = "HeavenBlock-1.21.1.0.2-neoforge-modrinth.jar";
             "hash" = "sha512-p6HrGKDWwXewMd8UwD7ZIwRyJVQopUWdifixCPRv3qnmW3BrwFCkRpRY6/dD2iIUxE3ooVVHBIg+8mOC4GH5JA==";
         };
+        _nJgaQaOQ = {
+            "id" = "nJgaQaOQ";
+            "file" = "heaven_block-1.16.5.0.2-forge-modrinth.jar";
+            "hash" = "sha512-MAZMppQlyZ3mNnw3ySoqGwGvM+BCuPB/kDNOhLxz3E11po7ZjJyk3fd9horhsyF36jIYMG9MW2Ew+Pc5rytI6g==";
+        };
+        _bFJa7L9Q = {
+            "id" = "bFJa7L9Q";
+            "file" = "heaven_block-1.18.2.0.1-forge-modrinth.jar";
+            "hash" = "sha512-qh+y96EciUcGWnjCM1eoWFxrnMYa+/kjUGBzKE6WHK0mmC56inNLQAdVHckoTcuocKtdptIcJqVNl6lkMxyJlA==";
+        };
+        _NFEhgCyy = {
+            "id" = "NFEhgCyy";
+            "file" = "heaven_block-1.19.2.0.1-forge-modrinth.jar";
+            "hash" = "sha512-tiLiURqLSW8divOgy3ioeYLeIjoOTR4xeRi6Jc+uQqvKcY7OJrOG5+mu1LAStNx7mO5Q9+d/lp9XEOrpSLvnXg==";
+        };
+        _RjWeKqgx = {
+            "id" = "RjWeKqgx";
+            "file" = "heaven_block-1.20.1.0.10-forge-modrinth.jar";
+            "hash" = "sha512-6XR4uMCoKRYpom/M1uzTVjgx+of9sGUXY4QYoO/7Gm9FfiSsqQ45s+x4wn3n7pva1vGgYwQj3wbu95GRz5RIRg==";
+        };
+        _wFBi1ieB = {
+            "id" = "wFBi1ieB";
+            "file" = "heaven_block-1.21.1.0.3-forge-modrinth.jar";
+            "hash" = "sha512-AUk43jNgX6K1oJf+9Lrsc8vI6Bd2ZEiWfWbisWIFI74utmCpGM44gUHVngCeo32Eb0IpfNz7zAm8OJcf88fNtA==";
+        };
+        _WLlP6J5A = {
+            "id" = "WLlP6J5A";
+            "file" = "heaven_block-1.21.1.0.3-neoforge-modrinth.jar";
+            "hash" = "sha512-YgkaSuMHoOUIJRTl0/HBNTNcudQKfL+SMSegbWVsVBM562e62AKZQidjVVN8O4HtsEf4BFufESJSA5aF2p1qsg==";
+        };
     in {
         "ofkOiCS1" = _ofkOiCS1;
         "k7Gpyzrz" = _k7Gpyzrz;
@@ -116,13 +146,19 @@ let
         "lGOWL5kX" = _lGOWL5kX;
         "2oPbGu5E" = _2oPbGu5E;
         "KJexQ5te" = _KJexQ5te;
+        "nJgaQaOQ" = _nJgaQaOQ;
+        "bFJa7L9Q" = _bFJa7L9Q;
+        "NFEhgCyy" = _NFEhgCyy;
+        "RjWeKqgx" = _RjWeKqgx;
+        "wFBi1ieB" = _wFBi1ieB;
+        "WLlP6J5A" = _WLlP6J5A;
         "forge-1.12.2" = _HL09HeCy;
-        "forge-1.16.5" = _sKKM8KUj;
-        "forge-1.20.1" = _lGOWL5kX;
-        "forge-1.21.1" = _2oPbGu5E;
-        "forge-1.18.2" = _5QIq17OU;
-        "forge-1.19.2" = _TcsqTutO;
-        "neoforge-1.21.1" = _KJexQ5te;
+        "forge-1.16.5" = _nJgaQaOQ;
+        "forge-1.20.1" = _RjWeKqgx;
+        "forge-1.21.1" = _wFBi1ieB;
+        "forge-1.18.2" = _bFJa7L9Q;
+        "forge-1.19.2" = _NFEhgCyy;
+        "neoforge-1.21.1" = _WLlP6J5A;
         "pkg-v1.0.4-mc1.12.2" = _ofkOiCS1;
         "pkg-v2.0.0-mc1.16.5" = _k7Gpyzrz;
         "pkg-v3.0.7-mc1.20.1" = _AjFkxCYf;
@@ -141,7 +177,12 @@ let
         "pkg-1.19.2.0.0" = _TcsqTutO;
         "pkg-1.20.1.0.9" = _lGOWL5kX;
         "pkg-1.21.1.0.2" = _KJexQ5te;
-        "default" = _KJexQ5te;
+        "pkg-1.16.5.0.2" = _nJgaQaOQ;
+        "pkg-1.18.2.0.1" = _bFJa7L9Q;
+        "pkg-1.19.2.0.1" = _NFEhgCyy;
+        "pkg-1.20.1.0.10" = _RjWeKqgx;
+        "pkg-1.21.1.0.3" = _WLlP6J5A;
+        "default" = _WLlP6J5A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "block-o-heaven";

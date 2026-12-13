@@ -531,6 +531,16 @@ let
             "file" = "justzoom_neoforge_3.1.0_MC_26.3.jar";
             "hash" = "sha512-AXSx+nGzP9BZyfLHBbUXxkYMSQJFLA3UBl9xINnnBjF5G5FXtDH/qoSy/lc6XsDW5h3+OWmmGTocCm8b9vPYdQ==";
         };
+        _LQwen398 = {
+            "id" = "LQwen398";
+            "file" = "justzoom_fabric_3.1.1_MC_26.4.jar";
+            "hash" = "sha512-AXjdsJpYiaSa6lAH8UPwyXzoUwjT5JsRcHqBYAhNNcxi/FYvDUUFfVxBfzYD3bbI3rFe1ZTk579aE1WuI2Hicg==";
+        };
+        _ihrsbfc4 = {
+            "id" = "ihrsbfc4";
+            "file" = "justzoom_neoforge_3.1.1_MC_26.4.jar";
+            "hash" = "sha512-NxYnCnrq8vgCrSCHD/GLKwWrj2XAbx7Bs+NjC1Bbqn6mgFLe3pYfaQoxnynVhwgkAuKyuKpzRVdsC5GFLUeUZw==";
+        };
     in {
         "81bqvjrS" = _81bqvjrS;
         "nYoZGwmu" = _nYoZGwmu;
@@ -638,6 +648,8 @@ let
         "PhDw3wsh" = _PhDw3wsh;
         "hFDWy5IX" = _hFDWy5IX;
         "gUfwPqHv" = _gUfwPqHv;
+        "LQwen398" = _LQwen398;
+        "ihrsbfc4" = _ihrsbfc4;
         "forge-1.16.2" = _81bqvjrS;
         "forge-1.16.3" = _81bqvjrS;
         "forge-1.16.4" = _81bqvjrS;
@@ -679,6 +691,7 @@ let
         "fabric-26.1.2" = _cRiAM5fs;
         "fabric-26.2" = _ZP0nhAEu;
         "fabric-26.3" = _hFDWy5IX;
+        "fabric-26.4" = _LQwen398;
         "neoforge-1.20.4" = _liVit4JB;
         "neoforge-1.20.6" = _jR7JwHkd;
         "neoforge-1.21" = _L0TEgHcN;
@@ -694,6 +707,7 @@ let
         "neoforge-26.1.2" = _sOwgbHUs;
         "neoforge-26.2" = _PhDw3wsh;
         "neoforge-26.3" = _gUfwPqHv;
+        "neoforge-26.4" = _ihrsbfc4;
         "pkg-1.0.1-1.16.2-1.16.5-forge" = _81bqvjrS;
         "pkg-1.0.1-1.18-1.18.2-forge" = _nYoZGwmu;
         "pkg-1.0.1-1-1.19-1.19.3-forge" = _G2VLRt4r;
@@ -800,7 +814,9 @@ let
         "pkg-3.1.0-26.2-neoforge" = _PhDw3wsh;
         "pkg-3.1.0-26.3-fabric" = _hFDWy5IX;
         "pkg-3.1.0-26.3-neoforge" = _gUfwPqHv;
-        "default" = _gUfwPqHv;
+        "pkg-3.1.1-26.4-fabric" = _LQwen398;
+        "pkg-3.1.1-26.4-neoforge" = _ihrsbfc4;
+        "default" = _ihrsbfc4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-zoom";

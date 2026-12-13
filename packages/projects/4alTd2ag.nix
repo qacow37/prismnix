@@ -211,6 +211,66 @@ let
             "file" = "ConsumableOptimizer-2.2.3+26.3.jar";
             "hash" = "sha512-bS7Tc6ANgYFqdSK/qFDlBcmqdTQkhVph2R4gWC9My0y0RPkkn/tLCjlzpvxIdpFDtKG8A/PWmq5XCT473mHagg==";
         };
+        _2L3CjJSl = {
+            "id" = "2L3CjJSl";
+            "file" = "ConsumableOptimizer-2.2.4+1.21-1.21.1.jar";
+            "hash" = "sha512-U2WDRxYioFi5EZ66Phl8VrURMFhjHictLjDpjMf5NtC3Pcoo4GgBDE7tIgsGY8CAFc3+5aoszvQW/ox1IsOKtg==";
+        };
+        _cDKcnqLD = {
+            "id" = "cDKcnqLD";
+            "file" = "ConsumableOptimizer-2.2.4+1.21.2-1.21.3.jar";
+            "hash" = "sha512-HkcpAZPlHawWSpizIKM+NHlEWKvvZGoJcuZYO9WlURDTh4EvbvGzsYvl0ZNIppFio6I7cyrEMX2Ckc5BWIYzMg==";
+        };
+        _YTxlYWMH = {
+            "id" = "YTxlYWMH";
+            "file" = "ConsumableOptimizer-2.2.4+1.21.4.jar";
+            "hash" = "sha512-qpwAsg68M7jUsxkhi49lp0C4VmgundUW9shfBmhDSGD96AQjKVJ+G7hAAoc6VxvG1TndMT/YevkgBLlZKstHww==";
+        };
+        _CpTfzHkp = {
+            "id" = "CpTfzHkp";
+            "file" = "ConsumableOptimizer-2.2.4+1.21.5.jar";
+            "hash" = "sha512-DRlQ4S/1jjE62ANFWx8n9UbN5lMRXq5FHD1I+pgyxcUs3EIhPH4lEuFhyW+R+ahOKZ7i6/l/yP6MW7R2Bxg2WQ==";
+        };
+        _9u2kgxUf = {
+            "id" = "9u2kgxUf";
+            "file" = "ConsumableOptimizer-2.2.4+1.21.6.jar";
+            "hash" = "sha512-V7kOTvdL02R4QVlKkY5Ny4QpbIK8F3xXGTJ6hSW1n96CzNT98QURt1zPvtg3R6LAmhn9bYpc5+GAN9AHfbvu8g==";
+        };
+        _qAWiPGMG = {
+            "id" = "qAWiPGMG";
+            "file" = "ConsumableOptimizer-2.2.4+1.21.7-1.21.8.jar";
+            "hash" = "sha512-EdX6R3sow+++fl4163CubiiQ0XaSrEcdFcxsbXdQsgyW2CMO6LF3X+vaImt/iCfJ8m9SxdV/ifncELpelbPmFQ==";
+        };
+        _yqGRsv2J = {
+            "id" = "yqGRsv2J";
+            "file" = "ConsumableOptimizer-2.2.4+1.21.9-1.21.10.jar";
+            "hash" = "sha512-e5xb9JVT8CoEBh6MrpyPTuQYVpciI9YMTfqfvp/7rd3o337nE/4+oNnfRgsD2LJUU62+QM3y0e5ZIqQsBmB3uQ==";
+        };
+        _enCy1rFC = {
+            "id" = "enCy1rFC";
+            "file" = "ConsumableOptimizer-2.2.4+1.21.11.jar";
+            "hash" = "sha512-eLmYlEKejMtD4pu7TKU95XjNjmvtL4pbExV0/K4wJAHPwItcjqUou1fka7X631Z0xoYVfmkXTvDTXNldAv8p1Q==";
+        };
+        _g3PK1xPQ = {
+            "id" = "g3PK1xPQ";
+            "file" = "ConsumableOptimizer-2.2.4+26.1-26.1.2.jar";
+            "hash" = "sha512-hJLK7Nzqtee4PgVfPJKL+Gq4lB3DWScxIzCUFXPvNRZOG68VEH9fEtctR0TL5J5oWy0v5g1YeqFN7EGZSX4+eQ==";
+        };
+        _xF9xgCgg = {
+            "id" = "xF9xgCgg";
+            "file" = "ConsumableOptimizer-2.2.4+26.2.jar";
+            "hash" = "sha512-z/W9UT0mE7fqsrfSCaRwcO54gHr4kSP3v/Yo4oCzB7MZC/kVETqDJBkLXQtNtByiK37vqxcvVw1PX7gsZ3rQYA==";
+        };
+        _MeUs0PQu = {
+            "id" = "MeUs0PQu";
+            "file" = "ConsumableOptimizer-2.2.4+26.3.jar";
+            "hash" = "sha512-4NZD/BaAd2xAOAORTL0YzM08RUyaH9xMlCjgwT2M4XkWMmuRbKGPdff5pa/4ESFCEuV5J0rVc5aoRTZ+k2cCKQ==";
+        };
+        _GR3NLfBs = {
+            "id" = "GR3NLfBs";
+            "file" = "ConsumableOptimizer-2.2.4+26.4.jar";
+            "hash" = "sha512-7UG6CZBbbetN8xjVocaVJ/tQv2F9CbCN14JsarC2XxCZZ5qM3g6DtDcAgS++4U7XBgwzMAdCbbZ5Jr5SdQkD4Q==";
+        };
     in {
         "qexfxHrG" = _qexfxHrG;
         "P5hKHPLf" = _P5hKHPLf;
@@ -254,25 +314,38 @@ let
         "dRveQ4k1" = _dRveQ4k1;
         "zonEBaFl" = _zonEBaFl;
         "dSuycjDS" = _dSuycjDS;
-        "fabric-1.21" = _pkZsST4K;
-        "fabric-1.21.1" = _pkZsST4K;
-        "fabric-1.21.2" = _tiKUByiq;
-        "fabric-1.21.3" = _tiKUByiq;
-        "fabric-1.21.4" = _HSSLvrQp;
-        "fabric-1.21.5" = _rjZWfhIz;
-        "fabric-1.21.6" = _jflwpp3Y;
+        "2L3CjJSl" = _2L3CjJSl;
+        "cDKcnqLD" = _cDKcnqLD;
+        "YTxlYWMH" = _YTxlYWMH;
+        "CpTfzHkp" = _CpTfzHkp;
+        "9u2kgxUf" = _9u2kgxUf;
+        "qAWiPGMG" = _qAWiPGMG;
+        "yqGRsv2J" = _yqGRsv2J;
+        "enCy1rFC" = _enCy1rFC;
+        "g3PK1xPQ" = _g3PK1xPQ;
+        "xF9xgCgg" = _xF9xgCgg;
+        "MeUs0PQu" = _MeUs0PQu;
+        "GR3NLfBs" = _GR3NLfBs;
+        "fabric-1.21" = _2L3CjJSl;
+        "fabric-1.21.1" = _2L3CjJSl;
+        "fabric-1.21.2" = _cDKcnqLD;
+        "fabric-1.21.3" = _cDKcnqLD;
+        "fabric-1.21.4" = _YTxlYWMH;
+        "fabric-1.21.5" = _CpTfzHkp;
+        "fabric-1.21.6" = _9u2kgxUf;
         "fabric-1.20.5" = _siSwWK9N;
         "fabric-1.20.6" = _JOfOloNE;
-        "fabric-1.21.7" = _i5HCKlAZ;
-        "fabric-1.21.8" = _i5HCKlAZ;
-        "fabric-1.21.9" = _e81HXk7X;
-        "fabric-1.21.10" = _e81HXk7X;
-        "fabric-1.21.11" = _s4aabXG6;
-        "fabric-26.1" = _dRveQ4k1;
-        "fabric-26.1.1" = _dRveQ4k1;
-        "fabric-26.1.2" = _dRveQ4k1;
-        "fabric-26.2" = _zonEBaFl;
-        "fabric-26.3" = _dSuycjDS;
+        "fabric-1.21.7" = _qAWiPGMG;
+        "fabric-1.21.8" = _qAWiPGMG;
+        "fabric-1.21.9" = _yqGRsv2J;
+        "fabric-1.21.10" = _yqGRsv2J;
+        "fabric-1.21.11" = _enCy1rFC;
+        "fabric-26.1" = _g3PK1xPQ;
+        "fabric-26.1.1" = _g3PK1xPQ;
+        "fabric-26.1.2" = _g3PK1xPQ;
+        "fabric-26.2" = _xF9xgCgg;
+        "fabric-26.3" = _MeUs0PQu;
+        "fabric-26.4" = _GR3NLfBs;
         "pkg-1.0.0" = _DQLds5sY;
         "pkg-1.1.0" = _zNcui7LU;
         "pkg-2.0.0-1.21.5" = _EqstjKPR;
@@ -299,7 +372,19 @@ let
         "pkg-2.2.3+26.1-26.1.2" = _dRveQ4k1;
         "pkg-2.2.3+26.2" = _zonEBaFl;
         "pkg-2.2.3+26.3" = _dSuycjDS;
-        "default" = _dSuycjDS;
+        "pkg-2.2.4+1.21-1.21.1" = _2L3CjJSl;
+        "pkg-2.2.4+1.21.2-1.21.3" = _cDKcnqLD;
+        "pkg-2.2.4+1.21.4" = _YTxlYWMH;
+        "pkg-2.2.4+1.21.5" = _CpTfzHkp;
+        "pkg-2.2.4+1.21.6" = _9u2kgxUf;
+        "pkg-2.2.4+1.21.7-1.21.8" = _qAWiPGMG;
+        "pkg-2.2.4+1.21.9-1.21.10" = _yqGRsv2J;
+        "pkg-2.2.4+1.21.11" = _enCy1rFC;
+        "pkg-2.2.4+26.1-26.1.2" = _g3PK1xPQ;
+        "pkg-2.2.4+26.2" = _xF9xgCgg;
+        "pkg-2.2.4+26.3" = _MeUs0PQu;
+        "pkg-2.2.4+26.4" = _GR3NLfBs;
+        "default" = _GR3NLfBs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "consumableoptimizer";

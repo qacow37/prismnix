@@ -26,19 +26,33 @@ let
             "file" = "seamoths-1.5.6-forge-1.20.1.jar";
             "hash" = "sha512-4MB6/IkPIRiYymkFoHJSasXZzFsQrbFij/Nz/z3h8XWOwChadAAL2FFKcDAm67m2DkKtdJZ+KwV/v44+ZZ5nuw==";
         };
+        _x8s1fov8 = {
+            "id" = "x8s1fov8";
+            "file" = "seamoths-1.6-forge-1.20.1.jar";
+            "hash" = "sha512-1D6GqUe/qXd1nj9g1fa2TggUipjwMf23a12iYymVUkDHWLPhMDCBfhBhnKhDqfWOYm7mEISPZE8A5lmEXufD9g==";
+        };
+        _xFptoMkY = {
+            "id" = "xFptoMkY";
+            "file" = "seamoths-1.6.1-forge-1.20.1.jar";
+            "hash" = "sha512-74o3w8mtG73Fb+eBXMGPfYZoopIWrSzlZqRxmQKz5/pIubMBcAN9Epze0xE5lrOhHULAGoWWJw9M1VzpAJXTNg==";
+        };
     in {
         "DZNIPvbh" = _DZNIPvbh;
         "QrsPYEC7" = _QrsPYEC7;
         "fZH2lLnR" = _fZH2lLnR;
         "EPQqRnj7" = _EPQqRnj7;
         "LqtuioWR" = _LqtuioWR;
-        "forge-1.20.1" = _LqtuioWR;
+        "x8s1fov8" = _x8s1fov8;
+        "xFptoMkY" = _xFptoMkY;
+        "forge-1.20.1" = _xFptoMkY;
         "pkg-1.0.0" = _DZNIPvbh;
         "pkg-1.5" = _QrsPYEC7;
         "pkg-1.5.4" = _fZH2lLnR;
         "pkg-1.5.5" = _EPQqRnj7;
         "pkg-1.5.6" = _LqtuioWR;
-        "default" = _LqtuioWR;
+        "pkg-1.6" = _x8s1fov8;
+        "pkg-1.6.1" = _xFptoMkY;
+        "default" = _xFptoMkY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seamoths";

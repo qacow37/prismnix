@@ -21,22 +21,30 @@ let
             "file" = "auto-trade-1.0.0+26.3.jar";
             "hash" = "sha512-agO5/ymcB1nkavpIrYiVv+fMiLujHqbZ+kx+9TtReZUbR2JGjxWM80s78Fc+563ejPvSvwgOK4uYvSBEqI5YGQ==";
         };
+        _PsJrxMVk = {
+            "id" = "PsJrxMVk";
+            "file" = "auto-trade-1.0.0+26.4.jar";
+            "hash" = "sha512-NHSn+2y4IWcdvE1LYY1OaN3fw9qK37NMglAXZxpHzoXZpCqcyCU7PD5ZWiHReXdN7BbVP9orFCRLPA/Tscc6xA==";
+        };
     in {
         "MpaBpDEJ" = _MpaBpDEJ;
         "8mXTt6Uf" = _8mXTt6Uf;
         "JjObs0XM" = _JjObs0XM;
         "S9Xts87e" = _S9Xts87e;
+        "PsJrxMVk" = _PsJrxMVk;
         "fabric-26.1" = _MpaBpDEJ;
         "fabric-26.1.1" = _MpaBpDEJ;
         "fabric-26.1.2" = _MpaBpDEJ;
         "fabric-26.2" = _8mXTt6Uf;
         "fabric-1.21.11" = _JjObs0XM;
         "fabric-26.3" = _S9Xts87e;
+        "fabric-26.4" = _PsJrxMVk;
         "pkg-1.0.0+26.1.2" = _MpaBpDEJ;
         "pkg-1.0.0+26.2" = _8mXTt6Uf;
         "pkg-1.0.0+1.21.11" = _JjObs0XM;
         "pkg-1.0.0+26.3" = _S9Xts87e;
-        "default" = _S9Xts87e;
+        "pkg-1.0.0+26.4" = _PsJrxMVk;
+        "default" = _PsJrxMVk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-trade";

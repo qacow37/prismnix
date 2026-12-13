@@ -171,6 +171,11 @@ let
             "file" = "Raided-26.3-0.1.8.jar";
             "hash" = "sha512-w50ZUKEB/pTX65wsrX7G9itF32HMvtQK73MJ4k6LKRM5bZQvr0DvAdrpGpEeEtAGC5WqvKSL6nR3MlEQfW/6Ig==";
         };
+        _NWOe5xJU = {
+            "id" = "NWOe5xJU";
+            "file" = "Raided-26.4-0.1.9.jar";
+            "hash" = "sha512-Z3uk94E3xvraId26SwiwAuhdKQr0iMo0Q5ngBoEIKQP7+/6qMrYWmXXOPIM/Uc+fwzxvoNPzLbFBrtyIVtYIJA==";
+        };
     in {
         "7T6JGifj" = _7T6JGifj;
         "CFq0VEVp" = _CFq0VEVp;
@@ -206,6 +211,7 @@ let
         "hhkkJwOZ" = _hhkkJwOZ;
         "7OrLVUgl" = _7OrLVUgl;
         "fIg0CXdq" = _fIg0CXdq;
+        "NWOe5xJU" = _NWOe5xJU;
         "forge-1.18.2" = _5QTzZKdx;
         "forge-1.19.1" = _MkJPLHnk;
         "forge-1.19.2" = _2GmHzIWi;
@@ -224,6 +230,7 @@ let
         "neoforge-26.1.2" = _rSJE3uOK;
         "neoforge-26.2" = _hhkkJwOZ;
         "neoforge-26.3" = _fIg0CXdq;
+        "neoforge-26.4" = _NWOe5xJU;
         "pkg-0.1.2" = _lRXGj8wP;
         "pkg-0.1.1" = _CFq0VEVp;
         "pkg-0.1.3" = _YGUIvNp3;
@@ -235,7 +242,8 @@ let
         "pkg-0.1.6" = _OjVZLgAZ;
         "pkg-0.1.7" = _7OrLVUgl;
         "pkg-0.1.8" = _fIg0CXdq;
-        "default" = _fIg0CXdq;
+        "pkg-0.1.9" = _NWOe5xJU;
+        "default" = _NWOe5xJU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "raided";

@@ -516,6 +516,16 @@ let
             "file" = "konkrete_neoforge_1.11.1_MC_26.3.jar";
             "hash" = "sha512-Bn6E9E9I2hdz4IhbdtGzXv66CempZCtvQ+TPqyQbGmOtv3hehm5J7he96oUClDIP+av7dFEdvTk0mtE2dhvGcw==";
         };
+        _2KT0NPL6 = {
+            "id" = "2KT0NPL6";
+            "file" = "konkrete_fabric_1.11.2_MC_26.4.jar";
+            "hash" = "sha512-xVda69wln8uyu32FZlUny7zm49YrIkm99K3suSkLomVsqXi+hTZIg7FZ+nimRuIiJ3Ar8MR7aMt5s79ev5dqUw==";
+        };
+        _dv21XPjD = {
+            "id" = "dv21XPjD";
+            "file" = "konkrete_neoforge_1.11.2_MC_26.4.jar";
+            "hash" = "sha512-yBywZwSW3xIiFV9RJ2SQ+PwHacGgd/No7Y4gS3ztxRDX4vmp/mAVCl4h16sS8qZMSv8cDM3rIBMn8ShKqzP80A==";
+        };
     in {
         "oxR0vH4b" = _oxR0vH4b;
         "Th1pzrRC" = _Th1pzrRC;
@@ -620,6 +630,8 @@ let
         "fCKk8Tai" = _fCKk8Tai;
         "pQLA2B54" = _pQLA2B54;
         "LHlMMPu1" = _LHlMMPu1;
+        "2KT0NPL6" = _2KT0NPL6;
+        "dv21XPjD" = _dv21XPjD;
         "forge-1.12" = _Nmo9ggyx;
         "forge-1.12.1" = _Nmo9ggyx;
         "forge-1.12.2" = _Nmo9ggyx;
@@ -674,6 +686,7 @@ let
         "fabric-26.1.2" = _Y6HGzcl3;
         "fabric-26.2" = _Ra1AWDOa;
         "fabric-26.3" = _pQLA2B54;
+        "fabric-26.4" = _2KT0NPL6;
         "neoforge-1.20.4" = _gOjPgkAM;
         "neoforge-1.20.5" = _8T4RHphB;
         "neoforge-1.20.6" = _8T4RHphB;
@@ -690,6 +703,7 @@ let
         "neoforge-26.1.2" = _S3KyS0Na;
         "neoforge-26.2" = _fCKk8Tai;
         "neoforge-26.3" = _LHlMMPu1;
+        "neoforge-26.4" = _dv21XPjD;
         "pkg-1.5.3" = _CV2NDI4d;
         "pkg-1.5.3-1" = _Th1pzrRC;
         "pkg-1.6.0-1.18-1.18.2-fabric" = _PIJUXbX4;
@@ -785,7 +799,9 @@ let
         "pkg-1.11.1-26.2-neoforge" = _fCKk8Tai;
         "pkg-1.11.1-26.3-fabric" = _pQLA2B54;
         "pkg-1.11.1-26.3-neoforge" = _LHlMMPu1;
-        "default" = _LHlMMPu1;
+        "pkg-1.11.2-26.4-fabric" = _2KT0NPL6;
+        "pkg-1.11.2-26.4-neoforge" = _dv21XPjD;
+        "default" = _dv21XPjD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "konkrete";

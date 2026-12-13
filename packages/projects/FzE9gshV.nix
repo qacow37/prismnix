@@ -491,6 +491,26 @@ let
             "file" = "hdskins-6.16.2+26.3.jar";
             "hash" = "sha512-seljJ1mUgbB/PdLoPJyPW5n/6Teq80ZoDkOKBX3w4KCPQZZSdegQq+BQZgmeNweFi7ogXnUQ52yvon9N03aA+A==";
         };
+        _fB1YNbTN = {
+            "id" = "fB1YNbTN";
+            "file" = "hdskins-6.17.0+26.1.jar";
+            "hash" = "sha512-OBlLDPe8JA4xxddQ1c+UVfimhcP+iNRGOOkHPZ4yiPnHGSWkYrcpw7QmIPGCFeMXBWBzhw/NMZ1sw2GDLf6EYQ==";
+        };
+        _JKNa5kfN = {
+            "id" = "JKNa5kfN";
+            "file" = "hdskins-6.17.0+26.2.jar";
+            "hash" = "sha512-xh7UoQzXPkhA/wj/Xu4RyRB3zp1w/y0W3aLfIbcyXC29FQIRfn0C7c4orFzhcuR7Ugt56lt3GHmKvrrwxC1dFw==";
+        };
+        _cv29Zbof = {
+            "id" = "cv29Zbof";
+            "file" = "hdskins-6.17.0+26.3.jar";
+            "hash" = "sha512-UCfy3+DTbK9JmBbVJUWvt/34qZTFxYZpp8WKaeQzwpKAmVo+RuSw4i4/O30KecgN8Ev0AVQrDhKzdnx1tW4F9w==";
+        };
+        _qG8WI8qi = {
+            "id" = "qG8WI8qi";
+            "file" = "hdskins-6.17.0+26.4.jar";
+            "hash" = "sha512-qh8zPhH9+mkVuW73fnh4hvKi5wx64SGxlOEYqpIgLVKhjq4Z6XKjVbg340qgqRXFQ+QgJKjGeQOpqnEsi1h70w==";
+        };
     in {
         "r61nAMb9" = _r61nAMb9;
         "unBxGBLV" = _unBxGBLV;
@@ -590,6 +610,10 @@ let
         "DGYFq7TE" = _DGYFq7TE;
         "bOcfwmZY" = _bOcfwmZY;
         "aL8J4xWs" = _aL8J4xWs;
+        "fB1YNbTN" = _fB1YNbTN;
+        "JKNa5kfN" = _JKNa5kfN;
+        "cv29Zbof" = _cv29Zbof;
+        "qG8WI8qi" = _qG8WI8qi;
         "fabric-1.14.4" = _r61nAMb9;
         "fabric-1.15.2" = _unBxGBLV;
         "fabric-1.16" = _s567wiZd;
@@ -644,15 +668,15 @@ let
         "fabric-1.21.11-rc2" = _mvB8kUFY;
         "fabric-1.21.11-rc3" = _mvB8kUFY;
         "fabric-1.21.11" = _ZOpHeQZf;
-        "fabric-26.1" = _DGYFq7TE;
+        "fabric-26.1" = _fB1YNbTN;
         "fabric-26.1.1-rc-1" = _A70I2RV4;
-        "fabric-26.1.1" = _DGYFq7TE;
+        "fabric-26.1.1" = _fB1YNbTN;
         "fabric-26w14a" = _A70I2RV4;
         "fabric-26.2-snapshot-1" = _A70I2RV4;
         "fabric-26.1.2-rc-1" = _A70I2RV4;
-        "fabric-26.1.2" = _DGYFq7TE;
+        "fabric-26.1.2" = _fB1YNbTN;
         "fabric-26.2-snapshot-2" = _A70I2RV4;
-        "fabric-26.2" = _bOcfwmZY;
+        "fabric-26.2" = _JKNa5kfN;
         "fabric-26.2-snapshot-3" = _A70I2RV4;
         "fabric-26.2-snapshot-4" = _A70I2RV4;
         "fabric-26.2-snapshot-5" = _A70I2RV4;
@@ -668,9 +692,10 @@ let
         "fabric-26.2-rc-1" = _A70I2RV4;
         "fabric-26.2-rc-2" = _A70I2RV4;
         "fabric-26.3-rc-3" = _pBFIAk1K;
-        "fabric-26.3" = _aL8J4xWs;
+        "fabric-26.3" = _cv29Zbof;
         "fabric-1.21.6" = _pI4GszV2;
         "fabric-1.21.9" = _pI4GszV2;
+        "fabric-26.4" = _qG8WI8qi;
         "quilt-1.20" = _cEh0dO3U;
         "quilt-1.20.1" = _cEh0dO3U;
         "quilt-1.20.2" = _wqhvVb7N;
@@ -702,15 +727,15 @@ let
         "quilt-1.21.11-rc2" = _mvB8kUFY;
         "quilt-1.21.11-rc3" = _mvB8kUFY;
         "quilt-1.21.11" = _ZOpHeQZf;
-        "quilt-26.1" = _DGYFq7TE;
+        "quilt-26.1" = _fB1YNbTN;
         "quilt-26.1.1-rc-1" = _A70I2RV4;
-        "quilt-26.1.1" = _DGYFq7TE;
+        "quilt-26.1.1" = _fB1YNbTN;
         "quilt-26w14a" = _A70I2RV4;
         "quilt-26.2-snapshot-1" = _A70I2RV4;
         "quilt-26.1.2-rc-1" = _A70I2RV4;
-        "quilt-26.1.2" = _DGYFq7TE;
+        "quilt-26.1.2" = _fB1YNbTN;
         "quilt-26.2-snapshot-2" = _A70I2RV4;
-        "quilt-26.2" = _bOcfwmZY;
+        "quilt-26.2" = _JKNa5kfN;
         "quilt-26.2-snapshot-3" = _A70I2RV4;
         "quilt-26.2-snapshot-4" = _A70I2RV4;
         "quilt-26.2-snapshot-5" = _A70I2RV4;
@@ -726,9 +751,10 @@ let
         "quilt-26.2-rc-1" = _A70I2RV4;
         "quilt-26.2-rc-2" = _A70I2RV4;
         "quilt-26.3-rc-3" = _pBFIAk1K;
-        "quilt-26.3" = _aL8J4xWs;
+        "quilt-26.3" = _cv29Zbof;
         "quilt-1.21.6" = _pI4GszV2;
         "quilt-1.21.9" = _pI4GszV2;
+        "quilt-26.4" = _qG8WI8qi;
         "pkg-5.6.1" = _r61nAMb9;
         "pkg-6.1.3" = _unBxGBLV;
         "pkg-6.3.6" = _s567wiZd;
@@ -827,7 +853,11 @@ let
         "pkg-6.16.1+26.1" = _DGYFq7TE;
         "pkg-6.16.1+26.2" = _bOcfwmZY;
         "pkg-6.16.2+26.3" = _aL8J4xWs;
-        "default" = _aL8J4xWs;
+        "pkg-6.17.0+26.1" = _fB1YNbTN;
+        "pkg-6.17.0+26.2" = _JKNa5kfN;
+        "pkg-6.17.0+26.3" = _cv29Zbof;
+        "pkg-6.17.0+26.4" = _qG8WI8qi;
+        "default" = _qG8WI8qi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hd-skins";

@@ -776,6 +776,11 @@ let
             "file" = "curios-neoforge-17.0.2+26.3.jar";
             "hash" = "sha512-xkO5np4WANDeWgS9Nfsd74mwQlTds1ZNeP++oTopyxky5sKZiAr8IK+X84YBv5aAYWXyxgZu5wy+jD02Uorh0Q==";
         };
+        _PBLXkqO9 = {
+            "id" = "PBLXkqO9";
+            "file" = "curios-neoforge-18.0.0-beta+26.4.jar";
+            "hash" = "sha512-frOEROOJ2mH//o+Cu/4w0Z9H57xgFwfw2mVCju2xBqs+z7yH/1euPjKl1qzWXrNdQzIEvTyqkYGiYfwYSWF6hQ==";
+        };
     in {
         "ZOlETE5v" = _ZOlETE5v;
         "RcA3vNIJ" = _RcA3vNIJ;
@@ -932,6 +937,7 @@ let
         "KJsZIQrT" = _KJsZIQrT;
         "8lywiRts" = _8lywiRts;
         "bSnCUKKF" = _bSnCUKKF;
+        "PBLXkqO9" = _PBLXkqO9;
         "forge-1.13.2" = _ZOlETE5v;
         "forge-1.14.4" = _RcA3vNIJ;
         "forge-1.15.2" = _oxBwmsHU;
@@ -971,6 +977,7 @@ let
         "neoforge-26.2" = _BI7D0sbK;
         "neoforge-26.3" = _bSnCUKKF;
         "neoforge-1.21" = _8lywiRts;
+        "neoforge-26.4" = _PBLXkqO9;
         "pkg-1.13.2-0.12" = _ZOlETE5v;
         "pkg-FORGE-1.14.4-1.0.6.1" = _RcA3vNIJ;
         "pkg-FORGE-1.15.2-2.0.2.7" = _oxBwmsHU;
@@ -1108,7 +1115,8 @@ let
         "pkg-9.6.0+1.21.1" = _KJsZIQrT;
         "pkg-9.6.1+1.21.1" = _8lywiRts;
         "pkg-17.0.2+26.3" = _bSnCUKKF;
-        "default" = _bSnCUKKF;
+        "pkg-18.0.0-beta+26.4" = _PBLXkqO9;
+        "default" = _PBLXkqO9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "curios";

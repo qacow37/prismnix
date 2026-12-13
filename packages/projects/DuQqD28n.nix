@@ -31,6 +31,11 @@ let
             "file" = "lootmate-1.1.1+26.3.jar";
             "hash" = "sha512-jeQffS0vBS4yELoXXFMpl65D+1Zq9S8S8duNxP5jX7mWbshYajt/rARwvt6Zi0Xtt5QrhBAh+r6Q+tmrry7tIg==";
         };
+        _TntLeQ9m = {
+            "id" = "TntLeQ9m";
+            "file" = "lootmate-1.1.3+26.4.jar";
+            "hash" = "sha512-rtsRK5LS3aut3YFtpSXsL27Yw52m+2gLMN7HAdOlQIjBSdgHOC+2lIOLFJX9iudQTS3thru9mPsJ2pmNN/pLLQ==";
+        };
     in {
         "Q8Rou3TL" = _Q8Rou3TL;
         "6rHEDyyt" = _6rHEDyyt;
@@ -38,6 +43,7 @@ let
         "vfp6kCqb" = _vfp6kCqb;
         "BvoaTgBt" = _BvoaTgBt;
         "XT5Q4qpW" = _XT5Q4qpW;
+        "TntLeQ9m" = _TntLeQ9m;
         "fabric-1.21.10" = _Q8Rou3TL;
         "fabric-1.21.11" = _6rHEDyyt;
         "fabric-26.1" = _UAYkq0UB;
@@ -45,13 +51,15 @@ let
         "fabric-26.1.2" = _UAYkq0UB;
         "fabric-26.2" = _BvoaTgBt;
         "fabric-26.3" = _XT5Q4qpW;
+        "fabric-26.4" = _TntLeQ9m;
         "pkg-1.0.0-1.21.10" = _Q8Rou3TL;
         "pkg-1.0.0-1.21.11" = _6rHEDyyt;
         "pkg-1.0.1+26.1" = _UAYkq0UB;
         "pkg-1.0.1+26.2" = _vfp6kCqb;
         "pkg-1.1.0+26.2" = _BvoaTgBt;
         "pkg-1.1.1+26.3" = _XT5Q4qpW;
-        "default" = _XT5Q4qpW;
+        "pkg-1.1.3+26.4" = _TntLeQ9m;
+        "default" = _TntLeQ9m;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lootmate";

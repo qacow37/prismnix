@@ -51,6 +51,11 @@ let
             "file" = "Trident Fusion 3.1.zip";
             "hash" = "sha512-FARmzOYffUPaZP7vV9C/xgSlDxG4/9c80AocGA9PGStXu4b3U0ePogzfDy12lNEzvNLcvdXesGD1BDcYckTuqw==";
         };
+        _ipLrlNoH = {
+            "id" = "ipLrlNoH";
+            "file" = "Trident Fusion 3.1.zip";
+            "hash" = "sha512-v7gyzrkPwvVg8r+6TC9XNZYIxa/WQprM0ApFgSPCZUQOX1wllVUhfMIKxLdCDYe9X23o/Iz9tX6psiZPRbtmPQ==";
+        };
     in {
         "eHwAQKxs" = _eHwAQKxs;
         "cKlY99PX" = _cKlY99PX;
@@ -62,13 +67,14 @@ let
         "nxrDbKvn" = _nxrDbKvn;
         "DsiEDmau" = _DsiEDmau;
         "o6zFCT5c" = _o6zFCT5c;
-        "minecraft-1.21.9" = _o6zFCT5c;
-        "minecraft-1.21.10" = _o6zFCT5c;
-        "minecraft-1.21.11" = _o6zFCT5c;
-        "minecraft-26.1" = _o6zFCT5c;
-        "minecraft-26.1.1" = _o6zFCT5c;
-        "minecraft-26.1.2" = _o6zFCT5c;
-        "minecraft-26.2" = _o6zFCT5c;
+        "ipLrlNoH" = _ipLrlNoH;
+        "minecraft-1.21.9" = _ipLrlNoH;
+        "minecraft-1.21.10" = _ipLrlNoH;
+        "minecraft-1.21.11" = _ipLrlNoH;
+        "minecraft-26.1" = _ipLrlNoH;
+        "minecraft-26.1.1" = _ipLrlNoH;
+        "minecraft-26.1.2" = _ipLrlNoH;
+        "minecraft-26.2" = _ipLrlNoH;
         "minecraft-1.18.2" = _DsiEDmau;
         "minecraft-1.19.2" = _DsiEDmau;
         "minecraft-1.19.3" = _DsiEDmau;
@@ -89,7 +95,8 @@ let
         "minecraft-1.21.6" = _DsiEDmau;
         "minecraft-1.21.7" = _DsiEDmau;
         "minecraft-1.21.8" = _DsiEDmau;
-        "minecraft-26.3" = _o6zFCT5c;
+        "minecraft-26.3" = _ipLrlNoH;
+        "minecraft-26.4" = _ipLrlNoH;
         "pkg-1" = _eHwAQKxs;
         "pkg-1.1" = _cKlY99PX;
         "pkg-1.2" = _33odFxsl;
@@ -97,8 +104,8 @@ let
         "pkg-2" = _UcRTXbVy;
         "pkg-2.1" = _Wfg327Zc;
         "pkg-3" = _nxrDbKvn;
-        "pkg-3.1" = _o6zFCT5c;
-        "default" = _o6zFCT5c;
+        "pkg-3.1" = _ipLrlNoH;
+        "default" = _ipLrlNoH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trident-fusion";

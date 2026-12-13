@@ -71,6 +71,16 @@ let
             "file" = "vanilladelight-1.21.1-1.0.6.jar";
             "hash" = "sha512-Tt3SQWlOmOsCvjq10GUL9Tl1HYv1Rt5/1IiYnMx+vYWZkArzApfbO6PIRYPJsjNolVxQ/+lu4jHDK6sv90pKwg==";
         };
+        _EZK8UWn3 = {
+            "id" = "EZK8UWn3";
+            "file" = "vanilladelight-1.20.1-1.0.7.jar";
+            "hash" = "sha512-Ihbs2g6rRaNnufFfiRmxJedwAbsiA5nJjDcpZUT88qC7F3QsS2bb18WuEnkI23oCqdi5aplP/tnsrWlUW7lkXQ==";
+        };
+        _uqVSrPOB = {
+            "id" = "uqVSrPOB";
+            "file" = "vanilladelight-1.21.1-1.0.7.jar";
+            "hash" = "sha512-TXRlBHIw9+XCDW/bjXolzouwZy6rBgnoqOdkS2cdifg9n8g9NIvhWEBXGOLScCYVddTpl2QNUCtMxrQvsGCXYg==";
+        };
     in {
         "JFoWVaYX" = _JFoWVaYX;
         "R5cE8W9f" = _R5cE8W9f;
@@ -86,8 +96,10 @@ let
         "N3khLY5X" = _N3khLY5X;
         "G3oV9s8q" = _G3oV9s8q;
         "mAL8Jckh" = _mAL8Jckh;
-        "forge-1.20.1" = _G3oV9s8q;
-        "neoforge-1.21.1" = _mAL8Jckh;
+        "EZK8UWn3" = _EZK8UWn3;
+        "uqVSrPOB" = _uqVSrPOB;
+        "forge-1.20.1" = _EZK8UWn3;
+        "neoforge-1.21.1" = _uqVSrPOB;
         "pkg-1.0.0-1.20.1" = _JFoWVaYX;
         "pkg-1.0.0-1.21.1" = _R5cE8W9f;
         "pkg-1.0.2-1.20.1" = _SaOzGEl1;
@@ -102,7 +114,9 @@ let
         "pkg-1.20.1-1.0.5a" = _N3khLY5X;
         "pkg-1.20.1-1.0.6" = _G3oV9s8q;
         "pkg-1.21.1-1.0.6" = _mAL8Jckh;
-        "default" = _mAL8Jckh;
+        "pkg-1.20.1-1.0.7" = _EZK8UWn3;
+        "pkg-1.21.1-1.0.7" = _uqVSrPOB;
+        "default" = _uqVSrPOB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-delights";

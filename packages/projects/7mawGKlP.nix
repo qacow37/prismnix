@@ -51,6 +51,16 @@ let
             "file" = "crittermod-0.11.1+mc26.3.jar";
             "hash" = "sha512-R0OCCmXe9DHnCw8iMlB5JBH9h7xmrGXXtLVy3uWPlkaXrRpTtCIE4h/35BerIx6cL4WCdPMUmwr+SybPFMXhNA==";
         };
+        _EM1DUa22 = {
+            "id" = "EM1DUa22";
+            "file" = "crittermod-0.11.2+mc26.2.jar";
+            "hash" = "sha512-LbPyJcfeqngRFreVsARnztWUjOLm8n5DEtbQpbHaqBOMdyjgXSZFnyaAWu9hdRKl+7nhbrYERzawLAujwA5RtQ==";
+        };
+        _uSOYXkM7 = {
+            "id" = "uSOYXkM7";
+            "file" = "crittermod-0.11.2+mc26.3.jar";
+            "hash" = "sha512-mXf8C0M07qVnpceQDAey65AimLweV9YUBRaZm+rMJwfImFt5BeWWoGf2TqDZ+yNqegGWnjCC46qe5R7qhmZgfg==";
+        };
     in {
         "mdYq97s2" = _mdYq97s2;
         "cay978zX" = _cay978zX;
@@ -62,9 +72,11 @@ let
         "VX3ekiok" = _VX3ekiok;
         "eJqT4U1H" = _eJqT4U1H;
         "nWKQd35k" = _nWKQd35k;
+        "EM1DUa22" = _EM1DUa22;
+        "uSOYXkM7" = _uSOYXkM7;
         "fabric-26.1.2" = _VX3ekiok;
-        "fabric-26.2" = _eJqT4U1H;
-        "fabric-26.3" = _nWKQd35k;
+        "fabric-26.2" = _EM1DUa22;
+        "fabric-26.3" = _uSOYXkM7;
         "pkg-0.8.0+mc26.1.2" = _mdYq97s2;
         "pkg-0.8.1+mc26.1.2" = _cay978zX;
         "pkg-0.9.0+mc26.1.2" = _JTnxnvCA;
@@ -75,7 +87,9 @@ let
         "pkg-0.11.1+mc26.1.2" = _VX3ekiok;
         "pkg-0.11.1+mc26.2" = _eJqT4U1H;
         "pkg-0.11.1+mc26.3" = _nWKQd35k;
-        "default" = _nWKQd35k;
+        "pkg-0.11.2+mc26.2" = _EM1DUa22;
+        "pkg-0.11.2+mc26.3" = _uSOYXkM7;
+        "default" = _uSOYXkM7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "critter-mod";

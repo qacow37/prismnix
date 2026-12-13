@@ -2081,6 +2081,36 @@ let
             "file" = "polydium-1.4.42+26.4.jar";
             "hash" = "sha512-geQdSUkeS/RSEBY0gRSHa6GTlWTmhrrrwQmSzYgpQoapOmJ6xdcfTGK1tjdUv4WcFJscjXBGZdGa/OXEfx7vkg==";
         };
+        _luIX6pXV = {
+            "id" = "luIX6pXV";
+            "file" = "polydium-1.4.43+1.21.1.jar";
+            "hash" = "sha512-+uZpLlqKfet25JMzSs8WUPs+lBcCuoBLpBMkhQBYAdh9jFL1YQ6VInip34zKNOCS+ydtnYBGejw3/4fs4MOlAQ==";
+        };
+        _Y3sYpuoL = {
+            "id" = "Y3sYpuoL";
+            "file" = "polydium-1.4.43+1.21.11.jar";
+            "hash" = "sha512-Yq1uDaNVbEVM2UpjUyNlfWrgERjlcy+8RhsNW9VvJgkt6bf0t/Y+GstPSoHV1dLUZjyGnSlKswFAQeIHkLjVEw==";
+        };
+        _zYMA4EBn = {
+            "id" = "zYMA4EBn";
+            "file" = "polydium-1.4.43+26.1.jar";
+            "hash" = "sha512-cn/bn6dxuIT0yz1RWj+0jhEj1+GNQrNOfsmJqmyjotKefh+26GKUzODGPpqxb1Zt5wkRBu60s4CKpOm3AiGShg==";
+        };
+        _iCunBKMf = {
+            "id" = "iCunBKMf";
+            "file" = "polydium-1.4.43+26.2.jar";
+            "hash" = "sha512-CP5xhR3wKi9NRKay0Px2pfvdN4IfpZgwg3H69L5hay67rugYbc93YltCKp3v7bQddwooUyg0TX+oa252C+BqXg==";
+        };
+        _MEXxxKuv = {
+            "id" = "MEXxxKuv";
+            "file" = "polydium-1.4.43+26.3.jar";
+            "hash" = "sha512-UMLhojZAMkypHc2F6Nr91xxIv3IJPrRwe1vg9RPrO336L/OUcc4Cd7LgnjH3mlkMlgZRsIYcmCinwNDJ2g/n2w==";
+        };
+        _beZ36Qvn = {
+            "id" = "beZ36Qvn";
+            "file" = "polydium-1.4.43+26.4.jar";
+            "hash" = "sha512-LiOftH3BRSaRnw3dNO1kl714Kt/MPjUmG+QG1UsTisXOjTij5haMT3X7DDr58oYD7DXrALy6ri5YgeS79wN9Bg==";
+        };
     in {
         "rR4xyP3O" = _rR4xyP3O;
         "m3vpNHyW" = _m3vpNHyW;
@@ -2498,18 +2528,24 @@ let
         "tX7saNZM" = _tX7saNZM;
         "gqCwIaF2" = _gqCwIaF2;
         "LYxIuqyN" = _LYxIuqyN;
-        "fabric-1.21.1" = _3tLH5p6O;
+        "luIX6pXV" = _luIX6pXV;
+        "Y3sYpuoL" = _Y3sYpuoL;
+        "zYMA4EBn" = _zYMA4EBn;
+        "iCunBKMf" = _iCunBKMf;
+        "MEXxxKuv" = _MEXxxKuv;
+        "beZ36Qvn" = _beZ36Qvn;
+        "fabric-1.21.1" = _luIX6pXV;
         "fabric-1.21.4" = _dWlyg4gt;
         "fabric-1.21.5" = _gfmeZn97;
         "fabric-1.21.8" = _UUAhoYbN;
         "fabric-1.21.10" = _OniUZP5f;
-        "fabric-1.21.11" = _cE6u7Q9o;
-        "fabric-26.1" = _C01x9X0e;
-        "fabric-26.1.1" = _C01x9X0e;
-        "fabric-26.1.2" = _C01x9X0e;
-        "fabric-26.2" = _tX7saNZM;
-        "fabric-26.3" = _gqCwIaF2;
-        "fabric-26.4" = _LYxIuqyN;
+        "fabric-1.21.11" = _Y3sYpuoL;
+        "fabric-26.1" = _zYMA4EBn;
+        "fabric-26.1.1" = _zYMA4EBn;
+        "fabric-26.1.2" = _zYMA4EBn;
+        "fabric-26.2" = _iCunBKMf;
+        "fabric-26.3" = _MEXxxKuv;
+        "fabric-26.4" = _beZ36Qvn;
         "ornithe-1.8.9" = _OPsC6SL4;
         "pkg-v1.0.0" = _9Q4tnJx0;
         "pkg-v1.0.1" = _ilhXEB8F;
@@ -2560,7 +2596,8 @@ let
         "pkg-v1.4.40" = _OjHJAIfr;
         "pkg-v1.4.41" = _TVYggPB3;
         "pkg-v1.4.42" = _LYxIuqyN;
-        "default" = _LYxIuqyN;
+        "pkg-v1.4.43" = _beZ36Qvn;
+        "default" = _beZ36Qvn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polydium";

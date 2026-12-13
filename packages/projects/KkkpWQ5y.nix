@@ -216,6 +216,16 @@ let
             "file" = "AllDeathMessages-1.7.1+26.1.2.jar";
             "hash" = "sha512-rRc3+816IhBjV5hNYt/kdSwYM0Zz7w2AcZyNDy6QNa0z9FeFQCwTrE3mUvAuwxViLC+os59KVz701EcvYyGiBg==";
         };
+        _WAjLhG1Q = {
+            "id" = "WAjLhG1Q";
+            "file" = "AllDeathMessages-1.7.2+26.1.2.jar";
+            "hash" = "sha512-AXNAjJGTGWwLX12tzS5ZSGGNDNLzJ1S4F5umkfiZhQmkOZIMxIKPcAnG9v0G56gnwiNT/SQRFCMOF5fL7Gpe9Q==";
+        };
+        _zuXvDdpT = {
+            "id" = "zuXvDdpT";
+            "file" = "AllDeathMessages-1.7.2+26.4.jar";
+            "hash" = "sha512-HOmi/rYNtTiDdx/aPK92FIkfB1t6ve8IxJV/VlkzEmzgnhT6ac7aogEmM7aIZVcKx5Y8lXGGKuVIjFlYU71m/g==";
+        };
     in {
         "bJHFZ9d7" = _bJHFZ9d7;
         "b6KJsHQ9" = _b6KJsHQ9;
@@ -260,6 +270,8 @@ let
         "EptqK5op" = _EptqK5op;
         "UBYjFSoV" = _UBYjFSoV;
         "fxmbiJZE" = _fxmbiJZE;
+        "WAjLhG1Q" = _WAjLhG1Q;
+        "zuXvDdpT" = _zuXvDdpT;
         "fabric-1.19.4" = _STHHduPW;
         "fabric-1.20" = _ln3z0GDh;
         "fabric-1.20.1" = _ln3z0GDh;
@@ -280,10 +292,12 @@ let
         "fabric-1.21.9" = _EptqK5op;
         "fabric-1.21.10" = _EptqK5op;
         "fabric-1.21.11" = _UBYjFSoV;
-        "fabric-26.1" = _fxmbiJZE;
-        "fabric-26.1.1" = _fxmbiJZE;
-        "fabric-26.1.2" = _fxmbiJZE;
-        "fabric-26.2" = _fxmbiJZE;
+        "fabric-26.1" = _WAjLhG1Q;
+        "fabric-26.1.1" = _WAjLhG1Q;
+        "fabric-26.1.2" = _WAjLhG1Q;
+        "fabric-26.2" = _WAjLhG1Q;
+        "fabric-26.3" = _WAjLhG1Q;
+        "fabric-26.4" = _zuXvDdpT;
         "pkg-1.0.0" = _bJHFZ9d7;
         "pkg-1.1.0" = _b6KJsHQ9;
         "pkg-1.2.0+1.20" = _XhnbEwwE;
@@ -327,7 +341,9 @@ let
         "pkg-1.6.4+1.21.10" = _EptqK5op;
         "pkg-1.7.1+1.21.11" = _UBYjFSoV;
         "pkg-1.7.1+26.1.2" = _fxmbiJZE;
-        "default" = _fxmbiJZE;
+        "pkg-1.7.2+26.1.2" = _WAjLhG1Q;
+        "pkg-1.7.2+26.4" = _zuXvDdpT;
+        "default" = _zuXvDdpT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "all-death-messages";

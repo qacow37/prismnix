@@ -126,6 +126,36 @@ let
             "file" = "libtooltips-3.0-NEOFORGE-1.21.1.jar";
             "hash" = "sha512-WtX16lYV7plZa4eZxqfPswaaIwnPCoEx3hhhn0bdNuTx8zOkMReHVOHBuhhIUw/ihkPi0N7mKGzzFnnkXBLFwg==";
         };
+        _I0DS6GN6 = {
+            "id" = "I0DS6GN6";
+            "file" = "libtooltips-4.0-NEOFORGE-1.21.1.jar";
+            "hash" = "sha512-77Vfq8KgqOyqNgDhuAV8VVsKC6ovLj4oNWcuyBXLEPjOelDWvnbFpLIrNXZa8DqtmHBOqk4MvQNcHmigIbAcWg==";
+        };
+        _ufRPxJdP = {
+            "id" = "ufRPxJdP";
+            "file" = "libtooltips-4.0-NEOFORGE-26.1.2.jar";
+            "hash" = "sha512-KYyKV5uaJiHDbxBirxLetM6r5oSr+ZP7nrjnfBjp7A5q/eFp/fmea/C7TBf53OXfENO+b/fVUm4gFxE8fslRcw==";
+        };
+        _tlGCzgzJ = {
+            "id" = "tlGCzgzJ";
+            "file" = "libtooltips-4.0-NEOFORGE-26.2.jar";
+            "hash" = "sha512-Oxk6EV79yY9A2wqJPoAHx61kR3X6l2DEukB0OcCnWmXFE4e15lxx0nas11O0rGiOARNZwSpwGssvlThP1IUFVg==";
+        };
+        _byvqSgOc = {
+            "id" = "byvqSgOc";
+            "file" = "libtooltips-4.0-NEOFORGE-26.3.jar";
+            "hash" = "sha512-yWAGnR4Icub93DNbrMLA8jetCp6k6FJZXfYhOjEJNlCKoBScq9t2CNLlVk++JcT2jwCqOKvYm2m9sur8n+qyVA==";
+        };
+        _XO2KdIS5 = {
+            "id" = "XO2KdIS5";
+            "file" = "libtooltips-4.0-NEOFORGE-26.4.jar";
+            "hash" = "sha512-basxTx8hwLAfrnBug57/iG1SYuROPLvDP3m8Q692Xt/J5jjDMk2SuiaiuXTb3v2qbq1TI/8l3YoB++1LiHg8mw==";
+        };
+        _KxEZ2MH4 = {
+            "id" = "KxEZ2MH4";
+            "file" = "libtooltips-4.0-FORGE-1.20.1.jar";
+            "hash" = "sha512-d2lhrHSvk1PGmt4ELjBgeDuXUxEWzf1p9ZZkXqa9vFONnhV+9ChhjRdwEsI6ttwvR8eKfqd6FMxbDVdvVkUHyw==";
+        };
     in {
         "f87aTHF4" = _f87aTHF4;
         "9K6qaLUx" = _9K6qaLUx;
@@ -152,13 +182,20 @@ let
         "Dogd9zdi" = _Dogd9zdi;
         "WwmyAU4Q" = _WwmyAU4Q;
         "iWg5mSSM" = _iWg5mSSM;
-        "neoforge-1.21.1" = _iWg5mSSM;
-        "neoforge-26.1.2" = _Qir0qV8h;
+        "I0DS6GN6" = _I0DS6GN6;
+        "ufRPxJdP" = _ufRPxJdP;
+        "tlGCzgzJ" = _tlGCzgzJ;
+        "byvqSgOc" = _byvqSgOc;
+        "XO2KdIS5" = _XO2KdIS5;
+        "KxEZ2MH4" = _KxEZ2MH4;
+        "neoforge-1.21.1" = _I0DS6GN6;
+        "neoforge-26.1.2" = _ufRPxJdP;
         "neoforge-26.1" = _BSeDJmVn;
         "neoforge-26.1.1" = _BSeDJmVn;
-        "neoforge-26.2" = _Dogd9zdi;
-        "neoforge-26.3" = _WwmyAU4Q;
-        "forge-1.20.1" = _D6YZzdt5;
+        "neoforge-26.2" = _tlGCzgzJ;
+        "neoforge-26.3" = _byvqSgOc;
+        "neoforge-26.4" = _XO2KdIS5;
+        "forge-1.20.1" = _KxEZ2MH4;
         "forge-1.20.2" = _NKKrKOFG;
         "forge-1.20.3" = _NKKrKOFG;
         "forge-1.20.4" = _NKKrKOFG;
@@ -189,7 +226,13 @@ let
         "pkg-2.3.2-NEOFORGE-26.2" = _Dogd9zdi;
         "pkg-2.3.2-NEOFORGE-26.3" = _WwmyAU4Q;
         "pkg-3.0-NEOFORGE-1.21.1" = _iWg5mSSM;
-        "default" = _iWg5mSSM;
+        "pkg-4.0-NEOFORGE-1.21.1" = _I0DS6GN6;
+        "pkg-4.0-NEOFORGE-26.1.2" = _ufRPxJdP;
+        "pkg-4.0-NEOFORGE-26.2" = _tlGCzgzJ;
+        "pkg-4.0-NEOFORGE-26.3" = _byvqSgOc;
+        "pkg-4.0-NEOFORGE-26.4" = _XO2KdIS5;
+        "pkg-4.0-FORGE-1.20.1" = _KxEZ2MH4;
+        "default" = _KxEZ2MH4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "libtooltips";

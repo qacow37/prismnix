@@ -96,6 +96,11 @@ let
             "file" = "Letter to Morse code translation 0.1.4 Alpha for 26.3.zip";
             "hash" = "sha512-1M+viG6+GJUBFZp6FZx9pL5SVlBvWG5J/cqCafU+sEXEJTYo5+rx1SMv8XT2bv21ND6oEVtYwKNYL79kfry1Pg==";
         };
+        _SrLgEYx9 = {
+            "id" = "SrLgEYx9";
+            "file" = "Letter to Morse code translation 0.1.4_26.4.zip";
+            "hash" = "sha512-gyzEGaVYDGQBTdq1JNnXofrv9ysVoG+Yapq/bChoAYvciNE86C8a5V0LZfCqgUJadFUrkcLhV1D2EXd8ZKrDAA==";
+        };
     in {
         "Zpw5IOxv" = _Zpw5IOxv;
         "525DLr1s" = _525DLr1s;
@@ -116,6 +121,7 @@ let
         "iqN9FcNc" = _iqN9FcNc;
         "AWA3Z5rv" = _AWA3Z5rv;
         "LNVr4vom" = _LNVr4vom;
+        "SrLgEYx9" = _SrLgEYx9;
         "minecraft-1.21" = _AWA3Z5rv;
         "minecraft-1.21.1" = _AWA3Z5rv;
         "minecraft-24w33a" = _AWA3Z5rv;
@@ -155,6 +161,7 @@ let
         "minecraft-24w20a" = _AWA3Z5rv;
         "minecraft-26.2" = _AWA3Z5rv;
         "minecraft-26.3" = _LNVr4vom;
+        "minecraft-26.4" = _SrLgEYx9;
         "pkg-0.0.1-Alpha" = _Zpw5IOxv;
         "pkg-0.0.2-Alpha" = _525DLr1s;
         "pkg-0.0.3-Alpha" = _QpoEyA8G;
@@ -172,8 +179,8 @@ let
         "pkg-0.1.1-Alpha" = _BHgNxh3M;
         "pkg-0.1.2-Alpha" = _nuJ9kx8z;
         "pkg-0.1.3-Alpha" = _iqN9FcNc;
-        "pkg-0.1.4-Alpha" = _LNVr4vom;
-        "default" = _LNVr4vom;
+        "pkg-0.1.4-Alpha" = _SrLgEYx9;
+        "default" = _SrLgEYx9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "letter-to-morse-code-translation";

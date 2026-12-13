@@ -286,6 +286,16 @@ let
             "file" = "spiffyhud_neoforge_3.2.0_MC_26.3.jar";
             "hash" = "sha512-O9yoJhRGvna3i6orPT6dB2r9XTxXaahqWD1vv7PzVORU6zEFWvFYYGkbFGM0A5Rlj/FzwO+FBsqskSnY9c9pGg==";
         };
+        _lasjgmOn = {
+            "id" = "lasjgmOn";
+            "file" = "spiffyhud_fabric_3.2.1_MC_26.4.jar";
+            "hash" = "sha512-QQ3vAUHqIqcx40c2oYq5YYEKk5rQ2LYTQz4ygfffa6flY81Pqx9syVTHl412fEG8oFPsX9y0/EJR9gUZnTAHRQ==";
+        };
+        _JwrrvANj = {
+            "id" = "JwrrvANj";
+            "file" = "spiffyhud_neoforge_3.2.1_MC_26.4.jar";
+            "hash" = "sha512-w6D5tNJSmM6OGNRuXL2YAhgK8f2IEevdIkRjs3RJJ8GacrJkofO7vwe9j01GhZJnaZ+jMVNnTMjEY2M4E4P15w==";
+        };
     in {
         "GplcLnwF" = _GplcLnwF;
         "CC9QKQTm" = _CC9QKQTm;
@@ -344,6 +354,8 @@ let
         "qxmBsC3q" = _qxmBsC3q;
         "CJFJkfq4" = _CJFJkfq4;
         "QjcL7WKa" = _QjcL7WKa;
+        "lasjgmOn" = _lasjgmOn;
+        "JwrrvANj" = _JwrrvANj;
         "fabric-1.18.2" = _GplcLnwF;
         "fabric-1.19.2" = _ZHxDyYBI;
         "fabric-1.20.1" = _1LixLBFr;
@@ -358,6 +370,7 @@ let
         "fabric-26.1.2" = _QSIiN1CV;
         "fabric-26.2" = _HtsG4U3d;
         "fabric-26.3" = _CJFJkfq4;
+        "fabric-26.4" = _lasjgmOn;
         "forge-1.18.2" = _CC9QKQTm;
         "forge-1.19.2" = _VEV0OpWB;
         "forge-1.20.1" = _a2kJDq3z;
@@ -377,6 +390,7 @@ let
         "neoforge-26.1.2" = _dgs6Mxms;
         "neoforge-26.2" = _qxmBsC3q;
         "neoforge-26.3" = _QjcL7WKa;
+        "neoforge-26.4" = _JwrrvANj;
         "pkg-3.0.0-1.18.2-fabric" = _GplcLnwF;
         "pkg-3.0.0-1.18.2-forge" = _CC9QKQTm;
         "pkg-3.0.0-1.19.2-fabric" = _ZFY7FLV3;
@@ -434,7 +448,9 @@ let
         "pkg-3.2.0-26.2-neoforge" = _qxmBsC3q;
         "pkg-3.2.0-26.3-fabric" = _CJFJkfq4;
         "pkg-3.2.0-26.3-neoforge" = _QjcL7WKa;
-        "default" = _QjcL7WKa;
+        "pkg-3.2.1-26.4-fabric" = _lasjgmOn;
+        "pkg-3.2.1-26.4-neoforge" = _JwrrvANj;
+        "default" = _JwrrvANj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spiffyhud";

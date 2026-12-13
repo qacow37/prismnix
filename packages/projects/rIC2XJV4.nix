@@ -701,6 +701,16 @@ let
             "file" = "ViaFabricPlus-5.1.4.jar";
             "hash" = "sha512-/D9g6x31oiN4m5hiZZMsMK3ug7qioZGTGrvXGPa9v1QiuCWEeS/IRymmJ6FXhXrXNvB0+wlXKThJP2XmcUHfvg==";
         };
+        _ddMWr0Wr = {
+            "id" = "ddMWr0Wr";
+            "file" = "ViaFabricPlus-5.1.5.jar";
+            "hash" = "sha512-kIrV+LDePY3061nvuWvAaqtjwUl5/5vInQwKYI6iXS8YR0AlI3x6TsJKdqB40TPUg+co+3cgLd2doN9zQvczLw==";
+        };
+        _DOkce4YT = {
+            "id" = "DOkce4YT";
+            "file" = "ViaFabricPlus-5.2.0.jar";
+            "hash" = "sha512-omoLGBckRWKckWlo71pont9OekV/x1O5K6Df5i7wUVz0/2AofbNee7G74DztQI7YXv+jxDh716f7ayQD1LnZ2g==";
+        };
     in {
         "MKJPUIEI" = _MKJPUIEI;
         "JSNzH84y" = _JSNzH84y;
@@ -842,6 +852,8 @@ let
         "USbdQnMN" = _USbdQnMN;
         "DACOoCin" = _DACOoCin;
         "SEqOLZ4C" = _SEqOLZ4C;
+        "ddMWr0Wr" = _ddMWr0Wr;
+        "DOkce4YT" = _DOkce4YT;
         "fabric-1.19.3" = _I3oAYlWs;
         "fabric-1.19.4" = _G4LyPV8n;
         "fabric-1.20" = _cIGEbJ9b;
@@ -867,7 +879,8 @@ let
         "fabric-26.1.1" = _G5gLDVZ9;
         "fabric-26.1.2" = _G5gLDVZ9;
         "fabric-26.2" = _wvLPUTIv;
-        "fabric-26.3" = _SEqOLZ4C;
+        "fabric-26.3" = _ddMWr0Wr;
+        "fabric-26.4" = _DOkce4YT;
         "quilt-1.19.3" = _I3oAYlWs;
         "quilt-1.19.4" = _G4LyPV8n;
         "quilt-1.20" = _cIGEbJ9b;
@@ -1012,7 +1025,9 @@ let
         "pkg-5.1.2" = _USbdQnMN;
         "pkg-5.1.3" = _DACOoCin;
         "pkg-5.1.4" = _SEqOLZ4C;
-        "default" = _SEqOLZ4C;
+        "pkg-5.1.5" = _ddMWr0Wr;
+        "pkg-5.2.0" = _DOkce4YT;
+        "default" = _DOkce4YT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "viafabricplus";

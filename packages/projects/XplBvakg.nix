@@ -26,12 +26,18 @@ let
             "file" = "netherite-nuggets-1.7.0.jar";
             "hash" = "sha512-LgWGgeo6vPYTnv0PvzJAS8DiWHu/IjuOmFEGhi8Zts50nrJl13AIjwDwXAZQKosEACOFhszI995znit01UGSCQ==";
         };
+        _zhe22Xd9 = {
+            "id" = "zhe22Xd9";
+            "file" = "netherite-nuggets-1.8.0.jar";
+            "hash" = "sha512-udjN9RWXLLrbRd7YxWGPDub0FaZ3KyFraVz2QiXCUcFU1EwzOWvpABDuPs4Bge8kH3SvoXnNstaoapqtxlRV0g==";
+        };
     in {
         "Irlgoe1X" = _Irlgoe1X;
         "PeuK4fUl" = _PeuK4fUl;
         "5qRSRFFN" = _5qRSRFFN;
         "5DSG6eeB" = _5DSG6eeB;
         "aKdPHwnS" = _aKdPHwnS;
+        "zhe22Xd9" = _zhe22Xd9;
         "fabric-1.19" = _Irlgoe1X;
         "fabric-1.19.1" = _Irlgoe1X;
         "fabric-1.19.4" = _PeuK4fUl;
@@ -41,12 +47,14 @@ let
         "fabric-1.20.3" = _5DSG6eeB;
         "fabric-1.20.4" = _5DSG6eeB;
         "fabric-26.3" = _aKdPHwnS;
+        "fabric-26.4" = _zhe22Xd9;
         "pkg-1.5.0+1.19" = _Irlgoe1X;
         "pkg-1.6.0" = _PeuK4fUl;
         "pkg-1.6.1" = _5qRSRFFN;
         "pkg-1.6.2" = _5DSG6eeB;
         "pkg-1.7.0" = _aKdPHwnS;
-        "default" = _aKdPHwnS;
+        "pkg-1.8.0" = _zhe22Xd9;
+        "default" = _zhe22Xd9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "netherite-nuggets";

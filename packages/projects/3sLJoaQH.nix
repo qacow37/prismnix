@@ -26,19 +26,26 @@ let
             "file" = "Radical Gyms  Structures - RGS.jar";
             "hash" = "sha512-Iyyaq4A+9W7m2ZfAoQX9lsTssKVcffQ+pQn797jELl8xprniAZLQyR+W+2US1QIkmZ9uJvnWZQ9VsdQEKC9q3g==";
         };
+        _m0wKdhx4 = {
+            "id" = "m0wKdhx4";
+            "file" = "Radical Gyms  Structures - RGS.jar";
+            "hash" = "sha512-CIZFwIqFySwEbn3O7p/wyi+L7sxPXVvLUhS2bAz9EOthSwtsiDprT07yvrkMCGNDpzZGS34zoAVIAgkVNphvDQ==";
+        };
     in {
         "dHCCzL0f" = _dHCCzL0f;
         "Yco13gMV" = _Yco13gMV;
         "Y7vYDjhk" = _Y7vYDjhk;
         "mk1teRxf" = _mk1teRxf;
         "TWiuaa3o" = _TWiuaa3o;
+        "m0wKdhx4" = _m0wKdhx4;
         "datapack-1.21.1" = _Y7vYDjhk;
-        "fabric-1.21.1" = _TWiuaa3o;
-        "neoforge-1.21.1" = _TWiuaa3o;
+        "fabric-1.21.1" = _m0wKdhx4;
+        "neoforge-1.21.1" = _m0wKdhx4;
         "pkg-0.5" = _Yco13gMV;
         "pkg-0.6" = _mk1teRxf;
         "pkg-0.7" = _TWiuaa3o;
-        "default" = _TWiuaa3o;
+        "pkg-0.8" = _m0wKdhx4;
+        "default" = _m0wKdhx4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "radical-gyms-cobblemon";

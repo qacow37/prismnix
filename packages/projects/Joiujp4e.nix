@@ -81,6 +81,11 @@ let
             "file" = "extravaganza-0.5.0-beta+26.3.jar";
             "hash" = "sha512-qRHonA1KryCqMiVSetljbkhhOxkgKCoKjudTByW5Or3bh4SuMxa7xFa2pB/v8Q0tKw89nTB9UZVBPVQTfbX9ZQ==";
         };
+        _5Yg1xMzY = {
+            "id" = "5Yg1xMzY";
+            "file" = "extravaganza-0.6.0-beta+26.4.jar";
+            "hash" = "sha512-hi2yC6zAoSb90fLqREYrbkE8hu7RMFSPt2uHVE7Sax9Y1oJGm5Z8XSUg14lNG0kgpz4PT8DSCpcbv2yjz/WUeQ==";
+        };
     in {
         "fWKWtl7k" = _fWKWtl7k;
         "OtQRqPHT" = _OtQRqPHT;
@@ -98,14 +103,17 @@ let
         "UbLfCVsi" = _UbLfCVsi;
         "Q76zHRsG" = _Q76zHRsG;
         "B57SwbR0" = _B57SwbR0;
+        "5Yg1xMzY" = _5Yg1xMzY;
         "fabric-1.21" = _kaKubkJz;
         "fabric-1.21.1" = _UbLfCVsi;
         "fabric-26.2" = _Q76zHRsG;
         "fabric-26.3" = _B57SwbR0;
+        "fabric-26.4" = _5Yg1xMzY;
         "quilt-1.21" = _kaKubkJz;
         "quilt-1.21.1" = _UbLfCVsi;
         "quilt-26.2" = _Q76zHRsG;
         "quilt-26.3" = _B57SwbR0;
+        "quilt-26.4" = _5Yg1xMzY;
         "pkg-0.1.0-beta" = _fWKWtl7k;
         "pkg-0.1.1-beta" = _OtQRqPHT;
         "pkg-0.1.2-beta" = _5TFSo945;
@@ -122,7 +130,8 @@ let
         "pkg-0.3.1-beta" = _UbLfCVsi;
         "pkg-0.4.0-beta+26.2" = _Q76zHRsG;
         "pkg-0.5.0-beta+26.3" = _B57SwbR0;
-        "default" = _B57SwbR0;
+        "pkg-0.6.0-beta+26.4" = _5Yg1xMzY;
+        "default" = _5Yg1xMzY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extravaganza";

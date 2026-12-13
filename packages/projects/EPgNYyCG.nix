@@ -656,6 +656,126 @@ let
             "file" = "vexbot-paper-3.2.34+paper-mc26.3.jar";
             "hash" = "sha512-GaRIufpBg+h+9jr7ikMfB28zyRimP/mk4wS2v9guTlk3AuDyNu0z3jWQcsZ+sLPLXAAo41CUdm6ivczSDUBZFA==";
         };
+        _ZVjAefbL = {
+            "id" = "ZVjAefbL";
+            "file" = "vexbot-3.3.0+mc1.21.10.jar";
+            "hash" = "sha512-jl8hBNsnZ9X2RPmMBkxJ2S62hb6P/IZh/sj9tl6QDs2KdX6ZniS280BK43SI1j3ZTcvI8SWFjmWui7dvravpKQ==";
+        };
+        _1e6x0leb = {
+            "id" = "1e6x0leb";
+            "file" = "vexbot-3.3.0+mc1.21.11.jar";
+            "hash" = "sha512-Fdvkplj1Nfq4rOQBt+u+tPu/azVZPdN2Jtss+B+H/s60yJi4sWciRqI9jZ7Ycm124Zrc2L8sUKl+26TfUKYHnQ==";
+        };
+        _dliRlkdQ = {
+            "id" = "dliRlkdQ";
+            "file" = "vexbot-3.3.0+mc26.1.2.jar";
+            "hash" = "sha512-moNBwk8OAOpLA81miCceBNND14TCRdU7G87rH7EaWIhZG4IsBdrjshbhp7kqqHNcM0Drzq6LFxj+ONBf1oUdvQ==";
+        };
+        _QIBOlfKF = {
+            "id" = "QIBOlfKF";
+            "file" = "vexbot-3.3.0+mc26.2.jar";
+            "hash" = "sha512-7muqLlv4jQPIs4Zl/vwlM++WkRInMR5/5ZhtIk6eVIdQEZsCIdq261bJBRLhQNTiHLiuHNUV6Dd+MwMw2DI72Q==";
+        };
+        _bgCYYVTY = {
+            "id" = "bgCYYVTY";
+            "file" = "vexbot-3.3.0+mc26.3.jar";
+            "hash" = "sha512-9NTaGxy4nO4KDQ0gmkPX/AmtsjI+BGACLhuXHRP8qpxQuy/4o1+LbBN3PLs6+sMX+eIiUbaawAyd4GaveJEW/g==";
+        };
+        _srrUUGw0 = {
+            "id" = "srrUUGw0";
+            "file" = "vexbot-3.3.0+mc26.4.jar";
+            "hash" = "sha512-Z3b/hfzPZsz21Qu2TEZufWjfOfFdi3xiQp13wz2nJErE8TxplM/EVkkRLcRyN+7iDTY/2bFD5pNajcb+gZEIqw==";
+        };
+        _X0SA1JmF = {
+            "id" = "X0SA1JmF";
+            "file" = "vexbot-paper-3.3.0+paper-mc1.21.10.jar";
+            "hash" = "sha512-PNAl8CeRs4U2S2TbPO48+lM6VTG6Wki0C6PGU3uBk4TtsRZ0JWbyeJBKVyv5UFU/ON1LZLKkehUyoiaM6X3iaw==";
+        };
+        _coANRnJJ = {
+            "id" = "coANRnJJ";
+            "file" = "vexbot-paper-3.3.0+paper-mc1.21.11.jar";
+            "hash" = "sha512-gumEdpqoZzKnZSVZ7XDHrYsoq+1vuTmWT3o3fFomNFxtfWm8/+aSZzATnt0HhVHKYQJL2egkArvtaMB0rPYzMg==";
+        };
+        _5wribCZx = {
+            "id" = "5wribCZx";
+            "file" = "vexbot-paper-3.3.0+paper-mc26.1.2.jar";
+            "hash" = "sha512-lo8HYvPPzSzC9HyeZpjrDRexsWmQdxt6T4Q/S61nKhAMXntiATftsdQv9MYrwg0Kj1HgvEAfAJZKt9w51Scdzw==";
+        };
+        _PvFnT7zf = {
+            "id" = "PvFnT7zf";
+            "file" = "vexbot-paper-3.3.0+paper-mc26.2.jar";
+            "hash" = "sha512-6wX4vHPxobkKMnS1WLSdCjI8Quvh7i7ps2QySTbYHaAKMRsb33zOx+c/0sfOEKrTBlUchp5d+nYNkusFoBt3+A==";
+        };
+        _CEbI42Z5 = {
+            "id" = "CEbI42Z5";
+            "file" = "vexbot-paper-3.3.0+paper-mc26.3.jar";
+            "hash" = "sha512-xK+JMRCP8a0u2GJ0+rtoxMX5ZZmK2E5OKnUVEz+4iGAgoBd2zSieK9geRxljpXztuev1zc3joJriNJ7NAV8Eeg==";
+        };
+        _l579Q5Hk = {
+            "id" = "l579Q5Hk";
+            "file" = "vexbot-paper-3.3.0+paper-mc26.4.jar";
+            "hash" = "sha512-KOzWtNAbmPV5enYmdIYimLt/SDmzgPpMMYxuRb+CcRommWvGCDgyAGqZfR/V0utbsv11LiW/V+w81Te0MtkTLA==";
+        };
+        _5fVagm1A = {
+            "id" = "5fVagm1A";
+            "file" = "vexbot-3.3.16+mc1.21.10.jar";
+            "hash" = "sha512-ZEgmvXSQM+asaAXDho2SYQ41pRwRz+WnMZKAzV8G+rlbZgEDKTTYbgb8AaIABNW/IlyUJ2FLc7k1LGC+nC/4uA==";
+        };
+        _SnOtamHW = {
+            "id" = "SnOtamHW";
+            "file" = "vexbot-3.3.16+mc1.21.11.jar";
+            "hash" = "sha512-4fmlsI8PC/Ir1JqSbcVpEmzSvXxq1yCWr5/fgcxPcyzLX54hrP5UlDu+Xk/+ptQsYSdrRTGNYn/w0JlR12l5RA==";
+        };
+        _TPWlVeRp = {
+            "id" = "TPWlVeRp";
+            "file" = "vexbot-3.3.16+mc26.1.2.jar";
+            "hash" = "sha512-RTibCMMfEiJ5w+LktYbKCVKGAVFi76+EJCO6clhaoN3Vs+U1xr0tjF/3PGnUPHyRrKPNqk6YdjN1aPp3TufP2w==";
+        };
+        _RhK4j5Ej = {
+            "id" = "RhK4j5Ej";
+            "file" = "vexbot-3.3.16+mc26.2.jar";
+            "hash" = "sha512-lfQUeAlk6jnAk0EXHG0+LC1M3b95SVocicbyRZ3rMzAckpNok2cFF2CyuvaZwTKRFrlVDu9cJie++KcwQHp5Iw==";
+        };
+        _KxiqjrIq = {
+            "id" = "KxiqjrIq";
+            "file" = "vexbot-3.3.16+mc26.3.jar";
+            "hash" = "sha512-S9/mirej+pMLvzhgbN7YFsmwNur9aMftpgEtrKKSnxsF61r0Veab9fikpF3GIZcwzUExNhNc5okUofqJMNdUcg==";
+        };
+        _YdF1weCD = {
+            "id" = "YdF1weCD";
+            "file" = "vexbot-3.3.16+mc26.4.jar";
+            "hash" = "sha512-ZdbLAAujEAEkeH5k9fvetPBHu2JRqA8Nn7UdFkmy39MTk1ZXX3NHJ1bKwgkicxuHlS54Rm//04TRjLTOI58P6Q==";
+        };
+        _6UMqLGvb = {
+            "id" = "6UMqLGvb";
+            "file" = "vexbot-paper-3.3.16+paper-mc1.21.10.jar";
+            "hash" = "sha512-7dhZpNTdY013KvsZ2pqO5xuLRXsBM/MC/SUYSsfQf7tL6pul3kX3H5CWEVEFFAK1LYzjK3x/7pxjnWnAi+XWEA==";
+        };
+        _meq6wLV0 = {
+            "id" = "meq6wLV0";
+            "file" = "vexbot-paper-3.3.16+paper-mc1.21.11.jar";
+            "hash" = "sha512-Le4DuL080n5tKHKWBffavNpigu2AoQrIsEzQdZlcN8tG2c4fwKdX1WflTFQIsa/iqUAxx228//FU8Kny8IN+hg==";
+        };
+        _k0IZZF5r = {
+            "id" = "k0IZZF5r";
+            "file" = "vexbot-paper-3.3.16+paper-mc26.1.2.jar";
+            "hash" = "sha512-5+q8/RwOvg1VEz37AmqKUkXTvNGME1iPE1skWotl5kuGpanrd/ES0av4xDk2mgDSHWyDG7/cEznzWpv9q5mEGQ==";
+        };
+        _bLEauStg = {
+            "id" = "bLEauStg";
+            "file" = "vexbot-paper-3.3.16+paper-mc26.2.jar";
+            "hash" = "sha512-HONUpdMz/5lNr4/nchXPkaxYbGrC+sTc0LdQ3Kn3TUg5gDNhnxzN0nIQbwFhGHC+7+0DZnZ6U3CRtMgMVZyLbA==";
+        };
+        _3Mfs0ugL = {
+            "id" = "3Mfs0ugL";
+            "file" = "vexbot-paper-3.3.16+paper-mc26.3.jar";
+            "hash" = "sha512-rTUnne4BkV/L7f7MfRyHPHJm+3ccUzSFQ6ZwoFq0NbKnBPsooV+SFVrkh2tutzLx11SpMq9c9GcXgFdoxN8mag==";
+        };
+        _Mq0B14HS = {
+            "id" = "Mq0B14HS";
+            "file" = "vexbot-paper-3.3.16+paper-mc26.4.jar";
+            "hash" = "sha512-0L7OgTAfNaxsyyB3QGp6nzcqJLho5eC0dQerqg+xGmagkDL64iqzU5KnicMyKvOjBM9CdTgb+6OlcdBshb/5zQ==";
+        };
     in {
         "ZDJ0UMb4" = _ZDJ0UMb4;
         "j8s80b5m" = _j8s80b5m;
@@ -788,10 +908,36 @@ let
         "WU5RNxwS" = _WU5RNxwS;
         "uVqDjLm0" = _uVqDjLm0;
         "nG7zNzto" = _nG7zNzto;
-        "fabric-1.21.11" = _k9luRQEr;
-        "fabric-26.1.2" = _mkTXVHdB;
-        "fabric-26.2" = _inqdKdAg;
-        "fabric-26.3" = _LGS9mSFZ;
+        "ZVjAefbL" = _ZVjAefbL;
+        "1e6x0leb" = _1e6x0leb;
+        "dliRlkdQ" = _dliRlkdQ;
+        "QIBOlfKF" = _QIBOlfKF;
+        "bgCYYVTY" = _bgCYYVTY;
+        "srrUUGw0" = _srrUUGw0;
+        "X0SA1JmF" = _X0SA1JmF;
+        "coANRnJJ" = _coANRnJJ;
+        "5wribCZx" = _5wribCZx;
+        "PvFnT7zf" = _PvFnT7zf;
+        "CEbI42Z5" = _CEbI42Z5;
+        "l579Q5Hk" = _l579Q5Hk;
+        "5fVagm1A" = _5fVagm1A;
+        "SnOtamHW" = _SnOtamHW;
+        "TPWlVeRp" = _TPWlVeRp;
+        "RhK4j5Ej" = _RhK4j5Ej;
+        "KxiqjrIq" = _KxiqjrIq;
+        "YdF1weCD" = _YdF1weCD;
+        "6UMqLGvb" = _6UMqLGvb;
+        "meq6wLV0" = _meq6wLV0;
+        "k0IZZF5r" = _k0IZZF5r;
+        "bLEauStg" = _bLEauStg;
+        "3Mfs0ugL" = _3Mfs0ugL;
+        "Mq0B14HS" = _Mq0B14HS;
+        "fabric-1.21.11" = _SnOtamHW;
+        "fabric-26.1.2" = _TPWlVeRp;
+        "fabric-26.2" = _RhK4j5Ej;
+        "fabric-26.3" = _KxiqjrIq;
+        "fabric-1.21.10" = _5fVagm1A;
+        "fabric-26.4" = _YdF1weCD;
         "paper-1.21" = _fAA3RI4E;
         "paper-1.21.1" = _fAA3RI4E;
         "paper-1.21.2" = _fAA3RI4E;
@@ -802,11 +948,12 @@ let
         "paper-1.21.7" = _fAA3RI4E;
         "paper-1.21.8" = _fAA3RI4E;
         "paper-1.21.9" = _fAA3RI4E;
-        "paper-1.21.10" = _fAA3RI4E;
-        "paper-1.21.11" = _Wdct1JBi;
-        "paper-26.1.2" = _WU5RNxwS;
-        "paper-26.2" = _uVqDjLm0;
-        "paper-26.3" = _nG7zNzto;
+        "paper-1.21.10" = _6UMqLGvb;
+        "paper-1.21.11" = _meq6wLV0;
+        "paper-26.1.2" = _k0IZZF5r;
+        "paper-26.2" = _bLEauStg;
+        "paper-26.3" = _3Mfs0ugL;
+        "paper-26.4" = _Mq0B14HS;
         "pkg-1.1" = _ZDJ0UMb4;
         "pkg-1.2" = _j8s80b5m;
         "pkg-1.3" = _Z57eE9Kd;
@@ -938,7 +1085,31 @@ let
         "pkg-3.2.34+paper-mc26.1.2" = _WU5RNxwS;
         "pkg-3.2.34+paper-mc26.2" = _uVqDjLm0;
         "pkg-3.2.34+paper-mc26.3" = _nG7zNzto;
-        "default" = _nG7zNzto;
+        "pkg-3.3.0+mc1.21.10" = _ZVjAefbL;
+        "pkg-3.3.0+mc1.21.11" = _1e6x0leb;
+        "pkg-3.3.0+mc26.1.2" = _dliRlkdQ;
+        "pkg-3.3.0+mc26.2" = _QIBOlfKF;
+        "pkg-3.3.0+mc26.3" = _bgCYYVTY;
+        "pkg-3.3.0+mc26.4" = _srrUUGw0;
+        "pkg-3.3.0+paper-mc1.21.10" = _X0SA1JmF;
+        "pkg-3.3.0+paper-mc1.21.11" = _coANRnJJ;
+        "pkg-3.3.0+paper-mc26.1.2" = _5wribCZx;
+        "pkg-3.3.0+paper-mc26.2" = _PvFnT7zf;
+        "pkg-3.3.0+paper-mc26.3" = _CEbI42Z5;
+        "pkg-3.3.0+paper-mc26.4" = _l579Q5Hk;
+        "pkg-3.3.16+mc1.21.10" = _5fVagm1A;
+        "pkg-3.3.16+mc1.21.11" = _SnOtamHW;
+        "pkg-3.3.16+mc26.1.2" = _TPWlVeRp;
+        "pkg-3.3.16+mc26.2" = _RhK4j5Ej;
+        "pkg-3.3.16+mc26.3" = _KxiqjrIq;
+        "pkg-3.3.16+mc26.4" = _YdF1weCD;
+        "pkg-3.3.16+paper-mc1.21.10" = _6UMqLGvb;
+        "pkg-3.3.16+paper-mc1.21.11" = _meq6wLV0;
+        "pkg-3.3.16+paper-mc26.1.2" = _k0IZZF5r;
+        "pkg-3.3.16+paper-mc26.2" = _bLEauStg;
+        "pkg-3.3.16+paper-mc26.3" = _3Mfs0ugL;
+        "pkg-3.3.16+paper-mc26.4" = _Mq0B14HS;
+        "default" = _Mq0B14HS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vexbot";

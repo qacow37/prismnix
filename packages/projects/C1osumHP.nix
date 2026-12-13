@@ -61,6 +61,11 @@ let
             "file" = "Nichirin Katanas v1.0 26.3.zip";
             "hash" = "sha512-LaCDf9j5p8rP7EO5LstNU4zP2uMQalnsHb2MdgPdek1eB2zXwlUs9NAH0jou5O7qBVzEFvS7Bw1DH9TOWto+bA==";
         };
+        _7iWtH0zJ = {
+            "id" = "7iWtH0zJ";
+            "file" = "Nichirin Katanas v1.0 26.4.zip";
+            "hash" = "sha512-nbS42Ss4k4FSBJK4hEaCdR90izztO2JOue5nG422J7Hz/K8ml68fBJzBB68ZeCxLf6FGU3yR9+AWIu8ND/D/xw==";
+        };
     in {
         "xja3ItHE" = _xja3ItHE;
         "kF557GjF" = _kF557GjF;
@@ -74,6 +79,7 @@ let
         "erdxofoS" = _erdxofoS;
         "MFkd66nF" = _MFkd66nF;
         "OcA4Dqwy" = _OcA4Dqwy;
+        "7iWtH0zJ" = _7iWtH0zJ;
         "minecraft-1.21.11" = _xja3ItHE;
         "minecraft-1.21.9" = _kF557GjF;
         "minecraft-1.21.10" = _kF557GjF;
@@ -87,8 +93,9 @@ let
         "minecraft-26.1.2" = _erdxofoS;
         "minecraft-26.2" = _MFkd66nF;
         "minecraft-26.3" = _OcA4Dqwy;
-        "pkg-v1.0" = _OcA4Dqwy;
-        "default" = _OcA4Dqwy;
+        "minecraft-26.4" = _7iWtH0zJ;
+        "pkg-v1.0" = _7iWtH0zJ;
+        "default" = _7iWtH0zJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nichirin-katanas";

@@ -551,6 +551,31 @@ let
             "file" = "tooltipoverhaul-neoforge-1.21.1-2.1.1.jar";
             "hash" = "sha512-/2Zy2bBlHXyo6AZB/s0KC8jaOTmc6eKvL6kzNw9heNfFUMpO2nFQv856Zl8rsWD9YHFW2toz/Q0u+uRodS69QQ==";
         };
+        _wZDeKp4m = {
+            "id" = "wZDeKp4m";
+            "file" = "tooltipoverhaul-fabric-1.20.1-2.2.0.jar";
+            "hash" = "sha512-nqVwm4jEi7lzXdwOdVyXLMKYgyJ/Y59Y+UyZIra+7tmSX1JtKTM5WEi+0fguiSfAul6uxUfHaE7MbAp/Sxf/BQ==";
+        };
+        _WX25SJDP = {
+            "id" = "WX25SJDP";
+            "file" = "tooltipoverhaul-forge-1.20.1-2.2.0.jar";
+            "hash" = "sha512-Jqnqy8NXDD8n6f5TZJTT+MUk4Jnn1nkZymcWZzI2f4TWXGyQY9P+t/ZcZqc1lbxKNIRWh5MGVh3lJNQqLMYXBA==";
+        };
+        _H6QyWKca = {
+            "id" = "H6QyWKca";
+            "file" = "tooltipoverhaul-fabric-1.21.1-2.2.0.jar";
+            "hash" = "sha512-3KwGf+M19hcEUEhpHl4JKze2f2Lo+p1gcTlRC6MP7HX48ma/qohNJjreaQC66D+Io0SH3lk+3b9YNqqS2tbDLQ==";
+        };
+        _3epQFvqo = {
+            "id" = "3epQFvqo";
+            "file" = "tooltipoverhaul-forge-1.21.1-2.2.0.jar";
+            "hash" = "sha512-evfTJFoM7OyOJGBBoGNCF4oJ3Y1FRj1LYhiQExSa3Sr4Nkil81fUiPlLjruBZC8BJg9hP29OdadVvF+pstRAAw==";
+        };
+        _e3819NV7 = {
+            "id" = "e3819NV7";
+            "file" = "tooltipoverhaul-neoforge-1.21.1-2.2.0.jar";
+            "hash" = "sha512-x/iOkKpxedOPPZrks08zIi7Fk2r+07wlOLjUK2gbwGmhc4m1vLTPnCLgwrMDc7FRD7VE5aJx82TUusZ2M3cr+A==";
+        };
     in {
         "Qyue7qRN" = _Qyue7qRN;
         "XLqxRPzw" = _XLqxRPzw;
@@ -662,19 +687,24 @@ let
         "u4ffBmIZ" = _u4ffBmIZ;
         "pFpfddlL" = _pFpfddlL;
         "6rCzIIDA" = _6rCzIIDA;
-        "fabric-1.20" = _QGf084v4;
-        "fabric-1.20.1" = _QGf084v4;
-        "fabric-1.21" = _nRLwcZhj;
-        "fabric-1.21.1" = _nRLwcZhj;
+        "wZDeKp4m" = _wZDeKp4m;
+        "WX25SJDP" = _WX25SJDP;
+        "H6QyWKca" = _H6QyWKca;
+        "3epQFvqo" = _3epQFvqo;
+        "e3819NV7" = _e3819NV7;
+        "fabric-1.20" = _wZDeKp4m;
+        "fabric-1.20.1" = _wZDeKp4m;
+        "fabric-1.21" = _H6QyWKca;
+        "fabric-1.21.1" = _H6QyWKca;
         "fabric-1.21.5" = _LmjmlZtu;
         "fabric-26.1.2" = _vjmAXQQv;
-        "forge-1.20" = _u4ffBmIZ;
-        "forge-1.20.1" = _u4ffBmIZ;
-        "forge-1.21" = _pFpfddlL;
-        "forge-1.21.1" = _pFpfddlL;
+        "forge-1.20" = _WX25SJDP;
+        "forge-1.20.1" = _WX25SJDP;
+        "forge-1.21" = _3epQFvqo;
+        "forge-1.21.1" = _3epQFvqo;
         "forge-1.21.5" = _nUlwR5LX;
-        "neoforge-1.21" = _6rCzIIDA;
-        "neoforge-1.21.1" = _6rCzIIDA;
+        "neoforge-1.21" = _e3819NV7;
+        "neoforge-1.21.1" = _e3819NV7;
         "neoforge-1.21.5" = _HanU7vMk;
         "neoforge-26.1.2" = _wzGCWrqp;
         "pkg-1.0.0" = _kS9HuCgY;
@@ -701,7 +731,8 @@ let
         "pkg-2.0.7" = _zHL7vnJP;
         "pkg-2.1.0" = _wzGCWrqp;
         "pkg-2.1.1" = _6rCzIIDA;
-        "default" = _6rCzIIDA;
+        "pkg-2.2.0" = _e3819NV7;
+        "default" = _e3819NV7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tooltip-overhaul";

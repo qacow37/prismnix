@@ -246,6 +246,11 @@ let
             "file" = "shape-shifter-curse-addon-8.0.1-dev.173+1.21.1.jar";
             "hash" = "sha512-D0rVGLXFyWToqlRgXX0EhmNKZl56gbGFcyIBv0l4fsFDdg5mE/hPuCl/qimIV4VxBv6GUh7gGDE5H/w9HL5RYg==";
         };
+        _Iz95NbKE = {
+            "id" = "Iz95NbKE";
+            "file" = "shape-shifter-curse-addon-8.0.1-dev.216+1.21.1.jar";
+            "hash" = "sha512-E3cOT8fOmhAso41mHhWsTxhcJDqRk21i6uApOxbJxBenSYSciVahMoC/JERwYcqtrUVSv2zRkj/3kkZQ+gsjHw==";
+        };
     in {
         "LworypNJ" = _LworypNJ;
         "zWsJexDC" = _zWsJexDC;
@@ -296,9 +301,10 @@ let
         "KIvdvuTg" = _KIvdvuTg;
         "zlapfXMb" = _zlapfXMb;
         "OSCfa5pV" = _OSCfa5pV;
+        "Iz95NbKE" = _Iz95NbKE;
         "fabric-1.20.1" = _KWtJteVj;
-        "fabric-1.21.1" = _OSCfa5pV;
-        "neoforge-1.21.1" = _OSCfa5pV;
+        "fabric-1.21.1" = _Iz95NbKE;
+        "neoforge-1.21.1" = _Iz95NbKE;
         "pkg-1.0.0" = _LworypNJ;
         "pkg-1.1.3" = _zWsJexDC;
         "pkg-1.1.3.1" = _b3HreUln;
@@ -348,7 +354,8 @@ let
         "pkg-8.0.1-dev.173+1.21.1" = _KIvdvuTg;
         "pkg-8.0.1-dev.173+1.21.1-hotfix" = _zlapfXMb;
         "pkg-8.0.1-dev.173+1.21.1-hotfix2" = _OSCfa5pV;
-        "default" = _OSCfa5pV;
+        "pkg-8.0.1-dev.216+1.21.1" = _Iz95NbKE;
+        "default" = _Iz95NbKE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shape-shifter-curse-addon";

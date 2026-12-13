@@ -111,6 +111,11 @@ let
             "file" = "statuseffecttimer-2.0.0+26.3.jar";
             "hash" = "sha512-fcItQpWmcz630leOQtSQwtR1wWMv9tWmtalkDMp2KkLbgDWw8R6f7sdw6dE+jmCjDev+USe9jioC9lJy1mm+IA==";
         };
+        _9n34518X = {
+            "id" = "9n34518X";
+            "file" = "statuseffecttimer-2.0.0+26.4.jar";
+            "hash" = "sha512-ksD8oBFuCybPa6YSf50yIu+6ZaB7BQA2d3yTYI/VVKja4FnV+ohaQhT67ZfCIlwxj8a+H5mLv8FTi2MRyfg8nQ==";
+        };
     in {
         "F4nLQ9qU" = _F4nLQ9qU;
         "704IiwGB" = _704IiwGB;
@@ -134,6 +139,7 @@ let
         "PJ07XgGC" = _PJ07XgGC;
         "hflAhCeh" = _hflAhCeh;
         "NfHPutHW" = _NfHPutHW;
+        "9n34518X" = _9n34518X;
         "fabric-1.16.5" = _DmQmn3Te;
         "fabric-1.17" = _704IiwGB;
         "fabric-1.17.1" = _aAQxDXii;
@@ -169,6 +175,7 @@ let
         "fabric-26.1.2" = _PJ07XgGC;
         "fabric-26.2" = _hflAhCeh;
         "fabric-26.3" = _NfHPutHW;
+        "fabric-26.4" = _9n34518X;
         "pkg-1.0.1" = _F4nLQ9qU;
         "pkg-1.0.2" = _704IiwGB;
         "pkg-1.0.3" = _Fldk6PQJ;
@@ -191,7 +198,8 @@ let
         "pkg-2.0.0+26.1" = _PJ07XgGC;
         "pkg-2.0.0+26.2" = _hflAhCeh;
         "pkg-2.0.0+26.3" = _NfHPutHW;
-        "default" = _NfHPutHW;
+        "pkg-2.0.0+26.4" = _9n34518X;
+        "default" = _9n34518X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "statuseffecttimer";

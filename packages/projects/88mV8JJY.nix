@@ -61,6 +61,11 @@ let
             "file" = "EcoBal-1.0.2.jar";
             "hash" = "sha512-CKupZDs9cb5zrICeumF2YA8jpkREzWM4+nbItAP+j3fuMWHIrgKP1QLrFv6GQ3kbv9FkZqI/rriY+O4GPbfTqg==";
         };
+        _O4BtGWSf = {
+            "id" = "O4BtGWSf";
+            "file" = "EcoBal-1.0.2.jar";
+            "hash" = "sha512-Uj/YksxR4vE6enp1AA8iy+9El+e04x47xcT9R/8t9LMrvhBkTBQQZEh3w/OOqk5sLDlFLrWYNG7Eol70/xUM6g==";
+        };
     in {
         "ys2ihyMe" = _ys2ihyMe;
         "JldPopq7" = _JldPopq7;
@@ -74,6 +79,7 @@ let
         "RirtpQvM" = _RirtpQvM;
         "EkHdoPl5" = _EkHdoPl5;
         "nBbhDwWd" = _nBbhDwWd;
+        "O4BtGWSf" = _O4BtGWSf;
         "fabric-1.21.9" = _Qe4wd0wX;
         "fabric-1.21.10" = _Qe4wd0wX;
         "fabric-1.21.6" = _YEv3AYeL;
@@ -87,10 +93,11 @@ let
         "fabric-26.3" = _EkHdoPl5;
         "fabric-26.4-pre-2" = _nBbhDwWd;
         "fabric-26.4-pre-1" = _nBbhDwWd;
+        "fabric-26.4" = _O4BtGWSf;
         "pkg-1.0.0" = _JldPopq7;
         "pkg-1.0.1" = _qmGFGaBL;
-        "pkg-1.0.2" = _nBbhDwWd;
-        "default" = _nBbhDwWd;
+        "pkg-1.0.2" = _O4BtGWSf;
+        "default" = _O4BtGWSf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ecobal";

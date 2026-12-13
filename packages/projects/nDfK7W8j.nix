@@ -306,6 +306,16 @@ let
             "file" = "fletchingrecipe-fabric-26.1.2-26.1.2.4.jar";
             "hash" = "sha512-fwhQYoVhtyS9K/QxgIM1ty4rhtgb9QjNy10W6tb6IX6ZRf7dq53Hs8/wWocvSmVJxK6HQEKR/zxhPQKf2kh9ww==";
         };
+        _aJiwC8pa = {
+            "id" = "aJiwC8pa";
+            "file" = "fletchingrecipe-neoforge-26.4-26.4.0.0.jar";
+            "hash" = "sha512-n4Udp/oOf/aMMdN138pq0hwrEn3p61sB4hQfofevSz7qq03kFgSdq/UlwBGcq4u+nVtFAzRybMhB5p+QE2ldng==";
+        };
+        _sIJmq88J = {
+            "id" = "sIJmq88J";
+            "file" = "fletchingrecipe-fabric-26.4-26.4.0.0.jar";
+            "hash" = "sha512-aWfgORzMQczw1Bf1OyCe/hFjTdWknxnmYSVkSghNzm2HHSoisFECxjq9BKIrkk6aG5P2m8d60SMbnsVIZqrdFQ==";
+        };
     in {
         "s43Qf4WD" = _s43Qf4WD;
         "teH6YXaM" = _teH6YXaM;
@@ -368,6 +378,8 @@ let
         "UO6zyhpk" = _UO6zyhpk;
         "J69x2KRX" = _J69x2KRX;
         "W3MRo06E" = _W3MRo06E;
+        "aJiwC8pa" = _aJiwC8pa;
+        "sIJmq88J" = _sIJmq88J;
         "fabric-1.20.1" = _7v7sNaww;
         "fabric-1.21.1" = _vDkysYSs;
         "fabric-1.21.10" = _v2WTFh25;
@@ -378,6 +390,7 @@ let
         "fabric-26.1.2" = _W3MRo06E;
         "fabric-26.2" = _u0sF9J2K;
         "fabric-26.3" = _7enQClzn;
+        "fabric-26.4" = _sIJmq88J;
         "forge-1.20.1" = _fpoMi78z;
         "forge-1.21.10" = _181W4L5T;
         "forge-1.21.11" = _mSpAPWGU;
@@ -390,6 +403,7 @@ let
         "neoforge-26.1.2" = _J69x2KRX;
         "neoforge-26.2" = _UO6zyhpk;
         "neoforge-26.3" = _CGYc9j4I;
+        "neoforge-26.4" = _aJiwC8pa;
         "pkg-1.0.0+1.20.1-fabric" = _s43Qf4WD;
         "pkg-1.0.0+1.20.1-forge" = _teH6YXaM;
         "pkg-1.0.0+1.21.1-fabric" = _oWgsncTB;
@@ -441,7 +455,8 @@ let
         "pkg-26.3.0.2" = _7enQClzn;
         "pkg-26.2.0.2" = _UO6zyhpk;
         "pkg-26.1.2.4" = _W3MRo06E;
-        "default" = _W3MRo06E;
+        "pkg-26.4.0.0" = _sIJmq88J;
+        "default" = _sIJmq88J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fletching-recipe";

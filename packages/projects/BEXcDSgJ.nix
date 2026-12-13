@@ -66,6 +66,16 @@ let
             "file" = "sulfur-caves-plus-neoforge-1.1.8-26.3-neoforge.jar";
             "hash" = "sha512-lt1vadAZ0tczYPR/TDcgNNP8gwfsgeSSVGJmcKviyoPpGYcze7iOJpNhfq8EC01QWYQ3xnYGt+gp7F7LXhTY3w==";
         };
+        _2TnMyKI3 = {
+            "id" = "2TnMyKI3";
+            "file" = "sulfurcavesplus-1.1.9-26.4.jar";
+            "hash" = "sha512-4svFt89s1Y5671yozeXS+rzHh1BDsDReQAk7v4qEcHS8/D8sFOEXjOToN4dyKahT6etT8Pn7hzqnQUG7lt6pHw==";
+        };
+        _bfIfhQPB = {
+            "id" = "bfIfhQPB";
+            "file" = "sulfur-caves-plus-neoforge-1.1.9-26.4-neoforge.jar";
+            "hash" = "sha512-017TbuX7U2u7axYsl4JjjLWvSpBAMwbLtwK/n1mTIjYK3V8ZoIdHaITgpRp0Kr6mIQj/NMhHSz2BAen7tq57ow==";
+        };
     in {
         "GsHu1eBu" = _GsHu1eBu;
         "QIPmQNpQ" = _QIPmQNpQ;
@@ -80,6 +90,8 @@ let
         "YwS2Eo2W" = _YwS2Eo2W;
         "fNqAEywU" = _fNqAEywU;
         "w6M8aYNj" = _w6M8aYNj;
+        "2TnMyKI3" = _2TnMyKI3;
+        "bfIfhQPB" = _bfIfhQPB;
         "fabric-26.2-snapshot-3" = _GsHu1eBu;
         "fabric-26.2-snapshot-4" = _ksAs9lBQ;
         "fabric-26.2-snapshot-5" = _A0slh3PG;
@@ -87,8 +99,10 @@ let
         "fabric-26.2-snapshot-7" = _XosoL2sg;
         "fabric-26.2" = _420mJwAp;
         "fabric-26.3" = _fNqAEywU;
+        "fabric-26.4" = _2TnMyKI3;
         "neoforge-26.2" = _YwS2Eo2W;
         "neoforge-26.3" = _w6M8aYNj;
+        "neoforge-26.4" = _bfIfhQPB;
         "pkg-1.0.0" = _GsHu1eBu;
         "pkg-1.1.0" = _QIPmQNpQ;
         "pkg-1.1.1" = _ksAs9lBQ;
@@ -99,7 +113,8 @@ let
         "pkg-1.1.6" = _9PO2g34j;
         "pkg-1.1.7" = _YwS2Eo2W;
         "pkg-1.1.8" = _w6M8aYNj;
-        "default" = _w6M8aYNj;
+        "pkg-1.1.9" = _bfIfhQPB;
+        "default" = _bfIfhQPB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sulfur-caves-plus";

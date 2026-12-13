@@ -21,21 +21,29 @@ let
             "file" = "autoreplants-1.3.0.jar";
             "hash" = "sha512-mEf3J64X6XFqph214r7ajHtpj0JGlwW8Ax2UAgV0zDzbAD2VgdondzNrKw1f8gFe0E7Hz78LWgioFIzuzSitnQ==";
         };
+        _VhBGLnbi = {
+            "id" = "VhBGLnbi";
+            "file" = "autoreplants-1.3.1.jar";
+            "hash" = "sha512-y4NNIjMeElfjKbc+SQvewroBzrgX9n5/Xj8ydOzHBi72I9yW9pBB2PZYvjFi7AQNRkMyBnzGHV3K1p88qxCKKQ==";
+        };
     in {
         "bxi2Nor3" = _bxi2Nor3;
         "DJpKiZyx" = _DJpKiZyx;
         "m4Mvmki6" = _m4Mvmki6;
         "Alp8fHEM" = _Alp8fHEM;
-        "fabric-26.1" = _Alp8fHEM;
-        "fabric-26.1.1" = _Alp8fHEM;
-        "fabric-26.1.2" = _Alp8fHEM;
-        "fabric-26.2" = _Alp8fHEM;
-        "fabric-26.3" = _Alp8fHEM;
+        "VhBGLnbi" = _VhBGLnbi;
+        "fabric-26.1" = _VhBGLnbi;
+        "fabric-26.1.1" = _VhBGLnbi;
+        "fabric-26.1.2" = _VhBGLnbi;
+        "fabric-26.2" = _VhBGLnbi;
+        "fabric-26.3" = _VhBGLnbi;
+        "fabric-26.4" = _VhBGLnbi;
         "pkg-1.0.0" = _bxi2Nor3;
         "pkg-1.1.0" = _DJpKiZyx;
         "pkg-1.2.1" = _m4Mvmki6;
         "pkg-1.3.0" = _Alp8fHEM;
-        "default" = _Alp8fHEM;
+        "pkg-1.3.1" = _VhBGLnbi;
+        "default" = _VhBGLnbi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autoreplants";

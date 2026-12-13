@@ -41,6 +41,11 @@ let
             "file" = "MotionBlurX-mc+26.3.jar";
             "hash" = "sha512-lKDpivq/rMb5s5loTtmW9VECc0b17xULNa+aaE9LXVOIAH7y1tKEODpzv7KlgYdS3bcBBnIyKeYujLrv+VJjHA==";
         };
+        _2katcfLm = {
+            "id" = "2katcfLm";
+            "file" = "MotionBlurX-mc+26.4.jar";
+            "hash" = "sha512-QCGpoe0tRU8iSdRJ6aI4T2jCdrvOm7bHBoYTPAYgFr2AOFT3vL7/QMxVDOfOIT+kReT4qt8j6FleFAxC0JvmzA==";
+        };
     in {
         "jcZkX8qu" = _jcZkX8qu;
         "P5NcvyCr" = _P5NcvyCr;
@@ -50,6 +55,7 @@ let
         "SUTj3Rdb" = _SUTj3Rdb;
         "YaUGxQr1" = _YaUGxQr1;
         "ODDVGYNb" = _ODDVGYNb;
+        "2katcfLm" = _2katcfLm;
         "fabric-1.21.11" = _jcZkX8qu;
         "fabric-26.1" = _P5NcvyCr;
         "fabric-26.1.1" = _P5NcvyCr;
@@ -65,8 +71,9 @@ let
         "fabric-1.21.4" = _SUTj3Rdb;
         "fabric-26.2" = _YaUGxQr1;
         "fabric-26.3" = _ODDVGYNb;
-        "pkg-1.0" = _ODDVGYNb;
-        "default" = _ODDVGYNb;
+        "fabric-26.4" = _2katcfLm;
+        "pkg-1.0" = _2katcfLm;
+        "default" = _2katcfLm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "motion-blur-x";

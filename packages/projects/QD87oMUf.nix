@@ -96,6 +96,21 @@ let
             "file" = "invisibleframes-forge-2.0.1+26.3.jar";
             "hash" = "sha512-5GPjmb0G4z7csbzkxS2zELKIIDBkADVGl4w92Eh6HZwb8ix8RyK1+J0HwodWxucBedhpp98RNIkKjfgSP8RKDg==";
         };
+        _LoB4clGl = {
+            "id" = "LoB4clGl";
+            "file" = "invisibleframes-forge-2.0.1+26.4.jar";
+            "hash" = "sha512-/w1rX40qm6kvjrz7wmEbVUOAzNIG0juMYqMM+y6y0UOXZ5jOo5EaQObiJkvT68BT2eFpOacF2p39PE27y6Vdiw==";
+        };
+        _3Y4MCQga = {
+            "id" = "3Y4MCQga";
+            "file" = "invisibleframes-neoforge-2.0.1+26.4.jar";
+            "hash" = "sha512-OFTQ6Y3duNnH4ntD8MmyYzUk7O/4/lQDOHeIE8NE+77FJjx5WaEAGf7HOKDR7WYZAC5RkDjnESi/w9T8gNyp0A==";
+        };
+        _uDVNhWTq = {
+            "id" = "uDVNhWTq";
+            "file" = "invisibleframes-fabric-2.0.1+26.4.jar";
+            "hash" = "sha512-u/cy0/xpr52IDEW0XBZxInw9WO+2KQjJM9IqZx9dPfOuALpwhcKUA3feyKQcQM6bTCD3/tU0LtWw0DP8uecFHw==";
+        };
     in {
         "cCVN4r8Y" = _cCVN4r8Y;
         "CExaqOJ1" = _CExaqOJ1;
@@ -116,6 +131,9 @@ let
         "sWX11QEx" = _sWX11QEx;
         "BUWC4XNI" = _BUWC4XNI;
         "4gFstN8O" = _4gFstN8O;
+        "LoB4clGl" = _LoB4clGl;
+        "3Y4MCQga" = _3Y4MCQga;
+        "uDVNhWTq" = _uDVNhWTq;
         "fabric-1.19" = _cCVN4r8Y;
         "fabric-1.19.1" = _cCVN4r8Y;
         "fabric-1.19.2" = _cCVN4r8Y;
@@ -146,6 +164,7 @@ let
         "fabric-26.1.2" = _gv9BPKJC;
         "fabric-26.2" = _ELIgkzTp;
         "fabric-26.3" = _BUWC4XNI;
+        "fabric-26.4" = _uDVNhWTq;
         "quilt-1.19" = _cCVN4r8Y;
         "quilt-1.19.1" = _cCVN4r8Y;
         "quilt-1.19.2" = _cCVN4r8Y;
@@ -176,16 +195,19 @@ let
         "quilt-26.1.2" = _gv9BPKJC;
         "quilt-26.2" = _ELIgkzTp;
         "quilt-26.3" = _BUWC4XNI;
+        "quilt-26.4" = _uDVNhWTq;
         "forge-26.1" = _VQUiqcdl;
         "forge-26.1.1" = _VQUiqcdl;
         "forge-26.1.2" = _VQUiqcdl;
         "forge-26.2" = _r7VZ1OnO;
         "forge-26.3" = _4gFstN8O;
+        "forge-26.4" = _LoB4clGl;
         "neoforge-26.1" = _Vdn90Ycw;
         "neoforge-26.1.1" = _Vdn90Ycw;
         "neoforge-26.1.2" = _Vdn90Ycw;
         "neoforge-26.2" = _AtNZni4z;
         "neoforge-26.3" = _sWX11QEx;
+        "neoforge-26.4" = _3Y4MCQga;
         "pkg-1.0.0+1.19" = _cCVN4r8Y;
         "pkg-1.1.0+1.20" = _CExaqOJ1;
         "pkg-1.1.0+1.18.2" = _1SPsBMO9;
@@ -205,7 +227,10 @@ let
         "pkg-2.0.1+26.3-neoforge" = _sWX11QEx;
         "pkg-2.0.1+26.3-fabric" = _BUWC4XNI;
         "pkg-2.0.1+26.3-forge" = _4gFstN8O;
-        "default" = _4gFstN8O;
+        "pkg-2.0.1+26.4-forge" = _LoB4clGl;
+        "pkg-2.0.1+26.4-neoforge" = _3Y4MCQga;
+        "pkg-2.0.1+26.4-fabric" = _uDVNhWTq;
+        "default" = _uDVNhWTq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "invisible-frames-mod";

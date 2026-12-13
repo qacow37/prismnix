@@ -96,6 +96,11 @@ let
             "file" = "PVP_bot-0.0.15.jar";
             "hash" = "sha512-Y3XQ80OuiW8qslLd5KHtBRC5NxjVQLeBROa8zLSqADUPsS1pr/jGEJonWkf80xyCkWMOA+3rCdNplbLCt1qaxQ==";
         };
+        _bueUAOHj = {
+            "id" = "bueUAOHj";
+            "file" = "PVP_bot-0.0.16.jar";
+            "hash" = "sha512-1SLF7Nn/OCx9/TRvd+kXahNONdl784VzSpl5dbvfNLcDnq+zVDKaWOZi+Dz201G7dqRGzGpwvG7gehuy0S1TEA==";
+        };
     in {
         "Z97ewUFK" = _Z97ewUFK;
         "E7Yu6WrN" = _E7Yu6WrN;
@@ -116,8 +121,9 @@ let
         "mxPjnGCf" = _mxPjnGCf;
         "FhqUNe2S" = _FhqUNe2S;
         "X2QD1Ent" = _X2QD1Ent;
+        "bueUAOHj" = _bueUAOHj;
         "fabric-1.21.10" = _FhqUNe2S;
-        "fabric-1.21.11" = _X2QD1Ent;
+        "fabric-1.21.11" = _bueUAOHj;
         "pkg-0.0.1" = _Z97ewUFK;
         "pkg-0.0.2" = _E7Yu6WrN;
         "pkg-0.0.3" = _HGqVZ5t0;
@@ -137,7 +143,8 @@ let
         "pkg-0.0.13A" = _mxPjnGCf;
         "pkg-0.0.14-hotfix" = _FhqUNe2S;
         "pkg-0.0.15" = _X2QD1Ent;
-        "default" = _X2QD1Ent;
+        "pkg-0.0.16" = _bueUAOHj;
+        "default" = _bueUAOHj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pvp-bot-fabric";

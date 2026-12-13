@@ -121,6 +121,11 @@ let
             "file" = "ep-custom-capes-fabric-1.0.5-26.3.jar";
             "hash" = "sha512-6sseE3QkNLYuhN3z1hXFbkoqD9S/12uqepXC3mlS/IEy8jYeTA5gPKQPwKPWvXOP/os1lQbBjCOwpwfhF6ZCaQ==";
         };
+        _w0RHZl4S = {
+            "id" = "w0RHZl4S";
+            "file" = "ep-custom-capes-fabric-1.0.5-26.4.jar";
+            "hash" = "sha512-8OrdNuRd/MPhfjc+QPtjgUJ3l+Jd+NMuHyky3aFh6Has3V3RJp4wiqw21vmFMSpv8pZ9RcY8ffcKntFbKlIDlg==";
+        };
     in {
         "1VTWAVHx" = _1VTWAVHx;
         "YEivFw7N" = _YEivFw7N;
@@ -146,6 +151,7 @@ let
         "kyQrqdI5" = _kyQrqdI5;
         "u9HT4OKY" = _u9HT4OKY;
         "mRXgpuYF" = _mRXgpuYF;
+        "w0RHZl4S" = _w0RHZl4S;
         "fabric-1.19.4" = _a8d8tAq7;
         "fabric-1.20.1" = _GCRhbohw;
         "fabric-1.18.2" = _MrOoBjoH;
@@ -169,6 +175,7 @@ let
         "fabric-26.1.2" = _kyQrqdI5;
         "fabric-26.2" = _u9HT4OKY;
         "fabric-26.3" = _mRXgpuYF;
+        "fabric-26.4" = _w0RHZl4S;
         "quilt-1.20.1" = _GCRhbohw;
         "quilt-1.19.4" = _a8d8tAq7;
         "pkg-1.0.0" = _1VTWAVHx;
@@ -182,7 +189,8 @@ let
         "pkg-1.0.5+26.1.2" = _kyQrqdI5;
         "pkg-1.0.5+26.2" = _u9HT4OKY;
         "pkg-1.0.5+26.3" = _mRXgpuYF;
-        "default" = _mRXgpuYF;
+        "pkg-1.0.5+26.4" = _w0RHZl4S;
+        "default" = _w0RHZl4S;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-capes";

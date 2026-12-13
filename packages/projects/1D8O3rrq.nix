@@ -66,6 +66,11 @@ let
             "file" = "WeatherDisplay 1.21.11.jar";
             "hash" = "sha512-sLxZDnokgnp13Ifr1g5yMXQv/Xl4wJh8m2EZjqzl9UWooBpvDjgpHG0oKvM5inaaS5HTgVuWJKY3I6BKinb/pQ==";
         };
+        _ue9sRoev = {
+            "id" = "ue9sRoev";
+            "file" = "weatherdisplay 1.26.4.jar";
+            "hash" = "sha512-ff2mhqXQ2auEx2xIYjrc0WXAefNJM2YF1KU5/0dzCVHcDnsnSPcVSMXBpAkJKDNElmVB3HfeHhv8pDkbLwjSoQ==";
+        };
     in {
         "ZXeo4KfQ" = _ZXeo4KfQ;
         "30EDm2Jm" = _30EDm2Jm;
@@ -80,6 +85,7 @@ let
         "8xR7FGe8" = _8xR7FGe8;
         "j60TJfhB" = _j60TJfhB;
         "B27ARuhW" = _B27ARuhW;
+        "ue9sRoev" = _ue9sRoev;
         "fabric-1.19.2" = _ZXeo4KfQ;
         "fabric-1.19.3" = _30EDm2Jm;
         "fabric-1.21" = _MDJPBQXv;
@@ -90,13 +96,15 @@ let
         "fabric-1.21.7" = _8xR7FGe8;
         "fabric-1.21.8" = _j60TJfhB;
         "fabric-1.21.11" = _B27ARuhW;
+        "fabric-26.4" = _ue9sRoev;
         "neoforge-1.21.5" = _n5l0XeIr;
         "pkg-1.1.7" = _30EDm2Jm;
         "pkg-1.1.9" = _kIRQM1Ql;
         "pkg-1.2.0" = _wy50Rgln;
         "pkg-1.2.1+mc1.21.5" = _n5l0XeIr;
         "pkg-1.2.2" = _B27ARuhW;
-        "default" = _B27ARuhW;
+        "pkg-1.3.0" = _ue9sRoev;
+        "default" = _ue9sRoev;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "weatherdisplay";

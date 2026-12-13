@@ -386,6 +386,16 @@ let
             "file" = "marvelores-1.0.0-1.21.1.jar";
             "hash" = "sha512-oi3itEkzdY9J0lxzhl3Qkc6lHVCn4Xq0yR/Z71v/kLct/wuSMjAWZ3TMDeNU8nyiELkhZL8PXPZr5iEW32QV5w==";
         };
+        _rZZFsDpN = {
+            "id" = "rZZFsDpN";
+            "file" = "marvelores-1.0.3-26.3.jar";
+            "hash" = "sha512-Ql+k3ZP7n8Yj8dCPE7Mx3wzH24ad35P+W3VH+oZkIb1kOjopZ1swx3NBNl5QcIqXIo9NwEBvtmtP3eGg7ywKwA==";
+        };
+        _un65xVVv = {
+            "id" = "un65xVVv";
+            "file" = "marvelores-1.0.3-26.4.jar";
+            "hash" = "sha512-llzXTXWRJ4znBqrJQCTYz5a9KIsKSFW/vdimp0um8zZz3LGXM3KjvPzJN7CZOcq69GBIf8pFFFFbkKzHWbw4pQ==";
+        };
     in {
         "6jqIWOqd" = _6jqIWOqd;
         "NW2EJrfq" = _NW2EJrfq;
@@ -464,6 +474,8 @@ let
         "8aXNUVmw" = _8aXNUVmw;
         "TTQ2qqJg" = _TTQ2qqJg;
         "CDChAW4d" = _CDChAW4d;
+        "rZZFsDpN" = _rZZFsDpN;
+        "un65xVVv" = _un65xVVv;
         "fabric-1.21" = _hatV3h7Y;
         "fabric-1.21.1" = _CDChAW4d;
         "fabric-1.21.2" = _hatV3h7Y;
@@ -480,7 +492,8 @@ let
         "fabric-26.1.1" = _GOTinXrf;
         "fabric-26.1.2" = _GOTinXrf;
         "fabric-26.2" = _x5yijFXv;
-        "fabric-26.3" = _cuNoWvEa;
+        "fabric-26.3" = _rZZFsDpN;
+        "fabric-26.4" = _un65xVVv;
         "quilt-1.21" = _hatV3h7Y;
         "quilt-1.21.1" = _CDChAW4d;
         "quilt-1.21.2" = _hatV3h7Y;
@@ -497,7 +510,8 @@ let
         "quilt-26.1.1" = _GOTinXrf;
         "quilt-26.1.2" = _GOTinXrf;
         "quilt-26.2" = _x5yijFXv;
-        "quilt-26.3" = _cuNoWvEa;
+        "quilt-26.3" = _rZZFsDpN;
+        "quilt-26.4" = _un65xVVv;
         "forge-1.20.1" = _8aXNUVmw;
         "neoforge-1.21.1" = _TTQ2qqJg;
         "pkg-1.0.0-1.21" = _6jqIWOqd;
@@ -551,12 +565,13 @@ let
         "pkg-1.0.5-1.21.11" = _IxewkZhK;
         "pkg-1.0.8-26.1" = _GOTinXrf;
         "pkg-1.0.7-26.2" = _x5yijFXv;
-        "pkg-1.0.3-26.3" = _cuNoWvEa;
+        "pkg-1.0.3-26.3" = _rZZFsDpN;
         "pkg-1.0.6-1.21.11" = _SOcFJ4qa;
         "pkg-1.0.0-1.20.1-forge" = _8aXNUVmw;
         "pkg-1.0.0-1.21.1-neoforge" = _TTQ2qqJg;
         "pkg-1.0.0-1.21.1" = _CDChAW4d;
-        "default" = _CDChAW4d;
+        "pkg-1.0.3-26.4" = _un65xVVv;
+        "default" = _un65xVVv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "marvelores";

@@ -206,6 +206,76 @@ let
             "file" = "my-totem-sounds-1.0.2+26.3+fabric.jar";
             "hash" = "sha512-whoI/aOnUQjYgAi04JJ7rAHoccBgNyGFlHTEG4N5SDc1aAtSwq8VimgdVo11v4WiWmIik0OC5EBfEDMW32axrw==";
         };
+        _oRMQj4wo = {
+            "id" = "oRMQj4wo";
+            "file" = "my-totem-sounds-1.0.3+1.20.1+forge.jar";
+            "hash" = "sha512-cLi9gW3CamAfuJ/2UkG+k/cZtUEm3wJWxL7lKvvMGCOtmu2zwCkGCu5lDG4yq4q3u/eZr/00nHeuP5jm1WU4Ug==";
+        };
+        _NpC9YWxA = {
+            "id" = "NpC9YWxA";
+            "file" = "my-totem-sounds-1.0.3+1.21.1+neoforge.jar";
+            "hash" = "sha512-KYdtn9f0nBdBLKlE05osDKWSOJnI2z3iLco6iu/vQrj8n/0M9SSsGdCARMqhrbgqX9KP61lvLodQnC70cxtsHQ==";
+        };
+        _cFwzgO2R = {
+            "id" = "cFwzgO2R";
+            "file" = "my-totem-sounds-1.0.3+1.21.11+neoforge.jar";
+            "hash" = "sha512-kuNfhR/ZafiT+Ruq9Iy1j7/qfdceUJEZyHc5F1FdhD58b2KK0Kurzn7Ber4nE5Czk1piK/tqyAAh/ae5dpbidA==";
+        };
+        _mhCD0iNA = {
+            "id" = "mhCD0iNA";
+            "file" = "my-totem-sounds-1.0.3+26.1+neoforge.jar";
+            "hash" = "sha512-uJ+FKgNOuExan2JEhjjLdOT4tKBQwJAEt/SZSWzca+FUVtmgBX/fgO9s7VCKR5F0GZF0EIiOaq8q9hWASUqb0w==";
+        };
+        _1jSYcUFp = {
+            "id" = "1jSYcUFp";
+            "file" = "my-totem-sounds-1.0.3+26.2+neoforge.jar";
+            "hash" = "sha512-5cMo6/BmwnALleHSZY0xEXUjkcSnPc+AaDajhSqAhyco1N4DI6GPcTSsrRWhkcEVvO16Gi9znZ7swo7P1SA7MQ==";
+        };
+        _UfiLEAoC = {
+            "id" = "UfiLEAoC";
+            "file" = "my-totem-sounds-1.0.3+26.3+neoforge.jar";
+            "hash" = "sha512-N2TswRKvf29QaCGMJJtVhclON7EGN9uZo27+WRqIegDIKEAutjbxocChWYXk/jwaWlkst8F1NUr3cMjw0XyRtg==";
+        };
+        _CAfT0g3g = {
+            "id" = "CAfT0g3g";
+            "file" = "my-totem-sounds-1.0.3+26.4+neoforge.jar";
+            "hash" = "sha512-ek6ejl4+HSX5L2kl/vHhvu2+CL70luInpCTX88YKabEXZxN5a2+Kp7piH/4ehoCr6yMenn7wpWGe9VXL5PjbWA==";
+        };
+        _4NEfIUJE = {
+            "id" = "4NEfIUJE";
+            "file" = "my-totem-sounds-1.0.3+1.20.1+fabric.jar";
+            "hash" = "sha512-LKnOP8YSEVkzDQ9/CoPr/Czbp94tAgVSEV1zjIEzp8PO3o4MoPIM1IUBQbKwDoouuepPiHLbdjGr+yA5w6tdHg==";
+        };
+        _wmnrKQFu = {
+            "id" = "wmnrKQFu";
+            "file" = "my-totem-sounds-1.0.3+1.21.1+fabric.jar";
+            "hash" = "sha512-vwDfyTmbyMaB1fUwecc6JHywL0UhvqV8ZBbfLrOfRh/oNhXx3r8NVRkBUyie0IC8AOdCEf1mXP75rOn2fkXW9w==";
+        };
+        _5cnQhuvY = {
+            "id" = "5cnQhuvY";
+            "file" = "my-totem-sounds-1.0.3+1.21.11+fabric.jar";
+            "hash" = "sha512-R5FBJCg1HXjslCDfgwfPY+j4zVI9w6QbvMetiXRqEUqQXFW2onpSe4CesdyIEHbgOxaXmoQvA/FCvYA0QXQ2eg==";
+        };
+        _LkdbO0EM = {
+            "id" = "LkdbO0EM";
+            "file" = "my-totem-sounds-1.0.3+26.1+fabric.jar";
+            "hash" = "sha512-OLZh4LBLrb4wvPDrle/AmTTuscMvP7rYYBkuNKUlA+EQEwKyqU8ymQD36e2Cx5nF+eAjdrib7dVqjAoB1JtRsQ==";
+        };
+        _2jq0UuZ3 = {
+            "id" = "2jq0UuZ3";
+            "file" = "my-totem-sounds-1.0.3+26.2+fabric.jar";
+            "hash" = "sha512-4Uj09A8z9UjQD1YPDM4QhdrheHy+wTHeirxOfS2i74m1KI1ja5MgiQFHUY/HS/30mArr2GX1KYUkvCmbJUzq3g==";
+        };
+        _hKj2AGoI = {
+            "id" = "hKj2AGoI";
+            "file" = "my-totem-sounds-1.0.3+26.3+fabric.jar";
+            "hash" = "sha512-ak14zo+0hlO8bJ5l0q+t6IIAE5/FZDSGUx977SZ48DRNN2uhO3AKgZ9EjlAXTCbfOlz0GNCxl+c+gGypEuxM9w==";
+        };
+        _dFUPr1oH = {
+            "id" = "dFUPr1oH";
+            "file" = "my-totem-sounds-1.0.3+26.4+fabric.jar";
+            "hash" = "sha512-kHmhr41rfWfckUklWppyee8qUtGJuND+mYFSDAwTElt75r02Xea5O9QUrLSF6X9feY64WA7L8efpc7h2wB8SQw==";
+        };
     in {
         "vwFhepLn" = _vwFhepLn;
         "AkrJseIJ" = _AkrJseIJ;
@@ -248,15 +318,29 @@ let
         "Ybb4kIme" = _Ybb4kIme;
         "vADC5v2C" = _vADC5v2C;
         "HV7xHB5u" = _HV7xHB5u;
+        "oRMQj4wo" = _oRMQj4wo;
+        "NpC9YWxA" = _NpC9YWxA;
+        "cFwzgO2R" = _cFwzgO2R;
+        "mhCD0iNA" = _mhCD0iNA;
+        "1jSYcUFp" = _1jSYcUFp;
+        "UfiLEAoC" = _UfiLEAoC;
+        "CAfT0g3g" = _CAfT0g3g;
+        "4NEfIUJE" = _4NEfIUJE;
+        "wmnrKQFu" = _wmnrKQFu;
+        "5cnQhuvY" = _5cnQhuvY;
+        "LkdbO0EM" = _LkdbO0EM;
+        "2jq0UuZ3" = _2jq0UuZ3;
+        "hKj2AGoI" = _hKj2AGoI;
+        "dFUPr1oH" = _dFUPr1oH;
         "fabric-1.20" = _vwFhepLn;
-        "fabric-1.20.1" = _CsYegyE5;
+        "fabric-1.20.1" = _4NEfIUJE;
         "fabric-1.20.2" = _gTOtqrNF;
         "fabric-1.20.3" = _QGyCpMXl;
         "fabric-1.20.4" = _Y3csMXLo;
         "fabric-1.20.5" = _Z17UatMK;
         "fabric-1.20.6" = _nZkaZaHJ;
         "fabric-1.21" = _5wiPEhOw;
-        "fabric-1.21.1" = _9zFgKp6Y;
+        "fabric-1.21.1" = _wmnrKQFu;
         "fabric-1.21.2" = _vpatcX8K;
         "fabric-1.21.3" = _vtYHMliN;
         "fabric-1.21.4" = _K3BOf6ju;
@@ -266,20 +350,22 @@ let
         "fabric-1.21.8" = _OO7Dza8u;
         "fabric-1.21.9" = _8FnNxTM0;
         "fabric-1.21.10" = _H3gQbjqd;
-        "fabric-1.21.11" = _CjtOhacu;
-        "fabric-26.1" = _Ybb4kIme;
-        "fabric-26.1.1" = _Ybb4kIme;
-        "fabric-26.1.2" = _Ybb4kIme;
-        "fabric-26.2" = _vADC5v2C;
-        "fabric-26.3" = _HV7xHB5u;
-        "forge-1.20.1" = _PIQzCWNc;
-        "neoforge-1.21.1" = _X1MldtdP;
-        "neoforge-1.21.11" = _uliiOieY;
-        "neoforge-26.1" = _Hei2jxQZ;
-        "neoforge-26.1.1" = _Hei2jxQZ;
-        "neoforge-26.1.2" = _Hei2jxQZ;
-        "neoforge-26.2" = _ObwBzvgt;
-        "neoforge-26.3" = _kWR3uqBt;
+        "fabric-1.21.11" = _5cnQhuvY;
+        "fabric-26.1" = _LkdbO0EM;
+        "fabric-26.1.1" = _LkdbO0EM;
+        "fabric-26.1.2" = _LkdbO0EM;
+        "fabric-26.2" = _2jq0UuZ3;
+        "fabric-26.3" = _hKj2AGoI;
+        "fabric-26.4" = _dFUPr1oH;
+        "forge-1.20.1" = _oRMQj4wo;
+        "neoforge-1.21.1" = _NpC9YWxA;
+        "neoforge-1.21.11" = _cFwzgO2R;
+        "neoforge-26.1" = _mhCD0iNA;
+        "neoforge-26.1.1" = _mhCD0iNA;
+        "neoforge-26.1.2" = _mhCD0iNA;
+        "neoforge-26.2" = _1jSYcUFp;
+        "neoforge-26.3" = _UfiLEAoC;
+        "neoforge-26.4" = _CAfT0g3g;
         "pkg-1.0.0+1.20+fabric" = _vwFhepLn;
         "pkg-1.0.0+1.20.1+fabric" = _AkrJseIJ;
         "pkg-1.0.0+1.20.2+fabric" = _gTOtqrNF;
@@ -321,7 +407,21 @@ let
         "pkg-1.0.2+26.1+fabric" = _Ybb4kIme;
         "pkg-1.0.2+26.2+fabric" = _vADC5v2C;
         "pkg-1.0.2+26.3+fabric" = _HV7xHB5u;
-        "default" = _HV7xHB5u;
+        "pkg-1.0.3+1.20.1+forge" = _oRMQj4wo;
+        "pkg-1.0.3+1.21.1+neoforge" = _NpC9YWxA;
+        "pkg-1.0.3+1.21.11+neoforge" = _cFwzgO2R;
+        "pkg-1.0.3+26.1+neoforge" = _mhCD0iNA;
+        "pkg-1.0.3+26.2+neoforge" = _1jSYcUFp;
+        "pkg-1.0.3+26.3+neoforge" = _UfiLEAoC;
+        "pkg-1.0.3+26.4+neoforge" = _CAfT0g3g;
+        "pkg-1.0.3+1.20.1+fabric" = _4NEfIUJE;
+        "pkg-1.0.3+1.21.1+fabric" = _wmnrKQFu;
+        "pkg-1.0.3+1.21.11+fabric" = _5cnQhuvY;
+        "pkg-1.0.3+26.1+fabric" = _LkdbO0EM;
+        "pkg-1.0.3+26.2+fabric" = _2jq0UuZ3;
+        "pkg-1.0.3+26.3+fabric" = _hKj2AGoI;
+        "pkg-1.0.3+26.4+fabric" = _dFUPr1oH;
+        "default" = _dFUPr1oH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "my-totem-sounds";

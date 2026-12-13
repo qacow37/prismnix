@@ -36,6 +36,11 @@ let
             "file" = "Fresh Paintings.zip";
             "hash" = "sha512-6+XCodibj5FEAYdj/ykUm1rBtx6Gdkp2gIDgigx6UO5IRLcOQABEYC0Ih7hZDhe7sGag9CU00v4Qi1KJuS33Ew==";
         };
+        _1ieLIudu = {
+            "id" = "1ieLIudu";
+            "file" = "Fresh Paintings.zip";
+            "hash" = "sha512-XXCMRF7TbTcgwWIe87JD0mgnvdqIp60FWQ/0zGMdDxivaQaXmXZ5Y44SjQ//AA+57VcpDKKHlKyNX+CgmDbFaw==";
+        };
     in {
         "GSGBdfsR" = _GSGBdfsR;
         "DhdAi15V" = _DhdAi15V;
@@ -44,23 +49,25 @@ let
         "Q9TMlisF" = _Q9TMlisF;
         "cmjeeOVS" = _cmjeeOVS;
         "Fv1DcGhl" = _Fv1DcGhl;
-        "minecraft-1.21.5" = _Fv1DcGhl;
-        "minecraft-1.21.4" = _Fv1DcGhl;
-        "minecraft-1.21.6" = _Fv1DcGhl;
-        "minecraft-1.21.7" = _Fv1DcGhl;
-        "minecraft-1.21.8" = _Fv1DcGhl;
-        "minecraft-1.20.1" = _Fv1DcGhl;
-        "minecraft-1.21" = _Fv1DcGhl;
-        "minecraft-1.21.1" = _Fv1DcGhl;
-        "minecraft-1.21.2" = _Fv1DcGhl;
-        "minecraft-1.21.9" = _Fv1DcGhl;
-        "minecraft-1.21.10" = _Fv1DcGhl;
-        "minecraft-1.21.11" = _Fv1DcGhl;
-        "minecraft-26.1" = _Fv1DcGhl;
-        "minecraft-26.1.1" = _Fv1DcGhl;
-        "minecraft-26.1.2" = _Fv1DcGhl;
-        "minecraft-26.2" = _Fv1DcGhl;
-        "minecraft-26.3" = _Fv1DcGhl;
+        "1ieLIudu" = _1ieLIudu;
+        "minecraft-1.21.5" = _1ieLIudu;
+        "minecraft-1.21.4" = _1ieLIudu;
+        "minecraft-1.21.6" = _1ieLIudu;
+        "minecraft-1.21.7" = _1ieLIudu;
+        "minecraft-1.21.8" = _1ieLIudu;
+        "minecraft-1.20.1" = _1ieLIudu;
+        "minecraft-1.21" = _1ieLIudu;
+        "minecraft-1.21.1" = _1ieLIudu;
+        "minecraft-1.21.2" = _1ieLIudu;
+        "minecraft-1.21.9" = _1ieLIudu;
+        "minecraft-1.21.10" = _1ieLIudu;
+        "minecraft-1.21.11" = _1ieLIudu;
+        "minecraft-26.1" = _1ieLIudu;
+        "minecraft-26.1.1" = _1ieLIudu;
+        "minecraft-26.1.2" = _1ieLIudu;
+        "minecraft-26.2" = _1ieLIudu;
+        "minecraft-26.3" = _1ieLIudu;
+        "minecraft-26.4" = _1ieLIudu;
         "pkg-1.0" = _GSGBdfsR;
         "pkg-1.1" = _DhdAi15V;
         "pkg-1.2" = _PSZXjTO2;
@@ -68,7 +75,8 @@ let
         "pkg-1.2.2" = _Q9TMlisF;
         "pkg-1.2.3" = _cmjeeOVS;
         "pkg-1.2.4" = _Fv1DcGhl;
-        "default" = _Fv1DcGhl;
+        "pkg-1.2.5" = _1ieLIudu;
+        "default" = _1ieLIudu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fresh-paintings";

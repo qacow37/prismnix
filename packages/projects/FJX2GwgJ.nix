@@ -481,6 +481,21 @@ let
             "file" = "grabvillager-fabric-1.21.1-1.0.5-1.21.1.jar";
             "hash" = "sha512-weiHFA/9uZMGB/bcQVBx0b+HWmcegIIrSIaNJCYFd6UMqM8H8hKJcFXVVJmAtobS/ItLmfdSXPZ2Z0zDn2eTHA==";
         };
+        _U0wglsF0 = {
+            "id" = "U0wglsF0";
+            "file" = "grabvillager-1.0.13-26.3.jar";
+            "hash" = "sha512-rb13II+WpIAbU4YAo3KjnK5chxg0Q7gnQB16fQy8f3v9KZyp0xeJdbYqhyJqGyWhfsIsT2dx4V5ou2bJo/cycQ==";
+        };
+        _FExt3XTw = {
+            "id" = "FExt3XTw";
+            "file" = "grabvillager-1.0.0-26.4.jar";
+            "hash" = "sha512-zC+ZsJDJv6dCPdGZm67Am78zpNWZvjzNe8Q4KU0lTDpEOxkx3jn0XHd/15pHHgtuLa1/zFg8NwAknw199vgCMQ==";
+        };
+        _sm5NV3H5 = {
+            "id" = "sm5NV3H5";
+            "file" = "grabvillager-1.1.0-26.3.jar";
+            "hash" = "sha512-wx9+4+8wxvmRC+BfNfPz5QV1jGZQstzq4uBPjJIgB7V9WsTjZtvCPNORrdBA7Q1pfL615nRo3xcs2v/bLhD2iQ==";
+        };
     in {
         "DUqS0CZp" = _DUqS0CZp;
         "35jjMdsI" = _35jjMdsI;
@@ -578,6 +593,9 @@ let
         "hqZcdjn1" = _hqZcdjn1;
         "SMklx2wG" = _SMklx2wG;
         "RZfTqXvE" = _RZfTqXvE;
+        "U0wglsF0" = _U0wglsF0;
+        "FExt3XTw" = _FExt3XTw;
+        "sm5NV3H5" = _sm5NV3H5;
         "fabric-1.21" = _uNsEbS5M;
         "fabric-1.21.1" = _RZfTqXvE;
         "fabric-1.21.2" = _bvCpE44i;
@@ -594,7 +612,8 @@ let
         "fabric-26.1.1" = _1UlJuUke;
         "fabric-26.1.2" = _1UlJuUke;
         "fabric-26.2" = _QB3gmMnd;
-        "fabric-26.3" = _BxiwPS5v;
+        "fabric-26.3" = _sm5NV3H5;
+        "fabric-26.4" = _FExt3XTw;
         "quilt-1.21" = _uNsEbS5M;
         "quilt-1.21.1" = _RZfTqXvE;
         "quilt-1.21.2" = _bvCpE44i;
@@ -611,7 +630,8 @@ let
         "quilt-26.1.1" = _1UlJuUke;
         "quilt-26.1.2" = _1UlJuUke;
         "quilt-26.2" = _QB3gmMnd;
-        "quilt-26.3" = _BxiwPS5v;
+        "quilt-26.3" = _sm5NV3H5;
+        "quilt-26.4" = _FExt3XTw;
         "neoforge-1.21" = _JniduWtr;
         "neoforge-1.21.1" = _SMklx2wG;
         "neoforge-1.21.4" = _6WJCzbxB;
@@ -698,7 +718,7 @@ let
         "pkg-1.0.10-26.1" = _2PO1VQhF;
         "pkg-1.0.11-26.2" = _jKsveUk5;
         "pkg-1.0.12-26.3" = _I2ckmDuT;
-        "pkg-1.0.13-26.3" = _BxiwPS5v;
+        "pkg-1.0.13-26.3" = _U0wglsF0;
         "pkg-1.0.12-26.2" = _QB3gmMnd;
         "pkg-1.0.11-26.1" = _1UlJuUke;
         "pkg-1.0.8-26.3-neoforge" = _Ar7hIYtJ;
@@ -709,7 +729,9 @@ let
         "pkg-1.0.0-1.20.1-forge" = _hqZcdjn1;
         "pkg-1.0.5-1.21.1-neoforge" = _SMklx2wG;
         "pkg-1.0.5-1.21.1" = _RZfTqXvE;
-        "default" = _RZfTqXvE;
+        "pkg-1.0.0-26.4" = _FExt3XTw;
+        "pkg-1.1.0-26.3" = _sm5NV3H5;
+        "default" = _sm5NV3H5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "grabvillager";

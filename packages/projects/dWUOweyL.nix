@@ -781,6 +781,11 @@ let
             "file" = "animatedmojanglogo-2.7.jar";
             "hash" = "sha512-o5uwqGByeal8MpmRe9CVLqhQ9IkPGVmgEKv5WfKmRm/ZjQdTNELsRkKrZP0Lqlq4HSAR5cAHEAmct4ybdUVgWA==";
         };
+        _4V4hnX2C = {
+            "id" = "4V4hnX2C";
+            "file" = "animated-mojang-logo-2.7.jar";
+            "hash" = "sha512-M9ti96sAqOmMFTODFhOLWN6r+g8nJeEaE3AujSa2DqeS+CqygE3YvtPo1f71bfcqR8dSVX0etN7hzQkrOx7iNQ==";
+        };
     in {
         "2IetHEi9" = _2IetHEi9;
         "hnGfvokl" = _hnGfvokl;
@@ -938,6 +943,7 @@ let
         "KXZGmu99" = _KXZGmu99;
         "ezTIkzOo" = _ezTIkzOo;
         "KNbTz9kA" = _KNbTz9kA;
+        "4V4hnX2C" = _4V4hnX2C;
         "fabric-1.21.2" = _wT3ZZ6St;
         "fabric-1.21.3" = _wT3ZZ6St;
         "fabric-1.21.4" = _wT3ZZ6St;
@@ -967,6 +973,7 @@ let
         "fabric-26.1.2" = _WFpDHMmf;
         "fabric-26.2" = _XilFmQzh;
         "fabric-26.3" = _8gsifSNI;
+        "fabric-26.4" = _4V4hnX2C;
         "neoforge-1.21" = _vp1YP1R6;
         "neoforge-1.21.1" = _vp1YP1R6;
         "neoforge-1.21.4" = _OZJIi361;
@@ -991,9 +998,9 @@ let
         "pkg-2.4" = _r90eUcVf;
         "pkg-2.5" = _ZrI2xmqE;
         "pkg-2.6" = _uElcpL1Q;
-        "pkg-2.7" = _KNbTz9kA;
+        "pkg-2.7" = _4V4hnX2C;
         "pkg-2.8" = _urww6MVM;
-        "default" = _KNbTz9kA;
+        "default" = _4V4hnX2C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animated-mojang-logo";

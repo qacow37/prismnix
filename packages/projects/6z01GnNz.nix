@@ -21,11 +21,23 @@ let
             "file" = "wynncraft-dynamic-weather-1.2.0-beta-1.21.11.jar";
             "hash" = "sha512-kMELPV88yO6fKmMUGmBk+hBQPi1pEGFhh6U4y4JHE0EokLQvc2xhrP+jSjUXtfM9UURYoZRKBdNrdpsUflcxoQ==";
         };
+        _KWOS6p9E = {
+            "id" = "KWOS6p9E";
+            "file" = "wynncraft-dynamic-weather-1.3.0-26.4.jar";
+            "hash" = "sha512-0W8ipIwybT2J/sWlk0CiOUc88VIEqhyLxVc9Gq2B88JzSus0L/fMSdoCQBewUlvakJrACRmit1OkYCVUS9/GaA==";
+        };
+        _Hf9Z3ers = {
+            "id" = "Hf9Z3ers";
+            "file" = "wynncraft-dynamic-weather-1.3.1-26.4.jar";
+            "hash" = "sha512-jkmrWWneJn6+3rDF3Kr2qtBK90JGgLbe3E+Z4R9/0RKLR3jSLFYGYBur6KMaWMTSyrMMfuSMgopMYvnxraSMrA==";
+        };
     in {
         "OeA44KtK" = _OeA44KtK;
         "cFFHwUPr" = _cFFHwUPr;
         "7Sn0LZxI" = _7Sn0LZxI;
         "1gPZy22y" = _1gPZy22y;
+        "KWOS6p9E" = _KWOS6p9E;
+        "Hf9Z3ers" = _Hf9Z3ers;
         "fabric-1.21" = _7Sn0LZxI;
         "fabric-1.21.1" = _7Sn0LZxI;
         "fabric-1.21.2" = _7Sn0LZxI;
@@ -33,11 +45,14 @@ let
         "fabric-1.21.4" = _7Sn0LZxI;
         "fabric-1.21.5" = _7Sn0LZxI;
         "fabric-1.21.11" = _1gPZy22y;
+        "fabric-26.4" = _Hf9Z3ers;
         "pkg-1.0.1-1.21" = _OeA44KtK;
         "pkg-1.0.2-beta-1.21" = _cFFHwUPr;
         "pkg-1.1.0-1.21.4" = _7Sn0LZxI;
         "pkg-1.2.0-1.21.11" = _1gPZy22y;
-        "default" = _1gPZy22y;
+        "pkg-1.3.0-26.4" = _KWOS6p9E;
+        "pkg-1.3.1-26.4" = _Hf9Z3ers;
+        "default" = _Hf9Z3ers;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynncraft-dynamic-weather";

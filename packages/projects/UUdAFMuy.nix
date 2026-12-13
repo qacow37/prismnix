@@ -21,22 +21,31 @@ let
             "file" = "usefulspear-1.0.0-Fabric.jar";
             "hash" = "sha512-CQN/BO6LU5oTWRPaoExEpr0zgiyYR0Ig09lK7j0RIGW63Tb2YAhNDGsRKf3IsNkMm+eWyXw8VC6AI9sqmj9yXw==";
         };
+        _H3ms9u2L = {
+            "id" = "H3ms9u2L";
+            "file" = "usefulspear-1.1.0.jar";
+            "hash" = "sha512-VjRvoZElfomcOU3y2MhMR8/sQUlMy2cpXnR1objyasPcCKbp0bj+ds9eaLSgCRKC7nDcUl75PkSdi+tjpCRteA==";
+        };
     in {
         "gooqdhha" = _gooqdhha;
         "pWbhDmwk" = _pWbhDmwk;
         "uVSxYdWV" = _uVSxYdWV;
         "iMCo5HVm" = _iMCo5HVm;
+        "H3ms9u2L" = _H3ms9u2L;
         "fabric-1.21.11" = _gooqdhha;
         "fabric-26.2" = _pWbhDmwk;
         "fabric-26.3" = _iMCo5HVm;
+        "fabric-26.4" = _H3ms9u2L;
         "quilt-1.21.11" = _gooqdhha;
         "quilt-26.2" = _pWbhDmwk;
         "quilt-26.3" = _iMCo5HVm;
+        "quilt-26.4" = _H3ms9u2L;
         "neoforge-26.2" = _uVSxYdWV;
         "pkg-1.0.0" = _gooqdhha;
         "pkg-0.2.0" = _uVSxYdWV;
         "pkg-1.0.0-Fabric" = _iMCo5HVm;
-        "default" = _iMCo5HVm;
+        "pkg-1.1.0-FABRIC" = _H3ms9u2L;
+        "default" = _H3ms9u2L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "useful-spears";
