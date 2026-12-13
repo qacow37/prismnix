@@ -91,6 +91,11 @@ let
             "file" = "createaddition-1.7.2.4+fly-mc26.3.jar";
             "hash" = "sha512-vDKscFyN/aJDQ2AUORuRY8JzlFh96gcwWhVtmXEe1uboSJ5kAZDmjq0eBHk3a4fmZhMt5zmktQaQm0K8JmXR5Q==";
         };
+        _JImiOWKg = {
+            "id" = "JImiOWKg";
+            "file" = "createaddition-1.7.2.5+fly-mc26.3.jar";
+            "hash" = "sha512-LY/jOTOkSILvSSmlJNiarW+cgkt2fES5kzmSVc9ZcQ7UruOqUSPTldq5ev+2OPrKL60vyi5Y8j1WvDyh7V3yRA==";
+        };
     in {
         "wLOPUALR" = _wLOPUALR;
         "Lr2RpG1Z" = _Lr2RpG1Z;
@@ -110,11 +115,12 @@ let
         "geABFylI" = _geABFylI;
         "xLMKnvGr" = _xLMKnvGr;
         "g8MpVBGM" = _g8MpVBGM;
+        "JImiOWKg" = _JImiOWKg;
         "fabric-26.2" = _geABFylI;
         "fabric-26.1.2" = _xLMKnvGr;
         "fabric-26.1" = _xLMKnvGr;
         "fabric-26.1.1" = _xLMKnvGr;
-        "fabric-26.3" = _g8MpVBGM;
+        "fabric-26.3" = _JImiOWKg;
         "pkg-1.7.0-fly.26.2-beta.4" = _wLOPUALR;
         "pkg-1.7.0-fly.26.2-beta.5" = _Lr2RpG1Z;
         "pkg-1.7.0-fly.26.2-beta.6" = _LKMk3yzF;
@@ -133,7 +139,8 @@ let
         "pkg-1.7.2.4+fly-mc26.2" = _geABFylI;
         "pkg-1.7.2.4+fly-mc26.1" = _xLMKnvGr;
         "pkg-1.7.2.4+fly-mc26.3" = _g8MpVBGM;
-        "default" = _g8MpVBGM;
+        "pkg-1.7.2.5+fly-mc26.3" = _JImiOWKg;
+        "default" = _JImiOWKg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-crafts-additions-unofficial-port";

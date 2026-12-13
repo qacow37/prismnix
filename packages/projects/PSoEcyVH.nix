@@ -61,6 +61,11 @@ let
             "file" = "airplace-1.1.2.jar";
             "hash" = "sha512-TG7U3S4WtmbIOI9i57QPHiIV3egisnWeQYs6Vh/bKLNuQa6NylIXMk7lXcZsLFMC00ErxAeHRKTRNMFh5ek1yA==";
         };
+        _pB4lg0at = {
+            "id" = "pB4lg0at";
+            "file" = "airplace-1.1.1.jar";
+            "hash" = "sha512-4Vr5K1RluB8N1rdMTntXio1SN1VWU9/6foIQC4aQpE7uzGl8j23xYm4jWUzuyn41kRlklDFxZTz/wySUg855nw==";
+        };
     in {
         "ebeTKhzi" = _ebeTKhzi;
         "axW7OZZO" = _axW7OZZO;
@@ -74,6 +79,7 @@ let
         "oh6Hpey6" = _oh6Hpey6;
         "bSRoDkDn" = _bSRoDkDn;
         "YMupgTY4" = _YMupgTY4;
+        "pB4lg0at" = _pB4lg0at;
         "fabric-1.21.4" = _SNZZgUO4;
         "fabric-1.21.5" = _Dtmdscpm;
         "fabric-1.21.6" = _Dtmdscpm;
@@ -97,11 +103,12 @@ let
         "fabric-26.1.2" = _YMupgTY4;
         "fabric-26.2" = _bSRoDkDn;
         "fabric-26.3" = _oh6Hpey6;
+        "fabric-26.4" = _pB4lg0at;
         "pkg-1.0.0" = _ebeTKhzi;
         "pkg-1.1.0" = _Dtmdscpm;
         "pkg-1.1.1" = _qaM5fn64;
-        "pkg-1.1.2" = _YMupgTY4;
-        "default" = _YMupgTY4;
+        "pkg-1.1.2" = _pB4lg0at;
+        "default" = _pB4lg0at;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "airplace";

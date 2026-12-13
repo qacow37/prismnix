@@ -651,6 +651,11 @@ let
             "file" = "soundattract-7.1.2.jar";
             "hash" = "sha512-hE6KNcegrEOXtvxvq/VD9ukI9mP98rYf6qgjStnVe8c1evFu7z/e7dXI8Y+gIwHZtsghzUgInEdOWUz5dTOPyg==";
         };
+        _EQFV0aqZ = {
+            "id" = "EQFV0aqZ";
+            "file" = "forge_soundattract_1.20.1-7.1.3-all.jar";
+            "hash" = "sha512-Prqm6p/uqTk0wHhgUoOX/IXSeT0ZCwd4pV3kw1QTAPk3cPFvZfbtFgJBNItKZACHMQLDk0gDpzPDzN5CC8YGiA==";
+        };
     in {
         "4Z7xgC5k" = _4Z7xgC5k;
         "rrWHVsF4" = _rrWHVsF4;
@@ -782,13 +787,14 @@ let
         "J5EjeKWN" = _J5EjeKWN;
         "eajmg59b" = _eajmg59b;
         "mSABJIHr" = _mSABJIHr;
+        "EQFV0aqZ" = _EQFV0aqZ;
         "forge-1.18" = _rrWHVsF4;
         "forge-1.18.1" = _rrWHVsF4;
         "forge-1.18.2" = _1zpBdUOH;
         "forge-1.19" = _kkbU9NQ5;
         "forge-1.19.1" = _kkbU9NQ5;
         "forge-1.19.2" = _JSt8rmuD;
-        "forge-1.20.1" = _J5EjeKWN;
+        "forge-1.20.1" = _EQFV0aqZ;
         "forge-1.20" = _wJbAD1ZH;
         "fabric-1.20.1" = _gAPJl8zM;
         "fabric-1.21.1" = _emXofEJc;
@@ -867,7 +873,8 @@ let
         "pkg-7.1.0" = _bRbtu6tA;
         "pkg-7.1.1" = _eajmg59b;
         "pkg-7.1.2" = _mSABJIHr;
-        "default" = _mSABJIHr;
+        "pkg-7.1.3" = _EQFV0aqZ;
+        "default" = _EQFV0aqZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "attract-to-sound";

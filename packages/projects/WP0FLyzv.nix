@@ -401,6 +401,11 @@ let
             "file" = "exdeorum-5.1.jar";
             "hash" = "sha512-hzLqJQTgLx04vrYuPoMNGgumcA4yF1sQEz8pCGDy0J3Ia28Xue+18JSHXr91IinLz7nOj0N9s9xh0PfzMiNYeg==";
         };
+        _IzfrqinC = {
+            "id" = "IzfrqinC";
+            "file" = "exdeorum-1.54.jar";
+            "hash" = "sha512-Y1M45rQNCBz+hDKZvgdb5Ikb9NHpfSB4sB6ntXEpNR1bKLu9SAhsE2/5oTI5/0NkKCynWX9RTEkXD8JUOzcI3g==";
+        };
     in {
         "JlDght3u" = _JlDght3u;
         "zMlqZZcR" = _zMlqZZcR;
@@ -482,8 +487,9 @@ let
         "9lT0xIkP" = _9lT0xIkP;
         "N2jUhXGe" = _N2jUhXGe;
         "a9EZS7KG" = _a9EZS7KG;
-        "forge-1.20.1" = _9lT0xIkP;
-        "neoforge-1.20.1" = _9lT0xIkP;
+        "IzfrqinC" = _IzfrqinC;
+        "forge-1.20.1" = _IzfrqinC;
+        "neoforge-1.20.1" = _IzfrqinC;
         "neoforge-1.20.4" = _e8uWQF5m;
         "neoforge-1.21" = _h5UsRwpe;
         "neoforge-1.21.1" = _NOZ1Zbbu;
@@ -569,7 +575,8 @@ let
         "pkg-1.53" = _9lT0xIkP;
         "pkg-5.0" = _N2jUhXGe;
         "pkg-5.1" = _a9EZS7KG;
-        "default" = _a9EZS7KG;
+        "pkg-1.54" = _IzfrqinC;
+        "default" = _IzfrqinC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ex-deorum";

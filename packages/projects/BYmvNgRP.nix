@@ -181,6 +181,16 @@ let
             "file" = "kitchenprojectiles-1.1.1+mc26.4.jar";
             "hash" = "sha512-QCLrU3+bv5fp4yjSONHewZveMWLVpILG/hYvbSIq3LDgg6M7UdYdKbLXRKr0nE1oNt/8jSpiOc92qFdGvx+fYg==";
         };
+        _MmLdH663 = {
+            "id" = "MmLdH663";
+            "file" = "kitchenprojectiles-1.0.15+mc1.21.1.jar";
+            "hash" = "sha512-4nYfE9MYQmhbuWqqIbgE8I8a41kN03VsU+gS1VW7wWG+VCl7hR6o2IPOHCLbCnoePhLQb/3tp/yOfBxylKq0YA==";
+        };
+        _F5NpsIZ2 = {
+            "id" = "F5NpsIZ2";
+            "file" = "kitchenprojectiles-1.0.15+mc1.21.1+neoforge.jar";
+            "hash" = "sha512-8IZTzIR1nsW8El4LBcGsyseaWZii92ftQTYY/c+nW39MhClprxfK2vFwXYm3Zb6NMo6iivy1AAIKcBpjSH6Vfg==";
+        };
     in {
         "9JDLu24z" = _9JDLu24z;
         "wjxwdBQJ" = _wjxwdBQJ;
@@ -218,9 +228,11 @@ let
         "BUFw1pSQ" = _BUFw1pSQ;
         "a0VYtHbZ" = _a0VYtHbZ;
         "75wIf8Lw" = _75wIf8Lw;
+        "MmLdH663" = _MmLdH663;
+        "F5NpsIZ2" = _F5NpsIZ2;
         "fabric-1.20.1" = _REPh5GDu;
-        "fabric-1.21" = _iCwAfZDt;
-        "fabric-1.21.1" = _iCwAfZDt;
+        "fabric-1.21" = _MmLdH663;
+        "fabric-1.21.1" = _MmLdH663;
         "fabric-1.21.6" = _oC8OaFTB;
         "fabric-1.21.7" = _oC8OaFTB;
         "fabric-1.21.8" = _oC8OaFTB;
@@ -234,8 +246,8 @@ let
         "fabric-26.3" = _UYc7YXtx;
         "fabric-26.4-rc-2" = _75wIf8Lw;
         "fabric-26.4" = _75wIf8Lw;
-        "neoforge-1.21" = _aimG9ALl;
-        "neoforge-1.21.1" = _O3Lf8MHF;
+        "neoforge-1.21" = _F5NpsIZ2;
+        "neoforge-1.21.1" = _F5NpsIZ2;
         "pkg-0.1.0+1.20.1" = _9JDLu24z;
         "pkg-1.0.0+mc1.21.1" = _wjxwdBQJ;
         "pkg-1.0.0+mc1.21.8" = _oC8OaFTB;
@@ -272,7 +284,9 @@ let
         "pkg-1.1.1+mc26.1.2" = _BUFw1pSQ;
         "pkg-1.1.1+mc26.2" = _a0VYtHbZ;
         "pkg-1.1.1+mc26.4" = _75wIf8Lw;
-        "default" = _75wIf8Lw;
+        "pkg-1.0.15+mc1.21.1" = _MmLdH663;
+        "pkg-1.0.15+mc1.21.1+neoforge" = _F5NpsIZ2;
+        "default" = _F5NpsIZ2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kitchen-projectiles";

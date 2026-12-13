@@ -21,11 +21,17 @@ let
             "file" = "flashback-essentials-compatibility-1.6.jar";
             "hash" = "sha512-Cw1fqY6RNNebrKTMC55GiX5FgcwIkxXQEGDMPhesHLebwSAAfWYibTCzH39Z27zezBknMdmNADTfLpBwvgR9tA==";
         };
+        _Jt64sRYI = {
+            "id" = "Jt64sRYI";
+            "file" = "flashback-essentials-compatibility-1.6.jar";
+            "hash" = "sha512-2ZZVi7+Zm5R8JarAuhzKZZYvrAaGIbWtwYu9X0Q/1S3Db9SSOVhDjX9PD/OObhGNhdMaxzRMSjHk5uH1481rTQ==";
+        };
     in {
         "JZwZasMz" = _JZwZasMz;
         "TO6fVat0" = _TO6fVat0;
         "RyDE7wma" = _RyDE7wma;
         "ylyoJOO4" = _ylyoJOO4;
+        "Jt64sRYI" = _Jt64sRYI;
         "fabric-26.2" = _ylyoJOO4;
         "fabric-1.21" = _TO6fVat0;
         "fabric-1.21.1" = _TO6fVat0;
@@ -43,9 +49,10 @@ let
         "fabric-26.1.1" = _RyDE7wma;
         "fabric-26.1.2" = _RyDE7wma;
         "fabric-26.3" = _ylyoJOO4;
+        "fabric-26.4" = _Jt64sRYI;
         "pkg-1.5" = _JZwZasMz;
-        "pkg-1.6" = _ylyoJOO4;
-        "default" = _ylyoJOO4;
+        "pkg-1.6" = _Jt64sRYI;
+        "default" = _Jt64sRYI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flashback-essentials-compatibility";

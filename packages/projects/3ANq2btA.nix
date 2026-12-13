@@ -2051,6 +2051,56 @@ let
             "file" = "evilcraft-26.1.2-neoforge-1.2.113-1242.jar";
             "hash" = "sha512-RkOopc+gmKjCcjjVTdHaMCGketZ4gqBde5EYGZ9Ggujc4K0cr16XXu6Vw+GUaocz3fy5A4o8XZUKXDvqpk0G+w==";
         };
+        _aMWX3MEW = {
+            "id" = "aMWX3MEW";
+            "file" = "evilcraft-26.3-neoforge-1.2.98-1243.jar";
+            "hash" = "sha512-ucjFLI8OKs9dQmyBH/P9XgrjQ5FKo4PnyKL4iDzp3Whl2m3Vx7Lfv1I3DDCTkqFZtV8ZL/0OfOsSs6HDzo5kHA==";
+        };
+        _mzwQg9Uz = {
+            "id" = "mzwQg9Uz";
+            "file" = "evilcraft-26.4-neoforge-1.2.98-1250.jar";
+            "hash" = "sha512-bcgqTJ66sUIVXJajsBm/dbNHJLBjqQGATpWngoJP2Y6fXQo4O9X1BUM+Tv3xQtbYJFjpQDD/jV+53QEFDmF8Kg==";
+        };
+        _jr0xcMTk = {
+            "id" = "jr0xcMTk";
+            "file" = "evilcraft-26.4-neoforge-1.2.98-1253.jar";
+            "hash" = "sha512-kBfh0T+udL+L/AJvF6NdGPTUIxXXw5i5Qqgjzu8S8zR9urVNNqdbTth+RPhJ6Ld6toQJ3HTKtm+81MoMrDnv6w==";
+        };
+        _yjnA1z66 = {
+            "id" = "yjnA1z66";
+            "file" = "evilcraft-26.4-neoforge-1.2.98-1256.jar";
+            "hash" = "sha512-ff2PyeQTWG0wgFxMU3HpNY773PYqQlGt7/v2/oHVRX1YHCESFOCp6F44ofmmnEgybQVAzf/9hh9Sde3s+rosbA==";
+        };
+        _fLZFoKnR = {
+            "id" = "fLZFoKnR";
+            "file" = "evilcraft-26.1.2-neoforge-1.2.113-1261.jar";
+            "hash" = "sha512-qjo2KUHlV5rKpt5L+naUJj6NEXm5INsqN6IBxRzT/0sSb+8sjsMdcTOxGeC9klJKEwttsYpcghUpysm++EFQiA==";
+        };
+        _S6v89mtw = {
+            "id" = "S6v89mtw";
+            "file" = "evilcraft-26.4-neoforge-1.2.98-1264.jar";
+            "hash" = "sha512-D1o9dfaEFue/hqQJxwQDezq9rSvI6K9Z+WCxCL9pHOjrTIIEtL/22BtLR74+iA1bkfHjw5Hj4O9zek8NfpZNVA==";
+        };
+        _aXXXE3GJ = {
+            "id" = "aXXXE3GJ";
+            "file" = "evilcraft-26.4-neoforge-1.2.98-1267.jar";
+            "hash" = "sha512-RMNX6rLLv5gbgvslc6KNJO+2aHI15RvzfgKLURw6gLIfhLK1/6iuzKcJJ6QkbzU5BHqKqFBCiXP9VHLcSP6I+A==";
+        };
+        _Kr8GiLAh = {
+            "id" = "Kr8GiLAh";
+            "file" = "evilcraft-26.1.2-neoforge-1.2.114.jar";
+            "hash" = "sha512-Q9MtVToI22olss99F1A5VqvweIjXu+q3R11OvKGIQewg5LCO5U6mWQzU2OQrqZ3B8YIaA11NyNOqZFH7l/Vkkw==";
+        };
+        _teYnOnZx = {
+            "id" = "teYnOnZx";
+            "file" = "evilcraft-26.4-neoforge-1.2.98-1272.jar";
+            "hash" = "sha512-Nj2tbEBMMfsKBKFCGHgN29EhZeYYQVPLZOISyaLmzXefMZrA2slXRSBpxCM98X5jAQxpJCh6T9/Feng1I9Vmsw==";
+        };
+        _1EwB7YVI = {
+            "id" = "1EwB7YVI";
+            "file" = "evilcraft-26.4-neoforge-1.2.98-1275.jar";
+            "hash" = "sha512-2dlqS7mEA+Lps+fhhe5TYIxVmliCKaO5KcVZDLSHvj4rS84EBr252ilhlWSXd+ALZu4774Vx6aZF6zp5KuEIQA==";
+        };
     in {
         "3xHlulzQ" = _3xHlulzQ;
         "xtJrr47Z" = _xtJrr47Z;
@@ -2462,6 +2512,16 @@ let
         "l5oJQ0nD" = _l5oJQ0nD;
         "Xq3b1K2q" = _Xq3b1K2q;
         "JhIPNNxY" = _JhIPNNxY;
+        "aMWX3MEW" = _aMWX3MEW;
+        "mzwQg9Uz" = _mzwQg9Uz;
+        "jr0xcMTk" = _jr0xcMTk;
+        "yjnA1z66" = _yjnA1z66;
+        "fLZFoKnR" = _fLZFoKnR;
+        "S6v89mtw" = _S6v89mtw;
+        "aXXXE3GJ" = _aXXXE3GJ;
+        "Kr8GiLAh" = _Kr8GiLAh;
+        "teYnOnZx" = _teYnOnZx;
+        "1EwB7YVI" = _1EwB7YVI;
         "forge-1.18.2" = _9A10CKm2;
         "forge-1.19" = _QB5jl0mU;
         "forge-1.19.2" = _ZKTV3iRb;
@@ -2476,9 +2536,10 @@ let
         "neoforge-1.21.10" = _P3lyaR65;
         "neoforge-1.21.11" = _L64CPRVG;
         "neoforge-26.1.1" = _tvxO7Ngd;
-        "neoforge-26.1.2" = _JhIPNNxY;
+        "neoforge-26.1.2" = _Kr8GiLAh;
         "neoforge-26.2" = _7z7VPzeq;
-        "neoforge-26.3" = _l5oJQ0nD;
+        "neoforge-26.3" = _aMWX3MEW;
+        "neoforge-26.4" = _1EwB7YVI;
         "pkg-1.1.24" = _3xHlulzQ;
         "pkg-1.2.0" = _xtJrr47Z;
         "pkg-1.19-1.2.0" = _ozJBbc1G;
@@ -2889,7 +2950,17 @@ let
         "pkg-26.3-1.2.98-1241" = _l5oJQ0nD;
         "pkg-1.21.1-1.2.103" = _Xq3b1K2q;
         "pkg-26.1.2-1.2.113-1242" = _JhIPNNxY;
-        "default" = _JhIPNNxY;
+        "pkg-26.3-1.2.98-1243" = _aMWX3MEW;
+        "pkg-26.4-1.2.98-1250" = _mzwQg9Uz;
+        "pkg-26.4-1.2.98-1253" = _jr0xcMTk;
+        "pkg-26.4-1.2.98-1256" = _yjnA1z66;
+        "pkg-26.1.2-1.2.113-1261" = _fLZFoKnR;
+        "pkg-26.4-1.2.98-1264" = _S6v89mtw;
+        "pkg-26.4-1.2.98-1267" = _aXXXE3GJ;
+        "pkg-26.1.2-1.2.114" = _Kr8GiLAh;
+        "pkg-26.4-1.2.98-1272" = _teYnOnZx;
+        "pkg-26.4-1.2.98-1275" = _1EwB7YVI;
+        "default" = _1EwB7YVI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "evilcraft";

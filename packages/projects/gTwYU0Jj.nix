@@ -36,6 +36,11 @@ let
             "file" = "HitSound-mc26.3.jar";
             "hash" = "sha512-2KnA5dw525U29sCpHXoGxtj0Yo6w7CIGfrXGMhrNn70phF9YOm0fNlHoEsMGriMfwYQEsy/OuB3SlS6y/e+RnQ==";
         };
+        _G1jvSQTH = {
+            "id" = "G1jvSQTH";
+            "file" = "HitSound-mc26.4.jar";
+            "hash" = "sha512-+F4hmon8SVgt7lWh6aKHNRdpiZ4bJEtVa2w05N2Bwe6GScoX+8WDfKT46V5DjLVxbCCD2ZdzGTNEFpgx51fNzA==";
+        };
     in {
         "dqiE3VMc" = _dqiE3VMc;
         "t6L8oHfQ" = _t6L8oHfQ;
@@ -44,6 +49,7 @@ let
         "xO6xXBuk" = _xO6xXBuk;
         "A0WEWntP" = _A0WEWntP;
         "85xe8fzj" = _85xe8fzj;
+        "G1jvSQTH" = _G1jvSQTH;
         "fabric-1.20.1" = _xO6xXBuk;
         "fabric-1.20.2" = _xO6xXBuk;
         "fabric-1.20.3" = _xO6xXBuk;
@@ -68,9 +74,10 @@ let
         "fabric-1.20" = _xO6xXBuk;
         "fabric-26.2" = _A0WEWntP;
         "fabric-26.3" = _85xe8fzj;
+        "fabric-26.4" = _G1jvSQTH;
         "pkg-1.0" = _A0WEWntP;
-        "pkg-1.1" = _85xe8fzj;
-        "default" = _85xe8fzj;
+        "pkg-1.1" = _G1jvSQTH;
+        "default" = _G1jvSQTH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hitsound";

@@ -151,6 +151,11 @@ let
             "file" = "sswaystones-1.3.2.jar";
             "hash" = "sha512-BIFcCp2EG2b/wBxH+7LRqkfQLrCHh2DTDvhI+AQgInwaneBYkIxk+ExlO3XtGWqiNtZG3daMP28N2eUJd3CvWQ==";
         };
+        _zsWJAbWj = {
+            "id" = "zsWJAbWj";
+            "file" = "sswaystones-1.3.3+mc26.4.jar";
+            "hash" = "sha512-1LagQCrsbIvfAimsSB/untpTJ7R8IkLiKzx0rOXLZV1CPzgD1nW65SdfUwZG3T+saGLi5Rpvu1tQdmWnklVLIA==";
+        };
     in {
         "Nde5KCDk" = _Nde5KCDk;
         "GLN6IGjA" = _GLN6IGjA;
@@ -182,6 +187,7 @@ let
         "XDFxfO4V" = _XDFxfO4V;
         "vvOv5HeB" = _vvOv5HeB;
         "9bAijkyf" = _9bAijkyf;
+        "zsWJAbWj" = _zsWJAbWj;
         "fabric-1.21" = _8IxwsREf;
         "fabric-1.21.1" = _8IxwsREf;
         "fabric-1.21.2" = _9z7Cbzsn;
@@ -199,6 +205,7 @@ let
         "fabric-26.1.2" = _XDFxfO4V;
         "fabric-26.2" = _vvOv5HeB;
         "fabric-26.3" = _9bAijkyf;
+        "fabric-26.4" = _zsWJAbWj;
         "pkg-1.0" = _Nde5KCDk;
         "pkg-1.0.1" = _GLN6IGjA;
         "pkg-1.1.0" = _rM9F7KLS;
@@ -221,7 +228,8 @@ let
         "pkg-1.3.0" = _w05duofw;
         "pkg-1.3.1" = _aVeutWZC;
         "pkg-1.3.2" = _9bAijkyf;
-        "default" = _9bAijkyf;
+        "pkg-1.3.3+mc26.4" = _zsWJAbWj;
+        "default" = _zsWJAbWj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sswaystones";

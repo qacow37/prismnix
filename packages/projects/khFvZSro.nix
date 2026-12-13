@@ -26,23 +26,30 @@ let
             "file" = "FarmersCreate-2.0+fly-mc26.3.jar";
             "hash" = "sha512-6Wd5nhKHNG+8LqClqy2p0wdv4PPwf+Tmi1bYtO+EzV18NeMaWnumPLk/Z9RdSLTUWiJ8cw/ZOuLPeFdCMo2FUQ==";
         };
+        _NF19pS3M = {
+            "id" = "NF19pS3M";
+            "file" = "FarmersCreate-2.0.0.1+fly-mc26.3.jar";
+            "hash" = "sha512-mZuMIYBJYUQg3m4R9CSM1qCXDb0v8+TLxYE0G0Uz5rE/aOCgFNr2J7Gj3HwhsP2uaPdZXcS+mUXfORgbAgyW3w==";
+        };
     in {
         "K8ThAmyf" = _K8ThAmyf;
         "fUqq5OdG" = _fUqq5OdG;
         "7qt1f6eW" = _7qt1f6eW;
         "5v4gGLFv" = _5v4gGLFv;
         "tRllCnFR" = _tRllCnFR;
+        "NF19pS3M" = _NF19pS3M;
         "fabric-26.1" = _5v4gGLFv;
         "fabric-26.1.1" = _5v4gGLFv;
         "fabric-26.1.2" = _5v4gGLFv;
         "fabric-26.2" = _7qt1f6eW;
-        "fabric-26.3" = _tRllCnFR;
+        "fabric-26.3" = _NF19pS3M;
         "pkg-2.0-fly.26.1.2-beta.3" = _K8ThAmyf;
         "pkg-2.0-fly.26.2-beta.3" = _fUqq5OdG;
         "pkg-2.0+fly-mc26.2" = _7qt1f6eW;
         "pkg-2.0+fly-mc26.1" = _5v4gGLFv;
         "pkg-2.0+fly-mc26.3" = _tRllCnFR;
-        "default" = _tRllCnFR;
+        "pkg-2.0.0.1+fly-mc26.3" = _NF19pS3M;
+        "default" = _NF19pS3M;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-farmers";

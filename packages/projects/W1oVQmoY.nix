@@ -246,6 +246,21 @@ let
             "file" = "mapleschickensseasonalvariants-fabric-26.3.0-2.1.jar";
             "hash" = "sha512-P0rPchbQJYQ0jblG5VqJtwng3I/sYn+UeeXdnGDZePFSQymr9apzDLFNlnrWQMHUFsbLId38zR6BC50Evxnudw==";
         };
+        _ogCoHKR2 = {
+            "id" = "ogCoHKR2";
+            "file" = "mapleschickensseasonalvariants-neoforge-26.4.0-2.1.jar";
+            "hash" = "sha512-XgjqgpkZSa30II3GB4JYC5sHujl/FAZ1Q0jKLH8/zyxXcrDlRIl1jNn4vIX9IidbuumIp2vW34yBN8W8MfQ8Vw==";
+        };
+        _F2m6hOYc = {
+            "id" = "F2m6hOYc";
+            "file" = "mapleschickensseasonalvariants-forge-26.4.0-2.1.jar";
+            "hash" = "sha512-QzvXRgLWaTh143vvlx6NFkK0zaLZCAZGJIMpNlF/WvOpwoGMaau357NB2cLOqTfdTKizHRL5JCTCK5yGF3e0iw==";
+        };
+        _DNf7xZTm = {
+            "id" = "DNf7xZTm";
+            "file" = "mapleschickensseasonalvariants-fabric-26.4.0-2.1.jar";
+            "hash" = "sha512-KQ8duoJ+EpZv+VBTM5ezqav6KCwI0LAqHJV96BMtxtNn7r43ph4NUGZXSTHNRkqsn+nZbK8J5TAKLKKq6XOAdg==";
+        };
     in {
         "o62sMjC4" = _o62sMjC4;
         "xGe2Dmm4" = _xGe2Dmm4;
@@ -296,6 +311,9 @@ let
         "o09CBmkv" = _o09CBmkv;
         "fYL429dg" = _fYL429dg;
         "MZmOfNSQ" = _MZmOfNSQ;
+        "ogCoHKR2" = _ogCoHKR2;
+        "F2m6hOYc" = _F2m6hOYc;
+        "DNf7xZTm" = _DNf7xZTm;
         "forge-1.20.1" = _K34w1sce;
         "forge-1.21.1" = _EgqKg61H;
         "forge-1.21.11" = _MESmsaGz;
@@ -304,6 +322,7 @@ let
         "forge-26.1.2" = _faqdhHnv;
         "forge-26.2" = _R7ih3viz;
         "forge-26.3" = _fYL429dg;
+        "forge-26.4" = _F2m6hOYc;
         "fabric-1.20.1" = _irsRmhuL;
         "fabric-1.21.1" = _xSwAQCtI;
         "fabric-1.21.11" = _zhevwwNl;
@@ -312,6 +331,7 @@ let
         "fabric-26.1.2" = _C36V9NRl;
         "fabric-26.2" = _FbpsWxgB;
         "fabric-26.3" = _MZmOfNSQ;
+        "fabric-26.4" = _DNf7xZTm;
         "quilt-1.20.1" = _irsRmhuL;
         "quilt-1.21.1" = _xSwAQCtI;
         "quilt-1.21.11" = _zhevwwNl;
@@ -320,6 +340,7 @@ let
         "quilt-26.1.2" = _C36V9NRl;
         "quilt-26.2" = _FbpsWxgB;
         "quilt-26.3" = _MZmOfNSQ;
+        "quilt-26.4" = _DNf7xZTm;
         "neoforge-1.21.1" = _y3OdSEoU;
         "neoforge-1.21.11" = _RRGleqx6;
         "neoforge-26.1" = _AbovLkco;
@@ -327,6 +348,7 @@ let
         "neoforge-26.1.2" = _KnOsg7hD;
         "neoforge-26.2" = _yFYlAC5i;
         "neoforge-26.3" = _o09CBmkv;
+        "neoforge-26.4" = _ogCoHKR2;
         "pkg-1.20.1-1.0-forge" = _o62sMjC4;
         "pkg-1.20.1-1.0-fabric" = _xGe2Dmm4;
         "pkg-1.21.1-1.0-neoforge" = _IzltQThh;
@@ -376,7 +398,10 @@ let
         "pkg-26.3-2.1-neoforge" = _o09CBmkv;
         "pkg-26.3-2.1-forge" = _fYL429dg;
         "pkg-26.3-2.1-fabric" = _MZmOfNSQ;
-        "default" = _MZmOfNSQ;
+        "pkg-26.4-2.1-neoforge" = _ogCoHKR2;
+        "pkg-26.4-2.1-forge" = _F2m6hOYc;
+        "pkg-26.4-2.1-fabric" = _DNf7xZTm;
+        "default" = _DNf7xZTm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "maples-chickens-seasonal-variants";

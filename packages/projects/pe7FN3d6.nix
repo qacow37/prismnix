@@ -21,18 +21,32 @@ let
             "file" = "takesapillage-1.0.3-1.20.1.jar";
             "hash" = "sha512-xkSve11zs0oqCkuX3sBq6DxP/ZfzrtZsJgua9gnQAAUyS8cNj3AF6FgDwn1fT/1R08dveMN5rt6kRnwHRy8VOQ==";
         };
+        _es9yrvkj = {
+            "id" = "es9yrvkj";
+            "file" = "takesapillage-1.1.0-1.20.1-fabric.jar";
+            "hash" = "sha512-5YkOViC7nlwcFpM9YKRyD5oQwJdjBjj/kFDbGzYKNJKn0o0e8RGs0y9o0qaet24g39KL+6wsCJFucmzgJsyP8A==";
+        };
+        _CP5PKNYp = {
+            "id" = "CP5PKNYp";
+            "file" = "takesapillage-1.1.0-1.20.1-forge.jar";
+            "hash" = "sha512-8Dbw8eb+nZUh6RyrXn3XIYxSPKNYwf56lAl7pzG//hPm0S5Yxo+4KNv8ojU2g2xcAIm/i3Mbr3hbLsZMpQryfA==";
+        };
     in {
         "Q5WyJ07R" = _Q5WyJ07R;
         "b6kuXjMH" = _b6kuXjMH;
         "Hm11vzRw" = _Hm11vzRw;
         "unxodajn" = _unxodajn;
+        "es9yrvkj" = _es9yrvkj;
+        "CP5PKNYp" = _CP5PKNYp;
         "forge-1.16.5" = _Q5WyJ07R;
         "forge-1.18.2" = _b6kuXjMH;
         "forge-1.19.2" = _Hm11vzRw;
         "forge-1.20" = _unxodajn;
-        "forge-1.20.1" = _unxodajn;
+        "forge-1.20.1" = _CP5PKNYp;
+        "fabric-1.20.1" = _es9yrvkj;
         "pkg-1.0.3" = _unxodajn;
-        "default" = _unxodajn;
+        "pkg-1.1.0" = _CP5PKNYp;
+        "default" = _CP5PKNYp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "it-takes-a-pillage";

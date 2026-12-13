@@ -241,6 +241,21 @@ let
             "file" = "packdisabler-1.1.5+26.3.jar";
             "hash" = "sha512-MvdLf6U4kOew6vlvp9KOJukeeVVJ4H/tLMgqoN2vjxDEOSyL2S2q18bRKBjUdayk1LvncUoD3PcuY3vnrKkLvQ==";
         };
+        _gRIqJPH2 = {
+            "id" = "gRIqJPH2";
+            "file" = "packdisabler-1.1.6+26.2.jar";
+            "hash" = "sha512-5eBFJK9e3G0R6XJd4nahHC3gJj8l9QkDLSENX+BkQYUbKfgt3BnoP35JvPFhLbgPn+jPcFZi/tsG2fHX11vFJA==";
+        };
+        _mLatlXhy = {
+            "id" = "mLatlXhy";
+            "file" = "packdisabler-1.1.6+26.3.jar";
+            "hash" = "sha512-PKA9UZYFLMkb/o9o+d+7EwxJnhPoOj25ZndC8vdJMGaxP5yYGiCeTo/XuV8Qsqr2Hr5Xnu+42sDZblCNqyLH4g==";
+        };
+        _ClSvTR2c = {
+            "id" = "ClSvTR2c";
+            "file" = "packdisabler-1.1.6+26.4.jar";
+            "hash" = "sha512-krvg4FF4mJmcs1fb8OTYO3UHHwjVNMd4lU6ART49eNaxES7cOaGaYdS9MIvhzXlO/XoutJFs2QFl494a6HUcwQ==";
+        };
     in {
         "DEdsHR6U" = _DEdsHR6U;
         "WwqAsfj0" = _WwqAsfj0;
@@ -290,10 +305,14 @@ let
         "RSha7qMV" = _RSha7qMV;
         "NzLdfN5D" = _NzLdfN5D;
         "s1n85VWz" = _s1n85VWz;
+        "gRIqJPH2" = _gRIqJPH2;
+        "mLatlXhy" = _mLatlXhy;
+        "ClSvTR2c" = _ClSvTR2c;
         "fabric-1.21.11" = _r1VIG2Jv;
         "fabric-26.1.2" = _RSha7qMV;
-        "fabric-26.2" = _NzLdfN5D;
-        "fabric-26.3" = _s1n85VWz;
+        "fabric-26.2" = _gRIqJPH2;
+        "fabric-26.3" = _mLatlXhy;
+        "fabric-26.4" = _ClSvTR2c;
         "pkg-1.0.0" = _Mr9fAM8S;
         "pkg-1.0.1" = _27RunuGF;
         "pkg-1.0.2" = _n4TO81cs;
@@ -310,7 +329,8 @@ let
         "pkg-1.1.3" = _vfNogS7T;
         "pkg-1.1.4" = _pepKbfO1;
         "pkg-1.1.5" = _s1n85VWz;
-        "default" = _s1n85VWz;
+        "pkg-1.1.6" = _ClSvTR2c;
+        "default" = _ClSvTR2c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packdisabler-for-hypixel-skyblock";

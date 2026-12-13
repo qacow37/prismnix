@@ -186,6 +186,21 @@ let
             "file" = "maplesrabbitsseasonalvariants-fabric-26.3.0-2.0.jar";
             "hash" = "sha512-gSqc3xU0F00IvPXrefDTD2BtfD8XouPLPl5UfAxZvIFJh7BSy6dfu103xrYPZlH4WIFfNCPn85CoJrTb4pEAsw==";
         };
+        _IVWF4tyI = {
+            "id" = "IVWF4tyI";
+            "file" = "maplesrabbitsseasonalvariants-neoforge-26.4.0-2.0.jar";
+            "hash" = "sha512-QU2uMjc9Oyh/neqwp9XdNPvvGfgOmTHCQc+MFAANfdGzPG4MoLXWsnydQ2nltUXLlxYDpgntDBPc5TSIXptFFw==";
+        };
+        _DSy7BfU7 = {
+            "id" = "DSy7BfU7";
+            "file" = "maplesrabbitsseasonalvariants-forge-26.4.0-2.0.jar";
+            "hash" = "sha512-/WdeCK+6H/cFEfBU6zlH4CDess1+Y/4LLvK9jBS0sZjRyo26dXXa4iW8Jetob4DYrd4dry1DFh9obXpB8F5WvQ==";
+        };
+        _CcodQmgR = {
+            "id" = "CcodQmgR";
+            "file" = "maplesrabbitsseasonalvariants-fabric-26.4.0-2.0.jar";
+            "hash" = "sha512-osK13MsVpmoiBA+l+10OYxs6s95flrWs74d/yxhAoNrHnuTB8TqnXweX+1YYZpP4TgBGiVvOz3EGQpTLk5gaXg==";
+        };
     in {
         "Y2qX901a" = _Y2qX901a;
         "2pT6iaUI" = _2pT6iaUI;
@@ -224,12 +239,16 @@ let
         "gtOAmSRR" = _gtOAmSRR;
         "wWnv7DJg" = _wWnv7DJg;
         "Dasrv6aP" = _Dasrv6aP;
+        "IVWF4tyI" = _IVWF4tyI;
+        "DSy7BfU7" = _DSy7BfU7;
+        "CcodQmgR" = _CcodQmgR;
         "neoforge-26.1.1" = _Y2qX901a;
         "neoforge-26.1.2" = _Jf57qSVG;
         "neoforge-1.21.1" = _OQwhtCd0;
         "neoforge-1.21.11" = _eufKapPJ;
         "neoforge-26.2" = _71dkxY6y;
         "neoforge-26.3" = _gtOAmSRR;
+        "neoforge-26.4" = _IVWF4tyI;
         "forge-26.1.1" = _2pT6iaUI;
         "forge-26.1.2" = _O6xZhISi;
         "forge-1.20.1" = _Q8FlWsq9;
@@ -237,6 +256,7 @@ let
         "forge-1.21.11" = _HHnPimM9;
         "forge-26.2" = _4v6eOsuu;
         "forge-26.3" = _wWnv7DJg;
+        "forge-26.4" = _DSy7BfU7;
         "fabric-26.1.1" = _a6O4CzLC;
         "fabric-26.1.2" = _KK7GtT6M;
         "fabric-1.20.1" = _rRgX82yX;
@@ -244,6 +264,7 @@ let
         "fabric-1.21.11" = _FcXLwsqn;
         "fabric-26.2" = _vs9iCMh2;
         "fabric-26.3" = _Dasrv6aP;
+        "fabric-26.4" = _CcodQmgR;
         "quilt-26.1.1" = _a6O4CzLC;
         "quilt-26.1.2" = _KK7GtT6M;
         "quilt-1.20.1" = _rRgX82yX;
@@ -251,6 +272,7 @@ let
         "quilt-1.21.11" = _FcXLwsqn;
         "quilt-26.2" = _vs9iCMh2;
         "quilt-26.3" = _Dasrv6aP;
+        "quilt-26.4" = _CcodQmgR;
         "pkg-26.1.1-1.0-neoforge" = _Y2qX901a;
         "pkg-26.1.1-1.0-forge" = _2pT6iaUI;
         "pkg-26.1.1-1.0-fabric" = _a6O4CzLC;
@@ -288,7 +310,10 @@ let
         "pkg-26.3-2.0-neoforge" = _gtOAmSRR;
         "pkg-26.3-2.0-forge" = _wWnv7DJg;
         "pkg-26.3-2.0-fabric" = _Dasrv6aP;
-        "default" = _Dasrv6aP;
+        "pkg-26.4-2.0-neoforge" = _IVWF4tyI;
+        "pkg-26.4-2.0-forge" = _DSy7BfU7;
+        "pkg-26.4-2.0-fabric" = _CcodQmgR;
+        "default" = _CcodQmgR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "maples-rabbit-collection";

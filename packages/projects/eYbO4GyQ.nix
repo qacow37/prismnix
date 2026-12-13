@@ -111,6 +111,11 @@ let
             "file" = "cbbees-1.7.0.jar";
             "hash" = "sha512-6CpMptygUXRaOBUmsYyqiOSEZH46Vss/PIhtpDRsx0Xjfls1fVrLn5IVR1KspDCuxRInD48cu8Y8I85o5VknQQ==";
         };
+        _z3JzT5bu = {
+            "id" = "z3JzT5bu";
+            "file" = "cbbees-1.7.1.jar";
+            "hash" = "sha512-R4GfWfVnInPPHEA3j4P7FYxSkfz3OZ8UkA1EwmQxF8DIlXa8qdfRmVeigIU731kybWQHsUMVg+hvswcG6CK6jw==";
+        };
     in {
         "H8XYA827" = _H8XYA827;
         "CqQAUFMD" = _CqQAUFMD;
@@ -134,7 +139,8 @@ let
         "dsdYD4ZC" = _dsdYD4ZC;
         "YV9hKWmP" = _YV9hKWmP;
         "lnOOWpen" = _lnOOWpen;
-        "neoforge-1.21.1" = _lnOOWpen;
+        "z3JzT5bu" = _z3JzT5bu;
+        "neoforge-1.21.1" = _z3JzT5bu;
         "forge-1.20.1" = _TsTwMdea;
         "pkg-1.0.1" = _H8XYA827;
         "pkg-1.1.0" = _CqQAUFMD;
@@ -156,7 +162,8 @@ let
         "pkg-1.6.1" = _dsdYD4ZC;
         "pkg-1.6.2" = _YV9hKWmP;
         "pkg-1.7.0" = _lnOOWpen;
-        "default" = _lnOOWpen;
+        "pkg-1.7.1" = _z3JzT5bu;
+        "default" = _z3JzT5bu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-buzzy-bees";

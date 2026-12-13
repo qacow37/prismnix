@@ -331,6 +331,11 @@ let
             "file" = "neoecoae-21.3.1.jar";
             "hash" = "sha512-C3R0FVbfX3l/O9HQcmVLqAZt8XIwrw46sg1xDimBchrD8rOc2LqIeaRv/86G5fTZXVnQP7qOUW627PMpBRI5Kw==";
         };
+        _Kk0KnrUl = {
+            "id" = "Kk0KnrUl";
+            "file" = "neoecoae-20.5.11.jar";
+            "hash" = "sha512-d8ScCQfxReznCsi23xJtEVPlB4q7Kk+qFodfCjEYaTjntyMsWYF8IiI01Dd+B9fAjfJVUtLyBERPy6G4mSjjnw==";
+        };
     in {
         "fk6J0mSI" = _fk6J0mSI;
         "Fgo9rAPU" = _Fgo9rAPU;
@@ -398,9 +403,10 @@ let
         "HhvCyNDd" = _HhvCyNDd;
         "vBDKqp5n" = _vBDKqp5n;
         "9CVma3OJ" = _9CVma3OJ;
+        "Kk0KnrUl" = _Kk0KnrUl;
         "neoforge-1.21.1" = _9CVma3OJ;
         "neoforge-26.1.2" = _sIcQtm3W;
-        "forge-1.20.1" = _HhvCyNDd;
+        "forge-1.20.1" = _Kk0KnrUl;
         "forge-1.7.10" = _wruVDemu;
         "pkg-1.0.0" = _fk6J0mSI;
         "pkg-1.1.0" = _Fgo9rAPU;
@@ -467,7 +473,8 @@ let
         "pkg-20.5.10" = _HhvCyNDd;
         "pkg-21.3.0" = _vBDKqp5n;
         "pkg-21.3.1" = _9CVma3OJ;
-        "default" = _9CVma3OJ;
+        "pkg-20.5.11" = _Kk0KnrUl;
+        "default" = _Kk0KnrUl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neoecoae";

@@ -101,6 +101,11 @@ let
             "file" = "lovely_snails-1.4.0+26.3.jar";
             "hash" = "sha512-VuLsYd0k+7JBDeRelZkNv117ihzkP1YwLFBLVCduqai7tlx21/EAFgTIu1SheQaC1+fhHclgtEXIEcolO5koKw==";
         };
+        _TT8Hv6Bq = {
+            "id" = "TT8Hv6Bq";
+            "file" = "lovely_snails-1.4.1+26.4.jar";
+            "hash" = "sha512-aDcCLFAFWswtSCqcfwYuREsZH6nUO0vpioaju5/Ix6h6mzP81SGyy4wDrBX4aSg6TtJ3YCSaS2OjlkO4PSaRDQ==";
+        };
     in {
         "nCyyuocF" = _nCyyuocF;
         "lB06y7nD" = _lB06y7nD;
@@ -122,6 +127,7 @@ let
         "HSbVvPFy" = _HSbVvPFy;
         "9ypx7Asj" = _9ypx7Asj;
         "YRmEMscP" = _YRmEMscP;
+        "TT8Hv6Bq" = _TT8Hv6Bq;
         "fabric-1.17" = _Iq8TdWfw;
         "fabric-1.17.1-pre1" = _nCyyuocF;
         "fabric-1.17.1-pre2" = _nCyyuocF;
@@ -151,6 +157,8 @@ let
         "fabric-26.1.2" = _WB37yQt2;
         "fabric-26.2" = _9ypx7Asj;
         "fabric-26.3" = _YRmEMscP;
+        "fabric-26.4" = _TT8Hv6Bq;
+        "fabric-26.4.1-rc-1" = _TT8Hv6Bq;
         "quilt-1.18.2" = _ynI4GBP2;
         "quilt-1.19" = _GKMTxDBr;
         "quilt-1.19.1" = _GKMTxDBr;
@@ -172,6 +180,8 @@ let
         "quilt-26.1.2" = _WB37yQt2;
         "quilt-26.2" = _9ypx7Asj;
         "quilt-26.3" = _YRmEMscP;
+        "quilt-26.4" = _TT8Hv6Bq;
+        "quilt-26.4.1-rc-1" = _TT8Hv6Bq;
         "pkg-1.0.0+1.17" = _nCyyuocF;
         "pkg-1.0.1+1.17" = _lB06y7nD;
         "pkg-1.0.2+1.17" = _FQEnLSks;
@@ -192,7 +202,8 @@ let
         "pkg-1.3.1+26.2" = _HSbVvPFy;
         "pkg-1.3.2+26.2" = _9ypx7Asj;
         "pkg-1.4.0+26.3" = _YRmEMscP;
-        "default" = _YRmEMscP;
+        "pkg-1.4.1+26.4" = _TT8Hv6Bq;
+        "default" = _TT8Hv6Bq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lovely_snails";

@@ -121,6 +121,11 @@ let
             "file" = "cleanview 26.3 V2.jar";
             "hash" = "sha512-RfBHtbnTmYRcKhllvEmtXzguT91DGgGT0Zq43/RzDcKXz7rdgTzITDs7mwS+4x9qNpeHYzsynXWzTzLBP9H1Xw==";
         };
+        _SxJowvbM = {
+            "id" = "SxJowvbM";
+            "file" = "cleanview 26.4 V2.jar";
+            "hash" = "sha512-rY6SiulPk+H2mrvfXSQxrvCbYzZ5oWB1vfOuZpAU7i9B+PbjCrkya6Kx6gW2Y3AYn4io0x2zB4r44GHowVxfOA==";
+        };
     in {
         "gj7v5avu" = _gj7v5avu;
         "3iofWNpW" = _3iofWNpW;
@@ -146,6 +151,7 @@ let
         "c8v2p4wl" = _c8v2p4wl;
         "TgQZ148f" = _TgQZ148f;
         "VG7uLfIA" = _VG7uLfIA;
+        "SxJowvbM" = _SxJowvbM;
         "neoforge-1.20.2" = _gj7v5avu;
         "neoforge-1.20.3" = _gj7v5avu;
         "neoforge-1.20.4" = _gj7v5avu;
@@ -168,9 +174,10 @@ let
         "neoforge-26.1.2" = _c8v2p4wl;
         "neoforge-26.2" = _TgQZ148f;
         "neoforge-26.3" = _VG7uLfIA;
+        "neoforge-26.4" = _SxJowvbM;
         "pkg-1" = _83NJnoni;
-        "pkg-2" = _VG7uLfIA;
-        "default" = _VG7uLfIA;
+        "pkg-2" = _SxJowvbM;
+        "default" = _SxJowvbM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clean-view";

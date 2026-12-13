@@ -186,6 +186,11 @@ let
             "file" = "endless_backrooms-0.5.0.jar";
             "hash" = "sha512-OjESdXncwak7CqUd+yuIFv6nQE0O0eAApCSYhPqkXbAJmVbMicoqCevhASeQd/KczPBxR+q4jC3ET84adOrj4g==";
         };
+        _eAA0Ykk2 = {
+            "id" = "eAA0Ykk2";
+            "file" = "endless_backrooms-0.5.1.jar";
+            "hash" = "sha512-P0V2tp9vCgi0X7yRHPY9XdG8GuCpt9JDgIWcjhISwnrwmXBCEfMaidYs+aeasp+RHNnvdCaKkqzOj2YO1w6snw==";
+        };
     in {
         "wyEWVu6d" = _wyEWVu6d;
         "3tVw7glx" = _3tVw7glx;
@@ -224,10 +229,11 @@ let
         "eBwHz4TK" = _eBwHz4TK;
         "AMuG1tAw" = _AMuG1tAw;
         "95SKYGNS" = _95SKYGNS;
-        "fabric-1.20" = _95SKYGNS;
-        "fabric-1.20.1" = _95SKYGNS;
-        "quilt-1.20" = _95SKYGNS;
-        "quilt-1.20.1" = _95SKYGNS;
+        "eAA0Ykk2" = _eAA0Ykk2;
+        "fabric-1.20" = _eAA0Ykk2;
+        "fabric-1.20.1" = _eAA0Ykk2;
+        "quilt-1.20" = _eAA0Ykk2;
+        "quilt-1.20.1" = _eAA0Ykk2;
         "pkg-0.1.0" = _wyEWVu6d;
         "pkg-0.1.1" = _3tVw7glx;
         "pkg-0.1.2" = _1vqqwpmQ;
@@ -265,7 +271,8 @@ let
         "pkg-0.4.4-fixed" = _eBwHz4TK;
         "pkg-0.4.5" = _AMuG1tAw;
         "pkg-0.5.0" = _95SKYGNS;
-        "default" = _95SKYGNS;
+        "pkg-0.5.1" = _eAA0Ykk2;
+        "default" = _eAA0Ykk2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "endless_backrooms";

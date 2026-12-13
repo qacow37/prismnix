@@ -141,6 +141,16 @@ let
             "file" = "MoVillagers-V1.1-Neoforge-26.3.jar";
             "hash" = "sha512-lrUMIM2SJgy3BEBtGaRuRQk8aS40j5Bh26oYDV6wUlXZD8HptCBU1nU5s33saTonyBi6tGUszEwM2tD+GqTBsw==";
         };
+        _hY2tcgJx = {
+            "id" = "hY2tcgJx";
+            "file" = "MoVillagers-V1.0-Neoforge-26.4.jar";
+            "hash" = "sha512-aCT+ryo8kbJxUB7OdDdMeuVJ2IDs19IhYx1M/jikFqvAwdMSAss2EqTmuEMGOrK90oYrcX1Q2seGBdlbgSWneQ==";
+        };
+        _IQJPACdb = {
+            "id" = "IQJPACdb";
+            "file" = "MoVillagers-V1.0-Forge-26.4.jar";
+            "hash" = "sha512-8L3AwDTrvdbb9ma60PVkiOVGqQREVdECE7Dl4+CtkPzBjQjHjPD+hQ33mQY7/7x9YN7+uQ5ZzejMBasYWzZaHQ==";
+        };
     in {
         "BJb8JZPI" = _BJb8JZPI;
         "tcs5suIS" = _tcs5suIS;
@@ -170,6 +180,8 @@ let
         "SO2oHVVK" = _SO2oHVVK;
         "aWTpirUW" = _aWTpirUW;
         "egsKPAz6" = _egsKPAz6;
+        "hY2tcgJx" = _hY2tcgJx;
+        "IQJPACdb" = _IQJPACdb;
         "forge-1.19.3" = _BJb8JZPI;
         "forge-1.19.1" = _tcs5suIS;
         "forge-1.19.4" = _CXzIZxtg;
@@ -190,6 +202,7 @@ let
         "forge-26.1.2" = _SwtsgX80;
         "forge-26.2" = _lnD1NfEl;
         "forge-26.3" = _aWTpirUW;
+        "forge-26.4" = _IQJPACdb;
         "neoforge-1.21.4" = _8q9Lf7Rz;
         "neoforge-1.21.5" = _nQfbmBTe;
         "neoforge-1.21.6" = _qWmG4Pda;
@@ -202,6 +215,7 @@ let
         "neoforge-26.1.2" = _3XCOcaom;
         "neoforge-26.2" = _HUivpRqH;
         "neoforge-26.3" = _egsKPAz6;
+        "neoforge-26.4" = _hY2tcgJx;
         "pkg-1.19.3-4.0" = _BJb8JZPI;
         "pkg-1.19.1-3.0" = _tcs5suIS;
         "pkg-1.19.4-4.0" = _CXzIZxtg;
@@ -214,7 +228,9 @@ let
         "pkg-V1.0-Neoforge-26.3" = _SO2oHVVK;
         "pkg-V1.0-Forge-26.3" = _aWTpirUW;
         "pkg-V1.1-Neoforge-26.3" = _egsKPAz6;
-        "default" = _egsKPAz6;
+        "pkg-V1.0-Neoforge-26.4" = _hY2tcgJx;
+        "pkg-V1.0-Forge-26.4" = _IQJPACdb;
+        "default" = _IQJPACdb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mo-villagers";

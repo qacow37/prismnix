@@ -14746,6 +14746,11 @@ let
             "file" = "XaeroPlus-2.37.3+neoforge-1.21.4-WM1.46.0-MM26.5.0.jar";
             "hash" = "sha512-TgwiM/f3w9rxMAP3YdjGgf5X3qJG9Rs41SIk9BE2d9zCMv/jmcgwZIOjtqCMkCAMP/IT8gyypnxgv5H4fqMAeQ==";
         };
+        _og1EOcA4 = {
+            "id" = "og1EOcA4";
+            "file" = "XaeroPlus-2.37.3+fabric-26.4-WM1.47.4-MM26.6.3.jar";
+            "hash" = "sha512-Ra9Ta5dHieZLCOHqdJFu1ACo8CUZLvVh0mEN3O0nzScAmdMugACAoCfzhhCRJPYgY/sLgcKh3DOgG0M8WmUYAA==";
+        };
     in {
         "AVDEUIE3" = _AVDEUIE3;
         "TNlTjTzu" = _TNlTjTzu;
@@ -17696,6 +17701,7 @@ let
         "zYtMK2ZK" = _zYtMK2ZK;
         "zm832ZIp" = _zm832ZIp;
         "cQzP2UDO" = _cQzP2UDO;
+        "og1EOcA4" = _og1EOcA4;
         "forge-1.12.2" = _v2fUhgIf;
         "forge-1.20.1" = _VkaF0U9e;
         "forge-1.20.2" = _ngSAXfyJ;
@@ -17741,6 +17747,7 @@ let
         "fabric-26.1" = _zbAyZPlP;
         "fabric-26.1.1" = _zbAyZPlP;
         "fabric-26.3" = _OWx5YOW4;
+        "fabric-26.4" = _og1EOcA4;
         "quilt-1.20.1" = _OEoxdBfm;
         "quilt-1.20.2" = _wJ10O6vK;
         "quilt-1.20.3" = _BeC36WIT;
@@ -17766,6 +17773,7 @@ let
         "quilt-26.1" = _zbAyZPlP;
         "quilt-26.1.1" = _zbAyZPlP;
         "quilt-26.3" = _OWx5YOW4;
+        "quilt-26.4" = _og1EOcA4;
         "neoforge-1.20.1" = _VkaF0U9e;
         "neoforge-1.20.2" = _vNCD5ypv;
         "neoforge-1.20.3" = _kqf3vFsh;
@@ -20553,7 +20561,8 @@ let
         "pkg-2.37.3+fabric-1.21.4" = _zYtMK2ZK;
         "pkg-2.37.3+forge-1.21.4" = _zm832ZIp;
         "pkg-2.37.3+neoforge-1.21.4" = _cQzP2UDO;
-        "default" = _cQzP2UDO;
+        "pkg-2.37.3+fabric-26.4" = _og1EOcA4;
+        "default" = _og1EOcA4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaeroplus";

@@ -81,6 +81,11 @@ let
             "file" = "glowing_trims-1.1.1.jar";
             "hash" = "sha512-BYt4/4RNqreaQJiQ3hBFueVzDtulFE+VGrvSma7KhX3Fgk1UnH4riCioAMsf3kf9tpWFujDFRAfH4NnRqEnZww==";
         };
+        _5C1GGVsL = {
+            "id" = "5C1GGVsL";
+            "file" = "glowing_trims-1.1.26.4.x.jar";
+            "hash" = "sha512-/exV3KON3sRXchVBkVy+uVGMxlLlfL4+9cy3YbU5rYxQOg0VvghnNswZXJXJ5iADBmRqEdsU0XFpYmfp6M1rkQ==";
+        };
     in {
         "I6zrjzFg" = _I6zrjzFg;
         "gf1xNIN2" = _gf1xNIN2;
@@ -98,6 +103,7 @@ let
         "MDf8OZn9" = _MDf8OZn9;
         "tPFBCTdc" = _tPFBCTdc;
         "7ubXHbhg" = _7ubXHbhg;
+        "5C1GGVsL" = _5C1GGVsL;
         "fabric-1.21.6" = _tPFBCTdc;
         "fabric-1.21.7" = _tPFBCTdc;
         "fabric-1.21.8" = _tPFBCTdc;
@@ -110,6 +116,7 @@ let
         "fabric-26.1.2" = _LnuitC8n;
         "fabric-26.2" = _xxVGEYQi;
         "fabric-26.3" = _Vg7gL2OC;
+        "fabric-26.4" = _5C1GGVsL;
         "pkg-1.0" = _4TSupoXM;
         "pkg-1.1" = _KK8bAdUR;
         "pkg-fabric-1.0.1" = _deTDITCP;
@@ -124,7 +131,8 @@ let
         "pkg-fabric-1.1.9-11" = _MDf8OZn9;
         "pkg-fabric-1.1.6-8" = _tPFBCTdc;
         "pkg-fabric-1.1.1" = _7ubXHbhg;
-        "default" = _7ubXHbhg;
+        "pkg-fabric-1.1.26.4.x" = _5C1GGVsL;
+        "default" = _5C1GGVsL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glowing-trims-mod";

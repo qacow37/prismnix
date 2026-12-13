@@ -111,6 +111,11 @@ let
             "file" = "zombie-horde-mc26.3-1.3.1.jar";
             "hash" = "sha512-gj2S7guehT0sjamT+joUjShIUdflwbtqp69HG5QJe72/1aAeputTzOrXguWBP55rf9FFZg225EipXFEFkv82sg==";
         };
+        _fl7K3vdH = {
+            "id" = "fl7K3vdH";
+            "file" = "zombie-horde-mc26.4-1.3.1.jar";
+            "hash" = "sha512-IPNdwLN6oY5EKOQpAl2O2FHA3ViVr5YGhFEs5NY+sl2bcLbT8KFS1WOTQ2cY69eh71xAQn9hHK5kaE5upHeswQ==";
+        };
     in {
         "mZ8PfrUi" = _mZ8PfrUi;
         "wBoDbO2F" = _wBoDbO2F;
@@ -134,12 +139,14 @@ let
         "gDpfQ5uN" = _gDpfQ5uN;
         "D2lYbC52" = _D2lYbC52;
         "Tb0B8TXY" = _Tb0B8TXY;
+        "fl7K3vdH" = _fl7K3vdH;
         "fabric-1.21.11" = _fLMWfmgP;
         "fabric-26.1" = _CfHxIF83;
         "fabric-26.1.1" = _NIpp2zg8;
         "fabric-26.1.2" = _kzMMqnnH;
         "fabric-26.2" = _D2lYbC52;
         "fabric-26.3" = _Tb0B8TXY;
+        "fabric-26.4" = _fl7K3vdH;
         "pkg-1.0.0" = _mZ8PfrUi;
         "pkg-1.1.0" = _wBoDbO2F;
         "pkg-1.1.1" = _iqSosuKq;
@@ -152,8 +159,8 @@ let
         "pkg-1.2.4" = _I5zBV431;
         "pkg-1.2.5" = _WbLmL6Lx;
         "pkg-1.3.0" = _gDpfQ5uN;
-        "pkg-1.3.1" = _Tb0B8TXY;
-        "default" = _Tb0B8TXY;
+        "pkg-1.3.1" = _fl7K3vdH;
+        "default" = _fl7K3vdH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombie-horde-mod";

@@ -501,6 +501,16 @@ let
             "file" = "realcamera-26.3-fabric-0.7.8-beta.jar";
             "hash" = "sha512-t2/pHMR0agj6kN33vsBuO5xDrwSg/GBqeS3rZPTAp3NEvQ9ZCqDrZS6KmoQLKj7SiU09oxG8y4DCY/gwKy2oeg==";
         };
+        _vG0JsMeY = {
+            "id" = "vG0JsMeY";
+            "file" = "realcamera-26.4-neoforge-0.7.8-beta.jar";
+            "hash" = "sha512-tjKIsEdZ97J1JJfQXl5QLJZYLzRaCn4qCwim2uJI2C1hsEPIhBIceSnSblLfeSuRscuryST7xY4XFMFZHW7CzQ==";
+        };
+        _YyAQzGmo = {
+            "id" = "YyAQzGmo";
+            "file" = "realcamera-26.4-fabric-0.7.8-beta.jar";
+            "hash" = "sha512-x8ze0MucJDEQ6deJMozgBIC+pGHxvf7IueVH5+moNU22BXqwF+CEsv26kbq/Xj33CXoaU0CjX9HAKEMjRBnebg==";
+        };
     in {
         "EB6OB6I8" = _EB6OB6I8;
         "y2DbveEg" = _y2DbveEg;
@@ -602,6 +612,8 @@ let
         "FawEpnhn" = _FawEpnhn;
         "UlS34FcA" = _UlS34FcA;
         "ROhlZqcT" = _ROhlZqcT;
+        "vG0JsMeY" = _vG0JsMeY;
+        "YyAQzGmo" = _YyAQzGmo;
         "fabric-1.19.4" = _MVInCzUG;
         "fabric-1.18.2" = _IBEFX64u;
         "fabric-1.19.2" = _ZTkPgHCk;
@@ -622,6 +634,7 @@ let
         "fabric-26.1.2" = _8iDFFsGL;
         "fabric-26.2" = _FawEpnhn;
         "fabric-26.3" = _ROhlZqcT;
+        "fabric-26.4" = _YyAQzGmo;
         "forge-1.18.2" = _3Zqliu93;
         "forge-1.19.4" = _jkl9bQgs;
         "forge-1.19.2" = _cf7oM5pL;
@@ -641,6 +654,7 @@ let
         "neoforge-26.1.2" = _tPhOLg40;
         "neoforge-26.2" = _wfgL3JCe;
         "neoforge-26.3" = _UlS34FcA;
+        "neoforge-26.4" = _vG0JsMeY;
         "pkg-0.4.0-alpha+fabric" = _y2DbveEg;
         "pkg-0.4.0-alpha+forge" = _DUObUCcs;
         "pkg-0.4.1-alpha+forge" = _V3E8k2QO;
@@ -691,7 +705,8 @@ let
         "pkg-0.7.8-beta-26.1" = _8iDFFsGL;
         "pkg-0.7.8-beta-26.2" = _FawEpnhn;
         "pkg-0.7.8-beta-26.3" = _ROhlZqcT;
-        "default" = _ROhlZqcT;
+        "pkg-0.7.8-beta-26.4" = _YyAQzGmo;
+        "default" = _YyAQzGmo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "real-camera";

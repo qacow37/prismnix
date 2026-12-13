@@ -206,6 +206,26 @@ let
             "file" = "extra-bows-forge-1.2.2-1.20.1.jar";
             "hash" = "sha512-lSBIsvUKDnNCgVHSlsq2s08UWL5bydVZ0LiXTa8hP1N41OzXgGC0fp1R7OCOKUqs4P8aTdRMS/s32Apv1zLvIw==";
         };
+        _TUu1wQ8M = {
+            "id" = "TUu1wQ8M";
+            "file" = "extra-bows-forge-1.2.3-1.20.1.jar";
+            "hash" = "sha512-f9JuRWm1KwIQ2EylZlpfUEQGox6+rFyfeEAyXotLrufsNtI5uaCLt6cebkDi9yTx9fdVG0O3daCSx0H4R9k3gw==";
+        };
+        _Bf6l4pRo = {
+            "id" = "Bf6l4pRo";
+            "file" = "extra-bows-fabric-1.2.3-1.20.1.jar";
+            "hash" = "sha512-EUV7L2QFUdm6l5MqUYo0TcOKGFjJfSMZgZ0xvSOYvlSrEKOSC5+lEbNnIW5i5lZda4jo0wr9Exs97clKBVeubg==";
+        };
+        _68EaamaJ = {
+            "id" = "68EaamaJ";
+            "file" = "extra-bows-neoforge-1.3.0-1.21.1.jar";
+            "hash" = "sha512-EDuoRVI0ZVaJ5Ig2zt7+kQQqskKAYbbO8ED4ueai9cIKxA6Fhrxm6Ghx1Ea3/VCMvM6D13SHVMH7oNQ3RdX/1Q==";
+        };
+        _n4z9uIVd = {
+            "id" = "n4z9uIVd";
+            "file" = "extra-bows-fabric-1.3.0-1.21.1.jar";
+            "hash" = "sha512-9sR0+touKeJKjQNdAypO/KjaF932X3LifCvbJ46f3qomn76BXrpbEbvTYJugj4VCEB5rSeJjGTujhb6UifjXAA==";
+        };
     in {
         "cAde4Dlz" = _cAde4Dlz;
         "2PzGEhTq" = _2PzGEhTq;
@@ -248,6 +268,10 @@ let
         "kCJ2TuwX" = _kCJ2TuwX;
         "dmeN4PA5" = _dmeN4PA5;
         "NSZ5D1Mw" = _NSZ5D1Mw;
+        "TUu1wQ8M" = _TUu1wQ8M;
+        "Bf6l4pRo" = _Bf6l4pRo;
+        "68EaamaJ" = _68EaamaJ;
+        "n4z9uIVd" = _n4z9uIVd;
         "datapack-1.21.9" = _sXhVW7P7;
         "datapack-1.21.10" = _sXhVW7P7;
         "datapack-1.21.11" = _Q1PnY8jf;
@@ -259,18 +283,18 @@ let
         "forge-1.21.10" = _nVMJgY2s;
         "forge-1.21" = _pENkFduo;
         "forge-1.21.1" = _pENkFduo;
-        "forge-1.20.1" = _NSZ5D1Mw;
+        "forge-1.20.1" = _TUu1wQ8M;
         "neoforge-1.21.9" = _nVMJgY2s;
         "neoforge-1.21.10" = _nVMJgY2s;
         "neoforge-1.21" = _pENkFduo;
-        "neoforge-1.21.1" = _j9n7GbBc;
+        "neoforge-1.21.1" = _68EaamaJ;
         "quilt-1.21.9" = _nVMJgY2s;
         "quilt-1.21.10" = _nVMJgY2s;
         "fabric-1.21.9" = _mPEqNLHn;
         "fabric-1.21.10" = _mPEqNLHn;
         "fabric-1.21" = _f0bx5xiI;
-        "fabric-1.21.1" = _991Eu9sb;
-        "fabric-1.20.1" = _dmeN4PA5;
+        "fabric-1.21.1" = _n4z9uIVd;
+        "fabric-1.20.1" = _Bf6l4pRo;
         "pkg-1.0" = _cAde4Dlz;
         "pkg-1.0+mod" = _2PzGEhTq;
         "pkg-1.1" = _sXhVW7P7;
@@ -302,7 +326,11 @@ let
         "pkg-1.2.1-fabric-mod" = _kCJ2TuwX;
         "pkg-1.2.2-fabric-mod" = _dmeN4PA5;
         "pkg-1.2.2-forge-mod" = _NSZ5D1Mw;
-        "default" = _NSZ5D1Mw;
+        "pkg-1.2.3-forge-mod" = _TUu1wQ8M;
+        "pkg-1.2.3-fabric-mod" = _Bf6l4pRo;
+        "pkg-1.3.0-neoforge-mod" = _68EaamaJ;
+        "pkg-1.3.0-fabric-mod" = _n4z9uIVd;
+        "default" = _n4z9uIVd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extra-bows";

@@ -166,6 +166,16 @@ let
             "file" = "deleteworldstotrash-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-9SvdHH1EUkNLBrVMcym8tMjj7G6yY0uNuNMytBIWuVXv7fy12a5zZej1bDpNit8HoNoGESKFlzHpanldq53u1g==";
         };
+        _ecp3aDs8 = {
+            "id" = "ecp3aDs8";
+            "file" = "deleteworldstotrash-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-8Bv+pKQM3D10/vmr6xpmb+ACedeXd/nnCn5IcaYBlewC5/08d6jfy1hBVBeNVVozno3cX5oLdE2T2HqCOe86dQ==";
+        };
+        _iTAaNf7C = {
+            "id" = "iTAaNf7C";
+            "file" = "deleteworldstotrash-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-Wem+Xt7hw4ot20MAQWcdqGQmEdNUnb8ARB75QE0pCZEUeYBN5TB8ML/Ruhaw19+Qjo4ObX1czEhjAM5dZTQHSw==";
+        };
     in {
         "Ee8hSsMe" = _Ee8hSsMe;
         "39EBqKRP" = _39EBqKRP;
@@ -200,6 +210,8 @@ let
         "W9F9dd7F" = _W9F9dd7F;
         "JsqB5enD" = _JsqB5enD;
         "7X9pnPS3" = _7X9pnPS3;
+        "ecp3aDs8" = _ecp3aDs8;
+        "iTAaNf7C" = _iTAaNf7C;
         "forge-1.20.1" = _Ee8hSsMe;
         "forge-1.20.4" = _Z0Dzy00c;
         "fabric-1.20.1" = _39EBqKRP;
@@ -218,6 +230,7 @@ let
         "fabric-26.1.2" = _UXjZDPHq;
         "fabric-26.2" = _wLWbSes5;
         "fabric-26.3" = _JsqB5enD;
+        "fabric-26.4" = _ecp3aDs8;
         "neoforge-1.20.4" = _ALE0dmqL;
         "neoforge-1.21.1" = _vJUUjK3C;
         "neoforge-1.21.3" = _Lz6efU7f;
@@ -233,6 +246,7 @@ let
         "neoforge-26.1.2" = _moxWgKh4;
         "neoforge-26.2" = _W9F9dd7F;
         "neoforge-26.3" = _7X9pnPS3;
+        "neoforge-26.4" = _iTAaNf7C;
         "pkg-v8.0.0-1.20.1-Forge" = _Ee8hSsMe;
         "pkg-v8.0.0-1.20.1-Fabric" = _39EBqKRP;
         "pkg-v20.4.0-1.20.4-Forge" = _Z0Dzy00c;
@@ -258,7 +272,8 @@ let
         "pkg-26.1.2" = _UXjZDPHq;
         "pkg-26.2.0" = _W9F9dd7F;
         "pkg-26.3.0" = _7X9pnPS3;
-        "default" = _7X9pnPS3;
+        "pkg-26.4.0" = _iTAaNf7C;
+        "default" = _iTAaNf7C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "delete-worlds-to-trash";

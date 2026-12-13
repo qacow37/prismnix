@@ -96,6 +96,16 @@ let
             "file" = "illager_arena-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-WdkDCpJFPcvT5NMXhHeT46gj3jhC9DAYeExvPCy+YPTslgiuxZu21HZgCa63Kquf4kGYdRIk37kF4yKVwZKw9w==";
         };
+        _WJ6p80RV = {
+            "id" = "WJ6p80RV";
+            "file" = "illager_arena-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-PkM2T6a2+ODO6qV49BrZTNsoXhLsxdtJLy5bSOcNP1T5W946reQuxAAz9m6m75dJ09RKwFPHqi/Xg0zLhcKJRA==";
+        };
+        _wYFHM24t = {
+            "id" = "wYFHM24t";
+            "file" = "illager_arena-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-DMlKwCWtPFYds0WRpNcucW5WM6CK1YhXD2R6oN74Jfsr0v12ev01hdfzqZcXyf1f85bmg0iRhsIN+xm9k0aCcQ==";
+        };
     in {
         "Txdho71A" = _Txdho71A;
         "KOEJpnYf" = _KOEJpnYf;
@@ -116,6 +126,8 @@ let
         "WTc6shYD" = _WTc6shYD;
         "fVj7sO1D" = _fVj7sO1D;
         "KdzwGGPa" = _KdzwGGPa;
+        "WJ6p80RV" = _WJ6p80RV;
+        "wYFHM24t" = _wYFHM24t;
         "fabric-1.20.1" = _Txdho71A;
         "fabric-1.21.8" = _Fjk6HTZ3;
         "fabric-1.21.10" = _8wFi9t53;
@@ -126,6 +138,7 @@ let
         "fabric-26.1.2" = _TSsokZjD;
         "fabric-26.2" = _U6chDeMA;
         "fabric-26.3" = _fVj7sO1D;
+        "fabric-26.4" = _WJ6p80RV;
         "forge-1.20.1" = _KOEJpnYf;
         "neoforge-1.21.1" = _CdFirdAs;
         "neoforge-1.21.4" = _uz143WbD;
@@ -137,9 +150,10 @@ let
         "neoforge-26.1.2" = _8BdfcEiB;
         "neoforge-26.2" = _WTc6shYD;
         "neoforge-26.3" = _KdzwGGPa;
-        "pkg-1.0.0" = _KdzwGGPa;
+        "neoforge-26.4" = _wYFHM24t;
+        "pkg-1.0.0" = _wYFHM24t;
         "pkg-1.0.1" = _wrGYTACQ;
-        "default" = _KdzwGGPa;
+        "default" = _wYFHM24t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "illager-arena";

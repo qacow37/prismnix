@@ -161,6 +161,11 @@ let
             "file" = "timelesslib-2.0.1-fabric-26.3.jar";
             "hash" = "sha512-BRHUs/1/rKU3vrEe2EWxhTvR+kOkAx9fnPoYL3wHGfYGFnrdM6ifkH/Qh0yHNF1kRS1Iub/eqst5vZUnuV/Vlg==";
         };
+        _tASkWG2M = {
+            "id" = "tASkWG2M";
+            "file" = "timelesslib-2.0.1-fabric-26.4.jar";
+            "hash" = "sha512-8Y3uhH3gWWRal4FHgBq4tHgbIvXhqE6wf66Be8z4k46CFiSolr702fzOmkwaLyRjMD6xhL5SPRTVV+5qtTe6bw==";
+        };
     in {
         "cYPtb19C" = _cYPtb19C;
         "5OBmdqkC" = _5OBmdqkC;
@@ -194,6 +199,7 @@ let
         "tW9CLZBY" = _tW9CLZBY;
         "cXj9DdMv" = _cXj9DdMv;
         "iGy3cNER" = _iGy3cNER;
+        "tASkWG2M" = _tASkWG2M;
         "fabric-1.20.5" = _1Mve2ToA;
         "fabric-1.20.6" = _1Mve2ToA;
         "fabric-1.21" = _1Mve2ToA;
@@ -242,6 +248,7 @@ let
         "fabric-1.16.4" = _ZRqCmByC;
         "fabric-1.16.5" = _ZRqCmByC;
         "fabric-26.3" = _iGy3cNER;
+        "fabric-26.4" = _tASkWG2M;
         "pkg-1.0.20-fabric-1.20.5-1.21.10" = _cYPtb19C;
         "pkg-1.0.17-fabric-1.19.3-1.20.4" = _5OBmdqkC;
         "pkg-1.0.20-fabric-1.19.3-1.20.4" = _gYDzgy7q;
@@ -271,7 +278,8 @@ let
         "pkg-2.0.1-fabric-26.1" = _tW9CLZBY;
         "pkg-2.0.1-fabric-26.2" = _cXj9DdMv;
         "pkg-2.0.1-fabric-26.3" = _iGy3cNER;
-        "default" = _iGy3cNER;
+        "pkg-2.0.1-fabric-26.4" = _tASkWG2M;
+        "default" = _tASkWG2M;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "timelesslib";

@@ -626,6 +626,16 @@ let
             "file" = "moregears-neoforge-26.1.2-26.1.2.3.jar";
             "hash" = "sha512-sGO3OxniFZf77PalDs3JfHMnt1224F1WnDHK9a9fllud0xdEPCiwQLNeEMib1PkjjVABaRSy3bCm/lGmJlu59Q==";
         };
+        _2sF5IXCb = {
+            "id" = "2sF5IXCb";
+            "file" = "moregears-fabric-26.4-26.4.0.0.jar";
+            "hash" = "sha512-JuvpdAhs2XMR8j3fJm1EOfxlqcufvNKVhfOdaOAPVcKCryCPhKcUJP1Quyk2n1D0Egppm9H2k6YiJ9/CxmzVPw==";
+        };
+        _kFaKCGmL = {
+            "id" = "kFaKCGmL";
+            "file" = "moregears-neoforge-26.4-26.4.0.0.jar";
+            "hash" = "sha512-Lo7wKq8I1Z1wdkELgKcVve9jpx8h57oAGUM87KJHlkTk+lth3GVb2CX9/M/1CXxzehn8eDqVwpFc8rXfDBgE/Q==";
+        };
     in {
         "qY316t5o" = _qY316t5o;
         "aYyOilH4" = _aYyOilH4;
@@ -752,6 +762,8 @@ let
         "fPCd4Ux5" = _fPCd4Ux5;
         "njibYOPE" = _njibYOPE;
         "FBArDim7" = _FBArDim7;
+        "2sF5IXCb" = _2sF5IXCb;
+        "kFaKCGmL" = _kFaKCGmL;
         "forge-1.20.1" = _UjxMRikW;
         "neoforge-1.21.1" = _u16tIH6v;
         "neoforge-1.21.4" = _Y2a4Lo1s;
@@ -771,6 +783,7 @@ let
         "neoforge-26.1.2" = _FBArDim7;
         "neoforge-26.2" = _fPCd4Ux5;
         "neoforge-26.3" = _daImpLKe;
+        "neoforge-26.4" = _kFaKCGmL;
         "fabric-1.20.1" = _nFsGwOC2;
         "fabric-1.21.1" = _vle7zZZI;
         "fabric-1.21.4" = _VznUUkZy;
@@ -789,6 +802,7 @@ let
         "fabric-26.1.2" = _njibYOPE;
         "fabric-26.2" = _fOG5RdkA;
         "fabric-26.3" = _8aM5CwJy;
+        "fabric-26.4" = _2sF5IXCb;
         "pkg-1.0.2-1.20.1" = _CW3eLt5V;
         "pkg-1.0.2-1.21.1" = _aYyOilH4;
         "pkg-1.0.2-1.21.4" = _XQdnAweX;
@@ -897,7 +911,8 @@ let
         "pkg-26.3.0.3" = _8aM5CwJy;
         "pkg-26.2.0.3" = _fPCd4Ux5;
         "pkg-26.1.2.3" = _FBArDim7;
-        "default" = _FBArDim7;
+        "pkg-26.4.0.0" = _kFaKCGmL;
+        "default" = _kFaKCGmL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-gears";

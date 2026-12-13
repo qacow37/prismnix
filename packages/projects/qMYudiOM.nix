@@ -191,6 +191,11 @@ let
             "file" = "nofigura-0.1.6.14+26.3-fabric-mc.jar";
             "hash" = "sha512-UOGiBKteZzzEnTyMM7UAOOQzKY1RA6oS5mCgIubVrUQC/sFKYEsEZZeiPxAys9V3/mjm8hKSst5A+O942jyP+A==";
         };
+        _xTENgK4T = {
+            "id" = "xTENgK4T";
+            "file" = "nofigura-0.1.6.14+26.4-fabric-mc.jar";
+            "hash" = "sha512-ybx2EKwQDF4+9P+hxFn3wiLtlw5VlxedHgKLyIxNZZoJMANK8oYY4zXCMa6ZMRusPjozGTQiEWvC2xS4fp01rQ==";
+        };
     in {
         "TdwISeQO" = _TdwISeQO;
         "kSkoGZgr" = _kSkoGZgr;
@@ -230,6 +235,7 @@ let
         "IbEV710D" = _IbEV710D;
         "apIEmLXw" = _apIEmLXw;
         "uNiC6Sw2" = _uNiC6Sw2;
+        "xTENgK4T" = _xTENgK4T;
         "fabric-1.21.11" = _yh8kznLe;
         "fabric-1.21.10" = _kSkoGZgr;
         "fabric-1.21.8" = _fWNbBOkx;
@@ -240,6 +246,7 @@ let
         "fabric-26.1.2" = _bL2E2Io0;
         "fabric-26.2" = _zgYKGP8s;
         "fabric-26.3" = _uNiC6Sw2;
+        "fabric-26.4" = _xTENgK4T;
         "pkg-0.1.6.1+1.21.11" = _TdwISeQO;
         "pkg-0.1.5+1.21.10" = _kSkoGZgr;
         "pkg-0.1.5+1.21.8" = _fWNbBOkx;
@@ -278,7 +285,8 @@ let
         "pkg-0.1.6.12+26.3" = _IbEV710D;
         "pkg-0.1.6.13+26.3" = _apIEmLXw;
         "pkg-0.1.6.14+26.3" = _uNiC6Sw2;
-        "default" = _uNiC6Sw2;
+        "pkg-0.1.6.14+26.4" = _xTENgK4T;
+        "default" = _xTENgK4T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nofigura";

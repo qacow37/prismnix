@@ -441,6 +441,16 @@ let
             "file" = "modularui2-2.4.7-1.7.10.jar";
             "hash" = "sha512-O+ujyo17NuQXHtK4pw75rTshuz9/arOjjrNMyHA93QIm50OFL9CX/7F+d/A/iPXwoNK5eyo/gKO7Ya3FcvOypQ==";
         };
+        _2wUAozkN = {
+            "id" = "2wUAozkN";
+            "file" = "modularui2-2.3.98-1.7.10.jar";
+            "hash" = "sha512-bl1kYa2gMWBl2002tLlfjQs3EB1kxfpH89C0ATnwDUiyJhuvQtdueCUFBU4XTjg3KwH4Pp8eYCNdDrh0Welq3w==";
+        };
+        _LcKbnDS0 = {
+            "id" = "LcKbnDS0";
+            "file" = "modularui2-2.3.99-1.7.10.jar";
+            "hash" = "sha512-gsQLNjKKzcX19SfrHEPK+8HGr9rf66ypt9pYch6iP4vjc3KTccZkJ5F4zJvs5cUT6B1i0dVJvunoq5YDhEYsMw==";
+        };
     in {
         "JYuifPjH" = _JYuifPjH;
         "61bKBHwb" = _61bKBHwb;
@@ -530,9 +540,11 @@ let
         "fxVrRdFy" = _fxVrRdFy;
         "yzwUmxVl" = _yzwUmxVl;
         "TLVouEHq" = _TLVouEHq;
+        "2wUAozkN" = _2wUAozkN;
+        "LcKbnDS0" = _LcKbnDS0;
         "forge-1.12.2" = _1twp2z8Y;
         "forge-1.20.1" = _SLauVa1g;
-        "forge-1.7.10" = _TLVouEHq;
+        "forge-1.7.10" = _LcKbnDS0;
         "pkg-2.0.0" = _JYuifPjH;
         "pkg-2.0.2" = _61bKBHwb;
         "pkg-2.0.3" = _yMVbznUL;
@@ -621,7 +633,9 @@ let
         "pkg-2.4.5-1.7.10" = _fxVrRdFy;
         "pkg-2.4.6-1.7.10" = _yzwUmxVl;
         "pkg-2.4.7-1.7.10" = _TLVouEHq;
-        "default" = _TLVouEHq;
+        "pkg-2.3.98-1.7.10" = _2wUAozkN;
+        "pkg-2.3.99-1.7.10" = _LcKbnDS0;
+        "default" = _LcKbnDS0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modularui";

@@ -31,6 +31,11 @@ let
             "file" = "pigs-have-litters-1.2.0.jar";
             "hash" = "sha512-oZyCHLoiCs92MXr433rGa0HS0nyD2qi+Dd9C2Gh5npCFG6lD024saFpAAdX6jrGW0pq0PSXKHXWtPllsgI1Qsg==";
         };
+        _EAVqbiLN = {
+            "id" = "EAVqbiLN";
+            "file" = "pigs-have-litters-1.3.0.jar";
+            "hash" = "sha512-ppTb4Xhb5xKeLnHOA09SHXLLvpdc4j3ZoWdHMLGclsZVChkctgjF6ZNx6t5XmFpn7dohQAhdvTjmBwAW8LqiCg==";
+        };
     in {
         "aypnO7qH" = _aypnO7qH;
         "476vPw9m" = _476vPw9m;
@@ -38,6 +43,7 @@ let
         "fIUEwqTU" = _fIUEwqTU;
         "6q58F6CM" = _6q58F6CM;
         "Mls9sv4y" = _Mls9sv4y;
+        "EAVqbiLN" = _EAVqbiLN;
         "fabric-1.19" = _aypnO7qH;
         "fabric-1.19.1" = _aypnO7qH;
         "fabric-1.19.2" = _aypnO7qH;
@@ -49,13 +55,15 @@ let
         "fabric-1.21" = _fIUEwqTU;
         "fabric-1.21.11" = _6q58F6CM;
         "fabric-26.3" = _Mls9sv4y;
+        "fabric-26.4" = _EAVqbiLN;
         "pkg-1.0.0+1.19" = _aypnO7qH;
         "pkg-1.0.1" = _476vPw9m;
         "pkg-1.1.0" = _AntD8zyi;
         "pkg-1.1.1" = _fIUEwqTU;
         "pkg-1.1.3+1.21.11" = _6q58F6CM;
         "pkg-1.2.0" = _Mls9sv4y;
-        "default" = _Mls9sv4y;
+        "pkg-1.3.0" = _EAVqbiLN;
+        "default" = _EAVqbiLN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pigs-have-litters";

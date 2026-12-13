@@ -811,6 +811,16 @@ let
             "file" = "arc-19.1.3-fabric.jar";
             "hash" = "sha512-Fx0wMpPuwyMccENwjewe12EaLlMwkqIs18yyR5PP9TgHW5vx2c5cyBE9ATFuTL7/w1R5S61pMkyGADuVELzeAA==";
         };
+        _4FJPay3M = {
+            "id" = "4FJPay3M";
+            "file" = "arc-neoforge-22.2.0.jar";
+            "hash" = "sha512-Z4DzrWiQxw91EZIv80ZcQkloDqGlYWyRTzJsdaq56zEWTiCV9JZJGTHNKFOQP00s6V2zSjaIAcYvLtR2H+1doQ==";
+        };
+        _KwuwPVsm = {
+            "id" = "KwuwPVsm";
+            "file" = "arc-fabric-22.2.0.jar";
+            "hash" = "sha512-xysvJlqykcdNFRiGi1mFpzZXfKHjP6WutBYgbGYUFHoSuyW8zwlbmUymK/vv3fa1g3s5qf5Lvziy0WuCCm8Hmg==";
+        };
     in {
         "1CcWeACN" = _1CcWeACN;
         "D19wmC2N" = _D19wmC2N;
@@ -974,6 +984,8 @@ let
         "dwmesVK7" = _dwmesVK7;
         "LicbuOid" = _LicbuOid;
         "WOj4A7Ly" = _WOj4A7Ly;
+        "4FJPay3M" = _4FJPay3M;
+        "KwuwPVsm" = _KwuwPVsm;
         "forge-1.19.2" = _8i3L2pYj;
         "forge-1.20.1" = _oLANnkRd;
         "fabric-1.19.2" = _K9ggEfk3;
@@ -990,6 +1002,7 @@ let
         "fabric-26.1.1" = _UCkcdHmZ;
         "fabric-26.1.2" = _Zg1uHcQt;
         "fabric-26.2" = _B8yqYJvD;
+        "fabric-26.3" = _KwuwPVsm;
         "neoforge-1.21" = _gTreBhs6;
         "neoforge-1.21.1" = _gTreBhs6;
         "neoforge-1.21.5" = _tymLok7X;
@@ -1002,6 +1015,7 @@ let
         "neoforge-26.1.1" = _A0zBldvA;
         "neoforge-26.1.2" = _7FGXfZwc;
         "neoforge-26.2" = _YXISX2ui;
+        "neoforge-26.3" = _4FJPay3M;
         "pkg-0.1" = _D19wmC2N;
         "pkg-1.0" = _8i3L2pYj;
         "pkg-1.3.3" = _GJXdJSGq;
@@ -1083,7 +1097,8 @@ let
         "pkg-21.2.7" = _B8yqYJvD;
         "pkg-19.1.2" = _dwmesVK7;
         "pkg-19.1.3" = _WOj4A7Ly;
-        "default" = _WOj4A7Ly;
+        "pkg-22.2.0" = _KwuwPVsm;
+        "default" = _KwuwPVsm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arc";

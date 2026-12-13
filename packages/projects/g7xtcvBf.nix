@@ -156,6 +156,11 @@ let
             "file" = "Biomes Of The Ancients 1.3.0 Haunted Masquerade.jar";
             "hash" = "sha512-ixuiFF47qrKcA4k7XTwf+xXkUsLtnHkYQIJg16jaKEN2tsewJoeuUWzk6mWlmRz4nrEJ5qaBsVZ0UNDlQZSrGw==";
         };
+        _IKO0QaSh = {
+            "id" = "IKO0QaSh";
+            "file" = "Biomes Of The Ancients 1.3.1 Starlit Winter.jar";
+            "hash" = "sha512-1z0OV4i2ZzDjqF7sNFsBbKVWVQmu4IouHU6hxd2grzjssZGeFIaBjzGHCgANaf8B9EC81FTWOOlz/OrMEJwxCg==";
+        };
     in {
         "gZdxkZM4" = _gZdxkZM4;
         "OTxYazXG" = _OTxYazXG;
@@ -188,7 +193,8 @@ let
         "XytcFozl" = _XytcFozl;
         "kEh8GQtk" = _kEh8GQtk;
         "VskFbLb1" = _VskFbLb1;
-        "forge-1.16.5" = _VskFbLb1;
+        "IKO0QaSh" = _IKO0QaSh;
+        "forge-1.16.5" = _IKO0QaSh;
         "pkg-1.0.0" = _gZdxkZM4;
         "pkg-1.0.1" = _OTxYazXG;
         "pkg-1.0.2" = _hbpW2xMR;
@@ -220,7 +226,8 @@ let
         "pkg-1.2.8" = _XytcFozl;
         "pkg-1.2.9" = _kEh8GQtk;
         "pkg-1.3.0" = _VskFbLb1;
-        "default" = _VskFbLb1;
+        "pkg-1.3.1" = _IKO0QaSh;
+        "default" = _IKO0QaSh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biomes-of-the-ancients";

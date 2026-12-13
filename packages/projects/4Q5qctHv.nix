@@ -286,6 +286,26 @@ let
             "file" = "reanimal-neoforge-0.7.1+26.1.2.jar";
             "hash" = "sha512-hnGZUjGn2a/86pVuP8Kul6Vv4MGn42sArnWg67b/sXbCm+3gqbdh/nrhG1vsXvCjYIEnIH6D8DhASyUqtf9I0w==";
         };
+        _F9yksPbB = {
+            "id" = "F9yksPbB";
+            "file" = "reanimal-fabric-0.7.2+26.3.jar";
+            "hash" = "sha512-30m5vb8YnDQEuPC0RNS0hIWBVflCnqs1QdewtqIFiGktuuWiI6NyGZ4cOGKLxZizuunlrE8uG5jKr8fMXgrFPA==";
+        };
+        _9Ie3FGy6 = {
+            "id" = "9Ie3FGy6";
+            "file" = "reanimal-neoforge-0.7.2+26.3.jar";
+            "hash" = "sha512-PYPxCPVc57/vxBeEbtc5CvkanWdwI5olRVNhjC/YWZFzEkF0Jc1/BaKa7hqXOctfE1uq4lxzYPZ0n4duW2o5VQ==";
+        };
+        _oGchUUFp = {
+            "id" = "oGchUUFp";
+            "file" = "reanimal-fabric-0.7.2+26.1.2.jar";
+            "hash" = "sha512-SdHrIuvhIkAfRx6Oi1YnVWCph6GH+VQogKGO6dUL312bghj+KFBoLtLfGe+yet0pxLxTOPJs+p/ogleAOzVEEg==";
+        };
+        _Lekety2F = {
+            "id" = "Lekety2F";
+            "file" = "reanimal-neoforge-0.7.2+26.1.2.jar";
+            "hash" = "sha512-IHeo0v12dWzLSkEnJPu6dT+fNSTQ3r8vKpyNCbF4tKs/zJCSSPRoUF6cUVjyZJEnPjr+yt63mbK/s5ByE7PIgQ==";
+        };
     in {
         "dKygY4fF" = _dKygY4fF;
         "5M9w4zgt" = _5M9w4zgt;
@@ -344,11 +364,15 @@ let
         "VcAyU5FL" = _VcAyU5FL;
         "8ygv9NkB" = _8ygv9NkB;
         "myti7Vzp" = _myti7Vzp;
+        "F9yksPbB" = _F9yksPbB;
+        "9Ie3FGy6" = _9Ie3FGy6;
+        "oGchUUFp" = _oGchUUFp;
+        "Lekety2F" = _Lekety2F;
         "neoforge-1.21.1" = _yOEHRyHw;
-        "neoforge-26.3" = _VcAyU5FL;
-        "neoforge-26.1.2" = _myti7Vzp;
-        "fabric-26.3" = _mBDlpmK4;
-        "fabric-26.1.2" = _8ygv9NkB;
+        "neoforge-26.3" = _9Ie3FGy6;
+        "neoforge-26.1.2" = _Lekety2F;
+        "fabric-26.3" = _F9yksPbB;
+        "fabric-26.1.2" = _oGchUUFp;
         "pkg-0.2" = _dKygY4fF;
         "pkg-0.2.1" = _5M9w4zgt;
         "pkg-0.2.2" = _d6KmbWDe;
@@ -382,7 +406,9 @@ let
         "pkg-0.7.0+26.3" = _7fpIo0TM;
         "pkg-0.7.1+26.3" = _VcAyU5FL;
         "pkg-0.7.1+26.1.2" = _myti7Vzp;
-        "default" = _myti7Vzp;
+        "pkg-0.7.2+26.3" = _9Ie3FGy6;
+        "pkg-0.7.2+26.1.2" = _Lekety2F;
+        "default" = _Lekety2F;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "re-animal";

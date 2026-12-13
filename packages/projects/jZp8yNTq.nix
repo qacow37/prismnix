@@ -46,6 +46,16 @@ let
             "file" = "simply_swords_tweaks-fabric-2.1.0+1.20.1.jar";
             "hash" = "sha512-xQxtg1IZE1pQX83fyGWIQi9XmUWuDKFkpwBbfmAVBcLNHDlB8OkZRSaooUcZivVW6WL4MYMiCbQSMU6wcQ0kiQ==";
         };
+        _dbVQKoK9 = {
+            "id" = "dbVQKoK9";
+            "file" = "simply_swords_tweaks-forge-3.0.0+1.20.1.jar";
+            "hash" = "sha512-6HduM6QD51CTg6xvzcXj0NEOhIAZEfG0GnWH9sVIrXKJ4x8W+PQRxxLIoeiOXqLVhUNL6R4NCO5x13MAgnFHtw==";
+        };
+        _SIBJEsjg = {
+            "id" = "SIBJEsjg";
+            "file" = "simply_swords_tweaks-fabric-3.0.0+1.20.1.jar";
+            "hash" = "sha512-nX93RpFbNfSdWg57s4LejaXpGV01U72XFqEESRXzK3jpIzQEadvGhlVSEYjXDUiM1V5LuxC36aRSnse8Ke8oSQ==";
+        };
     in {
         "z1AIrYzD" = _z1AIrYzD;
         "PG6i71Yf" = _PG6i71Yf;
@@ -56,8 +66,10 @@ let
         "bZNBbmpH" = _bZNBbmpH;
         "F2rHfYgc" = _F2rHfYgc;
         "GICrgLVZ" = _GICrgLVZ;
-        "fabric-1.20.1" = _GICrgLVZ;
-        "forge-1.20.1" = _F2rHfYgc;
+        "dbVQKoK9" = _dbVQKoK9;
+        "SIBJEsjg" = _SIBJEsjg;
+        "fabric-1.20.1" = _SIBJEsjg;
+        "forge-1.20.1" = _dbVQKoK9;
         "pkg-1.0.0" = _z1AIrYzD;
         "pkg-1.1.0" = _PG6i71Yf;
         "pkg-1.2.0" = _hzhyumkX;
@@ -65,7 +77,9 @@ let
         "pkg-1.3.0" = _wJx1BqRQ;
         "pkg-2.0.0+1.20.1" = _bZNBbmpH;
         "pkg-2.1.0+1.20.1" = _GICrgLVZ;
-        "default" = _GICrgLVZ;
+        "pkg-3.0.0+1.20.1-forge" = _dbVQKoK9;
+        "pkg-3.0.0+1.20.1-fabric" = _SIBJEsjg;
+        "default" = _SIBJEsjg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simply-swords-battle-standard-tweaks";

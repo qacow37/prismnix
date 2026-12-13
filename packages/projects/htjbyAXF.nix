@@ -556,6 +556,21 @@ let
             "file" = "flying-unicorns-2.3.jar";
             "hash" = "sha512-xdzY+SNqanvz5enmTPPgktsUbB8yVRYvUns1635jiqVr7Jt8vTvxp0fS8zUV0k1x5Jqr91GY5CiYtxfxoFaf1g==";
         };
+        _zLRvDnhm = {
+            "id" = "zLRvDnhm";
+            "file" = "flying-unicorns-2.3.jar";
+            "hash" = "sha512-9ZtSbWOiiXrhCA+/aceBjSElE10Z69Npal20W05WxqbtYX0yfgTIPv89yWJojPCIOApR2cNvbGmwiASXbaQzsQ==";
+        };
+        _7IpafqQL = {
+            "id" = "7IpafqQL";
+            "file" = "flying-unicorns-2.3.jar";
+            "hash" = "sha512-bBhVKODMqdjVmYrq+SS1KHsqAmZG3yJA0wk+LHOHzqjwmMta6/0A0ujKWY19AU1orPW643q119OoJ0IOXv2wTw==";
+        };
+        _ZSIENCkj = {
+            "id" = "ZSIENCkj";
+            "file" = "flying-unicorns-2.3.jar";
+            "hash" = "sha512-1QHJnWmj1L+Ae7u9q8Px/pQLVJjdDlEWMG7qcDvVnne+KU5NRXLhk9e5UtvFNbsY9DqRt3WWumnFVoJw32n+KQ==";
+        };
     in {
         "YQPzICLt" = _YQPzICLt;
         "Be9xF1Cn" = _Be9xF1Cn;
@@ -668,6 +683,9 @@ let
         "9m69Ve3H" = _9m69Ve3H;
         "I83y6nie" = _I83y6nie;
         "pCJcYCOz" = _pCJcYCOz;
+        "zLRvDnhm" = _zLRvDnhm;
+        "7IpafqQL" = _7IpafqQL;
+        "ZSIENCkj" = _ZSIENCkj;
         "neoforge-1.21.11" = _2aj2bkhP;
         "neoforge-26.1" = _VIiv5I9X;
         "neoforge-26.1.1" = _rS2eCnc9;
@@ -688,6 +706,7 @@ let
         "neoforge-1.21.6" = _RakMkx0l;
         "neoforge-1.21.7" = _QPjX788C;
         "neoforge-1.21.8" = _D2HB8EOW;
+        "neoforge-26.4" = _zLRvDnhm;
         "forge-1.21.11" = _TxDCzmbX;
         "forge-26.1" = _Tdbc3j7I;
         "forge-26.1.1" = _Tdbc3j7I;
@@ -708,6 +727,7 @@ let
         "forge-1.21.6" = _3RAWIMF5;
         "forge-1.21.7" = _tuMIku7K;
         "forge-1.21.8" = _D5mva9AJ;
+        "forge-26.4" = _7IpafqQL;
         "fabric-1.21.11" = _VdeghBoa;
         "fabric-26.1" = _Rtkmfe4X;
         "fabric-26.1.1" = _tTWazVmN;
@@ -730,13 +750,14 @@ let
         "fabric-1.20.4" = _we3Y8wxX;
         "fabric-1.20.5" = _aSI3XDOW;
         "fabric-1.20.6" = _cArwvEIK;
+        "fabric-26.4" = _ZSIENCkj;
         "pkg-1.0.0" = _GsjW0ENH;
         "pkg-1.0.1" = _dAwbnmxZ;
         "pkg-2.0" = _6qfld0x5;
         "pkg-2.1" = _nEnSwm3d;
         "pkg-2.2" = _qpiaCba9;
-        "pkg-2.3" = _pCJcYCOz;
-        "default" = _pCJcYCOz;
+        "pkg-2.3" = _ZSIENCkj;
+        "default" = _ZSIENCkj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simply-winged-horse-pegasus-flight";

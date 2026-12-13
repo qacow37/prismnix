@@ -1966,6 +1966,41 @@ let
             "file" = "toms_storage_fabric-26.3-2.12.2.jar";
             "hash" = "sha512-sWN0gwoR/jsMnEiyArsu8LViaM8gFp6r20Tm5a2oDDv2phBk5AzrlobJfccImNIwvhffyBkM+GcIPOqmvgkijg==";
         };
+        _tgQOLqMn = {
+            "id" = "tgQOLqMn";
+            "file" = "toms_storage-26.1-2.10.4.jar";
+            "hash" = "sha512-39SeWt82XZ93ZJyld7NfTYm/YZptWHGsdK7IxQPlAvKQ1sx78nRX/rhncnqTTAIj+lUmlUP2t3RMVmlvlUFl4Q==";
+        };
+        _u5hQyqVG = {
+            "id" = "u5hQyqVG";
+            "file" = "toms_storage-26.2-2.11.4.jar";
+            "hash" = "sha512-AhgqlgKO54AzN9pTjgn5K60dDPIQc6AXxJ8+gK9/p/FGJD/Wpbp2RofEHreplTS5l/HcvGfoExpvK0VGfx4lpQ==";
+        };
+        _Ul4WBjra = {
+            "id" = "Ul4WBjra";
+            "file" = "toms_storage-26.3-2.12.4.jar";
+            "hash" = "sha512-hToNzbhea2ifI8Vdp7qhX0e71cBgneB8Lz3pGF+koINgum393wxDm73d3Nb6h2DpZQHwKK41ZUeSCj2/NVKjqQ==";
+        };
+        _fN3TfJQN = {
+            "id" = "fN3TfJQN";
+            "file" = "toms_storage-26.4-2.13.0.jar";
+            "hash" = "sha512-qVatPLxaN2FooMMjnDrwxorSdYzwpn1OYYWCjJ82GuopC3Rs92ho0ciw1lT5GWzP133O/tmVzpEs2QobqGV0pA==";
+        };
+        _QWUYajX9 = {
+            "id" = "QWUYajX9";
+            "file" = "toms_storage_fabric-26.4-2.13.0.jar";
+            "hash" = "sha512-JL6RxUtORT77Tn8X0pW2Z58THJzxUpgbZQeGDlyYPW7KIcP4aB9ByAK0TT1AXZHBi/Ci3R5iKVoxJwbtMJirPA==";
+        };
+        _habUh6qc = {
+            "id" = "habUh6qc";
+            "file" = "toms_storage-1.21.10-2.7.2.jar";
+            "hash" = "sha512-rdIfVWodBNW9IpABmri9bQ15CU2skgr3KRstDcH/JBWfkGs1m79y/nepci9Walmlf5RK3RBmAv7qj/1k+gfGig==";
+        };
+        _NaGBtHAH = {
+            "id" = "NaGBtHAH";
+            "file" = "toms_storage-1.21.11-2.8.2.jar";
+            "hash" = "sha512-msC5gCbhC4z7Cuv9NNFsHKDhppRfq1KOmF4hjjBr1KkfiKenHMz6/OXwtG8cWo3CpkxUmk82fuzOSNBJLRHELg==";
+        };
     in {
         "OuVq5op5" = _OuVq5op5;
         "MFFsa9k8" = _MFFsa9k8;
@@ -2360,6 +2395,13 @@ let
         "cwif4LaZ" = _cwif4LaZ;
         "WoT7ihuc" = _WoT7ihuc;
         "e7S7Hc7o" = _e7S7Hc7o;
+        "tgQOLqMn" = _tgQOLqMn;
+        "u5hQyqVG" = _u5hQyqVG;
+        "Ul4WBjra" = _Ul4WBjra;
+        "fN3TfJQN" = _fN3TfJQN;
+        "QWUYajX9" = _QWUYajX9;
+        "habUh6qc" = _habUh6qc;
+        "NaGBtHAH" = _NaGBtHAH;
         "forge-1.18" = _OuVq5op5;
         "forge-1.18.1" = _OuVq5op5;
         "forge-1.16.5" = _vA1AvvN1;
@@ -2431,6 +2473,7 @@ let
         "fabric-26.1.2" = _9VRUBvKA;
         "fabric-26.2" = _cwif4LaZ;
         "fabric-26.3" = _e7S7Hc7o;
+        "fabric-26.4" = _QWUYajX9;
         "quilt-1.18.2" = _D6WrGoAd;
         "quilt-22w17a" = _IdEpyr8t;
         "quilt-22w18a" = _IdEpyr8t;
@@ -2450,13 +2493,14 @@ let
         "neoforge-1.21.6" = _owI5qXEn;
         "neoforge-1.21.7" = _jphnAgx1;
         "neoforge-1.21.8" = _jphnAgx1;
-        "neoforge-1.21.10" = _L2uLEsyv;
-        "neoforge-1.21.11" = _Cl6WdkOf;
+        "neoforge-1.21.10" = _habUh6qc;
+        "neoforge-1.21.11" = _NaGBtHAH;
         "neoforge-26.1" = _LJuuSq8p;
         "neoforge-26.1.1" = _LJuuSq8p;
-        "neoforge-26.1.2" = _6dinsQOX;
-        "neoforge-26.2" = _3n9VMENQ;
-        "neoforge-26.3" = _WoT7ihuc;
+        "neoforge-26.1.2" = _tgQOLqMn;
+        "neoforge-26.2" = _u5hQyqVG;
+        "neoforge-26.3" = _Ul4WBjra;
+        "neoforge-26.4" = _fN3TfJQN;
         "pkg-1.18-1.2.23" = _OuVq5op5;
         "pkg-1.2.19" = _MFFsa9k8;
         "pkg-1.1.16" = _BwKZgywB;
@@ -2842,7 +2886,14 @@ let
         "pkg-26.2-2.11.4-fabric" = _cwif4LaZ;
         "pkg-26.3-2.12.3" = _WoT7ihuc;
         "pkg-26.3-2.12.2-fabric" = _e7S7Hc7o;
-        "default" = _e7S7Hc7o;
+        "pkg-26.1-2.10.4" = _tgQOLqMn;
+        "pkg-26.2-2.11.4" = _u5hQyqVG;
+        "pkg-26.3-2.12.4" = _Ul4WBjra;
+        "pkg-26.4-2.13.0" = _fN3TfJQN;
+        "pkg-26.4-2.13.0-fabric" = _QWUYajX9;
+        "pkg-1.21.10-2.7.2" = _habUh6qc;
+        "pkg-1.21.11-2.8.2" = _NaGBtHAH;
+        "default" = _NaGBtHAH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "toms-storage";

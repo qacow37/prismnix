@@ -286,6 +286,26 @@ let
             "file" = "indicatia-mc26.3-v26.3.0-neoforge.jar";
             "hash" = "sha512-tKlxh+GPtPYP4JHs7LNGj7aUHzuqwL2okGAJFBYwMgCa+uZJd3e+p8Sa3/ENNYvVNsGbYhCUFFpXpvpNaUljPA==";
         };
+        _3jXbhKXo = {
+            "id" = "3jXbhKXo";
+            "file" = "indicatia-mc26.3-v26.3.1-fabric.jar";
+            "hash" = "sha512-PZNxhOwssvy966uAr9NsXi9fSLoktpnSzuRb0DpsTrZnsCvQ1vGBR2o3322cRVV7SVJgGvVYXLd4c9wJoGFc6g==";
+        };
+        _o6vUuuh3 = {
+            "id" = "o6vUuuh3";
+            "file" = "indicatia-mc26.3-v26.3.1-neoforge.jar";
+            "hash" = "sha512-tlh2JPN3K8D+/akosSJ91oaZxcF/lkqomRDRUfVao41VFSgh8glTFhN+BVtA4nI4ajP85F2fXL9/E3N6fn0r+w==";
+        };
+        _QkKeyS9Z = {
+            "id" = "QkKeyS9Z";
+            "file" = "indicatia-mc26.4-v26.4.0-fabric.jar";
+            "hash" = "sha512-QzBoZJqW/EycFT508oSEd3uGX7JR/liLGd120//SiL65r0Fg+ADJ528ItLxcH8XGqAxY75grwRyTmlwT+lC/Gg==";
+        };
+        _5u6CKlNX = {
+            "id" = "5u6CKlNX";
+            "file" = "indicatia-mc26.4-v26.4.0-neoforge.jar";
+            "hash" = "sha512-/WicLnNaRXqcenq85Uw9zEsauWdDlFOL+RjiBaWmkxI84Z/wMuIEbG5zsuXtZ7dFRKC9bs1KOo2NgBJHMi8dqw==";
+        };
     in {
         "3909Zb6B" = _3909Zb6B;
         "NpWrb380" = _NpWrb380;
@@ -344,6 +364,10 @@ let
         "KIPpMLGH" = _KIPpMLGH;
         "8GDivUWc" = _8GDivUWc;
         "KxKQXbwc" = _KxKQXbwc;
+        "3jXbhKXo" = _3jXbhKXo;
+        "o6vUuuh3" = _o6vUuuh3;
+        "QkKeyS9Z" = _QkKeyS9Z;
+        "5u6CKlNX" = _5u6CKlNX;
         "fabric-1.18.2" = _3909Zb6B;
         "fabric-1.19" = _RGEqrJjd;
         "fabric-1.19.3" = _sNHPYYGs;
@@ -362,7 +386,8 @@ let
         "fabric-26.1.1" = _ACM8JSYE;
         "fabric-26.1.2" = _ACM8JSYE;
         "fabric-26.2" = _6uxMRdZ2;
-        "fabric-26.3" = _8GDivUWc;
+        "fabric-26.3" = _3jXbhKXo;
+        "fabric-26.4" = _QkKeyS9Z;
         "forge-1.18.2" = _NpWrb380;
         "forge-1.19" = _hOciAuDX;
         "forge-1.19.3" = _UYbIgpFw;
@@ -383,7 +408,8 @@ let
         "neoforge-26.1.1" = _WXlCikiz;
         "neoforge-26.1.2" = _WXlCikiz;
         "neoforge-26.2" = _KIPpMLGH;
-        "neoforge-26.3" = _KxKQXbwc;
+        "neoforge-26.3" = _o6vUuuh3;
+        "neoforge-26.4" = _5u6CKlNX;
         "pkg-6.2.0-fabric" = _3909Zb6B;
         "pkg-6.2.0-forge" = _NpWrb380;
         "pkg-7.0.0-fabric" = _TSKroiLu;
@@ -431,7 +457,11 @@ let
         "pkg-26.2.1-neoforge" = _KIPpMLGH;
         "pkg-26.3.0-fabric" = _8GDivUWc;
         "pkg-26.3.0-neoforge" = _KxKQXbwc;
-        "default" = _KxKQXbwc;
+        "pkg-26.3.1-fabric" = _3jXbhKXo;
+        "pkg-26.3.1-neoforge" = _o6vUuuh3;
+        "pkg-26.4.0-fabric" = _QkKeyS9Z;
+        "pkg-26.4.0-neoforge" = _5u6CKlNX;
+        "default" = _5u6CKlNX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "indicatia";

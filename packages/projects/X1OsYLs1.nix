@@ -1251,6 +1251,11 @@ let
             "file" = "bedrock-hotbar-1.11.3-forge+26.3.jar";
             "hash" = "sha512-C5uMXpUTJkI7cNmeK4iCOi0ef9T0kAU/v284bn5le/AXd9iSG8HZFI0Arn9FaFW1IZjacDrYhOXIyRprXEDq1Q==";
         };
+        _Rdk3wezK = {
+            "id" = "Rdk3wezK";
+            "file" = "bedrock-hotbar-1.11.4+26.4.jar";
+            "hash" = "sha512-sS5Lltx+7uZhXfUHkZ3jJLqimGitCZaBgFXPsW26D03sBMFzgoJKEoRzC06gfC1vl4qq0yeQKaNobaqcRSUfQA==";
+        };
     in {
         "QYqNSvnX" = _QYqNSvnX;
         "vUEmqKex" = _vUEmqKex;
@@ -1502,6 +1507,7 @@ let
         "rjL082Rk" = _rjL082Rk;
         "tFloAmgy" = _tFloAmgy;
         "43Sn4XfA" = _43Sn4XfA;
+        "Rdk3wezK" = _Rdk3wezK;
         "fabric-1.16" = _LbquikrA;
         "fabric-1.16.1" = _LbquikrA;
         "fabric-1.16.2" = _LbquikrA;
@@ -1729,6 +1735,7 @@ let
         "fabric-26.2" = _lG1I1nFT;
         "fabric-26.2-snapshot-1" = _YsEFqSns;
         "fabric-26.3" = _tFloAmgy;
+        "fabric-26.4" = _Rdk3wezK;
         "quilt-1.16" = _LbquikrA;
         "quilt-1.16.1" = _LbquikrA;
         "quilt-1.16.2" = _LbquikrA;
@@ -1956,6 +1963,7 @@ let
         "quilt-26.2" = _lG1I1nFT;
         "quilt-26.2-snapshot-1" = _YsEFqSns;
         "quilt-26.3" = _tFloAmgy;
+        "quilt-26.4" = _Rdk3wezK;
         "neoforge-1.21" = _FYCMqqE3;
         "neoforge-1.21.1-rc1" = _FYCMqqE3;
         "neoforge-1.21.1" = _FYCMqqE3;
@@ -2022,6 +2030,7 @@ let
         "neoforge-26.2" = _WE5HZQMP;
         "neoforge-26.2-snapshot-1" = _9CQvnHYn;
         "neoforge-26.3" = _rjL082Rk;
+        "neoforge-26.4" = _Rdk3wezK;
         "forge-1.21" = _jhkd0Gv5;
         "forge-1.21.1-rc1" = _jhkd0Gv5;
         "forge-1.21.1" = _jhkd0Gv5;
@@ -2071,6 +2080,7 @@ let
         "forge-26.1.2" = _8NjjpKrW;
         "forge-26.2" = _cqbVinQx;
         "forge-26.3" = _43Sn4XfA;
+        "forge-26.4" = _Rdk3wezK;
         "pkg-1.0" = _8fndJU0x;
         "pkg-1.1" = _dpCBsSAY;
         "pkg-1.2" = _5kT2vLs5;
@@ -2184,7 +2194,8 @@ let
         "pkg-1.11.3-neoforge+26.3" = _rjL082Rk;
         "pkg-1.11.3-fabric+26.3" = _tFloAmgy;
         "pkg-1.11.3-forge+26.3" = _43Sn4XfA;
-        "default" = _43Sn4XfA;
+        "pkg-1.11.4+26.4" = _Rdk3wezK;
+        "default" = _Rdk3wezK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bedrock-hotbar";

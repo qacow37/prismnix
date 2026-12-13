@@ -766,6 +766,21 @@ let
             "file" = "commoncapabilities-26.1.2-neoforge-2.11.8-403.jar";
             "hash" = "sha512-kcP9ep262UeYN+LMLM2tEIxEpp5AqV8xk5UJ+WoFmCPksNiIKyTlq7cd4oaEcyT0poTeBhE7J9JbmVBgwhZE/Q==";
         };
+        _nvwvh9mL = {
+            "id" = "nvwvh9mL";
+            "file" = "commoncapabilities-26.3-neoforge-2.11.8-404.jar";
+            "hash" = "sha512-einFYNtsg2p0MYfgV0dpfzXMpx3NHJkKtmfVc0jahlWyBEcxN8xD3N53o1KVkwLpFoZ6HwpTwgapXKofwo/4MA==";
+        };
+        _xZsvDgIn = {
+            "id" = "xZsvDgIn";
+            "file" = "commoncapabilities-26.4-neoforge-2.11.8-407.jar";
+            "hash" = "sha512-wyZOWJQ9e8X4CSZRI/M62rnZ9VOEqIvdYU9zXHVowW49rfFobynUB4hqcD6er5ulS2aNE2UmrDHK2Hprkm/20A==";
+        };
+        _aEwUdeul = {
+            "id" = "aEwUdeul";
+            "file" = "commoncapabilities-26.4-neoforge-2.11.8-410.jar";
+            "hash" = "sha512-WuDkI27uUJOPZdG68pfS66toSwfCUwSDF/0TroFAy5yFKZIbYx6ybPm9tXkRZFsqhw1VeTkdwyEXV5z3hYaUog==";
+        };
     in {
         "v12QARWs" = _v12QARWs;
         "3OcGLGGI" = _3OcGLGGI;
@@ -920,6 +935,9 @@ let
         "fdwxgLdp" = _fdwxgLdp;
         "KhMI9Ius" = _KhMI9Ius;
         "4Cmr8fXx" = _4Cmr8fXx;
+        "nvwvh9mL" = _nvwvh9mL;
+        "xZsvDgIn" = _xZsvDgIn;
+        "aEwUdeul" = _aEwUdeul;
         "forge-1.18.2" = _1NcPejMt;
         "forge-1.19" = _TagTGPCV;
         "forge-1.19.2" = _kCgwp7ya;
@@ -938,7 +956,8 @@ let
         "neoforge-26.1.1" = _fgDoWs8y;
         "neoforge-26.1.2" = _4Cmr8fXx;
         "neoforge-26.2" = _KOcIalPo;
-        "neoforge-26.3" = _KhMI9Ius;
+        "neoforge-26.3" = _nvwvh9mL;
+        "neoforge-26.4" = _aEwUdeul;
         "pkg-2.8.2" = _v12QARWs;
         "pkg-1.19-2.8.2" = _3OcGLGGI;
         "pkg-1.19-2.8.3" = _TagTGPCV;
@@ -1092,7 +1111,10 @@ let
         "pkg-26.3-2.11.8-401" = _fdwxgLdp;
         "pkg-26.3-2.11.8-402" = _KhMI9Ius;
         "pkg-26.1.2-2.11.8-403" = _4Cmr8fXx;
-        "default" = _4Cmr8fXx;
+        "pkg-26.3-2.11.8-404" = _nvwvh9mL;
+        "pkg-26.4-2.11.8-407" = _xZsvDgIn;
+        "pkg-26.4-2.11.8-410" = _aEwUdeul;
+        "default" = _aEwUdeul;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "common-capabilities";

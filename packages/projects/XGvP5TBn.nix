@@ -3211,6 +3211,11 @@ let
             "file" = "GrowableOres-3.8.0-26.4-NeoForge.jar";
             "hash" = "sha512-W5r9XxAd9aP+oeIdfgT/bkw4shMU0QD+k+AZcF+67BNHHyN0S5PJg2cNNbedIgxQOhuN8FDk6TDM3ZnrZUyonQ==";
         };
+        _uAsgh3WW = {
+            "id" = "uAsgh3WW";
+            "file" = "GrowableOres-3.8.0-26.4-Forge.jar";
+            "hash" = "sha512-Li3LODjnM+qpMqI1O0Ub+6ZMrhp/zXEe+9a2/9ZKR6kiHp81yjs/mBaOLmP9HUaCOGoE5rVukPWArH5UDDU6HQ==";
+        };
     in {
         "d9L4wmok" = _d9L4wmok;
         "FVsMBmCY" = _FVsMBmCY;
@@ -3854,6 +3859,7 @@ let
         "TmzFCXCO" = _TmzFCXCO;
         "1p4D5AwR" = _1p4D5AwR;
         "L61BOBGv" = _L61BOBGv;
+        "uAsgh3WW" = _uAsgh3WW;
         "fabric-1.20" = _bnPfLH6W;
         "fabric-1.20.1" = _fhjtIHt7;
         "fabric-1.18.2" = _5eHmtQx3;
@@ -3940,6 +3946,7 @@ let
         "forge-26.1.1" = _LCcG3fZ2;
         "forge-26.1.2" = _LCcG3fZ2;
         "forge-26.2" = _nDIiyQbp;
+        "forge-26.4" = _uAsgh3WW;
         "neoforge-1.20" = _eNgOHBVh;
         "neoforge-1.20.1" = _eNgOHBVh;
         "neoforge-1.20.4" = _c8rwvxDG;
@@ -4593,7 +4600,8 @@ let
         "pkg-3.8.0-26.3-NeoForge" = _TmzFCXCO;
         "pkg-3.8.0-26.4-Fabric" = _1p4D5AwR;
         "pkg-3.8.0-26.4-NeoForge" = _L61BOBGv;
-        "default" = _L61BOBGv;
+        "pkg-3.8.0-26.4-Forge" = _uAsgh3WW;
+        "default" = _uAsgh3WW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "growableores";

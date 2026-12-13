@@ -166,6 +166,11 @@ let
             "file" = "SimplyHarvesting-26.3.1.jar";
             "hash" = "sha512-w4roBR3QMJ5OLFVkeHDSmyujCxrKYcyZA4k3jcmHbyGZnKFIn8eTdbd1ErkOTHG0KyoXpO8+cm6icbFiFg3Ixg==";
         };
+        _l2V9moW8 = {
+            "id" = "l2V9moW8";
+            "file" = "SimplyHarvesting-26.4.0.jar";
+            "hash" = "sha512-tmSN8LXKCz1dTz8Q/5vBFn+fuYDzFgGiZiTA7ovgYsJ5AY6S08Cr5Y/REcScRtJf/gvxYfp4RrzIrM1u6HJHhA==";
+        };
     in {
         "b749g8Gv" = _b749g8Gv;
         "vCWafsF3" = _vCWafsF3;
@@ -200,6 +205,7 @@ let
         "JbNkTXzd" = _JbNkTXzd;
         "b9rIg0ON" = _b9rIg0ON;
         "BGX7SMs9" = _BGX7SMs9;
+        "l2V9moW8" = _l2V9moW8;
         "forge-1.19.2" = _b749g8Gv;
         "forge-1.19.3" = _b749g8Gv;
         "forge-1.19.4" = _VYEi9zXZ;
@@ -223,6 +229,7 @@ let
         "neoforge-26.1.2" = _EzMKHh7a;
         "neoforge-26.2" = _JbNkTXzd;
         "neoforge-26.3" = _BGX7SMs9;
+        "neoforge-26.4" = _l2V9moW8;
         "pkg-1.19.2-1.0.0" = _b749g8Gv;
         "pkg-1.19.4-1.1.0" = _vCWafsF3;
         "pkg-1.20-2.0.0" = _15TdMZ4r;
@@ -256,7 +263,8 @@ let
         "pkg-26.2.2" = _JbNkTXzd;
         "pkg-26.3.0" = _b9rIg0ON;
         "pkg-26.3.1" = _BGX7SMs9;
-        "default" = _BGX7SMs9;
+        "pkg-26.4.0" = _l2V9moW8;
+        "default" = _l2V9moW8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simply-harvesting";

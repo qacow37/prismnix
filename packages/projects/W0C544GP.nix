@@ -336,6 +336,26 @@ let
             "file" = "MutantsZombies-2.0.0-Forge-mc1.20.1.jar";
             "hash" = "sha512-2cpREoqepyVfQ0eMVdPCJ57rncJtsuE876H35pb5CBGLiNRihGdWLAZGzu2nWYxNerdwUq82ZcBp9kexd6N5YA==";
         };
+        _KGUGERc2 = {
+            "id" = "KGUGERc2";
+            "file" = "MutantsZombies-2.1.0-Fabric-mc1.20.1.jar";
+            "hash" = "sha512-2kqKiuZlIrjudCllk65dOSgX8lGmyE1Cz5z1wxsIaRijm9kPHUWTZjWMIznXxY6YOb9NpoYdeaGvFRqnPfOfOg==";
+        };
+        _5xcKE61f = {
+            "id" = "5xcKE61f";
+            "file" = "MutantsZombies-2.1.0-NeoForge-mc1.21.1.jar";
+            "hash" = "sha512-Z/1LeW6pOJzr/BN8GWtB/l+Gm/ZPKLMfnI80lOWUWfNCuDHP3KRyh+7tK44TgVHeZCbt/0i4ay0Ag+2xvCpWOQ==";
+        };
+        _8NwR3yM1 = {
+            "id" = "8NwR3yM1";
+            "file" = "MutantsZombies-2.1.0-Fabric-mc1.21.1.jar";
+            "hash" = "sha512-NulxB2Cx9IGPfZCZOEQpVAmEg1o1jw4sBUFiUzULkAqlB9HbylRaYQ4iYsyhBdRnl4zdxo+g51N6401IaWN7EQ==";
+        };
+        _Y3otGccP = {
+            "id" = "Y3otGccP";
+            "file" = "MutantsZombies-2.1.0-Forge-mc1.20.1.jar";
+            "hash" = "sha512-/k8ZxaCMh4ZFOm6ES7W+eWKZybvFxWFWntzTtEASBTh3srjR28+pk+yBGnP4YuCf3MkjYzwDHc1d2J2Ja+tRgQ==";
+        };
     in {
         "4b2dtCAO" = _4b2dtCAO;
         "11tNy3x7" = _11tNy3x7;
@@ -404,13 +424,17 @@ let
         "4d5L3gqf" = _4d5L3gqf;
         "gCICNOZq" = _gCICNOZq;
         "qghzceIk" = _qghzceIk;
+        "KGUGERc2" = _KGUGERc2;
+        "5xcKE61f" = _5xcKE61f;
+        "8NwR3yM1" = _8NwR3yM1;
+        "Y3otGccP" = _Y3otGccP;
         "forge-1.19.2" = _LSLW2eUV;
-        "forge-1.20.1" = _qghzceIk;
+        "forge-1.20.1" = _Y3otGccP;
         "forge-1.12.2" = _tyb4sG0T;
         "fabric-1.20" = _21xCwnnm;
-        "fabric-1.20.1" = _21xCwnnm;
+        "fabric-1.20.1" = _KGUGERc2;
         "fabric-1.21" = _SbbXkFkw;
-        "fabric-1.21.1" = _SbbXkFkw;
+        "fabric-1.21.1" = _8NwR3yM1;
         "fabric-1.21.6" = _zn1GmlLH;
         "fabric-1.21.7" = _zn1GmlLH;
         "fabric-1.21.8" = _zn1GmlLH;
@@ -422,7 +446,7 @@ let
         "fabric-26.1.2" = _cwMAbHd8;
         "fabric-26.2" = _cwMAbHd8;
         "neoforge-1.21" = _h1OOHldk;
-        "neoforge-1.21.1" = _gCICNOZq;
+        "neoforge-1.21.1" = _5xcKE61f;
         "neoforge-1.21.6" = _Hob4lRVc;
         "neoforge-1.21.7" = _Hob4lRVc;
         "neoforge-1.21.8" = _Hob4lRVc;
@@ -502,7 +526,11 @@ let
         "pkg-1.3.5-NeoForge-mc26.3" = _4d5L3gqf;
         "pkg-2.0.0-NeoForge-mc1.21.1" = _gCICNOZq;
         "pkg-2.0.0-Forge-mc1.20.1" = _qghzceIk;
-        "default" = _qghzceIk;
+        "pkg-2.1.0-Fabric-mc1.20.1" = _KGUGERc2;
+        "pkg-2.1.0-NeoForge-mc1.21.1" = _5xcKE61f;
+        "pkg-2.1.0-Fabric-mc1.21.1" = _8NwR3yM1;
+        "pkg-2.1.0-Forge-mc1.20.1" = _Y3otGccP;
+        "default" = _Y3otGccP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mutants-and-zombies";

@@ -31,6 +31,11 @@ let
             "file" = "ASTERA 3D PICKAXE 2.6.zip";
             "hash" = "sha512-ibRfAPtDJxUhTqw9iZ4TNXgvFlIfKDXmqYPbUUp2kNIvvJAua5S9CSfeczKHuzsvdtWkSORLN+5kEaxEvokZPw==";
         };
+        _4uwYafdm = {
+            "id" = "4uwYafdm";
+            "file" = "ASTERA 3D PICKAXE 2.7.zip";
+            "hash" = "sha512-ZhRSjc7dX/iY3kLjNGCDHTDrRTdZngwX7arvxHG2pSfBvqbSwOtQ0CJMSlJiyqEqUPIZPJ7M3SnbSgyKIu/4xA==";
+        };
     in {
         "EGOhpsxB" = _EGOhpsxB;
         "c4svScrq" = _c4svScrq;
@@ -38,6 +43,7 @@ let
         "IptKZLot" = _IptKZLot;
         "GoSnLHMc" = _GoSnLHMc;
         "ixcwkrVO" = _ixcwkrVO;
+        "4uwYafdm" = _4uwYafdm;
         "minecraft-1.21" = _GoSnLHMc;
         "minecraft-1.21.1" = _GoSnLHMc;
         "minecraft-1.21.2" = _GoSnLHMc;
@@ -47,21 +53,23 @@ let
         "minecraft-1.21.6" = _GoSnLHMc;
         "minecraft-1.21.7" = _GoSnLHMc;
         "minecraft-1.21.8" = _GoSnLHMc;
-        "minecraft-1.21.9" = _ixcwkrVO;
-        "minecraft-1.21.10" = _ixcwkrVO;
-        "minecraft-1.21.11" = _ixcwkrVO;
-        "minecraft-26.1" = _ixcwkrVO;
-        "minecraft-26.1.1" = _ixcwkrVO;
-        "minecraft-26.1.2" = _ixcwkrVO;
-        "minecraft-26.2" = _ixcwkrVO;
-        "minecraft-26.3" = _ixcwkrVO;
+        "minecraft-1.21.9" = _4uwYafdm;
+        "minecraft-1.21.10" = _4uwYafdm;
+        "minecraft-1.21.11" = _4uwYafdm;
+        "minecraft-26.1" = _4uwYafdm;
+        "minecraft-26.1.1" = _4uwYafdm;
+        "minecraft-26.1.2" = _4uwYafdm;
+        "minecraft-26.2" = _4uwYafdm;
+        "minecraft-26.3" = _4uwYafdm;
+        "minecraft-26.4" = _4uwYafdm;
         "pkg-0.1" = _EGOhpsxB;
         "pkg-0.3" = _c4svScrq;
         "pkg-0.4" = _fDiN5oS6;
         "pkg-0.5" = _IptKZLot;
         "pkg-1.6" = _GoSnLHMc;
         "pkg-2.6" = _ixcwkrVO;
-        "default" = _ixcwkrVO;
+        "pkg-2.7" = _4uwYafdm;
+        "default" = _4uwYafdm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "astera-pickaxe";

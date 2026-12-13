@@ -3971,6 +3971,16 @@ let
             "file" = "weaponmod-fabric-26.4-1.26.0.jar";
             "hash" = "sha512-P8rwJRJdLuWZkE3zPI/PqElCnpnxARCAJ72xNxcbqEhb+nffRwdZoHMkfiym+HtV7Iz83b9ttUK0nY3Dnm4Eqw==";
         };
+        _4OlXtdA8 = {
+            "id" = "4OlXtdA8";
+            "file" = "weaponmod-neoforge-26.4-1.26.1.jar";
+            "hash" = "sha512-CD9ayVRqRkYi5xFRlw+KH5C4XpLDGKYrKfToWNAleyNmRXEtKWchcVGHx3dGie0sOAjnT45NIoFwRofDBxlGsQ==";
+        };
+        _7pSEVWuh = {
+            "id" = "7pSEVWuh";
+            "file" = "weaponmod-fabric-26.4-1.26.1.jar";
+            "hash" = "sha512-2TrYKRLg1nGiEEISsdvTaCubD0L32YSps8/6PhBi3Y31UvKMIgHLLd8xV4YSTLF1nOLk7UCKWNo1dDDBqhhj4w==";
+        };
     in {
         "HTWmAr5K" = _HTWmAr5K;
         "IhDU2tyE" = _IhDU2tyE;
@@ -4766,6 +4776,8 @@ let
         "vVyF8iSd" = _vVyF8iSd;
         "tQzMstJY" = _tQzMstJY;
         "SnBX4RDb" = _SnBX4RDb;
+        "4OlXtdA8" = _4OlXtdA8;
+        "7pSEVWuh" = _7pSEVWuh;
         "forge-1.12.2" = _aZF57b0i;
         "forge-1.13.2" = _k3wzr0KD;
         "forge-1.14.4" = _IGZXv1sl;
@@ -4809,7 +4821,8 @@ let
         "fabric-26.1.2" = _lJyMiWZe;
         "fabric-26.2" = _VSgo4klD;
         "fabric-26.3" = _vVyF8iSd;
-        "fabric-26.4" = _SnBX4RDb;
+        "fabric-26.4" = _7pSEVWuh;
+        "fabric-26.4.1-rc-1" = _7pSEVWuh;
         "quilt-1.18.2" = _RBELodLk;
         "quilt-1.19.4" = _WyirOZnh;
         "quilt-1.19.1" = _DDGse9qy;
@@ -4834,7 +4847,7 @@ let
         "neoforge-26.1.2" = _Sew3lxVW;
         "neoforge-26.2" = _WtOqwM8S;
         "neoforge-26.3" = _jfVICWLd;
-        "neoforge-26.4" = _tQzMstJY;
+        "neoforge-26.4" = _4OlXtdA8;
         "pkg-1.12.2-1.20.0" = _HTWmAr5K;
         "pkg-1.13.2-1.20.0" = _IhDU2tyE;
         "pkg-1.14.4-1.20.0" = _ApzzWvMN;
@@ -5629,7 +5642,9 @@ let
         "pkg-Fabric-26.3-1.26.0" = _vVyF8iSd;
         "pkg-NeoForge-26.4-1.26.0" = _tQzMstJY;
         "pkg-Fabric-26.4-1.26.0" = _SnBX4RDb;
-        "default" = _SnBX4RDb;
+        "pkg-NeoForge-26.4-1.26.1" = _4OlXtdA8;
+        "pkg-Fabric-26.4-1.26.1" = _7pSEVWuh;
+        "default" = _7pSEVWuh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "balkons-weaponmod-legacy";

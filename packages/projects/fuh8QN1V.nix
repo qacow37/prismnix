@@ -11,14 +11,21 @@ let
             "file" = "shaolib-0.1.0.jar";
             "hash" = "sha512-uitEeqVlT/iLGR+CQyKvVa2p9e6fNdmnvGsEz/KTrHJsBqo2Z1DUiZXfxWNoRsktV+m0aYZQG/0KIWCyFMNT8A==";
         };
+        _uny4ycdK = {
+            "id" = "uny4ycdK";
+            "file" = "shaolib-0.1.3.jar";
+            "hash" = "sha512-fAsaWAcvSGBkOFDTKI8MO/dlkAdwigXO85ueAuFEs9cXYvOqgK/p0x7bIl0iStCAQFG/XlbNEouSGKTeSHVFuA==";
+        };
     in {
         "enElUF1O" = _enElUF1O;
         "TiAfn1H7" = _TiAfn1H7;
+        "uny4ycdK" = _uny4ycdK;
         "forge-1.20.1" = _enElUF1O;
-        "neoforge-1.21.1" = _TiAfn1H7;
+        "neoforge-1.21.1" = _uny4ycdK;
         "pkg-1.4.7" = _enElUF1O;
         "pkg-0.1.0" = _TiAfn1H7;
-        "default" = _TiAfn1H7;
+        "pkg-0.1.3" = _uny4ycdK;
+        "default" = _uny4ycdK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shaolib";

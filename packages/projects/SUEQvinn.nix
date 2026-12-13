@@ -516,6 +516,21 @@ let
             "file" = "moreores-7.0+26.3.jar";
             "hash" = "sha512-disvsLJD04ttZ6ilkNeeUSW9++oknIR6RqioKHnFZzqYfANwUllJ7GByRTMSn6lekiP23GyPwxl/4idIoPZLmQ==";
         };
+        _bVjHwDQa = {
+            "id" = "bVjHwDQa";
+            "file" = "moreores-7.0.1+26.3.jar";
+            "hash" = "sha512-gOK+XxR56HegEC4b9vFNGv5bnpaNkzju3kI8sohFmcE9IbGyqMtjkEo/2+aZzZW2K+b9a8MFZ1YhKZj+OCC55w==";
+        };
+        _mZ3tXqgB = {
+            "id" = "mZ3tXqgB";
+            "file" = "moreores-7.0+1.21.10.jar";
+            "hash" = "sha512-RW9rL0g5F8kaI+2L5w18ruZoIksLE745rMa+ql/veqc0u+PJwEqH3vF9bWQmLSdWmwD4TjOmP9M9n9TKzxofKw==";
+        };
+        _kujuw6Gj = {
+            "id" = "kujuw6Gj";
+            "file" = "moreores-7.0+1.21.8.jar";
+            "hash" = "sha512-liibGHr+AHXjUSHpCC0lfA48Z/3bZBzP9puNI3gNiN2jCkgOUfXM3k2B2r3hdQy+TkBLj2UIXVcqHGG2aQ27Lw==";
+        };
     in {
         "aIU2iDKb" = _aIU2iDKb;
         "hp1hTVmU" = _hp1hTVmU;
@@ -620,6 +635,9 @@ let
         "MWU0JD9I" = _MWU0JD9I;
         "NyZW0RK3" = _NyZW0RK3;
         "4BNBC5J5" = _4BNBC5J5;
+        "bVjHwDQa" = _bVjHwDQa;
+        "mZ3tXqgB" = _mZ3tXqgB;
+        "kujuw6Gj" = _kujuw6Gj;
         "fabric-1.20.4" = _hp1hTVmU;
         "fabric-1.20.6" = _VzAKC9eD;
         "fabric-1.21-pre4" = _So7libM1;
@@ -628,17 +646,17 @@ let
         "fabric-1.21.1" = _r8K8MXh8;
         "fabric-1.21.4" = _l19JPsj1;
         "fabric-1.21.5" = _YOwtQ5Xn;
-        "fabric-1.21.6" = _tdF9AsyU;
-        "fabric-1.21.7" = _tdF9AsyU;
-        "fabric-1.21.8" = _tdF9AsyU;
-        "fabric-1.21.9" = _vU05cNbv;
-        "fabric-1.21.10" = _vU05cNbv;
+        "fabric-1.21.6" = _kujuw6Gj;
+        "fabric-1.21.7" = _kujuw6Gj;
+        "fabric-1.21.8" = _kujuw6Gj;
+        "fabric-1.21.9" = _mZ3tXqgB;
+        "fabric-1.21.10" = _mZ3tXqgB;
         "fabric-1.21.11" = _a1IHKTkZ;
         "fabric-26.1" = _MWU0JD9I;
         "fabric-26.1.1" = _MWU0JD9I;
         "fabric-26.1.2" = _MWU0JD9I;
         "fabric-26.2" = _NyZW0RK3;
-        "fabric-26.3" = _4BNBC5J5;
+        "fabric-26.3" = _bVjHwDQa;
         "pkg-1.0-1.20.4" = _aIU2iDKb;
         "pkg-1.1-1.20.4" = _hp1hTVmU;
         "pkg-1.0+1.20.6" = _mArCzOJr;
@@ -742,7 +760,10 @@ let
         "pkg-7.0+26.1.x" = _MWU0JD9I;
         "pkg-7.0+26.2" = _NyZW0RK3;
         "pkg-7.0+26.3" = _4BNBC5J5;
-        "default" = _4BNBC5J5;
+        "pkg-7.0.1+26.3" = _bVjHwDQa;
+        "pkg-7.0+1.21.10" = _mZ3tXqgB;
+        "pkg-7.0+1.21.8" = _kujuw6Gj;
+        "default" = _kujuw6Gj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moreores+";

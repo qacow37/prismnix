@@ -246,6 +246,11 @@ let
             "file" = "EssentialAddons-2.6.2+26.3.jar";
             "hash" = "sha512-iUmQedguRHYailee4U95YgXKTn9F+2sF2echAvPQ9fIfBH4oHiSMgKNZ5s7iPPGE75J7Z456yqz9Rhv0JSLJpw==";
         };
+        _p25knRjJ = {
+            "id" = "p25knRjJ";
+            "file" = "EssentialAddons-2.7.0+26.4.jar";
+            "hash" = "sha512-2bQHmfoEVq/X2sCv+pW6QcyPYDBmjeEJMH45jznrQjWTjMM29Jl2R7bNfPMyalUHMB7XCHBkvuHcPC+eo5onVw==";
+        };
     in {
         "1j25yMxn" = _1j25yMxn;
         "MMIJjX5E" = _MMIJjX5E;
@@ -296,6 +301,7 @@ let
         "IKrPQcy3" = _IKrPQcy3;
         "z85W57NI" = _z85W57NI;
         "D9P4NfXE" = _D9P4NfXE;
+        "p25knRjJ" = _p25knRjJ;
         "fabric-1.16.5" = _1j25yMxn;
         "fabric-1.17.1" = _dU6VT5wt;
         "fabric-1.18.2" = _N954G0Uf;
@@ -328,6 +334,7 @@ let
         "fabric-26.1.2" = _xVk8vmU4;
         "fabric-26.2" = _UsPC80JZ;
         "fabric-26.3" = _D9P4NfXE;
+        "fabric-26.4" = _p25knRjJ;
         "pkg-v1.0.6" = _1j25yMxn;
         "pkg-v1.2.0" = _hVu7zm4x;
         "pkg-1.2.1" = _srCjbSnV;
@@ -370,7 +377,8 @@ let
         "pkg-2.6.0+26.3" = _IKrPQcy3;
         "pkg-2.6.1+26.3" = _z85W57NI;
         "pkg-2.6.2+26.3" = _D9P4NfXE;
-        "default" = _D9P4NfXE;
+        "pkg-2.7.0+26.4" = _p25knRjJ;
+        "default" = _p25knRjJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "essentialaddons";

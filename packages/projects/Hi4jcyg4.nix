@@ -101,6 +101,11 @@ let
             "file" = "carpetskyadditions-1.21.1-5.0.1.jar";
             "hash" = "sha512-FM3ekk83QjbnTQNTGo1e3g0n0W2lXrSszKVW/eOM7QaVQ6y5dEvRN/3k8whz/kx+Z0JtxAP3HjH6GiDpsG6jeg==";
         };
+        _f4UWGXKY = {
+            "id" = "f4UWGXKY";
+            "file" = "carpetskyadditions-26.3-6.7.1.jar";
+            "hash" = "sha512-f73PPjV1GRETCVIiochmy5LQCFcqAzcflWsxIm+7F1GQi3HFrXSW5Zjhxa2lbr/p8Zed27leq5qTBvoz0bdrcw==";
+        };
     in {
         "cKHWe2P0" = _cKHWe2P0;
         "AIY3pDt9" = _AIY3pDt9;
@@ -122,6 +127,7 @@ let
         "n1R56Log" = _n1R56Log;
         "JKjvlqD2" = _JKjvlqD2;
         "lTDYWkDx" = _lTDYWkDx;
+        "f4UWGXKY" = _f4UWGXKY;
         "fabric-1.21.1" = _lTDYWkDx;
         "fabric-1.21.4" = _OqdH7QVf;
         "fabric-1.21.5" = _Fh3N5sha;
@@ -133,7 +139,7 @@ let
         "fabric-26.1.1" = _NZVMIXfE;
         "fabric-26.1.2" = _NZVMIXfE;
         "fabric-26.2" = _n1R56Log;
-        "fabric-26.3" = _JKjvlqD2;
+        "fabric-26.3" = _f4UWGXKY;
         "pkg-1.21.1-5.0.0" = _cKHWe2P0;
         "pkg-1.21.4-5.2.0" = _AIY3pDt9;
         "pkg-1.21.4-6.0.0" = _WgnE7k4m;
@@ -154,7 +160,8 @@ let
         "pkg-26.2-6.6.1" = _n1R56Log;
         "pkg-26.3-6.7.0" = _JKjvlqD2;
         "pkg-1.21.1-5.0.1" = _lTDYWkDx;
-        "default" = _lTDYWkDx;
+        "pkg-26.3-6.7.1" = _f4UWGXKY;
+        "default" = _f4UWGXKY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "carpetskyadditionsreborn";

@@ -261,6 +261,16 @@ let
             "file" = "authme-neoforge-9.3.0+26.3.jar";
             "hash" = "sha512-lW/cU6OIoqtdXnqvgz7kqEL3Nwdgog0Uio359nlbCS0r+vGa4AyZ5rsyC8vV/4qxDFJu2x0/q8l39EVa2//rqQ==";
         };
+        _mEVu3Peo = {
+            "id" = "mEVu3Peo";
+            "file" = "authme-fabric-9.3.0+26.4.jar";
+            "hash" = "sha512-0sKqvYb8pmPQr0yHSJs6n+XxwI0M5lvyt29cImE+iS0AFCUbh3H+a0hHsikWwXJ4bioBh2k/f+qtoKNqsAmNSg==";
+        };
+        _HVqTd8jh = {
+            "id" = "HVqTd8jh";
+            "file" = "authme-neoforge-9.3.0+26.4.jar";
+            "hash" = "sha512-ylJY6Hn4ObBlvfm5TzN3EfCmjO0H6nrH331pVprsgeOnZPE3ZyK1HtbwnwV71p6N/j0eG07NOcwKJUyAQaIxbg==";
+        };
     in {
         "lVXY2WkW" = _lVXY2WkW;
         "RGjNxamM" = _RGjNxamM;
@@ -314,6 +324,8 @@ let
         "BjjVbGKD" = _BjjVbGKD;
         "IruchRZE" = _IruchRZE;
         "5dT3oeRO" = _5dT3oeRO;
+        "mEVu3Peo" = _mEVu3Peo;
+        "HVqTd8jh" = _HVqTd8jh;
         "fabric-1.16.2" = _8TsSYo1O;
         "fabric-1.16.3" = _8TsSYo1O;
         "fabric-1.16.4" = _8TsSYo1O;
@@ -352,6 +364,7 @@ let
         "fabric-26.1.2" = _VrkZE6Rv;
         "fabric-26.2" = _KKsXwobI;
         "fabric-26.3" = _IruchRZE;
+        "fabric-26.4" = _mEVu3Peo;
         "quilt-1.21.1" = _D0QqKqZn;
         "quilt-1.21.3" = _2qf2Udvd;
         "quilt-1.21.4" = _DfEuMvQ6;
@@ -367,6 +380,7 @@ let
         "quilt-26.1.2" = _VrkZE6Rv;
         "quilt-26.2" = _KKsXwobI;
         "quilt-26.3" = _IruchRZE;
+        "quilt-26.4" = _mEVu3Peo;
         "neoforge-1.21.1" = _NinhKHNO;
         "neoforge-1.21.3" = _3FHqBDEc;
         "neoforge-1.21.4" = _1jWoapyO;
@@ -382,6 +396,7 @@ let
         "neoforge-26.1.2" = _sgiODmNN;
         "neoforge-26.2" = _BjjVbGKD;
         "neoforge-26.3" = _5dT3oeRO;
+        "neoforge-26.4" = _HVqTd8jh;
         "pkg-1.4.0" = _lVXY2WkW;
         "pkg-v1.5.0" = _RGjNxamM;
         "pkg-2.0.0-beta.1" = _eOuwYZD7;
@@ -421,7 +436,8 @@ let
         "pkg-v9.2.1+26.1" = _sgiODmNN;
         "pkg-v9.3.0+26.2" = _BjjVbGKD;
         "pkg-v9.3.0+26.3" = _5dT3oeRO;
-        "default" = _5dT3oeRO;
+        "pkg-v9.3.0+26.4" = _HVqTd8jh;
+        "default" = _HVqTd8jh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auth-me";

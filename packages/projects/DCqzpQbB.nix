@@ -436,6 +436,11 @@ let
             "file" = "More Tools and Armor-11.3+26.4-snaphsot-10.jar";
             "hash" = "sha512-R9hOuUb4hvdo9AlyKWgQc7WvEBOnUzGrZI6mZptjdTOnZZ5OtXK9bRil+z0OJaEPeFp+itLXrQjn9N+gmfPNZQ==";
         };
+        _nq0HrpPt = {
+            "id" = "nq0HrpPt";
+            "file" = "More Tools and Armor-11.4+26.4.jar";
+            "hash" = "sha512-leF46o++AVdT5vAHJnR1pLGBRNIDcMAMbFqkGGpAFRwrztfaAzbuOsCgTVTn5iuCtQgQm9vluxUH/eApVJrSZw==";
+        };
     in {
         "xTbQb7zP" = _xTbQb7zP;
         "oVe5BGs3" = _oVe5BGs3;
@@ -524,6 +529,7 @@ let
         "7dvd85Iy" = _7dvd85Iy;
         "9tbB4Bb7" = _9tbB4Bb7;
         "q2sygNDp" = _q2sygNDp;
+        "nq0HrpPt" = _nq0HrpPt;
         "fabric-1.21.1" = _phgnAYbr;
         "fabric-1.21" = _WpMASVYe;
         "fabric-1.20.5" = _ncJUpJGZ;
@@ -557,9 +563,21 @@ let
         "fabric-26.3" = _KturA9Vs;
         "fabric-26.4-snapshot-1" = _9T0AzKZm;
         "fabric-26.4-snapshot-2" = _7dvd85Iy;
-        "fabric-26.4-snapshot-3" = _9tbB4Bb7;
-        "fabric-26.4-snapshot-10" = _q2sygNDp;
-        "fabric-26.4-snapshot-9" = _q2sygNDp;
+        "fabric-26.4-snapshot-3" = _nq0HrpPt;
+        "fabric-26.4-snapshot-10" = _nq0HrpPt;
+        "fabric-26.4-snapshot-9" = _nq0HrpPt;
+        "fabric-26.4" = _nq0HrpPt;
+        "fabric-26.4.1-rc-1" = _nq0HrpPt;
+        "fabric-26.4-rc-2" = _nq0HrpPt;
+        "fabric-26.4-rc-1" = _nq0HrpPt;
+        "fabric-26.4-pre-3" = _nq0HrpPt;
+        "fabric-26.4-pre-2" = _nq0HrpPt;
+        "fabric-26.4-pre-1" = _nq0HrpPt;
+        "fabric-26.4-snapshot-8" = _nq0HrpPt;
+        "fabric-26.4-snapshot-7" = _nq0HrpPt;
+        "fabric-26.4-snapshot-6" = _nq0HrpPt;
+        "fabric-26.4-snapshot-5" = _nq0HrpPt;
+        "fabric-26.4-snapshot-4" = _nq0HrpPt;
         "quilt-1.21.1" = _phgnAYbr;
         "quilt-1.21" = _WpMASVYe;
         "quilt-1.20.5" = _ncJUpJGZ;
@@ -672,7 +690,8 @@ let
         "pkg-11.3+26.4-snapshot-2" = _7dvd85Iy;
         "pkg-11.3+26.4-snapshpt-3" = _9tbB4Bb7;
         "pkg-11.3+26.4-snapshot-10" = _q2sygNDp;
-        "default" = _q2sygNDp;
+        "pkg-11.4+26.4" = _nq0HrpPt;
+        "default" = _nq0HrpPt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more_tools_and_armor";

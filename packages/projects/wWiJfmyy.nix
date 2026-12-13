@@ -221,6 +221,21 @@ let
             "file" = "pickupnotifications-forge-3.0.1+26.3.jar";
             "hash" = "sha512-NGernOX4oLQwszU2bqo7hVLECjg+vcXbAFZVIAqkpYot+zFKNk2laZcVn3EhpWn6OgeRHTy6Nqq5zqKMBEsC+g==";
         };
+        _pCDTTpd1 = {
+            "id" = "pCDTTpd1";
+            "file" = "pickupnotifications-forge-3.0.1+26.4.jar";
+            "hash" = "sha512-KCytQbm3MJpbgxwyBTNCjSSXohjf9YrxfzVC3aUMt32APTPjpJQrHsgPbwMzUHsRK7nlAC3lukQzl8/AnOJWSg==";
+        };
+        _l6LXaqww = {
+            "id" = "l6LXaqww";
+            "file" = "pickupnotifications-neoforge-3.0.1+26.4.jar";
+            "hash" = "sha512-LDpOu0Mk2UsfIYusvcmjlrFc/Qbc5Dj/xjAp34Rq/2ddCMDurEN/nDG5NUv8JYRNW565Wi0UtvWIjNZxeNsFlA==";
+        };
+        _Nv5MJVTL = {
+            "id" = "Nv5MJVTL";
+            "file" = "pickupnotifications-fabric-3.0.1+26.4.jar";
+            "hash" = "sha512-z+EQqFjgqlgQGfM8I5mHBsYW20ETGCtC26olHYYs8WiEKujbQxjcA/Sw1r3yWt4Ign2TC72iijqxmQQLoTshWQ==";
+        };
     in {
         "nVUqOIX3" = _nVUqOIX3;
         "dH6kg8kg" = _dH6kg8kg;
@@ -266,6 +281,9 @@ let
         "LXPB3XKi" = _LXPB3XKi;
         "hsHgcDdb" = _hsHgcDdb;
         "s8mxiDXf" = _s8mxiDXf;
+        "pCDTTpd1" = _pCDTTpd1;
+        "l6LXaqww" = _l6LXaqww;
+        "Nv5MJVTL" = _Nv5MJVTL;
         "fabric-1.18.2" = _IMcT3jBq;
         "fabric-1.19" = _lyLpQtJ0;
         "fabric-1.19.1" = _lyLpQtJ0;
@@ -296,6 +314,7 @@ let
         "fabric-26.1.2" = _hWeaC0Nm;
         "fabric-26.2" = _LAXLx6E9;
         "fabric-26.3" = _hsHgcDdb;
+        "fabric-26.4" = _Nv5MJVTL;
         "quilt-1.18.2" = _IMcT3jBq;
         "quilt-1.19" = _lyLpQtJ0;
         "quilt-1.19.1" = _lyLpQtJ0;
@@ -326,16 +345,19 @@ let
         "quilt-26.1.2" = _hWeaC0Nm;
         "quilt-26.2" = _LAXLx6E9;
         "quilt-26.3" = _hsHgcDdb;
+        "quilt-26.4" = _Nv5MJVTL;
         "forge-26.1" = _w2F8SwPK;
         "forge-26.1.1" = _w2F8SwPK;
         "forge-26.1.2" = _w2F8SwPK;
         "forge-26.2" = _SRX4Y3d2;
         "forge-26.3" = _s8mxiDXf;
+        "forge-26.4" = _pCDTTpd1;
         "neoforge-26.1" = _WY8Uzgqz;
         "neoforge-26.1.1" = _WY8Uzgqz;
         "neoforge-26.1.2" = _WY8Uzgqz;
         "neoforge-26.2" = _eMYVCFkg;
         "neoforge-26.3" = _LXPB3XKi;
+        "neoforge-26.4" = _l6LXaqww;
         "pkg-1.0.2" = _nVUqOIX3;
         "pkg-1.0.3" = _dH6kg8kg;
         "pkg-1.1.0+1.19" = _iGIra28Y;
@@ -380,7 +402,10 @@ let
         "pkg-3.0.1+26.3-neoforge" = _LXPB3XKi;
         "pkg-3.0.1+26.3-fabric" = _hsHgcDdb;
         "pkg-3.0.1+26.3-forge" = _s8mxiDXf;
-        "default" = _s8mxiDXf;
+        "pkg-3.0.1+26.4-forge" = _pCDTTpd1;
+        "pkg-3.0.1+26.4-neoforge" = _l6LXaqww;
+        "pkg-3.0.1+26.4-fabric" = _Nv5MJVTL;
+        "default" = _Nv5MJVTL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pickup-notifications";

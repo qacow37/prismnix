@@ -4106,6 +4106,11 @@ let
             "file" = "dynamic-fps-3.11.11+minecraft-26.4.0-neoforge.jar";
             "hash" = "sha512-JHoBY/mH1YI3WpiWsGLEWD36+g34Vs6wLZE+taqXS6W6IQHa5/Qazp88TTc62WuQe/XlhYe2Z9hmkwHFTJI1cQ==";
         };
+        _LuOkin3t = {
+            "id" = "LuOkin3t";
+            "file" = "dynamic-fps-3.11.12+minecraft-26.4.0-neoforge.jar";
+            "hash" = "sha512-zNbzXZnB+xvinuDks5U+scQZgnAY9Rvh3jnKefjjq1A5jwJf4xNnWka+7DsGiVoKjimbKocZQ22Ew7TtefAwvQ==";
+        };
     in {
         "kurPEwi6" = _kurPEwi6;
         "gVvtLF6M" = _gVvtLF6M;
@@ -4928,6 +4933,7 @@ let
         "axDoK1Bf" = _axDoK1Bf;
         "OmooUgIq" = _OmooUgIq;
         "XLx0fycJ" = _XLx0fycJ;
+        "LuOkin3t" = _LuOkin3t;
         "fabric-1.16.2-pre1" = _kurPEwi6;
         "fabric-1.16.2-pre2" = _kurPEwi6;
         "fabric-1.16.2-pre3" = _kurPEwi6;
@@ -5322,7 +5328,7 @@ let
         "neoforge-26.1.2" = _V6JHyPSD;
         "neoforge-26.2" = _FI2EBIrr;
         "neoforge-26.3" = _axDoK1Bf;
-        "neoforge-26.4" = _XLx0fycJ;
+        "neoforge-26.4" = _LuOkin3t;
         "pkg-1.2.1" = _kurPEwi6;
         "pkg-2.0.0" = _gVvtLF6M;
         "pkg-2.0.1" = _XlBOTUIQ;
@@ -5391,7 +5397,8 @@ let
         "pkg-3.11.9" = _NIDCSqrK;
         "pkg-3.11.10" = _KGWebRrW;
         "pkg-3.11.11" = _XLx0fycJ;
-        "default" = _XLx0fycJ;
+        "pkg-3.11.12" = _LuOkin3t;
+        "default" = _LuOkin3t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamic-fps";

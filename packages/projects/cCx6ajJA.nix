@@ -46,6 +46,11 @@ let
             "file" = "DimensionControl-1.1.5.jar";
             "hash" = "sha512-edRRjFtXaoatiAzxoNL3DpM3rStF7Far/MfjetV6T8eXqCHGzqF7WX+qlX1E/Sli2gwX7rkst9FpU67b1u3jAA==";
         };
+        _QPUVmVqK = {
+            "id" = "QPUVmVqK";
+            "file" = "DimensionControl-1.2.0.jar";
+            "hash" = "sha512-vkP7ErC2dH2gJtsZGOXrhj1WXJ3ki/0zmlQigVruUc+071aJpozrll0uvkoX0lwFLdp/E3KwtBigYNlnkERSqw==";
+        };
     in {
         "QlwE80Eq" = _QlwE80Eq;
         "LV3wpFnp" = _LV3wpFnp;
@@ -56,6 +61,7 @@ let
         "GDHifpbC" = _GDHifpbC;
         "Lj77IvLZ" = _Lj77IvLZ;
         "eV3hV3A4" = _eV3hV3A4;
+        "QPUVmVqK" = _QPUVmVqK;
         "bukkit-1.19" = _QlwE80Eq;
         "bukkit-1.19.1" = _QlwE80Eq;
         "bukkit-1.19.2" = _QlwE80Eq;
@@ -104,10 +110,12 @@ let
         "paper-1.21.9" = _OSwV80oj;
         "paper-1.21.10" = _OSwV80oj;
         "paper-1.21.11" = _OSwV80oj;
-        "paper-26.1.2" = _eV3hV3A4;
-        "paper-26.1.1" = _eV3hV3A4;
+        "paper-26.1.2" = _QPUVmVqK;
+        "paper-26.1.1" = _QPUVmVqK;
         "paper-26.1" = _eV3hV3A4;
-        "paper-26.2" = _eV3hV3A4;
+        "paper-26.2" = _QPUVmVqK;
+        "paper-26.4" = _QPUVmVqK;
+        "paper-26.3" = _QPUVmVqK;
         "spigot-1.19" = _QlwE80Eq;
         "spigot-1.19.1" = _QlwE80Eq;
         "spigot-1.19.2" = _QlwE80Eq;
@@ -132,10 +140,12 @@ let
         "spigot-1.21.9" = _OSwV80oj;
         "spigot-1.21.10" = _OSwV80oj;
         "spigot-1.21.11" = _OSwV80oj;
-        "purpur-26.1.2" = _eV3hV3A4;
-        "purpur-26.1.1" = _eV3hV3A4;
+        "purpur-26.1.2" = _QPUVmVqK;
+        "purpur-26.1.1" = _QPUVmVqK;
         "purpur-26.1" = _eV3hV3A4;
-        "purpur-26.2" = _eV3hV3A4;
+        "purpur-26.2" = _QPUVmVqK;
+        "purpur-26.4" = _QPUVmVqK;
+        "purpur-26.3" = _QPUVmVqK;
         "pkg-1.0.0" = _QlwE80Eq;
         "pkg-1.0.1" = _LV3wpFnp;
         "pkg-1.0.2" = _OSwV80oj;
@@ -145,7 +155,8 @@ let
         "pkg-1.1.3" = _GDHifpbC;
         "pkg-1.1.4" = _Lj77IvLZ;
         "pkg-1.1.5" = _eV3hV3A4;
-        "default" = _eV3hV3A4;
+        "pkg-1.2.0" = _QPUVmVqK;
+        "default" = _QPUVmVqK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dimensioncontrol";

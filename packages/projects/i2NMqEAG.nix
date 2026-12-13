@@ -81,6 +81,26 @@ let
             "file" = "sailsandairships-1.0.5+26.3.jar";
             "hash" = "sha512-0ctNJFFly8FvHeJiuwdO7CGDc98KGaCcJ/Y7kz3u7+wi3y6SxhYaDTnCctlNXqPAl8c0YVYfg8wTYYkuTq+NeQ==";
         };
+        _RebQphAN = {
+            "id" = "RebQphAN";
+            "file" = "sailsandairships-1.0.6+1.21.11.jar";
+            "hash" = "sha512-r/iSCzrNHmEJPxwwmVeVXFRyzqoBNEGRk9Nbzlj3lC8twla7m7NoQlNBvlMKJ37/PmV1p2x4BGlnosBYkZOkwA==";
+        };
+        _5KbA4WQE = {
+            "id" = "5KbA4WQE";
+            "file" = "sailsandairships-1.0.6+26.2.jar";
+            "hash" = "sha512-OrzOpZOh+MRkLsSvzHTZOCwsowHnj8VbOybOIDiAoSoK9IhLHh0JqKl5qL+HXiDVpyfFv/0czUWBi/zJXY9LAg==";
+        };
+        _ZUeEIPX5 = {
+            "id" = "ZUeEIPX5";
+            "file" = "sailsandairships-1.0.6+26.3.jar";
+            "hash" = "sha512-D1sMksyqK9M22AlzVtYRhwN593aesBqA92kZ8sWBYpjmZztTNmLWc4gik86egxLv/icfj1e4mMuYNMypBitFKQ==";
+        };
+        _AreTHMPH = {
+            "id" = "AreTHMPH";
+            "file" = "sailsandairships-1.0.6+26.4.jar";
+            "hash" = "sha512-/HXpYu9W+V/NzJYiBOLHZK2++q5cr2p6WZZiNp3sp7ZSfVsI8bn2D2Ujh08xDuRwi0T7Wr4hgaVrA0PO2xEVzQ==";
+        };
     in {
         "NaaTOuov" = _NaaTOuov;
         "Cfpx4wOx" = _Cfpx4wOx;
@@ -98,12 +118,17 @@ let
         "7te7y39M" = _7te7y39M;
         "keJXTFyK" = _keJXTFyK;
         "uljTEUoW" = _uljTEUoW;
-        "fabric-1.21.11" = _PT7rFqPn;
+        "RebQphAN" = _RebQphAN;
+        "5KbA4WQE" = _5KbA4WQE;
+        "ZUeEIPX5" = _ZUeEIPX5;
+        "AreTHMPH" = _AreTHMPH;
+        "fabric-1.21.11" = _RebQphAN;
         "fabric-26.1" = _7te7y39M;
         "fabric-26.1.1" = _7te7y39M;
         "fabric-26.1.2" = _7te7y39M;
-        "fabric-26.2" = _keJXTFyK;
-        "fabric-26.3" = _uljTEUoW;
+        "fabric-26.2" = _5KbA4WQE;
+        "fabric-26.3" = _ZUeEIPX5;
+        "fabric-26.4" = _AreTHMPH;
         "pkg-1.0.0" = _NaaTOuov;
         "pkg-1.0.1+1.21.11" = _Cfpx4wOx;
         "pkg-1.0.1+26.1.2" = _Ai2A8BTw;
@@ -120,7 +145,11 @@ let
         "pkg-1.0.5+26.1.2" = _7te7y39M;
         "pkg-1.0.5+26.2" = _keJXTFyK;
         "pkg-1.0.5+26.3" = _uljTEUoW;
-        "default" = _uljTEUoW;
+        "pkg-1.0.6+1.21.11" = _RebQphAN;
+        "pkg-1.0.6+26.2" = _5KbA4WQE;
+        "pkg-1.0.6+26.3" = _ZUeEIPX5;
+        "pkg-1.0.6+26.4" = _AreTHMPH;
+        "default" = _AreTHMPH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sails-and-airships";

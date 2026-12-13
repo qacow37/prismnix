@@ -1376,6 +1376,111 @@ let
             "file" = "litematica-server-paster-v1.3.14-mc26.3.jar";
             "hash" = "sha512-LII4Qhr3KdVxuL8QS5b4NH5c9GUWcdRMpGqAWq9/QAWAH/CME+ujgMHtmabXXL3l0Fd+nqsGfLPKpuUcbvcikA==";
         };
+        _Mc6keL4W = {
+            "id" = "Mc6keL4W";
+            "file" = "litematica-server-paster-v1.4.0-mc1.15.2.jar";
+            "hash" = "sha512-v1Qvaj3PMfU50X49SR5zEv0sGXNey54VOXfnjGBpxVHewBMb1EW3TmXLC+bRUMn6lIAn/bZRovN5cY1JJHXFxw==";
+        };
+        _lW2aJWIf = {
+            "id" = "lW2aJWIf";
+            "file" = "litematica-server-paster-v1.4.0-mc1.14.4.jar";
+            "hash" = "sha512-PcM7oV/20q1cAPeV+5WGUEWFGNfGwXRXh6z2IVu3fJkrE5VUG5SpFZP9MGVSPz7VT+SbGePuWdnXYr+bvHvm/g==";
+        };
+        _M4naypLx = {
+            "id" = "M4naypLx";
+            "file" = "litematica-server-paster-v1.4.0-mc1.17.1.jar";
+            "hash" = "sha512-a5S/DeMtcuyQW3iJsLEVTGRCM+GoaKlMDW5DCnm0uwMZIUvPrH747wC6b2/DZAJlg2Lsyb5s6554BHltlIU2mw==";
+        };
+        _gXEmGGMc = {
+            "id" = "gXEmGGMc";
+            "file" = "litematica-server-paster-v1.4.0-mc1.16.5.jar";
+            "hash" = "sha512-jHYAfF6zJoSi3dyIslG0awf6b7JUlZUewhAG6MwZ4VPZnTbvylHJ0LcTDHA3AAFQBznYL06qnF3XORGZNyZXMw==";
+        };
+        _nATlPdrr = {
+            "id" = "nATlPdrr";
+            "file" = "litematica-server-paster-v1.4.0-mc1.18.2.jar";
+            "hash" = "sha512-c5P0+jCa26AK6DtWjZ9jTdEGF/D6rgl3knpr35pj9tNWrkshdBktp6hCdXevQ+aJt8f4HihkF5/I5slRoEmN8A==";
+        };
+        _yUs7VJ44 = {
+            "id" = "yUs7VJ44";
+            "file" = "litematica-server-paster-v1.4.0-mc1.20.1.jar";
+            "hash" = "sha512-HdUhMPDZTPHeRLO8czSuv+zT6jAwo4ZAwf3FTb0XYo73JiirPV3ZYOMn0ulW/Oan3/aLOBqd70cPiIK4vzgrJg==";
+        };
+        _JlQjBwGu = {
+            "id" = "JlQjBwGu";
+            "file" = "litematica-server-paster-v1.4.0-mc1.19.4.jar";
+            "hash" = "sha512-gYTyt6YeQcKxu9h+y8rJmOj+ju9ko4JFB32hJReAJTJGBVfGx6a99b92dpYG8+7k8F0Vov41TS33nv12VbO8Bg==";
+        };
+        _mX3kJK6E = {
+            "id" = "mX3kJK6E";
+            "file" = "litematica-server-paster-v1.4.0-mc1.20.4.jar";
+            "hash" = "sha512-YkTXJRUj5BpjhBvqZY5PuT58DGFoQBF0QkbfA7BjJLxBNGu4oVRbfMNNVhj7M2g0vRR7nDHrnR2KU8uT4DV1eg==";
+        };
+        _pUafocaJ = {
+            "id" = "pUafocaJ";
+            "file" = "litematica-server-paster-v1.4.0-mc1.20.2.jar";
+            "hash" = "sha512-VQ31b15EVca4uma/CeuIbHwFXiIkjgSicxKJsoX5a/OxknstkIUTC3S2gbK6DmIYtClqYFIfRpYXpJD9iDE1EA==";
+        };
+        _L1Bl40Cp = {
+            "id" = "L1Bl40Cp";
+            "file" = "litematica-server-paster-v1.4.0-mc1.20.6.jar";
+            "hash" = "sha512-efdAeMqh7cktk+/bRQ5tdpnqEUsv95W3DBwjTiMJBFvcReObZVu5vN9GswfUiQZ/6haDq6TZ+oVR/osKkrQDJw==";
+        };
+        _o47r7bG0 = {
+            "id" = "o47r7bG0";
+            "file" = "litematica-server-paster-v1.4.0-mc1.21.3.jar";
+            "hash" = "sha512-4e7gRV8V9fHifSbdgFSk+UCZvdpIR9vvFS+c/eKpyv9Lu5lxE7HdW5ZmMguN9pbjEpfa+hmKizmtW6JyMvEo8A==";
+        };
+        _onOoNC2C = {
+            "id" = "onOoNC2C";
+            "file" = "litematica-server-paster-v1.4.0-mc1.21.1.jar";
+            "hash" = "sha512-TsoG0LfryYEkJiQrssSTgayiMa0zPZSZEQa0unEaY/Fn/1u2pco40s9nW4zVDGg2CifS1iyz7Vk12PZ+OwwRxg==";
+        };
+        _tSSORgzC = {
+            "id" = "tSSORgzC";
+            "file" = "litematica-server-paster-v1.4.0-mc1.21.5.jar";
+            "hash" = "sha512-JPeoLMzv/gYDDab5KlMy8ERnCduvbfpj/uwrYeaW3MTMgKa+S/tl6ERTcsSpFTX4gafPNFmy2BnSG0rbZTjLhw==";
+        };
+        _pQ5MO5fc = {
+            "id" = "pQ5MO5fc";
+            "file" = "litematica-server-paster-v1.4.0-mc1.21.4.jar";
+            "hash" = "sha512-+zqyyXcgWIplCUggy4MFL1tRmlJu60wgeC+Wu4fhexUiDxxWt2euawAStvS92hgJa4NRbzvYJkBCwYB/wbYuLw==";
+        };
+        _AXF9u5VK = {
+            "id" = "AXF9u5VK";
+            "file" = "litematica-server-paster-v1.4.0-mc1.21.8.jar";
+            "hash" = "sha512-+35noMZAeNwT7iY9uPtXPq6SkVCkeuicD1A00Fer/tp6d8VkCHo7pzYup+rQNRd+hvZK2R3un6BRHsTSnlnu/g==";
+        };
+        _FJ9aJRza = {
+            "id" = "FJ9aJRza";
+            "file" = "litematica-server-paster-v1.4.0-mc1.21.11.jar";
+            "hash" = "sha512-ENHQL6caozBMmqZvodKrCE6SzVKL5/esjPhMdG+wcWONVdgN7jq/pRAIGjiooHQ1Nn+z60N/djf/dYd+8DmAJA==";
+        };
+        _NYCnT0TB = {
+            "id" = "NYCnT0TB";
+            "file" = "litematica-server-paster-v1.4.0-mc1.21.10.jar";
+            "hash" = "sha512-/CcP4zpKn0p7abF6COfaln558XoMCBBi64P7IL6ze1TAmIl/dtLyni7lMb6XCCZanIX44u60pZQFimESajhxlQ==";
+        };
+        _fgI51zRC = {
+            "id" = "fgI51zRC";
+            "file" = "litematica-server-paster-v1.4.0-mc26.2.jar";
+            "hash" = "sha512-/2mwp+xk6sMp2FZEg2kglvnztFRfvr2UoeikFwZlLjNbw9z6jUpSxVFmoeWmzSYfTQizADV9PJQpux721PqEvg==";
+        };
+        _3JSN6HPG = {
+            "id" = "3JSN6HPG";
+            "file" = "litematica-server-paster-v1.4.0-mc26.3.jar";
+            "hash" = "sha512-rJJPqYJK9VolSB2FixCpGaNo2tFIMwCAtHkZUdW/D/9COxe0Ml0Pm+s5QE0waki9BkDTGzq4hp4PuiDo26dK5g==";
+        };
+        _Ygw28HmS = {
+            "id" = "Ygw28HmS";
+            "file" = "litematica-server-paster-v1.4.0-mc26.1.2.jar";
+            "hash" = "sha512-xmLHPxMjYx5aAWEm8Lyc73bhmyWmALiRgjITIfuOjAScZfYfsad8H8EodG+K+5kErPPxzdg+nxaWuepvc/ZFlg==";
+        };
+        _sNMeZBKX = {
+            "id" = "sNMeZBKX";
+            "file" = "litematica-server-paster-v1.4.0-mc26.4.jar";
+            "hash" = "sha512-Fe5rnnYc3NNMEdt4L4GgvmPuiDJ8e9aTNoUuEOGQwjL5Rjv2Rg4+NnSDko44SRN6MFzzTxIvE8E6kZD0OIgD5Q==";
+        };
     in {
         "AmHs2zV7" = _AmHs2zV7;
         "K7wlVSoF" = _K7wlVSoF;
@@ -1652,41 +1757,63 @@ let
         "p26ED2uk" = _p26ED2uk;
         "BpoLlvPp" = _BpoLlvPp;
         "766FLe1j" = _766FLe1j;
-        "fabric-1.15.2" = _IbnxoiBZ;
+        "Mc6keL4W" = _Mc6keL4W;
+        "lW2aJWIf" = _lW2aJWIf;
+        "M4naypLx" = _M4naypLx;
+        "gXEmGGMc" = _gXEmGGMc;
+        "nATlPdrr" = _nATlPdrr;
+        "yUs7VJ44" = _yUs7VJ44;
+        "JlQjBwGu" = _JlQjBwGu;
+        "mX3kJK6E" = _mX3kJK6E;
+        "pUafocaJ" = _pUafocaJ;
+        "L1Bl40Cp" = _L1Bl40Cp;
+        "o47r7bG0" = _o47r7bG0;
+        "onOoNC2C" = _onOoNC2C;
+        "tSSORgzC" = _tSSORgzC;
+        "pQ5MO5fc" = _pQ5MO5fc;
+        "AXF9u5VK" = _AXF9u5VK;
+        "FJ9aJRza" = _FJ9aJRza;
+        "NYCnT0TB" = _NYCnT0TB;
+        "fgI51zRC" = _fgI51zRC;
+        "3JSN6HPG" = _3JSN6HPG;
+        "Ygw28HmS" = _Ygw28HmS;
+        "sNMeZBKX" = _sNMeZBKX;
+        "fabric-1.15.2" = _Mc6keL4W;
         "fabric-1.18.1" = _K7wlVSoF;
-        "fabric-1.14.4" = _VSBeepH2;
-        "fabric-1.16.5" = _751MAZbi;
-        "fabric-1.17.1" = _16M7JZaF;
-        "fabric-1.18.2" = _w0yutTwv;
+        "fabric-1.14.4" = _lW2aJWIf;
+        "fabric-1.16.5" = _gXEmGGMc;
+        "fabric-1.17.1" = _M4naypLx;
+        "fabric-1.18.2" = _nATlPdrr;
         "fabric-1.19.1" = _XHoyelrK;
         "fabric-1.19.2" = _BsxMRbvx;
         "fabric-1.19.3" = _BsxMRbvx;
-        "fabric-1.16.4" = _751MAZbi;
-        "fabric-1.19.4" = _LDIbDf1J;
-        "fabric-1.20" = _CLZZrZkq;
-        "fabric-1.20.1" = _CLZZrZkq;
-        "fabric-1.20.2" = _JBory8e7;
-        "fabric-1.20.5" = _UzZEaXay;
-        "fabric-1.20.6" = _UzZEaXay;
-        "fabric-1.21" = _UH66zoGE;
-        "fabric-1.20.3" = _BQnv067A;
-        "fabric-1.20.4" = _BQnv067A;
-        "fabric-1.21.1" = _UH66zoGE;
-        "fabric-1.21.2" = _XeNGczY0;
-        "fabric-1.21.3" = _XeNGczY0;
-        "fabric-1.21.4" = _RkW4OUVS;
-        "fabric-1.21.5" = _B448EBTS;
-        "fabric-1.21.6" = _kbHlWg9v;
-        "fabric-1.21.7" = _kbHlWg9v;
-        "fabric-1.21.8" = _kbHlWg9v;
-        "fabric-1.21.9" = _QbBYkYB7;
-        "fabric-1.21.11" = _BpoLlvPp;
-        "fabric-1.21.10" = _QbBYkYB7;
-        "fabric-26.1" = _Jc5wY5pm;
-        "fabric-26.1.1" = _Jc5wY5pm;
-        "fabric-26.1.2" = _Jc5wY5pm;
-        "fabric-26.2" = _p26ED2uk;
-        "fabric-26.3" = _766FLe1j;
+        "fabric-1.16.4" = _gXEmGGMc;
+        "fabric-1.19.4" = _JlQjBwGu;
+        "fabric-1.20" = _yUs7VJ44;
+        "fabric-1.20.1" = _yUs7VJ44;
+        "fabric-1.20.2" = _pUafocaJ;
+        "fabric-1.20.5" = _L1Bl40Cp;
+        "fabric-1.20.6" = _L1Bl40Cp;
+        "fabric-1.21" = _onOoNC2C;
+        "fabric-1.20.3" = _mX3kJK6E;
+        "fabric-1.20.4" = _mX3kJK6E;
+        "fabric-1.21.1" = _onOoNC2C;
+        "fabric-1.21.2" = _o47r7bG0;
+        "fabric-1.21.3" = _o47r7bG0;
+        "fabric-1.21.4" = _pQ5MO5fc;
+        "fabric-1.21.5" = _tSSORgzC;
+        "fabric-1.21.6" = _AXF9u5VK;
+        "fabric-1.21.7" = _AXF9u5VK;
+        "fabric-1.21.8" = _AXF9u5VK;
+        "fabric-1.21.9" = _NYCnT0TB;
+        "fabric-1.21.11" = _FJ9aJRza;
+        "fabric-1.21.10" = _NYCnT0TB;
+        "fabric-26.1" = _Ygw28HmS;
+        "fabric-26.1.1" = _Ygw28HmS;
+        "fabric-26.1.2" = _Ygw28HmS;
+        "fabric-26.2" = _fgI51zRC;
+        "fabric-26.3" = _3JSN6HPG;
+        "fabric-26.4" = _sNMeZBKX;
         "pkg-mc1.15.2-v1.0.0" = _AmHs2zV7;
         "pkg-mc1.18.1-v1.0.0" = _K7wlVSoF;
         "pkg-mc1.15.2-v1.0.1" = _6QWJvhrf;
@@ -1954,7 +2081,28 @@ let
         "pkg-v1.3.14-mc26.2" = _p26ED2uk;
         "pkg-v1.3.14-mc1.21.11" = _BpoLlvPp;
         "pkg-v1.3.14-mc26.3" = _766FLe1j;
-        "default" = _766FLe1j;
+        "pkg-v1.4.0-mc1.15.2" = _Mc6keL4W;
+        "pkg-v1.4.0-mc1.14.4" = _lW2aJWIf;
+        "pkg-v1.4.0-mc1.17.1" = _M4naypLx;
+        "pkg-v1.4.0-mc1.16.5" = _gXEmGGMc;
+        "pkg-v1.4.0-mc1.18.2" = _nATlPdrr;
+        "pkg-v1.4.0-mc1.20.1" = _yUs7VJ44;
+        "pkg-v1.4.0-mc1.19.4" = _JlQjBwGu;
+        "pkg-v1.4.0-mc1.20.4" = _mX3kJK6E;
+        "pkg-v1.4.0-mc1.20.2" = _pUafocaJ;
+        "pkg-v1.4.0-mc1.20.6" = _L1Bl40Cp;
+        "pkg-v1.4.0-mc1.21.3" = _o47r7bG0;
+        "pkg-v1.4.0-mc1.21.1" = _onOoNC2C;
+        "pkg-v1.4.0-mc1.21.5" = _tSSORgzC;
+        "pkg-v1.4.0-mc1.21.4" = _pQ5MO5fc;
+        "pkg-v1.4.0-mc1.21.8" = _AXF9u5VK;
+        "pkg-v1.4.0-mc1.21.11" = _FJ9aJRza;
+        "pkg-v1.4.0-mc1.21.10" = _NYCnT0TB;
+        "pkg-v1.4.0-mc26.2" = _fgI51zRC;
+        "pkg-v1.4.0-mc26.3" = _3JSN6HPG;
+        "pkg-v1.4.0-mc26.1.2" = _Ygw28HmS;
+        "pkg-v1.4.0-mc26.4" = _sNMeZBKX;
+        "default" = _sNMeZBKX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematica-server-paster";

@@ -41,6 +41,16 @@ let
             "file" = "food-balance-1.3.jar";
             "hash" = "sha512-ZcwG5IvfAQc6KszfSelLz3sn4JIOUA38+giDuGJ9s7S7qioP/teLaH5P2jz8BA7mv6zw2D4PCIOSaRrTCSMCtw==";
         };
+        _8pj7m9iN = {
+            "id" = "8pj7m9iN";
+            "file" = "food-balance-1.3+26.4.jar";
+            "hash" = "sha512-2pzHfpXhZWziGacc2btZLdkM2VuDIxy61fOAVFJvB6gKGwtdOJx+ZoOgAc7In7XR+cg/7HEZ+3plWRqkwDZhSQ==";
+        };
+        _cIIAyU98 = {
+            "id" = "cIIAyU98";
+            "file" = "food-balance-1.3+26.4.zip";
+            "hash" = "sha512-xotYl0UIHwjeZY0pEq33ssD6hW74CGIyhqLned1q8putI/ztIDwaQ0TdguAbJ84nienP+f++KeQeYCFytlJQYw==";
+        };
     in {
         "jQOEktPf" = _jQOEktPf;
         "lMW7ehuo" = _lMW7ehuo;
@@ -50,6 +60,8 @@ let
         "qZiu0KY3" = _qZiu0KY3;
         "lSubZAsL" = _lSubZAsL;
         "afVs4IMf" = _afVs4IMf;
+        "8pj7m9iN" = _8pj7m9iN;
+        "cIIAyU98" = _cIIAyU98;
         "datapack-1.21.4" = _xLVoKBix;
         "datapack-1.21.5" = _lSubZAsL;
         "datapack-1.21.6" = _lSubZAsL;
@@ -62,6 +74,7 @@ let
         "datapack-26.1.1" = _lSubZAsL;
         "datapack-26.1.2" = _lSubZAsL;
         "datapack-26.2" = _lSubZAsL;
+        "datapack-26.4" = _cIIAyU98;
         "fabric-1.21.4" = _bhMXNjkk;
         "fabric-1.21.5" = _afVs4IMf;
         "fabric-1.21.6" = _afVs4IMf;
@@ -74,6 +87,7 @@ let
         "fabric-26.1.1" = _afVs4IMf;
         "fabric-26.1.2" = _afVs4IMf;
         "fabric-26.2" = _afVs4IMf;
+        "fabric-26.4" = _8pj7m9iN;
         "forge-1.21.4" = _bhMXNjkk;
         "forge-1.21.5" = _afVs4IMf;
         "forge-1.21.6" = _afVs4IMf;
@@ -118,7 +132,9 @@ let
         "pkg-1.2+mod" = _qZiu0KY3;
         "pkg-1.3" = _lSubZAsL;
         "pkg-1.3+mod" = _afVs4IMf;
-        "default" = _afVs4IMf;
+        "pkg-1.3+26.4" = _8pj7m9iN;
+        "pkg-1.3+26.4-datapack" = _cIIAyU98;
+        "default" = _cIIAyU98;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "food-balance";

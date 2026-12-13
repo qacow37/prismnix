@@ -176,6 +176,16 @@ let
             "file" = "taczaddon-1.2.0-hotfix-forge-1.20.1.jar";
             "hash" = "sha512-T9Xm/2y+odTZzC2Jm0Od0B6bNSd9oQdHZJyuheSUEEU2aF5l3/6PZAvyZZp7cmFZngYFt7KJdOaW1ya+DvUyQg==";
         };
+        _57YY9cjV = {
+            "id" = "57YY9cjV";
+            "file" = "taczaddon-1.2.0-hotfix2-neoforge-1.21.1.jar";
+            "hash" = "sha512-YuChqWXp8/VqLaKHbcKRtiOEfA8umTkaBK64fMLYbHlYKaCIGmaGNFSKDh6SQ/bP3Ps2Km37s1Pb67d/ScbbEQ==";
+        };
+        _11X6EguI = {
+            "id" = "11X6EguI";
+            "file" = "taczaddon-1.2.0-hotfix2-forge-1.20.1.jar";
+            "hash" = "sha512-BZYZYWpmjWPZRNZ8ihTeB8sNLMqi980/WilEm8hL2Kt3QyPPftuCE3gyAUH3v0yMLOW9Wbm+Wa00owhhTt65ow==";
+        };
     in {
         "3NIbKy25" = _3NIbKy25;
         "pM1iMYkx" = _pM1iMYkx;
@@ -212,14 +222,16 @@ let
         "NCqxgoYa" = _NCqxgoYa;
         "PRLossw6" = _PRLossw6;
         "oAbxqquR" = _oAbxqquR;
-        "forge-1.20.1" = _oAbxqquR;
+        "57YY9cjV" = _57YY9cjV;
+        "11X6EguI" = _11X6EguI;
+        "forge-1.20.1" = _11X6EguI;
         "forge-1.20" = _iHOljyTA;
         "forge-1.20.2" = _iHOljyTA;
         "forge-1.20.3" = _iHOljyTA;
         "forge-1.20.4" = _iHOljyTA;
         "forge-1.20.5" = _iHOljyTA;
         "forge-1.20.6" = _iHOljyTA;
-        "neoforge-1.21.1" = _PRLossw6;
+        "neoforge-1.21.1" = _57YY9cjV;
         "pkg-1.0.0" = _pM1iMYkx;
         "pkg-1.0.1" = _LMAN5lBr;
         "pkg-1.0.2" = _ADGf1qIb;
@@ -236,8 +248,8 @@ let
         "pkg-1.1.8.1" = _KRI9qZLg;
         "pkg-1.1.8.2" = _u3luODNG;
         "pkg-1.1.8.3" = _QK3Z3Gsy;
-        "pkg-1.2.0" = _oAbxqquR;
-        "default" = _oAbxqquR;
+        "pkg-1.2.0" = _11X6EguI;
+        "default" = _11X6EguI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "taczaddon";

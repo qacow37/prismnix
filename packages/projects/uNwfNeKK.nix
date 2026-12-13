@@ -36,6 +36,26 @@ let
             "file" = "hardcorecreative-fabric-26.3-4.9.2.jar";
             "hash" = "sha512-3Ff6XJr5MP6J+8UkgBy9iM/3Dv70/ymFdEjB1Kx3QMi+3mNJZR6N9lSjXw/gKRRBBtGsbWifQT8GcMSISUDAdA==";
         };
+        _fTFTywgU = {
+            "id" = "fTFTywgU";
+            "file" = "hardcorecreative-26.3-5.0.0.jar";
+            "hash" = "sha512-4a/Wf+5b74cIWcZsZwczRoxmspdNL6WQ4sEc6unniourMNm2GeavDm1niXQgENZOTJVIFLQtqHQWVKbAftS2RA==";
+        };
+        _cJ6gWyGm = {
+            "id" = "cJ6gWyGm";
+            "file" = "hardcorecreative-26.4-5.0.0.jar";
+            "hash" = "sha512-5C2EZi2cfM5iZ1XzN1fhtpm2Z+HegijM5AN/B+LFJbBOZQyyJLLxCJ1PSNV1BX0CgGLRhxlVqMpTl38eL2WuSA==";
+        };
+        _wF9blfh4 = {
+            "id" = "wF9blfh4";
+            "file" = "hardcorecreative-1.21.11-5.0.0-fabric.jar";
+            "hash" = "sha512-qUAsNZ0GYSJrWD6eO9k1d5MkX3SHKfTrSP7ALNQjsV1yK0ONFIPPdvGDdjJ7YycA2uKMY0+DgXDR0QJFp2NckA==";
+        };
+        _EtDUlx8T = {
+            "id" = "EtDUlx8T";
+            "file" = "hardcorecreative-1.21.11-5.0.0-neoforge-forge.jar";
+            "hash" = "sha512-Fr3MZiqBb/A9H0pholq2tCLtBmrKR/UFakImn6gUNiDd2ZW3YSeySSLMGeeR594UiwDvg10NIj6MbLWPCJ5IWw==";
+        };
     in {
         "8btKKYQJ" = _8btKKYQJ;
         "1pL88N8r" = _1pL88N8r;
@@ -44,17 +64,30 @@ let
         "giovtqeA" = _giovtqeA;
         "6btTNq1R" = _6btTNq1R;
         "5EtPcXn8" = _5EtPcXn8;
+        "fTFTywgU" = _fTFTywgU;
+        "cJ6gWyGm" = _cJ6gWyGm;
+        "wF9blfh4" = _wF9blfh4;
+        "EtDUlx8T" = _EtDUlx8T;
         "fabric-26.1.1" = _8btKKYQJ;
         "fabric-26.1.2" = _SkBcpOqj;
         "fabric-26.2" = _wc3wqFzh;
-        "fabric-26.3" = _5EtPcXn8;
+        "fabric-26.3" = _fTFTywgU;
+        "fabric-26.4" = _cJ6gWyGm;
+        "fabric-1.21.11" = _wF9blfh4;
         "forge-26.1.1" = _1pL88N8r;
+        "forge-26.3" = _fTFTywgU;
+        "forge-26.4" = _cJ6gWyGm;
+        "forge-1.21.11" = _EtDUlx8T;
+        "neoforge-26.3" = _fTFTywgU;
+        "neoforge-26.4" = _cJ6gWyGm;
+        "neoforge-1.21.11" = _EtDUlx8T;
         "pkg-1.0.0" = _SkBcpOqj;
         "pkg-4.3.0" = _wc3wqFzh;
         "pkg-4.6.0" = _giovtqeA;
         "pkg-4.9.1" = _6btTNq1R;
         "pkg-4.9.2" = _5EtPcXn8;
-        "default" = _5EtPcXn8;
+        "pkg-5.0.0" = _EtDUlx8T;
+        "default" = _EtDUlx8T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "creative-in-hardcore";

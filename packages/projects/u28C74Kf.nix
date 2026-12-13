@@ -141,6 +141,11 @@ let
             "file" = "BetterEquipment-1.1.1-26.4-NeoForge.jar";
             "hash" = "sha512-NJsDGivA4uleRKCxGvIkkeT8d0P5S38KBOG9pmw8tuKcqeudICyntGqOMDyM3haT3aCQ8a00OGXuz+3NUTgZrA==";
         };
+        _dwDYF9NC = {
+            "id" = "dwDYF9NC";
+            "file" = "BetterEquipment-1.1.1-26.4-Forge.jar";
+            "hash" = "sha512-7cPbuxLeBct235vz934ThEoTvvTxpmzaxdhi0vIDCQO7sGrA6wRJ3AqsmTaq6HH533DprYaAiqjUqOTQQJhhcw==";
+        };
     in {
         "8hsxVoeP" = _8hsxVoeP;
         "srq8iFio" = _srq8iFio;
@@ -170,6 +175,7 @@ let
         "Ho2wP38X" = _Ho2wP38X;
         "Of0s7swK" = _Of0s7swK;
         "RZYuDg7h" = _RZYuDg7h;
+        "dwDYF9NC" = _dwDYF9NC;
         "fabric-1.16" = _8hsxVoeP;
         "fabric-1.16.1" = _8hsxVoeP;
         "fabric-1.16.2" = _8hsxVoeP;
@@ -260,6 +266,7 @@ let
         "forge-26.1.2" = _6prT64dP;
         "forge-26.2" = _6prT64dP;
         "forge-26.3" = _v65BAr9c;
+        "forge-26.4" = _dwDYF9NC;
         "neoforge-1.21" = _dRFm5qTc;
         "neoforge-1.21.1" = _dRFm5qTc;
         "neoforge-1.21.2" = _86BOX6Mt;
@@ -329,7 +336,8 @@ let
         "pkg-26.4" = _Ho2wP38X;
         "pkg-1.1.1-26.4-Fabric" = _Of0s7swK;
         "pkg-1.1.1-26.4-NeoForge" = _RZYuDg7h;
-        "default" = _RZYuDg7h;
+        "pkg-1.1.1-26.4-Forge" = _dwDYF9NC;
+        "default" = _dwDYF9NC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-equipment-smithing";

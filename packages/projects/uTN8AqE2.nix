@@ -76,6 +76,16 @@ let
             "file" = "portable_villager-26.2.2-neoforge.jar";
             "hash" = "sha512-ZhHJXyFWJr52U+JBeDmIvZHtDcGPVL3DUXSN6B+sJYZcLaJVc8u01g1w0UAoOYcGZFrK5Dur+cmpz75TnuCj1g==";
         };
+        _ZB5ZqZFJ = {
+            "id" = "ZB5ZqZFJ";
+            "file" = "portable_villager-26.4.0-neoforge.jar";
+            "hash" = "sha512-H2P+8NB+lBdoYTtHZKl+44EFnKc2rbVJXiTfOj10JLLkC8EkZL5lHOHrl9Rbwgxgm4wI8VvWLXQ5W9PGDua65Q==";
+        };
+        _24B7Wc21 = {
+            "id" = "24B7Wc21";
+            "file" = "portable_villager-26.4.0-fabric.jar";
+            "hash" = "sha512-xwtUSs1K5WlQd58d8Yu0H8Rqk5aX3e2Yd6WU3OusLiDzVriITmHV5lH9lSS3rEcwNnftY/TrIKHcd53W+EVdTw==";
+        };
     in {
         "hFC4pLAe" = _hFC4pLAe;
         "VRDSjt6F" = _VRDSjt6F;
@@ -92,18 +102,22 @@ let
         "bOyMehJk" = _bOyMehJk;
         "wAXFfZo3" = _wAXFfZo3;
         "vIy78wkt" = _vIy78wkt;
+        "ZB5ZqZFJ" = _ZB5ZqZFJ;
+        "24B7Wc21" = _24B7Wc21;
         "fabric-1.21.11" = _Jrbp3Q7i;
         "fabric-26.1" = _IQ3iQKjT;
         "fabric-26.1.1" = _IQ3iQKjT;
         "fabric-26.1.2" = _IQ3iQKjT;
         "fabric-26.2" = _u3Z5LFvh;
         "fabric-26.3" = _wAXFfZo3;
+        "fabric-26.4" = _24B7Wc21;
         "neoforge-26.1" = _Fqa4b8YM;
         "neoforge-26.1.1" = _Fqa4b8YM;
         "neoforge-26.1.2" = _Fqa4b8YM;
         "neoforge-26.2" = _vIy78wkt;
         "neoforge-1.21.11" = _FdtKEgdS;
         "neoforge-26.3" = _bOyMehJk;
+        "neoforge-26.4" = _ZB5ZqZFJ;
         "pkg-21.11.0" = _hFC4pLAe;
         "pkg-26.1.0" = _VRDSjt6F;
         "pkg-26.1.1" = _6GV2Rm2t;
@@ -113,7 +127,8 @@ let
         "pkg-21.11.1" = _FdtKEgdS;
         "pkg-26.3.0" = _wAXFfZo3;
         "pkg-26.2.2" = _vIy78wkt;
-        "default" = _vIy78wkt;
+        "pkg-26.4.0" = _24B7Wc21;
+        "default" = _24B7Wc21;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "portable-villager";

@@ -181,6 +181,16 @@ let
             "file" = "mastercutter-1.8.1-mc26.3.jar";
             "hash" = "sha512-TsMV5i8uuLRj1WeG5XzzpuELwWSMljahqGl8TLJWhR3t18/YixV4Up8X37HXALYosvBJcFVSKuT1Nr3AYJEFDw==";
         };
+        _M2fc8HuU = {
+            "id" = "M2fc8HuU";
+            "file" = "MasterCutter+v1.9.0-mc26.4.zip";
+            "hash" = "sha512-gHMByt5HG0NUePa67Z8ZCSrz5E++WM/SCiB278c2NKDLkeB9trQfk++B3DgMqSOA87foMA2bbPPspHrtaPw2zw==";
+        };
+        _RkAd7Lky = {
+            "id" = "RkAd7Lky";
+            "file" = "mastercutter-1.9.0-mc26.4.jar";
+            "hash" = "sha512-R99Ofs9NVPfJSQ+Pu7jVGaDkJ8gBURAHRmHU2jUXwU2y3ebvpgU3vHclqweUHzCGeAo/gWuMUuviFaVuSb/5pw==";
+        };
     in {
         "gDz8Zvwf" = _gDz8Zvwf;
         "Rrk1Nhoe" = _Rrk1Nhoe;
@@ -218,6 +228,8 @@ let
         "eKpmGWn8" = _eKpmGWn8;
         "V9n9QwQl" = _V9n9QwQl;
         "iKLtSp2g" = _iKLtSp2g;
+        "M2fc8HuU" = _M2fc8HuU;
+        "RkAd7Lky" = _RkAd7Lky;
         "datapack-1.20" = _gDz8Zvwf;
         "datapack-1.20.1" = _gDz8Zvwf;
         "datapack-1.20.2" = _RZOHheBO;
@@ -242,6 +254,7 @@ let
         "datapack-26.1.2" = _Tj4qYoy3;
         "datapack-26.2" = _nnnbhTfa;
         "datapack-26.3" = _V9n9QwQl;
+        "datapack-26.4" = _M2fc8HuU;
         "fabric-1.20" = _Rrk1Nhoe;
         "fabric-1.20.1" = _Rrk1Nhoe;
         "fabric-1.20.2" = _3XyDcnnV;
@@ -266,6 +279,7 @@ let
         "fabric-26.1.2" = _BRj3SJWL;
         "fabric-26.2" = _nV0sLWVa;
         "fabric-26.3" = _iKLtSp2g;
+        "fabric-26.4" = _RkAd7Lky;
         "forge-1.20" = _Rrk1Nhoe;
         "forge-1.20.1" = _Rrk1Nhoe;
         "forge-1.20.2" = _3XyDcnnV;
@@ -290,6 +304,7 @@ let
         "forge-26.1.2" = _BRj3SJWL;
         "forge-26.2" = _nV0sLWVa;
         "forge-26.3" = _iKLtSp2g;
+        "forge-26.4" = _RkAd7Lky;
         "quilt-1.20" = _Rrk1Nhoe;
         "quilt-1.20.1" = _Rrk1Nhoe;
         "quilt-1.20.2" = _3XyDcnnV;
@@ -314,6 +329,7 @@ let
         "quilt-26.1.2" = _BRj3SJWL;
         "quilt-26.2" = _nV0sLWVa;
         "quilt-26.3" = _iKLtSp2g;
+        "quilt-26.4" = _RkAd7Lky;
         "neoforge-1.21.2" = _KAF8rAl9;
         "neoforge-1.21.3" = _KAF8rAl9;
         "neoforge-1.21.4" = _VG8PuQZM;
@@ -329,6 +345,7 @@ let
         "neoforge-26.1.2" = _BRj3SJWL;
         "neoforge-26.2" = _nV0sLWVa;
         "neoforge-26.3" = _iKLtSp2g;
+        "neoforge-26.4" = _RkAd7Lky;
         "pkg-1.1" = _kc1TpzFm;
         "pkg-1.1+mod" = _RU11YYFe;
         "pkg-1.2" = _RZOHheBO;
@@ -363,7 +380,9 @@ let
         "pkg-1.8.0-mc26.3+mod" = _eKpmGWn8;
         "pkg-1.8.1-mc26.3" = _V9n9QwQl;
         "pkg-1.8.1-mc26.3+mod" = _iKLtSp2g;
-        "default" = _iKLtSp2g;
+        "pkg-1.9.0-mc26.4" = _M2fc8HuU;
+        "pkg-1.9.0-mc26.4+mod" = _RkAd7Lky;
+        "default" = _RkAd7Lky;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mastercutter";

@@ -676,6 +676,16 @@ let
             "file" = "M1.5-(1.20.6-1.21.1)(new).jar";
             "hash" = "sha512-KnMaSOAiFecFX+xt4kFgfJ8/iZUoT4sRVa/8y1qizUt6YHmY9q/ngKEzBGi6i1QggX832n/oo/9teflQp2hKZQ==";
         };
+        _NLeFMtme = {
+            "id" = "NLeFMtme";
+            "file" = "M1.5-(1.20.x-1.20.4)(new).jar";
+            "hash" = "sha512-S9ApkmYSNJfAgMwJ5EKpJNyRKGd/qY9FzLPgG+rnWs402N9e2vRcJwo0PfDTP0tLlFolJEt6D9SIED2PYtU5yw==";
+        };
+        _72QeYUS3 = {
+            "id" = "72QeYUS3";
+            "file" = "M1.5-(1.21.3-1.21.5)(new).jar";
+            "hash" = "sha512-+c/VJi1ooTsWJ+XlbuvdtK+tkAvzp2mXmQfGI06swaiEa5iOwGm6eYWUPVSeYpdrYgrEpEDYM4v54TBlvl8HJQ==";
+        };
     in {
         "2nAtcj1B" = _2nAtcj1B;
         "SjFRGMnv" = _SjFRGMnv;
@@ -812,15 +822,17 @@ let
         "PHlAqiiA" = _PHlAqiiA;
         "AevgN7w3" = _AevgN7w3;
         "CRpJfJvM" = _CRpJfJvM;
+        "NLeFMtme" = _NLeFMtme;
+        "72QeYUS3" = _72QeYUS3;
         "forge-1.19.2" = _AevgN7w3;
-        "forge-1.20.1" = _yQ4SZ2Y9;
-        "forge-1.21.5" = _PdyezqYS;
-        "forge-1.21.4" = _IFWtMQan;
+        "forge-1.20.1" = _NLeFMtme;
+        "forge-1.21.5" = _72QeYUS3;
+        "forge-1.21.4" = _72QeYUS3;
         "forge-1.18.2" = _PHlAqiiA;
-        "forge-1.20" = _yQ4SZ2Y9;
+        "forge-1.20" = _NLeFMtme;
         "forge-1.16.5" = _Dm0NGrGx;
         "forge-1.21" = _CRpJfJvM;
-        "forge-1.21.3" = _IFWtMQan;
+        "forge-1.21.3" = _72QeYUS3;
         "forge-1.18.1" = _PHlAqiiA;
         "forge-1.17.1" = _zsS9qgLA;
         "forge-1.18" = _PHlAqiiA;
@@ -828,9 +840,9 @@ let
         "forge-1.19.3" = _AevgN7w3;
         "forge-1.19.4" = _AevgN7w3;
         "forge-1.19" = _AevgN7w3;
-        "forge-1.20.2" = _GahTle2f;
-        "forge-1.20.3" = _XaIl32v8;
-        "forge-1.20.4" = _XaIl32v8;
+        "forge-1.20.2" = _NLeFMtme;
+        "forge-1.20.3" = _NLeFMtme;
+        "forge-1.20.4" = _NLeFMtme;
         "forge-1.21.1" = _CRpJfJvM;
         "forge-1.20.6" = _CRpJfJvM;
         "forge-1.16.3" = _Dm0NGrGx;
@@ -1015,7 +1027,9 @@ let
         "pkg-M1.5-(1.18.x)(new)" = _PHlAqiiA;
         "pkg-M1.5-(1.19.x)(new)" = _AevgN7w3;
         "pkg-M1.5-(1.20.6-1.21.1)(new)" = _CRpJfJvM;
-        "default" = _CRpJfJvM;
+        "pkg-M1.5-(1.20.x-1.20.4)(new)" = _NLeFMtme;
+        "pkg-M1.5-(1.21.3-1.21.5)(new)" = _72QeYUS3;
+        "default" = _72QeYUS3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "allmobs";

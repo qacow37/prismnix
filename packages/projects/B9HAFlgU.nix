@@ -116,6 +116,26 @@ let
             "file" = "ThirstWasReclaimed-1.21.1-3.0.8.jar";
             "hash" = "sha512-btpggPwD33PXEi+1caScvwVrTpvlGuPfEXu/mFs+AFINqDIkngM6uCGFa1uG55E2ERdtNKfc5qv/f3PSSr8Tig==";
         };
+        _AIcgIUky = {
+            "id" = "AIcgIUky";
+            "file" = "ThirstWasReclaimed-1.20.1-3.0.9.jar";
+            "hash" = "sha512-XksYY3e13uccBJ7Uub7jJS5Z9cgzS6zI0U6tKIQYOwoJLUdjr8wK18X/yvd4C/z1XiPTV2hSRfWje/7pqP2sMw==";
+        };
+        _BJddn1dY = {
+            "id" = "BJddn1dY";
+            "file" = "ThirstWasReclaimed-1.21.1-3.0.9.jar";
+            "hash" = "sha512-fw6oOWQ6Ben9M0tUP0atRGQsTvzAI/ZAAGWe8VQVrGZe+NZ/2v5rhOBxw6Ya2NYdLN4B7qxixehXmJ4lV6AS2Q==";
+        };
+        _TXyramqP = {
+            "id" = "TXyramqP";
+            "file" = "ThirstWasReclaimed-1.20.1-3.1.0.jar";
+            "hash" = "sha512-jCZEBrYZb80Lt4CO690m15QOMxhMR/WJeoaR5xIxbOUAoh2ofLiY9bBtzzD4UQMvyLJU1wS2aTlLCfTPg9HxMg==";
+        };
+        _J3pO45Mp = {
+            "id" = "J3pO45Mp";
+            "file" = "ThirstWasReclaimed-1.21.1-3.1.0.jar";
+            "hash" = "sha512-+NqZYB9BAXfuGAEbi/iTx/brq52G+O82ArcGT3fnxr27NTSnprG6PE9oRyBpEA+06YrJT/ktMPhaX0OW9M5dXg==";
+        };
     in {
         "ZIYXkwXW" = _ZIYXkwXW;
         "nApEFj0u" = _nApEFj0u;
@@ -140,9 +160,13 @@ let
         "h9TgwNXX" = _h9TgwNXX;
         "iu10nUY0" = _iu10nUY0;
         "r1xUhkod" = _r1xUhkod;
-        "neoforge-1.21.1" = _r1xUhkod;
+        "AIcgIUky" = _AIcgIUky;
+        "BJddn1dY" = _BJddn1dY;
+        "TXyramqP" = _TXyramqP;
+        "J3pO45Mp" = _J3pO45Mp;
+        "neoforge-1.21.1" = _J3pO45Mp;
         "neoforge-26.1.2" = _h9TgwNXX;
-        "forge-1.20.1" = _gnEJzQTu;
+        "forge-1.20.1" = _TXyramqP;
         "forge-1.19.2" = _VmvNC9Pc;
         "forge-1.18.2" = _85anyrGR;
         "pkg-1.21.1-3.0.0" = _ZIYXkwXW;
@@ -168,7 +192,11 @@ let
         "pkg-26.1.2-3.0.6" = _h9TgwNXX;
         "pkg-1.21.1-3.0.7" = _iu10nUY0;
         "pkg-1.21.1-3.0.8" = _r1xUhkod;
-        "default" = _r1xUhkod;
+        "pkg-1.20.1-3.0.9" = _AIcgIUky;
+        "pkg-1.21.1-3.0.9" = _BJddn1dY;
+        "pkg-1.20.1-3.1.0" = _TXyramqP;
+        "pkg-1.21.1-3.1.0" = _J3pO45Mp;
+        "default" = _J3pO45Mp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thirst-was-reclaimed";

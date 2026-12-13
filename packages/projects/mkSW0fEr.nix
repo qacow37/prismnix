@@ -226,6 +226,16 @@ let
             "file" = "village_recruits-1.0.7.93TC-222.jar";
             "hash" = "sha512-/759McnsUeX8Ws85ACqH1q/A4oB/AP0rjOsV343/H07p4fijoIDZZQlFJt1lVz7CQvhcdhZi+5C9tFb6aY61UQ==";
         };
+        _xmEZR8Rs = {
+            "id" = "xmEZR8Rs";
+            "file" = "village_recruits-1.0.8.93TC-226.jar";
+            "hash" = "sha512-BC/SIABu0S0soT5T3whAJz3fg0+/w455UH6O9+WKpeFU4w8afmGw9A2xq/SRBivYxDMRBjSLaZHKdxRd+X0+Tw==";
+        };
+        _kkZxj9Qz = {
+            "id" = "kkZxj9Qz";
+            "file" = "village_recruits-1.0.8.93TC-227.jar";
+            "hash" = "sha512-vMOouAXvVYfonoImjHD6KHV+PnA+GQQ4Md74eqhUYjmKipfWX2rdH3WY9VARzai3MVUOi35+pWP6kQgLji44PQ==";
+        };
     in {
         "jjTsLAkn" = _jjTsLAkn;
         "KgMOlhvr" = _KgMOlhvr;
@@ -272,7 +282,9 @@ let
         "HIJ36XuC" = _HIJ36XuC;
         "58x8POb3" = _58x8POb3;
         "OmwjUKhu" = _OmwjUKhu;
-        "forge-1.20.1" = _OmwjUKhu;
+        "xmEZR8Rs" = _xmEZR8Rs;
+        "kkZxj9Qz" = _kkZxj9Qz;
+        "forge-1.20.1" = _kkZxj9Qz;
         "pkg-1.0.addons" = _jjTsLAkn;
         "pkg-1.0.fixihope" = _KgMOlhvr;
         "pkg-1.0.5" = _4O1wyGKw;
@@ -318,7 +330,9 @@ let
         "pkg-1.0.7.31" = _HIJ36XuC;
         "pkg-1.0.7.32" = _58x8POb3;
         "pkg-1.0.7.33" = _OmwjUKhu;
-        "default" = _OmwjUKhu;
+        "pkg-1.0.8.1" = _xmEZR8Rs;
+        "pkg-1.0.8.2" = _kkZxj9Qz;
+        "default" = _kkZxj9Qz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-recruits-village-expansion";

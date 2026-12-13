@@ -26,21 +26,28 @@ let
             "file" = "mekanismadvancedgenerators-neoforge-1.21.1-2.3.2.jar";
             "hash" = "sha512-xWT9571iN3+GF82SrRPvkQNDt8UhMgGRUmAXNzlxXEcK1N5CeOqjTY7f+bj8YPjNG3Fi4U96q6EHUiUibqFZFA==";
         };
+        _VDLWFkT4 = {
+            "id" = "VDLWFkT4";
+            "file" = "mekanismadvancedgenerators-neoforge-1.21.1-2.3.3.jar";
+            "hash" = "sha512-L/nyHBrcuWFlc9vlO9wZ0nBwBooeJc/oEk81oUex5DKhwy6JXMLY8QAzXTypuA7Ri6e5cgHjw4LpNUpxWuRSuw==";
+        };
     in {
         "FjDzV9Lu" = _FjDzV9Lu;
         "s4zzZzsK" = _s4zzZzsK;
         "Yr1iF632" = _Yr1iF632;
         "zcvAA0CH" = _zcvAA0CH;
         "qGP6cB1Z" = _qGP6cB1Z;
+        "VDLWFkT4" = _VDLWFkT4;
         "forge-1.18.2" = _FjDzV9Lu;
         "forge-1.19.2" = _s4zzZzsK;
-        "neoforge-1.21.1" = _qGP6cB1Z;
+        "neoforge-1.21.1" = _VDLWFkT4;
         "pkg-1.18.2-1.5" = _FjDzV9Lu;
         "pkg-1.19.2-1.5" = _s4zzZzsK;
         "pkg-2.3.0" = _Yr1iF632;
         "pkg-2.3.1" = _zcvAA0CH;
         "pkg-2.3.2" = _qGP6cB1Z;
-        "default" = _qGP6cB1Z;
+        "pkg-2.3.3" = _VDLWFkT4;
+        "default" = _VDLWFkT4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mekanism-moresolarpanels";

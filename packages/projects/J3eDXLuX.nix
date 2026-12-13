@@ -156,6 +156,16 @@ let
             "file" = "mmodding_library-0.9.3-alpha+26.3.jar";
             "hash" = "sha512-g+ZovLBUzPbTsijivdpdLqG5I0SVhToRMPeATi5o9S3f68ThbSS1LvhJkL6yB+NrFu8bqA8tdsoSaRU9yfAfNA==";
         };
+        _KVizvFG6 = {
+            "id" = "KVizvFG6";
+            "file" = "mmodding_library-0.10.0-alpha+26.4.jar";
+            "hash" = "sha512-LpzYW05xgaT744nonpXF/O3bub7sxLKfRT/yQjU8raOwW3zMM5ZZFIJqJha8KIZbjnTJPFlGugE6fvXJFeDu/w==";
+        };
+        _v1ZtDHl7 = {
+            "id" = "v1ZtDHl7";
+            "file" = "mmodding_library-0.10.1-alpha+26.4.jar";
+            "hash" = "sha512-xCy1Uv07ryHC1rh+eL2sI56yLs0rM9kxZRDhodaqXx+VtYx2z78s9KfdeLupxK4sdm8qNEaUsHPbO6czoeYTCg==";
+        };
     in {
         "bTpHy6iV" = _bTpHy6iV;
         "ZDSCv3j1" = _ZDSCv3j1;
@@ -188,6 +198,8 @@ let
         "E0ei57Uo" = _E0ei57Uo;
         "Vl5N5y0C" = _Vl5N5y0C;
         "ofZjEdZE" = _ofZjEdZE;
+        "KVizvFG6" = _KVizvFG6;
+        "v1ZtDHl7" = _v1ZtDHl7;
         "quilt-1.18.2" = _bTpHy6iV;
         "quilt-1.19.2" = _RaFilXOs;
         "quilt-26.1" = _2D3uPzla;
@@ -195,12 +207,14 @@ let
         "quilt-26.1.2" = _2D3uPzla;
         "quilt-26.2" = _igpDbZ1I;
         "quilt-26.3" = _ofZjEdZE;
+        "quilt-26.4" = _v1ZtDHl7;
         "fabric-1.19.2" = _RaFilXOs;
         "fabric-26.1" = _2D3uPzla;
         "fabric-26.1.1" = _2D3uPzla;
         "fabric-26.1.2" = _2D3uPzla;
         "fabric-26.2" = _igpDbZ1I;
         "fabric-26.3" = _ofZjEdZE;
+        "fabric-26.4" = _v1ZtDHl7;
         "pkg-0.0.1-alpha" = _bTpHy6iV;
         "pkg-0.0.2-alpha" = _ZDSCv3j1;
         "pkg-0.0.3-alpha" = _RaFilXOs;
@@ -232,7 +246,9 @@ let
         "pkg-0.9.1-alpha+26.3" = _E0ei57Uo;
         "pkg-0.9.2-alpha+26.3" = _Vl5N5y0C;
         "pkg-0.9.3-alpha+26.3" = _ofZjEdZE;
-        "default" = _ofZjEdZE;
+        "pkg-0.10.0-alpha+26.4" = _KVizvFG6;
+        "pkg-0.10.1-alpha+26.4" = _v1ZtDHl7;
+        "default" = _v1ZtDHl7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mmodding-library";

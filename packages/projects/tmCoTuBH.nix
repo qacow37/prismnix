@@ -51,6 +51,11 @@ let
             "file" = "AutoSprintMod-1.0.10.jar";
             "hash" = "sha512-XZtSclg3rOQBWDm78fhaTSGDbrQct4dtgbs/3lrIhlnPWSt7eLxXWHLeC65N5vL/D5URtamTfvrzmUAlmn5JLA==";
         };
+        _c1eBC7I4 = {
+            "id" = "c1eBC7I4";
+            "file" = "AutoSprintMod-1.0.12-26.4.jar";
+            "hash" = "sha512-VTgaZ4V2wf6BzSXKg1efYg6TtfsaSfLainlNo4RpWETBFwFt9tLQz8hpv39Qqwb4dZdszYGL76Mun4qxbZ0txA==";
+        };
     in {
         "haNHe1R5" = _haNHe1R5;
         "PtNT0cct" = _PtNT0cct;
@@ -62,6 +67,7 @@ let
         "ctfLEX16" = _ctfLEX16;
         "OLfSPTuI" = _OLfSPTuI;
         "uaVpLIOM" = _uaVpLIOM;
+        "c1eBC7I4" = _c1eBC7I4;
         "fabric-1.21" = _haNHe1R5;
         "fabric-1.21.1" = _haNHe1R5;
         "fabric-1.21.2" = _PtNT0cct;
@@ -75,6 +81,7 @@ let
         "fabric-26.1.2" = _ctfLEX16;
         "fabric-26.2" = _OLfSPTuI;
         "fabric-26.3" = _uaVpLIOM;
+        "fabric-26.4" = _c1eBC7I4;
         "pkg-1.0.0" = _haNHe1R5;
         "pkg-1.0.1" = _PtNT0cct;
         "pkg-1.0.3" = _U9rXA0m3;
@@ -85,7 +92,8 @@ let
         "pkg-1.0.8" = _ctfLEX16;
         "pkg-1.0.9" = _OLfSPTuI;
         "pkg-1.0.10" = _uaVpLIOM;
-        "default" = _uaVpLIOM;
+        "pkg-1.0.12" = _c1eBC7I4;
+        "default" = _c1eBC7I4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autosprintmod";

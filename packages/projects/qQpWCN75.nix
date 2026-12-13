@@ -326,6 +326,41 @@ let
             "file" = "xercamusic-fabric-1.20.1-1.2.0.jar";
             "hash" = "sha512-NqNdHfCVzC6sa5hUaV1/R1EjHxW7ev6rMVQDrdB1HeCvzMYS2MnC/UJJqULXxfqJfTakhRy4svaVKZ7EQuQ+/w==";
         };
+        _SrRUVLdF = {
+            "id" = "SrRUVLdF";
+            "file" = "xercamusic-1.21.1-2.0.0.jar";
+            "hash" = "sha512-R0+qeAlUKyBkgWR+yBylygynhZxqAMMws1WsBc9PnHHXAWHfJTR5TXL+/hJv+FoPQilOOGc+blx0mY8lS8PXzw==";
+        };
+        _g201f9kL = {
+            "id" = "g201f9kL";
+            "file" = "xercamusic-neoforge-1.21.1-2.0.0.jar";
+            "hash" = "sha512-GBqepOqecQEGLP6yLJnYw31pesps5xzeRi/z44bLL//DIP6SBpw+em2OWcEGBaW8qUMm3kZfIcOSxUPreGv+4w==";
+        };
+        _UqF9zQkv = {
+            "id" = "UqF9zQkv";
+            "file" = "xercamusic-1.21.11-2.0.0.jar";
+            "hash" = "sha512-aDgZ7Rstyoo5gdHKbaZcRBvoMEbPWJShvatw6KqbF3LuMjMkfzQKUFy3+OGGJSKpo+2cioWIyGKQh2HBz9MaIQ==";
+        };
+        _S9j3lxBg = {
+            "id" = "S9j3lxBg";
+            "file" = "xercamusic-26.1.2-2.0.0.jar";
+            "hash" = "sha512-imd+WtjZ5qIdfteXbv6VWMdwxTNBPhejNkkyciAJ3sesfMcbCH2P4nzd2M7qrPU6dITnnecl1u62Id4plbo/AQ==";
+        };
+        _BrSSPx4J = {
+            "id" = "BrSSPx4J";
+            "file" = "xercamusic-26.2-2.0.0.jar";
+            "hash" = "sha512-6dhbk139wZSky6eroRqHMD/WtMfc40w2htAy686bmN4tfds25PMKwnZoznpcbdL5CfhFkS8NHhBotTuSh8lwbQ==";
+        };
+        _zs7PFGPH = {
+            "id" = "zs7PFGPH";
+            "file" = "xercamusic-neoforge-26.1.2-1.0.2.jar";
+            "hash" = "sha512-ntvHSFNq9l1PeWAj73ILOUH98V6+a5REVMTJ5yxPFilDYpdxUpTE7JaXQwN/+V+TbTvvlMrqxqM2VVDC1+YPFw==";
+        };
+        _XEsDBsOH = {
+            "id" = "XEsDBsOH";
+            "file" = "xercamusic-26.3-1.0.0.jar";
+            "hash" = "sha512-MIhFzWmxMOJJ0Nyd+3PYoR+ssjh/p3ZIbXvVjgUJZez2qugiiLokvp+mX1RcKauAFHus5Qe/+SAyGMrFbrCv7A==";
+        };
     in {
         "5xGpUT3o" = _5xGpUT3o;
         "VFv617TS" = _VFv617TS;
@@ -392,6 +427,13 @@ let
         "SuWiRk2o" = _SuWiRk2o;
         "M6dVu5fY" = _M6dVu5fY;
         "CFCpyDDr" = _CFCpyDDr;
+        "SrRUVLdF" = _SrRUVLdF;
+        "g201f9kL" = _g201f9kL;
+        "UqF9zQkv" = _UqF9zQkv;
+        "S9j3lxBg" = _S9j3lxBg;
+        "BrSSPx4J" = _BrSSPx4J;
+        "zs7PFGPH" = _zs7PFGPH;
+        "XEsDBsOH" = _XEsDBsOH;
         "forge-1.13.2" = _5xGpUT3o;
         "forge-1.14.4" = _VFv617TS;
         "forge-1.15.2" = _c62RBvbc;
@@ -411,17 +453,18 @@ let
         "fabric-1.20.2" = _3FD823dJ;
         "fabric-1.20.4" = _2gQ4nWoy;
         "fabric-1.20.6" = _gRLZIvVr;
-        "fabric-1.21.1" = _AcXWlnZS;
+        "fabric-1.21.1" = _SrRUVLdF;
         "fabric-1.21.3" = _9FhNW2N4;
         "fabric-1.21.4" = _dnnJYuFr;
         "fabric-1.21.5" = _Uux9y67K;
         "fabric-1.21.8" = _DHWMCMRu;
         "fabric-1.21.10" = _ygvVy3s9;
-        "fabric-1.21.11" = _pQtBjjWt;
-        "fabric-26.1.2" = _7Fp6BKvx;
-        "fabric-26.2" = _BkoFgdth;
-        "neoforge-26.1.2" = _qOU0pref;
-        "neoforge-1.21.1" = _SuWiRk2o;
+        "fabric-1.21.11" = _UqF9zQkv;
+        "fabric-26.1.2" = _S9j3lxBg;
+        "fabric-26.2" = _BrSSPx4J;
+        "fabric-26.3" = _XEsDBsOH;
+        "neoforge-26.1.2" = _zs7PFGPH;
+        "neoforge-1.21.1" = _g201f9kL;
         "pkg-1.13.2-1.3" = _5xGpUT3o;
         "pkg-1.14.4-1.4" = _VFv617TS;
         "pkg-1.15.2-3.0" = _c62RBvbc;
@@ -476,7 +519,13 @@ let
         "pkg-26.1.2-1.0.1" = _qOU0pref;
         "pkg-26.2-1.0.1" = _BkoFgdth;
         "pkg-1.20.1-1.2.0" = _CFCpyDDr;
-        "default" = _CFCpyDDr;
+        "pkg-1.21.1-2.0.0" = _g201f9kL;
+        "pkg-1.21.11-2.0.0" = _UqF9zQkv;
+        "pkg-26.1.2-2.0.0" = _S9j3lxBg;
+        "pkg-26.2-2.0.0" = _BrSSPx4J;
+        "pkg-26.1.2-1.0.2" = _zs7PFGPH;
+        "pkg-26.3-1.0.0" = _XEsDBsOH;
+        "default" = _XEsDBsOH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "music-maker-mod";

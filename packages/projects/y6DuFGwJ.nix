@@ -771,6 +771,16 @@ let
             "file" = "skyblocker-6.12.0-beta.1+26.3.jar";
             "hash" = "sha512-Nk2gv3Kep5KYChK6RtRDdoZdpkxHXZKG3tor82EWrKlnr0clk2yd74q7d2maQ2Fj9E74oB9RTNl4UpawpqfmOQ==";
         };
+        _IIt5Crse = {
+            "id" = "IIt5Crse";
+            "file" = "skyblocker-6.12.0-beta.2+26.2.jar";
+            "hash" = "sha512-daF2fSNKBiCtoQRWnHx0wevMlQuvtJupQP2QujMsqxzAoaZID0coK5+SDyHP2vL541M/MhRQrPwEVUUBcOsHxg==";
+        };
+        _2reTatCU = {
+            "id" = "2reTatCU";
+            "file" = "skyblocker-6.12.0-beta.2+26.3.jar";
+            "hash" = "sha512-YQoSfjK817AsGonQL+aGt4AbxN3JwA9kto40oDqiRo3/f/+32dWR71hRDCmL+Z6xYkLK9RPicsWcWAT87bVJkQ==";
+        };
     in {
         "hwgIu5hN" = _hwgIu5hN;
         "G900jWmS" = _G900jWmS;
@@ -926,6 +936,8 @@ let
         "Xjl0gQEB" = _Xjl0gQEB;
         "peWo4EmW" = _peWo4EmW;
         "omC5JaVp" = _omC5JaVp;
+        "IIt5Crse" = _IIt5Crse;
+        "2reTatCU" = _2reTatCU;
         "fabric-1.17.1" = _Tve0PR7d;
         "fabric-1.18" = _igdQFr0I;
         "fabric-1.18.1" = _igdQFr0I;
@@ -956,8 +968,8 @@ let
         "fabric-26.1" = _oJBCoaXX;
         "fabric-26.1.1" = _oJBCoaXX;
         "fabric-26.1.2" = _oJBCoaXX;
-        "fabric-26.2" = _peWo4EmW;
-        "fabric-26.3" = _omC5JaVp;
+        "fabric-26.2" = _IIt5Crse;
+        "fabric-26.3" = _2reTatCU;
         "pkg-v1.0.6" = _hwgIu5hN;
         "pkg-v1.0.7" = _G900jWmS;
         "pkg-v1.0.7.1" = _HrE9UvbD;
@@ -1112,7 +1124,9 @@ let
         "pkg-v6.11.0+26.2" = _Xjl0gQEB;
         "pkg-v6.12.0-beta.1+26.2" = _peWo4EmW;
         "pkg-v6.12.0-beta.1+26.3" = _omC5JaVp;
-        "default" = _omC5JaVp;
+        "pkg-v6.12.0-beta.2+26.2" = _IIt5Crse;
+        "pkg-v6.12.0-beta.2+26.3" = _2reTatCU;
+        "default" = _2reTatCU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblocker-liap";

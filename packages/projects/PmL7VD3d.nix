@@ -81,6 +81,11 @@ let
             "file" = "ashes-0.5.8-1.20.1.jar";
             "hash" = "sha512-MDTRlX3G46+GgyuEEkvHqI+hPif8DdgfOrWE7+VxMl8D9BL9NWHyRco8KLOWDckJLHBfPk6utTXw0TTs2eWhmg==";
         };
+        _5qr5cite = {
+            "id" = "5qr5cite";
+            "file" = "ashes-0.5.8fix-1.20.1.jar";
+            "hash" = "sha512-SkmCZYY7PiBS5734yRDYgZZKDGftM9mqin+xs/qiSrMWk9aBnfyVCJxYx9Qs3RbJN26EuEoxIp02WX4sMC1Phg==";
+        };
     in {
         "9iHNM1Ty" = _9iHNM1Ty;
         "KCClMn0U" = _KCClMn0U;
@@ -98,7 +103,8 @@ let
         "g1gz3n3S" = _g1gz3n3S;
         "RBfqrAa1" = _RBfqrAa1;
         "M2oqCJFY" = _M2oqCJFY;
-        "forge-1.20.1" = _M2oqCJFY;
+        "5qr5cite" = _5qr5cite;
+        "forge-1.20.1" = _5qr5cite;
         "pkg-0.1.1-1.20.1" = _9iHNM1Ty;
         "pkg-0.1.2-1.20.1" = _KCClMn0U;
         "pkg-0.1.3-1.20.1" = _3O6RVIeW;
@@ -115,7 +121,8 @@ let
         "pkg-0.5.7-1.20.1" = _g1gz3n3S;
         "pkg-0.5.7fix-1.20.1" = _RBfqrAa1;
         "pkg-0.5.8-1.20.1" = _M2oqCJFY;
-        "default" = _M2oqCJFY;
+        "pkg-0.5.8fix-1.20.1" = _5qr5cite;
+        "default" = _5qr5cite;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coylocker123-ashes-mod";

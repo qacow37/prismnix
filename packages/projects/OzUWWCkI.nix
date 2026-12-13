@@ -21,11 +21,17 @@ let
             "file" = "ASTERA 3D AXES 6.1.zip";
             "hash" = "sha512-MDE1YOENYG45rvoqEWexwDiT8yv5cXmT14510Y7P4qA5WQRsM3euuNaKlVM96bIkFXPyzGUd7ylSgKwdFMyXNw==";
         };
+        _7Sqo8DAi = {
+            "id" = "7Sqo8DAi";
+            "file" = "ASTERA 3D AXES 6.2.zip";
+            "hash" = "sha512-nbyIp2XOlmH5/80V3ghmbP3Ve08omBh/f8+P0DCWyQL3un/0VEAgt3nvD9J8KvLMO3pvW9X057x4N/mX+IJxZg==";
+        };
     in {
         "qTJZKcmD" = _qTJZKcmD;
         "awenjRdJ" = _awenjRdJ;
         "OQz0sZ3I" = _OQz0sZ3I;
         "ENY1VYfT" = _ENY1VYfT;
+        "7Sqo8DAi" = _7Sqo8DAi;
         "minecraft-1.21" = _awenjRdJ;
         "minecraft-1.21.1" = _awenjRdJ;
         "minecraft-1.21.2" = _awenjRdJ;
@@ -35,18 +41,20 @@ let
         "minecraft-1.21.6" = _awenjRdJ;
         "minecraft-1.21.7" = _awenjRdJ;
         "minecraft-1.21.8" = _awenjRdJ;
-        "minecraft-1.21.9" = _ENY1VYfT;
-        "minecraft-1.21.10" = _ENY1VYfT;
-        "minecraft-1.21.11" = _ENY1VYfT;
-        "minecraft-26.1" = _ENY1VYfT;
-        "minecraft-26.1.1" = _ENY1VYfT;
-        "minecraft-26.1.2" = _ENY1VYfT;
-        "minecraft-26.2" = _ENY1VYfT;
-        "minecraft-26.3" = _ENY1VYfT;
+        "minecraft-1.21.9" = _7Sqo8DAi;
+        "minecraft-1.21.10" = _7Sqo8DAi;
+        "minecraft-1.21.11" = _7Sqo8DAi;
+        "minecraft-26.1" = _7Sqo8DAi;
+        "minecraft-26.1.1" = _7Sqo8DAi;
+        "minecraft-26.1.2" = _7Sqo8DAi;
+        "minecraft-26.2" = _7Sqo8DAi;
+        "minecraft-26.3" = _7Sqo8DAi;
+        "minecraft-26.4" = _7Sqo8DAi;
         "pkg-0.1" = _qTJZKcmD;
         "pkg-0.2" = _awenjRdJ;
         "pkg-6.1" = _ENY1VYfT;
-        "default" = _ENY1VYfT;
+        "pkg-6.2" = _7Sqo8DAi;
+        "default" = _7Sqo8DAi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "astera-3d-axes";

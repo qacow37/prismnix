@@ -581,6 +581,16 @@ let
             "file" = "streamotes-NEOFORGE-1.2.16+26.3.jar";
             "hash" = "sha512-jfSdlXK1Xg/Swl3ky4DhJ2Jr89oI803164fgVo0KmE09DxdYSmKIUjVZOXPSw+Dl6hTWcMoHrdFNf2iWjOI1DQ==";
         };
+        _QbQrOyyt = {
+            "id" = "QbQrOyyt";
+            "file" = "streamotes-NEOFORGE-1.2.16+26.4.jar";
+            "hash" = "sha512-GUnZpEmWHumdU49O0K3pbbzk2tgDBXLwKvvLOXMmWF1kjU8EKWorwbV5ZAEQjESSSlKlac//WwHU7Cvd3ZOgIQ==";
+        };
+        _bxrTReFR = {
+            "id" = "bxrTReFR";
+            "file" = "streamotes-FABRIC-1.2.16+26.4.jar";
+            "hash" = "sha512-xXSk+vcHLv43yF/I2kitvGm4PpGFsFgu24JKVmZTN3Qp6kPJ0oQN1m5IVu6nxEA/seciiu30UO/Q5qeQ38RQog==";
+        };
     in {
         "nYi7lmfo" = _nYi7lmfo;
         "8YNnQbXU" = _8YNnQbXU;
@@ -698,6 +708,8 @@ let
         "iPbL3l0a" = _iPbL3l0a;
         "dpqTOihw" = _dpqTOihw;
         "yvuHzQCY" = _yvuHzQCY;
+        "QbQrOyyt" = _QbQrOyyt;
+        "bxrTReFR" = _bxrTReFR;
         "quilt-1.20.1" = _ucsLa1LE;
         "quilt-1.20" = _4lzcpx07;
         "quilt-1.20.2" = _ucsLa1LE;
@@ -723,6 +735,7 @@ let
         "quilt-26.1.2" = _LJRggEpu;
         "quilt-26.2" = _ccKOrxYu;
         "quilt-26.3" = _dpqTOihw;
+        "quilt-26.4" = _bxrTReFR;
         "fabric-1.20" = _4lzcpx07;
         "fabric-1.20.1" = _ucsLa1LE;
         "fabric-1.20.2" = _ucsLa1LE;
@@ -748,6 +761,7 @@ let
         "fabric-26.1.2" = _LJRggEpu;
         "fabric-26.2" = _ccKOrxYu;
         "fabric-26.3" = _dpqTOihw;
+        "fabric-26.4" = _bxrTReFR;
         "paper-1.20" = _9rqnyshU;
         "paper-1.20.1" = _XVFr9V0C;
         "paper-1.20.2" = _XVFr9V0C;
@@ -838,6 +852,7 @@ let
         "neoforge-26.1.2" = _HnzxFanE;
         "neoforge-26.2" = _8WqxGBdC;
         "neoforge-26.3" = _yvuHzQCY;
+        "neoforge-26.4" = _QbQrOyyt;
         "pkg-0.9.3" = _nYi7lmfo;
         "pkg-0.9.4" = _8YNnQbXU;
         "pkg-0.9.5" = _7WpyWxkw;
@@ -940,7 +955,8 @@ let
         "pkg-1.2.15+26.2" = _8WqxGBdC;
         "pkg-1.2.16" = _iPbL3l0a;
         "pkg-1.2.16+26.3" = _yvuHzQCY;
-        "default" = _yvuHzQCY;
+        "pkg-1.2.16+26.4" = _bxrTReFR;
+        "default" = _bxrTReFR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "streamotes";

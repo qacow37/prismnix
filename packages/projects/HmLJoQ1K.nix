@@ -1496,6 +1496,56 @@ let
             "file" = "integratedterminals-26.1.2-neoforge-1.11.3-1125.jar";
             "hash" = "sha512-E1fxQS6Awornd9YsC4QVW5prkZmx8uoncsoB+MPY3lXuRSGXERHSLbheGs0OJcj296lXGn9+cyE6eOWy3WQcnA==";
         };
+        _DHavC044 = {
+            "id" = "DHavC044";
+            "file" = "integratedterminals-26.3-neoforge-1.7.0-1126.jar";
+            "hash" = "sha512-BN/fvfDRnLfeI8pIud8CRIi1HoxIXm5QKCPrSKhJYqPImBzt1PTxWYz4Ep7CzmbRqb5R2guxGBwjeA3+PYloag==";
+        };
+        _25ByBBxz = {
+            "id" = "25ByBBxz";
+            "file" = "integratedterminals-1.21.1-neoforge-1.11.3-1137.jar";
+            "hash" = "sha512-TnGHuLmfovEQ26wgAWz0OiP5BqsYP4aoQ7seLtsFe1Fb1HGtIi5YJZ545uF76F8tspWpyQkG27FruyNF+gur8A==";
+        };
+        _8245VkOw = {
+            "id" = "8245VkOw";
+            "file" = "integratedterminals-26.1.2-neoforge-1.11.3-1139.jar";
+            "hash" = "sha512-XRjtF9vpT5BXdOea4Bkddnd1g80GSxS+MTMQBcasppC0kADSnbfn9qWpIs57vWQJagt8uS2O7X7t0Hg77bq7qQ==";
+        };
+        _CHMmoxRV = {
+            "id" = "CHMmoxRV";
+            "file" = "integratedterminals-26.4-neoforge-1.7.0-1142.jar";
+            "hash" = "sha512-X/8JfvYbNOrscehd2kAimK4MbPmaQNUL+NhcSpl7XBkK+e5JDxnc9eTtQwIMWQaFc+ARUEkmXsvyLeKZgk1pBQ==";
+        };
+        _tGZiNbYR = {
+            "id" = "tGZiNbYR";
+            "file" = "integratedterminals-26.4-neoforge-1.7.0-1145.jar";
+            "hash" = "sha512-qjW5IuUW+7XZlO4MzVy1BY/JjNxZSueeeqFb+uon4HHK/fKUHTFZ7v/kJ1v5TvMmSEbwwrPkoJw1wT0Z8oTNlg==";
+        };
+        _96BgG3Zk = {
+            "id" = "96BgG3Zk";
+            "file" = "integratedterminals-26.4-neoforge-1.7.0-1148.jar";
+            "hash" = "sha512-i+mg0wO1aw+LVSqEdnnGfFMz7TTzQnZamQipyMlzgGpvSxDTrdIrdvJ8yh5wJIqeu5eNibYzyRQyny6EArqlaw==";
+        };
+        _APJSmC64 = {
+            "id" = "APJSmC64";
+            "file" = "integratedterminals-26.1.2-neoforge-1.11.4.jar";
+            "hash" = "sha512-Jp1a9h9UbYCBGQk64cQMSD1XsojQaqVdd47bNR7TYeUpBcM6WFt0zOASZZ5zyEnF9BDA6+Nay6T8VREkFEATGw==";
+        };
+        _RZ9uFln2 = {
+            "id" = "RZ9uFln2";
+            "file" = "integratedterminals-26.4-neoforge-1.7.0-1157.jar";
+            "hash" = "sha512-5pfflY7mGuLuJvJsJeU89QcrSrTPaz5eI99phB3m14xuw40QL67VHuyDKlcRe3IcG1ciMe9kkSRKyXY5icr4ZA==";
+        };
+        _DpMxb8s1 = {
+            "id" = "DpMxb8s1";
+            "file" = "integratedterminals-1.21.1-neoforge-1.11.4.jar";
+            "hash" = "sha512-Eq2JEqZ6fihrPc4Ez4uWY9nfh+KVWBaBdErMWUOREM/CXd9XO2oY1sg183OfuEViNgZL7OppoQAqyzzuztpjTA==";
+        };
+        _4GKLbbce = {
+            "id" = "4GKLbbce";
+            "file" = "integratedterminals-26.4-neoforge-1.7.0-1158.jar";
+            "hash" = "sha512-3F4h8U7uJHlTwc8TiLv8yJzWjYZN0zHA0r52P/stQbXLZr5ufjQmcPIBp4eeW1H1iuEC+uSsdeOCc+L9qed+lg==";
+        };
     in {
         "ZHFPHLDw" = _ZHFPHLDw;
         "I6s5UbRW" = _I6s5UbRW;
@@ -1796,6 +1846,16 @@ let
         "qCnSsTYY" = _qCnSsTYY;
         "11gNJtJk" = _11gNJtJk;
         "XuEQypZn" = _XuEQypZn;
+        "DHavC044" = _DHavC044;
+        "25ByBBxz" = _25ByBBxz;
+        "8245VkOw" = _8245VkOw;
+        "CHMmoxRV" = _CHMmoxRV;
+        "tGZiNbYR" = _tGZiNbYR;
+        "96BgG3Zk" = _96BgG3Zk;
+        "APJSmC64" = _APJSmC64;
+        "RZ9uFln2" = _RZ9uFln2;
+        "DpMxb8s1" = _DpMxb8s1;
+        "4GKLbbce" = _4GKLbbce;
         "forge-1.18.2" = _IBQpAttK;
         "forge-1.19" = _rD380a2t;
         "forge-1.19.2" = _OucDz2J3;
@@ -1804,15 +1864,16 @@ let
         "forge-1.20.1" = _HDH6bDFB;
         "neoforge-1.20.4" = _ppaulrbH;
         "neoforge-1.21" = _sqLb5rKE;
-        "neoforge-1.21.1" = _11gNJtJk;
+        "neoforge-1.21.1" = _DpMxb8s1;
         "neoforge-1.21.4" = _fMBXXVYB;
         "neoforge-1.21.8" = _quIemGpB;
         "neoforge-1.21.10" = _QtDqGHti;
         "neoforge-1.21.11" = _ML5OjYR9;
         "neoforge-26.1.1" = _ZoyBVSWG;
-        "neoforge-26.1.2" = _XuEQypZn;
+        "neoforge-26.1.2" = _APJSmC64;
         "neoforge-26.2" = _3wrJGXcp;
-        "neoforge-26.3" = _qCnSsTYY;
+        "neoforge-26.3" = _DHavC044;
+        "neoforge-26.4" = _4GKLbbce;
         "pkg-1.2.16" = _ZHFPHLDw;
         "pkg-1.3.0" = _I6s5UbRW;
         "pkg-1.19-1.3.0" = _hbjN2ulZ;
@@ -2112,7 +2173,17 @@ let
         "pkg-26.3-1.7.0-1124" = _qCnSsTYY;
         "pkg-1.21.1-1.11.3" = _11gNJtJk;
         "pkg-26.1.2-1.11.3-1125" = _XuEQypZn;
-        "default" = _XuEQypZn;
+        "pkg-26.3-1.7.0-1126" = _DHavC044;
+        "pkg-1.21.1-1.11.3-1137" = _25ByBBxz;
+        "pkg-26.1.2-1.11.3-1139" = _8245VkOw;
+        "pkg-26.4-1.7.0-1142" = _CHMmoxRV;
+        "pkg-26.4-1.7.0-1145" = _tGZiNbYR;
+        "pkg-26.4-1.7.0-1148" = _96BgG3Zk;
+        "pkg-26.1.2-1.11.4" = _APJSmC64;
+        "pkg-26.4-1.7.0-1157" = _RZ9uFln2;
+        "pkg-1.21.1-1.11.4" = _DpMxb8s1;
+        "pkg-26.4-1.7.0-1158" = _4GKLbbce;
+        "default" = _4GKLbbce;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-terminals";

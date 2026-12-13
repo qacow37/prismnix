@@ -71,6 +71,16 @@ let
             "file" = "(FABRIC) Simpletpa 26.3.jar";
             "hash" = "sha512-eiEPoflzvlZeCLQHQrRXnYTrE/u4XOongmWvu/kWH5hQebzorFpmAYdcLDMmCIE9QVTi7fqmVpMfCfde5wJ7kQ==";
         };
+        _6fQ80DUS = {
+            "id" = "6fQ80DUS";
+            "file" = "(FABRIC) Simpletpa 26.4.jar";
+            "hash" = "sha512-7LLh2cf+4UhhaNjTyu6zJOPhPyUNC2aWfF2BvZ4J3rOQgQJwPPDZZANl9XT/hi/S6riFBxxgI6gJZEFLJU3Y4A==";
+        };
+        _VSCcphnk = {
+            "id" = "VSCcphnk";
+            "file" = "(FORGE) Simpletpa 26.4.jar";
+            "hash" = "sha512-bWHMklhQjiIR960ai475mdc640GeJ2M2m81zRmqMZKKW0Ld35tB0iIDHc0PXS3izcXHvJWcNAxUoQ4aIU8ELuA==";
+        };
     in {
         "LMY13UiL" = _LMY13UiL;
         "B7Mf5VFt" = _B7Mf5VFt;
@@ -86,25 +96,30 @@ let
         "4IKQIBA7" = _4IKQIBA7;
         "eZgvW2iJ" = _eZgvW2iJ;
         "ba9VwJp2" = _ba9VwJp2;
+        "6fQ80DUS" = _6fQ80DUS;
+        "VSCcphnk" = _VSCcphnk;
         "forge-1.21.11" = _LMY13UiL;
         "forge-26.1" = _pkIlSpse;
         "forge-26.1.1" = _Yukub2Up;
         "forge-26.1.2" = _8zDhQllv;
         "forge-26.2" = _4IKQIBA7;
         "forge-26.3" = _eZgvW2iJ;
+        "forge-26.4" = _VSCcphnk;
         "fabric-1.21.11" = _B7Mf5VFt;
         "fabric-26.1" = _Nrw1NHf4;
         "fabric-26.1.1" = _s3HdMaf0;
         "fabric-26.1.2" = _gFzi2qXt;
         "fabric-26.2" = _3ZSUb5uD;
         "fabric-26.3" = _ba9VwJp2;
+        "fabric-26.4" = _6fQ80DUS;
         "pkg-1.21.11" = _B7Mf5VFt;
         "pkg-26.1" = _Nrw1NHf4;
         "pkg-26.1.1" = _Yukub2Up;
         "pkg-26.1.2" = _gFzi2qXt;
         "pkg-26.2" = _4IKQIBA7;
         "pkg-26.3" = _ba9VwJp2;
-        "default" = _ba9VwJp2;
+        "pkg-26.4" = _VSCcphnk;
+        "default" = _VSCcphnk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simpletpa+";

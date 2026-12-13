@@ -176,6 +176,26 @@ let
             "file" = "GhastCow-neoforge-26.1.2-8.0.1.jar";
             "hash" = "sha512-0XrVPwRBSFGYFSJ9dk3zf2/l0yaTZ0q2rb7gpKn/J8/9aoGwGqS1xGO5qS0IQAL+Ia2ntaNOno98qiZrjTSFdw==";
         };
+        _bGvfkIWM = {
+            "id" = "bGvfkIWM";
+            "file" = "GhastCow-fabric-26.3-9.0.0.jar";
+            "hash" = "sha512-j2myJi51bBtv0qiCUxGZvCtcstBRau4il/BWFDhdJa9f8n3ExKK0HH7bvFc/33Ti28f/gnUP4WWMhReZAHZS6g==";
+        };
+        _nJ5zlBmk = {
+            "id" = "nJ5zlBmk";
+            "file" = "GhastCow-neoforge-26.3-9.0.0.jar";
+            "hash" = "sha512-wOb+T5ufazQU0dPov+f+misTcVRiS0gV1tmKKlhulp3DA2x/LRfBkXvQ1AExK+QpD1ze92EpQezOrBKg7OBKhw==";
+        };
+        _F4nm8k6u = {
+            "id" = "F4nm8k6u";
+            "file" = "GhastCow-fabric-26.4-10.0.0.jar";
+            "hash" = "sha512-Na0yYK3SBGFCw6sEWFcx0Lhd0WVOFaPQqXpVq4yBoqmNfx0oXwKH0wjnqB5NvCSsyLHp29boJd4orYii0ij2WA==";
+        };
+        _mG5Nr3bv = {
+            "id" = "mG5Nr3bv";
+            "file" = "GhastCow-neoforge-26.4-10.0.0.jar";
+            "hash" = "sha512-m31xDZf7QE/yHmIebVCOdbIPtI5ZJyVXNhZpq21fPW+GBHR+fFcxEhPGI3ge+iPWJVQ3wVF38tBbNjkX3zJ4Uw==";
+        };
     in {
         "zBgCdTzT" = _zBgCdTzT;
         "4VeYqmUG" = _4VeYqmUG;
@@ -212,6 +232,10 @@ let
         "BEtXkyuu" = _BEtXkyuu;
         "gO84ijeT" = _gO84ijeT;
         "tmc9mJBG" = _tmc9mJBG;
+        "bGvfkIWM" = _bGvfkIWM;
+        "nJ5zlBmk" = _nJ5zlBmk;
+        "F4nm8k6u" = _F4nm8k6u;
+        "mG5Nr3bv" = _mG5Nr3bv;
         "forge-1.18" = _zBgCdTzT;
         "forge-1.18.1" = _zBgCdTzT;
         "forge-1.18.2" = _zBgCdTzT;
@@ -244,6 +268,8 @@ let
         "fabric-1.21.11" = _M0MJoMJi;
         "fabric-26.1" = _BEtXkyuu;
         "fabric-26.1.2" = _gO84ijeT;
+        "fabric-26.3" = _bGvfkIWM;
+        "fabric-26.4" = _F4nm8k6u;
         "neoforge-1.21.1" = _5kOytskj;
         "neoforge-1.21.4" = _nya8KbiJ;
         "neoforge-1.21.5" = _NBo5ZwuG;
@@ -251,6 +277,8 @@ let
         "neoforge-1.21.11" = _UW10eUwU;
         "neoforge-26.1" = _1hNxWTJp;
         "neoforge-26.1.2" = _tmc9mJBG;
+        "neoforge-26.3" = _nJ5zlBmk;
+        "neoforge-26.4" = _mG5Nr3bv;
         "pkg-1.0.2.3" = _zBgCdTzT;
         "pkg-1.0.2.2" = _4VeYqmUG;
         "pkg-1.0.2.1" = _bg6A6Fxq;
@@ -270,7 +298,9 @@ let
         "pkg-7.3.0" = _M0MJoMJi;
         "pkg-8.0.0" = _BEtXkyuu;
         "pkg-8.0.1" = _tmc9mJBG;
-        "default" = _tmc9mJBG;
+        "pkg-9.0.0" = _nJ5zlBmk;
+        "pkg-10.0.0" = _mG5Nr3bv;
+        "default" = _mG5Nr3bv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-ghast-cow";

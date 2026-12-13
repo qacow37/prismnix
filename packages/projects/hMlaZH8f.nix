@@ -5866,6 +5866,11 @@ let
             "file" = "sophisticatedstorage-1.20.1-1.5.29.2277.jar";
             "hash" = "sha512-9hV6ZKNk9EZh4ITxyUpDe0HbshpqEpN42UJG7hAGKDMlbNSPI2ZXgO+9Uh7aTNFoEAfKHUvtlvGsGAnsXwdMNw==";
         };
+        _lLMzujOC = {
+            "id" = "lLMzujOC";
+            "file" = "sophisticatedstorage-1.21.1-1.6.28.2278.jar";
+            "hash" = "sha512-KuHxOvgM5YBdYp3SGqV2Vj33qLmdS63ayrjTGsRSK70XuX5OxhsOgGqB/5w2wgGXTMddfdVA4SHBg/Am/RAGDQ==";
+        };
     in {
         "DPn8eRTh" = _DPn8eRTh;
         "RXe8DxOX" = _RXe8DxOX;
@@ -7040,8 +7045,9 @@ let
         "TJ9zZeeW" = _TJ9zZeeW;
         "Yhv4E2nI" = _Yhv4E2nI;
         "i41v0lcg" = _i41v0lcg;
+        "lLMzujOC" = _lLMzujOC;
         "neoforge-1.21" = _E1mq466c;
-        "neoforge-1.21.1" = _FX2sZ99G;
+        "neoforge-1.21.1" = _lLMzujOC;
         "neoforge-1.20.1" = _i41v0lcg;
         "neoforge-1.21.4" = _L7NhuTP0;
         "neoforge-1.21.5" = _tAgTEfUZ;
@@ -8228,7 +8234,8 @@ let
         "pkg-26.1.2-1.5.139.2275" = _TJ9zZeeW;
         "pkg-26.2-1.5.139.2276" = _Yhv4E2nI;
         "pkg-1.20.1-1.5.29.2277" = _i41v0lcg;
-        "default" = _i41v0lcg;
+        "pkg-1.21.1-1.6.28.2278" = _lLMzujOC;
+        "default" = _lLMzujOC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-storage";

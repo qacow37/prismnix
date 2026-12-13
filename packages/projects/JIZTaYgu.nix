@@ -186,6 +186,11 @@ let
             "file" = "MultiBuilderTool-1.20.1-1.0.34.jar";
             "hash" = "sha512-B9N1SQQAJKXc89lcR8VToNPAZ9r9hIePoUJVAE1pAUeWHPjak2mRlUDhQ/gEPEjoULT0hE5h5Swu4SAaADidpA==";
         };
+        _ORHoCLE4 = {
+            "id" = "ORHoCLE4";
+            "file" = "MultiBuilderTool-1.21.1-1.1.33.jar";
+            "hash" = "sha512-7I7JKISDuNeOtpBiq424idyUVu0TEC2bJDU6/pyOyTFaOLiDcGxoL831qwVUhIvkUiHaVTCIjjFd8xNEp7gKPQ==";
+        };
     in {
         "jDD3sBQT" = _jDD3sBQT;
         "i89PKbLr" = _i89PKbLr;
@@ -224,10 +229,11 @@ let
         "AScDU7kG" = _AScDU7kG;
         "cWNHPJnj" = _cWNHPJnj;
         "b2jJQEL7" = _b2jJQEL7;
+        "ORHoCLE4" = _ORHoCLE4;
         "forge-1.12.2" = _i89PKbLr;
         "forge-1.20.1" = _b2jJQEL7;
         "neoforge-1.20.1" = _n9hTzuzv;
-        "neoforge-1.21.1" = _5vF7os8a;
+        "neoforge-1.21.1" = _ORHoCLE4;
         "neoforge-1.21" = _IoN0WykF;
         "neoforge-26.1.2" = _Pn6UOSw2;
         "pkg-1.0.0" = _jDD3sBQT;
@@ -266,7 +272,8 @@ let
         "pkg-1.0.32" = _AScDU7kG;
         "pkg-1.0.33" = _cWNHPJnj;
         "pkg-1.0.34" = _b2jJQEL7;
-        "default" = _b2jJQEL7;
+        "pkg-1.1.33" = _ORHoCLE4;
+        "default" = _ORHoCLE4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "multi-builder-tool";

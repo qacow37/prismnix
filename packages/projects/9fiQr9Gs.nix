@@ -206,6 +206,16 @@ let
             "file" = "EverlastingWinter-1.2.0-NeoForge-mc26.3.jar";
             "hash" = "sha512-QbTPVcttjj5jWgjZ56DoWRJS4UyiaUFN+Sfv0M8EZiUD6Pz4+fD3RVRnTFi9U/iymzfaKsjJdSTtOeGkAXJbXw==";
         };
+        _2BYfuqcg = {
+            "id" = "2BYfuqcg";
+            "file" = "EverlastingWinter-1.2.0-Fabric-mc26.4.jar";
+            "hash" = "sha512-ew/1rgy8dbQ8JMmxU9VkaHPPJ9TBon4iU1QnbQzbLbFprg3IqDALndMuEpU/umpkvbcqUeBmg3IsquTVTHmP0Q==";
+        };
+        _jad8EqX9 = {
+            "id" = "jad8EqX9";
+            "file" = "EverlastingWinter-1.2.0-NeoForge-mc26.4.jar";
+            "hash" = "sha512-e/VWd/VuqXEVq3IcOwOtCftxgR/8eASobjvMth3CoVReHF7DKWrtYYw6se+nebhU2b9maCeYGA4n/1vq8Vc/uw==";
+        };
     in {
         "gzn79hjx" = _gzn79hjx;
         "TEEnZXFH" = _TEEnZXFH;
@@ -248,6 +258,8 @@ let
         "RP6IROeB" = _RP6IROeB;
         "vrxpPN9c" = _vrxpPN9c;
         "90Zq5tHv" = _90Zq5tHv;
+        "2BYfuqcg" = _2BYfuqcg;
+        "jad8EqX9" = _jad8EqX9;
         "fabric-1.20" = _zzcYMLAo;
         "fabric-1.20.1" = _vrxpPN9c;
         "fabric-1.21.1" = _BJ3dqMg6;
@@ -257,6 +269,7 @@ let
         "fabric-26.1.2" = _vSVPpscu;
         "fabric-26.1.1" = _vSVPpscu;
         "fabric-26.1" = _vSVPpscu;
+        "fabric-26.4" = _2BYfuqcg;
         "forge-1.20.1" = _CgRWrbPz;
         "forge-1.19.2" = _rsYPf5N4;
         "neoforge-1.21" = _3IK1Aqvz;
@@ -266,6 +279,7 @@ let
         "neoforge-26.1.1" = _Ydba4K5L;
         "neoforge-26.1" = _Ydba4K5L;
         "neoforge-26.3" = _90Zq5tHv;
+        "neoforge-26.4" = _jad8EqX9;
         "pkg-0.9.0-Fabric-mc1.20.1" = _gzn79hjx;
         "pkg-1.0.0-Fabric-mc1.20.1" = _TEEnZXFH;
         "pkg-1.0.1-Fabric-mc1.20.1" = _zzcYMLAo;
@@ -307,7 +321,9 @@ let
         "pkg-1.2.0-Fabric-mc1.21.11" = _RP6IROeB;
         "pkg-1.2.0-Fabric-mc1.20.1" = _vrxpPN9c;
         "pkg-1.2.0-NeoForge-mc26.3" = _90Zq5tHv;
-        "default" = _90Zq5tHv;
+        "pkg-1.2.0-Fabric-mc26.4" = _2BYfuqcg;
+        "pkg-1.2.0-NeoForge-mc26.4" = _jad8EqX9;
+        "default" = _jad8EqX9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "everlasting-winter";

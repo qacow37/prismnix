@@ -51,6 +51,11 @@ let
             "file" = "arcaneadditions-1.20.1-forge-1.10.0.jar";
             "hash" = "sha512-psVPCm8iCCzfsYwcSNrBL+hIfwYgSxDGquW8GeEEkkSpohHrAWIC2lCKycIJMcviAdWFBoFXQUDgPECIbmuAFQ==";
         };
+        _AhMYIM2O = {
+            "id" = "AhMYIM2O";
+            "file" = "arcaneadditions-1.20.1-forge-1.11.0-alpha-1.jar";
+            "hash" = "sha512-T/LdA2NrhisKGMd9k5XVkQ37NRiIe+j97mSGrAZJITbyCb9Gz7U8Z2ix5zt6JDKZRtI0iZZn51KxlLkgq4+QWQ==";
+        };
     in {
         "X04mhGnU" = _X04mhGnU;
         "rZIbUAYp" = _rZIbUAYp;
@@ -62,9 +67,10 @@ let
         "TiK5iFR4" = _TiK5iFR4;
         "1Hec5j75" = _1Hec5j75;
         "bTsIvK5a" = _bTsIvK5a;
+        "AhMYIM2O" = _AhMYIM2O;
         "forge-1.18.2" = _X04mhGnU;
-        "forge-1.20.1" = _bTsIvK5a;
-        "neoforge-1.20.1" = _bTsIvK5a;
+        "forge-1.20.1" = _AhMYIM2O;
+        "neoforge-1.20.1" = _AhMYIM2O;
         "pkg-1.6.0" = _X04mhGnU;
         "pkg-1.8.1" = _rZIbUAYp;
         "pkg-1.9.0" = _PVxqN4I9;
@@ -75,7 +81,8 @@ let
         "pkg-1.9.5" = _TiK5iFR4;
         "pkg-1.9.6" = _1Hec5j75;
         "pkg-forge-1.10.0" = _bTsIvK5a;
-        "default" = _bTsIvK5a;
+        "pkg-1.11.0-alpha-1" = _AhMYIM2O;
+        "default" = _AhMYIM2O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arcaneadditions";

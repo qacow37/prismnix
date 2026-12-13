@@ -91,6 +91,11 @@ let
             "file" = "combat-control-1.14.0+26.3.jar";
             "hash" = "sha512-ho1rzBBiXfweN+NI9mGd5f/u0aJC5OD44tIbr23F7nfFWeIH/rC4+GfJGZCaNF1+oM1t0XG1UyxIQTSEZ9waeg==";
         };
+        _cIOh9YPb = {
+            "id" = "cIOh9YPb";
+            "file" = "combat-control-1.14.0+26.4.jar";
+            "hash" = "sha512-3lgBkGBgzgwGyFyZYQ2bfGm4wpV4BJFsCHiPF/AgxtFKgKr98Sk0u4HJmAHDCBRw48cOCXKQ0u93l+vMT6qfVw==";
+        };
     in {
         "riWbkUzx" = _riWbkUzx;
         "JP1qksHo" = _JP1qksHo;
@@ -110,6 +115,7 @@ let
         "CW7iG159" = _CW7iG159;
         "2A6ZAwa3" = _2A6ZAwa3;
         "AmZf4AcI" = _AmZf4AcI;
+        "cIOh9YPb" = _cIOh9YPb;
         "fabric-1.21.4" = _JP1qksHo;
         "fabric-1.21.5" = _8Xattd3J;
         "fabric-1.21.6" = _3w5CaIp6;
@@ -123,6 +129,7 @@ let
         "fabric-26.1.2" = _i90pKLX6;
         "fabric-26.2" = _2A6ZAwa3;
         "fabric-26.3" = _AmZf4AcI;
+        "fabric-26.4" = _cIOh9YPb;
         "pkg-1.8.0+1.21.4" = _riWbkUzx;
         "pkg-1.9.0+1.21.4" = _JP1qksHo;
         "pkg-1.9.0+1.21.5" = _zx1EZv2F;
@@ -141,7 +148,8 @@ let
         "pkg-1.13.0+26.2" = _CW7iG159;
         "pkg-1.14.0+26.2" = _2A6ZAwa3;
         "pkg-1.14.0+26.3" = _AmZf4AcI;
-        "default" = _AmZf4AcI;
+        "pkg-1.14.0+26.4" = _cIOh9YPb;
+        "default" = _cIOh9YPb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "combat-control";

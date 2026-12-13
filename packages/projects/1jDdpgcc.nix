@@ -1861,6 +1861,11 @@ let
             "file" = "CarbonConfig-Neoforge-26.4-2.0.3.1.jar";
             "hash" = "sha512-QzEDu+V0f3d56udHkDM9du1PRApkISxDMGMD8sicsydd10DMWqmWEyr+yPEX2rZJQg/kcEqwO+sVJcA783aSWw==";
         };
+        _NYmh9G7i = {
+            "id" = "NYmh9G7i";
+            "file" = "CarbonConfig-1.20-2.1.0.1.jar";
+            "hash" = "sha512-1sNsC/r+0uNRyB/P1G574daF7TtUX95gVkMpI6kfMHSVm8lbRyPVnZP+uIJzmPL+oHN1wEnwLgm0Rd18RVp2Cw==";
+        };
     in {
         "gKrMxqi0" = _gKrMxqi0;
         "YPYeenOE" = _YPYeenOE;
@@ -2234,6 +2239,7 @@ let
         "5Y4hShb4" = _5Y4hShb4;
         "RhCeouD9" = _RhCeouD9;
         "2SxkFA79" = _2SxkFA79;
+        "NYmh9G7i" = _NYmh9G7i;
         "forge-1.19.2" = _n3nykUha;
         "forge-1.18.2" = _3qndMqha;
         "forge-1.7.10" = _jHDiwI2a;
@@ -2245,8 +2251,8 @@ let
         "forge-1.15.2" = _gfwlSSiw;
         "forge-1.16.5" = _3bPcgBFt;
         "forge-1.20.2" = _BU1Xi1I3;
-        "forge-1.20" = _RhCeouD9;
-        "forge-1.20.1" = _RhCeouD9;
+        "forge-1.20" = _NYmh9G7i;
+        "forge-1.20.1" = _NYmh9G7i;
         "forge-1.19.3" = _xWVE636H;
         "forge-1.19.4" = _J1ZS6fIG;
         "forge-1.20.3" = _ReIlanyc;
@@ -2315,7 +2321,8 @@ let
         "pkg-2.0.3" = _jhW9eMa6;
         "pkg-2.1.0" = _RhCeouD9;
         "pkg-2.0.3.1" = _2SxkFA79;
-        "default" = _2SxkFA79;
+        "pkg-2.1.0.1" = _NYmh9G7i;
+        "default" = _NYmh9G7i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "carbon-config";

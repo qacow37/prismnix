@@ -211,6 +211,21 @@ let
             "file" = "integratednbt-26.1.2-neoforge-1.6.4-92.jar";
             "hash" = "sha512-rap8+6no5zUTa8UWUlcK1fHQF1qYSVNByyKUOSNxD/pg3hkfmxqXyPOAO48Ibp7NE2zpDxjV9PPnHBcoVllMFg==";
         };
+        _1y7EEX3b = {
+            "id" = "1y7EEX3b";
+            "file" = "integratednbt-26.3-neoforge-1.6.1-93.jar";
+            "hash" = "sha512-p8XyrwHk5Pz8hpX660Hfg+Ceg4SuZsNPgfistIz96UzfKhd/wyyuMYQUlUN+QSL6zmejC8KeM0riKQOiwp+tGQ==";
+        };
+        _PoObelVS = {
+            "id" = "PoObelVS";
+            "file" = "integratednbt-26.4-neoforge-1.6.1-100.jar";
+            "hash" = "sha512-mNOMO3dbPtGZ2AwQLMR8Q0KpGfZzBPxrBg51GpxMLo0Xw+eE31NkVCQyyOPuTLJkSNeU2rORC3/bVtfZncwBCA==";
+        };
+        _fal8DP3a = {
+            "id" = "fal8DP3a";
+            "file" = "integratednbt-26.4-neoforge-1.6.1-103.jar";
+            "hash" = "sha512-eNVYb11Kr8Tnf01YZvWl5y9QfQmcWHJpKCJ+OqSDLIFuDkjVXeHF4Z2hLjKeq/0wrh547dA+UamD6ak/veZMIw==";
+        };
     in {
         "aEOCG6Br" = _aEOCG6Br;
         "zcWO0RPz" = _zcWO0RPz;
@@ -254,12 +269,16 @@ let
         "dl65da4t" = _dl65da4t;
         "e95ezEFW" = _e95ezEFW;
         "GrA729Ek" = _GrA729Ek;
+        "1y7EEX3b" = _1y7EEX3b;
+        "PoObelVS" = _PoObelVS;
+        "fal8DP3a" = _fal8DP3a;
         "forge-1.19.2" = _DmYzaZcf;
         "forge-1.20.1" = _F4O12yOE;
         "neoforge-1.21.1" = _wVFIIVqK;
         "neoforge-26.1.2" = _GrA729Ek;
         "neoforge-26.2" = _KvQPhgMF;
-        "neoforge-26.3" = _e95ezEFW;
+        "neoforge-26.3" = _1y7EEX3b;
+        "neoforge-26.4" = _fal8DP3a;
         "pkg-1.19.2-1.6.1" = _aEOCG6Br;
         "pkg-1.20.1-1.6.1" = _zcWO0RPz;
         "pkg-1.21.1-1.6.1-22" = _VaFI5w1Z;
@@ -302,7 +321,10 @@ let
         "pkg-26.3-1.6.1-87" = _dl65da4t;
         "pkg-26.3-1.6.1-91" = _e95ezEFW;
         "pkg-26.1.2-1.6.4-92" = _GrA729Ek;
-        "default" = _GrA729Ek;
+        "pkg-26.3-1.6.1-93" = _1y7EEX3b;
+        "pkg-26.4-1.6.1-100" = _PoObelVS;
+        "pkg-26.4-1.6.1-103" = _fal8DP3a;
+        "default" = _fal8DP3a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-nbt";

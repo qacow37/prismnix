@@ -406,6 +406,66 @@ let
             "file" = "CrosshairAddons-2.2.2+26.3.jar";
             "hash" = "sha512-ZrwOX+RPB+5n4K8z5Dl2ahs41AM79jpT2FjDeVKKV2i8tewIQ5WCAjeW0Fjbf1nCPUALn1eYewLEGSV+aDBkqQ==";
         };
+        _stnuouVe = {
+            "id" = "stnuouVe";
+            "file" = "CrosshairAddons-2.2.3+1.21-1.21.1.jar";
+            "hash" = "sha512-Sgmg+w1gtW2uD9eNBamRxZrzYIWJFbTllU79w/Ls0HdFmrjnlUkbC8PRqfqnldTaNec62IIeI6Fim78V+CCzVw==";
+        };
+        _oIrxUmqm = {
+            "id" = "oIrxUmqm";
+            "file" = "CrosshairAddons-2.2.3+1.21.2-1.21.3.jar";
+            "hash" = "sha512-bZLRaOe/OcBfgJ63DS/TG/3f4iKKUawgsrQw++rEPjbb+UBTbyLJ9EIzIZQ8HBcmW1chrOlQWC/wvFwr7loerg==";
+        };
+        _TT5b1Qjk = {
+            "id" = "TT5b1Qjk";
+            "file" = "CrosshairAddons-2.2.3+1.21.4.jar";
+            "hash" = "sha512-y4WBjAntGeSb5UouXOIPxlJnNS1F2vnJWALhiL6EICRfYdwSfC0cUPQYKeWLGDveNrs7DVXKm3mV3fo9/mvO+w==";
+        };
+        _mG8Ewj1K = {
+            "id" = "mG8Ewj1K";
+            "file" = "CrosshairAddons-2.2.3+1.21.5.jar";
+            "hash" = "sha512-gnjECwyaLHEb1BHrlCan/ke92N+c2gT5DgGyFRVLS4+oT0SFxxAPjzjihjdA9wg84qvkamIR4zxfq52W1Ny5+Q==";
+        };
+        _xV9R2Qv2 = {
+            "id" = "xV9R2Qv2";
+            "file" = "CrosshairAddons-2.2.3+1.21.6.jar";
+            "hash" = "sha512-NIHNJXd64VFK0fqxLnNrCqJTFeb/ALOo2BU9LbY/G3MOI2fbZAcvUskqwQgIZg8joL1Mt89vzExdJhWzK9paJQ==";
+        };
+        _a8CKc2lZ = {
+            "id" = "a8CKc2lZ";
+            "file" = "CrosshairAddons-2.2.3+1.21.7-1.21.8.jar";
+            "hash" = "sha512-E/8yISoIEvcTZx0o+DwK+s0JMDN5wzrRnCWyf793vITp9nJoDmYusMwiGYpbtu9T1EXZcdTZA/3fQaE6iGvMzg==";
+        };
+        _oSDKikoi = {
+            "id" = "oSDKikoi";
+            "file" = "CrosshairAddons-2.2.3+1.21.9-1.21.10.jar";
+            "hash" = "sha512-UQ/NpVxoG05RWSvC+YqLJVoeRcXn/bMelokwM9XOw5QTreG16e/ZU/POSFaKDMj+7XZh7xscvfqcxxAkUr1J4Q==";
+        };
+        _Os9TXJbv = {
+            "id" = "Os9TXJbv";
+            "file" = "CrosshairAddons-2.2.3+1.21.11.jar";
+            "hash" = "sha512-sdX43PD+bv0MilezmtQiT+h1kYjSRulFVuW1/HtX49541Ulw3hjjml5oPTT0o5p5GvIQR6Y3f0iFWB7v8JtFGg==";
+        };
+        _Z3Ua324l = {
+            "id" = "Z3Ua324l";
+            "file" = "CrosshairAddons-2.2.3+26.1-26.1.2.jar";
+            "hash" = "sha512-FnI8yVc4qnyl8xDael1rLW2lBJPYOh4NAss2f6GPZaZ1Kl9PWMe5pjc+3WWuDYbs+uv6qQ5pXA3wQjLusFyCpg==";
+        };
+        _GnS6fBYp = {
+            "id" = "GnS6fBYp";
+            "file" = "CrosshairAddons-2.2.3+26.2.jar";
+            "hash" = "sha512-2BuchgUMH+Jb8tc6UCTgYMi3ox9r9YdGx00D70K0fZ9tN38CRJXJVnteh6xTkPtqvZcblo/ILtWindbD/sSoEw==";
+        };
+        _mUOMwb9E = {
+            "id" = "mUOMwb9E";
+            "file" = "CrosshairAddons-2.2.3+26.3.jar";
+            "hash" = "sha512-1A1iTymH2wuqRYYVy5SLC6Ij2oxwhaDlwpVIWptegR7z0Tp4/gGZHlA78Y463Rk4DPiTSH/6dA7CN2fne8HOow==";
+        };
+        _jlDKANif = {
+            "id" = "jlDKANif";
+            "file" = "CrosshairAddons-2.2.3+26.4.jar";
+            "hash" = "sha512-DVORb3gt1gvXKkftbuHGp1bvUNXqnsq95vIpPAyUdVWTz7OQ1GKsiAPgDsZLhzOrIgdI3BA6XO6kW0ye3+OPfQ==";
+        };
     in {
         "3x3MmwKu" = _3x3MmwKu;
         "bDHOp7Dq" = _bDHOp7Dq;
@@ -488,6 +548,18 @@ let
         "EMEaB97y" = _EMEaB97y;
         "9OIhIJIq" = _9OIhIJIq;
         "1TpQedkM" = _1TpQedkM;
+        "stnuouVe" = _stnuouVe;
+        "oIrxUmqm" = _oIrxUmqm;
+        "TT5b1Qjk" = _TT5b1Qjk;
+        "mG8Ewj1K" = _mG8Ewj1K;
+        "xV9R2Qv2" = _xV9R2Qv2;
+        "a8CKc2lZ" = _a8CKc2lZ;
+        "oSDKikoi" = _oSDKikoi;
+        "Os9TXJbv" = _Os9TXJbv;
+        "Z3Ua324l" = _Z3Ua324l;
+        "GnS6fBYp" = _GnS6fBYp;
+        "mUOMwb9E" = _mUOMwb9E;
+        "jlDKANif" = _jlDKANif;
         "fabric-1.19.4" = _tiVxpDWX;
         "fabric-1.20" = _zhZjybn2;
         "fabric-1.20.1" = _TB74CTuj;
@@ -496,23 +568,24 @@ let
         "fabric-1.20.4" = _xRzgQB7O;
         "fabric-1.20.5" = _zTcxXzok;
         "fabric-1.20.6" = _eAKZGWxa;
-        "fabric-1.21" = _EA6ZoOBC;
-        "fabric-1.21.1" = _EA6ZoOBC;
-        "fabric-1.21.2" = _ETI99U98;
-        "fabric-1.21.3" = _ETI99U98;
-        "fabric-1.21.4" = _DamecsCg;
-        "fabric-1.21.5" = _S3yorp58;
-        "fabric-1.21.6" = _ULONx58A;
-        "fabric-1.21.7" = _X7lDjnoh;
-        "fabric-1.21.8" = _X7lDjnoh;
-        "fabric-1.21.9" = _GTSCbQyJ;
-        "fabric-1.21.10" = _GTSCbQyJ;
-        "fabric-1.21.11" = _MVhSfA50;
-        "fabric-26.1" = _EMEaB97y;
-        "fabric-26.1.1" = _EMEaB97y;
-        "fabric-26.1.2" = _EMEaB97y;
-        "fabric-26.2" = _9OIhIJIq;
-        "fabric-26.3" = _1TpQedkM;
+        "fabric-1.21" = _stnuouVe;
+        "fabric-1.21.1" = _stnuouVe;
+        "fabric-1.21.2" = _oIrxUmqm;
+        "fabric-1.21.3" = _oIrxUmqm;
+        "fabric-1.21.4" = _TT5b1Qjk;
+        "fabric-1.21.5" = _mG8Ewj1K;
+        "fabric-1.21.6" = _xV9R2Qv2;
+        "fabric-1.21.7" = _a8CKc2lZ;
+        "fabric-1.21.8" = _a8CKc2lZ;
+        "fabric-1.21.9" = _oSDKikoi;
+        "fabric-1.21.10" = _oSDKikoi;
+        "fabric-1.21.11" = _Os9TXJbv;
+        "fabric-26.1" = _Z3Ua324l;
+        "fabric-26.1.1" = _Z3Ua324l;
+        "fabric-26.1.2" = _Z3Ua324l;
+        "fabric-26.2" = _GnS6fBYp;
+        "fabric-26.3" = _mUOMwb9E;
+        "fabric-26.4" = _jlDKANif;
         "pkg-1.0.0" = _tct9xDOz;
         "pkg-1.1.0" = _EUItcTon;
         "pkg-1.2.0" = _ZTEtzN5O;
@@ -558,7 +631,19 @@ let
         "pkg-2.2.2+26.1-26.1.2" = _EMEaB97y;
         "pkg-2.2.2+26.2" = _9OIhIJIq;
         "pkg-2.2.2+26.3" = _1TpQedkM;
-        "default" = _1TpQedkM;
+        "pkg-2.2.3+1.21-1.21.1" = _stnuouVe;
+        "pkg-2.2.3+1.21.2-1.21.3" = _oIrxUmqm;
+        "pkg-2.2.3+1.21.4" = _TT5b1Qjk;
+        "pkg-2.2.3+1.21.5" = _mG8Ewj1K;
+        "pkg-2.2.3+1.21.6" = _xV9R2Qv2;
+        "pkg-2.2.3+1.21.7-1.21.8" = _a8CKc2lZ;
+        "pkg-2.2.3+1.21.9-1.21.10" = _oSDKikoi;
+        "pkg-2.2.3+1.21.11" = _Os9TXJbv;
+        "pkg-2.2.3+26.1-26.1.2" = _Z3Ua324l;
+        "pkg-2.2.3+26.2" = _GnS6fBYp;
+        "pkg-2.2.3+26.3" = _mUOMwb9E;
+        "pkg-2.2.3+26.4" = _jlDKANif;
+        "default" = _jlDKANif;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crosshair-addons-public";

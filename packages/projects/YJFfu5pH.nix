@@ -46,6 +46,21 @@ let
             "file" = "mcef-modern-0.3.3+mc26.3.jcef146.0.10.jar";
             "hash" = "sha512-STOWwdY+jUojnLW1HTjfeM3ObOpBkkrIDALea7Nsql83X4nTsVlz0zaa8SrUlB4/eG4CX5tKEfM9c3NFLKg+MA==";
         };
+        _p5jrKe7f = {
+            "id" = "p5jrKe7f";
+            "file" = "mcef-modern-0.3.4+mc26.3.jcef146.0.10.jar";
+            "hash" = "sha512-HHcYH3fNvT0yRiDjEtEvvWfeuKLihWuKQ2QewnmgoDpCS/ImvKW4D0C8r5ZgASH0NW71MxncUXDVywQirKsJMg==";
+        };
+        _rvRKYtFe = {
+            "id" = "rvRKYtFe";
+            "file" = "mcef-modern-0.3.4+mc26.3.jcef146.0.10.jar";
+            "hash" = "sha512-HHcYH3fNvT0yRiDjEtEvvWfeuKLihWuKQ2QewnmgoDpCS/ImvKW4D0C8r5ZgASH0NW71MxncUXDVywQirKsJMg==";
+        };
+        _JD92BhnQ = {
+            "id" = "JD92BhnQ";
+            "file" = "mcef-modern-0.3.4+mc26.4.jcef146.0.10.jar";
+            "hash" = "sha512-xW575P4HMahmHwX8HVwVNbZytvmeI+RWiYLrHgDlnv0JLgBT2N6fT9lOOvajWIbzGDKcTZAXHwTuKERd/yl4mw==";
+        };
     in {
         "GyWdvfMy" = _GyWdvfMy;
         "bAdvW4p3" = _bAdvW4p3;
@@ -56,13 +71,17 @@ let
         "KY2bRqq2" = _KY2bRqq2;
         "FOXbUPNd" = _FOXbUPNd;
         "dwiy9wKy" = _dwiy9wKy;
+        "p5jrKe7f" = _p5jrKe7f;
+        "rvRKYtFe" = _rvRKYtFe;
+        "JD92BhnQ" = _JD92BhnQ;
         "fabric-1.21.10" = _ZO7DfjID;
         "fabric-1.21.11" = _NfheQM6w;
         "fabric-26.1" = _KY2bRqq2;
         "fabric-26.1.1" = _XNXrKWCU;
         "fabric-26.1.2" = _XNXrKWCU;
         "fabric-26.2" = _FOXbUPNd;
-        "fabric-26.3" = _dwiy9wKy;
+        "fabric-26.3" = _rvRKYtFe;
+        "fabric-26.4" = _JD92BhnQ;
         "pkg-0.3.0+mc1.21.10.jcef135.0.20" = _GyWdvfMy;
         "pkg-0.3.2+mc1.21.10.jcef143.0.14" = _bAdvW4p3;
         "pkg-0.3.2+mc1.21.11.jcef143.0.14" = _pSnBxJpf;
@@ -72,7 +91,9 @@ let
         "pkg-0.3.3+mc26.1.jcef146.0.10" = _KY2bRqq2;
         "pkg-0.3.3+mc26.2.jcef146.0.10" = _FOXbUPNd;
         "pkg-0.3.3+mc26.3.jcef146.0.10" = _dwiy9wKy;
-        "default" = _dwiy9wKy;
+        "pkg-0.3.4+mc26.3.jcef146.0.10" = _rvRKYtFe;
+        "pkg-0.3.4+mc26.4.jcef146.0.10" = _JD92BhnQ;
+        "default" = _JD92BhnQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mcef-modern";

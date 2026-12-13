@@ -76,6 +76,11 @@ let
             "file" = "PlushTeddy-1.0.0-26.4-NeoForge.jar";
             "hash" = "sha512-PEtHyD0G/mc5/YN7YkiBmhvSYVft7J/QME01fz2qmC3RnYhP1ZlWA7amtaG1Mm53M8wQqoBjJqbn+F+SOdKfhQ==";
         };
+        _qcuk4Dv5 = {
+            "id" = "qcuk4Dv5";
+            "file" = "PlushTeddy-1.0.0-26.4-Forge.jar";
+            "hash" = "sha512-uS7KW54t7Fgz4x4btkNHRTZPjVpXVSUt+fpBQu7uOZoegOpKI2lhlAfsPuu+2ebFdUop1CTIxWKI8gqVc6UuCg==";
+        };
     in {
         "lHn7BYPD" = _lHn7BYPD;
         "kAEph0xF" = _kAEph0xF;
@@ -92,6 +97,7 @@ let
         "u2X3xGok" = _u2X3xGok;
         "B5v6eigm" = _B5v6eigm;
         "9yeI6mUQ" = _9yeI6mUQ;
+        "qcuk4Dv5" = _qcuk4Dv5;
         "fabric-1.21.11" = _lHn7BYPD;
         "fabric-26.1-snapshot-9" = _4d3zUl6y;
         "fabric-26.1" = _RiPVbBca;
@@ -106,6 +112,7 @@ let
         "forge-26.1.2" = _Jaiz4MM8;
         "forge-26.2" = _aVe8WZoo;
         "forge-26.3" = _u2X3xGok;
+        "forge-26.4" = _qcuk4Dv5;
         "neoforge-1.21.11" = _kNlITGIs;
         "neoforge-26.1" = _IfYJxYQ7;
         "neoforge-26.1.1" = _IfYJxYQ7;
@@ -128,7 +135,8 @@ let
         "pkg-1.0.0-26.3-Forge" = _u2X3xGok;
         "pkg-1.0.0-26.4-Fabric" = _B5v6eigm;
         "pkg-1.0.0-26.4-NeoForge" = _9yeI6mUQ;
-        "default" = _9yeI6mUQ;
+        "pkg-1.0.0-26.4-Forge" = _qcuk4Dv5;
+        "default" = _qcuk4Dv5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "plush-teddy";

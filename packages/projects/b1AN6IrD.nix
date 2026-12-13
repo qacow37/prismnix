@@ -46,6 +46,11 @@ let
             "file" = "Create Chinese Translation.zip";
             "hash" = "sha512-Ts4ovIn7c5406ySTUjnICdAXfL9k9drhrNer/3xrOZYAoAb+PXcPy90xJYnc2W5KO3753qrvzN0wG5IMIkwS9g==";
         };
+        _ELKQ2bes = {
+            "id" = "ELKQ2bes";
+            "file" = "Create Chinese Translation.zip";
+            "hash" = "sha512-fuDvAka70YhGkA/FQdhD97n84QkJW0XlX8KjCaikLXebBUabCo9wt2gAvyMPp3+jj4YLu5vW5RhzMHmPN/P98w==";
+        };
     in {
         "QLRR3SWW" = _QLRR3SWW;
         "QbXGg1V0" = _QbXGg1V0;
@@ -56,8 +61,9 @@ let
         "xsAHLo6d" = _xsAHLo6d;
         "AGFI7RrB" = _AGFI7RrB;
         "6IpPawOQ" = _6IpPawOQ;
-        "minecraft-1.21" = _6IpPawOQ;
-        "minecraft-1.21.1" = _6IpPawOQ;
+        "ELKQ2bes" = _ELKQ2bes;
+        "minecraft-1.21" = _ELKQ2bes;
+        "minecraft-1.21.1" = _ELKQ2bes;
         "pkg-1.0.0" = _QLRR3SWW;
         "pkg-1.0.1" = _QbXGg1V0;
         "pkg-1.0.2" = _wLUKcTob;
@@ -67,7 +73,8 @@ let
         "pkg-1.0.6" = _xsAHLo6d;
         "pkg-2.0.0" = _AGFI7RrB;
         "pkg-2.0.1" = _6IpPawOQ;
-        "default" = _6IpPawOQ;
+        "pkg-2.1.0" = _ELKQ2bes;
+        "default" = _ELKQ2bes;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "createchinesetranslation";

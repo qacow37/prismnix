@@ -176,6 +176,16 @@ let
             "file" = "xercatools-26.2-1.1.2.jar";
             "hash" = "sha512-jmAVOdu9wCI5tS1c0MCwEJtEI2a+xEF1VhKlVEL+GbibSwONGD9hfqQvVgG2X9CmMX1/luZ3rcBdh91r4LprIg==";
         };
+        _xIS8Swnk = {
+            "id" = "xIS8Swnk";
+            "file" = "xercatools-neoforge-26.1.2-1.0.2.jar";
+            "hash" = "sha512-K1BM2srGbv/3VHaci8Cg28gaePcoHobrYAiHkMbaaIxrGE/8PjkINgIIBI62qAlmj/eOOphD62rpPnataIHtQw==";
+        };
+        _mc1x7WMb = {
+            "id" = "mc1x7WMb";
+            "file" = "xercatools-26.3-1.0.0.jar";
+            "hash" = "sha512-7YH3YWczpSKeCX3rYP+wZDz0rMCXqAkMNUkbmzhMgTT/2NUYTi8iUunkPQP14E+PdRpxUZ7baL/jHuW0MdQfaQ==";
+        };
     in {
         "ZSxa0BFU" = _ZSxa0BFU;
         "ThZ7se4P" = _ThZ7se4P;
@@ -212,6 +222,8 @@ let
         "ElNd1Duy" = _ElNd1Duy;
         "ZXQDoqr2" = _ZXQDoqr2;
         "ENh608Jj" = _ENh608Jj;
+        "xIS8Swnk" = _xIS8Swnk;
+        "mc1x7WMb" = _mc1x7WMb;
         "fabric-1.21.1" = _WkDW1EhL;
         "fabric-1.21.3" = _krGkixFV;
         "fabric-1.21.4" = _m3MzyMKE;
@@ -221,7 +233,8 @@ let
         "fabric-1.21.11" = _XRs3tWEi;
         "fabric-26.1.2" = _ZXQDoqr2;
         "fabric-26.2" = _ENh608Jj;
-        "neoforge-26.1.2" = _ElNd1Duy;
+        "fabric-26.3" = _mc1x7WMb;
+        "neoforge-26.1.2" = _xIS8Swnk;
         "neoforge-1.21.1" = _FBTp9DyR;
         "pkg-1.21.1-1.2.0" = _ZSxa0BFU;
         "pkg-1.21.3-1.0.0" = _ThZ7se4P;
@@ -257,7 +270,9 @@ let
         "pkg-26.1.2-1.0.1" = _ElNd1Duy;
         "pkg-26.1.2-1.1.2" = _ZXQDoqr2;
         "pkg-26.2-1.1.2" = _ENh608Jj;
-        "default" = _ENh608Jj;
+        "pkg-26.1.2-1.0.2" = _xIS8Swnk;
+        "pkg-26.3-1.0.0" = _mc1x7WMb;
+        "default" = _mc1x7WMb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xercas-tools";

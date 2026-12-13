@@ -86,6 +86,11 @@ let
             "file" = "Fresh Music Discs.zip";
             "hash" = "sha512-ldbNJvP1VjMUjj6Wf1Ee1K/QO1UWlxg5FJiJ6NubSRPkdz4nJDhC5AhGARgjXTtD9x4+MOiQQSRd5cpALvOBkg==";
         };
+        _kuy4ONmP = {
+            "id" = "kuy4ONmP";
+            "file" = "Fresh Music Discs.zip";
+            "hash" = "sha512-ECOV67xmOLXFyM7CJXTXuUNtFvH0GhOdTX/SvyTh8vtx/9B7azte1UxqbQUHqCe7YJpcVrzRFu1AterSiCdq3g==";
+        };
     in {
         "mO7CyGXZ" = _mO7CyGXZ;
         "n6rhxVdy" = _n6rhxVdy;
@@ -104,23 +109,25 @@ let
         "LaQf9d98" = _LaQf9d98;
         "Cqygp2KE" = _Cqygp2KE;
         "90f7wz5I" = _90f7wz5I;
-        "minecraft-1.21.4" = _90f7wz5I;
-        "minecraft-1.21.5" = _90f7wz5I;
-        "minecraft-1.21.6" = _90f7wz5I;
-        "minecraft-1.21.7" = _90f7wz5I;
-        "minecraft-1.21.8" = _90f7wz5I;
-        "minecraft-1.20.1" = _90f7wz5I;
-        "minecraft-1.21.1" = _90f7wz5I;
-        "minecraft-1.21.9" = _90f7wz5I;
-        "minecraft-1.21.10" = _90f7wz5I;
-        "minecraft-1.21" = _90f7wz5I;
-        "minecraft-1.21.2" = _90f7wz5I;
-        "minecraft-1.21.11" = _90f7wz5I;
-        "minecraft-26.1" = _90f7wz5I;
-        "minecraft-26.1.1" = _90f7wz5I;
-        "minecraft-26.1.2" = _90f7wz5I;
-        "minecraft-26.2" = _90f7wz5I;
-        "minecraft-26.3" = _90f7wz5I;
+        "kuy4ONmP" = _kuy4ONmP;
+        "minecraft-1.21.4" = _kuy4ONmP;
+        "minecraft-1.21.5" = _kuy4ONmP;
+        "minecraft-1.21.6" = _kuy4ONmP;
+        "minecraft-1.21.7" = _kuy4ONmP;
+        "minecraft-1.21.8" = _kuy4ONmP;
+        "minecraft-1.20.1" = _kuy4ONmP;
+        "minecraft-1.21.1" = _kuy4ONmP;
+        "minecraft-1.21.9" = _kuy4ONmP;
+        "minecraft-1.21.10" = _kuy4ONmP;
+        "minecraft-1.21" = _kuy4ONmP;
+        "minecraft-1.21.2" = _kuy4ONmP;
+        "minecraft-1.21.11" = _kuy4ONmP;
+        "minecraft-26.1" = _kuy4ONmP;
+        "minecraft-26.1.1" = _kuy4ONmP;
+        "minecraft-26.1.2" = _kuy4ONmP;
+        "minecraft-26.2" = _kuy4ONmP;
+        "minecraft-26.3" = _kuy4ONmP;
+        "minecraft-26.4" = _kuy4ONmP;
         "pkg-1.0" = _n6rhxVdy;
         "pkg-1.1" = _1Z4f1nAY;
         "pkg-1.2" = _PpHnQ5um;
@@ -135,7 +142,8 @@ let
         "pkg-1.3.3" = _LaQf9d98;
         "pkg-1.3.4" = _Cqygp2KE;
         "pkg-1.4" = _90f7wz5I;
-        "default" = _90f7wz5I;
+        "pkg-1.5" = _kuy4ONmP;
+        "default" = _kuy4ONmP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fresh-music-discs";

@@ -81,6 +81,11 @@ let
             "file" = "collectall-neoforge-26.3-1.3.3.jar";
             "hash" = "sha512-th/NOzz/hTjxIV1FXFVDmLKIyZqkachDhXsOYRnYDLM8c9etA6lzaFiYCaiEU6vU6yGgmbUwInLMNgF4a4h4ww==";
         };
+        _JEDQs2QI = {
+            "id" = "JEDQs2QI";
+            "file" = "collectall-fabric-26.4-1.3.3.jar";
+            "hash" = "sha512-8NPxQA0w+DKMRavJdP0ZeFkKKBOyfe3pzdEvL7OiPkrpdDAqSYGTeqeeFvBFM4ZkR78j2N3YOEoF7ARsMCmkaQ==";
+        };
     in {
         "GNalSxt8" = _GNalSxt8;
         "sG0CfOAk" = _sG0CfOAk;
@@ -98,6 +103,7 @@ let
         "SChjDrsk" = _SChjDrsk;
         "vQBZmgzu" = _vQBZmgzu;
         "EB6NapzZ" = _EB6NapzZ;
+        "JEDQs2QI" = _JEDQs2QI;
         "forge-1.20.1" = _7llSoNqQ;
         "forge-1.21.1" = _zI9f5puP;
         "neoforge-1.21.1" = _PM6XFCKt;
@@ -114,6 +120,7 @@ let
         "fabric-26.1.2" = _YdsrgDFN;
         "fabric-26.2" = _YdsrgDFN;
         "fabric-26.3" = _SChjDrsk;
+        "fabric-26.4" = _JEDQs2QI;
         "pkg-1.2.2" = _kt0yPTrK;
         "pkg-1.2.3" = _8YyOLsHD;
         "pkg-1.2.5" = _dt8hy15m;
@@ -121,8 +128,8 @@ let
         "pkg-1.3" = _7llSoNqQ;
         "pkg-1.3.1" = _6QoRW8oN;
         "pkg-1.3.2" = _vQBZmgzu;
-        "pkg-1.3.3" = _EB6NapzZ;
-        "default" = _EB6NapzZ;
+        "pkg-1.3.3" = _JEDQs2QI;
+        "default" = _JEDQs2QI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "collectall-ores-trees-and-crops";

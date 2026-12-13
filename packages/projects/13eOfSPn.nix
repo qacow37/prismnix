@@ -96,6 +96,11 @@ let
             "file" = "Steam_Rails-1.7.3.4+fly-mc26.3.jar";
             "hash" = "sha512-1+TDd0LCUak42Unqv6WiawOhdEQDtImolIOddLfJkY6ZyBoc/WyE2rRzCaE6f8LfRfbJhCxsuj1D1BXrbaA5ww==";
         };
+        _6trZxbFM = {
+            "id" = "6trZxbFM";
+            "file" = "Steam_Rails-1.7.3.5+fly-mc26.3.jar";
+            "hash" = "sha512-rdz7DQcJTMcBMPq2KsMukYdeqDjc+q8KztVI9eayoonzgPlVinMpXMExN5r/QcPdTbDoZDJo9qN52joAAess7w==";
+        };
     in {
         "vD87T3Tb" = _vD87T3Tb;
         "blWaVzo2" = _blWaVzo2;
@@ -116,11 +121,12 @@ let
         "x8UFdvQW" = _x8UFdvQW;
         "OPgxZrWp" = _OPgxZrWp;
         "nWEEQDeE" = _nWEEQDeE;
+        "6trZxbFM" = _6trZxbFM;
         "fabric-26.2" = _x8UFdvQW;
         "fabric-26.1.2" = _OPgxZrWp;
         "fabric-26.1" = _OPgxZrWp;
         "fabric-26.1.1" = _OPgxZrWp;
-        "fabric-26.3" = _nWEEQDeE;
+        "fabric-26.3" = _6trZxbFM;
         "pkg-1.7.2-fly.26.2-beta.6" = _vD87T3Tb;
         "pkg-1.7.2-fly.26.2-beta.7" = _blWaVzo2;
         "pkg-1.7.2-fly.26.2-beta.8" = _ixIUw8sh;
@@ -140,7 +146,8 @@ let
         "pkg-1.7.3.4+fly-mc26.2" = _x8UFdvQW;
         "pkg-1.7.3.4+fly-mc26.1" = _OPgxZrWp;
         "pkg-1.7.3.4+fly-mc26.3" = _nWEEQDeE;
-        "default" = _nWEEQDeE;
+        "pkg-1.7.3.5+fly-mc26.3" = _6trZxbFM;
+        "default" = _6trZxbFM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-steam-n-rails-unofficial-port";

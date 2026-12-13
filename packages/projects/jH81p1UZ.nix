@@ -96,6 +96,16 @@ let
             "file" = "FADGhosts-forge1.20.1-1.6.2-entropy.jar";
             "hash" = "sha512-vmx8mC2D0LZ99Bo8y+5+FyZk/gBm79abxpZZjbaSYxvN8ZfbbdXEhDvbCszKZBIKWTOD1jmekZOGdOKarT8Adw==";
         };
+        _dN5wVrDw = {
+            "id" = "dN5wVrDw";
+            "file" = "FADGhosts-neoforge1.21.1-2.0.0-entropy.jar";
+            "hash" = "sha512-mWiL4GTWIHLr7y39r+iqVvdACloH1IkVBGxMeQkSXEy3Ol0QC10jslB7JDnkEZFgpBKI8PC/iul1nZz09Xb+Xg==";
+        };
+        _3QqzSzGt = {
+            "id" = "3QqzSzGt";
+            "file" = "FADGhosts-neoforge1.21.1-2.0.1-entropy.jar";
+            "hash" = "sha512-MSUdDIzpHV5XWP+tjR2fS2Ws9QGEEkZXH46HtIT5PjB1k1VKFTDRlzLqqx/BvDd5xU8tcD/ZoSn0GDkt91wHgw==";
+        };
     in {
         "hbO3fn9U" = _hbO3fn9U;
         "BXkr0fyG" = _BXkr0fyG;
@@ -116,7 +126,10 @@ let
         "gtkko9u9" = _gtkko9u9;
         "swnsCQDO" = _swnsCQDO;
         "uidWwpyK" = _uidWwpyK;
+        "dN5wVrDw" = _dN5wVrDw;
+        "3QqzSzGt" = _3QqzSzGt;
         "forge-1.20.1" = _uidWwpyK;
+        "neoforge-1.21.1" = _3QqzSzGt;
         "pkg-1.0.0" = _hbO3fn9U;
         "pkg-1.0.1" = _BXkr0fyG;
         "pkg-1.0.2" = _X68zWlcp;
@@ -136,7 +149,9 @@ let
         "pkg-1.6.0" = _gtkko9u9;
         "pkg-1.6.1" = _swnsCQDO;
         "pkg-1.6.2" = _uidWwpyK;
-        "default" = _uidWwpyK;
+        "pkg-2.0.0" = _dN5wVrDw;
+        "pkg-2.0.1" = _3QqzSzGt;
+        "default" = _3QqzSzGt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "from-another-dimensionghosts";

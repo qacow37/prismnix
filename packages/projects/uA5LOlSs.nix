@@ -41,6 +41,16 @@ let
             "file" = "monsters_in_the_closet_reborn-1.0.3+26.3-neoforge.jar";
             "hash" = "sha512-ItSx1/yG6uk1lamFAuim7s4cwEqe7CoKTqVO+U4KK6V5eXOU8ZNEcPOkpgs9ZgpTw22LnfFeEYDwiSSd5zM0Kw==";
         };
+        _as174yjl = {
+            "id" = "as174yjl";
+            "file" = "monsters_in_the_closet_reborn-1.0.3+26.4-fabric.jar";
+            "hash" = "sha512-/W0yTNRPXvbpL8AwgavH0x8nJbIL56deDQOOBTpsVVAyqpjaHamT6WHsjxABSOhnRQGljIh28KYuPysgZ5HaVw==";
+        };
+        _CaNOP1Te = {
+            "id" = "CaNOP1Te";
+            "file" = "monsters_in_the_closet_reborn-1.0.3+26.4-neoforge.jar";
+            "hash" = "sha512-PgkNGluwlG1FY/1ux/2Pl6O31g+LQh3PF0TMvW8tKQluGrkylWDB2G8V6niEbH0zWUVSxXe3MTTK657LM6Ddcg==";
+        };
     in {
         "475zbL9a" = _475zbL9a;
         "94i592eV" = _94i592eV;
@@ -50,26 +60,31 @@ let
         "QswQw9ZF" = _QswQw9ZF;
         "qGV7PEXO" = _qGV7PEXO;
         "qbvK5HAQ" = _qbvK5HAQ;
+        "as174yjl" = _as174yjl;
+        "CaNOP1Te" = _CaNOP1Te;
         "fabric-1.21.11" = _475zbL9a;
         "fabric-26.1" = _CO8ilXMj;
         "fabric-26.1.1" = _CO8ilXMj;
         "fabric-26.1.2" = _CO8ilXMj;
         "fabric-26.2" = _9XEaeITR;
         "fabric-26.3" = _qGV7PEXO;
+        "fabric-26.4" = _as174yjl;
         "quilt-1.21.11" = _475zbL9a;
         "quilt-26.1" = _CO8ilXMj;
         "quilt-26.1.1" = _CO8ilXMj;
         "quilt-26.1.2" = _CO8ilXMj;
         "quilt-26.2" = _9XEaeITR;
         "quilt-26.3" = _qGV7PEXO;
+        "quilt-26.4" = _as174yjl;
         "neoforge-1.21.11" = _94i592eV;
         "neoforge-26.1" = _I1hHkBfK;
         "neoforge-26.1.1" = _I1hHkBfK;
         "neoforge-26.1.2" = _I1hHkBfK;
         "neoforge-26.2" = _QswQw9ZF;
         "neoforge-26.3" = _qbvK5HAQ;
-        "pkg-1.0.3" = _qbvK5HAQ;
-        "default" = _qbvK5HAQ;
+        "neoforge-26.4" = _CaNOP1Te;
+        "pkg-1.0.3" = _CaNOP1Te;
+        "default" = _CaNOP1Te;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "monsters-in-the-closet-reborn";

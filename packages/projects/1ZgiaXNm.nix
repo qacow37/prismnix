@@ -36,6 +36,21 @@ let
             "file" = "VillagerViewer-1.0.1+1.21.11.jar";
             "hash" = "sha512-4DnWcV4bD+TMWS1Efc9koUgoqvkZogfteyF6ROsgOPFvkaWyGKAHvn977fNcBLp4z97lkHxWiyIUqzPcUAkOiw==";
         };
+        _eQe8DEug = {
+            "id" = "eQe8DEug";
+            "file" = "VillagerViewer-1.0.2+26.4.jar";
+            "hash" = "sha512-BcxitWt9dLYsjPWSvqPNoykxbCyatx6p5KhOn0lp5NXht4EMAh8N3OPb1Q75tBj3nnf7AkOjZtNor6QunEt60A==";
+        };
+        _83SRfWdp = {
+            "id" = "83SRfWdp";
+            "file" = "VillagerViewer-1.0.2+26.3.jar";
+            "hash" = "sha512-Bk4wGyfBOIFakLpZe1Iri+qRVZcqYhTB5pyostgDgapau7GoQpFjbX4RxLfyGfswe2VuBID98t073bc9jaMq0A==";
+        };
+        _Ng16z6yK = {
+            "id" = "Ng16z6yK";
+            "file" = "VillagerViewer-1.0.2+26.2.jar";
+            "hash" = "sha512-8p5FlHAJ4VPpwFINxiCwoRwsuDSeFDLYkqgM7RDBry7rJHajRYPMUHl5aP2D4A1/4NggITjTHBGt299567ujkQ==";
+        };
     in {
         "4VzqVGRa" = _4VzqVGRa;
         "9eYRThOS" = _9eYRThOS;
@@ -44,21 +59,25 @@ let
         "q4ZslWUi" = _q4ZslWUi;
         "I8UYW6FT" = _I8UYW6FT;
         "ZHB6VKSf" = _ZHB6VKSf;
+        "eQe8DEug" = _eQe8DEug;
+        "83SRfWdp" = _83SRfWdp;
+        "Ng16z6yK" = _Ng16z6yK;
         "fabric-1.21.7" = _4VzqVGRa;
         "fabric-1.21.8" = _4VzqVGRa;
         "fabric-1.21.4" = _9eYRThOS;
         "fabric-1.21.5" = _9eYRThOS;
         "fabric-1.21.9" = _ZKgkHLkj;
         "fabric-1.21.10" = _ZKgkHLkj;
-        "fabric-26.2" = _lyldTJq4;
-        "fabric-26.3" = _q4ZslWUi;
-        "fabric-26.4" = _I8UYW6FT;
+        "fabric-26.2" = _Ng16z6yK;
+        "fabric-26.3" = _83SRfWdp;
+        "fabric-26.4" = _eQe8DEug;
         "fabric-1.21.11" = _ZHB6VKSf;
         "pkg-1.0.0" = _4VzqVGRa;
         "pkg-1.21.4-1.21.5" = _9eYRThOS;
         "pkg-1.21.9" = _ZKgkHLkj;
         "pkg-1.0.1" = _ZHB6VKSf;
-        "default" = _ZHB6VKSf;
+        "pkg-1.0.2" = _Ng16z6yK;
+        "default" = _Ng16z6yK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villagerviewer";

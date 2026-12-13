@@ -226,6 +226,21 @@ let
             "file" = "maplesfrogsseasonalvariants-fabric-26.3.0-2.0.jar";
             "hash" = "sha512-WVjk1PMMS+jZmCRrxflrgd0v/Uoh26dW06h4iZrxdYrTt09p3SeijegWKcztdy3OOaFMCawijrkK4JKgcwUSTw==";
         };
+        _mG9zwqjC = {
+            "id" = "mG9zwqjC";
+            "file" = "maplesfrogsseasonalvariants-neoforge-26.4.0-2.0.jar";
+            "hash" = "sha512-Tl7nxdYB2pPiirIxvhsbnahpS0sd6LBPl9YLPvrMfXVM4OTQw0ZtLCGQjb2W3Exe1ujzIerWAefQHYakXMQ6sg==";
+        };
+        _XraxyKW5 = {
+            "id" = "XraxyKW5";
+            "file" = "maplesfrogsseasonalvariants-forge-26.4.0-2.0.jar";
+            "hash" = "sha512-cAX2oEWFMdb19plVOVcchBA7ImHtS21bRDbGHPhyhHcqZvpwa5M6Q8X4oBVVJAN/S1MKm6V4cXkNUJOkykarsQ==";
+        };
+        _fUds0BkH = {
+            "id" = "fUds0BkH";
+            "file" = "maplesfrogsseasonalvariants-fabric-26.4.0-2.0.jar";
+            "hash" = "sha512-T1qmoNKegAA6LCy6WR0fq2MCjDawNX+juquvCSreQD4t8HPn5OwcNr38Tpv9q1/l9VqNSuUdjgDhGO+3nAjyLA==";
+        };
     in {
         "B2zgJ4Iv" = _B2zgJ4Iv;
         "EDffOdLL" = _EDffOdLL;
@@ -272,29 +287,36 @@ let
         "78vSUuIu" = _78vSUuIu;
         "NCVDuEKb" = _NCVDuEKb;
         "wO7nko6Y" = _wO7nko6Y;
+        "mG9zwqjC" = _mG9zwqjC;
+        "XraxyKW5" = _XraxyKW5;
+        "fUds0BkH" = _fUds0BkH;
         "forge-1.20.1" = _bQi79L8u;
         "forge-1.21.1" = _PEPWFvdS;
         "forge-1.21.11" = _8lwE4TKb;
         "forge-26.1.2" = _jpBb1gWP;
         "forge-26.2" = _uYiS7gj4;
         "forge-26.3" = _NCVDuEKb;
+        "forge-26.4" = _XraxyKW5;
         "fabric-1.20.1" = _1JWosG1B;
         "fabric-1.21.1" = _g5OSCpRf;
         "fabric-1.21.11" = _ZjPDZBpF;
         "fabric-26.1.2" = _WiyhKyEN;
         "fabric-26.2" = _HKWP0hkA;
         "fabric-26.3" = _wO7nko6Y;
+        "fabric-26.4" = _fUds0BkH;
         "quilt-1.20.1" = _1JWosG1B;
         "quilt-1.21.1" = _g5OSCpRf;
         "quilt-1.21.11" = _ZjPDZBpF;
         "quilt-26.1.2" = _WiyhKyEN;
         "quilt-26.2" = _HKWP0hkA;
         "quilt-26.3" = _wO7nko6Y;
+        "quilt-26.4" = _fUds0BkH;
         "neoforge-1.21.1" = _3kzM2xDt;
         "neoforge-1.21.11" = _KGqWRlYh;
         "neoforge-26.1.2" = _VSUKXvos;
         "neoforge-26.2" = _zb5NuAYO;
         "neoforge-26.3" = _78vSUuIu;
+        "neoforge-26.4" = _mG9zwqjC;
         "pkg-1.20.1-1.0-forge" = _B2zgJ4Iv;
         "pkg-1.20.1-1.0-fabric" = _EDffOdLL;
         "pkg-1.21.1-1.0-neoforge" = _Scza9y61;
@@ -340,7 +362,10 @@ let
         "pkg-26.3-2.0-neoforge" = _78vSUuIu;
         "pkg-26.3-2.0-forge" = _NCVDuEKb;
         "pkg-26.3-2.0-fabric" = _wO7nko6Y;
-        "default" = _wO7nko6Y;
+        "pkg-26.4-2.0-neoforge" = _mG9zwqjC;
+        "pkg-26.4-2.0-forge" = _XraxyKW5;
+        "pkg-26.4-2.0-fabric" = _fUds0BkH;
+        "default" = _fUds0BkH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "maples-frog-collection";

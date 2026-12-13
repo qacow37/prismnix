@@ -196,6 +196,31 @@ let
             "file" = "pantrywork-0.12.0-forge-mc1201.jar";
             "hash" = "sha512-Y7g+Is6ssF49hRSRNnw+zSmzPAoYlzfWWhHqzWOoiCahdFmWOOH3xZmFa0oVIlFn+S510KHBtgbJIHSWbtmJpw==";
         };
+        _N38lROjS = {
+            "id" = "N38lROjS";
+            "file" = "pantrywork-0.13.0.jar";
+            "hash" = "sha512-QwYVkRHqqFid09ThHYqYdTZcBTS+HonbeQO7vK6CZSaS03yuk91bYrUAYcQAcnlSKrWP9TqmhEz6IRc7dHFRBQ==";
+        };
+        _k2KFLFw1 = {
+            "id" = "k2KFLFw1";
+            "file" = "pantrywork-0.13.0-fabric.jar";
+            "hash" = "sha512-UBsHNJITLIENvKEW7lKDC/ntc4+Bh3giPEfTpYqly8Ww+uJPAJkfCnEM4Ae9pWQtWcmXrqIZ49RdB+F0NCn8Pw==";
+        };
+        _MTXa6LQN = {
+            "id" = "MTXa6LQN";
+            "file" = "pantrywork-0.13.0-fabric-mc26.jar";
+            "hash" = "sha512-3ZaXxYZgkyfBpoBcrgmvPnwPZklLUd5RsAi27vETgejQLcQLSTpPXh/Xq14zGeiT2pnDMQHiXs6X82kAjyU59A==";
+        };
+        _PkJ7XHIl = {
+            "id" = "PkJ7XHIl";
+            "file" = "pantrywork-0.13.0-neoforge-mc26.jar";
+            "hash" = "sha512-p0v6RLBmonGC7X1D3vInK6u3YbL1eZBg5ZT2VqRSdjDgm4BB7VxLrc46Jr3vmSJUc0r9GQrI83yAygOukocuqw==";
+        };
+        _5oRR64z5 = {
+            "id" = "5oRR64z5";
+            "file" = "pantrywork-0.13.0-forge-mc1201.jar";
+            "hash" = "sha512-0fBdKRIGViRi/U1zGQMRAujoDdTNZvG1uBfYgg5Rnuo9m/5rtFLlTke51yryjZcL0yjN6TVqvRTHXJa9J5q5sg==";
+        };
     in {
         "F9FSp4Rj" = _F9FSp4Rj;
         "sCFEz6LL" = _sCFEz6LL;
@@ -236,23 +261,28 @@ let
         "RoXd3HC2" = _RoXd3HC2;
         "lN0KCCly" = _lN0KCCly;
         "tRGCLE7c" = _tRGCLE7c;
-        "neoforge-1.21.1" = _F8BKNdnx;
-        "neoforge-26.1.2" = _lN0KCCly;
-        "neoforge-26.2" = _lN0KCCly;
-        "fabric-1.21.1" = _vFLnXIPv;
-        "fabric-1.21.3" = _vFLnXIPv;
-        "fabric-1.21.5" = _vFLnXIPv;
-        "fabric-1.21.6" = _vFLnXIPv;
-        "fabric-1.21.7" = _vFLnXIPv;
-        "fabric-1.21.8" = _vFLnXIPv;
-        "fabric-1.21.9" = _vFLnXIPv;
-        "fabric-1.21.10" = _vFLnXIPv;
-        "fabric-1.21.11" = _vFLnXIPv;
-        "fabric-1.21.2" = _vFLnXIPv;
-        "fabric-1.21.4" = _vFLnXIPv;
-        "fabric-26.1.2" = _RoXd3HC2;
-        "fabric-26.2" = _RoXd3HC2;
-        "forge-1.20.1" = _tRGCLE7c;
+        "N38lROjS" = _N38lROjS;
+        "k2KFLFw1" = _k2KFLFw1;
+        "MTXa6LQN" = _MTXa6LQN;
+        "PkJ7XHIl" = _PkJ7XHIl;
+        "5oRR64z5" = _5oRR64z5;
+        "neoforge-1.21.1" = _N38lROjS;
+        "neoforge-26.1.2" = _PkJ7XHIl;
+        "neoforge-26.2" = _PkJ7XHIl;
+        "fabric-1.21.1" = _k2KFLFw1;
+        "fabric-1.21.3" = _k2KFLFw1;
+        "fabric-1.21.5" = _k2KFLFw1;
+        "fabric-1.21.6" = _k2KFLFw1;
+        "fabric-1.21.7" = _k2KFLFw1;
+        "fabric-1.21.8" = _k2KFLFw1;
+        "fabric-1.21.9" = _k2KFLFw1;
+        "fabric-1.21.10" = _k2KFLFw1;
+        "fabric-1.21.11" = _k2KFLFw1;
+        "fabric-1.21.2" = _k2KFLFw1;
+        "fabric-1.21.4" = _k2KFLFw1;
+        "fabric-26.1.2" = _MTXa6LQN;
+        "fabric-26.2" = _MTXa6LQN;
+        "forge-1.20.1" = _5oRR64z5;
         "pkg-0.1.0" = _sCFEz6LL;
         "pkg-0.2.0+mc1.21.1" = _4yygEyyu;
         "pkg-0.2.0+mc1.21.x-fabric" = _sUEuUMNj;
@@ -291,7 +321,12 @@ let
         "pkg-0.12.0+mc26-fabric" = _RoXd3HC2;
         "pkg-0.12.0+mc26" = _lN0KCCly;
         "pkg-0.12.0+mc1.20.1-forge" = _tRGCLE7c;
-        "default" = _tRGCLE7c;
+        "pkg-0.13.0+mc1.21.1" = _N38lROjS;
+        "pkg-0.13.0+mc1.21.x-fabric" = _k2KFLFw1;
+        "pkg-0.13.0+mc26-fabric" = _MTXa6LQN;
+        "pkg-0.13.0+mc26" = _PkJ7XHIl;
+        "pkg-0.13.0+mc1.20.1-forge" = _5oRR64z5;
+        "default" = _5oRR64z5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pantrywork";

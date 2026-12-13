@@ -46,6 +46,11 @@ let
             "file" = "PlayerListHeads-2.0-26.2.jar";
             "hash" = "sha512-zv5KUZXruJkVXrYazjD3m8gbiT6bYm8NNHK5hz+KgjyHkSAu2QrGzrlV1QPc/NjhVpBLA5jZoUiIQVfpIBsQUg==";
         };
+        _knBacvGk = {
+            "id" = "knBacvGk";
+            "file" = "PlayerListHeads-2.1-26.3.jar";
+            "hash" = "sha512-JOByqMhPko/LN+w3ueCNf4S6RZ8JX+BXPCujURli231o+wJbIXBvPA+nT4HrwnyVGCqKwpyWWnT2IQS6whqpTg==";
+        };
     in {
         "8nU8NFBw" = _8nU8NFBw;
         "B943adMn" = _B943adMn;
@@ -56,6 +61,7 @@ let
         "pWg5aHYC" = _pWg5aHYC;
         "enDbhRSI" = _enDbhRSI;
         "wMdbhFpV" = _wMdbhFpV;
+        "knBacvGk" = _knBacvGk;
         "fabric-1.20.1" = _pWg5aHYC;
         "fabric-1.20.2" = _pWg5aHYC;
         "fabric-1.20.3" = _pWg5aHYC;
@@ -80,6 +86,7 @@ let
         "fabric-26.1.1" = _enDbhRSI;
         "fabric-26.1.2" = _enDbhRSI;
         "fabric-26.2" = _wMdbhFpV;
+        "fabric-26.3" = _knBacvGk;
         "forge-1.21" = _7Iioiony;
         "forge-1.21.1" = _7Iioiony;
         "forge-1.21.2" = _7Iioiony;
@@ -106,7 +113,8 @@ let
         "neoforge-1.21.11" = _7Iioiony;
         "pkg-1.0" = _GwvFoVNe;
         "pkg-2.0" = _wMdbhFpV;
-        "default" = _wMdbhFpV;
+        "pkg-2.1-26.3" = _knBacvGk;
+        "default" = _knBacvGk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "playerlistheads";

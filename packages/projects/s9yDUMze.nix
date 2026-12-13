@@ -666,6 +666,26 @@ let
             "file" = "mochipets-0.34.2+26.4.jar";
             "hash" = "sha512-BV4zPnScvZbPwy7b2hDiuLnVBMFOTYtvdtl/OaFHeVQP1LfBETcDni4VcPQ7teqBFnmqqfxxHFQqQpnpwP7QVQ==";
         };
+        _Cbj9oxE5 = {
+            "id" = "Cbj9oxE5";
+            "file" = "mochipets-0.34.3.jar";
+            "hash" = "sha512-0wJAdZGy9TxlMtIxZUvOxqce6fGuF3dnX3NBmVAfn2FaZuz3/YdcS/JyRRkpFs4lx5SXSBKnDAvmpz20FIC0eA==";
+        };
+        _Ru1TXyDG = {
+            "id" = "Ru1TXyDG";
+            "file" = "mochipets-0.34.3+26.2.jar";
+            "hash" = "sha512-XzAjdvEcbjSswYoOr4R/4Qr9kkWeLoa9RU8Yga6AYmriVvxExX4cxQtBbiGYPT7XsH5jLPonydpE9YLZEYyoSg==";
+        };
+        _yBiRzh8z = {
+            "id" = "yBiRzh8z";
+            "file" = "mochipets-0.34.3+26.3.jar";
+            "hash" = "sha512-v3ZGkc/Pe4mdQDCLNNgPjuHeXhwZxhiQ6kAunZZV3FkE6N5HustaMAMRjjIG+tBZEYNkfpSyYfRZVaFj1LxwzQ==";
+        };
+        _3JhqQUmg = {
+            "id" = "3JhqQUmg";
+            "file" = "mochipets-0.34.3+26.4.jar";
+            "hash" = "sha512-bJb87TBQyrq+sNzmmdr8PeTnZgOIpj7PrSqbXXnUK9Ptzvlv1zGq4vO18sVGOiEkGIw0h/XzAVbQAeKjRgXb/Q==";
+        };
     in {
         "GM5Gquye" = _GM5Gquye;
         "YqD6tHAw" = _YqD6tHAw;
@@ -800,10 +820,14 @@ let
         "ZqRZudwL" = _ZqRZudwL;
         "JozTDi03" = _JozTDi03;
         "6dqcgr9r" = _6dqcgr9r;
-        "fabric-26.1.2" = _Se6lABfJ;
-        "fabric-26.2" = _ZqRZudwL;
-        "fabric-26.3" = _JozTDi03;
-        "fabric-26.4" = _6dqcgr9r;
+        "Cbj9oxE5" = _Cbj9oxE5;
+        "Ru1TXyDG" = _Ru1TXyDG;
+        "yBiRzh8z" = _yBiRzh8z;
+        "3JhqQUmg" = _3JhqQUmg;
+        "fabric-26.1.2" = _Cbj9oxE5;
+        "fabric-26.2" = _Ru1TXyDG;
+        "fabric-26.3" = _yBiRzh8z;
+        "fabric-26.4" = _3JhqQUmg;
         "pkg-0.1.0" = _GM5Gquye;
         "pkg-0.2.0" = _YqD6tHAw;
         "pkg-0.2.1" = _4pgsR5j6;
@@ -937,7 +961,11 @@ let
         "pkg-0.34.2+26.2" = _ZqRZudwL;
         "pkg-0.34.2+26.3" = _JozTDi03;
         "pkg-0.34.2+26.4" = _6dqcgr9r;
-        "default" = _6dqcgr9r;
+        "pkg-0.34.3" = _Cbj9oxE5;
+        "pkg-0.34.3+26.2" = _Ru1TXyDG;
+        "pkg-0.34.3+26.3" = _yBiRzh8z;
+        "pkg-0.34.3+26.4" = _3JhqQUmg;
+        "default" = _3JhqQUmg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adorable-mochi-pets";

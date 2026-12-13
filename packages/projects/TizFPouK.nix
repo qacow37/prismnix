@@ -196,6 +196,11 @@ let
             "file" = "CustomNameTags-2.0.0+26.3.jar";
             "hash" = "sha512-gwDFb01pMoY6yjPlDWBErCfwQ5Uf7gMfK141zrV+Akosmrxv/GjSAom4cxnX6xaMsKyyifCa1Bn6W/Q16uwkaw==";
         };
+        _Z0OA7PcM = {
+            "id" = "Z0OA7PcM";
+            "file" = "CustomNameTags-2.1.0+26.4.jar";
+            "hash" = "sha512-mTDtLHp6TwHuaWLMKvckTpT2eu4vo0ZTYJjCNkm5G532qUTjie8Hq3bSSF5s3oGdWTWa0hbvfqVqUlF6xd26xQ==";
+        };
     in {
         "LFeqaaA4" = _LFeqaaA4;
         "tEEhbdME" = _tEEhbdME;
@@ -236,6 +241,7 @@ let
         "c0oULd8i" = _c0oULd8i;
         "zKfQUMpj" = _zKfQUMpj;
         "IeCVVCPA" = _IeCVVCPA;
+        "Z0OA7PcM" = _Z0OA7PcM;
         "fabric-1.20.2" = _3Syt0sn3;
         "fabric-1.20.4" = _ndvkFw8x;
         "fabric-1.20" = _G8DXQ77C;
@@ -260,6 +266,7 @@ let
         "fabric-26.1.2" = _2qq4xOjf;
         "fabric-26.2" = _zKfQUMpj;
         "fabric-26.3" = _IeCVVCPA;
+        "fabric-26.4" = _Z0OA7PcM;
         "pkg-0.1.0" = _LFeqaaA4;
         "pkg-0.1.1" = _tEEhbdME;
         "pkg-0.1.2" = _C5Ka9psn;
@@ -295,7 +302,8 @@ let
         "pkg-1.5.2+26.2" = _c0oULd8i;
         "pkg-2.0.0-beta.1+26.2" = _zKfQUMpj;
         "pkg-2.0.0+26.3" = _IeCVVCPA;
-        "default" = _IeCVVCPA;
+        "pkg-2.1.0+26.4" = _Z0OA7PcM;
+        "default" = _Z0OA7PcM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "customnametags";

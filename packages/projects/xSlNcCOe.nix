@@ -196,6 +196,16 @@ let
             "file" = "nanite-library-neoforge-26.1.2.7.jar";
             "hash" = "sha512-JUQ+0xlE6RaZW2dCIvr7if0puudsqXNw6B9GrgKOtMKILHTHMngchtvJBeTxvepftUrfb6jzel9GX4f+PeNRfQ==";
         };
+        _UBcJoyA4 = {
+            "id" = "UBcJoyA4";
+            "file" = "nanite-library-fabric-26.4.0.1.jar";
+            "hash" = "sha512-qzj2IYSs7CGqgHlWIHiTdox8QtRen3eNvUp4DHM6Al7R575mSr6lvGaf0x4VXL4HWLe5tj3GHtl134X+liXipA==";
+        };
+        _AwGfnmkN = {
+            "id" = "AwGfnmkN";
+            "file" = "nanite-library-neoforge-26.4.0.1.jar";
+            "hash" = "sha512-j1SpXZaDB5qJOvsSOEYHjfmg69Gtcu7JQS8x6HVofHNYV2vtpjEoValwbsfeoRJbx44oWyHcIOALYABhtGkx+A==";
+        };
     in {
         "JZVHPtZc" = _JZVHPtZc;
         "2UnMIS2L" = _2UnMIS2L;
@@ -236,16 +246,20 @@ let
         "qESMXQhA" = _qESMXQhA;
         "r2TdQZew" = _r2TdQZew;
         "mGVaNjJK" = _mGVaNjJK;
+        "UBcJoyA4" = _UBcJoyA4;
+        "AwGfnmkN" = _AwGfnmkN;
         "neoforge-26.1" = _mGVaNjJK;
         "neoforge-26.1.1" = _mGVaNjJK;
         "neoforge-26.1.2" = _mGVaNjJK;
         "neoforge-26.2" = _AesNqKdy;
         "neoforge-26.3" = _FC2lGNc0;
+        "neoforge-26.4" = _AwGfnmkN;
         "fabric-26.1" = _r2TdQZew;
         "fabric-26.1.1" = _r2TdQZew;
         "fabric-26.1.2" = _r2TdQZew;
         "fabric-26.2" = _8ir1C24I;
         "fabric-26.3" = _qBlAf6w2;
+        "fabric-26.4" = _UBcJoyA4;
         "pkg-26.1.1.1" = _2UnMIS2L;
         "pkg-26.1.2.1" = _DHorlvOO;
         "pkg-26.1.2.2" = _Kh918YgT;
@@ -262,7 +276,8 @@ let
         "pkg-26.3.0.6" = _FC2lGNc0;
         "pkg-26.2.0.2" = _AesNqKdy;
         "pkg-26.1.2.7" = _mGVaNjJK;
-        "default" = _mGVaNjJK;
+        "pkg-26.4.0.1" = _AwGfnmkN;
+        "default" = _AwGfnmkN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nanite-library";

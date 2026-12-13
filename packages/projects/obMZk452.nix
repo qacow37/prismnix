@@ -116,6 +116,21 @@ let
             "file" = "BCLib-20.0.19.jar";
             "hash" = "sha512-aQR1SJbr+cK9+AO+wcsg+MHKXxzsHUD+d7MbdZrb5qRjc+hG/TDEGx98A85UFZBj0LTYwEq3b+9zAO5UZb6r1g==";
         };
+        _FiXvRbFh = {
+            "id" = "FiXvRbFh";
+            "file" = "bclib-20.0.19.jar";
+            "hash" = "sha512-Ae2enT9at84NGiAGCKgp2VALElCXHOsrEY4jD74NUwzghUK1AC73vdGxpfSZggmow8+QyISBlcqVT1EOn5rZqA==";
+        };
+        _ohvU1LCz = {
+            "id" = "ohvU1LCz";
+            "file" = "bclib-20.0.20.jar";
+            "hash" = "sha512-h+qcKHuVL2Bg/9+aRgFXns+2US6eiNjRBoMnrZHIqlzOx4tfFeiNWzIooUfTye/ZFLvZzDqbbY63BFgyXovWqQ==";
+        };
+        _A9zwXpvG = {
+            "id" = "A9zwXpvG";
+            "file" = "bclib-20.0.21.jar";
+            "hash" = "sha512-aLsa0zukfyhOO9UkfOPTuHe7km0AUVeIG0dYeMdjitzVOsIDImPd9ZvH1HSz59+5nPVeYSKdwT55ARTZrwkFGw==";
+        };
     in {
         "BihAwamG" = _BihAwamG;
         "j1k5uYYe" = _j1k5uYYe;
@@ -140,12 +155,15 @@ let
         "9kRMmYt6" = _9kRMmYt6;
         "6CnHwStt" = _6CnHwStt;
         "zNeXjPyh" = _zNeXjPyh;
-        "forge-1.20.1" = _zNeXjPyh;
+        "FiXvRbFh" = _FiXvRbFh;
+        "ohvU1LCz" = _ohvU1LCz;
+        "A9zwXpvG" = _A9zwXpvG;
+        "forge-1.20.1" = _A9zwXpvG;
         "forge-1.20" = _coQHaq3L;
         "fabric-1.20" = _CtuQJdGi;
-        "fabric-1.20.1" = _9kRMmYt6;
+        "fabric-1.20.1" = _FiXvRbFh;
         "quilt-1.20" = _CtuQJdGi;
-        "quilt-1.20.1" = _9kRMmYt6;
+        "quilt-1.20.1" = _FiXvRbFh;
         "pkg-20.0.1" = _BihAwamG;
         "pkg-20.0.2" = _j1k5uYYe;
         "pkg-20.0.3" = _648XJxmC;
@@ -169,7 +187,10 @@ let
         "pkg-20.0.18-fabric" = _9kRMmYt6;
         "pkg-20.0.18" = _6CnHwStt;
         "pkg-20.0.19" = _zNeXjPyh;
-        "default" = _zNeXjPyh;
+        "pkg-20.0.19-fabric" = _FiXvRbFh;
+        "pkg-20.0.20" = _ohvU1LCz;
+        "pkg-20.0.21" = _A9zwXpvG;
+        "default" = _A9zwXpvG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bclib-forge";

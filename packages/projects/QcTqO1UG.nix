@@ -46,6 +46,11 @@ let
             "file" = "nobrokenarmor-2.0+mc26.3-neoforge.jar";
             "hash" = "sha512-BR6Zd2qnh3PsyLbjsBe2EbrzCfhXNh6WMJtcdXFR12a/F3b8hVJT2hF0ir2Z/SX0vUSeciy59WUh6z77JYU2oQ==";
         };
+        _eTBkj6c0 = {
+            "id" = "eTBkj6c0";
+            "file" = "nobrokenarmor-mc26.3-2.1.jar";
+            "hash" = "sha512-K/tYYYa3RKKfZ/cOZjknN4GSd67/XceWV06UQhwJtCcSUS46e3nXLqr2pvUdKem/QC/SSskKX0XLSP2uks8D4A==";
+        };
     in {
         "adLIw9Lw" = _adLIw9Lw;
         "yMACqzif" = _yMACqzif;
@@ -56,6 +61,7 @@ let
         "9vvRHRaz" = _9vvRHRaz;
         "D0d9bgUI" = _D0d9bgUI;
         "lsiMfDri" = _lsiMfDri;
+        "eTBkj6c0" = _eTBkj6c0;
         "fabric-1.19.2" = _adLIw9Lw;
         "fabric-1.20.1" = _yMACqzif;
         "fabric-1.20.5" = _LBLqC08J;
@@ -68,12 +74,14 @@ let
         "fabric-26.1.2" = _9vvRHRaz;
         "fabric-26.2" = _9vvRHRaz;
         "fabric-26.3-snapshot-9" = _D0d9bgUI;
+        "fabric-26.3" = _eTBkj6c0;
         "neoforge-26.3" = _lsiMfDri;
         "pkg-1.0.0" = _BdUrvLUh;
         "pkg-1.0.1+mc26.2" = _9vvRHRaz;
         "pkg-2.0" = _D0d9bgUI;
         "pkg-2.0+mc26.3-neoforge" = _lsiMfDri;
-        "default" = _lsiMfDri;
+        "pkg-2.1" = _eTBkj6c0;
+        "default" = _eTBkj6c0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-broken-armor";

@@ -1181,6 +1181,16 @@ let
             "file" = "shulkerboxtooltip-fabric-5.4.3+26.3.jar";
             "hash" = "sha512-5cXcIuGn6zhqPjSZrR6gVx+ZklVNS7Aj3BKzqYniOJtl1L4zcZnKhCttGUgB8jQLzZdgB+tKt0QKO97EoPur8w==";
         };
+        _KdyofmCJ = {
+            "id" = "KdyofmCJ";
+            "file" = "shulkerboxtooltip-fabric-5.4.4+26.4.jar";
+            "hash" = "sha512-9wAOJ5ttvyFmk/VDgHmyV4Arp8wDTJlR6kAh8bjj1plVB7GGYW7Zyn1VbGtWfsMIlXyknGEQbvxM0iNfn3QsXg==";
+        };
+        _G95RLgdC = {
+            "id" = "G95RLgdC";
+            "file" = "shulkerboxtooltip-neoforge-5.4.4+26.4.jar";
+            "hash" = "sha512-VWn/1c0zfMftYgjAb4PH5CQ8I90dbIlyQeWFnGOJPyzC/7NdLgS1lhV4SHqJjPxgN+gK6axSWm6Q047JuTAIIw==";
+        };
     in {
         "APeGIMUT" = _APeGIMUT;
         "TOkSpH4I" = _TOkSpH4I;
@@ -1418,6 +1428,8 @@ let
         "woHKruB1" = _woHKruB1;
         "mt6otkUC" = _mt6otkUC;
         "60krd8u8" = _60krd8u8;
+        "KdyofmCJ" = _KdyofmCJ;
+        "G95RLgdC" = _G95RLgdC;
         "fabric-1.19" = _HKDGqnCy;
         "fabric-1.18.2" = _qJ3IREvK;
         "fabric-1.17.1" = _MzCb9KZP;
@@ -1447,6 +1459,7 @@ let
         "fabric-26.1.2" = _cCQDtoFu;
         "fabric-26.2" = _woHKruB1;
         "fabric-26.3" = _60krd8u8;
+        "fabric-26.4" = _KdyofmCJ;
         "forge-1.19" = _GlN8pQc1;
         "forge-1.19.1" = _GlN8pQc1;
         "forge-1.18.2" = _aFE2WIi6;
@@ -1486,6 +1499,7 @@ let
         "neoforge-26.1.2" = _Eq2lNUcF;
         "neoforge-26.2" = _kbaa4nc5;
         "neoforge-26.3" = _mt6otkUC;
+        "neoforge-26.4" = _G95RLgdC;
         "pkg-3.0.10+1.19" = _APeGIMUT;
         "pkg-3.0.10+1.18.2" = _TOkSpH4I;
         "pkg-3.0.5+1.17.1" = _MzCb9KZP;
@@ -1718,7 +1732,9 @@ let
         "pkg-5.4.3+26.2-fabric" = _woHKruB1;
         "pkg-5.4.3+26.3-neoforge" = _mt6otkUC;
         "pkg-5.4.3+26.3-fabric" = _60krd8u8;
-        "default" = _60krd8u8;
+        "pkg-5.4.4+26.4-fabric" = _KdyofmCJ;
+        "pkg-5.4.4+26.4-neoforge" = _G95RLgdC;
+        "default" = _G95RLgdC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shulkerboxtooltip";

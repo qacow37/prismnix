@@ -1091,6 +1091,121 @@ let
             "file" = "eslium-4.9.0+26.4.1-rc-1.jar";
             "hash" = "sha512-/Y7Birb1COQMSgErIgJEpf627e7j8h9C05A4FJKhin/9DMOxAubYdTA+jExglL/IFXAI+UKkddS0lyIPkOrsaA==";
         };
+        _7BszbrvR = {
+            "id" = "7BszbrvR";
+            "file" = "eslium-4.10.0-alpha+26.4.1-rc-1.jar";
+            "hash" = "sha512-wKZXSjQkXJ70c55KvlwqnbRylu4jkcdAdNyiY9vz4gFld75wVSsW3dgD2fA5srgoWp/0ILSSoGewNt7JjuAcbw==";
+        };
+        _bcSmTdxC = {
+            "id" = "bcSmTdxC";
+            "file" = "eslium-4.10.0-alpha+26.4.jar";
+            "hash" = "sha512-PflVK+aj0Q1lho2J+LCbbP9jDd2LQpCvH3kBoPohRtADzXQjgNrZdoIH5UVijsk7hIOnCIShEDySZE/EAQl+pw==";
+        };
+        _RVr8YON9 = {
+            "id" = "RVr8YON9";
+            "file" = "eslium-4.10.0-alpha+26.3.jar";
+            "hash" = "sha512-Xyp4pa5wx50kg47gCMlNwGLrjjn6Mjxq1mJnqHbbz8eAL90q1JNwwEVJCB7Q30fccIhy3szk5cZtcbA7YfiYaw==";
+        };
+        _Tfm6bwfp = {
+            "id" = "Tfm6bwfp";
+            "file" = "eslium-4.10.0-alpha+26.2.jar";
+            "hash" = "sha512-MLDDQgoX+foQ9fn2wga0neoaU4R42zb4hixtGZ52SlimwMpBZhB8LbY81SdnStEYNz+uSg1uoD/VYvJdPXWFyA==";
+        };
+        _QBozfy1g = {
+            "id" = "QBozfy1g";
+            "file" = "eslium-4.10.0-alpha+26.1.2.jar";
+            "hash" = "sha512-zQWsNIj4o9xU2qQm1DGM0xVGoZQazQV0TooYk58dJZzojC1rqQh6ACuMF1pSO3fjxTZblQ4mTDdO9bfxCFZNTQ==";
+        };
+        _PkzxiklU = {
+            "id" = "PkzxiklU";
+            "file" = "eslium-4.10.1-alpha+26.4.1-rc-1.jar";
+            "hash" = "sha512-uWJ6YbunhMI5Qm92TN9chvi0RGsvVmPdmVtOzjV8ERSvKip8fs83vUtpMBdvz82uQLv8qr1mOGjVzM6LYncBpQ==";
+        };
+        _3x2y02le = {
+            "id" = "3x2y02le";
+            "file" = "eslium-4.10.1-alpha+26.4.jar";
+            "hash" = "sha512-N2OJspTPvDth615h6oD6a5eCjz4eMpxN9VhTpZ6oAIGYWr4IYyWNn6WJI1WVD8VXfdfFpLFUj+Fc1qtrB9uwgw==";
+        };
+        _pLTuVUbM = {
+            "id" = "pLTuVUbM";
+            "file" = "eslium-4.10.1-alpha+26.3.jar";
+            "hash" = "sha512-8ELLKQnBwPN7AML4oKjr9wuKM9F8pzRmj5HZaEixm1BftSFIXLCrqdl0ZREgtzFZSzSjiYm5AxMZWcl4HQtd4A==";
+        };
+        _cVwXjwke = {
+            "id" = "cVwXjwke";
+            "file" = "eslium-4.10.1-alpha+26.2.jar";
+            "hash" = "sha512-0rKr4dshrWkDjoR2OZBTrOzo0ioe0tUeDaNE69rnRsfLafKm7wTmaAr3OBFh27c65U8TXFreQ0ZIPntaqx9hYQ==";
+        };
+        _tEOiOMKh = {
+            "id" = "tEOiOMKh";
+            "file" = "eslium-4.10.1-alpha+26.1.2.jar";
+            "hash" = "sha512-an+x+FgSYbRN5PVCNqhhPCwgzsS1r+GqLcqaUc5B9bChKTXbrwJg7GwuswoAHz9XqYTe9ukIkV67hlYKSMWjWQ==";
+        };
+        _bnegiqCt = {
+            "id" = "bnegiqCt";
+            "file" = "eslium-4.10.1-alpha+1.21.11.jar";
+            "hash" = "sha512-V13zB24uM5RJrEshMa/DOCuCuatul/vBrZL4qYfMqvWhbiz5L0CLJa9Q2HvNhcQQfQ0qylGrxnZn6iW2k/tG2w==";
+        };
+        _kqQkWaE2 = {
+            "id" = "kqQkWaE2";
+            "file" = "eslium-4.10.1-alpha+1.21.10.jar";
+            "hash" = "sha512-St2K0oB1lSFGFOGosoTlVFpy3q+gkoa6BxGDaLN8iBuqDn1L8x/9O3oiW2sL6bbnxQSMZTEIOb2fdgLLGodaCA==";
+        };
+        _F5y4e1J2 = {
+            "id" = "F5y4e1J2";
+            "file" = "eslium-4.10.1-alpha+1.21.8.jar";
+            "hash" = "sha512-HGZS14nyZtNGxr76A7/J1dcMsiRl7bOrXf7qdm8bcGjputXgXZlEYTm8P/BzB0sAh6nt5iLVxbCFGcSH4RNX5Q==";
+        };
+        _rSOOMCCw = {
+            "id" = "rSOOMCCw";
+            "file" = "eslium-4.10.1-alpha+1.21.5.jar";
+            "hash" = "sha512-tF7XHxE859StHOw8BdRfZOh1ZDykjRq1oNL9FahNkd1gMjL7snFzl8RekuC0A8MpVKIXUo8RnUiNwknEvnlRGw==";
+        };
+        _ainaPx3P = {
+            "id" = "ainaPx3P";
+            "file" = "eslium-4.10.2-alpha+1.21.5.jar";
+            "hash" = "sha512-UiGOJiRFENNPx3iMVMgVteaOHOcVm+kq+baauqSFdIGLzUyYabHiPGdF3dxrzKxHuVUTEs2eFYNt6w+DbP2bgA==";
+        };
+        _T5gFCAM5 = {
+            "id" = "T5gFCAM5";
+            "file" = "eslium-4.10.2-alpha+1.21.8.jar";
+            "hash" = "sha512-b3GCDpZ+p0XKXRHDosfl6vpbCXSijfBWa9cVnidRiD4soG1DD4gjT5zh7Ql1qvp5y+6fGQLQ/ltsXuYhbHPqew==";
+        };
+        _XHzFcwvY = {
+            "id" = "XHzFcwvY";
+            "file" = "eslium-4.10.2-alpha+1.21.10.jar";
+            "hash" = "sha512-13P4iyL1In/HwuoDjGWXTHC8O0951s/xU7ZbJhlXBv/re6ubiEOVv0BsbmOoIx//zEvUYnTppYWwm8WyxYbOow==";
+        };
+        _3i0Mwczz = {
+            "id" = "3i0Mwczz";
+            "file" = "eslium-4.10.2-alpha+1.21.11.jar";
+            "hash" = "sha512-Pc1dgTPTg+gJIv8+8AUApGRs1m/KHEvqPAuKcT3gfMWWugL6Zl4zJXYJaj388AAEtVrOtsdVcuOVZwbkFSPgnA==";
+        };
+        _KNnnR9F0 = {
+            "id" = "KNnnR9F0";
+            "file" = "eslium-4.10.2-alpha+26.1.2.jar";
+            "hash" = "sha512-tkfnem3c42kt6Au4+vjG/Xrb4s06F4OsFJ05oWdVqF5cNEN8QID1qi5VgcvL61Ub7dchVklcPLgBV+Zc1RT1/g==";
+        };
+        _xqzpdnaA = {
+            "id" = "xqzpdnaA";
+            "file" = "eslium-4.10.2-alpha+26.2.jar";
+            "hash" = "sha512-HMNjNXUrpkIijBh2YTQ//2m196aDsgZe2ePOKIC594CbbsNv7FAlHJjgEZKfYaPAfYOfzCDglKBbTab3ziCdKA==";
+        };
+        _rCcr1nmE = {
+            "id" = "rCcr1nmE";
+            "file" = "eslium-4.10.2-alpha+26.3.jar";
+            "hash" = "sha512-UMCvo4HqJD55/skMUxIL7NVO2iURejGWB01H1cktjB2FRKpUoYgBxF5s4taCTnxMmhkEaY1AfI/JPZu4MzqAeQ==";
+        };
+        _e3tQzcEk = {
+            "id" = "e3tQzcEk";
+            "file" = "eslium-4.10.2-alpha+26.4.jar";
+            "hash" = "sha512-tUsWjqlvS/6jWD5ZrFzDr6ClVt2OOWNbj+/46nyImZpQlCESK/P7p3EPKIEgxDYsR1iEoDFVaXN1wVtwPXNQ1A==";
+        };
+        _KLZi0cVr = {
+            "id" = "KLZi0cVr";
+            "file" = "eslium-4.10.2-alpha+26.4.1-rc-1.jar";
+            "hash" = "sha512-ldy+ww8QhU7vWhb8fuWSpDUj483tpmOCmtw2XgszpR39acE3g4ZMCccnjJmS76WFEyT4rNs6rlXbKrqsn+W3Ag==";
+        };
     in {
         "hMlp9vbD" = _hMlp9vbD;
         "Ki5T6AaR" = _Ki5T6AaR;
@@ -1310,22 +1425,45 @@ let
         "LWjDs8Io" = _LWjDs8Io;
         "BZltEzSm" = _BZltEzSm;
         "mskT2iH9" = _mskT2iH9;
-        "fabric-1.21.5" = _J8gW3Z46;
+        "7BszbrvR" = _7BszbrvR;
+        "bcSmTdxC" = _bcSmTdxC;
+        "RVr8YON9" = _RVr8YON9;
+        "Tfm6bwfp" = _Tfm6bwfp;
+        "QBozfy1g" = _QBozfy1g;
+        "PkzxiklU" = _PkzxiklU;
+        "3x2y02le" = _3x2y02le;
+        "pLTuVUbM" = _pLTuVUbM;
+        "cVwXjwke" = _cVwXjwke;
+        "tEOiOMKh" = _tEOiOMKh;
+        "bnegiqCt" = _bnegiqCt;
+        "kqQkWaE2" = _kqQkWaE2;
+        "F5y4e1J2" = _F5y4e1J2;
+        "rSOOMCCw" = _rSOOMCCw;
+        "ainaPx3P" = _ainaPx3P;
+        "T5gFCAM5" = _T5gFCAM5;
+        "XHzFcwvY" = _XHzFcwvY;
+        "3i0Mwczz" = _3i0Mwczz;
+        "KNnnR9F0" = _KNnnR9F0;
+        "xqzpdnaA" = _xqzpdnaA;
+        "rCcr1nmE" = _rCcr1nmE;
+        "e3tQzcEk" = _e3tQzcEk;
+        "KLZi0cVr" = _KLZi0cVr;
+        "fabric-1.21.5" = _ainaPx3P;
         "fabric-1.21" = _llQsTxnx;
         "fabric-1.21.1" = _llQsTxnx;
         "fabric-1.21.2" = _EIVTgfb2;
         "fabric-1.21.3" = _EIVTgfb2;
         "fabric-1.21.4" = _2NTgXNSo;
-        "fabric-1.21.6" = _CU6hXYEJ;
-        "fabric-1.21.7" = _CU6hXYEJ;
-        "fabric-1.21.8" = _CU6hXYEJ;
-        "fabric-1.21.9" = _IvxWmMSa;
-        "fabric-1.21.10" = _IvxWmMSa;
-        "fabric-1.21.11" = _ue4jd4lK;
-        "fabric-26.1" = _2DdeMBhW;
-        "fabric-26.1.1" = _2DdeMBhW;
-        "fabric-26.1.2" = _2DdeMBhW;
-        "fabric-26.2" = _1nLaXhKt;
+        "fabric-1.21.6" = _T5gFCAM5;
+        "fabric-1.21.7" = _T5gFCAM5;
+        "fabric-1.21.8" = _T5gFCAM5;
+        "fabric-1.21.9" = _XHzFcwvY;
+        "fabric-1.21.10" = _XHzFcwvY;
+        "fabric-1.21.11" = _3i0Mwczz;
+        "fabric-26.1" = _KNnnR9F0;
+        "fabric-26.1.1" = _KNnnR9F0;
+        "fabric-26.1.2" = _KNnnR9F0;
+        "fabric-26.2" = _xqzpdnaA;
         "fabric-26.3-snapshot-7" = _Sqk0s4bl;
         "fabric-26.3-snapshot-8" = _ZX2wccPn;
         "fabric-26.3-snapshot-9" = _Obh4Fpa9;
@@ -1336,7 +1474,7 @@ let
         "fabric-26.3-rc-1" = _GACNs6MS;
         "fabric-26.3-rc-2" = _R5TN1DiL;
         "fabric-26.3-rc-3" = _LS3pYb1A;
-        "fabric-26.3" = _LWjDs8Io;
+        "fabric-26.3" = _rCcr1nmE;
         "fabric-26.4-snapshot-1" = _YMVFJXFw;
         "fabric-26.4-snapshot-2" = _JXgDBqAW;
         "fabric-26.4-snapshot-3" = _xsFIozwO;
@@ -1352,25 +1490,25 @@ let
         "fabric-26.4-pre-3" = _j070BTUG;
         "fabric-26.4-rc-1" = _465tumNW;
         "fabric-26.4-rc-2" = _6VY7TNpj;
-        "fabric-26.4" = _BZltEzSm;
-        "fabric-26.4.1-rc-1" = _mskT2iH9;
+        "fabric-26.4" = _e3tQzcEk;
+        "fabric-26.4.1-rc-1" = _KLZi0cVr;
         "quilt-1.21" = _llQsTxnx;
         "quilt-1.21.1" = _llQsTxnx;
         "quilt-1.21.2" = _EIVTgfb2;
         "quilt-1.21.3" = _EIVTgfb2;
         "quilt-1.21.4" = _2NTgXNSo;
-        "quilt-1.21.5" = _J8gW3Z46;
-        "quilt-1.21.6" = _CU6hXYEJ;
-        "quilt-1.21.7" = _CU6hXYEJ;
-        "quilt-1.21.8" = _CU6hXYEJ;
-        "quilt-1.21.9" = _IvxWmMSa;
-        "quilt-1.21.10" = _IvxWmMSa;
-        "quilt-26.1" = _2DdeMBhW;
-        "quilt-26.1.1" = _2DdeMBhW;
-        "quilt-26.1.2" = _2DdeMBhW;
-        "quilt-26.2" = _1nLaXhKt;
+        "quilt-1.21.5" = _ainaPx3P;
+        "quilt-1.21.6" = _T5gFCAM5;
+        "quilt-1.21.7" = _T5gFCAM5;
+        "quilt-1.21.8" = _T5gFCAM5;
+        "quilt-1.21.9" = _XHzFcwvY;
+        "quilt-1.21.10" = _XHzFcwvY;
+        "quilt-26.1" = _KNnnR9F0;
+        "quilt-26.1.1" = _KNnnR9F0;
+        "quilt-26.1.2" = _KNnnR9F0;
+        "quilt-26.2" = _xqzpdnaA;
         "quilt-26.3-snapshot-7" = _Sqk0s4bl;
-        "quilt-1.21.11" = _ue4jd4lK;
+        "quilt-1.21.11" = _3i0Mwczz;
         "quilt-26.3-snapshot-8" = _ZX2wccPn;
         "quilt-26.3-snapshot-9" = _Obh4Fpa9;
         "quilt-26.3-snapshot-10" = _P56g0qmO;
@@ -1380,7 +1518,7 @@ let
         "quilt-26.3-rc-1" = _GACNs6MS;
         "quilt-26.3-rc-2" = _R5TN1DiL;
         "quilt-26.3-rc-3" = _LS3pYb1A;
-        "quilt-26.3" = _LWjDs8Io;
+        "quilt-26.3" = _rCcr1nmE;
         "quilt-26.4-snapshot-1" = _YMVFJXFw;
         "quilt-26.4-snapshot-2" = _JXgDBqAW;
         "quilt-26.4-snapshot-3" = _xsFIozwO;
@@ -1396,21 +1534,21 @@ let
         "quilt-26.4-pre-3" = _j070BTUG;
         "quilt-26.4-rc-1" = _465tumNW;
         "quilt-26.4-rc-2" = _6VY7TNpj;
-        "quilt-26.4" = _BZltEzSm;
-        "quilt-26.4.1-rc-1" = _mskT2iH9;
-        "forge-26.1" = _2DdeMBhW;
-        "forge-26.1.1" = _2DdeMBhW;
-        "forge-26.1.2" = _2DdeMBhW;
-        "forge-26.3" = _LWjDs8Io;
+        "quilt-26.4" = _e3tQzcEk;
+        "quilt-26.4.1-rc-1" = _KLZi0cVr;
+        "forge-26.1" = _KNnnR9F0;
+        "forge-26.1.1" = _KNnnR9F0;
+        "forge-26.1.2" = _KNnnR9F0;
+        "forge-26.3" = _rCcr1nmE;
         "forge-26.4-snapshot-4" = _nfDeSffq;
-        "forge-26.2" = _1nLaXhKt;
-        "forge-1.21.11" = _ue4jd4lK;
-        "forge-1.21.9" = _IvxWmMSa;
-        "forge-1.21.10" = _IvxWmMSa;
-        "forge-1.21.6" = _CU6hXYEJ;
-        "forge-1.21.7" = _CU6hXYEJ;
-        "forge-1.21.8" = _CU6hXYEJ;
-        "forge-1.21.5" = _J8gW3Z46;
+        "forge-26.2" = _xqzpdnaA;
+        "forge-1.21.11" = _3i0Mwczz;
+        "forge-1.21.9" = _XHzFcwvY;
+        "forge-1.21.10" = _XHzFcwvY;
+        "forge-1.21.6" = _T5gFCAM5;
+        "forge-1.21.7" = _T5gFCAM5;
+        "forge-1.21.8" = _T5gFCAM5;
+        "forge-1.21.5" = _ainaPx3P;
         "forge-1.21.4" = _2NTgXNSo;
         "forge-1.21.2" = _EIVTgfb2;
         "forge-1.21.3" = _EIVTgfb2;
@@ -1427,21 +1565,21 @@ let
         "forge-26.4-pre-3" = _j070BTUG;
         "forge-26.4-rc-1" = _465tumNW;
         "forge-26.4-rc-2" = _6VY7TNpj;
-        "forge-26.4" = _BZltEzSm;
-        "forge-26.4.1-rc-1" = _mskT2iH9;
-        "neoforge-26.1" = _2DdeMBhW;
-        "neoforge-26.1.1" = _2DdeMBhW;
-        "neoforge-26.1.2" = _2DdeMBhW;
-        "neoforge-26.3" = _LWjDs8Io;
+        "forge-26.4" = _e3tQzcEk;
+        "forge-26.4.1-rc-1" = _KLZi0cVr;
+        "neoforge-26.1" = _KNnnR9F0;
+        "neoforge-26.1.1" = _KNnnR9F0;
+        "neoforge-26.1.2" = _KNnnR9F0;
+        "neoforge-26.3" = _rCcr1nmE;
         "neoforge-26.4-snapshot-4" = _nfDeSffq;
-        "neoforge-26.2" = _1nLaXhKt;
-        "neoforge-1.21.11" = _ue4jd4lK;
-        "neoforge-1.21.9" = _IvxWmMSa;
-        "neoforge-1.21.10" = _IvxWmMSa;
-        "neoforge-1.21.6" = _CU6hXYEJ;
-        "neoforge-1.21.7" = _CU6hXYEJ;
-        "neoforge-1.21.8" = _CU6hXYEJ;
-        "neoforge-1.21.5" = _J8gW3Z46;
+        "neoforge-26.2" = _xqzpdnaA;
+        "neoforge-1.21.11" = _3i0Mwczz;
+        "neoforge-1.21.9" = _XHzFcwvY;
+        "neoforge-1.21.10" = _XHzFcwvY;
+        "neoforge-1.21.6" = _T5gFCAM5;
+        "neoforge-1.21.7" = _T5gFCAM5;
+        "neoforge-1.21.8" = _T5gFCAM5;
+        "neoforge-1.21.5" = _ainaPx3P;
         "neoforge-1.21.4" = _2NTgXNSo;
         "neoforge-1.21.2" = _EIVTgfb2;
         "neoforge-1.21.3" = _EIVTgfb2;
@@ -1458,8 +1596,8 @@ let
         "neoforge-26.4-pre-3" = _j070BTUG;
         "neoforge-26.4-rc-1" = _465tumNW;
         "neoforge-26.4-rc-2" = _6VY7TNpj;
-        "neoforge-26.4" = _BZltEzSm;
-        "neoforge-26.4.1-rc-1" = _mskT2iH9;
+        "neoforge-26.4" = _e3tQzcEk;
+        "neoforge-26.4.1-rc-1" = _KLZi0cVr;
         "pkg-0.0.0" = _hMlp9vbD;
         "pkg-0.1.0" = _Ki5T6AaR;
         "pkg-0.2.0" = _Glu3LsG3;
@@ -1514,7 +1652,10 @@ let
         "pkg-4.8.0-alpha" = _9Pn2MNBt;
         "pkg-4.9.0-alpha" = _8bysd7Lw;
         "pkg-4.9.0" = _mskT2iH9;
-        "default" = _mskT2iH9;
+        "pkg-4.10.0-alpha" = _QBozfy1g;
+        "pkg-4.10.1-alpha" = _rSOOMCCw;
+        "pkg-4.10.2-alpha" = _KLZi0cVr;
+        "default" = _KLZi0cVr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eslium";

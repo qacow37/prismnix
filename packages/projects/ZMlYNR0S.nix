@@ -166,6 +166,11 @@ let
             "file" = "ChunkyMcChunkFace-26.2-2.0.0.jar";
             "hash" = "sha512-0NfL2XXxHlqOH0XtQjP7SruWKKyy3rM+zzt0jdf+cgpiNidxJjGAwQExGJyrIMmFg4sueQExcc79KjBPzbekQQ==";
         };
+        _sTlMLCvr = {
+            "id" = "sTlMLCvr";
+            "file" = "ChunkyMcChunkFace-26.3-2.1.0.jar";
+            "hash" = "sha512-Tn+1THLNe14oRfjFQbkVHWkEvco90dzsGatGB7fYd7KlVvQTC2Q8mfgT5Sh5kYZejNpNVJta/oUQJ331mHFm0Q==";
+        };
     in {
         "bsH11oJY" = _bsH11oJY;
         "VsFAZQpb" = _VsFAZQpb;
@@ -200,6 +205,7 @@ let
         "mqKOdBCK" = _mqKOdBCK;
         "5BNuoyDm" = _5BNuoyDm;
         "LCo2KwYo" = _LCo2KwYo;
+        "sTlMLCvr" = _sTlMLCvr;
         "forge-1.18.2" = _8arGpinO;
         "forge-1.19.2" = _peZFyjw3;
         "forge-1.19.3" = _x6K7B3FX;
@@ -218,6 +224,7 @@ let
         "neoforge-1.21.11" = _mqKOdBCK;
         "neoforge-26.1.1" = _5BNuoyDm;
         "neoforge-26.2" = _LCo2KwYo;
+        "neoforge-26.3" = _sTlMLCvr;
         "pkg-0.3.0" = _bsH11oJY;
         "pkg-0.3.1" = _dT6EqLV0;
         "pkg-0.3.2" = _A7O8FrqO;
@@ -236,7 +243,8 @@ let
         "pkg-0.9.0" = _mqKOdBCK;
         "pkg-1.0.0" = _5BNuoyDm;
         "pkg-2.0.0" = _LCo2KwYo;
-        "default" = _LCo2KwYo;
+        "pkg-2.1.0" = _sTlMLCvr;
+        "default" = _sTlMLCvr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chunky-mcchunkface";

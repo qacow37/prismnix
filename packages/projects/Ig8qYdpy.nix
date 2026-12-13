@@ -116,6 +116,31 @@ let
             "file" = "KuvaLich-fabric-1.20.1-2.9.1.jar";
             "hash" = "sha512-fSJrKouEIt2t9uY6RS8nOOXOHh7dhnUWF3+aXtz3c3Dcj9W2Jw03oPe8A3fHxIQ4QHvq+GzCOocb9d54LNwVEw==";
         };
+        _TqsXJFR0 = {
+            "id" = "TqsXJFR0";
+            "file" = "KuvaLich-forge-1.20.1-2.9.2.jar";
+            "hash" = "sha512-0wtR8dztsF/8XYrfPuFY/hROV4mT+VtE7KL5GnSXYBQUhjnuOQTK13+oF9Z+63Y1WXNxbn/G638ReUD6QrvUuw==";
+        };
+        _3rl0tyO1 = {
+            "id" = "3rl0tyO1";
+            "file" = "KuvaLich-fabric-1.20.1-2.9.2.jar";
+            "hash" = "sha512-mdQUiOUT/fMRkD959zjlp5CStLwDRfo2GFcoLEBtg4bhFxPSBhBv1ioXzIhZavEFm8lzhgL7B9QExYfiZuIgKQ==";
+        };
+        _ZKNn03In = {
+            "id" = "ZKNn03In";
+            "file" = "KuvaLich-neoforge-1.21.1-2.9.2.jar";
+            "hash" = "sha512-SvTx/VSdtaLKzzROn5X1p3EspgTNi9EK6fezoAkw0WnfuK3vzof8zZPbEuElDtsUlOpg23czN+/KMHFqyttTcA==";
+        };
+        _4i3yFnLI = {
+            "id" = "4i3yFnLI";
+            "file" = "KuvaLich-fabric-1.21.1-2.9.2.jar";
+            "hash" = "sha512-3Om5q3uq1ERFwPGUhUWnPiB4Cx8V4J3kkQC9MT3Ifvf7Gwrrte9Hf6jQ3AwLuAetMld2BGMmRfZL7IxCAucf5g==";
+        };
+        _OEystuA7 = {
+            "id" = "OEystuA7";
+            "file" = "KuvaLich-1.12.2-2.9.2.jar";
+            "hash" = "sha512-Y59/GX/vQtPLzSafZTLB4GG8avtjhTl2rTsUvX7hWoAE1EjlOvdzhdeklZeZriWHwgxKrZvU2TsNYQ/FrYcX8w==";
+        };
     in {
         "p35pAe67" = _p35pAe67;
         "UVT4xnOg" = _UVT4xnOg;
@@ -140,11 +165,16 @@ let
         "2MlVlsaG" = _2MlVlsaG;
         "J2DA0res" = _J2DA0res;
         "kzyJTKi1" = _kzyJTKi1;
-        "forge-1.20.1" = _J2DA0res;
-        "forge-1.12.2" = _gVa88p4G;
-        "fabric-1.20.1" = _kzyJTKi1;
-        "fabric-1.21.1" = _2MlVlsaG;
-        "neoforge-1.21.1" = _noW3jT6E;
+        "TqsXJFR0" = _TqsXJFR0;
+        "3rl0tyO1" = _3rl0tyO1;
+        "ZKNn03In" = _ZKNn03In;
+        "4i3yFnLI" = _4i3yFnLI;
+        "OEystuA7" = _OEystuA7;
+        "forge-1.20.1" = _TqsXJFR0;
+        "forge-1.12.2" = _OEystuA7;
+        "fabric-1.20.1" = _3rl0tyO1;
+        "fabric-1.21.1" = _4i3yFnLI;
+        "neoforge-1.21.1" = _ZKNn03In;
         "pkg-2.0.0" = _UVT4xnOg;
         "pkg-2.1.0" = _tcYfvwla;
         "pkg-2.1.1" = _UItB5Yqv;
@@ -160,7 +190,8 @@ let
         "pkg-2.8.2" = _6qRX94ph;
         "pkg-2.9.0" = _jbCpXQk3;
         "pkg-2.9.1" = _kzyJTKi1;
-        "default" = _kzyJTKi1;
+        "pkg-2.9.2" = _OEystuA7;
+        "default" = _OEystuA7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kuvalich";

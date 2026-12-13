@@ -1926,6 +1926,56 @@ let
             "file" = "[MTR4]fangsu-mc1.20.4-FORGE-1.6.0-build20261211101437.jar";
             "hash" = "sha512-gtywwr9NfnIGv9FJYWQSdeyElkFB0Sbf5SV5WPwoLfEK1p6K+90iK87mWBVkFPuLL79py3NHiowi2CmVsqlgMg==";
         };
+        _QxzKuXKS = {
+            "id" = "QxzKuXKS";
+            "file" = "[MTR4]fangsu-mc1.18.2-FABRIC-1.6.0-fix1-build20261213114711.jar";
+            "hash" = "sha512-EaSHnOdhwMUyj+/hTM0lJwfR19Hb7B5R8/aQdP/Rn/F4DMh0UZbKAJxiJCGhMsLg8pFqgYkLWaVqAfVaTTJ3fw==";
+        };
+        _tAFo7c5l = {
+            "id" = "tAFo7c5l";
+            "file" = "[MTR4]fangsu-mc1.18.2-FORGE-1.6.0-fix1-build20261213114708.jar";
+            "hash" = "sha512-1RsL1Mb5fZ9fHlr8/Mi0+V+dP55tm5Bf5KfbfAeUwUh/7sd2FPOvUqPeybKiyuaHBdSUZl/0ChYGEmiF+hD8uQ==";
+        };
+        _hZ6HwJRS = {
+            "id" = "hZ6HwJRS";
+            "file" = "[MTR4]fangsu-mc1.19.2-FABRIC-1.6.0-fix1-build20261213115529.jar";
+            "hash" = "sha512-oNeSoHmmGuH38eSn+UFIKsSl+f674dmzI/6KACSdBnQoJAlhUdBrPJQDUEmXWef4TGwTMpTjudIL3wyk63LxSw==";
+        };
+        _zEtULC8f = {
+            "id" = "zEtULC8f";
+            "file" = "[MTR4]fangsu-mc1.19.2-FORGE-1.6.0-fix1-build20261213114711.jar";
+            "hash" = "sha512-l/lG0757Q92YB8Bn9tO0RGwV3XlfMiGkrRIPSxJz5f357vRTx/PiesVtiIbAOT7/RyF++M0imiy940E3wZJ5jQ==";
+        };
+        _YdudWrTx = {
+            "id" = "YdudWrTx";
+            "file" = "[MTR4]fangsu-mc1.19.4-FABRIC-1.6.0-fix1-build20261213112736.jar";
+            "hash" = "sha512-4ZIfujDITrIK73jeD7f0A8KYxMDfHnU8ma2JXRmuj5Ag/9vb5u9Gbdw7ZDtAXxiFZ6/7W9RooYEpLPOK+2TWJA==";
+        };
+        _yovW6QzR = {
+            "id" = "yovW6QzR";
+            "file" = "[MTR4]fangsu-mc1.19.4-FORGE-1.6.0-fix1-build20261213112731.jar";
+            "hash" = "sha512-mdO9EpYIzsjcUGJmZ2uVWO55P9xD+Mzv82H986B1HT8NA5yvuwjWkEkdl9RPeT2nHzrKl+pj1Bf5q/2SVS6hNg==";
+        };
+        _IN7cuVVw = {
+            "id" = "IN7cuVVw";
+            "file" = "[MTR4]fangsu-mc1.20.1-FABRIC-1.6.0-fix1-build20261213114711.jar";
+            "hash" = "sha512-WIlWEpOnUHP2oOL7LMhj7WGNW4oqAm321mLgqKvQNe1PhJDv01hl0BXBNgh9m0EKOsGSeTGpjO5iKoOeCbGomg==";
+        };
+        _2PGftCD8 = {
+            "id" = "2PGftCD8";
+            "file" = "[MTR4]fangsu-mc1.20.1-FORGE-1.6.0-fix1-build20261213115531.jar";
+            "hash" = "sha512-tsBansjqgO6jHq8QCnGN7JKElNQXfFIZKb/khQX1CNcjF0N0fjdZzuFS4hLvIWqSHJTtvrr/gemwMRaRlgf7JA==";
+        };
+        _mDGPvTdt = {
+            "id" = "mDGPvTdt";
+            "file" = "[MTR4]fangsu-mc1.20.4-FABRIC-1.6.0-fix1-build20261213114723.jar";
+            "hash" = "sha512-P5yJHPa7I+jl0461cmsPU9/MrtB9w9dDLKUZ2KWbmvJt+2Dc2BIbVTapdqDyTeTHvXCmCwCGKTdq2Bq1IpL+PQ==";
+        };
+        _Pz7JFHJg = {
+            "id" = "Pz7JFHJg";
+            "file" = "[MTR4]fangsu-mc1.20.4-FORGE-1.6.0-fix1-build20261213115530.jar";
+            "hash" = "sha512-WO0DgeCi/cHagBTKyOGXT7DNLHq5CG7Zd/GLCr9o3+mKVEIMQC6mxHT0oP7lFfZmzsuuaU6zZRveneI7wGlB3w==";
+        };
     in {
         "SjajWO5d" = _SjajWO5d;
         "XlHCi8el" = _XlHCi8el;
@@ -2312,18 +2362,28 @@ let
         "kva0seGF" = _kva0seGF;
         "dwfel7P8" = _dwfel7P8;
         "5YtARYub" = _5YtARYub;
-        "forge-1.20.1" = _kva0seGF;
-        "forge-1.18.2" = _vZma9vCI;
-        "forge-1.19.2" = _PvzyVALN;
+        "QxzKuXKS" = _QxzKuXKS;
+        "tAFo7c5l" = _tAFo7c5l;
+        "hZ6HwJRS" = _hZ6HwJRS;
+        "zEtULC8f" = _zEtULC8f;
+        "YdudWrTx" = _YdudWrTx;
+        "yovW6QzR" = _yovW6QzR;
+        "IN7cuVVw" = _IN7cuVVw;
+        "2PGftCD8" = _2PGftCD8;
+        "mDGPvTdt" = _mDGPvTdt;
+        "Pz7JFHJg" = _Pz7JFHJg;
+        "forge-1.20.1" = _2PGftCD8;
+        "forge-1.18.2" = _tAFo7c5l;
+        "forge-1.19.2" = _zEtULC8f;
         "forge-1.19.3" = _gO5WhJC8;
-        "forge-1.19.4" = _yzHlzUSt;
-        "forge-1.20.4" = _5YtARYub;
-        "fabric-1.20.1" = _DzmdQ6KJ;
-        "fabric-1.18.2" = _LSb6HlOL;
-        "fabric-1.19.2" = _Uzc9RInm;
+        "forge-1.19.4" = _yovW6QzR;
+        "forge-1.20.4" = _Pz7JFHJg;
+        "fabric-1.20.1" = _IN7cuVVw;
+        "fabric-1.18.2" = _QxzKuXKS;
+        "fabric-1.19.2" = _hZ6HwJRS;
         "fabric-1.19.3" = _J3cbuY3B;
-        "fabric-1.19.4" = _bufxBKId;
-        "fabric-1.20.4" = _dwfel7P8;
+        "fabric-1.19.4" = _YdudWrTx;
+        "fabric-1.20.4" = _mDGPvTdt;
         "pkg-0.1.1" = _XlHCi8el;
         "pkg-0.1.3" = _k4B0FAfr;
         "pkg-0.4.2" = _3JtbbPZq;
@@ -2700,7 +2760,17 @@ let
         "pkg-MTR4+1.6.0+forge.1.20.1" = _kva0seGF;
         "pkg-MTR4+1.6.0+fabric.1.20.4" = _dwfel7P8;
         "pkg-MTR4+1.6.0+forge.1.20.4" = _5YtARYub;
-        "default" = _5YtARYub;
+        "pkg-MTR4+1.6.0-fix1+fabric.1.18.2" = _QxzKuXKS;
+        "pkg-MTR4+1.6.0-fix1+forge.1.18.2" = _tAFo7c5l;
+        "pkg-MTR4+1.6.0-fix1+fabric.1.19.2" = _hZ6HwJRS;
+        "pkg-MTR4+1.6.0-fix1+forge.1.19.2" = _zEtULC8f;
+        "pkg-MTR4+1.6.0-fix1+fabric.1.19.4" = _YdudWrTx;
+        "pkg-MTR4+1.6.0-fix1+forge.1.19.4" = _yovW6QzR;
+        "pkg-MTR4+1.6.0-fix1+fabric.1.20.1" = _IN7cuVVw;
+        "pkg-MTR4+1.6.0-fix1+forge.1.20.1" = _2PGftCD8;
+        "pkg-MTR4+1.6.0-fix1+fabric.1.20.4" = _mDGPvTdt;
+        "pkg-MTR4+1.6.0-fix1+forge.1.20.4" = _Pz7JFHJg;
+        "default" = _Pz7JFHJg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fangsu-mtr-addon";
