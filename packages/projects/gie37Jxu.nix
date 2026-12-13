@@ -1176,6 +1176,16 @@ let
             "file" = "upgraded-iron-chests-1.5.1.jar";
             "hash" = "sha512-EF1/CO7qLs1eGbmLgb1YjdfCRvIn0UDlIEuuoa1RI+/gDbpS3DtIhdqpff8b4EAsoAdtTX49LIdQ0L23I6MZcQ==";
         };
+        _EwYpPYVG = {
+            "id" = "EwYpPYVG";
+            "file" = "upgraded-iron-chests-1.5.1.jar";
+            "hash" = "sha512-dNz+7EeB+w28ES5hjzCsg68V8KxuV7+l5LrPEq+2W3ZaYYu3+osRseXGWUZLz4gBd6UzyZtkkskjukpNRAm0uQ==";
+        };
+        _30G18caZ = {
+            "id" = "30G18caZ";
+            "file" = "upgraded-iron-chests-1.5.1.jar";
+            "hash" = "sha512-3pobixqDyhl1AfNPhLM0Gcj6YTer55zVSwVPM9k8c/ALFwLEHyaA5hW1/W+ZW0iUIziil22T6MsNgl9PZVWoHg==";
+        };
     in {
         "ojbS7WEV" = _ojbS7WEV;
         "pDWlCrje" = _pDWlCrje;
@@ -1412,6 +1422,8 @@ let
         "bnAVZ9K6" = _bnAVZ9K6;
         "M2BH9Plh" = _M2BH9Plh;
         "gQkiyTO8" = _gQkiyTO8;
+        "EwYpPYVG" = _EwYpPYVG;
+        "30G18caZ" = _30G18caZ;
         "neoforge-26.1" = _wcYiefBP;
         "neoforge-26.1.1" = _Knm7k8Qo;
         "neoforge-26.1.2" = _sFtQvYPb;
@@ -1435,7 +1447,7 @@ let
         "neoforge-1.20.4" = _PyxfWzFZ;
         "neoforge-1.20.5" = _XGVFKeP3;
         "neoforge-1.20.6" = _5XNzmC7e;
-        "neoforge-26.4" = _M2BH9Plh;
+        "neoforge-26.4" = _EwYpPYVG;
         "forge-26.1" = _S7Dsuv92;
         "forge-26.1.1" = _hDSuQao8;
         "forge-26.1.2" = _ES3HQx3H;
@@ -1458,7 +1470,7 @@ let
         "forge-1.20.3" = _4kW2xHh2;
         "forge-1.20.4" = _iBls8EZc;
         "forge-1.20.6" = _TDldpnNJ;
-        "forge-26.4" = _gQkiyTO8;
+        "forge-26.4" = _30G18caZ;
         "fabric-26.1" = _M9NX1gw3;
         "fabric-26.1.1" = _fYqjxdc6;
         "fabric-26.1.2" = _GYoITxVr;
@@ -1496,8 +1508,8 @@ let
         "pkg-1.7" = _Wae105Eh;
         "pkg-1.8" = _NZH4tZkc;
         "pkg-1.9" = _MLwLOGQm;
-        "pkg-1.5.1" = _gQkiyTO8;
-        "default" = _gQkiyTO8;
+        "pkg-1.5.1" = _30G18caZ;
+        "default" = _30G18caZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "upgraded-iron-chests";

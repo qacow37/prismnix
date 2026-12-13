@@ -266,6 +266,26 @@ let
             "file" = "betterscreens-4.0.6+26.3-fabric.jar";
             "hash" = "sha512-uOsQ2ahM4rxAvBaYWhYZkrdgXNdLPaMkN6qUVcHTGe3nzQHZudWP8B34G9+C7kFdb8/i2ezGrQzjkeOuz6lEzw==";
         };
+        _edPlqb4l = {
+            "id" = "edPlqb4l";
+            "file" = "betterscreens-4.1.0+1.8.9-fabric.jar";
+            "hash" = "sha512-hLDBT2B+H10/njdONLT2ffZ6ZC2Bt9pD/GSI/+fGvrEdp50WmkqqckWa33heev4KYrJpXgCssFx2RWIWOjhxxA==";
+        };
+        _i7pWxT3C = {
+            "id" = "i7pWxT3C";
+            "file" = "betterscreens-4.1.0+1.21.11-fabric.jar";
+            "hash" = "sha512-e9xLSCn+S5+N5fJSvbM4eMvnKYexit0Bl2ao8AhkTSLNQpDTP/jbXj8MJ9dcywWqytZf+pf+wnT6DTCCNIPYkQ==";
+        };
+        _Q9223fB5 = {
+            "id" = "Q9223fB5";
+            "file" = "betterscreens-4.1.0+26.3-fabric.jar";
+            "hash" = "sha512-v73a/9nrUzfYObxiZIdM9foewymrN7T2ruk5pWUtXTjl8FH93XEYmeVb2wLn6rF9hREvD7plIf33kKIlkE+9dg==";
+        };
+        _BcljrWxR = {
+            "id" = "BcljrWxR";
+            "file" = "betterscreens-4.1.0+26.4-fabric.jar";
+            "hash" = "sha512-uqDh60oSPSZVLG/qzc3mb/Q6aroN7oaZJuSPRH/E8YwZMjl1krjSMooJ+ACvsx9+wa/yWSdW9ExLkdtoxTMD6Q==";
+        };
     in {
         "f1s6jOAU" = _f1s6jOAU;
         "y6b3rm2N" = _y6b3rm2N;
@@ -320,15 +340,20 @@ let
         "CRm7Pqmq" = _CRm7Pqmq;
         "T9aae40V" = _T9aae40V;
         "eVRUQyUx" = _eVRUQyUx;
+        "edPlqb4l" = _edPlqb4l;
+        "i7pWxT3C" = _i7pWxT3C;
+        "Q9223fB5" = _Q9223fB5;
+        "BcljrWxR" = _BcljrWxR;
         "fabric-1.21.8" = _5kgvtbuE;
         "fabric-1.21.10" = _hjgJ1G8A;
-        "fabric-1.21.11" = _boPxQoML;
+        "fabric-1.21.11" = _i7pWxT3C;
         "fabric-26.1" = _CRm7Pqmq;
         "fabric-26.1.1" = _CRm7Pqmq;
         "fabric-26.1.2" = _CRm7Pqmq;
         "fabric-26.2" = _T9aae40V;
-        "fabric-26.3" = _eVRUQyUx;
-        "ornithe-1.8.9" = _FmsDiYZ1;
+        "fabric-26.3" = _Q9223fB5;
+        "fabric-26.4" = _BcljrWxR;
+        "ornithe-1.8.9" = _edPlqb4l;
         "pkg-1.0.1" = _f1s6jOAU;
         "pkg-2.0.0" = _y6b3rm2N;
         "pkg-2.0.1" = _7iYhvPUK;
@@ -362,7 +387,8 @@ let
         "pkg-4.0.4" = _JrxgYQZW;
         "pkg-4.0.5" = _ow0stVPd;
         "pkg-4.0.6" = _eVRUQyUx;
-        "default" = _eVRUQyUx;
+        "pkg-4.1.0" = _BcljrWxR;
+        "default" = _BcljrWxR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-screens";

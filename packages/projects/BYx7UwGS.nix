@@ -26,23 +26,31 @@ let
             "file" = "xaeros-biome-filter-1.1.2.jar";
             "hash" = "sha512-fzhH8rNeHxWlrv0YF6SaqeLGaxLzp0g3CEpBWP21C+m/7OXqgmyRj4LrFC0XOKi5rf0w3lDAKgD44TI9F3t4dg==";
         };
+        _Zb2D3U3f = {
+            "id" = "Zb2D3U3f";
+            "file" = "xaeros-biome-filter-1.1.2.jar";
+            "hash" = "sha512-cfQ+Uv3aJCPR1/SenEx+yR0xhIE5yZh1d3H8mfbtarIRwJiQ/ywQO4gF8HfwoP6oVkx7Ki+ok/rnY/ZqWhK4sA==";
+        };
     in {
         "kVJyD5B4" = _kVJyD5B4;
         "t6RSsfmj" = _t6RSsfmj;
         "gDeCPLsD" = _gDeCPLsD;
         "g84HIlET" = _g84HIlET;
         "A3tv4DOD" = _A3tv4DOD;
+        "Zb2D3U3f" = _Zb2D3U3f;
         "fabric-26.2" = _gDeCPLsD;
         "fabric-26.1" = _g84HIlET;
         "fabric-26.1.1" = _g84HIlET;
         "fabric-26.1.2" = _g84HIlET;
         "fabric-26.3" = _A3tv4DOD;
+        "fabric-26.4" = _Zb2D3U3f;
         "pkg-1.1.1" = _kVJyD5B4;
         "pkg-1.1.2" = _t6RSsfmj;
         "pkg-1.1.2+26.2" = _gDeCPLsD;
         "pkg-1.1.2+26.1.2" = _g84HIlET;
         "pkg-1.1.2+26.3" = _A3tv4DOD;
-        "default" = _A3tv4DOD;
+        "pkg-1.1.2+26.4" = _Zb2D3U3f;
+        "default" = _Zb2D3U3f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaeros-biome-filter";

@@ -191,6 +191,16 @@ let
             "file" = "Mekanism-Community-Edition-1.12.2-9.12.17-Core.jar";
             "hash" = "sha512-jnDzi+5vJtsL3KEfC30cRvlCQGPSKy6BGzUCRfOc7Ra2JaumO6NbHyIAz6dkfQC061l+CdkLB5HefpsRnxq1tg==";
         };
+        _1OxJXZSf = {
+            "id" = "1OxJXZSf";
+            "file" = "Mekanism-Community-Edition-1.7.10-9.10.53-Core.jar";
+            "hash" = "sha512-9L/ipW0U9u2ifqvk/htRv4RvBqlC6WOHJDozToFECd027hrORNi0A7e9UyBUmxHrWsCpXyJx1YSEvknI+cLg1Q==";
+        };
+        _MKNYqR08 = {
+            "id" = "MKNYqR08";
+            "file" = "Mekanism-Community-Edition-1.12.2-9.12.18-Core.jar";
+            "hash" = "sha512-2dTsAvm8qjWQGy/rMMbjQM4N5SPp3yNBuArPq+ha0swNz9bC2KBZFix+Z0y4HbWr28nF9hFodIHov8AKYjLJ6A==";
+        };
     in {
         "NcB3Kbmx" = _NcB3Kbmx;
         "VASWtEY4" = _VASWtEY4;
@@ -230,8 +240,10 @@ let
         "SuVfm9yx" = _SuVfm9yx;
         "sy79elfh" = _sy79elfh;
         "yzm7QpZI" = _yzm7QpZI;
-        "forge-1.7.10" = _sy79elfh;
-        "forge-1.12.2" = _yzm7QpZI;
+        "1OxJXZSf" = _1OxJXZSf;
+        "MKNYqR08" = _MKNYqR08;
+        "forge-1.7.10" = _1OxJXZSf;
+        "forge-1.12.2" = _MKNYqR08;
         "pkg-9.10.12" = _NcB3Kbmx;
         "pkg-9.10.13" = _VASWtEY4;
         "pkg-9.10.14" = _13qfmMMq;
@@ -270,7 +282,9 @@ let
         "pkg-9.12.16" = _SuVfm9yx;
         "pkg-9.10.52" = _sy79elfh;
         "pkg-9.12.17" = _yzm7QpZI;
-        "default" = _yzm7QpZI;
+        "pkg-9.10.53" = _1OxJXZSf;
+        "pkg-9.12.18" = _MKNYqR08;
+        "default" = _MKNYqR08;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mekanism-community-edition";

@@ -726,6 +726,21 @@ let
             "file" = "weaponmod-mc26.3-neoforge-1.1.3.jar";
             "hash" = "sha512-2P7K25C2Suzlm/ZM/PPfw7w6L4zeB3Ry4vYhtQnRrVfl1XIg/59OQmhCh/uQosCMS1jUeRb950TzXe4J0AJdUA==";
         };
+        _A7xnbXqu = {
+            "id" = "A7xnbXqu";
+            "file" = "weaponmod-mv-1.21_1.21.11-fabric-1.1.3.jar";
+            "hash" = "sha512-OAlBlh9fnWT4IQ1h7tEopjIhh6fd1ZF+X7YDv5LZ7oTUc1GfJU0FP+xoG29ykIpil8YK7wf02XKPy/OmvHfOhw==";
+        };
+        _Tg4BGFgE = {
+            "id" = "Tg4BGFgE";
+            "file" = "weaponmod-mv-26.1_26.3-fabric-1.1.3.jar";
+            "hash" = "sha512-pwuXP7LHwoBavk408PRXWiejyTeycrrKwymuHOTRU99cuRu0iDoF8ysD2Adneul0CU7m5AvYeXZd/LJAh1zRdw==";
+        };
+        _IqSor267 = {
+            "id" = "IqSor267";
+            "file" = "weaponmod-mv-1.20.1-fabric_forge-1.1.3.jar";
+            "hash" = "sha512-W8EZFF3ndlJGHhjB3sPLZiWfcvlc4lbeOwIom+MvtraTXlzH6F6fYAF78rDcDLZLizUoXrgDprvUn4D06XAY6A==";
+        };
     in {
         "lTRVERkh" = _lTRVERkh;
         "6xdDwoUl" = _6xdDwoUl;
@@ -872,26 +887,29 @@ let
         "xjWYQeR3" = _xjWYQeR3;
         "lymVdSRn" = _lymVdSRn;
         "rvSUIOFU" = _rvSUIOFU;
-        "fabric-1.21.11" = _UHc3uhKd;
-        "fabric-1.20.1" = _5PLCYqUO;
+        "A7xnbXqu" = _A7xnbXqu;
+        "Tg4BGFgE" = _Tg4BGFgE;
+        "IqSor267" = _IqSor267;
+        "fabric-1.21.11" = _A7xnbXqu;
+        "fabric-1.20.1" = _IqSor267;
         "fabric-1.20.4" = _vmxlgP6l;
-        "fabric-1.21" = _XLIPqvIA;
-        "fabric-1.21.1" = _Qi8sVB1w;
-        "fabric-1.21.3" = _YtF0jzGR;
-        "fabric-1.21.4" = _xkpYbu41;
-        "fabric-1.21.5" = _rDoNl4AV;
-        "fabric-1.21.6" = _tbcvJHMA;
-        "fabric-1.21.7" = _FAvvM5Tg;
-        "fabric-1.21.8" = _cau3QOOk;
-        "fabric-1.21.9" = _dPHb6DWI;
-        "fabric-1.21.10" = _47GKw4Oh;
-        "fabric-26.1" = _BkN1BSlC;
-        "fabric-26.1.1" = _7MdHJZOo;
-        "fabric-26.1.2" = _Hrjru7wU;
-        "fabric-26.2" = _BMRX2sLL;
+        "fabric-1.21" = _A7xnbXqu;
+        "fabric-1.21.1" = _A7xnbXqu;
+        "fabric-1.21.3" = _A7xnbXqu;
+        "fabric-1.21.4" = _A7xnbXqu;
+        "fabric-1.21.5" = _A7xnbXqu;
+        "fabric-1.21.6" = _A7xnbXqu;
+        "fabric-1.21.7" = _A7xnbXqu;
+        "fabric-1.21.8" = _A7xnbXqu;
+        "fabric-1.21.9" = _A7xnbXqu;
+        "fabric-1.21.10" = _A7xnbXqu;
+        "fabric-26.1" = _Tg4BGFgE;
+        "fabric-26.1.1" = _Tg4BGFgE;
+        "fabric-26.1.2" = _Tg4BGFgE;
+        "fabric-26.2" = _Tg4BGFgE;
         "fabric-1.19.4" = _JbL1G8e3;
-        "fabric-26.3" = _xjWYQeR3;
-        "forge-1.20.1" = _DsQd1SXy;
+        "fabric-26.3" = _Tg4BGFgE;
+        "forge-1.20.1" = _IqSor267;
         "forge-1.19.4" = _8TohBT7h;
         "neoforge-1.21" = _GV0dCz8O;
         "neoforge-1.21.1" = _OfPGtMUU;
@@ -913,7 +931,10 @@ let
         "pkg-1.1.0" = _LViYhh9f;
         "pkg-1.1.2" = _LO3f4Wft;
         "pkg-1.1.3" = _rvSUIOFU;
-        "default" = _rvSUIOFU;
+        "pkg-1.1.3+bundle-1.21_1.21.11" = _A7xnbXqu;
+        "pkg-1.1.3+bundle-26.1_26.3" = _Tg4BGFgE;
+        "pkg-1.1.3+bundle-1.20.1_1.20.1" = _IqSor267;
+        "default" = _IqSor267;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-enough-weapons";

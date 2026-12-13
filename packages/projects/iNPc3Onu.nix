@@ -1941,6 +1941,21 @@ let
             "file" = "NotEnoughItems-2.9.29-GTNH.jar";
             "hash" = "sha512-wdtm5IJL3Ur1gJPKTYI4UVWHsVf20MrHQ7z1Zc22iYqT6b22a2VG5cTol0a+dbyJGtLP1FcOC6NLk0602Lb8RQ==";
         };
+        _Vi5swffi = {
+            "id" = "Vi5swffi";
+            "file" = "NotEnoughItems-2.8.177-GTNH.jar";
+            "hash" = "sha512-HShTVzUMuSOIvsHLukaeN0MDaOMbpWawv5eYE7Esj4ZguM6w/sswdfVwd9emZ/1J2aXUp+uo8M7rymYWt5Yzxg==";
+        };
+        _W3eypZYv = {
+            "id" = "W3eypZYv";
+            "file" = "NotEnoughItems-2.9.30-GTNH.jar";
+            "hash" = "sha512-yhqt7YkbFhfWCFRAXoEgfLQ0DaST8V5x+mR/g/MaWd2h3OODhMDmqa7h5T7bdd7bgdw9Iq6aizLkMaN1MLVqdg==";
+        };
+        _hyrCKryx = {
+            "id" = "hyrCKryx";
+            "file" = "NotEnoughItems-2.8.178-GTNH.jar";
+            "hash" = "sha512-t9+bUVNasbP7iXRp+0wmravLfZWPwuJMxbwuGkV/OiNjbpu+IZwT4C2U4JTMgbGBbDg9yYQdJ1gvagMuhdGVPg==";
+        };
     in {
         "bdLObler" = _bdLObler;
         "BwC1togv" = _BwC1togv;
@@ -2330,7 +2345,10 @@ let
         "NHBtdUSI" = _NHBtdUSI;
         "caNpa3RA" = _caNpa3RA;
         "KyYdGP4V" = _KyYdGP4V;
-        "forge-1.7.10" = _KyYdGP4V;
+        "Vi5swffi" = _Vi5swffi;
+        "W3eypZYv" = _W3eypZYv;
+        "hyrCKryx" = _hyrCKryx;
+        "forge-1.7.10" = _hyrCKryx;
         "pkg-2.2.14-GTNH" = _bdLObler;
         "pkg-2.3.7-GTNH" = _BwC1togv;
         "pkg-2.3.10-GTNH" = _IFqJJuIT;
@@ -2718,7 +2736,10 @@ let
         "pkg-2.9.27-GTNH" = _NHBtdUSI;
         "pkg-2.9.28-GTNH" = _caNpa3RA;
         "pkg-2.9.29-GTNH" = _KyYdGP4V;
-        "default" = _KyYdGP4V;
+        "pkg-2.8.177-GTNH" = _Vi5swffi;
+        "pkg-2.9.30-GTNH" = _W3eypZYv;
+        "pkg-2.8.178-GTNH" = _hyrCKryx;
+        "default" = _hyrCKryx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "notenoughitems-unofficial";

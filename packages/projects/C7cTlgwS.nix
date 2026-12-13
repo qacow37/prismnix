@@ -576,6 +576,26 @@ let
             "file" = "HammerAnimations-1.21.1-21.1.57.2.jar";
             "hash" = "sha512-Bu5YMS9ZR3wvWM1RIqObmvSYnTU4MflTLVG5lbDrqtZFdoZeThYLXxx8sh4/gaMuu78cbgRF/lyu1bJ909gigQ==";
         };
+        _dPTjyRx9 = {
+            "id" = "dPTjyRx9";
+            "file" = "HammerAnimations-1.21.1-21.1.58.jar";
+            "hash" = "sha512-msPqLUAc4j5ntWjpu+h0L1dlthGM7G40RajpUQgXljdCA0MsVrCc4EGpDCyB4kaVw1YRoY0W5O4jVNMDwyvRsw==";
+        };
+        _uRfowYCr = {
+            "id" = "uRfowYCr";
+            "file" = "HammerAnimations-1.12.2-12.2.58.jar";
+            "hash" = "sha512-w/AHHvYV7Ozsy8OjAnRJLAlLJRa+eedyDFFkyZUyL6liGFaYmOJwh4Y1R2q+iIZWVZSHLB5OUbM17Y9oYIN+YA==";
+        };
+        _Y1tvf2uV = {
+            "id" = "Y1tvf2uV";
+            "file" = "HammerAnimations-1.20.1-20.1.58.jar";
+            "hash" = "sha512-0c50eFjMaOGzuEqQ+7VHK6nOxhukgtqDDJi1lDwXSya4KvXwFFnKZU3zOMobEt0I0p2Jh9YmoohWqxTqw5LDJQ==";
+        };
+        _kfhfpwe3 = {
+            "id" = "kfhfpwe3";
+            "file" = "HammerAnimations-1.21.1-21.1.58.1.jar";
+            "hash" = "sha512-9yoLB0lL6moRmAOJyZHngJ1idJE8pU9VnZeT0aN+YniokonNI+4OX9ba6JIP9kWsNk46mwvHZWrdtdOHmayDRw==";
+        };
     in {
         "YmW3TreR" = _YmW3TreR;
         "zOyz1s06" = _zOyz1s06;
@@ -692,15 +712,19 @@ let
         "4l8WFSUB" = _4l8WFSUB;
         "A0xk3efS" = _A0xk3efS;
         "QyF9waDI" = _QyF9waDI;
+        "dPTjyRx9" = _dPTjyRx9;
+        "uRfowYCr" = _uRfowYCr;
+        "Y1tvf2uV" = _Y1tvf2uV;
+        "kfhfpwe3" = _kfhfpwe3;
         "forge-1.19.2" = _OtCp8QSc;
-        "forge-1.12.2" = _4l8WFSUB;
+        "forge-1.12.2" = _uRfowYCr;
         "forge-1.19.3" = _yM9zmBih;
         "forge-1.19.4" = _yM9zmBih;
         "forge-1.16.5" = _bYpv2hp5;
-        "forge-1.20.1" = _5mJx2S6N;
-        "neoforge-1.20.1" = _5mJx2S6N;
+        "forge-1.20.1" = _Y1tvf2uV;
+        "neoforge-1.20.1" = _Y1tvf2uV;
         "neoforge-1.21" = _bgNIrN54;
-        "neoforge-1.21.1" = _QyF9waDI;
+        "neoforge-1.21.1" = _kfhfpwe3;
         "pkg-19.2.1" = _YmW3TreR;
         "pkg-20.1.1" = _zOyz1s06;
         "pkg-12.2.5" = _QthoS3OA;
@@ -816,7 +840,11 @@ let
         "pkg-12.2.57.1" = _4l8WFSUB;
         "pkg-21.1.57.1" = _A0xk3efS;
         "pkg-21.1.57.2" = _QyF9waDI;
-        "default" = _QyF9waDI;
+        "pkg-21.1.58" = _dPTjyRx9;
+        "pkg-12.2.58" = _uRfowYCr;
+        "pkg-20.1.58" = _Y1tvf2uV;
+        "pkg-21.1.58.1" = _kfhfpwe3;
+        "default" = _kfhfpwe3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hammer-animations";

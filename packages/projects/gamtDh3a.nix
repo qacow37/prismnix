@@ -31,6 +31,11 @@ let
             "file" = "valvesprint-1.5.jar";
             "hash" = "sha512-Wk/Z757PfCZghGYWiVhrSN6JWVZuby2Mo7vbA26AGUdxgF6DbKQvCV49e6n89H8CHTe4sGBl2tPerPqZ4ZOagw==";
         };
+        _S4mz5UKp = {
+            "id" = "S4mz5UKp";
+            "file" = "valvesprint-1.6.jar";
+            "hash" = "sha512-uQ3u95GRzRq/RXqY7eR46DPnPlAMAjsMMHpvZkx71F9VygIcqvcH/Z+yfqJXAAIm3auF5nQVr/uQBvMYgaKjTw==";
+        };
     in {
         "i1uNMx8H" = _i1uNMx8H;
         "OrcWx4wU" = _OrcWx4wU;
@@ -38,6 +43,7 @@ let
         "dVDsqkd1" = _dVDsqkd1;
         "UEihN194" = _UEihN194;
         "FeUqs8ae" = _FeUqs8ae;
+        "S4mz5UKp" = _S4mz5UKp;
         "fabric-1.16" = _oiWJZlwM;
         "fabric-1.16.1" = _oiWJZlwM;
         "fabric-1.16.2" = _oiWJZlwM;
@@ -75,13 +81,15 @@ let
         "fabric-1.21.11" = _oiWJZlwM;
         "fabric-26.2" = _UEihN194;
         "fabric-26.3" = _FeUqs8ae;
+        "fabric-26.4" = _S4mz5UKp;
         "pkg-1.0" = _i1uNMx8H;
         "pkg-1.1" = _OrcWx4wU;
         "pkg-1.2" = _oiWJZlwM;
         "pkg-1.3" = _dVDsqkd1;
         "pkg-1.4" = _UEihN194;
         "pkg-1.5" = _FeUqs8ae;
-        "default" = _FeUqs8ae;
+        "pkg-1.6" = _S4mz5UKp;
+        "default" = _S4mz5UKp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "valvesprint";

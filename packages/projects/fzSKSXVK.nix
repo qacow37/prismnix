@@ -776,6 +776,26 @@ let
             "file" = "SimpleBackups-26.3.1.jar";
             "hash" = "sha512-nvGa1X48W7So2revOrSDDKLvnE4q/uwxegStTyY8v5BfGQbzktbtagencA6bUBRlFI3V+Ut1r09ymV+3XN2RpA==";
         };
+        _NulKTPLn = {
+            "id" = "NulKTPLn";
+            "file" = "SimpleBackups-26.1.7.jar";
+            "hash" = "sha512-1hUqimXkwJVhovNL/CgOZzXQqTrf9vwim3jx2+nyMwUhna5GTx+Pj4tObHoL9FvIgJKlwuxugKp7bGPrrKcEPg==";
+        };
+        _o1PRG27H = {
+            "id" = "o1PRG27H";
+            "file" = "SimpleBackups-26.2.4.jar";
+            "hash" = "sha512-vKEHCw6p+FYwgB3YRqzKpk/unvM5UewR9R5KQrSC/tyCRR9d4bcVRsOEJ/F3Dmh7sQxZnRnpRw9kTWmrcvvXDQ==";
+        };
+        _RTa8TuDP = {
+            "id" = "RTa8TuDP";
+            "file" = "SimpleBackups-26.3.2.jar";
+            "hash" = "sha512-J0MfV++2eiDtIRYrC3slA3H/X/WHhGdStudPSB7pricAyq6jtPXzeFMkxyrEI07xImyYNs7GTgArJ0Pd/2hM/w==";
+        };
+        _YticotAZ = {
+            "id" = "YticotAZ";
+            "file" = "SimpleBackups-26.4.0.jar";
+            "hash" = "sha512-NI0moeusP0f8o/6dHP70EQrPW0jfw3yVi2Jn5x2mwbS5Tj3Fe0wRnBLvNF9EnlcltrfXPfaOflyp6FAldiNfIw==";
+        };
     in {
         "mcGHjbMj" = _mcGHjbMj;
         "OHZPnbGO" = _OHZPnbGO;
@@ -932,6 +952,10 @@ let
         "xx1uVJtd" = _xx1uVJtd;
         "pnyiaJxQ" = _pnyiaJxQ;
         "AKMINm7t" = _AKMINm7t;
+        "NulKTPLn" = _NulKTPLn;
+        "o1PRG27H" = _o1PRG27H;
+        "RTa8TuDP" = _RTa8TuDP;
+        "YticotAZ" = _YticotAZ;
         "forge-1.18.1" = _OHZPnbGO;
         "forge-1.18.2" = _llBk56FN;
         "forge-1.19" = _APq7Smui;
@@ -953,11 +977,12 @@ let
         "neoforge-1.21.9" = _VtzPy97R;
         "neoforge-1.21.10" = _VtzPy97R;
         "neoforge-1.21.11" = _lqiLxSLk;
-        "neoforge-26.1" = _CXxrVNUV;
-        "neoforge-26.1.1" = _CXxrVNUV;
-        "neoforge-26.1.2" = _CXxrVNUV;
-        "neoforge-26.2" = _xx1uVJtd;
-        "neoforge-26.3" = _AKMINm7t;
+        "neoforge-26.1" = _NulKTPLn;
+        "neoforge-26.1.1" = _NulKTPLn;
+        "neoforge-26.1.2" = _NulKTPLn;
+        "neoforge-26.2" = _o1PRG27H;
+        "neoforge-26.3" = _RTa8TuDP;
+        "neoforge-26.4" = _YticotAZ;
         "pkg-1.18.1-1.0.0" = _mcGHjbMj;
         "pkg-1.18.1-1.0.1" = _OHZPnbGO;
         "pkg-1.18.2-1.1.0" = _O9fXcoe9;
@@ -1113,7 +1138,11 @@ let
         "pkg-26.2.3" = _xx1uVJtd;
         "pkg-26.3.0" = _pnyiaJxQ;
         "pkg-26.3.1" = _AKMINm7t;
-        "default" = _AKMINm7t;
+        "pkg-26.1.7" = _NulKTPLn;
+        "pkg-26.2.4" = _o1PRG27H;
+        "pkg-26.3.2" = _RTa8TuDP;
+        "pkg-26.4.0" = _YticotAZ;
+        "default" = _YticotAZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-backups";

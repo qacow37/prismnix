@@ -231,6 +231,21 @@ let
             "file" = "inventorymanagement-forge-2.0.3+26.3.jar";
             "hash" = "sha512-Ir+vYYSG0C8LehF4GaRGl14oOIT3g9NtHss/T4BEQBFuwysCnLAWXPlnkxZXAKTnC08ignjemwSr9lOrA9arsw==";
         };
+        _pJtYrBi5 = {
+            "id" = "pJtYrBi5";
+            "file" = "inventorymanagement-forge-2.0.3+26.4.jar";
+            "hash" = "sha512-Fl66gwv1CM3Y0wD785L5dpRwZ+cXrOH96jnUxnNIUbg6AB4BDFLXVl7a48l/Q1Z063743927tVsdV0mS7kczMw==";
+        };
+        _mKYSrx0Y = {
+            "id" = "mKYSrx0Y";
+            "file" = "inventorymanagement-neoforge-2.0.3+26.4.jar";
+            "hash" = "sha512-3pgBVmmoGop68sxL57zMOmmevzD3g/RpOiJQAb94QaEPTr9r+gceH9ie74/GkjndElgDD85O485ePI7ESFAgSA==";
+        };
+        _iSHr8ctC = {
+            "id" = "iSHr8ctC";
+            "file" = "inventorymanagement-fabric-2.0.3+26.4.jar";
+            "hash" = "sha512-wYCzn/2F10pFMMsfXrff5JagBlYUr36E0Vsougp/M1EYixxj87hL2Xi+DqLhBsGdpjGcN2y4W5o/Eyq6NC9ghA==";
+        };
     in {
         "2Aap97V6" = _2Aap97V6;
         "FAyOlqbz" = _FAyOlqbz;
@@ -278,6 +293,9 @@ let
         "Oea858bg" = _Oea858bg;
         "OAkbMO3w" = _OAkbMO3w;
         "K3c65DM8" = _K3c65DM8;
+        "pJtYrBi5" = _pJtYrBi5;
+        "mKYSrx0Y" = _mKYSrx0Y;
+        "iSHr8ctC" = _iSHr8ctC;
         "fabric-1.18.2" = _3MKlFwlL;
         "fabric-1.19" = _r4z4a5NO;
         "fabric-1.19.1" = _r4z4a5NO;
@@ -308,6 +326,7 @@ let
         "fabric-26.1.2" = _DYaQQBiQ;
         "fabric-26.2" = _PxZPDukH;
         "fabric-26.3" = _OAkbMO3w;
+        "fabric-26.4" = _iSHr8ctC;
         "quilt-1.18.2" = _3MKlFwlL;
         "quilt-1.19" = _r4z4a5NO;
         "quilt-1.19.1" = _r4z4a5NO;
@@ -338,16 +357,19 @@ let
         "quilt-26.1.2" = _DYaQQBiQ;
         "quilt-26.2" = _PxZPDukH;
         "quilt-26.3" = _OAkbMO3w;
+        "quilt-26.4" = _iSHr8ctC;
         "forge-26.1" = _n4ThDM17;
         "forge-26.1.1" = _n4ThDM17;
         "forge-26.1.2" = _n4ThDM17;
         "forge-26.2" = _tsHm7gkG;
         "forge-26.3" = _K3c65DM8;
+        "forge-26.4" = _pJtYrBi5;
         "neoforge-26.1" = _tOtAR2U4;
         "neoforge-26.1.1" = _tOtAR2U4;
         "neoforge-26.1.2" = _tOtAR2U4;
         "neoforge-26.2" = _kQe0oimy;
         "neoforge-26.3" = _Oea858bg;
+        "neoforge-26.4" = _mKYSrx0Y;
         "pkg-1.0.0" = _2Aap97V6;
         "pkg-1.0.1" = _FAyOlqbz;
         "pkg-1.0.2+1.19" = _MqpshoGZ;
@@ -394,7 +416,10 @@ let
         "pkg-2.0.3+26.3-neoforge" = _Oea858bg;
         "pkg-2.0.3+26.3-fabric" = _OAkbMO3w;
         "pkg-2.0.3+26.3-forge" = _K3c65DM8;
-        "default" = _K3c65DM8;
+        "pkg-2.0.3+26.4-forge" = _pJtYrBi5;
+        "pkg-2.0.3+26.4-neoforge" = _mKYSrx0Y;
+        "pkg-2.0.3+26.4-fabric" = _iSHr8ctC;
+        "default" = _iSHr8ctC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "inventory-management";

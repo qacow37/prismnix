@@ -141,6 +141,16 @@ let
             "file" = "DungeonRunTracker-1.1.0+26.2.jar";
             "hash" = "sha512-qj98Aze0ySVIh8r8dsZhl53A0THrp4yeFq3xNHHfaZpZ6/Hk35GPmZ+z/51ay3Y3PZkUT72MKeaLdXbgeYA4GQ==";
         };
+        _dNcyt5je = {
+            "id" = "dNcyt5je";
+            "file" = "DungeonRunTracker-1.1.1+26.3.jar";
+            "hash" = "sha512-ccXqNLkA0ky9JnZ/b5xzrKpd5/WUy6a5qjzLo5//R5T0tVCtvCI9g7J9PF4dmDpZKjglvMi8tysm/EIdpCYJ1Q==";
+        };
+        _4lL6ztqO = {
+            "id" = "4lL6ztqO";
+            "file" = "DungeonRunTracker-1.1.1+26.2.jar";
+            "hash" = "sha512-QzxTUI9W3BVghSLoBDXlMmVxoQD6XYEPD7nrvIH2Tf7/E+ofie1iKgMhIZ9F+N5hJnHMazOUWssiSdtIWj+Uhg==";
+        };
     in {
         "InWSDxgf" = _InWSDxgf;
         "xW4XdBRi" = _xW4XdBRi;
@@ -170,10 +180,12 @@ let
         "zFfDpU2R" = _zFfDpU2R;
         "qGZdB7zK" = _qGZdB7zK;
         "PEBBT91y" = _PEBBT91y;
+        "dNcyt5je" = _dNcyt5je;
+        "4lL6ztqO" = _4lL6ztqO;
         "fabric-1.21.11" = _W4JQ3tWp;
         "fabric-26.1.2" = _qs9BmjOn;
-        "fabric-26.2" = _PEBBT91y;
-        "fabric-26.3" = _qGZdB7zK;
+        "fabric-26.2" = _4lL6ztqO;
+        "fabric-26.3" = _dNcyt5je;
         "pkg-1.0.0" = _InWSDxgf;
         "pkg-1.0.1" = _xW4XdBRi;
         "pkg-1.0.2+1.21.11" = _PYKrgtSU;
@@ -202,7 +214,9 @@ let
         "pkg-1.0.11+26.2" = _zFfDpU2R;
         "pkg-1.1.0+26.3" = _qGZdB7zK;
         "pkg-1.1.0+26.2" = _PEBBT91y;
-        "default" = _PEBBT91y;
+        "pkg-1.1.1+26.3" = _dNcyt5je;
+        "pkg-1.1.1+26.2" = _4lL6ztqO;
+        "default" = _4lL6ztqO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "drt";

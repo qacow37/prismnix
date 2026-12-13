@@ -266,6 +266,11 @@ let
             "file" = "tpatools-1.2.21+mc26.3.jar";
             "hash" = "sha512-FbhIfjwMkH4t4DO0KYH97rfNK3h/lA+EMwZEj/jRUdMwEWjkhNfwWPhAUpOk1qveEDxcUkHMGl1W5Bn3ll15UQ==";
         };
+        _iOzdM1qA = {
+            "id" = "iOzdM1qA";
+            "file" = "TPAtools-fabric-1.2.2+mc26.4.jar";
+            "hash" = "sha512-rle7HouRhkBMmtUnkHrnL7pN+g60Y7fntJ2+oHdN6CIuz5MQZjcNp1L8vMQ/O78X1qKg80zNmZTYSVnJg4Tfeg==";
+        };
     in {
         "7QZP2e1x" = _7QZP2e1x;
         "nw7Kff4q" = _nw7Kff4q;
@@ -320,6 +325,7 @@ let
         "kE12tDsa" = _kE12tDsa;
         "Srdm2www" = _Srdm2www;
         "D5ngeqJ6" = _D5ngeqJ6;
+        "iOzdM1qA" = _iOzdM1qA;
         "forge-1.20.1" = _MYqh0gPk;
         "forge-1.20.2" = _MYqh0gPk;
         "forge-1.20.3" = _MYqh0gPk;
@@ -357,6 +363,7 @@ let
         "fabric-26.1.2" = _WXVi0bcY;
         "fabric-26.2" = _BJqkq6Ey;
         "fabric-26.3" = _jdaWr9hn;
+        "fabric-26.4" = _iOzdM1qA;
         "quilt-1.20" = _Wr3SAwzG;
         "quilt-1.20.1" = _Wr3SAwzG;
         "quilt-1.20.2" = _Wr3SAwzG;
@@ -424,7 +431,8 @@ let
         "pkg-1.2.21+mc1.21.11" = _kE12tDsa;
         "pkg-1.2.21+mc26.1-26.2" = _Srdm2www;
         "pkg-1.2.21+mc26.3" = _D5ngeqJ6;
-        "default" = _D5ngeqJ6;
+        "pkg-1.2.2+mc26.4" = _iOzdM1qA;
+        "default" = _iOzdM1qA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tpatools";

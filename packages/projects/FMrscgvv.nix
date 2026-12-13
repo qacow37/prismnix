@@ -61,6 +61,16 @@ let
             "file" = "td_end_crystal-fabric-26.3-1.0.3.jar";
             "hash" = "sha512-0nm1zJkrl2vLqa9GgTz/z1//qQSuuOUEMISLFr7sShvSu0p3yKuqSC00lCq7axN5bX4gsz04IA9tvCygmk8Fwg==";
         };
+        _EYfJ7vtt = {
+            "id" = "EYfJ7vtt";
+            "file" = "3d-end-crystal-1.0.3+26.4-neoforge.jar";
+            "hash" = "sha512-YssUYvYexY6IyWw5lNs4eR9hFDimSo6SySQ/vZNLLXWRo3gKMNhQx/FDL4pQNQNUXcLinJY9wEoHiy96BmVVMA==";
+        };
+        _PvZ87eDO = {
+            "id" = "PvZ87eDO";
+            "file" = "3d-end-crystal-1.0.3+26.4-fabric.jar";
+            "hash" = "sha512-WhwPkxnYo1jpyoRtpsXAnOArysxzsu4WT6lQojnQFKN/JIhC39qZSPk85sVPxo4L9GrWwOaEDstQQwBBbE7jqQ==";
+        };
     in {
         "UBycs3kF" = _UBycs3kF;
         "ptiKiaYq" = _ptiKiaYq;
@@ -74,6 +84,8 @@ let
         "dY4TP1PL" = _dY4TP1PL;
         "Vm3rL0mf" = _Vm3rL0mf;
         "VFhO50Ff" = _VFhO50Ff;
+        "EYfJ7vtt" = _EYfJ7vtt;
+        "PvZ87eDO" = _PvZ87eDO;
         "neoforge-26.1" = _Vm3rL0mf;
         "neoforge-26.1.1" = _Vm3rL0mf;
         "neoforge-26.1.2" = _Vm3rL0mf;
@@ -81,6 +93,7 @@ let
         "neoforge-1.21.1" = _CdYv4KD9;
         "neoforge-1.21.11" = _ljjnvG3G;
         "neoforge-26.3" = _Vm3rL0mf;
+        "neoforge-26.4" = _EYfJ7vtt;
         "fabric-26.1" = _VFhO50Ff;
         "fabric-26.1.1" = _VFhO50Ff;
         "fabric-26.1.2" = _VFhO50Ff;
@@ -88,11 +101,12 @@ let
         "fabric-1.21.1" = _GLUVKXZw;
         "fabric-1.21.11" = _scZUzgSq;
         "fabric-26.3" = _VFhO50Ff;
+        "fabric-26.4" = _PvZ87eDO;
         "pkg-1.0.0" = _ptiKiaYq;
         "pkg-1.0.1" = _pO4KkBSl;
         "pkg-1.0.2" = _dY4TP1PL;
-        "pkg-1.0.3" = _VFhO50Ff;
-        "default" = _VFhO50Ff;
+        "pkg-1.0.3" = _PvZ87eDO;
+        "default" = _PvZ87eDO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "td-end-crystal";

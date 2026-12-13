@@ -51,6 +51,26 @@ let
             "file" = "origins-enhanced-1.12.2+mc26.3.jar";
             "hash" = "sha512-Y0O4VUwg1VCHlh2NIGgbumpCw90emwzRe+YQfI+8lU1Er8QpHw4uYx9OqruDntfnKoVKr3Uf3q6Ljt6f94WjPg==";
         };
+        _Fog3lquF = {
+            "id" = "Fog3lquF";
+            "file" = "origins-enhanced-1.12.3+mc26.1.2.jar";
+            "hash" = "sha512-DtO3mj55XFosi1p7yu0cm+o1Jav1acPLitfXrNiK9pDm/QknZmuSzvTLHAKts3VYkUSSMDOM4W9W1h0G+nbD6g==";
+        };
+        _mgBnTrMZ = {
+            "id" = "mgBnTrMZ";
+            "file" = "origins-enhanced-1.12.3+mc26.2.jar";
+            "hash" = "sha512-MfLmNqgWsb53Hx/lCoeSoZYswwhFPxdrMioaS+8cXTEep3TfUhlzP/1Ow9fhHe2YZXIoxTz3D4FxAqaadUsQ1w==";
+        };
+        _TS8SPG3W = {
+            "id" = "TS8SPG3W";
+            "file" = "origins-enhanced-1.12.3+mc26.3.jar";
+            "hash" = "sha512-TudWpHbdUQi/eg1P9ysAcDqlwhC/gYrtXJLknyM1pZiTMCWTiaSw+HHn+PGoRn4uNGQ8oXA6jtb8/WqyjesPVQ==";
+        };
+        _lb4QZQGY = {
+            "id" = "lb4QZQGY";
+            "file" = "origins-enhanced-1.12.3+mc26.4.jar";
+            "hash" = "sha512-HM3zPbTrWkFvJ9sNDCnCV1A4R02BdGYZChSvlA2EwH6g7tylehsAdzY4V6oNtRlF0fiYNKSMjYzh/D3AxIFz7w==";
+        };
     in {
         "E1UGM4t2" = _E1UGM4t2;
         "jBN23kxg" = _jBN23kxg;
@@ -62,10 +82,15 @@ let
         "mQ15qGiS" = _mQ15qGiS;
         "hkiWiCwW" = _hkiWiCwW;
         "ElKD3Wyw" = _ElKD3Wyw;
+        "Fog3lquF" = _Fog3lquF;
+        "mgBnTrMZ" = _mgBnTrMZ;
+        "TS8SPG3W" = _TS8SPG3W;
+        "lb4QZQGY" = _lb4QZQGY;
         "fabric-1.21.11" = _E1UGM4t2;
-        "fabric-26.1.2" = _mQ15qGiS;
-        "fabric-26.2" = _hkiWiCwW;
-        "fabric-26.3" = _ElKD3Wyw;
+        "fabric-26.1.2" = _Fog3lquF;
+        "fabric-26.2" = _mgBnTrMZ;
+        "fabric-26.3" = _TS8SPG3W;
+        "fabric-26.4" = _lb4QZQGY;
         "pkg-1.11.0" = _E1UGM4t2;
         "pkg-1.12.0+mc26.1.2" = _jBN23kxg;
         "pkg-1.12.0+mc26.2" = _ocCbxl0F;
@@ -76,7 +101,11 @@ let
         "pkg-1.12.2+mc26.1.2" = _mQ15qGiS;
         "pkg-1.12.2+mc26.2" = _hkiWiCwW;
         "pkg-1.12.2+mc26.3" = _ElKD3Wyw;
-        "default" = _ElKD3Wyw;
+        "pkg-1.12.3+mc26.1.2" = _Fog3lquF;
+        "pkg-1.12.3+mc26.2" = _mgBnTrMZ;
+        "pkg-1.12.3+mc26.3" = _TS8SPG3W;
+        "pkg-1.12.3+mc26.4" = _lb4QZQGY;
+        "default" = _lb4QZQGY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "origin-enhanced";

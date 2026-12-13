@@ -91,6 +91,26 @@ let
             "file" = "astemirlib_re-1.21.1-forge-1.2.988-SNAPSHOT.jar";
             "hash" = "sha512-Zf8EEheJHXo89XFvuFMoCjz34eqkEJB9Rska1N4uXy7IqM7I9saasP0oSGAKR40PhoukQz/2++grO1B0P3ilUg==";
         };
+        _2G2qkQA2 = {
+            "id" = "2G2qkQA2";
+            "file" = "astemirlib_re-1.21.1-forge-1.4.06-SNAPSHOT.jar";
+            "hash" = "sha512-M/uUX4uUvOl9gxDcmK6yHiO4wRgA2i9G6a+3yJ/+4d3xIq5Y/2MzwJ7gk+j8VCQRCd9J4i0OeVJ7Ty/BldJktg==";
+        };
+        _nmgnDJX6 = {
+            "id" = "nmgnDJX6";
+            "file" = "astemirlib_re-1.21.1-fabric-1.4.06-SNAPSHOT.jar";
+            "hash" = "sha512-3ryrQQ/cq7b9z6tli9AKDxKvAQlFCNY3HpYmarkwowN6wZRcBFUglxWCDqvH9g5OQT5jiw8RIsuH49Ne2IaICg==";
+        };
+        _jQbFCvyw = {
+            "id" = "jQbFCvyw";
+            "file" = "astemirlib_re-1.20.1-fabric-1.4.06-SNAPSHOT.jar";
+            "hash" = "sha512-RTG5lbIoHBh9lBkEfvix8JVuXXOhPg2CrcsmfStgIU+4IuV0exrRStEJKfqWX12ESmQIhmZU+0Nu7wH+TdjGhQ==";
+        };
+        _iWoXoZLU = {
+            "id" = "iWoXoZLU";
+            "file" = "astemirlib_re-1.20.1-forge-1.4.06-SNAPSHOT.jar";
+            "hash" = "sha512-41xxkNMMeqP4oLapdMedRqNyOJOa61IpOo5d4mIN4OGogWl0UcDd+tYffDttyiF81At6pZ8HjtNPzGSfXEZn7w==";
+        };
     in {
         "1af4tpbA" = _1af4tpbA;
         "2hh34jSZ" = _2hh34jSZ;
@@ -110,10 +130,14 @@ let
         "ytBLjQBC" = _ytBLjQBC;
         "OwQfaMME" = _OwQfaMME;
         "sRcfgtNX" = _sRcfgtNX;
-        "fabric-1.20.1" = _S0bOgXlm;
-        "fabric-1.21.1" = _OwQfaMME;
-        "forge-1.20.1" = _ytBLjQBC;
-        "neoforge-1.21.1" = _sRcfgtNX;
+        "2G2qkQA2" = _2G2qkQA2;
+        "nmgnDJX6" = _nmgnDJX6;
+        "jQbFCvyw" = _jQbFCvyw;
+        "iWoXoZLU" = _iWoXoZLU;
+        "fabric-1.20.1" = _jQbFCvyw;
+        "fabric-1.21.1" = _nmgnDJX6;
+        "forge-1.20.1" = _iWoXoZLU;
+        "neoforge-1.21.1" = _2G2qkQA2;
         "pkg-Fabric-1.20.1-1.2.984-SNAPSHOT" = _1af4tpbA;
         "pkg-Forge-1.20.1-1.2.984-SNAPSHOT" = _2hh34jSZ;
         "pkg-Fabric-1.21.1-1.2.984-SNAPSHOT" = _C5NRzrtB;
@@ -130,7 +154,11 @@ let
         "pkg-Forge-1.20.1-1.2.987-SNAPSHOT" = _ytBLjQBC;
         "pkg-Fabric-1.21.1-1.2.988-SNAPSHOT" = _OwQfaMME;
         "pkg-NeoForge-1.21.1-1.2.988-SNAPSHOT" = _sRcfgtNX;
-        "default" = _sRcfgtNX;
+        "pkg-NeoForge-1.21.1-1.4.06-SNAPSHOT" = _2G2qkQA2;
+        "pkg-Fabric-1.21.1-1.4.06-SNAPSHOT" = _nmgnDJX6;
+        "pkg-Fabric-1.20.1-1.4.06-SNAPSHOT" = _jQbFCvyw;
+        "pkg-Forge-1.20.1-1.4.06-SNAPSHOT" = _iWoXoZLU;
+        "default" = _iWoXoZLU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "astemir-re-lib";

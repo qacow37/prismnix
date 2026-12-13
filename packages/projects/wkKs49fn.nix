@@ -51,6 +51,16 @@ let
             "file" = "fox-friend-remastered-5.1.10.2-26.3+.jar";
             "hash" = "sha512-JAlq+t7xm5wPowYoe87HcUJJ2CxACwY/nUwmKL2gfQNElTEE327pLPeWhLNmt2VxrAzYr+vE07Y2pl4iVAfbbw==";
         };
+        _i8WmCYaJ = {
+            "id" = "i8WmCYaJ";
+            "file" = "fox-friend-remastered-5.1.11-26.3+.jar";
+            "hash" = "sha512-+oECJpjgpWfpgoigKz8oy8n6rYV7OhWk3Fce7EYvk9WDHLMerV5SJy8uS5+2N9taT68RczLNIxTdEBLGlFDIjg==";
+        };
+        _zzWfUVoZ = {
+            "id" = "zzWfUVoZ";
+            "file" = "fox-friend-remastered-5.1.11-26.4+.jar";
+            "hash" = "sha512-vgCK7KP/+tik8GhsvsnQR+iye44E1ABVVEGI2PLaBR3VFlDxBPUmjQIvUN6M7lU7xVoqlyr9bEIpuesdEcaLog==";
+        };
     in {
         "l2FiP52J" = _l2FiP52J;
         "iOLFyHH1" = _iOLFyHH1;
@@ -62,13 +72,16 @@ let
         "C0jFD41s" = _C0jFD41s;
         "qSl3hCmt" = _qSl3hCmt;
         "UqWVbKwf" = _UqWVbKwf;
+        "i8WmCYaJ" = _i8WmCYaJ;
+        "zzWfUVoZ" = _zzWfUVoZ;
         "fabric-1.21.11" = _NcsOon1B;
         "fabric-1.21.10" = _ChRWqzIg;
         "fabric-26.1" = _lJWCgKzi;
         "fabric-26.1.1" = _lJWCgKzi;
         "fabric-26.1.2" = _lJWCgKzi;
         "fabric-26.2" = _ewGm6ciW;
-        "fabric-26.3" = _UqWVbKwf;
+        "fabric-26.3" = _i8WmCYaJ;
+        "fabric-26.4" = _zzWfUVoZ;
         "pkg-5.1.8" = _l2FiP52J;
         "pkg-5.1.8.1" = _iOLFyHH1;
         "pkg-5.1.8.2" = _NcsOon1B;
@@ -76,7 +89,8 @@ let
         "pkg-5.1.10" = _C0jFD41s;
         "pkg-5.1.10.1" = _qSl3hCmt;
         "pkg-5.1.10.2" = _UqWVbKwf;
-        "default" = _UqWVbKwf;
+        "pkg-5.1.11" = _zzWfUVoZ;
+        "default" = _zzWfUVoZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fox-friend-remastered";

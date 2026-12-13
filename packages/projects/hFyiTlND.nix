@@ -151,6 +151,11 @@ let
             "file" = "blastproof-fabric-0.3.0+mc26.3.jar";
             "hash" = "sha512-QBCFUSWRklZbbgyX2DjA2YIkr96rjD4fX505d+3q+NX5ICbNLerJ+Bcj9r1J++LqoIl/JzwcReGJGjFxOrvdvA==";
         };
+        _Gf5k2itb = {
+            "id" = "Gf5k2itb";
+            "file" = "blastproof-fabric-0.3.0+mc26.4.jar";
+            "hash" = "sha512-lTfqCIzYb/7d9IgvwJF3vhml/lGY1nsvlu8z1LlrSRevdVIV2pWRsELw6iBXD2ZPp6KQvhF5JzE9X2r4Objazw==";
+        };
     in {
         "HkUGUOIU" = _HkUGUOIU;
         "j9ZrYVEl" = _j9ZrYVEl;
@@ -182,6 +187,7 @@ let
         "mj9Zw5kr" = _mj9Zw5kr;
         "UZo3c3AU" = _UZo3c3AU;
         "3Is5FNyV" = _3Is5FNyV;
+        "Gf5k2itb" = _Gf5k2itb;
         "fabric-1.21.4" = _7Dj3NCq5;
         "fabric-1.21.3" = _FHnh4wkp;
         "fabric-1.21.5" = _ZxFVHGzA;
@@ -196,6 +202,7 @@ let
         "fabric-26.1.2" = _cAH4Iqz6;
         "fabric-26.2" = _h03uCLvF;
         "fabric-26.3" = _3Is5FNyV;
+        "fabric-26.4" = _Gf5k2itb;
         "pkg-0.1.0+mc1.21.4" = _HkUGUOIU;
         "pkg-0.1.0+mc1.21.3" = _j9ZrYVEl;
         "pkg-0.1.0+mc1.21.5" = _EREfsdVA;
@@ -226,7 +233,8 @@ let
         "pkg-0.3.0+mc26.1" = _mj9Zw5kr;
         "pkg-0.3.0+mc26.1.1" = _UZo3c3AU;
         "pkg-0.3.0+mc26.3" = _3Is5FNyV;
-        "default" = _3Is5FNyV;
+        "pkg-0.3.0+mc26.4" = _Gf5k2itb;
+        "default" = _Gf5k2itb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blastproof";

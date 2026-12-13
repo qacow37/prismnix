@@ -71,6 +71,16 @@ let
             "file" = "MEMO-VELOCITY_V14_0_0.zip";
             "hash" = "sha512-u3AFCgNJqgwIsN5m3uIID34EQcsV7vRRrZkBV1rL10aE/y1s53Oml3UIdsxo17l7+C9hp4Hzzuk5iX/w9Aowcg==";
         };
+        _LivX04mu = {
+            "id" = "LivX04mu";
+            "file" = "MEMO VELOCITY V15.0.0.zip";
+            "hash" = "sha512-VhxgoKXVCt7eeAWa5j/LDosyBYTwh22/+Qp/xzu1+1IUhgkbRmViABt2LZ5ChOJabxwc8BYSen9xnQfzeAFfPA==";
+        };
+        _iRFuW3yf = {
+            "id" = "iRFuW3yf";
+            "file" = "MEMO VELOCITY V15.0.0.zip";
+            "hash" = "sha512-Zqd0b1B/MyBvOZYEeTf36X6yWyCIt68bMtv4BCVBKZdU8LvLkzSfV/MAo+Ga9XOhBF2LFJhmRrxmz1r6yhpdWQ==";
+        };
     in {
         "t1QvrSqm" = _t1QvrSqm;
         "Bq2tdCzF" = _Bq2tdCzF;
@@ -86,6 +96,8 @@ let
         "hPVs7R35" = _hPVs7R35;
         "VG6Guvkd" = _VG6Guvkd;
         "yLVaURIX" = _yLVaURIX;
+        "LivX04mu" = _LivX04mu;
+        "iRFuW3yf" = _iRFuW3yf;
         "minecraft-1.21" = _yLVaURIX;
         "minecraft-1.21.1" = _yLVaURIX;
         "minecraft-1.21.10" = _yLVaURIX;
@@ -109,6 +121,18 @@ let
         "minecraft-1.20.5" = _yLVaURIX;
         "minecraft-1.20.6" = _yLVaURIX;
         "minecraft-26.3" = _yLVaURIX;
+        "forge-1.20.6" = _LivX04mu;
+        "forge-1.20.5" = _LivX04mu;
+        "forge-1.20.4" = _LivX04mu;
+        "forge-1.20.3" = _LivX04mu;
+        "forge-1.20.2" = _LivX04mu;
+        "forge-1.20.1" = _LivX04mu;
+        "neoforge-26.4" = _iRFuW3yf;
+        "neoforge-26.3" = _iRFuW3yf;
+        "neoforge-26.2" = _iRFuW3yf;
+        "neoforge-26.1.2" = _iRFuW3yf;
+        "neoforge-26.1.1" = _iRFuW3yf;
+        "neoforge-26.1" = _iRFuW3yf;
         "pkg-V1.0.0-Optimization-Update" = _t1QvrSqm;
         "pkg-V2.0.0-Major-Optimization-Up" = _Bq2tdCzF;
         "pkg-V3.0.0-GPU-SUPPORT-OPTIMIZED" = _4x99VK8R;
@@ -123,7 +147,8 @@ let
         "pkg-V12.0.0-GPU-OPTIMIZATION" = _hPVs7R35;
         "pkg-V13.0.0-PERFORMANCE-STABILITY" = _VG6Guvkd;
         "pkg-V14.0.0-OPTIMIZATION-INNOVATION" = _yLVaURIX;
-        "default" = _yLVaURIX;
+        "pkg-V15.0.0-BIG-UPDATE" = _iRFuW3yf;
+        "default" = _iRFuW3yf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "memo-potato-graphics";

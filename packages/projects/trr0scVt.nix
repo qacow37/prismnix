@@ -126,6 +126,11 @@ let
             "file" = "SmoothScrollingRefurbished+26.3-1.10.0.jar";
             "hash" = "sha512-hEo4orDUKvIjI7CCIgD1LyK1XyD+uC8rRUgyBQIwkr/PFdn65GUnKblPgsdUJr6hX4W29b8q/2cntmLvwNDvAw==";
         };
+        _veTjcJNf = {
+            "id" = "veTjcJNf";
+            "file" = "SmoothScrollingRefurbished+26.4-1.11.0.jar";
+            "hash" = "sha512-zqiD3iOqdXPni4jcgW4Rniyx71ZygNUshfvjgj/ppFTjZJJwPkJ8xvtshdSr42ESfOMpADBNDjJPTAWnPU/AGA==";
+        };
     in {
         "eq1eWGyu" = _eq1eWGyu;
         "Ss4X7ADW" = _Ss4X7ADW;
@@ -152,6 +157,7 @@ let
         "Vu8K6zM6" = _Vu8K6zM6;
         "yVuBwfhm" = _yVuBwfhm;
         "6gjcFGvg" = _6gjcFGvg;
+        "veTjcJNf" = _veTjcJNf;
         "fabric-1.20" = _dQJX1Zkv;
         "fabric-1.20.1" = _dQJX1Zkv;
         "fabric-1.20.2" = _sRTKQzz8;
@@ -176,6 +182,7 @@ let
         "fabric-26.1.2" = _Vu8K6zM6;
         "fabric-26.2" = _yVuBwfhm;
         "fabric-26.3" = _6gjcFGvg;
+        "fabric-26.4" = _veTjcJNf;
         "pkg-1.0.0" = _Ss4X7ADW;
         "pkg-1.1.0" = _JJBqOihE;
         "pkg-1.1.1" = _tjVxGNFl;
@@ -196,7 +203,8 @@ let
         "pkg-1.8.0" = _Vu8K6zM6;
         "pkg-1.9.0" = _yVuBwfhm;
         "pkg-1.10.0" = _6gjcFGvg;
-        "default" = _6gjcFGvg;
+        "pkg-1.11.0" = _veTjcJNf;
+        "default" = _veTjcJNf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-scrolling-refurbished";

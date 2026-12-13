@@ -61,6 +61,11 @@ let
             "file" = "elytrawindbrake-1.1.0.jar";
             "hash" = "sha512-wFsubke2qWDPdZmtdxnIGAvZQn8LzojVbD2PIUYOmsL29cI8ksR/MdNlZHo4SgPjDur04BgJzNgHhKgI8sG7rQ==";
         };
+        _IMkTefot = {
+            "id" = "IMkTefot";
+            "file" = "elytrawindbrake-1.1.0.jar";
+            "hash" = "sha512-qVHFWsjtgcuwU5w8hv9+TjMGMtj2sX7tb7O26ekUNjJ7RmnNiItVRVTzLdn0J24y8XlXaaDz/b/0zCB53RXDOg==";
+        };
     in {
         "jaIvhMoT" = _jaIvhMoT;
         "QgjcU9ls" = _QgjcU9ls;
@@ -74,6 +79,7 @@ let
         "NdDriI5q" = _NdDriI5q;
         "1cLAECvZ" = _1cLAECvZ;
         "U1ZyHda0" = _U1ZyHda0;
+        "IMkTefot" = _IMkTefot;
         "fabric-1.20" = _jaIvhMoT;
         "fabric-1.20.1" = _jaIvhMoT;
         "fabric-1.20.2" = _QgjcU9ls;
@@ -96,12 +102,13 @@ let
         "fabric-26.1" = _7NwU6dAQ;
         "fabric-26.1.1" = _7NwU6dAQ;
         "fabric-26.1.2" = _7NwU6dAQ;
-        "fabric-26.2" = _NdDriI5q;
-        "fabric-26.3" = _NdDriI5q;
+        "fabric-26.2" = _IMkTefot;
+        "fabric-26.3" = _IMkTefot;
+        "fabric-26.4" = _IMkTefot;
         "forge-1.20.1" = _1cLAECvZ;
         "neoforge-1.21.1" = _U1ZyHda0;
-        "pkg-1.1.0" = _U1ZyHda0;
-        "default" = _U1ZyHda0;
+        "pkg-1.1.0" = _IMkTefot;
+        "default" = _IMkTefot;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-wind-brake";

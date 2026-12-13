@@ -86,6 +86,11 @@ let
             "file" = "CosmicHorizons-0.1.0.3.jar";
             "hash" = "sha512-OCCIitKWogZQSjFEbaezPgukljW6GuEhZKaSrCiL/BQItTczRIwZ2cdyf2yqyDMz6oeiEsyIbPW5nocYleu3kg==";
         };
+        _zN5tjANm = {
+            "id" = "zN5tjANm";
+            "file" = "CosmicHorizons-0.1.0.4.jar";
+            "hash" = "sha512-LWnKHrvPgaeJvisu/kcZm2+q816ptq4upCNTKhJPiuM2PMB2P4MNey2luWoCJS0ji4yFXRbRqWeukjqFP07GBw==";
+        };
     in {
         "tsqa0ATq" = _tsqa0ATq;
         "ICpaWkSy" = _ICpaWkSy;
@@ -104,7 +109,8 @@ let
         "3Gz0Exsa" = _3Gz0Exsa;
         "qhMsbTx9" = _qhMsbTx9;
         "Gp3UqvKw" = _Gp3UqvKw;
-        "forge-1.20.1" = _Gp3UqvKw;
+        "zN5tjANm" = _zN5tjANm;
+        "forge-1.20.1" = _zN5tjANm;
         "pkg-0.0.1" = _tsqa0ATq;
         "pkg-0.0.2" = _ICpaWkSy;
         "pkg-0.0.2.5" = _rR4RnXBs;
@@ -122,7 +128,8 @@ let
         "pkg-0.1.0.0" = _3Gz0Exsa;
         "pkg-0.1.0.2" = _qhMsbTx9;
         "pkg-0.1.0.3" = _Gp3UqvKw;
-        "default" = _Gp3UqvKw;
+        "pkg-0.1.0.4" = _zN5tjANm;
+        "default" = _zN5tjANm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cosmic-horizons-cosmos";

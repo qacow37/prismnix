@@ -1111,6 +1111,16 @@ let
             "file" = "afterburner-0.4.4+26.3-neoforge.jar";
             "hash" = "sha512-bDrubpksQVqVLSvKa8jAslHjcvs8NKIP9Q/PpCDazauZLrW5YEz7JXP/lWCiMdEEBYvPbiMf7DpVyJejkQkqTQ==";
         };
+        _yCuxnGf5 = {
+            "id" = "yCuxnGf5";
+            "file" = "afterburner-0.4.5+26.3-neoforge.jar";
+            "hash" = "sha512-THDAyiAKEMoeQzHXkiwnyRlwUfuhZZly9QguEQ9mmMjRzCAoDFLEqoBkOS2hGXRkNS3Ndi3M5Olb5JEoHigrZQ==";
+        };
+        _PqtzoJUx = {
+            "id" = "PqtzoJUx";
+            "file" = "afterburner-0.4.6+26.3-neoforge.jar";
+            "hash" = "sha512-bMAlWjGhg86kSiOSfKhEdzNNyFtESvyCyParPze4obsu2FFXlST6GxuD0TMfBL96Nen1Z1RqfbnLtp/rW/xyrA==";
+        };
     in {
         "4B2bZUcN" = _4B2bZUcN;
         "RFyaLxlU" = _RFyaLxlU;
@@ -1334,6 +1344,8 @@ let
         "d6pLVp7w" = _d6pLVp7w;
         "N4zjlxO9" = _N4zjlxO9;
         "dCuKlDey" = _dCuKlDey;
+        "yCuxnGf5" = _yCuxnGf5;
+        "PqtzoJUx" = _PqtzoJUx;
         "fabric-1.21.1" = _uPOhmFSO;
         "fabric-1.21.2" = _4B2bZUcN;
         "fabric-1.21.3" = _4B2bZUcN;
@@ -1357,7 +1369,7 @@ let
         "forge-1.21.4" = _GVBzMxmJ;
         "forge-1.21.3" = _DZWmoN1J;
         "neoforge-1.21.1" = _UFRflpe7;
-        "neoforge-26.3" = _dCuKlDey;
+        "neoforge-26.3" = _PqtzoJUx;
         "neoforge-1.21.11" = _I5oAoTgl;
         "pkg-1.0.0" = _4B2bZUcN;
         "pkg-0.1.26" = _oAOoElQv;
@@ -1459,7 +1471,9 @@ let
         "pkg-0.4.2+26.3" = _zCkYwoco;
         "pkg-0.4.3+26.3" = _N4zjlxO9;
         "pkg-0.4.4+26.3" = _dCuKlDey;
-        "default" = _dCuKlDey;
+        "pkg-0.4.5+26.3" = _yCuxnGf5;
+        "pkg-0.4.6+26.3" = _PqtzoJUx;
+        "default" = _PqtzoJUx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litephysics";

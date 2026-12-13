@@ -166,6 +166,11 @@ let
             "file" = "RebindQuickSwap-2.1.0+26.3.jar";
             "hash" = "sha512-C8sBTVKWrAvQ5Ba0HRiBFaJC46jbs82WyQZcbqfreYo+lh/59sn12BYoo2e5KhAdI71Zf/aL0P7Yfq2KK1mW/g==";
         };
+        _kVS9af1y = {
+            "id" = "kVS9af1y";
+            "file" = "RebindQuickSwap-2.1.0+26.4.jar";
+            "hash" = "sha512-cLqK4HXSh1dLr8XwcR/DuMGBql3NRMQFMqK43Pq5ytswcMaQ/KSqBoBl65qv0R5wRTtZrHJBCEWplO5hB8WzKQ==";
+        };
     in {
         "Vty1IfKk" = _Vty1IfKk;
         "OeCgvJFT" = _OeCgvJFT;
@@ -200,6 +205,7 @@ let
         "7WsVyImW" = _7WsVyImW;
         "PyBXAyp8" = _PyBXAyp8;
         "BTDnTzWx" = _BTDnTzWx;
+        "kVS9af1y" = _kVS9af1y;
         "fabric-1.21.4" = _ODPozCp8;
         "fabric-1.21.3" = _2vzdPFEh;
         "fabric-1.21.2" = _2vzdPFEh;
@@ -223,6 +229,7 @@ let
         "fabric-26.1.2" = _7WsVyImW;
         "fabric-26.2" = _PyBXAyp8;
         "fabric-26.3" = _BTDnTzWx;
+        "fabric-26.4" = _kVS9af1y;
         "pkg-1.0.0" = _TmzOVU9I;
         "pkg-2.0.0-1.21" = _42F8uIiX;
         "pkg-2.0.0-1.21.2" = _fWmIyUcG;
@@ -245,7 +252,8 @@ let
         "pkg-2.1.0+26.1-26.1.2" = _7WsVyImW;
         "pkg-2.1.0+26.2" = _PyBXAyp8;
         "pkg-2.1.0+26.3" = _BTDnTzWx;
-        "default" = _BTDnTzWx;
+        "pkg-2.1.0+26.4" = _kVS9af1y;
+        "default" = _kVS9af1y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rebind-quick-swap";

@@ -336,6 +336,11 @@ let
             "file" = "ShieldFixes-2.1.0+26.3.jar";
             "hash" = "sha512-FqhVVSNTV8DHGzEGojbVOHGgPVVg2wYKd1bYPlzQWrXaWiK457+B2BB/0uYuLnhDgyqp/WSGTLasipP4Vyk7XA==";
         };
+        _iTSRg5I8 = {
+            "id" = "iTSRg5I8";
+            "file" = "ShieldFixes-2.1.1+26.4.jar";
+            "hash" = "sha512-TMR82mrKSeEOQU5nBFixp3Wh+nnKU2k7jeFYJ8oWJFs20yyarbsOsj2xDmT7QEVqKq5j25DXK+2+vuHO8olZyw==";
+        };
     in {
         "ADl395Uh" = _ADl395Uh;
         "D939bOos" = _D939bOos;
@@ -404,6 +409,7 @@ let
         "MSyKcCkz" = _MSyKcCkz;
         "iSy9AEAS" = _iSy9AEAS;
         "jGIpa9ET" = _jGIpa9ET;
+        "iTSRg5I8" = _iTSRg5I8;
         "fabric-1.19.4" = _orZVHnie;
         "fabric-1.20" = _73ZEshro;
         "fabric-1.20.1" = _eb3t0Cmy;
@@ -429,6 +435,7 @@ let
         "fabric-26.1.2" = _MSyKcCkz;
         "fabric-26.2" = _iSy9AEAS;
         "fabric-26.3" = _jGIpa9ET;
+        "fabric-26.4" = _iTSRg5I8;
         "pkg-1.0.0" = _zVLsHWu7;
         "pkg-1.1.0" = _NwIVqxQq;
         "pkg-1.2.0" = _1AImGddE;
@@ -467,7 +474,8 @@ let
         "pkg-2.1.0+26.1-26.1.2" = _MSyKcCkz;
         "pkg-2.1.0+26.2" = _iSy9AEAS;
         "pkg-2.1.0+26.3" = _jGIpa9ET;
-        "default" = _jGIpa9ET;
+        "pkg-2.1.1+26.4" = _iTSRg5I8;
+        "default" = _iTSRg5I8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "complete-shield-fixes";

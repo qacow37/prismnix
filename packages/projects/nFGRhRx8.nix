@@ -51,6 +51,16 @@ let
             "file" = "remove-buildlimit-26.3.jar";
             "hash" = "sha512-G1mHQ6Ac9w5yleXkjeC2bJyhrTvIXs46claV1x/peeF6rrFKgJEo0PF/tPrhxdWcNmLd398G6GaJNuqa70IFLw==";
         };
+        _yL6Ntzni = {
+            "id" = "yL6Ntzni";
+            "file" = "removebuildlimit-1.2-26.4.zip";
+            "hash" = "sha512-eqLhWCijVrnURZQFDyplhNXBq+BQOD50Ywry4bPZqCiVoU5TFKm6zPcg7eItwOg+98+rd2yBYrv4Th2lTmw12A==";
+        };
+        _PQfu2JBK = {
+            "id" = "PQfu2JBK";
+            "file" = "remove-buildlimit-26.4.jar";
+            "hash" = "sha512-jAX2jV2QqtNhgmLkpNHtsK33vw0TzyG0huMHjCRv2PoN357hUB7Ib8WpLuluxS+7Il7knA/W5BK2ezFDsEL0QQ==";
+        };
     in {
         "rMwKLb34" = _rMwKLb34;
         "MWarPKJC" = _MWarPKJC;
@@ -62,36 +72,43 @@ let
         "TDGC9wBM" = _TDGC9wBM;
         "f4p4k9oh" = _f4p4k9oh;
         "3LEaIHdx" = _3LEaIHdx;
+        "yL6Ntzni" = _yL6Ntzni;
+        "PQfu2JBK" = _PQfu2JBK;
         "datapack-1.21.11" = _rMwKLb34;
         "datapack-26.1" = _HTWTnhNM;
         "datapack-26.1.1" = _HTWTnhNM;
         "datapack-26.1.2" = _HTWTnhNM;
         "datapack-26.2" = _yhVH6nOT;
-        "datapack-26.3" = _f4p4k9oh;
+        "datapack-26.3" = _yL6Ntzni;
+        "datapack-26.4" = _yL6Ntzni;
         "fabric-1.21.11" = _MWarPKJC;
         "fabric-26.1" = _WpxNryZZ;
         "fabric-26.1.1" = _WpxNryZZ;
         "fabric-26.1.2" = _WpxNryZZ;
         "fabric-26.2" = _TDGC9wBM;
-        "fabric-26.3" = _3LEaIHdx;
+        "fabric-26.3" = _PQfu2JBK;
+        "fabric-26.4" = _PQfu2JBK;
         "forge-1.21.11" = _MWarPKJC;
         "forge-26.1" = _WpxNryZZ;
         "forge-26.1.1" = _WpxNryZZ;
         "forge-26.1.2" = _WpxNryZZ;
         "forge-26.2" = _TDGC9wBM;
-        "forge-26.3" = _3LEaIHdx;
+        "forge-26.3" = _PQfu2JBK;
+        "forge-26.4" = _PQfu2JBK;
         "neoforge-1.21.11" = _MWarPKJC;
         "neoforge-26.1" = _WpxNryZZ;
         "neoforge-26.1.1" = _WpxNryZZ;
         "neoforge-26.1.2" = _WpxNryZZ;
         "neoforge-26.2" = _TDGC9wBM;
-        "neoforge-26.3" = _3LEaIHdx;
+        "neoforge-26.3" = _PQfu2JBK;
+        "neoforge-26.4" = _PQfu2JBK;
         "quilt-1.21.11" = _MWarPKJC;
         "quilt-26.1" = _WpxNryZZ;
         "quilt-26.1.1" = _WpxNryZZ;
         "quilt-26.1.2" = _WpxNryZZ;
         "quilt-26.2" = _TDGC9wBM;
-        "quilt-26.3" = _3LEaIHdx;
+        "quilt-26.3" = _PQfu2JBK;
+        "quilt-26.4" = _PQfu2JBK;
         "pkg-1.0-1.21.11" = _MWarPKJC;
         "pkg-1.1-26.1" = _Zj6DCeAr;
         "pkg-1.2-26.1" = _HTWTnhNM;
@@ -100,7 +117,9 @@ let
         "pkg-1.2-26.2+mod" = _TDGC9wBM;
         "pkg-26.3" = _f4p4k9oh;
         "pkg-26.3+mod" = _3LEaIHdx;
-        "default" = _3LEaIHdx;
+        "pkg-1.2-26.4" = _yL6Ntzni;
+        "pkg-1.2-26.4+mod" = _PQfu2JBK;
+        "default" = _PQfu2JBK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "remove-buildlimit";

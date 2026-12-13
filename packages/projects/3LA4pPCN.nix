@@ -21,20 +21,28 @@ let
             "file" = "Gothiclily's flower pack.zip";
             "hash" = "sha512-dNXD9svf2vWxwehQw+h74LBAfJnR2EJOKitRGPElddRK5fQlq9WyA2Nsocg11YB5xqes8sN38NR+8t5eOAE2fA==";
         };
+        _vr5Fbo7y = {
+            "id" = "vr5Fbo7y";
+            "file" = "Gothiclily's flower pack.zip";
+            "hash" = "sha512-259twvD6TMr+/Tdl9wTmEW0ec/X2rcVhF9XEqJmFsa+IR0gTL2zyohQsQWUe6Ly1xjuuCo835rE1VvF30cCJ8Q==";
+        };
     in {
         "v8MlBrmK" = _v8MlBrmK;
         "W91fh3JE" = _W91fh3JE;
         "KOemN9Us" = _KOemN9Us;
         "cmOiawFX" = _cmOiawFX;
+        "vr5Fbo7y" = _vr5Fbo7y;
         "minecraft-1.20.4" = _W91fh3JE;
         "minecraft-1.21.5" = _W91fh3JE;
         "minecraft-26.2" = _KOemN9Us;
         "minecraft-26.3" = _cmOiawFX;
+        "minecraft-26.4" = _vr5Fbo7y;
         "pkg-1" = _v8MlBrmK;
         "pkg-2" = _W91fh3JE;
         "pkg-3" = _KOemN9Us;
         "pkg-4" = _cmOiawFX;
-        "default" = _cmOiawFX;
+        "pkg-5" = _vr5Fbo7y;
+        "default" = _vr5Fbo7y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gothiclilys-flower-pack";

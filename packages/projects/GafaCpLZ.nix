@@ -66,6 +66,16 @@ let
             "file" = "morefood-1.6-1.21.11.jar";
             "hash" = "sha512-u8PpNjuX96h0QhPALeCHXG2Nj3Y8nI7BR643YkgIUQi1u6NmmsuEJFb15QigeikMVhdNn7h1GmHp4I0I7hBGsA==";
         };
+        _nnO15HhH = {
+            "id" = "nnO15HhH";
+            "file" = "morefood-1.7-26.3.jar";
+            "hash" = "sha512-AQbV3vi28UELPdhDoV/pgWzwK6YVay/psJLfpZKReb2BENiwj9ENLYAsInJmkkGGS9sJQzvJk/h39a8waR7UKg==";
+        };
+        _NzfGhCsC = {
+            "id" = "NzfGhCsC";
+            "file" = "morefood-1.7-26.4.jar";
+            "hash" = "sha512-3tu232Y9JKEUOS+vuhx63hkZMiToD5cN73i+EuXwLC4L+Td86zvutE7BM2G3dVpEcujtdUlIXw02Dy4iZ/dMKQ==";
+        };
     in {
         "omS6mJ3y" = _omS6mJ3y;
         "iiAixrnZ" = _iiAixrnZ;
@@ -80,12 +90,15 @@ let
         "ND238pp2" = _ND238pp2;
         "qfN4sh4C" = _qfN4sh4C;
         "WFFx6rfQ" = _WFFx6rfQ;
+        "nnO15HhH" = _nnO15HhH;
+        "NzfGhCsC" = _NzfGhCsC;
         "fabric-1.21.11" = _WFFx6rfQ;
         "fabric-26.1" = _Zq93XehP;
         "fabric-26.1.1" = _Zq93XehP;
         "fabric-26.1.2" = _Zq93XehP;
         "fabric-26.2" = _qfN4sh4C;
-        "fabric-26.3" = _ND238pp2;
+        "fabric-26.3" = _nnO15HhH;
+        "fabric-26.4" = _NzfGhCsC;
         "pkg-1.3+1.21.11" = _omS6mJ3y;
         "pkg-1.3+26.1" = _iiAixrnZ;
         "pkg-1.4" = _RXlIKp4q;
@@ -99,7 +112,9 @@ let
         "pkg-1.6-26.3" = _ND238pp2;
         "pkg-1.6-26.2" = _qfN4sh4C;
         "pkg-1.6-1.21.11" = _WFFx6rfQ;
-        "default" = _WFFx6rfQ;
+        "pkg-1.7-26.3" = _nnO15HhH;
+        "pkg-1.7-26.4" = _NzfGhCsC;
+        "default" = _NzfGhCsC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "johnseagull-morefood";

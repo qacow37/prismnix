@@ -71,6 +71,31 @@ let
             "file" = "polyreflex-0.2.3+26.3.jar";
             "hash" = "sha512-WLHKDAu6Y/wXPUzZevOYVAcRd9ZjfWbldviDLsdKJscGGt7XrIsPTC0UmLK8FL80bAy2LNXih4hE9oxny/D36w==";
         };
+        _VMsebWBr = {
+            "id" = "VMsebWBr";
+            "file" = "polyreflex-0.2.4+1.21.11.jar";
+            "hash" = "sha512-m/xPrhLcEUl5S0Yhj0xfqrPdEb2wC6Ngv5GZfMVPoE9AyXDxTbiBa893grT3IV/8SyNJmzNakq2nIFRm1zOz2w==";
+        };
+        _sz3qEd3G = {
+            "id" = "sz3qEd3G";
+            "file" = "polyreflex-0.2.4+26.1.2.jar";
+            "hash" = "sha512-xh7N5daE9U0r7VOHpNmzwxPt4rQ0wUANvTqssB8lskOBYDAsb8CFISQVzcxFMq7X2VIRychcaz3wqXmRXtFh4w==";
+        };
+        _wY5woi77 = {
+            "id" = "wY5woi77";
+            "file" = "polyreflex-0.2.4+26.2.jar";
+            "hash" = "sha512-ksk9Pewb+emCrR2TQ2st0vIJLX2EeoiM/8PgP6Z4/5c9r5cFBmbANZHThO+9Oj2ji6sN46JRE8JeicgBI1Be1A==";
+        };
+        _bmnPEYCf = {
+            "id" = "bmnPEYCf";
+            "file" = "polyreflex-0.2.4+26.3.jar";
+            "hash" = "sha512-0Z7rB7DMtMNpp7lCtOiRfWnUI4TsVg0+srMxusmf3VkHLQqF5YRUWFvm80eHxLPIhhejnOhW1eKGRGjc8UbPfw==";
+        };
+        _BqT7op64 = {
+            "id" = "BqT7op64";
+            "file" = "polyreflex-0.2.4+26.4.jar";
+            "hash" = "sha512-hhBBp9uQQtJcCzcq5laqE1ABx/nV0k6n/l+BE7HWoZq6UZXnHISMkBjyEj9eTLV3R4h/cxxNDCJwEgAZSJ/AFA==";
+        };
     in {
         "22NS3tvr" = _22NS3tvr;
         "U39FnVxk" = _U39FnVxk;
@@ -86,15 +111,22 @@ let
         "gLicoxKp" = _gLicoxKp;
         "6Geju89r" = _6Geju89r;
         "nf7g4Q5Q" = _nf7g4Q5Q;
-        "fabric-26.2" = _6Geju89r;
-        "fabric-26.3" = _nf7g4Q5Q;
-        "fabric-1.21.11" = _GQi0Dz9K;
-        "fabric-26.1.2" = _gLicoxKp;
+        "VMsebWBr" = _VMsebWBr;
+        "sz3qEd3G" = _sz3qEd3G;
+        "wY5woi77" = _wY5woi77;
+        "bmnPEYCf" = _bmnPEYCf;
+        "BqT7op64" = _BqT7op64;
+        "fabric-26.2" = _wY5woi77;
+        "fabric-26.3" = _bmnPEYCf;
+        "fabric-1.21.11" = _VMsebWBr;
+        "fabric-26.1.2" = _sz3qEd3G;
+        "fabric-26.4" = _BqT7op64;
         "pkg-0.2.0" = _U39FnVxk;
         "pkg-0.2.1" = _IWaEe3z4;
         "pkg-0.2.2" = _ufaFUJaB;
         "pkg-0.2.3" = _nf7g4Q5Q;
-        "default" = _nf7g4Q5Q;
+        "pkg-0.2.4" = _BqT7op64;
+        "default" = _BqT7op64;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polyreflex";

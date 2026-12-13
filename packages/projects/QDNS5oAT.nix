@@ -1111,6 +1111,11 @@ let
             "file" = "repurposed_structures-7.8.5+26.3-neoforge.jar";
             "hash" = "sha512-LDO5/4xDir5i58+KYu6nMQElHm3CThAoxjdch/re/vBFWfzQCE43DLZORqGNJ39Ug7llGvsPgXRH4kw4iKayAw==";
         };
+        _aXBjA1o2 = {
+            "id" = "aXBjA1o2";
+            "file" = "repurposed_structures-7.8.6+26.3-neoforge.jar";
+            "hash" = "sha512-KIrAwWn1h3MPsQRzbU2ZbT7m5jIWGjL+1dZzqqC1GHu/fDYGJM9RricyvdgJ0OYsonp9mHcryn6enQCwxfv+DA==";
+        };
     in {
         "oTzeMt8o" = _oTzeMt8o;
         "ziRqMC4U" = _ziRqMC4U;
@@ -1334,6 +1339,7 @@ let
         "AGQI7Pvl" = _AGQI7Pvl;
         "UlyFLGhH" = _UlyFLGhH;
         "sU7wp7NO" = _sU7wp7NO;
+        "aXBjA1o2" = _aXBjA1o2;
         "forge-1.16.5" = _5E3ETVsZ;
         "forge-1.18" = _6N5HKQu1;
         "forge-1.18.1" = _ZBuBykLz;
@@ -1362,7 +1368,7 @@ let
         "neoforge-1.21.11" = _OGwbW4LO;
         "neoforge-26.1" = _ZuzqOqDz;
         "neoforge-26.2" = _h9w0EGMo;
-        "neoforge-26.3" = _sU7wp7NO;
+        "neoforge-26.3" = _aXBjA1o2;
         "pkg-1.16.5-2.6.6-forge" = _oTzeMt8o;
         "pkg-1.16.5-2.7.0-forge" = _ziRqMC4U;
         "pkg-1.16.5-2.7.1-forge" = _2Svjprz6;
@@ -1585,7 +1591,8 @@ let
         "pkg-7.8.3+26.3-neoforge" = _AGQI7Pvl;
         "pkg-7.8.4+26.3-neoforge" = _UlyFLGhH;
         "pkg-7.8.5+26.3-neoforge" = _sU7wp7NO;
-        "default" = _sU7wp7NO;
+        "pkg-7.8.6+26.3-neoforge" = _aXBjA1o2;
+        "default" = _aXBjA1o2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "repurposed-structures-forge";

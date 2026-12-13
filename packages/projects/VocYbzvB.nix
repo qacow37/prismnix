@@ -66,6 +66,11 @@ let
             "file" = "fletchery_expanded-forge-1.20.1-2.0.0.jar";
             "hash" = "sha512-0aQ1vWEYuJT8jJ4nV01rt4k9+4Nz2hWPPEizWmV1Ec3o+UYfPN7CmNkOyRQOgB7LqFvUxMAEhjinefC7r7fkYw==";
         };
+        _T9xd70Hr = {
+            "id" = "T9xd70Hr";
+            "file" = "fletchery_expanded-2.0.0+26.3.jar";
+            "hash" = "sha512-PiEMaz12EebpHCn8KCNMBEI3/zPMXRcxDUftLqhz8HC+L0pDodV9aQ2FpGLmTKc10DZmTZrqukxHGo7jPX+Xfg==";
+        };
     in {
         "UBz8xdCb" = _UBz8xdCb;
         "IgzWNhxK" = _IgzWNhxK;
@@ -80,11 +85,13 @@ let
         "pAzrVRrB" = _pAzrVRrB;
         "pCnAyiul" = _pCnAyiul;
         "BX4HJqEW" = _BX4HJqEW;
+        "T9xd70Hr" = _T9xd70Hr;
         "fabric-1.21.1" = _Xtr3K0tr;
         "fabric-1.21.4" = _E5blZVqB;
         "forge-1.20.1" = _BX4HJqEW;
         "forge-1.21" = _rbxcYYXt;
         "neoforge-1.21.1" = _pCnAyiul;
+        "neoforge-26.3" = _T9xd70Hr;
         "pkg-fabric-1.21.1-1.0.0" = _UBz8xdCb;
         "pkg-fabric-1.21.1-1.0.1" = _IgzWNhxK;
         "pkg-fabric-1.21.1-1.0.2" = _FBRd9bZH;
@@ -97,7 +104,8 @@ let
         "pkg-neoforge-1.21.1-1.0.5" = _RS6xUSxq;
         "pkg-2.0.0" = _BX4HJqEW;
         "pkg-2.0.1" = _pCnAyiul;
-        "default" = _BX4HJqEW;
+        "pkg-2.0.0+26.3" = _T9xd70Hr;
+        "default" = _T9xd70Hr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fletchery-expanded";

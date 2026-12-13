@@ -66,6 +66,11 @@ let
             "file" = "convenient-mobgriefing-2.2.2.jar";
             "hash" = "sha512-2g9shWKVbxE5bK8+pAIPVLbvRhbLZJGPZ0+ZmRufRVo1jhavrPKx2sQ5zPbG4vK6AbiWoSRmuBa8nUORgzCAIA==";
         };
+        _K1yD8ahE = {
+            "id" = "K1yD8ahE";
+            "file" = "convenient-mobgriefing-2.2.3.jar";
+            "hash" = "sha512-K5ndw0JtMeyG7RqaHhek2LBuYhd6d77i2JMGwLPaHtcJikm7eTMG9Oun0FxxSK43cpiBx8nX10mGBhNzdAX8tw==";
+        };
     in {
         "lg3cbBxX" = _lg3cbBxX;
         "LfmLUMgU" = _LfmLUMgU;
@@ -80,6 +85,7 @@ let
         "nrsoEBMy" = _nrsoEBMy;
         "75bRzadf" = _75bRzadf;
         "arEKv3UC" = _arEKv3UC;
+        "K1yD8ahE" = _K1yD8ahE;
         "fabric-1.14" = _lg3cbBxX;
         "fabric-1.14.1" = _lg3cbBxX;
         "fabric-1.14.2" = _lg3cbBxX;
@@ -127,6 +133,7 @@ let
         "fabric-26.1.1" = _75bRzadf;
         "fabric-26.1.2" = _75bRzadf;
         "fabric-26.2" = _arEKv3UC;
+        "fabric-26.4" = _K1yD8ahE;
         "quilt-1.17" = _LfmLUMgU;
         "quilt-1.17.1" = _LfmLUMgU;
         "quilt-1.18" = _LfmLUMgU;
@@ -160,6 +167,7 @@ let
         "quilt-26.1.1" = _75bRzadf;
         "quilt-26.1.2" = _75bRzadf;
         "quilt-26.2" = _arEKv3UC;
+        "quilt-26.4" = _K1yD8ahE;
         "pkg-v2.0.0" = _lg3cbBxX;
         "pkg-v2.0.2" = _LfmLUMgU;
         "pkg-2.1.0" = _GYP5cKT7;
@@ -173,7 +181,8 @@ let
         "pkg-2.2.0" = _nrsoEBMy;
         "pkg-2.2.1" = _75bRzadf;
         "pkg-2.2.2" = _arEKv3UC;
-        "default" = _arEKv3UC;
+        "pkg-2.2.3" = _K1yD8ahE;
+        "default" = _K1yD8ahE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "convenient-mobgriefing";

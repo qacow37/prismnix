@@ -246,6 +246,16 @@ let
             "file" = "magma_cream-26.3.zip";
             "hash" = "sha512-/HjZtJMug9mBhQkOrTFCmg84LoDCrz3L+aYIwpUokpiWu66kI2gyz+t8Ja2cVcme2qWGxYLWGblrMRpBnLt3gg==";
         };
+        _14oy6fO0 = {
+            "id" = "14oy6fO0";
+            "file" = "magma_cream-26.3-26.4.zip";
+            "hash" = "sha512-/HjZtJMug9mBhQkOrTFCmg84LoDCrz3L+aYIwpUokpiWu66kI2gyz+t8Ja2cVcme2qWGxYLWGblrMRpBnLt3gg==";
+        };
+        _IsOudbL0 = {
+            "id" = "IsOudbL0";
+            "file" = "magma-cream-recipe-1.0.jar";
+            "hash" = "sha512-7t7sGTev+L4ya9AbC6vBQSXkiydDNFRu/epFjqN7YI6i+F2sfsSLOk+aEd2IjrNNv65DGLz8AvQ9XwBcW5ic8w==";
+        };
     in {
         "tVHdCDq7" = _tVHdCDq7;
         "10uh4J4u" = _10uh4J4u;
@@ -296,6 +306,8 @@ let
         "yl3L8Y14" = _yl3L8Y14;
         "amn1Nm2h" = _amn1Nm2h;
         "mUVilCdz" = _mUVilCdz;
+        "14oy6fO0" = _14oy6fO0;
+        "IsOudbL0" = _IsOudbL0;
         "datapack-1.13" = _tVHdCDq7;
         "datapack-1.13.1" = _tVHdCDq7;
         "datapack-1.13.2" = _tVHdCDq7;
@@ -365,7 +377,8 @@ let
         "datapack-26.2-snapshot-2" = _busHxwDd;
         "datapack-26.2" = _mUVilCdz;
         "datapack-26.3-snapshot-1" = _yl3L8Y14;
-        "datapack-26.3" = _mUVilCdz;
+        "datapack-26.3" = _14oy6fO0;
+        "datapack-26.4" = _14oy6fO0;
         "fabric-1.13" = _zbxcFN9k;
         "fabric-1.13.1" = _zbxcFN9k;
         "fabric-1.13.2" = _zbxcFN9k;
@@ -435,6 +448,8 @@ let
         "fabric-26.2-snapshot-2" = _h71DlzNM;
         "fabric-26.2" = _amn1Nm2h;
         "fabric-26.3-snapshot-1" = _amn1Nm2h;
+        "fabric-26.4" = _IsOudbL0;
+        "fabric-26.3" = _IsOudbL0;
         "forge-1.13" = _zbxcFN9k;
         "forge-1.13.1" = _zbxcFN9k;
         "forge-1.13.2" = _zbxcFN9k;
@@ -504,6 +519,8 @@ let
         "forge-26.2-snapshot-2" = _h71DlzNM;
         "forge-26.2" = _amn1Nm2h;
         "forge-26.3-snapshot-1" = _amn1Nm2h;
+        "forge-26.4" = _IsOudbL0;
+        "forge-26.3" = _IsOudbL0;
         "neoforge-1.13" = _zbxcFN9k;
         "neoforge-1.13.1" = _zbxcFN9k;
         "neoforge-1.13.2" = _zbxcFN9k;
@@ -573,6 +590,8 @@ let
         "neoforge-26.2-snapshot-2" = _h71DlzNM;
         "neoforge-26.2" = _amn1Nm2h;
         "neoforge-26.3-snapshot-1" = _amn1Nm2h;
+        "neoforge-26.4" = _IsOudbL0;
+        "neoforge-26.3" = _IsOudbL0;
         "quilt-1.13" = _zbxcFN9k;
         "quilt-1.13.1" = _zbxcFN9k;
         "quilt-1.13.2" = _zbxcFN9k;
@@ -642,11 +661,13 @@ let
         "quilt-26.2-snapshot-2" = _h71DlzNM;
         "quilt-26.2" = _amn1Nm2h;
         "quilt-26.3-snapshot-1" = _amn1Nm2h;
-        "pkg-1.0" = _mUVilCdz;
-        "pkg-1.0+mod" = _amn1Nm2h;
+        "quilt-26.4" = _IsOudbL0;
+        "quilt-26.3" = _IsOudbL0;
+        "pkg-1.0" = _14oy6fO0;
+        "pkg-1.0+mod" = _IsOudbL0;
         "pkg-1.1" = _WyikUlc2;
         "pkg-1.1+mod" = _OWrbAYBX;
-        "default" = _mUVilCdz;
+        "default" = _IsOudbL0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "magma-cream-recipe";

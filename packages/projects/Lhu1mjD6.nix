@@ -51,6 +51,11 @@ let
             "file" = "Sun & Moon Fusion 3.zip";
             "hash" = "sha512-PHp8wu/ZO9MuI8sj8t9COPkiRnrnFz16V4KwcbJjehtnuvLc5KFEgoYnedDywZSgTQ+IJLARdhYMkKHpXnyf1A==";
         };
+        _2lHp7xSa = {
+            "id" = "2lHp7xSa";
+            "file" = "Sun & Moon Fusion 3.zip";
+            "hash" = "sha512-NfktDoYM4gCct/mm81dNtWieXwZlVtXdU6KFMWC6X8Aadp7B2etTfr+Is62kwrSihmSr2YsFpdqlkYy/m6EIqw==";
+        };
     in {
         "YUWbnz70" = _YUWbnz70;
         "rpLUquzr" = _rpLUquzr;
@@ -62,6 +67,7 @@ let
         "pEkJ4ZZW" = _pEkJ4ZZW;
         "F9zqN1Rb" = _F9zqN1Rb;
         "dokCVqSe" = _dokCVqSe;
+        "2lHp7xSa" = _2lHp7xSa;
         "minecraft-1.13" = _F9zqN1Rb;
         "minecraft-1.13.1" = _F9zqN1Rb;
         "minecraft-1.13.2" = _F9zqN1Rb;
@@ -107,19 +113,20 @@ let
         "minecraft-1.21.8" = _F9zqN1Rb;
         "minecraft-1.21.9" = _F9zqN1Rb;
         "minecraft-1.21.10" = _F9zqN1Rb;
-        "minecraft-1.21.11" = _dokCVqSe;
-        "minecraft-26.1" = _dokCVqSe;
-        "minecraft-26.1.1" = _dokCVqSe;
-        "minecraft-26.1.2" = _dokCVqSe;
-        "minecraft-26.2" = _dokCVqSe;
-        "minecraft-26.3" = _dokCVqSe;
+        "minecraft-1.21.11" = _2lHp7xSa;
+        "minecraft-26.1" = _2lHp7xSa;
+        "minecraft-26.1.1" = _2lHp7xSa;
+        "minecraft-26.1.2" = _2lHp7xSa;
+        "minecraft-26.2" = _2lHp7xSa;
+        "minecraft-26.3" = _2lHp7xSa;
+        "minecraft-26.4" = _2lHp7xSa;
         "pkg-1" = _YUWbnz70;
         "pkg-1.1" = _rpLUquzr;
         "pkg-1.2" = _xunUwfoD;
         "pkg-2" = _fl3A8XQi;
         "pkg-2.1" = _pEkJ4ZZW;
-        "pkg-3" = _dokCVqSe;
-        "default" = _dokCVqSe;
+        "pkg-3" = _2lHp7xSa;
+        "default" = _2lHp7xSa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sun-moon-fusion";

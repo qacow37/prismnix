@@ -596,6 +596,21 @@ let
             "file" = "GoldenAppleTree-1.2.6-26.3-Forge.jar";
             "hash" = "sha512-KEjDhbus63l8PJoq3NuFOOfYUgFEudkNJwOQO2pV2nb4DPHyI+DJ7HCfA5mC2PI0JzmIXMbnh3yXXNqUaVkAMw==";
         };
+        _ewhWykJC = {
+            "id" = "ewhWykJC";
+            "file" = "GoldenAppleTree-1.2.6-26.4-Fabric.jar";
+            "hash" = "sha512-bCu9gvTpzKLiCYpd4nYGb2a52z7W0rFcpi+H+ovLWmOEieMf60l/yYnB9uTxGaVCUGFTkCaslibnRhLg4SDFDg==";
+        };
+        _NWU77N3q = {
+            "id" = "NWU77N3q";
+            "file" = "GoldenAppleTree-1.2.6-26.4-Forge.jar";
+            "hash" = "sha512-vCBMEo1ay6Xc4CndkMHDihlp9tN/0EkzKfKbdhwDuVfvJsqv68x6Q8Uil7NkGVMdM7nwGOp2nosB519TQ96Axw==";
+        };
+        _x6PzjrdN = {
+            "id" = "x6PzjrdN";
+            "file" = "GoldenAppleTree-1.2.6-26.4-NeoForge.jar";
+            "hash" = "sha512-5l4GFKg0tUWlj97D9842Gw2zrMN0hCLRpMG5TtAULCN/lv+u4ILu0C1Iv9kGHzw9bNCkFwKIiMohbbQ124by8Q==";
+        };
     in {
         "7FjibIio" = _7FjibIio;
         "85ypE3FE" = _85ypE3FE;
@@ -716,6 +731,9 @@ let
         "kzZH4tTe" = _kzZH4tTe;
         "BTyJQD9U" = _BTyJQD9U;
         "DthL2sjU" = _DthL2sjU;
+        "ewhWykJC" = _ewhWykJC;
+        "NWU77N3q" = _NWU77N3q;
+        "x6PzjrdN" = _x6PzjrdN;
         "neoforge-1.21" = _cLX0mexo;
         "neoforge-1.21.1" = _UxLS6VLq;
         "neoforge-1.21.2" = _rxbOkg7Y;
@@ -733,6 +751,7 @@ let
         "neoforge-26.1.2" = _DPkOECVT;
         "neoforge-26.2" = _z23hOObr;
         "neoforge-26.3" = _BTyJQD9U;
+        "neoforge-26.4" = _x6PzjrdN;
         "fabric-1.20" = _dDuRO8cf;
         "fabric-1.20.1" = _PZqjkB2E;
         "fabric-1.21" = _RGMkklXi;
@@ -752,6 +771,7 @@ let
         "fabric-26.1.2" = _hVe4z3aY;
         "fabric-26.2" = _Cbq6UXrG;
         "fabric-26.3" = _kzZH4tTe;
+        "fabric-26.4" = _ewhWykJC;
         "forge-1.20" = _mFWlzEaW;
         "forge-1.20.1" = _WqM79CmQ;
         "forge-1.21.2" = _1IhnCfCD;
@@ -770,6 +790,7 @@ let
         "forge-26.1.2" = _k1dzinC9;
         "forge-26.2" = _TKV6xzD1;
         "forge-26.3" = _DthL2sjU;
+        "forge-26.4" = _NWU77N3q;
         "pkg-1.0.0-1.21.1-NeoForge" = _7FjibIio;
         "pkg-1.0.0-1.20.1-Fabric" = _85ypE3FE;
         "pkg-1.0.0-1.20.1-Forge" = _btshfuvD;
@@ -889,7 +910,10 @@ let
         "pkg-1.2.6-26.3-Fabric" = _kzZH4tTe;
         "pkg-1.2.6-26.3-NeoForge" = _BTyJQD9U;
         "pkg-1.2.6-26.3-Forge" = _DthL2sjU;
-        "default" = _DthL2sjU;
+        "pkg-1.2.6-26.4-Fabric" = _ewhWykJC;
+        "pkg-1.2.6-26.4-Forge" = _NWU77N3q;
+        "pkg-1.2.6-26.4-NeoForge" = _x6PzjrdN;
+        "default" = _x6PzjrdN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "golden-apple-tree";

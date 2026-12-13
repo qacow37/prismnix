@@ -81,6 +81,11 @@ let
             "file" = "createredstonelinkgui-1.21.1-1.9.2.jar";
             "hash" = "sha512-qlJxwww0PR8DBzKDx50UTlaQ/gxosgbyTin03VKZvRN4cOTJXseHj8yzLHbIkkzsXzgBPK1/gzzvCAE1cM83Yg==";
         };
+        _eAIprcf2 = {
+            "id" = "eAIprcf2";
+            "file" = "createredstonelinkgui-1.21.1-1.9.3.jar";
+            "hash" = "sha512-dJdNZaFwAWM5We46QAKpiI/JFMc51ecCqTyacOoVwpidWu3VhRgtfiAE8L1CmSsl4Htdx4aD6zhpHsZoIy+EGw==";
+        };
     in {
         "38GceW9B" = _38GceW9B;
         "Gee745L8" = _Gee745L8;
@@ -98,7 +103,8 @@ let
         "zHJqIvdV" = _zHJqIvdV;
         "QiQ4clcR" = _QiQ4clcR;
         "s8Yw7I6l" = _s8Yw7I6l;
-        "neoforge-1.21.1" = _s8Yw7I6l;
+        "eAIprcf2" = _eAIprcf2;
+        "neoforge-1.21.1" = _eAIprcf2;
         "pkg-1.21.1-1.0.0" = _38GceW9B;
         "pkg-1.21.1-1.1.0" = _Gee745L8;
         "pkg-1.21.1-1.1.1" = _erNvRHd8;
@@ -115,7 +121,8 @@ let
         "pkg-1.21.1-1.8.3" = _zHJqIvdV;
         "pkg-1.21.1-1.9.1" = _QiQ4clcR;
         "pkg-1.21.1-1.9.2" = _s8Yw7I6l;
-        "default" = _s8Yw7I6l;
+        "pkg-1.21.1-1.9.3" = _eAIprcf2;
+        "default" = _eAIprcf2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-redstone-link-gui";

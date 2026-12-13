@@ -111,6 +111,31 @@ let
             "file" = "mebahel-zombie-horde-2.0.1-1.20.1.jar";
             "hash" = "sha512-DyrO/XIgnpJWpkBM+pFaOz06Q6VUWrEzEpfZXFj+8GtlB/lsw+XZef2c71sTc9HxbhfIksSkhDTbwYTA7nIycQ==";
         };
+        _uJbFtnC1 = {
+            "id" = "uJbFtnC1";
+            "file" = "mebahel-zombie-horde-3.0.0-forge-1.21.1.jar";
+            "hash" = "sha512-mubdb7q3OFxPwsTNFKFoofL5YaP3VMNz6xcljS6OJs9da9EW9+parOTli6l/GXOhvNj9rHfr7BtnVbUvWtbT1g==";
+        };
+        _di26ToCz = {
+            "id" = "di26ToCz";
+            "file" = "mebahel-zombie-horde-3.0.0-forge-1.20.1.jar";
+            "hash" = "sha512-CES0AvUBBh2sFHb6X9BbVqLvWM5x8P+jt0wkbIPvG0LQfUVBxdnLVspn0uoAkDEiniOuqDb0OXwgNQpAjcaa4Q==";
+        };
+        _7985ANOJ = {
+            "id" = "7985ANOJ";
+            "file" = "mebahel-zombie-horde-3.0.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-P7wq7N3y32iQPhSxgcvVwKPe7Fp4Rj8tiZiGqVtYQJCVRVVHXFLaWrwCQSmK8K/MYChfa6+k6ucjkceQt7GfnA==";
+        };
+        _lkAQiNUV = {
+            "id" = "lkAQiNUV";
+            "file" = "mebahel-zombie-horde-3.0.0-fabric-1.21.1.jar";
+            "hash" = "sha512-ZWvY3oq9OjSnbf7sSZsYmbwOOfYCN7CLpI8goH2WKWmyHe7KUIgY6y2wRhMDTc7ly7NL8ObZ4f4gWGCsbMPWgQ==";
+        };
+        _SmDJGdvb = {
+            "id" = "SmDJGdvb";
+            "file" = "mebahel-zombie-horde-3.0.0-fabric-1.20.1.jar";
+            "hash" = "sha512-GtGHX3VrLfxYtlGhVnfI+3Q/CTwMmkRWNLKz7ESIYXVj9XTRD82sTSYYz4nMKAnMSt0jASQ2R+UYHR7ooZGktg==";
+        };
     in {
         "xCaumMxE" = _xCaumMxE;
         "TiuwbxjW" = _TiuwbxjW;
@@ -134,17 +159,22 @@ let
         "iLT8O8nC" = _iLT8O8nC;
         "Q6BmNaAr" = _Q6BmNaAr;
         "vXHwFByS" = _vXHwFByS;
-        "fabric-1.21" = _Q6BmNaAr;
-        "fabric-1.21.1" = _Q6BmNaAr;
-        "fabric-1.20" = _vXHwFByS;
-        "fabric-1.20.1" = _vXHwFByS;
+        "uJbFtnC1" = _uJbFtnC1;
+        "di26ToCz" = _di26ToCz;
+        "7985ANOJ" = _7985ANOJ;
+        "lkAQiNUV" = _lkAQiNUV;
+        "SmDJGdvb" = _SmDJGdvb;
+        "fabric-1.21" = _lkAQiNUV;
+        "fabric-1.21.1" = _lkAQiNUV;
+        "fabric-1.20" = _SmDJGdvb;
+        "fabric-1.20.1" = _SmDJGdvb;
         "fabric-1.21.2" = _MICGSIhG;
         "fabric-1.21.3" = _MICGSIhG;
         "fabric-1.19.2" = _thoYyhuT;
-        "forge-1.21" = _YaqA3koo;
-        "forge-1.21.1" = _YaqA3koo;
-        "forge-1.20" = _vXHwFByS;
-        "forge-1.20.1" = _vXHwFByS;
+        "forge-1.21" = _uJbFtnC1;
+        "forge-1.21.1" = _uJbFtnC1;
+        "forge-1.20" = _di26ToCz;
+        "forge-1.20.1" = _di26ToCz;
         "quilt-1.21" = _Q6BmNaAr;
         "quilt-1.21.1" = _Q6BmNaAr;
         "quilt-1.20" = _vXHwFByS;
@@ -152,8 +182,8 @@ let
         "quilt-1.21.2" = _MICGSIhG;
         "quilt-1.21.3" = _MICGSIhG;
         "quilt-1.19.2" = _thoYyhuT;
-        "neoforge-1.21" = _Q6BmNaAr;
-        "neoforge-1.21.1" = _Q6BmNaAr;
+        "neoforge-1.21" = _7985ANOJ;
+        "neoforge-1.21.1" = _7985ANOJ;
         "neoforge-1.20" = _iLT8O8nC;
         "neoforge-1.20.1" = _iLT8O8nC;
         "pkg-1.0.6-1.21" = _xCaumMxE;
@@ -178,7 +208,12 @@ let
         "pkg-2.0.0-1.20.1" = _iLT8O8nC;
         "pkg-2.0.1-1.21.1" = _Q6BmNaAr;
         "pkg-2.0.1-1.20.1" = _vXHwFByS;
-        "default" = _vXHwFByS;
+        "pkg-3.0.0-forge-1.21.1" = _uJbFtnC1;
+        "pkg-3.0.0-forge-1.20.1" = _di26ToCz;
+        "pkg-3.0.0-neoforge-1.21.1" = _7985ANOJ;
+        "pkg-3.0.0-fabric-1.21.1" = _lkAQiNUV;
+        "pkg-3.0.0-fabric-1.20.1" = _SmDJGdvb;
+        "default" = _SmDJGdvb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mebahels-zombie-horde";

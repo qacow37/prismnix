@@ -51,6 +51,21 @@ let
             "file" = "simplevoiceanimations-fabric-1.3.2+26.4.jar";
             "hash" = "sha512-T9nnboouPYVPI3hXpaWNNOoL5AhljTo4vhtfYjG+KUI3zMJMrX6keALZVr3FcHYzAe+yG2ffGgKpHW5oWTISsw==";
         };
+        _Zs122AQx = {
+            "id" = "Zs122AQx";
+            "file" = "simplevoiceanimations-fabric-1.3.3+26.2.jar";
+            "hash" = "sha512-D4vmDzQuyrE1GmbPl5h+RQfLV6VwV9CkfnZFONJRqHp8LXlGm2/wJ3JcR2saN+bV60RHSunh60DBCQdM3TUlkg==";
+        };
+        _5t82Qbdg = {
+            "id" = "5t82Qbdg";
+            "file" = "simplevoiceanimations-fabric-1.3.3+26.3.jar";
+            "hash" = "sha512-83teFj6IZNOBPmXbXdWrxFA7QhDsI3Js8lD1C+kcOOh4R0psgGqBqr6cpB71zgCXoSC2i4TIsx8yw30tNkpHHQ==";
+        };
+        _v1K8GrXx = {
+            "id" = "v1K8GrXx";
+            "file" = "simplevoiceanimations-fabric-1.3.3+26.4.jar";
+            "hash" = "sha512-NjvBySA73DZKnuaW2JoYdLTo8t85Th+VjBjMy/RMCw+JFIDEjwrqtErNQz782DbABtBFtt5oDXnjAeeuh/IBFw==";
+        };
     in {
         "X3AC7Bn2" = _X3AC7Bn2;
         "W34IRh49" = _W34IRh49;
@@ -62,12 +77,15 @@ let
         "xHzN1uN7" = _xHzN1uN7;
         "gwdyQE1f" = _gwdyQE1f;
         "KbE9kk8o" = _KbE9kk8o;
-        "fabric-26.2" = _xHzN1uN7;
-        "fabric-26.3" = _gwdyQE1f;
-        "fabric-26.4" = _KbE9kk8o;
-        "quilt-26.2" = _xHzN1uN7;
-        "quilt-26.3" = _gwdyQE1f;
-        "quilt-26.4" = _KbE9kk8o;
+        "Zs122AQx" = _Zs122AQx;
+        "5t82Qbdg" = _5t82Qbdg;
+        "v1K8GrXx" = _v1K8GrXx;
+        "fabric-26.2" = _Zs122AQx;
+        "fabric-26.3" = _5t82Qbdg;
+        "fabric-26.4" = _v1K8GrXx;
+        "quilt-26.2" = _Zs122AQx;
+        "quilt-26.3" = _5t82Qbdg;
+        "quilt-26.4" = _v1K8GrXx;
         "pkg-fabric-1.0.0+26.2" = _X3AC7Bn2;
         "pkg-fabric-1.1.0+26.2" = _W34IRh49;
         "pkg-fabric-1.2.0+26.2" = _p0zqtTCj;
@@ -78,7 +96,10 @@ let
         "pkg-fabric-1.3.2+26.2" = _xHzN1uN7;
         "pkg-fabric-1.3.2+26.3" = _gwdyQE1f;
         "pkg-fabric-1.3.2+26.4" = _KbE9kk8o;
-        "default" = _KbE9kk8o;
+        "pkg-fabric-1.3.3+26.2" = _Zs122AQx;
+        "pkg-fabric-1.3.3+26.3" = _5t82Qbdg;
+        "pkg-fabric-1.3.3+26.4" = _v1K8GrXx;
+        "default" = _v1K8GrXx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-voice-animations";

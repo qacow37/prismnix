@@ -66,6 +66,11 @@ let
             "file" = "Tiny Tools+ 26.3.zip";
             "hash" = "sha512-g2o50dvk4NUNpMAIIJkCYwhQ72qOVNkY2EquHcOf4xr8LrWoO7l40E1RiMaZkM+fg4h2aSN2rmT5p/QaZxh1Yg==";
         };
+        _ID0dhPNf = {
+            "id" = "ID0dhPNf";
+            "file" = "Tiny Tools+ 26.4.zip";
+            "hash" = "sha512-9ZJMSliAn9G7EDK1rk0cGHiINURlepNscwefP64sffSQ1K/kZS4lySrhMnTfxS03c4bWY6FqIhLWlCTzw1ZrFA==";
+        };
     in {
         "giC0Itod" = _giC0Itod;
         "CfzXfHva" = _CfzXfHva;
@@ -80,6 +85,7 @@ let
         "d7Hnbul3" = _d7Hnbul3;
         "4A62BaDT" = _4A62BaDT;
         "PxIgQKWq" = _PxIgQKWq;
+        "ID0dhPNf" = _ID0dhPNf;
         "minecraft-1.21.5" = _giC0Itod;
         "minecraft-1.21.6" = _CfzXfHva;
         "minecraft-1.21.7" = _uum1sTZa;
@@ -112,6 +118,7 @@ let
         "minecraft-26.1.2" = _sj6WvZ1G;
         "minecraft-26.2" = _4A62BaDT;
         "minecraft-26.3" = _PxIgQKWq;
+        "minecraft-26.4" = _ID0dhPNf;
         "pkg-1.0" = _giC0Itod;
         "pkg-1.1" = _CfzXfHva;
         "pkg-1.2" = _uum1sTZa;
@@ -125,7 +132,8 @@ let
         "pkg-1.6" = _d7Hnbul3;
         "pkg-1.6.1" = _4A62BaDT;
         "pkg-1.7" = _PxIgQKWq;
-        "default" = _PxIgQKWq;
+        "pkg-1.8" = _ID0dhPNf;
+        "default" = _ID0dhPNf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tiny-tools+";

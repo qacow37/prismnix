@@ -281,6 +281,21 @@ let
             "file" = "jujutsu_improve-2.0.9.7.jar";
             "hash" = "sha512-Axn4SpokGKIhaAoej67dMlODGEPD42WZM9TWsPJLtJ8FcbL7xgHOI7ATLzz6iS8tJ4nTSnxZk/V10w2TQ6xrxw==";
         };
+        _8YqMdgro = {
+            "id" = "8YqMdgro";
+            "file" = "jujutsu_improve-2.0.9.9.jar";
+            "hash" = "sha512-Y/sxho7sY3jHiNVS8wIJ/ufne3snvpPUcf/JtGXbvX9kXmtkfxzanmtb88s13vdjFNrwdrp48qqKsiNFxPze8w==";
+        };
+        _otdSZQpc = {
+            "id" = "otdSZQpc";
+            "file" = "jujutsu_improve-2.0.9.11.jar";
+            "hash" = "sha512-S40xL2OYklk2HEnaA2gCsHAbjTdsRpL2XS8hjlv63jQwPyiEAzU9CZ8DALYz4C3o9qXvgO2dnTKkIjPMj5Ru0Q==";
+        };
+        _AJBPQxCW = {
+            "id" = "AJBPQxCW";
+            "file" = "jujutsu_improve-2.0.9.12.jar";
+            "hash" = "sha512-l4bvYRanphtFz2/J9vuzNu6Ztw/VpzFWLmDH5TpYo+e/WmqyUzXWzjztDcvLiiAFsOf8xFtDl1+iPmy6R6v97Q==";
+        };
     in {
         "Y4VVzJuZ" = _Y4VVzJuZ;
         "quVkBVmp" = _quVkBVmp;
@@ -338,7 +353,10 @@ let
         "DWGX1s8a" = _DWGX1s8a;
         "U5VtIOIz" = _U5VtIOIz;
         "tejk0fsb" = _tejk0fsb;
-        "forge-1.20.1" = _tejk0fsb;
+        "8YqMdgro" = _8YqMdgro;
+        "otdSZQpc" = _otdSZQpc;
+        "AJBPQxCW" = _AJBPQxCW;
+        "forge-1.20.1" = _AJBPQxCW;
         "pkg-1.5" = _Y4VVzJuZ;
         "pkg-1.5all" = _quVkBVmp;
         "pkg-1.5.2all" = _WUYCjPRa;
@@ -395,7 +413,10 @@ let
         "pkg-2.0.9.3" = _DWGX1s8a;
         "pkg-2.0.9.6" = _U5VtIOIz;
         "pkg-2.0.9.7" = _tejk0fsb;
-        "default" = _tejk0fsb;
+        "pkg-2.0.9.9" = _8YqMdgro;
+        "pkg-2.0.9.11" = _otdSZQpc;
+        "pkg-2.0.9.12" = _AJBPQxCW;
+        "default" = _AJBPQxCW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jujutsucraft-improve";

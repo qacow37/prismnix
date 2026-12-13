@@ -331,6 +331,11 @@ let
             "file" = "symbol-chat-26.3-1.4.3.jar";
             "hash" = "sha512-5SDA8eNpirCTugwlAdq9+xnJcD05nK+J/WrtGA1nu15EsElXNPQskkHm39ksHHFmBJzg0dNZvJMH6btcdO96/g==";
         };
+        _6UFRsdtI = {
+            "id" = "6UFRsdtI";
+            "file" = "symbol-chat-26.4-1.4.4.jar";
+            "hash" = "sha512-aefQEx/8BEn2eznWn1lF4hDWA8qAdgmEMNbhKXnGTe/Hb+UGSJNmv8Gj7qcScu9jGibIbYbzMvvbD2MDAEZ2gQ==";
+        };
     in {
         "mTwCeqbM" = _mTwCeqbM;
         "XroC5UAA" = _XroC5UAA;
@@ -398,6 +403,7 @@ let
         "guJTf88z" = _guJTf88z;
         "cEUoYVjN" = _cEUoYVjN;
         "Y9zsgkwF" = _Y9zsgkwF;
+        "6UFRsdtI" = _6UFRsdtI;
         "fabric-1.18" = _vzCwq3Bl;
         "fabric-1.18.1" = _vzCwq3Bl;
         "fabric-1.18.2" = _vzCwq3Bl;
@@ -428,6 +434,7 @@ let
         "fabric-26.1.2" = _guJTf88z;
         "fabric-26.2" = _cEUoYVjN;
         "fabric-26.3" = _Y9zsgkwF;
+        "fabric-26.4" = _6UFRsdtI;
         "pkg-0.2.6" = _mTwCeqbM;
         "pkg-0.2.7" = _XroC5UAA;
         "pkg-0.2.8" = _OIo2wwp5;
@@ -493,7 +500,8 @@ let
         "pkg-1.4.1" = _guJTf88z;
         "pkg-1.4.2" = _cEUoYVjN;
         "pkg-1.4.3" = _Y9zsgkwF;
-        "default" = _Y9zsgkwF;
+        "pkg-1.4.4" = _6UFRsdtI;
+        "default" = _6UFRsdtI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "symbol-chat";

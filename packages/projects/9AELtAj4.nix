@@ -591,6 +591,16 @@ let
             "file" = "effectmc-fabric-26.3-3.1.0.jar";
             "hash" = "sha512-xO3owKUpX1d+RQ3oO1kP1xFzCYZllMvhYxM9yTK5XDQbAFiCcCz6i4K+FhSBs3JW3DgrFva8VA7PPVDXoS4lgA==";
         };
+        _lmxr1vSd = {
+            "id" = "lmxr1vSd";
+            "file" = "effectmc-neoforge-26.4-3.1.0.jar";
+            "hash" = "sha512-I5+Qj8203FLLE8FRyEAQ940rKK9hRmm+k8IDBtla/9KtfXMcZi1HyQFqDRaofcGV/wb4ihFnvug4pOs5WOqo1Q==";
+        };
+        _1qxXJTi7 = {
+            "id" = "1qxXJTi7";
+            "file" = "effectmc-fabric-26.4-3.1.0.jar";
+            "hash" = "sha512-Vkmviqv4t7AThtN6/tKBwoWEb+gMN/GsGO34kh/NzyBI3feynjj1qOz/5Ni+8prY6e6+wekcRT7Q7fyIHKKB0A==";
+        };
     in {
         "s8z04QBr" = _s8z04QBr;
         "MAO810pO" = _MAO810pO;
@@ -710,6 +720,8 @@ let
         "AFYLbHQC" = _AFYLbHQC;
         "VU7sJ6nA" = _VU7sJ6nA;
         "EXdgbagB" = _EXdgbagB;
+        "lmxr1vSd" = _lmxr1vSd;
+        "1qxXJTi7" = _1qxXJTi7;
         "forge-1.16.4" = _UBFBuGR9;
         "forge-1.16.5" = _UBFBuGR9;
         "forge-1.17.1" = _YvMeQGnz;
@@ -756,6 +768,7 @@ let
         "fabric-26.1.2" = _4Pmn0U94;
         "fabric-26.2" = _AFYLbHQC;
         "fabric-26.3" = _EXdgbagB;
+        "fabric-26.4" = _1qxXJTi7;
         "neoforge-1.20.1" = _ajiMvBwK;
         "neoforge-1.20.2" = _vHfNmRNm;
         "neoforge-1.20.4" = _pts7sZc8;
@@ -776,6 +789,7 @@ let
         "neoforge-26.1.2" = _hguw0MK3;
         "neoforge-26.2" = _Clti6qr5;
         "neoforge-26.3" = _VU7sJ6nA;
+        "neoforge-26.4" = _lmxr1vSd;
         "pkg-Forge-1.16.4-v2.0.0" = _s8z04QBr;
         "pkg-Fabric-1.16.4-v2.0.0" = _MAO810pO;
         "pkg-Forge-1.17.1-v2.0.0" = _R99553xH;
@@ -894,7 +908,9 @@ let
         "pkg-Fabric-26.2-v3.1.0" = _AFYLbHQC;
         "pkg-NeoForge-26.3-v3.1.0" = _VU7sJ6nA;
         "pkg-Fabric-26.3-v3.1.0" = _EXdgbagB;
-        "default" = _EXdgbagB;
+        "pkg-NeoForge-26.4-v3.1.0" = _lmxr1vSd;
+        "pkg-Fabric-26.4-v3.1.0" = _1qxXJTi7;
+        "default" = _1qxXJTi7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "effectmc";

@@ -71,6 +71,11 @@ let
             "file" = "CreateDieselGenerators-1.3.15.4+fly-mc26.3.jar";
             "hash" = "sha512-2B1bzPVBAnYflIfAhTMBGrfHQX97v+XCcgyrzrg1VXFoKGDzN+uHmsJhkyAGFfedroZcTCj7KOHJOyjTXk4Gyg==";
         };
+        _tEK0mWd5 = {
+            "id" = "tEK0mWd5";
+            "file" = "CreateDieselGenerators-1.3.15.5+fly-mc26.3.jar";
+            "hash" = "sha512-bJHgRDSVuaywZ4Sea3MbbWfOhXy4E5OBqlkOpwzVP8Pl/3Bq+aK9fwRkrNIUsivtUXQPvbD1vIchr8urGMxiiA==";
+        };
     in {
         "QJbpOQ5G" = _QJbpOQ5G;
         "aSAD6lMy" = _aSAD6lMy;
@@ -86,11 +91,12 @@ let
         "dMVHm0hp" = _dMVHm0hp;
         "kFitHgJI" = _kFitHgJI;
         "5KjqXhbu" = _5KjqXhbu;
+        "tEK0mWd5" = _tEK0mWd5;
         "fabric-26.1.2" = _kFitHgJI;
         "fabric-26.2" = _dMVHm0hp;
         "fabric-26.1" = _kFitHgJI;
         "fabric-26.1.1" = _kFitHgJI;
-        "fabric-26.3" = _5KjqXhbu;
+        "fabric-26.3" = _tEK0mWd5;
         "pkg-1.3.15-fly.26.1.2-beta.3" = _QJbpOQ5G;
         "pkg-1.3.15-fly.26.2-beta.8" = _aSAD6lMy;
         "pkg-1.3.15-fly.26.2-beta.10" = _WEZolF5w;
@@ -105,7 +111,8 @@ let
         "pkg-1.3.15.4+fly-mc26.2" = _dMVHm0hp;
         "pkg-1.3.15.4+fly-mc26.1" = _kFitHgJI;
         "pkg-1.3.15.4+fly-mc26.3" = _5KjqXhbu;
-        "default" = _5KjqXhbu;
+        "pkg-1.3.15.5+fly-mc26.3" = _tEK0mWd5;
+        "default" = _tEK0mWd5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-diesel-generators-unofficial-port";

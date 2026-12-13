@@ -391,6 +391,16 @@ let
             "file" = "nuit-interop-neoforge-1.0.0+mc26.4.jar";
             "hash" = "sha512-V3OYzzf4KBtRYLBaRl6y0fIpZE0Ku2H22DP6rBpi3rAseu/r/Sg6gcorzg4HNzfK327ykJbikqMHt3YGmEdNBg==";
         };
+        _WVkxRdnb = {
+            "id" = "WVkxRdnb";
+            "file" = "nuit-interop-fabric-1.0.1+mc26.4.jar";
+            "hash" = "sha512-riBXIjEMVzhzMGNdlfKKG0Sy6I94kJRnEp9Uy9vYylylfd2rwZx7Ms2QzqI+0ii4B08+jSHFbbgNy1rSZkD6lQ==";
+        };
+        _99M4cQfM = {
+            "id" = "99M4cQfM";
+            "file" = "nuit-interop-neoforge-1.0.1+mc26.4.jar";
+            "hash" = "sha512-nUydKWekOzROKqFMYi9RyZTu9cLXM5sBB8D1Mm7jeXrfz/1P/m8ORhkl8qKcimh6uGOoDWUu2GUPOGvacy0kTQ==";
+        };
     in {
         "FxFM6Qit" = _FxFM6Qit;
         "eWW5Lo4d" = _eWW5Lo4d;
@@ -470,6 +480,8 @@ let
         "7DA8bHG2" = _7DA8bHG2;
         "wnvb8Egg" = _wnvb8Egg;
         "PE5xZI9x" = _PE5xZI9x;
+        "WVkxRdnb" = _WVkxRdnb;
+        "99M4cQfM" = _99M4cQfM;
         "fabric-1.16.5" = _LOVp1OSn;
         "fabric-1.17.1" = _kaMJdB0f;
         "fabric-1.18.2" = _dcBKRfpe;
@@ -492,7 +504,7 @@ let
         "fabric-26.1.2" = _AlbT3yOr;
         "fabric-26.2" = _BhXXazxK;
         "fabric-26.3" = _Dda2CG1t;
-        "fabric-26.4" = _wnvb8Egg;
+        "fabric-26.4" = _WVkxRdnb;
         "quilt-1.21" = _A3n8pliV;
         "quilt-1.21.1" = _A3n8pliV;
         "quilt-1.21.4" = _k0W3XjIr;
@@ -504,7 +516,7 @@ let
         "neoforge-26.2" = _EAockbpw;
         "neoforge-1.21.1" = _TaL13eqY;
         "neoforge-26.3" = _7DA8bHG2;
-        "neoforge-26.4" = _PE5xZI9x;
+        "neoforge-26.4" = _99M4cQfM;
         "pkg-mc1.16.5-1.0.0" = _FxFM6Qit;
         "pkg-mc1.17.1-1.0.0" = _eWW5Lo4d;
         "pkg-mc1.18.2-1.0.0" = _gBHGk8g7;
@@ -583,7 +595,9 @@ let
         "pkg-mc26.3-1.0.0+neoforge" = _7DA8bHG2;
         "pkg-mc26.4-1.0.0+fabric" = _wnvb8Egg;
         "pkg-mc26.4-1.0.0+neoforge" = _PE5xZI9x;
-        "default" = _PE5xZI9x;
+        "pkg-mc26.4-1.0.1+fabric" = _WVkxRdnb;
+        "pkg-mc26.4-1.0.1+neoforge" = _99M4cQfM;
+        "default" = _99M4cQfM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nuit-interop";

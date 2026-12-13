@@ -81,6 +81,11 @@ let
             "file" = "Pixel Perfection 26.3-97.2.zip";
             "hash" = "sha512-6mppCsdQwB6DbOKMFB+qMLDnuQ5PYjbFhzoy7mwr8/KQ6c3dUkb/k8P9Ae9Cpvgvs0dvsNzMXydum2d4G8vKhg==";
         };
+        _YxHsJGh7 = {
+            "id" = "YxHsJGh7";
+            "file" = "Pixel Perfection Legacy 26.4-104.0.zip";
+            "hash" = "sha512-dAOAQivUD3gNoaFpMOlcSu/D592uGnacXxs1xi4RtbhUr+KUzOCbGjaDfNrjyYxehSPBF2f1Ko3T6tyGOC+0WQ==";
+        };
     in {
         "GIKEbHOX" = _GIKEbHOX;
         "8HUXdaIC" = _8HUXdaIC;
@@ -98,6 +103,7 @@ let
         "M27tmode" = _M27tmode;
         "p5E8V0JR" = _p5E8V0JR;
         "UT4foa3M" = _UT4foa3M;
+        "YxHsJGh7" = _YxHsJGh7;
         "minecraft-1.19.3" = _GIKEbHOX;
         "minecraft-1.19.4" = _GIKEbHOX;
         "minecraft-1.20" = _8HUXdaIC;
@@ -125,6 +131,7 @@ let
         "minecraft-26.1.2" = _ry4VI4eZ;
         "minecraft-26.2" = _M27tmode;
         "minecraft-26.3" = _UT4foa3M;
+        "minecraft-26.4" = _YxHsJGh7;
         "pkg-v13.21.2" = _GIKEbHOX;
         "pkg-13.21.3" = _8HUXdaIC;
         "pkg-40.21.5" = _zq4PGf0O;
@@ -141,7 +148,8 @@ let
         "pkg-26.2-88.0-1" = _M27tmode;
         "pkg-26.3-97.1" = _p5E8V0JR;
         "pkg-26.3-97.2" = _UT4foa3M;
-        "default" = _UT4foa3M;
+        "pkg-26.4-104.0" = _YxHsJGh7;
+        "default" = _YxHsJGh7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pixel-perfection-legacy";

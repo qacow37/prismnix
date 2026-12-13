@@ -26,19 +26,26 @@ let
             "file" = "johns-tweaks-1.3.0+mc1.21.11.jar";
             "hash" = "sha512-xoB8bx32g1AQ0LX0uCe4yOBLdWiSwmcaPYAj8O3nc7iUQIcTw6y9ALHZt0WKDWBvJfD/zGOBrvw5nGlehk7nAw==";
         };
+        _lUAmy7Fs = {
+            "id" = "lUAmy7Fs";
+            "file" = "johns-tweaks-1.3.0+mc1.21.11.jar";
+            "hash" = "sha512-iTInYH7WnUC/bm4AMUq4XK+a7/R2pczO2iSauVXv0cKacx15FPOXHF8kZoezhPPZXIh3pRhp53G0Cr6EdG124Q==";
+        };
     in {
         "rfYBIRaw" = _rfYBIRaw;
         "CYn7qBdN" = _CYn7qBdN;
         "9QCM1qQT" = _9QCM1qQT;
         "nf2dA2TC" = _nf2dA2TC;
         "IfChH94j" = _IfChH94j;
-        "fabric-1.21.11" = _IfChH94j;
+        "lUAmy7Fs" = _lUAmy7Fs;
+        "fabric-1.21.11" = _lUAmy7Fs;
         "pkg-1.0.0" = _rfYBIRaw;
         "pkg-1.1.0" = _CYn7qBdN;
         "pkg-1.2.0" = _9QCM1qQT;
         "pkg-1.3.0" = _nf2dA2TC;
         "pkg-1.4.0" = _IfChH94j;
-        "default" = _IfChH94j;
+        "pkg-1.5.0" = _lUAmy7Fs;
+        "default" = _lUAmy7Fs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "johnsdroptweaks";

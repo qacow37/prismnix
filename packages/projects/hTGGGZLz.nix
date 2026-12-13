@@ -176,6 +176,11 @@ let
             "file" = "feather_legacy-1.4.0.jar";
             "hash" = "sha512-5k0soXUWc/DE33K00X/cIL0PBMzFegIubci4o90+bTLBiPo6eVf7F59Jq1MSRKAlw7POUTisVRY1wQGONrcEmg==";
         };
+        _tuMDdnhE = {
+            "id" = "tuMDdnhE";
+            "file" = "feather_legacy-1.5.0.jar";
+            "hash" = "sha512-JNBPw8cF2oovxeXo5mHJQV0LLmauPJF4m3jdG+h5xYd5YVuDJUyW98kP7pNWnEbdMnIR/gbD2pfq0g8wPBJKrw==";
+        };
     in {
         "11IOO7Cr" = _11IOO7Cr;
         "hcHJtCYb" = _hcHJtCYb;
@@ -212,6 +217,7 @@ let
         "o4KwQUbl" = _o4KwQUbl;
         "3InnGWPC" = _3InnGWPC;
         "6YuxqS3o" = _6YuxqS3o;
+        "tuMDdnhE" = _tuMDdnhE;
         "fabric-1.21.5" = _2pioamZW;
         "fabric-1.21.1" = _z7fRfVzx;
         "fabric-1.21.4" = _UdXmD8cA;
@@ -229,6 +235,7 @@ let
         "fabric-26.1.2" = _o4KwQUbl;
         "fabric-26.2" = _3InnGWPC;
         "fabric-26.3" = _6YuxqS3o;
+        "fabric-26.4" = _tuMDdnhE;
         "pkg-1.0.0" = _KcLfuFIg;
         "pkg-2.0.0" = _hcHJtCYb;
         "pkg-3.0.0" = _1ImMO0sQ;
@@ -261,7 +268,8 @@ let
         "pkg-1.2.0" = _CFsj4yKC;
         "pkg-1.3.0" = _5v9puHP9;
         "pkg-1.4.0" = _6YuxqS3o;
-        "default" = _6YuxqS3o;
+        "pkg-1.5.0" = _tuMDdnhE;
+        "default" = _tuMDdnhE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "feather-remake";

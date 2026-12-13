@@ -71,6 +71,11 @@ let
             "file" = "Fresh Buckets.zip";
             "hash" = "sha512-chZCe5qf4amgZDgH/uEj0vwovAfnxSaNxaMK48g+sdo5uBNrDrtLztVAyRGqN/gyHSQxcZ3LFYtydqEHHHGgbw==";
         };
+        _FH5MnLuU = {
+            "id" = "FH5MnLuU";
+            "file" = "Fresh Buckets.zip";
+            "hash" = "sha512-osm8RoOmCdj4YgOWNiFy7bXGBBB59LY9ZFU2kk7IXnWuII+JKhbHrqctfkAT9l6ftPaRx1eq329S7QEbh7SseA==";
+        };
     in {
         "lOarefGy" = _lOarefGy;
         "I9EgpjxC" = _I9EgpjxC;
@@ -86,16 +91,17 @@ let
         "mx8zelZe" = _mx8zelZe;
         "r1qy8Jyu" = _r1qy8Jyu;
         "wjnaVig2" = _wjnaVig2;
-        "minecraft-1.21.4" = _wjnaVig2;
-        "minecraft-1.21.5" = _wjnaVig2;
-        "minecraft-1.21.6" = _wjnaVig2;
-        "minecraft-1.21.7" = _wjnaVig2;
-        "minecraft-1.21.8" = _wjnaVig2;
-        "minecraft-1.20.1" = _wjnaVig2;
-        "minecraft-1.21" = _wjnaVig2;
-        "minecraft-1.21.1" = _wjnaVig2;
-        "minecraft-1.21.9" = _wjnaVig2;
-        "minecraft-1.21.10" = _wjnaVig2;
+        "FH5MnLuU" = _FH5MnLuU;
+        "minecraft-1.21.4" = _FH5MnLuU;
+        "minecraft-1.21.5" = _FH5MnLuU;
+        "minecraft-1.21.6" = _FH5MnLuU;
+        "minecraft-1.21.7" = _FH5MnLuU;
+        "minecraft-1.21.8" = _FH5MnLuU;
+        "minecraft-1.20.1" = _FH5MnLuU;
+        "minecraft-1.21" = _FH5MnLuU;
+        "minecraft-1.21.1" = _FH5MnLuU;
+        "minecraft-1.21.9" = _FH5MnLuU;
+        "minecraft-1.21.10" = _FH5MnLuU;
         "minecraft-22w42a" = _1js3JgFT;
         "minecraft-22w43a" = _1js3JgFT;
         "minecraft-22w44a" = _1js3JgFT;
@@ -131,8 +137,8 @@ let
         "minecraft-1.20.5-pre1" = _1js3JgFT;
         "minecraft-1.20.5-pre2" = _1js3JgFT;
         "minecraft-1.20.5-pre3" = _1js3JgFT;
-        "minecraft-1.21.2" = _wjnaVig2;
-        "minecraft-1.21.11" = _wjnaVig2;
+        "minecraft-1.21.2" = _FH5MnLuU;
+        "minecraft-1.21.11" = _FH5MnLuU;
         "minecraft-1.20" = _1js3JgFT;
         "minecraft-1.20.2" = _1js3JgFT;
         "minecraft-1.20.3" = _1js3JgFT;
@@ -157,11 +163,12 @@ let
         "minecraft-24w44a" = _1js3JgFT;
         "minecraft-24w45a" = _1js3JgFT;
         "minecraft-24w46a" = _1js3JgFT;
-        "minecraft-26.1" = _wjnaVig2;
-        "minecraft-26.1.1" = _wjnaVig2;
-        "minecraft-26.1.2" = _wjnaVig2;
-        "minecraft-26.2" = _wjnaVig2;
-        "minecraft-26.3" = _wjnaVig2;
+        "minecraft-26.1" = _FH5MnLuU;
+        "minecraft-26.1.1" = _FH5MnLuU;
+        "minecraft-26.1.2" = _FH5MnLuU;
+        "minecraft-26.2" = _FH5MnLuU;
+        "minecraft-26.3" = _FH5MnLuU;
+        "minecraft-26.4" = _FH5MnLuU;
         "pkg-1.0" = _XtMyfioO;
         "pkg-1.0.1" = _P87qsgMB;
         "pkg-1.1" = _b3B9wJPa;
@@ -174,7 +181,8 @@ let
         "pkg-1.2.4" = _mx8zelZe;
         "pkg-1.2.5" = _r1qy8Jyu;
         "pkg-1.3" = _wjnaVig2;
-        "default" = _wjnaVig2;
+        "pkg-1.3.1" = _FH5MnLuU;
+        "default" = _FH5MnLuU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fresh-buckets";

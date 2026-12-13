@@ -676,6 +676,16 @@ let
             "file" = "toms_trading_network-fabric-26.3-0.3.15.jar";
             "hash" = "sha512-A90gFESWT2yBkZ5CQHiqjqHNyszqotcyDTNbljOQ9EhqkpkfSrarhjXHKHHEtRxkeVYA24kb/yhC/Y/AIrLe0Q==";
         };
+        _Bc3sVfcR = {
+            "id" = "Bc3sVfcR";
+            "file" = "toms_trading_network-26.4-0.3.18.jar";
+            "hash" = "sha512-hNaXu8njzOGGbfTcfVbwdUOQ+KwLr1x7KjMz6dFaf8EqopvNFhbPIO0luCs0KkzObeo84p+V6043ka+x7dJNNw==";
+        };
+        _lZr3Gv4I = {
+            "id" = "lZr3Gv4I";
+            "file" = "toms_trading_network-fabric-26.4-0.3.16.jar";
+            "hash" = "sha512-xezNr+GM6NWEMRMuZ+UjYZiku8w7sVoXHPJ5uOnmp163cDnlfldJ1DMt4toihz4LVDDpfCfOLHSl06tG799HpA==";
+        };
     in {
         "D474LYev" = _D474LYev;
         "UDUJZZVY" = _UDUJZZVY;
@@ -812,6 +822,8 @@ let
         "GjVJAj6b" = _GjVJAj6b;
         "HTtWEy14" = _HTtWEy14;
         "mZ7ZXCkZ" = _mZ7ZXCkZ;
+        "Bc3sVfcR" = _Bc3sVfcR;
+        "lZr3Gv4I" = _lZr3Gv4I;
         "forge-1.19" = _lm8cMzAs;
         "forge-1.19.1" = _lm8cMzAs;
         "forge-1.19.2" = _lm8cMzAs;
@@ -857,6 +869,7 @@ let
         "fabric-26.1.2" = _paxb6Gk1;
         "fabric-26.2" = _GjVJAj6b;
         "fabric-26.3" = _mZ7ZXCkZ;
+        "fabric-26.4" = _lZr3Gv4I;
         "neoforge-1.20.2" = _VHYe0njk;
         "neoforge-1.20.4" = _MQ7xStoO;
         "neoforge-1.20.5" = _pB7V1XtB;
@@ -877,6 +890,7 @@ let
         "neoforge-26.1.2" = _1qyCsyNO;
         "neoforge-26.2" = _VmzqBnL4;
         "neoforge-26.3" = _HTtWEy14;
+        "neoforge-26.4" = _Bc3sVfcR;
         "pkg-1.19-0.1.0" = _D474LYev;
         "pkg-1.19.4-0.1.0" = _UDUJZZVY;
         "pkg-1.19-0.1.0-fabric" = _ksl4CZPC;
@@ -1004,7 +1018,9 @@ let
         "pkg-26.2-0.3.14-fabric" = _GjVJAj6b;
         "pkg-26.3-0.3.17" = _HTtWEy14;
         "pkg-26.3-0.3.15-fabric" = _mZ7ZXCkZ;
-        "default" = _mZ7ZXCkZ;
+        "pkg-26.4-0.3.18" = _Bc3sVfcR;
+        "pkg-26.4-0.3.16-fabric" = _lZr3Gv4I;
+        "default" = _lZr3Gv4I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "toms-trading-network";

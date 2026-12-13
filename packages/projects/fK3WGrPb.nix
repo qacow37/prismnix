@@ -141,6 +141,16 @@ let
             "file" = "save-manager-1.5.2.jar";
             "hash" = "sha512-/iRO4QmKyb5caaQDtiCibhcYkTrRveuBOpCa1JdqJNjZuLqVjiJ4J+piBBF2v5u1/sfP9G0Lz9gYsUphhRoxuQ==";
         };
+        _IwLgWRig = {
+            "id" = "IwLgWRig";
+            "file" = "save-manager-1.5.3.jar";
+            "hash" = "sha512-JpUBrs9C4cbJjQkihDt5Rml9g0AaR/+lyxcBR7dVyFpdHxLvy9YoClXNDeIXp/4LCO4G1R/6ZjknIyva1iCFxQ==";
+        };
+        _S0cfoh5r = {
+            "id" = "S0cfoh5r";
+            "file" = "save-manager-1.5.3.jar";
+            "hash" = "sha512-ZGHv3fzMHJi/oQoZkyZSX8w22efkbbNRxTMuiIQzzMDtyx8HWEIxTjh0SiHhfsPSxjkTNLoLuY0obcRNYKENmA==";
+        };
     in {
         "AK9sTtq2" = _AK9sTtq2;
         "fsPVlEFN" = _fsPVlEFN;
@@ -170,16 +180,18 @@ let
         "dm4zVh38" = _dm4zVh38;
         "ZzoQ27rg" = _ZzoQ27rg;
         "JCodZEy9" = _JCodZEy9;
+        "IwLgWRig" = _IwLgWRig;
+        "S0cfoh5r" = _S0cfoh5r;
         "fabric-1.21.9" = _yBU29haW;
         "fabric-1.21.10" = _yBU29haW;
         "fabric-1.21.11" = _5BuJK8N3;
         "fabric-1.21" = _o03hBMYU;
-        "fabric-1.21.1" = _ZzoQ27rg;
+        "fabric-1.21.1" = _IwLgWRig;
         "fabric-26.1" = _b6qoH7IT;
         "fabric-26.1.1" = _b6qoH7IT;
         "fabric-26.1.2" = _b6qoH7IT;
         "fabric-26.2" = _ulzYys14;
-        "fabric-26.3" = _JCodZEy9;
+        "fabric-26.3" = _S0cfoh5r;
         "pkg-1.0.1" = _AK9sTtq2;
         "pkg-1.1.0" = _o03hBMYU;
         "pkg-1.1.1" = _yBU29haW;
@@ -201,7 +213,8 @@ let
         "pkg-1.5.0" = _unri82qL;
         "pkg-1.5.1" = _dm4zVh38;
         "pkg-1.5.2" = _JCodZEy9;
-        "default" = _JCodZEy9;
+        "pkg-1.5.3" = _S0cfoh5r;
+        "default" = _S0cfoh5r;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cloud-save-manager";

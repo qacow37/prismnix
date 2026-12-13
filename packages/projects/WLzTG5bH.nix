@@ -136,6 +136,21 @@ let
             "file" = "experienceprogress-fabric-2.0.1+26.3.jar";
             "hash" = "sha512-iCHdI5hQwsL0I9SHV06iSwLwHOTLC3X62iDdNH4Ww2mj0oFhR2Z2HxMAGO32d7rccAsUxS8fj1+CBoUhaCCUIQ==";
         };
+        _2b2akxI6 = {
+            "id" = "2b2akxI6";
+            "file" = "experienceprogress-forge-2.0.1+26.4.jar";
+            "hash" = "sha512-VhTAj96mhTSfbH5+PsSZS8BQJ4YJ6hDc614G1vLgl2oFfUm5Ns0LC/6uj+FyAEf9TN27HR4klg+kCba1c3G0mA==";
+        };
+        _S8CEiREw = {
+            "id" = "S8CEiREw";
+            "file" = "experienceprogress-neoforge-2.0.1+26.4.jar";
+            "hash" = "sha512-on4uNOn9I+VJkhJgioVyQIZNc/TzMM0D5mKdhg9V+wQsZqch5IdsrdqWreViVXEFgloerXd+uakY6EY2CZzqlQ==";
+        };
+        _ZWzTn9FD = {
+            "id" = "ZWzTn9FD";
+            "file" = "experienceprogress-fabric-2.0.1+26.4.jar";
+            "hash" = "sha512-LdAalu7IqhLWv6Kuh1qvrsX40VLHaGDx4tqa12e1jjb1Zzt6Dt9bvEYZQbTNI/V/RksDGNqn4f/qw+RhA9UC2w==";
+        };
     in {
         "HI4x6DDj" = _HI4x6DDj;
         "crGptPIk" = _crGptPIk;
@@ -164,6 +179,9 @@ let
         "p7iD4czC" = _p7iD4czC;
         "Rh0FM4AS" = _Rh0FM4AS;
         "A380mCjV" = _A380mCjV;
+        "2b2akxI6" = _2b2akxI6;
+        "S8CEiREw" = _S8CEiREw;
+        "ZWzTn9FD" = _ZWzTn9FD;
         "fabric-1.19" = _HI4x6DDj;
         "fabric-1.19.1" = _HI4x6DDj;
         "fabric-1.19.2" = _HI4x6DDj;
@@ -193,6 +211,7 @@ let
         "fabric-26.1.2" = _cChUhb6V;
         "fabric-26.2" = _Vyzu56ew;
         "fabric-26.3" = _A380mCjV;
+        "fabric-26.4" = _ZWzTn9FD;
         "quilt-1.19" = _HI4x6DDj;
         "quilt-1.19.1" = _HI4x6DDj;
         "quilt-1.19.2" = _HI4x6DDj;
@@ -222,16 +241,19 @@ let
         "quilt-26.1.2" = _cChUhb6V;
         "quilt-26.3" = _A380mCjV;
         "quilt-26.2" = _Vyzu56ew;
+        "quilt-26.4" = _ZWzTn9FD;
         "forge-26.1" = _Ip4ar3VJ;
         "forge-26.1.1" = _Ip4ar3VJ;
         "forge-26.1.2" = _Ip4ar3VJ;
         "forge-26.2" = _rSdlglK8;
         "forge-26.3" = _p7iD4czC;
+        "forge-26.4" = _2b2akxI6;
         "neoforge-26.1" = _XdXksHcM;
         "neoforge-26.1.1" = _XdXksHcM;
         "neoforge-26.1.2" = _XdXksHcM;
         "neoforge-26.2" = _fJJADIXO;
         "neoforge-26.3" = _Rh0FM4AS;
+        "neoforge-26.4" = _S8CEiREw;
         "pkg-1.0.0+1.19" = _HI4x6DDj;
         "pkg-1.1.0+1.20" = _crGptPIk;
         "pkg-1.1.0+1.20.5" = _PzZoz7m4;
@@ -259,7 +281,10 @@ let
         "pkg-2.0.1+26.3-forge" = _p7iD4czC;
         "pkg-2.0.1+26.3-neoforge" = _Rh0FM4AS;
         "pkg-2.0.1+26.3-fabric" = _A380mCjV;
-        "default" = _A380mCjV;
+        "pkg-2.0.1+26.4-forge" = _2b2akxI6;
+        "pkg-2.0.1+26.4-neoforge" = _S8CEiREw;
+        "pkg-2.0.1+26.4-fabric" = _ZWzTn9FD;
+        "default" = _ZWzTn9FD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "experience-progress";

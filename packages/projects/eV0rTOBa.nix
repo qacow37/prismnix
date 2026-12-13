@@ -101,6 +101,16 @@ let
             "file" = "right_click_chest_boat-fabric-26.3-1.0.7.jar";
             "hash" = "sha512-heJs/6b4KATORoYziQ1F5Wn6CB8+6y7XpL8D+O3ukq63rRI4w/O6WOMX5CVZql5ibCGKZQ9qIy9ElKZrCRRJQw==";
         };
+        _PS6vcjcJ = {
+            "id" = "PS6vcjcJ";
+            "file" = "right_click_chest_boat-neoforge-26.3-1.0.8.jar";
+            "hash" = "sha512-Dnb4D2acQQUUnhZttxyCf+OJ7pezS+liPu482xNV/XwXvn3znwJOWL27ZuhqnV5MuxfhzcngrfmVsYkYxU1quQ==";
+        };
+        _Fz4MWocY = {
+            "id" = "Fz4MWocY";
+            "file" = "right_click_chest_boat-fabric-26.3-1.0.8.jar";
+            "hash" = "sha512-k5ZhJ6eEjafq+IbG1vqAwkk6hKV9K9nakn3Uif4Y2WafJ8J/n9oC5i+QFHbrL4w/R+eURvoX0MnXAcM9xNo+2Q==";
+        };
     in {
         "IDzo5Zc6" = _IDzo5Zc6;
         "wD2jt3hU" = _wD2jt3hU;
@@ -122,6 +132,8 @@ let
         "ni2AdZGS" = _ni2AdZGS;
         "S1pinWXO" = _S1pinWXO;
         "CTdbzwLO" = _CTdbzwLO;
+        "PS6vcjcJ" = _PS6vcjcJ;
+        "Fz4MWocY" = _Fz4MWocY;
         "neoforge-1.21" = _IDzo5Zc6;
         "neoforge-1.21.1" = _IDzo5Zc6;
         "neoforge-1.21.2" = _HfhWKbF2;
@@ -138,7 +150,8 @@ let
         "neoforge-26.1.1" = _5tuD6nTY;
         "neoforge-26.1.2" = _5tuD6nTY;
         "neoforge-26.2" = _xMlKbMO5;
-        "neoforge-26.3" = _S1pinWXO;
+        "neoforge-26.3" = _PS6vcjcJ;
+        "neoforge-26.4" = _PS6vcjcJ;
         "fabric-1.21" = _wD2jt3hU;
         "fabric-1.21.1" = _wD2jt3hU;
         "fabric-1.21.2" = _Wq0ExrY5;
@@ -155,7 +168,8 @@ let
         "fabric-26.1.1" = _mTdjjXqq;
         "fabric-26.1.2" = _mTdjjXqq;
         "fabric-26.2" = _ni2AdZGS;
-        "fabric-26.3" = _CTdbzwLO;
+        "fabric-26.3" = _Fz4MWocY;
+        "fabric-26.4" = _Fz4MWocY;
         "quilt-1.21" = _wD2jt3hU;
         "quilt-1.21.1" = _wD2jt3hU;
         "quilt-1.21.2" = _Wq0ExrY5;
@@ -172,7 +186,8 @@ let
         "quilt-26.1.1" = _mTdjjXqq;
         "quilt-26.1.2" = _mTdjjXqq;
         "quilt-26.2" = _ni2AdZGS;
-        "quilt-26.3" = _CTdbzwLO;
+        "quilt-26.3" = _Fz4MWocY;
+        "quilt-26.4" = _Fz4MWocY;
         "pkg-1.0.0" = _wD2jt3hU;
         "pkg-1.0.1" = _Wq0ExrY5;
         "pkg-1.0.2" = _jLTjIkjl;
@@ -183,7 +198,8 @@ let
         "pkg-1.0.5" = _mTdjjXqq;
         "pkg-1.0.6" = _ni2AdZGS;
         "pkg-1.0.7" = _CTdbzwLO;
-        "default" = _CTdbzwLO;
+        "pkg-1.0.8" = _Fz4MWocY;
+        "default" = _Fz4MWocY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "right-click-chest-boat";

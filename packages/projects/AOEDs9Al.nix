@@ -561,6 +561,16 @@ let
             "file" = "uilib-fabric-22.1.1.jar";
             "hash" = "sha512-Oib1pEmuFiQczNOmkfFXAS2xeNeCE7NjjUbARrktwmkB5FGjZZm1092TZ8ANfleNbC1xZ6zAWAmpBSd4nvj9dA==";
         };
+        _YfNJzQ1w = {
+            "id" = "YfNJzQ1w";
+            "file" = "uilib-neoforge-23.1.0.jar";
+            "hash" = "sha512-U6lu4JSxqxOEH30x9sS9e/xUJs1FvyFrEgI3dyrycjmgdk0vU6J0p5//DL1yC4mgFyds8KGlCL2WLfJOju2Dhw==";
+        };
+        _w3sz7Uas = {
+            "id" = "w3sz7Uas";
+            "file" = "uilib-fabric-23.1.0.jar";
+            "hash" = "sha512-NiMagqaMfv8p2BzDXV+cc2ITzbgBMGH4IzteujI3UjpX21Y/tNW58uzoUUdor5ZufJfb4QiHPAgxUohCo7Lgpw==";
+        };
     in {
         "1TQznsJg" = _1TQznsJg;
         "kqyRbQ13" = _kqyRbQ13;
@@ -674,6 +684,8 @@ let
         "OMczhnKu" = _OMczhnKu;
         "SI34oCa6" = _SI34oCa6;
         "6y1v0HX1" = _6y1v0HX1;
+        "YfNJzQ1w" = _YfNJzQ1w;
+        "w3sz7Uas" = _w3sz7Uas;
         "fabric-1.20.1" = _zTkzAdVf;
         "fabric-1.21" = _54ffhTnM;
         "fabric-1.21.1" = _54ffhTnM;
@@ -689,6 +701,7 @@ let
         "fabric-26.1.2" = _bpciX8B6;
         "fabric-26.2" = _9n4snDWk;
         "fabric-26.3" = _6y1v0HX1;
+        "fabric-26.4" = _w3sz7Uas;
         "forge-1.20.1" = _GizE27iH;
         "neoforge-1.21" = _XSWl7TVm;
         "neoforge-1.21.1" = _XSWl7TVm;
@@ -704,6 +717,7 @@ let
         "neoforge-26.1.2" = _6dVlt4Oi;
         "neoforge-26.2" = _f3Z0AUo0;
         "neoforge-26.3" = _SI34oCa6;
+        "neoforge-26.4" = _YfNJzQ1w;
         "pkg-0.2.4" = _kqyRbQ13;
         "pkg-0.2.5" = _ZXQRGYop;
         "pkg-0.2.6" = _LRRARxP8;
@@ -760,7 +774,8 @@ let
         "pkg-21.1.2" = _9n4snDWk;
         "pkg-22.1.0" = _OMczhnKu;
         "pkg-22.1.1" = _6y1v0HX1;
-        "default" = _6y1v0HX1;
+        "pkg-23.1.0" = _w3sz7Uas;
+        "default" = _w3sz7Uas;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ui-lib";

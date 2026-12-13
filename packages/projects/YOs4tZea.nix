@@ -301,6 +301,21 @@ let
             "file" = "xercapaint-1.20.1-2.0.0.jar";
             "hash" = "sha512-d+Ula7JwsXFBhdaWGydPGSnAgCV37cWt1aQqqrDGi8rzBCLkR0XDbCUQxlS34z4VipNJ8QPHM2Ueyv5cRo31Bw==";
         };
+        _sQ8nlGG3 = {
+            "id" = "sQ8nlGG3";
+            "file" = "xercapaint-neoforge-26.1.2-1.0.1.jar";
+            "hash" = "sha512-gyeoenu73qZM1GXUIpFQR1QO900kQeocilayklMHJ9Ixf1XAwN/YISDtJvvgQSYfh88KyYOhpF3ND+d3ZXirkg==";
+        };
+        _ocYGoMzg = {
+            "id" = "ocYGoMzg";
+            "file" = "xercapaint-fabric-1.20.1-2.0.1.jar";
+            "hash" = "sha512-30r6j74NNlK4fWz5WE+pvWP7kGbDkrN3JKj5fhWuTJTEyZw0JjG6dXO6EsjAzPX57dRxCt3AdTLANmpkt/a7wQ==";
+        };
+        _b3mmPssP = {
+            "id" = "b3mmPssP";
+            "file" = "xercapaint-26.3-1.0.0.jar";
+            "hash" = "sha512-9+QCQDl4NQMaJfRSXOVV+ZJEhmtTnW1D2hyV/o3wRC3PXtszw30dEcghoQ6pjIXvpWmFpv12S0pNdCUzZw9jfQ==";
+        };
     in {
         "a9v9DVrs" = _a9v9DVrs;
         "U8oZPM2i" = _U8oZPM2i;
@@ -362,6 +377,9 @@ let
         "73U02HbA" = _73U02HbA;
         "LCLpgLYN" = _LCLpgLYN;
         "lK1v231e" = _lK1v231e;
+        "sQ8nlGG3" = _sQ8nlGG3;
+        "ocYGoMzg" = _ocYGoMzg;
+        "b3mmPssP" = _b3mmPssP;
         "forge-1.12.2" = _a9v9DVrs;
         "forge-1.14.4" = _U8oZPM2i;
         "forge-1.15.2" = _1MjMd5JQ;
@@ -377,7 +395,7 @@ let
         "fabric-1.19.2" = _qFVE2XIB;
         "fabric-1.19.3" = _Al6EDIfj;
         "fabric-1.19.4" = _gKleHSgv;
-        "fabric-1.20.1" = _LCLpgLYN;
+        "fabric-1.20.1" = _ocYGoMzg;
         "fabric-1.20.2" = _uBEbmUA6;
         "fabric-1.20.4" = _QcZyBQCW;
         "fabric-1.20.6" = _FFkXsuHY;
@@ -390,7 +408,8 @@ let
         "fabric-1.21.11" = _TgH7cIOE;
         "fabric-26.1.2" = _8VlCPGQ1;
         "fabric-26.2" = _GMbSzBYK;
-        "neoforge-26.1.2" = _Lf0ODGD6;
+        "fabric-26.3" = _b3mmPssP;
+        "neoforge-26.1.2" = _sQ8nlGG3;
         "neoforge-1.21.1" = _73U02HbA;
         "pkg-1.12.2-1.3" = _a9v9DVrs;
         "pkg-1.14.4-1.2" = _U8oZPM2i;
@@ -438,7 +457,10 @@ let
         "pkg-26.1.2-1.0.0" = _Lf0ODGD6;
         "pkg-26.2-1.0.0" = _GMbSzBYK;
         "pkg-1.20.1-2.0.0" = _lK1v231e;
-        "default" = _lK1v231e;
+        "pkg-26.1.2-1.0.1" = _sQ8nlGG3;
+        "pkg-1.20.1-2.0.1" = _ocYGoMzg;
+        "pkg-26.3-1.0.0" = _b3mmPssP;
+        "default" = _b3mmPssP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "joy-of-painting";

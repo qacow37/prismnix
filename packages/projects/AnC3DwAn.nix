@@ -141,6 +141,11 @@ let
             "file" = "netherite-compass-1.17.0.jar";
             "hash" = "sha512-SUXSFazWbU7vKmbIHsXaTTUs+2tTAJ/iuLC9Sj8B2/5v0jLjRDtjWj3hedr9l5t4nmCjXC8ASxhqJ8tT6LDLOg==";
         };
+        _SECnBZEu = {
+            "id" = "SECnBZEu";
+            "file" = "netherite-compass-1.18.0.jar";
+            "hash" = "sha512-hqNE5MQG7TGrrr9j44yuzm8OmoF9lHjyJRTUyHbjqJxsIwQNpwsI2NxMYAuOdtvI9BokBIKVWZtW1tpmxRWDdQ==";
+        };
     in {
         "TreJsEpK" = _TreJsEpK;
         "yTjt8R7R" = _yTjt8R7R;
@@ -170,6 +175,7 @@ let
         "avqsucZC" = _avqsucZC;
         "FlOEypGV" = _FlOEypGV;
         "niUSB2cn" = _niUSB2cn;
+        "SECnBZEu" = _SECnBZEu;
         "fabric-1.20" = _yTjt8R7R;
         "fabric-1.20.1" = _TPj2wSgZ;
         "fabric-1.20.4" = _hKdBXuKH;
@@ -190,6 +196,7 @@ let
         "fabric-26.1.2" = _avqsucZC;
         "fabric-26.2" = _FlOEypGV;
         "fabric-26.3" = _niUSB2cn;
+        "fabric-26.4" = _SECnBZEu;
         "forge-1.21" = _ssSoY4ht;
         "forge-1.21.1" = _dBzN8DAn;
         "forge-1.21.3" = _ZdWLqSwd;
@@ -217,7 +224,8 @@ let
         "pkg-1.15.0" = _avqsucZC;
         "pkg-1.16.0" = _FlOEypGV;
         "pkg-1.17.0" = _niUSB2cn;
-        "default" = _niUSB2cn;
+        "pkg-1.18.0" = _SECnBZEu;
+        "default" = _SECnBZEu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "netherite-compass";

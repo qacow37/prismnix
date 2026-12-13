@@ -81,6 +81,21 @@ let
             "file" = "tooltipicons-fabric-1.20.1-1.1.0.jar";
             "hash" = "sha512-AHFKgK9CIZ6y6Ng+xluSM/MuSRtFdLkhizcVYMaRSEKuCqpWjActqS5WIIkRieQqwwJ2Q0nyZTpkr+579bprdQ==";
         };
+        _LiwwWyOO = {
+            "id" = "LiwwWyOO";
+            "file" = "tooltipicons-neoforge-1.21-1.1.0.jar";
+            "hash" = "sha512-D6Q4KeXY4wo1g560BefSPeGFV34Xpu79SPtzrKr5O/JxEForHev5o4/tlzU03sFa4C5ZUzdvMesw2J/cxshDuw==";
+        };
+        _2VIe7NhE = {
+            "id" = "2VIe7NhE";
+            "file" = "tooltipicons-forge-1.21-1.1.0.jar";
+            "hash" = "sha512-0qcxf1Ld7lUoIbeHXl4isgyZzoSXwYwxthvVjeWvPRHoQJKnvrcTm1wFQJVpEZB2xFQ0kxu2tld5r5RvxNpOhA==";
+        };
+        _VttShtxN = {
+            "id" = "VttShtxN";
+            "file" = "tooltipicons-fabric-1.21-1.1.0.jar";
+            "hash" = "sha512-7LX37l6MBHAuy0IkY2sEDWKtvM3C2R0JJTjgZIBOP3OHWq/K6gA3XXh1p28Ht09dmIsiE6+jhy20Qp9FQ6DYDQ==";
+        };
     in {
         "CzLeGi98" = _CzLeGi98;
         "tLc9bvg9" = _tLc9bvg9;
@@ -98,21 +113,24 @@ let
         "FhvMsp21" = _FhvMsp21;
         "eFdHmiZw" = _eFdHmiZw;
         "sV5RY61I" = _sV5RY61I;
+        "LiwwWyOO" = _LiwwWyOO;
+        "2VIe7NhE" = _2VIe7NhE;
+        "VttShtxN" = _VttShtxN;
         "forge-1.20.1" = _eFdHmiZw;
-        "forge-1.21" = _vHU5D0Ha;
-        "forge-1.21.1" = _vHU5D0Ha;
+        "forge-1.21" = _2VIe7NhE;
+        "forge-1.21.1" = _2VIe7NhE;
         "forge-1.19.2" = _5BO1hxDy;
         "fabric-1.20.1" = _sV5RY61I;
-        "fabric-1.21" = _KvcOODEv;
-        "fabric-1.21.1" = _KvcOODEv;
+        "fabric-1.21" = _VttShtxN;
+        "fabric-1.21.1" = _VttShtxN;
         "fabric-1.19.2" = _FhvMsp21;
-        "neoforge-1.21" = _gSQXOSWn;
-        "neoforge-1.21.1" = _gSQXOSWn;
+        "neoforge-1.21" = _LiwwWyOO;
+        "neoforge-1.21.1" = _LiwwWyOO;
         "pkg-1.0.0" = _tLc9bvg9;
         "pkg-1.0.2" = _37dMSiCd;
         "pkg-1.0.4" = _gSQXOSWn;
-        "pkg-1.1.0" = _sV5RY61I;
-        "default" = _sV5RY61I;
+        "pkg-1.1.0" = _VttShtxN;
+        "default" = _VttShtxN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tooltip-icons";

@@ -1221,6 +1221,16 @@ let
             "file" = "Safra-fabric-26.2-3.3.jar";
             "hash" = "sha512-94uCrMxwr6jOLQsZcuVPQpzBPlBADHOXT36/Y03h0xIJ23k3RjygNq6wTyP84IAs9N42IZ3WBEGPPBAiW0S5GA==";
         };
+        _8ENQYDIV = {
+            "id" = "8ENQYDIV";
+            "file" = "Safra-fabric-1.20.1-3.3.jar";
+            "hash" = "sha512-SEAT9B3TkUdaXOyzDZy+I7tyPisAOjx1F75ucHK6W2mwzfz53hITduhfkDOEo9qePg+mawDjFMwsbfuWAxYghg==";
+        };
+        _H2EcsHGH = {
+            "id" = "H2EcsHGH";
+            "file" = "Safra-forge-1.18.2-3.3.jar";
+            "hash" = "sha512-8IvLmh+YqEp3nPxxloPKZaQwqrjowPIwGmgdjfzXdOQAAKo3x2yfef9BNrA1Cv26GsUfHxrqAhgFrX6KLGwArA==";
+        };
     in {
         "GwnaEaJ4" = _GwnaEaJ4;
         "OZvU4X1N" = _OZvU4X1N;
@@ -1466,6 +1476,8 @@ let
         "9xHgD2jl" = _9xHgD2jl;
         "lzL5wpBm" = _lzL5wpBm;
         "O6pVlvfG" = _O6pVlvfG;
+        "8ENQYDIV" = _8ENQYDIV;
+        "H2EcsHGH" = _H2EcsHGH;
         "fabric-26.1" = _qy5BjA2J;
         "fabric-1.21.11" = _nC8QPz7m;
         "fabric-26.1.1" = _3L9cpNNS;
@@ -1476,7 +1488,7 @@ let
         "fabric-1.21.10" = _om8UaSTW;
         "fabric-26.2" = _O6pVlvfG;
         "fabric-1.21.1" = _a0VSill1;
-        "fabric-1.20.1" = _IoWBVGBn;
+        "fabric-1.20.1" = _8ENQYDIV;
         "fabric-1.21.5" = _h917tkMA;
         "fabric-1.21" = _EPUu7tw6;
         "fabric-1.21.8" = _SXYPr54W;
@@ -1530,7 +1542,7 @@ let
         "forge-1.21.3" = _5wapH7J9;
         "forge-1.20" = _kmZFxQ3G;
         "forge-1.19.2" = _pjsteQFe;
-        "forge-1.18.2" = _hr465f3v;
+        "forge-1.18.2" = _H2EcsHGH;
         "forge-1.19" = _SxEELU8v;
         "forge-1.19.1" = _KfQtyBn4;
         "forge-1.18.1" = _t5IUakZz;
@@ -1575,8 +1587,8 @@ let
         "pkg-2.6" = _B0eWzgd2;
         "pkg-3.0" = _zGjuQeFM;
         "pkg-3.2" = _om8UaSTW;
-        "pkg-3.3" = _O6pVlvfG;
-        "default" = _O6pVlvfG;
+        "pkg-3.3" = _H2EcsHGH;
+        "default" = _H2EcsHGH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "safra";

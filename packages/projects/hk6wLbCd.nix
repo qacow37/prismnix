@@ -61,6 +61,16 @@ let
             "file" = "betterministructures-1.1.0.jar";
             "hash" = "sha512-f5Muj9e7RaN28zP1rFksAqgTj+CFzCv8n0gFetPsFpOxiPIkUyKi027lCp202mA4sm3ziXYRvxcOOXKcf2+diw==";
         };
+        _VriZDHMq = {
+            "id" = "VriZDHMq";
+            "file" = "betterministructures-neoforge-1.21.1-1.2.0.jar";
+            "hash" = "sha512-AQkwHnCJ5Bc2PNUxIEQrZyQmwket+KnMjR8hVD8P94/k2migjS24KyxuR0kqavZfNkXQKwRXdFxZxtMjrIykbg==";
+        };
+        _J71ElqiI = {
+            "id" = "J71ElqiI";
+            "file" = "betterministructures-fabric-1.21.1-1.2.0.jar";
+            "hash" = "sha512-SKRgzvKf/QxYmvkhB4dwu8H8xKaBYCX4eaHTgqludSD1OJM9R/AJWu8xW8sIh0sVXckSpcbwBpY+rtf+bxrhrw==";
+        };
     in {
         "eUs6iXxY" = _eUs6iXxY;
         "Nqj39PAe" = _Nqj39PAe;
@@ -74,8 +84,11 @@ let
         "1pUisXXP" = _1pUisXXP;
         "fZhqUH2F" = _fZhqUH2F;
         "qjmApFT8" = _qjmApFT8;
+        "VriZDHMq" = _VriZDHMq;
+        "J71ElqiI" = _J71ElqiI;
         "forge-1.20.1" = _fZhqUH2F;
-        "neoforge-1.21.1" = _qjmApFT8;
+        "neoforge-1.21.1" = _VriZDHMq;
+        "fabric-1.21.1" = _J71ElqiI;
         "pkg-1.0.0" = _eUs6iXxY;
         "pkg-1.0.1" = _Nqj39PAe;
         "pkg-1.0.2" = _zBF4Okb7;
@@ -88,7 +101,9 @@ let
         "pkg-1.0.9" = _1pUisXXP;
         "pkg-1.0.10" = _fZhqUH2F;
         "pkg-1.1.0" = _qjmApFT8;
-        "default" = _qjmApFT8;
+        "pkg-1.2.0-neoforge" = _VriZDHMq;
+        "pkg-1.2.0-fabric" = _J71ElqiI;
+        "default" = _J71ElqiI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-mini-structures";

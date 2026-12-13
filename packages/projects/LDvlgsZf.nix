@@ -66,6 +66,11 @@ let
             "file" = "server_plus_plus-0.0.1+build.22-mc1.21.10.jar";
             "hash" = "sha512-ct7No1zG86V4dGjKZ0tV/w4BftVlKCFaaAV433tarXELqBWKGQYEBrKYKVtp8cbS6pfYF8O7g9aBgy7eWhTfgA==";
         };
+        _vdEmDDFv = {
+            "id" = "vdEmDDFv";
+            "file" = "server_plus_plus-neoforge-26.4-0.0.1+build.24.jar";
+            "hash" = "sha512-Glr4cUGD+Ut0TiwEKHJhDTyYekM+Kpx3G4AEek2r+c23KbD9uE1pspdkdISSj0+Sz8+vmQCc57GkJarxBp4how==";
+        };
     in {
         "32ljJiRg" = _32ljJiRg;
         "YE4SfzMI" = _YE4SfzMI;
@@ -80,12 +85,14 @@ let
         "mpRbXBNB" = _mpRbXBNB;
         "PHwM0Y8u" = _PHwM0Y8u;
         "o9k4FmvE" = _o9k4FmvE;
+        "vdEmDDFv" = _vdEmDDFv;
         "neoforge-1.21.1" = _zxnMGfzP;
         "neoforge-1.21.8" = _LRDubjNE;
         "neoforge-1.21.10" = _o9k4FmvE;
         "neoforge-26.1.2" = _xHTn78oW;
         "neoforge-26.2" = _mpRbXBNB;
         "neoforge-26.3" = _PHwM0Y8u;
+        "neoforge-26.4" = _vdEmDDFv;
         "pkg-0.0.1+build.2" = _32ljJiRg;
         "pkg-0.0.1+build.4" = _YE4SfzMI;
         "pkg-0.0.1+build.5" = _2DSM0rX0;
@@ -99,7 +106,8 @@ let
         "pkg-0.0.1+build.18" = _mpRbXBNB;
         "pkg-0.0.1+build.20" = _PHwM0Y8u;
         "pkg-0.0.1+build.22" = _o9k4FmvE;
-        "default" = _o9k4FmvE;
+        "pkg-0.0.1+build.24" = _vdEmDDFv;
+        "default" = _vdEmDDFv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "server-plus-plus";

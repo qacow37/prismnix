@@ -816,6 +816,26 @@ let
             "file" = "Ecologics-NeoForge-1.21.1-2.3.12.jar";
             "hash" = "sha512-uH24MThDqR4e+73mgNM7w09aEf7Xha7CohUZ+BZ+1dwKtD/1JM78Ubwz61XeFzhNA2u4No3dD61WZNWRVAvkOA==";
         };
+        _jhxPJeqI = {
+            "id" = "jhxPJeqI";
+            "file" = "Ecologics-NeoFab-26.1.2-2.5.10.jar";
+            "hash" = "sha512-VLwRIGyQ2bNIqluVPcdR+WDSpMunH8I3Kyi0YSqXuWJj4ufaCEiA6QHmq8NtbiR/wwX9fDNvPe9aKMZUY1+BjA==";
+        };
+        _2KWfjpJa = {
+            "id" = "2KWfjpJa";
+            "file" = "Ecologics-NeoFab-26.2-2.6.8.jar";
+            "hash" = "sha512-dvaHCSnY8Y3tHYkR7ZF40SVyEGFOsgtE6HPW6BFwaZ8EG0VnOqzUtfwVcXJ5ik8b4Z+39q+h1qJajvecPhQl7w==";
+        };
+        _sZHbQbgI = {
+            "id" = "sZHbQbgI";
+            "file" = "Ecologics-NeoFab-26.3-2.7.5.jar";
+            "hash" = "sha512-WnvTmUV3Hh/AdF5+pcWDpHb0lA/cUJJqX/h0kKD3Qlkn+Y3ZwSILBHdVEHCk8EYjgBlFGM76t2P4FCb0VuLMiQ==";
+        };
+        _PT62PeL1 = {
+            "id" = "PT62PeL1";
+            "file" = "Ecologics-NeoFab-26.4-2.8.0.jar";
+            "hash" = "sha512-r8N93YqTeKHNTvdpCZwJYobdrDguQQHJ/hcl1D0rvLIMXO6Bh3rtVDd9NWfsP+CZdYeVpkgtzjHurvDlYAE/Cg==";
+        };
     in {
         "YX5CyxAZ" = _YX5CyxAZ;
         "3Zsi9mGq" = _3Zsi9mGq;
@@ -980,6 +1000,10 @@ let
         "mlotRe9X" = _mlotRe9X;
         "SeBj4pb2" = _SeBj4pb2;
         "2aCTaWD7" = _2aCTaWD7;
+        "jhxPJeqI" = _jhxPJeqI;
+        "2KWfjpJa" = _2KWfjpJa;
+        "sZHbQbgI" = _sZHbQbgI;
+        "PT62PeL1" = _PT62PeL1;
         "forge-1.18.1" = _kC3xFh5w;
         "forge-1.18.2" = _soCWwgLU;
         "forge-1.19" = _n8IIJXsz;
@@ -996,19 +1020,27 @@ let
         "fabric-1.20.1" = _BjQqWBo8;
         "fabric-1.21.1" = _SeBj4pb2;
         "fabric-1.21.11" = _LncskfQo;
-        "fabric-26.1" = _NVXB6d4t;
-        "fabric-26.1.1" = _NVXB6d4t;
-        "fabric-26.1.2" = _NVXB6d4t;
-        "fabric-26.2" = _efivk817;
-        "fabric-26.3" = _vt145UCJ;
+        "fabric-26.1" = _jhxPJeqI;
+        "fabric-26.1.1" = _jhxPJeqI;
+        "fabric-26.1.2" = _jhxPJeqI;
+        "fabric-26.2" = _2KWfjpJa;
+        "fabric-26.3" = _sZHbQbgI;
+        "fabric-26.4" = _PT62PeL1;
         "neoforge-1.21.1" = _2aCTaWD7;
         "neoforge-1.21.11" = _mFzOTs8D;
-        "neoforge-26.1" = _NVXB6d4t;
-        "neoforge-26.1.1" = _NVXB6d4t;
-        "neoforge-26.1.2" = _NVXB6d4t;
-        "neoforge-26.2" = _efivk817;
-        "neoforge-26.3" = _vt145UCJ;
+        "neoforge-26.1" = _jhxPJeqI;
+        "neoforge-26.1.1" = _jhxPJeqI;
+        "neoforge-26.1.2" = _jhxPJeqI;
+        "neoforge-26.2" = _2KWfjpJa;
+        "neoforge-26.3" = _sZHbQbgI;
+        "neoforge-26.4" = _PT62PeL1;
         "quilt-1.21.1" = _lJ28EmBM;
+        "quilt-26.1.2" = _jhxPJeqI;
+        "quilt-26.1.1" = _jhxPJeqI;
+        "quilt-26.1" = _jhxPJeqI;
+        "quilt-26.2" = _2KWfjpJa;
+        "quilt-26.3" = _sZHbQbgI;
+        "quilt-26.4" = _PT62PeL1;
         "pkg-1.1.0" = _YX5CyxAZ;
         "pkg-1.1.1" = _3Zsi9mGq;
         "pkg-1.1.2" = _s6BNZzVy;
@@ -1136,7 +1168,11 @@ let
         "pkg-2.3.11-NeoForge" = _mlotRe9X;
         "pkg-2.3.12-Fabric" = _SeBj4pb2;
         "pkg-2.3.12-NeoForge" = _2aCTaWD7;
-        "default" = _2aCTaWD7;
+        "pkg-2.5.10-NeoFab" = _jhxPJeqI;
+        "pkg-2.6.8-NeoFab" = _2KWfjpJa;
+        "pkg-2.7.5-NeoFab" = _sZHbQbgI;
+        "pkg-2.8.0-NeoFab" = _PT62PeL1;
+        "default" = _PT62PeL1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ecologics";

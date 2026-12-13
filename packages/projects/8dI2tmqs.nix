@@ -116,6 +116,11 @@ let
             "file" = "FabricProxy-Lite-2.12.0.jar";
             "hash" = "sha512-tHnD7R/oOSnK1A5cklricC2oebiKAnGiQmbNIezAN5U/NHy+Yax7czTgh1RO4s5b8fBB/D5k9QR0QErVZMFG9w==";
         };
+        _ghr5GlmJ = {
+            "id" = "ghr5GlmJ";
+            "file" = "FabricProxy-Lite-2.13.0.jar";
+            "hash" = "sha512-UYd7TBnm+tEFTtFuboHYSXFNp9gpsKKUyM+ECYQrkmQmNd3USAANLJs9LIQ7e1UrJ74iP6Ya1BsPOpnHaTL7Dg==";
+        };
     in {
         "7Pfsv1Mg" = _7Pfsv1Mg;
         "YVMQTgz2" = _YVMQTgz2;
@@ -140,6 +145,7 @@ let
         "KqB3UA0q" = _KqB3UA0q;
         "nR8AIdvx" = _nR8AIdvx;
         "CsEpiziv" = _CsEpiziv;
+        "ghr5GlmJ" = _ghr5GlmJ;
         "fabric-1.16.5" = _2VMz1ONW;
         "fabric-21w05b" = _HnXgqLgP;
         "fabric-21w03a" = _HnXgqLgP;
@@ -175,6 +181,7 @@ let
         "fabric-26.1.1" = _CsEpiziv;
         "fabric-26.1.2" = _CsEpiziv;
         "fabric-26.2" = _CsEpiziv;
+        "fabric-26.4" = _ghr5GlmJ;
         "quilt-1.19" = _2Yvbf5hW;
         "quilt-1.19.1" = _7li6CmhZ;
         "quilt-1.19.2" = _7li6CmhZ;
@@ -201,7 +208,8 @@ let
         "pkg-v2.10.1" = _KqB3UA0q;
         "pkg-v2.11.0" = _nR8AIdvx;
         "pkg-v2.12.0" = _CsEpiziv;
-        "default" = _CsEpiziv;
+        "pkg-v2.13.0" = _ghr5GlmJ;
+        "default" = _ghr5GlmJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fabricproxy-lite";

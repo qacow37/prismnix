@@ -306,6 +306,11 @@ let
             "file" = "first-steps-26x-4.00.jar";
             "hash" = "sha512-dTJ3glHXlOaYjD0ZHnyPkTMLLiUAB5bU9els16MEWwLMcnFjHGnjWukMlWlKWL6ph/R6kVus9j8lt9j6yNDl3A==";
         };
+        _SnhQ6xXe = {
+            "id" = "SnhQ6xXe";
+            "file" = "first-steps-26.4-4.09.jar";
+            "hash" = "sha512-IARt145IAFf9BOXKZHefeLi3ag3BlNc5HtsThwQTVCXd6fD9XZpnkxvfW31CILg0LOz68DVtKlJ1Lloz1Ht57A==";
+        };
     in {
         "aUmXKtjQ" = _aUmXKtjQ;
         "JV7GwuNz" = _JV7GwuNz;
@@ -368,6 +373,7 @@ let
         "NuTpZ2c4" = _NuTpZ2c4;
         "11sMezhG" = _11sMezhG;
         "WEyZzj9h" = _WEyZzj9h;
+        "SnhQ6xXe" = _SnhQ6xXe;
         "fabric-1.21" = _Osupe7AD;
         "fabric-1.21.1" = _Osupe7AD;
         "fabric-1.21.2" = _zzaGMzKG;
@@ -448,6 +454,7 @@ let
         "fabric-26.4-snapshot-4" = _i6T9bHja;
         "fabric-26.4-snapshot-3" = _i6T9bHja;
         "fabric-26.4-pre-3" = _WEyZzj9h;
+        "fabric-26.4" = _SnhQ6xXe;
         "forge-1.20.1" = _11sMezhG;
         "forge-1.20.2" = _11sMezhG;
         "forge-1.20.3" = _11sMezhG;
@@ -491,7 +498,8 @@ let
         "pkg-2.30" = _EfkdaaQ6;
         "pkg-3.00" = _i6T9bHja;
         "pkg-4.00" = _WEyZzj9h;
-        "default" = _WEyZzj9h;
+        "pkg-4.09" = _SnhQ6xXe;
+        "default" = _SnhQ6xXe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "first-step-mod";

@@ -191,6 +191,11 @@ let
             "file" = "nemuelch-1.19.2-1.20.1.jar";
             "hash" = "sha512-IaZoWzTF4d2o/cjL8KPzU+gvR+Y1W7DxM4/yRd0rEQhqqiUGlVpZ1BPNWCesEA/VnArIGKGWwNnCXGQjZqOC2w==";
         };
+        _qRL0r08E = {
+            "id" = "qRL0r08E";
+            "file" = "nemuelch-1.19.3-1.20.1.jar";
+            "hash" = "sha512-htRYXrpjyEAf36XCgmiCJEUYFlOdtbP+jLFTyvJRecmAzsXklynIZ91cYcTCrdBj7bEyMH3/M5h/lXtqb495Hw==";
+        };
     in {
         "fSoVDZeQ" = _fSoVDZeQ;
         "G5kaRgVL" = _G5kaRgVL;
@@ -230,10 +235,11 @@ let
         "dWH7wMgF" = _dWH7wMgF;
         "ZZcV2GSe" = _ZZcV2GSe;
         "LPoXVpSc" = _LPoXVpSc;
+        "qRL0r08E" = _qRL0r08E;
         "fabric-1.18.2" = _Pfnak3Vh;
         "fabric-1.18" = _cLy8CRKn;
         "fabric-1.18.1" = _Pfnak3Vh;
-        "fabric-1.20.1" = _LPoXVpSc;
+        "fabric-1.20.1" = _qRL0r08E;
         "quilt-1.18" = _Sh1gUE83;
         "quilt-1.18.1" = _Sh1gUE83;
         "pkg-1.3.0-1.18.2" = _fSoVDZeQ;
@@ -274,7 +280,8 @@ let
         "pkg-1.18.0-1.20.1" = _dWH7wMgF;
         "pkg-1.19.0-1.20.1" = _ZZcV2GSe;
         "pkg-1.19.2-1.20.1" = _LPoXVpSc;
-        "default" = _LPoXVpSc;
+        "pkg-1.19.3-1.20.1" = _qRL0r08E;
+        "default" = _qRL0r08E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nemuelch";

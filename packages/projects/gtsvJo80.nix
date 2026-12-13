@@ -176,6 +176,21 @@ let
             "file" = "villagerconverting-forge-2.0.2+26.3.jar";
             "hash" = "sha512-N2dfGj9FOvY6P9WhoRpmEJTOQwI8SB/JoCFkGAsWmN6SCi/Qt76WIzKMeKTh5rDneAztRUDp0aRjdMUGm70MbQ==";
         };
+        _PmgxFNom = {
+            "id" = "PmgxFNom";
+            "file" = "villagerconverting-forge-2.0.2+26.4.jar";
+            "hash" = "sha512-9thaLbEsQtbaRUCLoUzvDvRk3h+84YOvwrfO6k26U83YHiFMnCGf2pBW/DMkfyMpLqbkfMN3HoKoc6LSIPxLmw==";
+        };
+        _6IX1OGfj = {
+            "id" = "6IX1OGfj";
+            "file" = "villagerconverting-neoforge-2.0.2+26.4.jar";
+            "hash" = "sha512-nj1dG8qAGXYklbb6Tu2OPzhXUST7NHTgdoHj0Oqkd00iYwqDqV0LN5VaSc2V4XUgE7UAgRGNr10AOKvq+M1gVw==";
+        };
+        _yRsTlBYn = {
+            "id" = "yRsTlBYn";
+            "file" = "villagerconverting-fabric-2.0.2+26.4.jar";
+            "hash" = "sha512-/GWJZ+j53rfBw9ar1dZb+LjGztn3SuP7qjuZuk0H9sWQwasBV8EMN2vgRelaeN2gZaCnsmXDF8TXtIOfWglT0w==";
+        };
     in {
         "WmDkkP7H" = _WmDkkP7H;
         "WWY26vIj" = _WWY26vIj;
@@ -212,6 +227,9 @@ let
         "yekQEjn4" = _yekQEjn4;
         "CNWh8vEW" = _CNWh8vEW;
         "3RAOFAVk" = _3RAOFAVk;
+        "PmgxFNom" = _PmgxFNom;
+        "6IX1OGfj" = _6IX1OGfj;
+        "yRsTlBYn" = _yRsTlBYn;
         "fabric-1.17.1" = _WmDkkP7H;
         "fabric-1.18.2" = _zpqwAlOm;
         "fabric-1.19" = _KmwGgj9k;
@@ -241,6 +259,7 @@ let
         "fabric-26.1.2" = _dLS8gdsx;
         "fabric-26.2" = _KbO3EkkA;
         "fabric-26.3" = _CNWh8vEW;
+        "fabric-26.4" = _yRsTlBYn;
         "quilt-1.19.3" = _iFEL5yMK;
         "quilt-1.19.4" = _VBpwkPlG;
         "quilt-1.20" = _g48cC5cw;
@@ -267,16 +286,19 @@ let
         "quilt-26.1.2" = _dLS8gdsx;
         "quilt-26.2" = _KbO3EkkA;
         "quilt-26.3" = _CNWh8vEW;
+        "quilt-26.4" = _yRsTlBYn;
         "forge-26.1" = _u5GV8CnR;
         "forge-26.1.1" = _u5GV8CnR;
         "forge-26.1.2" = _u5GV8CnR;
         "forge-26.2" = _ERvtl72v;
         "forge-26.3" = _3RAOFAVk;
+        "forge-26.4" = _PmgxFNom;
         "neoforge-26.1" = _3utZimkL;
         "neoforge-26.1.1" = _3utZimkL;
         "neoforge-26.1.2" = _3utZimkL;
         "neoforge-26.2" = _AqHsLyWD;
         "neoforge-26.3" = _yekQEjn4;
+        "neoforge-26.4" = _6IX1OGfj;
         "pkg-0.1.0+1.17.1" = _WmDkkP7H;
         "pkg-1.0.0" = _WWY26vIj;
         "pkg-1.0.1+1.19" = _H0xcHPF2;
@@ -312,7 +334,10 @@ let
         "pkg-2.0.2+26.3-neoforge" = _yekQEjn4;
         "pkg-2.0.2+26.3-fabric" = _CNWh8vEW;
         "pkg-2.0.2+26.3-forge" = _3RAOFAVk;
-        "default" = _3RAOFAVk;
+        "pkg-2.0.2+26.4-forge" = _PmgxFNom;
+        "pkg-2.0.2+26.4-neoforge" = _6IX1OGfj;
+        "pkg-2.0.2+26.4-fabric" = _yRsTlBYn;
+        "default" = _yRsTlBYn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-converting";

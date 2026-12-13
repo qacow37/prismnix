@@ -171,6 +171,11 @@ let
             "file" = "NoDeathAnimation-2.1.0+26.3.jar";
             "hash" = "sha512-csdYXpJkerxDIzKcXPQwt5l4YfcvykkzVam6X1s/hqWU79vx6LEdqY5dPYJupRNPvxZ8SVvjay96IhNGEYYvEw==";
         };
+        _QWbyYkJ4 = {
+            "id" = "QWbyYkJ4";
+            "file" = "NoDeathAnimation-2.1.0+26.4.jar";
+            "hash" = "sha512-ktk/npQuXQNxxOQCahmezSiuKWlkFAoDWBnl1OS4uFQp7T4pY+ahN3DWG9CGV7ZmofKCU4Erj+fIQ7Mj7LQO3A==";
+        };
     in {
         "wztoFjqr" = _wztoFjqr;
         "KGPfjhFd" = _KGPfjhFd;
@@ -206,6 +211,7 @@ let
         "yjTfoUYN" = _yjTfoUYN;
         "LNl2QY8P" = _LNl2QY8P;
         "mlcprbsx" = _mlcprbsx;
+        "QWbyYkJ4" = _QWbyYkJ4;
         "fabric-1.19.4" = _wztoFjqr;
         "fabric-1.20" = _KGPfjhFd;
         "fabric-1.20.1" = _WA5xlJHL;
@@ -231,6 +237,7 @@ let
         "fabric-26.1.2" = _yjTfoUYN;
         "fabric-26.2" = _LNl2QY8P;
         "fabric-26.3" = _mlcprbsx;
+        "fabric-26.4" = _QWbyYkJ4;
         "pkg-1.0.0" = _DRRAIuPu;
         "pkg-2.0.0-1.21" = _BWypqOb3;
         "pkg-2.0.0-1.21.2" = _OMNTMAVQ;
@@ -252,7 +259,8 @@ let
         "pkg-2.1.0+26.1-26.1.2" = _yjTfoUYN;
         "pkg-2.1.0+26.2" = _LNl2QY8P;
         "pkg-2.1.0+26.3" = _mlcprbsx;
-        "default" = _mlcprbsx;
+        "pkg-2.1.0+26.4" = _QWbyYkJ4;
+        "default" = _QWbyYkJ4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-death-animation";

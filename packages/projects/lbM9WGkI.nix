@@ -51,6 +51,16 @@ let
             "file" = "better_sulfur_cubes-1.0.5-26.3-neoforge.jar";
             "hash" = "sha512-H4/EI3+q3bs7j3Mj/bogTxmq3cQjUDLWBemR4DmfjvGcOI/u4ivWtKMzkyKAVKgXcaLNdqnHD+M4cpUmppNH8g==";
         };
+        _oqoUgyPI = {
+            "id" = "oqoUgyPI";
+            "file" = "better-sulfur-cubes-1.0.5-26.4.jar";
+            "hash" = "sha512-IaVckDwGIvyL+y1fD/VEG1ZOmHa/+sO/LJPHsRCaldz+B3xTTPeF2XMmuf4Yiw6/ChDjNWvzP/2XRhhRIOYGkA==";
+        };
+        _wXsMLl7X = {
+            "id" = "wXsMLl7X";
+            "file" = "better_sulfur_cubes-1.0.5-26.4-neoforge.jar";
+            "hash" = "sha512-SB2arbvx2O7yw1X2qNvDw8J3fLrEt81jEQVXWBnn7Pd54hZZK2gi5rq5p1D5U3D+4WB2rBmevv1HB5wxXwaFyQ==";
+        };
     in {
         "KsLBuv08" = _KsLBuv08;
         "bbGmx843" = _bbGmx843;
@@ -62,6 +72,8 @@ let
         "S1BCS9It" = _S1BCS9It;
         "P2OCfUsc" = _P2OCfUsc;
         "LOaDnIzS" = _LOaDnIzS;
+        "oqoUgyPI" = _oqoUgyPI;
+        "wXsMLl7X" = _wXsMLl7X;
         "fabric-26.2-snapshot-2" = _KsLBuv08;
         "fabric-26.2-snapshot-3" = _bbGmx843;
         "fabric-26.2-snapshot-4" = _bcPFQu3r;
@@ -70,15 +82,17 @@ let
         "fabric-26.2-snapshot-7" = _7FXpxNON;
         "fabric-26.2" = _roudaRqs;
         "fabric-26.3" = _P2OCfUsc;
+        "fabric-26.4" = _oqoUgyPI;
         "neoforge-26.2" = _S1BCS9It;
         "neoforge-26.3" = _LOaDnIzS;
+        "neoforge-26.4" = _wXsMLl7X;
         "pkg-1.0" = _KsLBuv08;
         "pkg-1.0.1" = _bbGmx843;
         "pkg-1.0.2" = _bcPFQu3r;
         "pkg-1.0.3" = _7FXpxNON;
         "pkg-1.0.4" = _S1BCS9It;
-        "pkg-1.0.5" = _LOaDnIzS;
-        "default" = _LOaDnIzS;
+        "pkg-1.0.5" = _wXsMLl7X;
+        "default" = _wXsMLl7X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-sulfur-cubes";

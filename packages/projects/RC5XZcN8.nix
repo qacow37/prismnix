@@ -46,6 +46,11 @@ let
             "file" = "TMTCEIC 1.21.1 NF-3.0.0.jar";
             "hash" = "sha512-XhbY9Pkdmad3PtkjgqP1+Jp2Xq9q2c5QklM7g98BFtZuFn+7LaNjU2sIkz6l2IbdTygtzFKHY5YMo6trr2GNjg==";
         };
+        _nvYVVsrg = {
+            "id" = "nvYVVsrg";
+            "file" = "TMTCEIC 1.21.1 NF-4.0.0.jar";
+            "hash" = "sha512-m/HDvj4DDJvoDf4L1T3+RninSEz002h7flSeJdbMI0TziCc2Y8duAsBgID0PgxxuEVH4erL0KplkeZO2HXwdOA==";
+        };
     in {
         "u0d4NyH5" = _u0d4NyH5;
         "CAiDcGVV" = _CAiDcGVV;
@@ -56,8 +61,9 @@ let
         "5NwYENfy" = _5NwYENfy;
         "FreAUpd3" = _FreAUpd3;
         "8Qbe6RH2" = _8Qbe6RH2;
+        "nvYVVsrg" = _nvYVVsrg;
         "forge-1.19.2" = _Qdj1hKyn;
-        "neoforge-1.21.1" = _8Qbe6RH2;
+        "neoforge-1.21.1" = _nvYVVsrg;
         "neoforge-1.21.2" = _uG3Ol2z3;
         "neoforge-1.21.3" = _uG3Ol2z3;
         "neoforge-1.21.4" = _uG3Ol2z3;
@@ -70,7 +76,8 @@ let
         "pkg-R.2.3" = _5NwYENfy;
         "pkg-R.2.5" = _FreAUpd3;
         "pkg-3.0.0" = _8Qbe6RH2;
-        "default" = _8Qbe6RH2;
+        "pkg-4.0.0" = _nvYVVsrg;
+        "default" = _nvYVVsrg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tomtarus-cobblemon-immersive-engineering-tweaks";

@@ -51,6 +51,11 @@ let
             "file" = "Programmer Art+ 26.1.2 - 1.0.1.zip";
             "hash" = "sha512-A5kHJn9aIlNw0/7JmJzpsiE+6Jq1aiTUoWmE2ukFzY/2dxcuL5FVt9C+3Bn8and8GqaudYpLCw3TemPSs/6S3g==";
         };
+        _ZZd4WqOu = {
+            "id" = "ZZd4WqOu";
+            "file" = "Programmer Art+ 26.4 0.1.0.zip";
+            "hash" = "sha512-ZkzqGt7FkVHiuF59kxe2X4sL8FY/50HiZ6kjAn6hhsGqJzSX4c/3TdcaptCram7Knkciv77r+71CIs0Am/J5kg==";
+        };
     in {
         "AxgDVjTe" = _AxgDVjTe;
         "3oSMEhxu" = _3oSMEhxu;
@@ -62,6 +67,7 @@ let
         "qMJNJNod" = _qMJNJNod;
         "E0BJRmCO" = _E0BJRmCO;
         "lmEEjzmX" = _lmEEjzmX;
+        "ZZd4WqOu" = _ZZd4WqOu;
         "minecraft-1.21.8" = _AxgDVjTe;
         "minecraft-1.20" = _n0kMkile;
         "minecraft-1.20.1" = _n0kMkile;
@@ -70,11 +76,12 @@ let
         "minecraft-26.1.2" = _lmEEjzmX;
         "minecraft-26.2" = _qMJNJNod;
         "minecraft-26.3" = _E0BJRmCO;
+        "minecraft-26.4" = _ZZd4WqOu;
         "pkg-1.0.0" = _E0BJRmCO;
         "pkg-0.0.1" = _3oSMEhxu;
-        "pkg-0.1.0" = _R07IanAa;
+        "pkg-0.1.0" = _ZZd4WqOu;
         "pkg-1.0.1" = _lmEEjzmX;
-        "default" = _lmEEjzmX;
+        "default" = _ZZd4WqOu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "programmer-art-plus-captian_allen";

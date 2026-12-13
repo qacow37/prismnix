@@ -96,6 +96,26 @@ let
             "file" = "contactquests-2.1.6-1.20.1.jar";
             "hash" = "sha512-+vz8MqsjSKIZxlQEKPNVPzmsHKQwl4hRjF6UYvGp8JMH3xHbY5LI7DRiJ8bUvqNTtxK1zAk1anTx75XF2VeNlg==";
         };
+        _UEGI2DYz = {
+            "id" = "UEGI2DYz";
+            "file" = "contactquests-2.1.7-1.21.1.jar";
+            "hash" = "sha512-p8uPvCDkkyVwp16lEVHxwsK7JuWTFyfdp/NuZrybz8orAWetAk1nPnjy7dPo1YEEuljroWszFWOkkX5y0BwDNg==";
+        };
+        _MB72KO4K = {
+            "id" = "MB72KO4K";
+            "file" = "contactquests-2.1.7-1.20.1.jar";
+            "hash" = "sha512-3VK+psJZmugR/YPOFsMW+lHvNElfPYfG898w0GMHI4PkyzUUZNsbmUb6I+8F1xAlwUurLHGjXB3fNxmDRJ0mag==";
+        };
+        _nojg3MLR = {
+            "id" = "nojg3MLR";
+            "file" = "contactquests-2.2.0-1.21.1.jar";
+            "hash" = "sha512-ygpy7bMkAu5+G3dcHR0tzsuHFTDMFjiCUhjixdXX/ocpw0EBmMb+YajUh5uLw8CxbkPhL4f3KwlSDIrFW6C5wQ==";
+        };
+        _dZXL4DBN = {
+            "id" = "dZXL4DBN";
+            "file" = "contactquests-2.2.0-1.20.1.jar";
+            "hash" = "sha512-QXXtQt0+pI85TUx/IT4Mf1EzM3eD1TxsyEPU6Kd+A0fvS3zV/iJW9W6lI5d4h/mcsqictdb1pQe+Kq93iKypug==";
+        };
     in {
         "pDeRcK6A" = _pDeRcK6A;
         "y2EWdfTj" = _y2EWdfTj;
@@ -116,9 +136,13 @@ let
         "h7BOC1cP" = _h7BOC1cP;
         "Qpxq5o4d" = _Qpxq5o4d;
         "K24D7EjQ" = _K24D7EjQ;
-        "forge-1.20.1" = _K24D7EjQ;
+        "UEGI2DYz" = _UEGI2DYz;
+        "MB72KO4K" = _MB72KO4K;
+        "nojg3MLR" = _nojg3MLR;
+        "dZXL4DBN" = _dZXL4DBN;
+        "forge-1.20.1" = _dZXL4DBN;
         "neoforge-1.21" = _kugafQf7;
-        "neoforge-1.21.1" = _Qpxq5o4d;
+        "neoforge-1.21.1" = _nojg3MLR;
         "pkg-v1.3-1.20.1" = _pDeRcK6A;
         "pkg-v1.3-1.21.1" = _y2EWdfTj;
         "pkg-v1.3.1-1.20.1" = _g4PODgHl;
@@ -138,7 +162,11 @@ let
         "pkg-V2.1.5-1.21.1" = _h7BOC1cP;
         "pkg-2.1.6-1.21.1" = _Qpxq5o4d;
         "pkg-2.1.6-1.20.1" = _K24D7EjQ;
-        "default" = _K24D7EjQ;
+        "pkg-2.1.7-1.21.1" = _UEGI2DYz;
+        "pkg-2.1.7-1.20.1" = _MB72KO4K;
+        "pkg-2.2.0-1.21.1" = _nojg3MLR;
+        "pkg-2.2.0-1.20.1" = _dZXL4DBN;
+        "default" = _dZXL4DBN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "contactquests";

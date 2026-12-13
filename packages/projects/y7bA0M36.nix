@@ -91,6 +91,11 @@ let
             "file" = "CustomHitboxes-3.0.0+26.3.jar";
             "hash" = "sha512-T/N7/ugBlFj0YlWhJmIOwcvfJ55zZO3xzMURXepS0RN8uEkPE8uGxFm/G2vh0oRyWjq4MHbjKGjox96firm5Zg==";
         };
+        _1INDty8s = {
+            "id" = "1INDty8s";
+            "file" = "CustomHitboxes-3.0.0+26.4.jar";
+            "hash" = "sha512-T4hsiaO5vXVWb9L1G8mvZNBotByMt/ZbUV4LIdLPLtF0ydGovPdiQw5JLW4/ocHl3ZyMovKuAxvySIicnuI+Jw==";
+        };
     in {
         "muth8iAa" = _muth8iAa;
         "oCgFeW6D" = _oCgFeW6D;
@@ -110,6 +115,7 @@ let
         "cWWBGGic" = _cWWBGGic;
         "rEECD1lA" = _rEECD1lA;
         "p1qmUlVa" = _p1qmUlVa;
+        "1INDty8s" = _1INDty8s;
         "fabric-1.21" = _M6KromVV;
         "fabric-1.21.1" = _M6KromVV;
         "fabric-1.21.2" = _LyJ8sIgv;
@@ -127,6 +133,7 @@ let
         "fabric-26.1.2" = _cWWBGGic;
         "fabric-26.2" = _rEECD1lA;
         "fabric-26.3" = _p1qmUlVa;
+        "fabric-26.4" = _1INDty8s;
         "pkg-1.0.0" = _ewMNJ7rY;
         "pkg-2.0.6-1.21.11" = _a31tU7ZR;
         "pkg-2.0.7-1.21.11" = _a9x6vzro;
@@ -141,7 +148,8 @@ let
         "pkg-3.0.0+26.1-26.1.2" = _cWWBGGic;
         "pkg-3.0.0+26.2" = _rEECD1lA;
         "pkg-3.0.0+26.3" = _p1qmUlVa;
-        "default" = _p1qmUlVa;
+        "pkg-3.0.0+26.4" = _1INDty8s;
+        "default" = _1INDty8s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-hitboxes";

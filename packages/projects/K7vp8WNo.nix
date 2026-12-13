@@ -41,6 +41,11 @@ let
             "file" = "terracotta-stairs-26.3.jar";
             "hash" = "sha512-tI/1go6w+f9KoICxtF8MBpNhBnyY0qbPMC2aHmPzGto7WBOqgi0Mc/hdKEDEtZQppsd8KmPVpZpfH1I3RxLkQA==";
         };
+        _ZLpEQcnJ = {
+            "id" = "ZLpEQcnJ";
+            "file" = "terracotta-stairs-26.4.jar";
+            "hash" = "sha512-kD17f0Yfbie6J0Obm/mAFX71DTBb57HgzfHx6yimQbr9astq+FXgGuwYDVMvbhQfusQuXC+9GqQym/6HU8owCg==";
+        };
     in {
         "uch4GHhi" = _uch4GHhi;
         "um75xe6W" = _um75xe6W;
@@ -50,6 +55,7 @@ let
         "T60d6hkR" = _T60d6hkR;
         "JTlAwsdv" = _JTlAwsdv;
         "ocMle1LE" = _ocMle1LE;
+        "ZLpEQcnJ" = _ZLpEQcnJ;
         "fabric-1.21" = _uch4GHhi;
         "fabric-1.21.1" = _uch4GHhi;
         "fabric-1.21.2" = _uch4GHhi;
@@ -67,6 +73,7 @@ let
         "fabric-26.1.2" = _T60d6hkR;
         "fabric-26.2" = _JTlAwsdv;
         "fabric-26.3" = _ocMle1LE;
+        "fabric-26.4" = _ZLpEQcnJ;
         "pkg-1.1" = _uch4GHhi;
         "pkg-21.4" = _um75xe6W;
         "pkg-21.4.1" = _cZ4fHCXE;
@@ -75,7 +82,8 @@ let
         "pkg-26.1b" = _T60d6hkR;
         "pkg-26.2" = _JTlAwsdv;
         "pkg-26.3" = _ocMle1LE;
-        "default" = _ocMle1LE;
+        "pkg-26.4" = _ZLpEQcnJ;
+        "default" = _ZLpEQcnJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "guts";

@@ -836,6 +836,11 @@ let
             "file" = "pmmo-1.21.1-2.10.48.jar";
             "hash" = "sha512-dPiqGF2ObSarwAB1s0j1nZ1aIXJH+B6j+/wDmrTWZAXsDmSfZWfRDUzQLnq96oOgUBFcmXjMjyAueY/xvuWWOg==";
         };
+        _y9lNQTJz = {
+            "id" = "y9lNQTJz";
+            "file" = "pmmo-1.21.1-2.10.49.jar";
+            "hash" = "sha512-z2aDrPHhjk/oT2XOU7QgFA946/ejvdjrlq0xd3eLdQYdh8+ii4HhrHJhU4j6vgw5ZxDce68WPpT/b+A4lQriFQ==";
+        };
     in {
         "Ft4KBPOH" = _Ft4KBPOH;
         "IiPmmtC2" = _IiPmmtC2;
@@ -1004,6 +1009,7 @@ let
         "Qupc1dVc" = _Qupc1dVc;
         "K6i9wFoB" = _K6i9wFoB;
         "Pf2xAJYC" = _Pf2xAJYC;
+        "y9lNQTJz" = _y9lNQTJz;
         "forge-1.19.2" = _e2ouMEFK;
         "forge-1.18.2" = _aMM2uSfb;
         "forge-1.16.5" = _5czBhmqb;
@@ -1022,8 +1028,8 @@ let
         "neoforge-1.20" = _f6yy6Fv8;
         "neoforge-1.20.1" = _f6yy6Fv8;
         "neoforge-1.20.2" = _gs42d9TU;
-        "neoforge-1.21" = _Pf2xAJYC;
-        "neoforge-1.21.1" = _Pf2xAJYC;
+        "neoforge-1.21" = _y9lNQTJz;
+        "neoforge-1.21.1" = _y9lNQTJz;
         "neoforge-1.21.10" = _mqxLlzdF;
         "neoforge-26.1" = _K6i9wFoB;
         "neoforge-26.2" = _2mgsNmNS;
@@ -1184,7 +1190,8 @@ let
         "pkg-2.9.40" = _upQCpf54;
         "pkg-2.9.41" = _Qupc1dVc;
         "pkg-2.10.48" = _Pf2xAJYC;
-        "default" = _Pf2xAJYC;
+        "pkg-2.10.49" = _y9lNQTJz;
+        "default" = _y9lNQTJz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "project-mmo";

@@ -191,6 +191,11 @@ let
             "file" = "no_attack_cooldown_damage_delay 26.3 V10.jar";
             "hash" = "sha512-rwfZ9K0m1MiFwSqNDwBWgFZV09hjQsvNFWCoGSlDQnzwS12Wkz94ZqV+bMatfhZNq6BF6cbIgOKkIc30NzWWEg==";
         };
+        _QOWcnM8J = {
+            "id" = "QOWcnM8J";
+            "file" = "no_attack_cooldown_damage_delay 26.3 - 26.4 V10.jar";
+            "hash" = "sha512-eaKXnc+tjZO/7yPJMzLTgSN7J7tJ4FKXLIIoaXccB+op3OkNBZ4jc4wJ3aptlhRin9lpdEn+blpCn5KsMuyMrQ==";
+        };
     in {
         "M0ZXB05k" = _M0ZXB05k;
         "CtUxDfjP" = _CtUxDfjP;
@@ -230,6 +235,7 @@ let
         "guMiWFJg" = _guMiWFJg;
         "JQVNCrdp" = _JQVNCrdp;
         "FKo3MP0X" = _FKo3MP0X;
+        "QOWcnM8J" = _QOWcnM8J;
         "neoforge-1.20.2" = _Epbb56hb;
         "neoforge-1.20.3" = _Epbb56hb;
         "neoforge-1.20.4" = _Epbb56hb;
@@ -251,14 +257,15 @@ let
         "neoforge-26.1.1" = _guMiWFJg;
         "neoforge-26.1.2" = _R3xz2bul;
         "neoforge-26.2" = _JQVNCrdp;
-        "neoforge-26.3" = _FKo3MP0X;
+        "neoforge-26.3" = _QOWcnM8J;
+        "neoforge-26.4" = _QOWcnM8J;
         "pkg-6" = _QzT8PVn5;
         "pkg-7" = _nUw2AYJv;
         "pkg-8" = _qGg48jiV;
         "pkg-9" = _2HT8oeKC;
         "pkg-9.1" = _hO6cZwYx;
-        "pkg-10" = _FKo3MP0X;
-        "default" = _FKo3MP0X;
+        "pkg-10" = _QOWcnM8J;
+        "default" = _QOWcnM8J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-attack-cooldown-damage-delay";

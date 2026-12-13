@@ -86,6 +86,31 @@ let
             "file" = "disguises-1.1.1.jar";
             "hash" = "sha512-1ceDVIrbYm6osXQubava9MqVzg/SeVLucJ0tSjiRtu+3p/ll4toZfgI71BKkPtZ0FRXlZAefGqYc9vnIrT4JQw==";
         };
+        _R6gzIQWe = {
+            "id" = "R6gzIQWe";
+            "file" = "disguises-1.3.0-mc1.21.11.jar";
+            "hash" = "sha512-xFNdW8u07Am+zbU/nuN8CrZTKWD0EJuhsndiVPw4QJg3a2J0SwF9/vGqsUZKmrC03kV8Z+kLrutDsLtewDCKfQ==";
+        };
+        _itZrAsv2 = {
+            "id" = "itZrAsv2";
+            "file" = "disguises-1.3.0-mc26.1.2.jar";
+            "hash" = "sha512-iFAuM6svGJRQKLk7HyG4IHorGMzo6poUQmx6XP1h4JUj0GI1XZ43lHe20rntAfdO/TlFCurqMtz5K+DxfAQ/JQ==";
+        };
+        _monaZSHy = {
+            "id" = "monaZSHy";
+            "file" = "disguises-1.3.0-mc26.2.jar";
+            "hash" = "sha512-IBeLMU5xJgDpI5pan3smUm0gSWJitSbnXkY2rzGu+F4QcpYGvNEWil7ywS5+MkRveqtYbSgWpwLdBgtALF4Bsw==";
+        };
+        _K3kwTqyB = {
+            "id" = "K3kwTqyB";
+            "file" = "disguises-1.3.0-mc26.3.jar";
+            "hash" = "sha512-m9bbEZX3/vdaFaUypxqCdUtmslHA+A5ADfcpUbZP/rWnVfPTVR1m65qDTVubamYFexqqGm6aoPj1Py588+ozug==";
+        };
+        _k9P9F9ay = {
+            "id" = "k9P9F9ay";
+            "file" = "disguises-1.3.0-mc26.4.jar";
+            "hash" = "sha512-emL0aD7CnUxWDtfmat/Dx0ULXQHk00ZDG1xRqrbvhsPTHtGHyEkAML41aL3/sjq6EUBFAvz08XdH/573ti4+7A==";
+        };
     in {
         "FSDUi3cv" = _FSDUi3cv;
         "1x7QReNn" = _1x7QReNn;
@@ -104,16 +129,24 @@ let
         "jKcIK2UX" = _jKcIK2UX;
         "C3HF76a9" = _C3HF76a9;
         "WuOvrUQB" = _WuOvrUQB;
-        "fabric-1.21.11" = _jKcIK2UX;
-        "fabric-26.1.2" = _C3HF76a9;
-        "fabric-26.2" = _WuOvrUQB;
+        "R6gzIQWe" = _R6gzIQWe;
+        "itZrAsv2" = _itZrAsv2;
+        "monaZSHy" = _monaZSHy;
+        "K3kwTqyB" = _K3kwTqyB;
+        "k9P9F9ay" = _k9P9F9ay;
+        "fabric-1.21.11" = _R6gzIQWe;
+        "fabric-26.1.2" = _itZrAsv2;
+        "fabric-26.2" = _monaZSHy;
+        "fabric-26.3" = _K3kwTqyB;
+        "fabric-26.4" = _k9P9F9ay;
         "pkg-1.0.0" = _1x7QReNn;
         "pkg-1.0.1" = _igulmRKr;
         "pkg-1.0.2" = _zJsM3Ghd;
         "pkg-1.0.3" = _s4RJAX8i;
         "pkg-1.1.0" = _KYOMT11i;
         "pkg-1.1.1" = _WuOvrUQB;
-        "default" = _WuOvrUQB;
+        "pkg-1.3.0" = _k9P9F9ay;
+        "default" = _k9P9F9ay;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "server-disguises";

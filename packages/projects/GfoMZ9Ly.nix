@@ -336,6 +336,11 @@ let
             "file" = "ShieldStatus-4.2.2+26.3.jar";
             "hash" = "sha512-Afb+jjc3pPLX8TyAV2NFidpIYcGPvDbbLAYJEVkwquvZHkNborq36vZvQ3vZS2ESXafWawcFN581yQ3rZFZkNA==";
         };
+        _cjNtvPtS = {
+            "id" = "cjNtvPtS";
+            "file" = "ShieldStatus-4.2.2+26.4.jar";
+            "hash" = "sha512-6T0lU06euZSgDFGRDG9D8AhYzJfyvYJOpfIht6Sp3gbVWz1I226zIoebb7BTa8gbA0/yWfaOyRraBp1fEkI4IA==";
+        };
     in {
         "8ph9tX0j" = _8ph9tX0j;
         "YrF4kkvK" = _YrF4kkvK;
@@ -404,6 +409,7 @@ let
         "wSjfylLI" = _wSjfylLI;
         "9hfOHdp3" = _9hfOHdp3;
         "WGyQkdws" = _WGyQkdws;
+        "cjNtvPtS" = _cjNtvPtS;
         "fabric-1.19.2" = _8ph9tX0j;
         "fabric-1.19.4" = _55ApIa9k;
         "fabric-1.20" = _tnkBQVMw;
@@ -430,6 +436,7 @@ let
         "fabric-26.1.2" = _beGWzy62;
         "fabric-26.2" = _wSjfylLI;
         "fabric-26.3" = _WGyQkdws;
+        "fabric-26.4" = _cjNtvPtS;
         "pkg-1.0.0" = _bONEDEHN;
         "pkg-1.20.5" = _KEQ0yJFz;
         "pkg-2.0.0" = _XSEk0U3A;
@@ -478,7 +485,8 @@ let
         "pkg-4.2.1+26.2" = _wSjfylLI;
         "pkg-4.2.1+26.3" = _9hfOHdp3;
         "pkg-4.2.2+26.3" = _WGyQkdws;
-        "default" = _WGyQkdws;
+        "pkg-4.2.2+26.4" = _cjNtvPtS;
+        "default" = _cjNtvPtS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shield-statuses";

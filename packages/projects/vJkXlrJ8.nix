@@ -66,6 +66,21 @@ let
             "file" = "tradablepotions-fabric-26.3-1.1.1.jar";
             "hash" = "sha512-sQjM1bfoWmj4Qjj5+dipV0757nL6M15ipvcW646QR6C8zRLgTO4iREkzfaHd6XGv88S71uVXMJgm1SbwuvwLVA==";
         };
+        _LUtojcRv = {
+            "id" = "LUtojcRv";
+            "file" = "tradablepotions-forge-26.4-1.1.1.jar";
+            "hash" = "sha512-N8CRDDnexIsFIC92fPdNC5KGGydWQHFIpi0IDO/3mP91t/jGC9WJsYtVyrF+HI/nZ/ajlnlx+v49iC/NA0JdzQ==";
+        };
+        _DeyhhrKZ = {
+            "id" = "DeyhhrKZ";
+            "file" = "tradablepotions-neoforge-26.4-1.1.1.jar";
+            "hash" = "sha512-UN6tBwiHBEIu1y12p3GCM2WdTC/wpRSpVIuYARnVy9fBDs2bQZ7Dwmc9GK+ZytAbNUFloxfBmAaOZRZFXbWoCA==";
+        };
+        _ozkpBqA9 = {
+            "id" = "ozkpBqA9";
+            "file" = "tradablepotions-fabric-26.4-1.1.1.jar";
+            "hash" = "sha512-IIYcgxY11uULNh2FUOq7o9EOIeacbza6mRmRvEcEjQHW16Zkmd4/pq/PxVgh9B3Q3ZqgoBz5cOXbEylZbLA/eA==";
+        };
     in {
         "EXedDTxy" = _EXedDTxy;
         "QArcxZOg" = _QArcxZOg;
@@ -80,6 +95,9 @@ let
         "JErX5Wgu" = _JErX5Wgu;
         "7aVBDajK" = _7aVBDajK;
         "Kp3D8Cgj" = _Kp3D8Cgj;
+        "LUtojcRv" = _LUtojcRv;
+        "DeyhhrKZ" = _DeyhhrKZ;
+        "ozkpBqA9" = _ozkpBqA9;
         "fabric-1.20" = _EXedDTxy;
         "fabric-1.20.1" = _EXedDTxy;
         "fabric-1.20.2" = _EXedDTxy;
@@ -104,22 +122,25 @@ let
         "fabric-26.1.2" = _nQ8pzFAB;
         "fabric-26.2" = _nQ8pzFAB;
         "fabric-26.3" = _Kp3D8Cgj;
+        "fabric-26.4" = _ozkpBqA9;
         "forge-26.1" = _zi97tSXm;
         "forge-26.1.1" = _zi97tSXm;
         "forge-26.1.2" = _zi97tSXm;
         "forge-26.2" = _zi97tSXm;
         "forge-26.3" = _JErX5Wgu;
+        "forge-26.4" = _LUtojcRv;
         "neoforge-26.1" = _TU1eIJtJ;
         "neoforge-26.1.1" = _TU1eIJtJ;
         "neoforge-26.1.2" = _TU1eIJtJ;
         "neoforge-26.2" = _TU1eIJtJ;
         "neoforge-26.3" = _7aVBDajK;
+        "neoforge-26.4" = _DeyhhrKZ;
         "pkg-1.0.0" = _QArcxZOg;
         "pkg-1.0.1" = _D0dYktEZ;
         "pkg-1.0.2" = _N5vRd5HD;
         "pkg-1.1.0" = _nQ8pzFAB;
-        "pkg-1.1.1" = _Kp3D8Cgj;
-        "default" = _Kp3D8Cgj;
+        "pkg-1.1.1" = _ozkpBqA9;
+        "default" = _ozkpBqA9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tradable-potions";

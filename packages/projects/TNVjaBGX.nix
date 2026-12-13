@@ -41,6 +41,26 @@ let
             "file" = "JoinAutoSprintMod-1.0.7.jar";
             "hash" = "sha512-WI+EPaWtKKsamSey9oNY7AKLflLQDVpHtfk8mHdI1pAx1JFoKm24dVwODIC4Kj7I/yUT4xWFC/ONZrYgAo8z5g==";
         };
+        _XKTxib8i = {
+            "id" = "XKTxib8i";
+            "file" = "JoinAutoSprintMod-forge-1.20.1-1.0.7.jar";
+            "hash" = "sha512-XCYxYjctiBSMsFMOaV+BphoW3WPH0NfpuQvs8hhAZh1UTWUVVZ3YgU7TWxTBUDsBuo5HlyDdfza9kUAqJwno7Q==";
+        };
+        _GeJC2PXP = {
+            "id" = "GeJC2PXP";
+            "file" = "JoinAutoSprintMod-neoforge-1.21.1-1.0.7.jar";
+            "hash" = "sha512-lanyor4+1LchFx4KFwjnXOa+mq2T36/1Oxvdl7NLYjRg9VJbR/UGPxlAvn3VjN4X8N64IjKm7gM07Aszzq6qwA==";
+        };
+        _f1a9v8PK = {
+            "id" = "f1a9v8PK";
+            "file" = "JoinAutoSprintMod-neoforge-26.1.x-1.0.7.jar";
+            "hash" = "sha512-i1d7j+nRiGlM4zuugSJPZe9Y0PMLxzUR5WEDWmf6vP9ghMdMr4VuyP6v98F4qmK/0wmYdYreZn7Y+AbHpoOrLg==";
+        };
+        _VBswwuzi = {
+            "id" = "VBswwuzi";
+            "file" = "JoinAutoSprintMod-neoforge-26.2+-1.0.7.jar";
+            "hash" = "sha512-gnndbMJjZm0llFxL0eSHbZxxySB7PAXyBMOb0Fw4x+zkIPeyDzoAM8sjf+qplxYaD3GjulI20PFo63Zi8imvuA==";
+        };
     in {
         "osTBhDUN" = _osTBhDUN;
         "pTgjJRFC" = _pTgjJRFC;
@@ -50,6 +70,10 @@ let
         "pPEecrgq" = _pPEecrgq;
         "fjGtViZe" = _fjGtViZe;
         "sL8bAD4m" = _sL8bAD4m;
+        "XKTxib8i" = _XKTxib8i;
+        "GeJC2PXP" = _GeJC2PXP;
+        "f1a9v8PK" = _f1a9v8PK;
+        "VBswwuzi" = _VBswwuzi;
         "fabric-1.19" = _pTgjJRFC;
         "fabric-1.19.1" = _pTgjJRFC;
         "fabric-1.19.2" = _pTgjJRFC;
@@ -87,6 +111,15 @@ let
         "fabric-26.3-snapshot-6" = _sL8bAD4m;
         "fabric-26.3-snapshot-7" = _sL8bAD4m;
         "fabric-26.3-snapshot-8" = _sL8bAD4m;
+        "forge-1.20.1" = _XKTxib8i;
+        "neoforge-1.21.1" = _GeJC2PXP;
+        "neoforge-26.1.2" = _f1a9v8PK;
+        "neoforge-26.1.1" = _f1a9v8PK;
+        "neoforge-26.1" = _f1a9v8PK;
+        "neoforge-26.4" = _VBswwuzi;
+        "neoforge-26.3" = _VBswwuzi;
+        "neoforge-26.2" = _VBswwuzi;
+        "neoforge-26.4.1-rc-1" = _VBswwuzi;
         "pkg-1.0" = _osTBhDUN;
         "pkg-1.0.1" = _pTgjJRFC;
         "pkg-1.0.2" = _XdH6W6b5;
@@ -94,8 +127,8 @@ let
         "pkg-1.0.4" = _1KtK8of6;
         "pkg-1.0.5" = _pPEecrgq;
         "pkg-1.0.6" = _fjGtViZe;
-        "pkg-1.0.7" = _sL8bAD4m;
-        "default" = _sL8bAD4m;
+        "pkg-1.0.7" = _VBswwuzi;
+        "default" = _VBswwuzi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "join-autosprint-mod";

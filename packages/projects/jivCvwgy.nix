@@ -41,6 +41,11 @@ let
             "file" = "No-Miss-26.2.jar";
             "hash" = "sha512-IW6xlEYySdPe+UyO3JT6uSkCblLTrGA27eCa09DCV/Fp2YvW4z9r34YOq/R1yQBdoKRSuaJCaNKjf9HyhTEInw==";
         };
+        _MALx9CcP = {
+            "id" = "MALx9CcP";
+            "file" = "No-Miss-26.4.jar";
+            "hash" = "sha512-akmBza1KY7RsRBww1yc7EROqpJAIDhvVvm4RO7r6wqEH5chMEK4hlphngw4TFFONiXJQU9md7dk1vt2P+e06cw==";
+        };
     in {
         "2N5913kh" = _2N5913kh;
         "bloBuYEj" = _bloBuYEj;
@@ -50,6 +55,7 @@ let
         "Ev4aJmVc" = _Ev4aJmVc;
         "u8t1t2gf" = _u8t1t2gf;
         "MukkVXIS" = _MukkVXIS;
+        "MALx9CcP" = _MALx9CcP;
         "fabric-1.21" = _2N5913kh;
         "fabric-1.21.1" = _2N5913kh;
         "fabric-1.21.2" = _2N5913kh;
@@ -74,9 +80,10 @@ let
         "fabric-26.1.2" = _fr3jMBY4;
         "fabric-26.2" = _MukkVXIS;
         "fabric-26.3" = _u8t1t2gf;
+        "fabric-26.4" = _MALx9CcP;
         "pkg-1.0" = _bloBuYEj;
-        "pkg-1.1" = _MukkVXIS;
-        "default" = _MukkVXIS;
+        "pkg-1.1" = _MALx9CcP;
+        "default" = _MALx9CcP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-miss";

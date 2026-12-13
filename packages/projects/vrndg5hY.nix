@@ -6,11 +6,23 @@ let
             "file" = "freaky totem.zip";
             "hash" = "sha512-qMbxTlV+GT8c5U1DJPdvLLdnvEG0HvfJ9esUmZ1SxFPlxl7KXVN5chNN9a9cL4ARijVkr6kXL39bgCDuoE1+0Q==";
         };
+        _UvCiGnYS = {
+            "id" = "UvCiGnYS";
+            "file" = "freaky totem.zip";
+            "hash" = "sha512-q1dvaSJZFnFT+ZFkSRHjMZ+RaGaoDZLLOkGMZyX1jFm4DY4yT1ODyH+NL9dBF66t52nyv+bdAsFVKEVFSe2XJg==";
+        };
     in {
         "kDYgJTg5" = _kDYgJTg5;
+        "UvCiGnYS" = _UvCiGnYS;
         "minecraft-1.21" = _kDYgJTg5;
-        "pkg-1.00" = _kDYgJTg5;
-        "default" = _kDYgJTg5;
+        "minecraft-1.11" = _UvCiGnYS;
+        "minecraft-1.11.1" = _UvCiGnYS;
+        "minecraft-1.11.2" = _UvCiGnYS;
+        "minecraft-1.12" = _UvCiGnYS;
+        "minecraft-1.12.1" = _UvCiGnYS;
+        "minecraft-1.12.2" = _UvCiGnYS;
+        "pkg-1.00" = _UvCiGnYS;
+        "default" = _UvCiGnYS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "freaky-cat-totem";

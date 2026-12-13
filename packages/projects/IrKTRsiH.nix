@@ -801,6 +801,11 @@ let
             "file" = "kap_lib-v1.33.11-mc1.21.1.jar";
             "hash" = "sha512-l98TqtTluWbpE2eMg7YniFm9KPsGNyZjHWNvwl1UeJqTK97G7KAY68e2dYal8HauuTavoFT4s9TspErk+Z9nUg==";
         };
+        _ZJacA669 = {
+            "id" = "ZJacA669";
+            "file" = "kap_lib-v1.33.12-mc1.21.1.jar";
+            "hash" = "sha512-dsU7X7110Q6X6MPUJ+9jFKynSsUCxMbwtn0+dWYNK2BE9gkutWSzkFZM63UPz0k6IbphRL71D9Nk521Hn1akbg==";
+        };
     in {
         "FD4UgCdy" = _FD4UgCdy;
         "QpmFwXPz" = _QpmFwXPz;
@@ -962,8 +967,9 @@ let
         "P6WBIdoQ" = _P6WBIdoQ;
         "nJDs9HYZ" = _nJDs9HYZ;
         "UdP1Z4A1" = _UdP1Z4A1;
+        "ZJacA669" = _ZJacA669;
         "forge-1.20.1" = _ddb0kkfe;
-        "neoforge-1.21.1" = _UdP1Z4A1;
+        "neoforge-1.21.1" = _ZJacA669;
         "pkg-v1.4.0-mc1.20.1-FML47.3.0" = _FD4UgCdy;
         "pkg-v1.5.0-mc1.20.1-FML47.3.0" = _QpmFwXPz;
         "pkg-v1.5.1-mc1.20.1-FML47.3.0" = _XO7jeERg;
@@ -1124,7 +1130,8 @@ let
         "pkg-v1.33.9-mc1.21.1" = _P6WBIdoQ;
         "pkg-v1.33.10-mc1.21.1" = _nJDs9HYZ;
         "pkg-v1.33.11-mc1.21.1" = _UdP1Z4A1;
-        "default" = _UdP1Z4A1;
+        "pkg-v1.33.12-mc1.21.1" = _ZJacA669;
+        "default" = _ZJacA669;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kap_lib";

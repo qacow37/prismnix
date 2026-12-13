@@ -206,6 +206,16 @@ let
             "file" = "CameraTweaks-1.11.2-26.4.jar";
             "hash" = "sha512-lBJJWreTDYZuTHrZLXXyH8LTpIpyjVZ/ETCXGZTlQW7CuafrVPJliXvWDaF3gl9bFNa/O5wy3G3iRh+ugsFudQ==";
         };
+        _ZADIlFpq = {
+            "id" = "ZADIlFpq";
+            "file" = "CameraTweaks-1.11.3-26.3.jar";
+            "hash" = "sha512-MSP9mGTc0sD7cxR1LSnkqf5wS5qdHSDjSwlzQuwgyZ3yoxMvNC9fgWeFimWzfYIqrBj6AV8M6hXq6syk7LsaYw==";
+        };
+        _71hkTgOW = {
+            "id" = "71hkTgOW";
+            "file" = "CameraTweaks-1.11.3-26.4.jar";
+            "hash" = "sha512-yb74JJCb0TtbK15Op+FTw+/RXtOOIlY7m01t2DskcpsR9R5yQgvW0brzFGeiy0PzqI6wfsKxXwSlOdjFaaw+Ng==";
+        };
     in {
         "uK1m6kXZ" = _uK1m6kXZ;
         "1YQ9xuGC" = _1YQ9xuGC;
@@ -248,6 +258,8 @@ let
         "id6o0lrn" = _id6o0lrn;
         "dF813AUZ" = _dF813AUZ;
         "m0RerTjd" = _m0RerTjd;
+        "ZADIlFpq" = _ZADIlFpq;
+        "71hkTgOW" = _71hkTgOW;
         "fabric-1.21.4" = _UwSgjyN5;
         "fabric-25w02a" = _9thB3vLr;
         "fabric-25w03a" = _9thB3vLr;
@@ -274,8 +286,8 @@ let
         "fabric-26.1.1" = _xU1MhQIe;
         "fabric-26.1.2" = _xU1MhQIe;
         "fabric-26.2" = _id6o0lrn;
-        "fabric-26.3" = _dF813AUZ;
-        "fabric-26.4" = _m0RerTjd;
+        "fabric-26.3" = _ZADIlFpq;
+        "fabric-26.4" = _71hkTgOW;
         "quilt-1.21.4" = _UwSgjyN5;
         "quilt-25w02a" = _9thB3vLr;
         "quilt-25w03a" = _9thB3vLr;
@@ -299,8 +311,8 @@ let
         "quilt-26.1.1" = _xU1MhQIe;
         "quilt-26.1.2" = _xU1MhQIe;
         "quilt-26.2" = _id6o0lrn;
-        "quilt-26.3" = _dF813AUZ;
-        "quilt-26.4" = _m0RerTjd;
+        "quilt-26.3" = _ZADIlFpq;
+        "quilt-26.4" = _71hkTgOW;
         "pkg-1.0.0" = _uK1m6kXZ;
         "pkg-1.1.0" = _1YQ9xuGC;
         "pkg-1.2.0" = _rZUh6o5g;
@@ -341,7 +353,9 @@ let
         "pkg-1.11.2-26.2" = _id6o0lrn;
         "pkg-1.11.2-26.3" = _dF813AUZ;
         "pkg-1.11.2-26.4" = _m0RerTjd;
-        "default" = _m0RerTjd;
+        "pkg-1.11.3-26.3" = _ZADIlFpq;
+        "pkg-1.11.3-26.4" = _71hkTgOW;
+        "default" = _71hkTgOW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cameratweaks";

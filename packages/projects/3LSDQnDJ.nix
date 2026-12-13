@@ -51,6 +51,11 @@ let
             "file" = "inputoptimizer-1.3.0.jar";
             "hash" = "sha512-pzbXfugPKGAAYyhD6yw8jnJidpDoSjkSP6H24JYlZzGDvQMZBwlCI3ERSCWFNmTU86DYYQRJDA9+xFj3L0DSHA==";
         };
+        _D8hB8mXD = {
+            "id" = "D8hB8mXD";
+            "file" = "inputoptimizer-1.3.0.jar";
+            "hash" = "sha512-d/eqNe4eW1xMkUgASTfN1LnzODvMfG6TNV3na7EVYFlyJwHGaJhk12g61oCvAg+HzxgKbRg3qwF3iFZX4lylHQ==";
+        };
     in {
         "9ZYbV5BA" = _9ZYbV5BA;
         "I3naDsyZ" = _I3naDsyZ;
@@ -62,12 +67,14 @@ let
         "9gRnS6UN" = _9gRnS6UN;
         "x6Pk4wui" = _x6Pk4wui;
         "85oXFf1H" = _85oXFf1H;
+        "D8hB8mXD" = _D8hB8mXD;
         "fabric-26.1.2" = _9ZYbV5BA;
         "fabric-1.21.11" = _JDfvmhLn;
         "fabric-26.1" = _w4e4mCfe;
         "fabric-26.1.1" = _Q2mlo7m6;
         "fabric-26.2" = _9gRnS6UN;
         "fabric-26.3" = _85oXFf1H;
+        "fabric-26.4" = _D8hB8mXD;
         "pkg-1.0.0-mc26.1.2" = _9ZYbV5BA;
         "pkg-1.0.0-mc1.21.11" = _I3naDsyZ;
         "pkg-1.0.0-mc26.1" = _w4e4mCfe;
@@ -78,7 +85,8 @@ let
         "pkg-1.2.0-mc26.2" = _9gRnS6UN;
         "pkg-1.2.0-mc26.3" = _x6Pk4wui;
         "pkg-1.3.0-mc26.3" = _85oXFf1H;
-        "default" = _85oXFf1H;
+        "pkg-1.3.0-mc26.4" = _D8hB8mXD;
+        "default" = _D8hB8mXD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "inputoptimizer";

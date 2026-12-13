@@ -421,6 +421,16 @@ let
             "file" = "hotwire-0.9.7.6-beta.3+mc26.1-26.4.jar";
             "hash" = "sha512-g1oS0kPikgWqP38CMYvWY2jvmmxi+y8mCQdU19WjIZ8KOud7P4t0Ps7cHv0NYzpdPVCd9CAr9M19IXD0jRAwFw==";
         };
+        _jiKWylIH = {
+            "id" = "jiKWylIH";
+            "file" = "hotwire-0.9.7.6-beta.4+mc1.21.1-1.21.11.jar";
+            "hash" = "sha512-gH8X0xanrDeDxg5pz1dkM+bj6KKVjzVwgMM4+Eu1uqKnWEecvYZajNonX1vArIG0VaKMbIYwDvXOhDOGhjJoEw==";
+        };
+        _LlfNPhi8 = {
+            "id" = "LlfNPhi8";
+            "file" = "hotwire-0.9.7.6-beta.4+mc26.1-26.4.jar";
+            "hash" = "sha512-8YlmCU9MHRSSRGPKD3XVjGC1PEks9TEleLiRLEuB43aAlw2AMbgIXcVZtlBz9CJDjkmY+qS8RoCauqD0XRvqtA==";
+        };
     in {
         "L9LHR2yH" = _L9LHR2yH;
         "AJ8dEP0W" = _AJ8dEP0W;
@@ -506,23 +516,25 @@ let
         "PfbH8Nug" = _PfbH8Nug;
         "LWNPRtTr" = _LWNPRtTr;
         "a9dFiejU" = _a9dFiejU;
-        "fabric-26.2" = _a9dFiejU;
-        "fabric-26.3" = _a9dFiejU;
-        "fabric-26.1" = _a9dFiejU;
-        "fabric-26.1.1" = _a9dFiejU;
-        "fabric-26.1.2" = _a9dFiejU;
-        "fabric-1.21.11" = _LWNPRtTr;
-        "fabric-1.21.10" = _LWNPRtTr;
-        "fabric-1.21.8" = _LWNPRtTr;
-        "fabric-1.21.5" = _LWNPRtTr;
-        "fabric-1.21.4" = _LWNPRtTr;
-        "fabric-1.21.1" = _LWNPRtTr;
+        "jiKWylIH" = _jiKWylIH;
+        "LlfNPhi8" = _LlfNPhi8;
+        "fabric-26.2" = _LlfNPhi8;
+        "fabric-26.3" = _LlfNPhi8;
+        "fabric-26.1" = _LlfNPhi8;
+        "fabric-26.1.1" = _LlfNPhi8;
+        "fabric-26.1.2" = _LlfNPhi8;
+        "fabric-1.21.11" = _jiKWylIH;
+        "fabric-1.21.10" = _jiKWylIH;
+        "fabric-1.21.8" = _jiKWylIH;
+        "fabric-1.21.5" = _jiKWylIH;
+        "fabric-1.21.4" = _jiKWylIH;
+        "fabric-1.21.1" = _jiKWylIH;
         "fabric-1.21.2" = _JmrLeulW;
         "fabric-1.21.3" = _JmrLeulW;
         "fabric-1.21.6" = _JmrLeulW;
         "fabric-1.21.7" = _JmrLeulW;
         "fabric-1.21.9" = _JmrLeulW;
-        "fabric-26.4" = _a9dFiejU;
+        "fabric-26.4" = _LlfNPhi8;
         "ornithe-1.8.9" = _Cr5EbbC4;
         "pkg-0.1.0-alpha.171+mc26.2" = _L9LHR2yH;
         "pkg-0.1.0-beta.219+mc26.3" = _AJ8dEP0W;
@@ -593,7 +605,9 @@ let
         "pkg-0.9.7.6-beta.2+mc26.1-26.4" = _PfbH8Nug;
         "pkg-0.9.7.6-beta.3+mc1.21.1-1.21.11" = _LWNPRtTr;
         "pkg-0.9.7.6-beta.3+mc26.1-26.4" = _a9dFiejU;
-        "default" = _a9dFiejU;
+        "pkg-0.9.7.6-beta.4+mc1.21.1-1.21.11" = _jiKWylIH;
+        "pkg-0.9.7.6-beta.4+mc26.1-26.4" = _LlfNPhi8;
+        "default" = _LlfNPhi8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "irenehotwire";

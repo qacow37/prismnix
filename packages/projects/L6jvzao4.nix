@@ -466,6 +466,16 @@ let
             "file" = "epic-knights-26.3-neoforge-10.18.jar";
             "hash" = "sha512-tedgJVbuKOKo+0OUpDpfV+mXUCSFQxdrVnLpeYUjfWZvF8ySNo8eeOoGN6yDCTv8Dimc2Z29MdyjjX8yZhU5IQ==";
         };
+        _Z7zQJhDS = {
+            "id" = "Z7zQJhDS";
+            "file" = "epic-knights-26.3-fabric-10.19.jar";
+            "hash" = "sha512-hA+63qbdUKF17SIvimzBhKqn6SyrZIPiSPZDKKWs8s8VqZAkd2NUrDXM7hHPoBCj4mMOCR2s67vTQbkutT8Ydg==";
+        };
+        _t73Tw8kq = {
+            "id" = "t73Tw8kq";
+            "file" = "epic-knights-26.3-neoforge-10.19.jar";
+            "hash" = "sha512-2ak12NnyF9EnhA60oO3y9wVjtEtC1kflMP28qcXbZObKQ4+LbA53cyPgVY7p2GET+IdlptVdr+cb15IX/65WGQ==";
+        };
     in {
         "zZsO7TIO" = _zZsO7TIO;
         "FY86l4mQ" = _FY86l4mQ;
@@ -560,6 +570,8 @@ let
         "Vdzcp58k" = _Vdzcp58k;
         "isnpTNbP" = _isnpTNbP;
         "SBzwTPJE" = _SBzwTPJE;
+        "Z7zQJhDS" = _Z7zQJhDS;
+        "t73Tw8kq" = _t73Tw8kq;
         "forge-1.19" = _BASvFcsU;
         "forge-1.19.2" = _8mZuRXci;
         "forge-1.18" = _FY86l4mQ;
@@ -587,11 +599,11 @@ let
         "fabric-1.21" = _dLYqLDl7;
         "fabric-1.21.1" = _dLYqLDl7;
         "fabric-26.1.2" = _Jxk7vd7Y;
-        "fabric-26.3" = _isnpTNbP;
+        "fabric-26.3" = _Z7zQJhDS;
         "neoforge-1.21" = _Pzhaw0LB;
         "neoforge-1.21.1" = _Pzhaw0LB;
         "neoforge-26.1.2" = _Vdzcp58k;
-        "neoforge-26.3" = _SBzwTPJE;
+        "neoforge-26.3" = _t73Tw8kq;
         "pkg-6.7" = _FY86l4mQ;
         "pkg-5.9" = _3aXIA1N9;
         "pkg-6.2" = _s7HoL42h;
@@ -628,7 +640,8 @@ let
         "pkg-10.16" = _h7HUn4Xa;
         "pkg-10.17" = _Pzhaw0LB;
         "pkg-10.18" = _SBzwTPJE;
-        "default" = _SBzwTPJE;
+        "pkg-10.19" = _t73Tw8kq;
+        "default" = _t73Tw8kq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "epic-knights-shields-armor-and-weapons";

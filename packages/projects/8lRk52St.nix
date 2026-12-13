@@ -186,6 +186,11 @@ let
             "file" = "back-burner-1.6.1+26.3.jar";
             "hash" = "sha512-JFDUZQDSJ8HjcG5hYERXV0KCfJpgH4Xg4OcY3mxcfrQN0hRTTcwiXIJ/Q626RlOZxSmlGhO68BjpoRrZEstOoQ==";
         };
+        _tHcqMuE8 = {
+            "id" = "tHcqMuE8";
+            "file" = "back-burner-1.6.2+26.3.jar";
+            "hash" = "sha512-rasjYFk7dMi3pWbWg6gy2Mog48lXPhnanZfHAViNijb0eWVRSUSqXNtEONUUoU1Bk5NmK5i16R7eXq35aB/N3w==";
+        };
     in {
         "n2WdAUUZ" = _n2WdAUUZ;
         "h4TEw8p8" = _h4TEw8p8;
@@ -224,6 +229,7 @@ let
         "umXjp6r6" = _umXjp6r6;
         "YxBB886r" = _YxBB886r;
         "5Oit2SUF" = _5Oit2SUF;
+        "tHcqMuE8" = _tHcqMuE8;
         "fabric-1.19.4" = _DPudJeal;
         "fabric-1.20" = _5PyMkZ0l;
         "fabric-1.20.1" = _5PyMkZ0l;
@@ -248,7 +254,8 @@ let
         "fabric-26.1.1" = _YxBB886r;
         "fabric-26.1.2" = _YxBB886r;
         "fabric-26.2" = _YxBB886r;
-        "fabric-26.3" = _5Oit2SUF;
+        "fabric-26.3" = _tHcqMuE8;
+        "fabric-26.4" = _tHcqMuE8;
         "pkg-1.0.0+1.19.4" = _n2WdAUUZ;
         "pkg-1.0.0+1.20.1" = _h4TEw8p8;
         "pkg-1.1.0+1.19.4" = _pHYzQzFM;
@@ -286,7 +293,8 @@ let
         "pkg-1.6.0+26.2" = _umXjp6r6;
         "pkg-1.6.1+26.2" = _YxBB886r;
         "pkg-1.6.1+26.3" = _5Oit2SUF;
-        "default" = _5Oit2SUF;
+        "pkg-1.6.2+26.3" = _tHcqMuE8;
+        "default" = _tHcqMuE8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "backburner";

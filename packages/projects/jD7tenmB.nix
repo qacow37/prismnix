@@ -166,6 +166,11 @@ let
             "file" = "shifting-wares-4.0.0+26.3.jar";
             "hash" = "sha512-l3yHctMQ89eQlY3de829+VQe0LQGT1ccF6I/3KXFfsT/L3MTXKHsF4BgcGk3Y4kvoKkjQKXdEkC9jE3A1nN7ww==";
         };
+        _Jd8hbWLn = {
+            "id" = "Jd8hbWLn";
+            "file" = "shifting-wares-4.0.0+26.4.jar";
+            "hash" = "sha512-VXDbAVPUsx6RiGZfAIHkPMEsd4xInQ6L55vScBXOAY7RvfhlmeekoxYnY4xor9h/jvhf0bbuA5pEZ/kJLsqOLg==";
+        };
     in {
         "zmF1FheZ" = _zmF1FheZ;
         "vehRwXWl" = _vehRwXWl;
@@ -200,6 +205,7 @@ let
         "ZkgUB5IG" = _ZkgUB5IG;
         "27kP7YsY" = _27kP7YsY;
         "itzUzrlX" = _itzUzrlX;
+        "Jd8hbWLn" = _Jd8hbWLn;
         "fabric-1.20" = _FDCm5zcS;
         "fabric-1.20.1" = _FDCm5zcS;
         "fabric-1.20.2" = _FDCm5zcS;
@@ -225,6 +231,7 @@ let
         "fabric-26.1.2" = _ZkgUB5IG;
         "fabric-26.2" = _27kP7YsY;
         "fabric-26.3" = _itzUzrlX;
+        "fabric-26.4" = _Jd8hbWLn;
         "pkg-1.0.0+1.20.1" = _zmF1FheZ;
         "pkg-1.0.1+1.20.1" = _vehRwXWl;
         "pkg-1.0.4+1.20.1" = _Z4dC07OM;
@@ -258,7 +265,8 @@ let
         "pkg-4.0.0+26.1.2" = _ZkgUB5IG;
         "pkg-4.0.0+26.2" = _27kP7YsY;
         "pkg-4.0.0+26.3" = _itzUzrlX;
-        "default" = _itzUzrlX;
+        "pkg-4.0.0+26.4" = _Jd8hbWLn;
+        "default" = _Jd8hbWLn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shifting-wares";

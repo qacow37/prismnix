@@ -31,6 +31,11 @@ let
             "file" = "kaleidoscope_bountiful_fares-1.0.6.jar";
             "hash" = "sha512-GNROda3kJmVNDd14vHXnz7Ie/5KS5GrdIZX8fO3b4prQMaoPXLaaz76nt7bskM/h/jD+/jhEb7j2cFEjw4ZtQQ==";
         };
+        _QSVsp7yn = {
+            "id" = "QSVsp7yn";
+            "file" = "kaleidoscope_bountiful_fares-1.1.0-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-KGEo7IivFDXA2A3Fd3U3s0UqambNjPodmuT/ueWMwXNc1ci1/DaCzbsJWX0+EI8f3139nLj8pYv1HujhXVQcSQ==";
+        };
     in {
         "OG1XYDca" = _OG1XYDca;
         "HKRVzE0F" = _HKRVzE0F;
@@ -38,14 +43,16 @@ let
         "ATSJejXM" = _ATSJejXM;
         "jfi9dnUE" = _jfi9dnUE;
         "2vi8wQjB" = _2vi8wQjB;
-        "neoforge-1.21.1" = _2vi8wQjB;
+        "QSVsp7yn" = _QSVsp7yn;
+        "neoforge-1.21.1" = _QSVsp7yn;
         "pkg-1.0.0" = _OG1XYDca;
         "pkg-1.0.1" = _HKRVzE0F;
         "pkg-1.0.2" = _9Dl6Z82J;
         "pkg-1.0.3" = _ATSJejXM;
         "pkg-1.0.5" = _jfi9dnUE;
         "pkg-1.0.6" = _2vi8wQjB;
-        "default" = _2vi8wQjB;
+        "pkg-1.1.0-mc1.21.1-neoforge" = _QSVsp7yn;
+        "default" = _QSVsp7yn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kaleidoscope-bountifulfares";

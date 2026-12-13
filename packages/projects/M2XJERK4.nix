@@ -141,6 +141,11 @@ let
             "file" = "signs-paper.jar";
             "hash" = "sha512-/Ykq1mXP9nim1kkbtqTDLGOHJXuGvUEfQ1kbLs2yNDvb+1QzyMUZrDY1rkerCpKugOahst8ZQDrigySNjDzfkg==";
         };
+        _zo2u3nNp = {
+            "id" = "zo2u3nNp";
+            "file" = "signs-paper.jar";
+            "hash" = "sha512-mSGCr/LW6DpFWltXXIoXiZQIKRl2FCeI7M1NhckiSdWFjeofhNQwLqyqy19hhs0/6XACEgEt16ItTA6EkVi31g==";
+        };
     in {
         "cIYG6dpR" = _cIYG6dpR;
         "ilpEIQT0" = _ilpEIQT0;
@@ -170,6 +175,7 @@ let
         "W5KIzjPR" = _W5KIzjPR;
         "EPYSyxjL" = _EPYSyxjL;
         "hPGNIhAD" = _hPGNIhAD;
+        "zo2u3nNp" = _zo2u3nNp;
         "paper-1.20" = _W5KIzjPR;
         "paper-1.20.1" = _W5KIzjPR;
         "paper-1.20.2" = _W5KIzjPR;
@@ -189,11 +195,12 @@ let
         "paper-1.21.9" = _W5KIzjPR;
         "paper-1.21.10" = _W5KIzjPR;
         "paper-1.21.11" = _W5KIzjPR;
-        "paper-26.1" = _hPGNIhAD;
-        "paper-26.1.1" = _hPGNIhAD;
-        "paper-26.1.2" = _hPGNIhAD;
-        "paper-26.2" = _hPGNIhAD;
-        "paper-26.3" = _hPGNIhAD;
+        "paper-26.1" = _zo2u3nNp;
+        "paper-26.1.1" = _zo2u3nNp;
+        "paper-26.1.2" = _zo2u3nNp;
+        "paper-26.2" = _zo2u3nNp;
+        "paper-26.3" = _zo2u3nNp;
+        "paper-26.4" = _zo2u3nNp;
         "purpur-1.20" = _W5KIzjPR;
         "purpur-1.20.1" = _W5KIzjPR;
         "purpur-1.20.2" = _W5KIzjPR;
@@ -213,11 +220,12 @@ let
         "purpur-1.21.9" = _W5KIzjPR;
         "purpur-1.21.10" = _W5KIzjPR;
         "purpur-1.21.11" = _W5KIzjPR;
-        "purpur-26.1" = _hPGNIhAD;
-        "purpur-26.1.1" = _hPGNIhAD;
-        "purpur-26.1.2" = _hPGNIhAD;
-        "purpur-26.2" = _hPGNIhAD;
-        "purpur-26.3" = _hPGNIhAD;
+        "purpur-26.1" = _zo2u3nNp;
+        "purpur-26.1.1" = _zo2u3nNp;
+        "purpur-26.1.2" = _zo2u3nNp;
+        "purpur-26.2" = _zo2u3nNp;
+        "purpur-26.3" = _zo2u3nNp;
+        "purpur-26.4" = _zo2u3nNp;
         "pkg-0.0.1-dev.4d09a0b" = _ApmhYz5e;
         "pkg-0.0.1-dev.991fcb9" = _PJoPGfiB;
         "pkg-0.0.1-dev.1d799ce" = _huqJDTrz;
@@ -238,7 +246,8 @@ let
         "pkg-0.0.5" = _W5KIzjPR;
         "pkg-1.2.0" = _EPYSyxjL;
         "pkg-1.2.1" = _hPGNIhAD;
-        "default" = _hPGNIhAD;
+        "pkg-1.2.2" = _zo2u3nNp;
+        "default" = _zo2u3nNp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "signs-plugin";

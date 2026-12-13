@@ -261,6 +261,16 @@ let
             "file" = "tinymobfarm-neoforge-21.1.0.jar";
             "hash" = "sha512-F7PgnDsdsziuexPcKr5pFoQgeFybK3afOTicHPzacwcMJbF764B8DYsoYMBopmFYQcqkyYSI9RYNjRj46X5BSw==";
         };
+        _kHcXBelz = {
+            "id" = "kHcXBelz";
+            "file" = "tinymobfarm-fabric-22.1.0.jar";
+            "hash" = "sha512-3xzG178VpMZjWeb9imVmIgWkuwTgCxS5tQHCXpEP/q+oeT5F1JrCRzhCcnzAfXuvdPL4iutVV9cwBOwsWY113A==";
+        };
+        _cUMFVBQf = {
+            "id" = "cUMFVBQf";
+            "file" = "tinymobfarm-neoforge-22.1.0.jar";
+            "hash" = "sha512-iKRCTEs1YU8CSomIRMo9a3ubE5racMFkCaSRLcZCWyD5jA3+cBOe0c0K0pJRoxmSD0YhO1PyWRM/B7f2Wi5W1A==";
+        };
     in {
         "t69Oou34" = _t69Oou34;
         "aNcN8x0V" = _aNcN8x0V;
@@ -314,6 +324,8 @@ let
         "qM4IDqMV" = _qM4IDqMV;
         "f2KnKFnt" = _f2KnKFnt;
         "o31sBxrX" = _o31sBxrX;
+        "kHcXBelz" = _kHcXBelz;
+        "cUMFVBQf" = _cUMFVBQf;
         "fabric-1.20.1" = _G7DEP99w;
         "fabric-1.20.2" = _t69Oou34;
         "fabric-1.20.3" = _t69Oou34;
@@ -328,6 +340,7 @@ let
         "fabric-1.21.11" = _EuEn4u2z;
         "fabric-26.1.2" = _nl3OKH9P;
         "fabric-26.2" = _f2KnKFnt;
+        "fabric-26.3" = _kHcXBelz;
         "forge-1.20.1" = _JyzdfHBt;
         "forge-1.20.2" = _aNcN8x0V;
         "forge-1.20.3" = _aNcN8x0V;
@@ -342,6 +355,7 @@ let
         "neoforge-1.21.11" = _MKTfkiAp;
         "neoforge-26.1.2" = _qM4IDqMV;
         "neoforge-26.2" = _o31sBxrX;
+        "neoforge-26.3" = _cUMFVBQf;
         "pkg-0.1-1.20.1" = _aNcN8x0V;
         "pkg-1.0-1.20.1" = _FMnGO3ux;
         "pkg-1.1-1.20.1" = _qsgG42vO;
@@ -368,7 +382,8 @@ let
         "pkg-19.1.1" = _MKTfkiAp;
         "pkg-20.1.0" = _qM4IDqMV;
         "pkg-21.1.0" = _o31sBxrX;
-        "default" = _o31sBxrX;
+        "pkg-22.1.0" = _cUMFVBQf;
+        "default" = _cUMFVBQf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tiny-mob-farm-remastered";

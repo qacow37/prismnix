@@ -56,6 +56,21 @@ let
             "file" = "zoomax-1.4.0.jar";
             "hash" = "sha512-IBk9WG8UZFRHp0SrYTBwnj68TU9+BSkHWPIkTmbq++W0VxBqGrl1rKwRSRCoK8yWNTIC+pZuQgFLfjj68DbSzw==";
         };
+        _hr5jZAsi = {
+            "id" = "hr5jZAsi";
+            "file" = "zoomax-1.5.0.jar";
+            "hash" = "sha512-qiZcIbC7Ni9ZEiXZ79k1gMZDfoX7VL8isOZL9o0rg8hHDz1s9BowJHk8eh4gQSxDuMGBj4hEf2azdL8rqHQVew==";
+        };
+        _JsE4534O = {
+            "id" = "JsE4534O";
+            "file" = "zoomax-1.5.1.jar";
+            "hash" = "sha512-rC9+O01AlURUd5p5s9SxAOi1alwxiJ0zy+dwLpsR7SmvdUrBrXwBB812eOOB+YuTqdwpyU1WkfbM8MO85smAUw==";
+        };
+        _pG5q1zG4 = {
+            "id" = "pG5q1zG4";
+            "file" = "zoomax-1.1.0.jar";
+            "hash" = "sha512-5dh1FiQI4AP13+XMBzkQt0svQGtRXzSYs+lGjrO791Cq1Wjsgy1JrxCQeAaX0Cpva95WuzPUb1Y0DaO/vV5/1A==";
+        };
     in {
         "JxUVOrIu" = _JxUVOrIu;
         "c6BLSRBj" = _c6BLSRBj;
@@ -68,6 +83,9 @@ let
         "M4TDzYQG" = _M4TDzYQG;
         "3qThUavn" = _3qThUavn;
         "sJy4LaIr" = _sJy4LaIr;
+        "hr5jZAsi" = _hr5jZAsi;
+        "JsE4534O" = _JsE4534O;
+        "pG5q1zG4" = _pG5q1zG4;
         "fabric-1.21" = _c6BLSRBj;
         "fabric-1.21.1" = _c6BLSRBj;
         "fabric-1.21.2" = _L2UrpEqR;
@@ -85,9 +103,11 @@ let
         "fabric-26.1.2" = _IiBA6gBe;
         "fabric-26.2" = _M4TDzYQG;
         "fabric-26.3" = _sJy4LaIr;
+        "fabric-26.4" = _JsE4534O;
         "neoforge-26.2" = _3qThUavn;
+        "neoforge-26.4" = _pG5q1zG4;
         "pkg-1.0.0" = _3qThUavn;
-        "pkg-1.1.0" = _c6BLSRBj;
+        "pkg-1.1.0" = _pG5q1zG4;
         "pkg-1.1.2" = _L2UrpEqR;
         "pkg-1.1.3" = _qHUjO5LL;
         "pkg-1.1.4" = _oAsk0g80;
@@ -96,7 +116,9 @@ let
         "pkg-1.2.2" = _IiBA6gBe;
         "pkg-1.3.0" = _M4TDzYQG;
         "pkg-1.4.0-26.3" = _sJy4LaIr;
-        "default" = _sJy4LaIr;
+        "pkg-1.5.0" = _hr5jZAsi;
+        "pkg-1.5.1" = _JsE4534O;
+        "default" = _pG5q1zG4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zoomax";

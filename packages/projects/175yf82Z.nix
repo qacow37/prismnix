@@ -1996,6 +1996,56 @@ let
             "file" = "REMS-Carpet-Addition-mc26.1.2-v1.3.35.jar";
             "hash" = "sha512-Rs4GqHwr/nOCNC82jql2uqEvQzNTvAbz0Hy+qFlRqmR+uGWvsgObtpy2aYvFVeqx58SlnQCLGZCQ1kcXIEbkFw==";
         };
+        _GImr7ikj = {
+            "id" = "GImr7ikj";
+            "file" = "REMS-Carpet-Addition-mc26.2-v1.3.36.jar";
+            "hash" = "sha512-8VFMYMM0jWMv7l3uA9sFlArELlNnM87/83uNuc/ItTasUZ7qtBxJ10MMMzJjjcKFubnMVXREct63Re7n1cwheA==";
+        };
+        _Qz3t2RwT = {
+            "id" = "Qz3t2RwT";
+            "file" = "REMS-Carpet-Addition-mc1.21-v1.3.36.jar";
+            "hash" = "sha512-LmeSX2rNdPNPu7rr7g78xZeVdpCJ1ZVnZS43q9ZI+ZhpqgYN5HYn6A1yMoFoUSBxPdIfFShgGk5MB25/+CSULw==";
+        };
+        _OAuO555j = {
+            "id" = "OAuO555j";
+            "file" = "REMS-Carpet-Addition-mc26.3-v1.3.36.jar";
+            "hash" = "sha512-gpS0wrExA6N0hniZymppYeKv4/fzG20KtMCEDvmt1Q0KE81moejVCbd4wbp1da5DLGPvN7JAy+++5LSEHKnSGQ==";
+        };
+        _LsNWipo3 = {
+            "id" = "LsNWipo3";
+            "file" = "REMS-Carpet-Addition-mc1.21.10-v1.3.36.jar";
+            "hash" = "sha512-Zsd5sUM+w+Y3wdF2qncvx6bjT7EGvTqKWuyHg+fdkFpbVWC2L9twelme8+8/hP3Ze7LpnPrwMsNMTOILxwqxuw==";
+        };
+        _TgJliEvG = {
+            "id" = "TgJliEvG";
+            "file" = "REMS-Carpet-Addition-mc1.20.1-v1.3.36.jar";
+            "hash" = "sha512-Jjk/IDuobev1vpjJuYertrCHcPqzTEhgMhjml86pidktyLg/NoK8UzjOr+pBWLfAjbHYyNEP8FiLf4oEN3YBlA==";
+        };
+        _4TSjPJPK = {
+            "id" = "4TSjPJPK";
+            "file" = "REMS-Carpet-Addition-mc1.21.1-v1.3.36.jar";
+            "hash" = "sha512-BFnLahqkh+ZJvsNHdnJIAnEM2NreYyGJySghAf3VbNcJx/9Wt+GRMXX2Ps2BZU9M4+LzCmrde6fNh+Ke2wlzJg==";
+        };
+        _7rHymNJk = {
+            "id" = "7rHymNJk";
+            "file" = "REMS-Carpet-Addition-mc26.1.2-v1.3.36.jar";
+            "hash" = "sha512-7to78uC1ck2fNQQDNc05lM8orATxi9BsljFiIKH4bQh9h8cHaM4bIoWmtmfkDNOfG1wkuIqFj90tS0i4UmclFg==";
+        };
+        _cNXNStOg = {
+            "id" = "cNXNStOg";
+            "file" = "REMS-Carpet-Addition-mc1.21.4-v1.3.36.jar";
+            "hash" = "sha512-93cOVIZ2k6P3reY6hlkuzt5jyVKlyQ/X/VuqhkCul0G+ftrCAuXO4H63EAyaP44GQ2dHM3vtQgxw/OnkRcq6GQ==";
+        };
+        _1lAhGr70 = {
+            "id" = "1lAhGr70";
+            "file" = "REMS-Carpet-Addition-mc1.21.11-v1.3.36.jar";
+            "hash" = "sha512-zlsmak5g8KjWaGDR6AbTRDassGWLy44KIh0uAXWa8Ab8kMQnHfn2x0TtXdcyBHs15pCpjIkR/wdGo9Kjs9z+HQ==";
+        };
+        _rl52Qpla = {
+            "id" = "rl52Qpla";
+            "file" = "REMS-Carpet-Addition-mc1.21.8-v1.3.36.jar";
+            "hash" = "sha512-1QR4KxPf5MjsfsrRzodV2OaEt83pA/1R2XwPEV8iZn6n2V3Tm7fw+qgje6PFx/C7tEheHCtOe6pbvRYrm6C8/Q==";
+        };
     in {
         "mXsqnEvb" = _mXsqnEvb;
         "eGqQRT77" = _eGqQRT77;
@@ -2396,26 +2446,36 @@ let
         "aRbARyhr" = _aRbARyhr;
         "yOvaEujm" = _yOvaEujm;
         "ao5SosMQ" = _ao5SosMQ;
+        "GImr7ikj" = _GImr7ikj;
+        "Qz3t2RwT" = _Qz3t2RwT;
+        "OAuO555j" = _OAuO555j;
+        "LsNWipo3" = _LsNWipo3;
+        "TgJliEvG" = _TgJliEvG;
+        "4TSjPJPK" = _4TSjPJPK;
+        "7rHymNJk" = _7rHymNJk;
+        "cNXNStOg" = _cNXNStOg;
+        "1lAhGr70" = _1lAhGr70;
+        "rl52Qpla" = _rl52Qpla;
         "fabric-1.19.4" = _VXhzICT1;
-        "fabric-1.20.1" = _2kxrghmT;
+        "fabric-1.20.1" = _TgJliEvG;
         "fabric-1.20.6" = _W8PkMf5F;
-        "fabric-1.21" = _aRbARyhr;
-        "fabric-1.21.1" = _cnRNkhgy;
+        "fabric-1.21" = _Qz3t2RwT;
+        "fabric-1.21.1" = _4TSjPJPK;
         "fabric-1.21.2" = _PTGrClk0;
         "fabric-1.21.3" = _QaRIcUYy;
-        "fabric-1.21.4" = _PiK4y3SB;
+        "fabric-1.21.4" = _cNXNStOg;
         "fabric-1.20.4" = _6VbJ8M3m;
-        "fabric-1.21.6" = _VDHEK7Rk;
-        "fabric-1.21.7" = _VDHEK7Rk;
-        "fabric-1.21.8" = _VDHEK7Rk;
+        "fabric-1.21.6" = _rl52Qpla;
+        "fabric-1.21.7" = _rl52Qpla;
+        "fabric-1.21.8" = _rl52Qpla;
         "fabric-1.21.5" = _jeGAKgV0;
-        "fabric-1.21.10" = _TUknfvH5;
-        "fabric-1.21.11" = _aaVHO0tj;
-        "fabric-26.1" = _ao5SosMQ;
-        "fabric-26.1.1" = _ao5SosMQ;
-        "fabric-26.1.2" = _ao5SosMQ;
-        "fabric-26.2" = _yOvaEujm;
-        "fabric-26.3" = _txZntFW5;
+        "fabric-1.21.10" = _LsNWipo3;
+        "fabric-1.21.11" = _1lAhGr70;
+        "fabric-26.1" = _7rHymNJk;
+        "fabric-26.1.1" = _7rHymNJk;
+        "fabric-26.1.2" = _7rHymNJk;
+        "fabric-26.2" = _GImr7ikj;
+        "fabric-26.3" = _OAuO555j;
         "pkg-1.1.2" = _hvuDMmuZ;
         "pkg-1.1.3" = _WwsBZd3x;
         "pkg-1.1.4" = _79z1aBFw;
@@ -2458,7 +2518,8 @@ let
         "pkg-1.3.33" = _U4Szkju5;
         "pkg-1.3.34" = _pJ4jYUS3;
         "pkg-1.3.35" = _ao5SosMQ;
-        "default" = _ao5SosMQ;
+        "pkg-1.3.36" = _rl52Qpla;
+        "default" = _rl52Qpla;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rems-carpet-addition";

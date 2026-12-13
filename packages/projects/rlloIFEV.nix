@@ -2956,6 +2956,16 @@ let
             "file" = "travelersbackpack-neoforge-26.3-11.4.8.jar";
             "hash" = "sha512-3FOF+5OE9hG2z+CBobUDM+nILw96XevWiuPEpoSzx9LhdPO5UOqOi7YzVilqv9skHiZeEDFHT0nn66qufqTBFQ==";
         };
+        _n4ofjFIh = {
+            "id" = "n4ofjFIh";
+            "file" = "travelersbackpack-forge-1.20.1-9.1.60.jar";
+            "hash" = "sha512-Xsx+Fpkbm3UNZs9kqftN8nn9UTmYQ9EQUPrBcMEDgbN9p/PPPiyYuujPe3vCFKpIgidLj/cKMbU0TU17jDa7Kw==";
+        };
+        _wqS6qgnV = {
+            "id" = "wqS6qgnV";
+            "file" = "travelersbackpack-fabric-1.20.1-9.1.57.jar";
+            "hash" = "sha512-jNtqPVunsa/QYehluW5qtcqeOuVUdPorK2j0maCglcpcbxFpZtHapRRpev2/aPdp+SSpxsRUVoimrilizB81OQ==";
+        };
     in {
         "3JLbcslr" = _3JLbcslr;
         "kenpECMd" = _kenpECMd;
@@ -3548,6 +3558,8 @@ let
         "H1dapZIy" = _H1dapZIy;
         "bq2W3Gok" = _bq2W3Gok;
         "HweAk11P" = _HweAk11P;
+        "n4ofjFIh" = _n4ofjFIh;
+        "wqS6qgnV" = _wqS6qgnV;
         "forge-1.12.2" = _3JLbcslr;
         "forge-1.16.5" = _6NAEVL5U;
         "forge-1.17.1" = _ZX1zUypH;
@@ -3556,7 +3568,7 @@ let
         "forge-1.19.3" = _apja6Dhu;
         "forge-1.19.4" = _c6ESk0Q0;
         "forge-1.20" = _wKi1ch7v;
-        "forge-1.20.1" = _8kZkQPdx;
+        "forge-1.20.1" = _n4ofjFIh;
         "forge-1.20.2" = _o7DGCFqj;
         "forge-1.20.4" = _5qngrLbH;
         "forge-1.20.6" = _KZG9ydbw;
@@ -3570,7 +3582,7 @@ let
         "fabric-1.19.4" = _BazlFems;
         "fabric-1.20-rc1" = _Npl8FdSX;
         "fabric-1.20" = _xGMnUfD0;
-        "fabric-1.20.1" = _pVY90LdR;
+        "fabric-1.20.1" = _wqS6qgnV;
         "fabric-1.20.2" = _8I0ytvnY;
         "fabric-1.20.4" = _Mn84WPSB;
         "fabric-1.20.6" = _AzNT1Qxf;
@@ -3918,7 +3930,7 @@ let
         "pkg-1.21.11-10.11.10" = _LfmQsEdR;
         "pkg-26.2-11.3.2" = _jp51VM8M;
         "pkg-1.21.11-10.11.6" = _hE3rdvIY;
-        "pkg-1.20.1-9.1.57" = _wuJ2J0SL;
+        "pkg-1.20.1-9.1.57" = _wqS6qgnV;
         "pkg-1.21.1-10.1.39" = _npKsvQvE;
         "pkg-26.1.2-11.2.10" = _aOuuo6p9;
         "pkg-1.21.11-10.11.11" = _7ltEXeO3;
@@ -3944,7 +3956,8 @@ let
         "pkg-1.20.1-9.1.59" = _8kZkQPdx;
         "pkg-26.1.2-11.2.14" = _H1dapZIy;
         "pkg-26.3-11.4.8" = _HweAk11P;
-        "default" = _HweAk11P;
+        "pkg-1.20.1-9.1.60" = _n4ofjFIh;
+        "default" = _wqS6qgnV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "travelersbackpack";

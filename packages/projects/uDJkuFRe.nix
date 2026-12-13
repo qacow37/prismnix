@@ -936,6 +936,21 @@ let
             "file" = "integratedscripting-26.1.2-neoforge-1.1.2-745.jar";
             "hash" = "sha512-GM5xDUStIW6laQYyTIHkaBaV34U9cNhd4ipYSLdh362C1ewr1uwL2L9oEwA+hJWo+2G5E1WBc0iZOP0sL1iriA==";
         };
+        _Iv1jPmHd = {
+            "id" = "Iv1jPmHd";
+            "file" = "integratedscripting-26.3-neoforge-1.0.22-746.jar";
+            "hash" = "sha512-UBBT/GG+MgDuICX9RQqG4n0B2dbsoAYKUHHOlG7bLkvLioIs3X87lNALUbhu1hMugji0fUOdyJDy+poBnmn2cQ==";
+        };
+        _d929jL51 = {
+            "id" = "d929jL51";
+            "file" = "integratedscripting-26.4-neoforge-1.0.22-751.jar";
+            "hash" = "sha512-/c+ds326OJfR2sbVnl7o1CIBM3y7fkSJCwyxx1OOMI0Ntp1kVY9e8JyRtXc+bUkTqDYCVxQHDtwvKiSzcjf/wg==";
+        };
+        _A1LIfMub = {
+            "id" = "A1LIfMub";
+            "file" = "integratedscripting-26.4-neoforge-1.0.22-754.jar";
+            "hash" = "sha512-/BkHupfSBoxlTmPxdo0ELcyFuh5Ow12g0p9ga8N9t5osLrkbmDGReuPRqG8GFjDTwt0y62qq2mKnzmAW8CcNbg==";
+        };
     in {
         "cbEixwaw" = _cbEixwaw;
         "F7rldawn" = _F7rldawn;
@@ -1124,6 +1139,9 @@ let
         "mVIkYVIr" = _mVIkYVIr;
         "BdPgPOD4" = _BdPgPOD4;
         "sOCE2XDT" = _sOCE2XDT;
+        "Iv1jPmHd" = _Iv1jPmHd;
+        "d929jL51" = _d929jL51;
+        "A1LIfMub" = _A1LIfMub;
         "forge-1.19.2" = _IEzhJkHn;
         "forge-1.20.1" = _gd5bSmIH;
         "neoforge-1.20.4" = _hOPzjFrv;
@@ -1136,7 +1154,8 @@ let
         "neoforge-26.1.1" = _JZdt8oM5;
         "neoforge-26.1.2" = _sOCE2XDT;
         "neoforge-26.2" = _WlA54yNY;
-        "neoforge-26.3" = _mVIkYVIr;
+        "neoforge-26.3" = _Iv1jPmHd;
+        "neoforge-26.4" = _A1LIfMub;
         "pkg-1.19.2-1.0.0" = _cbEixwaw;
         "pkg-1.20.1-1.0.0" = _F7rldawn;
         "pkg-1.20.1-1.0.1" = _8BrKJRge;
@@ -1324,7 +1343,10 @@ let
         "pkg-26.3-1.0.22-744" = _mVIkYVIr;
         "pkg-26.1.2-1.1.2" = _BdPgPOD4;
         "pkg-26.1.2-1.1.2-745" = _sOCE2XDT;
-        "default" = _sOCE2XDT;
+        "pkg-26.3-1.0.22-746" = _Iv1jPmHd;
+        "pkg-26.4-1.0.22-751" = _d929jL51;
+        "pkg-26.4-1.0.22-754" = _A1LIfMub;
+        "default" = _A1LIfMub;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-scripting";

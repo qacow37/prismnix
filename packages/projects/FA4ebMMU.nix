@@ -96,6 +96,11 @@ let
             "file" = "qrafty's-capitalized-font-4.1.zip";
             "hash" = "sha512-Deoq2rHu05ss/NM+O1GFtZzLQldYOvmXOkKhpYZuIl6iKMQw10kVTouq+cvd2OuqRXFjAMWRZ4qyYPmbnKqkQw==";
         };
+        _VRe9pYHI = {
+            "id" = "VRe9pYHI";
+            "file" = "qrafty's-capitalized-font-4.2.zip";
+            "hash" = "sha512-6z+UvdsUKmwePnByUBw6H3+mBCerKPvLMGTGYvS/+agGpL1nG7NXBuga1TPHm6Qsg6HVC98BWqEL2vTVSLUPxQ==";
+        };
     in {
         "jYd5m3N6" = _jYd5m3N6;
         "T4V0ms8U" = _T4V0ms8U;
@@ -116,6 +121,7 @@ let
         "bjDY7iSr" = _bjDY7iSr;
         "BoIRkKgN" = _BoIRkKgN;
         "OfUda66d" = _OfUda66d;
+        "VRe9pYHI" = _VRe9pYHI;
         "minecraft-1.19.3" = _jYd5m3N6;
         "minecraft-1.20" = _vHqyajR1;
         "minecraft-1.20.1" = _vHqyajR1;
@@ -155,8 +161,8 @@ let
         "minecraft-1.8.7" = _vBR7fQqJ;
         "minecraft-1.8.8" = _vBR7fQqJ;
         "minecraft-1.8.9" = _vBR7fQqJ;
-        "minecraft-1.21.9" = _OfUda66d;
-        "minecraft-1.21.10" = _OfUda66d;
+        "minecraft-1.21.9" = _VRe9pYHI;
+        "minecraft-1.21.10" = _VRe9pYHI;
         "minecraft-1.21.11-pre1" = _eJ0ho2WV;
         "minecraft-1.21.11-pre2" = _eJ0ho2WV;
         "minecraft-1.21.11-pre3" = _eJ0ho2WV;
@@ -165,13 +171,14 @@ let
         "minecraft-1.21.11-rc1" = _eJ0ho2WV;
         "minecraft-1.21.11-rc2" = _eJ0ho2WV;
         "minecraft-1.21.11-rc3" = _eJ0ho2WV;
-        "minecraft-1.21.11" = _OfUda66d;
+        "minecraft-1.21.11" = _VRe9pYHI;
         "minecraft-26.1" = _OfUda66d;
         "minecraft-26.1.1" = _OfUda66d;
         "minecraft-26.1.2" = _OfUda66d;
         "minecraft-26.2" = _OfUda66d;
         "minecraft-26.3-rc-3" = _OfUda66d;
         "minecraft-26.3" = _OfUda66d;
+        "minecraft-26.4" = _VRe9pYHI;
         "pkg-2" = _T4V0ms8U;
         "pkg-1.5" = _ClhcgSWB;
         "pkg-2.2" = _dlWQqLUu;
@@ -190,7 +197,8 @@ let
         "pkg-3.5" = _bjDY7iSr;
         "pkg-4.0" = _BoIRkKgN;
         "pkg-4.1" = _OfUda66d;
-        "default" = _OfUda66d;
+        "pkg-4.2" = _VRe9pYHI;
+        "default" = _VRe9pYHI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "qraftys-capitalized-font";

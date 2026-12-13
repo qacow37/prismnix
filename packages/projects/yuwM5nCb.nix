@@ -96,6 +96,16 @@ let
             "file" = "herios_floral_expansion-1.3.0-neoforge-1.21.1.jar";
             "hash" = "sha512-35CWFjUB99e1SPiexMXX3NaLwvHqItq8m0wLv/WoEP+gRHGpDxP4PA+uaB3WZ3PYl6L/Hl/+D/BjgQ7oqGIlZA==";
         };
+        _aGyMJ2mF = {
+            "id" = "aGyMJ2mF";
+            "file" = "herios_floral_expansion-1.3.1-forge-1.20.1.jar";
+            "hash" = "sha512-tqIVqnPiD1MMdy8K9ePPa/GuivFFkk2pdY7wvT9PsqVmGm7DjlB9Tm9J1Xm5RfFeNRNXLMQDiM/b7LqMyKeFFA==";
+        };
+        _55lHkw2D = {
+            "id" = "55lHkw2D";
+            "file" = "herios_floral_expansion-1.3.1-neoforge-1.21.1.jar";
+            "hash" = "sha512-V/Fg0WOUDMZHNsxgTGBhZ9DeLITX3Jv80tF9tboBXVgRocFlnFHg5+9HEnC/GPuLMT+NZaFJcs+qoWPBUCDCFg==";
+        };
     in {
         "U5NoyEPF" = _U5NoyEPF;
         "kb5hBuSE" = _kb5hBuSE;
@@ -116,8 +126,10 @@ let
         "I7Dd2s6N" = _I7Dd2s6N;
         "6Q8m5ZLN" = _6Q8m5ZLN;
         "Mjg4QP0V" = _Mjg4QP0V;
-        "forge-1.20.1" = _6Q8m5ZLN;
-        "neoforge-1.21.1" = _Mjg4QP0V;
+        "aGyMJ2mF" = _aGyMJ2mF;
+        "55lHkw2D" = _55lHkw2D;
+        "forge-1.20.1" = _aGyMJ2mF;
+        "neoforge-1.21.1" = _55lHkw2D;
         "pkg-1.0.0" = _U5NoyEPF;
         "pkg-1.0.1" = _kb5hBuSE;
         "pkg-1.1.0" = _jUZYyGvm;
@@ -129,7 +141,8 @@ let
         "pkg-1.2.1" = _PBWUwiwZ;
         "pkg-1.2.2" = _I7Dd2s6N;
         "pkg-1.3.0" = _Mjg4QP0V;
-        "default" = _Mjg4QP0V;
+        "pkg-1.3.1" = _55lHkw2D;
+        "default" = _55lHkw2D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "herios-floral-expansion";

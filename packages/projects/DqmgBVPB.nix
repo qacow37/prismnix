@@ -101,6 +101,11 @@ let
             "file" = "mute-26.3.0.1.jar";
             "hash" = "sha512-9kRv5XnW9Hkb3rISiSn+zrsOHAVTWgWtLpikR3fvuuynZ/M+HWlNGoWPqT8o/a2uC2MMbVN5t6vJeEfx7DIeaA==";
         };
+        _rHAhAfWE = {
+            "id" = "rHAhAfWE";
+            "file" = "mute-26.4.0.1.jar";
+            "hash" = "sha512-x3esq7/SIaY+eL5mZx9wJFWO0Bddxg6Ag30uwrMYKtofUIBTmyX0cO3kew2b3jRDo3VZgzJNU7Jj4v0MKJLy+w==";
+        };
     in {
         "9o23W6p6" = _9o23W6p6;
         "g13UMbEv" = _g13UMbEv;
@@ -122,6 +127,7 @@ let
         "qihlr1c7" = _qihlr1c7;
         "2wrGNMK4" = _2wrGNMK4;
         "zKhLQmAv" = _zKhLQmAv;
+        "rHAhAfWE" = _rHAhAfWE;
         "forge-1.20.1" = _g13UMbEv;
         "forge-1.20" = _Q8A6LLUP;
         "forge-1.18.2" = _36s8vmJE;
@@ -140,6 +146,7 @@ let
         "neoforge-26.1" = _qihlr1c7;
         "neoforge-26.2" = _2wrGNMK4;
         "neoforge-26.3" = _zKhLQmAv;
+        "neoforge-26.4" = _rHAhAfWE;
         "pkg-2.0.1" = _9o23W6p6;
         "pkg-build.10+mc1.20.1" = _g13UMbEv;
         "pkg-build.9+mc1.20" = _Q8A6LLUP;
@@ -157,7 +164,8 @@ let
         "pkg-99.0.0" = _qihlr1c7;
         "pkg-100.0.0" = _2wrGNMK4;
         "pkg-26.3.0.1" = _zKhLQmAv;
-        "default" = _zKhLQmAv;
+        "pkg-26.4.0.1" = _rHAhAfWE;
+        "default" = _rHAhAfWE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mute-mod";

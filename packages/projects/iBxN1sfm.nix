@@ -721,6 +721,11 @@ let
             "file" = "BFMod-CNTR-Project-134.0-(1.21.1-0.9.0.93b)-SC.zip";
             "hash" = "sha512-DYldVFwC4A8ISSjfHCQS/FdqtldlX1OzvdOi7DoojwZmk6uRYnbmq44jiDTZ1nb/sVSE8jOhduVyYpUgYwJXAw==";
         };
+        _hKMUMzRF = {
+            "id" = "hKMUMzRF";
+            "file" = "BFMod-CNTR-Project-134.1-(1.21.1-0.9.0.93b)-SC.zip";
+            "hash" = "sha512-SkFxXZ3gwceiW8igVicG0xf9hcQIpGAi9yVfNPjnpYRu4o/fOCabzOHGSjnwI/3erOsZnZyYqR1V9ZfrjSeWOA==";
+        };
     in {
         "In0ITCkg" = _In0ITCkg;
         "6JxNRuTl" = _6JxNRuTl;
@@ -866,10 +871,11 @@ let
         "yzoVkXKR" = _yzoVkXKR;
         "wlFRsEmZ" = _wlFRsEmZ;
         "hzkzuaPN" = _hzkzuaPN;
+        "hKMUMzRF" = _hKMUMzRF;
         "minecraft-1.20.4" = _In0ITCkg;
         "minecraft-1.20.6" = _HsB0E3HY;
         "minecraft-1.21" = _jM85nSJY;
-        "minecraft-1.21.1" = _hzkzuaPN;
+        "minecraft-1.21.1" = _hKMUMzRF;
         "pkg-19.2" = _In0ITCkg;
         "pkg-20.0" = _6JxNRuTl;
         "pkg-21.0" = _2ILZWejK;
@@ -1014,7 +1020,8 @@ let
         "pkg-132.0" = _yzoVkXKR;
         "pkg-133.0" = _wlFRsEmZ;
         "pkg-134.0" = _hzkzuaPN;
-        "default" = _hzkzuaPN;
+        "pkg-134.1" = _hKMUMzRF;
+        "default" = _hKMUMzRF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bfmod-cntr-project-schinese";

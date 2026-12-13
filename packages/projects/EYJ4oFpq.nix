@@ -321,6 +321,11 @@ let
             "file" = "aero_reformation-1.3.3.5.jar";
             "hash" = "sha512-vGM3Dxy23SynVz2of5hRPHfkfc2fbD2v3HrUcBEYlNiMX+E6shTIZrQbqZNg9x2yyvsAxMmugZ9Up6WTj3a/rw==";
         };
+        _9vZLMYeB = {
+            "id" = "9vZLMYeB";
+            "file" = "aero_reformation-1.3.3.6.jar";
+            "hash" = "sha512-jnFP0QMUstUMnuChVsS2guekpPI3204k/lxk59dwifjvPDqbShuWruymBKTKyi0HyGhQVBK6W0XRPPIr7tdNQg==";
+        };
     in {
         "raCLHxAX" = _raCLHxAX;
         "BtThebm3" = _BtThebm3;
@@ -386,7 +391,8 @@ let
         "BmqYYhNf" = _BmqYYhNf;
         "GOsjyS9Y" = _GOsjyS9Y;
         "t8yMRfXt" = _t8yMRfXt;
-        "neoforge-1.21.1" = _t8yMRfXt;
+        "9vZLMYeB" = _9vZLMYeB;
+        "neoforge-1.21.1" = _9vZLMYeB;
         "pkg-1.0.0" = _raCLHxAX;
         "pkg-1.0.1" = _BtThebm3;
         "pkg-1.1.0" = _hMvKAIRy;
@@ -451,7 +457,8 @@ let
         "pkg-1.3.3.3" = _BmqYYhNf;
         "pkg-1.3.3.4" = _GOsjyS9Y;
         "pkg-1.3.3.5" = _t8yMRfXt;
-        "default" = _t8yMRfXt;
+        "pkg-1.3.3.6" = _9vZLMYeB;
+        "default" = _9vZLMYeB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aero-reformation";

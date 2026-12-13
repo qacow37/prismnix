@@ -266,6 +266,21 @@ let
             "file" = "sprintindicator-fabric-2.1.1+26.3.jar";
             "hash" = "sha512-wfjvuwFl9/UvKfMegrHR6hwtu1WEfoUVWdEJsAqZut430WqB/s5VAWqFGtNsTvXwsEo/f8iXqUF6EHx0MqpwSQ==";
         };
+        _ZPcVekE5 = {
+            "id" = "ZPcVekE5";
+            "file" = "sprintindicator-forge-2.1.1+26.4.jar";
+            "hash" = "sha512-623TiVouQUvNGYfM8GxFDsfJsQw/1l9oHPIwQ00S7kx70zovKamW8wtLCcXujFXfv5KgDR6ouLQakdSG0ZofXg==";
+        };
+        _dhxcasJR = {
+            "id" = "dhxcasJR";
+            "file" = "sprintindicator-neoforge-2.1.1+26.4.jar";
+            "hash" = "sha512-2ejijk6j2JSssNOcUFMHhWKAb/NHoA+4l5LRzAe1w4ZTh0Rqd5/GgJZTCjDD8rrOda5K9IOJQ+FTVgx9KmAVdw==";
+        };
+        _Q4rD6LNU = {
+            "id" = "Q4rD6LNU";
+            "file" = "sprintindicator-fabric-2.1.1+26.4.jar";
+            "hash" = "sha512-FgVdzYuUJEN/I5AJ1jo5JW8dehj7t4a8y3VDt17vm8AAoyQHMvatQ6nJUre79+s7lcTIOXxP0IMiwrU01H9Oog==";
+        };
     in {
         "xXF0yRwl" = _xXF0yRwl;
         "bNi0Ntgw" = _bNi0Ntgw;
@@ -320,6 +335,9 @@ let
         "7MtlFeHW" = _7MtlFeHW;
         "K3GvUq61" = _K3GvUq61;
         "lD30sFl6" = _lD30sFl6;
+        "ZPcVekE5" = _ZPcVekE5;
+        "dhxcasJR" = _dhxcasJR;
+        "Q4rD6LNU" = _Q4rD6LNU;
         "fabric-1.19" = _mopjrtpL;
         "fabric-1.19.1" = _mopjrtpL;
         "fabric-1.19.2" = _mopjrtpL;
@@ -350,6 +368,7 @@ let
         "fabric-26.2" = _P6uTX0lv;
         "fabric-26.3" = _lD30sFl6;
         "fabric-1.18.2" = _jFGvvgNy;
+        "fabric-26.4" = _Q4rD6LNU;
         "quilt-1.19" = _xXF0yRwl;
         "quilt-1.19.1" = _xXF0yRwl;
         "quilt-1.19.2" = _xXF0yRwl;
@@ -379,16 +398,19 @@ let
         "quilt-26.1.2" = _VynxFaUY;
         "quilt-26.3" = _lD30sFl6;
         "quilt-26.2" = _P6uTX0lv;
+        "quilt-26.4" = _Q4rD6LNU;
         "forge-26.1" = _9qoQ2IAE;
         "forge-26.1.1" = _9qoQ2IAE;
         "forge-26.1.2" = _9qoQ2IAE;
         "forge-26.2" = _TyhfybUq;
         "forge-26.3" = _7MtlFeHW;
+        "forge-26.4" = _ZPcVekE5;
         "neoforge-26.1" = _X8gdM6hv;
         "neoforge-26.1.1" = _X8gdM6hv;
         "neoforge-26.1.2" = _X8gdM6hv;
         "neoforge-26.2" = _9IWfY6xF;
         "neoforge-26.3" = _K3GvUq61;
+        "neoforge-26.4" = _dhxcasJR;
         "pkg-1.0.0+1.19" = _xXF0yRwl;
         "pkg-1.0.1+1.19.3" = _bNi0Ntgw;
         "pkg-1.1.0+1.19.4" = _KcYshyBG;
@@ -439,7 +461,10 @@ let
         "pkg-2.1.1+26.3-forge" = _7MtlFeHW;
         "pkg-2.1.1+26.3-neoforge" = _K3GvUq61;
         "pkg-2.1.1+26.3-fabric" = _lD30sFl6;
-        "default" = _lD30sFl6;
+        "pkg-2.1.1+26.4-forge" = _ZPcVekE5;
+        "pkg-2.1.1+26.4-neoforge" = _dhxcasJR;
+        "pkg-2.1.1+26.4-fabric" = _Q4rD6LNU;
+        "default" = _Q4rD6LNU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sprint-indicator";

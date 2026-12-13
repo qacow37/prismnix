@@ -356,6 +356,26 @@ let
             "file" = "penchant-0.3.13+connector+mc1.21.1.jar";
             "hash" = "sha512-qneVUTotTkB3xPH8SKEusEksJBEkr6sfVBPHmZvT1eHDvQ8mf2sNqiMoUn99rMqFXTcsEOefjnuq5u1qtVg24g==";
         };
+        _5jdvDqxZ = {
+            "id" = "5jdvDqxZ";
+            "file" = "penchant-0.6.3+mc26.4.jar";
+            "hash" = "sha512-L2DL5rnKmlAGS3/Bf0XnJw9AlJ7aScRJXAxq6YiCMLtQk3008xPwcfX4nTyD4B0f+xu9k112ZrqmzY9R8rbQxg==";
+        };
+        _neADxM4h = {
+            "id" = "neADxM4h";
+            "file" = "penchant-0.6.3+mc26.3.jar";
+            "hash" = "sha512-szzrRM4qdA0IbdbUFvH4JmGdskfoJwlvK7Vgk1kHfqdHHAfC+qvgGwXy+iYPhSr5Og0rs20bRw/ZepuPfMgYsw==";
+        };
+        _IDuWEXSZ = {
+            "id" = "IDuWEXSZ";
+            "file" = "penchant-0.6.3+mc26.2.jar";
+            "hash" = "sha512-3lOMZ0xJELYiT90p9KRjuSnsUHnAZiHuXsFp+pEpi82FhxKQHto4UerGw52U9nKr/etnio3RbkSsRY4+qi8+cQ==";
+        };
+        _B4Ifu7cF = {
+            "id" = "B4Ifu7cF";
+            "file" = "penchant-0.6.3+mc26.1.2.jar";
+            "hash" = "sha512-/9xoNl8QhoIsvni9H20qsyDiI6EWR9/pP/Er9tGXZid9fuvMciLCToNS7ZM49t2JXK7UjG0/fpgOK9ySK9d6bg==";
+        };
     in {
         "KBDiyDPO" = _KBDiyDPO;
         "eHzGQRnH" = _eHzGQRnH;
@@ -428,23 +448,28 @@ let
         "2tEDbmAo" = _2tEDbmAo;
         "3IPsgeOa" = _3IPsgeOa;
         "e6caOo2J" = _e6caOo2J;
+        "5jdvDqxZ" = _5jdvDqxZ;
+        "neADxM4h" = _neADxM4h;
+        "IDuWEXSZ" = _IDuWEXSZ;
+        "B4Ifu7cF" = _B4Ifu7cF;
         "fabric-1.21.11" = _EWQrwnb8;
         "fabric-1.21" = _e6caOo2J;
         "fabric-1.21.1" = _e6caOo2J;
-        "fabric-26.1" = _ctYehhWl;
-        "fabric-26.1.1" = _ctYehhWl;
-        "fabric-26.1.2" = _ctYehhWl;
+        "fabric-26.1" = _B4Ifu7cF;
+        "fabric-26.1.1" = _B4Ifu7cF;
+        "fabric-26.1.2" = _B4Ifu7cF;
         "fabric-26.2-rc-2" = _GiIEm19M;
-        "fabric-26.2" = _MsNoVw8A;
+        "fabric-26.2" = _IDuWEXSZ;
         "fabric-26.3-pre-3" = _ND4fXBxd;
         "fabric-26.3-rc-1" = _ND4fXBxd;
-        "fabric-26.3" = _Euul23RR;
+        "fabric-26.3" = _neADxM4h;
         "fabric-26.4-pre-2" = _2tEDbmAo;
+        "fabric-26.4" = _5jdvDqxZ;
         "neoforge-1.21" = _wcsDwzvg;
         "neoforge-1.21.1" = _wcsDwzvg;
-        "neoforge-26.1" = _ctYehhWl;
-        "neoforge-26.1.1" = _ctYehhWl;
-        "neoforge-26.1.2" = _ctYehhWl;
+        "neoforge-26.1" = _B4Ifu7cF;
+        "neoforge-26.1.1" = _B4Ifu7cF;
+        "neoforge-26.1.2" = _B4Ifu7cF;
         "pkg-0.1.0+mc1.21.11" = _KBDiyDPO;
         "pkg-0.1.1+mc1.21.11" = _eHzGQRnH;
         "pkg-0.2.0+mc1.21.11" = _vUfuUZ1o;
@@ -516,7 +541,11 @@ let
         "pkg-0.6.2+mc26.4" = _2tEDbmAo;
         "pkg-0.3.13+mc1.21.1" = _3IPsgeOa;
         "pkg-0.3.13+connector+mc1.21.1" = _e6caOo2J;
-        "default" = _e6caOo2J;
+        "pkg-0.6.3+mc26.4" = _5jdvDqxZ;
+        "pkg-0.6.3+mc26.3" = _neADxM4h;
+        "pkg-0.6.3+mc26.2" = _IDuWEXSZ;
+        "pkg-0.6.3+mc26.1.2" = _B4Ifu7cF;
+        "default" = _B4Ifu7cF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "penchant";

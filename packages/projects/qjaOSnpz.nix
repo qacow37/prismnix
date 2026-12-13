@@ -36,6 +36,11 @@ let
             "file" = "rnd-block-placer-0.4.0.jar";
             "hash" = "sha512-X3wUVtBvTckYWie6cqnomTywnRIbAlROegXTT8WCRykH8XetgKTZDQxQQGP9BDzzpEWLCFg9iTXX+sRYIL/Jeg==";
         };
+        _ltRHBwWG = {
+            "id" = "ltRHBwWG";
+            "file" = "rnd-block-placer-0.4.0+26.4.jar";
+            "hash" = "sha512-+gxl6TE2mQV+f/eoNw7QKeKmseTqub+5/3H10Z3wY8KTyy0kngGfd1tGEGYXeyjfD6v0Kfc9Q0zw7CvSZdMKLQ==";
+        };
     in {
         "qMNLAWA6" = _qMNLAWA6;
         "uHcGWYaQ" = _uHcGWYaQ;
@@ -44,16 +49,19 @@ let
         "C0WB3SYT" = _C0WB3SYT;
         "mL4SJoeT" = _mL4SJoeT;
         "oI2h3ybr" = _oI2h3ybr;
+        "ltRHBwWG" = _ltRHBwWG;
         "fabric-26.2" = _FUrK5dIh;
         "fabric-26.3" = _oI2h3ybr;
         "fabric-1.21.11" = _mL4SJoeT;
+        "fabric-26.4" = _ltRHBwWG;
         "pkg-0.1.0" = _qMNLAWA6;
         "pkg-0.1.1" = _uHcGWYaQ;
         "pkg-0.2.0" = _ZYfCHmd3;
         "pkg-0.3.0+26.3" = _C0WB3SYT;
         "pkg-0.3.0+1.21.11" = _mL4SJoeT;
         "pkg-0.4.0+26.3" = _oI2h3ybr;
-        "default" = _oI2h3ybr;
+        "pkg-0.4.0+26.4" = _ltRHBwWG;
+        "default" = _ltRHBwWG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oc-random-block-placement";

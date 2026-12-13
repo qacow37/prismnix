@@ -101,6 +101,11 @@ let
             "file" = "pvp vanilla 2.5.zip";
             "hash" = "sha512-cAZVYriMLN3RVXYAUMuIc2NSvumMZwfvbahZT2XTY98omvDukKtiG/4s72DvsRITWrhMDRo68U2lDOYIqWparg==";
         };
+        _Qv5bKrKp = {
+            "id" = "Qv5bKrKp";
+            "file" = "pvp vanilla 2.6.zip";
+            "hash" = "sha512-AyyhoKSSwz46s/9EojSjrG0l0Ms+B8sT6UqwCdJm5w8ohaVqZGyvAWkFk9TNFnbxBZLM3bVnFkfdlZDft4lVSg==";
+        };
     in {
         "RUvYwHM4" = _RUvYwHM4;
         "CJoi9yMu" = _CJoi9yMu;
@@ -122,14 +127,16 @@ let
         "tmGnyY7x" = _tmGnyY7x;
         "4YJ5cDPL" = _4YJ5cDPL;
         "vweORWFo" = _vweORWFo;
-        "minecraft-1.21.11" = _vweORWFo;
-        "minecraft-26.1" = _vweORWFo;
-        "minecraft-26.1.1" = _vweORWFo;
-        "minecraft-26.1.2" = _vweORWFo;
-        "minecraft-26.2" = _vweORWFo;
-        "minecraft-26.3" = _vweORWFo;
+        "Qv5bKrKp" = _Qv5bKrKp;
+        "minecraft-1.21.11" = _Qv5bKrKp;
+        "minecraft-26.1" = _Qv5bKrKp;
+        "minecraft-26.1.1" = _Qv5bKrKp;
+        "minecraft-26.1.2" = _Qv5bKrKp;
+        "minecraft-26.2" = _Qv5bKrKp;
+        "minecraft-26.3" = _Qv5bKrKp;
         "minecraft-1.21.9" = _4YJ5cDPL;
         "minecraft-1.21.10" = _4YJ5cDPL;
+        "minecraft-26.4" = _Qv5bKrKp;
         "pkg-1.0.0" = _RUvYwHM4;
         "pkg-1.0.1" = _CJoi9yMu;
         "pkg-1.0.2" = _fxbl3qVn;
@@ -150,7 +157,8 @@ let
         "pkg-2.3" = _tmGnyY7x;
         "pkg-2.4" = _4YJ5cDPL;
         "pkg-2.5" = _vweORWFo;
-        "default" = _vweORWFo;
+        "pkg-2.6" = _Qv5bKrKp;
+        "default" = _Qv5bKrKp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pvp-pack-thiftron";

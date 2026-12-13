@@ -171,6 +171,11 @@ let
             "file" = "letsparkour-26.4.0-2.3.jar";
             "hash" = "sha512-4Md2c21Rp2CXuxypTOv9tjB8VMUD5+tto8T6mO3oUa2P04mVEt+S/GQbcXkoT+w2i3+mG0UzF/tMx3hHIC+bng==";
         };
+        _Xzk0kMyP = {
+            "id" = "Xzk0kMyP";
+            "file" = "letsparkour-26.4.0-2.4.jar";
+            "hash" = "sha512-4XzQR5S4fEifbFwhB91n9Xslgf5cRBgOHBYKYjQFLTIFOCHe8nd6vI+u3YuptlG5H9Ru+zF3KAmB/mKzLluPcw==";
+        };
     in {
         "kZkvR5Lr" = _kZkvR5Lr;
         "tZoEMYq0" = _tZoEMYq0;
@@ -206,6 +211,7 @@ let
         "wHaXj5jP" = _wHaXj5jP;
         "VfXWwffD" = _VfXWwffD;
         "QqxjJR4X" = _QqxjJR4X;
+        "Xzk0kMyP" = _Xzk0kMyP;
         "fabric-1.21" = _1hlqR6Ru;
         "fabric-1.21.1" = _1hlqR6Ru;
         "fabric-1.21.2" = _suaaz7aC;
@@ -223,7 +229,7 @@ let
         "fabric-26.1.2" = _VfXWwffD;
         "fabric-26.2" = _LQ5dR25J;
         "fabric-26.3" = _wHaXj5jP;
-        "fabric-26.4" = _QqxjJR4X;
+        "fabric-26.4" = _Xzk0kMyP;
         "forge-1.21" = _1hlqR6Ru;
         "forge-1.21.1" = _1hlqR6Ru;
         "forge-1.21.3" = _D8mMeNUG;
@@ -240,7 +246,7 @@ let
         "forge-26.1.2" = _VfXWwffD;
         "forge-26.2" = _LQ5dR25J;
         "forge-26.3" = _wHaXj5jP;
-        "forge-26.4" = _QqxjJR4X;
+        "forge-26.4" = _Xzk0kMyP;
         "neoforge-1.21" = _1hlqR6Ru;
         "neoforge-1.21.1" = _1hlqR6Ru;
         "neoforge-1.21.2" = _suaaz7aC;
@@ -258,7 +264,7 @@ let
         "neoforge-26.1.2" = _VfXWwffD;
         "neoforge-26.2" = _LQ5dR25J;
         "neoforge-26.3" = _wHaXj5jP;
-        "neoforge-26.4" = _QqxjJR4X;
+        "neoforge-26.4" = _Xzk0kMyP;
         "quilt-1.21" = _1hlqR6Ru;
         "quilt-1.21.1" = _1hlqR6Ru;
         "quilt-1.21.2" = _suaaz7aC;
@@ -276,7 +282,7 @@ let
         "quilt-26.1.2" = _VfXWwffD;
         "quilt-26.2" = _LQ5dR25J;
         "quilt-26.3" = _wHaXj5jP;
-        "quilt-26.4" = _QqxjJR4X;
+        "quilt-26.4" = _Xzk0kMyP;
         "pkg-1.21.0-1.0-fabric+forge+neo" = _kZkvR5Lr;
         "pkg-1.21.0-1.1-fabric+forge+neo" = _tZoEMYq0;
         "pkg-1.21.0-1.2-fabric+forge+neo" = _yHoQbF0R;
@@ -311,7 +317,8 @@ let
         "pkg-26.3.0-2.3-fabric+forge+neo" = _wHaXj5jP;
         "pkg-26.1.2-2.3-fabric+forge+neo" = _VfXWwffD;
         "pkg-26.4.0-2.3-fabric+forge+neo" = _QqxjJR4X;
-        "default" = _QqxjJR4X;
+        "pkg-26.4.0-2.4-fabric+forge+neo" = _Xzk0kMyP;
+        "default" = _Xzk0kMyP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lets-parkour";

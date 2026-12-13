@@ -111,6 +111,11 @@ let
             "file" = "autototem-26.3-2.1.0.jar";
             "hash" = "sha512-ECX8JzIx5er913Rr0gfw0pnjrQEmkZY7N+ROBJJ7aecZz+jjZ5IngrhUMf7oFmLc/Y1mIrZfEEfiRN7pPaXtLw==";
         };
+        _aAG1JKF1 = {
+            "id" = "aAG1JKF1";
+            "file" = "autototem-26.4-2.1.0.jar";
+            "hash" = "sha512-X7ZqO64XKfdGgY3GRjKutshna2986wV+RMLAZ4BsvOiin2BGZ1qmkJNzlENc34GZqnwcCt72SLlcrbbfKC876w==";
+        };
     in {
         "IcZin0eM" = _IcZin0eM;
         "cg9dq1S5" = _cg9dq1S5;
@@ -134,6 +139,7 @@ let
         "bB2KrUcs" = _bB2KrUcs;
         "WQzLlWJL" = _WQzLlWJL;
         "GLPNohU6" = _GLPNohU6;
+        "aAG1JKF1" = _aAG1JKF1;
         "fabric-1.21.1" = _Bu32rsuW;
         "fabric-1.21.2" = _Bu32rsuW;
         "fabric-1.21.3" = _Bu32rsuW;
@@ -150,11 +156,12 @@ let
         "fabric-26.1.1" = _bB2KrUcs;
         "fabric-26.1.2" = _bB2KrUcs;
         "fabric-26.2" = _WQzLlWJL;
+        "fabric-26.4" = _aAG1JKF1;
         "pkg-1.0.0" = _VRY2A7tf;
         "pkg-2.0.0" = _bi1EMlBl;
         "pkg-2.0.1" = _c4NUg9mx;
-        "pkg-2.1.0" = _GLPNohU6;
-        "default" = _GLPNohU6;
+        "pkg-2.1.0" = _aAG1JKF1;
+        "default" = _aAG1JKF1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autototemmod";

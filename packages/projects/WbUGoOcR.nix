@@ -431,6 +431,11 @@ let
             "file" = "youtubers-1.8.5-neoforge-1.21.1.jar";
             "hash" = "sha512-DE/2l8rV/gSdl8n72PgtEeJv1cAXH7NcyGxX7ZXSusGr7f3UGCwxHyphiBK0lEaWqwjJcb5osqjHN1oePf3XTg==";
         };
+        _LcwJrZqw = {
+            "id" = "LcwJrZqw";
+            "file" = "youtubers-1.8.6-neoforge-1.21.1.jar";
+            "hash" = "sha512-KvpUobMC4bLfqfya4v+ZOa8v/SScw9fds1EfqG9g2m8It/0tj1sb5t9g6XNtfAm4yJHlh4AXxQkFuYEVnwf7cA==";
+        };
     in {
         "1gvSmSzS" = _1gvSmSzS;
         "M4wVU8kn" = _M4wVU8kn;
@@ -518,12 +523,13 @@ let
         "TYMIw4GW" = _TYMIw4GW;
         "7WQR8wan" = _7WQR8wan;
         "5FFOsyWF" = _5FFOsyWF;
+        "LcwJrZqw" = _LcwJrZqw;
         "neoforge-1.21.4" = _wWkCxZQw;
         "neoforge-1.21.5" = _wWkCxZQw;
         "neoforge-1.21.6" = _wWkCxZQw;
         "neoforge-1.21.7" = _wWkCxZQw;
         "neoforge-1.21.8" = _wWkCxZQw;
-        "neoforge-1.21.1" = _5FFOsyWF;
+        "neoforge-1.21.1" = _LcwJrZqw;
         "neoforge-1.21.2" = _wWkCxZQw;
         "neoforge-1.21.3" = _wWkCxZQw;
         "neoforge-1.21.9" = _wWkCxZQw;
@@ -608,7 +614,8 @@ let
         "pkg-1.8.2" = _TYMIw4GW;
         "pkg-1.8.4" = _7WQR8wan;
         "pkg-1.8.5" = _5FFOsyWF;
-        "default" = _5FFOsyWF;
+        "pkg-1.8.6" = _LcwJrZqw;
+        "default" = _LcwJrZqw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "knarfy,-system-zee,-and-fundy";

@@ -86,6 +86,11 @@ let
             "file" = "bac-tracker-mod-2.2.3.jar";
             "hash" = "sha512-2bKxAYXoCWu2Q5Oy9H9oUeJUFQYbYCzGM7AzLCQbGl4NM0KQMQrMc7mmemWhT8WNix+hmxEQsByWyyTVSjbkwg==";
         };
+        _gUliWmLo = {
+            "id" = "gUliWmLo";
+            "file" = "bac-tracker-mod-2.2.4.jar";
+            "hash" = "sha512-E7BVMmejz24F6VKqAzVliWnhJEhvy3UFmAN9LDj+CRN33t4ElV9OLriYg6c/aoosr8H5iMF91qLdUN7HW4olkA==";
+        };
     in {
         "KktVmzEL" = _KktVmzEL;
         "KDps2SNO" = _KDps2SNO;
@@ -104,6 +109,7 @@ let
         "rtMpUIQQ" = _rtMpUIQQ;
         "EIg0epTr" = _EIg0epTr;
         "lc1KckWM" = _lc1KckWM;
+        "gUliWmLo" = _gUliWmLo;
         "fabric-1.21" = _rL1GVxqu;
         "fabric-1.21.1" = _rL1GVxqu;
         "fabric-1.21.2" = _rL1GVxqu;
@@ -121,6 +127,7 @@ let
         "fabric-26.1.2" = _lc1KckWM;
         "fabric-26.2" = _lc1KckWM;
         "fabric-26.3" = _lc1KckWM;
+        "fabric-26.4" = _gUliWmLo;
         "pkg-2.0.2" = _KktVmzEL;
         "pkg-2.0.3" = _KDps2SNO;
         "pkg-2.1.0" = _cPJ2vmIE;
@@ -138,7 +145,8 @@ let
         "pkg-2.2.2-backport.1.21.11" = _rtMpUIQQ;
         "pkg-2.2.2" = _EIg0epTr;
         "pkg-2.2.3" = _lc1KckWM;
-        "default" = _lc1KckWM;
+        "pkg-2.2.4" = _gUliWmLo;
+        "default" = _gUliWmLo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bacap-tracker";

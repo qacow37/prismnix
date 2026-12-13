@@ -426,6 +426,21 @@ let
             "file" = "armorstands-fabric-3.0.6+26.3.jar";
             "hash" = "sha512-MYUlpo+SjntYQ9flEazhMFkQoLLv/efmF1u9ePMjx1RzcZh7tDA4B6tkrAg3JAItiSzW5mpSjoyWUJNq5EWQaw==";
         };
+        _8yO59Na1 = {
+            "id" = "8yO59Na1";
+            "file" = "armorstands-forge-3.0.6+26.4.jar";
+            "hash" = "sha512-qCjubpFnboivEls/EfW/HtUpJ/lhFQ+/2UM+mW12BAJE6Zkvivvh6DD3gsNC/SBTqYSd4EHp7ZZLSQN+GGY7+g==";
+        };
+        _Pb2Q7SCg = {
+            "id" = "Pb2Q7SCg";
+            "file" = "armorstands-neoforge-3.0.6+26.4.jar";
+            "hash" = "sha512-fn5Hyobo2AbC/vO0m3MvFeMLlJDUlsrDPoXCEi8OQIEoknt0pEsVuViW+HlUueKQRjSj+o98T2bRqQRhCuUGvw==";
+        };
+        _KU2UVBbB = {
+            "id" = "KU2UVBbB";
+            "file" = "armorstands-fabric-3.0.6+26.4.jar";
+            "hash" = "sha512-YMI0IqrisTrysKfcAZEWra92z2Ik9CyXkYlmCJSEtMW5LEVNXwXf9oClhHsVnlQ1vf5gBoOgkW1up4EC6rJwGw==";
+        };
     in {
         "SnHGYgdy" = _SnHGYgdy;
         "sjLBNYku" = _sjLBNYku;
@@ -512,6 +527,9 @@ let
         "s4jWlx8e" = _s4jWlx8e;
         "ltnfDNrG" = _ltnfDNrG;
         "nxMCUetq" = _nxMCUetq;
+        "8yO59Na1" = _8yO59Na1;
+        "Pb2Q7SCg" = _Pb2Q7SCg;
+        "KU2UVBbB" = _KU2UVBbB;
         "fabric-1.19" = _Ep3Jsoy3;
         "fabric-1.19.1" = _Ep3Jsoy3;
         "fabric-1.19.2" = _Ep3Jsoy3;
@@ -541,6 +559,7 @@ let
         "fabric-26.1.2" = _Yj3yRJEj;
         "fabric-26.2" = _aME6Nl2y;
         "fabric-26.3" = _nxMCUetq;
+        "fabric-26.4" = _KU2UVBbB;
         "quilt-1.19" = _Ep3Jsoy3;
         "quilt-1.19.1" = _Ep3Jsoy3;
         "quilt-1.19.2" = _Ep3Jsoy3;
@@ -570,16 +589,19 @@ let
         "quilt-26.1.2" = _Yj3yRJEj;
         "quilt-26.2" = _aME6Nl2y;
         "quilt-26.3" = _nxMCUetq;
+        "quilt-26.4" = _KU2UVBbB;
         "forge-26.1" = _a0DcLmln;
         "forge-26.1.1" = _a0DcLmln;
         "forge-26.1.2" = _a0DcLmln;
         "forge-26.2" = _pgtcAa36;
         "forge-26.3" = _s4jWlx8e;
+        "forge-26.4" = _8yO59Na1;
         "neoforge-26.1" = _eg8dVKKk;
         "neoforge-26.1.1" = _eg8dVKKk;
         "neoforge-26.1.2" = _eg8dVKKk;
         "neoforge-26.2" = _4nVQh36h;
         "neoforge-26.3" = _ltnfDNrG;
+        "neoforge-26.4" = _Pb2Q7SCg;
         "pkg-1.0.0-beta.1+1.19" = _SnHGYgdy;
         "pkg-1.0.0-beta.2+1.19" = _sjLBNYku;
         "pkg-1.0.0-beta.3+1.19" = _ByF5CNNN;
@@ -665,7 +687,10 @@ let
         "pkg-3.0.6+26.3-forge" = _s4jWlx8e;
         "pkg-3.0.6+26.3-neoforge" = _ltnfDNrG;
         "pkg-3.0.6+26.3-fabric" = _nxMCUetq;
-        "default" = _nxMCUetq;
+        "pkg-3.0.6+26.4-forge" = _8yO59Na1;
+        "pkg-3.0.6+26.4-neoforge" = _Pb2Q7SCg;
+        "pkg-3.0.6+26.4-fabric" = _KU2UVBbB;
+        "default" = _KU2UVBbB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-stands";

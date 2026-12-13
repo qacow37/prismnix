@@ -101,6 +101,16 @@ let
             "file" = "border-expands-per-achievement-26.3.jar";
             "hash" = "sha512-g1R1pQ6ljybDz/FjHPr2d2dRZjJ9Nx0w/7/DyaTYz+9qGbMbr0Aunt++RT9esyspKAtzEnyo0IOdhRJJBUGyWA==";
         };
+        _JHlaJ7Qs = {
+            "id" = "JHlaJ7Qs";
+            "file" = "Border Expands Per Achievement 26.3-26.4.zip";
+            "hash" = "sha512-ff1PeHXvMk/Q5xCjwmMmpHZ9xjf/Ifyuq5kUOJ/+8r/7bt2jDKtN/uYsntS6teZbNGxyllVQL2++IBpLStoatw==";
+        };
+        _Xndz2LLB = {
+            "id" = "Xndz2LLB";
+            "file" = "border-expands-per-achievement-26.4.jar";
+            "hash" = "sha512-KmyrhTlHbmgeYGy9Hf7/29daFMpr1PYYsr/YxsMkYhNQXmN4C0GcTcokINnLCyc0fpHfWJHAd4UME+ZmkPjn7A==";
+        };
     in {
         "UNJrCoy0" = _UNJrCoy0;
         "u7qAHyFV" = _u7qAHyFV;
@@ -122,6 +132,8 @@ let
         "lGewTD9W" = _lGewTD9W;
         "xKCrZYeW" = _xKCrZYeW;
         "KVGBX5WV" = _KVGBX5WV;
+        "JHlaJ7Qs" = _JHlaJ7Qs;
+        "Xndz2LLB" = _Xndz2LLB;
         "datapack-1.20.5" = _UNJrCoy0;
         "datapack-1.20.6" = _UNJrCoy0;
         "datapack-1.21" = _Cyy0xmkt;
@@ -140,7 +152,8 @@ let
         "datapack-26.1.1" = _g7CYZuHM;
         "datapack-26.1.2" = _g7CYZuHM;
         "datapack-26.2" = _g7CYZuHM;
-        "datapack-26.3" = _xKCrZYeW;
+        "datapack-26.3" = _JHlaJ7Qs;
+        "datapack-26.4" = _JHlaJ7Qs;
         "fabric-1.20.5" = _u7qAHyFV;
         "fabric-1.20.6" = _u7qAHyFV;
         "fabric-1.21" = _WylExTFd;
@@ -159,7 +172,8 @@ let
         "fabric-26.1.1" = _lGewTD9W;
         "fabric-26.1.2" = _lGewTD9W;
         "fabric-26.2" = _lGewTD9W;
-        "fabric-26.3" = _KVGBX5WV;
+        "fabric-26.3" = _Xndz2LLB;
+        "fabric-26.4" = _Xndz2LLB;
         "forge-1.20.5" = _u7qAHyFV;
         "forge-1.20.6" = _u7qAHyFV;
         "forge-1.21" = _WylExTFd;
@@ -178,7 +192,8 @@ let
         "forge-26.1.1" = _lGewTD9W;
         "forge-26.1.2" = _lGewTD9W;
         "forge-26.2" = _lGewTD9W;
-        "forge-26.3" = _KVGBX5WV;
+        "forge-26.3" = _Xndz2LLB;
+        "forge-26.4" = _Xndz2LLB;
         "neoforge-1.20.5" = _u7qAHyFV;
         "neoforge-1.20.6" = _u7qAHyFV;
         "neoforge-1.21" = _WylExTFd;
@@ -197,7 +212,8 @@ let
         "neoforge-26.1.1" = _lGewTD9W;
         "neoforge-26.1.2" = _lGewTD9W;
         "neoforge-26.2" = _lGewTD9W;
-        "neoforge-26.3" = _KVGBX5WV;
+        "neoforge-26.3" = _Xndz2LLB;
+        "neoforge-26.4" = _Xndz2LLB;
         "quilt-1.20.5" = _u7qAHyFV;
         "quilt-1.20.6" = _u7qAHyFV;
         "quilt-1.21" = _WylExTFd;
@@ -216,7 +232,8 @@ let
         "quilt-26.1.1" = _lGewTD9W;
         "quilt-26.1.2" = _lGewTD9W;
         "quilt-26.2" = _lGewTD9W;
-        "quilt-26.3" = _KVGBX5WV;
+        "quilt-26.3" = _Xndz2LLB;
+        "quilt-26.4" = _Xndz2LLB;
         "pkg-1.20.5-1.20.6" = _UNJrCoy0;
         "pkg-1.20.5-1.20.6+mod" = _u7qAHyFV;
         "pkg-1.21-1.21.1" = _Cyy0xmkt;
@@ -237,7 +254,9 @@ let
         "pkg-1.21.9-26.2+mod" = _lGewTD9W;
         "pkg-26.3" = _xKCrZYeW;
         "pkg-26.3+mod" = _KVGBX5WV;
-        "default" = _KVGBX5WV;
+        "pkg-26.4" = _JHlaJ7Qs;
+        "pkg-26.4+mod" = _Xndz2LLB;
+        "default" = _Xndz2LLB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "border-expands-per-achievement";

@@ -206,6 +206,11 @@ let
             "file" = "survival_plus_plus-0.0.1+build.52-mc26.1.2.jar";
             "hash" = "sha512-cu0zPaCaR83Cdi9NHOcKOFztMMc/CMAhddhRJysVo8lTgF/owX6eQFLMZjc3sjEWyWNoYlY58hkjw0bYRl4THA==";
         };
+        _6SACOVrT = {
+            "id" = "6SACOVrT";
+            "file" = "survival_plus_plus-neoforge-26.4-0.0.1+build.53.jar";
+            "hash" = "sha512-UiQSA4EgWpV3K+e8neGV8nshKk7fp3OAftLL1/KyFjOyaWrWq9CGKi8zbXFYYineG0mnEyVsLPTqqpJYc2AtLw==";
+        };
     in {
         "eGG99m2t" = _eGG99m2t;
         "38NtJCKn" = _38NtJCKn;
@@ -248,6 +253,7 @@ let
         "36DJkZxT" = _36DJkZxT;
         "V0dNINg1" = _V0dNINg1;
         "sdSjlfBr" = _sdSjlfBr;
+        "6SACOVrT" = _6SACOVrT;
         "neoforge-1.21.1" = _wnFdDb0P;
         "neoforge-1.21.8" = _tD1DS0CY;
         "neoforge-1.21.10" = _V0dNINg1;
@@ -255,6 +261,7 @@ let
         "neoforge-26.2" = _BZlJUh8o;
         "neoforge-26.3" = _SrYacQKd;
         "neoforge-1.21.11" = _36DJkZxT;
+        "neoforge-26.4" = _6SACOVrT;
         "pkg-0.0.1+build.2" = _eGG99m2t;
         "pkg-0.0.1+build.3" = _38NtJCKn;
         "pkg-0.0.1+build.5" = _Rctz9yzv;
@@ -296,7 +303,8 @@ let
         "pkg-0.0.1+build.50" = _36DJkZxT;
         "pkg-0.0.1+build.51" = _V0dNINg1;
         "pkg-0.0.1+build.52" = _sdSjlfBr;
-        "default" = _sdSjlfBr;
+        "pkg-0.0.1+build.53" = _6SACOVrT;
+        "default" = _6SACOVrT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "survival-plus-plus";

@@ -141,6 +141,16 @@ let
             "file" = "deepnull-reforged-4.3.0-fabric-26.1.jar";
             "hash" = "sha512-aU00wJQKxU5hLy19C5B5wTyQkK2AfhAXaHTguo7dE/TIYtuq/a8jPheRjV8zyI2eaeO3VXeXazJlg/zy8/Tv0A==";
         };
+        _TLldlcvJ = {
+            "id" = "TLldlcvJ";
+            "file" = "deepnull-reforged-4.3.1-neoforge-26.1.jar";
+            "hash" = "sha512-NzylJI9L2118Xl9oJwc5Z3j32m5BP02cROVLDxwCtO1VlYOgVGhKPW0+8qB2knJeXMD/ZmRQsg8TpJ9Af/m3mw==";
+        };
+        _lSFDHFr3 = {
+            "id" = "lSFDHFr3";
+            "file" = "deepnull-reforged-4.3.1-fabric-26.1.jar";
+            "hash" = "sha512-Zud3qWwuEC7MZGiOOXs//LDNadX5V7LxzTf587FBZqmoYIpud5jKNrLHoMFpNFTtTEppD/MkUevLVJd8gdSl2w==";
+        };
     in {
         "Sgbqs7JH" = _Sgbqs7JH;
         "HYneoLc5" = _HYneoLc5;
@@ -170,6 +180,8 @@ let
         "2NfByTCm" = _2NfByTCm;
         "uvjWj8Hp" = _uvjWj8Hp;
         "FXWXsnez" = _FXWXsnez;
+        "TLldlcvJ" = _TLldlcvJ;
+        "lSFDHFr3" = _lSFDHFr3;
         "neoforge-1.21.1" = _2NfByTCm;
         "neoforge-1.21.2" = _ULk9wWnM;
         "neoforge-1.21.3" = _ULk9wWnM;
@@ -181,9 +193,9 @@ let
         "neoforge-1.21.9" = _ULk9wWnM;
         "neoforge-1.21.10" = _ULk9wWnM;
         "neoforge-1.21.11" = _ULk9wWnM;
-        "neoforge-26.1" = _uvjWj8Hp;
-        "neoforge-26.1.1" = _uvjWj8Hp;
-        "neoforge-26.1.2" = _uvjWj8Hp;
+        "neoforge-26.1" = _TLldlcvJ;
+        "neoforge-26.1.1" = _TLldlcvJ;
+        "neoforge-26.1.2" = _TLldlcvJ;
         "fabric-1.21.1" = _PaO4TrQV;
         "fabric-1.21.2" = _PaO4TrQV;
         "fabric-1.21.3" = _PaO4TrQV;
@@ -195,9 +207,9 @@ let
         "fabric-1.21.9" = _PaO4TrQV;
         "fabric-1.21.10" = _PaO4TrQV;
         "fabric-1.21.11" = _PaO4TrQV;
-        "fabric-26.1" = _FXWXsnez;
-        "fabric-26.1.1" = _FXWXsnez;
-        "fabric-26.1.2" = _FXWXsnez;
+        "fabric-26.1" = _lSFDHFr3;
+        "fabric-26.1.1" = _lSFDHFr3;
+        "fabric-26.1.2" = _lSFDHFr3;
         "pkg-1.0.0" = _Sgbqs7JH;
         "pkg-1.2.0" = _HYneoLc5;
         "pkg-2.0.0" = _ZFDfHJtW;
@@ -224,7 +236,8 @@ let
         "pkg-4.2.1-beta" = _TONzZghu;
         "pkg-4.2.1" = _2NfByTCm;
         "pkg-4.3.0" = _FXWXsnez;
-        "default" = _FXWXsnez;
+        "pkg-4.3.1" = _lSFDHFr3;
+        "default" = _lSFDHFr3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deepnull-reforged";

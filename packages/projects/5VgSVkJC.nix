@@ -56,6 +56,11 @@ let
             "file" = "ButterBee_resources-1.1.3-26.3.zip";
             "hash" = "sha512-HUsI6X/mBjMzcJbyGGS7FlWstQjtIrhHbw9TPRcTkCi7M81dMaXZ6DgpYvgRzOOx90zXQeP4QrglIMfapVSj2Q==";
         };
+        _WGSs5UrX = {
+            "id" = "WGSs5UrX";
+            "file" = "butterbee_1.1.4-resourcepack-26.4.zip";
+            "hash" = "sha512-K2Qz3m8cIzAH6XEQ3rvhx/DEX7cdbsNE/Fn0rPm0HtbOwwLcf7HS/7j48ngg1iQ25/NMaYAFCnpAIlyDpYliDw==";
+        };
     in {
         "DYZPGuW7" = _DYZPGuW7;
         "anwYRovv" = _anwYRovv;
@@ -68,6 +73,7 @@ let
         "BbOpDXpl" = _BbOpDXpl;
         "BooUPY9y" = _BooUPY9y;
         "YLdv4h22" = _YLdv4h22;
+        "WGSs5UrX" = _WGSs5UrX;
         "minecraft-1.21.5" = _NU3BwDuB;
         "minecraft-1.21.6" = _NU3BwDuB;
         "minecraft-1.21.7" = _NU3BwDuB;
@@ -80,6 +86,7 @@ let
         "minecraft-26.1.2" = _QRDMTx5Y;
         "minecraft-26.2" = _QRDMTx5Y;
         "minecraft-26.3" = _YLdv4h22;
+        "minecraft-26.4" = _WGSs5UrX;
         "pkg-1.0" = _DYZPGuW7;
         "pkg-1.0.1" = _anwYRovv;
         "pkg-1.0.2" = _bT5Oi4sa;
@@ -91,7 +98,8 @@ let
         "pkg-1.1.1-resourcepack-26.3" = _BbOpDXpl;
         "pkg-1.1.2-resourcepack-26.3" = _BooUPY9y;
         "pkg-1.1.3-resourcepack-26.3" = _YLdv4h22;
-        "default" = _YLdv4h22;
+        "pkg-1.1.4-resourcepack-26.4" = _WGSs5UrX;
+        "default" = _WGSs5UrX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "butterbee-rp";

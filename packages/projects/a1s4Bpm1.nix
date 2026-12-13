@@ -141,6 +141,21 @@ let
             "file" = "ElementalSwords-fabric-26.3-2.10.1.jar";
             "hash" = "sha512-NwF9ObJSdx1vhtCDBLrpRfXs9XZrRYdwAT+Oz7nsHMIhzVIC9esNhmpjKZLiw/YiRsDQPBkSUJc5fljJq8A3nw==";
         };
+        _goKMdAK9 = {
+            "id" = "goKMdAK9";
+            "file" = "ElementalSwords-neoforge-1.21.1-2.10.2.jar";
+            "hash" = "sha512-l+VVlO+Mur7g5PFl0ho5C859ri1Yab9MJdD2iYtIce80IrIGXbwdWxfRf7ApWIiOVoS5IWcdIix9IU5KBPFoZQ==";
+        };
+        _YBFk6aS6 = {
+            "id" = "YBFk6aS6";
+            "file" = "ElementalSwords-forge-1.21.1-2.10.2.jar";
+            "hash" = "sha512-OAnSJr7hBeXpsFVF+KKMPK/TluVrXWYU55Sn8pL2cU2T4win4H5bGWUxckdNdQAq9pHljC3EhNPH2oHpY8jMFQ==";
+        };
+        _6PpPOCg7 = {
+            "id" = "6PpPOCg7";
+            "file" = "ElementalSwords-fabric-1.21.1-2.10.2.jar";
+            "hash" = "sha512-FbmhURgvEbrULgqWGnJv2Cj7CqM4MF6ldwKwkDYR3Fu18NtGjj2n57n/4losRLkT8SX1G6UGJPGORS/asnKKuw==";
+        };
     in {
         "p1gkxPUF" = _p1gkxPUF;
         "3f90nckY" = _3f90nckY;
@@ -170,11 +185,14 @@ let
         "l60hyjXm" = _l60hyjXm;
         "vWVEwGNK" = _vWVEwGNK;
         "bIpHvPE8" = _bIpHvPE8;
+        "goKMdAK9" = _goKMdAK9;
+        "YBFk6aS6" = _YBFk6aS6;
+        "6PpPOCg7" = _6PpPOCg7;
         "forge-1.20.1" = _p1gkxPUF;
         "forge-1.20.2" = _Z687dh46;
         "forge-1.20.4" = _HMJr8qzs;
         "forge-1.21" = _UU9JCaoP;
-        "forge-1.21.1" = _IuHhkF2O;
+        "forge-1.21.1" = _YBFk6aS6;
         "forge-1.21.8" = _nJdJefPj;
         "forge-1.21.9" = _TNhVozo2;
         "forge-1.21.10" = _aOOZQgPb;
@@ -185,7 +203,7 @@ let
         "fabric-1.20.2" = _B1R8VNAH;
         "fabric-1.20.4" = _ExnGAcnX;
         "fabric-1.21" = _1MaaVoR5;
-        "fabric-1.21.1" = _kBIUfBVV;
+        "fabric-1.21.1" = _6PpPOCg7;
         "fabric-1.21.8" = _rgFHhpzI;
         "fabric-1.21.10" = _AQc8nuVs;
         "fabric-1.21.11" = _q2r5odQN;
@@ -194,6 +212,7 @@ let
         "neoforge-1.21.11" = _DfmaoUQ7;
         "neoforge-26.1.2" = _ePjZlATC;
         "neoforge-26.3" = _l60hyjXm;
+        "neoforge-1.21.1" = _goKMdAK9;
         "pkg-2.7.3" = _p1gkxPUF;
         "pkg-1.7.5" = _3f90nckY;
         "pkg-2.7.4" = _sgnLqvdt;
@@ -217,7 +236,8 @@ let
         "pkg-2.9.0" = _r0XMkIBs;
         "pkg-2.10.0" = _A4rADEd2;
         "pkg-2.10.1" = _bIpHvPE8;
-        "default" = _bIpHvPE8;
+        "pkg-2.10.2" = _6PpPOCg7;
+        "default" = _6PpPOCg7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "four-elemental-swords";

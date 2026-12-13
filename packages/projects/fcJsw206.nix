@@ -191,6 +191,16 @@ let
             "file" = "stks-tool-trims-1.4.0+26.3.jar";
             "hash" = "sha512-PY8IaSRHMjGJfUvXRcLDMFk55KE+NU4MQVPByioHc6quy4BsAE55TaU40Vm8eOhpDn/Q8ykDLrZ0c3nvIuErPg==";
         };
+        _Q0h7eLgf = {
+            "id" = "Q0h7eLgf";
+            "file" = "STK-ToolTrim-data.zip";
+            "hash" = "sha512-BfG9TihHCZ+xLGkWzNAumphCQLArkVvZTYsaphrCQzuCHRayIpwjylYelGCppfdLjXFtxCmf4hvOAcckWOoWUA==";
+        };
+        _MDqEWBHn = {
+            "id" = "MDqEWBHn";
+            "file" = "stks-tool-trims-1.4.1+26.3.jar";
+            "hash" = "sha512-0vMAQsBYD9BlsyF4Y+o4CwNZ0RBnMa8dlm3XCIRfIIcrToFqZKDndbwt7V9mhYNjJHgQXnmKe/nfr0yyxoz1jQ==";
+        };
     in {
         "AkiC6PSu" = _AkiC6PSu;
         "8aeECTLi" = _8aeECTLi;
@@ -230,6 +240,8 @@ let
         "6HR2aIT2" = _6HR2aIT2;
         "mu7hB86R" = _mu7hB86R;
         "fmNn2VM7" = _fmNn2VM7;
+        "Q0h7eLgf" = _Q0h7eLgf;
+        "MDqEWBHn" = _MDqEWBHn;
         "datapack-1.21.4" = _4FAqf4BK;
         "datapack-1.21" = _RvVWbbnJ;
         "datapack-1.21.1" = _RvVWbbnJ;
@@ -246,7 +258,8 @@ let
         "datapack-26.1.1" = _Wf4dyZ7q;
         "datapack-26.1.2" = _Wf4dyZ7q;
         "datapack-26.2" = _Wf4dyZ7q;
-        "datapack-26.3" = _eLeFxCLq;
+        "datapack-26.3" = _Q0h7eLgf;
+        "datapack-26.4" = _Q0h7eLgf;
         "fabric-1.21.9" = _6HR2aIT2;
         "fabric-1.21.10" = _6HR2aIT2;
         "fabric-1.21.11" = _mu7hB86R;
@@ -263,7 +276,8 @@ let
         "fabric-1.21.6" = _MmHMdenq;
         "fabric-1.21.7" = _MmHMdenq;
         "fabric-1.21.8" = _MmHMdenq;
-        "fabric-26.3" = _fmNn2VM7;
+        "fabric-26.3" = _MDqEWBHn;
+        "fabric-26.4" = _MDqEWBHn;
         "forge-1.21.9" = _6HR2aIT2;
         "forge-1.21.10" = _6HR2aIT2;
         "forge-1.21.11" = _mu7hB86R;
@@ -278,7 +292,8 @@ let
         "forge-1.21.2" = _9ts8L91n;
         "forge-1.21.3" = _9ts8L91n;
         "forge-1.21.4" = _UKu38ka8;
-        "forge-26.3" = _fmNn2VM7;
+        "forge-26.3" = _MDqEWBHn;
+        "forge-26.4" = _MDqEWBHn;
         "neoforge-1.21.9" = _6HR2aIT2;
         "neoforge-1.21.10" = _6HR2aIT2;
         "neoforge-1.21.11" = _mu7hB86R;
@@ -293,7 +308,8 @@ let
         "neoforge-1.21.2" = _9ts8L91n;
         "neoforge-1.21.3" = _9ts8L91n;
         "neoforge-1.21.4" = _UKu38ka8;
-        "neoforge-26.3" = _fmNn2VM7;
+        "neoforge-26.3" = _MDqEWBHn;
+        "neoforge-26.4" = _MDqEWBHn;
         "quilt-1.21.9" = _6HR2aIT2;
         "quilt-1.21.10" = _6HR2aIT2;
         "quilt-1.21.11" = _mu7hB86R;
@@ -310,7 +326,8 @@ let
         "quilt-1.21.6" = _MmHMdenq;
         "quilt-1.21.7" = _MmHMdenq;
         "quilt-1.21.8" = _MmHMdenq;
-        "quilt-26.3" = _fmNn2VM7;
+        "quilt-26.3" = _MDqEWBHn;
+        "quilt-26.4" = _MDqEWBHn;
         "pkg-1.0.0+1.21.4" = _AkiC6PSu;
         "pkg-1.0.1+1.21.1" = _8aeECTLi;
         "pkg-1.0.1+1.21.3" = _yWb3dP1x;
@@ -348,7 +365,9 @@ let
         "pkg-1.4.0+1.21.10+mod" = _6HR2aIT2;
         "pkg-1.4.0+26.2+mod" = _mu7hB86R;
         "pkg-1.4.0+26.3+mod" = _fmNn2VM7;
-        "default" = _fmNn2VM7;
+        "pkg-1.4.1+26.3" = _Q0h7eLgf;
+        "pkg-1.4.1+26.3+mod" = _MDqEWBHn;
+        "default" = _MDqEWBHn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stks-tool-trims";

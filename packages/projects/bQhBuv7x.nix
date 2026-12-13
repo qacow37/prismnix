@@ -361,6 +361,16 @@ let
             "file" = "rinku_neoforge_3.0.5_MC_26.3.jar";
             "hash" = "sha512-HIcKS6k0QiaypbAINDLCfwDifnkG21TTLRWlo+Kxe6Bx8BdKpDW+Sm4KaBryMxujKlyDXCxWTBDMIooxgtUJEQ==";
         };
+        _91DYRhHi = {
+            "id" = "91DYRhHi";
+            "file" = "rinku_fabric_3.0.6_MC_26.4.jar";
+            "hash" = "sha512-p7DXXKbLT4IoD2xf/JSXv3JQ50orlyTPojG2nYpXCPx27RflFGLQSFFjwOzmBSEwb6xvgxOH1Cg9spoqcpCuKA==";
+        };
+        _xU4BxeOx = {
+            "id" = "xU4BxeOx";
+            "file" = "rinku_neoforge_3.0.6_MC_26.4.jar";
+            "hash" = "sha512-gK3csGj55O2+ZBLjINiG9+YiztcyP6r6MopjyTXoMG+y0Mlegw8UzVX9Y6fhdTmehTMiws5YCoAnqS9aaKqmiw==";
+        };
     in {
         "i8T27WXH" = _i8T27WXH;
         "mIk0UdLL" = _mIk0UdLL;
@@ -434,6 +444,8 @@ let
         "bNPWS5Pc" = _bNPWS5Pc;
         "ndYZwoFD" = _ndYZwoFD;
         "GPKBAT2b" = _GPKBAT2b;
+        "91DYRhHi" = _91DYRhHi;
+        "xU4BxeOx" = _xU4BxeOx;
         "fabric-1.21.5" = _i8T27WXH;
         "fabric-1.21.10" = _2Tz9wLqk;
         "fabric-1.21.6" = _CGtNxcFd;
@@ -446,6 +458,7 @@ let
         "fabric-26.1.2" = _I7CTzo4b;
         "fabric-26.2" = _LtluKaTp;
         "fabric-26.3" = _ndYZwoFD;
+        "fabric-26.4" = _91DYRhHi;
         "neoforge-1.21.5" = _mIk0UdLL;
         "neoforge-1.21.10" = _RFvNMyBy;
         "neoforge-1.21.6" = _lCAtmMgD;
@@ -456,6 +469,7 @@ let
         "neoforge-26.1.2" = _CQOnPftv;
         "neoforge-26.2" = _uQ2Zmf4D;
         "neoforge-26.3" = _GPKBAT2b;
+        "neoforge-26.4" = _xU4BxeOx;
         "forge-1.20.1" = _6zKv8w5J;
         "forge-1.19.2" = _13QXBHkc;
         "pkg-2.1.6-1.21.5-fabric" = _i8T27WXH;
@@ -530,7 +544,9 @@ let
         "pkg-3.0.4-26.3-neoforge" = _bNPWS5Pc;
         "pkg-3.0.5-26.3-fabric" = _ndYZwoFD;
         "pkg-3.0.5-26.3-neoforge" = _GPKBAT2b;
-        "default" = _GPKBAT2b;
+        "pkg-3.0.6-26.4-fabric" = _91DYRhHi;
+        "pkg-3.0.6-26.4-neoforge" = _xU4BxeOx;
+        "default" = _xU4BxeOx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rinku";

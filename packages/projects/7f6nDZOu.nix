@@ -16,15 +16,22 @@ let
             "file" = "betterarrow-neoforge-1.21.1-1.1.1.jar";
             "hash" = "sha512-sVpWxnNh5iAV6s9qynO7n+p9SwAmfkaffL6l+TjLkwq+rChX1R210cgz+vMXJqle3DUQlbKPlkeZAnXcGo9YQA==";
         };
+        _eTwetKtP = {
+            "id" = "eTwetKtP";
+            "file" = "betterarrow-neoforge-1.21.1-2.0.0.jar";
+            "hash" = "sha512-+Q1nmQScvwp0kNXUObVj+tssJGb6XFZwkuQQg88vKlVUHUZt+636n7YqvmoSb66QK7ubzCEm1O9RpUvu+OlYdQ==";
+        };
     in {
         "LOAbVJcw" = _LOAbVJcw;
         "rZLO6vOR" = _rZLO6vOR;
         "qbvNVJpG" = _qbvNVJpG;
-        "neoforge-1.21.1" = _qbvNVJpG;
+        "eTwetKtP" = _eTwetKtP;
+        "neoforge-1.21.1" = _eTwetKtP;
         "pkg-1.0.0" = _LOAbVJcw;
         "pkg-1.1.0" = _rZLO6vOR;
         "pkg-1.1.1" = _qbvNVJpG;
-        "default" = _qbvNVJpG;
+        "pkg-2.0.0" = _eTwetKtP;
+        "default" = _eTwetKtP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterarrow";

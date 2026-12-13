@@ -36,6 +36,11 @@ let
             "file" = "playerhider-26.3-1.0.0.jar";
             "hash" = "sha512-euHjqLeemchfUtAFdu9ABGUyRBiiIHq14hlto1x2XH0semMIvitzREhveLA3r+6uLZOA2D+zPFygudK9/J7Z3g==";
         };
+        _IrqrNNE2 = {
+            "id" = "IrqrNNE2";
+            "file" = "playerhider-26.4-1.0.0.jar";
+            "hash" = "sha512-Q388AYnhzyaDw7FRevb238d1ZysU9HKbMmu0/m0vjsb/shcvTZoc4qVszcoOPSH8C0tBlS9RHZlhMQCN9EKNrw==";
+        };
     in {
         "XTkT182T" = _XTkT182T;
         "B8lD3ADE" = _B8lD3ADE;
@@ -44,6 +49,7 @@ let
         "xgQJjuXw" = _xgQJjuXw;
         "sV5UKPt5" = _sV5UKPt5;
         "xlmGr7pA" = _xlmGr7pA;
+        "IrqrNNE2" = _IrqrNNE2;
         "fabric-1.21.11" = _B8lD3ADE;
         "fabric-1.21" = _B8lD3ADE;
         "fabric-1.21.1" = _B8lD3ADE;
@@ -69,9 +75,10 @@ let
         "fabric-26.1.2" = _xgQJjuXw;
         "fabric-26.2" = _sV5UKPt5;
         "fabric-26.3" = _xlmGr7pA;
-        "pkg-1.0.0" = _xlmGr7pA;
+        "fabric-26.4" = _IrqrNNE2;
+        "pkg-1.0.0" = _IrqrNNE2;
         "pkg-1.1.0" = _B8lD3ADE;
-        "default" = _xlmGr7pA;
+        "default" = _IrqrNNE2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "player-hider-funnest-edition";
