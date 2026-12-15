@@ -111,6 +111,16 @@ let
             "file" = "chiseledbookshelfvisualizer-fabric-26.3-5.2.0.jar";
             "hash" = "sha512-o1IdLc3kwhHVeIzkkTKuW108pYpbxRbhG+e5Q8RWc9evOJ5HBz6bHXuBvnDGhrVEikjZA8q+1AR4MNPNotRuwQ==";
         };
+        _tOLAOicO = {
+            "id" = "tOLAOicO";
+            "file" = "chiseledbookshelfvisualizer-neoforge-26.4-5.2.0.jar";
+            "hash" = "sha512-8ZZtTbU3Ubi/l7VJ0MbTkIWbKgM0+JNr0iIMQLi8mvfq2Q6NbIlyOlb7ITG+8gF3y3EVkySdbnEinSqLx22EtA==";
+        };
+        _moxa86dn = {
+            "id" = "moxa86dn";
+            "file" = "chiseledbookshelfvisualizer-fabric-26.4-5.2.0.jar";
+            "hash" = "sha512-slNlfOcTAFvqkqwl2Mr8yrSj7LhTEllTQkNHM15MAM5H9iJTuoPM/hKNLx2wKkhobQzeDRaaIX8ykKG68mNZnw==";
+        };
     in {
         "au49cW5i" = _au49cW5i;
         "nPRsPPoM" = _nPRsPPoM;
@@ -134,6 +144,8 @@ let
         "UzMXxbTL" = _UzMXxbTL;
         "lMWXbi0j" = _lMWXbi0j;
         "zBRKCXF5" = _zBRKCXF5;
+        "tOLAOicO" = _tOLAOicO;
+        "moxa86dn" = _moxa86dn;
         "fabric-1.20" = _nPRsPPoM;
         "fabric-1.20.1" = _nPRsPPoM;
         "fabric-1.20.2" = _nPRsPPoM;
@@ -155,6 +167,7 @@ let
         "fabric-26.1.2" = _bm8zQZcG;
         "fabric-26.2" = _DAjcyjWV;
         "fabric-26.3" = _zBRKCXF5;
+        "fabric-26.4" = _moxa86dn;
         "quilt-1.20" = _nPRsPPoM;
         "quilt-1.20.1" = _nPRsPPoM;
         "quilt-1.20.2" = _nPRsPPoM;
@@ -176,11 +189,13 @@ let
         "quilt-26.1.2" = _bm8zQZcG;
         "quilt-26.2" = _DAjcyjWV;
         "quilt-26.3" = _zBRKCXF5;
+        "quilt-26.4" = _moxa86dn;
         "neoforge-26.2" = _eKy9cCOd;
         "neoforge-26.1" = _UzMXxbTL;
         "neoforge-26.1.1" = _UzMXxbTL;
         "neoforge-26.1.2" = _UzMXxbTL;
         "neoforge-26.3" = _lMWXbi0j;
+        "neoforge-26.4" = _tOLAOicO;
         "pkg-1.0" = _au49cW5i;
         "pkg-2.0" = _nPRsPPoM;
         "pkg-3.1" = _ZNyr7EDx;
@@ -195,8 +210,8 @@ let
         "pkg-5.0.0" = _AqF5NWVs;
         "pkg-5.1.0" = _DAjcyjWV;
         "pkg-4.4.0" = _UzMXxbTL;
-        "pkg-5.2.0" = _zBRKCXF5;
-        "default" = _zBRKCXF5;
+        "pkg-5.2.0" = _moxa86dn;
+        "default" = _moxa86dn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chiseled-bookshelf-visualizer";

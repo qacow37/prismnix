@@ -96,6 +96,11 @@ let
             "file" = "leukocyte-0.4.1+26.3.jar";
             "hash" = "sha512-nDtCPwP5FKrIBQi6Mjr+rqU7V0HF9IEAjGQt60OGwH3IeZH/43ogvmvV/XA5+2cXCcPLVBFkmyC/GGPdtNBJUw==";
         };
+        _ldAEHkK8 = {
+            "id" = "ldAEHkK8";
+            "file" = "leukocyte-0.4.2+26.4.jar";
+            "hash" = "sha512-D94XzTQeG0k4z14ihwfs5q9XC+qolUaiAcI7yiA1wFQgiJtukHW/9lI7Yi0ouGHvu7CTUs1/OlOyhN3m5Vni5A==";
+        };
     in {
         "YbyKAcA8" = _YbyKAcA8;
         "6D1m7RvD" = _6D1m7RvD;
@@ -116,6 +121,7 @@ let
         "426DVJLQ" = _426DVJLQ;
         "Sn21oQvF" = _Sn21oQvF;
         "VCTHdh3R" = _VCTHdh3R;
+        "ldAEHkK8" = _ldAEHkK8;
         "fabric-1.18" = _YbyKAcA8;
         "fabric-1.18.2" = _YbyKAcA8;
         "fabric-1.19" = _6D1m7RvD;
@@ -139,6 +145,7 @@ let
         "fabric-26.1.2" = _426DVJLQ;
         "fabric-26.2" = _Sn21oQvF;
         "fabric-26.3" = _VCTHdh3R;
+        "fabric-26.4" = _ldAEHkK8;
         "quilt-1.18" = _YbyKAcA8;
         "quilt-1.18.2" = _YbyKAcA8;
         "quilt-1.19" = _6D1m7RvD;
@@ -161,7 +168,8 @@ let
         "pkg-0.3.15+26.1.2" = _426DVJLQ;
         "pkg-0.4.0+26.2" = _Sn21oQvF;
         "pkg-0.4.1+26.3" = _VCTHdh3R;
-        "default" = _VCTHdh3R;
+        "pkg-0.4.2+26.4" = _ldAEHkK8;
+        "default" = _ldAEHkK8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "leukocyte";

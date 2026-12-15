@@ -311,6 +311,21 @@ let
             "file" = "railcraft-reborn-26.1.2-1.4.13.jar";
             "hash" = "sha512-Ber748RWXVooWJceRA2+C67qWJ9oCpkO8sfMmFalXF0npMVMH+ACEgFZ1gzHnW2LPfE/4x3B+ggqwif+z+6lyw==";
         };
+        _6IunTeGL = {
+            "id" = "6IunTeGL";
+            "file" = "railcraft-reborn-1.21.1-1.2.19.jar";
+            "hash" = "sha512-Wv3vlGP35VHjQWMw1EkDrT/ShjeuziKgr2iDZhryqmK5b1V1451lzkSpA9seYK6IP3yisQjHAsYGtNk2uahm2w==";
+        };
+        _UoEIIxuz = {
+            "id" = "UoEIIxuz";
+            "file" = "railcraft-reborn-26.1.2-1.4.14.jar";
+            "hash" = "sha512-ali7QKbr66SczE2MiXY0gVLbZ73RSWHzd17FsuwPTtU2NvMsTrmgyh3aVjjAGwPFuHn+okMJCzpTdgEYNAA4Kg==";
+        };
+        _fBD3BCiw = {
+            "id" = "fBD3BCiw";
+            "file" = "railcraft-reborn-26.1.2-1.4.15.jar";
+            "hash" = "sha512-qfRyjJjTecMbIjFkD6yaRyGorYLReNHKdOd6ruqwoXbB+Vqiyx8QK4mj9cjHt1ja3wJsmFMtKkSr+pjhD4nCbg==";
+        };
     in {
         "ASbJgSOz" = _ASbJgSOz;
         "7akE0o9F" = _7akE0o9F;
@@ -374,12 +389,15 @@ let
         "svxHXDbM" = _svxHXDbM;
         "yVHUgC5b" = _yVHUgC5b;
         "M5u60LEy" = _M5u60LEy;
+        "6IunTeGL" = _6IunTeGL;
+        "UoEIIxuz" = _UoEIIxuz;
+        "fBD3BCiw" = _fBD3BCiw;
         "forge-1.20.1" = _wNOUeJHM;
         "neoforge-1.20.1" = _wNOUeJHM;
         "neoforge-1.21" = _Pos7XJEZ;
-        "neoforge-1.21.1" = _vtvVlEiJ;
+        "neoforge-1.21.1" = _6IunTeGL;
         "neoforge-1.21.10" = _nfNePSUE;
-        "neoforge-26.1.2" = _M5u60LEy;
+        "neoforge-26.1.2" = _fBD3BCiw;
         "pkg-1.0.0" = _ASbJgSOz;
         "pkg-1.0.1" = _7akE0o9F;
         "pkg-1.0.2" = _9ydikkdo;
@@ -442,7 +460,10 @@ let
         "pkg-1.4.11" = _svxHXDbM;
         "pkg-1.4.12" = _yVHUgC5b;
         "pkg-1.4.13" = _M5u60LEy;
-        "default" = _M5u60LEy;
+        "pkg-1.2.19" = _6IunTeGL;
+        "pkg-1.4.14" = _UoEIIxuz;
+        "pkg-1.4.15" = _fBD3BCiw;
+        "default" = _fBD3BCiw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "railcraft-reborn";

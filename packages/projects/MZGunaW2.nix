@@ -341,6 +341,16 @@ let
             "file" = "experienceskills-fabric-26.1.2-26.1.2.14.jar";
             "hash" = "sha512-aZwD2xxFvREBC45nkKOlMN6BN2cjxDMvYsOIp6ye50l1pxL9hVqWpytNR9ZnPV1x+sgntWpd1ORRROaPCI8CIA==";
         };
+        _aknyQMtK = {
+            "id" = "aknyQMtK";
+            "file" = "experienceskills-neoforge-26.4-26.4.0.0.jar";
+            "hash" = "sha512-rsRbP0kdQUJSlTrW3qVrk9aJ7rlxK1JnvokEFF4Jd2L5l3p5Lrh4Fr1+Zncsyxy/qnnVdPiMfGrkhqHzb2ogCQ==";
+        };
+        _oNXx8BpZ = {
+            "id" = "oNXx8BpZ";
+            "file" = "experienceskills-fabric-26.4-26.4.0.0.jar";
+            "hash" = "sha512-xQtWrjAsISIEyOsw6GITRF9y5OyY/U/h49YaxrOMo1c09bSQUY/4OiE5bY8UHHaWuGj/x92MHfko5+ZrPv0PKA==";
+        };
     in {
         "9L1BiYeW" = _9L1BiYeW;
         "zzvsy60a" = _zzvsy60a;
@@ -410,12 +420,16 @@ let
         "BPSWKQ3e" = _BPSWKQ3e;
         "tT8eIb7Z" = _tT8eIb7Z;
         "HznPdDnI" = _HznPdDnI;
+        "aknyQMtK" = _aknyQMtK;
+        "oNXx8BpZ" = _oNXx8BpZ;
         "neoforge-26.1.2" = _tT8eIb7Z;
         "neoforge-26.2" = _BPSWKQ3e;
         "neoforge-26.3" = _iCeRxS5W;
+        "neoforge-26.4" = _aknyQMtK;
         "fabric-26.1.2" = _HznPdDnI;
         "fabric-26.2" = _I4O4MReT;
         "fabric-26.3" = _4oioKfc6;
+        "fabric-26.4" = _oNXx8BpZ;
         "pkg-26.1.2.0" = _zzvsy60a;
         "pkg-26.1.2.1" = _zVbzRRL1;
         "pkg-26.1.2.2" = _14tjO1Tw;
@@ -450,7 +464,8 @@ let
         "pkg-26.3.0.8" = _4oioKfc6;
         "pkg-26.2.0.9" = _BPSWKQ3e;
         "pkg-26.1.2.14" = _HznPdDnI;
-        "default" = _HznPdDnI;
+        "pkg-26.4.0.0" = _oNXx8BpZ;
+        "default" = _oNXx8BpZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "experience-skills";

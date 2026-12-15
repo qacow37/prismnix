@@ -116,6 +116,11 @@ let
             "file" = "guaranteed_profit-3.1.1-26.3.jar";
             "hash" = "sha512-RfNIf8HXpq8E6gNuo/5yqIxHhGHedCNKbDhChC1FeLA/kgrzAao6PqFms0SWo90rdReFg0E7ZC3es9qacxJFpw==";
         };
+        _XCX65DUj = {
+            "id" = "XCX65DUj";
+            "file" = "guaranteed_profit-3.2.0-26.4.jar";
+            "hash" = "sha512-cekLpDZee/yL6zJigxaHVn50SUdE+ZAe3XJCt9qmTJhSecVNaTd0EXeaBtgX8m8VmXRR9iGO75jTI73NxzQEpQ==";
+        };
     in {
         "V7DCPeao" = _V7DCPeao;
         "20cX2NLX" = _20cX2NLX;
@@ -140,6 +145,7 @@ let
         "oMXmvZjv" = _oMXmvZjv;
         "QyJIKg8J" = _QyJIKg8J;
         "zCX6Ggwe" = _zCX6Ggwe;
+        "XCX65DUj" = _XCX65DUj;
         "fabric-1.21.4" = _2cONpdBQ;
         "fabric-1.21.5" = _daJwcooH;
         "fabric-1.21.6" = _gCX8yEAN;
@@ -149,6 +155,7 @@ let
         "fabric-26.1.2" = _55E4J4Re;
         "fabric-26.2" = _c3fjBO1o;
         "fabric-26.3" = _zCX6Ggwe;
+        "fabric-26.4" = _XCX65DUj;
         "pkg-1.0.0" = _V7DCPeao;
         "pkg-2.0.0" = _20cX2NLX;
         "pkg-2.1.0" = _2cONpdBQ;
@@ -172,7 +179,8 @@ let
         "pkg-3.0.1-26.3" = _oMXmvZjv;
         "pkg-3.0.2-26.3" = _QyJIKg8J;
         "pkg-3.1.1-26.3" = _zCX6Ggwe;
-        "default" = _zCX6Ggwe;
+        "pkg-3.2.0-26.4" = _XCX65DUj;
+        "default" = _XCX65DUj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "guaranteed-profit";

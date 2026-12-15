@@ -306,6 +306,11 @@ let
             "file" = "bonesupdate-neoforge-26.3-1.3.3.jar";
             "hash" = "sha512-L1WOf/dymK10s0CdKGHmp8kafiIYFUQY0w2dBsXmoI/EY3kGL3chPbQgTanP8ZCCAAcBDF4M1pcelVJHo+G3Fw==";
         };
+        _sQziQHmH = {
+            "id" = "sQziQHmH";
+            "file" = "bonesupdate-forge-26.3-1.3.3.jar";
+            "hash" = "sha512-7cNla9CDSPb8ezXUulqSOnVydGi6l021OeUBWDCkrZZFoGq0XIo0Q3ibI69Kg26Yvb0ENtVq2KMKJ8ZKsD078g==";
+        };
     in {
         "GBFL1Xiu" = _GBFL1Xiu;
         "bbkLlDaG" = _bbkLlDaG;
@@ -368,6 +373,7 @@ let
         "PHb6wvce" = _PHb6wvce;
         "hrRX4VuS" = _hrRX4VuS;
         "keSTzPM5" = _keSTzPM5;
+        "sQziQHmH" = _sQziQHmH;
         "forge-1.19.4" = _6jIYIEEN;
         "forge-1.20.1" = _JwugI59w;
         "forge-1.20.3" = _BsXqdgUE;
@@ -388,6 +394,7 @@ let
         "forge-26.1.1" = _vhbdG7ks;
         "forge-26.1.2" = _K9m9dPTW;
         "forge-26.2" = _hrRX4VuS;
+        "forge-26.3" = _sQziQHmH;
         "neoforge-1.20.6" = _dfAX04wM;
         "neoforge-1.21" = _HPgz3Gac;
         "neoforge-1.21.1" = _oUZOzRzW;
@@ -466,7 +473,8 @@ let
         "pkg-1.3.2-NF26.2" = _PHb6wvce;
         "pkg-1.3.2-F26.2" = _hrRX4VuS;
         "pkg-1.3.3-NF26.3" = _keSTzPM5;
-        "default" = _keSTzPM5;
+        "pkg-1.3.3-F26.3" = _sQziQHmH;
+        "default" = _sQziQHmH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bones-update";

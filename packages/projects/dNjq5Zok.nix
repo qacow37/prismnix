@@ -221,6 +221,16 @@ let
             "file" = "Saros-Construction-NeoForge-26.3-2.7.jar";
             "hash" = "sha512-ZcQ3HPvps0uRSCnJt3Si1jHh7mqad3V2qFp+EmFADA4L+a+J8yxz4nhv05MkdzmCcYK3/NXflwWVf3Q/BZc+gw==";
         };
+        _x1pbSSUw = {
+            "id" = "x1pbSSUw";
+            "file" = "Saros-Construction-Fabric-26.4-2.6.jar";
+            "hash" = "sha512-J71DSxyY5/KrGSA9j+bYzPP4xcfFVdjEPa5+4necru6N0/E5nQ58RTFPJS7bGxhDAy35if/jETbWuxSq1sOdqQ==";
+        };
+        _vxLZMqcq = {
+            "id" = "vxLZMqcq";
+            "file" = "Saros-Construction-NeoForge-26.4-2.7.jar";
+            "hash" = "sha512-7WTrk2241WH3GwAyHmxXJoMaISoFzPp8o66Z+m3VDKthEZn/++15jAXcXcsMY4Taz7ABhhVxJsbmMSV1h0qKdw==";
+        };
     in {
         "HNABQ9uJ" = _HNABQ9uJ;
         "Xxs0iS8R" = _Xxs0iS8R;
@@ -266,6 +276,8 @@ let
         "wQYKeMPI" = _wQYKeMPI;
         "Ahg5KGek" = _Ahg5KGek;
         "OGWJTMrP" = _OGWJTMrP;
+        "x1pbSSUw" = _x1pbSSUw;
+        "vxLZMqcq" = _vxLZMqcq;
         "forge-1.16.5" = _m7zK59Lm;
         "forge-1.18.2" = _fUWQvSpK;
         "forge-1.19.2" = _W2cPbIMO;
@@ -281,6 +293,7 @@ let
         "fabric-26.1.2" = _KDsrTCs2;
         "fabric-26.2" = _tA1EvuNf;
         "fabric-26.3" = _Ahg5KGek;
+        "fabric-26.4" = _x1pbSSUw;
         "quilt-1.19.2" = _umnhhwur;
         "quilt-1.20.1" = _knefUmmx;
         "neoforge-1.21.1" = _EwguMp68;
@@ -288,6 +301,7 @@ let
         "neoforge-26.1.2" = _o4cVI1hk;
         "neoforge-26.2" = _pfre7NKE;
         "neoforge-26.3" = _OGWJTMrP;
+        "neoforge-26.4" = _vxLZMqcq;
         "pkg-1.5" = _HFV3qqmY;
         "pkg-1.0" = _GGvpLp9U;
         "pkg-1.6" = _m7zK59Lm;
@@ -309,9 +323,9 @@ let
         "pkg-2.2-neoforge-26.1.2" = _o4cVI1hk;
         "pkg-2.4" = _tA1EvuNf;
         "pkg-2.5" = _wQYKeMPI;
-        "pkg-2.6" = _Ahg5KGek;
-        "pkg-2.7" = _OGWJTMrP;
-        "default" = _OGWJTMrP;
+        "pkg-2.6" = _x1pbSSUw;
+        "pkg-2.7" = _vxLZMqcq;
+        "default" = _vxLZMqcq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-construction";

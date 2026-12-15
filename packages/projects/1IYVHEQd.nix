@@ -136,6 +136,16 @@ let
             "file" = "WasterVisual-2.69.434.jar";
             "hash" = "sha512-h+e4MDNt+k8UfqeTuueth9Jb9F1q7JCT8bgy4EgsAZn+Nqi1ONB7aZaANSQROb+x8etDtp63XcgddDYtmgJhJA==";
         };
+        _O8sUztNf = {
+            "id" = "O8sUztNf";
+            "file" = "WasterVisual-2.69.497.jar";
+            "hash" = "sha512-39M6do/TTAlh5xzMerC1YlIlimNrnbXY8lGz7DzTjFiqglPg6Ja/IvhYPZ1BAnWA8b5FVY6yYwpEorxl9ZPZ/A==";
+        };
+        _VIqh7nAt = {
+            "id" = "VIqh7nAt";
+            "file" = "WasterVisual-2.69.497+1.21.6.jar";
+            "hash" = "sha512-9m+pYfvdfjuM8E/93PoVv56Wi0Rz4dJMYarsTOEuHPB9LNeHmhBNfTVYC3ZvQofYrnADlnP0Pdi9TqIZLfSmBQ==";
+        };
     in {
         "Kcw9WdAa" = _Kcw9WdAa;
         "5G7aMQpJ" = _5G7aMQpJ;
@@ -164,10 +174,13 @@ let
         "WfEFNNu5" = _WfEFNNu5;
         "OffUR2Wc" = _OffUR2Wc;
         "3Tb3beDy" = _3Tb3beDy;
-        "fabric-1.21.1" = _3Tb3beDy;
+        "O8sUztNf" = _O8sUztNf;
+        "VIqh7nAt" = _VIqh7nAt;
+        "fabric-1.21.1" = _O8sUztNf;
         "fabric-1.20.1" = _OffUR2Wc;
         "fabric-1.21.4" = _vzIxn7oD;
         "fabric-1.21.11" = _WfEFNNu5;
+        "fabric-1.21.6" = _VIqh7nAt;
         "pkg-1.21.1" = _Kcw9WdAa;
         "pkg-2.38.0" = _5G7aMQpJ;
         "pkg-2.40.0" = _m9MIlLWi;
@@ -195,7 +208,9 @@ let
         "pkg-2.69.434+1.21.11" = _WfEFNNu5;
         "pkg-2.69.434+1.20.1" = _OffUR2Wc;
         "pkg-2.69.434" = _3Tb3beDy;
-        "default" = _3Tb3beDy;
+        "pkg-2.69.497" = _O8sUztNf;
+        "pkg-2.69.497+1.21.6" = _VIqh7nAt;
+        "default" = _VIqh7nAt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wastervisual";

@@ -181,6 +181,21 @@ let
             "file" = "laserbladetools-fabric-3.0.0+26.3.jar";
             "hash" = "sha512-TjOo5SBOiDxuupHws78UBs1QlDoJhXTVkc+vFvGv5y8yVC32OSI/6V5Bs/AYCIvmghI/lWUBJBVzImtQIabw6A==";
         };
+        _xnoXrhf1 = {
+            "id" = "xnoXrhf1";
+            "file" = "laserbladetools-neoforge-4.0.0+26.4.jar";
+            "hash" = "sha512-N9sPGtqjirBoubE6d6fKxR0lAKom4yRTBi7Ihre23WE+EoQCuZFBrZnesoK+BWksIcH3C1Kn70q/g6grDm5uyw==";
+        };
+        _3pa6EiuP = {
+            "id" = "3pa6EiuP";
+            "file" = "laserbladetools-forge-4.0.0+26.4.jar";
+            "hash" = "sha512-oWH5ZAMtGgERwrHZ8KDEFW3nq2xknR+6uXHrD3vwTA5k4AxEjxwCrQv99Rt7+FB2g++DkGBQyyLw+op5/WK8Rg==";
+        };
+        _vI9bqRnF = {
+            "id" = "vI9bqRnF";
+            "file" = "laserbladetools-fabric-4.0.0+26.4.jar";
+            "hash" = "sha512-53ZdvuI+BD36UinKNTW+GCt6X0ZPPFkpRoxcNlE1AaKJiMJm58rA5LGnnTFTuIVKyO8xhYhUvwJxmIEEMUggrg==";
+        };
     in {
         "9H7CeEt2" = _9H7CeEt2;
         "MQ1mJpUr" = _MQ1mJpUr;
@@ -218,18 +233,24 @@ let
         "2zDCR4Y6" = _2zDCR4Y6;
         "1T06idRy" = _1T06idRy;
         "URQO2iKb" = _URQO2iKb;
+        "xnoXrhf1" = _xnoXrhf1;
+        "3pa6EiuP" = _3pa6EiuP;
+        "vI9bqRnF" = _vI9bqRnF;
         "neoforge-26.1.2" = _3WG0CVpg;
         "neoforge-1.21.1" = _fsknnTaV;
         "neoforge-26.2" = _dURZhEyl;
         "neoforge-26.3" = _2zDCR4Y6;
+        "neoforge-26.4" = _xnoXrhf1;
         "forge-26.1.2" = _ARsOqzGe;
         "forge-1.21.1" = _BpWx37Hh;
         "forge-26.2" = _wwfZjLAZ;
         "forge-26.3" = _1T06idRy;
+        "forge-26.4" = _3pa6EiuP;
         "fabric-26.1.2" = _igLnHdUX;
         "fabric-1.21.1" = _vnHX28cn;
         "fabric-26.2" = _pNnonFfA;
         "fabric-26.3" = _URQO2iKb;
+        "fabric-26.4" = _vI9bqRnF;
         "pkg-1.0.0-beta.1-neoforge" = _9H7CeEt2;
         "pkg-1.0.0-beta.1-forge" = _MQ1mJpUr;
         "pkg-1.0.0-beta.1-fabric" = _5gblMswM;
@@ -266,7 +287,10 @@ let
         "pkg-3.0.0+26.3-neoforge" = _2zDCR4Y6;
         "pkg-3.0.0+26.3-forge" = _1T06idRy;
         "pkg-3.0.0+26.3-fabric" = _URQO2iKb;
-        "default" = _URQO2iKb;
+        "pkg-4.0.0+26.4-neoforge" = _xnoXrhf1;
+        "pkg-4.0.0+26.4-forge" = _3pa6EiuP;
+        "pkg-4.0.0+26.4-fabric" = _vI9bqRnF;
+        "default" = _vI9bqRnF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "laserblade-tools";

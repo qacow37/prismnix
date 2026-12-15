@@ -46,6 +46,11 @@ let
             "file" = "QuickCure-1.1.0.jar";
             "hash" = "sha512-VSPw5kOIabF4vrIL2yu3mlcbtd2pAK6Qa8rlwIWKZa0tTtVxSatMuwzALkVSsSr58zoAI4yqsvuPGnyBMdSlcA==";
         };
+        _M2QNyo4W = {
+            "id" = "M2QNyo4W";
+            "file" = "Quick-Cure-Fabric.jar";
+            "hash" = "sha512-AYsm+JaJblVYyzbgtjcwo55YVbUDlssJvF4LfGR/WPrWs5OWA+KtQw4PLWnT41nFfBwZuTZ1e3MAeapdDjWUSA==";
+        };
     in {
         "2aRaZUif" = _2aRaZUif;
         "lCLjkrSi" = _lCLjkrSi;
@@ -56,6 +61,7 @@ let
         "gfhPWvwF" = _gfhPWvwF;
         "R2Dn7ZAs" = _R2Dn7ZAs;
         "fgSw2H1e" = _fgSw2H1e;
+        "M2QNyo4W" = _M2QNyo4W;
         "fabric-1.20" = _2aRaZUif;
         "fabric-1.20.1" = _2aRaZUif;
         "fabric-1.20.2" = _2aRaZUif;
@@ -72,13 +78,15 @@ let
         "fabric-1.21.6" = _gfhPWvwF;
         "fabric-1.21.7" = _gfhPWvwF;
         "fabric-1.21.8" = _gfhPWvwF;
-        "fabric-1.21.9" = _R2Dn7ZAs;
-        "fabric-1.21.10" = _R2Dn7ZAs;
-        "fabric-1.21.11" = _R2Dn7ZAs;
-        "fabric-26.1" = _fgSw2H1e;
-        "fabric-26.1.1" = _fgSw2H1e;
-        "fabric-26.1.2" = _fgSw2H1e;
-        "fabric-26.2" = _fgSw2H1e;
+        "fabric-1.21.9" = _M2QNyo4W;
+        "fabric-1.21.10" = _M2QNyo4W;
+        "fabric-1.21.11" = _M2QNyo4W;
+        "fabric-26.1" = _M2QNyo4W;
+        "fabric-26.1.1" = _M2QNyo4W;
+        "fabric-26.1.2" = _M2QNyo4W;
+        "fabric-26.2" = _M2QNyo4W;
+        "fabric-26.4" = _M2QNyo4W;
+        "fabric-26.3" = _M2QNyo4W;
         "pkg-1.0.0" = _2aRaZUif;
         "pkg-1.0.1-1.20.4" = _lCLjkrSi;
         "pkg-1.0.1-1.20.5" = _SqteFLKt;
@@ -88,7 +96,8 @@ let
         "pkg-1.0.2" = _gfhPWvwF;
         "pkg-1.0.3" = _R2Dn7ZAs;
         "pkg-1.1.0" = _fgSw2H1e;
-        "default" = _fgSw2H1e;
+        "pkg-1.1.1" = _M2QNyo4W;
+        "default" = _M2QNyo4W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quick-cure-fabric";

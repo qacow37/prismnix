@@ -46,6 +46,11 @@ let
             "file" = "amethysttoolsandmore-1.0.5-26.3.jar";
             "hash" = "sha512-GujLErX2dW4QFdNGdD/0I60z5ZrdGT7LLagBhGAHEENWETAi+EAYPbIi0EtCE+qi/7Zlfke99vYMMPjBCInx6g==";
         };
+        _P1wTzCMD = {
+            "id" = "P1wTzCMD";
+            "file" = "amethysttoolsandmore-1.0.1-26.4.jar";
+            "hash" = "sha512-jL93lf7Ge/Ur+z1zUv1SpHwY3Hag1MbDG8zq8URlapoSVgem82bpMSVJr2l2Oa2+e9GNtasJNZVwnJTaSqN9og==";
+        };
     in {
         "KHibhzcj" = _KHibhzcj;
         "j7rRtAJO" = _j7rRtAJO;
@@ -56,11 +61,13 @@ let
         "SHTNhzJP" = _SHTNhzJP;
         "PyWbVGhu" = _PyWbVGhu;
         "JEriD8c9" = _JEriD8c9;
+        "P1wTzCMD" = _P1wTzCMD;
         "fabric-26.1" = _KHibhzcj;
         "fabric-26.1.1" = _j7rRtAJO;
         "fabric-26.1.2" = _1nkPnrhF;
         "fabric-26.2" = _fsfd9SZC;
         "fabric-26.3" = _SHTNhzJP;
+        "fabric-26.4" = _P1wTzCMD;
         "neoforge-26.1" = _A7rhpUe3;
         "neoforge-26.1.1" = _A7rhpUe3;
         "neoforge-26.1.2" = _A7rhpUe3;
@@ -71,7 +78,8 @@ let
         "pkg-1.0.0-26.2" = _mQ1B3xTT;
         "pkg-1.0.1-26.3" = _PyWbVGhu;
         "pkg-1.0.5-26.3" = _JEriD8c9;
-        "default" = _JEriD8c9;
+        "pkg-1.0.1-26.4" = _P1wTzCMD;
+        "default" = _P1wTzCMD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "amethysttoolsandmore";

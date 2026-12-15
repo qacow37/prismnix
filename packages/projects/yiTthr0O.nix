@@ -111,6 +111,11 @@ let
             "file" = "EFA_1.10.5 Hotfix 1.zip";
             "hash" = "sha512-X6TFXKGBGSzThKmOcrwFsS3C2yFGVdn1cCT0VlQsuVH3te+b7jER2Rl6PtIZQ2p37cJsdYd5t+wSTIhNKwaCqQ==";
         };
+        _uRA67dAQ = {
+            "id" = "uRA67dAQ";
+            "file" = "EFA 1.11.2.zip";
+            "hash" = "sha512-AseH9vaDVL/GoB5QiTz0EX5rIWpX0ZwQo6wRbPvyew4OxsxGc9BgVhQNv4TKuVbKhZFqagjnjK/iritcnyRJ1A==";
+        };
     in {
         "G8mYH66b" = _G8mYH66b;
         "BI7JTsP2" = _BI7JTsP2;
@@ -134,6 +139,7 @@ let
         "ielVMJns" = _ielVMJns;
         "FzKDA24C" = _FzKDA24C;
         "UmkPWet8" = _UmkPWet8;
+        "uRA67dAQ" = _uRA67dAQ;
         "minecraft-1.20" = _FzKDA24C;
         "minecraft-1.20.1" = _FzKDA24C;
         "minecraft-1.20.2" = _FzKDA24C;
@@ -155,10 +161,10 @@ let
         "minecraft-1.21.9" = _FzKDA24C;
         "minecraft-1.21.10" = _FzKDA24C;
         "minecraft-1.21.11" = _FzKDA24C;
-        "minecraft-26.1" = _UmkPWet8;
-        "minecraft-26.1.1" = _UmkPWet8;
-        "minecraft-26.1.2" = _UmkPWet8;
-        "minecraft-26.2" = _UmkPWet8;
+        "minecraft-26.1" = _uRA67dAQ;
+        "minecraft-26.1.1" = _uRA67dAQ;
+        "minecraft-26.1.2" = _uRA67dAQ;
+        "minecraft-26.2" = _uRA67dAQ;
         "minecraft-23w31a" = _FzKDA24C;
         "minecraft-23w32a" = _FzKDA24C;
         "minecraft-23w33a" = _FzKDA24C;
@@ -204,6 +210,8 @@ let
         "minecraft-24w44a" = _FzKDA24C;
         "minecraft-24w45a" = _FzKDA24C;
         "minecraft-24w46a" = _FzKDA24C;
+        "minecraft-26.4" = _uRA67dAQ;
+        "minecraft-26.3" = _uRA67dAQ;
         "pkg-1" = _G8mYH66b;
         "pkg-3" = _BI7JTsP2;
         "pkg-5" = _dCfPM0zc;
@@ -225,7 +233,8 @@ let
         "pkg-1.10.5" = _ielVMJns;
         "pkg-1.10.4_3" = _FzKDA24C;
         "pkg-1.10.5_1" = _UmkPWet8;
-        "default" = _UmkPWet8;
+        "pkg-1.11.2" = _uRA67dAQ;
+        "default" = _uRA67dAQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "excalibur-fresh-animations";

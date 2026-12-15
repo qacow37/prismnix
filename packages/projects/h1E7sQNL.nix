@@ -7361,6 +7361,21 @@ let
             "file" = "CustomPlayerModelsLexForge-26.4-0.6.28b.jar";
             "hash" = "sha512-xP9pnqs+RD+t2s9+JzAGR2+iRwibupygju0gG1iMX4eqvASUzqZw8Yodu67V2+xW8Cf80t/5pcU1JHO/4ANlSQ==";
         };
+        _ad9O6z5s = {
+            "id" = "ad9O6z5s";
+            "file" = "CustomPlayerModels-26.4-0.6.28c.jar";
+            "hash" = "sha512-CeikHkzo7QJ1GuyZydKgWfBUIiTgJn6DG89clgrJ8RfyPss7HRY0ZtLZI+SEduQZvM/6/bcZjHxcYY3io1V/sQ==";
+        };
+        _xJjSbwkN = {
+            "id" = "xJjSbwkN";
+            "file" = "CustomPlayerModels-Fabric-26.4-0.6.28c.jar";
+            "hash" = "sha512-E34Zb2NCpje1WYPaIrMKjxbdEN0VPnMmFAUthRXBeO5h1oquB7wvdVsOKcWDrtOwvgIXn2vxxv895EURSFOFFQ==";
+        };
+        _qvlxpff8 = {
+            "id" = "qvlxpff8";
+            "file" = "CustomPlayerModelsLexForge-26.4-0.6.28c.jar";
+            "hash" = "sha512-jUDkghHIMO8ibIsS6MjFlC5tdVAPgGBiwDv/EWddzt6/BtHhwJMrbqH4FZ+7HXDlsF5DXQVWWd9gKNczqhrN/A==";
+        };
     in {
         "LDgeoshL" = _LDgeoshL;
         "m0d8zTzm" = _m0d8zTzm;
@@ -8834,6 +8849,9 @@ let
         "XcwWaV93" = _XcwWaV93;
         "ox900qeK" = _ox900qeK;
         "LVgPKkFx" = _LVgPKkFx;
+        "ad9O6z5s" = _ad9O6z5s;
+        "xJjSbwkN" = _xJjSbwkN;
+        "qvlxpff8" = _qvlxpff8;
         "forge-1.18" = _hE4XOIae;
         "forge-1.18.1" = _hE4XOIae;
         "forge-1.18.2" = _nQty5YoZ;
@@ -8875,7 +8893,7 @@ let
         "forge-26.1.2" = _D32m2Lgf;
         "forge-26.2" = _pKqUs4j3;
         "forge-26.3" = _xn3rsj7f;
-        "forge-26.4" = _LVgPKkFx;
+        "forge-26.4" = _qvlxpff8;
         "fabric-1.18" = _vZDgIBt0;
         "fabric-1.18.1" = _vZDgIBt0;
         "fabric-1.18.2" = _PmfJYupK;
@@ -8963,7 +8981,7 @@ let
         "fabric-26.3-pre-1" = _tnRp2CPp;
         "fabric-26.3" = _FpVAliIY;
         "fabric-26.4-snapshot-4" = _cxjd3tij;
-        "fabric-26.4" = _ox900qeK;
+        "fabric-26.4" = _xJjSbwkN;
         "bukkit-1.8" = _QeHHlE26;
         "bukkit-1.9" = _QeHHlE26;
         "bukkit-1.10" = _QeHHlE26;
@@ -9205,7 +9223,7 @@ let
         "neoforge-26.1.2" = _58bhJ7uw;
         "neoforge-26.2" = _22aKPaX8;
         "neoforge-26.3" = _HGI6FzDH;
-        "neoforge-26.4" = _XcwWaV93;
+        "neoforge-26.4" = _ad9O6z5s;
         "babric-b1.7.3" = _o2DRqWKk;
         "java-agent-1.2.5" = _HcB8mMUs;
         "bta-babric-b1.7.3" = _szmdQhAX;
@@ -10698,7 +10716,10 @@ let
         "pkg-26.4v0.6.28b-neoforge" = _XcwWaV93;
         "pkg-26.4v0.6.28b-fabric" = _ox900qeK;
         "pkg-26.4v0.6.28b-forge" = _LVgPKkFx;
-        "default" = _LVgPKkFx;
+        "pkg-26.4v0.6.28c-neoforge" = _ad9O6z5s;
+        "pkg-26.4v0.6.28c-fabric" = _xJjSbwkN;
+        "pkg-26.4v0.6.28c-forge" = _qvlxpff8;
+        "default" = _qvlxpff8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-player-models";

@@ -241,6 +241,16 @@ let
             "file" = "hopobettermineshaft-26-3-1-3-8.zip";
             "hash" = "sha512-iktdeafAXvaZDXzAi+4MHFN/+AoTAKMP/DCo5VgKQBd8cbOI82voA0YYE+2bhF0ayFlp2lA38tdml1RCpdyiDg==";
         };
+        _2MwbmYSA = {
+            "id" = "2MwbmYSA";
+            "file" = "hopobettermineshaft-26-4-1-3-9.zip";
+            "hash" = "sha512-4aci2fW2SDqD8ZHmGNa8YQqu5Qeh+ASVNH2t+EEKBMtOWzZr8ON6zmetNi1OBpOOT1yXpCB5qhtF4wwYngczkA==";
+        };
+        _FBUlFjb5 = {
+            "id" = "FBUlFjb5";
+            "file" = "HopoBetterMineshaft-[26.4]-1.3.9.jar";
+            "hash" = "sha512-4aci2fW2SDqD8ZHmGNa8YQqu5Qeh+ASVNH2t+EEKBMtOWzZr8ON6zmetNi1OBpOOT1yXpCB5qhtF4wwYngczkA==";
+        };
     in {
         "qqYh9Klz" = _qqYh9Klz;
         "ixZgiCkQ" = _ixZgiCkQ;
@@ -290,6 +300,8 @@ let
         "P9JbQ2K3" = _P9JbQ2K3;
         "avIdkeZp" = _avIdkeZp;
         "iybK68CI" = _iybK68CI;
+        "2MwbmYSA" = _2MwbmYSA;
+        "FBUlFjb5" = _FBUlFjb5;
         "datapack-1.18.2" = _jlLpOyJ3;
         "datapack-1.19" = _K0cc7B6E;
         "datapack-1.19.1" = _K0cc7B6E;
@@ -320,6 +332,7 @@ let
         "datapack-26.1.2" = _oxJRGhVM;
         "datapack-26.2" = _P9JbQ2K3;
         "datapack-26.3" = _iybK68CI;
+        "datapack-26.4" = _2MwbmYSA;
         "fabric-1.18.2" = _f3wyxWWg;
         "fabric-1.19" = _K0cc7B6E;
         "fabric-1.19.1" = _K0cc7B6E;
@@ -350,6 +363,7 @@ let
         "fabric-26.1.2" = _BhivhtOC;
         "fabric-26.2" = _N5xm7QNb;
         "fabric-26.3" = _avIdkeZp;
+        "fabric-26.4" = _FBUlFjb5;
         "forge-1.18.2" = _f3wyxWWg;
         "forge-1.19" = _K0cc7B6E;
         "forge-1.19.1" = _K0cc7B6E;
@@ -380,6 +394,7 @@ let
         "forge-26.1.2" = _BhivhtOC;
         "forge-26.2" = _N5xm7QNb;
         "forge-26.3" = _avIdkeZp;
+        "forge-26.4" = _FBUlFjb5;
         "neoforge-1.20.2" = _3PrkVJR1;
         "neoforge-1.20.3" = _3PrkVJR1;
         "neoforge-1.20.4" = _3PrkVJR1;
@@ -404,6 +419,7 @@ let
         "neoforge-26.1.2" = _BhivhtOC;
         "neoforge-26.2" = _N5xm7QNb;
         "neoforge-26.3" = _avIdkeZp;
+        "neoforge-26.4" = _FBUlFjb5;
         "pkg-1.1.3" = _qqYh9Klz;
         "pkg-1.1.5" = _ixZgiCkQ;
         "pkg-1.1.6" = _K0cc7B6E;
@@ -449,7 +465,9 @@ let
         "pkg-1.3.7-datapack" = _P9JbQ2K3;
         "pkg-1.3.8" = _avIdkeZp;
         "pkg-1.3.8-datapack" = _iybK68CI;
-        "default" = _iybK68CI;
+        "pkg-1.3.9-datapack" = _2MwbmYSA;
+        "pkg-1.3.9" = _FBUlFjb5;
+        "default" = _FBUlFjb5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hopo-better-mineshaft";

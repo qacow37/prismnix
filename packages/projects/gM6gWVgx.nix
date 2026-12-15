@@ -351,6 +351,11 @@ let
             "file" = "hologram_api-2.0.2+1.20.1-forge.jar";
             "hash" = "sha512-MAvo7IZzRgKMw/3y1+ZKwARdG7ifpwXVZ1akD8RjPIYDtK4One3wOr8xAO7HO5mZenRMSotsNbY+5U1sFpLtgg==";
         };
+        _9vWrhE3t = {
+            "id" = "9vWrhE3t";
+            "file" = "hologram_api-2.0.2+26.4-fabric.jar";
+            "hash" = "sha512-t6y2/avgjmCUqbdPCI+BrSj5TL5Y/4AR59B86btBDFEtXrzb/2O+cT48+HuFGPbrNfctyCwIuo4q+Rv++bUkcQ==";
+        };
     in {
         "KH2XlHys" = _KH2XlHys;
         "Sa4Q6JML" = _Sa4Q6JML;
@@ -422,6 +427,7 @@ let
         "DcpRsyoa" = _DcpRsyoa;
         "OK2IFLaT" = _OK2IFLaT;
         "mZJns6sV" = _mZJns6sV;
+        "9vWrhE3t" = _9vWrhE3t;
         "fabric-1.21.1" = _bSLWB2XA;
         "fabric-1.20.1" = _DcpRsyoa;
         "fabric-1.21.2" = _bxUVlzqf;
@@ -438,6 +444,7 @@ let
         "fabric-26.1.2" = _6XsR2618;
         "fabric-26.2" = _5U0hUugk;
         "fabric-26.3" = _3eBUjNsS;
+        "fabric-26.4" = _9vWrhE3t;
         "neoforge-1.21.1" = _OK2IFLaT;
         "neoforge-1.21.11" = _9U4KJxpZ;
         "forge-1.20.1" = _mZJns6sV;
@@ -476,7 +483,8 @@ let
         "pkg-2.0.2+1.21.6-fabric" = _q0i5wNym;
         "pkg-2.0.2+26.2-fabric" = _5U0hUugk;
         "pkg-2.0.2+26.3-fabric" = _3eBUjNsS;
-        "default" = _mZJns6sV;
+        "pkg-2.0.2+26.4-fabric" = _9vWrhE3t;
+        "default" = _9vWrhE3t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hologram-api";

@@ -16951,6 +16951,21 @@ let
             "file" = "wynntils-5.0.0-beta.2-fabric+MC-26.4.jar";
             "hash" = "sha512-bhwEMaXpuVn3/dchJ787nnGAdw6Ili7KTo8v3u7F3m2pCUl4oSWE3w62cuo/co22ntuQiDzYcUf6lHxiEeuyVA==";
         };
+        _tFktnDRc = {
+            "id" = "tFktnDRc";
+            "file" = "wynntils-4.2.22-fabric+MC-1.21.11.jar";
+            "hash" = "sha512-UB7/JUapUraFxWI6E94SKnrM/ZCZSPUjQZ0dL1p0rb9YngkgNqotyv+I3kdPkP/o+6/VYIMpIrskh6kMxk48Zw==";
+        };
+        _c70xdUis = {
+            "id" = "c70xdUis";
+            "file" = "wynntils-4.2.22-neoforge+MC-1.21.11.jar";
+            "hash" = "sha512-6U2hvStO5vzRQ0S0TtJWGxCj7G1j7rHCbiM56pzl3g1CwDBOGWGqJt5msdzzIiO4RY0IA9awIExtJVP8gZaclQ==";
+        };
+        _A3hkdjfM = {
+            "id" = "A3hkdjfM";
+            "file" = "wynntils-5.0.0-beta.3-fabric+MC-26.4.jar";
+            "hash" = "sha512-J7BlalOY+eiwkcEK8CeNl1XiqiHM1HSyv4Cnhl6bCwR7By2cn2uvL7vrbD95V7vmOUVhx4pEVEVnzkuXBcjYSw==";
+        };
     in {
         "bqlWhLUY" = _bqlWhLUY;
         "EhyKGtAM" = _EhyKGtAM;
@@ -20342,6 +20357,9 @@ let
         "fv6DfeB7" = _fv6DfeB7;
         "ZELRlCW9" = _ZELRlCW9;
         "MfnJ8LG5" = _MfnJ8LG5;
+        "tFktnDRc" = _tFktnDRc;
+        "c70xdUis" = _c70xdUis;
+        "A3hkdjfM" = _A3hkdjfM;
         "forge-1.12.2" = _42Q2H4Qu;
         "forge-1.20.2" = _ww1waI8Y;
         "forge-1.19.3" = _3cYPEina;
@@ -20350,14 +20368,14 @@ let
         "fabric-1.21" = _NcbIp00x;
         "fabric-1.21.1" = _NcbIp00x;
         "fabric-1.21.4" = _XJt5jHxs;
-        "fabric-1.21.11" = _QBMGayfO;
+        "fabric-1.21.11" = _tFktnDRc;
         "fabric-1.19.3" = _wTEVmC4n;
         "fabric-1.19.4" = _qdw8rKjJ;
-        "fabric-26.4" = _MfnJ8LG5;
+        "fabric-26.4" = _A3hkdjfM;
         "neoforge-1.21" = _QJMkNR1I;
         "neoforge-1.21.1" = _QJMkNR1I;
         "neoforge-1.21.4" = _nLGKpG7x;
-        "neoforge-1.21.11" = _fv6DfeB7;
+        "neoforge-1.21.11" = _c70xdUis;
         "quilt-1.19.3" = _ZFh2eC0A;
         "quilt-1.19.4" = _Py0LtOlc;
         "pkg-v1.12.0" = _bqlWhLUY;
@@ -21649,7 +21667,9 @@ let
         "pkg-v4.2.21" = _fv6DfeB7;
         "pkg-v5.0.0-beta.1" = _ZELRlCW9;
         "pkg-v5.0.0-beta.2" = _MfnJ8LG5;
-        "default" = _MfnJ8LG5;
+        "pkg-v4.2.22" = _c70xdUis;
+        "pkg-v5.0.0-beta.3" = _A3hkdjfM;
+        "default" = _A3hkdjfM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynntils";

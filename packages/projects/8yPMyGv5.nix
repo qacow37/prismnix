@@ -111,6 +111,16 @@ let
             "file" = "vortylib-fabric-1.3.1.jar";
             "hash" = "sha512-bkgn4sMqQuVD8eUdinaFD73RaZRVG3WyoZvLLOvU3i6V3KL+G39mNsfM2e0Gi0W/Z6Dw/Kdmt220IuEiWXJWXQ==";
         };
+        _KKLmnKsK = {
+            "id" = "KKLmnKsK";
+            "file" = "vortylib-neoforge-1.3.2.jar";
+            "hash" = "sha512-J2FmXHCBQeVQTCCz2ufCcvWXKIR6zgq0uBf7L9pS2mpRxyIO/p1uhqtXzz5dWdBcQEyM0MRlEc+FOcO4xopTuA==";
+        };
+        _piV4d0RD = {
+            "id" = "piV4d0RD";
+            "file" = "vortylib-fabric-1.3.2.jar";
+            "hash" = "sha512-dhnZM0Hcf6TlvJolDvdnYF57kbNuruZafNv11mUPxwUynqUi0EcjjmlH6Al3GZDA+AJ+Hx1P7mL7N+mM260dIA==";
+        };
     in {
         "xoEPpZ0X" = _xoEPpZ0X;
         "tp1QsEM6" = _tp1QsEM6;
@@ -134,9 +144,11 @@ let
         "ru2cX4rq" = _ru2cX4rq;
         "azkgCru0" = _azkgCru0;
         "Nizy6ILz" = _Nizy6ILz;
-        "neoforge-1.21.1" = _azkgCru0;
+        "KKLmnKsK" = _KKLmnKsK;
+        "piV4d0RD" = _piV4d0RD;
+        "neoforge-1.21.1" = _KKLmnKsK;
         "forge-1.20.1" = _biFKaUKN;
-        "fabric-1.21.1" = _Nizy6ILz;
+        "fabric-1.21.1" = _piV4d0RD;
         "pkg-1.0" = _xoEPpZ0X;
         "pkg-1.1" = _tp1QsEM6;
         "pkg-1.2" = _i53amENN;
@@ -153,7 +165,8 @@ let
         "pkg-1.2.6.2" = _biFKaUKN;
         "pkg-1.3.0" = _ru2cX4rq;
         "pkg-1.3.1" = _Nizy6ILz;
-        "default" = _Nizy6ILz;
+        "pkg-1.3.2" = _piV4d0RD;
+        "default" = _piV4d0RD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vortylib";

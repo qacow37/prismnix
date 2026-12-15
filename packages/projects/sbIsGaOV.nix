@@ -211,6 +211,26 @@ let
             "file" = "dragonlib-3.1.0-beta.2+mc1.21.1-neoforge.jar";
             "hash" = "sha512-A0WwUsw49eNuOk+xdP86A1Dyjc8KNtiLQ2CIzy1Go5cMbh/oKBOs1iIGz8JxD5vVaXgbeMJXKdyLwed5O47JBw==";
         };
+        _fV09SHmm = {
+            "id" = "fV09SHmm";
+            "file" = "dragonlib-3.1.0-beta.3+mc1.20.1-forge.jar";
+            "hash" = "sha512-g4q4BX0DFXxqaqjMRb4X3kTOU9PkzXQbXYKuhjp8eJZOFVAV7kha3zw3J09Cd9ynJgcOSguTJIskLsyDdkK6wQ==";
+        };
+        _wHC3l0wo = {
+            "id" = "wHC3l0wo";
+            "file" = "dragonlib-3.1.0-beta.3+mc1.20.1-fabric.jar";
+            "hash" = "sha512-zzhg9Pzz8kqewpZFKeuVTOSuP1P8hg2ArURinBiw9qRGBO9GP0GLeZTK8lx7sMoyfXDHdZhNIfcD+Z4XOieT1Q==";
+        };
+        _W1q3HHH8 = {
+            "id" = "W1q3HHH8";
+            "file" = "dragonlib-3.1.0-beta.3+mc1.21.1-fabric.jar";
+            "hash" = "sha512-EKrmE5lzOn9BaedtMwG5cmfVIB8FuIq/7JeqCmAb4KDFN8c1mUVQRgF0pmE7PSUm9vC3gAchImRWo7pFWKuSQg==";
+        };
+        _afL4RKxC = {
+            "id" = "afL4RKxC";
+            "file" = "dragonlib-3.1.0-beta.3+mc1.21.1-neoforge.jar";
+            "hash" = "sha512-myZNvSxDay8GmKCWxi2RG97dXnwImVRqK4fSgA/TDddTYpohAlZavnK3mhOXRH0T3q3qxSuJMb6xmawiiikjHA==";
+        };
     in {
         "ouDrJsOo" = _ouDrJsOo;
         "Et4NV8fM" = _Et4NV8fM;
@@ -254,11 +274,15 @@ let
         "HHXX0ny4" = _HHXX0ny4;
         "C6lLAEFZ" = _C6lLAEFZ;
         "GLpFIQD9" = _GLpFIQD9;
-        "fabric-1.20.1" = _HHXX0ny4;
-        "fabric-1.21.1" = _C6lLAEFZ;
-        "forge-1.20.1" = _cp8Odv9Z;
-        "neoforge-1.20.1" = _cp8Odv9Z;
-        "neoforge-1.21.1" = _GLpFIQD9;
+        "fV09SHmm" = _fV09SHmm;
+        "wHC3l0wo" = _wHC3l0wo;
+        "W1q3HHH8" = _W1q3HHH8;
+        "afL4RKxC" = _afL4RKxC;
+        "fabric-1.20.1" = _wHC3l0wo;
+        "fabric-1.21.1" = _W1q3HHH8;
+        "forge-1.20.1" = _fV09SHmm;
+        "neoforge-1.20.1" = _fV09SHmm;
+        "neoforge-1.21.1" = _afL4RKxC;
         "pkg-1.20.1-beta-3.0.14" = _Et4NV8fM;
         "pkg-1.20.1-beta-3.0.15" = _kC5mz1cR;
         "pkg-1.20.1-beta-3.0.16" = _ecywNRQ7;
@@ -286,7 +310,11 @@ let
         "pkg-3.1.0-beta.2+1.20.1-fabric" = _HHXX0ny4;
         "pkg-3.1.0-beta.2+1.21.1-fabric" = _C6lLAEFZ;
         "pkg-3.1.0-beta.2+1.21.1-neoforge" = _GLpFIQD9;
-        "default" = _GLpFIQD9;
+        "pkg-3.1.0-beta.3+1.20.1-forge" = _fV09SHmm;
+        "pkg-3.1.0-beta.3+1.20.1-fabric" = _wHC3l0wo;
+        "pkg-3.1.0-beta.3+1.21.1-fabric" = _W1q3HHH8;
+        "pkg-3.1.0-beta.3+1.21.1-neoforge" = _afL4RKxC;
+        "default" = _afL4RKxC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dragonlib";

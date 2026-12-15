@@ -61,6 +61,11 @@ let
             "file" = "Mizuno's Pig Variant 3.3 (26.1+).zip";
             "hash" = "sha512-2vrO2v7P6joTe9VWHgN1McMp7+a84DauNjCZutFzYokzT16CaGpZDVHMoCLmSsX9o2SAZWhFf05CZm+jxOX76g==";
         };
+        _9kZe4Fp2 = {
+            "id" = "9kZe4Fp2";
+            "file" = "Mizuno's Pig Variant 3.4 (26.1+).zip";
+            "hash" = "sha512-ft5Z27n9wOAspwzsEm2DA21TJ4TwQQF7q+loo4gWu6ayMvDoEUcJh/U7sXSOQW2y8gIv3DOjhdHR8HleACPisQ==";
+        };
     in {
         "iNSD3HWc" = _iNSD3HWc;
         "8GxM107I" = _8GxM107I;
@@ -74,6 +79,7 @@ let
         "G11Kn4K1" = _G11Kn4K1;
         "Df2yvr5D" = _Df2yvr5D;
         "iPGGpmeX" = _iPGGpmeX;
+        "9kZe4Fp2" = _9kZe4Fp2;
         "minecraft-1.19" = _iNSD3HWc;
         "minecraft-1.19.1" = _iNSD3HWc;
         "minecraft-1.19.2" = _iNSD3HWc;
@@ -98,11 +104,12 @@ let
         "minecraft-1.21.9" = _dP0f6pRY;
         "minecraft-1.21.10" = _dP0f6pRY;
         "minecraft-1.21.11" = _dP0f6pRY;
-        "minecraft-26.1" = _iPGGpmeX;
-        "minecraft-26.1.1" = _iPGGpmeX;
-        "minecraft-26.1.2" = _iPGGpmeX;
-        "minecraft-26.2" = _iPGGpmeX;
-        "minecraft-26.3" = _iPGGpmeX;
+        "minecraft-26.1" = _9kZe4Fp2;
+        "minecraft-26.1.1" = _9kZe4Fp2;
+        "minecraft-26.1.2" = _9kZe4Fp2;
+        "minecraft-26.2" = _9kZe4Fp2;
+        "minecraft-26.3" = _9kZe4Fp2;
+        "minecraft-26.4" = _9kZe4Fp2;
         "pkg-1" = _j10zzV06;
         "pkg-2.0" = _AAatCXYR;
         "pkg-2.1" = _VuGv65mi;
@@ -110,7 +117,8 @@ let
         "pkg-3.1" = _G11Kn4K1;
         "pkg-3.2" = _Df2yvr5D;
         "pkg-3.3" = _iPGGpmeX;
-        "default" = _iPGGpmeX;
+        "pkg-3.4" = _9kZe4Fp2;
+        "default" = _9kZe4Fp2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mizunos-pig-variants";

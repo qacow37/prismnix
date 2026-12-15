@@ -271,6 +271,106 @@ let
             "file" = "litematica_container_filler-0.10.3-1.21.4.jar";
             "hash" = "sha512-b6rxcAZeEOJ4DhtViIcIupMgkoggbT+W2YhS4APafKfnWkUqi4Xm8cRDRI6JVF//7VKhWlBfC2uTLrqMMBsinw==";
         };
+        _RH9VEmoh = {
+            "id" = "RH9VEmoh";
+            "file" = "litematica_container_filler-0.10.4-26.1.jar";
+            "hash" = "sha512-Ha3weV/05k2iB8LcZRNMoQ9JeuneqzJNe7iWVVFeLrT3e5HRnA24fdEyBJ+AV2r0ridYdJl9xKITWspM+sykkg==";
+        };
+        _JvxS359O = {
+            "id" = "JvxS359O";
+            "file" = "litematica_container_filler-0.10.4-1.21.8.jar";
+            "hash" = "sha512-iMMZe0VoesyGHuzyaLj+F+jLeRP+m/OLfFiQo/VnAtW+tYbB4kXRorSiGE+gYuyDpZcQN6nWatMYUsIEdhZQ9g==";
+        };
+        _Da6VI4LX = {
+            "id" = "Da6VI4LX";
+            "file" = "litematica_container_filler-0.10.4-1.21.1.jar";
+            "hash" = "sha512-sM8YLRlDBhCziiezx2qBUY0mJKbk2sa8ciYgjpwlkebrKirsWHj69nQkEOMyPUDicC7ROYWpSNU+aeEezfvcZA==";
+        };
+        _OMoI2Zbu = {
+            "id" = "OMoI2Zbu";
+            "file" = "litematica_container_filler-0.10.4-1.21.10.jar";
+            "hash" = "sha512-1DRXyhdiM6KqStSIqkU8SThgP4q1B50w0cJwAyaIWiA0Yo6x/1PeEaEt1LSMHmcZ8XR2zm79rtt+KFiCmJx/qw==";
+        };
+        _ThmFm3iu = {
+            "id" = "ThmFm3iu";
+            "file" = "litematica_container_filler-0.10.4-1.21.4.jar";
+            "hash" = "sha512-0tzKJma2LM2YFPIUN0jHMjWNIKkOJUFvfdvQqoRrGQPXwnjp+9pOMudaI6v/5OfUMGlDKL2cdl/7v766T+DurQ==";
+        };
+        _qIgTvB80 = {
+            "id" = "qIgTvB80";
+            "file" = "litematica_container_filler-0.10.4-26.2.jar";
+            "hash" = "sha512-cn+0/C8hi7DzuhliE/yb97+80VKtuRdghlD+0zSGi/HzUbl1U5uU98wvj/UBgdfIBnHVo/WChxoCQD3PglO4AQ==";
+        };
+        _yF1bSrKq = {
+            "id" = "yF1bSrKq";
+            "file" = "litematica_container_filler-0.10.4-1.21.jar";
+            "hash" = "sha512-aZJCKWrepxHgFBCTkjZuH9eix/kAzO2jhN99+JwmswN61sJgL0snnRGouUsmvNMYr38NlkXSb2nBrE9LgK/BXw==";
+        };
+        _g1XCmzel = {
+            "id" = "g1XCmzel";
+            "file" = "litematica_container_filler-0.10.4-26.3.jar";
+            "hash" = "sha512-bsFf4CKa3BLNkZDTS1iTqJCMmKv0/uMloLE26QTYYFuND/2VJr2AIhMeqdOr/G9iULGH3LKVZeFIzdTpjV0iVA==";
+        };
+        _2962PMFA = {
+            "id" = "2962PMFA";
+            "file" = "litematica_container_filler-0.10.4-1.21.11.jar";
+            "hash" = "sha512-MzkBE7J9feHUgy2k6a3fafQybmIAqJ2v8JNqeh881A/E0o4eXZ2fc+HSPGG0etd/jutr/xLdqu+/xqGBqej5pw==";
+        };
+        _hTXeZHrh = {
+            "id" = "hTXeZHrh";
+            "file" = "litematica_container_filler-0.10.4-1.21.6.jar";
+            "hash" = "sha512-7BB25nvwY0PPJ444HaIsDATrHAqm8j1DXg8IKN50Ifl2QHWmeV4NBk4vRVFyjEAaIwuoS+NSoqzxH5HcgqjrcA==";
+        };
+        _rRRVnUOa = {
+            "id" = "rRRVnUOa";
+            "file" = "litematica_container_filler-0.10.5-1.21.6.jar";
+            "hash" = "sha512-0291Kh2lmwTINxxNhowRolOAEBMgp1caVSmLQ6YpXnXjbS1OEZ4MpJBKgEacGc3ynuYCsUIyWMnVT0nNKJIu4g==";
+        };
+        _lJE4xfMp = {
+            "id" = "lJE4xfMp";
+            "file" = "litematica_container_filler-0.10.5-1.21.11.jar";
+            "hash" = "sha512-qpnS4LvEgJaXaHx0mFy1M7+NSlVYLEr1dFeNifts5AZwNS+4jclJ3Kfy9sMfzL4j0hM5YQXMZ9SxSWoH857N7Q==";
+        };
+        _wRacslgr = {
+            "id" = "wRacslgr";
+            "file" = "litematica_container_filler-0.10.5-26.1.jar";
+            "hash" = "sha512-fqhQ6D5+PkwfedJhsRiVJErF9+EBc5d5Qsr95sSCyy+WL3UspEmkIs552X4V8XNk3tc/sR526rveYZHyrZVqSw==";
+        };
+        _cyZqVmAg = {
+            "id" = "cyZqVmAg";
+            "file" = "litematica_container_filler-0.10.5-1.21.1.jar";
+            "hash" = "sha512-XmsRbknbhSV2veptWm+tcVEeZKpFAgEeTYKvh2ZPRhFIDfqNf558mPadOB6WGAeX7Q1e/iS4TpbQgAGHRqK5sQ==";
+        };
+        _MNr0Bdxy = {
+            "id" = "MNr0Bdxy";
+            "file" = "litematica_container_filler-0.10.5-1.21.jar";
+            "hash" = "sha512-nQpc3gv/7FhvLVHE12ZnnuOC/hUUBNEgn0EYC8jxhKfvWsxxUfwl9hZNwOHwFhfbp2HwnDnxNOe9iDby1WrApw==";
+        };
+        _gw6twK6v = {
+            "id" = "gw6twK6v";
+            "file" = "litematica_container_filler-0.10.5-26.3.jar";
+            "hash" = "sha512-Hq6lZgy1Igxhi2Sg1EHOCHQoZ+4rww0gQW/XgiUlOnoch3VNEF/NfmPDH3HzVnyFAByzwC1OsvH8mJdxqchMrA==";
+        };
+        _EqXS1bFD = {
+            "id" = "EqXS1bFD";
+            "file" = "litematica_container_filler-0.10.5-1.21.8.jar";
+            "hash" = "sha512-8WyDx5i1LdZWCLrWWP+S/vBC+x47iXdd4EpoTUZftFsSiUnoJNQPxMFfjoR7p3qh8Ea2/UsmJ/VfCWLIPj+F8w==";
+        };
+        _a22W0ihz = {
+            "id" = "a22W0ihz";
+            "file" = "litematica_container_filler-0.10.5-1.21.4.jar";
+            "hash" = "sha512-Rsd/M2RLl1Gv5UoKbVbOHa5CQsjXzw4vPw2D+ecZ9SotGaIf1fqpRNjKAkmhPLZEEqZpG4OI3EUefjcbNbdhtA==";
+        };
+        _PUZP2lfL = {
+            "id" = "PUZP2lfL";
+            "file" = "litematica_container_filler-0.10.5-1.21.10.jar";
+            "hash" = "sha512-NH6uNLuuqhJT/uTN+vFsBk/o+j7wrltGQTnP4LWwwP6G+lyIUQHRq0gYxlcJ/GG4/BpU+xiQPKY9fAiWfYDxBQ==";
+        };
+        _Pbzrg6Lq = {
+            "id" = "Pbzrg6Lq";
+            "file" = "litematica_container_filler-0.10.5-26.2.jar";
+            "hash" = "sha512-RnEILFezrh4EaEKoDm8ViGZh43O4on+ueeQ0lkboJTDFn56pTQmpHZAGEKHft95ewZpQQvfFWp2OOoXr6mhqqw==";
+        };
     in {
         "6UJphL0C" = _6UJphL0C;
         "wo3lw0Jd" = _wo3lw0Jd;
@@ -326,20 +426,41 @@ let
         "Bh2BgaIA" = _Bh2BgaIA;
         "PfhXm5y0" = _PfhXm5y0;
         "ewrVsmzl" = _ewrVsmzl;
-        "fabric-26.1" = _QulTodYY;
-        "fabric-26.1.1" = _QulTodYY;
-        "fabric-26.1.2" = _QulTodYY;
-        "fabric-1.21" = _X45RmAlz;
-        "fabric-1.21.7" = _QsrtiLv3;
-        "fabric-1.21.8" = _QsrtiLv3;
-        "fabric-1.21.5" = _PfhXm5y0;
-        "fabric-1.21.6" = _PfhXm5y0;
-        "fabric-1.21.11" = _vChdMEQr;
-        "fabric-1.21.1" = _LcUu0Neo;
-        "fabric-1.21.3" = _ewrVsmzl;
-        "fabric-1.21.4" = _ewrVsmzl;
-        "fabric-1.21.10" = _Bh2BgaIA;
-        "fabric-26.2" = _k2ldsiob;
+        "RH9VEmoh" = _RH9VEmoh;
+        "JvxS359O" = _JvxS359O;
+        "Da6VI4LX" = _Da6VI4LX;
+        "OMoI2Zbu" = _OMoI2Zbu;
+        "ThmFm3iu" = _ThmFm3iu;
+        "qIgTvB80" = _qIgTvB80;
+        "yF1bSrKq" = _yF1bSrKq;
+        "g1XCmzel" = _g1XCmzel;
+        "2962PMFA" = _2962PMFA;
+        "hTXeZHrh" = _hTXeZHrh;
+        "rRRVnUOa" = _rRRVnUOa;
+        "lJE4xfMp" = _lJE4xfMp;
+        "wRacslgr" = _wRacslgr;
+        "cyZqVmAg" = _cyZqVmAg;
+        "MNr0Bdxy" = _MNr0Bdxy;
+        "gw6twK6v" = _gw6twK6v;
+        "EqXS1bFD" = _EqXS1bFD;
+        "a22W0ihz" = _a22W0ihz;
+        "PUZP2lfL" = _PUZP2lfL;
+        "Pbzrg6Lq" = _Pbzrg6Lq;
+        "fabric-26.1" = _wRacslgr;
+        "fabric-26.1.1" = _wRacslgr;
+        "fabric-26.1.2" = _wRacslgr;
+        "fabric-1.21" = _MNr0Bdxy;
+        "fabric-1.21.7" = _EqXS1bFD;
+        "fabric-1.21.8" = _EqXS1bFD;
+        "fabric-1.21.5" = _rRRVnUOa;
+        "fabric-1.21.6" = _rRRVnUOa;
+        "fabric-1.21.11" = _lJE4xfMp;
+        "fabric-1.21.1" = _cyZqVmAg;
+        "fabric-1.21.3" = _a22W0ihz;
+        "fabric-1.21.4" = _a22W0ihz;
+        "fabric-1.21.10" = _PUZP2lfL;
+        "fabric-26.2" = _Pbzrg6Lq;
+        "fabric-26.3" = _gw6twK6v;
         "pkg-0.9.2-26.1" = _6UJphL0C;
         "pkg-0.9.2-1.21" = _wo3lw0Jd;
         "pkg-0.9.2-1.21.8.7" = _X6v6cwan;
@@ -389,7 +510,27 @@ let
         "pkg-0.10.3-1.21.10" = _Bh2BgaIA;
         "pkg-0.10.3-1.21.6" = _PfhXm5y0;
         "pkg-0.10.3-1.21.4" = _ewrVsmzl;
-        "default" = _ewrVsmzl;
+        "pkg-0.10.4-26.1" = _RH9VEmoh;
+        "pkg-0.10.4-1.21.8" = _JvxS359O;
+        "pkg-0.10.4-1.21.1" = _Da6VI4LX;
+        "pkg-0.10.4-1.21.10" = _OMoI2Zbu;
+        "pkg-0.10.4-1.21.4" = _ThmFm3iu;
+        "pkg-0.10.4-26.2" = _qIgTvB80;
+        "pkg-0.10.4-1.21" = _yF1bSrKq;
+        "pkg-0.10.4-26.3" = _g1XCmzel;
+        "pkg-0.10.4-1.21.11" = _2962PMFA;
+        "pkg-0.10.4-1.21.6" = _hTXeZHrh;
+        "pkg-0.10.5-1.21.6" = _rRRVnUOa;
+        "pkg-0.10.5-1.21.11" = _lJE4xfMp;
+        "pkg-0.10.5-26.1" = _wRacslgr;
+        "pkg-0.10.5-1.21.1" = _cyZqVmAg;
+        "pkg-0.10.5-1.21" = _MNr0Bdxy;
+        "pkg-0.10.5-26.3" = _gw6twK6v;
+        "pkg-0.10.5-1.21.8" = _EqXS1bFD;
+        "pkg-0.10.5-1.21.4" = _a22W0ihz;
+        "pkg-0.10.5-1.21.10" = _PUZP2lfL;
+        "pkg-0.10.5-26.2" = _Pbzrg6Lq;
+        "default" = _Pbzrg6Lq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematica-container-filler";

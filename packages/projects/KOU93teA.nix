@@ -136,6 +136,11 @@ let
             "file" = "§bVisible Powdered Snow 26.3.zip";
             "hash" = "sha512-SYgTZ52dcDAh7rIKdhDTcp+6EMdP5Icfmg7vby4mQAxAPMQrE1T7ttqy4M9zYqRGznbre14UZeHNJ+TuL9KWDA==";
         };
+        _slhah7EQ = {
+            "id" = "slhah7EQ";
+            "file" = "§bVisible Powdered Snow 26.4.zip";
+            "hash" = "sha512-MQ7EIEA6fshKfBXUVI6zqXeLQBTnPItKpYEBuTDxG1y3UuZl+BWeFzypQKbticnB8nsUFoZYNGPRkljoZ/aEdg==";
+        };
     in {
         "6XtkyIP4" = _6XtkyIP4;
         "YrqxlmCW" = _YrqxlmCW;
@@ -164,6 +169,7 @@ let
         "BKvR1S8l" = _BKvR1S8l;
         "ihEhkkdW" = _ihEhkkdW;
         "IdbZt1eG" = _IdbZt1eG;
+        "slhah7EQ" = _slhah7EQ;
         "minecraft-1.21.8" = _RyyhgyRY;
         "minecraft-1.21.9" = _deKo1trA;
         "minecraft-1.21.10" = _deKo1trA;
@@ -198,12 +204,13 @@ let
         "minecraft-26.1.2" = _BKvR1S8l;
         "minecraft-26.2" = _ihEhkkdW;
         "minecraft-26.3" = _IdbZt1eG;
+        "minecraft-26.4" = _slhah7EQ;
         "pkg-0.99" = _6XtkyIP4;
-        "pkg-1.0" = _y6t0etG5;
+        "pkg-1.0" = _slhah7EQ;
         "pkg-1.01" = _GiJk6cQs;
         "pkg-1.02" = _mvvuBvWD;
         "pkg-1.03" = _IdbZt1eG;
-        "default" = _IdbZt1eG;
+        "default" = _slhah7EQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "visible-blue-powdered-snow";

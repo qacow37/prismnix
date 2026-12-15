@@ -556,6 +556,16 @@ let
             "file" = "enderio-8.2.14-beta.jar";
             "hash" = "sha512-LvHj+GsR4azecmLsZCAvKya4f2fieFoo1ifrlms/TxPfb7JpQFfTrM7+e46SK2sXe3nXLnkczy7fWfCVeGzFvQ==";
         };
+        _Lh2nXYYM = {
+            "id" = "Lh2nXYYM";
+            "file" = "enderio-8.2.15-beta.jar";
+            "hash" = "sha512-de8b3Co69wrbYWg53Hwjd+GYug/vhfDwjZGBzLXbfpb6Mv131ybnl3Pp6c8Jnlb+E/O09lTX2LRCdd0tbUK1rA==";
+        };
+        _PobkdAts = {
+            "id" = "PobkdAts";
+            "file" = "enderio-9.0.8-alpha.jar";
+            "hash" = "sha512-L5E40jTOt7xTTnK6QRPQrHDW9frkW5jpdHW9BUrFUNBDwXVpu5Ba8nNgaQwIUhoNCfgm6sZc8t+t9ZbkdIPWYg==";
+        };
     in {
         "8hsUEFyr" = _8hsUEFyr;
         "fi9xUBqs" = _fi9xUBqs;
@@ -668,11 +678,13 @@ let
         "KUk8AN5v" = _KUk8AN5v;
         "N6zrKYgj" = _N6zrKYgj;
         "dwJgjnxp" = _dwJgjnxp;
+        "Lh2nXYYM" = _Lh2nXYYM;
+        "PobkdAts" = _PobkdAts;
         "forge-1.20.1" = _nJnmg29v;
         "forge-1.12.2" = _ozde4Meh;
         "neoforge-1.21" = _AzTCyAPX;
-        "neoforge-1.21.1" = _dwJgjnxp;
-        "neoforge-26.1.2" = _N6zrKYgj;
+        "neoforge-1.21.1" = _Lh2nXYYM;
+        "neoforge-26.1.2" = _PobkdAts;
         "pkg-6.0.1-alpha" = _8hsUEFyr;
         "pkg-6.0.2-alpha" = _fi9xUBqs;
         "pkg-6.0.3-alpha" = _4FBAMXmR;
@@ -784,7 +796,9 @@ let
         "pkg-v8.2.13-beta" = _KUk8AN5v;
         "pkg-v9.0.7-alpha" = _N6zrKYgj;
         "pkg-v8.2.14-beta" = _dwJgjnxp;
-        "default" = _dwJgjnxp;
+        "pkg-v8.2.15-beta" = _Lh2nXYYM;
+        "pkg-v9.0.8-alpha" = _PobkdAts;
+        "default" = _PobkdAts;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enderio";

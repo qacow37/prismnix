@@ -1181,6 +1181,21 @@ let
             "file" = "Saros-Essentials-NeoForge-26.3-1.3.6.jar";
             "hash" = "sha512-6laZNqZkYVrMEsk/UeWUQymssBNkGx8mfixUmij6hpk5UEhERBFbMEuC6GLiZSdUhezrVQuVajUdJwVCnksvNg==";
         };
+        _27qLYTog = {
+            "id" = "27qLYTog";
+            "file" = "Saros-Essentials-Fabric-26.4-1.3.4.jar";
+            "hash" = "sha512-I7pnPgcwCaV00KVy1W6bOvsZ+9ZeUWfKkh/Ij3WDheMrdB/mrgw+hXkdHWrVvN0j0Vx2NAExnOQvsqcTuDAwRQ==";
+        };
+        _OdfPyidg = {
+            "id" = "OdfPyidg";
+            "file" = "Saros-Essentials-Forge-26.4-1.3.6.jar";
+            "hash" = "sha512-G0aRWrwhiYQsZQWhwe/RprcfYO5QoMw0NpBh8KWuOJ+6GJgWlqHx5Mpf/VbC4lfAjY9DTvqNXxhTbkYJMSDVqQ==";
+        };
+        _G4nPbdJx = {
+            "id" = "G4nPbdJx";
+            "file" = "Saros-Essentials-NeoForge-26.4-1.3.6.jar";
+            "hash" = "sha512-/VTB7fLt2EcCpfpQtsyp4l0O544crSmS84sLk3Yp9EBEP+UHtp9Wutc8yHxfVe7LEj0EtkvVjYE8ChZatr/kJg==";
+        };
     in {
         "DhGEXrXA" = _DhGEXrXA;
         "5sMT0avl" = _5sMT0avl;
@@ -1418,6 +1433,9 @@ let
         "aGhWFwzd" = _aGhWFwzd;
         "FfV1HPrm" = _FfV1HPrm;
         "7wVXUBZR" = _7wVXUBZR;
+        "27qLYTog" = _27qLYTog;
+        "OdfPyidg" = _OdfPyidg;
+        "G4nPbdJx" = _G4nPbdJx;
         "forge-1.12.2" = _mBHWSx5B;
         "forge-1.16.5" = _4CEQxwRH;
         "forge-1.20.1" = _TQMdg5as;
@@ -1442,6 +1460,7 @@ let
         "forge-26.1.2" = _rJbOYa2C;
         "forge-26.2" = _2P9WLedn;
         "forge-26.3" = _FfV1HPrm;
+        "forge-26.4" = _OdfPyidg;
         "fabric-1.16.5" = _bRRgQO22;
         "fabric-1.19.2" = _qjlpHVjh;
         "fabric-1.19.4" = _ejkUzZZo;
@@ -1459,6 +1478,7 @@ let
         "fabric-26.1.2" = _DKKoG721;
         "fabric-26.2" = _PCiYIjLX;
         "fabric-26.3" = _Q9OANw6o;
+        "fabric-26.4" = _27qLYTog;
         "neoforge-1.20.4" = _Iq9Qd1Jv;
         "neoforge-26.1" = _eohUphYo;
         "neoforge-26.1.1" = _BMnOowkg;
@@ -1467,6 +1487,7 @@ let
         "neoforge-26.2" = _OkXihRXi;
         "neoforge-1.20.1" = _xAZxsl2N;
         "neoforge-26.3" = _7wVXUBZR;
+        "neoforge-26.4" = _G4nPbdJx;
         "pkg-v0.1" = _orieDQOW;
         "pkg-v0.2" = _OjTi8aIZ;
         "pkg-v0.3" = _uxHBWDYg;
@@ -1523,11 +1544,11 @@ let
         "pkg-1.1.2" = _h2arndFc;
         "pkg-1.3.2-fabric-26.3" = _aXOH261a;
         "pkg-1.3.3-fabric-26.3" = _53c8qraZ;
-        "pkg-1.3.4" = _Q9OANw6o;
+        "pkg-1.3.4" = _27qLYTog;
         "pkg-1.3.5" = _aGhWFwzd;
         "pkg-1.3.6-forge-26.3" = _FfV1HPrm;
-        "pkg-1.3.6" = _7wVXUBZR;
-        "default" = _7wVXUBZR;
+        "pkg-1.3.6" = _G4nPbdJx;
+        "default" = _G4nPbdJx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-essentials";

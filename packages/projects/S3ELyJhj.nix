@@ -1406,6 +1406,16 @@ let
             "file" = "biology-dictionary-1.5.1-mc1.19.2-fabric.jar";
             "hash" = "sha512-sy9FQ+BZkOU+vU0bGr8liAcifQ00eGJoyrBUh2dHrr3jLBfLdIqXraozgMhtfhLhG+XHMwfxtsjDvUh15LBHIg==";
         };
+        _zf8AEOiX = {
+            "id" = "zf8AEOiX";
+            "file" = "biology-dictionary-1.5.1-beta-mc26.4-neoforge.jar";
+            "hash" = "sha512-93e8URe53bR/7QhtbJMhKGkBfcwuIPkFY8geiWOLOpTgFUS132aUsbPj0Y3Jw/3EKBwb6r4uXFxCMOWve/FQLQ==";
+        };
+        _gbHpzo6T = {
+            "id" = "gbHpzo6T";
+            "file" = "biology-dictionary-1.5.1-beta-mc26.4-fabric.jar";
+            "hash" = "sha512-LTuDSKeAhdm6WEQoDm5Fnef3lib6x9mVofPNWSX4fTjCeAEbmJcqiRFESWoOvemJA+XdMKA1aFIsRdHTmxzQ5w==";
+        };
     in {
         "rmNEHubR" = _rmNEHubR;
         "jV70aY6h" = _jV70aY6h;
@@ -1688,6 +1698,8 @@ let
         "BI84MfHR" = _BI84MfHR;
         "rOFZhSkT" = _rOFZhSkT;
         "5hyT7tWY" = _5hyT7tWY;
+        "zf8AEOiX" = _zf8AEOiX;
+        "gbHpzo6T" = _gbHpzo6T;
         "fabric-1.21.11" = _qVtRBoWF;
         "fabric-1.21.1" = _2bSnxi6S;
         "fabric-1.20.1" = _BI84MfHR;
@@ -1695,11 +1707,13 @@ let
         "fabric-26.2" = _pZBEmuVP;
         "fabric-26.3" = _tJz5WsC5;
         "fabric-1.19.2" = _5hyT7tWY;
+        "fabric-26.4" = _gbHpzo6T;
         "neoforge-1.21.11" = _DYobIhsv;
         "neoforge-1.21.1" = _JS6VDyKB;
         "neoforge-26.1.2" = _NQs40D2w;
         "neoforge-26.2" = _aAZAsgXL;
         "neoforge-26.3" = _sVXbwxok;
+        "neoforge-26.4" = _zf8AEOiX;
         "forge-1.20.1" = _Ru1HAmgt;
         "forge-1.19.2" = _rOFZhSkT;
         "pkg-0.5.0" = _rmNEHubR;
@@ -1983,7 +1997,9 @@ let
         "pkg-v1.5.1-mc1.20.1-fabric" = _BI84MfHR;
         "pkg-v1.5.1-mc1.19.2-forge" = _rOFZhSkT;
         "pkg-v1.5.1-mc1.19.2-fabric" = _5hyT7tWY;
-        "default" = _5hyT7tWY;
+        "pkg-v1.5.1-beta-mc26.4-neoforge" = _zf8AEOiX;
+        "pkg-v1.5.1-beta-mc26.4-fabric" = _gbHpzo6T;
+        "default" = _gbHpzo6T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biology-dictionary";

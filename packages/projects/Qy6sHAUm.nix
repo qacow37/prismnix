@@ -506,6 +506,21 @@ let
             "file" = "Saros-Better-Glass-NeoForge-26.3-1.15.jar";
             "hash" = "sha512-zThhggYusOxpx3eJLv+hL3/g3zSXavVikBx/FNWKBCQNpKEyX0tZux+eYudRelnePTfdCvNLSmCgB/McWZskhg==";
         };
+        _8X5g6Crt = {
+            "id" = "8X5g6Crt";
+            "file" = "Saros-Better-Glass-Fabric-26.4-1.13.jar";
+            "hash" = "sha512-qcS0y9cHl5ikv7DgMKwNl+ioaj0WXWaReK/TAnvFbpo3byEhcngB02lpF1aoIObmjSPDIzCpZgnFfR/1v+8o3g==";
+        };
+        _s4LQBXJc = {
+            "id" = "s4LQBXJc";
+            "file" = "Saros-Better-Glass-Forge-26.4-1.15.jar";
+            "hash" = "sha512-B9yN40IJ0/tIcm0O2Q1tuaXJhb+9Nuc9r8lzR+PCOvFfAaVAzoCL2TvYDUdCGU/gDz8Ww6X1meIilw4ymRXHng==";
+        };
+        _Y03eKy86 = {
+            "id" = "Y03eKy86";
+            "file" = "Saros-Better-Glass-NeoForge-26.4-1.15.jar";
+            "hash" = "sha512-LQtXaFvVlALJuWZ6qHOl9w+KNb8gRqFPJOafYHS6AL3eKbMw2aRVqumXjFjHGMhnzl7BA9pH16Td5mO7m0twNw==";
+        };
     in {
         "7LOaz5z2" = _7LOaz5z2;
         "jbCLmpDa" = _jbCLmpDa;
@@ -608,6 +623,9 @@ let
         "T6z7iapE" = _T6z7iapE;
         "sJs42mXG" = _sJs42mXG;
         "OWR3zTjz" = _OWR3zTjz;
+        "8X5g6Crt" = _8X5g6Crt;
+        "s4LQBXJc" = _s4LQBXJc;
+        "Y03eKy86" = _Y03eKy86;
         "forge-1.19.2" = _jbCLmpDa;
         "forge-1.20.1" = _ZVSKxcae;
         "forge-1.21.1" = _fR15KUnp;
@@ -625,18 +643,21 @@ let
         "forge-26.1.2" = _1KMFtkAB;
         "forge-26.2" = _XTjWKSA1;
         "forge-26.3" = _T6z7iapE;
+        "forge-26.4" = _s4LQBXJc;
         "fabric-1.20.1" = _8A3mZ5QD;
         "fabric-26.1" = _9cX1FGcy;
         "fabric-26.1.1" = _LxTD3TW5;
         "fabric-26.1.2" = _R8YUeMfE;
         "fabric-26.2" = _hKNYwNiT;
         "fabric-26.3" = _sJs42mXG;
+        "fabric-26.4" = _8X5g6Crt;
         "neoforge-26.1" = _ZhMtzmk5;
         "neoforge-26.1.1" = _tBJdyLVZ;
         "neoforge-26.1.2" = _NdKR8ERL;
         "neoforge-26.2" = _T7fbcglh;
         "neoforge-1.20.1" = _ZVSKxcae;
         "neoforge-26.3" = _OWR3zTjz;
+        "neoforge-26.4" = _Y03eKy86;
         "pkg-1.2" = _7LOaz5z2;
         "pkg-1.3" = _Sb8W4YDY;
         "pkg-2.1" = _ePmr7gWV;
@@ -668,13 +689,13 @@ let
         "pkg-1.11" = _hKNYwNiT;
         "pkg-1.12" = _ormdOAwr;
         "pkg-1.13-forge-26.3" = _5PaKzHLu;
-        "pkg-1.13" = _sJs42mXG;
+        "pkg-1.13" = _8X5g6Crt;
         "pkg-2.6" = _STw0Kz49;
         "pkg-2.7" = _Yg966nKg;
         "pkg-1.14" = _tqkuEb60;
         "pkg-2.8" = _ZVSKxcae;
-        "pkg-1.15" = _OWR3zTjz;
-        "default" = _OWR3zTjz;
+        "pkg-1.15" = _Y03eKy86;
+        "default" = _Y03eKy86;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-better-glass";

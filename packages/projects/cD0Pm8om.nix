@@ -131,6 +131,26 @@ let
             "file" = "dynamickeybinds-fabric-1.21.1-0.1.3.2+1.21.1.jar";
             "hash" = "sha512-34o3ECyOflD4QrlHj6/1YbSFZYPioUVui5Pl3ZgtT3Cm8YRU6KjmTyjplZhK6VIPK/qRclZv9uItOH6VDGD8FQ==";
         };
+        _zDyIacpN = {
+            "id" = "zDyIacpN";
+            "file" = "dynamickeybinds-neoforge-1.21.1-0.1.3.3+1.21.1.jar";
+            "hash" = "sha512-bs8rfL5iwspVAZ+5ImF4mSA2jKR3M9UJkBgvq5I3Emon0YJWccogktXqsHglX7YUKcM96PuRGgbG/8O4xAkrJw==";
+        };
+        _KGqSlo74 = {
+            "id" = "KGqSlo74";
+            "file" = "dynamickeybinds-fabric-1.21.1-0.1.3.3+1.21.1.jar";
+            "hash" = "sha512-hQ9wKdRliPirq8j5HjFwSYY0zW/CI8wvVyQff7lNV28A1qq356asGdPBnpqAIxgrTKL1A9L+UsS6z8MBCBv/6A==";
+        };
+        _9dhNvm8c = {
+            "id" = "9dhNvm8c";
+            "file" = "dynamickeybinds-fabric-1.20.1-0.1.3.3.jar";
+            "hash" = "sha512-gkC8/sg0qo75YfLS7jYGpjLje07AxylNYrqEQwSlynCrZIh180XcTbrPCukiiP45hzPCc984ZYCToDy5fD4dEA==";
+        };
+        _U2CI7OIJ = {
+            "id" = "U2CI7OIJ";
+            "file" = "dynamickeybinds-forge-1.20.1-0.1.3.3.jar";
+            "hash" = "sha512-StTPD083AL//snZ5treq0k5vh3DwjNC2tY5rhk3MLEdtyqEPDDBOPjHm8TcxSZ5vKmBs+XnBxb97Tcpym61nSg==";
+        };
     in {
         "RJErgOxa" = _RJErgOxa;
         "5jll74Kz" = _5jll74Kz;
@@ -158,11 +178,15 @@ let
         "Ywyg2tYy" = _Ywyg2tYy;
         "tlvzwj0A" = _tlvzwj0A;
         "wukuCNw2" = _wukuCNw2;
-        "forge-1.20.1" = _G2SmbQbf;
+        "zDyIacpN" = _zDyIacpN;
+        "KGqSlo74" = _KGqSlo74;
+        "9dhNvm8c" = _9dhNvm8c;
+        "U2CI7OIJ" = _U2CI7OIJ;
+        "forge-1.20.1" = _U2CI7OIJ;
         "neoforge-1.20.1" = _s0V9VIW7;
-        "neoforge-1.21.1" = _tlvzwj0A;
-        "fabric-1.20.1" = _Ywyg2tYy;
-        "fabric-1.21.1" = _wukuCNw2;
+        "neoforge-1.21.1" = _zDyIacpN;
+        "fabric-1.20.1" = _9dhNvm8c;
+        "fabric-1.21.1" = _KGqSlo74;
         "pkg-0.0.1" = _5jll74Kz;
         "pkg-0.0.2" = _GeXeTN8R;
         "pkg-0.0.3" = _xQiaxyY9;
@@ -181,7 +205,9 @@ let
         "pkg-0.1.3.1" = _TMZGRc86;
         "pkg-0.1.3.2" = _Ywyg2tYy;
         "pkg-0.1.3.2+1.21.1" = _wukuCNw2;
-        "default" = _wukuCNw2;
+        "pkg-0.1.3.3+1.21.1" = _KGqSlo74;
+        "pkg-0.1.3.3" = _U2CI7OIJ;
+        "default" = _U2CI7OIJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamickeybinds";

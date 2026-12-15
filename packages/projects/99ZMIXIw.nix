@@ -76,6 +76,31 @@ let
             "file" = "SkillSlots-1.21.1-Fabric-21.1.0.jar";
             "hash" = "sha512-5FzEqIT0CBl2ZBi5S+BJZnNdX2lAYkGxWyftBHx1yQrJrB0sWwtXh9V6p2eR/zPsHnnbtzxAFHM7ijGNDRLB3A==";
         };
+        _y3qnijCC = {
+            "id" = "y3qnijCC";
+            "file" = "SkillSlots-1.21.1-Fabric-21.1.1.jar";
+            "hash" = "sha512-0NxoNCsVjL3xTiswcryMw2Ls8JcK1dK54nwS8XOj8TUBcd/47dXvTOMAh8/1qQ59Cg9BAWtBzy1lck9085XgvA==";
+        };
+        _8I97VW96 = {
+            "id" = "8I97VW96";
+            "file" = "SkillSlots-26.1.2-Fabric-26.1.0.jar";
+            "hash" = "sha512-bupt0TLXZBHGnIh0kNAMEGD4+dPYU1EscsOVmDxx5EzCfC0k1XS/pUboulFOP8pn7n/lODuctzeKZnf3qNDVwg==";
+        };
+        _bxcp8hQE = {
+            "id" = "bxcp8hQE";
+            "file" = "SkillSlots-1.21.1-Fabric-21.1.2.jar";
+            "hash" = "sha512-vzUrZkCGEszCZ92G1R/u2HfpMEwYh8mRCNgnvHeOBm78O1QrvgArjVUIExtZZxIxh8T5uqVhTrpatqd5JoiYOQ==";
+        };
+        _W1y9QFIr = {
+            "id" = "W1y9QFIr";
+            "file" = "SkillSlots-1.21.1-Fabric-21.1.2.jar";
+            "hash" = "sha512-vzUrZkCGEszCZ92G1R/u2HfpMEwYh8mRCNgnvHeOBm78O1QrvgArjVUIExtZZxIxh8T5uqVhTrpatqd5JoiYOQ==";
+        };
+        _ANMmEjCM = {
+            "id" = "ANMmEjCM";
+            "file" = "SkillSlots-1.21.1-NeoForge-21.1.1.jar";
+            "hash" = "sha512-8QemTaNwo5vr2eB1685Fs/7XkNUM56kQNdqHInHNMPv54kq19N6IapXzawSfHto3c0PvDfSdLXsRB/ikDDDT5w==";
+        };
     in {
         "MfU3SApR" = _MfU3SApR;
         "oH1gv7r0" = _oH1gv7r0;
@@ -92,20 +117,33 @@ let
         "LLmPgLmQ" = _LLmPgLmQ;
         "cJedEapN" = _cJedEapN;
         "EbdCkSb6" = _EbdCkSb6;
+        "y3qnijCC" = _y3qnijCC;
+        "8I97VW96" = _8I97VW96;
+        "bxcp8hQE" = _bxcp8hQE;
+        "W1y9QFIr" = _W1y9QFIr;
+        "ANMmEjCM" = _ANMmEjCM;
         "fabric-1.19.2" = _yvQOXRVm;
         "fabric-1.20" = _cJedEapN;
         "fabric-1.20.1" = _cJedEapN;
-        "fabric-1.21.1" = _EbdCkSb6;
-        "fabric-1.21" = _EbdCkSb6;
+        "fabric-1.21.1" = _W1y9QFIr;
+        "fabric-1.21" = _W1y9QFIr;
+        "fabric-26.1.2" = _8I97VW96;
+        "fabric-26.1" = _8I97VW96;
+        "fabric-26.1.1" = _8I97VW96;
         "forge-1.19.2" = _BnbHew2x;
         "forge-1.20" = _LLmPgLmQ;
         "forge-1.20.1" = _LLmPgLmQ;
         "neoforge-1.20" = _LLmPgLmQ;
         "neoforge-1.20.1" = _LLmPgLmQ;
+        "neoforge-1.21.1" = _ANMmEjCM;
+        "neoforge-1.21" = _ANMmEjCM;
         "quilt-1.20" = _cJedEapN;
         "quilt-1.20.1" = _cJedEapN;
-        "quilt-1.21.1" = _EbdCkSb6;
-        "quilt-1.21" = _EbdCkSb6;
+        "quilt-1.21.1" = _W1y9QFIr;
+        "quilt-1.21" = _W1y9QFIr;
+        "quilt-26.1.2" = _8I97VW96;
+        "quilt-26.1" = _8I97VW96;
+        "quilt-26.1.1" = _8I97VW96;
         "pkg-1.0.4" = _oH1gv7r0;
         "pkg-2.0.0" = _RwGPv4mW;
         "pkg-2.0.1" = _2pRo97wZ;
@@ -116,7 +154,11 @@ let
         "pkg-2.1.1+forge" = _LLmPgLmQ;
         "pkg-2.1.1+fabric" = _cJedEapN;
         "pkg-21.1.0+fabric" = _EbdCkSb6;
-        "default" = _EbdCkSb6;
+        "pkg-21.1.1+fabric" = _y3qnijCC;
+        "pkg-26.1.0+fabric" = _8I97VW96;
+        "pkg-21.1.2+fabric" = _W1y9QFIr;
+        "pkg-21.1.1+neoforge" = _ANMmEjCM;
+        "default" = _ANMmEjCM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skill-slots";

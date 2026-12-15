@@ -186,6 +186,11 @@ let
             "file" = "simpleskills-1.4.9.jar";
             "hash" = "sha512-kZVvQBQ1mK2yJWI6p/stcOsY+83xK0pzzlqeQrmRVEY4Ldt8kSfahRgapktv6pD0uYpCvJ20JUo8aZM5u6e1jQ==";
         };
+        _p7N5WLBH = {
+            "id" = "p7N5WLBH";
+            "file" = "simpleskills-1.5.0.jar";
+            "hash" = "sha512-2TKqAfKucr+pTEY45oUJgZP5dKzGOVsIodFdmjB+5RlUjgfL0T3T6HpQ4PSOzh2RILQymrLkav4pA4+tBypgSw==";
+        };
     in {
         "tYjeceJ1" = _tYjeceJ1;
         "QN8fmFf2" = _QN8fmFf2;
@@ -224,6 +229,7 @@ let
         "3xY38CYq" = _3xY38CYq;
         "3QWlSrQd" = _3QWlSrQd;
         "hjK56DvJ" = _hjK56DvJ;
+        "p7N5WLBH" = _p7N5WLBH;
         "fabric-1.21.4" = _L6JSvzRP;
         "fabric-25w37a" = _bQGHFKDX;
         "fabric-1.21.9-pre1" = _boxP62tU;
@@ -235,6 +241,7 @@ let
         "fabric-26.1.2" = _6bwrH4O4;
         "fabric-26.2" = _3QWlSrQd;
         "fabric-26.3" = _hjK56DvJ;
+        "fabric-26.4" = _p7N5WLBH;
         "pkg-1.0.0" = _tYjeceJ1;
         "pkg-1.0.1" = _QN8fmFf2;
         "pkg-1.0.2" = _Zw40pcWp;
@@ -272,7 +279,8 @@ let
         "pkg-1.4.7" = _3xY38CYq;
         "pkg-1.4.8" = _3QWlSrQd;
         "pkg-1.4.9" = _hjK56DvJ;
-        "default" = _hjK56DvJ;
+        "pkg-1.5.0" = _p7N5WLBH;
+        "default" = _p7N5WLBH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simpleskills";

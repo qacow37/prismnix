@@ -271,6 +271,46 @@ let
             "file" = "itemrestrictions-neoforge-22.1.0.jar";
             "hash" = "sha512-dlSTidQg6aTkV1jBuxhzekDPtFqfnDhiuRLXOa5qKdw1QpCJv3z9afyXz1BV/96rdvEXMEJeLc+Khn4HqDywnQ==";
         };
+        _HMCf2mYT = {
+            "id" = "HMCf2mYT";
+            "file" = "itemrestrictions-fabric-21.1.1.jar";
+            "hash" = "sha512-hrsjf3Lh61zA8P7J2Fw1Arwj2isfnLJK2djPjaMdqgHIinvV4bYgJ9hpqQGXHVy0jWz6EzNf9Q1TsbYLAMamOw==";
+        };
+        _IPl4yknE = {
+            "id" = "IPl4yknE";
+            "file" = "itemrestrictions-neoforge-21.1.1.jar";
+            "hash" = "sha512-HCzrKRx8HmrjWObqe/s/rAq89na5RkK7Nj2HNJy2QbatGtkw4ubf3vWhKIrLMZSKUUOuxF5fMN63t5b1LlsxUQ==";
+        };
+        _EubrvC0b = {
+            "id" = "EubrvC0b";
+            "file" = "itemrestrictions-neoforge-22.1.1.jar";
+            "hash" = "sha512-iXHu0E6X1kTrl1KSinZ3IhmERyZ10dyxBBqa1VGOWvfbl8OmcdfC+tlkUWOUNV4deA6/bkWiJZv+c4iJ+cb+kA==";
+        };
+        _N2cxiT0g = {
+            "id" = "N2cxiT0g";
+            "file" = "itemrestrictions-fabric-22.1.1.jar";
+            "hash" = "sha512-DSeUTSPlMSSTqKDPee3icHVIhOSbrXMT/RtypcOhVQLUelcSfiwfQ9AbDxFBkmuZ3E04vhoD6vdeXOUeOHlx5w==";
+        };
+        _SmXH1Q6U = {
+            "id" = "SmXH1Q6U";
+            "file" = "itemrestrictions-fabric-23.1.0.jar";
+            "hash" = "sha512-xgEHkSmDd99NfLFumHJfnY6ayb+ieIGm6bFZvbmq1aHhrjy0bQuKSOQjpUuYub9Uu3eBwta33eT3aAEEEjjhQg==";
+        };
+        _v1yN4hhD = {
+            "id" = "v1yN4hhD";
+            "file" = "itemrestrictions-neoforge-23.1.0.jar";
+            "hash" = "sha512-CrSzIwVtxnNObrXE2bU2+iNFuwLkJcMXQM9/TmNaOt+GrqRN8LWyapjr9z1AqL2nxZmeJZK2zSfN8rVn0zdUeQ==";
+        };
+        _IEs17e2h = {
+            "id" = "IEs17e2h";
+            "file" = "itemrestrictions-neoforge-20.1.4.jar";
+            "hash" = "sha512-OHe0em57ebwvmIWW+gtBZGys+X0YKmPiNNk1SboyzWPx+D6IDpoF0xFGBJhK2sCFtdIjWBgN+BYjH1v6+kF+Mg==";
+        };
+        _jqFSIwUr = {
+            "id" = "jqFSIwUr";
+            "file" = "itemrestrictions-fabric-20.1.4.jar";
+            "hash" = "sha512-dhTFQg+8msLx1HiZvLKsJyMuZAEW/Dr9NFhQL6JUzIza7H+y27IKyHPBZ9DySOVGuOypmUtwSyMIEEKgLgMqjw==";
+        };
     in {
         "5zK1ByVT" = _5zK1ByVT;
         "StIiDQS9" = _StIiDQS9;
@@ -326,6 +366,14 @@ let
         "xz7DtfIp" = _xz7DtfIp;
         "uH2yAe0r" = _uH2yAe0r;
         "u921YUEQ" = _u921YUEQ;
+        "HMCf2mYT" = _HMCf2mYT;
+        "IPl4yknE" = _IPl4yknE;
+        "EubrvC0b" = _EubrvC0b;
+        "N2cxiT0g" = _N2cxiT0g;
+        "SmXH1Q6U" = _SmXH1Q6U;
+        "v1yN4hhD" = _v1yN4hhD;
+        "IEs17e2h" = _IEs17e2h;
+        "jqFSIwUr" = _jqFSIwUr;
         "fabric-1.20.1" = _x2b2rkZD;
         "fabric-1.21" = _2UCGjLwS;
         "fabric-1.21.1" = _2UCGjLwS;
@@ -336,11 +384,12 @@ let
         "fabric-1.21.9" = _ohbzx9Q5;
         "fabric-1.21.10" = _ohbzx9Q5;
         "fabric-1.21.11" = _466hf0Pj;
-        "fabric-26.1" = _nMg3EuP9;
-        "fabric-26.1.1" = _nMg3EuP9;
-        "fabric-26.1.2" = _nMg3EuP9;
-        "fabric-26.2" = _xz7DtfIp;
-        "fabric-26.3" = _uH2yAe0r;
+        "fabric-26.1" = _jqFSIwUr;
+        "fabric-26.1.1" = _jqFSIwUr;
+        "fabric-26.1.2" = _jqFSIwUr;
+        "fabric-26.2" = _HMCf2mYT;
+        "fabric-26.3" = _N2cxiT0g;
+        "fabric-26.4" = _SmXH1Q6U;
         "forge-1.20.1" = _bKb3JgIY;
         "neoforge-1.21" = _8928VcTu;
         "neoforge-1.21.1" = _8928VcTu;
@@ -351,11 +400,12 @@ let
         "neoforge-1.21.9" = _Mrv5AjOG;
         "neoforge-1.21.10" = _Mrv5AjOG;
         "neoforge-1.21.11" = _4EnE8CHL;
-        "neoforge-26.1" = _zqNy7nje;
-        "neoforge-26.1.1" = _zqNy7nje;
-        "neoforge-26.1.2" = _zqNy7nje;
-        "neoforge-26.2" = _YbG30KD5;
-        "neoforge-26.3" = _u921YUEQ;
+        "neoforge-26.1" = _IEs17e2h;
+        "neoforge-26.1.1" = _IEs17e2h;
+        "neoforge-26.1.2" = _IEs17e2h;
+        "neoforge-26.2" = _IPl4yknE;
+        "neoforge-26.3" = _EubrvC0b;
+        "neoforge-26.4" = _v1yN4hhD;
         "pkg-1.1.2" = _StIiDQS9;
         "pkg-1.2" = _osDA8XES;
         "pkg-1.2.1-1.21" = _riLAO9ZF;
@@ -383,7 +433,11 @@ let
         "pkg-20.1.2" = _zqNy7nje;
         "pkg-21.1.0" = _xz7DtfIp;
         "pkg-22.1.0" = _u921YUEQ;
-        "default" = _u921YUEQ;
+        "pkg-21.1.1" = _IPl4yknE;
+        "pkg-22.1.1" = _N2cxiT0g;
+        "pkg-23.1.0" = _v1yN4hhD;
+        "pkg-20.1.4" = _jqFSIwUr;
+        "default" = _jqFSIwUr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "item-restrictions";

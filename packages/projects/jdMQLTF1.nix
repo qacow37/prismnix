@@ -41,6 +41,11 @@ let
             "file" = "PhazeClient-1.21.11-v1.2.jar";
             "hash" = "sha512-pXyVN0vQkTL8Hkhx0Ni0WB/tblFX7kc+tRiK58lBRQsIMlw60YiqcBkcVsMzlHF1pvIKXEi6NatXMZBeN8vlPA==";
         };
+        _D94wL8tg = {
+            "id" = "D94wL8tg";
+            "file" = "PhazeClient-v1.3.jar";
+            "hash" = "sha512-saZGxJAbf1ZkFEwDWrnnA4HGvAuDdkoLaIZrNXWJo39LZT2RBcR4Y5vBJrW5Bsg4RuNAfJBPfpfavCN2XJUESg==";
+        };
     in {
         "m7L87imw" = _m7L87imw;
         "MIb8X0wA" = _MIb8X0wA;
@@ -50,14 +55,16 @@ let
         "ve8ukfey" = _ve8ukfey;
         "ECAWhLO5" = _ECAWhLO5;
         "CpHL8DCC" = _CpHL8DCC;
-        "fabric-1.21.4" = _ECAWhLO5;
+        "D94wL8tg" = _D94wL8tg;
+        "fabric-1.21.4" = _D94wL8tg;
         "fabric-1.21.11" = _CpHL8DCC;
         "pkg-1.0.1" = _m7L87imw;
         "pkg-1.1" = _LLnmhn4n;
         "pkg-1.11" = _SPLCuDJ9;
         "pkg-1.12" = _ve8ukfey;
         "pkg-1.2" = _CpHL8DCC;
-        "default" = _CpHL8DCC;
+        "pkg-1.3" = _D94wL8tg;
+        "default" = _D94wL8tg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "phazeclient";

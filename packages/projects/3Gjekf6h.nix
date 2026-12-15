@@ -906,6 +906,31 @@ let
             "file" = "LifeSteal_quilt_mod.jar";
             "hash" = "sha512-sSUmPGOx/JlX/sRnDaXn6n0oiUWe7M0WFKt13rA+/NiB1k23FXjMHhgB33m1W9Ll48BkVCtWAQIUjhfaTh6T0w==";
         };
+        _fM25w09o = {
+            "id" = "fM25w09o";
+            "file" = "LifeSteal_datapack.zip";
+            "hash" = "sha512-hU0XH1XbnXCxoBkFrsSiU9hGaktj0PFUzJSsg5z+WmaFdfNti43GGRvRq1cLDskGT1h+yuWhNwukkrnXm4ZnFQ==";
+        };
+        _m5Dn3LNB = {
+            "id" = "m5Dn3LNB";
+            "file" = "LifeSteal_fabric_mod.jar";
+            "hash" = "sha512-HzGN5OHW8mwpHRfkN9yQMpGIfXbxZBZwVuckkhGlL9pGzE8VK2It4pr16XEyatjENEtNHp9zw9AUDxsRbsRBAA==";
+        };
+        _8ZqXuE2d = {
+            "id" = "8ZqXuE2d";
+            "file" = "LifeSteal_forge_mod.jar";
+            "hash" = "sha512-WJ88tF+uUWtpnxeFxjrPgUVoDks2OObw6k702xvvjP13S0NIApFRG24dW9cQCvNNrPoe4K//bsmYcXGPHFErcA==";
+        };
+        _i3mHulpZ = {
+            "id" = "i3mHulpZ";
+            "file" = "LifeSteal_neoforge_mod.jar";
+            "hash" = "sha512-/Pc7sn7nfY3W3GjDxt6r2vuk3PUp40to1a3/HxJHV3XIYSEXhq2l0hwIkIXOGfHv5sGn0Uq8rt91pOng2kp5xQ==";
+        };
+        _UKeR8A4C = {
+            "id" = "UKeR8A4C";
+            "file" = "LifeSteal_quilt_mod.jar";
+            "hash" = "sha512-C+i8L3V7Brd6XXnMBogj3nTgQC2AdaLNKvWDY0ypeHUeQ9O1B0RqotPhs1DweH5qFF6LCc5aIO0lGj2gJ1BfXg==";
+        };
     in {
         "ZuM0TMXn" = _ZuM0TMXn;
         "XT6b2Fa3" = _XT6b2Fa3;
@@ -1088,6 +1113,11 @@ let
         "42gZMIyA" = _42gZMIyA;
         "evCB1kIN" = _evCB1kIN;
         "7ETMCapG" = _7ETMCapG;
+        "fM25w09o" = _fM25w09o;
+        "m5Dn3LNB" = _m5Dn3LNB;
+        "8ZqXuE2d" = _8ZqXuE2d;
+        "i3mHulpZ" = _i3mHulpZ;
+        "UKeR8A4C" = _UKeR8A4C;
         "datapack-1.21" = _ZuM0TMXn;
         "datapack-1.21.1" = _ZuM0TMXn;
         "datapack-1.21.2" = _G1wAOMe4;
@@ -1134,6 +1164,7 @@ let
         "datapack-26.3-snapshot-7" = _n5P4b1Vk;
         "datapack-26.3-snapshot-8" = _n5P4b1Vk;
         "datapack-26.3" = _dc2NtoR8;
+        "datapack-26.4" = _fM25w09o;
         "fabric-1.21" = _XT6b2Fa3;
         "fabric-1.21.4" = _VuzznycG;
         "fabric-1.21.5" = _SOtfvf9Y;
@@ -1175,6 +1206,7 @@ let
         "fabric-26.3-snapshot-7" = _SOtfvf9Y;
         "fabric-26.3-snapshot-8" = _SOtfvf9Y;
         "fabric-26.3" = _QXgABU1F;
+        "fabric-26.4" = _m5Dn3LNB;
         "forge-1.21" = _XT6b2Fa3;
         "forge-1.21.4" = _VuzznycG;
         "forge-1.21.5" = _pPGm5aKe;
@@ -1216,6 +1248,7 @@ let
         "forge-26.3-snapshot-7" = _pPGm5aKe;
         "forge-26.3-snapshot-8" = _pPGm5aKe;
         "forge-26.3" = _42gZMIyA;
+        "forge-26.4" = _8ZqXuE2d;
         "quilt-1.21" = _XT6b2Fa3;
         "quilt-1.21.4" = _VuzznycG;
         "quilt-1.21.5" = _XudpKRPD;
@@ -1257,6 +1290,7 @@ let
         "quilt-26.3-snapshot-7" = _XudpKRPD;
         "quilt-26.3-snapshot-8" = _XudpKRPD;
         "quilt-26.3" = _7ETMCapG;
+        "quilt-26.4" = _UKeR8A4C;
         "neoforge-1.21.4" = _VuzznycG;
         "neoforge-1.21.5" = _Pg5LZbG4;
         "neoforge-25w21a" = _IJxEXfLq;
@@ -1297,6 +1331,7 @@ let
         "neoforge-26.3-snapshot-7" = _Pg5LZbG4;
         "neoforge-26.3-snapshot-8" = _Pg5LZbG4;
         "neoforge-26.3" = _evCB1kIN;
+        "neoforge-26.4" = _i3mHulpZ;
         "pkg-1.0.0" = _ZuM0TMXn;
         "pkg-1.0.0+mod" = _XT6b2Fa3;
         "pkg-1.1.0" = _G1wAOMe4;
@@ -1473,12 +1508,12 @@ let
         "pkg-2.5.1+forge" = _vfReCdfJ;
         "pkg-2.5.1+neoforge" = _aEuTpzFm;
         "pkg-2.5.1+quilt" = _sg5OSRiD;
-        "pkg-2.5.2" = _dc2NtoR8;
-        "pkg-2.5.2+fabric" = _QXgABU1F;
-        "pkg-2.5.2+forge" = _42gZMIyA;
-        "pkg-2.5.2+neoforge" = _evCB1kIN;
-        "pkg-2.5.2+quilt" = _7ETMCapG;
-        "default" = _7ETMCapG;
+        "pkg-2.5.2" = _fM25w09o;
+        "pkg-2.5.2+fabric" = _m5Dn3LNB;
+        "pkg-2.5.2+forge" = _8ZqXuE2d;
+        "pkg-2.5.2+neoforge" = _i3mHulpZ;
+        "pkg-2.5.2+quilt" = _UKeR8A4C;
+        "default" = _UKeR8A4C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lifestealfr";

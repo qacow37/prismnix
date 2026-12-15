@@ -241,6 +241,11 @@ let
             "file" = "nekoui-26.3-2.1.0-26100600-all.jar";
             "hash" = "sha512-fuGTeYWYwPPiR2qCgJGfNg14tr9Ra4aL336zK9Tja+jlbMRE9Okz6iJNz59NEZK5wCfgv+Pg2coytwN+SQ4QHg==";
         };
+        _GjsYP8Ar = {
+            "id" = "GjsYP8Ar";
+            "file" = "nekoui-26.4-2.1.0-26121500-Neo-all.jar";
+            "hash" = "sha512-4DOxDELVfGq65yJR0NJTHr2fKGeAe9I2roJxFmObCSGTH3gEh3CK3kqT5UU2iFNWHu+cRoc6AzuGmSLgdroo2A==";
+        };
     in {
         "GzrqGwOG" = _GzrqGwOG;
         "fxxMwucR" = _fxxMwucR;
@@ -290,6 +295,7 @@ let
         "XektIgGi" = _XektIgGi;
         "3NDPBM53" = _3NDPBM53;
         "rBWhqPCs" = _rBWhqPCs;
+        "GjsYP8Ar" = _GjsYP8Ar;
         "neoforge-1.21" = _jeyV8WAP;
         "neoforge-1.20.1" = _5NNHQ7NR;
         "neoforge-1.21.1" = _2oFdjyMV;
@@ -304,6 +310,7 @@ let
         "neoforge-26.1.2" = _mtVhxi1j;
         "neoforge-26.2" = _XektIgGi;
         "neoforge-26.3" = _3NDPBM53;
+        "neoforge-26.4" = _GjsYP8Ar;
         "forge-1.21" = _fxxMwucR;
         "forge-1.20.1" = _50yfPB1v;
         "forge-1.21.1" = _FzLsFeLA;
@@ -362,7 +369,8 @@ let
         "pkg-26.2-2.1.0-26083000-Neo" = _XektIgGi;
         "pkg-26.3-2.1.0-26100100-Neo" = _3NDPBM53;
         "pkg-26.3-2.1.0-26100600" = _rBWhqPCs;
-        "default" = _rBWhqPCs;
+        "pkg-26.4-2.1.0-26121500-Neo" = _GjsYP8Ar;
+        "default" = _GjsYP8Ar;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neko-ui";

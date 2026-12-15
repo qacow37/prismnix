@@ -2566,6 +2566,16 @@ let
             "file" = "chatnotify-fabric-3.105.0-beta.2+26.4-rc-1.jar";
             "hash" = "sha512-G1gwi99XGM/XPcXJ8d/+pYJ4iAKCTwTfjNlkFvBwtiTsveEHdCjpWEJ6QlsDu57dQS7eBwW5lWo7x0458ozDGw==";
         };
+        _4b0FWdLC = {
+            "id" = "4b0FWdLC";
+            "file" = "chatnotify-neoforge-3.105.0-beta.3+26.4.jar";
+            "hash" = "sha512-2tSgYoHHdXrQ2EvrkI1s5nCuwY74SL40ygmn+Peu2mayr05p5S3jZH5vLqxS1oCldBU2BYw66KwpqOxtwSvLog==";
+        };
+        _HzPfaZn6 = {
+            "id" = "HzPfaZn6";
+            "file" = "chatnotify-fabric-3.105.0-beta.3+26.4.jar";
+            "hash" = "sha512-8EP74gh4TwFq7CnLwJH34A5fZEFoQdReHoVy4Vlw2jxMtnHZuSA/uqiFyL9+O7HxeG1BSKsTNbVnogOiyb2hew==";
+        };
     in {
         "DpA7h1fc" = _DpA7h1fc;
         "m9I3HUG4" = _m9I3HUG4;
@@ -3080,6 +3090,8 @@ let
         "TAFDq37U" = _TAFDq37U;
         "4Z49UT7D" = _4Z49UT7D;
         "cStqtsZQ" = _cStqtsZQ;
+        "4b0FWdLC" = _4b0FWdLC;
+        "HzPfaZn6" = _HzPfaZn6;
         "fabric-1.19.3" = _DpA7h1fc;
         "fabric-1.19.4" = _m9I3HUG4;
         "fabric-1.20" = _vfXo8Wvn;
@@ -3116,6 +3128,7 @@ let
         "fabric-26.3-rc-3" = _wifhQgWZ;
         "fabric-26.3" = _oYrMD9JE;
         "fabric-26.4-rc-1" = _cStqtsZQ;
+        "fabric-26.4" = _HzPfaZn6;
         "forge-1.20" = _BNXgwjM1;
         "forge-1.20.1" = _SQJ0f4Ql;
         "forge-1.20.2" = _ep9MdlI4;
@@ -3144,6 +3157,7 @@ let
         "neoforge-26.1.2" = _cjfweHP7;
         "neoforge-26.2" = _WD2yRsn3;
         "neoforge-26.3" = _TAFDq37U;
+        "neoforge-26.4" = _4b0FWdLC;
         "quilt-1.20" = _uADDpUT1;
         "quilt-1.20.1" = _uADDpUT1;
         "quilt-1.20.2" = _oOVmniml;
@@ -3383,7 +3397,8 @@ let
         "pkg-3.104.2+26.3" = _TAFDq37U;
         "pkg-3.105.0-beta.1+26.4-rc-1" = _4Z49UT7D;
         "pkg-3.105.0-beta.2+26.4-rc-1" = _cStqtsZQ;
-        "default" = _cStqtsZQ;
+        "pkg-3.105.0-beta.3+26.4" = _HzPfaZn6;
+        "default" = _HzPfaZn6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chatnotify";

@@ -156,6 +156,46 @@ let
             "file" = "pvp-tweaks-1.9.4-mc1.21.11.jar";
             "hash" = "sha512-IZXMvq4tRqpAghBL6NFsTzZWQRRfGNihIIlD3dRyRGDkSkiB2Z87RuoMJ0mjPkHPpPCkUYrAgg0h0Ner6ld4RA==";
         };
+        _6nTDSGhd = {
+            "id" = "6nTDSGhd";
+            "file" = "pvp-tweaks-1.9.5-mc1.21.4-5.jar";
+            "hash" = "sha512-H2dQ68t7n8p74jgR+NpEGdiVSOit7iFyfWYcuyFMGp59dJxstdsNfzd88WJ6PH6Ecl7BokPQ6s0LojK+Z3TTKg==";
+        };
+        _NViFa5lQ = {
+            "id" = "NViFa5lQ";
+            "file" = "pvp-tweaks-1.9.5-mc1.21.6-8.jar";
+            "hash" = "sha512-yK0w1O30nBbwS4YWJn4HH6V4lNOgnICKpq4/3qjZffs5F9TvzsquG5hpOP6+QKoQBUhKUUVQclZLCppqiTjoWA==";
+        };
+        _4e7Lx9Dl = {
+            "id" = "4e7Lx9Dl";
+            "file" = "pvp-tweaks-1.9.5-mc1.21.9-10.jar";
+            "hash" = "sha512-izUwLC4mCyoJYwZDxewHL35Vqv1l6xwxb0LOo6+yQYV/RgF4tRBCAzh2peqa68ez1XPo5s+hWLJdAVFULfCZWQ==";
+        };
+        _TrUkgyRk = {
+            "id" = "TrUkgyRk";
+            "file" = "pvp-tweaks-1.9.5-mc1.21.11.jar";
+            "hash" = "sha512-ieyNqJf+CiwPzJhIHmU3+//Ph/lkveEGn2uAOlxf4+NWfVvrQxnZ3ImPJDtPRTsM2fJ7R+yX1q+//k7CJ88C7Q==";
+        };
+        _zXwG38Lc = {
+            "id" = "zXwG38Lc";
+            "file" = "pvp-tweaks-1.9.5-mc26.1.x.jar";
+            "hash" = "sha512-IwZXBg6KWkPuucM0emPQotihNAUZzzhKXtKgi8JrTdfhmA5XbO8m6hVCNMpw83WTB5t29IQsTXMlUGjlxZ9Cwg==";
+        };
+        _Mb7KRMAO = {
+            "id" = "Mb7KRMAO";
+            "file" = "pvp-tweaks-1.9.5-mc26.2.jar";
+            "hash" = "sha512-CG0kQwwSxWTI86kDRbXrb9oPxaXWltZPHLR1kjQH1RfArZsywFunY6TXzSI6r/jrkFpCXUw9nBXLKKGZSw7X8g==";
+        };
+        _ZNNRXVXy = {
+            "id" = "ZNNRXVXy";
+            "file" = "pvp-tweaks-1.9.5-mc26.3.jar";
+            "hash" = "sha512-9NX/cf441Evbl6F+4ubcfs8is95xs6oXSz8dDTL20kV3iYFI4usGGz7dVEmP+hxlyJ0POs5a6J++EzXzts69UQ==";
+        };
+        _u01HH7QC = {
+            "id" = "u01HH7QC";
+            "file" = "pvp-tweaks-1.9.5-mc26.4.jar";
+            "hash" = "sha512-w27XwJyJ401SWUwE0lcWEXijlchwKmH9SKBD9pQ/gCfg+C6n36y9jjYRsczHgQMazEEhOIn8SfO5vFdSnLUHLQ==";
+        };
     in {
         "tTsodOqE" = _tTsodOqE;
         "8vxW7sbh" = _8vxW7sbh;
@@ -188,19 +228,29 @@ let
         "v4bqksXk" = _v4bqksXk;
         "QDu6T34G" = _QDu6T34G;
         "xwzl1EsV" = _xwzl1EsV;
-        "fabric-1.21.11" = _xwzl1EsV;
-        "fabric-1.21.4" = _InHZB8Aw;
-        "fabric-1.21.5" = _1FgI8q6I;
-        "fabric-1.21.6" = _W6RWHKmz;
+        "6nTDSGhd" = _6nTDSGhd;
+        "NViFa5lQ" = _NViFa5lQ;
+        "4e7Lx9Dl" = _4e7Lx9Dl;
+        "TrUkgyRk" = _TrUkgyRk;
+        "zXwG38Lc" = _zXwG38Lc;
+        "Mb7KRMAO" = _Mb7KRMAO;
+        "ZNNRXVXy" = _ZNNRXVXy;
+        "u01HH7QC" = _u01HH7QC;
+        "fabric-1.21.11" = _TrUkgyRk;
+        "fabric-1.21.4" = _6nTDSGhd;
+        "fabric-1.21.5" = _6nTDSGhd;
+        "fabric-1.21.6" = _NViFa5lQ;
         "fabric-1.21.1" = _ltadbW9L;
-        "fabric-1.21.10" = _f7EmqeWK;
-        "fabric-1.21.9" = _m1ejpLCt;
-        "fabric-1.21.8" = _QIatZsaL;
-        "fabric-26.2" = _dG80Rd6I;
-        "fabric-26.1" = _6kpIZGCP;
-        "fabric-26.1.1" = _6kpIZGCP;
-        "fabric-26.1.2" = _6kpIZGCP;
-        "fabric-26.3" = _QDu6T34G;
+        "fabric-1.21.10" = _4e7Lx9Dl;
+        "fabric-1.21.9" = _4e7Lx9Dl;
+        "fabric-1.21.8" = _NViFa5lQ;
+        "fabric-26.2" = _Mb7KRMAO;
+        "fabric-26.1" = _zXwG38Lc;
+        "fabric-26.1.1" = _zXwG38Lc;
+        "fabric-26.1.2" = _zXwG38Lc;
+        "fabric-26.3" = _ZNNRXVXy;
+        "fabric-1.21.7" = _NViFa5lQ;
+        "fabric-26.4" = _u01HH7QC;
         "pkg-1.0.0-1.21.11" = _8vxW7sbh;
         "pkg-1.2.0-beta-1.21.11" = _B9HxB3a4;
         "pkg-1.4.0-1.21.11" = _UJefg2Ym;
@@ -229,7 +279,15 @@ let
         "pkg-1.9.4-mc26.1.x" = _6kpIZGCP;
         "pkg-1.9.4-mc1.21.11" = _xwzl1EsV;
         "pkg-1.9.4-mc26.3" = _QDu6T34G;
-        "default" = _xwzl1EsV;
+        "pkg-1.9.5-mc1.21.4-5" = _6nTDSGhd;
+        "pkg-1.9.5-mc1.21.6-8" = _NViFa5lQ;
+        "pkg-1.9.5-mc1.21.9-10" = _4e7Lx9Dl;
+        "pkg-1.9.5-mc1.21.11" = _TrUkgyRk;
+        "pkg-1.9.5-mc26.1.x" = _zXwG38Lc;
+        "pkg-1.9.5-mc26.2" = _Mb7KRMAO;
+        "pkg-1.9.5-mc26.3" = _ZNNRXVXy;
+        "pkg-1.9.5-mc26.4" = _u01HH7QC;
+        "default" = _u01HH7QC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pvptweak";

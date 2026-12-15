@@ -631,6 +631,16 @@ let
             "file" = "universalenchants-v21.1.9-mc1.21.1+fabric.jar";
             "hash" = "sha512-SbmPeEfRGMwt1772Iw48KMyTJmcJMCRAj6CoUJ7e4HQK+HpHCqAYv88kcobCg1r+wZm7ye64Kld8zUVHt60xog==";
         };
+        _qA3PmtrT = {
+            "id" = "qA3PmtrT";
+            "file" = "universalenchants-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-soiXaqz8xAARLH/hYCqhXLBAir2ukM3aSKSWsZ0A4k+tN44zFyJqJwWgnU05YhzlZy/JqF8iNJPdMWnH431i4Q==";
+        };
+        _AeJqLgqB = {
+            "id" = "AeJqLgqB";
+            "file" = "universalenchants-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-KeYoGy3bWmn0matZUaUy46NV5Gs32r33mFhT5LjC3vmpUXK0t8n2U8M+iNAL4cvdMho1yxjdR6T6TCUWuWyYgw==";
+        };
     in {
         "Psenknkv" = _Psenknkv;
         "jW5bYxcp" = _jW5bYxcp;
@@ -758,6 +768,8 @@ let
         "Lca6rYD9" = _Lca6rYD9;
         "J8SAgQe1" = _J8SAgQe1;
         "5z8ILEpC" = _5z8ILEpC;
+        "qA3PmtrT" = _qA3PmtrT;
+        "AeJqLgqB" = _AeJqLgqB;
         "forge-1.19.1" = _26Tz7Yq6;
         "forge-1.19.2" = _N4CkR58u;
         "forge-1.19.3" = _X8afYDno;
@@ -787,6 +799,7 @@ let
         "fabric-26.1.2" = _5mOqjnkG;
         "fabric-26.2" = _9LqYyyKp;
         "fabric-26.3" = _zgjiEZqZ;
+        "fabric-26.4" = _qA3PmtrT;
         "neoforge-1.21.1" = _J8SAgQe1;
         "neoforge-1.21.3" = _JbsZFdg7;
         "neoforge-1.21.4" = _NJ4eET3Q;
@@ -802,6 +815,7 @@ let
         "neoforge-26.1.2" = _f8fLiVLf;
         "neoforge-26.2" = _IxZdHgve;
         "neoforge-26.3" = _Lca6rYD9;
+        "neoforge-26.4" = _AeJqLgqB;
         "pkg-v4.0.0-1.19.1-Forge" = _Psenknkv;
         "pkg-v4.0.0-1.19.1-Fabric" = _jW5bYxcp;
         "pkg-v4.1.0-1.19.1-Forge" = _M7siuL8d;
@@ -907,7 +921,8 @@ let
         "pkg-26.2.2" = _IxZdHgve;
         "pkg-26.3.2" = _Lca6rYD9;
         "pkg-21.1.9" = _5z8ILEpC;
-        "default" = _5z8ILEpC;
+        "pkg-26.4.0" = _AeJqLgqB;
+        "default" = _AeJqLgqB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "universal-enchants";

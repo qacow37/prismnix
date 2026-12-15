@@ -76,6 +76,11 @@ let
             "file" = "Mizuno Eating Animation 2.5.zip";
             "hash" = "sha512-mCBBzz7cxDdqLMUcFJWSe+TcsQb9gA9tIvqK1iQD9Vv601Lc9DZ1VMDUh97G2/H82+vxkQlj6u12MGTW/6V/4g==";
         };
+        _nZGSbo2D = {
+            "id" = "nZGSbo2D";
+            "file" = "Mizuno Eating Animation 2.6.zip";
+            "hash" = "sha512-bomxgEWc2x1hbfLhTu3DEBcg/HjH/J4xAvJOl3OXMC+rQPE6EVNzWAYJCAP9MdOz+Z2l001b35slNTZKf4JKIQ==";
+        };
     in {
         "4gupoht8" = _4gupoht8;
         "wvyAq7Aq" = _wvyAq7Aq;
@@ -92,7 +97,8 @@ let
         "jBJp5d1i" = _jBJp5d1i;
         "PsdfZCGs" = _PsdfZCGs;
         "QFKQodT0" = _QFKQodT0;
-        "minecraft-1.21.4" = _QFKQodT0;
+        "nZGSbo2D" = _nZGSbo2D;
+        "minecraft-1.21.4" = _nZGSbo2D;
         "minecraft-1.19" = _Yr2PNrjG;
         "minecraft-1.19.1" = _Yr2PNrjG;
         "minecraft-1.19.2" = _Yr2PNrjG;
@@ -109,18 +115,19 @@ let
         "minecraft-1.21.1" = _Yr2PNrjG;
         "minecraft-1.21.2" = _Yr2PNrjG;
         "minecraft-1.21.3" = _Yr2PNrjG;
-        "minecraft-1.21.5" = _QFKQodT0;
-        "minecraft-1.21.6" = _QFKQodT0;
-        "minecraft-1.21.7" = _QFKQodT0;
-        "minecraft-1.21.8" = _QFKQodT0;
-        "minecraft-1.21.9" = _QFKQodT0;
-        "minecraft-1.21.10" = _QFKQodT0;
-        "minecraft-1.21.11" = _QFKQodT0;
-        "minecraft-26.1" = _QFKQodT0;
-        "minecraft-26.1.1" = _QFKQodT0;
-        "minecraft-26.1.2" = _QFKQodT0;
-        "minecraft-26.2" = _QFKQodT0;
-        "minecraft-26.3" = _QFKQodT0;
+        "minecraft-1.21.5" = _nZGSbo2D;
+        "minecraft-1.21.6" = _nZGSbo2D;
+        "minecraft-1.21.7" = _nZGSbo2D;
+        "minecraft-1.21.8" = _nZGSbo2D;
+        "minecraft-1.21.9" = _nZGSbo2D;
+        "minecraft-1.21.10" = _nZGSbo2D;
+        "minecraft-1.21.11" = _nZGSbo2D;
+        "minecraft-26.1" = _nZGSbo2D;
+        "minecraft-26.1.1" = _nZGSbo2D;
+        "minecraft-26.1.2" = _nZGSbo2D;
+        "minecraft-26.2" = _nZGSbo2D;
+        "minecraft-26.3" = _nZGSbo2D;
+        "minecraft-26.4" = _nZGSbo2D;
         "pkg-1.0" = _4gupoht8;
         "pkg-2.0" = _PGEOr83M;
         "pkg-2.1" = _MJhsktq3;
@@ -128,7 +135,8 @@ let
         "pkg-2.3" = _jBJp5d1i;
         "pkg-2.4" = _PsdfZCGs;
         "pkg-2.5" = _QFKQodT0;
-        "default" = _QFKQodT0;
+        "pkg-2.6" = _nZGSbo2D;
+        "default" = _nZGSbo2D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mizuno-eating-animation";

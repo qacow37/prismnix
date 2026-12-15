@@ -1181,6 +1181,16 @@ let
             "file" = "pets-mod-0.8.8-26.4-fabric.jar";
             "hash" = "sha512-BwKgcbbJEOIx2i0E/mMdjgjWagnnQRxosDiuE1w9rY4fFVFZaUaIY5j+6x26lxdfujC/b3tjPRGQNNVKMOTGzA==";
         };
+        _IUl93w67 = {
+            "id" = "IUl93w67";
+            "file" = "pets-mod-0.8.8-26.4-neo.jar";
+            "hash" = "sha512-FYu2UURDwuWmHBYD1HP3PGvDR7CZeuGKwLuFHEu0HbAfWYjuekhneuWYTZhMNMjRw2Hilvi7nms48k5gtL5yHw==";
+        };
+        _itNj5R0X = {
+            "id" = "itNj5R0X";
+            "file" = "pets-mod-0.8.8-26.4-java-agent.jar";
+            "hash" = "sha512-VJF8iFXTLD3SJVPesd7Th08sSUMLT6dMksH9SzitnYYimF1Lghh6ropKh2TeQL9cfOE00nql/dB0X4E1kLkrMw==";
+        };
     in {
         "QXwNiseV" = _QXwNiseV;
         "fNYBq9w9" = _fNYBq9w9;
@@ -1418,6 +1428,8 @@ let
         "h984ny2Q" = _h984ny2Q;
         "LMVhFkpw" = _LMVhFkpw;
         "QZc5IiUU" = _QZc5IiUU;
+        "IUl93w67" = _IUl93w67;
+        "itNj5R0X" = _itNj5R0X;
         "fabric-1.21.11" = _CPwFdYy0;
         "fabric-26.1" = _O9ZcoNMs;
         "fabric-26.1.1" = _O9ZcoNMs;
@@ -1551,6 +1563,7 @@ let
         "neoforge-1.20.3" = _vYFuVPmI;
         "neoforge-1.20.4" = _vYFuVPmI;
         "neoforge-26.3" = _h984ny2Q;
+        "neoforge-26.4" = _IUl93w67;
         "forge-1.21.2" = _U5ZhRFn2;
         "forge-1.21.3" = _U5ZhRFn2;
         "forge-1.21" = _GrbniITA;
@@ -1691,6 +1704,7 @@ let
         "java-agent-26.1.2" = _b3HHKYmt;
         "java-agent-26.2" = _TwXdnEM4;
         "java-agent-26.3" = _LMVhFkpw;
+        "java-agent-26.4" = _itNj5R0X;
         "rift-1.13" = _C2br3Y07;
         "liteloader-1.12.2" = _x3lSPArF;
         "liteloader-1.12.1" = _VeVLxdQE;
@@ -1736,6 +1750,7 @@ let
         "nilloader-26.1" = _b3HHKYmt;
         "nilloader-26.1.1" = _b3HHKYmt;
         "nilloader-26.1.2" = _b3HHKYmt;
+        "nilloader-26.4" = _itNj5R0X;
         "modloader-1.5.2" = _bJ4atTup;
         "babric-b1.7.3" = _v0KvreKu;
         "bta-babric-b1.7.3" = _3fnzpx53;
@@ -1969,7 +1984,9 @@ let
         "pkg-0.8.8-26.3-Neo" = _h984ny2Q;
         "pkg-0.8.8-26.3-Java-Agent" = _LMVhFkpw;
         "pkg-0.8.8-26.4-Fabric" = _QZc5IiUU;
-        "default" = _QZc5IiUU;
+        "pkg-0.8.8-26.4-Neo" = _IUl93w67;
+        "pkg-0.8.8-26.4-Java-Agent" = _itNj5R0X;
+        "default" = _itNj5R0X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pets-mod";

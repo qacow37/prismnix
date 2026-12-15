@@ -71,6 +71,11 @@ let
             "file" = "mixed_litter-1.2.2.jar";
             "hash" = "sha512-WUkrhDQJOfBqo020rTGBeFpNaedGHMArMOGYU9F+FQNjOOb7PNkK5zG9bwqFjAcoiEIOGCMMJumjCal/jvcAXA==";
         };
+        _DJrYKqKt = {
+            "id" = "DJrYKqKt";
+            "file" = "mixed_litter-1.2.3.jar";
+            "hash" = "sha512-H1FcICOQrN90eX9F4BCjrmDIBaIlqLlLmz9KUARwKI1iWrkbQ051a1xaKDqHyk9zosBIt/fLtiBxOl9I80bEfw==";
+        };
     in {
         "yYOMqptT" = _yYOMqptT;
         "Z8A2MmtW" = _Z8A2MmtW;
@@ -86,7 +91,8 @@ let
         "wKW5gGB4" = _wKW5gGB4;
         "uuqSppKD" = _uuqSppKD;
         "79yyzlTc" = _79yyzlTc;
-        "neoforge-1.21.1" = _79yyzlTc;
+        "DJrYKqKt" = _DJrYKqKt;
+        "neoforge-1.21.1" = _DJrYKqKt;
         "pkg-0.0.1" = _yYOMqptT;
         "pkg-0.0.2" = _Z8A2MmtW;
         "pkg-0.0.3" = _8ZmYISez;
@@ -101,7 +107,8 @@ let
         "pkg-1.2.0" = _wKW5gGB4;
         "pkg-1.2.1" = _uuqSppKD;
         "pkg-1.2.2" = _79yyzlTc;
-        "default" = _79yyzlTc;
+        "pkg-1.2.3" = _DJrYKqKt;
+        "default" = _DJrYKqKt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mixed-litter";

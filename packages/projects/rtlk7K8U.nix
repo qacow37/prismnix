@@ -91,6 +91,16 @@ let
             "file" = "tacz_refit-1.21.1-v0.06.1-HOTFIX.jar";
             "hash" = "sha512-FBIYqQjkJo0qn0Qt8LshBD2nziTxi4VCUT5kP8mY4c+KCqtMfjGSjL+4LDwJRC3vDRprFRk47bTtdV8NSY7vcg==";
         };
+        _wD9grXEg = {
+            "id" = "wD9grXEg";
+            "file" = "tacz_refit-1.20.1-v0.06.2.jar";
+            "hash" = "sha512-9o5oeSR04GlxtRf+JvVfqymTmyvZLb2AlR39t8DSIaEpu4QBRnUmuO4O1/3Dz3TbFZqFZEb3lbGrqTjSXdLoKw==";
+        };
+        _8K347unv = {
+            "id" = "8K347unv";
+            "file" = "tacz_refit-1.21.1-v0.06.2.jar";
+            "hash" = "sha512-iPrH8qBcG4R33v3Qcp8PR6eo1iMjpdDhQJJoQXa7gKWs5yO0W7Q0mQKEKtGTubRWCK1Jr5PXGEQhWIA07N5Prw==";
+        };
     in {
         "6eAYAdKu" = _6eAYAdKu;
         "qxj6MWPl" = _qxj6MWPl;
@@ -110,17 +120,19 @@ let
         "7jWqfpLr" = _7jWqfpLr;
         "x4qku1HN" = _x4qku1HN;
         "YaHhWic1" = _YaHhWic1;
-        "forge-1.20.1" = _x4qku1HN;
-        "forge-1.20.2" = _x4qku1HN;
-        "forge-1.20.3" = _x4qku1HN;
-        "forge-1.20.4" = _x4qku1HN;
-        "forge-1.20.5" = _x4qku1HN;
-        "forge-1.20.6" = _x4qku1HN;
+        "wD9grXEg" = _wD9grXEg;
+        "8K347unv" = _8K347unv;
+        "forge-1.20.1" = _wD9grXEg;
+        "forge-1.20.2" = _wD9grXEg;
+        "forge-1.20.3" = _wD9grXEg;
+        "forge-1.20.4" = _wD9grXEg;
+        "forge-1.20.5" = _wD9grXEg;
+        "forge-1.20.6" = _wD9grXEg;
         "forge-1.19.2" = _ZbySW9fj;
         "forge-1.19.3" = _ZbySW9fj;
         "forge-1.19.4" = _ZbySW9fj;
         "forge-1.18.2" = _aZzsHJtj;
-        "neoforge-1.21.1" = _YaHhWic1;
+        "neoforge-1.21.1" = _8K347unv;
         "pkg-0.0.1" = _6eAYAdKu;
         "pkg-0.0.2" = _qxj6MWPl;
         "pkg-0.0.3" = _4GZ5Wjdf;
@@ -130,7 +142,8 @@ let
         "pkg-0.05.1-HOTFIX" = _AWsy8JX0;
         "pkg-0.0.6" = _7jWqfpLr;
         "pkg-0.06.1-HOTFIX" = _YaHhWic1;
-        "default" = _YaHhWic1;
+        "pkg-0.06.2" = _8K347unv;
+        "default" = _8K347unv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-refit";

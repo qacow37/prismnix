@@ -206,6 +206,11 @@ let
             "file" = "farmtweaks-2.3b-26.1.jar";
             "hash" = "sha512-rtdj4oVHAFh3eORKSV8OzQonwwQP297wnBGGgEtueIw3p3GWqzZIRlQsXjq8VO45uPh/y2HIe31s2GXh4Fuqew==";
         };
+        _NFmOkMNG = {
+            "id" = "NFmOkMNG";
+            "file" = "farmtweaks-2.3b-26.4.jar";
+            "hash" = "sha512-6gLnuIz/PanEMKxjTlIbkvlmA1FHuUkTXu3oJs0hGqkw9iHMtB9iDFt6Nf7WwdtPlMokO4fxGnaOUWG/soqf6A==";
+        };
     in {
         "vgFwCTpy" = _vgFwCTpy;
         "J8pVNLes" = _J8pVNLes;
@@ -248,6 +253,7 @@ let
         "3MoE0Aj6" = _3MoE0Aj6;
         "dgTj9NNV" = _dgTj9NNV;
         "hprEz3Xw" = _hprEz3Xw;
+        "NFmOkMNG" = _NFmOkMNG;
         "fabric-1.20" = _sDmGL71X;
         "fabric-1.20.1" = _sDmGL71X;
         "fabric-1.20.2" = _pSJpJKTi;
@@ -272,6 +278,7 @@ let
         "fabric-26.1.2" = _hprEz3Xw;
         "fabric-26.2" = _hprEz3Xw;
         "fabric-26.3" = _dgTj9NNV;
+        "fabric-26.4" = _NFmOkMNG;
         "pkg-1.0+1.20" = _vgFwCTpy;
         "pkg-1.0+1.20.1" = _J8pVNLes;
         "pkg-1.0+1.20.2" = _XcMtpVKr;
@@ -313,7 +320,8 @@ let
         "pkg-2.3a-26.1-patch" = _3MoE0Aj6;
         "pkg-2.3b" = _dgTj9NNV;
         "pkg-2.3b-26.1" = _hprEz3Xw;
-        "default" = _hprEz3Xw;
+        "pkg-2.3b-26.4" = _NFmOkMNG;
+        "default" = _NFmOkMNG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "farmtweaks";

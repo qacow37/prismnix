@@ -286,6 +286,11 @@ let
             "file" = "MoreChiseledBookshelfVariants-1.8.2+26.3-Fabric.jar";
             "hash" = "sha512-W5tH12Y5oMS7DSbKrSGV4HC5E5I9hyothhiTIYr1cvgVkLlhquYMrP7PwuyanCAznqm4s7pWYyJfEJuV2O/UIw==";
         };
+        _33vYPAaF = {
+            "id" = "33vYPAaF";
+            "file" = "MoreChiseledBookshelfVariants-1.8.3+26.4-Fabric.jar";
+            "hash" = "sha512-aoSWR+Jro6J2j8Q2WcUbg60lsYYUC8PY5G9aPEOKeJpe/ufxwf+HrciZLgx1n9m55dGO7c6MiWlj5CLzkefnwg==";
+        };
     in {
         "GGecVY7m" = _GGecVY7m;
         "esCEmw08" = _esCEmw08;
@@ -344,6 +349,7 @@ let
         "IQtQPiON" = _IQtQPiON;
         "Wk8JJ9fU" = _Wk8JJ9fU;
         "qhUp5KRa" = _qhUp5KRa;
+        "33vYPAaF" = _33vYPAaF;
         "fabric-1.20.1" = _7aOEG6NK;
         "fabric-1.20.4" = _vmRC2eBm;
         "fabric-1.20.6" = _x36NpgHP;
@@ -428,6 +434,7 @@ let
         "fabric-26.3-snapshot-5" = _IuU32M4k;
         "fabric-26.3-snapshot-8" = _Wk8JJ9fU;
         "fabric-26.3" = _qhUp5KRa;
+        "fabric-26.4" = _33vYPAaF;
         "pkg-1.5.3" = _m7y9jGfs;
         "pkg-1.5.4" = _xWhWq8dl;
         "pkg-1.5.5" = _nIUb3omS;
@@ -446,7 +453,8 @@ let
         "pkg-1.8.0" = _IuU32M4k;
         "pkg-1.8.1" = _Wk8JJ9fU;
         "pkg-1.8.2" = _qhUp5KRa;
-        "default" = _qhUp5KRa;
+        "pkg-1.8.3" = _33vYPAaF;
+        "default" = _33vYPAaF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-chiseled-bookshelf-variants";

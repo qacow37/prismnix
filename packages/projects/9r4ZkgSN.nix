@@ -611,6 +611,36 @@ let
             "file" = "SimpleCopperPipes-2.2-mc26.3-fabric.jar";
             "hash" = "sha512-IdihfLrPAdJrEtl/2SNZRuCHC4e4tjny0Jn7rJmuVyGLtjOyWkxaywfXu3FdI7hot2eoDjZV3mRVNoV+vL3U0Q==";
         };
+        _Vne8CTTg = {
+            "id" = "Vne8CTTg";
+            "file" = "SimpleCopperPipes-mc1.21.6-2.0.8.jar";
+            "hash" = "sha512-ZAiy3ES1YzGrMN6dSdaTgAIBKbCf5iN6V9SHRJoGRfsoPgMrHoqcnMwwXQ6MaliP+EONnuZY80KvTDTgh5t2Cg==";
+        };
+        _x8wf8aXd = {
+            "id" = "x8wf8aXd";
+            "file" = "SimpleCopperPipes-mc1.21.5-2.0.7.jar";
+            "hash" = "sha512-f1uhqYQWeI820RO5/zGi0A3Ljb01pkn5udPs72AlNJxpqF0yQck3k4n8VyNBfsfCMvp7Sd2LVIOUp6isDtxsNA==";
+        };
+        _afigON0u = {
+            "id" = "afigON0u";
+            "file" = "SimpleCopperPipes-mc1.21.4-2.0.7.jar";
+            "hash" = "sha512-SFh1mEDIpoiqkowhQleFfESY2LQMUXthufz7Jpu9rQAXqq2KnATYlP5qHNjkqNuBLi2cDbUV+S5HLudlOJq9VA==";
+        };
+        _harFCbOd = {
+            "id" = "harFCbOd";
+            "file" = "SimpleCopperPipes-mc1.21.2-2.0.7.jar";
+            "hash" = "sha512-YAFVR4oLXsYKeIR6q3ofwframWJ42ln2iGVZvHHnokCb44c2SqqSpHhbOSU3+kV6E2806X6Z5QhB+EyBr1Eqng==";
+        };
+        _fqnHjgrV = {
+            "id" = "fqnHjgrV";
+            "file" = "SimpleCopperPipes-mc1.21.1-2.0.7.jar";
+            "hash" = "sha512-lBJo2LNykGqfu+Z84ukzUyIj+MIoihqkJ17h5d2JmCveWt8G9Fnqq5MEalL8XZfv+oQjcGiGfSkvgGX7KRpmwQ==";
+        };
+        _NzoJ6sem = {
+            "id" = "NzoJ6sem";
+            "file" = "SimpleCopperPipes-mc1.20.1-2.0.4.jar";
+            "hash" = "sha512-/hCu2PhTkbCA6aBKiKhBvI90LLT70WhHG96IbrFSPfOPzG8qSoZWRtgX5xIlWHP5o+ZDZ6fQ/mbVNtGkjykQJA==";
+        };
     in {
         "AQBkrhtl" = _AQBkrhtl;
         "Sx9X49lI" = _Sx9X49lI;
@@ -734,6 +764,12 @@ let
         "pvbF22k5" = _pvbF22k5;
         "L7DCDHvX" = _L7DCDHvX;
         "IKgKTKOE" = _IKgKTKOE;
+        "Vne8CTTg" = _Vne8CTTg;
+        "x8wf8aXd" = _x8wf8aXd;
+        "afigON0u" = _afigON0u;
+        "harFCbOd" = _harFCbOd;
+        "fqnHjgrV" = _fqnHjgrV;
+        "NzoJ6sem" = _NzoJ6sem;
         "fabric-1.18.1" = _gtuWYWeg;
         "fabric-1.18.2" = _f8hsWFFR;
         "fabric-1.19" = _Dv34ewqS;
@@ -756,21 +792,21 @@ let
         "fabric-1.20-rc1" = _q8DOigeD;
         "fabric-1.20" = _FKt8JNOd;
         "fabric-1.20.1-rc1" = _q8DOigeD;
-        "fabric-1.20.1" = _kUCsby3t;
+        "fabric-1.20.1" = _NzoJ6sem;
         "fabric-1.20.2" = _4qLWHaik;
         "fabric-1.20.4" = _aNc9MS3Y;
         "fabric-1.20.6" = _4X6dOYLU;
-        "fabric-1.21" = _OiCkwg79;
-        "fabric-1.21.1" = _OiCkwg79;
+        "fabric-1.21" = _fqnHjgrV;
+        "fabric-1.21.1" = _fqnHjgrV;
         "fabric-1.21.2-rc1" = _DvLSLBqQ;
         "fabric-1.21.2-rc2" = _DvLSLBqQ;
-        "fabric-1.21.2" = _9hdQnCMc;
-        "fabric-1.21.3" = _9hdQnCMc;
-        "fabric-1.21.4" = _eSc3BziT;
-        "fabric-1.21.5" = _loJugPYH;
-        "fabric-1.21.6" = _1hK4RC2l;
-        "fabric-1.21.7" = _1hK4RC2l;
-        "fabric-1.21.8" = _1hK4RC2l;
+        "fabric-1.21.2" = _harFCbOd;
+        "fabric-1.21.3" = _harFCbOd;
+        "fabric-1.21.4" = _afigON0u;
+        "fabric-1.21.5" = _x8wf8aXd;
+        "fabric-1.21.6" = _Vne8CTTg;
+        "fabric-1.21.7" = _Vne8CTTg;
+        "fabric-1.21.8" = _Vne8CTTg;
         "fabric-1.21.9" = _KdQWLAAi;
         "fabric-1.21.10" = _DpcnP84G;
         "fabric-1.21.11" = _uFf00jF4;
@@ -801,19 +837,19 @@ let
         "quilt-1.20-rc1" = _q8DOigeD;
         "quilt-1.20" = _FKt8JNOd;
         "quilt-1.20.1-rc1" = _q8DOigeD;
-        "quilt-1.20.1" = _kUCsby3t;
+        "quilt-1.20.1" = _NzoJ6sem;
         "quilt-1.20.2" = _Lwq9reXT;
         "quilt-1.21.2-rc1" = _DvLSLBqQ;
         "quilt-1.21.2-rc2" = _DvLSLBqQ;
-        "quilt-1.21.2" = _9hdQnCMc;
-        "quilt-1.21.3" = _9hdQnCMc;
-        "quilt-1.21" = _OiCkwg79;
-        "quilt-1.21.1" = _OiCkwg79;
-        "quilt-1.21.4" = _eSc3BziT;
-        "quilt-1.21.5" = _loJugPYH;
-        "quilt-1.21.6" = _1hK4RC2l;
-        "quilt-1.21.7" = _1hK4RC2l;
-        "quilt-1.21.8" = _1hK4RC2l;
+        "quilt-1.21.2" = _harFCbOd;
+        "quilt-1.21.3" = _harFCbOd;
+        "quilt-1.21" = _fqnHjgrV;
+        "quilt-1.21.1" = _fqnHjgrV;
+        "quilt-1.21.4" = _afigON0u;
+        "quilt-1.21.5" = _x8wf8aXd;
+        "quilt-1.21.6" = _Vne8CTTg;
+        "quilt-1.21.7" = _Vne8CTTg;
+        "quilt-1.21.8" = _Vne8CTTg;
         "quilt-1.21.9" = _KdQWLAAi;
         "quilt-1.21.10" = _DpcnP84G;
         "quilt-1.21.11" = _uFf00jF4;
@@ -947,7 +983,13 @@ let
         "pkg-2.2-mc26.2-neoforge" = _pvbF22k5;
         "pkg-2.2-mc26.3-neoforge" = _L7DCDHvX;
         "pkg-2.2-mc26.3-fabric" = _IKgKTKOE;
-        "default" = _IKgKTKOE;
+        "pkg-2.0.8-mc1.21.6" = _Vne8CTTg;
+        "pkg-2.0.7-mc1.21.5" = _x8wf8aXd;
+        "pkg-2.0.7-mc1.21.4" = _afigON0u;
+        "pkg-2.0.7-mc1.21.2" = _harFCbOd;
+        "pkg-2.0.7-mc1.21.1" = _fqnHjgrV;
+        "pkg-2.0.4-mc1.20.1" = _NzoJ6sem;
+        "default" = _NzoJ6sem;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-copper-pipes";

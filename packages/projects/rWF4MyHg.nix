@@ -41,6 +41,16 @@ let
             "file" = "westeroscraft-essentials-1.4.9.jar";
             "hash" = "sha512-tgpXWCZ2wQ5PwDylXjc2uC2VHa1pvg+EqSLNqiHjigE+SXdph9vLMUAuOovohLUevb4i+jCeXq7fgZcG6iIREg==";
         };
+        _ion1WDV7 = {
+            "id" = "ion1WDV7";
+            "file" = "westeroscraft-essentials-1.4.15.jar";
+            "hash" = "sha512-QJb+YJls0RRKP55T/VXT/vVDNsnb/F96snRu8nOuNU/S5oLAab13PnvNIV+MXx5WFtMvfrz1AAMSzFJ673JHpQ==";
+        };
+        _7hASXxwT = {
+            "id" = "7hASXxwT";
+            "file" = "westeroscraft-essentials-1.4.16+mc1.21.1.jar";
+            "hash" = "sha512-9cFC63QVe/fV1Wzbt5TYAWRPPRlONvTl8l37wGDLvJad1UY4JHcgCtUn1XourZavcdizWLYTDDfiUqd1U2RNIA==";
+        };
     in {
         "JO6n9mV6" = _JO6n9mV6;
         "gK2iuUov" = _gK2iuUov;
@@ -50,7 +60,9 @@ let
         "lHEEg3EX" = _lHEEg3EX;
         "BFN3bVk9" = _BFN3bVk9;
         "JiZC808z" = _JiZC808z;
-        "fabric-1.21.1" = _JiZC808z;
+        "ion1WDV7" = _ion1WDV7;
+        "7hASXxwT" = _7hASXxwT;
+        "fabric-1.21.1" = _7hASXxwT;
         "pkg-1.0.0" = _JO6n9mV6;
         "pkg-1.1.0" = _gK2iuUov;
         "pkg-1.3" = _Shd0Y6Md;
@@ -59,7 +71,9 @@ let
         "pkg-1.4.7" = _lHEEg3EX;
         "pkg-1.4.8" = _BFN3bVk9;
         "pkg-1.4.9" = _JiZC808z;
-        "default" = _JiZC808z;
+        "pkg-1.4.15" = _ion1WDV7;
+        "pkg-1.4.16+mc1.21.1" = _7hASXxwT;
+        "default" = _7hASXxwT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "westeroscraftessentials";

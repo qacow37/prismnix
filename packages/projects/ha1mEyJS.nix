@@ -541,6 +541,11 @@ let
             "file" = "PlayerAnimationLibMerged-1.3.0+mc.26.x.jar";
             "hash" = "sha512-9rPvdgOjSBm+nQmkRCgApawfuVHBQ2FDrX234sYmVCEKrfn+QJ7Jjn9CTpob2iU1/gNglVcROhyJL+9HpexyeQ==";
         };
+        _akwsPdPB = {
+            "id" = "akwsPdPB";
+            "file" = "PlayerAnimationLibMerged-1.3.1+mc.26.x.jar";
+            "hash" = "sha512-7weiIwh8LCZpqYVEQUcAs7bxPMgIUg3aUYqybtx4vceIdMvt+r2DguPlHqPg3K0lGDrZtGpPz10NenjQiiy6Yg==";
+        };
     in {
         "fGS0ECPY" = _fGS0ECPY;
         "9bojLvzT" = _9bojLvzT;
@@ -650,30 +655,31 @@ let
         "caGZhbw9" = _caGZhbw9;
         "edC6tpuF" = _edC6tpuF;
         "fN0Xg4Uq" = _fN0Xg4Uq;
+        "akwsPdPB" = _akwsPdPB;
         "fabric-1.21.7" = _mwkEvRa1;
         "fabric-1.21.8" = _dIf3Q9r1;
         "fabric-1.21.1" = _tDcfU8FO;
         "fabric-1.21.9" = _p8nawkdm;
         "fabric-1.21.10" = _p8nawkdm;
         "fabric-1.21.11" = _u2wJ7Ums;
-        "fabric-26.1" = _fN0Xg4Uq;
-        "fabric-26.1.1" = _fN0Xg4Uq;
-        "fabric-26.1.2" = _fN0Xg4Uq;
-        "fabric-26.2" = _fN0Xg4Uq;
-        "fabric-26.3" = _fN0Xg4Uq;
-        "fabric-26.4" = _fN0Xg4Uq;
+        "fabric-26.1" = _akwsPdPB;
+        "fabric-26.1.1" = _akwsPdPB;
+        "fabric-26.1.2" = _akwsPdPB;
+        "fabric-26.2" = _akwsPdPB;
+        "fabric-26.3" = _akwsPdPB;
+        "fabric-26.4" = _akwsPdPB;
         "neoforge-1.21.7" = _74vWa88e;
         "neoforge-1.21.8" = _QTilrphh;
         "neoforge-1.21.1" = _yjxtkvnD;
         "neoforge-1.21.9" = _Ciw2S8Ez;
         "neoforge-1.21.10" = _Ciw2S8Ez;
         "neoforge-1.21.11" = _v94kxJJD;
-        "neoforge-26.1" = _fN0Xg4Uq;
-        "neoforge-26.1.1" = _fN0Xg4Uq;
-        "neoforge-26.1.2" = _fN0Xg4Uq;
-        "neoforge-26.2" = _fN0Xg4Uq;
-        "neoforge-26.3" = _fN0Xg4Uq;
-        "neoforge-26.4" = _fN0Xg4Uq;
+        "neoforge-26.1" = _akwsPdPB;
+        "neoforge-26.1.1" = _akwsPdPB;
+        "neoforge-26.1.2" = _akwsPdPB;
+        "neoforge-26.2" = _akwsPdPB;
+        "neoforge-26.3" = _akwsPdPB;
+        "neoforge-26.4" = _akwsPdPB;
         "pkg-1.0.0" = _9bojLvzT;
         "pkg-1.0.1" = _bupKatjE;
         "pkg-1.0.4" = _KWs8YKn0;
@@ -716,7 +722,8 @@ let
         "pkg-1.1.13" = _v94kxJJD;
         "pkg-1.2.10" = _edC6tpuF;
         "pkg-1.3.0+mc.26.x" = _fN0Xg4Uq;
-        "default" = _fN0Xg4Uq;
+        "pkg-1.3.1+mc.26.x" = _akwsPdPB;
+        "default" = _akwsPdPB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "player-animation-library";

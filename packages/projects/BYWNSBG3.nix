@@ -51,6 +51,11 @@ let
             "file" = "PlayerListHeads-2.1-26.3.jar";
             "hash" = "sha512-JOByqMhPko/LN+w3ueCNf4S6RZ8JX+BXPCujURli231o+wJbIXBvPA+nT4HrwnyVGCqKwpyWWnT2IQS6whqpTg==";
         };
+        _sxglEUu0 = {
+            "id" = "sxglEUu0";
+            "file" = "PlayerListHeads-2.1-26.4.jar";
+            "hash" = "sha512-SR+5QEGP/WBs8K7q2jgC3bHE3ygaugcG+CQ8yt1UAdCGothPT1058m+OxtlJjG1MyOvzMh7CIxjIiKQ8ea3+nw==";
+        };
     in {
         "8nU8NFBw" = _8nU8NFBw;
         "B943adMn" = _B943adMn;
@@ -62,6 +67,7 @@ let
         "enDbhRSI" = _enDbhRSI;
         "wMdbhFpV" = _wMdbhFpV;
         "knBacvGk" = _knBacvGk;
+        "sxglEUu0" = _sxglEUu0;
         "fabric-1.20.1" = _pWg5aHYC;
         "fabric-1.20.2" = _pWg5aHYC;
         "fabric-1.20.3" = _pWg5aHYC;
@@ -87,6 +93,7 @@ let
         "fabric-26.1.2" = _enDbhRSI;
         "fabric-26.2" = _wMdbhFpV;
         "fabric-26.3" = _knBacvGk;
+        "fabric-26.4" = _sxglEUu0;
         "forge-1.21" = _7Iioiony;
         "forge-1.21.1" = _7Iioiony;
         "forge-1.21.2" = _7Iioiony;
@@ -114,7 +121,8 @@ let
         "pkg-1.0" = _GwvFoVNe;
         "pkg-2.0" = _wMdbhFpV;
         "pkg-2.1-26.3" = _knBacvGk;
-        "default" = _knBacvGk;
+        "pkg-2.1-26.4" = _sxglEUu0;
+        "default" = _sxglEUu0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "playerlistheads";

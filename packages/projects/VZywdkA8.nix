@@ -456,6 +456,16 @@ let
             "file" = "potionring-neoforge-26.3-2.2.jar";
             "hash" = "sha512-z0UAD/WVtPiOktHP81pybZmdF2rnD+ckgzOeHz2iIlvtd90j/gOXqXBxYrnZplhhewFo2nLIrQ1NT5HySuXltw==";
         };
+        _Cezuc6AF = {
+            "id" = "Cezuc6AF";
+            "file" = "potionring-fabric-26.4-2.0.jar";
+            "hash" = "sha512-QgxjAGkppAFWPUtFH8G31MPiz8/v7EqQChYO1ddERMP1jKTOGaftb3K1868k2StR9O6vkNcZRoeeDvXPuapYaQ==";
+        };
+        _SmaUAwDR = {
+            "id" = "SmaUAwDR";
+            "file" = "potionring-neoforge-26.4-2.0.jar";
+            "hash" = "sha512-+UYRL3fzvVZLjLcvIj+IVJT4JPLDi9kzvz6VjVN4hfhRNCeyUFy7cWh0m1x8hsIf5e+SRi2oGiJ1T9jKPQsdzw==";
+        };
     in {
         "Qb410Kgf" = _Qb410Kgf;
         "bpyKXwnN" = _bpyKXwnN;
@@ -548,6 +558,8 @@ let
         "TlPlAg4p" = _TlPlAg4p;
         "p4ta3Xe1" = _p4ta3Xe1;
         "ltfRjU8o" = _ltfRjU8o;
+        "Cezuc6AF" = _Cezuc6AF;
+        "SmaUAwDR" = _SmaUAwDR;
         "fabric-1.19.3" = _lVttakVs;
         "fabric-1.19.4" = _lVttakVs;
         "fabric-1.19.2" = _WlijXVNS;
@@ -573,6 +585,7 @@ let
         "fabric-26.1.2" = _DN0hVjeF;
         "fabric-26.2" = _T9fIoRdp;
         "fabric-26.3" = _SnwHfaCY;
+        "fabric-26.4" = _Cezuc6AF;
         "forge-1.16.5" = _DE8RCxsc;
         "forge-1.18.2" = _JQCOllG5;
         "forge-1.19" = _AAve0aGz;
@@ -603,6 +616,7 @@ let
         "neoforge-26.1" = _tbldYpcU;
         "neoforge-26.2" = _VhT5fjrJ;
         "neoforge-26.3" = _ltfRjU8o;
+        "neoforge-26.4" = _SmaUAwDR;
         "pkg-1.19.3-1.0" = _Qb410Kgf;
         "pkg-1.19.2-1.1" = _iRs4PJj7;
         "pkg-1.19-1.1" = _NiqJ6LYU;
@@ -659,7 +673,8 @@ let
         "pkg-26.3-26.3-2.0" = _TlPlAg4p;
         "pkg-26.3-2.1" = _p4ta3Xe1;
         "pkg-26.3-2.2" = _ltfRjU8o;
-        "default" = _ltfRjU8o;
+        "pkg-26.4-2.0" = _SmaUAwDR;
+        "default" = _SmaUAwDR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "potion-ring-reforged";

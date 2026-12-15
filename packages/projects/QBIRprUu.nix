@@ -756,6 +756,16 @@ let
             "file" = "swbb-fabric-1.21.1-1.9.8-beta.jar";
             "hash" = "sha512-6MUO5ow9F8v85Cmn09gDoZkT0kfhqMt5tBONeuO3AunsLEnOMmfOedabXfo9dwrMPoM4+QAlZAkjnP+fm9BRmw==";
         };
+        _Q2WYmKv3 = {
+            "id" = "Q2WYmKv3";
+            "file" = "swbb-fabric-1.21.1-1.9.9-beta.jar";
+            "hash" = "sha512-jI03tg5Fvu8fDIzk5TAu9Zr+eYCzfk1cts6b6iOpsU6+Ayu2eJa39x0lHbj+Pm+ilF9lEtrtu8rkeRq+vvx0wQ==";
+        };
+        _3qqs9x7C = {
+            "id" = "3qqs9x7C";
+            "file" = "swbb-neoforge-1.21.1-1.9.9-beta.jar";
+            "hash" = "sha512-3gKvR6iuLKJRhViQ8Yk23bfHxUFG1RemOfcpg8cyWn75xAMXiefZkh3c+4yqIy+1ehbyMxeSV6f4rid2Bp0vrA==";
+        };
     in {
         "KjpK96yR" = _KjpK96yR;
         "6UpjzNXl" = _6UpjzNXl;
@@ -908,9 +918,11 @@ let
         "5iNHhMgT" = _5iNHhMgT;
         "XgXkT12Y" = _XgXkT12Y;
         "HXDH2eO6" = _HXDH2eO6;
+        "Q2WYmKv3" = _Q2WYmKv3;
+        "3qqs9x7C" = _3qqs9x7C;
         "fabric-1.20.2" = _6UpjzNXl;
-        "fabric-1.21.1" = _HXDH2eO6;
-        "neoforge-1.21.1" = _XgXkT12Y;
+        "fabric-1.21.1" = _Q2WYmKv3;
+        "neoforge-1.21.1" = _3qqs9x7C;
         "pkg-legacy-pswg-adventures-0.0.16" = _KjpK96yR;
         "pkg-legacy-pswg-adventures-0.0.24.1" = _6UpjzNXl;
         "pkg-0.5.0" = _zkjZpWRP;
@@ -988,7 +1000,8 @@ let
         "pkg-1.9.1-beta" = _YA1JJas7;
         "pkg-1.9.2-beta" = _5iNHhMgT;
         "pkg-1.9.8-beta" = _HXDH2eO6;
-        "default" = _HXDH2eO6;
+        "pkg-1.9.9-beta" = _3qqs9x7C;
+        "default" = _3qqs9x7C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "starwars-bb";

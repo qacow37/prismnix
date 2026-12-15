@@ -226,6 +226,31 @@ let
             "file" = "AccurateBlockPlacement-Reborn-1.4.9+mc-26.3-26.4.jar";
             "hash" = "sha512-TnmQFGpaIx3gf6efcy3TqyCTzkbqzXkUAsBRw3OJEB5+yJvmKGdovx/2ISNT/sMgwnfIhgHQ3j25ym7B4E5fYw==";
         };
+        _jq6cLPD0 = {
+            "id" = "jq6cLPD0";
+            "file" = "AccurateBlockPlacement-Reborn-1.4.10+mc-1.20.5-1.21.1.jar";
+            "hash" = "sha512-kOXQpoP6ASGNVM0n22RxVb1QZdGcIZxxX6svoiteO2B8jWlrWudF3jieTLtNQPO2l5/ejwxVypyKHohQ4SUE4Q==";
+        };
+        _LqZTQxMF = {
+            "id" = "LqZTQxMF";
+            "file" = "AccurateBlockPlacement-Reborn-1.4.10+mc-1.21.2-1.21.8.jar";
+            "hash" = "sha512-yBp1ivCLxquwN0P+AawtSiwy1ahaZLthXdIRxzwbyQn+jVgxTNGx0tqOXysOuv1TCBsVHB2ZmXbhYZlc/dXNLA==";
+        };
+        _JrUggq1d = {
+            "id" = "JrUggq1d";
+            "file" = "AccurateBlockPlacement-Reborn-1.4.10+mc-1.21.9-1.21.11.jar";
+            "hash" = "sha512-3nM1Yd7K1/wFzkWWceoYroYDgTQdOSx3TqWfyADopbAsrgw19ceoeEKRCHWhwIVWl+Yb0DX3PPzW4ghL36OQzA==";
+        };
+        _Y3gWNHll = {
+            "id" = "Y3gWNHll";
+            "file" = "AccurateBlockPlacement-Reborn-1.4.10+mc-26.1-26.2.jar";
+            "hash" = "sha512-2jCy6wkm9C+SjWpDPpsoRSYVE3BMve7OnBHEa7PeuMawUCqIfjow3Ei579Zr7THnAEdZJnjvDshF0nB1A8mqWg==";
+        };
+        _4FVvgJrm = {
+            "id" = "4FVvgJrm";
+            "file" = "AccurateBlockPlacement-Reborn-1.4.10+mc-26.3-26.4.jar";
+            "hash" = "sha512-yBu8EqFmaEwr93wTvhnANrSvI2p6FwPWtufUbj1fchXKdJn77aTPW/9wEnoIpms/IirkIaH7995DqFpdl3jfOw==";
+        };
     in {
         "iSmJRMh0" = _iSmJRMh0;
         "Jthlq5FP" = _Jthlq5FP;
@@ -272,6 +297,11 @@ let
         "GfWrpgzB" = _GfWrpgzB;
         "bQR5qyoO" = _bQR5qyoO;
         "wwJBKQ1d" = _wwJBKQ1d;
+        "jq6cLPD0" = _jq6cLPD0;
+        "LqZTQxMF" = _LqZTQxMF;
+        "JrUggq1d" = _JrUggq1d;
+        "Y3gWNHll" = _Y3gWNHll;
+        "4FVvgJrm" = _4FVvgJrm;
         "fabric-1.19" = _dHimNl5m;
         "fabric-1.19.1" = _dHimNl5m;
         "fabric-1.19.2" = _dHimNl5m;
@@ -282,27 +312,27 @@ let
         "fabric-1.20.2" = _dHimNl5m;
         "fabric-1.20.3" = _dHimNl5m;
         "fabric-1.20.4" = _dHimNl5m;
-        "fabric-1.20.5" = _rA95AHFG;
-        "fabric-1.20.6" = _rA95AHFG;
-        "fabric-1.21" = _rA95AHFG;
-        "fabric-1.21.1" = _rA95AHFG;
-        "fabric-1.21.3" = _VkMXEcPS;
-        "fabric-1.21.4" = _VkMXEcPS;
-        "fabric-1.21.2" = _VkMXEcPS;
-        "fabric-1.21.5" = _VkMXEcPS;
-        "fabric-1.21.6" = _VkMXEcPS;
-        "fabric-1.21.7" = _VkMXEcPS;
-        "fabric-1.21.8" = _VkMXEcPS;
+        "fabric-1.20.5" = _jq6cLPD0;
+        "fabric-1.20.6" = _jq6cLPD0;
+        "fabric-1.21" = _jq6cLPD0;
+        "fabric-1.21.1" = _jq6cLPD0;
+        "fabric-1.21.3" = _LqZTQxMF;
+        "fabric-1.21.4" = _LqZTQxMF;
+        "fabric-1.21.2" = _LqZTQxMF;
+        "fabric-1.21.5" = _LqZTQxMF;
+        "fabric-1.21.6" = _LqZTQxMF;
+        "fabric-1.21.7" = _LqZTQxMF;
+        "fabric-1.21.8" = _LqZTQxMF;
         "fabric-1.21.9-rc1" = _iOIMzP4x;
-        "fabric-1.21.9" = _L1pWce0K;
-        "fabric-1.21.10" = _L1pWce0K;
-        "fabric-1.21.11" = _L1pWce0K;
-        "fabric-26.1" = _GfWrpgzB;
-        "fabric-26.1.1" = _GfWrpgzB;
-        "fabric-26.1.2" = _GfWrpgzB;
-        "fabric-26.2" = _GfWrpgzB;
-        "fabric-26.3" = _wwJBKQ1d;
-        "fabric-26.4" = _wwJBKQ1d;
+        "fabric-1.21.9" = _JrUggq1d;
+        "fabric-1.21.10" = _JrUggq1d;
+        "fabric-1.21.11" = _JrUggq1d;
+        "fabric-26.1" = _Y3gWNHll;
+        "fabric-26.1.1" = _Y3gWNHll;
+        "fabric-26.1.2" = _Y3gWNHll;
+        "fabric-26.2" = _Y3gWNHll;
+        "fabric-26.3" = _4FVvgJrm;
+        "fabric-26.4" = _4FVvgJrm;
         "pkg-1.0.17" = _iSmJRMh0;
         "pkg-1.2" = _Jthlq5FP;
         "pkg-1.2.1" = _dHimNl5m;
@@ -332,7 +362,8 @@ let
         "pkg-1.4.7" = _fofTJCem;
         "pkg-1.4.8" = _bQR5qyoO;
         "pkg-1.4.9" = _wwJBKQ1d;
-        "default" = _wwJBKQ1d;
+        "pkg-1.4.10" = _4FVvgJrm;
+        "default" = _4FVvgJrm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "accurate-block-placement-reborn";

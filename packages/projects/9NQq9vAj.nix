@@ -401,6 +401,21 @@ let
             "file" = "Saros-Fruit-Trees-Fabric-1.20.1-3.0.2.jar";
             "hash" = "sha512-THiNOtY1cg4m2K3altulaABL5eh7/fc+sbaKdXtSioJnWQRxEJlLThEhKR0tVxaKi5ZHmGNhgK+u975Q8nbMaA==";
         };
+        _jAbmBG3Y = {
+            "id" = "jAbmBG3Y";
+            "file" = "Saros-Fruit-Trees-Fabric-26.4-3.2.6.jar";
+            "hash" = "sha512-U2NzaVk9x2f+CfA1CVgO04MdT4hrd8v5N7897p4SfCc+X1UKIkUSeVPYJq+B2ntSlggS2EYkbxe0IU9ZDLd17g==";
+        };
+        _tzt59pS5 = {
+            "id" = "tzt59pS5";
+            "file" = "Saros-Fruit-Trees-Forge-26.4-3.2.7.jar";
+            "hash" = "sha512-nKTKcv564+t/1Z2ML+AXw4/354kDCuu8LKqDs0adNn+Y4QT+JwNwHjJy0Tgf51wQz7rbh1qcA+8s59u1RQbRJw==";
+        };
+        _dX2cErka = {
+            "id" = "dX2cErka";
+            "file" = "Saros-Fruit-Trees-NeoForge-26.4-3.2.6.jar";
+            "hash" = "sha512-twZvNynlZzvlI2pmk765sPqQjxuBr/Lj0tU3EBcbKAn47/RWIT+y1WAzdJ4ruAag90w21elw8MfEVz+WKGPCbA==";
+        };
     in {
         "Tbptdk0V" = _Tbptdk0V;
         "aJX46Roe" = _aJX46Roe;
@@ -482,6 +497,9 @@ let
         "8xt5HiJw" = _8xt5HiJw;
         "vr6XU4ZU" = _vr6XU4ZU;
         "Qj1ww7xa" = _Qj1ww7xa;
+        "jAbmBG3Y" = _jAbmBG3Y;
+        "tzt59pS5" = _tzt59pS5;
+        "dX2cErka" = _dX2cErka;
         "forge-1.16.5" = _Tbptdk0V;
         "forge-1.18.2" = _aJX46Roe;
         "forge-1.19.2" = _JeVA1hrt;
@@ -504,6 +522,7 @@ let
         "forge-26.1.2" = _LMMpf0WT;
         "forge-26.2" = _fPmaid8i;
         "forge-26.3" = _I0wdwqfS;
+        "forge-26.4" = _tzt59pS5;
         "fabric-1.19.2" = _46lsz6Wt;
         "fabric-1.20.1" = _Qj1ww7xa;
         "fabric-26.1" = _oEAqMkKK;
@@ -511,6 +530,7 @@ let
         "fabric-26.1.2" = _ggLLQx4P;
         "fabric-26.2" = _k6DemuZJ;
         "fabric-26.3" = _8xt5HiJw;
+        "fabric-26.4" = _jAbmBG3Y;
         "quilt-1.19.2" = _46lsz6Wt;
         "quilt-1.20.1" = _VbOpe8qP;
         "neoforge-1.20.1" = _vr6XU4ZU;
@@ -521,6 +541,7 @@ let
         "neoforge-26.1.2" = _tvDJxwke;
         "neoforge-26.2" = _cYqI7e3t;
         "neoforge-26.3" = _bZnvaT4n;
+        "neoforge-26.4" = _dX2cErka;
         "pkg-2.1" = _vftFYeGG;
         "pkg-2.0" = _46lsz6Wt;
         "pkg-1.1" = _VbOpe8qP;
@@ -544,11 +565,12 @@ let
         "pkg-3.3" = _SU0HO1xJ;
         "pkg-1.0.4" = _cYqI7e3t;
         "pkg-3.2.5" = _7uzxHgL1;
-        "pkg-3.2.6" = _8xt5HiJw;
+        "pkg-3.2.6" = _dX2cErka;
         "pkg-3.2.7-forge-26.3" = _I0wdwqfS;
         "pkg-3.0.2" = _vr6XU4ZU;
         "pkg-3.0.2-fabric" = _Qj1ww7xa;
-        "default" = _Qj1ww7xa;
+        "pkg-3.2.7" = _tzt59pS5;
+        "default" = _dX2cErka;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-fruit-trees";

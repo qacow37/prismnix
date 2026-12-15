@@ -151,6 +151,16 @@ let
             "file" = "FishyAddons-2.1.8-mc26.3.jar";
             "hash" = "sha512-vPh32A8c9NepOmOFMx9aMbseCyuQAcgnGbNQhSK/QMHTetVvYxf01L0dDL3pQd6IQcP1luZLnQ0rWTbTkaZqzw==";
         };
+        _PKFvwJHR = {
+            "id" = "PKFvwJHR";
+            "file" = "FishyAddons-2.1.9-mc26.2.jar";
+            "hash" = "sha512-rR6q2qku+m08D00IVR8TYl3F1UJYlEpnfJvC/kYKdNNPZO60QXsgtHP9bNQSJ1dU5CHxiV2WuMnSRiLNqZXBNw==";
+        };
+        _4LaaFoFk = {
+            "id" = "4LaaFoFk";
+            "file" = "FishyAddons-2.1.9-mc26.3.jar";
+            "hash" = "sha512-2gui/1d2PVpaYDTVp2BAYbT9ottTkd7Tolhhe2E19vK6cLSsUSd1XpctIg1oYMr646HpCxRd3iDKSPG78Is7kw==";
+        };
     in {
         "K1EGsZF3" = _K1EGsZF3;
         "lPBzFg2w" = _lPBzFg2w;
@@ -182,13 +192,15 @@ let
         "g9xUCffG" = _g9xUCffG;
         "RtOUOoWa" = _RtOUOoWa;
         "ZPf1BTyV" = _ZPf1BTyV;
+        "PKFvwJHR" = _PKFvwJHR;
+        "4LaaFoFk" = _4LaaFoFk;
         "fabric-1.21.5" = _rCvPnEqr;
         "fabric-1.21.8" = _BfpSsn75;
         "fabric-1.21.10" = _lC0U9qli;
         "fabric-1.21.11" = _O2cH9Ci6;
         "fabric-26.1.2" = _g9xUCffG;
-        "fabric-26.2" = _RtOUOoWa;
-        "fabric-26.3" = _ZPf1BTyV;
+        "fabric-26.2" = _PKFvwJHR;
+        "fabric-26.3" = _4LaaFoFk;
         "pkg-2.0.2" = _K1EGsZF3;
         "pkg-2.0.3" = _lPBzFg2w;
         "pkg-2.0.4" = _YP50wTbu;
@@ -206,7 +218,8 @@ let
         "pkg-2.1.6" = _IDWRE6eQ;
         "pkg-2.1.7" = _WWbMczaN;
         "pkg-2.1.8" = _ZPf1BTyV;
-        "default" = _ZPf1BTyV;
+        "pkg-2.1.9" = _4LaaFoFk;
+        "default" = _4LaaFoFk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fishyaddons";

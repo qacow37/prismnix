@@ -116,6 +116,11 @@ let
             "file" = "PrettyPipes-1.22.1-all.jar";
             "hash" = "sha512-fjPcyM+Llpsgmy4LwDK2p0dM7z/eVGZb+sZ/snwDwybvZGlWZY/1x3MX70Pc+1WHeczJsY62nwa3bY0Svp8+Sw==";
         };
+        _R3NEf6uQ = {
+            "id" = "R3NEf6uQ";
+            "file" = "PrettyPipes-1.23.0-all.jar";
+            "hash" = "sha512-oQivH03Dqc8/CUeZzbQlnShpOq1MhdCgGE2voi3pKeDu0fFssQBk+2MdUv6+ziLlEOXr+eyOkmDKnRJf2lC7QQ==";
+        };
     in {
         "fWrVbGRN" = _fWrVbGRN;
         "k34E6ifa" = _k34E6ifa;
@@ -140,6 +145,7 @@ let
         "L3hOC6xW" = _L3hOC6xW;
         "lrhbGGSe" = _lrhbGGSe;
         "PJOPj4Jz" = _PJOPj4Jz;
+        "R3NEf6uQ" = _R3NEf6uQ;
         "forge-1.19.2" = _fWrVbGRN;
         "forge-1.16.3" = _k34E6ifa;
         "forge-1.16.4" = _k34E6ifa;
@@ -149,6 +155,7 @@ let
         "neoforge-1.20.1" = _LqsTdtjN;
         "neoforge-1.20.4" = _JSbh9eTX;
         "neoforge-1.21.1" = _PJOPj4Jz;
+        "neoforge-26.1.2" = _R3NEf6uQ;
         "pkg-1.13.6" = _fWrVbGRN;
         "pkg-1.9.8" = _k34E6ifa;
         "pkg-1.12.8" = _xu8G2q6R;
@@ -172,7 +179,8 @@ let
         "pkg-1.21.2" = _L3hOC6xW;
         "pkg-1.22.0" = _lrhbGGSe;
         "pkg-1.22.1" = _PJOPj4Jz;
-        "default" = _PJOPj4Jz;
+        "pkg-1.23.0" = _R3NEf6uQ;
+        "default" = _R3NEf6uQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pretty-pipes";

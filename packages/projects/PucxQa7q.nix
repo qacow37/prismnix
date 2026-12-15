@@ -636,6 +636,21 @@ let
             "file" = "Saros-Interactive-Blocks-Fabric-1.16.5-1.0.2.jar";
             "hash" = "sha512-lBFJHHjv5YpOogfeeN1ZnE3JzdxDWu/ClAqQbBxCljAJWs/J9VO4OAepUc9O3MGT8Fjk5CdJq5NzT/69RDKPOw==";
         };
+        _8HSux0Dr = {
+            "id" = "8HSux0Dr";
+            "file" = "Saros-Interactive-Blocks-Fabric-26.4-1.6.jar";
+            "hash" = "sha512-4yxvv9fNkhvTTqqci92iu74j84eQcWmNQHJ6WpX20rjky68jSua6CKUywHciCLnq+PEB614qoQsPYR0KShmuUA==";
+        };
+        _1s8UIDJ2 = {
+            "id" = "1s8UIDJ2";
+            "file" = "Saros-Interactive-Blocks-Forge-26.4-1.8.jar";
+            "hash" = "sha512-mmwFRt7XzHwXERLJfQ8IqFREIoeT2QBisOH0Q8oM0fpH+SMlSz0xXM23xlaiVnYWjV44dno4QWfsnLH38rfaDg==";
+        };
+        _DMqpfoSQ = {
+            "id" = "DMqpfoSQ";
+            "file" = "Saros-Interactive-Blocks-NeoForge-26.4-1.7.jar";
+            "hash" = "sha512-rZO+rV3HnLKcMv4nKRZFIjyJXhiA9f734xuMTnpI7AVu61xuUbbyvhmpCSqA2VxKJBVx2+X4ewXgbZVvsRtBLw==";
+        };
     in {
         "bbICU1Hq" = _bbICU1Hq;
         "4uhkmxgy" = _4uhkmxgy;
@@ -764,6 +779,9 @@ let
         "reZtE7YT" = _reZtE7YT;
         "rfg449Rf" = _rfg449Rf;
         "vTJ3KOds" = _vTJ3KOds;
+        "8HSux0Dr" = _8HSux0Dr;
+        "1s8UIDJ2" = _1s8UIDJ2;
+        "DMqpfoSQ" = _DMqpfoSQ;
         "forge-1.16.5" = _cJyOllvI;
         "forge-1.18.2" = _AjCIILmo;
         "forge-1.19.2" = _H0xd2NVw;
@@ -786,6 +804,7 @@ let
         "forge-26.1.2" = _JQdnTEtJ;
         "forge-26.2" = _zJNhqmxr;
         "forge-26.3" = _aVVVjGyF;
+        "forge-26.4" = _1s8UIDJ2;
         "fabric-1.16.5" = _vTJ3KOds;
         "fabric-1.18.2" = _rfg449Rf;
         "fabric-1.19.2" = _reZtE7YT;
@@ -802,6 +821,7 @@ let
         "fabric-26.1.2" = _fNMIb8N8;
         "fabric-26.2" = _NL0yjzoc;
         "fabric-26.3" = _AGAINxuH;
+        "fabric-26.4" = _8HSux0Dr;
         "neoforge-1.21.1" = _JPTjtc5n;
         "neoforge-26.1" = _fNSn9yqN;
         "neoforge-26.1.1" = _8mRyU54H;
@@ -809,6 +829,7 @@ let
         "neoforge-26.2" = _NsEfEnMJ;
         "neoforge-1.20.1" = _94zlBPKn;
         "neoforge-26.3" = _mhYGbA2l;
+        "neoforge-26.4" = _DMqpfoSQ;
         "pkg-1.0" = _lS3gKArC;
         "pkg-1.1" = _KZUWmZPz;
         "pkg-1.2" = _WjNzTtAS;
@@ -817,13 +838,14 @@ let
         "pkg-1.0.2" = _vTJ3KOds;
         "pkg-1.4" = _iudeISe5;
         "pkg-1.5" = _2izR7lGl;
-        "pkg-1.6" = _AGAINxuH;
-        "pkg-1.7" = _mhYGbA2l;
+        "pkg-1.6" = _8HSux0Dr;
+        "pkg-1.7" = _DMqpfoSQ;
         "pkg-1.8-forge-26.3" = _aVVVjGyF;
         "pkg-1.2.1" = _H0xd2NVw;
         "pkg-1.3.1" = _JPTjtc5n;
         "pkg-1.1.1" = _reZtE7YT;
-        "default" = _vTJ3KOds;
+        "pkg-1.8" = _1s8UIDJ2;
+        "default" = _DMqpfoSQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-interactive-blocks";

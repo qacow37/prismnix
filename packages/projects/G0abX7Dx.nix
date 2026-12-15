@@ -31,6 +31,11 @@ let
             "file" = "pureores-v2.0.1-1.21-fabric.jar";
             "hash" = "sha512-i6oD+FqRP4QqMSQ1uR+QNnznC2/JyfKb9wIxUj/04x+660p+5RjrMZhNn44SoUUV2Ru2AuXd3SL1n6gpj8AAgg==";
         };
+        _h1NcpoZf = {
+            "id" = "h1NcpoZf";
+            "file" = "PureOres-v1.0.4-1.20.1-Forge.jar";
+            "hash" = "sha512-qLBgKZ5hmMWB1a48tsDXYV3iopcH/yAcSrH9qySBexGPc7dQZ9S6hMlY7twR3lEFGgOCrjgjW0donPBAo1Iamg==";
+        };
     in {
         "EufDlaBx" = _EufDlaBx;
         "LYv9gyEp" = _LYv9gyEp;
@@ -38,6 +43,7 @@ let
         "Bu9TOBUn" = _Bu9TOBUn;
         "v09YMVYb" = _v09YMVYb;
         "xlbMefo8" = _xlbMefo8;
+        "h1NcpoZf" = _h1NcpoZf;
         "fabric-1.20.1" = _CYALjQB6;
         "fabric-1.20.2" = _CYALjQB6;
         "fabric-1.20.3" = _CYALjQB6;
@@ -50,14 +56,21 @@ let
         "quilt-1.20.4" = _CYALjQB6;
         "quilt-1.21" = _xlbMefo8;
         "quilt-1.21.1" = _xlbMefo8;
-        "forge-1.20.1" = _Bu9TOBUn;
+        "forge-1.20.1" = _h1NcpoZf;
+        "forge-1.20.6" = _h1NcpoZf;
+        "forge-1.20.5" = _h1NcpoZf;
+        "forge-1.20.4" = _h1NcpoZf;
+        "forge-1.20.3" = _h1NcpoZf;
+        "forge-1.20.2" = _h1NcpoZf;
+        "forge-1.20" = _h1NcpoZf;
         "neoforge-1.20.1" = _Bu9TOBUn;
         "pkg-1.0.1" = _EufDlaBx;
         "pkg-1.0.2" = _LYv9gyEp;
         "pkg-1.0.3" = _Bu9TOBUn;
         "pkg-2.0.0" = _v09YMVYb;
         "pkg-2.0.1" = _xlbMefo8;
-        "default" = _xlbMefo8;
+        "pkg-1.0.4" = _h1NcpoZf;
+        "default" = _h1NcpoZf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pureores";

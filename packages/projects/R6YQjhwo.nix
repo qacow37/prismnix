@@ -91,6 +91,11 @@ let
             "file" = "industrial-foregoing-souls-1.21.1-1.10.7.jar";
             "hash" = "sha512-B2bwJ+AV3WCb1luhlAUOZu2iw+J3S0Pc9Li5sR6zup9pZvNvyBpeLjx6gfkxmhM2lbh1UvfNWcr56EXOvvbu7w==";
         };
+        _GdnMCIOC = {
+            "id" = "GdnMCIOC";
+            "file" = "industrial-foregoing-souls-26.1.2-1.10.7.jar";
+            "hash" = "sha512-MPC2WVOMmDl+n3ugtwNjC/7U5LuK8HCnPXDhzzyOp39GznsE8QqqHey3lkyhGdmbhCPDltgOO0RgRXoSs8HGhg==";
+        };
     in {
         "CmSQtoDa" = _CmSQtoDa;
         "Ar3blHND" = _Ar3blHND;
@@ -110,9 +115,11 @@ let
         "hanGWRDd" = _hanGWRDd;
         "W81XF1jK" = _W81XF1jK;
         "I0j6WSTx" = _I0j6WSTx;
+        "GdnMCIOC" = _GdnMCIOC;
         "forge-1.20.1" = _hqextuN2;
         "neoforge-1.21" = _I0j6WSTx;
         "neoforge-1.21.1" = _I0j6WSTx;
+        "neoforge-26.1.2" = _GdnMCIOC;
         "pkg-1.0.0b" = _CmSQtoDa;
         "pkg-1.0.1" = _Ar3blHND;
         "pkg-1.0.2" = _bny60tPs;
@@ -131,7 +138,8 @@ let
         "pkg-1.21-1.10.5" = _hanGWRDd;
         "pkg-1.21-1.10.5-real2" = _W81XF1jK;
         "pkg-1.21-1.10.7" = _I0j6WSTx;
-        "default" = _I0j6WSTx;
+        "pkg-26.1" = _GdnMCIOC;
+        "default" = _GdnMCIOC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "industrial-foregoing-souls";

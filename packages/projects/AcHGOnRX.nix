@@ -366,6 +366,36 @@ let
             "file" = "seelescraft-1.4.0-fabric-26.4-snapshot.jar";
             "hash" = "sha512-sqdOzRdBRyGdIqkmif3W/nJjboiHCIBwE+ojhMQo94FS80JBDRxs8iEr1fpapGdZZkIPFGIXvebq1cpSQ0M2Sw==";
         };
+        _IB5b1rLx = {
+            "id" = "IB5b1rLx";
+            "file" = "seelescraft-1.4.1-forge-1.20.1.jar";
+            "hash" = "sha512-EfZaYvaZm0UW1rvRe8OpYi6x8sJoZbgiOAfci5ePCkWvgqSrug+nnvidv43M6bYy3FRODVREhPrPjfYU7vgxQA==";
+        };
+        _ps0YhBy1 = {
+            "id" = "ps0YhBy1";
+            "file" = "seelescraft-1.4.1-fabric-1.21.1.jar";
+            "hash" = "sha512-nqSAKBvRUobX6/KtINWz7pjLrivRNK372qxgx4AcMh9CQ4o4b8VAtI4LbwltL5owzlKGrHYTNkLiSUprDdVesQ==";
+        };
+        _aHtWEy0O = {
+            "id" = "aHtWEy0O";
+            "file" = "seelescraft-1.4.1-neoforge-1.21.1.jar";
+            "hash" = "sha512-P7vXNKrTbI+n4jbF2QrvjUDV2Vaup4zqtOOtXrEKWk1HdlHR0zizEoL3F5XtYFwDdZW+YeNp/9Dh5uUzPDQHGA==";
+        };
+        _xgTitHIU = {
+            "id" = "xgTitHIU";
+            "file" = "seelescraft-1.4.1-fabric-26.4.jar";
+            "hash" = "sha512-uONfgLBfkavhPbuqEqnyZGa0XypQrKorA2dqqNCNsICv3ZAzpg4c8lmvzKkF/wTSk0skOGf6l+Z7Cphi76XY6Q==";
+        };
+        _VRtKPeYr = {
+            "id" = "VRtKPeYr";
+            "file" = "seelescraft-1.4.1-neoforge-26.4.jar";
+            "hash" = "sha512-3TwzkxZg1hAfJ2vaqtyXqCET+n4KxjdAn4ftNeLqdx+o/YBcsN2HxMEaGgQIL97bwk1XulGFvDMReLfaCufTZw==";
+        };
+        _nCnAUKFm = {
+            "id" = "nCnAUKFm";
+            "file" = "seelescraft-1.4.1-fabric-1.20.1.jar";
+            "hash" = "sha512-EL1DqtJ24E3HdtQYQQXxYKr5+a4/V/ccXJKIsZzUtXR6Z9Yr0ObHZE95enstUk8jwNGY/ONB7eJqP++4Xnf4dw==";
+        };
     in {
         "RfrywNCP" = _RfrywNCP;
         "Ntird7Mz" = _Ntird7Mz;
@@ -440,7 +470,13 @@ let
         "AyzBFpu9" = _AyzBFpu9;
         "qMe0J712" = _qMe0J712;
         "MK8vWUmN" = _MK8vWUmN;
-        "neoforge-1.21.1" = _Qk9wKjs9;
+        "IB5b1rLx" = _IB5b1rLx;
+        "ps0YhBy1" = _ps0YhBy1;
+        "aHtWEy0O" = _aHtWEy0O;
+        "xgTitHIU" = _xgTitHIU;
+        "VRtKPeYr" = _VRtKPeYr;
+        "nCnAUKFm" = _nCnAUKFm;
+        "neoforge-1.21.1" = _aHtWEy0O;
         "neoforge-1.21.4" = _EXGxdien;
         "neoforge-1.21.11" = _sMwyq4mF;
         "neoforge-26.1" = _BXas0d90;
@@ -448,9 +484,10 @@ let
         "neoforge-26.1.2" = _bRCvLVdR;
         "neoforge-26.2" = _3IGdH7FM;
         "neoforge-26.3" = _t0ZiDcTM;
-        "forge-1.20.1" = _ziHgyKGD;
-        "fabric-1.20.1" = _eHBV9r3T;
-        "fabric-1.21.1" = _AyzBFpu9;
+        "neoforge-26.4" = _VRtKPeYr;
+        "forge-1.20.1" = _IB5b1rLx;
+        "fabric-1.20.1" = _nCnAUKFm;
+        "fabric-1.21.1" = _ps0YhBy1;
         "fabric-26.3" = _qMe0J712;
         "fabric-26.4-snapshot-1" = _MK8vWUmN;
         "fabric-26.4-snapshot-2" = _MK8vWUmN;
@@ -458,6 +495,7 @@ let
         "fabric-26.4-snapshot-4" = _MK8vWUmN;
         "fabric-26.4-snapshot-5" = _MK8vWUmN;
         "fabric-26.4-snapshot-6" = _MK8vWUmN;
+        "fabric-26.4" = _xgTitHIU;
         "pkg-1.0.0" = _RfrywNCP;
         "pkg-1.0.1" = _Ntird7Mz;
         "pkg-1.0.2" = _wd2aJqAy;
@@ -480,7 +518,8 @@ let
         "pkg-1.3.3" = _BRpUJvNy;
         "pkg-1.3.4" = _z6j2RnIG;
         "pkg-1.4.0" = _MK8vWUmN;
-        "default" = _MK8vWUmN;
+        "pkg-1.4.1" = _nCnAUKFm;
+        "default" = _nCnAUKFm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seelescraft";

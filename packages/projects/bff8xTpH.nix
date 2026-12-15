@@ -71,6 +71,11 @@ let
             "file" = "WaypointMod-1.4.3+mc26.2.jar";
             "hash" = "sha512-F9GqHBUavbLfLDQwBmrsT7of51hKz1FpeKlmtTqZBgn4djRJjsfuArSLbcx5wnP6uoXOhUGaPfq98tSM9/Hnkg==";
         };
+        _uT9n3yVV = {
+            "id" = "uT9n3yVV";
+            "file" = "WaypointMod-1.4.4+mc26.2.jar";
+            "hash" = "sha512-kKr0qjsl0n4g4EdQoWwZv3EfuzZdmLzLc3ZNz7YQuIBVhy+Y4JHDX8bc8dvZybAQ6LDGTdBUBtnnTHgnBB8jSw==";
+        };
     in {
         "cEitjNc6" = _cEitjNc6;
         "hZOU1Wul" = _hZOU1Wul;
@@ -86,12 +91,13 @@ let
         "sqzlbSrd" = _sqzlbSrd;
         "YgQ3exm9" = _YgQ3exm9;
         "WSpge1C5" = _WSpge1C5;
+        "uT9n3yVV" = _uT9n3yVV;
         "fabric-1.21.8" = _hZOU1Wul;
         "fabric-1.21.11" = _stZMRjQL;
         "fabric-26.1" = _Q7oavSM3;
         "fabric-26.1.1" = _Q7oavSM3;
         "fabric-26.1.2" = _Q7oavSM3;
-        "fabric-26.2" = _WSpge1C5;
+        "fabric-26.2" = _uT9n3yVV;
         "fabric-26.3" = _YgQ3exm9;
         "neoforge-1.21.11" = _CNzHHKKD;
         "pkg-1.0.0" = _CNzHHKKD;
@@ -103,7 +109,8 @@ let
         "pkg-1.4.2+mc26.2" = _sqzlbSrd;
         "pkg-1.4.2+mc26.3" = _YgQ3exm9;
         "pkg-1.4.3+mc26.2" = _WSpge1C5;
-        "default" = _WSpge1C5;
+        "pkg-1.4.4+mc26.2" = _uT9n3yVV;
+        "default" = _uT9n3yVV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "waypointmod";

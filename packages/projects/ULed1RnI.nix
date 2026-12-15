@@ -46,6 +46,11 @@ let
             "file" = "recipe-improvements-1.1.0+26.3.jar";
             "hash" = "sha512-00W6tuPp8dxz1MVFiZ28bHu3slmIgvAquNnZThNF4LxyBIPV/0aKLN6ytipem5qQR7jGgi3l7+JvO1qOaHnHSQ==";
         };
+        _anbGhZPB = {
+            "id" = "anbGhZPB";
+            "file" = "recipe-improvements-1.2.0+26.4.jar";
+            "hash" = "sha512-jM6oTYoZQ5R/M8oudGvmPyzsoLZxGiVRyW0W0kD8KN3egJbO6uTvnRz+lB+0V/qfUDnqOPt2JyB2ZblGmSIofg==";
+        };
     in {
         "zqDa6cjC" = _zqDa6cjC;
         "SPOdbviw" = _SPOdbviw;
@@ -56,12 +61,14 @@ let
         "E8X5Ji3Q" = _E8X5Ji3Q;
         "K9hUAwaL" = _K9hUAwaL;
         "P01j1bkQ" = _P01j1bkQ;
+        "anbGhZPB" = _anbGhZPB;
         "fabric-1.21.11" = _ZI8jb97b;
         "fabric-26.1" = _E8X5Ji3Q;
         "fabric-26.1.1" = _E8X5Ji3Q;
         "fabric-26.1.2" = _E8X5Ji3Q;
         "fabric-26.2" = _K9hUAwaL;
         "fabric-26.3" = _P01j1bkQ;
+        "fabric-26.4" = _anbGhZPB;
         "pkg-1.0.0+1.21.11" = _zqDa6cjC;
         "pkg-1.0.0+26.1" = _SPOdbviw;
         "pkg-1.0.0+26.2" = _wEH7u9ze;
@@ -71,7 +78,8 @@ let
         "pkg-1.1.0+26.1" = _E8X5Ji3Q;
         "pkg-1.1.0+26.2" = _K9hUAwaL;
         "pkg-1.1.0+26.3" = _P01j1bkQ;
-        "default" = _P01j1bkQ;
+        "pkg-1.2.0+26.4" = _anbGhZPB;
+        "default" = _anbGhZPB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "recipe-improvements";

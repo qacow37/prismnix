@@ -136,6 +136,11 @@ let
             "file" = "§6§lCC Click Sound §e§l26.1+.zip";
             "hash" = "sha512-2TwGj0z6UgCTSuEHG84wG8bZaCCaChkMI3vz/D+KUNK6QTEiMyipHUVlIuCebj8/xx6wI1y2Fa8JkgK/Xw/vTw==";
         };
+        _H1yqMxlY = {
+            "id" = "H1yqMxlY";
+            "file" = "§6§lCC Click Sound §e§l26.3+.zip";
+            "hash" = "sha512-QaOT4WkTgk4hiRiyEYvBxA8YzV0FgLtbDgqTHh2x4fUtdGGreAzR/OOgUK7LvwZOj6t7e2RtKsnP30J+fe+K1g==";
+        };
     in {
         "BCPcOtnY" = _BCPcOtnY;
         "a1yKoqsv" = _a1yKoqsv;
@@ -164,6 +169,7 @@ let
         "N5gKeUa1" = _N5gKeUa1;
         "EURBl1P3" = _EURBl1P3;
         "vYROATYq" = _vYROATYq;
+        "H1yqMxlY" = _H1yqMxlY;
         "minecraft-1.7.2" = _cqU7c4UL;
         "minecraft-1.7.3" = _cqU7c4UL;
         "minecraft-1.7.4" = _cqU7c4UL;
@@ -247,8 +253,9 @@ let
         "minecraft-26.1.1" = _vYROATYq;
         "minecraft-26.1.2" = _vYROATYq;
         "minecraft-26.2" = _vYROATYq;
-        "pkg-1.0" = _vYROATYq;
-        "default" = _vYROATYq;
+        "minecraft-26.3" = _H1yqMxlY;
+        "pkg-1.0" = _H1yqMxlY;
+        "default" = _H1yqMxlY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cookie-clicker-click-sound";

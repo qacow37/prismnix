@@ -226,6 +226,21 @@ let
             "file" = "arknights_endfield-1.3.2-1.21.1-beta.jar";
             "hash" = "sha512-f+9hrm7qFiQht2MBHVaMIqtf1UD6q7bFHFbbSNXNdynnp+NYWdJbW2qvKzflOizdwDEtq8vOn1h0ZxPXOY+abA==";
         };
+        _mZWs5Kh9 = {
+            "id" = "mZWs5Kh9";
+            "file" = "arknights_endfield-1.6.0-1.20.1-beta.jar";
+            "hash" = "sha512-sV7z3DoRtzZKiStTp6RJVZnz+7ab1dMZRDHB1XCIddlDR2qW1tYRuTywVB7b8irdc3OZUoFOCiZaBOAb+I9EEg==";
+        };
+        _QUjXusAN = {
+            "id" = "QUjXusAN";
+            "file" = "arknights_endfield-1.6.0-1.20.1-beta.jar";
+            "hash" = "sha512-1Y9nfDIvcvrsmmRalYT+sNi/RFVsg3iAwuk0zgLrf3z/2kgczwSxSORmo77B8LfV3yG73nGOZuXC/NVwxWiA6w==";
+        };
+        _kAdGkle8 = {
+            "id" = "kAdGkle8";
+            "file" = "arknights_endfield-1.6.0-1.21.1-beta.jar";
+            "hash" = "sha512-3ZYdvfFY4wNlLskEYrZ7iAgg7GIpLG92jtAVUH2fUem6CPlH1kqOkzo0oaYU0WCiSKE6vckqBQ7fX3sdaiWhrg==";
+        };
     in {
         "89VswudI" = _89VswudI;
         "GwPWfydX" = _GwPWfydX;
@@ -272,9 +287,12 @@ let
         "Uu4VnMZs" = _Uu4VnMZs;
         "VSEJTEZI" = _VSEJTEZI;
         "xpaiNxQR" = _xpaiNxQR;
-        "forge-1.20.1" = _VSEJTEZI;
-        "fabric-1.20.1" = _Uu4VnMZs;
-        "neoforge-1.21.1" = _xpaiNxQR;
+        "mZWs5Kh9" = _mZWs5Kh9;
+        "QUjXusAN" = _QUjXusAN;
+        "kAdGkle8" = _kAdGkle8;
+        "forge-1.20.1" = _QUjXusAN;
+        "fabric-1.20.1" = _mZWs5Kh9;
+        "neoforge-1.21.1" = _kAdGkle8;
         "pkg-0.1.0-1.20.1-beta" = _GwPWfydX;
         "pkg-0.1.1-1.20.1-beta-Forge" = _5dOPajna;
         "pkg-0.1.1-1.20.1-beta-Fabric" = _bHG3b24h;
@@ -319,7 +337,10 @@ let
         "pkg-1.3.2-1.20.1-beta-Fabric" = _Uu4VnMZs;
         "pkg-1.3.2-1.20.1-beta-Forge" = _VSEJTEZI;
         "pkg-1.3.2-1.21.1-beta-NeoForge" = _xpaiNxQR;
-        "default" = _xpaiNxQR;
+        "pkg-1.6.0-1.20.1-beta-Fabric" = _mZWs5Kh9;
+        "pkg-1.6.0-1.20.1-beta-Forge" = _QUjXusAN;
+        "pkg-1.6.0-1.21.1-beta-NeoForge" = _kAdGkle8;
+        "default" = _kAdGkle8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "endfield-industry";

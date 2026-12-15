@@ -236,6 +236,16 @@ let
             "file" = "energizedpowerbop-3.0.0+26.3.x-neoforge.jar";
             "hash" = "sha512-FvBQyVnDscgYFLvdRnpE+R5ClG7e3HqsKiHWY2GnkSLRR/csPtT+XQLI+gtJM7qxDm5BG7N1kCJW7NkRkYcpKA==";
         };
+        _iXeh3LuG = {
+            "id" = "iXeh3LuG";
+            "file" = "energizedpowerbop-3.0.0+26.4.x-fabric.jar";
+            "hash" = "sha512-/73X2hoct5O/lWK4PLBLH9prGkDgsvhZWpFw3PqHe8E0gutv+yubGtN/cLzX6gSwjWdh0OejJtorHwUP115U5g==";
+        };
+        _dpsDBFnT = {
+            "id" = "dpsDBFnT";
+            "file" = "energizedpowerbop-3.0.0+26.4.x-neoforge.jar";
+            "hash" = "sha512-I5u/3BLIMvf7kkuaNm4K7WXK3HR4grnOJiDjbuVoZd5XwFVjcNcxEmWLGHcdzidTP8hHoOmRm9UDGoYYDXwkYg==";
+        };
     in {
         "oso40B1G" = _oso40B1G;
         "YD6IarHK" = _YD6IarHK;
@@ -284,6 +294,8 @@ let
         "Ne4r9NsE" = _Ne4r9NsE;
         "x8jbHdOu" = _x8jbHdOu;
         "TqYpR03f" = _TqYpR03f;
+        "iXeh3LuG" = _iXeh3LuG;
+        "dpsDBFnT" = _dpsDBFnT;
         "fabric-1.21.1" = _ZwFxscPK;
         "fabric-1.20.1" = _4AjQKnvP;
         "fabric-1.21.3" = _KHZd6eSv;
@@ -300,6 +312,7 @@ let
         "fabric-26.1.2" = _igG9x5WT;
         "fabric-26.2" = _KyufkhTI;
         "fabric-26.3" = _x8jbHdOu;
+        "fabric-26.4" = _iXeh3LuG;
         "forge-1.19.2" = _YD6IarHK;
         "forge-1.20.1" = _qL59lqRn;
         "forge-1.20.2" = _Vbx8kL9l;
@@ -319,6 +332,7 @@ let
         "neoforge-26.1.2" = _OjtHr6On;
         "neoforge-26.2" = _Ne4r9NsE;
         "neoforge-26.3" = _TqYpR03f;
+        "neoforge-26.4" = _dpsDBFnT;
         "pkg-1.21.1-1.0.0-fabric" = _oso40B1G;
         "pkg-1.19.2-1.0.0-forge" = _YD6IarHK;
         "pkg-1.20.1-1.0.0-forge" = _Ivr76lkM;
@@ -366,7 +380,9 @@ let
         "pkg-3.0.0+26.2.x-neoforge" = _Ne4r9NsE;
         "pkg-3.0.0+26.3.x-fabric" = _x8jbHdOu;
         "pkg-3.0.0+26.3.x-neoforge" = _TqYpR03f;
-        "default" = _TqYpR03f;
+        "pkg-3.0.0+26.4.x-fabric" = _iXeh3LuG;
+        "pkg-3.0.0+26.4.x-neoforge" = _dpsDBFnT;
+        "default" = _dpsDBFnT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "energized-power-bop";

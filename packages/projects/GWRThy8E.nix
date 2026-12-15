@@ -76,6 +76,11 @@ let
             "file" = "Luster_v1.1.zip";
             "hash" = "sha512-E1uxy5NoT9+pTRDTBqP4sIQeT2i2kM/rn9YC+9t4dWdRPiDToWV96lvlVamRXFY3E7+9LUk66Ffgp71IDnudzw==";
         };
+        _THsGcRa8 = {
+            "id" = "THsGcRa8";
+            "file" = "Luster_v1.1a.zip";
+            "hash" = "sha512-ccbvwjLqH4S7k38U8fQxpzIcrfmM56mq+OMeRO/Co5NCA8XVDmiK40S4bF82W9litj6VcJv7/sBdRfF6uqVx4A==";
+        };
     in {
         "oOEnBI5q" = _oOEnBI5q;
         "SZrA7iNU" = _SZrA7iNU;
@@ -92,12 +97,14 @@ let
         "Kl4WIP97" = _Kl4WIP97;
         "5Rh1Fn3H" = _5Rh1Fn3H;
         "H7C4hVUb" = _H7C4hVUb;
-        "iris-1.21.11" = _H7C4hVUb;
-        "iris-26.1" = _H7C4hVUb;
-        "iris-26.1.1" = _H7C4hVUb;
-        "iris-26.1.2" = _H7C4hVUb;
-        "iris-26.2" = _H7C4hVUb;
-        "iris-26.3" = _H7C4hVUb;
+        "THsGcRa8" = _THsGcRa8;
+        "iris-1.21.11" = _THsGcRa8;
+        "iris-26.1" = _THsGcRa8;
+        "iris-26.1.1" = _THsGcRa8;
+        "iris-26.1.2" = _THsGcRa8;
+        "iris-26.2" = _THsGcRa8;
+        "iris-26.3" = _THsGcRa8;
+        "iris-26.4" = _THsGcRa8;
         "pkg-v5.0" = _o4HDjVfE;
         "pkg-v5.1" = _SZrA7iNU;
         "pkg-v5.2" = _Lms60I7J;
@@ -112,7 +119,8 @@ let
         "pkg-v1.0a" = _Kl4WIP97;
         "pkg-v1.0b" = _5Rh1Fn3H;
         "pkg-v1.1" = _H7C4hVUb;
-        "default" = _H7C4hVUb;
+        "pkg-v1.1a" = _THsGcRa8;
+        "default" = _THsGcRa8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "luster-shaders";

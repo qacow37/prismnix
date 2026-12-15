@@ -201,6 +201,16 @@ let
             "file" = "XaeroHeadTracker-2.3.0-forge-1.20.1.jar";
             "hash" = "sha512-abpKeA3e49yt43fS6YM1rVaF5LKiRO8Bth6QGmqJIcArz4t8Fr4v/B5/WRxpBEIgZlxxlp4p+K7SFKkP4nnocw==";
         };
+        _ymODuwXU = {
+            "id" = "ymODuwXU";
+            "file" = "XaeroHeadTracker-2.3.0-fabric-26.4.jar";
+            "hash" = "sha512-U2UAE55VhPSUJCRF69PEzoU5I53mZ5nvALN7UUBZOjRBhYNcK1+5D2UuyzPivGS4HfnVMMpzxIs0Oeimhxm+cw==";
+        };
+        _3EFqyBmP = {
+            "id" = "3EFqyBmP";
+            "file" = "XaeroHeadTracker-2.3.0-neoforge-26.4.jar";
+            "hash" = "sha512-wGeZy7A6ehBGIW/06qvj14ZPjqI3wfwllJwhIFIfIafz2Kjtbhj+S8VqPb7ORHJWHTdbuLKCxjXzVDtiYg8+0A==";
+        };
     in {
         "tTj6xisy" = _tTj6xisy;
         "3atAwocp" = _3atAwocp;
@@ -242,6 +252,8 @@ let
         "gIRtOAOg" = _gIRtOAOg;
         "rIkCojmo" = _rIkCojmo;
         "Zl5KeRHE" = _Zl5KeRHE;
+        "ymODuwXU" = _ymODuwXU;
+        "3EFqyBmP" = _3EFqyBmP;
         "fabric-26.2" = _AUlF7Rnv;
         "fabric-1.21.1" = _YNWOL0MA;
         "fabric-26.1.2" = _TSMuZAEv;
@@ -250,9 +262,11 @@ let
         "fabric-26.1.1" = _TSMuZAEv;
         "fabric-1.21.11" = _tQ0af9lP;
         "fabric-26.3" = _QGpQhGCb;
+        "fabric-26.4" = _ymODuwXU;
         "neoforge-26.2" = _dKt09RAP;
         "neoforge-1.21.1" = _rIkCojmo;
         "neoforge-26.3" = _gIRtOAOg;
+        "neoforge-26.4" = _3EFqyBmP;
         "forge-1.20.1" = _Zl5KeRHE;
         "pkg-1.0.0" = _CurMuJAN;
         "pkg-2.0.0+fabric-26.3" = _Q12OM3Rg;
@@ -285,7 +299,9 @@ let
         "pkg-2.3.0+neoforge-26.3" = _gIRtOAOg;
         "pkg-2.3.0+neoforge-1.21.1" = _rIkCojmo;
         "pkg-2.3.0+forge-1.20.1" = _Zl5KeRHE;
-        "default" = _Zl5KeRHE;
+        "pkg-2.3.0+fabric-26.4" = _ymODuwXU;
+        "pkg-2.3.0+neoforge-26.4" = _3EFqyBmP;
+        "default" = _3EFqyBmP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaero-head-tracker";

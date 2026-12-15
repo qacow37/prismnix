@@ -796,6 +796,11 @@ let
             "file" = "onekeyminer-neoforge-1.7.0-26.4.jar";
             "hash" = "sha512-kFtfYtE+kB5Kvo0nyzDD2ImVCpcDTRwlAGEPx2ZpJ8o4Z2f5BjLRP3YfjjyAkrrDd2JBk8iE5wsW1bxcS7kNCQ==";
         };
+        _YgnQApJL = {
+            "id" = "YgnQApJL";
+            "file" = "onekeyminer-forge-1.7.0-26.4.jar";
+            "hash" = "sha512-wu69ygvsO4uSK1l+7Qhcj66zjtyKM8vUPQ0iqIvYx6RbOE5ljKP32167L2YTvquJR3s/JmV6H4W9ZrMfIMiwpA==";
+        };
     in {
         "IxIkIKGd" = _IxIkIKGd;
         "nQlzwrCn" = _nQlzwrCn;
@@ -956,6 +961,7 @@ let
         "OhwAyfAt" = _OhwAyfAt;
         "GHoMN4Pe" = _GHoMN4Pe;
         "X6aKWtr3" = _X6aKWtr3;
+        "YgnQApJL" = _YgnQApJL;
         "forge-1.20.1" = _sxJZNGBj;
         "forge-1.20.2" = _tp79lHwu;
         "forge-1.20.3" = _tp79lHwu;
@@ -983,6 +989,7 @@ let
         "forge-26.1.2" = _Ire2uJfw;
         "forge-26.2" = _3Sxn4TuV;
         "forge-26.3" = _YIGNXY2p;
+        "forge-26.4" = _YgnQApJL;
         "neoforge-1.20.1" = _wpvETVty;
         "neoforge-1.21" = _LOX6sDGA;
         "neoforge-1.21.1" = _FCq4ryJf;
@@ -1117,7 +1124,8 @@ let
         "pkg-26.3-1.6.9-forge" = _YIGNXY2p;
         "pkg-26.4-1.7.0-fabric" = _GHoMN4Pe;
         "pkg-26.4-1.7.0-neoforge" = _X6aKWtr3;
-        "default" = _X6aKWtr3;
+        "pkg-26.4-1.7.0-forge" = _YgnQApJL;
+        "default" = _YgnQApJL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "onekeyminer_nf";

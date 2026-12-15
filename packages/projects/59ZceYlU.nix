@@ -301,6 +301,11 @@ let
             "file" = "Pixelmon-1.21.1-9.4.3-universal.jar";
             "hash" = "sha512-C69jc4/FWF6xSO3NHfIs07Zk7CfjwrCi2I18Fc32mC+EDawCsgbQ8HeJe7I6PZFBR5ZemynhQMMfcgeM8QTyPA==";
         };
+        _JD18jkjj = {
+            "id" = "JD18jkjj";
+            "file" = "Pixelmon-1.21.1-9.4.4-universal.jar";
+            "hash" = "sha512-NEIE2Tfy3o0S5sYmYI0Gr2sLHAIxdAqUN1suvSwl8uIlEyKczpgDmYos+B/Z4h2SOefmi9KFcwOo427hG29ONA==";
+        };
     in {
         "IuRVEXF5" = _IuRVEXF5;
         "FtWGuJP5" = _FtWGuJP5;
@@ -362,11 +367,12 @@ let
         "tY57GRtu" = _tY57GRtu;
         "l63weWf0" = _l63weWf0;
         "GZ62rW3v" = _GZ62rW3v;
+        "JD18jkjj" = _JD18jkjj;
         "forge-1.12.2" = _Q8fEBG8j;
         "forge-1.16.5" = _CPLYWxEL;
         "forge-1.20.1" = _KjmzoXMR;
         "forge-1.20.2" = _KhZuM1q9;
-        "neoforge-1.21.1" = _GZ62rW3v;
+        "neoforge-1.21.1" = _JD18jkjj;
         "pkg-8.4.2" = _IuRVEXF5;
         "pkg-9.0.0" = _FtWGuJP5;
         "pkg-9.0.1" = _UCVnvPCI;
@@ -427,7 +433,8 @@ let
         "pkg-9.4.1" = _tY57GRtu;
         "pkg-9.4.2" = _l63weWf0;
         "pkg-9.4.3" = _GZ62rW3v;
-        "default" = _GZ62rW3v;
+        "pkg-9.4.4" = _JD18jkjj;
+        "default" = _JD18jkjj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pixelmon";

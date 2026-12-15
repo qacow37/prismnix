@@ -306,6 +306,16 @@ let
             "file" = "hoppergadgetry-v26.3.1-mc26.3.x+fabric.jar";
             "hash" = "sha512-a0GmNqFdxONDcurlWKROhGVAVCdFk8x2VAVIpq6tbbCHRQb3SUWmyk3xSuMkMgfmwzDgbrdV1lMVzaAFaiDI2w==";
         };
+        _VnAiBh4A = {
+            "id" = "VnAiBh4A";
+            "file" = "hoppergadgetry-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-VnwXeU+RfTKOFMnoqEaqn/cietkaXlw7odL1hn9NjZRU/QEv7o+AXNzixN+XN9KTU0jGiq/+LJi2YdeIfE5urA==";
+        };
+        _zDnAmamQ = {
+            "id" = "zDnAmamQ";
+            "file" = "hoppergadgetry-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-876FTVRWxzKmYFZEmTQn7F7aty8aDX6892dTU4qoS8eBfgJKg+sc34snPMexF7Kis1u7sk8DY+5iu/R0eZNv7w==";
+        };
     in {
         "oQFxkCLP" = _oQFxkCLP;
         "uozBsjn8" = _uozBsjn8;
@@ -368,6 +378,8 @@ let
         "UiVq1Tf3" = _UiVq1Tf3;
         "HU6ux7Zg" = _HU6ux7Zg;
         "OJjIBgtL" = _OJjIBgtL;
+        "VnAiBh4A" = _VnAiBh4A;
+        "zDnAmamQ" = _zDnAmamQ;
         "fabric-1.20.1" = _xBGglNV9;
         "fabric-1.20.4" = _43VQmJqZ;
         "fabric-1.21.1" = _oFDXEdZD;
@@ -385,6 +397,7 @@ let
         "fabric-26.1.2" = _UiVq1Tf3;
         "fabric-26.2" = _62brqYey;
         "fabric-26.3" = _OJjIBgtL;
+        "fabric-26.4" = _VnAiBh4A;
         "forge-1.20.1" = _oxYWsAHC;
         "forge-1.20.4" = _l5mgC3AL;
         "neoforge-1.20.4" = _NdJ4SNWJ;
@@ -403,6 +416,7 @@ let
         "neoforge-26.1.2" = _m3HOFG4c;
         "neoforge-26.2" = _JvF0d4zV;
         "neoforge-26.3" = _HU6ux7Zg;
+        "neoforge-26.4" = _zDnAmamQ;
         "pkg-v20.1.0-1.20.1-Fabric" = _oQFxkCLP;
         "pkg-v20.1.0-1.20.1-Forge" = _uozBsjn8;
         "pkg-v20.4.0-1.20.4-Fabric" = _43VQmJqZ;
@@ -455,7 +469,8 @@ let
         "pkg-26.3.0" = _3LCZMvnP;
         "pkg-26.1.1" = _UiVq1Tf3;
         "pkg-26.3.1" = _OJjIBgtL;
-        "default" = _OJjIBgtL;
+        "pkg-26.4.0" = _zDnAmamQ;
+        "default" = _zDnAmamQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hopper-gadgetry";

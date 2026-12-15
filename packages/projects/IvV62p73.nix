@@ -366,6 +366,26 @@ let
             "file" = "ChainVeinFabric-4.1.2+26.3.jar";
             "hash" = "sha512-hH1Vu5VOqoWiwcfJyH2FzPvWG+MfKJT11ejKs5ZMLiU4SNpLoTJBcalj8MIgCUKzQ+A5shs08twYlVXJfxHOnA==";
         };
+        _1jI93dkJ = {
+            "id" = "1jI93dkJ";
+            "file" = "ChainVeinFabric-4.2.0+26.1.jar";
+            "hash" = "sha512-bgYQ7ns30DJTXACdAGIOMPVk4bbBpfKGblONT5W2JGvtJfZUleHyo4YVvP2bhSpjm+bY6//Yaa3s9Ll9xF2MIw==";
+        };
+        _oIgjWqDg = {
+            "id" = "oIgjWqDg";
+            "file" = "ChainVeinFabric-4.2.0+26.2.jar";
+            "hash" = "sha512-6eySrSpexJRsKJLHlci/sGLWQbwf1X80PjXP3qMpGX4ZvfN3gQQbphKk1OOgqWbyeXdkZcHL1NmI2qPgG5y6yQ==";
+        };
+        _xDMCi8TY = {
+            "id" = "xDMCi8TY";
+            "file" = "ChainVeinFabric-4.2.0+26.3.jar";
+            "hash" = "sha512-NOPNEauILhSCqhLf+6T9QKV7zdHtYIVA5i4mjk+DFRuNQTC61F0dfK920pmwAltVxKaJ9Vn5ef6qaD2r4P8lpA==";
+        };
+        _Jt5Ngm5P = {
+            "id" = "Jt5Ngm5P";
+            "file" = "ChainVeinFabric-4.2.0+26.4.jar";
+            "hash" = "sha512-Nn1lWHj00qRMPV5qHxZIGxM/9YQRNJyEZEWgQUkSa7vo1YPggLvuUkLJRrPX1PmmWq3vxS7R9RYPdxnjL6mhIg==";
+        };
     in {
         "g3OY7DKw" = _g3OY7DKw;
         "BvUsaW2w" = _BvUsaW2w;
@@ -440,10 +460,14 @@ let
         "TzUsjc31" = _TzUsjc31;
         "4qfSmZmr" = _4qfSmZmr;
         "43IOXU8i" = _43IOXU8i;
+        "1jI93dkJ" = _1jI93dkJ;
+        "oIgjWqDg" = _oIgjWqDg;
+        "xDMCi8TY" = _xDMCi8TY;
+        "Jt5Ngm5P" = _Jt5Ngm5P;
         "fabric-1.21.11" = _Cjs1CVuK;
-        "fabric-26.1" = _AP3uU2Pj;
-        "fabric-26.1.1" = _AP3uU2Pj;
-        "fabric-26.1.2" = _AP3uU2Pj;
+        "fabric-26.1" = _1jI93dkJ;
+        "fabric-26.1.1" = _1jI93dkJ;
+        "fabric-26.1.2" = _1jI93dkJ;
         "fabric-1.21.1" = _HoAWfI8A;
         "fabric-1.21.2" = _xwP8LPtn;
         "fabric-1.21.3" = _RTAwtn2v;
@@ -455,8 +479,9 @@ let
         "fabric-1.21.9" = _38dKM1Lc;
         "fabric-1.21.10" = _Zsb27w4d;
         "fabric-1.21" = _l6ep3VPl;
-        "fabric-26.2" = _fKsCxFEi;
-        "fabric-26.3" = _43IOXU8i;
+        "fabric-26.2" = _oIgjWqDg;
+        "fabric-26.3" = _xDMCi8TY;
+        "fabric-26.4" = _Jt5Ngm5P;
         "pkg-1.0" = _g3OY7DKw;
         "pkg-1.1" = _BvUsaW2w;
         "pkg-1.2" = _Tvbu7Oii;
@@ -530,7 +555,11 @@ let
         "pkg-4.1.0+26.3" = _TzUsjc31;
         "pkg-4.1.1+26.3" = _4qfSmZmr;
         "pkg-4.1.2+26.3" = _43IOXU8i;
-        "default" = _43IOXU8i;
+        "pkg-4.2.0+26.1" = _1jI93dkJ;
+        "pkg-4.2.0+26.2" = _oIgjWqDg;
+        "pkg-4.2.0+26.3" = _xDMCi8TY;
+        "pkg-4.2.0+26.4" = _Jt5Ngm5P;
+        "default" = _Jt5Ngm5P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chainveinfabric";

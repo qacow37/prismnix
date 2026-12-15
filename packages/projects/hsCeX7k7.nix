@@ -416,6 +416,11 @@ let
             "file" = "Statues-26.1.2-0.4.24.jar";
             "hash" = "sha512-ZIIuMBsk2qVf01TumbrR4PA1IOTDNcoqj38zep0rICY4Bpmyop2qXXJyOsGFbYrjL94KPhGu/X6i6bcOIZgRxg==";
         };
+        _GCTsEv1D = {
+            "id" = "GCTsEv1D";
+            "file" = "Statues-26.4-0.5.3.jar";
+            "hash" = "sha512-BWvDUIn4FxC+IlSUkKyz5bCn72bwtM3+m9fPDBrPSnkDVRc/9ByUS7A/YZDf+C7u5i3oBtNiyBN6tQTa4B9p3g==";
+        };
     in {
         "193TAy3o" = _193TAy3o;
         "2J2tIz3O" = _2J2tIz3O;
@@ -500,6 +505,7 @@ let
         "DWGoy8PX" = _DWGoy8PX;
         "f1amTcdv" = _f1amTcdv;
         "EFHUJvfw" = _EFHUJvfw;
+        "GCTsEv1D" = _GCTsEv1D;
         "forge-1.18.2" = _193TAy3o;
         "forge-1.18.1" = _2J2tIz3O;
         "forge-1.17.1" = _9zufRF62;
@@ -522,6 +528,7 @@ let
         "neoforge-1.21.11" = _d8ghFZGs;
         "neoforge-26.1.2" = _EFHUJvfw;
         "neoforge-26.3" = _f1amTcdv;
+        "neoforge-26.4" = _GCTsEv1D;
         "pkg-0.1.8.1" = _193TAy3o;
         "pkg-0.1.8.0" = _2J2tIz3O;
         "pkg-0.1.7.6" = _9zufRF62;
@@ -591,7 +598,8 @@ let
         "pkg-0.5.1" = _DWGoy8PX;
         "pkg-0.5.2" = _f1amTcdv;
         "pkg-0.4.24" = _EFHUJvfw;
-        "default" = _EFHUJvfw;
+        "pkg-0.5.3" = _GCTsEv1D;
+        "default" = _GCTsEv1D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "statues";

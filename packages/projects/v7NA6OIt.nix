@@ -126,6 +126,11 @@ let
             "file" = "pickaxe-1.5.1.jar";
             "hash" = "sha512-9jPvlXFlCy/fOW3nGAfids8MkTmXapXQRlLxpX4NN4N3h7HfB0VcJrbld6JCw8M2Dz6yfSKOELr3D6rFpaBHog==";
         };
+        _XBfF7rO0 = {
+            "id" = "XBfF7rO0";
+            "file" = "pickaxe-1.6.0.jar";
+            "hash" = "sha512-V44yOpFTAisdsvqIaN/J+yYPEMQLZ853ThGRoiJKqI2LNkTcuQHJ/tAz05CCR1H/eAYW34JYPycUU8jBLkwA9g==";
+        };
     in {
         "Jyxk6Tub" = _Jyxk6Tub;
         "GDEZ4NTX" = _GDEZ4NTX;
@@ -152,12 +157,19 @@ let
         "wJX7NYAr" = _wJX7NYAr;
         "SLJRkFm5" = _SLJRkFm5;
         "FUiu1GJX" = _FUiu1GJX;
+        "XBfF7rO0" = _XBfF7rO0;
         "fabric-1.19.4" = _l3B1LOUS;
         "fabric-1.20" = _UG7q8ZSB;
         "fabric-1.20.1" = _6oNXlg0C;
         "fabric-1.20.2" = _oB99Knb5;
         "fabric-1.20.3" = _oB99Knb5;
         "fabric-1.20.4" = _FUiu1GJX;
+        "fabric-26.4" = _XBfF7rO0;
+        "fabric-26.3" = _XBfF7rO0;
+        "fabric-26.2" = _XBfF7rO0;
+        "fabric-26.1.2" = _XBfF7rO0;
+        "fabric-26.1.1" = _XBfF7rO0;
+        "fabric-26.1" = _XBfF7rO0;
         "pkg-0.2.0" = _Jyxk6Tub;
         "pkg-0.3.0" = _GDEZ4NTX;
         "pkg-0.4.0" = _oZ0JtTmU;
@@ -182,7 +194,8 @@ let
         "pkg-1.4.6" = _wJX7NYAr;
         "pkg-1.5.0" = _SLJRkFm5;
         "pkg-1.5.1" = _FUiu1GJX;
-        "default" = _FUiu1GJX;
+        "pkg-1.6.0" = _XBfF7rO0;
+        "default" = _XBfF7rO0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pickaxe-mod";

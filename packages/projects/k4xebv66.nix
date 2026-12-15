@@ -116,6 +116,71 @@ let
             "file" = "adventurerskills-EN-1.3-26.1-neoforge.jar";
             "hash" = "sha512-y1S6RDkmIjTfi0xUNHAmC/w4UVB7PYKrQz/oPpfDxRcC2otrWzASqAzcSsck84UL+Hgy+qSOsz73hu09umePsQ==";
         };
+        _ZYCpGjF4 = {
+            "id" = "ZYCpGjF4";
+            "file" = "adventurerskills-forge-1.18.2-2.0.jar";
+            "hash" = "sha512-0wH3cyt8KsbrYFm7drqeaTPEwuwZMK3QJkqKZvy5OgQi+O0gVlozk1RN7Y5jy/s16HqBB4HjSfU+y6L9pjKtmw==";
+        };
+        _67eKqWaB = {
+            "id" = "67eKqWaB";
+            "file" = "adventurerskills-forge-1.20.1-2.0.jar";
+            "hash" = "sha512-sE6s/CLLQP1arsRqU0EBz0RuHnuI+1rJwydU42j8ZohwKU9qzFDRfQQuibNlSPzYkKGaXn21fuETsAGtZKZGqg==";
+        };
+        _3s56tOjD = {
+            "id" = "3s56tOjD";
+            "file" = "adventurerskills-fabric-1.20.1-2.0.jar";
+            "hash" = "sha512-npLebEwrZyZmYGqU9pbzgrv4v0ujKWEgeXrFuU2R+F9n7ZM3Me8noV6fVAPLdplnuYXmE8pJ+13LnNHTTYCg5w==";
+        };
+        _ujYeB3XH = {
+            "id" = "ujYeB3XH";
+            "file" = "adventurerskills-neoforge-1.21.1-2.0.jar";
+            "hash" = "sha512-FFtyYVbeUV28/1W5poF45bD5W9t8CYxnEzqbOs0QWKUcJ0GQ60NyJABRj2Syrv9OhqU/V4aiH4c/IAQD5Mv7VQ==";
+        };
+        _GYW7C152 = {
+            "id" = "GYW7C152";
+            "file" = "adventurerskills-fabric-1.21.1-2.0.jar";
+            "hash" = "sha512-PWcI53GdK0QRMpA5pShcZaG6/OBFimc1tSM5uuBxMA8r5CBFh0CBbKDsQR/090kmUwnvev/gfus5B9cMlwKmDQ==";
+        };
+        _8yBHLMK8 = {
+            "id" = "8yBHLMK8";
+            "file" = "adventurerskills-neoforge-1.21.11-2.0.jar";
+            "hash" = "sha512-SMWVx2XrPIBPE0Zkg5E5d7Mn8dqrFEn25LHvEnwCs2M3z6klSVsPY7DYyoqEegH8GfN993qbfmsR/6q5AT2lmw==";
+        };
+        _VCWu0DIT = {
+            "id" = "VCWu0DIT";
+            "file" = "adventurerskills-fabric-1.21.11-2.0.jar";
+            "hash" = "sha512-+oP64MVZEhFxp8piVpsF4Ofaj4AThbU3BuGppcyNnabv7gQB8RuCoz2ngaGsFmUxw+jed4JHfhDRw93CRQO7rA==";
+        };
+        _UhaUyWkj = {
+            "id" = "UhaUyWkj";
+            "file" = "adventurerskills-neoforge-26.1.2-2.0.jar";
+            "hash" = "sha512-pu/yuDf57kTpUi6TC5M6NJ4T3Vo0SIK9lORt4at5/WNzd+QRe6JproNsMEVJ/dDXbngzRWJUSZUWl0n2RGue8w==";
+        };
+        _xy0hXNDn = {
+            "id" = "xy0hXNDn";
+            "file" = "adventurerskills-fabric-26.1.2-2.0.jar";
+            "hash" = "sha512-q26hvIpVIqw+OdMzrU5Dv86q0zlmxdqVYx22z2MPC49keaE/CwmsA+IWuhEoEsMwJe06Wnt9UCm+etQyu2PvfA==";
+        };
+        _W1sYFtlr = {
+            "id" = "W1sYFtlr";
+            "file" = "adventurerskills-neoforge-26.2-2.0.jar";
+            "hash" = "sha512-Inct277l9wIej5SS1oHbL1UzVUxpm0OEvLayDPbW3pDV+Z0/rZJKhwxpZBnmskqnXmBfJa4bGfuSgiG4a+KEyQ==";
+        };
+        _3VpyEF0I = {
+            "id" = "3VpyEF0I";
+            "file" = "adventurerskills-fabric-26.2-2.0.jar";
+            "hash" = "sha512-qG+U6XW1sVushrIdQ/Y+RovxdNsnuF4FNK8FP/COLiyUattLWpL33+oPhpswqoX+tghVIRmeKwk6o2JstjkI8A==";
+        };
+        _XqjzOZB0 = {
+            "id" = "XqjzOZB0";
+            "file" = "adventurerskills-neoforge-26.3-2.0.jar";
+            "hash" = "sha512-kn3LIz+ikSFkMjvMw4w1S09H+QWTOmc4NCmiK4tg7vSfTROou9mH6YdcHBMVbH1JtJJzQojzvDvhctZb9vPa7w==";
+        };
+        _EUK9Vm6o = {
+            "id" = "EUK9Vm6o";
+            "file" = "adventurerskills-fabric-26.3-2.0.jar";
+            "hash" = "sha512-rT8qnQ6NgZ/m0rXLtqEce010epKBa7CG1mMANP6YlnK9WcY51UOTe9Dic9cpe3b01+qzyyI43HNM1pjmXIcmmA==";
+        };
     in {
         "GejexmHu" = _GejexmHu;
         "4WnK1kVm" = _4WnK1kVm;
@@ -140,27 +205,43 @@ let
         "iOhpOVds" = _iOhpOVds;
         "yeL0Io5d" = _yeL0Io5d;
         "3UEs64E7" = _3UEs64E7;
-        "forge-1.18.2" = _vt0YgOSw;
-        "forge-1.20.1" = _8IweTOFK;
-        "fabric-1.20.1" = _ETEnMo8Q;
-        "fabric-1.21.1" = _veE0ZV5j;
+        "ZYCpGjF4" = _ZYCpGjF4;
+        "67eKqWaB" = _67eKqWaB;
+        "3s56tOjD" = _3s56tOjD;
+        "ujYeB3XH" = _ujYeB3XH;
+        "GYW7C152" = _GYW7C152;
+        "8yBHLMK8" = _8yBHLMK8;
+        "VCWu0DIT" = _VCWu0DIT;
+        "UhaUyWkj" = _UhaUyWkj;
+        "xy0hXNDn" = _xy0hXNDn;
+        "W1sYFtlr" = _W1sYFtlr;
+        "3VpyEF0I" = _3VpyEF0I;
+        "XqjzOZB0" = _XqjzOZB0;
+        "EUK9Vm6o" = _EUK9Vm6o;
+        "forge-1.18.2" = _ZYCpGjF4;
+        "forge-1.20.1" = _67eKqWaB;
+        "fabric-1.20.1" = _3s56tOjD;
+        "fabric-1.21.1" = _GYW7C152;
         "fabric-1.21.10" = _HSyWlhZA;
-        "fabric-1.21.11" = _m1G9NUYb;
+        "fabric-1.21.11" = _VCWu0DIT;
         "fabric-26.1" = _yeL0Io5d;
         "fabric-26.1.1" = _yeL0Io5d;
-        "fabric-26.1.2" = _yeL0Io5d;
-        "fabric-26.2" = _yeL0Io5d;
-        "neoforge-1.21.1" = _VXPSOwYK;
+        "fabric-26.1.2" = _xy0hXNDn;
+        "fabric-26.2" = _3VpyEF0I;
+        "fabric-26.3" = _EUK9Vm6o;
+        "neoforge-1.21.1" = _ujYeB3XH;
         "neoforge-1.21.9" = _613UbstD;
         "neoforge-1.21.10" = _n9jxDnfe;
-        "neoforge-1.21.11" = _iOhpOVds;
+        "neoforge-1.21.11" = _8yBHLMK8;
         "neoforge-26.1" = _3UEs64E7;
         "neoforge-26.1.1" = _3UEs64E7;
-        "neoforge-26.1.2" = _3UEs64E7;
-        "neoforge-26.2" = _3UEs64E7;
+        "neoforge-26.1.2" = _UhaUyWkj;
+        "neoforge-26.2" = _W1sYFtlr;
+        "neoforge-26.3" = _XqjzOZB0;
         "pkg-1.2" = _CjAxt1s0;
         "pkg-1.3" = _3UEs64E7;
-        "default" = _3UEs64E7;
+        "pkg-2.0" = _EUK9Vm6o;
+        "default" = _EUK9Vm6o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adventurer-skills-pufferfishs-skills";

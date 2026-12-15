@@ -206,6 +206,16 @@ let
             "file" = "hopobetterruinedportals-26-3-1-5-2.zip";
             "hash" = "sha512-qcfsoiItnmIwh3T6pgmEHOdSTuzXfFZKSkhqMxfopwJi3uisBW3rJgyZJfLZ/ANuumsaCgZk64Tr+mm1ysnDzg==";
         };
+        _G9DMvYu2 = {
+            "id" = "G9DMvYu2";
+            "file" = "hopobetterruinedportals-26-4-1-5-3.zip";
+            "hash" = "sha512-AD8o8ZT0QCd0U6Wv7wHn9vLBIE5JfVolYpTaIS+zyIUrVwY/PcgIyflmYSnJOk8vWulwxxrprekrmRVYZ+9f8Q==";
+        };
+        _3ySBdSXE = {
+            "id" = "3ySBdSXE";
+            "file" = "HopoBetterRuinedPortals-[26.4]-1.5.3.jar";
+            "hash" = "sha512-AD8o8ZT0QCd0U6Wv7wHn9vLBIE5JfVolYpTaIS+zyIUrVwY/PcgIyflmYSnJOk8vWulwxxrprekrmRVYZ+9f8Q==";
+        };
     in {
         "3Bi4roKn" = _3Bi4roKn;
         "LDm6WMDE" = _LDm6WMDE;
@@ -248,6 +258,8 @@ let
         "jPhFAzjx" = _jPhFAzjx;
         "hPiCEWrD" = _hPiCEWrD;
         "lHhDooco" = _lHhDooco;
+        "G9DMvYu2" = _G9DMvYu2;
+        "3ySBdSXE" = _3ySBdSXE;
         "datapack-1.19" = _3Bi4roKn;
         "datapack-1.19.1" = _3Bi4roKn;
         "datapack-1.19.2" = _3Bi4roKn;
@@ -288,6 +300,7 @@ let
         "datapack-1.18.1" = _jPhFAzjx;
         "datapack-1.18.2" = _jPhFAzjx;
         "datapack-26.3" = _lHhDooco;
+        "datapack-26.4" = _G9DMvYu2;
         "fabric-1.19" = _kUn7JCSf;
         "fabric-1.19.1" = _kUn7JCSf;
         "fabric-1.19.2" = _kUn7JCSf;
@@ -328,6 +341,7 @@ let
         "fabric-1.18.1" = _KWAmvhWX;
         "fabric-1.18.2" = _KWAmvhWX;
         "fabric-26.3" = _hPiCEWrD;
+        "fabric-26.4" = _3ySBdSXE;
         "forge-1.19" = _kUn7JCSf;
         "forge-1.19.1" = _kUn7JCSf;
         "forge-1.19.2" = _kUn7JCSf;
@@ -360,6 +374,7 @@ let
         "forge-1.18.1" = _KWAmvhWX;
         "forge-1.18.2" = _KWAmvhWX;
         "forge-26.3" = _hPiCEWrD;
+        "forge-26.4" = _3ySBdSXE;
         "neoforge-1.20.2" = _qblrYEEZ;
         "neoforge-1.20.3" = _4Ui7MIgI;
         "neoforge-1.20.4" = _4Ui7MIgI;
@@ -384,6 +399,7 @@ let
         "neoforge-26.1.2" = _cGc1KFZs;
         "neoforge-26.2" = _MkX9384L;
         "neoforge-26.3" = _hPiCEWrD;
+        "neoforge-26.4" = _3ySBdSXE;
         "pkg-1.3.3" = _3Bi4roKn;
         "pkg-1.3.4" = _LDm6WMDE;
         "pkg-1.3.5" = _13EuXD0L;
@@ -423,7 +439,9 @@ let
         "pkg-1.18.x-datapack" = _jPhFAzjx;
         "pkg-1.5.2" = _hPiCEWrD;
         "pkg-1.5.2-datapack" = _lHhDooco;
-        "default" = _lHhDooco;
+        "pkg-1.5.3-datapack" = _G9DMvYu2;
+        "pkg-1.5.3" = _3ySBdSXE;
+        "default" = _3ySBdSXE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hopo-better-ruined-portals";

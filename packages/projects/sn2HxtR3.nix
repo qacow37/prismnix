@@ -81,6 +81,11 @@ let
             "file" = "Crystal Vanilla Tweaks 26.3 1.3.zip";
             "hash" = "sha512-OH1gD2MdgbO3avsPtOcunXwD98hzfeUTD1aD2RcdG1qTSPPfgdMAU0THZnzeJ0yhdQDaBuw0w9KUSDSVGl9GdA==";
         };
+        _YsJBTx6Z = {
+            "id" = "YsJBTx6Z";
+            "file" = "Crystal Vanilla Tweaks 26.4.zip";
+            "hash" = "sha512-J+F/ZrnY5HAkmVPohXlHUIn7uDrtqkabzq4CGfh9Af74f2FXdUpdICIuzEVJy3q/vCjKnvJCEw19xLQ7z/ayUQ==";
+        };
     in {
         "smNskYzq" = _smNskYzq;
         "90PC9Gds" = _90PC9Gds;
@@ -98,6 +103,7 @@ let
         "41MlOqSZ" = _41MlOqSZ;
         "kaCPXRW0" = _kaCPXRW0;
         "8QBpHAxy" = _8QBpHAxy;
+        "YsJBTx6Z" = _YsJBTx6Z;
         "minecraft-1.20" = _smNskYzq;
         "minecraft-1.20.1" = _smNskYzq;
         "minecraft-1.20.2" = _90PC9Gds;
@@ -118,6 +124,7 @@ let
         "minecraft-26.1.2" = _pUGGifrL;
         "minecraft-26.2" = _41MlOqSZ;
         "minecraft-26.3" = _8QBpHAxy;
+        "minecraft-26.4" = _YsJBTx6Z;
         "pkg-1.0" = _UQUtn6zI;
         "pkg-1.2" = _IqrVlL5Z;
         "pkg-1.1" = _lhVeaYpc;
@@ -125,7 +132,8 @@ let
         "pkg-26.2" = _41MlOqSZ;
         "pkg-26.3" = _kaCPXRW0;
         "pkg-1.3" = _8QBpHAxy;
-        "default" = _8QBpHAxy;
+        "pkg-26.4" = _YsJBTx6Z;
+        "default" = _YsJBTx6Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crystal-vanilla-tweaks";

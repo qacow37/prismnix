@@ -261,6 +261,21 @@ let
             "file" = "horsestatsmod-neoforge-26.3-3.6.0.jar";
             "hash" = "sha512-eznz5IezvxhtP9OgNdgNFTj7iHoS03pn5Z1SCCU3CmLyQhI0+UJkOOO/anB8YfwOC39eaxJ/O3W6WdZ3Es1t/w==";
         };
+        _os8Te9gX = {
+            "id" = "os8Te9gX";
+            "file" = "horsestatsmod-fabric-26.4-3.7.0.jar";
+            "hash" = "sha512-5NuxkkOQNLqcZ7Xhlc2pJT7A6QgKm2e/1509WlObfbrv53Xs3mGOgGaoVwIyJ5FqNf4qEW92SQ+OQojh3+lrCA==";
+        };
+        _fCvvuFpS = {
+            "id" = "fCvvuFpS";
+            "file" = "horsestatsmod-forge-26.4-3.7.0.jar";
+            "hash" = "sha512-AcDEWhh64O5/qzSqQOvfnE5XJ69jIpBzt+1uxV+R6A0urBtlDQAqaT8jAEdTJrZP8msZ7vkujGueI6A8Tx6h5g==";
+        };
+        _CTsVKXC4 = {
+            "id" = "CTsVKXC4";
+            "file" = "horsestatsmod-neoforge-26.4-3.7.0.jar";
+            "hash" = "sha512-I9YqzWnLhibO1+f3rdI/0iKEaXQBap99vzjgfu7aFcpwpx3c52y5Z7XPu0wxkAEVVfd0KMI5/DCbd/XDyDu83g==";
+        };
     in {
         "X7iBGCY0" = _X7iBGCY0;
         "rMfYye8P" = _rMfYye8P;
@@ -314,6 +329,9 @@ let
         "iBnkIRDQ" = _iBnkIRDQ;
         "A56vwUUm" = _A56vwUUm;
         "cVSjzu1S" = _cVSjzu1S;
+        "os8Te9gX" = _os8Te9gX;
+        "fCvvuFpS" = _fCvvuFpS;
+        "CTsVKXC4" = _CTsVKXC4;
         "forge-1.19" = _X7iBGCY0;
         "forge-1.18" = _rMfYye8P;
         "forge-1.18.1" = _rMfYye8P;
@@ -335,6 +353,7 @@ let
         "forge-1.21.1" = _2Togn5TD;
         "forge-26.2" = _vBaHKDDL;
         "forge-26.3" = _A56vwUUm;
+        "forge-26.4" = _fCvvuFpS;
         "fabric-1.21.1" = _bh7SkQl4;
         "fabric-1.21.3" = _UsRc9TFQ;
         "fabric-1.21.4" = _mTrJpCHk;
@@ -349,6 +368,7 @@ let
         "fabric-26.1.2" = _pfzAOYVi;
         "fabric-26.2" = _srBxHeQV;
         "fabric-26.3" = _iBnkIRDQ;
+        "fabric-26.4" = _os8Te9gX;
         "neoforge-1.21.1" = _gF1yJMUZ;
         "neoforge-1.21.3" = _BBzqe80u;
         "neoforge-1.21.4" = _aCoFAiXw;
@@ -363,6 +383,7 @@ let
         "neoforge-26.1.2" = _1GwBBBsr;
         "neoforge-26.2" = _Hy4gZ7jn;
         "neoforge-26.3" = _cVSjzu1S;
+        "neoforge-26.4" = _CTsVKXC4;
         "pkg-1.4.4" = _X7iBGCY0;
         "pkg-1.4.3" = _rMfYye8P;
         "pkg-1.4.2" = _LQfKGXDG;
@@ -390,7 +411,10 @@ let
         "pkg-3.6.0-MC26.3-fabric" = _iBnkIRDQ;
         "pkg-3.6.0-MC26.3-forge" = _A56vwUUm;
         "pkg-3.6.0-MC26.3-neoforge" = _cVSjzu1S;
-        "default" = _cVSjzu1S;
+        "pkg-3.7.0-MC26.4-fabric" = _os8Te9gX;
+        "pkg-3.7.0-MC26.4-forge" = _fCvvuFpS;
+        "pkg-3.7.0-MC26.4-neoforge" = _CTsVKXC4;
+        "default" = _CTsVKXC4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "horse-statistics";

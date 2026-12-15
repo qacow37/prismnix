@@ -91,6 +91,11 @@ let
             "file" = "jsmacros-2.4.0-fabric.jar";
             "hash" = "sha512-9wtuc/6cai+T9VdhHLghCRu9K7yyKk6UtZK6bRDlAFPMj19QqPvy2BWUUy/Rx9kFIRhdvfyMl7jHnFc6dTem7A==";
         };
+        _uKKledfp = {
+            "id" = "uKKledfp";
+            "file" = "jsmacros-2.5.0-fabric.jar";
+            "hash" = "sha512-vo4W4h/Sdp86SwTuMBwOu9+eaPb7KpT3AWcq6c6NrptgiyAgFvZmyCPJce+1AiDcco3oKts+xojVTpRg6o5sog==";
+        };
     in {
         "I16uWIwD" = _I16uWIwD;
         "D5ql2ujA" = _D5ql2ujA;
@@ -110,12 +115,13 @@ let
         "ooPFhMns" = _ooPFhMns;
         "X9AfAmp0" = _X9AfAmp0;
         "ATlPWkjp" = _ATlPWkjp;
-        "fabric-26.1.2" = _ATlPWkjp;
-        "fabric-26.2" = _ATlPWkjp;
-        "fabric-26.1" = _ATlPWkjp;
-        "fabric-26.1.1" = _ATlPWkjp;
-        "fabric-26.3" = _ATlPWkjp;
-        "fabric-26.4" = _ATlPWkjp;
+        "uKKledfp" = _uKKledfp;
+        "fabric-26.1.2" = _uKKledfp;
+        "fabric-26.2" = _uKKledfp;
+        "fabric-26.1" = _uKKledfp;
+        "fabric-26.1.1" = _uKKledfp;
+        "fabric-26.3" = _uKKledfp;
+        "fabric-26.4" = _uKKledfp;
         "pkg-2.0.0+26.1.2-fabric" = _I16uWIwD;
         "pkg-2.0.1+26.1.2-fabric" = _D5ql2ujA;
         "pkg-2.0.3+26.1.2-fabric" = _jLKUdK6U;
@@ -134,7 +140,8 @@ let
         "pkg-2.3.0+26.3-fabric" = _ooPFhMns;
         "pkg-2.3.0+26.4-fabric" = _X9AfAmp0;
         "pkg-2.4.0+fabric" = _ATlPWkjp;
-        "default" = _ATlPWkjp;
+        "pkg-2.5.0+fabric" = _uKKledfp;
+        "default" = _uKKledfp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jsmacros-reloaded";

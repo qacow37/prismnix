@@ -221,6 +221,11 @@ let
             "file" = "arcananovum-4.0.12+26.3.jar";
             "hash" = "sha512-9gYcFAz2dqF2R+YN4AymCV85WlcOArKjKNKly1UA4lN7F5j1bCz9q2oMuC7lkAUIHCxtiaAhIARo/siE7L5Ueg==";
         };
+        _Mxe5lnL8 = {
+            "id" = "Mxe5lnL8";
+            "file" = "arcananovum-4.0.13+26.3.jar";
+            "hash" = "sha512-R3AFpGGUiLRHlrhs+gpe1/wNUj3MZ1pwzio4xlav5NS2JQeOF5wo0b53DPP2/rmMK3on6A8Gcxug8bXRyKiotw==";
+        };
     in {
         "CeI3eW6p" = _CeI3eW6p;
         "pIfxlfga" = _pIfxlfga;
@@ -266,6 +271,7 @@ let
         "THKknXGr" = _THKknXGr;
         "SuqN7J7f" = _SuqN7J7f;
         "ytSaQglZ" = _ytSaQglZ;
+        "Mxe5lnL8" = _Mxe5lnL8;
         "fabric-1.21.1" = _y1JxDI6U;
         "fabric-1.21" = _y1JxDI6U;
         "fabric-1.21.4" = _yySCmVAy;
@@ -276,7 +282,7 @@ let
         "fabric-26.1.1" = _QYVNpnMB;
         "fabric-26.1.2" = _QYVNpnMB;
         "fabric-26.2" = _fdiMlg6J;
-        "fabric-26.3" = _ytSaQglZ;
+        "fabric-26.3" = _Mxe5lnL8;
         "pkg-3.0.0+1.21.1-BETA" = _CeI3eW6p;
         "pkg-3.0.0+1.21-BETA" = _pIfxlfga;
         "pkg-3.0.1+1.21.1" = _Xhiw6jw8;
@@ -321,7 +327,8 @@ let
         "pkg-4.0.10+26.3" = _THKknXGr;
         "pkg-4.0.11+26.3" = _SuqN7J7f;
         "pkg-4.0.12+26.3" = _ytSaQglZ;
-        "default" = _ytSaQglZ;
+        "pkg-4.0.13+26.3" = _Mxe5lnL8;
+        "default" = _Mxe5lnL8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arcana-novum";

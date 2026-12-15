@@ -11,9 +11,15 @@ let
             "file" = "CMS 1.1.zip";
             "hash" = "sha512-OOemBJllljLtMxpJVL4h5xcp8+pxtsKLh60ssH60EB3jjXXqchujIMJ5N2eCwxeYscH6S69BeZUtg3otZLJiUw==";
         };
+        _YnsErSfx = {
+            "id" = "YnsErSfx";
+            "file" = "CMS 1.2.zip";
+            "hash" = "sha512-bH/df42onxDXDcRbKnfsgP9SvsGtuZ4/XHGpYEqviMuukmdmEkhIekWgcRKILKqXkwsWi/xXnLQ0ZCabLmaWnA==";
+        };
     in {
         "x6i77yWr" = _x6i77yWr;
         "USmQZz6O" = _USmQZz6O;
+        "YnsErSfx" = _YnsErSfx;
         "iris-1.8" = _USmQZz6O;
         "iris-1.8.1" = _USmQZz6O;
         "iris-1.8.2" = _USmQZz6O;
@@ -81,6 +87,13 @@ let
         "iris-1.21.6" = _USmQZz6O;
         "iris-1.21.7" = _USmQZz6O;
         "iris-1.21.8" = _USmQZz6O;
+        "iris-26.4" = _YnsErSfx;
+        "iris-1.21.11" = _YnsErSfx;
+        "iris-26.3" = _YnsErSfx;
+        "iris-26.2" = _YnsErSfx;
+        "iris-26.1.2" = _YnsErSfx;
+        "iris-26.1.1" = _YnsErSfx;
+        "iris-26.1" = _YnsErSfx;
         "optifine-1.8" = _x6i77yWr;
         "optifine-1.8.1" = _x6i77yWr;
         "optifine-1.8.2" = _x6i77yWr;
@@ -150,7 +163,8 @@ let
         "optifine-1.21.8" = _x6i77yWr;
         "pkg-1.0" = _x6i77yWr;
         "pkg-1.1" = _USmQZz6O;
-        "default" = _USmQZz6O;
+        "pkg-1.2" = _YnsErSfx;
+        "default" = _YnsErSfx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cms-cloud-mask-shaders";

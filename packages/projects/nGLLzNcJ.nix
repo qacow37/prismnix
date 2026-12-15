@@ -1066,6 +1066,26 @@ let
             "file" = "customrecipe-1.5.6+1.21.1.jar";
             "hash" = "sha512-D+5GiisrJPq76AynoGmpFuZJcAVIfPqWu0aZrxVX4hGlh2JqMRsmMDtBehKK6f3qyhTWx+/FmM6aITJh8bxC2w==";
         };
+        _Dl3P9WqE = {
+            "id" = "Dl3P9WqE";
+            "file" = "customrecipe-1.5.7+1.20.1.jar";
+            "hash" = "sha512-j1u0hNLF2EFN2W73d67xhwUusPXtqHJMhO0ckptSZ2VwdnJpf9adD0UKCFc2NhfWVg9laeRG8CE7v8OhSH9pIQ==";
+        };
+        _76RJ9S3E = {
+            "id" = "76RJ9S3E";
+            "file" = "customrecipe-1.5.7+1.16.5.jar";
+            "hash" = "sha512-4164CejJy3HR4fm/cINVITQPeaLvJA4IbJtsfzMqAi2MARxlZEffvZ/MPmtqxizdW9wizy5GqXrDiR596Z/boA==";
+        };
+        _uNA4PSu6 = {
+            "id" = "uNA4PSu6";
+            "file" = "customrecipe-1.5.7+1.18.2.jar";
+            "hash" = "sha512-g+RTORevJw0UPXu9jq3XQewXN1HNIzp4ATWlfR+0lKW2T+tz7eLGGZuuWiXKmkQQIlMIEP+H8xTqvHQnFvEbvA==";
+        };
+        _TrT6Zc52 = {
+            "id" = "TrT6Zc52";
+            "file" = "customrecipe-1.5.7+1.19.2.jar";
+            "hash" = "sha512-yzTkzudKRHIUz4csMdw0WsTUQH6GaLcUabMWOnu0b1IHl9lY7S10J65e+S1zyaPBV86bZTgPkBlBEfzaUuoS6A==";
+        };
     in {
         "HhpxWPBJ" = _HhpxWPBJ;
         "Wxiz6GOU" = _Wxiz6GOU;
@@ -1280,6 +1300,10 @@ let
         "wC5NJgOb" = _wC5NJgOb;
         "ro4x0Oz6" = _ro4x0Oz6;
         "iUgUrox0" = _iUgUrox0;
+        "Dl3P9WqE" = _Dl3P9WqE;
+        "76RJ9S3E" = _76RJ9S3E;
+        "uNA4PSu6" = _uNA4PSu6;
+        "TrT6Zc52" = _TrT6Zc52;
         "fabric-1.21.11" = _rMzHskZT;
         "fabric-1.21.1" = _7DmHVmxP;
         "fabric-1.20.1" = _Zni9BfvV;
@@ -1290,10 +1314,10 @@ let
         "fabric-26.1" = _mU1QANLa;
         "fabric-26.1.1" = _mU1QANLa;
         "fabric-26.1.2" = _mU1QANLa;
-        "forge-1.20.1" = _AceVf0Yt;
-        "forge-1.19.2" = _oFOY3ZM6;
-        "forge-1.18.2" = _bQG0RJNL;
-        "forge-1.16.5" = _wC5NJgOb;
+        "forge-1.20.1" = _Dl3P9WqE;
+        "forge-1.19.2" = _TrT6Zc52;
+        "forge-1.18.2" = _uNA4PSu6;
+        "forge-1.16.5" = _76RJ9S3E;
         "neoforge-1.21.1" = _iUgUrox0;
         "neoforge-1.21.11" = _wMekBmzh;
         "neoforge-26.3" = _8JFElUz9;
@@ -1512,7 +1536,11 @@ let
         "pkg-1.5.5-1.16.5-(Forge)" = _wC5NJgOb;
         "pkg-1.5.5-1.21.1-(NeoForge)" = _ro4x0Oz6;
         "pkg-1.5.6-1.21.1-(NeoForge)" = _iUgUrox0;
-        "default" = _iUgUrox0;
+        "pkg-1.5.7-1.20.1-(Forge)" = _Dl3P9WqE;
+        "pkg-1.5.7-1.16.5-(Forge)" = _76RJ9S3E;
+        "pkg-1.5.7-1.18.2-(Forge)" = _uNA4PSu6;
+        "pkg-1.5.7-1.19.2-(Forge)" = _TrT6Zc52;
+        "default" = _TrT6Zc52;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "recipescreator";

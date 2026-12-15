@@ -111,6 +111,11 @@ let
             "file" = "Low Fire 26.3.zip";
             "hash" = "sha512-u79IovPP7w+7oNyepoV1i4bBE4NA2BTo2KswGW00kU6+Os1jw55l6eXBarTR5NZFgXc1GbGWXa1l7AkcMQ3Eyw==";
         };
+        _SeesjBys = {
+            "id" = "SeesjBys";
+            "file" = "Low Fire 26.4.zip";
+            "hash" = "sha512-PmI3UAkO9gmKxR+DBMUT/jFkU9LG4d8Tx1m5xpx/jV9Z9iHrbS9CmBNhQC22/kTtWLS1sBNoOSuE5tbk849bxw==";
+        };
     in {
         "tSxVeI9Q" = _tSxVeI9Q;
         "Sb5hhnpW" = _Sb5hhnpW;
@@ -134,6 +139,7 @@ let
         "EZz5vZfH" = _EZz5vZfH;
         "7Llojsgh" = _7Llojsgh;
         "2vI9P78N" = _2vI9P78N;
+        "SeesjBys" = _SeesjBys;
         "minecraft-1.20" = _tSxVeI9Q;
         "minecraft-1.20.1" = _tSxVeI9Q;
         "minecraft-1.18" = _Sb5hhnpW;
@@ -173,12 +179,14 @@ let
         "minecraft-26.1.2" = _EZz5vZfH;
         "minecraft-26.2" = _7Llojsgh;
         "minecraft-26.3" = _2vI9P78N;
+        "minecraft-26.4" = _SeesjBys;
         "pkg-1.0" = _Ujarb6Jw;
         "pkg-1.21.5" = _mUI7X5G7;
         "pkg-26.1" = _EZz5vZfH;
         "pkg-26.2" = _7Llojsgh;
         "pkg-26.3" = _2vI9P78N;
-        "default" = _2vI9P78N;
+        "pkg-26.4" = _SeesjBys;
+        "default" = _SeesjBys;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lower-fire";

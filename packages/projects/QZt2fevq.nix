@@ -1091,6 +1091,11 @@ let
             "file" = "naturaltemperature-1.2.6-FORGE-MC-1.20.1.jar";
             "hash" = "sha512-vAo/SiI9KFZW5A9vP11MKGJDz0zPxMRkOizMMnc1WA53orwwR4pu/77C4c+YH70dT/nJiIYGt682xJkrv2BO8w==";
         };
+        _QzEQPtBM = {
+            "id" = "QzEQPtBM";
+            "file" = "natural-temperature-1.2.6-FABRIC-MC-26.4.jar";
+            "hash" = "sha512-TXtWVKgoGGn4crApffrV9EAHlUlMmYkRXl+bDXb0b4OZj9r/r/0Q7YThC+pT6U19EAxTnLSd9loRMc3QKP8MBw==";
+        };
     in {
         "tydxrdhC" = _tydxrdhC;
         "NojYw1ze" = _NojYw1ze;
@@ -1310,6 +1315,7 @@ let
         "Dm2ffCpy" = _Dm2ffCpy;
         "rUGFoz5V" = _rUGFoz5V;
         "4KJpaYx2" = _4KJpaYx2;
+        "QzEQPtBM" = _QzEQPtBM;
         "fabric-1.21.4" = _UEBlPQkc;
         "fabric-1.21.5" = _UEBlPQkc;
         "fabric-1.20.1" = _RHHb1MnO;
@@ -1332,6 +1338,7 @@ let
         "fabric-26.1.2" = _zFBLgLSq;
         "fabric-26.2" = _zFBLgLSq;
         "fabric-26.3" = _Dm2ffCpy;
+        "fabric-26.4" = _QzEQPtBM;
         "neoforge-1.21.4" = _DqAmCBa6;
         "neoforge-1.21.5" = _IDSyG1Is;
         "neoforge-1.20.1" = _4KJpaYx2;
@@ -1390,8 +1397,8 @@ let
         "pkg-1.2.3" = _U2fjt272;
         "pkg-1.2.3.1" = _8VhkEMUe;
         "pkg-1.2.4" = _DeZRRXXG;
-        "pkg-1.2.6" = _4KJpaYx2;
-        "default" = _4KJpaYx2;
+        "pkg-1.2.6" = _QzEQPtBM;
+        "default" = _QzEQPtBM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "natural-temperature";

@@ -2966,6 +2966,31 @@ let
             "file" = "travelersbackpack-fabric-1.20.1-9.1.57.jar";
             "hash" = "sha512-jNtqPVunsa/QYehluW5qtcqeOuVUdPorK2j0maCglcpcbxFpZtHapRRpev2/aPdp+SSpxsRUVoimrilizB81OQ==";
         };
+        _9lj7xRPB = {
+            "id" = "9lj7xRPB";
+            "file" = "travelersbackpack-neoforge-26.4-11.5.0.jar";
+            "hash" = "sha512-YlQUnT1WgSdfFvoqagiSIKmi6QXhdM1JzrbkZYHu0sD58sna+QPWj2WVochmIHhFZ7S3MU+c2/+dHSyS/ILwfw==";
+        };
+        _EXfWBrfN = {
+            "id" = "EXfWBrfN";
+            "file" = "travelersbackpack-fabric-26.4-11.5.0.jar";
+            "hash" = "sha512-1TCwDXyTDBZxPPER4VAqe0UQDU2bZAX3BF+C9t1m+jctb1Vscmrue8dzisLRkOsmyp5qNYT2uO9yQCaCabpRnw==";
+        };
+        _HnJ07PRN = {
+            "id" = "HnJ07PRN";
+            "file" = "travelersbackpack-neoforge-26.1.2-11.2.13.jar";
+            "hash" = "sha512-V01WSVw9D5ShkoHd/u+xEvB6BraFwhZbFqNGWWtfd7UhNBRx0pFn6gvtMoBASglY4SrjsmHwWfEKfsQaP7VRsA==";
+        };
+        _CyomZoWg = {
+            "id" = "CyomZoWg";
+            "file" = "travelersbackpack-fabric-26.1.2-11.2.15.jar";
+            "hash" = "sha512-NnELxSJabkYexEoDSK6UgeD7g/+xvp4ejomcGiHXcbnWDi6kO31n7UxuOrPzlkgFD7QkjZXI2iszdENn0Ewl/A==";
+        };
+        _3V0khDHi = {
+            "id" = "3V0khDHi";
+            "file" = "travelersbackpack-fabric-26.4-11.5.1.jar";
+            "hash" = "sha512-95aSzf9rLO2Nukp3F2rZjwB/fTxkLW6hv7LPBNDB9andZeMYSzmrr56+kRTePdPkV7dfbD/kIucxFdyKpypCww==";
+        };
     in {
         "3JLbcslr" = _3JLbcslr;
         "kenpECMd" = _kenpECMd;
@@ -3560,6 +3585,11 @@ let
         "HweAk11P" = _HweAk11P;
         "n4ofjFIh" = _n4ofjFIh;
         "wqS6qgnV" = _wqS6qgnV;
+        "9lj7xRPB" = _9lj7xRPB;
+        "EXfWBrfN" = _EXfWBrfN;
+        "HnJ07PRN" = _HnJ07PRN;
+        "CyomZoWg" = _CyomZoWg;
+        "3V0khDHi" = _3V0khDHi;
         "forge-1.12.2" = _3JLbcslr;
         "forge-1.16.5" = _6NAEVL5U;
         "forge-1.17.1" = _ZX1zUypH;
@@ -3595,10 +3625,11 @@ let
         "fabric-1.21.8" = _P3LjVY8i;
         "fabric-1.21.10" = _uQ0xHxTz;
         "fabric-1.21.11" = _YQ2jBwbk;
-        "fabric-26.1.1" = _H1dapZIy;
-        "fabric-26.1.2" = _H1dapZIy;
+        "fabric-26.1.1" = _CyomZoWg;
+        "fabric-26.1.2" = _CyomZoWg;
         "fabric-26.2" = _PagAM0A0;
         "fabric-26.3" = _bq2W3Gok;
+        "fabric-26.4" = _3V0khDHi;
         "neoforge-1.20.4" = _BNberKGE;
         "neoforge-1.20.6" = _7F2hRnJ3;
         "neoforge-1.21" = _41RS1Evh;
@@ -3612,9 +3643,10 @@ let
         "neoforge-1.21.11" = _456c47fG;
         "neoforge-26.1" = _gvH9BSzg;
         "neoforge-26.1.1" = _gvH9BSzg;
-        "neoforge-26.1.2" = _42m89Vb6;
+        "neoforge-26.1.2" = _HnJ07PRN;
         "neoforge-26.2" = _wUABrDVo;
         "neoforge-26.3" = _HweAk11P;
+        "neoforge-26.4" = _9lj7xRPB;
         "pkg-1.12.2-1.0.35" = _3JLbcslr;
         "pkg-1.16.5-5.4.4" = _kenpECMd;
         "pkg-1.17.1-6.0.4" = _AMhy8riF;
@@ -3950,14 +3982,17 @@ let
         "pkg-26.3-11.4.4" = _Vrtb34Ji;
         "pkg-26.3-11.4.5" = _Q02MvPoU;
         "pkg-26.3-11.4.6" = _RSmOmcy4;
-        "pkg-26.1.2-11.2.13" = _O9S9wIJE;
+        "pkg-26.1.2-11.2.13" = _HnJ07PRN;
         "pkg-26.3-11.4.7" = _bq2W3Gok;
         "pkg-1.21.1-10.1.42" = _5LyI0fiz;
         "pkg-1.20.1-9.1.59" = _8kZkQPdx;
         "pkg-26.1.2-11.2.14" = _H1dapZIy;
         "pkg-26.3-11.4.8" = _HweAk11P;
         "pkg-1.20.1-9.1.60" = _n4ofjFIh;
-        "default" = _wqS6qgnV;
+        "pkg-26.4-11.5.0" = _EXfWBrfN;
+        "pkg-26.1.2-11.2.15" = _CyomZoWg;
+        "pkg-26.4-11.5.1" = _3V0khDHi;
+        "default" = _3V0khDHi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "travelersbackpack";

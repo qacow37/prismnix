@@ -971,6 +971,11 @@ let
             "file" = "itemcollectors-1.1.12-neoforge-mc26.4.jar";
             "hash" = "sha512-labT9LfPTGDR1DIDKfUwAt80nG3R4mrZXTadhsi/AOS21nY3KiC4wi/Vj2H0/CiFBxwQrNOFgFeRa/BVmoT9Tg==";
         };
+        _mFMFH0wV = {
+            "id" = "mFMFH0wV";
+            "file" = "itemcollectors-1.1.12-forge-mc26.4.jar";
+            "hash" = "sha512-03YhNpCbajw81kRxqFn4AzG8/FlaqqyTknhvRRiLFEA+Eu1ftvCTwzv4k/LEmaak1Ux7bhAL/TQ2L5PCCK0m6Q==";
+        };
     in {
         "mwjfhsmc" = _mwjfhsmc;
         "upQpvDJd" = _upQpvDJd;
@@ -1166,6 +1171,7 @@ let
         "s8ThVjb4" = _s8ThVjb4;
         "ycCPvaeX" = _ycCPvaeX;
         "kMIpeBfZ" = _kMIpeBfZ;
+        "mFMFH0wV" = _mFMFH0wV;
         "forge-1.12" = _Kve24Rrw;
         "forge-1.12.1" = _Kve24Rrw;
         "forge-1.12.2" = _Kve24Rrw;
@@ -1217,6 +1223,7 @@ let
         "forge-26.1.2" = _LqcuwfFT;
         "forge-26.2" = _7bWSR3cM;
         "forge-26.3" = _s8ThVjb4;
+        "forge-26.4" = _mFMFH0wV;
         "fabric-1.18" = _pwIyX6eM;
         "fabric-1.18.1" = _pwIyX6eM;
         "fabric-1.18.2" = _pwIyX6eM;
@@ -1522,7 +1529,8 @@ let
         "pkg-1.1.12-forge-mc26.3" = _s8ThVjb4;
         "pkg-1.1.12-fabric-mc26.4" = _ycCPvaeX;
         "pkg-1.1.12-neoforge-mc26.4" = _kMIpeBfZ;
-        "default" = _kMIpeBfZ;
+        "pkg-1.1.12-forge-mc26.4" = _mFMFH0wV;
+        "default" = _mFMFH0wV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "item-collectors";

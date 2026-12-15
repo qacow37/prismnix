@@ -441,6 +441,11 @@ let
             "file" = "landdev-fabric-1.7.6.jar";
             "hash" = "sha512-PsHcx3ibN6vNyPBZurmJYibiRaMG7OCDEK1aUqXbcWDyY9Qwoqu1MQpjlbXPIR1fdI+AhEwmN/o4Kk37Kj9Ipw==";
         };
+        _BpL3kjty = {
+            "id" = "BpL3kjty";
+            "file" = "landdev-fabric-1.7.6.jar";
+            "hash" = "sha512-ZOADdBf4Oq/ILCHcf7VdUpbQIb/4RSkIlAnmejcx2o12uioLC5zmZTbwqJbRv78OhhsaWPgiL4N+CutnAM6GPQ==";
+        };
     in {
         "oaDOa10X" = _oaDOa10X;
         "TmGi2p05" = _TmGi2p05;
@@ -530,6 +535,7 @@ let
         "qgRUAznY" = _qgRUAznY;
         "M4FMYCpl" = _M4FMYCpl;
         "jrN5JEIR" = _jrN5JEIR;
+        "BpL3kjty" = _BpL3kjty;
         "forge-1.12.2" = _qgRUAznY;
         "forge-1.20.1" = _M4FMYCpl;
         "fabric-1.21.5" = _2cZGdxX8;
@@ -537,6 +543,7 @@ let
         "fabric-26.1" = _jrN5JEIR;
         "fabric-26.1.1" = _jrN5JEIR;
         "fabric-26.1.2" = _jrN5JEIR;
+        "fabric-26.4" = _BpL3kjty;
         "pkg-1.0.12" = _oaDOa10X;
         "pkg-1.1.13" = _TmGi2p05;
         "pkg-1.1.14" = _7Uve2uIj;
@@ -579,8 +586,8 @@ let
         "pkg-1.7.3" = _xTMwEjsa;
         "pkg-1.7.4" = _O1FtlP5Q;
         "pkg-1.7.5" = _9ZWxWgMu;
-        "pkg-1.7.6" = _jrN5JEIR;
-        "default" = _jrN5JEIR;
+        "pkg-1.7.6" = _BpL3kjty;
+        "default" = _BpL3kjty;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "land-developer";

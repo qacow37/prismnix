@@ -736,6 +736,11 @@ let
             "file" = "TerraFirmaGreg-Core-Modern-0.9.37.jar";
             "hash" = "sha512-QhFPNuDDsf2WoVcJF/iT5Gu6Jz3jVpxExL7dI9LKKcK4eJ0z63xNEk1UZsUEDR/7+VkM5Zs0fPMPgEgx44rt8A==";
         };
+        _LH66KvFw = {
+            "id" = "LH66KvFw";
+            "file" = "TerraFirmaGreg-Core-Modern-0.9.38.jar";
+            "hash" = "sha512-kyZsvKwQ2psd/6V1YWzwVJz7p6zn//d2K3sfpSdWoNT2MivuPzJplu2sjXyW4YNwLjVQGV62ibE7BP2SfXSnfg==";
+        };
     in {
         "LuHLuSrA" = _LuHLuSrA;
         "xMsNuWB7" = _xMsNuWB7;
@@ -884,7 +889,8 @@ let
         "EY6LoIad" = _EY6LoIad;
         "JRPRWuem" = _JRPRWuem;
         "E1l57TCE" = _E1l57TCE;
-        "forge-1.20.1" = _E1l57TCE;
+        "LH66KvFw" = _LH66KvFw;
+        "forge-1.20.1" = _LH66KvFw;
         "forge-1.12.1" = _22gGCpy3;
         "forge-1.12.2" = _uXJ0dIRp;
         "neoforge-1.20.1" = _V6SPXlVC;
@@ -1034,7 +1040,8 @@ let
         "pkg-0.9.35" = _EY6LoIad;
         "pkg-0.9.36" = _JRPRWuem;
         "pkg-0.9.37" = _E1l57TCE;
-        "default" = _E1l57TCE;
+        "pkg-0.9.38" = _LH66KvFw;
+        "default" = _LH66KvFw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "terrafirmagreg-core";

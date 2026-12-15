@@ -71,6 +71,11 @@ let
             "file" = "sharpened_swords-1.2.jar";
             "hash" = "sha512-iHgIP3HW+4xgVwqbph55fMemL5TggbWU0T6Q86ChFHyVMuOVkIhMkmUpStNIWhIfFa+zJlnktADS43BfEUKRXg==";
         };
+        _HqPaGtHO = {
+            "id" = "HqPaGtHO";
+            "file" = "sharpened_swords-2.0+26.4.jar";
+            "hash" = "sha512-vionwYejDb7/tDPh92X7I4y6HjyepWeAJFpYz1xb6sZpl5EU49wpAghBrqnn+6i/sfOlx/ZXyZrX3jIPhCRsMg==";
+        };
     in {
         "mKYHZmxc" = _mKYHZmxc;
         "3V6ljbHJ" = _3V6ljbHJ;
@@ -86,11 +91,13 @@ let
         "NCvf4xyT" = _NCvf4xyT;
         "ZeYBkKyq" = _ZeYBkKyq;
         "mpVdDMhG" = _mpVdDMhG;
+        "HqPaGtHO" = _HqPaGtHO;
         "fabric-1.20" = _mpVdDMhG;
         "fabric-1.20.1" = _mpVdDMhG;
         "fabric-1.20.2" = _mpVdDMhG;
         "fabric-1.20.3" = _mpVdDMhG;
         "fabric-1.20.4" = _mpVdDMhG;
+        "fabric-26.4" = _HqPaGtHO;
         "forge-1.20.1" = _Pyt3M5wQ;
         "forge-1.16.5" = _jx1peDoG;
         "forge-1.17.1" = _q52teGAs;
@@ -106,7 +113,8 @@ let
         "pkg-1.1" = _NCvf4xyT;
         "pkg-1.1.1" = _ZeYBkKyq;
         "pkg-1.2" = _mpVdDMhG;
-        "default" = _mpVdDMhG;
+        "pkg-2.0" = _HqPaGtHO;
+        "default" = _HqPaGtHO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sharpenedswords";

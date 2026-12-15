@@ -311,6 +311,16 @@ let
             "file" = "loot-table-modifier-fabric-26.3-2.5.0+fabric+26.3.jar";
             "hash" = "sha512-b6QnWlHHBDTMx3X/kS5Hu74MVqSQ38uWTe1NBHkAGIcoKDL9QkDlDD0kaZfKsLbsHKzLpbH+l3wXmQTBo5EbVQ==";
         };
+        _pZhlsKAZ = {
+            "id" = "pZhlsKAZ";
+            "file" = "loot-table-modifier-neoforge-26.3-3.0.0+neoforge+26.3.jar";
+            "hash" = "sha512-xp8t4yD2NhzdupLF6seyuAXEbrJxtpbslra+0BI21xv7V7jPGfrEbCAzyNfzluRM4yyNhhEaUIO99rCSatWzbg==";
+        };
+        _31smuYw0 = {
+            "id" = "31smuYw0";
+            "file" = "loot-table-modifier-fabric-26.3-3.0.0+fabric+26.3.jar";
+            "hash" = "sha512-PNbiiCn2y2q/6RORmdHnPVqyXhpNcPdCg6302cYj3oxUVrsRiXhf5zahhZYOmFrY4NE7JjsC60YmJrCGNNQJVQ==";
+        };
     in {
         "3YkiDqkn" = _3YkiDqkn;
         "30PyGPeb" = _30PyGPeb;
@@ -374,6 +384,8 @@ let
         "rDcg0Q0I" = _rDcg0Q0I;
         "co24jNl8" = _co24jNl8;
         "IwBmifgz" = _IwBmifgz;
+        "pZhlsKAZ" = _pZhlsKAZ;
+        "31smuYw0" = _31smuYw0;
         "fabric-1.21.1" = _vJtZdY4p;
         "fabric-1.20.5" = _x63CcUAg;
         "fabric-1.20.6" = _x63CcUAg;
@@ -397,6 +409,7 @@ let
         "fabric-26.1.2" = _rDcg0Q0I;
         "fabric-26.2" = _rDcg0Q0I;
         "fabric-26.3" = _IwBmifgz;
+        "fabric-26.4" = _31smuYw0;
         "neoforge-1.21" = _nD7w1sXY;
         "neoforge-1.21.1" = _olrZLHjU;
         "neoforge-1.21.2" = _O8VivwQk;
@@ -517,6 +530,7 @@ let
         "neoforge-26.4-snapshot-2" = _hvQbMvkW;
         "neoforge-26.4-snapshot-3" = _hvQbMvkW;
         "neoforge-26.4-snapshot-4" = _hvQbMvkW;
+        "neoforge-26.4" = _pZhlsKAZ;
         "pkg-1.0.0+1.21.1" = _3YkiDqkn;
         "pkg-1.0.1+1.21.1" = _30PyGPeb;
         "pkg-1.1.0+1.21.4" = _tlur9oIn;
@@ -579,7 +593,9 @@ let
         "pkg-2.5.0+fabric+26.1" = _rDcg0Q0I;
         "pkg-2.5.0+neoforge+26.3" = _co24jNl8;
         "pkg-2.5.0+fabric+26.3" = _IwBmifgz;
-        "default" = _IwBmifgz;
+        "pkg-3.0.0+neoforge+26.3" = _pZhlsKAZ;
+        "pkg-3.0.0+fabric+26.3" = _31smuYw0;
+        "default" = _31smuYw0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "loot-table-modifier";

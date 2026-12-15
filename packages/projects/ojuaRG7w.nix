@@ -16,16 +16,27 @@ let
             "file" = "Smart Tree Harvester 26.3.jar";
             "hash" = "sha512-rK/Vp4bi+3tBdTnogEZYf8yQPYfuDOPAhoXSCKPOFfyyiqSF+Si+GKUKyEGvEO8dfbVNcaDWyb5WqlOQmE3SXA==";
         };
+        _RIpKXMJQ = {
+            "id" = "RIpKXMJQ";
+            "file" = "Smart-Tree-Harvester-26.4.jar";
+            "hash" = "sha512-MM5yZeYIr4zaMh/qZ7iYnfsElHKuCTKnhcAH0TY82vnup8Xypzmug5qDUd6+2WQCGIFOtk/3w7uLDj1OMkR3bg==";
+        };
     in {
         "6xjRyvPc" = _6xjRyvPc;
         "NyTvUWAi" = _NyTvUWAi;
         "K2qf00OR" = _K2qf00OR;
+        "RIpKXMJQ" = _RIpKXMJQ;
         "fabric-1.21.11" = _6xjRyvPc;
         "fabric-26.2" = _NyTvUWAi;
         "fabric-26.3" = _K2qf00OR;
+        "fabric-26.4" = _RIpKXMJQ;
+        "forge-26.4" = _RIpKXMJQ;
+        "neoforge-26.4" = _RIpKXMJQ;
+        "quilt-26.4" = _RIpKXMJQ;
         "pkg-1.0.0" = _NyTvUWAi;
         "pkg-1.0.1" = _K2qf00OR;
-        "default" = _K2qf00OR;
+        "pkg-1.0.2" = _RIpKXMJQ;
+        "default" = _RIpKXMJQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smart-tree-harvester";

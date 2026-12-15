@@ -211,6 +211,16 @@ let
             "file" = "hopobetterunderwaterruins-26-3-1-2-9.zip";
             "hash" = "sha512-50azSWt6oHL7t0yxAfQOgNhRp9/LlIPS31ubvmgrzrc4FrKezotKQhjJCNFfxqdvIrsL4uel38h4SJSilJg+SQ==";
         };
+        _Ih4smrsj = {
+            "id" = "Ih4smrsj";
+            "file" = "hopobetterunderwaterruins-26-4-1-2-10.zip";
+            "hash" = "sha512-+4YaLaU3hEh99quqQ1v/iP9UeORXHNz6CvaJ3a6hpyXGYkJ6C7RuYI3uOTQU34ZPVdQM+Np8kqq7G/HKN7Eq4g==";
+        };
+        _5VOh2OW7 = {
+            "id" = "5VOh2OW7";
+            "file" = "HopoBetterUnderwaterRuins-[26.4]-1.2.10.jar";
+            "hash" = "sha512-+4YaLaU3hEh99quqQ1v/iP9UeORXHNz6CvaJ3a6hpyXGYkJ6C7RuYI3uOTQU34ZPVdQM+Np8kqq7G/HKN7Eq4g==";
+        };
     in {
         "giZrLi9A" = _giZrLi9A;
         "u6WTZ4N7" = _u6WTZ4N7;
@@ -254,6 +264,8 @@ let
         "N9UdYjCJ" = _N9UdYjCJ;
         "3e1d4sqD" = _3e1d4sqD;
         "xkfBYjxn" = _xkfBYjxn;
+        "Ih4smrsj" = _Ih4smrsj;
+        "5VOh2OW7" = _5VOh2OW7;
         "fabric-1.18.2" = _giZrLi9A;
         "fabric-1.19" = _vFLT6v90;
         "fabric-1.19.1" = _vFLT6v90;
@@ -292,6 +304,7 @@ let
         "fabric-1.17" = _N9UdYjCJ;
         "fabric-1.17.1" = _N9UdYjCJ;
         "fabric-26.3" = _3e1d4sqD;
+        "fabric-26.4" = _5VOh2OW7;
         "forge-1.18.2" = _giZrLi9A;
         "forge-1.19" = _vFLT6v90;
         "forge-1.19.1" = _vFLT6v90;
@@ -322,6 +335,7 @@ let
         "forge-26.1.2" = _JlvyAhFL;
         "forge-26.2" = _yQi8lOKM;
         "forge-26.3" = _3e1d4sqD;
+        "forge-26.4" = _5VOh2OW7;
         "datapack-1.19" = _vFLT6v90;
         "datapack-1.19.1" = _vFLT6v90;
         "datapack-1.19.2" = _vFLT6v90;
@@ -359,6 +373,7 @@ let
         "datapack-1.17" = _5k9r4c8T;
         "datapack-1.17.1" = _5k9r4c8T;
         "datapack-26.3" = _xkfBYjxn;
+        "datapack-26.4" = _Ih4smrsj;
         "neoforge-1.20.2" = _jMf9oQgH;
         "neoforge-1.20.3" = _jMf9oQgH;
         "neoforge-1.20.4" = _jMf9oQgH;
@@ -382,6 +397,7 @@ let
         "neoforge-26.1.2" = _JlvyAhFL;
         "neoforge-26.2" = _yQi8lOKM;
         "neoforge-26.3" = _3e1d4sqD;
+        "neoforge-26.4" = _5VOh2OW7;
         "pkg-1.0" = _giZrLi9A;
         "pkg-1.0.9" = _u6WTZ4N7;
         "pkg-1.1" = _N9UdYjCJ;
@@ -420,7 +436,9 @@ let
         "pkg-1.1-datapack" = _5k9r4c8T;
         "pkg-1.2.9" = _3e1d4sqD;
         "pkg-1.2.9-datapack" = _xkfBYjxn;
-        "default" = _xkfBYjxn;
+        "pkg-1.2.10-datapack" = _Ih4smrsj;
+        "pkg-1.2.10" = _5VOh2OW7;
+        "default" = _5VOh2OW7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hopo-better-underwater-ruins";

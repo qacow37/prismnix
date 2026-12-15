@@ -151,6 +151,16 @@ let
             "file" = "VS-Sable-HoseConnectors-0.2.2-1.21.1.jar";
             "hash" = "sha512-YB4bpfTSXLoBvxz84+Vc9eyuDxT3saBydCow9Zr3aWNu34PEnsDrGk6melR4aH32lAC/6W9IrRNskvCZI7j56g==";
         };
+        _NvIgsJn1 = {
+            "id" = "NvIgsJn1";
+            "file" = "vsHoseConnectors-0.2.3-1.20.1.jar";
+            "hash" = "sha512-1OSDsiRVmxl1ev6IH4BoNdbuTN7Q+9AG3cOCmBpCbeh0a/v62Po3dk63VcuTBU/MsxVrgJAU/hOCdyfyFDUi9g==";
+        };
+        _uVHnUc6g = {
+            "id" = "uVHnUc6g";
+            "file" = "VS-Sable-HoseConnectors-0.2.3-1.21.1.jar";
+            "hash" = "sha512-bEQ/eDB8go2UZ2KEJRWy6m+wewT/rLi6R4dC6sjW9obAAEeFRAuwNPNzUmnvllqYaPycW/I6Aq2IsjzdJc32ZA==";
+        };
     in {
         "e1SeCrAb" = _e1SeCrAb;
         "X0JYuoXN" = _X0JYuoXN;
@@ -182,8 +192,10 @@ let
         "CEzKCDA0" = _CEzKCDA0;
         "wZN1Yxin" = _wZN1Yxin;
         "2UHpqeLs" = _2UHpqeLs;
-        "forge-1.20.1" = _wZN1Yxin;
-        "neoforge-1.21.1" = _2UHpqeLs;
+        "NvIgsJn1" = _NvIgsJn1;
+        "uVHnUc6g" = _uVHnUc6g;
+        "forge-1.20.1" = _NvIgsJn1;
+        "neoforge-1.21.1" = _uVHnUc6g;
         "pkg-0.0.1" = _e1SeCrAb;
         "pkg-0.0.2" = _X0JYuoXN;
         "pkg-0.0.3" = _jJ4FiiQZ;
@@ -206,7 +218,8 @@ let
         "pkg-0.2.0" = _VPK6yukm;
         "pkg-0.2.1" = _CEzKCDA0;
         "pkg-0.2.2" = _2UHpqeLs;
-        "default" = _2UHpqeLs;
+        "pkg-0.2.3" = _uVHnUc6g;
+        "default" = _uVHnUc6g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vs-hose-connectors";

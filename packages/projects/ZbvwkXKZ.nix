@@ -106,6 +106,11 @@ let
             "file" = "beautyquests-2.2.0+build.162.jar";
             "hash" = "sha512-S+yj9qxPPOETmw9bVLqlXEJmcKslH4JaUe+goCdINR1EhBSbN1CQxWRoe3/kKxBCZJSadDlsQhnhhDbXu1NcOg==";
         };
+        _lWzTYFNY = {
+            "id" = "lWzTYFNY";
+            "file" = "beautyquests-2.2.0+build.163.jar";
+            "hash" = "sha512-jPzWP3QgMnEaxqjdfmdUa53X1oHeopVDHXPgxv7YOFOmsVyJ+OdpQcn9IYHg7WNSlhNQvtUg2/rhmxC4ezuokQ==";
+        };
     in {
         "tW6FHtYu" = _tW6FHtYu;
         "8eJXBtqe" = _8eJXBtqe;
@@ -128,6 +133,7 @@ let
         "IEmUu34S" = _IEmUu34S;
         "Wfi59iuh" = _Wfi59iuh;
         "TgbEsL2M" = _TgbEsL2M;
+        "lWzTYFNY" = _lWzTYFNY;
         "paper-1.9.2" = _yIHGXtW3;
         "paper-1.9.4" = _yIHGXtW3;
         "paper-1.12.2" = _yIHGXtW3;
@@ -146,28 +152,28 @@ let
         "paper-1.20.3" = _f5ZnXadS;
         "paper-1.20.4" = _f5ZnXadS;
         "paper-1.20.5" = _f5ZnXadS;
-        "paper-1.20.6" = _TgbEsL2M;
-        "paper-1.21" = _TgbEsL2M;
-        "paper-1.21.1" = _TgbEsL2M;
-        "paper-1.21.4" = _TgbEsL2M;
-        "paper-1.21.5" = _TgbEsL2M;
+        "paper-1.20.6" = _lWzTYFNY;
+        "paper-1.21" = _lWzTYFNY;
+        "paper-1.21.1" = _lWzTYFNY;
+        "paper-1.21.4" = _lWzTYFNY;
+        "paper-1.21.5" = _lWzTYFNY;
         "paper-1.17" = _f5ZnXadS;
         "paper-1.18" = _f5ZnXadS;
         "paper-1.19" = _f5ZnXadS;
         "paper-1.19.1" = _f5ZnXadS;
-        "paper-1.21.2" = _TgbEsL2M;
-        "paper-1.21.3" = _TgbEsL2M;
-        "paper-1.21.6" = _TgbEsL2M;
-        "paper-1.21.7" = _TgbEsL2M;
-        "paper-1.21.8" = _TgbEsL2M;
-        "paper-1.21.9" = _TgbEsL2M;
-        "paper-1.21.10" = _TgbEsL2M;
-        "paper-1.21.11" = _TgbEsL2M;
-        "paper-26.1" = _TgbEsL2M;
-        "paper-26.1.1" = _TgbEsL2M;
-        "paper-26.1.2" = _TgbEsL2M;
-        "paper-26.2" = _TgbEsL2M;
-        "paper-26.3" = _TgbEsL2M;
+        "paper-1.21.2" = _lWzTYFNY;
+        "paper-1.21.3" = _lWzTYFNY;
+        "paper-1.21.6" = _lWzTYFNY;
+        "paper-1.21.7" = _lWzTYFNY;
+        "paper-1.21.8" = _lWzTYFNY;
+        "paper-1.21.9" = _lWzTYFNY;
+        "paper-1.21.10" = _lWzTYFNY;
+        "paper-1.21.11" = _lWzTYFNY;
+        "paper-26.1" = _lWzTYFNY;
+        "paper-26.1.1" = _lWzTYFNY;
+        "paper-26.1.2" = _lWzTYFNY;
+        "paper-26.2" = _lWzTYFNY;
+        "paper-26.3" = _lWzTYFNY;
         "spigot-1.9.2" = _yIHGXtW3;
         "spigot-1.9.4" = _yIHGXtW3;
         "spigot-1.12.2" = _yIHGXtW3;
@@ -223,7 +229,8 @@ let
         "pkg-2.2.0+build.160" = _IEmUu34S;
         "pkg-2.2.0+build.161" = _Wfi59iuh;
         "pkg-2.2.0+build.162" = _TgbEsL2M;
-        "default" = _TgbEsL2M;
+        "pkg-2.2.0+build.163" = _lWzTYFNY;
+        "default" = _lWzTYFNY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "beautyquests";

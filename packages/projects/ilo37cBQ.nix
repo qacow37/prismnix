@@ -41,6 +41,11 @@ let
             "file" = "cp_tweaks-neoforge-1.20.1-1.1.3.jar";
             "hash" = "sha512-stk6gETntdbIjKiHT4DDI7N5k2Wm7WL6vET3iZy5eg8rqr9jFGC2MJGGXTWtFHXbjSjG5ugaI3BIwP17kkLd/Q==";
         };
+        _h5RQZCeg = {
+            "id" = "h5RQZCeg";
+            "file" = "cp_tweaks-neoforge-1.21.1-1.1.3.jar";
+            "hash" = "sha512-RTv0E4nYntjrfvFf31x7NmSyijXpCQovXxBTyaWzqset59Zgy/BUubwyVzgFpHxU1kYMWJ/tYMOTjMnFESxnlA==";
+        };
     in {
         "M0rs2NbH" = _M0rs2NbH;
         "1hIy7Mkw" = _1hIy7Mkw;
@@ -50,12 +55,13 @@ let
         "1CmigzZF" = _1CmigzZF;
         "ouvmSkXg" = _ouvmSkXg;
         "tdAdb9dl" = _tdAdb9dl;
+        "h5RQZCeg" = _h5RQZCeg;
         "forge-1.20.1" = _tdAdb9dl;
         "forge-1.20.2" = _M0rs2NbH;
         "forge-1.20.3" = _M0rs2NbH;
         "forge-1.20.4" = _M0rs2NbH;
         "forge-1.19.2" = _2CKDEbeD;
-        "neoforge-1.21.1" = _ouvmSkXg;
+        "neoforge-1.21.1" = _h5RQZCeg;
         "neoforge-1.20.1" = _tdAdb9dl;
         "pkg-1.0.14-1.20.1" = _M0rs2NbH;
         "pkg-1.1.0+1.21.1-neoforge" = _1hIy7Mkw;
@@ -65,7 +71,8 @@ let
         "pkg-1.1.1+1.21.1-neoforge" = _1CmigzZF;
         "pkg-1.1.2+1.21.1-neoforge" = _ouvmSkXg;
         "pkg-1.1.3" = _tdAdb9dl;
-        "default" = _tdAdb9dl;
+        "pkg-1.1.3+1.21.1-neoforge" = _h5RQZCeg;
+        "default" = _h5RQZCeg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cp-tweaks";

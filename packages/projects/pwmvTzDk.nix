@@ -196,6 +196,16 @@ let
             "file" = "psitweaks-1.20.1-1.0.0.jar";
             "hash" = "sha512-TJqAnKGLcj834f26XZTD21glKOeEFnSLvGroT4AW3GYzkek3Uh2j0DDhXJG8EpFYS5zDUK7GpdN8aPeHkZFpTQ==";
         };
+        _NhfEemXx = {
+            "id" = "NhfEemXx";
+            "file" = "psitweaks-1.20.1-1.0.1.jar";
+            "hash" = "sha512-xXhK1RlbMJpX4400mR33vOZIcWx8hwvf3r7ACh5XJePpZQHpYNY0ha7xGmb1XK1F3IEHj8Ha763hQWJvSu4TAw==";
+        };
+        _Td1kJLZd = {
+            "id" = "Td1kJLZd";
+            "file" = "psitweaks-1.21.1-1.0.1.jar";
+            "hash" = "sha512-L4uEohiodrLUjvoY7QuistTLepogA13vCeBDpeD9+AkIXE1gCSHR1jrr4ik85Fi0wYt4ycXK6UdBy6pInx3OaA==";
+        };
     in {
         "5ruGqOFI" = _5ruGqOFI;
         "8xnjmzLU" = _8xnjmzLU;
@@ -236,8 +246,10 @@ let
         "sazDcHZZ" = _sazDcHZZ;
         "hycLjA88" = _hycLjA88;
         "NG2uqp1h" = _NG2uqp1h;
-        "forge-1.20.1" = _NG2uqp1h;
-        "neoforge-1.21.1" = _hycLjA88;
+        "NhfEemXx" = _NhfEemXx;
+        "Td1kJLZd" = _Td1kJLZd;
+        "forge-1.20.1" = _NhfEemXx;
+        "neoforge-1.21.1" = _Td1kJLZd;
         "pkg-0.7.2" = _5ruGqOFI;
         "pkg-0.8.0" = _8xnjmzLU;
         "pkg-0.8.1" = _NflQOzYE;
@@ -277,7 +289,9 @@ let
         "pkg-1.21.1-0.10.10-hotfix" = _sazDcHZZ;
         "pkg-1.21.1-1.0.0" = _hycLjA88;
         "pkg-1.20.1-1.0.0" = _NG2uqp1h;
-        "default" = _NG2uqp1h;
+        "pkg-1.20.1-1.0.1" = _NhfEemXx;
+        "pkg-1.21.1-1.0.1" = _Td1kJLZd;
+        "default" = _Td1kJLZd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "psitweaks";

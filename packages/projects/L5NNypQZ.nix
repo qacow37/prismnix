@@ -46,6 +46,16 @@ let
             "file" = "faster-ladders-1.0.jar";
             "hash" = "sha512-+YsMQWlzshHiJt/cpP3iX6WJznFQsy5Fti4M3vJk9b12o1HYRak1+etdUiISpfVdYFrYjgO9uPrXroZbYF5fvA==";
         };
+        _AIuJqAzP = {
+            "id" = "AIuJqAzP";
+            "file" = "Ladders Dont Suck 1.0.zip";
+            "hash" = "sha512-GMGEngbBG0DZ34CD1kA2v7KSybfTeOyHM6b/EmiVn4K7vphSc0WdoxZRbunBlhJXxohcw4/aZh+hqY7Th9PQng==";
+        };
+        _MUUoSDt3 = {
+            "id" = "MUUoSDt3";
+            "file" = "faster-ladders-1.0.jar";
+            "hash" = "sha512-Rz3pFmtwH23CY4LxmDOSYH9bLQxKGMtouG+WnuN/7PzQTDJDVSeRNTVCr9ghK0Vf7eh9wHSVaJ4hEGfuqk4+Rg==";
+        };
     in {
         "IJYeRp2g" = _IJYeRp2g;
         "vT9JFnEX" = _vT9JFnEX;
@@ -56,6 +66,8 @@ let
         "jmHNaPD4" = _jmHNaPD4;
         "Xwor09CY" = _Xwor09CY;
         "WmfRo9E9" = _WmfRo9E9;
+        "AIuJqAzP" = _AIuJqAzP;
+        "MUUoSDt3" = _MUUoSDt3;
         "datapack-1.21.3" = _XbI1x2Ck;
         "datapack-1.21.4" = _XbI1x2Ck;
         "datapack-1.21.5" = _XbI1x2Ck;
@@ -69,6 +81,7 @@ let
         "datapack-26.1.1" = _XbI1x2Ck;
         "datapack-26.1.2" = _XbI1x2Ck;
         "datapack-26.3" = _Xwor09CY;
+        "datapack-26.4" = _AIuJqAzP;
         "fabric-1.21.3" = _jmHNaPD4;
         "fabric-1.21.4" = _jmHNaPD4;
         "fabric-1.21.5" = _jmHNaPD4;
@@ -82,6 +95,7 @@ let
         "fabric-26.1.1" = _jmHNaPD4;
         "fabric-26.1.2" = _jmHNaPD4;
         "fabric-26.3" = _WmfRo9E9;
+        "fabric-26.4" = _MUUoSDt3;
         "forge-1.21.3" = _jmHNaPD4;
         "forge-1.21.4" = _jmHNaPD4;
         "forge-1.21.5" = _jmHNaPD4;
@@ -95,6 +109,7 @@ let
         "forge-26.1.1" = _jmHNaPD4;
         "forge-26.1.2" = _jmHNaPD4;
         "forge-26.3" = _WmfRo9E9;
+        "forge-26.4" = _MUUoSDt3;
         "neoforge-1.21.3" = _jmHNaPD4;
         "neoforge-1.21.4" = _jmHNaPD4;
         "neoforge-1.21.5" = _jmHNaPD4;
@@ -108,6 +123,7 @@ let
         "neoforge-26.1.1" = _jmHNaPD4;
         "neoforge-26.1.2" = _jmHNaPD4;
         "neoforge-26.3" = _WmfRo9E9;
+        "neoforge-26.4" = _MUUoSDt3;
         "quilt-1.21.3" = _jmHNaPD4;
         "quilt-1.21.4" = _jmHNaPD4;
         "quilt-1.21.5" = _jmHNaPD4;
@@ -121,9 +137,10 @@ let
         "quilt-26.1.1" = _jmHNaPD4;
         "quilt-26.1.2" = _jmHNaPD4;
         "quilt-26.3" = _WmfRo9E9;
-        "pkg-1.0" = _Xwor09CY;
-        "pkg-1.0+mod" = _WmfRo9E9;
-        "default" = _WmfRo9E9;
+        "quilt-26.4" = _MUUoSDt3;
+        "pkg-1.0" = _AIuJqAzP;
+        "pkg-1.0+mod" = _MUUoSDt3;
+        "default" = _MUUoSDt3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "faster-ladders";

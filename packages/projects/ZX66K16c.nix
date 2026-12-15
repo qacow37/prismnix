@@ -336,6 +336,16 @@ let
             "file" = "pickupnotifier-v26.3.0-mc26.3.x+fabric.jar";
             "hash" = "sha512-+/hUWA06nLw6kcpNL4Bq61PFlNA6Ok3Gd7I6tgKUjadby7nUZlx4QPBGQXiB322IW893EFl4Iow4e64Y4KHgnA==";
         };
+        _Yftj3RQT = {
+            "id" = "Yftj3RQT";
+            "file" = "pickupnotifier-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-m5jk79ghe3JcYWbOGfafds7mfCUiqEagGDWE6sSVyV8Its9YAybyM1Izhur9KhoUSia6mToqGDB4JphywVwVWQ==";
+        };
+        _mTfzMWFu = {
+            "id" = "mTfzMWFu";
+            "file" = "pickupnotifier-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-8u/19TPG5lqN2MR5sQob589TGp8lKwCedqoD4RE3lf+f7ZVS18dpSXX6c2kto1FHunseHR7oKYoxCt5k6hIeJg==";
+        };
     in {
         "x3hGEntE" = _x3hGEntE;
         "tRRnjX4V" = _tRRnjX4V;
@@ -404,6 +414,8 @@ let
         "nPSowpp0" = _nPSowpp0;
         "YXI1Cup6" = _YXI1Cup6;
         "veV20ScD" = _veV20ScD;
+        "Yftj3RQT" = _Yftj3RQT;
+        "mTfzMWFu" = _mTfzMWFu;
         "fabric-1.19" = _x3hGEntE;
         "fabric-1.19.1" = _ZWnVUzlF;
         "fabric-1.19.2" = _xaPfqdbB;
@@ -427,6 +439,7 @@ let
         "fabric-26.1.2" = _ls0tFt5C;
         "fabric-26.2" = _DWaZDkc8;
         "fabric-26.3" = _veV20ScD;
+        "fabric-26.4" = _Yftj3RQT;
         "forge-1.19" = _tRRnjX4V;
         "forge-1.19.1" = _1SwrSaIR;
         "forge-1.19.2" = _vqctzfrm;
@@ -451,6 +464,7 @@ let
         "neoforge-26.1.2" = _OT6grywj;
         "neoforge-26.2" = _nPSowpp0;
         "neoforge-26.3" = _YXI1Cup6;
+        "neoforge-26.4" = _mTfzMWFu;
         "pkg-v4.0.0-1.19-Fabric" = _x3hGEntE;
         "pkg-v4.0.0-1.19-Forge" = _tRRnjX4V;
         "pkg-v4.1.0-1.19.1-Fabric" = _DEKthMYM;
@@ -511,7 +525,8 @@ let
         "pkg-26.1.1" = _ls0tFt5C;
         "pkg-26.2.0" = _nPSowpp0;
         "pkg-26.3.0" = _veV20ScD;
-        "default" = _veV20ScD;
+        "pkg-26.4.0" = _mTfzMWFu;
+        "default" = _mTfzMWFu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pick-up-notifier";

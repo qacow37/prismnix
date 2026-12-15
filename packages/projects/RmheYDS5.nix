@@ -111,6 +111,11 @@ let
             "file" = "SellGUI-3.1.12.jar";
             "hash" = "sha512-BDh4gyCcHoBhI2YWltSASp4LmNyJm978v2BkBS6avbYdEonFUu4PuohXaLSQHX4B/T7xifW8hZZwAtN2oSyqig==";
         };
+        _8moG7gIj = {
+            "id" = "8moG7gIj";
+            "file" = "SellGUI-3.1.14.jar";
+            "hash" = "sha512-4lAp8v4+2/CLY1Nje4Ykg5O28oWKC5AuxQjV0Df2ZK0Ki2TRt6uDPtVnR/LMgaHIsyBJXLr5c78s69mPRx+V6A==";
+        };
     in {
         "PlTA6x4s" = _PlTA6x4s;
         "FedIWvRq" = _FedIWvRq;
@@ -134,6 +139,7 @@ let
         "1tN6h8y3" = _1tN6h8y3;
         "syOofFkV" = _syOofFkV;
         "hAufffHI" = _hAufffHI;
+        "8moG7gIj" = _8moG7gIj;
         "bukkit-1.21" = _syOofFkV;
         "bukkit-1.21.1" = _syOofFkV;
         "bukkit-1.21.2" = _syOofFkV;
@@ -181,7 +187,8 @@ let
         "paper-26.1.1" = _hAufffHI;
         "paper-26.1.2" = _hAufffHI;
         "paper-26.2" = _hAufffHI;
-        "paper-26.3" = _hAufffHI;
+        "paper-26.3" = _8moG7gIj;
+        "paper-26.4" = _8moG7gIj;
         "purpur-1.21" = _syOofFkV;
         "purpur-1.21.1" = _syOofFkV;
         "purpur-1.21.2" = _syOofFkV;
@@ -230,6 +237,8 @@ let
         "spigot-26.1.2" = _hAufffHI;
         "spigot-26.2" = _hAufffHI;
         "spigot-26.3" = _hAufffHI;
+        "folia-26.4" = _8moG7gIj;
+        "folia-26.3" = _8moG7gIj;
         "pkg-2.4-SNAPSHOT" = _PlTA6x4s;
         "pkg-2.5" = _FedIWvRq;
         "pkg-2.5.1" = _aw6hoUcU;
@@ -252,7 +261,8 @@ let
         "pkg-3.1" = _1tN6h8y3;
         "pkg-3.1.8" = _syOofFkV;
         "pkg-3.1.12" = _hAufffHI;
-        "default" = _hAufffHI;
+        "pkg-3.1.14" = _8moG7gIj;
+        "default" = _8moG7gIj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sellgui";

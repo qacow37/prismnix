@@ -286,6 +286,31 @@ let
             "file" = "dailyquests-26.4.0-5.0.jar";
             "hash" = "sha512-6+waTQD4A4TKhkoNLiJdSxftmTknIbD+oLfwir5EHxg2yag1YgPbMN/JQMbspUUQSgvq0X5ZgsuPGGtnGw9oOA==";
         };
+        _UJlpEtZL = {
+            "id" = "UJlpEtZL";
+            "file" = "dailyquests-1.20.1-5.1.jar";
+            "hash" = "sha512-ywcH1dySSoqSBG7536l5UARCmwKtUlVnXvHDGOMPIAR/0vvX84d3R19LwxltvjAEdvQDU2CsjsF2O4xI6XmzJQ==";
+        };
+        _RUSEUozK = {
+            "id" = "RUSEUozK";
+            "file" = "dailyquests-1.21.1-5.1.jar";
+            "hash" = "sha512-X5mQg1Mef+n654rWVmhQQY3s88FXupbKNtFCYl2loPtbfDTmAxQ3AWfK5eJFzisqBQc1VQutfyS4KqJVTmGgUg==";
+        };
+        _Tpds08pp = {
+            "id" = "Tpds08pp";
+            "file" = "dailyquests-26.1.2-5.1.jar";
+            "hash" = "sha512-/W16aA1C0NIrk9Qk2xUeLR3DzF/MWjtCwp4xQ+zo5oTvSs4zmCx6W4fPImUhocGZ6zZWbXb0dbPHPM3LF2ZDKg==";
+        };
+        _Nz6ZDkEF = {
+            "id" = "Nz6ZDkEF";
+            "file" = "dailyquests-26.3.0-5.1.jar";
+            "hash" = "sha512-TF9cFMaO4AASZfrUBqGPMf+jl4HQGIUfY+WvCeQioT9IKrAM00+PEw0sNT1r7NW31/TTa21GHmzP3Lk2vOnwbQ==";
+        };
+        _vbvMe6Eh = {
+            "id" = "vbvMe6Eh";
+            "file" = "dailyquests-26.4.0-5.1.jar";
+            "hash" = "sha512-9TVI94MDDoX0ajxgcQ5ooW+ctYBKRJxI0rMjGismIeePDq4mjTq7mZcuuKnUCmgzStd6lAMZ7c3Qxb21Uc40hg==";
+        };
     in {
         "9vmj8U5d" = _9vmj8U5d;
         "kfVcm4NN" = _kfVcm4NN;
@@ -344,8 +369,13 @@ let
         "567yP92Q" = _567yP92Q;
         "kDsBbsz9" = _kDsBbsz9;
         "cLmYK5mG" = _cLmYK5mG;
-        "fabric-1.21" = _PekATpEM;
-        "fabric-1.21.1" = _PekATpEM;
+        "UJlpEtZL" = _UJlpEtZL;
+        "RUSEUozK" = _RUSEUozK;
+        "Tpds08pp" = _Tpds08pp;
+        "Nz6ZDkEF" = _Nz6ZDkEF;
+        "vbvMe6Eh" = _vbvMe6Eh;
+        "fabric-1.21" = _RUSEUozK;
+        "fabric-1.21.1" = _RUSEUozK;
         "fabric-1.21.2" = _Rj6zVHPv;
         "fabric-1.21.3" = _BLWPExTN;
         "fabric-1.21.4" = _YwIgDrSP;
@@ -358,13 +388,13 @@ let
         "fabric-1.21.11" = _7WCxtmfg;
         "fabric-26.1" = _OrZPPedS;
         "fabric-26.1.1" = _KoSPaBIN;
-        "fabric-26.1.2" = _567yP92Q;
+        "fabric-26.1.2" = _Tpds08pp;
         "fabric-26.2" = _vgK92YLu;
-        "fabric-26.3" = _kDsBbsz9;
-        "fabric-1.20.1" = _Zr2X9Ypp;
-        "fabric-26.4" = _cLmYK5mG;
-        "forge-1.21" = _PekATpEM;
-        "forge-1.21.1" = _PekATpEM;
+        "fabric-26.3" = _Nz6ZDkEF;
+        "fabric-1.20.1" = _UJlpEtZL;
+        "fabric-26.4" = _vbvMe6Eh;
+        "forge-1.21" = _RUSEUozK;
+        "forge-1.21.1" = _RUSEUozK;
         "forge-1.21.3" = _BLWPExTN;
         "forge-1.21.4" = _YwIgDrSP;
         "forge-1.21.5" = _OVAHcxtw;
@@ -376,13 +406,13 @@ let
         "forge-1.21.11" = _7WCxtmfg;
         "forge-26.1" = _OrZPPedS;
         "forge-26.1.1" = _KoSPaBIN;
-        "forge-26.1.2" = _567yP92Q;
+        "forge-26.1.2" = _Tpds08pp;
         "forge-26.2" = _vgK92YLu;
-        "forge-26.3" = _kDsBbsz9;
-        "forge-1.20.1" = _Zr2X9Ypp;
-        "forge-26.4" = _cLmYK5mG;
-        "neoforge-1.21" = _PekATpEM;
-        "neoforge-1.21.1" = _PekATpEM;
+        "forge-26.3" = _Nz6ZDkEF;
+        "forge-1.20.1" = _UJlpEtZL;
+        "forge-26.4" = _vbvMe6Eh;
+        "neoforge-1.21" = _RUSEUozK;
+        "neoforge-1.21.1" = _RUSEUozK;
         "neoforge-1.21.2" = _Rj6zVHPv;
         "neoforge-1.21.3" = _BLWPExTN;
         "neoforge-1.21.4" = _YwIgDrSP;
@@ -395,13 +425,13 @@ let
         "neoforge-1.21.11" = _7WCxtmfg;
         "neoforge-26.1" = _OrZPPedS;
         "neoforge-26.1.1" = _KoSPaBIN;
-        "neoforge-26.1.2" = _567yP92Q;
+        "neoforge-26.1.2" = _Tpds08pp;
         "neoforge-26.2" = _vgK92YLu;
-        "neoforge-26.3" = _kDsBbsz9;
-        "neoforge-1.20.1" = _Zr2X9Ypp;
-        "neoforge-26.4" = _cLmYK5mG;
-        "quilt-1.21" = _PekATpEM;
-        "quilt-1.21.1" = _PekATpEM;
+        "neoforge-26.3" = _Nz6ZDkEF;
+        "neoforge-1.20.1" = _UJlpEtZL;
+        "neoforge-26.4" = _vbvMe6Eh;
+        "quilt-1.21" = _RUSEUozK;
+        "quilt-1.21.1" = _RUSEUozK;
         "quilt-1.21.2" = _Rj6zVHPv;
         "quilt-1.21.3" = _BLWPExTN;
         "quilt-1.21.4" = _YwIgDrSP;
@@ -414,11 +444,11 @@ let
         "quilt-1.21.11" = _7WCxtmfg;
         "quilt-26.1" = _OrZPPedS;
         "quilt-26.1.1" = _KoSPaBIN;
-        "quilt-26.1.2" = _567yP92Q;
+        "quilt-26.1.2" = _Tpds08pp;
         "quilt-26.2" = _vgK92YLu;
-        "quilt-26.3" = _kDsBbsz9;
-        "quilt-1.20.1" = _Zr2X9Ypp;
-        "quilt-26.4" = _cLmYK5mG;
+        "quilt-26.3" = _Nz6ZDkEF;
+        "quilt-1.20.1" = _UJlpEtZL;
+        "quilt-26.4" = _vbvMe6Eh;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _9vmj8U5d;
         "pkg-1.21.1-1.1-fabric+forge+neo" = _kfVcm4NN;
         "pkg-1.21.1-1.2-fabric+forge+neo" = _aSdD9IZZ;
@@ -476,7 +506,12 @@ let
         "pkg-26.1.2-5.0-fabric+forge+neo" = _567yP92Q;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _kDsBbsz9;
         "pkg-26.4.0-5.0-fabric+forge+neo" = _cLmYK5mG;
-        "default" = _cLmYK5mG;
+        "pkg-1.20.1-5.1-fabric+forge+neo" = _UJlpEtZL;
+        "pkg-1.21.1-5.1-fabric+forge+neo" = _RUSEUozK;
+        "pkg-26.1.2-5.1-fabric+forge+neo" = _Tpds08pp;
+        "pkg-26.3.0-5.1-fabric+forge+neo" = _Nz6ZDkEF;
+        "pkg-26.4.0-5.1-fabric+forge+neo" = _vbvMe6Eh;
+        "default" = _vbvMe6Eh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "daily-quests";

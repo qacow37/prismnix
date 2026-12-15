@@ -421,6 +421,16 @@ let
             "file" = "ultimatecompression-1.21.1-3.2.2_neoforge.jar";
             "hash" = "sha512-1TjwrWHyCEXkOMSnzJhipn804BQizs/DJPNP/wIEocSVszkq7vaVSl/1uN/WBuAX3udFvVqveeKU/Dhdmc2i5A==";
         };
+        _cbcFn6AM = {
+            "id" = "cbcFn6AM";
+            "file" = "ultimatecompression-26.4-3.5.0_fabric.jar";
+            "hash" = "sha512-APSv94xTDPhA/jBUR1GQMRwIO3zoQqBkocaD5SunvlAiUgIxU7e20dnh5m61/Ec4kOzo/QvgWysms2oxoQxyeQ==";
+        };
+        _LBcTnswG = {
+            "id" = "LBcTnswG";
+            "file" = "ultimatecompression-26.4-3.5.0_neoforge.jar";
+            "hash" = "sha512-UfnPRI/h9GbpDh5cdCtoYTnokyTr8Kcb1eR+AdMYXxVF44kwbXUKWBR+SkesbGotuMhjsjIwx3hI6Ltah9srFA==";
+        };
     in {
         "ZUvRShKA" = _ZUvRShKA;
         "M8YWDOXj" = _M8YWDOXj;
@@ -506,6 +516,8 @@ let
         "OXGEWeu0" = _OXGEWeu0;
         "K2Up7Hbd" = _K2Up7Hbd;
         "OanIFzdb" = _OanIFzdb;
+        "cbcFn6AM" = _cbcFn6AM;
+        "LBcTnswG" = _LBcTnswG;
         "forge-1.18.2" = _M8YWDOXj;
         "forge-1.20.1" = _SRKMNU1o;
         "forge-1.21.1" = _oJDfFzyN;
@@ -525,6 +537,7 @@ let
         "neoforge-26.1.2" = _fsRbSihk;
         "neoforge-26.2" = _Gn4dwdd9;
         "neoforge-26.3" = _OXGEWeu0;
+        "neoforge-26.4" = _LBcTnswG;
         "fabric-1.21.1" = _TZToy7TI;
         "fabric-1.21.2" = _1VTD1xl0;
         "fabric-1.21.3" = _M8KMGsVN;
@@ -541,6 +554,7 @@ let
         "fabric-26.1.2" = _AQy68DjL;
         "fabric-26.2" = _PpSXU0CZ;
         "fabric-26.3" = _mchty4fD;
+        "fabric-26.4" = _cbcFn6AM;
         "pkg-2.5.4" = _ZUvRShKA;
         "pkg-2.5.5" = _M8YWDOXj;
         "pkg-3.0.0" = _BNiHwVpq;
@@ -622,7 +636,9 @@ let
         "pkg-26.3-3.5.0_neoforge" = _OXGEWeu0;
         "pkg-1.21.1-3.2.1_neoforge" = _K2Up7Hbd;
         "pkg-1.21.1-3.2.2_neoforge" = _OanIFzdb;
-        "default" = _OanIFzdb;
+        "pkg-26.4-3.5.0_fabric" = _cbcFn6AM;
+        "pkg-26.4-3.5.0_neoforge" = _LBcTnswG;
+        "default" = _LBcTnswG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ultimate-compression";

@@ -171,6 +171,26 @@ let
             "file" = "better_cloud_shadows-fabric-1.21.1-1.4.2.jar";
             "hash" = "sha512-Oo5U3DOKK3DBM1jpAuIqC5n3X6JpyGvcG4wubQeJMWWHoPxn/PLD6AlAG4lfWuHJAQ6MouyqCSPbDcza3AL0sw==";
         };
+        _QTAp271d = {
+            "id" = "QTAp271d";
+            "file" = "better_cloud_shadows-neoforge-1.21.1-1.4.3.jar";
+            "hash" = "sha512-HwaUN3Ejk6YyJA1dB5K8P4aKXfoneTn4em7jmmPcOqk0MPS8Y7EkJXmJC7dHrtQQwfair4Zm16VqliI5cQQsvg==";
+        };
+        _NcmpdAwh = {
+            "id" = "NcmpdAwh";
+            "file" = "better_cloud_shadows-fabric-1.21.1-1.4.3.jar";
+            "hash" = "sha512-TH1zdYvgGDM9BM8JSoeVczOLN6qG/4iZ1+bVwyM3ev1Q06YtcRFrZct+1O4Vx+z3OM16pvsRQAkFTuiE0D+Gtg==";
+        };
+        _FCk6yImu = {
+            "id" = "FCk6yImu";
+            "file" = "better_cloud_shadows-neoforge-1.21.1-1.4.4.jar";
+            "hash" = "sha512-UFbVh93FvkWGqDgL7sbm+rG0wOd/+95/lqBB7P32K5CianDX12gOQEzJfAi3hC+jVzHkt7chxFO4Ir2uHjHIWA==";
+        };
+        _qcZI6EWp = {
+            "id" = "qcZI6EWp";
+            "file" = "better_cloud_shadows-fabric-1.21.1-1.4.4.jar";
+            "hash" = "sha512-GVrg521XpjXsjKsqnzexlYdVzl92QIjqQ2lL++HqiqcEtTnKqOXLd7L+GijXU1NFAOe8aL/ZRVDVm84bxoRIRA==";
+        };
     in {
         "nPQZhg25" = _nPQZhg25;
         "4c7OBUXR" = _4c7OBUXR;
@@ -206,8 +226,12 @@ let
         "1H82Hdpf" = _1H82Hdpf;
         "RxlEur5n" = _RxlEur5n;
         "RfgAOcGl" = _RfgAOcGl;
-        "neoforge-1.21.1" = _RxlEur5n;
-        "fabric-1.21.1" = _RfgAOcGl;
+        "QTAp271d" = _QTAp271d;
+        "NcmpdAwh" = _NcmpdAwh;
+        "FCk6yImu" = _FCk6yImu;
+        "qcZI6EWp" = _qcZI6EWp;
+        "neoforge-1.21.1" = _FCk6yImu;
+        "fabric-1.21.1" = _qcZI6EWp;
         "pkg-1.0.0-1.21.1-neoforge" = _nPQZhg25;
         "pkg-1.0.0-1.21.1-fabric" = _4c7OBUXR;
         "pkg-1.0.1-1.21.1-neoforge" = _gK6s9MQK;
@@ -242,7 +266,11 @@ let
         "pkg-1.4.1-1.21.1-neoforge" = _1H82Hdpf;
         "pkg-1.4.2-1.21.1-neoforge" = _RxlEur5n;
         "pkg-1.4.2-1.21.1-fabric" = _RfgAOcGl;
-        "default" = _RfgAOcGl;
+        "pkg-1.4.3-1.21.1-neoforge" = _QTAp271d;
+        "pkg-1.4.3-1.21.1-fabric" = _NcmpdAwh;
+        "pkg-1.4.4-1.21.1-neoforge" = _FCk6yImu;
+        "pkg-1.4.4-1.21.1-fabric" = _qcZI6EWp;
+        "default" = _qcZI6EWp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-cloud-shadows";

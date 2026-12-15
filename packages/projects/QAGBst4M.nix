@@ -3466,6 +3466,16 @@ let
             "file" = "puzzleslib-v26.3.19-mc26.3.x+fabric.jar";
             "hash" = "sha512-/pdNZvarA5DeXxiT4Tq8+1VmQwx9GI86OPA0uNP/yNAE6oM1tHIIWksZMTCFR099SqRx1ih3QSL+tsFUa9lA+Q==";
         };
+        _RRo3IWPU = {
+            "id" = "RRo3IWPU";
+            "file" = "puzzleslib-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-OgM4IQUKB877t9h2f7TqYFdDeC/Mih5HCiEO2GBdCu1CSHMuZ82doNl0yf55LV3IRvnXYfacVRTWREx1Jqk+/g==";
+        };
+        _EcSbrLRh = {
+            "id" = "EcSbrLRh";
+            "file" = "puzzleslib-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-z903WTnvfrh7+8ddeXnOrViklH8pjPDJrwvGOagWQrKsDFiQUhZ8zABneenUwO/ozPMAquV0427e1ftZyUzFDA==";
+        };
     in {
         "n3g4OsEQ" = _n3g4OsEQ;
         "4bHK0bos" = _4bHK0bos;
@@ -4160,6 +4170,8 @@ let
         "w6NLSsOT" = _w6NLSsOT;
         "CgGKiu2a" = _CgGKiu2a;
         "DD11hxwX" = _DD11hxwX;
+        "RRo3IWPU" = _RRo3IWPU;
+        "EcSbrLRh" = _EcSbrLRh;
         "forge-1.19" = _o5YLPKfR;
         "forge-1.19.1" = _iYV1Feh5;
         "forge-1.19.2" = _UbCrBSit;
@@ -4194,6 +4206,7 @@ let
         "fabric-26.1.2" = _cPeqCZKe;
         "fabric-26.2" = _TXPuVSH3;
         "fabric-26.3" = _DD11hxwX;
+        "fabric-26.4" = _EcSbrLRh;
         "neoforge-1.20.4" = _U81E0ABr;
         "neoforge-1.21" = _X06v0OZx;
         "neoforge-1.21.1" = _kmN5PWk9;
@@ -4211,6 +4224,7 @@ let
         "neoforge-26.1.2" = _ntQknrEC;
         "neoforge-26.2" = _XkWV0WSp;
         "neoforge-26.3" = _CgGKiu2a;
+        "neoforge-26.4" = _RRo3IWPU;
         "pkg-v4.0.2-1.19-Forge" = _n3g4OsEQ;
         "pkg-v4.0.2-1.19-Fabric" = _4bHK0bos;
         "pkg-v4.0.5-1.19-Forge" = _Z3scKqNL;
@@ -4832,7 +4846,8 @@ let
         "pkg-26.3.17" = _b1UA02v8;
         "pkg-26.3.18" = _w6NLSsOT;
         "pkg-26.3.19" = _DD11hxwX;
-        "default" = _DD11hxwX;
+        "pkg-26.4.2" = _EcSbrLRh;
+        "default" = _EcSbrLRh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "puzzles-lib";

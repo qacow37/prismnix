@@ -111,6 +111,46 @@ let
             "file" = "astemirlib_re-1.20.1-forge-1.4.06-SNAPSHOT.jar";
             "hash" = "sha512-41xxkNMMeqP4oLapdMedRqNyOJOa61IpOo5d4mIN4OGogWl0UcDd+tYffDttyiF81At6pZ8HjtNPzGSfXEZn7w==";
         };
+        _7IuH40OY = {
+            "id" = "7IuH40OY";
+            "file" = "astemirlib_re-1.21.1-forge-1.5.1-SNAPSHOT.jar";
+            "hash" = "sha512-H1sBe3PJsuN2NXsEIiNroulck9MYvGchF9yzKME3i0ROBRj+CEtnK6gBZNH7cFIhkKqjW91wxiGrbRkpXZFe5g==";
+        };
+        _NZUwM8a3 = {
+            "id" = "NZUwM8a3";
+            "file" = "astemirlib_re-1.21.1-fabric-1.5.1-SNAPSHOT.jar";
+            "hash" = "sha512-ZMgMVun2RAeFAIrSv1pYDIiF+wFzxhtDTIha9UtU6SvoMvFAVCoI4pu9iTlQ2ZTR9brIKW7/rU08I5j5P0QyfQ==";
+        };
+        _yAPF8D8w = {
+            "id" = "yAPF8D8w";
+            "file" = "astemirlib_re-1.20.1-fabric-1.5.1-SNAPSHOT.jar";
+            "hash" = "sha512-ARX/ATXGXWM2+y2VRqd+aWS3dSHGzyhpEMi0guLbb3iDJ8oKxAGDs7tKOB00EtS7hAPxcFMuDzuejgYgxLkwWQ==";
+        };
+        _JeJkGFLs = {
+            "id" = "JeJkGFLs";
+            "file" = "astemirlib_re-1.20.1-forge-1.5.1-SNAPSHOT.jar";
+            "hash" = "sha512-2bn8Atr7ybMAZOJzRgsdJffZYghCwm3B5bbB75aczQ7OHsJICAR+a8M1r4pdahnvi9Vk2VhPFNrxvpeS2GOHsw==";
+        };
+        _wQkCWcQf = {
+            "id" = "wQkCWcQf";
+            "file" = "astemirlib_re-1.21.1-forge-1.5.3-SNAPSHOT.jar";
+            "hash" = "sha512-iMY8FRyQcD7eXUjXMxEF/nhDpuXh10St3DgeLofrkBD8ZFEzD2p4Ahdv/3wobrBPLEsg7oSIpXn62qo62z2Agg==";
+        };
+        _LIHwMtzu = {
+            "id" = "LIHwMtzu";
+            "file" = "astemirlib_re-1.21.1-fabric-1.5.3-SNAPSHOT.jar";
+            "hash" = "sha512-a+EVU/xp5dL6Uy+dQIfZ/m1MmaTxpF0zCfWc2amuvJDtHAvM0IcWVs22HMDwhyrqM42aDUxWuD23Ns0Rpq1Syw==";
+        };
+        _8vUW7tIu = {
+            "id" = "8vUW7tIu";
+            "file" = "astemirlib_re-1.20.1-forge-1.5.3-SNAPSHOT.jar";
+            "hash" = "sha512-lb+qxdmChgAOaO70MKO4TQ0h9ZLyE2I0b8HCHvU6jVdrehyRAt757KyQNHwdpks5ckXdXb6BcX3kG/kvBAXqTA==";
+        };
+        _ruwSp0l6 = {
+            "id" = "ruwSp0l6";
+            "file" = "astemirlib_re-1.20.1-fabric-1.5.3-SNAPSHOT.jar";
+            "hash" = "sha512-ltrZCGwbkByn2bUG4FdnvbaqCR8B13rOxy+Q97EM/AP/xvE9J8wMgx7sxgpHUAgTiTJGx9xWxIC0DZgSZjpmrg==";
+        };
     in {
         "1af4tpbA" = _1af4tpbA;
         "2hh34jSZ" = _2hh34jSZ;
@@ -134,10 +174,18 @@ let
         "nmgnDJX6" = _nmgnDJX6;
         "jQbFCvyw" = _jQbFCvyw;
         "iWoXoZLU" = _iWoXoZLU;
-        "fabric-1.20.1" = _jQbFCvyw;
-        "fabric-1.21.1" = _nmgnDJX6;
-        "forge-1.20.1" = _iWoXoZLU;
-        "neoforge-1.21.1" = _2G2qkQA2;
+        "7IuH40OY" = _7IuH40OY;
+        "NZUwM8a3" = _NZUwM8a3;
+        "yAPF8D8w" = _yAPF8D8w;
+        "JeJkGFLs" = _JeJkGFLs;
+        "wQkCWcQf" = _wQkCWcQf;
+        "LIHwMtzu" = _LIHwMtzu;
+        "8vUW7tIu" = _8vUW7tIu;
+        "ruwSp0l6" = _ruwSp0l6;
+        "fabric-1.20.1" = _ruwSp0l6;
+        "fabric-1.21.1" = _LIHwMtzu;
+        "forge-1.20.1" = _8vUW7tIu;
+        "neoforge-1.21.1" = _wQkCWcQf;
         "pkg-Fabric-1.20.1-1.2.984-SNAPSHOT" = _1af4tpbA;
         "pkg-Forge-1.20.1-1.2.984-SNAPSHOT" = _2hh34jSZ;
         "pkg-Fabric-1.21.1-1.2.984-SNAPSHOT" = _C5NRzrtB;
@@ -158,7 +206,15 @@ let
         "pkg-Fabric-1.21.1-1.4.06-SNAPSHOT" = _nmgnDJX6;
         "pkg-Fabric-1.20.1-1.4.06-SNAPSHOT" = _jQbFCvyw;
         "pkg-Forge-1.20.1-1.4.06-SNAPSHOT" = _iWoXoZLU;
-        "default" = _iWoXoZLU;
+        "pkg-NeoForge-1.21.1-1.5.1-SNAPSHOT" = _7IuH40OY;
+        "pkg-Fabric-1.21.1-1.5.1-SNAPSHOT" = _NZUwM8a3;
+        "pkg-Fabric-1.20.1-1.5.1-SNAPSHOT" = _yAPF8D8w;
+        "pkg-Forge-1.20.1-1.5.1-SNAPSHOT" = _JeJkGFLs;
+        "pkg-NeoForge-1.21.1-1.5.3-SNAPSHOT" = _wQkCWcQf;
+        "pkg-Fabric-1.21.1-1.5.3-SNAPSHOT" = _LIHwMtzu;
+        "pkg-Forge-1.20.1-1.5.3-SNAPSHOT" = _8vUW7tIu;
+        "pkg-Fabric-1.20.1-1.5.3-SNAPSHOT" = _ruwSp0l6;
+        "default" = _ruwSp0l6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "astemir-re-lib";

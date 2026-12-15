@@ -116,6 +116,16 @@ let
             "file" = "The_Undergarden-26.1.2-0.9.8.jar";
             "hash" = "sha512-rQ5fyU1f2lR7oO2Zq8k2etnj2RDU3WCkCylFy7dTcQ4yqMO1puX3iJfOfRKbyVz7aLnz5XtqJ/NGrRZfGVHiHA==";
         };
+        _wPZj0xpR = {
+            "id" = "wPZj0xpR";
+            "file" = "The_Undergarden-26.1.2-0.9.9.jar";
+            "hash" = "sha512-CRVa4H80umug7iX832ZIFRMGd2DUCO97F2QdDOoSQAaKNMgkVwJ2XPIeFx2Cq/iEXonnti8qmNI1F0YGeAwBdA==";
+        };
+        _kMASQao1 = {
+            "id" = "kMASQao1";
+            "file" = "The_Undergarden-1.21.1-0.9.7.jar";
+            "hash" = "sha512-reAM7N839q+TCIK/O9W+XBLi2PnJkcnk7xr68EcwbmilpmyjPHU1zO6fcZv+yzO5oBnPe/S5o8o1KTS1uosjZg==";
+        };
     in {
         "RSuuRKnp" = _RSuuRKnp;
         "PP5haHhk" = _PP5haHhk;
@@ -140,13 +150,25 @@ let
         "sY4KZ9q3" = _sY4KZ9q3;
         "eSzOSZeP" = _eSzOSZeP;
         "e8zLw9Sq" = _e8zLw9Sq;
+        "wPZj0xpR" = _wPZj0xpR;
+        "kMASQao1" = _kMASQao1;
         "forge-1.20.1" = _pXfmvzA9;
         "neoforge-1.20.1" = _pXfmvzA9;
         "neoforge-1.20.4" = _HnPBD6tW;
         "neoforge-1.20.6" = _zvw9BAwI;
-        "neoforge-1.21" = _Jx33ll0l;
-        "neoforge-1.21.1" = _sY4KZ9q3;
-        "neoforge-26.1.2" = _e8zLw9Sq;
+        "neoforge-1.21" = _kMASQao1;
+        "neoforge-1.21.1" = _kMASQao1;
+        "neoforge-26.1.2" = _wPZj0xpR;
+        "neoforge-1.21.11" = _kMASQao1;
+        "neoforge-1.21.10" = _kMASQao1;
+        "neoforge-1.21.9" = _kMASQao1;
+        "neoforge-1.21.8" = _kMASQao1;
+        "neoforge-1.21.7" = _kMASQao1;
+        "neoforge-1.21.6" = _kMASQao1;
+        "neoforge-1.21.5" = _kMASQao1;
+        "neoforge-1.21.4" = _kMASQao1;
+        "neoforge-1.21.3" = _kMASQao1;
+        "neoforge-1.21.2" = _kMASQao1;
         "pkg-0.8.9" = _RSuuRKnp;
         "pkg-0.8.10" = _PP5haHhk;
         "pkg-0.8.11" = _8eXhf6u2;
@@ -168,9 +190,10 @@ let
         "pkg-0.9.4" = _KkPoa6cT;
         "pkg-0.9.5" = _jZ3Vcz7R;
         "pkg-0.9.6" = _sY4KZ9q3;
-        "pkg-0.9.7" = _eSzOSZeP;
+        "pkg-0.9.7" = _kMASQao1;
         "pkg-0.9.8" = _e8zLw9Sq;
-        "default" = _e8zLw9Sq;
+        "pkg-0.9.9" = _wPZj0xpR;
+        "default" = _kMASQao1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-undergarden";

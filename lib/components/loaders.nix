@@ -1,5 +1,21 @@
 [
     {
+        "minecraft" = "26.4.1-rc-3";
+        "fabric" = "0.20.1";
+        "quilt" = "0.31.0-beta.6";
+        "forge" = null;
+        "neoforge" = null;
+        "liteloader" = null;
+    }
+    {
+        "minecraft" = "26.4.1-rc-2";
+        "fabric" = "0.20.1";
+        "quilt" = "0.31.0-beta.6";
+        "forge" = null;
+        "neoforge" = null;
+        "liteloader" = null;
+    }
+    {
         "minecraft" = "26.4.1-rc-1";
         "fabric" = "0.20.1";
         "quilt" = "0.31.0-beta.6";
@@ -11,8 +27,8 @@
         "minecraft" = "26.4";
         "fabric" = "0.20.1";
         "quilt" = "0.31.0-beta.6";
-        "forge" = "67.0.4";
-        "neoforge" = "26.4.0.25-beta";
+        "forge" = "67.0.5";
+        "neoforge" = "26.4.0.34-beta";
         "liteloader" = null;
     }
     {
@@ -139,7 +155,7 @@
         "minecraft" = "26.3";
         "fabric" = "0.20.1";
         "quilt" = "0.31.0-beta.6";
-        "forge" = "66.1.11";
+        "forge" = "66.1.12";
         "neoforge" = "26.3.0.119";
         "liteloader" = null;
     }
@@ -275,7 +291,7 @@
         "minecraft" = "26.2";
         "fabric" = "0.20.1";
         "quilt" = "0.31.0-beta.6";
-        "forge" = "65.1.8";
+        "forge" = "65.1.9";
         "neoforge" = "26.2.0.95";
         "liteloader" = null;
     }
@@ -403,7 +419,7 @@
         "minecraft" = "26.1.2";
         "fabric" = "0.20.1";
         "quilt" = "0.31.0-beta.6";
-        "forge" = "64.1.6";
+        "forge" = "64.1.7";
         "neoforge" = "26.1.2.130";
         "liteloader" = null;
     }

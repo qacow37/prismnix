@@ -1766,6 +1766,21 @@ let
             "file" = "Saros-Money-Mod-Forge-1.16.5-3.9.3.jar";
             "hash" = "sha512-PKRyO9JrhXh8vFF9bg6IK3fnziZUfEkDk0cKVDt6/S+aPtAd3kBQjGp0HhtvJY81htf/xD/wn8EWy4VOyH2gUw==";
         };
+        _OOFSqUKc = {
+            "id" = "OOFSqUKc";
+            "file" = "Saros-Money-Mod-Fabric-26.4-4.4.9.jar";
+            "hash" = "sha512-jGjADXun4yzuhf/6Wi+kGFGR8N16G+cfVSJs7PYrquBpmUzFlbmuUAnBkXVNyo889l8FhcDuhTx6kp54GmGDvg==";
+        };
+        _hXwUiXs6 = {
+            "id" = "hXwUiXs6";
+            "file" = "Saros-Money-Mod-Forge-26.4-4.4.11.jar";
+            "hash" = "sha512-8sUIDe/xlsHvpEydUOJt+s/z6VpcjyKzlFxL0dMceMJP5KQPdYxeRHAZQctlyGdxVUby22AaRHjDw5n/E5XXJA==";
+        };
+        _IVNXaZPC = {
+            "id" = "IVNXaZPC";
+            "file" = "Saros-Money-Mod-NeoForge-26.4-4.4.11.jar";
+            "hash" = "sha512-nvLC4unRtGWZHsusajdNmBEQ3PMfOFv5WC6vVuqlJhMx/2BrUmog3KgWM5Xr69tyGonKNdpRFkI1tErsSageNA==";
+        };
     in {
         "NyoxzR7E" = _NyoxzR7E;
         "7XWyr56E" = _7XWyr56E;
@@ -2120,6 +2135,9 @@ let
         "xcO7Nicq" = _xcO7Nicq;
         "vHUJyD65" = _vHUJyD65;
         "UVqBvE4L" = _UVqBvE4L;
+        "OOFSqUKc" = _OOFSqUKc;
+        "hXwUiXs6" = _hXwUiXs6;
+        "IVNXaZPC" = _IVNXaZPC;
         "forge-1.12.2" = _6bjSCCl8;
         "forge-1.16.5" = _UVqBvE4L;
         "forge-1.18.2" = _d6t8omOg;
@@ -2143,6 +2161,7 @@ let
         "forge-26.1.2" = _HFFbF8Gi;
         "forge-26.2" = _dqKdkx0A;
         "forge-26.3" = _UPDYe1d1;
+        "forge-26.4" = _hXwUiXs6;
         "fabric-1.19.2" = _DajLf8uq;
         "fabric-1.20.1" = _ky8qUByi;
         "fabric-1.21" = _zLpr4p58;
@@ -2155,6 +2174,7 @@ let
         "fabric-26.2" = _vHUJyD65;
         "fabric-1.20.4" = _PRfqNPXs;
         "fabric-26.3" = _gEbr8WQA;
+        "fabric-26.4" = _OOFSqUKc;
         "quilt-1.19.2" = _DajLf8uq;
         "quilt-1.20.1" = _Fwq51PWg;
         "neoforge-1.20.1" = _Eme8hxKv;
@@ -2165,6 +2185,7 @@ let
         "neoforge-26.1.2" = _P2mVOEUe;
         "neoforge-26.2" = _brJ2eLAK;
         "neoforge-26.3" = _xcO7Nicq;
+        "neoforge-26.4" = _IVNXaZPC;
         "pkg-1.0" = _CYoUICNH;
         "pkg-2.1" = _Q0KBJR6I;
         "pkg-2.4" = _aJidpBPl;
@@ -2268,7 +2289,7 @@ let
         "pkg-4.4.10" = _ZnVaN2Ll;
         "pkg-3.6.6" = _HdC2nGd6;
         "pkg-3.8.7" = _I6WhoI8h;
-        "pkg-4.4.9" = _mnWjWOXv;
+        "pkg-4.4.9" = _OOFSqUKc;
         "pkg-4.1.6" = _1zxPzKCb;
         "pkg-3.12.10" = _8kYr8wna;
         "pkg-4.7.1" = _SuCQQPqD;
@@ -2282,11 +2303,11 @@ let
         "pkg-3.9.2" = _mGi7B4Dp;
         "pkg-3.10.2" = _LwvkAP4u;
         "pkg-3.5.12" = _dqKdkx0A;
-        "pkg-4.4.11" = _xcO7Nicq;
+        "pkg-4.4.11" = _IVNXaZPC;
         "pkg-3.6.7" = _P2mVOEUe;
         "pkg-3.8.8" = _brJ2eLAK;
         "pkg-3.9.3" = _UVqBvE4L;
-        "default" = _UVqBvE4L;
+        "default" = _IVNXaZPC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-money";

@@ -61,6 +61,26 @@ let
             "file" = "anemoia-forge-1.0.6-a+1.20.1.jar";
             "hash" = "sha512-kYUXwzw+WIMGStZ3eCJe7UBNJZviSGuQp3yyeazMPJ0wH13JHatY7HSBB2lU8PexxdQUk75Q5gQ/z+fVVHI1PQ==";
         };
+        _S6jKzeI7 = {
+            "id" = "S6jKzeI7";
+            "file" = "anemoia-fabric-1.0.7-a+1.21.1.jar";
+            "hash" = "sha512-I40uOj2Evn8c2zTaoAoYrETG9d6tcpvkdNUoo1HBQ8oXzfC5REIPsi+XoxEyV3vAL9DOwPHE0LXxhdgBgzyCLw==";
+        };
+        _uWXH4TAC = {
+            "id" = "uWXH4TAC";
+            "file" = "anemoia-neoforge-1.0.7-a+1.21.1.jar";
+            "hash" = "sha512-MNhQOdVojd9zZ3vYeEK4yijanT6VvcHHhQyvZTuFyC5LM3MJqMgRwezKllH2GPWv4YS+P0Wkse13VSvjzOnBOw==";
+        };
+        _vOzkpQzA = {
+            "id" = "vOzkpQzA";
+            "file" = "anemoia-fabric-1.0.7-a+1.20.1.jar";
+            "hash" = "sha512-XpLYuGgb9l+MkU4h0jUbAD3gNg5fniXg+r+qqehAAKtU0kTxDlBL1qfyR1CU1U7Nt0HJh6JQRCXxnuN+paRxtg==";
+        };
+        _hm2ksnCA = {
+            "id" = "hm2ksnCA";
+            "file" = "anemoia-forge-1.0.7-a+1.20.1.jar";
+            "hash" = "sha512-FATN4aChbh0b2yOyt4JpSL2SlFS9jyLxK1K1EMnlIqeGgtApy5BLpF+gQbRrf+1oqd2ZcDzxj9VNVDNgPxnM/Q==";
+        };
     in {
         "8HRUjdBE" = _8HRUjdBE;
         "3Uo3CSAd" = _3Uo3CSAd;
@@ -74,10 +94,14 @@ let
         "6vnNr99D" = _6vnNr99D;
         "6VsKqQvw" = _6VsKqQvw;
         "jVWUT1Z7" = _jVWUT1Z7;
-        "neoforge-1.21.1" = _6vnNr99D;
-        "fabric-1.21.1" = _gVuxemdj;
-        "fabric-1.20.1" = _6VsKqQvw;
-        "forge-1.20.1" = _jVWUT1Z7;
+        "S6jKzeI7" = _S6jKzeI7;
+        "uWXH4TAC" = _uWXH4TAC;
+        "vOzkpQzA" = _vOzkpQzA;
+        "hm2ksnCA" = _hm2ksnCA;
+        "neoforge-1.21.1" = _uWXH4TAC;
+        "fabric-1.21.1" = _S6jKzeI7;
+        "fabric-1.20.1" = _vOzkpQzA;
+        "forge-1.20.1" = _hm2ksnCA;
         "pkg-0.0.1-alpha.1" = _8HRUjdBE;
         "pkg-0.0.1-alpha.2" = _3Uo3CSAd;
         "pkg-0.0.1-alpha.3-fabric" = _vHRpFecP;
@@ -90,7 +114,11 @@ let
         "pkg-1.0.6-a+1.21.1nf" = _6vnNr99D;
         "pkg-1.0.6-a+1.20.1fa" = _6VsKqQvw;
         "pkg-1.0.6-a+1.20.1fo" = _jVWUT1Z7;
-        "default" = _jVWUT1Z7;
+        "pkg-1.0.7-a+1.21.1f" = _S6jKzeI7;
+        "pkg-1.0.7-a+1.21.1nf" = _uWXH4TAC;
+        "pkg-1.0.7-a+1.20.1fa" = _vOzkpQzA;
+        "pkg-1.0.7-a+1.20.1fo" = _hm2ksnCA;
+        "default" = _hm2ksnCA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anemoia";

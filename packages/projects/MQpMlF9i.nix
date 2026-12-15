@@ -21,11 +21,17 @@ let
             "file" = "hidehotbar-1.0-26.3.jar";
             "hash" = "sha512-3wlbdFdLpd124zwx8yAf54tuRJ94JwGBBTbqbx3REbbGEA9bbo9DSTicg8pWrWetufLpKatg+jhlUQgRcZQWrw==";
         };
+        _ZeuiD84F = {
+            "id" = "ZeuiD84F";
+            "file" = "hideui-1.0-26.4.jar";
+            "hash" = "sha512-phDbMap8dDq7hqIrDwlZ1+WgLjxL6opOIjbK/5Wml/zB/cRJh+zDoMNIjlgKs0mg/oEV6ICxMc+5zZGS/ia86w==";
+        };
     in {
         "tIf8wTc8" = _tIf8wTc8;
         "k1RSJJ3P" = _k1RSJJ3P;
         "rH0aMM5c" = _rH0aMM5c;
         "aSrLqn1Q" = _aSrLqn1Q;
+        "ZeuiD84F" = _ZeuiD84F;
         "fabric-1.21" = _tIf8wTc8;
         "fabric-1.21.1" = _tIf8wTc8;
         "fabric-1.21.2" = _tIf8wTc8;
@@ -43,11 +49,13 @@ let
         "fabric-26.1.2" = _k1RSJJ3P;
         "fabric-26.2" = _rH0aMM5c;
         "fabric-26.3" = _aSrLqn1Q;
+        "fabric-26.4" = _ZeuiD84F;
         "pkg-1.0-1.21" = _tIf8wTc8;
         "pkg-1.0-26.1" = _k1RSJJ3P;
         "pkg-1.0-26.2" = _rH0aMM5c;
         "pkg-1.0-26.3" = _aSrLqn1Q;
-        "default" = _aSrLqn1Q;
+        "pkg-1.0-26.4" = _ZeuiD84F;
+        "default" = _ZeuiD84F;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hidehotbar";

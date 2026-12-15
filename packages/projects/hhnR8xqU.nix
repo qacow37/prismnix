@@ -61,6 +61,46 @@ let
             "file" = "redirected-2.0.0+1.21.1-fabric.jar";
             "hash" = "sha512-vXXw3d48gLHKYRyfLBCNWnxMzmESzNcpXLio1uSoR7mC1rDu4bBIEZgp2r+l3vWtBj+qhUaVM152cjSTU7A3QQ==";
         };
+        _HqKkoSdA = {
+            "id" = "HqKkoSdA";
+            "file" = "redirected-2.0.1+1.20.1-fabric.jar";
+            "hash" = "sha512-SgUgych/9O0TI8HS0e1hOO2wa1XrbFLUdt5eVho10yObi+7ggh/4tANNpx0+3BvDf0VqLvtdTxurUU2iJbEgmg==";
+        };
+        _xGzpuUUm = {
+            "id" = "xGzpuUUm";
+            "file" = "redirected-2.0.1+1.20.1-forge.jar";
+            "hash" = "sha512-DwG/0gFQjBuD/9KEL42+LYIGRZiH/T82uRcbIllLuug53wPHXJA3409EybdFftb7Lky/2PncyzhVMLt62/5qQg==";
+        };
+        _pXGlNbru = {
+            "id" = "pXGlNbru";
+            "file" = "redirected-2.0.1+1.21.1-neoforge.jar";
+            "hash" = "sha512-FSLZvYrHrQzshcCtqoVpnYSXUVs2ss0fRJFmUo7LuAdXMGOYPvmU5FkhauqOvnHhjnWKAmQboBggAdMi0LJ9ZQ==";
+        };
+        _IlfhTGbu = {
+            "id" = "IlfhTGbu";
+            "file" = "redirected-2.0.1+1.21.1-fabric.jar";
+            "hash" = "sha512-sjipZZEKDhv/6nvfSgZyVmJgpbzsbwA18hUFJaS2evHuhlchjUTw7SmU3D8vIqUaMkk6T+c5NVNLEWMqK5H8ag==";
+        };
+        _VRaZLEoW = {
+            "id" = "VRaZLEoW";
+            "file" = "redirected-2.0.1+26.4-fabric.jar";
+            "hash" = "sha512-f+nOIRtp1PGTtyCs6rQXYpXaS+XIv5Q5WAt0e/PJ/w5s6oVI7dPADQKH/PyjweRRbVPSrHPkAM7GRQeGLqmVjQ==";
+        };
+        _7xPBeMfj = {
+            "id" = "7xPBeMfj";
+            "file" = "redirected-2.0.1+26.4-neoforge.jar";
+            "hash" = "sha512-MyTEW2br3Te4lKO/1gxg7uTNZZs0+CqMCjqIIyeYy6PBCOgMPvzd3Q+xsztJU/xQJmeJMS/eT3UC48TTNCb8aQ==";
+        };
+        _xNOeFaLu = {
+            "id" = "xNOeFaLu";
+            "file" = "redirected-2.0.1+26.1.2-fabric.jar";
+            "hash" = "sha512-zFAxr+bEbDjlKLHHPdnp/N3VeL0p4dwXHFw2Xxl7y4zx7u8DTbtVinzK8NvffHE2iiAXIAbUWYe2fstA08UeGA==";
+        };
+        _1dYLieUv = {
+            "id" = "1dYLieUv";
+            "file" = "redirected-2.0.1+26.1.2-neoforge.jar";
+            "hash" = "sha512-LM18HdrFO/eMvGeqqo4HlQT6+36QNYuXVki8vHuXYepc9kQWc6zZcB4F5c0qRLsxW422n8WtECVnS1KL3053Ig==";
+        };
     in {
         "cJBVuClJ" = _cJBVuClJ;
         "B9DLRbbX" = _B9DLRbbX;
@@ -74,16 +114,24 @@ let
         "JPYe8sls" = _JPYe8sls;
         "UuYgROBm" = _UuYgROBm;
         "JCt4dMR5" = _JCt4dMR5;
+        "HqKkoSdA" = _HqKkoSdA;
+        "xGzpuUUm" = _xGzpuUUm;
+        "pXGlNbru" = _pXGlNbru;
+        "IlfhTGbu" = _IlfhTGbu;
+        "VRaZLEoW" = _VRaZLEoW;
+        "7xPBeMfj" = _7xPBeMfj;
+        "xNOeFaLu" = _xNOeFaLu;
+        "1dYLieUv" = _1dYLieUv;
         "forge-1.20" = _cJBVuClJ;
-        "forge-1.20.1" = _qsXwQVoP;
-        "neoforge-1.21.1" = _KIbZmC3Q;
-        "neoforge-26.4" = _JPYe8sls;
-        "neoforge-26.1.2" = _UuYgROBm;
+        "forge-1.20.1" = _xGzpuUUm;
+        "neoforge-1.21.1" = _pXGlNbru;
+        "neoforge-26.4" = _7xPBeMfj;
+        "neoforge-26.1.2" = _1dYLieUv;
         "fabric-1.20" = _QkgWbSnA;
-        "fabric-1.20.1" = _c0pbuBO1;
-        "fabric-1.21.1" = _JCt4dMR5;
-        "fabric-26.4" = _Vcg89t8G;
-        "fabric-26.1.2" = _ppFmBA1N;
+        "fabric-1.20.1" = _HqKkoSdA;
+        "fabric-1.21.1" = _IlfhTGbu;
+        "fabric-26.4" = _VRaZLEoW;
+        "fabric-26.1.2" = _xNOeFaLu;
         "pkg-forge-1.20.1-1.0.0" = _cJBVuClJ;
         "pkg-neoforge-1.21.1-1.0.0" = _B9DLRbbX;
         "pkg-fabric-1.20.1-1.0.0" = _QkgWbSnA;
@@ -96,7 +144,15 @@ let
         "pkg-2.0.0+26.4-neoforge" = _JPYe8sls;
         "pkg-2.0.0+26.1.2-neoforge" = _UuYgROBm;
         "pkg-2.0.0+1.21.1-fabric" = _JCt4dMR5;
-        "default" = _JCt4dMR5;
+        "pkg-2.0.1+1.20.1-fabric" = _HqKkoSdA;
+        "pkg-2.0.1+1.20.1-forge" = _xGzpuUUm;
+        "pkg-2.0.1+1.21.1-neoforge" = _pXGlNbru;
+        "pkg-2.0.1+1.21.1-fabric" = _IlfhTGbu;
+        "pkg-2.0.1+26.4-fabric" = _VRaZLEoW;
+        "pkg-2.0.1+26.4-neoforge" = _7xPBeMfj;
+        "pkg-2.0.1+26.1.2-fabric" = _xNOeFaLu;
+        "pkg-2.0.1+26.1.2-neoforge" = _1dYLieUv;
+        "default" = _1dYLieUv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "redirected";

@@ -91,6 +91,11 @@ let
             "file" = "PvP For Cuties v1.6.3.zip";
             "hash" = "sha512-jW5eQfEEykkvEM2eqHeYhwd8b3WMnfxOZXloFOP1LeStbnBkaeS4XvQrrZ0bicP6dHi5OGLXpiBk99lV+GZBjQ==";
         };
+        _N8b9DI4V = {
+            "id" = "N8b9DI4V";
+            "file" = "PvP For Cuties v1.6.4.zip";
+            "hash" = "sha512-ezflED4867l0Eaz16iX0r9hGA4s1hmZh/IKg9lgxLJqjFsAVhLPpP5LPb3zz79lIZGBANH0EHMFEcSFdNlMHVQ==";
+        };
     in {
         "NKMe2Wsi" = _NKMe2Wsi;
         "ZGwIkSFp" = _ZGwIkSFp;
@@ -110,8 +115,9 @@ let
         "YGmYGnF6" = _YGmYGnF6;
         "GQZReeEU" = _GQZReeEU;
         "rI0cstIK" = _rI0cstIK;
-        "minecraft-1.21.4" = _rI0cstIK;
-        "minecraft-1.21.5" = _rI0cstIK;
+        "N8b9DI4V" = _N8b9DI4V;
+        "minecraft-1.21.4" = _N8b9DI4V;
+        "minecraft-1.21.5" = _N8b9DI4V;
         "minecraft-1.6.1" = _7XdiS38s;
         "minecraft-1.6.2" = _7XdiS38s;
         "minecraft-1.6.4" = _7XdiS38s;
@@ -134,21 +140,21 @@ let
         "minecraft-1.8.7" = _7XdiS38s;
         "minecraft-1.8.8" = _7XdiS38s;
         "minecraft-1.8.9" = _7XdiS38s;
-        "minecraft-1.21.6" = _rI0cstIK;
-        "minecraft-1.21.7" = _rI0cstIK;
-        "minecraft-1.21.8" = _rI0cstIK;
-        "minecraft-1.21" = _rI0cstIK;
-        "minecraft-1.21.1" = _rI0cstIK;
-        "minecraft-1.21.2" = _rI0cstIK;
-        "minecraft-1.21.3" = _rI0cstIK;
+        "minecraft-1.21.6" = _N8b9DI4V;
+        "minecraft-1.21.7" = _N8b9DI4V;
+        "minecraft-1.21.8" = _N8b9DI4V;
+        "minecraft-1.21" = _N8b9DI4V;
+        "minecraft-1.21.1" = _N8b9DI4V;
+        "minecraft-1.21.2" = _N8b9DI4V;
+        "minecraft-1.21.3" = _N8b9DI4V;
         "minecraft-25w31a" = _UngoLB2z;
-        "minecraft-1.21.9" = _rI0cstIK;
-        "minecraft-1.21.10" = _rI0cstIK;
-        "minecraft-1.21.11" = _rI0cstIK;
-        "minecraft-26.1" = _rI0cstIK;
-        "minecraft-26.1.1" = _rI0cstIK;
-        "minecraft-26.1.2" = _rI0cstIK;
-        "minecraft-26.2" = _rI0cstIK;
+        "minecraft-1.21.9" = _N8b9DI4V;
+        "minecraft-1.21.10" = _N8b9DI4V;
+        "minecraft-1.21.11" = _N8b9DI4V;
+        "minecraft-26.1" = _N8b9DI4V;
+        "minecraft-26.1.1" = _N8b9DI4V;
+        "minecraft-26.1.2" = _N8b9DI4V;
+        "minecraft-26.2" = _N8b9DI4V;
         "minecraft-26.3" = _rI0cstIK;
         "pkg-1.1.0" = _NKMe2Wsi;
         "pkg-1.1.1" = _ZGwIkSFp;
@@ -168,7 +174,8 @@ let
         "pkg-v1.6.1" = _YGmYGnF6;
         "pkg-v1.6.2" = _GQZReeEU;
         "pkg-v1.6.3" = _rI0cstIK;
-        "default" = _rI0cstIK;
+        "pkg-v1.6.4" = _N8b9DI4V;
+        "default" = _N8b9DI4V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pvp-for-cuties";

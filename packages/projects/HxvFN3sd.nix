@@ -76,6 +76,16 @@ let
             "file" = "craftable-smithing-templates-fabric-1.3+1.21.1.jar";
             "hash" = "sha512-4qxV5bdMHsauWdgJoI4YPdh5ikdrTwa3e5e91/ljQxx52Ass32KFoOpSxQTrn+sV2Wo/Vver0zWtC0giyrYmcw==";
         };
+        _8nzG8m84 = {
+            "id" = "8nzG8m84";
+            "file" = "craftable-smithing-templates-fabric-1.4+26.4.jar";
+            "hash" = "sha512-Be8L/XE1fWx44v/R5HaxanckwgVcjmy0zVkDI+q7uv0UAPyMljXGRqKwMIJje18acX3gujQ1zLz1IeIztPWg1w==";
+        };
+        _FEuRGy70 = {
+            "id" = "FEuRGy70";
+            "file" = "craftable-smithing-templates-neoforge-1.4+26.4.jar";
+            "hash" = "sha512-j07SkDaLLlFF8h1n/pQCscamvoayStlGHd/DYJKa0j/qcztrDW58bqjGQJ+QpdF92JzLvZzA50vGwFlmFcycXQ==";
+        };
     in {
         "wxSJuRaD" = _wxSJuRaD;
         "BXoEyWXU" = _BXoEyWXU;
@@ -92,6 +102,8 @@ let
         "AgBgBUfP" = _AgBgBUfP;
         "cBBNQqNE" = _cBBNQqNE;
         "pB4DrcA0" = _pB4DrcA0;
+        "8nzG8m84" = _8nzG8m84;
+        "FEuRGy70" = _FEuRGy70;
         "fabric-1.20" = _CG6AQkgt;
         "fabric-1.20.1" = _JPVXElO0;
         "fabric-1.20.2" = _CG6AQkgt;
@@ -109,11 +121,12 @@ let
         "fabric-1.21.9" = _QQqNPpuG;
         "fabric-1.21.10" = _QQqNPpuG;
         "fabric-1.21.11" = _QQqNPpuG;
-        "fabric-26.1" = _AgBgBUfP;
-        "fabric-26.1.1" = _AgBgBUfP;
-        "fabric-26.1.2" = _AgBgBUfP;
-        "fabric-26.2" = _AgBgBUfP;
-        "fabric-26.3" = _AgBgBUfP;
+        "fabric-26.1" = _8nzG8m84;
+        "fabric-26.1.1" = _8nzG8m84;
+        "fabric-26.1.2" = _8nzG8m84;
+        "fabric-26.2" = _8nzG8m84;
+        "fabric-26.3" = _8nzG8m84;
+        "fabric-26.4" = _8nzG8m84;
         "quilt-1.20" = _CG6AQkgt;
         "quilt-1.20.1" = _CG6AQkgt;
         "quilt-1.20.2" = _CG6AQkgt;
@@ -137,11 +150,12 @@ let
         "neoforge-1.21.9" = _AS6agDfk;
         "neoforge-1.21.10" = _AS6agDfk;
         "neoforge-1.21.11" = _AS6agDfk;
-        "neoforge-26.1" = _cBBNQqNE;
-        "neoforge-26.1.1" = _cBBNQqNE;
-        "neoforge-26.1.2" = _cBBNQqNE;
-        "neoforge-26.2" = _cBBNQqNE;
-        "neoforge-26.3" = _cBBNQqNE;
+        "neoforge-26.1" = _FEuRGy70;
+        "neoforge-26.1.1" = _FEuRGy70;
+        "neoforge-26.1.2" = _FEuRGy70;
+        "neoforge-26.2" = _FEuRGy70;
+        "neoforge-26.3" = _FEuRGy70;
+        "neoforge-26.4" = _FEuRGy70;
         "datapack-1.20.5" = _vTrHAlxW;
         "datapack-1.20.6" = _vTrHAlxW;
         "datapack-1.21" = _vTrHAlxW;
@@ -166,7 +180,9 @@ let
         "pkg-1.3+26.3-fabric" = _AgBgBUfP;
         "pkg-1.3+26.3-neoforge" = _cBBNQqNE;
         "pkg-1.3+1.21.1-fabric" = _pB4DrcA0;
-        "default" = _pB4DrcA0;
+        "pkg-1.4+26.4-fabric" = _8nzG8m84;
+        "pkg-1.4+26.4-neoforge" = _FEuRGy70;
+        "default" = _FEuRGy70;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftable-smithing-templates";

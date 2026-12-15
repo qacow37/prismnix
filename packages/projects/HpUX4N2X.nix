@@ -86,6 +86,11 @@ let
             "file" = "totemdeathmessages-26.3.jar";
             "hash" = "sha512-jAtshEcP6QiZZ57pmxL35OoP0tj3zLTKfRCgd9qxuf7yU4QeGTk63ys1JR/F6dUpxyiHaezTO0a8s0Ggp4kpkw==";
         };
+        _YX9rYV5z = {
+            "id" = "YX9rYV5z";
+            "file" = "totemdeathmessages-26.3.jar";
+            "hash" = "sha512-wq4jgp4Qhl/IFfvxQ5vif/wCPZCQVhNnOwCP/fFuPcSD0kBo9lfS6MyAFqwkkNxMtvI2/5VnV2EHJiL2tkOI2A==";
+        };
     in {
         "Ggq9uRZf" = _Ggq9uRZf;
         "DZfbOX6W" = _DZfbOX6W;
@@ -104,6 +109,7 @@ let
         "4Ja2YarB" = _4Ja2YarB;
         "JJjhpgvb" = _JJjhpgvb;
         "nKMrfuCA" = _nKMrfuCA;
+        "YX9rYV5z" = _YX9rYV5z;
         "datapack-1.19.4" = _Ggq9uRZf;
         "datapack-1.20" = _Ggq9uRZf;
         "datapack-1.20.1" = _Ggq9uRZf;
@@ -150,7 +156,8 @@ let
         "fabric-26.1.1" = _4Ja2YarB;
         "fabric-26.1.2" = _4Ja2YarB;
         "fabric-26.2-snapshot-8" = _kMBPILjH;
-        "fabric-26.3" = _nKMrfuCA;
+        "fabric-26.3" = _YX9rYV5z;
+        "fabric-26.4" = _YX9rYV5z;
         "forge-1.20.2" = _yjfxG1KY;
         "forge-1.20.3" = _yjfxG1KY;
         "forge-1.20.4" = _yjfxG1KY;
@@ -172,7 +179,8 @@ let
         "forge-26.1.1" = _4Ja2YarB;
         "forge-26.1.2" = _4Ja2YarB;
         "forge-26.2-snapshot-8" = _kMBPILjH;
-        "forge-26.3" = _nKMrfuCA;
+        "forge-26.3" = _YX9rYV5z;
+        "forge-26.4" = _YX9rYV5z;
         "neoforge-1.20.2" = _yjfxG1KY;
         "neoforge-1.20.3" = _yjfxG1KY;
         "neoforge-1.20.4" = _yjfxG1KY;
@@ -194,7 +202,8 @@ let
         "neoforge-26.1.1" = _4Ja2YarB;
         "neoforge-26.1.2" = _4Ja2YarB;
         "neoforge-26.2-snapshot-8" = _kMBPILjH;
-        "neoforge-26.3" = _nKMrfuCA;
+        "neoforge-26.3" = _YX9rYV5z;
+        "neoforge-26.4" = _YX9rYV5z;
         "quilt-1.20.2" = _yjfxG1KY;
         "quilt-1.20.3" = _yjfxG1KY;
         "quilt-1.20.4" = _yjfxG1KY;
@@ -216,7 +225,8 @@ let
         "quilt-26.1.1" = _4Ja2YarB;
         "quilt-26.1.2" = _4Ja2YarB;
         "quilt-26.2-snapshot-8" = _kMBPILjH;
-        "quilt-26.3" = _nKMrfuCA;
+        "quilt-26.3" = _YX9rYV5z;
+        "quilt-26.4" = _YX9rYV5z;
         "pkg-1.3" = _Ggq9uRZf;
         "pkg-2.0" = _DZfbOX6W;
         "pkg-2.1" = _K8OKYPCd;
@@ -234,7 +244,8 @@ let
         "pkg-26.2+mod" = _4Ja2YarB;
         "pkg-26.3" = _JJjhpgvb;
         "pkg-26.3+mod" = _nKMrfuCA;
-        "default" = _nKMrfuCA;
+        "pkg-26.3+mod_2" = _YX9rYV5z;
+        "default" = _YX9rYV5z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "totemdeathmessages";

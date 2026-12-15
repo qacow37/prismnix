@@ -31,6 +31,11 @@ let
             "file" = "Saros-Random-Spawn-Forge-26.3-1.0.1.jar";
             "hash" = "sha512-Qcv+87s2zw3dUsNLjUoI2qXQsUKIsb+q7WSHiWoZCS0r/Z1pTWCZLKw0n89zX3M2MWjcFRZNhGSlOfCR0c2Fjg==";
         };
+        _1FH7I1AD = {
+            "id" = "1FH7I1AD";
+            "file" = "Saros-Random-Spawn-Forge-26.4-1.0.1.jar";
+            "hash" = "sha512-Fx43pUyfLulHYbvlrz1mktT3SCJYNRVzOIZsRCBi3S06dCuCfx3ekEqj7NTkN1DiDLI+PeJg0XXPnjNea7wsFg==";
+        };
     in {
         "76wR7zCp" = _76wR7zCp;
         "7HTNVQNC" = _7HTNVQNC;
@@ -38,15 +43,18 @@ let
         "TRzj2lxI" = _TRzj2lxI;
         "5poE97vH" = _5poE97vH;
         "RpGPlN6L" = _RpGPlN6L;
+        "1FH7I1AD" = _1FH7I1AD;
         "forge-1.20.1" = _76wR7zCp;
         "forge-26.2" = _5poE97vH;
         "forge-26.3" = _RpGPlN6L;
+        "forge-26.4" = _1FH7I1AD;
         "fabric-1.20.1" = _7HTNVQNC;
         "fabric-1.21.1" = _TRzj2lxI;
         "pkg-1.0.0" = _5poE97vH;
         "pkg-1.1" = _TRzj2lxI;
         "pkg-1.0.1-forge-26.3" = _RpGPlN6L;
-        "default" = _RpGPlN6L;
+        "pkg-1.0.1" = _1FH7I1AD;
+        "default" = _1FH7I1AD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-random-spawn";

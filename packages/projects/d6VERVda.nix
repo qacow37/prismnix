@@ -31,6 +31,11 @@ let
             "file" = "TheSham-1.20.1-1.2.2-forge.jar";
             "hash" = "sha512-GXHGjV6kXeyhQPX/ekV/mhtgOY7tnOn/wD7pHwQgRptTe0UprumOQ8vwvqcdtgItoEV/7/6t2VM0S+WSWAMcXA==";
         };
+        _fWQIoS9f = {
+            "id" = "fWQIoS9f";
+            "file" = "sham-1.21.1-1.2.2.jar";
+            "hash" = "sha512-w6/hbiNKf9+LNqzp4bwaETa3TcBDqz7WHD84yEWK9gckatk+BQ0TWuKeb85/11ZLolVTsFodMRTvz5scSD0g/g==";
+        };
     in {
         "p4FZjZy8" = _p4FZjZy8;
         "A31UsoZ6" = _A31UsoZ6;
@@ -38,14 +43,17 @@ let
         "P7Mqfiyf" = _P7Mqfiyf;
         "AHeWOpNY" = _AHeWOpNY;
         "G6xD5pCJ" = _G6xD5pCJ;
+        "fWQIoS9f" = _fWQIoS9f;
         "forge-1.20.1" = _G6xD5pCJ;
+        "neoforge-1.21.1" = _fWQIoS9f;
         "pkg-1.20.1-1.0.0-forge" = _p4FZjZy8;
         "pkg-1.20.1-1.0.1-forge" = _A31UsoZ6;
         "pkg-1.20.1-1.1.0-forge" = _6yHjhCop;
         "pkg-1.20.1-1.2.0-forge" = _P7Mqfiyf;
         "pkg-1.20.1-1.2.1-forge" = _AHeWOpNY;
         "pkg-1.20.1-1.2.2-forge" = _G6xD5pCJ;
-        "default" = _G6xD5pCJ;
+        "pkg-1.2.2" = _fWQIoS9f;
+        "default" = _fWQIoS9f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-sham";

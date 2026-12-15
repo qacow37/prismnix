@@ -81,6 +81,11 @@ let
             "file" = "MEMO VELOCITY V15.0.0.zip";
             "hash" = "sha512-Zqd0b1B/MyBvOZYEeTf36X6yWyCIt68bMtv4BCVBKZdU8LvLkzSfV/MAo+Ga9XOhBF2LFJhmRrxmz1r6yhpdWQ==";
         };
+        _TNY7z6et = {
+            "id" = "TNY7z6et";
+            "file" = "memovelocity-16.0.0.zip";
+            "hash" = "sha512-IhW8BY4Gm+5MbTud7dNM4gCLhwKRQJciMmLuMqS3jkXzaUVABps519iJdCEWiZkZCZG/vELXV6/0tKttLcPXRw==";
+        };
     in {
         "t1QvrSqm" = _t1QvrSqm;
         "Bq2tdCzF" = _Bq2tdCzF;
@@ -98,6 +103,7 @@ let
         "yLVaURIX" = _yLVaURIX;
         "LivX04mu" = _LivX04mu;
         "iRFuW3yf" = _iRFuW3yf;
+        "TNY7z6et" = _TNY7z6et;
         "minecraft-1.21" = _yLVaURIX;
         "minecraft-1.21.1" = _yLVaURIX;
         "minecraft-1.21.10" = _yLVaURIX;
@@ -127,12 +133,12 @@ let
         "forge-1.20.3" = _LivX04mu;
         "forge-1.20.2" = _LivX04mu;
         "forge-1.20.1" = _LivX04mu;
-        "neoforge-26.4" = _iRFuW3yf;
-        "neoforge-26.3" = _iRFuW3yf;
-        "neoforge-26.2" = _iRFuW3yf;
-        "neoforge-26.1.2" = _iRFuW3yf;
-        "neoforge-26.1.1" = _iRFuW3yf;
-        "neoforge-26.1" = _iRFuW3yf;
+        "neoforge-26.4" = _TNY7z6et;
+        "neoforge-26.3" = _TNY7z6et;
+        "neoforge-26.2" = _TNY7z6et;
+        "neoforge-26.1.2" = _TNY7z6et;
+        "neoforge-26.1.1" = _TNY7z6et;
+        "neoforge-26.1" = _TNY7z6et;
         "pkg-V1.0.0-Optimization-Update" = _t1QvrSqm;
         "pkg-V2.0.0-Major-Optimization-Up" = _Bq2tdCzF;
         "pkg-V3.0.0-GPU-SUPPORT-OPTIMIZED" = _4x99VK8R;
@@ -148,7 +154,8 @@ let
         "pkg-V13.0.0-PERFORMANCE-STABILITY" = _VG6Guvkd;
         "pkg-V14.0.0-OPTIMIZATION-INNOVATION" = _yLVaURIX;
         "pkg-V15.0.0-BIG-UPDATE" = _iRFuW3yf;
-        "default" = _iRFuW3yf;
+        "pkg-V16.0.0-NEW-UPDATE" = _TNY7z6et;
+        "default" = _TNY7z6et;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "memo-potato-graphics";

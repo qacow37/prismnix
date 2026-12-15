@@ -436,6 +436,86 @@ let
             "file" = "one-click-crafting-2.3.3+26.4.jar";
             "hash" = "sha512-6RL2mZEtEGgR7ZTLFj9M9ioVtJifATFKA6n/j1ARX/qYYQDZ3h0WperD0fDlOOYM/kV/7SRw9bEdhtzNR+ruQw==";
         };
+        _JuTB0ANI = {
+            "id" = "JuTB0ANI";
+            "file" = "one-click-crafting-2.4.0+1.20.1.jar";
+            "hash" = "sha512-k+E3aJMlkjHDwNwGAnkYGl7hAsRB2wm/dIhk/aFEqJvkQXP5Q+6unYUxs3qj7icomL55a2z0zm/ntYY6udzV3g==";
+        };
+        _lY4LAanq = {
+            "id" = "lY4LAanq";
+            "file" = "one-click-crafting-2.4.0+1.21.1.jar";
+            "hash" = "sha512-ds2CZ91NImb8s63KwyvMAbh/V8NzzkcGTgnmZ12z9igSJbdWQLreNdZBJ0y1FktzSZ49i/+2b60tK6CL9wiV2A==";
+        };
+        _6MtWlYnv = {
+            "id" = "6MtWlYnv";
+            "file" = "one-click-crafting-2.4.0+1.21.2.jar";
+            "hash" = "sha512-gZxAG8dC7/bu3/S9MJARA0o+Ui6P+D95tjFUEBsqZwaeo4kDuaW0KO3asz68Oa8FjELC62K3rzbEBQvCWZEn7w==";
+        };
+        _xzZwNiRb = {
+            "id" = "xzZwNiRb";
+            "file" = "one-click-crafting-2.4.0+1.21.3.jar";
+            "hash" = "sha512-e2uBai1pAQbVjPoCFr7jPA1awosMKmLvIXvKIpTEKlbmaCae4SHlAKOeyYK5t4OMiW5RuoWFWtVf9Cui3UJvqQ==";
+        };
+        _iFSqS7m1 = {
+            "id" = "iFSqS7m1";
+            "file" = "one-click-crafting-2.4.0+1.21.4.jar";
+            "hash" = "sha512-V0tnugekb766eugG8sh40pNW7k9LE062nSYtrVIi5Wq8BINngWxmY7EDNhCSYHTBaBI/PLUJSghOsl/+Q/kctw==";
+        };
+        _UuQJNFRg = {
+            "id" = "UuQJNFRg";
+            "file" = "one-click-crafting-2.4.0+1.21.5.jar";
+            "hash" = "sha512-Ea3zY5nzPTckYdKXEY+YNbEvfWfH6ecJsVVtQKFIFXUfk7czO5D3sUnMH/ENQiPkZ3g1fsR/44NSEEi6WH0YBg==";
+        };
+        _170tY9xV = {
+            "id" = "170tY9xV";
+            "file" = "one-click-crafting-2.4.0+1.21.6.jar";
+            "hash" = "sha512-liOiW98t/Qn4fyv7djrX96iqjlz2g74RSE97hjVG4x0yiM/EaD9RzYyC9J8O0klQmqctZ6aALM6rbL+8eiWGKg==";
+        };
+        _feZwjoHP = {
+            "id" = "feZwjoHP";
+            "file" = "one-click-crafting-2.4.0+1.21.7.jar";
+            "hash" = "sha512-HUAMg1f2qkzOOYH9a6bMyV5XL6pCmiU3mRwQNANW+83GF5xkLhW0HoAl/LwZmUK9G1SKeksRQPnDtPHPxij1ow==";
+        };
+        _Zs97St94 = {
+            "id" = "Zs97St94";
+            "file" = "one-click-crafting-2.4.0+1.21.8.jar";
+            "hash" = "sha512-by4SSM+k3zmxcvGeOuarcIUjV/i8bkADB/eMIp7Xn3VwNaU42fowXXcgA9J/PyWjEl5v9Zsmrrtfv5GkrfjYpQ==";
+        };
+        _AooIevt2 = {
+            "id" = "AooIevt2";
+            "file" = "one-click-crafting-2.4.0+1.21.9.jar";
+            "hash" = "sha512-+jRMClmgGVQ0RS1Ve1HqX6Rv/PFTDHNOUCFhs9e8PoZksW6I5xPWh1If+g/3brav+2yvaO1c6b6QV/FRXoNcQw==";
+        };
+        _YaUR2i0f = {
+            "id" = "YaUR2i0f";
+            "file" = "one-click-crafting-2.4.0+1.21.10.jar";
+            "hash" = "sha512-b6ZoSNB+GTNlAZFGPK2tCPsdf0N0ljIvkbOhf7UkDCAx5xUint3Ltb/EbxujSsaZBMuOegen35SpVXS5CbJiuQ==";
+        };
+        _G5pr2plv = {
+            "id" = "G5pr2plv";
+            "file" = "one-click-crafting-2.4.0+1.21.11.jar";
+            "hash" = "sha512-zZJ0hTE5p6sMTCirKtOD8FaOCvQA6DKGNYheOKVvXNu8wY9H/VhiLggOe3qVq5qPAdnbxatwqb7d9bIHitekjA==";
+        };
+        _Akv8HuNU = {
+            "id" = "Akv8HuNU";
+            "file" = "one-click-crafting-2.4.0+26.1.jar";
+            "hash" = "sha512-pxxNXD2ggEkqNjLaq+WLpUuvsKaEvx/ACJRHMc3x1VYgu1A4itAoz5fUI55k+7XwgIywv6B2f7JObucT77Ze7w==";
+        };
+        _v0zFPu07 = {
+            "id" = "v0zFPu07";
+            "file" = "one-click-crafting-2.4.0+26.2.jar";
+            "hash" = "sha512-0kO4Of2Zv+vbm6x77yUCDAZ0rKphIv7xki+auwKg9HNUE6zb8DuAywn7ADacSKNz6WT4M9vqgNwYADAXx/bNLA==";
+        };
+        _GmcE3sdL = {
+            "id" = "GmcE3sdL";
+            "file" = "one-click-crafting-2.4.0+26.3.jar";
+            "hash" = "sha512-TeJjGxO6+/2SmSFVu00wSQjnnhfp8r2iJBn6HGIoB1pVO2fP01ZJpJAATjzEXXO8ggpAEX5xPlIXTYzNk9+qMA==";
+        };
+        _xuZwIYa0 = {
+            "id" = "xuZwIYa0";
+            "file" = "one-click-crafting-2.4.0+26.4.jar";
+            "hash" = "sha512-gjC5VDAQGD/k9eJl7j8/hEc7+1f+rZH78ZyhsaMW+HR4qPXk6RM3WDlTKJtfb4LFi0qa7hjNyCtFVomzNwWgqg==";
+        };
     in {
         "QvXSgi3Q" = _QvXSgi3Q;
         "XvkWtRvF" = _XvkWtRvF;
@@ -524,31 +604,47 @@ let
         "jSD00WQ8" = _jSD00WQ8;
         "l4hRvJlz" = _l4hRvJlz;
         "3ZcznM9C" = _3ZcznM9C;
+        "JuTB0ANI" = _JuTB0ANI;
+        "lY4LAanq" = _lY4LAanq;
+        "6MtWlYnv" = _6MtWlYnv;
+        "xzZwNiRb" = _xzZwNiRb;
+        "iFSqS7m1" = _iFSqS7m1;
+        "UuQJNFRg" = _UuQJNFRg;
+        "170tY9xV" = _170tY9xV;
+        "feZwjoHP" = _feZwjoHP;
+        "Zs97St94" = _Zs97St94;
+        "AooIevt2" = _AooIevt2;
+        "YaUR2i0f" = _YaUR2i0f;
+        "G5pr2plv" = _G5pr2plv;
+        "Akv8HuNU" = _Akv8HuNU;
+        "v0zFPu07" = _v0zFPu07;
+        "GmcE3sdL" = _GmcE3sdL;
+        "xuZwIYa0" = _xuZwIYa0;
         "fabric-1.17.1" = _ccb2J7Bf;
         "fabric-1.18.2" = _Rca6D9mT;
         "fabric-1.19.3" = _5Ffjd8ZN;
         "fabric-1.19.4" = _EqMik4OV;
-        "fabric-1.20.1" = _sHWSzUTn;
+        "fabric-1.20.1" = _JuTB0ANI;
         "fabric-1.20.2" = _bwZxb7ne;
         "fabric-1.20.4" = _5r7rxQfP;
-        "fabric-1.21.1" = _2kIMOYOW;
+        "fabric-1.21.1" = _lY4LAanq;
         "fabric-1.20.6" = _px65ibZ2;
-        "fabric-1.21.4" = _cZTfcrvQ;
-        "fabric-1.21.5" = _7fnM1CtQ;
-        "fabric-1.21.6" = _7b7Y0FlY;
-        "fabric-1.21.7" = _smbKxIat;
-        "fabric-1.21.8" = _E2Ij0I7R;
-        "fabric-1.21.9" = _MlQfSAe2;
-        "fabric-1.21.10" = _mJruENzo;
-        "fabric-1.21.11" = _xQILH8H7;
-        "fabric-26.1" = _RFOCqtA0;
-        "fabric-1.21.2" = _M1tKIBBl;
-        "fabric-1.21.3" = _OFfcT6km;
-        "fabric-26.1.1" = _RFOCqtA0;
-        "fabric-26.1.2" = _RFOCqtA0;
-        "fabric-26.2" = _jSD00WQ8;
-        "fabric-26.3" = _l4hRvJlz;
-        "fabric-26.4" = _3ZcznM9C;
+        "fabric-1.21.4" = _iFSqS7m1;
+        "fabric-1.21.5" = _UuQJNFRg;
+        "fabric-1.21.6" = _170tY9xV;
+        "fabric-1.21.7" = _feZwjoHP;
+        "fabric-1.21.8" = _Zs97St94;
+        "fabric-1.21.9" = _AooIevt2;
+        "fabric-1.21.10" = _YaUR2i0f;
+        "fabric-1.21.11" = _G5pr2plv;
+        "fabric-26.1" = _Akv8HuNU;
+        "fabric-1.21.2" = _6MtWlYnv;
+        "fabric-1.21.3" = _xzZwNiRb;
+        "fabric-26.1.1" = _Akv8HuNU;
+        "fabric-26.1.2" = _Akv8HuNU;
+        "fabric-26.2" = _v0zFPu07;
+        "fabric-26.3" = _GmcE3sdL;
+        "fabric-26.4" = _xuZwIYa0;
         "pkg-1.0" = _QvXSgi3Q;
         "pkg-1.1" = _XvkWtRvF;
         "pkg-1.2" = _KyVwp1MJ;
@@ -636,7 +732,23 @@ let
         "pkg-2.3.3+26.2" = _jSD00WQ8;
         "pkg-2.3.3+26.3" = _l4hRvJlz;
         "pkg-2.3.3+26.4" = _3ZcznM9C;
-        "default" = _3ZcznM9C;
+        "pkg-2.4.0+1.20.1" = _JuTB0ANI;
+        "pkg-2.4.0+1.21.1" = _lY4LAanq;
+        "pkg-2.4.0+1.21.2" = _6MtWlYnv;
+        "pkg-2.4.0+1.21.3" = _xzZwNiRb;
+        "pkg-2.4.0+1.21.4" = _iFSqS7m1;
+        "pkg-2.4.0+1.21.5" = _UuQJNFRg;
+        "pkg-2.4.0+1.21.6" = _170tY9xV;
+        "pkg-2.4.0+1.21.7" = _feZwjoHP;
+        "pkg-2.4.0+1.21.8" = _Zs97St94;
+        "pkg-2.4.0+1.21.9" = _AooIevt2;
+        "pkg-2.4.0+1.21.10" = _YaUR2i0f;
+        "pkg-2.4.0+1.21.11" = _G5pr2plv;
+        "pkg-2.4.0+26.1" = _Akv8HuNU;
+        "pkg-2.4.0+26.2" = _v0zFPu07;
+        "pkg-2.4.0+26.3" = _GmcE3sdL;
+        "pkg-2.4.0+26.4" = _xuZwIYa0;
+        "default" = _xuZwIYa0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oneclickcrafting";

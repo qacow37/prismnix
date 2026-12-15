@@ -241,6 +241,21 @@ let
             "file" = "Saros-Easy-GM-Switch-Forge-26.3-1.0.4.jar";
             "hash" = "sha512-a7WbZrhrurpwroTpBwkG92LNKdYkplR7mBO6fq8b2vI8hh6fmwSjbeB9z7zfiJLuOWSR7RkzP808Z1k8ssvONg==";
         };
+        _RzZLtejz = {
+            "id" = "RzZLtejz";
+            "file" = "Saros-Easy-GM-Switch-Fabric-26.4-1.0.2.jar";
+            "hash" = "sha512-ddWMoj1cUtHWHBhlDTvwsIct2Twvs1UdkLzdXUN1d4YDrw624a+CVapbynoi/5jyduNx2OWTmtCLCIMZWV6dYA==";
+        };
+        _O67N1xjP = {
+            "id" = "O67N1xjP";
+            "file" = "Saros-Easy-GM-Switch-Forge-26.4-1.0.4.jar";
+            "hash" = "sha512-NADR7TN+TSrkRk+G0VlIjpBa3VgzlCzZbnpug6MW1WNwoa6ZXR4eubq30l247FVtF3LtDT40840lBn0VrdeZIg==";
+        };
+        _xvUMwQ6J = {
+            "id" = "xvUMwQ6J";
+            "file" = "Saros-Easy-GM-Switch-NeoForge-26.4-1.0.3.jar";
+            "hash" = "sha512-Z47NYJJWi3G85m3/mx6PKQDYXkJhDT1gabAykqitpGVAmt0p4PdC8k5h8yW6cAqRy2uegbCPBwSbY3TjGJ1uqg==";
+        };
     in {
         "Pgn1GbIN" = _Pgn1GbIN;
         "cM6Wk07p" = _cM6Wk07p;
@@ -290,6 +305,9 @@ let
         "J9EBkqe0" = _J9EBkqe0;
         "Dj7dpc20" = _Dj7dpc20;
         "70okgfXR" = _70okgfXR;
+        "RzZLtejz" = _RzZLtejz;
+        "O67N1xjP" = _O67N1xjP;
+        "xvUMwQ6J" = _xvUMwQ6J;
         "forge-1.12.2" = _Pgn1GbIN;
         "forge-1.15.2" = _cM6Wk07p;
         "forge-1.16.5" = _hFAlj8Gz;
@@ -316,6 +334,7 @@ let
         "forge-26.1.2" = _JcZArw4R;
         "forge-26.2" = _9iXGBrSj;
         "forge-26.3" = _70okgfXR;
+        "forge-26.4" = _O67N1xjP;
         "fabric-1.15.2" = _csg93Eut;
         "fabric-1.16.5" = _EJQp9RsS;
         "fabric-1.18.2" = _Ewu3tGfE;
@@ -333,19 +352,21 @@ let
         "fabric-26.1.2" = _njmVFcVp;
         "fabric-26.2" = _ifHXaOIc;
         "fabric-26.3" = _J9EBkqe0;
+        "fabric-26.4" = _RzZLtejz;
         "neoforge-26.1" = _A2T9Fqyn;
         "neoforge-26.1.1" = _A2T9Fqyn;
         "neoforge-26.1.2" = _A2T9Fqyn;
         "neoforge-26.2" = _qX1ttpmc;
         "neoforge-26.3" = _Dj7dpc20;
+        "neoforge-26.4" = _xvUMwQ6J;
         "pkg-0.1" = _vMFT19ig;
         "pkg-1.0" = _xDsvoylk;
         "pkg-1.0.0" = _A2T9Fqyn;
         "pkg-1.0.1" = _ifHXaOIc;
-        "pkg-1.0.2" = _J9EBkqe0;
-        "pkg-1.0.3" = _Dj7dpc20;
-        "pkg-1.0.4" = _70okgfXR;
-        "default" = _70okgfXR;
+        "pkg-1.0.2" = _RzZLtejz;
+        "pkg-1.0.3" = _xvUMwQ6J;
+        "pkg-1.0.4" = _O67N1xjP;
+        "default" = _xvUMwQ6J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-easy-gm-switch";

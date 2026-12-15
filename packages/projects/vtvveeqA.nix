@@ -181,6 +181,11 @@ let
             "file" = "rs_integration-1.6.2.jar";
             "hash" = "sha512-3CAkZYI69rCyYnHXxNjrMZOliBa+NJYfa09RhsPH115btp/Zx1zcdhSh8hjddNHCD4z8Ju2n9XMrKLycBJ3xmQ==";
         };
+        _Ac0FvEoS = {
+            "id" = "Ac0FvEoS";
+            "file" = "rs_integration-1.6.3.jar";
+            "hash" = "sha512-vdYKqf+iLXfJ+opEbPRb7MGaoUQyYFjdJdUYdhdoI0lyMKTnMx+nmA1ZyzmtzC4ZMfi7DIvcJIPPtpHAhrBn0g==";
+        };
     in {
         "U2SS31Yn" = _U2SS31Yn;
         "MHm8uj2Y" = _MHm8uj2Y;
@@ -218,7 +223,8 @@ let
         "FHDN9Mvs" = _FHDN9Mvs;
         "B7pTW7Pl" = _B7pTW7Pl;
         "6qRU1yYI" = _6qRU1yYI;
-        "forge-1.20.1" = _6qRU1yYI;
+        "Ac0FvEoS" = _Ac0FvEoS;
+        "forge-1.20.1" = _Ac0FvEoS;
         "pkg-1.2.9" = _U2SS31Yn;
         "pkg-1.3.1-fix" = _MHm8uj2Y;
         "pkg-1.3.2" = _mQd0KwpF;
@@ -255,7 +261,8 @@ let
         "pkg-1.6.1" = _FHDN9Mvs;
         "pkg-1.6.1.1" = _B7pTW7Pl;
         "pkg-1.6.2" = _6qRU1yYI;
-        "default" = _6qRU1yYI;
+        "pkg-1.6.3" = _Ac0FvEoS;
+        "default" = _Ac0FvEoS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rs-integration";

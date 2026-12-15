@@ -401,6 +401,16 @@ let
             "file" = "lazyyyyy-lexforge-core-0.14.19.jar";
             "hash" = "sha512-41ZSp946KUsVCTsGIJGGjra7maT3Nvg/7tfl2Nm0mHMOzerpyyEBsqJI6TH5f9BwtsF/QD4aaFvTU5cFm+gr7A==";
         };
+        _pwbAmwKe = {
+            "id" = "pwbAmwKe";
+            "file" = "lazyyyyy-0.15.0.jar";
+            "hash" = "sha512-88h6/zL3oc308bjyZxboR1Lew4xtUXu3ChPFM8C1mSixBoYPjGV7aoCStzvuIzV8CnInI/SgpOy503fqbMVNsw==";
+        };
+        _kaRM1Nu8 = {
+            "id" = "kaRM1Nu8";
+            "file" = "lazyyyyy-0.16.0.jar";
+            "hash" = "sha512-EtEOE4KQN0q4+rmoXj5IK9ylF0c0BRg5JMzZldVILHTLyNvQxpR1QrlrqqRMskZaM4fqlAYLUtmSJzvmlQTSSQ==";
+        };
     in {
         "ie8NpfAY" = _ie8NpfAY;
         "gJDKLiad" = _gJDKLiad;
@@ -482,7 +492,32 @@ let
         "z9boDhnm" = _z9boDhnm;
         "7blu2Qzu" = _7blu2Qzu;
         "9vBKElli" = _9vBKElli;
-        "forge-1.20.1" = _9vBKElli;
+        "pwbAmwKe" = _pwbAmwKe;
+        "kaRM1Nu8" = _kaRM1Nu8;
+        "forge-1.20.1" = _kaRM1Nu8;
+        "forge-26.1.2" = _kaRM1Nu8;
+        "forge-26.1.1" = _kaRM1Nu8;
+        "forge-26.1" = _kaRM1Nu8;
+        "forge-1.21.1" = _kaRM1Nu8;
+        "forge-26.4" = _kaRM1Nu8;
+        "forge-26.3" = _kaRM1Nu8;
+        "forge-26.2" = _kaRM1Nu8;
+        "fabric-26.1.2" = _kaRM1Nu8;
+        "fabric-26.1.1" = _kaRM1Nu8;
+        "fabric-26.1" = _kaRM1Nu8;
+        "fabric-1.21.1" = _kaRM1Nu8;
+        "fabric-1.20.1" = _kaRM1Nu8;
+        "fabric-26.4" = _kaRM1Nu8;
+        "fabric-26.3" = _kaRM1Nu8;
+        "fabric-26.2" = _kaRM1Nu8;
+        "neoforge-26.1.2" = _kaRM1Nu8;
+        "neoforge-26.1.1" = _kaRM1Nu8;
+        "neoforge-26.1" = _kaRM1Nu8;
+        "neoforge-1.21.1" = _kaRM1Nu8;
+        "neoforge-1.20.1" = _kaRM1Nu8;
+        "neoforge-26.4" = _kaRM1Nu8;
+        "neoforge-26.3" = _kaRM1Nu8;
+        "neoforge-26.2" = _kaRM1Nu8;
         "pkg-0.1.0" = _ie8NpfAY;
         "pkg-0.2.0" = _gJDKLiad;
         "pkg-0.3.0" = _CHCI3F9o;
@@ -562,7 +597,9 @@ let
         "pkg-0.14.17" = _z9boDhnm;
         "pkg-0.14.18" = _7blu2Qzu;
         "pkg-0.14.19" = _9vBKElli;
-        "default" = _9vBKElli;
+        "pkg-0.15.0" = _pwbAmwKe;
+        "pkg-0.16.0" = _kaRM1Nu8;
+        "default" = _kaRM1Nu8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lazyyyyy";

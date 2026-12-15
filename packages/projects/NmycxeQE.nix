@@ -251,6 +251,26 @@ let
             "file" = "[26.4]HUD_BW-5.0Beta.jar";
             "hash" = "sha512-0jb0VtDblOvtvDdFQhc8HecWTl4SVHzkBYkf6vcaQYTLpZCx/qzHa9bguuuLFhL1QcRizJcbTvhH5zWAvPr+vw==";
         };
+        _AJgJo4xL = {
+            "id" = "AJgJo4xL";
+            "file" = "[26.4]HUD_BW-5.0.0Beta.jar";
+            "hash" = "sha512-FEqcDZB8BfTGJ6BudgjMikMXjtO75iQyYH2t/w1J1KICNwDXcuA5AeS+EKdTcf/FUDNqLY/0tfLuLniIA3wySQ==";
+        };
+        _WZZQzlqr = {
+            "id" = "WZZQzlqr";
+            "file" = "[26.4]HUD_BW-5.0.1.jar";
+            "hash" = "sha512-XZcbV6wsE/X73z28uE846aq/PgOaKLBNBKGDOEDyicFkJrdM41h4fK2tMl+rqYdwFeRoO3NOMGnYP8WJIeobNw==";
+        };
+        _dhWOgcdP = {
+            "id" = "dhWOgcdP";
+            "file" = "[26.3]HUD_BW-5.0.1.jar";
+            "hash" = "sha512-oJ+0pHTwUM2sqTxqtu+s4foyVvXxS+H+OGED6Ujzua7tv8JiTp87txqSStACcfyXpBi1bPx7J5L7WRVhNH3t0g==";
+        };
+        _fJ6TDteW = {
+            "id" = "fJ6TDteW";
+            "file" = "[26.2]HUD_BW-5.0.1.jar";
+            "hash" = "sha512-7t/fbP548qQqoO8vQ5qKZ1qdvquhI9fCvxcSOYA234XqgY1a6Gad9Brqat8kT+rqsQ6HJmSnorCa7p27QfdjZA==";
+        };
     in {
         "Tj5QEUSf" = _Tj5QEUSf;
         "6m3hoabv" = _6m3hoabv;
@@ -302,8 +322,12 @@ let
         "wCamJEfg" = _wCamJEfg;
         "IrHpM2mS" = _IrHpM2mS;
         "M7QT0mZ0" = _M7QT0mZ0;
+        "AJgJo4xL" = _AJgJo4xL;
+        "WZZQzlqr" = _WZZQzlqr;
+        "dhWOgcdP" = _dhWOgcdP;
+        "fJ6TDteW" = _fJ6TDteW;
         "fabric-1.21.11" = _cEx24ScC;
-        "fabric-26.2" = _wCamJEfg;
+        "fabric-26.2" = _fJ6TDteW;
         "fabric-26.1" = _r36uhHSk;
         "fabric-26.1.1" = _r36uhHSk;
         "fabric-26.1.2" = _r36uhHSk;
@@ -322,8 +346,8 @@ let
         "fabric-1.21.10" = _WukRg92p;
         "fabric-1.20" = _3pqdLwQY;
         "fabric-1.20.1" = _C8oYJ41L;
-        "fabric-26.3" = _mDvuFkNC;
-        "fabric-26.4" = _M7QT0mZ0;
+        "fabric-26.3" = _dhWOgcdP;
+        "fabric-26.4" = _WZZQzlqr;
         "forge-1.16.4" = _yJnWjwcL;
         "forge-1.16.5" = _yJnWjwcL;
         "forge-1.20.1" = _FTqhsy2o;
@@ -346,7 +370,9 @@ let
         "pkg-4.1.0" = _BsU7f312;
         "pkg-4.2.0" = _IrHpM2mS;
         "pkg-5.0" = _M7QT0mZ0;
-        "default" = _M7QT0mZ0;
+        "pkg-5.0.0" = _AJgJo4xL;
+        "pkg-5.0.1" = _fJ6TDteW;
+        "default" = _fJ6TDteW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hud-better-widgets";

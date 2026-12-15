@@ -51,6 +51,11 @@ let
             "file" = "cbc_going_ballistic-0.3.3.jar";
             "hash" = "sha512-XN/5F61HpTiZi0sIUhhekb9sMpEzopTQwNwbQ7gVaPOLA8c1LiOrykq/ZeSZYKUTIX64xpHWQMRYOXb+jUHYxA==";
         };
+        _2UBNqCiE = {
+            "id" = "2UBNqCiE";
+            "file" = "cbc_going_ballistic-0.3.4.jar";
+            "hash" = "sha512-gNtWeXqlXF47BYWeqtO2o49ytRrJhgtFtYn+1w6BtRstf8BRky0aDVF3PPBevKxmi5c+4pYBe7zdK6CkTCOCew==";
+        };
     in {
         "lgOPKcn0" = _lgOPKcn0;
         "UOSyKzPr" = _UOSyKzPr;
@@ -62,7 +67,8 @@ let
         "KPczpdLq" = _KPczpdLq;
         "D0eUHVAH" = _D0eUHVAH;
         "jZYqOybZ" = _jZYqOybZ;
-        "neoforge-1.21.1" = _jZYqOybZ;
+        "2UBNqCiE" = _2UBNqCiE;
+        "neoforge-1.21.1" = _2UBNqCiE;
         "pkg-0.1.0" = _lgOPKcn0;
         "pkg-0.1.1" = _UOSyKzPr;
         "pkg-0.1.2" = _fG3zu8F0;
@@ -73,7 +79,8 @@ let
         "pkg-0.3.1" = _KPczpdLq;
         "pkg-0.3.2" = _D0eUHVAH;
         "pkg-0.3.3" = _jZYqOybZ;
-        "default" = _jZYqOybZ;
+        "pkg-0.3.4" = _2UBNqCiE;
+        "default" = _2UBNqCiE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-big-cannons-going-ballistic";

@@ -106,6 +106,56 @@ let
             "file" = "racoons-rabies+1.19.4-2.2.2.jar";
             "hash" = "sha512-gU5fzf1svVoVN+s2ZCSIxuVVjiI0ZfbtSuDHo42Ss7oeU9UbT5ywJwb5tPns9Mmass5hTwUbATINWbeMRZzXmw==";
         };
+        _rdDsP7hl = {
+            "id" = "rdDsP7hl";
+            "file" = "racoons-rabies+1.21.4-2.2.3.jar";
+            "hash" = "sha512-ETlJmxwHvb2vVOVBhifjC7aJLiJBrdW9QOT6M9LChFF0mBjHBJrDQs2WlPxza9v3bprqh46MXRG6RLEPM6zKUQ==";
+        };
+        _zIVKZ18a = {
+            "id" = "zIVKZ18a";
+            "file" = "racoons-rabies+1.21.11-2.2.3.jar";
+            "hash" = "sha512-H3Bs8NMJ6TvvmLrHfiPzxPTCgZMD7bc1tPYiGnNejMBhLzKWcmiXniKx/srjtHiP31D27JPiU0Es1z1plk8HOw==";
+        };
+        _vawnetSO = {
+            "id" = "vawnetSO";
+            "file" = "racoons-rabies+1.19.4-2.2.3.jar";
+            "hash" = "sha512-rrC339f45vxCvpvtDccHtFzeZyKzIqmYFppYgQV8vP73v9byUaQbcCFvTWCPf+xp9mfBXNmQnX3rCHBzNGIxlw==";
+        };
+        _AiTbrO4l = {
+            "id" = "AiTbrO4l";
+            "file" = "racoons-rabies+1.20.4-2.2.3.jar";
+            "hash" = "sha512-XBbbN9tCwxmz8W40ojv9R+ojrmjHOxxlnnnX+jxgZjiAAf5ChdJY0UQRIS+zIqcKaqDKK7JBOjoQMI+3aoZ+kg==";
+        };
+        _5iEPtoTk = {
+            "id" = "5iEPtoTk";
+            "file" = "racoons-rabies+1.21.1-2.2.3.jar";
+            "hash" = "sha512-E7pND3VTfTypcCTjyRG+1TRtfUi2k09wxUrI8g12vLlKiUTT0d7QLgLBhpZOJADidbFcjzJPD5Esgn30M7jUEw==";
+        };
+        _kYDTPcAA = {
+            "id" = "kYDTPcAA";
+            "file" = "racoons-rabies+1.20.1-2.2.3.jar";
+            "hash" = "sha512-LWTmD7pbbl/hEnYEreMRGYOBSNcRKnBvET46wuay+otDfgqG2npleG6LGNBac1m8zppUqrOZjlz2YNYKerwTzA==";
+        };
+        _LtyvjzlX = {
+            "id" = "LtyvjzlX";
+            "file" = "racoons-rabies+26.4-2.2.3.jar";
+            "hash" = "sha512-gRieUalwJJ13ltYblLV3uZGKtJb+Q0FxQcmjChbQYkheu54EBVlHYlu8p+g71nlaXvybgX8KDQm8svk5roaYQg==";
+        };
+        _UAWQvwSf = {
+            "id" = "UAWQvwSf";
+            "file" = "racoons-rabies+26.2-2.2.3.jar";
+            "hash" = "sha512-DhwsHJYktiwFgOJX0enVNAoaFHP0nabwA6/KbKoHLJzex37pbExkfqOsl3jMxCIe0tayfOHwz8oI5iuZZpW+Wg==";
+        };
+        _pZTgq1VP = {
+            "id" = "pZTgq1VP";
+            "file" = "racoons-rabies+26.1.2-2.2.3.jar";
+            "hash" = "sha512-OnHYYmyfPi1HLObWoQS0FvPtVWVtsCbknW2c7oZyLMWWT3b/GqOyr3rcqAyOK5mUCSPpOXj/0CqsmtM+yLxsJg==";
+        };
+        _AwXpFS8B = {
+            "id" = "AwXpFS8B";
+            "file" = "racoons-rabies+26.3-2.2.3.jar";
+            "hash" = "sha512-bVBJWvpl30mHqNY1U4g5lE/Kqtr0W04rdDNcouIe5W7AhTwvRXfVckmyDt8abtdD35f1lz+WwYkf5Ua0eZMuyw==";
+        };
     in {
         "ieowMgDP" = _ieowMgDP;
         "PP8m3zil" = _PP8m3zil;
@@ -128,17 +178,28 @@ let
         "uU3YMMUS" = _uU3YMMUS;
         "WumZfrOE" = _WumZfrOE;
         "g2H8dvvv" = _g2H8dvvv;
-        "fabric-1.20.1" = _WumZfrOE;
-        "fabric-1.21.1" = _7HreNJmp;
-        "fabric-26.3" = _ovSvsNcB;
-        "fabric-26.2" = _94R7OIRA;
-        "fabric-26.1" = _1IykPYPI;
-        "fabric-26.1.1" = _1IykPYPI;
-        "fabric-26.1.2" = _1IykPYPI;
-        "fabric-1.21.11" = _3e2nYVXN;
-        "fabric-1.21.4" = _mIkU9tcS;
-        "fabric-1.20.4" = _uU3YMMUS;
-        "fabric-1.19.4" = _g2H8dvvv;
+        "rdDsP7hl" = _rdDsP7hl;
+        "zIVKZ18a" = _zIVKZ18a;
+        "vawnetSO" = _vawnetSO;
+        "AiTbrO4l" = _AiTbrO4l;
+        "5iEPtoTk" = _5iEPtoTk;
+        "kYDTPcAA" = _kYDTPcAA;
+        "LtyvjzlX" = _LtyvjzlX;
+        "UAWQvwSf" = _UAWQvwSf;
+        "pZTgq1VP" = _pZTgq1VP;
+        "AwXpFS8B" = _AwXpFS8B;
+        "fabric-1.20.1" = _kYDTPcAA;
+        "fabric-1.21.1" = _5iEPtoTk;
+        "fabric-26.3" = _AwXpFS8B;
+        "fabric-26.2" = _UAWQvwSf;
+        "fabric-26.1" = _pZTgq1VP;
+        "fabric-26.1.1" = _pZTgq1VP;
+        "fabric-26.1.2" = _pZTgq1VP;
+        "fabric-1.21.11" = _zIVKZ18a;
+        "fabric-1.21.4" = _rdDsP7hl;
+        "fabric-1.20.4" = _AiTbrO4l;
+        "fabric-1.19.4" = _vawnetSO;
+        "fabric-26.4" = _LtyvjzlX;
         "pkg-1.0.0" = _ieowMgDP;
         "pkg-1.1.0" = _PP8m3zil;
         "pkg-1.1.1" = _M1iLEHY2;
@@ -152,7 +213,8 @@ let
         "pkg-2.2.0" = _PFYUctHG;
         "pkg-2.2.1" = _R4wsT90R;
         "pkg-2.2.2" = _g2H8dvvv;
-        "default" = _g2H8dvvv;
+        "pkg-2.2.3" = _AwXpFS8B;
+        "default" = _AwXpFS8B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "raccoons-rabies";

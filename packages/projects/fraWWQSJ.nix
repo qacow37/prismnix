@@ -266,6 +266,21 @@ let
             "file" = "CaribouStonks-1.3.1+26.3.jar";
             "hash" = "sha512-caszwZJJ1v1GMgtobNMPFfIE2FLrjbpXjfFnAuGOzrqrODOn6mdtojErpm2wNMFguDjQ4fjwHCmtuFToRkcAVg==";
         };
+        _f5zBThTj = {
+            "id" = "f5zBThTj";
+            "file" = "CaribouStonks-1.3.2+26.2.jar";
+            "hash" = "sha512-Eja00rQOxQ/J5PyTGgtPjGPq7kDAdzNOeHgmVTG90F7g6ePZcM58GjLOEe2I7Vb6+Ix64hHozkhs2JWf7Tg13Q==";
+        };
+        _XJ6erl8C = {
+            "id" = "XJ6erl8C";
+            "file" = "CaribouStonks-1.3.2+26.3.jar";
+            "hash" = "sha512-7LzTfsAgyWakodxugxYfQ658LGKBudz4kxLFoqjgAxNZtfHdyvuOKZ4wqay8kJ8Qduk/mc9Kt+Jo5yM6PYAx5A==";
+        };
+        _tVXryO6k = {
+            "id" = "tVXryO6k";
+            "file" = "CaribouStonks-1.3.2+26.4.jar";
+            "hash" = "sha512-ZVLYHWVSFTa3EYCfoa2JW3905Gl6m11VkVGGF05ESVTbbKTX7e0Jvek2jCam9685ufNYt4Zmen1KRrSIyDQPxA==";
+        };
     in {
         "VsDKA2U4" = _VsDKA2U4;
         "1ToZmNE5" = _1ToZmNE5;
@@ -320,6 +335,9 @@ let
         "UcTJzcAC" = _UcTJzcAC;
         "xYH400Ic" = _xYH400Ic;
         "4vkFHrEf" = _4vkFHrEf;
+        "f5zBThTj" = _f5zBThTj;
+        "XJ6erl8C" = _XJ6erl8C;
+        "tVXryO6k" = _tVXryO6k;
         "fabric-1.21.5" = _rZTx9vd4;
         "fabric-1.21.7" = _YkrK25xQ;
         "fabric-1.21.8" = _YkrK25xQ;
@@ -328,8 +346,9 @@ let
         "fabric-26.1" = _tvcRfQCS;
         "fabric-26.1.1" = _tvcRfQCS;
         "fabric-26.1.2" = _tvcRfQCS;
-        "fabric-26.2" = _xYH400Ic;
-        "fabric-26.3" = _4vkFHrEf;
+        "fabric-26.2" = _f5zBThTj;
+        "fabric-26.3" = _XJ6erl8C;
+        "fabric-26.4" = _tVXryO6k;
         "pkg-0.2.0+1.21.5" = _VsDKA2U4;
         "pkg-0.4.1+1.21.5" = _1ToZmNE5;
         "pkg-0.4.2+1.21.5" = _aVm4iKzJ;
@@ -383,7 +402,10 @@ let
         "pkg-1.3.0+26.3" = _UcTJzcAC;
         "pkg-1.3.1+26.2" = _xYH400Ic;
         "pkg-1.3.1+26.3" = _4vkFHrEf;
-        "default" = _4vkFHrEf;
+        "pkg-1.3.2+26.2" = _f5zBThTj;
+        "pkg-1.3.2+26.3" = _XJ6erl8C;
+        "pkg-1.3.2+26.4" = _tVXryO6k;
+        "default" = _tVXryO6k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cariboustonks";

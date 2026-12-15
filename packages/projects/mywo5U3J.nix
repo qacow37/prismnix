@@ -366,6 +366,11 @@ let
             "file" = "coffins-3.2-26.3.jar";
             "hash" = "sha512-h5FKDpTGIVjbtwUPlAXctQlgHelzfyrk+qf8L5YEXE1Fu7pcA9ow6doL+g9s56BJT8Yq8mEcwRgejJj1SCpuWw==";
         };
+        _xzkfZrgj = {
+            "id" = "xzkfZrgj";
+            "file" = "coffins-3.3-26.4.jar";
+            "hash" = "sha512-FA379+66bnmQt4YocX5K0r26hIrzjKaU99koOTiAPw8P7osMTyRKbZ+PjQhfIyTpMHKEiIEchQ6Oa7ysPcfcFA==";
+        };
     in {
         "a8x0KFFg" = _a8x0KFFg;
         "hwwO46KA" = _hwwO46KA;
@@ -440,6 +445,7 @@ let
         "oKvkhvPg" = _oKvkhvPg;
         "wV1gBDZu" = _wV1gBDZu;
         "cxpWjZxV" = _cxpWjZxV;
+        "xzkfZrgj" = _xzkfZrgj;
         "fabric-1.19.2" = _H1xcxG9i;
         "fabric-1.19.3" = _o2Pvs06x;
         "fabric-1.19.4" = _ujBgBE8o;
@@ -453,6 +459,7 @@ let
         "fabric-26.1.2" = _oKvkhvPg;
         "fabric-26.2" = _wV1gBDZu;
         "fabric-26.3" = _cxpWjZxV;
+        "fabric-26.4" = _xzkfZrgj;
         "pkg-1.0.0+1.19.2" = _a8x0KFFg;
         "pkg-1.0.1+1.19.2" = _hwwO46KA;
         "pkg-1.0.1+1.19.3" = _IAefJ9LX;
@@ -526,7 +533,8 @@ let
         "pkg-3.2" = _oKvkhvPg;
         "pkg-3.2-26.2" = _wV1gBDZu;
         "pkg-3.2-26.3" = _cxpWjZxV;
-        "default" = _cxpWjZxV;
+        "pkg-3.3-26.4" = _xzkfZrgj;
+        "default" = _xzkfZrgj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coffins";

@@ -166,6 +166,16 @@ let
             "file" = "villagertradingoverhanful-0.2.1.263-neoforge-26.3.jar";
             "hash" = "sha512-s6rvdreDItDP/TN4B4jS0BvSueKTUHhU5LqV1wG0tH6NWQznNUaTASsKgNyysTKz2zibLCfxPYnSNmeJ3rrrzg==";
         };
+        _egpOIvTU = {
+            "id" = "egpOIvTU";
+            "file" = "villagertradingoverhanful-0.3.0.264-fabric-26.4.jar";
+            "hash" = "sha512-XLHo0+It1oziWar5lu8UNt3XM4cxQ9i5SuN/L7qBvWUTfXjawcm9vQY7o9tP4DTCabeWxKZcEv1Q2okLjYLc4w==";
+        };
+        _vcVFeTsR = {
+            "id" = "vcVFeTsR";
+            "file" = "villagertradingoverhanful-0.3.0.264-neoforge-26.4.jar";
+            "hash" = "sha512-fJD2MVDN7AoJC032Rbk8TnJ/+eg3gCSCfRnAwfgj6KHxyAlXRt/q/QUss5gw2ZPbRFu7vrIwXkibWXvk/WsTpQ==";
+        };
     in {
         "3zRiV3OF" = _3zRiV3OF;
         "JNpJDnVA" = _JNpJDnVA;
@@ -200,17 +210,21 @@ let
         "ReOzZQ5Z" = _ReOzZQ5Z;
         "7a7FxHJg" = _7a7FxHJg;
         "ciLrW389" = _ciLrW389;
+        "egpOIvTU" = _egpOIvTU;
+        "vcVFeTsR" = _vcVFeTsR;
         "fabric-26.2" = _73u1TbYS;
         "fabric-26.1.2" = _73u1TbYS;
         "fabric-1.21.11" = _mLLsvVYX;
         "fabric-1.21.1" = _lhT18VbS;
         "fabric-1.20.1" = _ya434m6c;
         "fabric-26.3" = _7a7FxHJg;
+        "fabric-26.4" = _egpOIvTU;
         "neoforge-26.2" = _ReOzZQ5Z;
         "neoforge-26.1.2" = _ReOzZQ5Z;
         "neoforge-1.21.11" = _lCnGdG1e;
         "neoforge-1.21.1" = _Pdj2mGPo;
         "neoforge-26.3" = _ciLrW389;
+        "neoforge-26.4" = _vcVFeTsR;
         "forge-1.20.1" = _oIx7i7Ix;
         "pkg-v0.1.0-fabric-mc26.2" = _3zRiV3OF;
         "pkg-v0.1.0-fabric-mc26.1.2" = _JNpJDnVA;
@@ -235,7 +249,8 @@ let
         "pkg-0.2.1.12111" = _lCnGdG1e;
         "pkg-0.2.1.2612" = _ReOzZQ5Z;
         "pkg-0.2.1.263" = _ciLrW389;
-        "default" = _ciLrW389;
+        "pkg-0.3.0.264" = _vcVFeTsR;
+        "default" = _vcVFeTsR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-trading-overhaul";

@@ -151,6 +151,21 @@ let
             "file" = "CraftableChainmailArmor-fabric-26.3-3.4.1.jar";
             "hash" = "sha512-J4o1cZ1whB1BK7T+3RlQygA3p5csGpzOYUbpCR4K28fQv0k9roaWWZKSdZbXDFOHaA8IEd2LV96jEsf2DJ3Qpg==";
         };
+        _ipsTf8nE = {
+            "id" = "ipsTf8nE";
+            "file" = "CraftableChainmailArmor-neoforge-26.4-3.4.2.jar";
+            "hash" = "sha512-K/e2/bEUl+E/GpnFPUAunZ1+Cc9nUi6wOwO4qsMWZapCSjJ+T4mKyc8854WY4t/sJHY89/DOx0kRtyKe9o6S5Q==";
+        };
+        _QyjbhAzy = {
+            "id" = "QyjbhAzy";
+            "file" = "CraftableChainmailArmor-forge-26.4-3.4.2.jar";
+            "hash" = "sha512-ArVYJzseZrJ8Gelrptym57mQrdNz9qvUVn95E4a/1TInH4JbbFYCeqUwk+ixKIEIL031sDsVgGuzix7uSaOfNg==";
+        };
+        _YiKv5TUK = {
+            "id" = "YiKv5TUK";
+            "file" = "CraftableChainmailArmor-fabric-26.4-3.4.2.jar";
+            "hash" = "sha512-B2YWkaY/k+bcqra7CFQGq9pov3DgwV+bI1rh4VfjxTfykCFOqDeIV5XzTxtkNmzXvRcS/INH30HcS8RECOSkyA==";
+        };
     in {
         "zYscpoIM" = _zYscpoIM;
         "6dYy3vR6" = _6dYy3vR6;
@@ -182,6 +197,9 @@ let
         "goBlcG0O" = _goBlcG0O;
         "soWW8Z9d" = _soWW8Z9d;
         "I75qXBzp" = _I75qXBzp;
+        "ipsTf8nE" = _ipsTf8nE;
+        "QyjbhAzy" = _QyjbhAzy;
+        "YiKv5TUK" = _YiKv5TUK;
         "forge-1.20.1" = _zYscpoIM;
         "forge-1.20.2" = _hH0LIFxC;
         "forge-1.20.4" = _1g1uT1uV;
@@ -193,6 +211,7 @@ let
         "forge-1.21.11" = _xWKCBPhx;
         "forge-26.1.2" = _YITvnHqS;
         "forge-26.3" = _soWW8Z9d;
+        "forge-26.4" = _QyjbhAzy;
         "fabric-1.20.1" = _6dYy3vR6;
         "fabric-1.20.2" = _6o2idHmE;
         "fabric-1.20.4" = _oSt9hrY8;
@@ -204,6 +223,7 @@ let
         "fabric-1.21.11" = _MM28eWti;
         "fabric-26.1.2" = _nqtjrFNb;
         "fabric-26.3" = _I75qXBzp;
+        "fabric-26.4" = _YiKv5TUK;
         "neoforge-1.20.4" = _wGqEzXId;
         "neoforge-1.21" = _wsRfaoxh;
         "neoforge-1.21.1" = _GoZGuozP;
@@ -212,6 +232,7 @@ let
         "neoforge-1.21.11" = _xEqd7ee9;
         "neoforge-26.1.2" = _fVTPlIUr;
         "neoforge-26.3" = _goBlcG0O;
+        "neoforge-26.4" = _ipsTf8nE;
         "pkg-3.2.1" = _zYscpoIM;
         "pkg-1.6.4" = _6dYy3vR6;
         "pkg-3.2.2" = _hH0LIFxC;
@@ -233,7 +254,8 @@ let
         "pkg-1.21.11-1.7.3" = _MM28eWti;
         "pkg-3.4.0" = _nqtjrFNb;
         "pkg-3.4.1" = _I75qXBzp;
-        "default" = _I75qXBzp;
+        "pkg-3.4.2" = _YiKv5TUK;
+        "default" = _YiKv5TUK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-craft-chainmail-armor";

@@ -251,6 +251,11 @@ let
             "file" = "dota-3.0.1-fabric-26.4.jar";
             "hash" = "sha512-guW5QIeLqIZdwaPKnxU0Svh+yQYFjOSi/mFuEa5Y+WS0oDT5NmLvA7mZ6ufWFUvDn7ANck8DvIPRrZD86L38Wg==";
         };
+        _vvxjyCK0 = {
+            "id" = "vvxjyCK0";
+            "file" = "dota-3.0.8-fabric-26.4.jar";
+            "hash" = "sha512-3Xx9WGIRiQnZ6XTAw6QuHuT0A2vPpJl/IPk5IRCjRHZ4gXXl8DKOvGIwN0hGEhJIDhGpMQrjw41GdBzFQcW+xA==";
+        };
     in {
         "FxfKCjZL" = _FxfKCjZL;
         "KSkNz46Z" = _KSkNz46Z;
@@ -302,9 +307,10 @@ let
         "yspO7gbP" = _yspO7gbP;
         "POTyEAwJ" = _POTyEAwJ;
         "YvhziIue" = _YvhziIue;
+        "vvxjyCK0" = _vvxjyCK0;
         "forge-1.20.1" = _IZudskXn;
         "fabric-26.3" = _POTyEAwJ;
-        "fabric-26.4" = _YvhziIue;
+        "fabric-26.4" = _vvxjyCK0;
         "pkg-0.4.2" = _FxfKCjZL;
         "pkg-0.5.4" = _KSkNz46Z;
         "pkg-0.5.5" = _7ReZEdKN;
@@ -355,7 +361,8 @@ let
         "pkg-2.4.2" = _yspO7gbP;
         "pkg-2.5.1" = _POTyEAwJ;
         "pkg-3.0.1" = _YvhziIue;
-        "default" = _YvhziIue;
+        "pkg-3.0.8" = _vvxjyCK0;
+        "default" = _vvxjyCK0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dota.rg";

@@ -186,6 +186,11 @@ let
             "file" = "wetland_whimsy-2.1.1-1.21.1.jar";
             "hash" = "sha512-5Z2tEzpqVhmkfn327eMl4UW/HMHrKwfEjG1+PhXEevXXw9S1u0Tqq6o5ddq+6UFjcustx93omUdAPUgpT6Vi1g==";
         };
+        _kd6KuqlY = {
+            "id" = "kd6KuqlY";
+            "file" = "wetland_whimsy-2.1.2-1.21.1.jar";
+            "hash" = "sha512-Id9WbBWxdAE9RMW/w01orlJoVVf/E7CQF32BoopQJt6r/Oai81IDYmJGR4WNDHZeFdhYNXhbckdfVXqwdr/1SQ==";
+        };
     in {
         "IibNIf62" = _IibNIf62;
         "9HxM5iIZ" = _9HxM5iIZ;
@@ -224,7 +229,8 @@ let
         "nJipj2lk" = _nJipj2lk;
         "rSs37OB4" = _rSs37OB4;
         "o2TwO0CE" = _o2TwO0CE;
-        "neoforge-1.21.1" = _o2TwO0CE;
+        "kd6KuqlY" = _kd6KuqlY;
+        "neoforge-1.21.1" = _kd6KuqlY;
         "neoforge-1.20.1" = _OtmA6Gy5;
         "forge-1.20.1" = _AEk8W7Wy;
         "pkg-0.1" = _IibNIf62;
@@ -264,7 +270,8 @@ let
         "pkg-2.0.4-1.21.1" = _nJipj2lk;
         "pkg-2.1.0-1.21.1" = _rSs37OB4;
         "pkg-2.1.1-1.21.1" = _o2TwO0CE;
-        "default" = _o2TwO0CE;
+        "pkg-2.1.2-1.21.1" = _kd6KuqlY;
+        "default" = _kd6KuqlY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wetland-whimsy";

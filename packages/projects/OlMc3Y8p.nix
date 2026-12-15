@@ -266,6 +266,16 @@ let
             "file" = "avomod2-1.5.7+1.21.11.jar";
             "hash" = "sha512-T1wmpzjtwJF9S5QPjOE5qHl0VeH+/FIn5W7zr0T6eZYF9Gx+upQUHcnKOV+szO1MLRZP/Lat7xVyuxQ4fdUtfw==";
         };
+        _CEztjep4 = {
+            "id" = "CEztjep4";
+            "file" = "avomod2-1.6.0-beta.1+1.21.11.jar";
+            "hash" = "sha512-Xw9RLTSiQElxwp/hkJyMJtYCaF6FPCB0FP7p4Ni6WzXSPHnb8WZvHzC7rdaMWTqQxd19br8+5E/RvowEmwlCpA==";
+        };
+        _Zmuejquf = {
+            "id" = "Zmuejquf";
+            "file" = "avomod2-1.6.0+26.4.jar";
+            "hash" = "sha512-dC9VNoV8UNNhbUqKzvlnXkY6X8ZRfeIv4bVNFCxtw+QvTzbEvvNA5Dxy+jMLSuDyCInjn7DgmGxaLKFPxxNgiA==";
+        };
     in {
         "VkfTTY8C" = _VkfTTY8C;
         "admXSfXS" = _admXSfXS;
@@ -320,6 +330,8 @@ let
         "B15MCArB" = _B15MCArB;
         "eKrFp2Kx" = _eKrFp2Kx;
         "us9i0B1M" = _us9i0B1M;
+        "CEztjep4" = _CEztjep4;
+        "Zmuejquf" = _Zmuejquf;
         "fabric-1.18.2" = _oVqW2yF1;
         "fabric-1.19.3" = _BS64bBgJ;
         "fabric-1.19.4" = _e6hXyLER;
@@ -327,7 +339,8 @@ let
         "fabric-1.21" = _LFoQvrpE;
         "fabric-1.21.1" = _lC9fvqYT;
         "fabric-1.21.4" = _2ET0Hx8f;
-        "fabric-1.21.11" = _us9i0B1M;
+        "fabric-1.21.11" = _CEztjep4;
+        "fabric-26.4" = _Zmuejquf;
         "forge-1.12.2" = _admXSfXS;
         "pkg-1.0.0" = _VkfTTY8C;
         "pkg-1.6.6" = _admXSfXS;
@@ -382,7 +395,9 @@ let
         "pkg-1.5.5+1.21.11" = _B15MCArB;
         "pkg-1.5.6+1.21.11" = _eKrFp2Kx;
         "pkg-1.5.7+1.21.11" = _us9i0B1M;
-        "default" = _us9i0B1M;
+        "pkg-1.6.0-beta.1+1.21.11" = _CEztjep4;
+        "pkg-1.6.0+26.4" = _Zmuejquf;
+        "default" = _Zmuejquf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "avomod";

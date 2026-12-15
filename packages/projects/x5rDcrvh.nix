@@ -141,6 +141,16 @@ let
             "file" = "skull-portable-1.3.4-mc26.3.jar";
             "hash" = "sha512-t6MA2cFqvts0QEOpe5bWjhr2TLa59YkIxaLh+vdYkw6TnBaoVanbILHwW7Q6Ti2rGeXePdoyO45UCQyDjscSng==";
         };
+        _fHJ935CJ = {
+            "id" = "fHJ935CJ";
+            "file" = "Skull+[Portable]+v1.3.5-mc26.4.zip";
+            "hash" = "sha512-HPDwXzxlENvu8h0CT+ZAoSZiX70CoFowem0EcYPXgq27MjXIKpTNSgurT2m4pjBv9I7eOvoAPTPQ7tvTQ2DwpA==";
+        };
+        _rMQuhW6b = {
+            "id" = "rMQuhW6b";
+            "file" = "skull-portable-1.3.5-mc26.4.jar";
+            "hash" = "sha512-hezWLgWw1ZjqeLhtM2pwnUw71K3PXFB2XFscEM9N99oDT+H8E+A5NliBCmXbV08wqpgO6VVE9HyRM+JAHXixMA==";
+        };
     in {
         "DWTBy4tI" = _DWTBy4tI;
         "dXNpAvxG" = _dXNpAvxG;
@@ -170,6 +180,8 @@ let
         "B2zjsmvY" = _B2zjsmvY;
         "iVVgIoCY" = _iVVgIoCY;
         "pZIp2fjv" = _pZIp2fjv;
+        "fHJ935CJ" = _fHJ935CJ;
+        "rMQuhW6b" = _rMQuhW6b;
         "datapack-1.19" = _DWTBy4tI;
         "datapack-1.19.1" = _DWTBy4tI;
         "datapack-1.19.2" = _DWTBy4tI;
@@ -198,6 +210,7 @@ let
         "datapack-26.1.2" = _R1bwjhSS;
         "datapack-26.2" = _Ko0EIODV;
         "datapack-26.3" = _iVVgIoCY;
+        "datapack-26.4" = _fHJ935CJ;
         "fabric-1.21" = _Y1LagbDB;
         "fabric-1.21.1" = _Y1LagbDB;
         "fabric-1.21.2" = _8vzoJ9dy;
@@ -215,6 +228,7 @@ let
         "fabric-26.1.2" = _HSrHhJRQ;
         "fabric-26.2" = _B2zjsmvY;
         "fabric-26.3" = _pZIp2fjv;
+        "fabric-26.4" = _rMQuhW6b;
         "forge-1.21" = _Y1LagbDB;
         "forge-1.21.1" = _Y1LagbDB;
         "forge-1.21.2" = _8vzoJ9dy;
@@ -232,6 +246,7 @@ let
         "forge-26.1.2" = _HSrHhJRQ;
         "forge-26.2" = _B2zjsmvY;
         "forge-26.3" = _pZIp2fjv;
+        "forge-26.4" = _rMQuhW6b;
         "quilt-1.21" = _Y1LagbDB;
         "quilt-1.21.1" = _Y1LagbDB;
         "quilt-1.21.2" = _8vzoJ9dy;
@@ -249,6 +264,7 @@ let
         "quilt-26.1.2" = _HSrHhJRQ;
         "quilt-26.2" = _B2zjsmvY;
         "quilt-26.3" = _pZIp2fjv;
+        "quilt-26.4" = _rMQuhW6b;
         "neoforge-1.21.2" = _8vzoJ9dy;
         "neoforge-1.21.3" = _8vzoJ9dy;
         "neoforge-1.21.4" = _6zN5hzlh;
@@ -264,6 +280,7 @@ let
         "neoforge-26.1.2" = _HSrHhJRQ;
         "neoforge-26.2" = _B2zjsmvY;
         "neoforge-26.3" = _pZIp2fjv;
+        "neoforge-26.4" = _rMQuhW6b;
         "pkg-1.0" = _DWTBy4tI;
         "pkg-1.1" = _dXNpAvxG;
         "pkg-1.1+1.20.4" = _V54kMtlS;
@@ -292,7 +309,9 @@ let
         "pkg-1.3.3-mc26.2+mod" = _B2zjsmvY;
         "pkg-1.3.4-mc26.3" = _iVVgIoCY;
         "pkg-1.3.4-mc26.3+mod" = _pZIp2fjv;
-        "default" = _pZIp2fjv;
+        "pkg-1.3.5-mc26.4" = _fHJ935CJ;
+        "pkg-1.3.5-mc26.4+mod" = _rMQuhW6b;
+        "default" = _rMQuhW6b;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skull-portable";

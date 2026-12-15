@@ -211,6 +211,11 @@ let
             "file" = "nomansland-1.6.3.jar";
             "hash" = "sha512-RM2UiIBS6K880fvj2PKG3wGnz0Kj5yOuFKHL5LH1lZePQZYCykhvYwYxpQmBDBdDd8zFETDfmYrjm7lJDAR+7w==";
         };
+        _x0xKFDQh = {
+            "id" = "x0xKFDQh";
+            "file" = "nomansland-1.6.4.jar";
+            "hash" = "sha512-Tx3/I9aRM8+q2iM6TY4Y/+7SdPiN3TkFRjKjWsHR96kkOw1v/y/E841V+ylYlYoT4n24pKhOSB2+tmvSLON1Fw==";
+        };
     in {
         "OoSaqdTf" = _OoSaqdTf;
         "K7mVhRJW" = _K7mVhRJW;
@@ -254,7 +259,8 @@ let
         "Ekx60B7F" = _Ekx60B7F;
         "yDQCtLNp" = _yDQCtLNp;
         "xEOvRePP" = _xEOvRePP;
-        "neoforge-1.21.1" = _xEOvRePP;
+        "x0xKFDQh" = _x0xKFDQh;
+        "neoforge-1.21.1" = _x0xKFDQh;
         "pkg-1.0.0" = _OoSaqdTf;
         "pkg-1.0.1" = _K7mVhRJW;
         "pkg-1.0.2" = _3Yojt7zR;
@@ -297,7 +303,8 @@ let
         "pkg-1.6.1" = _Ekx60B7F;
         "pkg-1.6.2" = _yDQCtLNp;
         "pkg-1.6.3" = _xEOvRePP;
-        "default" = _xEOvRePP;
+        "pkg-1.6.4" = _x0xKFDQh;
+        "default" = _x0xKFDQh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-mans-land";

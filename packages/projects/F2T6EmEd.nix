@@ -66,6 +66,16 @@ let
             "file" = "coordscoordscoords-26.4-snapshot-10.jar";
             "hash" = "sha512-4gwLqlou1GWSzUr1L34HaorwPl5Dv7f+4olEEF9s4lTET3RI61VtKlue8Gf85yd3sNxwcDrG84xTPPpEr5+yhA==";
         };
+        _3YoNdlbi = {
+            "id" = "3YoNdlbi";
+            "file" = "CoordsCoordsCoords.zip";
+            "hash" = "sha512-17wprR49y504KlrQb0aJewpy2umNN0zTzvJaIbCC+CoBVaMH5xfDUUQD6UAkUuIdRppKQ6VE4qu3FVbzsdYh3w==";
+        };
+        _L0uGwQvJ = {
+            "id" = "L0uGwQvJ";
+            "file" = "coordscoordscoords-26.4.1-rc-1.jar";
+            "hash" = "sha512-RmGYjnmUxuA2X3ytJKfL0qaDY9D5sDlum15HF6RCsofr9i52/nra4bQ72dp1LFTR6BxIsnZeWIt1r7jOzzHO7w==";
+        };
     in {
         "bDwkKEAi" = _bDwkKEAi;
         "ENSQmh9N" = _ENSQmh9N;
@@ -80,6 +90,8 @@ let
         "VaFoJCYI" = _VaFoJCYI;
         "wemcKrAr" = _wemcKrAr;
         "q0obLvDW" = _q0obLvDW;
+        "3YoNdlbi" = _3YoNdlbi;
+        "L0uGwQvJ" = _L0uGwQvJ;
         "datapack-1.21.3" = _bDwkKEAi;
         "datapack-1.21.4" = _F04fclyw;
         "datapack-1.21.5-pre3" = _ENSQmh9N;
@@ -96,30 +108,40 @@ let
         "datapack-26.2-snapshot-6" = _7s9iLyW8;
         "datapack-26.3" = _wemcKrAr;
         "datapack-26.4-snapshot-10" = _wemcKrAr;
+        "datapack-26.4" = _3YoNdlbi;
+        "datapack-26.4.1-rc-1" = _3YoNdlbi;
         "fabric-1.21.9" = _VaFoJCYI;
         "fabric-26.1.2" = _VaFoJCYI;
         "fabric-26.2-snapshot-5" = _VaFoJCYI;
         "fabric-26.2-snapshot-6" = _VaFoJCYI;
         "fabric-26.3" = _q0obLvDW;
         "fabric-26.4-snapshot-10" = _q0obLvDW;
+        "fabric-26.4" = _L0uGwQvJ;
+        "fabric-26.4.1-rc-1" = _L0uGwQvJ;
         "forge-1.21.9" = _VaFoJCYI;
         "forge-26.1.2" = _VaFoJCYI;
         "forge-26.2-snapshot-5" = _VaFoJCYI;
         "forge-26.2-snapshot-6" = _VaFoJCYI;
         "forge-26.3" = _q0obLvDW;
         "forge-26.4-snapshot-10" = _q0obLvDW;
+        "forge-26.4" = _L0uGwQvJ;
+        "forge-26.4.1-rc-1" = _L0uGwQvJ;
         "neoforge-1.21.9" = _VaFoJCYI;
         "neoforge-26.1.2" = _VaFoJCYI;
         "neoforge-26.2-snapshot-5" = _VaFoJCYI;
         "neoforge-26.2-snapshot-6" = _VaFoJCYI;
         "neoforge-26.3" = _q0obLvDW;
         "neoforge-26.4-snapshot-10" = _q0obLvDW;
+        "neoforge-26.4" = _L0uGwQvJ;
+        "neoforge-26.4.1-rc-1" = _L0uGwQvJ;
         "quilt-1.21.9" = _VaFoJCYI;
         "quilt-26.1.2" = _VaFoJCYI;
         "quilt-26.2-snapshot-5" = _VaFoJCYI;
         "quilt-26.2-snapshot-6" = _VaFoJCYI;
         "quilt-26.3" = _q0obLvDW;
         "quilt-26.4-snapshot-10" = _q0obLvDW;
+        "quilt-26.4" = _L0uGwQvJ;
+        "quilt-26.4.1-rc-1" = _L0uGwQvJ;
         "pkg-0.1" = _bDwkKEAi;
         "pkg-0.1.snapshot1.21.5-rc2" = _ENSQmh9N;
         "pkg-0.2" = _oaFdqN5U;
@@ -133,7 +155,9 @@ let
         "pkg-26.2-snapshot-6+mod" = _VaFoJCYI;
         "pkg-26.4-snapshot-10" = _wemcKrAr;
         "pkg-26.4-snapshot-10+mod" = _q0obLvDW;
-        "default" = _q0obLvDW;
+        "pkg-26.4.1-rc-1" = _3YoNdlbi;
+        "pkg-26.4.1-rc-1+mod" = _L0uGwQvJ;
+        "default" = _L0uGwQvJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coordscoordscoords";

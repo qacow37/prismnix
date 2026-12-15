@@ -111,6 +111,16 @@ let
             "file" = "sheepvariety-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-v2KfNdZNhvvII/vQQaaiARNQLCd3UqDT38AlPgz+6bz07Bhodws6fe+NT9+eYxaszZjIc7KbE2/jzCnQL9oZIw==";
         };
+        _y27c1q15 = {
+            "id" = "y27c1q15";
+            "file" = "sheepvariety-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-vKQnTdi0T8cDGex+rCRlGXOxpvGiFEU4giGJDXwoIestatp1X9zoxW4N7eQw5iFTyqBpe4TvHy9u8kKwmtycbQ==";
+        };
+        _nGC9SzTD = {
+            "id" = "nGC9SzTD";
+            "file" = "sheepvariety-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-AApnuwue2VjNNx82vjFXphIa2VBxbe53ziZRi6eKhbWlUbmeRtz4Fklj1CcpN/X5hyOFqiP7XoiM+ERleTrqBw==";
+        };
     in {
         "Qnrr8De4" = _Qnrr8De4;
         "3rD6u2JD" = _3rD6u2JD;
@@ -134,6 +144,8 @@ let
         "72mMPqea" = _72mMPqea;
         "ODEmdVMP" = _ODEmdVMP;
         "XjailbMC" = _XjailbMC;
+        "y27c1q15" = _y27c1q15;
+        "nGC9SzTD" = _nGC9SzTD;
         "fabric-1.21.4" = _Qnrr8De4;
         "fabric-1.21.5" = _B3Vz4jOj;
         "fabric-1.21.6" = _zCz6a3nQ;
@@ -147,6 +159,7 @@ let
         "fabric-26.1.2" = _OlDUi589;
         "fabric-26.2" = _72mMPqea;
         "fabric-26.3" = _ODEmdVMP;
+        "fabric-26.4" = _y27c1q15;
         "neoforge-1.21.4" = _3rD6u2JD;
         "neoforge-1.21.5" = _TFMO27dK;
         "neoforge-1.21.6" = _DCWoNbI4;
@@ -160,6 +173,7 @@ let
         "neoforge-26.1.2" = _5GvkCTF6;
         "neoforge-26.2" = _tb9jeKEG;
         "neoforge-26.3" = _XjailbMC;
+        "neoforge-26.4" = _nGC9SzTD;
         "pkg-v21.4.0-1.21.4-Fabric" = _Qnrr8De4;
         "pkg-v21.4.0-1.21.4-NeoForge" = _3rD6u2JD;
         "pkg-v21.5.0-1.21.5-Fabric" = _B3Vz4jOj;
@@ -176,7 +190,8 @@ let
         "pkg-26.1.0" = _OlDUi589;
         "pkg-26.2.0" = _72mMPqea;
         "pkg-26.3.0" = _XjailbMC;
-        "default" = _XjailbMC;
+        "pkg-26.4.0" = _nGC9SzTD;
+        "default" = _nGC9SzTD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sheep-variety";
