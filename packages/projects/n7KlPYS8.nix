@@ -71,6 +71,11 @@ let
             "file" = "Titles-1.20.1-3.8.5.jar";
             "hash" = "sha512-TmFOuxwnNfPm04KyCCnRAfeWsSMHeIaUiDu/179dR45FlTYlaZmCCf1LK5x+WoUhYhqWPIXf7ZUcNc0z9JxcvQ==";
         };
+        _prAVeDba = {
+            "id" = "prAVeDba";
+            "file" = "Titles-1.20.6-3.9.0.jar";
+            "hash" = "sha512-TCVmv+r/1PrYrgszNN5Ia6jBOa7KfP5DSDaQCHC3ntpR0diZhU77PHNpS8MHQqCDDpZgpXot0QJH2NYhpClAeg==";
+        };
     in {
         "RhqcJudN" = _RhqcJudN;
         "WRcGzhfF" = _WRcGzhfF;
@@ -86,11 +91,13 @@ let
         "9Iv16dVf" = _9Iv16dVf;
         "bEC3gCyE" = _bEC3gCyE;
         "EPzo4qoF" = _EPzo4qoF;
+        "prAVeDba" = _prAVeDba;
         "forge-1.16.5" = _RhqcJudN;
         "forge-1.18.2" = _Ylikbuz1;
         "forge-1.19.2" = _YffGJapb;
         "forge-1.19.4" = _wdMtdtGe;
         "forge-1.20.1" = _EPzo4qoF;
+        "forge-1.20.6" = _prAVeDba;
         "pkg-1.16.5-3.4.4" = _RhqcJudN;
         "pkg-1.18.2-3.5.1" = _WRcGzhfF;
         "pkg-1.18.2-3.5.2" = _Ylikbuz1;
@@ -104,7 +111,8 @@ let
         "pkg-1.20.1-3.8.3" = _s49DJVR6;
         "pkg-1.20.1-3.8.4" = _9Iv16dVf;
         "pkg-1.20.1-3.8.5" = _EPzo4qoF;
-        "default" = _EPzo4qoF;
+        "pkg-1.20.6-3.9.0" = _prAVeDba;
+        "default" = _prAVeDba;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "titles";

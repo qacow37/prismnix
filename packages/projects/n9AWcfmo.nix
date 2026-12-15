@@ -96,6 +96,21 @@ let
             "file" = "adventureitemstats-neoforge-0.9.0.jar";
             "hash" = "sha512-Uex7WbY+sGr7pjtxw0GSiOmhVikJWdVwmS4N+CFT19uR0qgBGbv3M2fsIwKpBS7aWXfCAnAn8lOR+8C8CYrkVg==";
         };
+        _mK5JbYMe = {
+            "id" = "mK5JbYMe";
+            "file" = "adventureitemstats-fabric-0.10.0.jar";
+            "hash" = "sha512-7vVC7+VaoBOzk48kB2teYuk7vd7fzfALFOyuEpYZ6lAujh1bY3lzVK0Hs0ZFbpmG0vxA7al3umJb+XAUi+Y7VQ==";
+        };
+        _I3J0EILw = {
+            "id" = "I3J0EILw";
+            "file" = "adventureitemstats-forge-0.10.0.jar";
+            "hash" = "sha512-veu1rIvV/jHR0VoGKU8L2HZ6Xi7Yjgqe+fIvGCX9q/RBIuecOPQHWgVfe9L7YnkpPI07V5TIfga5LLesEj0yxg==";
+        };
+        _VzQ0kQGS = {
+            "id" = "VzQ0kQGS";
+            "file" = "adventureitemstats-neoforge-0.10.0.jar";
+            "hash" = "sha512-N8d9C6zPxWeafilaxXz9TCY6yR16YypLIjTDQIsXBF/BBQnBnlyMucYM55eCskVXMtu790j5e+gzLn5s77Pcvg==";
+        };
     in {
         "rhQ1iNC2" = _rhQ1iNC2;
         "ZpcBQ6Ba" = _ZpcBQ6Ba;
@@ -116,9 +131,12 @@ let
         "Tm38miqU" = _Tm38miqU;
         "J8ZCThLO" = _J8ZCThLO;
         "yUhOzbfR" = _yUhOzbfR;
-        "forge-1.21.1" = _J8ZCThLO;
-        "fabric-1.21.1" = _Tm38miqU;
-        "neoforge-1.21.1" = _yUhOzbfR;
+        "mK5JbYMe" = _mK5JbYMe;
+        "I3J0EILw" = _I3J0EILw;
+        "VzQ0kQGS" = _VzQ0kQGS;
+        "forge-1.21.1" = _I3J0EILw;
+        "fabric-1.21.1" = _mK5JbYMe;
+        "neoforge-1.21.1" = _VzQ0kQGS;
         "pkg-0.1.0" = _rhQ1iNC2;
         "pkg-v0.2.0+fabric" = _ZpcBQ6Ba;
         "pkg-v0.2.0+forge" = _PBnWzMS8;
@@ -138,7 +156,10 @@ let
         "pkg-v0.9.0+fabric" = _Tm38miqU;
         "pkg-v0.9.0+forge" = _J8ZCThLO;
         "pkg-v0.9.0+neoforge" = _yUhOzbfR;
-        "default" = _yUhOzbfR;
+        "pkg-v0.10.0+fabric" = _mK5JbYMe;
+        "pkg-v0.10.0+forge" = _I3J0EILw;
+        "pkg-v0.10.0+neoforge" = _VzQ0kQGS;
+        "default" = _VzQ0kQGS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adventure-items-stats";

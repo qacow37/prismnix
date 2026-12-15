@@ -61,6 +61,21 @@ let
             "file" = "OreLibrary-neoforge-1.21.1-1.3.0.jar";
             "hash" = "sha512-a2kt6C1aDdZW1UYeTubb+33/IvXEc4HN+x4igZhthqNJ3BJbLngeyRsHSxDG9zrJkyCkdI428ws5OR+bMtFnEg==";
         };
+        _KkzF0WOL = {
+            "id" = "KkzF0WOL";
+            "file" = "OreLibrary-forge-26.4-1.3.3.jar";
+            "hash" = "sha512-LZ8w9XqaqOvGuD8oeu10Je6uwI04xoePTfRGQHp12+ylgeAja5cdeW9KyHPvPOQaQbh6aEYmwUjWw8+9FtwMzw==";
+        };
+        _zaY0adfD = {
+            "id" = "zaY0adfD";
+            "file" = "OreLibrary-fabric-26.4-1.3.3.jar";
+            "hash" = "sha512-+TTQ8iZVgbX1pGtHpxVThJjLqM/aM87AT611YZyPvaC1JrxpFnkVBeu3fgi/pyrIGToe4J6lHeN+8L4uVlVl9g==";
+        };
+        _1LESIIPW = {
+            "id" = "1LESIIPW";
+            "file" = "OreLibrary-neoforge-26.4-1.3.3.jar";
+            "hash" = "sha512-CJ3iFBC/s0xm5U6GQ8Uf38iAzvkYe27jUgVIiOZFnwiMj2tVwoC1kva8XI7OI9meo4tVDP+Jj8SRsuBHkby23g==";
+        };
     in {
         "Xwz4Q16M" = _Xwz4Q16M;
         "ALQKtdwe" = _ALQKtdwe;
@@ -74,25 +89,32 @@ let
         "6MFvdb5C" = _6MFvdb5C;
         "J1jiNawQ" = _J1jiNawQ;
         "Dc6cPXFY" = _Dc6cPXFY;
+        "KkzF0WOL" = _KkzF0WOL;
+        "zaY0adfD" = _zaY0adfD;
+        "1LESIIPW" = _1LESIIPW;
         "forge-1.19.2" = _Xwz4Q16M;
         "forge-1.20.1" = _ALQKtdwe;
         "forge-1.20.2" = _QpO7Xslt;
         "forge-26.3" = _aB3sS3HD;
         "forge-26.1.2" = _sQMOd04O;
         "forge-1.21.1" = _6MFvdb5C;
+        "forge-26.4" = _KkzF0WOL;
         "fabric-26.3" = _X5IwRIiw;
         "fabric-26.1.2" = _jK4fQ2vb;
         "fabric-1.21.1" = _J1jiNawQ;
+        "fabric-26.4" = _zaY0adfD;
         "neoforge-26.3" = _wG6QsySx;
         "neoforge-26.1.2" = _CcOdWmUZ;
         "neoforge-1.21.1" = _Dc6cPXFY;
+        "neoforge-26.4" = _1LESIIPW;
         "pkg-1.1.8" = _Xwz4Q16M;
         "pkg-1.2.1" = _ALQKtdwe;
         "pkg-1.2.2" = _QpO7Xslt;
         "pkg-1.3.2" = _wG6QsySx;
         "pkg-1.3.1" = _jK4fQ2vb;
         "pkg-1.3.0" = _Dc6cPXFY;
-        "default" = _Dc6cPXFY;
+        "pkg-1.3.3" = _1LESIIPW;
+        "default" = _1LESIIPW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "orelibrary";

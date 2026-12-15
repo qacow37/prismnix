@@ -71,6 +71,11 @@ let
             "file" = "expall-1.0.9.jar";
             "hash" = "sha512-PgB31ScO7tFFRsDvbDl1Oc/WkDPwpT4Dhnda+qXaX9xE4S6xJUbkVl04+oIScvq7buKHFTP9kmJNUZOXlrBz5Q==";
         };
+        _M6wRqtQ5 = {
+            "id" = "M6wRqtQ5";
+            "file" = "expall-1.1.0.jar";
+            "hash" = "sha512-n2BbmgRrZdlevn6DCAbUKLzrW5TtIzJW5wuJ4oTPuqsdPZtic1ZWAoaau5nBB/H6Xb31YX6isPhho/JT8zkK2g==";
+        };
     in {
         "5HFqweSj" = _5HFqweSj;
         "rvVTubkt" = _rvVTubkt;
@@ -86,7 +91,8 @@ let
         "cmRE0O6A" = _cmRE0O6A;
         "jbm4xpVw" = _jbm4xpVw;
         "UiDo37ak" = _UiDo37ak;
-        "fabric-1.21.1" = _UiDo37ak;
+        "M6wRqtQ5" = _M6wRqtQ5;
+        "fabric-1.21.1" = _M6wRqtQ5;
         "neoforge-1.21.1" = _jbm4xpVw;
         "pkg-1.0.0" = _5HFqweSj;
         "pkg-1.0.1" = _rvVTubkt;
@@ -99,7 +105,8 @@ let
         "pkg-1.0.7" = _BCtJk48g;
         "pkg-1.0.8" = _jbm4xpVw;
         "pkg-1.0.9" = _UiDo37ak;
-        "default" = _UiDo37ak;
+        "pkg-1.1.0" = _M6wRqtQ5;
+        "default" = _M6wRqtQ5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exp-all";

@@ -411,6 +411,16 @@ let
             "file" = "bluemapsignmarkers-26.3-1.0.1.89.jar";
             "hash" = "sha512-z23iErG9+bBX7Vo0+BfJ4SqiNh6Xg6DjvXuDzjApsAVhXCprUvc5Fxwn9g1Ye931LoOs5IUKLqTCkaz3qtPFpQ==";
         };
+        _PZOzT0BR = {
+            "id" = "PZOzT0BR";
+            "file" = "bluemapsignmarkers-26.4-1.0.1.90-alpha.jar";
+            "hash" = "sha512-E+LFPbureouTeLmLXIfgkwi3O/IFGEDbm/3+KECez1oNfPPklS8/ufUY13/6HR8nbPJ2AW4ISUI16clSVclGbw==";
+        };
+        _4bDGEtmW = {
+            "id" = "4bDGEtmW";
+            "file" = "bluemapsignmarkers-26.4-1.0.1.91-beta.jar";
+            "hash" = "sha512-E+LFPbureouTeLmLXIfgkwi3O/IFGEDbm/3+KECez1oNfPPklS8/ufUY13/6HR8nbPJ2AW4ISUI16clSVclGbw==";
+        };
     in {
         "1iG2EUti" = _1iG2EUti;
         "HCISrHli" = _HCISrHli;
@@ -494,6 +504,8 @@ let
         "mIGboCLs" = _mIGboCLs;
         "bl7NEtya" = _bl7NEtya;
         "qZJzMzBN" = _qZJzMzBN;
+        "PZOzT0BR" = _PZOzT0BR;
+        "4bDGEtmW" = _4bDGEtmW;
         "fabric-1.20" = _FWCxQJGx;
         "fabric-1.20.1" = _FWCxQJGx;
         "fabric-1.21" = _xsq8wY3e;
@@ -510,6 +522,7 @@ let
         "fabric-26.1.2" = _154BVJst;
         "fabric-26.2" = _mIGboCLs;
         "fabric-26.3" = _qZJzMzBN;
+        "fabric-26.4" = _4bDGEtmW;
         "pkg-1.20.1-0.0.2.4-alpha" = _1iG2EUti;
         "pkg-1.20.1-0.0.2.5" = _HCISrHli;
         "pkg-1.20.1-0.0.3.6" = _kcjHLYkE;
@@ -592,7 +605,9 @@ let
         "pkg-26.2-1.0.0.87" = _mIGboCLs;
         "pkg-26.3-1.0.1.88-beta" = _bl7NEtya;
         "pkg-26.3-1.0.1.89" = _qZJzMzBN;
-        "default" = _qZJzMzBN;
+        "pkg-26.4-1.0.1.90-alpha" = _PZOzT0BR;
+        "pkg-26.4-1.0.1.91-beta" = _4bDGEtmW;
+        "default" = _4bDGEtmW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bluemap-sign-markers";

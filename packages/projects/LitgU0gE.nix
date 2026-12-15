@@ -1521,6 +1521,11 @@ let
             "file" = "avoidlib+26.4-2.3-experimental-1-all.jar";
             "hash" = "sha512-BadtNlCaPxfLvvRM0tTCq3qxrmwPMVxMj5mE5JSpwZ7C3j9wPFEDBE2TwJKg5EtIa45IFLNxTctFlLaZBZxehg==";
         };
+        _dW10lhfG = {
+            "id" = "dW10lhfG";
+            "file" = "avoidlib+26.4.1-2.3-experimental-1-all.jar";
+            "hash" = "sha512-8/mfgQPdm9FsBb95YFy93/9H0wZbzRzL0UWOiyaQyVrQtSkpuCdV997NfRjQyl2uur6ZVZD7XZEJIX8oP4bkOg==";
+        };
     in {
         "MNN5qN02" = _MNN5qN02;
         "6Erv7P5r" = _6Erv7P5r;
@@ -1826,6 +1831,7 @@ let
         "p6dsbqBm" = _p6dsbqBm;
         "kdkBAsTH" = _kdkBAsTH;
         "eVOWnTM2" = _eVOWnTM2;
+        "dW10lhfG" = _dW10lhfG;
         "fabric-1.21.11" = _YDFQ4Rrm;
         "fabric-26.1" = _2HweItRy;
         "fabric-26.1.1" = _2HweItRy;
@@ -1859,6 +1865,7 @@ let
         "fabric-26.4-rc-1" = _p6dsbqBm;
         "fabric-26.4-rc-2" = _kdkBAsTH;
         "fabric-26.4" = _eVOWnTM2;
+        "fabric-26.4.1-rc-2" = _dW10lhfG;
         "neoforge-26.1" = _2HweItRy;
         "neoforge-26.1.1" = _2HweItRy;
         "neoforge-26.1.2" = _2HweItRy;
@@ -1922,8 +1929,8 @@ let
         "pkg-2.2-experimental-3" = _iJZRSKS9;
         "pkg-2.2-experimental-4" = _Oajvzk72;
         "pkg-2.2" = _QgwDwYYE;
-        "pkg-2.3-experimental-1" = _eVOWnTM2;
-        "default" = _eVOWnTM2;
+        "pkg-2.3-experimental-1" = _dW10lhfG;
+        "default" = _dW10lhfG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "avoid";

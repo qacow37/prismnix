@@ -171,6 +171,11 @@ let
             "file" = "limacore-26.1.2-2.12.1.jar";
             "hash" = "sha512-NRo0Db1pc9dUjC/pX0sr+QESAn8TOx/4a85rtqX4PTTlzoullVtR/S47DGOwj+H0oJBMH4AyX60xEHMAdzPzDA==";
         };
+        _kbNEKNGs = {
+            "id" = "kbNEKNGs";
+            "file" = "limacore-26.1.2-2.13.0.jar";
+            "hash" = "sha512-F8eRJZwZ6vhazKuUk9wFD4DlCsuTydsnvfCQMqH8nbECziUPqUsub43k/VdOIi4bN7Tpo3/UJq6BSAtSQSu+Ag==";
+        };
     in {
         "iPlYL8aQ" = _iPlYL8aQ;
         "GvZUTL0V" = _GvZUTL0V;
@@ -206,8 +211,9 @@ let
         "VpR9BY8x" = _VpR9BY8x;
         "n3Y3lG3L" = _n3Y3lG3L;
         "lSOFw1uI" = _lSOFw1uI;
+        "kbNEKNGs" = _kbNEKNGs;
         "neoforge-1.21.1" = _1eKd1hht;
-        "neoforge-26.1.2" = _lSOFw1uI;
+        "neoforge-26.1.2" = _kbNEKNGs;
         "pkg-1.3.0" = _iPlYL8aQ;
         "pkg-1.4.0" = _GvZUTL0V;
         "pkg-1.5.0" = _nGsLRy4Z;
@@ -242,7 +248,8 @@ let
         "pkg-2.11.0" = _VpR9BY8x;
         "pkg-2.11.3" = _n3Y3lG3L;
         "pkg-2.12.1" = _lSOFw1uI;
-        "default" = _lSOFw1uI;
+        "pkg-2.13.0" = _kbNEKNGs;
+        "default" = _kbNEKNGs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "limacore";

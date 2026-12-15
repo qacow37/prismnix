@@ -11,13 +11,20 @@ let
             "file" = "create_walking_steel-2.0.0.jar";
             "hash" = "sha512-pyg9KEqkyvpQY+LJ2swlRbm/HT/DiI/JeKtuA2+YuQWRotprv+hd7lkZP0gHpnFPkd9UxFvo760gCRvJKdHV7A==";
         };
+        _evM5nEkM = {
+            "id" = "evM5nEkM";
+            "file" = "create_walking_steel-2.0.1.jar";
+            "hash" = "sha512-U6Wc0nxOidjKqhpqhdRElOMbWQyObUHzCtSyzUHODG/Y+LZrN1tx/S8Iq+lNXSjCbvpMeha2Crx9a51v8FBXog==";
+        };
     in {
         "QcrDonC0" = _QcrDonC0;
         "yGMiYxKE" = _yGMiYxKE;
-        "neoforge-1.21.1" = _yGMiYxKE;
+        "evM5nEkM" = _evM5nEkM;
+        "neoforge-1.21.1" = _evM5nEkM;
         "pkg-1.0.0" = _QcrDonC0;
         "pkg-2.0.0" = _yGMiYxKE;
-        "default" = _yGMiYxKE;
+        "pkg-2.0.1" = _evM5nEkM;
+        "default" = _evM5nEkM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-walking-steel";

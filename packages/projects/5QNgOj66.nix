@@ -1221,6 +1221,16 @@ let
             "file" = "FancyHolograms-3.0.0-SNAPSHOT.95.jar";
             "hash" = "sha512-UDCNhQyeGBmrg7aPTM4jQQekghyeKEeMY5oqYbNOI9NZZHsaZqADbJUt+AeVJHY1+KL6JmQxikEaeCQd6U24Ig==";
         };
+        _G2I76Efq = {
+            "id" = "G2I76Efq";
+            "file" = "FancyHolograms-2.12.0+200.jar";
+            "hash" = "sha512-xATf30sCqr/0VHnLSDEitZ4JLBmcWg3gQpJFPTKkxOflBC+6rryYxGSpAVHBCydDU8Nxn+jQ0lZJwDg8Xm+gEA==";
+        };
+        _a2DBvcjD = {
+            "id" = "a2DBvcjD";
+            "file" = "FancyHolograms-3.0.0-SNAPSHOT.96.jar";
+            "hash" = "sha512-/x2FV1vV0UkBKXNln7XqlKdnsBRX/V0yPbEafmi1mbjBKCLeu4DDZN+kVPnINs0n07mpAXEhca1ehZ1poTNoDw==";
+        };
     in {
         "4sDmHTiO" = _4sDmHTiO;
         "yc5obiZA" = _yc5obiZA;
@@ -1466,6 +1476,8 @@ let
         "AZvg1r4P" = _AZvg1r4P;
         "W8UFkYj3" = _W8UFkYj3;
         "bwLwcHfP" = _bwLwcHfP;
+        "G2I76Efq" = _G2I76Efq;
+        "a2DBvcjD" = _a2DBvcjD;
         "paper-1.19.4" = _5qxMf5AR;
         "paper-1.20" = _CD0eUy17;
         "paper-1.20.1" = _CD0eUy17;
@@ -1481,21 +1493,22 @@ let
         "paper-1.21.4" = _X1NuvCyw;
         "paper-1.21.5" = _2NlZ0uvf;
         "paper-1.21.6" = _aeCFMngS;
-        "paper-1.21.7" = _bwLwcHfP;
-        "paper-1.21.8" = _bwLwcHfP;
-        "paper-1.21.9" = _bwLwcHfP;
-        "paper-1.21.10" = _bwLwcHfP;
+        "paper-1.21.7" = _a2DBvcjD;
+        "paper-1.21.8" = _a2DBvcjD;
+        "paper-1.21.9" = _a2DBvcjD;
+        "paper-1.21.10" = _a2DBvcjD;
         "paper-1.21.11-pre3" = _lRrmd3t0;
         "paper-1.21.11-pre4" = _WR7LvPKu;
         "paper-1.21.11-pre5" = _HM4EHO8h;
         "paper-1.21.11-rc2" = _hgnChumS;
         "paper-1.21.11-rc3" = _nF1zbzbo;
-        "paper-1.21.11" = _bwLwcHfP;
+        "paper-1.21.11" = _a2DBvcjD;
         "paper-26.1" = _f1VNGx8q;
         "paper-26.1.1" = _ex4l3UZT;
-        "paper-26.1.2" = _bwLwcHfP;
-        "paper-26.2" = _bwLwcHfP;
-        "paper-26.3" = _bwLwcHfP;
+        "paper-26.1.2" = _a2DBvcjD;
+        "paper-26.2" = _a2DBvcjD;
+        "paper-26.3" = _a2DBvcjD;
+        "paper-26.4" = _a2DBvcjD;
         "folia-1.19.4" = _5qxMf5AR;
         "folia-1.20" = _CD0eUy17;
         "folia-1.20.1" = _CD0eUy17;
@@ -1511,20 +1524,21 @@ let
         "folia-1.21.4" = _X1NuvCyw;
         "folia-1.21.5" = _2NlZ0uvf;
         "folia-1.21.6" = _aeCFMngS;
-        "folia-1.21.7" = _bwLwcHfP;
-        "folia-1.21.8" = _bwLwcHfP;
-        "folia-1.21.9" = _bwLwcHfP;
-        "folia-1.21.10" = _bwLwcHfP;
+        "folia-1.21.7" = _a2DBvcjD;
+        "folia-1.21.8" = _a2DBvcjD;
+        "folia-1.21.9" = _a2DBvcjD;
+        "folia-1.21.10" = _a2DBvcjD;
         "folia-1.21.11-pre3" = _lRrmd3t0;
         "folia-1.21.11-pre4" = _WR7LvPKu;
         "folia-1.21.11-pre5" = _HM4EHO8h;
         "folia-1.21.11-rc2" = _hgnChumS;
         "folia-1.21.11-rc3" = _nF1zbzbo;
-        "folia-1.21.11" = _bwLwcHfP;
+        "folia-1.21.11" = _a2DBvcjD;
         "folia-26.1.1" = _ex4l3UZT;
-        "folia-26.1.2" = _bwLwcHfP;
-        "folia-26.2" = _bwLwcHfP;
-        "folia-26.3" = _bwLwcHfP;
+        "folia-26.1.2" = _a2DBvcjD;
+        "folia-26.2" = _a2DBvcjD;
+        "folia-26.3" = _a2DBvcjD;
+        "folia-26.4" = _a2DBvcjD;
         "pkg-1.0.0" = _4sDmHTiO;
         "pkg-1.0.1" = _yc5obiZA;
         "pkg-1.0.2" = _9ft3Y2lw;
@@ -1765,7 +1779,9 @@ let
         "pkg-2.12.0+199" = _AZvg1r4P;
         "pkg-3.0.0-SNAPSHOT.94" = _W8UFkYj3;
         "pkg-3.0.0-SNAPSHOT.95" = _bwLwcHfP;
-        "default" = _bwLwcHfP;
+        "pkg-2.12.0+200" = _G2I76Efq;
+        "pkg-3.0.0-SNAPSHOT.96" = _a2DBvcjD;
+        "default" = _a2DBvcjD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancyholograms";

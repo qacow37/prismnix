@@ -46,6 +46,11 @@ let
             "file" = "TitleScreenCleaner-26.3-v1.4.jar";
             "hash" = "sha512-byX8H2L8xb47UeNGFuGhplzxVzQVTPFjK7VIbBT+k9LZrMOl5/JbXBgsdf/hfGL205dujISEppcfbqZfZcjkeQ==";
         };
+        _3CJdTXhP = {
+            "id" = "3CJdTXhP";
+            "file" = "TitleScreenCleaner-26.4-v1.4.jar";
+            "hash" = "sha512-DeN4Nl/95Ww6MBzgyazivsmuc/j5faNll4kHxkt1y32tn+dC/0+lFiXwEZ0V+Jo28Qz4RG6cK9S78Rx0o3me6g==";
+        };
     in {
         "GsTSuSvA" = _GsTSuSvA;
         "kr0UMHRn" = _kr0UMHRn;
@@ -56,6 +61,7 @@ let
         "I0h9SLAr" = _I0h9SLAr;
         "10d7hTOS" = _10d7hTOS;
         "NWXZxqZ1" = _NWXZxqZ1;
+        "3CJdTXhP" = _3CJdTXhP;
         "fabric-1.21" = _Dyb49GWB;
         "fabric-1.21.1" = _Dyb49GWB;
         "fabric-1.21.2" = _Dyb49GWB;
@@ -73,12 +79,13 @@ let
         "fabric-26.1.2" = _bXoTkMTn;
         "fabric-26.2" = _10d7hTOS;
         "fabric-26.3" = _NWXZxqZ1;
+        "fabric-26.4" = _3CJdTXhP;
         "pkg-1.0" = _kr0UMHRn;
         "pkg-1.1" = _bXoTkMTn;
         "pkg-1.2" = _MlUWrASR;
         "pkg-1.3" = _I0h9SLAr;
-        "pkg-1.4" = _NWXZxqZ1;
-        "default" = _NWXZxqZ1;
+        "pkg-1.4" = _3CJdTXhP;
+        "default" = _3CJdTXhP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "titlescreen-cleaner";

@@ -71,6 +71,11 @@ let
             "file" = "autototem-kotlin-26.3.jar";
             "hash" = "sha512-m3T+BOlmOqv1MhsccL/qM89KRGXU/s5gYh5hM+LqJ96pOFyVbVzeO2JXcqnyFffJujDfYXAwKw64+Q5k7t66WQ==";
         };
+        _ptVtT1xk = {
+            "id" = "ptVtT1xk";
+            "file" = "autototem-kotlin-26.4.jar";
+            "hash" = "sha512-zlD2x3UZgtmrhkBSzcbLv+pm4F2sS6rtOmqKCDg3z9TUDNrXIvQBNcGzBXmlF7DL2v53sDc2EkilGjiVLSIDUA==";
+        };
     in {
         "fUyjaIzg" = _fUyjaIzg;
         "v3VsKoRg" = _v3VsKoRg;
@@ -86,6 +91,7 @@ let
         "hQhJyMOw" = _hQhJyMOw;
         "4lnbn28H" = _4lnbn28H;
         "1IH6VKxP" = _1IH6VKxP;
+        "ptVtT1xk" = _ptVtT1xk;
         "fabric-1.21.1" = _fUyjaIzg;
         "fabric-1.21.4" = _v3VsKoRg;
         "fabric-1.21.5" = _okVbi2S8;
@@ -100,9 +106,11 @@ let
         "fabric-26.1.2" = _hQhJyMOw;
         "fabric-26.2" = _4lnbn28H;
         "fabric-26.3" = _1IH6VKxP;
+        "fabric-26.4" = _ptVtT1xk;
         "pkg-1.0.0" = _4lnbn28H;
         "pkg-26.3" = _1IH6VKxP;
-        "default" = _1IH6VKxP;
+        "pkg-26.4" = _ptVtT1xk;
+        "default" = _ptVtT1xk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fast-autototem";

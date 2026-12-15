@@ -51,6 +51,11 @@ let
             "file" = "caverns_and_chasms-1.21.1-3.0.1.jar";
             "hash" = "sha512-sH+RyfVenMZRZpSRZ4UyjN9R+MeiSLWaaCHMeLdq5DN0EHIxxCkgj2KLxf5qfhIECx8EbprcB4tu2CFRunV5jA==";
         };
+        _voqJH2OJ = {
+            "id" = "voqJH2OJ";
+            "file" = "caverns_and_chasms-1.21.1-3.1.0.jar";
+            "hash" = "sha512-DNbKTk5cTt2OrAQRCzUrsqi/jDRTq/vMgyOpsPmsGNGJDDQH0eTF8SMJ3nA0XRav2/CsW3gYDNzP4LF2gJswcw==";
+        };
     in {
         "gicKsEZp" = _gicKsEZp;
         "4XzNGtqd" = _4XzNGtqd;
@@ -62,10 +67,11 @@ let
         "TWaOFuHm" = _TWaOFuHm;
         "xDwRcEoZ" = _xDwRcEoZ;
         "bVK4SxKp" = _bVK4SxKp;
+        "voqJH2OJ" = _voqJH2OJ;
         "forge-1.19.2" = _TuFWVSZM;
         "forge-1.20.1" = _TWaOFuHm;
         "neoforge-1.20.1" = _TWaOFuHm;
-        "neoforge-1.21.1" = _bVK4SxKp;
+        "neoforge-1.21.1" = _voqJH2OJ;
         "pkg-1.0.0" = _gicKsEZp;
         "pkg-1.0.1" = _4XzNGtqd;
         "pkg-1.0.2" = _TuFWVSZM;
@@ -76,7 +82,8 @@ let
         "pkg-2.1.3" = _TWaOFuHm;
         "pkg-3.0.0" = _xDwRcEoZ;
         "pkg-3.0.1" = _bVK4SxKp;
-        "default" = _bVK4SxKp;
+        "pkg-3.1.0" = _voqJH2OJ;
+        "default" = _voqJH2OJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "caverns-and-chasms";

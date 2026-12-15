@@ -46,6 +46,11 @@ let
             "file" = "customnickname-1.4.4+26.3.jar";
             "hash" = "sha512-jN2/zOryWfVdwJiGHAyXE/tUHKm7tpsZ89cwSZTRbfBMCPypl5ShjsHffyBl9ONEbrtCg+/Yu9Y4PUJrKtOAFQ==";
         };
+        _uf33Zn4y = {
+            "id" = "uf33Zn4y";
+            "file" = "customnicknames-1.4.4+26.4.jar";
+            "hash" = "sha512-ARpr9UE3XUyK444FRwBCGNjYLI3CSYa18R6Cs7/NK2E38l1+jwyNJfw9ghmIQIHhD9J0ihFvxcE8OVajPPbMaQ==";
+        };
     in {
         "OfX2lFCz" = _OfX2lFCz;
         "yYUNhkoH" = _yYUNhkoH;
@@ -56,12 +61,14 @@ let
         "iQKClMw4" = _iQKClMw4;
         "KHwIHL6v" = _KHwIHL6v;
         "9FNk6NhZ" = _9FNk6NhZ;
+        "uf33Zn4y" = _uf33Zn4y;
         "fabric-1.21.11" = _oyvE3edx;
         "fabric-26.1.1" = _ysWsTM3u;
         "fabric-26.1" = _ysWsTM3u;
         "fabric-26.1.2" = _ysWsTM3u;
         "fabric-26.2" = _KHwIHL6v;
         "fabric-26.3" = _9FNk6NhZ;
+        "fabric-26.4" = _uf33Zn4y;
         "pkg-1.4.0+1.21.11" = _OfX2lFCz;
         "pkg-1.4.1+1.21.11" = _yYUNhkoH;
         "pkg-1.4.2+1.21.11" = _d4i7eAXG;
@@ -71,7 +78,8 @@ let
         "pkg-1.4.3+26.2" = _iQKClMw4;
         "pkg-1.4.4+26.2" = _KHwIHL6v;
         "pkg-1.4.4+26.3" = _9FNk6NhZ;
-        "default" = _9FNk6NhZ;
+        "pkg-1.4.4+26.4" = _uf33Zn4y;
+        "default" = _uf33Zn4y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-nickname";

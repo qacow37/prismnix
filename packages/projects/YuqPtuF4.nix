@@ -46,6 +46,11 @@ let
             "file" = "PastelJEI-21.1.8.jar";
             "hash" = "sha512-KyU5Ks+AXf/s8NqIAbXfNcad5RaiVQUiFV3Q8GYktLvLiTci0ewNiLKWbi4MM2+wuPoGE62NM2xiwvS6NdjgFg==";
         };
+        _rnWsEIgo = {
+            "id" = "rnWsEIgo";
+            "file" = "PastelJEI-21.1.9.jar";
+            "hash" = "sha512-uAj34eGufpM88GUcmnHTs6mPDEs3XLZN6k4NkuAC0A8ZTGuX0/vqMypGs4sFtUwQx0saz0ve0gJHwF2YFOJEIA==";
+        };
     in {
         "58Jiqxba" = _58Jiqxba;
         "iBStsrBu" = _iBStsrBu;
@@ -56,7 +61,8 @@ let
         "wk7pufA0" = _wk7pufA0;
         "yx2nYZY0" = _yx2nYZY0;
         "Gqy6fHMb" = _Gqy6fHMb;
-        "neoforge-1.21.1" = _Gqy6fHMb;
+        "rnWsEIgo" = _rnWsEIgo;
+        "neoforge-1.21.1" = _rnWsEIgo;
         "pkg-21.1.0" = _58Jiqxba;
         "pkg-21.1.1" = _iBStsrBu;
         "pkg-21.1.2" = _guiOvNbq;
@@ -66,7 +72,8 @@ let
         "pkg-21.1.6" = _wk7pufA0;
         "pkg-21.1.7" = _yx2nYZY0;
         "pkg-21.1.8" = _Gqy6fHMb;
-        "default" = _Gqy6fHMb;
+        "pkg-21.1.9" = _rnWsEIgo;
+        "default" = _rnWsEIgo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pasteljei";

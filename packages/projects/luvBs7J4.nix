@@ -121,6 +121,16 @@ let
             "file" = "antiquetradingship-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-omYtgVekMM6D292DeddWmEyxd0YGacJhToVUmMO8sQG4s0s8tS4jKdo+VIpHG5EtsIx6ozRPbQ86RZDbCYkBNA==";
         };
+        _iUxaEskq = {
+            "id" = "iUxaEskq";
+            "file" = "antiquetradingship-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-Xo2qYQ3GXSFRemAmZ0HWjGFtoc9BUYLqtDzFxAOHsu1Dizty1FPmLSKmYhhcrxymvQjEPPNMI4YJ/7tkt4swRA==";
+        };
+        _uo6pKNVq = {
+            "id" = "uo6pKNVq";
+            "file" = "antiquetradingship-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-SlLJYGKgxg5x+Z+X1CDu816HLvSxKyGRL17uF6j7i8HdWSFPo/ZmMJcAZ6E74qOvfHvNJo7hxEQm9AlzSxMVKw==";
+        };
     in {
         "aFs2OsDi" = _aFs2OsDi;
         "LWEmYBaz" = _LWEmYBaz;
@@ -146,6 +156,8 @@ let
         "anFV9s5R" = _anFV9s5R;
         "ZoSIvA4b" = _ZoSIvA4b;
         "v6BRREmt" = _v6BRREmt;
+        "iUxaEskq" = _iUxaEskq;
+        "uo6pKNVq" = _uo6pKNVq;
         "fabric-1.19.2" = _aFs2OsDi;
         "fabric-1.20.1" = _LWEmYBaz;
         "fabric-1.21.8" = _vJEmYgZC;
@@ -158,6 +170,7 @@ let
         "fabric-26.1.2" = _YpH6ecp3;
         "fabric-26.2" = _EaQt09bl;
         "fabric-26.3" = _ZoSIvA4b;
+        "fabric-26.4" = _iUxaEskq;
         "forge-1.19.2" = _HNEQvEkv;
         "forge-1.19.4" = _7nfHjjbd;
         "forge-1.20.1" = _EgFvvEbM;
@@ -171,11 +184,12 @@ let
         "neoforge-26.1.2" = _XgzMORYN;
         "neoforge-26.2" = _anFV9s5R;
         "neoforge-26.3" = _v6BRREmt;
+        "neoforge-26.4" = _uo6pKNVq;
         "pkg-1.3.0" = _lzgq8Sye;
         "pkg-1.4.0" = _IeWjiPrI;
         "pkg-1.5.0" = _vJEmYgZC;
-        "pkg-1.0.0" = _v6BRREmt;
-        "default" = _v6BRREmt;
+        "pkg-1.0.0" = _uo6pKNVq;
+        "default" = _uo6pKNVq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "antique-trading-ship";

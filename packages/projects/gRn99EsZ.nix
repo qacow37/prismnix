@@ -161,6 +161,16 @@ let
             "file" = "stackable-armor-trims-neoforge-3.0.0+26.3.jar";
             "hash" = "sha512-Czyw1QgofGg4KRHj/Zt8yHRxjsL+KpFoxvodFI9/UcMea8kbYe/Nl8U6x/XQQXg15i7GThfMjv5XVXmCHc0CXA==";
         };
+        _b77fc4LJ = {
+            "id" = "b77fc4LJ";
+            "file" = "stackable-armor-trims-neoforge-3.1.0+26.4.jar";
+            "hash" = "sha512-nHjI98SYWCQj7SrQhF4Gu/f9SBF7Ws9tEiTBm9XPzli3eAKrx9nDOJmvW1U7Xgoy9aqhAwAq1vaT1wXbZLX+GA==";
+        };
+        _juSJtSWF = {
+            "id" = "juSJtSWF";
+            "file" = "stackable-armor-trims-fabric-3.1.0+26.4.jar";
+            "hash" = "sha512-6S8LWcf3TiobkOSD3pFq8IAZOOltEb2U0XCkJqZbzZLL8hgcxcXegg1EQZMDBFj9POntsCmsR4fwM2w3EFYZnw==";
+        };
     in {
         "9KyUyCQQ" = _9KyUyCQQ;
         "R1zdODJO" = _R1zdODJO;
@@ -194,6 +204,8 @@ let
         "Ys8xyvl5" = _Ys8xyvl5;
         "he5feNNw" = _he5feNNw;
         "J8wA3cLW" = _J8wA3cLW;
+        "b77fc4LJ" = _b77fc4LJ;
+        "juSJtSWF" = _juSJtSWF;
         "fabric-1.21.1" = _PFzRyI4v;
         "fabric-26.1" = _W02BW8wX;
         "fabric-26.1.1" = _W02BW8wX;
@@ -210,6 +222,7 @@ let
         "fabric-1.21.6" = _NC9LEHox;
         "fabric-1.21.7" = _NC9LEHox;
         "fabric-1.21.8" = _NC9LEHox;
+        "fabric-26.4" = _juSJtSWF;
         "neoforge-1.21" = _Ir5bpvk7;
         "neoforge-1.21.1" = _Ir5bpvk7;
         "neoforge-26.1" = _g65CuxxD;
@@ -225,6 +238,7 @@ let
         "neoforge-1.21.6" = _GrrmrbzT;
         "neoforge-1.21.7" = _GrrmrbzT;
         "neoforge-1.21.8" = _GrrmrbzT;
+        "neoforge-26.4" = _b77fc4LJ;
         "forge-1.20.1" = _O3TJg9Ea;
         "pkg-1.0.0" = _R1zdODJO;
         "pkg-2.0" = _4Ur8C5KX;
@@ -252,7 +266,9 @@ let
         "pkg-3.0.0+26.2-neoforge" = _Ys8xyvl5;
         "pkg-3.0.0+26.3-fabric" = _he5feNNw;
         "pkg-3.0.0+26.3-neoforge" = _J8wA3cLW;
-        "default" = _J8wA3cLW;
+        "pkg-3.1.0+26.4-neoforge" = _b77fc4LJ;
+        "pkg-3.1.0+26.4-fabric" = _juSJtSWF;
+        "default" = _juSJtSWF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stackable-trims";

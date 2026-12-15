@@ -26,12 +26,18 @@ let
             "file" = "Villager Language 26.3+.zip";
             "hash" = "sha512-4aW9iGdrZb4TeoAmSH4YxoTvaD4JgdiOXprgygdmfBF2s2F1Gzd9xRDMswcqO8rSbd+7gsxDCIk46I1z0iIdxw==";
         };
+        _9D8sUlIJ = {
+            "id" = "9D8sUlIJ";
+            "file" = "Villager Language 26.4+.zip";
+            "hash" = "sha512-+3d6FuRfktNHtaeCaCdAzlaA1BGap6qC3gwkCTK3BkO9EkTPcjpO3LAjmTJq1QFpyZwN9wgK449/T3XhjQW7jQ==";
+        };
     in {
         "2V1NyDZm" = _2V1NyDZm;
         "Lzev4VG0" = _Lzev4VG0;
         "Sp4JKlrY" = _Sp4JKlrY;
         "ke7Ef52q" = _ke7Ef52q;
         "eETNKrsf" = _eETNKrsf;
+        "9D8sUlIJ" = _9D8sUlIJ;
         "minecraft-1.20" = _2V1NyDZm;
         "minecraft-1.20.1" = _2V1NyDZm;
         "minecraft-1.20.2" = _2V1NyDZm;
@@ -56,12 +62,14 @@ let
         "minecraft-26.1.2" = _Sp4JKlrY;
         "minecraft-26.2" = _ke7Ef52q;
         "minecraft-26.3" = _eETNKrsf;
+        "minecraft-26.4" = _9D8sUlIJ;
         "pkg-1.0" = _2V1NyDZm;
         "pkg-1.1" = _Lzev4VG0;
         "pkg-1.2" = _Sp4JKlrY;
         "pkg-1.3" = _ke7Ef52q;
         "pkg-1.4" = _eETNKrsf;
-        "default" = _eETNKrsf;
+        "pkg-1.5" = _9D8sUlIJ;
+        "default" = _9D8sUlIJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-language";

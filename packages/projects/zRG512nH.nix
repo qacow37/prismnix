@@ -56,6 +56,11 @@ let
             "file" = "Shulker Labels [v1.8.0].zip";
             "hash" = "sha512-oTSi3mcGlR9yC/p6y/KfKSh3b6yzwHTN0sPNIHjXB11q6BCsgg5T20S9x5J05iWJpztzX94d+OTNWyh9Pqbrlw==";
         };
+        _qQxxTgM4 = {
+            "id" = "qQxxTgM4";
+            "file" = "Shulker Labels [v1.9.0].zip";
+            "hash" = "sha512-k/g9H1RoZxf6SBLA92aeOKc7hbV4f9PdBWM69kkGZ9ZooLWRAng/KzVWynlIxhneTwCqlLk2H9GY27bLKp18Fg==";
+        };
     in {
         "zLkbLRJx" = _zLkbLRJx;
         "Nn4zWwOi" = _Nn4zWwOi;
@@ -68,18 +73,20 @@ let
         "VvOGrp8v" = _VvOGrp8v;
         "WSU2AxHO" = _WSU2AxHO;
         "36QOEqlm" = _36QOEqlm;
-        "minecraft-1.21.5" = _36QOEqlm;
-        "minecraft-1.21.6" = _36QOEqlm;
-        "minecraft-1.21.7" = _36QOEqlm;
-        "minecraft-1.21.8" = _36QOEqlm;
-        "minecraft-1.21.9" = _36QOEqlm;
-        "minecraft-1.21.10" = _36QOEqlm;
-        "minecraft-1.21.11" = _36QOEqlm;
-        "minecraft-26.1" = _36QOEqlm;
-        "minecraft-26.1.1" = _36QOEqlm;
-        "minecraft-26.1.2" = _36QOEqlm;
-        "minecraft-26.2" = _36QOEqlm;
-        "minecraft-26.3" = _36QOEqlm;
+        "qQxxTgM4" = _qQxxTgM4;
+        "minecraft-1.21.5" = _qQxxTgM4;
+        "minecraft-1.21.6" = _qQxxTgM4;
+        "minecraft-1.21.7" = _qQxxTgM4;
+        "minecraft-1.21.8" = _qQxxTgM4;
+        "minecraft-1.21.9" = _qQxxTgM4;
+        "minecraft-1.21.10" = _qQxxTgM4;
+        "minecraft-1.21.11" = _qQxxTgM4;
+        "minecraft-26.1" = _qQxxTgM4;
+        "minecraft-26.1.1" = _qQxxTgM4;
+        "minecraft-26.1.2" = _qQxxTgM4;
+        "minecraft-26.2" = _qQxxTgM4;
+        "minecraft-26.3" = _qQxxTgM4;
+        "minecraft-26.4" = _qQxxTgM4;
         "pkg-1.0.1" = _zLkbLRJx;
         "pkg-v1.1.0" = _Nn4zWwOi;
         "pkg-v1.2.0" = _qAoauIXY;
@@ -91,7 +98,8 @@ let
         "pkg-v1.6.0" = _VvOGrp8v;
         "pkg-v1.7.0" = _WSU2AxHO;
         "pkg-v1.8.0" = _36QOEqlm;
-        "default" = _36QOEqlm;
+        "pkg-v1.9.0" = _qQxxTgM4;
+        "default" = _qQxxTgM4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shulker-labels";

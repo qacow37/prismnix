@@ -36,6 +36,11 @@ let
             "file" = "Saros-Skin-Changer-Forge-26.3-1.0.1.jar";
             "hash" = "sha512-C0cKv+q/MBZDL6bgXc528grKJxh70/AOpjOT5zUPoKO9QBwBJQRhXlysBKQR27ARWJlinhllbJQAHlKcF7izvg==";
         };
+        _AGIaGdkH = {
+            "id" = "AGIaGdkH";
+            "file" = "Saros-Skin-Changer-Forge-26.4-1.0.1.jar";
+            "hash" = "sha512-eFTefRvhaxq4Tw7qlK1J7Jq85elEs2dQrF/zhNnSxfk4b4YC7jlCVoo5SIB+Y0IVH29aPpIx0kqs9UDy2XgTuw==";
+        };
     in {
         "3kuHZqP6" = _3kuHZqP6;
         "JlrJFfiw" = _JlrJFfiw;
@@ -44,9 +49,11 @@ let
         "1AxYjyCx" = _1AxYjyCx;
         "5ezT3gaG" = _5ezT3gaG;
         "xgY4sLub" = _xgY4sLub;
+        "AGIaGdkH" = _AGIaGdkH;
         "forge-1.12.2" = _ncjMeXEO;
         "forge-1.20.1" = _5ezT3gaG;
         "forge-26.3" = _xgY4sLub;
+        "forge-26.4" = _AGIaGdkH;
         "neoforge-1.20.1" = _5ezT3gaG;
         "pkg-1.0" = _3kuHZqP6;
         "pkg-1.1" = _JlrJFfiw;
@@ -54,7 +61,8 @@ let
         "pkg-1.3" = _1AxYjyCx;
         "pkg-1.3.1" = _5ezT3gaG;
         "pkg-1.0.1-forge-26.3" = _xgY4sLub;
-        "default" = _xgY4sLub;
+        "pkg-1.0.1" = _AGIaGdkH;
+        "default" = _AGIaGdkH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-skin-changer";

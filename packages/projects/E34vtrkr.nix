@@ -46,6 +46,11 @@ let
             "file" = "emeraldtoolsandmore-1.0.5-26.3.jar";
             "hash" = "sha512-0SJIRmzZZcUpER023eL7w3yFK4BqIidKOeh4X5DZorkhctOTZ2WZDp4IlgqZRdGBYI0kuClmxWGe0xVbiRv6/A==";
         };
+        _UMgWqskT = {
+            "id" = "UMgWqskT";
+            "file" = "emeraldtoolsandmore-1.0.1-26.4.jar";
+            "hash" = "sha512-DQcVD1goO3EjGZL3iUfvrRSdmDkWRbTsoOmvG/D7ri1RcuaLfFsj0gsRfkU4Unar9QRwFanyzaDaocf9zqc0Pg==";
+        };
     in {
         "jHbK5jAk" = _jHbK5jAk;
         "rc2Vkdxp" = _rc2Vkdxp;
@@ -56,11 +61,13 @@ let
         "jUdASQsp" = _jUdASQsp;
         "u1vRDQ4n" = _u1vRDQ4n;
         "hS19aVOY" = _hS19aVOY;
+        "UMgWqskT" = _UMgWqskT;
         "fabric-26.1" = _jHbK5jAk;
         "fabric-26.1.1" = _rc2Vkdxp;
         "fabric-26.1.2" = _LhgDvyyt;
         "fabric-26.2" = _7bZdkAnh;
         "fabric-26.3" = _jUdASQsp;
+        "fabric-26.4" = _UMgWqskT;
         "neoforge-26.1" = _fevTfAuz;
         "neoforge-26.1.1" = _fevTfAuz;
         "neoforge-26.1.2" = _fevTfAuz;
@@ -71,7 +78,8 @@ let
         "pkg-1.0.0-26.2" = _yh0Jhn94;
         "pkg-1.0.1-26.3" = _u1vRDQ4n;
         "pkg-1.0.5-26.3" = _hS19aVOY;
-        "default" = _hS19aVOY;
+        "pkg-1.0.1-26.4" = _UMgWqskT;
+        "default" = _UMgWqskT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "emeraldtoolsandmore";

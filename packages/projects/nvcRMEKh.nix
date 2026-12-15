@@ -201,6 +201,11 @@ let
             "file" = "Better_Expressions.zip";
             "hash" = "sha512-m6xrvqK4TEUm571LRFaNuJAtqnyIjovMyg6W2rK2/K2XLY06UxcXsood0Z9tqWd3bVpiKl5Ygkq0FUDdggfdzQ==";
         };
+        _e98oQP2J = {
+            "id" = "e98oQP2J";
+            "file" = "Better_Expressions.zip";
+            "hash" = "sha512-lE0yzkNcAfWepcgotS5h9OI5F4LeMpDQuxgSdSlzTRjGC17FDVIfHzhK+O0WzfIf4blUylml5DwVir114GetjA==";
+        };
     in {
         "EOKHjszB" = _EOKHjszB;
         "4PsfOHBv" = _4PsfOHBv;
@@ -242,6 +247,7 @@ let
         "butm7qbW" = _butm7qbW;
         "mp07MW98" = _mp07MW98;
         "92v9BF1s" = _92v9BF1s;
+        "e98oQP2J" = _e98oQP2J;
         "minecraft-1.18.2" = _4PsfOHBv;
         "minecraft-1.19.2" = _Lswhbgzd;
         "minecraft-1.19.3" = _Lswhbgzd;
@@ -255,24 +261,25 @@ let
         "minecraft-1.20.6" = _Lswhbgzd;
         "minecraft-1.21" = _Lswhbgzd;
         "minecraft-1.21.1" = _Lswhbgzd;
-        "minecraft-1.21.2" = _92v9BF1s;
-        "minecraft-1.21.3" = _92v9BF1s;
-        "minecraft-1.21.4" = _92v9BF1s;
-        "minecraft-1.21.5" = _92v9BF1s;
-        "minecraft-1.21.6" = _92v9BF1s;
-        "minecraft-1.21.7" = _92v9BF1s;
-        "minecraft-1.21.8" = _92v9BF1s;
-        "minecraft-1.21.9" = _92v9BF1s;
-        "minecraft-1.21.10" = _92v9BF1s;
-        "minecraft-24w44a" = _92v9BF1s;
-        "minecraft-24w45a" = _92v9BF1s;
-        "minecraft-24w46a" = _92v9BF1s;
-        "minecraft-1.21.11" = _92v9BF1s;
-        "minecraft-26.1" = _92v9BF1s;
-        "minecraft-26.1.1" = _92v9BF1s;
-        "minecraft-26.1.2" = _92v9BF1s;
-        "minecraft-26.2" = _92v9BF1s;
-        "minecraft-26.3" = _92v9BF1s;
+        "minecraft-1.21.2" = _e98oQP2J;
+        "minecraft-1.21.3" = _e98oQP2J;
+        "minecraft-1.21.4" = _e98oQP2J;
+        "minecraft-1.21.5" = _e98oQP2J;
+        "minecraft-1.21.6" = _e98oQP2J;
+        "minecraft-1.21.7" = _e98oQP2J;
+        "minecraft-1.21.8" = _e98oQP2J;
+        "minecraft-1.21.9" = _e98oQP2J;
+        "minecraft-1.21.10" = _e98oQP2J;
+        "minecraft-24w44a" = _e98oQP2J;
+        "minecraft-24w45a" = _e98oQP2J;
+        "minecraft-24w46a" = _e98oQP2J;
+        "minecraft-1.21.11" = _e98oQP2J;
+        "minecraft-26.1" = _e98oQP2J;
+        "minecraft-26.1.1" = _e98oQP2J;
+        "minecraft-26.1.2" = _e98oQP2J;
+        "minecraft-26.2" = _e98oQP2J;
+        "minecraft-26.3" = _e98oQP2J;
+        "minecraft-26.4" = _e98oQP2J;
         "pkg-13.0" = _EOKHjszB;
         "pkg-14.0" = _4PsfOHBv;
         "pkg-14.1" = _Lswhbgzd;
@@ -313,7 +320,8 @@ let
         "pkg-34.1" = _butm7qbW;
         "pkg-35.0" = _mp07MW98;
         "pkg-35.1" = _92v9BF1s;
-        "default" = _92v9BF1s;
+        "pkg-36.0" = _e98oQP2J;
+        "default" = _e98oQP2J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-expressions";

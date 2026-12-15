@@ -71,6 +71,11 @@ let
             "file" = "chpcore-forge-1.20.1-1.1.2.jar";
             "hash" = "sha512-NANmi6Oe3u/5TrZjMiniJwueCNUP1P5DuDsuNkpGB0kTQNQSuLtEuFdvGC36EFvyk0vUCC5C+12YdE+3dvp6Rg==";
         };
+        _5YEQ7k6k = {
+            "id" = "5YEQ7k6k";
+            "file" = "chpcore-forge-1.20.1-1.1.3.jar";
+            "hash" = "sha512-haUGsAnnYGhE7Iw7fRvU9pEAavZXeB1F75ILOSbaReG+Emtuy1NdBWR7RIVHRGfLnDAxVi7k9XqPBTVYdx7L7Q==";
+        };
     in {
         "TUKuMYtr" = _TUKuMYtr;
         "fIyT0VhB" = _fIyT0VhB;
@@ -86,7 +91,8 @@ let
         "GOqQ37IY" = _GOqQ37IY;
         "7jDXMtzt" = _7jDXMtzt;
         "mYEvc319" = _mYEvc319;
-        "forge-1.20.1" = _mYEvc319;
+        "5YEQ7k6k" = _5YEQ7k6k;
+        "forge-1.20.1" = _5YEQ7k6k;
         "forge-1.19.2" = _oM5RMQYX;
         "pkg-v1.0.0" = _TUKuMYtr;
         "pkg-v1.0.1" = _fIyT0VhB;
@@ -101,7 +107,8 @@ let
         "pkg-v1.1.0" = _GOqQ37IY;
         "pkg-v1.1.1" = _7jDXMtzt;
         "pkg-v1.1.2" = _mYEvc319;
-        "default" = _mYEvc319;
+        "pkg-v1.1.3" = _5YEQ7k6k;
+        "default" = _5YEQ7k6k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chp-core";

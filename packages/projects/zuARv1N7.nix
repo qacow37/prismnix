@@ -931,6 +931,16 @@ let
             "file" = "vista-1.21.1-6.0.5-neoforge.jar";
             "hash" = "sha512-31O2rBdppudjCv0k8twM0Wk7ThcQqn1YLzhSOSpfdH7ZboqyCVrlvOgchYJcTX9a64iBiNAtZBQXrFPLJWySAg==";
         };
+        _AGdVtClt = {
+            "id" = "AGdVtClt";
+            "file" = "vista-1.21.1-6.1.0-fabric.jar";
+            "hash" = "sha512-pg/OCEv2TckhuoZ+zubSUKOrZ2Ue7YdTCfpJf+69lUMt2NkV9Fcp8kjMWrEol/JbOAbB/mj9AXV1XaedHEmO7Q==";
+        };
+        _MwNhuimK = {
+            "id" = "MwNhuimK";
+            "file" = "vista-1.21.1-6.1.0-neoforge.jar";
+            "hash" = "sha512-HJZ5xfAz0PRtXmm3KNnLAWwYqrea03neLsyuBcGY1aiN4fR7yq5JkfUgxBXImHjYQTJKoESJIKr2SnlpnpeSEA==";
+        };
     in {
         "1Xue2jMa" = _1Xue2jMa;
         "qd1P5p2t" = _qd1P5p2t;
@@ -1118,11 +1128,13 @@ let
         "FVQ25iWl" = _FVQ25iWl;
         "E4xOYHjj" = _E4xOYHjj;
         "gozIiLBA" = _gozIiLBA;
+        "AGdVtClt" = _AGdVtClt;
+        "MwNhuimK" = _MwNhuimK;
         "fabric-1.21" = _1Xue2jMa;
-        "fabric-1.21.1" = _E4xOYHjj;
+        "fabric-1.21.1" = _AGdVtClt;
         "fabric-1.20.1" = _7ApkNrsx;
         "neoforge-1.21" = _qd1P5p2t;
-        "neoforge-1.21.1" = _gozIiLBA;
+        "neoforge-1.21.1" = _MwNhuimK;
         "forge-1.20.1" = _MlNtZuIX;
         "pkg-1.21-1.0.9" = _qd1P5p2t;
         "pkg-1.21-2.0.1-fabric" = _L6kSJ66O;
@@ -1249,7 +1261,8 @@ let
         "pkg-1.21.1-6.0.3" = _vM0oFhyB;
         "pkg-1.21.1-6.0.4" = _FVQ25iWl;
         "pkg-1.21.1-6.0.5" = _gozIiLBA;
-        "default" = _gozIiLBA;
+        "pkg-1.21.1-6.1.0" = _MwNhuimK;
+        "default" = _MwNhuimK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vista_tv";

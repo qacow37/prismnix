@@ -191,6 +191,11 @@ let
             "file" = "Sapixcraft 32x r1.9a 1.19.zip";
             "hash" = "sha512-zWbf3wiyYAfDj8TVv4P+9RxEEOysefUEAepYktYdCOus/HAUCWggU0Z925GSUiU//yPtXL0gNxcBFZE3a+w9aw==";
         };
+        _TexvODtv = {
+            "id" = "TexvODtv";
+            "file" = "Sapixcraft 32x r1.9a 26.1.zip";
+            "hash" = "sha512-Jpf5Eld2UykguD6i9R+iNqBlYegcGgEa19EnxgRf4+7Eil5e5Stq6HXOcMBDfU04Ui2KtRo0ngf+eDyen1EJYg==";
+        };
     in {
         "lYslTVWE" = _lYslTVWE;
         "KdlX1k4H" = _KdlX1k4H;
@@ -230,6 +235,7 @@ let
         "xjxGDRdG" = _xjxGDRdG;
         "5KQhaPR5" = _5KQhaPR5;
         "GZXGzVmT" = _GZXGzVmT;
+        "TexvODtv" = _TexvODtv;
         "minecraft-1.19" = _GZXGzVmT;
         "minecraft-1.19.1" = _GZXGzVmT;
         "minecraft-1.19.2" = _GZXGzVmT;
@@ -260,9 +266,9 @@ let
         "minecraft-1.21.4" = _wiceFnV2;
         "minecraft-1.21.5" = _wiceFnV2;
         "minecraft-1.21.11" = _mR2UCxhR;
-        "minecraft-26.1" = _5KQhaPR5;
-        "minecraft-26.1.1" = _5KQhaPR5;
-        "minecraft-26.1.2" = _5KQhaPR5;
+        "minecraft-26.1" = _TexvODtv;
+        "minecraft-26.1.1" = _TexvODtv;
+        "minecraft-26.1.2" = _TexvODtv;
         "minecraft-1.21.6" = _wiceFnV2;
         "minecraft-1.21.7" = _wiceFnV2;
         "minecraft-1.21.8" = _wiceFnV2;
@@ -307,9 +313,9 @@ let
         "pkg-r1.6" = _4hwTRpJ5;
         "pkg-r1.7" = _tqJ5LO5R;
         "pkg-r1.8" = _cmFRNTVr;
-        "pkg-r1.9a" = _GZXGzVmT;
+        "pkg-r1.9a" = _TexvODtv;
         "pkg-r1.9" = _5KQhaPR5;
-        "default" = _GZXGzVmT;
+        "default" = _TexvODtv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sapixcraft";

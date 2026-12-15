@@ -26,21 +26,28 @@ let
             "file" = "Mutants and More v1.5.3.jar";
             "hash" = "sha512-IVYYGAH/n5LPdZhM+EPNh+UqqNyvJWHIyPb0TFIPldScmyVmExAHDA2g352n+BhBt+mbZpS0X6O/rmUgu9YYcQ==";
         };
+        _A2Et2jZI = {
+            "id" = "A2Et2jZI";
+            "file" = "Mutants and More v1.6.jar";
+            "hash" = "sha512-8ikAvBw+Ilem+eRS4B1Z4AP5k4qKOocy5dGp1KsFS0uIHhddtP/7MCwtxAA0hcb4op+FL7rhxd3FrGcK7wPq7Q==";
+        };
     in {
         "mSHdEl5w" = _mSHdEl5w;
         "zD2R6AVe" = _zD2R6AVe;
         "SX4be4Ya" = _SX4be4Ya;
         "zb50yj05" = _zb50yj05;
         "H9JWwZCY" = _H9JWwZCY;
+        "A2Et2jZI" = _A2Et2jZI;
         "fabric-1.20.1" = _H9JWwZCY;
-        "forge-1.20.1" = _H9JWwZCY;
+        "forge-1.20.1" = _A2Et2jZI;
         "neoforge-1.20.1" = _SX4be4Ya;
         "pkg-1.0.0" = _mSHdEl5w;
         "pkg-1.5.0" = _zD2R6AVe;
         "pkg-1.5.1" = _SX4be4Ya;
         "pkg-1.5.2" = _zb50yj05;
         "pkg-1.5.3" = _H9JWwZCY;
-        "default" = _H9JWwZCY;
+        "pkg-1.6.0" = _A2Et2jZI;
+        "default" = _A2Et2jZI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mutants-addon";

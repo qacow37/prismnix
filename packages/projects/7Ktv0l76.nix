@@ -21,17 +21,24 @@ let
             "file" = "oculus-mc1.21.1-1.8.8.jar";
             "hash" = "sha512-/U3v3jNOV4p7g5lcE7ySO0gjH4HIHd0clMeOfskS+bioPhyzbeiexhgPmMs8dSi/7FoPvuQC9Mtwn40sVg2Yzw==";
         };
+        _l0WXrXB5 = {
+            "id" = "l0WXrXB5";
+            "file" = "ForgeOculus-Forge-1.21.1-1.8.14.jar";
+            "hash" = "sha512-Ha6wor3ESP0XTLyCFTpS/JRUQHezraR/v+xeiHInDGT9oWapVivJM/IhOxIzYRnh+LCoz2FGRBl4CxZQuIAwIA==";
+        };
     in {
         "jh6Kre2T" = _jh6Kre2T;
         "btmk8zcE" = _btmk8zcE;
         "9KwrFgMe" = _9KwrFgMe;
         "msHkXTdr" = _msHkXTdr;
-        "forge-1.21.1" = _msHkXTdr;
+        "l0WXrXB5" = _l0WXrXB5;
+        "forge-1.21.1" = _l0WXrXB5;
         "pkg-1.8.7" = _jh6Kre2T;
         "pkg-1.8.7.beta1" = _btmk8zcE;
         "pkg-1.8.7.beta2" = _9KwrFgMe;
         "pkg-1.8.8" = _msHkXTdr;
-        "default" = _msHkXTdr;
+        "pkg-1.8.14" = _l0WXrXB5;
+        "default" = _l0WXrXB5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forgeoculus";

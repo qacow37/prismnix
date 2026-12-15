@@ -111,6 +111,26 @@ let
             "file" = "Loquat-1.20.1-Fabric-2.1.5.jar";
             "hash" = "sha512-VXqbx6kMT9qvLWqiopJv2H7a66PAwuqsYLc2kpiWdNqaySGoaN/FAMSftLi5pwp9ZbLAFlW91Y4tLn/gbr1n8A==";
         };
+        _2L1sU5hz = {
+            "id" = "2L1sU5hz";
+            "file" = "Loquat-1.20.1-Forge-2.2.0.jar";
+            "hash" = "sha512-/VvqZ/10+LlWPh081wewDyAidvKkxY/3VteGFQ+5QKAapwfSAsisOB6AaKhEUU1xDUqNf6aBQDOa4hqqBQuEbQ==";
+        };
+        _4dZhCsI5 = {
+            "id" = "4dZhCsI5";
+            "file" = "Loquat-1.20.1-Fabric-2.2.0.jar";
+            "hash" = "sha512-OXV0fZ5aWYZEyEY1baKblxiHHgKv4O7MDY81PTS6GGQsi/B4qv7FSek0++6/yvhI8yJMKzzhOmqo/Gw3EzBdEg==";
+        };
+        _LV51FoAz = {
+            "id" = "LV51FoAz";
+            "file" = "Loquat-1.20.1-Fabric-2.2.1.jar";
+            "hash" = "sha512-V5OJaDwXHQ/YLnV432xaDcEY+TJiJE+iM+OGZSCAILQA83zo+VYTKYxbnd9Q/eh90VfELTniAMXJt48YQLvYOg==";
+        };
+        _FLPXybGI = {
+            "id" = "FLPXybGI";
+            "file" = "Loquat-1.20.1-Forge-2.2.1.jar";
+            "hash" = "sha512-vcpDeQbLFW0osG4suUsJuWRcbBAK1FnqM6tthsLKm+EJr9fvHGXd8aFm613UmV8rOhMKfSrlGGQBKlDNMYQJlg==";
+        };
     in {
         "cZoTwge0" = _cZoTwge0;
         "4Sg1vl1g" = _4Sg1vl1g;
@@ -134,16 +154,20 @@ let
         "rRQykCKd" = _rRQykCKd;
         "12KZPU5M" = _12KZPU5M;
         "CCYTIafA" = _CCYTIafA;
+        "2L1sU5hz" = _2L1sU5hz;
+        "4dZhCsI5" = _4dZhCsI5;
+        "LV51FoAz" = _LV51FoAz;
+        "FLPXybGI" = _FLPXybGI;
         "fabric-1.19.2" = _jKQjZMpE;
-        "fabric-1.20" = _CCYTIafA;
-        "fabric-1.20.1" = _CCYTIafA;
+        "fabric-1.20" = _LV51FoAz;
+        "fabric-1.20.1" = _LV51FoAz;
         "forge-1.19.2" = _8Yz5BqF6;
-        "forge-1.20" = _12KZPU5M;
-        "forge-1.20.1" = _12KZPU5M;
-        "neoforge-1.20" = _12KZPU5M;
-        "neoforge-1.20.1" = _12KZPU5M;
-        "quilt-1.20" = _CCYTIafA;
-        "quilt-1.20.1" = _CCYTIafA;
+        "forge-1.20" = _FLPXybGI;
+        "forge-1.20.1" = _FLPXybGI;
+        "neoforge-1.20" = _FLPXybGI;
+        "neoforge-1.20.1" = _FLPXybGI;
+        "quilt-1.20" = _LV51FoAz;
+        "quilt-1.20.1" = _LV51FoAz;
         "pkg-1.0.0" = _cZoTwge0;
         "pkg-1.0.1" = _4Sg1vl1g;
         "pkg-1.2.0" = _ECuTv1Ox;
@@ -161,7 +185,11 @@ let
         "pkg-2.1.4+fabric" = _rRQykCKd;
         "pkg-2.1.5+forge" = _12KZPU5M;
         "pkg-2.1.5+fabric" = _CCYTIafA;
-        "default" = _CCYTIafA;
+        "pkg-2.2.0+forge" = _2L1sU5hz;
+        "pkg-2.2.0+fabric" = _4dZhCsI5;
+        "pkg-2.2.1+fabric" = _LV51FoAz;
+        "pkg-2.2.1+forge" = _FLPXybGI;
+        "default" = _FLPXybGI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "loquat";

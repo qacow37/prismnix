@@ -851,6 +851,46 @@ let
             "file" = "modest_meals-3.9.2+26.3-neoforge.jar";
             "hash" = "sha512-kE5Q470f5GzHFvti3TpiMPz/o7Bs9aiU7xjZ2r9yHh4Lkx6sTpKcxuEzp/Y2uzGtCrRU/Jh9fWtrBpAGXoNu/w==";
         };
+        _4ifprCKu = {
+            "id" = "4ifprCKu";
+            "file" = "modest_meals-3.9.3+26.1.2-neoforge.jar";
+            "hash" = "sha512-qNEzSISoVUU0M2d82G7Tuz4NRu5ZuAWB6uroh+qXjn3CPrLishElMQHAj1qunMNKm73qJMxGMe+Gv2Mf9gJSmQ==";
+        };
+        _yOwKoXqh = {
+            "id" = "yOwKoXqh";
+            "file" = "modest_meals-3.9.3+26.3-fabric.jar";
+            "hash" = "sha512-veVWJkK7EBNjH7f+emel4Pht7XRbBsWMO7vAE3D7FvF62H6Y9lQIIjz0AMEzmCFTNen+fKeLITQk7gzv02Hvbw==";
+        };
+        _5XK9rKOa = {
+            "id" = "5XK9rKOa";
+            "file" = "modest_meals-3.9.3+1.21.1-neoforge.jar";
+            "hash" = "sha512-qpzD5zIyolD3r9kpLX7ofD9rWevWS6PzdadkDeEjUa/9xUk918MCiNHuomncRWia8ePyfNoMh/Kue3F/YF9+Fw==";
+        };
+        _qRZ8R4Ri = {
+            "id" = "qRZ8R4Ri";
+            "file" = "modest_meals-3.9.3+26.2-fabric.jar";
+            "hash" = "sha512-uls1wPz5kRpSYE1m9mLW6Sn3v/QsCNwF+s9WKTjVneG59bEtvmTMYWe4NQqLYpSQ2afYNwMGSwysIHeJDUnqQQ==";
+        };
+        _gKXFTAHQ = {
+            "id" = "gKXFTAHQ";
+            "file" = "modest_meals-3.9.3+26.2-neoforge.jar";
+            "hash" = "sha512-ovAtB1qDhJ9dLVxyT6HUztDp5yha3EXePPUanS62LKy4G8GmriHToAFflMV53EtkH3cD+AdLcuFtswgGN5o1fw==";
+        };
+        _cViWDE99 = {
+            "id" = "cViWDE99";
+            "file" = "modest_meals-3.9.3+26.1.2-fabric.jar";
+            "hash" = "sha512-oJ5b3qE+HldQYqTADiqVA1BF4CU9wsfcZyVBcddNmnoJ6ws/QhSzy8elgF6Rr/6esWidX2zcZ5ZRuuvLZZomYw==";
+        };
+        _AE9ERNJs = {
+            "id" = "AE9ERNJs";
+            "file" = "modest_meals-3.9.3+26.3-neoforge.jar";
+            "hash" = "sha512-oWF6tMAKT0pBAp+pQjEGShj6snCYLKwqMXkOS/ptuMPCTfD2MyPbjKhlCrczG7qjejezPCIX+Mj2HFcAtjI19w==";
+        };
+        _dFIalYNu = {
+            "id" = "dFIalYNu";
+            "file" = "modest_meals-3.9.3+1.21.1-fabric.jar";
+            "hash" = "sha512-8tRcg4/E4HqCoVDLzYSc1m2q2BcxJ3exSqrYn0uvanVLUA6UMhjkfcf9CU6FRKObG5vb9351PW289+RZUfF58g==";
+        };
     in {
         "C87Qf3EW" = _C87Qf3EW;
         "7xGjZvkn" = _7xGjZvkn;
@@ -1022,18 +1062,26 @@ let
         "aF5twSdD" = _aF5twSdD;
         "AUuHqaLi" = _AUuHqaLi;
         "mwHPG8a5" = _mwHPG8a5;
-        "neoforge-1.21.1" = _Qo3A7rUJ;
-        "neoforge-26.1.2" = _Vym7dYe2;
-        "neoforge-26.1" = _Vym7dYe2;
-        "neoforge-26.1.1" = _Vym7dYe2;
-        "neoforge-26.3" = _mwHPG8a5;
-        "neoforge-26.2" = _69FoyBgt;
-        "fabric-26.3" = _XD3GMHPe;
-        "fabric-26.1.2" = _B7TAuu4u;
-        "fabric-26.1" = _B7TAuu4u;
-        "fabric-26.1.1" = _B7TAuu4u;
-        "fabric-1.21.1" = _aF5twSdD;
-        "fabric-26.2" = _AUuHqaLi;
+        "4ifprCKu" = _4ifprCKu;
+        "yOwKoXqh" = _yOwKoXqh;
+        "5XK9rKOa" = _5XK9rKOa;
+        "qRZ8R4Ri" = _qRZ8R4Ri;
+        "gKXFTAHQ" = _gKXFTAHQ;
+        "cViWDE99" = _cViWDE99;
+        "AE9ERNJs" = _AE9ERNJs;
+        "dFIalYNu" = _dFIalYNu;
+        "neoforge-1.21.1" = _5XK9rKOa;
+        "neoforge-26.1.2" = _4ifprCKu;
+        "neoforge-26.1" = _4ifprCKu;
+        "neoforge-26.1.1" = _4ifprCKu;
+        "neoforge-26.3" = _AE9ERNJs;
+        "neoforge-26.2" = _gKXFTAHQ;
+        "fabric-26.3" = _yOwKoXqh;
+        "fabric-26.1.2" = _cViWDE99;
+        "fabric-26.1" = _cViWDE99;
+        "fabric-26.1.1" = _cViWDE99;
+        "fabric-1.21.1" = _dFIalYNu;
+        "fabric-26.2" = _qRZ8R4Ri;
         "pkg-1.0.0-1.21.1" = _C87Qf3EW;
         "pkg-1.1.0-1.21.1" = _7xGjZvkn;
         "pkg-1.2.0-1.21.1" = _RbLFrqay;
@@ -1204,7 +1252,15 @@ let
         "pkg-3.9.2+1.21.1-fabric" = _aF5twSdD;
         "pkg-3.9.2+26.2-fabric" = _AUuHqaLi;
         "pkg-3.9.2+26.3-neoforge" = _mwHPG8a5;
-        "default" = _mwHPG8a5;
+        "pkg-3.9.3+26.1.2-neoforge" = _4ifprCKu;
+        "pkg-3.9.3+26.3-fabric" = _yOwKoXqh;
+        "pkg-3.9.3+1.21.1-neoforge" = _5XK9rKOa;
+        "pkg-3.9.3+26.2-fabric" = _qRZ8R4Ri;
+        "pkg-3.9.3+26.2-neoforge" = _gKXFTAHQ;
+        "pkg-3.9.3+26.1.2-fabric" = _cViWDE99;
+        "pkg-3.9.3+26.3-neoforge" = _AE9ERNJs;
+        "pkg-3.9.3+1.21.1-fabric" = _dFIalYNu;
+        "default" = _dFIalYNu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modest-meals";

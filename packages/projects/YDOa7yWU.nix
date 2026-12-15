@@ -126,6 +126,26 @@ let
             "file" = "digitalitems-forge-1.21.1-0.5.8.jar";
             "hash" = "sha512-wDDHPrsrOTbYZX+vXNhjRu/fuM9F5mU4SHcpovNM68W/quGhwrsHnvGyFQfI9wJQCGU4IZqXB18b31K+ZIaMLQ==";
         };
+        _qIBXvEjB = {
+            "id" = "qIBXvEjB";
+            "file" = "digitalitems-fabric-1.20.1-0.6.0.jar";
+            "hash" = "sha512-ZUtvwWl/URD581V0AP5gr4+XRc03Z2DeDoAFNjVzguFjWmM01cPoY8FaRhMkOiFo+lWgwp2oDi7TpTHbtyqf0w==";
+        };
+        _OQjjOLiN = {
+            "id" = "OQjjOLiN";
+            "file" = "digitalitems-forge-1.20.1-0.6.0.jar";
+            "hash" = "sha512-vYHOsxEH4umydCJ2Twn4Tzm0hCKu4Ne/KQp+OX/3/8xRs7VYcKHcIUkce7Am+pfkwvZGbj/Gm22vebKt5wvvRA==";
+        };
+        _TV1ZnBBs = {
+            "id" = "TV1ZnBBs";
+            "file" = "digitalitems-fabric-1.21.1-0.6.1.jar";
+            "hash" = "sha512-aQqYnayKL9PjD2P8i3qOTEweIdX5ocZr6vAuy2DCGpXtmQn+hJEDoyos0ejwb0VAsiyFTKCtDk1+l7L0x9AlHA==";
+        };
+        _jkKgJ4jO = {
+            "id" = "jkKgJ4jO";
+            "file" = "digitalitems-forge-1.21.1-0.6.1.jar";
+            "hash" = "sha512-t0xCUXd6C69CFTKAyoqbfZRZzuqnDwcfGPQQoatgfdnHL5BOIsPqrsO3OM+R6z3x/LIXZ4PDYe0Tf0DM6pvy3g==";
+        };
     in {
         "LWbjmb5g" = _LWbjmb5g;
         "w8ewJseY" = _w8ewJseY;
@@ -152,12 +172,16 @@ let
         "YIdYY2NA" = _YIdYY2NA;
         "TtB4aRlf" = _TtB4aRlf;
         "k8lHduua" = _k8lHduua;
+        "qIBXvEjB" = _qIBXvEjB;
+        "OQjjOLiN" = _OQjjOLiN;
+        "TV1ZnBBs" = _TV1ZnBBs;
+        "jkKgJ4jO" = _jkKgJ4jO;
         "fabric-1.20" = _LWbjmb5g;
-        "fabric-1.20.1" = _1BK7Eyxp;
-        "fabric-1.21.1" = _TtB4aRlf;
+        "fabric-1.20.1" = _qIBXvEjB;
+        "fabric-1.21.1" = _TV1ZnBBs;
         "forge-1.20" = _w8ewJseY;
-        "forge-1.20.1" = _oFeWtvZd;
-        "neoforge-1.21.1" = _k8lHduua;
+        "forge-1.20.1" = _OQjjOLiN;
+        "neoforge-1.21.1" = _jkKgJ4jO;
         "pkg-1.20-0.1.0" = _w8ewJseY;
         "pkg-1.20.1-0.2.0" = _gMLFE3MD;
         "pkg-1.20.1-0.4.0" = _MINM4YBp;
@@ -170,7 +194,9 @@ let
         "pkg-1.20.1-0.5.7" = _ci3UjBIY;
         "pkg-1.20.1-0.5.8" = _1BK7Eyxp;
         "pkg-1.21.1-0.5.8" = _k8lHduua;
-        "default" = _k8lHduua;
+        "pkg-1.20.1-0.6.0" = _OQjjOLiN;
+        "pkg-1.21.1-0.6.1" = _jkKgJ4jO;
+        "default" = _jkKgJ4jO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "digital-items-3";

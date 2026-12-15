@@ -81,6 +81,11 @@ let
             "file" = "aetherworks-1.20.1-1.1.8.jar";
             "hash" = "sha512-VVTBNDHGDL1e0UJW7dCfimVwr8yorGzf3CEq0BvqM/GZNAorBdimCfLbS2T1FPTKVgzYmEXOUfIyT5QD/xrAnQ==";
         };
+        _oojxoJWp = {
+            "id" = "oojxoJWp";
+            "file" = "aetherworks-1.21.1-1.2.0.jar";
+            "hash" = "sha512-TTOhMi9amFq/qmegFOq8/wYZsYMt3OOmqiKLKZJotjf/Zo2qWK2rzbuHvWRtym1RcQxMEaoGdyTMQ5nH11zZow==";
+        };
     in {
         "IqVeVfTU" = _IqVeVfTU;
         "8cgTVXTS" = _8cgTVXTS;
@@ -98,8 +103,10 @@ let
         "PtCoNpKZ" = _PtCoNpKZ;
         "ISUlq01P" = _ISUlq01P;
         "F13yDA8s" = _F13yDA8s;
+        "oojxoJWp" = _oojxoJWp;
         "forge-1.20.1" = _F13yDA8s;
         "neoforge-1.20.1" = _F13yDA8s;
+        "neoforge-1.21.1" = _oojxoJWp;
         "pkg-1.20.1-1.0.0" = _IqVeVfTU;
         "pkg-1.20.1-1.0.2" = _8cgTVXTS;
         "pkg-1.20.1-1.0.3" = _jaKTwMnc;
@@ -116,7 +123,8 @@ let
         "pkg-1.20.1-1.1.6" = _PtCoNpKZ;
         "pkg-1.20.1-1.1.7" = _ISUlq01P;
         "pkg-1.20.1-1.1.8" = _F13yDA8s;
-        "default" = _F13yDA8s;
+        "pkg-1.21.1-1.2.0" = _oojxoJWp;
+        "default" = _oojxoJWp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aetherworks-refracted";

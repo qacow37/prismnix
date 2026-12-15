@@ -71,6 +71,16 @@ let
             "file" = "svc-fabric-1.7.jar";
             "hash" = "sha512-Pi3m0jTshVkayGw/6C/qQ2+A/xxacIyWWeF3R+2HkHL9Mmuif/t/AQ0rpJOin4/N1rDpjWJUedJ54cr5I34JVQ==";
         };
+        _Dc3Wkrzg = {
+            "id" = "Dc3Wkrzg";
+            "file" = "svc-forge-1.8+mc1.20.1.jar";
+            "hash" = "sha512-b6B+DvMtpKQYgwXYMQjEVgjUVET5dI1Zp8yDQW3tI9dsbKdNEksUvo3tX9osXOtNuIDv5nFqiS6FdqQ6RPzlEw==";
+        };
+        _9xZteOhz = {
+            "id" = "9xZteOhz";
+            "file" = "svc-fabric-1.8+mc1.20.1.jar";
+            "hash" = "sha512-WGtwl/8pZXOdeATjgJAaSNgCETTkYo371NVgMQsw68vSwm7l5SCjpWUWaSrkPAqh87IYHTcl3syn5rb+phizEA==";
+        };
     in {
         "8gHixnJW" = _8gHixnJW;
         "YrqW7TFV" = _YrqW7TFV;
@@ -86,10 +96,12 @@ let
         "tZbmZsmX" = _tZbmZsmX;
         "dUp7lp87" = _dUp7lp87;
         "fYMv9BXo" = _fYMv9BXo;
-        "fabric-1.20.1" = _tZbmZsmX;
+        "Dc3Wkrzg" = _Dc3Wkrzg;
+        "9xZteOhz" = _9xZteOhz;
+        "fabric-1.20.1" = _9xZteOhz;
         "fabric-1.21.1" = _fYMv9BXo;
         "fabric-1.21" = _fYMv9BXo;
-        "forge-1.20.1" = _lInQnwPn;
+        "forge-1.20.1" = _Dc3Wkrzg;
         "forge-1.20" = _lInQnwPn;
         "neoforge-1.21.1" = _dUp7lp87;
         "neoforge-1.21" = _dUp7lp87;
@@ -98,7 +110,8 @@ let
         "pkg-1.4" = _OQrPQZXk;
         "pkg-1.6" = _AXaJOyD5;
         "pkg-1.7" = _fYMv9BXo;
-        "default" = _fYMv9BXo;
+        "pkg-1.8" = _9xZteOhz;
+        "default" = _9xZteOhz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "svc-holograms";

@@ -121,6 +121,11 @@ let
             "file" = "Precise-GUI-Scale-Fabric-26.3-1.0.5.jar";
             "hash" = "sha512-/hzdKRtjDClNV68eHxkm8Va2gPUnlYI0traBzI7h/oHwemgvQcoOAeEJ9UzLeXuUB8dm85rrQlzhk/qui3EHrg==";
         };
+        _8fuFkF1C = {
+            "id" = "8fuFkF1C";
+            "file" = "Precise-GUI-Scale-Fabric-26.4-1.0.5.jar";
+            "hash" = "sha512-hd2gidk1Srr4xPNs7wl7dhnuTy6ARHNdIl5cIfaG5cEJRAleaw/0FV1r8AGC6DJUdKILFPfFL8ELLYl5hK1OPw==";
+        };
     in {
         "qqk6HJTk" = _qqk6HJTk;
         "wDiEfdAR" = _wDiEfdAR;
@@ -146,6 +151,7 @@ let
         "8OiV7vGk" = _8OiV7vGk;
         "lPF8BcU8" = _lPF8BcU8;
         "RJoJFFXz" = _RJoJFFXz;
+        "8fuFkF1C" = _8fuFkF1C;
         "fabric-1.21.11" = _wuvFPS4r;
         "fabric-26.1" = _fDklIjIh;
         "fabric-26.1.1" = _ScvfuKVa;
@@ -163,13 +169,14 @@ let
         "fabric-1.21.8" = _GOshwjLU;
         "fabric-1.21.9" = _5k7qBCUT;
         "fabric-1.21.10" = _HUXp4XHh;
+        "fabric-26.4" = _8fuFkF1C;
         "neoforge-1.21.1" = _FNEoG78y;
         "pkg-1.0.0" = _qqk6HJTk;
         "pkg-1.0.1" = _wDiEfdAR;
         "pkg-1.0.2" = _B9LkKIpN;
         "pkg-1.0.3" = _husRyRA3;
-        "pkg-1.0.5" = _RJoJFFXz;
-        "default" = _RJoJFFXz;
+        "pkg-1.0.5" = _8fuFkF1C;
+        "default" = _8fuFkF1C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "precise-gui-scale";

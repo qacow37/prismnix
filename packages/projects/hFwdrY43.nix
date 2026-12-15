@@ -51,6 +51,16 @@ let
             "file" = "hoverboards-fabric-26.3-1.0.0.jar";
             "hash" = "sha512-yBgK/sGI4lRET2gEGSk2WucJ4YZy5RBpQ9ZMDmtmgpjBszRvgA55tEzZsnVcxJDVlI/W8G8enfxhgnN/D98WKQ==";
         };
+        _t3LPOQ08 = {
+            "id" = "t3LPOQ08";
+            "file" = "hoverboards-fabric-26.4-1.0.0.jar";
+            "hash" = "sha512-l14bdqTWtNQHpwChmzPN8OuETZwfVoERqOIcvbSpUuyOdwyVQaqALGGMsTeg5yO8lty2HKhiUeg3IGyMcaobPg==";
+        };
+        _1byPWMYw = {
+            "id" = "1byPWMYw";
+            "file" = "hoverboards-neoforge-26.4-1.0.0.jar";
+            "hash" = "sha512-3LiRSwHUazEDk7iNtTIdkZX6dU67cPoJsqbgTpH2t6E0Hc+Ss9Mre5IZaZ/3T8nklDvCh07wvx0Y4+eMRYRc8w==";
+        };
     in {
         "JLjYZw5y" = _JLjYZw5y;
         "SWHE7pbJ" = _SWHE7pbJ;
@@ -62,12 +72,15 @@ let
         "cmuFHJul" = _cmuFHJul;
         "PXnqlezm" = _PXnqlezm;
         "wVK6lqEs" = _wVK6lqEs;
+        "t3LPOQ08" = _t3LPOQ08;
+        "1byPWMYw" = _1byPWMYw;
         "neoforge-26.2" = _JLjYZw5y;
         "neoforge-26.1" = _SWHE7pbJ;
         "neoforge-26.1.1" = _SWHE7pbJ;
         "neoforge-26.1.2" = _SWHE7pbJ;
         "neoforge-1.21.1" = _kevJPUlJ;
         "neoforge-26.3" = _PXnqlezm;
+        "neoforge-26.4" = _1byPWMYw;
         "fabric-26.2" = _40F2A0BJ;
         "fabric-26.1" = _1Tj3ypUi;
         "fabric-26.1.1" = _1Tj3ypUi;
@@ -75,9 +88,10 @@ let
         "fabric-1.21.1" = _kaxtm3YI;
         "fabric-1.20.1" = _cmuFHJul;
         "fabric-26.3" = _wVK6lqEs;
+        "fabric-26.4" = _t3LPOQ08;
         "forge-1.20.1" = _p8qJGrnY;
-        "pkg-1.0.0" = _wVK6lqEs;
-        "default" = _wVK6lqEs;
+        "pkg-1.0.0" = _1byPWMYw;
+        "default" = _1byPWMYw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hoverboards";

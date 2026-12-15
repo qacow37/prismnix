@@ -106,6 +106,21 @@ let
             "file" = "the_silence-1.0.0.jar";
             "hash" = "sha512-Hc9q9IkgOYgs5betWN6ZS/mMIYvNGQ08dLftDICgSBzSTRDyvXm2gGSjNESb2XSAI0j5IaefRaY8yWA/O3olOw==";
         };
+        _OfxSs1w7 = {
+            "id" = "OfxSs1w7";
+            "file" = "the_silence-1.0.1.jar";
+            "hash" = "sha512-AixCCi/0HbBDUjBcsdJjURBp0EfrPLmFoyCmjqyfVj3Z/yFJPr8MVWteAOXMK3j3slfohfgnc60x6QNRMmbOFg==";
+        };
+        _T8SLFhWa = {
+            "id" = "T8SLFhWa";
+            "file" = "the_silence-1.0.2.jar";
+            "hash" = "sha512-bVvwj0qi4yCUddIjs/yilPgikwa21lSkjK2Ww+qSMdDCZdlSIUVXD9wvNNnR7N6BKVPmckuYMDkMW6oELwsg2Q==";
+        };
+        _IsQfsp78 = {
+            "id" = "IsQfsp78";
+            "file" = "the_silence-1.0.3.jar";
+            "hash" = "sha512-EAVvbpihWaDdwA0xEcZ75ZWI2YKpQJMQc5TPvcY9W4wtvLT/fiGb+eAdw4trOHIxnvo6g5H8JyMFFfQvK7u9lg==";
+        };
     in {
         "N7107eMo" = _N7107eMo;
         "mMgqKTJY" = _mMgqKTJY;
@@ -128,12 +143,18 @@ let
         "5uIbR20q" = _5uIbR20q;
         "iBWgRvNa" = _iBWgRvNa;
         "xAhB5loK" = _xAhB5loK;
+        "OfxSs1w7" = _OfxSs1w7;
+        "T8SLFhWa" = _T8SLFhWa;
+        "IsQfsp78" = _IsQfsp78;
         "forge-1.19.4" = _II2iga15;
-        "forge-1.20.1" = _xAhB5loK;
+        "forge-1.20.1" = _IsQfsp78;
         "forge-1.19.2" = _7Ef5OY3A;
         "pkg-0.2" = _iBWgRvNa;
         "pkg-1.0.0" = _xAhB5loK;
-        "default" = _xAhB5loK;
+        "pkg-1.0.1" = _OfxSs1w7;
+        "pkg-1.0.2" = _T8SLFhWa;
+        "pkg-1.0.3" = _IsQfsp78;
+        "default" = _IsQfsp78;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-silence";

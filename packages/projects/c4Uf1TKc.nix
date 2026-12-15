@@ -951,6 +951,26 @@ let
             "file" = "Truly-Modular-miapi-neoforge-2.4.2-1.21.1.jar";
             "hash" = "sha512-PiUjYiA2K4CgnD898Xy/u9xaMXCvnFKQB328anT4nEdZ+o+RuGZpIkfDjmsVFzF4tHcJjcWK3Mz8ULew1Yx6fg==";
         };
+        _mFAYly9H = {
+            "id" = "mFAYly9H";
+            "file" = "Truly-Modular-miapi-neoforge-2.4.3-1.21.1.jar";
+            "hash" = "sha512-aGrYrT6O3U5D7g/lGY7eJmHAENcd43ly7ip16wrLLrFmYOal+qv9RExshb00G8KDzoI8NoSb2ytySRmrk9gJhw==";
+        };
+        _FJquSo2e = {
+            "id" = "FJquSo2e";
+            "file" = "Truly-Modular-miapi-fabric-2.4.3-1.21.1.jar";
+            "hash" = "sha512-o73rK6nsoRavUjruvGRPWVHHTBdj0nvknDXUM0VF/o/M8bs5tQGP9LIUSuwiJVIDqaj5rgEKCGfJ3GCZmX3oJw==";
+        };
+        _Yvr0mGVF = {
+            "id" = "Yvr0mGVF";
+            "file" = "Truly-Modular-miapi-neoforge-2.4.4-1.21.1.jar";
+            "hash" = "sha512-sghUEQTT25jrzXx77DENmkvSzI5MflMJIG0vHepH0ylURoTR0dnUdP/1MuK6lmZK2FXYdA28dt49b1Hxoars1w==";
+        };
+        _DQBfbSSK = {
+            "id" = "DQBfbSSK";
+            "file" = "Truly-Modular-miapi-fabric-2.4.4-1.21.1.jar";
+            "hash" = "sha512-FDR8ijzYnQifRNBVwnl9hGxadD4V5bqPw+qAG1Q9GnqpiUeJDOet67WTzZOC6hQCJSEADXfn0Cabxlu07ZokBQ==";
+        };
     in {
         "uIuEvBkk" = _uIuEvBkk;
         "2I0h9Q9A" = _2I0h9Q9A;
@@ -1142,16 +1162,20 @@ let
         "oA5v0oDs" = _oA5v0oDs;
         "zybVVvVE" = _zybVVvVE;
         "fnEr0I9Z" = _fnEr0I9Z;
+        "mFAYly9H" = _mFAYly9H;
+        "FJquSo2e" = _FJquSo2e;
+        "Yvr0mGVF" = _Yvr0mGVF;
+        "DQBfbSSK" = _DQBfbSSK;
         "fabric-1.20.1" = _QD9BD0kZ;
-        "fabric-1.21" = _zybVVvVE;
-        "fabric-1.21.1" = _zybVVvVE;
+        "fabric-1.21" = _DQBfbSSK;
+        "fabric-1.21.1" = _DQBfbSSK;
         "quilt-1.20.1" = _QD9BD0kZ;
-        "quilt-1.21" = _zybVVvVE;
-        "quilt-1.21.1" = _zybVVvVE;
+        "quilt-1.21" = _DQBfbSSK;
+        "quilt-1.21.1" = _DQBfbSSK;
         "forge-1.20.1" = _W9uZWbXR;
         "neoforge-1.20.1" = _W9uZWbXR;
-        "neoforge-1.21" = _fnEr0I9Z;
-        "neoforge-1.21.1" = _fnEr0I9Z;
+        "neoforge-1.21" = _Yvr0mGVF;
+        "neoforge-1.21.1" = _Yvr0mGVF;
         "pkg-0.9.3-SNAPSHOT-1.20.1-fabric" = _uIuEvBkk;
         "pkg-0.9.3-SNAPSHOT-1.20.1-forge" = _2I0h9Q9A;
         "pkg-miapi-1.0-1.20.1-fabric" = _v2G1C0g4;
@@ -1330,7 +1354,11 @@ let
         "pkg-2.4.1-1.21.1-fabric" = _oA5v0oDs;
         "pkg-2.4.2-1.21.1-fabric" = _zybVVvVE;
         "pkg-2.4.2-1.21.1-neoforge" = _fnEr0I9Z;
-        "default" = _fnEr0I9Z;
+        "pkg-2.4.3-1.21.1-neoforge" = _mFAYly9H;
+        "pkg-2.4.3-1.21.1-fabric" = _FJquSo2e;
+        "pkg-2.4.4-1.21.1-neoforge" = _Yvr0mGVF;
+        "pkg-2.4.4-1.21.1-fabric" = _DQBfbSSK;
+        "default" = _DQBfbSSK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modular-item-api";

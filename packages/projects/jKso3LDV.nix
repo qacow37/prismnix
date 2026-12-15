@@ -311,6 +311,36 @@ let
             "file" = "Mythwoven-V1.0.2.0.jar";
             "hash" = "sha512-a5zgwZiF6lJQc8eUZgac0dIWtgMUfz4DS+LibfzufH7TNImNgKNJSe0cRzsP3u5CtfLBNasl6AmtPSfc5D8K9g==";
         };
+        _OaFjBIdR = {
+            "id" = "OaFjBIdR";
+            "file" = "Mythwoven-V1.0.3.0.jar";
+            "hash" = "sha512-W41Bidl5lRhdonCfe2v2o3YVFBMWLtJn+aS/UiQ0rndFpI5t0VRyzJqFZ7RwjNBvbx1THK8OMyKQ/2H9L8s5Gg==";
+        };
+        _tT7EklGK = {
+            "id" = "tT7EklGK";
+            "file" = "Mythwoven-V1.0.3.0.jar";
+            "hash" = "sha512-QwqfCNzccNPVzmDxOKiiteWoG1KbgESW7Bs7alV4GjQwGe1PzlVKJWQFQSwMdc69xNc/unS9fyrMjl7u8+oYDw==";
+        };
+        _YOYtCRS3 = {
+            "id" = "YOYtCRS3";
+            "file" = "Mythwoven-V1.0.4.0.jar";
+            "hash" = "sha512-QvYnV8cNJciHf8xEmwru77inc/GXXTr6+HvSrX0nAzledfZKh7+/Jwu7rg1hc79zdodEnfcgvlSP8E7g3dHxIQ==";
+        };
+        _WZjEBIKf = {
+            "id" = "WZjEBIKf";
+            "file" = "Mythwoven-V1.0.4.0.jar";
+            "hash" = "sha512-KlXGJpuTpeIZ2548aWj9lgggQkvJBhYqoMPgdEru2MkTLUiblgq7ESn+4XwjLT4zYh/FdOx7UMU2pgfaFlHUYA==";
+        };
+        _gSVkwOi9 = {
+            "id" = "gSVkwOi9";
+            "file" = "Mythwoven-V1.0.4.1.jar";
+            "hash" = "sha512-VRQ7SOVwjsKOoTnyOJm5dYdWi5sitkY9jxmWOkFmH72yJJRnH52W1qL0vftlCAFyvXmduifpTVqm2aGg8LvNqw==";
+        };
+        _cLARjf1q = {
+            "id" = "cLARjf1q";
+            "file" = "Mythwoven-V1.0.4.1.jar";
+            "hash" = "sha512-/ZtG4yoyWfAZeAMi9gMiAGr/qhH9v1gTi0LTlPWSPJ/WvxaAc8JU39fH021u+t88p53c4v+9/MWZ9VxujIyniQ==";
+        };
     in {
         "dWuJ0jGJ" = _dWuJ0jGJ;
         "aKUCe1Rh" = _aKUCe1Rh;
@@ -374,8 +404,14 @@ let
         "kO1ughi6" = _kO1ughi6;
         "7lYa8Zdu" = _7lYa8Zdu;
         "O8XMSywc" = _O8XMSywc;
-        "forge-1.20.1" = _7lYa8Zdu;
-        "neoforge-1.21.1" = _O8XMSywc;
+        "OaFjBIdR" = _OaFjBIdR;
+        "tT7EklGK" = _tT7EklGK;
+        "YOYtCRS3" = _YOYtCRS3;
+        "WZjEBIKf" = _WZjEBIKf;
+        "gSVkwOi9" = _gSVkwOi9;
+        "cLARjf1q" = _cLARjf1q;
+        "forge-1.20.1" = _gSVkwOi9;
+        "neoforge-1.21.1" = _cLARjf1q;
         "neoforge-1.21.2" = _2s568kbx;
         "neoforge-1.21.3" = _2s568kbx;
         "neoforge-1.21.4" = _2s568kbx;
@@ -443,7 +479,10 @@ let
         "pkg-R1.0.0.0" = _4YhM0pRh;
         "pkg-R-1.0.1.0" = _kO1ughi6;
         "pkg-V1.0.2.0" = _O8XMSywc;
-        "default" = _O8XMSywc;
+        "pkg-V1.0.3.0" = _tT7EklGK;
+        "pkg-V1.0.4.0" = _WZjEBIKf;
+        "pkg-V1.0.4.1" = _cLARjf1q;
+        "default" = _cLARjf1q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apocalypse_end";

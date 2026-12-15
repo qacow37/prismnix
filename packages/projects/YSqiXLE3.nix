@@ -251,6 +251,16 @@ let
             "file" = "cobblebrain-neoforge-1.7.2.jar";
             "hash" = "sha512-4Y/Cysw4EzysXbqE42q9ZQWx2SGYWqWfFlzhvWWHJyWX8PmT5DZ0zXrWq6GiVitoE+07uKLYcZJCxo8Dc1b0vA==";
         };
+        _fgkvk142 = {
+            "id" = "fgkvk142";
+            "file" = "cobblebrain-fabric-1.7.3.jar";
+            "hash" = "sha512-LZ6iCZhd45j8aB1zw5RrRYsDX0sospxGS/Xdd3WgjSy8CyQlLHfopUH1pHoUc3gHzS/B3664UJaGNJuV0fYf0w==";
+        };
+        _ANn6arRX = {
+            "id" = "ANn6arRX";
+            "file" = "cobblebrain-neoforge-1.7.3.jar";
+            "hash" = "sha512-1Gnv1Y/dXq+5c2JUTth5t5mTw3X6fAldPsEq4DvtVa6QhH29KhYWitEO+hkpkLIyE1Qyeh90PyobDrmnMONzxg==";
+        };
     in {
         "T8zj4XeF" = _T8zj4XeF;
         "LBvtkltP" = _LBvtkltP;
@@ -302,8 +312,10 @@ let
         "hG8ua1hm" = _hG8ua1hm;
         "mwx9Wm35" = _mwx9Wm35;
         "9yfamDLL" = _9yfamDLL;
-        "fabric-1.21.1" = _mwx9Wm35;
-        "neoforge-1.21.1" = _9yfamDLL;
+        "fgkvk142" = _fgkvk142;
+        "ANn6arRX" = _ANn6arRX;
+        "fabric-1.21.1" = _fgkvk142;
+        "neoforge-1.21.1" = _ANn6arRX;
         "pkg-0.6.0" = _T8zj4XeF;
         "pkg-0.7.0" = _LBvtkltP;
         "pkg-0.8.0" = _POEijBJQ;
@@ -354,7 +366,9 @@ let
         "pkg-Neoforge-1.7.1" = _hG8ua1hm;
         "pkg-Fabric-1.7.2" = _mwx9Wm35;
         "pkg-Neoforge-1.7.2" = _9yfamDLL;
-        "default" = _9yfamDLL;
+        "pkg-Fabric-1.7.3" = _fgkvk142;
+        "pkg-Neoforge-1.7.3" = _ANn6arRX;
+        "default" = _ANn6arRX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblebrain-ai-dialogue-system-for-cobblemon";

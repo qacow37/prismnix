@@ -16,15 +16,22 @@ let
             "file" = "mma-1.9.4+mc1.20.4.jar";
             "hash" = "sha512-4q9SpA6GoCuTXwXtT0UE1/9cZpa2bNESnUEm9ZjtWiIag4H6v9/MIKpLktth1l53L9chpNz8zrYZvlDEjG4dcA==";
         };
+        _6jNqXCgJ = {
+            "id" = "6jNqXCgJ";
+            "file" = "mma-1.9.5+mc1.20.4.jar";
+            "hash" = "sha512-bT2bNxVjQQJGERqK2rslblQ9sUPGf3WpTVlQGE7dtSBP/M5aC3qdcc8SDL2rrLFV2Y1JovXYbd59MoybLlByBQ==";
+        };
     in {
         "fdFpNlGO" = _fdFpNlGO;
         "sKzSf1X4" = _sKzSf1X4;
         "ZvmMMJeb" = _ZvmMMJeb;
-        "fabric-1.20.4" = _ZvmMMJeb;
+        "6jNqXCgJ" = _6jNqXCgJ;
+        "fabric-1.20.4" = _6jNqXCgJ;
         "pkg-1.9.2+mc1.20.4" = _fdFpNlGO;
         "pkg-1.9.3+mc1.20.4" = _sKzSf1X4;
         "pkg-1.9.4+mc1.20.4" = _ZvmMMJeb;
-        "default" = _ZvmMMJeb;
+        "pkg-1.9.5+mc1.20.4" = _6jNqXCgJ;
+        "default" = _6jNqXCgJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mma";

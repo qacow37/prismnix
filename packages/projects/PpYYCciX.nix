@@ -131,6 +131,16 @@ let
             "file" = "motorassistancemod-neoforge-26.3-3.2.0.jar";
             "hash" = "sha512-n6tI2CsvvNt0W2MmKFnZj4vxIEgujD2H7hGmzxg47EeIlG1lV1ssy4tLDYP8UdASfxmKjeB9jGcyRe+BbRiPWw==";
         };
+        _tD2r0RCd = {
+            "id" = "tD2r0RCd";
+            "file" = "motorassistancemod-neoforge-26.4-3.3.0.jar";
+            "hash" = "sha512-UPx3gHlzzGyb+oIZ1YTS2ALAnPB6WSlHKD89yX2XBMaZ6pHsa1hOw+CgGAt4ePoIx+Qb+PWB3jDTsgcAKZCCjg==";
+        };
+        _jJu1Y8Yp = {
+            "id" = "jJu1Y8Yp";
+            "file" = "motorassistancemod-fabric-26.4-3.3.0.jar";
+            "hash" = "sha512-ItCcb/jf0UzNmY8sAMSbOwSrOZXweC51pFj7eGtxu7jIb0HtEyt1yXO9b8CMmBfFJ/ERV2UyWt22XE/UwcvBzA==";
+        };
     in {
         "x29WVXQL" = _x29WVXQL;
         "3yAiQGwC" = _3yAiQGwC;
@@ -158,6 +168,8 @@ let
         "RvRQIZLP" = _RvRQIZLP;
         "Lvpo9ZVd" = _Lvpo9ZVd;
         "WHnfJKSe" = _WHnfJKSe;
+        "tD2r0RCd" = _tD2r0RCd;
+        "jJu1Y8Yp" = _jJu1Y8Yp;
         "fabric-1.20.1" = _xyiXcQxM;
         "fabric-1.21.1" = _E8cOvdHx;
         "fabric-1.21.2" = _E8cOvdHx;
@@ -175,6 +187,7 @@ let
         "fabric-26.1.2" = _6aaZ1cnr;
         "fabric-26.2" = _AP8HcfRa;
         "fabric-26.3" = _Lvpo9ZVd;
+        "fabric-26.4" = _jJu1Y8Yp;
         "forge-1.20.1" = _SLOQXBTz;
         "forge-26.2" = _qsCutA3S;
         "forge-26.3" = _RvRQIZLP;
@@ -194,6 +207,7 @@ let
         "neoforge-26.1.2" = _u874NYHv;
         "neoforge-26.2" = _TF5ZIkbu;
         "neoforge-26.3" = _WHnfJKSe;
+        "neoforge-26.4" = _tD2r0RCd;
         "pkg-2.0.0" = _x29WVXQL;
         "pkg-2.1.0" = _1kkdEDhA;
         "pkg-3.0.0" = _6aaZ1cnr;
@@ -211,7 +225,9 @@ let
         "pkg-3.2.0-MC26.3-forge" = _RvRQIZLP;
         "pkg-3.2.0-MC26.3-fabric" = _Lvpo9ZVd;
         "pkg-3.2.0-MC26.3-neoforge" = _WHnfJKSe;
-        "default" = _WHnfJKSe;
+        "pkg-3.3.0-MC26.4-neoforge" = _tD2r0RCd;
+        "pkg-3.3.0-MC26.4-fabric" = _jJu1Y8Yp;
+        "default" = _jJu1Y8Yp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "motor-assistance";

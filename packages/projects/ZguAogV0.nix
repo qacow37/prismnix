@@ -256,6 +256,11 @@ let
             "file" = "combinedworld-1.38.jar";
             "hash" = "sha512-hLB2p6G190fhFVIFG1mOOBmXh9I08nqza+mkI7FsIymD2QQT8TdZ/NA5d9unCyDOrFt9eTsxApA2PB560nfbig==";
         };
+        _z1jOkkNC = {
+            "id" = "z1jOkkNC";
+            "file" = "combinedworld-1.39.jar";
+            "hash" = "sha512-ek8BqOMDNEi24xfBMgwLRPCylsk90Fze7vZ9xO4FXS5ZzN4yRvrPkWyojS1lKLIjBBrRKWfGwE5YIZZTg64/sA==";
+        };
     in {
         "yjcgLW2l" = _yjcgLW2l;
         "KfGuKtSf" = _KfGuKtSf;
@@ -308,6 +313,7 @@ let
         "EbyEjxh6" = _EbyEjxh6;
         "vK0LGEPa" = _vK0LGEPa;
         "ToMUkaBj" = _ToMUkaBj;
+        "z1jOkkNC" = _z1jOkkNC;
         "fabric-1.20.4" = _TedVecam;
         "fabric-1.20.5" = _QTMDY3Ca;
         "fabric-1.20.6" = _QTMDY3Ca;
@@ -326,6 +332,7 @@ let
         "fabric-26.1.2" = _inin1V9P;
         "fabric-26.2" = _vK0LGEPa;
         "fabric-26.3" = _ToMUkaBj;
+        "fabric-26.4" = _z1jOkkNC;
         "pkg-0.1" = _yjcgLW2l;
         "pkg-0.2" = _KfGuKtSf;
         "pkg-0.2.1" = _EfbvI4JX;
@@ -374,7 +381,8 @@ let
         "pkg-1.36" = _EbyEjxh6;
         "pkg-1.37" = _vK0LGEPa;
         "pkg-1.38" = _ToMUkaBj;
-        "default" = _ToMUkaBj;
+        "pkg-1.39" = _z1jOkkNC;
+        "default" = _z1jOkkNC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "combinedworld";

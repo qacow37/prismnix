@@ -321,6 +321,16 @@ let
             "file" = "paperdoll-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-Dq7CkWnxmaL1qB6NA5mkcyAMTFt8rUw1qI1TaFEO5uJAcCK4v2b61FbX+vaTg9y3k64UaymhGJcHYqMgfjcgVA==";
         };
+        _H3qLKeLr = {
+            "id" = "H3qLKeLr";
+            "file" = "paperdoll-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-/LrTarQceaqB45eZpxAAB3K4hed+HUnwEMd5AVq5INEC3rafvwQQNebqaY1D1Cs0KBkkrP8HDIBKZIO2qNFmwQ==";
+        };
+        _N92hJgAo = {
+            "id" = "N92hJgAo";
+            "file" = "paperdoll-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-CQ4IBRhOaHX9gKyi4cfADlOCz3E52JnYUTGDo57FUAoQ7XVseFn7G4q2RlgItgJJ3/3OumRBkuywGlo5jsQDBA==";
+        };
     in {
         "Z1FHYb5j" = _Z1FHYb5j;
         "fP6Y3u25" = _fP6Y3u25;
@@ -386,6 +396,8 @@ let
         "pyQ1p3iZ" = _pyQ1p3iZ;
         "GdHKQeAi" = _GdHKQeAi;
         "jcoGD3zy" = _jcoGD3zy;
+        "H3qLKeLr" = _H3qLKeLr;
+        "N92hJgAo" = _N92hJgAo;
         "forge-1.19.2" = _Z1FHYb5j;
         "forge-1.19.3" = _Aq2ZAW0Y;
         "forge-1.19.4" = _yKaSv01a;
@@ -412,6 +424,7 @@ let
         "fabric-26.1.2" = _rPWUWLph;
         "fabric-26.2" = _pyQ1p3iZ;
         "fabric-26.3" = _GdHKQeAi;
+        "fabric-26.4" = _H3qLKeLr;
         "neoforge-1.20.4" = _eU67vlr0;
         "neoforge-1.21.1" = _cCfXqOtQ;
         "neoforge-1.21.3" = _O9nE3jDm;
@@ -427,6 +440,7 @@ let
         "neoforge-26.1.2" = _DNKmln1s;
         "neoforge-26.2" = _30yVAyi7;
         "neoforge-26.3" = _jcoGD3zy;
+        "neoforge-26.4" = _N92hJgAo;
         "pkg-v4.0.0-1.19.2-Forge" = _Z1FHYb5j;
         "pkg-v4.0.0-1.19.2-Fabric" = _fP6Y3u25;
         "pkg-v5.0.0-1.19.3-Fabric" = _5eQ8PCYF;
@@ -477,7 +491,8 @@ let
         "pkg-26.1.5" = _rPWUWLph;
         "pkg-26.2.3" = _pyQ1p3iZ;
         "pkg-26.3.0" = _jcoGD3zy;
-        "default" = _jcoGD3zy;
+        "pkg-26.4.0" = _N92hJgAo;
+        "default" = _N92hJgAo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "paper-doll";

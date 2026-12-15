@@ -701,6 +701,46 @@ let
             "file" = "grieflogger-neoforge-21.1.7.jar";
             "hash" = "sha512-sMofWZkMkeclswvi6TLqSDRISm6IsIzbCnyFEb0lEUcB4rzOPke2tnVacAd8wLuxzuLddRSwcCx+DLeIURH2UQ==";
         };
+        _GyqvLBeY = {
+            "id" = "GyqvLBeY";
+            "file" = "grieflogger-neoforge-20.1.5.jar";
+            "hash" = "sha512-YTftNECA21LEKaz5f/kSxj73n6fq8RJ9xtaMto8EmoAv9yWnZs4ohXrmJW/WzBS2nP+JWvi3SxTzopQrWW0PHw==";
+        };
+        _mu7ZCVMb = {
+            "id" = "mu7ZCVMb";
+            "file" = "grieflogger-fabric-20.1.5.jar";
+            "hash" = "sha512-SlDKOrwWrguIBc+Fjxf7ZEmbsR7TT9P6+5a+vnzroBCZ5S+1sUT5x6L8gFZFr4ZbyGI7rIvQzPBWYrlazLRu7Q==";
+        };
+        _U6DtjDcy = {
+            "id" = "U6DtjDcy";
+            "file" = "grieflogger-neoforge-21.1.8.jar";
+            "hash" = "sha512-AMrqy0advljJA8z1RFfSCgFj9B/aMCcI813q8KHc0lCtH+KoqTKuhHlUyekkWTYId4dJ09hwYzZLaFLaL1MUxg==";
+        };
+        _eMRfcxPR = {
+            "id" = "eMRfcxPR";
+            "file" = "grieflogger-fabric-21.1.8.jar";
+            "hash" = "sha512-5INX3sU6cCYSx66tskLQBG5g11K3nP5GN+1Kf9h6bbFC3mRLiW+FCCmhDmclhfpCB8AfbKv99KsaMOqkcnyzsA==";
+        };
+        _utEjyMtw = {
+            "id" = "utEjyMtw";
+            "file" = "grieflogger-fabric-22.1.0.jar";
+            "hash" = "sha512-0O2j0qyhUtFcEENsmvdbKh2JpwETrnOomcOYQFV7FEI6CKSMq/b0E8Fh6rbJbQBwthvPKojsxhzuEpdh/Nwv+Q==";
+        };
+        _BH1GaUDs = {
+            "id" = "BH1GaUDs";
+            "file" = "grieflogger-neoforge-22.1.0.jar";
+            "hash" = "sha512-G9vlnP1gk5yHdPIhnP7t+AM2Ks6OY9Id9Vg9J4karDHHVv/bgpbR1UhC/unzKVXn/Nv6hTbOYM8y+cue0HxnJg==";
+        };
+        _pQARt8y0 = {
+            "id" = "pQARt8y0";
+            "file" = "grieflogger-neoforge-23.1.0.jar";
+            "hash" = "sha512-w9S+5UL++pqSIS5wtEiuR0Z2iQKKpS1KBwVj/ToIkeWe2HrGQssH/g1JpPk9xe0VcbALakJz5PW4jp4OURuU4g==";
+        };
+        _PoB5nQUo = {
+            "id" = "PoB5nQUo";
+            "file" = "grieflogger-fabric-23.1.0.jar";
+            "hash" = "sha512-NoOANbgyBE8GgSKJg9NWRi0uruv+iMHCSLzNiwwgA4t9iDH6/TmzjfEnoYVVLYxGdr2DMkB8keX96fokRwUF+A==";
+        };
     in {
         "8s3cBiAF" = _8s3cBiAF;
         "lu6vLTre" = _lu6vLTre;
@@ -842,6 +882,14 @@ let
         "MU1A9nYG" = _MU1A9nYG;
         "QkjRJ094" = _QkjRJ094;
         "v5UxUtdz" = _v5UxUtdz;
+        "GyqvLBeY" = _GyqvLBeY;
+        "mu7ZCVMb" = _mu7ZCVMb;
+        "U6DtjDcy" = _U6DtjDcy;
+        "eMRfcxPR" = _eMRfcxPR;
+        "utEjyMtw" = _utEjyMtw;
+        "BH1GaUDs" = _BH1GaUDs;
+        "pQARt8y0" = _pQARt8y0;
+        "PoB5nQUo" = _PoB5nQUo;
         "fabric-1.20.1" = _hHiDy0Ap;
         "fabric-1.19.2" = _QP2iiKe2;
         "fabric-1.20.6" = _p2dgvGhr;
@@ -854,8 +902,10 @@ let
         "fabric-1.21.9" = _W00iASFN;
         "fabric-1.21.10" = _W00iASFN;
         "fabric-1.21.11" = _DtRNcTw4;
-        "fabric-26.1.2" = _xSeLw3Kh;
-        "fabric-26.2" = _QkjRJ094;
+        "fabric-26.1.2" = _mu7ZCVMb;
+        "fabric-26.2" = _eMRfcxPR;
+        "fabric-26.3" = _utEjyMtw;
+        "fabric-26.4" = _PoB5nQUo;
         "forge-1.20.1" = _lXYmV1xl;
         "forge-1.19.2" = _ayrZL1Bq;
         "neoforge-1.20.6" = _GNv8GEeI;
@@ -868,8 +918,10 @@ let
         "neoforge-1.21.9" = _6VwFUHXW;
         "neoforge-1.21.10" = _6VwFUHXW;
         "neoforge-1.21.11" = _Gi0K1Nwh;
-        "neoforge-26.1.2" = _P8pPh0Yw;
-        "neoforge-26.2" = _v5UxUtdz;
+        "neoforge-26.1.2" = _GyqvLBeY;
+        "neoforge-26.2" = _U6DtjDcy;
+        "neoforge-26.3" = _BH1GaUDs;
+        "neoforge-26.4" = _pQARt8y0;
         "pkg-1.0" = _lu6vLTre;
         "pkg-1.0.1" = _KVtvDtow;
         "pkg-1.0.2" = _3hclj5R0;
@@ -936,7 +988,11 @@ let
         "pkg-21.1.5" = _b7AO3OVR;
         "pkg-21.1.6" = _MU1A9nYG;
         "pkg-21.1.7" = _v5UxUtdz;
-        "default" = _v5UxUtdz;
+        "pkg-20.1.5" = _mu7ZCVMb;
+        "pkg-21.1.8" = _eMRfcxPR;
+        "pkg-22.1.0" = _BH1GaUDs;
+        "pkg-23.1.0" = _PoB5nQUo;
+        "default" = _PoB5nQUo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "grieflogger";

@@ -46,6 +46,11 @@ let
             "file" = "AutoAFKfishing-26.3.2.jar";
             "hash" = "sha512-1txz7kndeWJUw/kZVLRFJb3LjbwhJB9qFbxHqT1hIAqdmi3nm0lFJhKp0z5LN4dzLf5STYeFKAefpLcagQqE9A==";
         };
+        _62Q7Jarp = {
+            "id" = "62Q7Jarp";
+            "file" = "AutoAFKfishing-26.4.0.jar";
+            "hash" = "sha512-zz+2OMhbH0gYJKbHJzY8I8y+Edqv4gD9uvQJzY0IhPIY++apfj+ZxFwDZEw7cAybc0NcXAcBG3yGJQqehxB1lg==";
+        };
     in {
         "H5anHPu5" = _H5anHPu5;
         "mkpKO7oB" = _mkpKO7oB;
@@ -56,6 +61,7 @@ let
         "HAKJUS0v" = _HAKJUS0v;
         "HHpTXhPe" = _HHpTXhPe;
         "acHU2Niy" = _acHU2Niy;
+        "62Q7Jarp" = _62Q7Jarp;
         "fabric-1.21.8" = _jjgFuwzX;
         "fabric-1.21.9" = _mkpKO7oB;
         "fabric-1.21.10" = _mkpKO7oB;
@@ -72,6 +78,7 @@ let
         "fabric-1.21.6" = _jjgFuwzX;
         "fabric-1.21.7" = _jjgFuwzX;
         "fabric-26.3" = _acHU2Niy;
+        "fabric-26.4" = _62Q7Jarp;
         "forge-1.21.1" = _5NpHO1xa;
         "forge-1.21.2" = _5NpHO1xa;
         "forge-1.21.3" = _5NpHO1xa;
@@ -84,7 +91,8 @@ let
         "pkg-26.1.2" = _HAKJUS0v;
         "pkg-26.3.0" = _HHpTXhPe;
         "pkg-26.3.2" = _acHU2Niy;
-        "default" = _acHU2Niy;
+        "pkg-26.4.0" = _62Q7Jarp;
+        "default" = _62Q7Jarp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-afk-fishing";

@@ -91,6 +91,16 @@ let
             "file" = "moremobdrops-1.8.jar";
             "hash" = "sha512-ILR+8EVKiDNf7JbmVUSNz1dsAJGdXs9bD5BKYpV37cvKOJVdw0siO9AbBrla/RBWtiqn87fMunke91qrS/+jnA==";
         };
+        _3HQZXyqT = {
+            "id" = "3HQZXyqT";
+            "file" = "moremobdrops26.4v1.8.1.zip";
+            "hash" = "sha512-gzKNQVtqejkJckZbHkUuNgqbTD6sLb9rysNB+AMCX6WwmczaKW+MCyY3K6rl1900mFSLY/A/8Y/JRJqLtUbktw==";
+        };
+        _dJCxMtHH = {
+            "id" = "dJCxMtHH";
+            "file" = "moremobdrops-1.8.1.jar";
+            "hash" = "sha512-zIDbz9Y6byvVJuHOEECfmj6LfTRxZzUyJR9Zxga5yMxXhBmGc7pM+ngInlBPDd1d1mit8MyNIclL9S9lcMfxwQ==";
+        };
     in {
         "FnklLdYX" = _FnklLdYX;
         "YmKrTt8D" = _YmKrTt8D;
@@ -110,6 +120,8 @@ let
         "6ce8NqRH" = _6ce8NqRH;
         "7ej9t9vg" = _7ej9t9vg;
         "UEfk80g4" = _UEfk80g4;
+        "3HQZXyqT" = _3HQZXyqT;
+        "dJCxMtHH" = _dJCxMtHH;
         "datapack-1.21.4" = _nCpO9tvX;
         "datapack-1.21.5" = _nCpO9tvX;
         "datapack-1.21.6" = _nCpO9tvX;
@@ -122,7 +134,8 @@ let
         "datapack-26.1.1" = _6M5N6SoG;
         "datapack-26.1.2" = _6M5N6SoG;
         "datapack-26.2" = _6EnTvSQJ;
-        "datapack-26.3" = _7ej9t9vg;
+        "datapack-26.3" = _3HQZXyqT;
+        "datapack-26.4" = _3HQZXyqT;
         "fabric-1.21.8" = _N4cKBide;
         "fabric-1.21.9" = _N4cKBide;
         "fabric-1.21.10" = _N4cKBide;
@@ -131,7 +144,8 @@ let
         "fabric-26.1.1" = _BwD1aB4T;
         "fabric-26.1.2" = _BwD1aB4T;
         "fabric-26.2" = _6ce8NqRH;
-        "fabric-26.3" = _UEfk80g4;
+        "fabric-26.3" = _dJCxMtHH;
+        "fabric-26.4" = _dJCxMtHH;
         "forge-1.21.8" = _N4cKBide;
         "forge-1.21.9" = _N4cKBide;
         "forge-1.21.10" = _N4cKBide;
@@ -140,7 +154,8 @@ let
         "forge-26.1.1" = _BwD1aB4T;
         "forge-26.1.2" = _BwD1aB4T;
         "forge-26.2" = _6ce8NqRH;
-        "forge-26.3" = _UEfk80g4;
+        "forge-26.3" = _dJCxMtHH;
+        "forge-26.4" = _dJCxMtHH;
         "neoforge-1.21.8" = _N4cKBide;
         "neoforge-1.21.9" = _N4cKBide;
         "neoforge-1.21.10" = _N4cKBide;
@@ -149,7 +164,8 @@ let
         "neoforge-26.1.1" = _BwD1aB4T;
         "neoforge-26.1.2" = _BwD1aB4T;
         "neoforge-26.2" = _6ce8NqRH;
-        "neoforge-26.3" = _UEfk80g4;
+        "neoforge-26.3" = _dJCxMtHH;
+        "neoforge-26.4" = _dJCxMtHH;
         "quilt-1.21.8" = _N4cKBide;
         "quilt-1.21.9" = _N4cKBide;
         "quilt-1.21.10" = _N4cKBide;
@@ -158,7 +174,8 @@ let
         "quilt-26.1.1" = _BwD1aB4T;
         "quilt-26.1.2" = _BwD1aB4T;
         "quilt-26.2" = _6ce8NqRH;
-        "quilt-26.3" = _UEfk80g4;
+        "quilt-26.3" = _dJCxMtHH;
+        "quilt-26.4" = _dJCxMtHH;
         "pkg-1" = _FnklLdYX;
         "pkg-1.1" = _YmKrTt8D;
         "pkg-1.2" = _xaPQcXGH;
@@ -177,7 +194,9 @@ let
         "pkg-1.7.1+mod" = _6ce8NqRH;
         "pkg-1.8" = _7ej9t9vg;
         "pkg-1.8+mod" = _UEfk80g4;
-        "default" = _UEfk80g4;
+        "pkg-1.8.1" = _3HQZXyqT;
+        "pkg-1.8.1+mod" = _dJCxMtHH;
+        "default" = _dJCxMtHH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moremobdrops";

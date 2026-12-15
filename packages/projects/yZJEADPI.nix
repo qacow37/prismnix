@@ -41,6 +41,16 @@ let
             "file" = "rustlingspots-teamrocket-fabric-2.1.jar";
             "hash" = "sha512-JvWh8cLz8l0HXmw87PIQIB28KLsaNWBS1LF0zUdLJ7kgmCdaS3rxfEhU8pMSiSf5JGXbnKGtb7PufOn2BNn1TQ==";
         };
+        _u0CiO6xO = {
+            "id" = "u0CiO6xO";
+            "file" = "rustlingspots-teamrocket-fabric-2.1.1.jar";
+            "hash" = "sha512-tm4Ob52BzLLBrTsmya3kn3YVU2c9KIqzn5YW5lMR0bq/bJDfut99/FNrn7z8aiORTLAdTTuYNtPrqQw58/4n8A==";
+        };
+        _1G5BfE88 = {
+            "id" = "1G5BfE88";
+            "file" = "rustlingspots-teamrocket-neoforge-2.1.1.jar";
+            "hash" = "sha512-lq/6hAYi/8j67Qroj4Bo9eWjHm1kHKeLKJZLz5L2MiS1iaNTCJZn7bDQiMu4hDGR+R+t2zSFSKpA4II3ZQPR3w==";
+        };
     in {
         "1gHIM8Jq" = _1gHIM8Jq;
         "I4qpzf9k" = _I4qpzf9k;
@@ -50,13 +60,16 @@ let
         "W1uG628B" = _W1uG628B;
         "gn4ZcMZv" = _gn4ZcMZv;
         "CWBaFcEL" = _CWBaFcEL;
-        "neoforge-1.21.1" = _gn4ZcMZv;
-        "fabric-1.21.1" = _CWBaFcEL;
+        "u0CiO6xO" = _u0CiO6xO;
+        "1G5BfE88" = _1G5BfE88;
+        "neoforge-1.21.1" = _1G5BfE88;
+        "fabric-1.21.1" = _u0CiO6xO;
         "pkg-1.0" = _I4qpzf9k;
         "pkg-1.1" = _smb0wjuD;
         "pkg-2.0" = _W1uG628B;
         "pkg-2.1" = _CWBaFcEL;
-        "default" = _CWBaFcEL;
+        "pkg-2.1.1" = _1G5BfE88;
+        "default" = _1G5BfE88;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rs-teamrocket-addon";

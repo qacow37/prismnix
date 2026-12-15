@@ -36,6 +36,16 @@ let
             "file" = "CMGSS 2.0.0 neo.zip";
             "hash" = "sha512-9ZF2KsAXM6/IPnRp9GBnP0llVFPhQlyjam7yYquoXvJY+5KkwqM1khoQ0a0QrnD4NXt5LT+/WGx1gb+TUBC7eA==";
         };
+        _QarzzTQ5 = {
+            "id" = "QarzzTQ5";
+            "file" = "CMGSS 2.0.1 forge C6.zip";
+            "hash" = "sha512-fco49MPRgbtQ98IjMLFqOcFqwIYODZhJe5BajDwwapMs2K7Gm79JIWyvL4zoSFMkfmm8LjI00RMQSbefj2M3Zw==";
+        };
+        _kMOZTtdJ = {
+            "id" = "kMOZTtdJ";
+            "file" = "CMGSS 2.0.1 neo C6.zip";
+            "hash" = "sha512-BT+Vv95gV5r4u2v8QKzEOerDNAW8D06JpDqVrDD4xPhuZCgKYifes1XoO22S+i15Rmm3ELra8XHhkGevYxaiXQ==";
+        };
     in {
         "CAhCtmlJ" = _CAhCtmlJ;
         "k1AkgK9b" = _k1AkgK9b;
@@ -44,15 +54,19 @@ let
         "mkAA1GH7" = _mkAA1GH7;
         "gfEPqm7P" = _gfEPqm7P;
         "H31pKNqc" = _H31pKNqc;
-        "minecraft-1.20.1" = _gfEPqm7P;
+        "QarzzTQ5" = _QarzzTQ5;
+        "kMOZTtdJ" = _kMOZTtdJ;
+        "minecraft-1.20.1" = _QarzzTQ5;
         "minecraft-1.18.2" = _gfEPqm7P;
         "minecraft-1.19.2" = _gfEPqm7P;
-        "minecraft-1.21.1" = _H31pKNqc;
+        "minecraft-1.21.1" = _kMOZTtdJ;
         "pkg-1.0.0" = _xbUYO5um;
         "pkg-1.0.1" = _k1AkgK9b;
         "pkg-1.0.2" = _ecS89ord;
         "pkg-2.0.0" = _H31pKNqc;
-        "default" = _H31pKNqc;
+        "pkg-2.0.1_forge_C6" = _QarzzTQ5;
+        "pkg-2.0.1_neoforge_C6" = _kMOZTtdJ;
+        "default" = _kMOZTtdJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-military-grade-steel-signal";

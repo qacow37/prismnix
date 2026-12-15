@@ -21,17 +21,31 @@ let
             "file" = "WesterosPaths-1.3.1.jar";
             "hash" = "sha512-5Tn4YqACv4JakLKjBG6mWNdL0WAJEW7Twf7pZTb1FMsx3zcwudLtw1sY4dMkjP4uQUbrBhPeNw1WQ+TGT5cT6Q==";
         };
+        _Vw6LUFjW = {
+            "id" = "Vw6LUFjW";
+            "file" = "WesterosPaths-1.3.3.jar";
+            "hash" = "sha512-mYjssc8gByqRyc1vUg3FJZ0jQmW31xXPTfy65J5oxHhAxS1ZsWQTOkAWj7E3cOi4haNCqjwIjyGDhf9AOip2gw==";
+        };
+        _ZgZGib3n = {
+            "id" = "ZgZGib3n";
+            "file" = "WesterosPaths-1.3.4.jar";
+            "hash" = "sha512-PvmoSDtR+DfmYy/0fIQu+uBge5LVshsNxoACPmW40Lx2dNmn6y+UTZpc3lZcXmFmHiPob9zS82cJSQULDzFtvQ==";
+        };
     in {
         "jvjUH1r5" = _jvjUH1r5;
         "hbOGBbhe" = _hbOGBbhe;
         "PlTf7ehO" = _PlTf7ehO;
         "8DOjfEYs" = _8DOjfEYs;
-        "fabric-1.21.1" = _8DOjfEYs;
+        "Vw6LUFjW" = _Vw6LUFjW;
+        "ZgZGib3n" = _ZgZGib3n;
+        "fabric-1.21.1" = _ZgZGib3n;
         "pkg-1.2.5" = _jvjUH1r5;
         "pkg-1.2.6" = _hbOGBbhe;
         "pkg-1.2.7" = _PlTf7ehO;
         "pkg-1.3.1" = _8DOjfEYs;
-        "default" = _8DOjfEYs;
+        "pkg-1.3.3" = _Vw6LUFjW;
+        "pkg-1.3.4" = _ZgZGib3n;
+        "default" = _ZgZGib3n;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "westeros-paths";

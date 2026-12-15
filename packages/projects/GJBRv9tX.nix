@@ -631,6 +631,11 @@ let
             "file" = "sporeinquisition-5.1.jar";
             "hash" = "sha512-jd5PD7zV4+7STzTsvMZgZqZLFINLOQtKDdM4IIxo8DQOLB/aiDbtGBhNOMtf00/ayDQrK+wzpZ5oyBXSeGQK3A==";
         };
+        _XWgZLzmO = {
+            "id" = "XWgZLzmO";
+            "file" = "sporeinquisition-5.2.jar";
+            "hash" = "sha512-Ontb/uG9Zu2qaSvnvF+2dGLX5hNfLLAhDy08n+gXSPTaQmkQe4cqQmavPm2Kl8sZPaLuJZu5XxXJOFsNGifgpA==";
+        };
     in {
         "CMwE08dA" = _CMwE08dA;
         "MGWtm4h5" = _MGWtm4h5;
@@ -758,10 +763,11 @@ let
         "O9twV0gG" = _O9twV0gG;
         "HiSd6LKY" = _HiSd6LKY;
         "61Fmtbya" = _61Fmtbya;
+        "XWgZLzmO" = _XWgZLzmO;
         "datapack-1.20.1" = _hkHmZO1N;
         "datapack-1.21.1" = _FY0dLtQs;
         "forge-1.20.1" = _9ldZuUhK;
-        "neoforge-1.21.1" = _61Fmtbya;
+        "neoforge-1.21.1" = _XWgZLzmO;
         "neoforge-1.21.11" = _1Pw6nJGT;
         "pkg-INQ1" = _CMwE08dA;
         "pkg-INQ_1.1" = _MGWtm4h5;
@@ -840,7 +846,8 @@ let
         "pkg-3.3.0" = _9ldZuUhK;
         "pkg-5.0" = _O9twV0gG;
         "pkg-5.1" = _61Fmtbya;
-        "default" = _61Fmtbya;
+        "pkg-5.2(hotfix)" = _XWgZLzmO;
+        "default" = _XWgZLzmO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spore-inquisition";

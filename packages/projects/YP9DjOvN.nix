@@ -136,6 +136,11 @@ let
             "file" = "tetra-1.20.1-6.17.0.jar";
             "hash" = "sha512-c5aJHwx0RquTxxShWkBCEeJnVrfTFsGY8vPOLPib3uC+x4mmS9ZHz1zWwhulvgncZxk9CpCjEe5T5Vx+pNz1WA==";
         };
+        _oGo7lpvD = {
+            "id" = "oGo7lpvD";
+            "file" = "tetra-1.20.1-6.17.1.jar";
+            "hash" = "sha512-KrbHOEvKUIjrrolx/j/kptN7fGD3sYod8MKG4JpWJo84kMhat3Zpgk/8jQlfSNB5r2j+HCLE15a0PfAuClQHYg==";
+        };
     in {
         "db6bS0KD" = _db6bS0KD;
         "okiVspv1" = _okiVspv1;
@@ -164,11 +169,12 @@ let
         "AFGZ74wD" = _AFGZ74wD;
         "mKVFgfNO" = _mKVFgfNO;
         "voxpV4mH" = _voxpV4mH;
+        "oGo7lpvD" = _oGo7lpvD;
         "forge-1.19.1" = _tj9wtOla;
         "forge-1.19.2" = _tj9wtOla;
         "forge-1.19" = _959pYI3r;
-        "forge-1.20.1" = _voxpV4mH;
-        "neoforge-1.20.1" = _voxpV4mH;
+        "forge-1.20.1" = _oGo7lpvD;
+        "neoforge-1.20.1" = _oGo7lpvD;
         "pkg-5.3.0" = _db6bS0KD;
         "pkg-5.3.1" = _okiVspv1;
         "pkg-5.4.0" = _O0XIA63a;
@@ -196,7 +202,8 @@ let
         "pkg-6.15.0" = _AFGZ74wD;
         "pkg-6.16.0" = _mKVFgfNO;
         "pkg-6.17.0" = _voxpV4mH;
-        "default" = _voxpV4mH;
+        "pkg-6.17.1" = _oGo7lpvD;
+        "default" = _oGo7lpvD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tetra";

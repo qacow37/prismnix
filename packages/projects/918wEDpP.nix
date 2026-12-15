@@ -86,6 +86,16 @@ let
             "file" = "nightvisiontoggle-1.0.4.jar";
             "hash" = "sha512-ZRWCuVWQOWuwdwTUZrmU4dKbBilSBbI0X0+lQf+ukaQDOvhTjGI2DRxG6MQBatsxfSf1I3uaPOqrZr0kf+uuNg==";
         };
+        _A45TkwaC = {
+            "id" = "A45TkwaC";
+            "file" = "nightvisiontoggle-1.0.4.jar";
+            "hash" = "sha512-lFAyahXsFOb6XxEGGd65BiR3afdXMnbOKBDnT4HdrH67nJpmYpfqoIYf4CHSM5uM3WSH49cHidtLiEZVdbDLgQ==";
+        };
+        _5Lm6DGES = {
+            "id" = "5Lm6DGES";
+            "file" = "nightvisiontoggle-1.0.4.jar";
+            "hash" = "sha512-XO8MFJ8EnAbs8phbz/VNRLMEQ7sJ0l1MzEvaMLG4Sn7WfV3nY7ZtkU96tLekUW1H0hSYglePjPwSAtWthapY4A==";
+        };
     in {
         "EJnnQHlR" = _EJnnQHlR;
         "7iwhDteb" = _7iwhDteb;
@@ -104,6 +114,8 @@ let
         "DWvVe1Ho" = _DWvVe1Ho;
         "p4rusGvk" = _p4rusGvk;
         "6MYSXkg8" = _6MYSXkg8;
+        "A45TkwaC" = _A45TkwaC;
+        "5Lm6DGES" = _5Lm6DGES;
         "fabric-1.20" = _EJnnQHlR;
         "fabric-1.20.1" = _EJnnQHlR;
         "fabric-1.20.2" = _EJnnQHlR;
@@ -116,6 +128,7 @@ let
         "fabric-26.1.2" = _tIvl3VEe;
         "fabric-26.2" = _75KFgJQa;
         "fabric-26.3" = _p4rusGvk;
+        "fabric-26.4" = _A45TkwaC;
         "neoforge-1.21.1" = _zkdNJn6u;
         "neoforge-1.21.10" = _pnl1RGhV;
         "neoforge-1.21.11" = _9QfbrdJq;
@@ -123,14 +136,15 @@ let
         "neoforge-26.1.1" = _3OP30TFj;
         "neoforge-26.1.2" = _3OP30TFj;
         "neoforge-26.2" = _DWvVe1Ho;
-        "neoforge-26.3" = _6MYSXkg8;
+        "neoforge-26.3" = _5Lm6DGES;
+        "neoforge-26.4" = _5Lm6DGES;
         "pkg-1.0.0" = _EJnnQHlR;
         "pkg-1.0" = _7iwhDteb;
         "pkg-1.0.1" = _z7q3PhMo;
         "pkg-1.0.2" = _zkdNJn6u;
         "pkg-1.0.3" = _9QfbrdJq;
-        "pkg-1.0.4" = _6MYSXkg8;
-        "default" = _6MYSXkg8;
+        "pkg-1.0.4" = _5Lm6DGES;
+        "default" = _5Lm6DGES;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nightvisiontoggle";

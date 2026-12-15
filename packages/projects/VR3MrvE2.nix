@@ -76,6 +76,16 @@ let
             "file" = "createfactorycontroller-1.2.4-forge-1.20.1.jar";
             "hash" = "sha512-xQmZ3X73sajfga+cuTxbH+rtOLTKzzGT+JLEMCVi4pBGT8nCsQXMqP4czzOWYEuNeLSfn9IT0TYSXrJAR6lywA==";
         };
+        _AlJE32eC = {
+            "id" = "AlJE32eC";
+            "file" = "createfactorycontroller-1.2.5-forge-1.20.1.jar";
+            "hash" = "sha512-PmLMUQKv2ujUWTkYCSn87bOr0xEBK3/nY7k+G/Dx16s4OwlzDQSDBP4Zx84M0wcFPSq3KHn4i2CCQlSaKan0JA==";
+        };
+        _lrM2F33r = {
+            "id" = "lrM2F33r";
+            "file" = "createfactorycontroller-1.2.6-forge-1.20.1.jar";
+            "hash" = "sha512-oNU+rYyKO5TJD2UbA/CrPvA+E04o9z+atp7ci62Sj/1vKiRn6zg5jhnAWkTaPszXX12KNaNet5YJzZL7FUvHwQ==";
+        };
     in {
         "Gp7bTx3h" = _Gp7bTx3h;
         "4FIlusov" = _4FIlusov;
@@ -92,8 +102,10 @@ let
         "TajznPRM" = _TajznPRM;
         "6Yqv2cwr" = _6Yqv2cwr;
         "SB6GBBHW" = _SB6GBBHW;
+        "AlJE32eC" = _AlJE32eC;
+        "lrM2F33r" = _lrM2F33r;
         "neoforge-1.21.1" = _6Yqv2cwr;
-        "forge-1.20.1" = _SB6GBBHW;
+        "forge-1.20.1" = _lrM2F33r;
         "pkg-0.1.1-alpha" = _Gp7bTx3h;
         "pkg-0.2.1-beta" = _4FIlusov;
         "pkg-1.0.0" = _coEiniTx;
@@ -109,7 +121,9 @@ let
         "pkg-1.2.3-neoforge-1.21.1" = _TajznPRM;
         "pkg-1.2.4-neoforge-1.21.1" = _6Yqv2cwr;
         "pkg-1.2.4-forge-1.20.1" = _SB6GBBHW;
-        "default" = _SB6GBBHW;
+        "pkg-1.2.5-forge-1.20.1" = _AlJE32eC;
+        "pkg-1.2.6-forge-1.20.1" = _lrM2F33r;
+        "default" = _lrM2F33r;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-factory-controller";

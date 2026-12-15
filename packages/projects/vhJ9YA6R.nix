@@ -531,6 +531,11 @@ let
             "file" = "Fresh_Water_better_correction_26_4_snapshot.zip";
             "hash" = "sha512-uQFMkt3zTm6Ehc0rLT8frQT4DZren/Jbj5vBNYjGNGK3I1y0q6NfPvcXA0B08Lcl/gQ7gkKIQEGgr7Fw10Jw/w==";
         };
+        _6sm5JWpK = {
+            "id" = "6sm5JWpK";
+            "file" = "Fresh_Water_better_correction_26_4.zip";
+            "hash" = "sha512-Q+aRE6mVEUyGz05igrCyR+fqIr6x6WT9giTIgITpz0hQyoYUZdT5tsAO0F/uW4Vf9FGJhBLORyevLw7EkXjrVA==";
+        };
     in {
         "lgi9riUK" = _lgi9riUK;
         "ehpu4so2" = _ehpu4so2;
@@ -638,6 +643,7 @@ let
         "wCEJO8wC" = _wCEJO8wC;
         "YWI64CG0" = _YWI64CG0;
         "ojhYNwiZ" = _ojhYNwiZ;
+        "6sm5JWpK" = _6sm5JWpK;
         "minecraft-1.21" = _qsUN83V0;
         "minecraft-1.21.1" = _qsUN83V0;
         "minecraft-24w33a" = _qsUN83V0;
@@ -787,6 +793,7 @@ let
         "minecraft-26.4-pre-3" = _ojhYNwiZ;
         "minecraft-26.4-rc-1" = _ojhYNwiZ;
         "minecraft-26.4-rc-2" = _ojhYNwiZ;
+        "minecraft-26.4" = _6sm5JWpK;
         "pkg-1.21.1" = _lgi9riUK;
         "pkg-1.20.1" = _ehpu4so2;
         "pkg-1.21.2-1.21.3" = _46Sv0g4u;
@@ -810,7 +817,7 @@ let
         "pkg-1.9" = _EZlqltMd;
         "pkg-1.6.1-1.8.9" = _2wSXOHz4;
         "pkg-26.3" = _YWI64CG0;
-        "pkg-26.4" = _v2NT2QGV;
+        "pkg-26.4" = _6sm5JWpK;
         "pkg-1.9-1.10.2" = _NJWD8lkL;
         "pkg-1.11-1.12" = _yznNdEnJ;
         "pkg-1.13-1.14.4" = _g8rr1Fli;
@@ -828,7 +835,7 @@ let
         "pkg-1.11-1.12.2" = _MO9q1YUf;
         "pkg-1.20-1.20.1" = _qLMI013G;
         "pkg-26.4-snapshot" = _ojhYNwiZ;
-        "default" = _ojhYNwiZ;
+        "default" = _6sm5JWpK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fresh-water";

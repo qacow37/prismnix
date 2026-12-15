@@ -56,6 +56,11 @@ let
             "file" = "Extra Villagers v1.9.zip";
             "hash" = "sha512-RR1tvMV9+yrUeXeevFMDqmFXnufOEg4ayD2f93EGrpxCf8G8gLN4c8ylPvrlWTMCcWHnQlhx8LEPUWZnJB9bDA==";
         };
+        _SooIOAoc = {
+            "id" = "SooIOAoc";
+            "file" = "Extra Villagers v1.10.zip";
+            "hash" = "sha512-VS5qzfdHU9MSVKLw0sa/zI02XO40tcGqCwJSHw7QZh2npsMBtekmrqwBuDGfwzmsH6QCh4ZyGipwMg0yGiEhoA==";
+        };
     in {
         "FHHkl2fi" = _FHHkl2fi;
         "sqXEvZBr" = _sqXEvZBr;
@@ -68,6 +73,7 @@ let
         "yxmY83wL" = _yxmY83wL;
         "xTEGEbRW" = _xTEGEbRW;
         "i12dgCpc" = _i12dgCpc;
+        "SooIOAoc" = _SooIOAoc;
         "minecraft-1.16.2" = _FHHkl2fi;
         "minecraft-1.16.3" = _FHHkl2fi;
         "minecraft-1.16.4" = _FHHkl2fi;
@@ -82,16 +88,17 @@ let
         "minecraft-1.20.1" = _pTltubBC;
         "minecraft-1.20.2" = _zpx3aT7r;
         "minecraft-1.21.4" = _yxmY83wL;
-        "minecraft-1.21.10" = _i12dgCpc;
-        "minecraft-1.21.5" = _i12dgCpc;
-        "minecraft-1.21.6" = _i12dgCpc;
-        "minecraft-1.21.7" = _i12dgCpc;
-        "minecraft-1.21.8" = _i12dgCpc;
-        "minecraft-1.21.9" = _i12dgCpc;
-        "minecraft-1.21.11" = _i12dgCpc;
-        "minecraft-26.1" = _i12dgCpc;
-        "minecraft-26.2" = _i12dgCpc;
-        "minecraft-26.3" = _i12dgCpc;
+        "minecraft-1.21.10" = _SooIOAoc;
+        "minecraft-1.21.5" = _SooIOAoc;
+        "minecraft-1.21.6" = _SooIOAoc;
+        "minecraft-1.21.7" = _SooIOAoc;
+        "minecraft-1.21.8" = _SooIOAoc;
+        "minecraft-1.21.9" = _SooIOAoc;
+        "minecraft-1.21.11" = _SooIOAoc;
+        "minecraft-26.1" = _SooIOAoc;
+        "minecraft-26.2" = _SooIOAoc;
+        "minecraft-26.3" = _SooIOAoc;
+        "minecraft-26.4" = _SooIOAoc;
         "pkg-1.2.2" = _FHHkl2fi;
         "pkg-1.3" = _sqXEvZBr;
         "pkg-1.4" = _hH1yMTB2;
@@ -103,7 +110,8 @@ let
         "pkg-1.8" = _yxmY83wL;
         "pkg-1.8.1" = _xTEGEbRW;
         "pkg-1.9" = _i12dgCpc;
-        "default" = _i12dgCpc;
+        "pkg-1.10" = _SooIOAoc;
+        "default" = _SooIOAoc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extra-villagers-iamuncreative";

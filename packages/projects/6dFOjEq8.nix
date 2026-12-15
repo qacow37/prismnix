@@ -71,6 +71,16 @@ let
             "file" = "autotoolswitch-1.0.3.jar";
             "hash" = "sha512-qzP/zQJv0HbNFauPqhXEFhNZe7k/oIBvMt8yse+WPP7AXQVIE4lzJDRq+zwb9mMpogMmIExsVV7dKKJEMVeR5A==";
         };
+        _dG8erSAY = {
+            "id" = "dG8erSAY";
+            "file" = "autotoolswitch-1.0.3.jar";
+            "hash" = "sha512-xZF0Ov44+QgCnjDe0oPjieaNzxP62tUf8D9ibyPBxTOYnj8AUFmhtSIZAApmq9I3TFA92tHgFHu4EWdlSvDQ9g==";
+        };
+        _r7kEw0Bm = {
+            "id" = "r7kEw0Bm";
+            "file" = "autotoolswitch-1.0.3.jar";
+            "hash" = "sha512-F5qRrdu/vRndzmq0uMxe/Zkm6FDjuAzbex06Pah5/AKN0Aackog5Zu0H5/IOoWrFmOqrBaJEqYii9mP5b6cPLw==";
+        };
     in {
         "NHrqrhKn" = _NHrqrhKn;
         "9TLGH9E0" = _9TLGH9E0;
@@ -86,6 +96,8 @@ let
         "Xp73ugyj" = _Xp73ugyj;
         "3SkfXrLp" = _3SkfXrLp;
         "aepTwTXc" = _aepTwTXc;
+        "dG8erSAY" = _dG8erSAY;
+        "r7kEw0Bm" = _r7kEw0Bm;
         "neoforge-1.21.1" = _NHrqrhKn;
         "neoforge-1.21.10" = _WfhyvBLI;
         "neoforge-1.21.11" = _PuqaEjfw;
@@ -93,7 +105,8 @@ let
         "neoforge-26.1.1" = _yRerRwzo;
         "neoforge-26.1.2" = _yRerRwzo;
         "neoforge-26.2" = _Xp73ugyj;
-        "neoforge-26.3" = _3SkfXrLp;
+        "neoforge-26.3" = _r7kEw0Bm;
+        "neoforge-26.4" = _r7kEw0Bm;
         "fabric-1.21.1" = _9TLGH9E0;
         "fabric-1.21.10" = _g4feYXdS;
         "fabric-1.21.11" = _7c9LmBkY;
@@ -102,10 +115,11 @@ let
         "fabric-26.1.2" = _dtw7pN06;
         "fabric-26.2" = _nphuTnnh;
         "fabric-26.3" = _aepTwTXc;
+        "fabric-26.4" = _dG8erSAY;
         "pkg-1.0.0" = _9TLGH9E0;
         "pkg-1.0.1" = _dtw7pN06;
-        "pkg-1.0.3" = _aepTwTXc;
-        "default" = _aepTwTXc;
+        "pkg-1.0.3" = _r7kEw0Bm;
+        "default" = _r7kEw0Bm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autotoolswitch";

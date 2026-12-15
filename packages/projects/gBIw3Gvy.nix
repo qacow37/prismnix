@@ -601,6 +601,11 @@ let
             "file" = "worlds-4.5.1-all.jar";
             "hash" = "sha512-tgC12JjuyrU9cSs8DKk7jTa4ezgVeC9RtGbOFplqqOwoUy4wpLBSM9zGE2gyOsxCJwI7pIoxQ+XGUTSu2Iak5A==";
         };
+        _HGwAbeAy = {
+            "id" = "HGwAbeAy";
+            "file" = "worlds-4.6.0-all.jar";
+            "hash" = "sha512-DEqHyEKpcn6KSpfEId91lvLu76hY4Ku4fiTutzU2DocrAVVcQC/TwiDlXOQkW+W1RgPW98X/E4jVaw7vNMYa0A==";
+        };
     in {
         "ua6Sthk1" = _ua6Sthk1;
         "zKBQaNPr" = _zKBQaNPr;
@@ -722,6 +727,7 @@ let
         "d7QdoDC8" = _d7QdoDC8;
         "uNJRn6iT" = _uNJRn6iT;
         "4y0Ijnx1" = _4y0Ijnx1;
+        "HGwAbeAy" = _HGwAbeAy;
         "paper-1.20.6" = _Jbn00ABM;
         "paper-1.21" = _Jbn00ABM;
         "paper-1.21.1" = _b69osECt;
@@ -734,18 +740,20 @@ let
         "paper-1.21.9" = _csPZSUQC;
         "paper-1.21.10" = _csPZSUQC;
         "paper-1.21.11" = _QozUj18T;
-        "paper-26.1.2" = _4y0Ijnx1;
-        "paper-26.2" = _4y0Ijnx1;
-        "paper-26.3" = _4y0Ijnx1;
+        "paper-26.1.2" = _HGwAbeAy;
+        "paper-26.2" = _HGwAbeAy;
+        "paper-26.3" = _HGwAbeAy;
+        "paper-26.4" = _HGwAbeAy;
         "folia-1.21.4" = _aj5NO3OQ;
         "folia-1.21.5" = _BZy7HCaW;
         "folia-1.21.6" = _BZy7HCaW;
         "folia-1.21.7" = _BZy7HCaW;
         "folia-1.21.8" = _BZy7HCaW;
         "folia-1.21.11" = _QozUj18T;
-        "folia-26.1.2" = _4y0Ijnx1;
-        "folia-26.2" = _4y0Ijnx1;
-        "folia-26.3" = _4y0Ijnx1;
+        "folia-26.1.2" = _HGwAbeAy;
+        "folia-26.2" = _HGwAbeAy;
+        "folia-26.3" = _HGwAbeAy;
+        "folia-26.4" = _HGwAbeAy;
         "pkg-1.2.2" = _ua6Sthk1;
         "pkg-1.2.3" = _zKBQaNPr;
         "pkg-1.2.5" = _prVzOoTY;
@@ -865,7 +873,8 @@ let
         "pkg-4.5.0-pre1" = _d7QdoDC8;
         "pkg-4.5.0" = _uNJRn6iT;
         "pkg-4.5.1" = _4y0Ijnx1;
-        "default" = _4y0Ijnx1;
+        "pkg-4.6.0" = _HGwAbeAy;
+        "default" = _HGwAbeAy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "worlds-1";

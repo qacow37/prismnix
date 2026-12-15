@@ -766,6 +766,21 @@ let
             "file" = "SkyblockAddons-2.5.3+1244-for-MC-26.3.jar";
             "hash" = "sha512-gClH0Ns7Yi8fFng4IAhqvipEFdXojp62lbiUw4aqPJxeovqhAaSzgLdh28tlcaUV3uOAhQmLDvM3C67O2awAIQ==";
         };
+        _CZtXo7Tm = {
+            "id" = "CZtXo7Tm";
+            "file" = "SkyblockAddons-2.4.11+1272-for-MC-26.2.jar";
+            "hash" = "sha512-z6Z4rCCmrpXCRFxSM9yJnVARa5UK6NmXK3s3Vo2T3USzm2JUmdR0tCHj8dKdcvg5Ydt8/S5Zw5cB719YZWFLTg==";
+        };
+        _fFw7uwMU = {
+            "id" = "fFw7uwMU";
+            "file" = "SkyblockAddons-2.5.4+1271-for-MC-26.3.jar";
+            "hash" = "sha512-n41vaEVQYdBUMKcrfjZw0JTcqJRD+0/TsVPLzEYlrrSbMpkMhlEgR6ohZwCAjxfZVTxccaGWk1khTdygR8eIaQ==";
+        };
+        _20Q8vybx = {
+            "id" = "20Q8vybx";
+            "file" = "SkyblockAddons-2.6.0+1268-for-MC-26.4.jar";
+            "hash" = "sha512-Z3W8um6v7jN1eqVmudX/T+qVsDW/zr0gAi3BqOVT+LS5UmEmr75Eoxo4+xyuWyDuXQTZeOzkKV1EOC1tjrIwBg==";
+        };
     in {
         "OuV8b6gu" = _OuV8b6gu;
         "NK435Jaj" = _NK435Jaj;
@@ -920,6 +935,9 @@ let
         "VTqPuwoR" = _VTqPuwoR;
         "1Wc0PZCt" = _1Wc0PZCt;
         "ctnC9kJm" = _ctnC9kJm;
+        "CZtXo7Tm" = _CZtXo7Tm;
+        "fFw7uwMU" = _fFw7uwMU;
+        "20Q8vybx" = _20Q8vybx;
         "forge-1.8.9" = _Twjx8gVs;
         "fabric-1.21.5" = _mfO2XVMg;
         "fabric-1.21.10" = _jY732hES;
@@ -927,8 +945,9 @@ let
         "fabric-26.1" = _VTqPuwoR;
         "fabric-26.1.1" = _VTqPuwoR;
         "fabric-26.1.2" = _VTqPuwoR;
-        "fabric-26.2" = _1Wc0PZCt;
-        "fabric-26.3" = _ctnC9kJm;
+        "fabric-26.2" = _CZtXo7Tm;
+        "fabric-26.3" = _fFw7uwMU;
+        "fabric-26.4" = _20Q8vybx;
         "pkg-1.8.5" = _gbyFE9d8;
         "pkg-1.8.6" = _UX0F79M2;
         "pkg-1.8.7" = _YDsJGBCQ;
@@ -1077,7 +1096,10 @@ let
         "pkg-2.3.17" = _VTqPuwoR;
         "pkg-2.4.10" = _1Wc0PZCt;
         "pkg-2.5.3" = _ctnC9kJm;
-        "default" = _ctnC9kJm;
+        "pkg-2.4.11" = _CZtXo7Tm;
+        "pkg-2.5.4" = _fFw7uwMU;
+        "pkg-2.6.0" = _20Q8vybx;
+        "default" = _20Q8vybx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblockaddons-unofficial";

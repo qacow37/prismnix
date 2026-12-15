@@ -111,6 +111,11 @@ let
             "file" = "securelib-2.0.1.jar";
             "hash" = "sha512-3F9jVrPj0eYDFEBGdUbmjQt339SVxurkGRwzCu4BotSwwt2fLYjutooXax/iWi/HXKgT1u1zzG1obok3jIsNmA==";
         };
+        _ZOXVe7xz = {
+            "id" = "ZOXVe7xz";
+            "file" = "securelib-2.1.1.jar";
+            "hash" = "sha512-rm75c2IduF7btpLAJhFWDdVT1hcZrUhGGmQswM5ZSKf+eO96NHajJ7lTaphrCi5M2Glb/PRuDqQCLK+ENcVI6A==";
+        };
     in {
         "1CvkzCOV" = _1CvkzCOV;
         "akwkvHyu" = _akwkvHyu;
@@ -134,7 +139,8 @@ let
         "BK9h9nrL" = _BK9h9nrL;
         "VvJcVmWj" = _VvJcVmWj;
         "oKdLZdGp" = _oKdLZdGp;
-        "neoforge-1.21.1" = _oKdLZdGp;
+        "ZOXVe7xz" = _ZOXVe7xz;
+        "neoforge-1.21.1" = _ZOXVe7xz;
         "pkg-1.4.0" = _1CvkzCOV;
         "pkg-1.4.2" = _akwkvHyu;
         "pkg-1.4.3" = _9TuA5HxP;
@@ -157,7 +163,8 @@ let
         "pkg-1.7.5" = _BK9h9nrL;
         "pkg-2.0.0" = _VvJcVmWj;
         "pkg-2.0.1" = _oKdLZdGp;
-        "default" = _oKdLZdGp;
+        "pkg-2.1.1" = _ZOXVe7xz;
+        "default" = _ZOXVe7xz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "securelib";

@@ -41,6 +41,11 @@ let
             "file" = "Mizuno's Chicken Variant 1.4.zip";
             "hash" = "sha512-h5LoXege4kMHbaPOTw+SEhqE4C6c27u8ahRaTxRksU8aZg3ylUEX9AyBGkniuO2ypEIw27la35JFY/d6zBND+w==";
         };
+        _QzfIp7OK = {
+            "id" = "QzfIp7OK";
+            "file" = "Mizuno's Chicken Variant 1.5.zip";
+            "hash" = "sha512-NKgkTNZYDo0rOW53wM/VTnhaWKmkAKpqwtuFy6FHlpwULC+hzpzGr/TvLyN52SI0+EZvjy8EZ2TIGRLeY6RxCQ==";
+        };
     in {
         "s2asmfRz" = _s2asmfRz;
         "9feSjqQQ" = _9feSjqQQ;
@@ -50,6 +55,7 @@ let
         "YnWnv43S" = _YnWnv43S;
         "esaM7hzG" = _esaM7hzG;
         "IRcXY0ze" = _IRcXY0ze;
+        "QzfIp7OK" = _QzfIp7OK;
         "minecraft-1.21.5" = _esaM7hzG;
         "minecraft-1.21.6" = _esaM7hzG;
         "minecraft-1.21.7" = _esaM7hzG;
@@ -69,17 +75,19 @@ let
         "minecraft-1.21.2" = _cRbAoEcF;
         "minecraft-1.21.3" = _cRbAoEcF;
         "minecraft-1.21.4" = _esaM7hzG;
-        "minecraft-26.1" = _IRcXY0ze;
-        "minecraft-26.1.1" = _IRcXY0ze;
-        "minecraft-26.1.2" = _IRcXY0ze;
-        "minecraft-26.2" = _IRcXY0ze;
-        "minecraft-26.3" = _IRcXY0ze;
+        "minecraft-26.1" = _QzfIp7OK;
+        "minecraft-26.1.1" = _QzfIp7OK;
+        "minecraft-26.1.2" = _QzfIp7OK;
+        "minecraft-26.2" = _QzfIp7OK;
+        "minecraft-26.3" = _QzfIp7OK;
+        "minecraft-26.4" = _QzfIp7OK;
         "pkg-1" = _9feSjqQQ;
         "pkg-1.1" = _cRbAoEcF;
         "pkg-1.2" = _fkQ8jUfb;
         "pkg-1.3" = _YnWnv43S;
         "pkg-1.4" = _IRcXY0ze;
-        "default" = _IRcXY0ze;
+        "pkg-1.5" = _QzfIp7OK;
+        "default" = _QzfIp7OK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mizunos-chicken-variants";

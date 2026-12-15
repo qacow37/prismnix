@@ -121,6 +121,11 @@ let
             "file" = "modernwarpmenu-0.2.4+26.2.jar";
             "hash" = "sha512-L3qCmkWjMbTWOs55Z8gtusSFQ2AEWbHTw/IP31jbvR77Ypb7iZyxt7x1RrB4f6HnhrFDHMGRfJvHsK7jixYIEg==";
         };
+        _kSR2zLwa = {
+            "id" = "kSR2zLwa";
+            "file" = "modernwarpmenu-0.2.5+26.3.jar";
+            "hash" = "sha512-rQyKjEQJT7MxzYaPHA1TSxwmTN8TDQ5KKQ0JMFvaTqJADkVd8WIGtbq2WLMqCVY+DyDdYhpkwxncenhwJjx8hg==";
+        };
     in {
         "y5iWOKvm" = _y5iWOKvm;
         "ArS8x1y8" = _ArS8x1y8;
@@ -146,6 +151,7 @@ let
         "DgfriHoh" = _DgfriHoh;
         "qE039OfC" = _qE039OfC;
         "S1zuZcDp" = _S1zuZcDp;
+        "kSR2zLwa" = _kSR2zLwa;
         "fabric-1.21.5" = _q9LpwtQZ;
         "fabric-1.21.6" = _KDnG16HQ;
         "fabric-1.21.7" = _KDnG16HQ;
@@ -154,6 +160,7 @@ let
         "fabric-1.21.11" = _XgWqk8ik;
         "fabric-26.1.2" = _qE039OfC;
         "fabric-26.2" = _S1zuZcDp;
+        "fabric-26.3" = _kSR2zLwa;
         "pkg-0.1.0+1.21.5" = _y5iWOKvm;
         "pkg-0.1.1+1.21.5" = _ArS8x1y8;
         "pkg-0.1.2+1.21.5" = _riUy8J6w;
@@ -178,7 +185,8 @@ let
         "pkg-0.2.3+26.1.2" = _DgfriHoh;
         "pkg-0.2.4+26.1.2" = _qE039OfC;
         "pkg-0.2.4+26.2" = _S1zuZcDp;
-        "default" = _S1zuZcDp;
+        "pkg-0.2.5+26.3" = _kSR2zLwa;
+        "default" = _kSR2zLwa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modern-warp-menu";

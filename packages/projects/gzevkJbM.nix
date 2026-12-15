@@ -846,6 +846,26 @@ let
             "file" = "photon-neoforge-26.3-26.3.2.12.jar";
             "hash" = "sha512-rq1lgOy4w58klxe152GHFeFEwsq2xy20SXJ/MM0NMASd2iHqylz0GnAKy02RD89rAPdoKAectjm8O7Y6a4VozQ==";
         };
+        _nnAJpwl4 = {
+            "id" = "nnAJpwl4";
+            "file" = "photon-neoforge-1.21.1-2.2.13-all.jar";
+            "hash" = "sha512-oER0LHr4WE7bIPLEO/2nUMzfZGHUJSM8hpOCrEdXAagTq7ZLrm0udncaKHvb1/m9rZR1sBX5gMi0sLsXIRFoCg==";
+        };
+        _bAtT8sXg = {
+            "id" = "bAtT8sXg";
+            "file" = "photon-neoforge-26.1-26.1.2.13.jar";
+            "hash" = "sha512-pXqX1Q5CkWTVWNxD7enp7l+sUFLsCFXVb1xAHHpcSRNi/vW7QQ5XykhoXzdbUeKTuQX0vt7e6Hvf0mNmhch7hA==";
+        };
+        _poW4PSlY = {
+            "id" = "poW4PSlY";
+            "file" = "photon-neoforge-26.3-26.3.2.13.jar";
+            "hash" = "sha512-W0HPDOa4lQ2rgiUTQGfCU38UYGII/M2NqbdfDz3sSGCWHmyn2qvxjJWRfYPD/+Pf9zHh1oIXM5vtJkiKXOoiGQ==";
+        };
+        _bXSnSTWU = {
+            "id" = "bXSnSTWU";
+            "file" = "photon-neoforge-26.2-26.2.2.13.jar";
+            "hash" = "sha512-wOOH+FYXXQg2dS3OEvv+ru2s1iMjdcn3L/Du+fiWS2KF4WDN50nQcE97+oYnlzz/5Xcot8Bxaj+bxu1ubw2v1A==";
+        };
     in {
         "AO2V8RIM" = _AO2V8RIM;
         "hsrVC3BW" = _hsrVC3BW;
@@ -1016,6 +1036,10 @@ let
         "9Rw4D4Xm" = _9Rw4D4Xm;
         "4ISetRl2" = _4ISetRl2;
         "qK2u54zM" = _qK2u54zM;
+        "nnAJpwl4" = _nnAJpwl4;
+        "bAtT8sXg" = _bAtT8sXg;
+        "poW4PSlY" = _poW4PSlY;
+        "bXSnSTWU" = _bXSnSTWU;
         "fabric-1.19.2" = _WhImODOk;
         "fabric-1.19.4" = _EONlDMwk;
         "fabric-1.20" = _BRYoOoZK;
@@ -1024,12 +1048,12 @@ let
         "forge-1.19.4" = _hFCJMspl;
         "forge-1.20" = _2U9ouggL;
         "forge-1.20.1" = _a7chTVuf;
-        "neoforge-1.21" = _Q51tA6I7;
-        "neoforge-1.21.1" = _Q51tA6I7;
-        "neoforge-26.1.1" = _XF9nsjgZ;
-        "neoforge-26.1.2" = _XF9nsjgZ;
-        "neoforge-26.2" = _9Rw4D4Xm;
-        "neoforge-26.3" = _qK2u54zM;
+        "neoforge-1.21" = _nnAJpwl4;
+        "neoforge-1.21.1" = _nnAJpwl4;
+        "neoforge-26.1.1" = _bAtT8sXg;
+        "neoforge-26.1.2" = _bAtT8sXg;
+        "neoforge-26.2" = _bXSnSTWU;
+        "neoforge-26.3" = _poW4PSlY;
         "pkg-1.0.0" = _hsrVC3BW;
         "pkg-1.0.1" = _1XZanT4W;
         "pkg-1.0.2" = _rabRGLmh;
@@ -1189,7 +1213,11 @@ let
         "pkg-mc26.1.x-26.1.2.12-neoforge" = _XF9nsjgZ;
         "pkg-mc26.2-26.2.2.12-neoforge" = _9Rw4D4Xm;
         "pkg-mc26.3-26.3.2.12-neoforge" = _qK2u54zM;
-        "default" = _qK2u54zM;
+        "pkg-mc1.21.1-2.2.13-neoforge" = _nnAJpwl4;
+        "pkg-mc26.1.x-26.1.2.13-neoforge" = _bAtT8sXg;
+        "pkg-mc26.3-26.3.2.13-neoforge" = _poW4PSlY;
+        "pkg-mc26.2-26.2.2.13-neoforge" = _bXSnSTWU;
+        "default" = _bXSnSTWU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "photon-editor";

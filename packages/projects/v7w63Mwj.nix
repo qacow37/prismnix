@@ -211,6 +211,16 @@ let
             "file" = "vibrantparrots-v21.1.4-mc1.21.1+fabric.jar";
             "hash" = "sha512-I7i51cn2Xk4r14Xh7m7vHucxAqK7Gg0OGWu1EFbdeeM53T7V4iqk+KFxuQ6bscUSaY3ZVufhkdAoAMxADikkqw==";
         };
+        _lW2vTktI = {
+            "id" = "lW2vTktI";
+            "file" = "vibrantparrots-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-NLMyMyFcjMdNEIY1wpaBdLr+RXsIlwz3zs+ctxs/5XueY1ZLVapUuxQnWP9sanMfj7r2p+255ztaBSQ0K0RC+w==";
+        };
+        _54oixPTR = {
+            "id" = "54oixPTR";
+            "file" = "vibrantparrots-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-JCp/USoRxnh0sUbxkZE/osDdihf9ufpAbrdTtixrCflZINHQbofHJ+wIzI3FzFOwBZW3zkLcmeWt8ylsmXqtKg==";
+        };
     in {
         "XeKTVFJn" = _XeKTVFJn;
         "AgRHOIKM" = _AgRHOIKM;
@@ -254,6 +264,8 @@ let
         "bQONWWzb" = _bQONWWzb;
         "b6AKB9De" = _b6AKB9De;
         "I6FpZrWE" = _I6FpZrWE;
+        "lW2vTktI" = _lW2vTktI;
+        "54oixPTR" = _54oixPTR;
         "fabric-26.1" = _bQONWWzb;
         "fabric-26.1.1" = _bQONWWzb;
         "fabric-26.1.2" = _bQONWWzb;
@@ -261,6 +273,7 @@ let
         "fabric-26.2" = _PmKdLc7N;
         "fabric-1.21.1" = _I6FpZrWE;
         "fabric-26.3" = _C29qzGqm;
+        "fabric-26.4" = _lW2vTktI;
         "neoforge-26.1" = _sC8PXAPN;
         "neoforge-26.1.1" = _sC8PXAPN;
         "neoforge-26.1.2" = _sC8PXAPN;
@@ -268,6 +281,7 @@ let
         "neoforge-26.2" = _CTL4KBBf;
         "neoforge-1.21.1" = _b6AKB9De;
         "neoforge-26.3" = _yUxXn9VM;
+        "neoforge-26.4" = _54oixPTR;
         "pkg-26.1.0" = _AgRHOIKM;
         "pkg-21.11.0" = _I5XfvLqJ;
         "pkg-26.2.0" = _zLgn7fXM;
@@ -289,7 +303,8 @@ let
         "pkg-26.3.4" = _C29qzGqm;
         "pkg-26.1.6" = _bQONWWzb;
         "pkg-21.1.4" = _I6FpZrWE;
-        "default" = _I6FpZrWE;
+        "pkg-26.4.0" = _54oixPTR;
+        "default" = _54oixPTR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vibrant-parrots";

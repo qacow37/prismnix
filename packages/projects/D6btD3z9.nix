@@ -26,22 +26,30 @@ let
             "file" = "zoom_in-26.3-0.5.1.jar";
             "hash" = "sha512-J6cKNzEkuGDuYdw9HvLohHnfwad3Ike4w6E6QypCgA2GMSKJ+MNyKIdq3Ua7Nvno6nZM42BQqKAvJ/PJeg5vvw==";
         };
+        _qrGz3ah9 = {
+            "id" = "qrGz3ah9";
+            "file" = "zoom_in-26.4-0.5.1.jar";
+            "hash" = "sha512-3MtJB9VazlWHbA3OhycQv6q8otMYoKRkmuoE9JBECBy2K6sE4Dga24doMJA6iahtqK3qXP2thLCctjOhga9Zog==";
+        };
     in {
         "yivVHWfa" = _yivVHWfa;
         "HCo19gjj" = _HCo19gjj;
         "B4Z4w6iN" = _B4Z4w6iN;
         "ieQT409a" = _ieQT409a;
         "Vm7PbZIA" = _Vm7PbZIA;
+        "qrGz3ah9" = _qrGz3ah9;
         "fabric-26.2" = _yivVHWfa;
         "fabric-26.1" = _HCo19gjj;
         "fabric-1.21.11" = _B4Z4w6iN;
         "fabric-26.3" = _Vm7PbZIA;
+        "fabric-26.4" = _qrGz3ah9;
         "pkg-26.2-0.4.7" = _yivVHWfa;
         "pkg-26.1-0.4.7" = _HCo19gjj;
         "pkg-1.21.11-0.4.7" = _B4Z4w6iN;
         "pkg-26.3-0.4.8" = _ieQT409a;
         "pkg-26.3-0.5.1" = _Vm7PbZIA;
-        "default" = _Vm7PbZIA;
+        "pkg-26.4-0.5.1" = _qrGz3ah9;
+        "default" = _qrGz3ah9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zoom-in";

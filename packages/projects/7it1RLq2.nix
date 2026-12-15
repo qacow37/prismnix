@@ -636,6 +636,26 @@ let
             "file" = "gankura-7.9.0+26.3.jar";
             "hash" = "sha512-1xMWW4LdIe7BYo2kmID71ou3PmPF5OSszVEshHyC4gmUMAkh3FheSFwsSM7YYjrzK/49R9On3ycP8hstsFDXyA==";
         };
+        _vS3qTkL8 = {
+            "id" = "vS3qTkL8";
+            "file" = "gankura-7.10.0+26.2.jar";
+            "hash" = "sha512-oCVRtcPb01UhZyzdzM4SH27KRJ3j8E2qZ3+Gy/kh31+GraWzBhpS6NjEBpcESvb58I82oMoCl6WdQms61lmtYg==";
+        };
+        _olZqySqQ = {
+            "id" = "olZqySqQ";
+            "file" = "gankura-7.10.0+26.3.jar";
+            "hash" = "sha512-g33cOrcYjt7iNqBOUSueoZViQwJniA/7Kvuc68P/lgI3OH4HbtPcfQGua3+qvoPw44v8g6AmW/MmfGbaMZH9aQ==";
+        };
+        _2liIZLn6 = {
+            "id" = "2liIZLn6";
+            "file" = "gankura-7.11.0+26.2.jar";
+            "hash" = "sha512-/JDThMS1mwRRmwakj9gUIdRZEJCSj/s062fTGuTMNFkjCthhnbgOw/58pWP/GhweDN07oSrZco1jCCAcnB83RQ==";
+        };
+        _y49EoNi4 = {
+            "id" = "y49EoNi4";
+            "file" = "gankura-7.11.0+26.3.jar";
+            "hash" = "sha512-a6vh+gPqNG2uX8+WzKlayzRtF8TbzubPaH35ITIapr6+U63bDkMrOOtbo9DfGgoiRR197c04uOTW3HmrRSi5wg==";
+        };
     in {
         "r458dNXi" = _r458dNXi;
         "GwleJ7ub" = _GwleJ7ub;
@@ -764,12 +784,16 @@ let
         "2KFrb2TS" = _2KFrb2TS;
         "9RuiqiGI" = _9RuiqiGI;
         "p6kIvNoJ" = _p6kIvNoJ;
+        "vS3qTkL8" = _vS3qTkL8;
+        "olZqySqQ" = _olZqySqQ;
+        "2liIZLn6" = _2liIZLn6;
+        "y49EoNi4" = _y49EoNi4;
         "fabric-1.21.11" = _ZJLm23l4;
         "fabric-26.1" = _2IOKuGb6;
         "fabric-26.1.1" = _2IOKuGb6;
         "fabric-26.1.2" = _2IOKuGb6;
-        "fabric-26.2" = _9RuiqiGI;
-        "fabric-26.3" = _p6kIvNoJ;
+        "fabric-26.2" = _2liIZLn6;
+        "fabric-26.3" = _y49EoNi4;
         "pkg-1.0.0" = _r458dNXi;
         "pkg-1.0.1" = _GwleJ7ub;
         "pkg-1.0.2" = _B8NpR1h2;
@@ -897,7 +921,11 @@ let
         "pkg-7.8.1+26.3" = _2KFrb2TS;
         "pkg-7.9.0+26.2" = _9RuiqiGI;
         "pkg-7.9.0+26.3" = _p6kIvNoJ;
-        "default" = _p6kIvNoJ;
+        "pkg-7.10.0+26.2" = _vS3qTkL8;
+        "pkg-7.10.0+26.3" = _olZqySqQ;
+        "pkg-7.11.0+26.2" = _2liIZLn6;
+        "pkg-7.11.0+26.3" = _y49EoNi4;
+        "default" = _y49EoNi4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gankura";

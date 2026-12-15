@@ -131,6 +131,21 @@ let
             "file" = "Saros-FakeName-NeoForge-26.3-1.11.jar";
             "hash" = "sha512-mSPbp+gdQL80M4ylAaQnNep96sl8B5tpvpW2L/7wK9vVWvCaDRlzzQG17jg81IJPYGUVyVdw295SW9OzhAiINg==";
         };
+        _v8HFQpC2 = {
+            "id" = "v8HFQpC2";
+            "file" = "Saros-FakeName-Fabric-26.4-1.9.jar";
+            "hash" = "sha512-5DAV290eufXxF+pgN6ITVglvr2hyRgDlwnyOFbrkNYGHybZnJUoWKSmGe/XDjUOoRmDs6rqAOAB5vxAlw4cC3A==";
+        };
+        _74DbEpn2 = {
+            "id" = "74DbEpn2";
+            "file" = "Saros-FakeName-Forge-26.4-1.11.jar";
+            "hash" = "sha512-rBkArndfx7I71aU8g/0gSbn1Z8h4P7XJk9B9LIm71kqWwH15Q0sNtkbiSmKckCL3LzpZovpoacZBfOvMQtgdMQ==";
+        };
+        _maszQBOA = {
+            "id" = "maszQBOA";
+            "file" = "Saros-FakeName-NeoForge-26.4-1.11.jar";
+            "hash" = "sha512-oq4d+xO64ATFHOWr8fAkM51Uh46PjJX2gfBVugEIg030hBkzgSsOD7l1PjZb4YgBA1nD1PJwiIZvW8ByrVjV1g==";
+        };
     in {
         "fdLju2tT" = _fdLju2tT;
         "OGqciHpB" = _OGqciHpB;
@@ -158,6 +173,9 @@ let
         "fCXrFJeu" = _fCXrFJeu;
         "mVufBxWe" = _mVufBxWe;
         "pEgeKZMT" = _pEgeKZMT;
+        "v8HFQpC2" = _v8HFQpC2;
+        "74DbEpn2" = _74DbEpn2;
+        "maszQBOA" = _maszQBOA;
         "forge-1.20" = _fdLju2tT;
         "forge-1.20.1" = _fdLju2tT;
         "forge-1.20.2" = _fdLju2tT;
@@ -175,6 +193,7 @@ let
         "forge-26.1.2" = _han53WzF;
         "forge-26.2" = _NrIPuHri;
         "forge-26.3" = _mVufBxWe;
+        "forge-26.4" = _74DbEpn2;
         "fabric-1.20.1" = _lNfrWx6H;
         "fabric-1.21.1" = _l0qpTPzZ;
         "fabric-1.21.10" = _mueB89h5;
@@ -184,6 +203,7 @@ let
         "fabric-26.1.2" = _uRNc8Ku0;
         "fabric-26.2" = _V8HeiCh6;
         "fabric-26.3" = _YxgFF5IU;
+        "fabric-26.4" = _v8HFQpC2;
         "neoforge-1.21.10" = _aaHVVklL;
         "neoforge-1.21.11" = _aaHVVklL;
         "neoforge-26.1" = _GqyYqtbd;
@@ -191,6 +211,7 @@ let
         "neoforge-26.1.2" = _GqyYqtbd;
         "neoforge-26.2" = _8ttH010v;
         "neoforge-26.3" = _pEgeKZMT;
+        "neoforge-26.4" = _maszQBOA;
         "pkg-1.5" = _fdLju2tT;
         "pkg-1.6" = _uRNc8Ku0;
         "pkg-1.0" = _GqyYqtbd;
@@ -198,11 +219,11 @@ let
         "pkg-1.7" = _V8HeiCh6;
         "pkg-1.8" = _6fYjV60Z;
         "pkg-1.1" = _8ttH010v;
-        "pkg-1.9" = _YxgFF5IU;
+        "pkg-1.9" = _v8HFQpC2;
         "pkg-1.10" = _fCXrFJeu;
         "pkg-1.11-forge-26.3" = _mVufBxWe;
-        "pkg-1.11" = _pEgeKZMT;
-        "default" = _pEgeKZMT;
+        "pkg-1.11" = _maszQBOA;
+        "default" = _maszQBOA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-fakename-port";

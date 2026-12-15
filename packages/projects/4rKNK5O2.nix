@@ -131,6 +131,11 @@ let
             "file" = "Tyz's skills 7.0.0 - 1.21.1.jar";
             "hash" = "sha512-XCaBlYLdmfyqcsEtS5XBTx8gC2AQD+JLoFeS87FzZV12koHnvAKv45d/wj04GDNAycqqLzErL35U85WPl3Xo6Q==";
         };
+        _j08xyzaG = {
+            "id" = "j08xyzaG";
+            "file" = "Tyz's skills 7.0.1 - 1.21.1.jar";
+            "hash" = "sha512-iouL8K94pk7vyzOpwfYEpeVgjRGNDrKoQQ1SMkmhdti/Y5BrIgjs0mxqp6t2CQvW7CA0cEAjIeFARWVGCR0RPw==";
+        };
     in {
         "uOhu0WhW" = _uOhu0WhW;
         "8VawmLup" = _8VawmLup;
@@ -158,8 +163,9 @@ let
         "dZytw1Gi" = _dZytw1Gi;
         "OUmvFAPs" = _OUmvFAPs;
         "rw1VCn5M" = _rw1VCn5M;
+        "j08xyzaG" = _j08xyzaG;
         "forge-1.20.1" = _oSXh1MVj;
-        "neoforge-1.21.1" = _rw1VCn5M;
+        "neoforge-1.21.1" = _j08xyzaG;
         "pkg-1.0a" = _uOhu0WhW;
         "pkg-2.0" = _8VawmLup;
         "pkg-3.0" = _UMfQaCI7;
@@ -182,7 +188,8 @@ let
         "pkg-6.4.1" = _dZytw1Gi;
         "pkg-6.4.2" = _OUmvFAPs;
         "pkg-7.0.0" = _rw1VCn5M;
-        "default" = _rw1VCn5M;
+        "pkg-7.0.1" = _j08xyzaG;
+        "default" = _j08xyzaG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tyzs-skills";

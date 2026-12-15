@@ -216,6 +216,16 @@ let
             "file" = "daily_rewards-fabric-1.21.1-6.1.0.jar";
             "hash" = "sha512-Zug1cxe2vFXhOVOZ2/i+Agdx+gnT+dQHH17IWq+9zPXoD0xFcUUFf+OuJ1gr20K0I8K9R4hM97f+cml6voRzIg==";
         };
+        _2rtWAXIZ = {
+            "id" = "2rtWAXIZ";
+            "file" = "daily_rewards-forge-1.20.1-6.1.0.jar";
+            "hash" = "sha512-fqF2PJkMU5k3wFSTGCr6c12mrTJPpN2J/TgzIlL8glwQyThQvGjp203DKsu8ONwjnGnV9655WHHsO9ukRKj9ng==";
+        };
+        _3WxuuUBH = {
+            "id" = "3WxuuUBH";
+            "file" = "daily_rewards-fabric-1.20.1-6.1.0.jar";
+            "hash" = "sha512-wz3aTkr8jdu3AwhYTQdS5XXqCYXryy3nfKvfI6L8wLS9WmgOYVVagA73iaYHJml6dD/gfgzCzrjostEmXkU8bQ==";
+        };
     in {
         "GC953co6" = _GC953co6;
         "LV8ZXIZX" = _LV8ZXIZX;
@@ -260,13 +270,15 @@ let
         "qwglY96Z" = _qwglY96Z;
         "B5NvlQJd" = _B5NvlQJd;
         "XOhLbHmj" = _XOhLbHmj;
+        "2rtWAXIZ" = _2rtWAXIZ;
+        "3WxuuUBH" = _3WxuuUBH;
         "forge-1.18.2" = _TXYJQeX3;
         "forge-1.16.5" = _LV8ZXIZX;
         "forge-1.19.2" = _v22LecXG;
         "forge-1.19.3" = _SpFn7WL6;
         "forge-1.19.4" = _PWTvZ0Ik;
         "forge-1.20" = _p8bXIZx6;
-        "forge-1.20.1" = _Srx4yVGi;
+        "forge-1.20.1" = _2rtWAXIZ;
         "forge-1.19" = _lrCQjTHn;
         "forge-1.19.1" = _mKA4NjRe;
         "forge-1.20.2" = _8v4mTX86;
@@ -276,19 +288,19 @@ let
         "forge-26.1.2" = _TK6z3W3M;
         "forge-26.2" = _3twCk5nr;
         "forge-26.3" = _Q2Ej7PQH;
-        "fabric-1.20.1" = _u7n5quA1;
+        "fabric-1.20.1" = _3WxuuUBH;
         "fabric-1.21.1" = _XOhLbHmj;
         "fabric-1.21.11" = _EgSTCuJD;
         "fabric-26.1.2" = _xBBLFTeR;
         "fabric-26.2" = _tRCHGNSL;
         "fabric-26.3" = _ghOw4hYb;
-        "quilt-1.20.1" = _u7n5quA1;
+        "quilt-1.20.1" = _3WxuuUBH;
         "quilt-1.21.1" = _XOhLbHmj;
         "quilt-1.21.11" = _EgSTCuJD;
         "quilt-26.1.2" = _xBBLFTeR;
         "quilt-26.2" = _tRCHGNSL;
         "quilt-26.3" = _ghOw4hYb;
-        "neoforge-1.20.1" = _Srx4yVGi;
+        "neoforge-1.20.1" = _2rtWAXIZ;
         "neoforge-1.21.1" = _B5NvlQJd;
         "neoforge-1.21.11" = _jxCykC3c;
         "neoforge-26.1.2" = _VdHAgchB;
@@ -302,8 +314,8 @@ let
         "pkg-5.3.0" = _4SgYfQ5H;
         "pkg-5.3.1" = _uABu9yno;
         "pkg-6.0.0" = _ghOw4hYb;
-        "pkg-6.1.0" = _XOhLbHmj;
-        "default" = _XOhLbHmj;
+        "pkg-6.1.0" = _3WxuuUBH;
+        "default" = _3WxuuUBH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "daily-rewards";

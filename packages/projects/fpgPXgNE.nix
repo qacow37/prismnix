@@ -66,6 +66,11 @@ let
             "file" = "wynnbinds-2.2.0.jar";
             "hash" = "sha512-isdEb7DRSwkdS6yHou/rypgygpH4vi4Tp3vMf4wDk1gAEm5kCkHBfihUfUw9PJaTQ4pYnvkxuYZvI7iqLxKptw==";
         };
+        _VUqkIXUj = {
+            "id" = "VUqkIXUj";
+            "file" = "wynnbinds-3.2.0.jar";
+            "hash" = "sha512-L3wSttSpWlyxAYi0e+E8FdRpPktvRaJr1r91y6tsbATVNKuNJVWPQLcLq5NkDm07czGzxJAeBokDH/ay2HMSDw==";
+        };
     in {
         "z9zmktBM" = _z9zmktBM;
         "VrNo3yV7" = _VrNo3yV7;
@@ -80,9 +85,11 @@ let
         "SH6pxY1o" = _SH6pxY1o;
         "I6F8UbUD" = _I6F8UbUD;
         "jkeeBEF9" = _jkeeBEF9;
+        "VUqkIXUj" = _VUqkIXUj;
         "fabric-1.21.4" = _fs9tcJDw;
         "fabric-1.21.11" = _jkeeBEF9;
         "fabric-26.3" = _I6F8UbUD;
+        "fabric-26.4" = _VUqkIXUj;
         "pkg-1.0.0" = _z9zmktBM;
         "pkg-1.1.0" = _VrNo3yV7;
         "pkg-1.2.0" = _ahXyacU7;
@@ -96,7 +103,8 @@ let
         "pkg-3.0.0" = _SH6pxY1o;
         "pkg-3.1.0" = _I6F8UbUD;
         "pkg-2.2.0" = _jkeeBEF9;
-        "default" = _jkeeBEF9;
+        "pkg-3.2.0" = _VUqkIXUj;
+        "default" = _VUqkIXUj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynnbinds";

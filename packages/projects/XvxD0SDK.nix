@@ -1041,6 +1041,86 @@ let
             "file" = "moltenveins-neoforge-0.8.6-mc26.3.jar";
             "hash" = "sha512-niSsORIQ/V/2IPxfC8w5IzWPHTrrEx1LGE2gbIKnsl44MwcwXzcchLJZxZmacfzlkGTylQWuPcd4Uen+aVZx3A==";
         };
+        _JJ4XxT5E = {
+            "id" = "JJ4XxT5E";
+            "file" = "moltenveins-0.8.7-mc1.21.8.jar";
+            "hash" = "sha512-Xhbo4yIS3EmvQvQKxa9IhFTh+w5hqQXSvbZL/pTMgJct3TzobenJXTYrz9fajJw6T2/JK0j1aEC4v9hekrzJ2Q==";
+        };
+        _vNfauy18 = {
+            "id" = "vNfauy18";
+            "file" = "moltenveins-0.8.7-mc1.21.9.jar";
+            "hash" = "sha512-zXyE+Hz1oSym0XxUvNhFj4s+n2mmd8UHuY3v+ur9qJpRfs/DcylsQcW0s/yym1hnL1qaPZ4na/HDAL9ggFnR9A==";
+        };
+        _9Z7vWvHb = {
+            "id" = "9Z7vWvHb";
+            "file" = "moltenveins-0.8.7-mc1.21.10.jar";
+            "hash" = "sha512-+b57+uPk9j1vPNeJTtYQMclxLh/CShsBF6hgR29st6AA2XLucrz4lzqvl5H1kUvz7ASzAMlFeNYlWsalu0nTWg==";
+        };
+        _LsWrTkHP = {
+            "id" = "LsWrTkHP";
+            "file" = "moltenveins-0.8.7-mc1.21.11.jar";
+            "hash" = "sha512-QHmd2gc3V85ZY/AtaIBC3YyTcv75KaiSjDJgHxF5k49C/9HKxtvyPc4mrE798tpzYsL7TrKrxLsAibbHvrqHfg==";
+        };
+        _sZmRoRvS = {
+            "id" = "sZmRoRvS";
+            "file" = "moltenveins-0.8.7-mc26.1-26.1.1-26.1.2.jar";
+            "hash" = "sha512-U3VzbM8EZ5dnh9UYUX65DEsWTaOEGRSXc86idSSRz8d3ZLotE2D4R/AjlW5wbZIb/LvYUGDPRG/WqYIZPUEdpw==";
+        };
+        _4n8OU1Kd = {
+            "id" = "4n8OU1Kd";
+            "file" = "moltenveins-0.8.7-mc26.2.jar";
+            "hash" = "sha512-xSwIp8j8gsiFenwX4lm8n7BR1yN8FOR4PGygoF361q8WFRFGkHTRs+XtFq/XAqJ3rpenJH5UL665Y211QOky7g==";
+        };
+        _adDuewA1 = {
+            "id" = "adDuewA1";
+            "file" = "moltenveins-0.8.7-mc26.3.jar";
+            "hash" = "sha512-ft/ipsNYL3gbyXYwPUMEMLZTbDHvb3LG3F8QZTw2/lAxYtYbh0p976MJhCGGfNwBbk6aZzhTCCmP5IwoFd/FlQ==";
+        };
+        _iw0GIkom = {
+            "id" = "iw0GIkom";
+            "file" = "moltenveins-0.8.7-mc26.4.jar";
+            "hash" = "sha512-uJ7jdW1hifsrnBuzNSXnImZEpZxxQ+sGYmj99ut4MjHi9ix5EVWejaG7Zt7/uxRohy+LgHHUqcXe1kkml5TP8g==";
+        };
+        _K7wv0js3 = {
+            "id" = "K7wv0js3";
+            "file" = "moltenveins-neoforge-0.8.7-mc1.21.8.jar";
+            "hash" = "sha512-ViPBh0Ruv8Tkzbpt/m3hBjEHq/kcWDP+E241e9s9uGakfmWJo1GReIwNdzadnuhZpYtIP6taAnvd5vYP6U4Mlw==";
+        };
+        _NKaf4myn = {
+            "id" = "NKaf4myn";
+            "file" = "moltenveins-neoforge-0.8.7-mc1.21.9.jar";
+            "hash" = "sha512-Pp2FL8Kw8eddzGqcDeUHoNsUhbTxYYxnRdfiTs7UNnZgEgbMNz2Q+w2O/KWBCaYjfhMkSlH0yY1aDaHIbnr3bg==";
+        };
+        _n7aNiu3A = {
+            "id" = "n7aNiu3A";
+            "file" = "moltenveins-neoforge-0.8.7-mc1.21.10.jar";
+            "hash" = "sha512-tjcAiVlEGX+hJxRzcG3o4e+ECQsmRWDF/IyYNl/K4I3VZokClPEFbBUD3eSDMwgxJKYSE9HRJUw4eS6a33TlJA==";
+        };
+        _SKy4XtUo = {
+            "id" = "SKy4XtUo";
+            "file" = "moltenveins-neoforge-0.8.7-mc1.21.11.jar";
+            "hash" = "sha512-HOjsJnmq1e3bwgBXhyj8TVEMlkGo4LKPEiD09GqZhBeB6qppXP1gOw2Ks2OcsVHzhoDk0B2YvhNfxawEhiM1tg==";
+        };
+        _IkkvnaK1 = {
+            "id" = "IkkvnaK1";
+            "file" = "moltenveins-neoforge-0.8.7-mc26.1-26.1.1-26.1.2.jar";
+            "hash" = "sha512-2wyykphbeU2QG5MhAfqDW0mUm5hYwxSOG9Ms7G2BDnZ3ir5F0+P4j/UDalC1n+CkXYHFtJibNg5mpjS3MvDw1Q==";
+        };
+        _LNDBU2uO = {
+            "id" = "LNDBU2uO";
+            "file" = "moltenveins-neoforge-0.8.7-mc26.2.jar";
+            "hash" = "sha512-3QytQNuxpCdgpzPYMVFmbTJaNJHjx+wa4nAF8UIHRh/D3+8Ylo4Zk2W4a6SzS4x43SpF5Yrc7QQnBGH7tPGTWw==";
+        };
+        _sm1Tw6Ne = {
+            "id" = "sm1Tw6Ne";
+            "file" = "moltenveins-neoforge-0.8.7-mc26.3.jar";
+            "hash" = "sha512-L+e1IFWBl/VC8rSscqTasl8GM0SeIY0OFTTK4AugQa0BenOFiUYJyJi8wFRq+sVUJmgK/Julee/2tZj146gmAg==";
+        };
+        _mnY7WYCm = {
+            "id" = "mnY7WYCm";
+            "file" = "moltenveins-neoforge-0.8.7-mc26.4.jar";
+            "hash" = "sha512-bYS3mkmgzXGcU0mjy6RsekRy3e4kvkw+o4zWPFtxYjiU8KMGbdekaNOFRD1epxgoXr97baNCWUYXVw+N2jpA7w==";
+        };
     in {
         "R6OD1XOK" = _R6OD1XOK;
         "7xXGQHFP" = _7xXGQHFP;
@@ -1250,24 +1330,42 @@ let
         "TyZziVC3" = _TyZziVC3;
         "u9Iopk5W" = _u9Iopk5W;
         "GtLtcAjM" = _GtLtcAjM;
-        "fabric-1.21.8" = _KDoRA52r;
-        "fabric-1.21.9" = _zeGUv5ip;
-        "fabric-1.21.10" = _jCILsjIN;
-        "fabric-1.21.11" = _yeobOTx6;
-        "fabric-26.1" = _PRN2aXfF;
-        "fabric-26.1.1" = _PRN2aXfF;
-        "fabric-26.1.2" = _PRN2aXfF;
-        "fabric-26.2" = _CEkS0JQw;
-        "fabric-26.3" = _pjZMjiJP;
-        "neoforge-1.21.8" = _Ysoqp6ha;
-        "neoforge-1.21.9" = _M6Jkrqym;
-        "neoforge-1.21.10" = _78zaZ7yH;
-        "neoforge-1.21.11" = _Blj4TK2r;
-        "neoforge-26.1" = _TyZziVC3;
-        "neoforge-26.1.1" = _TyZziVC3;
-        "neoforge-26.1.2" = _TyZziVC3;
-        "neoforge-26.2" = _u9Iopk5W;
-        "neoforge-26.3" = _GtLtcAjM;
+        "JJ4XxT5E" = _JJ4XxT5E;
+        "vNfauy18" = _vNfauy18;
+        "9Z7vWvHb" = _9Z7vWvHb;
+        "LsWrTkHP" = _LsWrTkHP;
+        "sZmRoRvS" = _sZmRoRvS;
+        "4n8OU1Kd" = _4n8OU1Kd;
+        "adDuewA1" = _adDuewA1;
+        "iw0GIkom" = _iw0GIkom;
+        "K7wv0js3" = _K7wv0js3;
+        "NKaf4myn" = _NKaf4myn;
+        "n7aNiu3A" = _n7aNiu3A;
+        "SKy4XtUo" = _SKy4XtUo;
+        "IkkvnaK1" = _IkkvnaK1;
+        "LNDBU2uO" = _LNDBU2uO;
+        "sm1Tw6Ne" = _sm1Tw6Ne;
+        "mnY7WYCm" = _mnY7WYCm;
+        "fabric-1.21.8" = _JJ4XxT5E;
+        "fabric-1.21.9" = _vNfauy18;
+        "fabric-1.21.10" = _9Z7vWvHb;
+        "fabric-1.21.11" = _LsWrTkHP;
+        "fabric-26.1" = _sZmRoRvS;
+        "fabric-26.1.1" = _sZmRoRvS;
+        "fabric-26.1.2" = _sZmRoRvS;
+        "fabric-26.2" = _4n8OU1Kd;
+        "fabric-26.3" = _adDuewA1;
+        "fabric-26.4" = _iw0GIkom;
+        "neoforge-1.21.8" = _K7wv0js3;
+        "neoforge-1.21.9" = _NKaf4myn;
+        "neoforge-1.21.10" = _n7aNiu3A;
+        "neoforge-1.21.11" = _SKy4XtUo;
+        "neoforge-26.1" = _IkkvnaK1;
+        "neoforge-26.1.1" = _IkkvnaK1;
+        "neoforge-26.1.2" = _IkkvnaK1;
+        "neoforge-26.2" = _LNDBU2uO;
+        "neoforge-26.3" = _sm1Tw6Ne;
+        "neoforge-26.4" = _mnY7WYCm;
         "pkg-0.5.1" = _R6OD1XOK;
         "pkg-0.6.0" = _7xXGQHFP;
         "pkg-0.6.1" = _8QaT5reM;
@@ -1295,7 +1393,8 @@ let
         "pkg-0.8.4" = _TPf4lK6p;
         "pkg-0.8.5" = _RhiGzvPk;
         "pkg-0.8.6" = _GtLtcAjM;
-        "default" = _GtLtcAjM;
+        "pkg-0.8.7" = _mnY7WYCm;
+        "default" = _mnY7WYCm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "molten-veins";

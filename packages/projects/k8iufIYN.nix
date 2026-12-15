@@ -151,6 +151,21 @@ let
             "file" = "ToolsOfObsidian-fabric-26.3-1.10.0.jar";
             "hash" = "sha512-vp95LUFK4qP+wo9Z0pooaR+72M1w8Uif4YHJKvKDLdK3SIpgGEFfmWRWTQahQMTfxpPTXU7P24AdOgjPu03BuA==";
         };
+        _JzeplaKh = {
+            "id" = "JzeplaKh";
+            "file" = "ToolsOfObsidian-neoforge-26.4-1.10.1.jar";
+            "hash" = "sha512-8VuARcv72Q/YBuIXPC8HzJfyYlOfkfYQvKgWYV/LNrzIAQZqAJRTN2Q6eHVjRIkIZTB7VB2H5IWjRVSfmsrqCQ==";
+        };
+        _nW3ksonu = {
+            "id" = "nW3ksonu";
+            "file" = "ToolsOfObsidian-forge-26.4-1.10.1.jar";
+            "hash" = "sha512-u0YeJRxtGshwWV/dc9/GLPhZC3swCM2EyW7ZAWd9L5fKPsITVcywbpwpbP+TYhqfHSBmlvA3M61yQ7F6niEULw==";
+        };
+        _k4QdrLcN = {
+            "id" = "k4QdrLcN";
+            "file" = "ToolsOfObsidian-fabric-26.4-1.10.1.jar";
+            "hash" = "sha512-i3sitwTBW/xFqlIyjLDGa67TXRE4gqfcMEXuQlhFDyQo0zubImOwEXA0SQEppdAje27VKGiVzcfzk2H28uZUTQ==";
+        };
     in {
         "iNj8NSUy" = _iNj8NSUy;
         "gxeDlidc" = _gxeDlidc;
@@ -182,6 +197,9 @@ let
         "7aI8dKrA" = _7aI8dKrA;
         "7Jy96H5I" = _7Jy96H5I;
         "B8fGHvGY" = _B8fGHvGY;
+        "JzeplaKh" = _JzeplaKh;
+        "nW3ksonu" = _nW3ksonu;
+        "k4QdrLcN" = _k4QdrLcN;
         "fabric-1.20.2" = _iNj8NSUy;
         "fabric-1.20.4" = _rlYdRJBJ;
         "fabric-1.21" = _16U0gTSJ;
@@ -191,6 +209,7 @@ let
         "fabric-1.21.11" = _CvAKwfnn;
         "fabric-26.1.2" = _NVZ6Ca7H;
         "fabric-26.3" = _B8fGHvGY;
+        "fabric-26.4" = _k4QdrLcN;
         "forge-1.20.2" = _gxeDlidc;
         "forge-1.20.4" = _6mhbc8Qz;
         "forge-1.21" = _AX9Ixb7h;
@@ -201,10 +220,12 @@ let
         "forge-1.21.11" = _oMrFROjN;
         "forge-26.1.2" = _Y0fRpEGy;
         "forge-26.3" = _7Jy96H5I;
+        "forge-26.4" = _nW3ksonu;
         "neoforge-1.21.8" = _z5pJJShW;
         "neoforge-1.21.10" = _Rv6JVLVI;
         "neoforge-26.1.2" = _LHgKL9sE;
         "neoforge-26.3" = _7aI8dKrA;
+        "neoforge-26.4" = _JzeplaKh;
         "pkg-1.6.7" = _iNj8NSUy;
         "pkg-1.6.9" = _gxeDlidc;
         "pkg-1.7.0" = _UWEnM8yW;
@@ -228,7 +249,8 @@ let
         "pkg-1.8.0" = _wRT7h8hW;
         "pkg-1.9.0" = _NVZ6Ca7H;
         "pkg-1.10.0" = _B8fGHvGY;
-        "default" = _B8fGHvGY;
+        "pkg-1.10.1" = _k4QdrLcN;
+        "default" = _k4QdrLcN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tools-and-armor-of-obsidian";

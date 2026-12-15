@@ -46,6 +46,11 @@ let
             "file" = "elder_tales-1.9.9.jar";
             "hash" = "sha512-2Q9d6Rwuu00JfmFcqSH0UhaBKajlfQs+7kK6eUscPKHPkSspwOM5/3mCskB66ZbQZsvdERNcQV6iOvLOMN+09A==";
         };
+        _ISUDWlsN = {
+            "id" = "ISUDWlsN";
+            "file" = "elder_tales-2.0.2.jar";
+            "hash" = "sha512-1LlXi1rcmet3LvD9uQFjFdTy8B+Gm67yd0anBzV0D1OZZvNxGYLdW+UCG+4KG1keUprHJMLaTMjePjT75TnUug==";
+        };
     in {
         "PIBHESpe" = _PIBHESpe;
         "MIU4jQIW" = _MIU4jQIW;
@@ -56,7 +61,8 @@ let
         "oJRlMZuX" = _oJRlMZuX;
         "MRSVXiHN" = _MRSVXiHN;
         "fki0Fw1o" = _fki0Fw1o;
-        "forge-1.20.1" = _fki0Fw1o;
+        "ISUDWlsN" = _ISUDWlsN;
+        "forge-1.20.1" = _ISUDWlsN;
         "pkg-1.2.2" = _PIBHESpe;
         "pkg-1.3.6" = _MIU4jQIW;
         "pkg-1.3.9" = _HtIrCEVL;
@@ -66,7 +72,8 @@ let
         "pkg-1.8.9" = _oJRlMZuX;
         "pkg-1.9.8" = _MRSVXiHN;
         "pkg-1.9.9" = _fki0Fw1o;
-        "default" = _fki0Fw1o;
+        "pkg-2.0.2" = _ISUDWlsN;
+        "default" = _ISUDWlsN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elder-tales";

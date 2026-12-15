@@ -96,6 +96,11 @@ let
             "file" = "refined-types-26.1.2-1.0.2.jar";
             "hash" = "sha512-pmwmSktdR6eM1O0Nj2ddXVo0mMMsYkHNxYjhba6Yb6//uEGpOc93j64QfoYlXK+8ifalwgJ/3mqdgsyYJmDzvQ==";
         };
+        _ZsAzcCIu = {
+            "id" = "ZsAzcCIu";
+            "file" = "refined-types-26.1.2-1.0.3.jar";
+            "hash" = "sha512-mRZ3J3JIWOJvELYp2zDLParQwXyhd6gdRl6EEn3BfSig9n2RYwuIRXiQrP+p8acShw7RggGKElle8f6gnM844Q==";
+        };
     in {
         "I7GKX4Xo" = _I7GKX4Xo;
         "ZBqXNcfX" = _ZBqXNcfX;
@@ -116,9 +121,10 @@ let
         "6O7TXhzi" = _6O7TXhzi;
         "My512GV7" = _My512GV7;
         "zlDx5Y9O" = _zlDx5Y9O;
+        "ZsAzcCIu" = _ZsAzcCIu;
         "neoforge-1.21" = _80ESrsSX;
         "neoforge-1.21.1" = _9afxScxr;
-        "neoforge-26.1.2" = _zlDx5Y9O;
+        "neoforge-26.1.2" = _ZsAzcCIu;
         "pkg-1.21.1-0.1.1" = _I7GKX4Xo;
         "pkg-1.21.1-0.1.2" = _ZBqXNcfX;
         "pkg-1.21.1-0.1.3" = _oTfgzRH0;
@@ -138,7 +144,8 @@ let
         "pkg-26.1.2-1.0.0" = _6O7TXhzi;
         "pkg-26.1.2-1.0.1" = _My512GV7;
         "pkg-26.1.2-1.0.2" = _zlDx5Y9O;
-        "default" = _zlDx5Y9O;
+        "pkg-26.1.2-1.0.3" = _ZsAzcCIu;
+        "default" = _ZsAzcCIu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "refined-types";

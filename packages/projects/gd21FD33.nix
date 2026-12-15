@@ -96,6 +96,16 @@ let
             "file" = "villager_fletcher_house-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-0VwH3lFk3Mnjvic39WhRUuKwGX4yblF5VvkGz/pVvqU+1Ah382xshJJZBgnp8OJCkK1SGLDPdP7dH3SWfs941A==";
         };
+        _isOsgIPI = {
+            "id" = "isOsgIPI";
+            "file" = "villager_fletcher_house-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-T6qgP57SQ8tqidjHrD9m6QEvCcCpNIJsRcuBCCKs81Aobt+FrZUyawmUqfCz3b9RdHI0i6GcdIuMlNwk+a+mZA==";
+        };
+        _1m1Vgo9b = {
+            "id" = "1m1Vgo9b";
+            "file" = "villager_fletcher_house-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-no+Bxi2GFAB0HrIWddR5X0Uj4WpeQEa5+BAttUtI+xByxF22gg9T+ThX4kuMhIQ8KtEPcoz4A5+3wEr7xlgDPw==";
+        };
     in {
         "Y1JyZAFN" = _Y1JyZAFN;
         "wCUaeHvO" = _wCUaeHvO;
@@ -116,6 +126,8 @@ let
         "TxSqB7Et" = _TxSqB7Et;
         "748LHbnY" = _748LHbnY;
         "BIabCHcZ" = _BIabCHcZ;
+        "isOsgIPI" = _isOsgIPI;
+        "1m1Vgo9b" = _1m1Vgo9b;
         "forge-1.16.5" = _Y1JyZAFN;
         "forge-1.17.1" = _wCUaeHvO;
         "forge-1.18.2" = _uK78P546;
@@ -127,6 +139,7 @@ let
         "fabric-26.1.2" = _GPADhtsQ;
         "fabric-26.2" = _JH2LFNu9;
         "fabric-26.3" = _748LHbnY;
+        "fabric-26.4" = _isOsgIPI;
         "neoforge-1.21.1" = _ouYNasUg;
         "neoforge-1.21.4" = _56FGtAVz;
         "neoforge-1.21.8" = _aVeeSGSq;
@@ -134,9 +147,10 @@ let
         "neoforge-26.1.2" = _FPsTn6KC;
         "neoforge-26.2" = _TxSqB7Et;
         "neoforge-26.3" = _BIabCHcZ;
-        "pkg-1.0.0" = _BIabCHcZ;
+        "neoforge-26.4" = _1m1Vgo9b;
+        "pkg-1.0.0" = _1m1Vgo9b;
         "pkg-1.0.1" = _677Bnnyz;
-        "default" = _BIabCHcZ;
+        "default" = _1m1Vgo9b;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-fletcher-house";

@@ -261,6 +261,11 @@ let
             "file" = "evo-plus-3.3.7.jar";
             "hash" = "sha512-rgL40Q3NfGxv61e6OUWzyZ3a8fkrQSScy+oLSKnkXmU+vLi/cqhvdgh4ETWDdikSwIXSUZsp7c+kObtKkxpHUw==";
         };
+        _vXEATWZz = {
+            "id" = "vXEATWZz";
+            "file" = "evo-plus-3.3.8.jar";
+            "hash" = "sha512-la4hOq9TWt7BjjGaioKqRHK++lAYPYXaeFhW33L3TcqX/EqIzWym6P+3DqADWzTGfze8iWAva94QYA3Po9w+pg==";
+        };
     in {
         "SSN82BiY" = _SSN82BiY;
         "g628Bvnz" = _g628Bvnz;
@@ -314,10 +319,11 @@ let
         "bvQ83Ek6" = _bvQ83Ek6;
         "cXeI9GCW" = _cXeI9GCW;
         "osv6xA5x" = _osv6xA5x;
+        "vXEATWZz" = _vXEATWZz;
         "fabric-1.19.4" = _diKFirCR;
         "fabric-1.21.3" = _TkJidjJV;
         "fabric-1.21.4" = _AtJsEnb7;
-        "fabric-26.2" = _osv6xA5x;
+        "fabric-26.2" = _vXEATWZz;
         "pkg-2.0.2" = _SSN82BiY;
         "pkg-2.0.3" = _g628Bvnz;
         "pkg-2.0.7" = _7E251d3U;
@@ -369,7 +375,8 @@ let
         "pkg-3.3.5" = _bvQ83Ek6;
         "pkg-3.3.6" = _cXeI9GCW;
         "pkg-3.3.7" = _osv6xA5x;
-        "default" = _osv6xA5x;
+        "pkg-3.3.8" = _vXEATWZz;
+        "default" = _vXEATWZz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "evoplus";

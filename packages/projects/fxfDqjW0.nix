@@ -41,6 +41,16 @@ let
             "file" = "realistic-inventory-1.4.3.jar";
             "hash" = "sha512-aEhNtdLsKmXQKVh7iaoo+8g/v+Cb9hcpkVRUdPc0++sATZIVQoKUtXKMupX3wNzJ0//1SYrXK/ndmNWWUhFXMw==";
         };
+        _CeaLVS3m = {
+            "id" = "CeaLVS3m";
+            "file" = "realistic-inventory-2.0.0+26.3.jar";
+            "hash" = "sha512-nf4pPPRuu19Jk2sJY5DPuQwIsfdqPQlwnW42oqvPI7VXJprY9xFt7DUnVg2/WboBN310746XY8RGO9ym+f+AIw==";
+        };
+        _we3cpnrH = {
+            "id" = "we3cpnrH";
+            "file" = "realistic-inventory-2.0.1+26.3.jar";
+            "hash" = "sha512-U+Yk8rjriHHqypIo0Q09k9PTeIppoyoML/yJkIoq8xhUjRlhferkhImEQ9BuY5yizfCWnPPTYZQqgsLS/KioRg==";
+        };
     in {
         "uj52Gybk" = _uj52Gybk;
         "5RmM92LZ" = _5RmM92LZ;
@@ -50,7 +60,10 @@ let
         "O8m5yUc8" = _O8m5yUc8;
         "4vkEG6ee" = _4vkEG6ee;
         "eP912aOX" = _eP912aOX;
+        "CeaLVS3m" = _CeaLVS3m;
+        "we3cpnrH" = _we3cpnrH;
         "fabric-1.20.1" = _eP912aOX;
+        "fabric-26.3" = _we3cpnrH;
         "pkg-1.0" = _uj52Gybk;
         "pkg-1.1" = _5RmM92LZ;
         "pkg-1.2" = _UgwZM9Oh;
@@ -59,7 +72,9 @@ let
         "pkg-1.4.1" = _O8m5yUc8;
         "pkg-1.4.2" = _4vkEG6ee;
         "pkg-1.4.3" = _eP912aOX;
-        "default" = _eP912aOX;
+        "pkg-2.0.0+26.3" = _CeaLVS3m;
+        "pkg-2.0.1+26.3" = _we3cpnrH;
+        "default" = _we3cpnrH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "realistic-inventory";

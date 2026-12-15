@@ -261,6 +261,16 @@ let
             "file" = "elevatorid-fabric-26.1.2-1.16.4.jar";
             "hash" = "sha512-M5ei8p3VOGVx3KMCWvi1erDnkGBLfo7rIsyoejWOIjWKNPHSHp4jQNC61nTgUNsRto0csCWsMxyuj6FaOYYUnQ==";
         };
+        _XTJPba1S = {
+            "id" = "XTJPba1S";
+            "file" = "elevatorid-neoforge-26.4-1.16.8.jar";
+            "hash" = "sha512-zI1THW7ltZu19DT3Zd8zcUX/XoUpwo7LRqN276beNL/AiRlbJ1FmAGhokzLZajJmhkBn+qGWyQEtuBoMhLaDcw==";
+        };
+        _3R7bFolS = {
+            "id" = "3R7bFolS";
+            "file" = "elevatorid-fabric-26.4-1.16.8.jar";
+            "hash" = "sha512-TO10UGsFejviQbYYbEHXFT7cqL1gjNE62wrnCnTRXrwAOjoZuCA+a8b+RnOAGGGs7ggbq/1fbX/1M1xMBD+I9w==";
+        };
     in {
         "vRsfyfzW" = _vRsfyfzW;
         "ysLPxfPt" = _ysLPxfPt;
@@ -314,6 +324,8 @@ let
         "4cGzS2MW" = _4cGzS2MW;
         "AtlrxH6J" = _AtlrxH6J;
         "nwdprcPV" = _nwdprcPV;
+        "XTJPba1S" = _XTJPba1S;
+        "3R7bFolS" = _3R7bFolS;
         "forge-1.20.1" = _4cGzS2MW;
         "forge-1.16.3" = _ysLPxfPt;
         "forge-1.16.4" = _ysLPxfPt;
@@ -345,6 +357,7 @@ let
         "neoforge-26.1.2" = _AtlrxH6J;
         "neoforge-26.2" = _hdRujm81;
         "neoforge-26.3" = _rNKheZ5b;
+        "neoforge-26.4" = _XTJPba1S;
         "fabric-1.21" = _IYcefR0v;
         "fabric-1.21.1" = _IYcefR0v;
         "fabric-1.21.3" = _vAy15NvY;
@@ -361,6 +374,7 @@ let
         "fabric-26.1.2" = _nwdprcPV;
         "fabric-26.2" = _Dx1HL6RR;
         "fabric-26.3" = _8Z3hxGYQ;
+        "fabric-26.4" = _3R7bFolS;
         "pkg-1.20.1-1.9" = _vRsfyfzW;
         "pkg-1.16.5-1.7.13" = _ysLPxfPt;
         "pkg-1.12.2-1.4.2" = _sqiXnhC5;
@@ -413,7 +427,9 @@ let
         "pkg-1.20.1-1.9.2-forge" = _4cGzS2MW;
         "pkg-neoforge-26.1.2-1.16.4" = _AtlrxH6J;
         "pkg-fabric-26.1.2-1.16.4" = _nwdprcPV;
-        "default" = _nwdprcPV;
+        "pkg-neoforge-26.4-1.16.8" = _XTJPba1S;
+        "pkg-fabric-26.4-1.16.8" = _3R7bFolS;
+        "default" = _3R7bFolS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elevatormod";

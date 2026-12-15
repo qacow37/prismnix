@@ -186,6 +186,16 @@ let
             "file" = "Atay's mods-3.6.1 [NeoForge-1.21.1].jar";
             "hash" = "sha512-GUHd2Zz9duJLQImx4tIfDWfnkWxsUHQMpcskKlpOEBC50mY2PlWssxfXxZZ+7Y+dvAxdGHg9NEs8gAzGRuiUZA==";
         };
+        _gPnmEWyv = {
+            "id" = "gPnmEWyv";
+            "file" = "Atay's mods-3.6.2 [FORGE-1.20.1].jar";
+            "hash" = "sha512-VqoBsJYR+UuHwFZMRP/MKARZHpFvtJHIArQdeJ1XpgjrF+e8mLwvzmiXSBl0t+ZwUxFQQcuP8LTQAHMLbgAa/Q==";
+        };
+        _r5E8pM7K = {
+            "id" = "r5E8pM7K";
+            "file" = "Atay's mods-3.6.2 [NeoForge-1.21.1].jar";
+            "hash" = "sha512-MXC0X4MyeqrPGQhMgVLOuUf6JfBEuSt0HoPdgyaO8uWIxC45+ujIoBF/6iFMytdQCp3MEmRz5g3X25d0jO91MQ==";
+        };
     in {
         "CYvhjJrz" = _CYvhjJrz;
         "Cv2zz00O" = _Cv2zz00O;
@@ -224,8 +234,10 @@ let
         "AmD0dAUA" = _AmD0dAUA;
         "r73sz1zl" = _r73sz1zl;
         "bsqewowr" = _bsqewowr;
-        "neoforge-1.21.1" = _bsqewowr;
-        "forge-1.20.1" = _r73sz1zl;
+        "gPnmEWyv" = _gPnmEWyv;
+        "r5E8pM7K" = _r5E8pM7K;
+        "neoforge-1.21.1" = _r5E8pM7K;
+        "forge-1.20.1" = _gPnmEWyv;
         "pkg-1.9.1" = _Cv2zz00O;
         "pkg-1.9.2" = _8Idxa0g6;
         "pkg-1.9.3" = _fIt6X3Qy;
@@ -245,7 +257,8 @@ let
         "pkg-3.5.3" = _OCvJGgQK;
         "pkg-3.6.0" = _AmD0dAUA;
         "pkg-3.6.1" = _bsqewowr;
-        "default" = _bsqewowr;
+        "pkg-3.6.2" = _r5E8pM7K;
+        "default" = _r5E8pM7K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "atay";

@@ -201,6 +201,11 @@ let
             "file" = "fablemod-6.0.0-mc26.3.jar";
             "hash" = "sha512-GRxmgNiLTfDeGzXLsZtxHOT6jM1rmkQWDIxgy0k2pb7ThrTumlQuf9WmxysJGs2OtSVKPmMCLWw6FC8SJjiN7A==";
         };
+        _BAEPQW77 = {
+            "id" = "BAEPQW77";
+            "file" = "fablemod-6.1.0-mc26.4.jar";
+            "hash" = "sha512-Wc1aeXVoSYj3tZl00lCEhzph1Lv+MiXw4eH5IQuZxjogSuNFee/bRT9vmP4il+lk4KMBy32xI0jWrbYbWbXcxQ==";
+        };
     in {
         "Lck9mJAO" = _Lck9mJAO;
         "py3HEcMc" = _py3HEcMc;
@@ -242,6 +247,7 @@ let
         "YEr0i0Fu" = _YEr0i0Fu;
         "hgHUBhjH" = _hgHUBhjH;
         "5xa4MLso" = _5xa4MLso;
+        "BAEPQW77" = _BAEPQW77;
         "forge-1.16.5" = _Lck9mJAO;
         "fabric-1.19.4" = _gSsgIq0b;
         "fabric-1.20.1" = _Yyf4AJdJ;
@@ -259,6 +265,10 @@ let
         "fabric-26.1.2" = _YEr0i0Fu;
         "fabric-26.2" = _hgHUBhjH;
         "fabric-26.3" = _5xa4MLso;
+        "fabric-26.4" = _BAEPQW77;
+        "fabric-26.4.1-rc-1" = _BAEPQW77;
+        "fabric-26.4.1-rc-2" = _BAEPQW77;
+        "fabric-26.4.1-rc-3" = _BAEPQW77;
         "pkg-1.5.1" = _Lck9mJAO;
         "pkg-2.4.1" = _py3HEcMc;
         "pkg-2.5.0" = _gSsgIq0b;
@@ -299,7 +309,8 @@ let
         "pkg-5.2.0-mc26.1" = _YEr0i0Fu;
         "pkg-5.3.0-mc26.2" = _hgHUBhjH;
         "pkg-6.0.0-mc26.3" = _5xa4MLso;
-        "default" = _5xa4MLso;
+        "pkg-6.1.0-mc26.4" = _BAEPQW77;
+        "default" = _BAEPQW77;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fable-mod";

@@ -71,6 +71,21 @@ let
             "file" = "faster-happy-ghast-datapack-1.2.0.zip";
             "hash" = "sha512-vbffhJcsnpHhBzGT1sE6wu8yCcbCV+MN8KiWdtRHNSjmMVBz7UculeqKAC1UbAoh0bvXMYrRZfTW56HrZUD1Ew==";
         };
+        _6XopNjm0 = {
+            "id" = "6XopNjm0";
+            "file" = "faster-happy-ghast-fabric-1.3.1.jar";
+            "hash" = "sha512-6wGPWPcdVUi4TNQhJ4CKOqEuBNWOi5KWy6oe7RcJCkec8f8o+L9WmUht6n+fb7PxbVzAJR2QS7jEC7+b8cqEKA==";
+        };
+        _ikulz0J5 = {
+            "id" = "ikulz0J5";
+            "file" = "faster-happy-ghast-neoforge-1.3.1.jar";
+            "hash" = "sha512-Sc6SLhqEgIjra+w55XfReOoimMkUnbKn2ZREohPVCvpOrzc3HZgdpGs5eEIZu8//ZH7xo/hAuYicIoRV+grxNw==";
+        };
+        _NZ2vh26E = {
+            "id" = "NZ2vh26E";
+            "file" = "faster-happy-ghast-datapack-1.3.1.zip";
+            "hash" = "sha512-eSFYqWPPeX9ypUV0e9hwSISOuIyAhr28k57EkxMtx1rUhyJdftDH2vZZopAkrxYRFVW4im7U5EA1vwqGAYUreA==";
+        };
     in {
         "a5BuFfDY" = _a5BuFfDY;
         "ktDenPfm" = _ktDenPfm;
@@ -86,23 +101,27 @@ let
         "bdbkwQmE" = _bdbkwQmE;
         "IqhPhq4e" = _IqhPhq4e;
         "objMwRM2" = _objMwRM2;
+        "6XopNjm0" = _6XopNjm0;
+        "ikulz0J5" = _ikulz0J5;
+        "NZ2vh26E" = _NZ2vh26E;
         "fabric-26.2" = _a5BuFfDY;
         "fabric-26.3" = _HCk8n8Sz;
-        "fabric-26.4" = _bdbkwQmE;
+        "fabric-26.4" = _6XopNjm0;
         "quilt-26.2" = _a5BuFfDY;
         "quilt-26.3" = _HCk8n8Sz;
         "neoforge-26.2" = _ktDenPfm;
         "neoforge-26.3" = _FkP6VjHE;
-        "neoforge-26.4" = _IqhPhq4e;
+        "neoforge-26.4" = _ikulz0J5;
         "datapack-26.2" = _YIdB5ZGU;
         "datapack-26.3" = _1MAkecO2;
-        "datapack-26.4" = _objMwRM2;
+        "datapack-26.4" = _NZ2vh26E;
         "pkg-1.0.0" = _YIdB5ZGU;
         "pkg-1.1.0" = _Mv4k7zXA;
         "pkg-1.1.1" = _qupK66bY;
         "pkg-1.1.2" = _HCk8n8Sz;
         "pkg-1.2.0" = _objMwRM2;
-        "default" = _objMwRM2;
+        "pkg-1.3.1" = _NZ2vh26E;
+        "default" = _NZ2vh26E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "faster-happy-ghast-fhg";

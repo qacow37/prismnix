@@ -111,6 +111,31 @@ let
             "file" = "Glint-and-Glamour-1.9.0-26.3.jar";
             "hash" = "sha512-85il09tC9UU1SMC5+zE1+QN/G1+eoFshEmWRUhtBqa7xR/77NXrU2eLSVFB4q2tTKTnCVnb5+Cmx84ou31ogWA==";
         };
+        _opdNzmdK = {
+            "id" = "opdNzmdK";
+            "file" = "Glint-and-Glamour-2.0.0-1.20.1.jar";
+            "hash" = "sha512-SOs5FmRpxdwDTYushudve4kryu1mtDyrocms9LWRFGq5MzV57lB1q9Da3JRev9r8zkqFKCkU4mRgwz3y1+l/0w==";
+        };
+        _gXlFgDZE = {
+            "id" = "gXlFgDZE";
+            "file" = "Glint-and-Glamour-2.0.0-1.21.1.jar";
+            "hash" = "sha512-0d+8ZRW+SOL2KPTx7oiiJKUTPNf2LpDhzZ68xtp0oEJZcJKO84NwJZS77iHnX+yXjXy7OM0u9fNyaUpCPUIzLA==";
+        };
+        _Ek9usYL1 = {
+            "id" = "Ek9usYL1";
+            "file" = "Glint-and-Glamour-2.0.0-26.1.2.jar";
+            "hash" = "sha512-svv8pUww/kQ0QNX0Nd6aNYw4CcsK3EbV9MT07EuSRgB3XEsyR336QB3bdaXqPduG+OhNUeIV9zPMqicmWyRoyQ==";
+        };
+        _w1Oqg8ws = {
+            "id" = "w1Oqg8ws";
+            "file" = "Glint-and-Glamour-2.0.0-26.2.jar";
+            "hash" = "sha512-/52Db7TqVeOuNYlXf7029yqvY2WdmfU6SdZDxD2I0qXQRT3wySqxP3Ij4zfp8n3VA7fJk08ZP0qbEpfU+5Ryyw==";
+        };
+        _oVBrWkR1 = {
+            "id" = "oVBrWkR1";
+            "file" = "Glint-and-Glamour-2.0.0-26.3.jar";
+            "hash" = "sha512-pTJtmPeNPqzO4Gc2Hacqs76v6pCSYyplmSpbWsOSTVrbQJL4p3ZgZcBugLoSt7fwjq4qsdZjFPBKQD2+vukqIg==";
+        };
     in {
         "qZeH9lK1" = _qZeH9lK1;
         "IpGplJWS" = _IpGplJWS;
@@ -134,11 +159,16 @@ let
         "FN8klggJ" = _FN8klggJ;
         "lKkPPxZI" = _lKkPPxZI;
         "6jQ18PWF" = _6jQ18PWF;
-        "forge-1.20.1" = _X6p7lSQb;
-        "neoforge-1.21.1" = _8XrpubD2;
-        "neoforge-26.1.2" = _FN8klggJ;
-        "neoforge-26.2" = _lKkPPxZI;
-        "neoforge-26.3" = _6jQ18PWF;
+        "opdNzmdK" = _opdNzmdK;
+        "gXlFgDZE" = _gXlFgDZE;
+        "Ek9usYL1" = _Ek9usYL1;
+        "w1Oqg8ws" = _w1Oqg8ws;
+        "oVBrWkR1" = _oVBrWkR1;
+        "forge-1.20.1" = _opdNzmdK;
+        "neoforge-1.21.1" = _gXlFgDZE;
+        "neoforge-26.1.2" = _Ek9usYL1;
+        "neoforge-26.2" = _w1Oqg8ws;
+        "neoforge-26.3" = _oVBrWkR1;
         "pkg-1.0.0" = _qZeH9lK1;
         "pkg-1.1.0" = _IpGplJWS;
         "pkg-1.1.1" = _jIKBK1Jm;
@@ -161,7 +191,12 @@ let
         "pkg-1.9.0-NeoForge-26.1.2" = _FN8klggJ;
         "pkg-1.9.0-NeoForge-26.2" = _lKkPPxZI;
         "pkg-1.9.0-NeoForge-26.3" = _6jQ18PWF;
-        "default" = _6jQ18PWF;
+        "pkg-2.0.0-Forge-1.20.1" = _opdNzmdK;
+        "pkg-2.0.0-NeoForge-1.21.1" = _gXlFgDZE;
+        "pkg-2.0.0-NeoForge-26.1.2" = _Ek9usYL1;
+        "pkg-2.0.0-NeoForge-26.2" = _w1Oqg8ws;
+        "pkg-2.0.0-NeoForge-26.3" = _oVBrWkR1;
+        "default" = _oVBrWkR1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glint-and-glamour";

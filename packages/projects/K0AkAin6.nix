@@ -2551,6 +2551,16 @@ let
             "file" = "clientsort-fabric-3.105.0-beta.1+26.4-rc-1.jar";
             "hash" = "sha512-dihKIvkjDGicfL6Kqi3aI0BckSAi2QSMNSk6mfCVNtidpnxoyudA5y3v6Rko1vdsUWsm2ExAp3BtgT/P9lWsrQ==";
         };
+        _M9NpBaTr = {
+            "id" = "M9NpBaTr";
+            "file" = "clientsort-neoforge-3.105.0-beta.2+26.4.jar";
+            "hash" = "sha512-ePStfezzXVFww/+9OCRjXfq7AbYDz/vKqi4u+eKjZ/Xxcycj5Ab+daQM1UirTrXLcI704oZ0JiEZ6husSDJKeQ==";
+        };
+        _rnr0Fg31 = {
+            "id" = "rnr0Fg31";
+            "file" = "clientsort-fabric-3.105.0-beta.2+26.4.jar";
+            "hash" = "sha512-s7Hjq70A2t0S/JVaSZak1ZvXDlwHLr/S4G7wYfusSFp+4JFVpPANSxoG0yYJ4MjjSeDzWCtHYHmp296pHgJR2g==";
+        };
     in {
         "Ca9Ew9Kl" = _Ca9Ew9Kl;
         "6lbEZbhC" = _6lbEZbhC;
@@ -3062,6 +3072,8 @@ let
         "UWMryUad" = _UWMryUad;
         "OOw4C9c1" = _OOw4C9c1;
         "VxwLwj21" = _VxwLwj21;
+        "M9NpBaTr" = _M9NpBaTr;
+        "rnr0Fg31" = _rnr0Fg31;
         "fabric-1.21" = _2gcFaqQd;
         "fabric-1.20.4" = _wxFGhChe;
         "fabric-1.20.6" = _7QlOJKBQ;
@@ -3093,6 +3105,7 @@ let
         "fabric-26.3-rc-3" = _ZBIfOq2Y;
         "fabric-26.3" = _UWMryUad;
         "fabric-26.4-rc-1" = _VxwLwj21;
+        "fabric-26.4" = _rnr0Fg31;
         "quilt-1.21" = _LaH60GTz;
         "quilt-1.20.4" = _wxFGhChe;
         "quilt-1.20.6" = _7QlOJKBQ;
@@ -3117,6 +3130,7 @@ let
         "neoforge-26.1.2" = _b9MDdbZk;
         "neoforge-26.2" = _IQBGhANQ;
         "neoforge-26.3" = _OOw4C9c1;
+        "neoforge-26.4" = _M9NpBaTr;
         "forge-1.20" = _Uy8cSq7u;
         "forge-1.20.1" = _QPYhscAG;
         "pkg-0.1.0" = _Ca9Ew9Kl;
@@ -3372,7 +3386,8 @@ let
         "pkg-3.103.4+26.2" = _AYoACMch;
         "pkg-3.104.1+26.3" = _OOw4C9c1;
         "pkg-3.105.0-beta.1+26.4-rc-1" = _VxwLwj21;
-        "default" = _VxwLwj21;
+        "pkg-3.105.0-beta.2+26.4" = _rnr0Fg31;
+        "default" = _rnr0Fg31;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clientsort";

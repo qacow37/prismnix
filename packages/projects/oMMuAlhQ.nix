@@ -216,6 +216,16 @@ let
             "file" = "soulverse-0.5.0-beta+mc26.1.2.jar";
             "hash" = "sha512-RhlYKgyLdnKHCtlSwIACaKbO1qrPEVAahA49Rln3HdF4I1zpM6VFPG88TldAiXjVD4vGpx2y7of0b9bX1JkZYw==";
         };
+        _p4VtG6iN = {
+            "id" = "p4VtG6iN";
+            "file" = "soulverse-0.9.0-beta+mc26.3.jar";
+            "hash" = "sha512-dbsEz1L311RZhqi+LGZcNGWLY0h4Z2D7/mzqUY+87P+3szrHAlWGKRTYMl5dgXEcG7LXV+tPXC8Htv/eRyjm0Q==";
+        };
+        _Bjxxj5Ri = {
+            "id" = "Bjxxj5Ri";
+            "file" = "soulverse-0.9.1-beta+mc26.3.jar";
+            "hash" = "sha512-5PZIOadnluxqJgOSOaiVat078Zmg8/TuswbO8OnZApag9BDfhcMwdPKLnV46s2ZvYgF52Aj9VQohnuIMUlnwyQ==";
+        };
     in {
         "BYUN8Yds" = _BYUN8Yds;
         "ZFH3TvJb" = _ZFH3TvJb;
@@ -260,11 +270,13 @@ let
         "h8AuJQIK" = _h8AuJQIK;
         "6BFbxge6" = _6BFbxge6;
         "xhuHNKGD" = _xhuHNKGD;
+        "p4VtG6iN" = _p4VtG6iN;
+        "Bjxxj5Ri" = _Bjxxj5Ri;
         "fabric-1.21.1" = _TCJpEptT;
         "fabric-26.1" = _qM4pt8aM;
         "fabric-26.1.1" = _qM4pt8aM;
         "fabric-26.1.2" = _xhuHNKGD;
-        "fabric-26.3" = _h8AuJQIK;
+        "fabric-26.3" = _Bjxxj5Ri;
         "fabric-26.2" = _6BFbxge6;
         "pkg-0.9.0" = _BYUN8Yds;
         "pkg-1.0.0" = _ZFH3TvJb;
@@ -308,7 +320,9 @@ let
         "pkg-0.5.0-beta+mc26.3" = _h8AuJQIK;
         "pkg-0.5.0-beta+mc26.2" = _6BFbxge6;
         "pkg-0.5.0-beta+mc26.1.2" = _xhuHNKGD;
-        "default" = _xhuHNKGD;
+        "pkg-0.9.0-beta+mc26.3" = _p4VtG6iN;
+        "pkg-0.9.1-beta+mc26.3" = _Bjxxj5Ri;
+        "default" = _Bjxxj5Ri;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "souls-mod";

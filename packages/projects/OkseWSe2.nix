@@ -36,6 +36,11 @@ let
             "file" = "NeoForge-StellarisExtra-1.2.21-1.21.1.jar";
             "hash" = "sha512-IdrJDXbW0kP6naq7yDQ/z3DC+8FmEiBSLVOht5UbiyJl9cnMBse7q35tQf0HcobX6EJeKtCy6s+Hp34ywBJXCg==";
         };
+        _yzjBttkL = {
+            "id" = "yzjBttkL";
+            "file" = "stellaris_extra-1.0-BETA.jar";
+            "hash" = "sha512-SxFgNigDDHqF6feHRDXAwlrx4jIaI3GIJZqWrRTGCjWoKCDs2ae7usGx7irfzD6btN2Xln2vwZek8BVQqhlALA==";
+        };
     in {
         "ugmiJgVt" = _ugmiJgVt;
         "GhhlqUc9" = _GhhlqUc9;
@@ -44,15 +49,17 @@ let
         "5qiXycUB" = _5qiXycUB;
         "MYTnIacG" = _MYTnIacG;
         "tpmmo0E5" = _tpmmo0E5;
+        "yzjBttkL" = _yzjBttkL;
         "neoforge-1.21.1" = _tpmmo0E5;
-        "pkg-1.0" = _ugmiJgVt;
+        "neoforge-26.1.2" = _yzjBttkL;
+        "pkg-1.0" = _yzjBttkL;
         "pkg-1.1" = _GhhlqUc9;
         "pkg-1.1.1" = _jOudNMer;
         "pkg-1.2.0" = _g0ESzD5e;
         "pkg-1.2.1" = _5qiXycUB;
         "pkg-1.2.2" = _MYTnIacG;
         "pkg-1.2.21" = _tpmmo0E5;
-        "default" = _tpmmo0E5;
+        "default" = _yzjBttkL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stellaris-extra";

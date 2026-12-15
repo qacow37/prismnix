@@ -106,6 +106,16 @@ let
             "file" = "Mixed-Dimensions+cobblemon-1.8.4+1.21.1.jar";
             "hash" = "sha512-C4f8oIr+IHMGyZoo3NTkX/iUOUIO+ZuMmENcyfAiWTnaxYsp2ySxoKbfFnig4VzbmjrjTU+3tAMnx65FY8ebmQ==";
         };
+        _jTqAN9fq = {
+            "id" = "jTqAN9fq";
+            "file" = "Mixed Dimensions.zip";
+            "hash" = "sha512-AsJ8/UxiaVo18X4i0r0Vg4dRkqyspXNU/6QwL/VVxZS/Ced4fAEgjyh0Sk7P0FOrGc9pDU4RAAlDlGJGcBVYZg==";
+        };
+        _tSMOAAc0 = {
+            "id" = "tSMOAAc0";
+            "file" = "Mixed-Dimensions-1.0.12+mc1.21.1.jar";
+            "hash" = "sha512-95/NauYFDEqvFmi1ehdGwqBgnKCDjnrtH09C4V2Wf0wCk5Bh7u15Qq3C/KLDMoMampMl1VR29YoR4llXDw1qCw==";
+        };
     in {
         "ucFHMV73" = _ucFHMV73;
         "dRLPcvAQ" = _dRLPcvAQ;
@@ -128,8 +138,10 @@ let
         "lcR0MkMp" = _lcR0MkMp;
         "kqGPfNx8" = _kqGPfNx8;
         "WIeTuT7y" = _WIeTuT7y;
-        "datapack-1.21.1" = _kqGPfNx8;
-        "fabric-1.21.1" = _WIeTuT7y;
+        "jTqAN9fq" = _jTqAN9fq;
+        "tSMOAAc0" = _tSMOAAc0;
+        "datapack-1.21.1" = _jTqAN9fq;
+        "fabric-1.21.1" = _tSMOAAc0;
         "pkg-1" = _ucFHMV73;
         "pkg-2" = _dRLPcvAQ;
         "pkg-3" = _jOEJme5G;
@@ -151,7 +163,9 @@ let
         "pkg-11.1" = _lcR0MkMp;
         "pkg-12.0" = _kqGPfNx8;
         "pkg-msd1.4+cobble1.8.4+mc1.21.1" = _WIeTuT7y;
-        "default" = _WIeTuT7y;
+        "pkg-12.1" = _jTqAN9fq;
+        "pkg-12.1+msd1.4+1.21.1" = _tSMOAAc0;
+        "default" = _tSMOAAc0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-mixed-dimensions";

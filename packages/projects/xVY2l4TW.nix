@@ -11,13 +11,19 @@ let
             "file" = "fnaf_mod_update_4_6_halloween_snapshot.jar";
             "hash" = "sha512-J1YSXg7cRLsU7eBQgMMOXeIt/KtDwCmY2SDr0Bog8fCS6Jtzf4lVvbKxy0l2UWmk1BMlYMIzujsi4pc2LtSrIw==";
         };
+        _aQAxTyAx = {
+            "id" = "aQAxTyAx";
+            "file" = "FNaF Mod Update 4.6 Snapshot Patch.jar";
+            "hash" = "sha512-QtsA9ikGAEXy0M2/fvaqTMjjU3mVuuL0uns09XyHcWT1xLs+Ov+cIvjBoZRg0ObYkW2z07TBTAZfMzPL+bZKlg==";
+        };
     in {
         "DxK6KJBe" = _DxK6KJBe;
         "xIudgQno" = _xIudgQno;
-        "forge-1.20.1" = _xIudgQno;
+        "aQAxTyAx" = _aQAxTyAx;
+        "forge-1.20.1" = _aQAxTyAx;
         "pkg-4.6" = _DxK6KJBe;
-        "pkg-4" = _xIudgQno;
-        "default" = _xIudgQno;
+        "pkg-4" = _aQAxTyAx;
+        "default" = _aQAxTyAx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-five-nights-at-freddys-mod";

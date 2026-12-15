@@ -421,6 +421,66 @@ let
             "file" = "voicechat-names-26.3-1.0.2.jar";
             "hash" = "sha512-zT3hwa19ysS3LbAHI2SQZEFd4zdvqwHJBg6a7R5/HWSss2FYS40j74UYYjE1XwzoQENwyioa1l0wXFZsDA61Ew==";
         };
+        _B4XUuQkp = {
+            "id" = "B4XUuQkp";
+            "file" = "voicechat-names-1.21.1-1.0.3.jar";
+            "hash" = "sha512-PPvjat5U3a2tHLPvtpu45h/5aB5EGHoQ6oZxjuQbsGBq2lPtYaag380z4qS6OxSMQVWtSMwyEZ4fTBPUN3CEIw==";
+        };
+        _evgxI2UB = {
+            "id" = "evgxI2UB";
+            "file" = "voicechat-names-1.21.2-1.0.3.jar";
+            "hash" = "sha512-D5ZnVXZtNLe8Cc/oESY/WvtI1mQN+gsTk+pbruyJ+e9nqrXVsMrqZkmQs1Lv1FuKIArx5+zyf+gRcCMSx05L+g==";
+        };
+        _qlQbJGra = {
+            "id" = "qlQbJGra";
+            "file" = "voicechat-names-1.21.3-1.0.3.jar";
+            "hash" = "sha512-gsGM/fKjhLTwqU2kpxZEKC7FFDfAN5Bc4+Nk1iYR1oCKUJVbv4O5IOI6rXlI4kuFDSwEh3I6pGdWHvt2O5fnrg==";
+        };
+        _h1JRvGhI = {
+            "id" = "h1JRvGhI";
+            "file" = "voicechat-names-1.21.4-1.0.3.jar";
+            "hash" = "sha512-EszYSD8rdpHEAdPNXE9octWS7KZLEyP+7VOZVwCvgjXeaQBleJmE/eiyTq4cLPnb7xAutsj8MkAYlamCYv01vQ==";
+        };
+        _A70xpNhI = {
+            "id" = "A70xpNhI";
+            "file" = "voicechat-names-1.21.5-1.0.3.jar";
+            "hash" = "sha512-bDyGMBK4+YfH8OqaiGdHKOXqAmDKalYsnf1QGxbbtI3hCydMwEfDJnMeRTuFT1snwQNS95MgcQVKkqpJEcx8kQ==";
+        };
+        _QwvqjbSe = {
+            "id" = "QwvqjbSe";
+            "file" = "voicechat-names-1.21.6-1.0.3.jar";
+            "hash" = "sha512-5KLJXtWTtUthShWzvukDO7MWTaPUuiWqMJgTa3hF9CY4pUxCuZjqblNDQ3GzWGoJX9xwrYBYC45gBEo37839ew==";
+        };
+        _oARBoIrH = {
+            "id" = "oARBoIrH";
+            "file" = "voicechat-names-1.21.8-1.0.3.jar";
+            "hash" = "sha512-s1uy1LxpxF2Lj8rew0sj77euBFFRkvZ5FF5LDBcDa0XDZUp1KF4ms8DmknHaJiTsb2ybtwAgNVCfFn/25gGNSw==";
+        };
+        _P9Sfwx8m = {
+            "id" = "P9Sfwx8m";
+            "file" = "voicechat-names-1.21.11-1.0.3.jar";
+            "hash" = "sha512-1d8/cz62GRHbGtR6Ar0f6OIVCLrLsDYqr+S4dwBpt+WujYwsUxwHN7tqGepf4Z4le7HH79i6M2ot49DPocFsDQ==";
+        };
+        _yBLMYyKi = {
+            "id" = "yBLMYyKi";
+            "file" = "voicechat-names-26.1-1.0.3.jar";
+            "hash" = "sha512-7c8Y4K7E9kcqTcjekvxGL3pAbdU/+B2YbyKw9aao+LW62T2oVMAfP05TRzEoy4PYX90w2wIpaLy87mTJMgfdeA==";
+        };
+        _Ne35wz0a = {
+            "id" = "Ne35wz0a";
+            "file" = "voicechat-names-26.2-1.0.3.jar";
+            "hash" = "sha512-TMxISOB/rdoN1sQ5ILP7CPJ5PMNX+dKAEIDUKfWpOQHgxW9pNd1rgcnvzOnGK2u6pz5Ryp3LhBHuJ7pd4GtiPQ==";
+        };
+        _VoQcrM1m = {
+            "id" = "VoQcrM1m";
+            "file" = "voicechat-names-26.3-1.0.3.jar";
+            "hash" = "sha512-FHov9l1AYpAksYbHRI8sJG5sWd4F/wHPoDOT8MhZ2TxPT4kh3XIwf1koD7dSSoUebYfl2iA+VB4IPerdrIOa/A==";
+        };
+        _mfP72yUW = {
+            "id" = "mfP72yUW";
+            "file" = "voicechat-names-26.4-1.0.3.jar";
+            "hash" = "sha512-rXUSsKgRaNkeCV+CD7FFvYuoBDvAWygok2zL+/NfGFhsCGGqa88A+yek7jcEYl/vx1FEwWIPvuT6v4jUjopJuw==";
+        };
     in {
         "XBKKdM6D" = _XBKKdM6D;
         "qAXeN8vj" = _qAXeN8vj;
@@ -506,22 +566,35 @@ let
         "RBx2IvyE" = _RBx2IvyE;
         "m5qfPaYC" = _m5qfPaYC;
         "nCgCmgzo" = _nCgCmgzo;
-        "fabric-1.21.8" = _aGUOY6Kv;
-        "fabric-1.21.9" = _aGUOY6Kv;
-        "fabric-1.21.10" = _aGUOY6Kv;
-        "fabric-1.21.6" = _ZnZtSBGq;
-        "fabric-1.21.7" = _ZnZtSBGq;
-        "fabric-1.21.5" = _G1JSjPIN;
-        "fabric-1.21.11" = _zCQiUfcF;
-        "fabric-1.21.4" = _79hU8Mbn;
-        "fabric-26.1" = _i2g6qgkm;
-        "fabric-26.1.1" = _i2g6qgkm;
-        "fabric-26.1.2" = _i2g6qgkm;
-        "fabric-1.21.1" = _IdkXo54z;
-        "fabric-1.21.2" = _EGy4ffhV;
-        "fabric-1.21.3" = _6CYM5Io6;
-        "fabric-26.2" = _cffMh017;
-        "fabric-26.3" = _nCgCmgzo;
+        "B4XUuQkp" = _B4XUuQkp;
+        "evgxI2UB" = _evgxI2UB;
+        "qlQbJGra" = _qlQbJGra;
+        "h1JRvGhI" = _h1JRvGhI;
+        "A70xpNhI" = _A70xpNhI;
+        "QwvqjbSe" = _QwvqjbSe;
+        "oARBoIrH" = _oARBoIrH;
+        "P9Sfwx8m" = _P9Sfwx8m;
+        "yBLMYyKi" = _yBLMYyKi;
+        "Ne35wz0a" = _Ne35wz0a;
+        "VoQcrM1m" = _VoQcrM1m;
+        "mfP72yUW" = _mfP72yUW;
+        "fabric-1.21.8" = _oARBoIrH;
+        "fabric-1.21.9" = _oARBoIrH;
+        "fabric-1.21.10" = _oARBoIrH;
+        "fabric-1.21.6" = _QwvqjbSe;
+        "fabric-1.21.7" = _QwvqjbSe;
+        "fabric-1.21.5" = _A70xpNhI;
+        "fabric-1.21.11" = _P9Sfwx8m;
+        "fabric-1.21.4" = _h1JRvGhI;
+        "fabric-26.1" = _yBLMYyKi;
+        "fabric-26.1.1" = _yBLMYyKi;
+        "fabric-26.1.2" = _yBLMYyKi;
+        "fabric-1.21.1" = _B4XUuQkp;
+        "fabric-1.21.2" = _evgxI2UB;
+        "fabric-1.21.3" = _qlQbJGra;
+        "fabric-26.2" = _Ne35wz0a;
+        "fabric-26.3" = _VoQcrM1m;
+        "fabric-26.4" = _mfP72yUW;
         "neoforge-1.21.6" = _O1eqbLKr;
         "neoforge-1.21.7" = _O1eqbLKr;
         "neoforge-1.21.4" = _17dvGBDU;
@@ -615,7 +688,19 @@ let
         "pkg-v1.0.0-26.3" = _RBx2IvyE;
         "pkg-v1.0.1-26.3" = _m5qfPaYC;
         "pkg-v1.0.2-26.3" = _nCgCmgzo;
-        "default" = _nCgCmgzo;
+        "pkg-v1.0.3-1.21.1" = _B4XUuQkp;
+        "pkg-v1.0.3-1.21.2" = _evgxI2UB;
+        "pkg-v1.0.3-1.21.3" = _qlQbJGra;
+        "pkg-v1.0.3-1.21.4" = _h1JRvGhI;
+        "pkg-v1.0.3-1.21.5" = _A70xpNhI;
+        "pkg-v1.0.3-1.21.6-1.21.7" = _QwvqjbSe;
+        "pkg-v1.0.3-1.21.8-1.21.10" = _oARBoIrH;
+        "pkg-v1.0.3-1.21.11" = _P9Sfwx8m;
+        "pkg-v1.0.3-26.1" = _yBLMYyKi;
+        "pkg-v1.0.3-26.2" = _Ne35wz0a;
+        "pkg-v1.0.3-26.3" = _VoQcrM1m;
+        "pkg-v1.0.3-26.4" = _mfP72yUW;
+        "default" = _mfP72yUW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voicechat-names";

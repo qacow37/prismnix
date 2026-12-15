@@ -121,6 +121,11 @@ let
             "file" = "TheError-4.0-NeoForge-1.21.1.jar";
             "hash" = "sha512-PHEgI1Ur1/UlAl84YOMMk2f0iebs+bdlE1BV4VcYAvW6sRaqfPupqrH9O2fhTo1XbbHVgrz0oLW7xz9PAhUXZQ==";
         };
+        _sEArpJ2y = {
+            "id" = "sEArpJ2y";
+            "file" = "TheError-4.0-Fabric-1.20.1.jar";
+            "hash" = "sha512-PnauYl3iRJm0zG3ysKFBd5KuwjE/A5msEeMwUOsuNQbXYSZtLeCA8X1SI0u+cVDP4EZKgKnJ6K2yF/aTa0edug==";
+        };
     in {
         "gNy7z8SV" = _gNy7z8SV;
         "A2YHfaBH" = _A2YHfaBH;
@@ -146,10 +151,11 @@ let
         "scm5Ahit" = _scm5Ahit;
         "NmOvVZga" = _NmOvVZga;
         "tOovBi0h" = _tOovBi0h;
+        "sEArpJ2y" = _sEArpJ2y;
         "forge-1.20.1" = _scm5Ahit;
         "neoforge-1.21.8" = _pwODaSm3;
         "neoforge-1.21.1" = _tOovBi0h;
-        "fabric-1.20.1" = _NmOvVZga;
+        "fabric-1.20.1" = _sEArpJ2y;
         "pkg-1.0.0" = _gNy7z8SV;
         "pkg-2.0.0" = _A2YHfaBH;
         "pkg-2.0" = _fF998vlr;
@@ -169,8 +175,8 @@ let
         "pkg-3.0.1" = _DN0baot2;
         "pkg-3.0.1-Port" = _JWsbP7LC;
         "pkg-4" = _scm5Ahit;
-        "pkg-4.0" = _tOovBi0h;
-        "default" = _tOovBi0h;
+        "pkg-4.0" = _sEArpJ2y;
+        "default" = _sEArpJ2y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-error-(horror)";

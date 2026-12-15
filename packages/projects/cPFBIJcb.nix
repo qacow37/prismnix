@@ -261,6 +261,11 @@ let
             "file" = "Faithful 32x AppleSkin - 26.3.zip";
             "hash" = "sha512-dvOF0lzFBxwvSNg0QZ9CVjZDtOzlgWDTL7IOtCnBfd9JdJ7HgQYjLx/UnLx6IryhsgYzaB9MxKLkD3q1/6dsqg==";
         };
+        _AOJ6SUUC = {
+            "id" = "AOJ6SUUC";
+            "file" = "Faithful 32x AppleSkin - 26.4.zip";
+            "hash" = "sha512-PYB56mymo+9gAweqroszqlsNrCYxLOAAULMcI8oG2BaQ890rPAbky0ixkEgbv8jCHUXRiw9qsRR/4n8Q3zgI5Q==";
+        };
     in {
         "bMwEPML1" = _bMwEPML1;
         "kAMPjPIr" = _kAMPjPIr;
@@ -314,6 +319,7 @@ let
         "wM75xBPg" = _wM75xBPg;
         "fbg1aamG" = _fbg1aamG;
         "CxnmKCkJ" = _CxnmKCkJ;
+        "AOJ6SUUC" = _AOJ6SUUC;
         "minecraft-1.20.3" = _65v7Z2jy;
         "minecraft-1.20.4" = _BXk5JiPf;
         "minecraft-1.21" = _WOF9pk76;
@@ -372,6 +378,7 @@ let
         "minecraft-26.1.2" = _g01YE4Dw;
         "minecraft-26.2" = _fbg1aamG;
         "minecraft-26.3" = _CxnmKCkJ;
+        "minecraft-26.4" = _AOJ6SUUC;
         "pkg-1.20.4-may-2024" = _bMwEPML1;
         "pkg-1.21-june-2024" = _kAMPjPIr;
         "pkg-1.21-August-2024" = _Oe3UXRPN;
@@ -424,7 +431,8 @@ let
         "pkg-26.1-november-2026" = _wM75xBPg;
         "pkg-26.2-november-2026" = _fbg1aamG;
         "pkg-26.3-november-2026" = _CxnmKCkJ;
-        "default" = _CxnmKCkJ;
+        "pkg-26.4-december-2026" = _AOJ6SUUC;
+        "default" = _AOJ6SUUC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "faithful-32x-appleskin-addon";

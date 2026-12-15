@@ -851,6 +851,16 @@ let
             "file" = "OldMusic-1.21.3.zip";
             "hash" = "sha512-dQAJGm51xkxCsQlA7mjs01IfSASxV221hb6Bonkne2CyMOp1LeIXWekm2qQ3qULOXG7hObm8fD04YJjUfhbJVg==";
         };
+        _Zhx58QGv = {
+            "id" = "Zhx58QGv";
+            "file" = "OldMusic-26.4-Everywhere.zip";
+            "hash" = "sha512-sojQRB1kTnad0+z/nj1eGRdrfXDFnUyvPTk5FK1LJteJVahNKyD7+GwLqe1klSdnioA7n3idp3dvxx8u5zAM7A==";
+        };
+        _mathFud4 = {
+            "id" = "mathFud4";
+            "file" = "OldMusic-26.4.zip";
+            "hash" = "sha512-WhxgfuDkq43/yXfYrgrFf6epzRmQ1ztAUEdadMya9AuCLH5u7qPJnQcZ0uTVyvelmTdOzDSY7rL9G+CtBESGng==";
+        };
     in {
         "G5vA3LhW" = _G5vA3LhW;
         "POHUHS7m" = _POHUHS7m;
@@ -1022,6 +1032,8 @@ let
         "gTOMIt5M" = _gTOMIt5M;
         "ngeTZHMx" = _ngeTZHMx;
         "2g3uUQSF" = _2g3uUQSF;
+        "Zhx58QGv" = _Zhx58QGv;
+        "mathFud4" = _mathFud4;
         "minecraft-1.21.5" = _6wR6fBSr;
         "minecraft-1.20.5-pre1" = _WeWy8fTw;
         "minecraft-1.20.5-pre2" = _WeWy8fTw;
@@ -1277,6 +1289,7 @@ let
         "minecraft-26.2-rc-1" = _WeWy8fTw;
         "minecraft-26.2-rc-2" = _WeWy8fTw;
         "minecraft-26.3" = _ngeTZHMx;
+        "minecraft-26.4" = _mathFud4;
         "pkg-1.21.5" = _6wR6fBSr;
         "pkg-1.20.5-1.21.5" = _POHUHS7m;
         "pkg-1.21.5-1.21.9" = _Bc8Miwp7;
@@ -1329,7 +1342,9 @@ let
         "pkg-26.2-Everywhere" = _au8VIfzX;
         "pkg-26.3-Everywhere" = _wI8Yvekw;
         "pkg-26.3" = _ngeTZHMx;
-        "default" = _2g3uUQSF;
+        "pkg-26.4-Everywhere" = _Zhx58QGv;
+        "pkg-26.4" = _mathFud4;
+        "default" = _mathFud4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "old-minecraft-musics";

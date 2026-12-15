@@ -46,6 +46,11 @@ let
             "file" = "Rising Storm 1.5.1.jar";
             "hash" = "sha512-IZOrrDyDlL/SkevhKMXO325kgD9qjjccZ8L0j38C9PkZIFn/7394rC8s9T5ctbn8J8rJDLqbSK17qiK4DaVZ3A==";
         };
+        _BFpERcK9 = {
+            "id" = "BFpERcK9";
+            "file" = "Rising Storm 1.5.2.jar";
+            "hash" = "sha512-LRY48LT2LqncDGZgDtM/+DfoF56gjhjPQ17UtflGJt62QiR0UkWvXqdUvsv9PwG5Bei3FLbMKVEyvKuDovslzQ==";
+        };
     in {
         "PProaAAT" = _PProaAAT;
         "9QuTjLWD" = _9QuTjLWD;
@@ -56,8 +61,9 @@ let
         "hI1HieYM" = _hI1HieYM;
         "ey1tKops" = _ey1tKops;
         "xhJnjLCL" = _xhJnjLCL;
+        "BFpERcK9" = _BFpERcK9;
         "fabric-1.20.1" = _EfXAfZND;
-        "forge-1.20.1" = _xhJnjLCL;
+        "forge-1.20.1" = _BFpERcK9;
         "pkg-1.0" = _PProaAAT;
         "pkg-1.1" = _9QuTjLWD;
         "pkg-1.2" = _PlEUQHXP;
@@ -67,7 +73,8 @@ let
         "pkg-1.4.2" = _hI1HieYM;
         "pkg-1.5" = _ey1tKops;
         "pkg-1.5.1" = _xhJnjLCL;
-        "default" = _xhJnjLCL;
+        "pkg-1.5.2" = _BFpERcK9;
+        "default" = _BFpERcK9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rising-storm";

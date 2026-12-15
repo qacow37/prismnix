@@ -51,6 +51,11 @@ let
             "file" = "Realistic mace 3D 1.21.X-26.X.zip";
             "hash" = "sha512-2ohY8O8zyubBh9d4RgGMh+QgEV6gr5IEZTeMcldkf+SM7L+F5wB4mkogMLU3ehX0mK3//+zIRSVn0AnIR9ErLg==";
         };
+        _xQB5hH7E = {
+            "id" = "xQB5hH7E";
+            "file" = "Realistic mace 3D 1.21.X-26.X.zip";
+            "hash" = "sha512-2ohY8O8zyubBh9d4RgGMh+QgEV6gr5IEZTeMcldkf+SM7L+F5wB4mkogMLU3ehX0mK3//+zIRSVn0AnIR9ErLg==";
+        };
     in {
         "C8bV1Mnk" = _C8bV1Mnk;
         "bGIMkVUr" = _bGIMkVUr;
@@ -62,23 +67,25 @@ let
         "O2sepAXM" = _O2sepAXM;
         "eXlaDI5u" = _eXlaDI5u;
         "o4pXvJnS" = _o4pXvJnS;
-        "minecraft-1.21" = _o4pXvJnS;
-        "minecraft-1.21.4" = _o4pXvJnS;
-        "minecraft-1.21.1" = _o4pXvJnS;
-        "minecraft-1.21.2" = _o4pXvJnS;
-        "minecraft-1.21.3" = _o4pXvJnS;
-        "minecraft-1.21.5" = _o4pXvJnS;
-        "minecraft-1.21.6" = _o4pXvJnS;
-        "minecraft-1.21.7" = _o4pXvJnS;
-        "minecraft-1.21.8" = _o4pXvJnS;
-        "minecraft-1.21.9" = _o4pXvJnS;
-        "minecraft-1.21.10" = _o4pXvJnS;
-        "minecraft-1.21.11" = _o4pXvJnS;
-        "minecraft-26.1" = _o4pXvJnS;
-        "minecraft-26.1.1" = _o4pXvJnS;
-        "minecraft-26.1.2" = _o4pXvJnS;
-        "minecraft-26.2" = _o4pXvJnS;
-        "minecraft-26.3" = _o4pXvJnS;
+        "xQB5hH7E" = _xQB5hH7E;
+        "minecraft-1.21" = _xQB5hH7E;
+        "minecraft-1.21.4" = _xQB5hH7E;
+        "minecraft-1.21.1" = _xQB5hH7E;
+        "minecraft-1.21.2" = _xQB5hH7E;
+        "minecraft-1.21.3" = _xQB5hH7E;
+        "minecraft-1.21.5" = _xQB5hH7E;
+        "minecraft-1.21.6" = _xQB5hH7E;
+        "minecraft-1.21.7" = _xQB5hH7E;
+        "minecraft-1.21.8" = _xQB5hH7E;
+        "minecraft-1.21.9" = _xQB5hH7E;
+        "minecraft-1.21.10" = _xQB5hH7E;
+        "minecraft-1.21.11" = _xQB5hH7E;
+        "minecraft-26.1" = _xQB5hH7E;
+        "minecraft-26.1.1" = _xQB5hH7E;
+        "minecraft-26.1.2" = _xQB5hH7E;
+        "minecraft-26.2" = _xQB5hH7E;
+        "minecraft-26.3" = _xQB5hH7E;
+        "minecraft-26.4" = _xQB5hH7E;
         "pkg-1.0_1.21" = _C8bV1Mnk;
         "pkg-1.0_1.21.4" = _bGIMkVUr;
         "pkg-2.0_1.21.X" = _CdGYO2KX;
@@ -89,7 +96,8 @@ let
         "pkg-2.5_1.21.X-26.1" = _O2sepAXM;
         "pkg-2.6_1.21.X-26.X" = _eXlaDI5u;
         "pkg-2.7_1.21.X-26.X" = _o4pXvJnS;
-        "default" = _o4pXvJnS;
+        "pkg-2.8_1.21.X-26.X" = _xQB5hH7E;
+        "default" = _xQB5hH7E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "real-mace";

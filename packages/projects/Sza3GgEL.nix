@@ -356,6 +356,26 @@ let
             "file" = "gadgets-and-gizmos-bundled-2.2.2.jar";
             "hash" = "sha512-gi1E97Ki2UdCREghr6zRSAcCBM4iAuSCgCjoVcHbMEioR1gep66mZcgSA69GjDAL7eI23A1RLyH5A8sVr0DnLQ==";
         };
+        _TPH9KyV4 = {
+            "id" = "TPH9KyV4";
+            "file" = "gadgets-and-gizmos-bundled-2.2.3.jar";
+            "hash" = "sha512-j+Xb/0eo75v3pfxCuCA136AjL1HD8r4vL0bHuzRRFpwenyuYsVJwir3g9sZvq4n+TrN7ofdTA2aN/eOElQVoRg==";
+        };
+        _Bnneh4R7 = {
+            "id" = "Bnneh4R7";
+            "file" = "gadgets-and-gizmos-bundled-2.2.3.jar";
+            "hash" = "sha512-lQtupsXaFCkZiL3h4kiNcxleaopzhkRzhyLuTxdeu6jIJk8bxLwfuYxG/FvZPrpeL55M3fHOJF29WPpTupXhiw==";
+        };
+        _qNH0nKdx = {
+            "id" = "qNH0nKdx";
+            "file" = "gadgets-and-gizmos-bundled-2.2.3.jar";
+            "hash" = "sha512-5xFCZ34pSI73rnZAoFTLclmHsXoK7vJB0SuZrLFNw1WTD8jQdNDC2LeGPVLdPOTpw26TAihNwgwJsXixnTlLkg==";
+        };
+        _5qRPqMbp = {
+            "id" = "5qRPqMbp";
+            "file" = "gadgets-and-gizmos-bundled-2.2.3.jar";
+            "hash" = "sha512-rT990apDDwHQo11NCv0CQd61PmYUC1gqkvMHUOOQupe9Nzwq+Mn+5myCGSjYbaoNL7V34vYLlWqrF/jHYeLkEg==";
+        };
     in {
         "4rUiOPkB" = _4rUiOPkB;
         "aTzV5rfX" = _aTzV5rfX;
@@ -428,7 +448,11 @@ let
         "GOJcxFxf" = _GOJcxFxf;
         "Wd7ubGJs" = _Wd7ubGJs;
         "bh60xSXK" = _bh60xSXK;
-        "neoforge-1.21.1" = _bh60xSXK;
+        "TPH9KyV4" = _TPH9KyV4;
+        "Bnneh4R7" = _Bnneh4R7;
+        "qNH0nKdx" = _qNH0nKdx;
+        "5qRPqMbp" = _5qRPqMbp;
+        "neoforge-1.21.1" = _5qRPqMbp;
         "pkg-0.1.0" = _4rUiOPkB;
         "pkg-0.1.1" = _aTzV5rfX;
         "pkg-0.1.2" = _XVWHgyW4;
@@ -491,7 +515,10 @@ let
         "pkg-2.2.0" = _GOJcxFxf;
         "pkg-2.2.1" = _Wd7ubGJs;
         "pkg-2.2.2" = _bh60xSXK;
-        "default" = _bh60xSXK;
+        "pkg-2.2.3" = _Bnneh4R7;
+        "pkg-2.2.3b" = _qNH0nKdx;
+        "pkg-2.2.3c" = _5qRPqMbp;
+        "default" = _5qRPqMbp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-aeronautics-gadgets-and-gizmos";

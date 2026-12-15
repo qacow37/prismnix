@@ -101,6 +101,11 @@ let
             "file" = "chatglot-fabric-2.2.0.jar";
             "hash" = "sha512-WiPmFbA1ane4/Bn1h5bsRKKCQ1NEp9LhcJBokeijIoMNKFIc82rT5LN6i/K9R8ksrJz9Z/uFFVC/X9IoDhO9jQ==";
         };
+        _w5kf7mIf = {
+            "id" = "w5kf7mIf";
+            "file" = "chatglot-fabric-2.2.1.jar";
+            "hash" = "sha512-BfRDA7PS9npa2VvIRZ3T56FKT54pJaw1c7dFDL98+AYHbtq5JwxGI5v/ujf81xI9jjPPydl0LI/exsDjgnok9g==";
+        };
     in {
         "YS1AArYp" = _YS1AArYp;
         "KcXE3PTI" = _KcXE3PTI;
@@ -122,6 +127,7 @@ let
         "1mPPCIh9" = _1mPPCIh9;
         "YE2zRhSv" = _YE2zRhSv;
         "adjV6qFo" = _adjV6qFo;
+        "w5kf7mIf" = _w5kf7mIf;
         "fabric-1.21.11" = _1ZKt8909;
         "fabric-1.21.4" = _H0fnF6tQ;
         "fabric-26.1" = _JGYvmioq;
@@ -129,7 +135,7 @@ let
         "fabric-26.1.2" = _JGYvmioq;
         "fabric-26.2" = _XcUszQqA;
         "fabric-26.3" = _YE2zRhSv;
-        "fabric-26.4" = _adjV6qFo;
+        "fabric-26.4" = _w5kf7mIf;
         "pkg-26.03.10-mc1.21.11" = _YS1AArYp;
         "pkg-26.03.22-mc1.21.11" = _KcXE3PTI;
         "pkg-26.03.26-mc1.21.4" = _H0fnF6tQ;
@@ -150,7 +156,8 @@ let
         "pkg-2.0.0" = _1mPPCIh9;
         "pkg-2.1.0" = _YE2zRhSv;
         "pkg-2.2.0" = _adjV6qFo;
-        "default" = _adjV6qFo;
+        "pkg-2.2.1" = _w5kf7mIf;
+        "default" = _w5kf7mIf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chatglot";

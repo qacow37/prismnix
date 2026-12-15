@@ -576,6 +576,16 @@ let
             "file" = "antos-fabric-26.3-1.7.1.jar";
             "hash" = "sha512-BDHV6bSC7GkTBpsePmIu5CmRQ4Ema03AmuWRc9jtwpOdoHm1pw+FBM2sqakWPP8dopc1rHG5aYcKw4N7wTe7lw==";
         };
+        _f5hy9NV6 = {
+            "id" = "f5hy9NV6";
+            "file" = "antos-fabric-26.4-1.7.1.jar";
+            "hash" = "sha512-TiBtyyjPMMt24t1QGgyCGYWrXKpoY9eSEHUSlX6qJz3QryKN9NRng2pNd66MvqvOJ76INQXXC9CXZWT3lYtETQ==";
+        };
+        _EFpBGT7W = {
+            "id" = "EFpBGT7W";
+            "file" = "antos-neoforge-26.4-1.7.1.jar";
+            "hash" = "sha512-rsOpE8+xyWjUOaiUL9yQ+4qk1t/Xau5g67LCxxCOFamunkQNh0nqbPxMTb1Mt+t2VPiDYh2/vU3NfCcIaLkunA==";
+        };
     in {
         "wXA8Z4N3" = _wXA8Z4N3;
         "wh77H1tX" = _wh77H1tX;
@@ -692,16 +702,20 @@ let
         "RJOT3XLV" = _RJOT3XLV;
         "mVXOJ4nf" = _mVXOJ4nf;
         "b0dJIWiJ" = _b0dJIWiJ;
+        "f5hy9NV6" = _f5hy9NV6;
+        "EFpBGT7W" = _EFpBGT7W;
         "neoforge-1.21.1" = _knx8VGkt;
         "neoforge-26.1" = _cwSVNKFU;
         "neoforge-26.1.1" = _cwSVNKFU;
         "neoforge-26.1.2" = _cwSVNKFU;
         "neoforge-26.2" = _9vrC5Ww4;
         "neoforge-26.3" = _OPvbchdN;
+        "neoforge-26.4" = _EFpBGT7W;
         "fabric-1.21.1" = _odjzTOU1;
         "fabric-26.2" = _mVXOJ4nf;
         "fabric-26.1.2" = _RJOT3XLV;
         "fabric-26.3" = _b0dJIWiJ;
+        "fabric-26.4" = _f5hy9NV6;
         "forge-1.20.1" = _odtvV6z7;
         "pkg-1.1.0" = _wh77H1tX;
         "pkg-1.1.1" = _aOZ2En8v;
@@ -727,8 +741,8 @@ let
         "pkg-1.6.7" = _3ZhXItS4;
         "pkg-1.6.8" = _2OBlSgWI;
         "pkg-1.7.0" = _QLthNet7;
-        "pkg-1.7.1" = _b0dJIWiJ;
-        "default" = _b0dJIWiJ;
+        "pkg-1.7.1" = _EFpBGT7W;
+        "default" = _EFpBGT7W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "antos";

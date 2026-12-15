@@ -51,6 +51,11 @@ let
             "file" = "§d§l[HMI] §f§lBow's animation 26.4.zip";
             "hash" = "sha512-3uD3dcw6aDdoHxTaSOfHebS6uEDBU58Iz2EeEnGSH818KUeFWtEHGnjOUvdNLivkkUaEngMryhxLeT+fLeFxEA==";
         };
+        _TsgWO3II = {
+            "id" = "TsgWO3II";
+            "file" = "§d§l[HMI] §f§lBow's animation 26.1.x.zip";
+            "hash" = "sha512-eAu4dqDQH0/x/4rHp7sdwpFk5fL/eyLPwh+1GqRxbXnPJmk0H6wnR8TFXcOL7/o7jfC0b1Agk4a/K08pdnZYSw==";
+        };
     in {
         "MZKyhh9H" = _MZKyhh9H;
         "YuaCJ2L4" = _YuaCJ2L4;
@@ -62,6 +67,7 @@ let
         "pqn7Vi6S" = _pqn7Vi6S;
         "sGwDTjHr" = _sGwDTjHr;
         "we8YjDq1" = _we8YjDq1;
+        "TsgWO3II" = _TsgWO3II;
         "minecraft-1.21.5" = _YuaCJ2L4;
         "minecraft-1.21.6" = _LCVyvZjI;
         "minecraft-1.21.7" = _LCVyvZjI;
@@ -73,11 +79,14 @@ let
         "minecraft-26.2" = _pqn7Vi6S;
         "minecraft-26.3" = _sGwDTjHr;
         "minecraft-26.4" = _we8YjDq1;
+        "minecraft-26.1" = _TsgWO3II;
+        "minecraft-26.1.1" = _TsgWO3II;
+        "minecraft-26.1.2" = _TsgWO3II;
         "pkg-1.0" = _MZKyhh9H;
         "pkg-2.0" = _lrA9ylwF;
         "pkg-2.1" = _vDMS9acF;
-        "pkg-3.0" = _we8YjDq1;
-        "default" = _we8YjDq1;
+        "pkg-3.0" = _TsgWO3II;
+        "default" = _TsgWO3II;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bowsaninations";

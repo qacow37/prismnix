@@ -356,6 +356,26 @@ let
             "file" = "MutantsZombies-2.1.0-Forge-mc1.20.1.jar";
             "hash" = "sha512-/k8ZxaCMh4ZFOm6ES7W+eWKZybvFxWFWntzTtEASBTh3srjR28+pk+yBGnP4YuCf3MkjYzwDHc1d2J2Ja+tRgQ==";
         };
+        _gcVpNIZ0 = {
+            "id" = "gcVpNIZ0";
+            "file" = "MutantsZombies-2.1.0-Fabric-mc26.1.jar";
+            "hash" = "sha512-LG3Dfef5DjNXyl6p8+5o2xSrDNKYzM/XaTsLko9BfW0QLtPBYqYl2wb4HLNaqiSmi2bgs0Vz2WV/DEvahi12uw==";
+        };
+        _BN5Kkir9 = {
+            "id" = "BN5Kkir9";
+            "file" = "MutantsZombies-2.1.0-Fabric-mc26.3.jar";
+            "hash" = "sha512-m1jssUz1zUxDcUHbqpo+3TBKahkmD7fZkj8ZoK0Pu8qKel/3rC/zJ28PCLBU29OTXhj/AhfqjDBuPqm5c121Bw==";
+        };
+        _nwIfXoLQ = {
+            "id" = "nwIfXoLQ";
+            "file" = "MutantsZombies-2.1.0-NeoForge-mc26.1.jar";
+            "hash" = "sha512-7u2EoST7etEVSpV5auqYPsYJtw81hSFY6J+tmsU5bEcSdA6gmVS4zjws7/3+ajV+JNv23lD8sq/Fhuo52W3l1g==";
+        };
+        _1EIHu8ht = {
+            "id" = "1EIHu8ht";
+            "file" = "MutantsZombies-2.1.0-NeoForge-mc26.3.jar";
+            "hash" = "sha512-/sDEVuRCgJeWBxoTJxgxa8YzqXt7bGbPKGa87fwWyrCzRjEReWHA+vk45CvpcWzJyZaC6nNxzLVA3vR558AxHw==";
+        };
     in {
         "4b2dtCAO" = _4b2dtCAO;
         "11tNy3x7" = _11tNy3x7;
@@ -428,6 +448,10 @@ let
         "5xcKE61f" = _5xcKE61f;
         "8NwR3yM1" = _8NwR3yM1;
         "Y3otGccP" = _Y3otGccP;
+        "gcVpNIZ0" = _gcVpNIZ0;
+        "BN5Kkir9" = _BN5Kkir9;
+        "nwIfXoLQ" = _nwIfXoLQ;
+        "1EIHu8ht" = _1EIHu8ht;
         "forge-1.19.2" = _LSLW2eUV;
         "forge-1.20.1" = _Y3otGccP;
         "forge-1.12.2" = _tyb4sG0T;
@@ -441,10 +465,11 @@ let
         "fabric-1.21.9" = _YkDfBapP;
         "fabric-1.21.10" = _YkDfBapP;
         "fabric-1.21.11" = _pryc8hr7;
-        "fabric-26.1" = _cwMAbHd8;
-        "fabric-26.1.1" = _cwMAbHd8;
-        "fabric-26.1.2" = _cwMAbHd8;
-        "fabric-26.2" = _cwMAbHd8;
+        "fabric-26.1" = _gcVpNIZ0;
+        "fabric-26.1.1" = _gcVpNIZ0;
+        "fabric-26.1.2" = _gcVpNIZ0;
+        "fabric-26.2" = _gcVpNIZ0;
+        "fabric-26.3" = _BN5Kkir9;
         "neoforge-1.21" = _h1OOHldk;
         "neoforge-1.21.1" = _5xcKE61f;
         "neoforge-1.21.6" = _Hob4lRVc;
@@ -454,11 +479,11 @@ let
         "neoforge-1.21.10" = _zl8zJf2W;
         "neoforge-1.21.4" = _hJcQnc8R;
         "neoforge-1.21.11" = _3vuNyxDZ;
-        "neoforge-26.1" = _gJQFZRsr;
-        "neoforge-26.1.1" = _gJQFZRsr;
-        "neoforge-26.1.2" = _gJQFZRsr;
-        "neoforge-26.2" = _gJQFZRsr;
-        "neoforge-26.3" = _4d5L3gqf;
+        "neoforge-26.1" = _nwIfXoLQ;
+        "neoforge-26.1.1" = _nwIfXoLQ;
+        "neoforge-26.1.2" = _nwIfXoLQ;
+        "neoforge-26.2" = _nwIfXoLQ;
+        "neoforge-26.3" = _1EIHu8ht;
         "pkg-0.9.0-Forge-mc1.19.2" = _4b2dtCAO;
         "pkg-0.9.1-Forge-mc1.20.1" = _11tNy3x7;
         "pkg-0.9.2-Fabric-mc1.20.1" = _pevm2R3S;
@@ -530,7 +555,11 @@ let
         "pkg-2.1.0-NeoForge-mc1.21.1" = _5xcKE61f;
         "pkg-2.1.0-Fabric-mc1.21.1" = _8NwR3yM1;
         "pkg-2.1.0-Forge-mc1.20.1" = _Y3otGccP;
-        "default" = _Y3otGccP;
+        "pkg-2.1.0-Fabric-mc26.1" = _gcVpNIZ0;
+        "pkg-2.1.0-Fabric-mc26.3" = _BN5Kkir9;
+        "pkg-2.1.0-NeoForge-mc26.1" = _nwIfXoLQ;
+        "pkg-2.1.0-NeoForge-mc26.3" = _1EIHu8ht;
+        "default" = _1EIHu8ht;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mutants-and-zombies";

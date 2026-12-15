@@ -56,6 +56,21 @@ let
             "file" = "bbs-aaaddon-2.0-26.1.2.jar";
             "hash" = "sha512-wO44JjykX0FJ3pys0Lh6+pfd29XhFd35Vj9G3IAbiJjxHvlUhlLVrIqewAuvp19zESUT1HTCk6fv0O6B4vXErw==";
         };
+        _xM2GjWnL = {
+            "id" = "xM2GjWnL";
+            "file" = "bbs-aaaddon-2.1-1.20.1.jar";
+            "hash" = "sha512-faE1hTJMZpB6v7IOmLOaT3U2PQO98TmflwJPGlO6D+BK2dZoJQ1feqUjauCuwIaCSNUgKrz/oEHNymyGPS5kuA==";
+        };
+        _qUtJz1BW = {
+            "id" = "qUtJz1BW";
+            "file" = "bbs-aaaddon-2.1-1.21.1.jar";
+            "hash" = "sha512-mIfX3sMrgP+nD5v3ATPcb6clox9FLoVIobIk+vjdB+Ix5nFtvKKumQ2ODpRl1knpCznspLWMc7tMF0f7Gb+BSA==";
+        };
+        _6dNxbOY0 = {
+            "id" = "6dNxbOY0";
+            "file" = "bbs-aaaddon-2.1-26.1.2.jar";
+            "hash" = "sha512-DNQXY/RYIIpWe7BJhrL4TjU7bCfr94O+o0INlKyQJvHfzGs10hnKjOPFKGeovmHetbXt0kfsf8vqPJTDECxtAA==";
+        };
     in {
         "wfGBRstG" = _wfGBRstG;
         "pnx9Fk7U" = _pnx9Fk7U;
@@ -68,12 +83,15 @@ let
         "VAllFRh1" = _VAllFRh1;
         "nKmRGIZ3" = _nKmRGIZ3;
         "NNUdjo7E" = _NNUdjo7E;
-        "fabric-1.20.1" = _VAllFRh1;
-        "fabric-1.21.1" = _nKmRGIZ3;
-        "fabric-26.1.2" = _NNUdjo7E;
-        "neoforge-1.21.1" = _nKmRGIZ3;
-        "neoforge-26.1.2" = _NNUdjo7E;
-        "forge-1.20.1" = _VAllFRh1;
+        "xM2GjWnL" = _xM2GjWnL;
+        "qUtJz1BW" = _qUtJz1BW;
+        "6dNxbOY0" = _6dNxbOY0;
+        "fabric-1.20.1" = _xM2GjWnL;
+        "fabric-1.21.1" = _qUtJz1BW;
+        "fabric-26.1.2" = _6dNxbOY0;
+        "neoforge-1.21.1" = _qUtJz1BW;
+        "neoforge-26.1.2" = _6dNxbOY0;
+        "forge-1.20.1" = _xM2GjWnL;
         "pkg-1.0.0-1.20.1" = _wfGBRstG;
         "pkg-1.0.0-1.21.1" = _pnx9Fk7U;
         "pkg-1.0.1-1.20.1" = _dOlEVvyc;
@@ -85,7 +103,10 @@ let
         "pkg-2.0-1.20.1" = _VAllFRh1;
         "pkg-2.0-1.21.1" = _nKmRGIZ3;
         "pkg-2.0-26.1.2" = _NNUdjo7E;
-        "default" = _NNUdjo7E;
+        "pkg-2.1-1.20.1" = _xM2GjWnL;
+        "pkg-2.1-1.21.1" = _qUtJz1BW;
+        "pkg-2.1-26.1.2" = _6dNxbOY0;
+        "default" = _6dNxbOY0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bbs-aaaddon";

@@ -66,6 +66,11 @@ let
             "file" = "shields-1.0.5-26.3.jar";
             "hash" = "sha512-xMa1W6Dvv8UKtgASXXb6pctjGrIXVhG69oiWQ4n0ozWDvbipjG1ogRxTOabtwW9sWaI5vL1aD2FJwZh4orLmpg==";
         };
+        _WWH7KDgc = {
+            "id" = "WWH7KDgc";
+            "file" = "shields-1.0.1-26.4.jar";
+            "hash" = "sha512-oqifkG95SoplAFBNov3Ifwhra+SSiVMWx30RVsZrfVzS1oJ2iyn32BQvyE8hc6riJf977ivInAWjU9hOvdmu7w==";
+        };
     in {
         "DfVzGGod" = _DfVzGGod;
         "pp1n9euh" = _pp1n9euh;
@@ -80,6 +85,7 @@ let
         "rtEZ3k0v" = _rtEZ3k0v;
         "4bLhUx6e" = _4bLhUx6e;
         "xeCR3IQy" = _xeCR3IQy;
+        "WWH7KDgc" = _WWH7KDgc;
         "fabric-1.21.11" = _DfVzGGod;
         "fabric-26.1" = _pp1n9euh;
         "fabric-26.1.1" = _dfnmZUL3;
@@ -87,6 +93,7 @@ let
         "fabric-1.21.10" = _jcZeMZOq;
         "fabric-26.2" = _mpP7Bpeh;
         "fabric-26.3" = _rtEZ3k0v;
+        "fabric-26.4" = _WWH7KDgc;
         "neoforge-1.21.10" = _CDedqhO5;
         "neoforge-1.21.11" = _RFHKPePY;
         "neoforge-26.1" = _CBbn6BIB;
@@ -101,7 +108,8 @@ let
         "pkg-1.0.0-26.2" = _eWcS3oQd;
         "pkg-1.0.1-26.3" = _4bLhUx6e;
         "pkg-1.0.5-26.3" = _xeCR3IQy;
-        "default" = _xeCR3IQy;
+        "pkg-1.0.1-26.4" = _WWH7KDgc;
+        "default" = _WWH7KDgc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shields4betterplay";

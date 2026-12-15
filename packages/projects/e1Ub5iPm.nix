@@ -611,6 +611,41 @@ let
             "file" = "revive_me-26.1-7.3.2.jar";
             "hash" = "sha512-SwpKWgL7PlpORjxO1EWELVZNNLByFSYTWMJEgEyjQ96HpxlWmO4A6OJpqRHbLFzAfUiZVIag6uimMarwYzOqeA==";
         };
+        _jUpwUsLY = {
+            "id" = "jUpwUsLY";
+            "file" = "revive_me-1.21.1-5.10.3.jar";
+            "hash" = "sha512-TEOmMc7lEWQuzdqTo5oSRsr6rpbqjkq15HFwyiptlgErB1YgeKYUnuM36vokhFmP6lwFXHhXpG8EjAc5Z8OirQ==";
+        };
+        _FokAOYLs = {
+            "id" = "FokAOYLs";
+            "file" = "revive_me-1.21.11-6.3.3.jar";
+            "hash" = "sha512-Prqp4emJ/bdQTvTNHXIpB2kvzRfiVdDSGEnWtAMkMaT0nUqSgpMYy+HCl1BDOSOqKGK1ZzUZIjra6Sc/PHGWMg==";
+        };
+        _1F9J1wqI = {
+            "id" = "1F9J1wqI";
+            "file" = "revive_me-26.1-7.3.3.jar";
+            "hash" = "sha512-3nA2xFHa4vXNb73F5omI5bnWvINNH2/SunsTZ0OAtkBKc/rH/Wy0irUae/QCjXxRcZsTcMrWV3TNh8rFKbU5Tw==";
+        };
+        _XcZkszuK = {
+            "id" = "XcZkszuK";
+            "file" = "reviveme-1.16.5-1.18.4.jar";
+            "hash" = "sha512-CM6FEn9Psnjtz0aXGlN3T54/ff4fPO3EsWsrqVmGTMY+KT797a5VbcdA4P7D1j6JVrGWl01y7/CUi/wE3cOt+w==";
+        };
+        _gMNrBuaQ = {
+            "id" = "gMNrBuaQ";
+            "file" = "reviveme-1.18.2-2.15.4.jar";
+            "hash" = "sha512-WfPR8fz7y6+XNeOVf6GsNfHTB35+OlOPt5MXib3xyJXOJ42VbefXJHdg4AyvSXlNCSx6MCDRXlQGBl+hVQrkUA==";
+        };
+        _uAkenwhS = {
+            "id" = "uAkenwhS";
+            "file" = "reviveme-1.19.2-3.15.4.jar";
+            "hash" = "sha512-6dyxSnqzu9McuoeYj2Eat5zS0jEN9bOqutfiSAOAjNzXFXKtuIMagWzggkwqisND6U/s/pgv4h80bqvwSvcRnA==";
+        };
+        _nLrwcAia = {
+            "id" = "nLrwcAia";
+            "file" = "revive_me-1.20.1-4.9.3.jar";
+            "hash" = "sha512-j55pmxlntKlvvkfCYA3gRjyVLjKFI+3ThhIKXKi2HsQ3gBAmy/RayVmW+zDYIH+iXBYsIbVo/d60Mo2yn/TEMQ==";
+        };
     in {
         "bh9mJsed" = _bh9mJsed;
         "Q5rAeE0N" = _Q5rAeE0N;
@@ -734,15 +769,22 @@ let
         "74n5hZyb" = _74n5hZyb;
         "V24BkFCe" = _V24BkFCe;
         "efD5rzx8" = _efD5rzx8;
-        "forge-1.16.5" = _WHRkqolr;
-        "forge-1.18.2" = _YBEkR3Rr;
-        "forge-1.19.2" = _W8ch5wgm;
-        "forge-1.20.1" = _XcJ5j30v;
-        "neoforge-1.21.1" = _74n5hZyb;
-        "neoforge-1.21.11" = _V24BkFCe;
-        "neoforge-26.1" = _efD5rzx8;
-        "neoforge-26.1.1" = _efD5rzx8;
-        "neoforge-26.1.2" = _efD5rzx8;
+        "jUpwUsLY" = _jUpwUsLY;
+        "FokAOYLs" = _FokAOYLs;
+        "1F9J1wqI" = _1F9J1wqI;
+        "XcZkszuK" = _XcZkszuK;
+        "gMNrBuaQ" = _gMNrBuaQ;
+        "uAkenwhS" = _uAkenwhS;
+        "nLrwcAia" = _nLrwcAia;
+        "forge-1.16.5" = _XcZkszuK;
+        "forge-1.18.2" = _gMNrBuaQ;
+        "forge-1.19.2" = _uAkenwhS;
+        "forge-1.20.1" = _nLrwcAia;
+        "neoforge-1.21.1" = _jUpwUsLY;
+        "neoforge-1.21.11" = _FokAOYLs;
+        "neoforge-26.1" = _1F9J1wqI;
+        "neoforge-26.1.1" = _1F9J1wqI;
+        "neoforge-26.1.2" = _1F9J1wqI;
         "pkg-1.10.17" = _bh9mJsed;
         "pkg-2.7.4" = _Q5rAeE0N;
         "pkg-3.7.4" = _Jxw984qT;
@@ -865,7 +907,14 @@ let
         "pkg-5.10.2" = _74n5hZyb;
         "pkg-6.3.2" = _V24BkFCe;
         "pkg-7.3.2" = _efD5rzx8;
-        "default" = _efD5rzx8;
+        "pkg-5.10.3" = _jUpwUsLY;
+        "pkg-6.3.3" = _FokAOYLs;
+        "pkg-7.3.3" = _1F9J1wqI;
+        "pkg-1.18.4" = _XcZkszuK;
+        "pkg-2.15.4" = _gMNrBuaQ;
+        "pkg-3.15.4" = _uAkenwhS;
+        "pkg-4.9.3" = _nLrwcAia;
+        "default" = _nLrwcAia;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "revive-me";

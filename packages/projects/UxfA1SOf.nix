@@ -96,6 +96,16 @@ let
             "file" = "BetterVannilaFishes-1.21.1-1.1.3.jar";
             "hash" = "sha512-ejUlBrofpI2PempZbM+uWSXGrqPqlL/hOSKsR7xI5oslPTY6vKHBsppSy+0m5A0D6vJBcZAhzoWeC/RAlLQ70A==";
         };
+        _kPcXsYaH = {
+            "id" = "kPcXsYaH";
+            "file" = "BetterVannilaFishes-1.21.1-1.1.4.jar";
+            "hash" = "sha512-dFirCY9foRjGUl7nQlRGd1s/Y6fQhubcJQds07znG3j49z2vP6ls/BQO09hMu4J2HczEnbFPnUV5OekipQpUAA==";
+        };
+        _iCBu9xPP = {
+            "id" = "iCBu9xPP";
+            "file" = "BetterVannilaFishes-1.20.1-1.1.4.jar";
+            "hash" = "sha512-BOMH8kyIVhR/b+kzXKEHuOUlNerHBZU85G4gl4PrlbAOQ+yjn5QazSF+Nr9BA1zwM7wfwFik13gHqZ2fjg9fBw==";
+        };
     in {
         "msezmzhz" = _msezmzhz;
         "IQ17BIfX" = _IQ17BIfX;
@@ -116,8 +126,10 @@ let
         "jR9gBcj9" = _jR9gBcj9;
         "G9G05ZMP" = _G9G05ZMP;
         "L3GMDTSK" = _L3GMDTSK;
-        "neoforge-1.21.1" = _L3GMDTSK;
-        "forge-1.20.1" = _G9G05ZMP;
+        "kPcXsYaH" = _kPcXsYaH;
+        "iCBu9xPP" = _iCBu9xPP;
+        "neoforge-1.21.1" = _kPcXsYaH;
+        "forge-1.20.1" = _iCBu9xPP;
         "pkg-1.21.1-1.0.4" = _msezmzhz;
         "pkg-1.20.1-1.0.4" = _IQ17BIfX;
         "pkg-1.20.1-1.0.5" = _ARCe1sz7;
@@ -137,7 +149,9 @@ let
         "pkg-1.21.1-1.1.2" = _jR9gBcj9;
         "pkg-1.20.1-1.1.3" = _G9G05ZMP;
         "pkg-1.21.1-1.1.3" = _L3GMDTSK;
-        "default" = _L3GMDTSK;
+        "pkg-1.21.1-1.1.4" = _kPcXsYaH;
+        "pkg-1.20.1-1.1.4" = _iCBu9xPP;
+        "default" = _iCBu9xPP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bettervannilafishes";

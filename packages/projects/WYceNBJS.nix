@@ -26,23 +26,31 @@ let
             "file" = "treechopmod-1.2.1+mc26.3.x.jar";
             "hash" = "sha512-ssCStjumXyNzxS+dmil5x+DFSeFGwJG57SqSA2vzEOEeXZ3sy3cdfsSxMSXOZl4+hRXnoxathR+F92xoF7K6QA==";
         };
+        _PZmbiljX = {
+            "id" = "PZmbiljX";
+            "file" = "treechopmod-1.2.2+mc26.4.x.jar";
+            "hash" = "sha512-r65bHvUF4BTKG5dwtWjoZTLtIIANS3ntWPFEXhqF0Hxi1ewPMGDp10iQfv4wQ4Bm75gFCY0uXnsWBuiwhDG5Pg==";
+        };
     in {
         "Fw98mBi4" = _Fw98mBi4;
         "AC2lvEJJ" = _AC2lvEJJ;
         "lEuiny31" = _lEuiny31;
         "hrFlH2EU" = _hrFlH2EU;
         "8mjafP66" = _8mjafP66;
+        "PZmbiljX" = _PZmbiljX;
         "fabric-1.21.11" = _Fw98mBi4;
         "fabric-26.1.1" = _AC2lvEJJ;
         "fabric-26.1.2" = _AC2lvEJJ;
         "fabric-26.2" = _hrFlH2EU;
         "fabric-26.3" = _8mjafP66;
+        "fabric-26.4" = _PZmbiljX;
         "pkg-1.0.0+mc1.21.11" = _Fw98mBi4;
         "pkg-1.1.1+mc26.1.x" = _AC2lvEJJ;
         "pkg-1.2.0+mc26.2.x" = _lEuiny31;
         "pkg-1.2.1+mc26.2.x" = _hrFlH2EU;
         "pkg-1.2.1+mc26.3.x" = _8mjafP66;
-        "default" = _8mjafP66;
+        "pkg-1.2.2+mc26.4.x" = _PZmbiljX;
+        "default" = _PZmbiljX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "treechopmod";

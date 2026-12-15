@@ -141,6 +141,16 @@ let
             "file" = "AnimalHusbandry-fabric-0.7.0.jar";
             "hash" = "sha512-pAszVyMGlBA8I9MyI0Hv/hGBSAn4G7m0JuBaXvXh5rfmMDBylY/OV27mvy52WSyxuoxkqdSLFf3GeoC3LqSRXQ==";
         };
+        _cJdBHRWP = {
+            "id" = "cJdBHRWP";
+            "file" = "AnimalHusbandry-neoforge-0.8.0.jar";
+            "hash" = "sha512-T22DR0tGUMXWsoc2dsQRNPzTMoNlc0WV2aGO5SVtrVomp/00/7iOhIG4+dikEgqoH6/OoSBPAYzNdMyF5+CIZw==";
+        };
+        _JyyWeHJr = {
+            "id" = "JyyWeHJr";
+            "file" = "AnimalHusbandry-fabric-0.8.0.jar";
+            "hash" = "sha512-+Ue0gaIIpj61PX/dRzQvWM7G+W9TisE7XatDyuVJE7Clysj4uOTUNGoKbqBL04vvknNloG7SX1wwIXGsnYitQA==";
+        };
     in {
         "C1ufbYGW" = _C1ufbYGW;
         "3rTtGQyz" = _3rTtGQyz;
@@ -170,8 +180,10 @@ let
         "hHfXYn3c" = _hHfXYn3c;
         "M7LgsfRb" = _M7LgsfRb;
         "d4IefDWq" = _d4IefDWq;
-        "neoforge-1.21.1" = _M7LgsfRb;
-        "fabric-1.21.1" = _d4IefDWq;
+        "cJdBHRWP" = _cJdBHRWP;
+        "JyyWeHJr" = _JyyWeHJr;
+        "neoforge-1.21.1" = _cJdBHRWP;
+        "fabric-1.21.1" = _JyyWeHJr;
         "pkg-0.1" = _3rTtGQyz;
         "pkg-0.1.1" = _tXo2zXiz;
         "pkg-0.1.5" = _Y8jbn3dr;
@@ -186,7 +198,8 @@ let
         "pkg-0.5.0" = _ZXPRmEF6;
         "pkg-0.6.0" = _hHfXYn3c;
         "pkg-0.7.0" = _d4IefDWq;
-        "default" = _d4IefDWq;
+        "pkg-0.8.0" = _JyyWeHJr;
+        "default" = _JyyWeHJr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animalhusbandry";

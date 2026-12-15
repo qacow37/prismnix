@@ -551,6 +551,11 @@ let
             "file" = "RangeDestroy-mc26.3[fabric]-1.5.2.jar";
             "hash" = "sha512-g3dCtXN4EKdOqWURUFMSHQkjiH7UgsEEkx42PUhUe+oiVCywwGVfV/lQtlKvYjMAS8O4JFwFtyTNn4gkZhcuXw==";
         };
+        _hhvXHpDL = {
+            "id" = "hhvXHpDL";
+            "file" = "RangeDestroy-mc26.4[fabric]-1.5.2.jar";
+            "hash" = "sha512-TI3HtJ8qe9iu6kgBYt2pj52X3E3Bgu+JSVhO41il8sunzFCIO4zFrk6eDYqpTJFME9/3oVNV4fYAcX8wWPLvvA==";
+        };
     in {
         "xe2ItlvO" = _xe2ItlvO;
         "TIHc0tuJ" = _TIHc0tuJ;
@@ -662,6 +667,7 @@ let
         "FPSJlzoy" = _FPSJlzoy;
         "nU5cKg0v" = _nU5cKg0v;
         "PJZovbWP" = _PJZovbWP;
+        "hhvXHpDL" = _hhvXHpDL;
         "fabric-1.21" = _TIHc0tuJ;
         "fabric-1.21.1" = _TIHc0tuJ;
         "fabric-1.21.4" = _9EEo3dop;
@@ -679,6 +685,7 @@ let
         "fabric-1.20" = _eug90qk2;
         "fabric-26.2" = _nU5cKg0v;
         "fabric-26.3" = _PJZovbWP;
+        "fabric-26.4" = _hhvXHpDL;
         "pkg-0.9.6" = _xe2ItlvO;
         "pkg-0.9.7" = _TIHc0tuJ;
         "pkg-0.9.8" = _tpvvUI3q;
@@ -697,8 +704,8 @@ let
         "pkg-1.4.0" = _cxTylgRJ;
         "pkg-1.4.1" = _N9prjwXF;
         "pkg-1.5.0" = _w4uf7ZDr;
-        "pkg-1.5.2" = _PJZovbWP;
-        "default" = _PJZovbWP;
+        "pkg-1.5.2" = _hhvXHpDL;
+        "default" = _hhvXHpDL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "range_destroy";

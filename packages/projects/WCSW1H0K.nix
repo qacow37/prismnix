@@ -61,6 +61,11 @@ let
             "file" = "imageframe-fabric-2.1.4.jar";
             "hash" = "sha512-1DP/j/5gIGTInqDBct6elL456Gl1d2PDsWF7Y74PcrIfa7DQUjZSZEg61s7CJ5Oz5LQl8B7SqKRIUFJIsSXU4Q==";
         };
+        _5pzGCfsm = {
+            "id" = "5pzGCfsm";
+            "file" = "imageframe-fabric-2.1.5.jar";
+            "hash" = "sha512-Q8qwp0/GyMIpfvEgQYGt4OZ7QlI7jPw0JSelVeJx144N2cTd9/I0UMD8M6LVfnUVR3/4EH7p+TQ7sMJrbbH3FQ==";
+        };
     in {
         "hbyDNDJx" = _hbyDNDJx;
         "1U8PIjPa" = _1U8PIjPa;
@@ -74,9 +79,11 @@ let
         "5BwIPuah" = _5BwIPuah;
         "bdj9KDKK" = _bdj9KDKK;
         "wMCeopgz" = _wMCeopgz;
-        "fabric-26.1.2" = _wMCeopgz;
-        "fabric-26.2" = _wMCeopgz;
-        "fabric-26.3" = _wMCeopgz;
+        "5pzGCfsm" = _5pzGCfsm;
+        "fabric-26.1.2" = _5pzGCfsm;
+        "fabric-26.2" = _5pzGCfsm;
+        "fabric-26.3" = _5pzGCfsm;
+        "fabric-26.4" = _5pzGCfsm;
         "pkg-2026.1.2.1-fabric" = _hbyDNDJx;
         "pkg-2026.2.0-fabric" = _1U8PIjPa;
         "pkg-26.1.2-1.2" = _R2JuOMUo;
@@ -89,7 +96,8 @@ let
         "pkg-2.1.1" = _5BwIPuah;
         "pkg-2.1.3" = _bdj9KDKK;
         "pkg-2.1.4" = _wMCeopgz;
-        "default" = _wMCeopgz;
+        "pkg-2.1.5" = _5pzGCfsm;
+        "default" = _5pzGCfsm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "imageframe-fabric-port";

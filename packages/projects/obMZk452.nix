@@ -131,6 +131,16 @@ let
             "file" = "bclib-20.0.21.jar";
             "hash" = "sha512-aLsa0zukfyhOO9UkfOPTuHe7km0AUVeIG0dYeMdjitzVOsIDImPd9ZvH1HSz59+5nPVeYSKdwT55ARTZrwkFGw==";
         };
+        _rvjkZYZA = {
+            "id" = "rvjkZYZA";
+            "file" = "bclib-20.0.22.jar";
+            "hash" = "sha512-7DHpcTsc7t+5TzzdJiIQA4lXzDACLfPNF/0CSYdsbBvFTVV7Ts7Yn7RgvcDXeIibR48lp4gIpzi2hIsZ30e+0w==";
+        };
+        _Pd8zd5Az = {
+            "id" = "Pd8zd5Az";
+            "file" = "bclib-20.0.23.jar";
+            "hash" = "sha512-NgV50/GfUSyfc1uR/sNMwErpIFpKtiM+sMeZ0RQwQl9bvrthuBxeEoERjHJfgvxKEB8z06/hxeW8XvWb4q1gRA==";
+        };
     in {
         "BihAwamG" = _BihAwamG;
         "j1k5uYYe" = _j1k5uYYe;
@@ -158,7 +168,9 @@ let
         "FiXvRbFh" = _FiXvRbFh;
         "ohvU1LCz" = _ohvU1LCz;
         "A9zwXpvG" = _A9zwXpvG;
-        "forge-1.20.1" = _A9zwXpvG;
+        "rvjkZYZA" = _rvjkZYZA;
+        "Pd8zd5Az" = _Pd8zd5Az;
+        "forge-1.20.1" = _Pd8zd5Az;
         "forge-1.20" = _coQHaq3L;
         "fabric-1.20" = _CtuQJdGi;
         "fabric-1.20.1" = _FiXvRbFh;
@@ -190,7 +202,9 @@ let
         "pkg-20.0.19-fabric" = _FiXvRbFh;
         "pkg-20.0.20" = _ohvU1LCz;
         "pkg-20.0.21" = _A9zwXpvG;
-        "default" = _A9zwXpvG;
+        "pkg-20.0.22" = _rvjkZYZA;
+        "pkg-20.0.23" = _Pd8zd5Az;
+        "default" = _Pd8zd5Az;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bclib-forge";

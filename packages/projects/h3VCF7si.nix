@@ -61,6 +61,16 @@ let
             "file" = "apple_cows-neoforge-26.3-1.0.2.jar";
             "hash" = "sha512-A+24ceEDxIXi7t20mzoB7TPkB/00eKiUkqMa3xNbFIouWLCj325CVpcM+vQYn/A51aOSVLJyWK4ELke0J8RRyw==";
         };
+        _9WhOUjmE = {
+            "id" = "9WhOUjmE";
+            "file" = "apple_cows-neoforge-26.4-1.0.2.jar";
+            "hash" = "sha512-dty2Rqx9eM8yYjlJPT1p/Vi/JAYokpF5oV71ELiTFeGTiq+FIfyQ9PjqzEojXmvkLZhf0ZcjGCH9xfJHY440dA==";
+        };
+        _Y6WauIKq = {
+            "id" = "Y6WauIKq";
+            "file" = "apple_cows-fabric-26.4-1.0.2.jar";
+            "hash" = "sha512-qJWaXGZI994/pL3n1JEf5lwnovgUNVc/EUCLnjMYi1mtkYJeVaBlCdUUQj3Ymgs+voWFD52PkLyut7hHHHLr0Q==";
+        };
     in {
         "eUcGEEow" = _eUcGEEow;
         "NZVrJTEd" = _NZVrJTEd;
@@ -74,12 +84,15 @@ let
         "DvR8JuJ1" = _DvR8JuJ1;
         "39fAslSG" = _39fAslSG;
         "4mHyUEJz" = _4mHyUEJz;
+        "9WhOUjmE" = _9WhOUjmE;
+        "Y6WauIKq" = _Y6WauIKq;
         "neoforge-1.21.1" = _AkMWyskW;
         "neoforge-26.2" = _H6UdmsQZ;
         "neoforge-26.1" = _DvR8JuJ1;
         "neoforge-26.1.1" = _DvR8JuJ1;
         "neoforge-26.1.2" = _DvR8JuJ1;
         "neoforge-26.3" = _4mHyUEJz;
+        "neoforge-26.4" = _9WhOUjmE;
         "fabric-1.21.1" = _jjrGy7Tn;
         "fabric-26.2" = _vv4NiZq4;
         "fabric-26.1" = _gYgkn4LK;
@@ -87,13 +100,14 @@ let
         "fabric-26.1.2" = _gYgkn4LK;
         "fabric-1.20.1" = _KGh1kpoo;
         "fabric-26.3" = _39fAslSG;
+        "fabric-26.4" = _Y6WauIKq;
         "forge-1.20.1" = _ns9iwPWs;
         "pkg-1.0.0+1.21.1-neoforge" = _eUcGEEow;
         "pkg-1.0.0+1.21.1-fabric" = _NZVrJTEd;
         "pkg-1.0.1+1.21.1-neoforge" = _AkMWyskW;
         "pkg-1.0.1+1.21.1-fabric" = _jjrGy7Tn;
-        "pkg-1.0.2" = _4mHyUEJz;
-        "default" = _4mHyUEJz;
+        "pkg-1.0.2" = _Y6WauIKq;
+        "default" = _Y6WauIKq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modern-apple-cows";

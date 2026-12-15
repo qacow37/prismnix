@@ -46,6 +46,11 @@ let
             "file" = "not-enough-fps-26.3-1.1.2.jar";
             "hash" = "sha512-dyLeZYwdVM0D5pR1nA6ekdrPunqpiuIaxDfLIYNGetsUkuzXmM1k2jPYQxUQJnUt9RXZmgHSla/GoTDdOLL+YQ==";
         };
+        _C2nIeZnh = {
+            "id" = "C2nIeZnh";
+            "file" = "not-enough-fps-26.4-1.1.3.jar";
+            "hash" = "sha512-QdRzjzkjETfHUAJ5wSRkUTQV3gP32IMTgI0qokgfZ0QWnp0jT0mhJlp1Kibf9CIe/hWBwIdohqexXEbLuUmwYA==";
+        };
     in {
         "2uu4f6UY" = _2uu4f6UY;
         "SdnM4JMe" = _SdnM4JMe;
@@ -56,12 +61,14 @@ let
         "DBo6qqSK" = _DBo6qqSK;
         "4pis1noT" = _4pis1noT;
         "pPasRPJC" = _pPasRPJC;
+        "C2nIeZnh" = _C2nIeZnh;
         "fabric-1.21.11" = _wTsk4wN1;
         "fabric-26.1" = _DBo6qqSK;
         "fabric-26.1.1" = _DBo6qqSK;
         "fabric-26.1.2" = _DBo6qqSK;
         "fabric-26.2" = _DBo6qqSK;
         "fabric-26.3" = _pPasRPJC;
+        "fabric-26.4" = _C2nIeZnh;
         "pkg-1.21.11-1.0.0" = _2uu4f6UY;
         "pkg-1.21.11-1.0.1" = _SdnM4JMe;
         "pkg-1.21.11-1.0.2" = _wTsk4wN1;
@@ -71,7 +78,8 @@ let
         "pkg-26.2-1.1.0" = _DBo6qqSK;
         "pkg-26.3-1.1.1" = _4pis1noT;
         "pkg-26.3-1.1.2" = _pPasRPJC;
-        "default" = _pPasRPJC;
+        "pkg-26.4-1.1.3" = _C2nIeZnh;
+        "default" = _C2nIeZnh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "not-enough-framerate";

@@ -2141,6 +2141,31 @@ let
             "file" = "[AFTP] 25w14craftmine.zip";
             "hash" = "sha512-XoiWVv/Rxo/5lXIrNFXiX2hZ+Jz+FHhU+uHGC8YIStFVkEdigl6xb/6+zX+HTez6ATVbZjT2ozBynYC6Ney5wQ==";
         };
+        _Mxnr80DJ = {
+            "id" = "Mxnr80DJ";
+            "file" = "[AFTP] 15w14a.zip";
+            "hash" = "sha512-NJJSUkrTb1tyQ4uzuDMS53Lmzt2k/YH6Gn1d8+TswlTj5aDFimcbUyz3A0knFt8nZdKD2QR8yUTekEjFx9dvgg==";
+        };
+        _iSBmKYQr = {
+            "id" = "iSBmKYQr";
+            "file" = "[AFTP] 23w13a_or_b.zip";
+            "hash" = "sha512-HF0p4SQFvmNwZRVyw4crJZs0Aku2jwrKC7OrjTaPA0Ses14oGgsUx7MNTN5J8WTCHio8eBGnh9Uev1vvqHg0xA==";
+        };
+        _lVFjhN6d = {
+            "id" = "lVFjhN6d";
+            "file" = "[AFTP] 24w14potato.zip";
+            "hash" = "sha512-kIJJIeAn2RBBgIScGcoD6VksE11maYI4jpmpQ6e2m7DRFNEw1k3nCsUwBETh5gRdNImjNDLCd2b5WxKNlK6lYg==";
+        };
+        _VRoNo5av = {
+            "id" = "VRoNo5av";
+            "file" = "[AFTP] 25w14craftmine.zip";
+            "hash" = "sha512-9uZpBdaOL+Lf5UnH4q3BH8ZNwNd5XEc5Ia9ka8TAAdtOgtiIDAFXHTtYxSrzIKl8cEvx8E+d5+5h4MLTzh2t3w==";
+        };
+        _dOqLCgPN = {
+            "id" = "dOqLCgPN";
+            "file" = "[AFTP] 26w14a.zip";
+            "hash" = "sha512-ySM+GGTdfQ4ucJfUpndk0SvbRoiq53aWlhvvYSHh0kiS4Wpk1gpQTFsr37nH+l7Jdy9z6vvi/1xuTszJqGNojA==";
+        };
     in {
         "FZkw2bhG" = _FZkw2bhG;
         "wH1jwt1B" = _wH1jwt1B;
@@ -2570,15 +2595,20 @@ let
         "LZs1wcOz" = _LZs1wcOz;
         "upmaSgX6" = _upmaSgX6;
         "ycqAjasx" = _ycqAjasx;
-        "minecraft-25w14craftmine" = _ycqAjasx;
+        "Mxnr80DJ" = _Mxnr80DJ;
+        "iSBmKYQr" = _iSBmKYQr;
+        "lVFjhN6d" = _lVFjhN6d;
+        "VRoNo5av" = _VRoNo5av;
+        "dOqLCgPN" = _dOqLCgPN;
+        "minecraft-25w14craftmine" = _VRoNo5av;
         "minecraft-1.RV-Pre1" = _i3kPBKYU;
-        "minecraft-23w13a_or_b" = _LZs1wcOz;
-        "minecraft-24w14potato" = _upmaSgX6;
+        "minecraft-23w13a_or_b" = _iSBmKYQr;
+        "minecraft-24w14potato" = _lVFjhN6d;
         "minecraft-22w13oneblockatatime" = _Iavz24OD;
-        "minecraft-15w14a" = _WHysCHNR;
+        "minecraft-15w14a" = _Mxnr80DJ;
         "minecraft-20w14infinite" = _EM7Py5uM;
         "minecraft-3D-Shareware-v1.34" = _Scnjup1w;
-        "minecraft-26w14a" = _5YGNypaL;
+        "minecraft-26w14a" = _dOqLCgPN;
         "pkg-250616+25w14craftmine" = _FZkw2bhG;
         "pkg-250616+1.RV-Pre1" = _wH1jwt1B;
         "pkg-250616+23w13a_or_b" = _AqHOyQQx;
@@ -3007,7 +3037,12 @@ let
         "pkg-261206+23w13a_or_b" = _LZs1wcOz;
         "pkg-261206+24w14potato" = _upmaSgX6;
         "pkg-261206+25w14craftmine" = _ycqAjasx;
-        "default" = _ycqAjasx;
+        "pkg-261214+15w14a" = _Mxnr80DJ;
+        "pkg-261214+23w13a_or_b" = _iSBmKYQr;
+        "pkg-261214+24w14potato" = _lVFjhN6d;
+        "pkg-261214+25w14craftmine" = _VRoNo5av;
+        "pkg-261214+26w14a" = _dOqLCgPN;
+        "default" = _dOqLCgPN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "april-fools-translation";

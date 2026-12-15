@@ -46,6 +46,11 @@ let
             "file" = "adhooks-26.4.0.0-fabric-build.0084.jar";
             "hash" = "sha512-aAkrmkSlPHLr/ve9g5IKQKKmbc90FJmcIjyuePavvb0VP3yMHjuapCTGdBjoCEFeRC6WTYZRQvgYSFOtW3cqFA==";
         };
+        _9f12lgAB = {
+            "id" = "9f12lgAB";
+            "file" = "adhooks-26.4.0.0-neoforge-build.0094.jar";
+            "hash" = "sha512-psPPbpjjUwKGdCYurdReVBzdiiKtyfRV6E2Q/NekidApiinCupPwrMbanMEV5aYHKuELDozwT3x3rFl+wHbTZw==";
+        };
     in {
         "NM2vWiWC" = _NM2vWiWC;
         "FlKIp5EI" = _FlKIp5EI;
@@ -56,6 +61,7 @@ let
         "rCBpapMG" = _rCBpapMG;
         "VcG7biCR" = _VcG7biCR;
         "Ax9KDYL0" = _Ax9KDYL0;
+        "9f12lgAB" = _9f12lgAB;
         "fabric-26.2" = _NM2vWiWC;
         "fabric-26.3" = _60HQT4DN;
         "fabric-26.4" = _Ax9KDYL0;
@@ -65,12 +71,13 @@ let
         "neoforge-26.2" = _PwDytiV9;
         "neoforge-1.21.1" = _v61aYHS7;
         "neoforge-26.3" = _rCBpapMG;
+        "neoforge-26.4" = _9f12lgAB;
         "pkg-26.2.0.0" = _PwDytiV9;
         "pkg-11.1.1.1" = _v61aYHS7;
         "pkg-10.1.3.0" = _yFTImCbk;
         "pkg-26.3.0.0" = _VcG7biCR;
-        "pkg-26.4.0.0" = _Ax9KDYL0;
-        "default" = _Ax9KDYL0;
+        "pkg-26.4.0.0" = _9f12lgAB;
+        "default" = _9f12lgAB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-hook-launchers";

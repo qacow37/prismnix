@@ -401,6 +401,16 @@ let
             "file" = "componentviewer-fabric-1.3.6+26.3.jar";
             "hash" = "sha512-8vrbq1HsmMVGt8uL32jOvoqMJh81q6L2x/VBCbBiykZxgPwyvzUc2kTPD2dHblT1P/kF/sgTtNhQtLWiixDjLQ==";
         };
+        _8DCvCgSk = {
+            "id" = "8DCvCgSk";
+            "file" = "componentviewer-neoforge-1.3.7+26.4.jar";
+            "hash" = "sha512-J3lxeelnUzrgm9o8nwqFmM8bMS3oOnvF4OAM5DfYcNpZyvOyUIs8Sp31hT+JIfChzE9fel06lLcIs+sFCjjYQg==";
+        };
+        _iixBfgLO = {
+            "id" = "iixBfgLO";
+            "file" = "componentviewer-fabric-1.3.7+26.4.jar";
+            "hash" = "sha512-SerY/ArX6e0o2tTJp/F2pURrXvouIauZ7sVy2vA+SGZUAr2093jci/qW8HOQN6U+fisGC7HlwKvW0fWynltlcg==";
+        };
     in {
         "4BXGwfCw" = _4BXGwfCw;
         "Oj1RMwCb" = _Oj1RMwCb;
@@ -482,6 +492,8 @@ let
         "BkdknKQy" = _BkdknKQy;
         "Kr7aZHF1" = _Kr7aZHF1;
         "HpEXV64p" = _HpEXV64p;
+        "8DCvCgSk" = _8DCvCgSk;
+        "iixBfgLO" = _iixBfgLO;
         "fabric-1.20.5" = _nZa5z2qS;
         "fabric-1.20.6" = _nZa5z2qS;
         "fabric-1.21" = _VsBCpQ4s;
@@ -501,6 +513,7 @@ let
         "fabric-26.1.2" = _j7vnA9R4;
         "fabric-26.2" = _BkdknKQy;
         "fabric-26.3" = _HpEXV64p;
+        "fabric-26.4" = _iixBfgLO;
         "quilt-1.20.5" = _nZa5z2qS;
         "quilt-1.20.6" = _nZa5z2qS;
         "quilt-1.21" = _VsBCpQ4s;
@@ -520,6 +533,7 @@ let
         "quilt-26.1.2" = _j7vnA9R4;
         "quilt-26.2" = _BkdknKQy;
         "quilt-26.3" = _HpEXV64p;
+        "quilt-26.4" = _iixBfgLO;
         "neoforge-1.21" = _OzA3gLQM;
         "neoforge-1.21.1" = _OzA3gLQM;
         "neoforge-1.21.2" = _bOWziF22;
@@ -537,6 +551,7 @@ let
         "neoforge-26.1.2" = _A5Jlb51g;
         "neoforge-26.2" = _j7RlEUmE;
         "neoforge-26.3" = _Kr7aZHF1;
+        "neoforge-26.4" = _8DCvCgSk;
         "pkg-1.0.0+1.20.6" = _4BXGwfCw;
         "pkg-1.0.1+1.20.6" = _Oj1RMwCb;
         "pkg-1.1.0+1.20.6" = _AytuYsHI;
@@ -617,7 +632,9 @@ let
         "pkg-1.3.5+26.2-fabric" = _BkdknKQy;
         "pkg-1.3.6+26.3-neoforge" = _Kr7aZHF1;
         "pkg-1.3.6+26.3-fabric" = _HpEXV64p;
-        "default" = _HpEXV64p;
+        "pkg-1.3.7+26.4-neoforge" = _8DCvCgSk;
+        "pkg-1.3.7+26.4-fabric" = _iixBfgLO;
+        "default" = _iixBfgLO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "component-viewer";

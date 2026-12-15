@@ -206,6 +206,21 @@ let
             "file" = "fighting-styles-1.5.jar";
             "hash" = "sha512-PvwrfZkvZoCs0dKC21nK/b9fNeRe3GGwQ02dONqmiuVXv2CDdC7D2/dqtfiDRxdQuKawQlkwlhokFQ3u1zlyzw==";
         };
+        _mQ0cmqWC = {
+            "id" = "mQ0cmqWC";
+            "file" = "Fighting Styles data+resources 1.6.zip";
+            "hash" = "sha512-OTq90RzI1yRUixlhnzU1SQFiv0qRxv9K8i982GjY5f0Xa29yxqMI+TXfqblcqbVjenBOgb8HumRvyvKqArlUKA==";
+        };
+        _mSWkGidL = {
+            "id" = "mSWkGidL";
+            "file" = "Fighting Styles data+resources 1.6.zip";
+            "hash" = "sha512-Lh7m6h69o/Pqw2bTIm42IerF30jDBkaSs0ivHytAjV1SJbJIba8dkf+AB7ySetkhPBWk2roC8EYTqJxIpV9w8g==";
+        };
+        _FSt8NLtm = {
+            "id" = "FSt8NLtm";
+            "file" = "fighting-styles-1.6.jar";
+            "hash" = "sha512-NpwrOk0X2qk6CRF7GaWzwQ9YcCeLgPJd/pN5FAOzCkbZR4qvM6tAaMPmZ8h+1hzsXDhVgKE+4e9MS2H+5elPKQ==";
+        };
     in {
         "3cCwLV8A" = _3cCwLV8A;
         "YQ9TvPGV" = _YQ9TvPGV;
@@ -248,6 +263,9 @@ let
         "ooM8oQiV" = _ooM8oQiV;
         "BEayEH1i" = _BEayEH1i;
         "k4M2huWP" = _k4M2huWP;
+        "mQ0cmqWC" = _mQ0cmqWC;
+        "mSWkGidL" = _mSWkGidL;
+        "FSt8NLtm" = _FSt8NLtm;
         "datapack-1.21.6" = _XwmNbtVC;
         "datapack-1.21.7" = _XwmNbtVC;
         "datapack-1.21.8" = _XwmNbtVC;
@@ -258,7 +276,8 @@ let
         "datapack-26.1.1" = _Mw46ymRV;
         "datapack-26.1.2" = _Mw46ymRV;
         "datapack-26.2" = _Vbs4Eme3;
-        "datapack-26.3" = _BEayEH1i;
+        "datapack-26.3" = _mSWkGidL;
+        "datapack-26.4" = _mSWkGidL;
         "fabric-1.21.6" = _6NoJLslK;
         "fabric-1.21.7" = _6NoJLslK;
         "fabric-1.21.8" = _6NoJLslK;
@@ -269,7 +288,8 @@ let
         "fabric-26.1.1" = _I4ntPMFE;
         "fabric-26.1.2" = _I4ntPMFE;
         "fabric-26.2" = _ooM8oQiV;
-        "fabric-26.3" = _k4M2huWP;
+        "fabric-26.3" = _FSt8NLtm;
+        "fabric-26.4" = _FSt8NLtm;
         "forge-1.21.6" = _6NoJLslK;
         "forge-1.21.7" = _6NoJLslK;
         "forge-1.21.8" = _6NoJLslK;
@@ -280,7 +300,8 @@ let
         "forge-26.1.1" = _I4ntPMFE;
         "forge-26.1.2" = _I4ntPMFE;
         "forge-26.2" = _ooM8oQiV;
-        "forge-26.3" = _k4M2huWP;
+        "forge-26.3" = _FSt8NLtm;
+        "forge-26.4" = _FSt8NLtm;
         "neoforge-1.21.6" = _6NoJLslK;
         "neoforge-1.21.7" = _6NoJLslK;
         "neoforge-1.21.8" = _6NoJLslK;
@@ -291,7 +312,8 @@ let
         "neoforge-26.1.1" = _I4ntPMFE;
         "neoforge-26.1.2" = _I4ntPMFE;
         "neoforge-26.2" = _ooM8oQiV;
-        "neoforge-26.3" = _k4M2huWP;
+        "neoforge-26.3" = _FSt8NLtm;
+        "neoforge-26.4" = _FSt8NLtm;
         "quilt-1.21.6" = _6NoJLslK;
         "quilt-1.21.7" = _6NoJLslK;
         "quilt-1.21.8" = _6NoJLslK;
@@ -302,7 +324,8 @@ let
         "quilt-26.1.1" = _I4ntPMFE;
         "quilt-26.1.2" = _I4ntPMFE;
         "quilt-26.2" = _ooM8oQiV;
-        "quilt-26.3" = _k4M2huWP;
+        "quilt-26.3" = _FSt8NLtm;
+        "quilt-26.4" = _FSt8NLtm;
         "pkg-1.0" = _3cCwLV8A;
         "pkg-1.0+mod" = _YQ9TvPGV;
         "pkg-1.0.1" = _LivNaeNe;
@@ -329,7 +352,9 @@ let
         "pkg-1.4+mod" = _ooM8oQiV;
         "pkg-1.5" = _BEayEH1i;
         "pkg-1.5+mod" = _k4M2huWP;
-        "default" = _k4M2huWP;
+        "pkg-1.6" = _mSWkGidL;
+        "pkg-1.6+mod" = _FSt8NLtm;
+        "default" = _FSt8NLtm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fighting-styles";

@@ -621,6 +621,11 @@ let
             "file" = "durabilitytooltip-1.2.0-neoforge-mc26.4.jar";
             "hash" = "sha512-aRTf1gB1VS7/mOdqVwQTEvwreRngb8WDl6Aq6TA7jEpUrs5hmIWxIhnhYtY2352K6F6bCI+HXwB/Yy9QOAWvRw==";
         };
+        _gxQLywDC = {
+            "id" = "gxQLywDC";
+            "file" = "durabilitytooltip-1.2.0-forge-mc26.4.jar";
+            "hash" = "sha512-z+JhAFS+QbCQzVV2fNXmeWi8K+LG7uoVqa5OwWPJiQGEjqCsk+eUrUe4IrpT/s6f10RqksGvY9nZ9YfvRrASGw==";
+        };
     in {
         "MgwdGWSx" = _MgwdGWSx;
         "3pS3cPgI" = _3pS3cPgI;
@@ -746,6 +751,7 @@ let
         "Qu1ajZqg" = _Qu1ajZqg;
         "yes8eIcd" = _yes8eIcd;
         "zCczuBDU" = _zCczuBDU;
+        "gxQLywDC" = _gxQLywDC;
         "forge-1.12" = _l7ru4STg;
         "forge-1.12.1" = _l7ru4STg;
         "forge-1.12.2" = _l7ru4STg;
@@ -797,6 +803,7 @@ let
         "forge-26.1.2" = _BGiMyAf3;
         "forge-26.2" = _VPkcH6kj;
         "forge-26.3" = _Qu1ajZqg;
+        "forge-26.4" = _gxQLywDC;
         "neoforge-1.12" = _mVOaoCwy;
         "neoforge-1.12.1" = _mVOaoCwy;
         "neoforge-1.12.2" = _mVOaoCwy;
@@ -1038,7 +1045,8 @@ let
         "pkg-1.2.0-forge-mc26.3" = _Qu1ajZqg;
         "pkg-1.2.0-fabric-mc26.4" = _yes8eIcd;
         "pkg-1.2.0-neoforge-mc26.4" = _zCczuBDU;
-        "default" = _zCczuBDU;
+        "pkg-1.2.0-forge-mc26.4" = _gxQLywDC;
+        "default" = _gxQLywDC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "durability-tooltip";

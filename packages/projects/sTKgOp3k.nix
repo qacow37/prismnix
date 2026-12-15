@@ -486,6 +486,41 @@ let
             "file" = "DiscordJustSync-v1.20.0.jar";
             "hash" = "sha512-RDlJe2+AlI/8VF0NnCVYebBbng4hiYJHrXadXgv0tRY2GRvcVRIhgfhCjc2awPTY2vMozbSAouoLroXYPpXOzQ==";
         };
+        _M6WiCIeD = {
+            "id" = "M6WiCIeD";
+            "file" = "DiscordJustSync-v1.20.1+1.21.6-1.21.8.jar";
+            "hash" = "sha512-N3nlDdLW/+rtxJOPCaTrHIBF3bGD2TTuAgrOOnDOmBvb6KLiYRF+9X80lZbisT3Jnap5F8pRQ9LnA9IghoU88g==";
+        };
+        _bJSqwD5i = {
+            "id" = "bJSqwD5i";
+            "file" = "DiscordJustSync-v1.20.1+1.21.4-1.21.5.jar";
+            "hash" = "sha512-AnbRLnw2JIbiGuDsxrMVUArDEYIulwSD2Ynm3A/QVNNGk3LHgzd3jYXCmq1Z8a4NAfPPbSpgV5u7Bmnn6kvOfg==";
+        };
+        _elz1lvKZ = {
+            "id" = "elz1lvKZ";
+            "file" = "DiscordJustSync-v1.20.1+26.3-26.3.jar";
+            "hash" = "sha512-Nyg9xlHqAR7yapbRcDiP0f+DwipdZT0yfwlDvZ0PblWHuOYreBP/ELLScadwZyWxSiShWnUZJTookIjuCI99qA==";
+        };
+        _opZKSkOQ = {
+            "id" = "opZKSkOQ";
+            "file" = "DiscordJustSync-v1.20.1+1.21.9-1.21.10.jar";
+            "hash" = "sha512-6+Eri9WYyYTI4Lz8vmWQg9hfDZML/N/Z5F+2Z5F7vf2R2YAIJvNT4Iu92VvYYyOu+LrCiGQnXIhjWxrqmwtI2g==";
+        };
+        _q2OGCBO7 = {
+            "id" = "q2OGCBO7";
+            "file" = "DiscordJustSync-v1.20.1+26.1-26.2.jar";
+            "hash" = "sha512-C+sYuyLiWicMTFvNdqT/E4vSw8l1Y3KjAY/05Dia8MY4xUx++DnN67pRmG51JmRt448QNiunFQO2P3K9Eo/ttg==";
+        };
+        _C2YVXNfA = {
+            "id" = "C2YVXNfA";
+            "file" = "DiscordJustSync-v1.20.1.jar";
+            "hash" = "sha512-DxzdJOBEHYaBzuZyFxBJeyGgBwRZYsR5asan0d/tNWLcFieemD48lolItogEW2KmW4N4QaVVd8OM0OYfGfuuMg==";
+        };
+        _lRAo4WxF = {
+            "id" = "lRAo4WxF";
+            "file" = "DiscordJustSync-v1.20.1+1.21.11-1.21.11.jar";
+            "hash" = "sha512-phkVQnoxsv5+CAnlb85TtLh+jgVJFaXQDjvxE/gvXhjdecCDPUxqGpomnBxJctC9DvrufomcZ/atIH+nua+w1Q==";
+        };
     in {
         "ptBmKwCe" = _ptBmKwCe;
         "FXLWnyTu" = _FXLWnyTu;
@@ -584,19 +619,27 @@ let
         "XKHP37oc" = _XKHP37oc;
         "PBdmXPXA" = _PBdmXPXA;
         "GQi26CQS" = _GQi26CQS;
-        "fabric-1.21.4" = _H5IHYNnV;
-        "fabric-1.21.5" = _H5IHYNnV;
-        "fabric-1.21.6" = _XZMF3H2r;
-        "fabric-1.21.7" = _XZMF3H2r;
-        "fabric-1.21.8" = _XZMF3H2r;
-        "fabric-1.21.9" = _XKHP37oc;
-        "fabric-1.21.10" = _XKHP37oc;
-        "fabric-1.21.11" = _Cy5IveXJ;
-        "fabric-26.1" = _PBdmXPXA;
-        "fabric-26.1.1" = _PBdmXPXA;
-        "fabric-26.1.2" = _PBdmXPXA;
-        "fabric-26.2" = _PBdmXPXA;
-        "fabric-26.3" = _GQi26CQS;
+        "M6WiCIeD" = _M6WiCIeD;
+        "bJSqwD5i" = _bJSqwD5i;
+        "elz1lvKZ" = _elz1lvKZ;
+        "opZKSkOQ" = _opZKSkOQ;
+        "q2OGCBO7" = _q2OGCBO7;
+        "C2YVXNfA" = _C2YVXNfA;
+        "lRAo4WxF" = _lRAo4WxF;
+        "fabric-1.21.4" = _bJSqwD5i;
+        "fabric-1.21.5" = _bJSqwD5i;
+        "fabric-1.21.6" = _M6WiCIeD;
+        "fabric-1.21.7" = _M6WiCIeD;
+        "fabric-1.21.8" = _M6WiCIeD;
+        "fabric-1.21.9" = _opZKSkOQ;
+        "fabric-1.21.10" = _opZKSkOQ;
+        "fabric-1.21.11" = _lRAo4WxF;
+        "fabric-26.1" = _q2OGCBO7;
+        "fabric-26.1.1" = _q2OGCBO7;
+        "fabric-26.1.2" = _q2OGCBO7;
+        "fabric-26.2" = _q2OGCBO7;
+        "fabric-26.3" = _elz1lvKZ;
+        "fabric-26.4" = _C2YVXNfA;
         "pkg-1.2.3" = _ptBmKwCe;
         "pkg-1.3.0" = _FXLWnyTu;
         "pkg-1.4.0" = _sKaXkEIF;
@@ -632,7 +675,8 @@ let
         "pkg-1.18.5" = _un53SoqO;
         "pkg-1.19.0" = _flNeORoC;
         "pkg-1.20.0" = _GQi26CQS;
-        "default" = _GQi26CQS;
+        "pkg-1.20.1" = _lRAo4WxF;
+        "default" = _lRAo4WxF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "discord-justsync";

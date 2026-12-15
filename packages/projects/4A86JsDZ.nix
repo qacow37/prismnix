@@ -876,6 +876,21 @@ let
             "file" = "tslatentitystatus-neoforge-1.21.1-1.8.6.jar";
             "hash" = "sha512-7su1F4cRC2Qe8DfDgd5R/FAMIX2VGMTsEMlqyNYC3NS6sFjcc/NzlIw4uxoL1w2TlbnF04AJJIquia4BhAxxLQ==";
         };
+        _CY0761DY = {
+            "id" = "CY0761DY";
+            "file" = "tslatentitystatus-fabric-26.4-1.10.3.jar";
+            "hash" = "sha512-RGoE1ENVZOPGe8lObRbEkdNm7yvgPC/zYJF4U10vOzi1a1haMEj5WupBwQqvX/xoWxOe1EObJfmTqIbuYCOa5Q==";
+        };
+        _cqzBRIzU = {
+            "id" = "cqzBRIzU";
+            "file" = "tslatentitystatus-forge-26.4-1.10.3.jar";
+            "hash" = "sha512-2+NDGWsqx9J52/wqcuo+VGbL112sfZid5s8uEqu+pjYn4RPQFawgpQqGxXGfut+bTGy0RCSe7pWBgKw1kjotbw==";
+        };
+        _ddjTtDYa = {
+            "id" = "ddjTtDYa";
+            "file" = "tslatentitystatus-neoforge-26.4-1.10.3.jar";
+            "hash" = "sha512-YeRqh17joL6kw89nt6u+lJfBLMchGPx2mRpdHHfV+Wlci43EjZsdIoFBL0VoTPXpBz1RecQMS5CoFVdN43Llog==";
+        };
     in {
         "Jm2fgcZk" = _Jm2fgcZk;
         "rj9sxGyY" = _rj9sxGyY;
@@ -1052,6 +1067,9 @@ let
         "ZR3iTCiB" = _ZR3iTCiB;
         "9TjVQyU5" = _9TjVQyU5;
         "4KVTjmbL" = _4KVTjmbL;
+        "CY0761DY" = _CY0761DY;
+        "cqzBRIzU" = _cqzBRIzU;
+        "ddjTtDYa" = _ddjTtDYa;
         "fabric-1.20.2" = _QEGGAKWu;
         "fabric-1.20" = _OtPl3wmK;
         "fabric-1.20.1" = _tbxujeBu;
@@ -1080,6 +1098,7 @@ let
         "fabric-26.1.2" = _S2MJbgYF;
         "fabric-26.2" = _GvwWVSNB;
         "fabric-26.3" = _fgIXfRSy;
+        "fabric-26.4" = _CY0761DY;
         "forge-1.20.2" = _qfXn3cs5;
         "forge-1.20" = _jkcsvVkc;
         "forge-1.20.1" = _1jkoU0eg;
@@ -1107,6 +1126,7 @@ let
         "forge-26.2" = _GOk6VCh4;
         "forge-26.3" = _adgq8jik;
         "forge-1.21.11" = _tbuEgohv;
+        "forge-26.4" = _cqzBRIzU;
         "neoforge-1.20" = _jkcsvVkc;
         "neoforge-1.20.1" = _5uaCBPEo;
         "neoforge-1.20.2" = _ywRN6aFH;
@@ -1126,6 +1146,7 @@ let
         "neoforge-26.1.2" = _BcCnrwuq;
         "neoforge-26.2" = _BVpL0Z9U;
         "neoforge-26.3" = _aLtDAsxP;
+        "neoforge-26.4" = _ddjTtDYa;
         "pkg-1.3" = _jkcsvVkc;
         "pkg-1.2.1" = _fCrz6ZUn;
         "pkg-1.1.1" = _cD3Vzdkb;
@@ -1163,9 +1184,9 @@ let
         "pkg-1.6.5" = _yTZHkMOv;
         "pkg-1.9.4" = _cO6haY1k;
         "pkg-1.6.6" = _1jkoU0eg;
-        "pkg-1.10.3" = _aLtDAsxP;
+        "pkg-1.10.3" = _ddjTtDYa;
         "pkg-1.8.6" = _4KVTjmbL;
-        "default" = _4KVTjmbL;
+        "default" = _ddjTtDYa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tslatentitystatus";

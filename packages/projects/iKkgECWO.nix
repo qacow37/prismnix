@@ -71,6 +71,16 @@ let
             "file" = "leatheroverhaul-forge-1.20.1-1.2.0.jar";
             "hash" = "sha512-HHfMM8eCd5b2jiqy5fGyhf2F30QYryMdVmivIsD2e6D4e0ZCExRqslgRtT07DOqV/sVl3ARLqfOOEdrPG9DCew==";
         };
+        _2rqm8gFB = {
+            "id" = "2rqm8gFB";
+            "file" = "leatheroverhaul-neoforge-1.21.1-1.3.0.jar";
+            "hash" = "sha512-pAjzeusw8N2LAo7tF7cZrCFHkyG4vHlJghNWUAaeARcXW3CD8Ia3xrJooffz/XhGnKHc9pSlqhd1Gu3qgiSWbA==";
+        };
+        _cvCSQNfQ = {
+            "id" = "cvCSQNfQ";
+            "file" = "leatheroverhaul-fabric-1.21.1-1.3.0.jar";
+            "hash" = "sha512-Q9qi6ImW7TNOpqUmfuGUhqEciFPKTg7eI1wH2wtmylTgp+I/gcJRjDVqCNNPvOPsFim2JZEDo7Ycb2KsW9RJdA==";
+        };
     in {
         "qtKhS2lK" = _qtKhS2lK;
         "9dK3pSQR" = _9dK3pSQR;
@@ -86,17 +96,22 @@ let
         "WHWmn9Xg" = _WHWmn9Xg;
         "fgt324IN" = _fgt324IN;
         "awQOC7MQ" = _awQOC7MQ;
+        "2rqm8gFB" = _2rqm8gFB;
+        "cvCSQNfQ" = _cvCSQNfQ;
         "forge-1.18.2" = _WHWmn9Xg;
         "forge-1.19.2" = _fgt324IN;
         "forge-1.20.1" = _awQOC7MQ;
         "neoforge-1.20.1" = _awQOC7MQ;
+        "neoforge-1.21.1" = _2rqm8gFB;
+        "fabric-1.21.1" = _cvCSQNfQ;
         "pkg-1.0.0" = _9dK3pSQR;
         "pkg-1.1.0" = _OTCN4U5U;
         "pkg-1.1.1" = _rjnY3Im9;
         "pkg-1.1.2" = _sol1RnHi;
         "pkg-1.1.3" = _nx1MyoqX;
         "pkg-1.2.0" = _awQOC7MQ;
-        "default" = _awQOC7MQ;
+        "pkg-1.3.0" = _cvCSQNfQ;
+        "default" = _cvCSQNfQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "leather-overhaul";

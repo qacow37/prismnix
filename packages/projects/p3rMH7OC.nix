@@ -241,6 +241,16 @@ let
             "file" = "Sift-Backport-1.0.6.0-1.7.10-forge-da26709-derek-1-7-10-fix+da26709cce-dirty.jar";
             "hash" = "sha512-F6j47bC/IRLL4wyi+6TG2W56G4w08A8+EiRWlNW13NH8Bz1qHq88Y0Wsy39B51IZuiVz5PrUR3EeIApLCky6Bg==";
         };
+        _WhIrQhmR = {
+            "id" = "WhIrQhmR";
+            "file" = "Sift-Backport-1.0.5.1-26.4-neoforge.jar";
+            "hash" = "sha512-216CUxVuj7FfiqD7TUVXikofxJcA8er1ZR6oCXnd0iWt9g+EGEJpb94ASNmcMkGqNGRl992ICOgiXmCZwYlQAg==";
+        };
+        _jri14KIW = {
+            "id" = "jri14KIW";
+            "file" = "Sift-Backport-1.0.5.1-26.4-fabric.jar";
+            "hash" = "sha512-9R+zQlznDsmnDzXpYXnRrRe23maxxca1uYEc20INRb6lz2ErslgISElFfLa8smJnRopg/J8Jy1ed9fMtplx0Aw==";
+        };
     in {
         "oBct0U90" = _oBct0U90;
         "jRLTTgr0" = _jRLTTgr0;
@@ -290,6 +300,8 @@ let
         "CK8FqkBH" = _CK8FqkBH;
         "B17xgwsK" = _B17xgwsK;
         "hDP08y4I" = _hDP08y4I;
+        "WhIrQhmR" = _WhIrQhmR;
+        "jri14KIW" = _jri14KIW;
         "forge-1.20.1" = _C5gZE2Lk;
         "forge-1.12.2" = _x6Fgr1M3;
         "forge-1.18.2" = _RZkr2cwD;
@@ -302,7 +314,7 @@ let
         "neoforge-26.1.2" = _MUk875v1;
         "neoforge-26.2" = _hQxRNzkr;
         "neoforge-26.3" = _B17xgwsK;
-        "neoforge-26.4" = _B17xgwsK;
+        "neoforge-26.4" = _WhIrQhmR;
         "fabric-1.21.1" = _mdB9l1wo;
         "fabric-1.20.1" = _UbVEpJT0;
         "fabric-1.19.2" = _t0yerdoL;
@@ -313,15 +325,15 @@ let
         "fabric-26.2" = _rWN8xTW7;
         "fabric-26.3" = _CK8FqkBH;
         "fabric-1.18.2" = _yZDi243K;
-        "fabric-26.4" = _CK8FqkBH;
+        "fabric-26.4" = _jri14KIW;
         "pkg-1.0.0.0" = _D37ZlKfX;
         "pkg-1.0.0.1" = _53jfkHOS;
         "pkg-1.0.1.0" = _7mPzXoY3;
         "pkg-1.0.1.5" = _Vbp1ueaN;
         "pkg-1.0.3.0" = _sDGjdpGC;
-        "pkg-1.0.5.1" = _B17xgwsK;
+        "pkg-1.0.5.1" = _jri14KIW;
         "pkg-1.0.6.0" = _hDP08y4I;
-        "default" = _hDP08y4I;
+        "default" = _jri14KIW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sift-backport";

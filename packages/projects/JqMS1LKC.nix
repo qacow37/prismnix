@@ -206,6 +206,16 @@ let
             "file" = "rustlingspots-neoforge-6.1.jar";
             "hash" = "sha512-0n7PVDoE6gFcYK5zVvcEQGwhpq8g4/4fCJqnUHW9vZZfeXaGGaVsehM1bXnJYm3ntu9qHKUPGawhwRuTu7KSlw==";
         };
+        _cg6VOMzl = {
+            "id" = "cg6VOMzl";
+            "file" = "rustlingspots-neoforge-6.1.1.jar";
+            "hash" = "sha512-b6QHswqIxxsx6rIbIeYTknJ2/tBqRDgQdyxnmSdNGmLyrkxrP+Nr7Fdq8j+EIObac3Ubl6ifTL0j0CNc08FEpA==";
+        };
+        _eIbiOxKz = {
+            "id" = "eIbiOxKz";
+            "file" = "rustlingspots-fabric-6.1.1.jar";
+            "hash" = "sha512-XIG/S2LRPNppSKslvvU8n/SvAVCmDsc4U5qKLei0TJlURXoMw4X+Ub5SHClS5EGmoUvn4/SQA7aUiXwPIzkAPA==";
+        };
     in {
         "Y9Ml4bZ7" = _Y9Ml4bZ7;
         "pc2T2nP1" = _pc2T2nP1;
@@ -248,8 +258,10 @@ let
         "phXTFqWl" = _phXTFqWl;
         "TtXx73t3" = _TtXx73t3;
         "4YdDIjWg" = _4YdDIjWg;
-        "neoforge-1.21.1" = _4YdDIjWg;
-        "fabric-1.21.1" = _TtXx73t3;
+        "cg6VOMzl" = _cg6VOMzl;
+        "eIbiOxKz" = _eIbiOxKz;
+        "neoforge-1.21.1" = _cg6VOMzl;
+        "fabric-1.21.1" = _eIbiOxKz;
         "pkg-1.0" = _Y9Ml4bZ7;
         "pkg-1.1" = _pc2T2nP1;
         "pkg-1.2" = _zEDBKpKn;
@@ -274,7 +286,8 @@ let
         "pkg-5.1" = _1szYIfKQ;
         "pkg-6.0" = _phXTFqWl;
         "pkg-6.1" = _4YdDIjWg;
-        "default" = _4YdDIjWg;
+        "pkg-6.1.1" = _eIbiOxKz;
+        "default" = _eIbiOxKz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-rustling-spots";

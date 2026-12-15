@@ -66,6 +66,11 @@ let
             "file" = "toolsarmorandshields-1.0.5-26.3.jar";
             "hash" = "sha512-2uKVXfosLDcF3kmdRIyz5k62JzpuPulFl72VGDzBTNeCdWcFBZ+AHJYxXHWYknEjXuz1ghIyIM+PbEneDI6DBQ==";
         };
+        _hPB9lHq4 = {
+            "id" = "hPB9lHq4";
+            "file" = "toolsarmorshields-1.0.5-26.4.jar";
+            "hash" = "sha512-TiWZdcbmuA+JDhYZuwjt8TXVB/kM8xx+stemm/R0wlQEn9ozuu1mxf8X0CHICizSYk3IyRMhgn2nNiYqtYWahw==";
+        };
     in {
         "hUwdhBSH" = _hUwdhBSH;
         "bB3I385s" = _bB3I385s;
@@ -80,11 +85,13 @@ let
         "ROC8MZcq" = _ROC8MZcq;
         "satCYrRQ" = _satCYrRQ;
         "hdQpZmzK" = _hdQpZmzK;
+        "hPB9lHq4" = _hPB9lHq4;
         "fabric-26.1" = _bCJEmPuN;
         "fabric-26.1.1" = _bCJEmPuN;
         "fabric-26.1.2" = _bCJEmPuN;
         "fabric-26.2" = _bCJEmPuN;
         "fabric-26.3" = _ROC8MZcq;
+        "fabric-26.4" = _hPB9lHq4;
         "neoforge-26.1" = _88FQ93nE;
         "neoforge-26.1.1" = _88FQ93nE;
         "neoforge-26.1.2" = _88FQ93nE;
@@ -102,7 +109,8 @@ let
         "pkg-1.0.3-26.2" = _VxfPosnu;
         "pkg-1.0.5-26.3" = _hdQpZmzK;
         "pkg-1.0.4-26.3" = _satCYrRQ;
-        "default" = _hdQpZmzK;
+        "pkg-1.0.5-26.4" = _hPB9lHq4;
+        "default" = _hPB9lHq4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tools-armor-and-shields";

@@ -96,6 +96,11 @@ let
             "file" = "fabricmail-2.2.1+26.3.jar";
             "hash" = "sha512-74cepmdw/0sDpIY7Lp/DCK+llv5FdTCOQfNgfAHSWXkshgo+oNKEgnPsrdt1+UpIuZxxhl5j480APkJYo3HUyw==";
         };
+        _MV1of8JC = {
+            "id" = "MV1of8JC";
+            "file" = "fabricmail-2.2.2+26.4.jar";
+            "hash" = "sha512-Jdw86hTtkOMEFDctXL6sIUfjKOWymPt1lUvjCrkhqK3n6g38MWTNdPKv3MCP2Mi8qCtvovG7+0uvg++jPB/bgQ==";
+        };
     in {
         "4zO8X1s6" = _4zO8X1s6;
         "sUM4QiBS" = _sUM4QiBS;
@@ -116,6 +121,7 @@ let
         "PsXM4Lqe" = _PsXM4Lqe;
         "yJ36bulu" = _yJ36bulu;
         "MAVq0aWF" = _MAVq0aWF;
+        "MV1of8JC" = _MV1of8JC;
         "fabric-1.21" = _jkVaxZx5;
         "fabric-1.21.1" = _jkVaxZx5;
         "fabric-1.21.4" = _bPoYWw4P;
@@ -126,6 +132,7 @@ let
         "fabric-26.1" = _UkJOnL06;
         "fabric-26.2" = _PsXM4Lqe;
         "fabric-26.3" = _MAVq0aWF;
+        "fabric-26.4" = _MV1of8JC;
         "pkg-1.3+1.21" = _4zO8X1s6;
         "pkg-1.4+1.21" = _sUM4QiBS;
         "pkg-1.5+1.21.1" = _iFjqUAWl;
@@ -144,7 +151,8 @@ let
         "pkg-2.2.0+26.2" = _PsXM4Lqe;
         "pkg-2.2.0+26.3" = _yJ36bulu;
         "pkg-2.2.1+26.3" = _MAVq0aWF;
-        "default" = _MAVq0aWF;
+        "pkg-2.2.2+26.4" = _MV1of8JC;
+        "default" = _MV1of8JC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fabric-mail";

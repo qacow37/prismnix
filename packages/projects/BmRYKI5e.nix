@@ -71,6 +71,11 @@ let
             "file" = "minitools-1.1.5-26.3.jar";
             "hash" = "sha512-Lz3cVexEsJ08Ckpx8XAN8v6zK6OPqUrtE0as+bfiJOTrszOjXry99T+m+xGzRXgqTnOaWcbhZgffyudX4DpMag==";
         };
+        _7Gq98zuq = {
+            "id" = "7Gq98zuq";
+            "file" = "minitools-1.1.5-26.4.jar";
+            "hash" = "sha512-RX4Bk3rQc1CwqXzLpAG0p6l06xK8hyk7qOQ06t0fWeDvGJb8Amm7qtkbAAeuwI2R5LfLK5+Bf1fKK5Hka73lNg==";
+        };
     in {
         "aNSHBIdz" = _aNSHBIdz;
         "wRLbeOeR" = _wRLbeOeR;
@@ -86,6 +91,7 @@ let
         "sPYU2JWe" = _sPYU2JWe;
         "8i4Bbdg6" = _8i4Bbdg6;
         "pyVKevtJ" = _pyVKevtJ;
+        "7Gq98zuq" = _7Gq98zuq;
         "forge-1.20.1" = _9qkBxRjW;
         "forge-1.20.2" = _9qkBxRjW;
         "fabric-1.21.11" = _8i4Bbdg6;
@@ -94,6 +100,7 @@ let
         "fabric-26.1.2" = _b1lR4i7J;
         "fabric-26.2" = _sPYU2JWe;
         "fabric-26.3" = _pyVKevtJ;
+        "fabric-26.4" = _7Gq98zuq;
         "pkg-1.1.0" = _aNSHBIdz;
         "pkg-1.1.1" = _wRLbeOeR;
         "pkg-1.1.2" = _YukJj6AN;
@@ -108,7 +115,8 @@ let
         "pkg-1.1.5-26.2" = _sPYU2JWe;
         "pkg-1.1.5-1.21.11" = _8i4Bbdg6;
         "pkg-1.1.5-26.3" = _pyVKevtJ;
-        "default" = _pyVKevtJ;
+        "pkg-1.1.5-26.4" = _7Gq98zuq;
+        "default" = _7Gq98zuq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minitools";

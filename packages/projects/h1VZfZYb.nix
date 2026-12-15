@@ -71,6 +71,26 @@ let
             "file" = "blue_depths DP v1.2.0 (26.3).zip";
             "hash" = "sha512-XftAtBx3U/qMuq7mO4mNzW459pZJAKMOuAmCXqyqQ4FSRRXUodRSEs4U8TPYu9IR5oR4I5Ke8Mxrl/rW2wPiww==";
         };
+        _6UTmLHMX = {
+            "id" = "6UTmLHMX";
+            "file" = "blue_depths DP v1.2.1 (1.21.11).zip";
+            "hash" = "sha512-ti5u6ruv/OcyJhHsXg/5yIgSKMIuYeXkqv5OMDar48O4zDlHswDjURvU1mkSgdEbK/c6j+sZ0RbXv8sV6o4l4g==";
+        };
+        _NmIvW5hk = {
+            "id" = "NmIvW5hk";
+            "file" = "blue_depths DP v1.2.1 (26.1.x).zip";
+            "hash" = "sha512-j8ivepHu3YUQyQPhfCBswLzjcVwcasQCKZnkf03oRwol8A1i5YQnp/zxyc6YLoxGRSGEl5s9JlPn+TnOvFmDBg==";
+        };
+        _tOimoWAz = {
+            "id" = "tOimoWAz";
+            "file" = "blue_depths DP v1.2.1 (26.2).zip";
+            "hash" = "sha512-AwBb2Y8OVVLVv5/h/HmTWi16MxdPYj/IVTe+OtET6xR30ffnkrHyhhdJf4IsDDDm1A1ythS5/VCsf3MoJpNjYw==";
+        };
+        _iAf5RqGA = {
+            "id" = "iAf5RqGA";
+            "file" = "blue_depths DP v1.2.1 (26.3).zip";
+            "hash" = "sha512-MzOY40jIddG6E5tpvMs6SJ8Woyp8Y3O/S3x0m7l4ifWs9cbcINmEVhuSEaa/Oxj/jQ29U+xrkCIlAmbYzJ6GGA==";
+        };
     in {
         "qo3zRDbY" = _qo3zRDbY;
         "Kj9OBqjp" = _Kj9OBqjp;
@@ -86,22 +106,26 @@ let
         "cXbdELh1" = _cXbdELh1;
         "TzW9MfrW" = _TzW9MfrW;
         "Yum9XybN" = _Yum9XybN;
+        "6UTmLHMX" = _6UTmLHMX;
+        "NmIvW5hk" = _NmIvW5hk;
+        "tOimoWAz" = _tOimoWAz;
+        "iAf5RqGA" = _iAf5RqGA;
         "datapack-1.21.9" = _h6RD8Kzl;
         "datapack-1.21.10" = _h6RD8Kzl;
-        "datapack-1.21.11" = _TzW9MfrW;
-        "datapack-26.1" = _D04uAkID;
-        "datapack-26.1.1" = _D04uAkID;
-        "datapack-26.1.2" = _D04uAkID;
-        "datapack-26.2" = _cXbdELh1;
-        "datapack-26.3" = _Yum9XybN;
+        "datapack-1.21.11" = _6UTmLHMX;
+        "datapack-26.1" = _NmIvW5hk;
+        "datapack-26.1.1" = _NmIvW5hk;
+        "datapack-26.1.2" = _NmIvW5hk;
+        "datapack-26.2" = _tOimoWAz;
+        "datapack-26.3" = _iAf5RqGA;
         "minecraft-1.21.9" = _h6RD8Kzl;
         "minecraft-1.21.10" = _h6RD8Kzl;
-        "minecraft-1.21.11" = _TzW9MfrW;
-        "minecraft-26.1" = _D04uAkID;
-        "minecraft-26.1.1" = _D04uAkID;
-        "minecraft-26.1.2" = _D04uAkID;
-        "minecraft-26.2" = _cXbdELh1;
-        "minecraft-26.3" = _Yum9XybN;
+        "minecraft-1.21.11" = _6UTmLHMX;
+        "minecraft-26.1" = _NmIvW5hk;
+        "minecraft-26.1.1" = _NmIvW5hk;
+        "minecraft-26.1.2" = _NmIvW5hk;
+        "minecraft-26.2" = _tOimoWAz;
+        "minecraft-26.3" = _iAf5RqGA;
         "pkg-1.0.0" = _qo3zRDbY;
         "pkg-1.0.1" = _Kj9OBqjp;
         "pkg-1.0.2" = _qTeDjeKK;
@@ -109,7 +133,8 @@ let
         "pkg-1.1.0" = _PIxdbiYB;
         "pkg-1.1.1" = _g7dhNG0F;
         "pkg-1.2.0" = _Yum9XybN;
-        "default" = _Yum9XybN;
+        "pkg-1.2.1" = _iAf5RqGA;
+        "default" = _iAf5RqGA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blue-depths-ocean-ecosystem-expansion-datapack";

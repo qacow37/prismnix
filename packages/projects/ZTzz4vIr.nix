@@ -121,6 +121,21 @@ let
             "file" = "OnePunchMan-fabric-26.3-2.9.1.jar";
             "hash" = "sha512-naiZWnPFtahc6mFXx4Elkpbcp6djMdfNTFcn64KVeoq3vyb4Sta/lcv3iIdKRq63BIGAKn0a7H7mUTZYVcZvFw==";
         };
+        _y890cEOU = {
+            "id" = "y890cEOU";
+            "file" = "OnePunchMan-neoforge-26.4-2.9.2.jar";
+            "hash" = "sha512-V0C/EVdKueyJAaKZvZ/3Pak/uukaTrmtfCNOZqE3KBTkc21zABL38gMcFJkn9WI0cxWdT20ykk/OmNUsA/I36A==";
+        };
+        _C0Dasnrf = {
+            "id" = "C0Dasnrf";
+            "file" = "OnePunchMan-forge-26.4-2.9.2.jar";
+            "hash" = "sha512-6r7cThFJtCsLLMkofKKCU9F3uHGyOMpkGkNTqa3ZcSWHoFQwmjdOOs4n9bRNqvELGhP8fvW3A5sValmV8mNCRw==";
+        };
+        _CnuwfiRX = {
+            "id" = "CnuwfiRX";
+            "file" = "OnePunchMan-fabric-26.4-2.9.2.jar";
+            "hash" = "sha512-j9Jy5smR4YbuSn6jTsbx2tcQl3zo/AJ4ws9wyzJIgrnxwMcAfG3si3W+trlmORwu3PEnS6Cg1kgyJLGesxHPNQ==";
+        };
     in {
         "8yBWsliu" = _8yBWsliu;
         "hp3PyV0d" = _hp3PyV0d;
@@ -146,6 +161,9 @@ let
         "Qhji2QEi" = _Qhji2QEi;
         "dMSIu7jL" = _dMSIu7jL;
         "xC3JsaAM" = _xC3JsaAM;
+        "y890cEOU" = _y890cEOU;
+        "C0Dasnrf" = _C0Dasnrf;
+        "CnuwfiRX" = _CnuwfiRX;
         "forge-1.20.1" = _8yBWsliu;
         "forge-1.20.2" = _NDQo91bj;
         "forge-1.20.4" = _hQfcoceC;
@@ -156,6 +174,7 @@ let
         "forge-1.21.11" = _2AopCILQ;
         "forge-26.1.2" = _GA7tjVJm;
         "forge-26.3" = _Qhji2QEi;
+        "forge-26.4" = _C0Dasnrf;
         "fabric-1.20.1" = _hp3PyV0d;
         "fabric-1.20.2" = _zqyTX4zm;
         "fabric-1.20.4" = _eTvL3zTS;
@@ -165,11 +184,13 @@ let
         "fabric-1.21.11" = _6Cr33wek;
         "fabric-26.1.2" = _8qLXu9uZ;
         "fabric-26.3" = _xC3JsaAM;
+        "fabric-26.4" = _CnuwfiRX;
         "neoforge-1.21.10" = _1N2l7O6s;
         "neoforge-1.21.1" = _GcVpjomN;
         "neoforge-1.21.11" = _eO9OzLf5;
         "neoforge-26.1.2" = _q7h3hF4k;
         "neoforge-26.3" = _dMSIu7jL;
+        "neoforge-26.4" = _y890cEOU;
         "pkg-2.6.7" = _8yBWsliu;
         "pkg-1.6.4" = _hp3PyV0d;
         "pkg-2.6.8" = _NDQo91bj;
@@ -190,7 +211,8 @@ let
         "pkg-2.8.0" = _GA7tjVJm;
         "pkg-2.9.0" = _q7h3hF4k;
         "pkg-2.9.1" = _xC3JsaAM;
-        "default" = _xC3JsaAM;
+        "pkg-2.9.2" = _CnuwfiRX;
+        "default" = _CnuwfiRX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saitama-onepunchman";

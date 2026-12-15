@@ -361,6 +361,16 @@ let
             "file" = "athena-4.8.0.jar";
             "hash" = "sha512-X38QFpMz71fmPUUDWixe0j4+q9+dyVPQ/aiLZBBPRKXDCSQfojVN/d1PuAjKLN02GwF8kKnOyj8IQ2f5maI9Bg==";
         };
+        _npsbpB9X = {
+            "id" = "npsbpB9X";
+            "file" = "athena-4.9.0.jar";
+            "hash" = "sha512-ApRa24nRCYeybalPnxrU4VfrDJo7ZcS3NLbkTerJlLaArS7IS/74V/Qbo0g11s5OMEqisDDSoPLsQLRN067mVQ==";
+        };
+        _sX09cMwU = {
+            "id" = "sX09cMwU";
+            "file" = "athena-4.9.0.jar";
+            "hash" = "sha512-6I1MFJNxZ2hpjoxahoAiMjFiR4GEQNOI4GvqUkYu9hU8oLWX+zf4w3PB4374h0rBhEaWokUlgUudwaZ07qqFSw==";
+        };
     in {
         "dxZQV97U" = _dxZQV97U;
         "76HApCSr" = _76HApCSr;
@@ -434,6 +444,8 @@ let
         "u2kEyLPY" = _u2kEyLPY;
         "H9DmMh8q" = _H9DmMh8q;
         "TQiPk7t8" = _TQiPk7t8;
+        "npsbpB9X" = _npsbpB9X;
+        "sX09cMwU" = _sX09cMwU;
         "fabric-1.19.4" = _GNLJY6WG;
         "fabric-1.20" = _nda7Pvej;
         "fabric-1.20.1" = _mXJWSwbJ;
@@ -450,6 +462,7 @@ let
         "fabric-26.1.1" = _MGZK9EyG;
         "fabric-26.1.2" = _MGZK9EyG;
         "fabric-26.3" = _TQiPk7t8;
+        "fabric-26.4" = _sX09cMwU;
         "forge-1.19.4" = _ZuvToK9K;
         "forge-1.20" = _uL0Wr3Us;
         "forge-1.20.1" = _DULOQFj7;
@@ -469,6 +482,7 @@ let
         "neoforge-26.1.1" = _8KRMFzZ7;
         "neoforge-26.1.2" = _8KRMFzZ7;
         "neoforge-26.3" = _H9DmMh8q;
+        "neoforge-26.4" = _npsbpB9X;
         "pkg-1.0.0" = _76HApCSr;
         "pkg-2.0.0" = _ZuvToK9K;
         "pkg-3.0.0" = _X6GdUrpW;
@@ -503,7 +517,8 @@ let
         "pkg-4.7.4" = _oWS0A5Ee;
         "pkg-4.7.5" = _u2kEyLPY;
         "pkg-4.8.0" = _TQiPk7t8;
-        "default" = _TQiPk7t8;
+        "pkg-4.9.0" = _sX09cMwU;
+        "default" = _sX09cMwU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "athena-ctm";

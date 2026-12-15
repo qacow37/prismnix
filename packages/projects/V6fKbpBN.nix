@@ -466,6 +466,16 @@ let
             "file" = "integrated_api-neoforge-26.3-1.10.1.jar";
             "hash" = "sha512-+flJdCAhnFxXWbhsyZTf+KLOvyUuX1YrS9j7eYRVtEI/IWo1MUJNWl5Fuwhyl2dRtAwjnv3+H0kcGmOV9OuUuA==";
         };
+        _VUtTDpvt = {
+            "id" = "VUtTDpvt";
+            "file" = "integrated_api-neoforge-26.4-1.10.1.jar";
+            "hash" = "sha512-PZoNgcTovBNAY7Kbap/X22FxMNE+IEqYe85dYglFARmw61IS56GNl4RhVkgqYd66CNJIK5alBGbPxDIXvwRgbw==";
+        };
+        _RpHR08Ov = {
+            "id" = "RpHR08Ov";
+            "file" = "integrated_api-fabric-26.4-1.10.1.jar";
+            "hash" = "sha512-+hyrkNx1g7Y68EN4P20HTBWUP+EG++vapACsNddo2S/Ckrohf3VSjGiDgt/2B9XLL7rOaGlR/ZXviNkTg40iuA==";
+        };
     in {
         "5yc2hrVB" = _5yc2hrVB;
         "Lb2zpmc5" = _Lb2zpmc5;
@@ -560,6 +570,8 @@ let
         "LU3NquSm" = _LU3NquSm;
         "fDrXg7NL" = _fDrXg7NL;
         "B3VaMddX" = _B3VaMddX;
+        "VUtTDpvt" = _VUtTDpvt;
+        "RpHR08Ov" = _RpHR08Ov;
         "forge-1.20.1" = _JJrPQ92w;
         "forge-1.19.2" = _hI0NwMYj;
         "forge-1.18.2" = _YBzhebMF;
@@ -571,6 +583,7 @@ let
         "fabric-26.1.2" = _RdMaAOUB;
         "fabric-26.2" = _xbFfxiui;
         "fabric-26.3" = _CWgjuYuN;
+        "fabric-26.4" = _RpHR08Ov;
         "neoforge-1.20.1" = _56sc1bo2;
         "neoforge-1.21.1" = _wXucvJM3;
         "neoforge-26.2" = _fDrXg7NL;
@@ -578,6 +591,7 @@ let
         "neoforge-26.1.1" = _LU3NquSm;
         "neoforge-26.1.2" = _LU3NquSm;
         "neoforge-26.3" = _B3VaMddX;
+        "neoforge-26.4" = _VUtTDpvt;
         "pkg-1.3.0+1.20.1-forge" = _5yc2hrVB;
         "pkg-1.3.0+1.20.1-fabric" = _Lb2zpmc5;
         "pkg-1.2.7" = _7SGUUzlW;
@@ -623,8 +637,8 @@ let
         "pkg-1.9.1" = _Pt3ikLE2;
         "pkg-1.9.2" = _omqOTnsF;
         "pkg-1.10.0" = _UBJElszH;
-        "pkg-1.10.1" = _B3VaMddX;
-        "default" = _B3VaMddX;
+        "pkg-1.10.1" = _RpHR08Ov;
+        "default" = _RpHR08Ov;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-api";
