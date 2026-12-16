@@ -116,6 +116,11 @@ let
             "file" = "[NeoForge]AdAstraTools2.0.5 - 1.20.4.jar";
             "hash" = "sha512-lCqi0HKyHSxC8bLMikZQDLGDfJg1X5n893Xt/HrKlS0zqLdSW7N+gw3rUKsSHTiwDHzVYMAgWB6Wp+tTd5yNbw==";
         };
+        _azULQWh0 = {
+            "id" = "azULQWh0";
+            "file" = "[Forge]AdAstraTools2.0.6 - 1.20.1.jar";
+            "hash" = "sha512-UtTLEboWrIpLvO8MXSGD9u3P5bmcEga5Qtcc+ct+f014zHJu+y/Sca4jiOuT+BOlFA6gd6X/GkuygBp1R78+hA==";
+        };
     in {
         "mMUcoNIV" = _mMUcoNIV;
         "imXvHvgU" = _imXvHvgU;
@@ -140,7 +145,8 @@ let
         "LtIcUjFd" = _LtIcUjFd;
         "SC9jVw2D" = _SC9jVw2D;
         "RaNBTpkN" = _RaNBTpkN;
-        "forge-1.20.1" = _SC9jVw2D;
+        "azULQWh0" = _azULQWh0;
+        "forge-1.20.1" = _azULQWh0;
         "neoforge-1.20.4" = _RaNBTpkN;
         "pkg-1.0" = _mMUcoNIV;
         "pkg-1.1" = _imXvHvgU;
@@ -158,7 +164,8 @@ let
         "pkg-2.0.3" = _xgxg0htQ;
         "pkg-2.0.4" = _LtIcUjFd;
         "pkg-2.0.5" = _RaNBTpkN;
-        "default" = _RaNBTpkN;
+        "pkg-2.0.6" = _azULQWh0;
+        "default" = _azULQWh0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ad-astra-tools";

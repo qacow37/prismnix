@@ -1061,6 +1061,26 @@ let
             "file" = "industrialforegoing-1.21-3.6.40.jar";
             "hash" = "sha512-3oGtt5LLHF13XvGkI9G+2DnUP/FxUkK1l39eg7kd+SStwDUnpSmKGFvm9sccgfz0TheGhQJXMkvRgmHlNNAdQg==";
         };
+        _crInacli = {
+            "id" = "crInacli";
+            "file" = "industrialforegoing-26.1.2-3.7.1.jar";
+            "hash" = "sha512-92hYEhKnfjASegSNRZ+4/i9H6CVabXo8tY8yoebA7ntHasghOYuPgaIvTbOHWm63aWNwSlUz6Hg8Djwr/IogMQ==";
+        };
+        _aqhqM3UL = {
+            "id" = "aqhqM3UL";
+            "file" = "industrialforegoing-26.1.2-3.7.2.jar";
+            "hash" = "sha512-NfTeJMcFXb2qrI+xczVjYiKhUxBrz9uLs2ogpzgg9RxlY31qvmdmbR4rzJyZ2jYN5EFRIZ0oiq3lJM0hEvjL8Q==";
+        };
+        _pbwMDevX = {
+            "id" = "pbwMDevX";
+            "file" = "industrialforegoing-26.1.2-3.7.3.jar";
+            "hash" = "sha512-NxCiW01B8dRuM0Z9ds2Q/k3x8DKDtA/aLKmXhERS5DPlrR1lYHcMFmAtw76u83vK1yFa8xs7ovYb1d62N7+c1g==";
+        };
+        _EFy5lA40 = {
+            "id" = "EFy5lA40";
+            "file" = "industrialforegoing-26.1.2-3.7.4.jar";
+            "hash" = "sha512-k7Si+0QOcyA5Mu6OhNhzgCSdwxXFts3aPHEd0/ZPErZKgwqwYNRZY8YBxbdlz6Idj+Cb/juioKWuI4Ts8lkABg==";
+        };
     in {
         "uQMXwRUQ" = _uQMXwRUQ;
         "W73vX2vm" = _W73vX2vm;
@@ -1274,6 +1294,10 @@ let
         "7otXKx1D" = _7otXKx1D;
         "5AvbNHYU" = _5AvbNHYU;
         "6gPw1w5Z" = _6gPw1w5Z;
+        "crInacli" = _crInacli;
+        "aqhqM3UL" = _aqhqM3UL;
+        "pbwMDevX" = _pbwMDevX;
+        "EFy5lA40" = _EFy5lA40;
         "forge-1.11.2" = _JJ3spJ5m;
         "forge-1.12" = _iBvhcxXv;
         "forge-1.12.1" = _iBvhcxXv;
@@ -1291,6 +1315,7 @@ let
         "forge-1.20.1" = _5AvbNHYU;
         "neoforge-1.21" = _6gPw1w5Z;
         "neoforge-1.21.1" = _6gPw1w5Z;
+        "neoforge-26.1.2" = _EFy5lA40;
         "pkg-0.1.0-BETA" = _uQMXwRUQ;
         "pkg-0.2.0-BETA" = _W73vX2vm;
         "pkg-0.2.0-BETA-6" = _K86YEZxx;
@@ -1502,7 +1527,11 @@ let
         "pkg-1.21-3.6.39" = _7otXKx1D;
         "pkg-1.20.1-3.5.28" = _5AvbNHYU;
         "pkg-1.21-3.6.40" = _6gPw1w5Z;
-        "default" = _6gPw1w5Z;
+        "pkg-26.1.2-3.7.1" = _crInacli;
+        "pkg-26.1.2-3.7.2" = _aqhqM3UL;
+        "pkg-26.1.2-3.7.3" = _pbwMDevX;
+        "pkg-26.1.2-3.7.4" = _EFy5lA40;
+        "default" = _EFy5lA40;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "industrial-foregoing";

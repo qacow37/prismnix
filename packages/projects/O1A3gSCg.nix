@@ -396,6 +396,11 @@ let
             "file" = "marvelores-1.0.3-26.4.jar";
             "hash" = "sha512-llzXTXWRJ4znBqrJQCTYz5a9KIsKSFW/vdimp0um8zZz3LGXM3KjvPzJN7CZOcq69GBIf8pFFFFbkKzHWbw4pQ==";
         };
+        _QU2beaGT = {
+            "id" = "QU2beaGT";
+            "file" = "marvelores-1.0.4-26.3.jar";
+            "hash" = "sha512-qiCsFp+AvFUOzr1MCOT1kzy+7vlpIsJqwzlgKDEQjOxnjfCm1EdFY1Qgh+e7WbimnphNhpQvkbNhtRTlvfVe3g==";
+        };
     in {
         "6jqIWOqd" = _6jqIWOqd;
         "NW2EJrfq" = _NW2EJrfq;
@@ -476,6 +481,7 @@ let
         "CDChAW4d" = _CDChAW4d;
         "rZZFsDpN" = _rZZFsDpN;
         "un65xVVv" = _un65xVVv;
+        "QU2beaGT" = _QU2beaGT;
         "fabric-1.21" = _hatV3h7Y;
         "fabric-1.21.1" = _CDChAW4d;
         "fabric-1.21.2" = _hatV3h7Y;
@@ -492,7 +498,7 @@ let
         "fabric-26.1.1" = _GOTinXrf;
         "fabric-26.1.2" = _GOTinXrf;
         "fabric-26.2" = _x5yijFXv;
-        "fabric-26.3" = _rZZFsDpN;
+        "fabric-26.3" = _QU2beaGT;
         "fabric-26.4" = _un65xVVv;
         "quilt-1.21" = _hatV3h7Y;
         "quilt-1.21.1" = _CDChAW4d;
@@ -510,7 +516,7 @@ let
         "quilt-26.1.1" = _GOTinXrf;
         "quilt-26.1.2" = _GOTinXrf;
         "quilt-26.2" = _x5yijFXv;
-        "quilt-26.3" = _rZZFsDpN;
+        "quilt-26.3" = _QU2beaGT;
         "quilt-26.4" = _un65xVVv;
         "forge-1.20.1" = _8aXNUVmw;
         "neoforge-1.21.1" = _TTQ2qqJg;
@@ -571,7 +577,8 @@ let
         "pkg-1.0.0-1.21.1-neoforge" = _TTQ2qqJg;
         "pkg-1.0.0-1.21.1" = _CDChAW4d;
         "pkg-1.0.3-26.4" = _un65xVVv;
-        "default" = _un65xVVv;
+        "pkg-1.0.4-26.3" = _QU2beaGT;
+        "default" = _QU2beaGT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "marvelores";

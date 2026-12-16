@@ -716,6 +716,11 @@ let
             "file" = "lambdynamiclights-4.14.0+26.4.jar";
             "hash" = "sha512-n6tm/mj/D2HM1NGxnpJu1zC+H6jrRVdt8OBj2HwTrjqkCaCB/TqsWZ6hC2Wo9cQr3oCfel47Jm4O3ubMozCNSw==";
         };
+        _i3VUuG4o = {
+            "id" = "i3VUuG4o";
+            "file" = "lambdynamiclights-4.14.1+26.4.jar";
+            "hash" = "sha512-n1LkltiYae8j0wf5pwdLq1R4aL7edQ7fkmVy7Ocf1od8fMcAhWyTNgeQmKD3XA7NygwB0gF1/1RtRzvF+DDYnA==";
+        };
     in {
         "YuZK7F05" = _YuZK7F05;
         "kaKDsLxl" = _kaKDsLxl;
@@ -860,6 +865,7 @@ let
         "mE0BPty8" = _mE0BPty8;
         "psn1Sf1S" = _psn1Sf1S;
         "eqaJwZxq" = _eqaJwZxq;
+        "i3VUuG4o" = _i3VUuG4o;
         "fabric-1.16.2" = _hKXQNf9z;
         "fabric-1.16.3" = _hKXQNf9z;
         "fabric-1.16.4" = _hKXQNf9z;
@@ -930,7 +936,7 @@ let
         "fabric-26.2-rc-2" = _ZSDGIboY;
         "fabric-26.2" = _mE0BPty8;
         "fabric-26.3" = _psn1Sf1S;
-        "fabric-26.4" = _eqaJwZxq;
+        "fabric-26.4" = _i3VUuG4o;
         "quilt-1.17" = _zhBXhMhZ;
         "quilt-1.17.1" = _zhBXhMhZ;
         "quilt-1.18" = _zhBXhMhZ;
@@ -993,7 +999,7 @@ let
         "quilt-26.2-rc-2" = _ZSDGIboY;
         "quilt-26.2" = _mE0BPty8;
         "quilt-26.3" = _psn1Sf1S;
-        "quilt-26.4" = _eqaJwZxq;
+        "quilt-26.4" = _i3VUuG4o;
         "neoforge-1.21" = _bOIG2u1l;
         "neoforge-1.21.1" = _bOIG2u1l;
         "neoforge-1.21.5" = _1DmwErAj;
@@ -1020,7 +1026,7 @@ let
         "neoforge-26.2-rc-2" = _ZSDGIboY;
         "neoforge-26.2" = _mE0BPty8;
         "neoforge-26.3" = _psn1Sf1S;
-        "neoforge-26.4" = _eqaJwZxq;
+        "neoforge-26.4" = _i3VUuG4o;
         "pkg-1.3.2" = _YuZK7F05;
         "pkg-1.3.3+1.16" = _kaKDsLxl;
         "pkg-1.3.4+1.16" = _hKXQNf9z;
@@ -1164,7 +1170,8 @@ let
         "pkg-4.12.5+26.2" = _mE0BPty8;
         "pkg-4.13.1+26.3" = _psn1Sf1S;
         "pkg-4.14.0+26.4" = _eqaJwZxq;
-        "default" = _eqaJwZxq;
+        "pkg-4.14.1+26.4" = _i3VUuG4o;
+        "default" = _i3VUuG4o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lambdynamiclights";

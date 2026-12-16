@@ -1206,6 +1206,16 @@ let
             "file" = "eslium-4.10.2-alpha+26.4.1-rc-1.jar";
             "hash" = "sha512-ldy+ww8QhU7vWhb8fuWSpDUj483tpmOCmtw2XgszpR39acE3g4ZMCccnjJmS76WFEyT4rNs6rlXbKrqsn+W3Ag==";
         };
+        _Hhxb4FDn = {
+            "id" = "Hhxb4FDn";
+            "file" = "eslium-4.10.2-alpha+26.4.1-rc-2.jar";
+            "hash" = "sha512-6DDekGEMY3Boe3KAadoo1LduprCJvbLMYRvU2OFfAxoa1bHESnVomhlMDnr/tZMxnl3iq1QWfXBtLDxRedqj+g==";
+        };
+        _7WfErJWw = {
+            "id" = "7WfErJWw";
+            "file" = "eslium-4.10.2-alpha+26.4.1-rc-3.jar";
+            "hash" = "sha512-HZay56qyiAti3fJjczorxbkjVjDMqdzMDSCj9+vvxuO2lkXGdOYeZL3EWz9S0QaBDHvUoap7T4w+RFuUBIIBAQ==";
+        };
     in {
         "hMlp9vbD" = _hMlp9vbD;
         "Ki5T6AaR" = _Ki5T6AaR;
@@ -1448,6 +1458,8 @@ let
         "rCcr1nmE" = _rCcr1nmE;
         "e3tQzcEk" = _e3tQzcEk;
         "KLZi0cVr" = _KLZi0cVr;
+        "Hhxb4FDn" = _Hhxb4FDn;
+        "7WfErJWw" = _7WfErJWw;
         "fabric-1.21.5" = _ainaPx3P;
         "fabric-1.21" = _llQsTxnx;
         "fabric-1.21.1" = _llQsTxnx;
@@ -1492,6 +1504,8 @@ let
         "fabric-26.4-rc-2" = _6VY7TNpj;
         "fabric-26.4" = _e3tQzcEk;
         "fabric-26.4.1-rc-1" = _KLZi0cVr;
+        "fabric-26.4.1-rc-2" = _Hhxb4FDn;
+        "fabric-26.4.1-rc-3" = _7WfErJWw;
         "quilt-1.21" = _llQsTxnx;
         "quilt-1.21.1" = _llQsTxnx;
         "quilt-1.21.2" = _EIVTgfb2;
@@ -1536,6 +1550,8 @@ let
         "quilt-26.4-rc-2" = _6VY7TNpj;
         "quilt-26.4" = _e3tQzcEk;
         "quilt-26.4.1-rc-1" = _KLZi0cVr;
+        "quilt-26.4.1-rc-2" = _Hhxb4FDn;
+        "quilt-26.4.1-rc-3" = _7WfErJWw;
         "forge-26.1" = _KNnnR9F0;
         "forge-26.1.1" = _KNnnR9F0;
         "forge-26.1.2" = _KNnnR9F0;
@@ -1567,6 +1583,8 @@ let
         "forge-26.4-rc-2" = _6VY7TNpj;
         "forge-26.4" = _e3tQzcEk;
         "forge-26.4.1-rc-1" = _KLZi0cVr;
+        "forge-26.4.1-rc-2" = _Hhxb4FDn;
+        "forge-26.4.1-rc-3" = _7WfErJWw;
         "neoforge-26.1" = _KNnnR9F0;
         "neoforge-26.1.1" = _KNnnR9F0;
         "neoforge-26.1.2" = _KNnnR9F0;
@@ -1598,6 +1616,8 @@ let
         "neoforge-26.4-rc-2" = _6VY7TNpj;
         "neoforge-26.4" = _e3tQzcEk;
         "neoforge-26.4.1-rc-1" = _KLZi0cVr;
+        "neoforge-26.4.1-rc-2" = _Hhxb4FDn;
+        "neoforge-26.4.1-rc-3" = _7WfErJWw;
         "pkg-0.0.0" = _hMlp9vbD;
         "pkg-0.1.0" = _Ki5T6AaR;
         "pkg-0.2.0" = _Glu3LsG3;
@@ -1654,8 +1674,8 @@ let
         "pkg-4.9.0" = _mskT2iH9;
         "pkg-4.10.0-alpha" = _QBozfy1g;
         "pkg-4.10.1-alpha" = _rSOOMCCw;
-        "pkg-4.10.2-alpha" = _KLZi0cVr;
-        "default" = _KLZi0cVr;
+        "pkg-4.10.2-alpha" = _7WfErJWw;
+        "default" = _7WfErJWw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eslium";

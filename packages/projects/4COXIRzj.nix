@@ -271,6 +271,16 @@ let
             "file" = "borislib-4.0.1+26.3.jar";
             "hash" = "sha512-zTL38yBCa+5WaHB0kQFfIArMUe7vkLwe8WRSSkmgmeOeePL1e3P5qI8XzJsz6ZbNB+NsR07LLrbi9rA4GfNL3A==";
         };
+        _RZ2BQhmC = {
+            "id" = "RZ2BQhmC";
+            "file" = "borislib-4.1.0+26.4.jar";
+            "hash" = "sha512-fpiCZex2O0XJVctIhvGZTyPd7AkE833h4rwammkE6WIgzjVKt50kaMU6yyxSFpfnP/kpz4sxE/i4VQR8ljAaIA==";
+        };
+        _YKcck0z6 = {
+            "id" = "YKcck0z6";
+            "file" = "borislib-4.1.1+26.4.jar";
+            "hash" = "sha512-+IFDvry87IOtb1k95dxy+h2XRa/m1en6ssVkKXrLIYfqFZ4jNuC1+GlddpyuvwzaQHZgKgkifubQRPfzIvxO4A==";
+        };
     in {
         "B0nC9CWe" = _B0nC9CWe;
         "214QtHNW" = _214QtHNW;
@@ -326,6 +336,8 @@ let
         "tJJuuorP" = _tJJuuorP;
         "e8QPzyzD" = _e8QPzyzD;
         "cnc17q3j" = _cnc17q3j;
+        "RZ2BQhmC" = _RZ2BQhmC;
+        "YKcck0z6" = _YKcck0z6;
         "fabric-1.21.8" = _214QtHNW;
         "fabric-1.21.9" = _GFzoONwj;
         "fabric-1.21.10" = _TXiSNHyC;
@@ -336,6 +348,7 @@ let
         "fabric-26.2-rc-1" = _x5QT2PgA;
         "fabric-26.2" = _e67uylhC;
         "fabric-26.3" = _cnc17q3j;
+        "fabric-26.4" = _YKcck0z6;
         "pkg-1.0.1+1.21.8" = _B0nC9CWe;
         "pkg-1.0.2+1.21.8" = _214QtHNW;
         "pkg-1.0.2+1.21.9-ALPHA" = _GFzoONwj;
@@ -390,7 +403,9 @@ let
         "pkg-4.0.0+26.3-ALPHA.2" = _tJJuuorP;
         "pkg-4.0.0+26.3" = _e8QPzyzD;
         "pkg-4.0.1+26.3" = _cnc17q3j;
-        "default" = _cnc17q3j;
+        "pkg-4.1.0+26.4" = _RZ2BQhmC;
+        "pkg-4.1.1+26.4" = _YKcck0z6;
+        "default" = _YKcck0z6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boris-lib";

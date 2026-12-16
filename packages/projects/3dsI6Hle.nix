@@ -441,6 +441,56 @@ let
             "file" = "stormiespiders-forge-1.20.1-3.3.1.jar";
             "hash" = "sha512-5mlIJT2vm1+3ohITl6leLF/vmGb7/FFvsAgTAOneu5231aODEE7uqnrLJl2JBmXohbon7Ohb/m+7r1y2WHH75A==";
         };
+        _xd8YniQd = {
+            "id" = "xd8YniQd";
+            "file" = "stormiespiders-fabric-26.4-3.3.3.jar";
+            "hash" = "sha512-7lSPOc2ZcA0KPyHbd+1Rc33q/rJKUPGjs/N8SNn0bV81Al/O8D3HFGS7AtjLdulZYQMmkU8NQDR+jbVdWAKi0A==";
+        };
+        _shJUrbYo = {
+            "id" = "shJUrbYo";
+            "file" = "stormiespiders-neoforge-26.4-3.3.3.jar";
+            "hash" = "sha512-NPXe4EUgroZdxKGGAZtFYqrHKdz6EJpD9gCHyw62udUquvI5Hcl6EmtBshNr6QEhBusgJwvtTznmOLWPPh9iUQ==";
+        };
+        _rXVDOFVt = {
+            "id" = "rXVDOFVt";
+            "file" = "stormiespiders-fabric-26.3-3.3.3.jar";
+            "hash" = "sha512-7iLtGlL6lgjDS8j+o7H4jiDc74dEjY5K8S/f8JiHF4Q7bc7coLTbm6/rWGu50+rg1A7SUo4AWx81PO8s+/LQ/Q==";
+        };
+        _6OJXGuwe = {
+            "id" = "6OJXGuwe";
+            "file" = "stormiespiders-neoforge-26.3-3.3.3.jar";
+            "hash" = "sha512-8RHwSTBxu/VDGepjrq1hvZvKUalgfBffAagZOuWn9zMygIp5C4irUX2kFmHhuOZhAxRHvzrKnhbjN3sSWeI8nw==";
+        };
+        _qsfsyDYv = {
+            "id" = "qsfsyDYv";
+            "file" = "stormiespiders-fabric-1.20.1-3.3.3.jar";
+            "hash" = "sha512-n0OCosU3B7T2Cc/yYmE3YX+pQQRqVz/gbZA70NEW5M7XBlIJfGRyjOZMoMIMZcpMIEO8Vb0Q/FnhvsLouXktzQ==";
+        };
+        _tCJ1jU05 = {
+            "id" = "tCJ1jU05";
+            "file" = "stormiespiders-forge-1.20.1-3.3.3.jar";
+            "hash" = "sha512-30PVQGVBfmDqb7c/MAkTMGeRCwDt5VeKC1YkY3WOb0kualujWZhoR/TVAmOn+DIBv8DiIKllKHgAS1+uE2Z9KQ==";
+        };
+        _XGdUYZoh = {
+            "id" = "XGdUYZoh";
+            "file" = "stormiespiders-fabric-1.21.11-3.3.3.jar";
+            "hash" = "sha512-+I9cvcH+bJCIqoNhklX/diQ9QwxIO+mf9g8VvcN15AdrYrHYI6lU2bNhWG1isLpGABl/teKC5H6DV60YmRQfVg==";
+        };
+        _oALFlBsU = {
+            "id" = "oALFlBsU";
+            "file" = "stormiespiders-fabric-1.21.1-3.3.3.jar";
+            "hash" = "sha512-laEQ/0rhFey27Nav5/tDlq8ZpXUJ36yzydkxdt5buvsYGlF1SxhRn7QtHC6VCaABBPOAyXxIwWgSA85S3/LsIA==";
+        };
+        _FTCwYD9x = {
+            "id" = "FTCwYD9x";
+            "file" = "stormiespiders-neoforge-1.21.11-3.3.3.jar";
+            "hash" = "sha512-hoq4hjnXI5llQhy7/ebkj3O5DavrWVHutxRyhYlzjSWQMTi+eUwMARYyzK3HpAvAlAZ7HHGfFESXhFuGnE4aOw==";
+        };
+        _IIHKr914 = {
+            "id" = "IIHKr914";
+            "file" = "stormiespiders-neoforge-1.21.1-3.3.3.jar";
+            "hash" = "sha512-kgjtM9xiC8w/VdFngUZgAee8rQ0kNWb2yhTT3FddW3A55JM5+KMN44pphST5toddy7BUXCXXfu38B83EcBk5FA==";
+        };
     in {
         "aSvlk3DT" = _aSvlk3DT;
         "VGmFg2DD" = _VGmFg2DD;
@@ -530,32 +580,44 @@ let
         "xVN3VBar" = _xVN3VBar;
         "4vZdn3YN" = _4vZdn3YN;
         "ByWkmSbT" = _ByWkmSbT;
+        "xd8YniQd" = _xd8YniQd;
+        "shJUrbYo" = _shJUrbYo;
+        "rXVDOFVt" = _rXVDOFVt;
+        "6OJXGuwe" = _6OJXGuwe;
+        "qsfsyDYv" = _qsfsyDYv;
+        "tCJ1jU05" = _tCJ1jU05;
+        "XGdUYZoh" = _XGdUYZoh;
+        "oALFlBsU" = _oALFlBsU;
+        "FTCwYD9x" = _FTCwYD9x;
+        "IIHKr914" = _IIHKr914;
         "fabric-1.21.10" = _Xto06R6s;
         "fabric-1.20.4" = _NAPhbmtd;
         "fabric-1.21.4" = _WlKCFI0y;
         "fabric-1.21.5" = _La6hOA8x;
         "fabric-1.21.8" = _7wy1Cdxz;
-        "fabric-1.21.1" = _GjwV1A09;
-        "fabric-1.21.11" = _W1wxciJZ;
+        "fabric-1.21.1" = _oALFlBsU;
+        "fabric-1.21.11" = _XGdUYZoh;
         "fabric-26.1" = _QnTdj2eT;
         "fabric-26.1.1" = _QnTdj2eT;
         "fabric-26.1.2" = _QnTdj2eT;
-        "fabric-1.20.1" = _4vZdn3YN;
+        "fabric-1.20.1" = _qsfsyDYv;
         "fabric-26.2" = _QluYsThE;
-        "fabric-26.3" = _jTOAPFV5;
+        "fabric-26.3" = _rXVDOFVt;
+        "fabric-26.4" = _xd8YniQd;
         "neoforge-1.21.10" = _NX6j0yzr;
         "neoforge-1.20.4" = _C41oyjKT;
         "neoforge-1.21.4" = _a8mEH7Qf;
         "neoforge-1.21.5" = _CTyxjik9;
         "neoforge-1.21.8" = _bevX2ZhQ;
-        "neoforge-1.21.1" = _66uh8Po8;
-        "neoforge-1.21.11" = _xVN3VBar;
+        "neoforge-1.21.1" = _IIHKr914;
+        "neoforge-1.21.11" = _FTCwYD9x;
         "neoforge-26.1" = _pjnVh141;
         "neoforge-26.1.1" = _pjnVh141;
         "neoforge-26.1.2" = _pjnVh141;
         "neoforge-26.2" = _Vpg1GvVz;
-        "neoforge-26.3" = _qwGESimf;
-        "forge-1.20.1" = _ByWkmSbT;
+        "neoforge-26.3" = _6OJXGuwe;
+        "neoforge-26.4" = _shJUrbYo;
+        "forge-1.20.1" = _tCJ1jU05;
         "pkg-3.0.0" = _VGmFg2DD;
         "pkg-3.0.0-fabric" = _asKYEJbA;
         "pkg-3.0.0-neoforge" = _3RhpwV16;
@@ -576,7 +638,10 @@ let
         "pkg-3.3.2-fabric" = _GjwV1A09;
         "pkg-3.3.2-neoforge" = _66uh8Po8;
         "pkg-3.3.1-forge" = _ByWkmSbT;
-        "default" = _ByWkmSbT;
+        "pkg-3.3.3-fabric" = _oALFlBsU;
+        "pkg-3.3.3-neoforge" = _IIHKr914;
+        "pkg-3.3.3-forge" = _tCJ1jU05;
+        "default" = _IIHKr914;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stormies-spiders";

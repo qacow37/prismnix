@@ -36,6 +36,11 @@ let
             "file" = "Clear Water.zip";
             "hash" = "sha512-kjU8g0atCmCwz/6ckGtTMB9ygesqv3bJcN6pqlzeOkWukqqeragTSZnjuQ53Wjx5nYU6Lqku3IHlgqj1GPRzzA==";
         };
+        _FnD8MxG8 = {
+            "id" = "FnD8MxG8";
+            "file" = "Clear Water.zip";
+            "hash" = "sha512-t5RqHgTvtIhaU/KTzi02ETLwHXvvWkCq8bzMPdyPAVKo6EWLLoBQ3cWNbcEgXrDBZBCBxHfX+XKIyqlabrX5kQ==";
+        };
     in {
         "iKmx4hpW" = _iKmx4hpW;
         "Xn0HbWem" = _Xn0HbWem;
@@ -44,6 +49,7 @@ let
         "ZzQ9a6Pw" = _ZzQ9a6Pw;
         "6YSXNkKy" = _6YSXNkKy;
         "CmR0Owb6" = _CmR0Owb6;
+        "FnD8MxG8" = _FnD8MxG8;
         "minecraft-1.21" = _iKmx4hpW;
         "minecraft-1.21.1" = _iKmx4hpW;
         "minecraft-1.21.2" = _iKmx4hpW;
@@ -61,6 +67,7 @@ let
         "minecraft-26.1.2" = _ZzQ9a6Pw;
         "minecraft-26.2" = _ZzQ9a6Pw;
         "minecraft-26.3" = _CmR0Owb6;
+        "minecraft-26.4" = _FnD8MxG8;
         "pkg-1.0.0" = _iKmx4hpW;
         "pkg-1.0.1" = _Xn0HbWem;
         "pkg-1.0.2" = _xrsIz4qX;
@@ -68,7 +75,8 @@ let
         "pkg-1.0.4" = _ZzQ9a6Pw;
         "pkg-1.0.5" = _6YSXNkKy;
         "pkg-1.0.6" = _CmR0Owb6;
-        "default" = _CmR0Owb6;
+        "pkg-1.0.7" = _FnD8MxG8;
+        "default" = _FnD8MxG8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clearwater";

@@ -31,6 +31,26 @@ let
             "file" = "autoswap-1.21.jar";
             "hash" = "sha512-LeFbrP0zKhaa8X57J5UDAHejLl3fnBXdxFd98kob+pqpiQxDfJcoZL+PYgkK7xXJayv6zn2pFa2stMJu/ClmCg==";
         };
+        _ceXXGnq7 = {
+            "id" = "ceXXGnq7";
+            "file" = "autoswap-1.21.4.jar";
+            "hash" = "sha512-7eO/p0dDwcNiv48QsYgimHS8IiW+MrTs0U6H04V8kTCgLhyv5PkyX7Z/Y/1uuIRXt41LZtDnMlNlIup00WqYBA==";
+        };
+        _gRVUEeBL = {
+            "id" = "gRVUEeBL";
+            "file" = "autoswap-1.21.8.jar";
+            "hash" = "sha512-70vSoE0+zsO7S1LFZ8t5AFdFHAglswOoIvUeFpNE0alp9tzv6EysVGXnb7zyHZ251wLJcrHCGC7Lox2p45KOtQ==";
+        };
+        _Kwr58coc = {
+            "id" = "Kwr58coc";
+            "file" = "autoswap-1.21.11.jar";
+            "hash" = "sha512-ESrOAK40ecfEpl4lrNkx+qrdzZhwP4KCrcBup5HuUerMJ3JyBUTQ65TzrLTPWLrRhFVNGk7wmngdalNFJ9rxxg==";
+        };
+        _qWidQIx6 = {
+            "id" = "qWidQIx6";
+            "file" = "autoswap-26.1.jar";
+            "hash" = "sha512-OKV1HAMzFuNbif6/NNzkY4X3ZORjqQxOVDhsRXgo9MqWW30sNzLUWJFA98Os9+M+DAaXeCpdD4e8jRNhFakmRg==";
+        };
     in {
         "K1q4Xz0e" = _K1q4Xz0e;
         "bc9ZCRNx" = _bc9ZCRNx;
@@ -38,16 +58,22 @@ let
         "k4q5HzkA" = _k4q5HzkA;
         "CzUuT6D3" = _CzUuT6D3;
         "hmOnYAkn" = _hmOnYAkn;
-        "fabric-1.21.4" = _CzUuT6D3;
-        "fabric-1.21.11" = _yVrB5JY2;
-        "fabric-26.1" = _k4q5HzkA;
+        "ceXXGnq7" = _ceXXGnq7;
+        "gRVUEeBL" = _gRVUEeBL;
+        "Kwr58coc" = _Kwr58coc;
+        "qWidQIx6" = _qWidQIx6;
+        "fabric-1.21.4" = _ceXXGnq7;
+        "fabric-1.21.11" = _Kwr58coc;
+        "fabric-26.1" = _qWidQIx6;
         "fabric-1.21" = _hmOnYAkn;
+        "fabric-1.21.8" = _gRVUEeBL;
         "pkg-1.0.0" = _K1q4Xz0e;
-        "pkg-1.21.11" = _yVrB5JY2;
-        "pkg-26.1" = _k4q5HzkA;
-        "pkg-1.21.4" = _CzUuT6D3;
+        "pkg-1.21.11" = _Kwr58coc;
+        "pkg-26.1" = _qWidQIx6;
+        "pkg-1.21.4" = _ceXXGnq7;
         "pkg-1.21" = _hmOnYAkn;
-        "default" = _hmOnYAkn;
+        "pkg-1.21.8" = _gRVUEeBL;
+        "default" = _qWidQIx6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autoswap-qol";

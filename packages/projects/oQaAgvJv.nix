@@ -101,6 +101,26 @@ let
             "file" = "applecrates-neoforge-1.21.11-9.0.4.jar";
             "hash" = "sha512-RxzB68DpwHes9XkvynDbmizoKIJHDDMez/qOVwsgliVVFHMHgCYRF7fVXl9R/5FgxaWCrsDPC9Y2jSU9/z7NtQ==";
         };
+        _X5d2ojgw = {
+            "id" = "X5d2ojgw";
+            "file" = "applecrates-neoforge-26.1-12.0.0.jar";
+            "hash" = "sha512-+WN+VFi8k0fBaSN0As7PlBuKWXVoHYNzbiFswnXGRk/PDSF9KyIPWoeJ7w44xJj2kZxygBr3jjOsXB57K/qjBA==";
+        };
+        _28mKAjRK = {
+            "id" = "28mKAjRK";
+            "file" = "applecrates-fabric-26.1-12.0.0.jar";
+            "hash" = "sha512-MHnJs5OmFtykO+ONAD1ZbcrF6SPVPbsnl4LaWbkN5tWAT+e+ByvS+Ao4iwqOnRIW37OlJ7pIitNIU71x/a6PxA==";
+        };
+        _3yx2g9Yc = {
+            "id" = "3yx2g9Yc";
+            "file" = "applecrates-neoforge-1.21.1-4.0.3.jar";
+            "hash" = "sha512-RTaoOba9fqHO5ECB5ANAyZxS85QDWMO5g3Cvk43ibeGU6wmkNju8qlRxdtW011mG0RU5c/yh47qto5KtNIsfZQ==";
+        };
+        _vdoWwRnh = {
+            "id" = "vdoWwRnh";
+            "file" = "applecrates-fabric-1.21.1-4.0.3-dev.jar";
+            "hash" = "sha512-9Om3lG+YPUjHzWDykZu7hQ8vJL3CiNPHqbovqjM7a4obQbZswB694KQVAcTXNfvgyPEuN6naek8dy+u9uAkVGg==";
+        };
     in {
         "NZVeY3qe" = _NZVeY3qe;
         "mcV0VpX8" = _mcV0VpX8;
@@ -122,10 +142,15 @@ let
         "ImfQ6pJk" = _ImfQ6pJk;
         "mbt9I9Ij" = _mbt9I9Ij;
         "H1IiCS2J" = _H1IiCS2J;
-        "neoforge-1.21.1" = _NZVeY3qe;
+        "X5d2ojgw" = _X5d2ojgw;
+        "28mKAjRK" = _28mKAjRK;
+        "3yx2g9Yc" = _3yx2g9Yc;
+        "vdoWwRnh" = _vdoWwRnh;
+        "neoforge-1.21.1" = _3yx2g9Yc;
         "neoforge-1.21.10" = _ktk1VmSp;
         "neoforge-1.21.11" = _H1IiCS2J;
-        "fabric-1.21.1" = _mcV0VpX8;
+        "neoforge-26.1" = _X5d2ojgw;
+        "fabric-1.21.1" = _vdoWwRnh;
         "fabric-1.20.1" = _sipVpHlD;
         "fabric-1.19" = _IRLIetlq;
         "fabric-1.19.1" = _IRLIetlq;
@@ -134,6 +159,7 @@ let
         "fabric-1.19.4" = _IRLIetlq;
         "fabric-1.21.10" = _Apgdg4ep;
         "fabric-1.21.11" = _mbt9I9Ij;
+        "fabric-26.1" = _28mKAjRK;
         "forge-1.20.1" = _hCAtK24C;
         "forge-1.19.2" = _QLi0vPDW;
         "pkg-4.0.2" = _NZVeY3qe;
@@ -148,7 +174,9 @@ let
         "pkg-9.0.2" = _tVPZvOhq;
         "pkg-9.0.3" = _ImfQ6pJk;
         "pkg-9.0.4" = _H1IiCS2J;
-        "default" = _H1IiCS2J;
+        "pkg-12.0.0" = _28mKAjRK;
+        "pkg-4.0.3" = _vdoWwRnh;
+        "default" = _vdoWwRnh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apple-crates";

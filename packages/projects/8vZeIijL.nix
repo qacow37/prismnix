@@ -96,6 +96,16 @@ let
             "file" = "fablemon-neoforge-1.1.0+1.21.1.jar";
             "hash" = "sha512-lVudY2wv68K0AU2osWmnJnQjoW4GJP7zN/Fjnt859T7Ubh4sNNIhqSHKRwq7Y1bF9HiA2C/SpzTjJd/KREWbXg==";
         };
+        _95BrZlqm = {
+            "id" = "95BrZlqm";
+            "file" = "fablemon-neoforge-1.1.0+1.21.1.jar";
+            "hash" = "sha512-cUNjzqo+iUvGnlE/Q/0NACDnYgW40vKcW91kbbex2CMrvIu/kcPR4sDpp4LifNp80QttMRj1wUxRjbEqCUh/kg==";
+        };
+        _eoj3EGUe = {
+            "id" = "eoj3EGUe";
+            "file" = "fablemon-fabric-1.1.0+1.21.1.jar";
+            "hash" = "sha512-HNDbQAEy7Jm6g6gKoTRS63MFHz7U//c3SO/Z0PFx51i6yZmSTbWavbWFoH6Cmf9M7qPGFqyzS+Z9i1Aik1K5EQ==";
+        };
     in {
         "71h3gnmL" = _71h3gnmL;
         "1SeIXCaM" = _1SeIXCaM;
@@ -116,13 +126,15 @@ let
         "9Qfaj8kL" = _9Qfaj8kL;
         "QUwXIvpf" = _QUwXIvpf;
         "txobK5ip" = _txobK5ip;
+        "95BrZlqm" = _95BrZlqm;
+        "eoj3EGUe" = _eoj3EGUe;
         "fabric-1.20.1" = _XlyK6cNv;
         "fabric-1.20.2" = _XlyK6cNv;
         "fabric-1.20.3" = _XlyK6cNv;
         "fabric-1.20.4" = _XlyK6cNv;
         "fabric-1.20.5" = _XlyK6cNv;
         "fabric-1.20.6" = _XlyK6cNv;
-        "fabric-1.21.1" = _QUwXIvpf;
+        "fabric-1.21.1" = _eoj3EGUe;
         "fabric-1.21.2" = _MhbPtTeY;
         "fabric-1.21.3" = _MhbPtTeY;
         "fabric-1.21.4" = _MhbPtTeY;
@@ -132,7 +144,7 @@ let
         "fabric-1.21.8" = _MhbPtTeY;
         "fabric-1.21.9" = _MhbPtTeY;
         "fabric-1.21.10" = _MhbPtTeY;
-        "neoforge-1.21.1" = _txobK5ip;
+        "neoforge-1.21.1" = _95BrZlqm;
         "neoforge-1.21.2" = _CruZC6R7;
         "neoforge-1.21.3" = _CruZC6R7;
         "neoforge-1.21.4" = _CruZC6R7;
@@ -161,7 +173,9 @@ let
         "pkg-1.0.0-neoforge" = _9Qfaj8kL;
         "pkg-1.1.0-fabric" = _QUwXIvpf;
         "pkg-1.1.0-neoforge" = _txobK5ip;
-        "default" = _txobK5ip;
+        "pkg-1.1.0-neoforge+1.21.1" = _95BrZlqm;
+        "pkg-1.1.0-fabric+1.21.1" = _eoj3EGUe;
+        "default" = _eoj3EGUe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobbleworks-fw";

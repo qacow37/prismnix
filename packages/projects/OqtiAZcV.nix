@@ -61,6 +61,16 @@ let
             "file" = "environmental-1.21.1-5.0.1.jar";
             "hash" = "sha512-SZFpAkCbWP0oZtWhQiWaLkmy1hmSkujJHfP3uK6vUTJqcxoEweczApVAnzKhQQ2Rf/bDTcHXWeQKeMqNBd/Pow==";
         };
+        _tNSdFlLK = {
+            "id" = "tNSdFlLK";
+            "file" = "environmental-1.21.1-5.1.0.jar";
+            "hash" = "sha512-QesOShmroTrjDT7w9CraQ+XHOi/g8Tos7UoWN8FrcxjcYFoWp+FVLkw2l2rqha3+Z8tBRjyxqLOE/2BSaC+0Lg==";
+        };
+        _UAXIqjuS = {
+            "id" = "UAXIqjuS";
+            "file" = "environmental-1.21.1-5.1.1.jar";
+            "hash" = "sha512-XXIhAKEo3yrdxQGlC29QFXfAzK4jYycdpW0kwW1LHQGoa269p/swGPbjSo+ujrqAQ/mCUSTUyz+bePLgCPUWYA==";
+        };
     in {
         "wIxuVU9q" = _wIxuVU9q;
         "SgFSZH6W" = _SgFSZH6W;
@@ -74,12 +84,14 @@ let
         "DA9khYQj" = _DA9khYQj;
         "TN2KzSGL" = _TN2KzSGL;
         "NdDV1AM8" = _NdDV1AM8;
+        "tNSdFlLK" = _tNSdFlLK;
+        "UAXIqjuS" = _UAXIqjuS;
         "forge-1.16.5" = _wIxuVU9q;
         "forge-1.18.2" = _SgFSZH6W;
         "forge-1.19.2" = _LGP6wAh1;
         "forge-1.20.1" = _DA9khYQj;
         "neoforge-1.20.1" = _DA9khYQj;
-        "neoforge-1.21.1" = _NdDV1AM8;
+        "neoforge-1.21.1" = _UAXIqjuS;
         "pkg-1.1.1" = _wIxuVU9q;
         "pkg-2.0.0" = _SgFSZH6W;
         "pkg-3.0.0" = _Yuxp2AA2;
@@ -92,7 +104,9 @@ let
         "pkg-4.1.2" = _DA9khYQj;
         "pkg-5.0.0" = _TN2KzSGL;
         "pkg-5.0.1" = _NdDV1AM8;
-        "default" = _NdDV1AM8;
+        "pkg-5.1.0" = _tNSdFlLK;
+        "pkg-5.1.1" = _UAXIqjuS;
+        "default" = _UAXIqjuS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "environmental";

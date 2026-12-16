@@ -846,6 +846,11 @@ let
             "file" = "additionallanterns-1.1.2-neoforge-mc26.4.jar";
             "hash" = "sha512-5eJyZtZbI091uA6Qre5wHLxESMCUUtjhH5GMqMC9op00yUQBn/TJInwzSgumAwAqTdamGuxLJ+WQCRTZt8LnEA==";
         };
+        _z0Uq46L3 = {
+            "id" = "z0Uq46L3";
+            "file" = "additionallanterns-1.1.2-forge-mc26.4.jar";
+            "hash" = "sha512-E+E7L/e8xRio7mFuxlsDy9N2IhrZAohyodR4lz3UZXS0L+8X28bJiuevVYVILd88B/ZMX0fD5OpfvxXhTrFL2A==";
+        };
     in {
         "1091xXMn" = _1091xXMn;
         "aO7MOpRi" = _aO7MOpRi;
@@ -1016,6 +1021,7 @@ let
         "2K5ytGr1" = _2K5ytGr1;
         "dBPbyMF9" = _dBPbyMF9;
         "qe764Ugc" = _qe764Ugc;
+        "z0Uq46L3" = _z0Uq46L3;
         "forge-1.12" = _iaMil4wz;
         "forge-1.12.1" = _iaMil4wz;
         "forge-1.12.2" = _iaMil4wz;
@@ -1067,6 +1073,7 @@ let
         "forge-26.1.2" = _PEDF2vHB;
         "forge-26.2" = _T7tOxW0Y;
         "forge-26.3" = _2K5ytGr1;
+        "forge-26.4" = _z0Uq46L3;
         "fabric-1.18" = _AhKXuKMu;
         "fabric-1.18.1" = _AhKXuKMu;
         "fabric-1.18.2" = _AhKXuKMu;
@@ -1348,7 +1355,8 @@ let
         "pkg-1.1.2-forge-mc26.3" = _2K5ytGr1;
         "pkg-1.1.2-fabric-mc26.4" = _dBPbyMF9;
         "pkg-1.1.2-neoforge-mc26.4" = _qe764Ugc;
-        "default" = _qe764Ugc;
+        "pkg-1.1.2-forge-mc26.4" = _z0Uq46L3;
+        "default" = _z0Uq46L3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "additional-lanterns";

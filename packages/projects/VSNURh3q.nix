@@ -3771,6 +3771,16 @@ let
             "file" = "c2me-fabric-mc26.4.1-rc-1-0.4.2-alpha.0.160.jar";
             "hash" = "sha512-40W9IGka51rkmCR9TIjNxmv+r48+ieD5xEazsbPT36/yGoDUgyuSebayREZAnDxuesL7TymRfJiUUlQFHA40gw==";
         };
+        _AmmfjRR4 = {
+            "id" = "AmmfjRR4";
+            "file" = "c2me-fabric-mc26.4.1-rc-2-0.4.2-alpha.0.161.jar";
+            "hash" = "sha512-P2kzLl8XRWzQtuSihKgT7gthEIjyvheJRX3pePhkzJjvb3NWvUStMswm5YMOP0ieNPf7y1JRx6py8c4Sq3U5Pg==";
+        };
+        _cUHA7SDJ = {
+            "id" = "cUHA7SDJ";
+            "file" = "c2me-fabric-mc26.4.1-rc-3-0.4.2-alpha.0.162.jar";
+            "hash" = "sha512-lSR9SykMwa5KlNxGxasJwQ/fZdLf57bR23zkJPPRUj1wAm1yDNqhOG77DFoDokMI9J+EuA+1QffRYFBZdVWrsw==";
+        };
     in {
         "4FLwGDDE" = _4FLwGDDE;
         "2IaFivhp" = _2IaFivhp;
@@ -4526,6 +4536,8 @@ let
         "JwROHMlz" = _JwROHMlz;
         "2OBXCS1e" = _2OBXCS1e;
         "L60r0TWH" = _L60r0TWH;
+        "AmmfjRR4" = _AmmfjRR4;
+        "cUHA7SDJ" = _cUHA7SDJ;
         "fabric-1.17.1" = _4FLwGDDE;
         "fabric-21w39a" = _2IaFivhp;
         "fabric-21w40a" = _1SfzeCfa;
@@ -4804,6 +4816,8 @@ let
         "fabric-26.4-rc-2" = _JwROHMlz;
         "fabric-26.4" = _2OBXCS1e;
         "fabric-26.4.1-rc-1" = _L60r0TWH;
+        "fabric-26.4.1-rc-2" = _AmmfjRR4;
+        "fabric-26.4.1-rc-3" = _cUHA7SDJ;
         "pkg-0.2.0+alpha.5 1.17.1" = _4FLwGDDE;
         "pkg-0.2.0+alpha.5 21w39a" = _2IaFivhp;
         "pkg-0.2.0+alpha.5.35 21w40a" = _1SfzeCfa;
@@ -5558,7 +5572,9 @@ let
         "pkg-0.4.2-alpha.0.157+26.4-rc-2" = _JwROHMlz;
         "pkg-0.4.2-alpha.0.159+26.4" = _2OBXCS1e;
         "pkg-0.4.2-alpha.0.160+26.4.1-rc-1" = _L60r0TWH;
-        "default" = _L60r0TWH;
+        "pkg-0.4.2-alpha.0.161+26.4.1-rc-2" = _AmmfjRR4;
+        "pkg-0.4.2-alpha.0.162+26.4.1-rc-3" = _cUHA7SDJ;
+        "default" = _cUHA7SDJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "c2me-fabric";

@@ -61,6 +61,11 @@ let
             "file" = "BACAP Language Pack 1.21.zip";
             "hash" = "sha512-KPJYUuWYfq/w9UHYzkjMvXrWQeHSIAIbmz/9VpeEzZtAPmkNxZuDApwUEdH4BqAfKXr8Fe1+tESyFXN63k2FFw==";
         };
+        _B5dDkrff = {
+            "id" = "B5dDkrff";
+            "file" = "BACAP Language Pack 1.22.zip";
+            "hash" = "sha512-posPwTum7xHCFQFfScDTzS9pW+ycTy/Hs/mOVhp46f14ofAadnvBafcWXPizixrHHKfbgYkcTq3LSwhbP467Ag==";
+        };
     in {
         "f8R9Q49u" = _f8R9Q49u;
         "ento2TML" = _ento2TML;
@@ -74,6 +79,7 @@ let
         "uo06aaQB" = _uo06aaQB;
         "BTG11Jry" = _BTG11Jry;
         "hsqY3G3V" = _hsqY3G3V;
+        "B5dDkrff" = _B5dDkrff;
         "minecraft-1.17" = _8Soroh9Q;
         "minecraft-1.17.1" = _8Soroh9Q;
         "minecraft-1.18" = _8Soroh9Q;
@@ -107,6 +113,7 @@ let
         "minecraft-26.1.1" = _BTG11Jry;
         "minecraft-26.1.2" = _BTG11Jry;
         "minecraft-26.2" = _hsqY3G3V;
+        "minecraft-26.4" = _B5dDkrff;
         "pkg-1.16.0.1" = _f8R9Q49u;
         "pkg-1.16.0.2" = _ento2TML;
         "pkg-1.17" = _IM8RsZrN;
@@ -119,7 +126,8 @@ let
         "pkg-1.20" = _uo06aaQB;
         "pkg-1.20.0.1" = _BTG11Jry;
         "pkg-1.21" = _hsqY3G3V;
-        "default" = _hsqY3G3V;
+        "pkg-1.22" = _B5dDkrff;
+        "default" = _B5dDkrff;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bacap-language-pack";

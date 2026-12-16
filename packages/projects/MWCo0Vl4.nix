@@ -86,6 +86,11 @@ let
             "file" = "f5ranger-1.0.3+26.1.2.jar";
             "hash" = "sha512-IeUpDNtV+fEMsHEV+5e4ReMNnzTomG2TL7jGIgrC5dX4PJ7Dl0AMAdSQThXId3WOMDEDBUkOjJx0M1ezQam2zQ==";
         };
+        _da8CLGrk = {
+            "id" = "da8CLGrk";
+            "file" = "f5ranger-1.1.2+26.4.jar";
+            "hash" = "sha512-7AvzIy9oE1cvjXkkXrm/r95RM8YraEHD4RFjDgBT+NdrhT3ZcnhNa/soKYIUa9ovyfd61faddZ9yyKn7TYzxSg==";
+        };
     in {
         "fWnHrmnI" = _fWnHrmnI;
         "3LUNy2UL" = _3LUNy2UL;
@@ -104,6 +109,7 @@ let
         "r4tBLWTI" = _r4tBLWTI;
         "fR66VVVu" = _fR66VVVu;
         "F6rsYLU1" = _F6rsYLU1;
+        "da8CLGrk" = _da8CLGrk;
         "fabric-1.21.11" = _fWnHrmnI;
         "fabric-1.20.6" = _3LUNy2UL;
         "fabric-1.19.4" = _JCgWYwP2;
@@ -115,6 +121,7 @@ let
         "fabric-26.1.2" = _F6rsYLU1;
         "fabric-26.2" = _fR66VVVu;
         "fabric-26.3" = _r4tBLWTI;
+        "fabric-26.4" = _da8CLGrk;
         "pkg-1.0.1+1.21.11" = _fWnHrmnI;
         "pkg-1.0.1+1.20.6" = _3LUNy2UL;
         "pkg-1.0.1+1.19.4" = _JCgWYwP2;
@@ -132,7 +139,8 @@ let
         "pkg-1.1.2+26.3" = _r4tBLWTI;
         "pkg-1.0.3+26.2" = _fR66VVVu;
         "pkg-1.0.3+26.1.2" = _F6rsYLU1;
-        "default" = _F6rsYLU1;
+        "pkg-1.1.2+26.4" = _da8CLGrk;
+        "default" = _da8CLGrk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "f5-ranger";

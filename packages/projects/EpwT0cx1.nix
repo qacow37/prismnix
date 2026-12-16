@@ -101,6 +101,11 @@ let
             "file" = "blocks-for-builders-1.5.3-26.3.jar";
             "hash" = "sha512-tldUkoLNDDpS24Pdu+6BToPofMZoxcTqukMWWJGa0bFGVIzQhzI2RmGrk94q5ouG8dS0vmwMtIvJrAokM37mwA==";
         };
+        _8odqrUBp = {
+            "id" = "8odqrUBp";
+            "file" = "blocks-for-builders-1.5.3-26.4.jar";
+            "hash" = "sha512-DlVwDfytJU8XYG0fnT5wklXvJCeeIPWJonb6aOeqE1YFnnMhiK86cP+lbUdYbjXwmcQtfpRM0JLdRnCuZ9D9lA==";
+        };
     in {
         "IZxUWbVT" = _IZxUWbVT;
         "LnEFCNL3" = _LnEFCNL3;
@@ -122,6 +127,7 @@ let
         "AVQRdiqQ" = _AVQRdiqQ;
         "Z0nlUCAC" = _Z0nlUCAC;
         "EVQ54JRY" = _EVQ54JRY;
+        "8odqrUBp" = _8odqrUBp;
         "fabric-1.21" = _fV7a08Y2;
         "fabric-1.21.1" = _fV7a08Y2;
         "fabric-1.21.2" = _WGC1jFvn;
@@ -139,6 +145,7 @@ let
         "fabric-26.1.2" = _CJ8QeWVB;
         "fabric-26.2" = _Z0nlUCAC;
         "fabric-26.3" = _EVQ54JRY;
+        "fabric-26.4" = _8odqrUBp;
         "pkg-3.1.0" = _IZxUWbVT;
         "pkg-3.1.1" = _LnEFCNL3;
         "pkg-3.2.0" = _fV7a08Y2;
@@ -159,7 +166,8 @@ let
         "pkg-1.5.2-26.2" = _AVQRdiqQ;
         "pkg-1.5.3-26.2" = _Z0nlUCAC;
         "pkg-1.5.3-26.3" = _EVQ54JRY;
-        "default" = _EVQ54JRY;
+        "pkg-1.5.3-26.4" = _8odqrUBp;
+        "default" = _8odqrUBp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blocksforbuilders";

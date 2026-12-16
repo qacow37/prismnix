@@ -76,6 +76,16 @@ let
             "file" = "basalt_watchtower-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-r0LZyFEaJv0oSYHZVXR/IPneLJApMgpAEy9TeV7d5xAi/JzR0TAurGKYLNCW1E5DPjTnzzcd9tmZcSzUZx5SuA==";
         };
+        _N6f2Vecg = {
+            "id" = "N6f2Vecg";
+            "file" = "basalt_watchtower-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-DEmnu/0WuRn8GBE3RVI3iBVO5QG8/amCPOOr0nTxTsq3a+g+uruLKF8Q49PNhuyhi6XUpqukBPfZjNN/b4az6Q==";
+        };
+        _8yrMPIt4 = {
+            "id" = "8yrMPIt4";
+            "file" = "basalt_watchtower-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-EUB9uVeIsnAr9z8NvCbhO/mtQQgO4XThp9mqSXw/YyJHdVNj8+VXs5bWKiTjymfgHO9ocvEXcenp3yP4dfYseg==";
+        };
     in {
         "wF45lskT" = _wF45lskT;
         "46Z1rwqr" = _46Z1rwqr;
@@ -92,6 +102,8 @@ let
         "Gv3BtFAd" = _Gv3BtFAd;
         "8NpSUq14" = _8NpSUq14;
         "Wtjxu8Kx" = _Wtjxu8Kx;
+        "N6f2Vecg" = _N6f2Vecg;
+        "8yrMPIt4" = _8yrMPIt4;
         "forge-1.18.2" = _wF45lskT;
         "forge-1.19.2" = _46Z1rwqr;
         "forge-1.20.1" = _6XFfouGm;
@@ -102,6 +114,7 @@ let
         "neoforge-26.1.2" = _hAgiXH9c;
         "neoforge-26.2" = _Gv3BtFAd;
         "neoforge-26.3" = _Wtjxu8Kx;
+        "neoforge-26.4" = _8yrMPIt4;
         "fabric-1.21.8" = _nrwyN8Fq;
         "fabric-1.21.9" = _nrwyN8Fq;
         "fabric-1.21.10" = _nrwyN8Fq;
@@ -110,8 +123,9 @@ let
         "fabric-26.1.2" = _foslj99G;
         "fabric-26.2" = _ILcBikKn;
         "fabric-26.3" = _8NpSUq14;
-        "pkg-1.0.0" = _Wtjxu8Kx;
-        "default" = _Wtjxu8Kx;
+        "fabric-26.4" = _N6f2Vecg;
+        "pkg-1.0.0" = _8yrMPIt4;
+        "default" = _8yrMPIt4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "basalt-watchtower";

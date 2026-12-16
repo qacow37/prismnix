@@ -371,6 +371,21 @@ let
             "file" = "Saros-Player-Plushie-Lite-Fabric-26.3-1.2.7.jar";
             "hash" = "sha512-O+tf+g7/v3CYA7rlbqMQDaMpIWc3M+AyRHPMEc756TNSDnpUPPLLVsOMgPJx2e11ls4PWpkarQ1bu8NjQMbK8w==";
         };
+        _p78JKYip = {
+            "id" = "p78JKYip";
+            "file" = "Saros-Player-Plushie-Lite-Fabric-26.4-1.2.7.jar";
+            "hash" = "sha512-A7yrMITAYZl4nPJkvESnqk5lrwemCKqeqoIoBVFl0PhfbJr/0drn2PvuBAL/h07Nebji2nkOkerJUnJRRfVr/g==";
+        };
+        _UpWJ4pmi = {
+            "id" = "UpWJ4pmi";
+            "file" = "Saros-Player-Plushie-Lite-Forge-26.4-1.2.8.jar";
+            "hash" = "sha512-RQ9CykOkXfv4/k53iCpqMw5kakapynj1bjOq2MSVjSqsRQhb4TEgMSBjL3QPicxEZ3vAZPByIHGWq4tz4SMfHw==";
+        };
+        _kfK7ucRV = {
+            "id" = "kfK7ucRV";
+            "file" = "Saros-Player-Plushie-Lite-NeoForge-26.4-1.2.7.jar";
+            "hash" = "sha512-K7EivrazDfh9xJll6EuL33RKS512nRoVZ9oQm3r5sIYrCLZJ9UL0PU++iuA4FGQNJrqhtUa/66ny7cMuBc3lrw==";
+        };
     in {
         "glwcseiA" = _glwcseiA;
         "g7iBjLPY" = _g7iBjLPY;
@@ -446,6 +461,9 @@ let
         "HnD0bQLx" = _HnD0bQLx;
         "RPTwlTlJ" = _RPTwlTlJ;
         "hGJmXohH" = _hGJmXohH;
+        "p78JKYip" = _p78JKYip;
+        "UpWJ4pmi" = _UpWJ4pmi;
+        "kfK7ucRV" = _kfK7ucRV;
         "fabric-1.20.1" = _UOwLkHR7;
         "fabric-1.21" = _g7iBjLPY;
         "fabric-1.21.1" = _3sJisCnq;
@@ -456,6 +474,7 @@ let
         "fabric-26.1.2" = _dqgTlNCm;
         "fabric-26.2" = _RPTwlTlJ;
         "fabric-26.3" = _hGJmXohH;
+        "fabric-26.4" = _p78JKYip;
         "neoforge-1.21.1" = _HSfakhn2;
         "neoforge-1.20.1" = _hcXBvvFT;
         "neoforge-1.21.2" = _65rbQESG;
@@ -464,6 +483,7 @@ let
         "neoforge-26.1.2" = _mfU9L4Dz;
         "neoforge-26.2" = _hoYNLPGP;
         "neoforge-26.3" = _v0S3djMM;
+        "neoforge-26.4" = _kfK7ucRV;
         "forge-1.20.1" = _hcXBvvFT;
         "forge-1.21.1" = _4nDfLEPB;
         "forge-26.1" = _VQqVwwUz;
@@ -472,6 +492,7 @@ let
         "forge-1.21.10" = _uaJ49AQo;
         "forge-26.2" = _hy1o3oLA;
         "forge-26.3" = _eIvxhNc3;
+        "forge-26.4" = _UpWJ4pmi;
         "pkg-1.0.0" = _yekZsg2f;
         "pkg-1.1" = _fr5Wjv2D;
         "pkg-1.2" = _FkX8o4v9;
@@ -491,14 +512,15 @@ let
         "pkg-1.4" = _4TRdoEN3;
         "pkg-1.2.6" = _djw8ZfBv;
         "pkg-1.0.6" = _hoYNLPGP;
-        "pkg-1.2.7" = _v0S3djMM;
+        "pkg-1.2.7" = _kfK7ucRV;
         "pkg-1.2.8-forge-26.3" = _eIvxhNc3;
         "pkg-1.2.7+fabric-26.1.2" = _dqgTlNCm;
         "pkg-1.5+fabric-26.1" = _hryVUnPQ;
         "pkg-1.5+fabric-26.1.1" = _HnD0bQLx;
         "pkg-1.2.7+fabric-26.2" = _RPTwlTlJ;
         "pkg-1.2.7+fabric-26.3" = _hGJmXohH;
-        "default" = _hGJmXohH;
+        "pkg-1.2.8" = _UpWJ4pmi;
+        "default" = _kfK7ucRV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-player-plushie-lite";

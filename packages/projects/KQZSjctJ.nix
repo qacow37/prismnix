@@ -56,6 +56,26 @@ let
             "file" = "scythes_vanilla-1.21.11-1.6.0.jar";
             "hash" = "sha512-hiHBWDjpQBjEIyoAO0lINOjjvKKXmcZKKtRMf/yyg0RFaQZM6xvduPbVAvQCyHoxWjRSte/ER+y98476tDFaYA==";
         };
+        _BWO6ESYD = {
+            "id" = "BWO6ESYD";
+            "file" = "scythes_vanilla-1.6.1.jar";
+            "hash" = "sha512-oKnHo9Kqw1iRaJoMzoBRtRPm+hIQmMTR36lGAI4YOUGKMaEic4UkiOT0M0atIkG+OMl4sE/Bj1keENoCqf6PNA==";
+        };
+        _qQiewRbx = {
+            "id" = "qQiewRbx";
+            "file" = "scythes_vanilla-1.6.1.jar";
+            "hash" = "sha512-AFQdtCwropfpWmnR4exsvXbutX+VZuKD0BObMSsEfNjrwGOSRs8j58PIb8V5//7nfsTpiwKgxyMITosU6JIQbQ==";
+        };
+        _wBx3D6S8 = {
+            "id" = "wBx3D6S8";
+            "file" = "scythes_vanilla-neoforge-1.21.1-1.6.1.jar";
+            "hash" = "sha512-5pFBslM8EqK3caKv6Jo/XQvsmbS/a6mNoRdXu5uYFHoClvhGkKeq41OjaIMwuz1kPkWcpEJvF2hewLmcD22+YA==";
+        };
+        _8oeq2Fob = {
+            "id" = "8oeq2Fob";
+            "file" = "scythes_vanilla-forge-1.20.1-1.6.1.jar";
+            "hash" = "sha512-O+30V6BsGgB34hVtmzPpB2jFR5+q4MvPOi22HIypLw2m4AfA9wJbp4nLkspzaQeG3GXh+5nIjza3HAbhT9CYaA==";
+        };
     in {
         "5UG2jmtM" = _5UG2jmtM;
         "yHxU2ph1" = _yHxU2ph1;
@@ -68,16 +88,21 @@ let
         "ZMVuZgbI" = _ZMVuZgbI;
         "MZ2hZuEg" = _MZ2hZuEg;
         "MJlDyUl2" = _MJlDyUl2;
-        "neoforge-1.21.1" = _ZMVuZgbI;
-        "fabric-1.21.11" = _MJlDyUl2;
-        "fabric-26.3" = _MZ2hZuEg;
-        "forge-1.20.1" = _3WcJWLWQ;
+        "BWO6ESYD" = _BWO6ESYD;
+        "qQiewRbx" = _qQiewRbx;
+        "wBx3D6S8" = _wBx3D6S8;
+        "8oeq2Fob" = _8oeq2Fob;
+        "neoforge-1.21.1" = _wBx3D6S8;
+        "fabric-1.21.11" = _qQiewRbx;
+        "fabric-26.3" = _BWO6ESYD;
+        "forge-1.20.1" = _8oeq2Fob;
         "pkg-1.0.0" = _5UG2jmtM;
         "pkg-1.5.0" = _qkHwa1MC;
         "pkg-1.5.2" = _5yGtdqd1;
         "pkg-1.5.7" = _W6UbfP7u;
         "pkg-1.6.0" = _MJlDyUl2;
-        "default" = _MJlDyUl2;
+        "pkg-1.6.1" = _8oeq2Fob;
+        "default" = _8oeq2Fob;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scythes-vanilla";

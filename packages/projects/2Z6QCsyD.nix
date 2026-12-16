@@ -156,6 +156,21 @@ let
             "file" = "Mellow-1.8.9-ornithe-7.1.3.jar";
             "hash" = "sha512-z+DpIuZ5UjJmRA0IwSMI/k1mpGkU/iAXn+2ydLifpEN39b+xObOANUJecSBuuOAZ1uRB2aeKPNMKJoliQBtkXw==";
         };
+        _qhaPfdfI = {
+            "id" = "qhaPfdfI";
+            "file" = "Mellow-1.8.9-ornithe-7.1.4.jar";
+            "hash" = "sha512-zi5Cs8MDYHc+wNIQfSPGsFdTNWKvT0eXgw1C6igBJgLPb+oQyPuYEHFw5g5uu+r6J399G/OS9DnrQ8xeaOVlTw==";
+        };
+        _Wh6cPnSA = {
+            "id" = "Wh6cPnSA";
+            "file" = "Mellow-1.8.9-forge-7.1.4.jar";
+            "hash" = "sha512-hZYUGlabh8fY7aOn/7is/T6kP1gYX3zjBi2sRwr4ZvCY/RYbDZZTElHEIWQhOdcarhUQY4JMmTW4NK6B7UIPPA==";
+        };
+        _OwZQ0Rz2 = {
+            "id" = "OwZQ0Rz2";
+            "file" = "Mellow-1.8.9-ornithe-7.1.5.jar";
+            "hash" = "sha512-UR4+RmGvzmEeZaPCZ0fA5DWUeTwMCMYo2krKIeEe1SYcTV4rORE85m/cdBceIFawTWNredcIBZ2yB/wYzFiItw==";
+        };
     in {
         "sTpsNuaX" = _sTpsNuaX;
         "MUJkHNPV" = _MUJkHNPV;
@@ -188,8 +203,11 @@ let
         "teliLENn" = _teliLENn;
         "PZZXNeAV" = _PZZXNeAV;
         "yLRyFJu2" = _yLRyFJu2;
-        "forge-1.8.9" = _teliLENn;
-        "ornithe-1.8.9" = _yLRyFJu2;
+        "qhaPfdfI" = _qhaPfdfI;
+        "Wh6cPnSA" = _Wh6cPnSA;
+        "OwZQ0Rz2" = _OwZQ0Rz2;
+        "forge-1.8.9" = _Wh6cPnSA;
+        "ornithe-1.8.9" = _OwZQ0Rz2;
         "pkg-4.0.0" = _sTpsNuaX;
         "pkg-4.1.0" = _MUJkHNPV;
         "pkg-4.1.1" = _k8Exmw64;
@@ -214,7 +232,9 @@ let
         "pkg-7.1.1" = _VX4TOw5H;
         "pkg-7.1.2" = _PZZXNeAV;
         "pkg-7.1.3" = _yLRyFJu2;
-        "default" = _yLRyFJu2;
+        "pkg-7.1.4" = _Wh6cPnSA;
+        "pkg-7.1.5" = _OwZQ0Rz2;
+        "default" = _OwZQ0Rz2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "statsify";

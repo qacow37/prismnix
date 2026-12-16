@@ -31,6 +31,11 @@ let
             "file" = "pingplayer-1.2.0.jar";
             "hash" = "sha512-Az0gCpybskI6BZHHvGIUq8UcxyQeLjjVb8dRylGH7OvpLsxGJqNCoRPyhQY9ui9Yx99N+eLwjYD+dqupMOLcUg==";
         };
+        _15nDXKON = {
+            "id" = "15nDXKON";
+            "file" = "pingplayer-1.2.1.jar";
+            "hash" = "sha512-8hQ76/mDfbC8fp+bQxXegyp1t8aZW8CaIC3SRf1x+6Z53gqL5G4t+hzk5XMFshYOiIBDnSywInVlhcAcdUVRDg==";
+        };
     in {
         "aurRGYWS" = _aurRGYWS;
         "fMhKqHug" = _fMhKqHug;
@@ -38,6 +43,7 @@ let
         "6LYjvrTl" = _6LYjvrTl;
         "tyyouZPo" = _tyyouZPo;
         "Jvb2CEJC" = _Jvb2CEJC;
+        "15nDXKON" = _15nDXKON;
         "paper-1.19" = _6LYjvrTl;
         "paper-1.19.1" = _6LYjvrTl;
         "paper-1.19.2" = _6LYjvrTl;
@@ -66,7 +72,7 @@ let
         "paper-26.1.1" = _tyyouZPo;
         "paper-26.1.2" = _tyyouZPo;
         "paper-26.2" = _tyyouZPo;
-        "paper-26.3" = _Jvb2CEJC;
+        "paper-26.3" = _15nDXKON;
         "purpur-1.19" = _6LYjvrTl;
         "purpur-1.19.1" = _6LYjvrTl;
         "purpur-1.19.2" = _6LYjvrTl;
@@ -95,7 +101,7 @@ let
         "purpur-26.1.1" = _tyyouZPo;
         "purpur-26.1.2" = _tyyouZPo;
         "purpur-26.2" = _tyyouZPo;
-        "purpur-26.3" = _Jvb2CEJC;
+        "purpur-26.3" = _15nDXKON;
         "folia-1.21" = _tyyouZPo;
         "folia-1.21.1" = _tyyouZPo;
         "folia-1.21.2" = _tyyouZPo;
@@ -112,14 +118,15 @@ let
         "folia-26.1.1" = _tyyouZPo;
         "folia-26.1.2" = _tyyouZPo;
         "folia-26.2" = _tyyouZPo;
-        "folia-26.3" = _Jvb2CEJC;
+        "folia-26.3" = _15nDXKON;
         "pkg-1.0.0" = _aurRGYWS;
         "pkg-1.0.1" = _fMhKqHug;
         "pkg-1.0.2" = _JfTrPVsa;
         "pkg-1.0.3" = _6LYjvrTl;
         "pkg-1.1.0" = _tyyouZPo;
         "pkg-1.2.0" = _Jvb2CEJC;
-        "default" = _Jvb2CEJC;
+        "pkg-1.2.1" = _15nDXKON;
+        "default" = _15nDXKON;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ping-players";

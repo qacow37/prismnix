@@ -461,6 +461,11 @@ let
             "file" = "homesteads-3.0.1-for-fabric-26.4.jar";
             "hash" = "sha512-gAqBvKg/2jbvM3ECdC9R0e253pg1pZTGfHh+WyPhJEN6SnFOT0RgVHFd1E0fk20dKE3zeou95Ps5cpi6JgZy0Q==";
         };
+        _raTnje67 = {
+            "id" = "raTnje67";
+            "file" = "homesteads-3.0.1-for-neoforge-1.21.1.jar";
+            "hash" = "sha512-dtM1RbR8+vOzjqTPaJz8cP1hxv318WQPQyW3G21m7paFAZqIOFyCpEtaPiqpSlhQjY225v3z01gs6OEt32YMCQ==";
+        };
     in {
         "MGqMdIzV" = _MGqMdIzV;
         "kTr4cdgj" = _kTr4cdgj;
@@ -554,6 +559,7 @@ let
         "x2sLvrpx" = _x2sLvrpx;
         "g78p9nZe" = _g78p9nZe;
         "lWTo3zbO" = _lWTo3zbO;
+        "raTnje67" = _raTnje67;
         "forge-1.20.1" = _TPgdBHFI;
         "forge-1.20.4" = _EgxY8wiZ;
         "forge-1.18.2" = _Z8xtlRqM;
@@ -561,7 +567,7 @@ let
         "forge-1.19.3" = _g6BIKFMy;
         "forge-1.19.4" = _XQGVvztJ;
         "forge-1.21.1" = _g78p9nZe;
-        "neoforge-1.21.1" = _cLqsoOGy;
+        "neoforge-1.21.1" = _raTnje67;
         "neoforge-1.21.4" = _LqeE31Tk;
         "neoforge-1.21.5" = _117yiqfJ;
         "neoforge-1.21.7" = _vNoZ7NF7;
@@ -603,8 +609,8 @@ let
         "pkg-2.0.2" = _f5JC3TEH;
         "pkg-2.0.3" = _nVy350zS;
         "pkg-3.0.0" = _XQGVvztJ;
-        "pkg-3.0.1" = _lWTo3zbO;
-        "default" = _lWTo3zbO;
+        "pkg-3.0.1" = _raTnje67;
+        "default" = _raTnje67;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "homesteads";

@@ -556,6 +556,11 @@ let
             "file" = "pottery-1.1.0-neoforge-mc26.4.jar";
             "hash" = "sha512-DgEqyXalaOxMOmXGl8J4Wwp+lvK3PaQsMWpLvUernsS9ktixyxxDUobIsl5s5pAXwu1OTrDCe5QVotV7zwsMkw==";
         };
+        _1ey6x4qQ = {
+            "id" = "1ey6x4qQ";
+            "file" = "pottery-1.1.0-forge-mc26.4.jar";
+            "hash" = "sha512-1wpPCv2TU23pJtrLV1Y7eY/zTz0jEJSE8TjRBs8AHorXDAcIXCHrLy0z6xemPY3wx4G+AgD6JXNLSyx3O89jvA==";
+        };
     in {
         "hYwQAoBd" = _hYwQAoBd;
         "pLDPGldO" = _pLDPGldO;
@@ -668,6 +673,7 @@ let
         "TW45AVhF" = _TW45AVhF;
         "rCNHG6ET" = _rCNHG6ET;
         "fUTjvoWZ" = _fUTjvoWZ;
+        "1ey6x4qQ" = _1ey6x4qQ;
         "forge-1.20" = _9Yz7KWMC;
         "forge-1.20.1" = _9Yz7KWMC;
         "forge-1.20.2" = _g2R0LD56;
@@ -692,6 +698,7 @@ let
         "forge-26.1.2" = _qt5ZrwTR;
         "forge-26.2" = _MA5aqHuU;
         "forge-26.3" = _15UiDdlv;
+        "forge-26.4" = _1ey6x4qQ;
         "neoforge-1.20" = _65c5B24N;
         "neoforge-1.20.1" = _65c5B24N;
         "neoforge-1.20.3" = _zDwgJJkD;
@@ -877,7 +884,8 @@ let
         "pkg-1.1.0-neoforge-mc26.2" = _TW45AVhF;
         "pkg-1.1.0-neoforge-mc26.3" = _rCNHG6ET;
         "pkg-1.1.0-neoforge-mc26.4" = _fUTjvoWZ;
-        "default" = _fUTjvoWZ;
+        "pkg-1.1.0-forge-mc26.4" = _1ey6x4qQ;
+        "default" = _1ey6x4qQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pottery";

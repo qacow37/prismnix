@@ -341,6 +341,16 @@ let
             "file" = "vanilla_degus-26.2-v2.0.0-fabric.jar";
             "hash" = "sha512-1uiVr8wjCFYfnExjXd+BcZPvREilv6EnRKW5VWMlxRXQEud69xdD4seN4WZFb+lV+Fpjjn3YVG6evVLncXceHQ==";
         };
+        _gyXqDIdc = {
+            "id" = "gyXqDIdc";
+            "file" = "vanilla_degus-26.3-v2.0.1-fabric.jar";
+            "hash" = "sha512-47+KLXxKZRLr6Ke+tpLSD9VeWUoBPMmOrnqedY4OdH1MyeCS+XjBWXcLYU6TyjEtSDxjojO0PiIY4cfmNDW0Xg==";
+        };
+        _qrWovqXY = {
+            "id" = "qrWovqXY";
+            "file" = "vanilla_degus-26.3-v2.0.1-forge.jar";
+            "hash" = "sha512-TpqY+v2cbXe+H9hyHkhwSrRaLCV3UMaMW1YlnGzwSH4i/cLEVcwrysT2YRQXFTwL6ZBbagg/6o2geH2kdoHvTA==";
+        };
     in {
         "RcfVjmLx" = _RcfVjmLx;
         "JE7ryMUA" = _JE7ryMUA;
@@ -410,6 +420,8 @@ let
         "7M3bL49X" = _7M3bL49X;
         "A9aWQJh3" = _A9aWQJh3;
         "XZo3pEUu" = _XZo3pEUu;
+        "gyXqDIdc" = _gyXqDIdc;
+        "qrWovqXY" = _qrWovqXY;
         "fabric-1.21.11" = _G5iYIuua;
         "fabric-26.1" = _cAwX2S2b;
         "fabric-26.1.1" = _cAwX2S2b;
@@ -442,7 +454,7 @@ let
         "fabric-1.21.9" = _EIzErhUa;
         "fabric-1.21.10" = _EIzErhUa;
         "fabric-26.2" = _XZo3pEUu;
-        "fabric-26.3" = _yEWm5RMl;
+        "fabric-26.3" = _gyXqDIdc;
         "forge-1.21.11" = _wkw5mskA;
         "forge-26.1" = _pceQczfR;
         "forge-26.1.1" = _pceQczfR;
@@ -472,7 +484,7 @@ let
         "forge-1.21.9" = _P1OM4f4P;
         "forge-1.21.10" = _P1OM4f4P;
         "forge-26.2" = _A9aWQJh3;
-        "forge-26.3" = _r1a2On9n;
+        "forge-26.3" = _qrWovqXY;
         "neoforge-1.21.11" = _vm7uhWba;
         "neoforge-26.1" = _bYRt3VZp;
         "neoforge-26.1.1" = _bYRt3VZp;
@@ -504,7 +516,8 @@ let
         "pkg-1.5.0" = _ZFlLRvr0;
         "pkg-1.7.0" = _r1a2On9n;
         "pkg-2.0.0" = _XZo3pEUu;
-        "default" = _XZo3pEUu;
+        "pkg-2.0.1" = _qrWovqXY;
+        "default" = _qrWovqXY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-degus";

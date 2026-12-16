@@ -306,6 +306,11 @@ let
             "file" = "mobflowutilities-3.1.10.13-mc-1.21.1.jar";
             "hash" = "sha512-1bmsFv7u8JhMoFHQT4xFvwHMZetAbMtZ+1OgAz9Lqw7ZYrmMZ8sA2yNAYHGGzg1oMkemzNsIAhvOEkN9M2D+Tg==";
         };
+        _gHEHmvWR = {
+            "id" = "gHEHmvWR";
+            "file" = "mobflowutilities-3.5.0.0-mc-26.4.jar";
+            "hash" = "sha512-uX73+OmlXwLUcGeI3XrVUtq1+I13OyZGBLqPLQOBjb8HOFh4pA8llW4j3Tb6l/zNfvh6hhuZ+p6W4Rhdn+3I0A==";
+        };
     in {
         "gIByql8f" = _gIByql8f;
         "jlESWTHY" = _jlESWTHY;
@@ -368,10 +373,12 @@ let
         "vljJ8Trz" = _vljJ8Trz;
         "xvTGMPKK" = _xvTGMPKK;
         "dABc84zz" = _dABc84zz;
+        "gHEHmvWR" = _gHEHmvWR;
         "neoforge-1.21.1" = _dABc84zz;
         "neoforge-26.1.2" = _xvTGMPKK;
         "neoforge-26.2" = _vljJ8Trz;
         "neoforge-26.3" = _dvhZ95qR;
+        "neoforge-26.4" = _gHEHmvWR;
         "pkg-1.0.0" = _gIByql8f;
         "pkg-1.0.1" = _jlESWTHY;
         "pkg-1.0.2" = _8bpkRd27;
@@ -433,7 +440,8 @@ let
         "pkg-3.3.0.9-mc-26.2" = _vljJ8Trz;
         "pkg-3.2.1.13-mc-26.1.2" = _xvTGMPKK;
         "pkg-3.1.10.13-mc-1.21.1" = _dABc84zz;
-        "default" = _dABc84zz;
+        "pkg-3.5.0.0-mc-26.4" = _gHEHmvWR;
+        "default" = _gHEHmvWR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-flow-utilities";

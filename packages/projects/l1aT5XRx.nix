@@ -51,6 +51,56 @@ let
             "file" = "immersive-portals-updated-6.3.1-mc1.21.1-fabric.jar";
             "hash" = "sha512-vfH1pNpzHLxytapZ2GaZ5TUNgddwqyXy0jmEtcl7ev9DqGbyIF0uiP00XfZzGQ0X0QIeGATodXx2ltQkRDVtkw==";
         };
+        _cvV5OP3b = {
+            "id" = "cvV5OP3b";
+            "file" = "immersive-portals-updated-6.4.0-mc1.20.1-fabric.jar";
+            "hash" = "sha512-/YOap8xuEIbGJBkcaA+pwY41zWbrRWOp65USaMA9Ddp5JWUFz0js60HFMAvD3A+RhWsC3F3KZuYL5NuaFklgMA==";
+        };
+        _sVi4Prcq = {
+            "id" = "sVi4Prcq";
+            "file" = "immersive-portals-updated-6.4.0-mc1.21.1-fabric.jar";
+            "hash" = "sha512-9ZCsWmZge3e3N68c2R8zAE4gaWnXY0M1MGWzyo2OdHCVjDNWClyg8fu4J7wp4k/5OMY+omY7yUkIVq+tM2FzxQ==";
+        };
+        _aXNwcSrs = {
+            "id" = "aXNwcSrs";
+            "file" = "immersive-portals-updated-6.4.0-mc26.1.2-fabric.jar";
+            "hash" = "sha512-WvaYbjNH3fH6lNapF9VLGuqAu2loTfbOiIgHIUa+88TGcTNhwK2XP6WUg5RS+x3iZHbbubbYxhNKWwQQjSlLGg==";
+        };
+        _aG2dEQNP = {
+            "id" = "aG2dEQNP";
+            "file" = "immersive-portals-updated-6.4.0-mc26.3-fabric.jar";
+            "hash" = "sha512-I8XnXfmZF6oJmeJH+e/v2wY3xCYHtO4aZcliaMahsbVvGgNQkHmi1Mn06hNdN1M25044Nq634nqEUunH/7J9rg==";
+        };
+        _u1mU1GJJ = {
+            "id" = "u1mU1GJJ";
+            "file" = "immersive-portals-updated-6.4.0-mc26.4-fabric.jar";
+            "hash" = "sha512-M7zMzuf1FSD9hFtso1ms+UWexH4BNuMR7zc32d9qhF5tNy03usZOAn542JFwRK2OqNaHArgh6rRe+C87lE4i2A==";
+        };
+        _L1C8PGOB = {
+            "id" = "L1C8PGOB";
+            "file" = "immersive-portals-updated-6.4.1-mc1.20.1-fabric.jar";
+            "hash" = "sha512-ED8QYa4vDpdOJUjCLMrzpuBN+1HQ+WiYCPO9ceaF6Jz60xLy1LEIn40MDAF70kk4TQ2exMTh3CVrW5eM0E2Nug==";
+        };
+        _sFBsLZ52 = {
+            "id" = "sFBsLZ52";
+            "file" = "immersive-portals-updated-6.4.1-mc1.21.1-fabric.jar";
+            "hash" = "sha512-jAjOFefUuOCLBikydr7f5mQVlyKfw7yFBitrP5QkU+eWR8/rVkaFHhzv+XIPAzXNMa9deGaG8Vwt/6n4Qkhpww==";
+        };
+        _I1WtTr7N = {
+            "id" = "I1WtTr7N";
+            "file" = "immersive-portals-updated-6.4.1-mc26.1.2-fabric.jar";
+            "hash" = "sha512-A5/I/KqVxsA1lsDvtQVfCC1pv1+wESYtPpKYN0n5ozWAfjnkLix0nPkUJFjekQkWsUDKy/Q9Z86Uryv+5KO+wg==";
+        };
+        _E23uK0aQ = {
+            "id" = "E23uK0aQ";
+            "file" = "immersive-portals-updated-6.4.1-mc26.3-fabric.jar";
+            "hash" = "sha512-+6HobaE2V+72agtmt171iw5O8HXDnsQCx1mofZWXTGTKmPLrGGEzy+P5D/vl4bB4HadYi6w0gIYWRQxXbUGtlg==";
+        };
+        _P1KHYzPh = {
+            "id" = "P1KHYzPh";
+            "file" = "immersive-portals-updated-6.4.1-mc26.4-fabric.jar";
+            "hash" = "sha512-aluA9343gnLuDBgqiBQhEGOTd0sxvjSxuso8jOAkD1wSXeYwmtPlb+sbU5Lk8Y2Y406nmf1x2n7gJ+ktzqAlWw==";
+        };
     in {
         "ZqcOisJA" = _ZqcOisJA;
         "RlccWCGn" = _RlccWCGn;
@@ -62,10 +112,23 @@ let
         "Q736qKHH" = _Q736qKHH;
         "ZRPF1jBZ" = _ZRPF1jBZ;
         "XEdV5oeE" = _XEdV5oeE;
+        "cvV5OP3b" = _cvV5OP3b;
+        "sVi4Prcq" = _sVi4Prcq;
+        "aXNwcSrs" = _aXNwcSrs;
+        "aG2dEQNP" = _aG2dEQNP;
+        "u1mU1GJJ" = _u1mU1GJJ;
+        "L1C8PGOB" = _L1C8PGOB;
+        "sFBsLZ52" = _sFBsLZ52;
+        "I1WtTr7N" = _I1WtTr7N;
+        "E23uK0aQ" = _E23uK0aQ;
+        "P1KHYzPh" = _P1KHYzPh;
         "fabric-1.20" = _gjrzrifA;
-        "fabric-1.20.1" = _ZRPF1jBZ;
+        "fabric-1.20.1" = _L1C8PGOB;
         "fabric-1.21" = _COan3u71;
-        "fabric-1.21.1" = _XEdV5oeE;
+        "fabric-1.21.1" = _sFBsLZ52;
+        "fabric-26.1.2" = _I1WtTr7N;
+        "fabric-26.3" = _E23uK0aQ;
+        "fabric-26.4" = _P1KHYzPh;
         "pkg-v5.2.3-mc1.20.1" = _ZqcOisJA;
         "pkg-v6.0.9-mc1.21.1" = _RlccWCGn;
         "pkg-v5.2.4-mc1.20.1" = _1ZexHwlN;
@@ -76,7 +139,17 @@ let
         "pkg-v6.3.0-mc1.21.1" = _Q736qKHH;
         "pkg-v5.4.1-mc1.20.1" = _ZRPF1jBZ;
         "pkg-v6.3.1-mc1.21.1" = _XEdV5oeE;
-        "default" = _XEdV5oeE;
+        "pkg-v6.4.0-mc1.20.1" = _cvV5OP3b;
+        "pkg-v6.4.0-mc1.21.1" = _sVi4Prcq;
+        "pkg-v6.4.0-mc26.1.2" = _aXNwcSrs;
+        "pkg-v6.4.0-mc26.3" = _aG2dEQNP;
+        "pkg-v6.4.0-mc26.4" = _u1mU1GJJ;
+        "pkg-v6.4.1-mc1.20.1" = _L1C8PGOB;
+        "pkg-v6.4.1-mc1.21.1" = _sFBsLZ52;
+        "pkg-v6.4.1-mc26.1.2" = _I1WtTr7N;
+        "pkg-v6.4.1-mc26.3" = _E23uK0aQ;
+        "pkg-v6.4.1-mc26.4" = _P1KHYzPh;
+        "default" = _P1KHYzPh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-portals-updated";

@@ -221,6 +221,16 @@ let
             "file" = "helditemtooltips-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-fEEmZh6XT3qfxehscvBFbu/+ZmlWAv0AESjRSg6wfJcsgy2eAo49xGZbFzuiOZYE+0VhAWDK8TID7FHfuywgaQ==";
         };
+        _liKJFGy6 = {
+            "id" = "liKJFGy6";
+            "file" = "helditemtooltips-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-A86xW56AGO7wwXklg8fCEBK72JDaXbndO0ljWw5p2KWEiiIijtrSNbaa92tlm2Gla7u4ZQG9x4KKp++L17tCLQ==";
+        };
+        _EU9QmDFK = {
+            "id" = "EU9QmDFK";
+            "file" = "helditemtooltips-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-aCWx6u1V0GzMv2UW1YV8qa7uFuMOz565fSCTZNu+AWrR+NI/H1lcGUHoDrQV+nfcERjrHMtv271gTvwtWmnwzA==";
+        };
     in {
         "q3WY4GQl" = _q3WY4GQl;
         "tLUWTl3e" = _tLUWTl3e;
@@ -266,6 +276,8 @@ let
         "a9PRB0aK" = _a9PRB0aK;
         "3uxwamnO" = _3uxwamnO;
         "bCaIXr3p" = _bCaIXr3p;
+        "liKJFGy6" = _liKJFGy6;
+        "EU9QmDFK" = _EU9QmDFK;
         "forge-1.19.2" = _q3WY4GQl;
         "forge-1.19.3" = _PNGvUyIg;
         "forge-1.19.4" = _fG06ALW8;
@@ -292,6 +304,7 @@ let
         "fabric-26.1.2" = _yIcgS2IU;
         "fabric-26.2" = _a9PRB0aK;
         "fabric-26.3" = _3uxwamnO;
+        "fabric-26.4" = _liKJFGy6;
         "neoforge-1.20.4" = _gfwyM0Mn;
         "neoforge-1.21.1" = _GLzG8UbN;
         "neoforge-1.21.3" = _NrxxieZW;
@@ -307,6 +320,7 @@ let
         "neoforge-26.1.2" = _ICBcNKiA;
         "neoforge-26.2" = _JgPYTlnq;
         "neoforge-26.3" = _bCaIXr3p;
+        "neoforge-26.4" = _EU9QmDFK;
         "pkg-v4.0.0-1.19.2-Forge" = _q3WY4GQl;
         "pkg-v4.0.0-1.19.2-Fabric" = _tLUWTl3e;
         "pkg-v5.0.0-1.19.3-Fabric" = _MVKq40fY;
@@ -343,7 +357,8 @@ let
         "pkg-26.1.2" = _ICBcNKiA;
         "pkg-26.2.0" = _a9PRB0aK;
         "pkg-26.3.0" = _bCaIXr3p;
-        "default" = _bCaIXr3p;
+        "pkg-26.4.0" = _EU9QmDFK;
+        "default" = _EU9QmDFK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "held-item-tooltips";

@@ -171,6 +171,11 @@ let
             "file" = "nastias-miracle-stones-2.2.jar";
             "hash" = "sha512-ZEJJg8vPaBetwDo/iULg9n+4DCaShmjO2TFIonBGIIl2xSVjgD3jHSQDL4Ymhw1WAFipJlK+edLZSF+hjK33Mw==";
         };
+        _1v9RwOjP = {
+            "id" = "1v9RwOjP";
+            "file" = "nastias-miracle-stones-2.3-beta.jar";
+            "hash" = "sha512-gVmBqvNvWHXP+TjnAoACuT4FhhtYx+NseTdKnvJ+hSw0z709HdTlCyvTC/eOu0FiTfBYXZtg7fXEo1z3rKNg7Q==";
+        };
     in {
         "FxIa6gxj" = _FxIa6gxj;
         "qjjpcta2" = _qjjpcta2;
@@ -206,7 +211,8 @@ let
         "U9Z5CQX2" = _U9Z5CQX2;
         "29LQSmkP" = _29LQSmkP;
         "dgRfarUZ" = _dgRfarUZ;
-        "forge-1.20.1" = _dgRfarUZ;
+        "1v9RwOjP" = _1v9RwOjP;
+        "forge-1.20.1" = _1v9RwOjP;
         "pkg-1.0.0" = _FxIa6gxj;
         "pkg-1.1.0" = _N0agwaMD;
         "pkg-1.2.0" = _M1gGrgYj;
@@ -235,7 +241,8 @@ let
         "pkg-2.1.2" = _U9Z5CQX2;
         "pkg-2.1.3" = _29LQSmkP;
         "pkg-2.2" = _dgRfarUZ;
-        "default" = _dgRfarUZ;
+        "pkg-2.3" = _1v9RwOjP;
+        "default" = _1v9RwOjP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nastia`s-miracle-stones";

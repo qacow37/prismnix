@@ -126,6 +126,16 @@ let
             "file" = "snowy_tents-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-nrqDm5al2WAfLIyrGJ8SIfg9p8iPJkm89XWZ8j40QJZnb+a5SdwQ5L0bpur7BMoEfQbkBWvgq47BrR0tyG8m/g==";
         };
+        _pFuCjla4 = {
+            "id" = "pFuCjla4";
+            "file" = "snowy_tents-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-lRfd2UUcDd0hylEM5eKHAKxZwgKG6W7+jaxi9IlEtCp+TaVbxys0YIL2PjL8sQzggIZ8Szd5YysppWpVfIHS7A==";
+        };
+        _qhFv0Gic = {
+            "id" = "qhFv0Gic";
+            "file" = "snowy_tents-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-0kwr4Qa0+v3Y9wM/NxZYbb4FdlQD/rsWtv0KlZ2h36ZzYU4M868/OYHC9wCmb82Nh2h2lUzkotPadGH2+h8+cg==";
+        };
     in {
         "Nn2rZubG" = _Nn2rZubG;
         "x3h3JvoO" = _x3h3JvoO;
@@ -152,6 +162,8 @@ let
         "Qgep8l9m" = _Qgep8l9m;
         "FKyYNTAC" = _FKyYNTAC;
         "dOTHLJ9u" = _dOTHLJ9u;
+        "pFuCjla4" = _pFuCjla4;
+        "qhFv0Gic" = _qhFv0Gic;
         "fabric-1.19.2" = _Nn2rZubG;
         "fabric-1.20.1" = _x3h3JvoO;
         "fabric-1.21.8" = _88cFfOqM;
@@ -164,6 +176,7 @@ let
         "fabric-26.1.2" = _rgjVCu4F;
         "fabric-26.2" = _QvLnX0IC;
         "fabric-26.3" = _FKyYNTAC;
+        "fabric-26.4" = _pFuCjla4;
         "forge-1.19.2" = _x9PzJqwg;
         "forge-1.19.4" = _fg7TwgZX;
         "forge-1.20.1" = _f9ixYXaj;
@@ -178,9 +191,10 @@ let
         "neoforge-26.1.2" = _q9SbCcyS;
         "neoforge-26.2" = _Qgep8l9m;
         "neoforge-26.3" = _dOTHLJ9u;
-        "pkg-1.0.0" = _dOTHLJ9u;
+        "neoforge-26.4" = _qhFv0Gic;
+        "pkg-1.0.0" = _qhFv0Gic;
         "pkg-1.0.1" = _88cFfOqM;
-        "default" = _dOTHLJ9u;
+        "default" = _qhFv0Gic;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snowy-tents";

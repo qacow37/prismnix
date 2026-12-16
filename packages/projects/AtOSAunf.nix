@@ -2741,6 +2741,16 @@ let
             "file" = "obe+1.21.1-neoforge-1.2.16-patch.1.jar";
             "hash" = "sha512-3LpreXXDUyvJaM0pHvhurLKR0+5G+dYP5KHV6AGa1R1kQYXfqi+rL29wkjR7GTVVsBD6B6GOc266bacdgkwCaA==";
         };
+        _hSDt36MV = {
+            "id" = "hSDt36MV";
+            "file" = "obe+26.4-1.2.18.jar";
+            "hash" = "sha512-BWJbKpN7Vm2OFGnUGHKLMPAxevKfCKGG6aGgEP5ukSfhQkXjXRqUUFIhfdWbsyyARgzMBQvXg3t+gcvgMY0pcw==";
+        };
+        _aThHTQ6w = {
+            "id" = "aThHTQ6w";
+            "file" = "obe+26.3-1.2.18.jar";
+            "hash" = "sha512-BsSdLA5uLKXZGmDdqCVnCZ/bYhUqKquMwEooqJlaTFknnXXxmgjyroL5h5CJgN2NZZYnJtrKoUA+vTFO3zV9Vg==";
+        };
     in {
         "UR5glDGz" = _UR5glDGz;
         "MRW9CuTX" = _MRW9CuTX;
@@ -3290,6 +3300,8 @@ let
         "F09tNHkg" = _F09tNHkg;
         "YtHDGpQd" = _YtHDGpQd;
         "5jQSPDqm" = _5jQSPDqm;
+        "hSDt36MV" = _hSDt36MV;
+        "aThHTQ6w" = _aThHTQ6w;
         "fabric-26.1" = _Bv5UAnLA;
         "fabric-26.1.1" = _Bv5UAnLA;
         "fabric-26.1.2" = _Bv5UAnLA;
@@ -3312,9 +3324,9 @@ let
         "fabric-26.3-snapshot-5" = _aByhLlcu;
         "fabric-26.3-snapshot-6" = _aByhLlcu;
         "fabric-26.3-snapshot-7" = _aByhLlcu;
-        "fabric-26.3" = _pmQRQFwZ;
+        "fabric-26.3" = _aThHTQ6w;
         "fabric-26.4-rc-1" = _F09tNHkg;
-        "fabric-26.4" = _YtHDGpQd;
+        "fabric-26.4" = _hSDt36MV;
         "quilt-26.1" = _Bv5UAnLA;
         "quilt-26.1.1" = _Bv5UAnLA;
         "quilt-26.1.2" = _Bv5UAnLA;
@@ -3337,9 +3349,9 @@ let
         "quilt-26.3-snapshot-5" = _aByhLlcu;
         "quilt-26.3-snapshot-6" = _aByhLlcu;
         "quilt-26.3-snapshot-7" = _aByhLlcu;
-        "quilt-26.3" = _pmQRQFwZ;
+        "quilt-26.3" = _aThHTQ6w;
         "quilt-26.4-rc-1" = _F09tNHkg;
-        "quilt-26.4" = _YtHDGpQd;
+        "quilt-26.4" = _hSDt36MV;
         "neoforge-1.21" = _5jQSPDqm;
         "neoforge-1.21.1" = _5jQSPDqm;
         "neoforge-1.20.1" = _P5YV6Zi3;
@@ -3466,7 +3478,8 @@ let
         "pkg-1.2.17" = _YtHDGpQd;
         "pkg-1.2.17-beta.1" = _F09tNHkg;
         "pkg-1.2.16-patch.1" = _5jQSPDqm;
-        "default" = _5jQSPDqm;
+        "pkg-1.2.18" = _aThHTQ6w;
+        "default" = _aThHTQ6w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "obe";

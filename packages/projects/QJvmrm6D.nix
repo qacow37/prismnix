@@ -211,6 +211,26 @@ let
             "file" = "NeoSync-26.1.2-1.7.8.jar";
             "hash" = "sha512-NZe0pWWyg/VI20QC/eROptmvXKZORgnEWmmN1EdNly9Ympa1I7b7ukmKPipUl3mjQ+xC8iZYB/ulaDEiCdVJDw==";
         };
+        _Wq4DRr2P = {
+            "id" = "Wq4DRr2P";
+            "file" = "NeoSync-1.21.1-1.7.9.jar";
+            "hash" = "sha512-tZqOvcXjyesBCZTllMpZCIcQXHhX5INpGkN7FPxb0jUpuE/qLfUkIn6LDywxJ1yrS9ZocjXTcgJYWFlxFCakag==";
+        };
+        _aQV95g8t = {
+            "id" = "aQV95g8t";
+            "file" = "NeoSync-26.1.2-1.7.9.jar";
+            "hash" = "sha512-GsZh9YfClIc+aUTW8uImq3Kiwhr7sjWD8FCa4RzRSaxPYPy7SDcGqqEbBum/Dhk/qRdaUHdCo3wqKKFMKzwuhw==";
+        };
+        _VISihHHG = {
+            "id" = "VISihHHG";
+            "file" = "NeoSync-26.3-1.7.9.jar";
+            "hash" = "sha512-6kQCmNUpJQrf9+q44pPkINglRtKUtqLUv3tqRm74alj68ORc3lUy02G0pQKx9kHM3ca7m0hL0ZV9oR940XKD1w==";
+        };
+        _SksnI72f = {
+            "id" = "SksnI72f";
+            "file" = "NeoSync-1.21.1-1.7.10.jar";
+            "hash" = "sha512-tvfoTaqItV4xln3zy3c/8QkRyDufmJVDD/dzcqWqZWO835Lnmc4onSrjzlQ6mzf5fAvsQFSWuNU++1j7SsqlLQ==";
+        };
     in {
         "rq4Ifugf" = _rq4Ifugf;
         "ZlNtOtD7" = _ZlNtOtD7;
@@ -254,7 +274,11 @@ let
         "hQM5gCcc" = _hQM5gCcc;
         "SFYQclMW" = _SFYQclMW;
         "tYG4lPAn" = _tYG4lPAn;
-        "neoforge-1.21.1" = _SFYQclMW;
+        "Wq4DRr2P" = _Wq4DRr2P;
+        "aQV95g8t" = _aQV95g8t;
+        "VISihHHG" = _VISihHHG;
+        "SksnI72f" = _SksnI72f;
+        "neoforge-1.21.1" = _SksnI72f;
         "neoforge-1.21.2" = _rq4Ifugf;
         "neoforge-1.21.3" = _rq4Ifugf;
         "neoforge-1.21.4" = _rq4Ifugf;
@@ -265,7 +289,8 @@ let
         "neoforge-1.21.9" = _rq4Ifugf;
         "neoforge-1.21.10" = _rq4Ifugf;
         "neoforge-1.21.11" = _rq4Ifugf;
-        "neoforge-26.1.2" = _tYG4lPAn;
+        "neoforge-26.1.2" = _aQV95g8t;
+        "neoforge-26.3" = _VISihHHG;
         "pkg-1.0.0" = _rq4Ifugf;
         "pkg-1.21.1-1.1.0" = _ZlNtOtD7;
         "pkg-1.21.1-1.2.0" = _vB95Gs3T;
@@ -308,7 +333,11 @@ let
         "pkg-1.21.1-1.7.7" = _hQM5gCcc;
         "pkg-1.21.1-1.7.8" = _SFYQclMW;
         "pkg-26.1.2-1.7.8" = _tYG4lPAn;
-        "default" = _tYG4lPAn;
+        "pkg-1.21.1-1.7.9" = _Wq4DRr2P;
+        "pkg-26.1.2-1.7.9" = _aQV95g8t;
+        "pkg-26.3-1.7.9" = _VISihHHG;
+        "pkg-1.21.1-1.7.10" = _SksnI72f;
+        "default" = _SksnI72f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neosync";

@@ -51,6 +51,26 @@ let
             "file" = "ad_astra_rocketed-fabric-1.20.1-1.0.6.jar";
             "hash" = "sha512-otYXPuOMxs1pnJk9yKkhz2sbVmlpH4wdzw/4M3BkSkuSUaGkhk1f31AXI59HIaNziYhFH8IOctmgF38uftVcRQ==";
         };
+        _Fdk8qtFp = {
+            "id" = "Fdk8qtFp";
+            "file" = "ad_astra_rocketed-neoforge-1.21.1-1.1.0.jar";
+            "hash" = "sha512-3yokG4lxdujydTXNhGfqFL5UZHjU8XOUU5IyO8cc2svrYTiw2mQkZ+0vnDzUeJH8mvJeAtsG+cEsl4zw0JHkFQ==";
+        };
+        _kOhYJXMr = {
+            "id" = "kOhYJXMr";
+            "file" = "ad_astra_rocketed-neoforge-1.21.1-1.1.1.jar";
+            "hash" = "sha512-OsLbpngBbW/hnuzF8r6d91T32BN1zeqj3dlgPJ8YRQQzO/I1Y1TqJTiIHduHcsvofiAKukwso66YIv2pgUrzng==";
+        };
+        _LaVeNKH9 = {
+            "id" = "LaVeNKH9";
+            "file" = "ad_astra_rocketed-forge-1.20.1-1.1.1.jar";
+            "hash" = "sha512-WVYd5GvpgdoM2znbSA/qdq57IvdamSOwaZtgZDcDKjs7m485nqLMqol8MsMr2gJ93VfHr0TCrBf9qXYMxwPWLA==";
+        };
+        _p7Yq53F3 = {
+            "id" = "p7Yq53F3";
+            "file" = "ad_astra_rocketed-fabric-1.20.1-1.1.1.jar";
+            "hash" = "sha512-UWGHv4Qtq31wuS2TjKvrCMHd29uC/VdlHxvyAGmsYqMgkLzYFDNjamjwOgAUW65mPqnggsiLrCpFe+FQd9Xadw==";
+        };
     in {
         "6y5Kg53F" = _6y5Kg53F;
         "xqAgcHrR" = _xqAgcHrR;
@@ -62,21 +82,30 @@ let
         "FnaAvgcD" = _FnaAvgcD;
         "K41GsJpl" = _K41GsJpl;
         "khWRJKtl" = _khWRJKtl;
-        "fabric-1.20.1" = _khWRJKtl;
+        "Fdk8qtFp" = _Fdk8qtFp;
+        "kOhYJXMr" = _kOhYJXMr;
+        "LaVeNKH9" = _LaVeNKH9;
+        "p7Yq53F3" = _p7Yq53F3;
+        "fabric-1.20.1" = _p7Yq53F3;
         "fabric-1.20.2" = _BYs1fi4E;
         "fabric-1.20.3" = _BYs1fi4E;
         "fabric-1.20.4" = _BYs1fi4E;
-        "forge-1.20.1" = _K41GsJpl;
+        "forge-1.20.1" = _LaVeNKH9;
         "forge-1.20.2" = _FnaAvgcD;
         "forge-1.20.3" = _FnaAvgcD;
         "forge-1.20.4" = _FnaAvgcD;
+        "neoforge-1.21.1" = _kOhYJXMr;
         "pkg-1.0.0" = _xqAgcHrR;
         "pkg-1.0.1" = _CLlqdRLT;
         "pkg-1.0.2" = _pElVS15s;
         "pkg-1.0.3" = _FnaAvgcD;
         "pkg-1.0.6-forge" = _K41GsJpl;
         "pkg-1.0.6-fabric" = _khWRJKtl;
-        "default" = _khWRJKtl;
+        "pkg-1.1.0+1.21.1-neoforge" = _Fdk8qtFp;
+        "pkg-1.1.1+1.21.1-neoforge" = _kOhYJXMr;
+        "pkg-1.1.1+1.20.1-forge" = _LaVeNKH9;
+        "pkg-1.1.1+1.20.1-fabric" = _p7Yq53F3;
+        "default" = _p7Yq53F3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ad-astra-rocketed";

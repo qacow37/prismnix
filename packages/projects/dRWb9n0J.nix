@@ -41,6 +41,16 @@ let
             "file" = "mineable_spawners-1.2.1.jar";
             "hash" = "sha512-1fJMRUWUc4yMH/poPiwxyBnjCjBXBRWT0ZW6eIGQDrN8B0Jb8D5W/LqFenaMcsKuNQezita6luluc7Paf2J8uw==";
         };
+        _aRKvC8EG = {
+            "id" = "aRKvC8EG";
+            "file" = "mineablespawner26.4v1.2.2.zip";
+            "hash" = "sha512-j0DeNb21YOWZTMdMz5SmZQgEO2LsjWH5QNZ66aROk4t6C5hfIDVX+wdCUO+450/v7Kl8leSLFbrlkrhEO806sA==";
+        };
+        _SzCKtt0w = {
+            "id" = "SzCKtt0w";
+            "file" = "mineable_spawners-1.2.2.jar";
+            "hash" = "sha512-t09dsvvDnBMDZ+273ANoUiuoM1n0EJ6NQxr8ZHi0rEk0fRD/eqgT35kuo1HFlGRTwTydcQCB7UbjgZZ5mk6eXA==";
+        };
     in {
         "M5Wo9kgU" = _M5Wo9kgU;
         "8gXqY9QX" = _8gXqY9QX;
@@ -50,6 +60,8 @@ let
         "wxjyU9oj" = _wxjyU9oj;
         "5sBH2lyl" = _5sBH2lyl;
         "af7GS2nL" = _af7GS2nL;
+        "aRKvC8EG" = _aRKvC8EG;
+        "SzCKtt0w" = _SzCKtt0w;
         "datapack-1.21.8" = _GyqoXey5;
         "datapack-1.21.9" = _GyqoXey5;
         "datapack-1.21.10" = _GyqoXey5;
@@ -59,7 +71,8 @@ let
         "datapack-26.1" = _GyqoXey5;
         "datapack-26.1.1" = _GyqoXey5;
         "datapack-26.1.2" = _GyqoXey5;
-        "datapack-26.3" = _5sBH2lyl;
+        "datapack-26.3" = _aRKvC8EG;
+        "datapack-26.4" = _aRKvC8EG;
         "fabric-1.21.8" = _fdqCoMvV;
         "fabric-1.21.9" = _fdqCoMvV;
         "fabric-1.21.10" = _fdqCoMvV;
@@ -69,7 +82,8 @@ let
         "fabric-26.1" = _fdqCoMvV;
         "fabric-26.1.1" = _fdqCoMvV;
         "fabric-26.1.2" = _fdqCoMvV;
-        "fabric-26.3" = _af7GS2nL;
+        "fabric-26.3" = _SzCKtt0w;
+        "fabric-26.4" = _SzCKtt0w;
         "forge-1.21.8" = _fdqCoMvV;
         "forge-1.21.9" = _fdqCoMvV;
         "forge-1.21.10" = _fdqCoMvV;
@@ -79,7 +93,8 @@ let
         "forge-26.1" = _fdqCoMvV;
         "forge-26.1.1" = _fdqCoMvV;
         "forge-26.1.2" = _fdqCoMvV;
-        "forge-26.3" = _af7GS2nL;
+        "forge-26.3" = _SzCKtt0w;
+        "forge-26.4" = _SzCKtt0w;
         "neoforge-1.21.8" = _fdqCoMvV;
         "neoforge-1.21.9" = _fdqCoMvV;
         "neoforge-1.21.10" = _fdqCoMvV;
@@ -89,7 +104,8 @@ let
         "neoforge-26.1" = _fdqCoMvV;
         "neoforge-26.1.1" = _fdqCoMvV;
         "neoforge-26.1.2" = _fdqCoMvV;
-        "neoforge-26.3" = _af7GS2nL;
+        "neoforge-26.3" = _SzCKtt0w;
+        "neoforge-26.4" = _SzCKtt0w;
         "quilt-1.21.8" = _fdqCoMvV;
         "quilt-1.21.9" = _fdqCoMvV;
         "quilt-1.21.10" = _fdqCoMvV;
@@ -99,7 +115,8 @@ let
         "quilt-26.1" = _fdqCoMvV;
         "quilt-26.1.1" = _fdqCoMvV;
         "quilt-26.1.2" = _fdqCoMvV;
-        "quilt-26.3" = _af7GS2nL;
+        "quilt-26.3" = _SzCKtt0w;
+        "quilt-26.4" = _SzCKtt0w;
         "pkg-1.0" = _M5Wo9kgU;
         "pkg-1.0+mod" = _8gXqY9QX;
         "pkg-1.1" = _GyqoXey5;
@@ -108,7 +125,9 @@ let
         "pkg-1.2+mod" = _wxjyU9oj;
         "pkg-1.2.1" = _5sBH2lyl;
         "pkg-1.2.1+mod" = _af7GS2nL;
-        "default" = _af7GS2nL;
+        "pkg-1.2.2" = _aRKvC8EG;
+        "pkg-1.2.2+mod" = _SzCKtt0w;
+        "default" = _SzCKtt0w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mineable_spawners";

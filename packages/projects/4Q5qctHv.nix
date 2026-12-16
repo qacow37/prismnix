@@ -306,6 +306,16 @@ let
             "file" = "reanimal-neoforge-0.7.2+26.1.2.jar";
             "hash" = "sha512-IHeo0v12dWzLSkEnJPu6dT+fNSTQ3r8vKpyNCbF4tKs/zJCSSPRoUF6cUVjyZJEnPjr+yt63mbK/s5ByE7PIgQ==";
         };
+        _NV4E9BPS = {
+            "id" = "NV4E9BPS";
+            "file" = "reanimal-fabric-0.7.2+1.21.1.jar";
+            "hash" = "sha512-2X5+H1CDrTPurhBQAE8mitz4yY/IJtsojoI1bVDj0QrhfAt8wyiqm5kyMBT+6u679qhpGCBZV05CS6X15eAd5A==";
+        };
+        _p94AFeaB = {
+            "id" = "p94AFeaB";
+            "file" = "reanimal-neoforge-0.7.2+1.21.1.jar";
+            "hash" = "sha512-Bqw59o+r6Ohht+w/ulORUNBkuWqy4+XlDVec7ypDyK1kWDz52Pr6dhF1QlgxvtXm5Qva8z1pp9mo6um3cWOJeA==";
+        };
     in {
         "dKygY4fF" = _dKygY4fF;
         "5M9w4zgt" = _5M9w4zgt;
@@ -368,11 +378,14 @@ let
         "9Ie3FGy6" = _9Ie3FGy6;
         "oGchUUFp" = _oGchUUFp;
         "Lekety2F" = _Lekety2F;
-        "neoforge-1.21.1" = _yOEHRyHw;
+        "NV4E9BPS" = _NV4E9BPS;
+        "p94AFeaB" = _p94AFeaB;
+        "neoforge-1.21.1" = _p94AFeaB;
         "neoforge-26.3" = _9Ie3FGy6;
         "neoforge-26.1.2" = _Lekety2F;
         "fabric-26.3" = _F9yksPbB;
         "fabric-26.1.2" = _oGchUUFp;
+        "fabric-1.21.1" = _NV4E9BPS;
         "pkg-0.2" = _dKygY4fF;
         "pkg-0.2.1" = _5M9w4zgt;
         "pkg-0.2.2" = _d6KmbWDe;
@@ -408,7 +421,8 @@ let
         "pkg-0.7.1+26.1.2" = _myti7Vzp;
         "pkg-0.7.2+26.3" = _9Ie3FGy6;
         "pkg-0.7.2+26.1.2" = _Lekety2F;
-        "default" = _Lekety2F;
+        "pkg-0.7.2+1.21.1" = _p94AFeaB;
+        "default" = _p94AFeaB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "re-animal";

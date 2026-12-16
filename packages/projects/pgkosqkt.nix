@@ -31,6 +31,26 @@ let
             "file" = "everchristmas-1.2.jar";
             "hash" = "sha512-GvnVdKBoP97jnW3K+5Fhlpoq34yYuHaZkjrQjUHsg1frnP3AROKkpc5vY2iUMN3Abwh2dnNcUZ89PdJ2+9tkpA==";
         };
+        _15cCtWt0 = {
+            "id" = "15cCtWt0";
+            "file" = "EverChristmas DP.zip";
+            "hash" = "sha512-2dYypSiQXFLf1aNjft4y3zhJOrvONJ2A6JXZd5Y6ZAQUOKp5xlz1+fnJHHwn+vgxzxjzGx9Ze1mbYPSGERK9Lg==";
+        };
+        _n9jB3iHP = {
+            "id" = "n9jB3iHP";
+            "file" = "everchristmas-V1.3.jar";
+            "hash" = "sha512-WiLiPCaYPg9FxX1KGCkcAr+ztG2vFK0Ex3KPGs19geTxwJczuKnh7T2ytuIAg3bqQvHcPcdIcp+mmrfnb9A/Sg==";
+        };
+        _lRS3TIVO = {
+            "id" = "lRS3TIVO";
+            "file" = "EverChristmas DP.zip";
+            "hash" = "sha512-+ePZXPrqOyKANXMnAYeVXfyKtmA9+B8vrftxhfywgFQZ/Ax9q7ZWaIRMorxldfwbsCXoxKg+9b6SsJ8XiPmTRA==";
+        };
+        _J9oudDxs = {
+            "id" = "J9oudDxs";
+            "file" = "everchristmas-V1.4.jar";
+            "hash" = "sha512-qXMgZ67m5VXbc4vpjqLd+qC7NIb8jXMLMuU9P+x2PUBg9g1grJh5TYI85cTTqIVaVxEVt14a0PqI4UZNOQI7PQ==";
+        };
     in {
         "1S1xg5vo" = _1S1xg5vo;
         "oINlIj9u" = _oINlIj9u;
@@ -38,6 +58,10 @@ let
         "KMrNQ6JU" = _KMrNQ6JU;
         "QaZw0tL9" = _QaZw0tL9;
         "Qp1R7GMa" = _Qp1R7GMa;
+        "15cCtWt0" = _15cCtWt0;
+        "n9jB3iHP" = _n9jB3iHP;
+        "lRS3TIVO" = _lRS3TIVO;
+        "J9oudDxs" = _J9oudDxs;
         "datapack-1.21.9" = _QaZw0tL9;
         "datapack-1.21.10" = _QaZw0tL9;
         "datapack-25w41a" = _QaZw0tL9;
@@ -54,6 +78,8 @@ let
         "datapack-26.1.1" = _QaZw0tL9;
         "datapack-26.1.2" = _QaZw0tL9;
         "datapack-26.2" = _QaZw0tL9;
+        "datapack-26.4" = _lRS3TIVO;
+        "datapack-26.3" = _15cCtWt0;
         "fabric-1.21.9" = _Qp1R7GMa;
         "fabric-1.21.10" = _Qp1R7GMa;
         "fabric-25w41a" = _Qp1R7GMa;
@@ -70,6 +96,8 @@ let
         "fabric-26.1.1" = _Qp1R7GMa;
         "fabric-26.1.2" = _Qp1R7GMa;
         "fabric-26.2" = _Qp1R7GMa;
+        "fabric-26.4" = _J9oudDxs;
+        "fabric-26.3" = _n9jB3iHP;
         "forge-1.21.9" = _Qp1R7GMa;
         "forge-1.21.10" = _Qp1R7GMa;
         "forge-25w41a" = _Qp1R7GMa;
@@ -86,6 +114,8 @@ let
         "forge-26.1.1" = _Qp1R7GMa;
         "forge-26.1.2" = _Qp1R7GMa;
         "forge-26.2" = _Qp1R7GMa;
+        "forge-26.4" = _J9oudDxs;
+        "forge-26.3" = _n9jB3iHP;
         "neoforge-1.21.9" = _Qp1R7GMa;
         "neoforge-1.21.10" = _Qp1R7GMa;
         "neoforge-25w41a" = _Qp1R7GMa;
@@ -102,6 +132,8 @@ let
         "neoforge-26.1.1" = _Qp1R7GMa;
         "neoforge-26.1.2" = _Qp1R7GMa;
         "neoforge-26.2" = _Qp1R7GMa;
+        "neoforge-26.4" = _J9oudDxs;
+        "neoforge-26.3" = _n9jB3iHP;
         "quilt-1.21.9" = _Qp1R7GMa;
         "quilt-1.21.10" = _Qp1R7GMa;
         "quilt-25w41a" = _Qp1R7GMa;
@@ -118,13 +150,19 @@ let
         "quilt-26.1.1" = _Qp1R7GMa;
         "quilt-26.1.2" = _Qp1R7GMa;
         "quilt-26.2" = _Qp1R7GMa;
+        "quilt-26.4" = _J9oudDxs;
+        "quilt-26.3" = _n9jB3iHP;
         "pkg-V1.0" = _1S1xg5vo;
         "pkg-V1.0+mod" = _oINlIj9u;
         "pkg-V1.1" = _QH0H1KTi;
         "pkg-V1.1+mod" = _KMrNQ6JU;
         "pkg-1.2" = _QaZw0tL9;
         "pkg-1.2+mod" = _Qp1R7GMa;
-        "default" = _Qp1R7GMa;
+        "pkg-V1.3" = _15cCtWt0;
+        "pkg-V1.3+mod" = _n9jB3iHP;
+        "pkg-V1.4" = _lRS3TIVO;
+        "pkg-V1.4+mod" = _J9oudDxs;
+        "default" = _J9oudDxs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "everchristmas";

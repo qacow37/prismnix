@@ -566,6 +566,16 @@ let
             "file" = "Terrain Slabs v3.5.2-26.3-neoforge.jar";
             "hash" = "sha512-tGPhxAtq9wmg73X+lTB1nNe+jw6BPI9gy5uuPUyN6ifis7u5DFNe/V1NN9H43xWi1my7Rs4WJpd6KHCeaPJdWQ==";
         };
+        _ycQLW2Ri = {
+            "id" = "ycQLW2Ri";
+            "file" = "Terrain Slabs v3.5.2-26.4-neoforge.jar";
+            "hash" = "sha512-tZUozPB4jZDzbE8ouYkjFdZ1x1LtKCKj+60Rd3EQi1RO35Pl3mv9raKuL41tHuVBmPClwdx0LfPWJC3ELZa3oA==";
+        };
+        _fjuPT0Dq = {
+            "id" = "fjuPT0Dq";
+            "file" = "Terrain Slabs v3.5.2-26.4-fabric.jar";
+            "hash" = "sha512-Q5Zn5Yw6p3fnqcZew3hV1AYaDXbFNdwijgDWuZQ2OBgEZ6u95wrWk5TiwdkLcEwmt6M/3JRM3EuDh/DfYPZMIQ==";
+        };
     in {
         "FvqH3axN" = _FvqH3axN;
         "nMyH3GOL" = _nMyH3GOL;
@@ -680,6 +690,8 @@ let
         "XFDMb0rt" = _XFDMb0rt;
         "dQhaUBK0" = _dQhaUBK0;
         "NQi7hgv1" = _NQi7hgv1;
+        "ycQLW2Ri" = _ycQLW2Ri;
+        "fjuPT0Dq" = _fjuPT0Dq;
         "fabric-1.21.1" = _7uy3h3Wu;
         "fabric-1.21.2" = _uLkE6wDF;
         "fabric-1.21.3" = _lPtX2pYm;
@@ -690,11 +702,13 @@ let
         "fabric-26.1.2" = _76btxvkS;
         "fabric-26.2" = _ghb8NWuP;
         "fabric-26.3" = _dQhaUBK0;
+        "fabric-26.4" = _fjuPT0Dq;
         "neoforge-1.21.1" = _1dYKrrP8;
         "neoforge-1.21.11" = _ullVpcg5;
         "neoforge-26.1.2" = _awBvmPJY;
         "neoforge-26.2" = _GhywNXnW;
         "neoforge-26.3" = _NQi7hgv1;
+        "neoforge-26.4" = _ycQLW2Ri;
         "forge-1.20.1" = _fhdOSK5I;
         "pkg-1.0.0" = _FvqH3axN;
         "pkg-1.0.1" = _nMyH3GOL;
@@ -748,8 +762,8 @@ let
         "pkg-3.3.3b" = _awBvmPJY;
         "pkg-3.5.0" = _ziZEbRL1;
         "pkg-3.5.1" = _XFDMb0rt;
-        "pkg-3.5.2" = _NQi7hgv1;
-        "default" = _NQi7hgv1;
+        "pkg-3.5.2" = _fjuPT0Dq;
+        "default" = _fjuPT0Dq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "countereds-terrain-slabs";

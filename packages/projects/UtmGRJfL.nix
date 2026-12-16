@@ -46,6 +46,11 @@ let
             "file" = "obsidiantoolsandmore-1.0.5-26.3.jar";
             "hash" = "sha512-aVqENkxdhN03o/gJvxW5nNqKuCZLb44kAOnC1aNNjyLoqea2OC1ZGGWTqQd+DmvOigfNJHN97ZAnz2+YoZMDeA==";
         };
+        _Sj3lbZgA = {
+            "id" = "Sj3lbZgA";
+            "file" = "obsidiantoolsandmore-1.0.1-26.4.jar";
+            "hash" = "sha512-WbKGzkPLM+E/aXnUwjKs97f0VR5g5DLIOaCe2QlWgZiiQKzcUaYb5GpLlNqyKYDMEL98kyX4hG3PEE1HvFp4hQ==";
+        };
     in {
         "gXhnHN0p" = _gXhnHN0p;
         "jnjjoI1H" = _jnjjoI1H;
@@ -56,11 +61,13 @@ let
         "XUIHnkJF" = _XUIHnkJF;
         "QAb1ZFrz" = _QAb1ZFrz;
         "oIpx00um" = _oIpx00um;
+        "Sj3lbZgA" = _Sj3lbZgA;
         "fabric-26.1" = _gXhnHN0p;
         "fabric-26.1.1" = _jnjjoI1H;
         "fabric-26.1.2" = _nyaVRfRD;
         "fabric-26.2" = _aO1A6GWz;
         "fabric-26.3" = _XUIHnkJF;
+        "fabric-26.4" = _Sj3lbZgA;
         "neoforge-26.1" = _s2IQs8Ee;
         "neoforge-26.1.1" = _s2IQs8Ee;
         "neoforge-26.1.2" = _s2IQs8Ee;
@@ -71,7 +78,8 @@ let
         "pkg-1.0.0-26.2" = _E4LpJK75;
         "pkg-1.0.1-26.3" = _QAb1ZFrz;
         "pkg-1.0.5-26.3" = _oIpx00um;
-        "default" = _oIpx00um;
+        "pkg-1.0.1-26.4" = _Sj3lbZgA;
+        "default" = _Sj3lbZgA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "obsidiantoolsandmore";

@@ -86,6 +86,26 @@ let
             "file" = "litematica-printer-1.1.3-hotfix.1+26.3.jar";
             "hash" = "sha512-0D0vBhv3KAFU+lxZH5HBPpQ4c6ZdhDvsCUeED+ypPrTxoFq9ptSAXP9xn6HCeUdjfBfmimxEIvmHGZ/2uqyGzA==";
         };
+        _WqseV7wg = {
+            "id" = "WqseV7wg";
+            "file" = "litematica-printer-1.2.0+26.1.2.jar";
+            "hash" = "sha512-dSDaVmrMAJ9GQ6hrVUJsJtP0UfMaRmqimJKrW4aBy/KRwysJ2PDNB5aeINiDVUddWkKTWSvFBMw6qp0hjYugnA==";
+        };
+        _gky3pKDF = {
+            "id" = "gky3pKDF";
+            "file" = "litematica-printer-1.2.0+26.2.jar";
+            "hash" = "sha512-vTWTX1vKWKS+PhuepBar8JSQ5u4ydMubwsBbEVk2kOToMEejnH7W74XtI4gQ8WAuegZzX7Ek9q4iJo2QS/asig==";
+        };
+        _FmL7Xd14 = {
+            "id" = "FmL7Xd14";
+            "file" = "litematica-printer-1.2.0+26.3.jar";
+            "hash" = "sha512-2MFP2mZkxvJepJgUoDEzYjZ9748WbRr30kQYav77KNfV557kiAT7EeR0rLroTkw253/vzMgivQwyahBHfZCWog==";
+        };
+        _SXDpJYUm = {
+            "id" = "SXDpJYUm";
+            "file" = "litematica-printer-1.2.0+26.4.jar";
+            "hash" = "sha512-oHYrBaOVFTSXdFrIJV2HNnliTFohv9+y/h5GlauLEyPez2eRNq724AwLHYQD4mXUWKe19Go5veNZw4Ur4DSmPg==";
+        };
     in {
         "7I59EVjt" = _7I59EVjt;
         "xccJa4CN" = _xccJa4CN;
@@ -104,11 +124,16 @@ let
         "iybhjbQL" = _iybhjbQL;
         "7cd4N0vV" = _7cd4N0vV;
         "1PnMozjQ" = _1PnMozjQ;
-        "fabric-26.1" = _iybhjbQL;
-        "fabric-26.1.1" = _iybhjbQL;
-        "fabric-26.1.2" = _iybhjbQL;
-        "fabric-26.2" = _7cd4N0vV;
-        "fabric-26.3" = _1PnMozjQ;
+        "WqseV7wg" = _WqseV7wg;
+        "gky3pKDF" = _gky3pKDF;
+        "FmL7Xd14" = _FmL7Xd14;
+        "SXDpJYUm" = _SXDpJYUm;
+        "fabric-26.1" = _WqseV7wg;
+        "fabric-26.1.1" = _WqseV7wg;
+        "fabric-26.1.2" = _WqseV7wg;
+        "fabric-26.2" = _gky3pKDF;
+        "fabric-26.3" = _FmL7Xd14;
+        "fabric-26.4" = _SXDpJYUm;
         "pkg-1.0.0+26.1.2" = _7I59EVjt;
         "pkg-1.0.0+26.2" = _xccJa4CN;
         "pkg-1.1.0+26.2" = _pIvCKHAf;
@@ -126,7 +151,11 @@ let
         "pkg-1.1.3+26.1.2" = _iybhjbQL;
         "pkg-1.1.3+26.2" = _7cd4N0vV;
         "pkg-1.1.3-hotfix.1+26.3" = _1PnMozjQ;
-        "default" = _1PnMozjQ;
+        "pkg-1.2.0+26.1.2" = _WqseV7wg;
+        "pkg-1.2.0+26.2" = _gky3pKDF;
+        "pkg-1.2.0+26.3" = _FmL7Xd14;
+        "pkg-1.2.0+26.4" = _SXDpJYUm;
+        "default" = _SXDpJYUm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematica-printer-4th";

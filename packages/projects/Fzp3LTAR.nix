@@ -151,6 +151,16 @@ let
             "file" = "better-frost-walker-neoforge-26.1-3.1.1+neoforge+26.1.jar";
             "hash" = "sha512-N5UxjJOskPsm4MqBwfCLjx68OBXzRLRlJ+k/zbtfr5d5CzqSu8kAQydVIux7VITM83fFzDo5HrBi2UFL1j9yBw==";
         };
+        _HdGigEH8 = {
+            "id" = "HdGigEH8";
+            "file" = "better-frost-walker-fabric-26.4-3.2.0+fabric+26.4.jar";
+            "hash" = "sha512-ToqD7MjcpWywNM1B6gRC9endCDbiZd8qTD8wASpnIql3lgNoXiSaebRCkvGQOTJ1k77Z1+ThVyDYbpx8QOGfcA==";
+        };
+        _GWf4qiBo = {
+            "id" = "GWf4qiBo";
+            "file" = "better-frost-walker-neoforge-26.4-3.2.0+neoforge+26.4.jar";
+            "hash" = "sha512-CVpBAzpEpBnCVPmIr9Ewzv1/YUcI0LtX14GjYN7uHRPCWbn8VQjo09msw0QA4SKLmwGhpsHYTyRT61qFAFX6rQ==";
+        };
     in {
         "zzYayO2a" = _zzYayO2a;
         "PXeEDV50" = _PXeEDV50;
@@ -182,6 +192,8 @@ let
         "EUAyw8ne" = _EUAyw8ne;
         "IP6nL1jL" = _IP6nL1jL;
         "UN0tVFmA" = _UN0tVFmA;
+        "HdGigEH8" = _HdGigEH8;
+        "GWf4qiBo" = _GWf4qiBo;
         "fabric-1.19.3" = _nh6MSPNa;
         "fabric-1.19" = _AlbhlqQj;
         "fabric-1.19.1" = _AlbhlqQj;
@@ -229,12 +241,14 @@ let
         "fabric-26.1.2" = _EUAyw8ne;
         "fabric-26.2" = _EUAyw8ne;
         "fabric-26.3" = _IP6nL1jL;
+        "fabric-26.4" = _HdGigEH8;
         "quilt-1.21.1" = _WwzNwCrk;
         "neoforge-26.1" = _UN0tVFmA;
         "neoforge-26.1.1" = _UN0tVFmA;
         "neoforge-26.1.2" = _UN0tVFmA;
         "neoforge-26.2" = _UN0tVFmA;
         "neoforge-26.3" = _v4ioGGMe;
+        "neoforge-26.4" = _GWf4qiBo;
         "pkg-1.0.0" = _zzYayO2a;
         "pkg-1.1.0" = _PXeEDV50;
         "pkg-1.1.1+1.19.2" = _AlbhlqQj;
@@ -262,7 +276,9 @@ let
         "pkg-3.1.1+fabric+26.1" = _EUAyw8ne;
         "pkg-3.1.1+fabric+26.3" = _IP6nL1jL;
         "pkg-3.1.1+neoforge+26.1" = _UN0tVFmA;
-        "default" = _UN0tVFmA;
+        "pkg-3.2.0+fabric+26.4" = _HdGigEH8;
+        "pkg-3.2.0+neoforge+26.4" = _GWf4qiBo;
+        "default" = _GWf4qiBo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-frost-walker";

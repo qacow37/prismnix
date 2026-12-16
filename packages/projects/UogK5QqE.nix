@@ -361,6 +361,26 @@ let
             "file" = "turtlematic-fabric-1.21.1-1.4.10.jar";
             "hash" = "sha512-edAVyjp9ktoJE4okJHkrQaBRjayejpkzZehxy/EbIU+MGSFpj0Bm7bZqprtL98aJHwONJpjAFxJaPnXCZC7gZg==";
         };
+        _hxdornOM = {
+            "id" = "hxdornOM";
+            "file" = "turtlematic-fabric-1.20.1-1.5.0.jar";
+            "hash" = "sha512-Jdeh8HZUrBgexgENlb1pSpXcanOhxsoYM/+JRLQ4/fnFKMJe5/D2iBDyTJ1xU4J1gIydExvikpg/T44hIc1vVw==";
+        };
+        _wIJUfbXy = {
+            "id" = "wIJUfbXy";
+            "file" = "turtlematic-forge-1.20.1-1.5.0.jar";
+            "hash" = "sha512-Ov08Obdeu1dUF7rvDCrafa5oahQ4L4Ml0CFlUS4prAICASc4GDUlTbPHDa8SPMbcKmnA3eDBsMf+FlIe4ex7Cg==";
+        };
+        _vl4FPxHp = {
+            "id" = "vl4FPxHp";
+            "file" = "turtlematic-fabric-1.21.1-1.5.2.jar";
+            "hash" = "sha512-q3jURrcXA5361qj+2HBOi9VM49vDSFni1pIKTUKZYJzyRVjmgrbUddba7VYt02fvZpPg5rmE0JxVyUIuPLV+uA==";
+        };
+        _pHHeoetU = {
+            "id" = "pHHeoetU";
+            "file" = "turtlematic-forge-1.21.1-1.5.2.jar";
+            "hash" = "sha512-/c8yEkvCKTbOxHACsz0JXZYvtIpy0EKmrKWeO/b1AJ/TdGyO+kYIr6nVQH57XAKYyNXCMnGXoaMBlWyDIvmUog==";
+        };
     in {
         "d0swwYuN" = _d0swwYuN;
         "TjeSqWtI" = _TjeSqWtI;
@@ -434,16 +454,20 @@ let
         "HPe21l9I" = _HPe21l9I;
         "BYUhSZ5W" = _BYUhSZ5W;
         "RsDpCtUL" = _RsDpCtUL;
+        "hxdornOM" = _hxdornOM;
+        "wIJUfbXy" = _wIJUfbXy;
+        "vl4FPxHp" = _vl4FPxHp;
+        "pHHeoetU" = _pHHeoetU;
         "fabric-1.18.2" = _kkcAJxxV;
         "fabric-1.19.2" = _40PAKicl;
         "fabric-1.19.4" = _hxbLz5Y3;
         "fabric-1.20" = _yMqwtgzW;
-        "fabric-1.20.1" = _lPsvhYzr;
-        "fabric-1.21.1" = _RsDpCtUL;
+        "fabric-1.20.1" = _hxdornOM;
+        "fabric-1.21.1" = _vl4FPxHp;
         "forge-1.19.4" = _NwZ92Xzx;
         "forge-1.20" = _lKSvbiQ9;
-        "forge-1.20.1" = _HPe21l9I;
-        "neoforge-1.21.1" = _BYUhSZ5W;
+        "forge-1.20.1" = _wIJUfbXy;
+        "neoforge-1.21.1" = _pHHeoetU;
         "pkg-0.4.3" = _d0swwYuN;
         "pkg-1.18.2-0.5.3" = _TjeSqWtI;
         "pkg-1.19.2-0.5.3" = _qnmXM95A;
@@ -483,7 +507,9 @@ let
         "pkg-1.20.1-1.4.9" = _mpBlDa7m;
         "pkg-1.20.1-1.4.10" = _HPe21l9I;
         "pkg-1.21.1-1.4.10" = _RsDpCtUL;
-        "default" = _RsDpCtUL;
+        "pkg-1.20.1-1.5.0" = _wIJUfbXy;
+        "pkg-1.21.1-1.5.2" = _pHHeoetU;
+        "default" = _pHHeoetU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "turtlematic";

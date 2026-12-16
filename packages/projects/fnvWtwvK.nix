@@ -116,6 +116,16 @@ let
             "file" = "survivalhouse-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-upm410+ehfKqEq9joJ7SDufHntMxcr1ES1pP5wPw+IAGB/rZvome3sF70ZpiSfrk53ha4AI9Dtv2HV0oUI2c8A==";
         };
+        _HXQZkVC3 = {
+            "id" = "HXQZkVC3";
+            "file" = "survivalhouse-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-NRV3F1BbE29/Sl8+aPybiqmACzpJXRocXwe2Y+T5/j/5F3OFsD/r8clUe+qIcqoAAS1Ov4YIARlDFmzCR25cfw==";
+        };
+        _FsvwZ3Ib = {
+            "id" = "FsvwZ3Ib";
+            "file" = "survivalhouse-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-QV8ATtgFUZPMci8kqjMOtAAjyD/8dfOiIFIBLIyMDiDUcZpRvFvLpgxlLYZOe6eCqy98tJxoPi0uNJ9mvhLHiQ==";
+        };
     in {
         "kn1u27Oo" = _kn1u27Oo;
         "DG0U0lZV" = _DG0U0lZV;
@@ -140,6 +150,8 @@ let
         "dqE8ywaV" = _dqE8ywaV;
         "Yanfbj5L" = _Yanfbj5L;
         "2QeN2yN4" = _2QeN2yN4;
+        "HXQZkVC3" = _HXQZkVC3;
+        "FsvwZ3Ib" = _FsvwZ3Ib;
         "forge-1.19.2" = _nD6Mucoi;
         "forge-1.20.1" = _pR0wIOGd;
         "neoforge-1.20.4" = _WuVxxlFA;
@@ -151,6 +163,7 @@ let
         "neoforge-26.1.2" = _b2LjhvHk;
         "neoforge-26.2" = _dqE8ywaV;
         "neoforge-26.3" = _2QeN2yN4;
+        "neoforge-26.4" = _FsvwZ3Ib;
         "fabric-1.20.1" = _JsOJGSVZ;
         "fabric-1.21.8" = _X5TfkvB6;
         "fabric-1.21.10" = _8PMRERx1;
@@ -159,11 +172,12 @@ let
         "fabric-26.1.2" = _j0oYHkOw;
         "fabric-26.2" = _WwMlefQt;
         "fabric-26.3" = _Yanfbj5L;
-        "pkg-1.0.0" = _2QeN2yN4;
+        "fabric-26.4" = _HXQZkVC3;
+        "pkg-1.0.0" = _FsvwZ3Ib;
         "pkg-1.1.0" = _WuVxxlFA;
         "pkg-1.2.0" = _JsOJGSVZ;
         "pkg-1.3.0" = _qBmTJqtu;
-        "default" = _2QeN2yN4;
+        "default" = _FsvwZ3Ib;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "beginner-survival-house";

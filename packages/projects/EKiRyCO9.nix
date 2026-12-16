@@ -21,11 +21,17 @@ let
             "file" = "no-tooltips-1.0.0.jar";
             "hash" = "sha512-okYi7gbOdsljU+r4LBOLJrAzPyPScl3likN2VV7myj6Vo3rWTO/Zc8+O51FYGHyFZUFORvCufMaeeV78z14ZqA==";
         };
+        _RPwX06UK = {
+            "id" = "RPwX06UK";
+            "file" = "no-tooltips-1.0.0.jar";
+            "hash" = "sha512-Keu4GDt/YIwi+1lDba49iucdHOllxa6Enki5gJURxNw4sf9jfY0aQtr3kjVlNoqp2MnNBAC3QYfQwmTsH1rHFA==";
+        };
     in {
         "YVqK3Hmj" = _YVqK3Hmj;
         "TYHweTc9" = _TYHweTc9;
         "6Z26anrH" = _6Z26anrH;
         "HiMqtnI0" = _HiMqtnI0;
+        "RPwX06UK" = _RPwX06UK;
         "fabric-1.21" = _YVqK3Hmj;
         "fabric-1.21.1" = _YVqK3Hmj;
         "fabric-1.21.2" = _YVqK3Hmj;
@@ -43,8 +49,9 @@ let
         "fabric-26.1.2" = _TYHweTc9;
         "fabric-26.2" = _6Z26anrH;
         "fabric-26.3" = _HiMqtnI0;
-        "pkg-1.0.0" = _HiMqtnI0;
-        "default" = _HiMqtnI0;
+        "fabric-26.4" = _RPwX06UK;
+        "pkg-1.0.0" = _RPwX06UK;
+        "default" = _RPwX06UK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-tool-tips";

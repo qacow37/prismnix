@@ -366,6 +366,11 @@ let
             "file" = "blocky-bubbles-4.1.0+26.3.jar";
             "hash" = "sha512-uuCuu/+aVvdgAyW0VsBekTYMjyxKki6wtDLX6VoRIBMUsE/A15sYqhUpsaeDA44oOnlu3hrZA03bPSU6YgrgfQ==";
         };
+        _lvNCmnfp = {
+            "id" = "lvNCmnfp";
+            "file" = "blocky-bubbles-4.1.1+26.4.jar";
+            "hash" = "sha512-YtrI9kS6OCFGy0DDM7NgA3oy7ce0wTLbSYFyoffMtqBX273R2HrqsoJ2SuKIY9DUPZRNUotDb3dRecRQ78wXng==";
+        };
     in {
         "AvADRRpa" = _AvADRRpa;
         "BsVoE9CR" = _BsVoE9CR;
@@ -440,6 +445,7 @@ let
         "5YL3yUNt" = _5YL3yUNt;
         "CWpfwXEu" = _CWpfwXEu;
         "VyAII2HG" = _VyAII2HG;
+        "lvNCmnfp" = _lvNCmnfp;
         "fabric-1.20.1" = _C4HGH7dk;
         "fabric-1.20.2" = _t8b7qxdb;
         "fabric-1.20.3" = _9S3HKHYG;
@@ -471,6 +477,7 @@ let
         "fabric-26.1.2" = _KqBzh8yn;
         "fabric-26.2" = _CWpfwXEu;
         "fabric-26.3" = _VyAII2HG;
+        "fabric-26.4" = _lvNCmnfp;
         "pkg-1.0.0" = _AvADRRpa;
         "pkg-1.0.1" = _BsVoE9CR;
         "pkg-1.1.0+1.17.1" = _yv6IvN0c;
@@ -524,7 +531,8 @@ let
         "pkg-4.0.0" = _5YL3yUNt;
         "pkg-4.1.0" = _CWpfwXEu;
         "pkg-4.1.0+26.3" = _VyAII2HG;
-        "default" = _VyAII2HG;
+        "pkg-4.1.1+26.4" = _lvNCmnfp;
+        "default" = _lvNCmnfp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blocky-bubbles";

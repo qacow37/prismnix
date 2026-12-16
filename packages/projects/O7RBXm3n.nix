@@ -4871,6 +4871,66 @@ let
             "file" = "InventoryProfilesNext-neoforge-26.3-2.3.8.jar";
             "hash" = "sha512-5grU8EoCuFryDNOdkrLivox1Jd3llSvS06eZILDeVw/1Wsvp8WA9mEhBwq6HN68acxOhUlKvOrpdlHNvGge2Vw==";
         };
+        _b3doPNaA = {
+            "id" = "b3doPNaA";
+            "file" = "InventoryProfilesNext-fabric-26.1.2-2.3.9.jar";
+            "hash" = "sha512-KpLSLJVYLfb/VyEf85y8h6la9iwQCZ6vCnMKnoBMOlN/aMVHNsw5cCurVcJt4Jiu1BY1ngxZs8Ciy4SKrAmy3w==";
+        };
+        _zYJO8BXA = {
+            "id" = "zYJO8BXA";
+            "file" = "InventoryProfilesNext-fabric-26.2-2.3.9.jar";
+            "hash" = "sha512-hCdB3l5Tqoi/UIjqLF8kzSo5GmLxreDJgpZkya/3mQDJ0tZuQpsD5KFI/v/zv/9Pl5qcwp4sJpECnTy385bilw==";
+        };
+        _9plSs6Uw = {
+            "id" = "9plSs6Uw";
+            "file" = "InventoryProfilesNext-fabric-26.3-2.3.9.jar";
+            "hash" = "sha512-YiY3vnBixMlfmnPAUzkJ3DPX7QbOQ98Q2KLfNbxhFw/xD0B/00Q9N164sOpQx8oCWZ3LNNS/RMpD6AT6dpPo+w==";
+        };
+        _Nyufk2lE = {
+            "id" = "Nyufk2lE";
+            "file" = "InventoryProfilesNext-fabric-26.4-2.3.9.jar";
+            "hash" = "sha512-5p4FaiVeUFIvyx2ZH5Y2Og63+yknDdNcWK6L6qM/J3PteIuJsMsEcF5ioa/7fgNPwloLYdB3eKJ+41NU2Si+tg==";
+        };
+        _6wteKes9 = {
+            "id" = "6wteKes9";
+            "file" = "InventoryProfilesNext-forge-26.1.2-2.3.9.jar";
+            "hash" = "sha512-mwDYuFTrEPhmgGhb9flsDgkKco4IA/0hhKr/xBqYNg8U9U/IeycPmYB+pzAakHI+7A9tNip4HCXUA5LT04B/dw==";
+        };
+        _zcjEnjxY = {
+            "id" = "zcjEnjxY";
+            "file" = "InventoryProfilesNext-neoforge-26.1.2-2.3.9.jar";
+            "hash" = "sha512-SSp7rfRlZm9ANhnOOywh8UFZKaN7k/5SORiPywjxyRV1XbvE31vhkbdK44Dm13b1plWrkMaQ5PR4/qAgC6XoRQ==";
+        };
+        _JxiveZT5 = {
+            "id" = "JxiveZT5";
+            "file" = "InventoryProfilesNext-neoforge-26.2-2.3.9.jar";
+            "hash" = "sha512-k+FW6UATFtKtQ6awHUkm/AcSMQipope6Kg/DEfQ/n3mVhMHTufePO7qNoiF83JzH7gFfhIi3PrJRWRxR08kyHw==";
+        };
+        _faX1vI0r = {
+            "id" = "faX1vI0r";
+            "file" = "InventoryProfilesNext-forge-26.2-2.3.9.jar";
+            "hash" = "sha512-bXKPbE6nHyjzsQIAYf06EuzROEeVk1mQw69GgUq+khjN9OjOJA6AtnNEoqNNLPpWUMvf6sfCQzT74OcZzuSiWw==";
+        };
+        _sN8pQZr1 = {
+            "id" = "sN8pQZr1";
+            "file" = "InventoryProfilesNext-neoforge-26.3-2.3.9.jar";
+            "hash" = "sha512-HWV15euZio+2uFj7x706t/NJ2XhVtFZVUn4rZ/hsyS4l74EsBUdOHIX3CDZEhhjWbHdnzYIQZ5mpSTxC5MEfKA==";
+        };
+        _DxBlk6UY = {
+            "id" = "DxBlk6UY";
+            "file" = "InventoryProfilesNext-forge-26.3-2.3.9.jar";
+            "hash" = "sha512-mwIH1RN+9TubafENMiCsjDIvYGQoRnwzX/Gm0BkbQG/H9dx716TyghhFomjn2dK6IfRcObKuHA6XhCDryweYFQ==";
+        };
+        _XM0Kyqiz = {
+            "id" = "XM0Kyqiz";
+            "file" = "InventoryProfilesNext-forge-26.4-2.3.9.jar";
+            "hash" = "sha512-QfGkmeT0U2vcwbS0Ui6FW6RsBxvf1sqShbPpd5ry7qToYS/8MmU3d0nMsj3ZPt5PD4jxQ9SryfYhJFr1ZMgu7A==";
+        };
+        _EBjahiIY = {
+            "id" = "EBjahiIY";
+            "file" = "InventoryProfilesNext-neoforge-26.4-2.3.9.jar";
+            "hash" = "sha512-15DOnpzw7B36WOY0nxuDtv1qLuEIQiaqA20Tje/WJZvXeDB8M12e9VFjjetBTMkiW9mfQeJ2CYuBrE7b2GYEyA==";
+        };
     in {
         "PIQ6SVK6" = _PIQ6SVK6;
         "MB7AMFxV" = _MB7AMFxV;
@@ -5846,6 +5906,18 @@ let
         "vNg0KMkb" = _vNg0KMkb;
         "3glsYS01" = _3glsYS01;
         "5gXp3J2W" = _5gXp3J2W;
+        "b3doPNaA" = _b3doPNaA;
+        "zYJO8BXA" = _zYJO8BXA;
+        "9plSs6Uw" = _9plSs6Uw;
+        "Nyufk2lE" = _Nyufk2lE;
+        "6wteKes9" = _6wteKes9;
+        "zcjEnjxY" = _zcjEnjxY;
+        "JxiveZT5" = _JxiveZT5;
+        "faX1vI0r" = _faX1vI0r;
+        "sN8pQZr1" = _sN8pQZr1;
+        "DxBlk6UY" = _DxBlk6UY;
+        "XM0Kyqiz" = _XM0Kyqiz;
+        "EBjahiIY" = _EBjahiIY;
         "fabric-1.17" = _ZlIcj0oB;
         "fabric-1.17.1-pre1" = _PGAPhl7j;
         "fabric-1.16.5" = _6iqWesEs;
@@ -5913,11 +5985,12 @@ let
         "fabric-1.21.9" = _EPatXdFo;
         "fabric-1.21.10" = _OUS6sPr1;
         "fabric-1.21.11" = _YKjWPbto;
-        "fabric-26.1" = _lOBWkkzv;
-        "fabric-26.1.1" = _lOBWkkzv;
-        "fabric-26.1.2" = _lOBWkkzv;
-        "fabric-26.2" = _oQFRysLk;
-        "fabric-26.3" = _y8vT21Sb;
+        "fabric-26.1" = _b3doPNaA;
+        "fabric-26.1.1" = _b3doPNaA;
+        "fabric-26.1.2" = _b3doPNaA;
+        "fabric-26.2" = _zYJO8BXA;
+        "fabric-26.3" = _9plSs6Uw;
+        "fabric-26.4" = _Nyufk2lE;
         "forge-1.16.5" = _IYslWat6;
         "forge-1.17.1" = _4MPW31vP;
         "forge-1.18" = _wCbNjbwu;
@@ -5946,11 +6019,12 @@ let
         "forge-1.21.4" = _hNYCl1l0;
         "forge-1.21.5" = _VGxxfqrw;
         "forge-1.21.11" = _ByDLCI8L;
-        "forge-26.1" = _a8yOWM3h;
-        "forge-26.1.1" = _a8yOWM3h;
-        "forge-26.1.2" = _a8yOWM3h;
-        "forge-26.2" = _ZZqcDUwu;
-        "forge-26.3" = _OU9wS4K3;
+        "forge-26.1" = _6wteKes9;
+        "forge-26.1.1" = _6wteKes9;
+        "forge-26.1.2" = _6wteKes9;
+        "forge-26.2" = _faX1vI0r;
+        "forge-26.3" = _DxBlk6UY;
+        "forge-26.4" = _XM0Kyqiz;
         "quilt-1.18.2" = _KANxF896;
         "quilt-1.18" = _QCUTvZzj;
         "quilt-1.18.1" = _QCUTvZzj;
@@ -6006,11 +6080,12 @@ let
         "neoforge-1.21.9" = _1ED9M7ES;
         "neoforge-1.21.10" = _TLPv9Txk;
         "neoforge-1.21.11" = _B5nuMg3K;
-        "neoforge-26.1" = _vNg0KMkb;
-        "neoforge-26.1.1" = _vNg0KMkb;
-        "neoforge-26.1.2" = _vNg0KMkb;
-        "neoforge-26.2" = _3glsYS01;
-        "neoforge-26.3" = _5gXp3J2W;
+        "neoforge-26.1" = _zcjEnjxY;
+        "neoforge-26.1.1" = _zcjEnjxY;
+        "neoforge-26.1.2" = _zcjEnjxY;
+        "neoforge-26.2" = _JxiveZT5;
+        "neoforge-26.3" = _sN8pQZr1;
+        "neoforge-26.4" = _EBjahiIY;
         "pkg-0.7.0" = _PIQ6SVK6;
         "pkg-0.7.2" = _MB7AMFxV;
         "pkg-Inventory Profiles Next-fabric-1.17-0.7.3" = _H1ZNaxol;
@@ -6962,7 +7037,19 @@ let
         "pkg-neoforge-26.1-2.3.8" = _vNg0KMkb;
         "pkg-neoforge-26.2-2.3.8" = _3glsYS01;
         "pkg-neoforge-26.3-2.3.8" = _5gXp3J2W;
-        "default" = _5gXp3J2W;
+        "pkg-fabric-26.1-2.3.9" = _b3doPNaA;
+        "pkg-fabric-26.2-2.3.9" = _zYJO8BXA;
+        "pkg-fabric-26.3-2.3.9" = _9plSs6Uw;
+        "pkg-fabric-26.4-2.3.9" = _Nyufk2lE;
+        "pkg-forge-26.1-2.3.9" = _6wteKes9;
+        "pkg-neoforge-26.1-2.3.9" = _zcjEnjxY;
+        "pkg-neoforge-26.2-2.3.9" = _JxiveZT5;
+        "pkg-forge-26.2-2.3.9" = _faX1vI0r;
+        "pkg-neoforge-26.3-2.3.9" = _sN8pQZr1;
+        "pkg-forge-26.3-2.3.9" = _DxBlk6UY;
+        "pkg-forge-26.4-2.3.9" = _XM0Kyqiz;
+        "pkg-neoforge-26.4-2.3.9" = _EBjahiIY;
+        "default" = _EBjahiIY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "inventory-profiles-next";

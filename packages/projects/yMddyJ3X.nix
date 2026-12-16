@@ -641,6 +641,16 @@ let
             "file" = "Canyons_and_Cliffs_and_Biomes-1.5.0.14978.1.be_prerelease.261130-1905.zip";
             "hash" = "sha512-qvCmoN/brIxRcYbFeQpAYrLA77EZdcmsM8yRmuho7I166sNku5J7TKzHkLdJ0HFl7TPaz1fzzdZaO1au/8XDfQ==";
         };
+        _PmsFT1zm = {
+            "id" = "PmsFT1zm";
+            "file" = "Canyons_and_Cliffs_and_Biomes-1.5.0.14997.1.be_prerelease.261204-1755.zip";
+            "hash" = "sha512-YT3yL4MbXE4kS5z9Oqx08lphSTmHWMehdd1TAQmMHxMLxKSjZ8fdYBFbelGLC5Fu9OpB8c2bximPfKA3jJrz1g==";
+        };
+        _7woKUeuf = {
+            "id" = "7woKUeuf";
+            "file" = "Canyons_and_Cliffs_and_Biomes-1.5.0.14997.1.be_prerelease.261204-1755.jar";
+            "hash" = "sha512-bx8A4F62HUK0KVEvFA+s4+fuiC/VknKoZqsnfoJeixGVUr3r5XeDR940VHcmrsOdKItEGeUJgU//E4XP8hAGtg==";
+        };
     in {
         "PZzXEiKM" = _PZzXEiKM;
         "s9oZzMvV" = _s9oZzMvV;
@@ -770,6 +780,8 @@ let
         "FXJitQE7" = _FXJitQE7;
         "YaFMS8wi" = _YaFMS8wi;
         "L5qp02Gy" = _L5qp02Gy;
+        "PmsFT1zm" = _PmsFT1zm;
+        "7woKUeuf" = _7woKUeuf;
         "datapack-1.21.9" = _rGEg5H4h;
         "datapack-1.21.10-rc1" = _rGEg5H4h;
         "datapack-1.21.10" = _rGEg5H4h;
@@ -809,13 +821,13 @@ let
         "datapack-26.2-rc-1" = _lOEkhhmU;
         "datapack-26.2-rc-2" = _lOEkhhmU;
         "datapack-26.2" = _lOEkhhmU;
-        "datapack-26.3-pre-1" = _L5qp02Gy;
-        "datapack-26.3-pre-2" = _L5qp02Gy;
-        "datapack-26.3-pre-3" = _L5qp02Gy;
-        "datapack-26.3-rc-1" = _L5qp02Gy;
-        "datapack-26.3-rc-2" = _L5qp02Gy;
-        "datapack-26.3-rc-3" = _L5qp02Gy;
-        "datapack-26.3" = _L5qp02Gy;
+        "datapack-26.3-pre-1" = _PmsFT1zm;
+        "datapack-26.3-pre-2" = _PmsFT1zm;
+        "datapack-26.3-pre-3" = _PmsFT1zm;
+        "datapack-26.3-rc-1" = _PmsFT1zm;
+        "datapack-26.3-rc-2" = _PmsFT1zm;
+        "datapack-26.3-rc-3" = _PmsFT1zm;
+        "datapack-26.3" = _PmsFT1zm;
         "fabric-1.21.9" = _dbaFVLNH;
         "fabric-1.21.10-rc1" = _dbaFVLNH;
         "fabric-1.21.10" = _dbaFVLNH;
@@ -858,13 +870,13 @@ let
         "fabric-26.2-rc-1" = _XAvIpJxs;
         "fabric-26.2-rc-2" = _XAvIpJxs;
         "fabric-26.2" = _XAvIpJxs;
-        "fabric-26.3-pre-1" = _YaFMS8wi;
-        "fabric-26.3-pre-2" = _YaFMS8wi;
-        "fabric-26.3-pre-3" = _YaFMS8wi;
-        "fabric-26.3-rc-1" = _YaFMS8wi;
-        "fabric-26.3-rc-2" = _YaFMS8wi;
-        "fabric-26.3-rc-3" = _YaFMS8wi;
-        "fabric-26.3" = _YaFMS8wi;
+        "fabric-26.3-pre-1" = _7woKUeuf;
+        "fabric-26.3-pre-2" = _7woKUeuf;
+        "fabric-26.3-pre-3" = _7woKUeuf;
+        "fabric-26.3-rc-1" = _7woKUeuf;
+        "fabric-26.3-rc-2" = _7woKUeuf;
+        "fabric-26.3-rc-3" = _7woKUeuf;
+        "fabric-26.3" = _7woKUeuf;
         "forge-1.21.9" = _dbaFVLNH;
         "forge-1.21.10-rc1" = _dbaFVLNH;
         "forge-1.21.10" = _dbaFVLNH;
@@ -943,13 +955,13 @@ let
         "neoforge-26.2-rc-1" = _Zm1Gqez7;
         "neoforge-26.2-rc-2" = _Zm1Gqez7;
         "neoforge-26.2" = _Zm1Gqez7;
-        "neoforge-26.3-pre-1" = _YaFMS8wi;
-        "neoforge-26.3-pre-2" = _YaFMS8wi;
-        "neoforge-26.3-pre-3" = _YaFMS8wi;
-        "neoforge-26.3-rc-1" = _YaFMS8wi;
-        "neoforge-26.3-rc-2" = _YaFMS8wi;
-        "neoforge-26.3-rc-3" = _YaFMS8wi;
-        "neoforge-26.3" = _YaFMS8wi;
+        "neoforge-26.3-pre-1" = _7woKUeuf;
+        "neoforge-26.3-pre-2" = _7woKUeuf;
+        "neoforge-26.3-pre-3" = _7woKUeuf;
+        "neoforge-26.3-rc-1" = _7woKUeuf;
+        "neoforge-26.3-rc-2" = _7woKUeuf;
+        "neoforge-26.3-rc-3" = _7woKUeuf;
+        "neoforge-26.3" = _7woKUeuf;
         "quilt-1.21.9" = _dbaFVLNH;
         "quilt-1.21.10-rc1" = _dbaFVLNH;
         "quilt-1.21.10" = _dbaFVLNH;
@@ -1074,7 +1086,8 @@ let
         "pkg-1.5.0.14978.0" = _FXJitQE7;
         "pkg-1.5.0.14978.1.be_prerelease" = _YaFMS8wi;
         "pkg-1.5.0.14978.1" = _L5qp02Gy;
-        "default" = _L5qp02Gy;
+        "pkg-1.5.0.14997.1" = _7woKUeuf;
+        "default" = _7woKUeuf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "canyons_and_cliffs_and_biomes";

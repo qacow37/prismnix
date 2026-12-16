@@ -116,6 +116,11 @@ let
             "file" = "super-steve-6.11.7rfhpf.jar";
             "hash" = "sha512-eRIs9zdRbBtluZmTCvRTnrVsSQ9QzuNEW3Ut/EHMq4oteZL7Aw/eIIWXwro7kTu0tB12JWGnarc7bTmDTKvUlg==";
         };
+        _1oEXfAWp = {
+            "id" = "1oEXfAWp";
+            "file" = "super-steve-6.12.13x.jar";
+            "hash" = "sha512-OKXggnOnc09eAgZwO6hYbAI4xUVDh9saFL6XnOF8pNJlCxhuTKexraV0MG9yL3TtuP+x+itD16eVrt5Z4rSOOQ==";
+        };
     in {
         "ao3sgjAd" = _ao3sgjAd;
         "5eq2Jeh8" = _5eq2Jeh8;
@@ -140,7 +145,8 @@ let
         "t9PwS9ov" = _t9PwS9ov;
         "b0NEEACt" = _b0NEEACt;
         "MCPCgSQm" = _MCPCgSQm;
-        "forge-1.20.1" = _MCPCgSQm;
+        "1oEXfAWp" = _1oEXfAWp;
+        "forge-1.20.1" = _1oEXfAWp;
         "pkg-6.7.9" = _ao3sgjAd;
         "pkg-6.7.9f" = _5eq2Jeh8;
         "pkg-6.7.9ff" = _d9w16vvU;
@@ -164,7 +170,8 @@ let
         "pkg-6.10.31XX" = _t9PwS9ov;
         "pkg-6.11.1sp" = _b0NEEACt;
         "pkg-6.11.7rfhpf" = _MCPCgSQm;
-        "default" = _MCPCgSQm;
+        "pkg-6.12.13x" = _1oEXfAWp;
+        "default" = _1oEXfAWp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "supersteve";

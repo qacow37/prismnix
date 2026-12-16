@@ -156,6 +156,11 @@ let
             "file" = "assorted-discoveries-fabric-4.5.0+26.2.jar";
             "hash" = "sha512-l5OwxJ5FRBEtOu8dVXQj0nr2kN2YqMXCnbpgXwyNJlW6ycmOiFap8q+/Ukvs+ucvxJuYrTFObG04YudbO17Ffw==";
         };
+        _fibXwxc6 = {
+            "id" = "fibXwxc6";
+            "file" = "assorted-discoveries-fabric-5.0.0+26.4.jar";
+            "hash" = "sha512-dxICXUl/BZHeZ5uX350GZEbYYzy8SitNj7K8h0g7yjJWTHtTPs+TPkP6HDL+wI9USYJR2yoscbE5FOj6NzaOhg==";
+        };
     in {
         "WXDqB6KS" = _WXDqB6KS;
         "rXKQNIuu" = _rXKQNIuu;
@@ -188,12 +193,14 @@ let
         "nhFg3y9V" = _nhFg3y9V;
         "HRJ3bgKw" = _HRJ3bgKw;
         "NMpNySAl" = _NMpNySAl;
+        "fibXwxc6" = _fibXwxc6;
         "fabric-1.21.11" = _4KKbgM7B;
         "fabric-26.1" = _WalpgmVw;
         "fabric-26.1.1" = _WalpgmVw;
         "fabric-26.1.2" = _WalpgmVw;
         "fabric-26.2" = _NMpNySAl;
         "fabric-26.3" = _HRJ3bgKw;
+        "fabric-26.4" = _fibXwxc6;
         "pkg-3.0.0" = _WXDqB6KS;
         "pkg-3.0.1" = _rXKQNIuu;
         "pkg-3.0.2" = _TC8hr2MR;
@@ -225,7 +232,8 @@ let
         "pkg-4.4.2+26.2" = _nhFg3y9V;
         "pkg-4.6.1+26.3" = _HRJ3bgKw;
         "pkg-4.5.0+26.2" = _NMpNySAl;
-        "default" = _NMpNySAl;
+        "pkg-5.0.0+26.4" = _fibXwxc6;
+        "default" = _fibXwxc6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "assorted-discoveries";

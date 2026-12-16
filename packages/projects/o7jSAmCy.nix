@@ -131,6 +131,16 @@ let
             "file" = "withered-bone-meal-neoforge-26.3-3.1.2+neoforge+26.3.jar";
             "hash" = "sha512-MbTFlLACRXZGFEah3v4nP9DpQswT0ZT4CUezMyFvUwThXz0FVPyYTYdw6F60ThtPop1Uj96/F6F+uy7zv87tRA==";
         };
+        _5U0E4N7o = {
+            "id" = "5U0E4N7o";
+            "file" = "withered-bone-meal-fabric-26.4-3.2.0+fabric+26.4.jar";
+            "hash" = "sha512-yLeIkMQrNBjQUu2O8HQvkvFXOFjVOBmHhBHP2IphgwvHOk9832k+FQbDZvvBQHDQe0Tbv92FDOujJKEJ/xlhBA==";
+        };
+        _CwNHzg8Y = {
+            "id" = "CwNHzg8Y";
+            "file" = "withered-bone-meal-neoforge-26.4-3.2.0+neoforge+26.4.jar";
+            "hash" = "sha512-FZUxRoxg9u7/ELomco6nudaMTq82QoHkzq213c7UIMUpsjgsF8OX6qvkUCPc67C+o/n9x/iuyCKUfjocDelAKg==";
+        };
     in {
         "zZKmhwJm" = _zZKmhwJm;
         "oZPZ2tTe" = _oZPZ2tTe;
@@ -158,6 +168,8 @@ let
         "Sxh9hiOv" = _Sxh9hiOv;
         "Kofiq2jI" = _Kofiq2jI;
         "YGSuqniP" = _YGSuqniP;
+        "5U0E4N7o" = _5U0E4N7o;
+        "CwNHzg8Y" = _CwNHzg8Y;
         "fabric-1.19" = _zZKmhwJm;
         "fabric-1.19.2" = _Z9ns5lfs;
         "fabric-1.19.3" = _BqEXmTQd;
@@ -186,6 +198,7 @@ let
         "fabric-26.1.2" = _Sxh9hiOv;
         "fabric-26.2" = _Sxh9hiOv;
         "fabric-26.3" = _Kofiq2jI;
+        "fabric-26.4" = _5U0E4N7o;
         "neoforge-1.21.2" = _HR0WGD3D;
         "neoforge-1.21.3" = _HR0WGD3D;
         "neoforge-1.21.4" = _cJFQAIWm;
@@ -202,6 +215,7 @@ let
         "neoforge-26.1.2" = _D91HrOIc;
         "neoforge-26.2" = _D91HrOIc;
         "neoforge-26.3" = _YGSuqniP;
+        "neoforge-26.4" = _CwNHzg8Y;
         "pkg-1.0.0-beta" = _zZKmhwJm;
         "pkg-2.0.0+1.19.2" = _oZPZ2tTe;
         "pkg-2.0.0+1.19.4" = _QzzprpLx;
@@ -227,7 +241,9 @@ let
         "pkg-3.1.2+fabric+26.1" = _Sxh9hiOv;
         "pkg-3.1.2+fabric+26.3" = _Kofiq2jI;
         "pkg-3.1.2+neoforge+26.3" = _YGSuqniP;
-        "default" = _YGSuqniP;
+        "pkg-3.2.0+fabric+26.4" = _5U0E4N7o;
+        "pkg-3.2.0+neoforge+26.4" = _CwNHzg8Y;
+        "default" = _CwNHzg8Y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "withered-bone-meal";

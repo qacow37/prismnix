@@ -21,11 +21,17 @@ let
             "file" = "Trump Totem 26.3+.zip";
             "hash" = "sha512-Vx4JmEDDovoHKAJF3wmWBSju5w6METRvzFCaz0vWMGC69DwVBA53nBJbf+NAZ5tvUkesLs8lTS8rmFETbs275Q==";
         };
+        _RTivlfad = {
+            "id" = "RTivlfad";
+            "file" = "Trump Totem 26.4+.zip";
+            "hash" = "sha512-C/zMjjEjsDdLFteTgxMmsGFVKp/4RxZil9T4kqSbNYpep8Zkaa89TP2XpuyS1uUPlzteLHiwcpzKab0iZPjLsA==";
+        };
     in {
         "J5BoQxRs" = _J5BoQxRs;
         "sAIYrF30" = _sAIYrF30;
         "GPB4cSbm" = _GPB4cSbm;
         "LVsVRIBa" = _LVsVRIBa;
+        "RTivlfad" = _RTivlfad;
         "minecraft-1.21" = _J5BoQxRs;
         "minecraft-1.21.1" = _J5BoQxRs;
         "minecraft-1.21.2" = _J5BoQxRs;
@@ -43,11 +49,13 @@ let
         "minecraft-26.1.2" = _sAIYrF30;
         "minecraft-26.2" = _GPB4cSbm;
         "minecraft-26.3" = _LVsVRIBa;
+        "minecraft-26.4" = _RTivlfad;
         "pkg-1.0" = _J5BoQxRs;
         "pkg-1.1" = _sAIYrF30;
         "pkg-1.2" = _GPB4cSbm;
         "pkg-1.3" = _LVsVRIBa;
-        "default" = _LVsVRIBa;
+        "pkg-1.4" = _RTivlfad;
+        "default" = _RTivlfad;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trump-totem";

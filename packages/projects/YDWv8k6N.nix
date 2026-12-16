@@ -991,6 +991,191 @@ let
             "file" = "renourisheddelight-1.21.4_3.4.2-release.jar";
             "hash" = "sha512-kLmhiP0oN3bpP/rDsUbXMnFIAj/gttHwCvppjgYMrU4l9FSSwJe0XdEwsLX6M1J2JreqM91N4j1tZufx2ITdnQ==";
         };
+        _eR7A2VYt = {
+            "id" = "eR7A2VYt";
+            "file" = "renourisheddelight-1.21.2_3.4.3-release.jar";
+            "hash" = "sha512-93CC9px/L9y9PppVNCizobZ9mhhwugEW5YSWFEBOggOn/gNErBbqMYb0ne/s+JPqHB7V6PCPUUx+hAzPqgqhZQ==";
+        };
+        _pIdYFDPz = {
+            "id" = "pIdYFDPz";
+            "file" = "renourisheddelight-26.4_3.4.3-release.jar";
+            "hash" = "sha512-QGOm5lgnd3lmek7xiRpVdcJZmqN7xjM0kWSToGuYWADjTAYgv3tUXMG3+Rwmgca8NWVy15F+yACvF+Hw40nVSA==";
+        };
+        _6gqtqNRJ = {
+            "id" = "6gqtqNRJ";
+            "file" = "renourisheddelight-26.3_3.4.3-release.jar";
+            "hash" = "sha512-oMINTctpnzQdHLS5G+ThK0OeBQMxfSwZuOvQSpchV2EKfcZs4MWz7GtZ/vvQKxLgDWlGQ9xxq2wvWhaYCjSp4w==";
+        };
+        _OPMRgoxc = {
+            "id" = "OPMRgoxc";
+            "file" = "renourisheddelight-26.1_3.5.0-release.jar";
+            "hash" = "sha512-hQRMvyv1pOJNoleJfkVU9z6LdlATj1VgorHyOJM1CPyS3XYjwxamSrTunSd1OETCRcIPraC8xYsiSN8LqSoKNg==";
+        };
+        _HgtVHZCa = {
+            "id" = "HgtVHZCa";
+            "file" = "renourisheddelight-1.21.8_3.5.0-release.jar";
+            "hash" = "sha512-UVv/Rb48nLfwkSxWt8MlRkFRh44PMa6/VFNGgKjLo72t/pf/N7iBBVYr0C8XGJ5GpuVVSBjuwSyhXsJdyA63+Q==";
+        };
+        _I5jGZc6n = {
+            "id" = "I5jGZc6n";
+            "file" = "renourisheddelight-26.4_3.5.0-release.jar";
+            "hash" = "sha512-eg4VxZvHxYWPJt70n6E0NyhDVgHKvQj11JTAE5EwbIxhsBwxqhuBesvk2bwmH7nU0IX8MrVKlhmo6LgWpVZWmw==";
+        };
+        _aP5iXfuU = {
+            "id" = "aP5iXfuU";
+            "file" = "renourisheddelight-1.21.2_3.5.0-release.jar";
+            "hash" = "sha512-aKstN34+kFHUVLZErVQ1EaYGrHGe/3tU5fAHwTbpcPUWXvcsZHNDl9wJPL5FEiPDL4jNfV1PgKsOI2ZHu3CYfg==";
+        };
+        _6U4W6IWv = {
+            "id" = "6U4W6IWv";
+            "file" = "renourisheddelight-26.4_3.5.0-release.jar";
+            "hash" = "sha512-Ve0QDRzFbVETQ+Pv8Lzu9WNKacDFsNCUYROtHYjOLC8JklJavqSQXsZBsAae57XMZryX+sJinnaZ+PmhBBYBhQ==";
+        };
+        _gm4Qr3eY = {
+            "id" = "gm4Qr3eY";
+            "file" = "renourisheddelight-1.20.1_3.5.0-release.jar";
+            "hash" = "sha512-+xSKtFs91j2gTpP/eIayM/9CbZhXdil23azBeIr4nCJ76bbY4LOwL++Gi3cChbRqvSGFuUqKrxSMJzOKsaevKw==";
+        };
+        _ZVtiIkHv = {
+            "id" = "ZVtiIkHv";
+            "file" = "renourisheddelight-1.20.1_3.5.0-release.jar";
+            "hash" = "sha512-TB0d9p4jxrjlYQKOipTsxSRtz4jKaFuCuYAAVkpVLXoMlbMfhoo5rUiLdJccWZdjFBWadJfdt8gQQr1iKSghUg==";
+        };
+        _moVe0vkg = {
+            "id" = "moVe0vkg";
+            "file" = "renourisheddelight-1.21.2_3.5.0-release.jar";
+            "hash" = "sha512-0lAtbwRy54R00qYdGfGX1ZY+rIwtgOaFDVCLy3N6grHe8jRIB0JkF0AK9xKZ36Yih5z0KkcWJGfDnis30AiTtg==";
+        };
+        _nUy4qu8v = {
+            "id" = "nUy4qu8v";
+            "file" = "renourisheddelight-26.1.2_3.5.0-release.jar";
+            "hash" = "sha512-zPINpGYit3jDFPYeWarml9kFVQ55BEMZGOKgAnvOF1gIR4Py2nYwIgqcyCICTBIVeQG+DpiBGYqOGi0gAETZ5w==";
+        };
+        _6D9wdfVW = {
+            "id" = "6D9wdfVW";
+            "file" = "renourisheddelight-26.1.1_3.5.0-release.jar";
+            "hash" = "sha512-a/Ymyv6dvOKdrkkSOZfmuV0XmnUa+wVHNH4MnC61RmbqYMUyhAx1D06LMPj7oi6Bd0kCzMSM+sOZU63vqNYU+A==";
+        };
+        _OdvD3c1Z = {
+            "id" = "OdvD3c1Z";
+            "file" = "renourisheddelight-26.2_3.5.0-release.jar";
+            "hash" = "sha512-D5MJfts/ShxQy3vfwLlE1f6cTBGFYfUkpDbFZ89r44zBqkdKXRwju9GTsT9djOgGzJ48vTrw+fHoUUoPMn/fZA==";
+        };
+        _PJWmz31e = {
+            "id" = "PJWmz31e";
+            "file" = "renourisheddelight-26.2_3.5.0-release.jar";
+            "hash" = "sha512-QCJaOVzjjorxN0k0GdJSHU09GOIIxMZ/pAXWDIGxUpNNfp4R0oiLkXfa7IAWkjlMQKXnm2oVHMWE/HugBEMDww==";
+        };
+        _ASRFUyYc = {
+            "id" = "ASRFUyYc";
+            "file" = "renourisheddelight-26.1.2_3.5.0-release.jar";
+            "hash" = "sha512-7os0hL1Bp++PV/aIZbpCikEfIsv7H0JD8ejAR6dFFHSywWr6ElQDZE1eZb+/d0Nax83vNfqyLlA7Jku39e0SEg==";
+        };
+        _iM0UEx3O = {
+            "id" = "iM0UEx3O";
+            "file" = "renourisheddelight-1.21.3_3.5.0-release.jar";
+            "hash" = "sha512-6S/TNxzfKbQ0dKITI0TAx0yqHd5EnCpQObvMiPWC/XGgPQY1CpGBJWS78wQduNjzw+Zk2/9k1U9MTDy96NiQ/Q==";
+        };
+        _OB7m5UsL = {
+            "id" = "OB7m5UsL";
+            "file" = "renourisheddelight-26.3_3.5.0-release.jar";
+            "hash" = "sha512-L7VbsW62NkZPONjXncCqgrTmtqIrZWDHySNUHNq8ggqf3n2ERxdXDPlF4egB33FHa1sDSqG5NAU/Ti06h+gtfg==";
+        };
+        _1AMOT1tb = {
+            "id" = "1AMOT1tb";
+            "file" = "renourisheddelight-1.21.1_3.5.0-release.jar";
+            "hash" = "sha512-Y55HTdN+gW1pVRfUpIE7eUieY+Ri7iAkCwNvP1RPKpgaUvIpOZC1zHwCR67vz9ouozLwhdl7VKhvsBime9pFyw==";
+        };
+        _g3Nfr1GT = {
+            "id" = "g3Nfr1GT";
+            "file" = "renourisheddelight-1.21.5_3.5.0-release.jar";
+            "hash" = "sha512-oIEd0/CzrKx/QFou1x8Wq/AWtCBBWH75Icd5wUlGiPrU3IZlvMv7J4Hodp4k40XOxCj6SAq+45XDYmR+zjpwEA==";
+        };
+        _Ilvdymub = {
+            "id" = "Ilvdymub";
+            "file" = "renourisheddelight-26.3_3.5.0-release.jar";
+            "hash" = "sha512-MNdiOV5HkC7KLZ3VekFK2IbqnuopGjXoNxZv0znl3A3wgpvwox3TtBFYt3yk8ors5oFziDLQh9NCaRIV7+Yt6g==";
+        };
+        _9RGBhBhu = {
+            "id" = "9RGBhBhu";
+            "file" = "renourisheddelight-1.21.9_3.5.0-release.jar";
+            "hash" = "sha512-6501GEs01rmWJvgw6GYHDgGWOFseYMeyzY1pLL4+sKfjR4Nk143nSPlCqK1BySCTZN3TIWVbuXJx+jEgDLpMNw==";
+        };
+        _eeKW9jf5 = {
+            "id" = "eeKW9jf5";
+            "file" = "renourisheddelight-1.21.6_3.5.0-release.jar";
+            "hash" = "sha512-8VSZduDlWD8YY+PZbIrlZDyEov5fTGuP/+XIlCm4D9X3/Jy+rUEvZ9wYdqCTC2+Pw3RXOF8bn5sYljIP2H/adA==";
+        };
+        _E5UhCps4 = {
+            "id" = "E5UhCps4";
+            "file" = "renourisheddelight-1.21.3_3.5.0-release.jar";
+            "hash" = "sha512-vuAIvzV3HCxNngw9DmoRuZF7MvcysQ7K84FssTd8ZLxeRgNN+MLcNAhQRkkllLfTyMAznaQUyg5RFyFSUbFpWA==";
+        };
+        _wwYXIkyB = {
+            "id" = "wwYXIkyB";
+            "file" = "renourisheddelight-1.21.4_3.5.0-release.jar";
+            "hash" = "sha512-bZvzcc0W6Kqa/wDqu+LrCwk419by/hNqH7ub1n+gkS5G/5TQgzDtZZPtK24lsCAfOpe/J615sMUSdvX+XJrRFg==";
+        };
+        _jU1GnVqR = {
+            "id" = "jU1GnVqR";
+            "file" = "renourisheddelight-1.21.6_3.5.0-release.jar";
+            "hash" = "sha512-d8P9zSUTIbqu78o3ta7TvRk84mAmF/8kiJPk3gmoPloE5ZgSzNcDe6I3LelOn4M1a9A+nuF0M0mvYoyYl+sa5A==";
+        };
+        _jJm2KGlv = {
+            "id" = "jJm2KGlv";
+            "file" = "renourisheddelight-1.21.5_3.5.0-release.jar";
+            "hash" = "sha512-r6qgl6Z24trMsj6XOoeVm5n0fvGAbY6Y/alsdc4kikC5Ex1dQUX3xV0yM6X5Px5r5MQQ86aV/iHu1FlbpDYRxQ==";
+        };
+        _Pdj7yUv5 = {
+            "id" = "Pdj7yUv5";
+            "file" = "renourisheddelight-1.21.7_3.5.0-release.jar";
+            "hash" = "sha512-B5GoRbIhCVntylqo2f38eQSm2lJKcCghXBBNkTQrFfwyGnkYCvF8LG2fdOv1ajLVPeNEPIWurYjreyzHeuT3Pg==";
+        };
+        _U8Z5QcI7 = {
+            "id" = "U8Z5QcI7";
+            "file" = "renourisheddelight-1.21.11_3.5.0-release.jar";
+            "hash" = "sha512-Ipb7jgy76TFZdgRLp5Jp+gkn+fmIPUZEvqoGSZoZySueTNWuQeG6qnE3niNilLldS1SbuXmWO99S8fpI1FiE9Q==";
+        };
+        _wdcyaf6F = {
+            "id" = "wdcyaf6F";
+            "file" = "renourisheddelight-1.21.10_3.5.0-release.jar";
+            "hash" = "sha512-TiOqsAvrxWHMwz+l46wgmQKUb8zdEEA9c7dnIA4qiqD2TSarAr0G8W5f6bXZQsFV7vMdNQImTa/52F3HpTO+6A==";
+        };
+        _OgSHPIij = {
+            "id" = "OgSHPIij";
+            "file" = "renourisheddelight-1.21.1_3.5.0-release.jar";
+            "hash" = "sha512-IsP9cniPcGjgBHyyHZyv/kffZd8Ff46/FMobeI7OyEUEn7CIjoGYuy+2JnMKpl6UTmRl487v4YEcPrJjqUht2Q==";
+        };
+        _6HA3IsVC = {
+            "id" = "6HA3IsVC";
+            "file" = "renourisheddelight-1.21.11_3.5.0-release.jar";
+            "hash" = "sha512-cr0mAkVsnzsjvRRLbpFZng90pTHaCydEPhlV442VpCBYkOAeB/gt7Tzrm1nPvYNQNHprWmJ21ydiAO2V1eDctQ==";
+        };
+        _bQNie87S = {
+            "id" = "bQNie87S";
+            "file" = "renourisheddelight-1.21.10_3.5.0-release.jar";
+            "hash" = "sha512-5v7MH9KoTsZSL96uCcW9pIcE/xbQT3VW/Vjwsstd/d6EFKNyrTY2g5BcvqKM6ZtSiCdlRXM41Y5aGYVJCxM0Ag==";
+        };
+        _UVwSqvVP = {
+            "id" = "UVwSqvVP";
+            "file" = "renourisheddelight-1.21.4_3.5.0-release.jar";
+            "hash" = "sha512-nKVDgDQJwlfT9dhegNu43Bu1xpGThjkZ36JioiVQhbmteyuw/32L83j/db+50qQXWfea8J9oPkhaCbnAJxLhfw==";
+        };
+        _voNvpzKQ = {
+            "id" = "voNvpzKQ";
+            "file" = "renourisheddelight-1.21.9_3.5.0-release.jar";
+            "hash" = "sha512-pZu6eSkK0NryU54mwDGCc4s4jJFLM45DIBXMn6cfmSW3sGfPSIb1hsQ0Ui37PjOhzo4pnhlfwQTsV0r5rr4qtg==";
+        };
+        _k8OmT9Zl = {
+            "id" = "k8OmT9Zl";
+            "file" = "renourisheddelight-1.21.7_3.5.0-release.jar";
+            "hash" = "sha512-c2L0gjWeDnlaPx0VapPiOx0RwKPrK7J55oyzOzMasg5VM7ruFnaWd4tAj5At4d3N+rJRVwsGkcBFUGCOqMRfxg==";
+        };
+        _sGU3MzOS = {
+            "id" = "sGU3MzOS";
+            "file" = "renourisheddelight-1.21.8_3.5.0-release.jar";
+            "hash" = "sha512-5XTvYjD6YbM4eNdejFL5tQyzbHB5FPMuu7u9ebkMSKj+Cshjp9YXiKhTEdcUD6NpH+8+EmQgIuyeMzvwqO9C4w==";
+        };
     in {
         "3wWAgq9H" = _3wWAgq9H;
         "DveJIXCI" = _DveJIXCI;
@@ -1190,40 +1375,77 @@ let
         "QiBebTrK" = _QiBebTrK;
         "XjkraRHa" = _XjkraRHa;
         "WAFx7rJ9" = _WAFx7rJ9;
-        "forge-1.20.1" = _kmV8lFf6;
-        "fabric-1.20.1" = _GUSu39F4;
-        "fabric-1.21.1" = _95Q9jX6K;
-        "fabric-1.21.2" = _IcPGojkA;
-        "fabric-1.21.8" = _RvwfFR2e;
-        "fabric-1.21.7" = _lLDoxcqH;
-        "fabric-1.21.3" = _cOlAPek4;
-        "fabric-1.21.10" = _16NaAerZ;
-        "fabric-1.21.6" = _mVp2w7gd;
-        "fabric-1.21.4" = _WAFx7rJ9;
-        "fabric-1.21.11" = _TOSj0eAF;
-        "fabric-1.21.9" = _ZkSafAzW;
-        "fabric-1.21.5" = _4rnFWsMO;
-        "fabric-26.4" = _7Q2o99o4;
-        "fabric-26.1.1" = _sl2MDQUi;
-        "fabric-26.2" = _lFr7J3CM;
-        "fabric-26.1.2" = _KfRnEUDM;
-        "fabric-26.3" = _3n5J8s92;
-        "fabric-26.1" = _cBCIllCh;
-        "neoforge-1.21.1" = _Po3IqjP9;
-        "neoforge-1.21.2" = _Am8Sdl4C;
-        "neoforge-1.21.10" = _rfMB9rMi;
-        "neoforge-1.21.9" = _9NP252vA;
-        "neoforge-1.21.8" = _KI2JU65G;
-        "neoforge-1.21.7" = _LdTLmZht;
-        "neoforge-1.21.3" = _4GNlduMY;
-        "neoforge-1.21.6" = _PwlU4YfY;
-        "neoforge-1.21.4" = _stTsorNY;
-        "neoforge-1.21.11" = _XjkraRHa;
-        "neoforge-1.21.5" = _QiBebTrK;
-        "neoforge-26.4" = _1uqdyKFL;
-        "neoforge-26.1.2" = _cuFq5bav;
-        "neoforge-26.2" = _eApTgRZV;
-        "neoforge-26.3" = _B5mDTzV7;
+        "eR7A2VYt" = _eR7A2VYt;
+        "pIdYFDPz" = _pIdYFDPz;
+        "6gqtqNRJ" = _6gqtqNRJ;
+        "OPMRgoxc" = _OPMRgoxc;
+        "HgtVHZCa" = _HgtVHZCa;
+        "I5jGZc6n" = _I5jGZc6n;
+        "aP5iXfuU" = _aP5iXfuU;
+        "6U4W6IWv" = _6U4W6IWv;
+        "gm4Qr3eY" = _gm4Qr3eY;
+        "ZVtiIkHv" = _ZVtiIkHv;
+        "moVe0vkg" = _moVe0vkg;
+        "nUy4qu8v" = _nUy4qu8v;
+        "6D9wdfVW" = _6D9wdfVW;
+        "OdvD3c1Z" = _OdvD3c1Z;
+        "PJWmz31e" = _PJWmz31e;
+        "ASRFUyYc" = _ASRFUyYc;
+        "iM0UEx3O" = _iM0UEx3O;
+        "OB7m5UsL" = _OB7m5UsL;
+        "1AMOT1tb" = _1AMOT1tb;
+        "g3Nfr1GT" = _g3Nfr1GT;
+        "Ilvdymub" = _Ilvdymub;
+        "9RGBhBhu" = _9RGBhBhu;
+        "eeKW9jf5" = _eeKW9jf5;
+        "E5UhCps4" = _E5UhCps4;
+        "wwYXIkyB" = _wwYXIkyB;
+        "jU1GnVqR" = _jU1GnVqR;
+        "jJm2KGlv" = _jJm2KGlv;
+        "Pdj7yUv5" = _Pdj7yUv5;
+        "U8Z5QcI7" = _U8Z5QcI7;
+        "wdcyaf6F" = _wdcyaf6F;
+        "OgSHPIij" = _OgSHPIij;
+        "6HA3IsVC" = _6HA3IsVC;
+        "bQNie87S" = _bQNie87S;
+        "UVwSqvVP" = _UVwSqvVP;
+        "voNvpzKQ" = _voNvpzKQ;
+        "k8OmT9Zl" = _k8OmT9Zl;
+        "sGU3MzOS" = _sGU3MzOS;
+        "forge-1.20.1" = _ZVtiIkHv;
+        "fabric-1.20.1" = _gm4Qr3eY;
+        "fabric-1.21.1" = _OgSHPIij;
+        "fabric-1.21.2" = _moVe0vkg;
+        "fabric-1.21.8" = _HgtVHZCa;
+        "fabric-1.21.7" = _Pdj7yUv5;
+        "fabric-1.21.3" = _E5UhCps4;
+        "fabric-1.21.10" = _bQNie87S;
+        "fabric-1.21.6" = _eeKW9jf5;
+        "fabric-1.21.4" = _wwYXIkyB;
+        "fabric-1.21.11" = _U8Z5QcI7;
+        "fabric-1.21.9" = _9RGBhBhu;
+        "fabric-1.21.5" = _g3Nfr1GT;
+        "fabric-26.4" = _6U4W6IWv;
+        "fabric-26.1.1" = _6D9wdfVW;
+        "fabric-26.2" = _PJWmz31e;
+        "fabric-26.1.2" = _ASRFUyYc;
+        "fabric-26.3" = _OB7m5UsL;
+        "fabric-26.1" = _OPMRgoxc;
+        "neoforge-1.21.1" = _1AMOT1tb;
+        "neoforge-1.21.2" = _aP5iXfuU;
+        "neoforge-1.21.10" = _wdcyaf6F;
+        "neoforge-1.21.9" = _voNvpzKQ;
+        "neoforge-1.21.8" = _sGU3MzOS;
+        "neoforge-1.21.7" = _k8OmT9Zl;
+        "neoforge-1.21.3" = _iM0UEx3O;
+        "neoforge-1.21.6" = _jU1GnVqR;
+        "neoforge-1.21.4" = _UVwSqvVP;
+        "neoforge-1.21.11" = _6HA3IsVC;
+        "neoforge-1.21.5" = _jJm2KGlv;
+        "neoforge-26.4" = _I5jGZc6n;
+        "neoforge-26.1.2" = _nUy4qu8v;
+        "neoforge-26.2" = _OdvD3c1Z;
+        "neoforge-26.3" = _Ilvdymub;
         "pkg-1.20.1_1.0.0-alpha" = _3wWAgq9H;
         "pkg-1.20.1_1.0.0-beta" = _DveJIXCI;
         "pkg-1.20.1_1.0.0-release" = _WasMEbL2;
@@ -1322,7 +1544,28 @@ let
         "pkg-1.21.10_3.4.2-release" = _rfMB9rMi;
         "pkg-1.21.4_3.4.2-release" = _WAFx7rJ9;
         "pkg-1.21.5_3.4.2-release" = _QiBebTrK;
-        "default" = _WAFx7rJ9;
+        "pkg-1.21.2_3.4.3-release" = _eR7A2VYt;
+        "pkg-26.4_3.4.3-release" = _pIdYFDPz;
+        "pkg-26.3_3.4.3-release" = _6gqtqNRJ;
+        "pkg-26.1_3.5.0-release" = _OPMRgoxc;
+        "pkg-1.21.8_3.5.0-release" = _sGU3MzOS;
+        "pkg-26.4_3.5.0-release" = _6U4W6IWv;
+        "pkg-1.21.2_3.5.0-release" = _moVe0vkg;
+        "pkg-1.20.1_3.5.0-release" = _ZVtiIkHv;
+        "pkg-26.1.2_3.5.0-release" = _ASRFUyYc;
+        "pkg-26.1.1_3.5.0-release" = _6D9wdfVW;
+        "pkg-26.2_3.5.0-release" = _PJWmz31e;
+        "pkg-1.21.3_3.5.0-release" = _E5UhCps4;
+        "pkg-26.3_3.5.0-release" = _Ilvdymub;
+        "pkg-1.21.1_3.5.0-release" = _OgSHPIij;
+        "pkg-1.21.5_3.5.0-release" = _jJm2KGlv;
+        "pkg-1.21.9_3.5.0-release" = _voNvpzKQ;
+        "pkg-1.21.6_3.5.0-release" = _jU1GnVqR;
+        "pkg-1.21.4_3.5.0-release" = _UVwSqvVP;
+        "pkg-1.21.7_3.5.0-release" = _k8OmT9Zl;
+        "pkg-1.21.11_3.5.0-release" = _6HA3IsVC;
+        "pkg-1.21.10_3.5.0-release" = _bQNie87S;
+        "default" = _sGU3MzOS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "renourisheddelight";

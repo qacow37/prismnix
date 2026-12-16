@@ -1406,6 +1406,16 @@ let
             "file" = "yawp-26.3-fabric-0.6.4-beta1.jar";
             "hash" = "sha512-WOzujE+WlcYUbQ7tE7+t3mu/7PSw1cpiHjxio71JKkAT69DrEGRSrwYXPLIv8G9LOokdwPj5bzoa7UaKNcIZoQ==";
         };
+        _QH0Gffle = {
+            "id" = "QH0Gffle";
+            "file" = "yawp-26.3-neoforge-0.6.4-beta2.jar";
+            "hash" = "sha512-nK7nztqeErpvGRZgBXsH4Sn3AVziG/0m/zD5y1OD8y0mf/duQujo+ECr8kqQsmzjtYZvV4p3hg9O80sEEAnnkg==";
+        };
+        _qt22ACwj = {
+            "id" = "qt22ACwj";
+            "file" = "yawp-26.3-fabric-0.6.4-beta2.jar";
+            "hash" = "sha512-s+7fU5qj6hHsOS4Ia9hPZ5Kxra+JmgYwzsyAQYYG6quMx+RjkrZyvMCePV39cje+lGJdoxgkan1dQwZXp4Vtvg==";
+        };
     in {
         "tUhfTRKi" = _tUhfTRKi;
         "QY6qaE08" = _QY6qaE08;
@@ -1688,6 +1698,8 @@ let
         "Hmvw6vqS" = _Hmvw6vqS;
         "rJzgL4xe" = _rJzgL4xe;
         "cNNnwQD7" = _cNNnwQD7;
+        "QH0Gffle" = _QH0Gffle;
+        "qt22ACwj" = _qt22ACwj;
         "forge-1.16.5" = _164VGBVX;
         "forge-1.18.2" = _3AtMoHFx;
         "forge-1.19.2" = _oiLkDvse;
@@ -1718,7 +1730,7 @@ let
         "fabric-1.21.11" = _eGQzhoez;
         "fabric-26.1.2" = _4wmcTKat;
         "fabric-26.2" = _Hmvw6vqS;
-        "fabric-26.3" = _cNNnwQD7;
+        "fabric-26.3" = _qt22ACwj;
         "neoforge-1.20.4" = _ggOsdy1K;
         "neoforge-1.21.1" = _HngBli00;
         "neoforge-1.21.4" = _OSWMOCYY;
@@ -1730,7 +1742,7 @@ let
         "neoforge-1.21.11" = _HKFOiRJv;
         "neoforge-26.1.2" = _POtMceXf;
         "neoforge-26.2" = _GfqZjWSD;
-        "neoforge-26.3" = _rJzgL4xe;
+        "neoforge-26.3" = _QH0Gffle;
         "pkg-1.16.5-0.0.1.0-beta1" = _tUhfTRKi;
         "pkg-1.18.2-0.0.1.0-beta1" = _QY6qaE08;
         "pkg-1.16.5-0.0.1.0-beta2" = _o8Jfvtlc;
@@ -1824,7 +1836,8 @@ let
         "pkg-1.21.10-0.6.2-beta2" = _sBcjW3yB;
         "pkg-26.2-0.6.4-beta1" = _Hmvw6vqS;
         "pkg-26.3-0.6.4-beta1" = _cNNnwQD7;
-        "default" = _cNNnwQD7;
+        "pkg-26.3-0.6.4-beta2" = _qt22ACwj;
+        "default" = _qt22ACwj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yawp";

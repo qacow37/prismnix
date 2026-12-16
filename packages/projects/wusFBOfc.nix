@@ -86,6 +86,26 @@ let
             "file" = "matchas-delight-1.8.jar";
             "hash" = "sha512-MNJHT/rZcNjUGAl0A7eociFAv7KdpA36pphCUGEyKEQNYANREdv3CWJhnVUdXoJtoG/wEUtNA9/VlwU9fKz02w==";
         };
+        _HTjGihBQ = {
+            "id" = "HTjGihBQ";
+            "file" = "MatchaDelight.zip";
+            "hash" = "sha512-CRICag/nBTj6B0ojASq7k4j4mrzfXsgxXt5Ywj5TN1LbgWd7kyH2WI721oN/TjVoY+slizR9VpUX2YKtbmxb8A==";
+        };
+        _lEca3Hn4 = {
+            "id" = "lEca3Hn4";
+            "file" = "matchas-delight-1.8.1.jar";
+            "hash" = "sha512-75udmSOwKX4AqVUdIP31VsAjknglNmluTePHvDsF8TVlPLm6x89gm1WxlRcK947Q8TakH3qOCGJFpqndW1ut5A==";
+        };
+        _yO977107 = {
+            "id" = "yO977107";
+            "file" = "matchas-delight-1.8.2+HOTFIX.jar";
+            "hash" = "sha512-OI/sEDQH0vQMkQHh60Zp8sF5MlRxJtWVrsx/2N6MwTvcRBfSFsFSnYT0BovXL4TuyHVr99hW8u6Irxmcl0RDMA==";
+        };
+        _OVSB2KdO = {
+            "id" = "OVSB2KdO";
+            "file" = "MatchaDelight.zip";
+            "hash" = "sha512-xnDDazEPyL5rJr8uT6iF9oArNMdYvmpKHUC2wWtE1xYvyfG0FQcv0CaLzo0u0LgwivrH82bnTkLSb44oHcw5rg==";
+        };
     in {
         "aNINboHn" = _aNINboHn;
         "QHLhflXw" = _QHLhflXw;
@@ -104,9 +124,13 @@ let
         "GnSNEm5P" = _GnSNEm5P;
         "EfyWHFwD" = _EfyWHFwD;
         "5xDQMkYQ" = _5xDQMkYQ;
+        "HTjGihBQ" = _HTjGihBQ;
+        "lEca3Hn4" = _lEca3Hn4;
+        "yO977107" = _yO977107;
+        "OVSB2KdO" = _OVSB2KdO;
         "datapack-26.2" = _nAcS1ZAW;
-        "datapack-26.3" = _EfyWHFwD;
-        "fabric-26.3" = _5xDQMkYQ;
+        "datapack-26.3" = _OVSB2KdO;
+        "fabric-26.3" = _yO977107;
         "neoforge-26.3" = _Kx3y7ohw;
         "quilt-26.3" = _Kx3y7ohw;
         "pkg-1.1" = _QHLhflXw;
@@ -123,7 +147,11 @@ let
         "pkg-1.7.1+mod" = _GnSNEm5P;
         "pkg-1.8" = _EfyWHFwD;
         "pkg-1.8+mod" = _5xDQMkYQ;
-        "default" = _5xDQMkYQ;
+        "pkg-1.8.1" = _HTjGihBQ;
+        "pkg-1.8.1+mod" = _lEca3Hn4;
+        "pkg-1.8.2+mod+HOTFIX" = _yO977107;
+        "pkg-1.8.2+HOTFIX" = _OVSB2KdO;
+        "default" = _OVSB2KdO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "matcha-flavoured-x-farmers-delight-compat";

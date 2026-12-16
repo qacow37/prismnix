@@ -341,6 +341,16 @@ let
             "file" = "combatnouveau-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-W949S3LryQSEUorgcqDHDHT6yohwBzRBaHAlLhSGNa9Mst0GwiVMxgBCPvGQnDBCbm0JAZcqzJIdkK9CRrfTgw==";
         };
+        _xFFmAOKC = {
+            "id" = "xFFmAOKC";
+            "file" = "combatnouveau-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-+9Fox2YCaa4Wsz+h0mV/psb+D/QGR1YG6O7HpOxNvjIGx+wav6WoZht7eMXuZypkQjd0TbYaS5ooNGjaEvnQFA==";
+        };
+        _S6gOZVQN = {
+            "id" = "S6gOZVQN";
+            "file" = "combatnouveau-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-egtrPU1jrGEszcpdAu0VmWqiNvzmEM3MRQpnU6PVMtAaR6IIVuLfeTz73/+qcNTp8655o4GfwgINlpHm2f+uPQ==";
+        };
     in {
         "zXa4O4F9" = _zXa4O4F9;
         "g4RC4XjA" = _g4RC4XjA;
@@ -410,6 +420,8 @@ let
         "BiEaG0l7" = _BiEaG0l7;
         "uHq91lmH" = _uHq91lmH;
         "UGExk5oM" = _UGExk5oM;
+        "xFFmAOKC" = _xFFmAOKC;
+        "S6gOZVQN" = _S6gOZVQN;
         "forge-1.20.1" = _rB3qvqaE;
         "forge-1.18.2" = _LmVlhKrr;
         "forge-1.20.4" = _5trhTPe8;
@@ -430,6 +442,7 @@ let
         "fabric-26.1.2" = _aPb3IdRS;
         "fabric-26.2" = _BiEaG0l7;
         "fabric-26.3" = _uHq91lmH;
+        "fabric-26.4" = _S6gOZVQN;
         "neoforge-1.20.4" = _5Kqlocdp;
         "neoforge-1.21.1" = _us081FGF;
         "neoforge-1.21.3" = _WCMaw7th;
@@ -445,6 +458,7 @@ let
         "neoforge-26.1.2" = _uZO74TET;
         "neoforge-26.2" = _MtwRYv8m;
         "neoforge-26.3" = _UGExk5oM;
+        "neoforge-26.4" = _xFFmAOKC;
         "pkg-v8.0.1-1.20.1-Forge" = _zXa4O4F9;
         "pkg-v8.0.1-1.20.1-Fabric" = _g4RC4XjA;
         "pkg-v3.0.1-1.18.2-Forge" = _SMJ1cL5O;
@@ -505,7 +519,8 @@ let
         "pkg-26.2.0" = _5pAlHjGF;
         "pkg-26.2.1" = _BiEaG0l7;
         "pkg-26.3.0" = _UGExk5oM;
-        "default" = _UGExk5oM;
+        "pkg-26.4.0" = _S6gOZVQN;
+        "default" = _S6gOZVQN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "combat-nouveau";

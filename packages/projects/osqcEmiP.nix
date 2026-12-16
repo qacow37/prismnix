@@ -11,14 +11,21 @@ let
             "file" = "botarmy-2.0.0-farbric-26.2.jar";
             "hash" = "sha512-27JcOz5G5QuN2+WhtOkVhgbnoE0mmedMFm/jFlyLs9lSShALFC0GONXJ/c3QLVtO+tHLOZqdXZNJ1p0KuMDvvg==";
         };
+        _Z2d2T6XB = {
+            "id" = "Z2d2T6XB";
+            "file" = "botarmy_v2.1.0-Fabric_26.2.jar";
+            "hash" = "sha512-f/ecVZ5hw2Ynv4siCWrc/wBQEKBphmOiWHEFU7+lMB7fGBJwjIJDtDJ+52Gh32rPMMPbycIMYi2G4kuY+nu21Q==";
+        };
     in {
         "YFMRnUOg" = _YFMRnUOg;
         "TA3GFcA2" = _TA3GFcA2;
+        "Z2d2T6XB" = _Z2d2T6XB;
         "fabric-1.21.11" = _YFMRnUOg;
-        "fabric-26.2" = _TA3GFcA2;
+        "fabric-26.2" = _Z2d2T6XB;
         "pkg-1.2.0" = _YFMRnUOg;
         "pkg-2.0.0" = _TA3GFcA2;
-        "default" = _TA3GFcA2;
+        "pkg-2.1.0" = _Z2d2T6XB;
+        "default" = _Z2d2T6XB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "botarmy";

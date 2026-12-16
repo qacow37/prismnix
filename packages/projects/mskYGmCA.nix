@@ -206,6 +206,31 @@ let
             "file" = "BlackwolfLibrary-fabric-1.21.1-1.4.3.jar";
             "hash" = "sha512-8fpwaWNA6+JpyjoTg9PmFaJ5iU8IP0Da51RK014ylp9IzAw6XI1ldNpigVmBy1idNin+7Qz6LatgnHZA48pJSQ==";
         };
+        _lgDGgEmz = {
+            "id" = "lgDGgEmz";
+            "file" = "BlackwolfLibrary-forge-1.20.1-1.4.4.jar";
+            "hash" = "sha512-YPaDQsHBBWKm3RxeUFxDXsfKpgp4geLpSk2xxudTZNj8ejri83YkIC1Qw0LiLkOqWpyI2tdLauqG+3CBKwopjw==";
+        };
+        _dNO13YN3 = {
+            "id" = "dNO13YN3";
+            "file" = "BlackwolfLibrary-fabric-1.20.1-1.4.4.jar";
+            "hash" = "sha512-PIjWP35hIO96kkKDM4cOJ2GdhXJxYpN6lZEPoz9gx02CkjDp6m9MhS1Aqj/OBeeygJm0BMBRUMif2bIuxDBSRA==";
+        };
+        _m0c4MHKy = {
+            "id" = "m0c4MHKy";
+            "file" = "BlackwolfLibrary-neoforge-26.4-1.4.5.jar";
+            "hash" = "sha512-cEsqM3BPv6As8WfRjsyPoDEKrUYt9REtb9kielSM3j6Zg5sVWmREv9cs7FkRSTxUG5jd+JYLHg5VKeZd6yGL6g==";
+        };
+        _uV9vPOou = {
+            "id" = "uV9vPOou";
+            "file" = "BlackwolfLibrary-forge-26.4-1.4.5.jar";
+            "hash" = "sha512-ZpCJqqXBkfDNGTw/f9I9CxWecyvW68m/sr55TlEBo6V3lsJv0c/MFa2Yb5mVGH1j3oulUkRw+1PIwd9/XvvxNw==";
+        };
+        _ApNw0eHS = {
+            "id" = "ApNw0eHS";
+            "file" = "BlackwolfLibrary-fabric-26.4-1.4.5.jar";
+            "hash" = "sha512-rlXvLsniXvAf2F+XHDkEov86u6B1n53K3M9rYUGgVheNtjCF/VIKcEDMp1/sIKldcaicQ0YFd1ikXYj75hjEXA==";
+        };
     in {
         "TTEvKJbS" = _TTEvKJbS;
         "Fh4Ty5pi" = _Fh4Ty5pi;
@@ -248,7 +273,12 @@ let
         "6xz5dKOp" = _6xz5dKOp;
         "KnoeW7Pa" = _KnoeW7Pa;
         "soFij5lr" = _soFij5lr;
-        "forge-1.20.1" = _TTEvKJbS;
+        "lgDGgEmz" = _lgDGgEmz;
+        "dNO13YN3" = _dNO13YN3;
+        "m0c4MHKy" = _m0c4MHKy;
+        "uV9vPOou" = _uV9vPOou;
+        "ApNw0eHS" = _ApNw0eHS;
+        "forge-1.20.1" = _lgDGgEmz;
         "forge-1.20.4" = _StJubViC;
         "forge-1.21" = _PcRSqS1b;
         "forge-1.21.1" = _6xz5dKOp;
@@ -259,7 +289,8 @@ let
         "forge-26.1.2" = _bubm2V7H;
         "forge-26.3" = _z17kLLlQ;
         "forge-26.2" = _1ltUKcvz;
-        "fabric-1.20.1" = _Fh4Ty5pi;
+        "forge-26.4" = _uV9vPOou;
+        "fabric-1.20.1" = _dNO13YN3;
         "fabric-1.20.2" = _GVl5Rf0c;
         "fabric-1.20.4" = _m6cs3G6R;
         "fabric-1.21" = _9fEFcmqH;
@@ -271,6 +302,7 @@ let
         "fabric-26.1.2" = _8cJPGUHp;
         "fabric-26.3" = _fz5BSb8s;
         "fabric-26.2" = _GMf86hWh;
+        "fabric-26.4" = _ApNw0eHS;
         "neoforge-1.20.4" = _ppjvchEg;
         "neoforge-1.21" = _UwNNdpUK;
         "neoforge-1.21.1" = _KnoeW7Pa;
@@ -280,6 +312,8 @@ let
         "neoforge-26.1.2" = _lYP0tpkx;
         "neoforge-26.3" = _PWXDT48q;
         "neoforge-26.2" = _bZzm9164;
+        "neoforge-1.20.1" = _lgDGgEmz;
+        "neoforge-26.4" = _m0c4MHKy;
         "pkg-1.0.2" = _TTEvKJbS;
         "pkg-1.0.4" = _Fh4Ty5pi;
         "pkg-1.0.5" = _StJubViC;
@@ -312,7 +346,12 @@ let
         "pkg-1.4.3-Forge" = _6xz5dKOp;
         "pkg-1.4.3-NeoForge" = _KnoeW7Pa;
         "pkg-1.4.3-Fabric" = _soFij5lr;
-        "default" = _soFij5lr;
+        "pkg-1.4.4-Forge" = _lgDGgEmz;
+        "pkg-1.4.4-Fabric" = _dNO13YN3;
+        "pkg-1.4.5-NeoForge" = _m0c4MHKy;
+        "pkg-1.4.5-Forge" = _uV9vPOou;
+        "pkg-1.4.5-Fabric" = _ApNw0eHS;
+        "default" = _ApNw0eHS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blackwolf-library";

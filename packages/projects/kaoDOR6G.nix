@@ -111,6 +111,21 @@ let
             "file" = "PortableCraftingTable-fabric-26.3-3.5.1.jar";
             "hash" = "sha512-uIqTiZsfNXPVOdSoyl8+ixJnoKXHC8Srqxl6yqQzASrarY4QXDW0nolzVrQgk+Xgvn7/pF6QIh07TIra0tzs3A==";
         };
+        _aUJJ174X = {
+            "id" = "aUJJ174X";
+            "file" = "PortableCraftingTable-neoforge-26.4-3.5.2.jar";
+            "hash" = "sha512-YnipNjQRicgll8/oP+9efsMTMI5EGj7FRUscI4kJ53T0hcibTD0IYzaGNtC8q/N8J+AqSKOPo8k1AkmhiOaY1w==";
+        };
+        _5O4hIEzf = {
+            "id" = "5O4hIEzf";
+            "file" = "PortableCraftingTable-forge-26.4-3.5.2.jar";
+            "hash" = "sha512-O7LXylv0ZSJaXft+Gf5aZeHx8iNxQYA1DdtA7PwjkJ5WD0vwkGwtq3Y3UqlDdWbzbGl5Wk27j23evo4WOsFIfQ==";
+        };
+        _UNX2t4Ya = {
+            "id" = "UNX2t4Ya";
+            "file" = "PortableCraftingTable-fabric-26.4-3.5.2.jar";
+            "hash" = "sha512-y/2Z8BK0SVFq4KWTMEhvb8cxobUKOHyyLYrmjS4bph6tSoVqvQHL3fMpfut5MpXW6QBCt5YBp7XEfZn2phJskg==";
+        };
     in {
         "rCRvPs71" = _rCRvPs71;
         "4f7VgMgP" = _4f7VgMgP;
@@ -134,6 +149,9 @@ let
         "7ExMOJEN" = _7ExMOJEN;
         "1UG4XxDN" = _1UG4XxDN;
         "ebydYsO0" = _ebydYsO0;
+        "aUJJ174X" = _aUJJ174X;
+        "5O4hIEzf" = _5O4hIEzf;
+        "UNX2t4Ya" = _UNX2t4Ya;
         "forge-1.20.1" = _rCRvPs71;
         "forge-1.20.2" = _4f7VgMgP;
         "forge-1.20.4" = _iNR9wX4L;
@@ -144,6 +162,7 @@ let
         "forge-1.21.11" = _44TgqhfV;
         "forge-26.1.2" = _KRFUPKEa;
         "forge-26.3" = _7ExMOJEN;
+        "forge-26.4" = _5O4hIEzf;
         "neoforge-1.20.1" = _yNQrM6gy;
         "neoforge-1.20.4" = _IIVHZ2A7;
         "neoforge-1.21" = _cIa90oya;
@@ -152,8 +171,10 @@ let
         "neoforge-1.21.11" = _GgzlQeRg;
         "neoforge-26.1.2" = _61II3qCx;
         "neoforge-26.3" = _1UG4XxDN;
+        "neoforge-26.4" = _aUJJ174X;
         "fabric-26.1.2" = _y0R1Ys7x;
         "fabric-26.3" = _ebydYsO0;
+        "fabric-26.4" = _UNX2t4Ya;
         "pkg-3.2.2" = _rCRvPs71;
         "pkg-3.2.3" = _4f7VgMgP;
         "pkg-1.0.0" = _yNQrM6gy;
@@ -167,7 +188,8 @@ let
         "pkg-3.4.0" = _XSjQ6nhf;
         "pkg-3.5.0" = _y0R1Ys7x;
         "pkg-3.5.1" = _ebydYsO0;
-        "default" = _ebydYsO0;
+        "pkg-3.5.2" = _UNX2t4Ya;
+        "default" = _UNX2t4Ya;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "portable-crafting-table";

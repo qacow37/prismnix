@@ -136,6 +136,16 @@ let
             "file" = "Walkie-Chat-fabric-1.3.2-1.19.2.jar";
             "hash" = "sha512-2SEapA7wa+Fs9oJmsNM2WJF7wUHntMIilZb2ryOCYJV8EvyA3CBgujiD0+mgO1xO4gZ6fc4BbJnsvP/YsqJP3Q==";
         };
+        _5pVcuN74 = {
+            "id" = "5pVcuN74";
+            "file" = "Walkie-Chat-forge-1.4.2-1.20.1.jar";
+            "hash" = "sha512-BJkL11IcRKT2/3R/PRc5tHYe1/pPXp+Sd59RuIyAIMzoJpGc7Fv6Uv5ScZcG8RU9GTV1IKcMsxPdk5mAovLFRQ==";
+        };
+        _VRjmJGO8 = {
+            "id" = "VRjmJGO8";
+            "file" = "Walkie-Chat-fabric-1.4.2-1.20.1.jar";
+            "hash" = "sha512-50F/kEjTyl0seR7ekvkJt58n6qSij7SvJ821FIpC6GccagAZMbNAl+UO1dn3eZpHP+dtas9EwmFDhsCKhAUaKg==";
+        };
     in {
         "BCCW3j2l" = _BCCW3j2l;
         "6HGRK7Sp" = _6HGRK7Sp;
@@ -164,10 +174,12 @@ let
         "9K6T83Rp" = _9K6T83Rp;
         "ee1lCFo5" = _ee1lCFo5;
         "llX8bs05" = _llX8bs05;
-        "forge-1.20.1" = _AnxS87an;
+        "5pVcuN74" = _5pVcuN74;
+        "VRjmJGO8" = _VRjmJGO8;
+        "forge-1.20.1" = _5pVcuN74;
         "forge-1.19.2" = _ee1lCFo5;
         "forge-1.21.1" = _IFn0vL0v;
-        "fabric-1.20.1" = _5AbWsy2l;
+        "fabric-1.20.1" = _VRjmJGO8;
         "fabric-1.19.2" = _llX8bs05;
         "fabric-1.21.1" = _dtyDhjkD;
         "neoforge-1.21.1" = _9K6T83Rp;
@@ -198,7 +210,9 @@ let
         "pkg-1.3.2-1.21.1-neoforge" = _9K6T83Rp;
         "pkg-1.3.2-1.19.2-forge" = _ee1lCFo5;
         "pkg-1.3.2-1.19.2-fabric" = _llX8bs05;
-        "default" = _llX8bs05;
+        "pkg-1.4.2-1.20.1-forge" = _5pVcuN74;
+        "pkg-1.4.2-1.20.1-fabric" = _VRjmJGO8;
+        "default" = _VRjmJGO8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "walkie-chat";

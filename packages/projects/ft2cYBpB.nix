@@ -161,6 +161,11 @@ let
             "file" = "atmospherics-2.6.9-mc-26.4.jar";
             "hash" = "sha512-7fJ5tDDhHIHXFzwXrT55qPm1bp7IKqlWCZg4UWzfj//Jx7JwV5Gc4BnWrDHik8xfzhyNA1kVO1Nomx3X9H/2bg==";
         };
+        _q3ieuyOZ = {
+            "id" = "q3ieuyOZ";
+            "file" = "atmospherics-2.6.9-mc-1.21.1.jar";
+            "hash" = "sha512-ZpQN5EG/yRk8Vexo7Nb23Di7aXjFYMHAxHCoDXRRyRCS/wBWELcIkjczF3isrPnjibyqfe71I7ZkdGYkKz81qg==";
+        };
     in {
         "c5otEUSQ" = _c5otEUSQ;
         "kd0xVsBU" = _kd0xVsBU;
@@ -194,6 +199,7 @@ let
         "Yakx2hFh" = _Yakx2hFh;
         "RRH2s1uP" = _RRH2s1uP;
         "FBQBdafx" = _FBQBdafx;
+        "q3ieuyOZ" = _q3ieuyOZ;
         "fabric-1.21.11" = _36CJxKFF;
         "fabric-26.1" = _LeQKXuNM;
         "fabric-26.1.1" = _LeQKXuNM;
@@ -202,7 +208,7 @@ let
         "fabric-26.3" = _RRH2s1uP;
         "fabric-1.20.1" = _ym2LOhkk;
         "fabric-26.4" = _FBQBdafx;
-        "neoforge-1.21.1" = _yJJkB7Qc;
+        "neoforge-1.21.1" = _q3ieuyOZ;
         "forge-1.20.1" = _Yakx2hFh;
         "pkg-1.0" = _5Z6JuGV7;
         "pkg-2.0" = _NeP3efi0;
@@ -220,8 +226,8 @@ let
         "pkg-2.6.6.1" = _ypMUWkFh;
         "pkg-2.6.7" = _DbHCSFGO;
         "pkg-2.6.8" = _Yakx2hFh;
-        "pkg-2.6.9" = _FBQBdafx;
-        "default" = _FBQBdafx;
+        "pkg-2.6.9" = _q3ieuyOZ;
+        "default" = _q3ieuyOZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "atmospherics";

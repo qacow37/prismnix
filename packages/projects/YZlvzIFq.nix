@@ -596,6 +596,46 @@ let
             "file" = "roomfortwo-forge-1.12.2-0.3.1.jar";
             "hash" = "sha512-TPSG70Vc2ZRm0JDFdZn9DD/+QPVDAo+chW8Hu9G2eR06AmAaEMJN5sM8WIZ6MPiOaDJfkAAfUKYUHNWzCUNoFQ==";
         };
+        _QQyLAIgX = {
+            "id" = "QQyLAIgX";
+            "file" = "roomfortwo-fabric-1.21.1-0.3.2.jar";
+            "hash" = "sha512-czcaPY30kfsoiOrfhgVmTtrZA/I79Oy2G/LEvt3Nu0hU3yiwh1c3Nkiet00pw3++Zg4FnGHFZmwXfm0z1laSuA==";
+        };
+        _X0oV571O = {
+            "id" = "X0oV571O";
+            "file" = "roomfortwo-forge-1.21.1-0.3.2.jar";
+            "hash" = "sha512-XNdO9ZR9Dm2SdtrE4zqT9ckK5cUQZdbfOGABfCpft/yakv+bijoUwtU7RcB+tVr5mXpInFpauKIBOTua/lylNQ==";
+        };
+        _Y3UTREpO = {
+            "id" = "Y3UTREpO";
+            "file" = "roomfortwo-neoforge-1.21.1-0.3.2.jar";
+            "hash" = "sha512-ncK/Nm3Aq2PX3ScRsJqZXjH+VJ0EN43knv+KTsFjzwInDDTpuP4jgpLTIiRIR6iOPg0DLPO//2FVxJiNPBuJ1Q==";
+        };
+        _Wtd0WjsC = {
+            "id" = "Wtd0WjsC";
+            "file" = "roomfortwo-fabric-1.20.1-0.3.2.jar";
+            "hash" = "sha512-ttTkAsNd2OvaUxB9DqRNvPg1cA+PBI+Y+KxiNyoldkwMOogZ25DCrJNvInZMzwHmllCHJNaqtjH4YOmZYe6hqA==";
+        };
+        _yMm57mN9 = {
+            "id" = "yMm57mN9";
+            "file" = "roomfortwo-forge-1.20.1-0.3.2.jar";
+            "hash" = "sha512-2mlKk0NApVo6p6+Rd029xKaZIUJvrJ3sgbHZtJHi8BG9rkeAkbAeZuwb3xiMz9sNNDSb3DtFGo5WlROB+V7sMw==";
+        };
+        _tGgCNi18 = {
+            "id" = "tGgCNi18";
+            "file" = "roomfortwo-fabric-26.3-0.3.2.jar";
+            "hash" = "sha512-zrkqsQrZyhIOJOe2YaobzvoYRUThLku9sNfO82ULM1DajiVHygnEMaagVc252Ysk+tMJeBFeKzTyzf+60II6fw==";
+        };
+        _DOhu0Awq = {
+            "id" = "DOhu0Awq";
+            "file" = "roomfortwo-forge-26.3-0.3.2.jar";
+            "hash" = "sha512-PUYeWoFA/PN+KEQG77O0AV9TEU7YzQjf/j/vYQQFlOncrIhLaIiNlO6BQ7HaZzJ40ShC2oXBjzn7K6a18rgoEg==";
+        };
+        _XMPMRJ5Z = {
+            "id" = "XMPMRJ5Z";
+            "file" = "roomfortwo-neoforge-26.3-0.3.2.jar";
+            "hash" = "sha512-sUaah4jB2YK3N0BlWQ+agpfR2lpTg86U2GoHBr+/9DZ9zP88RI+Ts2C/b0O4sa0+6yHE1QA7e2I1F6beS42DzQ==";
+        };
     in {
         "BvOIeMun" = _BvOIeMun;
         "ai7W19Qk" = _ai7W19Qk;
@@ -716,13 +756,21 @@ let
         "W9327tBR" = _W9327tBR;
         "sFOn0FNi" = _sFOn0FNi;
         "Qh5ZNpTF" = _Qh5ZNpTF;
+        "QQyLAIgX" = _QQyLAIgX;
+        "X0oV571O" = _X0oV571O;
+        "Y3UTREpO" = _Y3UTREpO;
+        "Wtd0WjsC" = _Wtd0WjsC;
+        "yMm57mN9" = _yMm57mN9;
+        "tGgCNi18" = _tGgCNi18;
+        "DOhu0Awq" = _DOhu0Awq;
+        "XMPMRJ5Z" = _XMPMRJ5Z;
         "fabric-26.1" = _K5LqTANw;
         "fabric-26.1.1" = _K5LqTANw;
         "fabric-26.1.2" = _K5LqTANw;
-        "fabric-1.21" = _M6Y7LDWi;
-        "fabric-1.21.1" = _M6Y7LDWi;
-        "fabric-1.20" = _6MBZyCo9;
-        "fabric-1.20.1" = _6MBZyCo9;
+        "fabric-1.21" = _QQyLAIgX;
+        "fabric-1.21.1" = _QQyLAIgX;
+        "fabric-1.20" = _Wtd0WjsC;
+        "fabric-1.20.1" = _Wtd0WjsC;
         "fabric-1.20.2" = _UKKUyBuZ;
         "fabric-1.20.3" = _UKKUyBuZ;
         "fabric-1.20.4" = _UKKUyBuZ;
@@ -731,15 +779,15 @@ let
         "fabric-1.21.4" = _PkjnaeHp;
         "fabric-1.19.1" = _gtnVe1k6;
         "fabric-1.19.2" = _gtnVe1k6;
-        "fabric-26.3" = _YWsnsbTY;
+        "fabric-26.3" = _tGgCNi18;
         "fabric-1.18.2" = _W9327tBR;
         "forge-26.1" = _Gfz2Bfsr;
         "forge-26.1.1" = _Gfz2Bfsr;
         "forge-26.1.2" = _Gfz2Bfsr;
-        "forge-1.21" = _hOkyaoBB;
-        "forge-1.21.1" = _hOkyaoBB;
-        "forge-1.20" = _Q0MNvSTl;
-        "forge-1.20.1" = _Q0MNvSTl;
+        "forge-1.21" = _X0oV571O;
+        "forge-1.21.1" = _X0oV571O;
+        "forge-1.20" = _yMm57mN9;
+        "forge-1.20.1" = _yMm57mN9;
         "forge-1.20.2" = _1Lpi9blz;
         "forge-1.20.3" = _1Lpi9blz;
         "forge-1.20.4" = _1Lpi9blz;
@@ -750,19 +798,19 @@ let
         "forge-1.21.4" = _6Q4FdXpV;
         "forge-1.19.1" = _sXQuAwks;
         "forge-1.19.2" = _sXQuAwks;
-        "forge-26.3" = _2ae2pHU2;
+        "forge-26.3" = _DOhu0Awq;
         "neoforge-26.1" = _ZcbkTkSj;
         "neoforge-26.1.1" = _ZcbkTkSj;
         "neoforge-26.1.2" = _ZcbkTkSj;
-        "neoforge-1.21" = _SYn93Izi;
-        "neoforge-1.21.1" = _SYn93Izi;
+        "neoforge-1.21" = _Y3UTREpO;
+        "neoforge-1.21.1" = _Y3UTREpO;
         "neoforge-1.20.2" = _ZGBdrDIb;
         "neoforge-1.20.3" = _ZGBdrDIb;
         "neoforge-1.20.4" = _ZGBdrDIb;
         "neoforge-1.21.11" = _QoV6WYez;
         "neoforge-26.2" = _yYwKHvTR;
         "neoforge-1.21.4" = _mGCEE1C1;
-        "neoforge-26.3" = _s9n4f1i4;
+        "neoforge-26.3" = _XMPMRJ5Z;
         "pkg-0.0.1" = _Rv7LgVnf;
         "pkg-0.0.2" = _7lTI7y8Z;
         "pkg-0.0.3" = _4X8Gdban;
@@ -771,7 +819,8 @@ let
         "pkg-0.2.0" = _pizN6IUM;
         "pkg-0.3.0" = _8W5G4tLQ;
         "pkg-0.3.1" = _Qh5ZNpTF;
-        "default" = _Qh5ZNpTF;
+        "pkg-0.3.2" = _XMPMRJ5Z;
+        "default" = _XMPMRJ5Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "room-for-two";

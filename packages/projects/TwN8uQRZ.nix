@@ -51,6 +51,26 @@ let
             "file" = "blockdurability-1.20.1-2.1.1-forge.jar";
             "hash" = "sha512-ej8danb6AE8yNCksAUlEGzofGDaVIrCzsMzdSWQTq2RaVBfULiPlxkwr28O3q/nLNWzB7JKM0iuSimNO9HbbzQ==";
         };
+        _GQC6CxOu = {
+            "id" = "GQC6CxOu";
+            "file" = "blockdurability-1.20.1-2.2.0-forge.jar";
+            "hash" = "sha512-uoHQYrF6wMK6Xu29FxaxVlw46btpNUAL0q79P3WGF+ZTstwSDCLoYmGypxFpCt/mMqKalOFPeAgOlqGrVVFftw==";
+        };
+        _ICicLq1f = {
+            "id" = "ICicLq1f";
+            "file" = "blockdurability-2.2.0-neoforge.jar";
+            "hash" = "sha512-Qi6kleUppZdgV9+cOt2sORFD4xt2T4M64LSLWN6UROOo+dc9A4tLKcxRbq5g0rOZAB9D8AalJvkItnath+BdOw==";
+        };
+        _4fFngYqB = {
+            "id" = "4fFngYqB";
+            "file" = "blockdurability-1.20.1-2.2.1-forge.jar";
+            "hash" = "sha512-zyEEc1TDCbH/3T0n+ucpNXC/KMM2UnyCicBZ4k/CxRCqZ/fIjGoZguEmQS7icIJgBbDnXJrZvgm/34pos1+e4g==";
+        };
+        _zYn3wuD9 = {
+            "id" = "zYn3wuD9";
+            "file" = "blockdurability-2.2.1-neoforge.jar";
+            "hash" = "sha512-F+/jaWQmgVdfwGZ3fkaOr896dtQixi4L6CxqCAu7MondAG62ivqwKVsgKI+k0xLNkpCCXDYdEamQJ4NfDXhdyg==";
+        };
     in {
         "ELidPbk2" = _ELidPbk2;
         "rdTMJbrU" = _rdTMJbrU;
@@ -62,8 +82,12 @@ let
         "hjrGAsNj" = _hjrGAsNj;
         "5H4gIKmE" = _5H4gIKmE;
         "BjNXeVTQ" = _BjNXeVTQ;
-        "neoforge-1.21.1" = _5H4gIKmE;
-        "forge-1.20.1" = _BjNXeVTQ;
+        "GQC6CxOu" = _GQC6CxOu;
+        "ICicLq1f" = _ICicLq1f;
+        "4fFngYqB" = _4fFngYqB;
+        "zYn3wuD9" = _zYn3wuD9;
+        "neoforge-1.21.1" = _zYn3wuD9;
+        "forge-1.20.1" = _4fFngYqB;
         "pkg-1.0.0-NeoForge-1.21.1" = _ELidPbk2;
         "pkg-1.0.0-Forge-1.20.1" = _rdTMJbrU;
         "pkg-1.1.0-forge-1.20.1" = _WQBLQkB6;
@@ -74,7 +98,11 @@ let
         "pkg-2.1.0-neoforge-1.21.1" = _hjrGAsNj;
         "pkg-2.1.1-neoforge-1.21.1" = _5H4gIKmE;
         "pkg-2.1.1-forge-1.20.1" = _BjNXeVTQ;
-        "default" = _BjNXeVTQ;
+        "pkg-2.2.0-forge-1.20.1" = _GQC6CxOu;
+        "pkg-2.2.0-neoforge-1.21.1" = _ICicLq1f;
+        "pkg-2.2.1-forge-1.20.1" = _4fFngYqB;
+        "pkg-2.2.1-neoforge-1.21.1" = _zYn3wuD9;
+        "default" = _zYn3wuD9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "block-durability";

@@ -86,6 +86,11 @@ let
             "file" = "§eClassic Ores 26.3.zip";
             "hash" = "sha512-RYiphT0r4m2P7wusp0SztFksAQRHJbB7pSXQGTUFTwe+qNE85odyOURInI4PpHLlUJngjBaTVozG8nZwwIl0Vw==";
         };
+        _4uThqnyc = {
+            "id" = "4uThqnyc";
+            "file" = "§eClassic Ores 26.4.zip";
+            "hash" = "sha512-HKNVQYnqaH6AV5sdOGgBm+9KwlaMasZwUHwUBvv1GpOTKyNXr5/eMocqcGzxxy06ybI4NkZGgcJgw2Eo+0bKVQ==";
+        };
     in {
         "uxK42S8d" = _uxK42S8d;
         "Qrsul7Q6" = _Qrsul7Q6;
@@ -104,6 +109,7 @@ let
         "g2eusgC6" = _g2eusgC6;
         "bQxzam3Y" = _bQxzam3Y;
         "rGJiSAg4" = _rGJiSAg4;
+        "4uThqnyc" = _4uThqnyc;
         "minecraft-1.17" = _uxK42S8d;
         "minecraft-1.17.1" = _uxK42S8d;
         "minecraft-1.18" = _Qrsul7Q6;
@@ -133,6 +139,7 @@ let
         "minecraft-26.1.2" = _g2eusgC6;
         "minecraft-26.2" = _bQxzam3Y;
         "minecraft-26.3" = _rGJiSAg4;
+        "minecraft-26.4" = _4uThqnyc;
         "pkg-1.17" = _uxK42S8d;
         "pkg-1.18" = _Qrsul7Q6;
         "pkg-1.19" = _C4Tm50oZ;
@@ -150,7 +157,8 @@ let
         "pkg-26.1" = _g2eusgC6;
         "pkg-26.2" = _bQxzam3Y;
         "pkg-26.3" = _rGJiSAg4;
-        "default" = _rGJiSAg4;
+        "pkg-26.4" = _4uThqnyc;
+        "default" = _4uThqnyc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "classic-ores";

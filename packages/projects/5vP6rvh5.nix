@@ -71,6 +71,11 @@ let
             "file" = "CottageCraftAxolotls-3.4.0-1.26.3.jar";
             "hash" = "sha512-C5iwNyckrLq63sj5L71VVISIY8soYDjFJW8/12ktL+5qBWjYr10HC+jpBjVjlpL3ktrbODIIwywYhHCuaMZPsw==";
         };
+        _V8P5pIEv = {
+            "id" = "V8P5pIEv";
+            "file" = "CottageCraftAxolotls-3.5.0-1.26.4.jar";
+            "hash" = "sha512-pWnG1cbcT1TWkh612YXsI9c6JKHYtaaa1Jd69Sh0/Y19g7+z/2DGSkOM0NoEl17cIy96OkZazNtn/RSP66Cxdg==";
+        };
     in {
         "Kf4z9l5O" = _Kf4z9l5O;
         "VfWbQLBW" = _VfWbQLBW;
@@ -86,6 +91,7 @@ let
         "YIyHBtN3" = _YIyHBtN3;
         "Jq6SihNb" = _Jq6SihNb;
         "wJe2nk5G" = _wJe2nk5G;
+        "V8P5pIEv" = _V8P5pIEv;
         "fabric-1.20.1" = _QjW7YXyu;
         "fabric-1.20.2" = _QjW7YXyu;
         "fabric-1.20.3" = _QjW7YXyu;
@@ -99,6 +105,7 @@ let
         "fabric-26.1.2" = _1ojsY7Hl;
         "fabric-26.2" = _Jq6SihNb;
         "fabric-26.3" = _wJe2nk5G;
+        "fabric-26.4" = _V8P5pIEv;
         "pkg-1.0.0-1.20.1+" = _Kf4z9l5O;
         "pkg-1.1.0-1.20.1+" = _VfWbQLBW;
         "pkg-1.2.0-1.20.1+" = _7bgHCUz5;
@@ -113,7 +120,8 @@ let
         "pkg-3.3.0-1.26.2" = _YIyHBtN3;
         "pkg-3.3.1-1.26.2" = _Jq6SihNb;
         "pkg-3.4.0-1.26.3" = _wJe2nk5G;
-        "default" = _wJe2nk5G;
+        "pkg-3.5.0-1.26.4" = _V8P5pIEv;
+        "default" = _V8P5pIEv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cottagecraft-axolotls";

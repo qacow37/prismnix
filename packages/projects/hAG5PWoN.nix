@@ -606,6 +606,41 @@ let
             "file" = "mc-armor-hud-8.1.1.8-26.3-neoforge.jar";
             "hash" = "sha512-NlNNe36RqWDjwSaeT02j5cyHUsUhlc+DBTOyPel50/kleBkLY5hlUZZDNTvdA29NK7IS5Tdb1haKRpu5zPNXHQ==";
         };
+        _FCsRkInC = {
+            "id" = "FCsRkInC";
+            "file" = "armor-durability-hud-8.1.1.9-26.3-fabric.jar";
+            "hash" = "sha512-z61kgWoUhrGKJZKnPTH8LLIIrH+WOgAuU3DSRRb5W14Q3WCJt+7WX2OKtFmpFQUEML7LgP89OaTIUc3mKFHijg==";
+        };
+        _XjpzPfwf = {
+            "id" = "XjpzPfwf";
+            "file" = "armor-durability-hud-8.2.1.0-26.3-fabric.jar";
+            "hash" = "sha512-HDu+78C77W5wJql+AyXBxzWEO2LqgYcZz3J4ZzBwy8UFEnuFKWcz9EYZuTqMxBQhPn9aWivKfyn8RVCpjcK/bQ==";
+        };
+        _qc1Ar6gK = {
+            "id" = "qc1Ar6gK";
+            "file" = "armor-durability-hud-8.2.1.0-26.3-neoforge.jar";
+            "hash" = "sha512-EJ8grNpORiiz+QYEhLc5qjlKFSwpGl0Tk5eI97xSMzQLDrbBGDyVbXXYUq/vyeTYOqQtv0do0wS9kwLO0/gpGA==";
+        };
+        _AMK8xmm2 = {
+            "id" = "AMK8xmm2";
+            "file" = "armor-durability-hud-8.2.1.0-26.3-forge.jar";
+            "hash" = "sha512-NFFCCfa85hgzsNBeqnd2Ea6DW75nDerzckhXBjHd3m2Rh/pEktUHuEwC8o39F5UwyoFwvy/VIMvwIcLBYMEiow==";
+        };
+        _Lx7CJikT = {
+            "id" = "Lx7CJikT";
+            "file" = "armor-durability-hud-8.2.1.0-26.3-fabric.jar";
+            "hash" = "sha512-KG3t1+up0k0odMoihKogtshLrESQ1VPaNFF8KqKkm41y84dKOOyu2Ga0DIme2ytR52YOmPsHJUG+wByvlDPHww==";
+        };
+        _9cZbjjfO = {
+            "id" = "9cZbjjfO";
+            "file" = "armor-durability-hud-8.2.1.0-26.4-forge.jar";
+            "hash" = "sha512-2D8+Clr8MRyOZX8pbsgUTAh0otVkgRF5Mm9qOWQ4KyFaHlDoDnE6GbpCX3yMOYcrtzgpYvKFDr7kVfitbGL5Bg==";
+        };
+        _kMtElx4c = {
+            "id" = "kMtElx4c";
+            "file" = "armor-durability-hud-8.2.1.0-26.3-neoforge.jar";
+            "hash" = "sha512-KLAXQjeK2/XErI25dOUxy5squE60m6XTf0/cSktV3/4K9IznpzDF/GzOWts79JBHzVJlyMvGNiTAVYjIxm1T0A==";
+        };
     in {
         "U7PcJnO6" = _U7PcJnO6;
         "hxXfnm3h" = _hxXfnm3h;
@@ -728,6 +763,13 @@ let
         "aLfE8gvw" = _aLfE8gvw;
         "nDun3IYX" = _nDun3IYX;
         "Jrg5yA3l" = _Jrg5yA3l;
+        "FCsRkInC" = _FCsRkInC;
+        "XjpzPfwf" = _XjpzPfwf;
+        "qc1Ar6gK" = _qc1Ar6gK;
+        "AMK8xmm2" = _AMK8xmm2;
+        "Lx7CJikT" = _Lx7CJikT;
+        "9cZbjjfO" = _9cZbjjfO;
+        "kMtElx4c" = _kMtElx4c;
         "fabric-1.21" = _1AaxpR2e;
         "fabric-1.21.1" = _blk59lGk;
         "fabric-1.21.2" = _yANMZFm2;
@@ -743,7 +785,7 @@ let
         "fabric-26.1.1" = _AiQxqJPq;
         "fabric-26.1.2" = _AiQxqJPq;
         "fabric-26.2" = _D9HF4e3Z;
-        "fabric-26.3" = _aLfE8gvw;
+        "fabric-26.3" = _Lx7CJikT;
         "neoforge-1.21" = _HMVOdTj7;
         "neoforge-1.21.1" = _Xh54bCdS;
         "neoforge-1.21.3" = _YQHGk6gX;
@@ -759,7 +801,7 @@ let
         "neoforge-26.1.2" = _uz9ISdoW;
         "neoforge-26.1.1" = _uz9ISdoW;
         "neoforge-26.2" = _vcVT7DEY;
-        "neoforge-26.3" = _Jrg5yA3l;
+        "neoforge-26.3" = _kMtElx4c;
         "forge-1.21" = _GbiAUJGv;
         "forge-1.21.1" = _qweApe1F;
         "forge-1.21.2" = _ODVdIXHL;
@@ -771,11 +813,12 @@ let
         "forge-1.21.8" = _D6KXuxFd;
         "forge-1.21.10" = _czmP5Lrj;
         "forge-1.21.11" = _4Rjvz5AI;
-        "forge-26.3" = _nDun3IYX;
+        "forge-26.3" = _AMK8xmm2;
         "forge-26.2" = _bGtjX3yY;
         "forge-26.1" = _KvoDo6vf;
         "forge-26.1.1" = _KvoDo6vf;
         "forge-26.1.2" = _KvoDo6vf;
+        "forge-26.4" = _9cZbjjfO;
         "quilt-1.21.5" = _YVgDSEh6;
         "quilt-1.21.8" = _L6Mzo5FL;
         "quilt-1.21.10" = _7fY19QPe;
@@ -803,7 +846,9 @@ let
         "pkg-8.1.1.6" = _tOgSndV2;
         "pkg-8.1.1.7" = _KvoDo6vf;
         "pkg-8.1.1.8" = _Jrg5yA3l;
-        "default" = _Jrg5yA3l;
+        "pkg-8.1.1.9" = _FCsRkInC;
+        "pkg-8.2.1.0" = _kMtElx4c;
+        "default" = _kMtElx4c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-durability-hud";

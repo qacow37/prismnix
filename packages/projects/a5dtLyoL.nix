@@ -231,6 +231,16 @@ let
             "file" = "sporesrp-1.12.0-neo.jar";
             "hash" = "sha512-FQX3DYQrVZxLxY/fkI5wXa1VtQgFIJM9tXVKKpFeZYaqP4GN7hhOQjRFegiw9DOrxmOXZMoexRzJtHT6BDwNLA==";
         };
+        _Uw6Gl6bM = {
+            "id" = "Uw6Gl6bM";
+            "file" = "sporesrp-1.12.1.jar";
+            "hash" = "sha512-ZHK/FHjU2bo+FlBMzNnT2hRpKznWMbrXPNU3eSBy/9eX0GYorhuV7yGvn1SMoqRJZlpF4PoUr8Cs9wslHV4XSA==";
+        };
+        _p6M6bfTQ = {
+            "id" = "p6M6bfTQ";
+            "file" = "sporesrp-1.12.1-neo.jar";
+            "hash" = "sha512-5XSIXSbyX7E9doTvDgpWc4Cpy9KO21s1apF4KstmmH1SV5RDyQHjxJUL9BmBLy36Tc1LZi5a7RL4Um6aOtsarQ==";
+        };
     in {
         "UCZQWk0m" = _UCZQWk0m;
         "LwjPMuMJ" = _LwjPMuMJ;
@@ -278,8 +288,10 @@ let
         "ffRzVF7l" = _ffRzVF7l;
         "HsOFobhA" = _HsOFobhA;
         "OUNjzjFZ" = _OUNjzjFZ;
-        "forge-1.20.1" = _HsOFobhA;
-        "neoforge-1.21.1" = _OUNjzjFZ;
+        "Uw6Gl6bM" = _Uw6Gl6bM;
+        "p6M6bfTQ" = _p6M6bfTQ;
+        "forge-1.20.1" = _Uw6Gl6bM;
+        "neoforge-1.21.1" = _p6M6bfTQ;
         "pkg-1.0.0" = _UCZQWk0m;
         "pkg-1.1.0" = _LwjPMuMJ;
         "pkg-1.2.0" = _8XAv2qn0;
@@ -311,7 +323,8 @@ let
         "pkg-1.11.1" = _gwT3dFuH;
         "pkg-1.11.2" = _ffRzVF7l;
         "pkg-1.12.0" = _OUNjzjFZ;
-        "default" = _OUNjzjFZ;
+        "pkg-1.12.1" = _p6M6bfTQ;
+        "default" = _p6M6bfTQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sporesrp!";

@@ -36,6 +36,11 @@ let
             "file" = "ReputationViewer-0.4.3.jar";
             "hash" = "sha512-n6LUCII7YOOhU0iSfT1NrKMQfgCW2HmaRJ/nULdEcXwfMLuiR+3hQj+xpuJyKTSANxPDZwLp+iC8Pm0oHkMXbg==";
         };
+        _QLQFkZym = {
+            "id" = "QLQFkZym";
+            "file" = "ReputationViewer-0.5.0.dirty.jar";
+            "hash" = "sha512-Fpw1o4hY4RejBP3kSGWNoM8lTG9LQn+8P8BiefpCNb2uw/iACiZIvOV1NsH7fM8rIzUILHZsfJbAA1r9EFPUbA==";
+        };
     in {
         "AuDtvNnf" = _AuDtvNnf;
         "KNmuzssV" = _KNmuzssV;
@@ -44,10 +49,17 @@ let
         "znAaqnlz" = _znAaqnlz;
         "ibNNCWjj" = _ibNNCWjj;
         "dzD8XDqh" = _dzD8XDqh;
+        "QLQFkZym" = _QLQFkZym;
         "fabric-1.20" = _AuDtvNnf;
-        "fabric-1.20.1" = _dzD8XDqh;
+        "fabric-1.20.1" = _QLQFkZym;
         "fabric-1.21" = _dzD8XDqh;
-        "fabric-1.21.1" = _dzD8XDqh;
+        "fabric-1.21.1" = _QLQFkZym;
+        "fabric-26.4" = _QLQFkZym;
+        "fabric-26.3" = _QLQFkZym;
+        "fabric-26.2" = _QLQFkZym;
+        "fabric-26.1.2" = _QLQFkZym;
+        "fabric-26.1.1" = _QLQFkZym;
+        "fabric-26.1" = _QLQFkZym;
         "pkg-0.1.0" = _AuDtvNnf;
         "pkg-0.2.0" = _KNmuzssV;
         "pkg-0.3.0" = _LbmCK0fw;
@@ -55,7 +67,8 @@ let
         "pkg-0.4.1" = _znAaqnlz;
         "pkg-0.4.2" = _ibNNCWjj;
         "pkg-0.4.3" = _dzD8XDqh;
-        "default" = _dzD8XDqh;
+        "pkg-0.5.0" = _QLQFkZym;
+        "default" = _QLQFkZym;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reputation-viewer";

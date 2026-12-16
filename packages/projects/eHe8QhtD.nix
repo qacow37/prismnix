@@ -851,6 +851,111 @@ let
             "file" = "polycompose-26.4-fabric-3.1.6.jar";
             "hash" = "sha512-dPf+JcS5PEw4CW1EAwaMkoBWcnsfa3QAkmKQM/x6rfZ0pMKfrbzP2fZkKQ6rDBdZN/dPIeuFSMtDTsyqH5yYXg==";
         };
+        _YURTcSS9 = {
+            "id" = "YURTcSS9";
+            "file" = "polycompose-1.8.9-ornithe-3.1.7.jar";
+            "hash" = "sha512-8soCQ8Tw0f62SymxQcdaziT+NQw2mQ445EjwxUclXt8seNbkw787yVicJVHo2jdfyU6qkUsjID7bua3NjvyKow==";
+        };
+        _ynZqIblR = {
+            "id" = "ynZqIblR";
+            "file" = "polycompose-1.21.1-fabric-3.1.7.jar";
+            "hash" = "sha512-ukjDwuSzZfXPzsBWxfqds5K1oZ7ffOJU9FWt8tpLNhOZiFwseF1V+o9no//a0oBnT/FnXYBIq74rlK2xa7azzA==";
+        };
+        _KdSAhZLS = {
+            "id" = "KdSAhZLS";
+            "file" = "polycompose-1.21.11-fabric-3.1.7.jar";
+            "hash" = "sha512-SNmjL6r1zl0Mq7M4XQDVc1vFQXA+yStkdOxwur8W7GZBMg2Aq2lYb2Rokz9+y22/T2SdCanePqu+Schz4z1CSg==";
+        };
+        _RqGcwk8h = {
+            "id" = "RqGcwk8h";
+            "file" = "polycompose-26.1-fabric-3.1.7.jar";
+            "hash" = "sha512-eAEh/WKWPInPykZzeiPxPnRV3m9ct5PlAs3WLt6ckdDWiPD+bYMotThkdxggjLIoWWOxlg09SPNdDPt4ctpauQ==";
+        };
+        _kuYJYL1r = {
+            "id" = "kuYJYL1r";
+            "file" = "polycompose-26.2-fabric-3.1.7.jar";
+            "hash" = "sha512-1iFPTKPHa5kgDHhclWQNsbGpTCYQf1ssvLe+Dn+ytqNj3z+IdgfJnQXfKQfQ++7RqMpRyYqqKhaYJ2g5RrV4Cg==";
+        };
+        _RFeslXG0 = {
+            "id" = "RFeslXG0";
+            "file" = "polycompose-26.3-fabric-3.1.7.jar";
+            "hash" = "sha512-i/ck1+RJovxP2YOauzhiJb7wbZVJ1aUAVDdkbHw5Ez8He6xYSspyQEvUkaHU3UwrVRxZ/cMoyDs2fFzRVuoUUw==";
+        };
+        _EF1Q65lk = {
+            "id" = "EF1Q65lk";
+            "file" = "polycompose-26.4-fabric-3.1.7.jar";
+            "hash" = "sha512-S8sK1p5EjKU0qiotR1V7YXT1VCZRqHSBaYqimMNfT9YILWOioPh5M1i7veYTcXdcfEyx9bPkQ8jLOL4vnv5fcg==";
+        };
+        _UPSjsiiG = {
+            "id" = "UPSjsiiG";
+            "file" = "polycompose-1.8.9-ornithe-3.2.0.jar";
+            "hash" = "sha512-V1qnm+q65ZmzDqoezRetToO/ZTeXEhuATDOwTlreDN1YJsX9itatkJledCo0BzolG7gbhTikBcV4n2/vZy742Q==";
+        };
+        _dwQghlV5 = {
+            "id" = "dwQghlV5";
+            "file" = "polycompose-1.21.1-fabric-3.2.0.jar";
+            "hash" = "sha512-qliL+0wot5w2J85PL8W2slGk+ZsUpBfYG/qekwloppCfGgMhMSEts3tTWY0o7Y28ResmaC+AvROERCk09U70Ag==";
+        };
+        _qhkkaVHN = {
+            "id" = "qhkkaVHN";
+            "file" = "polycompose-1.21.11-fabric-3.2.0.jar";
+            "hash" = "sha512-sx/rNsQYXcOQ4NnTjh7ihtdQLLE6YglrAw+xd9ocMrmWlWofzqoeQJzaM7iW6qR8RUKjM+FfV3/fOct4FXqnZQ==";
+        };
+        _DdOLmuVm = {
+            "id" = "DdOLmuVm";
+            "file" = "polycompose-26.1-fabric-3.2.0.jar";
+            "hash" = "sha512-wQAHg4TXA0+/3kdn96fRqZ+SruIm3opqwVmTtSuEiXn/MjX4bYipTT9C4q3Z2ojJDNaEgOJWkZsowNmXvPkoUw==";
+        };
+        _rqFgMLzl = {
+            "id" = "rqFgMLzl";
+            "file" = "polycompose-26.2-fabric-3.2.0.jar";
+            "hash" = "sha512-sUB0uQ04UUuhek6mE9IAQkM+oY+oSDpEfyIzvlYjjGKa+feeHgDRt/ToOfHTJDlVRV6vBsgziwIV4la+CDSQ7Q==";
+        };
+        _ufLgUaky = {
+            "id" = "ufLgUaky";
+            "file" = "polycompose-26.3-fabric-3.2.0.jar";
+            "hash" = "sha512-0omxN+Ix5+KgVIDuPs62EQj7aJM5NLV2OJyh3sXhYtnjquJEAgFUc373kJ91xRORdLAveimTLFXvvTJTwRykbw==";
+        };
+        _FHxSeacZ = {
+            "id" = "FHxSeacZ";
+            "file" = "polycompose-26.4-fabric-3.2.0.jar";
+            "hash" = "sha512-fglvojWNCbmaHeDad/O77VVALc9T8t04GF1tWvuB6s4+SIwK83HSnHWRbwIgI50GWFCfgRb8uIU1cJJaO14KLg==";
+        };
+        _jQANktwV = {
+            "id" = "jQANktwV";
+            "file" = "polycompose-1.8.9-ornithe-3.2.1.jar";
+            "hash" = "sha512-SE9v6iEhVx8hvtVGLdR2DmnGi3Jvnop0uqFoU/baS5kNHy07dsl1w/02/rvjjJ8VqH1vdY7On37KWivB20OiBQ==";
+        };
+        _m0knCQGG = {
+            "id" = "m0knCQGG";
+            "file" = "polycompose-1.21.1-fabric-3.2.1.jar";
+            "hash" = "sha512-bbY1QFrGb/bssRRsIsxq3jy0ARmFrxayeE84JXQjZuSECCWLSTs5tJxc8LZRSIak1J+UKNESVpo8kzxtV0gROg==";
+        };
+        _xRe0Q5TK = {
+            "id" = "xRe0Q5TK";
+            "file" = "polycompose-1.21.11-fabric-3.2.1.jar";
+            "hash" = "sha512-HlG8N4E8tw3QSgCVUOBODOq683a9SsGRsBKHCsDlAfcDCyoNYPeP4tUpr4saFIdxtg7FhYaXfvSOmBZU0XxL/g==";
+        };
+        _N3LQ2ICG = {
+            "id" = "N3LQ2ICG";
+            "file" = "polycompose-26.1-fabric-3.2.1.jar";
+            "hash" = "sha512-hVZ5VPVfdTG93gENCU41lqsN7D0Osp9EoNSLeDZ67IGSe3/E16RVnTCnHyoUBSwOjb4E3V4zKUjpshqjTHchsA==";
+        };
+        _tcGSwP0x = {
+            "id" = "tcGSwP0x";
+            "file" = "polycompose-26.2-fabric-3.2.1.jar";
+            "hash" = "sha512-5GHmPUOz14nCsb/0FFynAj7B3kcxA8LxkYDCMLvCWSKNJJzBJZMoIARAiz2rv+Y3z8Xl5mfcF4pT8dQqiY0tCA==";
+        };
+        _d102YAHU = {
+            "id" = "d102YAHU";
+            "file" = "polycompose-26.3-fabric-3.2.1.jar";
+            "hash" = "sha512-mruyRcB/hUWJrSbTodDeo51W5tFFdAMM454cmFNy/sWfu3fk7BkAnGzEtdPc6R8s6aIiBNCBDpYX75q8Ty2Jiw==";
+        };
+        _r6777ZRq = {
+            "id" = "r6777ZRq";
+            "file" = "polycompose-26.4-fabric-3.2.1.jar";
+            "hash" = "sha512-snlPMtWBG3svHy4CzoFPlMRcTAVDL2KYYDZ6b8tNMBDR7d0LkK/dMZVoRvNN6IKTqzCZ7Iz3M9QazQhbyBjVNg==";
+        };
     in {
         "cdXU2dEL" = _cdXU2dEL;
         "7dEwiSeB" = _7dEwiSeB;
@@ -1022,8 +1127,29 @@ let
         "UOhnbaAb" = _UOhnbaAb;
         "XxUIqVeb" = _XxUIqVeb;
         "IsPyOOVL" = _IsPyOOVL;
+        "YURTcSS9" = _YURTcSS9;
+        "ynZqIblR" = _ynZqIblR;
+        "KdSAhZLS" = _KdSAhZLS;
+        "RqGcwk8h" = _RqGcwk8h;
+        "kuYJYL1r" = _kuYJYL1r;
+        "RFeslXG0" = _RFeslXG0;
+        "EF1Q65lk" = _EF1Q65lk;
+        "UPSjsiiG" = _UPSjsiiG;
+        "dwQghlV5" = _dwQghlV5;
+        "qhkkaVHN" = _qhkkaVHN;
+        "DdOLmuVm" = _DdOLmuVm;
+        "rqFgMLzl" = _rqFgMLzl;
+        "ufLgUaky" = _ufLgUaky;
+        "FHxSeacZ" = _FHxSeacZ;
+        "jQANktwV" = _jQANktwV;
+        "m0knCQGG" = _m0knCQGG;
+        "xRe0Q5TK" = _xRe0Q5TK;
+        "N3LQ2ICG" = _N3LQ2ICG;
+        "tcGSwP0x" = _tcGSwP0x;
+        "d102YAHU" = _d102YAHU;
+        "r6777ZRq" = _r6777ZRq;
         "fabric-1.21" = _bMhjbdhu;
-        "fabric-1.21.1" = _x1VbGkH1;
+        "fabric-1.21.1" = _m0knCQGG;
         "fabric-1.21.2" = _bMhjbdhu;
         "fabric-1.21.3" = _bMhjbdhu;
         "fabric-1.21.4" = _FrKj2S0B;
@@ -1033,19 +1159,19 @@ let
         "fabric-1.21.8" = _gKCXfuO0;
         "fabric-1.21.9" = _bMhjbdhu;
         "fabric-1.21.10" = _VMuwXm16;
-        "fabric-1.21.11" = _Ntn5pGJb;
-        "fabric-26.1" = _wFszYGYO;
-        "fabric-26.1.1" = _wFszYGYO;
-        "fabric-26.1.2" = _wFszYGYO;
+        "fabric-1.21.11" = _xRe0Q5TK;
+        "fabric-26.1" = _N3LQ2ICG;
+        "fabric-26.1.1" = _N3LQ2ICG;
+        "fabric-26.1.2" = _N3LQ2ICG;
         "fabric-26.2-pre-4" = _cdXU2dEL;
         "fabric-26.2-pre-5" = _cdXU2dEL;
         "fabric-26.2-pre-6" = _cdXU2dEL;
         "fabric-26.2-rc-1" = _cdXU2dEL;
         "fabric-26.2-rc-2" = _cdXU2dEL;
-        "fabric-26.2" = _UOhnbaAb;
-        "fabric-26.3" = _XxUIqVeb;
-        "fabric-26.4" = _IsPyOOVL;
-        "ornithe-1.8.9" = _uT9Qcnaf;
+        "fabric-26.2" = _tcGSwP0x;
+        "fabric-26.3" = _d102YAHU;
+        "fabric-26.4" = _r6777ZRq;
+        "ornithe-1.8.9" = _jQANktwV;
         "pkg-1.0.1" = _cdXU2dEL;
         "pkg-1.0.2+compose.1.12.0-alpha01" = _7dEwiSeB;
         "pkg-v1.0.3+compose.1.12.0-alpha01" = _fXgVG4P3;
@@ -1070,7 +1196,10 @@ let
         "pkg-v3.1.4" = _xExEoH3E;
         "pkg-v3.1.5" = _H4w2vAUR;
         "pkg-v3.1.6" = _IsPyOOVL;
-        "default" = _IsPyOOVL;
+        "pkg-v3.1.7" = _EF1Q65lk;
+        "pkg-v3.2.0" = _FHxSeacZ;
+        "pkg-v3.2.1" = _r6777ZRq;
+        "default" = _r6777ZRq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "compose-multiplatform";

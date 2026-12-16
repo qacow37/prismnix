@@ -41,6 +41,16 @@ let
             "file" = "bbs-photon-addon-2.0-26.1.2.jar";
             "hash" = "sha512-pFgZWmibIBwTeR62Ioo2gIZYzuVxaVspITHeFVbGvhkFgxlacOXgU9o5Ycd5YyyDKS9+4VSiukLtvo6zbkDi6w==";
         };
+        _xVwVSd0L = {
+            "id" = "xVwVSd0L";
+            "file" = "bbs-photon-addon-2.1-1.21.1.jar";
+            "hash" = "sha512-lse+07yAStK3D3igWaOvR06n7s3TqtNsi0zr+IwgzZSsmMvk46MRsM6ZBPAM/faOB3YC2SvH8DRGSk56KtIR+w==";
+        };
+        _MXUYciis = {
+            "id" = "MXUYciis";
+            "file" = "bbs-photon-addon-2.1-26.1.2.jar";
+            "hash" = "sha512-5ML8jejc3VnTg33FWGRh3anGdLc/Mf6RPc1xbHfWOmGHh31dfL4a/mRhEWuXYBo8vkGdnoNEOwgaSrA+9Flw3Q==";
+        };
     in {
         "5xrzkAaa" = _5xrzkAaa;
         "HURbCSyT" = _HURbCSyT;
@@ -50,8 +60,10 @@ let
         "Ox3eAMX9" = _Ox3eAMX9;
         "WQbUY7HW" = _WQbUY7HW;
         "t96z2y5u" = _t96z2y5u;
-        "neoforge-1.21.1" = _WQbUY7HW;
-        "neoforge-26.1.2" = _t96z2y5u;
+        "xVwVSd0L" = _xVwVSd0L;
+        "MXUYciis" = _MXUYciis;
+        "neoforge-1.21.1" = _xVwVSd0L;
+        "neoforge-26.1.2" = _MXUYciis;
         "pkg-1.0.0" = _5xrzkAaa;
         "pkg-1.0.1" = _HURbCSyT;
         "pkg-1.0.2" = _BNsR79mp;
@@ -60,7 +72,9 @@ let
         "pkg-1.2" = _Ox3eAMX9;
         "pkg-2.0-1.21.1" = _WQbUY7HW;
         "pkg-2.0-26.1.2" = _t96z2y5u;
-        "default" = _t96z2y5u;
+        "pkg-2.1-1.21.1" = _xVwVSd0L;
+        "pkg-2.1-26.1.2" = _MXUYciis;
+        "default" = _MXUYciis;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bbs-photon-addon";

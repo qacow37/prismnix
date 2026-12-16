@@ -56,6 +56,11 @@ let
             "file" = "clayworks-1.21.1-4.0.3.jar";
             "hash" = "sha512-6YAGuVgjN37ECe81IkK22BTyp818+0K/u1Va6y0qFrbTvzzeqhTp96MrPR07WbHyA17iUFqvXRh8FEEko0YAdA==";
         };
+        _9y0rYLZP = {
+            "id" = "9y0rYLZP";
+            "file" = "clayworks-1.21.1-4.0.4.jar";
+            "hash" = "sha512-p4CyIzH/Z9aSTlTJ3ECtVDVLln9VZ7WDbEvbwW8ahKWDpamOR5pBwiEcGO81euq7YlpFsuJykWOCJ8OFEMZNIw==";
+        };
     in {
         "vLkfNo8g" = _vLkfNo8g;
         "Skc3zBzk" = _Skc3zBzk;
@@ -68,11 +73,12 @@ let
         "sgBF4A0i" = _sgBF4A0i;
         "LJJ7DbJJ" = _LJJ7DbJJ;
         "SpFNxWZa" = _SpFNxWZa;
+        "9y0rYLZP" = _9y0rYLZP;
         "forge-1.18.2" = _vLkfNo8g;
         "forge-1.19.2" = _Skc3zBzk;
         "forge-1.20.1" = _ZbSpUtwV;
         "neoforge-1.20.1" = _ZbSpUtwV;
-        "neoforge-1.21.1" = _SpFNxWZa;
+        "neoforge-1.21.1" = _9y0rYLZP;
         "pkg-1.0.0" = _vLkfNo8g;
         "pkg-2.1.0" = _Skc3zBzk;
         "pkg-3.0.0" = _oxBuA73t;
@@ -84,7 +90,8 @@ let
         "pkg-4.0.1" = _sgBF4A0i;
         "pkg-4.0.2" = _LJJ7DbJJ;
         "pkg-4.0.3" = _SpFNxWZa;
-        "default" = _SpFNxWZa;
+        "pkg-4.0.4" = _9y0rYLZP;
+        "default" = _9y0rYLZP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clayworks";

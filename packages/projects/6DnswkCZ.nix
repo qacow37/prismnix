@@ -631,6 +631,16 @@ let
             "file" = "heywiki-1.9.2+26.4-neoforge-slim.jar";
             "hash" = "sha512-Fu4MwTFKfKOYZNKCbHKcOp5exvKjQlusmM2AxH6FlhcTZcL9B9W6SIapFetJgvxBNlGTBD3m3VcaV5r8vUPjZg==";
         };
+        _JucbcUv2 = {
+            "id" = "JucbcUv2";
+            "file" = "heywiki-1.9.3+26.4-fabric.jar";
+            "hash" = "sha512-gvrxDtIeuJaKIOZXJVRo5ixASQkVp8nG+0TnPjx065LZVTZPlx8UqNm4PEWggED7BnpKg+1va7IKAX6/gs7LGg==";
+        };
+        _crHOLSn2 = {
+            "id" = "crHOLSn2";
+            "file" = "heywiki-1.9.3+26.4-neoforge-slim.jar";
+            "hash" = "sha512-zGWpbbuQ0zhSDeI62lEtC0xrZvVz13QUQ7C9V46lDTqnYIJesZjNBY9/6NaBBKnHPSbBIsXrhqxaClR7shRsnA==";
+        };
     in {
         "aQ8FG89s" = _aQ8FG89s;
         "muMI8mFY" = _muMI8mFY;
@@ -758,6 +768,8 @@ let
         "NRR13zdu" = _NRR13zdu;
         "zE0bkHDM" = _zE0bkHDM;
         "wLABzvqR" = _wLABzvqR;
+        "JucbcUv2" = _JucbcUv2;
+        "crHOLSn2" = _crHOLSn2;
         "fabric-1.20.4" = _h4D2a79b;
         "fabric-1.20.5-pre3" = _2bjVqIvU;
         "fabric-1.20.5" = _mRL4dVHR;
@@ -779,7 +791,7 @@ let
         "fabric-26.1.2" = _wJZf3kfu;
         "fabric-26.2" = _PQQoxz1h;
         "fabric-26.3" = _zZ7eWOC0;
-        "fabric-26.4" = _zE0bkHDM;
+        "fabric-26.4" = _JucbcUv2;
         "neoforge-1.20.4" = _Fto5jGAy;
         "neoforge-1.20.5" = _vZm1y33m;
         "neoforge-1.20.6" = _vZm1y33m;
@@ -799,7 +811,7 @@ let
         "neoforge-26.1.2" = _EjF3V3Zi;
         "neoforge-26.2" = _R8658cGk;
         "neoforge-26.3" = _NRR13zdu;
-        "neoforge-26.4" = _wLABzvqR;
+        "neoforge-26.4" = _crHOLSn2;
         "pkg-v1.0.0+1.20.4" = _aQ8FG89s;
         "pkg-v1.1.0+1.20.4" = _muMI8mFY;
         "pkg-v1.2.0+1.20.4+neoforge" = _TpdtZx2Q;
@@ -921,7 +933,8 @@ let
         "pkg-1.9.1+26.2" = _R8658cGk;
         "pkg-1.9.1+26.3" = _NRR13zdu;
         "pkg-1.9.2+26.4" = _wLABzvqR;
-        "default" = _wLABzvqR;
+        "pkg-1.9.3+26.4" = _crHOLSn2;
+        "default" = _crHOLSn2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hey-wiki";

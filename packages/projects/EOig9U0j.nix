@@ -251,6 +251,16 @@ let
             "file" = "barteringstation-v26.3.0-mc26.3.x+fabric.jar";
             "hash" = "sha512-EKOXCBYxGWdK0aycNOln/4YtanT1OBvbZjfpobsEUCQQCgw83Eg+0ixy3U9C8YAbg0hCEw+nBoOS+PhMdkt9hQ==";
         };
+        _UDFpv97n = {
+            "id" = "UDFpv97n";
+            "file" = "barteringstation-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-cCWKkP/H0yyewaWASP+orr7gZx3T0vbfRH2wWMBkZDhwPzgPhLrDETaSr1R/j3j8Ko2N4HpZ5ti3M0csqWVx6Q==";
+        };
+        _4U7GH465 = {
+            "id" = "4U7GH465";
+            "file" = "barteringstation-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-ee9Xvz1gTnbCOLIOaLEZvOlpQo14Vjm4CG9MXMXJ3mFXcfhf0SUZF2G9I6y79xAuEhVky12RAqpQr2Oz3gR/JA==";
+        };
     in {
         "3gvKygfX" = _3gvKygfX;
         "rfAq5PWK" = _rfAq5PWK;
@@ -302,6 +312,8 @@ let
         "oBpzTtDD" = _oBpzTtDD;
         "m2jTYyh9" = _m2jTYyh9;
         "FHYV3FNX" = _FHYV3FNX;
+        "UDFpv97n" = _UDFpv97n;
+        "4U7GH465" = _4U7GH465;
         "forge-1.19.2" = _xiH2XGVy;
         "forge-1.19.3" = _dyunQyeX;
         "forge-1.19.4" = _WGFUTnsb;
@@ -330,6 +342,7 @@ let
         "fabric-26.1.2" = _u0rjIDkh;
         "fabric-26.2" = _vaBOiOWp;
         "fabric-26.3" = _FHYV3FNX;
+        "fabric-26.4" = _4U7GH465;
         "neoforge-1.20.4" = _togVOSPM;
         "neoforge-1.21" = _MFsrniyK;
         "neoforge-1.21.1" = _GOAgiH0l;
@@ -347,6 +360,7 @@ let
         "neoforge-26.1.2" = _9FVjKLNO;
         "neoforge-26.2" = _oBpzTtDD;
         "neoforge-26.3" = _m2jTYyh9;
+        "neoforge-26.4" = _UDFpv97n;
         "pkg-v4.0.0-1.19.2-Forge" = _3gvKygfX;
         "pkg-v4.0.0-1.19.2-Fabric" = _rfAq5PWK;
         "pkg-v4.0.1-1.19.2-Fabric" = _lOLPxUKc;
@@ -391,7 +405,8 @@ let
         "pkg-26.1.0" = _9FVjKLNO;
         "pkg-26.2.0" = _oBpzTtDD;
         "pkg-26.3.0" = _FHYV3FNX;
-        "default" = _FHYV3FNX;
+        "pkg-26.4.0" = _4U7GH465;
+        "default" = _4U7GH465;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bartering-station";

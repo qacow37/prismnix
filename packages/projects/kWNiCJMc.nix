@@ -291,6 +291,21 @@ let
             "file" = "Saros-Sticky-Leaves-Fabric-1.16.5-1.0.3.jar";
             "hash" = "sha512-ULrB3WsVNu267pv3Y0gUu3WXoGgEeulG5qWAv7q1TzfFuw3x3eNjbHEdSFT8h9dqVxjyW/HGhPk5zf/EL4XrQA==";
         };
+        _GwVHAmSe = {
+            "id" = "GwVHAmSe";
+            "file" = "Saros-Sticky-Leaves-Fabric-26.4-1.0.5.jar";
+            "hash" = "sha512-Z1N2jenfn3PmqAim6Lf7r+ckQscT/krl/WzqSframMTcVglQz02Y7wGaDXWWKgry5Cp6I62OMHc9LAga0jUNqg==";
+        };
+        _fnVGhVHY = {
+            "id" = "fnVGhVHY";
+            "file" = "Saros-Sticky-Leaves-Forge-26.4-1.0.6.jar";
+            "hash" = "sha512-blb8h3x3LoS6Iftdc3YAg11ARvhe+vXmfgAGWbkWBuz9fUg2gBPZJNe3WkIcVMqHel86z13b1qFE0ftR0iUOAQ==";
+        };
+        _XyW272jr = {
+            "id" = "XyW272jr";
+            "file" = "Saros-Sticky-Leaves-NeoForge-26.4-1.0.6.jar";
+            "hash" = "sha512-caCmuNEPwR8ZUovupVcYQYPfUdrBeHkoDIWzbnklKqRn0gqvYfD53sm2T0UH2pCJpQyib3MxqlFqpX2WK9ILgw==";
+        };
     in {
         "7iJAUM1f" = _7iJAUM1f;
         "VwTd2wEs" = _VwTd2wEs;
@@ -350,30 +365,36 @@ let
         "3ziLXQ2Q" = _3ziLXQ2Q;
         "MTTgDZqo" = _MTTgDZqo;
         "tPeJZGAj" = _tPeJZGAj;
+        "GwVHAmSe" = _GwVHAmSe;
+        "fnVGhVHY" = _fnVGhVHY;
+        "XyW272jr" = _XyW272jr;
         "forge-1.16.5" = _MTTgDZqo;
         "forge-1.20.1" = _3oFnUW9R;
         "forge-1.21.1" = _ifW2IuDF;
         "forge-26.1.2" = _6mE3qiVh;
         "forge-26.3" = _PZQAH13h;
         "forge-26.2" = _x0waS9Ht;
+        "forge-26.4" = _fnVGhVHY;
         "neoforge-1.20.1" = _3oFnUW9R;
         "neoforge-1.21.1" = _tJe9A35u;
         "neoforge-26.1.2" = _v3ozLXKB;
         "neoforge-26.3" = _n2ENREpj;
         "neoforge-26.2" = _zDSKdSbC;
+        "neoforge-26.4" = _XyW272jr;
         "fabric-1.20.1" = _3ziLXQ2Q;
         "fabric-1.21.1" = _dvC1JxmG;
         "fabric-26.1.2" = _fB0jbLF5;
         "fabric-1.16.5" = _tPeJZGAj;
         "fabric-26.3" = _FjooQLtx;
         "fabric-26.2" = _BFTeIvZe;
+        "fabric-26.4" = _GwVHAmSe;
         "pkg-1.0.0" = _yckBbfwr;
         "pkg-1.0.1" = _oTbrKSJl;
         "pkg-1.0.2" = _7MokfnyU;
         "pkg-1.0.3" = _DT9bgbwn;
         "pkg-1.0.4-forge-26.3" = _K2AazGBu;
         "pkg-1.0.4" = _unEPJk1f;
-        "pkg-1.0.5" = _pVFZXVNt;
+        "pkg-1.0.5" = _GwVHAmSe;
         "pkg-1.0.4-fabric-26.3" = _Xmdfg1tP;
         "pkg-1.0.3-neoforge-1.21.1" = _pgJooIqM;
         "pkg-1.0.5-fabric-26.3" = _FjooQLtx;
@@ -392,7 +413,8 @@ let
         "pkg-1.0.3-fabric-1.20.1" = _3ziLXQ2Q;
         "pkg-1.0.2-forge-1.16.5" = _MTTgDZqo;
         "pkg-1.0.3-fabric-1.16.5" = _tPeJZGAj;
-        "default" = _tPeJZGAj;
+        "pkg-1.0.6" = _XyW272jr;
+        "default" = _XyW272jr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-sticky-leaves";

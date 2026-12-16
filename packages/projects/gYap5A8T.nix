@@ -696,6 +696,21 @@ let
             "file" = "monkeylib538-fabric-26.1-5.5.0+fabric+26.1.jar";
             "hash" = "sha512-7H/D7rzRuyXiCJfSZhO0wLYEd+lNzp2fj/0az1jCc+aw1cTM0bWU/mU3dsU2cyVsn1eLHCxFJBUP5OyY3Lmqvw==";
         };
+        _QOT36WM2 = {
+            "id" = "QOT36WM2";
+            "file" = "monkeylib538-neoforge-26.4-6.0.0+neoforge+26.4.jar";
+            "hash" = "sha512-b7bvL6G/jR6zdw5T2xTgqJsOXdx3RKEsZ0rcGU/p7TdXXU7k2KvPdnZaP2SbxJKTQvXwwBQijEctB75JrHIbQQ==";
+        };
+        _YepaLgQE = {
+            "id" = "YepaLgQE";
+            "file" = "monkeylib538-paper-26.4-6.0.0+paper+26.4-all.jar";
+            "hash" = "sha512-2nOxmGyrvoOJiDZOPgqG8A5u81wx5/31Lkl+V/vacEWz+rFZKer4SLRqLFCsv5Yk1dAF1JSdwHQpZ4wSVAgjJQ==";
+        };
+        _4gU3hSB8 = {
+            "id" = "4gU3hSB8";
+            "file" = "monkeylib538-fabric-26.4-6.0.0+fabric+26.4.jar";
+            "hash" = "sha512-Nkd9vil7iCX/b50EoUK1YqjeZ43PunGsCdqsO8dC9jDfG9ijV9dgi1Nyi8e+HpELdNG/Eu+Uev3T/PPK+7gVOA==";
+        };
     in {
         "9fODMTKY" = _9fODMTKY;
         "xhTWePBC" = _xhTWePBC;
@@ -836,6 +851,9 @@ let
         "yRCg4w3X" = _yRCg4w3X;
         "gdy6bg3D" = _gdy6bg3D;
         "dCgsovVR" = _dCgsovVR;
+        "QOT36WM2" = _QOT36WM2;
+        "YepaLgQE" = _YepaLgQE;
+        "4gU3hSB8" = _4gU3hSB8;
         "fabric-1.20" = _8u9M4JD9;
         "fabric-1.20.1-rc1" = _K0rq8N7T;
         "fabric-1.20.1" = _D16Aqe6Q;
@@ -950,6 +968,7 @@ let
         "fabric-26.1.2" = _dCgsovVR;
         "fabric-26.2" = _gdy6bg3D;
         "fabric-26.3" = _gdy6bg3D;
+        "fabric-26.4" = _4gU3hSB8;
         "neoforge-1.21" = _cWHxaJvF;
         "neoforge-1.21.1" = _j2Ejh70F;
         "neoforge-1.21.2" = _f6O9UeJQ;
@@ -967,6 +986,7 @@ let
         "neoforge-26.1.2" = _yRCg4w3X;
         "neoforge-26.2" = _JMp3VnfQ;
         "neoforge-26.3" = _JMp3VnfQ;
+        "neoforge-26.4" = _QOT36WM2;
         "paper-1.21.1" = _UcC7vfCU;
         "paper-1.21.2" = _UcC7vfCU;
         "paper-1.21.3" = _UcC7vfCU;
@@ -983,11 +1003,13 @@ let
         "paper-26.1.2" = _12UFqJAg;
         "paper-26.2" = _gP9vvMXg;
         "paper-26.3" = _gP9vvMXg;
+        "paper-26.4" = _YepaLgQE;
         "purpur-26.2" = _gP9vvMXg;
         "purpur-26.1" = _12UFqJAg;
         "purpur-26.1.1" = _12UFqJAg;
         "purpur-26.1.2" = _12UFqJAg;
         "purpur-26.3" = _gP9vvMXg;
+        "purpur-26.4" = _YepaLgQE;
         "pkg-1.0.0+1.20.4" = _9fODMTKY;
         "pkg-1.0.1+1.20.4" = _xhTWePBC;
         "pkg-1.0.2" = _aBB35sMC;
@@ -1121,7 +1143,10 @@ let
         "pkg-5.5.0+neoforge+26.1" = _yRCg4w3X;
         "pkg-5.5.0+fabric+26.2" = _gdy6bg3D;
         "pkg-5.5.0+fabric+26.1" = _dCgsovVR;
-        "default" = _dCgsovVR;
+        "pkg-6.0.0+neoforge+26.4" = _QOT36WM2;
+        "pkg-6.0.0+paper+26.4" = _YepaLgQE;
+        "pkg-6.0.0+fabric+26.4" = _4gU3hSB8;
+        "default" = _4gU3hSB8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "monkeylib538";

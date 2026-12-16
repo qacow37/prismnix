@@ -76,6 +76,11 @@ let
             "file" = "pvz_raider_mod-1.14.1 snapshot 4-forge-1.20.1.jar";
             "hash" = "sha512-5J7e1IH8kvR6atHzcB1Z6oCOcWiDaoso41N5+Ww19Wemi8upI8zEDvPoreFdSnbnX4cAPkiCVktT+n8oRtdjqw==";
         };
+        _YpR3iBDG = {
+            "id" = "YpR3iBDG";
+            "file" = "pvz_raider_mod-1.14.1 snapshot 5-forge-1.20.1.jar";
+            "hash" = "sha512-DTuMoofo/TQIi4g5vAl19ZZOqSIz2lHNrIKpDaKhe736yR3HfC504VP9KOgHrHY82f3Rq3pKHWzyoTzhE9otEg==";
+        };
     in {
         "N670RP6R" = _N670RP6R;
         "eOHkWZ7z" = _eOHkWZ7z;
@@ -92,7 +97,8 @@ let
         "MTn5YI2S" = _MTn5YI2S;
         "Iocv7XsJ" = _Iocv7XsJ;
         "PdjqX9Zo" = _PdjqX9Zo;
-        "forge-1.20.1" = _PdjqX9Zo;
+        "YpR3iBDG" = _YpR3iBDG;
+        "forge-1.20.1" = _YpR3iBDG;
         "pkg-1.10.1" = _N670RP6R;
         "pkg-1.10.2" = _eOHkWZ7z;
         "pkg-1.10.3" = _ol8uSHNO;
@@ -108,7 +114,8 @@ let
         "pkg-1.14.1" = _MTn5YI2S;
         "pkg-1.14.2" = _Iocv7XsJ;
         "pkg-1.14.3" = _PdjqX9Zo;
-        "default" = _PdjqX9Zo;
+        "pkg-1.14.5" = _YpR3iBDG;
+        "default" = _YpR3iBDG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pvz-raider";

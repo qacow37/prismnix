@@ -81,6 +81,26 @@ let
             "file" = "cobblemon-perfect-partners-neoforge-3.1.jar";
             "hash" = "sha512-8sqQfHoRFSCGP2PRwK8/uj0whLlLpuBNH3+UJtdPIZ4HJHwU79aiwzhjWGDr9DTNuhDg5cDVo07wMSxyAEOxSA==";
         };
+        _WaPF4lgx = {
+            "id" = "WaPF4lgx";
+            "file" = "Perfect Partners Fabric 1.21.1.jar";
+            "hash" = "sha512-G2xfiAc02C0F5lrfMUVHmlLVClkhSYX2CnEyhu341du64d2o+t1VXWI6Bryma6bH0Fx7NeQ1DTznU+RdJ5Hdew==";
+        };
+        _oPSFtFDu = {
+            "id" = "oPSFtFDu";
+            "file" = "Perfect Partners NeoForge 1.21.1.jar";
+            "hash" = "sha512-lH/48AJST06cOxTCZiDA6GcobsS/9Pe0ACc1n4Rcvm5GO0Sj/JJTvWza/pnLyPxarFFqwTQ6fDEIlrBJnED0/g==";
+        };
+        _nYYOhKrH = {
+            "id" = "nYYOhKrH";
+            "file" = "Perfect Partners Fabric 1.20.1.jar";
+            "hash" = "sha512-Jx6mHXL37bnTkKW0nXqXENHX1kFKhm8KJ4FB4PDn9wGACkEtNsnCL4FV1yrNxWQdjwFJSRWJ7EwH+YX6STZWmA==";
+        };
+        _x692J171 = {
+            "id" = "x692J171";
+            "file" = "Perfect Partners Forge 1.20.1.jar";
+            "hash" = "sha512-+c5bd08m1PmwE6aawdpaC3yYIwHvx8QGIrMghyOkhFeF7dukxkCAWkclqRB3C9qb7n2fUwYXTtkJv44jy3OzNQ==";
+        };
     in {
         "C0hJAk8p" = _C0hJAk8p;
         "Ksei0WKE" = _Ksei0WKE;
@@ -98,8 +118,13 @@ let
         "qk6QcpKT" = _qk6QcpKT;
         "IBAAV6V8" = _IBAAV6V8;
         "Hf6sYtoD" = _Hf6sYtoD;
-        "fabric-1.21.1" = _IBAAV6V8;
-        "neoforge-1.21.1" = _Hf6sYtoD;
+        "WaPF4lgx" = _WaPF4lgx;
+        "oPSFtFDu" = _oPSFtFDu;
+        "nYYOhKrH" = _nYYOhKrH;
+        "x692J171" = _x692J171;
+        "fabric-1.21.1" = _WaPF4lgx;
+        "fabric-1.20.1" = _nYYOhKrH;
+        "neoforge-1.21.1" = _oPSFtFDu;
         "neoforge-1.21.2" = _Hf6sYtoD;
         "neoforge-1.21.3" = _Hf6sYtoD;
         "neoforge-1.21.4" = _Hf6sYtoD;
@@ -110,6 +135,7 @@ let
         "neoforge-1.21.9" = _Hf6sYtoD;
         "neoforge-1.21.10" = _Hf6sYtoD;
         "neoforge-1.21.11" = _Hf6sYtoD;
+        "forge-1.20.1" = _x692J171;
         "pkg-1.1.1" = _Ksei0WKE;
         "pkg-1.2.0" = _4TxtFiuK;
         "pkg-1.3.0" = _8yPCDMFI;
@@ -118,7 +144,8 @@ let
         "pkg-2.0.2" = _5rXHQLu7;
         "pkg-3" = _qk6QcpKT;
         "pkg-3.1" = _Hf6sYtoD;
-        "default" = _Hf6sYtoD;
+        "pkg-4.0.0" = _x692J171;
+        "default" = _x692J171;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "perfectpartners";

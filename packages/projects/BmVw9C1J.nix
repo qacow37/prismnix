@@ -96,6 +96,16 @@ let
             "file" = "nethervillagertrader-1.0.1 Fabric 1.21.1.jar";
             "hash" = "sha512-MwRbeWvDqflF7aSaA9LIzkM92/zhW3Sa1bGjFc2UUBA+47nz7b46oVWw+ksf7XGzRP12xfDR1RDW86/7J1D62w==";
         };
+        _s5gvjsEj = {
+            "id" = "s5gvjsEj";
+            "file" = "nethervillagertrader-2.0.0 Fabric 26.4.jar";
+            "hash" = "sha512-s66qZcGcK9zjKUbvnDQKasqcE5xc0U3sTmNXVvTKhRin5QqPwBHU0cJDz0w3BxFayTzrYGp6650BCjVqruQOMg==";
+        };
+        _CjW5leaJ = {
+            "id" = "CjW5leaJ";
+            "file" = "nethervillagertrader-2.0.0 Neoforge 26.4.jar";
+            "hash" = "sha512-o+4xT85+rE+SFRkXCNnA6oNFZ3bWzz2TI+WThJZ88RBuQSYi/7CvGlhGQUv6SHHhaAhmnKcrBeFdhQOpVIQTgA==";
+        };
     in {
         "fKeAdegR" = _fKeAdegR;
         "nKeGFsfu" = _nKeGFsfu;
@@ -116,6 +126,8 @@ let
         "Asqe6RuE" = _Asqe6RuE;
         "WPBS2FjT" = _WPBS2FjT;
         "lNzWTmWh" = _lNzWTmWh;
+        "s5gvjsEj" = _s5gvjsEj;
+        "CjW5leaJ" = _CjW5leaJ;
         "forge-1.19.2" = _8i9Noi9x;
         "forge-1.20.1" = _IanNHv8j;
         "forge-1.20.4" = _iESBrsiQ;
@@ -126,12 +138,14 @@ let
         "neoforge-1.21.8" = _gzu3bt87;
         "neoforge-26.1.2" = _WAlt18hO;
         "neoforge-26.3" = _NUy9uqlf;
+        "neoforge-26.4" = _CjW5leaJ;
         "fabric-1.20.1" = _WPBS2FjT;
         "fabric-1.21.1" = _lNzWTmWh;
         "fabric-26.3" = _Asqe6RuE;
+        "fabric-26.4" = _s5gvjsEj;
         "pkg-1.2.0" = _mjprgjY4;
-        "pkg-2.0.0" = _lNzWTmWh;
-        "default" = _lNzWTmWh;
+        "pkg-2.0.0" = _CjW5leaJ;
+        "default" = _CjW5leaJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nether-villager-trader";

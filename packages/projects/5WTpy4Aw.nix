@@ -46,6 +46,11 @@ let
             "file" = "unks_unifies-1.3.0.1-HOTFIX-forge-1.20.1.jar";
             "hash" = "sha512-u+4T8+y8IUsNq32pgzYvfkNTrns4FOdLAkiXMQc4JUK7fABMa+Oj3Z0Cicx92SyzbTBZu218eCyXgCSXrGkPgA==";
         };
+        _l1XhVqQ6 = {
+            "id" = "l1XhVqQ6";
+            "file" = "nastias-miracle-unifies-1.3.1-forge-1.20.1.jar";
+            "hash" = "sha512-YCGUJA4mAFOW7bghnCiimj43dQJyUKpr8O6RRlfSMZKtAMNDT4jPM/sQUkgmtBWxhngu/x6lLj1w3+T+HEy4Qw==";
+        };
     in {
         "ARBZ1Gd4" = _ARBZ1Gd4;
         "YXm5XYZ7" = _YXm5XYZ7;
@@ -56,7 +61,8 @@ let
         "SOVe0jyN" = _SOVe0jyN;
         "ohxfoZ5a" = _ohxfoZ5a;
         "fBJD8rLO" = _fBJD8rLO;
-        "forge-1.20.1" = _fBJD8rLO;
+        "l1XhVqQ6" = _l1XhVqQ6;
+        "forge-1.20.1" = _l1XhVqQ6;
         "pkg-1.0.0" = _ARBZ1Gd4;
         "pkg-1.1.0" = _YXm5XYZ7;
         "pkg-1.1.1" = _DlDW3PVx;
@@ -66,7 +72,8 @@ let
         "pkg-1.2.2" = _SOVe0jyN;
         "pkg-1.3" = _ohxfoZ5a;
         "pkg-1.3.0.1" = _fBJD8rLO;
-        "default" = _fBJD8rLO;
+        "pkg-1.3.1" = _l1XhVqQ6;
+        "default" = _l1XhVqQ6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unks-unifies";

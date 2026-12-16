@@ -371,6 +371,16 @@ let
             "file" = "cullleaves-neoforge-4.1.2+26.3.jar";
             "hash" = "sha512-5ysySObQa6iI5ORZeleXVygIU7/65jbeTljnLGPtV4d76PRF18+Em/VnT41mbjpHxKLxfrbOBsEUmw3/Gtw5Gg==";
         };
+        _lEzy1tST = {
+            "id" = "lEzy1tST";
+            "file" = "cullleaves-fabric-4.1.2+26.4.jar";
+            "hash" = "sha512-nLsAiuWbvsLQvjjHDnUpTn2M+YszAQk17+EG0Yq6DpG4YS7DWr5Bwytk/ClpQhIRJo89b0YKOxx0xp3LchdYJA==";
+        };
+        _UQaPPiWo = {
+            "id" = "UQaPPiWo";
+            "file" = "cullleaves-neoforge-4.1.2+26.4.jar";
+            "hash" = "sha512-8Ln1cCLu48IkoJBs54RcnmF2ujsNOvUEZpYuCBvoBAvElT9BIhN822JX4G0sm70Q6SkATbo7gbgJsXjCqjRD8Q==";
+        };
     in {
         "DdSy1eAp" = _DdSy1eAp;
         "YVhVO5vK" = _YVhVO5vK;
@@ -446,6 +456,8 @@ let
         "858s49QX" = _858s49QX;
         "jqOVPlQ8" = _jqOVPlQ8;
         "KGHG40f3" = _KGHG40f3;
+        "lEzy1tST" = _lEzy1tST;
+        "UQaPPiWo" = _UQaPPiWo;
         "fabric-1.16" = _YVhVO5vK;
         "fabric-1.16.1" = _NfeMW5mF;
         "fabric-1.16.2" = _NfeMW5mF;
@@ -500,6 +512,7 @@ let
         "fabric-26.1.2" = _yIvrAg8G;
         "fabric-26.2" = _iDsSBWPv;
         "fabric-26.3" = _jqOVPlQ8;
+        "fabric-26.4" = _lEzy1tST;
         "quilt-1.17" = _718Klypf;
         "quilt-1.17.1" = _718Klypf;
         "quilt-1.18" = _718Klypf;
@@ -533,6 +546,7 @@ let
         "quilt-26.1.2" = _yIvrAg8G;
         "quilt-26.2" = _iDsSBWPv;
         "quilt-26.3" = _jqOVPlQ8;
+        "quilt-26.4" = _lEzy1tST;
         "forge-1.19.2" = _cx8ZZ7y9;
         "forge-1.19.3" = _G8pojeWM;
         "forge-1.20" = _yFZM1Bsc;
@@ -555,6 +569,7 @@ let
         "neoforge-26.1.2" = _LCAZCdCv;
         "neoforge-26.2" = _858s49QX;
         "neoforge-26.3" = _KGHG40f3;
+        "neoforge-26.4" = _UQaPPiWo;
         "pkg-1.0.0" = _DdSy1eAp;
         "pkg-2.0.0" = _YVhVO5vK;
         "pkg-2.1.0" = _NfeMW5mF;
@@ -629,7 +644,9 @@ let
         "pkg-4.1.2+26.2-neoforge" = _858s49QX;
         "pkg-4.1.2+26.3-fabric" = _jqOVPlQ8;
         "pkg-4.1.2+26.3-neoforge" = _KGHG40f3;
-        "default" = _KGHG40f3;
+        "pkg-4.1.2+26.4-fabric" = _lEzy1tST;
+        "pkg-4.1.2+26.4-neoforge" = _UQaPPiWo;
+        "default" = _UQaPPiWo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cull-leaves";

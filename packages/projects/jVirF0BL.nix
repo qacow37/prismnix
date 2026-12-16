@@ -11,14 +11,22 @@ let
             "file" = "you-get-every-block-you-look-at-1.1.0.jar";
             "hash" = "sha512-oNymLfCDBb5AUH4XVpsQepPKpWTQ0dsKL6Axa3AwOgh2wbQQg2NJIetEoECDAqXi033agf3a2fDTDxdpqbySPg==";
         };
+        _FXUOG3cF = {
+            "id" = "FXUOG3cF";
+            "file" = "you-get-every-block-you-look-at-1.2.0.jar";
+            "hash" = "sha512-DfqDoTKxYD/BL9qSvhJJIQY7mMaheNsoe1+ENN2/do7Qv2mDra5L1kaZunaQytuTSQiHLRtcww3FdH8DmNN7fw==";
+        };
     in {
         "lukzc2xB" = _lukzc2xB;
         "NfN8rOzi" = _NfN8rOzi;
+        "FXUOG3cF" = _FXUOG3cF;
         "fabric-26.2" = _lukzc2xB;
         "fabric-26.3" = _NfN8rOzi;
+        "fabric-26.4" = _FXUOG3cF;
         "pkg-1.0.0" = _lukzc2xB;
         "pkg-1.1.0" = _NfN8rOzi;
-        "default" = _NfN8rOzi;
+        "pkg-1.2.0" = _FXUOG3cF;
+        "default" = _FXUOG3cF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "you-get-every-block-you-look-at";

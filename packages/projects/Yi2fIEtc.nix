@@ -206,6 +206,11 @@ let
             "file" = "InventoryBinds-4.3+26.3.jar";
             "hash" = "sha512-N7VjkpJCzL61q3g5rNAd/de3hGxZKPQAamyrsFrVJ93TXoijrvRykuEKA9rT/cYfUwoROyDuu5GTkCVXJU0ZWw==";
         };
+        _QvCEqCwl = {
+            "id" = "QvCEqCwl";
+            "file" = "InventoryBinds-4.3+26.4.jar";
+            "hash" = "sha512-5WSl7VjAqiSW5Xcx4dUanHb7CInCNLTYoELligjAVhXS0QYfgH6vCtg8JZi3YBqYj6jDVezt7W53b0+47VXhSQ==";
+        };
     in {
         "MmQnYIRs" = _MmQnYIRs;
         "urcgguPi" = _urcgguPi;
@@ -248,6 +253,7 @@ let
         "fN5kYOwx" = _fN5kYOwx;
         "x32tTuK8" = _x32tTuK8;
         "y0vctQmq" = _y0vctQmq;
+        "QvCEqCwl" = _QvCEqCwl;
         "fabric-1.20.1" = _HcPy96ef;
         "fabric-1.20.2" = _JWfApgou;
         "fabric-1.20.3" = _2R4dsedp;
@@ -270,6 +276,7 @@ let
         "fabric-26.1.2" = _fN5kYOwx;
         "fabric-26.2" = _fN5kYOwx;
         "fabric-26.3" = _y0vctQmq;
+        "fabric-26.4" = _QvCEqCwl;
         "forge-1.20.1" = _CrTQI7GX;
         "neoforge-1.20.1" = _CrTQI7GX;
         "pkg-1.0" = _ejtWNENu;
@@ -303,7 +310,8 @@ let
         "pkg-4.2+26.2" = _fN5kYOwx;
         "pkg-4.2+26.3" = _x32tTuK8;
         "pkg-4.3+26.3" = _y0vctQmq;
-        "default" = _y0vctQmq;
+        "pkg-4.3+26.4" = _QvCEqCwl;
+        "default" = _QvCEqCwl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "inventory-binds";

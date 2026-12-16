@@ -756,6 +756,26 @@ let
             "file" = "chococraft-26.1.2-neoforge-0.17.1.jar";
             "hash" = "sha512-yfIQ0T85BJhIQIJL4dl5WVbiUzE8Cs+K4yjGyizf1SGE2kLvfF2W4Ec3zYXZ6+45EKvoESpAq9PWKnc+00djiw==";
         };
+        _yvKgnB3d = {
+            "id" = "yvKgnB3d";
+            "file" = "chococraft-26.3-fabric-0.18.0.jar";
+            "hash" = "sha512-3iX2CV9I3vdffCEtkVUp0C+ahiYYsIVoE//QTxVtQ9LH04BeetlyPNt/Ol8gK2/nPmQtZKKumuqzKpfHVXEiuA==";
+        };
+        _ZknuDlek = {
+            "id" = "ZknuDlek";
+            "file" = "chococraft-26.3-neoforge-0.18.0.jar";
+            "hash" = "sha512-0l4VAti+QQouQV6og7VWfdW51q+FwH5YAWTiXO35FJKSHJkBcqlkcDqyiV/0cGhxl8WnvLm/fLL0Md15uJN1Cw==";
+        };
+        _plz2j9kA = {
+            "id" = "plz2j9kA";
+            "file" = "chococraft-26.4-fabric-0.19.0.jar";
+            "hash" = "sha512-PG7spMV7lafOEMvmNoDfeFMhLLSaLr5igUPlG9yjPEWQEQ8mwcOv2uwJtcJ9vepB3w6RN59y9/TAtilvlOgcDw==";
+        };
+        _e4eQIu7E = {
+            "id" = "e4eQIu7E";
+            "file" = "chococraft-26.4-neoforge-0.19.0.jar";
+            "hash" = "sha512-Lrg9EJoXHA9bd161JiwLrCDkMzkuR4FUKPHDKBHq+ACLcSafKDui2zK0XSTUokgX6e+2jKKoosRkxaThhC32iQ==";
+        };
     in {
         "Z2TrJnq6" = _Z2TrJnq6;
         "1AmSO7cb" = _1AmSO7cb;
@@ -908,6 +928,10 @@ let
         "yR73Nyxf" = _yR73Nyxf;
         "oIEYrlDm" = _oIEYrlDm;
         "IAW9NH6M" = _IAW9NH6M;
+        "yvKgnB3d" = _yvKgnB3d;
+        "ZknuDlek" = _ZknuDlek;
+        "plz2j9kA" = _plz2j9kA;
+        "e4eQIu7E" = _e4eQIu7E;
         "forge-1.7.2" = _Z2TrJnq6;
         "forge-1.7.10" = _1AmSO7cb;
         "forge-1.8" = _IgezizJT;
@@ -935,6 +959,8 @@ let
         "fabric-1.21.10" = _Qraz9Eud;
         "fabric-1.21.11" = _4Svqwbjx;
         "fabric-26.1.2" = _oIEYrlDm;
+        "fabric-26.3" = _yvKgnB3d;
+        "fabric-26.4" = _plz2j9kA;
         "neoforge-1.20.4" = _IwyQFQea;
         "neoforge-1.21" = _Xr3mfEwb;
         "neoforge-1.21.1" = _1Bcz0w79;
@@ -944,6 +970,8 @@ let
         "neoforge-1.21.10" = _wBfccyXO;
         "neoforge-1.21.11" = _dffVQIzU;
         "neoforge-26.1.2" = _IAW9NH6M;
+        "neoforge-26.3" = _ZknuDlek;
+        "neoforge-26.4" = _e4eQIu7E;
         "pkg-4.1.4" = _Z2TrJnq6;
         "pkg-4.1.5" = _1AmSO7cb;
         "pkg-0.0.2" = _IgezizJT;
@@ -1023,7 +1051,9 @@ let
         "pkg-0.16.1" = _4Svqwbjx;
         "pkg-0.17.0" = _yR73Nyxf;
         "pkg-0.17.1" = _IAW9NH6M;
-        "default" = _IAW9NH6M;
+        "pkg-0.18.0" = _ZknuDlek;
+        "pkg-0.19.0" = _e4eQIu7E;
+        "default" = _e4eQIu7E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chococraft";

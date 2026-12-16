@@ -201,6 +201,11 @@ let
             "file" = "burgermod-neoforge-2.10.4-26.3.jar";
             "hash" = "sha512-7NFmmZLFn67utVoY4YLULuvDaZfrBHnrwkLmOioE/EVI9zlVvDsFkvdpGQDPWqAu6SmKZDQ6CuYjO9pmHBEnPA==";
         };
+        _nYHqWoK1 = {
+            "id" = "nYHqWoK1";
+            "file" = "burgermod-neoforge-2.10.4-26.4.jar";
+            "hash" = "sha512-TtNFQ1nDB3dZAdV079TfgGydMcsSsbL8QDFssx1EhqMKAug79CCPBDXw/ykG5dM6Zr3qUPydXFXi2dgMXHHc2w==";
+        };
     in {
         "7o6yeFEk" = _7o6yeFEk;
         "tFCVucPd" = _tFCVucPd;
@@ -242,6 +247,7 @@ let
         "zjKXIfPY" = _zjKXIfPY;
         "grQu7m4T" = _grQu7m4T;
         "wOHpvYCK" = _wOHpvYCK;
+        "nYHqWoK1" = _nYHqWoK1;
         "forge-1.16.5" = _7o6yeFEk;
         "forge-1.18.2" = _tFCVucPd;
         "forge-1.19" = _Xqzv10WX;
@@ -272,6 +278,7 @@ let
         "neoforge-26.1.2" = _NhHYKdBk;
         "neoforge-26.2" = _zjKXIfPY;
         "neoforge-26.3" = _wOHpvYCK;
+        "neoforge-26.4" = _nYHqWoK1;
         "pkg-forge-2.8.0-mc1.16.5" = _7o6yeFEk;
         "pkg-forge-2.8.0-mc1.18.2" = _tFCVucPd;
         "pkg-forge-2.9.0-mc1.19" = _Xqzv10WX;
@@ -312,7 +319,8 @@ let
         "pkg-neoforge-2.10.3-mc26.2" = _zjKXIfPY;
         "pkg-neoforge-2.10.3-mc26.3" = _grQu7m4T;
         "pkg-neoforge-2.10.4-mc26.3" = _wOHpvYCK;
-        "default" = _wOHpvYCK;
+        "pkg-neoforge-2.10.4-mc26.4" = _nYHqWoK1;
+        "default" = _nYHqWoK1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "burger-mod";

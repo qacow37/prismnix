@@ -761,6 +761,16 @@ let
             "file" = "easyshulkerboxes-v26.3.4-mc26.3.x+fabric.jar";
             "hash" = "sha512-YQezk58qPeXCKF5Owd/xM6+GIijon/trSb5mtDdNmgWjBmR8o9biDaYNPbAEfkgFIlkWec/qZoAbIqYbUFPQVA==";
         };
+        _L2aXjAZn = {
+            "id" = "L2aXjAZn";
+            "file" = "easyshulkerboxes-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-QSvInbi0OeUnO5AA8iiUAGdaFOVzt2DHdFE6esegDhsD/QqRggE0rPjJkv7w8hAXyjd9/pikfqrLC4E4twvuHw==";
+        };
+        _JRnfRSpU = {
+            "id" = "JRnfRSpU";
+            "file" = "easyshulkerboxes-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-2e/N1zH2+wjUpa8jhP7e6+X0Khu6jsAPcto7SJTSh+w/DLXm0ULObLjWXi/WFItxsgf1T+0iwjwa+XKS8b5yoA==";
+        };
     in {
         "8jnQe4Tz" = _8jnQe4Tz;
         "wMhmceeQ" = _wMhmceeQ;
@@ -914,6 +924,8 @@ let
         "OihQQNlB" = _OihQQNlB;
         "B3Aq1QEE" = _B3Aq1QEE;
         "qauAnBpV" = _qauAnBpV;
+        "L2aXjAZn" = _L2aXjAZn;
+        "JRnfRSpU" = _JRnfRSpU;
         "fabric-1.19" = _GVuPraYS;
         "fabric-1.19.1" = _wSuTbA20;
         "fabric-1.19.2" = _d45kfEGW;
@@ -938,6 +950,7 @@ let
         "fabric-26.1.2" = _OihQQNlB;
         "fabric-26.2" = _tgTqvgZy;
         "fabric-26.3" = _qauAnBpV;
+        "fabric-26.4" = _JRnfRSpU;
         "forge-1.19" = _I05JECQq;
         "forge-1.19.1" = _KpPZ2sPv;
         "forge-1.19.2" = _5tmX635q;
@@ -963,6 +976,7 @@ let
         "neoforge-26.1.2" = _M15l5ntU;
         "neoforge-26.2" = _SudCQ8ql;
         "neoforge-26.3" = _B3Aq1QEE;
+        "neoforge-26.4" = _L2aXjAZn;
         "pkg-v4.0.1-1.19-Fabric" = _8jnQe4Tz;
         "pkg-v4.0.1-1.19-Forge" = _wMhmceeQ;
         "pkg-v4.0.2-1.19-Fabric" = _XHBzDJqN;
@@ -1092,7 +1106,8 @@ let
         "pkg-26.3.3" = _DzZ9tjVr;
         "pkg-26.1.8" = _OihQQNlB;
         "pkg-26.3.4" = _qauAnBpV;
-        "default" = _qauAnBpV;
+        "pkg-26.4.0" = _JRnfRSpU;
+        "default" = _JRnfRSpU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-shulker-boxes";

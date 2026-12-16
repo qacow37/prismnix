@@ -171,6 +171,11 @@ let
             "file" = "AestheticVisuals-26.3-v1.9.zip";
             "hash" = "sha512-YDEzEoG15mGzc83V1FGy0xjzhgMwYurSB+ybkEK3+tKg4PqsfALmHvjEXYR1t4yzEHe5r3LEKEJ+zOCYR4mIDg==";
         };
+        _XCvf6oId = {
+            "id" = "XCvf6oId";
+            "file" = "AestheticVisuals-26.3-v1.11.zip";
+            "hash" = "sha512-bcZuSUrlWRFySisAmwGcS5oHL/cTYRSgi8l9cypcDVUsx0FhkTJ/b9zdSdeQPDhpUS03MTonQQmuQBmTsSVISQ==";
+        };
     in {
         "lv8clyjh" = _lv8clyjh;
         "PsTsrk6T" = _PsTsrk6T;
@@ -206,6 +211,7 @@ let
         "oyAKbaQr" = _oyAKbaQr;
         "42laRhoE" = _42laRhoE;
         "TBhQlzUm" = _TBhQlzUm;
+        "XCvf6oId" = _XCvf6oId;
         "minecraft-1.21" = _ADkVKgKB;
         "minecraft-1.21.1" = _FmbqlnXe;
         "minecraft-1.21.2" = _FmbqlnXe;
@@ -221,8 +227,8 @@ let
         "minecraft-26.1" = _42laRhoE;
         "minecraft-26.1.1" = _42laRhoE;
         "minecraft-26.1.2" = _42laRhoE;
-        "minecraft-26.2" = _TBhQlzUm;
-        "minecraft-26.3" = _TBhQlzUm;
+        "minecraft-26.2" = _XCvf6oId;
+        "minecraft-26.3" = _XCvf6oId;
         "pkg-0" = _lv8clyjh;
         "pkg-0.1" = _PsTsrk6T;
         "pkg-0.1.1" = _GsfGVUkw;
@@ -256,7 +262,8 @@ let
         "pkg-1.21.11" = _oyAKbaQr;
         "pkg-1.8.1" = _42laRhoE;
         "pkg-1.9" = _TBhQlzUm;
-        "default" = _TBhQlzUm;
+        "pkg-1.11" = _XCvf6oId;
+        "default" = _XCvf6oId;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aesthetic-visuals";

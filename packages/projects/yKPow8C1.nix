@@ -71,6 +71,11 @@ let
             "file" = "48x48_items-26.3-v2-books.zip";
             "hash" = "sha512-Z00B+QRgRc7HTryXa7bp/zxE4lhQPgQrtEpQN5yUXLyp/b1alvMCj4banr+9FjYPhvb76r3xCwWdSjF3+4sViA==";
         };
+        _iSHWFmGx = {
+            "id" = "iSHWFmGx";
+            "file" = "48x48_items-26.4.zip";
+            "hash" = "sha512-09OKYYnPl2lqUJCpNahwIg3qf1f3yPXQVgOIv4gRT/hCQITNPuYA5TG82LrkNFrTjlkQBfyJL30s2aHHLNtSdQ==";
+        };
     in {
         "RKgNXNsO" = _RKgNXNsO;
         "i0kLJDI7" = _i0kLJDI7;
@@ -86,6 +91,7 @@ let
         "5dYTgEeS" = _5dYTgEeS;
         "LNyf2eVK" = _LNyf2eVK;
         "W4OfHH4d" = _W4OfHH4d;
+        "iSHWFmGx" = _iSHWFmGx;
         "minecraft-1.18" = _KLySQEP1;
         "minecraft-1.19" = _KLySQEP1;
         "minecraft-1.20" = _KLySQEP1;
@@ -476,11 +482,12 @@ let
         "minecraft-1.21.9" = _W4OfHH4d;
         "minecraft-1.21.10" = _W4OfHH4d;
         "minecraft-1.21.11" = _W4OfHH4d;
-        "minecraft-26.1" = _W4OfHH4d;
-        "minecraft-26.1.1" = _W4OfHH4d;
-        "minecraft-26.1.2" = _W4OfHH4d;
-        "minecraft-26.2" = _W4OfHH4d;
-        "minecraft-26.3" = _W4OfHH4d;
+        "minecraft-26.1" = _iSHWFmGx;
+        "minecraft-26.1.1" = _iSHWFmGx;
+        "minecraft-26.1.2" = _iSHWFmGx;
+        "minecraft-26.2" = _iSHWFmGx;
+        "minecraft-26.3" = _iSHWFmGx;
+        "minecraft-26.4" = _iSHWFmGx;
         "pkg-7" = _RKgNXNsO;
         "pkg-8" = _i0kLJDI7;
         "pkg-9" = _3mrU6oDq;
@@ -495,7 +502,8 @@ let
         "pkg-26.2" = _5dYTgEeS;
         "pkg-26.3" = _LNyf2eVK;
         "pkg-26.3-v2-books" = _W4OfHH4d;
-        "default" = _W4OfHH4d;
+        "pkg-26.4" = _iSHWFmGx;
+        "default" = _iSHWFmGx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "48x48-items";

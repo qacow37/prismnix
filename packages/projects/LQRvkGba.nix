@@ -266,6 +266,11 @@ let
             "file" = "ltxi-26.1.2-2.6.1.jar";
             "hash" = "sha512-i191lixl4G96tgJ9pweKZ9l70Cp3BXxzRA5alBJSSXvObpYdYE4opymIZrjTCXpRZvJuVSt067C1NCcs2kuTOg==";
         };
+        _t8eSIrKe = {
+            "id" = "t8eSIrKe";
+            "file" = "ltxi-26.1.2-2.7.0.jar";
+            "hash" = "sha512-VT5YO3TDFBYakWFTUu9JQBc8DNHU0AXHMgKNJc1cvrDdtUi88Ehcv/o6ED9qO6U/9hqGUgOqcjLxtPWNmvCgMg==";
+        };
     in {
         "KG98ak2I" = _KG98ak2I;
         "omFYifXF" = _omFYifXF;
@@ -320,8 +325,9 @@ let
         "hK5sAW95" = _hK5sAW95;
         "iKLyA8Td" = _iKLyA8Td;
         "NkytCEb6" = _NkytCEb6;
+        "t8eSIrKe" = _t8eSIrKe;
         "neoforge-1.21.1" = _r1LqUGAj;
-        "neoforge-26.1.2" = _NkytCEb6;
+        "neoforge-26.1.2" = _t8eSIrKe;
         "pkg-0.10.0-beta" = _KG98ak2I;
         "pkg-0.12.0-beta" = _omFYifXF;
         "pkg-0.13.0-beta" = _7SUPBs1i;
@@ -375,7 +381,8 @@ let
         "pkg-2.4.3" = _hK5sAW95;
         "pkg-2.5.0" = _iKLyA8Td;
         "pkg-2.6.1" = _NkytCEb6;
-        "default" = _NkytCEb6;
+        "pkg-2.7.0" = _t8eSIrKe;
+        "default" = _t8eSIrKe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ltx-industries";

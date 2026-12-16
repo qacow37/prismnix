@@ -1946,6 +1946,11 @@ let
             "file" = "tesseract-1.0.40-neoforge-mc26.4.jar";
             "hash" = "sha512-TmSdRiqOo3ReC8v/KK9NDctqrkK2F+nA0VE5BL95V9X7Ps1xfa5H+KbMfeYkwGKdRpUscxOH4E6hST8eqGzRFA==";
         };
+        _6jioE1av = {
+            "id" = "6jioE1av";
+            "file" = "tesseract-1.0.40-forge-mc26.4.jar";
+            "hash" = "sha512-fhonw+EI6F3S69Mj37vcJVyepeHilEjmKdRUNp0FTwsDy6523FDJFs9oEVWM18tMwfRLZNcJnPoWRacrox56vw==";
+        };
     in {
         "4Nhq4XxR" = _4Nhq4XxR;
         "YHpPwQ79" = _YHpPwQ79;
@@ -2336,6 +2341,7 @@ let
         "B07c7VfI" = _B07c7VfI;
         "ROZaeAzZ" = _ROZaeAzZ;
         "J9W3vfaf" = _J9W3vfaf;
+        "6jioE1av" = _6jioE1av;
         "forge-1.12" = _VXf5FBjB;
         "forge-1.12.1" = _VXf5FBjB;
         "forge-1.12.2" = _VXf5FBjB;
@@ -2387,6 +2393,7 @@ let
         "forge-26.1.2" = _giVPK9L0;
         "forge-26.2" = _wzLJOb5N;
         "forge-26.3" = _B07c7VfI;
+        "forge-26.4" = _6jioE1av;
         "fabric-1.18" = _8uvAK94p;
         "fabric-1.18.1" = _8uvAK94p;
         "fabric-1.18.2" = _8uvAK94p;
@@ -2886,7 +2893,8 @@ let
         "pkg-1.0.40-forge-mc26.3" = _B07c7VfI;
         "pkg-1.0.40-fabric-mc26.4" = _ROZaeAzZ;
         "pkg-1.0.40-neoforge-mc26.4" = _J9W3vfaf;
-        "default" = _J9W3vfaf;
+        "pkg-1.0.40-forge-mc26.4" = _6jioE1av;
+        "default" = _6jioE1av;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tesseract";

@@ -161,6 +161,66 @@ let
             "file" = "emotecraft-borrow-their-emote-1.0.2+26.3+fabric.jar";
             "hash" = "sha512-xQInxGq8pOGnawwV6ItOW5rWM/C2Yu+8Q8cJYaHE9anEQ6Zc56iAnOpUhcjMl2+XH1A49B3SKktTosq6hQ+ZyQ==";
         };
+        _f2f3EK2r = {
+            "id" = "f2f3EK2r";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+1.20.1+forge.jar";
+            "hash" = "sha512-TnYqAtLWzfdpzQFAMCpx4EpuD199nckoDeOLNqNu/nMlZr4EHoCWQF/GboNT6Vltva0vHhpHEjD8ygfvgl9FuA==";
+        };
+        _HwEhqOJt = {
+            "id" = "HwEhqOJt";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+1.21.1+neoforge.jar";
+            "hash" = "sha512-yGxd2LQ54FOGCtqBKIds5uZllUULCEZv1ySgUgZhf7lJ6/aZKYY6D1Vwcg9LirswbVsMhkHWt8XpWaXwK64VuQ==";
+        };
+        _pJIlrc6X = {
+            "id" = "pJIlrc6X";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+1.21.11+neoforge.jar";
+            "hash" = "sha512-YMFC3v+t7ybdIi/Qj0SdP83iD5eAKMTjUKbAxzDVjCvjJgYd6HM+kEe1xAaQJTpJRPEQF6YzZ+GLuHta/BeJvw==";
+        };
+        _cyDucq65 = {
+            "id" = "cyDucq65";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+26.1+neoforge.jar";
+            "hash" = "sha512-/X3bHTmqviO1VIACYoaY+orXGvQfqMuvHFIcbmrZt/VCQITpn+6VuE96s9J+yGKtp0Nu/q4PWReOcNxMbtiRIg==";
+        };
+        _U8OEgbxH = {
+            "id" = "U8OEgbxH";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+26.2+neoforge.jar";
+            "hash" = "sha512-bfPZMQcq6LyqN99C4dOeVME9Lg3uEW+Lw1fZJcVqhFxbAQzDib+mF0R4rMm20QU/kGkrorf4y3myNWbSeGz5Og==";
+        };
+        _hU27VW8D = {
+            "id" = "hU27VW8D";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+26.3+neoforge.jar";
+            "hash" = "sha512-FyyjKd6g+MDKYQAKJCSGxgxM5Jl3Y+v5GG48wLXnw0rSv0X+lsHA7YLpZth+jJDAR3Z2LQfVaaGF19wd6FA+4g==";
+        };
+        _jMkOByFj = {
+            "id" = "jMkOByFj";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+1.20.1+fabric.jar";
+            "hash" = "sha512-Z4bqO/JlbBPNXl5mD0PMxGv4YodhtjkA5qdddHdtdEICBzMUSHk1OM3rsuelmYbPhwLijLq4abd4JQlIYFczUQ==";
+        };
+        _eGEMkpZ1 = {
+            "id" = "eGEMkpZ1";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+1.21.1+fabric.jar";
+            "hash" = "sha512-skW+7F8CE1O3wAOaTsQpwrdfaNHMZfj9Soq/P28FUF8iZYnNmWPMvFiPifIL2Z986+4gPkMTnQyW2SRDIJ+M2w==";
+        };
+        _Zir1a7h8 = {
+            "id" = "Zir1a7h8";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+1.21.11+fabric.jar";
+            "hash" = "sha512-LutmnG3ps6gQQdFeMLpazF5PHnwDxX7line8gAUrOb0gxGP2iO99xhe/2N2y1ksLEjXvIz3zodakEPsCiQMfDg==";
+        };
+        _m2txZEf8 = {
+            "id" = "m2txZEf8";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+26.1+fabric.jar";
+            "hash" = "sha512-yLrHiPQwvk0IGgOLio1VxpOkyx0K1nexKUXPecNM3TkXhU1S7bG7skfFmGvqguMAzak/8lAaYcXpo9aFE5tS7g==";
+        };
+        _Pnuekcd9 = {
+            "id" = "Pnuekcd9";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+26.2+fabric.jar";
+            "hash" = "sha512-JJNPBlmxFYx1rtfLPDxgGbWErlYbGRZDEFbotYiil+8/KZrJeukJDA87x8+jXcl0HB3lt4P9Y3sNZ2D11hfFog==";
+        };
+        _3eX9ToFT = {
+            "id" = "3eX9ToFT";
+            "file" = "emotecraft-borrow-their-emote-1.0.2.1+26.3+fabric.jar";
+            "hash" = "sha512-XhYRdZ4lSHA3w1f8ml2Kqxqi1DX9/qlUUb2PYxg+RCYuuwunEFXqGzamUEn0u0LwNZ6h3R9vzOtf3D5/anPyfg==";
+        };
     in {
         "uE1ZAAud" = _uE1ZAAud;
         "9PZsakay" = _9PZsakay;
@@ -194,22 +254,34 @@ let
         "Ck66z146" = _Ck66z146;
         "kE5vRCUj" = _kE5vRCUj;
         "i2ByavOQ" = _i2ByavOQ;
-        "forge-1.20.1" = _z2p0tGA4;
-        "neoforge-1.21.1" = _iciUVg9D;
-        "neoforge-1.21.11" = _yEMP1kv7;
-        "neoforge-26.1" = _WjXURBOg;
-        "neoforge-26.1.1" = _WjXURBOg;
-        "neoforge-26.1.2" = _WjXURBOg;
-        "neoforge-26.2" = _zNU4GJKi;
-        "neoforge-26.3" = _XUQ42yHR;
-        "fabric-1.20.1" = _CZWdMHao;
-        "fabric-1.21.1" = _aHbeXEc6;
-        "fabric-1.21.11" = _WTMXrWlU;
-        "fabric-26.1" = _Ck66z146;
-        "fabric-26.1.1" = _Ck66z146;
-        "fabric-26.1.2" = _Ck66z146;
-        "fabric-26.2" = _kE5vRCUj;
-        "fabric-26.3" = _i2ByavOQ;
+        "f2f3EK2r" = _f2f3EK2r;
+        "HwEhqOJt" = _HwEhqOJt;
+        "pJIlrc6X" = _pJIlrc6X;
+        "cyDucq65" = _cyDucq65;
+        "U8OEgbxH" = _U8OEgbxH;
+        "hU27VW8D" = _hU27VW8D;
+        "jMkOByFj" = _jMkOByFj;
+        "eGEMkpZ1" = _eGEMkpZ1;
+        "Zir1a7h8" = _Zir1a7h8;
+        "m2txZEf8" = _m2txZEf8;
+        "Pnuekcd9" = _Pnuekcd9;
+        "3eX9ToFT" = _3eX9ToFT;
+        "forge-1.20.1" = _f2f3EK2r;
+        "neoforge-1.21.1" = _HwEhqOJt;
+        "neoforge-1.21.11" = _pJIlrc6X;
+        "neoforge-26.1" = _cyDucq65;
+        "neoforge-26.1.1" = _cyDucq65;
+        "neoforge-26.1.2" = _cyDucq65;
+        "neoforge-26.2" = _U8OEgbxH;
+        "neoforge-26.3" = _hU27VW8D;
+        "fabric-1.20.1" = _jMkOByFj;
+        "fabric-1.21.1" = _eGEMkpZ1;
+        "fabric-1.21.11" = _Zir1a7h8;
+        "fabric-26.1" = _m2txZEf8;
+        "fabric-26.1.1" = _m2txZEf8;
+        "fabric-26.1.2" = _m2txZEf8;
+        "fabric-26.2" = _Pnuekcd9;
+        "fabric-26.3" = _3eX9ToFT;
         "pkg-1.0.0+1.20.1+forge" = _uE1ZAAud;
         "pkg-1.0.0+1.21.1+neoforge" = _9PZsakay;
         "pkg-1.0.0+1.21.11+neoforge" = _6QsUZ6KJ;
@@ -242,7 +314,19 @@ let
         "pkg-1.0.2+26.1+fabric" = _Ck66z146;
         "pkg-1.0.2+26.2+fabric" = _kE5vRCUj;
         "pkg-1.0.2+26.3+fabric" = _i2ByavOQ;
-        "default" = _i2ByavOQ;
+        "pkg-1.0.2.1+1.20.1+forge" = _f2f3EK2r;
+        "pkg-1.0.2.1+1.21.1+neoforge" = _HwEhqOJt;
+        "pkg-1.0.2.1+1.21.11+neoforge" = _pJIlrc6X;
+        "pkg-1.0.2.1+26.1+neoforge" = _cyDucq65;
+        "pkg-1.0.2.1+26.2+neoforge" = _U8OEgbxH;
+        "pkg-1.0.2.1+26.3+neoforge" = _hU27VW8D;
+        "pkg-1.0.2.1+1.20.1+fabric" = _jMkOByFj;
+        "pkg-1.0.2.1+1.21.1+fabric" = _eGEMkpZ1;
+        "pkg-1.0.2.1+1.21.11+fabric" = _Zir1a7h8;
+        "pkg-1.0.2.1+26.1+fabric" = _m2txZEf8;
+        "pkg-1.0.2.1+26.2+fabric" = _Pnuekcd9;
+        "pkg-1.0.2.1+26.3+fabric" = _3eX9ToFT;
+        "default" = _3eX9ToFT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "emotecraft-borrow-their-emote";

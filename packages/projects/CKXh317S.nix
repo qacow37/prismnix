@@ -16,10 +16,22 @@ let
             "file" = "pasf-1.1.0-paper26.2 2.jar";
             "hash" = "sha512-u9jmogsHm/OXgflCuzkmHN7JwP4+TbnmXJ5DoJbDR3sZwOs8EeSu3w3qaj5EuZ0o0Ca6b/2A7da83bA4aDuW4g==";
         };
+        _v1NpIPuU = {
+            "id" = "v1NpIPuU";
+            "file" = "pasf-1.1.1-paper26.3.jar";
+            "hash" = "sha512-65kEQ1AxJqjQB5oaLq9UQXLSNujXHDV+wvV+DOTG8jySz1jqnXLJoIIHS/nWK24ASQjXqtQN4btHxL34iQVvuA==";
+        };
+        _BdbuXCBT = {
+            "id" = "BdbuXCBT";
+            "file" = "pasf-1.1.1-paper26.4.jar";
+            "hash" = "sha512-WlRFncUn7bQB5fotzRnVQadopjUdMo9uUa+wczktJ3zyns9gb8YLeoN9KdhWmMOiH/ZchOhd62uyCmM9cY1Mng==";
+        };
     in {
         "V3KTVa98" = _V3KTVa98;
         "ph4F0CVX" = _ph4F0CVX;
         "mz75wy7Z" = _mz75wy7Z;
+        "v1NpIPuU" = _v1NpIPuU;
+        "BdbuXCBT" = _BdbuXCBT;
         "folia-26.1" = _V3KTVa98;
         "folia-26.1.1" = _V3KTVa98;
         "folia-26.1.2" = _V3KTVa98;
@@ -50,6 +62,8 @@ let
         "paper-1.21.10" = _ph4F0CVX;
         "paper-1.21.11" = _ph4F0CVX;
         "paper-26.2" = _mz75wy7Z;
+        "paper-26.3" = _v1NpIPuU;
+        "paper-26.4" = _BdbuXCBT;
         "purpur-26.1" = _V3KTVa98;
         "purpur-26.1.1" = _V3KTVa98;
         "purpur-26.1.2" = _V3KTVa98;
@@ -65,10 +79,14 @@ let
         "purpur-1.21.10" = _ph4F0CVX;
         "purpur-1.21.11" = _ph4F0CVX;
         "purpur-26.2" = _mz75wy7Z;
+        "purpur-26.3" = _v1NpIPuU;
+        "purpur-26.4" = _BdbuXCBT;
         "pkg-1.1.0" = _V3KTVa98;
         "pkg-1.1.0(1.21.1-11)" = _ph4F0CVX;
         "pkg-1.1.0(26.2)" = _mz75wy7Z;
-        "default" = _mz75wy7Z;
+        "pkg-1.1.1(26.3)" = _v1NpIPuU;
+        "pkg-1.1.1(26.4)" = _BdbuXCBT;
+        "default" = _BdbuXCBT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "paper-attribute-swap-fix-fix";

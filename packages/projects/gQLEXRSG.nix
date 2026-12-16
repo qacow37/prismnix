@@ -81,6 +81,11 @@ let
             "file" = "modupdater-1.3.2.jar";
             "hash" = "sha512-xc/DTEaHNbdxmnG7TsT0ae1I+LlNp1H/KEvpLDrh1cYoIhEAHGRf5TSwBOBFsuhS+IDTzmJRuvq1TQWl2wVhOw==";
         };
+        _HIPUihq1 = {
+            "id" = "HIPUihq1";
+            "file" = "modupdater-1.3.3.jar";
+            "hash" = "sha512-lr3qYDAsSCXMXuHo7Vx+2pn3wesX0q6iq3CthkPgH35gQG8S6512KNs3rq3WC0rYPTs4xEXs3MnNmRzGzn9fGA==";
+        };
     in {
         "O6wBN6fQ" = _O6wBN6fQ;
         "8ehZoUzt" = _8ehZoUzt;
@@ -98,11 +103,12 @@ let
         "AGEbBnKv" = _AGEbBnKv;
         "AFtQyYVx" = _AFtQyYVx;
         "8FfZK1zX" = _8FfZK1zX;
+        "HIPUihq1" = _HIPUihq1;
         "fabric-26.1" = _6ocGfWhP;
         "fabric-26.1.1" = _6ocGfWhP;
         "fabric-26.1.2" = _6ocGfWhP;
         "fabric-26.2" = _1v2mKafS;
-        "fabric-26.3" = _8FfZK1zX;
+        "fabric-26.3" = _HIPUihq1;
         "pkg-0.0.3-alpha" = _O6wBN6fQ;
         "pkg-0.1-beta" = _8ehZoUzt;
         "pkg-1.0.1" = _1cfsNepJ;
@@ -118,7 +124,8 @@ let
         "pkg-1.2.8" = _1v2mKafS;
         "pkg-1.3.1" = _AFtQyYVx;
         "pkg-1.3.2" = _8FfZK1zX;
-        "default" = _8FfZK1zX;
+        "pkg-1.3.3" = _HIPUihq1;
+        "default" = _HIPUihq1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modupdaterfabric";

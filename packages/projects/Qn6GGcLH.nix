@@ -161,6 +161,16 @@ let
             "file" = "rosetta-0.1.1+26.3-neoforge.jar";
             "hash" = "sha512-wGT9sqthCeQsZM6Ywk9EOG7paP9KHPpNFhytW0+HdvhwOKzDFJgaj7RdtnsrALW1xJiFP9N9MCsNKitUd567Ew==";
         };
+        _kIO779gB = {
+            "id" = "kIO779gB";
+            "file" = "rosetta-0.1.1+26.4-fabric.jar";
+            "hash" = "sha512-UueemRRfJUo79v0EXKjAg88AErwKCX+mqSoTtzxEpjozPpXQyTmM9h0/QOVcfiuXnrzTUtzM7SEl7QS3haqLGw==";
+        };
+        _uddQUPqb = {
+            "id" = "uddQUPqb";
+            "file" = "rosetta-0.1.1+26.4-neoforge.jar";
+            "hash" = "sha512-cCjU5YBP0VHJM/blhQ6Kw1ZDQm1KxlfRoExuSRzyzt3SjEMhhGh3huV1jIkLfzgxlK8uX9Y+uZZtTD2cVF5lXQ==";
+        };
     in {
         "gGV0OJ3G" = _gGV0OJ3G;
         "uXahz4wO" = _uXahz4wO;
@@ -194,6 +204,8 @@ let
         "T1au56Ec" = _T1au56Ec;
         "IGqhLKyF" = _IGqhLKyF;
         "GTBZMdYA" = _GTBZMdYA;
+        "kIO779gB" = _kIO779gB;
+        "uddQUPqb" = _uddQUPqb;
         "fabric-1.21.1" = _gGV0OJ3G;
         "fabric-1.21.2" = _uXahz4wO;
         "fabric-1.21.3" = _RyYsGY1x;
@@ -210,6 +222,7 @@ let
         "fabric-26.1.2" = _mdJTamKh;
         "fabric-26.2" = _BUXtUwWl;
         "fabric-26.3" = _IGqhLKyF;
+        "fabric-26.4" = _kIO779gB;
         "neoforge-1.21.1" = _HVpSDt2r;
         "neoforge-1.21.2" = _Jz2OBREn;
         "neoforge-1.21.3" = _jouMf41d;
@@ -226,6 +239,7 @@ let
         "neoforge-26.1.2" = _J2BGwxkz;
         "neoforge-26.2" = _T1au56Ec;
         "neoforge-26.3" = _GTBZMdYA;
+        "neoforge-26.4" = _uddQUPqb;
         "pkg-v0.1.1-fabric-1.21.1" = _gGV0OJ3G;
         "pkg-v0.1.1-fabric-1.21.2" = _uXahz4wO;
         "pkg-v0.1.1-fabric-1.21.3" = _RyYsGY1x;
@@ -258,7 +272,9 @@ let
         "pkg-v0.1.1-neoforge-26.2" = _T1au56Ec;
         "pkg-v0.1.1-fabric-26.3" = _IGqhLKyF;
         "pkg-v0.1.1-neoforge-26.3" = _GTBZMdYA;
-        "default" = _GTBZMdYA;
+        "pkg-v0.1.1-fabric-26.4" = _kIO779gB;
+        "pkg-v0.1.1-neoforge-26.4" = _uddQUPqb;
+        "default" = _uddQUPqb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rosetta-lib";

@@ -66,6 +66,11 @@ let
             "file" = "elytra-infinite-1.5.3.jar";
             "hash" = "sha512-QsaVM7sI78DrQ9zB481lp7vfxbDsXCG9buvLb712SspUKw0yc4MGB3HCBiq+CTIPPkemWWCbVTmBQmrCxn5wdw==";
         };
+        _IhCQkdhY = {
+            "id" = "IhCQkdhY";
+            "file" = "elytra-infinite-1.5.4.jar";
+            "hash" = "sha512-sATmGVo6Gnml4UUnjfG4U+QiEwLC0CViYXKKaaZpwvrYh46BWAU1ZEb8RxQZ8wkeArlh/YITXeJZGoBMLG5LQg==";
+        };
     in {
         "n6TUf4L0" = _n6TUf4L0;
         "jtStJnYB" = _jtStJnYB;
@@ -80,6 +85,7 @@ let
         "UlfLFh9t" = _UlfLFh9t;
         "JroCQjjw" = _JroCQjjw;
         "GY7HbtBk" = _GY7HbtBk;
+        "IhCQkdhY" = _IhCQkdhY;
         "fabric-1.21.8" = _seqPupFq;
         "fabric-1.21.9" = _PTzR1OZU;
         "fabric-1.21.10" = _v9xE7pY1;
@@ -90,6 +96,7 @@ let
         "fabric-26.1.2" = _UlfLFh9t;
         "fabric-26.2" = _JroCQjjw;
         "fabric-26.3" = _GY7HbtBk;
+        "fabric-26.4" = _IhCQkdhY;
         "pkg-0.1.0" = _n6TUf4L0;
         "pkg-0.1.1" = _jtStJnYB;
         "pkg-0.2.0" = _mjFLFVme;
@@ -103,7 +110,8 @@ let
         "pkg-1.5.1" = _UlfLFh9t;
         "pkg-1.5.2" = _JroCQjjw;
         "pkg-1.5.3" = _GY7HbtBk;
-        "default" = _GY7HbtBk;
+        "pkg-1.5.4" = _IhCQkdhY;
+        "default" = _IhCQkdhY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-infinite";

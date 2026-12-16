@@ -61,6 +61,11 @@ let
             "file" = "§eStrings & Things 26.4.zip";
             "hash" = "sha512-bQlod00oiJBzai2+xWIDpo5XVSWDg+i7VMHFUX6htVxczizfcLNidL6GUnqQmhlft8p9mpRrpEdQRW0TD0BxgQ==";
         };
+        _ubYbPc7Y = {
+            "id" = "ubYbPc7Y";
+            "file" = "§eStrings & Things 26.4.zip";
+            "hash" = "sha512-KR56MxGE2m43O/7abPf53QMfG7ax/qUGwcemqULSuLL2T09rr5mou5vPMR6b9YJChnzk44ZAksEwWKHtlOhpZw==";
+        };
     in {
         "XFJJdwjq" = _XFJJdwjq;
         "PjQaaDQK" = _PjQaaDQK;
@@ -74,19 +79,20 @@ let
         "dNqLrpzg" = _dNqLrpzg;
         "RAMPyTPP" = _RAMPyTPP;
         "3CcpnTuy" = _3CcpnTuy;
-        "minecraft-1.21.5" = _3CcpnTuy;
-        "minecraft-1.21.6" = _3CcpnTuy;
-        "minecraft-1.21.7" = _3CcpnTuy;
-        "minecraft-1.21.8" = _3CcpnTuy;
-        "minecraft-1.21.9" = _3CcpnTuy;
-        "minecraft-1.21.10" = _3CcpnTuy;
-        "minecraft-1.21.11" = _3CcpnTuy;
+        "ubYbPc7Y" = _ubYbPc7Y;
+        "minecraft-1.21.5" = _ubYbPc7Y;
+        "minecraft-1.21.6" = _ubYbPc7Y;
+        "minecraft-1.21.7" = _ubYbPc7Y;
+        "minecraft-1.21.8" = _ubYbPc7Y;
+        "minecraft-1.21.9" = _ubYbPc7Y;
+        "minecraft-1.21.10" = _ubYbPc7Y;
+        "minecraft-1.21.11" = _ubYbPc7Y;
         "minecraft-26.1-snapshot-1" = _qfHhVyI1;
-        "minecraft-26.1" = _3CcpnTuy;
-        "minecraft-26.1.1" = _3CcpnTuy;
-        "minecraft-26.1.2" = _3CcpnTuy;
-        "minecraft-26.2" = _3CcpnTuy;
-        "minecraft-26.3" = _3CcpnTuy;
+        "minecraft-26.1" = _ubYbPc7Y;
+        "minecraft-26.1.1" = _ubYbPc7Y;
+        "minecraft-26.1.2" = _ubYbPc7Y;
+        "minecraft-26.2" = _ubYbPc7Y;
+        "minecraft-26.3" = _ubYbPc7Y;
         "minecraft-26.4-snapshot-8" = _3CcpnTuy;
         "minecraft-26.4-snapshot-7" = _3CcpnTuy;
         "minecraft-26.4-snapshot-6" = _3CcpnTuy;
@@ -101,6 +107,7 @@ let
         "minecraft-26.4-pre-1" = _3CcpnTuy;
         "minecraft-26.4-snapshot-10" = _3CcpnTuy;
         "minecraft-26.4-snapshot-9" = _3CcpnTuy;
+        "minecraft-26.4" = _ubYbPc7Y;
         "pkg-1a" = _XFJJdwjq;
         "pkg-2a" = _PjQaaDQK;
         "pkg-2b" = _N8XOfzkA;
@@ -113,7 +120,8 @@ let
         "pkg-7b" = _dNqLrpzg;
         "pkg-7c" = _RAMPyTPP;
         "pkg-7d" = _3CcpnTuy;
-        "default" = _3CcpnTuy;
+        "pkg-8a" = _ubYbPc7Y;
+        "default" = _ubYbPc7Y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "strings-and-things";

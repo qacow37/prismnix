@@ -21,11 +21,17 @@ let
             "file" = "Background - Cherry Grove 26.3+.zip";
             "hash" = "sha512-aW4cNRiEuE46Xh+sE3+cXlRhMTPeXoovAb3rv6OJRILyHdjn5x19cdOyKtfeUu/BUZ830CBLprfDpHjMHBxZ5A==";
         };
+        _9QVsYxFm = {
+            "id" = "9QVsYxFm";
+            "file" = "Background - Cherry Grove 26.4+.zip";
+            "hash" = "sha512-ZOTZQ7W1vn+KfFRQAMb7BahHwN6vhALJce1a6a+WR68AS8jSpQcQ6oPRfoH4ELD4pS92BeiKMfLUdYM5HpY0cA==";
+        };
     in {
         "ag3STDpT" = _ag3STDpT;
         "76M05Je1" = _76M05Je1;
         "HZWUub4g" = _HZWUub4g;
         "SkDBsuLk" = _SkDBsuLk;
+        "9QVsYxFm" = _9QVsYxFm;
         "minecraft-1.21" = _ag3STDpT;
         "minecraft-1.21.1" = _ag3STDpT;
         "minecraft-1.21.2" = _ag3STDpT;
@@ -43,11 +49,13 @@ let
         "minecraft-26.1.2" = _76M05Je1;
         "minecraft-26.2" = _HZWUub4g;
         "minecraft-26.3" = _SkDBsuLk;
+        "minecraft-26.4" = _9QVsYxFm;
         "pkg-1.0" = _ag3STDpT;
         "pkg-1.1" = _76M05Je1;
         "pkg-1.2" = _HZWUub4g;
         "pkg-1.3" = _SkDBsuLk;
-        "default" = _SkDBsuLk;
+        "pkg-1.4" = _9QVsYxFm;
+        "default" = _9QVsYxFm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "background-cherry-grove";

@@ -231,6 +231,31 @@ let
             "file" = "itemphysicliteconfig-1.2.2+26.3-fabric.jar";
             "hash" = "sha512-rqwwVXRuKu3Jc3DdrgGP3UZFFKv9BXY/SlfNj83lNzsYTHd2+XA6l1DBN3RC9JflcM7JC9c4hMjV2kkiNmHloA==";
         };
+        _xyl5RkzV = {
+            "id" = "xyl5RkzV";
+            "file" = "itemphysicliteconfig-1.2.3+1.21.1-fabric.jar";
+            "hash" = "sha512-kajZmipClS+FGkVIMcRncyEB5MuRV30EnN8KXtm9OjbAc4TblcA4QSekMsVRVxDg7VrZTq8rJq7s8W1L2HK3Pg==";
+        };
+        _AKsd8lcg = {
+            "id" = "AKsd8lcg";
+            "file" = "itemphysicliteconfig-1.2.3+1.21.11-fabric.jar";
+            "hash" = "sha512-7/bC6nTVoQxDZg8+DzjqZggE9KfDPABZfsm/gDqyN097lyvhCGRm1V6N/l+QUGDmjfO9uTs3g5wW761D5MhFMw==";
+        };
+        _aVjyX5QQ = {
+            "id" = "aVjyX5QQ";
+            "file" = "itemphysicliteconfig-1.2.3+26.1-fabric.jar";
+            "hash" = "sha512-euuJRoiEULV7xZKWHf/RVsjL1+Pc9cHdI+i9hibtnhMqMmB2RgQFR6wXCnauPDhfJi03W2r6BEp3Hvf6Yq7uVw==";
+        };
+        _6Cm8uyBL = {
+            "id" = "6Cm8uyBL";
+            "file" = "itemphysicliteconfig-1.2.3+26.2-fabric.jar";
+            "hash" = "sha512-sj9jYoDpUEs7etV+aOfJLHY3w+YQeIeOf2nURNeRnxlhDDquKosspEjuPSgIe5wCYRlRhdG5+UDf/LW5UM6eYQ==";
+        };
+        _1ZypERbD = {
+            "id" = "1ZypERbD";
+            "file" = "itemphysicliteconfig-1.2.3+26.3-fabric.jar";
+            "hash" = "sha512-YwT8EOjf2sEQUH8qAIZpwq0vwAoeN0mGlEnMcAyyPBhrluMJ2bgWWlOnTVZ9AjPaLUe95To31YiPZqD+ev5Rbw==";
+        };
     in {
         "NdGvPUmH" = _NdGvPUmH;
         "GGJTWZZD" = _GGJTWZZD;
@@ -278,18 +303,24 @@ let
         "q5tib5Wk" = _q5tib5Wk;
         "ZxUphdNG" = _ZxUphdNG;
         "XOQwmgny" = _XOQwmgny;
-        "fabric-26.2" = _ZxUphdNG;
-        "fabric-26.1" = _q5tib5Wk;
-        "fabric-26.1.1" = _q5tib5Wk;
-        "fabric-26.1.2" = _q5tib5Wk;
+        "xyl5RkzV" = _xyl5RkzV;
+        "AKsd8lcg" = _AKsd8lcg;
+        "aVjyX5QQ" = _aVjyX5QQ;
+        "6Cm8uyBL" = _6Cm8uyBL;
+        "1ZypERbD" = _1ZypERbD;
+        "fabric-26.2" = _6Cm8uyBL;
+        "fabric-26.1" = _aVjyX5QQ;
+        "fabric-26.1.1" = _aVjyX5QQ;
+        "fabric-26.1.2" = _aVjyX5QQ;
         "fabric-1.21.4" = _W8Kv0FZK;
         "fabric-1.21.10" = _D7YMginy;
-        "fabric-1.21.1" = _jRhJ28YI;
-        "fabric-1.21.11" = _ysU67rSF;
+        "fabric-1.21.1" = _xyl5RkzV;
+        "fabric-1.21.11" = _AKsd8lcg;
         "fabric-1.21.5" = _Ae9K9HDg;
         "fabric-1.21.8" = _9p0NDECj;
-        "fabric-26.3" = _XOQwmgny;
+        "fabric-26.3" = _1ZypERbD;
         "fabric-1.21.3" = _SRcNN98i;
+        "fabric-26.4" = _1ZypERbD;
         "pkg-1.0.0" = _NdGvPUmH;
         "pkg-1.0.1" = _GGJTWZZD;
         "pkg-1.0.2" = _jyMAN0D2;
@@ -299,7 +330,8 @@ let
         "pkg-1.2.0" = _xInrBT5c;
         "pkg-1.2.1" = _a35YTMSg;
         "pkg-1.2.2" = _XOQwmgny;
-        "default" = _XOQwmgny;
+        "pkg-1.2.3" = _1ZypERbD;
+        "default" = _1ZypERbD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "itemphysicliteconfig";

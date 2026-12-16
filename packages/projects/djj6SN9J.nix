@@ -36,6 +36,11 @@ let
             "file" = "westeros-continuity-3.0.6+26.1.jar";
             "hash" = "sha512-OeU2np7TPSsRU2XXS+B79xjl6i4cI1qnQjg2GmqUK6MMJpx64LxpVMak6o5d9UXTSWZS2VfrREe3r8hPByw/0Q==";
         };
+        _m1lbyopx = {
+            "id" = "m1lbyopx";
+            "file" = "westeros-continuity-3.0.6+1.21.1.jar";
+            "hash" = "sha512-kBGyi3f3LjVRCuDC+Rb16pb1tWvu8pV6C2F9cRJrVjtMBN/rJVBRcJ0UvnPWB99hcH479IjQwioIdCUzJEJOzg==";
+        };
     in {
         "EuLzS4dP" = _EuLzS4dP;
         "Hjzz6DLF" = _Hjzz6DLF;
@@ -44,8 +49,9 @@ let
         "KZsYwCGX" = _KZsYwCGX;
         "NA53TDsd" = _NA53TDsd;
         "QndsamCp" = _QndsamCp;
+        "m1lbyopx" = _m1lbyopx;
         "fabric-1.21" = _NA53TDsd;
-        "fabric-1.21.1" = _NA53TDsd;
+        "fabric-1.21.1" = _m1lbyopx;
         "fabric-26.1" = _QndsamCp;
         "fabric-26.1.1" = _QndsamCp;
         "fabric-26.1.2" = _QndsamCp;
@@ -56,7 +62,8 @@ let
         "pkg-3.0.5+1.21" = _KZsYwCGX;
         "pkg-3.0.6+1.21" = _NA53TDsd;
         "pkg-3.0.6+26.1" = _QndsamCp;
-        "default" = _QndsamCp;
+        "pkg-3.0.6+1.21.1" = _m1lbyopx;
+        "default" = _m1lbyopx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "westeroscontinuity";

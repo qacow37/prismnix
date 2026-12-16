@@ -621,6 +621,16 @@ let
             "file" = "bedrockplus-neoforge-26.3-2.1.0.jar";
             "hash" = "sha512-09Mxj5S5zutkTFHTblv9546w+RgXFLgzhTP9LWJmAKgd5yK1s5fTc5MFmGyxbzrQo4lpduuR1r9e7uWk3sQK5A==";
         };
+        _DUQmc9VD = {
+            "id" = "DUQmc9VD";
+            "file" = "bedrockplus-fabric-26.4-2.2.0.jar";
+            "hash" = "sha512-qMLjcMCdQOSBO6D3v+NxJdgyRGQ3jaDHCgKqzGLr3VOitVVbdjzbU9NYUz8iured3i6n8zVeuGLHSQGJqusY+Q==";
+        };
+        _2mnKXnFT = {
+            "id" = "2mnKXnFT";
+            "file" = "bedrockplus-neoforge-26.4-2.2.0.jar";
+            "hash" = "sha512-dkIZz6BadRTu+K3C6w3n1CqVe3rSKajJ6sMBR91p/Vn4H/5TzUzUOPGYn/U4CNkyzYy9i14AmaXV5mCuM/JDXw==";
+        };
     in {
         "wb2bDBxm" = _wb2bDBxm;
         "TcTp6G3a" = _TcTp6G3a;
@@ -746,6 +756,8 @@ let
         "fgmikUao" = _fgmikUao;
         "rUDq0raG" = _rUDq0raG;
         "XyDBOzXc" = _XyDBOzXc;
+        "DUQmc9VD" = _DUQmc9VD;
+        "2mnKXnFT" = _2mnKXnFT;
         "fabric-1.17.1" = _wb2bDBxm;
         "fabric-1.18.2" = _TcTp6G3a;
         "fabric-1.19" = _AbpJzIOc;
@@ -774,6 +786,7 @@ let
         "fabric-26.2" = _ic5Cs8PM;
         "fabric-1.21.2" = _JEKKPF7e;
         "fabric-26.3" = _rUDq0raG;
+        "fabric-26.4" = _DUQmc9VD;
         "forge-1.18.2" = _aZG4DB1B;
         "forge-1.19.2" = _w44qETCl;
         "forge-1.19.3" = _9IXTjxxJ;
@@ -819,6 +832,7 @@ let
         "quilt-26.2" = _ic5Cs8PM;
         "quilt-1.21.2" = _JEKKPF7e;
         "quilt-26.3" = _rUDq0raG;
+        "quilt-26.4" = _DUQmc9VD;
         "neoforge-1.20.6" = _mkGSwn9k;
         "neoforge-1.21" = _ilFa1flK;
         "neoforge-1.21.1" = _ilFa1flK;
@@ -837,6 +851,7 @@ let
         "neoforge-26.2" = _1ExpSmhy;
         "neoforge-1.21.2" = _ilFa1flK;
         "neoforge-26.3" = _XyDBOzXc;
+        "neoforge-26.4" = _2mnKXnFT;
         "pkg-1.2.1" = _nuwp16tY;
         "pkg-1.2.1.1" = _jLo7GGPw;
         "pkg-1.3.0" = _h6nR0w6E;
@@ -860,7 +875,8 @@ let
         "pkg-2.0.3" = _1ExpSmhy;
         "pkg-1.10.1" = _zxY2MfCc;
         "pkg-2.1.0" = _XyDBOzXc;
-        "default" = _XyDBOzXc;
+        "pkg-2.2.0" = _2mnKXnFT;
+        "default" = _2mnKXnFT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "-bedrock-plus";

@@ -2156,6 +2156,16 @@ let
             "file" = "architectury-fabric-23.1.2.jar";
             "hash" = "sha512-vHDjkIBuz/G+D866c+nTdBfyNZxfuFXWysJHXs8OxJZnTTTHgFe3b7KbMxv9LwsP2gS6z3N4tOna2qAGOsU7ww==";
         };
+        _RKQKFDWj = {
+            "id" = "RKQKFDWj";
+            "file" = "architectury-neoforge-23.2.3.jar";
+            "hash" = "sha512-YXeXpKq4mbe6S88nH9dUcTyYyqYXUZf3hsqzidjura2bXduCHD3+vWxI5v/yUFt3os+ey3ynpGbtc74bT9ggdw==";
+        };
+        _EmS8mkF6 = {
+            "id" = "EmS8mkF6";
+            "file" = "architectury-fabric-23.2.3.jar";
+            "hash" = "sha512-sm3ezYQfAL9pmqFLmWEbELRZgAdMjgAta3nAUFIUKdAXrThRHXsxdroAJGy0Jl/8gbeBentvpDJK9vRSiXzPfA==";
+        };
     in {
         "37aObfvM" = _37aObfvM;
         "gyNUAhlG" = _gyNUAhlG;
@@ -2588,6 +2598,8 @@ let
         "fUtiWC4v" = _fUtiWC4v;
         "WsuONpBe" = _WsuONpBe;
         "dTiVFud0" = _dTiVFud0;
+        "RKQKFDWj" = _RKQKFDWj;
+        "EmS8mkF6" = _EmS8mkF6;
         "fabric-1.18.2" = _ql0OowZw;
         "fabric-1.16.5" = _ScYnvqdx;
         "fabric-1.18" = _468H7PSo;
@@ -2651,7 +2663,7 @@ let
         "fabric-26.1.2" = _mdKWkQZP;
         "fabric-26.2" = _h0lxxX0G;
         "fabric-26.3" = _BqvOgTp1;
-        "fabric-26.4" = _dTiVFud0;
+        "fabric-26.4" = _EmS8mkF6;
         "quilt-1.18.2" = _ql0OowZw;
         "quilt-1.19-pre1" = _RRYxZ2Ss;
         "quilt-1.19" = _cysqWrDN;
@@ -2719,7 +2731,7 @@ let
         "neoforge-26.1.2" = _PEfNiMIG;
         "neoforge-26.2" = _bpTtIXMw;
         "neoforge-26.3" = _qsquQ3dx;
-        "neoforge-26.4" = _WsuONpBe;
+        "neoforge-26.4" = _RKQKFDWj;
         "pkg-4.4.61+fabric" = _37aObfvM;
         "pkg-4.4.61+forge" = _gyNUAhlG;
         "pkg-1.32.63+fabric" = _7mmmFMxV;
@@ -3150,7 +3162,9 @@ let
         "pkg-23.0.1+neoforge" = _fUtiWC4v;
         "pkg-23.1.2+neoforge" = _WsuONpBe;
         "pkg-23.1.2+fabric" = _dTiVFud0;
-        "default" = _dTiVFud0;
+        "pkg-23.2.3+neoforge" = _RKQKFDWj;
+        "pkg-23.2.3+fabric" = _EmS8mkF6;
+        "default" = _EmS8mkF6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "architectury-api";

@@ -91,6 +91,16 @@ let
             "file" = "illager_viking_longship-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-KZXzjsC2+FtNtX88YOb3jduVNTmVdtIHMzlZnhgd5Q7YtmnhyNt7hCol9H06syReFRuVVx/bo+UBLdDzcnNg0w==";
         };
+        _l2ZwmNxp = {
+            "id" = "l2ZwmNxp";
+            "file" = "illager_viking_longship-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-PtnTQrNwtE6lbxH5mZG3IiLskyovWKNCUuQox/c7lKUGU4F/dUEw11629Fqg6tYeoNzclnJU1/rtTp22rctAeA==";
+        };
+        _HhJUuWot = {
+            "id" = "HhJUuWot";
+            "file" = "illager_viking_longship-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-buIh1GNPVvvALfBnk656nrU8ukfOxbEgRJJSjlMa3uiVXr7ipxhva2waH0PQTDYx5rRaqdKJyXr1DlXRnL9bmQ==";
+        };
     in {
         "lHqPwCof" = _lHqPwCof;
         "SO7sjY4l" = _SO7sjY4l;
@@ -110,6 +120,8 @@ let
         "5ll2rxhd" = _5ll2rxhd;
         "P8Lix6YL" = _P8Lix6YL;
         "NqVTHs5U" = _NqVTHs5U;
+        "l2ZwmNxp" = _l2ZwmNxp;
+        "HhJUuWot" = _HhJUuWot;
         "forge-1.16.5" = _lHqPwCof;
         "forge-1.17.1" = _SO7sjY4l;
         "forge-1.18.2" = _FwtM40tj;
@@ -124,6 +136,7 @@ let
         "fabric-26.1.2" = _TWU95yWK;
         "fabric-26.2" = _IVqZZOaO;
         "fabric-26.3" = _P8Lix6YL;
+        "fabric-26.4" = _l2ZwmNxp;
         "neoforge-1.21.1" = _g68SpE91;
         "neoforge-1.21.4" = _OQnzsIWH;
         "neoforge-1.21.8" = _q1qlKEAE;
@@ -131,8 +144,9 @@ let
         "neoforge-26.1.2" = _5B4gmmdi;
         "neoforge-26.2" = _5ll2rxhd;
         "neoforge-26.3" = _NqVTHs5U;
-        "pkg-1.0.0" = _NqVTHs5U;
-        "default" = _NqVTHs5U;
+        "neoforge-26.4" = _HhJUuWot;
+        "pkg-1.0.0" = _HhJUuWot;
+        "default" = _HhJUuWot;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "illager-viking-longship";

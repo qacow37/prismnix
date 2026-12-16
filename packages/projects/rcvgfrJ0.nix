@@ -96,6 +96,16 @@ let
             "file" = "CMGPP 2.0.0 neo.zip";
             "hash" = "sha512-kfP+9k5zTNLijRWo0b6r+1E9ERXRRJ2dXC/8vTZvC2RhjliKshnB0DKoDf9DNF6o4ZRFUSSoHZgxPqVNL9/k1g==";
         };
+        _EYKxa6dT = {
+            "id" = "EYKxa6dT";
+            "file" = "CMGPP 2.0.1 forge C6.zip";
+            "hash" = "sha512-8Dc1L9O2Mdrpg4mdZpuWHwLqhDpzFJ9gwF6qXvkudhLLpNZrk28Gqx05vmGRABM9dZc1gQIkIGWVSMN7oTsHUA==";
+        };
+        _whC5SmX8 = {
+            "id" = "whC5SmX8";
+            "file" = "CMGPP 2.0.1 neo C6.zip";
+            "hash" = "sha512-s6oS7Mq5WnWPjrgABSEdfCr50zbmvPRUMnWiQqOM3PphFMKvj0Dhfdqb6cEd5tjQGE4ejRRTu7EwPG2eTVf0ig==";
+        };
     in {
         "14Lhcl1m" = _14Lhcl1m;
         "LP8VPwPx" = _LP8VPwPx;
@@ -116,10 +126,12 @@ let
         "XFpZ3ts9" = _XFpZ3ts9;
         "CDdtAIxL" = _CDdtAIxL;
         "CNqrvqUm" = _CNqrvqUm;
-        "minecraft-1.20.1" = _CDdtAIxL;
+        "EYKxa6dT" = _EYKxa6dT;
+        "whC5SmX8" = _whC5SmX8;
+        "minecraft-1.20.1" = _EYKxa6dT;
         "minecraft-1.18.2" = _CDdtAIxL;
         "minecraft-1.19.2" = _CDdtAIxL;
-        "minecraft-1.21.1" = _CNqrvqUm;
+        "minecraft-1.21.1" = _whC5SmX8;
         "pkg-1.0.0" = _kU9e3xrV;
         "pkg-1.0.1" = _mvQAgM7L;
         "pkg-1.0.2" = _NOS0FNfY;
@@ -133,7 +145,9 @@ let
         "pkg-1.1.1" = _SuZGyP64;
         "pkg-1.1.2" = _wvVMVtiN;
         "pkg-2.0.0" = _CNqrvqUm;
-        "default" = _CNqrvqUm;
+        "pkg-2.0.1_forge_C6" = _EYKxa6dT;
+        "pkg-2.0.1_neoforge_C6" = _whC5SmX8;
+        "default" = _whC5SmX8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-military-grade-parade-protocol";

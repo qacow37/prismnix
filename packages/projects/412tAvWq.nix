@@ -146,6 +146,26 @@ let
             "file" = "mpkmod-2.3.5-ornithe-1.8.9.jar";
             "hash" = "sha512-dD3Z1BU2wLMNOtpxWb/1zMIlqg1fSMvlvmbDjX4+ABPFiC3Joy5RmfLhEmvoGDs3UsC5VIgjD5/oSTNUHrtsGQ==";
         };
+        _TlkmZHMg = {
+            "id" = "TlkmZHMg";
+            "file" = "mpkmod-2.3.6-forge-1.12.2.jar";
+            "hash" = "sha512-OVE7YShc192S9tzZifKktIKbzt2guznej4LdAbsKTJtLDtoLOFGrpw5a/8c49CeQ4Ne63bSMlF2HhLyLiYpQXg==";
+        };
+        _GMhMb7QJ = {
+            "id" = "GMhMb7QJ";
+            "file" = "mpkmod-2.3.6-fabric-26.4.jar";
+            "hash" = "sha512-cHRWZIV5GZsfoREUDubHrZZqQa1+Xlv0oPlCZM3jqIrpUUjqJX2Z2TTRIQx0TEL//VWCsNe5c7BIMbWouBfjPg==";
+        };
+        _gevqUmhK = {
+            "id" = "gevqUmhK";
+            "file" = "mpkmod-2.3.6-forge-1.8.9.jar";
+            "hash" = "sha512-m3MjsntkK9hi3+4o/FbiwPOxXXBbBCBSwBrI7O+UtOCVAwt7UHUi1i6oi8nbl1PQ8x+JV7LBtCs8FZFZzhM89Q==";
+        };
+        _gTEk7Mg8 = {
+            "id" = "gTEk7Mg8";
+            "file" = "mpkmod-2.3.6-ornithe-1.8.9.jar";
+            "hash" = "sha512-clCpoByyMmPV49NKFjGxLvGEyAMdq+rRrnr5PRyAyODSOIA5zyDLz75PxxF6bQnKoWATSCaPhtKLX5U59WbbCw==";
+        };
     in {
         "SISxthYo" = _SISxthYo;
         "5PEMoBA4" = _5PEMoBA4;
@@ -176,6 +196,10 @@ let
         "MrtU8Npc" = _MrtU8Npc;
         "N2fYPRQi" = _N2fYPRQi;
         "t6tgNR6T" = _t6tgNR6T;
+        "TlkmZHMg" = _TlkmZHMg;
+        "GMhMb7QJ" = _GMhMb7QJ;
+        "gevqUmhK" = _gevqUmhK;
+        "gTEk7Mg8" = _gTEk7Mg8;
         "fabric-1.20.6" = _SISxthYo;
         "fabric-1.19.4" = _fJogojRK;
         "fabric-1.20.4" = _TGaPRyfq;
@@ -191,9 +215,10 @@ let
         "fabric-26.1.2" = _NomzcLZs;
         "fabric-26.2" = _2rNOp9tE;
         "fabric-26.3" = _MrtU8Npc;
-        "forge-1.8.9" = _N2fYPRQi;
-        "forge-1.12.2" = _wy75ycTJ;
-        "ornithe-1.8.9" = _t6tgNR6T;
+        "fabric-26.4" = _GMhMb7QJ;
+        "forge-1.8.9" = _gevqUmhK;
+        "forge-1.12.2" = _TlkmZHMg;
+        "ornithe-1.8.9" = _gTEk7Mg8;
         "pkg-2.0.0-pre.11" = _qI2x4FoH;
         "pkg-2.0.0" = _nmhRg9jm;
         "pkg-2.1.0" = _so1KFEel;
@@ -204,7 +229,8 @@ let
         "pkg-2.3.3" = _2rNOp9tE;
         "pkg-2.3.4" = _DQxVeUJN;
         "pkg-2.3.5" = _t6tgNR6T;
-        "default" = _t6tgNR6T;
+        "pkg-2.3.6" = _gTEk7Mg8;
+        "default" = _gTEk7Mg8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mpkmod-2";

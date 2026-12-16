@@ -111,6 +111,21 @@ let
             "file" = "weather-changer-fabric-1.5.0.jar";
             "hash" = "sha512-oqih5/SBjzyXfAmLE3R+LJ2SASAFZRh12TJoa0laoeOn9w+k/mqp78e3ZXL2VpA/YtEkx69jvDQq3ORzctI48w==";
         };
+        _t2XIkJbc = {
+            "id" = "t2XIkJbc";
+            "file" = "weather-changer-fabric-1.6.0.jar";
+            "hash" = "sha512-HmK8MwCibaCCj88yryayK7KCwG8RWUDopZu82GjBKcLkHDsJm0R6ssZ5glQE9QFgyynbDAkzH5kKQdB8mM9UoQ==";
+        };
+        _Xyjpotfp = {
+            "id" = "Xyjpotfp";
+            "file" = "weather-changer-forge-1.6.0.jar";
+            "hash" = "sha512-QhC1XpHw/rhr3fYN00jY6c5lfM2WL9HEYPhyL8fzQuw5Wpdf643T2r8WhALFQGggcQ9Tvjk2kN7PGAd3timTKw==";
+        };
+        _9WcEU0MD = {
+            "id" = "9WcEU0MD";
+            "file" = "weather-changer-neoforge-1.6.0.jar";
+            "hash" = "sha512-8a/PY/VHb81mKLVvgPkP1b6+cy/G5VKyxGDCXr6lmT16sZvCLce6d3Thg9NZMxxg4k/BxWzgvQRe/O2xQNBERw==";
+        };
     in {
         "4ziDq8dK" = _4ziDq8dK;
         "vlhCSd64" = _vlhCSd64;
@@ -134,6 +149,9 @@ let
         "I8MpXWxx" = _I8MpXWxx;
         "GImQeknN" = _GImQeknN;
         "7sLvyKxD" = _7sLvyKxD;
+        "t2XIkJbc" = _t2XIkJbc;
+        "Xyjpotfp" = _Xyjpotfp;
+        "9WcEU0MD" = _9WcEU0MD;
         "fabric-1.19" = _4ziDq8dK;
         "fabric-1.19.1" = _4ziDq8dK;
         "fabric-1.19.2" = _4ziDq8dK;
@@ -162,6 +180,7 @@ let
         "fabric-26.1.2" = _huw4tGUG;
         "fabric-26.2" = _I8MpXWxx;
         "fabric-26.3" = _7sLvyKxD;
+        "fabric-26.4" = _t2XIkJbc;
         "quilt-1.19.3" = _vlhCSd64;
         "forge-1.20.1" = _eJnnaQm3;
         "forge-1.20.2" = _eJnnaQm3;
@@ -183,6 +202,8 @@ let
         "forge-26.1.2" = _b6aP5NOq;
         "forge-26.2" = _jylpLXQ8;
         "forge-26.3" = _GImQeknN;
+        "forge-26.4" = _Xyjpotfp;
+        "neoforge-26.4" = _9WcEU0MD;
         "pkg-0.1.0" = _4ziDq8dK;
         "pkg-0.2.0" = _vlhCSd64;
         "pkg-0.3.0" = _TspMcPqi;
@@ -197,7 +218,8 @@ let
         "pkg-1.4.1" = _TZ5UmS5Q;
         "pkg-1.4.2" = _I8MpXWxx;
         "pkg-1.5.0" = _7sLvyKxD;
-        "default" = _7sLvyKxD;
+        "pkg-1.6.0" = _9WcEU0MD;
+        "default" = _9WcEU0MD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "weather-changer";

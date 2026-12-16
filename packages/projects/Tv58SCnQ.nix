@@ -351,6 +351,16 @@ let
             "file" = "touhoulittlemaid-fabric-0.8.3-neo1.5.3+mc1.21.1.jar";
             "hash" = "sha512-1AOWCUnWRNnPc6jhkbFhiPcwiJkDqsEhU5RGKpc6cF1bvOaOEmwKyb61meshem0qRylEG0zrSO8FjYBTbJ+S2g==";
         };
+        _SoDslw8b = {
+            "id" = "SoDslw8b";
+            "file" = "touhoulittlemaid-fabric-0.8.4-forge1.5.3+mc1.20.1.jar";
+            "hash" = "sha512-+Fht97xQ9zgQJb/oWisfoGe/WXJms+pvDlcwIVbKRsP4HuYXmZUC9zdRcSxGkd6s2Lyka0IGyg5t9S3si3OnEQ==";
+        };
+        _nVrtCyXl = {
+            "id" = "nVrtCyXl";
+            "file" = "touhoulittlemaid-fabric-0.8.4-neo1.5.4+mc1.21.1.jar";
+            "hash" = "sha512-xjOfpM3LAv4XthjBtYkBFyNf4bphP49DlV4/BqXSSuLiSaqj1UogAcx72huw9w8fm2vNswhNJaUKGvfW+HfxOw==";
+        };
     in {
         "kEWUaIpf" = _kEWUaIpf;
         "HqPFA45R" = _HqPFA45R;
@@ -422,10 +432,12 @@ let
         "xBOWZa8l" = _xBOWZa8l;
         "Hctz4WYm" = _Hctz4WYm;
         "knotsSs1" = _knotsSs1;
+        "SoDslw8b" = _SoDslw8b;
+        "nVrtCyXl" = _nVrtCyXl;
         "fabric-1.21" = _M9J36fu2;
-        "fabric-1.21.1" = _knotsSs1;
+        "fabric-1.21.1" = _nVrtCyXl;
         "fabric-1.20" = _6pDh0U4Z;
-        "fabric-1.20.1" = _Hctz4WYm;
+        "fabric-1.20.1" = _SoDslw8b;
         "pkg-0.0.1-neo1.2.2" = _kEWUaIpf;
         "pkg-0.0.2-neo1.2.2" = _HqPFA45R;
         "pkg-0.0.3-neo1.3.6" = _I9GCBVCd;
@@ -496,7 +508,9 @@ let
         "pkg-0.8.2-neo1.5.3+mc1.21.1" = _xBOWZa8l;
         "pkg-0.8.3-forge1.5.3+mc1.20.1" = _Hctz4WYm;
         "pkg-0.8.3-neo1.5.3+mc1.21.1" = _knotsSs1;
-        "default" = _knotsSs1;
+        "pkg-0.8.4-forge1.5.3+mc1.20.1" = _SoDslw8b;
+        "pkg-0.8.4-neo1.5.4+mc1.21.1" = _nVrtCyXl;
+        "default" = _nVrtCyXl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "touhoulittlemaid-orihime";

@@ -621,6 +621,51 @@ let
             "file" = "ArPhEx-6.0.5b-forge-1.20.1.jar";
             "hash" = "sha512-jsUZMLkmeyN0vzrRoAJa5EwDcxqMmOeJQJfjItYrbm8TeJF4wPSGxQil77NQEhAJ8vhA2/ztCF5kqalAEdz8Ag==";
         };
+        _NhC2AQot = {
+            "id" = "NhC2AQot";
+            "file" = "ArPhEx-6.0.5c-forge-1.20.1.jar";
+            "hash" = "sha512-dL9aFH/OY6Iajb9tnN301pSI1SFdb1mYIrGs2LOxuC4DsNSyaqrZhwmcvAjoa5I8OJPX0REEjujA7ikMylKFkQ==";
+        };
+        _nazlL4I8 = {
+            "id" = "nazlL4I8";
+            "file" = "ArPhEx-6.0.5c-fabric-1.20.1.jar";
+            "hash" = "sha512-l5ELB6Vmjf+OQPG8Kzk5bMDYDMKVMDSKnEK77y5xlA6VojCDal6tNlVrGnKf74QP+go1scoBTrUS+nRptNOyWA==";
+        };
+        _dKHuirqF = {
+            "id" = "dKHuirqF";
+            "file" = "ArPhEx-6.0.5c-fabric-26.1.2.jar";
+            "hash" = "sha512-XkHHwTEJyHj2lhK4oKlV7irrI2J6l3EsVhjxUQ8DW5cKS3VtVAO/GQsCqA2D2Vu0fefcVkUv5UNMLJeuPSJOMg==";
+        };
+        _cRJo0weA = {
+            "id" = "cRJo0weA";
+            "file" = "ArPhEx-6.0.5c-forge-1.19.2.jar";
+            "hash" = "sha512-fSeH3hvp06XvUvI3SltXHbAPiwS/sEtxUWgpEb0l2gVUxHf9gqsT+i3lxUqR6eJOSGpVtgKp4mUE5GlP3DAvUQ==";
+        };
+        _CKHOV0EM = {
+            "id" = "CKHOV0EM";
+            "file" = "ArPhEx-6.0.5c-forge-1.19.4.jar";
+            "hash" = "sha512-vENDYLMBOsxCTTW+jUXr3Zawg2dn8WJ32acr1KUgLug2xNp6SNnz0rYHk5Hzkp2cmLsdtf1DohHC+0xU0IwuGg==";
+        };
+        _91xtS8lO = {
+            "id" = "91xtS8lO";
+            "file" = "ArPhEx-6.0.5c-neoforge-1.20.4.jar";
+            "hash" = "sha512-I3mHcfWZ65EkPDC2hFpC0Z3lKqaNYKeAIMxWjArBzwdKP7goW3iqcW6fZiXizaoa+mMqCUz8LN5hTPnmb/4Q8g==";
+        };
+        _Aaun3d0Q = {
+            "id" = "Aaun3d0Q";
+            "file" = "ArPhEx-6.0.5c-neoforge-1.21.1.jar";
+            "hash" = "sha512-0jMT+Dgai0LByfs7wPsM44ouYHOYYR3NJNbjRe/pV7A+s/SpCfuksieFN1xlE9sEoUP2s1hBjBcnqIOzb8AaqA==";
+        };
+        _1gRJF2Jy = {
+            "id" = "1gRJF2Jy";
+            "file" = "ArPhEx-6.0.5c-neoforge-26.1.2.jar";
+            "hash" = "sha512-WFEieQ7jyes5Cr/iYctz5vGTQ7O/SnBQVOqqUvaR+usoGBj3yJr44KQS39lo02buNzardBzsVeGPmqf7o+ZQIw==";
+        };
+        _aHm2vjAD = {
+            "id" = "aHm2vjAD";
+            "file" = "ArPhEx-6.0.5c-neoforge-26.3.jar";
+            "hash" = "sha512-4QwVGr57kaWtM5D+EJf6bdjDrbebbmtMiG5ykphwvVKukbnOH0BmWBoIsppFOYjAlKXVVAGLhg7An1ujGxF7BA==";
+        };
     in {
         "OR1dIQs1" = _OR1dIQs1;
         "UdrOlvir" = _UdrOlvir;
@@ -746,19 +791,29 @@ let
         "4HbZtmMJ" = _4HbZtmMJ;
         "MX716EMP" = _MX716EMP;
         "xOYl37Sl" = _xOYl37Sl;
-        "forge-1.19.2" = _CNxXNpI5;
-        "forge-1.19.4" = _YYOXYY67;
-        "forge-1.20.1" = _xOYl37Sl;
-        "forge-1.20.4" = _Lquo8NUA;
+        "NhC2AQot" = _NhC2AQot;
+        "nazlL4I8" = _nazlL4I8;
+        "dKHuirqF" = _dKHuirqF;
+        "cRJo0weA" = _cRJo0weA;
+        "CKHOV0EM" = _CKHOV0EM;
+        "91xtS8lO" = _91xtS8lO;
+        "Aaun3d0Q" = _Aaun3d0Q;
+        "1gRJF2Jy" = _1gRJF2Jy;
+        "aHm2vjAD" = _aHm2vjAD;
+        "forge-1.19.2" = _cRJo0weA;
+        "forge-1.19.4" = _CKHOV0EM;
+        "forge-1.20.1" = _NhC2AQot;
+        "forge-1.20.4" = _91xtS8lO;
         "forge-1.21.1" = _4t3qGUgU;
         "neoforge-1.19.2" = _4t3qGUgU;
         "neoforge-1.19.4" = _4t3qGUgU;
         "neoforge-1.20.1" = _4t3qGUgU;
         "neoforge-1.20.4" = _qIericBw;
-        "neoforge-1.21.1" = _MX716EMP;
-        "neoforge-26.1.2" = _U3c7JNwn;
-        "neoforge-26.3" = _4HbZtmMJ;
-        "fabric-26.1.2" = _A8qaFNZc;
+        "neoforge-1.21.1" = _Aaun3d0Q;
+        "neoforge-26.1.2" = _1gRJF2Jy;
+        "neoforge-26.3" = _aHm2vjAD;
+        "fabric-26.1.2" = _dKHuirqF;
+        "fabric-1.20.1" = _nazlL4I8;
         "pkg-1.8.10" = _OR1dIQs1;
         "pkg-1.8.17" = _UdrOlvir;
         "pkg-2.0.2" = _LVyIF4H1;
@@ -838,7 +893,8 @@ let
         "pkg-6.0.4b-beta" = _ApXnteSg;
         "pkg-6.0.5" = _4HbZtmMJ;
         "pkg-6.0.5b" = _xOYl37Sl;
-        "default" = _xOYl37Sl;
+        "pkg-6.0.5c" = _aHm2vjAD;
+        "default" = _aHm2vjAD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arphex";

@@ -241,6 +241,176 @@ let
             "file" = "cpvp-macros-3.6-26.3.jar";
             "hash" = "sha512-SKXEYQS/gYHiHj2+CNJsdSuWWWv6NiSBuuEl/kN5OS5+E6moTH83RHtsUmwZRwigUWStMhL6hmJBuX8ko5ev9A==";
         };
+        _yVzZUvG3 = {
+            "id" = "yVzZUvG3";
+            "file" = "cpvp-macros-3.7-1.21.jar";
+            "hash" = "sha512-US0aOzWrOkdPVVmT0ijifvyc+f4Mtg9pfKiEw9TOzSrFGlXfLg9FJo1sW3N3wmBY3bPZRgqvNvf5OOa+mMRwjg==";
+        };
+        _d0mPXGt0 = {
+            "id" = "d0mPXGt0";
+            "file" = "cpvp-macros-3.7-1.21.1.jar";
+            "hash" = "sha512-sIgLOFMBV1+llxlWxGdpfzPEH92v2I53WAVMSHN/+V4JMtBeUqv4x6cS6PWJP8kb4FMynj7jcX7pNubSCZwvmw==";
+        };
+        _24EpltBo = {
+            "id" = "24EpltBo";
+            "file" = "cpvp-macros-3.7-1.21.2.jar";
+            "hash" = "sha512-Hvw99RKqKA0pHhe9pmwHzJ8Vah/mos+No+5sT7JCJuTDWxOauYurr6NVsPLKA9nH+KHJb+P0vlp0oeUxVHPttw==";
+        };
+        _tqDRuOID = {
+            "id" = "tqDRuOID";
+            "file" = "cpvp-macros-3.7-1.21.3.jar";
+            "hash" = "sha512-iSpwxAY+GehmbhoTeUaFeDMAXRBKURx9UC+5Ce1i+Ar+x9u2Ws6KRfSKTSL+rVEHAaKi63n+B8nUJgCa43rndA==";
+        };
+        _M3cXBHCa = {
+            "id" = "M3cXBHCa";
+            "file" = "cpvp-macros-3.7-1.21.4.jar";
+            "hash" = "sha512-EMarnx5pfd4YZQvnS4dxU1wAqsgRw4LlbYEroN+LcNhtL+PxUaxv8wSl6jxCGnZgs90eJP165k0B02OsUtPBLw==";
+        };
+        _Ld0YKMsA = {
+            "id" = "Ld0YKMsA";
+            "file" = "cpvp-macros-3.7-1.21.5.jar";
+            "hash" = "sha512-AVjpSjfoP2NP9Ri8fzos/IjgaQaBB0MD5kV5NjrLaeWh7mTh66OBjBA1VlPiP3/RacUTRdQOXlilJqj0yCRvFg==";
+        };
+        _3ahlEMYF = {
+            "id" = "3ahlEMYF";
+            "file" = "cpvp-macros-3.7-1.21.6.jar";
+            "hash" = "sha512-YKhJwtl9Cv3MmoJAGNRzSJHGcrIU/KOWYVrHA0NEqZbX8yvEwuAGz967lKRZkstC4ZVr9H9bgP6JES+pwQgzyw==";
+        };
+        _4a3v8qjN = {
+            "id" = "4a3v8qjN";
+            "file" = "cpvp-macros-3.7-1.21.7.jar";
+            "hash" = "sha512-sG7ivskrChkRLULzephjX9E20+AzwFEHk61lDOiNSFpZk6xdCFMvLxR0Cfiuwm/aoJWvWZxGWFFG6hBHNyloZw==";
+        };
+        _wbQ1ranl = {
+            "id" = "wbQ1ranl";
+            "file" = "cpvp-macros-3.7-1.21.8.jar";
+            "hash" = "sha512-pYswV4zP4z0WBCJk4uORA/6CYLl9kC2gkKhZEpN9MWRf3386xKjZ2xccBPZvamKCksa9sfNeTYwf5PgKzO2U1Q==";
+        };
+        _Hv4VB6KL = {
+            "id" = "Hv4VB6KL";
+            "file" = "cpvp-macros-3.7-1.21.9.jar";
+            "hash" = "sha512-V0+5HczWaN4D9d5gTgylg3OvThJXbdJkdyVNcUe/6pVAq4OaqLArUEcco+MlM7WiBPv/4oPzF0nuwvJom/6HHQ==";
+        };
+        _C4rWYzT6 = {
+            "id" = "C4rWYzT6";
+            "file" = "cpvp-macros-3.7-1.21.10.jar";
+            "hash" = "sha512-/XFNRm80z+DXIzmoLU9ZvioYAuT06S+VTeZfACe8hkGRSRX6T63RDh1JU9q/qxqgqpx5xsksTCU76p8DaCg7Ug==";
+        };
+        _N0F8ejnQ = {
+            "id" = "N0F8ejnQ";
+            "file" = "cpvp-macros-3.7-1.21.11.jar";
+            "hash" = "sha512-cXWAHkm+eoip3Y1BaYfJYwyYjNagaqJpinQRJlyOMqyzgO/ZXQbd68T243pmnl8HvdIa1C0j+Mn7oZVdOeD81Q==";
+        };
+        _SOqyhafz = {
+            "id" = "SOqyhafz";
+            "file" = "cpvp-macros-3.7-26.1.jar";
+            "hash" = "sha512-OlVMyFG9aSB9enb13QkAQ/lY17e0nU5I68PF1cy0J1METVRNekw9ggtWf+r7NlEjgf6l/ujdVmqYljCmisnE0g==";
+        };
+        _fsnwiSz2 = {
+            "id" = "fsnwiSz2";
+            "file" = "cpvp-macros-3.7-26.1.1.jar";
+            "hash" = "sha512-SpqUJD9M7UktlE5gn3GGw/hrkZKOxcFcz+771JSthGl+7pb1SOAqy99Su75xkN8D8VtTbZYWApm+sY8Nmkle6A==";
+        };
+        _MYA7Lx5o = {
+            "id" = "MYA7Lx5o";
+            "file" = "cpvp-macros-3.7-26.1.2.jar";
+            "hash" = "sha512-oeMY8MQzeAbxgz0AYw0h7bfz0wdrDSrdR364Bvr8xNzeaW68eLFsqhwtkc+foFkoMQKXFHdpzlp81kdY199/Lw==";
+        };
+        _P0y4TO1G = {
+            "id" = "P0y4TO1G";
+            "file" = "cpvp-macros-3.7-26.2.jar";
+            "hash" = "sha512-5FUtxHvK0TJ8TZrzKzYxhCSNPFhLc2rC9sVWiNOKUR13Ct8O96CrAdhL/hJDfpGQvBkcc/np0MJoevmNibQpMA==";
+        };
+        _F20qpkI5 = {
+            "id" = "F20qpkI5";
+            "file" = "cpvp-macros-3.7-26.3.jar";
+            "hash" = "sha512-umiQ+RBJBZHD3heXz+lgct8pJyqOanAXJswZ3yNeQjquE4n3tWI1I/JqFWfkG+2B6sV9sBbHjJalNNEuZIxWhA==";
+        };
+        _An3jBVLO = {
+            "id" = "An3jBVLO";
+            "file" = "cpvp-macros-3.7.1-1.21.jar";
+            "hash" = "sha512-cr1tg4uAvh+ij6Y5JkyKw5yKGh9LHqqbRPrkdLJx2N8prS/zxRh2QjDLSGi8VUKjZLewsVquA3ABsEs2B/brBg==";
+        };
+        _nZkIT5kI = {
+            "id" = "nZkIT5kI";
+            "file" = "cpvp-macros-3.7.1-1.21.1.jar";
+            "hash" = "sha512-R+zLy+fFKx+yvYwZuuJ/KAggqck42SapHVdeJyyjV/VicmpqBRZiDoT2OMxzrvg0QcF2pD2NZyidQ7c+txmEmQ==";
+        };
+        _74nFSJon = {
+            "id" = "74nFSJon";
+            "file" = "cpvp-macros-3.7.1-1.21.2.jar";
+            "hash" = "sha512-HvB4ju00BDp0QhkyLUqA26MV829LLy9bZAKxW4wzubhwSKzaLiZ5NORpA7Bk+pw7X0bEv0UKjnmSUWzx/o8qrQ==";
+        };
+        _8Q4CdwcI = {
+            "id" = "8Q4CdwcI";
+            "file" = "cpvp-macros-3.7.1-1.21.3.jar";
+            "hash" = "sha512-Zg4srsg1Y130edf+lv9+D7/Ktp5SIikPqQGSpTxkiit/lvI6CbgrT/JhDxHjAq6VweMkHS9JE/ILjU8AnDQ2rw==";
+        };
+        _tEBo1rHB = {
+            "id" = "tEBo1rHB";
+            "file" = "cpvp-macros-3.7.1-1.21.4.jar";
+            "hash" = "sha512-MdiYXBzElqHed3AP/jSMpNZPJxe2BNwN5Lcv3qRkMiJQLakTI/QVn8kZ7qs53ZRx20kpAY/eMtbseXQjZ/Teyg==";
+        };
+        _QTjgljTe = {
+            "id" = "QTjgljTe";
+            "file" = "cpvp-macros-3.7.1-1.21.5.jar";
+            "hash" = "sha512-99YuTIVlYaEeYT5SXknclepFUUOG0CPmn3brdMpzKCKuYiGLYatm11FkjX+LqIkX4Kb6HLzYproslWZroa/bAg==";
+        };
+        _GWXBcMW2 = {
+            "id" = "GWXBcMW2";
+            "file" = "cpvp-macros-3.7.1-1.21.6.jar";
+            "hash" = "sha512-k1sfdcMAEp5wzwi8uk242yxqsGgmGmAKH3k3mZ6M+6WmVoL3X43O4ZzFaeBEXZr3F4w1Xbp4CtdGy7ZfjeuBOg==";
+        };
+        _ius2Y0eH = {
+            "id" = "ius2Y0eH";
+            "file" = "cpvp-macros-3.7.1-1.21.7.jar";
+            "hash" = "sha512-SMLn0c6ouIsibQys35hFh+8mymvK7hoe2BorUJK1R0etgfeoU47+OQNNjJVd6uJzbOtjZE6Bfn29d7o01h6eOA==";
+        };
+        _UocEei0r = {
+            "id" = "UocEei0r";
+            "file" = "cpvp-macros-3.7.1-1.21.8.jar";
+            "hash" = "sha512-gF1nYBgQEJdkc+dlr9zKAZ/N4SLiLh4cDedpcys/+bDq7Nd+zEQlLDyVHHk8A+8JDCKDD9Ii1z0QitbRVQQL0A==";
+        };
+        _Cq6sAea2 = {
+            "id" = "Cq6sAea2";
+            "file" = "cpvp-macros-3.7.1-1.21.9.jar";
+            "hash" = "sha512-2QK98k7GRDtEv3ny64X5w3T08ICySul7YDmkfu5RTQS3zpQpSNFBa0QNbb/DGxuPBMBE9Q5eBPTg1uA1sPVwPw==";
+        };
+        _KOonyYV6 = {
+            "id" = "KOonyYV6";
+            "file" = "cpvp-macros-3.7.1-1.21.10.jar";
+            "hash" = "sha512-E+WZAb/hCF/4pKY8WO2cxshXvWAl5OEveijw1kfUSE4YvTnTRtxHXnDRk3oNw3HZORaK2+Cm0c07x4ynG65qaQ==";
+        };
+        _aZtSvdQL = {
+            "id" = "aZtSvdQL";
+            "file" = "cpvp-macros-3.7.1-1.21.11.jar";
+            "hash" = "sha512-9zoaI86iyg87OIh3mRLzRutMOPdEJ1VttIxCrlR5ZZjSrSmrKpw9tlHJKCS2TheDkfoXHydwXaM1z1LCO1zD2Q==";
+        };
+        _cnW4X3hM = {
+            "id" = "cnW4X3hM";
+            "file" = "cpvp-macros-3.7.1-26.1.jar";
+            "hash" = "sha512-eoLa2XpG0JGOqXMIGgZcs5F+q0TQWXMqALugX/YcOromD3Q/+IvVi8M/EEZmtjMEQhlqts5dAMiiE79NVBaNIw==";
+        };
+        _MeXKU0iC = {
+            "id" = "MeXKU0iC";
+            "file" = "cpvp-macros-3.7.1-26.1.1.jar";
+            "hash" = "sha512-yxO+xpH5LLBpIjsiw0OIc4EVKkBeXJOH5Kkah59FuwUnD4AFwKo1FK2pCpKyzFl9S0GPdu+KSs2D2f97fr5AgA==";
+        };
+        _DnTtIERt = {
+            "id" = "DnTtIERt";
+            "file" = "cpvp-macros-3.7.1-26.1.2.jar";
+            "hash" = "sha512-4GGoWptUF1RrZ3ZqAe/X0/TvtffVO2h0gFwLhD2iAWOnlzhZOkWO8aI6+4oBoRe0NbzO1a8XFZCKBTRYXNoBtw==";
+        };
+        _7LfT28HS = {
+            "id" = "7LfT28HS";
+            "file" = "cpvp-macros-3.7.1-26.2.jar";
+            "hash" = "sha512-RXmVDCIv/Nb+SIrlndU4Lnuxb8u1vJpq02YKOCUDGdByGhYA5XOCUx1PVfkuoKDaIT+9kMz5QqP+zrFFKxhqMg==";
+        };
+        _aR8C80C9 = {
+            "id" = "aR8C80C9";
+            "file" = "cpvp-macros-3.7.1-26.3.jar";
+            "hash" = "sha512-8ws7R/gB3k1S3APU/F4d3i0qu9FzM5mvWcUey4NAXwX9Ou0PHQauEylPs8iRwbN8+c2lZu0OjB+HPeEBo9403A==";
+        };
     in {
         "u367pZfB" = _u367pZfB;
         "TO2UUGAG" = _TO2UUGAG;
@@ -290,23 +460,57 @@ let
         "XBxoaXmk" = _XBxoaXmk;
         "EhscgosX" = _EhscgosX;
         "FuUfNxpS" = _FuUfNxpS;
-        "fabric-1.21" = _O0FIapUF;
-        "fabric-1.21.1" = _MlYUWV4z;
-        "fabric-1.21.2" = _urh3aTYQ;
-        "fabric-1.21.3" = _1ziUAfWC;
-        "fabric-1.21.4" = _XoWKt70B;
-        "fabric-1.21.5" = _LzgwzzVh;
-        "fabric-1.21.6" = _uiBTHS1l;
-        "fabric-1.21.7" = _aiAyx7B7;
-        "fabric-1.21.8" = _jvK2feHI;
-        "fabric-1.21.9" = _QcD83Zyl;
-        "fabric-1.21.10" = _igxHGVfA;
-        "fabric-1.21.11" = _sI4ayxvm;
-        "fabric-26.1" = _eGk4CAnx;
-        "fabric-26.1.1" = _utnlina0;
-        "fabric-26.1.2" = _XBxoaXmk;
-        "fabric-26.2" = _EhscgosX;
-        "fabric-26.3" = _FuUfNxpS;
+        "yVzZUvG3" = _yVzZUvG3;
+        "d0mPXGt0" = _d0mPXGt0;
+        "24EpltBo" = _24EpltBo;
+        "tqDRuOID" = _tqDRuOID;
+        "M3cXBHCa" = _M3cXBHCa;
+        "Ld0YKMsA" = _Ld0YKMsA;
+        "3ahlEMYF" = _3ahlEMYF;
+        "4a3v8qjN" = _4a3v8qjN;
+        "wbQ1ranl" = _wbQ1ranl;
+        "Hv4VB6KL" = _Hv4VB6KL;
+        "C4rWYzT6" = _C4rWYzT6;
+        "N0F8ejnQ" = _N0F8ejnQ;
+        "SOqyhafz" = _SOqyhafz;
+        "fsnwiSz2" = _fsnwiSz2;
+        "MYA7Lx5o" = _MYA7Lx5o;
+        "P0y4TO1G" = _P0y4TO1G;
+        "F20qpkI5" = _F20qpkI5;
+        "An3jBVLO" = _An3jBVLO;
+        "nZkIT5kI" = _nZkIT5kI;
+        "74nFSJon" = _74nFSJon;
+        "8Q4CdwcI" = _8Q4CdwcI;
+        "tEBo1rHB" = _tEBo1rHB;
+        "QTjgljTe" = _QTjgljTe;
+        "GWXBcMW2" = _GWXBcMW2;
+        "ius2Y0eH" = _ius2Y0eH;
+        "UocEei0r" = _UocEei0r;
+        "Cq6sAea2" = _Cq6sAea2;
+        "KOonyYV6" = _KOonyYV6;
+        "aZtSvdQL" = _aZtSvdQL;
+        "cnW4X3hM" = _cnW4X3hM;
+        "MeXKU0iC" = _MeXKU0iC;
+        "DnTtIERt" = _DnTtIERt;
+        "7LfT28HS" = _7LfT28HS;
+        "aR8C80C9" = _aR8C80C9;
+        "fabric-1.21" = _An3jBVLO;
+        "fabric-1.21.1" = _nZkIT5kI;
+        "fabric-1.21.2" = _74nFSJon;
+        "fabric-1.21.3" = _8Q4CdwcI;
+        "fabric-1.21.4" = _tEBo1rHB;
+        "fabric-1.21.5" = _QTjgljTe;
+        "fabric-1.21.6" = _GWXBcMW2;
+        "fabric-1.21.7" = _ius2Y0eH;
+        "fabric-1.21.8" = _UocEei0r;
+        "fabric-1.21.9" = _Cq6sAea2;
+        "fabric-1.21.10" = _KOonyYV6;
+        "fabric-1.21.11" = _aZtSvdQL;
+        "fabric-26.1" = _cnW4X3hM;
+        "fabric-26.1.1" = _MeXKU0iC;
+        "fabric-26.1.2" = _DnTtIERt;
+        "fabric-26.2" = _7LfT28HS;
+        "fabric-26.3" = _aR8C80C9;
         "pkg-1.0.0" = _u367pZfB;
         "pkg-2.0" = _TO2UUGAG;
         "pkg-3.0" = _DWE3d8jg;
@@ -345,7 +549,41 @@ let
         "pkg-3.6-26.1.2" = _XBxoaXmk;
         "pkg-3.6-26.2" = _EhscgosX;
         "pkg-3.6-26.3" = _FuUfNxpS;
-        "default" = _FuUfNxpS;
+        "pkg-3.7-1.21" = _yVzZUvG3;
+        "pkg-3.7-1.21.1" = _d0mPXGt0;
+        "pkg-3.7-1.21.2" = _24EpltBo;
+        "pkg-3.7-1.21.3" = _tqDRuOID;
+        "pkg-3.7-1.21.4" = _M3cXBHCa;
+        "pkg-3.7-1.21.5" = _Ld0YKMsA;
+        "pkg-3.7-1.21.6" = _3ahlEMYF;
+        "pkg-3.7-1.21.7" = _4a3v8qjN;
+        "pkg-3.7-1.21.8" = _wbQ1ranl;
+        "pkg-3.7-1.21.9" = _Hv4VB6KL;
+        "pkg-3.7-1.21.10" = _C4rWYzT6;
+        "pkg-3.7-1.21.11" = _N0F8ejnQ;
+        "pkg-3.7-26.1" = _SOqyhafz;
+        "pkg-3.7-26.1.1" = _fsnwiSz2;
+        "pkg-3.7-26.1.2" = _MYA7Lx5o;
+        "pkg-3.7-26.2" = _P0y4TO1G;
+        "pkg-3.7-26.3" = _F20qpkI5;
+        "pkg-3.7.1-1.21" = _An3jBVLO;
+        "pkg-3.7.1-1.21.1" = _nZkIT5kI;
+        "pkg-3.7.1-1.21.2" = _74nFSJon;
+        "pkg-3.7.1-1.21.3" = _8Q4CdwcI;
+        "pkg-3.7.1-1.21.4" = _tEBo1rHB;
+        "pkg-3.7.1-1.21.5" = _QTjgljTe;
+        "pkg-3.7.1-1.21.6" = _GWXBcMW2;
+        "pkg-3.7.1-1.21.7" = _ius2Y0eH;
+        "pkg-3.7.1-1.21.8" = _UocEei0r;
+        "pkg-3.7.1-1.21.9" = _Cq6sAea2;
+        "pkg-3.7.1-1.21.10" = _KOonyYV6;
+        "pkg-3.7.1-1.21.11" = _aZtSvdQL;
+        "pkg-3.7.1-26.1" = _cnW4X3hM;
+        "pkg-3.7.1-26.1.1" = _MeXKU0iC;
+        "pkg-3.7.1-26.1.2" = _DnTtIERt;
+        "pkg-3.7.1-26.2" = _7LfT28HS;
+        "pkg-3.7.1-26.3" = _aR8C80C9;
+        "default" = _aR8C80C9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cpvp-macros";

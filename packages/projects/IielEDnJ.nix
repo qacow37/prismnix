@@ -41,6 +41,11 @@ let
             "file" = "skywhales-0.1.9.jar";
             "hash" = "sha512-6+yrwd25eszmdC6mJzDlnc2Hj7aJlwhsdm33tQy6eQIWsi+sS2da5+ElGvQJL96fG8yzArMCSJw+xRWEwJ6TQg==";
         };
+        _JmUSsETe = {
+            "id" = "JmUSsETe";
+            "file" = "skywhales-0.1.10.jar";
+            "hash" = "sha512-LLdh665kokyhQzGaGVeT5B//lbO26LjDjD0+KP3nT87Jnwa/XXqI//+9KxiL6y/NN3TWE43qpxMBF0F1M8wYQw==";
+        };
     in {
         "tXJKjnWC" = _tXJKjnWC;
         "2jpdNAEb" = _2jpdNAEb;
@@ -50,7 +55,8 @@ let
         "CG7IbDiP" = _CG7IbDiP;
         "CcjnSrPq" = _CcjnSrPq;
         "bDTUgqZ5" = _bDTUgqZ5;
-        "neoforge-1.21.1" = _bDTUgqZ5;
+        "JmUSsETe" = _JmUSsETe;
+        "neoforge-1.21.1" = _JmUSsETe;
         "pkg-0.1.0" = _tXJKjnWC;
         "pkg-0.1.2" = _2jpdNAEb;
         "pkg-0.1.3" = _FWrb3WYJ;
@@ -59,7 +65,8 @@ let
         "pkg-0.1.6" = _CG7IbDiP;
         "pkg-0.1.8" = _CcjnSrPq;
         "pkg-0.1.9" = _bDTUgqZ5;
-        "default" = _bDTUgqZ5;
+        "pkg-0.1.10" = _JmUSsETe;
+        "default" = _JmUSsETe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sky-whales";

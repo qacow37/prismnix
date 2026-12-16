@@ -106,6 +106,31 @@ let
             "file" = "fancynotify-1.1.0-neoforge-26.2.jar";
             "hash" = "sha512-yWH1axHQM+7+J+4foXDhAiJ+S7rwf47PGqYN1XLwNS71VshCnRAAR12Jv5hZajG8qtA+4qf4h20SWvhnHPv24w==";
         };
+        _pwH12q95 = {
+            "id" = "pwH12q95";
+            "file" = "fancynotify-1.2.0-fabric-1.21.1.jar";
+            "hash" = "sha512-BKuLfdgHZjyiHDw+zanbDHkSMRcY71z8iPg1GDD7RPpef+6l5qBZYVRdy5s4wj6MO4Rw2A2k3jwohLbL86JXtA==";
+        };
+        _lSZhzLOq = {
+            "id" = "lSZhzLOq";
+            "file" = "fancynotify-1.2.0-forge-1.21.1.jar";
+            "hash" = "sha512-bW/WjVGK/CQP65ZNUyPhrzV4mc3CJiqOemJmWbBM9PTbiryKeI31LIClwDYIB2kcQvMz6rOCmBFIb9kzUmV4Nw==";
+        };
+        _NLPV3g71 = {
+            "id" = "NLPV3g71";
+            "file" = "fancynotify-1.2.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-vqXKDwEUbThOJ0QXx8D0RrHOkl+MLD23ERww2ePvv3eL4SK8wudIc2Tr73eseA7wSWnwiAfYOYDvkGO54KhfZQ==";
+        };
+        _xgR1i5Ur = {
+            "id" = "xgR1i5Ur";
+            "file" = "fancynotify-1.2.0-fabric-1.20.1.jar";
+            "hash" = "sha512-Q9E3x1vGzm1WW5DSCxf8bkgvcZcQ+vGCInQ1H6XwpaLA1axOkB4L14Bdd8Sl6KwK5MByCYnYDriwxmChG+5PKA==";
+        };
+        _DeRkyVJC = {
+            "id" = "DeRkyVJC";
+            "file" = "fancynotify-1.2.0-forge-1.20.1.jar";
+            "hash" = "sha512-lbrsSpzJalrZtgIXA2+Gqj77SmtikEBB8/ywNlDMkTGTDK1E7B//9wLvRwZfFtxZdWEeV/m+05Z/FVSUjGBUTA==";
+        };
     in {
         "fYKHCljt" = _fYKHCljt;
         "OZjD5zTe" = _OZjD5zTe;
@@ -128,13 +153,18 @@ let
         "GAOAdxTU" = _GAOAdxTU;
         "Q7jbAo2W" = _Q7jbAo2W;
         "nPG6mTkp" = _nPG6mTkp;
+        "pwH12q95" = _pwH12q95;
+        "lSZhzLOq" = _lSZhzLOq;
+        "NLPV3g71" = _NLPV3g71;
+        "xgR1i5Ur" = _xgR1i5Ur;
+        "DeRkyVJC" = _DeRkyVJC;
         "fabric-26.2" = _Q7jbAo2W;
-        "fabric-1.21.1" = _iHTbBYt5;
-        "fabric-1.20.1" = _ehGj0XZk;
+        "fabric-1.21.1" = _pwH12q95;
+        "fabric-1.20.1" = _xgR1i5Ur;
         "neoforge-26.2" = _nPG6mTkp;
-        "neoforge-1.21.1" = _GAOAdxTU;
-        "forge-1.21.1" = _XmZT8ERM;
-        "forge-1.20.1" = _pD6zSHEv;
+        "neoforge-1.21.1" = _NLPV3g71;
+        "forge-1.21.1" = _lSZhzLOq;
+        "forge-1.20.1" = _DeRkyVJC;
         "pkg-1.0.0-fabric-26.2" = _fYKHCljt;
         "pkg-1.0.0-neoforge-26.2" = _OZjD5zTe;
         "pkg-1.0.0-fabric-1.21.1" = _mgFlV9KP;
@@ -156,7 +186,12 @@ let
         "pkg-1.1.0-neoforge-1.21.1" = _GAOAdxTU;
         "pkg-1.1.0-fabric-26.2" = _Q7jbAo2W;
         "pkg-1.1.0-neoforge-26.2" = _nPG6mTkp;
-        "default" = _nPG6mTkp;
+        "pkg-1.2.0-fabric-1.21.1" = _pwH12q95;
+        "pkg-1.2.0-forge-1.21.1" = _lSZhzLOq;
+        "pkg-1.2.0-neoforge-1.21.1" = _NLPV3g71;
+        "pkg-1.2.0-fabric-1.20.1" = _xgR1i5Ur;
+        "pkg-1.2.0-forge-1.20.1" = _DeRkyVJC;
+        "default" = _DeRkyVJC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancy-notify";

@@ -776,6 +776,11 @@ let
             "file" = "Better_Animations.zip";
             "hash" = "sha512-eo0frDVXovL2HIErqoD0hJVDzKw26e9lX/7VLZ7sAsXM0ZcEyFA4WB4B6wjxf4PYlN11xUTbeqJUuNBgu5eVSg==";
         };
+        _URULxTMX = {
+            "id" = "URULxTMX";
+            "file" = "Better_Animations.zip";
+            "hash" = "sha512-sTyb9tJC1xV1Y5qgK4xbgOF2IdIyGZvHBUdbm5BRPGreTe9zGs6x2znGZ2GIpU+b/GkASkIRJjfeo9ZgXYC3jw==";
+        };
     in {
         "391E0lWi" = _391E0lWi;
         "XJ3WvU86" = _XJ3WvU86;
@@ -932,6 +937,7 @@ let
         "8Ygkvqa5" = _8Ygkvqa5;
         "HpoKYLDs" = _HpoKYLDs;
         "5A9PRTXv" = _5A9PRTXv;
+        "URULxTMX" = _URULxTMX;
         "minecraft-1.20.4" = _hXMHVzN1;
         "minecraft-1.20.1" = _hXMHVzN1;
         "minecraft-1.16.2" = _jEUmSVcz;
@@ -953,24 +959,25 @@ let
         "minecraft-1.20.6" = _hXMHVzN1;
         "minecraft-1.21" = _au87omo3;
         "minecraft-1.21.1" = _au87omo3;
-        "minecraft-1.21.2" = _5A9PRTXv;
-        "minecraft-1.21.3" = _5A9PRTXv;
-        "minecraft-1.21.4" = _5A9PRTXv;
-        "minecraft-1.21.5" = _5A9PRTXv;
-        "minecraft-1.21.6" = _5A9PRTXv;
-        "minecraft-1.21.7" = _5A9PRTXv;
-        "minecraft-1.21.8" = _5A9PRTXv;
-        "minecraft-1.21.9" = _5A9PRTXv;
-        "minecraft-1.21.10" = _5A9PRTXv;
-        "minecraft-1.21.11" = _5A9PRTXv;
-        "minecraft-24w44a" = _5A9PRTXv;
-        "minecraft-24w45a" = _5A9PRTXv;
-        "minecraft-24w46a" = _5A9PRTXv;
-        "minecraft-26.1" = _5A9PRTXv;
-        "minecraft-26.1.1" = _5A9PRTXv;
-        "minecraft-26.1.2" = _5A9PRTXv;
-        "minecraft-26.2" = _5A9PRTXv;
-        "minecraft-26.3" = _5A9PRTXv;
+        "minecraft-1.21.2" = _URULxTMX;
+        "minecraft-1.21.3" = _URULxTMX;
+        "minecraft-1.21.4" = _URULxTMX;
+        "minecraft-1.21.5" = _URULxTMX;
+        "minecraft-1.21.6" = _URULxTMX;
+        "minecraft-1.21.7" = _URULxTMX;
+        "minecraft-1.21.8" = _URULxTMX;
+        "minecraft-1.21.9" = _URULxTMX;
+        "minecraft-1.21.10" = _URULxTMX;
+        "minecraft-1.21.11" = _URULxTMX;
+        "minecraft-24w44a" = _URULxTMX;
+        "minecraft-24w45a" = _URULxTMX;
+        "minecraft-24w46a" = _URULxTMX;
+        "minecraft-26.1" = _URULxTMX;
+        "minecraft-26.1.1" = _URULxTMX;
+        "minecraft-26.1.2" = _URULxTMX;
+        "minecraft-26.2" = _URULxTMX;
+        "minecraft-26.3" = _URULxTMX;
+        "minecraft-26.4" = _URULxTMX;
         "pkg-1.0" = _3LoCOF4n;
         "pkg-1.1" = _mr7SuXDL;
         "pkg-1.2" = _Dy1MMloI;
@@ -1090,7 +1097,8 @@ let
         "pkg-51.1" = _8Ygkvqa5;
         "pkg-52.0" = _HpoKYLDs;
         "pkg-52.1" = _5A9PRTXv;
-        "default" = _5A9PRTXv;
+        "pkg-53.0" = _URULxTMX;
+        "default" = _URULxTMX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-animations";

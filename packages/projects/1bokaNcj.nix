@@ -6506,6 +6506,16 @@ let
             "file" = "xaerominimap-neoforge-26.4-26.6.5.jar";
             "hash" = "sha512-30T71EHq8/25mS1LqE7rcgUAXG52wZUTbs0Az6KeZ0MbWj25Thp6QIYbIgc8W18fKD6BfsJyA3RyuscBKBIKEw==";
         };
+        _RtnsXSIr = {
+            "id" = "RtnsXSIr";
+            "file" = "xaerominimap-fabric-26.4-26.6.4.jar";
+            "hash" = "sha512-secN0cwhoeI+WT97oy627hHFlri1Afk0H618d0wOFZD1HEKcWZ+3ycw7BRqIVSpA4qhs+B+sPreo2MaDLM6qZQ==";
+        };
+        _FO6GtJ8x = {
+            "id" = "FO6GtJ8x";
+            "file" = "xaerominimap-neoforge-26.4-26.6.6.jar";
+            "hash" = "sha512-mwG3jrx5DTPt4fwSw2I7FmAcoJ7a0rnvP+lxpULou0oocKD0aETi/a4lsjBUtSwS4LI3TD/qS4LumNd1MDSXkQ==";
+        };
     in {
         "w0s3P0Nx" = _w0s3P0Nx;
         "HuGurbB3" = _HuGurbB3;
@@ -7808,6 +7818,8 @@ let
         "laiSOREa" = _laiSOREa;
         "pK2W5GqG" = _pK2W5GqG;
         "PxGWoVBA" = _PxGWoVBA;
+        "RtnsXSIr" = _RtnsXSIr;
+        "FO6GtJ8x" = _FO6GtJ8x;
         "forge-1.7.10" = _EeB36MIM;
         "forge-1.8.9" = _ajhC0UFK;
         "forge-1.12.2" = _5RQMTvSN;
@@ -7882,7 +7894,7 @@ let
         "fabric-26.3-rc-2" = _bxZ2OjkZ;
         "fabric-26.3-rc-3" = _bxZ2OjkZ;
         "fabric-26.3" = _nlWMQvIZ;
-        "fabric-26.4" = _w99BTmsz;
+        "fabric-26.4" = _RtnsXSIr;
         "quilt-1.16.2" = _L9dtgutr;
         "quilt-1.16.3" = _L9dtgutr;
         "quilt-1.16.4" = _L9dtgutr;
@@ -7921,7 +7933,7 @@ let
         "quilt-26.3-rc-2" = _bxZ2OjkZ;
         "quilt-26.3-rc-3" = _bxZ2OjkZ;
         "quilt-26.3" = _nlWMQvIZ;
-        "quilt-26.4" = _w99BTmsz;
+        "quilt-26.4" = _RtnsXSIr;
         "neoforge-1.20.2" = _IPcufQGG;
         "neoforge-1.20.4" = _thXwqDOC;
         "neoforge-1.20.3" = _9SZyYgeA;
@@ -7941,7 +7953,7 @@ let
         "neoforge-26.1.2" = _ktORDOcM;
         "neoforge-26.2" = _xfTybkyb;
         "neoforge-26.3" = _i4pchAk0;
-        "neoforge-26.4" = _PxGWoVBA;
+        "neoforge-26.4" = _FO6GtJ8x;
         "pkg-21.10.31_Forge_1.7.10" = _w0s3P0Nx;
         "pkg-21.10.31_Forge_1.8.9" = _HuGurbB3;
         "pkg-23.4.0_Forge_1.12" = _ppMU6Z2I;
@@ -9241,7 +9253,9 @@ let
         "pkg-forge-26.3-26.6.5" = _laiSOREa;
         "pkg-forge-26.4-26.6.5" = _pK2W5GqG;
         "pkg-neoforge-26.4-26.6.5" = _PxGWoVBA;
-        "default" = _PxGWoVBA;
+        "pkg-fabric-26.4-26.6.4" = _RtnsXSIr;
+        "pkg-neoforge-26.4-26.6.6" = _FO6GtJ8x;
+        "default" = _FO6GtJ8x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaeros-minimap";
