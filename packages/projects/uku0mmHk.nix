@@ -106,6 +106,16 @@ let
             "file" = "giant_cherry_blossom_bonsai_tree-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-aZ56twMKMPd96St7fe+uqIdjKCaarKqoJStToshqczfMdbpFqJgGW7iIgnnOUX7YyMDOOChBshWsmakZs8PjeQ==";
         };
+        _4by2rr9N = {
+            "id" = "4by2rr9N";
+            "file" = "giant_cherry_blossom_bonsai_tree-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-sPwYiNkwpdcHPaqxAzpojI9I3m21biiI+x64d5zr+MpXTzvVgbtSydTvkKcZPvdiBXIcCsyI+cSBNuM6MxQegQ==";
+        };
+        _voqRTe19 = {
+            "id" = "voqRTe19";
+            "file" = "giant_cherry_blossom_bonsai_tree-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-jz5U3Lf2F9kYyFqzkWyRMm+hs29yytXd6WDQXV0sAAhi0mjAgnyQPWPElTtMRoek++1CSRfeR1wgq3Se0eAC/A==";
+        };
     in {
         "LUWRlwvj" = _LUWRlwvj;
         "eQekbLOa" = _eQekbLOa;
@@ -128,6 +138,8 @@ let
         "8wNzj0Fl" = _8wNzj0Fl;
         "US4bHiRI" = _US4bHiRI;
         "X5AAL6F2" = _X5AAL6F2;
+        "4by2rr9N" = _4by2rr9N;
+        "voqRTe19" = _voqRTe19;
         "fabric-1.20.1" = _LUWRlwvj;
         "fabric-1.21.8" = _wCWdmIrh;
         "fabric-1.21.10" = _kRe9zpqq;
@@ -137,6 +149,7 @@ let
         "fabric-26.1.2" = _WW6qQkEi;
         "fabric-26.2" = _pqUUUhSR;
         "fabric-26.3" = _US4bHiRI;
+        "fabric-26.4" = _4by2rr9N;
         "forge-1.20.1" = _g20sLIRl;
         "neoforge-1.21.1" = _J0LBkbCW;
         "neoforge-1.21.4" = _Powr7x31;
@@ -146,9 +159,10 @@ let
         "neoforge-26.1.2" = _1u3OGInm;
         "neoforge-26.2" = _8wNzj0Fl;
         "neoforge-26.3" = _X5AAL6F2;
-        "pkg-1.0.0" = _X5AAL6F2;
+        "neoforge-26.4" = _voqRTe19;
+        "pkg-1.0.0" = _voqRTe19;
         "pkg-1.0.1" = _VQHgpiCj;
-        "default" = _X5AAL6F2;
+        "default" = _voqRTe19;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "giant-cherry-blossom-bonsai-tree";

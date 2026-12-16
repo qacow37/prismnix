@@ -141,6 +141,21 @@ let
             "file" = "mesh-lib-fabric-26.1-2.1.2+fabric+26.1.jar";
             "hash" = "sha512-ZsCrLfG03BtMG/g2gl5nRpjydSZwLiI8/oWeku9BsxPq6CVGQwRT/8Vbl5I/ZvhTiIx6B3KNKi61cqnJIZotYQ==";
         };
+        _BbqXZk1T = {
+            "id" = "BbqXZk1T";
+            "file" = "mesh-lib-paper-26.1-3.0.0+paper+26.1-all.jar";
+            "hash" = "sha512-hGt5BvvBLso+7s5/1+qQL+EK6RMuKiqNg/52+dtnrQgXgQ3/sWEYwDtkiBWdASyWOz0fyWijr3h+QWRSHpGpNg==";
+        };
+        _vn7OnpUL = {
+            "id" = "vn7OnpUL";
+            "file" = "mesh-lib-fabric-26.1-3.0.0+fabric+26.1.jar";
+            "hash" = "sha512-Yd17p/Pu+5rb7/4RfzLkXATkuI7z/nnmKlU5wExpPy+9W4W63GYjTzI0VIuvcZsW6Kn8XSix/0kZXr8z4g4Ytw==";
+        };
+        _RY9h6Yw2 = {
+            "id" = "RY9h6Yw2";
+            "file" = "mesh-lib-neoforge-26.1-3.0.0+neoforge+26.1.jar";
+            "hash" = "sha512-xU9cy1BBmnuWO19gTqnmf73wlelCFrQcAF3lyd49G/tbhvnMvtV2eT6PFv/cCMseLVh2wMh4ASGiO1jiPCkmyg==";
+        };
     in {
         "Wlj10XZB" = _Wlj10XZB;
         "378KptGk" = _378KptGk;
@@ -170,6 +185,9 @@ let
         "vmMZXfCd" = _vmMZXfCd;
         "gjwFq2Ub" = _gjwFq2Ub;
         "aWgdEICW" = _aWgdEICW;
+        "BbqXZk1T" = _BbqXZk1T;
+        "vn7OnpUL" = _vn7OnpUL;
+        "RY9h6Yw2" = _RY9h6Yw2;
         "fabric-1.19" = _3oDqL9gb;
         "fabric-1.19.1" = _3oDqL9gb;
         "fabric-1.19.2" = _3oDqL9gb;
@@ -199,6 +217,7 @@ let
         "fabric-26.1.2" = _aWgdEICW;
         "fabric-26.2" = _aWgdEICW;
         "fabric-26.3" = _aWgdEICW;
+        "fabric-26.4" = _vn7OnpUL;
         "paper-1.19" = _gW2oyWp2;
         "paper-1.19.1" = _gW2oyWp2;
         "paper-1.19.2" = _gW2oyWp2;
@@ -228,6 +247,7 @@ let
         "paper-26.1.2" = _vmMZXfCd;
         "paper-26.2" = _vmMZXfCd;
         "paper-26.3" = _vmMZXfCd;
+        "paper-26.4" = _BbqXZk1T;
         "neoforge-1.21.1" = _42c1WR1g;
         "neoforge-1.21.2" = _42c1WR1g;
         "neoforge-1.21.3" = _42c1WR1g;
@@ -244,11 +264,13 @@ let
         "neoforge-26.1.2" = _gjwFq2Ub;
         "neoforge-26.2" = _gjwFq2Ub;
         "neoforge-26.3" = _gjwFq2Ub;
+        "neoforge-26.4" = _RY9h6Yw2;
         "purpur-26.1" = _vmMZXfCd;
         "purpur-26.1.1" = _vmMZXfCd;
         "purpur-26.1.2" = _vmMZXfCd;
         "purpur-26.2" = _vmMZXfCd;
         "purpur-26.3" = _vmMZXfCd;
+        "purpur-26.4" = _BbqXZk1T;
         "pkg-1.0.0+1.21" = _Wlj10XZB;
         "pkg-1.0.1+1.21" = _378KptGk;
         "pkg-1.0.3+1.21.4" = _aXNKMn1N;
@@ -274,7 +296,10 @@ let
         "pkg-2.1.2+paper+26.1" = _vmMZXfCd;
         "pkg-2.1.2+neoforge+26.1" = _gjwFq2Ub;
         "pkg-2.1.2+fabric+26.1" = _aWgdEICW;
-        "default" = _aWgdEICW;
+        "pkg-3.0.0+paper+26.1" = _BbqXZk1T;
+        "pkg-3.0.0+fabric+26.1" = _vn7OnpUL;
+        "pkg-3.0.0+neoforge+26.1" = _RY9h6Yw2;
+        "default" = _RY9h6Yw2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mesh-lib";

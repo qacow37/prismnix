@@ -196,6 +196,11 @@ let
             "file" = "light-overlay-2.14.0+26.4.jar";
             "hash" = "sha512-DD5NEYJ4hqBmyHgNqKdtx7hsyy1EXaQSUK9/UBohvhZlDE47CiPy3Ea7GKnuBSEcnTS/qqQOkuoLuwi1DyoI+Q==";
         };
+        _xUlDGcUO = {
+            "id" = "xUlDGcUO";
+            "file" = "light-overlay-2.15.0+26.4.jar";
+            "hash" = "sha512-UNtuFqKZOSn8gIhDSqjRrIyhVSq4RM1PWosSOkWlTrE+N+QZ/UdfrEgsKTfzP6K+8rXTHMlOTYr9I3Jiw5xqEg==";
+        };
     in {
         "D56GKsHd" = _D56GKsHd;
         "OsX6wHWd" = _OsX6wHWd;
@@ -236,6 +241,7 @@ let
         "MBWYrOAD" = _MBWYrOAD;
         "wekn1ZKR" = _wekn1ZKR;
         "vQ67zHcr" = _vQ67zHcr;
+        "xUlDGcUO" = _xUlDGcUO;
         "fabric-1.21.9" = _i5M1dSjM;
         "fabric-1.21.6" = _AXJyclVl;
         "fabric-1.21.7" = _AXJyclVl;
@@ -248,7 +254,7 @@ let
         "fabric-26.1.2" = _Nh5BO6yG;
         "fabric-26.2" = _AT01Q5uN;
         "fabric-26.3" = _wekn1ZKR;
-        "fabric-26.4" = _vQ67zHcr;
+        "fabric-26.4" = _xUlDGcUO;
         "pkg-1.0.0-1.21.9" = _D56GKsHd;
         "pkg-1.0.0-1.21.6-1.21.8" = _OsX6wHWd;
         "pkg-1.1.0-1.21.9" = _hu1ozhzZ;
@@ -288,7 +294,8 @@ let
         "pkg-2.13.1+26.3" = _MBWYrOAD;
         "pkg-2.14.0+26.3" = _wekn1ZKR;
         "pkg-2.14.0+26.4" = _vQ67zHcr;
-        "default" = _vQ67zHcr;
+        "pkg-2.15.0+26.4" = _xUlDGcUO;
+        "default" = _xUlDGcUO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lightoverlay";

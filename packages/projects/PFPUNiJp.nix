@@ -31,6 +31,21 @@ let
             "file" = "Snowstorm.zip";
             "hash" = "sha512-QdKQWymuFRd4VFnG7fnkQ+B7Iozpmu2+mWU8zZkKoJIiUZ9x9YeTSTpRCAnid5YxI2vF94yJ/PBI7qpO89L0Tw==";
         };
+        _spCbSQa9 = {
+            "id" = "spCbSQa9";
+            "file" = "Snowstorm.zip";
+            "hash" = "sha512-Vceec4UUvCxHmRJV++zdCvpUS96rt4xXz/JnNROHn5ydWR/a8hqdaC/+X15VPUAoDiGcaHPTSVhg4NM1vUp9Zw==";
+        };
+        _KYccjr0s = {
+            "id" = "KYccjr0s";
+            "file" = "Snowstorm.zip";
+            "hash" = "sha512-ymXZcloKy3LllBxOs7GofFxCtN+0SC2/GIuwuqmCfxissyv/zAYysjfkfkKqWDPdbtnztuL6MTx1zuSHiib5Pw==";
+        };
+        _5XbYObcU = {
+            "id" = "5XbYObcU";
+            "file" = "Snowstorm.zip";
+            "hash" = "sha512-bxCLKxUw0aBRNR0UuX37TZrC6GXSeUn6C+s1N2He6dLfvIQCpGDbZjVMias9KFddp8/oHIIYX2GY/kel5+6TmQ==";
+        };
     in {
         "456CdeR5" = _456CdeR5;
         "ECI0uJFc" = _ECI0uJFc;
@@ -38,6 +53,9 @@ let
         "DkvOkCgE" = _DkvOkCgE;
         "5mzlWR2A" = _5mzlWR2A;
         "1NgxDvMx" = _1NgxDvMx;
+        "spCbSQa9" = _spCbSQa9;
+        "KYccjr0s" = _KYccjr0s;
+        "5XbYObcU" = _5XbYObcU;
         "minecraft-1.19" = _456CdeR5;
         "minecraft-1.19.1" = _456CdeR5;
         "minecraft-1.19.2" = _456CdeR5;
@@ -60,13 +78,18 @@ let
         "minecraft-1.21.11" = _1NgxDvMx;
         "minecraft-26.1" = _1NgxDvMx;
         "minecraft-26.1.1" = _1NgxDvMx;
+        "minecraft-26.4" = _5XbYObcU;
+        "vanilla-26.4" = _5XbYObcU;
         "pkg-1.2.0" = _456CdeR5;
         "pkg-2.0.0" = _ECI0uJFc;
         "pkg-2.1.0" = _GjiWpUCd;
         "pkg-2.2.0" = _DkvOkCgE;
         "pkg-2.3.0" = _5mzlWR2A;
         "pkg-2.4.0" = _1NgxDvMx;
-        "default" = _1NgxDvMx;
+        "pkg-3.0.0" = _spCbSQa9;
+        "pkg-3.0.1" = _KYccjr0s;
+        "pkg-3.1.0" = _5XbYObcU;
+        "default" = _5XbYObcU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snowstorm";

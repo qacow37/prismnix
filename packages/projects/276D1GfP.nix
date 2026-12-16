@@ -91,6 +91,11 @@ let
             "file" = "wynnspells-2.6.1.jar";
             "hash" = "sha512-AoT6m1VtU4KgTt4jlZWvfWqGf8JUDcr9sAAp5Yrp0aVx2MctePePcwWwzkoqWWsWF3QW23fwFoWorWeInyawQQ==";
         };
+        _Uti1cwKp = {
+            "id" = "Uti1cwKp";
+            "file" = "wynnspells-3.5.0.jar";
+            "hash" = "sha512-Ak4IQjrXGmEUS4XNRXvIzlvxVAST0Gqf5Bjzbg0CO7q1iSIs4Rz+kKrp8WmzMQ+HUEeEVBPigEjbh/959Jry0A==";
+        };
     in {
         "ffHrEnIi" = _ffHrEnIi;
         "9NXiVbC5" = _9NXiVbC5;
@@ -110,8 +115,10 @@ let
         "kfquI05Q" = _kfquI05Q;
         "1LOofywB" = _1LOofywB;
         "lLRL85eC" = _lLRL85eC;
+        "Uti1cwKp" = _Uti1cwKp;
         "fabric-1.21.11" = _lLRL85eC;
         "fabric-26.3" = _1LOofywB;
+        "fabric-26.4" = _Uti1cwKp;
         "pkg-1.2.3" = _ffHrEnIi;
         "pkg-1.2.4" = _9NXiVbC5;
         "pkg-2.0.0" = _SEgKdCtb;
@@ -130,7 +137,8 @@ let
         "pkg-3.4.0" = _kfquI05Q;
         "pkg-3.4.1" = _1LOofywB;
         "pkg-2.6.1" = _lLRL85eC;
-        "default" = _lLRL85eC;
+        "pkg-3.5.0" = _Uti1cwKp;
+        "default" = _Uti1cwKp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynnspells";

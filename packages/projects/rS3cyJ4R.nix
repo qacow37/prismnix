@@ -56,6 +56,11 @@ let
             "file" = "White Outline 1.21.11.zip";
             "hash" = "sha512-hvMDS0pUCqWD+I3I4hf0teZpy8SILMmxHbeYbQtnFRHQl3zVt19gWFbOfaN6i7DVXPVGE57aDcwLkDTxR/gWNQ==";
         };
+        _cDrKrQnS = {
+            "id" = "cDrKrQnS";
+            "file" = "1.21.11.zip";
+            "hash" = "sha512-79ye8MJHA1igaiGz8C+HxuSg61ftZ8E3gK70sY90mRf7n0Y2XiBJVSnXSd5dQJp0Im0xeDT0u7HrNvT3rsBXLQ==";
+        };
     in {
         "j9Ee2qeC" = _j9Ee2qeC;
         "FnVLVA7o" = _FnVLVA7o;
@@ -68,6 +73,7 @@ let
         "Ol37RPCg" = _Ol37RPCg;
         "1v2AYOO8" = _1v2AYOO8;
         "EaXCa2so" = _EaXCa2so;
+        "cDrKrQnS" = _cDrKrQnS;
         "minecraft-1.17" = _j9Ee2qeC;
         "minecraft-1.17.1" = _j9Ee2qeC;
         "minecraft-1.18" = _j9Ee2qeC;
@@ -132,7 +138,7 @@ let
         "minecraft-1.21.7" = _7vsxtxFM;
         "minecraft-1.21.8" = _ip7rV11f;
         "minecraft-1.21.10" = _1v2AYOO8;
-        "minecraft-1.21.11" = _EaXCa2so;
+        "minecraft-1.21.11" = _cDrKrQnS;
         "pkg-1.21.1" = _j9Ee2qeC;
         "pkg-1.21.2" = _FnVLVA7o;
         "pkg-1.21.3" = _1GonAo4r;
@@ -143,8 +149,8 @@ let
         "pkg-1.21.8" = _ip7rV11f;
         "pkg-1.21.9" = _Ol37RPCg;
         "pkg-1.21.10" = _1v2AYOO8;
-        "pkg-1.21.11" = _EaXCa2so;
-        "default" = _EaXCa2so;
+        "pkg-1.21.11" = _cDrKrQnS;
+        "default" = _cDrKrQnS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "white-outline-v1";

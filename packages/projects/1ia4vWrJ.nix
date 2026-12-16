@@ -26,19 +26,26 @@ let
             "file" = "schematician-0.10.0.jar";
             "hash" = "sha512-eoEas68VT//ebMpdMCRb2AKWMOICIH4epRa2GoZd0GBYPbUyXFzGDKfcFa2bAe5OaANmPUEVFywDgcLbDd6vbw==";
         };
+        _XoHzQfQt = {
+            "id" = "XoHzQfQt";
+            "file" = "schematician-0.11.0.jar";
+            "hash" = "sha512-pr6p22UmgoFGpa3jsauOgZJrUZz6LOWXw+nX8Ee8dKy3keaFTBBOzJYnV7B38GQNNKYQSAUyzHhFq4OAXfXQ9w==";
+        };
     in {
         "h9tR3rpr" = _h9tR3rpr;
         "UDWA2sOR" = _UDWA2sOR;
         "5MOOWq5E" = _5MOOWq5E;
         "zS7abycM" = _zS7abycM;
         "f066mXZv" = _f066mXZv;
-        "neoforge-1.21.1" = _f066mXZv;
+        "XoHzQfQt" = _XoHzQfQt;
+        "neoforge-1.21.1" = _XoHzQfQt;
         "pkg-0.5.0" = _h9tR3rpr;
         "pkg-0.7.3" = _UDWA2sOR;
         "pkg-0.8.5" = _5MOOWq5E;
         "pkg-0.9.0" = _zS7abycM;
         "pkg-0.10.0" = _f066mXZv;
-        "default" = _f066mXZv;
+        "pkg-0.11.0" = _XoHzQfQt;
+        "default" = _XoHzQfQt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "schematicians-goggles";

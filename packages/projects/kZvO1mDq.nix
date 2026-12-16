@@ -161,6 +161,11 @@ let
             "file" = "DefaultWorldType-26.3.0.jar";
             "hash" = "sha512-eRbQXQ6xtcpPqzZfPAC3pVIzuDx9Jnrr8bFnnfNiKJVk62R/8xl2o2KWlkOVxEqwnI5CgsxPcP3JHGJRxlpO4Q==";
         };
+        _dnzIvjBe = {
+            "id" = "dnzIvjBe";
+            "file" = "DefaultWorldType-26.4.0.jar";
+            "hash" = "sha512-1oVra+1fe2hxNFGq9YBWLgz3szutGdNXbbIdz4dZMLXpkDlzQJlHDmMFZxn/N1PX12H1/kOGq23K4XYcSpaBZQ==";
+        };
     in {
         "kHdHBlxL" = _kHdHBlxL;
         "qZI7bfX5" = _qZI7bfX5;
@@ -194,6 +199,7 @@ let
         "SCRAaOpQ" = _SCRAaOpQ;
         "Vdf7fwXP" = _Vdf7fwXP;
         "r5lXgihL" = _r5lXgihL;
+        "dnzIvjBe" = _dnzIvjBe;
         "forge-1.19" = _qZI7bfX5;
         "forge-1.19.1" = _JMu0ep68;
         "forge-1.19.2" = _JMu0ep68;
@@ -228,6 +234,7 @@ let
         "neoforge-26.1.2" = _y9sjUGIC;
         "neoforge-26.2" = _Vdf7fwXP;
         "neoforge-26.3" = _r5lXgihL;
+        "neoforge-26.4" = _dnzIvjBe;
         "pkg-1.19-3.0.0" = _kHdHBlxL;
         "pkg-1.19-3.0.1" = _qZI7bfX5;
         "pkg-1.19.1-3.1.0" = _JMu0ep68;
@@ -260,7 +267,8 @@ let
         "pkg-26.2.0" = _SCRAaOpQ;
         "pkg-26.2.1" = _Vdf7fwXP;
         "pkg-26.3.0" = _r5lXgihL;
-        "default" = _r5lXgihL;
+        "pkg-26.4.0" = _dnzIvjBe;
+        "default" = _dnzIvjBe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "defaultworldtype";

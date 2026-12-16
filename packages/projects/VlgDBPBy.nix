@@ -206,6 +206,11 @@ let
             "file" = "primalmagick-neoforge-1.21.1-6.0.7.jar";
             "hash" = "sha512-kfV4+eeJgnX8xvwvR0oegZAeUesPC/8HTy8ndsnRGhjrB169njgb16/oBwg3dzNFp1Flj0jEvcRYscKsgIkx6g==";
         };
+        _s6FOVY1b = {
+            "id" = "s6FOVY1b";
+            "file" = "primalmagick-neoforge-26.1.2-7.0.0-beta.jar";
+            "hash" = "sha512-pbsuOW+jtmoF1b+zllWE4R3RHGZFsF7tRPJqPdJUTbX0bfb2To+49t9zp2lTEZ66AW8n4esNQbW+Wtz172yb3Q==";
+        };
     in {
         "U2WgnvVz" = _U2WgnvVz;
         "shrPkxZQ" = _shrPkxZQ;
@@ -248,6 +253,7 @@ let
         "UsFmjjO8" = _UsFmjjO8;
         "2L1L0a7S" = _2L1L0a7S;
         "zdRhg0nF" = _zdRhg0nF;
+        "s6FOVY1b" = _s6FOVY1b;
         "forge-1.18.2" = _shrPkxZQ;
         "forge-1.19" = _zc0ohgex;
         "forge-1.19.2" = _1FCNz8ou;
@@ -256,6 +262,7 @@ let
         "forge-1.20.4" = _7cw1oVxk;
         "forge-1.21.1" = _2L1L0a7S;
         "neoforge-1.21.1" = _zdRhg0nF;
+        "neoforge-26.1.2" = _s6FOVY1b;
         "pkg-2.1.1" = _U2WgnvVz;
         "pkg-2.1.2" = _shrPkxZQ;
         "pkg-3.0.0-beta" = _g0VlMa9U;
@@ -289,7 +296,8 @@ let
         "pkg-4.0.11" = _MHBGAvFU;
         "pkg-6.0.6" = _UsFmjjO8;
         "pkg-6.0.7" = _zdRhg0nF;
-        "default" = _zdRhg0nF;
+        "pkg-7.0.0-beta" = _s6FOVY1b;
+        "default" = _s6FOVY1b;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "primal-magick";

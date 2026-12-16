@@ -156,6 +156,21 @@ let
             "file" = "blueprint-1.21.1-8.2.2.jar";
             "hash" = "sha512-HNZCBirmsKG+pjUInPLaNOyxcbPOUZdmAKvfJUQ6j3LWxMyUuKzBRTPNbh/MPjG6ppAUwq7X5Qi/CXnZnbmd8w==";
         };
+        _TtklSsqo = {
+            "id" = "TtklSsqo";
+            "file" = "blueprint-1.21.1-8.2.3.jar";
+            "hash" = "sha512-wTjs8XLC0tQN5L2fBSmj95OI0zgfmod5uONBy2LVxq5Dm0jIFRd8D0/jIEjK1FDYi8UsDJNBQ3QA4F3RPlW9dg==";
+        };
+        _OAKZpEVW = {
+            "id" = "OAKZpEVW";
+            "file" = "blueprint-1.21.1-8.2.4.jar";
+            "hash" = "sha512-hKoA8Og7N1ynp+eoB0zpGQuRwCI4fpfxL30GjTqrsVvTemc+qr3/+c81jT52ML1WFPfmfc9pAwYWPO97MdDpig==";
+        };
+        _mXKFxfXV = {
+            "id" = "mXKFxfXV";
+            "file" = "blueprint-1.21.1-8.2.5.jar";
+            "hash" = "sha512-npiC47h66CF0NuH+KXBJdc6rcE9QYJKTohnkWME4UwVmB5/jKuBqOz8fVElqcfYPqwGOs1Q1z5S4eTjvBW2u4A==";
+        };
     in {
         "LeFEEsj6" = _LeFEEsj6;
         "SnLXbWe9" = _SnLXbWe9;
@@ -188,6 +203,9 @@ let
         "vMw0Zw38" = _vMw0Zw38;
         "V8XJpyQM" = _V8XJpyQM;
         "4uSapKaS" = _4uSapKaS;
+        "TtklSsqo" = _TtklSsqo;
+        "OAKZpEVW" = _OAKZpEVW;
+        "mXKFxfXV" = _mXKFxfXV;
         "forge-1.18.2" = _LeFEEsj6;
         "forge-1.19.2" = _SnLXbWe9;
         "forge-1.20.1" = _ZQKDh6gd;
@@ -196,7 +214,7 @@ let
         "forge-1.16.5" = _fEmF971j;
         "forge-1.17.1" = _L7ot1xtH;
         "neoforge-1.20.1" = _ZQKDh6gd;
-        "neoforge-1.21.1" = _4uSapKaS;
+        "neoforge-1.21.1" = _mXKFxfXV;
         "pkg-5.5.0" = _LeFEEsj6;
         "pkg-6.2.0" = _SnLXbWe9;
         "pkg-7.0.0" = _W7LnjQML;
@@ -227,7 +245,10 @@ let
         "pkg-7.1.5" = _ZQKDh6gd;
         "pkg-8.2.1" = _V8XJpyQM;
         "pkg-8.2.2" = _4uSapKaS;
-        "default" = _4uSapKaS;
+        "pkg-8.2.3" = _TtklSsqo;
+        "pkg-8.2.4" = _OAKZpEVW;
+        "pkg-8.2.5" = _mXKFxfXV;
+        "default" = _mXKFxfXV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blueprint";

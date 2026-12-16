@@ -326,6 +326,11 @@ let
             "file" = "Bedrock Stuff V1.12.2 Update 20.jar";
             "hash" = "sha512-7kgt/eS3ahevYfuMmfNFeXRTVcAEwjFvMOnXfHLBEWilvVpWObiow9hwaxFZgsQ5hhlGYbNSb7ZFjzRj/4x2Ow==";
         };
+        _uNrmYdCQ = {
+            "id" = "uNrmYdCQ";
+            "file" = "Bedrock Stuff V26.4 (Fabric) (Lite) Update 20.jar";
+            "hash" = "sha512-EP2X42pLeZS1Xf6qswkL88R6NMTYT2+4+cHg5pEyWCRIiuFtM4lx5WPe5DFJqjrpx/jQYsvRQU8GtvNcYMfblg==";
+        };
     in {
         "u1GUaUup" = _u1GUaUup;
         "MIi3ogov" = _MIi3ogov;
@@ -392,6 +397,7 @@ let
         "mSXcZORe" = _mSXcZORe;
         "FL7dfWvu" = _FL7dfWvu;
         "qOAHAINj" = _qOAHAINj;
+        "uNrmYdCQ" = _uNrmYdCQ;
         "forge-1.12.2" = _qOAHAINj;
         "forge-1.16.5" = _MIi3ogov;
         "forge-1.17.1" = _nXrFxZFU;
@@ -406,6 +412,7 @@ let
         "fabric-26.2" = _M6X1yuLn;
         "fabric-1.21.1" = _4BQiN5CO;
         "fabric-26.3" = _FL7dfWvu;
+        "fabric-26.4" = _uNrmYdCQ;
         "neoforge-1.20.1" = _j2yVAuEK;
         "neoforge-1.20.4" = _A2RBwXEd;
         "neoforge-1.20.6" = _6pKI3oup;
@@ -432,9 +439,9 @@ let
         "pkg-19.0" = _M6X1yuLn;
         "pkg-19.0_22" = _EDCYuxWt;
         "pkg-19.1_25" = _uEkwSu2y;
-        "pkg-20.0" = _FL7dfWvu;
+        "pkg-20.0" = _uNrmYdCQ;
         "pkg-20.0_15" = _qOAHAINj;
-        "default" = _qOAHAINj;
+        "default" = _uNrmYdCQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bedrock-stuff";

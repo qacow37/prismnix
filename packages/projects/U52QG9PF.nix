@@ -1056,6 +1056,11 @@ let
             "file" = "B - Simply Cozy 1.9.67.jar";
             "hash" = "sha512-iyO86qbZVvednddWGTPnDRoyx+pSicCAdBh/kdecZSHq/JEahAPNlfguBKr1e2uM5uYe0iIEe6WSnXLZkhQrPA==";
         };
+        _kDKXmxWo = {
+            "id" = "kDKXmxWo";
+            "file" = "B - Simply Cozy 1.9.68.jar";
+            "hash" = "sha512-9XsgQzAnk5HJOcpH6is4lR5KjDkRuo2nHCxBUTwAhB9q2u1AlVLJGI1X3QBWkR53YJLID8i2IlRmrqiHxJjGDw==";
+        };
     in {
         "LgYDkcho" = _LgYDkcho;
         "zLptarbN" = _zLptarbN;
@@ -1268,6 +1273,7 @@ let
         "PvCdt5XQ" = _PvCdt5XQ;
         "oAX3q3IO" = _oAX3q3IO;
         "wrupybc4" = _wrupybc4;
+        "kDKXmxWo" = _kDKXmxWo;
         "fabric-1.21" = _BLvmxHHN;
         "fabric-1.21.1" = _BLvmxHHN;
         "fabric-1.21.2" = _ikiX739m;
@@ -1280,6 +1286,7 @@ let
         "fabric-26.1.2" = _ObakYRPo;
         "fabric-26.2" = _sZ4iQ2G8;
         "fabric-26.3" = _wrupybc4;
+        "fabric-26.4" = _kDKXmxWo;
         "pkg-1.0.0" = _LgYDkcho;
         "pkg-1.0.1" = _zLptarbN;
         "pkg-1.0.2" = _ARFdz9md;
@@ -1490,7 +1497,8 @@ let
         "pkg-1.9.65" = _PvCdt5XQ;
         "pkg-1.9.66" = _oAX3q3IO;
         "pkg-1.9.67" = _wrupybc4;
-        "default" = _wrupybc4;
+        "pkg-1.9.68" = _kDKXmxWo;
+        "default" = _kDKXmxWo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simply-cozy";

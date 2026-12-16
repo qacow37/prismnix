@@ -56,6 +56,11 @@ let
             "file" = "SMP Basics 26.3 1.2.zip";
             "hash" = "sha512-k2K2Gmq+8U1X4sVAa81aLZzQBpqjEiYViHzVutwhDKfhcRCimXrPdkCqLaQkPFfIt0JyK6/DaLA0kAvvg9a2EQ==";
         };
+        _cQ4SbuQ0 = {
+            "id" = "cQ4SbuQ0";
+            "file" = "SMP Basics 26.4.zip";
+            "hash" = "sha512-KiUNBKJAY1YT+DA/ePw9mo5sVDETq1l7s0iSsJpqarCggFWFHf9t6/9R98jYn11+7jQR2glfFZugXi2JlPYnXQ==";
+        };
     in {
         "R52RNzQq" = _R52RNzQq;
         "tQbTziva" = _tQbTziva;
@@ -68,6 +73,7 @@ let
         "yp2ZXt2L" = _yp2ZXt2L;
         "pZ6px3wh" = _pZ6px3wh;
         "XBoSCUMg" = _XBoSCUMg;
+        "cQ4SbuQ0" = _cQ4SbuQ0;
         "minecraft-1.21" = _R52RNzQq;
         "minecraft-1.21.1" = _R52RNzQq;
         "minecraft-1.21.4" = _tQbTziva;
@@ -83,11 +89,13 @@ let
         "minecraft-26.1.2" = _AXLUxyzc;
         "minecraft-26.2" = _yp2ZXt2L;
         "minecraft-26.3" = _XBoSCUMg;
+        "minecraft-26.4" = _cQ4SbuQ0;
         "pkg-1.0" = _AXLUxyzc;
         "pkg-26.2" = _yp2ZXt2L;
         "pkg-26.3" = _pZ6px3wh;
         "pkg-1.2" = _XBoSCUMg;
-        "default" = _XBoSCUMg;
+        "pkg-26.4" = _cQ4SbuQ0;
+        "default" = _cQ4SbuQ0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smp-basics";

@@ -26,23 +26,31 @@ let
             "file" = "no-fire-and-lava-overlay-26.3.jar";
             "hash" = "sha512-PiYX5J6d/TlwKHp5hAfoHLJhPnIYsOJTwZP+ANeAcLbFmNnSdA/zlCP2IQnaX9vAFKQdss5CmGgT02Jkv8+wPA==";
         };
+        _sg1w3afB = {
+            "id" = "sg1w3afB";
+            "file" = "no-fire-and-lava-overlay_26.4.jar";
+            "hash" = "sha512-Vm6RaUBxXzCAF9iQAmisfpiL37jVKMIs3aWb+atapWUjUKkr/SHRYXewqnn8+t8YgqB5zM/8FeQkdt0WTHAfVA==";
+        };
     in {
         "4NTv9u2B" = _4NTv9u2B;
         "M6sCCYYn" = _M6sCCYYn;
         "IacOJ592" = _IacOJ592;
         "cjoH1VhU" = _cjoH1VhU;
         "QAK8jSPf" = _QAK8jSPf;
+        "sg1w3afB" = _sg1w3afB;
         "fabric-1.21.11" = _4NTv9u2B;
         "fabric-26.1" = _M6sCCYYn;
         "fabric-26.1.2" = _IacOJ592;
         "fabric-26.2" = _cjoH1VhU;
         "fabric-26.3" = _QAK8jSPf;
+        "fabric-26.4" = _sg1w3afB;
         "pkg-1.0.0" = _4NTv9u2B;
         "pkg-26.1" = _M6sCCYYn;
         "pkg-26.1.2" = _IacOJ592;
         "pkg-26.2" = _cjoH1VhU;
         "pkg-26.3" = _QAK8jSPf;
-        "default" = _QAK8jSPf;
+        "pkg-26.4" = _sg1w3afB;
+        "default" = _sg1w3afB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-fire-overlay-plus";

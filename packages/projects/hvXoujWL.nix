@@ -31,6 +31,16 @@ let
             "file" = "rains-random-blocks-1.2.0.jar";
             "hash" = "sha512-Dp1FjAkNLxD9jgM8e2G267b7iFjuR/YftHV2egPYidA5EjPtjSGWRCFLBXx1g4SQ7zXur37NilAeFdca5fMN4w==";
         };
+        _LQ7EA2GB = {
+            "id" = "LQ7EA2GB";
+            "file" = "Random Block Rain 1.3.0.zip";
+            "hash" = "sha512-m5H8+wfLfCM/hbn1Y1ngCjY+mcobMn57pr9ntG+Z6NFqwTLqj1p8sRLXMOuGNfsNPegFA3Pl2Vedf0kculRj5w==";
+        };
+        _QvoJnbtz = {
+            "id" = "QvoJnbtz";
+            "file" = "rains-random-blocks-1.3.0.jar";
+            "hash" = "sha512-hZRdTtvRkk0AJ5TiSLVbCVqmlDfPaTyOLzmJCW4Y3eqyYNiiOzEo6o1W8dBsI9BhEKBJQxsXcgz4yfUthZO5BQ==";
+        };
     in {
         "i3Ts1grP" = _i3Ts1grP;
         "2b3qK3BS" = _2b3qK3BS;
@@ -38,33 +48,41 @@ let
         "ZNE4EZtu" = _ZNE4EZtu;
         "BKejTOKl" = _BKejTOKl;
         "I5T451HM" = _I5T451HM;
+        "LQ7EA2GB" = _LQ7EA2GB;
+        "QvoJnbtz" = _QvoJnbtz;
         "datapack-26.1" = _v4S113Xb;
         "datapack-26.1.1" = _v4S113Xb;
         "datapack-26.1.2" = _v4S113Xb;
         "datapack-26.2" = _v4S113Xb;
         "datapack-26.3" = _BKejTOKl;
+        "datapack-26.4" = _LQ7EA2GB;
         "fabric-26.1" = _ZNE4EZtu;
         "fabric-26.1.1" = _ZNE4EZtu;
         "fabric-26.1.2" = _ZNE4EZtu;
         "fabric-26.2" = _ZNE4EZtu;
         "fabric-26.3" = _I5T451HM;
+        "fabric-26.4" = _QvoJnbtz;
         "forge-26.1" = _ZNE4EZtu;
         "forge-26.1.1" = _ZNE4EZtu;
         "forge-26.1.2" = _ZNE4EZtu;
         "forge-26.2" = _ZNE4EZtu;
         "forge-26.3" = _I5T451HM;
+        "forge-26.4" = _QvoJnbtz;
         "neoforge-26.1" = _ZNE4EZtu;
         "neoforge-26.1.1" = _ZNE4EZtu;
         "neoforge-26.1.2" = _ZNE4EZtu;
         "neoforge-26.2" = _ZNE4EZtu;
         "neoforge-26.3" = _I5T451HM;
+        "neoforge-26.4" = _QvoJnbtz;
         "pkg-1.0.0" = _i3Ts1grP;
         "pkg-1.0.0+mod" = _2b3qK3BS;
         "pkg-1.1.0" = _v4S113Xb;
         "pkg-1.1.0+mod" = _ZNE4EZtu;
         "pkg-1.2.0" = _BKejTOKl;
         "pkg-1.2.0+mod" = _I5T451HM;
-        "default" = _I5T451HM;
+        "pkg-1.3.0" = _LQ7EA2GB;
+        "pkg-1.3.0+mod" = _QvoJnbtz;
+        "default" = _QvoJnbtz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rains-random-blocks";

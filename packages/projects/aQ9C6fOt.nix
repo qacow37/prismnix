@@ -111,6 +111,31 @@ let
             "file" = "security-26.3-0.1.7-alpha.jar";
             "hash" = "sha512-X8jgqg1klxcPLxxuxAA9dZSoU858TGF9/SqZ8dUeJnKc05xkqhjL4EBQuZ1gvdhaSX3qFRH3jgjc/MKjZgcD5g==";
         };
+        _qHA6LvHo = {
+            "id" = "qHA6LvHo";
+            "file" = "security-1.20.1-0.2.0.jar";
+            "hash" = "sha512-3ENYtMkaiMkcNrLpUbgse4TChUugmSUXUgHGfrUvbAYf7B0SiziVZyCEUN0xeuWrubDD96Y9t5gNWjFzvZ6G9A==";
+        };
+        _X5mFrl9F = {
+            "id" = "X5mFrl9F";
+            "file" = "security-1.21.1-0.2.0.jar";
+            "hash" = "sha512-rA1VSJogrrFthEd5bCk1Ln9qxugrUi0ToCgQZWm5Zc6krUVSWLDyTQxuIRoULBkGKPc8B1tGAJDwUdS88KLlFQ==";
+        };
+        _9IOYIr2B = {
+            "id" = "9IOYIr2B";
+            "file" = "security-1.21.4-0.2.0.jar";
+            "hash" = "sha512-8pLTDRqfSgpwmwTX/vRRI7ITzE4iYqhKJDQEGh59cc2bm5D4S7pXZd0yCBdwOvvlB1/Nm0nAdXEdy+e/NpE3NA==";
+        };
+        _wfl01dEq = {
+            "id" = "wfl01dEq";
+            "file" = "security-1.21.11-0.2.0.jar";
+            "hash" = "sha512-ApWobARCI8RX+q8o/6diYApkQx3ZHMdHE0gxOiVFnFDqV2irnhYxFb8isniriPZx8xTqSGrFgdHHIyVZjdrkZw==";
+        };
+        _y0XhOpPa = {
+            "id" = "y0XhOpPa";
+            "file" = "security-26.3-0.2.0.jar";
+            "hash" = "sha512-psXForGZGezJdEPTxJgp33OroNoP/qfrLbNR9F51yUnpe2RB+CTNjMokfvz2fDWnaEQVCyrDeAUGa8xr6YWcaw==";
+        };
     in {
         "AekjXef5" = _AekjXef5;
         "Yl07HXOv" = _Yl07HXOv;
@@ -134,11 +159,16 @@ let
         "z0jqamYb" = _z0jqamYb;
         "IXzdUQvn" = _IXzdUQvn;
         "uc8skVyB" = _uc8skVyB;
-        "fabric-1.21.4" = _shX5oe9J;
-        "fabric-1.20.1" = _z0jqamYb;
-        "fabric-1.21.1" = _UTeboaOX;
-        "fabric-1.21.11" = _IXzdUQvn;
-        "fabric-26.3" = _uc8skVyB;
+        "qHA6LvHo" = _qHA6LvHo;
+        "X5mFrl9F" = _X5mFrl9F;
+        "9IOYIr2B" = _9IOYIr2B;
+        "wfl01dEq" = _wfl01dEq;
+        "y0XhOpPa" = _y0XhOpPa;
+        "fabric-1.21.4" = _9IOYIr2B;
+        "fabric-1.20.1" = _qHA6LvHo;
+        "fabric-1.21.1" = _X5mFrl9F;
+        "fabric-1.21.11" = _wfl01dEq;
+        "fabric-26.3" = _y0XhOpPa;
         "pkg-1.21.4-0.1.0" = _AekjXef5;
         "pkg-1.21.4-0.1.1" = _Yl07HXOv;
         "pkg-1.21.4-0.1.2" = _ityr5Rft;
@@ -161,7 +191,12 @@ let
         "pkg-1.20.1-0.1.7" = _z0jqamYb;
         "pkg-1.21.11-0.1.7-alpha" = _IXzdUQvn;
         "pkg-26.3-0.1.7-alpha" = _uc8skVyB;
-        "default" = _uc8skVyB;
+        "pkg-1.20.1-0.2.0" = _qHA6LvHo;
+        "pkg-1.21.1-0.2.0" = _X5mFrl9F;
+        "pkg-1.21.4-0.2.0" = _9IOYIr2B;
+        "pkg-1.21.11-0.2.0" = _wfl01dEq;
+        "pkg-26.3-0.2.0" = _y0XhOpPa;
+        "default" = _y0XhOpPa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "security";

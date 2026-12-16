@@ -531,6 +531,21 @@ let
             "file" = "Saros-Player-Ragdoll-Forge-26.3-2.0.9.jar";
             "hash" = "sha512-K2QSx6xE167Ey2bKPBA8Wxv1MQtX+PMqpMHBddiIBsgFcIZlpYfzsmlGxxIJwA+lHapFZmLLrq4TUzXK27sldw==";
         };
+        _BK9s4rQu = {
+            "id" = "BK9s4rQu";
+            "file" = "Saros-Player-Ragdoll-Fabric-26.4-2.0.7.jar";
+            "hash" = "sha512-Sv0rDaz0LoH1Vq8yzCJwduOgGHsEaLbTHytiSGl6cXZmx6+U41H+b4J4tTB5IcGuAqvh9ZR5SA9yB6k98K9VJA==";
+        };
+        _CenVdHAF = {
+            "id" = "CenVdHAF";
+            "file" = "Saros-Player-Ragdoll-Forge-26.4-2.0.9.jar";
+            "hash" = "sha512-OHWa2NBUVB7VeDNv/XqOGFbvTpQi93UhNwgzxvc+dqnAoOnLDaeEyDwzwnG59TY3UDBZ8qC+NPM/esx7u3AizA==";
+        };
+        _UdHPA7zI = {
+            "id" = "UdHPA7zI";
+            "file" = "Saros-Player-Ragdoll-NeoForge-26.4-2.0.8.jar";
+            "hash" = "sha512-A0uSl8/mlUH71fvMzSu7Fwltxw7dB3YmPoOJ+RClAXmrB6Rd1Ggh+kUvIV+IXZ/qpFpRb3d4CYgPKkxIc2BZAw==";
+        };
     in {
         "IhjTUwDd" = _IhjTUwDd;
         "Wdv8jSVo" = _Wdv8jSVo;
@@ -638,6 +653,9 @@ let
         "rO4TGs96" = _rO4TGs96;
         "i4lL25Gc" = _i4lL25Gc;
         "wuJbykTW" = _wuJbykTW;
+        "BK9s4rQu" = _BK9s4rQu;
+        "CenVdHAF" = _CenVdHAF;
+        "UdHPA7zI" = _UdHPA7zI;
         "forge-1.12.2" = _pfEuwKyt;
         "forge-1.20.1" = _iUD5Rg4B;
         "forge-1.21.1" = _bkJobmPe;
@@ -646,6 +664,7 @@ let
         "forge-26.1" = _zzydmMrM;
         "forge-26.2" = _nc3Ekt9F;
         "forge-26.3" = _wuJbykTW;
+        "forge-26.4" = _CenVdHAF;
         "neoforge-1.20.1" = _iUD5Rg4B;
         "neoforge-1.21.1" = _JOe6biTu;
         "neoforge-1.21.4" = _Pu7NdBZN;
@@ -653,6 +672,7 @@ let
         "neoforge-26.1" = _Cy4n3v7Q;
         "neoforge-26.2" = _NjH9LKFy;
         "neoforge-26.3" = _i4lL25Gc;
+        "neoforge-26.4" = _UdHPA7zI;
         "fabric-1.20.1" = _LKrQM6BP;
         "fabric-1.21.1" = _nUK93zS4;
         "fabric-1.21.4" = _1TQlfm78;
@@ -660,6 +680,7 @@ let
         "fabric-26.1" = _Wmhb8Flh;
         "fabric-26.2" = _ihiG2W2f;
         "fabric-26.3" = _rO4TGs96;
+        "fabric-26.4" = _BK9s4rQu;
         "pkg-1.6" = _IhjTUwDd;
         "pkg-1.7" = _Wdv8jSVo;
         "pkg-1.8" = _i5NsX3tm;
@@ -712,10 +733,11 @@ let
         "pkg-2.0.5-1.20.1" = _bh41UNQJ;
         "pkg-2.0.6" = _ihiG2W2f;
         "pkg-2.0.5" = _ac2j7t11;
-        "pkg-2.0.7" = _rO4TGs96;
-        "pkg-2.0.8" = _i4lL25Gc;
+        "pkg-2.0.7" = _BK9s4rQu;
+        "pkg-2.0.8" = _UdHPA7zI;
         "pkg-2.0.9-forge-26.3" = _wuJbykTW;
-        "default" = _wuJbykTW;
+        "pkg-2.0.9" = _CenVdHAF;
+        "default" = _UdHPA7zI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-player-ragdoll";

@@ -311,6 +311,16 @@ let
             "file" = "speedometer-fabric-6.2.2.1_1.21.1.jar";
             "hash" = "sha512-Jr1nxqATfznkf6qXxn3rday8LdLzLnoz5dhFHNpGi0cE6MUpZZkF/ZD/XmE8Y5r1K7ghUAFUw/5KhC3vTXjfKg==";
         };
+        _yT4ZGt69 = {
+            "id" = "yT4ZGt69";
+            "file" = "speedometer-neoforge-6.4.7_26.4.jar";
+            "hash" = "sha512-irOc85dGevFt/QP+qs7hBnA0MyTtahDc4pBbBg22DO26TzZNgqtkTZOKMV6F7sE8GCLZz/8K7abUSY8r1eER0Q==";
+        };
+        _sA5AsQ11 = {
+            "id" = "sA5AsQ11";
+            "file" = "speedometer-fabric-6.4.7_26.4.jar";
+            "hash" = "sha512-NPP6gD1SPMuq1F1fK9xwCpJoIP6QBCnrh0lsajOitVL5L/1J9Bd7LluHiGMAm/D4nkCgcaKYYqHE5a0DEWdIAA==";
+        };
     in {
         "gRuVMbWw" = _gRuVMbWw;
         "kcucTUTE" = _kcucTUTE;
@@ -374,6 +384,8 @@ let
         "n4PR7wGH" = _n4PR7wGH;
         "oEpwY9Z0" = _oEpwY9Z0;
         "z0KMyqYE" = _z0KMyqYE;
+        "yT4ZGt69" = _yT4ZGt69;
+        "sA5AsQ11" = _sA5AsQ11;
         "fabric-1.20" = _XC63Tx60;
         "fabric-1.20.1" = _XC63Tx60;
         "fabric-1.20.2" = _XC63Tx60;
@@ -401,7 +413,8 @@ let
         "fabric-26.1.1" = _3V7Hve6z;
         "fabric-26.1.2" = _3V7Hve6z;
         "fabric-26.2" = _HdAbbSGg;
-        "fabric-26.3" = _n4PR7wGH;
+        "fabric-26.3" = _sA5AsQ11;
+        "fabric-26.4" = _sA5AsQ11;
         "forge-1.20" = _clZR3yTQ;
         "forge-1.20.1" = _clZR3yTQ;
         "forge-1.20.2" = _clZR3yTQ;
@@ -424,7 +437,8 @@ let
         "neoforge-1.21.11" = _ahaFEy4e;
         "neoforge-26.1.2" = _IPNJEsO4;
         "neoforge-26.2" = _gC8ykr4T;
-        "neoforge-26.3" = _eY18qLqR;
+        "neoforge-26.3" = _yT4ZGt69;
+        "neoforge-26.4" = _yT4ZGt69;
         "pkg-1.0" = _kcucTUTE;
         "pkg-2.0" = _7YtVaZha;
         "pkg-3.0" = _jPhWQF2p;
@@ -454,7 +468,8 @@ let
         "pkg-6.4.6-beta" = _tvaDDND6;
         "pkg-6.4.6" = _n4PR7wGH;
         "pkg-6.2.2.1" = _z0KMyqYE;
-        "default" = _z0KMyqYE;
+        "pkg-6.4.7" = _sA5AsQ11;
+        "default" = _sA5AsQ11;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "speedometer";

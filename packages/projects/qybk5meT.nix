@@ -131,6 +131,11 @@ let
             "file" = "vaultmapper-1.11.jar";
             "hash" = "sha512-iaL7n+dhWtUD2NiNpDyM9V8TXOtBAD1uFZHQpItPGsX9sbhksUuYwn53ls4kYdwAPYD7hSE4W9Gn+UKXPlF0fQ==";
         };
+        _SaNkn6nI = {
+            "id" = "SaNkn6nI";
+            "file" = "vaultmapper-1.12.jar";
+            "hash" = "sha512-3GPrNyuH2AphEQQSgQzt1IvJKnVxapzBbBn8rmRIp3AhAC0fOinxuh+JwAgPa7EeUDwzeSFdxViFQraw2lBqLg==";
+        };
     in {
         "ZC7iWPOK" = _ZC7iWPOK;
         "m64COXM0" = _m64COXM0;
@@ -158,7 +163,8 @@ let
         "yT44wFyK" = _yT44wFyK;
         "n3p0me5O" = _n3p0me5O;
         "sW1t7itm" = _sW1t7itm;
-        "forge-1.18.2" = _sW1t7itm;
+        "SaNkn6nI" = _SaNkn6nI;
+        "forge-1.18.2" = _SaNkn6nI;
         "pkg-1.0" = _ZC7iWPOK;
         "pkg-1.1" = _m64COXM0;
         "pkg-1.1.1" = _dE4cyu1U;
@@ -185,7 +191,8 @@ let
         "pkg-1.10" = _yT44wFyK;
         "pkg-1.10.1" = _n3p0me5O;
         "pkg-1.11" = _sW1t7itm;
-        "default" = _sW1t7itm;
+        "pkg-1.12" = _SaNkn6nI;
+        "default" = _SaNkn6nI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vaultmapper";

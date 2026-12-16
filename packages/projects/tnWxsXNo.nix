@@ -76,6 +76,11 @@ let
             "file" = "Enhanced Mobs Datapack 1.0.1.zip";
             "hash" = "sha512-zazoDqg+dytK8cBs3javceTDAedGUr43xD4N1X2+qg1aK+fgnhe9KUA2QXY8zCj5VKnQxn/fo0hVd+mWjzlp2A==";
         };
+        _hPUE7lZd = {
+            "id" = "hPUE7lZd";
+            "file" = "enhanced-mobs-1.0.1.jar";
+            "hash" = "sha512-Zrbc+0pOn6erRSe+wySsDjRM+iJZxNaH5tnTEBLYAjbIi5ykXNnKbj/RsPj2lcobyhf9zlk4h8tZ4qb1rHwuiw==";
+        };
     in {
         "2PUap21r" = _2PUap21r;
         "rvllvhGN" = _rvllvhGN;
@@ -92,6 +97,7 @@ let
         "QPnyJsPg" = _QPnyJsPg;
         "8iACUjON" = _8iACUjON;
         "2byAZSfR" = _2byAZSfR;
+        "hPUE7lZd" = _hPUE7lZd;
         "datapack-1.21.2" = _BuL2PiyY;
         "datapack-1.21.3" = _BuL2PiyY;
         "datapack-1.21.4" = _BuL2PiyY;
@@ -125,6 +131,8 @@ let
         "fabric-26.1.1" = _8iACUjON;
         "fabric-26.1.2" = _8iACUjON;
         "fabric-26.2" = _8iACUjON;
+        "fabric-26.3" = _hPUE7lZd;
+        "fabric-26.4" = _hPUE7lZd;
         "forge-1.21.3" = _8iACUjON;
         "forge-1.21.4" = _8iACUjON;
         "forge-1.21.5" = _8iACUjON;
@@ -141,6 +149,8 @@ let
         "forge-26.1.1" = _8iACUjON;
         "forge-26.1.2" = _8iACUjON;
         "forge-26.2" = _8iACUjON;
+        "forge-26.3" = _hPUE7lZd;
+        "forge-26.4" = _hPUE7lZd;
         "neoforge-1.21.3" = _8iACUjON;
         "neoforge-1.21.4" = _8iACUjON;
         "neoforge-1.21.5" = _8iACUjON;
@@ -157,6 +167,8 @@ let
         "neoforge-26.1.1" = _8iACUjON;
         "neoforge-26.1.2" = _8iACUjON;
         "neoforge-26.2" = _8iACUjON;
+        "neoforge-26.3" = _hPUE7lZd;
+        "neoforge-26.4" = _hPUE7lZd;
         "quilt-1.21.3" = _8iACUjON;
         "quilt-1.21.4" = _8iACUjON;
         "quilt-1.21.5" = _8iACUjON;
@@ -173,11 +185,13 @@ let
         "quilt-26.1.1" = _8iACUjON;
         "quilt-26.1.2" = _8iACUjON;
         "quilt-26.2" = _8iACUjON;
+        "quilt-26.3" = _hPUE7lZd;
+        "quilt-26.4" = _hPUE7lZd;
         "pkg-1.0" = _xcDE6Mor;
         "pkg-1.0+mod" = _LbB7Zc3x;
         "pkg-1.0.1" = _2byAZSfR;
-        "pkg-1.0.1+mod" = _8iACUjON;
-        "default" = _2byAZSfR;
+        "pkg-1.0.1+mod" = _hPUE7lZd;
+        "default" = _hPUE7lZd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhanced-mobs";

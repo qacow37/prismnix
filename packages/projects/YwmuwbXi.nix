@@ -141,6 +141,11 @@ let
             "file" = "goety_cataclysm-1.20-1.9.3.jar";
             "hash" = "sha512-tdy7PFskqxXX5o5msIj58rQ6iUSRexj8dnmMVLLDAS2qhk/mTGvS0hdeebUPTFw3xth7x5Nvqfa6Bj2rGfcQ3w==";
         };
+        _fN1kOqLQ = {
+            "id" = "fN1kOqLQ";
+            "file" = "goety_cataclysm-1.21.1-1.8.5.jar";
+            "hash" = "sha512-CcE+fdUanlNLioto5NPW/8bcAbgqCe79FMeveNsVYYAiB4vuhBDZScvY+oQhwt6ony5eU0/3GgzYYnwxbumaxw==";
+        };
     in {
         "NO2qTFYZ" = _NO2qTFYZ;
         "YR2AMAdQ" = _YR2AMAdQ;
@@ -170,6 +175,7 @@ let
         "gv1JY0TU" = _gv1JY0TU;
         "4nCuHl2s" = _4nCuHl2s;
         "zZceS24H" = _zZceS24H;
+        "fN1kOqLQ" = _fN1kOqLQ;
         "forge-1.20.1" = _zZceS24H;
         "forge-1.20" = _c9aQvEX9;
         "forge-1.20.2" = _c9aQvEX9;
@@ -184,7 +190,7 @@ let
         "neoforge-1.20.4" = _c9aQvEX9;
         "neoforge-1.20.5" = _c9aQvEX9;
         "neoforge-1.20.6" = _c9aQvEX9;
-        "neoforge-1.21.1" = _gv1JY0TU;
+        "neoforge-1.21.1" = _fN1kOqLQ;
         "pkg-1.20-1.0.0" = _NO2qTFYZ;
         "pkg-1.20-1.0.1" = _YR2AMAdQ;
         "pkg-1.20-1.1.0" = _vKYS7rTq;
@@ -213,7 +219,8 @@ let
         "pkg-1.21.1-1.9.0" = _gv1JY0TU;
         "pkg-1.20-1.9.2" = _4nCuHl2s;
         "pkg-1.20-1.9.3" = _zZceS24H;
-        "default" = _zZceS24H;
+        "pkg-1.21.1-1.9.3" = _fN1kOqLQ;
+        "default" = _fN1kOqLQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "goety-cataclysm";

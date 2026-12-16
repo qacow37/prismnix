@@ -36,6 +36,11 @@ let
             "file" = "veil_bonk-1.21.1-0.3.3-neoforge.jar";
             "hash" = "sha512-PK95LBMUH9JUWIzh/PgItz9J0Q729ETfiP/Gx3h+Txlb+8P0RixV5YBpkSgPyCUL4oP4GWMPwKliO6ljJvBq1w==";
         };
+        _WLqv0cLZ = {
+            "id" = "WLqv0cLZ";
+            "file" = "veil_bonk-1.21.1-0.3.4-neoforge.jar";
+            "hash" = "sha512-lC+JWqswU9QusuzRoXIgeFvesUKFhAOH4Gqo9OJsheB2nGdSPZPGgiSb3AB4gIUWKurNBq13hWSz7X66NeLbiA==";
+        };
     in {
         "KXK9lNka" = _KXK9lNka;
         "Z4t2lET3" = _Z4t2lET3;
@@ -44,14 +49,16 @@ let
         "ZVa9uTPW" = _ZVa9uTPW;
         "qc0dkIux" = _qc0dkIux;
         "ETZEjXZe" = _ETZEjXZe;
-        "neoforge-1.21.1" = _ETZEjXZe;
+        "WLqv0cLZ" = _WLqv0cLZ;
+        "neoforge-1.21.1" = _WLqv0cLZ;
         "pkg-1.21.1-0.1.0" = _KXK9lNka;
         "pkg-1.21.1-0.2.0" = _MMq9GhF4;
         "pkg-1.21.1-0.3.0" = _KJPelgxH;
         "pkg-1.21.1-0.3.1" = _ZVa9uTPW;
         "pkg-1.21.1-0.3.2" = _qc0dkIux;
         "pkg-1.21.1-0.3.3" = _ETZEjXZe;
-        "default" = _ETZEjXZe;
+        "pkg-1.21.1-0.3.4" = _WLqv0cLZ;
+        "default" = _WLqv0cLZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "veil-bonk";

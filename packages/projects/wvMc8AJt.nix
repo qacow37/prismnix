@@ -1066,6 +1066,11 @@ let
             "file" = "lightmanscurrency-26.1-1.0.0.5.jar";
             "hash" = "sha512-UijuSVwzPUxkaSyT+brHrvJo5wNPLUzGNgPLNPLRFlLuCUMYYUeAbs1uG2/IIyKIBr/HYCf35mlxhZVTaj4gPA==";
         };
+        _i2oyOoKI = {
+            "id" = "i2oyOoKI";
+            "file" = "lightmanscurrency-26.1-1.0.0.6.jar";
+            "hash" = "sha512-HtGWf9gnJeokO/i+Z+o4J9KqBu+24y8Kc1AE+oQ1deEtiwGLDgZQnKVa5TrajZzvxha3pkdCv3tomb0Fvn9dEA==";
+        };
     in {
         "B1yzWxQG" = _B1yzWxQG;
         "d8dgqev2" = _d8dgqev2;
@@ -1280,6 +1285,7 @@ let
         "FxwSIokq" = _FxwSIokq;
         "75eoqoZA" = _75eoqoZA;
         "y32siVt8" = _y32siVt8;
+        "i2oyOoKI" = _i2oyOoKI;
         "forge-1.20.1" = _CmqiNDe3;
         "forge-1.19.2" = _M1xoIF0K;
         "forge-1.18.2" = _6Er7kfoX;
@@ -1297,7 +1303,7 @@ let
         "neoforge-1.21.2" = _hGUDQdy6;
         "neoforge-26.1" = _2LuNnzOP;
         "neoforge-26.1.1" = _2LuNnzOP;
-        "neoforge-26.1.2" = _y32siVt8;
+        "neoforge-26.1.2" = _i2oyOoKI;
         "pkg-1.20.1-2.2.1.1" = _B1yzWxQG;
         "pkg-1.19.2-2.2.1.1" = _d8dgqev2;
         "pkg-1.19.2-2.2.1.2" = _Pb9PhbAZ;
@@ -1511,7 +1517,8 @@ let
         "pkg-26.1-1.0.0.3" = _FxwSIokq;
         "pkg-26.1-1.0.0.4" = _75eoqoZA;
         "pkg-26.1-1.0.0.5" = _y32siVt8;
-        "default" = _y32siVt8;
+        "pkg-26.1-1.0.0.6" = _i2oyOoKI;
+        "default" = _i2oyOoKI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lightmans-currency";

@@ -556,6 +556,11 @@ let
             "file" = "ServerReplay-3.6.0+26.3.jar";
             "hash" = "sha512-F+LojRJ31B/mtEfCMGPu5z2TmxSHnDihKkRPvObEGAQFZgqxiyXRVYwEkM2gPen91aFB1Fm334Uf/eDyKPETuw==";
         };
+        _IfTlevHl = {
+            "id" = "IfTlevHl";
+            "file" = "ServerReplay-3.7.0+26.4.jar";
+            "hash" = "sha512-tnmtloSkKF/5v+dBj9z+ylsyWQMHP8sUvgyl52EE45m+5AvQQ3d/PtPRUVOFlTb4HYSkJScCNbI6qrqdXTCbyA==";
+        };
     in {
         "npITsdZf" = _npITsdZf;
         "sft86ANm" = _sft86ANm;
@@ -668,6 +673,7 @@ let
         "TGUAJcTJ" = _TGUAJcTJ;
         "rCmC09FF" = _rCmC09FF;
         "ly1yAeRN" = _ly1yAeRN;
+        "IfTlevHl" = _IfTlevHl;
         "fabric-1.20.4" = _HQ3ygzoF;
         "fabric-1.20.2" = _VNDE8KPI;
         "fabric-1.20.1" = _vlJUpYqQ;
@@ -695,6 +701,7 @@ let
         "fabric-26.1.2" = _FHOXeRDk;
         "fabric-26.2" = _czoujDEC;
         "fabric-26.3" = _ly1yAeRN;
+        "fabric-26.4" = _IfTlevHl;
         "pkg-1.0.3+mc1.20.4" = _npITsdZf;
         "pkg-1.0.3+mc1.20.2" = _sft86ANm;
         "pkg-1.0.3+mc1.20.1" = _CefR8OH6;
@@ -806,7 +813,8 @@ let
         "pkg-3.6.0-beta.2+26.3" = _TGUAJcTJ;
         "pkg-3.6.0-beta.5+26.3" = _rCmC09FF;
         "pkg-3.6.0+26.3" = _ly1yAeRN;
-        "default" = _ly1yAeRN;
+        "pkg-3.7.0+26.4" = _IfTlevHl;
+        "default" = _IfTlevHl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "server-replay";

@@ -31,6 +31,11 @@ let
             "file" = "ar1-animated-typing-2.0.2.jar";
             "hash" = "sha512-xrw7C80e4sYkedmd22FN+ZnTu470n4xWYN92nSIKO09HjrKakc9phrcZRsRUPMOCMM8TX0o54khOBH8LDo4oXg==";
         };
+        _eicxxs8q = {
+            "id" = "eicxxs8q";
+            "file" = "ar1-animated-typing-2.0.3.jar";
+            "hash" = "sha512-dojQHNwtavMP4M+MyHFXClgZ9ASK/+23pR8l7quOMJwGkOFhuDbftHp2VSESqO5tws/4v2ZXXzm+V8FRKhDdMg==";
+        };
     in {
         "HwoK75EC" = _HwoK75EC;
         "6KAX4J4e" = _6KAX4J4e;
@@ -38,18 +43,21 @@ let
         "GahtXeIB" = _GahtXeIB;
         "4OGvHMnN" = _4OGvHMnN;
         "YLgvTrIw" = _YLgvTrIw;
+        "eicxxs8q" = _eicxxs8q;
         "fabric-26.2" = _GahtXeIB;
         "fabric-26.3" = _4OGvHMnN;
         "fabric-26.1" = _YLgvTrIw;
         "fabric-26.1.1" = _YLgvTrIw;
         "fabric-26.1.2" = _YLgvTrIw;
+        "fabric-26.4" = _eicxxs8q;
         "pkg-1.0.0" = _HwoK75EC;
         "pkg-1.0.1" = _6KAX4J4e;
         "pkg-1.0.2" = _l7AxHmyW;
         "pkg-2.0.0" = _GahtXeIB;
         "pkg-2.0.1" = _4OGvHMnN;
         "pkg-2.0.2" = _YLgvTrIw;
-        "default" = _YLgvTrIw;
+        "pkg-2.0.3" = _eicxxs8q;
+        "default" = _eicxxs8q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ar1-animated-typing";

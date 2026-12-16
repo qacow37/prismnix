@@ -36,6 +36,11 @@ let
             "file" = "riptideshieldfix-1.1.0+26.3+A.jar";
             "hash" = "sha512-VPDxMfJaAOivR8C+8zgmvqO1evGtBIGr9iI0MAzuJR36wE3FotR9G+vQZWs7vZyd6DSFxUmamcCmhVOhix0o4Q==";
         };
+        _yczpUtyr = {
+            "id" = "yczpUtyr";
+            "file" = "riptideshieldfix-1.1.0+26.3+B.jar";
+            "hash" = "sha512-++ndnq7CNt8AqlIDvmSdRwvQRfRLOniWtnCbm3Tw7WVVgMSHdS8TVtQKmouocwZPNXtTQ6MqUFWjHZwjqIVmMA==";
+        };
     in {
         "Pl44fZg7" = _Pl44fZg7;
         "6bMHoQ58" = _6bMHoQ58;
@@ -44,6 +49,7 @@ let
         "Sjg0p7mh" = _Sjg0p7mh;
         "x7TzUl6A" = _x7TzUl6A;
         "nCFiP3sX" = _nCFiP3sX;
+        "yczpUtyr" = _yczpUtyr;
         "fabric-1.21" = _Oue4SgZI;
         "fabric-1.21.1" = _Oue4SgZI;
         "fabric-1.21.2" = _Oue4SgZI;
@@ -67,7 +73,8 @@ let
         "fabric-1.20.3" = _Sjg0p7mh;
         "fabric-1.20.4" = _Sjg0p7mh;
         "fabric-26.2" = _x7TzUl6A;
-        "fabric-26.3" = _nCFiP3sX;
+        "fabric-26.3" = _yczpUtyr;
+        "fabric-26.4" = _yczpUtyr;
         "quilt-1.21" = _Oue4SgZI;
         "quilt-1.21.1" = _Oue4SgZI;
         "quilt-1.21.2" = _Oue4SgZI;
@@ -91,7 +98,8 @@ let
         "quilt-1.20.3" = _Sjg0p7mh;
         "quilt-1.20.4" = _Sjg0p7mh;
         "quilt-26.2" = _x7TzUl6A;
-        "quilt-26.3" = _nCFiP3sX;
+        "quilt-26.3" = _yczpUtyr;
+        "quilt-26.4" = _yczpUtyr;
         "pkg-1.0.0" = _Pl44fZg7;
         "pkg-1.0.1" = _6bMHoQ58;
         "pkg-1.1.0+26.1+A" = _aHsT7aoQ;
@@ -99,7 +107,8 @@ let
         "pkg-1.1.0+1.20+A" = _Sjg0p7mh;
         "pkg-1.1.0+26.2+A" = _x7TzUl6A;
         "pkg-1.1.0+26.3+A" = _nCFiP3sX;
-        "default" = _nCFiP3sX;
+        "pkg-1.1.0+26.3+B" = _yczpUtyr;
+        "default" = _yczpUtyr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "riptide-shield-fix";

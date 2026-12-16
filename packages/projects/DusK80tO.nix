@@ -241,6 +241,16 @@ let
             "file" = "easybrewing-fabric-26.1.2-26.1.2.3.jar";
             "hash" = "sha512-Ejdd7Duhbr6PSjESJBO3Yjyq48+Et2Xf8Tl3ozzVzYKaHsBzWR//LUn1tlS6OO2nZzIA2FlOq2A2H2/F2Xdf4A==";
         };
+        _YyJFlCBo = {
+            "id" = "YyJFlCBo";
+            "file" = "easybrewing-neoforge-26.4-26.4.0.0.jar";
+            "hash" = "sha512-zplAfPlCJEeVK9JX/LyVEh1Z1xtS8MgbtjnPY8sXLGpeFXraOxUkFLy8hn5QIwCqYbi/YHmPJrCXeH4EMtC3Mg==";
+        };
+        _AO6cMPZm = {
+            "id" = "AO6cMPZm";
+            "file" = "easybrewing-fabric-26.4-26.4.0.0.jar";
+            "hash" = "sha512-JNp+IoGogep55Gr5uprbQTZZR8ulUJ4+rSwaZQ9eOYYoazgAerBu4cI4y3fyMiDXHX7j8GKsI32JUI2U6QYptA==";
+        };
     in {
         "KRW0DZfS" = _KRW0DZfS;
         "TYwgpRlB" = _TYwgpRlB;
@@ -290,6 +300,8 @@ let
         "MTO5WQK8" = _MTO5WQK8;
         "FMkSGybp" = _FMkSGybp;
         "kePrKVxt" = _kePrKVxt;
+        "YyJFlCBo" = _YyJFlCBo;
+        "AO6cMPZm" = _AO6cMPZm;
         "neoforge-1.21.1" = _cWb5uNbt;
         "neoforge-1.21.11" = _JrBiNJcw;
         "neoforge-26.1" = _F5X54bro;
@@ -297,6 +309,7 @@ let
         "neoforge-26.1.2" = _FMkSGybp;
         "neoforge-26.2" = _9EIhbyjE;
         "neoforge-26.3" = _5juOzn93;
+        "neoforge-26.4" = _YyJFlCBo;
         "fabric-1.21.1" = _lSFLsNbK;
         "fabric-1.21.11" = _dQLIJJq2;
         "fabric-1.20.1" = _3gYaFPD4;
@@ -306,6 +319,7 @@ let
         "fabric-26.1.2" = _kePrKVxt;
         "fabric-26.2" = _MTO5WQK8;
         "fabric-26.3" = _sRjcpWBU;
+        "fabric-26.4" = _AO6cMPZm;
         "forge-1.21.11" = _gUB10lCP;
         "forge-1.20.1" = _8tGPY95O;
         "pkg-1.0.0+1.21.1-neoforge" = _KRW0DZfS;
@@ -348,7 +362,8 @@ let
         "pkg-26.3.0.1" = _sRjcpWBU;
         "pkg-26.2.0.1" = _MTO5WQK8;
         "pkg-26.1.2.3" = _kePrKVxt;
-        "default" = _kePrKVxt;
+        "pkg-26.4.0.0" = _AO6cMPZm;
+        "default" = _AO6cMPZm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-brewing";

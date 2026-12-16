@@ -51,6 +51,11 @@ let
             "file" = "overpressure-0.1.7.4.jar";
             "hash" = "sha512-Vs46HShPY9+rRBqwajZZI5WNIxPF/fXTONeH5+CpBFPkvGj3brGDBYalPfMS+YwnkUuxDGxWNG5e1hnlcyZsow==";
         };
+        _D1QXoCCP = {
+            "id" = "D1QXoCCP";
+            "file" = "overpressure-0.1.7.5-pre.1.jar";
+            "hash" = "sha512-sL78y7dpZpR33dbRl+ErLySxhEA+FiPR9Lg3Q+W7rlZkvmOSrMo8byfTqd6Pi5ZMhA4g3V0ZbKZl5jGCPM4nrA==";
+        };
     in {
         "63xSZkRH" = _63xSZkRH;
         "ImJ1b8od" = _ImJ1b8od;
@@ -62,7 +67,8 @@ let
         "Hftms19q" = _Hftms19q;
         "Ol16Dd12" = _Ol16Dd12;
         "s0DcXhza" = _s0DcXhza;
-        "neoforge-1.21.1" = _s0DcXhza;
+        "D1QXoCCP" = _D1QXoCCP;
+        "neoforge-1.21.1" = _D1QXoCCP;
         "pkg-0.1.0" = _63xSZkRH;
         "pkg-0.1.1" = _ImJ1b8od;
         "pkg-0.1.2" = _hoS34kWh;
@@ -73,7 +79,8 @@ let
         "pkg-0.1.6.1" = _Hftms19q;
         "pkg-0.1.7_beta" = _Ol16Dd12;
         "pkg-0.1.7.4" = _s0DcXhza;
-        "default" = _s0DcXhza;
+        "pkg-0.1.7.5-pre.1" = _D1QXoCCP;
+        "default" = _D1QXoCCP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "createoverpressure";

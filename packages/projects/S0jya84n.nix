@@ -406,6 +406,11 @@ let
             "file" = "keybindbugfixes-1.6.0+26.3.jar";
             "hash" = "sha512-R1kbVbi4iHyIOjzrWQC0kLO570Bq4gPXfDpaGqCUXx52UZHL+jWWlIl66w+xyZOOfhXYdtv0w5DGzK4vampPjA==";
         };
+        _iaxWP9iR = {
+            "id" = "iaxWP9iR";
+            "file" = "keybindbugfixes-1.6.0+26.4.jar";
+            "hash" = "sha512-Ec8jn0fQy/AkZV8cz0R2zAxMrjKCdFi7dvu5bWDbcRMpinyW5Ecw0F6oZqO4Vt4iWF80tHZVvvxjp54O3pRSmQ==";
+        };
     in {
         "IQqsjYZa" = _IQqsjYZa;
         "AFPVxbmR" = _AFPVxbmR;
@@ -488,6 +493,7 @@ let
         "eYXkwZUF" = _eYXkwZUF;
         "PTWjjrRa" = _PTWjjrRa;
         "85J5HRVw" = _85J5HRVw;
+        "iaxWP9iR" = _iaxWP9iR;
         "fabric-1.20.6" = _cD8TIQF9;
         "fabric-1.21" = _LAILAQ8B;
         "fabric-1.21.1" = _LAILAQ8B;
@@ -507,6 +513,7 @@ let
         "fabric-26.2" = _eYXkwZUF;
         "fabric-1.20.5" = _cD8TIQF9;
         "fabric-26.3" = _85J5HRVw;
+        "fabric-26.4" = _iaxWP9iR;
         "pkg-1.0.0" = _e1RaqgDb;
         "pkg-1.1.0" = _Ev4wUvxe;
         "pkg-1.1.1" = _whGlx6an;
@@ -523,8 +530,8 @@ let
         "pkg-1.5.0" = _xdjPdY7M;
         "pkg-1.4.4" = _vUr85y7u;
         "pkg-1.5.1" = _PTWjjrRa;
-        "pkg-1.6.0" = _85J5HRVw;
-        "default" = _85J5HRVw;
+        "pkg-1.6.0" = _iaxWP9iR;
+        "default" = _iaxWP9iR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "keybindbugfixes";

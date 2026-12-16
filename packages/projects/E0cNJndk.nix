@@ -31,6 +31,11 @@ let
             "file" = "DragNs_LO_Scraps_Extras-1.20.1-1.2.jar";
             "hash" = "sha512-noHMLPLl/TOBDdqUP0trqRHYmvQNzYKLkxY04L1FRIu/4NDsPynFT7/KTk+gTZ+RD9BuOJtJn9mOxY2GaUnt6w==";
         };
+        _qq6HQFxI = {
+            "id" = "qq6HQFxI";
+            "file" = "DragNs_LO_Scraps_Extras-1.20.1-1.2.1.jar";
+            "hash" = "sha512-nQqrtCH8CbazOQGbq3VQOxao4tnlCDDAuvZn221MXkdGMtAOtcgWXOXH03shWRyswD81O55mOWDeZZn7BDl+xw==";
+        };
     in {
         "dP4nMvsl" = _dP4nMvsl;
         "PNRCN2JG" = _PNRCN2JG;
@@ -38,14 +43,16 @@ let
         "2HfCmN0f" = _2HfCmN0f;
         "PDOc8OlI" = _PDOc8OlI;
         "hFqS6LaV" = _hFqS6LaV;
-        "forge-1.20.1" = _hFqS6LaV;
+        "qq6HQFxI" = _qq6HQFxI;
+        "forge-1.20.1" = _qq6HQFxI;
         "pkg-1.0" = _dP4nMvsl;
         "pkg-1.0.1" = _PNRCN2JG;
         "pkg-1.0.2" = _4mZc8uRm;
         "pkg-1.1" = _2HfCmN0f;
         "pkg-1.1.1" = _PDOc8OlI;
         "pkg-1.2" = _hFqS6LaV;
-        "default" = _hFqS6LaV;
+        "pkg-1.2.1" = _qq6HQFxI;
+        "default" = _qq6HQFxI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dragns-lo-scraps-extras";

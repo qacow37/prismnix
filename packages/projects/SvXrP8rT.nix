@@ -156,6 +156,61 @@ let
             "file" = "AchievementOptimizer-neoforge-26.1.2-2.1.2.jar";
             "hash" = "sha512-Ps4cDPmPXMbGZ9nOlLMSKbZjNd+YjrthbakORWUXha3Tso30mTWoTJM/SR27w9Us3g9JszWUeAKAM1mqOFfvGg==";
         };
+        _8VSgS7r6 = {
+            "id" = "8VSgS7r6";
+            "file" = "AchievementOptimizer-1.20.1-3.0.0.jar";
+            "hash" = "sha512-9eu0QF4rxCBHhxVtDT+iGahtm+rAPj1bb5HPJxjk9RI0kmmYwSVYexzvYVidQgIJAKXYvtchPtOmyVCwM06R4A==";
+        };
+        _UwxULLom = {
+            "id" = "UwxULLom";
+            "file" = "AchievementOptimizer-fabric-1.21.1-3.0.0.jar";
+            "hash" = "sha512-NOElfyBgexmoEfKWWKIg45ZoT4VvgACD5VzFAQwD0sHLgYAgbEHgEsfcmoKdwWLHu4gZCAivnRmsU94UepQUnQ==";
+        };
+        _bgOuoTrA = {
+            "id" = "bgOuoTrA";
+            "file" = "AchievementOptimizer-neoforge-1.21.1-3.0.0.jar";
+            "hash" = "sha512-L1Y1UAtyqKCB62JSg67qUEPyI2wRTsknbSObSNeb+NUqgldeHjtV+1KAClU8+tUrqMP+u4EAIwZ6sPJW12UNaQ==";
+        };
+        _MQUi2aLa = {
+            "id" = "MQUi2aLa";
+            "file" = "AchievementOptimizer-fabric-26.1.2-3.0.0.jar";
+            "hash" = "sha512-ZSYNpnQvN7s+Lq9gBnphUVM9QfsSotJP09sbmxWEX6atTcM+qyRG4lyyMCoZ9MBDrdXCoE0m0sbdJLKH0fstvQ==";
+        };
+        _7AoKQgRw = {
+            "id" = "7AoKQgRw";
+            "file" = "AchievementOptimizer-neoforge-26.1.2-3.0.0.jar";
+            "hash" = "sha512-GaT9NnnB3ldA18gehWBSrEi4r+RL3ca411IYZrk8H8jP+lkjwYK28lT7ceevW34FwTgRMLoPIAgCxyWrxAsCFw==";
+        };
+        _PkMVkX7i = {
+            "id" = "PkMVkX7i";
+            "file" = "AchievementOptimizer-fabric-26.2-3.0.0.jar";
+            "hash" = "sha512-Be9BreMUW3RWnKcQvWaDe85swEHq7nCj5qh1zEB6VZHUF2mfb8LMBhvWH6yMke6tOxxLRfc4IgvcAP96zQPkyQ==";
+        };
+        _b7hylXWQ = {
+            "id" = "b7hylXWQ";
+            "file" = "AchievementOptimizer-neoforge-26.2-3.0.0.jar";
+            "hash" = "sha512-qznpoBsySTZYmrv5jhDlA+QqTUgyD/BP/Y5+FV19upo7dhPzVWv94TYfXKnatZcPE0iCz+CWDe+AZW8pp+F9Vw==";
+        };
+        _7SR90PCu = {
+            "id" = "7SR90PCu";
+            "file" = "AchievementOptimizer-fabric-26.3-3.0.0.jar";
+            "hash" = "sha512-bKPkl5RVB8+jefBjFksR+2Or/HCf6FUsbtCRaroGlh4S/bPAYWQ6YzppVc2P8xYsKXJ9aso4ZWTCw5g73QN/zg==";
+        };
+        _sxrRTNF5 = {
+            "id" = "sxrRTNF5";
+            "file" = "AchievementOptimizer-neoforge-26.3-3.0.0.jar";
+            "hash" = "sha512-GwKYDSpSWUzwqOrJz5VzG0tLejpabiPNWj/LsE3VLJ4qJVGy2GNWcf7MG2sBaSBVASQQ/AzmyXBAiOTbXAHKiw==";
+        };
+        _b7nB7TMF = {
+            "id" = "b7nB7TMF";
+            "file" = "AchievementOptimizer-fabric-26.4-3.0.0.jar";
+            "hash" = "sha512-b04NYQrrwvqVcZdBseIghX3ySAxZ6AsbHqJVr9kBE1A7W0USHYXZY8Z7x//MnTD9bHRb1ZJKhGHC9pxWvhbLyg==";
+        };
+        _OHtlA1Hm = {
+            "id" = "OHtlA1Hm";
+            "file" = "AchievementOptimizer-neoforge-26.4-3.0.0.jar";
+            "hash" = "sha512-o5FtT6NK6RXirpuXRo6ZJbipi5zUFaoXIme4V2MpZB7zGiPcLFBAv4mAPEsMM8n6ZIXVqI1crivZs48KY8uljQ==";
+        };
     in {
         "Zi9XTUg0" = _Zi9XTUg0;
         "M5c0LFrD" = _M5c0LFrD;
@@ -188,7 +243,18 @@ let
         "KpAAKbV2" = _KpAAKbV2;
         "7UqTIlKz" = _7UqTIlKz;
         "hK5jDfqJ" = _hK5jDfqJ;
-        "forge-1.20.1" = _EMVvP0gc;
+        "8VSgS7r6" = _8VSgS7r6;
+        "UwxULLom" = _UwxULLom;
+        "bgOuoTrA" = _bgOuoTrA;
+        "MQUi2aLa" = _MQUi2aLa;
+        "7AoKQgRw" = _7AoKQgRw;
+        "PkMVkX7i" = _PkMVkX7i;
+        "b7hylXWQ" = _b7hylXWQ;
+        "7SR90PCu" = _7SR90PCu;
+        "sxrRTNF5" = _sxrRTNF5;
+        "b7nB7TMF" = _b7nB7TMF;
+        "OHtlA1Hm" = _OHtlA1Hm;
+        "forge-1.20.1" = _8VSgS7r6;
         "forge-1.19.2" = _M5c0LFrD;
         "forge-1.18.2" = _JEX2HfFr;
         "forge-1.20.2" = _UaaCtpcG;
@@ -197,19 +263,25 @@ let
         "fabric-1.20.1" = _za09U0fF;
         "fabric-1.20.2" = _Rk57yyeO;
         "fabric-1.21" = _DaiJkBFx;
-        "fabric-1.21.1" = _cCzmNC5V;
+        "fabric-1.21.1" = _UwxULLom;
         "fabric-1.21.4" = _ui30Lweq;
         "fabric-1.21.9" = _ar2FhQpK;
         "fabric-1.21.10" = _7OQlRC3x;
         "fabric-1.21.11" = _udVKItNM;
-        "fabric-26.1.2" = _7UqTIlKz;
+        "fabric-26.1.2" = _MQUi2aLa;
+        "fabric-26.2" = _PkMVkX7i;
+        "fabric-26.3" = _7SR90PCu;
+        "fabric-26.4" = _b7nB7TMF;
         "neoforge-1.21" = _6DLEEN9x;
-        "neoforge-1.21.1" = _qHMtEGz4;
+        "neoforge-1.21.1" = _bgOuoTrA;
         "neoforge-1.21.4" = _7ivcRajf;
         "neoforge-1.21.9" = _gRQ8A1cv;
         "neoforge-1.21.10" = _XUP0qDhN;
         "neoforge-1.21.11" = _KpAAKbV2;
-        "neoforge-26.1.2" = _hK5jDfqJ;
+        "neoforge-26.1.2" = _7AoKQgRw;
+        "neoforge-26.2" = _b7hylXWQ;
+        "neoforge-26.3" = _sxrRTNF5;
+        "neoforge-26.4" = _OHtlA1Hm;
         "pkg-1.0.2" = _UaaCtpcG;
         "pkg-1.0.3" = _UyIRdmkU;
         "pkg-1.1.0" = _u3Xu88B9;
@@ -225,7 +297,8 @@ let
         "pkg-2.1.0" = _ar2FhQpK;
         "pkg-2.1.1" = _7OQlRC3x;
         "pkg-2.1.2" = _hK5jDfqJ;
-        "default" = _hK5jDfqJ;
+        "pkg-3.0.0" = _OHtlA1Hm;
+        "default" = _OHtlA1Hm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "achievements-optimizer";

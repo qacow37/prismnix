@@ -131,6 +131,26 @@ let
             "file" = "cloudsolutions-fabric-1.21.1-0.3.4.jar";
             "hash" = "sha512-NAYW7rscZdC2VpdGjbVrXqnwjWrHuf17cLv2X9z5UCT+bpL6gwFuMcGGMV7R4zNsNIBW+LTsbgvzvPz7ibl4fw==";
         };
+        _rfQW5Tt1 = {
+            "id" = "rfQW5Tt1";
+            "file" = "cloudsolutions-fabric-1.20.1-0.4.0.jar";
+            "hash" = "sha512-BzyNKyAShah6N3ve84uCzJbNTO4bblyZT9QwXwVLmzA8rR/+MfWt8yqOEe0R7s55/Na+VC1/IWXb8CB0cVYkPg==";
+        };
+        _EtuokJF8 = {
+            "id" = "EtuokJF8";
+            "file" = "cloudsolutions-forge-1.20.1-0.4.0.jar";
+            "hash" = "sha512-plS5qnwTaXS47NnftZToXdzR/nWMbUwAEcR663guLaDqtRF95wfk6xq5HLeIoFVENZq21TjRtAqKfQ5B/O7JjQ==";
+        };
+        _DYPkBjed = {
+            "id" = "DYPkBjed";
+            "file" = "cloudsolutions-fabric-1.21.1-0.4.1.jar";
+            "hash" = "sha512-jwQWQ1kIH1ksKoPjdAsyKEiQk0x0CnYNE4ktNveY3P4xf79ck/Qs9edpw2uzNRO15ihmBLns86n5Ho38TfFyeA==";
+        };
+        _ihd6IVXv = {
+            "id" = "ihd6IVXv";
+            "file" = "cloudsolutions-forge-1.21.1-0.4.1.jar";
+            "hash" = "sha512-Df+OLc7oyBXAOUycC88iU/cPk339zb7UF4XVxwz7auGbe2XTRhBoeYP+VRS1nW71ZbqljKso8VurtToWM6nA3Q==";
+        };
     in {
         "lMWXe9XF" = _lMWXe9XF;
         "XfHcbkx9" = _XfHcbkx9;
@@ -158,10 +178,14 @@ let
         "dh3XeIR1" = _dh3XeIR1;
         "5i3E73e9" = _5i3E73e9;
         "l6LHnebE" = _l6LHnebE;
-        "forge-1.20.1" = _qVkPLoQT;
-        "fabric-1.20.1" = _dh3XeIR1;
-        "fabric-1.21.1" = _l6LHnebE;
-        "neoforge-1.21.1" = _5i3E73e9;
+        "rfQW5Tt1" = _rfQW5Tt1;
+        "EtuokJF8" = _EtuokJF8;
+        "DYPkBjed" = _DYPkBjed;
+        "ihd6IVXv" = _ihd6IVXv;
+        "forge-1.20.1" = _EtuokJF8;
+        "fabric-1.20.1" = _rfQW5Tt1;
+        "fabric-1.21.1" = _DYPkBjed;
+        "neoforge-1.21.1" = _ihd6IVXv;
         "pkg-1.20.1-0.1.1" = _XfHcbkx9;
         "pkg-1.20.1-0.1.2" = _2vePW4dE;
         "pkg-1.20.1-0.1.3" = _bxfkTb5m;
@@ -175,7 +199,9 @@ let
         "pkg-1.20.1-0.3.3" = _QNZgGGCu;
         "pkg-1.20.1-0.3.4" = _dh3XeIR1;
         "pkg-1.21.1-0.3.4" = _l6LHnebE;
-        "default" = _l6LHnebE;
+        "pkg-1.20.1-0.4.0" = _EtuokJF8;
+        "pkg-1.21.1-0.4.1" = _ihd6IVXv;
+        "default" = _ihd6IVXv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cloud-solutions";

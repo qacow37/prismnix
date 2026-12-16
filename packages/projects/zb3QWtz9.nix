@@ -41,6 +41,11 @@ let
             "file" = "GUI-PurpleOLED_v1.3-26.1+.zip";
             "hash" = "sha512-NPr2SUy8Xi7U192/hiq2ZFX0VXrlV9wMolPazMKCQykGK1tp7ACD1hHOAvJ4/facG66udJLUJbC2FsQxgjB+yQ==";
         };
+        _8kWo2oIu = {
+            "id" = "8kWo2oIu";
+            "file" = "GUI-PurpleOLED_v1.4-26.4.zip";
+            "hash" = "sha512-2LasNS5KSdX/CmRToFJ3DCvejzvjlLFbkXX3B2lFNa9fSIxm2m5cbgXL8D2IIkiQde0E4Bah2jDmxI/fnBOOKA==";
+        };
     in {
         "NTeoOVY5" = _NTeoOVY5;
         "98TgIeuV" = _98TgIeuV;
@@ -50,6 +55,7 @@ let
         "nl0P9TJ2" = _nl0P9TJ2;
         "4Mdysnfl" = _4Mdysnfl;
         "DpfnqEB4" = _DpfnqEB4;
+        "8kWo2oIu" = _8kWo2oIu;
         "minecraft-1.21" = _NTeoOVY5;
         "minecraft-1.21.1" = _NTeoOVY5;
         "minecraft-1.21.4" = _Fr32LuKJ;
@@ -65,11 +71,13 @@ let
         "minecraft-26.1.2" = _DpfnqEB4;
         "minecraft-26.2" = _DpfnqEB4;
         "minecraft-26.3" = _DpfnqEB4;
+        "minecraft-26.4" = _8kWo2oIu;
         "pkg-1.0" = _98TgIeuV;
         "pkg-1.1" = _yFMGqXkD;
         "pkg-1.2" = _nl0P9TJ2;
         "pkg-1.3" = _DpfnqEB4;
-        "default" = _DpfnqEB4;
+        "pkg-1.4" = _8kWo2oIu;
+        "default" = _8kWo2oIu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gui-purpleoled";

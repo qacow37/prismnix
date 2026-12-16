@@ -241,6 +241,16 @@ let
             "file" = "cirrus-fabric-26.4-1.4.3.jar";
             "hash" = "sha512-5rPdLYcFWefg6UHlYdLbUywFol8ZazG8bBBCGXi4bjifTNiTYWyQpnVYIS1ala7XMJHhoTiivpk85YX7O9p/BQ==";
         };
+        _lcUmdBRO = {
+            "id" = "lcUmdBRO";
+            "file" = "cirrus-fabric-1.20.1-1.4.3.jar";
+            "hash" = "sha512-yfPVItyV+gETBGAa0340p3CyxXJGM9nl7sJjroVtR3PtD9rpQ0dmF4nTbBiIGK2FCFBj7M9S1P2gHNQPnjTkYg==";
+        };
+        _Gd9ejePn = {
+            "id" = "Gd9ejePn";
+            "file" = "cirrus-forge-1.20.1-1.4.3.jar";
+            "hash" = "sha512-JI+6z16L8MgdDAidBbjkCIrJoEjfAuvntiIDv98L3aN0AM7BLdI9mYnsqYK48LRzBWi9+Zwt3DvmDI3XJbOJWQ==";
+        };
     in {
         "zbPbjzoE" = _zbPbjzoE;
         "pNEv7TEv" = _pNEv7TEv;
@@ -290,6 +300,8 @@ let
         "yzPBzyQE" = _yzPBzyQE;
         "l9RtrPVC" = _l9RtrPVC;
         "c3d0FJzA" = _c3d0FJzA;
+        "lcUmdBRO" = _lcUmdBRO;
+        "Gd9ejePn" = _Gd9ejePn;
         "neoforge-1.21.1" = _l9RtrPVC;
         "fabric-1.21.11" = _MfI010Km;
         "fabric-1.21.1" = _yzPBzyQE;
@@ -300,6 +312,8 @@ let
         "fabric-1.21.10" = _66CBcSjF;
         "fabric-26.3" = _V4ftZoOI;
         "fabric-26.4" = _c3d0FJzA;
+        "fabric-1.20.1" = _lcUmdBRO;
+        "forge-1.20.1" = _Gd9ejePn;
         "pkg-1.0.0" = _zbPbjzoE;
         "pkg-1.0.1" = _pNEv7TEv;
         "pkg-1.0.2" = _nzIl1pTW;
@@ -311,8 +325,8 @@ let
         "pkg-1.4.0" = _W965YVe0;
         "pkg-1.4.1" = _2erYeKg1;
         "pkg-1.4.2" = _VHN0gvNp;
-        "pkg-1.4.3" = _c3d0FJzA;
-        "default" = _c3d0FJzA;
+        "pkg-1.4.3" = _Gd9ejePn;
+        "default" = _Gd9ejePn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cirrus";

@@ -196,6 +196,21 @@ let
             "file" = "skyblock-item-list-0.0.25+26.3.jar";
             "hash" = "sha512-z2xu1+a13KhUC2FUwFleBoVKW8iXFAM1OZx944IHn1uCNi+gioUfA5ZcoomAtH+UCXK7rsbPagar0z6410qb1g==";
         };
+        _fwytiB2n = {
+            "id" = "fwytiB2n";
+            "file" = "skyblock-item-list-0.0.26+26.2.jar";
+            "hash" = "sha512-spozI/MSiM02CIlhmGvbxIHY6zE+TmJi9Rrf6hxOYPkVWVtI2ZmUJZWqO7FwDvphN3zTfX31trYNOwhW4SxQLg==";
+        };
+        _c6RcDXvl = {
+            "id" = "c6RcDXvl";
+            "file" = "skyblock-item-list-0.0.26+26.3.jar";
+            "hash" = "sha512-dXp0CMkA/Qb0ei0rLuwI3KxYkq8chi2L5J/Qh420C6PXNvRWchRSDh2NP+uD2g+G1DL9OdJQxmgOo6/uMZ/RnA==";
+        };
+        _bJUMr5VD = {
+            "id" = "bJUMr5VD";
+            "file" = "skyblock-item-list-0.0.26+26.4.jar";
+            "hash" = "sha512-uxOB4CgOEKA4MaD6nTg77fbM12R/Gw/5+GSpi3pOJAATbtGxbJi2HLmAg4hVaQVwuwPqjYt1eookvCRbmSkWhA==";
+        };
     in {
         "eBHPdDeJ" = _eBHPdDeJ;
         "ucU2P7ke" = _ucU2P7ke;
@@ -236,11 +251,16 @@ let
         "7wsGya1L" = _7wsGya1L;
         "jj4woh3P" = _jj4woh3P;
         "kc3Lu0e7" = _kc3Lu0e7;
+        "fwytiB2n" = _fwytiB2n;
+        "c6RcDXvl" = _c6RcDXvl;
+        "bJUMr5VD" = _bJUMr5VD;
         "fabric-26.1" = _7wsGya1L;
         "fabric-26.1.1" = _7wsGya1L;
         "fabric-26.1.2" = _7wsGya1L;
-        "fabric-26.2" = _jj4woh3P;
-        "fabric-26.3" = _kc3Lu0e7;
+        "fabric-26.2" = _fwytiB2n;
+        "fabric-26.3" = _c6RcDXvl;
+        "fabric-26.4" = _bJUMr5VD;
+        "fabric-26.4.1-rc-3" = _bJUMr5VD;
         "pkg-v0.0.4+26.1.2" = _eBHPdDeJ;
         "pkg-v0.0.5+26.1.2" = _ucU2P7ke;
         "pkg-v0.0.6+26.1.2" = _iEgo2uir;
@@ -280,7 +300,10 @@ let
         "pkg-v0.0.25+26.1.2" = _7wsGya1L;
         "pkg-v0.0.25+26.2" = _jj4woh3P;
         "pkg-v0.0.25+26.3" = _kc3Lu0e7;
-        "default" = _kc3Lu0e7;
+        "pkg-v0.0.26+26.2" = _fwytiB2n;
+        "pkg-v0.0.26+26.3" = _c6RcDXvl;
+        "pkg-v0.0.26+26.4" = _bJUMr5VD;
+        "default" = _bJUMr5VD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblock-item-list";

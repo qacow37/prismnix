@@ -56,6 +56,26 @@ let
             "file" = "elib-1.5.2+26.4-neoforge.jar";
             "hash" = "sha512-YmNIDVvsYijZh0nwK9KxS3DNdt2Tw+AIGLdFNmbIYDe7+FK513M2bGzV07kT/gIGeLpnZurRQOp60/vbScIajw==";
         };
+        _nOgzIbpN = {
+            "id" = "nOgzIbpN";
+            "file" = "elib-2.0.0+26.4-fabric.jar";
+            "hash" = "sha512-cX+xMB0C6YC/DjkWVAQbSMXhJyYWbRYD7MPHhgMpnDfhx2Ukl6Zsv9K+gjlA2GZ4oKhh45p61mZJtWPFUBYVYQ==";
+        };
+        _F1iNMzMD = {
+            "id" = "F1iNMzMD";
+            "file" = "elib-2.0.0+26.4-neoforge.jar";
+            "hash" = "sha512-NsmXMM1QKiZIFNdb/IzCfL114ex8I+CVEumK94FDOaMr/sdk51FsHihON9p3YItzkINB8VYFTNRHNWAR5pn95w==";
+        };
+        _bztxapN9 = {
+            "id" = "bztxapN9";
+            "file" = "elib-2.0.1+26.4-fabric.jar";
+            "hash" = "sha512-EcM8EZQ+lFWxghHyYvHj8CX2oJlKxqcL7zGD28iECKR3og8e1RGy/tqpb8LpkmV2ODQfc2Q8nDchaZMTpIcD+A==";
+        };
+        _HSgnKI4q = {
+            "id" = "HSgnKI4q";
+            "file" = "elib-2.0.1+26.4-neoforge.jar";
+            "hash" = "sha512-ju2HLmE3YQhO7lH6Fp9CrQhGjk/XjffZK7aXLxVpn+E5ONJkPGVdGE98pbnfhhVzZPw7tSG70riHalZmlCgZ2A==";
+        };
     in {
         "nG3TwNEG" = _nG3TwNEG;
         "n9ttLveS" = _n9ttLveS;
@@ -68,17 +88,23 @@ let
         "y1LsS4Id" = _y1LsS4Id;
         "TGP3kIfv" = _TGP3kIfv;
         "jlsKla1d" = _jlsKla1d;
+        "nOgzIbpN" = _nOgzIbpN;
+        "F1iNMzMD" = _F1iNMzMD;
+        "bztxapN9" = _bztxapN9;
+        "HSgnKI4q" = _HSgnKI4q;
         "fabric-26.3" = _2Km5w2cE;
-        "fabric-26.4" = _TGP3kIfv;
+        "fabric-26.4" = _bztxapN9;
         "neoforge-26.3" = _wyDjHlrd;
-        "neoforge-26.4" = _jlsKla1d;
+        "neoforge-26.4" = _HSgnKI4q;
         "quilt-26.3" = _FWcwc4C1;
         "quilt-26.4" = _y1LsS4Id;
         "pkg-1.4+26.3" = _hEnb8aRb;
         "pkg-1.5.1+26.3" = _FWcwc4C1;
         "pkg-1.5.1+26.4" = _y1LsS4Id;
         "pkg-1.5.2+26.4" = _jlsKla1d;
-        "default" = _jlsKla1d;
+        "pkg-2.0.0+26.4" = _F1iNMzMD;
+        "pkg-2.0.1+26.4" = _HSgnKI4q;
+        "default" = _HSgnKI4q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elib";

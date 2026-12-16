@@ -131,6 +131,11 @@ let
             "file" = "PuppetPlayers-2.2.0+26.4.jar";
             "hash" = "sha512-oAnbWfVqFfvSDi/2hocAIavGLVINAS2jlzFh98jhDXYBQxeGFONrp81wat3OirBlASIWLMk+AVwhGhyHywkydw==";
         };
+        _cqFwJk0p = {
+            "id" = "cqFwJk0p";
+            "file" = "PuppetPlayers-2.2.1+26.4.jar";
+            "hash" = "sha512-X6tXCMazNXmbg0FmIRKa32SBd5SG4abZGcX6P0/umZHI+PZUgJ8uyJRgSxQM0HT7fb4xboeAoE62o8dZKQrVOA==";
+        };
     in {
         "I5pPqqLW" = _I5pPqqLW;
         "oHbMOgKx" = _oHbMOgKx;
@@ -158,6 +163,7 @@ let
         "XtebAvGv" = _XtebAvGv;
         "hE4I9elu" = _hE4I9elu;
         "sfY7wA1Z" = _sfY7wA1Z;
+        "cqFwJk0p" = _cqFwJk0p;
         "fabric-1.21.5" = _I5pPqqLW;
         "fabric-1.21.6" = _oHbMOgKx;
         "fabric-1.21.7" = _oHbMOgKx;
@@ -170,7 +176,7 @@ let
         "fabric-26.1.2" = _JaoWkgg0;
         "fabric-26.2" = _XtebAvGv;
         "fabric-26.3" = _hE4I9elu;
-        "fabric-26.4" = _sfY7wA1Z;
+        "fabric-26.4" = _cqFwJk0p;
         "pkg-1.0.0+1.21.5" = _I5pPqqLW;
         "pkg-1.0.4+1.21.8" = _oHbMOgKx;
         "pkg-1.0.6+1.21.8" = _X9q5Ut86;
@@ -197,7 +203,8 @@ let
         "pkg-2.0.2+26.2" = _XtebAvGv;
         "pkg-2.1.0+26.3" = _hE4I9elu;
         "pkg-2.2.0+26.4" = _sfY7wA1Z;
-        "default" = _sfY7wA1Z;
+        "pkg-2.2.1+26.4" = _cqFwJk0p;
+        "default" = _cqFwJk0p;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "puppet-players";

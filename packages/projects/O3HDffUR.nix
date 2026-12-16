@@ -311,6 +311,16 @@ let
             "file" = "The-Hordes-1.21.1-1.6.3f.jar";
             "hash" = "sha512-r1wXgvjTpgUyK/n2X9v/qAgLPScv6qkd12CcfUhciagfLO+0bPmVAqFzcr9upKTPwqBgqLUrKafEWNFmllNEcQ==";
         };
+        _kA9W8haO = {
+            "id" = "kA9W8haO";
+            "file" = "The-Hordes-1.20.1-1.6.3j-all.jar";
+            "hash" = "sha512-jIluXlxVGBcTSh82La368UEybFqN7v26HA2bQyg40uIY9MoFQF+Cw7aZ+l0S1uobP5SUATZIhWefU2KktoTRjQ==";
+        };
+        _9x0Ot3kV = {
+            "id" = "9x0Ot3kV";
+            "file" = "The-Hordes-1.21.1-1.6.3g.jar";
+            "hash" = "sha512-gXPgEw6XA5l8BBY1TFhhZIIrANuscUvXNrtCSqNz/Wp73OxhNDxbYwLYFH1+q4hEYvDpMXvySjAqTCvLMmgw3A==";
+        };
     in {
         "AgiwtzPU" = _AgiwtzPU;
         "t6mUHsW0" = _t6mUHsW0;
@@ -374,6 +384,8 @@ let
         "WMyMpstF" = _WMyMpstF;
         "Q6XVVcGq" = _Q6XVVcGq;
         "gdHByusK" = _gdHByusK;
+        "kA9W8haO" = _kA9W8haO;
+        "9x0Ot3kV" = _9x0Ot3kV;
         "forge-1.12.2" = _Q6XVVcGq;
         "forge-1.16.5" = _t6mUHsW0;
         "forge-1.18.2" = _pqQoFurC;
@@ -382,12 +394,12 @@ let
         "forge-1.19.4" = _BOwEyY2u;
         "forge-1.18" = _d8hyWj6z;
         "forge-1.20" = _kMUMzeKQ;
-        "forge-1.20.1" = _WMyMpstF;
+        "forge-1.20.1" = _kA9W8haO;
         "forge-1.19.1" = _PuNfSH42;
         "neoforge-1.20" = _kMUMzeKQ;
-        "neoforge-1.20.1" = _ub3i6wio;
+        "neoforge-1.20.1" = _kA9W8haO;
         "neoforge-1.21" = _df1yBAui;
-        "neoforge-1.21.1" = _gdHByusK;
+        "neoforge-1.21.1" = _9x0Ot3kV;
         "pkg-1.12.2-1.1.5a" = _AgiwtzPU;
         "pkg-1.16.5-1.1.5c" = _t6mUHsW0;
         "pkg-1.18.2-1.1.5e" = _XWCd0YXV;
@@ -443,7 +455,9 @@ let
         "pkg-1.21.1-1.6.3e" = _MHrhsxDD;
         "pkg-1.12.2-1.6.3e" = _Q6XVVcGq;
         "pkg-1.21.1-1.6.3f" = _gdHByusK;
-        "default" = _gdHByusK;
+        "pkg-1.20.1-1.6.3j" = _kA9W8haO;
+        "pkg-1.21.1-1.6.3g" = _9x0Ot3kV;
+        "default" = _9x0Ot3kV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-hordes";

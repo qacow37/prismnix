@@ -171,6 +171,16 @@ let
             "file" = "bedrock-voice-chat-1.0.0-beta.27-bundled.jar";
             "hash" = "sha512-J6I0EVz+Kf6b0EmTFUE+ljf6HMORyCwK4eq3ufxO8fxuThU3f2TIBKClZ5/o9U9Yqyr7FoCDZpMBmE0s+ao63w==";
         };
+        _YXx3K5DP = {
+            "id" = "YXx3K5DP";
+            "file" = "bedrock-voice-chat-1.0.0-beta.35-bundled.jar";
+            "hash" = "sha512-egfvOuShucWuDXYKVmQvPtFfEBYcEOLajRH6vnN4nmNEMF6YuxjqSARjDw8d51vKw38nTwd0XmW9kG8IUZgTkw==";
+        };
+        _AX914l7D = {
+            "id" = "AX914l7D";
+            "file" = "bedrock-voice-chat-paper-1.0.0-beta.35-bundled.jar";
+            "hash" = "sha512-1m1A9ecWgMK2u9oaDjcO0SIJHzAVEwgt8+0oYEK+IPpqLKgCGoxBedxhiofg2sg+fdGxcp914yddTds5/RYesQ==";
+        };
     in {
         "tf2zHTSm" = _tf2zHTSm;
         "lwWaxgbw" = _lwWaxgbw;
@@ -206,6 +216,8 @@ let
         "F77RnnKL" = _F77RnnKL;
         "11mezPnj" = _11mezPnj;
         "uDwMvzZA" = _uDwMvzZA;
+        "YXx3K5DP" = _YXx3K5DP;
+        "AX914l7D" = _AX914l7D;
         "bukkit-1.21.11" = _bbBcy5zX;
         "bukkit-1.21" = _7dkFmG7Z;
         "bukkit-1.21.1" = _7dkFmG7Z;
@@ -219,7 +231,7 @@ let
         "bukkit-1.21.9" = _7dkFmG7Z;
         "bukkit-1.21.10" = _7dkFmG7Z;
         "bukkit-26.2" = _PL2yQTkg;
-        "bukkit-26.3" = _11mezPnj;
+        "bukkit-26.3" = _AX914l7D;
         "paper-1.21.11" = _bbBcy5zX;
         "paper-1.21" = _7dkFmG7Z;
         "paper-1.21.1" = _7dkFmG7Z;
@@ -233,7 +245,7 @@ let
         "paper-1.21.9" = _7dkFmG7Z;
         "paper-1.21.10" = _7dkFmG7Z;
         "paper-26.2" = _PL2yQTkg;
-        "paper-26.3" = _11mezPnj;
+        "paper-26.3" = _AX914l7D;
         "spigot-1.21.11" = _bbBcy5zX;
         "spigot-1.21" = _7dkFmG7Z;
         "spigot-1.21.1" = _7dkFmG7Z;
@@ -247,7 +259,7 @@ let
         "spigot-1.21.9" = _7dkFmG7Z;
         "spigot-1.21.10" = _7dkFmG7Z;
         "spigot-26.2" = _PL2yQTkg;
-        "spigot-26.3" = _11mezPnj;
+        "spigot-26.3" = _AX914l7D;
         "fabric-1.21.11" = _n3SjFpDA;
         "fabric-1.21" = _H6pONzl4;
         "fabric-1.21.1" = _H6pONzl4;
@@ -261,7 +273,7 @@ let
         "fabric-1.21.9" = _H6pONzl4;
         "fabric-1.21.10" = _H6pONzl4;
         "fabric-26.2" = _FQGCjJ6A;
-        "fabric-26.3" = _uDwMvzZA;
+        "fabric-26.3" = _YXx3K5DP;
         "pkg-1.0.0-beta.1-paper" = _tf2zHTSm;
         "pkg-1.0.0-beta.1" = _lwWaxgbw;
         "pkg-1.0.0-beta.2-paper" = _1GqEqg4R;
@@ -294,7 +306,9 @@ let
         "pkg-1.0.0-beta.26" = _F77RnnKL;
         "pkg-1.0.0-beta.27-paper" = _11mezPnj;
         "pkg-1.0.0-beta.27" = _uDwMvzZA;
-        "default" = _uDwMvzZA;
+        "pkg-1.0.0-beta.35" = _YXx3K5DP;
+        "pkg-1.0.0-beta.35-paper" = _AX914l7D;
+        "default" = _AX914l7D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bedrock-voice-chat";

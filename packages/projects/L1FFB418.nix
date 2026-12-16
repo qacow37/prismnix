@@ -231,6 +231,16 @@ let
             "file" = "yamlconfig-neoforge-22.1.1.jar";
             "hash" = "sha512-n07JqGvEwBERa7qFexAjyZmdJDcX0sqe0nPFQ+EXdK8WYa6s+O17gPDsc6mrNgAnnZ2UVZnbFRbEwdRqxskBhw==";
         };
+        _dbmZBA9O = {
+            "id" = "dbmZBA9O";
+            "file" = "yamlconfig-fabric-23.1.0.jar";
+            "hash" = "sha512-JWlt7JyXV0oZG2pHBdf9rZhg47Pz777FMJQJAuuJU7pjstddmmM29rsIveijSrM3d7qqRq2qoSKcpUo8o2Xz3g==";
+        };
+        _CX7uO0H1 = {
+            "id" = "CX7uO0H1";
+            "file" = "yamlconfig-neoforge-23.1.0.jar";
+            "hash" = "sha512-JnbNkcGlZ/2U0h71Zz38WFfjO8Qcp7VqRkGZjiKbxGYj0J/L3t1FvKMMOFlLvR6tyqkSkQxoM2wKcK5HVuLUuQ==";
+        };
     in {
         "REPjjcMT" = _REPjjcMT;
         "JtVezp9z" = _JtVezp9z;
@@ -278,6 +288,8 @@ let
         "Hex2qzTq" = _Hex2qzTq;
         "pFyOXiS8" = _pFyOXiS8;
         "K26gsiaV" = _K26gsiaV;
+        "dbmZBA9O" = _dbmZBA9O;
+        "CX7uO0H1" = _CX7uO0H1;
         "fabric-1.21" = _ZkxIJR6Z;
         "fabric-1.21.1" = _ZkxIJR6Z;
         "fabric-1.21.5" = _vCie21NC;
@@ -291,6 +303,7 @@ let
         "fabric-26.1.2" = _DCaWQ8DE;
         "fabric-26.2" = _LH2eYVtM;
         "fabric-26.3" = _pFyOXiS8;
+        "fabric-26.4" = _dbmZBA9O;
         "neoforge-1.21" = _KDUgkC1O;
         "neoforge-1.21.1" = _KDUgkC1O;
         "neoforge-1.21.5" = _cA3AzDHx;
@@ -304,6 +317,7 @@ let
         "neoforge-26.1.2" = _3n1ue28Z;
         "neoforge-26.2" = _ju3VMjkh;
         "neoforge-26.3" = _K26gsiaV;
+        "neoforge-26.4" = _CX7uO0H1;
         "pkg-0.1-1.21" = _JtVezp9z;
         "pkg-1.0-1.21" = _2mVMPhCk;
         "pkg-1.0-1.21.5" = _wXHb1RnH;
@@ -327,7 +341,8 @@ let
         "pkg-21.1.0" = _LH2eYVtM;
         "pkg-22.1.0" = _Hex2qzTq;
         "pkg-22.1.1" = _K26gsiaV;
-        "default" = _K26gsiaV;
+        "pkg-23.1.0" = _CX7uO0H1;
+        "default" = _CX7uO0H1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yaml-config";

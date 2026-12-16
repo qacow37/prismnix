@@ -351,6 +351,26 @@ let
             "file" = "knot-neoforge-core-22.2.11.jar";
             "hash" = "sha512-yQ0ST3AxmNkL1RgqOmIKmwYt9HRBoMqlogxcVxNeBkObMj7ht299kv7sAIKGU73kF2+zf37IT5ZBIsjT9XoW+Q==";
         };
+        _e05sumWe = {
+            "id" = "e05sumWe";
+            "file" = "knot-fabric-core-23.2.11.jar";
+            "hash" = "sha512-X0SNeizYIxDpEhe3POa3mdqEKBfdQx+LAAwQMH0e2D/7ihISAOo05UdG4Nr7RSCzU4RujnasUJiX/lZ3z0tfKQ==";
+        };
+        _jOCKGbIA = {
+            "id" = "jOCKGbIA";
+            "file" = "knot-neoforge-core-23.2.11.jar";
+            "hash" = "sha512-Do511BBcX7BgbqesvMMG5gmlW3oVSn0EgQBStNzV7dlSWJe71Jb2ZPsMgpRuXfnExZUDc2dlUHzV3QxPK9Km8A==";
+        };
+        _TakwFLYR = {
+            "id" = "TakwFLYR";
+            "file" = "knot-neoforge-core-23.2.12.jar";
+            "hash" = "sha512-tXSJv6IaY2/DM7VWPU6dNXfnJz/F+0JdCneNOhQDKHxH18snhFYJ4aL5ducZdeF3YVMbbRlUIi6XrH6mWEhjoA==";
+        };
+        _4mYYIeJy = {
+            "id" = "4mYYIeJy";
+            "file" = "knot-fabric-core-23.2.12.jar";
+            "hash" = "sha512-Kw5YyW8hsBgd3Q+1oae3fsigXsrFD48mm7Wx+WA158Uffezj2eDYmNkHzbFuKzw6x2ldZVadsLMXgBSCmjymLw==";
+        };
     in {
         "DLJmKRcM" = _DLJmKRcM;
         "es5bcipv" = _es5bcipv;
@@ -422,6 +442,10 @@ let
         "v2sE9cob" = _v2sE9cob;
         "PVlYta5g" = _PVlYta5g;
         "VpljV4pc" = _VpljV4pc;
+        "e05sumWe" = _e05sumWe;
+        "jOCKGbIA" = _jOCKGbIA;
+        "TakwFLYR" = _TakwFLYR;
+        "4mYYIeJy" = _4mYYIeJy;
         "fabric-1.21.11" = _tcLWOpU7;
         "fabric-26.1" = _q9Un69fg;
         "fabric-26.1.1" = _q9Un69fg;
@@ -429,6 +453,7 @@ let
         "fabric-1.21.1" = _JZNAO8aQ;
         "fabric-26.2" = _4wYOada4;
         "fabric-26.3" = _PVlYta5g;
+        "fabric-26.4" = _4mYYIeJy;
         "neoforge-1.21.11" = _XZ6vWImu;
         "neoforge-26.1" = _SVCS3yXO;
         "neoforge-26.1.1" = _SVCS3yXO;
@@ -436,6 +461,7 @@ let
         "neoforge-1.21.1" = _iO33q9kf;
         "neoforge-26.2" = _KXfvG2Q1;
         "neoforge-26.3" = _VpljV4pc;
+        "neoforge-26.4" = _TakwFLYR;
         "pkg-19.0.0" = _es5bcipv;
         "pkg-19.1.0" = _C7wRn2Z1;
         "pkg-20.1.0" = _WF7Zi3xf;
@@ -471,7 +497,9 @@ let
         "pkg-19.2.12" = _tcLWOpU7;
         "pkg-22.2.10" = _v2sE9cob;
         "pkg-22.2.11" = _VpljV4pc;
-        "default" = _VpljV4pc;
+        "pkg-23.2.11" = _jOCKGbIA;
+        "pkg-23.2.12" = _4mYYIeJy;
+        "default" = _4mYYIeJy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "knot";

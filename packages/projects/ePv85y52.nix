@@ -421,6 +421,16 @@ let
             "file" = "enchantinginfuser-v26.3.1-mc26.3.x+neoforge.jar";
             "hash" = "sha512-G/1cyKCglOTF+XK7SkutS2jOBeqmM3JGqk9oYpzM2uGM23w4ffrKhJX+woZtuKj35esUri0E4uZxsJbc1Wi5GA==";
         };
+        _F5DtC03j = {
+            "id" = "F5DtC03j";
+            "file" = "enchantinginfuser-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-3GO3ux/52j/R8GRDGgxv8FB9YN0xmkIcJmRmwCb6Bqumz2NfpAKkVoYfMyU8Wz+s0f73W6Dug7zahMhLbNJC4w==";
+        };
+        _jjDCLHc2 = {
+            "id" = "jjDCLHc2";
+            "file" = "enchantinginfuser-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-QJG72fChiFnKLOXgFFnJCMkuFS1hypV5HDSKhs8+lwt+8iwJZ90g+fJCSoEkNPUn/eJQ/s7e5ML2vKvaZKgZbg==";
+        };
     in {
         "zikU9c7J" = _zikU9c7J;
         "P7AMhPmR" = _P7AMhPmR;
@@ -506,6 +516,8 @@ let
         "SpiyGUzJ" = _SpiyGUzJ;
         "ver4Ebe5" = _ver4Ebe5;
         "hHxLISyM" = _hHxLISyM;
+        "F5DtC03j" = _F5DtC03j;
+        "jjDCLHc2" = _jjDCLHc2;
         "fabric-1.19" = _7JJF6bmG;
         "fabric-1.19.1" = _UaIVbML9;
         "fabric-1.19.2" = _UaIVbML9;
@@ -529,6 +541,7 @@ let
         "fabric-26.1.2" = _c7EhUpXk;
         "fabric-26.2" = _C0FU8WvB;
         "fabric-26.3" = _ver4Ebe5;
+        "fabric-26.4" = _F5DtC03j;
         "forge-1.19" = _MIZEVu00;
         "forge-1.19.1" = _9UD54Pev;
         "forge-1.19.2" = _9UD54Pev;
@@ -553,6 +566,7 @@ let
         "neoforge-26.1.2" = _678lcTJL;
         "neoforge-26.2" = _ntwhp9xH;
         "neoforge-26.3" = _hHxLISyM;
+        "neoforge-26.4" = _jjDCLHc2;
         "pkg-v4.0.0-1.19-Fabric" = _zikU9c7J;
         "pkg-v4.0.0-1.19-Forge" = _P7AMhPmR;
         "pkg-v4.0.1-1.19-Forge" = _MaMuEtzZ;
@@ -627,7 +641,8 @@ let
         "pkg-26.2.0" = _ntwhp9xH;
         "pkg-26.3.0" = _SpiyGUzJ;
         "pkg-26.3.1" = _hHxLISyM;
-        "default" = _hHxLISyM;
+        "pkg-26.4.0" = _jjDCLHc2;
+        "default" = _jjDCLHc2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchanting-infuser";

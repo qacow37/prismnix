@@ -281,6 +281,16 @@ let
             "file" = "MobLassos-v8.0.2-1.20.1-Fabric.jar";
             "hash" = "sha512-o0lqhIs65UJfghSY9rR81gzXmQpqLJ56O/tpWTPri/md1YzbylP9UFFGNWUV8bZJ/HYlwLXTTAZ+neGUbE0NLA==";
         };
+        _uFzYy4uC = {
+            "id" = "uFzYy4uC";
+            "file" = "moblassos-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-i8qzd5pnCdMu68p4sut42l7Cb/5WRG/PqnqpKidOpNA30YT/0iI4YhdGfqVwDIXTUcbKrSPuj1zASYNywGjDdA==";
+        };
+        _GfIN2OuS = {
+            "id" = "GfIN2OuS";
+            "file" = "moblassos-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-ReLebxv02aEwHrPcN4xjVUJKyi0uiGmUxWxFcSroNLPJmBPhtuIcLQkT8jbfy+C0ZcXcKGs/wnMDYj/t9lmwRw==";
+        };
     in {
         "bI7XhoOv" = _bI7XhoOv;
         "pxYM3MjB" = _pxYM3MjB;
@@ -338,6 +348,8 @@ let
         "YBQ6sT2C" = _YBQ6sT2C;
         "MkHFHSjc" = _MkHFHSjc;
         "BmG5roWI" = _BmG5roWI;
+        "uFzYy4uC" = _uFzYy4uC;
+        "GfIN2OuS" = _GfIN2OuS;
         "forge-1.19.2" = _bI7XhoOv;
         "forge-1.19.3" = _ZHNPzz2x;
         "forge-1.19.4" = _qWmRaIrT;
@@ -367,6 +379,7 @@ let
         "fabric-26.1.2" = _9DpsmaCN;
         "fabric-26.2" = _I33HI2mn;
         "fabric-26.3" = _ZmE0KjD2;
+        "fabric-26.4" = _uFzYy4uC;
         "neoforge-1.20.4" = _lTOvxBBA;
         "neoforge-1.21.1" = _Qsj3YEUS;
         "neoforge-1.21.3" = _aIqUS2B5;
@@ -383,6 +396,7 @@ let
         "neoforge-26.1.2" = _QfWRTT8M;
         "neoforge-26.2" = _hPDJZStZ;
         "neoforge-26.3" = _YBQ6sT2C;
+        "neoforge-26.4" = _GfIN2OuS;
         "pkg-v4.0.0-1.19.2-Forge" = _bI7XhoOv;
         "pkg-v4.0.0-1.19.2-Fabric" = _pxYM3MjB;
         "pkg-v5.0.0-1.19.3-Forge" = _ZHNPzz2x;
@@ -430,7 +444,8 @@ let
         "pkg-26.2.1" = _I33HI2mn;
         "pkg-26.3.0" = _YBQ6sT2C;
         "pkg-8.0.2" = _BmG5roWI;
-        "default" = _BmG5roWI;
+        "pkg-26.4.0" = _GfIN2OuS;
+        "default" = _GfIN2OuS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-lassos";

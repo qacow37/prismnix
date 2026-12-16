@@ -191,6 +191,21 @@ let
             "file" = "git-pack-manager-fabric-26.1-5.3.3+fabric+26.1.jar";
             "hash" = "sha512-QiG8at3bMeeJTSvb/G0T8zbKENSshDlALn2JAHAn7p2iRYkkcJBDvMm1vuvVJrxO00yuKEcYY0vnnpxakLNfDA==";
         };
+        _MNwQmD62 = {
+            "id" = "MNwQmD62";
+            "file" = "git-pack-manager-paper-26.1-5.4.0+paper+26.1-all.jar";
+            "hash" = "sha512-boZfployEvXE69MlbJzgbXU4ByY+M1MTNl6sUd9RwsOEUzqppEt5nSGBv4iLrTdNM7Z+nLMaOSsf+uYEBHchIQ==";
+        };
+        _HwZz8rDu = {
+            "id" = "HwZz8rDu";
+            "file" = "git-pack-manager-neoforge-26.1-5.4.0+neoforge+26.1.jar";
+            "hash" = "sha512-L22Luw/LvCaG2kVGJcPGYjLptLK0SbXVg1CGyAEc3ni9fK3yCTgivyIfSuuMMuPPK3AjhDmycxQLzsuabZH1lg==";
+        };
+        _jaUXuE7G = {
+            "id" = "jaUXuE7G";
+            "file" = "git-pack-manager-fabric-26.1-5.4.0+fabric+26.1.jar";
+            "hash" = "sha512-Jvshm8BQfErmSRM+IIOKw5by5UV04GrLusf7cQ6mNBj7MqSUqPYCpeJIFTBLGZZS9YL/DnBUAVT4P5P7IETlBg==";
+        };
     in {
         "mAr8Yq1Z" = _mAr8Yq1Z;
         "K17cGkf1" = _K17cGkf1;
@@ -230,6 +245,9 @@ let
         "IFmDFjk9" = _IFmDFjk9;
         "2qpP3uAq" = _2qpP3uAq;
         "tM6BDxTb" = _tM6BDxTb;
+        "MNwQmD62" = _MNwQmD62;
+        "HwZz8rDu" = _HwZz8rDu;
+        "jaUXuE7G" = _jaUXuE7G;
         "fabric-1.20" = _DnFHEYHD;
         "fabric-1.20.1-rc1" = _Kc3wGLq3;
         "fabric-1.20.1" = _DnFHEYHD;
@@ -345,6 +363,7 @@ let
         "fabric-26.1.2" = _tM6BDxTb;
         "fabric-26.2" = _tM6BDxTb;
         "fabric-26.3" = _tM6BDxTb;
+        "fabric-26.4" = _jaUXuE7G;
         "paper-1.21.1" = _Zech3i6M;
         "paper-1.21.2" = _Zech3i6M;
         "paper-1.21.3" = _Zech3i6M;
@@ -361,6 +380,7 @@ let
         "paper-26.1.2" = _2qpP3uAq;
         "paper-26.2" = _2qpP3uAq;
         "paper-26.3" = _2qpP3uAq;
+        "paper-26.4" = _MNwQmD62;
         "neoforge-1.21.1" = _9QfmFxfA;
         "neoforge-1.21.2" = _9QfmFxfA;
         "neoforge-1.21.3" = _9QfmFxfA;
@@ -377,11 +397,13 @@ let
         "neoforge-26.1.2" = _IFmDFjk9;
         "neoforge-26.2" = _IFmDFjk9;
         "neoforge-26.3" = _IFmDFjk9;
+        "neoforge-26.4" = _HwZz8rDu;
         "purpur-26.1" = _2qpP3uAq;
         "purpur-26.1.1" = _2qpP3uAq;
         "purpur-26.1.2" = _2qpP3uAq;
         "purpur-26.2" = _2qpP3uAq;
         "purpur-26.3" = _2qpP3uAq;
+        "purpur-26.4" = _MNwQmD62;
         "pkg-1.0.0+1.20.1" = _mAr8Yq1Z;
         "pkg-1.0.1+1.20.1" = _K17cGkf1;
         "pkg-1.0.2+1.20.1" = _lsTF97Wl;
@@ -419,7 +441,10 @@ let
         "pkg-5.3.3+neoforge+26.1" = _IFmDFjk9;
         "pkg-5.3.3+paper+26.1" = _2qpP3uAq;
         "pkg-5.3.3+fabric+26.1" = _tM6BDxTb;
-        "default" = _tM6BDxTb;
+        "pkg-5.4.0+paper+26.1" = _MNwQmD62;
+        "pkg-5.4.0+neoforge+26.1" = _HwZz8rDu;
+        "pkg-5.4.0+fabric+26.1" = _jaUXuE7G;
+        "default" = _jaUXuE7G;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "git-pack-manager";

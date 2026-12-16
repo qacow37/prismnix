@@ -26,12 +26,18 @@ let
             "file" = "Black Villager 26.3+.zip";
             "hash" = "sha512-1/8bwGS6Dtgdtko3JsZwb1rGxg7G0uF8yj2VK1VXTz5HGZ0kbpsQkVA9pF9tyEbgGrKJHuyNfg7/RTY/jaREiw==";
         };
+        _hTFiDmlJ = {
+            "id" = "hTFiDmlJ";
+            "file" = "Black Villager 26.4+.zip";
+            "hash" = "sha512-7TSRqzkd6smaUIWQlBtTsTd5OTqf0CN5pvquc7la4zoFl7kv14faGw1e01hoHcLUbz7UwzaU+nanKddhvbPGXA==";
+        };
     in {
         "huMUkZV1" = _huMUkZV1;
         "oVtZsXJ5" = _oVtZsXJ5;
         "b0l2FSkN" = _b0l2FSkN;
         "BO8vPeA5" = _BO8vPeA5;
         "Cv4SXOcr" = _Cv4SXOcr;
+        "hTFiDmlJ" = _hTFiDmlJ;
         "minecraft-1.20" = _huMUkZV1;
         "minecraft-1.20.1" = _huMUkZV1;
         "minecraft-1.20.2" = _huMUkZV1;
@@ -56,12 +62,14 @@ let
         "minecraft-26.1.2" = _b0l2FSkN;
         "minecraft-26.2" = _BO8vPeA5;
         "minecraft-26.3" = _Cv4SXOcr;
+        "minecraft-26.4" = _hTFiDmlJ;
         "pkg-1.0" = _huMUkZV1;
         "pkg-1.1" = _oVtZsXJ5;
         "pkg-1.2" = _b0l2FSkN;
         "pkg-1.3" = _BO8vPeA5;
         "pkg-1.4" = _Cv4SXOcr;
-        "default" = _Cv4SXOcr;
+        "pkg-1.5" = _hTFiDmlJ;
+        "default" = _hTFiDmlJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "black-villager";

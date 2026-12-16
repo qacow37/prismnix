@@ -171,6 +171,31 @@ let
             "file" = "schematicindex-0.8.7+1.21.11.jar";
             "hash" = "sha512-i5Cgp9AQzw1vKD/idVCS0PdD3CRfDeDuhxtOGo3yU4z5qYrkKTVxobd+85vn4zj0xijS8z7iQbfN/YADhR8Szg==";
         };
+        _5931na33 = {
+            "id" = "5931na33";
+            "file" = "schematicindex-0.8.8+1.21.11-modrinth.jar";
+            "hash" = "sha512-gYXEojmhufo3cNEmtvHO7nNKgm5p209C2t/JNlMWRJZwEXECl77aNQ2m7yUX/1Eaf5W4xBRqumshQmkyAJaFew==";
+        };
+        _jN6hHBBc = {
+            "id" = "jN6hHBBc";
+            "file" = "schematicindex-0.8.8+26.1-modrinth.jar";
+            "hash" = "sha512-i8BbOXhf6ihx2O6TkihhyeS2Kaug3EbhCRzhX8p6zMjzM+zj9u+0BqZy4zz9/t19gsub+Pwb0XDmTnhaGhQKzA==";
+        };
+        _f1JSnwvW = {
+            "id" = "f1JSnwvW";
+            "file" = "schematicindex-0.8.8+26.2-modrinth.jar";
+            "hash" = "sha512-H1UMUba7jXDyctV58i24ltCMWZglU24KBtHRmRDS7Mw4hgn64LchqDDbDSi+gJm8o+gS7reRDrz12m7LE3vbRA==";
+        };
+        _Q4EsNbHM = {
+            "id" = "Q4EsNbHM";
+            "file" = "schematicindex-0.8.8+26.3-modrinth.jar";
+            "hash" = "sha512-Uzp9WqtJtVsrfL9K/cO6bX9FZv73FQhG+2xS2qQdywf3wayDBZUttPR8q6EmPh4Un3SjC/99Ux+V1knTsFn0sQ==";
+        };
+        _gyYeLqrK = {
+            "id" = "gyYeLqrK";
+            "file" = "schematicindex-0.8.8+26.4-modrinth.jar";
+            "hash" = "sha512-EiYvR12eN7oWY/Oi5lK/fdi/YKkGnvIA3KiX9FNje5818Mpbez2PuD28Pmijdr0uQWHj7jAOzwz6eZSU/4jkzg==";
+        };
     in {
         "JTS5UaQD" = _JTS5UaQD;
         "tyqAwfVm" = _tyqAwfVm;
@@ -206,12 +231,18 @@ let
         "MAWWgeGR" = _MAWWgeGR;
         "xECbNzxl" = _xECbNzxl;
         "BcW2wZoJ" = _BcW2wZoJ;
-        "fabric-1.21.11" = _BcW2wZoJ;
-        "fabric-26.2" = _MAWWgeGR;
-        "fabric-26.1.2" = _xECbNzxl;
-        "fabric-26.1" = _xECbNzxl;
-        "fabric-26.1.1" = _xECbNzxl;
-        "fabric-26.3" = _iMoRhv0u;
+        "5931na33" = _5931na33;
+        "jN6hHBBc" = _jN6hHBBc;
+        "f1JSnwvW" = _f1JSnwvW;
+        "Q4EsNbHM" = _Q4EsNbHM;
+        "gyYeLqrK" = _gyYeLqrK;
+        "fabric-1.21.11" = _5931na33;
+        "fabric-26.2" = _f1JSnwvW;
+        "fabric-26.1.2" = _jN6hHBBc;
+        "fabric-26.1" = _jN6hHBBc;
+        "fabric-26.1.1" = _jN6hHBBc;
+        "fabric-26.3" = _Q4EsNbHM;
+        "fabric-26.4" = _gyYeLqrK;
         "pkg-0.6.5" = _JTS5UaQD;
         "pkg-0.6.6+1.21.11" = _tyqAwfVm;
         "pkg-0.6.6+26.2" = _5XDQSQlH;
@@ -246,7 +277,12 @@ let
         "pkg-0.8.7+26.2" = _MAWWgeGR;
         "pkg-0.8.7+26.1" = _xECbNzxl;
         "pkg-0.8.7+1.21.11" = _BcW2wZoJ;
-        "default" = _BcW2wZoJ;
+        "pkg-0.8.8+1.21.11" = _5931na33;
+        "pkg-0.8.8+26.1" = _jN6hHBBc;
+        "pkg-0.8.8+26.2" = _f1JSnwvW;
+        "pkg-0.8.8+26.3" = _Q4EsNbHM;
+        "pkg-0.8.8+26.4" = _gyYeLqrK;
+        "default" = _gyYeLqrK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-schematic-index";

@@ -91,6 +91,16 @@ let
             "file" = "extra_gauges-2.2.0.jar";
             "hash" = "sha512-dsyDssHOSTFNLXiLqllBbQvm7aQbvAtzxtrXRAXy4amm3huL5GCXpPw3Z6wuJkUikFxOMRmF+hlBqqnxqEwZGA==";
         };
+        _4cPNISPk = {
+            "id" = "4cPNISPk";
+            "file" = "extra_gauges-2.3.0.jar";
+            "hash" = "sha512-i5iDB+5d0t9qw8dlc/QQCgd1+v8GCw7ror3AchadsRN8pTME/nau4kQfFEmsBHZYQhm4ZDQo0w1pFxpzkGH5Kg==";
+        };
+        _I7mYY07s = {
+            "id" = "I7mYY07s";
+            "file" = "extra_gauges-2.3.0.jar";
+            "hash" = "sha512-LynHVg+3jywTwfoMUMBXuy+ZPOdZGvF8DjWdG52nbSDN9Osjdum9Kup4XhTcnHU0c91l7Muj/e6Gu/sHo1fwQA==";
+        };
     in {
         "ioWFLqfJ" = _ioWFLqfJ;
         "jU8WnmFW" = _jU8WnmFW;
@@ -110,8 +120,10 @@ let
         "7ogQOYHA" = _7ogQOYHA;
         "xtIBXji9" = _xtIBXji9;
         "nfiXMLiA" = _nfiXMLiA;
-        "neoforge-1.21.1" = _nfiXMLiA;
-        "forge-1.20.1" = _ZbA0Ejq9;
+        "4cPNISPk" = _4cPNISPk;
+        "I7mYY07s" = _I7mYY07s;
+        "neoforge-1.21.1" = _4cPNISPk;
+        "forge-1.20.1" = _I7mYY07s;
         "pkg-1.0.0-rc4" = _ioWFLqfJ;
         "pkg-1.1.0-beta" = _kyDON0kP;
         "pkg-1.1.1" = _aQ9aVVzN;
@@ -127,7 +139,8 @@ let
         "pkg-2.1.2" = _7ogQOYHA;
         "pkg-2.1.3" = _xtIBXji9;
         "pkg-2.2.0" = _nfiXMLiA;
-        "default" = _nfiXMLiA;
+        "pkg-2.3.0" = _I7mYY07s;
+        "default" = _I7mYY07s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extra-gauges";

@@ -31,6 +31,11 @@ let
             "file" = "Clear Lava.zip";
             "hash" = "sha512-CwK1bCVJwNHSkkV4PFWAcCk7/iQbLKtj413Nyqdq/bXZzV7DlsVDIGpBPnI1hRb3siyLa5Rw6Lp6/iVFTFVWtA==";
         };
+        _kpXvPIWr = {
+            "id" = "kpXvPIWr";
+            "file" = "Clear Lava.zip";
+            "hash" = "sha512-/5TETuo9yE2iGrT7tChb7SrBVsuzIJPGM/BfRXh8TXH/gyEcPlIxc9Ch8OB0tQQ+ho38DG7bdD9OJF3rb5tIhQ==";
+        };
     in {
         "EA8ocXcy" = _EA8ocXcy;
         "v2cCCQQ1" = _v2cCCQQ1;
@@ -38,6 +43,7 @@ let
         "fnTEpUPW" = _fnTEpUPW;
         "mjlXRwo5" = _mjlXRwo5;
         "Nrdda65C" = _Nrdda65C;
+        "kpXvPIWr" = _kpXvPIWr;
         "minecraft-1.21.9" = _v2cCCQQ1;
         "minecraft-1.21.10" = _v2cCCQQ1;
         "minecraft-1.21.11" = _v2cCCQQ1;
@@ -46,13 +52,15 @@ let
         "minecraft-26.1.2" = _6DAsrCd2;
         "minecraft-26.2" = _fnTEpUPW;
         "minecraft-26.3" = _Nrdda65C;
+        "minecraft-26.4" = _kpXvPIWr;
         "pkg-1.0.0" = _EA8ocXcy;
         "pkg-1.0.1" = _v2cCCQQ1;
         "pkg-1.0.2" = _6DAsrCd2;
         "pkg-1.1" = _fnTEpUPW;
         "pkg-1.1.1" = _mjlXRwo5;
         "pkg-1.1.2" = _Nrdda65C;
-        "default" = _Nrdda65C;
+        "pkg-1.1.3" = _kpXvPIWr;
+        "default" = _kpXvPIWr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clear-lava";

@@ -11,14 +11,22 @@ let
             "file" = "random-drops-1.1.0.jar";
             "hash" = "sha512-WH8QvCLNDd/sBZF1hf8uQhF/EQi/8GjI/Jkz1LLX00/v4q5wcwtnrowNAZPhg36vwlRIaB7MjzeguJTIuecKtw==";
         };
+        _VR74NUt4 = {
+            "id" = "VR74NUt4";
+            "file" = "random-drops-1.2.0.jar";
+            "hash" = "sha512-CFaHAIOb1gAs/xENbySL5LW3moYZs2BC71d2YIfAIRlW3iLtpbgOHRrfng+eeoYhNBuVOkzjf6R8OhYCrs8IWg==";
+        };
     in {
         "3qwmp0VA" = _3qwmp0VA;
         "Q06Oq3v4" = _Q06Oq3v4;
+        "VR74NUt4" = _VR74NUt4;
         "fabric-26.2" = _3qwmp0VA;
         "fabric-26.3" = _Q06Oq3v4;
+        "fabric-26.4" = _VR74NUt4;
         "pkg-1.0.0" = _3qwmp0VA;
         "pkg-1.1.0" = _Q06Oq3v4;
-        "default" = _Q06Oq3v4;
+        "pkg-1.2.0" = _VR74NUt4;
+        "default" = _VR74NUt4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "block-drops-are-random";

@@ -346,6 +346,11 @@ let
             "file" = "supermartijn642configlib-1.1.8-neoforge-mc26.4.jar";
             "hash" = "sha512-nKWIpcuy2TRaTBy2z2u2YQDf0chywgrNkQgHRsGNkW2EmPVc0qE/BUzcP1IWrO6inR2xUfiCYjAETG8CO0uVWA==";
         };
+        _XVleOgTG = {
+            "id" = "XVleOgTG";
+            "file" = "supermartijn642configlib-1.1.8-forge-mc26.4.jar";
+            "hash" = "sha512-dI2QSFVwWe5o3C9NDsfshWGKux5+vSX1fgmd+WnQ6UYNwsijT9IsW/SzMcH/wY87g/XMFoK3dd4b0y2tx7TGmw==";
+        };
     in {
         "IODfugHm" = _IODfugHm;
         "weSCXEK2" = _weSCXEK2;
@@ -416,6 +421,7 @@ let
         "q9mq1IDs" = _q9mq1IDs;
         "bCBKAUV3" = _bCBKAUV3;
         "EamsxnUU" = _EamsxnUU;
+        "XVleOgTG" = _XVleOgTG;
         "forge-1.12" = _IJL4TGRd;
         "forge-1.12.1" = _IJL4TGRd;
         "forge-1.12.2" = _IJL4TGRd;
@@ -467,6 +473,7 @@ let
         "forge-26.1.2" = _DsOjg1J5;
         "forge-26.2" = _1WLS20zA;
         "forge-26.3" = _q9mq1IDs;
+        "forge-26.4" = _XVleOgTG;
         "fabric-1.18" = _YYWuaEEi;
         "fabric-1.18.1" = _YYWuaEEi;
         "fabric-1.18.2" = _YYWuaEEi;
@@ -653,7 +660,8 @@ let
         "pkg-1.1.8-forge-mc26.3" = _q9mq1IDs;
         "pkg-1.1.8-fabric-mc26.4" = _bCBKAUV3;
         "pkg-1.1.8-neoforge-mc26.4" = _EamsxnUU;
-        "default" = _EamsxnUU;
+        "pkg-1.1.8-forge-mc26.4" = _XVleOgTG;
+        "default" = _XVleOgTG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "supermartijn642s-config-lib";

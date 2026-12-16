@@ -241,6 +241,21 @@ let
             "file" = "Boosted-Brightness-Remastered-NeoForge-26.3-1.2.1.jar";
             "hash" = "sha512-Y0aHMfZbQzqO/Ub5y4RgYDqoeRQfdrZPuRt57yKWBDKfF7Xmr8AiBtMG0CxIE1yRHSBdDFf0umpMwMNoHrcUSQ==";
         };
+        _stPTNTm4 = {
+            "id" = "stPTNTm4";
+            "file" = "Boosted-Brightness-Remastered-Fabric-26.4-1.0.5.jar";
+            "hash" = "sha512-b3NfD2AC/b07YRzVudNexYfEWfSc15Ngqqrv4Utx2TmRIgfvaluYGFrPRRPDTQ7dU92hHBM6pnqzFC9WYH3BuQ==";
+        };
+        _EobXkYgQ = {
+            "id" = "EobXkYgQ";
+            "file" = "Boosted-Brightness-Remastered-Forge-26.4-1.3.jar";
+            "hash" = "sha512-D0t7PwKS40RiKOebIzrTWrzleT2yanNc2OF5cpi7cOEZQ/Mnq5ozjAsLax0Qz86kQxPqKUI92QkZnKwxLEaUAg==";
+        };
+        _ud1BGKMO = {
+            "id" = "ud1BGKMO";
+            "file" = "Boosted-Brightness-Remastered-NeoForge-26.4-1.2.1.jar";
+            "hash" = "sha512-VyNSbB8ZkBrnY988d4H8TJBcardH+zlD//sFTzAK8RJEtnYRyk4QCvaQaO1/MQFCG1JvabU7tqTx3O9hs2vuqQ==";
+        };
     in {
         "IUNTm67v" = _IUNTm67v;
         "vYDMEsV3" = _vYDMEsV3;
@@ -290,6 +305,9 @@ let
         "NIvuycyr" = _NIvuycyr;
         "PY2SBO8n" = _PY2SBO8n;
         "yqBwDC3r" = _yqBwDC3r;
+        "stPTNTm4" = _stPTNTm4;
+        "EobXkYgQ" = _EobXkYgQ;
+        "ud1BGKMO" = _ud1BGKMO;
         "fabric-1.21" = _IUNTm67v;
         "fabric-1.21.1" = _IUNTm67v;
         "fabric-1.21.2" = _IUNTm67v;
@@ -301,6 +319,7 @@ let
         "fabric-26.1.2" = _vwHwx707;
         "fabric-26.2" = _stH2Yok6;
         "fabric-26.3" = _gSb8ImJ1;
+        "fabric-26.4" = _stPTNTm4;
         "forge-1.21.1" = _RXJv8x2Z;
         "forge-1.20.1" = _8piHVj2e;
         "forge-1.21.10" = _RRiuShIp;
@@ -310,6 +329,7 @@ let
         "forge-26.1.2" = _s3JoSQrY;
         "forge-26.2" = _JFhRNTME;
         "forge-26.3" = _9ieinazA;
+        "forge-26.4" = _EobXkYgQ;
         "neoforge-1.20.1" = _8piHVj2e;
         "neoforge-1.21.1" = _9SIcxTb5;
         "neoforge-1.21.10" = _BIsaUgrg;
@@ -319,6 +339,7 @@ let
         "neoforge-26.1.2" = _fdFyB02G;
         "neoforge-26.2" = _PY2SBO8n;
         "neoforge-26.3" = _yqBwDC3r;
+        "neoforge-26.4" = _ud1BGKMO;
         "pkg-1.0" = _fdFyB02G;
         "pkg-1.0.0" = _vwHwx707;
         "pkg-1" = _s3JoSQrY;
@@ -330,10 +351,11 @@ let
         "pkg-1.3-forge-26.3" = _m8qkYj7g;
         "pkg-1.0.4" = _yyOiB04O;
         "pkg-1.1.1" = _PY2SBO8n;
-        "pkg-1.0.5" = _gSb8ImJ1;
+        "pkg-1.0.5" = _stPTNTm4;
         "pkg-1.3.1" = _9ieinazA;
-        "pkg-1.2.1" = _yqBwDC3r;
-        "default" = _yqBwDC3r;
+        "pkg-1.2.1" = _ud1BGKMO;
+        "pkg-1.3" = _EobXkYgQ;
+        "default" = _ud1BGKMO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boosted-brightness-remastered";

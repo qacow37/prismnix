@@ -376,6 +376,16 @@ let
             "file" = "diggus-maximus-fabric-1.8.1+mc26.3.jar";
             "hash" = "sha512-b/Rur++Jjv0BT/O0Bq8s+blAnXdvu8PT+F+fjz9YvHbv05GbGnMgLit+XsAkmw+sPnNJclTeobKs4aA/dh7tGg==";
         };
+        _wjwhI3Zy = {
+            "id" = "wjwhI3Zy";
+            "file" = "diggus-maximus-neoforge-1.8.1+mc26.4.jar";
+            "hash" = "sha512-jqmQFulW7dXLlGjbzAEeD5ySTFqOOWaZUbyhWgYBjiYiDtsD8azU+Q5ee2bmBmdpYw+VcBqhMFddK1NJSBqcEw==";
+        };
+        _B6HKPisO = {
+            "id" = "B6HKPisO";
+            "file" = "diggus-maximus-fabric-1.8.1+mc26.4.jar";
+            "hash" = "sha512-7grYhcvkjFcDBHYje6IRzyfFWJ4ggsuzPOL3+B+yMIvxtGVySG/lytlvcGff9X6ghi3rpDAEWBjMHfT54DK/Zg==";
+        };
     in {
         "9I7LDQVe" = _9I7LDQVe;
         "xCiB3yqJ" = _xCiB3yqJ;
@@ -452,6 +462,8 @@ let
         "kwdhdfeV" = _kwdhdfeV;
         "SvG4maak" = _SvG4maak;
         "KYzPcg9w" = _KYzPcg9w;
+        "wjwhI3Zy" = _wjwhI3Zy;
+        "B6HKPisO" = _B6HKPisO;
         "fabric-1.21.2" = _xCiB3yqJ;
         "fabric-1.21.3" = _xCiB3yqJ;
         "fabric-1.21.4" = _HcCc3gsu;
@@ -467,6 +479,7 @@ let
         "fabric-26.1.2" = _uA8jFdQI;
         "fabric-26.2" = _kwdhdfeV;
         "fabric-26.3" = _KYzPcg9w;
+        "fabric-26.4" = _B6HKPisO;
         "neoforge-1.21.4" = _NoWHuvYd;
         "neoforge-1.21.5" = _P51QbmI6;
         "neoforge-1.21.6" = _1mkihEoq;
@@ -480,6 +493,7 @@ let
         "neoforge-26.1.2" = _rCe0ahdw;
         "neoforge-26.2" = _3NrDqr0H;
         "neoforge-26.3" = _SvG4maak;
+        "neoforge-26.4" = _wjwhI3Zy;
         "pkg-1.7.0" = _9I7LDQVe;
         "pkg-1.7.1+mc1.21.3" = _xCiB3yqJ;
         "pkg-1.7.1+mc1.21.4" = _W9MuiNYR;
@@ -519,7 +533,8 @@ let
         "pkg-1.8.0+mc26.2" = _U3nuHu4P;
         "pkg-1.8.1+mc26.2" = _kwdhdfeV;
         "pkg-1.8.1+mc26.3" = _KYzPcg9w;
-        "default" = _KYzPcg9w;
+        "pkg-1.8.1+mc26.4" = _B6HKPisO;
+        "default" = _B6HKPisO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "diggus-maximus-reborn";

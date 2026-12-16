@@ -106,6 +106,11 @@ let
             "file" = "hammersandexcavators-1.0.5-26.3.jar";
             "hash" = "sha512-g8dhuvp+Ssfdm1vj1fbMtbjWf5m/8MS4vRy9QKwsuvT0LhB9y2iujH00o6RG3q9nckqCHUJv6HUx+SM9QQkf5A==";
         };
+        _hXxf36lZ = {
+            "id" = "hXxf36lZ";
+            "file" = "hammersandexcavators-1.0.2-26.4.jar";
+            "hash" = "sha512-HVfq5Tl0vL24/5buXWkMdt6HWAaiFGbcW4nXZWeL/yL3YgiGWtcG6jFTtasV71sMXfpjLIJNO88N1x+czFF9cw==";
+        };
     in {
         "6KYGeC4S" = _6KYGeC4S;
         "pvBOVmEu" = _pvBOVmEu;
@@ -128,11 +133,13 @@ let
         "eWPrzNQ0" = _eWPrzNQ0;
         "zotDQQEZ" = _zotDQQEZ;
         "JdJiOgRU" = _JdJiOgRU;
+        "hXxf36lZ" = _hXxf36lZ;
         "fabric-26.1" = _GwLMINL7;
         "fabric-26.1.1" = _KxgnOyOp;
         "fabric-26.1.2" = _DKOZ3UHU;
         "fabric-26.2" = _eaOuo0AJ;
         "fabric-26.3" = _eWPrzNQ0;
+        "fabric-26.4" = _hXxf36lZ;
         "neoforge-26.1" = _R0YhysBz;
         "neoforge-26.1.1" = _R0YhysBz;
         "neoforge-26.1.2" = _R0YhysBz;
@@ -150,7 +157,8 @@ let
         "pkg-1.0.1-26.3" = _eWPrzNQ0;
         "pkg-1.0.3-26.3" = _zotDQQEZ;
         "pkg-1.0.5-26.3" = _JdJiOgRU;
-        "default" = _JdJiOgRU;
+        "pkg-1.0.2-26.4" = _hXxf36lZ;
+        "default" = _hXxf36lZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hammers-and-excavators-miners-dream";

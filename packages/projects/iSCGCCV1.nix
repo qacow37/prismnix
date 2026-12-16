@@ -231,6 +231,16 @@ let
             "file" = "completionistsindex-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-g0ATuCK5X74mLMv0O1c2M/sQ66wV6ZsNA2rdV+EhTlJXYh+kVRfF12tCi6CtON2MC85aCSDJ/vvr9EmyY5aTsA==";
         };
+        _AeGCm6CK = {
+            "id" = "AeGCm6CK";
+            "file" = "completionistsindex-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-iFgVY03EPN0wOysOLGEzXT9nxbMEckM57Pjehjtn+g69ZXGmqXLfC1JTZSJ8kCOVtg+gJqNRF3MLDuyDSOoE6g==";
+        };
+        _EkLTQg8s = {
+            "id" = "EkLTQg8s";
+            "file" = "completionistsindex-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-qYAdUSC7IkEzZ7mZ4vqJE07kcsuXDfxiFO/j2WbwKCwmhbd/d3BzEbIo+GpmCBF6lsT5U1LzRvMyhpGKyzJzXA==";
+        };
     in {
         "py1eQ7t4" = _py1eQ7t4;
         "6M0oVt8X" = _6M0oVt8X;
@@ -278,6 +288,8 @@ let
         "oX82yx8K" = _oX82yx8K;
         "nIQaauRj" = _nIQaauRj;
         "HjAiJmDB" = _HjAiJmDB;
+        "AeGCm6CK" = _AeGCm6CK;
+        "EkLTQg8s" = _EkLTQg8s;
         "forge-1.19.2" = _py1eQ7t4;
         "forge-1.19.3" = _RBdrDOc1;
         "forge-1.19.4" = _LBCXLxEE;
@@ -307,6 +319,7 @@ let
         "fabric-26.1.2" = _KHMex8IR;
         "fabric-26.2" = _ODTjpvrJ;
         "fabric-26.3" = _nIQaauRj;
+        "fabric-26.4" = _AeGCm6CK;
         "neoforge-1.20.4" = _wZVswVoD;
         "neoforge-1.21.1" = _nx3WY9Ju;
         "neoforge-1.21.3" = _UI5DdnaB;
@@ -323,6 +336,7 @@ let
         "neoforge-26.1.2" = _gJvaKAeI;
         "neoforge-26.2" = _oX82yx8K;
         "neoforge-26.3" = _HjAiJmDB;
+        "neoforge-26.4" = _EkLTQg8s;
         "pkg-v4.0.0-1.19.2-Forge" = _py1eQ7t4;
         "pkg-v4.0.0-1.19.2-Fabric" = _6M0oVt8X;
         "pkg-v5.0.0-1.19.3-Forge" = _RBdrDOc1;
@@ -363,7 +377,8 @@ let
         "pkg-26.1.0" = _gJvaKAeI;
         "pkg-26.2.0" = _oX82yx8K;
         "pkg-26.3.0" = _HjAiJmDB;
-        "default" = _HjAiJmDB;
+        "pkg-26.4.0" = _EkLTQg8s;
+        "default" = _EkLTQg8s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "completionists-index";

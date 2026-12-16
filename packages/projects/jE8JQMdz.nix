@@ -36,6 +36,16 @@ let
             "file" = "mrchair1s-skin-changer-2.0.1.jar";
             "hash" = "sha512-oVgUHbhZQjusrFPnWa7/sseVm2kByBxToYnDr1QHc1kUC7h3C/irNqNJLznYPxrUxdptSGlKLbrsZkck+2jpVA==";
         };
+        _jWDjTQny = {
+            "id" = "jWDjTQny";
+            "file" = "mrchair1s-skin-changer-2.1.0.jar";
+            "hash" = "sha512-lMM3g/wEs9xzj0dP587/57B7dH1RJHLUFb6xvgWp7Z7dUb25Bj5B70q8320DPn4Xsax7sniZi7WJOFGJ3Fjbsw==";
+        };
+        _WwA2CsMv = {
+            "id" = "WwA2CsMv";
+            "file" = "mrchair1s_skin_changer-2.1.0-neoforge+26.2.jar";
+            "hash" = "sha512-bEbSTsy0r+3Ji7Pce6Imdc7jq2K02Wd0ThjiKqRDVQ2LcDkwndNKrjfzBWAIn35pLYFbS4ZVvSuF/eImYmTC2Q==";
+        };
     in {
         "8RNH9ds4" = _8RNH9ds4;
         "sev0JRk9" = _sev0JRk9;
@@ -44,15 +54,19 @@ let
         "UrUeODl2" = _UrUeODl2;
         "Wz24qfrh" = _Wz24qfrh;
         "342SrjA3" = _342SrjA3;
+        "jWDjTQny" = _jWDjTQny;
+        "WwA2CsMv" = _WwA2CsMv;
         "fabric-1.21.1" = _BsfErLWa;
-        "fabric-26.2" = _342SrjA3;
+        "fabric-26.2" = _jWDjTQny;
+        "neoforge-26.2" = _WwA2CsMv;
         "pkg-1.5.0" = _8RNH9ds4;
         "pkg-1.6.1" = _sev0JRk9;
         "pkg-1.7.1" = _BsfErLWa;
         "pkg-1.7.3" = _UrUeODl2;
         "pkg-2.0.0" = _Wz24qfrh;
         "pkg-2.0.1" = _342SrjA3;
-        "default" = _342SrjA3;
+        "pkg-2.1.0" = _WwA2CsMv;
+        "default" = _WwA2CsMv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mrchair1s-skin-changer";

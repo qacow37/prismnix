@@ -1571,6 +1571,21 @@ let
             "file" = "Saros-Road-Signs-NeoForge-26.3-4.21.1.jar";
             "hash" = "sha512-lCRcA6TgKHUaU6TjLapOtCogqG1pR6yrhoppx8ado90jOuNtpovjytTJbS4cOnltYuft/tzxs5JUoaJOTTjSwg==";
         };
+        _a2lPmL0Y = {
+            "id" = "a2lPmL0Y";
+            "file" = "Saros-Road-Signs-Fabric-26.4-4.22.jar";
+            "hash" = "sha512-mU4S96b6PWpYpxpfzzItvu9JuKXiTrpW7tEyC5ZeUgGhxNHvNfPcWfJyXVLc8YIeBO08CCUmk/4OsbLGSagyEQ==";
+        };
+        _M97Y7Yw0 = {
+            "id" = "M97Y7Yw0";
+            "file" = "Saros-Road-Signs-Forge-26.4-4.22.1.jar";
+            "hash" = "sha512-+GzB7djjrIsJnZyToIO6D3bQgTz1zGmA5+USal3Q91TyQNffSU+Og80kOK4J9XmKtloVZwVCYDUJmWgbEpOxaQ==";
+        };
+        _Mk3AgZJD = {
+            "id" = "Mk3AgZJD";
+            "file" = "Saros-Road-Signs-NeoForge-26.4-4.21.1.jar";
+            "hash" = "sha512-OF/oPuEX5rQsq4QadxiCHymxrDw1AccR2hqBPMnJiHJ2urccp4LpufXc/ynhZwBz4XGM80kfZZ2SgQshhbvQTA==";
+        };
     in {
         "ZvFGXld5" = _ZvFGXld5;
         "1nd6NRlc" = _1nd6NRlc;
@@ -1886,6 +1901,9 @@ let
         "jEZWbVAn" = _jEZWbVAn;
         "GZ3JTFNc" = _GZ3JTFNc;
         "XQwY2eab" = _XQwY2eab;
+        "a2lPmL0Y" = _a2lPmL0Y;
+        "M97Y7Yw0" = _M97Y7Yw0;
+        "Mk3AgZJD" = _Mk3AgZJD;
         "forge-1.16.5" = _ZvFGXld5;
         "forge-1.18.2" = _1nd6NRlc;
         "forge-1.19.2" = _MxG0HgRX;
@@ -1908,6 +1926,7 @@ let
         "forge-26.1.2" = _fJoyYJJr;
         "forge-26.2" = _LxOdCbfM;
         "forge-26.3" = _GZ3JTFNc;
+        "forge-26.4" = _M97Y7Yw0;
         "fabric-1.19.2" = _HgsryM7a;
         "fabric-1.20.1" = _kdgha3Lu;
         "fabric-1.21.1" = _S5DKyqfZ;
@@ -1918,6 +1937,7 @@ let
         "fabric-26.2" = _YJv0SCO1;
         "fabric-1.21.10" = _ni2DxOGj;
         "fabric-26.3" = _jEZWbVAn;
+        "fabric-26.4" = _a2lPmL0Y;
         "quilt-1.19.2" = _HgsryM7a;
         "quilt-1.20.1" = _MD6ahJhg;
         "neoforge-1.21.1" = _cnLFPrk4;
@@ -1927,6 +1947,7 @@ let
         "neoforge-26.1.2" = _1SwRZ2fK;
         "neoforge-26.2" = _5iLC2UBF;
         "neoforge-26.3" = _XQwY2eab;
+        "neoforge-26.4" = _Mk3AgZJD;
         "pkg-3.2" = _kWtdogzQ;
         "pkg-1.4" = _HgsryM7a;
         "pkg-1.3" = _MD6ahJhg;
@@ -1997,7 +2018,7 @@ let
         "pkg-4.7.6" = _UgFPuGPY;
         "pkg-4.8.7" = _8JczdEsL;
         "pkg-4.14.9" = _PSbCvqMZ;
-        "pkg-4.22" = _jEZWbVAn;
+        "pkg-4.22" = _a2lPmL0Y;
         "pkg-4.13.9" = _hDtHlATx;
         "pkg-4.14.10" = _TjOoASKc;
         "pkg-4.7.7" = _TMhup784;
@@ -2021,9 +2042,9 @@ let
         "pkg-4.7.9" = _1SwRZ2fK;
         "pkg-4.6.11" = _LxOdCbfM;
         "pkg-4.8.10" = _5iLC2UBF;
-        "pkg-4.22.1" = _GZ3JTFNc;
-        "pkg-4.21.1" = _XQwY2eab;
-        "default" = _XQwY2eab;
+        "pkg-4.22.1" = _M97Y7Yw0;
+        "pkg-4.21.1" = _Mk3AgZJD;
+        "default" = _Mk3AgZJD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-road-signs";

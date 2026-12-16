@@ -1196,6 +1196,16 @@ let
             "file" = "commandkeys-fabric-3.105.0-beta.2+26.4-rc-1.jar";
             "hash" = "sha512-mOGcQBVhQkHut8neF+SmTJsMRINHTU1PLpTrXpgLiVeSApaDS2kHp912+EFxqTnlZBE/NtUXcLcZXh+9P1f9Fw==";
         };
+        _KdF2fWq2 = {
+            "id" = "KdF2fWq2";
+            "file" = "commandkeys-fabric-3.105.0-beta.3+26.4.jar";
+            "hash" = "sha512-hBNh98wHAlZiqye6MbW5/gquH6RzzD6BSS61FeD/ZWNRlMqdxQfG6BM/KoOCW5s8CIyrUV4zcWQF5Imf4W7njw==";
+        };
+        _bs95csG3 = {
+            "id" = "bs95csG3";
+            "file" = "commandkeys-neoforge-3.105.0-beta.3+26.4.jar";
+            "hash" = "sha512-F3/soVV8RwcOjg827amkNF1bx4dZtcFrrpSGPj56Rg56JUco23o+Dk2r7geCx5hRjQFhH1x1Bd0Ia81TKFOTMg==";
+        };
     in {
         "ZP8TffDN" = _ZP8TffDN;
         "jcAyUJzB" = _jcAyUJzB;
@@ -1436,6 +1446,8 @@ let
         "AAJH1xtb" = _AAJH1xtb;
         "Iy4HEVqu" = _Iy4HEVqu;
         "TMB3Hf2Z" = _TMB3Hf2Z;
+        "KdF2fWq2" = _KdF2fWq2;
+        "bs95csG3" = _bs95csG3;
         "fabric-1.19.3" = _ZP8TffDN;
         "fabric-1.19.4" = _jcAyUJzB;
         "fabric-1.20" = _Stbv4d97;
@@ -1472,6 +1484,7 @@ let
         "fabric-26.3-rc-3" = _avXFKdmr;
         "fabric-26.3" = _97cz67i3;
         "fabric-26.4-rc-1" = _TMB3Hf2Z;
+        "fabric-26.4" = _KdF2fWq2;
         "quilt-1.20" = _XtEGQ7pY;
         "quilt-1.20.1" = _XtEGQ7pY;
         "quilt-1.20.2" = _hzJeIlSk;
@@ -1508,6 +1521,7 @@ let
         "neoforge-26.1.2" = _88cpRMRE;
         "neoforge-26.2" = _G717UTbz;
         "neoforge-26.3" = _AAJH1xtb;
+        "neoforge-26.4" = _bs95csG3;
         "pkg-1.0.1+mc1.19.3" = _ZP8TffDN;
         "pkg-1.0.1+mc1.19.4" = _jcAyUJzB;
         "pkg-1.1.0-beta.01" = _EYFLcITi;
@@ -1612,7 +1626,8 @@ let
         "pkg-3.104.2+26.3" = _AAJH1xtb;
         "pkg-3.105.0-beta.1+26.4-rc-1" = _Iy4HEVqu;
         "pkg-3.105.0-beta.2+26.4-rc-1" = _TMB3Hf2Z;
-        "default" = _TMB3Hf2Z;
+        "pkg-3.105.0-beta.3+26.4" = _bs95csG3;
+        "default" = _bs95csG3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "commandkeys";

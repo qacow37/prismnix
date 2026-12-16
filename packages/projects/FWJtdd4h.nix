@@ -51,6 +51,16 @@ let
             "file" = "op-netherite-1.3.1.jar";
             "hash" = "sha512-bLlh0h95VfO28IMyego2Vv7xhA5RfSBzt8UnOV1PCm25zz7bPUKF9+qqwcWv5QNTn0jU0VneKdQun087g+qmTQ==";
         };
+        _5sG2kdEb = {
+            "id" = "5sG2kdEb";
+            "file" = "opnetherite26.3v1.3.2.zip";
+            "hash" = "sha512-TsoMh2xywXup51JBako7o9Du55t0bgzhrWhOzq+1l8xWw+o6MvnYeOOIyfvN/KkAXHp0sdKgjK8+OjfmZdJDWA==";
+        };
+        _oqPcACap = {
+            "id" = "oqPcACap";
+            "file" = "op-netherite-1.3.2.jar";
+            "hash" = "sha512-gN6RcD8Hzr92jYVcqsUJQyYx922ef5ftai5h4RSHv+UVhCxyYqDd+KMPCMXgwTQWlQNfcBuX+RcTJ9zvumlxAQ==";
+        };
     in {
         "iYDEkzzw" = _iYDEkzzw;
         "zidU6dHZ" = _zidU6dHZ;
@@ -62,31 +72,38 @@ let
         "WeP9Bqtw" = _WeP9Bqtw;
         "mbSv1L7W" = _mbSv1L7W;
         "3pTBf1sY" = _3pTBf1sY;
+        "5sG2kdEb" = _5sG2kdEb;
+        "oqPcACap" = _oqPcACap;
         "datapack-26.1" = _iYDEkzzw;
         "datapack-26.1.1" = _iYDEkzzw;
         "datapack-26.1.2" = _iYDEkzzw;
         "datapack-26.2" = _uYYTTe9e;
-        "datapack-26.3" = _mbSv1L7W;
+        "datapack-26.3" = _5sG2kdEb;
+        "datapack-26.4" = _5sG2kdEb;
         "fabric-26.1" = _zidU6dHZ;
         "fabric-26.1.1" = _zidU6dHZ;
         "fabric-26.1.2" = _zidU6dHZ;
         "fabric-26.2" = _ZiWAWJ6i;
-        "fabric-26.3" = _3pTBf1sY;
+        "fabric-26.3" = _oqPcACap;
+        "fabric-26.4" = _oqPcACap;
         "forge-26.1" = _zidU6dHZ;
         "forge-26.1.1" = _zidU6dHZ;
         "forge-26.1.2" = _zidU6dHZ;
         "forge-26.2" = _ZiWAWJ6i;
-        "forge-26.3" = _3pTBf1sY;
+        "forge-26.3" = _oqPcACap;
+        "forge-26.4" = _oqPcACap;
         "neoforge-26.1" = _zidU6dHZ;
         "neoforge-26.1.1" = _zidU6dHZ;
         "neoforge-26.1.2" = _zidU6dHZ;
         "neoforge-26.2" = _ZiWAWJ6i;
-        "neoforge-26.3" = _3pTBf1sY;
+        "neoforge-26.3" = _oqPcACap;
+        "neoforge-26.4" = _oqPcACap;
         "quilt-26.1" = _zidU6dHZ;
         "quilt-26.1.1" = _zidU6dHZ;
         "quilt-26.1.2" = _zidU6dHZ;
         "quilt-26.2" = _ZiWAWJ6i;
-        "quilt-26.3" = _3pTBf1sY;
+        "quilt-26.3" = _oqPcACap;
+        "quilt-26.4" = _oqPcACap;
         "pkg-1.0" = _iYDEkzzw;
         "pkg-1.0+mod" = _zidU6dHZ;
         "pkg-1.1" = _uYYTTe9e;
@@ -97,7 +114,9 @@ let
         "pkg-1.3+mod" = _WeP9Bqtw;
         "pkg-1.3.1" = _mbSv1L7W;
         "pkg-1.3.1+mod" = _3pTBf1sY;
-        "default" = _3pTBf1sY;
+        "pkg-1.3.2" = _5sG2kdEb;
+        "pkg-1.3.2+mod" = _oqPcACap;
+        "default" = _oqPcACap;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "op-netherite";

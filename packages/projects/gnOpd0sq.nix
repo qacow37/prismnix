@@ -31,6 +31,11 @@ let
             "file" = "tradeworks-1.0.8.jar";
             "hash" = "sha512-wWyZ9xx1q7d/l7x+jnLRVbce19mL25V60wln9y1AaoDxZdnJZxnGP/DzjpxLmWMTdFmA/qhDmqlBB0MJGArCNg==";
         };
+        _ymfnl9yq = {
+            "id" = "ymfnl9yq";
+            "file" = "tradeworks-1.0.8.jar";
+            "hash" = "sha512-LGnKYtprEJu2xikqnE9PH7wmqgXeT2AU1w/NPmHp6W5bFutdeIBUDkTN69KXe7oHpXqpjoao+1Lvy3xoH0yZOQ==";
+        };
     in {
         "fTgduQiV" = _fTgduQiV;
         "ljTiy9hQ" = _ljTiy9hQ;
@@ -38,14 +43,15 @@ let
         "KiTtrQS2" = _KiTtrQS2;
         "zdkVXpwz" = _zdkVXpwz;
         "wfvWwBks" = _wfvWwBks;
+        "ymfnl9yq" = _ymfnl9yq;
         "neoforge-1.21.1" = _wfvWwBks;
-        "forge-1.20.1" = _KiTtrQS2;
+        "forge-1.20.1" = _ymfnl9yq;
         "pkg-1.0.0" = _fTgduQiV;
         "pkg-1.0.4" = _ljTiy9hQ;
         "pkg-1.0.6" = _KiTtrQS2;
         "pkg-1.0.7" = _zdkVXpwz;
-        "pkg-1.0.8" = _wfvWwBks;
-        "default" = _wfvWwBks;
+        "pkg-1.0.8" = _ymfnl9yq;
+        "default" = _ymfnl9yq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tradeworks";

@@ -676,6 +676,11 @@ let
             "file" = "spectrum-1.13.1-1.21.1-neo.jar";
             "hash" = "sha512-L8j6Lb8X+qmJbeKRPhMzAfPhM3khuvOlZ5otFQjodya6X+LblIMa+SnpJYf5srrt/QRBWQwM7IGolAOG0+NTyw==";
         };
+        _LCDrlUJP = {
+            "id" = "LCDrlUJP";
+            "file" = "spectrum-1.10.7.jar";
+            "hash" = "sha512-z++77RSN8jar3RuWl4CBrkacpULi2MppscuBX2INg6waNVKeVu26HzORqWKd25LI2CApHypGpSMpslNME0USYw==";
+        };
     in {
         "ZqiJ0my1" = _ZqiJ0my1;
         "XgqfsaxR" = _XgqfsaxR;
@@ -812,11 +817,12 @@ let
         "1NXdW4Ie" = _1NXdW4Ie;
         "prvg2sYK" = _prvg2sYK;
         "SFAcr6AP" = _SFAcr6AP;
+        "LCDrlUJP" = _LCDrlUJP;
         "fabric-1.18.1" = _HYBdfvhk;
         "fabric-1.18.2" = _7YmKE57s;
         "fabric-1.19.2" = _cZcvzTh4;
         "fabric-1.20.1" = _1NXdW4Ie;
-        "fabric-1.21.1" = _7Wrr9tm5;
+        "fabric-1.21.1" = _LCDrlUJP;
         "quilt-1.19.2" = _bkeScaQT;
         "quilt-1.20.1" = _8Ri3sl6F;
         "neoforge-1.21.1" = _SFAcr6AP;
@@ -938,7 +944,8 @@ let
         "pkg-1.8.15-1.20.1-fabric" = _1NXdW4Ie;
         "pkg-1.13.0-1.21.1-neo" = _prvg2sYK;
         "pkg-1.13.1-1.21.1-neo" = _SFAcr6AP;
-        "default" = _SFAcr6AP;
+        "pkg-1.10.7-1.21.1-fabric" = _LCDrlUJP;
+        "default" = _LCDrlUJP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spectrum";

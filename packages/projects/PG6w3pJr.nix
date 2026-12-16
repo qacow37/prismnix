@@ -91,6 +91,26 @@ let
             "file" = "CraftebleOPItems-Datapack-1.2.zip";
             "hash" = "sha512-JDiIYs2RmMjs4qH2m6JWQRlbHVMAbXT+NkvVkRG85X8zLAZzF0BvAvghIETXCVE0FInwFaoIBMtJAXWcrCOWNA==";
         };
+        _2zZpmDXL = {
+            "id" = "2zZpmDXL";
+            "file" = "copi-1.0-quilt-26.4.jar";
+            "hash" = "sha512-GC/RhJeNLAa0c3m9iHfi0J9wr9rhkTBXe4XfGq71jdAtanD6TZuxOCvR91usFBEcmXEnRL4z4phodfmXvrV6KA==";
+        };
+        _NakEf8iJ = {
+            "id" = "NakEf8iJ";
+            "file" = "copi-1.0-neoforge-26.4.jar";
+            "hash" = "sha512-Qzva46nKdUO+rJHSL+HzCR+ednGlhLn+QtuvVBFeGXOvlx3+9eDKFR8EOg7u82FzjoZ0upSjeWyfa6ZJkZk2kg==";
+        };
+        _8bqiG5Us = {
+            "id" = "8bqiG5Us";
+            "file" = "copi-1.0-forge-26.4.jar";
+            "hash" = "sha512-3Q51UsDJD3tOdVRoR52wqGxjJPTJ/zzOZm1n525EDJqZ2U5SJGVrSBzsRnskpe9my9HDdFkSlRaL8ngjXpYoOA==";
+        };
+        _ImqYCOk4 = {
+            "id" = "ImqYCOk4";
+            "file" = "copi-1.0-fabric-26.4.jar";
+            "hash" = "sha512-wtAVlMMmZ4sN4RtPjzzyDjCObelkRo/pM0/dMv6+HRYVK9BXZdgktj1j5mpBUyfas54I2tnupzk/hVqWsF1bIw==";
+        };
     in {
         "Axuk4DQ5" = _Axuk4DQ5;
         "FMwuhJqU" = _FMwuhJqU;
@@ -110,6 +130,10 @@ let
         "gzqUJypT" = _gzqUJypT;
         "S5ZLjJ2c" = _S5ZLjJ2c;
         "XtYxj1jL" = _XtYxj1jL;
+        "2zZpmDXL" = _2zZpmDXL;
+        "NakEf8iJ" = _NakEf8iJ;
+        "8bqiG5Us" = _8bqiG5Us;
+        "ImqYCOk4" = _ImqYCOk4;
         "datapack-1.21.11" = _XtYxj1jL;
         "datapack-26.1" = _XtYxj1jL;
         "datapack-26.1.1" = _XtYxj1jL;
@@ -131,22 +155,26 @@ let
         "fabric-26.1.2" = _IzOmd91I;
         "fabric-26.2" = _L7oRdeNg;
         "fabric-26.3" = _yTqLswD5;
+        "fabric-26.4" = _ImqYCOk4;
         "forge-1.21.11" = _Wkn9ZwoE;
         "forge-26.1.2" = _d3khFL1X;
         "forge-26.2" = _Nhrr8iSN;
         "forge-26.3" = _6qLw1psQ;
+        "forge-26.4" = _8bqiG5Us;
         "neoforge-1.21.11" = _HxlftaFV;
         "neoforge-26.1.2" = _YNWyxlbJ;
         "neoforge-26.2" = _MZRyQO5T;
         "neoforge-26.3" = _wWgqUbxW;
+        "neoforge-26.4" = _NakEf8iJ;
         "quilt-1.21.11" = _bTJVcLKh;
         "quilt-26.1.2" = _hSm1AMD4;
         "quilt-26.2" = _gzqUJypT;
         "quilt-26.3" = _S5ZLjJ2c;
+        "quilt-26.4" = _2zZpmDXL;
         "pkg-1.1" = _Axuk4DQ5;
-        "pkg-1.0" = _S5ZLjJ2c;
+        "pkg-1.0" = _ImqYCOk4;
         "pkg-1.2" = _XtYxj1jL;
-        "default" = _XtYxj1jL;
+        "default" = _ImqYCOk4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftableopitems";

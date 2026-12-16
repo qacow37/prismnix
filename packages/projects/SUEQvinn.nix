@@ -531,6 +531,41 @@ let
             "file" = "moreores-7.0+1.21.8.jar";
             "hash" = "sha512-liibGHr+AHXjUSHpCC0lfA48Z/3bZBzP9puNI3gNiN2jCkgOUfXM3k2B2r3hdQy+TkBLj2UIXVcqHGG2aQ27Lw==";
         };
+        _VxwG70JO = {
+            "id" = "VxwG70JO";
+            "file" = "moreores-7.0.1+1.21.8.jar";
+            "hash" = "sha512-sE1PqZf1sXSV5f8xzjikRSwNxsrYlvKoaH/sEGEY/93kmiZIbkTIaKdmS/PpVI646lUEMBxNQvWoRM5dNo+lJw==";
+        };
+        _wOeOlA9Q = {
+            "id" = "wOeOlA9Q";
+            "file" = "moreores-7.0.1+1.21.10.jar";
+            "hash" = "sha512-Q8UHXutXoqeL6oMLZovAYrjY9JzYVt25bYBod79d7aUESou5ei3qe6ssa+ckF+mmp651X77PkQHq9vQt+qmtGw==";
+        };
+        _kYse894k = {
+            "id" = "kYse894k";
+            "file" = "moreores-7.0.1+1.21.11.jar";
+            "hash" = "sha512-5p12fWLBB5BpWIOr9jeUexckGcCGRrTUVwCG9CBKenLKUumaKGUSUiVK+Nd+g/tVzfUnMDPdUzOkPlI6M5wCKg==";
+        };
+        _v61CA3lN = {
+            "id" = "v61CA3lN";
+            "file" = "moreores-7.0.1+26.1.x.jar";
+            "hash" = "sha512-UFT0PM8Lg/YAkBRMde70AWLMedJmZbThH7tzdV/TuMQKqAGlo6kuMKNTQJQefwe/ElSX7wy7XWww845UFdrCIg==";
+        };
+        _erVuQpcn = {
+            "id" = "erVuQpcn";
+            "file" = "moreores-7.0.1+26.2.jar";
+            "hash" = "sha512-osAPSzCRTzJEvs61SIK0yYj/efiOyUy2IzMVSOisZ4GbcPVqizJXjpJPyKEjyJrWRJv/mvxErMSNtawMLzrb6A==";
+        };
+        _kD3VLyTQ = {
+            "id" = "kD3VLyTQ";
+            "file" = "moreores-7.0.2+26.3.jar";
+            "hash" = "sha512-HcLVHgMlkUyGnq7fglppYfkcGWy5l8r0BVMJ4p4rych2jLabbISCpPMKLWX7+oFvfkVq/GarvHeVwHGojZUu3g==";
+        };
+        _iUjrLXR4 = {
+            "id" = "iUjrLXR4";
+            "file" = "moreores-7.0+26.4.jar";
+            "hash" = "sha512-tMhaR5jXyWENUlNPQHyYW44IP8nDd6OGMl6+iB/fcewbpy0XMKdZSs8lHuBkoxu+2Sx5kH6BM6RALK7SS536Sw==";
+        };
     in {
         "aIU2iDKb" = _aIU2iDKb;
         "hp1hTVmU" = _hp1hTVmU;
@@ -638,6 +673,13 @@ let
         "bVjHwDQa" = _bVjHwDQa;
         "mZ3tXqgB" = _mZ3tXqgB;
         "kujuw6Gj" = _kujuw6Gj;
+        "VxwG70JO" = _VxwG70JO;
+        "wOeOlA9Q" = _wOeOlA9Q;
+        "kYse894k" = _kYse894k;
+        "v61CA3lN" = _v61CA3lN;
+        "erVuQpcn" = _erVuQpcn;
+        "kD3VLyTQ" = _kD3VLyTQ;
+        "iUjrLXR4" = _iUjrLXR4;
         "fabric-1.20.4" = _hp1hTVmU;
         "fabric-1.20.6" = _VzAKC9eD;
         "fabric-1.21-pre4" = _So7libM1;
@@ -646,17 +688,18 @@ let
         "fabric-1.21.1" = _r8K8MXh8;
         "fabric-1.21.4" = _l19JPsj1;
         "fabric-1.21.5" = _YOwtQ5Xn;
-        "fabric-1.21.6" = _kujuw6Gj;
-        "fabric-1.21.7" = _kujuw6Gj;
-        "fabric-1.21.8" = _kujuw6Gj;
-        "fabric-1.21.9" = _mZ3tXqgB;
-        "fabric-1.21.10" = _mZ3tXqgB;
-        "fabric-1.21.11" = _a1IHKTkZ;
-        "fabric-26.1" = _MWU0JD9I;
-        "fabric-26.1.1" = _MWU0JD9I;
-        "fabric-26.1.2" = _MWU0JD9I;
-        "fabric-26.2" = _NyZW0RK3;
-        "fabric-26.3" = _bVjHwDQa;
+        "fabric-1.21.6" = _VxwG70JO;
+        "fabric-1.21.7" = _VxwG70JO;
+        "fabric-1.21.8" = _VxwG70JO;
+        "fabric-1.21.9" = _wOeOlA9Q;
+        "fabric-1.21.10" = _wOeOlA9Q;
+        "fabric-1.21.11" = _kYse894k;
+        "fabric-26.1" = _v61CA3lN;
+        "fabric-26.1.1" = _v61CA3lN;
+        "fabric-26.1.2" = _v61CA3lN;
+        "fabric-26.2" = _erVuQpcn;
+        "fabric-26.3" = _kD3VLyTQ;
+        "fabric-26.4" = _iUjrLXR4;
         "pkg-1.0-1.20.4" = _aIU2iDKb;
         "pkg-1.1-1.20.4" = _hp1hTVmU;
         "pkg-1.0+1.20.6" = _mArCzOJr;
@@ -763,7 +806,14 @@ let
         "pkg-7.0.1+26.3" = _bVjHwDQa;
         "pkg-7.0+1.21.10" = _mZ3tXqgB;
         "pkg-7.0+1.21.8" = _kujuw6Gj;
-        "default" = _kujuw6Gj;
+        "pkg-7.0.1+1.21.8" = _VxwG70JO;
+        "pkg-7.0.1+1.21.10" = _wOeOlA9Q;
+        "pkg-7.0.1+1.21.11" = _kYse894k;
+        "pkg-7.0.1+26.1.x" = _v61CA3lN;
+        "pkg-7.0.1+26.2" = _erVuQpcn;
+        "pkg-7.0.2+26.3" = _kD3VLyTQ;
+        "pkg-7.0+26.4" = _iUjrLXR4;
+        "default" = _iUjrLXR4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moreores+";

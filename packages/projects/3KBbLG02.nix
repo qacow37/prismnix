@@ -146,6 +146,21 @@ let
             "file" = "EasyDiamond-fabric-26.3-3.4.1.jar";
             "hash" = "sha512-ARmsImu2EZ576M/zCSSNpRWi62UCC/3YVkLR+n3HpAE0D7lmBS+QWij+NO1PyUuRxrWxUuBLC1XadTcwCVHuMQ==";
         };
+        _NSWoEnID = {
+            "id" = "NSWoEnID";
+            "file" = "EasyDiamond-neoforge-26.4-3.4.2.jar";
+            "hash" = "sha512-NId305R/rXS3BGkWGjxI0EQOkyfDG2gBtwvMmrPp804MPVpgaLFCd+IhfYXMeJNoVQERCKmwDRn2/QTTRdN6Kg==";
+        };
+        _dY56f9Fm = {
+            "id" = "dY56f9Fm";
+            "file" = "EasyDiamond-forge-26.4-3.4.2.jar";
+            "hash" = "sha512-MDtpksAX8tEDv5jOhuTMnkTmT2Zk5sBYDC8HuDxyc/h7eKOSDCkXaXk0aUmEn9qmicAavTVsI0r4TvxPVNvkxQ==";
+        };
+        _ztb9PakX = {
+            "id" = "ztb9PakX";
+            "file" = "EasyDiamond-fabric-26.4-3.4.2.jar";
+            "hash" = "sha512-CsR7Hhf3Cl+9/98uVnJsX8Hve0kP+Ul0e4qLw+pAbRSDXyf+dfHJE8NbTN8c4vW2duE/oJM25Cl+FRq9vKPGnw==";
+        };
     in {
         "mB2xqSzQ" = _mB2xqSzQ;
         "Nq0n1WWK" = _Nq0n1WWK;
@@ -176,6 +191,9 @@ let
         "p0PvT7oT" = _p0PvT7oT;
         "3SFqoqe6" = _3SFqoqe6;
         "MQORSv8b" = _MQORSv8b;
+        "NSWoEnID" = _NSWoEnID;
+        "dY56f9Fm" = _dY56f9Fm;
+        "ztb9PakX" = _ztb9PakX;
         "forge-1.20.1" = _mB2xqSzQ;
         "forge-1.20.4" = _LA0IYo1N;
         "forge-1.21" = _Czz2ysY2;
@@ -186,6 +204,7 @@ let
         "forge-1.21.11" = _Bj5c9mjm;
         "forge-26.1.2" = _CDmu9SLX;
         "forge-26.3" = _3SFqoqe6;
+        "forge-26.4" = _dY56f9Fm;
         "fabric-1.20.1" = _Nq0n1WWK;
         "fabric-1.20.2" = _FOykekVk;
         "fabric-1.20.4" = _bFXMPF5X;
@@ -197,6 +216,7 @@ let
         "fabric-1.21.11" = _NT6R1txc;
         "fabric-26.1.2" = _MQmMMyKn;
         "fabric-26.3" = _MQORSv8b;
+        "fabric-26.4" = _ztb9PakX;
         "neoforge-1.20.4" = _HdvszsBX;
         "neoforge-1.21" = _828E3SOW;
         "neoforge-1.21.1" = _qZ5V75Ev;
@@ -205,7 +225,8 @@ let
         "neoforge-1.21.11" = _RvnzDXdF;
         "neoforge-26.1.2" = _lbsoaoNU;
         "neoforge-26.3" = _p0PvT7oT;
-        "pkg-3.4.2" = _mB2xqSzQ;
+        "neoforge-26.4" = _NSWoEnID;
+        "pkg-3.4.2" = _ztb9PakX;
         "pkg-1.6.4" = _Nq0n1WWK;
         "pkg-1.6.5" = _FOykekVk;
         "pkg-3.4.4" = _LA0IYo1N;
@@ -231,7 +252,7 @@ let
         "pkg-3.6.0" = _lbsoaoNU;
         "pkg-3.4.0" = _MQmMMyKn;
         "pkg-3.4.1" = _MQORSv8b;
-        "default" = _MQORSv8b;
+        "default" = _ztb9PakX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-diamond";

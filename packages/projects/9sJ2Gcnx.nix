@@ -26,29 +26,36 @@ let
             "file" = "ambush-1.1.9.jar";
             "hash" = "sha512-chYmvGwYvsMCROqaccDQ+/KEEnz6dBYXlFDxxv12dcRDWjaHRxHAFTNBMP9lIu76v6HQaE4EgI/kX6s0erHkYA==";
         };
+        _VCv50wJs = {
+            "id" = "VCv50wJs";
+            "file" = "ambush-1.1.10.jar";
+            "hash" = "sha512-FrpBIAfzDU6CEAZvlyt4DmOtQMbT37DASPCvjDosqw0nzmDhuxE4XHJFVP8NUK3eiFCo8u4V2zWGeI4lIawlYw==";
+        };
     in {
         "pYtYWYuR" = _pYtYWYuR;
         "ZMxf96AX" = _ZMxf96AX;
         "hv4rvwF3" = _hv4rvwF3;
         "rQxUEc1D" = _rQxUEc1D;
         "7J7DosEm" = _7J7DosEm;
-        "neoforge-1.21.1" = _7J7DosEm;
-        "neoforge-1.21.2" = _7J7DosEm;
-        "neoforge-1.21.3" = _7J7DosEm;
-        "neoforge-1.21.4" = _7J7DosEm;
-        "neoforge-1.21.5" = _7J7DosEm;
-        "neoforge-1.21.6" = _7J7DosEm;
-        "neoforge-1.21.7" = _7J7DosEm;
-        "neoforge-1.21.8" = _7J7DosEm;
-        "neoforge-1.21.9" = _7J7DosEm;
-        "neoforge-1.21.10" = _7J7DosEm;
-        "neoforge-1.21.11" = _7J7DosEm;
+        "VCv50wJs" = _VCv50wJs;
+        "neoforge-1.21.1" = _VCv50wJs;
+        "neoforge-1.21.2" = _VCv50wJs;
+        "neoforge-1.21.3" = _VCv50wJs;
+        "neoforge-1.21.4" = _VCv50wJs;
+        "neoforge-1.21.5" = _VCv50wJs;
+        "neoforge-1.21.6" = _VCv50wJs;
+        "neoforge-1.21.7" = _VCv50wJs;
+        "neoforge-1.21.8" = _VCv50wJs;
+        "neoforge-1.21.9" = _VCv50wJs;
+        "neoforge-1.21.10" = _VCv50wJs;
+        "neoforge-1.21.11" = _VCv50wJs;
         "pkg-1.1.3" = _pYtYWYuR;
         "pkg-1.1.6" = _ZMxf96AX;
         "pkg-1.1.7" = _hv4rvwF3;
         "pkg-1.1.8" = _rQxUEc1D;
         "pkg-1.1.9" = _7J7DosEm;
-        "default" = _7J7DosEm;
+        "pkg-1.1.10" = _VCv50wJs;
+        "default" = _VCv50wJs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ambush";

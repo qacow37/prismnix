@@ -326,6 +326,11 @@ let
             "file" = "natures_spirit-2.3.2-1.21.1.jar";
             "hash" = "sha512-MSJ7O7YIooBcYl57sPaxeAxmUwQkwF84nP+kjDL6LfCQx5T+s/oNxXGgDjNYQ/VUWjrh4OAxblHC9lWnTGapvw==";
         };
+        _9ukaoAYN = {
+            "id" = "9ukaoAYN";
+            "file" = "natures_spirit-neoforge-1.21-2.4.1.jar";
+            "hash" = "sha512-HoarQP2FQhYDLpZLRFYpCZjax7wXAoQvoqwhF79wogKqWHaco6pIEu1Qu/LqiV1EY2rkuBDfHn7wQfkPKsEW2Q==";
+        };
     in {
         "6GCFqmxu" = _6GCFqmxu;
         "cUt9cfpK" = _cUt9cfpK;
@@ -392,6 +397,7 @@ let
         "WTzZA3gg" = _WTzZA3gg;
         "2gTLYP0m" = _2gTLYP0m;
         "EQReaqUo" = _EQReaqUo;
+        "9ukaoAYN" = _9ukaoAYN;
         "fabric-1.20.1" = _GW1xcaGA;
         "fabric-1.20.4" = _t2i6toEm;
         "fabric-1.20.6" = _PEDBSmFj;
@@ -404,8 +410,8 @@ let
         "quilt-1.21" = _tDTCH8Qv;
         "quilt-1.21.1" = _znuiO1Jm;
         "forge-1.20.1" = _ri5j4RHM;
-        "neoforge-1.21.1" = _EQReaqUo;
-        "neoforge-1.21" = _EQReaqUo;
+        "neoforge-1.21.1" = _9ukaoAYN;
+        "neoforge-1.21" = _9ukaoAYN;
         "neoforge-26.1.2" = _fXzcxJN1;
         "pkg-1.0" = _6GCFqmxu;
         "pkg-1.1" = _cUt9cfpK;
@@ -464,7 +470,8 @@ let
         "pkg-2.3.0-26.1.2" = _WTzZA3gg;
         "pkg-2.3.1-1.21.1" = _2gTLYP0m;
         "pkg-2.3.2-1.21.1" = _EQReaqUo;
-        "default" = _EQReaqUo;
+        "pkg-2.4.1" = _9ukaoAYN;
+        "default" = _9ukaoAYN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "natures-spirit";

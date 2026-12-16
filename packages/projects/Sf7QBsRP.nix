@@ -796,6 +796,26 @@ let
             "file" = "peripheralworks-forge-1.21.1-1.9.2.jar";
             "hash" = "sha512-klltI0DioZpYd/A+iOmR+djmhMS/QCFvKT1SB446qIaCkPekdaV/ibPnIlJxLAj4kf1VzwHDbOSDGfzf+DFYHQ==";
         };
+        _n1GhHfaH = {
+            "id" = "n1GhHfaH";
+            "file" = "peripheralworks-fabric-1.20.1-1.10.0.jar";
+            "hash" = "sha512-dLuKpCll46g+jmfqo+HezC3Tovr1r1POR9gImRGfhsMO3Yfpw1fWvDkkcC6w8L0438Yv6jYbi+YwLzmRGccLvg==";
+        };
+        _3ijpR9wE = {
+            "id" = "3ijpR9wE";
+            "file" = "peripheralworks-forge-1.20.1-1.10.0.jar";
+            "hash" = "sha512-71sMqlqlxLxy1Vx4qgRf0fhczjJnXlJ7Veows+aYPDEqM3dnAAuS8nsWrXUkApTi7ukNHkOJclsD8hKkrTWwYQ==";
+        };
+        _kRZnx2C7 = {
+            "id" = "kRZnx2C7";
+            "file" = "peripheralworks-fabric-1.21.1-1.10.1.jar";
+            "hash" = "sha512-VlOaowyhxWVc9awYQBe1hEfVbuhk8uv8AUNvWkUi0SDSxuqL1pk5PaDEHCrUx86QUBuOdneGr+cUjRIvPFeGKg==";
+        };
+        _p1PBZ5By = {
+            "id" = "p1PBZ5By";
+            "file" = "peripheralworks-forge-1.21.1-1.10.1.jar";
+            "hash" = "sha512-CqVgMn7xVUeUi0GQMvLZ+GeRjy4J0mk6pRNkdIDeWlXVMWyUtAtUijBUAlJkZCjjXT0lZFLV4PrUcX5bayUZ4w==";
+        };
     in {
         "wAXpKQ13" = _wAXpKQ13;
         "sSg8Ic3c" = _sSg8Ic3c;
@@ -956,16 +976,20 @@ let
         "KHU1hCei" = _KHU1hCei;
         "yxPm46S6" = _yxPm46S6;
         "l84f9GYD" = _l84f9GYD;
+        "n1GhHfaH" = _n1GhHfaH;
+        "3ijpR9wE" = _3ijpR9wE;
+        "kRZnx2C7" = _kRZnx2C7;
+        "p1PBZ5By" = _p1PBZ5By;
         "fabric-1.18.2" = _EpugKdyM;
         "fabric-1.19.2" = _SNNZeec7;
         "fabric-1.19.4" = _9nruKEhO;
         "fabric-1.20" = _qGpQti08;
-        "fabric-1.20.1" = _KHU1hCei;
-        "fabric-1.21.1" = _yxPm46S6;
+        "fabric-1.20.1" = _n1GhHfaH;
+        "fabric-1.21.1" = _kRZnx2C7;
         "forge-1.19.4" = _iJRGwuN9;
         "forge-1.20" = _MTY8Qp9f;
-        "forge-1.20.1" = _WqFmeU8Z;
-        "neoforge-1.21.1" = _l84f9GYD;
+        "forge-1.20.1" = _3ijpR9wE;
+        "neoforge-1.21.1" = _p1PBZ5By;
         "pkg-0.1.2" = _wAXpKQ13;
         "pkg-1.18.2-0.2.3" = _sSg8Ic3c;
         "pkg-1.19.2-0.2.3" = _2K3PyN9J;
@@ -1055,7 +1079,9 @@ let
         "pkg-1.21.1-1.9.1" = _EK4Xxsyv;
         "pkg-1.20.1-1.9.2" = _KHU1hCei;
         "pkg-1.21.1-1.9.2" = _l84f9GYD;
-        "default" = _l84f9GYD;
+        "pkg-1.20.1-1.10.0" = _3ijpR9wE;
+        "pkg-1.21.1-1.10.1" = _p1PBZ5By;
+        "default" = _p1PBZ5By;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unlimitedperipheralworks";

@@ -116,6 +116,16 @@ let
             "file" = "Sapixcraft 16x 1.19.zip";
             "hash" = "sha512-HuD63Pt4/11BvuoLTWtG9eJM+GMfty2d/94BBbG4kC4Sew0MBYvNxRMwRluo9XOF9u1JkllWq8nWmU7mmxb6jQ==";
         };
+        _t750Nryy = {
+            "id" = "t750Nryy";
+            "file" = "Sapixcraft 16x r1.8 26.1.zip";
+            "hash" = "sha512-5uZmSuuQhadCTzmF9o+MfzbkdkX7K8noc4XFW0fEmATJq+Yt+5QKsth02cAtj+EIMECirfV+Sg2Xj9kZVxmNKQ==";
+        };
+        _RTdKTx97 = {
+            "id" = "RTdKTx97";
+            "file" = "Sapixcraft 16x 1.19.3.zip";
+            "hash" = "sha512-rV94oVEMMK6Q5E9mtTnIZWn9gF7Y1WttHeFDwmvgXBQ9E8gQ1g8mgEYCeGykM1l4mXDnVOAFHcTNc5W1l9EpIQ==";
+        };
     in {
         "J3SGNjkQ" = _J3SGNjkQ;
         "MNJ7EoXo" = _MNJ7EoXo;
@@ -140,9 +150,11 @@ let
         "Cq4rFEc9" = _Cq4rFEc9;
         "t4Y4gJKC" = _t4Y4gJKC;
         "QdEPyVYW" = _QdEPyVYW;
-        "minecraft-26.1" = _Cq4rFEc9;
-        "minecraft-26.1.1" = _Cq4rFEc9;
-        "minecraft-26.1.2" = _Cq4rFEc9;
+        "t750Nryy" = _t750Nryy;
+        "RTdKTx97" = _RTdKTx97;
+        "minecraft-26.1" = _t750Nryy;
+        "minecraft-26.1.1" = _t750Nryy;
+        "minecraft-26.1.2" = _t750Nryy;
         "minecraft-1.21.11" = _t4Y4gJKC;
         "minecraft-1.21" = _t4Y4gJKC;
         "minecraft-1.21.1" = _t4Y4gJKC;
@@ -173,7 +185,7 @@ let
         "minecraft-1.19" = _QdEPyVYW;
         "minecraft-1.19.1" = _QdEPyVYW;
         "minecraft-1.19.2" = _QdEPyVYW;
-        "minecraft-1.19.3" = _QdEPyVYW;
+        "minecraft-1.19.3" = _RTdKTx97;
         "minecraft-1.19.4" = _QdEPyVYW;
         "pkg-r1.3" = _J3SGNjkQ;
         "pkg-r1.2" = _MNJ7EoXo;
@@ -182,14 +194,15 @@ let
         "pkg-r1.5" = _h7rDfQHy;
         "pkg-r1.6" = _HXQAUAYd;
         "pkg-r1.7" = _Cq4rFEc9;
-        "pkg-r1.8" = _DOsypyoD;
+        "pkg-r1.8" = _t750Nryy;
         "pkg-r1.4a" = _6y7ItlGr;
         "pkg-1.2b" = _gBhLw0lQ;
         "pkg-1.18" = _n6Kj4j0B;
         "pkg-r1.9" = _hov1RmeW;
         "pkg-r1.9a" = _HECyXGzP;
         "pkg-1.9a" = _t4Y4gJKC;
-        "default" = _QdEPyVYW;
+        "pkg-1.19.3" = _RTdKTx97;
+        "default" = _RTdKTx97;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sapixcraft-16x";

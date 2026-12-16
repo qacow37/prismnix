@@ -206,6 +206,11 @@ let
             "file" = "ExploitPreventer-1.2.2+26.3.jar";
             "hash" = "sha512-VdtkhiGOx1VwjPpWL7rtwZeCAgA8XcL5vYDzkZp79Iftg24o7hSav/Pi4ogay1bNECChcAVfWbnC4PEpAAxvNA==";
         };
+        _4DlZfkra = {
+            "id" = "4DlZfkra";
+            "file" = "ExploitPreventer-1.2.3+26.4.jar";
+            "hash" = "sha512-l0jnQCurnPRz30tizUcoIJOc166YMLTM79hKiF+vNwbt+iyNXVUqOQ/XDnVK9STEnqe0oCOPfUwWs2QKuSQiqw==";
+        };
     in {
         "S4ALYdiu" = _S4ALYdiu;
         "ZdPfS9lE" = _ZdPfS9lE;
@@ -248,6 +253,7 @@ let
         "fGBPBfNk" = _fGBPBfNk;
         "ZTdIjmYY" = _ZTdIjmYY;
         "5hCnNaMo" = _5hCnNaMo;
+        "4DlZfkra" = _4DlZfkra;
         "fabric-1.21.10" = _PeDAvZfK;
         "fabric-1.21.11" = _HahSHifq;
         "fabric-26.1" = _U9kwAEBf;
@@ -256,6 +262,7 @@ let
         "fabric-26.2" = _fGBPBfNk;
         "fabric-1.21.9" = _PeDAvZfK;
         "fabric-26.3" = _5hCnNaMo;
+        "fabric-26.4" = _4DlZfkra;
         "pkg-0.0.1" = _S4ALYdiu;
         "pkg-0.0.2" = _ZdPfS9lE;
         "pkg-0.0.3" = _TGaq64mj;
@@ -297,7 +304,8 @@ let
         "pkg-1.2.0+26.2" = _fGBPBfNk;
         "pkg-1.2.1+26.3" = _ZTdIjmYY;
         "pkg-1.2.2+26.3" = _5hCnNaMo;
-        "default" = _5hCnNaMo;
+        "pkg-1.2.3+26.4" = _4DlZfkra;
+        "default" = _4DlZfkra;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exploitpreventer";

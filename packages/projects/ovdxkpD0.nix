@@ -151,6 +151,21 @@ let
             "file" = "EasyNetherite-fabric-26.3-1.4.1.jar";
             "hash" = "sha512-0Zyw+LVI6tAGgMeYZOsYfEGyFKQfDSRSgofWsfopwy2ybq8znaQ1raErcTAe/URP2W2Z0a/z25olHpfYesW88Q==";
         };
+        _NyhbWMRW = {
+            "id" = "NyhbWMRW";
+            "file" = "EasyNetherite-forge-26.4-1.4.2.jar";
+            "hash" = "sha512-1xE9TV5m5wcOxHmITvbKqyKN3ySDUSNrCl2GoxHT2LhHNzC4i1KzNyL72+QiB3wj177SA22YAy5wnMziz2L8nQ==";
+        };
+        _cCoGAMX6 = {
+            "id" = "cCoGAMX6";
+            "file" = "EasyNetherite-neoforge-26.4-1.4.2.jar";
+            "hash" = "sha512-4fTyOd92GRTv8/4xj18VrdwT7lJ9iXOg6xIRNIwLY3oNtfkN/oy6qzzWVPInkW/CyQqd10H8gR5Svb218FlqXw==";
+        };
+        _HaWCea7r = {
+            "id" = "HaWCea7r";
+            "file" = "EasyNetherite-fabric-26.4-1.4.2.jar";
+            "hash" = "sha512-Dn+xlDixTaU3om6Dq6uekLMAmjD9lQ1quRsCR76r4GH7LXbzoxde3a4iL9oT+DUTHc8icAQthdrcURBMcMrQiA==";
+        };
     in {
         "PxSuslYt" = _PxSuslYt;
         "b05aEv2x" = _b05aEv2x;
@@ -182,6 +197,9 @@ let
         "hUeg0bJC" = _hUeg0bJC;
         "iY6xXapU" = _iY6xXapU;
         "NTdiOudh" = _NTdiOudh;
+        "NyhbWMRW" = _NyhbWMRW;
+        "cCoGAMX6" = _cCoGAMX6;
+        "HaWCea7r" = _HaWCea7r;
         "forge-1.20.1" = _PxSuslYt;
         "forge-1.20.2" = _LFBmZvbo;
         "forge-1.20.4" = _KxfXPD7m;
@@ -193,6 +211,7 @@ let
         "forge-1.21.11" = _1RdEbKzw;
         "forge-26.1.2" = _Ct6RM7rT;
         "forge-26.3" = _iY6xXapU;
+        "forge-26.4" = _NyhbWMRW;
         "fabric-1.20.1" = _b05aEv2x;
         "fabric-1.20.2" = _UuUCMjzV;
         "fabric-1.20.4" = _dF9R6eWq;
@@ -204,6 +223,7 @@ let
         "fabric-1.21.11" = _wagU0J9L;
         "fabric-26.1.2" = _ysE8QTQZ;
         "fabric-26.3" = _NTdiOudh;
+        "fabric-26.4" = _HaWCea7r;
         "neoforge-1.20.4" = _XmHNYKxK;
         "neoforge-1.21" = _nN8pqjRf;
         "neoforge-1.21.1" = _AH5SRJIJ;
@@ -212,6 +232,7 @@ let
         "neoforge-1.21.11" = _hhk0JIAB;
         "neoforge-26.1.2" = _D08OHqqg;
         "neoforge-26.3" = _hUeg0bJC;
+        "neoforge-26.4" = _cCoGAMX6;
         "pkg-1.2.1" = _PxSuslYt;
         "pkg-1.1.4" = _b05aEv2x;
         "pkg-1.2.2" = _LFBmZvbo;
@@ -233,7 +254,8 @@ let
         "pkg-1.21.11-1.2.3" = _wagU0J9L;
         "pkg-1.4.0" = _ysE8QTQZ;
         "pkg-1.4.1" = _NTdiOudh;
-        "default" = _NTdiOudh;
+        "pkg-1.4.2" = _HaWCea7r;
+        "default" = _HaWCea7r;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-netherite-ingot";

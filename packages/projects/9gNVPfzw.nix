@@ -1236,6 +1236,11 @@ let
             "file" = "MinecraftCapes NeoForge 26.4-1.1.0.jar";
             "hash" = "sha512-CPaddp/UVCKJ05Pi/lkUFwXmxAeRmU9l//6C4mnAjPoFvBd9Bevzc0VTVheShCQQWvNe73PBmd3+nK/qadu6Sg==";
         };
+        _MrOggrpF = {
+            "id" = "MrOggrpF";
+            "file" = "MinecraftCapes Forge 26.4-1.1.0.jar";
+            "hash" = "sha512-8z0y3VQqbZz+I3dtMCIm7jtL/2dfZEZHX43GibU1SK7Afd+hOTgp1AiruG6rvvagY7p9ejWLatwKMAbqHweL6g==";
+        };
     in {
         "N0wfcmUF" = _N0wfcmUF;
         "h0YmF5PM" = _h0YmF5PM;
@@ -1484,6 +1489,7 @@ let
         "PsD9BAnt" = _PsD9BAnt;
         "eOAJoJwV" = _eOAJoJwV;
         "czDMZxdN" = _czDMZxdN;
+        "MrOggrpF" = _MrOggrpF;
         "fabric-1.14.4" = _R6ecaqGz;
         "fabric-1.15.2" = _jz17VPNg;
         "fabric-1.16.5" = _6Xtf77gh;
@@ -1557,6 +1563,7 @@ let
         "forge-26.1.2" = _gvPa529N;
         "forge-26.2" = _btPKZxmp;
         "forge-26.3" = _n0fOp8tE;
+        "forge-26.4" = _MrOggrpF;
         "neoforge-1.20.2" = _PZVQcNmt;
         "neoforge-1.20.3" = _GG9jOyX0;
         "neoforge-1.20.4" = _RECibmNF;
@@ -1797,7 +1804,8 @@ let
         "pkg-forge-1.8.9-1.1.3" = _PsD9BAnt;
         "pkg-fabric-26.4-1.1.0" = _eOAJoJwV;
         "pkg-neoforge-26.4-1.1.0" = _czDMZxdN;
-        "default" = _czDMZxdN;
+        "pkg-forge-26.4-1.1.0" = _MrOggrpF;
+        "default" = _MrOggrpF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecraftcapes";

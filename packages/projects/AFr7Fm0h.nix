@@ -101,6 +101,11 @@ let
             "file" = "betterloadingscreen-1.4.3+26.3.jar";
             "hash" = "sha512-8pC25cXsHwMix9vztqnGLMLcqRjKyUXz2yYNqIHSHsCFzs18YLFICAJ9ZZaRPD+9A3k7bFVBZZr1DFbhG/d3Aw==";
         };
+        _z1pPxfF9 = {
+            "id" = "z1pPxfF9";
+            "file" = "betterloadingscreen-1.4.4+26.3.jar";
+            "hash" = "sha512-XffchDrxSWOYREDugxGNKO0WTDVd5QXtbBXrSAvDuh6mfmU4RsTs6Zu6SKT0XsCpgapQpNYXugGBAMMebLSx/Q==";
+        };
     in {
         "RIeZ7ax9" = _RIeZ7ax9;
         "AKQHdX2W" = _AKQHdX2W;
@@ -122,6 +127,7 @@ let
         "a1ncWnHU" = _a1ncWnHU;
         "BHeX0NSv" = _BHeX0NSv;
         "MnP7zO07" = _MnP7zO07;
+        "z1pPxfF9" = _z1pPxfF9;
         "fabric-26.1" = _PBSpFvD9;
         "fabric-26.1.1" = _PBSpFvD9;
         "fabric-26.1.2" = _PBSpFvD9;
@@ -138,7 +144,7 @@ let
         "fabric-1.21" = _grTKmYM5;
         "fabric-1.21.1" = _grTKmYM5;
         "fabric-26.2" = _41lbmoHr;
-        "fabric-26.3" = _MnP7zO07;
+        "fabric-26.3" = _z1pPxfF9;
         "fabric-1.20.1" = _t13kLaIW;
         "pkg-1.0.0" = _RIeZ7ax9;
         "pkg-1.1.0" = _AKQHdX2W;
@@ -151,7 +157,8 @@ let
         "pkg-1.4.1+26.3" = _a1ncWnHU;
         "pkg-1.4.2+26.3" = _BHeX0NSv;
         "pkg-1.4.3+26.3" = _MnP7zO07;
-        "default" = _MnP7zO07;
+        "pkg-1.4.4+26.3" = _z1pPxfF9;
+        "default" = _z1pPxfF9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-loading-screen-mod";

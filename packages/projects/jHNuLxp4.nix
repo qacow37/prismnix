@@ -66,6 +66,11 @@ let
             "file" = "mhwarfare-5.0.0-release.5.jar";
             "hash" = "sha512-qR/kV4JeDBZW8mfwGSQaqt4+a8WCMVUdWZHPQ5Uizch3Cg2+wyBtJ+I/vfuzzXxkNdySpmeOn4Kf3/mgpwnkDA==";
         };
+        _kieZuTJY = {
+            "id" = "kieZuTJY";
+            "file" = "mhwarfare-6.0.0-release.6.jar";
+            "hash" = "sha512-UM0+tLa3QvHyGQxhJ/Y8mft+Gbf/LEQp3NB+Bc22uLu/Dn/jdHNJo1Xo1b0z84uv8v3Vstm0OAGpPWklGylHTw==";
+        };
     in {
         "qx6ECZ8n" = _qx6ECZ8n;
         "ywcvwI2S" = _ywcvwI2S;
@@ -80,7 +85,8 @@ let
         "ruRKRQmW" = _ruRKRQmW;
         "AECFZPBt" = _AECFZPBt;
         "bNCakIpC" = _bNCakIpC;
-        "forge-1.20.1" = _bNCakIpC;
+        "kieZuTJY" = _kieZuTJY;
+        "forge-1.20.1" = _kieZuTJY;
         "pkg-0.1.0-alpha.1" = _qx6ECZ8n;
         "pkg-mhwarfare-0.3.0-beta.1" = _ywcvwI2S;
         "pkg-0.4.0-beta.2" = _YCOmzYZr;
@@ -94,7 +100,8 @@ let
         "pkg-3.0.0-release.3" = _ruRKRQmW;
         "pkg-4.0.0-release.4" = _AECFZPBt;
         "pkg-5.0.0-release.5" = _bNCakIpC;
-        "default" = _bNCakIpC;
+        "pkg-6.0.0-release.6" = _kieZuTJY;
+        "default" = _kieZuTJY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mh-warfare";

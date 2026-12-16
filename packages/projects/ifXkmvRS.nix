@@ -31,6 +31,11 @@ let
             "file" = "null-portals-fabric-26.3-0.2.jar";
             "hash" = "sha512-zisargJ6ZEh79cTeKnPEngg2XKeGS071QgzTFy/MH3pr0CE2SEVXeZZTZwYI2PUq6go5eGlLYn4q0AGz1wu2hw==";
         };
+        _8izLIMqr = {
+            "id" = "8izLIMqr";
+            "file" = "null-portals-fabric-26.4-0.2.jar";
+            "hash" = "sha512-oOYiu2ItBionCXh0qLzJLbCsjC/Ne6KutSDScxlgbqDFMmsbvVN9I6gaIl4fViba0yYFJFDxn1UlQ3CR5G2rnQ==";
+        };
     in {
         "wMGRti3w" = _wMGRti3w;
         "qw1cn6s3" = _qw1cn6s3;
@@ -38,6 +43,7 @@ let
         "othzCjHS" = _othzCjHS;
         "bLanLFaX" = _bLanLFaX;
         "XcuraWfa" = _XcuraWfa;
+        "8izLIMqr" = _8izLIMqr;
         "datapack-1.21" = _wMGRti3w;
         "datapack-1.21.1" = _wMGRti3w;
         "datapack-1.21.10" = _wMGRti3w;
@@ -71,13 +77,15 @@ let
         "fabric-1.21.11" = _othzCjHS;
         "fabric-1.21.1" = _bLanLFaX;
         "fabric-26.3" = _XcuraWfa;
+        "fabric-26.4" = _8izLIMqr;
         "pkg-1.0" = _wMGRti3w;
         "pkg-0.1-1.21.11" = _qw1cn6s3;
         "pkg-0.1-1.21.1" = _Q2TR0EHK;
         "pkg-0.2-1.21.11" = _othzCjHS;
         "pkg-0.2-1.21.1" = _bLanLFaX;
         "pkg-0.2-26.3" = _XcuraWfa;
-        "default" = _XcuraWfa;
+        "pkg-0.2-26.4" = _8izLIMqr;
+        "default" = _8izLIMqr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "null-portals";

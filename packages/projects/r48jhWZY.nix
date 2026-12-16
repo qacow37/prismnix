@@ -181,6 +181,56 @@ let
             "file" = "uniques-3.2.jar";
             "hash" = "sha512-W+NWI5GbyzzDFyh4pvO4FZFhJZnc4UtnI49MRvDGukrkyWqwkWVVQPiOFosFbyLzbJ0dFcoVQFafcJiMKrxocw==";
         };
+        _TugSWw9M = {
+            "id" = "TugSWw9M";
+            "file" = "Uniques DP 26.1.zip";
+            "hash" = "sha512-J0RmGVwVpaIXZtAb5DPGEoJoj7x7dbcooQMXH5n9AU44/YaPF0UAjIBKA6eZA0/exOC0bLjq9NN397HOodDZ+Q==";
+        };
+        _FIEOghCS = {
+            "id" = "FIEOghCS";
+            "file" = "uniques-3.3.jar";
+            "hash" = "sha512-OHQIX1j3BKCe0+BAuJnkeYYA0PC8N2N6AC8tcTRUgov9sFbGyj+ruGuvy33AOWk0SFmjMqARG4nptvRjO56oCw==";
+        };
+        _cGDhFYdu = {
+            "id" = "cGDhFYdu";
+            "file" = "Uniques DP 26.1.2.zip";
+            "hash" = "sha512-q3fk7Wt1zwBkRQcHvbvRKge83OvD+u2vrYcQGVZOvv322mfleqYRqI+eczqYrlihdwE2nQjVUd8ZGgJgE4CJAA==";
+        };
+        _8u2vcyG1 = {
+            "id" = "8u2vcyG1";
+            "file" = "uniques-3.3.jar";
+            "hash" = "sha512-KNHJykesWxgPRvHcfXPnnJwjYqR/1hjmT8couwhHp9CCZOYEDffdio3Jx63Qnc9xu/eIfjRBbSJ14/IXqtdGfg==";
+        };
+        _9J6pFc2a = {
+            "id" = "9J6pFc2a";
+            "file" = "Uniques DP 26.2.zip";
+            "hash" = "sha512-iInZNLhHxogNWGDme9lLW0o+QBfWGDk9pR1J82GwXN0bjguK63CUXpTvgbpDH1zq0jraG8ncFJ0cgnnZtzCwLQ==";
+        };
+        _Ca2eu0pI = {
+            "id" = "Ca2eu0pI";
+            "file" = "uniques-3.3.jar";
+            "hash" = "sha512-keHHEId1r4x3u/IuM4FG5xCy0lrRENhn41Z/RXchzLxsIjvDrVWuKhr8XzJxxo9KZBjgAqM8ijUlbd1QgNBkhw==";
+        };
+        _QDLiLRcN = {
+            "id" = "QDLiLRcN";
+            "file" = "Uniques DP 26.3.zip";
+            "hash" = "sha512-XXrqKOBPlNSmCHXxrE2q3Tgy9nSp7b7pNFbulehIgiGmhv8B0V0Fvjt5XZz0x/X/q8a0zaIana2L7l0vAnEk5Q==";
+        };
+        _TsLryrdZ = {
+            "id" = "TsLryrdZ";
+            "file" = "uniques-3.3.jar";
+            "hash" = "sha512-Idje7TNNak2pInuxrSR7PMCb4ILXmSy8ciTZo4fgmRIZK5ii3yxCv9YqaICMWxV6mnaBGep/bTor9cNajSv6rg==";
+        };
+        _8IIJD2PZ = {
+            "id" = "8IIJD2PZ";
+            "file" = "Unqiues DP 26.4.zip";
+            "hash" = "sha512-7krEhwmS4lFuunc9Ys7NFqwqmmNfFdZwbATUzEgraqs6tteIQCCtdfzBvz7fL90jMv/OJZsX+Ntu3YAvZ0mZyQ==";
+        };
+        _DuM0IOSY = {
+            "id" = "DuM0IOSY";
+            "file" = "uniques-3.3.jar";
+            "hash" = "sha512-GwVUcFkHnX+21Zo/JOEm7fpp62m6br2wGd3wZ1cU+2wtbWOdS0SGtDi74d5CSe2VIQvMqmsE38gIQMXH5bo8ag==";
+        };
     in {
         "oYwgllsb" = _oYwgllsb;
         "3K2afjkr" = _3K2afjkr;
@@ -218,26 +268,41 @@ let
         "iAwok7L7" = _iAwok7L7;
         "MCHsABlq" = _MCHsABlq;
         "4uk9XLsa" = _4uk9XLsa;
-        "datapack-26.2" = _QRpxztLF;
-        "datapack-26.1" = _vnvpJNLy;
-        "datapack-26.1.2" = _EEBfvmBq;
-        "datapack-26.3" = _MCHsABlq;
-        "fabric-26.2" = _iAwok7L7;
-        "fabric-26.1" = _LoAIOOdF;
-        "fabric-26.1.2" = _w4NsYMnn;
-        "fabric-26.3" = _4uk9XLsa;
-        "forge-26.2" = _iAwok7L7;
-        "forge-26.1" = _LoAIOOdF;
-        "forge-26.1.2" = _w4NsYMnn;
-        "forge-26.3" = _4uk9XLsa;
-        "neoforge-26.2" = _iAwok7L7;
-        "neoforge-26.1" = _LoAIOOdF;
-        "neoforge-26.1.2" = _w4NsYMnn;
-        "neoforge-26.3" = _4uk9XLsa;
-        "quilt-26.2" = _iAwok7L7;
-        "quilt-26.1" = _LoAIOOdF;
-        "quilt-26.1.2" = _w4NsYMnn;
-        "quilt-26.3" = _4uk9XLsa;
+        "TugSWw9M" = _TugSWw9M;
+        "FIEOghCS" = _FIEOghCS;
+        "cGDhFYdu" = _cGDhFYdu;
+        "8u2vcyG1" = _8u2vcyG1;
+        "9J6pFc2a" = _9J6pFc2a;
+        "Ca2eu0pI" = _Ca2eu0pI;
+        "QDLiLRcN" = _QDLiLRcN;
+        "TsLryrdZ" = _TsLryrdZ;
+        "8IIJD2PZ" = _8IIJD2PZ;
+        "DuM0IOSY" = _DuM0IOSY;
+        "datapack-26.2" = _9J6pFc2a;
+        "datapack-26.1" = _TugSWw9M;
+        "datapack-26.1.2" = _cGDhFYdu;
+        "datapack-26.3" = _QDLiLRcN;
+        "datapack-26.4" = _8IIJD2PZ;
+        "fabric-26.2" = _Ca2eu0pI;
+        "fabric-26.1" = _FIEOghCS;
+        "fabric-26.1.2" = _8u2vcyG1;
+        "fabric-26.3" = _TsLryrdZ;
+        "fabric-26.4" = _DuM0IOSY;
+        "forge-26.2" = _Ca2eu0pI;
+        "forge-26.1" = _FIEOghCS;
+        "forge-26.1.2" = _8u2vcyG1;
+        "forge-26.3" = _TsLryrdZ;
+        "forge-26.4" = _DuM0IOSY;
+        "neoforge-26.2" = _Ca2eu0pI;
+        "neoforge-26.1" = _FIEOghCS;
+        "neoforge-26.1.2" = _8u2vcyG1;
+        "neoforge-26.3" = _TsLryrdZ;
+        "neoforge-26.4" = _DuM0IOSY;
+        "quilt-26.2" = _Ca2eu0pI;
+        "quilt-26.1" = _FIEOghCS;
+        "quilt-26.1.2" = _8u2vcyG1;
+        "quilt-26.3" = _TsLryrdZ;
+        "quilt-26.4" = _DuM0IOSY;
         "pkg-1.0" = _84k8dD6Z;
         "pkg-1.0+mod" = _hWPR8KPh;
         "pkg-1.1" = _78j5kt9W;
@@ -250,7 +315,9 @@ let
         "pkg-3.1+mod" = _uHJVv8RW;
         "pkg-3.2" = _MCHsABlq;
         "pkg-3.2+mod" = _4uk9XLsa;
-        "default" = _4uk9XLsa;
+        "pkg-3.3" = _8IIJD2PZ;
+        "pkg-3.3+mod" = _DuM0IOSY;
+        "default" = _DuM0IOSY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "uniques-datapack";

@@ -221,6 +221,16 @@ let
             "file" = "healthindicatorsimple-fabric-26.3-1.0.1.jar";
             "hash" = "sha512-Dylcj1E0aMhzGzNscuQ57pAAKqTGUkB7wIyZUK21pBZJIVVFHoC/IZNnWmrBr4pKxN4NjIuldVVjGV9VovKnwg==";
         };
+        _8go618Uz = {
+            "id" = "8go618Uz";
+            "file" = "healthindicatorsimple-neoforge-26.4-1.0.1.jar";
+            "hash" = "sha512-zT4tGHTAotkqogePVok1nVqO+SJP/5Zl5IB8wLTtNpyaA/K8JtXDCBtW+Hy05AoI2qgIxzVVHl+XJKNKPcaHFA==";
+        };
+        _gC9rV4tz = {
+            "id" = "gC9rV4tz";
+            "file" = "healthindicatorsimple-fabric-26.4-1.0.1.jar";
+            "hash" = "sha512-ee66fbuNRsTwLCdUtpRovtRBia5d/t/vC2wCcvQ9FTQYFmFKu4ZraVBzw4qSCEpFfT7/FiOrzP+ubVpQRhKBYQ==";
+        };
     in {
         "ZCj4hIc2" = _ZCj4hIc2;
         "ctZ5EyP7" = _ctZ5EyP7;
@@ -266,6 +276,8 @@ let
         "2kAe9AnM" = _2kAe9AnM;
         "hcsgbKfF" = _hcsgbKfF;
         "BHCfPOvq" = _BHCfPOvq;
+        "8go618Uz" = _8go618Uz;
+        "gC9rV4tz" = _gC9rV4tz;
         "neoforge-1.21" = _ZCj4hIc2;
         "neoforge-1.21.1" = _jFs4UoYM;
         "neoforge-1.21.2" = _SrKRCHKl;
@@ -281,6 +293,7 @@ let
         "neoforge-26.1.2" = _xb0L742t;
         "neoforge-26.2" = _cncI1cxz;
         "neoforge-26.3" = _hcsgbKfF;
+        "neoforge-26.4" = _8go618Uz;
         "fabric-1.21" = _7fDpwRKC;
         "fabric-1.21.1" = _d3juokga;
         "fabric-1.21.2" = _j2JSYyah;
@@ -298,9 +311,10 @@ let
         "fabric-26.1.2" = _KJgXSaBE;
         "fabric-26.2" = _2kAe9AnM;
         "fabric-26.3" = _BHCfPOvq;
+        "fabric-26.4" = _gC9rV4tz;
         "pkg-1.0.0" = _mNZQQyc2;
-        "pkg-1.0.1" = _BHCfPOvq;
-        "default" = _BHCfPOvq;
+        "pkg-1.0.1" = _gC9rV4tz;
+        "default" = _gC9rV4tz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "health-indicator-simple";

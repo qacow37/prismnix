@@ -31,6 +31,11 @@ let
             "file" = "look-1.0.6-forge-1.20.1.jar";
             "hash" = "sha512-BLjnQperq2lLv0PxNVlsJH1jK9RtBvUyg+Z3mm4eBVTfbL9uqc2hXGURKVMZnKusGrfwjU7Ra0vONgEpW1ruBQ==";
         };
+        _syUWB5mu = {
+            "id" = "syUWB5mu";
+            "file" = "look-1.0.1-neoforge-1.21.1.jar";
+            "hash" = "sha512-G4OdEfmv6wTkr1yfb29sKIkt1Odv3DvbJIji/e5nirXWoHd3YRECeZj0S976pzUfd0J5g1YUB37fIXFrSrYTFA==";
+        };
     in {
         "tKiAYvQA" = _tKiAYvQA;
         "lhQashSW" = _lhQashSW;
@@ -38,14 +43,16 @@ let
         "W9ZXWquI" = _W9ZXWquI;
         "4oUQ4oLC" = _4oUQ4oLC;
         "3U2a0eIb" = _3U2a0eIb;
+        "syUWB5mu" = _syUWB5mu;
         "forge-1.20.1" = _3U2a0eIb;
-        "pkg-1.0.1" = _tKiAYvQA;
+        "neoforge-1.21.1" = _syUWB5mu;
+        "pkg-1.0.1" = _syUWB5mu;
         "pkg-1.0.2" = _lhQashSW;
         "pkg-1.0.3" = _juKhaciU;
         "pkg-1.0.4" = _W9ZXWquI;
         "pkg-1.0.5" = _4oUQ4oLC;
         "pkg-1.0.6" = _3U2a0eIb;
-        "default" = _3U2a0eIb;
+        "default" = _syUWB5mu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "look";

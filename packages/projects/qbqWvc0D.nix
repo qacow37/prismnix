@@ -641,6 +641,16 @@ let
             "file" = "bagofholding-v26.3.6-mc26.3.x+fabric.jar";
             "hash" = "sha512-l5saqsGC0QlxxN2bpOu6i+sonSm2tI7gC9kbomPgTcAYK9o1V5mFDnw8SJS2rW3Cu6LDs9Hp/49Ucb5I++kfGA==";
         };
+        _PUW7l21y = {
+            "id" = "PUW7l21y";
+            "file" = "bagofholding-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-h/oPrcyDRvk4JM9m1XIGDEK/Ng8wCjLwl+fjTHjG7i743ot0K//JJYHjUAmmg2jam0Fq/wVG0V8IK79R0X7w2g==";
+        };
+        _8HjhcAtx = {
+            "id" = "8HjhcAtx";
+            "file" = "bagofholding-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-q0CVzWG4fbV4QsGIThRuMTbMJv1s3tB7QHMVNxDKXMzXOJNDB6qZpMP5xGCUxVFwOhAlnURF0zipsEIEpwI5Rw==";
+        };
     in {
         "xl0lMuke" = _xl0lMuke;
         "WwIKjIj7" = _WwIKjIj7;
@@ -770,6 +780,8 @@ let
         "SuhanpLN" = _SuhanpLN;
         "lzWtP7oo" = _lzWtP7oo;
         "AfshTUvy" = _AfshTUvy;
+        "PUW7l21y" = _PUW7l21y;
+        "8HjhcAtx" = _8HjhcAtx;
         "forge-1.19.1" = _nuXoo3FN;
         "forge-1.19.2" = _62b88Lva;
         "forge-1.19.3" = _hUaWHPca;
@@ -800,6 +812,7 @@ let
         "fabric-26.1.2" = _SuhanpLN;
         "fabric-26.2" = _wBVqWd9p;
         "fabric-26.3" = _AfshTUvy;
+        "fabric-26.4" = _PUW7l21y;
         "neoforge-1.20.4" = _yWsMewlt;
         "neoforge-1.21" = _MvC4ZZZU;
         "neoforge-1.21.1" = _4IIOAgTS;
@@ -817,6 +830,7 @@ let
         "neoforge-26.1.2" = _4VQK5ZOk;
         "neoforge-26.2" = _33ULBzU8;
         "neoforge-26.3" = _lzWtP7oo;
+        "neoforge-26.4" = _8HjhcAtx;
         "pkg-v4.0.0-1.19.1-Forge" = _xl0lMuke;
         "pkg-v4.0.0-1.19.1-Fabric" = _WwIKjIj7;
         "pkg-v4.1.0-1.19.2-Forge" = _nuXoo3FN;
@@ -919,7 +933,8 @@ let
         "pkg-26.3.5" = _Kz2iNqzF;
         "pkg-26.1.9" = _SuhanpLN;
         "pkg-26.3.6" = _AfshTUvy;
-        "default" = _AfshTUvy;
+        "pkg-26.4.0" = _8HjhcAtx;
+        "default" = _8HjhcAtx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bag-of-holding";

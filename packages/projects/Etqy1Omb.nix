@@ -1316,6 +1316,16 @@ let
             "file" = "integratedtunnels-26.4-neoforge-1.9.6-849.jar";
             "hash" = "sha512-5vp7dj1jv7Yz/Wx7B/v4CJHm/ecfoLbXguLQ9QMUCcv0thTnIu/kxDVxjP1pB1bKIJbrfGd/l0ZSSmBILfxlvw==";
         };
+        _4QWNzyKb = {
+            "id" = "4QWNzyKb";
+            "file" = "integratedtunnels-1.21.1-neoforge-1.13.1-858.jar";
+            "hash" = "sha512-KxqFeVT9SA0FjJYe+G8fs3ztsEz3nrp6voi//HMbYmQe2jt8nJbb8p3Sux2W+LLnsVUuOqwKL/Gwa4dy/qgouA==";
+        };
+        _h1rUOZO3 = {
+            "id" = "h1rUOZO3";
+            "file" = "integratedtunnels-1.21.1-neoforge-1.13.1-861.jar";
+            "hash" = "sha512-7OnEzJ05LOQckxtrFQkAYKgEPscyoGGq/4GfMI/jp0dhq+v9I99tSp7frj60MO0tw35qjmUMi3IElf7UUXm0MQ==";
+        };
     in {
         "SeqgYOdy" = _SeqgYOdy;
         "E7ViBXqS" = _E7ViBXqS;
@@ -1580,6 +1590,8 @@ let
         "7oMUZBo2" = _7oMUZBo2;
         "N1d1Njj0" = _N1d1Njj0;
         "GtmoTr7M" = _GtmoTr7M;
+        "4QWNzyKb" = _4QWNzyKb;
+        "h1rUOZO3" = _h1rUOZO3;
         "forge-1.18.2" = _CU9WGzLL;
         "forge-1.19" = _StEraYdJ;
         "forge-1.19.2" = _kho0qY3z;
@@ -1588,7 +1600,7 @@ let
         "forge-1.20.1" = _PJwHAQV6;
         "neoforge-1.20.4" = _wf4L0lCu;
         "neoforge-1.21" = _INXSDfG9;
-        "neoforge-1.21.1" = _hy34g070;
+        "neoforge-1.21.1" = _h1rUOZO3;
         "neoforge-1.21.4" = _gdf33Ob5;
         "neoforge-1.21.8" = _6vqcgMlG;
         "neoforge-1.21.10" = _UFjIZL3p;
@@ -1860,7 +1872,9 @@ let
         "pkg-26.4-1.9.6-841" = _7oMUZBo2;
         "pkg-26.4-1.9.6-844" = _N1d1Njj0;
         "pkg-26.4-1.9.6-849" = _GtmoTr7M;
-        "default" = _GtmoTr7M;
+        "pkg-1.21.1-1.13.1-858" = _4QWNzyKb;
+        "pkg-1.21.1-1.13.1-861" = _h1rUOZO3;
+        "default" = _h1rUOZO3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-tunnels";

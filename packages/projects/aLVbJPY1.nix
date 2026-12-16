@@ -221,6 +221,26 @@ let
             "file" = "Mizuno Better Flowers Leaves 2.6.zip";
             "hash" = "sha512-JXVRw8i+9A2SV7Fzp81blNqueZwN5EfK0ju0Dcw/8yjG+bSYM18tpPRTG5m4PbEQ2Vxul3fksfHpvXEAzLDXSw==";
         };
+        _2ZOUZht8 = {
+            "id" = "2ZOUZht8";
+            "file" = "Mizuno Better Leaves (Vanilla Cherry Blossom) 2.7.zip";
+            "hash" = "sha512-XJ+tVVuJNdL0h3IJ5sfiZEqpZVkAr4brqHXBqaAu7p8i8pGBmNrKBYvXZVzgnz/R2KqUtCvIWsFXRme5iirOCg==";
+        };
+        _8d1Knooo = {
+            "id" = "8d1Knooo";
+            "file" = "Mizuno Better Leaves 2.7.zip";
+            "hash" = "sha512-lIzAZ/bH7/nKZJj7YZIJNzL3ma1dhfUn92Eals1zhw0JGGz7GpvYx3EgYf/vsiQdq7bwA1iIRDKa8LT1a8QYdg==";
+        };
+        _okW1e9b2 = {
+            "id" = "okW1e9b2";
+            "file" = "Mizuno Better Flowers Leaves (Vanilla Cherry Blossom) 2.7.zip";
+            "hash" = "sha512-yBZoNwb04svwtjCVqOytyAs/mii6YzowBssr/Zox20aqgM2cUpgjDs53BgMrcCpVESpMfNRiMByeZv5zShzQyw==";
+        };
+        _jBWUxlxl = {
+            "id" = "jBWUxlxl";
+            "file" = "Mizuno Better Flowers Leaves 2.7.zip";
+            "hash" = "sha512-hl9l2eidQJSGVzt9jBTLs8fvrO7kGaK44y3903mc+isQs+f0GqH1FKn0WOR24XWyfs9unEjjnNcG47b1ZzWdKA==";
+        };
     in {
         "gd7OSnf1" = _gd7OSnf1;
         "JG8uaCqs" = _JG8uaCqs;
@@ -266,34 +286,38 @@ let
         "TsGogQQ8" = _TsGogQQ8;
         "gvgS8e6l" = _gvgS8e6l;
         "tvJxDcIX" = _tvJxDcIX;
-        "minecraft-1.20" = _tvJxDcIX;
-        "minecraft-1.20.1" = _tvJxDcIX;
-        "minecraft-1.20.2" = _tvJxDcIX;
-        "minecraft-1.20.3" = _tvJxDcIX;
-        "minecraft-1.20.4" = _tvJxDcIX;
-        "minecraft-1.20.5" = _tvJxDcIX;
-        "minecraft-1.20.6" = _tvJxDcIX;
-        "minecraft-1.21" = _tvJxDcIX;
-        "minecraft-1.21.1" = _tvJxDcIX;
-        "minecraft-1.21.2" = _tvJxDcIX;
-        "minecraft-1.21.3" = _tvJxDcIX;
-        "minecraft-1.21.4" = _tvJxDcIX;
+        "2ZOUZht8" = _2ZOUZht8;
+        "8d1Knooo" = _8d1Knooo;
+        "okW1e9b2" = _okW1e9b2;
+        "jBWUxlxl" = _jBWUxlxl;
+        "minecraft-1.20" = _jBWUxlxl;
+        "minecraft-1.20.1" = _jBWUxlxl;
+        "minecraft-1.20.2" = _jBWUxlxl;
+        "minecraft-1.20.3" = _jBWUxlxl;
+        "minecraft-1.20.4" = _jBWUxlxl;
+        "minecraft-1.20.5" = _jBWUxlxl;
+        "minecraft-1.20.6" = _jBWUxlxl;
+        "minecraft-1.21" = _jBWUxlxl;
+        "minecraft-1.21.1" = _jBWUxlxl;
+        "minecraft-1.21.2" = _jBWUxlxl;
+        "minecraft-1.21.3" = _jBWUxlxl;
+        "minecraft-1.21.4" = _jBWUxlxl;
         "minecraft-1.19" = _tvJxDcIX;
         "minecraft-1.19.1" = _tvJxDcIX;
         "minecraft-1.19.2" = _tvJxDcIX;
         "minecraft-1.19.3" = _tvJxDcIX;
         "minecraft-1.19.4" = _tvJxDcIX;
-        "minecraft-1.21.5" = _tvJxDcIX;
-        "minecraft-1.21.6" = _tvJxDcIX;
-        "minecraft-1.21.7" = _tvJxDcIX;
-        "minecraft-1.21.8" = _tvJxDcIX;
-        "minecraft-1.21.9" = _tvJxDcIX;
-        "minecraft-1.21.10" = _tvJxDcIX;
-        "minecraft-1.21.11" = _tvJxDcIX;
-        "minecraft-26.1" = _tvJxDcIX;
-        "minecraft-26.1.1" = _tvJxDcIX;
-        "minecraft-26.1.2" = _tvJxDcIX;
-        "minecraft-26.2" = _tvJxDcIX;
+        "minecraft-1.21.5" = _jBWUxlxl;
+        "minecraft-1.21.6" = _jBWUxlxl;
+        "minecraft-1.21.7" = _jBWUxlxl;
+        "minecraft-1.21.8" = _jBWUxlxl;
+        "minecraft-1.21.9" = _jBWUxlxl;
+        "minecraft-1.21.10" = _jBWUxlxl;
+        "minecraft-1.21.11" = _jBWUxlxl;
+        "minecraft-26.1" = _jBWUxlxl;
+        "minecraft-26.1.1" = _jBWUxlxl;
+        "minecraft-26.1.2" = _jBWUxlxl;
+        "minecraft-26.2" = _jBWUxlxl;
         "minecraft-23w31a" = _26Mm7uPM;
         "minecraft-23w32a" = _26Mm7uPM;
         "minecraft-23w33a" = _26Mm7uPM;
@@ -339,7 +363,8 @@ let
         "minecraft-24w44a" = _26Mm7uPM;
         "minecraft-24w45a" = _26Mm7uPM;
         "minecraft-24w46a" = _26Mm7uPM;
-        "minecraft-26.3" = _tvJxDcIX;
+        "minecraft-26.3" = _jBWUxlxl;
+        "minecraft-26.4" = _jBWUxlxl;
         "pkg-1.0" = _Fv0D68Sg;
         "pkg-1.1" = _XfS7G08e;
         "pkg-1.2" = _xeXbzkiP;
@@ -352,7 +377,8 @@ let
         "pkg-2.4" = _IW6CrWNO;
         "pkg-2.5" = _KvNgiS8T;
         "pkg-2.6" = _tvJxDcIX;
-        "default" = _tvJxDcIX;
+        "pkg-2.7" = _jBWUxlxl;
+        "default" = _jBWUxlxl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mizuno-better-leaves";

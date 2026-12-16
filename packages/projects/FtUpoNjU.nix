@@ -81,6 +81,11 @@ let
             "file" = "TABs Resourcepack.zip";
             "hash" = "sha512-UHRULhrzuCDXCQm8Y7weVkDRudglnuW+S/DH3pmyHLkVTgI8v/GVLQiLQeBNWQ4Dp1EkEWS97XJmFv+EkqGv9A==";
         };
+        _9V4kLpOF = {
+            "id" = "9V4kLpOF";
+            "file" = "TABs Resourcepack.zip";
+            "hash" = "sha512-gyMrrY2qeT2etPkyMoyZhrqavVSB1VkrJDvSP3Jt8quQk9I2zWaui3oi/p5l84fyqCNPB9ArMS2E8grXvkOI3Q==";
+        };
     in {
         "piJJzuSQ" = _piJJzuSQ;
         "WdHQfObJ" = _WdHQfObJ;
@@ -98,6 +103,7 @@ let
         "KGHGDdy1" = _KGHGDdy1;
         "nflwejIL" = _nflwejIL;
         "uk4lgOaz" = _uk4lgOaz;
+        "9V4kLpOF" = _9V4kLpOF;
         "minecraft-1.21.7" = _WdHQfObJ;
         "minecraft-1.21.9" = _AD2cAK4J;
         "minecraft-1.21.10" = _ozHcLAVl;
@@ -108,6 +114,7 @@ let
         "minecraft-26.2" = _nflwejIL;
         "minecraft-26.3" = _uk4lgOaz;
         "minecraft-26.4-rc-2" = _uk4lgOaz;
+        "minecraft-26.4" = _9V4kLpOF;
         "pkg-1.0.0" = _piJJzuSQ;
         "pkg-1.1.0" = _WdHQfObJ;
         "pkg-1.2.0" = _AD2cAK4J;
@@ -124,7 +131,8 @@ let
         "pkg-1.5.0" = _KGHGDdy1;
         "pkg-1.6.0" = _nflwejIL;
         "pkg-1.7.0" = _uk4lgOaz;
-        "default" = _uk4lgOaz;
+        "pkg-1.7.1" = _9V4kLpOF;
+        "default" = _9V4kLpOF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tabsmp-resource-pack";

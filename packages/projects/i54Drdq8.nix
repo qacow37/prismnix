@@ -356,6 +356,21 @@ let
             "file" = "stardewcraft-0.7.0fix4-fabric-1.21.1.jar";
             "hash" = "sha512-ZuFmt+h5Gf6OJsgvtnM0dhwN2o5D6oWUF0c1CJJYGXxoBykAkv5G/TWOnol1w7gK3emTSPAwUs1+iYyrnuNRDA==";
         };
+        _2CVb5GVt = {
+            "id" = "2CVb5GVt";
+            "file" = "stardewcraft-0.7.1.jar";
+            "hash" = "sha512-dTO8B/aJu/wQuVvx6SQGvLLSbttiui9zRWt3iRqn/Mb5IzjifzH1t/Oz6ucmP84dhVbEGhIn+xh/PzpvX23yWA==";
+        };
+        _uhaxHPSa = {
+            "id" = "uhaxHPSa";
+            "file" = "stardewcraft-fabric-0.7.1.jar";
+            "hash" = "sha512-/goiLxjVbibN8d8xOQVoEH4+k+CszYZja44z8au1+2AbUCoMSg7Qy4SRsE6kCF8WG8/Ifko8kZSSe0/sOSD8eg==";
+        };
+        _k2WbP55J = {
+            "id" = "k2WbP55J";
+            "file" = "stardewcraft-0.7.1.jar";
+            "hash" = "sha512-LKtJBwZRz3xmsBduzRUIMKuqusBZqd8oNMhz+p4e9BCoRtu3zt8RyAzzYGjUHKCiG3t1h8XYHtRfg+PoMqr7Yw==";
+        };
     in {
         "zMhq0OWG" = _zMhq0OWG;
         "zeL4hw40" = _zeL4hw40;
@@ -428,9 +443,12 @@ let
         "NEKjyv3o" = _NEKjyv3o;
         "nxKHKRPz" = _nxKHKRPz;
         "3cpsTfLB" = _3cpsTfLB;
-        "neoforge-1.21.1" = _NEKjyv3o;
-        "forge-1.20.1" = _nxKHKRPz;
-        "fabric-1.21.1" = _3cpsTfLB;
+        "2CVb5GVt" = _2CVb5GVt;
+        "uhaxHPSa" = _uhaxHPSa;
+        "k2WbP55J" = _k2WbP55J;
+        "neoforge-1.21.1" = _2CVb5GVt;
+        "forge-1.20.1" = _k2WbP55J;
+        "fabric-1.21.1" = _uhaxHPSa;
         "pkg-0.3.6-alpha" = _zMhq0OWG;
         "pkg-0.3.8-fix3" = _zeL4hw40;
         "pkg-0.3.9" = _PDZcUtXC;
@@ -491,7 +509,8 @@ let
         "pkg-0.7.0fix2" = _tNOof41d;
         "pkg-0.7.0fix3" = _5Bn9XfRR;
         "pkg-0.7.0fix4" = _3cpsTfLB;
-        "default" = _3cpsTfLB;
+        "pkg-0.7.1" = _k2WbP55J;
+        "default" = _k2WbP55J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "starfield-pastoral";

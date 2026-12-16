@@ -51,6 +51,46 @@ let
             "file" = "enchantment-shifter-1.2(26.3).jar";
             "hash" = "sha512-pHdNnTXo4xAlmrNKutEW4XFN2oSzlhSmJFNYLzJrKoGx5sT9DYQ8xVubrnxr/x/gqMYyvaKKjl3CDh2UQuI2yQ==";
         };
+        _pRNVr2PX = {
+            "id" = "pRNVr2PX";
+            "file" = "enchantment-shifter-1.2.1+1.21.11.jar";
+            "hash" = "sha512-Py1a1KvNTi1yfaUNigSTGTzpYPtMkoqPaC/7oh2gNE6xnbtDI4ojz1VTZl5niA1THTEEGrcEPygHdBC6GFz6qg==";
+        };
+        _VofM882Q = {
+            "id" = "VofM882Q";
+            "file" = "enchantment-shifter-1.2.1+1.21.4.jar";
+            "hash" = "sha512-FVWho+QpnyjxZf6ezI+V9XANI1EV1mIqA/QTkfqiwTWs3RwNrjp+h0k/AF5lEWOQvcpFgCi8pXvrDbhxQqgo3g==";
+        };
+        _aB3cyOAX = {
+            "id" = "aB3cyOAX";
+            "file" = "enchantment-shifter-1.2.1+1.21.8.jar";
+            "hash" = "sha512-bghh3Tq5OU/0vPGhX9lLlQkQieYyCX7CU8SDsWmDifSHc594V+2SKssT0mg7bJX2NcbaGHSJ4PjkJORoQzAZ1g==";
+        };
+        _Pla84ALB = {
+            "id" = "Pla84ALB";
+            "file" = "enchantment-shifter-1.2.1+1.21.jar";
+            "hash" = "sha512-GCMYbS8cV6T2PZ5EajVgksx3ENlgKXmmJKA14RzsG3RToVJS3ab4IAobKHmqrQ+VqtY9GL6bXiWoIo9Le8t6Ig==";
+        };
+        _qWZaIZlb = {
+            "id" = "qWZaIZlb";
+            "file" = "enchantment-shifter-1.2.1+26.1.2.jar";
+            "hash" = "sha512-wmNWXnmoO14yrofZ9wSWbnsgJuOivPU1/pGeiMN1Z3Ifx/YrsQgqowrkJRAr5KgHbkDdoUyFI7ZyT2kzGULudg==";
+        };
+        _hs6RnHLa = {
+            "id" = "hs6RnHLa";
+            "file" = "enchantment-shifter-1.2.1+26.2.jar";
+            "hash" = "sha512-dsHoKiT+Vsae5+NXADuRv4Q3fVw0b9SdlueuFKq8i56fXCxOY1llx81Nt5a3khT/UrhlMoLWNSUpG9SY0eUN9Q==";
+        };
+        _ZtHXsdZq = {
+            "id" = "ZtHXsdZq";
+            "file" = "enchantment-shifter-1.2.1+26.3.jar";
+            "hash" = "sha512-XjinXExtA5hoG5AV5Tb14CmSEdlS0owcC3j8tPnPmdsqmAViZ+5PqLidN6+QahSwJrC8gXE+KeQXDn6pT9fAOg==";
+        };
+        _B7J8XqIg = {
+            "id" = "B7J8XqIg";
+            "file" = "enchantment-shifter-1.2.1+26.4.jar";
+            "hash" = "sha512-LSe/LbCIwywlUsahzTQ9U51BcqalySqdMOMWfu7rSIQFBbG0b0AOSS6GOKVdAuOm/wJlrnrvoZd4L2ttHtfleA==";
+        };
     in {
         "pLTlTEaA" = _pLTlTEaA;
         "GrdX99GE" = _GrdX99GE;
@@ -62,31 +102,48 @@ let
         "G6GaxrpC" = _G6GaxrpC;
         "T2D0ihuW" = _T2D0ihuW;
         "vE41ahYE" = _vE41ahYE;
+        "pRNVr2PX" = _pRNVr2PX;
+        "VofM882Q" = _VofM882Q;
+        "aB3cyOAX" = _aB3cyOAX;
+        "Pla84ALB" = _Pla84ALB;
+        "qWZaIZlb" = _qWZaIZlb;
+        "hs6RnHLa" = _hs6RnHLa;
+        "ZtHXsdZq" = _ZtHXsdZq;
+        "B7J8XqIg" = _B7J8XqIg;
         "fabric-1.20" = _pLTlTEaA;
         "fabric-1.20.1" = _pLTlTEaA;
         "fabric-1.20.2" = _pLTlTEaA;
         "fabric-1.20.3" = _pLTlTEaA;
         "fabric-1.20.4" = _pLTlTEaA;
-        "fabric-1.21" = _pPuZrtxG;
-        "fabric-1.21.1" = _pPuZrtxG;
-        "fabric-1.21.2" = _r5TLlvhv;
-        "fabric-1.21.3" = _r5TLlvhv;
-        "fabric-1.21.4" = _r5TLlvhv;
-        "fabric-1.21.5" = _n4RVmS1z;
-        "fabric-1.21.6" = _n4RVmS1z;
-        "fabric-1.21.7" = _n4RVmS1z;
-        "fabric-1.21.8" = _n4RVmS1z;
+        "fabric-1.21" = _Pla84ALB;
+        "fabric-1.21.1" = _Pla84ALB;
+        "fabric-1.21.2" = _VofM882Q;
+        "fabric-1.21.3" = _VofM882Q;
+        "fabric-1.21.4" = _VofM882Q;
+        "fabric-1.21.5" = _aB3cyOAX;
+        "fabric-1.21.6" = _aB3cyOAX;
+        "fabric-1.21.7" = _aB3cyOAX;
+        "fabric-1.21.8" = _aB3cyOAX;
         "fabric-1.21.9" = _n4RVmS1z;
         "fabric-1.21.10" = _n4RVmS1z;
-        "fabric-1.21.11" = _n4RVmS1z;
-        "fabric-26.1" = _G6GaxrpC;
-        "fabric-26.1.1" = _G6GaxrpC;
-        "fabric-26.1.2" = _G6GaxrpC;
-        "fabric-26.2" = _T2D0ihuW;
-        "fabric-26.3" = _vE41ahYE;
+        "fabric-1.21.11" = _pRNVr2PX;
+        "fabric-26.1" = _qWZaIZlb;
+        "fabric-26.1.1" = _qWZaIZlb;
+        "fabric-26.1.2" = _qWZaIZlb;
+        "fabric-26.2" = _hs6RnHLa;
+        "fabric-26.3" = _ZtHXsdZq;
+        "fabric-26.4" = _B7J8XqIg;
         "pkg-1.0.0" = _vyXPhHnv;
         "pkg-1.2" = _vE41ahYE;
-        "default" = _vE41ahYE;
+        "pkg-1.2.1+1.21.11" = _pRNVr2PX;
+        "pkg-1.2.1+1.21.4" = _VofM882Q;
+        "pkg-1.2.1+1.21.8" = _aB3cyOAX;
+        "pkg-1.2.1+1.21" = _Pla84ALB;
+        "pkg-1.2.1+26.1.2" = _qWZaIZlb;
+        "pkg-1.2.1+26.2" = _hs6RnHLa;
+        "pkg-1.2.1+26.3" = _ZtHXsdZq;
+        "pkg-1.2.1+26.4" = _B7J8XqIg;
+        "default" = _B7J8XqIg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-shifter";

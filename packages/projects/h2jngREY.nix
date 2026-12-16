@@ -196,6 +196,16 @@ let
             "file" = "trek-B0.6.2.1.jar";
             "hash" = "sha512-aP2Urd7cecy+mCLP4dBWaR1do8BdWPAH2kXTCVwwtmwAS2SfRI5+KoRJhh3AT1V6QdduPiFgTYVWeqKgtreLtQ==";
         };
+        _EFOWTJsX = {
+            "id" = "EFOWTJsX";
+            "file" = "Trek 26.4 B0.6.2.2.zip";
+            "hash" = "sha512-cDA2Xjyx7anWp6JJ1xLHjs33wTXjdwR6brE/7vHf7+NVUivu5QsaqiM/NMxUA9dvnnVYPIYgs27VRR4xfc4ecg==";
+        };
+        _TFjJK1xm = {
+            "id" = "TFjJK1xm";
+            "file" = "trek-B0.6.2.2.jar";
+            "hash" = "sha512-AuEYl4qwKM4EFOtQHfl/lopXCROjrxYY5qwyhizeLgYsfyNpXw8f3l4afj4Ic5lczQ9Gxx/ElVTGpXIXz00ysA==";
+        };
     in {
         "JjjcGn9a" = _JjjcGn9a;
         "Qg6awRId" = _Qg6awRId;
@@ -236,6 +246,8 @@ let
         "OYbFzi8L" = _OYbFzi8L;
         "LvAOPa1r" = _LvAOPa1r;
         "v6y24ZlJ" = _v6y24ZlJ;
+        "EFOWTJsX" = _EFOWTJsX;
+        "TFjJK1xm" = _TFjJK1xm;
         "datapack-1.19" = _ZoqThLO3;
         "datapack-1.19.1" = _ZoqThLO3;
         "datapack-1.19.2" = _ZoqThLO3;
@@ -265,6 +277,7 @@ let
         "datapack-26.1.2" = _c92jt3Xd;
         "datapack-26.2" = _c92jt3Xd;
         "datapack-26.3" = _LvAOPa1r;
+        "datapack-26.4" = _EFOWTJsX;
         "fabric-1.19" = _1GsZGXOm;
         "fabric-1.19.1" = _1GsZGXOm;
         "fabric-1.19.2" = _1GsZGXOm;
@@ -294,6 +307,7 @@ let
         "fabric-26.1.2" = _OYbFzi8L;
         "fabric-26.2" = _OYbFzi8L;
         "fabric-26.3" = _v6y24ZlJ;
+        "fabric-26.4" = _TFjJK1xm;
         "forge-1.19" = _1GsZGXOm;
         "forge-1.19.1" = _1GsZGXOm;
         "forge-1.19.2" = _1GsZGXOm;
@@ -323,6 +337,7 @@ let
         "forge-26.1.2" = _OYbFzi8L;
         "forge-26.2" = _OYbFzi8L;
         "forge-26.3" = _v6y24ZlJ;
+        "forge-26.4" = _TFjJK1xm;
         "neoforge-1.19" = _1GsZGXOm;
         "neoforge-1.19.1" = _1GsZGXOm;
         "neoforge-1.19.2" = _1GsZGXOm;
@@ -352,6 +367,7 @@ let
         "neoforge-26.1.2" = _OYbFzi8L;
         "neoforge-26.2" = _OYbFzi8L;
         "neoforge-26.3" = _v6y24ZlJ;
+        "neoforge-26.4" = _TFjJK1xm;
         "quilt-1.19" = _1GsZGXOm;
         "quilt-1.19.1" = _1GsZGXOm;
         "quilt-1.19.2" = _1GsZGXOm;
@@ -381,6 +397,7 @@ let
         "quilt-26.1.2" = _OYbFzi8L;
         "quilt-26.2" = _OYbFzi8L;
         "quilt-26.3" = _v6y24ZlJ;
+        "quilt-26.4" = _TFjJK1xm;
         "pkg-B0.1" = _JjjcGn9a;
         "pkg-B0.2" = _aNYZgbrw;
         "pkg-B0.2+mod" = _yAsk4MKR;
@@ -408,7 +425,9 @@ let
         "pkg-B0.6.2+mod" = _OYbFzi8L;
         "pkg-B0.6.2.1" = _LvAOPa1r;
         "pkg-B0.6.2.1+mod" = _v6y24ZlJ;
-        "default" = _v6y24ZlJ;
+        "pkg-B0.6.2.2" = _EFOWTJsX;
+        "pkg-B0.6.2.2+mod" = _TFjJK1xm;
+        "default" = _TFjJK1xm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trek";

@@ -2616,6 +2616,61 @@ let
             "file" = "friendsandfoes-forge-5.0.7+mc1.20.1.jar";
             "hash" = "sha512-gXZhBtZ6yYUzDo4/kLLspUf83BP9bEjipTJyOyC3WsOS5tnNIYPqBSXZ5QauRFqaA+ISOP1DzpgfFiEti43xiA==";
         };
+        _bWRbidVc = {
+            "id" = "bWRbidVc";
+            "file" = "friendsandfoes-neoforge-5.0.8+mc1.21.1.jar";
+            "hash" = "sha512-g5TmXPydZvJQXwl1brcq2pPC5ECg2sEoBK5lZO0CNBEvXOtJ4GJk4DWws3sAEU3AErI0ap6QF0200z0lLNUBIA==";
+        };
+        _MvAZTr4q = {
+            "id" = "MvAZTr4q";
+            "file" = "friendsandfoes-neoforge-5.0.8+mc1.21.4.jar";
+            "hash" = "sha512-S6hsdgSMTlFJGjpwitKr8rDxbrfa/iULqUrWlG+I/fFlBc/mALiPdfEP/026ze7Q5VMfekE627WGNwA2dAOueA==";
+        };
+        _6ZRNa5RH = {
+            "id" = "6ZRNa5RH";
+            "file" = "friendsandfoes-neoforge-5.0.8+mc1.21.5.jar";
+            "hash" = "sha512-N9KEtGOdDKvxRNehDe4Wc2LDppf860BpAwVPjZsqWv744awjKlGVmhnfEo1V8WdvfqnYcnGdK/abVFqO3MzezQ==";
+        };
+        _YTpMtTSf = {
+            "id" = "YTpMtTSf";
+            "file" = "friendsandfoes-neoforge-5.0.8+mc1.21.8.jar";
+            "hash" = "sha512-VthWPTMlecwmggQDgat7aonCHKj2UO6cR4Lvf27nmF95j5+FJUZlBI4YipKSmMaP2gaaoWJ7tqjGQYOWAPLscQ==";
+        };
+        _cykMs7SW = {
+            "id" = "cykMs7SW";
+            "file" = "friendsandfoes-neoforge-5.0.8+mc26.1.2.jar";
+            "hash" = "sha512-T41lE0/Hgzs5S47OkrjdS8tl1sQQqjgV4vIa6mC9rufPxAijXej8iYnuz9Id0D5CrWlLwfqwx/HLVjwn/FYnZg==";
+        };
+        _8pfkzo3R = {
+            "id" = "8pfkzo3R";
+            "file" = "friendsandfoes-neoforge-5.0.8+mc1.21.11.jar";
+            "hash" = "sha512-XHE9O8yOTufLk1S4GJvJ9nNZ8LZw9zNXuJtr/SI08aZv4Yw1PmQp6RfgiCwBd3DrD09cwZziPWxog8LjnqyU1A==";
+        };
+        _UrP8O13Z = {
+            "id" = "UrP8O13Z";
+            "file" = "friendsandfoes-neoforge-5.0.8+mc1.21.10.jar";
+            "hash" = "sha512-KnRfJw03OO2rZWRuncK5556Nw5hPv+voou3CbJgVV8EiJsu+DmU8MkeXTSZpiwUS+eF33rcNUe1V5SpJCfm/7g==";
+        };
+        _2KAB0dh3 = {
+            "id" = "2KAB0dh3";
+            "file" = "friendsandfoes-neoforge-5.0.8+mc26.2.jar";
+            "hash" = "sha512-5kHkuFv3jKi9/3kP83Je600Xh74DJIjef7lgCeWtgMMdIPDbjOgxZaJm3TFvcNtg4gJTeLWfZ1dlEQykyTj+cg==";
+        };
+        _V1RQp1eF = {
+            "id" = "V1RQp1eF";
+            "file" = "friendsandfoes-neoforge-5.0.8+mc26.3.jar";
+            "hash" = "sha512-8dBVFJM2kzbharaOIMj0LNX9LSNpM5p7bRj58LlOflZb2zOW5pRY3EzICJEqNuFvtpxHIs+iNDlOURO7GE4nTw==";
+        };
+        _USTFKGWA = {
+            "id" = "USTFKGWA";
+            "file" = "friendsandfoes-neoforge-5.0.8+mc26.4.jar";
+            "hash" = "sha512-vylpArYFGP085Bu+k8aFOW2lYT0WtbSxq69Lp+mh4VuqrlScIOVfSD852588QUY/pIBSr63tkU1AI7KHTcKptA==";
+        };
+        _CM3idO8r = {
+            "id" = "CM3idO8r";
+            "file" = "friendsandfoes-forge-5.0.8+mc1.20.1.jar";
+            "hash" = "sha512-Kiiw6sziv+tCliG2rwlgOhI1Ck5/xP9r1+j3/CBI0FFg+uSAoc5FjCnM3Ppuxs+5j2KJhG/Y0a4E8uLJ98WDig==";
+        };
     in {
         "cOko55bb" = _cOko55bb;
         "gIXPLPqx" = _gIXPLPqx;
@@ -3140,14 +3195,25 @@ let
         "XDj3dPJI" = _XDj3dPJI;
         "1tpFzaAi" = _1tpFzaAi;
         "FKYBJpCF" = _FKYBJpCF;
+        "bWRbidVc" = _bWRbidVc;
+        "MvAZTr4q" = _MvAZTr4q;
+        "6ZRNa5RH" = _6ZRNa5RH;
+        "YTpMtTSf" = _YTpMtTSf;
+        "cykMs7SW" = _cykMs7SW;
+        "8pfkzo3R" = _8pfkzo3R;
+        "UrP8O13Z" = _UrP8O13Z;
+        "2KAB0dh3" = _2KAB0dh3;
+        "V1RQp1eF" = _V1RQp1eF;
+        "USTFKGWA" = _USTFKGWA;
+        "CM3idO8r" = _CM3idO8r;
         "forge-1.18.2" = _vtPCwLuZ;
         "forge-1.19" = _R53ICpha;
         "forge-1.19.1" = _R53ICpha;
         "forge-1.19.2" = _Xw3rjCWU;
         "forge-1.19.3" = _giYiOv17;
         "forge-1.19.4" = _At6PlsJ2;
-        "forge-1.20" = _FKYBJpCF;
-        "forge-1.20.1" = _FKYBJpCF;
+        "forge-1.20" = _CM3idO8r;
+        "forge-1.20.1" = _CM3idO8r;
         "forge-1.20.2" = _KZGPFzu8;
         "neoforge-1.19" = _R53ICpha;
         "neoforge-1.19.1" = _R53ICpha;
@@ -3161,23 +3227,23 @@ let
         "neoforge-1.20.3" = _blMsUeVw;
         "neoforge-1.20.4" = _blMsUeVw;
         "neoforge-1.20.6" = _urwZMdVr;
-        "neoforge-1.21" = _BQsbvbcs;
-        "neoforge-1.21.1" = _BQsbvbcs;
+        "neoforge-1.21" = _bWRbidVc;
+        "neoforge-1.21.1" = _bWRbidVc;
         "neoforge-1.20.5" = _urwZMdVr;
-        "neoforge-1.21.4" = _LbiKaGi5;
-        "neoforge-1.21.5" = _H1hspCSt;
-        "neoforge-1.21.6" = _v3Wg0HGr;
-        "neoforge-1.21.7" = _v3Wg0HGr;
-        "neoforge-1.21.8" = _v3Wg0HGr;
-        "neoforge-1.21.9" = _bBIOUClV;
-        "neoforge-1.21.10" = _bBIOUClV;
-        "neoforge-1.21.11" = _w48LdMtW;
-        "neoforge-26.1" = _v5Ukrp1O;
-        "neoforge-26.1.1" = _v5Ukrp1O;
-        "neoforge-26.1.2" = _v5Ukrp1O;
-        "neoforge-26.2" = _mcxdZ2hP;
-        "neoforge-26.3" = _1tpFzaAi;
-        "neoforge-26.4" = _XDj3dPJI;
+        "neoforge-1.21.4" = _MvAZTr4q;
+        "neoforge-1.21.5" = _6ZRNa5RH;
+        "neoforge-1.21.6" = _YTpMtTSf;
+        "neoforge-1.21.7" = _YTpMtTSf;
+        "neoforge-1.21.8" = _YTpMtTSf;
+        "neoforge-1.21.9" = _UrP8O13Z;
+        "neoforge-1.21.10" = _UrP8O13Z;
+        "neoforge-1.21.11" = _8pfkzo3R;
+        "neoforge-26.1" = _cykMs7SW;
+        "neoforge-26.1.1" = _cykMs7SW;
+        "neoforge-26.1.2" = _cykMs7SW;
+        "neoforge-26.2" = _2KAB0dh3;
+        "neoforge-26.3" = _V1RQp1eF;
+        "neoforge-26.4" = _USTFKGWA;
         "pkg-forge-mc1.18.2-1.3.0" = _cOko55bb;
         "pkg-forge-mc1.18.2-1.3.1" = _gIXPLPqx;
         "pkg-forge-mc1.18.2-1.3.2" = _Jf2TYP00;
@@ -3701,7 +3767,18 @@ let
         "pkg-neoforge-5.0.7+mc26.4" = _XDj3dPJI;
         "pkg-neoforge-5.0.7+mc26.3" = _1tpFzaAi;
         "pkg-forge-5.0.7+mc1.20.1" = _FKYBJpCF;
-        "default" = _FKYBJpCF;
+        "pkg-neoforge-5.0.8+mc1.21.1" = _bWRbidVc;
+        "pkg-neoforge-5.0.8+mc1.21.4" = _MvAZTr4q;
+        "pkg-neoforge-5.0.8+mc1.21.5" = _6ZRNa5RH;
+        "pkg-neoforge-5.0.8+mc1.21.8" = _YTpMtTSf;
+        "pkg-neoforge-5.0.8+mc26.1.2" = _cykMs7SW;
+        "pkg-neoforge-5.0.8+mc1.21.11" = _8pfkzo3R;
+        "pkg-neoforge-5.0.8+mc1.21.10" = _UrP8O13Z;
+        "pkg-neoforge-5.0.8+mc26.2" = _2KAB0dh3;
+        "pkg-neoforge-5.0.8+mc26.3" = _V1RQp1eF;
+        "pkg-neoforge-5.0.8+mc26.4" = _USTFKGWA;
+        "pkg-forge-5.0.8+mc1.20.1" = _CM3idO8r;
+        "default" = _CM3idO8r;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "friends-and-foes-forge";

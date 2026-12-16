@@ -181,6 +181,26 @@ let
             "file" = "oc2-MC1.21.11-fabric-0.12.1+396009e.jar";
             "hash" = "sha512-AyJDFkuzQuLt4ct6CPi6DZI7RsyZcI8vEWBHWbfQBlyRmod3/hf3xMPifdmkaJjImDXXwKFBSrgZppSx+Mzsog==";
         };
+        _sqQtwBmY = {
+            "id" = "sqQtwBmY";
+            "file" = "oc2-MC1.21.1-fabric-0.13.0+823a55c.jar";
+            "hash" = "sha512-EuAmDMiZq8CdDkncM1hBXPIahwoqufj3J88uiM3B2lw5jc0RgKNkVgzY5pxj2yOFwQIlxICxcM4c40L8CWZMAA==";
+        };
+        _qUK5pa73 = {
+            "id" = "qUK5pa73";
+            "file" = "oc2-MC1.21.1-neoforge-0.13.0+823a55c.jar";
+            "hash" = "sha512-/2o4SOjdsPXKVDp5/8jkhPQsR1C99bW5HtETHYj4/vjlB92O511zPS8rUfcvMlkPYrGyT0KSBZJgZh3FwUf3qA==";
+        };
+        _69lYUsQD = {
+            "id" = "69lYUsQD";
+            "file" = "oc2-MC1.21.11-neoforge-0.13.0+a069d08.jar";
+            "hash" = "sha512-V9vJt9mNwlFIniNpl+Nb3bs3L0O01yrZmNa8i+9khMagqrq43/6+HerV1eIs+lKj005HQOvDKYq3Pulp8AfJdg==";
+        };
+        _6OmhCCDD = {
+            "id" = "6OmhCCDD";
+            "file" = "oc2-MC1.21.11-fabric-0.13.0+a069d08.jar";
+            "hash" = "sha512-gm5d1D63DEr/NIB0WDPnOUO5XlSYEw9ARCdGTHa8XMrXmNGMZiwN6KkBjvTK6HA0H+kZj/i/9SvEnxbdfezAeQ==";
+        };
     in {
         "rGTLC0x4" = _rGTLC0x4;
         "H79EdQcV" = _H79EdQcV;
@@ -218,10 +238,14 @@ let
         "k4kCG0NG" = _k4kCG0NG;
         "93w0L3IJ" = _93w0L3IJ;
         "vfSvAney" = _vfSvAney;
-        "neoforge-1.21.1" = _k4kCG0NG;
-        "neoforge-1.21.11" = _93w0L3IJ;
-        "fabric-1.21.1" = _b84slHxs;
-        "fabric-1.21.11" = _vfSvAney;
+        "sqQtwBmY" = _sqQtwBmY;
+        "qUK5pa73" = _qUK5pa73;
+        "69lYUsQD" = _69lYUsQD;
+        "6OmhCCDD" = _6OmhCCDD;
+        "neoforge-1.21.1" = _qUK5pa73;
+        "neoforge-1.21.11" = _69lYUsQD;
+        "fabric-1.21.1" = _sqQtwBmY;
+        "fabric-1.21.11" = _6OmhCCDD;
         "pkg-MC1.21.1-neoforge-0.3.0" = _rGTLC0x4;
         "pkg-MC1.21.1-fabric-0.3.0" = _H79EdQcV;
         "pkg-MC1.21.1-fabric-0.4.0" = _wancfAtj;
@@ -258,7 +282,11 @@ let
         "pkg-MC1.21.1-neoforge-0.12.1" = _k4kCG0NG;
         "pkg-MC1.21.11-neoforge-0.12.1" = _93w0L3IJ;
         "pkg-MC1.21.11-fabric-0.12.1" = _vfSvAney;
-        "default" = _vfSvAney;
+        "pkg-MC1.21.1-fabric-0.13.0" = _sqQtwBmY;
+        "pkg-MC1.21.1-neoforge-0.13.0" = _qUK5pa73;
+        "pkg-MC1.21.11-neoforge-0.13.0" = _69lYUsQD;
+        "pkg-MC1.21.11-fabric-0.13.0" = _6OmhCCDD;
+        "default" = _6OmhCCDD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "opencomputers-ii";

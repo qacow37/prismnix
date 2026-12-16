@@ -1801,6 +1801,11 @@ let
             "file" = "goety-2.5.61.1.jar";
             "hash" = "sha512-1S0PazvhSSOouUlMX8R/NGsEHjH2SIWEPBJXN8wetRVjn3/t8fV8/TPWxmnZJXcC0r7o+35dEKorsMln7HOgCQ==";
         };
+        _YNBv1t4g = {
+            "id" = "YNBv1t4g";
+            "file" = "goety-3.2.4.jar";
+            "hash" = "sha512-7rG8Ze0MKKtBCLLhz26KyMDTzN1DFjsK9pCHgu/TiUqf2HBErTjtb/Tt1zrqL/X9gRYoaHI9s0wP1MOIJDXMdA==";
+        };
     in {
         "kbb3FLSo" = _kbb3FLSo;
         "I4uXhIb5" = _I4uXhIb5;
@@ -2162,11 +2167,12 @@ let
         "9DZs33ZX" = _9DZs33ZX;
         "NE3ISCwk" = _NE3ISCwk;
         "a2sxG7G0" = _a2sxG7G0;
+        "YNBv1t4g" = _YNBv1t4g;
         "forge-1.19.2" = _P53aA5BL;
         "forge-1.16.5" = _nSsAx9u3;
         "forge-1.20.1" = _a2sxG7G0;
         "neoforge-1.20.1" = _a2sxG7G0;
-        "neoforge-1.21.1" = _9DZs33ZX;
+        "neoforge-1.21.1" = _YNBv1t4g;
         "pkg-2.2.0" = _kbb3FLSo;
         "pkg-1.31.4" = _I4uXhIb5;
         "pkg-2.3.0" = _gAMacvjx;
@@ -2527,7 +2533,8 @@ let
         "pkg-3.2.3" = _9DZs33ZX;
         "pkg-2.5.61.0" = _NE3ISCwk;
         "pkg-2.5.61.1" = _a2sxG7G0;
-        "default" = _a2sxG7G0;
+        "pkg-3.2.4" = _YNBv1t4g;
+        "default" = _YNBv1t4g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "goety";

@@ -2021,6 +2021,26 @@ let
             "file" = "better-clouds-1.16.0-beta.3+26.4-fabric.jar";
             "hash" = "sha512-6l6G86bpD4pIcQVPwS+zcjEqPHzqifrP80XzzoFuEtow+cd0oNC//6VNs106tTMH6qw7m090Dx1p+wPfoKj2HA==";
         };
+        _mxdWe9Qp = {
+            "id" = "mxdWe9Qp";
+            "file" = "better-clouds-1.16.0-beta.3+26.4-neoforge.jar";
+            "hash" = "sha512-8Mih6JvtTG/krivnxT77e8EVtSNy+ssXqRb6WOCklQIe7zuV0/3HAHNHDAsibrX7pgBChRK//W4q00VYKYU/9Q==";
+        };
+        _2z9uOBVK = {
+            "id" = "2z9uOBVK";
+            "file" = "better-clouds-1.16.0-beta.3+26.4-fabric.jar";
+            "hash" = "sha512-yBrm0cJ6aIUon1nNu2W1oam99g5GUEfqC1rxaoIKc30uV+5khyH8JN+KgLsguaEwDT3Mlt9M6eGjCXotvuhNBA==";
+        };
+        _eJCSWdrb = {
+            "id" = "eJCSWdrb";
+            "file" = "better-clouds-1.16.0-beta.5+26.4-fabric.jar";
+            "hash" = "sha512-uj00HvunUhuJBLEtGzTk6ZQ7wIdWGt3Zsybmig+NPSfHniZFkWGZh2vEILIn7ZVT04aK3T5Kuj+QDFRBN79zBw==";
+        };
+        _Trkak63B = {
+            "id" = "Trkak63B";
+            "file" = "better-clouds-1.16.0-beta.5+26.4-neoforge.jar";
+            "hash" = "sha512-0m9nnvYn0QkrsziDNRJTb/uabB6M8h5qU8Oo7jsk9t9iAT91vcGfkFxkAkeFJpb6Y0QCCawIZffb+p6XasF1EA==";
+        };
     in {
         "2P4z29Lc" = _2P4z29Lc;
         "f4jg6EtK" = _f4jg6EtK;
@@ -2426,6 +2446,10 @@ let
         "naDsko0N" = _naDsko0N;
         "Lzhvrfjq" = _Lzhvrfjq;
         "6Yz8Vcoa" = _6Yz8Vcoa;
+        "mxdWe9Qp" = _mxdWe9Qp;
+        "2z9uOBVK" = _2z9uOBVK;
+        "eJCSWdrb" = _eJCSWdrb;
+        "Trkak63B" = _Trkak63B;
         "fabric-1.18.1" = _2EEKJCHK;
         "fabric-1.17.1" = _W1j4ucem;
         "fabric-1.18" = _2EEKJCHK;
@@ -2455,7 +2479,7 @@ let
         "fabric-26.1.2" = _Jf0v8y9Y;
         "fabric-26.2" = _6hLnIcGQ;
         "fabric-26.3" = _naDsko0N;
-        "fabric-26.4" = _6Yz8Vcoa;
+        "fabric-26.4" = _eJCSWdrb;
         "neoforge-1.21" = _UvRCtZxT;
         "neoforge-1.20.6" = _UrxGCQBN;
         "neoforge-1.20.4" = _MzeesNiG;
@@ -2473,7 +2497,7 @@ let
         "neoforge-26.1.2" = _nNnnD5Om;
         "neoforge-26.2" = _HLg3L2FJ;
         "neoforge-26.3" = _V702CpDF;
-        "neoforge-26.4" = _Lzhvrfjq;
+        "neoforge-26.4" = _Trkak63B;
         "forge-1.20" = _hQgUzZa4;
         "forge-1.20.1" = _hQgUzZa4;
         "forge-1.21" = _ucwzanPQ;
@@ -2854,7 +2878,9 @@ let
         "pkg-1.16.0-beta.2" = _NCJXrEGP;
         "pkg-1.15.2" = _naDsko0N;
         "pkg-1.16.0-beta.3" = _6Yz8Vcoa;
-        "default" = _6Yz8Vcoa;
+        "pkg-1.16.0-beta.4" = _2z9uOBVK;
+        "pkg-1.16.0-beta.5" = _Trkak63B;
+        "default" = _Trkak63B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-clouds";

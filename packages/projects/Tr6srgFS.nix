@@ -76,6 +76,16 @@ let
             "file" = "Onlysleep-Fabric-1.5.0.jar";
             "hash" = "sha512-I7xrSs2FqgTLTnxDYVDGUNarHxO6GD7/RujqWihWhFzv06PdpRj1UhzD+uGnz99pbzeM60yxF67Iwqlu7tws3A==";
         };
+        _DkMx5Z2c = {
+            "id" = "DkMx5Z2c";
+            "file" = "Onlysleep-1.5.1.jar";
+            "hash" = "sha512-Hd9ctuI9MJxngGvkV/evPq/wiesZFO9v7xzkv4kgVax7IM/LRfl2dT76PXYO3dz+dCN2Va9FctNkPDrRRWPaqg==";
+        };
+        _7nYY1z1P = {
+            "id" = "7nYY1z1P";
+            "file" = "Onlysleep-Fabric-1.5.1.jar";
+            "hash" = "sha512-LjQ2c9t4Nhw9djMAyVp9TlC0LMKkaoLvZB5A3eq1thkFyzzsTeHb+D+7snaDo5w+VLrB85IifuE8ZVZiFHjXZw==";
+        };
     in {
         "bXfSeDW5" = _bXfSeDW5;
         "MRKhJF8e" = _MRKhJF8e;
@@ -92,6 +102,8 @@ let
         "Gzvrmt8a" = _Gzvrmt8a;
         "FIu4eb4C" = _FIu4eb4C;
         "GiS0iYzQ" = _GiS0iYzQ;
+        "DkMx5Z2c" = _DkMx5Z2c;
+        "7nYY1z1P" = _7nYY1z1P;
         "bukkit-1.16" = _sBKM9IYL;
         "bukkit-1.16.1" = _sBKM9IYL;
         "bukkit-1.16.2" = _sBKM9IYL;
@@ -129,9 +141,10 @@ let
         "bukkit-1.21.11" = _FIu4eb4C;
         "bukkit-26.1" = _FIu4eb4C;
         "bukkit-26.1.1" = _FIu4eb4C;
-        "bukkit-26.1.2" = _FIu4eb4C;
-        "bukkit-26.2" = _FIu4eb4C;
-        "bukkit-26.3" = _FIu4eb4C;
+        "bukkit-26.1.2" = _DkMx5Z2c;
+        "bukkit-26.2" = _DkMx5Z2c;
+        "bukkit-26.3" = _DkMx5Z2c;
+        "bukkit-26.4" = _DkMx5Z2c;
         "folia-1.16" = _sBKM9IYL;
         "folia-1.16.1" = _sBKM9IYL;
         "folia-1.16.2" = _sBKM9IYL;
@@ -169,9 +182,10 @@ let
         "folia-1.21.11" = _FIu4eb4C;
         "folia-26.1" = _FIu4eb4C;
         "folia-26.1.1" = _FIu4eb4C;
-        "folia-26.1.2" = _FIu4eb4C;
-        "folia-26.2" = _FIu4eb4C;
-        "folia-26.3" = _FIu4eb4C;
+        "folia-26.1.2" = _DkMx5Z2c;
+        "folia-26.2" = _DkMx5Z2c;
+        "folia-26.3" = _DkMx5Z2c;
+        "folia-26.4" = _DkMx5Z2c;
         "paper-1.16" = _sBKM9IYL;
         "paper-1.16.1" = _sBKM9IYL;
         "paper-1.16.2" = _sBKM9IYL;
@@ -209,9 +223,10 @@ let
         "paper-1.21.11" = _FIu4eb4C;
         "paper-26.1" = _FIu4eb4C;
         "paper-26.1.1" = _FIu4eb4C;
-        "paper-26.1.2" = _FIu4eb4C;
-        "paper-26.2" = _FIu4eb4C;
-        "paper-26.3" = _FIu4eb4C;
+        "paper-26.1.2" = _DkMx5Z2c;
+        "paper-26.2" = _DkMx5Z2c;
+        "paper-26.3" = _DkMx5Z2c;
+        "paper-26.4" = _DkMx5Z2c;
         "purpur-1.16" = _sBKM9IYL;
         "purpur-1.16.1" = _sBKM9IYL;
         "purpur-1.16.2" = _sBKM9IYL;
@@ -249,9 +264,10 @@ let
         "purpur-1.21.11" = _FIu4eb4C;
         "purpur-26.1" = _FIu4eb4C;
         "purpur-26.1.1" = _FIu4eb4C;
-        "purpur-26.1.2" = _FIu4eb4C;
-        "purpur-26.2" = _FIu4eb4C;
-        "purpur-26.3" = _FIu4eb4C;
+        "purpur-26.1.2" = _DkMx5Z2c;
+        "purpur-26.2" = _DkMx5Z2c;
+        "purpur-26.3" = _DkMx5Z2c;
+        "purpur-26.4" = _DkMx5Z2c;
         "spigot-1.16" = _sBKM9IYL;
         "spigot-1.16.1" = _sBKM9IYL;
         "spigot-1.16.2" = _sBKM9IYL;
@@ -289,11 +305,13 @@ let
         "spigot-1.21.11" = _FIu4eb4C;
         "spigot-26.1" = _FIu4eb4C;
         "spigot-26.1.1" = _FIu4eb4C;
-        "spigot-26.1.2" = _FIu4eb4C;
-        "spigot-26.2" = _FIu4eb4C;
-        "spigot-26.3" = _FIu4eb4C;
+        "spigot-26.1.2" = _DkMx5Z2c;
+        "spigot-26.2" = _DkMx5Z2c;
+        "spigot-26.3" = _DkMx5Z2c;
+        "spigot-26.4" = _DkMx5Z2c;
         "fabric-26.2" = _faosBdbG;
         "fabric-26.3" = _GiS0iYzQ;
+        "fabric-26.4" = _7nYY1z1P;
         "pkg-1.0.0" = _bXfSeDW5;
         "pkg-1.1.0" = _MRKhJF8e;
         "pkg-1.2.0" = _sBKM9IYL;
@@ -304,7 +322,8 @@ let
         "pkg-1.4.3" = _ghU0dNWX;
         "pkg-1.4.4" = _Gzvrmt8a;
         "pkg-1.5.0" = _GiS0iYzQ;
-        "default" = _GiS0iYzQ;
+        "pkg-1.5.1" = _7nYY1z1P;
+        "default" = _7nYY1z1P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "onlysleep";

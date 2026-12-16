@@ -91,6 +91,16 @@ let
             "file" = "craftable-spawneggs-1.5.1.jar";
             "hash" = "sha512-0OLzOJoaEh8Xih8ec0U6yCSsG8jV/wpuKtAYRetPF1bK2d9pE6fEj1BN3ym2/vKBkjJuSJMPvGWGBVfrM9EzEg==";
         };
+        _TnWKTy0K = {
+            "id" = "TnWKTy0K";
+            "file" = "craftablespawneggs26.4v1.6.zip";
+            "hash" = "sha512-Jz8NNGpPt8OU0hQXLSa6tLYG2EqOpLs4JWzGwTaFxdfycFg65Y+O6msmaLIMt/9ZRip/AdonCwwKAuaGO0rsRw==";
+        };
+        _GyIQXCSl = {
+            "id" = "GyIQXCSl";
+            "file" = "craftable-spawneggs-1.6.jar";
+            "hash" = "sha512-YKSZYe9c6rueGT4ry9eg1jjFMT2ze9QfothvukjM8IES+b4CB7QdtA4jgWe7ZEQ48baE3d2ZhVrQnL+7/zeY1w==";
+        };
     in {
         "a29KBm1O" = _a29KBm1O;
         "BH3Ep5im" = _BH3Ep5im;
@@ -110,6 +120,8 @@ let
         "221gfOxk" = _221gfOxk;
         "wDhApQI8" = _wDhApQI8;
         "N17eW2fY" = _N17eW2fY;
+        "TnWKTy0K" = _TnWKTy0K;
+        "GyIQXCSl" = _GyIQXCSl;
         "datapack-1.21.9" = _xTGKHZBq;
         "datapack-1.21.10" = _xTGKHZBq;
         "datapack-26.1" = _ggyl5rqd;
@@ -117,6 +129,7 @@ let
         "datapack-26.1.2" = _ggyl5rqd;
         "datapack-26.2" = _xwkT9Bn1;
         "datapack-26.3" = _wDhApQI8;
+        "datapack-26.4" = _TnWKTy0K;
         "fabric-1.21.9" = _aatXwjvq;
         "fabric-1.21.10" = _aatXwjvq;
         "fabric-26.1" = _HH8FBH7N;
@@ -124,6 +137,7 @@ let
         "fabric-26.1.2" = _HH8FBH7N;
         "fabric-26.2" = _221gfOxk;
         "fabric-26.3" = _N17eW2fY;
+        "fabric-26.4" = _GyIQXCSl;
         "forge-1.21.9" = _aatXwjvq;
         "forge-1.21.10" = _aatXwjvq;
         "forge-26.1" = _HH8FBH7N;
@@ -131,6 +145,7 @@ let
         "forge-26.1.2" = _HH8FBH7N;
         "forge-26.2" = _221gfOxk;
         "forge-26.3" = _N17eW2fY;
+        "forge-26.4" = _GyIQXCSl;
         "neoforge-1.21.9" = _aatXwjvq;
         "neoforge-1.21.10" = _aatXwjvq;
         "neoforge-26.1" = _HH8FBH7N;
@@ -138,6 +153,7 @@ let
         "neoforge-26.1.2" = _HH8FBH7N;
         "neoforge-26.2" = _221gfOxk;
         "neoforge-26.3" = _N17eW2fY;
+        "neoforge-26.4" = _GyIQXCSl;
         "quilt-1.21.9" = _aatXwjvq;
         "quilt-1.21.10" = _aatXwjvq;
         "quilt-26.1" = _HH8FBH7N;
@@ -145,6 +161,7 @@ let
         "quilt-26.1.2" = _HH8FBH7N;
         "quilt-26.2" = _221gfOxk;
         "quilt-26.3" = _N17eW2fY;
+        "quilt-26.4" = _GyIQXCSl;
         "pkg-1.0" = _a29KBm1O;
         "pkg-1.1" = _BH3Ep5im;
         "pkg-1.1+mod" = _a0F2129K;
@@ -163,7 +180,9 @@ let
         "pkg-1.5+mod" = _221gfOxk;
         "pkg-1.5.1" = _wDhApQI8;
         "pkg-1.5.1+mod" = _N17eW2fY;
-        "default" = _N17eW2fY;
+        "pkg-1.6" = _TnWKTy0K;
+        "pkg-1.6+mod" = _GyIQXCSl;
+        "default" = _GyIQXCSl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftable-spawneggs";

@@ -356,6 +356,11 @@ let
             "file" = "agritechevolved-4.0.0.5+neoforge-mc26.3.jar";
             "hash" = "sha512-CaMdN/eHXb2EBF6J0CkPy9nTNapX1auo61LCdhDQTd6xm/Kw4qwzXup6uGC98kJW7QN/guDIZkjIo5DM3Uklgw==";
         };
+        _mfl8m1Ea = {
+            "id" = "mfl8m1Ea";
+            "file" = "agritechevolved-5.0.0.0+neoforge-mc26.4.jar";
+            "hash" = "sha512-ZPE4K0J6NHPn+xzDlE3EdC8Kx5PCj1PDBw7os1AwMFi6596bej4yfuLUGGlShKMsHI1twYQTDoMLP01yYxo8Jw==";
+        };
     in {
         "NqF8hlzX" = _NqF8hlzX;
         "j9FBJrWr" = _j9FBJrWr;
@@ -428,10 +433,12 @@ let
         "icaf6HWi" = _icaf6HWi;
         "502WuY3n" = _502WuY3n;
         "RR70RX9E" = _RR70RX9E;
+        "mfl8m1Ea" = _mfl8m1Ea;
         "neoforge-1.21.1" = _wYyZZI92;
         "neoforge-26.1.2" = _icaf6HWi;
         "neoforge-26.2" = _502WuY3n;
         "neoforge-26.3" = _RR70RX9E;
+        "neoforge-26.4" = _mfl8m1Ea;
         "forge-1.20.1" = _eUinR3zO;
         "pkg-1.0.0" = _NqF8hlzX;
         "pkg-1.0.2" = _j9FBJrWr;
@@ -504,7 +511,8 @@ let
         "pkg-2.2.0.9+neoforge-mc26.1.2" = _icaf6HWi;
         "pkg-3.1.0.9+neoforge-mc26.2" = _502WuY3n;
         "pkg-4.0.0.5+neoforge-mc26.3" = _RR70RX9E;
-        "default" = _RR70RX9E;
+        "pkg-5.0.0.0+neoforge-mc26.4" = _mfl8m1Ea;
+        "default" = _mfl8m1Ea;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "agritech-evolved";

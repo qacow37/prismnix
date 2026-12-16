@@ -31,6 +31,16 @@ let
             "file" = "droppedbuffs-1.20.1-1.2.jar";
             "hash" = "sha512-xroMVSYHfKQqFwmGBFfFxqgWBjaGOLylhi4+ruiCBOSV21fH+vOYC2FyAwg+r66T5QCUaju2zxuSY72aBoheyw==";
         };
+        _qE2xRu5W = {
+            "id" = "qE2xRu5W";
+            "file" = "droppedbuffs-1.20.1-1.5.5.jar";
+            "hash" = "sha512-hmrDrrDO9oiImZgDvIEaDYuaCawk3NaGWVKMETURIhAU+51+viV6iJigCUlZ4wsOIKQSMD5Buq4V3KEMog7jmQ==";
+        };
+        _Jvao9Ufe = {
+            "id" = "Jvao9Ufe";
+            "file" = "droppedbuffs-26.2-1.5.5.jar";
+            "hash" = "sha512-FxHfM2qJi3bFv/Ohn3ywsrTKtXkLV1dpFAoe/0l1A+ZEOAtekrA+uvlMGnzzmIWWGlgLYgVf/BCqgE7WBI3eKw==";
+        };
     in {
         "appDX1Zw" = _appDX1Zw;
         "X6pkSiXA" = _X6pkSiXA;
@@ -38,21 +48,26 @@ let
         "DEMZRLto" = _DEMZRLto;
         "TrEMT2RJ" = _TrEMT2RJ;
         "3Acq7H53" = _3Acq7H53;
-        "forge-1.20.1" = _3Acq7H53;
-        "forge-1.20.2" = _3Acq7H53;
-        "forge-1.20.3" = _3Acq7H53;
-        "forge-1.20.4" = _3Acq7H53;
-        "forge-1.20.5" = _3Acq7H53;
-        "forge-1.20.6" = _3Acq7H53;
+        "qE2xRu5W" = _qE2xRu5W;
+        "Jvao9Ufe" = _Jvao9Ufe;
+        "forge-1.20.1" = _qE2xRu5W;
+        "forge-1.20.2" = _qE2xRu5W;
+        "forge-1.20.3" = _qE2xRu5W;
+        "forge-1.20.4" = _qE2xRu5W;
+        "forge-1.20.5" = _qE2xRu5W;
+        "forge-1.20.6" = _qE2xRu5W;
         "forge-1.21" = _TrEMT2RJ;
         "forge-1.21.1" = _TrEMT2RJ;
+        "neoforge-26.2" = _Jvao9Ufe;
         "pkg-1.20.1-1.0" = _appDX1Zw;
         "pkg-1.21-1.0" = _X6pkSiXA;
         "pkg-1.21-1.1" = _ROF02Yfw;
         "pkg-1.20.1-1.1" = _DEMZRLto;
         "pkg-1.21-1.2" = _TrEMT2RJ;
         "pkg-1.20.1-1.2" = _3Acq7H53;
-        "default" = _3Acq7H53;
+        "pkg-1.20.1-1.5.5" = _qE2xRu5W;
+        "pkg-26.2-1.5.5" = _Jvao9Ufe;
+        "default" = _Jvao9Ufe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dropped-buffs";

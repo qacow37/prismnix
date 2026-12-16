@@ -576,6 +576,21 @@ let
             "file" = "Nether-Descent-NeoForge-1.0.16-mc1.21.11.jar";
             "hash" = "sha512-84dNE1+p/r9FclDQyYtKtovdx7ocqjO/OO7ay48Odqba3wb4ux5e1SaORbLFdHHgzSIIgq8i2N8qzWcFZmLW8w==";
         };
+        _zbx2CiX0 = {
+            "id" = "zbx2CiX0";
+            "file" = "Nether-Descent-Fabric-1.0.16-mc1.21.1.jar";
+            "hash" = "sha512-+cffGp9zjF8GbmgrX+IgHIaNNz77mJlcgb+OyYbJCOxVhFXFR7k/fFHGL/XXc6T3wcDj+b7lBAm79+TvXUCddA==";
+        };
+        _nzHX8ETM = {
+            "id" = "nzHX8ETM";
+            "file" = "Nether-Descent-Forge-1.0.16-mc1.21.1.jar";
+            "hash" = "sha512-eooBArdvE2lm+g/x9eSFCJwI7UNaIGOeN10ddiAnH/Sk859Z8jPX50gii1FbnfLh40qsSkwKGn2RGJjOYDzeWQ==";
+        };
+        _xlLR50cI = {
+            "id" = "xlLR50cI";
+            "file" = "Nether-Descent-NeoForge-1.0.16-mc1.21.1.jar";
+            "hash" = "sha512-5y2SOgAOX5rQqTkcX+sOQ6LQjF7mgfFQTPLS+T957TsXKgrvoejRcoE8ugGIAJxDSY/q1AF2HFl5S/BtrOIQmg==";
+        };
     in {
         "Tf5o8U5i" = _Tf5o8U5i;
         "Q89sbHlo" = _Q89sbHlo;
@@ -692,25 +707,28 @@ let
         "T3Kg24G7" = _T3Kg24G7;
         "XAVFk4nV" = _XAVFk4nV;
         "OE0xJOex" = _OE0xJOex;
-        "fabric-1.21.1" = _NEgSJ239;
+        "zbx2CiX0" = _zbx2CiX0;
+        "nzHX8ETM" = _nzHX8ETM;
+        "xlLR50cI" = _xlLR50cI;
+        "fabric-1.21.1" = _zbx2CiX0;
         "fabric-1.20.1" = _TFrKuEIM;
         "fabric-1.21.4" = _v8b8tgLE;
         "fabric-1.21.11" = _T3Kg24G7;
         "fabric-26.1.2" = _aMOWG7BI;
         "fabric-26.2" = _CYlhILNC;
-        "quilt-1.21.1" = _NEgSJ239;
+        "quilt-1.21.1" = _zbx2CiX0;
         "quilt-1.20.1" = _TFrKuEIM;
         "quilt-1.21.4" = _v8b8tgLE;
         "quilt-1.21.11" = _T3Kg24G7;
         "quilt-26.1.2" = _aMOWG7BI;
         "quilt-26.2" = _CYlhILNC;
-        "forge-1.21.1" = _4CwblRrh;
+        "forge-1.21.1" = _nzHX8ETM;
         "forge-1.20.1" = _d599P5lS;
         "forge-1.21.4" = _dUKWRAU9;
         "forge-1.21.11" = _XAVFk4nV;
         "forge-26.1.2" = _hRtUrIQd;
         "forge-26.2" = _k48H32yR;
-        "neoforge-1.21.1" = _Ox1oUivb;
+        "neoforge-1.21.1" = _xlLR50cI;
         "neoforge-1.21.4" = _6536F3ZT;
         "neoforge-1.21.11" = _OE0xJOex;
         "neoforge-26.1.2" = _oFglhDPz;
@@ -830,7 +848,10 @@ let
         "pkg-1.0.16-Fabric-mc1.21.11" = _T3Kg24G7;
         "pkg-1.0.16-Forge-mc1.21.11" = _XAVFk4nV;
         "pkg-1.0.16-NeoForge-mc1.21.11" = _OE0xJOex;
-        "default" = _OE0xJOex;
+        "pkg-1.0.16-Fabric-mc1.21.1" = _zbx2CiX0;
+        "pkg-1.0.16-Forge-mc1.21.1" = _nzHX8ETM;
+        "pkg-1.0.16-NeoForge-mc1.21.1" = _xlLR50cI;
+        "default" = _xlLR50cI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nether-descent";

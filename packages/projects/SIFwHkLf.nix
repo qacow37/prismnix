@@ -41,6 +41,11 @@ let
             "file" = "Vanilla Panorama + [Full].zip";
             "hash" = "sha512-N2NsI0i5nsr6Ca9Nc7ppJydf/NfSi8eiyfccY4vpD411UbQx7p6jjPAbEOyy/1htbapur22WqlYvq4XVoFEahg==";
         };
+        _gnlZmjrj = {
+            "id" = "gnlZmjrj";
+            "file" = "Vanilla Panorama + [Full].zip";
+            "hash" = "sha512-45J1kS7uhKcYPXWWfV5Wwlc2xkzAXF4vxxH/CaX68iVDVzELmr2kw4DMPur8JCmetxjbqJJlx5K2nm/DUVs3WA==";
+        };
     in {
         "fZSyyCU0" = _fZSyyCU0;
         "FDET87if" = _FDET87if;
@@ -50,9 +55,10 @@ let
         "f620mmNP" = _f620mmNP;
         "2iyPKomu" = _2iyPKomu;
         "exxoQ8DX" = _exxoQ8DX;
-        "minecraft-26.1" = _exxoQ8DX;
-        "minecraft-26.1.1" = _exxoQ8DX;
-        "minecraft-26.1.2" = _exxoQ8DX;
+        "gnlZmjrj" = _gnlZmjrj;
+        "minecraft-26.1" = _gnlZmjrj;
+        "minecraft-26.1.1" = _gnlZmjrj;
+        "minecraft-26.1.2" = _gnlZmjrj;
         "minecraft-24w33a" = _9NXroxZu;
         "minecraft-24w34a" = _9NXroxZu;
         "minecraft-24w35a" = _9NXroxZu;
@@ -66,9 +72,10 @@ let
         "minecraft-24w44a" = _9NXroxZu;
         "minecraft-24w45a" = _9NXroxZu;
         "minecraft-24w46a" = _9NXroxZu;
-        "minecraft-1.21.11" = _exxoQ8DX;
-        "minecraft-26.2" = _exxoQ8DX;
-        "minecraft-26.3" = _exxoQ8DX;
+        "minecraft-1.21.11" = _gnlZmjrj;
+        "minecraft-26.2" = _gnlZmjrj;
+        "minecraft-26.3" = _gnlZmjrj;
+        "minecraft-26.4" = _gnlZmjrj;
         "pkg-26.1" = _fZSyyCU0;
         "pkg-26.1.1" = _FDET87if;
         "pkg-26.1.2" = _ojjXlcoq;
@@ -77,7 +84,8 @@ let
         "pkg-26.2.2" = _f620mmNP;
         "pkg-26.2.3" = _2iyPKomu;
         "pkg-26.3" = _exxoQ8DX;
-        "default" = _exxoQ8DX;
+        "pkg-26.4" = _gnlZmjrj;
+        "default" = _gnlZmjrj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-panorama-full";

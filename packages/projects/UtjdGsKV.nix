@@ -136,6 +136,26 @@ let
             "file" = "awcapi-1.0.6.jar";
             "hash" = "sha512-gJS9CXJzv7FraWbOL0tfaodW73tEr9aW8vuh1qIi8VwdKdfNZtYeb8sQLqspxZCTR9lnkPFdIhKDURGgkeSB2Q==";
         };
+        _k49BplvS = {
+            "id" = "k49BplvS";
+            "file" = "awcapi-fabric-26.2-1.0.2.jar";
+            "hash" = "sha512-aMrCoIVg9VaSCpV6MsVQFdcVeGAoktVwtM1dmayn1ytJtOY1EOe2eBee6dfLAXZh+iOUPyQSISF9SY6aO1g8Hg==";
+        };
+        _5FJTFbaN = {
+            "id" = "5FJTFbaN";
+            "file" = "awcapi-neoforge-26.2-1.0.2.jar";
+            "hash" = "sha512-Eu7kGUXo3dTEFbQ75xb+1tEw3V37hVEURFtG7Wdnm94+w4PkITf85QIGGaBneANzFYekpsr33trvJGNsy+90Mg==";
+        };
+        _63CzYRZY = {
+            "id" = "63CzYRZY";
+            "file" = "awcapi-fabric-26.3-1.0.2.jar";
+            "hash" = "sha512-RFNWlBrP7N5tqpXQ0M2cX15F5jUgmTme9N556CUd33nM8QJ405AOH8xgRQt9uRqYDlPaJTzFcEJoa6AQDZ5LTg==";
+        };
+        _2X6EQ8Kw = {
+            "id" = "2X6EQ8Kw";
+            "file" = "awcapi-neoforge-26.3-1.0.2.jar";
+            "hash" = "sha512-OMyP9KNmq/ZhZIPyPNw1vxspNyu3/7Bk2l+pvQASvTJ/2kdn/El8tHqtwcwhIiY9ln+TkN6So4d5Xh/pVs0c9w==";
+        };
     in {
         "G1ONcrUB" = _G1ONcrUB;
         "jmeDvzHi" = _jmeDvzHi;
@@ -164,23 +184,31 @@ let
         "XrclufB5" = _XrclufB5;
         "cFrmBnNd" = _cFrmBnNd;
         "UlsNNegd" = _UlsNNegd;
+        "k49BplvS" = _k49BplvS;
+        "5FJTFbaN" = _5FJTFbaN;
+        "63CzYRZY" = _63CzYRZY;
+        "2X6EQ8Kw" = _2X6EQ8Kw;
         "fabric-1.21.1" = _FyxkZdS6;
         "fabric-1.21.5" = _Pc1ZEocI;
         "fabric-1.21.11" = _d8vCwigr;
         "fabric-1.20.1" = _74TKmuAr;
         "fabric-26.1" = _cFrmBnNd;
+        "fabric-26.2" = _k49BplvS;
+        "fabric-26.3" = _63CzYRZY;
         "neoforge-1.21.1" = _bFKqa5eS;
         "neoforge-1.21.5" = _4tsxKJUx;
         "neoforge-1.21.11" = _UKNvblIf;
         "neoforge-26.1" = _XrclufB5;
+        "neoforge-26.2" = _5FJTFbaN;
+        "neoforge-26.3" = _2X6EQ8Kw;
         "forge-1.20.1" = _D8cdUUv6;
         "forge-1.12.2" = _UlsNNegd;
         "pkg-1.0.0" = _jmeDvzHi;
         "pkg-1.0.1" = _j4hYqBuH;
-        "pkg-1.0.2" = _cFrmBnNd;
+        "pkg-1.0.2" = _2X6EQ8Kw;
         "pkg-1.0.3" = _D8cdUUv6;
         "pkg-1.0.6" = _UlsNNegd;
-        "default" = _UlsNNegd;
+        "default" = _2X6EQ8Kw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-wall-climber-api";

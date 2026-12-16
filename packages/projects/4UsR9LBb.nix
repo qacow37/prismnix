@@ -146,6 +146,16 @@ let
             "file" = "goety_mastery_of_magic-2.0.6.1-1.20.1.jar";
             "hash" = "sha512-q1vlc9LwTvY0fC4bNRFKAYFvQj3h1ncnkpqOxi5j7cKQcopxNTaHLgBCO/5DRQU2//MCsZStvYNhKK3OVV/kvg==";
         };
+        _no5ejNLP = {
+            "id" = "no5ejNLP";
+            "file" = "goety_mastery_of_magic-2.0.7-1.20.1.jar";
+            "hash" = "sha512-NLXHLqDFQJA9iQ/Y9b55AubTbnHkt09ibVHYsg7VA1G/v45uXtF8d0AdPmHpYxVnYBs9lHrGBWgyvn7RvixLsg==";
+        };
+        _wdgD9dvm = {
+            "id" = "wdgD9dvm";
+            "file" = "goety_mastery_of_magic-2.0.7-1.21.1-neoforge.jar";
+            "hash" = "sha512-YXBgPfgPgZjQj/AIhq94WrLASfUfGWnwT70kCyOeiehMwdzHSDiJXxBF1ZWL/2qnd6mkkOBR6E+hXPZ0Kp9ykA==";
+        };
     in {
         "oqEsvNGs" = _oqEsvNGs;
         "zKPVmRVp" = _zKPVmRVp;
@@ -176,8 +186,11 @@ let
         "xlXVy4W0" = _xlXVy4W0;
         "gRqIDfB0" = _gRqIDfB0;
         "lzEzOyg9" = _lzEzOyg9;
-        "forge-1.20.1" = _lzEzOyg9;
-        "neoforge-1.21.1" = _gRqIDfB0;
+        "no5ejNLP" = _no5ejNLP;
+        "wdgD9dvm" = _wdgD9dvm;
+        "forge-1.20.1" = _no5ejNLP;
+        "neoforge-1.21.1" = _wdgD9dvm;
+        "neoforge-1.20.1" = _no5ejNLP;
         "pkg-1.0.0" = _oqEsvNGs;
         "pkg-1.1.1" = _zKPVmRVp;
         "pkg-1.2.0" = _7gb4Shtd;
@@ -203,7 +216,8 @@ let
         "pkg-2.0.4.1" = _L7XEGgxJ;
         "pkg-2.0.6" = _xlXVy4W0;
         "pkg-2.0.6.1" = _lzEzOyg9;
-        "default" = _lzEzOyg9;
+        "pkg-2.0.7" = _wdgD9dvm;
+        "default" = _wdgD9dvm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "goety-mastery-of-magic-addon";

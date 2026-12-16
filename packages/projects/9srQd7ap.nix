@@ -106,6 +106,11 @@ let
             "file" = "Lil Guy 26.1-26.1.jar";
             "hash" = "sha512-DVm97/XeLsFQsfUHhwb85nQoDerLsqWypwnAlrKq93AJ+0g6rSPPP8V1xzZeM0qwN/mDtmaPPLSY/mym2IqVfQ==";
         };
+        _3vTazrpV = {
+            "id" = "3vTazrpV";
+            "file" = "Lil Guy 26.1-26.4.jar";
+            "hash" = "sha512-oGRR4EBV9KBprdFC7k5N9I+yUncp/qprWKUZynxABBNsIJpipuv4yEGhAoAuvS7wFmshnTB3x7DCSzMCehsKtw==";
+        };
     in {
         "fARdxph6" = _fARdxph6;
         "7iEkPguv" = _7iEkPguv;
@@ -128,6 +133,7 @@ let
         "MkHwOXxc" = _MkHwOXxc;
         "6okod49F" = _6okod49F;
         "UcvKMusI" = _UcvKMusI;
+        "3vTazrpV" = _3vTazrpV;
         "fabric-1.21.3" = _HWXxc570;
         "fabric-1.18" = _QXFmvpFn;
         "fabric-1.18.1" = _QXFmvpFn;
@@ -155,10 +161,12 @@ let
         "fabric-1.21.9" = _6okod49F;
         "fabric-1.21.10" = _6okod49F;
         "fabric-1.21.11" = _6okod49F;
-        "fabric-26.1" = _UcvKMusI;
-        "fabric-26.1.1" = _UcvKMusI;
-        "fabric-26.1.2" = _UcvKMusI;
-        "fabric-26.2" = _UcvKMusI;
+        "fabric-26.1" = _3vTazrpV;
+        "fabric-26.1.1" = _3vTazrpV;
+        "fabric-26.1.2" = _3vTazrpV;
+        "fabric-26.2" = _3vTazrpV;
+        "fabric-26.4" = _3vTazrpV;
+        "fabric-26.3" = _3vTazrpV;
         "pkg-0.1.1_1.21.3" = _fARdxph6;
         "pkg-0.1.2_1.18-1.21.4" = _7iEkPguv;
         "pkg-1.0.0_1.18-1.18.2" = _3pL10uT0;
@@ -180,7 +188,8 @@ let
         "pkg-1.2.4_1.21.9-1.21.10" = _MkHwOXxc;
         "pkg-1.2.4_1.21.9-1.21.11" = _6okod49F;
         "pkg-1.2.5_26.1-26.2" = _UcvKMusI;
-        "default" = _UcvKMusI;
+        "pkg-1.2.5_26.1-26.4" = _3vTazrpV;
+        "default" = _3vTazrpV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lil-guy";

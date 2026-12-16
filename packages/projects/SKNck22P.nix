@@ -306,6 +306,11 @@ let
             "file" = "O.F.Device-neoforge-26.3-15.0.2.jar";
             "hash" = "sha512-8bh+vgMISTkrTeanJ8OYFH8azvv8yvTpwq1E2QLXY5o3MXyL6RlGvCg5Nzk+8ETKx9L+K2PYIrf/RGl9mUqhkg==";
         };
+        _ITPjR9Rx = {
+            "id" = "ITPjR9Rx";
+            "file" = "O.F.Device-neoforge-26.4-16.0.0.jar";
+            "hash" = "sha512-3wDgd02MXBhqmmDU45ctZ2w+lz5HDzHjry/vmCD3w4viJ12Y4YyfSYfOjyZrRZpLj//2Q5fbYpUp7JiFYE9QVg==";
+        };
     in {
         "N39Ev6Zg" = _N39Ev6Zg;
         "NrHdF0VQ" = _NrHdF0VQ;
@@ -368,6 +373,7 @@ let
         "K4l6kPyK" = _K4l6kPyK;
         "C4y0eItg" = _C4y0eItg;
         "CFZec723" = _CFZec723;
+        "ITPjR9Rx" = _ITPjR9Rx;
         "forge-1.16.5" = _D28xP7Rg;
         "forge-1.18.2" = _UyU6cEF3;
         "forge-1.20.2" = _teYFpv8o;
@@ -410,6 +416,7 @@ let
         "neoforge-26.1.2" = _gJIZFCvD;
         "neoforge-26.2" = _G4AU6EWq;
         "neoforge-26.3" = _CFZec723;
+        "neoforge-26.4" = _ITPjR9Rx;
         "pkg-1.0.0-beta.1" = _N39Ev6Zg;
         "pkg-2.0.0-beta.1" = _NrHdF0VQ;
         "pkg-4.0.0-beta.3" = _IhwfE7N9;
@@ -470,7 +477,8 @@ let
         "pkg-15.0.0-forge" = _K4l6kPyK;
         "pkg-15.0.1-neoforge" = _C4y0eItg;
         "pkg-15.0.2-neoforge" = _CFZec723;
-        "default" = _CFZec723;
+        "pkg-16.0.0-neoforge" = _ITPjR9Rx;
+        "default" = _ITPjR9Rx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "o-f-device";

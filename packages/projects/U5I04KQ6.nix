@@ -326,6 +326,16 @@ let
             "file" = "goldenagecombat-v26.3.1-mc26.3.x+neoforge.jar";
             "hash" = "sha512-lhuZL/uTdvwth0hIb0xWheI3ju/JpaJAgcxZtHneUiRzPtbp21yKowTFVSoTCiNfNyqXQNO895SXSdXAccJpQg==";
         };
+        _60BkB4QT = {
+            "id" = "60BkB4QT";
+            "file" = "goldenagecombat-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-ktWt9qoPU/G63AvmsbOY3uem6tXTvOTg2cJ7JzfwHK89UFdrfr7Nn+20oLUIkJmtsihyytM3d4yJ8buWpnfJzA==";
+        };
+        _616YMR9F = {
+            "id" = "616YMR9F";
+            "file" = "goldenagecombat-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-QSE3PD/xDD427uGOWLEcam57QvzIuO4T4nTY1xAOVU42CrpKuGvEhZ7OmyVfBKHzfp9rQ+F/cNXsrbUl9iNDdg==";
+        };
     in {
         "t5hBOMV3" = _t5hBOMV3;
         "G5ewuiFG" = _G5ewuiFG;
@@ -392,6 +402,8 @@ let
         "oobYxqRH" = _oobYxqRH;
         "xeWVjQkt" = _xeWVjQkt;
         "EQFAjeNa" = _EQFAjeNa;
+        "60BkB4QT" = _60BkB4QT;
+        "616YMR9F" = _616YMR9F;
         "forge-1.11.2" = _t5hBOMV3;
         "forge-1.12" = _t5hBOMV3;
         "forge-1.12.1" = _t5hBOMV3;
@@ -423,6 +435,7 @@ let
         "fabric-26.1.2" = _ybUCDgDK;
         "fabric-26.2" = _weSmuBWh;
         "fabric-26.3" = _xeWVjQkt;
+        "fabric-26.4" = _60BkB4QT;
         "neoforge-1.20.4" = _4egyAA1F;
         "neoforge-1.21.1" = _xkWAUBub;
         "neoforge-1.21.3" = _cOxXYjML;
@@ -438,6 +451,7 @@ let
         "neoforge-26.1.2" = _hGTJ7NO1;
         "neoforge-26.2" = _a6uSPHaY;
         "neoforge-26.3" = _EQFAjeNa;
+        "neoforge-26.4" = _616YMR9F;
         "pkg-v1.0.2-1.12.2" = _t5hBOMV3;
         "pkg-v1.2.3-1.12.2" = _G5ewuiFG;
         "pkg-v1.0.2-1.13.2" = _jV4CIAAG;
@@ -496,7 +510,8 @@ let
         "pkg-26.2.0" = _a6uSPHaY;
         "pkg-26.3.0" = _oobYxqRH;
         "pkg-26.3.1" = _EQFAjeNa;
-        "default" = _EQFAjeNa;
+        "pkg-26.4.0" = _616YMR9F;
+        "default" = _616YMR9F;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "golden-age-combat";

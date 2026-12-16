@@ -351,6 +351,36 @@ let
             "file" = "opensoundboard-0.6.1+mc26.3.jar";
             "hash" = "sha512-1JAQEQkgM7BUjnasuZpl3CaIjQMuhOtKeSHTwZrbgvKyosSY+LR92p3EFSCKYBHXP9yYUPoWtS0JJdXbm72HAQ==";
         };
+        _TcYgRtq0 = {
+            "id" = "TcYgRtq0";
+            "file" = "opensoundboard-0.6.2+mc1.21.1.jar";
+            "hash" = "sha512-2/tdCgWO1CeAeYbvN429hnCPBa/KeHHS1Bdz1wunoF4g965qjDg0gd1W8SuXDCqD4Yhe03ItsPX2tcjlHgKFPQ==";
+        };
+        _fEj4vl0C = {
+            "id" = "fEj4vl0C";
+            "file" = "opensoundboard-0.6.2+mc1.21.11.jar";
+            "hash" = "sha512-ZiNL6CIQ3/QIiJXDeMtTZgnNAr8xZ3gtmvCwA9cIZc1XXXBj5WyVQrCjCM+wnMh4B0Jgo2EvIBLtmi/cZyF0GA==";
+        };
+        _Mo7z05xs = {
+            "id" = "Mo7z05xs";
+            "file" = "opensoundboard-0.6.2+mc26.1.2.jar";
+            "hash" = "sha512-YXP7GlYpnI+Nnb+KUycmNv9uQ9q8r8/BU+vZ9ySrzSEYud4mekugSstRvjYvMBdrgl0a53PlKBjnI44CB0uvKg==";
+        };
+        _N4JkgJAN = {
+            "id" = "N4JkgJAN";
+            "file" = "opensoundboard-0.6.2+mc26.2.jar";
+            "hash" = "sha512-2RHV1WEkrWSC92NWq7Yx8zd/Uq5yOBUlSJ0Va5A/I2lIbjzVh1PKQoBCfh06fos9gnAT6IGUHW9ptK2CtKBDvQ==";
+        };
+        _7h7mSSkJ = {
+            "id" = "7h7mSSkJ";
+            "file" = "opensoundboard-0.6.2+mc26.3.jar";
+            "hash" = "sha512-84HiRcPsKp51c/jeTD6IQWKUcqzVXu8ZO6epkVxWcwVoerHFYFBk8VC5XPc+JZUyYEpYOiXKscAx+vAaSJYYNg==";
+        };
+        _L5DTmHqq = {
+            "id" = "L5DTmHqq";
+            "file" = "opensoundboard-0.6.2+mc26.4.jar";
+            "hash" = "sha512-NekapFTK0MjXXITQOrbsoa1vpFoOlMgKazaJT3AOQ0RRxdtLa17RzIeTFQP8S/xXm0DQugmqBEF0DJX6+EnNcA==";
+        };
     in {
         "WoUZhpBJ" = _WoUZhpBJ;
         "CzwEcoXi" = _CzwEcoXi;
@@ -422,18 +452,25 @@ let
         "GGylpkEQ" = _GGylpkEQ;
         "OsHIU4Jt" = _OsHIU4Jt;
         "UsXDMlEm" = _UsXDMlEm;
-        "fabric-1.21" = _liaT2FIn;
-        "fabric-1.21.1" = _liaT2FIn;
+        "TcYgRtq0" = _TcYgRtq0;
+        "fEj4vl0C" = _fEj4vl0C;
+        "Mo7z05xs" = _Mo7z05xs;
+        "N4JkgJAN" = _N4JkgJAN;
+        "7h7mSSkJ" = _7h7mSSkJ;
+        "L5DTmHqq" = _L5DTmHqq;
+        "fabric-1.21" = _TcYgRtq0;
+        "fabric-1.21.1" = _TcYgRtq0;
         "fabric-1.21.10" = _jtuHcu57;
-        "fabric-1.21.11" = _oxgjWYzU;
+        "fabric-1.21.11" = _fEj4vl0C;
         "fabric-1.21.4" = _NV5svmk1;
         "fabric-1.21.5" = _GgDPF8m1;
         "fabric-1.21.8" = _EG2BW3zn;
-        "fabric-26.1" = _GGylpkEQ;
-        "fabric-26.1.1" = _GGylpkEQ;
-        "fabric-26.1.2" = _GGylpkEQ;
-        "fabric-26.2" = _OsHIU4Jt;
-        "fabric-26.3" = _UsXDMlEm;
+        "fabric-26.1" = _Mo7z05xs;
+        "fabric-26.1.1" = _Mo7z05xs;
+        "fabric-26.1.2" = _Mo7z05xs;
+        "fabric-26.2" = _N4JkgJAN;
+        "fabric-26.3" = _7h7mSSkJ;
+        "fabric-26.4" = _L5DTmHqq;
         "pkg-0.1.0+mc1.21.1" = _WoUZhpBJ;
         "pkg-0.1.0+mc1.21.10" = _CzwEcoXi;
         "pkg-0.1.0+mc1.21.11" = _xUCOQxP6;
@@ -504,7 +541,13 @@ let
         "pkg-0.6.1+mc26.1.2" = _GGylpkEQ;
         "pkg-0.6.1+mc26.2" = _OsHIU4Jt;
         "pkg-0.6.1+mc26.3" = _UsXDMlEm;
-        "default" = _UsXDMlEm;
+        "pkg-0.6.2+mc1.21.1" = _TcYgRtq0;
+        "pkg-0.6.2+mc1.21.11" = _fEj4vl0C;
+        "pkg-0.6.2+mc26.1.2" = _Mo7z05xs;
+        "pkg-0.6.2+mc26.2" = _N4JkgJAN;
+        "pkg-0.6.2+mc26.3" = _7h7mSSkJ;
+        "pkg-0.6.2+mc26.4" = _L5DTmHqq;
+        "default" = _L5DTmHqq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "opensoundboard";

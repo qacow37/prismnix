@@ -51,6 +51,16 @@ let
             "file" = "jousting-1.21.0-v1.0.12.jar";
             "hash" = "sha512-brqIZwZnB82K5xAIkhcp7/mrHZsaOb2q1wBAIuBh4erj5pugdkNIjohERlJLQyemuR2vj4QDzljEweedmAi6wg==";
         };
+        _5xrmfmCt = {
+            "id" = "5xrmfmCt";
+            "file" = "jousting-1.21.0-v1.0.13.jar";
+            "hash" = "sha512-O4HYpdXXL9v/BgvUN7+jwlyQnlwFb2OtR8TYxy4hPGW8IOxPtaIAlbRok8mxtQ3eW5I/KAt0yRoKHwG5lM1NDQ==";
+        };
+        _y0TxLQNR = {
+            "id" = "y0TxLQNR";
+            "file" = "jousting-26.1.2-v1.0.13.jar";
+            "hash" = "sha512-hzA2ubhuLEGW46hWdDbWJ9/N8xxh5oQbBTqhawZv2ag1WGs+3pAegnMuJa+XU11q/t0GE7OBfccB3BsC6lhoRw==";
+        };
     in {
         "HP0Ocm5p" = _HP0Ocm5p;
         "8bvMjRTH" = _8bvMjRTH;
@@ -62,6 +72,8 @@ let
         "3Be1PKzY" = _3Be1PKzY;
         "dOQt2Yoa" = _dOQt2Yoa;
         "AyOwmloF" = _AyOwmloF;
+        "5xrmfmCt" = _5xrmfmCt;
+        "y0TxLQNR" = _y0TxLQNR;
         "forge-1.15.2" = _HP0Ocm5p;
         "forge-1.16.5" = _8bvMjRTH;
         "forge-1.17.1" = _bKQ74sE7;
@@ -73,9 +85,9 @@ let
         "forge-1.19.2" = _WO2SKXy8;
         "forge-1.20.1" = _dOQt2Yoa;
         "forge-1.21.1" = _AyOwmloF;
-        "neoforge-1.21" = _LCqtx6Bh;
-        "neoforge-26.1.2" = _3Be1PKzY;
-        "neoforge-1.21.1" = _AyOwmloF;
+        "neoforge-1.21" = _5xrmfmCt;
+        "neoforge-26.1.2" = _y0TxLQNR;
+        "neoforge-1.21.1" = _5xrmfmCt;
         "pkg-jousting-1.15.2-v1.0.3" = _HP0Ocm5p;
         "pkg-jousting-1.16.5-v1.0.5" = _8bvMjRTH;
         "pkg-jousting-1.17.1-v1.0.4" = _bKQ74sE7;
@@ -85,7 +97,8 @@ let
         "pkg-1.0.10" = _LCqtx6Bh;
         "pkg-v1.0.12" = _AyOwmloF;
         "pkg-v1.0.9" = _dOQt2Yoa;
-        "default" = _AyOwmloF;
+        "pkg-v1.0.13" = _y0TxLQNR;
+        "default" = _y0TxLQNR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jousting";

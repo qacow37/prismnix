@@ -71,6 +71,16 @@ let
             "file" = "WynnRunica-2.1.2.jar";
             "hash" = "sha512-5nap1Sh5Ux4UElrRToFoqWRL0RbsRo5+Kj7yHImSU31yUH2aEAHG03fEgTrmIqrW877mtDkezdL56TQ69CyW1w==";
         };
+        _bkHz4BbG = {
+            "id" = "bkHz4BbG";
+            "file" = "WynnRunica-2.2.0+mc26.4.jar";
+            "hash" = "sha512-vg5UIQxmerOsmnr3qr2svLJzguU4opgfw1xEbGCuHklgArLdqOp+eoK3yPH1omhBHsXgXpt+A1tMVSgd1dfDgg==";
+        };
+        _cMTo2sG2 = {
+            "id" = "cMTo2sG2";
+            "file" = "WynnRunica-2.2.0+mc1.21.11.jar";
+            "hash" = "sha512-bbQCeQY7ZYLyxbBBw1rMw7qt2kfmlXiTUWYEIK9nUByLCIjiO/8qpusm+eneCcDRH0aSUbywrNjPOzYGIQnLIg==";
+        };
     in {
         "Uyu8N3Tw" = _Uyu8N3Tw;
         "zD8XukT3" = _zD8XukT3;
@@ -86,7 +96,10 @@ let
         "Sri7AoPz" = _Sri7AoPz;
         "SFNtDe2T" = _SFNtDe2T;
         "ueNrc3aY" = _ueNrc3aY;
-        "fabric-1.21.11" = _ueNrc3aY;
+        "bkHz4BbG" = _bkHz4BbG;
+        "cMTo2sG2" = _cMTo2sG2;
+        "fabric-1.21.11" = _cMTo2sG2;
+        "fabric-26.4" = _bkHz4BbG;
         "pkg-1.0.2-BETA" = _Uyu8N3Tw;
         "pkg-1.0.3-BETA" = _zD8XukT3;
         "pkg-1.0.4-BETA" = _3MgyKYTp;
@@ -101,7 +114,8 @@ let
         "pkg-2.1" = _Sri7AoPz;
         "pkg-2.1.1" = _SFNtDe2T;
         "pkg-2.1.2" = _ueNrc3aY;
-        "default" = _ueNrc3aY;
+        "pkg-2.2.0" = _cMTo2sG2;
+        "default" = _cMTo2sG2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynnrunica";

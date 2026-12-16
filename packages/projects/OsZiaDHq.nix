@@ -1696,6 +1696,11 @@ let
             "file" = "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar";
             "hash" = "sha512-H+FwJ0EtQIJByDTkIlQHdQKxWqhdSEWegZOpO3mkm49fsYK+YbTXOgqckHd40Jce1IPyFPN3MwgO69eI87+ZoA==";
         };
+        _gT1MTzdK = {
+            "id" = "gT1MTzdK";
+            "file" = "CreativeCore_NEOFORGE_v2.14.26_mc26.4.jar";
+            "hash" = "sha512-ORAoR8PH4viruLXqMB3JSGG5rRC4DkqDC+q4LCBLvY8ycCK1oVY9HOUBySgejWuoZnYrbMm6dlWgjsPbYmk5Ew==";
+        };
     in {
         "KQPGT13V" = _KQPGT13V;
         "fV0nS6Hk" = _fV0nS6Hk;
@@ -2036,6 +2041,7 @@ let
         "OGvmunIG" = _OGvmunIG;
         "PaD0Z1Mz" = _PaD0Z1Mz;
         "7vkRUaIC" = _7vkRUaIC;
+        "gT1MTzdK" = _gT1MTzdK;
         "forge-1.12.2" = _KQPGT13V;
         "forge-1.16.5" = _fV0nS6Hk;
         "forge-1.17.1" = _L9bEkcLq;
@@ -2091,7 +2097,7 @@ let
         "neoforge-26.1.2" = _OqoUKynf;
         "neoforge-26.2" = _Mwk5iw3d;
         "neoforge-26.3" = _vAuq0QA4;
-        "neoforge-26.4" = _OGvmunIG;
+        "neoforge-26.4" = _gT1MTzdK;
         "pkg-1.10.62" = _KQPGT13V;
         "pkg-2.2.1" = _fV0nS6Hk;
         "pkg-2.2.2" = _L9bEkcLq;
@@ -2291,7 +2297,8 @@ let
         "pkg-2.13.56" = _addF5vig;
         "pkg-2.13.57" = _LjSfJJpW;
         "pkg-2.13.58" = _7vkRUaIC;
-        "default" = _7vkRUaIC;
+        "pkg-2.14.26" = _gT1MTzdK;
+        "default" = _gT1MTzdK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "creativecore";

@@ -81,6 +81,11 @@ let
             "file" = "LynxArt Texture Pack.zip";
             "hash" = "sha512-Ea1B38Bj98CKRFfiJ4VPOytKX54K8fe80582UowMI7cAPZ/Vwrz7gtUDKt8bb3QSDD/rFeKxR6D3v9fFYceXeQ==";
         };
+        _4bojOoTv = {
+            "id" = "4bojOoTv";
+            "file" = "LynxArt Texture Pack.zip";
+            "hash" = "sha512-tedMEXTt+V2rSMCWkAxNvskJKUudVyLUOsvTGmdVjpEABtMo17eoD18oAgLJXBW1rvl57CdTg2Ys2yQIXibaXQ==";
+        };
     in {
         "KxUDrxWJ" = _KxUDrxWJ;
         "4SOjhZw7" = _4SOjhZw7;
@@ -98,6 +103,7 @@ let
         "Bp9f34vc" = _Bp9f34vc;
         "4gyV3TbP" = _4gyV3TbP;
         "c4k8jlkI" = _c4k8jlkI;
+        "4bojOoTv" = _4bojOoTv;
         "minecraft-1.20.1" = _4gyV3TbP;
         "minecraft-1.20" = _c4k8jlkI;
         "minecraft-1.20.4" = _Za5IygSK;
@@ -114,9 +120,12 @@ let
         "minecraft-1.21.6" = _3Tm8rZ25;
         "minecraft-1.21.7" = _3Tm8rZ25;
         "minecraft-1.21.8" = _4gyV3TbP;
-        "minecraft-1.21.11" = _c4k8jlkI;
-        "minecraft-26.1.2" = _c4k8jlkI;
-        "minecraft-26.2" = _c4k8jlkI;
+        "minecraft-1.21.11" = _4bojOoTv;
+        "minecraft-26.1.2" = _4bojOoTv;
+        "minecraft-26.2" = _4bojOoTv;
+        "minecraft-26.3" = _4bojOoTv;
+        "minecraft-26.1.1" = _4bojOoTv;
+        "minecraft-26.1" = _4bojOoTv;
         "pkg-1.01" = _KxUDrxWJ;
         "pkg-1.02" = _4SOjhZw7;
         "pkg-2405" = _UxfcRDJQ;
@@ -133,7 +142,8 @@ let
         "pkg-2512" = _Bp9f34vc;
         "pkg-2606" = _4gyV3TbP;
         "pkg-2607" = _c4k8jlkI;
-        "default" = _c4k8jlkI;
+        "pkg-2610" = _4bojOoTv;
+        "default" = _4bojOoTv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lynxart-texture-pack";

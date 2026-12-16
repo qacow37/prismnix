@@ -31,6 +31,11 @@ let
             "file" = "lumalight-100.0.0.jar";
             "hash" = "sha512-i211AEMzrUZxvamB/qSoC5RrGFLtTjrbMElsRa0P6S4iAvUkwAhh44+/pPgyGuqzBZUOjsbO8rIWLKDEv27qlg==";
         };
+        _mvpFiyXV = {
+            "id" = "mvpFiyXV";
+            "file" = "lumalight-100.0.0.jar";
+            "hash" = "sha512-ofGnY4WSYwCWwsUTXRnXW/SFwsqym1MsJTWRp/JqmYWYXQEpCwvvU68eoobC9y99dStggnIqQNnIfbT/5iUyjg==";
+        };
     in {
         "KM2D4vgJ" = _KM2D4vgJ;
         "1DDCbokx" = _1DDCbokx;
@@ -38,9 +43,10 @@ let
         "6S1S46mB" = _6S1S46mB;
         "jz3K6Jss" = _jz3K6Jss;
         "pSN1CjLf" = _pSN1CjLf;
+        "mvpFiyXV" = _mvpFiyXV;
         "fabric-26.2" = _6S1S46mB;
         "fabric-1.21.11" = _XLpOVrKZ;
-        "fabric-26.3" = _pSN1CjLf;
+        "fabric-26.3" = _mvpFiyXV;
         "forge-1.20.1" = _1DDCbokx;
         "forge-1.20.2" = _1DDCbokx;
         "forge-1.20.3" = _1DDCbokx;
@@ -51,8 +57,8 @@ let
         "pkg-1.0.0-forge-1.20.1" = _1DDCbokx;
         "pkg-3.0.0" = _6S1S46mB;
         "pkg-3.0.1" = _jz3K6Jss;
-        "pkg-100.0.0" = _pSN1CjLf;
-        "default" = _pSN1CjLf;
+        "pkg-100.0.0" = _mvpFiyXV;
+        "default" = _mvpFiyXV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lumalight";

@@ -116,6 +116,11 @@ let
             "file" = "Mizuno x Fresh Animations 5.2 (26.1+).zip";
             "hash" = "sha512-eGJzNekf9PYtrYobXahIHj/WIpqtmf+si4Lr9iucraBV+2UzDEc8wBppRn9wLhz+6eg2Qc9osfxFjk+Si1GUZA==";
         };
+        _uYNPLl8E = {
+            "id" = "uYNPLl8E";
+            "file" = "Mizuno x Fresh Animations 5.3 (26.1+).zip";
+            "hash" = "sha512-ftSvv9re4nhRcY1/AG0efsfBI9n9l6H3R1V+RPX3k+RAPxlfM9lKwYPw9e8ppDkyAl7x/2dVnMITAxjyzzzZrA==";
+        };
     in {
         "aYP8Og7r" = _aYP8Og7r;
         "IqFyLEj1" = _IqFyLEj1;
@@ -140,6 +145,7 @@ let
         "7EG23syI" = _7EG23syI;
         "lQm2vk10" = _lQm2vk10;
         "QYueRyxB" = _QYueRyxB;
+        "uYNPLl8E" = _uYNPLl8E;
         "minecraft-1.19.4" = _ePCFgvMX;
         "minecraft-1.20" = _7EG23syI;
         "minecraft-1.20.1" = _7EG23syI;
@@ -160,11 +166,12 @@ let
         "minecraft-1.21.9" = _7EG23syI;
         "minecraft-1.21.10" = _7EG23syI;
         "minecraft-1.21.11" = _7EG23syI;
-        "minecraft-26.1" = _QYueRyxB;
-        "minecraft-26.1.1" = _QYueRyxB;
-        "minecraft-26.1.2" = _QYueRyxB;
-        "minecraft-26.2" = _QYueRyxB;
-        "minecraft-26.3" = _QYueRyxB;
+        "minecraft-26.1" = _uYNPLl8E;
+        "minecraft-26.1.1" = _uYNPLl8E;
+        "minecraft-26.1.2" = _uYNPLl8E;
+        "minecraft-26.2" = _uYNPLl8E;
+        "minecraft-26.3" = _uYNPLl8E;
+        "minecraft-26.4" = _uYNPLl8E;
         "pkg-1.8.1" = _aYP8Og7r;
         "pkg-1.9" = _IqFyLEj1;
         "pkg-3.0" = _2DLkTUD4;
@@ -181,7 +188,8 @@ let
         "pkg-5.0" = _4TO1CWBV;
         "pkg-5.1" = _lQm2vk10;
         "pkg-5.2" = _QYueRyxB;
-        "default" = _QYueRyxB;
+        "pkg-5.3" = _uYNPLl8E;
+        "default" = _uYNPLl8E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mizuno-x-fresh-animations";

@@ -116,6 +116,11 @@ let
             "file" = "BetterHandBobbing-1.9.2.jar";
             "hash" = "sha512-1OH2BPJytYASzdv9JT9twyrYZzMoOyGktHP8FTcq9YxcKAXp6OoLILeullqddckLjVaRC+UASMZOdLzyIQilWQ==";
         };
+        _Ghy9aqyS = {
+            "id" = "Ghy9aqyS";
+            "file" = "BetterHandBobbing-1.9.3.jar";
+            "hash" = "sha512-1GwgK9njryEsS3MXDbw2rCsH4oUfNWTYeb7wcQrw9Vu8CM8kK7+2WBQ53/+iwkrXE6V/TNXauMmjW5aykEibMg==";
+        };
     in {
         "7UQMaa63" = _7UQMaa63;
         "N3JXu8Y8" = _N3JXu8Y8;
@@ -140,6 +145,7 @@ let
         "1ugZbgqG" = _1ugZbgqG;
         "3nFZj6dW" = _3nFZj6dW;
         "M9fhv6yf" = _M9fhv6yf;
+        "Ghy9aqyS" = _Ghy9aqyS;
         "fabric-1.19.2" = _drvijsda;
         "fabric-1.19.3" = _wAvVIzDD;
         "fabric-1.19.4" = _dLIn8NnR;
@@ -164,6 +170,7 @@ let
         "fabric-26.1.2" = _1ugZbgqG;
         "fabric-26.2" = _3nFZj6dW;
         "fabric-26.3" = _M9fhv6yf;
+        "fabric-26.4" = _Ghy9aqyS;
         "quilt-1.19.2" = _drvijsda;
         "quilt-1.19.3" = _wAvVIzDD;
         "quilt-1.19.4" = _dLIn8NnR;
@@ -201,7 +208,8 @@ let
         "pkg-1.9.0" = _1ugZbgqG;
         "pkg-1.9.1" = _3nFZj6dW;
         "pkg-1.9.2" = _M9fhv6yf;
-        "default" = _M9fhv6yf;
+        "pkg-1.9.3" = _Ghy9aqyS;
+        "default" = _Ghy9aqyS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-hand-bobbing";

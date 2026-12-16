@@ -821,6 +821,46 @@ let
             "file" = "arc-fabric-22.2.0.jar";
             "hash" = "sha512-xysvJlqykcdNFRiGi1mFpzZXfKHjP6WutBYgbGYUFHoSuyW8zwlbmUymK/vv3fa1g3s5qf5Lvziy0WuCCm8Hmg==";
         };
+        _f6oD6gqZ = {
+            "id" = "f6oD6gqZ";
+            "file" = "arc-fabric-23.2.0.jar";
+            "hash" = "sha512-/xqGBvUJVBan+SiD9PsfgYMbmXRdEMuKoDom87TnbCtUGImVPnZNC8lcZHnuFq+Broe9AkfbRXTksqaPkchhmQ==";
+        };
+        _o4nWbimu = {
+            "id" = "o4nWbimu";
+            "file" = "arc-neoforge-23.2.0.jar";
+            "hash" = "sha512-gzqZON2gTQc7ydHAuDijjDLAwKuwsd84YyNjDkiue6WBSyzCP5T60EWuOZdnSlTwAQpGUZP/GTYZTHNvs9zf6Q==";
+        };
+        _nhQqArA2 = {
+            "id" = "nhQqArA2";
+            "file" = "arc-fabric-21.2.8.jar";
+            "hash" = "sha512-0bvR26HQvr8Uo2X5kpe9MQUkxHp/yRwTaf8LosmI/5bR9LvWNJyHqnxx8oVhBsPu6+OVEyEpLpJzt5UzDTSgrQ==";
+        };
+        _fNdb8MgC = {
+            "id" = "fNdb8MgC";
+            "file" = "arc-neoforge-21.2.8.jar";
+            "hash" = "sha512-hvT1OFflsqVqX+JMN9/dp0djotAO5S/GK0cpktkHD33NDqeQGlkun+6yQaYlr/IkWRRTV38WTYT6oBAL4AUemQ==";
+        };
+        _iQC7gL5f = {
+            "id" = "iQC7gL5f";
+            "file" = "arc-fabric-22.2.1.jar";
+            "hash" = "sha512-DfrUBCN769LU0LG0Pi8OVt8u1eTplmve/birEAuZzoI7qxKnJAXJnugYvYT0h8UxMdC2G8wnS3GRFUadebW2Cw==";
+        };
+        _ZVVdCifk = {
+            "id" = "ZVVdCifk";
+            "file" = "arc-neoforge-22.2.1.jar";
+            "hash" = "sha512-QFCeO3wUc/ZLBw5yQuRzXauMUUzdp7oQGwz9V+U/5EXOmtLrz0hlvJCwngkRvVk694UxpPS7a/yhUvOKa29A3w==";
+        };
+        _Zhd3LSue = {
+            "id" = "Zhd3LSue";
+            "file" = "arc-fabric-20.2.11.jar";
+            "hash" = "sha512-9XGQPBiKAvbZOBvinUdeZLPN6STxLfFtIqBIuQ3wLv4ZKbUa8hbDU2JAvWqtARA9XCYmpRqvpLEOUtYmgAxtPQ==";
+        };
+        _1jGYIE3O = {
+            "id" = "1jGYIE3O";
+            "file" = "arc-neoforge-20.2.11.jar";
+            "hash" = "sha512-Jx/z3sosCNCymBAJw9JI4vbhdym3+krIQL9fsKnG1aaH0hqNtyPa0OKwCzFNolfGogkvAFdDVpr4qvPHLHnv6g==";
+        };
     in {
         "1CcWeACN" = _1CcWeACN;
         "D19wmC2N" = _D19wmC2N;
@@ -986,6 +1026,14 @@ let
         "WOj4A7Ly" = _WOj4A7Ly;
         "4FJPay3M" = _4FJPay3M;
         "KwuwPVsm" = _KwuwPVsm;
+        "f6oD6gqZ" = _f6oD6gqZ;
+        "o4nWbimu" = _o4nWbimu;
+        "nhQqArA2" = _nhQqArA2;
+        "fNdb8MgC" = _fNdb8MgC;
+        "iQC7gL5f" = _iQC7gL5f;
+        "ZVVdCifk" = _ZVVdCifk;
+        "Zhd3LSue" = _Zhd3LSue;
+        "1jGYIE3O" = _1jGYIE3O;
         "forge-1.19.2" = _8i3L2pYj;
         "forge-1.20.1" = _oLANnkRd;
         "fabric-1.19.2" = _K9ggEfk3;
@@ -1000,9 +1048,10 @@ let
         "fabric-1.21.11" = _WOj4A7Ly;
         "fabric-26.1" = _UCkcdHmZ;
         "fabric-26.1.1" = _UCkcdHmZ;
-        "fabric-26.1.2" = _Zg1uHcQt;
-        "fabric-26.2" = _B8yqYJvD;
-        "fabric-26.3" = _KwuwPVsm;
+        "fabric-26.1.2" = _Zhd3LSue;
+        "fabric-26.2" = _nhQqArA2;
+        "fabric-26.3" = _iQC7gL5f;
+        "fabric-26.4" = _f6oD6gqZ;
         "neoforge-1.21" = _gTreBhs6;
         "neoforge-1.21.1" = _gTreBhs6;
         "neoforge-1.21.5" = _tymLok7X;
@@ -1013,9 +1062,10 @@ let
         "neoforge-1.21.11" = _LicbuOid;
         "neoforge-26.1" = _A0zBldvA;
         "neoforge-26.1.1" = _A0zBldvA;
-        "neoforge-26.1.2" = _7FGXfZwc;
-        "neoforge-26.2" = _YXISX2ui;
-        "neoforge-26.3" = _4FJPay3M;
+        "neoforge-26.1.2" = _1jGYIE3O;
+        "neoforge-26.2" = _fNdb8MgC;
+        "neoforge-26.3" = _ZVVdCifk;
+        "neoforge-26.4" = _o4nWbimu;
         "pkg-0.1" = _D19wmC2N;
         "pkg-1.0" = _8i3L2pYj;
         "pkg-1.3.3" = _GJXdJSGq;
@@ -1098,7 +1148,11 @@ let
         "pkg-19.1.2" = _dwmesVK7;
         "pkg-19.1.3" = _WOj4A7Ly;
         "pkg-22.2.0" = _KwuwPVsm;
-        "default" = _KwuwPVsm;
+        "pkg-23.2.0" = _o4nWbimu;
+        "pkg-21.2.8" = _fNdb8MgC;
+        "pkg-22.2.1" = _ZVVdCifk;
+        "pkg-20.2.11" = _1jGYIE3O;
+        "default" = _1jGYIE3O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arc";

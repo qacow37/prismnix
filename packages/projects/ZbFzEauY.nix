@@ -1516,6 +1516,11 @@ let
             "file" = "packedup-1.1.2-neoforge-mc26.4.jar";
             "hash" = "sha512-8fLUPgr1WljFy+3MGzETF11m37HssAZQnQnpGrEnpNzM7/jv45A8awzRFmpUVodFXzmeuK1tTvrnZnpeq+cOMw==";
         };
+        _PQRrlZ7o = {
+            "id" = "PQRrlZ7o";
+            "file" = "packedup-1.1.2-forge-mc26.4.jar";
+            "hash" = "sha512-VkBVMa/mKER0ten7A7w7dYJkqXi554pdpWzvAEzRI3FGabBeqTAKOrOhzCe930f7qfPfx90kuEng0uc5hQf8oQ==";
+        };
     in {
         "3zwOsAas" = _3zwOsAas;
         "dEKm4sgO" = _dEKm4sgO;
@@ -1820,6 +1825,7 @@ let
         "H07lbaGd" = _H07lbaGd;
         "UhIh1Wam" = _UhIh1Wam;
         "2AT6bTFf" = _2AT6bTFf;
+        "PQRrlZ7o" = _PQRrlZ7o;
         "forge-1.12" = _dVVX80ah;
         "forge-1.12.1" = _dVVX80ah;
         "forge-1.12.2" = _dVVX80ah;
@@ -1871,6 +1877,7 @@ let
         "forge-26.1.2" = _vhjyGrxq;
         "forge-26.2" = _R2tzL1qH;
         "forge-26.3" = _H07lbaGd;
+        "forge-26.4" = _PQRrlZ7o;
         "fabric-1.19.4" = _NIogNQIu;
         "fabric-1.18" = _620zWURs;
         "fabric-1.18.1" = _620zWURs;
@@ -2285,7 +2292,8 @@ let
         "pkg-1.1.2-forge-mc26.3" = _H07lbaGd;
         "pkg-1.1.2-fabric-mc26.4" = _UhIh1Wam;
         "pkg-1.1.2-neoforge-mc26.4" = _2AT6bTFf;
-        "default" = _2AT6bTFf;
+        "pkg-1.1.2-forge-mc26.4" = _PQRrlZ7o;
+        "default" = _PQRrlZ7o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packed-up-backpacks";

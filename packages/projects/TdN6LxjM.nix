@@ -946,6 +946,16 @@ let
             "file" = "Lychee-mc26.4-Fabric-26.4.0.jar";
             "hash" = "sha512-7HRME3QIOBJdZbSqJOIQnM8gUhlH8cP3wluOjV19V96Mh0Ue/2Jx3E53QnYCnzXOpJd1CUYow1xz6R3qNvclxQ==";
         };
+        _BvBpqA93 = {
+            "id" = "BvBpqA93";
+            "file" = "Lychee-1.20.1-Fabric-5.2.2.jar";
+            "hash" = "sha512-ecsOuHhOqSL2ixvTPWdpTya5l9d4WGeZ2HF0PxPjEOlzGHgYtwuNnI90WmPFZ2d4IiR4mFwi9wkFaqUaKLEHGA==";
+        };
+        _8dYCnETr = {
+            "id" = "8dYCnETr";
+            "file" = "Lychee-1.21.1-Fabric-6.8.0.jar";
+            "hash" = "sha512-PcDi6v8HtCxvvFz8JfM+AB9Rh6Cr8zESdd3dLjtZym9B7pKCC+L0T0csSL7Ltt+i/bkaCCjnutiIdjpjjrNzWQ==";
+        };
     in {
         "W4g3Ljfn" = _W4g3Ljfn;
         "B59sSFlS" = _B59sSFlS;
@@ -1136,12 +1146,14 @@ let
         "suY3Puxu" = _suY3Puxu;
         "OpipEsM9" = _OpipEsM9;
         "S6KGqDAD" = _S6KGqDAD;
+        "BvBpqA93" = _BvBpqA93;
+        "8dYCnETr" = _8dYCnETr;
         "fabric-1.19.2" = _MsPPEFnx;
         "fabric-1.18.2" = _FDZTK6rq;
-        "fabric-1.20" = _P0KM7CeN;
-        "fabric-1.20.1" = _P0KM7CeN;
+        "fabric-1.20" = _BvBpqA93;
+        "fabric-1.20.1" = _BvBpqA93;
         "fabric-1.21" = _rTwXmgpl;
-        "fabric-1.21.1" = _6e2NrkvA;
+        "fabric-1.21.1" = _8dYCnETr;
         "fabric-26.1" = _kikdzX8p;
         "fabric-26.1.1" = _kikdzX8p;
         "fabric-26.1.2" = _kikdzX8p;
@@ -1153,10 +1165,10 @@ let
         "forge-1.20" = _xRmDtY9h;
         "forge-1.20.1" = _xRmDtY9h;
         "quilt-1.19.2" = _MsPPEFnx;
-        "quilt-1.20" = _P0KM7CeN;
-        "quilt-1.20.1" = _P0KM7CeN;
+        "quilt-1.20" = _BvBpqA93;
+        "quilt-1.20.1" = _BvBpqA93;
         "quilt-1.21" = _rTwXmgpl;
-        "quilt-1.21.1" = _6e2NrkvA;
+        "quilt-1.21.1" = _8dYCnETr;
         "quilt-26.1" = _kikdzX8p;
         "quilt-26.1.1" = _kikdzX8p;
         "quilt-26.1.2" = _kikdzX8p;
@@ -1327,7 +1339,9 @@ let
         "pkg-26.2.0+fabric" = _suY3Puxu;
         "pkg-26.3.0+fabric" = _OpipEsM9;
         "pkg-26.4.0+fabric" = _S6KGqDAD;
-        "default" = _S6KGqDAD;
+        "pkg-5.2.2+fabric" = _BvBpqA93;
+        "pkg-6.8.0+fabric" = _8dYCnETr;
+        "default" = _8dYCnETr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lychee";

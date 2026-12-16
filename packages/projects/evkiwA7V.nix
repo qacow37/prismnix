@@ -551,6 +551,11 @@ let
             "file" = "AxiomPaper-6.0.1-for-MC26.3.jar";
             "hash" = "sha512-5qglu+t4vE7xWa+nYMCDVSj0xS29zXdTgSGU0+FSfVhbWrYfgqOJD+1n2bS+xN8OlmgDxs9Pn8G3BY017dHmbg==";
         };
+        _dnXlEWzF = {
+            "id" = "dnXlEWzF";
+            "file" = "AxiomPaper-6.0.1-for-MC26.4.jar";
+            "hash" = "sha512-OKBUXjlCF+kOQQLqXd+moYJejmmAeQtHlCq8PaXIKCFM8sUF+xmU+fhO0Dz5etw6X+ugq4Bs/zhEQw+tiQ7usw==";
+        };
     in {
         "xpWFfY7v" = _xpWFfY7v;
         "Iy74sjXE" = _Iy74sjXE;
@@ -662,6 +667,7 @@ let
         "JTwkajGE" = _JTwkajGE;
         "93qRRLuz" = _93qRRLuz;
         "V2yAy4up" = _V2yAy4up;
+        "dnXlEWzF" = _dnXlEWzF;
         "paper-1.20" = _9I3YBL5l;
         "paper-1.20.1" = _9I3YBL5l;
         "paper-1.20.2" = _FKhmXg6K;
@@ -686,6 +692,7 @@ let
         "paper-26.1.2" = _JTwkajGE;
         "paper-26.2" = _93qRRLuz;
         "paper-26.3" = _V2yAy4up;
+        "paper-26.4" = _dnXlEWzF;
         "pkg-1.4.0" = _xpWFfY7v;
         "pkg-1.5.1" = _ZzUOiLhq;
         "pkg-1.5.2" = _O6ozwZaM;
@@ -772,7 +779,8 @@ let
         "pkg-6.0.1+26.1" = _JTwkajGE;
         "pkg-6.0.1+26.2" = _93qRRLuz;
         "pkg-6.0.1+26.3" = _V2yAy4up;
-        "default" = _V2yAy4up;
+        "pkg-6.0.1+26.4" = _dnXlEWzF;
+        "default" = _dnXlEWzF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "axiom-paper-plugin";

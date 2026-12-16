@@ -101,6 +101,21 @@ let
             "file" = "block-finder-forge-1.3.1.nc+26.3.jar";
             "hash" = "sha512-UYokXdG2wMonsGZV9fJTi/3dNMFuLXXbLRKssHzz2tlYCYsFND3K9PJe1xqXHynjOmbK/4AiCTJg80ufnPFJdA==";
         };
+        _MPacTXJP = {
+            "id" = "MPacTXJP";
+            "file" = "block-finder-fabric-1.3.1.nc+26.4.jar";
+            "hash" = "sha512-uw506LfeeXOckTs707IZQ7PMPeyBuox1CW6TMa7qwZDMcd/wQaKGcrrBku5e6PX3mdFvjn8sqlqqttoHmuJ1gw==";
+        };
+        _Wmw6VZiY = {
+            "id" = "Wmw6VZiY";
+            "file" = "block-finder-neoforge-1.3.1.nc+26.4.jar";
+            "hash" = "sha512-7agufi0/IXY8x2r84ShLPlr+TbSqaF1nPYp58AJ5hnemAVy4bJnozdzh8kCjDSjovFF1a9kWAe7RZeyzDE0faQ==";
+        };
+        _ZXY8Oep3 = {
+            "id" = "ZXY8Oep3";
+            "file" = "block-finder-forge-1.3.1.nc+26.4.jar";
+            "hash" = "sha512-cWOe/bhRmxaA2WvalYgummv3nBylPFHq6Nb1mWn/qNkhLHl25ICYOVo/WVvqJUtMs3q3G7lEU34+j0dk7dmJ/w==";
+        };
     in {
         "pS0dkfsR" = _pS0dkfsR;
         "3J9sWZoH" = _3J9sWZoH;
@@ -122,22 +137,28 @@ let
         "kFNvyIkD" = _kFNvyIkD;
         "78Ls2Rc6" = _78Ls2Rc6;
         "qVuA3WxM" = _qVuA3WxM;
+        "MPacTXJP" = _MPacTXJP;
+        "Wmw6VZiY" = _Wmw6VZiY;
+        "ZXY8Oep3" = _ZXY8Oep3;
         "fabric-26.2" = _DTJvJ0ww;
         "fabric-1.21.11" = _XY4YQewg;
         "fabric-26.3" = _kFNvyIkD;
+        "fabric-26.4" = _MPacTXJP;
         "neoforge-26.2" = _VHtgSh86;
         "neoforge-1.21.11" = _4ZZ7ChIq;
         "neoforge-26.3" = _78Ls2Rc6;
+        "neoforge-26.4" = _Wmw6VZiY;
         "forge-26.2" = _z1e7HXu4;
         "forge-1.21.11" = _tk0Eaqtt;
         "forge-26.3" = _qVuA3WxM;
+        "forge-26.4" = _ZXY8Oep3;
         "pkg-1.1.3.nc" = _3J9sWZoH;
         "pkg-1.2.0.nc" = _63yhDu0W;
         "pkg-block-finder-fabric-1.3.0.nc" = _Ew7TeMLA;
         "pkg-block-finder-neoforge-1.3.0.nc" = _tU4e7AnZ;
         "pkg-block-finder-forge-1.3.0.nc" = _KR0hMejL;
-        "pkg-1.3.1.nc" = _qVuA3WxM;
-        "default" = _qVuA3WxM;
+        "pkg-1.3.1.nc" = _ZXY8Oep3;
+        "default" = _ZXY8Oep3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "block-finder";
