@@ -91,6 +91,16 @@ let
             "file" = "gothic_church-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-n8HTl8ocPRKPuyO0hWnLIDzee9NdB0DCZngllAJReL0+T2t7vhqiiofSHMcmIn07TJRq/eq7cLSMLHDkXi+/eg==";
         };
+        _avTCSZDT = {
+            "id" = "avTCSZDT";
+            "file" = "gothic_church-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-UbN2jG5eM2IwqAmxjqRb/Zw1gEMNQXEaHUZr9IMI8hyqWv74sy5+78VtSyDeD3iKCAc9+YOMeKSsGDrXhK5GbQ==";
+        };
+        _cuDB1SJh = {
+            "id" = "cuDB1SJh";
+            "file" = "gothic_church-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-fR6CwQfUoIGJdQC2BTfn2EgN18eLv9N87D8yN8qd3evvqUEwGO7yDI7BkjIej1bgeCPOVOIVPuv0m+09ICG/OQ==";
+        };
     in {
         "FKroiU1y" = _FKroiU1y;
         "dvlCryBA" = _dvlCryBA;
@@ -110,6 +120,8 @@ let
         "GjluCUEx" = _GjluCUEx;
         "9iVsUM0a" = _9iVsUM0a;
         "AqCDUkJD" = _AqCDUkJD;
+        "avTCSZDT" = _avTCSZDT;
+        "cuDB1SJh" = _cuDB1SJh;
         "forge-1.16.5" = _FKroiU1y;
         "forge-1.17.1" = _dvlCryBA;
         "forge-1.18.2" = _lUyxFaHO;
@@ -124,6 +136,7 @@ let
         "fabric-26.1.2" = _uTtc8Ap8;
         "fabric-26.2" = _5ZqAB47Y;
         "fabric-26.3" = _9iVsUM0a;
+        "fabric-26.4" = _avTCSZDT;
         "neoforge-1.21.1" = _tRdi089G;
         "neoforge-1.21.4" = _74qxjSU8;
         "neoforge-1.21.8" = _3qQ19lnh;
@@ -131,9 +144,10 @@ let
         "neoforge-26.1.2" = _8ylNuJcj;
         "neoforge-26.2" = _GjluCUEx;
         "neoforge-26.3" = _AqCDUkJD;
+        "neoforge-26.4" = _cuDB1SJh;
         "pkg-1.0.1" = _3qQ19lnh;
-        "pkg-1.0.0" = _AqCDUkJD;
-        "default" = _AqCDUkJD;
+        "pkg-1.0.0" = _cuDB1SJh;
+        "default" = _cuDB1SJh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gothic-church";

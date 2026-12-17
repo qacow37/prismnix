@@ -281,6 +281,16 @@ let
             "file" = "permanentsponges-v26.3.0-mc26.3.x+fabric.jar";
             "hash" = "sha512-9IT5+LWC3RlotddHxM6y/L/ey+EH6R7VUdwEJfACGgwDAvNLX/lsnoaS22HFA8n5IoZwJXIf2u+oMmfWOWsXWQ==";
         };
+        _e9IrPAas = {
+            "id" = "e9IrPAas";
+            "file" = "permanentsponges-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-8SSGqzy1i8GTLH6leJ/PSXya8QDlK/pIn/1s7V4Q7xGI+QAGQDkMFFz9Mq+dPdCjs9EKXFNddm79oX+7k3R6aA==";
+        };
+        _y9mrKAJ6 = {
+            "id" = "y9mrKAJ6";
+            "file" = "permanentsponges-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-JBaCnSHGNh+YaoM2B2pVrS1Urujpxi9J+Yxo8qyCu3zhCX+9XFzYPnl5YOSS52IRVekIJSPDWDBYCgbQMwjQDg==";
+        };
     in {
         "XeeXid43" = _XeeXid43;
         "QW6FICQW" = _QW6FICQW;
@@ -338,6 +348,8 @@ let
         "ZBrCmbil" = _ZBrCmbil;
         "aSg0RZFF" = _aSg0RZFF;
         "bqMQ1B3k" = _bqMQ1B3k;
+        "e9IrPAas" = _e9IrPAas;
+        "y9mrKAJ6" = _y9mrKAJ6;
         "forge-1.19.2" = _XeeXid43;
         "forge-1.19.3" = _XqPIf4c1;
         "forge-1.19.4" = _qDMxveL5;
@@ -366,6 +378,7 @@ let
         "fabric-26.1.2" = _ltm0PW1V;
         "fabric-26.2" = _39SdgzdJ;
         "fabric-26.3" = _bqMQ1B3k;
+        "fabric-26.4" = _e9IrPAas;
         "neoforge-1.20.4" = _ziO3xJ4h;
         "neoforge-1.21" = _Rc5blTpX;
         "neoforge-1.21.1" = _9EBHr4tP;
@@ -383,6 +396,7 @@ let
         "neoforge-26.1.2" = _uJCW3Wr7;
         "neoforge-26.2" = _ZBrCmbil;
         "neoforge-26.3" = _aSg0RZFF;
+        "neoforge-26.4" = _y9mrKAJ6;
         "pkg-v4.0.0-1.19.2-Forge" = _XeeXid43;
         "pkg-v4.0.0-1.19.2-Fabric" = _QW6FICQW;
         "pkg-v5.0.0-1.19.3-Fabric" = _u2qBPs4q;
@@ -433,7 +447,8 @@ let
         "pkg-26.1.0" = _uJCW3Wr7;
         "pkg-26.2.0" = _ZBrCmbil;
         "pkg-26.3.0" = _bqMQ1B3k;
-        "default" = _bqMQ1B3k;
+        "pkg-26.4.0" = _y9mrKAJ6;
+        "default" = _y9mrKAJ6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "permanent-sponges";

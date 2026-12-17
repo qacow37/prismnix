@@ -71,6 +71,11 @@ let
             "file" = "KingD3fault's 26.2.zip";
             "hash" = "sha512-LViY37pL0cbaSumqEN0Fak2odSfHYVsh7OuJQOP1ehd6AyrayIKMMT0QTzME6xQJ0xtNR7CkpSJNlIVF88ispw==";
         };
+        _JrezfNc8 = {
+            "id" = "JrezfNc8";
+            "file" = "KingD3fault's 26.4.zip";
+            "hash" = "sha512-6NQDC/r4A6B6zxXSjLiBLgwlpQSJv3O7bXwUKoJk4DHXDS7b3Fe2rlvsRRSLB5S+YB9URe6odU2lH1LVCVJfuQ==";
+        };
     in {
         "I4YcOkw6" = _I4YcOkw6;
         "dDXkj7aH" = _dDXkj7aH;
@@ -86,6 +91,7 @@ let
         "3Rfx3Eo0" = _3Rfx3Eo0;
         "CHLo0jQn" = _CHLo0jQn;
         "oLEmcM0q" = _oLEmcM0q;
+        "JrezfNc8" = _JrezfNc8;
         "minecraft-1.20" = _ChzzEFyW;
         "minecraft-1.20.1" = _ChzzEFyW;
         "minecraft-1.19" = _7lur4mql;
@@ -110,10 +116,12 @@ let
         "minecraft-26.1.1" = _CHLo0jQn;
         "minecraft-26.1.2" = _CHLo0jQn;
         "minecraft-26.2" = _oLEmcM0q;
+        "minecraft-26.4" = _JrezfNc8;
         "pkg-1.0" = _CHLo0jQn;
         "pkg-2.0" = _LsXnlmJq;
         "pkg-26.2" = _oLEmcM0q;
-        "default" = _oLEmcM0q;
+        "pkg-26.4" = _JrezfNc8;
+        "default" = _JrezfNc8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kingd3faults";

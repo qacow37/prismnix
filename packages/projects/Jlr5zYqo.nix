@@ -36,6 +36,16 @@ let
             "file" = "herbaldelight-1.3-patch3-1.20.1.jar";
             "hash" = "sha512-LC1uvO0+Yqi5O8kJOb+OA7uuomok+LijAmpBvUu07EY944/RNPnU186zIrE10iw+67/8U1lbZSjWzshZDct6Ww==";
         };
+        _mxleLxjc = {
+            "id" = "mxleLxjc";
+            "file" = "herbaldelight-fabric-1.20.1-1.3-patch4-1.20.1.jar";
+            "hash" = "sha512-zANzjGYPJ/VGtzwx6bMjGZ2MSYUodG3QfwqCusIqOCESC6Z1WUP5Jlc5ifec4A2zOY1tIck38nkFe2EpNer6gQ==";
+        };
+        _eh1JCnms = {
+            "id" = "eh1JCnms";
+            "file" = "herbaldelight-forge-1.20.1-1.3-patch4-1.20.1.jar";
+            "hash" = "sha512-1DNkP0zkMvk6xlI57l2AtbfA8hysl0Z3skonKBPm44IQ1OlhOqBEhrpAX+045wylX2Vq9WsbOx/7UBLOPDLcbQ==";
+        };
     in {
         "d4kS2W4i" = _d4kS2W4i;
         "fIDrPxsJ" = _fIDrPxsJ;
@@ -44,7 +54,10 @@ let
         "E5UTPXJe" = _E5UTPXJe;
         "RqMhSI3e" = _RqMhSI3e;
         "7IcJRw5C" = _7IcJRw5C;
-        "fabric-1.20.1" = _7IcJRw5C;
+        "mxleLxjc" = _mxleLxjc;
+        "eh1JCnms" = _eh1JCnms;
+        "fabric-1.20.1" = _mxleLxjc;
+        "forge-1.20.1" = _eh1JCnms;
         "pkg-1.0" = _d4kS2W4i;
         "pkg-1.1" = _fIDrPxsJ;
         "pkg-1.2" = _mvqvZXM9;
@@ -52,7 +65,8 @@ let
         "pkg-1.3-patch1" = _E5UTPXJe;
         "pkg-1.3-patch2" = _RqMhSI3e;
         "pkg-1.3-patch3" = _7IcJRw5C;
-        "default" = _7IcJRw5C;
+        "pkg-1.3-patch4" = _eh1JCnms;
+        "default" = _eh1JCnms;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "herbal-delight";

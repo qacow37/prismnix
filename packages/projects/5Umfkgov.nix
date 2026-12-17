@@ -71,6 +71,11 @@ let
             "file" = "betterhud-2.1.1+mc1.21.jar";
             "hash" = "sha512-Z+3BSgTZDuWMhQVv+++V/lE8qswA30ooiEMPQvkNKRYCbFoQYjUdm/rFnFOEaJorqv/K4666YbK7BbtwWOQn7w==";
         };
+        _Bk7LnsJ1 = {
+            "id" = "Bk7LnsJ1";
+            "file" = "betterhud-2.1.1+mc26.4.jar";
+            "hash" = "sha512-r/duNlizrp5ME2ong8W2JUUjKRXSsAZS5pxdwSa6lJxQkJ/ZTPq0LyzFBMXfSJLOmgOAHE24rxxyPM5rJDfJkA==";
+        };
     in {
         "dwJyHiko" = _dwJyHiko;
         "1MFLMklq" = _1MFLMklq;
@@ -86,6 +91,7 @@ let
         "MtF3AdO1" = _MtF3AdO1;
         "6AN3ShK6" = _6AN3ShK6;
         "qBbiaJek" = _qBbiaJek;
+        "Bk7LnsJ1" = _Bk7LnsJ1;
         "fabric-1.21" = _qBbiaJek;
         "fabric-1.21.1" = _qBbiaJek;
         "fabric-1.21.2" = _qBbiaJek;
@@ -102,6 +108,7 @@ let
         "fabric-26.1.1" = _MtF3AdO1;
         "fabric-26.1.2" = _MtF3AdO1;
         "fabric-26.2" = _QanQsHcY;
+        "fabric-26.4" = _Bk7LnsJ1;
         "pkg-1.0.0" = _dwJyHiko;
         "pkg-1.0.1" = _1MFLMklq;
         "pkg-1.0.2" = _Gp9REuEf;
@@ -114,7 +121,8 @@ let
         "pkg-2.1.1+mc26.1" = _MtF3AdO1;
         "pkg-2.1.1+mc1.21.6" = _6AN3ShK6;
         "pkg-2.1.1+mc1.21" = _qBbiaJek;
-        "default" = _qBbiaJek;
+        "pkg-2.1.1+mc26.4" = _Bk7LnsJ1;
+        "default" = _Bk7LnsJ1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betterhudfabric";

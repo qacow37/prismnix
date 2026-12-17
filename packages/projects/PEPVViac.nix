@@ -5261,6 +5261,91 @@ let
             "file" = "AdvancedLootInfo-neoforge-26.3-2.6.0.jar";
             "hash" = "sha512-DuSYxHlvj9d8xWOwq9qkcz3a41mV7rV7YD2YzPU7M/uWmT4JPJXw8sj32jTSx0VS7hkiCo6BJxmATQglkdm33Q==";
         };
+        _GdAZ9CpE = {
+            "id" = "GdAZ9CpE";
+            "file" = "AdvancedLootInfo-forge-1.19.2-3.0.0.jar";
+            "hash" = "sha512-FJ5m3CIDzyfjAwk7sBSs1pXR7G4lbVDqjAS8umtssWhGfT1fPFDadVIbUEfAYKnaSA8IjuzL4uvpR2xCJhHs1A==";
+        };
+        _8QhAg521 = {
+            "id" = "8QhAg521";
+            "file" = "AdvancedLootInfo-fabric-1.19.2-3.0.0.jar";
+            "hash" = "sha512-lrIyRW834zsWYxOwLu0RIoRARHxjZZyeEIQ8mQBkkqj2X1uk2WcYem5LQOU3YLJYKkN5W2TO4WlG94ufZMUAxQ==";
+        };
+        _nm4q8DTM = {
+            "id" = "nm4q8DTM";
+            "file" = "AdvancedLootInfo-forge-1.20.1-3.0.0.jar";
+            "hash" = "sha512-fT3l8Jtjvq1skwI6npC67tZWzU2FTPAhIvKmJ7jm1kjkyRaeEWuYB6Eyl/BXEOiAkyp21NGLKNGbTAram/0qqw==";
+        };
+        _nCHwy6NT = {
+            "id" = "nCHwy6NT";
+            "file" = "AdvancedLootInfo-fabric-1.20.1-3.0.0.jar";
+            "hash" = "sha512-TuQAeUKvsTQ57oxG8Mk1orth94+8O9nSKWzaDCf0iMxulKY2b4tL2j4NNkZOaiBHC9XqWbpsvGFVTEatWpS3XA==";
+        };
+        _2Jr4cZND = {
+            "id" = "2Jr4cZND";
+            "file" = "AdvancedLootInfo-forge-1.21.1-3.0.0.jar";
+            "hash" = "sha512-yS3R2SwywJZTZg09nuL1EskOLelpbssm2iyf1vIMXM09I9X06GsG1zFvKMi957eDbPhWYCy3phHyAEUX4Dkjsg==";
+        };
+        _4o8bxZMn = {
+            "id" = "4o8bxZMn";
+            "file" = "AdvancedLootInfo-fabric-1.21.1-3.0.0.jar";
+            "hash" = "sha512-NyPHK6Adl4i5WD/Xi1BGLV9S6IRd+GmwF0vwdHjfk3G6LmGBy1nVw2ctEHeT7Z6hlOJlxhrm8Shgq5arMBVnWA==";
+        };
+        _hb0eBM52 = {
+            "id" = "hb0eBM52";
+            "file" = "AdvancedLootInfo-neoforge-1.21.1-3.0.0.jar";
+            "hash" = "sha512-SDVfWSSYfNIFQFWZVCkEjTw1ONQnCSFKirjo9ae3mDjMLYJEVcBtzgeY5pYLlnUG555xNJAMdw2tJGf17vV05w==";
+        };
+        _iO1kSDSD = {
+            "id" = "iO1kSDSD";
+            "file" = "AdvancedLootInfo-fabric-1.21.11-3.0.0.jar";
+            "hash" = "sha512-4P6XbpZEZR4/QZ42sAlwlfg68xkcFcnH2bSkfqI5hofY0wfgItRsHvAL9zo4EW7+5Fmn0S2+pEZ87mROLTcHiw==";
+        };
+        _gea0OLr9 = {
+            "id" = "gea0OLr9";
+            "file" = "AdvancedLootInfo-neoforge-1.21.11-3.0.0.jar";
+            "hash" = "sha512-0fOVZvhkGc9i2MbITyjgg79xk0vWFnuH9rTeJSRFUDTiyaz/Nshg9g5gNHamNOb+7WOzd65cSRlVDWnr1RFDUg==";
+        };
+        _Y0buw2m3 = {
+            "id" = "Y0buw2m3";
+            "file" = "AdvancedLootInfo-fabric-26.1.2-3.0.0.jar";
+            "hash" = "sha512-N1PNLOhXLr6eA6wZEPJQlFAk9u9+MTI0X1ZfslGShgpmn4ooR086N5HYEFODDQNg0FprkXMsr6MUfN8sNDtr4w==";
+        };
+        _x1sUVWrC = {
+            "id" = "x1sUVWrC";
+            "file" = "AdvancedLootInfo-neoforge-26.1.2-3.0.0.jar";
+            "hash" = "sha512-hLxNAsBaALF5m9op48hS1uP6kI4moo85MJJsfHI9yYe1bcfAHL+pmuKpKJbZgfTFX+A/fCzhm9nh6+c/Ptk3ag==";
+        };
+        _sIVefmKt = {
+            "id" = "sIVefmKt";
+            "file" = "AdvancedLootInfo-fabric-26.2-3.0.0.jar";
+            "hash" = "sha512-06MVcvB/zthx4yweB39xXyJYteBmCxlgqlohyRiTkfKpNhbPtGLPJPq1QVIRMqiK1ME5RC43IP/xK0VRkiAicQ==";
+        };
+        _6E33SSms = {
+            "id" = "6E33SSms";
+            "file" = "AdvancedLootInfo-neoforge-26.2-3.0.0.jar";
+            "hash" = "sha512-PNlbr3YKy3xWTLomHa4vVeov5sO871yU5otZyD9DO/2Hcw9AwZsIqkY8avRlISHbqkgVF4OW+UYsf3FfbB8COw==";
+        };
+        _hpTH6GtJ = {
+            "id" = "hpTH6GtJ";
+            "file" = "AdvancedLootInfo-fabric-26.3-3.0.0.jar";
+            "hash" = "sha512-b6PcSbyyxh8ddiwTWRQqqc+tb4pJzWVNY9e0ui5U40sGmEhgnKaTvS8kZOpfqPkQ7Sw2ZP0vrNoaINB5/eg/Cw==";
+        };
+        _xYQapqfL = {
+            "id" = "xYQapqfL";
+            "file" = "AdvancedLootInfo-neoforge-26.3-3.0.0.jar";
+            "hash" = "sha512-Uf4Z9bNNjZk7vjbFsazEr2FAdNkwr3T6qhucfHwCrriMuweRk2LBvsFj8q0zPfaKnf1qmQCnaslOh+ggUwv+kw==";
+        };
+        _J4i3ujPx = {
+            "id" = "J4i3ujPx";
+            "file" = "AdvancedLootInfo-fabric-26.4-3.0.0.jar";
+            "hash" = "sha512-V1fYMZcQs8j3UmHVIvUu0u+a0+lxs6KwPYgnWsovdCDYYrBBpFxyz4ANxL3r0SbHaXNLKTaGRuQhPh1gu1GL7A==";
+        };
+        _W4jdKVKr = {
+            "id" = "W4jdKVKr";
+            "file" = "AdvancedLootInfo-neoforge-26.4-3.0.0.jar";
+            "hash" = "sha512-9ENuLb8gHxo22mObf73RpZLY3rTheYh9D5bkTDJ+3GCCSoZ1WyxdY7tDs9gMG0kji2sXfPkSuYRoaa8YUckCGw==";
+        };
     in {
         "HIMfDcfL" = _HIMfDcfL;
         "nhQzGEDH" = _nhQzGEDH;
@@ -6314,17 +6399,34 @@ let
         "tvbemckY" = _tvbemckY;
         "eW1KNZps" = _eW1KNZps;
         "oKeyEliT" = _oKeyEliT;
-        "forge-1.20.1" = _Q6bPSIYf;
+        "GdAZ9CpE" = _GdAZ9CpE;
+        "8QhAg521" = _8QhAg521;
+        "nm4q8DTM" = _nm4q8DTM;
+        "nCHwy6NT" = _nCHwy6NT;
+        "2Jr4cZND" = _2Jr4cZND;
+        "4o8bxZMn" = _4o8bxZMn;
+        "hb0eBM52" = _hb0eBM52;
+        "iO1kSDSD" = _iO1kSDSD;
+        "gea0OLr9" = _gea0OLr9;
+        "Y0buw2m3" = _Y0buw2m3;
+        "x1sUVWrC" = _x1sUVWrC;
+        "sIVefmKt" = _sIVefmKt;
+        "6E33SSms" = _6E33SSms;
+        "hpTH6GtJ" = _hpTH6GtJ;
+        "xYQapqfL" = _xYQapqfL;
+        "J4i3ujPx" = _J4i3ujPx;
+        "W4jdKVKr" = _W4jdKVKr;
+        "forge-1.20.1" = _nm4q8DTM;
         "forge-1.20.2" = _rsIyqf36;
         "forge-1.20.4" = _VVU9oI2D;
         "forge-1.20.6" = _sPvYOdBI;
-        "forge-1.21.1" = _efksqJSx;
-        "forge-1.19.2" = _NUpTOeq6;
-        "neoforge-1.20.1" = _Q6bPSIYf;
+        "forge-1.21.1" = _2Jr4cZND;
+        "forge-1.19.2" = _GdAZ9CpE;
+        "neoforge-1.20.1" = _nm4q8DTM;
         "neoforge-1.20.2" = _sBiWMVEj;
         "neoforge-1.20.4" = _4SF10eRY;
         "neoforge-1.20.6" = _6hs3s309;
-        "neoforge-1.21.1" = _Lg9nr5Un;
+        "neoforge-1.21.1" = _hb0eBM52;
         "neoforge-1.21.3" = _YyBEivDi;
         "neoforge-1.21.4" = _MIPVkZnB;
         "neoforge-1.21.5" = _wlZjhsAt;
@@ -6332,16 +6434,17 @@ let
         "neoforge-1.21.6" = _sqFjQ8Ja;
         "neoforge-1.21.8" = _G2yZkDbt;
         "neoforge-1.21.10" = _SKQIEm6m;
-        "neoforge-1.21.11" = _nwlZ2vB5;
+        "neoforge-1.21.11" = _gea0OLr9;
         "neoforge-26.1.1" = _CAxSCtOI;
-        "neoforge-26.1.2" = _rvh3iDJP;
-        "neoforge-26.2" = _tvbemckY;
-        "neoforge-26.3" = _oKeyEliT;
-        "fabric-1.20.1" = _65zNACOD;
+        "neoforge-26.1.2" = _x1sUVWrC;
+        "neoforge-26.2" = _6E33SSms;
+        "neoforge-26.3" = _xYQapqfL;
+        "neoforge-26.4" = _W4jdKVKr;
+        "fabric-1.20.1" = _nCHwy6NT;
         "fabric-1.20.2" = _SqDiVDoA;
         "fabric-1.20.4" = _2grQC336;
         "fabric-1.20.6" = _m07liSO5;
-        "fabric-1.21.1" = _6xdyj5zk;
+        "fabric-1.21.1" = _4o8bxZMn;
         "fabric-1.21.3" = _gTPBWG4x;
         "fabric-1.21.4" = _4sMuDqI2;
         "fabric-1.21.5" = _9ChI5tE8;
@@ -6349,12 +6452,13 @@ let
         "fabric-1.21.7" = _pgmo4sXs;
         "fabric-1.21.8" = _KEYr0OBB;
         "fabric-1.21.10" = _pE9YSVYO;
-        "fabric-1.21.11" = _shNszGCn;
+        "fabric-1.21.11" = _iO1kSDSD;
         "fabric-26.1.1" = _p5zsAnya;
-        "fabric-26.1.2" = _MJdh7U4z;
-        "fabric-26.2" = _ljkHCLkP;
-        "fabric-26.3" = _eW1KNZps;
-        "fabric-1.19.2" = _k91cbneH;
+        "fabric-26.1.2" = _Y0buw2m3;
+        "fabric-26.2" = _sIVefmKt;
+        "fabric-26.3" = _hpTH6GtJ;
+        "fabric-1.19.2" = _8QhAg521;
+        "fabric-26.4" = _J4i3ujPx;
         "pkg-1.0.0" = _gUWXB9Id;
         "pkg-1.20.1-1.0.1" = _Vm7oYq25;
         "pkg-1.20.2-1.0.1" = _tsJ0QiiF;
@@ -6817,7 +6921,15 @@ let
         "pkg-26.1.2-2.6.0" = _rvh3iDJP;
         "pkg-26.2-2.6.0" = _tvbemckY;
         "pkg-26.3-2.6.0" = _oKeyEliT;
-        "default" = _oKeyEliT;
+        "pkg-1.19.2-3.0.0" = _8QhAg521;
+        "pkg-1.20.1-3.0.0" = _nCHwy6NT;
+        "pkg-1.21.1-3.0.0" = _hb0eBM52;
+        "pkg-1.21.11-3.0.0" = _gea0OLr9;
+        "pkg-26.1.2-3.0.0" = _x1sUVWrC;
+        "pkg-26.2-3.0.0" = _6E33SSms;
+        "pkg-26.3-3.0.0" = _xYQapqfL;
+        "pkg-26.4-3.0.0" = _W4jdKVKr;
+        "default" = _W4jdKVKr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-loot-info";

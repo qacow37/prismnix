@@ -3501,6 +3501,11 @@ let
             "file" = "modernfix-neoforge-5.28.0+mc1.21.1.jar";
             "hash" = "sha512-Ng5vEMo8iMZdOleaF5kLuaOFIhN2lI5psHhW9xQAsoOBW3RrfoyEShy1ODCivzT7fU8vBg/aRqg1X0WzoriNkA==";
         };
+        _bCLtNjlN = {
+            "id" = "bCLtNjlN";
+            "file" = "modernfix-forge-5.28.10+mc1.20.1.jar";
+            "hash" = "sha512-jAn10//GGADt2O+WPZYvFo6u+JPGijcgyh2uwPBoyQzihmp1MyZ6G4Pexw8SnaAHytdsHcks0HPWVogKgWM/NA==";
+        };
     in {
         "YmKitGGB" = _YmKitGGB;
         "bakWifEu" = _bakWifEu;
@@ -4202,12 +4207,13 @@ let
         "Jj02bs5k" = _Jj02bs5k;
         "bN1zN6sT" = _bN1zN6sT;
         "bxqTIGhS" = _bxqTIGhS;
+        "bCLtNjlN" = _bCLtNjlN;
         "forge-1.16.5" = _Cc0b1kXl;
         "forge-1.18.2" = _Vlkqd178;
         "forge-1.19.2" = _FqoRZlrr;
         "forge-1.19.4" = _NufUMuUS;
         "forge-1.20" = _euvIjfw2;
-        "forge-1.20.1" = _bN1zN6sT;
+        "forge-1.20.1" = _bCLtNjlN;
         "forge-1.16.4" = _Cc0b1kXl;
         "forge-1.20.2" = _6IhNexn2;
         "fabric-1.16.5" = _mDqpjmKe;
@@ -4657,7 +4663,8 @@ let
         "pkg-5.28.8+mc1.20.1" = _Jj02bs5k;
         "pkg-5.28.9+mc1.20.1" = _bN1zN6sT;
         "pkg-5.28.0+mc1.21.1" = _bxqTIGhS;
-        "default" = _bxqTIGhS;
+        "pkg-5.28.10+mc1.20.1" = _bCLtNjlN;
+        "default" = _bCLtNjlN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modernfix";

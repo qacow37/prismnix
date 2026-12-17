@@ -116,6 +116,36 @@ let
             "file" = "MTS Official Pack-1.21.1-V29.jar";
             "hash" = "sha512-t8PO0oqKE6eMCgKlg8uSg5uJ8FZRYPoc5ZQ9QO/RDHTLW+5LxAJs9C5mVBMgtOU8NgxJCHvauCGIfdcSoVZzTg==";
         };
+        _B4yqLxcj = {
+            "id" = "B4yqLxcj";
+            "file" = "MTS Official Pack-1.12.2-V30.jar";
+            "hash" = "sha512-5DZkSYCUWUqEQv2aDH3cZumpEnZXhJ9VHbQYjlh6OQ7yIVUMtzwyay4uttIp8+LVmljQvNy9xcQMOWqVahB5Eg==";
+        };
+        _m0pxJQ9h = {
+            "id" = "m0pxJQ9h";
+            "file" = "MTS Official Pack-1.16.5-V30.jar";
+            "hash" = "sha512-+4XhQSUs2vpR4dRskLG1irN4rADrZCj3zsH1FYMKAAoba2sIjUkaC5/3T60u3iEFAPYOnTBQiCCnYymmKt2g7A==";
+        };
+        _jzNWCLb4 = {
+            "id" = "jzNWCLb4";
+            "file" = "MTS Official Pack-1.18.2-V30.jar";
+            "hash" = "sha512-858b4xprhAQH72sBEF44yZY1kPZ7ElkmVe1AjaDDznE4liFhoy54kOfO3Ch5bAB5D6iuruRr0mOV6YzFs5DBJw==";
+        };
+        _OHyZSkhx = {
+            "id" = "OHyZSkhx";
+            "file" = "MTS Official Pack-1.19.2-V30.jar";
+            "hash" = "sha512-A9uGBbz0nTeyWU/wQUbdq+Bl6fbZ10NjPImtvLSVXwN4RNdJuTcjwaz+q9RR+gjp4b4SqYeDBtfBGlZDSTTstg==";
+        };
+        _EBH0zw3j = {
+            "id" = "EBH0zw3j";
+            "file" = "MTS Official Pack-1.20.1-V30.jar";
+            "hash" = "sha512-eqGYyzo6exNrr14iHetMfKxksBDYFwXXCiML2S8tf+6bXHU8HeqKt+vXwVFFTha3JklBmMopHuKCa+t7FtisXA==";
+        };
+        _oICV4F34 = {
+            "id" = "oICV4F34";
+            "file" = "MTS Official Pack-1.21.1-V30.jar";
+            "hash" = "sha512-R2Q09EJrusD8UhP8W+nVVuTScGPkiZeteRTqg87MfQGgLBLsBW4QrT7O0N5q7qqA7l1u599wmsl4AeBeVlmHvg==";
+        };
     in {
         "YdT4SBty" = _YdT4SBty;
         "Uu6B4KKy" = _Uu6B4KKy;
@@ -140,19 +170,25 @@ let
         "zxcQtTxT" = _zxcQtTxT;
         "PNN5h914" = _PNN5h914;
         "f4rn8RAt" = _f4rn8RAt;
+        "B4yqLxcj" = _B4yqLxcj;
+        "m0pxJQ9h" = _m0pxJQ9h;
+        "jzNWCLb4" = _jzNWCLb4;
+        "OHyZSkhx" = _OHyZSkhx;
+        "EBH0zw3j" = _EBH0zw3j;
+        "oICV4F34" = _oICV4F34;
         "forge-1.12" = _YdT4SBty;
         "forge-1.12.1" = _YdT4SBty;
-        "forge-1.12.2" = _HNHPiWuz;
+        "forge-1.12.2" = _B4yqLxcj;
         "forge-1.16" = _a3JQF3QF;
-        "forge-1.16.5" = _SUw5Qg3y;
+        "forge-1.16.5" = _m0pxJQ9h;
         "forge-1.16.1" = _a3JQF3QF;
         "forge-1.16.2" = _a3JQF3QF;
         "forge-1.16.3" = _a3JQF3QF;
         "forge-1.16.4" = _a3JQF3QF;
-        "forge-1.19.2" = _zxcQtTxT;
-        "forge-1.20.1" = _PNN5h914;
-        "forge-1.18.2" = _Fm2Mxvgz;
-        "neoforge-1.21.1" = _f4rn8RAt;
+        "forge-1.19.2" = _OHyZSkhx;
+        "forge-1.20.1" = _EBH0zw3j;
+        "forge-1.18.2" = _jzNWCLb4;
+        "neoforge-1.21.1" = _oICV4F34;
         "pkg-V25" = _Uu6B4KKy;
         "pkg-V26" = _j3f2CrXE;
         "pkg-V26.2" = _sSEegSJr;
@@ -160,7 +196,8 @@ let
         "pkg-V28" = _PoGl8k8x;
         "pkg-28.2" = _jUXaG8Wt;
         "pkg-29" = _f4rn8RAt;
-        "default" = _f4rn8RAt;
+        "pkg-30" = _oICV4F34;
+        "default" = _oICV4F34;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-vehicles-official-content-pack";

@@ -276,6 +276,21 @@ let
             "file" = "stella-1.0.7+26.3.jar";
             "hash" = "sha512-fkkbJzwxb2mA0naiLUO5OQT/ETqtM4yE25Oyo1FxwhpZK4Xt+pT2bKTtjOhKfN9sngjKV4JPC2g1ZziDSX/X2A==";
         };
+        _YVdZUrvd = {
+            "id" = "YVdZUrvd";
+            "file" = "stella-1.0.8+26.2.jar";
+            "hash" = "sha512-3+3qA1lYinqFQD++e1U2FsULZEDbN7uCxe9Sq6z5ClQhrcl/+h8fOp65in1Sca97m7H+6zwLVVLHeTw++DhiMg==";
+        };
+        _HSPmdeXf = {
+            "id" = "HSPmdeXf";
+            "file" = "stella-1.0.8+26.3.jar";
+            "hash" = "sha512-v9mnBLQDCGQIS1W5MNqbBOvrvm8BHfQNlFrf+InqPKKUU/erhvAibCs1/VRDZ/IaBF2TCiQQjNuAiNy0yeBVbg==";
+        };
+        _3bqx18uz = {
+            "id" = "3bqx18uz";
+            "file" = "stella-1.0.8+26.4.jar";
+            "hash" = "sha512-ZQdZGI3OLpKdO5IbGPEeAJI3K0h46gNm601l66OEyWnU4quBjiA1F1+vV3FSzr24Dazt7dcs++FqzVVMXE6SZQ==";
+        };
     in {
         "2ZODNrHP" = _2ZODNrHP;
         "SWjgSFfv" = _SWjgSFfv;
@@ -332,6 +347,9 @@ let
         "g7i6QHCs" = _g7i6QHCs;
         "GQVroqJM" = _GQVroqJM;
         "8AXXAu3b" = _8AXXAu3b;
+        "YVdZUrvd" = _YVdZUrvd;
+        "HSPmdeXf" = _HSPmdeXf;
+        "3bqx18uz" = _3bqx18uz;
         "forge-1.8.9" = _66yqhuKa;
         "fabric-1.21.7" = _8RyBLhU5;
         "fabric-1.21.8" = _Zp9PJ8be;
@@ -341,8 +359,9 @@ let
         "fabric-26.1" = _g7i6QHCs;
         "fabric-26.1.1" = _g7i6QHCs;
         "fabric-26.1.2" = _g7i6QHCs;
-        "fabric-26.2" = _GQVroqJM;
-        "fabric-26.3" = _8AXXAu3b;
+        "fabric-26.2" = _YVdZUrvd;
+        "fabric-26.3" = _HSPmdeXf;
+        "fabric-26.4" = _3bqx18uz;
         "pkg-1.0.0" = _2ZODNrHP;
         "pkg-1.0.1" = _PBPHIi9q;
         "pkg-1.0.2" = _66yqhuKa;
@@ -351,7 +370,8 @@ let
         "pkg-1.0.5" = _rULp6nFp;
         "pkg-1.0.6" = _JBCUdY1D;
         "pkg-1.0.7" = _8AXXAu3b;
-        "default" = _8AXXAu3b;
+        "pkg-1.0.8" = _3bqx18uz;
+        "default" = _3bqx18uz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stella";

@@ -786,6 +786,11 @@ let
             "file" = "ClickVillagers-paper-1.6.4.jar";
             "hash" = "sha512-KB6Lt0TM8P0bVfR+kCILA9JZHU9Fk7P8E0EwiJARPZv+U+PZq8dPoLklHNratHE8YezH++gO48Jdcx4zMvNLDw==";
         };
+        _KU3zKDWw = {
+            "id" = "KU3zKDWw";
+            "file" = "ClickVillagers-1.6.7+26.4-fabric.jar";
+            "hash" = "sha512-Y/qptdNUtKmoutb20yyJXDCau9BKyXN2Aq1/3lbUKzTgQZSbjPCo+7OblWsJPyE+G4KgZ5MYD81Aeux1DkALmw==";
+        };
     in {
         "oUJMLDhz" = _oUJMLDhz;
         "DfUyEmsH" = _DfUyEmsH;
@@ -944,6 +949,7 @@ let
         "VvNTrtRD" = _VvNTrtRD;
         "cBWjtfYp" = _cBWjtfYp;
         "doOhiqAV" = _doOhiqAV;
+        "KU3zKDWw" = _KU3zKDWw;
         "bukkit-1.20" = _mlcnO2FI;
         "bukkit-1.20.1" = _mlcnO2FI;
         "bukkit-1.20.2" = _mlcnO2FI;
@@ -1023,6 +1029,7 @@ let
         "fabric-26.1.2" = _aqjfLH4Z;
         "fabric-26.2" = _pgrV6m6I;
         "fabric-26.3" = _cBWjtfYp;
+        "fabric-26.4" = _KU3zKDWw;
         "purpur-1.20" = _mlcnO2FI;
         "purpur-1.20.1" = _mlcnO2FI;
         "purpur-1.20.2" = _mlcnO2FI;
@@ -1231,7 +1238,8 @@ let
         "pkg-1.6.7+1.21.1-fabric" = _VvNTrtRD;
         "pkg-1.6.7+26.3-fabric" = _cBWjtfYp;
         "pkg-paper-1.6.4" = _doOhiqAV;
-        "default" = _doOhiqAV;
+        "pkg-1.6.7+26.4-fabric" = _KU3zKDWw;
+        "default" = _KU3zKDWw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clickvillagers";

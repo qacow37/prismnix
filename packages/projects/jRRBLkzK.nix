@@ -191,6 +191,16 @@ let
             "file" = "bigbrain-2.2.10-1.21.1.jar";
             "hash" = "sha512-uq98Cxqb1U0PvwRui9nVnTp00PzciU20GC7fyCuiz6ChED4QbF1zUFPmILYADn5J2LndIzd+SY7E+xiHKqBVwA==";
         };
+        _W9N7US8C = {
+            "id" = "W9N7US8C";
+            "file" = "bigbrain-3.0.2-26.3.0.jar";
+            "hash" = "sha512-wcfs4BrlJVJXEL/cPNvGTQCed3D4t3LDzPQ6Y0kwG2zcWtNguwdZjZDeyGjSlN0ym3mu/CdBxW7Wx3I0UWSzAA==";
+        };
+        _v8P0dGjR = {
+            "id" = "v8P0dGjR";
+            "file" = "bigbrain-4.0.0-26.4.0.jar";
+            "hash" = "sha512-a49pMTOmdefHdjj12+9l3m4SoqaWv90TO+Mf5LpzDILYqLHpM1+MoYncgrzVp7SKy+NEDhWk0fPbJQI1fntOkg==";
+        };
     in {
         "BYUN1VrJ" = _BYUN1VrJ;
         "PYqTu2mG" = _PYqTu2mG;
@@ -230,6 +240,8 @@ let
         "cJHGKc6Q" = _cJHGKc6Q;
         "X4dI1THY" = _X4dI1THY;
         "oECiw0mD" = _oECiw0mD;
+        "W9N7US8C" = _W9N7US8C;
+        "v8P0dGjR" = _v8P0dGjR;
         "forge-1.19.3" = _PYqTu2mG;
         "forge-1.19.4" = _sht5OISr;
         "forge-1.19.2" = _V8DzQK8V;
@@ -239,7 +251,8 @@ let
         "neoforge-1.21" = _89YBePbE;
         "neoforge-1.20.1" = _X4dI1THY;
         "neoforge-1.21.1" = _oECiw0mD;
-        "neoforge-26.3" = _cJHGKc6Q;
+        "neoforge-26.3" = _W9N7US8C;
+        "neoforge-26.4" = _v8P0dGjR;
         "pkg-1.6.2" = _BYUN1VrJ;
         "pkg-1.6.3" = _PYqTu2mG;
         "pkg-1.19.4-1.6.3" = _QNn7o1VX;
@@ -278,7 +291,9 @@ let
         "pkg-3.0.1" = _cJHGKc6Q;
         "pkg-1.7.9" = _X4dI1THY;
         "pkg-2.2.10" = _oECiw0mD;
-        "default" = _oECiw0mD;
+        "pkg-3.0.2" = _W9N7US8C;
+        "pkg-4.0.0" = _v8P0dGjR;
+        "default" = _v8P0dGjR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "big-brain";

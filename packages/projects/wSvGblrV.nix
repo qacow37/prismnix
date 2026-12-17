@@ -21,20 +21,27 @@ let
             "file" = "stay_frosty-1.21.1-3.0.0.jar";
             "hash" = "sha512-+QoOgD7zeQGbaxmY4AD+5mHTNPaLdFfzCAtUetwc1uH8FwzBjo4kv/fwRQosaBfl4cvvlRdzTNahIReeSRpXGQ==";
         };
+        _Yoexhm2w = {
+            "id" = "Yoexhm2w";
+            "file" = "stay_frosty-1.21.1-3.1.0.jar";
+            "hash" = "sha512-QVPe4wmN6sJHpbSrqxEGzYvNy1jWpknFeI4cqY5iqlV/cHdRStUE7D1wZrcJEahwwlIi4S29Q5rB+AN585nrUg==";
+        };
     in {
         "JlBnsxLH" = _JlBnsxLH;
         "I07b6fuc" = _I07b6fuc;
         "Wzg7pX0V" = _Wzg7pX0V;
         "qdmwqflC" = _qdmwqflC;
+        "Yoexhm2w" = _Yoexhm2w;
         "forge-1.19.2" = _JlBnsxLH;
         "forge-1.20.1" = _Wzg7pX0V;
         "neoforge-1.20.1" = _Wzg7pX0V;
-        "neoforge-1.21.1" = _qdmwqflC;
+        "neoforge-1.21.1" = _Yoexhm2w;
         "pkg-1.0.0" = _JlBnsxLH;
         "pkg-2.0.0" = _I07b6fuc;
         "pkg-2.0.1" = _Wzg7pX0V;
         "pkg-3.0.0" = _qdmwqflC;
-        "default" = _qdmwqflC;
+        "pkg-3.1.0" = _Yoexhm2w;
+        "default" = _Yoexhm2w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stay-frosty";

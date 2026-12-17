@@ -66,6 +66,16 @@ let
             "file" = "curios_for_ammo_box-1.20.1-1.2.2.jar";
             "hash" = "sha512-umsSFnbxJTyeuLE+WdtRrxL6ULqRthYDCjXBRrlKp7JGAbelr3qXjT0nUkFjUwrP+ltB/Se8scKRivbq1/20xA==";
         };
+        _M4CCEPwO = {
+            "id" = "M4CCEPwO";
+            "file" = "curios_for_ammo_box-1.21.1-1.2.3.jar";
+            "hash" = "sha512-3LDR3GoPom2rzYP0p7pr/oBBOeClAJHqNWgkSdxHMJfA1y/kbGoHKBZxQMjLil2JSPpcoj+I/zAAh/4Dpu6s1Q==";
+        };
+        _r9wMpkS2 = {
+            "id" = "r9wMpkS2";
+            "file" = "curios_for_ammo_box-1.20.1-1.2.3.jar";
+            "hash" = "sha512-OVdvJD0VTo39BQrcdfJe+D92UHQbHPyn9+MOM7fSh8+4LiG4ukb9+UJPyS05XSOhcBFVb/TZt/pMAOZeGbg4eA==";
+        };
     in {
         "2GEqNITt" = _2GEqNITt;
         "r4Mi9W1o" = _r4Mi9W1o;
@@ -80,8 +90,10 @@ let
         "ouNtvAY0" = _ouNtvAY0;
         "KtCeAgEW" = _KtCeAgEW;
         "jrTiXU0f" = _jrTiXU0f;
-        "forge-1.20.1" = _jrTiXU0f;
-        "neoforge-1.21.1" = _ouNtvAY0;
+        "M4CCEPwO" = _M4CCEPwO;
+        "r9wMpkS2" = _r9wMpkS2;
+        "forge-1.20.1" = _r9wMpkS2;
+        "neoforge-1.21.1" = _M4CCEPwO;
         "pkg-0.1.0" = _2GEqNITt;
         "pkg-0.2.0" = _r4Mi9W1o;
         "pkg-0.3.0" = _y50soOCO;
@@ -92,7 +104,8 @@ let
         "pkg-1.2.0" = _lJXyeGdQ;
         "pkg-1.2.1" = _KtCeAgEW;
         "pkg-1.2.2" = _jrTiXU0f;
-        "default" = _jrTiXU0f;
+        "pkg-1.2.3" = _r9wMpkS2;
+        "default" = _r9wMpkS2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "curios-for-ammo-box";

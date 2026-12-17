@@ -141,6 +141,26 @@ let
             "file" = "dyedflames-v26.3.1-mc26.3.x+fabric.jar";
             "hash" = "sha512-MfqhGKVrqoMoMvSc1PBjvBQVzY8Cvz0JGPTybldieMEdVxTKrwYoEcR/GiBhhSWTb39Sc0Jh8Zo3ky5Dn1FsLg==";
         };
+        _XLi0ukJl = {
+            "id" = "XLi0ukJl";
+            "file" = "dyedflames-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-sDiAbG03mNd0s2hYMMmsUa0Crjfyk3z87SI9NhRie/bPmRbYea1O8MBmnLK6NN4YEdjAdZ2A4BRYKwF2/0bCaQ==";
+        };
+        _wjzN0hty = {
+            "id" = "wjzN0hty";
+            "file" = "dyedflames-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-+mlsng200AyRU2HayTyhAlenDvfInQyrVIFXwPfLu4XudUZv98z3k1CR8OD96TGm044Dlgfw+InfTyUjPrp+UQ==";
+        };
+        _MkSps0jL = {
+            "id" = "MkSps0jL";
+            "file" = "dyedflames-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-pQOWI/MbKF29hGAyjdtX9DvXo066s6U7nOEWMKWK8t5bYoLCXh8PTYs3iMR7549URUmJv1CyBjo7A7LAgAdo8Q==";
+        };
+        _vE9i0Nhy = {
+            "id" = "vE9i0Nhy";
+            "file" = "dyedflames-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-OZLvFqx7fXCD+laQz2E4hceFaQ58LjEZ01MAQSwApLWc1k5DxwvL1nMEHmiXVi16dA0nWZbzmN5TN2KKOkAz8A==";
+        };
     in {
         "4Fqx6ubW" = _4Fqx6ubW;
         "LIEmL7R2" = _LIEmL7R2;
@@ -170,6 +190,10 @@ let
         "UvwWE1Q2" = _UvwWE1Q2;
         "sG4bXNnZ" = _sG4bXNnZ;
         "SwzR0jXI" = _SwzR0jXI;
+        "XLi0ukJl" = _XLi0ukJl;
+        "wjzN0hty" = _wjzN0hty;
+        "MkSps0jL" = _MkSps0jL;
+        "vE9i0Nhy" = _vE9i0Nhy;
         "fabric-1.21.4" = _4Fqx6ubW;
         "fabric-1.21.5" = _qhsZGuci;
         "fabric-1.21.1" = _6Hojerfo;
@@ -183,6 +207,7 @@ let
         "fabric-26.1.2" = _UvwWE1Q2;
         "fabric-26.2" = _S9zWBTOW;
         "fabric-26.3" = _SwzR0jXI;
+        "fabric-26.4" = _vE9i0Nhy;
         "neoforge-1.21.4" = _LIEmL7R2;
         "neoforge-1.21.5" = _PIopsacc;
         "neoforge-1.21.1" = _HcqOZDaC;
@@ -196,6 +221,7 @@ let
         "neoforge-26.1.2" = _pSoY9whe;
         "neoforge-26.2" = _6rLJzbE6;
         "neoforge-26.3" = _sG4bXNnZ;
+        "neoforge-26.4" = _MkSps0jL;
         "pkg-v21.4.0-1.21.4-Fabric" = _4Fqx6ubW;
         "pkg-v21.4.0-1.21.4-NeoForge" = _LIEmL7R2;
         "pkg-v21.5.0-1.21.5-Fabric" = _qhsZGuci;
@@ -216,7 +242,9 @@ let
         "pkg-26.3.0" = _35PUqIJg;
         "pkg-26.1.1" = _UvwWE1Q2;
         "pkg-26.3.1" = _SwzR0jXI;
-        "default" = _SwzR0jXI;
+        "pkg-26.4.0" = _wjzN0hty;
+        "pkg-26.4.1" = _vE9i0Nhy;
+        "default" = _vE9i0Nhy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dyed-flames";

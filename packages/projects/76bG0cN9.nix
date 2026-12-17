@@ -91,6 +91,11 @@ let
             "file" = "AdventureLoot-2.1.2-1.26.3.jar";
             "hash" = "sha512-Cx/09GXZrOKNiJwPowk4u3No7XpcresX4gsVm9KLgjRDEKDDXah+DOwLNOjEaQubhbVqiIfVE8kUJBMYMUYoig==";
         };
+        _kdD7FpWX = {
+            "id" = "kdD7FpWX";
+            "file" = "AdventureLoot-2.1.2-1.26.4.jar";
+            "hash" = "sha512-mLpS+O3rgw1zZa9d+wh0fwTF0iVP462TgXMEnEuLuAwL52fLG0o497C5ss99mPDJXYjDO7m9LSTLm0XNPy0sJg==";
+        };
     in {
         "rDS4z3Bn" = _rDS4z3Bn;
         "BfFYLkvA" = _BfFYLkvA;
@@ -110,6 +115,7 @@ let
         "sG6b2E6N" = _sG6b2E6N;
         "nroFm5gE" = _nroFm5gE;
         "58DTEuZn" = _58DTEuZn;
+        "kdD7FpWX" = _kdD7FpWX;
         "fabric-1.20" = _Gur64APk;
         "fabric-1.20.1" = _Gur64APk;
         "fabric-1.20.2" = _Gur64APk;
@@ -134,6 +140,7 @@ let
         "fabric-26.1.2" = _hgS9xMhJ;
         "fabric-26.2" = _nroFm5gE;
         "fabric-26.3" = _58DTEuZn;
+        "fabric-26.4" = _kdD7FpWX;
         "pkg-1.0.0-1.20.1" = _rDS4z3Bn;
         "pkg-1.0.0-1.20.4" = _BfFYLkvA;
         "pkg-1.0.1-1.20.6" = _6LRnvBCK;
@@ -152,7 +159,8 @@ let
         "pkg-2.1.0-1.26.2" = _sG6b2E6N;
         "pkg-2.1.1-1.26.2" = _nroFm5gE;
         "pkg-2.1.2-1.26.3" = _58DTEuZn;
-        "default" = _58DTEuZn;
+        "pkg-2.1.2-1.26.4" = _kdD7FpWX;
+        "default" = _kdD7FpWX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adventure-bags";

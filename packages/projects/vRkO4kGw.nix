@@ -1781,6 +1781,11 @@ let
             "file" = "Saros-Money-Mod-NeoForge-26.4-4.4.11.jar";
             "hash" = "sha512-nvLC4unRtGWZHsusajdNmBEQ3PMfOFv5WC6vVuqlJhMx/2BrUmog3KgWM5Xr69tyGonKNdpRFkI1tErsSageNA==";
         };
+        _fJQ02LAn = {
+            "id" = "fJQ02LAn";
+            "file" = "Saros-Money-Mod-NeoForge-1.21.1-3.8.8.jar";
+            "hash" = "sha512-1i33gstG2fHnwysKMKhqy/eZGp8WIPEdrwLp6voRe5gjJASPB0zWGU+LObEzytFvBJ5R6kGtrP3xFcjRLs6fWA==";
+        };
     in {
         "NyoxzR7E" = _NyoxzR7E;
         "7XWyr56E" = _7XWyr56E;
@@ -2138,6 +2143,7 @@ let
         "OOFSqUKc" = _OOFSqUKc;
         "hXwUiXs6" = _hXwUiXs6;
         "IVNXaZPC" = _IVNXaZPC;
+        "fJQ02LAn" = _fJQ02LAn;
         "forge-1.12.2" = _6bjSCCl8;
         "forge-1.16.5" = _UVqBvE4L;
         "forge-1.18.2" = _d6t8omOg;
@@ -2178,7 +2184,7 @@ let
         "quilt-1.19.2" = _DajLf8uq;
         "quilt-1.20.1" = _Fwq51PWg;
         "neoforge-1.20.1" = _Eme8hxKv;
-        "neoforge-1.21.1" = _I6WhoI8h;
+        "neoforge-1.21.1" = _fJQ02LAn;
         "neoforge-26.1" = _Ep544X2Y;
         "neoforge-1.21" = _Rn9JkaYn;
         "neoforge-26.1.1" = _gtAlTe3N;
@@ -2305,9 +2311,9 @@ let
         "pkg-3.5.12" = _dqKdkx0A;
         "pkg-4.4.11" = _IVNXaZPC;
         "pkg-3.6.7" = _P2mVOEUe;
-        "pkg-3.8.8" = _brJ2eLAK;
+        "pkg-3.8.8" = _fJQ02LAn;
         "pkg-3.9.3" = _UVqBvE4L;
-        "default" = _IVNXaZPC;
+        "default" = _fJQ02LAn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-money";

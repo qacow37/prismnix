@@ -921,6 +921,21 @@ let
             "file" = "FarmersDelight-26.4-3.6.31+refabricated.jar";
             "hash" = "sha512-VjiaoFlDgafBJy+s3kTL9UYWq/D+pIDIbb7W5Skf3I4OUMNnnRQdl/cLSY6RpQJKNKXtQY2lEp6TGAdYgrsFpA==";
         };
+        _tGoJaRd5 = {
+            "id" = "tGoJaRd5";
+            "file" = "FarmersDelight-26.1-3.6.32+refabricated.jar";
+            "hash" = "sha512-7zP+N7QAR8A4VTiUyL4MRxW/jwea6UHCFq876XNvvFVABkGFfL041aOkxCIrwZK4UwJtyIvSnxU51ZT0srfCmQ==";
+        };
+        _DgSkU0Wt = {
+            "id" = "DgSkU0Wt";
+            "file" = "FarmersDelight-26.3-3.6.32+refabricated.jar";
+            "hash" = "sha512-OckjNVnf7QpD1WtFqEb8oKf0kbHjPk5Yhx9+yomFeQlS0jYTjV0FnAHcJblm3nOKTq2gqBT7WCT5oZceixwzvg==";
+        };
+        _TdhT3zvl = {
+            "id" = "TdhT3zvl";
+            "file" = "FarmersDelight-26.4-3.6.32+refabricated.jar";
+            "hash" = "sha512-H/W4J6B+qUa3rpAu58eDuwbJ25a9Sp+fD9NK5uHlporI4VrKTMnogenBBjYa2SY+W1sT5u5V9N0QjqjoQo6SJw==";
+        };
     in {
         "M8bp9Dk5" = _M8bp9Dk5;
         "J5zT5dIA" = _J5zT5dIA;
@@ -1106,6 +1121,9 @@ let
         "4F2PeKzg" = _4F2PeKzg;
         "pHFuMCEs" = _pHFuMCEs;
         "FFcgfh80" = _FFcgfh80;
+        "tGoJaRd5" = _tGoJaRd5;
+        "DgSkU0Wt" = _DgSkU0Wt;
+        "TdhT3zvl" = _TdhT3zvl;
         "fabric-1.20.1" = _wz7CT6s9;
         "fabric-1.21.1" = _wbVXT4Ua;
         "fabric-1.21" = _sQbPKvBC;
@@ -1125,13 +1143,13 @@ let
         "fabric-1.21.11-rc2" = _LXqNUdMO;
         "fabric-1.21.11-rc3" = _LXqNUdMO;
         "fabric-1.21.11" = _z70iEKnH;
-        "fabric-26.1" = _4F2PeKzg;
-        "fabric-26.1.1" = _4F2PeKzg;
-        "fabric-26.1.2" = _4F2PeKzg;
+        "fabric-26.1" = _tGoJaRd5;
+        "fabric-26.1.1" = _tGoJaRd5;
+        "fabric-26.1.2" = _tGoJaRd5;
         "fabric-26.2" = _J6sAZl6u;
-        "fabric-26.3" = _pHFuMCEs;
+        "fabric-26.3" = _DgSkU0Wt;
         "fabric-26.4-rc-2" = _jze52q20;
-        "fabric-26.4" = _FFcgfh80;
+        "fabric-26.4" = _TdhT3zvl;
         "pkg-1.20.1-2.0.8" = _M8bp9Dk5;
         "pkg-1.20.1-2.0.9" = _J5zT5dIA;
         "pkg-1.20.1-2.0.10" = _UFctor0l;
@@ -1313,7 +1331,10 @@ let
         "pkg-26.1-3.6.31" = _4F2PeKzg;
         "pkg-26.3-3.6.31" = _pHFuMCEs;
         "pkg-26.4-3.6.31" = _FFcgfh80;
-        "default" = _FFcgfh80;
+        "pkg-26.1-3.6.32" = _tGoJaRd5;
+        "pkg-26.3-3.6.32" = _DgSkU0Wt;
+        "pkg-26.4-3.6.32" = _TdhT3zvl;
+        "default" = _TdhT3zvl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "farmers-delight-refabricated";

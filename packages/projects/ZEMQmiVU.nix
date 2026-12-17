@@ -351,6 +351,11 @@ let
             "file" = "12.0.1-beta+26.4-fabric.jar";
             "hash" = "sha512-+aflqEZ5s/P3aXgIobkZSFb4jY64GFZgki30YWSsFjn3BmcmOeSzsjgOhl0yICOz8uRRa5zZX8B+aX7/Q+mS1g==";
         };
+        _XlVA242J = {
+            "id" = "XlVA242J";
+            "file" = "4.1.1-beta+26.2-neoforge.jar";
+            "hash" = "sha512-5yxbbRPAOi27L9UX7qNv4d/InEHRtkJBW/fOfdZBycS6FzDe4G8SVuRLcEv6tNYjvXHrf/wL/hxAlXtFObyBfw==";
+        };
     in {
         "fNSKWENE" = _fNSKWENE;
         "dFn7ySkV" = _dFn7ySkV;
@@ -422,6 +427,7 @@ let
         "dk5ukVTW" = _dk5ukVTW;
         "xLV71v4n" = _xLV71v4n;
         "lTkS0yLN" = _lTkS0yLN;
+        "XlVA242J" = _XlVA242J;
         "fabric-1.20" = _EZmz2pd7;
         "fabric-1.20.1" = _UMF8MnF3;
         "fabric-1.20.2" = _UMF8MnF3;
@@ -458,7 +464,7 @@ let
         "neoforge-26.1" = _jvAYjRRD;
         "neoforge-26.1.1" = _jvAYjRRD;
         "neoforge-26.1.2" = _jvAYjRRD;
-        "neoforge-26.2" = _kp4KVYue;
+        "neoforge-26.2" = _XlVA242J;
         "neoforge-26.3" = _hWM7R1Ui;
         "neoforge-26.4" = _xLV71v4n;
         "pkg-1.0.0" = _fNSKWENE;
@@ -531,7 +537,8 @@ let
         "pkg-11.0.1-beta+26.3-fabric" = _dk5ukVTW;
         "pkg-6.0.1-beta+26.4-neoforge" = _xLV71v4n;
         "pkg-12.0.1-beta+26.4-fabric" = _lTkS0yLN;
-        "default" = _lTkS0yLN;
+        "pkg-4.1.1-beta+26.2-neoforge" = _XlVA242J;
+        "default" = _XlVA242J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "realistic-campfires";

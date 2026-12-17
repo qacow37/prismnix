@@ -701,6 +701,36 @@ let
             "file" = "ok_zoomer-20.0.0-beta.1.jar";
             "hash" = "sha512-PjVqnQTSZ3CqgBdrykB+3Rqn8sJqA/6wr9L9voTLazBdLf8CERZcB0oHQleqs5Eg+foekxzboq9vY5YO78VoVg==";
         };
+        _yjq2kOnn = {
+            "id" = "yjq2kOnn";
+            "file" = "ok_zoomer-fabric-10.0.0-beta.14.jar";
+            "hash" = "sha512-P82jx7aoo1IBgeZXxqJqIWZOmARuv+AC2qizZ69geQ6uue+IONetlxDNlL7pkVfnADJSqZctoHUWfo6CDyFvVA==";
+        };
+        _HCdZKmwP = {
+            "id" = "HCdZKmwP";
+            "file" = "ok_zoomer-neo-10.0.0-beta.14.jar";
+            "hash" = "sha512-p5ykCg6k92qZ0lUyrmuWJkWTT8+0Sa2PFWgsjAYT/bOX5wUg6ubFJgxoZUSqQLIc87rTKqRa6wAkiU/LUUkYfQ==";
+        };
+        _byiGSVuQ = {
+            "id" = "byiGSVuQ";
+            "file" = "ok_zoomer-neo-10.0.0-beta.15.jar";
+            "hash" = "sha512-ijjDBus8+mUx+kA6CZIbOlDwF19UlGVnwuInzFJqrhVqYk/5R77eGJv13jO4KBg1ebwi1Q9KeCBs9plAs+9r4Q==";
+        };
+        _33xvCX0Q = {
+            "id" = "33xvCX0Q";
+            "file" = "ok_zoomer-fabric-10.0.0-beta.15.jar";
+            "hash" = "sha512-xOTv8ZQW28bkxic4A8qBeFPzKim6J0GvBkidr3iAIHTify31X1GSDh/2unju+nZ0K6ePdHZPeGzFNo3aOV3MZg==";
+        };
+        _E4q0tgHb = {
+            "id" = "E4q0tgHb";
+            "file" = "ok_zoomer-fabric-16.0.0-beta.4.jar";
+            "hash" = "sha512-q53oAiOqDI97xxRGhsPVMNhb7jv7UdZYVn6a3MJXG2VdcvEtyefvgZYGjbwqbKWxD74WImhwEi5uifFS4QgKcw==";
+        };
+        _hp0f5tlS = {
+            "id" = "hp0f5tlS";
+            "file" = "ok_zoomer-neo-16.0.0-beta.4.jar";
+            "hash" = "sha512-54ttzNxP3Q4rxCCBPXxjwOATgxGkF9zRpAOcXJj2mwQ/kmpX44SW/TOvA8jHeP0MAJ0Z2MlVfmOi1Xc3NM0YKg==";
+        };
     in {
         "KK5vv9Ca" = _KK5vv9Ca;
         "78Hjm4bd" = _78Hjm4bd;
@@ -842,6 +872,12 @@ let
         "ddlK4Q2U" = _ddlK4Q2U;
         "uy9LyAL5" = _uy9LyAL5;
         "L2U9vHX0" = _L2U9vHX0;
+        "yjq2kOnn" = _yjq2kOnn;
+        "HCdZKmwP" = _HCdZKmwP;
+        "byiGSVuQ" = _byiGSVuQ;
+        "33xvCX0Q" = _33xvCX0Q;
+        "E4q0tgHb" = _E4q0tgHb;
+        "hp0f5tlS" = _hp0f5tlS;
         "fabric-1.16.2" = _L7TmfftT;
         "fabric-1.15" = _78Hjm4bd;
         "fabric-1.15.1" = _78Hjm4bd;
@@ -862,9 +898,9 @@ let
         "fabric-1.21-pre3" = _ri1cYvhK;
         "fabric-1.21-pre4" = _ri1cYvhK;
         "fabric-1.21-rc1" = _ri1cYvhK;
-        "fabric-1.21" = _UX8lfoRm;
+        "fabric-1.21" = _33xvCX0Q;
         "fabric-1.21.1-rc1" = _3gDiLm1B;
-        "fabric-1.21.1" = _UX8lfoRm;
+        "fabric-1.21.1" = _33xvCX0Q;
         "fabric-1.21.2-rc1" = _C9JUefdi;
         "fabric-1.21.2-rc2" = _C9JUefdi;
         "fabric-1.21.2" = _j5LPgV8h;
@@ -900,7 +936,7 @@ let
         "fabric-1.21.8" = _Zc1RUWpc;
         "fabric-1.21.9" = _97vlRtL9;
         "fabric-1.21.10" = _97vlRtL9;
-        "fabric-1.21.11" = _ddlK4Q2U;
+        "fabric-1.21.11" = _E4q0tgHb;
         "fabric-26.1-pre-1" = _Qct44PL0;
         "fabric-26.1-pre-2" = _Qct44PL0;
         "fabric-26.1-pre-3" = _Qct44PL0;
@@ -975,7 +1011,7 @@ let
         "neoforge-1.21.2" = _cSu8rT0x;
         "neoforge-1.21.3" = _cSu8rT0x;
         "neoforge-1.21" = _9r90qGm7;
-        "neoforge-1.21.1" = _AkPuuAgJ;
+        "neoforge-1.21.1" = _byiGSVuQ;
         "neoforge-1.21.4" = _y090DYKo;
         "neoforge-1.20.1" = _8M3vtEOe;
         "neoforge-1.21.5" = _CYV0xaUg;
@@ -984,7 +1020,7 @@ let
         "neoforge-1.21.8" = _ytb8G9Y4;
         "neoforge-1.21.9" = _Zp5dTkTT;
         "neoforge-1.21.10" = _Zp5dTkTT;
-        "neoforge-1.21.11" = _uy9LyAL5;
+        "neoforge-1.21.11" = _hp0f5tlS;
         "neoforge-26.1-pre-1" = _Qct44PL0;
         "neoforge-26.1-pre-2" = _Qct44PL0;
         "neoforge-26.1-pre-3" = _Qct44PL0;
@@ -1143,7 +1179,10 @@ let
         "pkg-16.0.0-beta.3+fabric" = _ddlK4Q2U;
         "pkg-16.0.0-beta.3+neo" = _uy9LyAL5;
         "pkg-20.0.0-beta.1" = _L2U9vHX0;
-        "default" = _L2U9vHX0;
+        "pkg-10.0.0-beta.14" = _HCdZKmwP;
+        "pkg-10.0.0-beta.15" = _33xvCX0Q;
+        "pkg-16.0.0-beta.4" = _hp0f5tlS;
+        "default" = _hp0f5tlS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ok-zoomer";

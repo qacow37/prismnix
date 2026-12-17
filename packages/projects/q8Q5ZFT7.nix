@@ -191,6 +191,11 @@ let
             "file" = "kotlinmcui-1.0.0-alpha.34.jar";
             "hash" = "sha512-MJrxjGr/+k2spIx8gWXJxS6YO9Gu3Yq4IWc/iRNRFTFBL3Ft6x7yYB1/XfJHDtRZlQzod0FhC8llfKsrv59mcA==";
         };
+        _ESe79wA4 = {
+            "id" = "ESe79wA4";
+            "file" = "kotlinmcui-1.0.0-alpha.35.1.jar";
+            "hash" = "sha512-/pvsJeuKE7QmXuAFnKMSqeOww7kTKk8Ajr+Cs/YOEryRpshQ7AAyl5+JGFLHOWv77afqEPTw0JUyru2kd84x1A==";
+        };
     in {
         "aklIWmvs" = _aklIWmvs;
         "ipiELFfi" = _ipiELFfi;
@@ -230,6 +235,7 @@ let
         "5mbjROvY" = _5mbjROvY;
         "SKdJDQA0" = _SKdJDQA0;
         "MRGC63zG" = _MRGC63zG;
+        "ESe79wA4" = _ESe79wA4;
         "fabric-1.14" = _5mbjROvY;
         "fabric-1.14.1" = _5mbjROvY;
         "fabric-1.14.2" = _5mbjROvY;
@@ -255,14 +261,14 @@ let
         "fabric-1.19.3" = _5mbjROvY;
         "fabric-1.19.4" = _5mbjROvY;
         "fabric-1.20" = _5mbjROvY;
-        "fabric-1.20.1" = _MRGC63zG;
+        "fabric-1.20.1" = _ESe79wA4;
         "fabric-1.20.2" = _5mbjROvY;
         "fabric-1.20.3" = _5mbjROvY;
         "fabric-1.20.4" = _5mbjROvY;
         "fabric-1.20.5" = _5mbjROvY;
         "fabric-1.20.6" = _5mbjROvY;
         "fabric-1.21" = _5mbjROvY;
-        "fabric-1.21.1" = _5mbjROvY;
+        "fabric-1.21.1" = _ESe79wA4;
         "fabric-1.21.2" = _5mbjROvY;
         "fabric-1.21.3" = _5mbjROvY;
         "fabric-1.21.4" = _5mbjROvY;
@@ -276,7 +282,7 @@ let
         "fabric-26.1" = _5mbjROvY;
         "fabric-26.1.1" = _5mbjROvY;
         "fabric-26.1.2" = _5mbjROvY;
-        "fabric-26.2" = _5mbjROvY;
+        "fabric-26.2" = _ESe79wA4;
         "forge-1.14" = _5mbjROvY;
         "forge-1.14.1" = _5mbjROvY;
         "forge-1.14.2" = _5mbjROvY;
@@ -302,14 +308,14 @@ let
         "forge-1.19.3" = _5mbjROvY;
         "forge-1.19.4" = _5mbjROvY;
         "forge-1.20" = _5mbjROvY;
-        "forge-1.20.1" = _5mbjROvY;
+        "forge-1.20.1" = _ESe79wA4;
         "forge-1.20.2" = _5mbjROvY;
         "forge-1.20.3" = _5mbjROvY;
         "forge-1.20.4" = _5mbjROvY;
         "forge-1.20.5" = _5mbjROvY;
         "forge-1.20.6" = _5mbjROvY;
         "forge-1.21" = _5mbjROvY;
-        "forge-1.21.1" = _5mbjROvY;
+        "forge-1.21.1" = _ESe79wA4;
         "forge-1.21.2" = _5mbjROvY;
         "forge-1.21.3" = _5mbjROvY;
         "forge-1.21.4" = _5mbjROvY;
@@ -323,7 +329,7 @@ let
         "forge-26.1" = _5mbjROvY;
         "forge-26.1.1" = _5mbjROvY;
         "forge-26.1.2" = _5mbjROvY;
-        "forge-26.2" = _5mbjROvY;
+        "forge-26.2" = _ESe79wA4;
         "neoforge-1.14" = _5mbjROvY;
         "neoforge-1.14.1" = _5mbjROvY;
         "neoforge-1.14.2" = _5mbjROvY;
@@ -349,14 +355,14 @@ let
         "neoforge-1.19.3" = _5mbjROvY;
         "neoforge-1.19.4" = _5mbjROvY;
         "neoforge-1.20" = _5mbjROvY;
-        "neoforge-1.20.1" = _5mbjROvY;
+        "neoforge-1.20.1" = _ESe79wA4;
         "neoforge-1.20.2" = _5mbjROvY;
         "neoforge-1.20.3" = _5mbjROvY;
         "neoforge-1.20.4" = _5mbjROvY;
         "neoforge-1.20.5" = _5mbjROvY;
         "neoforge-1.20.6" = _5mbjROvY;
         "neoforge-1.21" = _5mbjROvY;
-        "neoforge-1.21.1" = _5mbjROvY;
+        "neoforge-1.21.1" = _ESe79wA4;
         "neoforge-1.21.2" = _5mbjROvY;
         "neoforge-1.21.3" = _5mbjROvY;
         "neoforge-1.21.4" = _5mbjROvY;
@@ -370,7 +376,7 @@ let
         "neoforge-26.1" = _5mbjROvY;
         "neoforge-26.1.1" = _5mbjROvY;
         "neoforge-26.1.2" = _5mbjROvY;
-        "neoforge-26.2" = _5mbjROvY;
+        "neoforge-26.2" = _ESe79wA4;
         "pkg-1.0.0-SNAPSHOT" = _cfEaeTGG;
         "pkg-1.0.0-alpha.1" = _fRiS6pGO;
         "pkg-1.0.0-alpha.2" = _QMh1S6tR;
@@ -405,7 +411,8 @@ let
         "pkg-1.0.0-alpha.32" = _5mbjROvY;
         "pkg-1.0.0-alpha.33" = _SKdJDQA0;
         "pkg-1.0.0-alpha.34" = _MRGC63zG;
-        "default" = _MRGC63zG;
+        "pkg-1.0.0-alpha.35.1" = _ESe79wA4;
+        "default" = _ESe79wA4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kotlinmcui";

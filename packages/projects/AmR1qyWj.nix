@@ -846,6 +846,16 @@ let
             "file" = "akilib-mv-1.20.1-fabric_forge-0.5.1.jar";
             "hash" = "sha512-fItFZhlU7gNY/OQ3UpD/MnGJS9tBFPt3eGd4mu+8197zJeMJWnURqlKAMvwCZHygmMVaWKqITQRSBu3zn1lnOg==";
         };
+        _1X3DFLQp = {
+            "id" = "1X3DFLQp";
+            "file" = "akilib-mc26.4-fabric-0.6.1.jar";
+            "hash" = "sha512-JcmB47Wkzr999ctpmJIxlZ1FFpOsQyZTIeegTB8uI7Rip8tsabfoxPaSF9Nj+N0KsxwKy+dEP22Ov5KvB4TZbg==";
+        };
+        _9P59m4Xw = {
+            "id" = "9P59m4Xw";
+            "file" = "akilib-mc26.4-neoforge-0.6.1.jar";
+            "hash" = "sha512-LP+H95dYaR8ulGvpt6r2S8nqsMxW9b9jL4+9GTmSJ2b3n7JQjeKSiq/zFs2OwNzmTmbIIExblrV/5NcAzHMHIQ==";
+        };
     in {
         "IN8maQ0S" = _IN8maQ0S;
         "205camJ2" = _205camJ2;
@@ -1016,6 +1026,8 @@ let
         "M0PWjab5" = _M0PWjab5;
         "H4LmG4ha" = _H4LmG4ha;
         "G79euLEN" = _G79euLEN;
+        "1X3DFLQp" = _1X3DFLQp;
+        "9P59m4Xw" = _9P59m4Xw;
         "neoforge-26.3" = _UyvmF59p;
         "neoforge-1.21" = _rf3Q2wDJ;
         "neoforge-1.21.1" = _9sQDNSrA;
@@ -1032,6 +1044,7 @@ let
         "neoforge-26.1.1" = _nE5YILe8;
         "neoforge-26.1.2" = _HZZ1JbA5;
         "neoforge-26.2" = _FVgDnRRN;
+        "neoforge-26.4" = _9P59m4Xw;
         "fabric-26.3" = _H4LmG4ha;
         "fabric-1.18.2" = _K3CZM5NJ;
         "fabric-1.19.2" = _IFUJf5AK;
@@ -1053,6 +1066,7 @@ let
         "fabric-26.1.1" = _H4LmG4ha;
         "fabric-26.1.2" = _H4LmG4ha;
         "fabric-26.2" = _H4LmG4ha;
+        "fabric-26.4" = _1X3DFLQp;
         "forge-1.18.2" = _1i2ut7QX;
         "forge-1.19.2" = _dmlJtmjF;
         "forge-1.19.4" = _QFs2cTD9;
@@ -1065,7 +1079,8 @@ let
         "pkg-0.5.0+bundle-1.21_1.21.11" = _M0PWjab5;
         "pkg-0.5.0+bundle-26.1_26.3" = _H4LmG4ha;
         "pkg-0.5.1+bundle-1.20.1_1.20.1" = _G79euLEN;
-        "default" = _G79euLEN;
+        "pkg-0.6.1" = _9P59m4Xw;
+        "default" = _9P59m4Xw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "architects-akilib";

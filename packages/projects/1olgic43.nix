@@ -141,6 +141,11 @@ let
             "file" = "Borderless Glass V1.0.1 (26.3).zip";
             "hash" = "sha512-+YZhV19FtT8eJegq3+GQ/g8ER8yMmXCrS+KAs6e8VjE+ngQmsOr9pxcTFVhVVBYVOw6VJo9idA14aGSu+GvQRQ==";
         };
+        _HYvdY3lg = {
+            "id" = "HYvdY3lg";
+            "file" = "Borderless Glass V1.0.1 (26.4).zip";
+            "hash" = "sha512-it8iqioIWgbBfGw/5RITsnNvJ8Mh0c7gQoptkKdNORnLClYGLLFZxN48EmcgxNImQj5/MComSyvN90wApx+47Q==";
+        };
     in {
         "gTJ51Tti" = _gTJ51Tti;
         "ZsfWDzX4" = _ZsfWDzX4;
@@ -170,6 +175,7 @@ let
         "sSJ7jfk9" = _sSJ7jfk9;
         "RyTgqX9d" = _RyTgqX9d;
         "4sMbvSxO" = _4sMbvSxO;
+        "HYvdY3lg" = _HYvdY3lg;
         "minecraft-1.21.11" = _gTJ51Tti;
         "minecraft-1.21.9" = _ZsfWDzX4;
         "minecraft-1.21.10" = _ZsfWDzX4;
@@ -251,9 +257,10 @@ let
         "minecraft-26.1.2" = _sSJ7jfk9;
         "minecraft-26.2" = _RyTgqX9d;
         "minecraft-26.3" = _4sMbvSxO;
-        "pkg-1.0.1" = _4sMbvSxO;
+        "minecraft-26.4" = _HYvdY3lg;
+        "pkg-1.0.1" = _HYvdY3lg;
         "pkg-1.0.0" = _fO20PwQq;
-        "default" = _4sMbvSxO;
+        "default" = _HYvdY3lg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mahis-borderless-glass-";

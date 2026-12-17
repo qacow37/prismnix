@@ -211,6 +211,11 @@ let
             "file" = "AchievementOptimizer-neoforge-26.4-3.0.0.jar";
             "hash" = "sha512-o5FtT6NK6RXirpuXRo6ZJbipi5zUFaoXIme4V2MpZB7zGiPcLFBAv4mAPEsMM8n6ZIXVqI1crivZs48KY8uljQ==";
         };
+        _QiLGu4V9 = {
+            "id" = "QiLGu4V9";
+            "file" = "AchievementOptimizer-fabric-1.20.1-3.0.0.jar";
+            "hash" = "sha512-7vTn+8WjwrYkvx9QWKMjKakCTVazNgHdeK24XVxK583WuPz1wvkA9go75CIWDQJv3Em9a2Wu4Ey1AnHlQPYT3g==";
+        };
     in {
         "Zi9XTUg0" = _Zi9XTUg0;
         "M5c0LFrD" = _M5c0LFrD;
@@ -254,13 +259,14 @@ let
         "sxrRTNF5" = _sxrRTNF5;
         "b7nB7TMF" = _b7nB7TMF;
         "OHtlA1Hm" = _OHtlA1Hm;
+        "QiLGu4V9" = _QiLGu4V9;
         "forge-1.20.1" = _8VSgS7r6;
         "forge-1.19.2" = _M5c0LFrD;
         "forge-1.18.2" = _JEX2HfFr;
         "forge-1.20.2" = _UaaCtpcG;
         "forge-1.20.3" = _WNkMqEqF;
         "forge-1.20.4" = _pO65yaIJ;
-        "fabric-1.20.1" = _za09U0fF;
+        "fabric-1.20.1" = _QiLGu4V9;
         "fabric-1.20.2" = _Rk57yyeO;
         "fabric-1.21" = _DaiJkBFx;
         "fabric-1.21.1" = _UwxULLom;
@@ -297,8 +303,8 @@ let
         "pkg-2.1.0" = _ar2FhQpK;
         "pkg-2.1.1" = _7OQlRC3x;
         "pkg-2.1.2" = _hK5jDfqJ;
-        "pkg-3.0.0" = _OHtlA1Hm;
-        "default" = _OHtlA1Hm;
+        "pkg-3.0.0" = _QiLGu4V9;
+        "default" = _QiLGu4V9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "achievements-optimizer";

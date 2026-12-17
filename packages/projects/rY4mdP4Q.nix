@@ -76,6 +76,11 @@ let
             "file" = "progressivestages-3.1.1.jar";
             "hash" = "sha512-DGlWhc0zVyMqQcNeI1sw9OtWiIWmDQMWpqGzbAhW8zYkVkivEfapWJXxFlTjUqPGlc6uN+zy5Yr4sF2wvmPq1g==";
         };
+        _nVdqSq4G = {
+            "id" = "nVdqSq4G";
+            "file" = "progressivestages-3.2.0.jar";
+            "hash" = "sha512-xtqsSwYCyKDX0wDrE5Ihe0+eLMPnRxodDe9I13MUXKkXEZdHmVY0CqJUM13rfpMpqlXA9UWt4KjM3sJb9yGiew==";
+        };
     in {
         "tS3SsCnK" = _tS3SsCnK;
         "UkCkzv3F" = _UkCkzv3F;
@@ -92,8 +97,9 @@ let
         "Jj5dfGtr" = _Jj5dfGtr;
         "BTzuIQDe" = _BTzuIQDe;
         "pdUKI7Vh" = _pdUKI7Vh;
+        "nVdqSq4G" = _nVdqSq4G;
         "neoforge-1.21" = _bJDWciBd;
-        "neoforge-1.21.1" = _pdUKI7Vh;
+        "neoforge-1.21.1" = _nVdqSq4G;
         "neoforge-1.21.2" = _J1BsRBDq;
         "neoforge-1.21.3" = _J1BsRBDq;
         "neoforge-1.21.4" = _J1BsRBDq;
@@ -118,7 +124,8 @@ let
         "pkg-3.1.0" = _Jj5dfGtr;
         "pkg-3.0.6" = _BTzuIQDe;
         "pkg-3.1.1" = _pdUKI7Vh;
-        "default" = _pdUKI7Vh;
+        "pkg-3.2.0" = _nVdqSq4G;
+        "default" = _nVdqSq4G;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "progressivestages";

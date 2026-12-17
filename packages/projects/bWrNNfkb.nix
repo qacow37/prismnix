@@ -361,6 +361,16 @@ let
             "file" = "Floodgate-Neoforge-2.2.7-b69.jar";
             "hash" = "sha512-Y3XSMOvbk3cn5PCzr80tbrdfUwzrT4eUhZHL9kZgglKC4DEer5yHTkbhjyu7kj/vzwcaZgiCUSvqddld5Yw/cw==";
         };
+        _3p5qI8tY = {
+            "id" = "3p5qI8tY";
+            "file" = "Floodgate-Fabric-2.2.8-b70.jar";
+            "hash" = "sha512-nDm/t5u90pIaKNB4pJBSGOoF8CG23DwOUwF3YjUQgMVN1jghuIyJGkTSJU8Sl6LXQbBrtPNoDoRnmeIljdDd6Q==";
+        };
+        _zNVJ14vi = {
+            "id" = "zNVJ14vi";
+            "file" = "Floodgate-Neoforge-2.2.8-b70.jar";
+            "hash" = "sha512-gFRxKef6Sj/EA4QVyXGIzaGFOu2PyIeAXuh6KOmkO3napQNgnNTb5MUFroKdm8inhurG06y/8hdJNOWIMSqBYA==";
+        };
     in {
         "wue4ZawV" = _wue4ZawV;
         "e62TttaY" = _e62TttaY;
@@ -434,6 +444,8 @@ let
         "F88UjBuf" = _F88UjBuf;
         "m9eO07Zi" = _m9eO07Zi;
         "9mryDssz" = _9mryDssz;
+        "3p5qI8tY" = _3p5qI8tY;
+        "zNVJ14vi" = _zNVJ14vi;
         "fabric-1.19.4" = _vIbusVdM;
         "fabric-1.20" = _vIbusVdM;
         "fabric-1.20.2" = _zUrRGwbT;
@@ -457,6 +469,7 @@ let
         "fabric-26.1.2" = _fD4J9lnX;
         "fabric-26.2" = _urOFTrVX;
         "fabric-26.3" = _m9eO07Zi;
+        "fabric-26.4" = _3p5qI8tY;
         "neoforge-1.21" = _YapRHgnZ;
         "neoforge-1.21.1" = _YapRHgnZ;
         "neoforge-1.21.2" = _YapRHgnZ;
@@ -474,6 +487,7 @@ let
         "neoforge-26.1.2" = _y4adGmOp;
         "neoforge-26.2" = _F88UjBuf;
         "neoforge-26.3" = _9mryDssz;
+        "neoforge-26.4" = _zNVJ14vi;
         "pkg-2.2.0-SNAPSHOT-3" = _wue4ZawV;
         "pkg-2.2.0-SNAPSHOT-4" = _e62TttaY;
         "pkg-2.2.0-SNAPSHOT-5" = _Cp8ca2gb;
@@ -522,7 +536,8 @@ let
         "pkg-2.2.6-b66" = _QblGyqiN;
         "pkg-2.2.6-b67" = _F88UjBuf;
         "pkg-2.2.7-b69" = _9mryDssz;
-        "default" = _9mryDssz;
+        "pkg-2.2.8-b70" = _zNVJ14vi;
+        "default" = _zNVJ14vi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "floodgate";

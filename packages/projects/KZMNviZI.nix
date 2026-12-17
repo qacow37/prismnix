@@ -111,6 +111,11 @@ let
             "file" = "soullink-v1.5.0+26.4.jar";
             "hash" = "sha512-WhGOJ9ORMya0EvB9Iq9G+Mpuyh32wW+jFu/GuU4UVZ0NGqJ6vuj6hYb+5maClUUHvo5pJaAd6moVwvA3Uh9qjA==";
         };
+        _z9h9bheE = {
+            "id" = "z9h9bheE";
+            "file" = "soullink-1.5.1+26.4.jar";
+            "hash" = "sha512-u/B67IRruiOAlYdE0uirBGfrWS4MuCmKaeO/UA7xhzpoSiJcgFy5GdMhqFr5Z5vJkvWbzYqpMFhi6xAlnx6kCg==";
+        };
     in {
         "mWeIiI3e" = _mWeIiI3e;
         "pDGPpPVt" = _pDGPpPVt;
@@ -134,6 +139,7 @@ let
         "slv5S5R1" = _slv5S5R1;
         "124kpt81" = _124kpt81;
         "GNCsIzvT" = _GNCsIzvT;
+        "z9h9bheE" = _z9h9bheE;
         "fabric-1.21.11" = _5umGTxgL;
         "fabric-1.21.1" = _g1zhiLWR;
         "fabric-26.1" = _jWNxL8Nn;
@@ -141,7 +147,7 @@ let
         "fabric-26.1.2" = _jWNxL8Nn;
         "fabric-26.2" = _slv5S5R1;
         "fabric-26.3" = _124kpt81;
-        "fabric-26.4" = _GNCsIzvT;
+        "fabric-26.4" = _z9h9bheE;
         "pkg-1.0.0" = _mWeIiI3e;
         "pkg-1.1.0" = _pDGPpPVt;
         "pkg-1.1.1" = _xKV8JiBJ;
@@ -164,7 +170,8 @@ let
         "pkg-v1.5.0+26.2" = _slv5S5R1;
         "pkg-v1.5.0+26.3" = _124kpt81;
         "pkg-v1.5.0+26.4" = _GNCsIzvT;
-        "default" = _GNCsIzvT;
+        "pkg-1.5.1+26.4" = _z9h9bheE;
+        "default" = _z9h9bheE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "soul-link-speedrun";

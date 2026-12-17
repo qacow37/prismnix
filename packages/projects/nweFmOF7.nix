@@ -281,6 +281,21 @@ let
             "file" = "chineseweapons-neoforge-1.21.1-1.2.3.1.jar";
             "hash" = "sha512-NuBuvHL83zdEhxEl/642tgL6ePJkuUtFSKDQRBGJMmOoTppnydU/UIN0qba4mR6sEbrRMqbbmiuaESBoezfyvQ==";
         };
+        _fkZuSRjP = {
+            "id" = "fkZuSRjP";
+            "file" = "chineseweapons-fabric-1.20.1-1.2.3.2.jar";
+            "hash" = "sha512-HC03yO/qed9YSMs0cCP0GZBqY2tEmjqZYcUybOWR6yBMmmOMA9coPbWDPow5MiLEm1gESjdI4M28KYzoMuoK5w==";
+        };
+        _nblC8CZm = {
+            "id" = "nblC8CZm";
+            "file" = "chineseweapons-forge-1.20.1-1.2.3.2.jar";
+            "hash" = "sha512-Ojfnvyd0jQy0lh6D5UbI0D5Fcq5VCr61h5PlmvO3hUiQrXhPA0FI5GQxQui8riDDHXadS11itwbieSwgCSLRxQ==";
+        };
+        _zoSAi1qT = {
+            "id" = "zoSAi1qT";
+            "file" = "chineseweapons-neoforge-1.21.1-1.2.3.2.jar";
+            "hash" = "sha512-hNv+ikxBcT1ewSQje1EWsAo6iX6QANRS6/zCSGJbgLDC4cI3hX4BpQbXqVLwSid4OaJ9aKFbRz0gzuCdN86tPg==";
+        };
     in {
         "9JqPS1Pe" = _9JqPS1Pe;
         "yCfL1XNC" = _yCfL1XNC;
@@ -338,7 +353,10 @@ let
         "ZGJZsXau" = _ZGJZsXau;
         "ZyEECOGJ" = _ZyEECOGJ;
         "MLMdeTXD" = _MLMdeTXD;
-        "forge-1.20.1" = _ZyEECOGJ;
+        "fkZuSRjP" = _fkZuSRjP;
+        "nblC8CZm" = _nblC8CZm;
+        "zoSAi1qT" = _zoSAi1qT;
+        "forge-1.20.1" = _nblC8CZm;
         "forge-1.20.2" = _7JlMSPpN;
         "forge-1.20.3" = _7JlMSPpN;
         "forge-1.20.4" = _7JlMSPpN;
@@ -348,12 +366,12 @@ let
         "forge-1.19.2" = _Vlk7igVp;
         "forge-1.19.3" = _Vlk7igVp;
         "forge-1.19.4" = _Vlk7igVp;
-        "neoforge-1.21.1" = _MLMdeTXD;
+        "neoforge-1.21.1" = _zoSAi1qT;
         "neoforge-1.20.1" = _sPX7O97J;
         "neoforge-26.1.2" = _Ju9J6CUG;
         "neoforge-26.1.1" = _Ju9J6CUG;
         "neoforge-26.1" = _Ju9J6CUG;
-        "fabric-1.20.1" = _ZGJZsXau;
+        "fabric-1.20.1" = _fkZuSRjP;
         "fabric-1.21.1" = _Is6Nw4U7;
         "fabric-26.1.2" = _sZ64VgYk;
         "fabric-26.1.1" = _sZ64VgYk;
@@ -385,7 +403,8 @@ let
         "pkg-1.2.2.2" = _DOzGxbNd;
         "pkg-1.2.3" = _ojSacmgB;
         "pkg-1.2.3.1" = _MLMdeTXD;
-        "default" = _MLMdeTXD;
+        "pkg-1.2.3.2" = _zoSAi1qT;
+        "default" = _zoSAi1qT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chinese-weapons";

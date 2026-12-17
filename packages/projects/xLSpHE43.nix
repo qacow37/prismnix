@@ -211,6 +211,16 @@ let
             "file" = "enchantmentinsights-v26.3.0-mc26.3.x+fabric.jar";
             "hash" = "sha512-xB/OHDRROvAw3vpMauX5F6EKIEHih1P+vxVE/lrDPLY0xa3Txs0a1egdqGfDHQLT1+b4tG4Q5NG6iGjxxffw+w==";
         };
+        _O82HsRkK = {
+            "id" = "O82HsRkK";
+            "file" = "enchantmentinsights-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-72tqXNPx5V1Q1zdXbdl8LZFGx40BGC717dkbUF5ApQEcabp24qORMG3ZUj03bEMIdi2ZmTm587VPD+7kceQbBA==";
+        };
+        _UL1l8qHW = {
+            "id" = "UL1l8qHW";
+            "file" = "enchantmentinsights-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-sOZBsO+xxbHhMTCHza2MDantKJPJhzWkHLQmjXuGv3L0o8eDtqWIupwtHQwFVa1m/aXee2vgFGdcPXv1vUw+5A==";
+        };
     in {
         "mIpPKNvC" = _mIpPKNvC;
         "EpYkaKqE" = _EpYkaKqE;
@@ -254,6 +264,8 @@ let
         "Rx7r3kk9" = _Rx7r3kk9;
         "YnU4wYuF" = _YnU4wYuF;
         "y8IuwWv2" = _y8IuwWv2;
+        "O82HsRkK" = _O82HsRkK;
+        "UL1l8qHW" = _UL1l8qHW;
         "fabric-1.21.8" = _mIpPKNvC;
         "fabric-1.21.10" = _NcBeg5HX;
         "fabric-1.21.11" = _RDTXBhBP;
@@ -263,6 +275,7 @@ let
         "fabric-1.21.1" = _D7bxQmgQ;
         "fabric-26.2" = _P8CPaUO3;
         "fabric-26.3" = _y8IuwWv2;
+        "fabric-26.4" = _O82HsRkK;
         "neoforge-1.21.8" = _EpYkaKqE;
         "neoforge-1.21.10" = _BBcd8lID;
         "neoforge-1.21.11" = _gsbJS9Ds;
@@ -272,6 +285,7 @@ let
         "neoforge-1.21.1" = _WpxqM4fh;
         "neoforge-26.2" = _Rx7r3kk9;
         "neoforge-26.3" = _YnU4wYuF;
+        "neoforge-26.4" = _UL1l8qHW;
         "pkg-v21.8.1-1.21.8-Fabric" = _mIpPKNvC;
         "pkg-v21.8.1-1.21.8-NeoForge" = _EpYkaKqE;
         "pkg-21.10.0" = _UfM1JDe5;
@@ -294,7 +308,8 @@ let
         "pkg-26.1.3" = _UsP8KcZq;
         "pkg-26.2.3" = _Rx7r3kk9;
         "pkg-26.3.0" = _y8IuwWv2;
-        "default" = _y8IuwWv2;
+        "pkg-26.4.0" = _UL1l8qHW;
+        "default" = _UL1l8qHW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-insights";

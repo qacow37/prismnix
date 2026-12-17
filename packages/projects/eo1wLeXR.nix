@@ -106,6 +106,11 @@ let
             "file" = "chestcavity-2.17.2.1.jar";
             "hash" = "sha512-RkvYic6Q9RL09uQT6o3U179L1wQNi8puXb3z9SWr4MIQB1MXvqjd2XqM9RDVB+YaW+lnepHBHVJu8NettxpeUA==";
         };
+        _5jgudXta = {
+            "id" = "5jgudXta";
+            "file" = "chestcavity-2.19.0+1.21.1.jar";
+            "hash" = "sha512-D51/X1Tt/uktw1Zz28W3l+ECBHA0X/S3T/NGZtIpun8vzZhE6K0kyMH6mvEXVb3B9ztq0EoZryc6+e4btcNLcA==";
+        };
     in {
         "Qv8GgNSz" = _Qv8GgNSz;
         "NL19MMpW" = _NL19MMpW;
@@ -128,6 +133,7 @@ let
         "rtvJdDF9" = _rtvJdDF9;
         "VYSW5MUj" = _VYSW5MUj;
         "RvWplXMs" = _RvWplXMs;
+        "5jgudXta" = _5jgudXta;
         "fabric-1.16.1" = _NL19MMpW;
         "fabric-1.16.2" = _NwhGzLD7;
         "fabric-1.16.3" = _NwhGzLD7;
@@ -138,6 +144,17 @@ let
         "fabric-1.19.2" = _PjVXDaR6;
         "fabric-1.20" = _RvWplXMs;
         "fabric-1.20.1" = _RvWplXMs;
+        "fabric-1.21.11" = _5jgudXta;
+        "fabric-1.21.10" = _5jgudXta;
+        "fabric-1.21.9" = _5jgudXta;
+        "fabric-1.21.8" = _5jgudXta;
+        "fabric-1.21.7" = _5jgudXta;
+        "fabric-1.21.6" = _5jgudXta;
+        "fabric-1.21.5" = _5jgudXta;
+        "fabric-1.21.4" = _5jgudXta;
+        "fabric-1.21.3" = _5jgudXta;
+        "fabric-1.21.2" = _5jgudXta;
+        "fabric-1.21.1" = _5jgudXta;
         "pkg-v2.3.0" = _Qv8GgNSz;
         "pkg-v2.4.0" = _NL19MMpW;
         "pkg-v2.4.1" = _Yfo6tuWP;
@@ -159,7 +176,8 @@ let
         "pkg-2.17.1" = _rtvJdDF9;
         "pkg-2.17.2" = _VYSW5MUj;
         "pkg-2.17.2.1" = _RvWplXMs;
-        "default" = _RvWplXMs;
+        "pkg-2.19.0+1.21.1" = _5jgudXta;
+        "default" = _5jgudXta;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chest-cavity";

@@ -211,6 +211,11 @@ let
             "file" = "zmatcomp-1.1.5+26.3.jar";
             "hash" = "sha512-TByE8EnnuXMWi182EemhZwH6w62yfgBDlAR2wztwfndS19nmBP7676H45TBWD3Wshu8chbx58ttubdbXj18fzA==";
         };
+        _fbmSR2nG = {
+            "id" = "fbmSR2nG";
+            "file" = "zmatcomp-1.1.6+26.3.jar";
+            "hash" = "sha512-EE2CpGiQeO+L3IXuA2Tw5oq7EHTi8hIQK1OuF1V0NAq6E5E55phgs1LWK9wcGNAwgHYjDdFv7H2hXx/3gpe1nw==";
+        };
     in {
         "7F3abIdS" = _7F3abIdS;
         "Zr0ApzKp" = _Zr0ApzKp;
@@ -254,6 +259,7 @@ let
         "vNRe0XYF" = _vNRe0XYF;
         "leHh7bGQ" = _leHh7bGQ;
         "DkIySDTO" = _DkIySDTO;
+        "fbmSR2nG" = _fbmSR2nG;
         "fabric-26.3-snapshot-7" = _7F3abIdS;
         "fabric-26.3-snapshot-10" = _Zr0ApzKp;
         "fabric-26.3-pre-1" = _QZtbkhs5;
@@ -263,7 +269,7 @@ let
         "fabric-26.3-rc-1" = _y3wizjJQ;
         "fabric-26.3-rc-2" = _vOxjr89g;
         "fabric-26.3-rc-3" = _9374bs9S;
-        "fabric-26.3" = _DkIySDTO;
+        "fabric-26.3" = _fbmSR2nG;
         "fabric-26.1-rc-1" = _phIg6cLe;
         "fabric-26.1-rc-2" = _phIg6cLe;
         "fabric-26.1-rc-3" = _phIg6cLe;
@@ -287,7 +293,7 @@ let
         "quilt-26.3-rc-1" = _y3wizjJQ;
         "quilt-26.3-rc-2" = _vOxjr89g;
         "quilt-26.3-rc-3" = _9374bs9S;
-        "quilt-26.3" = _DkIySDTO;
+        "quilt-26.3" = _fbmSR2nG;
         "quilt-26.1-rc-1" = _phIg6cLe;
         "quilt-26.1-rc-2" = _phIg6cLe;
         "quilt-26.1-rc-3" = _phIg6cLe;
@@ -344,7 +350,8 @@ let
         "pkg-1.1.3+1.21.9" = _vNRe0XYF;
         "pkg-1.1.4+26.3" = _leHh7bGQ;
         "pkg-1.1.5+26.3" = _DkIySDTO;
-        "default" = _DkIySDTO;
+        "pkg-1.1.6+26.3" = _fbmSR2nG;
+        "default" = _fbmSR2nG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zmaterial-rule-compiler";

@@ -101,6 +101,16 @@ let
             "file" = "sealife-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-NCmty1I8UDKhUNiqbIvuuiVprR04Qq4pHJnPyZ1v+6jsvYJydffm1/rbLuvk7hqKiJg8yRWVoPFJ/g0uxg87Hw==";
         };
+        _ZwAXu2ji = {
+            "id" = "ZwAXu2ji";
+            "file" = "sealife-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-A0gYCnHna6yUhvyy63iokgDDuNoJeEBYypo7dj9tYNEjOo0fpt0pY34hdRrUg6+RiH4OZZHus39S6Rx9lzgtgg==";
+        };
+        _Hj6eG3nF = {
+            "id" = "Hj6eG3nF";
+            "file" = "sealife-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-DpUcR/8UFhnEqj23xz7O1RtumwVhlKF8YwbBMRjw7Ii6iVsCH3H5Iy92dugiqioD+CYqjgHYx6OSG7e6D6kXdQ==";
+        };
     in {
         "z8ofO1V5" = _z8ofO1V5;
         "d9bsrHSK" = _d9bsrHSK;
@@ -122,6 +132,8 @@ let
         "lWzitsEC" = _lWzitsEC;
         "7w1aet11" = _7w1aet11;
         "PDVJH9c3" = _PDVJH9c3;
+        "ZwAXu2ji" = _ZwAXu2ji;
+        "Hj6eG3nF" = _Hj6eG3nF;
         "neoforge-1.21.10" = _ffsC8we8;
         "neoforge-1.21.8" = _opnhbE4t;
         "neoforge-1.21.5" = _F0Ofw609;
@@ -132,6 +144,7 @@ let
         "neoforge-1.21.1" = _dSNJ1iNb;
         "neoforge-26.2" = _mjQd5wfb;
         "neoforge-26.3" = _PDVJH9c3;
+        "neoforge-26.4" = _Hj6eG3nF;
         "fabric-1.21.10" = _ObYYge6I;
         "fabric-1.21.8" = _6HGRsIyB;
         "fabric-1.21.5" = _3zPOdMcO;
@@ -142,6 +155,7 @@ let
         "fabric-1.21.1" = _NT5Ov2UN;
         "fabric-26.2" = _lWzitsEC;
         "fabric-26.3" = _7w1aet11;
+        "fabric-26.4" = _ZwAXu2ji;
         "pkg-21.10.0" = _d9bsrHSK;
         "pkg-v21.8.0-1.21.8-Fabric" = _6HGRsIyB;
         "pkg-v21.8.0-1.21.8-NeoForge" = _opnhbE4t;
@@ -154,7 +168,8 @@ let
         "pkg-21.1.0" = _dSNJ1iNb;
         "pkg-26.2.0" = _lWzitsEC;
         "pkg-26.3.0" = _PDVJH9c3;
-        "default" = _PDVJH9c3;
+        "pkg-26.4.0" = _Hj6eG3nF;
+        "default" = _Hj6eG3nF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "new-sea-life";

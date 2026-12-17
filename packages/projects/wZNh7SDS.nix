@@ -96,6 +96,11 @@ let
             "file" = "smoothhud-1.3.2-1.21.6+.jar";
             "hash" = "sha512-j3L9o9XqyoOCGSr+x63IlNjxIG/zHYHzIkyS2JuCWn6YQWjnBsNUysFYmJyl/BFipRg8f1EfwXwPN2W9iSghoA==";
         };
+        _8wGZf6qK = {
+            "id" = "8wGZf6qK";
+            "file" = "smoothhud-1.3.2-26.4.jar";
+            "hash" = "sha512-sJNPN3riah5y2/2s1DkLW5fW4zJ6Ym3Vxz8r11ZCoLm9hgxfxJWlGYqfHLul9XxCfVL97OVlMK3YdqmqOdJ+Zg==";
+        };
     in {
         "e4CBuMyt" = _e4CBuMyt;
         "JZhbr4eK" = _JZhbr4eK;
@@ -116,6 +121,7 @@ let
         "Rag2hYWd" = _Rag2hYWd;
         "VFGGCxCf" = _VFGGCxCf;
         "XN9Bvs98" = _XN9Bvs98;
+        "8wGZf6qK" = _8wGZf6qK;
         "fabric-1.21" = _e4CBuMyt;
         "fabric-1.21.1" = _e4CBuMyt;
         "fabric-1.21.2" = _cc0IOAGT;
@@ -133,13 +139,14 @@ let
         "fabric-26.1.2" = _VFGGCxCf;
         "fabric-26.2" = _Rag2hYWd;
         "fabric-26.3" = _Myk2y9jC;
+        "fabric-26.4" = _8wGZf6qK;
         "pkg-1.0" = _e4CBuMyt;
         "pkg-1.1" = _JZhbr4eK;
         "pkg-1.2" = _9bwYllvw;
         "pkg-1.3" = _m8F4aW8J;
         "pkg-1.3.1" = _xkovtNCz;
-        "pkg-1.3.2" = _XN9Bvs98;
-        "default" = _XN9Bvs98;
+        "pkg-1.3.2" = _8wGZf6qK;
+        "default" = _8wGZf6qK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-hud";

@@ -406,6 +406,26 @@ let
             "file" = "Glassential-renewed-1.21.1-3.4.8.jar";
             "hash" = "sha512-vVi3/alaGsKLSAXsO89/XvbedtOh9WJP3NLen/7CggzdwjivoxkgglxVb2a2MBnG70/GxgwRt02NgVMMs7ePGA==";
         };
+        _xdFZ4BdF = {
+            "id" = "xdFZ4BdF";
+            "file" = "Glassential-renewed-26.1.2-5.0.4.jar";
+            "hash" = "sha512-InLoLpACxEP6M6AGCtuzaMeWaVwypabDgMomFNnPVR72R9PzKyF6BZZOCsjU323b4YXa55vlIAu8UUpUEcMArg==";
+        };
+        _Y6I6e8gu = {
+            "id" = "Y6I6e8gu";
+            "file" = "Glassential-renewed-26.2-5.1.4.jar";
+            "hash" = "sha512-RctO1E0RtoEpiwvBaW1l7vZ25yiifeXiLB9QOqJHkWF49TxGjhr7azaaNpXjXrs1ww6ytydgtgZJr+PnHq4LwQ==";
+        };
+        _qGFNhsY9 = {
+            "id" = "qGFNhsY9";
+            "file" = "Glassential-renewed-26.3-5.2.3.jar";
+            "hash" = "sha512-uiNa1Pgf8yNbWtqktQx8JY9dEynGQjJouAaqEj0q3BNkwMEgCQL5g1ChA3pxfIJMZyuwGpkZYTZOZaHSFZrY6Q==";
+        };
+        _84qt0oz7 = {
+            "id" = "84qt0oz7";
+            "file" = "Glassential-renewed-26.4-5.3.0.jar";
+            "hash" = "sha512-zTqdPFVyLaK9iHm/o0DQjv6fxfQHmzQr1qCT+wBIME4Dp00orxeKIGiQroO72MoEIjVUba+5P3ivNHJ2Zlw6gw==";
+        };
     in {
         "999aBDxl" = _999aBDxl;
         "oyr3KRJM" = _oyr3KRJM;
@@ -488,6 +508,10 @@ let
         "mcSrIznp" = _mcSrIznp;
         "wiA9jbUy" = _wiA9jbUy;
         "zDAEz0a0" = _zDAEz0a0;
+        "xdFZ4BdF" = _xdFZ4BdF;
+        "Y6I6e8gu" = _Y6I6e8gu;
+        "qGFNhsY9" = _qGFNhsY9;
+        "84qt0oz7" = _84qt0oz7;
         "forge-1.20.1" = _OUSroj0z;
         "forge-1.20.2" = _oyr3KRJM;
         "forge-1.20.4" = _nvLUkd4o;
@@ -502,9 +526,10 @@ let
         "neoforge-1.21.4" = _ZdmKqZ7M;
         "neoforge-1.21.5" = _M8rfyaP3;
         "neoforge-1.21.11" = _qK8To6Uo;
-        "neoforge-26.1.2" = _S50SNzuh;
-        "neoforge-26.2" = _ul7oqB1K;
-        "neoforge-26.3" = _wiA9jbUy;
+        "neoforge-26.1.2" = _xdFZ4BdF;
+        "neoforge-26.2" = _Y6I6e8gu;
+        "neoforge-26.3" = _qGFNhsY9;
+        "neoforge-26.4" = _84qt0oz7;
         "pkg-1.20.1-1.3.0" = _999aBDxl;
         "pkg-1.20.2-1.3.0" = _oyr3KRJM;
         "pkg-1.20.1-1.4.0" = _SKaEaVHS;
@@ -557,7 +582,11 @@ let
         "pkg-5.2.0" = _mcSrIznp;
         "pkg-5.2.1" = _wiA9jbUy;
         "pkg-3.4.8" = _zDAEz0a0;
-        "default" = _zDAEz0a0;
+        "pkg-5.0.4" = _xdFZ4BdF;
+        "pkg-5.1.4" = _Y6I6e8gu;
+        "pkg-5.2.3" = _qGFNhsY9;
+        "pkg-5.3.0" = _84qt0oz7;
+        "default" = _84qt0oz7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glassential-renewed";

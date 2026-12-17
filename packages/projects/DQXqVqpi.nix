@@ -126,6 +126,11 @@ let
             "file" = "campfire_creations-1.0.2-for-neoforge-26.4.jar";
             "hash" = "sha512-mpj8z8WvKItcDvUYCl3mXKVi4S1CXwUiboAu5oQwGvIh6LmrpbFB8JwyBOmAG1z6JHf2NIyqZfCv0uMIg3Dzjg==";
         };
+        _UKFuwPxt = {
+            "id" = "UKFuwPxt";
+            "file" = "campfirecreations-1.0.2-for-fabric-26.4.jar";
+            "hash" = "sha512-SylzAwnCiHcrnV09NfyJfUdk3L5OLnEhXreuVSoiuZhKLL9Z3TLH09c5LkHkLurkkpuBCo8jjF+euvQZqwX9rg==";
+        };
     in {
         "xxSGu2Ki" = _xxSGu2Ki;
         "5eI9YFfj" = _5eI9YFfj;
@@ -152,6 +157,7 @@ let
         "nYFfr9ru" = _nYFfr9ru;
         "SJBit8yU" = _SJBit8yU;
         "UKOBNNqH" = _UKOBNNqH;
+        "UKFuwPxt" = _UKFuwPxt;
         "forge-1.20.1" = _xxSGu2Ki;
         "forge-1.18.2" = _64RcCbXC;
         "forge-1.16.5" = _FRmISCwU;
@@ -177,9 +183,10 @@ let
         "fabric-26.1.2" = _Bi1QUURq;
         "fabric-26.2" = _83IVN7O4;
         "fabric-26.3" = _lee7IoPv;
+        "fabric-26.4" = _UKFuwPxt;
         "pkg-1.0.1" = _SJBit8yU;
-        "pkg-1.0.2" = _UKOBNNqH;
-        "default" = _UKOBNNqH;
+        "pkg-1.0.2" = _UKFuwPxt;
+        "default" = _UKFuwPxt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "campfire-creations";

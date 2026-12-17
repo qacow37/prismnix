@@ -121,6 +121,11 @@ let
             "file" = "ChristmasSeason-Fabric-2.8.0.jar";
             "hash" = "sha512-dZGXnsm3YQppi1z5v8yryBANJZELGW2Hx8B+LQluEhLeybMXRlIBU9QqRe5ZZwSUgzgvWaDd8bjwJT5SMFuRMg==";
         };
+        _7CK0KvLG = {
+            "id" = "7CK0KvLG";
+            "file" = "ChristmasSeason-Fabric-2.8.0+26.4.jar";
+            "hash" = "sha512-/VwzaIH4xH3g0/BTEbe2xo2DKi8ZOtPRarK6aOIC9IfbAdzQcKoOwq+yievTsDHQHLMrf87rQ0wAyYeu60ngrA==";
+        };
     in {
         "A7JOSTuX" = _A7JOSTuX;
         "zhkRmkii" = _zhkRmkii;
@@ -146,6 +151,7 @@ let
         "XkEiIwqR" = _XkEiIwqR;
         "Uf5F5nYa" = _Uf5F5nYa;
         "J34O8O2K" = _J34O8O2K;
+        "7CK0KvLG" = _7CK0KvLG;
         "paper-1.21" = _uvoKGZQ8;
         "paper-1.21.1" = _uvoKGZQ8;
         "paper-1.21.2" = _uvoKGZQ8;
@@ -213,7 +219,9 @@ let
         "folia-26.3" = _Uf5F5nYa;
         "folia-26.4" = _Uf5F5nYa;
         "fabric-26.3" = _J34O8O2K;
+        "fabric-26.4" = _7CK0KvLG;
         "quilt-26.3" = _J34O8O2K;
+        "quilt-26.4" = _7CK0KvLG;
         "pkg-1.2.2" = _A7JOSTuX;
         "pkg-1.2.3" = _zhkRmkii;
         "pkg-1.2.4" = _UVIW5iFB;
@@ -234,7 +242,8 @@ let
         "pkg-2.7.0" = _cUTko6Ww;
         "pkg-2.7.1" = _XkEiIwqR;
         "pkg-2.8.0" = _J34O8O2K;
-        "default" = _J34O8O2K;
+        "pkg-2.8.0+26.4" = _7CK0KvLG;
+        "default" = _7CK0KvLG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "christmas-season";

@@ -101,6 +101,16 @@ let
             "file" = "mcwregionsunexplored-1.18.2-1.6.jar";
             "hash" = "sha512-R9yzzyYejqzxyFCDbEJeccHQYglvrTBCUjXuWJQzcVS3ExUwYcRD7uNzrHwWFGGJlSAlg4mEqXL8oOxpsOGNmw==";
         };
+        _5DJzVG64 = {
+            "id" = "5DJzVG64";
+            "file" = "mcwregionsunexplored-fabric-26.1.2-1.6.jar";
+            "hash" = "sha512-i1FU1e9er2QJTiJCvrcgoonSurkJQAxZaQQHL2TDrKTTkths1v+fGnkwtJGxDoCk0hY7e6ttHKhdEToZU7J5FA==";
+        };
+        _vjfgNLW6 = {
+            "id" = "vjfgNLW6";
+            "file" = "mcwregionsunexplored-neoforge-26.1.2-1.6.jar";
+            "hash" = "sha512-TPshPiGd03i2ZXri+vQDrO3goKG5a0jNqA+wHqJEeWXqM9EwnTAF1F3wMN66qjv+V0fy67fQW789yH6aVZMhbg==";
+        };
     in {
         "UyMw95K8" = _UyMw95K8;
         "xacGCPH5" = _xacGCPH5;
@@ -122,6 +132,8 @@ let
         "R8RLaeA9" = _R8RLaeA9;
         "HQB2zZKR" = _HQB2zZKR;
         "6mwoZ5tG" = _6mwoZ5tG;
+        "5DJzVG64" = _5DJzVG64;
+        "vjfgNLW6" = _vjfgNLW6;
         "forge-1.18.2" = _6mwoZ5tG;
         "forge-1.19.2" = _HQB2zZKR;
         "forge-1.19.3" = _hBiBTkoJ;
@@ -133,7 +145,9 @@ let
         "fabric-1.19.4" = _QcNmPXeK;
         "fabric-1.20.1" = _2ePDU1IY;
         "fabric-1.21.1" = _Ix71AuRF;
+        "fabric-26.1.2" = _5DJzVG64;
         "neoforge-1.21.1" = _wPxadWot;
+        "neoforge-26.1.2" = _vjfgNLW6;
         "pkg-1.18.2-1.5" = _UyMw95K8;
         "pkg-1.19.2-1.5" = _wJA9Thbk;
         "pkg-1.19.3-1.5" = _ge85C484;
@@ -144,7 +158,8 @@ let
         "pkg-1.19.3-1.6" = _hBiBTkoJ;
         "pkg-1.19.2-1.6" = _HQB2zZKR;
         "pkg-1.18.2-1.6" = _6mwoZ5tG;
-        "default" = _6mwoZ5tG;
+        "pkg-26.1.2-1.6" = _vjfgNLW6;
+        "default" = _vjfgNLW6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "macaws-regions-unexplored";

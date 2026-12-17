@@ -1456,6 +1456,11 @@ let
             "file" = "ears-thermite-2.2.1-d.jar";
             "hash" = "sha512-17ujX49JMMFzFaW0pZqRxsgDdzjdqIZSiCrYIb6I8Rm6F5CGYc1IxvVHrzUhl3E+L/Io3QkgOQXCwMN2TqHTHg==";
         };
+        _2KWSrKBe = {
+            "id" = "2KWSrKBe";
+            "file" = "ears-kelvin-2.2.1-d.jar";
+            "hash" = "sha512-of+a1aLg4qEBoDxUQT5YvnkCOd1l/AzrPYOIeJsnvoHrxfhXoaj+Y8RatEWhSebAdLoo3+i4hx8YQT382SxbAw==";
+        };
     in {
         "lpXZo5cT" = _lpXZo5cT;
         "DNxeOyU0" = _DNxeOyU0;
@@ -1748,6 +1753,7 @@ let
         "GEdE12fk" = _GEdE12fk;
         "MWdkKcnk" = _MWdkKcnk;
         "Tdfeeflh" = _Tdfeeflh;
+        "2KWSrKBe" = _2KWSrKBe;
         "fabric-1.8.9" = _MOD19itX;
         "fabric-1.14" = _DxJ3658N;
         "fabric-1.14.1" = _DxJ3658N;
@@ -1813,6 +1819,7 @@ let
         "fabric-26.3-pre-1" = _rNlfQOYe;
         "fabric-26.3-pre-2" = _MWdkKcnk;
         "fabric-26.3" = _Tdfeeflh;
+        "fabric-26.4" = _2KWSrKBe;
         "java-agent-1.2.5" = _ItUS3Avu;
         "java-agent-b1.7.3" = _OuaRfhcF;
         "java-agent-1.3.2" = _ItUS3Avu;
@@ -1936,6 +1943,7 @@ let
         "neoforge-26.3-pre-1" = _rNlfQOYe;
         "neoforge-26.3-pre-2" = _MWdkKcnk;
         "neoforge-26.3" = _Tdfeeflh;
+        "neoforge-26.4" = _2KWSrKBe;
         "babric-b1.7.3" = _e84truih;
         "modloader-1.2.5" = _ItUS3Avu;
         "modloader-1.3.2" = _ItUS3Avu;
@@ -2241,7 +2249,8 @@ let
         "pkg-2.2.1-c+strife" = _GEdE12fk;
         "pkg-2.2.1-c+thermite" = _MWdkKcnk;
         "pkg-2.2.1-d+thermite" = _Tdfeeflh;
-        "default" = _Tdfeeflh;
+        "pkg-2.2.1-d+kelvin" = _2KWSrKBe;
+        "default" = _2KWSrKBe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ears";

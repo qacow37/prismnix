@@ -336,6 +336,16 @@ let
             "file" = "thief-neoforge-26.3-1.2.8.jar";
             "hash" = "sha512-VP7auDytogKb2xjBWK/FQUj8TIfb8BBPMJ4mi6xCj9P/3yeOrBBI+Z9ESs2Vvh5uJ++26AYsBAQk+2nJbJdmrg==";
         };
+        _5kkbr9xA = {
+            "id" = "5kkbr9xA";
+            "file" = "thief-neoforge-26.4-1.2.8.jar";
+            "hash" = "sha512-5zksvJyhUMU/G0h0BNyhBR44xhi5L9yWQhvaGtNY32Fo2fx5Ng5tUT4aBN2e54FMr0n9ZW04dUNz/rTT17/9RA==";
+        };
+        _aeF1J2HY = {
+            "id" = "aeF1J2HY";
+            "file" = "thief-fabric-26.4-1.2.8.jar";
+            "hash" = "sha512-/Voqj18iTRqnoG2G5NBsSxVc6Sl2gb+AGW835Swja3j73TbBxbmPTrsCaUyFP9BY+anJgWdTSCox2nQFw/8lKA==";
+        };
     in {
         "nGIkDTDE" = _nGIkDTDE;
         "w5xNhaYy" = _w5xNhaYy;
@@ -404,6 +414,8 @@ let
         "LQmIWfeP" = _LQmIWfeP;
         "X4QKUusu" = _X4QKUusu;
         "lvqObo8F" = _lvqObo8F;
+        "5kkbr9xA" = _5kkbr9xA;
+        "aeF1J2HY" = _aeF1J2HY;
         "neoforge-1.21.1" = _ktolTeGZ;
         "neoforge-1.21.4" = _rVEXzYbS;
         "neoforge-1.21.5" = _nManVBqi;
@@ -415,6 +427,7 @@ let
         "neoforge-26.1.2" = _4sVfc8OZ;
         "neoforge-26.2" = _iXBHqiNr;
         "neoforge-26.3" = _lvqObo8F;
+        "neoforge-26.4" = _5kkbr9xA;
         "fabric-1.21.1" = _7F0mIm4c;
         "fabric-1.20.1" = _FBFWMR4U;
         "fabric-1.21.4" = _ffia1xkc;
@@ -427,6 +440,7 @@ let
         "fabric-26.1.2" = _eOViVa8x;
         "fabric-26.2" = _wzKtGbI9;
         "fabric-26.3" = _X4QKUusu;
+        "fabric-26.4" = _aeF1J2HY;
         "forge-1.20.1" = _pGdGIjkP;
         "quilt-1.20.1" = _FBFWMR4U;
         "pkg-1.0.0" = _vU8sgkRd;
@@ -444,8 +458,8 @@ let
         "pkg-1.2.5" = _nBJwljOR;
         "pkg-1.2.6" = _Oo4CDF3i;
         "pkg-1.2.7" = _X4QKUusu;
-        "pkg-1.2.8" = _lvqObo8F;
-        "default" = _lvqObo8F;
+        "pkg-1.2.8" = _aeF1J2HY;
+        "default" = _aeF1J2HY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thief";

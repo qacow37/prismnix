@@ -81,6 +81,31 @@ let
             "file" = "OAmP-1.21.1-V3.jar";
             "hash" = "sha512-DvmtdIyMAavExy84dMR0Hp2HwRQJMQkvppOjuRX9XiQZKfORjUVote9KSEH6Gy4cwEh0ydS8RHnlndoiG0DGRA==";
         };
+        _B0WPzwsQ = {
+            "id" = "B0WPzwsQ";
+            "file" = "OAmP-1.12.2-V4.jar";
+            "hash" = "sha512-GdjGnIc0pEHD09t3g2wZ6CpFEGx6DDg3g3/LyLL1UUf0fI2Zt4uw8oOp/+KrmuYKaRsTRh2jxWI+zHgszoSong==";
+        };
+        _3WUIKYL7 = {
+            "id" = "3WUIKYL7";
+            "file" = "OAmP-1.16.5-V4.jar";
+            "hash" = "sha512-Z7fDNa0hf0lxTaQcURI7IO2zMqKfHbm9GRdI9Ho2EPIAXL234AlOsdNxM6FHBj6yBmA3Wj46Savi5v2warHlow==";
+        };
+        _a1xwSM6A = {
+            "id" = "a1xwSM6A";
+            "file" = "OAmP-1.18.2-V4.jar";
+            "hash" = "sha512-h1bGTL37iRsuwLSXf+YAZTDJIoKHmtDJyGQxMpXpg9FPDIbMapy7ipGwQpsEPHKufX2gxwQq5CR98qXPKrg+ew==";
+        };
+        _GUXmBzly = {
+            "id" = "GUXmBzly";
+            "file" = "OAmP-1.20.1-V4.jar";
+            "hash" = "sha512-vW4APOzTN4CrZc5P5HJkGSb23hm9kytjzryFl9f5f9ER87cdntT6gVZFjJ4lfk/rqSPPt21Zuk0GJNOJ1MZSNQ==";
+        };
+        _dmBg0Nwy = {
+            "id" = "dmBg0Nwy";
+            "file" = "OAmP-1.21.1-V4.jar";
+            "hash" = "sha512-DDz0Wyfb5lNjuJD5ZeO2p3qJj9afNBn/wn0czZS9HjQXWjqJyokbKorAe+jPuqfzY3QzL288oxUu7T6yAseWYg==";
+        };
     in {
         "mgVXYB9B" = _mgVXYB9B;
         "eO6vyd6l" = _eO6vyd6l;
@@ -98,16 +123,22 @@ let
         "nLfhQNmd" = _nLfhQNmd;
         "Er1webCv" = _Er1webCv;
         "F2B1z5an" = _F2B1z5an;
-        "forge-1.12.2" = _oJPFbqJR;
-        "forge-1.16.5" = _ZRgU8k04;
-        "forge-1.18.2" = _N82W9Nxk;
+        "B0WPzwsQ" = _B0WPzwsQ;
+        "3WUIKYL7" = _3WUIKYL7;
+        "a1xwSM6A" = _a1xwSM6A;
+        "GUXmBzly" = _GUXmBzly;
+        "dmBg0Nwy" = _dmBg0Nwy;
+        "forge-1.12.2" = _B0WPzwsQ;
+        "forge-1.16.5" = _3WUIKYL7;
+        "forge-1.18.2" = _a1xwSM6A;
         "forge-1.19.2" = _nLfhQNmd;
-        "forge-1.20.1" = _Er1webCv;
-        "neoforge-1.21.1" = _F2B1z5an;
+        "forge-1.20.1" = _GUXmBzly;
+        "neoforge-1.21.1" = _dmBg0Nwy;
         "pkg-OAmP-V1" = _GspwI9za;
         "pkg-OAmP-V2" = _TDXAh7T9;
         "pkg-OAmP-V3" = _F2B1z5an;
-        "default" = _F2B1z5an;
+        "pkg-OAmP-V4" = _dmBg0Nwy;
+        "default" = _dmBg0Nwy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-vehicles-official-automobile-pack";

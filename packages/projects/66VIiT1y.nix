@@ -316,6 +316,16 @@ let
             "file" = "universalbonemeal-v26.3.1-mc26.3.x+fabric.jar";
             "hash" = "sha512-pChqlPyLYsCTVlhYpWTHa0nlBGvziUqKcvKXuUgnwAv97tCjDiJOXwWNzE8rJiP4GugV2cxH30/QOQp9+/RSAg==";
         };
+        _AYkVOFek = {
+            "id" = "AYkVOFek";
+            "file" = "universalbonemeal-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-MH3TEX290aKSCrfU8pDdxnLSxlNDt+tUtCcJiXh60COlhq8IRsNT3SI0xL68vVH2dJ3HG3pwy6IqC7znmTO/tw==";
+        };
+        _rIUsbMYV = {
+            "id" = "rIUsbMYV";
+            "file" = "universalbonemeal-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-kNIvUwgh8pdZpvKWiZ/U9D7hnN/x+U6+a6CyQ6CE1A40Xi8hUQqipYRb1G6SInoIx1w0ZNIlMNZpNnlh+4jvag==";
+        };
     in {
         "smmFyvzR" = _smmFyvzR;
         "8uQv8Tvu" = _8uQv8Tvu;
@@ -380,6 +390,8 @@ let
         "LeYC1anz" = _LeYC1anz;
         "uiF1k0NV" = _uiF1k0NV;
         "ikcuA9Cf" = _ikcuA9Cf;
+        "AYkVOFek" = _AYkVOFek;
+        "rIUsbMYV" = _rIUsbMYV;
         "forge-1.19" = _240sWFba;
         "forge-1.19.1" = _uuvhNgzJ;
         "forge-1.19.2" = _uuvhNgzJ;
@@ -414,6 +426,7 @@ let
         "fabric-26.1.2" = _wuGuZd3d;
         "fabric-26.2" = _DBr4XW76;
         "fabric-26.3" = _ikcuA9Cf;
+        "fabric-26.4" = _AYkVOFek;
         "neoforge-1.20.4" = _IoEv8x7w;
         "neoforge-1.21" = _X18P3NAh;
         "neoforge-1.21.1" = _5g9aZDW0;
@@ -431,6 +444,7 @@ let
         "neoforge-26.1.2" = _HYSsFTfE;
         "neoforge-26.2" = _jyUayu3e;
         "neoforge-26.3" = _uiF1k0NV;
+        "neoforge-26.4" = _rIUsbMYV;
         "pkg-v4.0.0-1.19-Forge" = _smmFyvzR;
         "pkg-v4.0.0-1.19-Fabric" = _8uQv8Tvu;
         "pkg-v4.0.1-1.19-Forge" = _240sWFba;
@@ -487,7 +501,8 @@ let
         "pkg-26.2.0" = _DBr4XW76;
         "pkg-26.3.0" = _LeYC1anz;
         "pkg-26.3.1" = _ikcuA9Cf;
-        "default" = _ikcuA9Cf;
+        "pkg-26.4.0" = _rIUsbMYV;
+        "default" = _rIUsbMYV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "universal-bone-meal";

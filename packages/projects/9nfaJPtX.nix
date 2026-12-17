@@ -126,6 +126,21 @@ let
             "file" = "irons_lib-26.1.2-2.4.0.jar";
             "hash" = "sha512-lRsTwy9Q43dqA0O13oD8VsNTHkrW7ZWQowFRjAF7og/J9JPyjoyJNYyu2RWmdD2NziHMYmX85qEq0BpXw31nOw==";
         };
+        _uj5RMnom = {
+            "id" = "uj5RMnom";
+            "file" = "irons_lib-1.20.1-2.5.0.jar";
+            "hash" = "sha512-shRtOyOFF7ikJzWwChZ3Xh3fvXZQ+Jhz2L5kYqgRu+r2zWSohaC3ACREhX3CD/KBzmH9pfAk7JoArgstk0QezQ==";
+        };
+        _UhUo5Pkj = {
+            "id" = "UhUo5Pkj";
+            "file" = "irons_lib-1.21.1-2.5.0.jar";
+            "hash" = "sha512-OKPKQ9QFbl2AvlSJMEm+9tNBivS2An6Ugz4qPOy66EHc/ndZfpkEe53TNMm2xaOJi1YUZuTlmPtZqD3H00uj7g==";
+        };
+        _YaLDMXYq = {
+            "id" = "YaLDMXYq";
+            "file" = "irons_lib-26.1.2-2.5.0.jar";
+            "hash" = "sha512-/qoz9uPGaQmq4AW4lBegkVWVWTSzpj3/PuGrJfDXi4EF49ItQkpWMZLmvm/ntGVmzdcsGpp1Q17ofaeUs9FOvA==";
+        };
     in {
         "8OL8fkBr" = _8OL8fkBr;
         "HtBJ3Dmt" = _HtBJ3Dmt;
@@ -152,9 +167,12 @@ let
         "GxKHQobH" = _GxKHQobH;
         "26w23ufT" = _26w23ufT;
         "YNGow24p" = _YNGow24p;
-        "forge-1.20.1" = _GxKHQobH;
-        "neoforge-1.21.1" = _26w23ufT;
-        "neoforge-26.1.2" = _YNGow24p;
+        "uj5RMnom" = _uj5RMnom;
+        "UhUo5Pkj" = _UhUo5Pkj;
+        "YaLDMXYq" = _YaLDMXYq;
+        "forge-1.20.1" = _uj5RMnom;
+        "neoforge-1.21.1" = _UhUo5Pkj;
+        "neoforge-26.1.2" = _YaLDMXYq;
         "pkg-1.20.1-1.0.0" = _8OL8fkBr;
         "pkg-1.21.1-1.0.0" = _HtBJ3Dmt;
         "pkg-1.20.1-1.0.1" = _cDcVfrkg;
@@ -180,7 +198,10 @@ let
         "pkg-1.20.1-2.4.0" = _GxKHQobH;
         "pkg-1.21.1-2.4.0" = _26w23ufT;
         "pkg-26.1.2-2.4.0" = _YNGow24p;
-        "default" = _YNGow24p;
+        "pkg-1.20.1-2.5.0" = _uj5RMnom;
+        "pkg-1.21.1-2.5.0" = _UhUo5Pkj;
+        "pkg-26.1.2-2.5.0" = _YaLDMXYq;
+        "default" = _YaLDMXYq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "irons-lib";

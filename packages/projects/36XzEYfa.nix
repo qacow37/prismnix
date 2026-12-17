@@ -1391,6 +1391,16 @@ let
             "file" = "buildbetter-0.10.0+26.3-neoforge.jar";
             "hash" = "sha512-XSwgVu1ogEcG8icwzZ//ZBd8LFouX++g9oD4gGJeQlqiuiY2yJCJoy+JxauwstTZS60qBzW5ZP1CNZw7gkTmmA==";
         };
+        _prk9EBXQ = {
+            "id" = "prk9EBXQ";
+            "file" = "buildbetter-0.10.0+26.4-fabric.jar";
+            "hash" = "sha512-kVKIHo5JRyX798/wBfbubghx/BFfQFDx6XCtBsl+Wb2zwhZsdI2Rx0U3hxrhO0AVtrD+nzWcPyzdyEIc0Bvh9w==";
+        };
+        _VZR9oNkI = {
+            "id" = "VZR9oNkI";
+            "file" = "buildbetter-0.10.0+26.4-neoforge.jar";
+            "hash" = "sha512-VIiZqMYzBGEi0PVJ6gJXqB25GBto2XRPv0vS4LFeLEeiFSMk03gMSCZoupkDd7073Tc09MMlZryhcYEfj69Qtw==";
+        };
     in {
         "nQxJDqHp" = _nQxJDqHp;
         "oQ1M3oIf" = _oQ1M3oIf;
@@ -1670,6 +1680,8 @@ let
         "vwUwsuUA" = _vwUwsuUA;
         "dmJ0E8pw" = _dmJ0E8pw;
         "ScoLa6i9" = _ScoLa6i9;
+        "prk9EBXQ" = _prk9EBXQ;
+        "VZR9oNkI" = _VZR9oNkI;
         "fabric-1.21.11" = _80KQexkT;
         "fabric-1.21.1" = _S2jOe7sO;
         "fabric-1.21.2" = _UaJjt3MJ;
@@ -1686,6 +1698,7 @@ let
         "fabric-26.1.2" = _pJkqJUbZ;
         "fabric-26.2" = _UbswakEP;
         "fabric-26.3" = _76hL8IQl;
+        "fabric-26.4" = _prk9EBXQ;
         "neoforge-1.21.11" = _4aIMnfRH;
         "neoforge-1.21.1" = _Mbg9MLPA;
         "neoforge-1.21.2" = _662VsTV1;
@@ -1702,6 +1715,7 @@ let
         "neoforge-26.1.2" = _vwUwsuUA;
         "neoforge-26.2" = _dmJ0E8pw;
         "neoforge-26.3" = _ScoLa6i9;
+        "neoforge-26.4" = _VZR9oNkI;
         "pkg-v0.2.0-fabric" = _nQxJDqHp;
         "pkg-v0.2.0-neoforge" = _oQ1M3oIf;
         "pkg-v0.3.1-neoforge" = _ozBTqY7B;
@@ -1980,7 +1994,9 @@ let
         "pkg-v0.10.0-neoforge-26.1.2" = _vwUwsuUA;
         "pkg-v0.10.0-neoforge-26.2" = _dmJ0E8pw;
         "pkg-v0.10.0-neoforge-26.3" = _ScoLa6i9;
-        "default" = _ScoLa6i9;
+        "pkg-v0.10.0-fabric-26.4" = _prk9EBXQ;
+        "pkg-v0.10.0-neoforge-26.4" = _VZR9oNkI;
+        "default" = _VZR9oNkI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "build-better";

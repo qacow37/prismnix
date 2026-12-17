@@ -736,6 +736,16 @@ let
             "file" = "timcore-fabric-1.8.4-1.38.0.jar";
             "hash" = "sha512-5SBqLifhdojNnKjUFNZ4Vnxky9d7NsDbB2ZCqr3c5RiAngUt3takAv54PX19OIxacyApmkBcDYfXRkgIOCTWSg==";
         };
+        _XG1FQZgC = {
+            "id" = "XG1FQZgC";
+            "file" = "timcore-neoforge-1.8.4-1.38.1.jar";
+            "hash" = "sha512-K3FF9OlvEocel0PH/8bMC3nmhM7IzqoZTkM6wXlf45zmt57NitVBXgfEDIgndN9YVMxlRPaCGXD1W2yR+LePig==";
+        };
+        _S7h2evzC = {
+            "id" = "S7h2evzC";
+            "file" = "timcore-fabric-1.8.4-1.38.1.jar";
+            "hash" = "sha512-Z5CtKOIdRkhlzvcNq/I9ZvkiFwLz/v0uMdpBbUNC3WBMVX4ChNfMxvA6dzZ/9fRpPjr+yYonHnoCU2bLVF12fQ==";
+        };
     in {
         "UqZT88sJ" = _UqZT88sJ;
         "JiaI4MDg" = _JiaI4MDg;
@@ -884,8 +894,10 @@ let
         "vOWAfstB" = _vOWAfstB;
         "MVq7YYup" = _MVq7YYup;
         "zeMnK5yC" = _zeMnK5yC;
-        "fabric-1.21.1" = _zeMnK5yC;
-        "neoforge-1.21.1" = _MVq7YYup;
+        "XG1FQZgC" = _XG1FQZgC;
+        "S7h2evzC" = _S7h2evzC;
+        "fabric-1.21.1" = _S7h2evzC;
+        "neoforge-1.21.1" = _XG1FQZgC;
         "pkg-1.6.1-fabric-1.1.0" = _UqZT88sJ;
         "pkg-1.6.1-neoforge-1.1.0" = _JiaI4MDg;
         "pkg-1.6.1-neoforge-1.2.0" = _kKvmnKcc;
@@ -1033,7 +1045,9 @@ let
         "pkg-1.8.4-fabric-1.37.0" = _vOWAfstB;
         "pkg-1.8.4-neoforge-1.38.0" = _MVq7YYup;
         "pkg-1.8.4-fabric-1.38.0" = _zeMnK5yC;
-        "default" = _zeMnK5yC;
+        "pkg-1.8.4-neoforge-1.38.1" = _XG1FQZgC;
+        "pkg-1.8.4-fabric-1.38.1" = _S7h2evzC;
+        "default" = _S7h2evzC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-tim-core";

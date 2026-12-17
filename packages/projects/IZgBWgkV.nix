@@ -1131,6 +1131,66 @@ let
             "file" = "improved-more-biomes-5.0.jar";
             "hash" = "sha512-Zo1c74KU8VV06wP6NZh5QYbhAR8p/8HEjiTnc+dPA122sD3IJUIv7D5KEFAVguS9yqkkd77upv3qANB9A1Yi/w==";
         };
+        _yL0GKCOB = {
+            "id" = "yL0GKCOB";
+            "file" = "More Biomes 26.4.zip";
+            "hash" = "sha512-EQ+QFx1+SdA/8gxfYP05JhPvQqiUG/wMFsVUpz5CF1AdPLD709C6CLNwoEzvrS0+sKcP4cZbJmxAJtZ/IvKGJw==";
+        };
+        _2NRXzO93 = {
+            "id" = "2NRXzO93";
+            "file" = "improved-more-biomes-5.1.jar";
+            "hash" = "sha512-31aEReLk9WzDvubPdH6vVLH/xTk5ETSSSLZXs3gbRLAVF4nqRkNJpT92Z/kEsunO3nV4SU97sBTmnDmnWLW7yA==";
+        };
+        _w36puM99 = {
+            "id" = "w36puM99";
+            "file" = "More Biomes 26.4.zip";
+            "hash" = "sha512-8iR8YNz7HQwQBV+D2h3UpE1Ek1pyeIe7V5gu2Yr4GT3KbjopEcwoBdnP4BHMG1Q+TDNtcpO9ite+/unCRDKLAA==";
+        };
+        _lv8UNjg9 = {
+            "id" = "lv8UNjg9";
+            "file" = "improved-more-biomes-5.2.jar";
+            "hash" = "sha512-+/wsw0CRb/AW/78D/FtK2RgQn6mNeXe1DDfFMklDVG1oWkdxfEKcKz6Gz82rLDrc3WqEzXNv61a+djV38xTeTA==";
+        };
+        _faSPlGJq = {
+            "id" = "faSPlGJq";
+            "file" = "More Biomes 26.4.zip";
+            "hash" = "sha512-AeOPFeTNvsLLi73Sot1VYeugl5CGArXK9YtMSBbga/6S8r+5QcBtUGBqBQxVIBTca02ye+yD5DiLOIRK/2NlPg==";
+        };
+        _yRIaYmYO = {
+            "id" = "yRIaYmYO";
+            "file" = "improved-more-biomes-5.3.jar";
+            "hash" = "sha512-yeC8cSUNuEaiD90/arDeIcFTVUhLn4IYJuuu7J2cudAbxidHuNNuvE6NxeBM6XTrj36oMnZjeNtcZvIYKetYHA==";
+        };
+        _MnZPI9Ow = {
+            "id" = "MnZPI9Ow";
+            "file" = "More Biomes 26.4.zip";
+            "hash" = "sha512-2DgeWHCizWM95RBuP6A5+EObnJD1heibIhS8GyXyGPylf2u4rtuVMCfMuAUFz7DItjDoS7qSL26x1pPg7GqlWA==";
+        };
+        _fF4A26uR = {
+            "id" = "fF4A26uR";
+            "file" = "improved-more-biomes-5.4.jar";
+            "hash" = "sha512-BvrYIw8ZzeNQOKJSJu4kk1P91LeDq8sQGjQTnTWm65Lo4wydcH3y6a8zFASGuS3Y7t1BF+a2MjigOpLDUwL5DQ==";
+        };
+        _DOoLztaE = {
+            "id" = "DOoLztaE";
+            "file" = "More Biomes 26.4.zip";
+            "hash" = "sha512-+NrZxiJnPuDs2A6RA/1mQI8Y+ufZQ2qkzpAzZ+qGtgL+vxbhtv9bWAurCMKzh1BppHKJzAJLd69ikmrnPakZAQ==";
+        };
+        _Z9ELQyCx = {
+            "id" = "Z9ELQyCx";
+            "file" = "improved-more-biomes-5.5.jar";
+            "hash" = "sha512-ECK0c4MnLppHdjOB9lqc3CCBP5Meo0X1W+Np6jhnM05bJY0PCfH/qq6mPtGk0iFPXPn8zkqVPsqOBg5WNymOQQ==";
+        };
+        _l5sjQWJb = {
+            "id" = "l5sjQWJb";
+            "file" = "More Biomes 26.4.zip";
+            "hash" = "sha512-QJ+IZEu0rcnWdtKC46W8oMOJiPCbLogZs7QFi7XflVPzxxpVlMiM3HQq7QgpphOFoKni6vQ+jdED5VmMSVVS0A==";
+        };
+        _JlYC5DN6 = {
+            "id" = "JlYC5DN6";
+            "file" = "improved-more-biomes-5.6.jar";
+            "hash" = "sha512-4nh7qSoWS0skJNsf7yhuHVKzwNrEsGFhdajUZ5Tv7Sqo2QkZQLzRLyMGTNEjBmoHK3DnP6KSVgn/fjZN8hVhpA==";
+        };
     in {
         "mQ88LtY0" = _mQ88LtY0;
         "b35SeP0f" = _b35SeP0f;
@@ -1358,6 +1418,18 @@ let
         "IdnoYqcN" = _IdnoYqcN;
         "36JaTZ3z" = _36JaTZ3z;
         "daEIZFQk" = _daEIZFQk;
+        "yL0GKCOB" = _yL0GKCOB;
+        "2NRXzO93" = _2NRXzO93;
+        "w36puM99" = _w36puM99;
+        "lv8UNjg9" = _lv8UNjg9;
+        "faSPlGJq" = _faSPlGJq;
+        "yRIaYmYO" = _yRIaYmYO;
+        "MnZPI9Ow" = _MnZPI9Ow;
+        "fF4A26uR" = _fF4A26uR;
+        "DOoLztaE" = _DOoLztaE;
+        "Z9ELQyCx" = _Z9ELQyCx;
+        "l5sjQWJb" = _l5sjQWJb;
+        "JlYC5DN6" = _JlYC5DN6;
         "datapack-1.21.5" = _bkYNgBeG;
         "datapack-1.21.6" = _bkYNgBeG;
         "datapack-1.21.7" = _bkYNgBeG;
@@ -1397,7 +1469,7 @@ let
         "datapack-26.4-snapshot-10" = _SYhY16eR;
         "datapack-26.4-rc-1" = _zJ4xvGep;
         "datapack-26.4-pre-2" = _avNn3HZO;
-        "datapack-26.4" = _36JaTZ3z;
+        "datapack-26.4" = _l5sjQWJb;
         "fabric-1.21.4" = _D9Kzs0m4;
         "fabric-1.21.5" = _J69JcAmg;
         "fabric-1.21.6" = _J69JcAmg;
@@ -1437,7 +1509,7 @@ let
         "fabric-26.4-snapshot-10" = _s3itRTap;
         "fabric-26.4-rc-1" = _D6zUGIiy;
         "fabric-26.4-pre-2" = _ZOqEBAOC;
-        "fabric-26.4" = _daEIZFQk;
+        "fabric-26.4" = _JlYC5DN6;
         "forge-1.21.4" = _D9Kzs0m4;
         "forge-1.21.5" = _J69JcAmg;
         "forge-1.21.6" = _J69JcAmg;
@@ -1477,7 +1549,7 @@ let
         "forge-26.4-snapshot-10" = _s3itRTap;
         "forge-26.4-rc-1" = _D6zUGIiy;
         "forge-26.4-pre-2" = _ZOqEBAOC;
-        "forge-26.4" = _daEIZFQk;
+        "forge-26.4" = _JlYC5DN6;
         "neoforge-1.21.4" = _D9Kzs0m4;
         "neoforge-1.21.5" = _J69JcAmg;
         "neoforge-1.21.6" = _J69JcAmg;
@@ -1517,7 +1589,7 @@ let
         "neoforge-26.4-snapshot-10" = _s3itRTap;
         "neoforge-26.4-rc-1" = _D6zUGIiy;
         "neoforge-26.4-pre-2" = _ZOqEBAOC;
-        "neoforge-26.4" = _daEIZFQk;
+        "neoforge-26.4" = _JlYC5DN6;
         "quilt-1.21.4" = _D9Kzs0m4;
         "quilt-1.21.5" = _J69JcAmg;
         "quilt-1.21.6" = _J69JcAmg;
@@ -1557,7 +1629,7 @@ let
         "quilt-26.4-snapshot-10" = _s3itRTap;
         "quilt-26.4-rc-1" = _D6zUGIiy;
         "quilt-26.4-pre-2" = _ZOqEBAOC;
-        "quilt-26.4" = _daEIZFQk;
+        "quilt-26.4" = _JlYC5DN6;
         "pkg-1.1" = _mQ88LtY0;
         "pkg-1.0" = _b35SeP0f;
         "pkg-1.0+mod" = _D9Kzs0m4;
@@ -1732,7 +1804,19 @@ let
         "pkg-4.9.1+mod" = _IdnoYqcN;
         "pkg-5.0" = _36JaTZ3z;
         "pkg-5.0+mod" = _daEIZFQk;
-        "default" = _daEIZFQk;
+        "pkg-5.1" = _yL0GKCOB;
+        "pkg-5.1+mod" = _2NRXzO93;
+        "pkg-5.2" = _w36puM99;
+        "pkg-5.2+mod" = _lv8UNjg9;
+        "pkg-5.3" = _faSPlGJq;
+        "pkg-5.3+mod" = _yRIaYmYO;
+        "pkg-5.4" = _MnZPI9Ow;
+        "pkg-5.4+mod" = _fF4A26uR;
+        "pkg-5.5" = _DOoLztaE;
+        "pkg-5.5+mod" = _Z9ELQyCx;
+        "pkg-5.6" = _l5sjQWJb;
+        "pkg-5.6+mod" = _JlYC5DN6;
+        "default" = _JlYC5DN6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "improved-more-biomes";

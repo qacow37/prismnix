@@ -191,6 +191,46 @@ let
             "file" = "DuperAutoWalk-0.2.0+1.21.11-neoforge.jar";
             "hash" = "sha512-s56SScxD6Rhuoe9Q1QfvSVXuZA316PS5wgjtDco2wn31eg8GzyAHN+Dkcc51EYSbZ4HaGjXJiros5hlUJqikMA==";
         };
+        _P2NJaN22 = {
+            "id" = "P2NJaN22";
+            "file" = "DuperAutoWalk-0.3.0+26.1.2-fabric.jar";
+            "hash" = "sha512-meTWfUycT61WrNHpdhru0sOAwk5J++uOm9c4CTBoil3bOLGq/9pA3Hr1abX9on3SfCECIoR3WhbdOP0uoh4S9Q==";
+        };
+        _Mx9JGfyL = {
+            "id" = "Mx9JGfyL";
+            "file" = "DuperAutoWalk-0.3.0+26.1.2-neoforge.jar";
+            "hash" = "sha512-uc8/krpVKF0aNyrRISSYod7sw2SuB7JMBu1aW2hJUBDAmA/THEVxCc3NCtOKSYVdqI521kXG0BjuPuc/PsyGww==";
+        };
+        _3gTIRWGU = {
+            "id" = "3gTIRWGU";
+            "file" = "DuperAutoWalk-0.3.0+26.2-fabric.jar";
+            "hash" = "sha512-YfEDMsndI5ee97h+TXvblUGfwyGIA8J2eAmNc6l7a4sFc3EoZvlkq9L6oWMQ0mzj9wyg8AIokljG/whXEkpodQ==";
+        };
+        _u4lzgcPY = {
+            "id" = "u4lzgcPY";
+            "file" = "DuperAutoWalk-0.3.0+26.2-neoforge.jar";
+            "hash" = "sha512-Yy0Qmpk0RgXI5p5p/eSCUUspPodrTkJvN33YmNVHOsVOSXPeg01ZVb80nwCqg73pQB6YKBOQU1eO4IVZBlqPZA==";
+        };
+        _gmr96r3B = {
+            "id" = "gmr96r3B";
+            "file" = "DuperAutoWalk-0.3.0+26.3-fabric.jar";
+            "hash" = "sha512-BCXw67bEknj3csDAuhPwaxeg4wwynLBpYbpApUeZ3/0q8m3VFAQOpKUougXLbCe4qtInSgoANUzyil9kAnggxA==";
+        };
+        _2LN6dQnu = {
+            "id" = "2LN6dQnu";
+            "file" = "DuperAutoWalk-0.3.0+26.3-neoforge.jar";
+            "hash" = "sha512-Q+LJCbDuwpBMGphRCQiKUaLJ21B6LzXUdkNirEdaKqtEs1CKWLOJkFYQW45JJ+b9R5w6ZSoVkAsJ5ucra1yfeQ==";
+        };
+        _5fWlJato = {
+            "id" = "5fWlJato";
+            "file" = "DuperAutoWalk-0.3.0+26.4-fabric.jar";
+            "hash" = "sha512-jtVAiut88O1pUwlJ8HwY6LZ0WW8R80wTzRyPIDjhVplxYSoOcla+fzAPRhWmLv5D2IzzFDiTk47xe8L3MxI1HA==";
+        };
+        _EJ0oQJb5 = {
+            "id" = "EJ0oQJb5";
+            "file" = "DuperAutoWalk-0.3.0+26.4-neoforge.jar";
+            "hash" = "sha512-BkG6v5xZwcQxQjlrfemQMtOPv4EN2Zwc4R1wnXEa/SDyhnNU6o7AYrzYZFGdDwNI08ShAFjpGVyzgoAmHy13Mg==";
+        };
     in {
         "L702X9Qt" = _L702X9Qt;
         "pxUXFLaI" = _pxUXFLaI;
@@ -230,6 +270,14 @@ let
         "g6sZOqjW" = _g6sZOqjW;
         "TNqWIVqh" = _TNqWIVqh;
         "CY0UV7Tc" = _CY0UV7Tc;
+        "P2NJaN22" = _P2NJaN22;
+        "Mx9JGfyL" = _Mx9JGfyL;
+        "3gTIRWGU" = _3gTIRWGU;
+        "u4lzgcPY" = _u4lzgcPY;
+        "gmr96r3B" = _gmr96r3B;
+        "2LN6dQnu" = _2LN6dQnu;
+        "5fWlJato" = _5fWlJato;
+        "EJ0oQJb5" = _EJ0oQJb5;
         "fabric-1.21" = _DZEOE4lZ;
         "fabric-1.21.1" = _DZEOE4lZ;
         "fabric-1.12.1" = _sBiZMsWp;
@@ -243,6 +291,12 @@ let
         "fabric-1.21.9" = _pgv0OQ7t;
         "fabric-1.21.10" = _pgv0OQ7t;
         "fabric-1.21.11" = _LrtP60zu;
+        "fabric-26.1.2" = _P2NJaN22;
+        "fabric-26.1.1" = _P2NJaN22;
+        "fabric-26.1" = _P2NJaN22;
+        "fabric-26.2" = _3gTIRWGU;
+        "fabric-26.3" = _gmr96r3B;
+        "fabric-26.4" = _5fWlJato;
         "neoforge-1.21" = _fkOhSzSt;
         "neoforge-1.21.1" = _fkOhSzSt;
         "neoforge-1.21.2" = _IG1YENAQ;
@@ -255,6 +309,12 @@ let
         "neoforge-1.21.9" = _TNqWIVqh;
         "neoforge-1.21.10" = _TNqWIVqh;
         "neoforge-1.21.11" = _CY0UV7Tc;
+        "neoforge-26.1.2" = _Mx9JGfyL;
+        "neoforge-26.1.1" = _Mx9JGfyL;
+        "neoforge-26.1" = _Mx9JGfyL;
+        "neoforge-26.2" = _u4lzgcPY;
+        "neoforge-26.3" = _2LN6dQnu;
+        "neoforge-26.4" = _EJ0oQJb5;
         "pkg-0.1.0" = _L702X9Qt;
         "pkg-0.1.1" = _pxUXFLaI;
         "pkg-0.1.2" = _7zoxhl9U;
@@ -292,7 +352,11 @@ let
         "pkg-0.2.0+1.21.8-NeoForge" = _g6sZOqjW;
         "pkg-0.2.0+1.21.9-NeoForge" = _TNqWIVqh;
         "pkg-0.2.0+1.21.11-NeoForge" = _CY0UV7Tc;
-        "default" = _CY0UV7Tc;
+        "pkg-0.3.0+26.1.2" = _Mx9JGfyL;
+        "pkg-0.3.0+26.2" = _u4lzgcPY;
+        "pkg-0.3.0+26.3" = _2LN6dQnu;
+        "pkg-0.3.0+26.4" = _EJ0oQJb5;
+        "default" = _EJ0oQJb5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autowalker";

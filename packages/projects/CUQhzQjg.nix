@@ -361,6 +361,16 @@ let
             "file" = "enderzoology-v26.3.1-mc26.3.x+fabric.jar";
             "hash" = "sha512-onymMrqiN353Hk4vtVk9pfqoF6KZzOvUHZMktoLDd11hezjOS1fFqwfWAsqbvbgJ5SFJvWZ+PUVZT0/jGTepKQ==";
         };
+        _jLvstTQK = {
+            "id" = "jLvstTQK";
+            "file" = "enderzoology-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-QbNc8PRpkpFj/EPMmw6gIpL141Fjn+CX7MsjEeDzBjNxvFrpoF+xsC7HFt9D2QxWdlciyig7tGjfQ7htUl1aLA==";
+        };
+        _LZJ2zPvm = {
+            "id" = "LZJ2zPvm";
+            "file" = "enderzoology-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-Qnq/1GnW782Mz6QN/KYggoExUQMT1qP65HKkjfgsRKwxJRvlQUejsDhWNYH965tNHrV62Gl1vetce/U1EYJsMg==";
+        };
     in {
         "r9d0OlEa" = _r9d0OlEa;
         "FSi8DhqD" = _FSi8DhqD;
@@ -434,6 +444,8 @@ let
         "OT1xVWfF" = _OT1xVWfF;
         "3xD32sMJ" = _3xD32sMJ;
         "bMq6DjAa" = _bMq6DjAa;
+        "jLvstTQK" = _jLvstTQK;
+        "LZJ2zPvm" = _LZJ2zPvm;
         "forge-1.19.2" = _6IraqXK6;
         "forge-1.19.3" = _3twQFwYi;
         "forge-1.19.4" = _uwOE3NS5;
@@ -460,6 +472,7 @@ let
         "fabric-26.1.2" = _XBuMd0Yd;
         "fabric-26.2" = _ZH7vZ3hL;
         "fabric-26.3" = _bMq6DjAa;
+        "fabric-26.4" = _jLvstTQK;
         "neoforge-1.20.4" = _eSEFYkgD;
         "neoforge-1.21.1" = _OR1IjCku;
         "neoforge-1.21.3" = _oJIvsVGk;
@@ -475,6 +488,7 @@ let
         "neoforge-26.1.2" = _M2gvL6w0;
         "neoforge-26.2" = _CpDX6kHE;
         "neoforge-26.3" = _3xD32sMJ;
+        "neoforge-26.4" = _LZJ2zPvm;
         "pkg-v4.0.0-1.19.2-Forge" = _r9d0OlEa;
         "pkg-v4.0.0-1.19.2-Fabric" = _FSi8DhqD;
         "pkg-v4.0.1-1.19.2-Fabric" = _12an9I3R;
@@ -540,7 +554,8 @@ let
         "pkg-26.2.0" = _CpDX6kHE;
         "pkg-26.3.0" = _OT1xVWfF;
         "pkg-26.3.1" = _bMq6DjAa;
-        "default" = _bMq6DjAa;
+        "pkg-26.4.0" = _LZJ2zPvm;
+        "default" = _LZJ2zPvm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ender-zoology";

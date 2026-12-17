@@ -186,6 +186,11 @@ let
             "file" = "Greyscale.zip";
             "hash" = "sha512-EMCKW/47xQwV/wP1Cx2zYLJXorCPwNANYu+iDjPIv0RAddb+mnedkNpI3MdMkduAzKa8v4AmB9hbstquUJM70Q==";
         };
+        _8AeU4cpK = {
+            "id" = "8AeU4cpK";
+            "file" = "Greyscale.zip";
+            "hash" = "sha512-HkudMhmM63kfDay4ABgbsNn1ZjTR6Zy8cIJ51nfeEw0nr2XjWixjZ5XJ8QLWfQTGZykPKIHj0SEBzWk27Om/1w==";
+        };
     in {
         "OomY544t" = _OomY544t;
         "mbySNoFW" = _mbySNoFW;
@@ -224,6 +229,7 @@ let
         "FtfX4p6d" = _FtfX4p6d;
         "CFXDpkLP" = _CFXDpkLP;
         "CyY9qF7c" = _CyY9qF7c;
+        "8AeU4cpK" = _8AeU4cpK;
         "minecraft-1.19" = _mbySNoFW;
         "minecraft-1.19.1" = _mbySNoFW;
         "minecraft-1.19.2" = _mbySNoFW;
@@ -314,6 +320,7 @@ let
         "minecraft-26.4.1-rc-1" = _FtfX4p6d;
         "minecraft-26.4.1-rc-2" = _CFXDpkLP;
         "minecraft-26.4.1-rc-3" = _CyY9qF7c;
+        "minecraft-26.4.1-rc-4" = _8AeU4cpK;
         "pkg-1.0" = _OomY544t;
         "pkg-1.1" = _mbySNoFW;
         "pkg-1.2" = _uPHhFzcr;
@@ -350,7 +357,8 @@ let
         "pkg-26.4.1-rc-1" = _FtfX4p6d;
         "pkg-26.4.1-rc-2" = _CFXDpkLP;
         "pkg-26.4.1-rc-3" = _CyY9qF7c;
-        "default" = _CyY9qF7c;
+        "pkg-26.4.1-rc-4" = _8AeU4cpK;
+        "default" = _8AeU4cpK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "greyscale";

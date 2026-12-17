@@ -356,6 +356,16 @@ let
             "file" = "effectinsights-v26.3.1-mc26.3.x+fabric.jar";
             "hash" = "sha512-PVaniJhoztYTt88gAi4tsJ6wlgCV+v/lTM6TT77/d+TDOu2upmpqJLkDwmpCzVZ3n/zoARPBV8B467JVb7DjbQ==";
         };
+        _elx9rviL = {
+            "id" = "elx9rviL";
+            "file" = "effectinsights-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-e9d/JWof2Mlc3HBMl7gQNvPoW3dI0HwTojJJTWU6Cvr+Dk6Robmp0qg9HANZF/fCIabXE2nkMgh+iPJhyxT6Tg==";
+        };
+        _Rf39JIdx = {
+            "id" = "Rf39JIdx";
+            "file" = "effectinsights-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-bfTLc1QYjMC7USSdv19hJBxKiN1ybOroVXYQnruWD4Z5F00ZXCyuS4WbGdyZNHR9GCuvLO9FCm93xOeGEJOkVw==";
+        };
     in {
         "jNjbjgWj" = _jNjbjgWj;
         "H1ZpwWkT" = _H1ZpwWkT;
@@ -428,6 +438,8 @@ let
         "sDwbiIAn" = _sDwbiIAn;
         "EhmiTi0c" = _EhmiTi0c;
         "GvKsRHna" = _GvKsRHna;
+        "elx9rviL" = _elx9rviL;
+        "Rf39JIdx" = _Rf39JIdx;
         "forge-1.20.1" = _1cLzn1rF;
         "forge-1.18.2" = _Rn4Cpk3l;
         "forge-1.20.4" = _UP0xkHtX;
@@ -449,6 +461,7 @@ let
         "fabric-26.1.2" = _vTVpG6aY;
         "fabric-26.2" = _NTeX5sLz;
         "fabric-26.3" = _GvKsRHna;
+        "fabric-26.4" = _elx9rviL;
         "neoforge-1.20.4" = _2jX7yERK;
         "neoforge-1.21" = _x5OuWpwe;
         "neoforge-1.21.1" = _gKgYWwEQ;
@@ -465,6 +478,7 @@ let
         "neoforge-26.1.2" = _jlrN9LWc;
         "neoforge-26.2" = _eDTHASFy;
         "neoforge-26.3" = _EhmiTi0c;
+        "neoforge-26.4" = _Rf39JIdx;
         "pkg-v8.0.0-1.20.1-Forge" = _jNjbjgWj;
         "pkg-v8.0.0-1.20.1-Fabric" = _H1ZpwWkT;
         "pkg-v8.0.1-1.20.1-Forge" = _pGSnKaN5;
@@ -520,7 +534,8 @@ let
         "pkg-26.2.2" = _NTeX5sLz;
         "pkg-26.3.0" = _sDwbiIAn;
         "pkg-26.3.1" = _GvKsRHna;
-        "default" = _GvKsRHna;
+        "pkg-26.4.0" = _Rf39JIdx;
+        "default" = _Rf39JIdx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "effect-insights";

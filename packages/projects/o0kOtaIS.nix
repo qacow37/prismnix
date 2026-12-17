@@ -1121,6 +1121,16 @@ let
             "file" = "afterburner-0.4.6+26.3-neoforge.jar";
             "hash" = "sha512-bMAlWjGhg86kSiOSfKhEdzNNyFtESvyCyParPze4obsu2FFXlST6GxuD0TMfBL96Nen1Z1RqfbnLtp/rW/xyrA==";
         };
+        _AaP3op8U = {
+            "id" = "AaP3op8U";
+            "file" = "afterburner-0.3.16+1.21.1-forge.jar";
+            "hash" = "sha512-aJ62JpNmBoJ1QijvoB8bcEkQE7fnjIS4vKo+YsJSv8/yQRsZAsmOOAy+nzSRuXTLVCaPbTI3htp4pgusQr3dSg==";
+        };
+        _nXb29SWE = {
+            "id" = "nXb29SWE";
+            "file" = "afterburner-0.4.7+26.4-neoforge.jar";
+            "hash" = "sha512-yv6EoENpz69ySnHrtO/MQvYOUWH97IOG7+PtxP4u8Aq5ssmSgoBCiYftK+n9oaGP4tXB8scVW3Oi4iN4CMpgdw==";
+        };
     in {
         "4B2bZUcN" = _4B2bZUcN;
         "RFyaLxlU" = _RFyaLxlU;
@@ -1346,6 +1356,8 @@ let
         "dCuKlDey" = _dCuKlDey;
         "yCuxnGf5" = _yCuxnGf5;
         "PqtzoJUx" = _PqtzoJUx;
+        "AaP3op8U" = _AaP3op8U;
+        "nXb29SWE" = _nXb29SWE;
         "fabric-1.21.1" = _uPOhmFSO;
         "fabric-1.21.2" = _4B2bZUcN;
         "fabric-1.21.3" = _4B2bZUcN;
@@ -1358,7 +1370,7 @@ let
         "fabric-1.21.10" = _4B2bZUcN;
         "fabric-1.21.11" = _jYM9xwCK;
         "fabric-26.3" = _Lt1m6hki;
-        "forge-1.21.1" = _jgMDoK5h;
+        "forge-1.21.1" = _AaP3op8U;
         "forge-26.3" = _d6pLVp7w;
         "forge-1.21.11" = _BnH1tRBc;
         "forge-26.2" = _3mpzIdPk;
@@ -1371,6 +1383,7 @@ let
         "neoforge-1.21.1" = _UFRflpe7;
         "neoforge-26.3" = _PqtzoJUx;
         "neoforge-1.21.11" = _I5oAoTgl;
+        "neoforge-26.4" = _nXb29SWE;
         "pkg-1.0.0" = _4B2bZUcN;
         "pkg-0.1.26" = _oAOoElQv;
         "pkg-0.1.28" = _tExkgqtX;
@@ -1473,7 +1486,9 @@ let
         "pkg-0.4.4+26.3" = _dCuKlDey;
         "pkg-0.4.5+26.3" = _yCuxnGf5;
         "pkg-0.4.6+26.3" = _PqtzoJUx;
-        "default" = _PqtzoJUx;
+        "pkg-0.3.16+1.21.1" = _AaP3op8U;
+        "pkg-0.4.7+26.4" = _nXb29SWE;
+        "default" = _nXb29SWE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litephysics";

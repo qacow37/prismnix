@@ -111,6 +111,16 @@ let
             "file" = "duckmod-5.0.1.jar";
             "hash" = "sha512-LjkSS3pFrVUpsaYXvGduXq1DArwgHlTRyTpOQV59W8KW39OIsXiChPZUe2DboWF5al8VkuOk85KdpL25+/GyHQ==";
         };
+        _6mUXNiw3 = {
+            "id" = "6mUXNiw3";
+            "file" = "duckmod-6.0.0.jar";
+            "hash" = "sha512-tJC00GBM5uCxeerH5as0SDIPmFT4Ajs5Dff4jdBwGnXNuIE7LZMeefg9pvFQwx+GWt3frDeTWpYTcfYn4OmzBQ==";
+        };
+        _QMehEKsM = {
+            "id" = "QMehEKsM";
+            "file" = "duckmod-6.0.0.jar";
+            "hash" = "sha512-T5qaHucKOR2f5yt7ZeWWKb/+en3IL4Dzf+7I1WusVeMbPHEs3tMm/jOPquEvmGwsjgGTbqBIZfqdLph7h5lM/Q==";
+        };
     in {
         "ikjdSU2P" = _ikjdSU2P;
         "kgKxUcXp" = _kgKxUcXp;
@@ -134,16 +144,20 @@ let
         "U8Ot7JeC" = _U8Ot7JeC;
         "rQkT8ANB" = _rQkT8ANB;
         "lvGmqGkc" = _lvGmqGkc;
+        "6mUXNiw3" = _6mUXNiw3;
+        "QMehEKsM" = _QMehEKsM;
         "fabric-1.21.10" = _1McwAqm6;
         "fabric-1.21.11" = _DnyUytRM;
         "fabric-26.1" = _nHYuTe0m;
         "fabric-26.2" = _zXcRd9SW;
         "fabric-26.3" = _lvGmqGkc;
+        "fabric-26.4" = _6mUXNiw3;
         "neoforge-1.21.10" = _FVUSgqNZ;
         "neoforge-1.21.11" = _xEzHYOc1;
         "neoforge-26.1" = _3F04vy6b;
         "neoforge-26.2" = _ZubMJYYY;
         "neoforge-26.3" = _rQkT8ANB;
+        "neoforge-26.4" = _QMehEKsM;
         "pkg-1.0.0" = _1qHZW4Ft;
         "pkg-2.0.0" = _joZInVzQ;
         "pkg-1.0.1" = _xW7JD0JI;
@@ -157,7 +171,8 @@ let
         "pkg-5.0.0" = _U8Ot7JeC;
         "pkg-5.1.0" = _rQkT8ANB;
         "pkg-5.0.1" = _lvGmqGkc;
-        "default" = _lvGmqGkc;
+        "pkg-6.0.0" = _QMehEKsM;
+        "default" = _QMehEKsM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mcduckmod";

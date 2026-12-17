@@ -196,6 +196,26 @@ let
             "file" = "KotlinMCUI-backend-1.0.0-alpha.21+fabric+1.20.1.jar";
             "hash" = "sha512-8JeEuNbSdfHGpIFs2iGm1DdfDe8+BjT7I63quesA6MsmOFi7/5FTRIP+QR/b3/xaIMJZgvI/EG/z6E58rMyTDg==";
         };
+        _Lvf0WSL9 = {
+            "id" = "Lvf0WSL9";
+            "file" = "KotlinMCUI-backend-1.0.0-alpha.35.1+fabric+26.2.jar";
+            "hash" = "sha512-/tQrNW59uZms7iH+Gmws1KXz1luqMtnf1jbWkb7p/b19IQwK6j+8F3k+Qlfh0xV2pFS4RssdgjB6E7Lg2USKeA==";
+        };
+        _KkJpqbaH = {
+            "id" = "KkJpqbaH";
+            "file" = "KotlinMCUI-backend-1.0.0-alpha.35.1+fabric+1.20.1.jar";
+            "hash" = "sha512-mStstJDG9c8DoAM6E5b5AWELD+TR6IvIZvcQtmtro7INY2DqAxqLJc59YWFr7DblY0BEGlEWyqO4isH8pwHdQA==";
+        };
+        _eX7G8Tfk = {
+            "id" = "eX7G8Tfk";
+            "file" = "KotlinMCUI-backend-1.0.0-alpha.35.1+neo+kff+1.21.1.jar";
+            "hash" = "sha512-+GCbpJeXPTWWVT3NQXY7BzE+ALMifAq/2Ay6CHKz/FfzXLt8CkrjIxRRYRJq5zDNvf9rJaTfy1wFL6FzXCe4Lg==";
+        };
+        _5Ao36eIO = {
+            "id" = "5Ao36eIO";
+            "file" = "KotlinMCUI-backend-1.0.0-alpha.35.1+forge+kff+1.20.1.jar";
+            "hash" = "sha512-DdZ7RraoJ3AqWNzt4b+3HmXNVz0pyMsEleccP8BCjZ+V0TkgB2liq8BkNRvumUOZkyfcWyt5rmwDXfsI28KSVw==";
+        };
     in {
         "djrHpSVW" = _djrHpSVW;
         "8smQbsLP" = _8smQbsLP;
@@ -236,13 +256,17 @@ let
         "8mwthHJu" = _8mwthHJu;
         "hjx71GoT" = _hjx71GoT;
         "EPVyP3Bd" = _EPVyP3Bd;
-        "fabric-1.20.1" = _EPVyP3Bd;
+        "Lvf0WSL9" = _Lvf0WSL9;
+        "KkJpqbaH" = _KkJpqbaH;
+        "eX7G8Tfk" = _eX7G8Tfk;
+        "5Ao36eIO" = _5Ao36eIO;
+        "fabric-1.20.1" = _KkJpqbaH;
         "fabric-26.1" = _g7SXCeIS;
-        "fabric-26.2" = _IgkgxLfu;
+        "fabric-26.2" = _Lvf0WSL9;
         "fabric-1.21.1" = _faZNI7M5;
         "fabric-26.1.2" = _8mwthHJu;
-        "forge-1.20.1" = _OMnNLoCs;
-        "neoforge-1.21.1" = _GymeJquI;
+        "forge-1.20.1" = _5Ao36eIO;
+        "neoforge-1.21.1" = _eX7G8Tfk;
         "pkg-1.0.0-SNAPSHOT" = _djrHpSVW;
         "pkg-1.0.0-alpha.3+fabric+1.20.1" = _8smQbsLP;
         "pkg-1.0.0-alpha.3+forge+1.20.1" = _wh6AI2R7;
@@ -281,7 +305,11 @@ let
         "pkg-1.0.0-alpha.19+fabric+26.1.2" = _8mwthHJu;
         "pkg-1.0.0-alpha.20+fabric+1.20.1" = _hjx71GoT;
         "pkg-1.0.0-alpha.21+fabric+1.20.1" = _EPVyP3Bd;
-        "default" = _EPVyP3Bd;
+        "pkg-1.0.0-alpha.35.1+fabric+26.2" = _Lvf0WSL9;
+        "pkg-1.0.0-alpha.35.1+fabric+1.20.1" = _KkJpqbaH;
+        "pkg-1.0.0-alpha.35.1+neo+kff+1.21.1" = _eX7G8Tfk;
+        "pkg-1.0.0-alpha.35.1+fg+kff+1.20.1" = _5Ao36eIO;
+        "default" = _5Ao36eIO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kotlinmcui-backend";

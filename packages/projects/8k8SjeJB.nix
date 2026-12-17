@@ -161,6 +161,16 @@ let
             "file" = "tacz_turrets-neoforge-4.6.0-1.21.1.jar";
             "hash" = "sha512-lUFDEKF/6ZVlg2aEigXT3WhnoIhYZz0GxF2qI7SCueWpXOwsFQ2ErJDRLa25UxEZ3CHlMVIE6B0XcN5t+hUMnQ==";
         };
+        _11rY3kGo = {
+            "id" = "11rY3kGo";
+            "file" = "tacz_turrets-forge-4.7.0-1.20.1.jar";
+            "hash" = "sha512-+JQZv+vvSMEF3c1vTplAO3SpFIn66416YIJnF+lQ5uKo4woRfn6r6oF1iqr/EcySAi9MmevEMyM7UMpufUwe4A==";
+        };
+        _B7VvsKtw = {
+            "id" = "B7VvsKtw";
+            "file" = "tacz_turrets-neoforge-4.7.0-1.21.1.jar";
+            "hash" = "sha512-0++70EuHzKODfouvMS3/vGOu5xd5Eg9afAXiGxY2jYCA+NXTyOpRfghGIr44N4hNJUW+be5MtIpoTsUYBDsa+A==";
+        };
     in {
         "Jr7OcD41" = _Jr7OcD41;
         "IyYOU04x" = _IyYOU04x;
@@ -194,13 +204,15 @@ let
         "E3gZmVV7" = _E3gZmVV7;
         "bO3dSfCz" = _bO3dSfCz;
         "iITI0HqJ" = _iITI0HqJ;
-        "forge-1.20.1" = _bO3dSfCz;
+        "11rY3kGo" = _11rY3kGo;
+        "B7VvsKtw" = _B7VvsKtw;
+        "forge-1.20.1" = _11rY3kGo;
         "forge-1.20.2" = _tFuhu3A1;
         "forge-1.20.3" = _tFuhu3A1;
         "forge-1.20.4" = _tFuhu3A1;
         "forge-1.20.5" = _tFuhu3A1;
         "forge-1.20.6" = _tFuhu3A1;
-        "neoforge-1.21.1" = _iITI0HqJ;
+        "neoforge-1.21.1" = _B7VvsKtw;
         "pkg-1.0.0" = _Jr7OcD41;
         "pkg-1.0.1" = _IyYOU04x;
         "pkg-1.0.2" = _Dov1O8kL;
@@ -220,7 +232,8 @@ let
         "pkg-4.4.1" = _twlB19oV;
         "pkg-4.5.0" = _E3gZmVV7;
         "pkg-4.6.0" = _iITI0HqJ;
-        "default" = _iITI0HqJ;
+        "pkg-4.7.0" = _B7VvsKtw;
+        "default" = _B7VvsKtw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-turrets";

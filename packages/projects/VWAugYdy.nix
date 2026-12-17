@@ -166,6 +166,21 @@ let
             "file" = "MoreCarpets-fabric-26.3-2.10.0.jar";
             "hash" = "sha512-28pSA9xiKjWK/jzz9kiUt9Es1GfvI4equ915qpzio63gkXnb1xla2ob+soLRajwSjhaVvgpWvKuevSRh8bIoOg==";
         };
+        _SApBciWT = {
+            "id" = "SApBciWT";
+            "file" = "MoreCarpets-forge-26.4-2.10.1.jar";
+            "hash" = "sha512-Q86LGjUtpgKGl2e8gM8OEgFSIaej77Q3zAK/k85BJEfa2lOYgvLXi+D2Qbu6UjTOL1bW2+TdfgGG2EL41J3n/A==";
+        };
+        _SgmPFL4X = {
+            "id" = "SgmPFL4X";
+            "file" = "MoreCarpets-neoforge-26.4-2.10.1.jar";
+            "hash" = "sha512-DOvalBALFUoj42fXEo+hr/QppyJwTnTbbzgLXNl4afcqFpOA3no3n+B3gUAUuhsSP/kmQZq1bHlPTJNDofSzkw==";
+        };
+        _Y2Butv1f = {
+            "id" = "Y2Butv1f";
+            "file" = "MoreCarpets-fabric-26.4-2.10.1.jar";
+            "hash" = "sha512-qu3O+iFAnBj0IVvvJGRqq+igZGdMGTDceXqCqm5MCQfg0VV3zfoHlAr3P57r9yT+SmpWvGPKhAuPSx+eS/XYaQ==";
+        };
     in {
         "y85dYBaz" = _y85dYBaz;
         "n3eqlbH8" = _n3eqlbH8;
@@ -200,6 +215,9 @@ let
         "A7lGp1gf" = _A7lGp1gf;
         "I4SFhk9O" = _I4SFhk9O;
         "BdGFT7Pp" = _BdGFT7Pp;
+        "SApBciWT" = _SApBciWT;
+        "SgmPFL4X" = _SgmPFL4X;
+        "Y2Butv1f" = _Y2Butv1f;
         "fabric-1.20.1" = _y85dYBaz;
         "fabric-1.20.2" = _MH4ABLbe;
         "fabric-1.20.4" = _F5wPuJr1;
@@ -210,6 +228,7 @@ let
         "fabric-1.21.11" = _K2VSXSRa;
         "fabric-26.1.2" = _1kEEQxRd;
         "fabric-26.3" = _BdGFT7Pp;
+        "fabric-26.4" = _Y2Butv1f;
         "forge-1.20.1" = _n3eqlbH8;
         "forge-1.20.2" = _BbyXjaPl;
         "forge-1.20.4" = _OJNc3eDL;
@@ -221,6 +240,7 @@ let
         "forge-1.21.11" = _mv7231wT;
         "forge-26.1.2" = _1YaTZypt;
         "forge-26.3" = _I4SFhk9O;
+        "forge-26.4" = _SApBciWT;
         "neoforge-1.20.4" = _ntvHZEsl;
         "neoforge-1.21" = _ewle1DMe;
         "neoforge-1.21.1" = _RsyoUFOQ;
@@ -229,6 +249,7 @@ let
         "neoforge-1.21.11" = _OXQrIvtN;
         "neoforge-26.1.2" = _SMSjOAyu;
         "neoforge-26.3" = _A7lGp1gf;
+        "neoforge-26.4" = _SgmPFL4X;
         "pkg-1.0.3" = _y85dYBaz;
         "pkg-1.6.7" = _n3eqlbH8;
         "pkg-1.6.8" = _PbS4Ky5s;
@@ -254,7 +275,8 @@ let
         "pkg-1.8.0" = _jRfkxZ9o;
         "pkg-2.9.0" = _SMSjOAyu;
         "pkg-2.10.0" = _BdGFT7Pp;
-        "default" = _BdGFT7Pp;
+        "pkg-2.10.1" = _Y2Butv1f;
+        "default" = _Y2Butv1f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blackwolf-more-carpets";

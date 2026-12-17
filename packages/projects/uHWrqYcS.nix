@@ -286,6 +286,26 @@ let
             "file" = "hangglider-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-6KJVld3nZZuVCihz9SqleQlc1ftBoTh1FYD3oGIIRY8d18YUsX7J/J6N3GxOwjgdCpJnvxEyRbAoAjEXQlquiA==";
         };
+        _NWecCTsH = {
+            "id" = "NWecCTsH";
+            "file" = "hangglider-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-tMpMI5t8DQ4mtWkpJzyvGudM7n/RssuztVbpDsMXQhrXqHfFiz8U3ky+SNoTAcmdGe11f50y1Lg2N7kXKvNvsQ==";
+        };
+        _SiDMf1zU = {
+            "id" = "SiDMf1zU";
+            "file" = "hangglider-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-QsWimJIe1BRA5nMWhntXuIAQxF0EhDwc5TMfQZrBPIgV73QJCMcLHX0uMfXSTnNO5k/zBJHbboVxJnKPJVUYAQ==";
+        };
+        _uqYoYMwc = {
+            "id" = "uqYoYMwc";
+            "file" = "hangglider-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-9vM26VTFr6jdqnrg+aOxpM7EIPZtIxvaZOORpkEHH6/Wxqh/rssfPTsFOtZ+Ei7S5ldiSHnh1tzz/HSeQXDHmA==";
+        };
+        _hzIFMKC3 = {
+            "id" = "hzIFMKC3";
+            "file" = "hangglider-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-GxtPbOzYbm+3qkaeRpYOArpoo7q1IQYWFA55Dtbt0k12FPllYr5JU5ZrUeUqU0IR3UpfQYmY/7lJEopNa7yOOw==";
+        };
     in {
         "Lo4J96hz" = _Lo4J96hz;
         "e484GMjn" = _e484GMjn;
@@ -344,6 +364,10 @@ let
         "WLgiXncl" = _WLgiXncl;
         "tlquk5j3" = _tlquk5j3;
         "Ifsdm9rf" = _Ifsdm9rf;
+        "NWecCTsH" = _NWecCTsH;
+        "SiDMf1zU" = _SiDMf1zU;
+        "uqYoYMwc" = _uqYoYMwc;
+        "hzIFMKC3" = _hzIFMKC3;
         "forge-1.19.2" = _Lo4J96hz;
         "forge-1.19.3" = _j1cpJGIi;
         "forge-1.19.4" = _8TFP8LUx;
@@ -374,6 +398,7 @@ let
         "fabric-26.1.2" = _jn3J2sm4;
         "fabric-26.2" = _NAuB0ejr;
         "fabric-26.3" = _tlquk5j3;
+        "fabric-26.4" = _uqYoYMwc;
         "neoforge-1.20.4" = _Yrhc5WNJ;
         "neoforge-1.21" = _dSJ8cTtF;
         "neoforge-1.21.1" = _nLff2PaZ;
@@ -391,6 +416,7 @@ let
         "neoforge-26.1.2" = _WLgiXncl;
         "neoforge-26.2" = _ck5ec2q2;
         "neoforge-26.3" = _Ifsdm9rf;
+        "neoforge-26.4" = _hzIFMKC3;
         "pkg-v4.0.0-1.19.2-Forge" = _Lo4J96hz;
         "pkg-v4.0.0-1.19.2-Fabric" = _e484GMjn;
         "pkg-v5.0.0-1.19.3-Fabric" = _dI13Mmxz;
@@ -440,7 +466,9 @@ let
         "pkg-26.2.0" = _ck5ec2q2;
         "pkg-26.1.2" = _WLgiXncl;
         "pkg-26.3.0" = _Ifsdm9rf;
-        "default" = _Ifsdm9rf;
+        "pkg-26.4.0" = _SiDMf1zU;
+        "pkg-26.4.1" = _hzIFMKC3;
+        "default" = _hzIFMKC3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hang-glider";

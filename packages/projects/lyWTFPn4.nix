@@ -156,6 +156,21 @@ let
             "file" = "arcadia-pets-forge-1.20.1-2.0.6.jar";
             "hash" = "sha512-VcaqiRmx6hecaAFgeopViBBprcyvDBKjdQRHDHVE6bY9h18Li8YcCKoF/V1KIXx+7mqgq0Eum/mmGrnMNTjZXA==";
         };
+        _Bx47PfwC = {
+            "id" = "Bx47PfwC";
+            "file" = "arcadia-pets-neoforge-26.1.2-2.0.7.jar";
+            "hash" = "sha512-56dHmG3/SZ1q5kxXkPs4IVaYAQdyi0zlEfeeVNHTOFDXchaoQLoBdZ76Q3nr1MAjj+OT++t0r8JNbO1ji6Jm5A==";
+        };
+        _6NH5v3SU = {
+            "id" = "6NH5v3SU";
+            "file" = "arcadia-pets-neoforge-1.21.1-2.0.7.jar";
+            "hash" = "sha512-uezEC2YWjM9aPQb+P4DwWfXWh7x2/oRW8tIHrZCOpDwwYNFfaCRe9n/LKhf92X1p1YET75mZgN8l6OvgjCmZFw==";
+        };
+        _oY2syVD9 = {
+            "id" = "oY2syVD9";
+            "file" = "arcadia-pets-forge-1.20.1-2.0.7.jar";
+            "hash" = "sha512-Ul6tzJFzAflihuN72vzAea97EBhdyylcntbnslsmw57ULGApV4EirRjoOcS+xSoz0Oz9z7UQxQlPEjU7UerhyQ==";
+        };
     in {
         "992kSq3b" = _992kSq3b;
         "iyYkDTSJ" = _iyYkDTSJ;
@@ -188,9 +203,12 @@ let
         "nNaqoHMF" = _nNaqoHMF;
         "SItUKgIo" = _SItUKgIo;
         "2WsPqpz2" = _2WsPqpz2;
-        "neoforge-1.21.1" = _SItUKgIo;
-        "neoforge-26.1.2" = _nNaqoHMF;
-        "forge-1.20.1" = _2WsPqpz2;
+        "Bx47PfwC" = _Bx47PfwC;
+        "6NH5v3SU" = _6NH5v3SU;
+        "oY2syVD9" = _oY2syVD9;
+        "neoforge-1.21.1" = _6NH5v3SU;
+        "neoforge-26.1.2" = _Bx47PfwC;
+        "forge-1.20.1" = _oY2syVD9;
         "forge-1.20.2" = _D3uT3XK3;
         "forge-1.20.3" = _D3uT3XK3;
         "forge-1.20.4" = _D3uT3XK3;
@@ -227,7 +245,10 @@ let
         "pkg-2.0.6+neoforge-26.1.2" = _nNaqoHMF;
         "pkg-2.0.6+neoforge-1.21.1" = _SItUKgIo;
         "pkg-2.0.6+forge-1.20.1" = _2WsPqpz2;
-        "default" = _2WsPqpz2;
+        "pkg-2.0.7+neoforge-26.1.2" = _Bx47PfwC;
+        "pkg-2.0.7+neoforge-1.21.1" = _6NH5v3SU;
+        "pkg-2.0.7+forge-1.20.1" = _oY2syVD9;
+        "default" = _oY2syVD9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arcadia-pets";

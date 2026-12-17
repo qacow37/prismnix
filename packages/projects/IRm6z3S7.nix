@@ -111,6 +111,26 @@ let
             "file" = "elytraassistant-fabric-1.1.1-mc26.3.jar";
             "hash" = "sha512-XSuThkLcc6EWrzsUBDqMF6pleX9qPGyQshNjOuz9M+Z7zOI0tIi+U5hKiVBHEx95OjyJEPp8nrRhaUpcSC/Clw==";
         };
+        _fG9v9vHC = {
+            "id" = "fG9v9vHC";
+            "file" = "elytraassistant-fabric-1.2.0-mc26.4.jar";
+            "hash" = "sha512-IzSRvQCzJtJ8/Ro3dKuwXOKRMWSPtkXgyaqqCTOY+IoqetfIj4vYTDaxNnMwLuJNRmcFPX8gqg/Kwpmt/1bNmQ==";
+        };
+        _p8cTCW2M = {
+            "id" = "p8cTCW2M";
+            "file" = "elytraassistant-fabric-1.2.0-mc26.3.jar";
+            "hash" = "sha512-wZbcsWfNd0F7WtCGg6jTHvjGnn8+gl/kUGjAogoIL+kHNKVNrypForWMW2Ug5q3C2rx6xCRR6ETlQzkDbW8QBg==";
+        };
+        _fwN5sz4R = {
+            "id" = "fwN5sz4R";
+            "file" = "elytraassistant-fabric-1.2.0-mc1.21.11.jar";
+            "hash" = "sha512-G0Ho8pICfyDRlCZmUxiEzaqnAxAxdzn6406tZz/zmwoQC28Tf0Avykj7x2h6ZMHAUyqtn06RjeroQQNBKae2Cg==";
+        };
+        _jqtRNKqE = {
+            "id" = "jqtRNKqE";
+            "file" = "elytraassistant-fabric-1.2.0-mc1.21.jar";
+            "hash" = "sha512-hPf7ruIeegNaFCrKrlk5gLa3itHPRzuIbKT+mwlsDO2xOjawISM2vL+JEbjvmy5gVJ7HW33ZVvjlSVprxzOBXQ==";
+        };
     in {
         "da9yVZOA" = _da9yVZOA;
         "ponGVthi" = _ponGVthi;
@@ -134,8 +154,12 @@ let
         "zwt3u58t" = _zwt3u58t;
         "gq8RJcmB" = _gq8RJcmB;
         "Em6hftvc" = _Em6hftvc;
-        "fabric-1.21" = _iIl9g9h9;
-        "fabric-1.21.1" = _iIl9g9h9;
+        "fG9v9vHC" = _fG9v9vHC;
+        "p8cTCW2M" = _p8cTCW2M;
+        "fwN5sz4R" = _fwN5sz4R;
+        "jqtRNKqE" = _jqtRNKqE;
+        "fabric-1.21" = _jqtRNKqE;
+        "fabric-1.21.1" = _jqtRNKqE;
         "fabric-1.21.2" = _LYAohtpS;
         "fabric-1.21.3" = _LYAohtpS;
         "fabric-1.21.4" = _LYAohtpS;
@@ -146,12 +170,18 @@ let
         "fabric-1.21.8" = _ahmkYr6c;
         "fabric-1.21.9" = _bEiNQnnI;
         "fabric-1.21.10" = _EEYiAu6X;
-        "fabric-1.21.11" = _p17efuo3;
+        "fabric-1.21.11" = _fwN5sz4R;
         "fabric-26.1" = _zwt3u58t;
         "fabric-26.1.1" = _zwt3u58t;
         "fabric-26.1.2" = _zwt3u58t;
         "fabric-26.2" = _gq8RJcmB;
-        "fabric-26.3" = _Em6hftvc;
+        "fabric-26.3" = _p8cTCW2M;
+        "fabric-26.4" = _fG9v9vHC;
+        "quilt-26.4" = _fG9v9vHC;
+        "quilt-26.3" = _p8cTCW2M;
+        "quilt-1.21.11" = _fwN5sz4R;
+        "quilt-1.21" = _jqtRNKqE;
+        "quilt-1.21.1" = _jqtRNKqE;
         "pkg-1.0.0" = _da9yVZOA;
         "pkg-1.0.2" = _ponGVthi;
         "pkg-mc1.21.4-v1.0.2" = _OdIF5ktL;
@@ -174,7 +204,11 @@ let
         "pkg-mc26.1.2-v1.1.0" = _zwt3u58t;
         "pkg-mc26.2-v1.1.0" = _gq8RJcmB;
         "pkg-mc26.3-v1.1.1" = _Em6hftvc;
-        "default" = _Em6hftvc;
+        "pkg-mc26.4-v1.2.0" = _fG9v9vHC;
+        "pkg-mc26.3-v1.2.0" = _p8cTCW2M;
+        "pkg-mc1.21.11-v1.2.0" = _fwN5sz4R;
+        "pkg-mc1.21-v1.2.0" = _jqtRNKqE;
+        "default" = _jqtRNKqE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-assistant";

@@ -301,6 +301,26 @@ let
             "file" = "Retraining-neoforge-26.4-7.0.0.jar";
             "hash" = "sha512-23L0/bpO/fDkrWxW60zzPKu+OxxyODctSuoFE/2z9Rm6MMHOMQ5Ywn7iwJErWIPMitckNcqxiSEAuMmq0yIjvw==";
         };
+        _A4qgCbY2 = {
+            "id" = "A4qgCbY2";
+            "file" = "Retraining-fabric-26.4-7.0.1.jar";
+            "hash" = "sha512-CEziHvDsclUavotHZFk+EJyieBBRY2fWYFPstE5SSVdONltPbq4RfSvX0k/+i2GSyyxGU/toPvxCHHqFa0AULQ==";
+        };
+        _QAz11ZqX = {
+            "id" = "QAz11ZqX";
+            "file" = "Retraining-neoforge-26.4-7.0.1.jar";
+            "hash" = "sha512-vu+rESaQW5FKgAv5HEcN9kY+H7KzseYjepjXQWMKwOv+r1KkXFRfA9mvoyIDQpdGGFJIkyxSmzc7OMkNskvZAQ==";
+        };
+        _5jsNAyCq = {
+            "id" = "5jsNAyCq";
+            "file" = "Retraining-fabric-26.4-7.0.2.jar";
+            "hash" = "sha512-E5wNVrwo/Wr925fgOqzs4c7KFRVsbuXpcPfAWy/xXJCjd7PImnCzoBRxpYLr/0VLKILKavF1VXFyTa+FCqYVHw==";
+        };
+        _igxMGN8w = {
+            "id" = "igxMGN8w";
+            "file" = "Retraining-neoforge-26.4-7.0.2.jar";
+            "hash" = "sha512-aKoRUCTaf8IS+e1++XgVT2xJKybp9lQUd3axLPxmit/gz+l/FSmIO2zzmrgnXjNPpYLunB4TP8jCLf3O++vX4A==";
+        };
     in {
         "2xLSd2dF" = _2xLSd2dF;
         "oT9IShs4" = _oT9IShs4;
@@ -362,6 +382,10 @@ let
         "oEc0Zk76" = _oEc0Zk76;
         "NTwm0kL9" = _NTwm0kL9;
         "zENeMnPN" = _zENeMnPN;
+        "A4qgCbY2" = _A4qgCbY2;
+        "QAz11ZqX" = _QAz11ZqX;
+        "5jsNAyCq" = _5jsNAyCq;
+        "igxMGN8w" = _igxMGN8w;
         "forge-1.18.2" = _2xLSd2dF;
         "forge-1.18.1" = _3TIw7N67;
         "forge-1.18" = _ukILyRNU;
@@ -398,7 +422,7 @@ let
         "fabric-26.1.2" = _DsLCNdJQ;
         "fabric-26.2" = _PPDvDGjW;
         "fabric-26.3" = _qlN5KgUn;
-        "fabric-26.4" = _NTwm0kL9;
+        "fabric-26.4" = _5jsNAyCq;
         "neoforge-1.20.2" = _1X4icCoQ;
         "neoforge-1.20.4" = _wSd4BA19;
         "neoforge-1.20.6" = _Jmq8lOdf;
@@ -414,7 +438,7 @@ let
         "neoforge-26.1.2" = _od3l8Ef5;
         "neoforge-26.2" = _pSAktfgC;
         "neoforge-26.3" = _oEc0Zk76;
-        "neoforge-26.4" = _zENeMnPN;
+        "neoforge-26.4" = _igxMGN8w;
         "pkg-1.1.0" = _oT9IShs4;
         "pkg-1.1.0.2" = _3TIw7N67;
         "pkg-1.1.0.1" = _sed0MsUK;
@@ -445,7 +469,9 @@ let
         "pkg-6.0.0" = _GAkoptQS;
         "pkg-6.0.1" = _oEc0Zk76;
         "pkg-7.0.0" = _zENeMnPN;
-        "default" = _zENeMnPN;
+        "pkg-7.0.1" = _QAz11ZqX;
+        "pkg-7.0.2" = _igxMGN8w;
+        "default" = _igxMGN8w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "retraining";

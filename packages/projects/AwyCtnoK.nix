@@ -41,6 +41,16 @@ let
             "file" = "create_wt-neoforge-1.21.1-1.0.10.jar";
             "hash" = "sha512-cVw7ub7Fv2gnBMp8NVPH04+hk9XMKtapW7OGL9gDZ7V5yX7aqSFybfPSYEd/LYPNQz0kfmhiYd6Cvx+ZEQX87w==";
         };
+        _6BfkSffI = {
+            "id" = "6BfkSffI";
+            "file" = "create_weaponry-1.0.7-1.19.2.jar";
+            "hash" = "sha512-xCvKyyohq1hkuSVIm5e5LAlNzm7KIFNUSj/R03FQSYPm+OLSYm/mzZcUyyFIpBiQCBf3rd9H9kGZo0/NDS+IPA==";
+        };
+        _iNVCd7Hw = {
+            "id" = "iNVCd7Hw";
+            "file" = "create_wt-forge-1.20.1-1.0.12.jar";
+            "hash" = "sha512-/e58DLTicRluHb9HIOq7t7CRcmBmFP16Ngds9kf6+PqJQacrkX12CIhDNU05YG0bR+/BtMSvWlhXYfLX1VC3cQ==";
+        };
     in {
         "VcXcVczg" = _VcXcVczg;
         "HQRXwgfy" = _HQRXwgfy;
@@ -50,24 +60,27 @@ let
         "7WrW0QMM" = _7WrW0QMM;
         "r2yzCLIO" = _r2yzCLIO;
         "HmfCdma0" = _HmfCdma0;
-        "forge-1.20.1" = _7WrW0QMM;
+        "6BfkSffI" = _6BfkSffI;
+        "iNVCd7Hw" = _iNVCd7Hw;
+        "forge-1.20.1" = _iNVCd7Hw;
         "forge-1.20.2" = _VcXcVczg;
         "forge-1.20.3" = _VcXcVczg;
         "forge-1.20.4" = _VcXcVczg;
         "forge-1.20.5" = _VcXcVczg;
         "forge-1.20.6" = _VcXcVczg;
-        "forge-1.19.2" = _r2yzCLIO;
+        "forge-1.19.2" = _6BfkSffI;
         "forge-1.19.3" = _HQRXwgfy;
         "forge-1.19.4" = _HQRXwgfy;
         "neoforge-1.21.1" = _HmfCdma0;
-        "pkg-1.0.7" = _VcXcVczg;
+        "pkg-1.0.7" = _6BfkSffI;
         "pkg-0.0.1" = _HQRXwgfy;
         "pkg-1.0.5" = _nWDyRdTl;
         "pkg-1.0.10" = _HmfCdma0;
         "pkg-1.0.9" = _ZLJsPkEd;
         "pkg-1.0.11" = _7WrW0QMM;
         "pkg-1.0.6" = _r2yzCLIO;
-        "default" = _HmfCdma0;
+        "pkg-1.0.12" = _iNVCd7Hw;
+        "default" = _iNVCd7Hw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-weaponry";

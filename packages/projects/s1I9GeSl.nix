@@ -31,6 +31,11 @@ let
             "file" = "colorful_depot-1.4.1-neoforge.jar";
             "hash" = "sha512-AqkKSF0OhpN/+vwB3TmYbMONElFHPLB6n7SqpzmsFujfpKVApHhXkJgXfffOuPuQWVvcyDYsfrQZ5nH+5377fw==";
         };
+        _FZ0GTcvX = {
+            "id" = "FZ0GTcvX";
+            "file" = "colorful_depot-1.5-neoforge.jar";
+            "hash" = "sha512-fteZwbWTlvCf8uhCbC2k10nZnpgybzpbqQhuZPEh+UBfLPmiCPyX7QZi0KkPoCPUYjlNuKDvkozns/pn4dfZ9Q==";
+        };
     in {
         "v9YHg0Yo" = _v9YHg0Yo;
         "iZphCo1v" = _iZphCo1v;
@@ -38,14 +43,16 @@ let
         "rwUkYHBw" = _rwUkYHBw;
         "gDKFQHNJ" = _gDKFQHNJ;
         "vqkf94nw" = _vqkf94nw;
-        "neoforge-1.21.1" = _vqkf94nw;
+        "FZ0GTcvX" = _FZ0GTcvX;
+        "neoforge-1.21.1" = _FZ0GTcvX;
         "pkg-1.0" = _v9YHg0Yo;
         "pkg-1.1" = _iZphCo1v;
         "pkg-1.2" = _IBOIpNJq;
         "pkg-1.3" = _rwUkYHBw;
         "pkg-1.4" = _gDKFQHNJ;
         "pkg-1.4.1" = _vqkf94nw;
-        "default" = _vqkf94nw;
+        "pkg-1.5-neoforge" = _FZ0GTcvX;
+        "default" = _FZ0GTcvX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "colorful-depot";

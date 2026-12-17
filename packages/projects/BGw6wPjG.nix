@@ -51,6 +51,16 @@ let
             "file" = "skyfall-2.5.1+mc26.3.jar";
             "hash" = "sha512-cMW/aJJEB8r+U+1r0QCulCHXyxwOTV/E5iDwtc14wqb4a6ggARcu5/5TJ2mhHsjr5WkwR6v3bfn74TNoIHLXKg==";
         };
+        _FPL3nWEj = {
+            "id" = "FPL3nWEj";
+            "file" = "skyfall-2.5.2+mc26.2.jar";
+            "hash" = "sha512-j3xVSpINIJ7Bmb9O7hOSw6jtAUxw15BvlrAUzoyWyOI94Lg9lYFuvFtRUbGAvHjN59Y29Lr39/75mSakvPcoUg==";
+        };
+        _dyiCnKI3 = {
+            "id" = "dyiCnKI3";
+            "file" = "skyfall-2.5.2+mc26.3.jar";
+            "hash" = "sha512-7bfxvHBbHMFPfAqo9G72u1DL6vq7XN5lKlAyWB+800r6rkp5Ncyp8b6B49BAwaVPXuciR+/vR4sTNCV0ZIQfGw==";
+        };
     in {
         "fztK0gp7" = _fztK0gp7;
         "WEisx0Eu" = _WEisx0Eu;
@@ -62,8 +72,10 @@ let
         "r7sQUOeE" = _r7sQUOeE;
         "DOIgdzi2" = _DOIgdzi2;
         "5EvpKWVI" = _5EvpKWVI;
-        "fabric-26.2" = _DOIgdzi2;
-        "fabric-26.3" = _5EvpKWVI;
+        "FPL3nWEj" = _FPL3nWEj;
+        "dyiCnKI3" = _dyiCnKI3;
+        "fabric-26.2" = _FPL3nWEj;
+        "fabric-26.3" = _dyiCnKI3;
         "pkg-2.0.0" = _fztK0gp7;
         "pkg-2.1.0" = _WEisx0Eu;
         "pkg-2.2.0" = _K9yG2kL5;
@@ -71,7 +83,8 @@ let
         "pkg-2.4.0" = _YFg0R4eJ;
         "pkg-2.5.0" = _r7sQUOeE;
         "pkg-2.5.1" = _5EvpKWVI;
-        "default" = _5EvpKWVI;
+        "pkg-2.5.2" = _dyiCnKI3;
+        "default" = _dyiCnKI3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyfall";

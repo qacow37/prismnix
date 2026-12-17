@@ -1361,6 +1361,11 @@ let
             "file" = "gtnhlib-0.11.60.jar";
             "hash" = "sha512-leZiy9uPmWUkVEAe6SZTh7WWWzCFvA9pZ560IRbUaHvqYLRRiidx5QPB+xNbOIBshZLjf/rsHk57iFLVgc4Hmg==";
         };
+        _y7xhST8s = {
+            "id" = "y7xhST8s";
+            "file" = "gtnhlib-0.12.19.jar";
+            "hash" = "sha512-u62MQPDuIoi2/ofQOu0AVFVRsgTkqWvWKlf01p3y/oVU92tNyiGa1kj/Uzg9TVNyQ60+I1fMs4oXqNjENDGx1g==";
+        };
     in {
         "lyEHl5yr" = _lyEHl5yr;
         "Xn4O8qI1" = _Xn4O8qI1;
@@ -1634,7 +1639,8 @@ let
         "U7IQ4RHr" = _U7IQ4RHr;
         "x8o6W4Rr" = _x8o6W4Rr;
         "eZn7UmQN" = _eZn7UmQN;
-        "forge-1.7.10" = _eZn7UmQN;
+        "y7xhST8s" = _y7xhST8s;
+        "forge-1.7.10" = _y7xhST8s;
         "pkg-0.0.6" = _lyEHl5yr;
         "pkg-0.0.13" = _Xn4O8qI1;
         "pkg-0.2.1" = _gKLWh1TA;
@@ -1907,7 +1913,8 @@ let
         "pkg-0.12.18" = _U7IQ4RHr;
         "pkg-0.11.59" = _x8o6W4Rr;
         "pkg-0.11.60" = _eZn7UmQN;
-        "default" = _eZn7UmQN;
+        "pkg-0.12.19" = _y7xhST8s;
+        "default" = _y7xhST8s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gtnhlib";

@@ -161,6 +161,16 @@ let
             "file" = "Continents_v1.2.1+26.3.zip";
             "hash" = "sha512-C09oeTUXTQPsnVEticUM5swTmFYjxKAaLEd1G4QzYR6DFtk/5kFK7rP4E/UuD4jZKacIQlzOtnhpurGIeVVKmg==";
         };
+        _QVwNpAAq = {
+            "id" = "QVwNpAAq";
+            "file" = "Continents_26.4_v1.2.1+26.4.jar";
+            "hash" = "sha512-Cy5zto6QV0CK8xmqJm2pAcYaqebUPVGe98GGksnq2TIWT2pkfA1uPegyCIRe28EybihxP5kMv+/OZpKi4/mLcg==";
+        };
+        _q5sjsEln = {
+            "id" = "q5sjsEln";
+            "file" = "Continents_v1.2.1+26.4.zip";
+            "hash" = "sha512-x1KqOwPfsmGw8ZHTx3MBs8Jg1prlV23C1IEWT134ui9PUkcfgByM+aSjlXuGrRw8KO475H8DasbettLFYzMX7g==";
+        };
     in {
         "dPu3Vari" = _dPu3Vari;
         "LzujJLvj" = _LzujJLvj;
@@ -194,6 +204,8 @@ let
         "mtsBJDAa" = _mtsBJDAa;
         "JfG5Jj69" = _JfG5Jj69;
         "MgPnNUZq" = _MgPnNUZq;
+        "QVwNpAAq" = _QVwNpAAq;
+        "q5sjsEln" = _q5sjsEln;
         "fabric-1.18.2" = _VkN0FzoZ;
         "fabric-1.19" = _WHW8ec8k;
         "fabric-1.19.1" = _WHW8ec8k;
@@ -224,6 +236,7 @@ let
         "fabric-26.1.2" = _bVXaqvWr;
         "fabric-26.2" = _bVXaqvWr;
         "fabric-26.3" = _JfG5Jj69;
+        "fabric-26.4" = _QVwNpAAq;
         "forge-1.18.2" = _VkN0FzoZ;
         "forge-1.19" = _WHW8ec8k;
         "forge-1.19.1" = _WHW8ec8k;
@@ -254,6 +267,7 @@ let
         "forge-26.1.2" = _bVXaqvWr;
         "forge-26.2" = _bVXaqvWr;
         "forge-26.3" = _JfG5Jj69;
+        "forge-26.4" = _QVwNpAAq;
         "quilt-1.18.2" = _VkN0FzoZ;
         "quilt-1.19" = _WHW8ec8k;
         "quilt-1.19.1" = _WHW8ec8k;
@@ -284,6 +298,7 @@ let
         "quilt-26.1.2" = _bVXaqvWr;
         "quilt-26.2" = _bVXaqvWr;
         "quilt-26.3" = _JfG5Jj69;
+        "quilt-26.4" = _QVwNpAAq;
         "neoforge-1.20" = _bVXaqvWr;
         "neoforge-1.20.1" = _bVXaqvWr;
         "neoforge-1.20.2" = _bVXaqvWr;
@@ -308,6 +323,7 @@ let
         "neoforge-26.1.2" = _bVXaqvWr;
         "neoforge-26.2" = _bVXaqvWr;
         "neoforge-26.3" = _JfG5Jj69;
+        "neoforge-26.4" = _QVwNpAAq;
         "datapack-1.18.2" = _94DuVevC;
         "datapack-1.19" = _94DuVevC;
         "datapack-1.19.1" = _94DuVevC;
@@ -338,6 +354,7 @@ let
         "datapack-26.1.2" = _126B5RKL;
         "datapack-26.2" = _126B5RKL;
         "datapack-26.3" = _MgPnNUZq;
+        "datapack-26.4" = _q5sjsEln;
         "pkg-1.0.1" = _dPu3Vari;
         "pkg-1.1.1" = _LzujJLvj;
         "pkg-1.1.2" = _c4OJ366p;
@@ -355,7 +372,8 @@ let
         "pkg-1.1.14" = _126B5RKL;
         "pkg-1.2.0+26.3" = _mtsBJDAa;
         "pkg-1.2.1+26.3" = _MgPnNUZq;
-        "default" = _MgPnNUZq;
+        "pkg-1.2.1+26.4" = _q5sjsEln;
+        "default" = _q5sjsEln;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "continents";

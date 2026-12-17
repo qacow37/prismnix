@@ -386,6 +386,11 @@ let
             "file" = "Saros-Player-Plushie-Lite-NeoForge-26.4-1.2.7.jar";
             "hash" = "sha512-K7EivrazDfh9xJll6EuL33RKS512nRoVZ9oQm3r5sIYrCLZJ9UL0PU++iuA4FGQNJrqhtUa/66ny7cMuBc3lrw==";
         };
+        _5dbp5adq = {
+            "id" = "5dbp5adq";
+            "file" = "Saros-Player-Plushie-Lite-Fabric-26.1.2-1.2.7.jar";
+            "hash" = "sha512-KoOXFIczGtPIhEK3Yuov07eDuw2/i+s+nXXJyMuEgl65c251OK3ihp7Ex5I+qirQASkJe5JhWbTSXqWCSlYXIQ==";
+        };
     in {
         "glwcseiA" = _glwcseiA;
         "g7iBjLPY" = _g7iBjLPY;
@@ -464,6 +469,7 @@ let
         "p78JKYip" = _p78JKYip;
         "UpWJ4pmi" = _UpWJ4pmi;
         "kfK7ucRV" = _kfK7ucRV;
+        "5dbp5adq" = _5dbp5adq;
         "fabric-1.20.1" = _UOwLkHR7;
         "fabric-1.21" = _g7iBjLPY;
         "fabric-1.21.1" = _3sJisCnq;
@@ -471,7 +477,7 @@ let
         "fabric-1.21.11" = _w7SHXdUO;
         "fabric-26.1" = _hryVUnPQ;
         "fabric-26.1.1" = _HnD0bQLx;
-        "fabric-26.1.2" = _dqgTlNCm;
+        "fabric-26.1.2" = _5dbp5adq;
         "fabric-26.2" = _RPTwlTlJ;
         "fabric-26.3" = _hGJmXohH;
         "fabric-26.4" = _p78JKYip;
@@ -512,7 +518,7 @@ let
         "pkg-1.4" = _4TRdoEN3;
         "pkg-1.2.6" = _djw8ZfBv;
         "pkg-1.0.6" = _hoYNLPGP;
-        "pkg-1.2.7" = _kfK7ucRV;
+        "pkg-1.2.7" = _5dbp5adq;
         "pkg-1.2.8-forge-26.3" = _eIvxhNc3;
         "pkg-1.2.7+fabric-26.1.2" = _dqgTlNCm;
         "pkg-1.5+fabric-26.1" = _hryVUnPQ;
@@ -520,7 +526,7 @@ let
         "pkg-1.2.7+fabric-26.2" = _RPTwlTlJ;
         "pkg-1.2.7+fabric-26.3" = _hGJmXohH;
         "pkg-1.2.8" = _UpWJ4pmi;
-        "default" = _kfK7ucRV;
+        "default" = _5dbp5adq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-player-plushie-lite";
