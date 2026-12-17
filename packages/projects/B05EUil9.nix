@@ -546,6 +546,46 @@ let
             "file" = "DLC-Manager-5.0.0-beta2-neoforge-26.1.jar";
             "hash" = "sha512-r3wUR67UzE53xO7dQ8xa741hIkbFcZjEvFhqsr8l9XRU06LwjtQdy4C102baqI9l1sdyb95gE43/kS/wkufCoQ==";
         };
+        _uphJZCau = {
+            "id" = "uphJZCau";
+            "file" = "DLC-Manager-5.0.0-beta3-fabric-1.21.1.jar";
+            "hash" = "sha512-ZPhTC+xzEu86sKAWo1gRRmn2v1bT0GW4LLC5bshXVmrIWc+icalQVaCB3kNrsuqnIPd+GzfqErrfpldLVZS7Yg==";
+        };
+        _8vGO3UPW = {
+            "id" = "8vGO3UPW";
+            "file" = "DLC-Manager-5.0.0-beta3-fabric-26.1.jar";
+            "hash" = "sha512-xdrl3aPee9tkqo9Shf3FjcCGoVfDakeQaSqomg36Fmxjd1khP1i4hdVQpHY8mkoEfRiefpsibeoOCQ/TJbSFYQ==";
+        };
+        _llsW6wcK = {
+            "id" = "llsW6wcK";
+            "file" = "DLC-Manager-5.0.0-beta3-fabric-1.20.1.jar";
+            "hash" = "sha512-qhrUPxaev55Zyb8VfSyhqgSYeYnDk7nyJb87vmB1pJb0PadMZB6YDtd7h5uH2jFZYLjRn2kkORkP0mfmF+evrQ==";
+        };
+        _8gNKyLf1 = {
+            "id" = "8gNKyLf1";
+            "file" = "DLC-Manager-5.0.0-beta3-forge-1.18.2.jar";
+            "hash" = "sha512-3R3Zz/68eYEfhFYj3THwN+1y8FC/TzwHDNYTej+05UmQqKUDvgxrSUVM7jkXXhGoXn+aWm5U8H9VnozDRZr3Ew==";
+        };
+        _77GY57pT = {
+            "id" = "77GY57pT";
+            "file" = "DLC-Manager-5.0.0-beta3-neoforge-1.21.1.jar";
+            "hash" = "sha512-mKaTIAZ0c+np2cLJwlgbyh/DTEf1BYiNi0YyaIRKySvXwHe9Vz5RH45pNiqs14Bj2bKF2tuFdVO8gPc7IvPJ6w==";
+        };
+        _Xq6N80Xr = {
+            "id" = "Xq6N80Xr";
+            "file" = "DLC-Manager-5.0.0-beta3-forge-1.20.1.jar";
+            "hash" = "sha512-Sr6JjYRtMMs7+z/CdTGtlLJ5DDl0353Gpdogx1krKtCjgFOTE6/9O7DLCvXnaeHccmAkPASQi/Z04vUjOvx/cg==";
+        };
+        _PzHn8JA8 = {
+            "id" = "PzHn8JA8";
+            "file" = "DLC-Manager-5.0.0-beta3-neoforge-26.1.jar";
+            "hash" = "sha512-fdUwBZvGF2TY5HJtGqD3mKFZX92rouAbmaajgJ3kTmsFfLzbkhn8vIloJPCHna5wfDXKbGvtd9QBqWJVijaRYw==";
+        };
+        _eHkwGPtB = {
+            "id" = "eHkwGPtB";
+            "file" = "DLC-Manager-5.0.0-beta3-forge-1.19.2.jar";
+            "hash" = "sha512-dM9WnR843c52jY2uDol2Ew292xv+T2xkJSXhRrNAZDmfbJWy6nviPZVoB3Llr/74O67LqltuM140NZ2Hs9d81Q==";
+        };
     in {
         "RzOMeebL" = _RzOMeebL;
         "VRsfqbjb" = _VRsfqbjb;
@@ -656,15 +696,23 @@ let
         "rJTtEgzw" = _rJTtEgzw;
         "fca7PtLa" = _fca7PtLa;
         "e7fzQb0V" = _e7fzQb0V;
-        "forge-1.20.1" = _M3sI9PqU;
-        "forge-1.18.2" = _S1PIsu10;
-        "forge-1.19.2" = _rJTtEgzw;
-        "neoforge-1.21.1" = _fca7PtLa;
-        "neoforge-26.1" = _e7fzQb0V;
-        "fabric-1.20.1" = _FUYYGu3d;
-        "fabric-1.21.1" = _QbqPEg4j;
+        "uphJZCau" = _uphJZCau;
+        "8vGO3UPW" = _8vGO3UPW;
+        "llsW6wcK" = _llsW6wcK;
+        "8gNKyLf1" = _8gNKyLf1;
+        "77GY57pT" = _77GY57pT;
+        "Xq6N80Xr" = _Xq6N80Xr;
+        "PzHn8JA8" = _PzHn8JA8;
+        "eHkwGPtB" = _eHkwGPtB;
+        "forge-1.20.1" = _Xq6N80Xr;
+        "forge-1.18.2" = _8gNKyLf1;
+        "forge-1.19.2" = _eHkwGPtB;
+        "neoforge-1.21.1" = _77GY57pT;
+        "neoforge-26.1" = _PzHn8JA8;
+        "fabric-1.20.1" = _llsW6wcK;
+        "fabric-1.21.1" = _uphJZCau;
         "fabric-1.21" = _U494NRaH;
-        "fabric-26.1" = _z4RjCR2R;
+        "fabric-26.1" = _8vGO3UPW;
         "pkg-1.0.0" = _RzOMeebL;
         "pkg-1.3.1" = _VRsfqbjb;
         "pkg-1.5.0" = _zNajnE9f;
@@ -693,7 +741,8 @@ let
         "pkg-4.0.3" = _U494NRaH;
         "pkg-5.0.0-beta1" = _hm8A0C4a;
         "pkg-5.0.0-beta2" = _e7fzQb0V;
-        "default" = _e7fzQb0V;
+        "pkg-5.0.0-beta3" = _eHkwGPtB;
+        "default" = _eHkwGPtB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dlc-manager";

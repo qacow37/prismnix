@@ -36,6 +36,11 @@ let
             "file" = "villager-trading-helper-0.2.1+26.3.jar";
             "hash" = "sha512-wlwXO/BvlQ6L71paqA0lOYl/xj8qkiC5/geTBfFd3uvlE9iaYqY/fKeG2zwqNrQxhp3K8PHsCew1qDswBHsetQ==";
         };
+        _GBxT2xOz = {
+            "id" = "GBxT2xOz";
+            "file" = "villager-trading-helper-0.2.1+26.4.jar";
+            "hash" = "sha512-vzSM8fpY3F4dS/je74GRAWyMqXLQSW7hSoL8McFw37Yqw5a0sCFl+ez36Upd3fM1uFTxH8IZeUlUfmasTGblqg==";
+        };
     in {
         "tbWKzKOL" = _tbWKzKOL;
         "7KZRWjS1" = _7KZRWjS1;
@@ -44,10 +49,12 @@ let
         "guCMAq7K" = _guCMAq7K;
         "ZD0yGskq" = _ZD0yGskq;
         "rAKoAJea" = _rAKoAJea;
+        "GBxT2xOz" = _GBxT2xOz;
         "fabric-26.1.2" = _9rsIjCpQ;
         "fabric-26.2" = _ONj206Sh;
         "fabric-1.21.11" = _guCMAq7K;
         "fabric-26.3" = _rAKoAJea;
+        "fabric-26.4" = _GBxT2xOz;
         "neoforge-26.2" = _ZD0yGskq;
         "pkg-0.1.0+26.1.2" = _tbWKzKOL;
         "pkg-0.1.0+26.2" = _7KZRWjS1;
@@ -55,7 +62,8 @@ let
         "pkg-0.2.0+26.2" = _ZD0yGskq;
         "pkg-0.2.0+1.21.11" = _guCMAq7K;
         "pkg-0.2.1+26.3" = _rAKoAJea;
-        "default" = _rAKoAJea;
+        "pkg-0.2.1+26.4" = _GBxT2xOz;
+        "default" = _GBxT2xOz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-trading-helper";

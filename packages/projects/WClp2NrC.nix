@@ -16,16 +16,24 @@ let
             "file" = "flymod-2.0.0+26.3.jar";
             "hash" = "sha512-JGBLO98AC36/aPB2fMw/3oZK6v0fuXIqp2pKmb8zKRWbiMGlAfblnqQDgsh5Gdwuvdyv4piJYlMGJqf7u+OFEw==";
         };
+        _4fjb6sQR = {
+            "id" = "4fjb6sQR";
+            "file" = "flymod-2.0.0+26.4.jar";
+            "hash" = "sha512-qKooQhtGUKeMJQsarIjBmZO5FWc4W1ZHrNSZu+96FNwBzdFHIh5txgeCYUeSXl7skyMEsZPUnOprVyQXBCthuA==";
+        };
     in {
         "f3Rgdumu" = _f3Rgdumu;
         "fhy8uBls" = _fhy8uBls;
         "nR7vNhCV" = _nR7vNhCV;
+        "4fjb6sQR" = _4fjb6sQR;
         "fabric-1.21.4" = _f3Rgdumu;
         "fabric-1.21.5" = _fhy8uBls;
         "fabric-26.3" = _nR7vNhCV;
+        "fabric-26.4" = _4fjb6sQR;
         "pkg-1.0.1" = _fhy8uBls;
         "pkg-2.0.0+26.3" = _nR7vNhCV;
-        "default" = _nR7vNhCV;
+        "pkg-2.0.0+26.4" = _4fjb6sQR;
+        "default" = _4fjb6sQR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fly-mod";

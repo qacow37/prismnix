@@ -141,6 +141,11 @@ let
             "file" = "illagersweararmor-26.3.0-5.0.0.jar";
             "hash" = "sha512-KjeqnNdWV5b4Vvre4tUxuALIeFEhIiBKFSo8XKqQzVVU1iVBN4PW5EGXIVQHHBZuh7kh7qd9AAcxpMhPQz7dRw==";
         };
+        _W0zA6Xs5 = {
+            "id" = "W0zA6Xs5";
+            "file" = "illagersweararmor-26.4.0-6.0.0.jar";
+            "hash" = "sha512-dq0PKE2eo0cUSkv4cVbvlDL1Y3xjm6X+vsBjYEBSs9UPb5CVL4led2/E4sR3Ts+2TOB1oJcaOU3Hzp6lC+C1Dg==";
+        };
     in {
         "UpsToi4g" = _UpsToi4g;
         "Fc39LzZh" = _Fc39LzZh;
@@ -170,6 +175,7 @@ let
         "bSzC0MGk" = _bSzC0MGk;
         "sm0jz3FT" = _sm0jz3FT;
         "r8wfodRD" = _r8wfodRD;
+        "W0zA6Xs5" = _W0zA6Xs5;
         "forge-1.19.3" = _wI1l3MTw;
         "forge-1.19.2" = _wI1l3MTw;
         "forge-1.19.4" = _wI1l3MTw;
@@ -187,6 +193,7 @@ let
         "neoforge-26.1.1" = _oz2TZJxm;
         "neoforge-26.1.2" = _oz2TZJxm;
         "neoforge-26.2" = _r8wfodRD;
+        "neoforge-26.4" = _W0zA6Xs5;
         "pkg-1.2.5" = _UpsToi4g;
         "pkg-1.2.6" = _Fc39LzZh;
         "pkg-1.2.6-1.19.2" = _p5wCKglx;
@@ -214,7 +221,8 @@ let
         "pkg-1.20.1-1.5.0" = _bSzC0MGk;
         "pkg-4.0.0" = _sm0jz3FT;
         "pkg-5.0.0" = _r8wfodRD;
-        "default" = _r8wfodRD;
+        "pkg-6.0.0" = _W0zA6Xs5;
+        "default" = _W0zA6Xs5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "illagers-wear-armor";

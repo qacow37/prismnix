@@ -136,6 +136,16 @@ let
             "file" = "mnwe-NEOFORGE-1.8.1-1.21.1.jar";
             "hash" = "sha512-+TdReJl0kTSnYgrxpUv8cOmMHwBy86c2DOx17wMZ2PskTys1ro/cxJddGunKj9eTXU26cAUgEYi60hhEjXYMPg==";
         };
+        _jISPQYjT = {
+            "id" = "jISPQYjT";
+            "file" = "mnwe-FORGE-1.9.0-1.20.1.jar";
+            "hash" = "sha512-Y9qsIewrGXwczezZ5Sav5x4Zzq1GYGgxKR6JamOfcU7RVKGO9cb2kXUFfZZVsdQBt1Suio3d8fmNwGv0ZsfL8Q==";
+        };
+        _n6v6K5GT = {
+            "id" = "n6v6K5GT";
+            "file" = "mnwe-NEOFORGE-1.9.0-1.21.1.jar";
+            "hash" = "sha512-gsW6IsMiUpDi22MQjDbaOQm914Fghn3BC6ciQxPGUPp28K2Xj1GM8W5fBNAcHRP7y9xGkZdURkUXYcsakcqNJQ==";
+        };
     in {
         "wlA2b6xd" = _wlA2b6xd;
         "3pYYfI8r" = _3pYYfI8r;
@@ -164,8 +174,10 @@ let
         "WenYcovk" = _WenYcovk;
         "oLpxBhtg" = _oLpxBhtg;
         "w0RVzsRm" = _w0RVzsRm;
-        "neoforge-1.21.1" = _w0RVzsRm;
-        "forge-1.20.1" = _oLpxBhtg;
+        "jISPQYjT" = _jISPQYjT;
+        "n6v6K5GT" = _n6v6K5GT;
+        "neoforge-1.21.1" = _n6v6K5GT;
+        "forge-1.20.1" = _jISPQYjT;
         "pkg-1.0.0" = _wlA2b6xd;
         "pkg-1.0.1" = _3pYYfI8r;
         "pkg-1.0.2" = _Tn3pndUf;
@@ -193,7 +205,9 @@ let
         "pkg-1.8.0+neoforge-1.21.1" = _WenYcovk;
         "pkg-1.8.1+forge-1.20.1" = _oLpxBhtg;
         "pkg-1.8.1+neoforge-1.21.1" = _w0RVzsRm;
-        "default" = _w0RVzsRm;
+        "pkg-1.9.0+forge-1.20.1" = _jISPQYjT;
+        "pkg-1.9.0+neoforge-1.21.1" = _n6v6K5GT;
+        "default" = _n6v6K5GT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mekanism-nuclear-weapons-explosives";

@@ -41,6 +41,11 @@ let
             "file" = "VT villager variations for Fresh Animations.zip";
             "hash" = "sha512-4CJQ/pKxTg8q/kzx53aJ9CVxif0szR3Qh6aeSpvUq88hrwli7VCD1Sp/yw2rLE8lFpKTnxAJYfrwIV8p8vKIBA==";
         };
+        _ihZNn8UZ = {
+            "id" = "ihZNn8UZ";
+            "file" = "VT villager variations for Fresh Animations.zip";
+            "hash" = "sha512-uLypmuz/zQFzEKz4k4ZWYEYjDo/1ea+8s7nLLrqClrR7Ag81F/iT+e4+gAv5petIMKNwutVONHEpi32POCmn0w==";
+        };
     in {
         "eWfLARtm" = _eWfLARtm;
         "XbJds6sV" = _XbJds6sV;
@@ -50,6 +55,7 @@ let
         "nygTZMw2" = _nygTZMw2;
         "phBbYKWq" = _phBbYKWq;
         "pgTP74tP" = _pgTP74tP;
+        "ihZNn8UZ" = _ihZNn8UZ;
         "minecraft-1.20" = _RmfaxlLf;
         "minecraft-1.20.1" = _RmfaxlLf;
         "minecraft-1.20.2" = _RmfaxlLf;
@@ -66,14 +72,15 @@ let
         "minecraft-1.21.6" = _RmfaxlLf;
         "minecraft-1.21.7" = _RmfaxlLf;
         "minecraft-1.21.8" = _RmfaxlLf;
-        "minecraft-1.21.9" = _pgTP74tP;
-        "minecraft-1.21.10" = _pgTP74tP;
-        "minecraft-1.21.11" = _pgTP74tP;
-        "minecraft-26.1" = _pgTP74tP;
-        "minecraft-26.1.1" = _pgTP74tP;
-        "minecraft-26.1.2" = _pgTP74tP;
-        "minecraft-26.2" = _pgTP74tP;
-        "minecraft-26.3" = _pgTP74tP;
+        "minecraft-1.21.9" = _ihZNn8UZ;
+        "minecraft-1.21.10" = _ihZNn8UZ;
+        "minecraft-1.21.11" = _ihZNn8UZ;
+        "minecraft-26.1" = _ihZNn8UZ;
+        "minecraft-26.1.1" = _ihZNn8UZ;
+        "minecraft-26.1.2" = _ihZNn8UZ;
+        "minecraft-26.2" = _ihZNn8UZ;
+        "minecraft-26.3" = _ihZNn8UZ;
+        "minecraft-26.4" = _ihZNn8UZ;
         "pkg-1.0.0" = _eWfLARtm;
         "pkg-1.0.1" = _XbJds6sV;
         "pkg-1.1.0" = _dskJXCzU;
@@ -81,7 +88,8 @@ let
         "pkg-1.1.2" = _nygTZMw2;
         "pkg-2.0.0" = _phBbYKWq;
         "pkg-2.0.1" = _pgTP74tP;
-        "default" = _pgTP74tP;
+        "pkg-2.0.2" = _ihZNn8UZ;
+        "default" = _ihZNn8UZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vt-villagervariations-for-freshanimations";

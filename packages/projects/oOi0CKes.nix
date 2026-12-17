@@ -341,6 +341,16 @@ let
             "file" = "diagonalwindows-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-r8c0XuoAwOcech8J+VYaeBEXZmkQHGroBe0gcDDYafQVD288QfDuFfbrw5HMNCuX0wMokpeoXmYZ+uh9tPD7aA==";
         };
+        _bG6vMjoB = {
+            "id" = "bG6vMjoB";
+            "file" = "diagonalwindows-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-fZnMI++xUM6fiR8SMQ8s3ZgGSHFB4MNmkVwhFdXfbSNXDmmLpUMiS7MxgmDHNRL27+DIKwP0iC2wCJbVwWc5Mg==";
+        };
+        _ktaHuYJ8 = {
+            "id" = "ktaHuYJ8";
+            "file" = "diagonalwindows-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-RZNqMmuDS2otZOb4TqoLvIFH3QamCezop1b6501SpIQYAINmkObZx0nibkcSVJW7klecJO9oM6esD78cqFiLdQ==";
+        };
     in {
         "WguEOROv" = _WguEOROv;
         "4GtyI3OY" = _4GtyI3OY;
@@ -410,6 +420,8 @@ let
         "AJqzp9Ve" = _AJqzp9Ve;
         "orlnUKLD" = _orlnUKLD;
         "gDyYJAQT" = _gDyYJAQT;
+        "bG6vMjoB" = _bG6vMjoB;
+        "ktaHuYJ8" = _ktaHuYJ8;
         "forge-1.20.1" = _IpxUHCn0;
         "forge-1.18.2" = _mZfzmsao;
         "forge-1.19.2" = _RB86wqXd;
@@ -434,6 +446,7 @@ let
         "fabric-26.1.2" = _7nHKJfYC;
         "fabric-26.2" = _6dcXwYY3;
         "fabric-26.3" = _orlnUKLD;
+        "fabric-26.4" = _bG6vMjoB;
         "neoforge-1.20.4" = _D3Majojm;
         "neoforge-1.21" = _tojstCyI;
         "neoforge-1.21.1" = _IwUmOLxe;
@@ -451,6 +464,7 @@ let
         "neoforge-26.1.2" = _VbwbzTrn;
         "neoforge-26.2" = _AJqzp9Ve;
         "neoforge-26.3" = _gDyYJAQT;
+        "neoforge-26.4" = _ktaHuYJ8;
         "pkg-v8.0.0-1.20.1-Forge" = _WguEOROv;
         "pkg-v8.0.0-1.20.1-Fabric" = _4GtyI3OY;
         "pkg-v3.0.0-1.18.2-Fabric" = _d94QREs8;
@@ -512,7 +526,8 @@ let
         "pkg-26.1.0" = _7nHKJfYC;
         "pkg-26.2.0" = _AJqzp9Ve;
         "pkg-26.3.0" = _gDyYJAQT;
-        "default" = _gDyYJAQT;
+        "pkg-26.4.0" = _ktaHuYJ8;
+        "default" = _ktaHuYJ8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "diagonal-windows";

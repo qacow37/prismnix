@@ -41,6 +41,11 @@ let
             "file" = "fly_high-1.21.1-2.0.1-all.jar";
             "hash" = "sha512-Uwlu1+gsH94a8rZVgRB4vprB13qAGdCuM4nN7OgMmrhbmcpHHdSOZcGZwfYJiHUqNYK2NP5n3Mmq9Bjje68Ynw==";
         };
+        _ERQmm8qK = {
+            "id" = "ERQmm8qK";
+            "file" = "fly_high-1.21.1-2.0.2-all.jar";
+            "hash" = "sha512-9VvwdSuBqudIWmJCuV88zklntCTkAdxGhkFnKZ0KEWXPcZO6KuSRImV8OEKlbhBH6HnVAdF0WEeQX+Nq1md3gw==";
+        };
     in {
         "zxPjcTp3" = _zxPjcTp3;
         "NloMlKMh" = _NloMlKMh;
@@ -50,9 +55,10 @@ let
         "7P24EW2b" = _7P24EW2b;
         "iU5QOdhE" = _iU5QOdhE;
         "kd9I94Pm" = _kd9I94Pm;
+        "ERQmm8qK" = _ERQmm8qK;
         "forge-1.20.1" = _2czKZyVv;
         "neoforge-1.20.1" = _2czKZyVv;
-        "neoforge-1.21.1" = _kd9I94Pm;
+        "neoforge-1.21.1" = _ERQmm8qK;
         "neoforge-1.21.11" = _iU5QOdhE;
         "pkg-1.0.0" = _zxPjcTp3;
         "pkg-1.0.1" = _NloMlKMh;
@@ -62,7 +68,8 @@ let
         "pkg-2.0.0" = _7P24EW2b;
         "pkg-1-21.11-2.0.0" = _iU5QOdhE;
         "pkg-2.0.1" = _kd9I94Pm;
-        "default" = _kd9I94Pm;
+        "pkg-2.0.2" = _ERQmm8qK;
+        "default" = _ERQmm8qK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fly-high";

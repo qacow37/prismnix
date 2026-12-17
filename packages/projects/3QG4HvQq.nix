@@ -111,6 +111,26 @@ let
             "file" = "stringperfomance-1.1.jar";
             "hash" = "sha512-v1pWIyittL+L2GlmoEuoWva5mth2fOA+aP7PRP4/API/Orq9BXgzDVO/CwxTexAgU+i1nhU+ZpKJqwltB2rUqg==";
         };
+        _1ll3JHRu = {
+            "id" = "1ll3JHRu";
+            "file" = "stringperfomance-mc26.1-1.2.0.jar";
+            "hash" = "sha512-h9VfiY/n7wCRToTLAiU2vJhROXYkvRTkDLoV12Rvt8TSy5CNFAfK6aLW6IWqQaGy/Ez4VKV7mAoBakhK86duig==";
+        };
+        _l2AcvMZB = {
+            "id" = "l2AcvMZB";
+            "file" = "stringperfomance-mc26.2-1.2.0.jar";
+            "hash" = "sha512-nOD/o30hpgVEaAGJlri+lpBg3tJ6vK6H6udNmbmH/h0V0UBlPaCR/eV4scxALT+qEYQ1LUH71UEBHinuTOWemA==";
+        };
+        _RzF7P9L8 = {
+            "id" = "RzF7P9L8";
+            "file" = "stringperfomance-mc26.3-1.2.0.jar";
+            "hash" = "sha512-ZYXqBsoC95qv6IIEyoFg1kjp20BJWZSm14rl3LvKe7RvYQrmGOZQ6sBP95iDU12wLFq6X6li5iRcTRRtR0Wkgw==";
+        };
+        _wdjmq74h = {
+            "id" = "wdjmq74h";
+            "file" = "stringperfomance-mc26.4-1.2.0.jar";
+            "hash" = "sha512-ZOJ7Sx2yRIg83SuYzdLoNWJvnDfGbG2wbcQvbuuCpkGrUg8++DuFGzv6sQqIr89FA/daPtSwXNqllegYNoP4oA==";
+        };
     in {
         "f0GlE80e" = _f0GlE80e;
         "kxUiYKun" = _kxUiYKun;
@@ -134,6 +154,10 @@ let
         "DSunXoE0" = _DSunXoE0;
         "Mj7vWi5J" = _Mj7vWi5J;
         "j6hmVwDK" = _j6hmVwDK;
+        "1ll3JHRu" = _1ll3JHRu;
+        "l2AcvMZB" = _l2AcvMZB;
+        "RzF7P9L8" = _RzF7P9L8;
+        "wdjmq74h" = _wdjmq74h;
         "fabric-1.21.8" = _wWr3uROK;
         "fabric-1.21.10" = _Mj7vWi5J;
         "fabric-1.21.1" = _XLh6znqV;
@@ -146,9 +170,16 @@ let
         "fabric-1.21" = _CDliBtiq;
         "fabric-1.21.9" = _DSunXoE0;
         "fabric-1.21.11" = _j6hmVwDK;
+        "fabric-26.1.2" = _1ll3JHRu;
+        "fabric-26.1.1" = _1ll3JHRu;
+        "fabric-26.1" = _1ll3JHRu;
+        "fabric-26.2" = _l2AcvMZB;
+        "fabric-26.3" = _RzF7P9L8;
+        "fabric-26.4" = _wdjmq74h;
         "pkg-1.0" = _FT0faz1b;
         "pkg-1.1" = _j6hmVwDK;
-        "default" = _j6hmVwDK;
+        "pkg-1.2.0" = _wdjmq74h;
+        "default" = _wdjmq74h;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stringperformance";

@@ -416,6 +416,11 @@ let
             "file" = "carpetgui-2.1.0+1.17.1.jar";
             "hash" = "sha512-sFTZp85XxQJayxm0r0o15BncHR2lTpAz4a85JtwCNomGzGNcLZmSvN7PmnHWcF0evVAQ3x9jFf8G/fT+kGJMrA==";
         };
+        _nBbu2Lpt = {
+            "id" = "nBbu2Lpt";
+            "file" = "carpetgui-2.1.0+26.4.jar";
+            "hash" = "sha512-wxPXX2JS5jWSTlgqQi/ZDSyiw1sFWWDJL/vVbBG+eHdYw2uk4D9CnmXPGWawAZRyuEW1sM9uQr39Bz1KGZyXnQ==";
+        };
     in {
         "1j3MdiZ5" = _1j3MdiZ5;
         "d6JqXKqI" = _d6JqXKqI;
@@ -500,6 +505,7 @@ let
         "ijQKB2OJ" = _ijQKB2OJ;
         "6rLh7b4A" = _6rLh7b4A;
         "x0lJdpLS" = _x0lJdpLS;
+        "nBbu2Lpt" = _nBbu2Lpt;
         "fabric-1.21.4" = _66iF7ocI;
         "fabric-1.21.5" = _Q98iNFKM;
         "fabric-1.19" = _VjrAhd0B;
@@ -540,6 +546,7 @@ let
         "fabric-1.17" = _x0lJdpLS;
         "fabric-1.17.1" = _x0lJdpLS;
         "fabric-26.3" = _K3RaAYvX;
+        "fabric-26.4" = _nBbu2Lpt;
         "pkg-carpetgui-1.0.0+1.21.4" = _1j3MdiZ5;
         "pkg-1.3.1" = _uMyJbTvz;
         "pkg-1.3.2" = _KUVPMKMS;
@@ -578,7 +585,8 @@ let
         "pkg-2.1.0+1.21.11" = _ijQKB2OJ;
         "pkg-2.1.0+1.21.9" = _6rLh7b4A;
         "pkg-2.1.0+1.17.1" = _x0lJdpLS;
-        "default" = _x0lJdpLS;
+        "pkg-2.1.0+26.4" = _nBbu2Lpt;
+        "default" = _nBbu2Lpt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "carpetgui";

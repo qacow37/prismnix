@@ -166,6 +166,21 @@ let
             "file" = "MorePressurePlates-neoforge-26.3-1.5.0.jar";
             "hash" = "sha512-NRSGBR90Xc43VfXy9/LXk8E6OjyzZsADXsNmjePITExzjjiJmWZdVIBgCghRjgRXoWP/Isn4Dl9BZXuXIhnjaw==";
         };
+        _TjUxKWhZ = {
+            "id" = "TjUxKWhZ";
+            "file" = "MorePressurePlates-forge-26.4-1.5.1.jar";
+            "hash" = "sha512-AU//qndRoKhkpvxgpoPw9dHpzYAlWnX9RO84OCl3UztPd0u+KznzGVF8tpcCHUupg1xWOzj1jHYZM/ASf2o+bg==";
+        };
+        _VPaZAeaO = {
+            "id" = "VPaZAeaO";
+            "file" = "MorePressurePlates-neoforge-26.4-1.5.1.jar";
+            "hash" = "sha512-9FkdJkyOq6pcybebfqfoZww10KIMgZF8gFdDEynA8VZHWVCXBfsQSCePd0gORekXpLYsDOQL1rkLt7oYutBdsg==";
+        };
+        _TyC4ouZS = {
+            "id" = "TyC4ouZS";
+            "file" = "MorePressurePlates-fabric-26.4-1.5.1.jar";
+            "hash" = "sha512-zPLMS7M/oQP1BehJ9qFLUz2GRD5ojDHdS2KvDbeMi/wDzuMb3fRVdCMAqsVGttGkY5Q5yiww4Fvr9By54b1vkA==";
+        };
     in {
         "aL3NkH5N" = _aL3NkH5N;
         "dqTbOey9" = _dqTbOey9;
@@ -200,6 +215,9 @@ let
         "BzjeEwAW" = _BzjeEwAW;
         "BebQNzL6" = _BebQNzL6;
         "485PuGw7" = _485PuGw7;
+        "TjUxKWhZ" = _TjUxKWhZ;
+        "VPaZAeaO" = _VPaZAeaO;
+        "TyC4ouZS" = _TyC4ouZS;
         "fabric-1.20.1" = _aL3NkH5N;
         "fabric-1.20.2" = _SKLCIIcm;
         "fabric-1.20.4" = _oLHPLxsZ;
@@ -210,6 +228,7 @@ let
         "fabric-1.21.11" = _W1Zqe5nL;
         "fabric-26.1.2" = _oG47g95Z;
         "fabric-26.3" = _BebQNzL6;
+        "fabric-26.4" = _TyC4ouZS;
         "forge-1.20.1" = _dqTbOey9;
         "forge-1.20.2" = _vFzzEZlA;
         "forge-1.20.4" = _h2Ntyita;
@@ -221,6 +240,7 @@ let
         "forge-1.21.11" = _4QUYm14F;
         "forge-26.1.2" = _5G5KpvLM;
         "forge-26.3" = _BzjeEwAW;
+        "forge-26.4" = _TjUxKWhZ;
         "neoforge-1.20.4" = _yRKGhDZN;
         "neoforge-1.21" = _6wM5RIrH;
         "neoforge-1.21.1" = _ZG429Aaj;
@@ -229,6 +249,7 @@ let
         "neoforge-1.21.11" = _VbbC0Ixj;
         "neoforge-26.1.2" = _Rey0Xnv2;
         "neoforge-26.3" = _485PuGw7;
+        "neoforge-26.4" = _VPaZAeaO;
         "pkg-1.0.4" = _aL3NkH5N;
         "pkg-1.2.1" = _dqTbOey9;
         "pkg-1.2.2" = _kjT7l4xN;
@@ -253,7 +274,8 @@ let
         "pkg-1.4.0" = _oG47g95Z;
         "pkg-1.4.0.1" = _Rey0Xnv2;
         "pkg-1.5.0" = _485PuGw7;
-        "default" = _485PuGw7;
+        "pkg-1.5.1" = _TyC4ouZS;
+        "default" = _TyC4ouZS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-beautiful-pressure-plates";

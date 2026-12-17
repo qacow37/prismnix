@@ -51,6 +51,11 @@ let
             "file" = "Crosshair Enhanced 26.3.zip";
             "hash" = "sha512-8eqPR4GK0Qx65/VUV3FNBcFXkNPzkqwX9rvsfzbf1mrutRDpb6hlVEuCkSx4dOvPW1GaSYWGAuniKGk+SdYJwg==";
         };
+        _nR79Ja6c = {
+            "id" = "nR79Ja6c";
+            "file" = "Crosshair Enhanced 26.4.zip";
+            "hash" = "sha512-9q/n6907KgEweYQrZaK23p636diGbC6mh7HHTgb5U3UysywJZ90oQ3JGy2dTkieQ7/vOiTZ3jYTx378b1/NWLw==";
+        };
     in {
         "K3KQW7JY" = _K3KQW7JY;
         "mZCsc7oe" = _mZCsc7oe;
@@ -62,6 +67,7 @@ let
         "gP6PPErn" = _gP6PPErn;
         "wd5Ngk5G" = _wd5Ngk5G;
         "9F6dg0f3" = _9F6dg0f3;
+        "nR79Ja6c" = _nR79Ja6c;
         "minecraft-1.20" = _K3KQW7JY;
         "minecraft-1.20.1" = _K3KQW7JY;
         "minecraft-1.20.2" = _K3KQW7JY;
@@ -86,10 +92,12 @@ let
         "minecraft-26.1.2" = _gP6PPErn;
         "minecraft-26.2" = _wd5Ngk5G;
         "minecraft-26.3" = _9F6dg0f3;
+        "minecraft-26.4" = _nR79Ja6c;
         "pkg-1.0" = _gP6PPErn;
         "pkg-26.2" = _wd5Ngk5G;
         "pkg-26.3" = _9F6dg0f3;
-        "default" = _9F6dg0f3;
+        "pkg-26.4" = _nR79Ja6c;
+        "default" = _nR79Ja6c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crosshair-enahnced";

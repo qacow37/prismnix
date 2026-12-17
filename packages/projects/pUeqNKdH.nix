@@ -46,6 +46,11 @@ let
             "file" = "scream_disappear_ds-1.1.1-1.jar";
             "hash" = "sha512-4gld3aDUwzx2CmrR0PcgHiC4X7G1qRgdCyq88i87f2WgjrqOCYYYRUsTGMYqqRfIRPbCEqBgSPRLbK5ZcoGhPg==";
         };
+        _TMrZFC7s = {
+            "id" = "TMrZFC7s";
+            "file" = "scream_disappear_ds-1.1.1-2.jar";
+            "hash" = "sha512-9RI6PT33jZlOfJzfhtBYTXuQH/JW0H/G3PKnThazFmEPEIEszgQpVdVkJvx07y50/zJ5QaVniMMoBm1s7DGixg==";
+        };
     in {
         "4lQJ5pxv" = _4lQJ5pxv;
         "DxeaMrvb" = _DxeaMrvb;
@@ -56,6 +61,7 @@ let
         "PrNDe075" = _PrNDe075;
         "EwRTWi11" = _EwRTWi11;
         "vkVKIWVo" = _vkVKIWVo;
+        "TMrZFC7s" = _TMrZFC7s;
         "forge-1.20.1" = _adCQdOEa;
         "forge-1.20.2" = _4lQJ5pxv;
         "forge-1.20.3" = _4lQJ5pxv;
@@ -68,10 +74,12 @@ let
         "neoforge-1.21.1" = _toPxF3kl;
         "neoforge-1.21.11" = _PrNDe075;
         "neoforge-26.3" = _vkVKIWVo;
+        "neoforge-26.4" = _TMrZFC7s;
         "pkg-1.1.0" = _I7582agC;
         "pkg-1.1.1" = _EwRTWi11;
         "pkg-1.1.1-1" = _vkVKIWVo;
-        "default" = _vkVKIWVo;
+        "pkg-1.1.1-2" = _TMrZFC7s;
+        "default" = _TMrZFC7s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "screamdisappear-death-sounds";

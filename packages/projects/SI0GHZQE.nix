@@ -816,6 +816,16 @@ let
             "file" = "drophighlighter-neoforge-1.3.1+26.3.jar";
             "hash" = "sha512-2xOuM1R0q9tS/SYV8eMpD0OdfXNNsU7D1M1vg7AeH4zyuYmGm3RUUoXZTIIJP/mAOffRktsvwQvkZGqYW/YZBQ==";
         };
+        _TWB1oxgj = {
+            "id" = "TWB1oxgj";
+            "file" = "drophighlighter-fabric-1.3.1+26.4.jar";
+            "hash" = "sha512-EZHfu4KEb3KKZtNnvOZabjPzkp61gSTuVbBgUmEabV2gNdbDpKIjrJFgUwYNx7TvrE9QjmZHu91EZvB6XtmY1Q==";
+        };
+        _URTYnXWM = {
+            "id" = "URTYnXWM";
+            "file" = "drophighlighter-neoforge-1.3.1+26.4.jar";
+            "hash" = "sha512-SYJhLdIDu+sSd5WFEUqv1XDie+lteNr8vtE8RXq5JbZ+XlUOwJSdZ7VF1j2C/P6F8aAscfcWkhOxrVts8sIixA==";
+        };
     in {
         "UhE2dBly" = _UhE2dBly;
         "KwQ8unxo" = _KwQ8unxo;
@@ -980,6 +990,8 @@ let
         "gOBRh5u8" = _gOBRh5u8;
         "fPqaTnI9" = _fPqaTnI9;
         "SWeZdJFG" = _SWeZdJFG;
+        "TWB1oxgj" = _TWB1oxgj;
+        "URTYnXWM" = _URTYnXWM;
         "fabric-1.21.11" = _vsWlius2;
         "fabric-1.21.1" = _7vqgKCIY;
         "fabric-1.21.2" = _bz2ZL7N4;
@@ -996,6 +1008,7 @@ let
         "fabric-26.1.2" = _cS4FNhLN;
         "fabric-26.2" = _femLqqgP;
         "fabric-26.3" = _jHN0O4IG;
+        "fabric-26.4" = _TWB1oxgj;
         "neoforge-1.21.11" = _tEEwtIU8;
         "neoforge-1.21.1" = _iU5o50FO;
         "neoforge-1.21.2" = _JMZLrEio;
@@ -1012,6 +1025,7 @@ let
         "neoforge-26.1.2" = _gOBRh5u8;
         "neoforge-26.2" = _fPqaTnI9;
         "neoforge-26.3" = _SWeZdJFG;
+        "neoforge-26.4" = _URTYnXWM;
         "pkg-0.1.0" = _KwQ8unxo;
         "pkg-v1.0.0" = _72Cy6lEm;
         "pkg-v1.0.0-neoforge" = _K8WkyFaj;
@@ -1168,7 +1182,9 @@ let
         "pkg-v1.3.1-neoforge-26.1.2" = _gOBRh5u8;
         "pkg-v1.3.1-neoforge-26.2" = _fPqaTnI9;
         "pkg-v1.3.1-neoforge-26.3" = _SWeZdJFG;
-        "default" = _SWeZdJFG;
+        "pkg-v1.3.1-fabric-26.4" = _TWB1oxgj;
+        "pkg-v1.3.1-neoforge-26.4" = _URTYnXWM;
+        "default" = _URTYnXWM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "drop-highlighter";

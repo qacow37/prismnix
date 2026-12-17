@@ -36,6 +36,11 @@ let
             "file" = "blueseoul_narae_v6.1.jar";
             "hash" = "sha512-H9jRexlvqzxYQFeqWVkdZJSufKC18ZBA5hdEPCoC/FguSgTZ56k3T5e4JT2u4TJ4O54rzzPrZ/DhBsIdT6bqrg==";
         };
+        _MGaJ0PxD = {
+            "id" = "MGaJ0PxD";
+            "file" = "blueseoul_narae_v6.2.jar";
+            "hash" = "sha512-QvIu/eDuTZ9IWags559NNwG5gFkTfezb5RjtTjhlKHzhe71uR7SgR9caBIti/uuBqbw4ROnmCTIobzLf4t78Yg==";
+        };
     in {
         "EooFKnHv" = _EooFKnHv;
         "xekQdmZK" = _xekQdmZK;
@@ -44,26 +49,28 @@ let
         "PqUqE1Cd" = _PqUqE1Cd;
         "JUhUQQEk" = _JUhUQQEk;
         "D4fcIWeT" = _D4fcIWeT;
-        "forge-1.16.5" = _D4fcIWeT;
-        "forge-1.18.2" = _D4fcIWeT;
-        "forge-1.19.2" = _D4fcIWeT;
-        "forge-1.20.1" = _D4fcIWeT;
-        "forge-1.21.1" = _D4fcIWeT;
+        "MGaJ0PxD" = _MGaJ0PxD;
+        "forge-1.16.5" = _MGaJ0PxD;
+        "forge-1.18.2" = _MGaJ0PxD;
+        "forge-1.19.2" = _MGaJ0PxD;
+        "forge-1.20.1" = _MGaJ0PxD;
+        "forge-1.21.1" = _MGaJ0PxD;
         "forge-26.1" = _D4fcIWeT;
         "forge-26.1.1" = _D4fcIWeT;
         "forge-26.1.2" = _D4fcIWeT;
-        "neoforge-1.21.1" = _D4fcIWeT;
-        "neoforge-1.16.5" = _D4fcIWeT;
-        "neoforge-1.18.2" = _D4fcIWeT;
-        "neoforge-1.19.2" = _D4fcIWeT;
-        "neoforge-1.20.1" = _D4fcIWeT;
+        "neoforge-1.21.1" = _MGaJ0PxD;
+        "neoforge-1.16.5" = _MGaJ0PxD;
+        "neoforge-1.18.2" = _MGaJ0PxD;
+        "neoforge-1.19.2" = _MGaJ0PxD;
+        "neoforge-1.20.1" = _MGaJ0PxD;
         "neoforge-26.1" = _D4fcIWeT;
         "neoforge-26.1.1" = _D4fcIWeT;
         "neoforge-26.1.2" = _D4fcIWeT;
         "pkg-4.6" = _hFCv4I7M;
         "pkg-6.0" = _JUhUQQEk;
         "pkg-6.1" = _D4fcIWeT;
-        "default" = _D4fcIWeT;
+        "pkg-6.2" = _MGaJ0PxD;
+        "default" = _MGaJ0PxD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blue-seoul-vehicles";

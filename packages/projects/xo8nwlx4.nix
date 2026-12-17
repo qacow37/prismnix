@@ -51,6 +51,11 @@ let
             "file" = "inventorysorter-1.0.0.jar";
             "hash" = "sha512-HC7+tXbCFNHPNFSay3wFZZ2Hgi1TZn9aAXoyx9mZMWY2xplXn1FoZLzCwzd+mzZdGCnfwUFFrm+71nR5A2fFkA==";
         };
+        _2UgV2Mhh = {
+            "id" = "2UgV2Mhh";
+            "file" = "inventorysorter-1.0.0.jar";
+            "hash" = "sha512-g0p6LGk3GS4n41iNNHWb6HyiVI8r9EUEUcyZZWShw0pL/jPnDAia9VOlngD+IiguJ4IRQmF9UCgv4FHJuqsypQ==";
+        };
     in {
         "Uz31qV9J" = _Uz31qV9J;
         "I1aFEUlC" = _I1aFEUlC;
@@ -62,6 +67,7 @@ let
         "ZuFD3pXj" = _ZuFD3pXj;
         "2xkAi3r8" = _2xkAi3r8;
         "SMN9BJKk" = _SMN9BJKk;
+        "2UgV2Mhh" = _2UgV2Mhh;
         "neoforge-1.21.1" = _Uz31qV9J;
         "neoforge-1.21.2" = _I1aFEUlC;
         "neoforge-1.21.3" = _TdWzaeO0;
@@ -79,8 +85,9 @@ let
         "fabric-1.21.7" = _2xkAi3r8;
         "fabric-1.21.8" = _2xkAi3r8;
         "fabric-26.3" = _SMN9BJKk;
-        "pkg-1.0.0" = _SMN9BJKk;
-        "default" = _SMN9BJKk;
+        "fabric-26.4" = _2UgV2Mhh;
+        "pkg-1.0.0" = _2UgV2Mhh;
+        "default" = _2UgV2Mhh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spolii-inventory-sorter";

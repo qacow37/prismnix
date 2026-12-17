@@ -91,6 +91,21 @@ let
             "file" = "CRE-Datapack-v0.0.5-V2.zip";
             "hash" = "sha512-2+KmAXhE4fR8U0s6vhyJ6tA+cAv/hVDu+TQO95/xP2nGK9lNJJiPFH88eU/295dO9Th1o3HkPd2fH702LeDQ2A==";
         };
+        _8Nn60soI = {
+            "id" = "8Nn60soI";
+            "file" = "CRE-Datapack-v0.0.6.zip";
+            "hash" = "sha512-q20dSBEXE6htK5BVQycDFi86Krr386J4vlJs/ozRtd3qksb3Mr8OStpiFwEHBV6m8GvtCcxbWZSJTkfXm9d9Kw==";
+        };
+        _jL1uUQrk = {
+            "id" = "jL1uUQrk";
+            "file" = "CRE-v0.0.6-NeoForge.jar";
+            "hash" = "sha512-de51kR9hPYb6i5ORHbjX5XB9Cm6rMo+XcQsIl23MOGP0xBlFmJpH9Cn0Yk2QyLao14Uc9Ut/3E88bbl8NW9ZMg==";
+        };
+        _OtGwYykO = {
+            "id" = "OtGwYykO";
+            "file" = "CRE-v0.0.6-Fabric.jar";
+            "hash" = "sha512-BgSDruh6iqIKr3KLBza80tbmO3vUgMZYOz3dTCFSAno9l0K/wlQXUmmzZZfZ6ljmtrUzIHYtv29D3GaWxk62+Q==";
+        };
     in {
         "GuSz7fGe" = _GuSz7fGe;
         "mgnFG5fn" = _mgnFG5fn;
@@ -110,16 +125,20 @@ let
         "ZSuIMbDk" = _ZSuIMbDk;
         "Ibc5VAVy" = _Ibc5VAVy;
         "RGozeF8T" = _RGozeF8T;
-        "fabric-1.21.1" = _Ibc5VAVy;
-        "neoforge-1.21.1" = _ZSuIMbDk;
-        "datapack-1.21" = _RGozeF8T;
-        "datapack-1.21.1" = _RGozeF8T;
+        "8Nn60soI" = _8Nn60soI;
+        "jL1uUQrk" = _jL1uUQrk;
+        "OtGwYykO" = _OtGwYykO;
+        "fabric-1.21.1" = _OtGwYykO;
+        "neoforge-1.21.1" = _jL1uUQrk;
+        "datapack-1.21" = _8Nn60soI;
+        "datapack-1.21.1" = _8Nn60soI;
         "pkg-0.0.1" = _dbDnOB7A;
         "pkg-0.0.2" = _GnjhHy7y;
         "pkg-0.0.3" = _MjxGgCzG;
         "pkg-0.0.4" = _DMuwwW7G;
         "pkg-0.0.5" = _RGozeF8T;
-        "default" = _RGozeF8T;
+        "pkg-0.0.6" = _OtGwYykO;
+        "default" = _OtGwYykO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cre";

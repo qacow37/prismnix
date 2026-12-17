@@ -3391,6 +3391,21 @@ let
             "file" = "Roundabout-forge-1.20.1-3.8.2.jar";
             "hash" = "sha512-g7vRAys7iax0m9iGF9Y3K1Pdm0QLEDVCqUmnnHqBy0D6Bd1jypuwLD8v5bZE+iamO5/xLSBJaAtlpeS2uPB++Q==";
         };
+        _G3rJewSV = {
+            "id" = "G3rJewSV";
+            "file" = "Roundabout-fabric-1.20.1-3.8.3.jar";
+            "hash" = "sha512-boE1wex5Ays6ebnm4tlhSy2C6VkzAwcERtS15NZDa5Sn9klsRXg+dCuTamUbItCo3APArsZqzysyNv1r7gEzuA==";
+        };
+        _wxix9JAK = {
+            "id" = "wxix9JAK";
+            "file" = "Roundabout-forge-1.20.1-3.8.3.jar";
+            "hash" = "sha512-Fg21nc9AP5n3804Q7EvP/RYxogBNfec/39l6nMna0TqikhN8GrXZu9kP3xY+UtuYLd8oBIfSIP3tIUy6zn7Rgg==";
+        };
+        _pQgEL9Aq = {
+            "id" = "pQgEL9Aq";
+            "file" = "Roundabout-fabric-1.20.1-3.8.4.jar";
+            "hash" = "sha512-m1wjxzdel5sRhXVWXkxGNBi3fitnYP0mjYQDrzEwDa4HIGdloTr5zoBEI4BZYbPAIRmIwV8Q7+rS9mMEV+nnRg==";
+        };
     in {
         "IBC5eZVT" = _IBC5eZVT;
         "hu49wVYJ" = _hu49wVYJ;
@@ -4070,8 +4085,11 @@ let
         "rcHxUf7r" = _rcHxUf7r;
         "veUgiCtg" = _veUgiCtg;
         "Jjr70f7M" = _Jjr70f7M;
-        "fabric-1.20.1" = _veUgiCtg;
-        "forge-1.20.1" = _Jjr70f7M;
+        "G3rJewSV" = _G3rJewSV;
+        "wxix9JAK" = _wxix9JAK;
+        "pQgEL9Aq" = _pQgEL9Aq;
+        "fabric-1.20.1" = _pQgEL9Aq;
+        "forge-1.20.1" = _wxix9JAK;
         "forge-1.20.2" = _f749OaVt;
         "forge-1.20.3" = _f749OaVt;
         "forge-1.20.4" = _f749OaVt;
@@ -4423,7 +4441,9 @@ let
         "pkg-3.8.0" = _gReASpZC;
         "pkg-3.8.1" = _rcHxUf7r;
         "pkg-3.8.2" = _Jjr70f7M;
-        "default" = _Jjr70f7M;
+        "pkg-3.8.3" = _wxix9JAK;
+        "pkg-3.8.4" = _pQgEL9Aq;
+        "default" = _pQgEL9Aq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "roundabout_the_jojo_mod";

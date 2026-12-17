@@ -81,6 +81,11 @@ let
             "file" = "BetterFusionReactor-1.21.1-1.5.9rc1.jar";
             "hash" = "sha512-tsVRr1kFmF87H8JRTT5kWcvC1IMZndYkL93dt5ncyB8hRLyqYcY+ZQlfbLLt3Huhg1qDoU31lF7wfTa9o3b7jg==";
         };
+        _UIeDbRF1 = {
+            "id" = "UIeDbRF1";
+            "file" = "BetterFusionReactor-1.20.1-1.4.16.jar";
+            "hash" = "sha512-Uwfoz84t5/r/9Xa3h81aY5mSpc4OdaEwoEmrFBloqcox+oSHqt5QMNFdLGM+3jzLDr6MUK22vqbS8189HuUxdA==";
+        };
     in {
         "NahjVhC2" = _NahjVhC2;
         "zH9vIEAH" = _zH9vIEAH;
@@ -98,12 +103,13 @@ let
         "IhEEvqcG" = _IhEEvqcG;
         "dsous8H5" = _dsous8H5;
         "C7Xjk3uY" = _C7Xjk3uY;
+        "UIeDbRF1" = _UIeDbRF1;
         "forge-1.19.2" = _1rD7BpJi;
         "forge-1.16.5" = _zH9vIEAH;
         "forge-1.18.2" = _Cscbp9JV;
         "forge-1.12.2" = _7c6tmxrd;
-        "forge-1.20.1" = _dsous8H5;
-        "neoforge-1.20.1" = _dsous8H5;
+        "forge-1.20.1" = _UIeDbRF1;
+        "neoforge-1.20.1" = _UIeDbRF1;
         "neoforge-1.21.1" = _C7Xjk3uY;
         "pkg-1.3.2" = _NahjVhC2;
         "pkg-1.1.1" = _zH9vIEAH;
@@ -117,7 +123,8 @@ let
         "pkg-1.5.9b1" = _IhEEvqcG;
         "pkg-1.4.15" = _dsous8H5;
         "pkg-1.5.9rc1" = _C7Xjk3uY;
-        "default" = _C7Xjk3uY;
+        "pkg-1.4.16" = _UIeDbRF1;
+        "default" = _UIeDbRF1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-fusion-reactor-for-mekanism";

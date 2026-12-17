@@ -471,6 +471,11 @@ let
             "file" = "smoothscroll-3.1.1.jar";
             "hash" = "sha512-GdugjtOikDWaCMQJbtedRBXJIvCKYs2G7iooP+RehnklcpJMt9yixVF7oUpsYyQyKvMGjwD3xnP19DylAPez7Q==";
         };
+        _uF5CL3Yw = {
+            "id" = "uF5CL3Yw";
+            "file" = "smoothscroll-3.1.2.jar";
+            "hash" = "sha512-RchwcFxIpGHfHqZLs8dBEpJh1/2LLhQs80ru5fD7n8jdgFwkSiU0nP9pw3S5Qm7kAdx8jGI0ZDNzPIhatU/KVg==";
+        };
     in {
         "9MgO8UID" = _9MgO8UID;
         "4i7CPdKx" = _4i7CPdKx;
@@ -566,6 +571,7 @@ let
         "fE9IISvs" = _fE9IISvs;
         "8YRPLOKy" = _8YRPLOKy;
         "uRjpyMWv" = _uRjpyMWv;
+        "uF5CL3Yw" = _uF5CL3Yw;
         "fabric-1.20.1" = _wxv3N1CR;
         "fabric-1.20.2" = _PKx47WfY;
         "fabric-1.20.3" = _SD7qm6Aq;
@@ -590,7 +596,7 @@ let
         "fabric-26.2" = _PLF6iAzh;
         "fabric-26.3-snapshot-9" = _3h8tO1X1;
         "fabric-26.3" = _fE9IISvs;
-        "fabric-26.4" = _uRjpyMWv;
+        "fabric-26.4" = _uF5CL3Yw;
         "quilt-1.20.1" = _wxv3N1CR;
         "quilt-1.20.2" = _PKx47WfY;
         "quilt-1.20.3" = _SD7qm6Aq;
@@ -615,7 +621,7 @@ let
         "quilt-26.2" = _PLF6iAzh;
         "quilt-26.3-snapshot-9" = _3h8tO1X1;
         "quilt-26.3" = _fE9IISvs;
-        "quilt-26.4" = _uRjpyMWv;
+        "quilt-26.4" = _uF5CL3Yw;
         "pkg-1.4.0" = _9MgO8UID;
         "pkg-1.4.1" = _4i7CPdKx;
         "pkg-1.5.0" = _jo5rtg4w;
@@ -682,7 +688,8 @@ let
         "pkg-3.0.2" = _fE9IISvs;
         "pkg-3.1.0" = _8YRPLOKy;
         "pkg-3.1.1" = _uRjpyMWv;
-        "default" = _uRjpyMWv;
+        "pkg-3.1.2" = _uF5CL3Yw;
+        "default" = _uF5CL3Yw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-scroll";

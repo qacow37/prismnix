@@ -456,6 +456,11 @@ let
             "file" = "notenoughpots-26.3-fabric-1.6.jar";
             "hash" = "sha512-Nl71lwSm94ILoNvLjt5D5sK31+aiPkquGSyJaWXekPQhYcWjq0FvU3wHMw87f+v0lEby+7YpVN8As26t1YL2AA==";
         };
+        _bGodjXJq = {
+            "id" = "bGodjXJq";
+            "file" = "notenoughpots-26.4-forge-1.6.jar";
+            "hash" = "sha512-Tyq2Z3QkFCv6+borBBrtt6rO7BrtpXedHv8ejf6eq5Ta4jBRCbHsE/nmb2tGBJgxO0IXSDvQAb4s7HLUvEVEYw==";
+        };
     in {
         "cKmbsWr4" = _cKmbsWr4;
         "1WgGsd9t" = _1WgGsd9t;
@@ -548,6 +553,7 @@ let
         "JTnt5e9h" = _JTnt5e9h;
         "6wEFAZbu" = _6wEFAZbu;
         "N7Pi6QCg" = _N7Pi6QCg;
+        "bGodjXJq" = _bGodjXJq;
         "fabric-1.21" = _iavkxjxV;
         "fabric-1.21.1" = _iavkxjxV;
         "fabric-1.21.3" = _2CMWv32Z;
@@ -609,6 +615,7 @@ let
         "forge-1.13.2" = _m1vp4Jui;
         "forge-1.20.1" = _GgAAQdez;
         "forge-26.3" = _JTnt5e9h;
+        "forge-26.4" = _bGodjXJq;
         "neoforge-1.21" = _xkxJoTuE;
         "neoforge-1.21.1" = _xkxJoTuE;
         "neoforge-1.21.3" = _kcrE91f3;
@@ -635,8 +642,8 @@ let
         "pkg-1.4.1" = _rHDAZHBI;
         "pkg-1.5" = _xeBm6Ecw;
         "pkg-1.5.1" = _X5j9Rzaf;
-        "pkg-1.6" = _N7Pi6QCg;
-        "default" = _N7Pi6QCg;
+        "pkg-1.6" = _bGodjXJq;
+        "default" = _bGodjXJq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "not-enough-pots";

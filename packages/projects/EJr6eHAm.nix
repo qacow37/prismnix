@@ -151,6 +151,11 @@ let
             "file" = "exotherm-but-anyminer-universal-5.7.2 (latest).jar";
             "hash" = "sha512-urjvbe3XzPQE05CLVB0pmBS0cinvXzLO2XS8cAhtN4wP24UZjKigTubo4SsE0WB5gmujZ5Cm6s1N7LwMNZpCUw==";
         };
+        _Zoamjuhc = {
+            "id" = "Zoamjuhc";
+            "file" = "exotherm-but-anyminer-universal-5.8.1 (latest).jar";
+            "hash" = "sha512-cwwjrckp0VEy8kkZkEhgp9YF7dc+DPd0HWYw2i3FiOg3bfa7bvOOqYGpM2XbbdPQWWoWqSGxWq1laSMARpEeiQ==";
+        };
     in {
         "oCd1v4ow" = _oCd1v4ow;
         "DziKisV0" = _DziKisV0;
@@ -182,7 +187,8 @@ let
         "xmMOvgsK" = _xmMOvgsK;
         "ZOENhyER" = _ZOENhyER;
         "qZdJCl0F" = _qZdJCl0F;
-        "fabric-26.2" = _qZdJCl0F;
+        "Zoamjuhc" = _Zoamjuhc;
+        "fabric-26.2" = _Zoamjuhc;
         "fabric-26.3-pre-2" = _ZOENhyER;
         "fabric-26.3-snapshot-1" = _ZOENhyER;
         "fabric-26.3-snapshot-2" = _ZOENhyER;
@@ -199,7 +205,7 @@ let
         "fabric-26.3-rc-1" = _ZOENhyER;
         "fabric-26.3-rc-2" = _ZOENhyER;
         "fabric-26.3-rc-3" = _ZOENhyER;
-        "fabric-26.3" = _qZdJCl0F;
+        "fabric-26.3" = _Zoamjuhc;
         "fabric-26.4-snapshot-1" = _ZOENhyER;
         "fabric-26.4-snapshot-2" = _ZOENhyER;
         "fabric-26.4-snapshot-3" = _ZOENhyER;
@@ -215,9 +221,12 @@ let
         "fabric-26.4-pre-2" = _ZOENhyER;
         "fabric-26.4-pre-1" = _ZOENhyER;
         "fabric-26.4-rc-2" = _ZOENhyER;
-        "fabric-26.4" = _qZdJCl0F;
-        "fabric-26.4.1-rc-1" = _qZdJCl0F;
-        "neoforge-26.2" = _qZdJCl0F;
+        "fabric-26.4" = _Zoamjuhc;
+        "fabric-26.4.1-rc-1" = _Zoamjuhc;
+        "fabric-26.4.1-rc-3" = _Zoamjuhc;
+        "fabric-26.4.1-rc-2" = _Zoamjuhc;
+        "fabric-26.4.1-rc-4" = _Zoamjuhc;
+        "neoforge-26.2" = _Zoamjuhc;
         "neoforge-26.3-snapshot-1" = _ZOENhyER;
         "neoforge-26.3-snapshot-2" = _ZOENhyER;
         "neoforge-26.3-snapshot-3" = _ZOENhyER;
@@ -234,7 +243,7 @@ let
         "neoforge-26.3-rc-1" = _ZOENhyER;
         "neoforge-26.3-rc-2" = _ZOENhyER;
         "neoforge-26.3-rc-3" = _ZOENhyER;
-        "neoforge-26.3" = _qZdJCl0F;
+        "neoforge-26.3" = _Zoamjuhc;
         "neoforge-26.4-snapshot-1" = _ZOENhyER;
         "neoforge-26.4-snapshot-2" = _ZOENhyER;
         "neoforge-26.4-snapshot-3" = _ZOENhyER;
@@ -250,9 +259,12 @@ let
         "neoforge-26.4-pre-2" = _ZOENhyER;
         "neoforge-26.4-pre-1" = _ZOENhyER;
         "neoforge-26.4-rc-2" = _ZOENhyER;
-        "neoforge-26.4" = _qZdJCl0F;
-        "neoforge-26.4.1-rc-1" = _qZdJCl0F;
-        "quilt-26.2" = _qZdJCl0F;
+        "neoforge-26.4" = _Zoamjuhc;
+        "neoforge-26.4.1-rc-1" = _Zoamjuhc;
+        "neoforge-26.4.1-rc-3" = _Zoamjuhc;
+        "neoforge-26.4.1-rc-2" = _Zoamjuhc;
+        "neoforge-26.4.1-rc-4" = _Zoamjuhc;
+        "quilt-26.2" = _Zoamjuhc;
         "quilt-26.3-snapshot-1" = _ZOENhyER;
         "quilt-26.3-snapshot-2" = _ZOENhyER;
         "quilt-26.3-snapshot-3" = _ZOENhyER;
@@ -269,7 +281,7 @@ let
         "quilt-26.3-rc-1" = _ZOENhyER;
         "quilt-26.3-rc-2" = _ZOENhyER;
         "quilt-26.3-rc-3" = _ZOENhyER;
-        "quilt-26.3" = _qZdJCl0F;
+        "quilt-26.3" = _Zoamjuhc;
         "quilt-26.4-snapshot-1" = _ZOENhyER;
         "quilt-26.4-snapshot-2" = _ZOENhyER;
         "quilt-26.4-snapshot-3" = _ZOENhyER;
@@ -285,9 +297,12 @@ let
         "quilt-26.4-pre-2" = _ZOENhyER;
         "quilt-26.4-pre-1" = _ZOENhyER;
         "quilt-26.4-rc-2" = _ZOENhyER;
-        "quilt-26.4" = _qZdJCl0F;
-        "quilt-26.4.1-rc-1" = _qZdJCl0F;
-        "forge-26.2" = _qZdJCl0F;
+        "quilt-26.4" = _Zoamjuhc;
+        "quilt-26.4.1-rc-1" = _Zoamjuhc;
+        "quilt-26.4.1-rc-3" = _Zoamjuhc;
+        "quilt-26.4.1-rc-2" = _Zoamjuhc;
+        "quilt-26.4.1-rc-4" = _Zoamjuhc;
+        "forge-26.2" = _Zoamjuhc;
         "forge-26.3-snapshot-1" = _ZOENhyER;
         "forge-26.3-snapshot-2" = _ZOENhyER;
         "forge-26.3-snapshot-3" = _ZOENhyER;
@@ -304,7 +319,7 @@ let
         "forge-26.3-rc-1" = _ZOENhyER;
         "forge-26.3-rc-2" = _ZOENhyER;
         "forge-26.3-rc-3" = _ZOENhyER;
-        "forge-26.3" = _qZdJCl0F;
+        "forge-26.3" = _Zoamjuhc;
         "forge-26.4-snapshot-1" = _ZOENhyER;
         "forge-26.4-snapshot-2" = _ZOENhyER;
         "forge-26.4-snapshot-3" = _ZOENhyER;
@@ -320,8 +335,11 @@ let
         "forge-26.4-pre-2" = _ZOENhyER;
         "forge-26.4-pre-1" = _ZOENhyER;
         "forge-26.4-rc-2" = _ZOENhyER;
-        "forge-26.4" = _qZdJCl0F;
-        "forge-26.4.1-rc-1" = _qZdJCl0F;
+        "forge-26.4" = _Zoamjuhc;
+        "forge-26.4.1-rc-1" = _Zoamjuhc;
+        "forge-26.4.1-rc-3" = _Zoamjuhc;
+        "forge-26.4.1-rc-2" = _Zoamjuhc;
+        "forge-26.4.1-rc-4" = _Zoamjuhc;
         "pkg-1.0.0" = _oCd1v4ow;
         "pkg-1.1.0" = _DziKisV0;
         "pkg-1.3.0" = _rbBzZ2Jp;
@@ -346,7 +364,8 @@ let
         "pkg-5.7.0" = _hEyTxgcR;
         "pkg-5.7.1" = _xmMOvgsK;
         "pkg-5.7.2" = _qZdJCl0F;
-        "default" = _qZdJCl0F;
+        "pkg-5.8.1" = _Zoamjuhc;
+        "default" = _Zoamjuhc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exothermbutanyminer";

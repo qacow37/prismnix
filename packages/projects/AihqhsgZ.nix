@@ -206,6 +206,51 @@ let
             "file" = "FastImageFrames-26.4-fabric-1.9.0.jar";
             "hash" = "sha512-BLY57CfkRTjPheai9MfCXFkAsZ/1pVpCVBRk+33CePYjwNriku8CFRJLsbF81uCU//fdPFlM45L+r+Rr5CkfHQ==";
         };
+        _AVs0sUB2 = {
+            "id" = "AVs0sUB2";
+            "file" = "FastImageFrames-1.21.4-fabric-1.10.1.jar";
+            "hash" = "sha512-qVGZYRmlYp2oE1p5TJoY23m8N21sHrn+mdaTU+O1YDjsP69Vg/UhnRj5ELAE+ecw2DkviXUOn1k5Y5JWDs8OaQ==";
+        };
+        _5MtO8n9G = {
+            "id" = "5MtO8n9G";
+            "file" = "FastImageFrames-1.21.5-fabric-1.10.1.jar";
+            "hash" = "sha512-I1fXPI+9AzMw8Fp9lxNPSkw2F9E9umZJju0aGu9ObKwhHzqqdgMxTvGyO/Nc3at28M4kIN3gtCkSzv5IxKV0Hw==";
+        };
+        _AEjdCorJ = {
+            "id" = "AEjdCorJ";
+            "file" = "FastImageFrames-1.21.6-1.21.8-fabric-1.10.1.jar";
+            "hash" = "sha512-x6okSKUG8UaKFP3HO+PlzJMQyR1zmwRQetGwJqoAgvgT+F3L1eQzdELJHtRUdGo5kzIpBmHuD2v6AvBkrirHRg==";
+        };
+        _P56e7el8 = {
+            "id" = "P56e7el8";
+            "file" = "FastImageFrames-1.21.9-1.21.10-fabric-1.10.1.jar";
+            "hash" = "sha512-mCSOvQ34n6j2xChxnYOzlBaSybM1B3lE0dBqgtd19sFqSEeBf5XejZhKERop2qxlB8OsEuIRHVc2E3O2Ga9wFQ==";
+        };
+        _d89mD5GK = {
+            "id" = "d89mD5GK";
+            "file" = "FastImageFrames-1.21.11-fabric-1.10.1.jar";
+            "hash" = "sha512-JwGUe5H8cgv0HcYA+iyda13TZJSrd0hElXTmF85Ajx+e716DoZI8zVuS0FbRRzqXBzGT92PDB5QUkl+SreG3kA==";
+        };
+        _BUrOh5SU = {
+            "id" = "BUrOh5SU";
+            "file" = "FastImageFrames-26.1-fabric-1.10.1.jar";
+            "hash" = "sha512-yrmizdo/q3saEta0aGooLpxwBh/OoWv7aoU3T3CbGYyr0SRNvvc2ASR9nPsLG3XsvwIBTVznT9e2yYEj4gP9fw==";
+        };
+        _R961EjWJ = {
+            "id" = "R961EjWJ";
+            "file" = "FastImageFrames-26.2-fabric-1.10.1.jar";
+            "hash" = "sha512-MFR5s+4R1HfxMgfcH57r0KQICD5fQmN99gXSSUzNkH+15Jmy65Dj7VOjvFMOlgXgONGPsU72SxY1ZgyiYHPPPA==";
+        };
+        _2zCVlSpD = {
+            "id" = "2zCVlSpD";
+            "file" = "FastImageFrames-26.3-fabric-1.10.1.jar";
+            "hash" = "sha512-n7qXcQyweTY4P3rLMUrq+tuBH7nsYXhbL8jNTKzpTT2qJaiMlC2cxvxa1nEdAjnjlw7o2wVjiHUwDbJbfPLh4Q==";
+        };
+        _MYOvmCvd = {
+            "id" = "MYOvmCvd";
+            "file" = "FastImageFrames-26.4-fabric-1.10.1.jar";
+            "hash" = "sha512-L7/kQoNAd1McqknXX9rjJuhApaBPAvxoD/0flZ7VcXGFSGgVoVCQUtBqm93BeODDwX1Ch8mm1463h4bfFcv+eQ==";
+        };
     in {
         "PREVuBF7" = _PREVuBF7;
         "RgDzVXUf" = _RgDzVXUf;
@@ -248,20 +293,29 @@ let
         "jZSgZLii" = _jZSgZLii;
         "pzrv437q" = _pzrv437q;
         "tLw2ZjEX" = _tLw2ZjEX;
-        "fabric-1.21.4" = _70olXymR;
-        "fabric-1.21.5" = _GbS3P9ze;
-        "fabric-1.21.6" = _y8tqoM37;
-        "fabric-1.21.7" = _y8tqoM37;
-        "fabric-1.21.8" = _y8tqoM37;
-        "fabric-1.21.10" = _r6eqOACJ;
-        "fabric-1.21.9" = _r6eqOACJ;
-        "fabric-1.21.11" = _bYA9QfyV;
-        "fabric-26.1" = _OeQGVE4U;
-        "fabric-26.1.1" = _OeQGVE4U;
-        "fabric-26.1.2" = _OeQGVE4U;
-        "fabric-26.2" = _jZSgZLii;
-        "fabric-26.3" = _pzrv437q;
-        "fabric-26.4" = _tLw2ZjEX;
+        "AVs0sUB2" = _AVs0sUB2;
+        "5MtO8n9G" = _5MtO8n9G;
+        "AEjdCorJ" = _AEjdCorJ;
+        "P56e7el8" = _P56e7el8;
+        "d89mD5GK" = _d89mD5GK;
+        "BUrOh5SU" = _BUrOh5SU;
+        "R961EjWJ" = _R961EjWJ;
+        "2zCVlSpD" = _2zCVlSpD;
+        "MYOvmCvd" = _MYOvmCvd;
+        "fabric-1.21.4" = _AVs0sUB2;
+        "fabric-1.21.5" = _5MtO8n9G;
+        "fabric-1.21.6" = _AEjdCorJ;
+        "fabric-1.21.7" = _AEjdCorJ;
+        "fabric-1.21.8" = _AEjdCorJ;
+        "fabric-1.21.10" = _P56e7el8;
+        "fabric-1.21.9" = _P56e7el8;
+        "fabric-1.21.11" = _d89mD5GK;
+        "fabric-26.1" = _BUrOh5SU;
+        "fabric-26.1.1" = _BUrOh5SU;
+        "fabric-26.1.2" = _BUrOh5SU;
+        "fabric-26.2" = _R961EjWJ;
+        "fabric-26.3" = _2zCVlSpD;
+        "fabric-26.4" = _MYOvmCvd;
         "pkg-1.5.0+1.21.4" = _PREVuBF7;
         "pkg-1.5.0+1.21.5" = _RgDzVXUf;
         "pkg-1.5.0+1.21.6-1.21.8" = _KmTgAcIw;
@@ -303,7 +357,16 @@ let
         "pkg-1.9.0+26.2" = _jZSgZLii;
         "pkg-1.9.0+26.3" = _pzrv437q;
         "pkg-1.9.0+26.4" = _tLw2ZjEX;
-        "default" = _tLw2ZjEX;
+        "pkg-1.10.1+1.21.4" = _AVs0sUB2;
+        "pkg-1.10.1+1.21.5" = _5MtO8n9G;
+        "pkg-1.10.1+1.21.6-1.21.8" = _AEjdCorJ;
+        "pkg-1.10.1+1.21.9-1.21.10" = _P56e7el8;
+        "pkg-1.10.1+1.21.11" = _d89mD5GK;
+        "pkg-1.10.1+26.1" = _BUrOh5SU;
+        "pkg-1.10.1+26.2" = _R961EjWJ;
+        "pkg-1.10.1+26.3" = _2zCVlSpD;
+        "pkg-1.10.1+26.4" = _MYOvmCvd;
+        "default" = _MYOvmCvd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fastimageframe";

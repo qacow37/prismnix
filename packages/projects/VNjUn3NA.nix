@@ -4216,6 +4216,11 @@ let
             "file" = "seasonhud-neoforge-26.3-2.0.12.jar";
             "hash" = "sha512-iLMi7TZmfmntLatTGLK7jT+9p+yzoR4uSAT5YFGqRRJrvUysV19vpgfAEEO688ioIbqAbXcHDA0n/MjnFBVDzw==";
         };
+        _q0gUtUON = {
+            "id" = "q0gUtUON";
+            "file" = "seasonhud-neoforge-26.4-2.0.12.jar";
+            "hash" = "sha512-c1Z3vvUeluquc3ZHotXmLtfSxaWUhb7iTUCNxoiLfSTM08lbYiPBB4mH13TbyX/oQPr41U+lbmBSSy5VURIjCQ==";
+        };
     in {
         "QfkDo63N" = _QfkDo63N;
         "iDJlSLj1" = _iDJlSLj1;
@@ -5060,6 +5065,7 @@ let
         "UtJNbVWT" = _UtJNbVWT;
         "wDtQcOxU" = _wDtQcOxU;
         "waLYnkVF" = _waLYnkVF;
+        "q0gUtUON" = _q0gUtUON;
         "forge-1.16.5" = _dTDZr4ND;
         "forge-1.18.2" = _YkZ0V2U1;
         "forge-1.19.2" = _qo1jzz5q;
@@ -5108,6 +5114,7 @@ let
         "neoforge-26.1.2" = _UtJNbVWT;
         "neoforge-26.2" = _wDtQcOxU;
         "neoforge-26.3" = _waLYnkVF;
+        "neoforge-26.4" = _q0gUtUON;
         "pkg-1.16.5-1.4.9" = _QfkDo63N;
         "pkg-1.18.2-1.4.9" = _iDJlSLj1;
         "pkg-1.19.2-1.4.9" = _icUvJKnf;
@@ -5800,7 +5807,8 @@ let
         "pkg-26.1.2-2.0.12" = _UtJNbVWT;
         "pkg-26.2-2.0.12" = _wDtQcOxU;
         "pkg-26.3-2.0.12" = _waLYnkVF;
-        "default" = _waLYnkVF;
+        "pkg-26.4-2.0.12" = _q0gUtUON;
+        "default" = _q0gUtUON;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seasonhud";

@@ -81,6 +81,16 @@ let
             "file" = "BoatCam-1.2.1-26.3.jar";
             "hash" = "sha512-UinJxTj9gXSanR7jFUVKc6L9DJC7xtZnbt4PGiuRHT4AaE8antEUWM8WWamEoEv5FDMOQBabwpHYmvnuaBvRqQ==";
         };
+        _71S15rW9 = {
+            "id" = "71S15rW9";
+            "file" = "BoatCam-1.2.2-26.3.jar";
+            "hash" = "sha512-Zy3+tY9c33oRC6MmLxKVJLSYhkDOU7envQ6evSCbviwfsPUjNa62iYnkVf0IL7o2ReQ541It78alkn0zsyhZHg==";
+        };
+        _uCwipvnF = {
+            "id" = "uCwipvnF";
+            "file" = "BoatCam-1.2.2-26.4.jar";
+            "hash" = "sha512-tZH12U2/pwtMMSEHYrvqIIFvTZbiJ0TXuPRkOUBMKOCsABeM83WIKXQ54I3NrkLNBbej3aUahdhCOw0fqGwjgA==";
+        };
     in {
         "BTlBno0X" = _BTlBno0X;
         "G4VkJBps" = _G4VkJBps;
@@ -98,6 +108,8 @@ let
         "j1IX19Q8" = _j1IX19Q8;
         "dFirQ3ii" = _dFirQ3ii;
         "vmxqAWHL" = _vmxqAWHL;
+        "71S15rW9" = _71S15rW9;
+        "uCwipvnF" = _uCwipvnF;
         "fabric-1.21.3" = _F9gYLCS8;
         "fabric-1.21.4" = _F9gYLCS8;
         "fabric-1.21.5" = _F9gYLCS8;
@@ -118,7 +130,8 @@ let
         "fabric-26.1.1" = _j1IX19Q8;
         "fabric-26.1.2" = _j1IX19Q8;
         "fabric-26.2" = _dFirQ3ii;
-        "fabric-26.3" = _vmxqAWHL;
+        "fabric-26.3" = _71S15rW9;
+        "fabric-26.4" = _uCwipvnF;
         "pkg-0.0.1" = _BTlBno0X;
         "pkg-0.0.2" = _G4VkJBps;
         "pkg-0.0.3" = _MUjdUeOb;
@@ -135,7 +148,9 @@ let
         "pkg-1.2.1-26.1.x" = _j1IX19Q8;
         "pkg-1.2.1-26.2" = _dFirQ3ii;
         "pkg-1.2.1-26.3" = _vmxqAWHL;
-        "default" = _vmxqAWHL;
+        "pkg-1.2.2-26.3" = _71S15rW9;
+        "pkg-1.2.2-26.4" = _uCwipvnF;
+        "default" = _uCwipvnF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boatcam";

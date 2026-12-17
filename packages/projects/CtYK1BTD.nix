@@ -741,6 +741,21 @@ let
             "file" = "bacterium-neoforge-1.21.9-1.0.8.1.jar";
             "hash" = "sha512-p9vFRSGrQ2Y+HHS06SdlIE9JUQ1fN9nDatfll9J+tAWu3Gqp6FNrKnY4hFO3EgXgBjVwPiOyHpQk1kbCVXUZpw==";
         };
+        _sbGIU2yW = {
+            "id" = "sbGIU2yW";
+            "file" = "bacterium-fabric-26.4-26.4.0.0.jar";
+            "hash" = "sha512-bwHYlCCHels6peTkYvlOo9MozQsp8pXrVw1GKvXV0CLcddUzb6D7gpvInXc/LHP6hkUFmQQ24+77gxepATFVsw==";
+        };
+        _TqInDUUy = {
+            "id" = "TqInDUUy";
+            "file" = "bacterium-forge-26.4-26.4.0.0.jar";
+            "hash" = "sha512-rGAPxr1lPZAd4qmgDxBybLVC3MzKTnfaWbYPw+0bfLbAaF2XGuVqrD+Ohy3WqvPp9oQE/4Kf4accCeyTomg2/g==";
+        };
+        _HPvMmYDP = {
+            "id" = "HPvMmYDP";
+            "file" = "bacterium-neoforge-26.4-26.4.0.0.jar";
+            "hash" = "sha512-YRpoGvF1qqOHf5sE0YZRpgt/NHxwmtuq/Fdzgt+1hzYYRXF6ywYR1IJ/LUNWXurOVHEhQ8iOnVpcW1As3xH5Vw==";
+        };
     in {
         "mGeKx5AH" = _mGeKx5AH;
         "DbP8ByAx" = _DbP8ByAx;
@@ -890,6 +905,9 @@ let
         "I5aq4PCi" = _I5aq4PCi;
         "EX36fiqC" = _EX36fiqC;
         "KN7xLCRi" = _KN7xLCRi;
+        "sbGIU2yW" = _sbGIU2yW;
+        "TqInDUUy" = _TqInDUUy;
+        "HPvMmYDP" = _HPvMmYDP;
         "forge-1.11.2" = _mGeKx5AH;
         "forge-1.12.2" = _DbP8ByAx;
         "forge-1.13.2" = _mbFmDqEY;
@@ -922,6 +940,7 @@ let
         "forge-26.1.2" = _PDdMxsA4;
         "forge-26.2" = _HF4V1agy;
         "forge-26.3" = _DmzeiVOo;
+        "forge-26.4" = _TqInDUUy;
         "fabric-1.17.1" = _IUeiVDK9;
         "fabric-1.18" = _jCTRLprA;
         "fabric-1.18.1" = _ozFO3a7u;
@@ -950,6 +969,7 @@ let
         "fabric-26.1.2" = _n9GWeE03;
         "fabric-26.2" = _lIyY9DIC;
         "fabric-26.3" = _GKu7wnja;
+        "fabric-26.4" = _sbGIU2yW;
         "neoforge-1.21.1" = _nVWQFAZe;
         "neoforge-1.21.2" = _SnFZ1Gs3;
         "neoforge-1.21.3" = _CVYhAtC4;
@@ -966,6 +986,7 @@ let
         "neoforge-26.1.2" = _euM3YVEF;
         "neoforge-26.2" = _EbjzQazk;
         "neoforge-26.3" = _MvE0bzVt;
+        "neoforge-26.4" = _HPvMmYDP;
         "pkg-1.2" = _4DgYOjhE;
         "pkg-2.2" = _DbP8ByAx;
         "pkg-1.0" = _OsdkSFrK;
@@ -1013,7 +1034,8 @@ let
         "pkg-1.0.3.3" = _VZaUrpIo;
         "pkg-1.0.9.1" = _wrZMFreU;
         "pkg-1.0.8.1" = _KN7xLCRi;
-        "default" = _KN7xLCRi;
+        "pkg-26.4.0.0" = _HPvMmYDP;
+        "default" = _HPvMmYDP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bacteriums";

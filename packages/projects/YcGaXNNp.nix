@@ -81,6 +81,16 @@ let
             "file" = "illager_war_trireme-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-HXEsT/OEtVZISKwkZYS/KLBRhYj4TiFTHfVbGBF0OLdmL2SJdLtmTToPJy2oedegdRFjFtQi91Mc0QYH6tisnA==";
         };
+        _9nelhALb = {
+            "id" = "9nelhALb";
+            "file" = "illager_war_trireme-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-oy65B4Nd373pVeXNidJjM2CXvpbLkBb+Hymrxx8pr3fvVybRmk5swcaND3vsTGh/nEemdLBPusWoqrwSrcHUVA==";
+        };
+        _kY3wfY16 = {
+            "id" = "kY3wfY16";
+            "file" = "illager_war_trireme-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-dXyvltcQ6hjct04cplfsBmU5t47T9PtcPitKdYnRHn7kjwgUXdm+sZYwA5p/DOgY3scULDF1wRuzegQA9qMS1g==";
+        };
     in {
         "wDpDaPhe" = _wDpDaPhe;
         "CN1P5c4M" = _CN1P5c4M;
@@ -98,6 +108,8 @@ let
         "J10LC3QQ" = _J10LC3QQ;
         "149Ln9zS" = _149Ln9zS;
         "LAbjDjfD" = _LAbjDjfD;
+        "9nelhALb" = _9nelhALb;
+        "kY3wfY16" = _kY3wfY16;
         "fabric-1.20.1" = _wDpDaPhe;
         "fabric-1.21.8" = _MqcHwytJ;
         "fabric-1.21.10" = _K0MiDwDM;
@@ -106,6 +118,7 @@ let
         "fabric-26.2" = _2gKrQIl3;
         "fabric-1.21.1" = _rgbMe5Ak;
         "fabric-26.3" = _149Ln9zS;
+        "fabric-26.4" = _9nelhALb;
         "forge-1.20.1" = _CN1P5c4M;
         "neoforge-1.21.1" = _lgM1VBEc;
         "neoforge-1.21.4" = _3W31Mt3y;
@@ -114,9 +127,10 @@ let
         "neoforge-26.2" = _262VuknL;
         "neoforge-1.21.11" = _J10LC3QQ;
         "neoforge-26.3" = _LAbjDjfD;
-        "pkg-1.0.0" = _LAbjDjfD;
+        "neoforge-26.4" = _kY3wfY16;
+        "pkg-1.0.0" = _kY3wfY16;
         "pkg-1.0.1" = _LHcE81zt;
-        "default" = _LAbjDjfD;
+        "default" = _kY3wfY16;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "illager-war-trireme";

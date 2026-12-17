@@ -641,6 +641,11 @@ let
             "file" = "SimpleCopperPipes-mc1.20.1-2.0.4.jar";
             "hash" = "sha512-/hCu2PhTkbCA6aBKiKhBvI90LLT70WhHG96IbrFSPfOPzG8qSoZWRtgX5xIlWHP5o+ZDZ6fQ/mbVNtGkjykQJA==";
         };
+        _okiBZ4EL = {
+            "id" = "okiBZ4EL";
+            "file" = "SimpleCopperPipes-mc1.20.1-2.0.5.jar";
+            "hash" = "sha512-KX9h4F6QALU7OiKp4j0H9gZHAO0IvTitOC1woW7gkLQa8YWJpevGvhZWwszF+DVkaKMGxXXzbk+RhAfQgMwzVg==";
+        };
     in {
         "AQBkrhtl" = _AQBkrhtl;
         "Sx9X49lI" = _Sx9X49lI;
@@ -770,6 +775,7 @@ let
         "harFCbOd" = _harFCbOd;
         "fqnHjgrV" = _fqnHjgrV;
         "NzoJ6sem" = _NzoJ6sem;
+        "okiBZ4EL" = _okiBZ4EL;
         "fabric-1.18.1" = _gtuWYWeg;
         "fabric-1.18.2" = _f8hsWFFR;
         "fabric-1.19" = _Dv34ewqS;
@@ -792,7 +798,7 @@ let
         "fabric-1.20-rc1" = _q8DOigeD;
         "fabric-1.20" = _FKt8JNOd;
         "fabric-1.20.1-rc1" = _q8DOigeD;
-        "fabric-1.20.1" = _NzoJ6sem;
+        "fabric-1.20.1" = _okiBZ4EL;
         "fabric-1.20.2" = _4qLWHaik;
         "fabric-1.20.4" = _aNc9MS3Y;
         "fabric-1.20.6" = _4X6dOYLU;
@@ -837,7 +843,7 @@ let
         "quilt-1.20-rc1" = _q8DOigeD;
         "quilt-1.20" = _FKt8JNOd;
         "quilt-1.20.1-rc1" = _q8DOigeD;
-        "quilt-1.20.1" = _NzoJ6sem;
+        "quilt-1.20.1" = _okiBZ4EL;
         "quilt-1.20.2" = _Lwq9reXT;
         "quilt-1.21.2-rc1" = _DvLSLBqQ;
         "quilt-1.21.2-rc2" = _DvLSLBqQ;
@@ -989,7 +995,8 @@ let
         "pkg-2.0.7-mc1.21.2" = _harFCbOd;
         "pkg-2.0.7-mc1.21.1" = _fqnHjgrV;
         "pkg-2.0.4-mc1.20.1" = _NzoJ6sem;
-        "default" = _NzoJ6sem;
+        "pkg-2.0.5-mc1.20.1" = _okiBZ4EL;
+        "default" = _okiBZ4EL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-copper-pipes";

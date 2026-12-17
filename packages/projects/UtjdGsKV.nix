@@ -156,6 +156,16 @@ let
             "file" = "awcapi-neoforge-26.3-1.0.2.jar";
             "hash" = "sha512-OMyP9KNmq/ZhZIPyPNw1vxspNyu3/7Bk2l+pvQASvTJ/2kdn/El8tHqtwcwhIiY9ln+TkN6So4d5Xh/pVs0c9w==";
         };
+        _t7NeeCF6 = {
+            "id" = "t7NeeCF6";
+            "file" = "awcapi-fabric-26.4-1.0.2.jar";
+            "hash" = "sha512-2gu9UvshSavWB4ZQP18witeBuZ2TVFpeModm6ac14PaD/zPekAMaWh8q2VaniLdhzjOWdKrxtUOvLyw0CnJW0Q==";
+        };
+        _XmwcVLjX = {
+            "id" = "XmwcVLjX";
+            "file" = "awcapi-neoforge-26.4-1.0.2.jar";
+            "hash" = "sha512-/TbbKDayxFOXage/w9DQQtkQ0TaOf1aWStbyCJnaTHreyUzmi979k+0QLH1jfzUFjJWvUNqVBYyoJEptTKu/hA==";
+        };
     in {
         "G1ONcrUB" = _G1ONcrUB;
         "jmeDvzHi" = _jmeDvzHi;
@@ -188,6 +198,8 @@ let
         "5FJTFbaN" = _5FJTFbaN;
         "63CzYRZY" = _63CzYRZY;
         "2X6EQ8Kw" = _2X6EQ8Kw;
+        "t7NeeCF6" = _t7NeeCF6;
+        "XmwcVLjX" = _XmwcVLjX;
         "fabric-1.21.1" = _FyxkZdS6;
         "fabric-1.21.5" = _Pc1ZEocI;
         "fabric-1.21.11" = _d8vCwigr;
@@ -195,20 +207,22 @@ let
         "fabric-26.1" = _cFrmBnNd;
         "fabric-26.2" = _k49BplvS;
         "fabric-26.3" = _63CzYRZY;
+        "fabric-26.4" = _t7NeeCF6;
         "neoforge-1.21.1" = _bFKqa5eS;
         "neoforge-1.21.5" = _4tsxKJUx;
         "neoforge-1.21.11" = _UKNvblIf;
         "neoforge-26.1" = _XrclufB5;
         "neoforge-26.2" = _5FJTFbaN;
         "neoforge-26.3" = _2X6EQ8Kw;
+        "neoforge-26.4" = _XmwcVLjX;
         "forge-1.20.1" = _D8cdUUv6;
         "forge-1.12.2" = _UlsNNegd;
         "pkg-1.0.0" = _jmeDvzHi;
         "pkg-1.0.1" = _j4hYqBuH;
-        "pkg-1.0.2" = _2X6EQ8Kw;
+        "pkg-1.0.2" = _XmwcVLjX;
         "pkg-1.0.3" = _D8cdUUv6;
         "pkg-1.0.6" = _UlsNNegd;
-        "default" = _2X6EQ8Kw;
+        "default" = _XmwcVLjX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-wall-climber-api";

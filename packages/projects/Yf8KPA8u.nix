@@ -66,6 +66,11 @@ let
             "file" = "villager-plus-2.5.0+mc26.2-26.3.jar";
             "hash" = "sha512-rV8CRjGnDmGLEqi08A+vMCAXzjU985s53r/MfwxMoySSWl7jil4/0X+e7T5l1nOE8qmNWcWfNKr8in++RxeMKg==";
         };
+        _Y6auPxjV = {
+            "id" = "Y6auPxjV";
+            "file" = "villager-plus-2.6-build.1.jar";
+            "hash" = "sha512-EwLEIcFaDidJjJkY4Hf4DftfTzQdooRTJpZ4akh9n+USYNu8KwwuUEFR1xFmNE4wb3XXSMI6347P4Yp6TdYLzw==";
+        };
     in {
         "i6cWrETu" = _i6cWrETu;
         "6yi2bSZW" = _6yi2bSZW;
@@ -80,9 +85,11 @@ let
         "AdMCvvWd" = _AdMCvvWd;
         "VnIWMq1T" = _VnIWMq1T;
         "lHZSiwBe" = _lHZSiwBe;
+        "Y6auPxjV" = _Y6auPxjV;
         "fabric-26.1.2" = _2AUDu2rN;
-        "fabric-26.2" = _lHZSiwBe;
-        "fabric-26.3" = _lHZSiwBe;
+        "fabric-26.2" = _Y6auPxjV;
+        "fabric-26.3" = _Y6auPxjV;
+        "fabric-26.4" = _Y6auPxjV;
         "pkg-v1.0.0+mc26.1.2" = _i6cWrETu;
         "pkg-v1.1.0-build.1" = _6yi2bSZW;
         "pkg-v2.0.0+mc26.1.2" = _tL77BxnN;
@@ -96,7 +103,8 @@ let
         "pkg-v2.5-build.2" = _AdMCvvWd;
         "pkg-v2.5.0+mc26.3" = _VnIWMq1T;
         "pkg-v2.5.0+mc26.2-26.3" = _lHZSiwBe;
-        "default" = _lHZSiwBe;
+        "pkg-v2.6-build.1" = _Y6auPxjV;
+        "default" = _Y6auPxjV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-plus";

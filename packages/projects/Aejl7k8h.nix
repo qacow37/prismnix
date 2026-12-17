@@ -61,6 +61,26 @@ let
             "file" = "skintotem-neoforge-1.0.1-26.3.jar";
             "hash" = "sha512-avlkyMp6WR1/JSh+pTPIk83ewyc1BjMoIKv44lyODUZeuN5lM4K5DwTsv/DEcLcTkx3POGo+RJyBXzWzGa4KkA==";
         };
+        _NjEk5lUN = {
+            "id" = "NjEk5lUN";
+            "file" = "skintotem-forge-1.0.1-26.3.jar";
+            "hash" = "sha512-guV534KcwrxGrbe+PW27bvnCsisSVezKFLL/eWg8vsKZ/QIBD33dVnwUm+uVRmxzADg8Q2LDLY2TNNaOiBdrCA==";
+        };
+        _9xIcrVo4 = {
+            "id" = "9xIcrVo4";
+            "file" = "skintotem-fabric-1.0.1-26.4.jar";
+            "hash" = "sha512-THbiTGbQk7TpPG4KMMpWBTXnIzsDAwXtA1BuPohDDggDfBkQDoXc9dU8gZFIPFGvFA06KsZaxx45o+szmBIR1Q==";
+        };
+        _votNsfGK = {
+            "id" = "votNsfGK";
+            "file" = "skintotem-forge-1.0.1-26.4.jar";
+            "hash" = "sha512-h5wzRnb1MpbJBmQ5hpzNizEuYxB7mr1EQB5HlilmYo7A0oXBfvXveOVLahQvixtJBMQcFqB0vhzkhtV0FQhpeQ==";
+        };
+        _8bSZoUPv = {
+            "id" = "8bSZoUPv";
+            "file" = "skintotem-neoforge-1.0.1-26.4.jar";
+            "hash" = "sha512-Glrf97DqiWTegwLsYh5mfN/cGORYRz5sHGtyMbJEl74KftkiMqbDjONyfqWrGQnTjP/RxyaNMKhU2zdqytVUMg==";
+        };
     in {
         "tzPA0qgF" = _tzPA0qgF;
         "1GdT1GKB" = _1GdT1GKB;
@@ -74,23 +94,31 @@ let
         "w2ZRixlo" = _w2ZRixlo;
         "cZNe15j7" = _cZNe15j7;
         "t5JOZMkI" = _t5JOZMkI;
+        "NjEk5lUN" = _NjEk5lUN;
+        "9xIcrVo4" = _9xIcrVo4;
+        "votNsfGK" = _votNsfGK;
+        "8bSZoUPv" = _8bSZoUPv;
         "fabric-1.20.1" = _tzPA0qgF;
         "fabric-1.21.11" = _nPE0UUHF;
         "fabric-26.1.2" = _yoVEQRVB;
         "fabric-26.2" = _yoVEQRVB;
         "fabric-26.3" = _cZNe15j7;
+        "fabric-26.4" = _9xIcrVo4;
         "forge-1.20.1" = _1GdT1GKB;
         "forge-1.21.11" = _sDmQDkPv;
         "forge-26.1.2" = _w2ZRixlo;
         "forge-26.2" = _w2ZRixlo;
+        "forge-26.3" = _NjEk5lUN;
+        "forge-26.4" = _votNsfGK;
         "neoforge-1.21.11" = _QIZiOHDo;
         "neoforge-1.21.1" = _MO4PFBbt;
         "neoforge-26.1.2" = _fnZGAR1D;
         "neoforge-26.2" = _fnZGAR1D;
         "neoforge-26.3" = _t5JOZMkI;
+        "neoforge-26.4" = _8bSZoUPv;
         "pkg-1.0.0" = _QIZiOHDo;
-        "pkg-1.0.1" = _t5JOZMkI;
-        "default" = _t5JOZMkI;
+        "pkg-1.0.1" = _8bSZoUPv;
+        "default" = _8bSZoUPv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skintotem";

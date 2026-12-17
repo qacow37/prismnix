@@ -41,6 +41,11 @@ let
             "file" = "fermiumasm-5.31.jar";
             "hash" = "sha512-ALfZdURWDXcialTIVPzluunPo2M52IFU0HoD2iHWlL+y4L+3IBZjtFc1QkqbJvEUmLx4qLpqPHHOZK2dPQJWXQ==";
         };
+        _WZm5veN1 = {
+            "id" = "WZm5veN1";
+            "file" = "fermiumasm-5.32.jar";
+            "hash" = "sha512-7rmsw2NJbfH3d5ldenya61oWxkvReySXOFREUfTYprk0ESve4usHaPgOXjmuqaExohMutOusivXuH5CxFXEH0A==";
+        };
     in {
         "RSYFvYCJ" = _RSYFvYCJ;
         "tOMJIp9V" = _tOMJIp9V;
@@ -50,7 +55,8 @@ let
         "ImR6ZvRq" = _ImR6ZvRq;
         "1j3dT8HI" = _1j3dT8HI;
         "3t9tHaNj" = _3t9tHaNj;
-        "forge-1.12.2" = _3t9tHaNj;
+        "WZm5veN1" = _WZm5veN1;
+        "forge-1.12.2" = _WZm5veN1;
         "pkg-5.18" = _RSYFvYCJ;
         "pkg-5.19" = _tOMJIp9V;
         "pkg-5.20" = _rdoWCc42;
@@ -59,7 +65,8 @@ let
         "pkg-5.23" = _ImR6ZvRq;
         "pkg-5.28" = _1j3dT8HI;
         "pkg-5.31" = _3t9tHaNj;
-        "default" = _3t9tHaNj;
+        "pkg-5.32" = _WZm5veN1;
+        "default" = _WZm5veN1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fermiumasm";

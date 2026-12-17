@@ -521,6 +521,16 @@ let
             "file" = "FruitfulFun-mc26.3-Fabric-26.3.1.jar";
             "hash" = "sha512-qp6OSqExKw1Y1P+Epd/JUD9HTXmFNMnOOj1ckOKUfdXE/MYNJlmR/kL7nAWXdJCNVV89Koa1RkP09jY+1m9R0g==";
         };
+        _Up0zgfXX = {
+            "id" = "Up0zgfXX";
+            "file" = "FruitfulFun-mc26.1-Fabric-26.1.4.jar";
+            "hash" = "sha512-VS4/ilopsykD+CpKyxoNWc2ol9NrqFoz2VRYHPGi7hwOj9O2qfKyJAjcim8zBzZ0DNA9BHki6shxyUZeA0w7gQ==";
+        };
+        _ehRvFbvo = {
+            "id" = "ehRvFbvo";
+            "file" = "FruitfulFun-mc26.1-NeoForge-26.1.4.jar";
+            "hash" = "sha512-EW2MgG8FwF6CQ6DGMeIR0dnSki8B79MdBSkcKzZ0kuIs+4mwDGX3J/XwZWjVzvsZE9TiOo8wTbpW9O9QO2GLMQ==";
+        };
     in {
         "fejYVb4a" = _fejYVb4a;
         "LhQegrF4" = _LhQegrF4;
@@ -626,19 +636,21 @@ let
         "9DpcgEU1" = _9DpcgEU1;
         "im8lubBK" = _im8lubBK;
         "SWnJOQ4F" = _SWnJOQ4F;
+        "Up0zgfXX" = _Up0zgfXX;
+        "ehRvFbvo" = _ehRvFbvo;
         "fabric-1.20" = _Rgsxb6pc;
         "fabric-1.20.1" = _Rgsxb6pc;
-        "fabric-26.1" = _9EzrRsaC;
-        "fabric-26.1.1" = _9EzrRsaC;
-        "fabric-26.1.2" = _9EzrRsaC;
+        "fabric-26.1" = _Up0zgfXX;
+        "fabric-26.1.1" = _Up0zgfXX;
+        "fabric-26.1.2" = _Up0zgfXX;
         "fabric-26.2" = _588pNPf0;
         "fabric-26.3" = _SWnJOQ4F;
         "fabric-26.4" = _im8lubBK;
         "quilt-1.20" = _Rgsxb6pc;
         "quilt-1.20.1" = _Rgsxb6pc;
-        "quilt-26.1" = _9EzrRsaC;
-        "quilt-26.1.1" = _9EzrRsaC;
-        "quilt-26.1.2" = _9EzrRsaC;
+        "quilt-26.1" = _Up0zgfXX;
+        "quilt-26.1.1" = _Up0zgfXX;
+        "quilt-26.1.2" = _Up0zgfXX;
         "quilt-26.2" = _588pNPf0;
         "quilt-26.3" = _SWnJOQ4F;
         "quilt-26.4" = _im8lubBK;
@@ -647,9 +659,9 @@ let
         "forge-1.19.2" = _xT4z9NDE;
         "neoforge-1.20" = _MZdQ8XD4;
         "neoforge-1.20.1" = _MZdQ8XD4;
-        "neoforge-26.1" = _FGL0pypF;
-        "neoforge-26.1.1" = _FGL0pypF;
-        "neoforge-26.1.2" = _FGL0pypF;
+        "neoforge-26.1" = _ehRvFbvo;
+        "neoforge-26.1.1" = _ehRvFbvo;
+        "neoforge-26.1.2" = _ehRvFbvo;
         "pkg-7.0.0" = _fejYVb4a;
         "pkg-7.0.1" = _R7egnlS4;
         "pkg-7.0.2" = _QXZobZkG;
@@ -743,7 +755,9 @@ let
         "pkg-26.4.0+fabric" = _9DpcgEU1;
         "pkg-26.4.1+fabric" = _im8lubBK;
         "pkg-26.3.1+fabric" = _SWnJOQ4F;
-        "default" = _SWnJOQ4F;
+        "pkg-26.1.4+fabric" = _Up0zgfXX;
+        "pkg-26.1.4+neoforge" = _ehRvFbvo;
+        "default" = _ehRvFbvo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fruitful-fun";

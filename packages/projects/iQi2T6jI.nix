@@ -156,6 +156,16 @@ let
             "file" = "BambooSignEditor-neoforge-1.0.22.jar";
             "hash" = "sha512-6+3aKuVFIM9S7ntN4VZzLa8VhR845qemVnvhqKW9o+4de9B+TYNK24NPAg2IkbGc/OvwORhZsySdeoZopqEGJw==";
         };
+        _gz5PQaMS = {
+            "id" = "gz5PQaMS";
+            "file" = "BambooSignEditor-fabric-1.1.0.jar";
+            "hash" = "sha512-4zCxXdC7HTbZfGR9sjs3YFowKtE1KEOqoGU9L3R/AGJiMk1ncLN1smRb5+DeH0nzp9z3G871VDbUZi54CbEXWw==";
+        };
+        _U45LmMb1 = {
+            "id" = "U45LmMb1";
+            "file" = "BambooSignEditor-neoforge-1.1.0.jar";
+            "hash" = "sha512-lh+O+MyerjEjkqkiUK1FAVwknoYT1+2Wu495x43bOrGMwiGLEBs28FXGpmOLbdUf7UcHefub9cweDbapAcQQ3A==";
+        };
     in {
         "RQabZ0vQ" = _RQabZ0vQ;
         "j1O4MRrc" = _j1O4MRrc;
@@ -188,6 +198,8 @@ let
         "mWc6ST7Y" = _mWc6ST7Y;
         "5yuVjeSH" = _5yuVjeSH;
         "NjvA3yWH" = _NjvA3yWH;
+        "gz5PQaMS" = _gz5PQaMS;
+        "U45LmMb1" = _U45LmMb1;
         "fabric-1.19" = _RQabZ0vQ;
         "fabric-1.19.1" = _RQabZ0vQ;
         "fabric-1.19.2" = _RQabZ0vQ;
@@ -217,6 +229,7 @@ let
         "fabric-26.1.2" = _TfxsUROe;
         "fabric-26.2" = _QybPvYa2;
         "fabric-26.3" = _5yuVjeSH;
+        "fabric-26.4" = _gz5PQaMS;
         "quilt-1.19.3" = _upBsprcc;
         "quilt-1.19.4" = _j18JgCB3;
         "quilt-1.20" = _5olu081J;
@@ -228,6 +241,7 @@ let
         "neoforge-26.1.2" = _rsPBKKZ8;
         "neoforge-26.2" = _AsmHVEtb;
         "neoforge-26.3" = _NjvA3yWH;
+        "neoforge-26.4" = _U45LmMb1;
         "pkg-1.0.0" = _j1O4MRrc;
         "pkg-1.0.1" = _upBsprcc;
         "pkg-1.0.2" = _j18JgCB3;
@@ -250,7 +264,8 @@ let
         "pkg-1.0.20" = _AADiIy3E;
         "pkg-1.0.21" = _mWc6ST7Y;
         "pkg-1.0.22" = _NjvA3yWH;
-        "default" = _NjvA3yWH;
+        "pkg-1.1.0" = _U45LmMb1;
+        "default" = _U45LmMb1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bamboo-sign-editor";

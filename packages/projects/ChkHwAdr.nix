@@ -31,6 +31,16 @@ let
             "file" = "jetpack-boots-1.0.2.jar";
             "hash" = "sha512-8yzteu8Wby4U2HCVN4J4qugFQs74pYOHpj3AAyTthOAxfC3hA6car49XrFRDT5YpznJsepom3pn6XSCLTX3Zug==";
         };
+        _XLwE7aWU = {
+            "id" = "XLwE7aWU";
+            "file" = "Jetpack Boots [v1.0.3-26.4].zip";
+            "hash" = "sha512-Zlu2NcSXUKuE5EpqBuqli84oXNjKeVr6Qb77d+Rd5Hr6tIgwraPfwtTGV7gyODuHO7QvtcUkRiItT6Glk1epjQ==";
+        };
+        _uLbT1QdH = {
+            "id" = "uLbT1QdH";
+            "file" = "jetpack-boots-1.0.3.jar";
+            "hash" = "sha512-w8kFEMOAyiq8l6hnm7NHPttyVx0aXq8YzyaLGASUXOqHkJ6LHY8aE+rRguwKk3Xq3xpG9LVC07nWN5X+4LScSw==";
+        };
     in {
         "cdtrXfBU" = _cdtrXfBU;
         "LjlWNFn4" = _LjlWNFn4;
@@ -38,38 +48,47 @@ let
         "9yGKVc7u" = _9yGKVc7u;
         "DpbKMCq3" = _DpbKMCq3;
         "nx4iitxx" = _nx4iitxx;
+        "XLwE7aWU" = _XLwE7aWU;
+        "uLbT1QdH" = _uLbT1QdH;
         "datapack-26.1" = _cdtrXfBU;
         "datapack-26.1.1" = _cdtrXfBU;
         "datapack-26.1.2" = _cdtrXfBU;
         "datapack-26.2" = _JA6Thet3;
         "datapack-26.3" = _DpbKMCq3;
+        "datapack-26.4" = _XLwE7aWU;
         "fabric-26.1" = _LjlWNFn4;
         "fabric-26.1.1" = _LjlWNFn4;
         "fabric-26.1.2" = _LjlWNFn4;
         "fabric-26.2" = _9yGKVc7u;
         "fabric-26.3" = _nx4iitxx;
+        "fabric-26.4" = _uLbT1QdH;
         "forge-26.1" = _LjlWNFn4;
         "forge-26.1.1" = _LjlWNFn4;
         "forge-26.1.2" = _LjlWNFn4;
         "forge-26.2" = _9yGKVc7u;
         "forge-26.3" = _nx4iitxx;
+        "forge-26.4" = _uLbT1QdH;
         "neoforge-26.1" = _LjlWNFn4;
         "neoforge-26.1.1" = _LjlWNFn4;
         "neoforge-26.1.2" = _LjlWNFn4;
         "neoforge-26.2" = _9yGKVc7u;
         "neoforge-26.3" = _nx4iitxx;
+        "neoforge-26.4" = _uLbT1QdH;
         "quilt-26.1" = _LjlWNFn4;
         "quilt-26.1.1" = _LjlWNFn4;
         "quilt-26.1.2" = _LjlWNFn4;
         "quilt-26.2" = _9yGKVc7u;
         "quilt-26.3" = _nx4iitxx;
+        "quilt-26.4" = _uLbT1QdH;
         "pkg-1.0.0" = _cdtrXfBU;
         "pkg-1.0.0+mod" = _LjlWNFn4;
         "pkg-1.0.1" = _JA6Thet3;
         "pkg-1.0.1+mod" = _9yGKVc7u;
         "pkg-1.0.2" = _DpbKMCq3;
         "pkg-1.0.2+mod" = _nx4iitxx;
-        "default" = _nx4iitxx;
+        "pkg-1.0.3" = _XLwE7aWU;
+        "pkg-1.0.3+mod" = _uLbT1QdH;
+        "default" = _uLbT1QdH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jetpack-boots";

@@ -121,6 +121,16 @@ let
             "file" = "guide_shelf-1.3.8.jar";
             "hash" = "sha512-TgcaTyu4vQjqvvFqp9xrWm3xcmrHvnWVO0pvT4zrJY0KGL4UhfWO53eXIoG8GT4viz9C43C49QY5Qtp0nK/BAg==";
         };
+        _AmJlcKrJ = {
+            "id" = "AmJlcKrJ";
+            "file" = "guide_shelf-1.3.9.jar";
+            "hash" = "sha512-1rxwvmq90r9Dhz5Gvt4b4DnmnUqMgT2NBLafaYHC7aYT5P4ZzPzuLA17BGsKd0q9fnZfqjsN0g6Nf45H3/qsoA==";
+        };
+        _nvA3wO0d = {
+            "id" = "nvA3wO0d";
+            "file" = "guide_shelf-1.3.9.jar";
+            "hash" = "sha512-K6uF0+tpLd5g3F4pB4IRkOqRZ+23j3NZgcH0NRgDY0opffgPVZC1bvU78mf5IqTL6HSNhN8rFJMcBMqP/tj8nQ==";
+        };
     in {
         "Ao0hYow2" = _Ao0hYow2;
         "6rgBeunJ" = _6rgBeunJ;
@@ -146,8 +156,10 @@ let
         "7wCG507x" = _7wCG507x;
         "MJlUww65" = _MJlUww65;
         "3q9WY7sH" = _3q9WY7sH;
-        "forge-1.20.1" = _MJlUww65;
-        "neoforge-1.21.1" = _3q9WY7sH;
+        "AmJlcKrJ" = _AmJlcKrJ;
+        "nvA3wO0d" = _nvA3wO0d;
+        "forge-1.20.1" = _AmJlcKrJ;
+        "neoforge-1.21.1" = _nvA3wO0d;
         "pkg-1.0.2" = _6rgBeunJ;
         "pkg-1.1.0" = _ZIQEqLJ3;
         "pkg-1.2.0" = _Qzd9qY8Z;
@@ -160,7 +172,8 @@ let
         "pkg-1.3.6" = _rfpYVBCq;
         "pkg-1.3.7" = _7wCG507x;
         "pkg-1.3.8" = _3q9WY7sH;
-        "default" = _3q9WY7sH;
+        "pkg-1.3.9" = _nvA3wO0d;
+        "default" = _nvA3wO0d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "guide-shelf";

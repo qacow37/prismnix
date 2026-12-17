@@ -776,6 +776,21 @@ let
             "file" = "apricityui-1.3.2.jar";
             "hash" = "sha512-olpoWPWbbdrgLtosLzIVdTSe5aRjl2AbkMNVluIDW61T72gBDcjHMYdhp/hhdXsVBZt/AQJdx00xPkgJomZjlg==";
         };
+        _AgPzBGS2 = {
+            "id" = "AgPzBGS2";
+            "file" = "ApricityUI-neoforge-26.4-1.3.2.jar";
+            "hash" = "sha512-8ocUD0WDj9eUgC7gUi8T0q7yKmo3JaL3lbYBXZHr9cw1JYnUor0eot5JRRUNIbK8w8YU+UiO+2bv70jdC59nTw==";
+        };
+        _cr8vDm45 = {
+            "id" = "cr8vDm45";
+            "file" = "ApricityUI-neoforge-26.4-1.3.2-lite.jar";
+            "hash" = "sha512-Ibovx6ibcn4poEJKSpmO9meG+IVAKKT2suiOORmZoQX010AXluJl3zvc4rmWpMBpL2YzTKPxy92O/eFzsSMbqA==";
+        };
+        _P9PdVVdw = {
+            "id" = "P9PdVVdw";
+            "file" = "apricityui-forge-1.7.10-1.3.2.jar";
+            "hash" = "sha512-avrnwcXaYc4lBFafZcXIv1M7joRRs20CvcYqEhg5wn00PHZoc4TMIdaDDV+FGOfSwLbPGAiruwPkF2n7HaQ4DA==";
+        };
     in {
         "1blNivZ6" = _1blNivZ6;
         "ptoak7gK" = _ptoak7gK;
@@ -932,6 +947,9 @@ let
         "25o18mQa" = _25o18mQa;
         "Sun01sCj" = _Sun01sCj;
         "Odq8mbar" = _Odq8mbar;
+        "AgPzBGS2" = _AgPzBGS2;
+        "cr8vDm45" = _cr8vDm45;
+        "P9PdVVdw" = _P9PdVVdw;
         "forge-1.20.1" = _4ltH1TTO;
         "forge-1.20.2" = _msAM7o81;
         "forge-1.20.3" = _msAM7o81;
@@ -944,11 +962,13 @@ let
         "forge-1.18.2" = _5vLX3myS;
         "forge-1.16.5" = _xGWrZPJR;
         "forge-1.12.2" = _Odq8mbar;
+        "forge-1.7.10" = _P9PdVVdw;
         "neoforge-1.21.1" = _zvKYAERu;
         "neoforge-26.1" = _z9yZySSr;
         "neoforge-26.1.1" = _SN4xKGNu;
         "neoforge-26.1.2" = _SN4xKGNu;
         "neoforge-26.3" = _Sun01sCj;
+        "neoforge-26.4" = _cr8vDm45;
         "fabric-1.21.1" = _FTnwS5uv;
         "fabric-1.20.1" = _bdDdIRrO;
         "fabric-26.1" = _HdTcJHe7;
@@ -981,10 +1001,10 @@ let
         "pkg-1.3.0" = _D8fakIyD;
         "pkg-1.3.1" = _CZcEcRDU;
         "pkg-1.3.1-lite" = _ZY9kWWrR;
-        "pkg-1.3.2" = _25o18mQa;
-        "pkg-1.3.2-lite" = _Sun01sCj;
+        "pkg-1.3.2" = _P9PdVVdw;
+        "pkg-1.3.2-lite" = _cr8vDm45;
         "pkg-1.3.2-beta" = _Odq8mbar;
-        "default" = _Odq8mbar;
+        "default" = _P9PdVVdw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apricityui";

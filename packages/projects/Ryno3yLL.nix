@@ -56,6 +56,11 @@ let
             "file" = "customfence-26-3.jar";
             "hash" = "sha512-MB2xGOFkLzKvU+T//DNxabOaT9V4JQluCfXakmNNBPI0SDQlI5+kBOw0l+6JwH4bRer7FajAh3pNvHeoJd9ftA==";
         };
+        _uQEJTK92 = {
+            "id" = "uQEJTK92";
+            "file" = "customfence-26-3-neoforge.jar";
+            "hash" = "sha512-Gg4CURSgyEtHIhdf/9pbG144WoCjJY0E4cLMpfv7O9Q2b9C6k+KBYcTUecA8fdE5Zul1ICWaQyn7oouMRdilEw==";
+        };
     in {
         "VGrFR8y8" = _VGrFR8y8;
         "V2dbavHa" = _V2dbavHa;
@@ -68,6 +73,7 @@ let
         "QuG1JjLS" = _QuG1JjLS;
         "t6aNkXp6" = _t6aNkXp6;
         "EXpIiYdK" = _EXpIiYdK;
+        "uQEJTK92" = _uQEJTK92;
         "fabric-1.20" = _VGrFR8y8;
         "fabric-1.20.1" = _VGrFR8y8;
         "fabric-1.20.2" = _VGrFR8y8;
@@ -111,7 +117,7 @@ let
         "neoforge-26.1.1" = _QuG1JjLS;
         "neoforge-26.1.2" = _QuG1JjLS;
         "neoforge-26.2" = _t6aNkXp6;
-        "neoforge-26.3" = _EXpIiYdK;
+        "neoforge-26.3" = _uQEJTK92;
         "pkg-1-20-2" = _VGrFR8y8;
         "pkg-1-21" = _V2dbavHa;
         "pkg-1-21-4-forge" = _fQBhIDhG;
@@ -121,8 +127,8 @@ let
         "pkg-1-21-6" = _rxgvcsen;
         "pkg-26-1" = _QuG1JjLS;
         "pkg-26-2" = _t6aNkXp6;
-        "pkg-26-3" = _EXpIiYdK;
-        "default" = _EXpIiYdK;
+        "pkg-26-3" = _uQEJTK92;
+        "default" = _uQEJTK92;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "customfence";

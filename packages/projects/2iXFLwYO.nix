@@ -236,6 +236,11 @@ let
             "file" = "HadEnoughItems_1.12.2-4.39.0.jar";
             "hash" = "sha512-jY2CX3H6jgmu6uVoQWtVIpSulUIL2vJIbh6vOWbtt+alT2xV/19IclPRAdM1FgsdVAvWxqW2CrytlPdvBJtjOA==";
         };
+        _pYORxm5q = {
+            "id" = "pYORxm5q";
+            "file" = "HadEnoughItems_1.12.2-4.39.1.jar";
+            "hash" = "sha512-wGRC2OgPvEb5Sj4qr/263OB7Y2Cw3UctP/uUJi0h/rA9Ichg5jdgAfr4v3JCE0NiSxQ6VLVTJJ7TgfczdY/W5w==";
+        };
     in {
         "WNEFxxQ5" = _WNEFxxQ5;
         "K5rdkMmb" = _K5rdkMmb;
@@ -284,7 +289,8 @@ let
         "NPe5VWbs" = _NPe5VWbs;
         "8ds96Dv8" = _8ds96Dv8;
         "erEJsluy" = _erEJsluy;
-        "forge-1.12.2" = _erEJsluy;
+        "pYORxm5q" = _pYORxm5q;
+        "forge-1.12.2" = _pYORxm5q;
         "pkg-4.26.0" = _WNEFxxQ5;
         "pkg-4.26.1" = _K5rdkMmb;
         "pkg-4.26.2" = _EYlKeUXm;
@@ -332,7 +338,8 @@ let
         "pkg-4.38.0" = _NPe5VWbs;
         "pkg-4.38.1" = _8ds96Dv8;
         "pkg-4.39.0" = _erEJsluy;
-        "default" = _erEJsluy;
+        "pkg-4.39.1" = _pYORxm5q;
+        "default" = _pYORxm5q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "had-enough-items";

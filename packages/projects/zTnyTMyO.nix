@@ -396,6 +396,11 @@ let
             "file" = "BBBoatHud-1.27.jar";
             "hash" = "sha512-uwUa44v7c1QEeyEfv2Y9X67sLg3ggEzDGUPLwwfQt5O+ZGvWiZhU2xG7sPVJwPsXc3eF/dag2rlGdrHR1Oq3Vw==";
         };
+        _N3zwhqpO = {
+            "id" = "N3zwhqpO";
+            "file" = "BBBoatHud-1.28.jar";
+            "hash" = "sha512-uHZKbJswD3TMVXYVhEutrFmWcYQBUv826IKSJBzZ8p4+CMzg4KRmhX55bQunuPQA1gAEksQyKOX3eCbr/cSx8w==";
+        };
     in {
         "TlGCpliB" = _TlGCpliB;
         "foWCa27J" = _foWCa27J;
@@ -476,13 +481,14 @@ let
         "yNhveUmZ" = _yNhveUmZ;
         "3sv4baTg" = _3sv4baTg;
         "Mos8sMCl" = _Mos8sMCl;
+        "N3zwhqpO" = _N3zwhqpO;
         "fabric-1.21.1" = _kgtyRX9N;
         "fabric-1.21.4" = _XNXmAz24;
         "fabric-1.21.8" = _aOuUGANL;
         "fabric-1.21.10" = _EMpx324J;
         "fabric-1.21.11" = _yNhveUmZ;
         "fabric-26.3" = _3sv4baTg;
-        "fabric-26.4" = _Mos8sMCl;
+        "fabric-26.4" = _N3zwhqpO;
         "pkg-1.21.1" = _PpJWTurO;
         "pkg-1.21.4" = _KScvmK3R;
         "pkg-1.7" = _1VXvHOWU;
@@ -525,7 +531,8 @@ let
         "pkg-1.27+1.21.11" = _yNhveUmZ;
         "pkg-1.27+26.3" = _3sv4baTg;
         "pkg-1.27+26.4" = _Mos8sMCl;
-        "default" = _Mos8sMCl;
+        "pkg-1.28+26.4" = _N3zwhqpO;
+        "default" = _N3zwhqpO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bb_boat_hud";

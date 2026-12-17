@@ -46,6 +46,26 @@ let
             "file" = "cavernouslite-0.0.2-26.2.zip";
             "hash" = "sha512-FsxpC37V/Nxg5DhMMv93+uVAJ7GsXpCdqAPS1z7lts69Fajpe4ZSIXM3kg3H5eMeA94+V8H4uz5gnX1TXSuCUg==";
         };
+        _X4mExWdQ = {
+            "id" = "X4mExWdQ";
+            "file" = "cavernouslite-0.0.2-26.3.jar";
+            "hash" = "sha512-KO3RjJ8ReHiu4SOMZKFnYE0IOXGETS+uj0Gcvf2SRAeLHde5VgeVDj2tqfDImJTFJMRdu/bIJ5qwzz5k1eyIVg==";
+        };
+        _1UkHuULC = {
+            "id" = "1UkHuULC";
+            "file" = "cavernouslite-0.0.2-26.3.zip";
+            "hash" = "sha512-yieRNvZGyiKpnesR3bGuZ19UXJ8OPseoeUdSNzXfdPBmusk7SalHncJdYT9Lk5qM3Oizk1SbgSKSRmQ1jtlTIg==";
+        };
+        _Yo8dE3ZX = {
+            "id" = "Yo8dE3ZX";
+            "file" = "cavernouslite-0.0.2-26.4.jar";
+            "hash" = "sha512-QhL4b8FAOng2H5AzmV1YOXWfDPK6yhlP/ziEt4nwtIAr4mhhQ9eYwDjeVvjEi70ss33OT7W5KMHBTaycljrv6g==";
+        };
+        _QrgSp90P = {
+            "id" = "QrgSp90P";
+            "file" = "cavernouslite-0.0.2-26.4.zip";
+            "hash" = "sha512-G1JiP5NPGM12O2Sx55WD94C98j/kkBQqfuVXRbsia7iFIPl5GhDkVdj9oIvxVNIvzw/mQF1PYEBSkvByZQnKcw==";
+        };
     in {
         "mK32vWAl" = _mK32vWAl;
         "sfS5KNoX" = _sfS5KNoX;
@@ -56,20 +76,28 @@ let
         "5sxPBfkI" = _5sxPBfkI;
         "RibL3kpo" = _RibL3kpo;
         "M7u17Rji" = _M7u17Rji;
+        "X4mExWdQ" = _X4mExWdQ;
+        "1UkHuULC" = _1UkHuULC;
+        "Yo8dE3ZX" = _Yo8dE3ZX;
+        "QrgSp90P" = _QrgSp90P;
         "neoforge-1.21.10" = _mK32vWAl;
         "neoforge-26.1" = _DEmJN3zf;
         "neoforge-26.1.1" = _DEmJN3zf;
         "neoforge-26.1.2" = _5sxPBfkI;
         "neoforge-26.2" = _RibL3kpo;
+        "neoforge-26.3" = _X4mExWdQ;
+        "neoforge-26.4" = _Yo8dE3ZX;
         "datapack-1.21.10" = _sfS5KNoX;
         "datapack-26.1" = _U827mWfM;
         "datapack-26.1.1" = _U827mWfM;
         "datapack-26.1.2" = _U827mWfM;
         "datapack-26.2" = _M7u17Rji;
+        "datapack-26.3" = _1UkHuULC;
+        "datapack-26.4" = _QrgSp90P;
         "pkg-0.0.0" = _Hev5raG7;
         "pkg-0.0.1" = _twLLp2bF;
-        "pkg-0.0.2" = _M7u17Rji;
-        "default" = _M7u17Rji;
+        "pkg-0.0.2" = _QrgSp90P;
+        "default" = _QrgSp90P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cavernous-lite";

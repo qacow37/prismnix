@@ -41,6 +41,11 @@ let
             "file" = "belowland-0.3.jar";
             "hash" = "sha512-ZabCfqE2v0g7uaXSl58xyTFnZjH5VmRBA1yA3dmWeYz264nxshUDez4iMkT5Slt1uAOyuij6gaLyHfm6PW/PVQ==";
         };
+        _7ntT7hWu = {
+            "id" = "7ntT7hWu";
+            "file" = "belowland-0.3.1.jar";
+            "hash" = "sha512-l3lgBqz3ZNiSSHgNngFIEfmTy+4FklM4fFfTF9LH9w5LzQKeI8wRmXYd+T07OCfzGXTJZ2aFeDWgZpewXbXgzQ==";
+        };
     in {
         "clibiBja" = _clibiBja;
         "sLNzySyR" = _sLNzySyR;
@@ -50,8 +55,9 @@ let
         "1RxIx4c8" = _1RxIx4c8;
         "wH8jNfpp" = _wH8jNfpp;
         "TGKYC3fZ" = _TGKYC3fZ;
+        "7ntT7hWu" = _7ntT7hWu;
         "forge-1.20.1" = _LY9Mjx7I;
-        "neoforge-1.21.1" = _TGKYC3fZ;
+        "neoforge-1.21.1" = _7ntT7hWu;
         "pkg-0.2.5" = _clibiBja;
         "pkg-0.2.5.1" = _sLNzySyR;
         "pkg-0.2.5.2" = _D5G2xIDo;
@@ -60,7 +66,8 @@ let
         "pkg-0.2.5.5-neo" = _1RxIx4c8;
         "pkg-0.2.5.6-neo" = _wH8jNfpp;
         "pkg-0.3" = _TGKYC3fZ;
-        "default" = _TGKYC3fZ;
+        "pkg-0.3.1" = _7ntT7hWu;
+        "default" = _7ntT7hWu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "outln.frombelowland";

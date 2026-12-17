@@ -156,6 +156,16 @@ let
             "file" = "enderio_conduit_opt-1.0.9-1.20.1.jar";
             "hash" = "sha512-kwViZ/xH10yEeFCkvjdPY7pHx61cKt+2L5KNl70GrKK/hLpH+7VyKNZ9Ncf3YhhTY2Sj7TZcLphpcwyDYyJJNg==";
         };
+        _OWcxfvCT = {
+            "id" = "OWcxfvCT";
+            "file" = "enderio_conduit_opt-1.1.0-1.20.1.jar";
+            "hash" = "sha512-+QmTzEzuzjbBYm5uMrlLfSqpzpCRwxqa8KPwc/Qk14sbpWSWE+wFhAAOTkW50BIwzgp51nsOLlHliGUNa8uaCA==";
+        };
+        _oMn9UrdE = {
+            "id" = "oMn9UrdE";
+            "file" = "enderio_conduit_opt-1.0.3-26.1.2.jar";
+            "hash" = "sha512-R+la6JTav5RCTrJXzlbijrfNVmRELyvcHVnCDbTaL8SwobrOALnTZdn/FJ99JYcmZmwPYcGgmdQ6wRTEsGZ6yQ==";
+        };
     in {
         "CMIbDlR3" = _CMIbDlR3;
         "I8tHFzlT" = _I8tHFzlT;
@@ -188,9 +198,11 @@ let
         "VVSdP5Ty" = _VVSdP5Ty;
         "r86xhg9h" = _r86xhg9h;
         "9ILG2stV" = _9ILG2stV;
+        "OWcxfvCT" = _OWcxfvCT;
+        "oMn9UrdE" = _oMn9UrdE;
         "neoforge-1.21.1" = _r86xhg9h;
-        "neoforge-26.1.2" = _VVSdP5Ty;
-        "forge-1.20.1" = _9ILG2stV;
+        "neoforge-26.1.2" = _oMn9UrdE;
+        "forge-1.20.1" = _OWcxfvCT;
         "forge-1.12.2" = _X7hBP7po;
         "pkg-1.0.0-1.21.1" = _CMIbDlR3;
         "pkg-1.0.1-1.21.1" = _I8tHFzlT;
@@ -223,7 +235,9 @@ let
         "pkg-1.0.2-26.1.2" = _VVSdP5Ty;
         "pkg-1.1.7-1.21.1" = _r86xhg9h;
         "pkg-1.0.9-1.20.1" = _9ILG2stV;
-        "default" = _9ILG2stV;
+        "pkg-1.1.0-1.20.1" = _OWcxfvCT;
+        "pkg-1.0.3-26.1.2" = _oMn9UrdE;
+        "default" = _oMn9UrdE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ender-io-conduit-optimizer";

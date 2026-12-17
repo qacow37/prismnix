@@ -81,6 +81,16 @@ let
             "file" = "svc-fabric-1.8+mc1.20.1.jar";
             "hash" = "sha512-WGtwl/8pZXOdeATjgJAaSNgCETTkYo371NVgMQsw68vSwm7l5SCjpWUWaSrkPAqh87IYHTcl3syn5rb+phizEA==";
         };
+        _BxEU5pJa = {
+            "id" = "BxEU5pJa";
+            "file" = "svc-fabric-1.8+mc1.21.1.jar";
+            "hash" = "sha512-wRwXF+LR1aP5UswL1+PBFTNxIlUMpUJy0GWDr80n2lyL42cECDcwgJ3D2KWYaqnladtNQhzVLIRH7EVQsaeNaA==";
+        };
+        _OmRDlVbT = {
+            "id" = "OmRDlVbT";
+            "file" = "svc-neoforge-1.8+mc1.21.1.jar";
+            "hash" = "sha512-U+T5n1pOt1cdfjbE6t4Kcgp6ZiVdxQQkEvct9xt9JY7mzpnPg84E1eMFgSN43g4VERmDYoiKsohVffGQm6P8dA==";
+        };
     in {
         "8gHixnJW" = _8gHixnJW;
         "YrqW7TFV" = _YrqW7TFV;
@@ -98,20 +108,22 @@ let
         "fYMv9BXo" = _fYMv9BXo;
         "Dc3Wkrzg" = _Dc3Wkrzg;
         "9xZteOhz" = _9xZteOhz;
+        "BxEU5pJa" = _BxEU5pJa;
+        "OmRDlVbT" = _OmRDlVbT;
         "fabric-1.20.1" = _9xZteOhz;
-        "fabric-1.21.1" = _fYMv9BXo;
-        "fabric-1.21" = _fYMv9BXo;
+        "fabric-1.21.1" = _BxEU5pJa;
+        "fabric-1.21" = _BxEU5pJa;
         "forge-1.20.1" = _Dc3Wkrzg;
         "forge-1.20" = _lInQnwPn;
-        "neoforge-1.21.1" = _dUp7lp87;
-        "neoforge-1.21" = _dUp7lp87;
+        "neoforge-1.21.1" = _OmRDlVbT;
+        "neoforge-1.21" = _OmRDlVbT;
         "pkg-1.0" = _YrqW7TFV;
         "pkg-1.2" = _OEvsGu4S;
         "pkg-1.4" = _OQrPQZXk;
         "pkg-1.6" = _AXaJOyD5;
         "pkg-1.7" = _fYMv9BXo;
-        "pkg-1.8" = _9xZteOhz;
-        "default" = _9xZteOhz;
+        "pkg-1.8" = _OmRDlVbT;
+        "default" = _OmRDlVbT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "svc-holograms";

@@ -91,6 +91,11 @@ let
             "file" = "nowaitvillagerscream-1.0.6-1.jar";
             "hash" = "sha512-0t/vuCFIbe6M2K59hnG5tDxobe8Iv5+RvrHQyw4rJj0yIpRJZ7gZq3ZREmjKtfa6WX1uaW77rp7NTqtpJ0L8bw==";
         };
+        _KEPxxdVp = {
+            "id" = "KEPxxdVp";
+            "file" = "nowaitvillagerscream-1.0.6-2.jar";
+            "hash" = "sha512-f640x7yTCPRZ1ctiCMya00Er4Ct3Cn/mwYVhNAoqcJKMDXaA2TrHF4pIbYvxal9TtllCv7Lq+7qHYJr9iFcMoQ==";
+        };
     in {
         "gtwuiy7A" = _gtwuiy7A;
         "NMmubkxp" = _NMmubkxp;
@@ -110,6 +115,7 @@ let
         "XxkHa25E" = _XxkHa25E;
         "bQLjJpMF" = _bQLjJpMF;
         "maxCOxzd" = _maxCOxzd;
+        "KEPxxdVp" = _KEPxxdVp;
         "forge-1.19.2" = _1KhJZuaR;
         "forge-1.19.3" = _1KhJZuaR;
         "forge-1.19.4" = _1KhJZuaR;
@@ -122,13 +128,15 @@ let
         "neoforge-1.21.1" = _4evKRYDI;
         "neoforge-1.21.11" = _XxkHa25E;
         "neoforge-26.3" = _maxCOxzd;
+        "neoforge-26.4" = _KEPxxdVp;
         "pkg-1.0.2" = _AuvNsfjo;
         "pkg-1.0.3" = _1KhJZuaR;
         "pkg-1.0.4" = _M7F1aEoL;
         "pkg-1.0.5" = _pp0c9z5Y;
         "pkg-1.0.6" = _bQLjJpMF;
         "pkg-1.0.6-1" = _maxCOxzd;
-        "default" = _maxCOxzd;
+        "pkg-1.0.6-2" = _KEPxxdVp;
+        "default" = _KEPxxdVp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-no-wait-villager-scream";

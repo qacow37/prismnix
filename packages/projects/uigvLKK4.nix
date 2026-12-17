@@ -311,6 +311,26 @@ let
             "file" = "falldrop_backport-neoforge-26.2-1.5.1.jar";
             "hash" = "sha512-Sv+2v+tvi/xAoMmLxK1e44oGDLPA0BY3y5UY6l0DN0P7TnrYpilXo0W5nXEjVnB9+yU5Thu5FVaJK/l9zUuxhw==";
         };
+        _AlgQV0Nu = {
+            "id" = "AlgQV0Nu";
+            "file" = "falldrop_backport-fabric-26.1.2-1.5.2.jar";
+            "hash" = "sha512-R3LgRQCyKrVVYzkDUXAdBIfDGQrnGGeafIHvjjUNYFnBr4v/zB+Bp+2XBb8pndrQ4rJXGfnBuh8in3LI/fuRwQ==";
+        };
+        _nLCNrrEg = {
+            "id" = "nLCNrrEg";
+            "file" = "falldrop_backport-neoforge-26.1.2-1.5.2.jar";
+            "hash" = "sha512-/lJ4UOaFSeu/abF0r8ig1GgC47iTbcfQqKswV2G40J3IsKAvxoANO391KaXtEwbtm8lilIOfwNqZNydyLy3giA==";
+        };
+        _Sr4Fe7uF = {
+            "id" = "Sr4Fe7uF";
+            "file" = "falldrop_backport-fabric-26.2-1.5.2.jar";
+            "hash" = "sha512-VZbUMiSdOe+pYWqw/cMHIQyTLyUMoHTF9LSE5CzNR/p6V1r0cpiq/8j9fkxOZxyykEtL6rIl35G+Q3Ba73usAw==";
+        };
+        _feTppaQm = {
+            "id" = "feTppaQm";
+            "file" = "falldrop_backport-neoforge-26.2-1.5.2.jar";
+            "hash" = "sha512-70LY1kpnsNbt1CSz5EaH59Y6sOQINCMrvMWHxu5b2KWAjTWA1LDunNXsa+YhNSyEExel4OanQ1x+t2sRSaeCyA==";
+        };
     in {
         "tf3z85Mg" = _tf3z85Mg;
         "fCFlNDZi" = _fCFlNDZi;
@@ -374,10 +394,14 @@ let
         "RRashi33" = _RRashi33;
         "AgzAvX1y" = _AgzAvX1y;
         "JFYPbiZP" = _JFYPbiZP;
-        "neoforge-26.1.2" = _RRashi33;
-        "neoforge-26.2" = _JFYPbiZP;
-        "fabric-26.1.2" = _XhG2oDRa;
-        "fabric-26.2" = _AgzAvX1y;
+        "AlgQV0Nu" = _AlgQV0Nu;
+        "nLCNrrEg" = _nLCNrrEg;
+        "Sr4Fe7uF" = _Sr4Fe7uF;
+        "feTppaQm" = _feTppaQm;
+        "neoforge-26.1.2" = _nLCNrrEg;
+        "neoforge-26.2" = _feTppaQm;
+        "fabric-26.1.2" = _AlgQV0Nu;
+        "fabric-26.2" = _Sr4Fe7uF;
         "pkg-1.0.0" = _tf3z85Mg;
         "pkg-1.0.1" = _fCFlNDZi;
         "pkg-1.0.3-26.1.2-NeoForge" = _4LQ4LWIY;
@@ -435,7 +459,9 @@ let
         "pkg-1.5.0" = _cfRNg2lv;
         "pkg-1.5.1+fabric" = _AgzAvX1y;
         "pkg-1.5.1+neoforge" = _JFYPbiZP;
-        "default" = _JFYPbiZP;
+        "pkg-1.5.2+fabric" = _Sr4Fe7uF;
+        "pkg-1.5.2+neoforge" = _feTppaQm;
+        "default" = _feTppaQm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "falldropbackport";

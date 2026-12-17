@@ -411,6 +411,16 @@ let
             "file" = "guns_plus_plus-5.9.6.jar";
             "hash" = "sha512-CEZ0PNpV5+hmjEQ/cvw5LU7yzBBIBwCoYWKOsDGIi6Lqjoezx1nwJVNikUdCl+96jZ6O16lw+V0avJtcxLyq9A==";
         };
+        _I5EzZYoR = {
+            "id" = "I5EzZYoR";
+            "file" = "guns26-4v0-dp.zip";
+            "hash" = "sha512-vBt4mVx1tUj2GKaMOvbXXifOvLChOejRdLG1d9dIfkbwBy+5jtY/vZ0hjLKmr4U2eJbDxXIwdo63NqJdGWeVkQ==";
+        };
+        _FnOkfCWV = {
+            "id" = "FnOkfCWV";
+            "file" = "guns_plus_plus-5.9.7.jar";
+            "hash" = "sha512-BkWgWmtFO+u3ggMta1KAqkLr7WH23VTjtE3/tpmvnSonhwbkBi7ZsFPeIzOlds73yLOtvMUDDOGSmEGNJoAkfw==";
+        };
     in {
         "a6FEfTZR" = _a6FEfTZR;
         "yKD7tIB7" = _yKD7tIB7;
@@ -494,6 +504,8 @@ let
         "ojgoWSyN" = _ojgoWSyN;
         "PySr3XFj" = _PySr3XFj;
         "T1eAD6kI" = _T1eAD6kI;
+        "I5EzZYoR" = _I5EzZYoR;
+        "FnOkfCWV" = _FnOkfCWV;
         "datapack-1.20.5" = _k6du64ki;
         "datapack-1.20.6" = _k6du64ki;
         "datapack-1.20.4" = _bJjA2nve;
@@ -530,11 +542,13 @@ let
         "datapack-26.1.1" = _wlsHo8xV;
         "datapack-26.1.2" = _wlsHo8xV;
         "datapack-26.2" = _wlsHo8xV;
-        "datapack-26.3" = _PySr3XFj;
+        "datapack-26.3" = _I5EzZYoR;
+        "datapack-26.4" = _I5EzZYoR;
         "minecraft-1.20.5" = _a6FEfTZR;
         "minecraft-1.20.6" = _a6FEfTZR;
         "minecraft-1.21.11" = _wT5qu66u;
-        "minecraft-26.3" = _PySr3XFj;
+        "minecraft-26.3" = _I5EzZYoR;
+        "minecraft-26.4" = _I5EzZYoR;
         "fabric-1.20.5" = _f309aIWF;
         "fabric-1.20.6" = _f309aIWF;
         "fabric-1.21-pre1" = _DRJDFQbG;
@@ -571,7 +585,8 @@ let
         "fabric-26.1.1" = _ojgoWSyN;
         "fabric-26.1.2" = _ojgoWSyN;
         "fabric-26.2" = _ojgoWSyN;
-        "fabric-26.3" = _T1eAD6kI;
+        "fabric-26.3" = _FnOkfCWV;
+        "fabric-26.4" = _FnOkfCWV;
         "forge-1.20.5" = _f309aIWF;
         "forge-1.20.6" = _f309aIWF;
         "forge-1.21-pre1" = _DRJDFQbG;
@@ -608,7 +623,8 @@ let
         "forge-26.1.1" = _ojgoWSyN;
         "forge-26.1.2" = _ojgoWSyN;
         "forge-26.2" = _ojgoWSyN;
-        "forge-26.3" = _T1eAD6kI;
+        "forge-26.3" = _FnOkfCWV;
+        "forge-26.4" = _FnOkfCWV;
         "quilt-1.20.5" = _f309aIWF;
         "quilt-1.20.6" = _f309aIWF;
         "quilt-1.21-pre1" = _DRJDFQbG;
@@ -645,7 +661,8 @@ let
         "quilt-26.1.1" = _ojgoWSyN;
         "quilt-26.1.2" = _ojgoWSyN;
         "quilt-26.2" = _ojgoWSyN;
-        "quilt-26.3" = _T1eAD6kI;
+        "quilt-26.3" = _FnOkfCWV;
+        "quilt-26.4" = _FnOkfCWV;
         "neoforge-1.21" = _CzYFPPct;
         "neoforge-1.21.1" = _CzYFPPct;
         "neoforge-1.21.2" = _YzDX2ie2;
@@ -662,7 +679,8 @@ let
         "neoforge-26.1.1" = _ojgoWSyN;
         "neoforge-26.1.2" = _ojgoWSyN;
         "neoforge-26.2" = _ojgoWSyN;
-        "neoforge-26.3" = _T1eAD6kI;
+        "neoforge-26.3" = _FnOkfCWV;
+        "neoforge-26.4" = _FnOkfCWV;
         "pkg-4.5.2" = _a6FEfTZR;
         "pkg-4.5.2+mod" = _yKD7tIB7;
         "pkg-4.4" = _bJjA2nve;
@@ -745,7 +763,9 @@ let
         "pkg-5.9.5+mod" = _ojgoWSyN;
         "pkg-5.9.6" = _PySr3XFj;
         "pkg-5.9.6+mod" = _T1eAD6kI;
-        "default" = _T1eAD6kI;
+        "pkg-5.9.7" = _I5EzZYoR;
+        "pkg-5.9.7+mod" = _FnOkfCWV;
+        "default" = _FnOkfCWV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "guns++";

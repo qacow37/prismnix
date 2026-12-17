@@ -1646,6 +1646,21 @@ let
             "file" = "AdditionalEnchantedMiner-26.4-neoforge-26.40.178.jar";
             "hash" = "sha512-wb/D92nC+ZpxEL+9dXgKYmtdbBucpTGMMQTHiApNQrOL7v5S79gHsdfrgIDNGQfv72ajbXUO5divNOGfFty+1g==";
         };
+        _KnafQBBd = {
+            "id" = "KnafQBBd";
+            "file" = "AdditionalEnchantedMiner-26.4-forge-26.40.179.jar";
+            "hash" = "sha512-mjrNmEx6YeQ7YK+HkzgqPXxSeKEONIvgYcjq9zrlDMsdCskFfZlUsWiqTqd2Xaa7uzL/VuG9BtnrelV2UaWsBw==";
+        };
+        _MUpdirKf = {
+            "id" = "MUpdirKf";
+            "file" = "AdditionalEnchantedMiner-26.4-fabric-26.40.179.jar";
+            "hash" = "sha512-p1liZprlskIOFmAg/aySElQYG1VKQ8y1pqsy43jUnePnO+oD3cDFQ97CAeOOahZiFjSX8dwHB5qxkc0qEUu+Zw==";
+        };
+        _MLjBMNEv = {
+            "id" = "MLjBMNEv";
+            "file" = "AdditionalEnchantedMiner-26.4-neoforge-26.40.179.jar";
+            "hash" = "sha512-wX2OnKt34H0CBu0bsxU/ii4hZoFNNmGWJZomlxifSArlDPV4a4FGwQuVZ7LyIc+766uLHrbE6sY3t6lIYwHXrA==";
+        };
     in {
         "WAlScL50" = _WAlScL50;
         "l6GZuMkU" = _l6GZuMkU;
@@ -1976,6 +1991,9 @@ let
         "uF30yM3Y" = _uF30yM3Y;
         "IXm1G1Yn" = _IXm1G1Yn;
         "diTLoZ3O" = _diTLoZ3O;
+        "KnafQBBd" = _KnafQBBd;
+        "MUpdirKf" = _MUpdirKf;
+        "MLjBMNEv" = _MLjBMNEv;
         "fabric-1.19.4" = _WAlScL50;
         "fabric-1.20.1" = _usnMi65u;
         "fabric-1.19.2" = _gQGtSz8O;
@@ -1993,7 +2011,7 @@ let
         "fabric-26.1.2" = _ibyxe8hW;
         "fabric-26.2" = _faMubqhu;
         "fabric-26.3" = _KmDJQ6WN;
-        "fabric-26.4" = _uF30yM3Y;
+        "fabric-26.4" = _MUpdirKf;
         "forge-1.19.2" = _S2QmMWrS;
         "forge-1.19.4" = _I0LlfiaA;
         "forge-1.12.2" = _kp5ymDWS;
@@ -2015,7 +2033,7 @@ let
         "forge-26.1.2" = _H6TsWg9v;
         "forge-26.2" = _3UUlZSsn;
         "forge-26.3" = _rUnR7ITK;
-        "forge-26.4" = _IXm1G1Yn;
+        "forge-26.4" = _KnafQBBd;
         "neoforge-1.20.2" = _iBlwTBbg;
         "neoforge-1.20.4" = _MKF4yhEE;
         "neoforge-1.21" = _1EkjSNDg;
@@ -2030,7 +2048,7 @@ let
         "neoforge-26.1.2" = _tFVmdXdy;
         "neoforge-26.2" = _iS4msbca;
         "neoforge-26.3" = _Jfv8e75y;
-        "neoforge-26.4" = _diTLoZ3O;
+        "neoforge-26.4" = _MLjBMNEv;
         "pkg-19.4.0" = _WAlScL50;
         "pkg-1192.1.0" = _l6GZuMkU;
         "pkg-1194.1.0" = _evJRhKCb;
@@ -2192,7 +2210,8 @@ let
         "pkg-26.30.176" = _Jfv8e75y;
         "pkg-26.40.177" = _wDkOHAnw;
         "pkg-26.40.178" = _diTLoZ3O;
-        "default" = _diTLoZ3O;
+        "pkg-26.40.179" = _MLjBMNEv;
+        "default" = _MLjBMNEv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "additional-enchanted-miner";

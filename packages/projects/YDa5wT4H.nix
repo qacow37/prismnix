@@ -226,6 +226,16 @@ let
             "file" = "omnixerio-devices-neoforge-0.12.0.jar";
             "hash" = "sha512-unuWj/DMvitO81XQX2FGEJJR3QjHWlGd88n/3+C+1StgGx2Ko614m0j9QTddsfdaJKNSMb2h+QA0R8G6410vaw==";
         };
+        _YX2CsyoB = {
+            "id" = "YX2CsyoB";
+            "file" = "omnixerio-devices-fabric-0.12.1.jar";
+            "hash" = "sha512-BkJbzihYXsh6UwOuqEMJAh4bwLDzTIBtEJSa8C5TeWgssW2NBEV5+28FXU/6es1p3WcIhVjzJL2WHpgBcZleww==";
+        };
+        _9xljtuSo = {
+            "id" = "9xljtuSo";
+            "file" = "omnixerio-devices-neoforge-0.12.1.jar";
+            "hash" = "sha512-NSOxWwTrO3mDPUXhoZOk+ZQ/TSm92vOf5tfI3kewA2DtJsxYYTNiXBVuzozJ2UjekqSh/TGFjwIaWfiu+XR4tA==";
+        };
     in {
         "AnnAVrgU" = _AnnAVrgU;
         "ukslknD2" = _ukslknD2;
@@ -272,13 +282,15 @@ let
         "c160bLej" = _c160bLej;
         "d6hHtfBw" = _d6hHtfBw;
         "Jqo3Pb9w" = _Jqo3Pb9w;
+        "YX2CsyoB" = _YX2CsyoB;
+        "9xljtuSo" = _9xljtuSo;
         "fabric-1.18.2" = _yYRBKPhJ;
         "fabric-1.19.2" = _a3M4bKc1;
         "fabric-22w43a" = _W9RAnE5H;
         "fabric-1.19.3" = _93smc3RF;
         "fabric-1.20.1" = _wWZCPZ3e;
         "fabric-1.20" = _Gphnf0SN;
-        "fabric-1.21.1" = _d6hHtfBw;
+        "fabric-1.21.1" = _YX2CsyoB;
         "forge-1.18.2" = _yYRBKPhJ;
         "forge-1.19.2" = _a3M4bKc1;
         "forge-1.12.2" = _3rsKYLen;
@@ -287,7 +299,7 @@ let
         "forge-1.20" = _c160bLej;
         "neoforge-1.20.1" = _uyYeHRob;
         "neoforge-1.20" = _uyYeHRob;
-        "neoforge-1.21.1" = _Jqo3Pb9w;
+        "neoforge-1.21.1" = _9xljtuSo;
         "pkg-0.5.0+61" = _AnnAVrgU;
         "pkg-0.5.0+64" = _ukslknD2;
         "pkg-0.5.0+80" = _wcHmdoMJ;
@@ -333,7 +345,9 @@ let
         "pkg-0.8.6-forge" = _c160bLej;
         "pkg-0.12.0-fabric" = _d6hHtfBw;
         "pkg-0.12.0-neoforge" = _Jqo3Pb9w;
-        "default" = _Jqo3Pb9w;
+        "pkg-0.12.1-fabric" = _YX2CsyoB;
+        "pkg-0.12.1-neoforge" = _9xljtuSo;
+        "default" = _9xljtuSo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "devices-mod";

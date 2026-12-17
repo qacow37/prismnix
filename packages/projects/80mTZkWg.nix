@@ -161,6 +161,101 @@ let
             "file" = "music-fabric_26.3.jar";
             "hash" = "sha512-UVXx1wkPmZMMTdOeKKX51g1XzzfTSTdZRZFrj/o6IVcIcqoOd0LsalKTwN45CreYEI34/Vd1+5bLGS9aQsSxQg==";
         };
+        _aAGbjPEL = {
+            "id" = "aAGbjPEL";
+            "file" = "music-fabric_1.21.1.jar";
+            "hash" = "sha512-L9R7DHRKINLthirBg1jDoCJ4bjzUmIVJEJ9YK0vcqh2Bwt0BeZ1sMy+cJS/CT2CH2VhMdTckIkf0wtelu43QsQ==";
+        };
+        _PuRob1ep = {
+            "id" = "PuRob1ep";
+            "file" = "music-fabric_1.21.2.jar";
+            "hash" = "sha512-RUmrPxG/wWMlLV0Vdfkx5GSE5gP7vib6UTmVsIqhXPIpg5VHF0jb1/JYaO9nLXxZ7vWUylFHAzqIIQ5JARu0Vw==";
+        };
+        _BdB63sU6 = {
+            "id" = "BdB63sU6";
+            "file" = "music-fabric_1.21.3.jar";
+            "hash" = "sha512-EhsZFgnWkqjl9djVPBnFPfL8o0eMuAVL2P/h5fWZ/vVlceeo8jEZwQPVQD7/YrhGFbTRYq+ucGZl6NRormBi/A==";
+        };
+        _ybSlc6KE = {
+            "id" = "ybSlc6KE";
+            "file" = "music-fabric_1.21.4.jar";
+            "hash" = "sha512-ToK6YfclU67FNSWlmv0biy+kdodXeIrO5O1/sbbFLv0LScpI/90hsvgAr7HjFDyJT+hkVyyuLrDxyZawaFI5MQ==";
+        };
+        _8QfJVCgy = {
+            "id" = "8QfJVCgy";
+            "file" = "music-fabric_1.21.5.jar";
+            "hash" = "sha512-+Eqnxk5VZUQFUSTxqytTEPLFclstLQLkqM5cYAUlnIq7Qis2CtY0Ak/aJNW5SO/LovoUtXqWQwrilKaoLFP/Qg==";
+        };
+        _jvG5lS7j = {
+            "id" = "jvG5lS7j";
+            "file" = "music-fabric_1.21.6.jar";
+            "hash" = "sha512-0xIso5h305S7MuuV6iow0nWyCrAm5g5StxDNFaVHibgFx++BfnsHhEzD65PXIJwPTzOw9Ow94n5lBjfog2D7Ig==";
+        };
+        _lDd337f1 = {
+            "id" = "lDd337f1";
+            "file" = "music-fabric_1.21.7.jar";
+            "hash" = "sha512-IL3O3hsHkKJXBSN/ivHv4pbi8RM3rr0j+fjSfPfTwzBC0dgBrKHTaXgQTJ63bXcouPZyYj8DZ0nHeoVuK4khDw==";
+        };
+        _4NLbVtEI = {
+            "id" = "4NLbVtEI";
+            "file" = "music-fabric_1.21.8.jar";
+            "hash" = "sha512-Z3A7ORVKe7I/OXXlxOQj2rm/IR/dxT4aIS9CH1UBABdjK1e7cPCPmfxrhycs3Lx/kPoNe0ujdpMy28Vzsj8iHg==";
+        };
+        _rBTv5ROr = {
+            "id" = "rBTv5ROr";
+            "file" = "music-fabric_1.21.8.jar";
+            "hash" = "sha512-Z3A7ORVKe7I/OXXlxOQj2rm/IR/dxT4aIS9CH1UBABdjK1e7cPCPmfxrhycs3Lx/kPoNe0ujdpMy28Vzsj8iHg==";
+        };
+        _QRNzhDcM = {
+            "id" = "QRNzhDcM";
+            "file" = "music-fabric_1.21.9.jar";
+            "hash" = "sha512-w7wB0kz8ipmUFJWIrHD4rTKtjaSZZ/2PhDDp/6NNx8mS1gNjRqRYwN+f8flOO5X9IHDxcPwXGS5FA03M7qMMuQ==";
+        };
+        _fZ7GHH5I = {
+            "id" = "fZ7GHH5I";
+            "file" = "music-fabric_1.21.10.jar";
+            "hash" = "sha512-cnhkxvFCyQw3M8Ncp2P64HC31Fg09ftUV471HuaaQ/XF8xT48+zXARTz7rACdUCJOCFIfjLgavAGNbxH8y/0NA==";
+        };
+        _PAhLPW3W = {
+            "id" = "PAhLPW3W";
+            "file" = "music-fabric_1.21.11.jar";
+            "hash" = "sha512-VLEDZzprybrXBXa2+cNWV3K+LLuVS6inGgxKjWTxLPPaWyWGADUIcdZlsxaPOuesBxF5PYWdRiLJJDpoc6gIsQ==";
+        };
+        _HXeilRH4 = {
+            "id" = "HXeilRH4";
+            "file" = "music-fabric_1.21.jar";
+            "hash" = "sha512-DmLlRZwjdRPYnXZCvBtEdtqhePb891Hru4eAPo6NDmR27HUTe/NILTDIG1eATmNoEyHiJZa1+Lw5JQrVneEIrg==";
+        };
+        _jZ19b943 = {
+            "id" = "jZ19b943";
+            "file" = "music-fabric_26.1.jar";
+            "hash" = "sha512-k9wJUcisRa+maQeLk9p2ZBrwpNCM2BeZ0OMq5K5iZSajqIgRvcy06s71PFxQtvUqa0J3vU3ymSmDX6kaQyzrZA==";
+        };
+        _ZhovLZ6o = {
+            "id" = "ZhovLZ6o";
+            "file" = "music-fabric_26.1.1.jar";
+            "hash" = "sha512-/arTog5OZ5eN9XexCtFOwZJx357djahoAfdyY0ud4X7+G+PLnavi3O1JWIOxdMN/KRwLlF8l652/y26nUV//kw==";
+        };
+        _P33hgket = {
+            "id" = "P33hgket";
+            "file" = "music-fabric_26.1.2.jar";
+            "hash" = "sha512-iCw4feAjeuMbyO/7K3Lrot/2OeCm9rWYgoWxCmiFwH75LZsOQVWfz7/D0eYKaiIJx8P9jPZyAc2Lgho4KWOFJg==";
+        };
+        _P1ENFNb6 = {
+            "id" = "P1ENFNb6";
+            "file" = "music-fabric_26.2.jar";
+            "hash" = "sha512-C4Nc2CsKAKoozkHT3H28W6KzMBAc7Y+d+O9vJzcEX/qB1h198/8II6JeSvwLLNQ/rpGymAoESiWVvRKr2U3mCA==";
+        };
+        _l8ywFb2W = {
+            "id" = "l8ywFb2W";
+            "file" = "music-fabric_26.3.jar";
+            "hash" = "sha512-kf6Pn5LUL/8AYXKoUCennYZGzqWA+Yks8/3w5L2D1ceAk8S8njWWiyG2uvSyaKP+PsEKEgM110QqzT8eLCabcw==";
+        };
+        _EEwZANn0 = {
+            "id" = "EEwZANn0";
+            "file" = "music-fabric_26.4.jar";
+            "hash" = "sha512-67JXQ9Q6uYdx/FFpj3cFN/T9/XYoH+tqh94xNAkXQxQwxtZb36y+mNC1WlItg/9ESYsUY/ccJU9zWAmrqXkcuA==";
+        };
     in {
         "eEoozbrE" = _eEoozbrE;
         "HvLNZ0Mr" = _HvLNZ0Mr;
@@ -194,26 +289,47 @@ let
         "aA75bgDJ" = _aA75bgDJ;
         "XOEpY1nP" = _XOEpY1nP;
         "oDZgZnKl" = _oDZgZnKl;
-        "fabric-1.21" = _kT4XqzDW;
-        "fabric-1.21.1" = _gMuXYre2;
-        "fabric-1.21.2" = _2dHngYya;
-        "fabric-1.21.3" = _aMmrRHfM;
-        "fabric-1.21.4" = _NgcUF8n5;
-        "fabric-1.21.5" = _EG29ZEJH;
-        "fabric-1.21.6" = _mBvnP1oi;
-        "fabric-1.21.7" = _kAQQd1Ob;
-        "fabric-1.21.8" = _AFHf8i0G;
-        "fabric-1.21.9" = _aK4Iz6Ht;
-        "fabric-1.21.10" = _SE6QdBAE;
-        "fabric-1.21.11" = _K5gbiJRF;
-        "fabric-26.1" = _d742ibhh;
-        "fabric-26.1.1" = _4JAzTjgy;
-        "fabric-26.1.2" = _aA75bgDJ;
-        "fabric-26.2" = _XOEpY1nP;
-        "fabric-26.3" = _oDZgZnKl;
+        "aAGbjPEL" = _aAGbjPEL;
+        "PuRob1ep" = _PuRob1ep;
+        "BdB63sU6" = _BdB63sU6;
+        "ybSlc6KE" = _ybSlc6KE;
+        "8QfJVCgy" = _8QfJVCgy;
+        "jvG5lS7j" = _jvG5lS7j;
+        "lDd337f1" = _lDd337f1;
+        "4NLbVtEI" = _4NLbVtEI;
+        "rBTv5ROr" = _rBTv5ROr;
+        "QRNzhDcM" = _QRNzhDcM;
+        "fZ7GHH5I" = _fZ7GHH5I;
+        "PAhLPW3W" = _PAhLPW3W;
+        "HXeilRH4" = _HXeilRH4;
+        "jZ19b943" = _jZ19b943;
+        "ZhovLZ6o" = _ZhovLZ6o;
+        "P33hgket" = _P33hgket;
+        "P1ENFNb6" = _P1ENFNb6;
+        "l8ywFb2W" = _l8ywFb2W;
+        "EEwZANn0" = _EEwZANn0;
+        "fabric-1.21" = _HXeilRH4;
+        "fabric-1.21.1" = _aAGbjPEL;
+        "fabric-1.21.2" = _PuRob1ep;
+        "fabric-1.21.3" = _BdB63sU6;
+        "fabric-1.21.4" = _ybSlc6KE;
+        "fabric-1.21.5" = _8QfJVCgy;
+        "fabric-1.21.6" = _jvG5lS7j;
+        "fabric-1.21.7" = _lDd337f1;
+        "fabric-1.21.8" = _rBTv5ROr;
+        "fabric-1.21.9" = _QRNzhDcM;
+        "fabric-1.21.10" = _fZ7GHH5I;
+        "fabric-1.21.11" = _PAhLPW3W;
+        "fabric-26.1" = _jZ19b943;
+        "fabric-26.1.1" = _ZhovLZ6o;
+        "fabric-26.1.2" = _P33hgket;
+        "fabric-26.2" = _P1ENFNb6;
+        "fabric-26.3" = _l8ywFb2W;
+        "fabric-26.4" = _EEwZANn0;
         "pkg-1.0.0" = _oDZgZnKl;
         "pkg-1.0.1" = _aA75bgDJ;
-        "default" = _oDZgZnKl;
+        "pkg-1.1.1" = _EEwZANn0;
+        "default" = _EEwZANn0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-voice-chat-music-addon";

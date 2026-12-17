@@ -126,6 +126,36 @@ let
             "file" = "Immersive Vehicles-26.1-24.0.0.jar";
             "hash" = "sha512-L9BIY8jh7+b6lPoz3VDaYK6gGo0f/lvBdIY5/TNOpblpxR/WlmW6olvcsqGdVb7ydxymmy9VoPApAmNKlNN+rA==";
         };
+        _fzx4XPVU = {
+            "id" = "fzx4XPVU";
+            "file" = "Immersive-Vehicles-1.12.2-25.0.0.jar";
+            "hash" = "sha512-Aoj5mLPS4rY2jXr9/YVTp6ZMaLngyCh1u2MDKcfUA1a3ulzNHRUKjKpHJQKC8yY+HLBuG1kBUIVRNl+jIGmSpA==";
+        };
+        _z0tgYQP2 = {
+            "id" = "z0tgYQP2";
+            "file" = "Immersive-Vehicles-1.16.5-25.0.0.jar";
+            "hash" = "sha512-HnUjlZNupVa3vmRQ0IZP5H+c9XK1lmLUDZoIYEDI131yyeQ3zEcwcv0LBZjmc6ldtQNIN/sD/M1qxYE+d6Svqg==";
+        };
+        _OKlcIQyH = {
+            "id" = "OKlcIQyH";
+            "file" = "Immersive-Vehicles-1.18.2-25.0.0.jar";
+            "hash" = "sha512-X5/dlreXOgk55ML68PB7hxne3AbWDkJ0C3d529D06oRuaT4IMVbDaEsOe9mwgz00EE1LS7sf9stIn4VnbktuGQ==";
+        };
+        _7KR1oMuD = {
+            "id" = "7KR1oMuD";
+            "file" = "Immersive-Vehicles-1.19.2-25.0.0.jar";
+            "hash" = "sha512-NUm+AlyWiM7fqwPyd8AHsK/kyVcfGJVPOGx4H3ZTxKCnBJTwm6a1Si3wl0yoYLUaJyYOvj72SfY6bCz1Ef8Bsg==";
+        };
+        _edzRJ7HN = {
+            "id" = "edzRJ7HN";
+            "file" = "Immersive-Vehicles-1.20.1-25.0.0.jar";
+            "hash" = "sha512-PqTvKSa+QbTpudgAIFTI9w+YY7cCYbpkJDpgW9V9dbh2OgsErc0u4juubk6+R8rhnpBsowsFe3DhRZdZ89juww==";
+        };
+        _pape86EI = {
+            "id" = "pape86EI";
+            "file" = "Immersive-Vehicles-1.21.1-25.0.0.jar";
+            "hash" = "sha512-ycpSpzuVSlk0P39W6Qa+63xx27gbCVmaf++gObr/wsUqkX/2CRV6qiKw9nc/HuWRbHyecNweMB8fs45lDuUv1Q==";
+        };
     in {
         "imGY5gAF" = _imGY5gAF;
         "aBY4xHOv" = _aBY4xHOv;
@@ -152,12 +182,18 @@ let
         "xBHmZvmC" = _xBHmZvmC;
         "B9xnlDrC" = _B9xnlDrC;
         "mRm1ul5a" = _mRm1ul5a;
-        "forge-1.12.2" = _KyR21IJF;
-        "forge-1.16.5" = _MF6TQqUY;
-        "forge-1.18.2" = _Ykqehe0R;
-        "forge-1.19.2" = _UDguaHec;
-        "forge-1.20.1" = _xBHmZvmC;
-        "neoforge-1.21.1" = _B9xnlDrC;
+        "fzx4XPVU" = _fzx4XPVU;
+        "z0tgYQP2" = _z0tgYQP2;
+        "OKlcIQyH" = _OKlcIQyH;
+        "7KR1oMuD" = _7KR1oMuD;
+        "edzRJ7HN" = _edzRJ7HN;
+        "pape86EI" = _pape86EI;
+        "forge-1.12.2" = _fzx4XPVU;
+        "forge-1.16.5" = _z0tgYQP2;
+        "forge-1.18.2" = _OKlcIQyH;
+        "forge-1.19.2" = _7KR1oMuD;
+        "forge-1.20.1" = _edzRJ7HN;
+        "neoforge-1.21.1" = _pape86EI;
         "neoforge-26.1" = _mRm1ul5a;
         "neoforge-26.1.1" = _mRm1ul5a;
         "neoforge-26.1.2" = _mRm1ul5a;
@@ -182,7 +218,8 @@ let
         "pkg-24.0.0-1.20.1" = _xBHmZvmC;
         "pkg-24.0.0-1.21.1" = _B9xnlDrC;
         "pkg-24.0.0-26.1" = _mRm1ul5a;
-        "default" = _mRm1ul5a;
+        "pkg-25.0.0" = _pape86EI;
+        "default" = _pape86EI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-vehicles";

@@ -81,6 +81,16 @@ let
             "file" = "gtbcs_spell_lib-3.1.2-1.20.1.jar";
             "hash" = "sha512-gWn0llHkQdX8MbtZsm3iE650C8XMKdiq98hTQWaLzEP0GP9macLEaJ4PPQHwfvlWMY+twWvY1x0O18JYu5tBag==";
         };
+        _kVTPv38Z = {
+            "id" = "kVTPv38Z";
+            "file" = "gtbcs_spell_lib-3.2.0-1.21.1.jar";
+            "hash" = "sha512-vaJQH7Z6bQnmQXDHee89iU5t5Ijf33+S5nPf5nYI4osXvrJlFkDEImZdrqqE46oW5uZt4YsqNL1dpgCR46V6Rg==";
+        };
+        _9lTd7cQW = {
+            "id" = "9lTd7cQW";
+            "file" = "gtbcs_spell_lib-3.2.0-1.20.1.jar";
+            "hash" = "sha512-uc5rKz/NB34u0fxIzwbkJwd39d6Lh6g/8D8NFHYrSXlZgi9R1GguN7KgyGsaUgmrEJyiuCdL3ddXW6x8YEKR5g==";
+        };
     in {
         "hjx28Epa" = _hjx28Epa;
         "EQcgyjoL" = _EQcgyjoL;
@@ -98,8 +108,10 @@ let
         "sPvFM89i" = _sPvFM89i;
         "ItMHzDAN" = _ItMHzDAN;
         "MUi5KbuV" = _MUi5KbuV;
-        "forge-1.20.1" = _MUi5KbuV;
-        "neoforge-1.21.1" = _ItMHzDAN;
+        "kVTPv38Z" = _kVTPv38Z;
+        "9lTd7cQW" = _9lTd7cQW;
+        "forge-1.20.1" = _9lTd7cQW;
+        "neoforge-1.21.1" = _kVTPv38Z;
         "pkg-1.6.0-1.20.1" = _hjx28Epa;
         "pkg-1.6.0-1.21.1" = _EQcgyjoL;
         "pkg-2.0.0-1.21.1" = _XwbzgvSC;
@@ -116,7 +128,9 @@ let
         "pkg-3.1.1-1.20.1" = _sPvFM89i;
         "pkg-3.1.2-1.21.1" = _ItMHzDAN;
         "pkg-3.1.2-1.20.1" = _MUi5KbuV;
-        "default" = _MUi5KbuV;
+        "pkg-3.2.0-1.21.1" = _kVTPv38Z;
+        "pkg-3.2.0-1.20.1" = _9lTd7cQW;
+        "default" = _9lTd7cQW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gtbcs-spelllib";

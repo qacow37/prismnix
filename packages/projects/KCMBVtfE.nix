@@ -96,6 +96,16 @@ let
             "file" = "bedrockores-MC1.21.11-neoforge-2.2.1+a27b676.jar";
             "hash" = "sha512-mgHRSArwkF/JyAuuFT+9y05W4ViqouwJ3HyE3lcK+8oV6WV5c1+MVPYolnxWl00aLBnfJeuO1j7lM565u0loQg==";
         };
+        _9aGk7b8S = {
+            "id" = "9aGk7b8S";
+            "file" = "bedrockores-MC26.2-fabric-2.2.1+115cf53.jar";
+            "hash" = "sha512-0X4s5jaylONAUURI9Z5zBTn9qFnh/YSPlJ9TmXPGgW7O25Ka5tLzq69TnQ55yKJlugdwLXy0/TwMZjB6CtB+qA==";
+        };
+        _1eS7Vpxv = {
+            "id" = "1eS7Vpxv";
+            "file" = "bedrockores-MC26.2-neoforge-2.2.1+115cf53.jar";
+            "hash" = "sha512-CIDgqjLoS1gPgNgCbWsWiKfnf7L7KKCZX80kLvnOF0QLUpM4K5nhWqaUFgNLZYQT2hoitE/NjV6FByAQbaiGMg==";
+        };
     in {
         "nKeK5WWc" = _nKeK5WWc;
         "D39hvIXH" = _D39hvIXH;
@@ -116,6 +126,8 @@ let
         "PEhFjH4p" = _PEhFjH4p;
         "sC29MMMl" = _sC29MMMl;
         "HPod2Lhx" = _HPod2Lhx;
+        "9aGk7b8S" = _9aGk7b8S;
+        "1eS7Vpxv" = _1eS7Vpxv;
         "forge-1.19.2" = _nKeK5WWc;
         "forge-1.19.3" = _ilGrcaky;
         "forge-1.19.4" = _HQgz9x2x;
@@ -124,8 +136,10 @@ let
         "forge-1.20.2" = _K2wyZB2T;
         "fabric-1.21.1" = _NS1gYSV3;
         "fabric-1.21.11" = _sC29MMMl;
+        "fabric-26.2" = _9aGk7b8S;
         "neoforge-1.21.1" = _PEhFjH4p;
         "neoforge-1.21.11" = _HPod2Lhx;
+        "neoforge-26.2" = _1eS7Vpxv;
         "pkg-2.0.0" = _D39hvIXH;
         "pkg-2.1.0" = _K2wyZB2T;
         "pkg-MC1.21.1-fabric-2.1.0" = _Fh6YXjMb;
@@ -140,7 +154,9 @@ let
         "pkg-MC1.21.1-neoforge-2.2.1" = _PEhFjH4p;
         "pkg-MC1.21.11-fabric-2.2.1" = _sC29MMMl;
         "pkg-MC1.21.11-neoforge-2.2.1" = _HPod2Lhx;
-        "default" = _HPod2Lhx;
+        "pkg-MC26.2-fabric-2.2.1" = _9aGk7b8S;
+        "pkg-MC26.2-neoforge-2.2.1" = _1eS7Vpxv;
+        "default" = _1eS7Vpxv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bedrockores";

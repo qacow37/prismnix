@@ -16,15 +16,22 @@ let
             "file" = "O-ItemPhysicLite-1.1.1.jar";
             "hash" = "sha512-oJ54eFqX8DI8S5RpGxqUmfddD54MS16UTTWA9H/5klx0sI8rnXYX/KPYgd1Sz8SgK7un/hFYwAoSK0YGrYtnrw==";
         };
+        _hoSq7gXa = {
+            "id" = "hoSq7gXa";
+            "file" = "O-ItemPhysicLite-1.1.2.jar";
+            "hash" = "sha512-M5lqvJxJs9GUe7R5MbIgpMLYh4ipkFxxuRXPmSDRS1xm/+dqa8XOAyPCKKMYdojNA5hpR5zqp5UtgAO4bu5vnQ==";
+        };
     in {
         "q8WdBrpO" = _q8WdBrpO;
         "qfpc7Zm7" = _qfpc7Zm7;
         "jIZ9eX42" = _jIZ9eX42;
-        "ornithe-1.8.9" = _jIZ9eX42;
+        "hoSq7gXa" = _hoSq7gXa;
+        "ornithe-1.8.9" = _hoSq7gXa;
         "pkg-1.0.0" = _q8WdBrpO;
         "pkg-1.1.0" = _qfpc7Zm7;
         "pkg-1.1.1" = _jIZ9eX42;
-        "default" = _jIZ9eX42;
+        "pkg-1.1.2" = _hoSq7gXa;
+        "default" = _hoSq7gXa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ornitheitemphysiclite";

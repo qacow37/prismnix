@@ -101,6 +101,26 @@ let
             "file" = "arcadia-lib-fabric-26.2-2.1.1.jar";
             "hash" = "sha512-yHOvtmoPhv5t9U/IuGS2zpO8eMTsaI9XHDyidLgeR699fW9vkD4qukPL6kEJ1zlVvaQmQrvbbmGcImlcGyWQ8Q==";
         };
+        _PocgY6AR = {
+            "id" = "PocgY6AR";
+            "file" = "arcadia-lib-neoforge-26.1.2-2.1.2.jar";
+            "hash" = "sha512-E6G99SRvCWDCrIWcLo+mVoSLXUa8NkpYFu2HLahJupYelCzAtdmll1URSJ98RRLWhAcrFvguj9fUNTMT12ZaxA==";
+        };
+        _WN7j0exP = {
+            "id" = "WN7j0exP";
+            "file" = "arcadia-lib-neoforge-1.21.1-2.1.2.jar";
+            "hash" = "sha512-xGi5TPzyDkt5xNM7UrTprK0OLn/RctaRbUxFOMKW5iRbAxP2DhAmEq5QfzRQ6TqeDAlbpILIFlrmt707lx5p9w==";
+        };
+        _BnjNmSO3 = {
+            "id" = "BnjNmSO3";
+            "file" = "arcadia-lib-forge-1.20.1-2.1.2.jar";
+            "hash" = "sha512-yvuOIRhPd1DGCAukddoCWebvEqilykEOp7jH6rIJzQY/9qgr/JidyxM6LNDK0w3MDX89uwb6sb/OPfilfKYmGA==";
+        };
+        _Q6SoIUoB = {
+            "id" = "Q6SoIUoB";
+            "file" = "arcadia-lib-fabric-26.2-2.1.2.jar";
+            "hash" = "sha512-g70JaYy++wYa9conTRdutrdHAzb5iY9MS+cVRmfbMzMMoKanv/zW2KoFxSFJIM9HKruxQJCgg8b1i6w5CoEqVA==";
+        };
     in {
         "NNgujEem" = _NNgujEem;
         "dIGJ4fku" = _dIGJ4fku;
@@ -122,15 +142,19 @@ let
         "Uu4HbzIT" = _Uu4HbzIT;
         "bzRGCyzz" = _bzRGCyzz;
         "jkBrevuo" = _jkBrevuo;
-        "neoforge-1.21.1" = _Uu4HbzIT;
-        "neoforge-26.1.2" = _gidKJ9Ku;
-        "forge-1.20.1" = _bzRGCyzz;
+        "PocgY6AR" = _PocgY6AR;
+        "WN7j0exP" = _WN7j0exP;
+        "BnjNmSO3" = _BnjNmSO3;
+        "Q6SoIUoB" = _Q6SoIUoB;
+        "neoforge-1.21.1" = _WN7j0exP;
+        "neoforge-26.1.2" = _PocgY6AR;
+        "forge-1.20.1" = _BnjNmSO3;
         "forge-1.20.2" = _u0NBOQTO;
         "forge-1.20.3" = _u0NBOQTO;
         "forge-1.20.4" = _u0NBOQTO;
         "forge-1.20.5" = _u0NBOQTO;
         "forge-1.20.6" = _u0NBOQTO;
-        "fabric-26.2" = _jkBrevuo;
+        "fabric-26.2" = _Q6SoIUoB;
         "pkg-1.2.10" = _GtWJTwne;
         "pkg-1.2.11" = _dIGJ4fku;
         "pkg-1.2.14" = _Fmig7X9E;
@@ -148,7 +172,11 @@ let
         "pkg-2.1.1+neoforge-1.21.1" = _Uu4HbzIT;
         "pkg-2.1.1+forge-1.20.1" = _bzRGCyzz;
         "pkg-2.1.1+fabric-26.2" = _jkBrevuo;
-        "default" = _jkBrevuo;
+        "pkg-2.1.2+neoforge-26.1.2" = _PocgY6AR;
+        "pkg-2.1.2+neoforge-1.21.1" = _WN7j0exP;
+        "pkg-2.1.2+forge-1.20.1" = _BnjNmSO3;
+        "pkg-2.1.2+fabric-26.2" = _Q6SoIUoB;
+        "default" = _Q6SoIUoB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arcadia-lib";

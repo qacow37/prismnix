@@ -126,6 +126,11 @@ let
             "file" = "warium_additions-1.1.5-all.jar";
             "hash" = "sha512-VBo1xo72iipksWe5d1XEHxgoxlhimGNv6vH2j7pM7Vq8bTEjbDHRuKuVaU4Rp3LDety6airetim4h8QimSkgCw==";
         };
+        _aD7LgyV9 = {
+            "id" = "aD7LgyV9";
+            "file" = "warium_additions-1.1.6-all.jar";
+            "hash" = "sha512-VMxNdatg9PdX1dBaZL9ObJnVqhyhBrR7jNpytFCPEdGQBdupPRtIzYZNkpoo3M8t6sNjS5h2xuyyKulSPBNVMg==";
+        };
     in {
         "CTQwkDDi" = _CTQwkDDi;
         "Nb1sHDUT" = _Nb1sHDUT;
@@ -152,7 +157,8 @@ let
         "1zBOipke" = _1zBOipke;
         "ZBNKEpjq" = _ZBNKEpjq;
         "Fum3R0et" = _Fum3R0et;
-        "forge-1.20.1" = _Fum3R0et;
+        "aD7LgyV9" = _aD7LgyV9;
+        "forge-1.20.1" = _aD7LgyV9;
         "pkg-0.1.0" = _CTQwkDDi;
         "pkg-0.1.1" = _Nb1sHDUT;
         "pkg-0.1.2" = _PU4b4dOm;
@@ -174,7 +180,8 @@ let
         "pkg-1.1.3" = _1zBOipke;
         "pkg-1.1.4" = _ZBNKEpjq;
         "pkg-1.1.5" = _Fum3R0et;
-        "default" = _Fum3R0et;
+        "pkg-1.1.6" = _aD7LgyV9;
+        "default" = _aD7LgyV9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "warium_additions";

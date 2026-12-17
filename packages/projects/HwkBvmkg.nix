@@ -191,6 +191,21 @@ let
             "file" = "autoconnect-fabric-26.9.1-26.3.jar";
             "hash" = "sha512-slyRcj0TJctkHEUk+KjiVX8pJ2fppbcnSvlD1WQWwo3qSdlRo+j5Yfgi9Vmu8aXQaeD4IsGiBZtsI1jCf9P8sw==";
         };
+        _cyA91Flj = {
+            "id" = "cyA91Flj";
+            "file" = "autoconnect-fabric-26.12.1-26.2.jar";
+            "hash" = "sha512-baYZ7zBF5pDa73kfgVY94njdo6ekLbF1mYeN/GcwZ0IwJD9bATFonHpobDy5TnWh7COItPVY71b7l0f0cQ0nsw==";
+        };
+        _gjQAIUlf = {
+            "id" = "gjQAIUlf";
+            "file" = "autoconnect-fabric-26.12.1-26.3.jar";
+            "hash" = "sha512-Flw5kClvDm1IihqxwsOIS0VebYZ/605KDRKfR/b1jjbFhJUjauTpLtCKYC3IYUDRmr90j3elNKSaP7nI0rg6ug==";
+        };
+        _mGt8CTFR = {
+            "id" = "mGt8CTFR";
+            "file" = "autoconnect-fabric-26.12.1-26.4.jar";
+            "hash" = "sha512-R3YOoKPtBynKRfkf0WK6x91VUCRIfyWB5/XhG7CrqmA8tzgAmbf2UgJYiIMgcWYgow2k3lbSdmAFIBJOnbj9Ig==";
+        };
     in {
         "Tc8Td6Hu" = _Tc8Td6Hu;
         "uENfMYqY" = _uENfMYqY;
@@ -230,11 +245,15 @@ let
         "ZVSHqMhS" = _ZVSHqMhS;
         "j1NR0ac6" = _j1NR0ac6;
         "9W3937rl" = _9W3937rl;
+        "cyA91Flj" = _cyA91Flj;
+        "gjQAIUlf" = _gjQAIUlf;
+        "mGt8CTFR" = _mGt8CTFR;
         "fabric-26.1" = _fkvUrpnM;
         "fabric-26.1.1" = _fkvUrpnM;
         "fabric-26.1.2" = _fkvUrpnM;
-        "fabric-26.2" = _j1NR0ac6;
-        "fabric-26.3" = _9W3937rl;
+        "fabric-26.2" = _cyA91Flj;
+        "fabric-26.3" = _gjQAIUlf;
+        "fabric-26.4" = _mGt8CTFR;
         "forge-26.1" = _Fq9PRJHn;
         "forge-26.1.1" = _Fq9PRJHn;
         "forge-26.1.2" = _Fq9PRJHn;
@@ -282,7 +301,10 @@ let
         "pkg-26.7.1+quilt-26.2" = _ZVSHqMhS;
         "pkg-26.9.1+fabric-26.2" = _j1NR0ac6;
         "pkg-26.9.1+fabric-26.3" = _9W3937rl;
-        "default" = _9W3937rl;
+        "pkg-26.12.1+fabric-26.2" = _cyA91Flj;
+        "pkg-26.12.1+fabric-26.3" = _gjQAIUlf;
+        "pkg-26.12.1+fabric-26.4" = _mGt8CTFR;
+        "default" = _mGt8CTFR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-connect";

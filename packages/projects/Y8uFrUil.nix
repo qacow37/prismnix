@@ -431,6 +431,16 @@ let
             "file" = "ukulib-neoforge-2.2.1+26.3.jar";
             "hash" = "sha512-c8LcYXaq6HmSDVod7lCVzEifOp70pKi6sUGbdVmZ87xTnSE67hNp2no8NgEM7v+nfwqiLR5uOOPfi3xPD2c0SA==";
         };
+        _TlU2wfsm = {
+            "id" = "TlU2wfsm";
+            "file" = "ukulib-fabric-2.3.0+26.4.jar";
+            "hash" = "sha512-FO0Z5ENbrVgbDqnad6FjV36jAsk3U5I17RST/5Wv6mD/BXVBEGng2Lu9Gk3/1epicdAUgZcXUAiuDdPzbD+P9w==";
+        };
+        _f00jg0yX = {
+            "id" = "f00jg0yX";
+            "file" = "ukulib-neoforge-2.3.0+26.4.jar";
+            "hash" = "sha512-ZSwQ0RSGaCE8Y46yw4/ZGQmvYyZggIOr9MV/QH9nTTECtayLUVckgOxvs5UNmPofnVr+zxTecBYGfB6ifSkRoA==";
+        };
     in {
         "ROBm5KUg" = _ROBm5KUg;
         "t3dTrbBg" = _t3dTrbBg;
@@ -518,6 +528,8 @@ let
         "1Nyhqk7H" = _1Nyhqk7H;
         "CzNkLp0r" = _CzNkLp0r;
         "vVPwwqQW" = _vVPwwqQW;
+        "TlU2wfsm" = _TlU2wfsm;
+        "f00jg0yX" = _f00jg0yX;
         "fabric-1.19" = _ZNKGIHGC;
         "fabric-1.18.2" = _XlsUf9hq;
         "fabric-1.14.4" = _9u5DAv0V;
@@ -558,6 +570,7 @@ let
         "fabric-26.1.2" = _asZKdLUQ;
         "fabric-26.2" = _olOAyH3N;
         "fabric-26.3" = _CzNkLp0r;
+        "fabric-26.4" = _TlU2wfsm;
         "quilt-1.19.3" = _BshYumVb;
         "quilt-1.19.2" = _genLDUJY;
         "quilt-1.18.2" = _XlsUf9hq;
@@ -596,12 +609,14 @@ let
         "quilt-26.1.2" = _asZKdLUQ;
         "quilt-26.2" = _olOAyH3N;
         "quilt-26.3" = _CzNkLp0r;
+        "quilt-26.4" = _TlU2wfsm;
         "neoforge-26.1-snapshot-2" = _LembNerX;
         "neoforge-26.1" = _HDipXwe3;
         "neoforge-26.1.1" = _HDipXwe3;
         "neoforge-26.1.2" = _HDipXwe3;
         "neoforge-26.2" = _cdpT9ZLN;
         "neoforge-26.3" = _vVPwwqQW;
+        "neoforge-26.4" = _f00jg0yX;
         "pkg-0.1.0+1.19" = _ROBm5KUg;
         "pkg-0.1.1+1.18.2" = _t3dTrbBg;
         "pkg-0.1.1+1.19" = _Zu2KswJp;
@@ -687,7 +702,9 @@ let
         "pkg-2.2.0+26.3-neoforge" = _1Nyhqk7H;
         "pkg-2.2.1+26.3-fabric" = _CzNkLp0r;
         "pkg-2.2.1+26.3-neoforge" = _vVPwwqQW;
-        "default" = _vVPwwqQW;
+        "pkg-2.3.0+26.4-fabric" = _TlU2wfsm;
+        "pkg-2.3.0+26.4-neoforge" = _f00jg0yX;
+        "default" = _f00jg0yX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ukulib";

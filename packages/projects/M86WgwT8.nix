@@ -76,6 +76,16 @@ let
             "file" = "warden_nether_portal-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-iomUsB24AcRoc2Pzlty14zfL9xgRoUBounQ+xBZH3+M9K69mZuJYnijJGXgyCWoxJzfDh0QVV48Xs/LICcAQdA==";
         };
+        _PPXkNThY = {
+            "id" = "PPXkNThY";
+            "file" = "warden_nether_portal-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-MsIt12oWd2TTJa9q8F/LtL6o9rSzJnBzvONadOAnzqi5e0DFIMbFLYMXdzYz5dO6v93SvyYcSG6ROuzFJSKGlw==";
+        };
+        _R6UIOl81 = {
+            "id" = "R6UIOl81";
+            "file" = "warden_nether_portal-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-oDwpIL1uPvPuVJFr1QcNwSAzTPWqvGI9A4jNlWP4ov5kK2d3q0YefS7+1SyXjt//zz8xylKsbJ4b4WGzOT8PUQ==";
+        };
     in {
         "AeKg7ZFX" = _AeKg7ZFX;
         "mDxzfXmw" = _mDxzfXmw;
@@ -92,6 +102,8 @@ let
         "Ouqlfd62" = _Ouqlfd62;
         "pzvAMEkS" = _pzvAMEkS;
         "GxWnCUiW" = _GxWnCUiW;
+        "PPXkNThY" = _PPXkNThY;
+        "R6UIOl81" = _R6UIOl81;
         "forge-1.20.1" = _AeKg7ZFX;
         "neoforge-1.21.1" = _mDxzfXmw;
         "neoforge-1.21.8" = _MOFVjohb;
@@ -100,6 +112,7 @@ let
         "neoforge-26.1.2" = _AUVKzjVU;
         "neoforge-26.2" = _Ouqlfd62;
         "neoforge-26.3" = _GxWnCUiW;
+        "neoforge-26.4" = _R6UIOl81;
         "fabric-1.21.8" = _jhw3JEUY;
         "fabric-1.21.10" = _OoEnsEyk;
         "fabric-1.21.11" = _NERjSE0i;
@@ -109,8 +122,9 @@ let
         "fabric-26.1.2" = _udwLUhPc;
         "fabric-26.2" = _KeqTTcqw;
         "fabric-26.3" = _pzvAMEkS;
-        "pkg-1.0.0" = _GxWnCUiW;
-        "default" = _GxWnCUiW;
+        "fabric-26.4" = _PPXkNThY;
+        "pkg-1.0.0" = _R6UIOl81;
+        "default" = _R6UIOl81;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "warden-nether-portal";

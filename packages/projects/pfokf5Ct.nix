@@ -561,6 +561,11 @@ let
             "file" = "bookpaste-fabric-2.4+26.3.jar";
             "hash" = "sha512-cy/HrvsmTEGdFMalap2JihsWEgE1xOekQe4Ub769412eXIyHWy92z33dgwm6rxY8FSEI51C/NEIWi9YqdHf/1w==";
         };
+        _mVYhjj7A = {
+            "id" = "mVYhjj7A";
+            "file" = "bookpaste-fabric-2.4+26.4.jar";
+            "hash" = "sha512-CjI/NhgQsZKdt8UQZIsG/yEpkh0MmfHCgqHwr/AYLhxMT1z+R1hS6xYg1Jp0zbrIzPrzqIeFX2aKNykhsAp+ug==";
+        };
     in {
         "JBuQx8Im" = _JBuQx8Im;
         "PoFfXiJT" = _PoFfXiJT;
@@ -674,6 +679,7 @@ let
         "zx4uXIrR" = _zx4uXIrR;
         "VKC74tiR" = _VKC74tiR;
         "F6AlH7Fi" = _F6AlH7Fi;
+        "mVYhjj7A" = _mVYhjj7A;
         "fabric-1.21" = _UfnUvm1T;
         "fabric-1.21.1" = _UfnUvm1T;
         "fabric-1.21.2" = _UfnUvm1T;
@@ -714,6 +720,7 @@ let
         "fabric-1.16.3" = _E7idt8mf;
         "fabric-1.16.4" = _E7idt8mf;
         "fabric-1.16.5" = _E7idt8mf;
+        "fabric-26.4" = _mVYhjj7A;
         "forge-1.20" = _Jr0ys2CT;
         "forge-1.20.1" = _Jr0ys2CT;
         "forge-1.20.2" = _mtwPdAHc;
@@ -837,7 +844,8 @@ let
         "pkg-2.4+26.1-26.1.2" = _zx4uXIrR;
         "pkg-2.4+26.2" = _VKC74tiR;
         "pkg-2.4+26.3" = _F6AlH7Fi;
-        "default" = _F6AlH7Fi;
+        "pkg-2.4+26.4" = _mVYhjj7A;
+        "default" = _mVYhjj7A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bookpaste";

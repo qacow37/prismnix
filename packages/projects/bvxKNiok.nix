@@ -61,6 +61,36 @@ let
             "file" = "trident-killers-1.5.jar";
             "hash" = "sha512-wqwTMqV1uDXuiip2FEJBXT080qoOMwWQKhQKstzqGAcLkHII15P8/huQGXCHQ1N8FlX391WYTdDxCpCtDpuCbw==";
         };
+        _CrE6aVcb = {
+            "id" = "CrE6aVcb";
+            "file" = "trident-killers-1.6+mc26.4.zip";
+            "hash" = "sha512-YCNtFz36Z/5BYBpT0U/vKY7nt/vnnovC2IpTh4OH/ujHaocM8ta3k3CnI/jBitzxxcOzqiviofYOE+HfnOc3aA==";
+        };
+        _gptTgCbh = {
+            "id" = "gptTgCbh";
+            "file" = "trident-killers-1.6.jar";
+            "hash" = "sha512-eBj/13b7B/xjxI0b2spr7s56MG03k4mRzskydXONHwiVFzpkUXQNtB/MftGuWnmwCHsw9WSZ520m4mzKPWiMAA==";
+        };
+        _zpsE2l2B = {
+            "id" = "zpsE2l2B";
+            "file" = "trident-killers-1.6+mc1.21.1.zip";
+            "hash" = "sha512-Ah5G+oJi3NRuDDaUNE2ALQLsEHMORHzwNPLIjP0gXS9j1jaSWOdKpzMqGPcNcyQqXUvoUOEICiF2hvMcoVbDMg==";
+        };
+        _7sBQet3B = {
+            "id" = "7sBQet3B";
+            "file" = "trident-killers-1.6-mc1.21.1.jar";
+            "hash" = "sha512-U/F9pMo+nZW2unJkrP7Nu6ZZyjt0NIgh/8U0EnynA7L7kXDVwQ6X8tW7QaKhJwWwFv9FgSbqB22kXBp3C94hOw==";
+        };
+        _FljxdGXS = {
+            "id" = "FljxdGXS";
+            "file" = "trident-killers-1.6+mc1.20.1.zip";
+            "hash" = "sha512-0cqGbhhlcE74E1mIYAxKkMCEPAr15Y6ABh8j7LV/St/V7Z5LtIsYXWmpPENLIpIt5IVh/WkGmjKpmgDyXZmClw==";
+        };
+        _tm0oKvFw = {
+            "id" = "tm0oKvFw";
+            "file" = "trident-killers-1.6-mc1.20.1.jar";
+            "hash" = "sha512-shtdOQkSfR5QmlbxDS1wb5z2q/U3cORnolElMOYTd9quZdGJbuYLCSiK7dsblcINxPNl7OeBLq2WfI6WRqll5Q==";
+        };
     in {
         "MqCPLSVW" = _MqCPLSVW;
         "KP2rpYvV" = _KP2rpYvV;
@@ -74,36 +104,56 @@ let
         "wALolSqv" = _wALolSqv;
         "oU6y6edJ" = _oU6y6edJ;
         "vdAwbVuO" = _vdAwbVuO;
+        "CrE6aVcb" = _CrE6aVcb;
+        "gptTgCbh" = _gptTgCbh;
+        "zpsE2l2B" = _zpsE2l2B;
+        "7sBQet3B" = _7sBQet3B;
+        "FljxdGXS" = _FljxdGXS;
+        "tm0oKvFw" = _tm0oKvFw;
         "datapack-1.21.5" = _4GwBeHAz;
         "datapack-1.21.9" = _h5D78Azz;
         "datapack-1.21.10" = _h5D78Azz;
         "datapack-1.21.11" = _h5D78Azz;
         "datapack-26.1" = _uibo9qe4;
         "datapack-26.3" = _oU6y6edJ;
+        "datapack-26.4" = _CrE6aVcb;
+        "datapack-1.21.1" = _zpsE2l2B;
+        "datapack-1.20.1" = _FljxdGXS;
         "fabric-1.21.5" = _ZIdHdbH7;
         "fabric-1.21.9" = _ed9gMS1c;
         "fabric-1.21.10" = _ed9gMS1c;
         "fabric-1.21.11" = _ed9gMS1c;
         "fabric-26.1" = _wALolSqv;
         "fabric-26.3" = _vdAwbVuO;
+        "fabric-26.4" = _gptTgCbh;
+        "fabric-1.21.1" = _7sBQet3B;
+        "fabric-1.20.1" = _tm0oKvFw;
         "forge-1.21.5" = _ZIdHdbH7;
         "forge-1.21.9" = _ed9gMS1c;
         "forge-1.21.10" = _ed9gMS1c;
         "forge-1.21.11" = _ed9gMS1c;
         "forge-26.1" = _wALolSqv;
         "forge-26.3" = _vdAwbVuO;
+        "forge-26.4" = _gptTgCbh;
+        "forge-1.21.1" = _7sBQet3B;
+        "forge-1.20.1" = _tm0oKvFw;
         "neoforge-1.21.5" = _ZIdHdbH7;
         "neoforge-1.21.9" = _ed9gMS1c;
         "neoforge-1.21.10" = _ed9gMS1c;
         "neoforge-1.21.11" = _ed9gMS1c;
         "neoforge-26.1" = _wALolSqv;
         "neoforge-26.3" = _vdAwbVuO;
+        "neoforge-26.4" = _gptTgCbh;
+        "neoforge-1.21.1" = _7sBQet3B;
         "quilt-1.21.5" = _ZIdHdbH7;
         "quilt-1.21.9" = _ed9gMS1c;
         "quilt-1.21.10" = _ed9gMS1c;
         "quilt-1.21.11" = _ed9gMS1c;
         "quilt-26.1" = _wALolSqv;
         "quilt-26.3" = _vdAwbVuO;
+        "quilt-26.4" = _gptTgCbh;
+        "quilt-1.21.1" = _7sBQet3B;
+        "quilt-1.20.1" = _tm0oKvFw;
         "pkg-1.0" = _MqCPLSVW;
         "pkg-1.0+mod" = _KP2rpYvV;
         "pkg-1.1" = _4GwBeHAz;
@@ -116,7 +166,13 @@ let
         "pkg-1.4+mod" = _wALolSqv;
         "pkg-1.5" = _oU6y6edJ;
         "pkg-1.5+mod" = _vdAwbVuO;
-        "default" = _vdAwbVuO;
+        "pkg-1.6" = _CrE6aVcb;
+        "pkg-1.6+mod" = _gptTgCbh;
+        "pkg-1.6-mc1.21.1" = _zpsE2l2B;
+        "pkg-1.6-mc1.21.1+mod" = _7sBQet3B;
+        "pkg-1.6-mc1.20.1" = _FljxdGXS;
+        "pkg-1.6-mc1.20.1+mod" = _tm0oKvFw;
+        "default" = _tm0oKvFw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trident-killers";

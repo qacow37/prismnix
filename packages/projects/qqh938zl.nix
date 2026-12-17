@@ -6,12 +6,19 @@ let
             "file" = "5.2 Adopt a Pet!.zip";
             "hash" = "sha512-7v5mWeY131WJvIF7OE9oGVWXKP9WhkAmv0YVfDpNOEoBPYNJGpWfQ2bePp6OxSlPesQcpMeyoASnBJLQ1oidzg==";
         };
+        _BehkEuTN = {
+            "id" = "BehkEuTN";
+            "file" = "6.2 Adopt a Pet!.zip";
+            "hash" = "sha512-lMQZ+/mNiaqBFuV8qIOLYAP6qwomgNY405yZ5lOIhfrxb5oPrKhYrq32wNPBaKRkiN6Mruwg9Oq/tXcYJ8gq8w==";
+        };
     in {
         "6GDc09H0" = _6GDc09H0;
-        "minecraft-1.20" = _6GDc09H0;
-        "minecraft-1.20.1" = _6GDc09H0;
+        "BehkEuTN" = _BehkEuTN;
+        "minecraft-1.20" = _BehkEuTN;
+        "minecraft-1.20.1" = _BehkEuTN;
         "pkg-5.2" = _6GDc09H0;
-        "default" = _6GDc09H0;
+        "pkg-6.2" = _BehkEuTN;
+        "default" = _BehkEuTN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "adopt-a-pet-dog-and-cat";

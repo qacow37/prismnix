@@ -771,6 +771,11 @@ let
             "file" = "skyboxify-3.6.1+1.21.3-fabric.jar";
             "hash" = "sha512-gGN72c116D+oXGrr3IXFTSoPqIAbn5AVZekTtXTzuBLWRjn04H5q/ctshBNHc+5Cz6Yucf12Gu+Qqh+xXrVhdQ==";
         };
+        _7cI2kJyY = {
+            "id" = "7cI2kJyY";
+            "file" = "skyboxify-3.6.2+26.4-fabric.jar";
+            "hash" = "sha512-wBJu6IkT5N9thLKCBwZldHKbfS+zzmM9VlA/1GpqadL0gMIJQxjVC/MuT3ziK1/yJ/edK+ZB0TNHC/o/AyERrw==";
+        };
     in {
         "RTbTfBFK" = _RTbTfBFK;
         "QFeZrZ7R" = _QFeZrZ7R;
@@ -926,6 +931,7 @@ let
         "LaRttsbJ" = _LaRttsbJ;
         "rrsns03O" = _rrsns03O;
         "og8gZfNM" = _og8gZfNM;
+        "7cI2kJyY" = _7cI2kJyY;
         "fabric-1.21" = _ipMSJF5L;
         "fabric-1.21.1" = _ipMSJF5L;
         "fabric-1.21.2" = _og8gZfNM;
@@ -945,7 +951,7 @@ let
         "fabric-26.1.2" = _rAyk4lDD;
         "fabric-26.2" = _XShh2fPO;
         "fabric-26.3" = _ljKvW0Rd;
-        "fabric-26.4" = _SMdevAv0;
+        "fabric-26.4" = _7cI2kJyY;
         "pkg-1.0" = _sEIFtubQ;
         "pkg-1.1" = _cORUSxDj;
         "pkg-1.2" = _qyE4RAh4;
@@ -971,7 +977,8 @@ let
         "pkg-3.4" = _kANba6Nw;
         "pkg-3.6" = _uw6aHNoB;
         "pkg-3.6.1" = _og8gZfNM;
-        "default" = _og8gZfNM;
+        "pkg-3.6.2" = _7cI2kJyY;
+        "default" = _7cI2kJyY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyboxify";

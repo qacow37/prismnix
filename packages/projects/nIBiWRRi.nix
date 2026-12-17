@@ -106,6 +106,11 @@ let
             "file" = "Mahi's No Fog V1.0.0 (26.3).zip";
             "hash" = "sha512-dhOBMPVseIcniU04kBUGyHThtUk51h7Ang+SpKaDqwxyjt6Us1Hk0oww90wNR7RG4ywPFaHv2tG5V4wWAEsnog==";
         };
+        _lO8sxkBn = {
+            "id" = "lO8sxkBn";
+            "file" = "Mahi's No Fog V1.0.0 (26.4).zip";
+            "hash" = "sha512-4oLSv6u+jnm77RO/Lrr/etuugP//fHlUKoGzG7mCo/RTXnlQjfy9wzaiC+uGBgaCAwQJTCPCgj5jgX/1TxNvrg==";
+        };
     in {
         "HWlRa0Un" = _HWlRa0Un;
         "chGjEEOF" = _chGjEEOF;
@@ -128,6 +133,7 @@ let
         "fE7AytBP" = _fE7AytBP;
         "Jg3HDXjw" = _Jg3HDXjw;
         "o8iCIRWo" = _o8iCIRWo;
+        "lO8sxkBn" = _lO8sxkBn;
         "minecraft-26.1" = _HWlRa0Un;
         "minecraft-26.1.1" = _HWlRa0Un;
         "minecraft-26.1.2" = _HWlRa0Un;
@@ -162,8 +168,9 @@ let
         "minecraft-1.17" = _Jg3HDXjw;
         "minecraft-1.17.1" = _Jg3HDXjw;
         "minecraft-26.3" = _o8iCIRWo;
-        "pkg-1.0.0" = _o8iCIRWo;
-        "default" = _o8iCIRWo;
+        "minecraft-26.4" = _lO8sxkBn;
+        "pkg-1.0.0" = _lO8sxkBn;
+        "default" = _lO8sxkBn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mahis-no-fog";

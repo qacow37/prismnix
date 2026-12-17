@@ -166,6 +166,21 @@ let
             "file" = "MoreFences-fabric-26.3-1.5.0.jar";
             "hash" = "sha512-BiF9SthEXtWVOV0YEJnbrIyUw76Y1GXWzYpKPDQo4EQdGRUuQU//vrKp29TBbZXLluuksdB9sYgq+aB34FBK1w==";
         };
+        _SWLUEHK1 = {
+            "id" = "SWLUEHK1";
+            "file" = "MoreFences-forge-26.4-1.5.1.jar";
+            "hash" = "sha512-1nrujnv6m9M4Yu1YEWkCD9By2C7jEiskcfOK7I0VeiHv46pY7fhM1Evpc4dbq3aR7FtNxxcnLEJGs3Ilbcpifg==";
+        };
+        _heyzQmwm = {
+            "id" = "heyzQmwm";
+            "file" = "MoreFences-neoforge-26.4-1.5.1.jar";
+            "hash" = "sha512-pBvR3+ezVAwAkXLA5iAOkJPK0Mi+aLtNTmodwYS2qYJg9Vb1/fYMV56as04WNKMubEhZPYm6BlvVt9ZB1d0LRQ==";
+        };
+        _v7XMnFzi = {
+            "id" = "v7XMnFzi";
+            "file" = "MoreFences-fabric-26.4-1.5.1.jar";
+            "hash" = "sha512-gmgxCC7r7CK9IWhdlPqAfi2jMD37xFJv3EXi7pe4+EXO31EZa7WvLWZV8wyuuvbh9MXqureFO29xndygvXheHA==";
+        };
     in {
         "qerMLsTP" = _qerMLsTP;
         "B2Fu6gds" = _B2Fu6gds;
@@ -200,6 +215,9 @@ let
         "48L1QMVS" = _48L1QMVS;
         "inreQafQ" = _inreQafQ;
         "4vInxLIE" = _4vInxLIE;
+        "SWLUEHK1" = _SWLUEHK1;
+        "heyzQmwm" = _heyzQmwm;
+        "v7XMnFzi" = _v7XMnFzi;
         "fabric-1.20.1" = _qerMLsTP;
         "fabric-1.20.2" = _uU8EOOn8;
         "fabric-1.20.4" = _bEMKUnpU;
@@ -210,6 +228,7 @@ let
         "fabric-1.21.11" = _lMauBmZn;
         "fabric-26.1.2" = _AhrW9VLX;
         "fabric-26.3" = _4vInxLIE;
+        "fabric-26.4" = _v7XMnFzi;
         "forge-1.20.1" = _B2Fu6gds;
         "forge-1.20.2" = _yucrB3Z3;
         "forge-1.20.4" = _gEhH2zg7;
@@ -221,6 +240,7 @@ let
         "forge-1.21.11" = _qV8lrtu1;
         "forge-26.1.2" = _3zNsuU5X;
         "forge-26.3" = _48L1QMVS;
+        "forge-26.4" = _SWLUEHK1;
         "neoforge-1.20.4" = _uBXoib3i;
         "neoforge-1.21" = _JiKhoTm4;
         "neoforge-1.21.1" = _TxRIwYRM;
@@ -229,6 +249,7 @@ let
         "neoforge-1.21.11" = _RxAL5SdJ;
         "neoforge-26.1.2" = _q25xpHPU;
         "neoforge-26.3" = _inreQafQ;
+        "neoforge-26.4" = _heyzQmwm;
         "pkg-1.0.3" = _qerMLsTP;
         "pkg-1.2.1" = _B2Fu6gds;
         "pkg-1.2.2" = _NFz81fAm;
@@ -253,7 +274,8 @@ let
         "pkg-1.4.0" = _AhrW9VLX;
         "pkg-1.4.0.1" = _q25xpHPU;
         "pkg-1.5.0" = _4vInxLIE;
-        "default" = _4vInxLIE;
+        "pkg-1.5.1" = _v7XMnFzi;
+        "default" = _v7XMnFzi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-beautiful-fences-gates";

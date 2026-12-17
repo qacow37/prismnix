@@ -2201,6 +2201,16 @@ let
             "file" = "shelfmod-mv-1.20.1-fabric_forge-3.4.1.jar";
             "hash" = "sha512-IlXVp0hIKbUWud7ZxQvZMmqGxssznG4etYftDvPEsmQbRRXGkk3zyL6dOenM14CnteL0QkT5faDlB2gYv8lN0g==";
         };
+        _BKfCnV08 = {
+            "id" = "BKfCnV08";
+            "file" = "shelfmod-mc26.4-fabric-3.4.2.jar";
+            "hash" = "sha512-gwIrZ9WxkR45IwnHmItpAFtI4yi2hWoZH7Q8L2GuQkcTI4hs7/wnCe7BkJKNeuVg7cg5AiDQVsGFqSww2eAjNA==";
+        };
+        _T3T1C7Ex = {
+            "id" = "T3T1C7Ex";
+            "file" = "shelfmod-mc26.4-neoforge-3.4.2.jar";
+            "hash" = "sha512-iQ7fa0ATk+r2F70tRlrIX/XlMxcLBhKCaXLv997OTulT+AtLR8C2QMqUUlhXjr0MinN3NI2c324H/rfZ8dZ1qw==";
+        };
     in {
         "fRVkOqYD" = _fRVkOqYD;
         "NxO3ie5f" = _NxO3ie5f;
@@ -2642,6 +2652,8 @@ let
         "B0ZkH4Jb" = _B0ZkH4Jb;
         "lESq4w6O" = _lESq4w6O;
         "bky2ydJx" = _bky2ydJx;
+        "BKfCnV08" = _BKfCnV08;
+        "T3T1C7Ex" = _T3T1C7Ex;
         "fabric-1.21" = _B0ZkH4Jb;
         "fabric-1.21.1" = _B0ZkH4Jb;
         "fabric-1.20.1" = _bky2ydJx;
@@ -2668,6 +2680,7 @@ let
         "fabric-26.1.2" = _lESq4w6O;
         "fabric-26.2" = _lESq4w6O;
         "fabric-26.3" = _lESq4w6O;
+        "fabric-26.4" = _BKfCnV08;
         "neoforge-1.21" = _PRROVPaC;
         "neoforge-1.21.1" = _FVN0Ep6m;
         "neoforge-1.20.4" = _MHlUw8AH;
@@ -2685,6 +2698,7 @@ let
         "neoforge-26.1.2" = _8ZOgFSh0;
         "neoforge-26.2" = _tczBUMBP;
         "neoforge-26.3" = _gYEW1t2l;
+        "neoforge-26.4" = _T3T1C7Ex;
         "forge-1.20.1" = _bky2ydJx;
         "forge-1.19.4" = _KXhM5qoR;
         "forge-1.17.1" = _HxleE9S6;
@@ -2710,7 +2724,8 @@ let
         "pkg-3.4.1+bundle-1.21_1.21.11" = _B0ZkH4Jb;
         "pkg-3.4.1+bundle-26.1_26.3" = _lESq4w6O;
         "pkg-3.4.1+bundle-1.20.1_1.20.1" = _bky2ydJx;
-        "default" = _bky2ydJx;
+        "pkg-3.4.2" = _T3T1C7Ex;
+        "default" = _T3T1C7Ex;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shelf-mod";

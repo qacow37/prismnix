@@ -91,6 +91,11 @@ let
             "file" = "enchantips-1.8.2.jar";
             "hash" = "sha512-8xCmpQ7zFBJxEV0P53CzEyc9xtO9yVToLexDY/Bb5dxkFu/tzWZbF+rabU5RiJa5Ljmei6h/7XE4fnbDvpZ/6Q==";
         };
+        _6luOrmEO = {
+            "id" = "6luOrmEO";
+            "file" = "enchantips-2.0.0.jar";
+            "hash" = "sha512-3VL9h/fDHS1JKEEyYodnqr1+vpnicNSyRk35rsCSu4Iov24g5rX2ZUwb81p3rYmcv7QQvYB9R4DYcOKlRbrQig==";
+        };
     in {
         "jJAvXp3z" = _jJAvXp3z;
         "aLLdwtEE" = _aLLdwtEE;
@@ -110,6 +115,7 @@ let
         "u3Dp8j09" = _u3Dp8j09;
         "xxnMuov3" = _xxnMuov3;
         "qsqRQOqN" = _qsqRQOqN;
+        "6luOrmEO" = _6luOrmEO;
         "fabric-1.19.4" = _jJAvXp3z;
         "fabric-1.20" = _xXTRjuIb;
         "fabric-1.20.1" = _xXTRjuIb;
@@ -129,6 +135,7 @@ let
         "fabric-1.21.10" = _DUilg11M;
         "fabric-1.21.11" = _xxnMuov3;
         "fabric-26.2" = _qsqRQOqN;
+        "fabric-26.4" = _6luOrmEO;
         "pkg-1.0.0" = _jJAvXp3z;
         "pkg-1.1.0" = _aLLdwtEE;
         "pkg-1.2.0" = _3UJ4WgnF;
@@ -144,7 +151,8 @@ let
         "pkg-1.8.0" = _u3Dp8j09;
         "pkg-1.8.1" = _xxnMuov3;
         "pkg-1.8.2" = _qsqRQOqN;
-        "default" = _qsqRQOqN;
+        "pkg-2.0.0" = _6luOrmEO;
+        "default" = _6luOrmEO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantips";

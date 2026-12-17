@@ -176,6 +176,11 @@ let
             "file" = "ACRP 1.2.10-Fabric.zip";
             "hash" = "sha512-W8IZZkDzPEz9nbptXf7j9ggYEI2o7u1oTob7iafz2rdQ41tU1MeVrT4nCfU7rhAacQX6nKxuGL+C0KGG2jsPIw==";
         };
+        _UlGhtGVs = {
+            "id" = "UlGhtGVs";
+            "file" = "ACRP 1.2.11-Fabric.zip";
+            "hash" = "sha512-mu44tdupvek70hptTtrbXY9uw/WZtPnCE1xapwuhEGOmFHMmPAJauNvbroaurCerXjyiNVT8/EaJeTnDEjwQ6A==";
+        };
     in {
         "zgDw2qIh" = _zgDw2qIh;
         "TFhZ1MRn" = _TFhZ1MRn;
@@ -212,10 +217,11 @@ let
         "dcogk0TP" = _dcogk0TP;
         "vc3OisEF" = _vc3OisEF;
         "qmNERhQm" = _qmNERhQm;
+        "UlGhtGVs" = _UlGhtGVs;
         "minecraft-1.19.2" = _ujCcvUPi;
         "minecraft-1.19" = _ujCcvUPi;
         "minecraft-1.19.1" = _ujCcvUPi;
-        "minecraft-1.20.1" = _qmNERhQm;
+        "minecraft-1.20.1" = _UlGhtGVs;
         "pkg-3.0" = _zgDw2qIh;
         "pkg-3.1" = _TFhZ1MRn;
         "pkg-3.2" = _lYjqsnBT;
@@ -251,7 +257,8 @@ let
         "pkg-1.2.8" = _dcogk0TP;
         "pkg-1.2.9" = _vc3OisEF;
         "pkg-1.2.10" = _qmNERhQm;
-        "default" = _qmNERhQm;
+        "pkg-1.2.11" = _UlGhtGVs;
+        "default" = _UlGhtGVs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ardacraft-overlay";

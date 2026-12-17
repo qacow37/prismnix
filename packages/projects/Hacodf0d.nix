@@ -491,6 +491,16 @@ let
             "file" = "ZombifiedPlayer-2.0.0-Fabric-mc26.4.jar";
             "hash" = "sha512-fZ8E9XefHpM4R3rbKuDtpBG3oSFAfml/HkQ62YsSt0ZjXWiEMn/Rfsd+MQ40zHzL3d5mKiodZsiQmyeAIJ6jPw==";
         };
+        _Ct7C1App = {
+            "id" = "Ct7C1App";
+            "file" = "ZombifiedPlayer-2.0.0-NeoForge-mc1.21.11.jar";
+            "hash" = "sha512-gkbupwyKY74c4mwYNMS+ytwHmBMHV7RA2+F78jtltHrQmfzZiOsCBYDJxlz/He/yZwpjRUb7LhXmanNGLBunuw==";
+        };
+        _UTBTwjPr = {
+            "id" = "UTBTwjPr";
+            "file" = "ZombifiedPlayer-2.0.0-Fabric-mc1.21.11.jar";
+            "hash" = "sha512-J9gv+/zuMSHS8nFpCPFi3JdAAknEzdgtxtYU/ejB0j+9xw5f8QdFFwiLgXrY050jwewhbI6MXPSEQZwdxwXvNg==";
+        };
     in {
         "dk55DMgF" = _dk55DMgF;
         "maYQUijY" = _maYQUijY;
@@ -590,6 +600,8 @@ let
         "fSLNyO4G" = _fSLNyO4G;
         "j5EPtvI7" = _j5EPtvI7;
         "7ciTOs0d" = _7ciTOs0d;
+        "Ct7C1App" = _Ct7C1App;
+        "UTBTwjPr" = _UTBTwjPr;
         "fabric-1.21" = _oqAcYUKf;
         "fabric-1.21.1" = _oqAcYUKf;
         "fabric-1.20" = _2nWXD5V7;
@@ -603,7 +615,7 @@ let
         "fabric-1.21.8" = _WjmvI5IM;
         "fabric-1.21.9" = _dAjvWVZb;
         "fabric-1.21.10" = _dAjvWVZb;
-        "fabric-1.21.11" = _dAjvWVZb;
+        "fabric-1.21.11" = _UTBTwjPr;
         "fabric-26.1" = _lUpffS0S;
         "fabric-26.1.1" = _lUpffS0S;
         "fabric-26.1.2" = _lUpffS0S;
@@ -622,7 +634,7 @@ let
         "neoforge-1.21.8" = _2TQL5L86;
         "neoforge-1.21.9" = _XbRca24A;
         "neoforge-1.21.10" = _XbRca24A;
-        "neoforge-1.21.11" = _gMeK4fzQ;
+        "neoforge-1.21.11" = _Ct7C1App;
         "neoforge-26.1" = _WrAmcwqb;
         "neoforge-26.1.1" = _WrAmcwqb;
         "neoforge-26.1.2" = _WrAmcwqb;
@@ -727,7 +739,9 @@ let
         "pkg-2.0.1-Forge-mc1.19.2" = _fSLNyO4G;
         "pkg-2.0.0-NeoForge-mc26.4" = _j5EPtvI7;
         "pkg-2.0.0-Fabric-mc26.4" = _7ciTOs0d;
-        "default" = _7ciTOs0d;
+        "pkg-2.0.0-NeoForge-mc1.21.11" = _Ct7C1App;
+        "pkg-2.0.0-Fabric-mc1.21.11" = _UTBTwjPr;
+        "default" = _UTBTwjPr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombified-player";

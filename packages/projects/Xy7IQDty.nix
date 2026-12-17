@@ -126,6 +126,11 @@ let
             "file" = "mint-1.3.3+1.8.9.jar";
             "hash" = "sha512-C+EYatEVvsz2XTtQxNWbmfwW5+QXMh3wJAgbazUnZMRTFeAjGJ7gMaI2spN9Ir2p2gCDAiSzLEbCbywHUsDAtQ==";
         };
+        _GBh4COuJ = {
+            "id" = "GBh4COuJ";
+            "file" = "mint-1.3.2+26.4.jar";
+            "hash" = "sha512-H4BBmzscfwQ8qssH3zh+WCnkll6P1kU2EqDrw1nB8enyQBp4XAdTvdYqfgmdjIFfwtxVcXJtgHC7pKQKw3yfNQ==";
+        };
     in {
         "Zxs3u3O6" = _Zxs3u3O6;
         "E1ndd9OC" = _E1ndd9OC;
@@ -152,12 +157,14 @@ let
         "PT1ij2qd" = _PT1ij2qd;
         "Z5FDbtr3" = _Z5FDbtr3;
         "7eGgKsWT" = _7eGgKsWT;
+        "GBh4COuJ" = _GBh4COuJ;
         "forge-1.8.9" = _98659A9g;
         "fabric-26.1" = _mz3WQXfg;
         "fabric-26.1.1" = _mz3WQXfg;
         "fabric-26.1.2" = _mz3WQXfg;
         "fabric-26.2" = _OaqmZ1Un;
         "fabric-26.3" = _irVnpvLp;
+        "fabric-26.4" = _GBh4COuJ;
         "ornithe-1.8.9" = _7eGgKsWT;
         "pkg-1.0.0" = _Zxs3u3O6;
         "pkg-1.1.0" = _E1ndd9OC;
@@ -173,7 +180,8 @@ let
         "pkg-1.3.1" = _PT1ij2qd;
         "pkg-1.3.2" = _Z5FDbtr3;
         "pkg-1.3.3" = _7eGgKsWT;
-        "default" = _7eGgKsWT;
+        "pkg-v1.3.2" = _GBh4COuJ;
+        "default" = _GBh4COuJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mint-bedwars";

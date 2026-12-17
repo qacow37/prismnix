@@ -146,6 +146,31 @@ let
             "file" = "Walkie-Chat-fabric-1.4.2-1.20.1.jar";
             "hash" = "sha512-50F/kEjTyl0seR7ekvkJt58n6qSij7SvJ821FIpC6GccagAZMbNAl+UO1dn3eZpHP+dtas9EwmFDhsCKhAUaKg==";
         };
+        _YLMRm8wV = {
+            "id" = "YLMRm8wV";
+            "file" = "Walkie-Chat-forge-1.4.2-1.19.2.jar";
+            "hash" = "sha512-G2wTh5jjZRMEbljwGcNw4G6zr5wMO/g5kVGU2KTs0Fhnfkq16klm2LzJKFYk2ftvmKjjpMPn+URUy2jzmK0Ubg==";
+        };
+        _cPbrVIEy = {
+            "id" = "cPbrVIEy";
+            "file" = "Walkie-Chat-fabric-1.4.2-1.19.2.jar";
+            "hash" = "sha512-3oSsyMGOvKPuBbuMLtES0bNMaMrom8d2HZJoR7t2iBDAra429ny1+sk1a7Zur97k8pJ29+/ELIKzDuZXntWVRA==";
+        };
+        _m0tbGTtl = {
+            "id" = "m0tbGTtl";
+            "file" = "Walkie-Chat-forge-1.4.2-1.21.1.jar";
+            "hash" = "sha512-J1Qq1HWwKJUb9Anr3rQpkEKm3eM2ddTYxcQQ03ucVvi303LIkZK3HXlJEqlAs9XVqcHCykychL/vQeJVOWJdRA==";
+        };
+        _Udp0ZC88 = {
+            "id" = "Udp0ZC88";
+            "file" = "Walkie-Chat-fabric-1.4.2-1.21.1.jar";
+            "hash" = "sha512-tobJRNEG3CBBSe6/urKFem23pr00b/GDjNS4MsibCYgcdUzAVOhD80jdzt0ec5F5qkCwP2QQhTIffoPGQde5Ew==";
+        };
+        _Kp0hJHTi = {
+            "id" = "Kp0hJHTi";
+            "file" = "Walkie-Chat-neoforge-1.4.2-1.21.1.jar";
+            "hash" = "sha512-QVGvqOcPJlOJCGBcuryQeZ9ld6CoE/rBkXtMeMAnUv0CdNj+3TVZnP2q5Ccf8+D6+pLSOMi1ML6YV88f2Sp2kA==";
+        };
     in {
         "BCCW3j2l" = _BCCW3j2l;
         "6HGRK7Sp" = _6HGRK7Sp;
@@ -176,13 +201,18 @@ let
         "llX8bs05" = _llX8bs05;
         "5pVcuN74" = _5pVcuN74;
         "VRjmJGO8" = _VRjmJGO8;
+        "YLMRm8wV" = _YLMRm8wV;
+        "cPbrVIEy" = _cPbrVIEy;
+        "m0tbGTtl" = _m0tbGTtl;
+        "Udp0ZC88" = _Udp0ZC88;
+        "Kp0hJHTi" = _Kp0hJHTi;
         "forge-1.20.1" = _5pVcuN74;
-        "forge-1.19.2" = _ee1lCFo5;
-        "forge-1.21.1" = _IFn0vL0v;
+        "forge-1.19.2" = _YLMRm8wV;
+        "forge-1.21.1" = _m0tbGTtl;
         "fabric-1.20.1" = _VRjmJGO8;
-        "fabric-1.19.2" = _llX8bs05;
-        "fabric-1.21.1" = _dtyDhjkD;
-        "neoforge-1.21.1" = _9K6T83Rp;
+        "fabric-1.19.2" = _cPbrVIEy;
+        "fabric-1.21.1" = _Udp0ZC88;
+        "neoforge-1.21.1" = _Kp0hJHTi;
         "pkg-1.0.0-1.20.1" = _BCCW3j2l;
         "pkg-1.0.1-1.20.1-Forge" = _6HGRK7Sp;
         "pkg-1.0.1-1.20.1-Fabric" = _mLjwb6Sq;
@@ -212,7 +242,12 @@ let
         "pkg-1.3.2-1.19.2-fabric" = _llX8bs05;
         "pkg-1.4.2-1.20.1-forge" = _5pVcuN74;
         "pkg-1.4.2-1.20.1-fabric" = _VRjmJGO8;
-        "default" = _VRjmJGO8;
+        "pkg-1.4.2-1.19.2-forge" = _YLMRm8wV;
+        "pkg-1.4.2-1.19.2-fabric" = _cPbrVIEy;
+        "pkg-1.4.2-1.21.1-forge" = _m0tbGTtl;
+        "pkg-1.4.2-1.21.1-fabric" = _Udp0ZC88;
+        "pkg-1.4.2-1.21.1-neoforge" = _Kp0hJHTi;
+        "default" = _Kp0hJHTi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "walkie-chat";

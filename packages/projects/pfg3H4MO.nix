@@ -36,6 +36,11 @@ let
             "file" = "iafel-forge-1.19.2-1.0.1.jar";
             "hash" = "sha512-1kMLcMrCz06VK1c4lK+/gyjHg4cA2x4yPB5pkgaw6AG2q0K6ueB+8/YluJyUhrPV3V0zSy7JLMNT6T08em/o6A==";
         };
+        _CdD9jse8 = {
+            "id" = "CdD9jse8";
+            "file" = "iafel-forge-1.16.5-1.0.1.jar";
+            "hash" = "sha512-O3ocoqjw5K1h62rmTNSRtJvnlOUQ9jXaxcse1Rd9MSHDkbFcMlxHJxJF0fZze1dK/ndBoUwYf5DauXXZ4Vnccw==";
+        };
     in {
         "fEVV4PBX" = _fEVV4PBX;
         "eegQKYKQ" = _eegQKYKQ;
@@ -44,15 +49,17 @@ let
         "jJMWoJE9" = _jJMWoJE9;
         "xNecxaQ8" = _xNecxaQ8;
         "rqQ0BNoG" = _rqQ0BNoG;
+        "CdD9jse8" = _CdD9jse8;
         "forge-1.20.1" = _jJMWoJE9;
         "forge-1.19.2" = _rqQ0BNoG;
+        "forge-1.16.5" = _CdD9jse8;
         "neoforge-1.21.1" = _6aHkAJUg;
         "fabric-1.21.1" = _qzpzXu25;
         "fabric-1.20.1" = _xNecxaQ8;
         "pkg-1.0.0" = _fEVV4PBX;
-        "pkg-1.0.1" = _rqQ0BNoG;
+        "pkg-1.0.1" = _CdD9jse8;
         "pkg-1.0.1b" = _jJMWoJE9;
-        "default" = _rqQ0BNoG;
+        "default" = _CdD9jse8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iafel";
