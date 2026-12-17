@@ -1046,6 +1046,11 @@ let
             "file" = "entityjs-neoforge-26.1.2-2.4.6.jar";
             "hash" = "sha512-hBeZ/a4FO0z3T0dmd6uVGWTdezolApzTN3cSCygU8Qm+RCskTkIHfcILEUrzCvz/K6l+Sx5WJStoV9pkDuOFgw==";
         };
+        _93alAkc2 = {
+            "id" = "93alAkc2";
+            "file" = "entityjs-1.5.3.jar";
+            "hash" = "sha512-qY0VZsNYWI/clvPKoPYUGCXfLB2UPEmpWFeBtxXV2rzhLgHzajISS3fWbuNJF7FBBAigyc+qYmOtve37s5yJxA==";
+        };
     in {
         "RGM2ygID" = _RGM2ygID;
         "oaYm3hsm" = _oaYm3hsm;
@@ -1256,12 +1261,13 @@ let
         "MukABB2q" = _MukABB2q;
         "RGmpSVAm" = _RGmpSVAm;
         "mnkHFyt5" = _mnkHFyt5;
+        "93alAkc2" = _93alAkc2;
         "forge-1.19.2" = _hyVQJWrE;
         "forge-1.20.1" = _MukABB2q;
         "neoforge-1.20.1" = _MukABB2q;
         "neoforge-1.19.2" = _rJ03Dwyb;
-        "neoforge-1.21" = _RGmpSVAm;
-        "neoforge-1.21.1" = _RGmpSVAm;
+        "neoforge-1.21" = _93alAkc2;
+        "neoforge-1.21.1" = _93alAkc2;
         "neoforge-26.1.2" = _mnkHFyt5;
         "fabric-1.19.2" = _CoGNkXQF;
         "fabric-1.20.1" = _cqIphBa1;
@@ -1470,7 +1476,8 @@ let
         "pkg-0.7.5" = _MukABB2q;
         "pkg-1.5.2" = _RGmpSVAm;
         "pkg-2.4.6" = _mnkHFyt5;
-        "default" = _mnkHFyt5;
+        "pkg-1.5.3" = _93alAkc2;
+        "default" = _93alAkc2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "entityjs";

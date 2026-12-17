@@ -261,6 +261,16 @@ let
             "file" = "tis3d-MC1.21.11-fabric-3.0.1+784cf77.jar";
             "hash" = "sha512-niS50t/fv90nXVC6Wcv3JkyjKjky2b6V35ggq8kwy/c9F6ERMvMaUVKv4BdyMwHk6/YC8ES6u8TjNWpU4lsWSg==";
         };
+        _ahOuCwy2 = {
+            "id" = "ahOuCwy2";
+            "file" = "tis3d-MC26.2-fabric-3.0.1+736b106.jar";
+            "hash" = "sha512-XRUEem136YApQgxFJeO77VRx2eRv+q6WSSuOt1CSAz/lXucSibNfHdI+im6nuvLS1f8MWIjwFvzp/rNiOX5Vxw==";
+        };
+        _I91OFLU1 = {
+            "id" = "I91OFLU1";
+            "file" = "tis3d-MC26.2-neoforge-3.0.1+736b106.jar";
+            "hash" = "sha512-MlI7NTKVXI+r8WMSVl5Os+FsgL4dDH18qIqj2voUkdRr4f9PMtKRHyUoaxFHbHNuL/qk4Gn2HD5MwTNHUaQYpg==";
+        };
     in {
         "Ds3ppxDZ" = _Ds3ppxDZ;
         "FQ8Dlir7" = _FQ8Dlir7;
@@ -314,6 +324,8 @@ let
         "cIdmi7Xt" = _cIdmi7Xt;
         "1WX7dWLT" = _1WX7dWLT;
         "5BE1dNNZ" = _5BE1dNNZ;
+        "ahOuCwy2" = _ahOuCwy2;
+        "I91OFLU1" = _I91OFLU1;
         "forge-1.18.2" = _Ds3ppxDZ;
         "forge-1.19" = _Rq0zfA3C;
         "forge-1.19.2" = _4hrnNuxP;
@@ -326,9 +338,11 @@ let
         "fabric-1.20.4" = _nzBF5HZI;
         "fabric-1.21.1" = _cIdmi7Xt;
         "fabric-1.21.11" = _5BE1dNNZ;
+        "fabric-26.2" = _ahOuCwy2;
         "neoforge-1.20.4" = _Jb9b6VKY;
         "neoforge-1.21.1" = _8oE3ksEB;
         "neoforge-1.21.11" = _1WX7dWLT;
+        "neoforge-26.2" = _I91OFLU1;
         "pkg-MC1.18.2-forge-1.6.8" = _Ds3ppxDZ;
         "pkg-MC1.19-forge-1.6.8" = _FQ8Dlir7;
         "pkg-MC1.19-forge-1.6.9" = _Rq0zfA3C;
@@ -381,7 +395,9 @@ let
         "pkg-MC1.21.1-fabric-2.0.2" = _cIdmi7Xt;
         "pkg-MC1.21.11-neoforge-3.0.1" = _1WX7dWLT;
         "pkg-MC1.21.11-fabric-3.0.1" = _5BE1dNNZ;
-        "default" = _5BE1dNNZ;
+        "pkg-MC26.2-fabric-3.0.1" = _ahOuCwy2;
+        "pkg-MC26.2-neoforge-3.0.1" = _I91OFLU1;
+        "default" = _I91OFLU1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tis3d";

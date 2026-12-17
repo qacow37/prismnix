@@ -266,6 +266,21 @@ let
             "file" = "trainutilities-neoforge-3.1.0.jar";
             "hash" = "sha512-qJKwsGlHgwwBY5rB7MAmttl0pzkRWJBhxWAhao8+gt6ajneUyI1ZSjf8Oa7Xfx6UUAvym5U74d171RiArfGueQ==";
         };
+        _26NcAuIe = {
+            "id" = "26NcAuIe";
+            "file" = "create-train-doors-fabric-4.0.0-beta.1-C6.jar";
+            "hash" = "sha512-5ytDQ/Kc/vUDWhmLSUM9zzgj1xpYjaY+da1L/inQU3NO2hvuBGrLatnZXydAffvt/Rr0kCwIx6LDOw1QOcJCSQ==";
+        };
+        _tikF6mMz = {
+            "id" = "tikF6mMz";
+            "file" = "create-train-doors-forge-4.0.0-beta.1-C6.jar";
+            "hash" = "sha512-jFbo75ygrdWDFTT5d/smpp33OtyxrbEWMbbfhgaCoEQdF/12TDzZNyJqLD1oqXi7XtR/fiLlDfHwBHryQre1Rg==";
+        };
+        _XVFMZAxU = {
+            "id" = "XVFMZAxU";
+            "file" = "create-train-doors-neoforge-4.0.0-beta.1.jar";
+            "hash" = "sha512-hacRcuOTs1rUUB8xpZ3X4GdjIgjzsW0Eg0q7UnkGfanEVFYYoCDr4lCtQbUYEto158zH9uAq3AmfgkuNhjim5Q==";
+        };
     in {
         "Pew6Yu12" = _Pew6Yu12;
         "7s5mcPrt" = _7s5mcPrt;
@@ -320,14 +335,17 @@ let
         "UaIOJeIE" = _UaIOJeIE;
         "ZKxqJOfM" = _ZKxqJOfM;
         "MeF3ulWd" = _MeF3ulWd;
-        "forge-1.20.1" = _ZKxqJOfM;
+        "26NcAuIe" = _26NcAuIe;
+        "tikF6mMz" = _tikF6mMz;
+        "XVFMZAxU" = _XVFMZAxU;
+        "forge-1.20.1" = _tikF6mMz;
         "forge-1.19.2" = _KJGYjosU;
         "forge-1.18.2" = _hO1fGhyA;
-        "fabric-1.20.1" = _UaIOJeIE;
+        "fabric-1.20.1" = _26NcAuIe;
         "fabric-1.19.2" = _qCaiy75Y;
         "fabric-1.18.2" = _FxpnFYZX;
-        "neoforge-1.20.1" = _ZKxqJOfM;
-        "neoforge-1.21.1" = _MeF3ulWd;
+        "neoforge-1.20.1" = _tikF6mMz;
+        "neoforge-1.21.1" = _XVFMZAxU;
         "pkg-1.20.1-1.0.0" = _Pew6Yu12;
         "pkg-2.0.0" = _qBnNJvBD;
         "pkg-2.0.1" = _Xr2ib3ar;
@@ -346,7 +364,9 @@ let
         "pkg-3.0.3" = _CPAbSUUg;
         "pkg-3.1.0-C6" = _ZKxqJOfM;
         "pkg-3.1.0" = _MeF3ulWd;
-        "default" = _MeF3ulWd;
+        "pkg-4.0.0-beta.1-C6" = _tikF6mMz;
+        "pkg-4.0.0-beta.1" = _XVFMZAxU;
+        "default" = _XVFMZAxU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-trainutilities";

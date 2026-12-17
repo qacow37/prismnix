@@ -2046,6 +2046,16 @@ let
             "file" = "distantthunders-mv-1.20.1-fabric_forge-1.6.2.jar";
             "hash" = "sha512-vq21IzWv4ILcMGaWKeQz9amAeqvz/RAgrSm8YKwGDjwvFZ4H+UM5FFDf34AupbSy79LSUDY6Sh4pFvuEqdTI4Q==";
         };
+        _Ribri43W = {
+            "id" = "Ribri43W";
+            "file" = "distantthunders-mc26.4-fabric-1.6.3.jar";
+            "hash" = "sha512-pj2aqmo1TokXSaLYydECBemjHcEZN3YrP8y0coPplKuaTax2/xNghm8MWzzpvjt961Dlczf6ZJsj1zkYDMwBRA==";
+        };
+        _BMPaMqAp = {
+            "id" = "BMPaMqAp";
+            "file" = "distantthunders-mc26.4-neoforge-1.6.3.jar";
+            "hash" = "sha512-R29ctmxhNRAvzKii21DmvI75Pbg83awiJK4yRtgomEkNC5vwuDoujNI/2LTEXi+apK5rHylWCOYRvJX92rlcjg==";
+        };
     in {
         "oxj5rFbP" = _oxj5rFbP;
         "BzCvWuis" = _BzCvWuis;
@@ -2456,6 +2466,8 @@ let
         "RSNk3rQy" = _RSNk3rQy;
         "1ZR0oWzf" = _1ZR0oWzf;
         "9jvcOcyd" = _9jvcOcyd;
+        "Ribri43W" = _Ribri43W;
+        "BMPaMqAp" = _BMPaMqAp;
         "fabric-1.21.11" = _RSNk3rQy;
         "fabric-1.18.2" = _76FxptzC;
         "fabric-1.19.2" = _v575w1Rc;
@@ -2477,6 +2489,7 @@ let
         "fabric-26.1.2" = _1ZR0oWzf;
         "fabric-26.2" = _1ZR0oWzf;
         "fabric-26.3" = _1ZR0oWzf;
+        "fabric-26.4" = _Ribri43W;
         "forge-1.18.2" = _As0EW7pR;
         "forge-1.19.2" = _YAhnXWmp;
         "forge-1.19.4" = _E5P0YFcE;
@@ -2497,6 +2510,7 @@ let
         "neoforge-26.1.2" = _C3uCqP53;
         "neoforge-26.2" = _FVf2MQQ2;
         "neoforge-26.3" = _qENRGxXd;
+        "neoforge-26.4" = _BMPaMqAp;
         "pkg-1.0.0" = _XFON4rvt;
         "pkg-1.1.0" = _l6dRuTcC;
         "pkg-1.1.1" = _QQG2rS9m;
@@ -2509,7 +2523,8 @@ let
         "pkg-1.6.2+bundle-1.21_1.21.11" = _RSNk3rQy;
         "pkg-1.6.2+bundle-26.1_26.3" = _1ZR0oWzf;
         "pkg-1.6.2+bundle-1.20.1_1.20.1" = _9jvcOcyd;
-        "default" = _9jvcOcyd;
+        "pkg-1.6.3" = _BMPaMqAp;
+        "default" = _BMPaMqAp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "distant-thunders";

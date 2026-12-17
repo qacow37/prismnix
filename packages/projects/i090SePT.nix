@@ -96,6 +96,11 @@ let
             "file" = "disableinsecurechattoast-neoforge-mc1.21.2-1.2.2.jar";
             "hash" = "sha512-rp7Ik1ZGxZ4a7d8AmuGCRZowAUbqzx7K7/HRXMHJ7cfHtspN5Th5SX4RuY1fGUgYqVgEy4NTH6w1ACchDfculA==";
         };
+        _RqTc6XBi = {
+            "id" = "RqTc6XBi";
+            "file" = "disableinsecurechattoast-forge-mc1.20.1-1.2.3.jar";
+            "hash" = "sha512-F8NGmY9Cj1GXh79nOC+Vp5LN+0PkYtxNCyLd3GUYf7SjFhw8WF0UA5YFfQ9uhtc6WcaCbCoTp3/UrmS59/wU4Q==";
+        };
     in {
         "IMUlsMcz" = _IMUlsMcz;
         "UGKpfpZ6" = _UGKpfpZ6;
@@ -116,6 +121,7 @@ let
         "i7B63YUZ" = _i7B63YUZ;
         "vQQen0mg" = _vQQen0mg;
         "Qm4K73Ea" = _Qm4K73Ea;
+        "RqTc6XBi" = _RqTc6XBi;
         "fabric-1.19.1-rc2" = _IMUlsMcz;
         "fabric-1.19.1" = _i7B63YUZ;
         "fabric-1.19.2" = _i7B63YUZ;
@@ -188,12 +194,14 @@ let
         "neoforge-1.21.11" = _Qm4K73Ea;
         "neoforge-26.3" = _YcOGLqjI;
         "neoforge-26.4" = _YcOGLqjI;
+        "forge-1.20.1" = _RqTc6XBi;
         "pkg-1.0.0" = _IMUlsMcz;
         "pkg-1.1.0" = _eeClCXZS;
         "pkg-1.2.0" = _wNnFrARv;
         "pkg-1.2.1" = _LakDIoiV;
         "pkg-1.2.2" = _Qm4K73Ea;
-        "default" = _Qm4K73Ea;
+        "pkg-1.2.3" = _RqTc6XBi;
+        "default" = _RqTc6XBi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "disableinsecurechattoast";

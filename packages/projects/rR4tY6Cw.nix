@@ -3241,6 +3241,11 @@ let
             "file" = "modpack-update-checker-1.21.6-fabric-0.15.6.jar";
             "hash" = "sha512-/WbSrz3fnLfzfMMsj6ucxqG5GB5LwoyUmm1Nx2q1WcoNGbDiWvydJ3rDU31dEn4YGHfGcEvlzfSp3HPyczfj+A==";
         };
+        _MzlX3ZIp = {
+            "id" = "MzlX3ZIp";
+            "file" = "modpack-update-checker-26.4-fabric-0.15.7.jar";
+            "hash" = "sha512-M8zZboGDNd2vkNcz7dhcCrSVNISfd42ARGVvjdCzmSzmgDyZ+uJR6oKcOqei8OG+HcolNAerDHVbQ1qSfm3q1A==";
+        };
     in {
         "wOoRmiSU" = _wOoRmiSU;
         "WnCQQ6TU" = _WnCQQ6TU;
@@ -3890,6 +3895,7 @@ let
         "6je0iVZG" = _6je0iVZG;
         "wY0SY139" = _wY0SY139;
         "q8zhjo2P" = _q8zhjo2P;
+        "MzlX3ZIp" = _MzlX3ZIp;
         "fabric-1.16.5" = _YUCQxeoz;
         "fabric-1.18.2" = _5l4TCXC2;
         "fabric-1.19.2" = _Fb0KMPhy;
@@ -3909,6 +3915,7 @@ let
         "fabric-1.21.4" = _ZJoAQ2OR;
         "fabric-1.21.5" = _wY0SY139;
         "fabric-1.21.6" = _q8zhjo2P;
+        "fabric-26.4" = _MzlX3ZIp;
         "forge-1.16.5" = _KhI71UxV;
         "forge-1.18.2" = _qRI3RPF2;
         "forge-1.19.2" = _PF5TfrMw;
@@ -3969,7 +3976,8 @@ let
         "pkg-0.15.4" = _YgTFZZDG;
         "pkg-0.15.5" = _Xoocpywp;
         "pkg-0.15.6" = _q8zhjo2P;
-        "default" = _q8zhjo2P;
+        "pkg-0.15.7" = _MzlX3ZIp;
+        "default" = _MzlX3ZIp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modpack-update-checker";

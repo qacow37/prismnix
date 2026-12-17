@@ -56,6 +56,11 @@ let
             "file" = "MuteByCMD-1.1.0.jar";
             "hash" = "sha512-ALPz7aLDxLBMPsZsYbTjFL1K3zl/eKO4ArAr+V5IvkLydbBd5Mk/r1cskEWhP92p6Ct5KtaPDRJK2x3wkBsEzQ==";
         };
+        _YYD2ycxj = {
+            "id" = "YYD2ycxj";
+            "file" = "MuteByCMD-1.1.2.jar";
+            "hash" = "sha512-+i2rkE2dX5cn4UuptVmuyJJLMqBlwikZDP8l8mwYENaqWbsio1bFWtRqhMbeVORYXqEsuhn/VqPB2l2D/miAAg==";
+        };
     in {
         "YE3fg7Oz" = _YE3fg7Oz;
         "kxTx0Ykp" = _kxTx0Ykp;
@@ -68,6 +73,7 @@ let
         "gVRmYhpi" = _gVRmYhpi;
         "yt2nmjWN" = _yt2nmjWN;
         "WFCfyQ4D" = _WFCfyQ4D;
+        "YYD2ycxj" = _YYD2ycxj;
         "fabric-1.20" = _HfVUbt7d;
         "fabric-1.20.1" = _HfVUbt7d;
         "fabric-1.20.2" = _HfVUbt7d;
@@ -91,6 +97,7 @@ let
         "fabric-26.1.1" = _yt2nmjWN;
         "fabric-26.1.2" = _yt2nmjWN;
         "fabric-26.2" = _WFCfyQ4D;
+        "fabric-26.4" = _YYD2ycxj;
         "quilt-1.20" = _kxTx0Ykp;
         "quilt-1.20.1" = _kxTx0Ykp;
         "quilt-1.20.2" = _kxTx0Ykp;
@@ -157,7 +164,8 @@ let
         "pkg-1.0.8" = _gVRmYhpi;
         "pkg-1.0.9" = _yt2nmjWN;
         "pkg-1.1.0" = _WFCfyQ4D;
-        "default" = _WFCfyQ4D;
+        "pkg-1.1.2" = _YYD2ycxj;
+        "default" = _YYD2ycxj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "speech-manager-by-command-scoreboard";

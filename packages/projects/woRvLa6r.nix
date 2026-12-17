@@ -146,6 +146,16 @@ let
             "file" = "minecart-chain-neoforge-1.1.3.jar";
             "hash" = "sha512-6dFPffAU5I6nZnIgPgqRZZw61pLH1u0S084jh0oX2KTyoG7WIcgaRDat8IDN9OG5F0ybOgPjEVqso7/aoSbqhw==";
         };
+        _vnoDUJVc = {
+            "id" = "vnoDUJVc";
+            "file" = "minecart-chain-neoforge-1.1.4.jar";
+            "hash" = "sha512-jJzNf2ncQEUEdt6wnbKFxCWAd3By9UMxyJW974rlQcS3c5AsKWZLtMrDK4UQfBlQuLByttTN4xfwDp56ZuHSLQ==";
+        };
+        _CmOS9hZE = {
+            "id" = "CmOS9hZE";
+            "file" = "minecart-chain-neoforge-1.1.4.jar";
+            "hash" = "sha512-JTBJo/CtZZ35zvwoWuaOKwecsX9xR/XiPgBaYdxlPqcJmAjqy66VgZQT6tkFDfhdHGTgwPmnJ+98theI0eJuvw==";
+        };
     in {
         "lwEy2kdE" = _lwEy2kdE;
         "bZ88HTAS" = _bZ88HTAS;
@@ -176,15 +186,17 @@ let
         "juCCskQk" = _juCCskQk;
         "85uq7PQT" = _85uq7PQT;
         "GirA81dC" = _GirA81dC;
+        "vnoDUJVc" = _vnoDUJVc;
+        "CmOS9hZE" = _CmOS9hZE;
         "fabric-26.1.2" = _k6OHTiNH;
         "fabric-26.2" = _G9zwTVBw;
         "fabric-1.21.11" = _RbmhREHB;
         "fabric-26.3" = _bK51uhZZ;
         "fabric-1.21.1" = _85uq7PQT;
         "neoforge-26.1.2" = _HEhtsBYA;
-        "neoforge-26.2" = _ubrQUXE7;
+        "neoforge-26.2" = _vnoDUJVc;
         "neoforge-1.21.11" = _juCCskQk;
-        "neoforge-26.3" = _i8UJyXF7;
+        "neoforge-26.3" = _CmOS9hZE;
         "neoforge-1.21.1" = _GirA81dC;
         "pkg-1.0.0" = _lwEy2kdE;
         "pkg-1.0.1" = _bZ88HTAS;
@@ -207,7 +219,8 @@ let
         "pkg-1.1.3+26.2" = _G9zwTVBw;
         "pkg-1.1.3+1.21.11" = _RbmhREHB;
         "pkg-1.1.3+1.21.1" = _85uq7PQT;
-        "default" = _GirA81dC;
+        "pkg-1.1.4" = _CmOS9hZE;
+        "default" = _CmOS9hZE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecart-chain";

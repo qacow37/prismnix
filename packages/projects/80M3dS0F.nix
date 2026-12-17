@@ -131,6 +131,11 @@ let
             "file" = "Orevolution-1.21.1-6.1.2.jar";
             "hash" = "sha512-nlhrVW4bWDLVbBMzqHWx4//6MlaO43QfCwuFNNolOuMl8aYkRmqRWxlWRyb1OaJCQDMuePMVTNt6OAZZAp8iyQ==";
         };
+        _vDmzSGgR = {
+            "id" = "vDmzSGgR";
+            "file" = "Orevolution-1.21.1-6.1.3.jar";
+            "hash" = "sha512-7KzOXdwIhzZIyByVHml36HTq481LSMJ3R+mh8RUll2P3QHQXe28ATrvG0grcCd5B0cwpQibmstEfqNYe1uiwFQ==";
+        };
     in {
         "zEWlpLDm" = _zEWlpLDm;
         "Xrz9xZb2" = _Xrz9xZb2;
@@ -158,8 +163,9 @@ let
         "7dyxz3MK" = _7dyxz3MK;
         "HGUxGE2P" = _HGUxGE2P;
         "jYDuRswK" = _jYDuRswK;
+        "vDmzSGgR" = _vDmzSGgR;
         "neoforge-1.21.4" = _Xrz9xZb2;
-        "neoforge-1.21.1" = _jYDuRswK;
+        "neoforge-1.21.1" = _vDmzSGgR;
         "forge-1.20.1" = _aJfq5EMZ;
         "pkg-1.0.0" = _zEWlpLDm;
         "pkg-1.0.1" = _tQ8n4ukq;
@@ -186,7 +192,8 @@ let
         "pkg-1.21.1-6.1.0" = _7dyxz3MK;
         "pkg-1.21.1-6.1.1" = _HGUxGE2P;
         "pkg-1.21.1-6.1.2" = _jYDuRswK;
-        "default" = _jYDuRswK;
+        "pkg-1.21.1-6.1.3" = _vDmzSGgR;
+        "default" = _vDmzSGgR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "orevolution";

@@ -96,6 +96,11 @@ let
             "file" = "GrimoireOfGaia4-26.2-8.0.0-alpha.1.jar";
             "hash" = "sha512-IWv7Lc9c+z+kvFtrmsrni2RFcREr0LBqrTo2r4v/Q5FbU1LkCkwmkFgJG5spdeK1QUDPBrNvT8yXohtmYPT27w==";
         };
+        _yKDipH7w = {
+            "id" = "yKDipH7w";
+            "file" = "GrimoireOfGaia4-26.3-9.0.0-alpha.1.jar";
+            "hash" = "sha512-+A+IPaEs70NaRzT1QHNpPOWla9T8FPgI3/d1cn+MWehldhNnft+OTCsCFFW7uoLv9FtwTHmnBmjwwJgjrdEKIw==";
+        };
     in {
         "AqpDn3Lu" = _AqpDn3Lu;
         "AofmVk6j" = _AofmVk6j;
@@ -116,6 +121,7 @@ let
         "m6Ovxf7K" = _m6Ovxf7K;
         "RXSrZkp2" = _RXSrZkp2;
         "mXMq9Blp" = _mXMq9Blp;
+        "yKDipH7w" = _yKDipH7w;
         "forge-1.6.4" = _AqpDn3Lu;
         "forge-1.7.10" = _AofmVk6j;
         "forge-1.8.9" = _bey1oe48;
@@ -134,6 +140,7 @@ let
         "neoforge-26.1.1" = _RXSrZkp2;
         "neoforge-26.1.2" = _RXSrZkp2;
         "neoforge-26.2" = _mXMq9Blp;
+        "neoforge-26.3" = _yKDipH7w;
         "modloader-1.2.5" = _TWmo2RuS;
         "pkg-1.8.2c" = _AqpDn3Lu;
         "pkg-1.2.7" = _AofmVk6j;
@@ -154,7 +161,8 @@ let
         "pkg-1.4.7" = _m6Ovxf7K;
         "pkg-7.0.0-alpha.2" = _RXSrZkp2;
         "pkg-8.0.0-alpha-1" = _mXMq9Blp;
-        "default" = _mXMq9Blp;
+        "pkg-9.0.0-alpha.1" = _yKDipH7w;
+        "default" = _yKDipH7w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "grimoire-of-gaia";

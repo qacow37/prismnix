@@ -96,6 +96,16 @@ let
             "file" = "skeleton_ghost_ship-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-FkKbdgqLtdC8UWTiK6ebkulZgOeHKvuVJJsSTY9/ytBYwqVbmNKxNCaYX5SbbZHgTkQNP0teojp6GAoQLT5Q9A==";
         };
+        _Tcxwif0J = {
+            "id" = "Tcxwif0J";
+            "file" = "skeleton_ghost_ship-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-kkToUHEwXZDSl0i+IrpLgPWz4pylCBHudelqvoZ68SvRhK0aaBWm+VtkVznfNAZIRmJvUqSJHuJiRhLyS+7ikA==";
+        };
+        _w5Cs9w0s = {
+            "id" = "w5Cs9w0s";
+            "file" = "skeleton_ghost_ship-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-o1+leHLAGVdmgVg141fHOIJ45eB3IV+n4vTraxvkLQf54Rw/5wVem6Ulyk04zdov1uS31pjcrO9WmhTDyv6qZg==";
+        };
     in {
         "W7kOIEHK" = _W7kOIEHK;
         "7nGcVDFJ" = _7nGcVDFJ;
@@ -116,6 +126,8 @@ let
         "wwd0CjQM" = _wwd0CjQM;
         "dEHidtNT" = _dEHidtNT;
         "1LkZGQDo" = _1LkZGQDo;
+        "Tcxwif0J" = _Tcxwif0J;
+        "w5Cs9w0s" = _w5Cs9w0s;
         "fabric-1.20.1" = _W7kOIEHK;
         "fabric-1.21.1" = _GQUCkD8k;
         "fabric-1.21.8" = _8QV5Q0eX;
@@ -126,6 +138,7 @@ let
         "fabric-26.1.2" = _Lw38GDzl;
         "fabric-26.2" = _CSWNjkNG;
         "fabric-26.3" = _dEHidtNT;
+        "fabric-26.4" = _Tcxwif0J;
         "forge-1.20.1" = _7nGcVDFJ;
         "neoforge-1.21.1" = _wGxrB8at;
         "neoforge-1.21.4" = _k5zuFVzQ;
@@ -137,8 +150,9 @@ let
         "neoforge-26.1.2" = _1DxNd0i0;
         "neoforge-26.2" = _wwd0CjQM;
         "neoforge-26.3" = _1LkZGQDo;
-        "pkg-1.0.0" = _1LkZGQDo;
-        "default" = _1LkZGQDo;
+        "neoforge-26.4" = _w5Cs9w0s;
+        "pkg-1.0.0" = _w5Cs9w0s;
+        "default" = _w5Cs9w0s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skeleton-ghost-ship";

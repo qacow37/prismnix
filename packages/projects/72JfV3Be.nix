@@ -1091,6 +1091,11 @@ let
             "file" = "insanesurvivaloverhaul-5.17.4.0.jar";
             "hash" = "sha512-ugyr5oP4v6/oiHndhCQ91dB+ybuus+y6MJq22x49HJVupknnDWU3ToIS5i/kPiHXgBIl0OPp+g1sP5bTOHVFbQ==";
         };
+        _lZ2GNlrP = {
+            "id" = "lZ2GNlrP";
+            "file" = "insanesurvivaloverhaul-5.18.1.0.jar";
+            "hash" = "sha512-1g3z6upn16PE5InvRIP15aKpnDWakMSdSTzAul4BElnSO6j1dP3SdOWgEXzu1PCYC2cwnkDttxfP4Hm9Gwe5Qw==";
+        };
     in {
         "SzffhwC1" = _SzffhwC1;
         "pfzWiFvb" = _pfzWiFvb;
@@ -1310,13 +1315,14 @@ let
         "xqXhBija" = _xqXhBija;
         "q5MucWwp" = _q5MucWwp;
         "mdrfRZKx" = _mdrfRZKx;
+        "lZ2GNlrP" = _lZ2GNlrP;
         "forge-1.18.2" = _SzffhwC1;
         "forge-1.19.4" = _pfzWiFvb;
         "forge-1.20.1" = _EOsoy020;
         "forge-1.19.2" = _kpc80kKK;
         "forge-1.12.2" = _MCHmu8jt;
         "neoforge-1.20.1" = _WelTMcOS;
-        "neoforge-1.21.1" = _mdrfRZKx;
+        "neoforge-1.21.1" = _lZ2GNlrP;
         "pkg-2.12.12" = _SzffhwC1;
         "pkg-2.15.0" = _pfzWiFvb;
         "pkg-3.7.1" = _PPvtsUVs;
@@ -1528,7 +1534,8 @@ let
         "pkg-5.17.2.0" = _PFukrVBo;
         "pkg-5.17.3.0" = _xqXhBija;
         "pkg-5.17.4.0" = _mdrfRZKx;
-        "default" = _mdrfRZKx;
+        "pkg-5.18.1.0" = _lZ2GNlrP;
+        "default" = _lZ2GNlrP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iguanatweaks-reborn";

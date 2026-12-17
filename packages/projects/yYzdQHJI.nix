@@ -3316,6 +3316,56 @@ let
             "file" = "integrateddynamics-26.4-neoforge-1.33.4-2493.jar";
             "hash" = "sha512-hGzeYhp9i0H/AvUMfdPR1bgS87NMoIwo/lQnztWS/knRPrgTw3JwOd0O6rTdJ6wLZugDzk2ApoaK53icX64y+A==";
         };
+        _L13i2cL7 = {
+            "id" = "L13i2cL7";
+            "file" = "integrateddynamics-26.1.2-neoforge-1.37.2-2498.jar";
+            "hash" = "sha512-cjiDqlFrjJOMch6DLnqGZmRiINyGYbjLAe+sVHMfdkIMJeJYjZQobhr3GNcOt4cxCOL54PsWbsDqLcoG3/GQNg==";
+        };
+        _4iLVbHhJ = {
+            "id" = "4iLVbHhJ";
+            "file" = "integrateddynamics-1.21.1-neoforge-1.39.2-2499.jar";
+            "hash" = "sha512-h+U1OW6d/HX7AZXCZCkpUNeqyx6ux7bqgNpqGpKvu0DQoBZTJjZhRWsOzzzOR7COhY7nGBkPOaVTKO5WTN5okw==";
+        };
+        _LrNaOYfm = {
+            "id" = "LrNaOYfm";
+            "file" = "integrateddynamics-26.1.2-neoforge-1.37.2-2500.jar";
+            "hash" = "sha512-pB9vyWLiDEPqpFuLrgCQL3UTQxs+laxv69cqf78MoUXZ6Auz0UsUsKEY5XJfOF6PmAKXoeCGaQ3QPY0kcF4NTg==";
+        };
+        _gM4ylHU2 = {
+            "id" = "gM4ylHU2";
+            "file" = "integrateddynamics-26.4-neoforge-1.33.4-2501.jar";
+            "hash" = "sha512-5rn1+3RwW7H2AVUQWFTWZGse70P+NoV4vYHDL3UNaj6JolC5R9MZQPpD/CZNLCRDj0OdQnmxZq3PEcOYPrbstg==";
+        };
+        _JGl74e0Y = {
+            "id" = "JGl74e0Y";
+            "file" = "integrateddynamics-26.1.2-neoforge-1.37.2-2508.jar";
+            "hash" = "sha512-DKh1ZQj1sVlZffiISnRxYYNy6lmBqe3qbveBR1czN6qWXlvF/mk8K3nH9EePeB7Q3nESYqqTILXPk+QMcLPaIw==";
+        };
+        _rG6tKcj2 = {
+            "id" = "rG6tKcj2";
+            "file" = "integrateddynamics-26.4-neoforge-1.33.4-2509.jar";
+            "hash" = "sha512-ykshPh5/35Qu+0014D4Vi9156yvOrX+arKydlRktJM7oGV8jzVu6UbFYVhb2KVKy+8sf4INBlmUys9eJOqrJ4w==";
+        };
+        _NDlKvf6m = {
+            "id" = "NDlKvf6m";
+            "file" = "integrateddynamics-26.1.2-neoforge-1.37.3.jar";
+            "hash" = "sha512-EM82kKRYY+9bY77vICyCqPw4cyxsJpN+CVUEnrjEvDIdUls1l+7tIPcuJj79V0RLmEL02XU6OKO2j2u+KOwgFQ==";
+        };
+        _KS2HbDtd = {
+            "id" = "KS2HbDtd";
+            "file" = "integrateddynamics-26.4-neoforge-1.33.4-2515.jar";
+            "hash" = "sha512-9N22U16ImKm+7iYAsXjCRR8S+7EGumPFOhiKxoPzwQorGnw7jXC/FfDeHA+47t7bMFZg0JCgISEx+0diXjwwiw==";
+        };
+        _PkqvIXd0 = {
+            "id" = "PkqvIXd0";
+            "file" = "integrateddynamics-1.21.1-neoforge-1.39.3.jar";
+            "hash" = "sha512-qibIICB7WBlQiQb0Eyh2J+05GVjBbXCfL3xEt8mRoXUcZXxY/w9Cim0nwFLyZuKJIu8jdLQS4mqaqXbKJ0LUBw==";
+        };
+        _fhvaDLE2 = {
+            "id" = "fhvaDLE2";
+            "file" = "integrateddynamics-1.21.1-neoforge-1.39.3-2526.jar";
+            "hash" = "sha512-K5XCScYzPjHCcR51i4onc6aUyRGK6cAnmozE76z1m2yMLkmXwAy/xZR60Elt0/Et/TLhyJYIKG7H7xQk9gTCJA==";
+        };
     in {
         "uoNGqKEf" = _uoNGqKEf;
         "RkIdm3Q5" = _RkIdm3Q5;
@@ -3980,6 +4030,16 @@ let
         "IjWdEQpE" = _IjWdEQpE;
         "RfoQaoXS" = _RfoQaoXS;
         "26WUXxy2" = _26WUXxy2;
+        "L13i2cL7" = _L13i2cL7;
+        "4iLVbHhJ" = _4iLVbHhJ;
+        "LrNaOYfm" = _LrNaOYfm;
+        "gM4ylHU2" = _gM4ylHU2;
+        "JGl74e0Y" = _JGl74e0Y;
+        "rG6tKcj2" = _rG6tKcj2;
+        "NDlKvf6m" = _NDlKvf6m;
+        "KS2HbDtd" = _KS2HbDtd;
+        "PkqvIXd0" = _PkqvIXd0;
+        "fhvaDLE2" = _fhvaDLE2;
         "forge-1.18.2" = _orW9jQa8;
         "forge-1.19" = _kRsde6xp;
         "forge-1.19.2" = _a7CDzUAl;
@@ -3988,17 +4048,17 @@ let
         "forge-1.20.1" = _mr4VKfPw;
         "neoforge-1.20.4" = _6VcBjsah;
         "neoforge-1.21" = _b8YCMqOp;
-        "neoforge-1.21.1" = _IjWdEQpE;
+        "neoforge-1.21.1" = _fhvaDLE2;
         "neoforge-1.21.4" = _aKovvXY3;
         "neoforge-1.21.7" = _2928lRsl;
         "neoforge-1.21.8" = _JjQKiD4L;
         "neoforge-1.21.10" = _u8eWUUQc;
         "neoforge-1.21.11" = _LyoRdjuN;
         "neoforge-26.1.1" = _l1XSkKsv;
-        "neoforge-26.1.2" = _tzq0t27u;
+        "neoforge-26.1.2" = _NDlKvf6m;
         "neoforge-26.2" = _YU76Q1lX;
         "neoforge-26.3" = _UWD7Gtbo;
-        "neoforge-26.4" = _26WUXxy2;
+        "neoforge-26.4" = _KS2HbDtd;
         "pkg-1.11.0" = _uoNGqKEf;
         "pkg-1.11.1" = _RkIdm3Q5;
         "pkg-1.18.2-1.11.2" = _N1O6AOgI;
@@ -4661,7 +4721,17 @@ let
         "pkg-1.21.1-1.39.2" = _IjWdEQpE;
         "pkg-26.4-1.33.4-2490" = _RfoQaoXS;
         "pkg-26.4-1.33.4-2493" = _26WUXxy2;
-        "default" = _26WUXxy2;
+        "pkg-26.1.2-1.37.2-2498" = _L13i2cL7;
+        "pkg-1.21.1-1.39.2-2499" = _4iLVbHhJ;
+        "pkg-26.1.2-1.37.2-2500" = _LrNaOYfm;
+        "pkg-26.4-1.33.4-2501" = _gM4ylHU2;
+        "pkg-26.1.2-1.37.2-2508" = _JGl74e0Y;
+        "pkg-26.4-1.33.4-2509" = _rG6tKcj2;
+        "pkg-26.1.2-1.37.3" = _NDlKvf6m;
+        "pkg-26.4-1.33.4-2515" = _KS2HbDtd;
+        "pkg-1.21.1-1.39.3" = _PkqvIXd0;
+        "pkg-1.21.1-1.39.3-2526" = _fhvaDLE2;
+        "default" = _fhvaDLE2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-dynamics";

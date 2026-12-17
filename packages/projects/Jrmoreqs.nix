@@ -1471,6 +1471,11 @@ let
             "file" = "AdvancedBackups-spigot-1.21-3.7.1.jar";
             "hash" = "sha512-nztN6DEr2QBjoLsSpS4WuSH1T+JXpxGjF3zZiXFCug5/fH6m55AfJCE9GL2/OTkndRGUqYRLbuhCOGK07dYokw==";
         };
+        _TGH8XYhm = {
+            "id" = "TGH8XYhm";
+            "file" = "AdvancedBackups-forge-1.12-3.7.2.jar";
+            "hash" = "sha512-uSTBtqdXklc6SJxX8plG6yITlvsG1UJoQJfmutrtK0qprn24YdwmaObOy4lguUlEi5EgzKzdxr5i9yFEfyVj2A==";
+        };
     in {
         "qqtc20zJ" = _qqtc20zJ;
         "y7szJxzx" = _y7szJxzx;
@@ -1766,8 +1771,9 @@ let
         "ufIaRDFo" = _ufIaRDFo;
         "7sX6c8ib" = _7sX6c8ib;
         "kLUZZ2KH" = _kLUZZ2KH;
+        "TGH8XYhm" = _TGH8XYhm;
         "forge-1.7.10" = _OUGtkaRl;
-        "forge-1.12.2" = _hgS99DJg;
+        "forge-1.12.2" = _TGH8XYhm;
         "forge-1.16.4" = _IwtxWpUY;
         "forge-1.16.5" = _IwtxWpUY;
         "forge-1.18" = _PswmgaXc;
@@ -1864,7 +1870,8 @@ let
         "pkg-3.6.5" = _e9TFZXDJ;
         "pkg-3.7" = _ZqBuLT2M;
         "pkg-3.7.1" = _kLUZZ2KH;
-        "default" = _kLUZZ2KH;
+        "pkg-3.7.2" = _TGH8XYhm;
+        "default" = _TGH8XYhm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-backups";

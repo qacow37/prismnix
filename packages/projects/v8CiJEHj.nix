@@ -51,6 +51,16 @@ let
             "file" = "TheGreatOutdoors_1.20.1Forge_V1.5.1.jar";
             "hash" = "sha512-aWBnowJzKq5ln+EEoVGE/+jK6GeGA/lcL/g1ingQ8651nDmRjEeUrYW62fxKpP+8VYGJnV1HWWbNwkw28jMBZQ==";
         };
+        _JpPLZ7WB = {
+            "id" = "JpPLZ7WB";
+            "file" = "TheGreatOutdoors_1.20.1Forge_V1.6.jar";
+            "hash" = "sha512-o6oZA3CUQu50uvHE27tZBs3Jp91Kk1XapEXpg38+r2zKF9ImXnwCpEgIqxWKc9nFUWAASxjshEHA71YbKVHHVQ==";
+        };
+        _JkY0yQGn = {
+            "id" = "JkY0yQGn";
+            "file" = "TheGreatOutdoors_1.21.1Neoforge_V1.6.jar";
+            "hash" = "sha512-SPz684oS0mBvYzgHE+tM1qxhdCe/SoisYa36300fhFNG6ONkaHzY+idKr9PFl27ljj3sMPIGBcXsaoR4WT31+Q==";
+        };
     in {
         "bY3jfjYW" = _bY3jfjYW;
         "8n9VCeR1" = _8n9VCeR1;
@@ -62,14 +72,17 @@ let
         "sPKIX9Ub" = _sPKIX9Ub;
         "9s5bnjhL" = _9s5bnjhL;
         "eam3R0BG" = _eam3R0BG;
-        "forge-1.20.1" = _eam3R0BG;
-        "neoforge-1.21.1" = _9s5bnjhL;
+        "JpPLZ7WB" = _JpPLZ7WB;
+        "JkY0yQGn" = _JkY0yQGn;
+        "forge-1.20.1" = _JpPLZ7WB;
+        "neoforge-1.21.1" = _JkY0yQGn;
         "pkg-1.2.1" = _8n9VCeR1;
         "pkg-1.5" = _ZES4mhCS;
         "pkg-1.5.2" = _TImWd0cN;
         "pkg-1.53" = _sPKIX9Ub;
         "pkg-1.5.1" = _eam3R0BG;
-        "default" = _eam3R0BG;
+        "pkg-1.6" = _JkY0yQGn;
+        "default" = _JkY0yQGn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-great-outdoors";

@@ -61,6 +61,11 @@ let
             "file" = "traditional_craft-1.0.5.6-forge-1.20.1.jar";
             "hash" = "sha512-9PlNmm7wjXP88aZ5eod7K7+3gDTo4sFI95E5qhp1wW4zlmsgL/ukE9bp8mH1zohLpIq5dOe+EE5HfNXkTEExPA==";
         };
+        _Yta2zViP = {
+            "id" = "Yta2zViP";
+            "file" = "traditional_craft-1.0.5.7-forge-1.20.1.jar";
+            "hash" = "sha512-n8Q9xhOskklkr6pvdqOBbtFsm9nmPNFXW1jPrARus26s+2qMdDRUt9oRwiXx9HxNbK2IxJ4j4SvPQsnpTikE4Q==";
+        };
     in {
         "fkUlnwwj" = _fkUlnwwj;
         "IKFuzBwS" = _IKFuzBwS;
@@ -74,7 +79,8 @@ let
         "lLu0W8uZ" = _lLu0W8uZ;
         "eNHt0uOZ" = _eNHt0uOZ;
         "R7JP1ARF" = _R7JP1ARF;
-        "forge-1.20.1" = _R7JP1ARF;
+        "Yta2zViP" = _Yta2zViP;
+        "forge-1.20.1" = _Yta2zViP;
         "pkg-1.0.0" = _fkUlnwwj;
         "pkg-1.0.1" = _IKFuzBwS;
         "pkg-1.0.2" = _sxBMyS4P;
@@ -87,7 +93,8 @@ let
         "pkg-1.0.5.4" = _lLu0W8uZ;
         "pkg-1.0.5.5" = _eNHt0uOZ;
         "pkg-1.0.5.6" = _R7JP1ARF;
-        "default" = _R7JP1ARF;
+        "pkg-1.0.5.7" = _Yta2zViP;
+        "default" = _Yta2zViP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "traditionalcraft";

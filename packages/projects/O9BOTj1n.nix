@@ -71,6 +71,11 @@ let
             "file" = "elementalattackdamagecompat-1.2.8-1.21.1.jar";
             "hash" = "sha512-s+cDWRTbj0HLVmXol9m3KyMfj8mpK/eUMWX+UbioOSA+oJkOite2Xicu1AOjloaaqeKTHWgtjgCwByaHmBp6NQ==";
         };
+        _9NwN48Ej = {
+            "id" = "9NwN48Ej";
+            "file" = "elementalattackdamagecompat-1.2.9-1.21.1.jar";
+            "hash" = "sha512-r4Mw0Z1IFjZESOGwV1SiAq6Vw/+XCkHP6is6Zzel7wU9dCI1qn+ALb152cSv2LvwJUWB2MXVxZ/4+kGJYhJnpQ==";
+        };
     in {
         "wVuQ3wEU" = _wVuQ3wEU;
         "IRPmdVli" = _IRPmdVli;
@@ -86,8 +91,9 @@ let
         "rcjRZAlt" = _rcjRZAlt;
         "HfX0wRwa" = _HfX0wRwa;
         "NiyWAUsG" = _NiyWAUsG;
+        "9NwN48Ej" = _9NwN48Ej;
         "forge-1.20.1" = _rcjRZAlt;
-        "neoforge-1.21.1" = _NiyWAUsG;
+        "neoforge-1.21.1" = _9NwN48Ej;
         "pkg-1.0.0" = _wVuQ3wEU;
         "pkg-1.0.1" = _IRPmdVli;
         "pkg-1.1.0" = _oG5HcNeK;
@@ -102,7 +108,8 @@ let
         "pkg-1.2.5-1.20.1" = _rcjRZAlt;
         "pkg-1.2.7-1.21.1" = _HfX0wRwa;
         "pkg-1.2.8-1.21.1" = _NiyWAUsG;
-        "default" = _NiyWAUsG;
+        "pkg-1.2.9-1.21.1" = _9NwN48Ej;
+        "default" = _9NwN48Ej;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elemental-attack-damage-compat-for-irons-spells-and-spellbooks";

@@ -76,6 +76,11 @@ let
             "file" = "chemica-1.21.1-0.7.1.jar";
             "hash" = "sha512-rOXCJGqh7TZQ5g/J7G3uQH7sskTEfiWNXgicMHnCQcsfPA+pg08PanA3n3ANLo7+ugRAkP8a8HOJrN9I511CyA==";
         };
+        _2vtPujZG = {
+            "id" = "2vtPujZG";
+            "file" = "chemica-1.21.1-0.7.2.jar";
+            "hash" = "sha512-UG4envh83D6aCJb3uUbnzCjL20TCNsVXqjqILqSbBV3beHWsNXaaTNvT25tblKGVo1epfEXzYDj0OCRHFOInUA==";
+        };
     in {
         "iKFRiEGe" = _iKFRiEGe;
         "ibNzoqpP" = _ibNzoqpP;
@@ -92,8 +97,9 @@ let
         "hzLufTiW" = _hzLufTiW;
         "vVp5FCYf" = _vVp5FCYf;
         "47KDFPTd" = _47KDFPTd;
+        "2vtPujZG" = _2vtPujZG;
         "forge-1.20.1" = _5i4yJYr9;
-        "neoforge-1.21.1" = _47KDFPTd;
+        "neoforge-1.21.1" = _2vtPujZG;
         "neoforge-1.21.2" = _hzLufTiW;
         "neoforge-1.21.3" = _hzLufTiW;
         "neoforge-1.21.4" = _hzLufTiW;
@@ -119,7 +125,8 @@ let
         "pkg-0.6.0" = _hzLufTiW;
         "pkg-0.7.0" = _vVp5FCYf;
         "pkg-0.7.1" = _47KDFPTd;
-        "default" = _47KDFPTd;
+        "pkg-0.7.2" = _2vtPujZG;
+        "default" = _2vtPujZG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chemica";

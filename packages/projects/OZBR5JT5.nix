@@ -626,6 +626,16 @@ let
             "file" = "easyanvils-v26.1.5-mc26.1.x+neoforge.jar";
             "hash" = "sha512-6eJ/xoFiDzJHTN7D8RyUdBZL0YTS8UEfw721b7jAGGRy7krACfNJFcD9l5mtoGireF1Dau65ug+rGlt+1GCjcg==";
         };
+        _8kSnEIvC = {
+            "id" = "8kSnEIvC";
+            "file" = "easyanvils-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-uQ413BeKicKGdnj/p9uyTBem390/nwjbZxafwfp8G00fcWj5vZ2ROXTEOQtIIzB6mh1AisFjwdKLBu4IFbCEnQ==";
+        };
+        _UeZIUwnE = {
+            "id" = "UeZIUwnE";
+            "file" = "easyanvils-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-Q8YwUfovYI3L/OFoB//6OFobNrCJ9w4rxd/Fxbfh2Y8/76fSj7ZjBgzyvt4ozky3Fq9vjlpKzDixs38w9Eyhng==";
+        };
     in {
         "rCbT5K7D" = _rCbT5K7D;
         "8GWLVHc6" = _8GWLVHc6;
@@ -752,6 +762,8 @@ let
         "fFfK3Llq" = _fFfK3Llq;
         "lJsWupuW" = _lJsWupuW;
         "OrZ7LOgZ" = _OrZ7LOgZ;
+        "8kSnEIvC" = _8kSnEIvC;
+        "UeZIUwnE" = _UeZIUwnE;
         "fabric-1.19.2" = _JtDnifrB;
         "fabric-1.19.3" = _jb7JDOsg;
         "fabric-1.19.4" = _yNwfm0bQ;
@@ -775,6 +787,7 @@ let
         "fabric-26.1.2" = _lJsWupuW;
         "fabric-26.2" = _LXFiKoIu;
         "fabric-26.3" = _Unluz4cP;
+        "fabric-26.4" = _UeZIUwnE;
         "forge-1.19.2" = _iYAQ1oaP;
         "forge-1.19.3" = _BdF7GYlv;
         "forge-1.19.4" = _NbbGmb9T;
@@ -799,6 +812,7 @@ let
         "neoforge-26.1.2" = _OrZ7LOgZ;
         "neoforge-26.2" = _SFTxlmII;
         "neoforge-26.3" = _fFfK3Llq;
+        "neoforge-26.4" = _8kSnEIvC;
         "pkg-v4.0.0-1.19.2-Fabric" = _rCbT5K7D;
         "pkg-v4.0.0-1.19.2-Forge" = _8GWLVHc6;
         "pkg-v4.0.1-1.19.2-Forge" = _BtX60KJE;
@@ -908,7 +922,8 @@ let
         "pkg-26.3.0" = _M8JDYsjs;
         "pkg-26.3.1" = _fFfK3Llq;
         "pkg-26.1.5" = _OrZ7LOgZ;
-        "default" = _OrZ7LOgZ;
+        "pkg-26.4.0" = _UeZIUwnE;
+        "default" = _UeZIUwnE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-anvils";

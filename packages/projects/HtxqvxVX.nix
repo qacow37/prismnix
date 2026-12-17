@@ -321,6 +321,11 @@ let
             "file" = "manametalmod-8.0.9-1.jar";
             "hash" = "sha512-FtlYuRtP+vpQRs8UbjEbFdyV0JMElQqmKnAFA1fd5bMbVTJLGiM4hzq31AOV58g3ukDJjw43DHnnXs1J5at/Tw==";
         };
+        _kE5BPuVg = {
+            "id" = "kE5BPuVg";
+            "file" = "manametalmod-8.1.0.jar";
+            "hash" = "sha512-wx5pcUfQKpcea9+VBBkX03pPAg2IZlTE6KiT6p5pdOZUjlmDtV1UkSuVo0RNZcuiTraICYZY51PaM8AMUypBGA==";
+        };
     in {
         "umMFDhX2" = _umMFDhX2;
         "m1WuJyU0" = _m1WuJyU0;
@@ -386,7 +391,8 @@ let
         "eRCId9qY" = _eRCId9qY;
         "loPVzGff" = _loPVzGff;
         "fGfGomZb" = _fGfGomZb;
-        "forge-1.7.10" = _fGfGomZb;
+        "kE5BPuVg" = _kE5BPuVg;
+        "forge-1.7.10" = _kE5BPuVg;
         "pkg-7.2.7" = _m1WuJyU0;
         "pkg-7.2.8" = _jPpGJHDA;
         "pkg-7.2.8-2" = _KBsUEK5w;
@@ -449,7 +455,8 @@ let
         "pkg-8.0.8-1" = _eRCId9qY;
         "pkg-8.0.9" = _loPVzGff;
         "pkg-8.0.9-1" = _fGfGomZb;
-        "default" = _fGfGomZb;
+        "pkg-8.1.0" = _kE5BPuVg;
+        "default" = _kE5BPuVg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "manametal";

@@ -126,6 +126,11 @@ let
             "file" = "BeyondWeather-6.3.7.1.jar";
             "hash" = "sha512-olwC4BDoK+Ba+hl4YhqS/FeJ8XNKd/3tl6w/ZV8LiKAH/dKBweyAQzoVrRSPeBu8oJRVTRX7wuulEPE13efRIw==";
         };
+        _2JnZuU7w = {
+            "id" = "2JnZuU7w";
+            "file" = "BeyondWeather-6.3.7.2.jar";
+            "hash" = "sha512-qOOV+pc4o+DwYkY4ZVCGynQ2xfm4Z4SfAs5HCFHjyBCapYO5HIY0uqp1xGgluDBQM5Ati/a5gJUiJerf50Xl2g==";
+        };
     in {
         "i6cgYEGs" = _i6cgYEGs;
         "9mDKpljM" = _9mDKpljM;
@@ -152,8 +157,9 @@ let
         "e1O3a98n" = _e1O3a98n;
         "3WQuTH4K" = _3WQuTH4K;
         "vgTveUi5" = _vgTveUi5;
+        "2JnZuU7w" = _2JnZuU7w;
         "forge-1.20.1" = _qF00seQS;
-        "neoforge-1.21.1" = _vgTveUi5;
+        "neoforge-1.21.1" = _2JnZuU7w;
         "pkg-1.0.0" = _i6cgYEGs;
         "pkg-2.0.0" = _9mDKpljM;
         "pkg-3.0.0" = _QICnUA9I;
@@ -178,7 +184,8 @@ let
         "pkg-6.3.6" = _e1O3a98n;
         "pkg-6.3.7" = _3WQuTH4K;
         "pkg-6.3.7.1" = _vgTveUi5;
-        "default" = _vgTveUi5;
+        "pkg-6.3.7.2" = _2JnZuU7w;
+        "default" = _2JnZuU7w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tornado7";

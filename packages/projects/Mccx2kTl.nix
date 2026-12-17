@@ -11,13 +11,20 @@ let
             "file" = "portalgunmod-1.1.1-1.20.1.jar";
             "hash" = "sha512-di4ITmYMirdBr6KvCFq65jwQARJpTs/s/91j+GI7q8tEZZHk5rRUsXSH8+NuxPL58wS434GZMLxsIBM3N1lmEA==";
         };
+        _WyeNeXFG = {
+            "id" = "WyeNeXFG";
+            "file" = "portalgunmod-1.1-1.20.1.jar";
+            "hash" = "sha512-+zeeNNkwtaRZIs/hhVKLf77Qvc/NyMgFGgs/ULVxkB5KJte1oVeyLEVrVXuK0CDUoNZ1tXATRSXIvFVQpfmPVQ==";
+        };
     in {
         "Mm5mXCwX" = _Mm5mXCwX;
         "hpOQitxR" = _hpOQitxR;
-        "forge-1.20.1" = _hpOQitxR;
+        "WyeNeXFG" = _WyeNeXFG;
+        "forge-1.20.1" = _WyeNeXFG;
         "pkg-1.1-1.20.1" = _Mm5mXCwX;
         "pkg-1.1.1-1.20.1" = _hpOQitxR;
-        "default" = _hpOQitxR;
+        "pkg-1.1.2-1.20.1" = _WyeNeXFG;
+        "default" = _WyeNeXFG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "portal-gun-mod";

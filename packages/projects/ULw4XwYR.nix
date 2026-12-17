@@ -31,6 +31,11 @@ let
             "file" = "[DTW]-[1.21.9-26.1.x].zip";
             "hash" = "sha512-1Otv6DOtelRsyJyGfIsHmGrrKtf4Qyrhk+TMgk9ZAWN0wXs+SZZRzGOZJdKNaz2DO33R5IqAK/WvpGYubl5hxQ==";
         };
+        _46CX10uI = {
+            "id" = "46CX10uI";
+            "file" = "[DTW]-[1.21.9-26.4].zip";
+            "hash" = "sha512-Fao7wrGQbWOjXC1MZitNcAkBPndovj7XHvCRxP7WvDkqUpmYutTKg1N6JiDP+N/dE7tNLMp0Lw5no5HBaxuYdg==";
+        };
     in {
         "Uwyt30IE" = _Uwyt30IE;
         "IhDOdyV9" = _IhDOdyV9;
@@ -38,19 +43,24 @@ let
         "o2pzHnXn" = _o2pzHnXn;
         "Dzwpbhoo" = _Dzwpbhoo;
         "6DDkJqJT" = _6DDkJqJT;
-        "minecraft-1.21.9" = _6DDkJqJT;
-        "minecraft-1.21.10" = _6DDkJqJT;
-        "minecraft-1.21.11" = _6DDkJqJT;
-        "minecraft-26.1" = _6DDkJqJT;
-        "minecraft-26.1.1" = _6DDkJqJT;
-        "minecraft-26.1.2" = _6DDkJqJT;
+        "46CX10uI" = _46CX10uI;
+        "minecraft-1.21.9" = _46CX10uI;
+        "minecraft-1.21.10" = _46CX10uI;
+        "minecraft-1.21.11" = _46CX10uI;
+        "minecraft-26.1" = _46CX10uI;
+        "minecraft-26.1.1" = _46CX10uI;
+        "minecraft-26.1.2" = _46CX10uI;
+        "minecraft-26.2" = _46CX10uI;
+        "minecraft-26.3" = _46CX10uI;
+        "minecraft-26.4" = _46CX10uI;
         "pkg-1.0.0-beta" = _Uwyt30IE;
         "pkg-1.1.0-beta" = _IhDOdyV9;
         "pkg-1.1.1-beta" = _LUvFyYlF;
         "pkg-1.1.2-beta" = _o2pzHnXn;
         "pkg-1.2.0" = _Dzwpbhoo;
         "pkg-1.2.1" = _6DDkJqJT;
-        "default" = _6DDkJqJT;
+        "pkg-1.2.2" = _46CX10uI;
+        "default" = _46CX10uI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dtw-3d-tools-and-weapons";

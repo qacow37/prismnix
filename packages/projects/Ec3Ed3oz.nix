@@ -101,6 +101,11 @@ let
             "file" = "forge-1.20.1-doctor_who_deco-2.1.3-forge.jar";
             "hash" = "sha512-dtPfTw41qstwhiQKQ5Wwe385YkxCkPbY/RNTPF0pMCLFbGf/Y4AVDwmmCwEQ9Mp5T5yJd0VOrOK5ZKDRXc5FFg==";
         };
+        _TqnUd59Q = {
+            "id" = "TqnUd59Q";
+            "file" = "fabric-1.20.1-doctor_who_deco-2.1.4-fabric.jar";
+            "hash" = "sha512-fti5RoDAd6nx2P2oE16ej7760sjb0UUpvbYEs+mbjHDWLuFG7FWlZG3BTPxDzCU664kTibyT9p9EzFCRAIUQkg==";
+        };
     in {
         "A3UWkHdh" = _A3UWkHdh;
         "Q9eQ9KGQ" = _Q9eQ9KGQ;
@@ -122,8 +127,9 @@ let
         "b23JtlCM" = _b23JtlCM;
         "HJyIuLzd" = _HJyIuLzd;
         "TDV8WFNS" = _TDV8WFNS;
+        "TqnUd59Q" = _TqnUd59Q;
         "fabric-1.19.2" = _xbKoakOQ;
-        "fabric-1.20.1" = _HJyIuLzd;
+        "fabric-1.20.1" = _TqnUd59Q;
         "forge-1.19.2" = _qratLzQX;
         "forge-1.20.1" = _TDV8WFNS;
         "pkg-41.0.3+fabric" = _A3UWkHdh;
@@ -146,7 +152,8 @@ let
         "pkg-forge-2.1.2" = _b23JtlCM;
         "pkg-fabric-2.1.3" = _HJyIuLzd;
         "pkg-forge-2.1.3" = _TDV8WFNS;
-        "default" = _TDV8WFNS;
+        "pkg-fabric-2.1.4" = _TqnUd59Q;
+        "default" = _TqnUd59Q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "doctor-who-deco";

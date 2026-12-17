@@ -61,6 +61,11 @@ let
             "file" = "womplus-21.17-1.0.1.jar";
             "hash" = "sha512-aFoRNB6okZUI2jI26HNkN6SnNos14iuXldgO+ESWCY+ADkQsskGLfeBoMpszZg9jrZ0MI+m5rzz4wO7kYTgTDg==";
         };
+        _ur4tPfoh = {
+            "id" = "ur4tPfoh";
+            "file" = "womplus-20.14.1.3.7.jar";
+            "hash" = "sha512-nY+4b791acws8DBzHMl+2GGYvqHtbVHYCZ3KujcjfciasueiKnsjXpOG1IREi1TYknrA0x0hjNcKfkTH69Aw6w==";
+        };
     in {
         "OezzDwRE" = _OezzDwRE;
         "y6XzXZpO" = _y6XzXZpO;
@@ -74,12 +79,13 @@ let
         "VT8NwUh8" = _VT8NwUh8;
         "A1gPbg9D" = _A1gPbg9D;
         "Kgb306rs" = _Kgb306rs;
-        "forge-1.20.1" = _A1gPbg9D;
-        "forge-1.20.2" = _A1gPbg9D;
-        "forge-1.20.3" = _A1gPbg9D;
-        "forge-1.20.4" = _A1gPbg9D;
-        "forge-1.20.5" = _A1gPbg9D;
-        "forge-1.20.6" = _A1gPbg9D;
+        "ur4tPfoh" = _ur4tPfoh;
+        "forge-1.20.1" = _ur4tPfoh;
+        "forge-1.20.2" = _ur4tPfoh;
+        "forge-1.20.3" = _ur4tPfoh;
+        "forge-1.20.4" = _ur4tPfoh;
+        "forge-1.20.5" = _ur4tPfoh;
+        "forge-1.20.6" = _ur4tPfoh;
         "neoforge-1.21.1" = _Kgb306rs;
         "pkg-20.14.1.1.0" = _OezzDwRE;
         "pkg-20.14.1.1.2" = _y6XzXZpO;
@@ -93,7 +99,8 @@ let
         "pkg-21.17-1.0.0" = _VT8NwUh8;
         "pkg-20.14.1.3.2" = _A1gPbg9D;
         "pkg-21.17-1.0.1" = _Kgb306rs;
-        "default" = _Kgb306rs;
+        "pkg-20.14.1.3.7" = _ur4tPfoh;
+        "default" = _ur4tPfoh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "weapons-of-miracles-expansion-wom-plus";

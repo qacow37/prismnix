@@ -61,6 +61,16 @@ let
             "file" = "letmesleep-v26.3.1-mc26.3.x+fabric.jar";
             "hash" = "sha512-gDAAVBfNPyRdY6fXeAJlIWBCojhcOMFDrhEKXYf0Y91CEgVhG48I9vuYhYPbOKY+WhW4DktMYcjS5g8RflPLsg==";
         };
+        _IOf8XuqP = {
+            "id" = "IOf8XuqP";
+            "file" = "letmesleep-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-vf2kG4j9dVmWZmWkgg2z0o4n/3RQHM2mkaSzhsYTK5LTsnr/ELqGy8kqhqfrsOTHV0r71bK0t6R+Bi6F5yvoHA==";
+        };
+        _CNuAYV1C = {
+            "id" = "CNuAYV1C";
+            "file" = "letmesleep-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-P+PYFvz+nzcaOYeHn6vHL3rg6jCzFwTlH3iHQc/yOKxhQDG/BPEyso5JweIogY7EkWkluKOd5oXhxEWhvCxdPw==";
+        };
     in {
         "pflsgIVX" = _pflsgIVX;
         "iCU7APc5" = _iCU7APc5;
@@ -74,6 +84,8 @@ let
         "vGetPXDo" = _vGetPXDo;
         "nxIhDAjB" = _nxIhDAjB;
         "8Z3N04K5" = _8Z3N04K5;
+        "IOf8XuqP" = _IOf8XuqP;
+        "CNuAYV1C" = _CNuAYV1C;
         "neoforge-1.21.11" = _pflsgIVX;
         "neoforge-26.1" = _6WQ6xq38;
         "neoforge-26.1.1" = _6WQ6xq38;
@@ -81,6 +93,7 @@ let
         "neoforge-26.2" = _raMmMTO9;
         "neoforge-1.21.1" = _imYOUiQk;
         "neoforge-26.3" = _nxIhDAjB;
+        "neoforge-26.4" = _CNuAYV1C;
         "fabric-1.21.11" = _iCU7APc5;
         "fabric-26.1" = _1o98YkuN;
         "fabric-26.1.1" = _1o98YkuN;
@@ -88,13 +101,15 @@ let
         "fabric-26.2" = _ucSgYkoa;
         "fabric-1.21.1" = _1Sr23Z3U;
         "fabric-26.3" = _8Z3N04K5;
+        "fabric-26.4" = _IOf8XuqP;
         "pkg-21.11.0" = _iCU7APc5;
         "pkg-26.1.0" = _1o98YkuN;
         "pkg-26.2.0" = _raMmMTO9;
         "pkg-21.1.0" = _1Sr23Z3U;
         "pkg-26.3.0" = _vGetPXDo;
         "pkg-26.3.1" = _8Z3N04K5;
-        "default" = _8Z3N04K5;
+        "pkg-26.4.0" = _CNuAYV1C;
+        "default" = _CNuAYV1C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "let-me-sleep-fuzs";

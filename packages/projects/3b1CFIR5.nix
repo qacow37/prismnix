@@ -286,6 +286,16 @@ let
             "file" = "mobplaques-v21.1.2-mc1.21.1+fabric.jar";
             "hash" = "sha512-Ai0U5TTUt9Zj2CSkNR7j6N9veZSGLMhtSjsk9BTMRePMbn0D/kNPhw6/YwijwCGTk5SwV6dTjJmb7gVEi/HSww==";
         };
+        _36WwG0Nt = {
+            "id" = "36WwG0Nt";
+            "file" = "mobplaques-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-e3elknuYTH36nIY4Sc7IMYqwRwYZcNx78r3PjMhR8J/MtlXufpS8EXn7s5+PM2WuhLway5nvIGQ5E1gZukpzEw==";
+        };
+        _94mgy8d1 = {
+            "id" = "94mgy8d1";
+            "file" = "mobplaques-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-Gs3T9+WbrvvIf4Q5cme3h7SQjdY41YoCI2fCgugClx864Qm7duYsWGPmGrj8Nhrx3yiiwehc1smNphg/rxfdgQ==";
+        };
     in {
         "v5DKY8Wa" = _v5DKY8Wa;
         "VyiEPoIo" = _VyiEPoIo;
@@ -344,6 +354,8 @@ let
         "xxOYUwKU" = _xxOYUwKU;
         "4bGt2upI" = _4bGt2upI;
         "4OgPyWYW" = _4OgPyWYW;
+        "36WwG0Nt" = _36WwG0Nt;
+        "94mgy8d1" = _94mgy8d1;
         "forge-1.19.2" = _n3Ce9mNi;
         "forge-1.19.3" = _waiGuWuT;
         "forge-1.19.4" = _blGPZUFI;
@@ -371,6 +383,7 @@ let
         "fabric-26.1.2" = _mnUaQj0W;
         "fabric-26.2" = _W0URbzOf;
         "fabric-26.3" = _OkRC4sPX;
+        "fabric-26.4" = _36WwG0Nt;
         "neoforge-1.20.4" = _wFW7OJCI;
         "neoforge-1.21" = _18g31FS1;
         "neoforge-1.21.1" = _4bGt2upI;
@@ -387,6 +400,7 @@ let
         "neoforge-26.1.2" = _xxOYUwKU;
         "neoforge-26.2" = _F3yGjflW;
         "neoforge-26.3" = _Clp9j5QK;
+        "neoforge-26.4" = _94mgy8d1;
         "pkg-v4.0.0-1.19.2-Forge" = _v5DKY8Wa;
         "pkg-v4.0.0-1.19.2-Fabric" = _VyiEPoIo;
         "pkg-v4.0.1-1.19.2-Forge" = _n3Ce9mNi;
@@ -433,7 +447,8 @@ let
         "pkg-26.3.1" = _Clp9j5QK;
         "pkg-26.1.2" = _xxOYUwKU;
         "pkg-21.1.2" = _4OgPyWYW;
-        "default" = _4OgPyWYW;
+        "pkg-26.4.0" = _94mgy8d1;
+        "default" = _94mgy8d1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-plaques";

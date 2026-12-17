@@ -121,6 +121,11 @@ let
             "file" = "create_aeronautics_toolgun-0.3.9.jar";
             "hash" = "sha512-/gxo3rkP4AfBYgx/ToeR1tGNX/tEarL+e+WEFDfjjup+qcjGmS0p3TuS6rtTJj1FMuai+z/v7IUXJVl5FZ134g==";
         };
+        _UVJ8nuiR = {
+            "id" = "UVJ8nuiR";
+            "file" = "create_aeronautics_toolgun-0.4.0.jar";
+            "hash" = "sha512-RR0p4nUDIYc0kOmuIO7tkLQMcacGc2v2oRYOGPtgMFcDrmXaS+1Cv3ta7DmKaJjVzSs97FBjlmtIywddlbNupg==";
+        };
     in {
         "kIICNx1L" = _kIICNx1L;
         "3nsP0FS3" = _3nsP0FS3;
@@ -146,7 +151,8 @@ let
         "LOmp6ckQ" = _LOmp6ckQ;
         "Cpnq2cXd" = _Cpnq2cXd;
         "dZDerJVc" = _dZDerJVc;
-        "neoforge-1.21.1" = _dZDerJVc;
+        "UVJ8nuiR" = _UVJ8nuiR;
+        "neoforge-1.21.1" = _UVJ8nuiR;
         "pkg-0.0.1-beta" = _kIICNx1L;
         "pkg-0.0.2-beta" = _3nsP0FS3;
         "pkg-0.0.3-beta" = _YOftzIcI;
@@ -171,7 +177,8 @@ let
         "pkg-0.3.7" = _LOmp6ckQ;
         "pkg-0.3.8" = _Cpnq2cXd;
         "pkg-0.3.9" = _dZDerJVc;
-        "default" = _dZDerJVc;
+        "pkg-0.4.0" = _UVJ8nuiR;
+        "default" = _UVJ8nuiR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-aeronautics-toolgun";

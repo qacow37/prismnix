@@ -321,6 +321,46 @@ let
             "file" = "tooltrims-2.0.14+tt3.0.x+mc26.4.jar";
             "hash" = "sha512-GoUzYn0YEefOHaPyrHy/44QZU2nZ++JC+YmoxzQjvFi/teJc+o7NalNOPtrWJ3k8Lv8UgkICBta7I8bqUnfwJg==";
         };
+        _Uxb5NQ3V = {
+            "id" = "Uxb5NQ3V";
+            "file" = "tooltrims-2.0.15+tt3.0.x+mc26.4.jar";
+            "hash" = "sha512-zCzkqxcX/CJKhTlhwGa85ekXyJA+2KCMuLi2OJTsgWnw7yb9ijYJaEBKxVBTb1f0NHDaiumKiK1JDvO7ufVdbA==";
+        };
+        _AtD4Ze5l = {
+            "id" = "AtD4Ze5l";
+            "file" = "tooltrims-2.0.15+tt3.0.x+mc26.3.jar";
+            "hash" = "sha512-pcfB6baud2kVf8oyejxGc7Uh+gQMEsJvqo1l4NI24Zc/k10AQ0JUWCK9iJthdurSTpwjesCY++0pBxUi8OuRFw==";
+        };
+        _DFxcxuoy = {
+            "id" = "DFxcxuoy";
+            "file" = "tooltrims-2.0.15+tt3.0.x+mc26.2.jar";
+            "hash" = "sha512-y/cmoqhioIfmfaiqaVgak1uEXGjlE4PcrNoRKv2Xilwc5P1PuR3Xymf64ys81AzCeDAKieemwgvB9dncvX5b5w==";
+        };
+        _QZNHy4PZ = {
+            "id" = "QZNHy4PZ";
+            "file" = "tooltrims-2.0.15+tt3.0.x+mc26.1.2.jar";
+            "hash" = "sha512-0vLXoy0vVe8bSoRHyZJ/Vt/YDZIsvcrPxBIQt9iaucUA9kzkti8TIUuodsMDBskFB4nDjluiU+z5gTnOQ6E73w==";
+        };
+        _AaJB56wS = {
+            "id" = "AaJB56wS";
+            "file" = "tooltrims-2.0.16+tt3.0.x+mc26.4.jar";
+            "hash" = "sha512-mPcTkFIfCX4k7q3wyBAjKljxcujushhdBWDMCZnUBKQ3DCDgPMNDO67NawnxQXYWwvgFm60d8v6Lm/Vd+Z8sXw==";
+        };
+        _fJcwwj19 = {
+            "id" = "fJcwwj19";
+            "file" = "tooltrims-2.0.16+tt3.0.x+mc26.3.jar";
+            "hash" = "sha512-eF40oFS4HSsyRced2O2XPUKaco9UOqdPm7hiCJ/70u4BWpMa4eJ/VQMhu13xRshc3nEVqYe5BPecmiziFmUHdg==";
+        };
+        _bgXa1tbS = {
+            "id" = "bgXa1tbS";
+            "file" = "tooltrims-2.0.16+tt3.0.x+mc26.2.jar";
+            "hash" = "sha512-gQgQgXdyHVPVdBDRm0N3+cqOCCmIAoJOTaFWAtxJrK3THgphmAzHq+UL+3TPKdyzsP22pFAWQR3osGx+z8bTRg==";
+        };
+        _T5olLeBT = {
+            "id" = "T5olLeBT";
+            "file" = "tooltrims-2.0.16+tt3.0.x+mc26.1.2.jar";
+            "hash" = "sha512-aFT1ahj9gcZ0d8ylnBsEizGKL+04M6nGoltZMUHNHezS/F3AqnlWQinQgsBWtM9VSDrqR4qmH8EL9uS7Sh6gxQ==";
+        };
     in {
         "WRtppsyl" = _WRtppsyl;
         "dw2LtBRK" = _dw2LtBRK;
@@ -386,6 +426,14 @@ let
         "vz2w18Vq" = _vz2w18Vq;
         "Lvgg3m0Z" = _Lvgg3m0Z;
         "YlcEZzrQ" = _YlcEZzrQ;
+        "Uxb5NQ3V" = _Uxb5NQ3V;
+        "AtD4Ze5l" = _AtD4Ze5l;
+        "DFxcxuoy" = _DFxcxuoy;
+        "QZNHy4PZ" = _QZNHy4PZ;
+        "AaJB56wS" = _AaJB56wS;
+        "fJcwwj19" = _fJcwwj19;
+        "bgXa1tbS" = _bgXa1tbS;
+        "T5olLeBT" = _T5olLeBT;
         "fabric-1.20" = _scwcAaKL;
         "fabric-1.20.1" = _scwcAaKL;
         "fabric-1.20.2" = _dw2LtBRK;
@@ -414,16 +462,17 @@ let
         "fabric-26.1-snapshot-7" = _PA08wIEz;
         "fabric-26.1-snapshot-8" = _PA08wIEz;
         "fabric-26.1-snapshot-9" = _PA08wIEz;
-        "fabric-26.1" = _BdYTMDVa;
-        "fabric-26.1.1" = _BdYTMDVa;
-        "fabric-26.1.2" = _BdYTMDVa;
+        "fabric-26.1" = _T5olLeBT;
+        "fabric-26.1.1" = _T5olLeBT;
+        "fabric-26.1.2" = _T5olLeBT;
         "fabric-26.2-rc-1" = _8XWSNWql;
         "fabric-26.2-rc-2" = _8XWSNWql;
-        "fabric-26.2" = _vz2w18Vq;
+        "fabric-26.2" = _bgXa1tbS;
         "fabric-26.3-pre-3" = _E4vrX0uJ;
-        "fabric-26.3" = _iSfJAEFx;
+        "fabric-26.3" = _fJcwwj19;
         "fabric-26.4-pre-2" = _Lvgg3m0Z;
         "fabric-26.4-rc-1" = _YlcEZzrQ;
+        "fabric-26.4" = _AaJB56wS;
         "quilt-1.20" = _scwcAaKL;
         "quilt-1.20.1" = _scwcAaKL;
         "quilt-1.20.2" = _dw2LtBRK;
@@ -437,9 +486,9 @@ let
         "quilt-1.21.3" = _3uCApgA9;
         "quilt-1.21.4" = _I3yUbLmF;
         "quilt-1.21.5" = _2mO37ElS;
-        "neoforge-26.1" = _BdYTMDVa;
-        "neoforge-26.1.1" = _BdYTMDVa;
-        "neoforge-26.1.2" = _BdYTMDVa;
+        "neoforge-26.1" = _T5olLeBT;
+        "neoforge-26.1.1" = _T5olLeBT;
+        "neoforge-26.1.2" = _T5olLeBT;
         "pkg-1.0.0+mc1.20.1" = _WRtppsyl;
         "pkg-1.0.0+mc1.20.2" = _dw2LtBRK;
         "pkg-1.0.0+mc1.20.3" = _iYQEalwv;
@@ -504,7 +553,15 @@ let
         "pkg-2.0.14+tt3.0.x+mc26.2" = _vz2w18Vq;
         "pkg-2.0.14-beta1+tt3.0.x+mc26.4" = _Lvgg3m0Z;
         "pkg-2.0.14+tt3.0.x+mc26.4" = _YlcEZzrQ;
-        "default" = _YlcEZzrQ;
+        "pkg-2.0.15+tt3.0.x+mc26.4" = _Uxb5NQ3V;
+        "pkg-2.0.15+tt3.0.x+mc26.3" = _AtD4Ze5l;
+        "pkg-2.0.15+tt3.0.x+mc26.2" = _DFxcxuoy;
+        "pkg-2.0.15+tt3.0.x+mc26.1.2" = _QZNHy4PZ;
+        "pkg-2.0.16+tt3.0.x+mc26.4" = _AaJB56wS;
+        "pkg-2.0.16+tt3.0.x+mc26.3" = _fJcwwj19;
+        "pkg-2.0.16+tt3.0.x+mc26.2" = _bgXa1tbS;
+        "pkg-2.0.16+tt3.0.x+mc26.1.2" = _T5olLeBT;
+        "default" = _T5olLeBT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tool-trims-mod";

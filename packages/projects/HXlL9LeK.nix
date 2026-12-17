@@ -106,6 +106,11 @@ let
             "file" = "tfmgjs-1.21.1-1.2.8.jar";
             "hash" = "sha512-avRvt2ZQ5L6LiJJkWTkSdUcReQndPu/d2RRvDh1lhxsAWZiyRgxM3eDBXENv0zVjP5c6/ceQ8QHzsfq7fq16VA==";
         };
+        _TqNt3l8m = {
+            "id" = "TqNt3l8m";
+            "file" = "tfmgjs-1.21.1-1.2.9.jar";
+            "hash" = "sha512-x9AMMrR4SqMt9BOoOXiu/MlcaId1rQc7m/LCseKUDcbWq0RBYwi1vzzl9lBzMFGKqqBrTN9QMWOQu3W2M1uXnA==";
+        };
     in {
         "sR6Nf7sr" = _sR6Nf7sr;
         "AGgipSoz" = _AGgipSoz;
@@ -128,9 +133,10 @@ let
         "ZvonrGhX" = _ZvonrGhX;
         "1XhAyrPs" = _1XhAyrPs;
         "8swmtqE6" = _8swmtqE6;
+        "TqNt3l8m" = _TqNt3l8m;
         "forge-1.20.1" = _eydRRf0X;
         "forge-1.19.2" = _pYlvgYl4;
-        "neoforge-1.21.1" = _8swmtqE6;
+        "neoforge-1.21.1" = _TqNt3l8m;
         "pkg-1.20.1-1.0.0" = _sR6Nf7sr;
         "pkg-1.20.1-1.0.1" = _AGgipSoz;
         "pkg-1.20.1-1.0.2" = _1lNEba7c;
@@ -152,7 +158,8 @@ let
         "pkg-1.21.1-1.2.6" = _ZvonrGhX;
         "pkg-1.21.1-1.2.7" = _1XhAyrPs;
         "pkg-1.21.1-1.2.8" = _8swmtqE6;
-        "default" = _8swmtqE6;
+        "pkg-1.21.1-1.2.9" = _TqNt3l8m;
+        "default" = _TqNt3l8m;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kubejs-tfmg";

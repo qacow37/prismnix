@@ -31,6 +31,11 @@ let
             "file" = "dupetrigger-1.0.0-fabric-26.3.jar";
             "hash" = "sha512-dubWEjayaSORzELfSoPFiDYeOZFvHlNvFtGRinV594oVTUbF84MVVe3vut6MeszT1fB3/6UCIzc5mUyVCO8IZg==";
         };
+        _8WFk5MDA = {
+            "id" = "8WFk5MDA";
+            "file" = "dupetrigger-1.0.5-fabric-26.4.jar";
+            "hash" = "sha512-JUimOZHoG3fG2AWFyUooRqswgzXw0V4fjmHJGI6Pv/IdVw6w20R7ZuE8oLsN5+IezMYRISmr1samvNnNE6CYtw==";
+        };
     in {
         "P0wsLqvk" = _P0wsLqvk;
         "iLHPvQNv" = _iLHPvQNv;
@@ -38,18 +43,21 @@ let
         "jsZnUFFo" = _jsZnUFFo;
         "xzQrJWJx" = _xzQrJWJx;
         "jOD2o4qy" = _jOD2o4qy;
+        "8WFk5MDA" = _8WFk5MDA;
         "fabric-1.21.4" = _P0wsLqvk;
         "fabric-26.2" = _xzQrJWJx;
         "fabric-26.1" = _xzQrJWJx;
         "fabric-26.1.1" = _xzQrJWJx;
         "fabric-26.1.2" = _xzQrJWJx;
         "fabric-26.3" = _jOD2o4qy;
+        "fabric-26.4" = _8WFk5MDA;
         "pkg-1.0.0" = _iLHPvQNv;
         "pkg-1.0.1" = _WLWr61db;
         "pkg-1.0.2" = _jsZnUFFo;
         "pkg-1.0.3" = _xzQrJWJx;
         "pkg-1.0.4" = _jOD2o4qy;
-        "default" = _jOD2o4qy;
+        "pkg-1.0.5" = _8WFk5MDA;
+        "default" = _8WFk5MDA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dupetrigger";

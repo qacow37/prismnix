@@ -191,6 +191,16 @@ let
             "file" = "Amplified_Nether_v1.3.0+26.3.zip";
             "hash" = "sha512-jQicSkHfeXwhmIzaCsh0DjXbgtV/P6GpR26keBdkjWOOYQUL8qu1HTlND6ApkrSDLQx4MqwsqZ0Ptz6/cB0Gjg==";
         };
+        _o8wCP8Zr = {
+            "id" = "o8wCP8Zr";
+            "file" = "Amplified_Nether_26.4_v1.3.1+26.4.jar";
+            "hash" = "sha512-sntRtr49i5WnGt+T3JXxjJI/JygEYIptlqgntyT285/8K8jWoNgndUFJm7hgmu2CD21gPSrklYI2QVMjjI3MMg==";
+        };
+        _acjBwoCr = {
+            "id" = "acjBwoCr";
+            "file" = "Amplified_Nether_v1.3.1+26.4.zip";
+            "hash" = "sha512-67nE3YQL8PyFm+TthoqmyqhZLMCVshZ50g3gXGlcD1rXGVoTot4Rrd1clOYcL0RZLvjcM76vMbbFM6TV3bYZ+A==";
+        };
     in {
         "FBqJR2QM" = _FBqJR2QM;
         "sB14azEN" = _sB14azEN;
@@ -230,6 +240,8 @@ let
         "agiByWs3" = _agiByWs3;
         "IYaFP7y8" = _IYaFP7y8;
         "sKKMLxcI" = _sKKMLxcI;
+        "o8wCP8Zr" = _o8wCP8Zr;
+        "acjBwoCr" = _acjBwoCr;
         "fabric-1.19.2" = _sB14azEN;
         "fabric-1.19.3" = _sB14azEN;
         "fabric-1.19" = _sB14azEN;
@@ -260,6 +272,7 @@ let
         "fabric-26.1.2" = _agiByWs3;
         "fabric-26.2" = _agiByWs3;
         "fabric-26.3" = _IYaFP7y8;
+        "fabric-26.4" = _o8wCP8Zr;
         "forge-1.19.2" = _sB14azEN;
         "forge-1.19.3" = _sB14azEN;
         "forge-1.19" = _sB14azEN;
@@ -290,6 +303,7 @@ let
         "forge-26.1.2" = _agiByWs3;
         "forge-26.2" = _agiByWs3;
         "forge-26.3" = _IYaFP7y8;
+        "forge-26.4" = _o8wCP8Zr;
         "quilt-1.19.2" = _sB14azEN;
         "quilt-1.19.3" = _sB14azEN;
         "quilt-1.19" = _sB14azEN;
@@ -320,6 +334,7 @@ let
         "quilt-26.1.2" = _agiByWs3;
         "quilt-26.2" = _agiByWs3;
         "quilt-26.3" = _IYaFP7y8;
+        "quilt-26.4" = _o8wCP8Zr;
         "neoforge-1.20" = _ctnhVAao;
         "neoforge-1.20.1" = _ctnhVAao;
         "neoforge-1.20.2" = _ctnhVAao;
@@ -344,6 +359,7 @@ let
         "neoforge-26.1.2" = _agiByWs3;
         "neoforge-26.2" = _agiByWs3;
         "neoforge-26.3" = _IYaFP7y8;
+        "neoforge-26.4" = _o8wCP8Zr;
         "datapack-1.18.2" = _MOCbVEyb;
         "datapack-1.19" = _FbeBUd1u;
         "datapack-1.19.1" = _FbeBUd1u;
@@ -374,6 +390,7 @@ let
         "datapack-26.1.2" = _xIayvf8F;
         "datapack-26.2" = _xIayvf8F;
         "datapack-26.3" = _sKKMLxcI;
+        "datapack-26.4" = _acjBwoCr;
         "pkg-1.2" = _FBqJR2QM;
         "pkg-1.2.1" = _ouEK2wSc;
         "pkg-1.2.1a" = _DwobyjUi;
@@ -395,7 +412,8 @@ let
         "pkg-1.2.15" = _xIayvf8F;
         "pkg-1.2.16" = _agiByWs3;
         "pkg-1.3.0+26.3" = _sKKMLxcI;
-        "default" = _sKKMLxcI;
+        "pkg-1.3.1+26.4" = _acjBwoCr;
+        "default" = _acjBwoCr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "amplified-nether";

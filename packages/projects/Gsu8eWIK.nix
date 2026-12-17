@@ -96,6 +96,16 @@ let
             "file" = "SilkTouchPlus-1.2.1_26.1-26.2.jar";
             "hash" = "sha512-JK/N4JyOwTvNNG80bhJ3lp0ozec+aF9zwL8cUlzUsCsCZ0GzOQ/YAQtDf1Evx9poIRUTnMdEfemmTwF0l4dndg==";
         };
+        _Wt0W8K95 = {
+            "id" = "Wt0W8K95";
+            "file" = "SilkTouchPlus-1.2.1+26.3.jar";
+            "hash" = "sha512-FNxwF1uNKXHEQqrtp8bljSU3e9YxkOdS8IXquxpgetFdlUYngVaV4HJcp9qu4RT+LiLY1cnixjl83MnapAKQkQ==";
+        };
+        _P66keNbS = {
+            "id" = "P66keNbS";
+            "file" = "SilkTouchPlus-1.2.1+26.4.jar";
+            "hash" = "sha512-BjpzsVIfKOWNQmkkETmxLlhJdIr4I+YSdb6+jUFDjst3+VKzg5Hqxpk4PsP6AfsWidjNuoBZwmx8uExREoLDVg==";
+        };
     in {
         "OEPMid8R" = _OEPMid8R;
         "PXiGnL20" = _PXiGnL20;
@@ -116,6 +126,8 @@ let
         "CckvR3zn" = _CckvR3zn;
         "8rlpnddb" = _8rlpnddb;
         "gSmC4hIA" = _gSmC4hIA;
+        "Wt0W8K95" = _Wt0W8K95;
+        "P66keNbS" = _P66keNbS;
         "fabric-1.20.1" = _r5wypHMV;
         "fabric-1.20" = _r5wypHMV;
         "fabric-1.20.2" = _r5wypHMV;
@@ -139,6 +151,8 @@ let
         "fabric-26.1.1" = _gSmC4hIA;
         "fabric-26.1.2" = _gSmC4hIA;
         "fabric-26.2" = _gSmC4hIA;
+        "fabric-26.3" = _Wt0W8K95;
+        "fabric-26.4" = _P66keNbS;
         "pkg-0.4.2_1.20.1" = _OEPMid8R;
         "pkg-0.4.3_1.20.1" = _PXiGnL20;
         "pkg-0.4.4_1.20-1.20.4" = _r5wypHMV;
@@ -158,7 +172,9 @@ let
         "pkg-1.2.0_1.21.9-1.21.10" = _CckvR3zn;
         "pkg-1.2.1_1.21.11" = _8rlpnddb;
         "pkg-1.2.1_26.1-26.2" = _gSmC4hIA;
-        "default" = _gSmC4hIA;
+        "pkg-1.2.1+26.3" = _Wt0W8K95;
+        "pkg-1.2.1+26.4" = _P66keNbS;
+        "default" = _P66keNbS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silktouch+";

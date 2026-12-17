@@ -176,6 +176,11 @@ let
             "file" = "glowing-torchflower-neoforge-mc26.2-1.4.2.jar";
             "hash" = "sha512-cpgBRTOwmBUf6wJEwpXz4Nk5w3vojsQCKY7D7fq9h/4PFZ6qvGXzL9tj5f60/TdK1qKzO1V4p15m7HlQahYMKg==";
         };
+        _E6SVrVd1 = {
+            "id" = "E6SVrVd1";
+            "file" = "glowing-torchflower-forge-mc1.20.1-1.4.3.jar";
+            "hash" = "sha512-liuYoLahzmcXSLwfi0MAlTzHuSfpP35hb5BXlYdJinTh8YJM0sKLaedylBY6BXIWlava0LpBHQjx9aVVCqPmiQ==";
+        };
     in {
         "c6qkyPIp" = _c6qkyPIp;
         "uCR6wk1h" = _uCR6wk1h;
@@ -212,6 +217,7 @@ let
         "9SXStuTE" = _9SXStuTE;
         "lifkVNq3" = _lifkVNq3;
         "pNHIhhX6" = _pNHIhhX6;
+        "E6SVrVd1" = _E6SVrVd1;
         "fabric-23w07a" = _c6qkyPIp;
         "fabric-1.19.4-pre1" = _c6qkyPIp;
         "fabric-1.19.4-pre2" = _c6qkyPIp;
@@ -299,6 +305,7 @@ let
         "neoforge-1.20.6" = _Gh1lAZR7;
         "neoforge-26.3" = _pNHIhhX6;
         "neoforge-26.4" = _pNHIhhX6;
+        "forge-1.20.1" = _E6SVrVd1;
         "pkg-1.0.0" = _LO8nxDRm;
         "pkg-1.1.0" = _FcoPexO9;
         "pkg-1.2.0" = _2cx5QqiP;
@@ -306,7 +313,8 @@ let
         "pkg-1.4.0" = _HdRCO7UR;
         "pkg-1.4.1" = _Gh1lAZR7;
         "pkg-1.4.2" = _pNHIhhX6;
-        "default" = _pNHIhhX6;
+        "pkg-1.4.3" = _E6SVrVd1;
+        "default" = _E6SVrVd1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glowing-torchflower";

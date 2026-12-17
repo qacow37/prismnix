@@ -81,6 +81,11 @@ let
             "file" = "applied_ammo_box-1.20.1-1.2.5.jar";
             "hash" = "sha512-9/mbTKP6ffALB1DX3LfdkblzQ7xcnyu74fyADxwlCx9bolcQpQ1soKECI2Xephl+1yfy+/IaFYsqhoAYv3uN9A==";
         };
+        _4Ff69mKV = {
+            "id" = "4Ff69mKV";
+            "file" = "applied_ammo_box-1.21.1-1.2.5.jar";
+            "hash" = "sha512-m7eDX2vZSQGM/QaFMZEYx2qgy1CxzdN/R3XmWY7ICwu7JTf+W6IXehm1Ea34mlYvnUxfE05pCP5ykMtv5SWI5g==";
+        };
     in {
         "5sMx8DpR" = _5sMx8DpR;
         "klC2PLr3" = _klC2PLr3;
@@ -98,8 +103,9 @@ let
         "j28CweGv" = _j28CweGv;
         "twqLQ9U3" = _twqLQ9U3;
         "q740Kanb" = _q740Kanb;
+        "4Ff69mKV" = _4Ff69mKV;
         "forge-1.20.1" = _q740Kanb;
-        "neoforge-1.21.1" = _j28CweGv;
+        "neoforge-1.21.1" = _4Ff69mKV;
         "pkg-0.2.0" = _5sMx8DpR;
         "pkg-0.3.0" = _klC2PLr3;
         "pkg-0.3.1" = _RVkTfwmI;
@@ -116,7 +122,8 @@ let
         "pkg-1.21.1-1.2.4" = _j28CweGv;
         "pkg-1.20.1-1.2.4" = _twqLQ9U3;
         "pkg-1.20.1-1.2.5" = _q740Kanb;
-        "default" = _q740Kanb;
+        "pkg-1.21.1-1.2.5" = _4Ff69mKV;
+        "default" = _4Ff69mKV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-applied-ammo-box";

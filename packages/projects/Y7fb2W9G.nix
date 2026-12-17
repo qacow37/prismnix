@@ -131,6 +131,21 @@ let
             "file" = "legendwatch-1.3+26.3.jar";
             "hash" = "sha512-Kwltd/2mSLYX1RY044zl+TbA11yrP/y77olosy3ZS+EAgVtAsTUjD+pUCLFS6Lj5JeLvO5bbjIBCXm7q2vICcA==";
         };
+        _RdFhsPI2 = {
+            "id" = "RdFhsPI2";
+            "file" = "legendwatch-1.3+1.21.11.jar";
+            "hash" = "sha512-3mrBb6nHAntJqieIwrwExQlMnl2s+KCg8gY+FLrEoVng0+OsZ3wKLtBEmQkuJLnhEpOb3tv289kJOfAEs84lpw==";
+        };
+        _Nbu3iQrO = {
+            "id" = "Nbu3iQrO";
+            "file" = "legendwatch-1.3+26.2.jar";
+            "hash" = "sha512-xOyXr1ONxeEr67pT/u+eEHk93PK0XK3yFASUOqitAiDabItRxI6oxf5rEv9J5YjwpRMc45gxJfLLtPCCClHlXw==";
+        };
+        _y7EQsn6v = {
+            "id" = "y7EQsn6v";
+            "file" = "legendwatch-1.3+26.3.jar";
+            "hash" = "sha512-jm81PezW52QWuDvRL15BW/c9vWx2YQMBQ9pSK0SHfgDReGewjgysVxn8tuBjxK1Ko87nFrsmY+whNCVYt9A+4g==";
+        };
     in {
         "7F7viWxJ" = _7F7viWxJ;
         "hYjawdiu" = _hYjawdiu;
@@ -158,12 +173,15 @@ let
         "34CPP82U" = _34CPP82U;
         "8IqeDx1l" = _8IqeDx1l;
         "jsj76PSb" = _jsj76PSb;
-        "fabric-1.21.11" = _34CPP82U;
+        "RdFhsPI2" = _RdFhsPI2;
+        "Nbu3iQrO" = _Nbu3iQrO;
+        "y7EQsn6v" = _y7EQsn6v;
+        "fabric-1.21.11" = _RdFhsPI2;
         "fabric-1.21.8" = _Egu01Oxk;
         "fabric-1.21.10" = _nH1QfLCS;
         "fabric-1.21.9" = _p1Az2nZB;
-        "fabric-26.2" = _8IqeDx1l;
-        "fabric-26.3" = _jsj76PSb;
+        "fabric-26.2" = _Nbu3iQrO;
+        "fabric-26.3" = _y7EQsn6v;
         "pkg-1.1.1+1.21.11" = _7F7viWxJ;
         "pkg-1.1.1+1.21.8" = _hYjawdiu;
         "pkg-1.1.1+1.21.10" = _WK8CDRwd;
@@ -190,7 +208,10 @@ let
         "pkg-1.3+1.21.11" = _34CPP82U;
         "pkg-1.3+26.2" = _8IqeDx1l;
         "pkg-1.3+26.3" = _jsj76PSb;
-        "default" = _jsj76PSb;
+        "pkg-1.4+1.21.11" = _RdFhsPI2;
+        "pkg-1.4+26.2" = _Nbu3iQrO;
+        "pkg-1.4+26.3" = _y7EQsn6v;
+        "default" = _y7EQsn6v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "legendwatch";

@@ -376,6 +376,51 @@ let
             "file" = "PlayerControlpp-v2.0-mc26.3.jar";
             "hash" = "sha512-zCrtI+yfsDSiGexSKmWMZTwbv0LCTLk36or7kBhiSodIFPqR9ocQgHNgQkO/kyxNG2QHYJtRzc2UlrhAS+nBEQ==";
         };
+        _qGJrQhhp = {
+            "id" = "qGJrQhhp";
+            "file" = "PlayerControlpp-v2.1-mc1.21.1.jar";
+            "hash" = "sha512-zL51VSkrgY4i7eC7oC1vNUdaqFO1Fw/yWpF3MreUYfRLVYNNEtpTXBcFAr8URC3H+dxn5rKSBFgwhmckr8xlMQ==";
+        };
+        _zBYzQjkQ = {
+            "id" = "zBYzQjkQ";
+            "file" = "PlayerControlpp-v2.1-mc1.21.4.jar";
+            "hash" = "sha512-20Hp+nzIb3A9SY4wrL9Xswwba2eRqWfbs71T0KCVeBZx8ERvm0pGCP1e/4b69RkHcXEM1B2kisw6B3Vpzz1jNw==";
+        };
+        _BXL61KGl = {
+            "id" = "BXL61KGl";
+            "file" = "PlayerControlpp-v2.1-mc1.21.6.jar";
+            "hash" = "sha512-AO4HGqjm5tKnFR2b4TObm4KWAOp2mzwcqO9cnA8ZFGE1zLx/4agiV48X5ciZBoUJgivibBAo+HoME8vpaU2XSQ==";
+        };
+        _vyGFf0jc = {
+            "id" = "vyGFf0jc";
+            "file" = "PlayerControlpp-v2.1-mc1.21.8.jar";
+            "hash" = "sha512-oVCNS0q7gbJy4Sa07/Er0XVrkAH/LQWK4pdk46nwlCwDuP2dGhl30sLp/hhmh7Tcey3udAxYmYUOru3WJF/QUg==";
+        };
+        _OnWm1TQS = {
+            "id" = "OnWm1TQS";
+            "file" = "PlayerControlpp-v2.1-mc1.21.10.jar";
+            "hash" = "sha512-L2Wk0Awut58S1RlKgqtW2mVDbGzT2rOAH/lgA1u8d5GHXaopuBn1/LK/RN5LL6CPgcs+ZsABaR1pP+d/3Yv4RQ==";
+        };
+        _5SibuUZU = {
+            "id" = "5SibuUZU";
+            "file" = "PlayerControlpp-v2.1-mc1.21.11.jar";
+            "hash" = "sha512-+87KtGbMxAT0JMs3lWVZGW1kRVeVDAUvEAgJUVIpi4O57N+Z06FCYv4IfFZmLSoh37sB4N7yj3efBcuTKHS/5A==";
+        };
+        _G7EeR4fT = {
+            "id" = "G7EeR4fT";
+            "file" = "PlayerControlpp-v2.1-mc26.1.2.jar";
+            "hash" = "sha512-Ex3yY3jyicTXE9NCC4DNTZx4tC14dACwA0+v51R1SIGFSrPUiKigIIVwVHKG0X8Nx4OVTn4bDAC6vDxPn/I0tQ==";
+        };
+        _bQ3XD9iA = {
+            "id" = "bQ3XD9iA";
+            "file" = "PlayerControlpp-v2.1-mc26.2.jar";
+            "hash" = "sha512-d0elnPsprCFViEEhHK27gizTmElmlO9FGwUeHgKFFX3eEGGwqaGFsbVqjpWO76Wr/TW7F0gFoVSnUERbue7diw==";
+        };
+        _6CsWowT0 = {
+            "id" = "6CsWowT0";
+            "file" = "PlayerControlpp-v2.1-mc26.3.jar";
+            "hash" = "sha512-217fSrygSCaiililyAPUarBXr4um/lzrCJ44nwGT/QaFnyFdueJHhaA7Qo5A1efxkjcVjTawfLx+bwsRMkgM2Q==";
+        };
     in {
         "DZlcORhY" = _DZlcORhY;
         "WLmlnERJ" = _WLmlnERJ;
@@ -452,19 +497,28 @@ let
         "OblvR8nx" = _OblvR8nx;
         "LCJAz0um" = _LCJAz0um;
         "jU71rWX1" = _jU71rWX1;
-        "fabric-1.21.11" = _fJ207skH;
-        "fabric-26.1" = _OblvR8nx;
-        "fabric-26.1.1" = _OblvR8nx;
-        "fabric-26.1.2" = _OblvR8nx;
-        "fabric-1.21.8" = _Oi0jq2yi;
-        "fabric-1.21.4" = _r5bW9Vct;
-        "fabric-1.21.1" = _We4OK0sG;
-        "fabric-1.21" = _We4OK0sG;
-        "fabric-26.2" = _LCJAz0um;
-        "fabric-1.21.6" = _biFFfqPN;
-        "fabric-1.21.7" = _biFFfqPN;
-        "fabric-1.21.10" = _eP11tLwI;
-        "fabric-26.3" = _jU71rWX1;
+        "qGJrQhhp" = _qGJrQhhp;
+        "zBYzQjkQ" = _zBYzQjkQ;
+        "BXL61KGl" = _BXL61KGl;
+        "vyGFf0jc" = _vyGFf0jc;
+        "OnWm1TQS" = _OnWm1TQS;
+        "5SibuUZU" = _5SibuUZU;
+        "G7EeR4fT" = _G7EeR4fT;
+        "bQ3XD9iA" = _bQ3XD9iA;
+        "6CsWowT0" = _6CsWowT0;
+        "fabric-1.21.11" = _5SibuUZU;
+        "fabric-26.1" = _G7EeR4fT;
+        "fabric-26.1.1" = _G7EeR4fT;
+        "fabric-26.1.2" = _G7EeR4fT;
+        "fabric-1.21.8" = _vyGFf0jc;
+        "fabric-1.21.4" = _zBYzQjkQ;
+        "fabric-1.21.1" = _qGJrQhhp;
+        "fabric-1.21" = _qGJrQhhp;
+        "fabric-26.2" = _bQ3XD9iA;
+        "fabric-1.21.6" = _BXL61KGl;
+        "fabric-1.21.7" = _BXL61KGl;
+        "fabric-1.21.10" = _OnWm1TQS;
+        "fabric-26.3" = _6CsWowT0;
         "pkg-1.3" = _DEIfYKEI;
         "pkg-1.4" = _nAOkxewl;
         "pkg-1.5" = _2WOe8lFg;
@@ -476,7 +530,8 @@ let
         "pkg-1.9" = _IlkIVLNk;
         "pkg-2.0" = _28eHEU2d;
         "pkg-2.0-fix1" = _jU71rWX1;
-        "default" = _jU71rWX1;
+        "pkg-2.1" = _6CsWowT0;
+        "default" = _6CsWowT0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "playercontrol-plus-plus";

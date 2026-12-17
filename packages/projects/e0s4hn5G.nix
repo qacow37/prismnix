@@ -46,6 +46,21 @@ let
             "file" = "third_person_death_effect-2.0.0-1.jar";
             "hash" = "sha512-WcJOZSOElT7CHjOz3RH/kZfCMbQ2y6+Nt9QGrkrGQCnzRxihyw/b5VkuHZTcChnBVyMHHlFcuntyrq8lvrsRug==";
         };
+        _aMqIoO2T = {
+            "id" = "aMqIoO2T";
+            "file" = "third_person_death_effect-2.0.1.jar";
+            "hash" = "sha512-KtWgJ9gguM0urdxJXixMRlZRGwbl1zCIegapxkRnjjqu624ociVNkNrLe68CA+aa82Sfp/45R2CbLPX5DRfi7g==";
+        };
+        _LRSNC8eQ = {
+            "id" = "LRSNC8eQ";
+            "file" = "third_person_death_effect-2.0.1.jar";
+            "hash" = "sha512-63U6SHAH7Ga0XJUDp9nOG6ACn5Hhzdo8ZoGcq+b/++HJ7/L/kFfFgU2xBUetLMZc4MYQH6hNjhlW2Q1ahLg+Ug==";
+        };
+        _q9OMu5kb = {
+            "id" = "q9OMu5kb";
+            "file" = "third_person_death_effect-2.0.1-1.jar";
+            "hash" = "sha512-muPkhazks/o2enAATciUXQkwBxvGrWD5p10F8HeBq4uR/kdzyxnTYoRl9yCoejidSg0NLr8K5wdkO38gFEAQMA==";
+        };
     in {
         "VNJikAkQ" = _VNJikAkQ;
         "zkui2LMF" = _zkui2LMF;
@@ -56,15 +71,20 @@ let
         "jK0MSEl6" = _jK0MSEl6;
         "rpoqsSNC" = _rpoqsSNC;
         "srQIQEoE" = _srQIQEoE;
-        "forge-1.20.1" = _KhcAsxW6;
-        "neoforge-1.21.1" = _jK0MSEl6;
-        "neoforge-26.3" = _srQIQEoE;
+        "aMqIoO2T" = _aMqIoO2T;
+        "LRSNC8eQ" = _LRSNC8eQ;
+        "q9OMu5kb" = _q9OMu5kb;
+        "forge-1.20.1" = _LRSNC8eQ;
+        "neoforge-1.21.1" = _aMqIoO2T;
+        "neoforge-26.3" = _q9OMu5kb;
         "pkg-1.0.0" = _zkui2LMF;
         "pkg-1.0.1" = _zxuE1Ccv;
         "pkg-1.0.2" = _DOjcgypm;
         "pkg-2.0.0" = _rpoqsSNC;
         "pkg-2.0.0-1" = _srQIQEoE;
-        "default" = _srQIQEoE;
+        "pkg-2.0.1" = _LRSNC8eQ;
+        "pkg-2.0.1-1" = _q9OMu5kb;
+        "default" = _q9OMu5kb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "third-person-death-effect";

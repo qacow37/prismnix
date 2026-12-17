@@ -1226,6 +1226,16 @@ let
             "file" = "better_client-neoforge-1.12.2.jar";
             "hash" = "sha512-imSeE9AapBs6rifK2Em4zol7flS+hDv6f6LhNaroJvMqK0ZTzUu12rFag4oQL+KVtmX/Ymx3SS/g6Ey0RylQZw==";
         };
+        _B4FCx37G = {
+            "id" = "B4FCx37G";
+            "file" = "better_client-12.1.5.jar";
+            "hash" = "sha512-6Df4lS1/2pKgjgMpqctpmjAI+JqTD8WJesqTjFY1eQ/LBKMQZljEb2JsLsochn5ym/p5Jcp13OYpWLAJAmud1w==";
+        };
+        _WolFcyMb = {
+            "id" = "WolFcyMb";
+            "file" = "better_client-12.1.5.jar";
+            "hash" = "sha512-3wz/NXRdkj4E/up4sjXA78p9qv7WQSM5xk4ewTJCg0+mR4P+D9rMRdbEJUeQVaP7KkL+/bunWfrayBydFs977A==";
+        };
     in {
         "Yxegxk7B" = _Yxegxk7B;
         "ocRgVzO9" = _ocRgVzO9;
@@ -1472,6 +1482,8 @@ let
         "FxC9BhUW" = _FxC9BhUW;
         "VNYNIXhj" = _VNYNIXhj;
         "lod59XSS" = _lod59XSS;
+        "B4FCx37G" = _B4FCx37G;
+        "WolFcyMb" = _WolFcyMb;
         "neoforge-1.21.1" = _lod59XSS;
         "neoforge-1.21.5" = _3jEaf9Qp;
         "neoforge-1.21.6" = _WUd9qlUD;
@@ -1485,7 +1497,7 @@ let
         "neoforge-26.1.2" = _FxC9BhUW;
         "neoforge-26.2" = _xnMPbpm6;
         "neoforge-26.3" = _c389cepD;
-        "neoforge-26.4" = _bDj0G1Bi;
+        "neoforge-26.4" = _WolFcyMb;
         "fabric-1.21.1" = _VNYNIXhj;
         "fabric-1.21.5" = _aaKTz4ax;
         "fabric-1.21.6" = _aVc3lyUu;
@@ -1499,7 +1511,7 @@ let
         "fabric-26.1.2" = _jRkd3rQ1;
         "fabric-26.2" = _SEvCKJ2i;
         "fabric-26.3" = _nIRBmD5c;
-        "fabric-26.4" = _bAT4Lbkr;
+        "fabric-26.4" = _B4FCx37G;
         "pkg-1.0.0+neoforge" = _Yxegxk7B;
         "pkg-1.0.0+fabric" = _ocRgVzO9;
         "pkg-1.0.1+neoforge" = _MKKNEind;
@@ -1743,7 +1755,9 @@ let
         "pkg-9.7.0+neoforge" = _FxC9BhUW;
         "pkg-1.12.2+fabric" = _VNYNIXhj;
         "pkg-1.12.2+neoforge" = _lod59XSS;
-        "default" = _lod59XSS;
+        "pkg-12.1.5+fabric" = _B4FCx37G;
+        "pkg-12.1.5+neoforge" = _WolFcyMb;
+        "default" = _WolFcyMb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-client-enc";

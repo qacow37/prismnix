@@ -146,6 +146,26 @@ let
             "file" = "visual-villager-trade-edit-1.0.0.0-fabric26.4.jar";
             "hash" = "sha512-loY0oDEZ1enVeyHjcp6gO2ILEDJUPcN2gKKiN+6eA1c8tIGm2DWVSuYPl0at6P3wDvuU4pTzKbf4kdaC1wnzdw==";
         };
+        _wK4EZ0nZ = {
+            "id" = "wK4EZ0nZ";
+            "file" = "treasureenchant-2.2.0.0-forge-1.20.1.jar";
+            "hash" = "sha512-nr6/4JGSgZTz5vJ9uwJAin6jTLkHQ/CkAO42v6zeUmTExGHoUBUu/mk0Cy0tX+xGhhrjxfpvdLGT4/DyXJ2cNQ==";
+        };
+        _iwogNK5e = {
+            "id" = "iwogNK5e";
+            "file" = "treasureenchant-2.2.0.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-4HzTCZTklbvP0J8ey63u34Tv3wZ3dcPZjpZES1ShiZV9dV09p3pQKFcL+7z0J2dtevPrACsnSYgYi3ESRDMUOA==";
+        };
+        _CfJSR2Ai = {
+            "id" = "CfJSR2Ai";
+            "file" = "visual_villager_trade_edit-1.1.0.0-neoforge1.21.11.jar";
+            "hash" = "sha512-59MSPtYugqY6Lju4QrO9rHiXCshsuu+REUwX3M7QQZKiLVKdXCXlA3gbcT04jMVS7MWp5oNpOU+a76c4DfzxWQ==";
+        };
+        _jN9CHAar = {
+            "id" = "jN9CHAar";
+            "file" = "visual_villager_trade_edit-1.1.0.0-neoforge26.1.2.jar";
+            "hash" = "sha512-aCOMz03WweQw1aaUCnxKaU87/2ObSllxrX2Q/3Ja/LwP3voq7ImQ6Rbgy/CVin1blNIeVXYqE+u0XHaeFO6S+A==";
+        };
     in {
         "Zf5okBJz" = _Zf5okBJz;
         "3eBMoBSv" = _3eBMoBSv;
@@ -176,7 +196,11 @@ let
         "qP8VmPKK" = _qP8VmPKK;
         "PzA2aK3A" = _PzA2aK3A;
         "Y6SqclzI" = _Y6SqclzI;
-        "forge-1.20.1" = _HiTyCoWC;
+        "wK4EZ0nZ" = _wK4EZ0nZ;
+        "iwogNK5e" = _iwogNK5e;
+        "CfJSR2Ai" = _CfJSR2Ai;
+        "jN9CHAar" = _jN9CHAar;
+        "forge-1.20.1" = _wK4EZ0nZ;
         "fabric-1.20.1" = _iosSb2cp;
         "fabric-1.21.1" = _RVeg6eY9;
         "fabric-1.21.11" = _wtlbFSr1;
@@ -186,8 +210,8 @@ let
         "fabric-26.2" = _qP8VmPKK;
         "fabric-26.3" = _PzA2aK3A;
         "fabric-26.4-pre-1" = _Y6SqclzI;
-        "neoforge-1.21.1" = _R1zk2iXa;
-        "neoforge-1.21.11" = _aax9Hm4g;
+        "neoforge-1.21.1" = _iwogNK5e;
+        "neoforge-1.21.11" = _CfJSR2Ai;
         "neoforge-1.21.2" = _bvMqdVMB;
         "neoforge-1.21.3" = _bvMqdVMB;
         "neoforge-1.21.4" = _jOqhq9CQ;
@@ -197,9 +221,9 @@ let
         "neoforge-1.21.8" = _YfC1ib88;
         "neoforge-1.21.9" = _npEnwLOn;
         "neoforge-1.21.10" = _npEnwLOn;
-        "neoforge-26.1" = _EwZaQaqn;
-        "neoforge-26.1.1" = _EwZaQaqn;
-        "neoforge-26.1.2" = _EwZaQaqn;
+        "neoforge-26.1" = _jN9CHAar;
+        "neoforge-26.1.1" = _jN9CHAar;
+        "neoforge-26.1.2" = _jN9CHAar;
         "neoforge-26.2" = _Z4MBfKwD;
         "neoforge-26.3" = _zxTLeCpH;
         "pkg-2.0.1-forge-1.20.1" = _Zf5okBJz;
@@ -228,7 +252,11 @@ let
         "pkg-1.0.0.0-fabric26.2" = _qP8VmPKK;
         "pkg-1.0.0.0-fabric26.3" = _PzA2aK3A;
         "pkg-1.0.0.0-fabric26.4" = _Y6SqclzI;
-        "default" = _Y6SqclzI;
+        "pkg-2.2.0.0-forge-1.20.1" = _wK4EZ0nZ;
+        "pkg-2.2.0.0-neoforge-1.21.1" = _iwogNK5e;
+        "pkg-1.1.0.0-neoforge1.21.11" = _CfJSR2Ai;
+        "pkg-1.1.0.0-neoforge26.1.2" = _jN9CHAar;
+        "default" = _jN9CHAar;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "visual-villager-trade-edit";

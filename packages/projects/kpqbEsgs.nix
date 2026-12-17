@@ -56,6 +56,11 @@ let
             "file" = "ItzRealMe Edit 26.3.zip";
             "hash" = "sha512-AZ88B81z6y8RowfUjK82IgpLuDJASnaTGI+BOBy1PnoG7vYDlw3SP6BCNADZayDwQ6UaQG1e8QfuTuuzrdxnpQ==";
         };
+        _VPMD8ZPv = {
+            "id" = "VPMD8ZPv";
+            "file" = "ItzRealMe Edit 26.4.zip";
+            "hash" = "sha512-ByXS9YGqC8+uh/8fIm3uazq22UR+qmJXuJlbv2M84e34rPjLagQlVBd0KDMwgFyCO+hQ+eiNOAqMaRzm4ackFA==";
+        };
     in {
         "gB1p9YhF" = _gB1p9YhF;
         "Vyef3eM8" = _Vyef3eM8;
@@ -68,6 +73,7 @@ let
         "IULA0peI" = _IULA0peI;
         "ezM7u0Fb" = _ezM7u0Fb;
         "asHyBOt0" = _asHyBOt0;
+        "VPMD8ZPv" = _VPMD8ZPv;
         "minecraft-1.19" = _gB1p9YhF;
         "minecraft-1.19.1" = _gB1p9YhF;
         "minecraft-1.19.2" = _gB1p9YhF;
@@ -95,10 +101,12 @@ let
         "minecraft-26.1.2" = _IULA0peI;
         "minecraft-26.2" = _ezM7u0Fb;
         "minecraft-26.3" = _asHyBOt0;
+        "minecraft-26.4" = _VPMD8ZPv;
         "pkg-1.0" = _IULA0peI;
         "pkg-26.2" = _ezM7u0Fb;
         "pkg-26.3" = _asHyBOt0;
-        "default" = _asHyBOt0;
+        "pkg-26.4" = _VPMD8ZPv;
+        "default" = _VPMD8ZPv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "itzrealme-edit";

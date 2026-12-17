@@ -46,6 +46,11 @@ let
             "file" = "fishingbot-1.2.8.jar";
             "hash" = "sha512-4n14zZNrZ6+m6yqcv79z2LJAyde6geTenGMVwA2oL7oKfftUXn7ZgazKJLw7YXXrOEKsyG0Ntl+RARQPW/fQ1A==";
         };
+        _oNN1w981 = {
+            "id" = "oNN1w981";
+            "file" = "fishingbot-1.2.9.jar";
+            "hash" = "sha512-vtmhn+yAgqk8MnIzM95O1SBEl6QyvNcotTKSYknrXu1HPL5e31Mi9BaqHerqdywRBfDzx79Vkaj2VrubTeQCtA==";
+        };
     in {
         "xrVSYR3l" = _xrVSYR3l;
         "Kbd6wRIC" = _Kbd6wRIC;
@@ -56,6 +61,7 @@ let
         "kWkY0HGa" = _kWkY0HGa;
         "gwMkh9t0" = _gwMkh9t0;
         "FbAHXUdF" = _FbAHXUdF;
+        "oNN1w981" = _oNN1w981;
         "fabric-1.21.10" = _xrVSYR3l;
         "fabric-1.21.11" = _EdYbw96k;
         "fabric-26.1" = _h5rrXrCn;
@@ -63,6 +69,7 @@ let
         "fabric-26.1.2" = _h5rrXrCn;
         "fabric-26.2" = _gwMkh9t0;
         "fabric-26.3" = _FbAHXUdF;
+        "fabric-26.4" = _oNN1w981;
         "pkg-1.0.4" = _xrVSYR3l;
         "pkg-1.0.5" = _Kbd6wRIC;
         "pkg-1.1" = _zCVEYgOz;
@@ -72,7 +79,8 @@ let
         "pkg-1.2.0" = _kWkY0HGa;
         "pkg-1.2.7" = _gwMkh9t0;
         "pkg-1.2.8" = _FbAHXUdF;
-        "default" = _FbAHXUdF;
+        "pkg-1.2.9" = _oNN1w981;
+        "default" = _oNN1w981;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fishingbot";

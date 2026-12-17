@@ -231,6 +231,26 @@ let
             "file" = "shroomcraft-v26.3.1-mc26.3.x+fabric.jar";
             "hash" = "sha512-YkE8Ztim18NntSQ5SpyZR7RW20WY0IYr1/BA4u4h8dTCzzuKVgUmcFCxr1Ije0CbkzNTft1nWMkAl/aR6lMBVw==";
         };
+        _KlFbtrUT = {
+            "id" = "KlFbtrUT";
+            "file" = "shroomcraft-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-fCHRHjlYDyeHd4YUqILAhHhCFvVoYpM/MhdAw8eT4GaqjlRU2MKBbku5cbBeqbgylxgNb1i41a0i7r7BMT90ZA==";
+        };
+        _rAPe0R9g = {
+            "id" = "rAPe0R9g";
+            "file" = "shroomcraft-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-PyQsQEPUwHBUG/j8mCXwDL9RALvTRIHiBXOf7rI9SyjTA32h9NTCZ/baCfa7lx62bTxVBAfl9Yxk/FEYhAL6Cw==";
+        };
+        _xvV4H90J = {
+            "id" = "xvV4H90J";
+            "file" = "shroomcraft-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-u1jPbAGFIHdA8rkZeMhqTV4zTYTtPTu8WD1Af2H1B871G4tV60Np3+XCM73ltbdDCpbFwDub7V3zp4aySAd91Q==";
+        };
+        _JNU8qDhf = {
+            "id" = "JNU8qDhf";
+            "file" = "shroomcraft-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-2rITSVo028LnnuyjLi9/S3jUDcTEI177de1QcFI+VXA2d1pd2gFlMc+gLv5a5bX+a/AYMA4rsoMAHreU/43ONA==";
+        };
     in {
         "91v60Neg" = _91v60Neg;
         "F5x8Zx4n" = _F5x8Zx4n;
@@ -278,6 +298,10 @@ let
         "ePVni6gb" = _ePVni6gb;
         "OJInu1my" = _OJInu1my;
         "nZ2Vynwd" = _nZ2Vynwd;
+        "KlFbtrUT" = _KlFbtrUT;
+        "rAPe0R9g" = _rAPe0R9g;
+        "xvV4H90J" = _xvV4H90J;
+        "JNU8qDhf" = _JNU8qDhf;
         "fabric-1.21.10" = _SOA8ojHt;
         "fabric-1.21.3" = _xajpQDWm;
         "fabric-1.21.4" = _ewfu8lJy;
@@ -290,6 +314,7 @@ let
         "fabric-1.21.1" = _x4p99Vi2;
         "fabric-26.2" = _l5psk3GD;
         "fabric-26.3" = _nZ2Vynwd;
+        "fabric-26.4" = _JNU8qDhf;
         "neoforge-1.21.10" = _zB5qadPo;
         "neoforge-1.21.3" = _ZEgavBcC;
         "neoforge-1.21.5" = _CXNvwMxo;
@@ -302,6 +327,7 @@ let
         "neoforge-1.21.1" = _fbsq8GCO;
         "neoforge-26.2" = _cWUDXyrS;
         "neoforge-26.3" = _OJInu1my;
+        "neoforge-26.4" = _xvV4H90J;
         "pkg-21.10.0" = _F5x8Zx4n;
         "pkg-v21.3.0-1.21.3-Fabric" = _z9FIz63H;
         "pkg-v21.3.0-1.21.3-NeoForge" = _Z0K5wnwP;
@@ -335,7 +361,9 @@ let
         "pkg-26.2.2" = _l5psk3GD;
         "pkg-26.3.0" = _ePVni6gb;
         "pkg-26.3.1" = _nZ2Vynwd;
-        "default" = _nZ2Vynwd;
+        "pkg-26.4.0" = _rAPe0R9g;
+        "pkg-26.4.1" = _JNU8qDhf;
+        "default" = _JNU8qDhf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shroomcraft";

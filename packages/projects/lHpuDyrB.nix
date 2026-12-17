@@ -26,19 +26,26 @@ let
             "file" = "true-feral-addon-1.1.0.jar";
             "hash" = "sha512-3HvKpSCumIvVJ4Z6ZdEc5XX0Op6z6Xrs/TH7kR0Cveo7gOkxYcCqi9rYp4+MtCKzyGNpk8AqqZoy/koZNFE9ow==";
         };
+        _fYnjq6DO = {
+            "id" = "fYnjq6DO";
+            "file" = "true-feral-addon-2.0.0.jar";
+            "hash" = "sha512-Nf0LvRwYscufEXxLyldRfg1dOUlbsoB09CjpTRQNlMrTXhZ6WYg8RTLBsC7wOZJe5P/xqfOiKLcHYKLO0nb6Bw==";
+        };
     in {
         "ddbu43Lz" = _ddbu43Lz;
         "WfvvQSAY" = _WfvvQSAY;
         "NakNAUdr" = _NakNAUdr;
         "ifIMTNDz" = _ifIMTNDz;
         "ouScerv7" = _ouScerv7;
-        "fabric-1.20.1" = _ouScerv7;
+        "fYnjq6DO" = _fYnjq6DO;
+        "fabric-1.20.1" = _fYnjq6DO;
         "pkg-1.0.0" = _ddbu43Lz;
         "pkg-1.0.1" = _WfvvQSAY;
         "pkg-1.0.2" = _NakNAUdr;
         "pkg-1.0.3" = _ifIMTNDz;
         "pkg-1.1" = _ouScerv7;
-        "default" = _ouScerv7;
+        "pkg-2.0.0" = _fYnjq6DO;
+        "default" = _fYnjq6DO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ssc-true-feral-addon";

@@ -131,6 +131,46 @@ let
             "file" = "villager-lock-fabric-26.1-1.3.0.jar";
             "hash" = "sha512-ugKZxURhyOI1OhgZxV4p8qfcD5uYxJPnSB8vYLmWVG9rQ3L/uQHr8bZwOdCpYkNcHYxw2yJFFbXpZtFHNiCglg==";
         };
+        _h6M7h9J6 = {
+            "id" = "h6M7h9J6";
+            "file" = "villager-lock-fabric-26.4-1.4.0.jar";
+            "hash" = "sha512-XxBEWBpNSCYKBBx1bkFRTadkNRRdrQ2VCgHQG1d5EjGrew759M6y2FviDIGnknqM4VTHxqILYNyj0+0Ch6L7DA==";
+        };
+        _mb4N98T3 = {
+            "id" = "mb4N98T3";
+            "file" = "villager-lock-fabric-26.1-1.4.0.jar";
+            "hash" = "sha512-CZHu/rixVqspBgbrI/gx3M0HXHN9B9Sfx0WnyXLWP9VLkRO2sMS+PUVU7ceglBJZZfivTDWoappBRyQkGHdIHA==";
+        };
+        _8JGwdVBu = {
+            "id" = "8JGwdVBu";
+            "file" = "villager-lock-fabric-26.3-1.4.0.jar";
+            "hash" = "sha512-tvP7GCJpIJL8G1pn+9qJk2BlerIcZdJupvOX3uxj3j780RhZ+tLE6WkGkbTaTBPpLIGVTSV0ElpBExnrHDUyTQ==";
+        };
+        _WY6ARp69 = {
+            "id" = "WY6ARp69";
+            "file" = "villager-lock-fabric-26.2-1.4.0.jar";
+            "hash" = "sha512-TRjslvdWiWSI5Cb4DbUHuhsa1EA52mY771uMAgdPUYLyjoT6ymBnIukBgncoK5NgnpFJgnw6K3am+R5FczrYhw==";
+        };
+        _KTyGafN2 = {
+            "id" = "KTyGafN2";
+            "file" = "villager-lock-neoforge-26.4-1.4.0.jar";
+            "hash" = "sha512-kGrZju00PlpvT8JRBmIoRDAIua6TdLxFx0QM9fC0v0Fvvxyr96UjZ/e7lIFTXbjjDxlmAg4AAQDuT9j8dZDSSg==";
+        };
+        _6YWde0J1 = {
+            "id" = "6YWde0J1";
+            "file" = "villager-lock-neoforge-26.2-1.4.0.jar";
+            "hash" = "sha512-45RhuA3dWQ8JetKv1cp22xdnLdDN14+LO5sLUGdA4ZqZJdErJXMsoWBfxFbzYzuF88TsIswaREfGdG551k7AgQ==";
+        };
+        _dwpcDqt4 = {
+            "id" = "dwpcDqt4";
+            "file" = "villager-lock-neoforge-26.3-1.4.0.jar";
+            "hash" = "sha512-r18g8u4aRByymmlDf++9ItYvscFSaKfArLXv/sRySmJFXuaw+vWiqW35Mf5E+IcXuC42kq5EBYwz8VVs/5+xrw==";
+        };
+        _ctm7qPdi = {
+            "id" = "ctm7qPdi";
+            "file" = "villager-lock-neoforge-26.1-1.4.0.jar";
+            "hash" = "sha512-f9N1ofQ/w0iNAYLBxlrNdM/7nQQ2mTs3TA+y3ai+/vRmNRb62WaksNRKzXwXZ+dn/FhgsJogU9n9Jp5zOOXHzw==";
+        };
     in {
         "1ELXGteB" = _1ELXGteB;
         "RcMB78Dl" = _RcMB78Dl;
@@ -158,17 +198,27 @@ let
         "GAew73Go" = _GAew73Go;
         "HWpglHCw" = _HWpglHCw;
         "94qcEy9r" = _94qcEy9r;
+        "h6M7h9J6" = _h6M7h9J6;
+        "mb4N98T3" = _mb4N98T3;
+        "8JGwdVBu" = _8JGwdVBu;
+        "WY6ARp69" = _WY6ARp69;
+        "KTyGafN2" = _KTyGafN2;
+        "6YWde0J1" = _6YWde0J1;
+        "dwpcDqt4" = _dwpcDqt4;
+        "ctm7qPdi" = _ctm7qPdi;
         "fabric-1.21.11" = _1ELXGteB;
-        "fabric-26.1" = _94qcEy9r;
-        "fabric-26.1.1" = _94qcEy9r;
-        "fabric-26.1.2" = _94qcEy9r;
-        "fabric-26.2" = _n4yqiLqD;
-        "fabric-26.3" = _HWpglHCw;
-        "neoforge-26.2" = _Z3GXUr8T;
-        "neoforge-26.3" = _GAew73Go;
-        "neoforge-26.1" = _s2kKSVZC;
-        "neoforge-26.1.1" = _s2kKSVZC;
-        "neoforge-26.1.2" = _s2kKSVZC;
+        "fabric-26.1" = _mb4N98T3;
+        "fabric-26.1.1" = _mb4N98T3;
+        "fabric-26.1.2" = _mb4N98T3;
+        "fabric-26.2" = _WY6ARp69;
+        "fabric-26.3" = _8JGwdVBu;
+        "fabric-26.4" = _h6M7h9J6;
+        "neoforge-26.2" = _6YWde0J1;
+        "neoforge-26.3" = _dwpcDqt4;
+        "neoforge-26.1" = _ctm7qPdi;
+        "neoforge-26.1.1" = _ctm7qPdi;
+        "neoforge-26.1.2" = _ctm7qPdi;
+        "neoforge-26.4" = _KTyGafN2;
         "pkg-v1.0.0+1.21.11" = _1ELXGteB;
         "pkg-v1.0.1+26.1" = _RcMB78Dl;
         "pkg-v1.0.1+26.2" = _H4yc3TGB;
@@ -184,7 +234,11 @@ let
         "pkg-v1.3.0+26.1" = _94qcEy9r;
         "pkg-v1.3.0+26.2" = _n4yqiLqD;
         "pkg-v1.3.0+26.3" = _HWpglHCw;
-        "default" = _94qcEy9r;
+        "pkg-v1.4.0+26.4" = _KTyGafN2;
+        "pkg-v1.4.0+26.1" = _ctm7qPdi;
+        "pkg-v1.4.0+26.3" = _dwpcDqt4;
+        "pkg-v1.4.0+26.2" = _6YWde0J1;
+        "default" = _ctm7qPdi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villagerlock";

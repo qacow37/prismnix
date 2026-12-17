@@ -1546,6 +1546,11 @@ let
             "file" = "integratedterminals-26.4-neoforge-1.7.0-1158.jar";
             "hash" = "sha512-3F4h8U7uJHlTwc8TiLv8yJzWjYZN0zHA0r52P/stQbXLZr5ufjQmcPIBp4eeW1H1iuEC+uSsdeOCc+L9qed+lg==";
         };
+        _w7EnjUwk = {
+            "id" = "w7EnjUwk";
+            "file" = "integratedterminals-1.21.1-neoforge-1.11.4-1161.jar";
+            "hash" = "sha512-ptcOdg/M7JuMTZDppjOnpbOV/9hmCjY9cvK50Qgd8ucIbkNZdtJj8SYhYe/wQ9AmEKR+4YhWUSuHIEOQeokUNw==";
+        };
     in {
         "ZHFPHLDw" = _ZHFPHLDw;
         "I6s5UbRW" = _I6s5UbRW;
@@ -1856,6 +1861,7 @@ let
         "RZ9uFln2" = _RZ9uFln2;
         "DpMxb8s1" = _DpMxb8s1;
         "4GKLbbce" = _4GKLbbce;
+        "w7EnjUwk" = _w7EnjUwk;
         "forge-1.18.2" = _IBQpAttK;
         "forge-1.19" = _rD380a2t;
         "forge-1.19.2" = _OucDz2J3;
@@ -1864,7 +1870,7 @@ let
         "forge-1.20.1" = _HDH6bDFB;
         "neoforge-1.20.4" = _ppaulrbH;
         "neoforge-1.21" = _sqLb5rKE;
-        "neoforge-1.21.1" = _DpMxb8s1;
+        "neoforge-1.21.1" = _w7EnjUwk;
         "neoforge-1.21.4" = _fMBXXVYB;
         "neoforge-1.21.8" = _quIemGpB;
         "neoforge-1.21.10" = _QtDqGHti;
@@ -2183,7 +2189,8 @@ let
         "pkg-26.4-1.7.0-1157" = _RZ9uFln2;
         "pkg-1.21.1-1.11.4" = _DpMxb8s1;
         "pkg-26.4-1.7.0-1158" = _4GKLbbce;
-        "default" = _4GKLbbce;
+        "pkg-1.21.1-1.11.4-1161" = _w7EnjUwk;
+        "default" = _w7EnjUwk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-terminals";

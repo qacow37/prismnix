@@ -16,10 +16,16 @@ let
             "file" = "Custom Totems!.zip";
             "hash" = "sha512-z5vbUP5WqYP9HlMyZUk6hrrzCO00+/oMcX0U2N9C+ntxR7cjQbXqNZ6dgSR9uvcbF6YACNlOWktWiPJ8Aab52g==";
         };
+        _oJtQ2Wo8 = {
+            "id" = "oJtQ2Wo8";
+            "file" = "Custom Totems!.zip";
+            "hash" = "sha512-h5yPSwJasVTeQvexC7hjBE+9U3r6T6AZeHa4+56S5l5p1ElMeFaB2IvNmx2qcsgU9FjGo4eZk9JHrJPoyyas7g==";
+        };
     in {
         "rsqq3S9t" = _rsqq3S9t;
         "GLGkBfeq" = _GLGkBfeq;
         "KAA86ksg" = _KAA86ksg;
+        "oJtQ2Wo8" = _oJtQ2Wo8;
         "minecraft-1.21.2" = _KAA86ksg;
         "minecraft-1.21.3" = _KAA86ksg;
         "minecraft-1.21.4" = _KAA86ksg;
@@ -82,12 +88,18 @@ let
         "minecraft-24w45a" = _KAA86ksg;
         "minecraft-24w46a" = _KAA86ksg;
         "minecraft-1.21.9" = _KAA86ksg;
-        "minecraft-1.21.10" = _KAA86ksg;
-        "minecraft-1.21.11" = _KAA86ksg;
-        "minecraft-26.1" = _KAA86ksg;
+        "minecraft-1.21.10" = _oJtQ2Wo8;
+        "minecraft-1.21.11" = _oJtQ2Wo8;
+        "minecraft-26.1" = _oJtQ2Wo8;
+        "minecraft-26.1.2" = _oJtQ2Wo8;
+        "minecraft-26.1.1" = _oJtQ2Wo8;
+        "minecraft-26.2" = _oJtQ2Wo8;
+        "minecraft-26.3" = _oJtQ2Wo8;
+        "minecraft-26.4" = _oJtQ2Wo8;
         "pkg-1" = _rsqq3S9t;
         "pkg-1.0" = _KAA86ksg;
-        "default" = _KAA86ksg;
+        "pkg-1.1.0" = _oJtQ2Wo8;
+        "default" = _oJtQ2Wo8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-totems";

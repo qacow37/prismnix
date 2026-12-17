@@ -761,6 +761,11 @@ let
             "file" = "epic-fight-20.15.2-mc1.20.1-forge.jar";
             "hash" = "sha512-Hf3x5hpvqfLY+A7SVjYPHrRoTRSsC4IYmzKS2cbRQeCtV4V59YUBUqQ8uTpiYkGdQ7+E2vMemu/4GQ51/6DDbw==";
         };
+        _1NvjO1Rz = {
+            "id" = "1NvjO1Rz";
+            "file" = "epic-fight-20.15.3-mc1.20.1-forge.jar";
+            "hash" = "sha512-NkI1lreLNkHlAEIB6lohihtvzOU64GOT8AR1VwwBh2h+JMFu65cyqlXGtVLxy0fy2IZVPJMGdTtlZXFEjx+EnQ==";
+        };
     in {
         "gDDYyt4W" = _gDDYyt4W;
         "othKAsCK" = _othKAsCK;
@@ -914,6 +919,7 @@ let
         "7L8xLZgb" = _7L8xLZgb;
         "3YRxef6J" = _3YRxef6J;
         "HzEXjhNn" = _HzEXjhNn;
+        "1NvjO1Rz" = _1NvjO1Rz;
         "forge-1.12.2" = _gDDYyt4W;
         "forge-1.14.4" = _othKAsCK;
         "forge-1.16.4" = _zQ4A2BRR;
@@ -921,7 +927,7 @@ let
         "forge-1.17.1" = _euZdWfop;
         "forge-1.18.2" = _6SuH0tnY;
         "forge-1.19.2" = _UICaPHaU;
-        "forge-1.20.1" = _HzEXjhNn;
+        "forge-1.20.1" = _1NvjO1Rz;
         "forge-1.20" = _5RBRsoVd;
         "forge-1.20.2" = _5RBRsoVd;
         "forge-1.20.3" = _5RBRsoVd;
@@ -1081,7 +1087,8 @@ let
         "pkg-20.15.0-mc1.20.1-forge" = _7L8xLZgb;
         "pkg-20.15.1-mc1.20.1-forge" = _3YRxef6J;
         "pkg-20.15.2-mc1.20.1-forge" = _HzEXjhNn;
-        "default" = _HzEXjhNn;
+        "pkg-20.15.3-mc1.20.1-forge" = _1NvjO1Rz;
+        "default" = _1NvjO1Rz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "epic-fight";

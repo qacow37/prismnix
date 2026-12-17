@@ -121,6 +121,11 @@ let
             "file" = "NovaCraft V1.6 (1.7.10).jar";
             "hash" = "sha512-DeQrjUDIQEnnoC1CEj1zA2SAi7IQ+4sPgXuib2q30hcnEeC7mqFo/7Wt9Yl4dqpJK+fce9wFY5GYBaB/pR9eVQ==";
         };
+        _dMAwIla7 = {
+            "id" = "dMAwIla7";
+            "file" = "NovaCraft V1.6.1 (1.7.10).jar";
+            "hash" = "sha512-Q2FGkT3GrN03h39OttG4/qyz9yxJz51FDYM+pgjzTsh7WRDFksMNpP+CbOYu5BBPg9RJCVnPgoqOo1Ev9/yTOQ==";
+        };
     in {
         "YDrtoiEs" = _YDrtoiEs;
         "Jyf62ebg" = _Jyf62ebg;
@@ -146,7 +151,8 @@ let
         "IyptJQnq" = _IyptJQnq;
         "38cplZpW" = _38cplZpW;
         "RFLptby9" = _RFLptby9;
-        "forge-1.7.10" = _RFLptby9;
+        "dMAwIla7" = _dMAwIla7;
+        "forge-1.7.10" = _dMAwIla7;
         "pkg-1.0" = _YDrtoiEs;
         "pkg-1.0.1" = _Jyf62ebg;
         "pkg-1.0.2" = _Mm4ZuZHX;
@@ -171,7 +177,8 @@ let
         "pkg-1.5.0" = _IyptJQnq;
         "pkg-1.5.1" = _38cplZpW;
         "pkg-V1.6" = _RFLptby9;
-        "default" = _RFLptby9;
+        "pkg-V1.6.1" = _dMAwIla7;
+        "default" = _dMAwIla7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "novacraft";

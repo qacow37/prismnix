@@ -76,6 +76,16 @@ let
             "file" = "giant_plane_wreck-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-eSXQBq3OhMxGl44j50Ug/ltDXSooxS7t6FRVWCYY5z6dkQeD18pIOuk4VHUbsMZ8PrfBJr1sCBcQ1+E1hsJR/g==";
         };
+        _HXApPYIq = {
+            "id" = "HXApPYIq";
+            "file" = "giant_plane_wreck-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-hb3bLs2sI9P01t7Lqusux8AjsdxAnElKtgtsPbEIB+Zm9eY/hqMVrghLBOzr77GCJtq4O9e1ZsS4DtwOZxoKfA==";
+        };
+        _QXxsaiRm = {
+            "id" = "QXxsaiRm";
+            "file" = "giant_plane_wreck-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-BOsZuKe0CDQpQjLce4gka7ZSBvBJnFu/1bjpq+OVYbAUVGndL6Njb7uIDwv8g11Cff5eEWxl3PlbD5Qcd0GRBQ==";
+        };
     in {
         "NMgLrfWl" = _NMgLrfWl;
         "H73YbUKL" = _H73YbUKL;
@@ -92,6 +102,8 @@ let
         "5DjKMBSb" = _5DjKMBSb;
         "hUTiTXCd" = _hUTiTXCd;
         "WZq0Y1Oq" = _WZq0Y1Oq;
+        "HXApPYIq" = _HXApPYIq;
+        "QXxsaiRm" = _QXxsaiRm;
         "fabric-1.20.1" = _NMgLrfWl;
         "fabric-1.21.8" = _39cLapS1;
         "fabric-1.21.9" = _39cLapS1;
@@ -101,6 +113,7 @@ let
         "fabric-26.1.2" = _NglpivYo;
         "fabric-26.2" = _7YIRdFYd;
         "fabric-26.3" = _hUTiTXCd;
+        "fabric-26.4" = _HXApPYIq;
         "forge-1.19.2" = _H73YbUKL;
         "forge-1.20.1" = _a2aCDD25;
         "neoforge-1.21.1" = _1SypSWi6;
@@ -110,8 +123,9 @@ let
         "neoforge-26.1.2" = _EDsjFRM3;
         "neoforge-26.2" = _5DjKMBSb;
         "neoforge-26.3" = _WZq0Y1Oq;
-        "pkg-1.0.0" = _WZq0Y1Oq;
-        "default" = _WZq0Y1Oq;
+        "neoforge-26.4" = _QXxsaiRm;
+        "pkg-1.0.0" = _QXxsaiRm;
+        "default" = _QXxsaiRm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "giant-plane-wreck";

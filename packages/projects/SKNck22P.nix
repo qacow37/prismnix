@@ -311,6 +311,11 @@ let
             "file" = "O.F.Device-neoforge-26.4-16.0.0.jar";
             "hash" = "sha512-3wDgd02MXBhqmmDU45ctZ2w+lz5HDzHjry/vmCD3w4viJ12Y4YyfSYfOjyZrRZpLj//2Q5fbYpUp7JiFYE9QVg==";
         };
+        _ZYaFxALN = {
+            "id" = "ZYaFxALN";
+            "file" = "O.F.Device-forge-26.4-16.0.0.jar";
+            "hash" = "sha512-wFcCirbfPuPo8U4oWqSzDFcuykWsq8Qcbh55r71VIII4hcfpMQKep2gtulAf/wra2FoJmy+40XlVIVzPF2pRQA==";
+        };
     in {
         "N39Ev6Zg" = _N39Ev6Zg;
         "NrHdF0VQ" = _NrHdF0VQ;
@@ -374,6 +379,7 @@ let
         "C4y0eItg" = _C4y0eItg;
         "CFZec723" = _CFZec723;
         "ITPjR9Rx" = _ITPjR9Rx;
+        "ZYaFxALN" = _ZYaFxALN;
         "forge-1.16.5" = _D28xP7Rg;
         "forge-1.18.2" = _UyU6cEF3;
         "forge-1.20.2" = _teYFpv8o;
@@ -398,6 +404,7 @@ let
         "forge-26.1.2" = _WUZVuGY5;
         "forge-26.2" = _MWyALByl;
         "forge-26.3" = _K4l6kPyK;
+        "forge-26.4" = _ZYaFxALN;
         "neoforge-1.20.4" = _nt5HVcWt;
         "neoforge-1.20.6" = _leRgbPPS;
         "neoforge-1.21" = _dCbX210J;
@@ -478,7 +485,8 @@ let
         "pkg-15.0.1-neoforge" = _C4y0eItg;
         "pkg-15.0.2-neoforge" = _CFZec723;
         "pkg-16.0.0-neoforge" = _ITPjR9Rx;
-        "default" = _ITPjR9Rx;
+        "pkg-16.0.0-forge" = _ZYaFxALN;
+        "default" = _ZYaFxALN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "o-f-device";

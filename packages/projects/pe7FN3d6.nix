@@ -31,6 +31,36 @@ let
             "file" = "takesapillage-1.1.0-1.20.1-forge.jar";
             "hash" = "sha512-8Dbw8eb+nZUh6RyrXn3XIYxSPKNYwf56lAl7pzG//hPm0S5Yxo+4KNv8ojU2g2xcAIm/i3Mbr3hbLsZMpQryfA==";
         };
+        _69tMXL2H = {
+            "id" = "69tMXL2H";
+            "file" = "takesapillage-1.1.0-1.21.1-fabric.jar";
+            "hash" = "sha512-oTovxoc8fClJPS+loFZdNwnxzSPkPevkXaiROy2LTfl+ymSEHQOM2/eifCvpr3IhK6L6XXFC8ofqgGxdH6u5NQ==";
+        };
+        _6Wvydj0i = {
+            "id" = "6Wvydj0i";
+            "file" = "takesapillage-1.1.0-1.21.1-forge.jar";
+            "hash" = "sha512-OmILymWgWVlpyT2x3Lu8IxPmU47SJE8tQOn6JTjrIkWYGPk4/dRo3X3BZ4Rd4mWGiFXLuSfkpDlJo5e50FonEw==";
+        };
+        _JHHF8F55 = {
+            "id" = "JHHF8F55";
+            "file" = "takesapillage-1.1.0-1.21.1-neoforge.jar";
+            "hash" = "sha512-G0r/zIH4Oqa633mvbpSvjAAv/XbIxJmbxfrOI8ZaSfIJvz221KCqiAVUz/e9fEUN9hNfcyPFsAk5JRDcMEQKlw==";
+        };
+        _yaVC4eD6 = {
+            "id" = "yaVC4eD6";
+            "file" = "takesapillage-1.1.0-1.21.11-fabric.jar";
+            "hash" = "sha512-iknidDPpqUdw+kvyd0nnTEKf5UBKwDDN5p9ZTHmsK85EwSgFIwFnHGJOVlfKY7MX1ntEKaoyywdqlB/KMG67ZQ==";
+        };
+        _dHpnECHe = {
+            "id" = "dHpnECHe";
+            "file" = "takesapillage-1.1.0-1.21.11-forge.jar";
+            "hash" = "sha512-jFJCeBRPumjPBjPyPcwrC+R5eK2eF/2d4wzroHSxf1lkkk1d4ZfsKrzm2s9PNKpgYF0VsdkKu+SysjGyb0ZVEA==";
+        };
+        _Oyzkm915 = {
+            "id" = "Oyzkm915";
+            "file" = "takesapillage-1.1.0-1.21.11-neoforge.jar";
+            "hash" = "sha512-v8gp9nHmWan5/niqzD7S1tfMNyjd+TM0/w2VYwEHmp/h57qL47efn2pIAYZXZFX8i+WIjioQdymaLOqA/cTeTw==";
+        };
     in {
         "Q5WyJ07R" = _Q5WyJ07R;
         "b6kuXjMH" = _b6kuXjMH;
@@ -38,15 +68,27 @@ let
         "unxodajn" = _unxodajn;
         "es9yrvkj" = _es9yrvkj;
         "CP5PKNYp" = _CP5PKNYp;
+        "69tMXL2H" = _69tMXL2H;
+        "6Wvydj0i" = _6Wvydj0i;
+        "JHHF8F55" = _JHHF8F55;
+        "yaVC4eD6" = _yaVC4eD6;
+        "dHpnECHe" = _dHpnECHe;
+        "Oyzkm915" = _Oyzkm915;
         "forge-1.16.5" = _Q5WyJ07R;
         "forge-1.18.2" = _b6kuXjMH;
         "forge-1.19.2" = _Hm11vzRw;
         "forge-1.20" = _unxodajn;
         "forge-1.20.1" = _CP5PKNYp;
+        "forge-1.21.1" = _6Wvydj0i;
+        "forge-1.21.11" = _dHpnECHe;
         "fabric-1.20.1" = _es9yrvkj;
+        "fabric-1.21.1" = _69tMXL2H;
+        "fabric-1.21.11" = _yaVC4eD6;
+        "neoforge-1.21.1" = _JHHF8F55;
+        "neoforge-1.21.11" = _Oyzkm915;
         "pkg-1.0.3" = _unxodajn;
-        "pkg-1.1.0" = _CP5PKNYp;
-        "default" = _CP5PKNYp;
+        "pkg-1.1.0" = _Oyzkm915;
+        "default" = _Oyzkm915;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "it-takes-a-pillage";

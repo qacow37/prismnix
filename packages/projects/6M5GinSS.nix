@@ -91,6 +91,11 @@ let
             "file" = "kindred-1.4.2.jar";
             "hash" = "sha512-BQ3O3hAj0fl/T1c6gP2XRp8jhj7LuMiwEr/EPAT3j9zybFZ54+OwjfaIyreNUECp++BnnYLQN+zSjWDo5ynyug==";
         };
+        _beWSBxlK = {
+            "id" = "beWSBxlK";
+            "file" = "kindred-1.4.3.jar";
+            "hash" = "sha512-D8nmE08fAqcZhdsFlqnH8ImYwfTz09tLVWndE85GkpMG77/riQWCghnVVaJ4bqBKmOJ4InWv+o8AfzwFjef6+g==";
+        };
     in {
         "Kppd0Eqz" = _Kppd0Eqz;
         "geRKZKDj" = _geRKZKDj;
@@ -110,7 +115,8 @@ let
         "vad1x7ew" = _vad1x7ew;
         "NBHWSsSy" = _NBHWSsSy;
         "fg7B9SPv" = _fg7B9SPv;
-        "neoforge-1.21.1" = _NBHWSsSy;
+        "beWSBxlK" = _beWSBxlK;
+        "neoforge-1.21.1" = _beWSBxlK;
         "forge-1.20.1" = _fg7B9SPv;
         "pkg-1.0.0" = _Kppd0Eqz;
         "pkg-1.0.2" = _geRKZKDj;
@@ -129,7 +135,8 @@ let
         "pkg-1.21.1-1.4.1" = _vad1x7ew;
         "pkg-1.21.1-1.4.2" = _NBHWSsSy;
         "pkg-1.20.1-1.4.2" = _fg7B9SPv;
-        "default" = _fg7B9SPv;
+        "pkg-1.21.1-1.4.3" = _beWSBxlK;
+        "default" = _beWSBxlK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kindred";

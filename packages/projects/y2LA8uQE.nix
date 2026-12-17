@@ -111,6 +111,11 @@ let
             "file" = "directgpu-1.0.25-neoforge-1.21.1.jar";
             "hash" = "sha512-CB5esXziDKr+WV3QvaMho76Q1vlmyM0ujbu0JZ1EhkMUo5kVS2YMUIP8UBc712Pbx6/EykPcJ61dEzFbH/xMAg==";
         };
+        _UyfTetRK = {
+            "id" = "UyfTetRK";
+            "file" = "directgpu-1.0.26-neoforge-1.21.1.jar";
+            "hash" = "sha512-p1N+yIm2OCX58Gqb87wh+/g9USch0JHkDIgKN19Uu3Li2jMtW+KRjPq6qRYbA7oFxcXv4Rff5yEbBPFewmiGnQ==";
+        };
     in {
         "wZYD0QBF" = _wZYD0QBF;
         "Ttd9dHFa" = _Ttd9dHFa;
@@ -134,9 +139,10 @@ let
         "zsBkPErG" = _zsBkPErG;
         "kxl9oeha" = _kxl9oeha;
         "CFRJ0qJr" = _CFRJ0qJr;
+        "UyfTetRK" = _UyfTetRK;
         "forge-1.20.1" = _QixUSztf;
         "fabric-1.20.1" = _nP03XJdx;
-        "neoforge-1.21.1" = _CFRJ0qJr;
+        "neoforge-1.21.1" = _UyfTetRK;
         "pkg-1.0.0" = _wZYD0QBF;
         "pkg-1.0.1" = _Ttd9dHFa;
         "pkg-1.0.2" = _jHkzZTs5;
@@ -159,7 +165,8 @@ let
         "pkg-1.0.23-neoforge-1.21.1" = _zsBkPErG;
         "pkg-1.0.24-neoforge-1.21.1" = _kxl9oeha;
         "pkg-1.0.25-neoforge-1.21.1" = _CFRJ0qJr;
-        "default" = _CFRJ0qJr;
+        "pkg-1.0.26-neoforge-1.21.1" = _UyfTetRK;
+        "default" = _UyfTetRK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ccdirectgpu-mod";

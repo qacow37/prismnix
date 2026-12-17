@@ -3221,6 +3221,11 @@ let
             "file" = "seasonhud-fabric-26.3-2.0.12.jar";
             "hash" = "sha512-6uNr0miGazeVy2nMQ+WSJeuF4x2d8+L+0NTk0Y4Wj/CjGYiKm9W2lwqemALv7h3iMgJ/qMnZo8zCCwgrVd5M4w==";
         };
+        _Ur6jYwTD = {
+            "id" = "Ur6jYwTD";
+            "file" = "seasonhud-fabric-26.4-2.0.12.jar";
+            "hash" = "sha512-DYigt2zRCczMZzMHfI4UHMA0QL4vw4Rfpbxw8un11nZ3hPqjHbngjf3jyUz2A6ZSkmH/8oyk+spChLX4w6FqZg==";
+        };
     in {
         "wmj2dzLV" = _wmj2dzLV;
         "sOqwxAoV" = _sOqwxAoV;
@@ -3866,6 +3871,7 @@ let
         "RYSTgczu" = _RYSTgczu;
         "FBKMxOFh" = _FBKMxOFh;
         "u1zIoJnk" = _u1zIoJnk;
+        "Ur6jYwTD" = _Ur6jYwTD;
         "fabric-1.19.2" = _u8v3pkQ2;
         "fabric-1.19.4" = _u8v3pkQ2;
         "fabric-1.20" = _TyzlwPNx;
@@ -3895,6 +3901,7 @@ let
         "fabric-26.1.2" = _RYSTgczu;
         "fabric-26.2" = _FBKMxOFh;
         "fabric-26.3" = _u1zIoJnk;
+        "fabric-26.4" = _Ur6jYwTD;
         "pkg-1.0.0" = _wmj2dzLV;
         "pkg-1.19.2-1.1.0" = _sOqwxAoV;
         "pkg-1.19.2-1.5.0" = _ROU2Iw1G;
@@ -4534,7 +4541,8 @@ let
         "pkg-26.1.2-2.0.12" = _RYSTgczu;
         "pkg-26.2-2.0.12" = _FBKMxOFh;
         "pkg-26.3-2.0.12" = _u1zIoJnk;
-        "default" = _u1zIoJnk;
+        "pkg-26.4-2.0.12" = _Ur6jYwTD;
+        "default" = _Ur6jYwTD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seasonhud-fabric";

@@ -181,6 +181,16 @@ let
             "file" = "scannable-MC1.21.1-fabric-1.8.1+a7f6831.jar";
             "hash" = "sha512-11ixvc7ysXuaaAqDb0rLUUtU6rLghQUG1sxzj+1YxM5XDSPhrl+L8eSsfTdsu2F/rHzV7Wc4ylw4KoIQOE2ieg==";
         };
+        _TfOrtx2p = {
+            "id" = "TfOrtx2p";
+            "file" = "scannable-MC26.2-fabric-1.8.1+997bfae.jar";
+            "hash" = "sha512-AZLEjlKQ3mmmD/AJSPAWimUF80r8dhgAGLeXoajyZYLaX9xTBy/wVyiuV1vgbT2zobbdcXPtNZBqsQ3BTOqpRw==";
+        };
+        _ucRNpgPv = {
+            "id" = "ucRNpgPv";
+            "file" = "scannable-MC26.2-neoforge-1.8.1+997bfae.jar";
+            "hash" = "sha512-CyklPvxDtNqXbEfP6kfWyGbklrNXG6U2fOKLYrkVYrPLEg7OAMM233UR3HQ11H0lxYjClpENenispDrpmJ2ejw==";
+        };
     in {
         "XOchvIwK" = _XOchvIwK;
         "beV7tvTq" = _beV7tvTq;
@@ -218,6 +228,8 @@ let
         "pHz3H1C2" = _pHz3H1C2;
         "UkovcbSL" = _UkovcbSL;
         "vvNhW36n" = _vvNhW36n;
+        "TfOrtx2p" = _TfOrtx2p;
+        "ucRNpgPv" = _ucRNpgPv;
         "fabric-1.18.2" = _XOchvIwK;
         "fabric-1.19" = _FnFEuW2c;
         "fabric-1.19.3" = _izL4JdnV;
@@ -228,6 +240,7 @@ let
         "fabric-1.20.4" = _GfYH2LRK;
         "fabric-1.21.1" = _vvNhW36n;
         "fabric-1.21.11" = _vHHi9MOb;
+        "fabric-26.2" = _TfOrtx2p;
         "forge-1.18.2" = _beV7tvTq;
         "forge-1.19" = _FYTXCxz4;
         "forge-1.19.2" = _UByPW55W;
@@ -239,6 +252,7 @@ let
         "neoforge-1.20.4" = _uprusuEf;
         "neoforge-1.21.1" = _UkovcbSL;
         "neoforge-1.21.11" = _pHz3H1C2;
+        "neoforge-26.2" = _ucRNpgPv;
         "pkg-MC1.18.2-fabric-1.7.7" = _XOchvIwK;
         "pkg-MC1.18.2-forge-1.7.6" = _beV7tvTq;
         "pkg-MC1.19-fabric-1.7.7" = _FnFEuW2c;
@@ -273,7 +287,9 @@ let
         "pkg-MC1.21.11-neoforge-1.8.0" = _pHz3H1C2;
         "pkg-MC1.21.1-neoforge-1.8.1" = _UkovcbSL;
         "pkg-MC1.21.1-fabric-1.8.1" = _vvNhW36n;
-        "default" = _vvNhW36n;
+        "pkg-MC26.2-fabric-1.8.1" = _TfOrtx2p;
+        "pkg-MC26.2-neoforge-1.8.1" = _ucRNpgPv;
+        "default" = _ucRNpgPv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scannable";

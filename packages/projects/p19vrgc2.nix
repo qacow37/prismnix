@@ -9516,6 +9516,36 @@ let
             "file" = "fusion-1.3.17.1-neoforge-mc26.2.jar";
             "hash" = "sha512-9vClHoR1ZBo1NxG6mr7pghB+UWDyg+yracB5KeKN4P8Speac6MEaAeVrSnXeaCzvO6tahllHm/pX49X1ysRa+g==";
         };
+        _XAoAluaW = {
+            "id" = "XAoAluaW";
+            "file" = "fusion-1.3.17.1-forge-mc26.3.jar";
+            "hash" = "sha512-wRHVJ/IBEanQOK/Fx2lkEgpVTxnMZP+y686yXXMaVueKFTi9GbGawVeGClHsEVia2WVMnosw+DbuTH6alD0/rA==";
+        };
+        _FbVfE6eV = {
+            "id" = "FbVfE6eV";
+            "file" = "fusion-1.3.17.1-forge-mc26.4.jar";
+            "hash" = "sha512-Q0sQVDY6dMAPm3SXOHWwOFi2b+PZ+5d4eztyG9XWOTzm8nfxyDh0DdYBCzOJzCvFLpVdVxHBlj9b+0Ehf68zHg==";
+        };
+        _R5rvvuc9 = {
+            "id" = "R5rvvuc9";
+            "file" = "fusion-1.3.17.1-fabric-mc26.3.jar";
+            "hash" = "sha512-MulY2iaickVhRy2emHUMJbKF/2KZZk4+KTNKPtckAKI4HCg76/JXojHtsQPKjiRDu5nuvjuzLsTOy8dd9REs2g==";
+        };
+        _Uil4TkEH = {
+            "id" = "Uil4TkEH";
+            "file" = "fusion-1.3.17.2-fabric-mc26.4.jar";
+            "hash" = "sha512-c/hL+5F5EwePWKTj4rPfZKfotRQgS3J9u6GTCHxVmqHzmYTAmhKGUUeL1kytDUbsQ4/IMNB1gWz6J2MJFkkwjA==";
+        };
+        _rI73UMmV = {
+            "id" = "rI73UMmV";
+            "file" = "fusion-1.3.17.1-neoforge-mc26.3.jar";
+            "hash" = "sha512-bX0z/eRkJ/rTsCbv17qk9llOwV2zvCrL7V4Esp49xlbiY/BKIhMNkJ/qjvTjcpWjbt1ECjgw+fhsIqUZtb29fQ==";
+        };
+        _3bazTSe8 = {
+            "id" = "3bazTSe8";
+            "file" = "fusion-1.3.17.1-neoforge-mc26.4.jar";
+            "hash" = "sha512-BLZz2Q2ukGXZ6Vzdh3rIhJClnJLdL/hGblt5/Fktn9vaL/24Xd0MLSkOxIz1YeplFugAMdHz/gJ5UWPOs5IUuA==";
+        };
     in {
         "TybX8KN2" = _TybX8KN2;
         "N7HkwXST" = _N7HkwXST;
@@ -11420,6 +11450,12 @@ let
         "QBNjLLFo" = _QBNjLLFo;
         "HlcAm2bE" = _HlcAm2bE;
         "3spQsQWb" = _3spQsQWb;
+        "XAoAluaW" = _XAoAluaW;
+        "FbVfE6eV" = _FbVfE6eV;
+        "R5rvvuc9" = _R5rvvuc9;
+        "Uil4TkEH" = _Uil4TkEH;
+        "rI73UMmV" = _rI73UMmV;
+        "3bazTSe8" = _3bazTSe8;
         "forge-1.12" = _aIGcl8Yk;
         "forge-1.12.1" = _aIGcl8Yk;
         "forge-1.12.2" = _aIGcl8Yk;
@@ -11470,8 +11506,8 @@ let
         "forge-26.1.1" = _mb19Ugv5;
         "forge-26.1.2" = _mb19Ugv5;
         "forge-26.2" = _XhQsOk2B;
-        "forge-26.3" = _tGDpUHSI;
-        "forge-26.4" = _HPTACVjw;
+        "forge-26.3" = _XAoAluaW;
+        "forge-26.4" = _FbVfE6eV;
         "fabric-1.18" = _8gItjGWX;
         "fabric-1.18.1" = _8gItjGWX;
         "fabric-1.18.2" = _8gItjGWX;
@@ -11500,8 +11536,8 @@ let
         "fabric-26.1.1" = _tDEL0BZf;
         "fabric-26.1.2" = _tDEL0BZf;
         "fabric-26.2" = _QBNjLLFo;
-        "fabric-26.3" = _AQIJsRwM;
-        "fabric-26.4" = _HJpmsg2z;
+        "fabric-26.3" = _R5rvvuc9;
+        "fabric-26.4" = _Uil4TkEH;
         "neoforge-1.12" = _XfxNygT7;
         "neoforge-1.12.1" = _XfxNygT7;
         "neoforge-1.12.2" = _XfxNygT7;
@@ -11552,8 +11588,8 @@ let
         "neoforge-26.1.1" = _HlcAm2bE;
         "neoforge-26.1.2" = _HlcAm2bE;
         "neoforge-26.2" = _3spQsQWb;
-        "neoforge-26.3" = _fcAKqulp;
-        "neoforge-26.4" = _cOgaHiXd;
+        "neoforge-26.3" = _rI73UMmV;
+        "neoforge-26.4" = _3bazTSe8;
         "quilt-1.18" = _8gItjGWX;
         "quilt-1.18.1" = _8gItjGWX;
         "quilt-1.18.2" = _8gItjGWX;
@@ -11582,8 +11618,8 @@ let
         "quilt-26.1.1" = _tDEL0BZf;
         "quilt-26.1.2" = _tDEL0BZf;
         "quilt-26.2" = _QBNjLLFo;
-        "quilt-26.3" = _AQIJsRwM;
-        "quilt-26.4" = _HJpmsg2z;
+        "quilt-26.3" = _R5rvvuc9;
+        "quilt-26.4" = _Uil4TkEH;
         "pkg-1.0.0-forge-mc1.12" = _TybX8KN2;
         "pkg-1.0.0-forge-mc1.14" = _N7HkwXST;
         "pkg-1.0.0-forge-mc1.15" = _gDfkFpgV;
@@ -13484,7 +13520,13 @@ let
         "pkg-1.3.17.1-fabric-mc26.2" = _QBNjLLFo;
         "pkg-1.3.17.1-neoforge-mc26.1" = _HlcAm2bE;
         "pkg-1.3.17.1-neoforge-mc26.2" = _3spQsQWb;
-        "default" = _3spQsQWb;
+        "pkg-1.3.17.1-forge-mc26.3" = _XAoAluaW;
+        "pkg-1.3.17.1-forge-mc26.4" = _FbVfE6eV;
+        "pkg-1.3.17.1-fabric-mc26.3" = _R5rvvuc9;
+        "pkg-1.3.17.2-fabric-mc26.4" = _Uil4TkEH;
+        "pkg-1.3.17.1-neoforge-mc26.3" = _rI73UMmV;
+        "pkg-1.3.17.1-neoforge-mc26.4" = _3bazTSe8;
+        "default" = _3bazTSe8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fusion-connected-textures";

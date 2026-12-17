@@ -51,6 +51,11 @@ let
             "file" = "easyenchant-1.1.2+26.3.jar";
             "hash" = "sha512-bQt85MpDd+rT7UP6y8fU6cr6KcXog8mzSyA7Y1E665odQSIN/8e1+HH3Q3yeR563eHABmt9ElYXFyKGbP1WjnQ==";
         };
+        _cGhAnmA8 = {
+            "id" = "cGhAnmA8";
+            "file" = "easyenchant-1.1.3+26.4.jar";
+            "hash" = "sha512-QJtNVl3tRFC/gaz5aIBAQ1ujewfcgGnNNDkZlwxntzdCyG5EYI7rkTl6L5ukvVgog03Pb/xNsWkKkG8qYuKn4A==";
+        };
     in {
         "aRzDe9LS" = _aRzDe9LS;
         "IXYqeu1g" = _IXYqeu1g;
@@ -62,6 +67,7 @@ let
         "NC1qnenp" = _NC1qnenp;
         "LrgcrQW4" = _LrgcrQW4;
         "9PEHIlgb" = _9PEHIlgb;
+        "cGhAnmA8" = _cGhAnmA8;
         "fabric-1.21.4" = _aRzDe9LS;
         "fabric-1.21.5" = _IXYqeu1g;
         "fabric-1.21.6" = _yrwwKakp;
@@ -75,6 +81,7 @@ let
         "fabric-26.1.2" = _n5tlpzH3;
         "fabric-26.2" = _LrgcrQW4;
         "fabric-26.3" = _9PEHIlgb;
+        "fabric-26.4" = _cGhAnmA8;
         "pkg-1.0.0+1.21.4" = _aRzDe9LS;
         "pkg-1.0.0+1.21.5" = _IXYqeu1g;
         "pkg-1.0.0+1.21.8" = _yrwwKakp;
@@ -85,7 +92,8 @@ let
         "pkg-1.1.1+26.2" = _NC1qnenp;
         "pkg-1.1.2+26.2" = _LrgcrQW4;
         "pkg-1.1.2+26.3" = _9PEHIlgb;
-        "default" = _9PEHIlgb;
+        "pkg-1.1.3+26.4" = _cGhAnmA8;
+        "default" = _cGhAnmA8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-enchant";
