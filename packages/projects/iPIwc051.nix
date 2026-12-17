@@ -81,6 +81,11 @@ let
             "file" = "buffedsculkcatalysts-fabric-mc1.19-1.1.3.jar";
             "hash" = "sha512-WO66mMQTyoNy5tjomHPSPvfS0Q2Ie8vJutve+2T0Ciyx6nqyfGkjg/u1wfLpJISSWFiNsDqQESsHH852hqW1Vg==";
         };
+        _eTtg0HXY = {
+            "id" = "eTtg0HXY";
+            "file" = "buffedsculkcatalysts-forge-mc1.20.1-1.1.4.jar";
+            "hash" = "sha512-JMS3vswIrGq14KIf7o2k6RwqGXnhxX8R0kRWrusDzZ9VwPp47ZrZbEqqraSDPltQv0nfLMAv7c5u/JDag3XASA==";
+        };
     in {
         "2slwCSme" = _2slwCSme;
         "NXtoOsh9" = _NXtoOsh9;
@@ -98,6 +103,7 @@ let
         "1CtuVe2X" = _1CtuVe2X;
         "52akj5jD" = _52akj5jD;
         "ybeUA0mY" = _ybeUA0mY;
+        "eTtg0HXY" = _eTtg0HXY;
         "fabric-1.19.1" = _ybeUA0mY;
         "fabric-1.19.2" = _ybeUA0mY;
         "fabric-1.19.3" = _ybeUA0mY;
@@ -168,12 +174,14 @@ let
         "neoforge-1.21.11" = _GgkEbxqu;
         "neoforge-26.3" = _91Sbgnzw;
         "neoforge-26.4" = _xJfScpbd;
+        "forge-1.20.1" = _eTtg0HXY;
         "pkg-1.0.0" = _2slwCSme;
         "pkg-1.1.0" = _oL1hRv8Q;
         "pkg-1.1.1" = _fRFIk4i5;
         "pkg-1.1.2" = _bHeTE3TQ;
         "pkg-1.1.3" = _ybeUA0mY;
-        "default" = _ybeUA0mY;
+        "pkg-1.1.4" = _eTtg0HXY;
+        "default" = _eTtg0HXY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "buffedsculkcatalysts";

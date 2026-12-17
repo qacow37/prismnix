@@ -151,6 +151,11 @@ let
             "file" = "integratedmekanism-1.21.1-neoforge-1.2.0.jar";
             "hash" = "sha512-To7vsAIRReDn/13vFFdKkw0SLwsvb1K7MLHas9BZ/6Gc+fL5LDKuWOyWBDB/BOxyTbZeeuXY3sRP4tNqr/y9ng==";
         };
+        _nEC1Wf9q = {
+            "id" = "nEC1Wf9q";
+            "file" = "integratedmekanism-1.21.1-neoforge-1.2.0-174.jar";
+            "hash" = "sha512-2aRo7eX2sU9Oiy2K/dRfUM6fQEmjm0GZglEILPJGOF3pigLOWeBmoX4kiI16oNtJkx13caivOF/JjWO3JXyQYw==";
+        };
     in {
         "GjkaMGan" = _GjkaMGan;
         "6eVVj5uQ" = _6eVVj5uQ;
@@ -182,7 +187,8 @@ let
         "WNdJ7KUy" = _WNdJ7KUy;
         "8DXReePZ" = _8DXReePZ;
         "VzYpcG1Q" = _VzYpcG1Q;
-        "neoforge-1.21.1" = _VzYpcG1Q;
+        "nEC1Wf9q" = _nEC1Wf9q;
+        "neoforge-1.21.1" = _nEC1Wf9q;
         "forge-1.20.1" = _jopn9gZS;
         "pkg-1.21.1-1.0.0-58" = _GjkaMGan;
         "pkg-1.21.1-1.0.0" = _6eVVj5uQ;
@@ -214,7 +220,8 @@ let
         "pkg-1.21.1-1.1.2-149" = _WNdJ7KUy;
         "pkg-1.21.1-1.1.3" = _8DXReePZ;
         "pkg-1.21.1-1.2.0" = _VzYpcG1Q;
-        "default" = _VzYpcG1Q;
+        "pkg-1.21.1-1.2.0-174" = _nEC1Wf9q;
+        "default" = _nEC1Wf9q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-mekanism";

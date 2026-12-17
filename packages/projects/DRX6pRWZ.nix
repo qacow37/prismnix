@@ -196,6 +196,16 @@ let
             "file" = "Vanilla Enchantment Plus-26.3-Fabric-1.00.jar";
             "hash" = "sha512-6Ao3qyFZj5/uXW4obrkR7O20uhCOphNpD319EFdprEcW9NGZYSyrZBVak6KK16t08QggRNm0cRNheTyKq/cLqg==";
         };
+        _v02ka5nG = {
+            "id" = "v02ka5nG";
+            "file" = "Vanilla Enchantment Plus-26.4-NeoForge-1.00.jar";
+            "hash" = "sha512-WkrX5Y3UUk0sFwsWYZ1B0iEYFXUJBDLCfDVNRFR1noa/WhGl46c+LWSI28nMpI25fzwMHfen7zIwxdys49CwXQ==";
+        };
+        _lMNs8pP3 = {
+            "id" = "lMNs8pP3";
+            "file" = "Vanilla Enchantment Plus-26.4-Fabric-1.00.jar";
+            "hash" = "sha512-x0Rp5c1Uds5jV3IVxQdnk4/0dWB7MZhnRFK4M2uWuV1/OtmcH9w2sxxoQXedc5rR0sCP/rs3JJ7UxbICCi12gw==";
+        };
     in {
         "gGguYMUO" = _gGguYMUO;
         "qaWbpJzD" = _qaWbpJzD;
@@ -236,6 +246,8 @@ let
         "NyCiyZOz" = _NyCiyZOz;
         "41qqXbTH" = _41qqXbTH;
         "smKJmzOU" = _smKJmzOU;
+        "v02ka5nG" = _v02ka5nG;
+        "lMNs8pP3" = _lMNs8pP3;
         "forge-1.20.1" = _my0ZxxTj;
         "forge-1.21.1" = _DMwyZXJU;
         "forge-1.16.5" = _iLpUgsSO;
@@ -247,6 +259,7 @@ let
         "fabric-26.1.2" = _RCT3UqxU;
         "fabric-26.2" = _NyCiyZOz;
         "fabric-26.3" = _smKJmzOU;
+        "fabric-26.4" = _lMNs8pP3;
         "neoforge-1.21.1" = _dy55xotd;
         "neoforge-1.21.2" = _QXA8GIht;
         "neoforge-1.21.4" = _3v7l4EXM;
@@ -256,6 +269,7 @@ let
         "neoforge-26.1.2" = _HcQHZQfU;
         "neoforge-26.2" = _zOr0vcRl;
         "neoforge-26.3" = _41qqXbTH;
+        "neoforge-26.4" = _v02ka5nG;
         "pkg-1.0-1.20.1-Forge" = _gGguYMUO;
         "pkg-1.1-1.20.1-Forge" = _qaWbpJzD;
         "pkg-1.0-1.21.1-Forge" = _Stg9wN30;
@@ -295,7 +309,9 @@ let
         "pkg-1.01-26.2-Fabric" = _NyCiyZOz;
         "pkg-1.00-26.3-NeoForge" = _41qqXbTH;
         "pkg-1.00-26.3-Fabric" = _smKJmzOU;
-        "default" = _smKJmzOU;
+        "pkg-1.00-26.4-NeoForge" = _v02ka5nG;
+        "pkg-1.00-26.4-Fabric" = _lMNs8pP3;
+        "default" = _lMNs8pP3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanillaenchantmentplus";

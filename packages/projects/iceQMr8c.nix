@@ -86,6 +86,36 @@ let
             "file" = "TotemCounterV2-3.0.0+1.21.11.jar";
             "hash" = "sha512-R30Zy7YZGMU1OgyCqXs8nxGCqFC5leqMFH8+SnO3oiDhL0TepOg2YndXNyhATn9+z+BqW8mXg2k/GN7ND/wf1A==";
         };
+        _NLFqSDQP = {
+            "id" = "NLFqSDQP";
+            "file" = "TotemCounterV2-TotemCounterV2-3.0.0-26.1.jar";
+            "hash" = "sha512-gO+dSyhb9XQNqAVWw9xd0Nm0h0717IX2jr3PyO9mH2QIaw4OjjyRygiwF/Pci2/dN3j2TaC82+cuAHCENN9LXg==";
+        };
+        _SkzWDaFN = {
+            "id" = "SkzWDaFN";
+            "file" = "TotemCounterV2-TotemCounterV2-3.0.0-26.1.1.jar";
+            "hash" = "sha512-MN/diOjI9QYUCbkUYufpL3Ff8Ta5/APhLZ/z3LDFnd9x3Lp44vSQ16T4PbCHgQ9jnzDwJEG1S6VE06QYJtU9Mw==";
+        };
+        _A8bg6R7R = {
+            "id" = "A8bg6R7R";
+            "file" = "TotemCounterV2-TotemCounterV2-3.0.0-26.1.2.jar";
+            "hash" = "sha512-pBOSG65zK9zJ4dPZ4lI4ArMHWEHO90pSFVIVUfM/hqmLrhDJxfHapKER411wMrFM67QkDaRvIofqAys6dn0Ggw==";
+        };
+        _658duVGC = {
+            "id" = "658duVGC";
+            "file" = "TotemCounterV2-TotemCounterV2-3.0.0-26.2.jar";
+            "hash" = "sha512-er365gCGs02hUMBqeiaXxEMDU99yryms7VWxeVfnrKVcpOk0PCdzra1sk/Yc+y6nTZphasNtboCBkoQIwW/8WQ==";
+        };
+        _Qgfv2zSo = {
+            "id" = "Qgfv2zSo";
+            "file" = "TotemCounterV2-TotemCounterV2-3.0.0-26.3.jar";
+            "hash" = "sha512-OqWDfcU1i9DSRFe99nV1ncalXY5NlkNRaE2QMC0K2hEzIiNcYlkmbreBzIMKoO627GYWZucWX/EqX+2iLLj5Dg==";
+        };
+        _T4AfR26S = {
+            "id" = "T4AfR26S";
+            "file" = "TotemCounterV2-TotemCounterV2-3.0.0-26.4.jar";
+            "hash" = "sha512-ImUlrS9fwBQmYAUShPpp08+4Pj+qe1Ke47/ZndObAsRblAbpGJ8QZy1GAYOSi6nyIB1JzHZiMB55dwYPiV9MqQ==";
+        };
     in {
         "1Fw0ZUCv" = _1Fw0ZUCv;
         "rc6phB0L" = _rc6phB0L;
@@ -104,6 +134,12 @@ let
         "Ag8grGl6" = _Ag8grGl6;
         "m34jVG44" = _m34jVG44;
         "7Ln0jgDo" = _7Ln0jgDo;
+        "NLFqSDQP" = _NLFqSDQP;
+        "SkzWDaFN" = _SkzWDaFN;
+        "A8bg6R7R" = _A8bg6R7R;
+        "658duVGC" = _658duVGC;
+        "Qgfv2zSo" = _Qgfv2zSo;
+        "T4AfR26S" = _T4AfR26S;
         "fabric-1.21" = _jIQhbOQn;
         "fabric-1.21.1" = _y1ZpiwQu;
         "fabric-1.21.2" = _PMi2uPWI;
@@ -116,6 +152,12 @@ let
         "fabric-1.21.9" = _Ag8grGl6;
         "fabric-1.21.10" = _m34jVG44;
         "fabric-1.21.11" = _7Ln0jgDo;
+        "fabric-26.1" = _NLFqSDQP;
+        "fabric-26.1.1" = _SkzWDaFN;
+        "fabric-26.1.2" = _A8bg6R7R;
+        "fabric-26.2" = _658duVGC;
+        "fabric-26.3" = _Qgfv2zSo;
+        "fabric-26.4" = _T4AfR26S;
         "pkg-2.0.0" = _1Fw0ZUCv;
         "pkg-2.1.0" = _rc6phB0L;
         "pkg-2.2.0" = _b9B758kn;
@@ -133,7 +175,13 @@ let
         "pkg-3.0.0+1.21.9" = _Ag8grGl6;
         "pkg-3.0.0+1.21.10" = _m34jVG44;
         "pkg-3.0.0+1.21.11" = _7Ln0jgDo;
-        "default" = _7Ln0jgDo;
+        "pkg-3.0.0+26.1" = _NLFqSDQP;
+        "pkg-3.0.0+26.1.1" = _SkzWDaFN;
+        "pkg-3.0.0+26.1.2" = _A8bg6R7R;
+        "pkg-3.0.0+26.2" = _658duVGC;
+        "pkg-3.0.0+26.3" = _Qgfv2zSo;
+        "pkg-3.0.0+26.4" = _T4AfR26S;
+        "default" = _T4AfR26S;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "totemcounterv2";

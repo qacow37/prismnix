@@ -211,6 +211,16 @@ let
             "file" = "swordblockingmechanics-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-d2vE7vj358qaVXRHiIoN2MvKE8VG0VU6/0TJRo2TKS2A4fxqbj3IgFbYbG8zqHOxaejrc+SkfTy+QVT5vuMpOg==";
         };
+        _9cRY9tbZ = {
+            "id" = "9cRY9tbZ";
+            "file" = "swordblockingmechanics-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-SqQeoONV5biOwppRMdLTQ5L845W2D9Ddq0BQKIbE5D0M4+wBINSQUCRHFOg0f1hRH6CvT/Kj+FMVQHQkipcETw==";
+        };
+        _q7J1CD4I = {
+            "id" = "q7J1CD4I";
+            "file" = "swordblockingmechanics-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-Pzpl/oM39gqV9RNhICZtb7T+GiB7Vc9L+CjcIy8vJ3Tw3KDVXphOASu2BWhwAFTWH9rmWGlUhZ19Gv5wO/+J2A==";
+        };
     in {
         "gFW27ydR" = _gFW27ydR;
         "iupZeO0F" = _iupZeO0F;
@@ -254,6 +264,8 @@ let
         "DU253UUI" = _DU253UUI;
         "SlQDmol2" = _SlQDmol2;
         "lRYJ6dNL" = _lRYJ6dNL;
+        "9cRY9tbZ" = _9cRY9tbZ;
+        "q7J1CD4I" = _q7J1CD4I;
         "forge-1.20.1" = _yd8QMVU1;
         "forge-1.18.2" = _acpkAqa5;
         "forge-1.20.4" = _FOPniu9M;
@@ -274,6 +286,7 @@ let
         "fabric-26.1.2" = _qyRLA20B;
         "fabric-26.2" = _noXAa8wq;
         "fabric-26.3" = _SlQDmol2;
+        "fabric-26.4" = _9cRY9tbZ;
         "neoforge-1.20.4" = _1WXPi8Hp;
         "neoforge-1.21.1" = _JwYLe1Y0;
         "neoforge-1.21.3" = _ZJGW8o18;
@@ -289,6 +302,7 @@ let
         "neoforge-26.1.2" = _IhOnJvWN;
         "neoforge-26.2" = _DU253UUI;
         "neoforge-26.3" = _lRYJ6dNL;
+        "neoforge-26.4" = _q7J1CD4I;
         "pkg-v8.0.0-1.20.1-Forge" = _gFW27ydR;
         "pkg-v8.0.0-1.20.1-Fabric" = _iupZeO0F;
         "pkg-v3.0.1-1.18.2-Forge" = _acpkAqa5;
@@ -325,7 +339,8 @@ let
         "pkg-26.1.0" = _qyRLA20B;
         "pkg-26.2.0" = _DU253UUI;
         "pkg-26.3.0" = _lRYJ6dNL;
-        "default" = _lRYJ6dNL;
+        "pkg-26.4.0" = _q7J1CD4I;
+        "default" = _q7J1CD4I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sword-blocking-mechanics";

@@ -46,6 +46,26 @@ let
             "file" = "mrchair1s_skin_changer-2.1.0-neoforge+26.2.jar";
             "hash" = "sha512-bEbSTsy0r+3Ji7Pce6Imdc7jq2K02Wd0ThjiKqRDVQ2LcDkwndNKrjfzBWAIn35pLYFbS4ZVvSuF/eImYmTC2Q==";
         };
+        _y3gzkop7 = {
+            "id" = "y3gzkop7";
+            "file" = "mrchair1s_skin_changer-2.1.0-fabric+26.3.jar";
+            "hash" = "sha512-nbNUjwLGd9ibJinafUD1vqg7MohRfRr5W12eSgm/9rpDqpe9zbqIhlbgfY3yvrqh+lSWH4WpsK7kQWn6mLD87A==";
+        };
+        _7DyKe8OH = {
+            "id" = "7DyKe8OH";
+            "file" = "mrchair1s_skin_changer-2.1.0-neoforge+26.3.jar";
+            "hash" = "sha512-75661+Ej7JNmOPR9dP7sxl6gE7rt3QRnFqmnRjTscdEY7TMhX1lWt6lhxEAjylDvnjsrPe86/Dy/civgFJwykg==";
+        };
+        _i9Wbz8RQ = {
+            "id" = "i9Wbz8RQ";
+            "file" = "mrchair1s_skin_changer-2.1.0-fabric+26.4.jar";
+            "hash" = "sha512-yB3wNBDvm2cSK2zWYkb3x6D2du0SNXQK9zf6mwEz3eEIpA0QxPNHX09qf8a86DwKv8ue5xJcBBysS9DWI0KQHg==";
+        };
+        _4hVltzYK = {
+            "id" = "4hVltzYK";
+            "file" = "mrchair1s_skin_changer-2.1.0-neoforge+26.4.jar";
+            "hash" = "sha512-13aqHqYqcMQmGcOkW4iQLMoYvH8SpaCR8hJLzITBLtd1k/mKSOZ8pIVuZSS5RatQsdPO3cghCISx5oxOkjE2Mg==";
+        };
     in {
         "8RNH9ds4" = _8RNH9ds4;
         "sev0JRk9" = _sev0JRk9;
@@ -56,17 +76,25 @@ let
         "342SrjA3" = _342SrjA3;
         "jWDjTQny" = _jWDjTQny;
         "WwA2CsMv" = _WwA2CsMv;
+        "y3gzkop7" = _y3gzkop7;
+        "7DyKe8OH" = _7DyKe8OH;
+        "i9Wbz8RQ" = _i9Wbz8RQ;
+        "4hVltzYK" = _4hVltzYK;
         "fabric-1.21.1" = _BsfErLWa;
         "fabric-26.2" = _jWDjTQny;
+        "fabric-26.3" = _y3gzkop7;
+        "fabric-26.4" = _i9Wbz8RQ;
         "neoforge-26.2" = _WwA2CsMv;
+        "neoforge-26.3" = _7DyKe8OH;
+        "neoforge-26.4" = _4hVltzYK;
         "pkg-1.5.0" = _8RNH9ds4;
         "pkg-1.6.1" = _sev0JRk9;
         "pkg-1.7.1" = _BsfErLWa;
         "pkg-1.7.3" = _UrUeODl2;
         "pkg-2.0.0" = _Wz24qfrh;
         "pkg-2.0.1" = _342SrjA3;
-        "pkg-2.1.0" = _WwA2CsMv;
-        "default" = _WwA2CsMv;
+        "pkg-2.1.0" = _4hVltzYK;
+        "default" = _4hVltzYK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mrchair1s-skin-changer";

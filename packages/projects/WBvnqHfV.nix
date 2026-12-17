@@ -331,6 +331,16 @@ let
             "file" = "natures_spirit-neoforge-1.21-2.4.1.jar";
             "hash" = "sha512-HoarQP2FQhYDLpZLRFYpCZjax7wXAoQvoqwhF79wogKqWHaco6pIEu1Qu/LqiV1EY2rkuBDfHn7wQfkPKsEW2Q==";
         };
+        _XZJTOmL2 = {
+            "id" = "XZJTOmL2";
+            "file" = "natures_spirit-neoforge-1.21-2.4.2.jar";
+            "hash" = "sha512-VCgTCB9duua1FmiwUPau575PUdWJQWlkuIvfNRJ6IOFuqW/jRxyPJI5pj0loGPeHG6DETIgQSM0OUHV5DsQdKg==";
+        };
+        _wruJEw5m = {
+            "id" = "wruJEw5m";
+            "file" = "natures_spirit-fabric-1.21.1-2.4.2.jar";
+            "hash" = "sha512-2wmLjWMH8vJl/MGHC65KSd5IXy8JdBwd4vsiMOEwnBhaD+F/7ZWGNttfxsURh2AsVFxjH3uIE6aIDVdfQFOStw==";
+        };
     in {
         "6GCFqmxu" = _6GCFqmxu;
         "cUt9cfpK" = _cUt9cfpK;
@@ -398,11 +408,13 @@ let
         "2gTLYP0m" = _2gTLYP0m;
         "EQReaqUo" = _EQReaqUo;
         "9ukaoAYN" = _9ukaoAYN;
+        "XZJTOmL2" = _XZJTOmL2;
+        "wruJEw5m" = _wruJEw5m;
         "fabric-1.20.1" = _GW1xcaGA;
         "fabric-1.20.4" = _t2i6toEm;
         "fabric-1.20.6" = _PEDBSmFj;
         "fabric-1.21" = _tDTCH8Qv;
-        "fabric-1.21.1" = _SeqkFW07;
+        "fabric-1.21.1" = _wruJEw5m;
         "fabric-26.1.2" = _WTzZA3gg;
         "quilt-1.20.1" = _vLbQwq6H;
         "quilt-1.20.4" = _t2i6toEm;
@@ -410,8 +422,8 @@ let
         "quilt-1.21" = _tDTCH8Qv;
         "quilt-1.21.1" = _znuiO1Jm;
         "forge-1.20.1" = _ri5j4RHM;
-        "neoforge-1.21.1" = _9ukaoAYN;
-        "neoforge-1.21" = _9ukaoAYN;
+        "neoforge-1.21.1" = _XZJTOmL2;
+        "neoforge-1.21" = _XZJTOmL2;
         "neoforge-26.1.2" = _fXzcxJN1;
         "pkg-1.0" = _6GCFqmxu;
         "pkg-1.1" = _cUt9cfpK;
@@ -471,7 +483,8 @@ let
         "pkg-2.3.1-1.21.1" = _2gTLYP0m;
         "pkg-2.3.2-1.21.1" = _EQReaqUo;
         "pkg-2.4.1" = _9ukaoAYN;
-        "default" = _9ukaoAYN;
+        "pkg-2.4.2" = _wruJEw5m;
+        "default" = _wruJEw5m;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "natures-spirit";

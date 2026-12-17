@@ -216,6 +216,11 @@ let
             "file" = "EverlastingWinter-1.2.0-NeoForge-mc26.4.jar";
             "hash" = "sha512-e/VWd/VuqXEVq3IcOwOtCftxgR/8eASobjvMth3CoVReHF7DKWrtYYw6se+nebhU2b9maCeYGA4n/1vq8Vc/uw==";
         };
+        _7KZR6624 = {
+            "id" = "7KZR6624";
+            "file" = "EverlastingWinter-1.2.0-NeoForge-mc1.21.11.jar";
+            "hash" = "sha512-pg80n8ILioKv3UbbcqL5p3YN2WSWrDodryHS73qsX0C3QKUXCeO8jwlToSwOC4EuHSuWalE1Zv12D1UWvpwbPw==";
+        };
     in {
         "gzn79hjx" = _gzn79hjx;
         "TEEnZXFH" = _TEEnZXFH;
@@ -260,6 +265,7 @@ let
         "90Zq5tHv" = _90Zq5tHv;
         "2BYfuqcg" = _2BYfuqcg;
         "jad8EqX9" = _jad8EqX9;
+        "7KZR6624" = _7KZR6624;
         "fabric-1.20" = _zzcYMLAo;
         "fabric-1.20.1" = _vrxpPN9c;
         "fabric-1.21.1" = _BJ3dqMg6;
@@ -280,6 +286,7 @@ let
         "neoforge-26.1" = _Ydba4K5L;
         "neoforge-26.3" = _90Zq5tHv;
         "neoforge-26.4" = _jad8EqX9;
+        "neoforge-1.21.11" = _7KZR6624;
         "pkg-0.9.0-Fabric-mc1.20.1" = _gzn79hjx;
         "pkg-1.0.0-Fabric-mc1.20.1" = _TEEnZXFH;
         "pkg-1.0.1-Fabric-mc1.20.1" = _zzcYMLAo;
@@ -323,7 +330,8 @@ let
         "pkg-1.2.0-NeoForge-mc26.3" = _90Zq5tHv;
         "pkg-1.2.0-Fabric-mc26.4" = _2BYfuqcg;
         "pkg-1.2.0-NeoForge-mc26.4" = _jad8EqX9;
-        "default" = _jad8EqX9;
+        "pkg-1.2.0-NeoForge-mc1.21.11" = _7KZR6624;
+        "default" = _7KZR6624;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "everlasting-winter";

@@ -21,17 +21,24 @@ let
             "file" = "Changed-m1.21.1-neo-0.15.7.3.jar";
             "hash" = "sha512-Xe3OiB7EurxW86GaD71dODnGt6ze2AEkuYiI+4upfed7qC1SB+ZVEBHDLdgo5KQwFQ2oKBX+S6RY/3xwZMghEA==";
         };
+        _HdJtcGcR = {
+            "id" = "HdJtcGcR";
+            "file" = "Changed-m1.21.1-neo-0.15.7.4.jar";
+            "hash" = "sha512-Qxawxvg+q5wZ+dTJvpBLoCQA+FnMNmuQprGOAdBNr7O/SgJx8QpbSf35gQKuQXgQvdebBEBH6qLJtliFGlY56A==";
+        };
     in {
         "LM8C4yHP" = _LM8C4yHP;
         "K0vcy6tB" = _K0vcy6tB;
         "uWdiwFwD" = _uWdiwFwD;
         "TzFKYNFa" = _TzFKYNFa;
-        "neoforge-1.21.1" = _TzFKYNFa;
+        "HdJtcGcR" = _HdJtcGcR;
+        "neoforge-1.21.1" = _HdJtcGcR;
         "pkg-0.15.7.0-neoforge-1.21.1" = _LM8C4yHP;
         "pkg-0.15.7.1-neoforge-1.21.1" = _K0vcy6tB;
         "pkg-0.15.7.2-neoforge-1.21.1" = _uWdiwFwD;
         "pkg-0.15.7.3-neoforge-1.21.1" = _TzFKYNFa;
-        "default" = _TzFKYNFa;
+        "pkg-0.15.7.4-neoforge-1.21.1" = _HdJtcGcR;
+        "default" = _HdJtcGcR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "changed-port";

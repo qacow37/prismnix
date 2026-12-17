@@ -21,11 +21,23 @@ let
             "file" = "revived-pet-V1.1.jar";
             "hash" = "sha512-f4pI2SDvcnmLkVvMDrLKaO/njODXvrC6pieEAQkzhSkJCeZQeMXgnPOp/gNEu864qJNwOySvwhQ7pW1nWAPvhw==";
         };
+        _O8CDprzz = {
+            "id" = "O8CDprzz";
+            "file" = "Revived pet DP.zip";
+            "hash" = "sha512-HsQUvkILWJiJumPAFTPiEXEVyXEFSlNOoDmAq2H907aPTt/uqzLH632Pv5ewP5aGS+ge9zo75ZNuJHGNM38Csg==";
+        };
+        _HtIUpAdt = {
+            "id" = "HtIUpAdt";
+            "file" = "revived-pet-V1.2.jar";
+            "hash" = "sha512-sXFPE44GCJHtOM0FfFwqvrotNBUfclrLbOnSN/rN5NPArXTuJTc9m0Y7gvoqIcOkaRs8PtWc1BQyJv2snYHPcQ==";
+        };
     in {
         "lZNVe07P" = _lZNVe07P;
         "RKU0OxUs" = _RKU0OxUs;
         "GDdE8i05" = _GDdE8i05;
         "j2o2EfhI" = _j2o2EfhI;
+        "O8CDprzz" = _O8CDprzz;
+        "HtIUpAdt" = _HtIUpAdt;
         "datapack-1.21" = _lZNVe07P;
         "datapack-1.21.1" = _lZNVe07P;
         "datapack-1.21.2" = _lZNVe07P;
@@ -42,6 +54,8 @@ let
         "datapack-26.1.1" = _GDdE8i05;
         "datapack-26.1.2" = _GDdE8i05;
         "datapack-26.2" = _GDdE8i05;
+        "datapack-26.4" = _O8CDprzz;
+        "datapack-26.3" = _O8CDprzz;
         "fabric-1.21" = _RKU0OxUs;
         "fabric-1.21.1" = _RKU0OxUs;
         "fabric-1.21.2" = _RKU0OxUs;
@@ -58,6 +72,8 @@ let
         "fabric-26.1.1" = _j2o2EfhI;
         "fabric-26.1.2" = _j2o2EfhI;
         "fabric-26.2" = _j2o2EfhI;
+        "fabric-26.4" = _HtIUpAdt;
+        "fabric-26.3" = _HtIUpAdt;
         "forge-1.21" = _RKU0OxUs;
         "forge-1.21.1" = _RKU0OxUs;
         "forge-1.21.2" = _RKU0OxUs;
@@ -74,6 +90,8 @@ let
         "forge-26.1.1" = _j2o2EfhI;
         "forge-26.1.2" = _j2o2EfhI;
         "forge-26.2" = _j2o2EfhI;
+        "forge-26.4" = _HtIUpAdt;
+        "forge-26.3" = _HtIUpAdt;
         "neoforge-1.21" = _RKU0OxUs;
         "neoforge-1.21.1" = _RKU0OxUs;
         "neoforge-1.21.2" = _RKU0OxUs;
@@ -90,6 +108,8 @@ let
         "neoforge-26.1.1" = _j2o2EfhI;
         "neoforge-26.1.2" = _j2o2EfhI;
         "neoforge-26.2" = _j2o2EfhI;
+        "neoforge-26.4" = _HtIUpAdt;
+        "neoforge-26.3" = _HtIUpAdt;
         "quilt-1.21" = _RKU0OxUs;
         "quilt-1.21.1" = _RKU0OxUs;
         "quilt-1.21.2" = _RKU0OxUs;
@@ -106,11 +126,15 @@ let
         "quilt-26.1.1" = _j2o2EfhI;
         "quilt-26.1.2" = _j2o2EfhI;
         "quilt-26.2" = _j2o2EfhI;
+        "quilt-26.4" = _HtIUpAdt;
+        "quilt-26.3" = _HtIUpAdt;
         "pkg-V1.0" = _lZNVe07P;
         "pkg-V1.0+mod" = _RKU0OxUs;
         "pkg-V1.1" = _GDdE8i05;
         "pkg-V1.1+mod" = _j2o2EfhI;
-        "default" = _j2o2EfhI;
+        "pkg-V1.2" = _O8CDprzz;
+        "pkg-V1.2+mod" = _HtIUpAdt;
+        "default" = _HtIUpAdt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "revived-pet";

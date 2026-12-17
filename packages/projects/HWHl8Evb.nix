@@ -41,6 +41,11 @@ let
             "file" = "mutil-1.21.1-7.0.0.jar";
             "hash" = "sha512-2O4ypxYa83wLEcXJEZ6QDWe0WaC5vVS9u5Pu/vSKkImd8e3nzl8Yc03z01m+yKMXnt8CkA7SxIi6c9BckQ+XnA==";
         };
+        _1h8klpbJ = {
+            "id" = "1h8klpbJ";
+            "file" = "mutil-1.21.1-7.0.1.jar";
+            "hash" = "sha512-DcwCZ3el8xMxXOgGC6StWT/9kbY1SnRtxOE0Ri2NXFYEXrZv7NTReE+xJzez8Pn1bJGw6wOGIakr05PGYeTt1g==";
+        };
     in {
         "roxSrtK7" = _roxSrtK7;
         "eR9DYXcD" = _eR9DYXcD;
@@ -50,13 +55,14 @@ let
         "8CZJ2gLR" = _8CZJ2gLR;
         "ls59E7KT" = _ls59E7KT;
         "uWdZAndC" = _uWdZAndC;
+        "1h8klpbJ" = _1h8klpbJ;
         "forge-1.19.1" = _1cVegazl;
         "forge-1.19.2" = _1cVegazl;
         "forge-1.20.1" = _ls59E7KT;
         "forge-1.20.2" = _PI1cIWsh;
         "neoforge-1.20.1" = _ls59E7KT;
         "neoforge-1.20.2" = _PI1cIWsh;
-        "neoforge-1.21.1" = _uWdZAndC;
+        "neoforge-1.21.1" = _1h8klpbJ;
         "pkg-5.1.0" = _roxSrtK7;
         "pkg-6.0.0" = _eR9DYXcD;
         "pkg-6.1.0" = _sjCspb0W;
@@ -65,7 +71,8 @@ let
         "pkg-6.2.0" = _8CZJ2gLR;
         "pkg-6.3.0" = _ls59E7KT;
         "pkg-7.0.0" = _uWdZAndC;
-        "default" = _uWdZAndC;
+        "pkg-7.0.1" = _1h8klpbJ;
+        "default" = _1h8klpbJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mutil";

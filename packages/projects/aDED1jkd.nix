@@ -1046,6 +1046,16 @@ let
             "file" = "better-crafts-2.0.0snapshot-108.jar";
             "hash" = "sha512-9duj38ebLXBML4tsiZfgupSEZGsqzJ2GbDfVaU7/znWKThCmGC98uhp5/aWr7zS/oPtpqsWRa0Fw+QfiunBy/g==";
         };
+        _y37DOS3v = {
+            "id" = "y37DOS3v";
+            "file" = "[DP] Better Crafts 2.0.0snapshot-109.zip";
+            "hash" = "sha512-TcATNQ+Syg/bJUgmjJi7N9StGyFilkQbCLGywQDEs+pK1dJE8rezvgvCIXYgm1PfmuZtJutZ8IzVROkYJnlaVw==";
+        };
+        _iDiF0ps0 = {
+            "id" = "iDiF0ps0";
+            "file" = "better-crafts-2.0.0snapshot-109.jar";
+            "hash" = "sha512-Ivkd9MWophevNM7fN0hbevy1lvpnNFbmykT63wNsGDoN0ofRCvuEAPd/50J4vYNxBlzWWvhu6eCZbf1JOani6Q==";
+        };
     in {
         "Drl4SOct" = _Drl4SOct;
         "z0wOBXXa" = _z0wOBXXa;
@@ -1256,6 +1266,8 @@ let
         "ADu1yaZ1" = _ADu1yaZ1;
         "bJHFv42X" = _bJHFv42X;
         "sTv5zqof" = _sTv5zqof;
+        "y37DOS3v" = _y37DOS3v;
+        "iDiF0ps0" = _iDiF0ps0;
         "datapack-1.21.4" = _8VZYp6kY;
         "datapack-1.21.5" = _8VZYp6kY;
         "datapack-25w14craftmine" = _agDia9rc;
@@ -1286,10 +1298,10 @@ let
         "datapack-25w45a" = _8VZYp6kY;
         "datapack-25w46a" = _8VZYp6kY;
         "datapack-1.21.11-pre1" = _8VZYp6kY;
-        "datapack-1.21.11" = _bJHFv42X;
-        "datapack-26.1" = _bJHFv42X;
-        "datapack-26.1.1" = _bJHFv42X;
-        "datapack-26.1.2" = _bJHFv42X;
+        "datapack-1.21.11" = _y37DOS3v;
+        "datapack-26.1" = _y37DOS3v;
+        "datapack-26.1.1" = _y37DOS3v;
+        "datapack-26.1.2" = _y37DOS3v;
         "datapack-26.2-snapshot-2" = _jqPWm6xH;
         "datapack-26.2-snapshot-3" = _UYK7e6dE;
         "datapack-26.2-snapshot-4" = _qjDOSGjs;
@@ -1297,7 +1309,7 @@ let
         "datapack-26.2-snapshot-7" = _X9llM564;
         "datapack-26.2-snapshot-8" = _AM5q03ss;
         "datapack-26.2-pre-1" = _jNiJmgQX;
-        "datapack-26.2" = _bJHFv42X;
+        "datapack-26.2" = _y37DOS3v;
         "datapack-26.3-snapshot-1" = _OYrDIf2S;
         "datapack-26.3-snapshot-2" = _OYrDIf2S;
         "datapack-26.3-snapshot-3" = _OYrDIf2S;
@@ -1311,7 +1323,7 @@ let
         "datapack-26.3-pre-1" = _OYrDIf2S;
         "datapack-26.3-pre-2" = _OYrDIf2S;
         "datapack-26.3-pre-3" = _OYrDIf2S;
-        "datapack-26.3" = _bJHFv42X;
+        "datapack-26.3" = _y37DOS3v;
         "datapack-26.4-snapshot-1" = _2N3XPjcD;
         "datapack-26.4-snapshot-2" = _2N3XPjcD;
         "datapack-26.4-snapshot-3" = _2N3XPjcD;
@@ -1326,7 +1338,11 @@ let
         "datapack-26.4-pre-2" = _2N3XPjcD;
         "datapack-26.4-rc-1" = _2N3XPjcD;
         "datapack-26.4-pre-3" = _2N3XPjcD;
-        "datapack-26.4" = _bJHFv42X;
+        "datapack-26.4" = _y37DOS3v;
+        "datapack-26.4.1-rc-4" = _y37DOS3v;
+        "datapack-26.4.1-rc-3" = _y37DOS3v;
+        "datapack-26.4.1-rc-2" = _y37DOS3v;
+        "datapack-26.4.1-rc-1" = _y37DOS3v;
         "fabric-1.21.4" = _FtQBhFQl;
         "fabric-1.21.5" = _FtQBhFQl;
         "fabric-25w14craftmine" = _bK6LuBYN;
@@ -1357,10 +1373,10 @@ let
         "fabric-25w45a" = _FtQBhFQl;
         "fabric-25w46a" = _FtQBhFQl;
         "fabric-1.21.11-pre1" = _FtQBhFQl;
-        "fabric-1.21.11" = _sTv5zqof;
-        "fabric-26.1" = _sTv5zqof;
-        "fabric-26.1.1" = _sTv5zqof;
-        "fabric-26.1.2" = _sTv5zqof;
+        "fabric-1.21.11" = _iDiF0ps0;
+        "fabric-26.1" = _iDiF0ps0;
+        "fabric-26.1.1" = _iDiF0ps0;
+        "fabric-26.1.2" = _iDiF0ps0;
         "fabric-26.2-snapshot-2" = _EWVc5kdW;
         "fabric-26.2-snapshot-3" = _BA7LOaVZ;
         "fabric-26.2-snapshot-4" = _cJMA177E;
@@ -1368,7 +1384,7 @@ let
         "fabric-26.2-snapshot-7" = _dBf7FdTp;
         "fabric-26.2-snapshot-8" = _xk3vlKYF;
         "fabric-26.2-pre-1" = _anHcKpra;
-        "fabric-26.2" = _sTv5zqof;
+        "fabric-26.2" = _iDiF0ps0;
         "fabric-26.3-snapshot-1" = _z8PzwgGE;
         "fabric-26.3-snapshot-2" = _z8PzwgGE;
         "fabric-26.3-snapshot-3" = _z8PzwgGE;
@@ -1382,7 +1398,7 @@ let
         "fabric-26.3-pre-1" = _z8PzwgGE;
         "fabric-26.3-pre-2" = _z8PzwgGE;
         "fabric-26.3-pre-3" = _z8PzwgGE;
-        "fabric-26.3" = _sTv5zqof;
+        "fabric-26.3" = _iDiF0ps0;
         "fabric-26.4-snapshot-1" = _ADu1yaZ1;
         "fabric-26.4-snapshot-2" = _ADu1yaZ1;
         "fabric-26.4-snapshot-3" = _ADu1yaZ1;
@@ -1397,7 +1413,11 @@ let
         "fabric-26.4-pre-2" = _ADu1yaZ1;
         "fabric-26.4-rc-1" = _ADu1yaZ1;
         "fabric-26.4-pre-3" = _ADu1yaZ1;
-        "fabric-26.4" = _sTv5zqof;
+        "fabric-26.4" = _iDiF0ps0;
+        "fabric-26.4.1-rc-4" = _iDiF0ps0;
+        "fabric-26.4.1-rc-3" = _iDiF0ps0;
+        "fabric-26.4.1-rc-2" = _iDiF0ps0;
+        "fabric-26.4.1-rc-1" = _iDiF0ps0;
         "forge-1.21.4" = _FtQBhFQl;
         "forge-1.21.5" = _FtQBhFQl;
         "forge-25w14craftmine" = _bK6LuBYN;
@@ -1428,10 +1448,10 @@ let
         "forge-25w45a" = _FtQBhFQl;
         "forge-25w46a" = _FtQBhFQl;
         "forge-1.21.11-pre1" = _FtQBhFQl;
-        "forge-1.21.11" = _sTv5zqof;
-        "forge-26.1" = _sTv5zqof;
-        "forge-26.1.1" = _sTv5zqof;
-        "forge-26.1.2" = _sTv5zqof;
+        "forge-1.21.11" = _iDiF0ps0;
+        "forge-26.1" = _iDiF0ps0;
+        "forge-26.1.1" = _iDiF0ps0;
+        "forge-26.1.2" = _iDiF0ps0;
         "forge-26.2-snapshot-2" = _EWVc5kdW;
         "forge-26.2-snapshot-3" = _BA7LOaVZ;
         "forge-26.2-snapshot-4" = _cJMA177E;
@@ -1439,7 +1459,7 @@ let
         "forge-26.2-snapshot-7" = _dBf7FdTp;
         "forge-26.2-snapshot-8" = _xk3vlKYF;
         "forge-26.2-pre-1" = _anHcKpra;
-        "forge-26.2" = _sTv5zqof;
+        "forge-26.2" = _iDiF0ps0;
         "forge-26.3-snapshot-1" = _z8PzwgGE;
         "forge-26.3-snapshot-2" = _z8PzwgGE;
         "forge-26.3-snapshot-3" = _z8PzwgGE;
@@ -1453,7 +1473,7 @@ let
         "forge-26.3-pre-1" = _z8PzwgGE;
         "forge-26.3-pre-2" = _z8PzwgGE;
         "forge-26.3-pre-3" = _z8PzwgGE;
-        "forge-26.3" = _sTv5zqof;
+        "forge-26.3" = _iDiF0ps0;
         "forge-26.4-snapshot-1" = _ADu1yaZ1;
         "forge-26.4-snapshot-2" = _ADu1yaZ1;
         "forge-26.4-snapshot-3" = _ADu1yaZ1;
@@ -1468,7 +1488,11 @@ let
         "forge-26.4-pre-2" = _ADu1yaZ1;
         "forge-26.4-rc-1" = _ADu1yaZ1;
         "forge-26.4-pre-3" = _ADu1yaZ1;
-        "forge-26.4" = _sTv5zqof;
+        "forge-26.4" = _iDiF0ps0;
+        "forge-26.4.1-rc-4" = _iDiF0ps0;
+        "forge-26.4.1-rc-3" = _iDiF0ps0;
+        "forge-26.4.1-rc-2" = _iDiF0ps0;
+        "forge-26.4.1-rc-1" = _iDiF0ps0;
         "neoforge-1.21.4" = _FtQBhFQl;
         "neoforge-1.21.5" = _FtQBhFQl;
         "neoforge-25w14craftmine" = _bK6LuBYN;
@@ -1499,15 +1523,15 @@ let
         "neoforge-25w45a" = _FtQBhFQl;
         "neoforge-25w46a" = _FtQBhFQl;
         "neoforge-1.21.11-pre1" = _FtQBhFQl;
-        "neoforge-1.21.11" = _sTv5zqof;
-        "neoforge-26.1" = _sTv5zqof;
-        "neoforge-26.1.1" = _sTv5zqof;
-        "neoforge-26.1.2" = _sTv5zqof;
+        "neoforge-1.21.11" = _iDiF0ps0;
+        "neoforge-26.1" = _iDiF0ps0;
+        "neoforge-26.1.1" = _iDiF0ps0;
+        "neoforge-26.1.2" = _iDiF0ps0;
         "neoforge-26.2-snapshot-5" = _Sy64eN4K;
         "neoforge-26.2-snapshot-7" = _dBf7FdTp;
         "neoforge-26.2-snapshot-8" = _xk3vlKYF;
         "neoforge-26.2-pre-1" = _anHcKpra;
-        "neoforge-26.2" = _sTv5zqof;
+        "neoforge-26.2" = _iDiF0ps0;
         "neoforge-26.3-snapshot-1" = _z8PzwgGE;
         "neoforge-26.3-snapshot-2" = _z8PzwgGE;
         "neoforge-26.3-snapshot-3" = _z8PzwgGE;
@@ -1521,7 +1545,7 @@ let
         "neoforge-26.3-pre-1" = _z8PzwgGE;
         "neoforge-26.3-pre-2" = _z8PzwgGE;
         "neoforge-26.3-pre-3" = _z8PzwgGE;
-        "neoforge-26.3" = _sTv5zqof;
+        "neoforge-26.3" = _iDiF0ps0;
         "neoforge-26.4-snapshot-1" = _ADu1yaZ1;
         "neoforge-26.4-snapshot-2" = _ADu1yaZ1;
         "neoforge-26.4-snapshot-3" = _ADu1yaZ1;
@@ -1536,7 +1560,11 @@ let
         "neoforge-26.4-pre-2" = _ADu1yaZ1;
         "neoforge-26.4-rc-1" = _ADu1yaZ1;
         "neoforge-26.4-pre-3" = _ADu1yaZ1;
-        "neoforge-26.4" = _sTv5zqof;
+        "neoforge-26.4" = _iDiF0ps0;
+        "neoforge-26.4.1-rc-4" = _iDiF0ps0;
+        "neoforge-26.4.1-rc-3" = _iDiF0ps0;
+        "neoforge-26.4.1-rc-2" = _iDiF0ps0;
+        "neoforge-26.4.1-rc-1" = _iDiF0ps0;
         "quilt-1.21.4" = _FtQBhFQl;
         "quilt-1.21.5" = _FtQBhFQl;
         "quilt-25w14craftmine" = _bK6LuBYN;
@@ -1567,10 +1595,10 @@ let
         "quilt-25w45a" = _FtQBhFQl;
         "quilt-25w46a" = _FtQBhFQl;
         "quilt-1.21.11-pre1" = _FtQBhFQl;
-        "quilt-1.21.11" = _sTv5zqof;
-        "quilt-26.1" = _sTv5zqof;
-        "quilt-26.1.1" = _sTv5zqof;
-        "quilt-26.1.2" = _sTv5zqof;
+        "quilt-1.21.11" = _iDiF0ps0;
+        "quilt-26.1" = _iDiF0ps0;
+        "quilt-26.1.1" = _iDiF0ps0;
+        "quilt-26.1.2" = _iDiF0ps0;
         "quilt-26.2-snapshot-2" = _EWVc5kdW;
         "quilt-26.2-snapshot-3" = _BA7LOaVZ;
         "quilt-26.2-snapshot-4" = _cJMA177E;
@@ -1578,7 +1606,7 @@ let
         "quilt-26.2-snapshot-7" = _dBf7FdTp;
         "quilt-26.2-snapshot-8" = _xk3vlKYF;
         "quilt-26.2-pre-1" = _anHcKpra;
-        "quilt-26.2" = _sTv5zqof;
+        "quilt-26.2" = _iDiF0ps0;
         "quilt-26.3-snapshot-1" = _z8PzwgGE;
         "quilt-26.3-snapshot-2" = _z8PzwgGE;
         "quilt-26.3-snapshot-3" = _z8PzwgGE;
@@ -1592,7 +1620,7 @@ let
         "quilt-26.3-pre-1" = _z8PzwgGE;
         "quilt-26.3-pre-2" = _z8PzwgGE;
         "quilt-26.3-pre-3" = _z8PzwgGE;
-        "quilt-26.3" = _sTv5zqof;
+        "quilt-26.3" = _iDiF0ps0;
         "quilt-26.4-snapshot-1" = _ADu1yaZ1;
         "quilt-26.4-snapshot-2" = _ADu1yaZ1;
         "quilt-26.4-snapshot-3" = _ADu1yaZ1;
@@ -1607,7 +1635,11 @@ let
         "quilt-26.4-pre-2" = _ADu1yaZ1;
         "quilt-26.4-rc-1" = _ADu1yaZ1;
         "quilt-26.4-pre-3" = _ADu1yaZ1;
-        "quilt-26.4" = _sTv5zqof;
+        "quilt-26.4" = _iDiF0ps0;
+        "quilt-26.4.1-rc-4" = _iDiF0ps0;
+        "quilt-26.4.1-rc-3" = _iDiF0ps0;
+        "quilt-26.4.1-rc-2" = _iDiF0ps0;
+        "quilt-26.4.1-rc-1" = _iDiF0ps0;
         "pkg-0.1.0" = _Drl4SOct;
         "pkg-0.2.0" = _z0wOBXXa;
         "pkg-0.2.0+mod" = _jVPSVCPo;
@@ -1817,7 +1849,9 @@ let
         "pkg-2.0.0snapshot-107+mod" = _ADu1yaZ1;
         "pkg-2.0.0snapshot-108" = _bJHFv42X;
         "pkg-2.0.0snapshot-108+mod" = _sTv5zqof;
-        "default" = _sTv5zqof;
+        "pkg-2.0.0snapshot-109" = _y37DOS3v;
+        "pkg-2.0.0snapshot-109+mod" = _iDiF0ps0;
+        "default" = _iDiF0ps0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-crafts";

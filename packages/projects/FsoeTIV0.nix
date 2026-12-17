@@ -411,6 +411,16 @@ let
             "file" = "fastitemframes-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-GTqn+qbM0PYt0wzyfObRo0X0ar4gaed7Xxjo1djsLnEhr66zyIC3Q831lQ+73/i9kF8pUu4ac94L+5MUIuvl8A==";
         };
+        _AZjYFKVn = {
+            "id" = "AZjYFKVn";
+            "file" = "fastitemframes-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-rTHYZC2tgbIv43vHtO6JPFPWE9SWwp4KmEgUMNNSBEKbZ5BIYEd/H5GmIkVdH+69nAWo49LCywV/f/Eb6nAU0Q==";
+        };
+        _bFSXEem5 = {
+            "id" = "bFSXEem5";
+            "file" = "fastitemframes-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-9etmRAAUvphndRdday6dx6NK5Unn0QAeN87OFxihVh9I1N3jTnuKYTajOBq5Y11A2caP2wa1vtcbCNEC9RNbBg==";
+        };
     in {
         "NJLiKxew" = _NJLiKxew;
         "6G9jrxDT" = _6G9jrxDT;
@@ -494,6 +504,8 @@ let
         "2shHmOHR" = _2shHmOHR;
         "iClvG6J5" = _iClvG6J5;
         "b7NiMoDi" = _b7NiMoDi;
+        "AZjYFKVn" = _AZjYFKVn;
+        "bFSXEem5" = _bFSXEem5;
         "fabric-1.20.4" = _wYQJffl5;
         "fabric-1.21.1" = _drSo3Q2h;
         "fabric-1.21.3" = _sVJuhAns;
@@ -511,6 +523,7 @@ let
         "fabric-26.1.2" = _xZ2NcPtl;
         "fabric-26.2" = _nPlbZt37;
         "fabric-26.3" = _iClvG6J5;
+        "fabric-26.4" = _AZjYFKVn;
         "forge-1.20.4" = _WFOFkcds;
         "forge-1.20.1" = _R0MOnh2f;
         "neoforge-1.20.4" = _IuAjoIZy;
@@ -529,6 +542,7 @@ let
         "neoforge-26.1.2" = _hLFhJAU8;
         "neoforge-26.2" = _2shHmOHR;
         "neoforge-26.3" = _b7NiMoDi;
+        "neoforge-26.4" = _bFSXEem5;
         "pkg-v20.4.0-1.20.4-Fabric" = _NJLiKxew;
         "pkg-v20.4.0-1.20.4-Forge" = _6G9jrxDT;
         "pkg-v20.4.0-1.20.4-NeoForge" = _BImxmIPo;
@@ -602,7 +616,8 @@ let
         "pkg-26.1.1" = _xZ2NcPtl;
         "pkg-26.2.1" = _2shHmOHR;
         "pkg-26.3.0" = _b7NiMoDi;
-        "default" = _b7NiMoDi;
+        "pkg-26.4.0" = _bFSXEem5;
+        "default" = _bFSXEem5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fast-item-frames";

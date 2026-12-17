@@ -36,6 +36,16 @@ let
             "file" = "argentum-extras-1.2.0.jar";
             "hash" = "sha512-SjhDdbGztUV8XtIrZX3jb9uDj3GgHvNYtrRDcOAaNDNvsIDFbxF5/WK4E7rC1Kk8mZ7cNYbK8p/2NWbc/OrMzA==";
         };
+        _PNrg5XqQ = {
+            "id" = "PNrg5XqQ";
+            "file" = "argentum-extras-1.3.0.jar";
+            "hash" = "sha512-kRDNNoqW5tnrl5Q5D8oKA9MGV47Y9MSZWl4EUDAuczHcX0l7kb3Y/9+TL8Z8AzeUDLDS0aPK58HAVepzMpQzUg==";
+        };
+        _NVK1yFUh = {
+            "id" = "NVK1yFUh";
+            "file" = "argentum-extras-1.3.1.jar";
+            "hash" = "sha512-zQBUhfU4XbmSKfCwyljyiDAh5JbXziE/EJpIJO1Lgu/12uorAv1QZyVOBLBbN7ZkuGvhpQ3lyGP9nWussCu/Ug==";
+        };
     in {
         "NOYXQuR5" = _NOYXQuR5;
         "6wzTdaZh" = _6wzTdaZh;
@@ -44,7 +54,9 @@ let
         "lzrKaorv" = _lzrKaorv;
         "XE9qje7T" = _XE9qje7T;
         "DKEqXEmr" = _DKEqXEmr;
-        "ornithe-1.8.9" = _DKEqXEmr;
+        "PNrg5XqQ" = _PNrg5XqQ;
+        "NVK1yFUh" = _NVK1yFUh;
+        "ornithe-1.8.9" = _NVK1yFUh;
         "pkg-1.0.0" = _NOYXQuR5;
         "pkg-1.0.1" = _6wzTdaZh;
         "pkg-1.0.2" = _WXFecncJ;
@@ -52,7 +64,9 @@ let
         "pkg-1.1.1" = _lzrKaorv;
         "pkg-1.1.2" = _XE9qje7T;
         "pkg-1.2.0" = _DKEqXEmr;
-        "default" = _DKEqXEmr;
+        "pkg-1.3.0" = _PNrg5XqQ;
+        "pkg-1.3.1" = _NVK1yFUh;
+        "default" = _NVK1yFUh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "argentum-extras";

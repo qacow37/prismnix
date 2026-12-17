@@ -136,6 +136,56 @@ let
             "file" = "SignPlates-NeoForge-26.1-1.1.2.jar";
             "hash" = "sha512-eVOje3SNYKnEDsuaD+ROZrD/SX41gCS3Z531FZQ5c6IuOr1fd7WODHDs6QZ2w1f6Fo9gLENqOxuIRtQ4Ix340w==";
         };
+        _8iWDEnhK = {
+            "id" = "8iWDEnhK";
+            "file" = "SignPlates-Fabric-1.20.1-v1.2.1.jar";
+            "hash" = "sha512-bnrefV99/w0Gk4LKP6kbzNYAQsHlirxud6Z28E5TE7qtOpdozrDXFaZ9Nt3qqWt7MkxtQ5xzKU5DO/1Gdiydqw==";
+        };
+        _21tPq2dp = {
+            "id" = "21tPq2dp";
+            "file" = "SignPlates-Fabric-1.21.1-v1.2.1.jar";
+            "hash" = "sha512-8JOK3A+er2oZmS1GSnx/dx8Yr/7h9FOxicESbaxyTvkaxwCRk47vpndEkdEw7t+eoN1yzhNnvTDpe+4vGfQdDA==";
+        };
+        _ttl1ihRa = {
+            "id" = "ttl1ihRa";
+            "file" = "SignPlates-Fabric-26.1.x-v1.2.1.jar";
+            "hash" = "sha512-3kP+5qksKSuZwNpx3fIK+biCKrT/4Tk4vgRmF0xqB2NPv30tHjUyo4fdYiqiqBELrle0gszuRo2yMPcWyeZrbA==";
+        };
+        _qQrQTb15 = {
+            "id" = "qQrQTb15";
+            "file" = "SignPlates-Fabric-26.2.x-v1.2.1.jar";
+            "hash" = "sha512-77AVHQJskZIXdoaOzSpuLYFINSB3Ea3N3E9DoACE1mhH4rqqS2z1Tes29/7yMNcwPbB4AC9vXABuy7pw2VWU0w==";
+        };
+        _1bMF1v4g = {
+            "id" = "1bMF1v4g";
+            "file" = "SignPlates-Fabric-26.3.x-v1.2.1.jar";
+            "hash" = "sha512-QNPvDo4eOK339UWtn00WhtHK+154y4Ou+OoiaBtkTNQ1U8hfe7b6mM69tGFfjYhT4VJX39WxEGowEAhm3T4GzA==";
+        };
+        _HILYOpW2 = {
+            "id" = "HILYOpW2";
+            "file" = "SignPlates-Forge-1.20.1-v1.2.1.jar";
+            "hash" = "sha512-/il1eP7S5sj2UpG3P2s0EiQImK/iEkVZ0N6rvSyBYn1QoWlIOdgp/chXTfChpqccCcDeXh39chD/jfRIngjELw==";
+        };
+        _wjSZa836 = {
+            "id" = "wjSZa836";
+            "file" = "SignPlates-NeoForge-1.21.1-v1.2.1.jar";
+            "hash" = "sha512-kWZX+a+pcvtAHvTjLQFhrb9zMkeob7S2Iw0f648qQKrWQ1VYuYxVKZtY//qRie2xhESxVMdlJk2ElERFNgpGAA==";
+        };
+        _Lp0GDSmx = {
+            "id" = "Lp0GDSmx";
+            "file" = "SignPlates-NeoForge-26.1.x-v1.2.1.jar";
+            "hash" = "sha512-hHfFuhOnV+dBZTKlsZwKSH8Tksr/nPDnH3T5AQmVJDXYkY4h25DqmNMYi5Tan0gN7aJGQU3NQtj5pnggUNBdYw==";
+        };
+        _b6rzzo8o = {
+            "id" = "b6rzzo8o";
+            "file" = "SignPlates-NeoForge-26.2.x-v1.2.1.jar";
+            "hash" = "sha512-/1jF9+rLAYQA4QgVcmBbYMxBEPoIooiK5Z5Fr+URVJua2jtPpbs4S67WSP3nX9h10gQCOYg6he8eHvn0RvXX7g==";
+        };
+        _h8WkWrPX = {
+            "id" = "h8WkWrPX";
+            "file" = "SignPlates-NeoForge-26.3.x-v1.2.1.jar";
+            "hash" = "sha512-ZOBvKLGqNt1BPxmkpSzBPZvSmj3kzxpo97nu6cds7MIsrBKxY3LBOYk2h54JnN/Rc+iQzrM4YTut6/IRCeLmUw==";
+        };
     in {
         "V9SQOmr0" = _V9SQOmr0;
         "mXHfSp77" = _mXHfSp77;
@@ -164,19 +214,29 @@ let
         "6TRwWVqd" = _6TRwWVqd;
         "W0VvGcFQ" = _W0VvGcFQ;
         "BEPwoP9H" = _BEPwoP9H;
+        "8iWDEnhK" = _8iWDEnhK;
+        "21tPq2dp" = _21tPq2dp;
+        "ttl1ihRa" = _ttl1ihRa;
+        "qQrQTb15" = _qQrQTb15;
+        "1bMF1v4g" = _1bMF1v4g;
+        "HILYOpW2" = _HILYOpW2;
+        "wjSZa836" = _wjSZa836;
+        "Lp0GDSmx" = _Lp0GDSmx;
+        "b6rzzo8o" = _b6rzzo8o;
+        "h8WkWrPX" = _h8WkWrPX;
         "forge-1.16.5" = _V9SQOmr0;
         "forge-1.18.2" = _mXHfSp77;
         "forge-1.19.2" = _Lyt3DoBR;
-        "forge-1.20.1" = _AvISChOF;
-        "fabric-1.20.1" = _1i3noE4m;
+        "forge-1.20.1" = _HILYOpW2;
+        "fabric-1.20.1" = _8iWDEnhK;
         "fabric-1.20.2" = _1i3noE4m;
         "fabric-1.20.3" = _1i3noE4m;
         "fabric-1.20.4" = _1i3noE4m;
-        "fabric-1.21.1" = _RIkPB7u5;
+        "fabric-1.21.1" = _21tPq2dp;
         "fabric-1.21.4" = _RIkPB7u5;
-        "fabric-26.1" = _W0VvGcFQ;
-        "fabric-26.1.1" = _W0VvGcFQ;
-        "fabric-26.1.2" = _W0VvGcFQ;
+        "fabric-26.1" = _ttl1ihRa;
+        "fabric-26.1.1" = _ttl1ihRa;
+        "fabric-26.1.2" = _ttl1ihRa;
         "fabric-1.21.2" = _RIkPB7u5;
         "fabric-1.21.3" = _RIkPB7u5;
         "fabric-1.21.5" = _RIkPB7u5;
@@ -186,14 +246,18 @@ let
         "fabric-1.21.9" = _RIkPB7u5;
         "fabric-1.21.10" = _RIkPB7u5;
         "fabric-1.21.11" = _RIkPB7u5;
+        "fabric-26.2" = _qQrQTb15;
+        "fabric-26.3" = _1bMF1v4g;
         "neoforge-1.20.4" = _7INoi4nX;
-        "neoforge-1.21.1" = _6TRwWVqd;
+        "neoforge-1.21.1" = _wjSZa836;
         "neoforge-1.21.4" = _oAjpPOCs;
         "neoforge-1.21.6" = _3uBnPeRN;
         "neoforge-1.21.11" = _lGTJ1aSb;
-        "neoforge-26.1" = _BEPwoP9H;
-        "neoforge-26.1.1" = _BEPwoP9H;
-        "neoforge-26.1.2" = _BEPwoP9H;
+        "neoforge-26.1" = _Lp0GDSmx;
+        "neoforge-26.1.1" = _Lp0GDSmx;
+        "neoforge-26.1.2" = _Lp0GDSmx;
+        "neoforge-26.2" = _b6rzzo8o;
+        "neoforge-26.3" = _h8WkWrPX;
         "pkg-v1.0.2-Forge-1.16.5" = _V9SQOmr0;
         "pkg-v1.0.2-Forge-1.18.2" = _mXHfSp77;
         "pkg-v1.0.2-Forge-1.19.2" = _Lyt3DoBR;
@@ -221,7 +285,17 @@ let
         "pkg-v1.1.2-NeoForge-1.21.1" = _6TRwWVqd;
         "pkg-v1.1.2-Fabric-26.1.x" = _W0VvGcFQ;
         "pkg-v1.1.2-NeoForge-26.1.x" = _BEPwoP9H;
-        "default" = _BEPwoP9H;
+        "pkg-v1.2.1-Fabric-1.20.1" = _8iWDEnhK;
+        "pkg-v1.2.1-Fabric-1.21.1" = _21tPq2dp;
+        "pkg-v1.2.1-Fabric-26.1.x" = _ttl1ihRa;
+        "pkg-v1.2.1-Fabric-26.2.x" = _qQrQTb15;
+        "pkg-v1.2.1-Fabric-26.3.x" = _1bMF1v4g;
+        "pkg-v1.2.1-Forge-1.20.1" = _HILYOpW2;
+        "pkg-v1.2.1-NeoForge-1.21.1" = _wjSZa836;
+        "pkg-v1.2.1-NeoForge-26.1.x" = _Lp0GDSmx;
+        "pkg-v1.2.1-NeoForge-26.2.x" = _b6rzzo8o;
+        "pkg-v1.2.1-NeoForge-26.3.x" = _h8WkWrPX;
+        "default" = _h8WkWrPX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sign-plates-letters-symbols";

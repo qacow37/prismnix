@@ -46,6 +46,11 @@ let
             "file" = "Advanced-Fishing-26.4-1.6.5.jar";
             "hash" = "sha512-MIZSwWDuaLvkGzIQgqYBUzN8uW3uSapKTnbCwHILFLHe1FIFMwNwmGdJPC1pPl6+uHvP8uwVRS9YPXZS/RQsjQ==";
         };
+        _eB7cPp2R = {
+            "id" = "eB7cPp2R";
+            "file" = "Advanced-Fishing-26.4-1.7.0.jar";
+            "hash" = "sha512-FZFUOi5Mg9zgfKn+6qM1Bx9qxwQEsLYh8r4Y27EInaID4IlkPUypTd1BxZuaOARcbrVEPmAPlJh7MZv6e5orgg==";
+        };
     in {
         "Q8R3kZOA" = _Q8R3kZOA;
         "4JBv3D4Z" = _4JBv3D4Z;
@@ -56,13 +61,14 @@ let
         "PaHRJjCY" = _PaHRJjCY;
         "Ulfg1CcD" = _Ulfg1CcD;
         "5Zj0biAk" = _5Zj0biAk;
+        "eB7cPp2R" = _eB7cPp2R;
         "neoforge-1.21.11" = _ggPm6Wde;
         "neoforge-26.1" = _4u5MIh2Y;
         "neoforge-26.1.1" = _4u5MIh2Y;
         "neoforge-26.1.2" = _4u5MIh2Y;
         "neoforge-26.2" = _PaHRJjCY;
         "neoforge-26.3" = _Ulfg1CcD;
-        "neoforge-26.4" = _5Zj0biAk;
+        "neoforge-26.4" = _eB7cPp2R;
         "forge-1.12.2" = _4JBv3D4Z;
         "pkg-1.6.1" = _Q8R3kZOA;
         "pkg-1.3.3" = _4JBv3D4Z;
@@ -70,7 +76,8 @@ let
         "pkg-1.6.3" = _gHRrOYK1;
         "pkg-1.6.4" = _PaHRJjCY;
         "pkg-1.6.5" = _5Zj0biAk;
-        "default" = _5Zj0biAk;
+        "pkg-1.7.0" = _eB7cPp2R;
+        "default" = _eB7cPp2R;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-fishing";

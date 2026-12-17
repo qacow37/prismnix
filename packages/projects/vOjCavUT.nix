@@ -221,6 +221,11 @@ let
             "file" = "NarutoDestination-2.1.7.jar";
             "hash" = "sha512-MCgKxaHwQghzSf+ztkJuWcs+uXp5kiesGRuNiWFXGXHeR/frPMmGvSE5x8hXpsamMAmmT8jOKUrKo5l1bYROBw==";
         };
+        _sAO43J6N = {
+            "id" = "sAO43J6N";
+            "file" = "NarutoDestination-2.1.8.jar";
+            "hash" = "sha512-ymJY/EEdqDj6OdTcW/R7moflFABKHEPyWJRIsO/B2le4OaPrgnqXL2B85QdP65CXVBIBwiqTn0cRpmULxBOeHw==";
+        };
     in {
         "bm1ht585" = _bm1ht585;
         "Yu5vrPQC" = _Yu5vrPQC;
@@ -266,8 +271,9 @@ let
         "sTnNyaWf" = _sTnNyaWf;
         "Z1uSlMyQ" = _Z1uSlMyQ;
         "IYrEBKTy" = _IYrEBKTy;
+        "sAO43J6N" = _sAO43J6N;
         "forge-1.7.10" = _ii1jZrab;
-        "neoforge-26.2" = _IYrEBKTy;
+        "neoforge-26.2" = _sAO43J6N;
         "pkg-1.0.0" = _bm1ht585;
         "pkg-1.1.0" = _Yu5vrPQC;
         "pkg-1.2.0" = _fhPKfYU1;
@@ -312,7 +318,8 @@ let
         "pkg-2.1.5" = _sTnNyaWf;
         "pkg-2.1.6" = _Z1uSlMyQ;
         "pkg-2.1.7" = _IYrEBKTy;
-        "default" = _IYrEBKTy;
+        "pkg-2.1.8" = _sAO43J6N;
+        "default" = _sAO43J6N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "naruto-destination";

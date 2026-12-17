@@ -46,6 +46,26 @@ let
             "file" = "illager_paintings-1.0.0 Neoforge 26.2.jar";
             "hash" = "sha512-4yuEZM6C/FYosUEZ3KE4tWNYAef7BGirjw+vmuIMH7fkOMJSwc3HegT/wMfzDFCNPVbZKLkA9NobJ7blDVluRg==";
         };
+        _bSw3xLLW = {
+            "id" = "bSw3xLLW";
+            "file" = "illager_paintings-1.0.0-fabric-26.3.jar";
+            "hash" = "sha512-dzLOK46i0K/akPYAZzTj/xHdMpZCJnjlJ6RIZuK+wtNEHrmn92cv7SJ3FWBgEo+eNMBXGELoKY5SD7yCbsvHaQ==";
+        };
+        _E1M0chNe = {
+            "id" = "E1M0chNe";
+            "file" = "illager_paintings-1.0.0-neoforge-26.3.jar";
+            "hash" = "sha512-dV/Sj4RKaPZKqMe+ssC0qKUAqsJcOI0EMQ29NNoj7Lu/dSWRniWzj5+niRP8HM2Jx1Vfq4qMVjaSoaKHK8LNAA==";
+        };
+        _357vkWan = {
+            "id" = "357vkWan";
+            "file" = "illager_paintings-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-TX57bWhkDbHKpknYHvcl9sYIVC4LOUXkuIT4FvHfBmFX+6O6CM4f9zDphUAvtcFU9RULeg91WHGDQA0AKEgZkQ==";
+        };
+        _yrWag62R = {
+            "id" = "yrWag62R";
+            "file" = "illager_paintings-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-4xOciEDADJa5Af8XbiLMIaMNXK0MVaDIAqT9VdkGTkl/IyhWRuKAO6bHooHca47HqXI3UEB8e4Jaj4WkDG1+yQ==";
+        };
     in {
         "aOdnxv2O" = _aOdnxv2O;
         "pZ3Sj4nx" = _pZ3Sj4nx;
@@ -56,17 +76,25 @@ let
         "W2c33JB4" = _W2c33JB4;
         "ui0kFX4q" = _ui0kFX4q;
         "5VvIvk0M" = _5VvIvk0M;
+        "bSw3xLLW" = _bSw3xLLW;
+        "E1M0chNe" = _E1M0chNe;
+        "357vkWan" = _357vkWan;
+        "yrWag62R" = _yrWag62R;
         "forge-1.20.1" = _aOdnxv2O;
         "fabric-1.21.1" = _pZ3Sj4nx;
         "fabric-1.21.11" = _iXVbwfgz;
         "fabric-26.1.2" = _dCnDeUrt;
         "fabric-26.2" = _ui0kFX4q;
+        "fabric-26.3" = _bSw3xLLW;
+        "fabric-26.4" = _357vkWan;
         "neoforge-1.21.1" = _O4Ja4PKA;
         "neoforge-1.21.11" = _qX7PGsRO;
         "neoforge-26.1.2" = _W2c33JB4;
         "neoforge-26.2" = _5VvIvk0M;
-        "pkg-1.0.0" = _5VvIvk0M;
-        "default" = _5VvIvk0M;
+        "neoforge-26.3" = _E1M0chNe;
+        "neoforge-26.4" = _yrWag62R;
+        "pkg-1.0.0" = _yrWag62R;
+        "default" = _yrWag62R;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "illager-paintings";

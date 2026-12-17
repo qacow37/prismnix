@@ -36,6 +36,11 @@ let
             "file" = "durabilityplus_1.20.5-1.1.0.jar";
             "hash" = "sha512-zw2ff4xXv+gt6rZgAImKxTRgcg0P1F8sOF+OvhY871zzmEGi8Wr4VyqiLxT5pLdMyvvLHe8KXS4rOiLwNDpDsQ==";
         };
+        _TWyctujJ = {
+            "id" = "TWyctujJ";
+            "file" = "durabilityplus-2.0.0.jar";
+            "hash" = "sha512-bRpyX+HtkKk2PI0hoZUjJIZ34KAUY2CVWU+eH0R7nGAEfCj6+9rtZWqfvRvMzzikUkHx9/ymcuTReoxaPJRa2Q==";
+        };
     in {
         "wft91DhY" = _wft91DhY;
         "lNlHWPaC" = _lNlHWPaC;
@@ -44,6 +49,7 @@ let
         "JMCoXnIO" = _JMCoXnIO;
         "EjAedJXI" = _EjAedJXI;
         "xoq7hD8B" = _xoq7hD8B;
+        "TWyctujJ" = _TWyctujJ;
         "fabric-1.19.2" = _EjAedJXI;
         "fabric-1.19" = _EjAedJXI;
         "fabric-1.19.1" = _EjAedJXI;
@@ -69,12 +75,19 @@ let
         "fabric-1.21.9" = _xoq7hD8B;
         "fabric-1.21.10" = _xoq7hD8B;
         "fabric-1.21.11" = _xoq7hD8B;
+        "fabric-26.4" = _TWyctujJ;
+        "fabric-26.3" = _TWyctujJ;
+        "fabric-26.2" = _TWyctujJ;
+        "fabric-26.1.2" = _TWyctujJ;
+        "fabric-26.1.1" = _TWyctujJ;
+        "fabric-26.1" = _TWyctujJ;
         "pkg-1.0.0" = _wft91DhY;
         "pkg-1.0.1" = _lNlHWPaC;
         "pkg-1.0.2" = _EBBxdCY4;
         "pkg-1.0.3" = _EjAedJXI;
         "pkg-1.1.0" = _xoq7hD8B;
-        "default" = _xoq7hD8B;
+        "pkg-2.0.0" = _TWyctujJ;
+        "default" = _TWyctujJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "durability-plus";

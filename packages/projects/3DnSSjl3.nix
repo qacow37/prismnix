@@ -156,6 +156,11 @@ let
             "file" = "Slate_Work-3.1.0-hex-pre48.jar";
             "hash" = "sha512-APrVPEc/Cdf5Bv/e7m7qxfIK1dfySPibjGQpKSa8WKRRbp/oep3gUWIUVYNbPwzKvsT0Zet0S/Iwrc0LUFYLfg==";
         };
+        _HGLZd9MI = {
+            "id" = "HGLZd9MI";
+            "file" = "Slate_Work-2.4.0.jar";
+            "hash" = "sha512-cPBxOVQstKrhLOhK2+je6qWW6DsMRbFc0ChMNAtHktP/5AJAS4+06+83zJXdz6//PLs+4U7oGREiJaPxEEWz1w==";
+        };
     in {
         "Ur5LYIfY" = _Ur5LYIfY;
         "cdPRAPO5" = _cdPRAPO5;
@@ -188,7 +193,8 @@ let
         "kBoXMzCI" = _kBoXMzCI;
         "LrUHpTa1" = _LrUHpTa1;
         "AdDehgK0" = _AdDehgK0;
-        "fabric-1.20.1" = _yUAyayIn;
+        "HGLZd9MI" = _HGLZd9MI;
+        "fabric-1.20.1" = _HGLZd9MI;
         "fabric-1.21.1" = _AdDehgK0;
         "pkg-0.1.0" = _Ur5LYIfY;
         "pkg-0.2.2" = _cdPRAPO5;
@@ -221,7 +227,8 @@ let
         "pkg-3.0.1" = _kBoXMzCI;
         "pkg-3.0.2" = _LrUHpTa1;
         "pkg-3.1.0" = _AdDehgK0;
-        "default" = _AdDehgK0;
+        "pkg-2.4.0" = _HGLZd9MI;
+        "default" = _HGLZd9MI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "slate-works";

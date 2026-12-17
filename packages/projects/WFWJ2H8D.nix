@@ -126,6 +126,51 @@ let
             "file" = "better_party_ftb_teams-neoforge-26.1.2-1.0.2.jar";
             "hash" = "sha512-RrrYRzTe/CejePXVVLZZRsyctKXKQDgUSu8xfbc/I65PjEvFqRQbFickyKS5XjUFswZtJH2lK0Bal3OEIDKUbg==";
         };
+        _M5pOkBoX = {
+            "id" = "M5pOkBoX";
+            "file" = "better_party_ftb_teams-fabric-26.1-1.0.3.jar";
+            "hash" = "sha512-SFru1p3IaXI3jc66GTrcHBU6Dn0q/7Z4pIBH4VqQF4IFkovFCOlynUf7OQuYlIoOy9Fi3DH3B/kg7nYakpncbA==";
+        };
+        _YA6Pm0dX = {
+            "id" = "YA6Pm0dX";
+            "file" = "better_party_ftb_teams-fabric-1.20.1-1.0.3.jar";
+            "hash" = "sha512-xiaqyiYoVzyl9j56ymFL8YptuSiVgoa01RfWwZ297e8MBV4M9jBj+fQxuGLElU6aMWSw8/GPzIL919waGc2bNw==";
+        };
+        _k9KRGbCb = {
+            "id" = "k9KRGbCb";
+            "file" = "better_party_ftb_teams-fabric-1.21.1-1.0.3.jar";
+            "hash" = "sha512-NP/6GK4Xfp6UCPP2kbSSwD0XsFVKy3PJhvKq/fM36+3x29U2ejleyzsUf1jGVf+MZWkxVL62eJpC/TnR4FvBwA==";
+        };
+        _EraIWzOV = {
+            "id" = "EraIWzOV";
+            "file" = "better_party_ftb_teams-forge-1.20.1-1.0.3.jar";
+            "hash" = "sha512-+ElCijPHVtO0CI0ksEgj7ct4K1gL0MKNNCVFfxCydKmsiHxudVfyVPUs+oUtlQyDVdE+vii0GIDFwTy8FYMsrA==";
+        };
+        _hxBWda2m = {
+            "id" = "hxBWda2m";
+            "file" = "better_party_ftb_teams-neoforge-1.20.1-1.0.3.jar";
+            "hash" = "sha512-kqjrFJ5mSEn5mfvWLHRXHWMojij5QavYnZt1GTAnjmQ4jRWxDEXeqXyfGsa7g9JZLAwQlx4WJBn17NLzx+S6zg==";
+        };
+        _BbYP00VD = {
+            "id" = "BbYP00VD";
+            "file" = "better_party_ftb_teams-neoforge-1.21.1-1.0.3.jar";
+            "hash" = "sha512-D0GWD57cOcBJV8h8VYNkfjAt139TFX3aa9PmyEnq7RNVWE8eS/E79Xf/x8Fwjzuy6Z1aHkRIXixRQVqrjeh73g==";
+        };
+        _p9bBU6Vx = {
+            "id" = "p9bBU6Vx";
+            "file" = "better_party_ftb_teams-neoforge-26.1-1.0.3.jar";
+            "hash" = "sha512-TsiFNRHIOOfH8XA+4xdkdZ6BFuoUfw9qhd6uyd4j+Oc3ZraJkPgM7TYpRMy42XyTuUpTsUiop1AqyFGuqtaYTg==";
+        };
+        _q0fD2oeu = {
+            "id" = "q0fD2oeu";
+            "file" = "better_party_ftb_teams-neoforge-26.1.1-1.0.3.jar";
+            "hash" = "sha512-intXEtkTxyxTRFwKuXnx+EC6nRKgDRG8rVZUuQNSW0lGFC1EWZZgJ1n6pqpsG8zFYqvOwqle6eqhR6pPGpSkrg==";
+        };
+        _JTjePPvu = {
+            "id" = "JTjePPvu";
+            "file" = "better_party_ftb_teams-neoforge-26.1.2-1.0.3.jar";
+            "hash" = "sha512-Kk5IhJYUCHLf5COVhmAE0LWcZobrCOxYoAJrF6c2hSAbqoBoWqR5RqZm7lE0QQMvLD6LxjiRrNf8Kp5RUq8i7A==";
+        };
     in {
         "ok2wlzxx" = _ok2wlzxx;
         "82YNLQKT" = _82YNLQKT;
@@ -152,21 +197,31 @@ let
         "RfBGWhFF" = _RfBGWhFF;
         "18WcOk06" = _18WcOk06;
         "MtvExS2I" = _MtvExS2I;
-        "neoforge-26.1" = _RfBGWhFF;
-        "neoforge-26.1.1" = _18WcOk06;
-        "neoforge-26.1.2" = _MtvExS2I;
-        "neoforge-1.21.1" = _wW9z7jl1;
-        "neoforge-1.20.1" = _slZtuSLh;
-        "fabric-26.1" = _EtCbJfgl;
-        "fabric-26.1.1" = _EtCbJfgl;
-        "fabric-26.1.2" = _EtCbJfgl;
-        "fabric-1.21.1" = _A3W10oB0;
-        "fabric-1.20.1" = _i0T486TW;
-        "forge-1.20.1" = _IlANRpz1;
+        "M5pOkBoX" = _M5pOkBoX;
+        "YA6Pm0dX" = _YA6Pm0dX;
+        "k9KRGbCb" = _k9KRGbCb;
+        "EraIWzOV" = _EraIWzOV;
+        "hxBWda2m" = _hxBWda2m;
+        "BbYP00VD" = _BbYP00VD;
+        "p9bBU6Vx" = _p9bBU6Vx;
+        "q0fD2oeu" = _q0fD2oeu;
+        "JTjePPvu" = _JTjePPvu;
+        "neoforge-26.1" = _p9bBU6Vx;
+        "neoforge-26.1.1" = _q0fD2oeu;
+        "neoforge-26.1.2" = _JTjePPvu;
+        "neoforge-1.21.1" = _BbYP00VD;
+        "neoforge-1.20.1" = _hxBWda2m;
+        "fabric-26.1" = _M5pOkBoX;
+        "fabric-26.1.1" = _M5pOkBoX;
+        "fabric-26.1.2" = _M5pOkBoX;
+        "fabric-1.21.1" = _k9KRGbCb;
+        "fabric-1.20.1" = _YA6Pm0dX;
+        "forge-1.20.1" = _EraIWzOV;
         "pkg-1.0.0" = _SQOSBpJm;
         "pkg-1.0.1" = _wRo4w7IV;
         "pkg-1.0.2" = _MtvExS2I;
-        "default" = _MtvExS2I;
+        "pkg-1.0.3" = _JTjePPvu;
+        "default" = _JTjePPvu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-party-x-ftb-teams";

@@ -91,6 +91,66 @@ let
             "file" = "bigger-boats-1.0.2.jar";
             "hash" = "sha512-+2p2m8M04QcCkGlEct353xHsQiMxwl1KWfoAzxSKctqdOzgcKMP1uMoUYXsGEwQujn4thiKZkbkmo+ucBH1vTQ==";
         };
+        _xwaEJ0LW = {
+            "id" = "xwaEJ0LW";
+            "file" = "bigger-boats-1.1.0.jar";
+            "hash" = "sha512-zjaJhrpOx8awRE48H9cJN1iKHfiUS2fAnJY8ooPd6Ack+Rt/Q5uydyMj/SezjwbNrEBbNKTkq8qcjWXWoUnF4g==";
+        };
+        _7vNIeTEW = {
+            "id" = "7vNIeTEW";
+            "file" = "bigger-boats-1.1.0.jar";
+            "hash" = "sha512-2WYtKcPrIotISVAaJovzFwdBYxi8eWO8798J97oxzl7eXj3+akr5f6t5cKDolz8RnTUlbKkgXlqxD3E03Z16yw==";
+        };
+        _HRkWKvKy = {
+            "id" = "HRkWKvKy";
+            "file" = "bigger-boats-1.1.0.jar";
+            "hash" = "sha512-ctIA+y4C9RrnKtYy9o1StRjKPHLmY7Vrc8vaneTxoxXmRL/vZ+m6VsJpSTOdSu8DdVgN3ZXlhkg+VMcWsfe2Dg==";
+        };
+        _uIunf2II = {
+            "id" = "uIunf2II";
+            "file" = "bigger-boats-1.1.0.jar";
+            "hash" = "sha512-WxWxu5hT6lFAvU8NGGdY9hBmVgSqlTl1q7Sg8a5GIHlNi8IukL2O0/wdhFagxJmpMxMLBYfuUWdK9RX2xFHPjw==";
+        };
+        _hRPxrkHG = {
+            "id" = "hRPxrkHG";
+            "file" = "bigger-boats-1.1.0.jar";
+            "hash" = "sha512-1bscpj4wRupHO3t7qqQ+BHbCsZcCLaH/BTgeUjvlQafdRChipaejcOdNDOzJgMRcJApfOiNpsAzmkPFxLy8aEQ==";
+        };
+        _z9hh2LYn = {
+            "id" = "z9hh2LYn";
+            "file" = "bigger-boats-1.1.0.jar";
+            "hash" = "sha512-41mIfIhjULloTF1PH7aetBILI78XP1W7/M1jfFP+LYcxRmu91rnOn/smOnSdPz5Ex3Keb30y25rMTvU0Nsb7QA==";
+        };
+        _FlKms6a7 = {
+            "id" = "FlKms6a7";
+            "file" = "bigger-boats-1.1.0.jar";
+            "hash" = "sha512-JvAx+Ua6UvME3XAgQ+AwQczmegRWqFNg0BCRDQwHsV7/7uM6nznvgiKkB5CLiWLfUBLaL/VY8yHS72TIcJyZLQ==";
+        };
+        _KIyHpxzM = {
+            "id" = "KIyHpxzM";
+            "file" = "bigger-boats-1.1.0.jar";
+            "hash" = "sha512-sK9l2f7MjRBHuSwE0w4ZuSPhByBt50elYLlBd9CDHdzRc2GMbexrIVswsZ3oRd1j3uWV4FFWRi6BsH0J4BwRHA==";
+        };
+        _aNjbfn59 = {
+            "id" = "aNjbfn59";
+            "file" = "bigger-boats-1.1.1.jar";
+            "hash" = "sha512-B4tkWowRU+THvniR7KNFsIpEBs+t4DGVjgyVoA2pV+xlMMAfZBcpc6d5Vqrlu/kk2p0dKupfHzxfy6hROSkt0w==";
+        };
+        _ZMcvkrXY = {
+            "id" = "ZMcvkrXY";
+            "file" = "bigger-boats-1.1.1.jar";
+            "hash" = "sha512-CAVWpAjgeOfZH+bxAOpbzUNUlciBrEvlArD070LZF5i56652fTvzN5YJP6sYBJKqamC/mCWe/PzBbt2dQ7iqFQ==";
+        };
+        _XtnheB9k = {
+            "id" = "XtnheB9k";
+            "file" = "bigger-boats-1.1.1.jar";
+            "hash" = "sha512-TICDD2BrFftvuciLkQc4xJqSZjLtBicN6n9Q/PVVWipZNeTQRz2rGsAZFnDTicAWSbceWaQJjzY12VTeK0heqw==";
+        };
+        _LJ3T71Kp = {
+            "id" = "LJ3T71Kp";
+            "file" = "bigger-boats-1.1.1.jar";
+            "hash" = "sha512-RLRZ8H9HT5qNeB37rhdQXEyREFsLE4B4wGiMlZZuzHNZrrHVdrouaRMgJHup2DWYYq7V0/wIJSPqfNya3RnpOg==";
+        };
     in {
         "7VszMwsz" = _7VszMwsz;
         "Wn7e3XTl" = _Wn7e3XTl;
@@ -110,33 +170,45 @@ let
         "9zfedOBL" = _9zfedOBL;
         "xlweyC6E" = _xlweyC6E;
         "Cug20dfv" = _Cug20dfv;
-        "fabric-1.20" = _azkXykcg;
-        "fabric-1.20.1" = _azkXykcg;
-        "fabric-1.20.2" = _azkXykcg;
-        "fabric-1.20.3" = _azkXykcg;
-        "fabric-1.20.4" = _azkXykcg;
-        "fabric-1.20.5" = _ygVCRT7r;
-        "fabric-1.20.6" = _ygVCRT7r;
-        "fabric-1.21" = _ygVCRT7r;
-        "fabric-1.21.1" = _ygVCRT7r;
-        "fabric-1.21.2" = _ygVCRT7r;
-        "fabric-1.21.3" = _ygVCRT7r;
-        "fabric-1.21.4" = _ygVCRT7r;
-        "fabric-1.21.5" = _ygVCRT7r;
-        "fabric-1.21.6" = _ygVCRT7r;
-        "fabric-1.21.7" = _ygVCRT7r;
-        "fabric-1.21.8" = _ygVCRT7r;
-        "fabric-1.21.9" = _ygVCRT7r;
-        "fabric-1.21.10" = _ygVCRT7r;
-        "fabric-1.21.11" = _B0UU3uJ6;
-        "fabric-26.1" = _s18KUCIR;
-        "fabric-26.1.1" = _s18KUCIR;
-        "fabric-26.1.2" = _s18KUCIR;
+        "xwaEJ0LW" = _xwaEJ0LW;
+        "7vNIeTEW" = _7vNIeTEW;
+        "HRkWKvKy" = _HRkWKvKy;
+        "uIunf2II" = _uIunf2II;
+        "hRPxrkHG" = _hRPxrkHG;
+        "z9hh2LYn" = _z9hh2LYn;
+        "FlKms6a7" = _FlKms6a7;
+        "KIyHpxzM" = _KIyHpxzM;
+        "aNjbfn59" = _aNjbfn59;
+        "ZMcvkrXY" = _ZMcvkrXY;
+        "XtnheB9k" = _XtnheB9k;
+        "LJ3T71Kp" = _LJ3T71Kp;
+        "fabric-1.20" = _aNjbfn59;
+        "fabric-1.20.1" = _aNjbfn59;
+        "fabric-1.20.2" = _aNjbfn59;
+        "fabric-1.20.3" = _aNjbfn59;
+        "fabric-1.20.4" = _aNjbfn59;
+        "fabric-1.20.5" = _aNjbfn59;
+        "fabric-1.20.6" = _aNjbfn59;
+        "fabric-1.21" = _aNjbfn59;
+        "fabric-1.21.1" = _aNjbfn59;
+        "fabric-1.21.2" = _ZMcvkrXY;
+        "fabric-1.21.3" = _ZMcvkrXY;
+        "fabric-1.21.4" = _ZMcvkrXY;
+        "fabric-1.21.5" = _ZMcvkrXY;
+        "fabric-1.21.6" = _ZMcvkrXY;
+        "fabric-1.21.7" = _ZMcvkrXY;
+        "fabric-1.21.8" = _ZMcvkrXY;
+        "fabric-1.21.9" = _XtnheB9k;
+        "fabric-1.21.10" = _XtnheB9k;
+        "fabric-1.21.11" = _XtnheB9k;
+        "fabric-26.1" = _LJ3T71Kp;
+        "fabric-26.1.1" = _LJ3T71Kp;
+        "fabric-26.1.2" = _LJ3T71Kp;
         "fabric-26.2-pre-3" = _7SOT3TOv;
-        "fabric-26.2" = _1p9Zm6lu;
-        "fabric-26.3-snapshot-1" = _9zfedOBL;
-        "fabric-26.3" = _xlweyC6E;
-        "fabric-26.4" = _Cug20dfv;
+        "fabric-26.2" = _LJ3T71Kp;
+        "fabric-26.3-snapshot-1" = _xwaEJ0LW;
+        "fabric-26.3" = _LJ3T71Kp;
+        "fabric-26.4" = _LJ3T71Kp;
         "pkg-1.0.0+mc1.20-1.20.4" = _7VszMwsz;
         "pkg-1.0.0+mc1.20.5-1.21.10" = _Wn7e3XTl;
         "pkg-1.0.0+mc1.21.11" = _sb9snz5O;
@@ -149,7 +221,19 @@ let
         "pkg-1.0.1+mc26.3-snapshot-1" = _9zfedOBL;
         "pkg-1.0.2+mc26.3" = _xlweyC6E;
         "pkg-1.0.2+mc26.4" = _Cug20dfv;
-        "default" = _Cug20dfv;
+        "pkg-1.1.0+mc26.3-snapshot-1" = _xwaEJ0LW;
+        "pkg-1.1.0+mc26.3" = _7vNIeTEW;
+        "pkg-1.1.0+mc26.4" = _HRkWKvKy;
+        "pkg-1.1.0+mc1.21.2-1.21.8" = _uIunf2II;
+        "pkg-1.1.0+mc1.21.9-1.21.11" = _hRPxrkHG;
+        "pkg-1.1.0+mc26.1-26.1.2" = _z9hh2LYn;
+        "pkg-1.1.0+mc26.2" = _FlKms6a7;
+        "pkg-1.1.0+mc1.20-1.21.1" = _KIyHpxzM;
+        "pkg-1.1.1+mc1.20-1.21.1" = _aNjbfn59;
+        "pkg-1.1.1+mc1.21.2-1.21.8" = _ZMcvkrXY;
+        "pkg-1.1.1+mc1.21.9-1.21.11" = _XtnheB9k;
+        "pkg-1.1.1+mc26.1-26.4" = _LJ3T71Kp;
+        "default" = _LJ3T71Kp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bigger-boats";

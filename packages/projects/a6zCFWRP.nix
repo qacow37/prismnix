@@ -71,6 +71,16 @@ let
             "file" = "wispwillow-2.0.0.jar";
             "hash" = "sha512-6wGCf7z0fy+3s1zI2osEDCTkzE/7L3trEA9M61sdO7vuE+iHUhp0YbP3lTDp0Lg66f2iDZ4N9UL4f+kXFl7RTg==";
         };
+        _y2pb9aGE = {
+            "id" = "y2pb9aGE";
+            "file" = "wispwillow-2.1.0-mc1.21.1.jar";
+            "hash" = "sha512-lBHgvMtwH3xkLpgjsJ3UUDxgfLqLgXL+l2kXDjMbjqbiaFTXB6gdzQ+OiqfIxy5W9kDOfzjoPan+OBYi8tWnjw==";
+        };
+        _F0dzczYf = {
+            "id" = "F0dzczYf";
+            "file" = "wispwillow-2.1.0-mc26.2.jar";
+            "hash" = "sha512-1u9yZCX9kHD01lCawk44Fhqg+00R2Am0cNwARO2LuXRTS112ZI3WjHuENToajwTSnxRu6lQwmz50gydSIEyWsQ==";
+        };
     in {
         "YgvzMMBi" = _YgvzMMBi;
         "HLy52FxI" = _HLy52FxI;
@@ -86,9 +96,11 @@ let
         "FZjFpeNj" = _FZjFpeNj;
         "Gdg23F4Q" = _Gdg23F4Q;
         "qf776EYW" = _qf776EYW;
+        "y2pb9aGE" = _y2pb9aGE;
+        "F0dzczYf" = _F0dzczYf;
         "neoforge-1.21" = _Utn4JZzD;
-        "neoforge-1.21.1" = _qf776EYW;
-        "neoforge-26.2" = _Gdg23F4Q;
+        "neoforge-1.21.1" = _y2pb9aGE;
+        "neoforge-26.2" = _F0dzczYf;
         "pkg-1.1.0" = _YgvzMMBi;
         "pkg-1.2.0" = _HLy52FxI;
         "pkg-1.2.1-hotfix" = _2B9F2rww;
@@ -102,7 +114,8 @@ let
         "pkg-1.4.2" = _I9Fosye0;
         "pkg-1.4.3" = _FZjFpeNj;
         "pkg-2.0.0" = _qf776EYW;
-        "default" = _qf776EYW;
+        "pkg-2.1.0" = _F0dzczYf;
+        "default" = _F0dzczYf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wisp-willow";

@@ -556,6 +556,11 @@ let
             "file" = "veil-fabric-1.21.1-4.5.3.jar";
             "hash" = "sha512-wfElSnW96/ALxqLQSt8vmkkYIWn/Io+iKZnS63UWuTmGOi3qx5t0H+bkclab5yn1BH5D/Olq13nGKiwM13lABA==";
         };
+        _YxSMQDbe = {
+            "id" = "YxSMQDbe";
+            "file" = "veil-neoforge-1.21.1-4.5.3.jar";
+            "hash" = "sha512-nQzP2Jv3TBPScCXUkyCM2PuMzkHTwTgvdjhXIQHAEX9NnlcWksY+UDMiJwPtXpitmuhWOPnVfbdduUVfAl8Xeg==";
+        };
     in {
         "6heJsUtf" = _6heJsUtf;
         "CFZtfvMS" = _CFZtfvMS;
@@ -668,7 +673,8 @@ let
         "IPPpMp5P" = _IPPpMp5P;
         "aYgt0hMt" = _aYgt0hMt;
         "mI1S4lSQ" = _mI1S4lSQ;
-        "neoforge-1.21.1" = _aYgt0hMt;
+        "YxSMQDbe" = _YxSMQDbe;
+        "neoforge-1.21.1" = _YxSMQDbe;
         "fabric-1.21.1" = _mI1S4lSQ;
         "pkg-1.2.0" = _CFZtfvMS;
         "pkg-1.2.1" = _kVKbd9na;
@@ -725,8 +731,8 @@ let
         "pkg-4.5.0" = _XHuGsrEm;
         "pkg-4.5.1" = _CDwhHtxo;
         "pkg-4.5.2" = _IPPpMp5P;
-        "pkg-4.5.3" = _mI1S4lSQ;
-        "default" = _mI1S4lSQ;
+        "pkg-4.5.3" = _YxSMQDbe;
+        "default" = _YxSMQDbe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "veil";

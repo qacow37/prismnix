@@ -166,6 +166,21 @@ let
             "file" = "MoreSlabs-fabric-26.3-1.10.0.jar";
             "hash" = "sha512-Q9uqxe/pFtNMPWan94KvoRDg/qcwmZNfgxIrJjx8XGoWKmKe4b0XlEvX3thggNB1DDw3NnHRM0BGYuOTeQ/sdA==";
         };
+        _ahuKmmwz = {
+            "id" = "ahuKmmwz";
+            "file" = "MoreSlabs-forge-26.4-1.10.1.jar";
+            "hash" = "sha512-bQjNHbxjR4rpebKxiESMj1Qfl+77vqWM/2K45JaxGgWDd0RS/E3molqRFkzLpstGKy5TTcFl2x8YsfAQc2f44g==";
+        };
+        _hB8mdFO9 = {
+            "id" = "hB8mdFO9";
+            "file" = "MoreSlabs-neoforge-26.4-1.10.1.jar";
+            "hash" = "sha512-8NKRrZnx2fHepT/Qj665QFRtFxsmmg7YNaQai6ygunXo4joAC12ICgTWXewQPZ/3Kj1GAOt7wMWYXGEwsH4DuA==";
+        };
+        _wQFRuEmK = {
+            "id" = "wQFRuEmK";
+            "file" = "MoreSlabs-fabric-26.4-1.10.1.jar";
+            "hash" = "sha512-BpkVaf05dtw7SaafVjPYrtCJAEMQnaFPr1LEr9LKnN9YTeguW6pE2HW1gu1sqsF9xnisdXXv16qO/Dd9aZnffQ==";
+        };
     in {
         "fNlTPAGY" = _fNlTPAGY;
         "Fbrx5NTG" = _Fbrx5NTG;
@@ -200,6 +215,9 @@ let
         "S32P8n8z" = _S32P8n8z;
         "c3Axb7cQ" = _c3Axb7cQ;
         "kmyHLN6i" = _kmyHLN6i;
+        "ahuKmmwz" = _ahuKmmwz;
+        "hB8mdFO9" = _hB8mdFO9;
+        "wQFRuEmK" = _wQFRuEmK;
         "fabric-1.20.1" = _fNlTPAGY;
         "fabric-1.20.2" = _dRdpKcGI;
         "fabric-1.20.4" = _t07mfj54;
@@ -210,6 +228,7 @@ let
         "fabric-1.21.11" = _nA5WMFui;
         "fabric-26.1.2" = _ZGc7iKCC;
         "fabric-26.3" = _kmyHLN6i;
+        "fabric-26.4" = _wQFRuEmK;
         "forge-1.20.1" = _Fbrx5NTG;
         "forge-1.20.2" = _pAsjWCg4;
         "forge-1.20.4" = _lOdbFsFH;
@@ -221,6 +240,7 @@ let
         "forge-1.21.11" = _BnyjYSS0;
         "forge-26.1.2" = _2EXMbzFX;
         "forge-26.3" = _S32P8n8z;
+        "forge-26.4" = _ahuKmmwz;
         "neoforge-1.20.4" = _izHl1xvl;
         "neoforge-1.21" = _GOlVkXpp;
         "neoforge-1.21.1" = _IZyd3Ixk;
@@ -229,6 +249,7 @@ let
         "neoforge-1.21.11" = _nDbekCWp;
         "neoforge-26.1.2" = _vg6xNdH1;
         "neoforge-26.3" = _c3Axb7cQ;
+        "neoforge-26.4" = _hB8mdFO9;
         "pkg-1.0.3" = _fNlTPAGY;
         "pkg-1.7.1" = _Fbrx5NTG;
         "pkg-1.7.2" = _unbmJnlu;
@@ -252,7 +273,8 @@ let
         "pkg-1.9.0" = _ZGc7iKCC;
         "pkg-1.9.0.1" = _vg6xNdH1;
         "pkg-1.10.0" = _kmyHLN6i;
-        "default" = _kmyHLN6i;
+        "pkg-1.10.1" = _wQFRuEmK;
+        "default" = _wQFRuEmK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-beautiful-slabs";

@@ -166,6 +166,21 @@ let
             "file" = "MoreTrapdoor-neoforge-26.3-1.5.0.jar";
             "hash" = "sha512-q8JAK60+EBqc7GN5H9/iRvCGuKlH832+NjultM4nNxbWaFQ3WNbkMS2f+tN1vRz1O6jaYNlEOuG6oLwLPIbh0A==";
         };
+        _6Zw6Sok7 = {
+            "id" = "6Zw6Sok7";
+            "file" = "MoreTrapdoor-forge-26.4-1.5.1.jar";
+            "hash" = "sha512-Qr5rXI9jxjc1netbyqEsJwaYCKyOxqlgrzVJTjp8q97NzAwXM6pqFwy29fpB2Zg33XY24BekGHViSA5f9cCxcw==";
+        };
+        _r68zhzmI = {
+            "id" = "r68zhzmI";
+            "file" = "MoreTrapdoor-neoforge-26.4-1.5.1.jar";
+            "hash" = "sha512-HqThinn9c7x1scRciy17+AIZSv8cgeb3DzMK7LNC00ICSpWuWXTDEw67o9fTzfSTKekHUT714c4PAF91Fi28Tw==";
+        };
+        _eztZOhN9 = {
+            "id" = "eztZOhN9";
+            "file" = "MoreTrapdoor-fabric-26.4-1.5.1.jar";
+            "hash" = "sha512-chf2w0aGIIVV+zJnI1wrtLW1AMw9YI9+JiWP3yQB5KU+lAqbLlnIBzjiNK8T4EViPoh6dCFh8Ou/Xvt435prnQ==";
+        };
     in {
         "C8R0AxyU" = _C8R0AxyU;
         "F70pRZWa" = _F70pRZWa;
@@ -200,6 +215,9 @@ let
         "BBVeGsIU" = _BBVeGsIU;
         "l4NnNPkG" = _l4NnNPkG;
         "y0CR7jor" = _y0CR7jor;
+        "6Zw6Sok7" = _6Zw6Sok7;
+        "r68zhzmI" = _r68zhzmI;
+        "eztZOhN9" = _eztZOhN9;
         "fabric-1.20.1" = _C8R0AxyU;
         "fabric-1.20.2" = _Skk4XMse;
         "fabric-1.20.4" = _xBTvZdxJ;
@@ -210,6 +228,7 @@ let
         "fabric-1.21.11" = _7w18KtUF;
         "fabric-26.1.2" = _dduMEUQL;
         "fabric-26.3" = _l4NnNPkG;
+        "fabric-26.4" = _eztZOhN9;
         "forge-1.20.1" = _F70pRZWa;
         "forge-1.20.2" = _XGEkOCxi;
         "forge-1.20.4" = _tvtml7yG;
@@ -221,6 +240,7 @@ let
         "forge-1.21.11" = _WwUaO7Wg;
         "forge-26.1.2" = _YzIB6v2L;
         "forge-26.3" = _BBVeGsIU;
+        "forge-26.4" = _6Zw6Sok7;
         "neoforge-1.20.4" = _AElyBvmh;
         "neoforge-1.21" = _m94eWCFf;
         "neoforge-1.21.1" = _wHXSyn5a;
@@ -229,6 +249,7 @@ let
         "neoforge-1.21.11" = _1P3J5PFX;
         "neoforge-26.1.2" = _Ae6Mavtr;
         "neoforge-26.3" = _y0CR7jor;
+        "neoforge-26.4" = _r68zhzmI;
         "pkg-1.0.4" = _C8R0AxyU;
         "pkg-1.1.8" = _F70pRZWa;
         "pkg-1.1.9" = _ATMd083Y;
@@ -252,7 +273,8 @@ let
         "pkg-1.4.0" = _Ae6Mavtr;
         "pkg-1.4.0.1" = _YzIB6v2L;
         "pkg-1.5.0" = _y0CR7jor;
-        "default" = _y0CR7jor;
+        "pkg-1.5.1" = _eztZOhN9;
+        "default" = _eztZOhN9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-beautiful-trapdoors";

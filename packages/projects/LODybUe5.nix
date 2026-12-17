@@ -171,6 +171,11 @@ let
             "file" = "easywhitelist-fabric-mc26.4-1.2.1.jar";
             "hash" = "sha512-pn68F/7bppekX1cBfpgiWs0qdcjfyG6AoLEIm4Ohzu1oiFInmIdFI0mmodMaWWj08UdOsq8dDqDTxf0Qrw1ASA==";
         };
+        _ejvfGHdc = {
+            "id" = "ejvfGHdc";
+            "file" = "easywhitelist-forge-mc1.20.1-1.2.2.jar";
+            "hash" = "sha512-9HTCQHWhzNFmPnSAwJbtfG5UzSXCh8SqUpL1T05yEsXfrz3xIjYnGEdE/zysB627b3G8ea+cvqEn3m/MazN0AA==";
+        };
     in {
         "QJy9KtQh" = _QJy9KtQh;
         "d1YVw3Z9" = _d1YVw3Z9;
@@ -206,6 +211,7 @@ let
         "Nx5OfYzO" = _Nx5OfYzO;
         "v7kp6srR" = _v7kp6srR;
         "LnWgNpc4" = _LnWgNpc4;
+        "ejvfGHdc" = _ejvfGHdc;
         "fabric-1.17.1" = _QJy9KtQh;
         "fabric-1.18" = _i8MBPwrd;
         "fabric-1.18.1" = _i8MBPwrd;
@@ -257,6 +263,7 @@ let
         "neoforge-26.2" = _Nx5OfYzO;
         "neoforge-26.3" = _Nx5OfYzO;
         "neoforge-26.4" = _v7kp6srR;
+        "forge-1.20.1" = _ejvfGHdc;
         "pkg-1.17-0.2.0" = _QJy9KtQh;
         "pkg-1.18-0.2.0" = _d1YVw3Z9;
         "pkg-1.18-1.0.0" = _i8MBPwrd;
@@ -268,7 +275,8 @@ let
         "pkg-1.1.4" = _FgKT4QZA;
         "pkg-1.2.0" = _ZgbvBuIK;
         "pkg-1.2.1" = _LnWgNpc4;
-        "default" = _LnWgNpc4;
+        "pkg-1.2.2" = _ejvfGHdc;
+        "default" = _ejvfGHdc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easywhitelist";

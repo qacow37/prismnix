@@ -416,6 +416,11 @@ let
             "file" = "Saros-Fruit-Trees-NeoForge-26.4-3.2.6.jar";
             "hash" = "sha512-twZvNynlZzvlI2pmk765sPqQjxuBr/Lj0tU3EBcbKAn47/RWIT+y1WAzdJ4ruAag90w21elw8MfEVz+WKGPCbA==";
         };
+        _kvkJ404w = {
+            "id" = "kvkJ404w";
+            "file" = "Saros-Fruit-Trees-Fabric-26.3-3.2.7.jar";
+            "hash" = "sha512-6aWHhXoL9k9o2pUo0pWslrPIh+a4GVxcAPDVmTllSz8m23mYPsKxPXMByTi9Pw5reiN0D9XSH19P8qBX1XBRfA==";
+        };
     in {
         "Tbptdk0V" = _Tbptdk0V;
         "aJX46Roe" = _aJX46Roe;
@@ -500,6 +505,7 @@ let
         "jAbmBG3Y" = _jAbmBG3Y;
         "tzt59pS5" = _tzt59pS5;
         "dX2cErka" = _dX2cErka;
+        "kvkJ404w" = _kvkJ404w;
         "forge-1.16.5" = _Tbptdk0V;
         "forge-1.18.2" = _aJX46Roe;
         "forge-1.19.2" = _JeVA1hrt;
@@ -529,7 +535,7 @@ let
         "fabric-26.1.1" = _ggLLQx4P;
         "fabric-26.1.2" = _ggLLQx4P;
         "fabric-26.2" = _k6DemuZJ;
-        "fabric-26.3" = _8xt5HiJw;
+        "fabric-26.3" = _kvkJ404w;
         "fabric-26.4" = _jAbmBG3Y;
         "quilt-1.19.2" = _46lsz6Wt;
         "quilt-1.20.1" = _VbOpe8qP;
@@ -569,8 +575,8 @@ let
         "pkg-3.2.7-forge-26.3" = _I0wdwqfS;
         "pkg-3.0.2" = _vr6XU4ZU;
         "pkg-3.0.2-fabric" = _Qj1ww7xa;
-        "pkg-3.2.7" = _tzt59pS5;
-        "default" = _dX2cErka;
+        "pkg-3.2.7" = _kvkJ404w;
+        "default" = _kvkJ404w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saros-fruit-trees";

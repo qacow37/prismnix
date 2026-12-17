@@ -121,6 +121,21 @@ let
             "file" = "ZCore-Fabric-1.21.1-1.0.0.jar";
             "hash" = "sha512-JRJv1IEum8GvOJRM2srI9IwpgLZqDdeMpgUl2NkTgfvSNI/Q47k1DaAxuV3uDk0J58KBDFNO28lFLTjUjDE+eQ==";
         };
+        _z6E2gpuH = {
+            "id" = "z6E2gpuH";
+            "file" = "ZCore-NeoForge-1.21.1-1.0.9.jar";
+            "hash" = "sha512-t38oKDuyC/f+wrMuxcb7UIXSJKTOvCv3uKhcS4e3DO3CZqRAHQP8IXdybZs5GWtUUjilJnvU2KxIkWSxwnuZZg==";
+        };
+        _OeW0pAPU = {
+            "id" = "OeW0pAPU";
+            "file" = "ZCore-Forge-1.20.1-2.0.4.jar";
+            "hash" = "sha512-po1joa/w9PGcsZQAUkV5vav87/mBu9WT+Q4vfHIyRWiWaCVbtIbWktZ+76QmNLoh8CUkqHnCdY/KC+tp+K1MTg==";
+        };
+        _toH34Dbz = {
+            "id" = "toH34Dbz";
+            "file" = "ZCore-Fabric-1.21.1-1.0.1.jar";
+            "hash" = "sha512-S6PJy7l8RqNIiMeK7kHBi7VRpzOc8ucwpWrXJtMp14DwqPOwTCNR2o5m0Yd6DHfEuBo4acvlolh2ZyhudR+lZA==";
+        };
     in {
         "hgqd47M0" = _hgqd47M0;
         "TNFwrpXr" = _TNFwrpXr;
@@ -146,11 +161,14 @@ let
         "ufVjuz6h" = _ufVjuz6h;
         "DQQLVVBR" = _DQQLVVBR;
         "fmAbknV0" = _fmAbknV0;
-        "forge-1.20.1" = _ufVjuz6h;
-        "neoforge-1.21.1" = _DQQLVVBR;
-        "fabric-1.21.1" = _fmAbknV0;
+        "z6E2gpuH" = _z6E2gpuH;
+        "OeW0pAPU" = _OeW0pAPU;
+        "toH34Dbz" = _toH34Dbz;
+        "forge-1.20.1" = _OeW0pAPU;
+        "neoforge-1.21.1" = _z6E2gpuH;
+        "fabric-1.21.1" = _toH34Dbz;
         "pkg-1.0.0" = _fmAbknV0;
-        "pkg-1.0.1" = _aNHtugsA;
+        "pkg-1.0.1" = _toH34Dbz;
         "pkg-1.0.2" = _jT77IO5F;
         "pkg-1.0.4" = _jsQh2QJB;
         "pkg-1.0.V4" = _vKGzIApm;
@@ -158,13 +176,14 @@ let
         "pkg-1.0.6" = _KmYq23Ls;
         "pkg-1.0.7" = _ClFmMzyM;
         "pkg-1.0.8" = _DQQLVVBR;
-        "pkg-1.0.9" = _BXDeTQCf;
+        "pkg-1.0.9" = _z6E2gpuH;
         "pkg-1.0.3" = _OaPcXRPE;
         "pkg-2.0.0" = _hjy5XRnF;
         "pkg-2.0.1" = _gV0HFwIq;
         "pkg-2.0.2" = _5qoNSVUp;
         "pkg-2.0.3" = _ufVjuz6h;
-        "default" = _fmAbknV0;
+        "pkg-2.0.4" = _OeW0pAPU;
+        "default" = _toH34Dbz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zander-core";

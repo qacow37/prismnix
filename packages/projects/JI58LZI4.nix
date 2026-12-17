@@ -406,6 +406,31 @@ let
             "file" = "freecam-fabric-26.7.1+mc26.2.jar";
             "hash" = "sha512-Zybq4JdnNsLsXJeL5/MxxcuLSHx1UFTlGrnbWz2GokzXGrLnQVUF+agj9WGp11OLEI5mNcSBVPd0CpAc2RWhNg==";
         };
+        _pV3ECyXX = {
+            "id" = "pV3ECyXX";
+            "file" = "freecam-fabric-26.12.0+mc1.21.11.jar";
+            "hash" = "sha512-uuidHtc9k5CpqXHU5KBJXJ7iU2s0EEnR/ILlJ/VhAjyOcRYQsH+Ea9Qzxl5rjYgyZeAjZtMLSpcWgFHUrGjwvA==";
+        };
+        _ujxDb8V6 = {
+            "id" = "ujxDb8V6";
+            "file" = "freecam-fabric-26.12.0+mc26.1.2.jar";
+            "hash" = "sha512-Nw1kjkIO/P4r+j6TTXzO7ibdQpArVeX5B/NpkV+IdxkGHy5l9qgvvylexIG2a96czRHH9IUduyHSZEMRMVdExw==";
+        };
+        _PMiWB4wn = {
+            "id" = "PMiWB4wn";
+            "file" = "freecam-fabric-26.12.0+mc26.2.jar";
+            "hash" = "sha512-/nyZfuKqhUQA9u7PZ71NxwRu6L7ihLPVIMUFagnkoelk1KT2tDL8P42KMabSIEEv5pnDHQllZkzNz5iVBLzNdg==";
+        };
+        _6b0IvdcD = {
+            "id" = "6b0IvdcD";
+            "file" = "freecam-fabric-26.12.0+mc26.3.jar";
+            "hash" = "sha512-fwk6smxYupYeRIN7SxdJJclFH9z9zGYrZ5BHdnOURR2x+78dPvcCr2xPaxOkZ5PAiC8vLUNmT2XFkrl5GftCwg==";
+        };
+        _H3m2hZzY = {
+            "id" = "H3m2hZzY";
+            "file" = "freecam-fabric-26.12.0+mc26.4.jar";
+            "hash" = "sha512-QnT9LikNfqQXVFvmSMAR9Ucp+rWuQEwRDqw0tRgmJ5QHY5ndMSzFFEEw/MgiUE1iQqxGcT7zSUredVyeVgdqYg==";
+        };
     in {
         "5mOcb3wL" = _5mOcb3wL;
         "pgr57Fgo" = _pgr57Fgo;
@@ -488,6 +513,11 @@ let
         "BIwVXau3" = _BIwVXau3;
         "4qtIqBqg" = _4qtIqBqg;
         "ZRUpAiDk" = _ZRUpAiDk;
+        "pV3ECyXX" = _pV3ECyXX;
+        "ujxDb8V6" = _ujxDb8V6;
+        "PMiWB4wn" = _PMiWB4wn;
+        "6b0IvdcD" = _6b0IvdcD;
+        "H3m2hZzY" = _H3m2hZzY;
         "forge-1.17.1" = _p7u3vzMX;
         "forge-1.18.2" = _m5YWkhUn;
         "forge-1.19.4" = _A7LwDckm;
@@ -495,14 +525,16 @@ let
         "fabric-1.18.2" = _VsHWBW8j;
         "fabric-1.19.4" = _W2uEnGMu;
         "fabric-1.20.6" = _ZqwBIlKD;
-        "fabric-1.21.11" = _BIwVXau3;
-        "fabric-26.1" = _QrPAxSiB;
-        "fabric-26.1.1" = _QrPAxSiB;
-        "fabric-26.1.2" = _4qtIqBqg;
+        "fabric-1.21.11" = _pV3ECyXX;
+        "fabric-26.1" = _ujxDb8V6;
+        "fabric-26.1.1" = _ujxDb8V6;
+        "fabric-26.1.2" = _ujxDb8V6;
         "fabric-1.17" = _IvX60KzM;
         "fabric-1.20.5" = _ZqwBIlKD;
         "fabric-1.21.10" = _tXrT6tai;
-        "fabric-26.2" = _ZRUpAiDk;
+        "fabric-26.2" = _PMiWB4wn;
+        "fabric-26.3" = _6b0IvdcD;
+        "fabric-26.4" = _H3m2hZzY;
         "neoforge-1.20.6" = _Bw96kijI;
         "neoforge-1.21.11" = _mIUAzSgQ;
         "neoforge-26.1" = _ADwzncRC;
@@ -516,7 +548,8 @@ let
         "pkg-26.6.2" = _vhqEj9FO;
         "pkg-26.7.0" = _YjtHvoJ2;
         "pkg-26.7.1" = _ZRUpAiDk;
-        "default" = _ZRUpAiDk;
+        "pkg-26.12.0" = _H3m2hZzY;
+        "default" = _H3m2hZzY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fairfreecam";

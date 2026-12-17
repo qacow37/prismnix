@@ -121,6 +121,11 @@ let
             "file" = "the_silence-1.0.3.jar";
             "hash" = "sha512-EAVvbpihWaDdwA0xEcZ75ZWI2YKpQJMQc5TPvcY9W4wtvLT/fiGb+eAdw4trOHIxnvo6g5H8JyMFFfQvK7u9lg==";
         };
+        _2Ugn7uzY = {
+            "id" = "2Ugn7uzY";
+            "file" = "the_silence-1.0.4.jar";
+            "hash" = "sha512-5X0lJCRRynK+HHR6e6iYBWvns4+JzsAAHjIi+mX/wTqcc/SWI3lYsTq33ErxlXTsDjyq81CJqD6uPicjUuzbog==";
+        };
     in {
         "N7107eMo" = _N7107eMo;
         "mMgqKTJY" = _mMgqKTJY;
@@ -146,15 +151,17 @@ let
         "OfxSs1w7" = _OfxSs1w7;
         "T8SLFhWa" = _T8SLFhWa;
         "IsQfsp78" = _IsQfsp78;
+        "2Ugn7uzY" = _2Ugn7uzY;
         "forge-1.19.4" = _II2iga15;
-        "forge-1.20.1" = _IsQfsp78;
+        "forge-1.20.1" = _2Ugn7uzY;
         "forge-1.19.2" = _7Ef5OY3A;
         "pkg-0.2" = _iBWgRvNa;
         "pkg-1.0.0" = _xAhB5loK;
         "pkg-1.0.1" = _OfxSs1w7;
         "pkg-1.0.2" = _T8SLFhWa;
         "pkg-1.0.3" = _IsQfsp78;
-        "default" = _IsQfsp78;
+        "pkg-1.0.4" = _2Ugn7uzY;
+        "default" = _2Ugn7uzY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-silence";

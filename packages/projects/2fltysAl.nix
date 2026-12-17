@@ -381,6 +381,16 @@ let
             "file" = "strawstatues-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-6IaVUmRbgN4UpdJkUIsQ7n1F/Krkck6RNOmCfQ087liGdGPW0RkycHo6uHY0KXAydzYOtKZZLEsQBccGFB/dAg==";
         };
+        _c4agZH6L = {
+            "id" = "c4agZH6L";
+            "file" = "strawstatues-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-jEZ04YnY/8/ZidIyVyl/TOO8PMHQ1QUyl9bs98AyJEdL+TOKzSxPZl6KFrTPSt+AwPkOUrOea9XV5O7DIVU9Hg==";
+        };
+        _RrLXZqgk = {
+            "id" = "RrLXZqgk";
+            "file" = "strawstatues-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-//ktro5d501heTUOoMRXmaIlu4OAwe2DtCHDWQgVPGyXB5n5rNpMUhyjYZljIZ5SVji5ZVThN2qCtCM94V0lqw==";
+        };
     in {
         "85HDfWvS" = _85HDfWvS;
         "28UGW0V8" = _28UGW0V8;
@@ -458,6 +468,8 @@ let
         "KXBNHn5J" = _KXBNHn5J;
         "WKIUIKLw" = _WKIUIKLw;
         "NnV878Wf" = _NnV878Wf;
+        "c4agZH6L" = _c4agZH6L;
+        "RrLXZqgk" = _RrLXZqgk;
         "fabric-1.19.2" = _Yo1pCauk;
         "fabric-1.20.1" = _frXSmfj0;
         "fabric-1.20.4" = _z8f4DU8x;
@@ -476,6 +488,7 @@ let
         "fabric-26.1.2" = _qHW7wfGd;
         "fabric-26.2" = _MvJaIPCF;
         "fabric-26.3" = _WKIUIKLw;
+        "fabric-26.4" = _c4agZH6L;
         "forge-1.19.2" = _qEzScnte;
         "forge-1.20.1" = _1WbJR9ka;
         "forge-1.20.4" = _GVJfcWjf;
@@ -495,6 +508,7 @@ let
         "neoforge-26.1.2" = _fbGxD1My;
         "neoforge-26.2" = _KXBNHn5J;
         "neoforge-26.3" = _NnV878Wf;
+        "neoforge-26.4" = _RrLXZqgk;
         "pkg-v4.0.0-1.19.2-Fabric" = _85HDfWvS;
         "pkg-v4.0.0-1.19.2-Forge" = _28UGW0V8;
         "pkg-v4.0.1-1.19.2-Fabric" = _XbDcA4Rn;
@@ -564,7 +578,8 @@ let
         "pkg-26.1.0" = _qHW7wfGd;
         "pkg-26.2.0" = _KXBNHn5J;
         "pkg-26.3.0" = _NnV878Wf;
-        "default" = _NnV878Wf;
+        "pkg-26.4.0" = _RrLXZqgk;
+        "default" = _RrLXZqgk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "straw-statues";

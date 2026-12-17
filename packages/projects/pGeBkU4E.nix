@@ -181,6 +181,16 @@ let
             "file" = "combatnumbers-neoforge-26.3-0.2.2.jar";
             "hash" = "sha512-+QJ2DiQCg2fuUR70wMUifOvaGphA9aUXqVfi1a0FQjzFsdoYari01Nn+FwERVgpzd+HXyl/a+Z19bmraDTWgmw==";
         };
+        _8VjGgPVb = {
+            "id" = "8VjGgPVb";
+            "file" = "combatnumbers-fabric-26.4-0.2.2.jar";
+            "hash" = "sha512-cSR5n62waUFfGA78vCutTIq3Q1f/s5vxXuHxUpNGu6OepDtpUxIQNzvyVchcz4qMpdnbGPUGFwjDYVRduc0osg==";
+        };
+        _7CtxRpYH = {
+            "id" = "7CtxRpYH";
+            "file" = "combatnumbers-neoforge-26.4-0.2.2.jar";
+            "hash" = "sha512-0jy9uFORUj2cbUjdwkG1lVz+VZjRZ32OiEu71Z7K3EOUOlkfIQGz7I3c66ZR/yBPe0+UIarziRv+0m3SyLdUMw==";
+        };
     in {
         "xrp6w18X" = _xrp6w18X;
         "3VmfVwLO" = _3VmfVwLO;
@@ -218,12 +228,15 @@ let
         "sN7RZGOE" = _sN7RZGOE;
         "HjSnO9Y0" = _HjSnO9Y0;
         "Mwg0d4Ey" = _Mwg0d4Ey;
+        "8VjGgPVb" = _8VjGgPVb;
+        "7CtxRpYH" = _7CtxRpYH;
         "fabric-26.2" = _fPEFkuHD;
         "fabric-26.1" = _EvFiyvJ5;
         "fabric-26.1.1" = _EvFiyvJ5;
         "fabric-26.1.2" = _EvFiyvJ5;
         "fabric-1.21.11" = _OgTo3x62;
         "fabric-26.3" = _HjSnO9Y0;
+        "fabric-26.4" = _8VjGgPVb;
         "neoforge-26.2" = _dcwAxKoM;
         "neoforge-26.1" = _NtPiwjRh;
         "neoforge-26.1.1" = _NtPiwjRh;
@@ -231,6 +244,7 @@ let
         "neoforge-1.21.11" = _EkqrcNQm;
         "neoforge-1.21.1" = _sN7RZGOE;
         "neoforge-26.3" = _Mwg0d4Ey;
+        "neoforge-26.4" = _7CtxRpYH;
         "forge-1.21.11" = _kPALDWR8;
         "pkg-0.1.0+26.2-fabric" = _xrp6w18X;
         "pkg-0.1.0+26.2-neoforge" = _3VmfVwLO;
@@ -268,7 +282,9 @@ let
         "pkg-0.2.2+1.21.1-neoforge" = _sN7RZGOE;
         "pkg-0.2.2+26.3-fabric" = _HjSnO9Y0;
         "pkg-0.2.2+26.3-neoforge" = _Mwg0d4Ey;
-        "default" = _Mwg0d4Ey;
+        "pkg-0.2.2+26.4-fabric" = _8VjGgPVb;
+        "pkg-0.2.2+26.4-neoforge" = _7CtxRpYH;
+        "default" = _7CtxRpYH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "combat-numbers";

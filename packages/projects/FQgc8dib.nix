@@ -241,6 +241,16 @@ let
             "file" = "diagonalwalls-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-OLpdqXQl5zmruLg9uf0aBeeRFi382BLFFIyrbnEVsTo1meMKPLltoPSdC4M49Ul9ja9ivUVpcd/BdA7Q9VeSPg==";
         };
+        _MyDRxSdd = {
+            "id" = "MyDRxSdd";
+            "file" = "diagonalwalls-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-k5O6jrBzpuJTcnMm4vsFu6rCle4waPeQbBeKXa9oRmM7exNF7RFxr2TE2Y3QMeR4r9GyEM9+qZCu5jElEmCxpQ==";
+        };
+        _wuivCqiP = {
+            "id" = "wuivCqiP";
+            "file" = "diagonalwalls-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-TgH8YLn4ThGE6K4ZyN6DBOYqW2X185KiBFN8N43y8Aq8FRRyMN3P97708U7pa+5yUwZK9o7OGr7ewWcVtOVysw==";
+        };
     in {
         "AXvzAJvq" = _AXvzAJvq;
         "Gvfy03pJ" = _Gvfy03pJ;
@@ -290,6 +300,8 @@ let
         "4WnDY9hd" = _4WnDY9hd;
         "o4zUnUre" = _o4zUnUre;
         "CAYmlgJX" = _CAYmlgJX;
+        "MyDRxSdd" = _MyDRxSdd;
+        "wuivCqiP" = _wuivCqiP;
         "forge-1.20.1" = _ISQPtPH5;
         "forge-1.20.4" = _2isYdFws;
         "fabric-1.20.1" = _uAsQHTvk;
@@ -310,6 +322,7 @@ let
         "fabric-26.1.2" = _lLuopUKw;
         "fabric-26.2" = _CPViyp2m;
         "fabric-26.3" = _o4zUnUre;
+        "fabric-26.4" = _wuivCqiP;
         "neoforge-1.20.4" = _Oyq299Iq;
         "neoforge-1.21" = _m23IrUei;
         "neoforge-1.21.1" = _2k3GCxEt;
@@ -327,6 +340,7 @@ let
         "neoforge-26.1.2" = _Z0E1ude9;
         "neoforge-26.2" = _4WnDY9hd;
         "neoforge-26.3" = _CAYmlgJX;
+        "neoforge-26.4" = _MyDRxSdd;
         "pkg-v8.0.2-1.20.1-Forge" = _AXvzAJvq;
         "pkg-v8.0.2-1.20.1-Fabric" = _Gvfy03pJ;
         "pkg-v20.4.0-1.20.4-Fabric" = _gGVNDQnJ;
@@ -368,7 +382,8 @@ let
         "pkg-26.1.0" = _lLuopUKw;
         "pkg-26.2.0" = _4WnDY9hd;
         "pkg-26.3.0" = _CAYmlgJX;
-        "default" = _CAYmlgJX;
+        "pkg-26.4.0" = _wuivCqiP;
+        "default" = _wuivCqiP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "diagonal-walls";

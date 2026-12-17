@@ -76,6 +76,11 @@ let
             "file" = "scythes_vanilla-forge-1.20.1-1.6.1.jar";
             "hash" = "sha512-O+30V6BsGgB34hVtmzPpB2jFR5+q4MvPOi22HIypLw2m4AfA9wJbp4nLkspzaQeG3GXh+5nIjza3HAbhT9CYaA==";
         };
+        _UObbKTYQ = {
+            "id" = "UObbKTYQ";
+            "file" = "scythes_vanilla-fabric-26.4-1.6.1.jar";
+            "hash" = "sha512-MI4NKDQ4v+t3Se2SYD1dekkIs2Whpp5McbI8wfoadlnOGb1D8FttW6k6JRqutZvD2hhufdtXZhUOLvUgeEEDEw==";
+        };
     in {
         "5UG2jmtM" = _5UG2jmtM;
         "yHxU2ph1" = _yHxU2ph1;
@@ -92,9 +97,11 @@ let
         "qQiewRbx" = _qQiewRbx;
         "wBx3D6S8" = _wBx3D6S8;
         "8oeq2Fob" = _8oeq2Fob;
+        "UObbKTYQ" = _UObbKTYQ;
         "neoforge-1.21.1" = _wBx3D6S8;
         "fabric-1.21.11" = _qQiewRbx;
         "fabric-26.3" = _BWO6ESYD;
+        "fabric-26.4" = _UObbKTYQ;
         "forge-1.20.1" = _8oeq2Fob;
         "pkg-1.0.0" = _5UG2jmtM;
         "pkg-1.5.0" = _qkHwa1MC;
@@ -102,7 +109,8 @@ let
         "pkg-1.5.7" = _W6UbfP7u;
         "pkg-1.6.0" = _MJlDyUl2;
         "pkg-1.6.1" = _8oeq2Fob;
-        "default" = _8oeq2Fob;
+        "pkg-1.6.1+26.4" = _UObbKTYQ;
+        "default" = _UObbKTYQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scythes-vanilla";

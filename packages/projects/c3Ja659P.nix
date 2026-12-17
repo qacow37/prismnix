@@ -576,6 +576,16 @@ let
             "file" = "Contagion-2.3.2-Fabric-mc26.3.jar";
             "hash" = "sha512-vdKtlrzM1GCl6t18axr+bIOFxJUCJy8FQnCcrIQwGIYfJ3/wM7DzFnmP3ZsFdxqR5kzrQfo/C/1fsKJV5tRHyQ==";
         };
+        _ik7SyDq5 = {
+            "id" = "ik7SyDq5";
+            "file" = "Contagion-2.3.0-Fabric-mc1.21.11.jar";
+            "hash" = "sha512-1nywajZe6qqnLmgx2uZNjWGoG05qrclx4bgaRG1+58mw7cZDF0Sm8NGRHnQUhYfFRSqXgY2aDLcoGVh20vp2iw==";
+        };
+        _Ix2uGcdU = {
+            "id" = "Ix2uGcdU";
+            "file" = "Contagion-2.3.0-NeoForge-mc1.21.11.jar";
+            "hash" = "sha512-Q/nTqHzKvmUzfapiWOWuZnlg4UE37jET4eyU2TfUvX/WZO8rQwfq+DRhIebRDW6qBoPxnjTLBxbV4WzGP5aH5A==";
+        };
     in {
         "9pbDOkKe" = _9pbDOkKe;
         "UhvEyfSk" = _UhvEyfSk;
@@ -692,6 +702,8 @@ let
         "wiWUmBil" = _wiWUmBil;
         "nzk1eR0J" = _nzk1eR0J;
         "QwqEGcCb" = _QwqEGcCb;
+        "ik7SyDq5" = _ik7SyDq5;
+        "Ix2uGcdU" = _Ix2uGcdU;
         "fabric-1.20.4" = _GyWrPsNE;
         "fabric-1.20.1" = _OnWwdoFB;
         "fabric-1.20.2" = _GyWrPsNE;
@@ -708,7 +720,7 @@ let
         "fabric-1.21.8" = _Ys93wF48;
         "fabric-1.21.9" = _qVe46fRE;
         "fabric-1.21.10" = _qVe46fRE;
-        "fabric-1.21.11" = _5wPerYPt;
+        "fabric-1.21.11" = _ik7SyDq5;
         "fabric-26.1" = _6Ug5AbsH;
         "fabric-26.1.1" = _6Ug5AbsH;
         "fabric-26.1.2" = _6Ug5AbsH;
@@ -725,7 +737,7 @@ let
         "neoforge-1.21.8" = _P5o3YpCu;
         "neoforge-1.21.9" = _P5o3YpCu;
         "neoforge-1.21.10" = _P5o3YpCu;
-        "neoforge-1.21.11" = _A4KeuqOW;
+        "neoforge-1.21.11" = _Ix2uGcdU;
         "neoforge-26.1" = _j1oxlG8k;
         "neoforge-26.1.1" = _j1oxlG8k;
         "neoforge-26.1.2" = _BiakW12U;
@@ -849,7 +861,9 @@ let
         "pkg-2.3.2-NeoForge-mc26.4" = _wiWUmBil;
         "pkg-2.3.2-Fabric-mc26.4" = _nzk1eR0J;
         "pkg-2.3.2-Fabric-mc26.3" = _QwqEGcCb;
-        "default" = _QwqEGcCb;
+        "pkg-2.3.0-Fabric-mc1.21.11" = _ik7SyDq5;
+        "pkg-2.3.0-NeoForge-mc1.21.11" = _Ix2uGcdU;
+        "default" = _Ix2uGcdU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "contagion";

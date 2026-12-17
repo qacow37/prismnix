@@ -131,6 +131,16 @@ let
             "file" = "sawmillhouse-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-Z7ekLxWf4+ZSMYd14u6LVmL/HM6sRy2vjyXKyzGJDIlNnwTeZPeS0WVXdC/YUyn9N7MwZPVXujLTjE3RQJKkgA==";
         };
+        _hrYNLX74 = {
+            "id" = "hrYNLX74";
+            "file" = "sawmillhouse-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-gb17SCJIl03CVrV40Q/0kafLxiBwGntecY2WB9VD+h5fcvE5j2MdRWcSRj+LtjyIgEYxix66R1AjhCodAPpuhg==";
+        };
+        _K8F8Tktu = {
+            "id" = "K8F8Tktu";
+            "file" = "sawmillhouse-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-HYiEjmYDdaIfd9Wd05+WQHjUgrtUJWxtOK6q+aoHQo8Nay2lZOerF6U6hp72uO/2qZLc0xtplEqIjKtjBc7dqQ==";
+        };
     in {
         "QRzCVSeI" = _QRzCVSeI;
         "GcbL2Vbk" = _GcbL2Vbk;
@@ -158,6 +168,8 @@ let
         "RlqKJVPR" = _RlqKJVPR;
         "6L1Fd2zH" = _6L1Fd2zH;
         "yTfSmXeX" = _yTfSmXeX;
+        "hrYNLX74" = _hrYNLX74;
+        "K8F8Tktu" = _K8F8Tktu;
         "fabric-1.19.2" = _QRzCVSeI;
         "fabric-1.20.1" = _GcbL2Vbk;
         "fabric-1.21.8" = _S80Dj93S;
@@ -168,6 +180,7 @@ let
         "fabric-26.1.2" = _ywDe4j0O;
         "fabric-26.2" = _LuPvD6RT;
         "fabric-26.3" = _6L1Fd2zH;
+        "fabric-26.4" = _hrYNLX74;
         "forge-1.19.2" = _wC4ooHhy;
         "forge-1.19.4" = _j45n6slz;
         "forge-1.20.1" = _xie7KNnj;
@@ -180,11 +193,12 @@ let
         "neoforge-26.1.2" = _8lmBj0Pl;
         "neoforge-26.2" = _RlqKJVPR;
         "neoforge-26.3" = _yTfSmXeX;
+        "neoforge-26.4" = _K8F8Tktu;
         "pkg-1.3.0" = _AGastp8w;
         "pkg-2.0.1" = _DrYg9DXC;
         "pkg-2.0.2" = _q63PaUc1;
-        "pkg-1.0.0" = _yTfSmXeX;
-        "default" = _yTfSmXeX;
+        "pkg-1.0.0" = _K8F8Tktu;
+        "default" = _K8F8Tktu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sawmill-house";

@@ -141,6 +141,16 @@ let
             "file" = "easy-sit-v2.1.3-paper.jar";
             "hash" = "sha512-CHY0NKbB5t0fTtTJ9RtxaZvFfBZHJ/xwdvDfYJhO+V3S5kllJnm0c/HDHvUIUpUtuyQjsPwqHq9HSQYulJOyug==";
         };
+        _a4vueX3N = {
+            "id" = "a4vueX3N";
+            "file" = "easy-sit-v1.0.2+mc1.20.1.zip";
+            "hash" = "sha512-BkjHbbCUHsNbTLMvA72oMo8ah7znHOxNYlHWKv0bCdqEHw4dpwpxDUMAmMaJF0NqKSFnX4LiTKqEBC/OSSLPZA==";
+        };
+        _JiyBruMm = {
+            "id" = "JiyBruMm";
+            "file" = "easy-sit-v1.0.2+mc1.20.1.jar";
+            "hash" = "sha512-LAY0pySiwN1bpVHtMyjM4zCNbkhfKXuurFOl0B55qQfLg3bYVjStoVWKLvu957pDlgskskTHqZLe4AbrdyJ9+Q==";
+        };
     in {
         "2qAKriSg" = _2qAKriSg;
         "BN53PRFL" = _BN53PRFL;
@@ -170,6 +180,8 @@ let
         "mMpKaAs2" = _mMpKaAs2;
         "FgKzhcVX" = _FgKzhcVX;
         "QR5vnhIv" = _QR5vnhIv;
+        "a4vueX3N" = _a4vueX3N;
+        "JiyBruMm" = _JiyBruMm;
         "datapack-1.21" = _R386pftn;
         "datapack-1.21.1" = _R386pftn;
         "datapack-1.21.2" = _R386pftn;
@@ -186,7 +198,7 @@ let
         "datapack-26.1.2" = _mMpKaAs2;
         "datapack-26.2" = _mMpKaAs2;
         "datapack-26.3" = _mMpKaAs2;
-        "datapack-1.20.1" = _62Dnwgdy;
+        "datapack-1.20.1" = _a4vueX3N;
         "datapack-26.4" = _mMpKaAs2;
         "fabric-1.21" = _Qt1NnxcU;
         "fabric-1.21.1" = _Qt1NnxcU;
@@ -204,7 +216,7 @@ let
         "fabric-26.1.2" = _FgKzhcVX;
         "fabric-26.2" = _FgKzhcVX;
         "fabric-26.3" = _FgKzhcVX;
-        "fabric-1.20.1" = _ABJrzT3P;
+        "fabric-1.20.1" = _JiyBruMm;
         "fabric-26.4" = _FgKzhcVX;
         "forge-1.21" = _Qt1NnxcU;
         "forge-1.21.1" = _Qt1NnxcU;
@@ -222,7 +234,7 @@ let
         "forge-26.1.2" = _FgKzhcVX;
         "forge-26.2" = _FgKzhcVX;
         "forge-26.3" = _FgKzhcVX;
-        "forge-1.20.1" = _ABJrzT3P;
+        "forge-1.20.1" = _JiyBruMm;
         "forge-26.4" = _FgKzhcVX;
         "neoforge-1.21" = _Qt1NnxcU;
         "neoforge-1.21.1" = _Qt1NnxcU;
@@ -240,7 +252,7 @@ let
         "neoforge-26.1.2" = _FgKzhcVX;
         "neoforge-26.2" = _FgKzhcVX;
         "neoforge-26.3" = _FgKzhcVX;
-        "neoforge-1.20.1" = _ABJrzT3P;
+        "neoforge-1.20.1" = _JiyBruMm;
         "neoforge-26.4" = _FgKzhcVX;
         "quilt-1.21" = _Qt1NnxcU;
         "quilt-1.21.1" = _Qt1NnxcU;
@@ -258,7 +270,7 @@ let
         "quilt-26.1.2" = _FgKzhcVX;
         "quilt-26.2" = _FgKzhcVX;
         "quilt-26.3" = _FgKzhcVX;
-        "quilt-1.20.1" = _ABJrzT3P;
+        "quilt-1.20.1" = _JiyBruMm;
         "quilt-26.4" = _FgKzhcVX;
         "paper-26.3" = _QR5vnhIv;
         "paper-26.4" = _QR5vnhIv;
@@ -302,7 +314,9 @@ let
         "pkg-v2.1.3" = _mMpKaAs2;
         "pkg-v2.1.3+mod" = _FgKzhcVX;
         "pkg-v2.1.3+plugin" = _QR5vnhIv;
-        "default" = _QR5vnhIv;
+        "pkg-v1.0.2+mc1.20.1" = _a4vueX3N;
+        "pkg-v1.0.2+mc1.20.1+mod" = _JiyBruMm;
+        "default" = _JiyBruMm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-sit";

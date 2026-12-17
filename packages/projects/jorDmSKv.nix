@@ -346,6 +346,16 @@ let
             "file" = "magnumtorch-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-qINdfxu3Xw3+0MOEUy5vK5H218z3tVSx6/GTYvJxB6m5NS3OFvsyJptLHbIWwVbn1wvKWzpvrLXbsNlFmK2m1A==";
         };
+        _CFsqCvr3 = {
+            "id" = "CFsqCvr3";
+            "file" = "magnumtorch-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-1dK96GXLm0NU9//3wQn1QeV9dlcD4iaVWlLE9yPKGkZQZJBqeVZ6TxkR4Ugvl/6OK5EHhCPG6fOYcqc4XUeAMg==";
+        };
+        _XAs4uH9q = {
+            "id" = "XAs4uH9q";
+            "file" = "magnumtorch-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-3q/OuoR3HN6zNUNzcmIsI5U1npnTRXZBZGF8zaOVz7IL2mq9rnAZ3HipFFVOOovsXXPSL45RkVTp/Opubn62JQ==";
+        };
     in {
         "rBYWE9c2" = _rBYWE9c2;
         "BOF4atwx" = _BOF4atwx;
@@ -416,6 +426,8 @@ let
         "Gvcc2Prl" = _Gvcc2Prl;
         "cPBvZvag" = _cPBvZvag;
         "FfbxVEqL" = _FfbxVEqL;
+        "CFsqCvr3" = _CFsqCvr3;
+        "XAs4uH9q" = _XAs4uH9q;
         "fabric-1.19" = _BsFle2vV;
         "fabric-1.19.1" = _n5QQRSeT;
         "fabric-1.19.2" = _GFyG7nKa;
@@ -441,6 +453,7 @@ let
         "fabric-26.1.2" = _1pdmsPhL;
         "fabric-26.2" = _HTUPKGMb;
         "fabric-26.3" = _cPBvZvag;
+        "fabric-26.4" = _CFsqCvr3;
         "forge-1.19" = _3XaBAD5b;
         "forge-1.19.1" = _Fb0Zaoti;
         "forge-1.19.2" = _ZVPHXuR1;
@@ -467,6 +480,7 @@ let
         "neoforge-26.1.2" = _TIbKyLET;
         "neoforge-26.2" = _Gvcc2Prl;
         "neoforge-26.3" = _FfbxVEqL;
+        "neoforge-26.4" = _XAs4uH9q;
         "pkg-v4.0.0-1.19-Fabric" = _rBYWE9c2;
         "pkg-v4.0.0-1.19-Forge" = _BOF4atwx;
         "pkg-v4.0.1-1.19-Forge" = _3XaBAD5b;
@@ -529,7 +543,8 @@ let
         "pkg-26.1.0" = _TIbKyLET;
         "pkg-26.2.0" = _Gvcc2Prl;
         "pkg-26.3.0" = _FfbxVEqL;
-        "default" = _FfbxVEqL;
+        "pkg-26.4.0" = _XAs4uH9q;
+        "default" = _XAs4uH9q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "magnum-torch";

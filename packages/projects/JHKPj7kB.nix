@@ -51,6 +51,11 @@ let
             "file" = "sound-physics-aeronautics-2.0.1.jar";
             "hash" = "sha512-YJThLVxO+JV+IIZxU4crO9vOogKkkkKWyHZ2ctOut6NDVNE/p462uA2s0bH7tOn7E+Wz8lhWRIE7Cm3sqo0/sQ==";
         };
+        _ElWHHGb6 = {
+            "id" = "ElWHHGb6";
+            "file" = "sound-physics-aeronautics-2.0.2.jar";
+            "hash" = "sha512-iH+ggk/revj6+84XHhOzuKz+0F7il4VVub2YWawdCLAg+3Pnw+rDa+B0LUkaytMpPK4jzfkHk4I2FVE1yE4yZA==";
+        };
     in {
         "2vOuXy7f" = _2vOuXy7f;
         "R3qhVH9r" = _R3qhVH9r;
@@ -62,8 +67,9 @@ let
         "Io3PzZ4M" = _Io3PzZ4M;
         "gwYzyMzN" = _gwYzyMzN;
         "MDdwFCrR" = _MDdwFCrR;
-        "neoforge-1.21.1" = _MDdwFCrR;
-        "neoforge-1.21" = _MDdwFCrR;
+        "ElWHHGb6" = _ElWHHGb6;
+        "neoforge-1.21.1" = _ElWHHGb6;
+        "neoforge-1.21" = _ElWHHGb6;
         "pkg-1.0.0" = _2vOuXy7f;
         "pkg-1.1.0" = _R3qhVH9r;
         "pkg-1.2.0" = _bCFn9jyV;
@@ -74,7 +80,8 @@ let
         "pkg-1.4.0.1" = _Io3PzZ4M;
         "pkg-2.0.0" = _gwYzyMzN;
         "pkg-2.0.1" = _MDdwFCrR;
-        "default" = _MDdwFCrR;
+        "pkg-2.0.2" = _ElWHHGb6;
+        "default" = _ElWHHGb6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sound-physics-aeronautics";

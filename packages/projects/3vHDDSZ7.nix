@@ -21,17 +21,24 @@ let
             "file" = "coebetterfinder-1.0.3.jar";
             "hash" = "sha512-4wfYnSSmlUt6/w5gaRgcL/4ISGD/O3p3ejOPIL1zt5cA4LrwLijQIrSavEAIthQiALlXZLgtaTgKvH1ttv6uDA==";
         };
+        _TTcB3c15 = {
+            "id" = "TTcB3c15";
+            "file" = "coebetterfinder-1.0.3-forge-1.20.1.jar";
+            "hash" = "sha512-sB5ENBZrn+VUyPLT4Uc5GQaDJE+WLQnie5UlnXyK2K+yrmcGYufnrVSHQUtZaUyAGUjGYb6khBKgSy2Pmjdcwg==";
+        };
     in {
         "1fCoYiUd" = _1fCoYiUd;
         "ZxQ1kpah" = _ZxQ1kpah;
         "MPmij0QR" = _MPmij0QR;
         "L2o05cl8" = _L2o05cl8;
+        "TTcB3c15" = _TTcB3c15;
         "neoforge-1.21.1" = _L2o05cl8;
+        "forge-1.20.1" = _TTcB3c15;
         "pkg-1.0.0" = _1fCoYiUd;
         "pkg-1.0.1" = _ZxQ1kpah;
         "pkg-1.0.2" = _MPmij0QR;
-        "pkg-1.0.3" = _L2o05cl8;
-        "default" = _L2o05cl8;
+        "pkg-1.0.3" = _TTcB3c15;
+        "default" = _TTcB3c15;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-ore-excavation-better-finder";

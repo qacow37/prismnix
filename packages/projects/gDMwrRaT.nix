@@ -136,6 +136,11 @@ let
             "file" = "Reign-0.8.6A.jar";
             "hash" = "sha512-3KUVqcmpqD1+EWX2cvmzrVz7e8VVyIyEdnexw8DCGe8tlP1prU4DqYqnyrMsmQ/GYBSR6TniTPvq0RBDESU7pw==";
         };
+        _HqCD0eVw = {
+            "id" = "HqCD0eVw";
+            "file" = "Reign-0.8.9.jar";
+            "hash" = "sha512-k2h3prM5x/89ej1/cTEYVK+JoT4P/aKWeiqyW23Ps36byZsYMaP3EYSV957FDdpAn9BJ4Hh/HX+O9LP+qzHMNQ==";
+        };
     in {
         "fbLVpMYz" = _fbLVpMYz;
         "EkP9y4yN" = _EkP9y4yN;
@@ -164,7 +169,8 @@ let
         "ZrXvXcQs" = _ZrXvXcQs;
         "7pkXVr4G" = _7pkXVr4G;
         "6JdVA0uW" = _6JdVA0uW;
-        "forge-1.20.1" = _6JdVA0uW;
+        "HqCD0eVw" = _HqCD0eVw;
+        "forge-1.20.1" = _HqCD0eVw;
         "pkg-0.3" = _fbLVpMYz;
         "pkg-0.4.1" = _EkP9y4yN;
         "pkg-0.4.3" = _k8gEWAvo;
@@ -192,7 +198,8 @@ let
         "pkg-0.8.1" = _ZrXvXcQs;
         "pkg-0.8.4a" = _7pkXVr4G;
         "pkg-0.8.6" = _6JdVA0uW;
-        "default" = _6JdVA0uW;
+        "pkg-0.8.9" = _HqCD0eVw;
+        "default" = _HqCD0eVw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reignmod";

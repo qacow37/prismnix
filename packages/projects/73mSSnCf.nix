@@ -531,6 +531,16 @@ let
             "file" = "silent-gear-26.4-neoforge-4.5.0.jar";
             "hash" = "sha512-Yu1ku+O061n288s+yebs3eP2/U5ENDqfqian2/7P1WXP1hGUwTorCrwiZ4XYJ+UGKf9YiT5vEZb4KN0l9Usw9w==";
         };
+        _Ea8O7atP = {
+            "id" = "Ea8O7atP";
+            "file" = "silent-gear-26.4-neoforge-4.5.1.jar";
+            "hash" = "sha512-7aLLuVAGwJ0mJZARKHsZ/TlQcfR+JlRJLRCiBxnV9Gik7k9leBUnZW4Jo+6ByJ7faa2bTr4UC/4m0nfJRXjUKA==";
+        };
+        _wahfTeHJ = {
+            "id" = "wahfTeHJ";
+            "file" = "silent-gear-1.21.1-neoforge-4.2.7.jar";
+            "hash" = "sha512-QWaLq/m6sCW6YusikLF9v2Vdp26UM08cu4wcwtSGdzSfxlen1jXQLuUzLleMBnJe01n7yyuGa5umoc8StVdBCQ==";
+        };
     in {
         "I444dSdt" = _I444dSdt;
         "FKArUzOk" = _FKArUzOk;
@@ -638,6 +648,8 @@ let
         "Jen2DQWl" = _Jen2DQWl;
         "NjDT4pK1" = _NjDT4pK1;
         "Ig4hHe94" = _Ig4hHe94;
+        "Ea8O7atP" = _Ea8O7atP;
+        "wahfTeHJ" = _wahfTeHJ;
         "forge-1.19.4" = _FKArUzOk;
         "forge-1.20.1" = _NjDT4pK1;
         "forge-1.20" = _MacSMl0V;
@@ -654,14 +666,14 @@ let
         "forge-1.19.3" = _ezjY1zWy;
         "neoforge-1.20.4" = _VLh0vht2;
         "neoforge-1.21" = _B99TbkEG;
-        "neoforge-1.21.1" = _B99TbkEG;
+        "neoforge-1.21.1" = _wahfTeHJ;
         "neoforge-1.21.11" = _z1vNLzsJ;
         "neoforge-26.1" = _pfdWqD3i;
         "neoforge-26.1.1" = _pfdWqD3i;
         "neoforge-26.1.2" = _eG4f2c3T;
         "neoforge-26.2" = _qipOxnsB;
         "neoforge-26.3" = _Jen2DQWl;
-        "neoforge-26.4" = _Ig4hHe94;
+        "neoforge-26.4" = _Ea8O7atP;
         "pkg-3.4.0" = _I444dSdt;
         "pkg-3.4.1" = _FKArUzOk;
         "pkg-3.5.0" = _oSiKZEgb;
@@ -755,7 +767,9 @@ let
         "pkg-4.4.4" = _Jen2DQWl;
         "pkg-3.6.8" = _NjDT4pK1;
         "pkg-4.5.0" = _Ig4hHe94;
-        "default" = _Ig4hHe94;
+        "pkg-26.4-4.5.1" = _Ea8O7atP;
+        "pkg-1.21.1-4.2.7" = _wahfTeHJ;
+        "default" = _wahfTeHJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silent-gear";

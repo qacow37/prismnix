@@ -86,6 +86,16 @@ let
             "file" = "jungle_treehouse_village-1.0.0 Neoforge 26.3.jar";
             "hash" = "sha512-gPR+lGdmOUFC43IQ+Q58T+/w9+oJdgWgDrIdv/21GZ+115jLSqJuNr/ZFek4/AWGk36xtOE4is933j5P1UThUQ==";
         };
+        _w3j9CccJ = {
+            "id" = "w3j9CccJ";
+            "file" = "jungle_treehouse_village-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-lmGRY568Kw+hlR65qe3RouSa0f42eo41ImQxm9EW1UfvZCTX3bH0ix7skJE5ND2NMrxK2rplDISkPg8kvnEtgA==";
+        };
+        _XZOd43ku = {
+            "id" = "XZOd43ku";
+            "file" = "jungle_treehouse_village-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-EQ79zsYyb6v+9mMKuePdtipOaUizaVqcnpD5O+nDEIr6ufZr5RG51WQM3kyarNqKOlRHAwO9tfD514czNVAWgQ==";
+        };
     in {
         "hH7GYAbf" = _hH7GYAbf;
         "Om17KqyJ" = _Om17KqyJ;
@@ -104,6 +114,8 @@ let
         "xefn46Hf" = _xefn46Hf;
         "xFp3nBON" = _xFp3nBON;
         "7GNogK2O" = _7GNogK2O;
+        "w3j9CccJ" = _w3j9CccJ;
+        "XZOd43ku" = _XZOd43ku;
         "fabric-1.20.1" = _n6svDZ5j;
         "fabric-1.21.8" = _5yZbKGYO;
         "fabric-1.21.10" = _DNojc4st;
@@ -112,6 +124,7 @@ let
         "fabric-26.1.2" = _3BJckdT7;
         "fabric-26.2" = _bCIk3Zzl;
         "fabric-26.3" = _xFp3nBON;
+        "fabric-26.4" = _w3j9CccJ;
         "forge-1.20.1" = _Om17KqyJ;
         "neoforge-1.21.1" = _cm0A1j6D;
         "neoforge-1.21.4" = _jNn4QeUS;
@@ -120,9 +133,10 @@ let
         "neoforge-26.1.2" = _HKw0Hrjt;
         "neoforge-26.2" = _xefn46Hf;
         "neoforge-26.3" = _7GNogK2O;
-        "pkg-1.0.0" = _7GNogK2O;
+        "neoforge-26.4" = _XZOd43ku;
+        "pkg-1.0.0" = _XZOd43ku;
         "pkg-1.0.1" = _n6svDZ5j;
-        "default" = _7GNogK2O;
+        "default" = _XZOd43ku;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jungle-treehouse-village";

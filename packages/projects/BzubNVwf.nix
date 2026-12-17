@@ -191,6 +191,11 @@ let
             "file" = "a-mod-that-just-makes-the-game-more-annoying-mc26.4-fabric-1.52.1.jar";
             "hash" = "sha512-BPHaoY0obDbMtvyZ24wY9+btEWP4hl4FAR+uA/c0dYihWM1EbrZsB2uzfRpo1cHTRQ+ltz30cFYie8QCbk5qDw==";
         };
+        _IzvrDMp5 = {
+            "id" = "IzvrDMp5";
+            "file" = "a-mod-that-just-makes-the-game-more-annoying-mc26.4-fabric-1.53.jar";
+            "hash" = "sha512-SNSCYFMa7208OY/Ov+FI9a7SHWjaYaci89tXQZ3hbQUOf7afPxIBEd5BblAW99B8IcK8RVcO/gPPcyrqfsf41A==";
+        };
     in {
         "LvZ7iiad" = _LvZ7iiad;
         "RBWkgSwN" = _RBWkgSwN;
@@ -230,9 +235,10 @@ let
         "SgknjiyI" = _SgknjiyI;
         "cuKbjAuO" = _cuKbjAuO;
         "dKrSkZeC" = _dKrSkZeC;
+        "IzvrDMp5" = _IzvrDMp5;
         "fabric-26.2" = _azBbUnyG;
         "fabric-26.3" = _mzGrvxPi;
-        "fabric-26.4" = _dKrSkZeC;
+        "fabric-26.4" = _IzvrDMp5;
         "pkg-1.8" = _LvZ7iiad;
         "pkg-1.15" = _RBWkgSwN;
         "pkg-1.16" = _fn4C7RFo;
@@ -271,7 +277,8 @@ let
         "pkg-1.51" = _SgknjiyI;
         "pkg-1.52" = _cuKbjAuO;
         "pkg-1.52.1" = _dKrSkZeC;
-        "default" = _dKrSkZeC;
+        "pkg-1.53" = _IzvrDMp5;
+        "default" = _IzvrDMp5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "amtjmtgma";

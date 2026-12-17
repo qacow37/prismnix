@@ -1086,6 +1086,16 @@ let
             "file" = "ExtremeSoundMuffler-4.07_Fabric-1.21.1.jar";
             "hash" = "sha512-JBzBwhSJwMTg0gf0Qb9gblUDLPiM5pap5BIOo2cLqCvTp2YmGb6+znyWxQ2OYFiz5uoLQhj5ex3XodHJ2MIQZg==";
         };
+        _AiuLNuTt = {
+            "id" = "AiuLNuTt";
+            "file" = "ExtremeSoundMuffler-4.08_NeoForge-26.4.jar";
+            "hash" = "sha512-9e+Y+CFHP1gQdokw0txQsbO8wpjNqyQuLPVFJWVD3nGoADmVH6+dMoFIenCi7UvAY1DAht2NzhYHMW1Fy8W1VA==";
+        };
+        _OfIDDUxQ = {
+            "id" = "OfIDDUxQ";
+            "file" = "ExtremeSoundMuffler-4.08_Fabric-26.4.jar";
+            "hash" = "sha512-ttoAq/qaiyZcKjUcCuE5BNm4dHXvOesJreRMmzdn+2Ptt30gJmy1fn+nk7YzOCz3GqlZ+Bj6p8DRQEJyxJFdwg==";
+        };
     in {
         "U6evcL6T" = _U6evcL6T;
         "UQ5p8ttU" = _UQ5p8ttU;
@@ -1304,6 +1314,8 @@ let
         "53zERWdN" = _53zERWdN;
         "KM1ZKFXI" = _KM1ZKFXI;
         "4Nh1mduG" = _4Nh1mduG;
+        "AiuLNuTt" = _AiuLNuTt;
+        "OfIDDUxQ" = _OfIDDUxQ;
         "fabric-1.18" = _HZ8sss3f;
         "fabric-1.18.1" = _HZ8sss3f;
         "fabric-1.18.2" = _HZ8sss3f;
@@ -1334,7 +1346,7 @@ let
         "fabric-26.1.2" = _otbBAIDN;
         "fabric-26.2" = _u1npTTWI;
         "fabric-26.3" = _i9a3Jk7q;
-        "fabric-26.4" = _53zERWdN;
+        "fabric-26.4" = _OfIDDUxQ;
         "forge-1.18" = _D2Pb8vRB;
         "forge-1.18.1" = _D2Pb8vRB;
         "forge-1.18.2" = _D2Pb8vRB;
@@ -1370,7 +1382,7 @@ let
         "neoforge-26.1.2" = _Qlrur9qU;
         "neoforge-26.2" = _V3RfjR5G;
         "neoforge-26.3" = _7PuvfGIc;
-        "neoforge-26.4" = _kAr7hMFX;
+        "neoforge-26.4" = _AiuLNuTt;
         "pkg-3.27-1.18.x-fabric" = _U6evcL6T;
         "pkg-3.27-1.18.x-forge" = _UQ5p8ttU;
         "pkg-3.27-1.19-forge" = _Lp0MX7EG;
@@ -1484,7 +1496,8 @@ let
         "pkg-4.06-1.21.1" = _HRKgwMBD;
         "pkg-4.07-26.4" = _53zERWdN;
         "pkg-4.07-1.21.1" = _4Nh1mduG;
-        "default" = _4Nh1mduG;
+        "pkg-4.08-26.4" = _OfIDDUxQ;
+        "default" = _OfIDDUxQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extreme_sound_muffler";

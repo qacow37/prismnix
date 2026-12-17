@@ -71,6 +71,26 @@ let
             "file" = "club-0.1.6+mc1.21.11.jar";
             "hash" = "sha512-AbnMypnUuMiJxD57YnhVxMAeAmTnqgMBT1wRcCHXDHaxPlD21PEWmjFNHeyWQbaa+Ucug9n7CO6Z6Duv8HrUEw==";
         };
+        _DceGpmDr = {
+            "id" = "DceGpmDr";
+            "file" = "club-0.1.7+mc1.21.1.jar";
+            "hash" = "sha512-/r1k/IE4Lo2ZF/EzmfwjKiD592xgFYwWtHjHEL5+FchsC0GWu/i7N0bdrrpvqfSRwJ2shPyb2yzJ/ZQLcw4FEA==";
+        };
+        _aAqQBeY6 = {
+            "id" = "aAqQBeY6";
+            "file" = "club-0.1.7+mc1.21.6.jar";
+            "hash" = "sha512-dhpHhQBO4MoQxm8ejCkbK6Chqt6CCLfEQl3pNw3IQ2pAEYMxcCwwE7HPwFDHE2QCp9dz4gBNbJt1bc4CZqUeiw==";
+        };
+        _p0m4iS0U = {
+            "id" = "p0m4iS0U";
+            "file" = "club-0.1.7+mc1.21.8.jar";
+            "hash" = "sha512-DfHpnDO2J/vlFLhYxPN22lf7EJKvM6BjX/5DL8ihJGiXIRHqxrtyk28Wb6GjMWdzPpg9IOxsWem+bLN1TN5k1g==";
+        };
+        _PT6B5MSo = {
+            "id" = "PT6B5MSo";
+            "file" = "club-0.1.7+mc1.21.11.jar";
+            "hash" = "sha512-JVDn4biYPCV3ut2fn0ojCnFeT/Stg3NuMPrreFfbg2kA3MFrK9zEJDpZWidK3LF4a5Vx6lih+6pY9J0ptKt/eA==";
+        };
     in {
         "X29b1uZb" = _X29b1uZb;
         "uOongnnA" = _uOongnnA;
@@ -86,10 +106,14 @@ let
         "lRYnSijO" = _lRYnSijO;
         "9P0eQDvI" = _9P0eQDvI;
         "uglUjTdz" = _uglUjTdz;
-        "fabric-1.21.1" = _qMJogXU1;
-        "fabric-1.21.8" = _9P0eQDvI;
-        "fabric-1.21.11" = _uglUjTdz;
-        "fabric-1.21.6" = _lRYnSijO;
+        "DceGpmDr" = _DceGpmDr;
+        "aAqQBeY6" = _aAqQBeY6;
+        "p0m4iS0U" = _p0m4iS0U;
+        "PT6B5MSo" = _PT6B5MSo;
+        "fabric-1.21.1" = _DceGpmDr;
+        "fabric-1.21.8" = _p0m4iS0U;
+        "fabric-1.21.11" = _PT6B5MSo;
+        "fabric-1.21.6" = _aAqQBeY6;
         "pkg-0.1.0" = _X29b1uZb;
         "pkg-0.1.1" = _uOongnnA;
         "pkg-0.1.2" = _sYJPD90v;
@@ -104,7 +128,11 @@ let
         "pkg-0.1.6+mc1.21.6" = _lRYnSijO;
         "pkg-0.1.6+mc1.21.8" = _9P0eQDvI;
         "pkg-0.1.6+mc1.21.11" = _uglUjTdz;
-        "default" = _uglUjTdz;
+        "pkg-0.1.7+mc1.21.1" = _DceGpmDr;
+        "pkg-0.1.7+mc1.21.6" = _aAqQBeY6;
+        "pkg-0.1.7+mc1.21.8" = _p0m4iS0U;
+        "pkg-0.1.7+mc1.21.11" = _PT6B5MSo;
+        "default" = _PT6B5MSo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clubclient";

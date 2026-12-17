@@ -366,6 +366,11 @@ let
             "file" = "better_tab-2.2.3+26.2-fabric.jar";
             "hash" = "sha512-dzNATibskhYIvRPkHGd/x5UfDaG0BTi/zsrKMb0mNZOisCUkBs37jcE00oPsxEraz8byHzCRqEHerwsxL9XeXQ==";
         };
+        _5t4JeoM6 = {
+            "id" = "5t4JeoM6";
+            "file" = "better_tab-2.2.4+26.4-fabric.jar";
+            "hash" = "sha512-aiX2QiMoXyTk49nu8cY3W34mljLJy2XQtiqYDOyuvF8JCsq4ysFGt2BW4grYeejlb1xPxWk/fSimU9VSjVE9Jg==";
+        };
     in {
         "oZ1D9b97" = _oZ1D9b97;
         "5jQD1vZI" = _5jQD1vZI;
@@ -440,6 +445,7 @@ let
         "d5bjxbaN" = _d5bjxbaN;
         "i9zUYZ3t" = _i9zUYZ3t;
         "5EMR1vtJ" = _5EMR1vtJ;
+        "5t4JeoM6" = _5t4JeoM6;
         "forge-1.20.1" = _BDQjNw8O;
         "neoforge-1.21" = _5jQD1vZI;
         "neoforge-1.21.1" = _DnF5IgN7;
@@ -482,7 +488,7 @@ let
         "fabric-26.1.2" = _jPlBpNz9;
         "fabric-26.2" = _5EMR1vtJ;
         "fabric-26.3" = _5EMR1vtJ;
-        "fabric-26.4" = _i9zUYZ3t;
+        "fabric-26.4" = _5t4JeoM6;
         "pkg-1.0.6" = _oZ1D9b97;
         "pkg-1.0.0" = _5jQD1vZI;
         "pkg-1.1.1" = _4PQlVYof;
@@ -535,7 +541,8 @@ let
         "pkg-2.2.3+26.2-neoforge" = _UybL8z0D;
         "pkg-2.2.3+26.2-fabric" = _5EMR1vtJ;
         "pkg-2.2.3+26.4-fabric" = _i9zUYZ3t;
-        "default" = _5EMR1vtJ;
+        "pkg-2.2.4+26.4-fabric" = _5t4JeoM6;
+        "default" = _5t4JeoM6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bettertabinfo";
