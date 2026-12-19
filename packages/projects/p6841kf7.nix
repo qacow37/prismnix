@@ -821,6 +821,16 @@ let
             "file" = "always-sprint-2.0.2-26.4-neoforge.jar";
             "hash" = "sha512-8qUeLGoWmFE0b1ZawDTN6NnN9WtPQenKEmm0jGTGTVlhb3azGpDbzHBgJa1EZGknZhfktjk832Lwbup3zWkFqw==";
         };
+        _XReVHIkf = {
+            "id" = "XReVHIkf";
+            "file" = "always-sprint-2.0.2-26.4.1-fabric.jar";
+            "hash" = "sha512-9qlf9Tw8ukkQ2GAvB95IbYvXNK/qVNTK569wTMuZ1l7PBOhfUXbcJTG2g5BXL5w64sGjgIdxNyRjlkAwQgOh3g==";
+        };
+        _AkFWqYjU = {
+            "id" = "AkFWqYjU";
+            "file" = "always-sprint-2.0.2-26.4.1-neoforge.jar";
+            "hash" = "sha512-EXQedNvv5E8x3LvAXZqD94oB9pRmSCSjEiXLIhR4QGjwVgic0qNJEq2qhkLLVD5w3v3yV7Ik5twDMg39VF3v1A==";
+        };
     in {
         "yrJwYtZK" = _yrJwYtZK;
         "tAyYXE5u" = _tAyYXE5u;
@@ -986,6 +996,8 @@ let
         "DdNgsHZw" = _DdNgsHZw;
         "6izQ9yss" = _6izQ9yss;
         "GV0oIV1I" = _GV0oIV1I;
+        "XReVHIkf" = _XReVHIkf;
+        "AkFWqYjU" = _AkFWqYjU;
         "fabric-1.21" = _OBvDliBY;
         "fabric-1.21.1" = _ecMkM0Eo;
         "fabric-1.21.2" = _8leG9xxM;
@@ -1442,14 +1454,15 @@ let
         "fabric-26.4-snapshot-10" = _6izQ9yss;
         "fabric-26.4-rc-1" = _6izQ9yss;
         "fabric-26.4-rc-2" = _6izQ9yss;
-        "fabric-26.4.1-rc-1" = _6izQ9yss;
-        "fabric-26.4.1-rc-2" = _6izQ9yss;
-        "fabric-26.4.1-rc-3" = _6izQ9yss;
-        "fabric-26.4.1-rc-4" = _6izQ9yss;
+        "fabric-26.4.1-rc-1" = _XReVHIkf;
+        "fabric-26.4.1-rc-2" = _XReVHIkf;
+        "fabric-26.4.1-rc-3" = _XReVHIkf;
+        "fabric-26.4.1-rc-4" = _XReVHIkf;
         "fabric-26.4-snapshot-9" = _6izQ9yss;
         "fabric-26.4-pre-1" = _6izQ9yss;
         "fabric-26.4-pre-3" = _6izQ9yss;
         "fabric-26.4-pre-2" = _6izQ9yss;
+        "fabric-26.4.1" = _XReVHIkf;
         "quilt-22w03a" = _joSLslLV;
         "quilt-22w05a" = _joSLslLV;
         "quilt-22w06a" = _joSLslLV;
@@ -1760,14 +1773,15 @@ let
         "quilt-26.4-snapshot-10" = _6izQ9yss;
         "quilt-26.4-rc-1" = _6izQ9yss;
         "quilt-26.4-rc-2" = _6izQ9yss;
-        "quilt-26.4.1-rc-1" = _6izQ9yss;
-        "quilt-26.4.1-rc-2" = _6izQ9yss;
-        "quilt-26.4.1-rc-3" = _6izQ9yss;
-        "quilt-26.4.1-rc-4" = _6izQ9yss;
+        "quilt-26.4.1-rc-1" = _XReVHIkf;
+        "quilt-26.4.1-rc-2" = _XReVHIkf;
+        "quilt-26.4.1-rc-3" = _XReVHIkf;
+        "quilt-26.4.1-rc-4" = _XReVHIkf;
         "quilt-26.4-snapshot-9" = _6izQ9yss;
         "quilt-26.4-pre-1" = _6izQ9yss;
         "quilt-26.4-pre-3" = _6izQ9yss;
         "quilt-26.4-pre-2" = _6izQ9yss;
+        "quilt-26.4.1" = _XReVHIkf;
         "neoforge-1.20.6" = _MclSJdyc;
         "neoforge-1.21" = _I9TzAGwS;
         "neoforge-1.21.1" = _yJaTDmtA;
@@ -1787,10 +1801,10 @@ let
         "neoforge-26.2" = _vz9yzSCL;
         "neoforge-26.3" = _DdNgsHZw;
         "neoforge-26.4" = _GV0oIV1I;
-        "neoforge-26.4.1-rc-4" = _GV0oIV1I;
-        "neoforge-26.4.1-rc-3" = _GV0oIV1I;
-        "neoforge-26.4.1-rc-2" = _GV0oIV1I;
-        "neoforge-26.4.1-rc-1" = _GV0oIV1I;
+        "neoforge-26.4.1-rc-4" = _AkFWqYjU;
+        "neoforge-26.4.1-rc-3" = _AkFWqYjU;
+        "neoforge-26.4.1-rc-2" = _AkFWqYjU;
+        "neoforge-26.4.1-rc-1" = _AkFWqYjU;
         "neoforge-26.4-rc-2" = _GV0oIV1I;
         "neoforge-26.4-rc-1" = _GV0oIV1I;
         "neoforge-26.4-pre-3" = _GV0oIV1I;
@@ -1806,6 +1820,7 @@ let
         "neoforge-26.4-snapshot-3" = _GV0oIV1I;
         "neoforge-26.4-snapshot-1" = _GV0oIV1I;
         "neoforge-26.4-snapshot-2" = _GV0oIV1I;
+        "neoforge-26.4.1" = _AkFWqYjU;
         "pkg-1.0.0-1.21" = _yrJwYtZK;
         "pkg-1.0.0-1.21.1" = _tAyYXE5u;
         "pkg-1.0.0-1.21.2" = _5MYcCzA1;
@@ -1970,7 +1985,9 @@ let
         "pkg-2.0.2-26.3-neoforge" = _DdNgsHZw;
         "pkg-2.0.2-26.4-fabric" = _6izQ9yss;
         "pkg-2.0.2-26.4-neoforge" = _GV0oIV1I;
-        "default" = _GV0oIV1I;
+        "pkg-2.0.2-26.4.1-fabric" = _XReVHIkf;
+        "pkg-2.0.2-26.4.1-neoforge" = _AkFWqYjU;
+        "default" = _AkFWqYjU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "always-sprint";

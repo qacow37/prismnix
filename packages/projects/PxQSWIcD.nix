@@ -291,6 +291,46 @@ let
             "file" = "sodium_dynamic_lights-2.0.1+26.4-fabric.jar";
             "hash" = "sha512-1x6hOtb/AxKrczAw8Fl9KQ2QyahnSkxTPONM50SMseP8F/piulqRY3ckEB3g0o9jduCP29ay9+3f8nwkF28SvQ==";
         };
+        _al4Oeemj = {
+            "id" = "al4Oeemj";
+            "file" = "sodium_dynamic_lights-2.0.2+1.20.1-fabric.jar";
+            "hash" = "sha512-3WRUBOc++LThmyM1g3a0c5iRNzM6cniD6vZo6YzVBocMQ5VnPg3vJQvLU3XjEuKQGuPlJpSyeV6XO5sYpPQSUA==";
+        };
+        _pLbmoQAU = {
+            "id" = "pLbmoQAU";
+            "file" = "sodium_dynamic_lights-2.0.2+1.21.1-fabric.jar";
+            "hash" = "sha512-fTuy9p6YCb2r+q0oX+AXm0HdQ6tPlZRnkqY74Wq1a7iiK+SJuiEjlAFQKWWOwbbyk5eA+M50WyPve0tdBQPENA==";
+        };
+        _l7RKog7p = {
+            "id" = "l7RKog7p";
+            "file" = "sodium_dynamic_lights-2.0.2+1.20.1-forge.jar";
+            "hash" = "sha512-fCRrj0IHYCf/ocxdVfaiG1Iuws86advOWDZWHiZb88yXBx9Rgx377p2fl7ewUP4zG7YZigF5PxG+S7zQ+CIqvw==";
+        };
+        _4cI3bWuZ = {
+            "id" = "4cI3bWuZ";
+            "file" = "sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar";
+            "hash" = "sha512-hPi2JG2R9p992MK0qEVmpNmHPpFL4TzDpFwHKMF/cMNF3lTysTprvVPnBtyzngbIJcPZFKepFaqDjx2qoMDOgA==";
+        };
+        _tpGBs27u = {
+            "id" = "tpGBs27u";
+            "file" = "sodium_dynamic_lights-2.0.2+26.1.2-fabric.jar";
+            "hash" = "sha512-yYqLxKKBbOisFeSjqw9sjkYxM14Wxx/vOo9SNEz097bvjs3KLwX9b5rCVZqBpowyVU7p6ytOoamEYbsdlceaBA==";
+        };
+        _goFhxpa7 = {
+            "id" = "goFhxpa7";
+            "file" = "sodium_dynamic_lights-2.0.2+26.4.1-fabric.jar";
+            "hash" = "sha512-ydgj1mNjWYaEjAU05ibA7V928dvHuj6HaLyaUUPdJRMlZ9AweJEx6To//LkSaXpUrLnINktqqEYvlqg1599jZw==";
+        };
+        _btWBdAFh = {
+            "id" = "btWBdAFh";
+            "file" = "sodium_dynamic_lights-2.0.2+26.1.2-neoforge.jar";
+            "hash" = "sha512-nUkbNm8MewHHbZjjGj/uxL2ilM6kjxmc3pmohuGItJ4k9VfwXz/ReiZyFjnrw6vAeekhs1latmfLg2GQPcjAxg==";
+        };
+        _6XxrcWhs = {
+            "id" = "6XxrcWhs";
+            "file" = "sodium_dynamic_lights-2.0.2+26.4.1-neoforge.jar";
+            "hash" = "sha512-gMcw/BkrIFVb6+VpLuTjIhvyKqVFEd3fHFMBJlDQW9CXyh4XDyGm/ejgA6HX70hUfQcdFPbOKz2dtFVcViOZgg==";
+        };
     in {
         "6FqNL1Dw" = _6FqNL1Dw;
         "67IEqds3" = _67IEqds3;
@@ -350,20 +390,30 @@ let
         "lzfoj36h" = _lzfoj36h;
         "cwG7mA52" = _cwG7mA52;
         "tUFwbKf3" = _tUFwbKf3;
+        "al4Oeemj" = _al4Oeemj;
+        "pLbmoQAU" = _pLbmoQAU;
+        "l7RKog7p" = _l7RKog7p;
+        "4cI3bWuZ" = _4cI3bWuZ;
+        "tpGBs27u" = _tpGBs27u;
+        "goFhxpa7" = _goFhxpa7;
+        "btWBdAFh" = _btWBdAFh;
+        "6XxrcWhs" = _6XxrcWhs;
         "fabric-1.20" = _EYnKyLWV;
-        "fabric-1.20.1" = _nSrybVCg;
-        "fabric-1.21.1" = _cnACJqQ4;
+        "fabric-1.20.1" = _al4Oeemj;
+        "fabric-1.21.1" = _pLbmoQAU;
         "fabric-1.21.4" = _VAUPePoi;
         "fabric-1.21.5" = _IqgZM27b;
-        "fabric-26.1.2" = _RY8xks4o;
+        "fabric-26.1.2" = _tpGBs27u;
         "fabric-26.4" = _tUFwbKf3;
-        "neoforge-1.21.1" = _frrZnVGM;
+        "fabric-26.4.1" = _goFhxpa7;
+        "neoforge-1.21.1" = _4cI3bWuZ;
         "neoforge-1.21.4" = _K1JyJpov;
         "neoforge-1.21.5" = _USYRWaaH;
-        "neoforge-26.1.2" = _lzfoj36h;
+        "neoforge-26.1.2" = _btWBdAFh;
         "neoforge-26.4" = _cwG7mA52;
+        "neoforge-26.4.1" = _6XxrcWhs;
         "forge-1.20" = _I156ee3A;
-        "forge-1.20.1" = _lTgMK1ud;
+        "forge-1.20.1" = _l7RKog7p;
         "pkg-1.0.2" = _KvkDc6wx;
         "pkg-1.0.4" = _QNs8b2AW;
         "pkg-1.0.5" = _wTyO0ol0;
@@ -401,7 +451,15 @@ let
         "pkg-2.0.1+26.1.2-neoforge" = _lzfoj36h;
         "pkg-2.0.1+26.4-neoforge" = _cwG7mA52;
         "pkg-2.0.1+26.4-fabric" = _tUFwbKf3;
-        "default" = _tUFwbKf3;
+        "pkg-2.0.2+1.20.1-fabric" = _al4Oeemj;
+        "pkg-2.0.2+1.21.1-fabric" = _pLbmoQAU;
+        "pkg-2.0.2+1.20.1-forge" = _l7RKog7p;
+        "pkg-2.0.2+1.21.1-neoforge" = _4cI3bWuZ;
+        "pkg-2.0.2+26.1.2-fabric" = _tpGBs27u;
+        "pkg-2.0.2+26.4.1-fabric" = _goFhxpa7;
+        "pkg-2.0.2+26.1.2-neoforge" = _btWBdAFh;
+        "pkg-2.0.2+26.4.1-neoforge" = _6XxrcWhs;
+        "default" = _6XxrcWhs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sodium-dynamic-lights";

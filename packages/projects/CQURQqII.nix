@@ -46,6 +46,11 @@ let
             "file" = "VTP-2.0.0-mc26-universal.jar";
             "hash" = "sha512-gDzKLt51Fbd3sKWAVnN+gj37pCIVmLTxhQDL9PNRng7bsuPkuNuNd2bcZ6hMTZGAlXxvD7vP33iMUr8QNTfVgg==";
         };
+        _lMhNqlA7 = {
+            "id" = "lMhNqlA7";
+            "file" = "VTP-2.1.0-mc26-universal.jar";
+            "hash" = "sha512-eYMI7DcWOVw0CRG+PyaN12Ga7fEB/nIjbEMUmgQyt1W0dohjVILFhyUniKD1FiWsS8SW4pKBv3W3MYFpDPKYDQ==";
+        };
     in {
         "5aWWWxIY" = _5aWWWxIY;
         "8dtqU9PS" = _8dtqU9PS;
@@ -56,11 +61,13 @@ let
         "j0JMhF7P" = _j0JMhF7P;
         "oImrcIyV" = _oImrcIyV;
         "3Jpqtumj" = _3Jpqtumj;
-        "fabric-26.1.2" = _3Jpqtumj;
-        "fabric-26.1" = _3Jpqtumj;
-        "fabric-26.1.1" = _3Jpqtumj;
-        "fabric-26.2" = _3Jpqtumj;
-        "fabric-26.3" = _3Jpqtumj;
+        "lMhNqlA7" = _lMhNqlA7;
+        "fabric-26.1.2" = _lMhNqlA7;
+        "fabric-26.1" = _lMhNqlA7;
+        "fabric-26.1.1" = _lMhNqlA7;
+        "fabric-26.2" = _lMhNqlA7;
+        "fabric-26.3" = _lMhNqlA7;
+        "fabric-26.4" = _lMhNqlA7;
         "pkg-1.0.0" = _5aWWWxIY;
         "pkg-1.1.0" = _8dtqU9PS;
         "pkg-1.1.1" = _R4rT4Bjk;
@@ -70,7 +77,8 @@ let
         "pkg-1.2.0" = _j0JMhF7P;
         "pkg-1.3.0" = _oImrcIyV;
         "pkg-2.0.0" = _3Jpqtumj;
-        "default" = _3Jpqtumj;
+        "pkg-2.1.0" = _lMhNqlA7;
+        "default" = _lMhNqlA7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-trading-predictor";

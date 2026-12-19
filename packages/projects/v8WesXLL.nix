@@ -71,6 +71,11 @@ let
             "file" = "paintbrush-1.3.2.jar";
             "hash" = "sha512-x/dDX/elx6AQt+asbXwZPOh45UUAuOytc0TAlQr5vGMvfRXJL66zSHoB3BXvoVwrduyYcLWgNotNdrdu8XZtSA==";
         };
+        _14D3AnoN = {
+            "id" = "14D3AnoN";
+            "file" = "paintbrush-1.3.3.jar";
+            "hash" = "sha512-LJc6lvFavHkxwlHZf5e2BB0SneQv1mxcFNdfO0jNJDlCnj0aG/qLWYdgF6OKGJ9RUXoZyrPCz5hby41qN/oC9Q==";
+        };
     in {
         "1OE0mPG4" = _1OE0mPG4;
         "u1e12e0G" = _u1e12e0G;
@@ -86,8 +91,9 @@ let
         "YZE7tTxm" = _YZE7tTxm;
         "9xgb41fw" = _9xgb41fw;
         "eIAfM0XW" = _eIAfM0XW;
+        "14D3AnoN" = _14D3AnoN;
         "fabric-1.19.2" = _5oUvDt11;
-        "fabric-1.20.1" = _eIAfM0XW;
+        "fabric-1.20.1" = _14D3AnoN;
         "fabric-1.20.2" = _eIAfM0XW;
         "fabric-1.20.3" = _eIAfM0XW;
         "fabric-1.20.4" = _eIAfM0XW;
@@ -107,7 +113,8 @@ let
         "pkg-1.3.0" = _YZE7tTxm;
         "pkg-1.3.1" = _9xgb41fw;
         "pkg-1.3.2" = _eIAfM0XW;
-        "default" = _eIAfM0XW;
+        "pkg-1.3.3" = _14D3AnoN;
+        "default" = _14D3AnoN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "conquest-reforged-paintbrush";

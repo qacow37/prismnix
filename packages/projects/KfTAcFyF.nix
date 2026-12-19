@@ -111,6 +111,16 @@ let
             "file" = "taller-forests-v3.0+26.4.jar";
             "hash" = "sha512-/xeVMvisTdogzLryT8ToNspfWnVT7ajYwdfFJWNdq24r/Wwe/n/IsSvBoUtes8eNdkGA9uTzVT6qfPAn58fU4A==";
         };
+        _iW2ljyTJ = {
+            "id" = "iW2ljyTJ";
+            "file" = "taller_forests_v3.0_26.4.1.zip";
+            "hash" = "sha512-RwASz2HjdDIWfyX+KTzCIO6vsOfivTen1LFWCTsu1/PhZg6YZrPxMLozPnXFZ8haAOi1jzJQVJ3DoUJrDb9TGA==";
+        };
+        _fVcc8gZe = {
+            "id" = "fVcc8gZe";
+            "file" = "taller-forests-v3.0+26.4.1.jar";
+            "hash" = "sha512-KKcn6Z5aBhH30nNbp653CJa1jAiQvk7bnm0xKYxQxcetHw1M9VAKVlNe7zpZgOF/oPPq51ut/qU1L0AY1ytsDg==";
+        };
     in {
         "MIGWVIdL" = _MIGWVIdL;
         "7HtmKzBh" = _7HtmKzBh;
@@ -134,6 +144,8 @@ let
         "opedeSPp" = _opedeSPp;
         "AWRAG5SM" = _AWRAG5SM;
         "NCEKrWXA" = _NCEKrWXA;
+        "iW2ljyTJ" = _iW2ljyTJ;
+        "fVcc8gZe" = _fVcc8gZe;
         "datapack-1.21.5" = _MA0NZyXo;
         "datapack-1.21.6" = _MA0NZyXo;
         "datapack-1.21.7" = _MA0NZyXo;
@@ -167,6 +179,7 @@ let
         "datapack-26.2" = _tTKoA0MB;
         "datapack-26.3" = _XCMyrU3Z;
         "datapack-26.4" = _AWRAG5SM;
+        "datapack-26.4.1" = _iW2ljyTJ;
         "fabric-1.21.5" = _afHSrwwa;
         "fabric-1.21.6" = _afHSrwwa;
         "fabric-1.21.7" = _afHSrwwa;
@@ -200,6 +213,7 @@ let
         "fabric-26.2" = _n3L9p6SC;
         "fabric-26.3" = _opedeSPp;
         "fabric-26.4" = _NCEKrWXA;
+        "fabric-26.4.1" = _fVcc8gZe;
         "forge-1.21.5" = _afHSrwwa;
         "forge-1.21.6" = _afHSrwwa;
         "forge-1.21.7" = _afHSrwwa;
@@ -233,6 +247,7 @@ let
         "forge-26.2" = _n3L9p6SC;
         "forge-26.3" = _opedeSPp;
         "forge-26.4" = _NCEKrWXA;
+        "forge-26.4.1" = _fVcc8gZe;
         "neoforge-1.21.5" = _afHSrwwa;
         "neoforge-1.21.6" = _afHSrwwa;
         "neoforge-1.21.7" = _afHSrwwa;
@@ -266,6 +281,7 @@ let
         "neoforge-26.2" = _n3L9p6SC;
         "neoforge-26.3" = _opedeSPp;
         "neoforge-26.4" = _NCEKrWXA;
+        "neoforge-26.4.1" = _fVcc8gZe;
         "quilt-1.21.5" = _afHSrwwa;
         "quilt-1.21.6" = _afHSrwwa;
         "quilt-1.21.7" = _afHSrwwa;
@@ -299,6 +315,7 @@ let
         "quilt-26.2" = _n3L9p6SC;
         "quilt-26.3" = _opedeSPp;
         "quilt-26.4" = _NCEKrWXA;
+        "quilt-26.4.1" = _fVcc8gZe;
         "pkg-1.0" = _MIGWVIdL;
         "pkg-1.0+mod" = _7HtmKzBh;
         "pkg-2.0" = _Uh6prw0A;
@@ -317,7 +334,9 @@ let
         "pkg-v3.0+mod" = _opedeSPp;
         "pkg-v3.0+26.4" = _AWRAG5SM;
         "pkg-v3.0+26.4+mod" = _NCEKrWXA;
-        "default" = _NCEKrWXA;
+        "pkg-v3.0+26.4.1" = _iW2ljyTJ;
+        "pkg-v3.0+26.4.1+mod" = _fVcc8gZe;
+        "default" = _fVcc8gZe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "taller-forests";

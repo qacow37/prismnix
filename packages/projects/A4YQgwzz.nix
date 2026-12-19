@@ -756,6 +756,16 @@ let
             "file" = "musicnotification-neoforge-3.5.0-pre+mc26.4.jar";
             "hash" = "sha512-KDhCANW6OGW8dT3mXlB7f2dECcoEtD7xihUjez7fDu0TrnBX0tf9jILxsE9IKDYtgAyu4+BvG0Eryot12odyZQ==";
         };
+        _t5Ge2cq2 = {
+            "id" = "t5Ge2cq2";
+            "file" = "musicnotification-neoforge-3.5.0+mc26.4.jar";
+            "hash" = "sha512-V0k3pYkI8vq6Kg2acZNV0rFXgxAubrvOAtGVirgpaCYoa1SYQTT0v6P2pljk0X3uQkJu1Sj4+B0LNiD2KmtNWA==";
+        };
+        _UPDP7xy7 = {
+            "id" = "UPDP7xy7";
+            "file" = "musicnotification-fabric-3.5.0+mc26.4.jar";
+            "hash" = "sha512-mKl5y9n0VpjV3J3jj4wDFYZ2jqGM+3D+01AqACUNcac/cAs3GjAfx0/0iGgWmqJiAnDpqrOhCq8H2ukRwTHicA==";
+        };
     in {
         "LIArjRfI" = _LIArjRfI;
         "fRLmnFgp" = _fRLmnFgp;
@@ -908,6 +918,8 @@ let
         "jQgTq56n" = _jQgTq56n;
         "hIVcOd7f" = _hIVcOd7f;
         "BA8mHmHM" = _BA8mHmHM;
+        "t5Ge2cq2" = _t5Ge2cq2;
+        "UPDP7xy7" = _UPDP7xy7;
         "fabric-1.19.2" = _LIArjRfI;
         "fabric-1.19.3" = _fRLmnFgp;
         "fabric-1.19.4" = _kwRaGQhY;
@@ -934,7 +946,8 @@ let
         "fabric-26.1.2" = _Vuoy6vwK;
         "fabric-26.2" = _i0Bl5sgG;
         "fabric-26.3" = _WxJXkQ5G;
-        "fabric-26.4" = _hIVcOd7f;
+        "fabric-26.4" = _UPDP7xy7;
+        "fabric-26.4.1" = _UPDP7xy7;
         "neoforge-1.21" = _g7KPtHJ6;
         "neoforge-1.21.1" = _2cX6HlBp;
         "neoforge-1.21.2" = _RsNbYiYl;
@@ -951,7 +964,8 @@ let
         "neoforge-26.1.2" = _ycXsbPWx;
         "neoforge-26.2" = _NUepdYa2;
         "neoforge-26.3" = _jQgTq56n;
-        "neoforge-26.4" = _BA8mHmHM;
+        "neoforge-26.4" = _t5Ge2cq2;
+        "neoforge-26.4.1" = _t5Ge2cq2;
         "pkg-1.0.0" = _fRLmnFgp;
         "pkg-1.1" = _kjoz2m4M;
         "pkg-1.2" = _dLt8im6Y;
@@ -983,7 +997,8 @@ let
         "pkg-3.4.0-alpha.1" = _XRu9Os3f;
         "pkg-3.4.0" = _jQgTq56n;
         "pkg-3.5.0-pre" = _BA8mHmHM;
-        "default" = _BA8mHmHM;
+        "pkg-3.5.0" = _UPDP7xy7;
+        "default" = _UPDP7xy7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "music-notification";

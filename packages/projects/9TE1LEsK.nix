@@ -11,13 +11,66 @@ let
             "file" = "OofMod-4.2.0.jar";
             "hash" = "sha512-eZzmKlgwNceyVd1UiKpBhJ+hEZ2jdNKRttdJL0f1RP+m/PEfhKNre5fCVDIa1vPBCJTSOnmPRmWRrVDAqwvHiQ==";
         };
+        _6CsLCgB8 = {
+            "id" = "6CsLCgB8";
+            "file" = "oofmod-5.0.0+1.8.9.jar";
+            "hash" = "sha512-cV+pBXgxgtFUbZOBMFmxy1zAevEQ4MWDw3YqYMLi3PymgpVjLkfisG0suAyw6SiRWwBIfdRIqbS1+YOv+4TxNA==";
+        };
+        _TTE5qYtC = {
+            "id" = "TTE5qYtC";
+            "file" = "oofmod-5.0.0+1.21.1.jar";
+            "hash" = "sha512-HOC/TZEmhKZnBGRJIYr3n5/RIjKQqy+7+8P6/+ArIA01m6gQF/yws2x3riYZnbqdlPidSb7ineUQOVytFHxbpQ==";
+        };
+        _8M2g9mWf = {
+            "id" = "8M2g9mWf";
+            "file" = "oofmod-5.0.0+1.21.11.jar";
+            "hash" = "sha512-dSBYyTYXVAUmHQI6QVJAZd+q2YGwCd29Zr/jI6E1uGLSrUQsGoOrlKYL5yEy1QIOBM0E+pNkcqn6Mj9J7itgbQ==";
+        };
+        _z6C2FTSc = {
+            "id" = "z6C2FTSc";
+            "file" = "oofmod-5.0.0+26.1.jar";
+            "hash" = "sha512-+N1rnBRvokc96azPbitoLUwcxE4hA/xUeztiJ3iVCArbaW+30/Lw5Bf0X1Fdz5mnYe9PkM6g9B5PYCFWbHAyFA==";
+        };
+        _4ZlP9NrE = {
+            "id" = "4ZlP9NrE";
+            "file" = "oofmod-5.0.0+26.2.jar";
+            "hash" = "sha512-BWF82i/nlk/K7IpzlyYvm5uZwWYUtQku5bkEKfZ/kunJ52raVGluoGMzp+BVMFjeiTgtt4cfXZL8/X0zlZB1Dw==";
+        };
+        _KV4TYfdS = {
+            "id" = "KV4TYfdS";
+            "file" = "oofmod-5.0.0+26.3.jar";
+            "hash" = "sha512-A+7q2d3Es+QzqlLN47XxOm6fvguK37v0tOBX4qDu7TxVW9a0V55GUd0gcy63jk2bwt8kI94hEMDswpI6Or8r1g==";
+        };
+        _W77V1j7k = {
+            "id" = "W77V1j7k";
+            "file" = "oofmod-5.0.0+26.4.jar";
+            "hash" = "sha512-3Hmc1A6sRTzewn1OhpSV+2zGYWbP32Er/OERfHWrL07C7S9MyeY7v6JaijCfO7N700j/OjNEoCeYOZK8FX6fuQ==";
+        };
     in {
         "QNWb7qTV" = _QNWb7qTV;
         "jvH3d9Qd" = _jvH3d9Qd;
+        "6CsLCgB8" = _6CsLCgB8;
+        "TTE5qYtC" = _TTE5qYtC;
+        "8M2g9mWf" = _8M2g9mWf;
+        "z6C2FTSc" = _z6C2FTSc;
+        "4ZlP9NrE" = _4ZlP9NrE;
+        "KV4TYfdS" = _KV4TYfdS;
+        "W77V1j7k" = _W77V1j7k;
         "forge-1.8.9" = _jvH3d9Qd;
+        "ornithe-1.8.9" = _6CsLCgB8;
+        "fabric-1.21" = _TTE5qYtC;
+        "fabric-1.21.1" = _TTE5qYtC;
+        "fabric-1.21.11" = _8M2g9mWf;
+        "fabric-26.1" = _z6C2FTSc;
+        "fabric-26.1.1" = _z6C2FTSc;
+        "fabric-26.1.2" = _z6C2FTSc;
+        "fabric-26.2" = _4ZlP9NrE;
+        "fabric-26.3" = _KV4TYfdS;
+        "fabric-26.4" = _W77V1j7k;
         "pkg-4.1.0" = _QNWb7qTV;
         "pkg-4.2.0" = _jvH3d9Qd;
-        "default" = _jvH3d9Qd;
+        "pkg-v5.0.0" = _W77V1j7k;
+        "default" = _W77V1j7k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oofmod";

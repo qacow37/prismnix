@@ -256,6 +256,11 @@ let
             "file" = "humblingbundle-26.4.0-2.6.jar";
             "hash" = "sha512-xPufTMU0ih3VgsKBOl6h3rYQfMPQ8RMwNOn454RBWKif4Ddby00NBNNtFw22q3NM3VsvGmBfPfwjq4OYFzatrA==";
         };
+        _3prNARZf = {
+            "id" = "3prNARZf";
+            "file" = "humblingbundle-26.4.1-2.6.jar";
+            "hash" = "sha512-/q+wI3qjmr8DdR+GuxqkmSKgsM3HEcQ53NG52AVuzArVIJdBMjW8gMEHS6la/igTj5G1CGMJJ/LjEmUVjm3Ytg==";
+        };
     in {
         "A4oCbC4c" = _A4oCbC4c;
         "nx5vJcha" = _nx5vJcha;
@@ -308,6 +313,7 @@ let
         "Tp8qT7M7" = _Tp8qT7M7;
         "t86CKIpU" = _t86CKIpU;
         "XmSr1tzS" = _XmSr1tzS;
+        "3prNARZf" = _3prNARZf;
         "forge-1.16.5" = _A4oCbC4c;
         "forge-1.18.2" = _1Kv7m4o6;
         "forge-1.19.2" = _uI2F9fRO;
@@ -335,6 +341,7 @@ let
         "forge-26.2" = _ycp3K055;
         "forge-26.3" = _t86CKIpU;
         "forge-26.4" = _XmSr1tzS;
+        "forge-26.4.1" = _3prNARZf;
         "fabric-1.18.2" = _1Kv7m4o6;
         "fabric-1.19.2" = _uI2F9fRO;
         "fabric-1.19.3" = _zn7UtEVW;
@@ -362,6 +369,7 @@ let
         "fabric-26.2" = _ycp3K055;
         "fabric-26.3" = _t86CKIpU;
         "fabric-26.4" = _XmSr1tzS;
+        "fabric-26.4.1" = _3prNARZf;
         "quilt-1.18.2" = _1Kv7m4o6;
         "quilt-1.19.2" = _uI2F9fRO;
         "quilt-1.19.3" = _zn7UtEVW;
@@ -389,6 +397,7 @@ let
         "quilt-26.2" = _ycp3K055;
         "quilt-26.3" = _t86CKIpU;
         "quilt-26.4" = _XmSr1tzS;
+        "quilt-26.4.1" = _3prNARZf;
         "neoforge-1.20.2" = _NPhpX4pl;
         "neoforge-1.20.1" = _fJ6xJya3;
         "neoforge-1.20.3" = _H0ssd3Jz;
@@ -411,6 +420,7 @@ let
         "neoforge-26.2" = _ycp3K055;
         "neoforge-26.3" = _t86CKIpU;
         "neoforge-26.4" = _XmSr1tzS;
+        "neoforge-26.4.1" = _3prNARZf;
         "pkg-1.16.5-1.6-forge" = _A4oCbC4c;
         "pkg-1.18.2-1.7-forge" = _nx5vJcha;
         "pkg-1.19.2-1.8-forge" = _uzfOuem8;
@@ -462,7 +472,8 @@ let
         "pkg-26.1.2-2.6-fabric+forge+neo" = _Tp8qT7M7;
         "pkg-26.3.0-2.6-fabric+forge+neo" = _t86CKIpU;
         "pkg-26.4.0-2.6-fabric+forge+neo" = _XmSr1tzS;
-        "default" = _XmSr1tzS;
+        "pkg-26.4.1-2.6-fabric+forge+neo" = _3prNARZf;
+        "default" = _3prNARZf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "humbling-bundle";

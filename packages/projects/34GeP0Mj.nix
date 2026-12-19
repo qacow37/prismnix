@@ -631,6 +631,11 @@ let
             "file" = "svm-powers-1.86.1.jar";
             "hash" = "sha512-i7111pc77gmbUkbRmdUY8qxiJFt4CKJUIcei1Zdqs03fV3LE/x0FU6cuNKAxRVdnVN3bqd9XqiNSZfOygbq4Xw==";
         };
+        _tShHPbSo = {
+            "id" = "tShHPbSo";
+            "file" = "svm-powers-1.86.1.jar";
+            "hash" = "sha512-aAQdagJXZVAJOxRIFBNIn94HwToV1RQgM0mP3BobYvN6ir7FNZQxTetZ1MqMBNEjakrvQOif0U6qUqpzZdHN9g==";
+        };
     in {
         "mfeGzeLh" = _mfeGzeLh;
         "cq2mJrF9" = _cq2mJrF9;
@@ -758,6 +763,7 @@ let
         "1kH2xqAx" = _1kH2xqAx;
         "xbV8fy8u" = _xbV8fy8u;
         "69kjoiWy" = _69kjoiWy;
+        "tShHPbSo" = _tShHPbSo;
         "datapack-1.20" = _Q0J22NKA;
         "datapack-1.20.1" = _Q0J22NKA;
         "datapack-1.20.2" = _Q0J22NKA;
@@ -799,7 +805,8 @@ let
         "fabric-26.1.2" = _Ncq0qwXl;
         "fabric-26.2" = _5UYlyS87;
         "fabric-26.3" = _1kH2xqAx;
-        "fabric-26.4" = _69kjoiWy;
+        "fabric-26.4" = _tShHPbSo;
+        "fabric-26.4.1" = _tShHPbSo;
         "forge-1.20" = _n0EtIFhc;
         "forge-1.20.1" = _n0EtIFhc;
         "forge-1.20.2" = _n0EtIFhc;
@@ -820,7 +827,8 @@ let
         "forge-26.1.2" = _Ncq0qwXl;
         "forge-26.2" = _5UYlyS87;
         "forge-26.3" = _1kH2xqAx;
-        "forge-26.4" = _69kjoiWy;
+        "forge-26.4" = _tShHPbSo;
+        "forge-26.4.1" = _tShHPbSo;
         "quilt-1.20" = _n0EtIFhc;
         "quilt-1.20.1" = _n0EtIFhc;
         "quilt-1.20.2" = _n0EtIFhc;
@@ -841,7 +849,8 @@ let
         "quilt-26.1.2" = _Ncq0qwXl;
         "quilt-26.2" = _5UYlyS87;
         "quilt-26.3" = _1kH2xqAx;
-        "quilt-26.4" = _69kjoiWy;
+        "quilt-26.4" = _tShHPbSo;
+        "quilt-26.4.1" = _tShHPbSo;
         "neoforge-1.20.2" = _n0EtIFhc;
         "neoforge-1.20" = _n0EtIFhc;
         "neoforge-1.20.1" = _n0EtIFhc;
@@ -862,7 +871,8 @@ let
         "neoforge-26.1.2" = _Ncq0qwXl;
         "neoforge-26.2" = _5UYlyS87;
         "neoforge-26.3" = _1kH2xqAx;
-        "neoforge-26.4" = _69kjoiWy;
+        "neoforge-26.4" = _tShHPbSo;
+        "neoforge-26.4.1" = _tShHPbSo;
         "pkg-1" = _cq2mJrF9;
         "pkg-2" = _ZcvbqaRC;
         "pkg-2+mod" = _eUYnvglg;
@@ -941,8 +951,8 @@ let
         "pkg-1.86" = _tquXqjl1;
         "pkg-1.86+mod" = _o3NT3fnQ;
         "pkg-1.86.1" = _xbV8fy8u;
-        "pkg-1.86.1+mod" = _69kjoiWy;
-        "default" = _69kjoiWy;
+        "pkg-1.86.1+mod" = _tShHPbSo;
+        "default" = _tShHPbSo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "svm-powers";

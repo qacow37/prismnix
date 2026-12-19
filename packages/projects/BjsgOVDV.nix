@@ -221,6 +221,11 @@ let
             "file" = "fighting-styles-1.6.jar";
             "hash" = "sha512-NpwrOk0X2qk6CRF7GaWzwQ9YcCeLgPJd/pN5FAOzCkbZR4qvM6tAaMPmZ8h+1hzsXDhVgKE+4e9MS2H+5elPKQ==";
         };
+        _dXcAZMoK = {
+            "id" = "dXcAZMoK";
+            "file" = "fighting-styles-1.6.jar";
+            "hash" = "sha512-hsNfVHx/XGBbhFD18v4/fUMeh53WHICy547VgKh7tx+EUe+nhNH0Md0mEGi4oqhspOWCteDyF3BR3jQ65KQzRg==";
+        };
     in {
         "3cCwLV8A" = _3cCwLV8A;
         "YQ9TvPGV" = _YQ9TvPGV;
@@ -266,6 +271,7 @@ let
         "mQ0cmqWC" = _mQ0cmqWC;
         "mSWkGidL" = _mSWkGidL;
         "FSt8NLtm" = _FSt8NLtm;
+        "dXcAZMoK" = _dXcAZMoK;
         "datapack-1.21.6" = _XwmNbtVC;
         "datapack-1.21.7" = _XwmNbtVC;
         "datapack-1.21.8" = _XwmNbtVC;
@@ -288,8 +294,9 @@ let
         "fabric-26.1.1" = _I4ntPMFE;
         "fabric-26.1.2" = _I4ntPMFE;
         "fabric-26.2" = _ooM8oQiV;
-        "fabric-26.3" = _FSt8NLtm;
-        "fabric-26.4" = _FSt8NLtm;
+        "fabric-26.3" = _dXcAZMoK;
+        "fabric-26.4" = _dXcAZMoK;
+        "fabric-26.4.1" = _dXcAZMoK;
         "forge-1.21.6" = _6NoJLslK;
         "forge-1.21.7" = _6NoJLslK;
         "forge-1.21.8" = _6NoJLslK;
@@ -300,8 +307,9 @@ let
         "forge-26.1.1" = _I4ntPMFE;
         "forge-26.1.2" = _I4ntPMFE;
         "forge-26.2" = _ooM8oQiV;
-        "forge-26.3" = _FSt8NLtm;
-        "forge-26.4" = _FSt8NLtm;
+        "forge-26.3" = _dXcAZMoK;
+        "forge-26.4" = _dXcAZMoK;
+        "forge-26.4.1" = _dXcAZMoK;
         "neoforge-1.21.6" = _6NoJLslK;
         "neoforge-1.21.7" = _6NoJLslK;
         "neoforge-1.21.8" = _6NoJLslK;
@@ -312,8 +320,9 @@ let
         "neoforge-26.1.1" = _I4ntPMFE;
         "neoforge-26.1.2" = _I4ntPMFE;
         "neoforge-26.2" = _ooM8oQiV;
-        "neoforge-26.3" = _FSt8NLtm;
-        "neoforge-26.4" = _FSt8NLtm;
+        "neoforge-26.3" = _dXcAZMoK;
+        "neoforge-26.4" = _dXcAZMoK;
+        "neoforge-26.4.1" = _dXcAZMoK;
         "quilt-1.21.6" = _6NoJLslK;
         "quilt-1.21.7" = _6NoJLslK;
         "quilt-1.21.8" = _6NoJLslK;
@@ -324,8 +333,9 @@ let
         "quilt-26.1.1" = _I4ntPMFE;
         "quilt-26.1.2" = _I4ntPMFE;
         "quilt-26.2" = _ooM8oQiV;
-        "quilt-26.3" = _FSt8NLtm;
-        "quilt-26.4" = _FSt8NLtm;
+        "quilt-26.3" = _dXcAZMoK;
+        "quilt-26.4" = _dXcAZMoK;
+        "quilt-26.4.1" = _dXcAZMoK;
         "pkg-1.0" = _3cCwLV8A;
         "pkg-1.0+mod" = _YQ9TvPGV;
         "pkg-1.0.1" = _LivNaeNe;
@@ -353,8 +363,8 @@ let
         "pkg-1.5" = _BEayEH1i;
         "pkg-1.5+mod" = _k4M2huWP;
         "pkg-1.6" = _mSWkGidL;
-        "pkg-1.6+mod" = _FSt8NLtm;
-        "default" = _FSt8NLtm;
+        "pkg-1.6+mod" = _dXcAZMoK;
+        "default" = _dXcAZMoK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fighting-styles";

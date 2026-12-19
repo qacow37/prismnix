@@ -366,6 +366,11 @@ let
             "file" = "essentialpatcher-26.3-Fabric-1.0.11.jar";
             "hash" = "sha512-nUwfzOABu1ntPh0w3Q6T6UtiJ6QP3wfpVtCzHmSWANFVzt2xZ+7Zo1JEx56uM2jZXb5jCuLtEd52ewrWut1U9g==";
         };
+        _r4GaWcgf = {
+            "id" = "r4GaWcgf";
+            "file" = "essentialpatcher-26.4-Fabric-1.0.12.jar";
+            "hash" = "sha512-ucxOAasRSQu1zKcfy5pK91Qn3Gt13dX+tZ+uJGmxbCaJchRrETCfLmHfpd2PMThEOh8Xcsq+jWSR8sr8fOaXHw==";
+        };
     in {
         "7cxS02WG" = _7cxS02WG;
         "kl57maAk" = _kl57maAk;
@@ -440,6 +445,7 @@ let
         "53ghlzhy" = _53ghlzhy;
         "8Nlyii7B" = _8Nlyii7B;
         "X4YnfnMx" = _X4YnfnMx;
+        "r4GaWcgf" = _r4GaWcgf;
         "fabric-26.1.2" = _8Nlyii7B;
         "fabric-1.21.11" = _rz6pF3kJ;
         "fabric-1.21.1" = _TUUhsD4H;
@@ -458,6 +464,8 @@ let
         "fabric-26.1" = _8Nlyii7B;
         "fabric-26.1.1" = _8Nlyii7B;
         "fabric-26.3" = _X4YnfnMx;
+        "fabric-26.4" = _r4GaWcgf;
+        "fabric-26.4.1" = _r4GaWcgf;
         "neoforge-1.21.1" = _Qub3Zh3M;
         "forge-1.20.1" = _IKyZYmVC;
         "forge-1.19.2" = _UzWBXqn3;
@@ -469,7 +477,8 @@ let
         "pkg-1.0.9" = _ipl8See1;
         "pkg-1.0.10" = _aagKmP7w;
         "pkg-1.0.11" = _X4YnfnMx;
-        "default" = _X4YnfnMx;
+        "pkg-1.0.12" = _r4GaWcgf;
+        "default" = _r4GaWcgf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "essential-patcher";

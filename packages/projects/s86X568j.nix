@@ -341,6 +341,31 @@ let
             "file" = "ChunkyBorder-Fabric-1.2.87.jar";
             "hash" = "sha512-UIQn2XF6xEsyj0BSJpLS+zdcW9/WZL6Kl4th4k+UoLqegJedjNmFqeRmn5n5vvxs+liAY63CvCK6JUpDwbunjA==";
         };
+        _wQepJx6M = {
+            "id" = "wQepJx6M";
+            "file" = "ChunkyBorder-Bukkit-1.2.89.jar";
+            "hash" = "sha512-YhMKYPEHGoAws862kcUiuciAIIAErI/HylAwSehqWSM6uyWo9kLusdMcy7gEJV6U7jcJyEY86M3i5v6+iW0Xgg==";
+        };
+        _8irHXIY1 = {
+            "id" = "8irHXIY1";
+            "file" = "ChunkyBorder-Paper-1.2.89.jar";
+            "hash" = "sha512-+dB3/TcJcEmE1OaZge5qE18g0rC2bQnTx03Pjv2Ng+knMTMn0xlUzUUMM6oasMZDOSoshgm5XUHNeu8hBZD7og==";
+        };
+        _XlkHEmvE = {
+            "id" = "XlkHEmvE";
+            "file" = "ChunkyBorder-Forge-1.2.89.jar";
+            "hash" = "sha512-0szpQ40Z+DCemhf2n5xoccTYYbnNES7t/xMb7doz/3bnbmqopHeYpDinfbobB8ARorcdU76Qrijq6ohFesOwRA==";
+        };
+        _ZXJmIP4B = {
+            "id" = "ZXJmIP4B";
+            "file" = "ChunkyBorder-NeoForge-1.2.89.jar";
+            "hash" = "sha512-808gPHfQ0ibgjDI06uC/QLv4gBmpExWkztNiiJnO2/ouTvYy8G2KpIzoQPXPcin+XN+HNXM314rizrKa5dIruA==";
+        };
+        _Um0gm9ZT = {
+            "id" = "Um0gm9ZT";
+            "file" = "ChunkyBorder-Fabric-1.2.89.jar";
+            "hash" = "sha512-P9lJN+LrELWoQtEKVjdOWfvcA5fKknGaw1l0OPDrt3mejczkrpaGxx7U2pBYWWiNGRdlTM/orCLWtQysqkT2SQ==";
+        };
     in {
         "tF8jqzhj" = _tF8jqzhj;
         "uSDiDaN1" = _uSDiDaN1;
@@ -410,6 +435,11 @@ let
         "W2iVzx2H" = _W2iVzx2H;
         "hjElNaCI" = _hjElNaCI;
         "WxFAY6LN" = _WxFAY6LN;
+        "wQepJx6M" = _wQepJx6M;
+        "8irHXIY1" = _8irHXIY1;
+        "XlkHEmvE" = _XlkHEmvE;
+        "ZXJmIP4B" = _ZXJmIP4B;
+        "Um0gm9ZT" = _Um0gm9ZT;
         "fabric-1.18.2" = _tF8jqzhj;
         "fabric-1.19" = _99NnnI0G;
         "fabric-1.19.1" = _99NnnI0G;
@@ -440,7 +470,8 @@ let
         "fabric-26.1.2" = _eBLQwCdq;
         "fabric-26.2" = _6tL1a1Os;
         "fabric-26.3" = _IUB4hZvg;
-        "fabric-26.4" = _WxFAY6LN;
+        "fabric-26.4" = _Um0gm9ZT;
+        "fabric-26.4.1" = _Um0gm9ZT;
         "bukkit-1.14.4" = _uSDiDaN1;
         "bukkit-1.15" = _uSDiDaN1;
         "bukkit-1.15.1" = _uSDiDaN1;
@@ -480,12 +511,13 @@ let
         "bukkit-1.21.9" = _asaBBItO;
         "bukkit-1.21.10" = _asaBBItO;
         "bukkit-1.21.11" = _asaBBItO;
-        "bukkit-26.1" = _J5Q9t0q3;
-        "bukkit-26.1.1" = _J5Q9t0q3;
-        "bukkit-26.1.2" = _J5Q9t0q3;
-        "bukkit-26.2" = _J5Q9t0q3;
-        "bukkit-26.3" = _J5Q9t0q3;
-        "bukkit-26.4" = _J5Q9t0q3;
+        "bukkit-26.1" = _wQepJx6M;
+        "bukkit-26.1.1" = _wQepJx6M;
+        "bukkit-26.1.2" = _wQepJx6M;
+        "bukkit-26.2" = _wQepJx6M;
+        "bukkit-26.3" = _wQepJx6M;
+        "bukkit-26.4" = _wQepJx6M;
+        "bukkit-26.4.1" = _wQepJx6M;
         "paper-1.14.4" = _uSDiDaN1;
         "paper-1.15" = _uSDiDaN1;
         "paper-1.15.1" = _uSDiDaN1;
@@ -525,12 +557,13 @@ let
         "paper-1.21.9" = _asaBBItO;
         "paper-1.21.10" = _asaBBItO;
         "paper-1.21.11" = _asaBBItO;
-        "paper-26.1" = _8Gt9E6mf;
-        "paper-26.1.1" = _8Gt9E6mf;
-        "paper-26.1.2" = _8Gt9E6mf;
-        "paper-26.2" = _8Gt9E6mf;
-        "paper-26.3" = _8Gt9E6mf;
-        "paper-26.4" = _8Gt9E6mf;
+        "paper-26.1" = _8irHXIY1;
+        "paper-26.1.1" = _8irHXIY1;
+        "paper-26.1.2" = _8irHXIY1;
+        "paper-26.2" = _8irHXIY1;
+        "paper-26.3" = _8irHXIY1;
+        "paper-26.4" = _8irHXIY1;
+        "paper-26.4.1" = _8irHXIY1;
         "spigot-1.14.4" = _uSDiDaN1;
         "spigot-1.15" = _uSDiDaN1;
         "spigot-1.15.1" = _uSDiDaN1;
@@ -570,12 +603,13 @@ let
         "spigot-1.21.9" = _asaBBItO;
         "spigot-1.21.10" = _asaBBItO;
         "spigot-1.21.11" = _asaBBItO;
-        "spigot-26.1" = _J5Q9t0q3;
-        "spigot-26.1.1" = _J5Q9t0q3;
-        "spigot-26.1.2" = _J5Q9t0q3;
-        "spigot-26.2" = _J5Q9t0q3;
-        "spigot-26.3" = _J5Q9t0q3;
-        "spigot-26.4" = _J5Q9t0q3;
+        "spigot-26.1" = _wQepJx6M;
+        "spigot-26.1.1" = _wQepJx6M;
+        "spigot-26.1.2" = _wQepJx6M;
+        "spigot-26.2" = _wQepJx6M;
+        "spigot-26.3" = _wQepJx6M;
+        "spigot-26.4" = _wQepJx6M;
+        "spigot-26.4.1" = _wQepJx6M;
         "folia-1.18" = _HZqViDYP;
         "folia-1.18.1" = _HZqViDYP;
         "folia-1.18.2" = _HZqViDYP;
@@ -603,12 +637,13 @@ let
         "folia-1.21.9" = _asaBBItO;
         "folia-1.21.10" = _asaBBItO;
         "folia-1.21.11" = _asaBBItO;
-        "folia-26.1" = _8Gt9E6mf;
-        "folia-26.1.1" = _8Gt9E6mf;
-        "folia-26.1.2" = _8Gt9E6mf;
-        "folia-26.2" = _8Gt9E6mf;
-        "folia-26.3" = _8Gt9E6mf;
-        "folia-26.4" = _8Gt9E6mf;
+        "folia-26.1" = _8irHXIY1;
+        "folia-26.1.1" = _8irHXIY1;
+        "folia-26.1.2" = _8irHXIY1;
+        "folia-26.2" = _8irHXIY1;
+        "folia-26.3" = _8irHXIY1;
+        "folia-26.4" = _8irHXIY1;
+        "folia-26.4.1" = _8irHXIY1;
         "forge-1.20.2" = _MMxvps0n;
         "forge-1.20.3" = _MMxvps0n;
         "forge-1.20.4" = _MMxvps0n;
@@ -631,7 +666,8 @@ let
         "forge-26.1.2" = _lDXRSqjp;
         "forge-26.2" = _k1i5UoIG;
         "forge-26.3" = _A4fzWQRS;
-        "forge-26.4" = _W2iVzx2H;
+        "forge-26.4" = _XlkHEmvE;
+        "forge-26.4.1" = _XlkHEmvE;
         "neoforge-1.20.2" = _fJeD6cS2;
         "neoforge-1.20.3" = _fJeD6cS2;
         "neoforge-1.20.4" = _fJeD6cS2;
@@ -654,7 +690,8 @@ let
         "neoforge-26.1.2" = _DvakLQku;
         "neoforge-26.2" = _n6IY0Hew;
         "neoforge-26.3" = _RIJLlR3U;
-        "neoforge-26.4" = _hjElNaCI;
+        "neoforge-26.4" = _ZXJmIP4B;
+        "neoforge-26.4.1" = _ZXJmIP4B;
         "pkg-1.0.70" = _uSDiDaN1;
         "pkg-1.1.34" = _99NnnI0G;
         "pkg-1.1.42" = _t0j6tDfI;
@@ -681,7 +718,8 @@ let
         "pkg-1.2.69" = _6tL1a1Os;
         "pkg-1.2.75" = _IUB4hZvg;
         "pkg-1.2.87" = _WxFAY6LN;
-        "default" = _WxFAY6LN;
+        "pkg-1.2.89" = _Um0gm9ZT;
+        "default" = _Um0gm9ZT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chunkyborder";

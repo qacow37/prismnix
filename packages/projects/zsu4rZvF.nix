@@ -71,6 +71,11 @@ let
             "file" = "JujutsuCraftV_1.20.1_ver3.2.jar";
             "hash" = "sha512-TotxTn7Fxab01Yf9LCBlO4+IPFajHDCduxTdGAjbi+YPDUwyzVLHyXL5zGZ3O15+RX+NWOC1Q2ZNj77HXdoYOg==";
         };
+        _K5aX7NpB = {
+            "id" = "K5aX7NpB";
+            "file" = "JujutsuCraftV_1.20.1_ver3.3.jar";
+            "hash" = "sha512-zgQ9PCVHjypaxgPcxZf+PzU5i+vspPTMrEPnPOkxXMMgZtZe4N8mh5Kzi4AjoBQRGJOiuPapSmKpJq31w+LLIQ==";
+        };
     in {
         "vWndS7zC" = _vWndS7zC;
         "VRCnq64I" = _VRCnq64I;
@@ -86,7 +91,8 @@ let
         "e3tBArGi" = _e3tBArGi;
         "br2uzm5H" = _br2uzm5H;
         "9i9ZMiO3" = _9i9ZMiO3;
-        "forge-1.20.1" = _9i9ZMiO3;
+        "K5aX7NpB" = _K5aX7NpB;
+        "forge-1.20.1" = _K5aX7NpB;
         "pkg-2.8" = _vWndS7zC;
         "pkg-2.9" = _VRCnq64I;
         "pkg-2.95" = _B8PKWQGp;
@@ -101,7 +107,8 @@ let
         "pkg-3.0" = _e3tBArGi;
         "pkg-3.1" = _br2uzm5H;
         "pkg-3.2" = _9i9ZMiO3;
-        "default" = _9i9ZMiO3;
+        "pkg-3.3" = _K5aX7NpB;
+        "default" = _K5aX7NpB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jujutsu-craft-v";

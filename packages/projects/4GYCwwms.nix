@@ -521,6 +521,16 @@ let
             "file" = "buffmobs-4.0.3+mc26.1-neoforge.jar";
             "hash" = "sha512-fntSr7C+RgE00ZSXeLNutsOIw1lcb5AJw42zRubWnG1RDFq1lQPDwUmz2ovrsQls+cX8x02INbJyqKFnLQlnZA==";
         };
+        _8b0pt3p4 = {
+            "id" = "8b0pt3p4";
+            "file" = "buffmobs-4.0.3+mc26.4-fabric.jar";
+            "hash" = "sha512-q7cZFLA0Rq55r2XpMSK74MLRns+G2W8X5PBtywhxH1inzEaa3ZlHTGquv5jjlVz10h8AgKuy4jMEGYmE4gV8+g==";
+        };
+        _i7ak3EId = {
+            "id" = "i7ak3EId";
+            "file" = "buffmobs-4.0.3+mc26.4-neoforge.jar";
+            "hash" = "sha512-eaWMLsKXUlHvKLDB00Pata9cZ6xqf6+bkoNSbeJYe5PGZmkINVf4v8e9A8LvsHZJqMWMeAvZWHdXr/ky9D+ROQ==";
+        };
     in {
         "YuA0K1t2" = _YuA0K1t2;
         "NBKWmKfc" = _NBKWmKfc;
@@ -626,6 +636,8 @@ let
         "AzQ4luVc" = _AzQ4luVc;
         "DsjnKmmS" = _DsjnKmmS;
         "6rHdTtUQ" = _6rHdTtUQ;
+        "8b0pt3p4" = _8b0pt3p4;
+        "i7ak3EId" = _i7ak3EId;
         "neoforge-1.21.1" = _N1vvW42e;
         "neoforge-1.21.10" = _Rzsa95oW;
         "neoforge-1.21.2" = _fQ3nTz8w;
@@ -636,6 +648,8 @@ let
         "neoforge-26.1.2" = _6rHdTtUQ;
         "neoforge-26.2" = _6rHdTtUQ;
         "neoforge-26.3" = _6rHdTtUQ;
+        "neoforge-26.4.1" = _i7ak3EId;
+        "neoforge-26.4" = _i7ak3EId;
         "fabric-1.21.1" = _zDnA1bbD;
         "fabric-1.21.2" = _zDnA1bbD;
         "fabric-1.21.3" = _zDnA1bbD;
@@ -652,6 +666,8 @@ let
         "fabric-26.1.2" = _DsjnKmmS;
         "fabric-26.2" = _DsjnKmmS;
         "fabric-26.3" = _DsjnKmmS;
+        "fabric-26.4.1" = _8b0pt3p4;
+        "fabric-26.4" = _8b0pt3p4;
         "pkg-2.1.0" = _YuA0K1t2;
         "pkg-2.1.1" = _NBKWmKfc;
         "pkg-2.2.0" = _qyraOez3;
@@ -751,7 +767,9 @@ let
         "pkg-4.0.2+mc26.1-neoforge" = _AzQ4luVc;
         "pkg-4.0.3+mc26.1-fabric" = _DsjnKmmS;
         "pkg-4.0.3+mc26.1-neoforge" = _6rHdTtUQ;
-        "default" = _6rHdTtUQ;
+        "pkg-4.0.3+mc26.4-fabric" = _8b0pt3p4;
+        "pkg-4.0.3+mc26.4-neoforge" = _i7ak3EId;
+        "default" = _i7ak3EId;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "buff-mobs";

@@ -26,12 +26,18 @@ let
             "file" = "Rounded Sun & Moon v2.0.1-84.97  26.1-26.3.zip";
             "hash" = "sha512-zB0eUKTj5tnROZ3snxnwnTsjeashpXZaoZ/sq3+IDEqEhq7lX0AmRqEyIXQIU4G2J0xZdfT6LwrpuY2b05+bpA==";
         };
+        _gQgz04Ed = {
+            "id" = "gQgz04Ed";
+            "file" = "Rounded Sun & Moon v2.0.2-84.104  26.1-26.4.1.zip";
+            "hash" = "sha512-cVD2NBAQ2AX8TjtqL17VdmAQ2UUYMA8VtVtRE5guaA2qjjv/PvFJ4nrywWki4I55jAsKsF0EdPhIPh923w2CxQ==";
+        };
     in {
         "QXCLF1XY" = _QXCLF1XY;
         "6GI9sCxa" = _6GI9sCxa;
         "kIg1wmvg" = _kIg1wmvg;
         "wQQQkRgE" = _wQQQkRgE;
         "WFDsZhUH" = _WFDsZhUH;
+        "gQgz04Ed" = _gQgz04Ed;
         "minecraft-1.7.2" = _kIg1wmvg;
         "minecraft-1.7.3" = _kIg1wmvg;
         "minecraft-1.7.4" = _kIg1wmvg;
@@ -164,17 +170,20 @@ let
         "minecraft-24w44a" = _kIg1wmvg;
         "minecraft-24w45a" = _kIg1wmvg;
         "minecraft-24w46a" = _kIg1wmvg;
-        "minecraft-26.1" = _WFDsZhUH;
-        "minecraft-26.1.1" = _WFDsZhUH;
-        "minecraft-26.1.2" = _WFDsZhUH;
-        "minecraft-26.2" = _WFDsZhUH;
-        "minecraft-26.3" = _WFDsZhUH;
+        "minecraft-26.1" = _gQgz04Ed;
+        "minecraft-26.1.1" = _gQgz04Ed;
+        "minecraft-26.1.2" = _gQgz04Ed;
+        "minecraft-26.2" = _gQgz04Ed;
+        "minecraft-26.3" = _gQgz04Ed;
+        "minecraft-26.4.1" = _gQgz04Ed;
+        "minecraft-26.4" = _gQgz04Ed;
         "pkg-1.0-1.69-AP-PE" = _QXCLF1XY;
         "pkg-1.1-1.75" = _6GI9sCxa;
         "pkg-1.1.1-1.84" = _kIg1wmvg;
         "pkg-2.0-84.88-RF" = _wQQQkRgE;
         "pkg-2.0.1-84.97" = _WFDsZhUH;
-        "default" = _WFDsZhUH;
+        "pkg-2.0.2-84.104" = _gQgz04Ed;
+        "default" = _gQgz04Ed;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rounded-sun-moon-souralien";

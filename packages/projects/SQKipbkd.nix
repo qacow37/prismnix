@@ -376,6 +376,16 @@ let
             "file" = "fix-mc-stats-fabric-26.4-2.7.0-SNAPSHOT-1.jar";
             "hash" = "sha512-lShqpJ3vivZ1nAfGGtarsig7gVgdSBucosOxX6lhqz7DavgJO9yGi5q4OSDn3suE0IRd0NNUeGozQGD54lpgLw==";
         };
+        _FOYLmJOZ = {
+            "id" = "FOYLmJOZ";
+            "file" = "fix-mc-stats-neoforge-26.4.1-2.7.0-SNAPSHOT-2.jar";
+            "hash" = "sha512-a+im7b5fTMrMKuqDR93bUUeLeSKpb9kAnorzWF/WWuD7xpQbpP7PhFmk4XRabX8CXL61nnMXl+3OgIEkfGA2Rw==";
+        };
+        _iZn9fdsY = {
+            "id" = "iZn9fdsY";
+            "file" = "fix-mc-stats-fabric-26.4.1-2.7.0-SNAPSHOT-2.jar";
+            "hash" = "sha512-ssBBO5eiude+BX2FtaxBif+/l4enwww7WVCRwh4LvatdpfghjN3hzLdiS8MzEsBWfUBD4GbhuUZhJFeMg49EpQ==";
+        };
     in {
         "pdNcFMrl" = _pdNcFMrl;
         "oEIhJOYC" = _oEIhJOYC;
@@ -452,6 +462,8 @@ let
         "cXANHj09" = _cXANHj09;
         "lY9h30t0" = _lY9h30t0;
         "JWpmSpuR" = _JWpmSpuR;
+        "FOYLmJOZ" = _FOYLmJOZ;
+        "iZn9fdsY" = _iZn9fdsY;
         "fabric-1.20.4" = _cbxj3mC1;
         "fabric-1.20.5" = _GJ4P0QDq;
         "fabric-1.20.6" = _GJ4P0QDq;
@@ -474,7 +486,8 @@ let
         "fabric-26.1.2" = _29iUQYB6;
         "fabric-26.2" = _cXANHj09;
         "fabric-26.3" = _7Vpt0BdS;
-        "fabric-26.4" = _JWpmSpuR;
+        "fabric-26.4" = _iZn9fdsY;
+        "fabric-26.4.1" = _iZn9fdsY;
         "quilt-1.20.4" = _cbxj3mC1;
         "quilt-1.20.5" = _GJ4P0QDq;
         "quilt-1.20.6" = _GJ4P0QDq;
@@ -507,7 +520,8 @@ let
         "neoforge-26.1.2" = _ZTC90pWg;
         "neoforge-26.2" = _8UUSLAH7;
         "neoforge-26.3" = _t6ut5eLM;
-        "neoforge-26.4" = _lY9h30t0;
+        "neoforge-26.4" = _FOYLmJOZ;
+        "neoforge-26.4.1" = _FOYLmJOZ;
         "pkg-1.0.0-SNAPSHOT" = _VzAydmfq;
         "pkg-1.0.0" = _cbxj3mC1;
         "pkg-1.0.1" = _BH6v5Q5G;
@@ -581,7 +595,9 @@ let
         "pkg-fabric-2.6.1+26.2" = _cXANHj09;
         "pkg-neoforge-2.7.0-SNAPSHOT-1" = _lY9h30t0;
         "pkg-fabric-2.7.0-SNAPSHOT-1" = _JWpmSpuR;
-        "default" = _JWpmSpuR;
+        "pkg-neoforge-2.7.0-SNAPSHOT-2" = _FOYLmJOZ;
+        "pkg-fabric-2.7.0-SNAPSHOT-2" = _iZn9fdsY;
+        "default" = _iZn9fdsY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fixmcstats";

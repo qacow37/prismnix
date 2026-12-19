@@ -261,6 +261,11 @@ let
             "file" = "barebackhorseriding-26.4.0-2.5.jar";
             "hash" = "sha512-HGf/RAhAkkoXLtGKn8OpN2UJJiYsWMe1TROYAuZknk7mWd3yX9a0zOAjEaC+NFvvToNiqnkAgumWyYug7Mnl7Q==";
         };
+        _mVtehE4p = {
+            "id" = "mVtehE4p";
+            "file" = "barebackhorseriding-26.4.1-2.5.jar";
+            "hash" = "sha512-45H92w9oBPt9zCU41OHdCCcsAsG5e8l8+ReK2nCWrhPIdNarqfOlHn8RqqF9Xu835pcYGzef6bPIwnR9QvjtKQ==";
+        };
     in {
         "XzQSdEBD" = _XzQSdEBD;
         "B6PebN7w" = _B6PebN7w;
@@ -314,6 +319,7 @@ let
         "V9IYirdo" = _V9IYirdo;
         "hxpNxs88" = _hxpNxs88;
         "ZFrtRaUG" = _ZFrtRaUG;
+        "mVtehE4p" = _mVtehE4p;
         "fabric-1.19.2" = _lMQ6F40T;
         "fabric-1.20.1" = _zZxa4Geu;
         "fabric-1.20.2" = _i3sPu2Cj;
@@ -338,6 +344,7 @@ let
         "fabric-26.2" = _NVJcuTFx;
         "fabric-26.3" = _V9IYirdo;
         "fabric-26.4" = _ZFrtRaUG;
+        "fabric-26.4.1" = _mVtehE4p;
         "forge-1.19.2" = _lMQ6F40T;
         "forge-1.20.1" = _zZxa4Geu;
         "forge-1.20.2" = _i3sPu2Cj;
@@ -360,6 +367,7 @@ let
         "forge-26.2" = _NVJcuTFx;
         "forge-26.3" = _V9IYirdo;
         "forge-26.4" = _ZFrtRaUG;
+        "forge-26.4.1" = _mVtehE4p;
         "quilt-1.19.2" = _lMQ6F40T;
         "quilt-1.20.1" = _zZxa4Geu;
         "quilt-1.20.2" = _i3sPu2Cj;
@@ -384,6 +392,7 @@ let
         "quilt-26.2" = _NVJcuTFx;
         "quilt-26.3" = _V9IYirdo;
         "quilt-26.4" = _ZFrtRaUG;
+        "quilt-26.4.1" = _mVtehE4p;
         "neoforge-1.20.1" = _zZxa4Geu;
         "neoforge-1.20.2" = _i3sPu2Cj;
         "neoforge-1.20.4" = _ECGqsQmu;
@@ -407,6 +416,7 @@ let
         "neoforge-26.2" = _NVJcuTFx;
         "neoforge-26.3" = _V9IYirdo;
         "neoforge-26.4" = _ZFrtRaUG;
+        "neoforge-26.4.1" = _mVtehE4p;
         "pkg-1.19.2-1.0-fabric+forge+neo" = _XzQSdEBD;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _B6PebN7w;
         "pkg-1.20.2-1.0-fabric+forge+neo" = _lYwuayG8;
@@ -459,7 +469,8 @@ let
         "pkg-26.3.0-2.5-fabric+forge+neo" = _V9IYirdo;
         "pkg-26.1.2-2.5-fabric+forge+neo" = _hxpNxs88;
         "pkg-26.4.0-2.5-fabric+forge+neo" = _ZFrtRaUG;
-        "default" = _ZFrtRaUG;
+        "pkg-26.4.1-2.5-fabric+forge+neo" = _mVtehE4p;
+        "default" = _mVtehE4p;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bareback-horse-riding";

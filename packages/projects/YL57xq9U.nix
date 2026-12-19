@@ -1236,6 +1236,16 @@ let
             "file" = "iris-fabric-1.12.4+mc26.4.jar";
             "hash" = "sha512-+m1XDqIzROGK6UEfptFaa9UnHerRokbqamUWBVWzmdBdpETU7kSj8usaCK9PMn44xiHFckeylt7aPtNv92Gcrg==";
         };
+        _nBF8yX1c = {
+            "id" = "nBF8yX1c";
+            "file" = "iris-fabric-1.12.5+mc26.4.1.jar";
+            "hash" = "sha512-O14i+AB1FSfcSuxSO2PO6PIn3lYfGRtjmoL8gkOaU+Omv8O+k4jIEVEQdsYXREiePJ0nPFyVT07jxwyB1cDgog==";
+        };
+        _dTgx1HLS = {
+            "id" = "dTgx1HLS";
+            "file" = "iris-neoforge-1.12.5+mc26.4.1.jar";
+            "hash" = "sha512-ueLeLCFQas0Gzf79tuw+9hRHQIEIeB2Qej6SluEpyZwhYkTDuu2ViA0GDCm1iX/IyOeQau54n36XUoMs+mNF9w==";
+        };
     in {
         "BKUpdPtO" = _BKUpdPtO;
         "7ULwjID9" = _7ULwjID9;
@@ -1484,6 +1494,8 @@ let
         "FXnlSFOS" = _FXnlSFOS;
         "azsy2hvt" = _azsy2hvt;
         "ZPKMScvh" = _ZPKMScvh;
+        "nBF8yX1c" = _nBF8yX1c;
+        "dTgx1HLS" = _dTgx1HLS;
         "fabric-1.16.5" = _1turazSM;
         "fabric-1.17" = _lAEtBzCu;
         "fabric-1.17.1" = _pkGrlTNQ;
@@ -1519,7 +1531,8 @@ let
         "fabric-26.1.2" = _sZbVsl2Q;
         "fabric-26.2" = _gxZWWnKH;
         "fabric-26.3" = _fvZhQOqk;
-        "fabric-26.4" = _ZPKMScvh;
+        "fabric-26.4" = _nBF8yX1c;
+        "fabric-26.4.1" = _nBF8yX1c;
         "quilt-1.18.2" = _ogIRhnAJ;
         "quilt-1.17.1" = _pkGrlTNQ;
         "quilt-1.19" = _LgOJIpIS;
@@ -1563,6 +1576,8 @@ let
         "neoforge-26.1.2" = _qE5Y7GrZ;
         "neoforge-26.2" = _k55HdONq;
         "neoforge-26.3" = _FXnlSFOS;
+        "neoforge-26.4" = _dTgx1HLS;
+        "neoforge-26.4.1" = _dTgx1HLS;
         "pkg-1.0.0-sodium" = _BKUpdPtO;
         "pkg-mc1.16.5-v1.1.0" = _7ULwjID9;
         "pkg-mc1.17-v1.1.0" = _lQjKfhXZ;
@@ -1810,7 +1825,9 @@ let
         "pkg-1.12.3+26.3-neoforge" = _FXnlSFOS;
         "pkg-1.12.3+26.4-fabric" = _azsy2hvt;
         "pkg-1.12.4+26.4-fabric" = _ZPKMScvh;
-        "default" = _ZPKMScvh;
+        "pkg-1.12.5+26.4.1-fabric" = _nBF8yX1c;
+        "pkg-1.12.5+26.4.1-neoforge" = _dTgx1HLS;
+        "default" = _dTgx1HLS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iris";

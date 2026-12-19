@@ -331,6 +331,11 @@ let
             "file" = "the_zenith_sword-2.1.0-1.20.1.jar";
             "hash" = "sha512-1o5yqkmnUD77ovEp9EM2pXcLq8xSvpCGIXm+rB8GDxqO3noUuc9OADTMoO72bG+y4FLNFUAnkmYVCpqVBiCraw==";
         };
+        _iEbTKefB = {
+            "id" = "iEbTKefB";
+            "file" = "the_zenith_sword-2.1.0-26.4.1.jar";
+            "hash" = "sha512-PKzix1p1TN9s36qBwN+96O6Oeb+LD08lRn+7BOtChbiG43pFV8SgtwsY+yDtUys1nDwbqBvCaUsWXKnrFGR4DA==";
+        };
     in {
         "WQ7UIK99" = _WQ7UIK99;
         "xybG0KhH" = _xybG0KhH;
@@ -398,12 +403,14 @@ let
         "R5xh09X9" = _R5xh09X9;
         "LGcri01v" = _LGcri01v;
         "gJUSHyvE" = _gJUSHyvE;
+        "iEbTKefB" = _iEbTKefB;
         "neoforge-1.21.1" = _LGcri01v;
         "neoforge-26.1" = _f0uq6pyh;
         "neoforge-26.1.1" = _3gmFzxve;
         "neoforge-26.1.2" = _R5xh09X9;
         "neoforge-26.2" = _gHjrQVvw;
         "neoforge-26.3" = _fkJjmo93;
+        "neoforge-26.4.1" = _iEbTKefB;
         "forge-1.20.1" = _gJUSHyvE;
         "pkg-1.1.0" = _WQ7UIK99;
         "pkg-1.2.0" = _xybG0KhH;
@@ -471,7 +478,8 @@ let
         "pkg-2.1.0-26.1.2" = _R5xh09X9;
         "pkg-2.1.0-1.21.1" = _LGcri01v;
         "pkg-2.1.0-1.20.1" = _gJUSHyvE;
-        "default" = _gJUSHyvE;
+        "pkg-2.1.0-26.4.1" = _iEbTKefB;
+        "default" = _iEbTKefB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thezenithsword";

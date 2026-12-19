@@ -806,6 +806,11 @@ let
             "file" = "fabric-gui-imgui-1.10.2-1.3.0+imgui.1.92.7.1-mc.jar";
             "hash" = "sha512-7Bhc2mDhvZ44mDtkm5ujA9g318tA7HEH+u6qz3oGfWfrOGZoXpEGPBmuY9XzKKCg6SE/paAvgjMLXKybFaoeeA==";
         };
+        _rOkdmdSV = {
+            "id" = "rOkdmdSV";
+            "file" = "fabric-gui-imgui-26.4.1-1.3.0+imgui.1.92.7.1-mc.jar";
+            "hash" = "sha512-I2mHJZhJPXZGQzvuVfbcFIe2ocRCIT72wmf2kYl2PHQ9FLHNwmiom0pZrYxO63cN6ZvZxRkUOcLzmHYREt9cCg==";
+        };
     in {
         "CZYG3QPy" = _CZYG3QPy;
         "GpFqzv5B" = _GpFqzv5B;
@@ -968,6 +973,7 @@ let
         "yD9fAYEr" = _yD9fAYEr;
         "p2ZHfGVc" = _p2ZHfGVc;
         "dM6ONhjO" = _dM6ONhjO;
+        "rOkdmdSV" = _rOkdmdSV;
         "fabric-1.16.5" = _pScq0hqy;
         "fabric-1.14.4" = _raAhSxck;
         "fabric-1.18.2" = _6TCxNuFN;
@@ -988,6 +994,7 @@ let
         "fabric-26.2" = _UTcVp5EH;
         "fabric-26.3" = _Lr2halGx;
         "fabric-26.4" = _TzBnM7Dp;
+        "fabric-26.4.1" = _rOkdmdSV;
         "legacy-fabric-1.8.9" = _O1hNGg8h;
         "legacy-fabric-1.12.2" = _5W3hbYdo;
         "legacy-fabric-1.9.4" = _yD9fAYEr;
@@ -1140,7 +1147,8 @@ let
         "pkg-1.9.4-1.3.0+imgui.1.92.7.1" = _yD9fAYEr;
         "pkg-1.11.2-1.3.0+imgui.1.92.7.1" = _p2ZHfGVc;
         "pkg-1.10.2-1.3.0+imgui.1.92.7.1" = _dM6ONhjO;
-        "default" = _dM6ONhjO;
+        "pkg-26.4.1-1.3.0+imgui.1.92.7.1" = _rOkdmdSV;
+        "default" = _rOkdmdSV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fabric-gui-imgui";

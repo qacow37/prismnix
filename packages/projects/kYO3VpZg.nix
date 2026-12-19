@@ -46,6 +46,16 @@ let
             "file" = "mca-vamp-compat-1.21.1-2.2.3.jar";
             "hash" = "sha512-erTf9gykSrE/LSGsxM7T2eB0DS4XVXPCy9vIplsAGPb1ITZfBTT9ghANyX3ApHvPfKQk1nQhK/xfzdyb0YNiqA==";
         };
+        _wtZwvXik = {
+            "id" = "wtZwvXik";
+            "file" = "mca-vamp-compat-1.21.1-2.2.4-beta.12.jar";
+            "hash" = "sha512-ZzduuXWH+PtDT6aWVpk/JSvyEmZng0Srr5AZ/5c6svX+n0iLFH9bmIMA5Vj3nMvXNoxsC/cv4tp9rgmK+kypsg==";
+        };
+        _CSqtZeho = {
+            "id" = "CSqtZeho";
+            "file" = "mca-vamp-compat-1.20.1-1.3.4-beta.16.jar";
+            "hash" = "sha512-Fmr7LyLJ2dCsWoBFGPRhdkMfbBzNUW9RTY3RQcK9qp9XBchjEgQPcVjGdRlj5NiL0mzG70/pL+rT/2WT6Y5QSQ==";
+        };
     in {
         "sUWAsaUW" = _sUWAsaUW;
         "gsGXI9b1" = _gsGXI9b1;
@@ -56,13 +66,15 @@ let
         "gzmIUOWe" = _gzmIUOWe;
         "rKD6M038" = _rKD6M038;
         "LwPAlhCD" = _LwPAlhCD;
-        "forge-1.20.1" = _rKD6M038;
+        "wtZwvXik" = _wtZwvXik;
+        "CSqtZeho" = _CSqtZeho;
+        "forge-1.20.1" = _CSqtZeho;
         "forge-1.20.2" = _gsGXI9b1;
         "forge-1.20.3" = _gsGXI9b1;
         "forge-1.20.4" = _gsGXI9b1;
         "forge-1.20.5" = _gsGXI9b1;
         "forge-1.20.6" = _gsGXI9b1;
-        "neoforge-1.21.1" = _LwPAlhCD;
+        "neoforge-1.21.1" = _wtZwvXik;
         "pkg-1.0.0" = _sUWAsaUW;
         "pkg-1.0.1" = _gsGXI9b1;
         "pkg-2.0.0" = _ehDiHLWf;
@@ -72,7 +84,9 @@ let
         "pkg-2.2.0" = _gzmIUOWe;
         "pkg-1.3.0" = _rKD6M038;
         "pkg-2.2.1" = _LwPAlhCD;
-        "default" = _LwPAlhCD;
+        "pkg-1.21.1-2.2.4-beta.12" = _wtZwvXik;
+        "pkg-1.20.1-1.3.4-beta.16" = _CSqtZeho;
+        "default" = _CSqtZeho;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mca-reborn-x-vampirism-compat";

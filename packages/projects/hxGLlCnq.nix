@@ -726,6 +726,26 @@ let
             "file" = "jobsplus-fabric-23.2.0.jar";
             "hash" = "sha512-ugZPmsSI7+sx8tytIoPKrPeN9h68ov3WfjvQ4FVzVyVVztSgQBgLS6iZGjF/LKx/OSkE1zcnc8ihluZhVvDLaA==";
         };
+        _8zo2NZKM = {
+            "id" = "8zo2NZKM";
+            "file" = "jobsplus-fabric-9.2.0.jar";
+            "hash" = "sha512-V/B1X6+tt6pO/frDk3ynyd3vysE6HXoLzPL7AZg0yr67QzwiTMHLwY75bknGe2DNW3sRFC6pv4zCuXiBd828sg==";
+        };
+        _ef3WrwFp = {
+            "id" = "ef3WrwFp";
+            "file" = "jobsplus-neoforge-9.2.0.jar";
+            "hash" = "sha512-XN81lqDvDnT1WY04cpQii3mX7y/qhCqfkaY6HFaBpYq9iZnNDRRxnYAbfTYnpY9FvXnmlTNCJ9twwKYu5xHWAg==";
+        };
+        _YteelaPB = {
+            "id" = "YteelaPB";
+            "file" = "jobsplus-fabric-2.0.0.jar";
+            "hash" = "sha512-XRFAUcUkUDakbFzRdStCVcbVhdfVV9mj7FzhY7rUZMV98Ew40v3Vhm4xmnpYdBNYeK5h5QwvAtHev7gAVIMy2w==";
+        };
+        _QG6xWSMw = {
+            "id" = "QG6xWSMw";
+            "file" = "jobsplus-forge-2.0.0.jar";
+            "hash" = "sha512-CSh8Yd/oa9R3YpbKtGTmcOmuuacKbvOCam68N5aQY5xuISJD9DhQGpDLx6c5PwzcHMkPTkaAFontgw4oJEniaw==";
+        };
     in {
         "HGC4xRKD" = _HGC4xRKD;
         "HzPPbz28" = _HzPPbz28;
@@ -872,9 +892,13 @@ let
         "HY8CYVI7" = _HY8CYVI7;
         "oB0yEuPe" = _oB0yEuPe;
         "72ZiqZHC" = _72ZiqZHC;
-        "fabric-1.20.1" = _5pRuEOKD;
+        "8zo2NZKM" = _8zo2NZKM;
+        "ef3WrwFp" = _ef3WrwFp;
+        "YteelaPB" = _YteelaPB;
+        "QG6xWSMw" = _QG6xWSMw;
+        "fabric-1.20.1" = _YteelaPB;
         "fabric-1.21" = _vzzpdCl9;
-        "fabric-1.21.1" = _vzzpdCl9;
+        "fabric-1.21.1" = _8zo2NZKM;
         "fabric-1.21.5" = _uNZyjXXZ;
         "fabric-1.21.6" = _ARiLNFGI;
         "fabric-1.21.7" = _ARiLNFGI;
@@ -887,9 +911,9 @@ let
         "fabric-26.2" = _8v0484qJ;
         "fabric-26.3" = _dzLtmkXi;
         "fabric-26.4" = _72ZiqZHC;
-        "forge-1.20.1" = _UIxSglQx;
+        "forge-1.20.1" = _QG6xWSMw;
         "neoforge-1.21" = _HHK264G0;
-        "neoforge-1.21.1" = _HHK264G0;
+        "neoforge-1.21.1" = _ef3WrwFp;
         "neoforge-1.21.5" = _WlWDFrco;
         "neoforge-1.21.6" = _KcVHROFB;
         "neoforge-1.21.7" = _KcVHROFB;
@@ -973,7 +997,9 @@ let
         "pkg-21.2.5" = _8v0484qJ;
         "pkg-22.2.0" = _HY8CYVI7;
         "pkg-23.2.0" = _72ZiqZHC;
-        "default" = _72ZiqZHC;
+        "pkg-9.2.0" = _ef3WrwFp;
+        "pkg-2.0.0" = _QG6xWSMw;
+        "default" = _QG6xWSMw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jobsplus";

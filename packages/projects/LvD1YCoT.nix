@@ -86,6 +86,16 @@ let
             "file" = "golemskillcreepers-fabric-1.0.0+26.1.jar";
             "hash" = "sha512-eILR1t4kUYJBq8wW0xdiPOI1q2BcSUeqr0oGZQc8nnc6CcjqKrt2Y4fhWywRDVngLERBIEbcxGw7q1UQh3OUhA==";
         };
+        _UJVLltAn = {
+            "id" = "UJVLltAn";
+            "file" = "golemskillcreepers-neoforge-1.102.0+26.1.2.jar";
+            "hash" = "sha512-+3AGGpCmSE4bkvXeGZWq0/ghdHbS7NTFylGTg5rfwIaRQZVEwlWmhfnWPZW5V8VWOZSFs7CywVlfq55JCk6+fA==";
+        };
+        _gz80eOy5 = {
+            "id" = "gz80eOy5";
+            "file" = "golemskillcreepers-fabric-1.102.0+26.1.2.jar";
+            "hash" = "sha512-hMNNWROY4zI0ibwJEZHlrobOojf6W5QDNV5tcKv9lE2XicxfOcWai5R7viFHLZfw8/K8uge8SeNHm1BpkdJ9jQ==";
+        };
     in {
         "1nfki5yB" = _1nfki5yB;
         "3lzUZcWk" = _3lzUZcWk;
@@ -104,6 +114,8 @@ let
         "DOoyQhCj" = _DOoyQhCj;
         "xd1WnWcw" = _xd1WnWcw;
         "QVOoOG0e" = _QVOoOG0e;
+        "UJVLltAn" = _UJVLltAn;
+        "gz80eOy5" = _gz80eOy5;
         "fabric-1.19.2" = _QyEQn09T;
         "fabric-1.19.3" = _QyEQn09T;
         "fabric-1.19.4" = _QyEQn09T;
@@ -126,20 +138,26 @@ let
         "fabric-1.21.9" = _20U1z3z4;
         "fabric-1.21.10" = _20U1z3z4;
         "fabric-1.21.11" = _DOoyQhCj;
-        "fabric-26.1" = _QVOoOG0e;
-        "fabric-26.1.1" = _QVOoOG0e;
-        "fabric-26.1.2" = _QVOoOG0e;
-        "fabric-26.2" = _QVOoOG0e;
+        "fabric-26.1" = _gz80eOy5;
+        "fabric-26.1.1" = _gz80eOy5;
+        "fabric-26.1.2" = _gz80eOy5;
+        "fabric-26.2" = _gz80eOy5;
+        "fabric-26.3" = _gz80eOy5;
+        "fabric-26.4" = _gz80eOy5;
+        "fabric-26.4.1" = _gz80eOy5;
         "neoforge-1.21.11" = _CtZBhh8N;
         "neoforge-1.21.1" = _UQOAkjDc;
         "neoforge-1.21.3" = _6laZkZU0;
         "neoforge-1.21.4" = _6laZkZU0;
         "neoforge-1.21.8" = _6laZkZU0;
         "neoforge-1.21.10" = _qUgkdxL3;
-        "neoforge-26.1" = _xd1WnWcw;
-        "neoforge-26.1.1" = _xd1WnWcw;
-        "neoforge-26.1.2" = _xd1WnWcw;
-        "neoforge-26.2" = _xd1WnWcw;
+        "neoforge-26.1" = _UJVLltAn;
+        "neoforge-26.1.1" = _UJVLltAn;
+        "neoforge-26.1.2" = _UJVLltAn;
+        "neoforge-26.2" = _UJVLltAn;
+        "neoforge-26.3" = _UJVLltAn;
+        "neoforge-26.4" = _UJVLltAn;
+        "neoforge-26.4.1" = _UJVLltAn;
         "forge-1.20.1" = _5A4SVFRo;
         "pkg-1.0.0+1.20.1" = _QyEQn09T;
         "pkg-1.0.0+1.21.3" = _5qQ19Zmj;
@@ -148,7 +166,8 @@ let
         "pkg-1.0.0+1.21.1" = _THqiGGlh;
         "pkg-1.0.0+1.21.10" = _20U1z3z4;
         "pkg-1.0.0+26.1" = _QVOoOG0e;
-        "default" = _QVOoOG0e;
+        "pkg-1.102.0+26.1.2" = _gz80eOy5;
+        "default" = _gz80eOy5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "golemskillcreepers";

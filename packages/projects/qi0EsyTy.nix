@@ -126,6 +126,16 @@ let
             "file" = "toggle-keybinds_1.1.0_26.3.jar";
             "hash" = "sha512-fNO1PajeF8HnPVT0g7WkUwOCXPVojEfJ/3iN+1W1y8sRkEBwu9teCsjqeoJiYb2J42gs4W/ltsBJw49NPEkKEw==";
         };
+        _p0DlsgUP = {
+            "id" = "p0DlsgUP";
+            "file" = "toggle-keybinds_1.1.0_26.4.jar";
+            "hash" = "sha512-PW8Kv7YvjqY7L7Kv8N8g+12K55M8DxbDQxcWw45p37N5nerXmBS3yeYTr+TKhw6gqBBn/JOBF+3+gaS2Fps/Og==";
+        };
+        _lU4SNvNf = {
+            "id" = "lU4SNvNf";
+            "file" = "toggle-keybinds_1.1.0_26.4.1.jar";
+            "hash" = "sha512-fPFeSSdgv7FQgOzHbMINRZK3XpcDlDz3M1lEBQsvr0YOYRtGJUdCS92GlglbcMMBEhWW+DctCCLmTvCXK9TLrw==";
+        };
     in {
         "QXyL5DmX" = _QXyL5DmX;
         "REwT6imy" = _REwT6imy;
@@ -152,6 +162,8 @@ let
         "hIMB9caq" = _hIMB9caq;
         "98pCmMF2" = _98pCmMF2;
         "wooW1lIv" = _wooW1lIv;
+        "p0DlsgUP" = _p0DlsgUP;
+        "lU4SNvNf" = _lU4SNvNf;
         "fabric-1.21.6" = _l4pISMyF;
         "fabric-1.21.7" = _Z73ZEdi7;
         "fabric-1.21.8" = _cODO8mfX;
@@ -165,13 +177,15 @@ let
         "fabric-26.1.2" = _hIMB9caq;
         "fabric-26.2" = _98pCmMF2;
         "fabric-26.3" = _wooW1lIv;
+        "fabric-26.4" = _p0DlsgUP;
+        "fabric-26.4.1" = _lU4SNvNf;
         "pkg-1.0.0" = _QXyL5DmX;
         "pkg-1.0.1" = _h4neMuex;
         "pkg-1.0.2" = _DNpAkmls;
         "pkg-1.0.3" = _hIMB9caq;
         "pkg-1.0.4" = _98pCmMF2;
-        "pkg-1.1.0" = _wooW1lIv;
-        "default" = _wooW1lIv;
+        "pkg-1.1.0" = _lU4SNvNf;
+        "default" = _lU4SNvNf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "toggle-keybinds";

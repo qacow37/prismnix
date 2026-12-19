@@ -126,6 +126,11 @@ let
             "file" = "illager_expansion-1.13.0+26.4.jar";
             "hash" = "sha512-TnqiEvw+A3enpUiO6w0t+hsPEUwDIzItbO33imQB4iVdMmj8bVmiHl9eKIWTuhAXyjxQxEv+eOi1fgMbsLMQZg==";
         };
+        _UNf6YLIh = {
+            "id" = "UNf6YLIh";
+            "file" = "illager_expansion-1.13.1+26.4.1.jar";
+            "hash" = "sha512-qFuBn27fh0Y5dX1FWuEVFNKQCE7wuicjGay/nE5anG9cJuIbEQr2QkAjLn+Vn+3lCNO3aKAc7XNFnb0xkx0OgQ==";
+        };
     in {
         "Mvjlcozy" = _Mvjlcozy;
         "1VSQjRCJ" = _1VSQjRCJ;
@@ -152,6 +157,7 @@ let
         "LaFB1JrG" = _LaFB1JrG;
         "f9BEZQKW" = _f9BEZQKW;
         "SXcJ6b3A" = _SXcJ6b3A;
+        "UNf6YLIh" = _UNf6YLIh;
         "fabric-1.19" = _Mvjlcozy;
         "fabric-1.19.1" = _1VSQjRCJ;
         "fabric-1.19.2" = _1VSQjRCJ;
@@ -179,6 +185,7 @@ let
         "fabric-26.3-rc-1" = _f9BEZQKW;
         "fabric-26.3" = _f9BEZQKW;
         "fabric-26.4-rc-2" = _SXcJ6b3A;
+        "fabric-26.4.1" = _UNf6YLIh;
         "quilt-1.19" = _Mvjlcozy;
         "quilt-1.19.1" = _1VSQjRCJ;
         "quilt-1.19.2" = _1VSQjRCJ;
@@ -224,7 +231,8 @@ let
         "pkg-1.11.1+26.2" = _LaFB1JrG;
         "pkg-1.12.0+26.3" = _f9BEZQKW;
         "pkg-1.13.0+26.4" = _SXcJ6b3A;
-        "default" = _SXcJ6b3A;
+        "pkg-1.13.1+26.4.1" = _UNf6YLIh;
+        "default" = _UNf6YLIh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "illager-expansion-polymer";

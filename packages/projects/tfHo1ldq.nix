@@ -86,6 +86,11 @@ let
             "file" = "cr3stal-fabric-26.4-1.1.0.jar";
             "hash" = "sha512-oFT+bZqCxj4gY97XSH4fXGFbQqeZ+9h09WMJabLqtxVtATu1gjVf9mqIQsjltpqE0u3jqYV61hRtsi2HZMvucw==";
         };
+        _TQL1cs8V = {
+            "id" = "TQL1cs8V";
+            "file" = "cr3stal-fabric-26.4.1-1.1.0.jar";
+            "hash" = "sha512-V4XY1ADvXWotnL+J+ZkHJOGQFZKKlq8mi9LmeOIvSD/W+FYF7Iu77562eXOQnJ6+uFaqa9PB97NJmxlQ+33QVQ==";
+        };
     in {
         "n4ws7BKC" = _n4ws7BKC;
         "a5DQEati" = _a5DQEati;
@@ -104,6 +109,7 @@ let
         "7vKrPhiT" = _7vKrPhiT;
         "ipUvjAb6" = _ipUvjAb6;
         "akOZ1T1x" = _akOZ1T1x;
+        "TQL1cs8V" = _TQL1cs8V;
         "fabric-1.19.3" = _znuLOGjH;
         "fabric-1.19.4-rc2" = _a5DQEati;
         "fabric-1.19.4" = _znuLOGjH;
@@ -124,6 +130,7 @@ let
         "fabric-26.2" = _JurhVGrV;
         "fabric-26.3" = _7vKrPhiT;
         "fabric-26.4" = _akOZ1T1x;
+        "fabric-26.4.1" = _TQL1cs8V;
         "quilt-1.19.3" = _n4ws7BKC;
         "forge-26.2" = _GUdpRf9l;
         "neoforge-26.2" = _fUcqWY95;
@@ -134,7 +141,8 @@ let
         "pkg-1.1.0" = _JurhVGrV;
         "pkg-26.3-1.1.0" = _7vKrPhiT;
         "pkg-26.4-1.1.0" = _akOZ1T1x;
-        "default" = _akOZ1T1x;
+        "pkg-26.4.1-1.1.0" = _TQL1cs8V;
+        "default" = _TQL1cs8V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crestal";

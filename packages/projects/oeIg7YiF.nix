@@ -76,6 +76,11 @@ let
             "file" = "infinite-inventory-2.1.0-mc26.3.jar";
             "hash" = "sha512-JinFtO3hvCJJMS1568l4YjewMF7ptcJB+UGTDqehauFJBtN8kotLA+MKbw3TIOwjTm6FupNTpHa+n1QSNqKedg==";
         };
+        _5nGkjULD = {
+            "id" = "5nGkjULD";
+            "file" = "infinite-inventory-2.2.0-mc26.4.jar";
+            "hash" = "sha512-PnaK8wIZNDtovaNHEkd3PwediVO0PR5b8LUl5HTm8Tnxr5bI57lB7cTgbD4C0I0acchgXXF0SDX773rvAbMyEg==";
+        };
     in {
         "nspOJqFU" = _nspOJqFU;
         "rqqAR0vK" = _rqqAR0vK;
@@ -92,6 +97,7 @@ let
         "pca9xtt4" = _pca9xtt4;
         "7JCoghYe" = _7JCoghYe;
         "X79LHZ1v" = _X79LHZ1v;
+        "5nGkjULD" = _5nGkjULD;
         "fabric-1.21.6" = _1ZAJjsa8;
         "fabric-1.21.7" = _1ZAJjsa8;
         "fabric-1.21.8" = _1ZAJjsa8;
@@ -105,6 +111,8 @@ let
         "fabric-1.16.5" = _rDyU9zbz;
         "fabric-1.20" = _gHt9TQZN;
         "fabric-1.20.1" = _gHt9TQZN;
+        "fabric-26.4.1" = _5nGkjULD;
+        "fabric-26.4" = _5nGkjULD;
         "pkg-1.0.0" = _nspOJqFU;
         "pkg-1.1.0" = _rqqAR0vK;
         "pkg-1.2.0" = _6ljBf7DN;
@@ -112,7 +120,8 @@ let
         "pkg-2.0.0" = _YdJ5ICC3;
         "pkg-2.0.1" = _mnyhjXnf;
         "pkg-2.1.0" = _X79LHZ1v;
-        "default" = _X79LHZ1v;
+        "pkg-2.2.0" = _5nGkjULD;
+        "default" = _5nGkjULD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "infinite-inventory-mod";

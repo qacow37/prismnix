@@ -676,6 +676,66 @@ let
             "file" = "effortless-crafting-fabric-26.3.X-v1.8.0.jar";
             "hash" = "sha512-7TqLyzh9cBRE3ewfg5TVJzWJ/38szNC8mNh3EDo/+5rV1Av/+3DqWkLEkcC5+OIE3wDsnL52QVIfb33behT0gw==";
         };
+        _TeAbUhdu = {
+            "id" = "TeAbUhdu";
+            "file" = "effortless-crafting-fabric-1.20.1-v1.8.1-b.jar";
+            "hash" = "sha512-y1aO6BH/vSHDal5HmNh/uuLFAQnkM9vUmTUCwR7G4PWoRzuJEXsvp1SWi0xsPnqu8Iq5X/f7fqPQhbzz/XNgqw==";
+        };
+        _H30eSwd3 = {
+            "id" = "H30eSwd3";
+            "file" = "effortless-crafting-fabric-1.21-1.21.1-v1.8.1-b.jar";
+            "hash" = "sha512-3LSftq2gsi/empx6ZxqvVl4lwdU64phjeUCdbKB0+YaXRbfhxrBCI7pOo98Ye6RwYScp4DXhG7mRvXRGaH/FJw==";
+        };
+        _ueJC3S9z = {
+            "id" = "ueJC3S9z";
+            "file" = "effortless-crafting-fabric-1.21.2-1.21.4-v1.8.1.jar";
+            "hash" = "sha512-W/P4c2sghW7XCbyeKVBka99pzua9cLDiet28IgsOFBvV6w3cDvGlF802/XpWaZllswW1f12lWXBDoiTa7OxVNA==";
+        };
+        _OqgY31VC = {
+            "id" = "OqgY31VC";
+            "file" = "effortless-crafting-fabric-1.21.5-v1.8.1.jar";
+            "hash" = "sha512-20SfV5sd+wQ1OUVpyK3zaDaFJPxMFZhPehEmrnz4++/iSt/dnv13lWD/2R8Ev0YFufWwJaRvbz16YvndV0LS9g==";
+        };
+        _9oxkEr3e = {
+            "id" = "9oxkEr3e";
+            "file" = "effortless-crafting-fabric-1.21.6-1.21.8-v1.8.1.jar";
+            "hash" = "sha512-EPoYRXNKFthWacBkJUYbHrWVtk8TpH8yQDk8QwkQQwDI3rj91SpV49FmpWU1YhVZnPlv0JuWuz7DHIr+nNthRA==";
+        };
+        _qwO5ETXg = {
+            "id" = "qwO5ETXg";
+            "file" = "effortless-crafting-fabric-1.21.9-v1.8.1.jar";
+            "hash" = "sha512-eVdfcH6ckTGbYQ3I6lloaJtnB19YsoLsSVZodTmAutrfHwHBxMnnE/6Eo9h5v14uifpsnqtALBSQXyCH1/MkRg==";
+        };
+        _UevJnrMt = {
+            "id" = "UevJnrMt";
+            "file" = "effortless-crafting-fabric-1.21.10-v1.8.1.jar";
+            "hash" = "sha512-yoNHfRSS/xKglcpP24apsdk3Ijk3ndW7ZsACOhoeCEmmZwbllOz3tXiiwI8hXiO6j1+n7iGKeqbe5uURWUtbcA==";
+        };
+        _4XlPlwzx = {
+            "id" = "4XlPlwzx";
+            "file" = "effortless-crafting-fabric-1.21.11-v1.8.1.jar";
+            "hash" = "sha512-CpwZXRU+6Dusdx6CXGTZ0yOFHSKAFzI3Nx+SW1rtLuHi88DMPTe/Ek6dsfDyH3f2Wzy6IEXomCVY1Vqix+QD9w==";
+        };
+        _yUtpWeZ2 = {
+            "id" = "yUtpWeZ2";
+            "file" = "effortless-crafting-fabric-26.1.X-v1.8.1.jar";
+            "hash" = "sha512-GqexHT+NbTi1My5EZ+oeZClN0rVqpJmZUi1XKFe5LVFmLppEkGZw45AbkYcPDStRIvdx2/XG1/1g1X4fQWsYrg==";
+        };
+        _2ZhFiGgD = {
+            "id" = "2ZhFiGgD";
+            "file" = "effortless-crafting-fabric-26.2.X-v1.8.1.jar";
+            "hash" = "sha512-0Bi3hC6HYZaj93iiZNvfawXPZqpiLwMNd8cjnFOCLI+S9ou2CgiJw9VLURRWKbHo/DpUuBsD2U4lLo3AGxY3Dg==";
+        };
+        _fH3ek4fX = {
+            "id" = "fH3ek4fX";
+            "file" = "effortless-crafting-fabric-26.3.X-v1.8.1.jar";
+            "hash" = "sha512-vD0lUmGVLKaKT4Evc/F3RQUNV7H/lG6s0iWWOm5bNPlttu8Iu0/BAPSJrSSL9mtCQqn8twQLNDv9lVYRLTlpRA==";
+        };
+        _aJeAQ05h = {
+            "id" = "aJeAQ05h";
+            "file" = "effortless-crafting-fabric-26.4.X-v1.8.1.jar";
+            "hash" = "sha512-telmA3p/03ZnyaSbi1USR+uI0YVD7OcEqvvSvFzui/9DNyx60DF7kfCoFyvtRo/88A8MBr4Q5/qGV2n9cZ8t7A==";
+        };
     in {
         "Lm1EJjVk" = _Lm1EJjVk;
         "1LC0Y1pP" = _1LC0Y1pP;
@@ -812,25 +872,39 @@ let
         "d6TiWUNt" = _d6TiWUNt;
         "kkL9m2nW" = _kkL9m2nW;
         "HXdz0z6i" = _HXdz0z6i;
-        "fabric-26.1" = _d6TiWUNt;
-        "fabric-26.1.1" = _d6TiWUNt;
-        "fabric-26.1.2" = _d6TiWUNt;
-        "fabric-1.21.11" = _RloYLh09;
-        "fabric-1.20" = _ChWX4yAX;
-        "fabric-1.20.1" = _ChWX4yAX;
-        "fabric-26.2" = _kkL9m2nW;
-        "fabric-1.21" = _JkJveCiY;
-        "fabric-1.21.1" = _JkJveCiY;
-        "fabric-1.21.2" = _ZHqrDBfr;
-        "fabric-1.21.3" = _ZHqrDBfr;
-        "fabric-1.21.4" = _ZHqrDBfr;
-        "fabric-1.21.5" = _DEtoVpBD;
-        "fabric-1.21.6" = _rfP6DD4k;
-        "fabric-1.21.7" = _rfP6DD4k;
-        "fabric-1.21.8" = _rfP6DD4k;
-        "fabric-1.21.9" = _gznowGHZ;
-        "fabric-1.21.10" = _raAAxc45;
-        "fabric-26.3" = _HXdz0z6i;
+        "TeAbUhdu" = _TeAbUhdu;
+        "H30eSwd3" = _H30eSwd3;
+        "ueJC3S9z" = _ueJC3S9z;
+        "OqgY31VC" = _OqgY31VC;
+        "9oxkEr3e" = _9oxkEr3e;
+        "qwO5ETXg" = _qwO5ETXg;
+        "UevJnrMt" = _UevJnrMt;
+        "4XlPlwzx" = _4XlPlwzx;
+        "yUtpWeZ2" = _yUtpWeZ2;
+        "2ZhFiGgD" = _2ZhFiGgD;
+        "fH3ek4fX" = _fH3ek4fX;
+        "aJeAQ05h" = _aJeAQ05h;
+        "fabric-26.1" = _yUtpWeZ2;
+        "fabric-26.1.1" = _yUtpWeZ2;
+        "fabric-26.1.2" = _yUtpWeZ2;
+        "fabric-1.21.11" = _4XlPlwzx;
+        "fabric-1.20" = _TeAbUhdu;
+        "fabric-1.20.1" = _TeAbUhdu;
+        "fabric-26.2" = _2ZhFiGgD;
+        "fabric-1.21" = _H30eSwd3;
+        "fabric-1.21.1" = _H30eSwd3;
+        "fabric-1.21.2" = _ueJC3S9z;
+        "fabric-1.21.3" = _ueJC3S9z;
+        "fabric-1.21.4" = _ueJC3S9z;
+        "fabric-1.21.5" = _OqgY31VC;
+        "fabric-1.21.6" = _9oxkEr3e;
+        "fabric-1.21.7" = _9oxkEr3e;
+        "fabric-1.21.8" = _9oxkEr3e;
+        "fabric-1.21.9" = _qwO5ETXg;
+        "fabric-1.21.10" = _UevJnrMt;
+        "fabric-26.3" = _fH3ek4fX;
+        "fabric-26.4" = _aJeAQ05h;
+        "fabric-26.4.1" = _aJeAQ05h;
         "pkg-fabric-26.1.X-v1.0.0" = _Lm1EJjVk;
         "pkg-fabric-1.21.11-v1.0.0" = _1LC0Y1pP;
         "pkg-fabric-1.21.11-v1.0.1" = _grcSNnD2;
@@ -966,7 +1040,19 @@ let
         "pkg-fabric-26.1.X-v1.8.0" = _d6TiWUNt;
         "pkg-fabric-26.2.X-v1.8.0" = _kkL9m2nW;
         "pkg-fabric-26.3.X-v1.8.0" = _HXdz0z6i;
-        "default" = _HXdz0z6i;
+        "pkg-fabric-1.20.1-v1.8.1-b" = _TeAbUhdu;
+        "pkg-fabric-1.21-1.21.1-v1.8.1-b" = _H30eSwd3;
+        "pkg-fabric-1.21.2-1.21.4-v1.8.1" = _ueJC3S9z;
+        "pkg-fabric-1.21.5-v1.8.1" = _OqgY31VC;
+        "pkg-fabric-1.21.6-1.21.8-v1.8.1" = _9oxkEr3e;
+        "pkg-fabric-1.21.9-v1.8.1" = _qwO5ETXg;
+        "pkg-fabric-1.21.10-v1.8.1" = _UevJnrMt;
+        "pkg-fabric-1.21.11-v1.8.1" = _4XlPlwzx;
+        "pkg-fabric-26.1.X-v1.8.1" = _yUtpWeZ2;
+        "pkg-fabric-26.2.X-v1.8.1" = _2ZhFiGgD;
+        "pkg-fabric-26.3.X-v1.8.1" = _fH3ek4fX;
+        "pkg-fabric-26.4.X-v1.8.1" = _aJeAQ05h;
+        "default" = _aJeAQ05h;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "effortless-crafting";

@@ -396,6 +396,16 @@ let
             "file" = "effecttimerplus-fabric-3.105.0-beta.1+26.4-rc-1.jar";
             "hash" = "sha512-kXvsJAFunXrrrgghMEk9gvIOyUxj/E45ozNGJj13pDmmCQCnMrBx0v22s0UGjhi1hrOk5qDrRSz6n+NAhRSObw==";
         };
+        _ShoODqcT = {
+            "id" = "ShoODqcT";
+            "file" = "effecttimerplus-neoforge-3.106.0+26.4.1.jar";
+            "hash" = "sha512-cQ+arQl6ShGOyRudl88S/eNRC64l4ZRnk2OxzZeTjhhYg0andEjj7iC+piKfRtDgSkoEs0WJ8eBSoRVR/M1CQg==";
+        };
+        _Y95hLYru = {
+            "id" = "Y95hLYru";
+            "file" = "effecttimerplus-fabric-3.106.0+26.4.1.jar";
+            "hash" = "sha512-4Iv9v8zAc3PEMCouVstC0/R1RStCn0HTsFD0YDJo0wADiJsbK4+3C0aFJR1Li1y6nFRNe2ExGLQPDt+ngpLgKA==";
+        };
     in {
         "NeKdb8AO" = _NeKdb8AO;
         "PWEAt413" = _PWEAt413;
@@ -476,6 +486,8 @@ let
         "2yihI1rp" = _2yihI1rp;
         "apXAPcHf" = _apXAPcHf;
         "g1NO2jEt" = _g1NO2jEt;
+        "ShoODqcT" = _ShoODqcT;
+        "Y95hLYru" = _Y95hLYru;
         "forge-1.20" = _vEMXhS91;
         "forge-1.20.1" = _vEMXhS91;
         "forge-1.20.2" = _wLsM1u0r;
@@ -503,6 +515,8 @@ let
         "neoforge-26.1.2" = _j6d7PfWN;
         "neoforge-26.2" = _dzDYpI9d;
         "neoforge-26.3" = _2yihI1rp;
+        "neoforge-26.4" = _ShoODqcT;
+        "neoforge-26.4.1" = _ShoODqcT;
         "fabric-1.20" = _gdKGYas3;
         "fabric-1.20.1" = _gdKGYas3;
         "fabric-1.20.2" = _HwmxBV6e;
@@ -536,6 +550,8 @@ let
         "fabric-26.3-rc-3" = _uIdK3DSk;
         "fabric-26.3" = _apXAPcHf;
         "fabric-26.4-rc-1" = _g1NO2jEt;
+        "fabric-26.4" = _Y95hLYru;
+        "fabric-26.4.1" = _Y95hLYru;
         "quilt-1.20" = _gdKGYas3;
         "quilt-1.20.1" = _gdKGYas3;
         "quilt-1.20.2" = _HwmxBV6e;
@@ -579,7 +595,8 @@ let
         "pkg-3.104.0+26.3" = _ai7zllYU;
         "pkg-3.104.1+26.3" = _apXAPcHf;
         "pkg-3.105.0-beta.1+26.4-rc-1" = _g1NO2jEt;
-        "default" = _g1NO2jEt;
+        "pkg-3.106.0+26.4.1" = _Y95hLYru;
+        "default" = _Y95hLYru;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "effecttimerplus";

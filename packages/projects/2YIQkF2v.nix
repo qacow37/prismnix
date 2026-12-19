@@ -391,6 +391,46 @@ let
             "file" = "scoreboardoverhaul-1.5.1-mc26.3.jar";
             "hash" = "sha512-qcUfn8IAy4cWZSSPOc+wM1P0wzKJBfaylj8J2yO5tcQPzWeEp6pRk+VMPQxveze/P6mpf8GthLbjH7FsPrJGdg==";
         };
+        _iwAUoIkq = {
+            "id" = "iwAUoIkq";
+            "file" = "scoreboard-overhaul-1.5.2+mc26.1.jar";
+            "hash" = "sha512-QNbxbMGQCNMvsGr7T1M2QPAG+0VkpGbFCHUL/Tpaq/BkrfkH1zbonZgknG6GF96jCM7IS5eAU89rRRFhPWmyHw==";
+        };
+        _ySTxuc2S = {
+            "id" = "ySTxuc2S";
+            "file" = "scoreboard-overhaul-1.5.2+mc26.2.jar";
+            "hash" = "sha512-SFkx9wekTdDo+TNayzJbh9nsDdSTAEG2HIs1fVGWyNnNH9jJVg1tQMSN9nqg7rBZBW5v7eYFWxtqtdHvZsX1BA==";
+        };
+        _Q4kLwsCD = {
+            "id" = "Q4kLwsCD";
+            "file" = "scoreboard-overhaul-1.5.2+mc26.3.jar";
+            "hash" = "sha512-Kq1tp4oGeSy+kpI3UB0ryMl12CXzvdfM3/CPw7qX5+IzIJGa2uSiP52EZtxRHhSGl/Hl60IftouAc+XAz7cWNA==";
+        };
+        _ulWDePof = {
+            "id" = "ulWDePof";
+            "file" = "scoreboard-overhaul-1.5.2+mc26.4.jar";
+            "hash" = "sha512-2AQVlObeYDQnxqOeuOu8DDluPNNQ9Qy4zkJolI5b6zu36UNBjAi9/t1cI5AERo24mC5XJEIUhw9h+UK/FruoiA==";
+        };
+        _qBspN4pq = {
+            "id" = "qBspN4pq";
+            "file" = "scoreboard-overhaul-1.5.3+mc26.1.jar";
+            "hash" = "sha512-wguF52oJeMoA3Ql8BVkbpoTlUMETFFEXdasWdZfAl+nKmT/fS9iEGICRYYlI5CKdoR0a1Ww3NIeAn/J6l08lgw==";
+        };
+        _J5NXQBSX = {
+            "id" = "J5NXQBSX";
+            "file" = "scoreboard-overhaul-1.5.3+mc26.2.jar";
+            "hash" = "sha512-As6hl64XLnXc4Qo4YBzvJOOqN0AAj2bLTRR6VAFOYqpgZjuBuHVXhMMzFRyMDG81W8V4bQJEgNox/poLtEdWgA==";
+        };
+        _oSHKkHC3 = {
+            "id" = "oSHKkHC3";
+            "file" = "scoreboard-overhaul-1.5.3+mc26.3.jar";
+            "hash" = "sha512-JSWXSBuRtkV3A3sQUFTMaE6Te+ejufImZwIWjclSApgDe+7G2zVs9PpBY7AR64yxhZK9+k09pBUDVv9AYDqfHw==";
+        };
+        _hKDtp0cm = {
+            "id" = "hKDtp0cm";
+            "file" = "scoreboard-overhaul-1.5.3+mc26.4.jar";
+            "hash" = "sha512-1/5kq7v7/Fb7jubcF//JCyG99/Sx9lrGb023dkaW9UA9SpLZGPasX9eZhGpIL2p/I5OCqfa8ZKU44pkn9UfgpQ==";
+        };
     in {
         "eCYGSBv2" = _eCYGSBv2;
         "QpDO2tsr" = _QpDO2tsr;
@@ -470,6 +510,14 @@ let
         "hmK2NdZT" = _hmK2NdZT;
         "R3Sestlb" = _R3Sestlb;
         "ZcoTU1Mi" = _ZcoTU1Mi;
+        "iwAUoIkq" = _iwAUoIkq;
+        "ySTxuc2S" = _ySTxuc2S;
+        "Q4kLwsCD" = _Q4kLwsCD;
+        "ulWDePof" = _ulWDePof;
+        "qBspN4pq" = _qBspN4pq;
+        "J5NXQBSX" = _J5NXQBSX;
+        "oSHKkHC3" = _oSHKkHC3;
+        "hKDtp0cm" = _hKDtp0cm;
         "fabric-1.20.1" = _nPNB4elY;
         "fabric-1.20.2" = _D3jzRaBv;
         "fabric-1.20.4" = _fcqotxpo;
@@ -487,11 +535,13 @@ let
         "fabric-1.21.9" = _dDjDMUSP;
         "fabric-1.21.10" = _dDjDMUSP;
         "fabric-1.21.11" = _dDjDMUSP;
-        "fabric-26.1" = _E31ki6Xd;
-        "fabric-26.1.1" = _E31ki6Xd;
-        "fabric-26.1.2" = _hmK2NdZT;
-        "fabric-26.2" = _R3Sestlb;
-        "fabric-26.3" = _ZcoTU1Mi;
+        "fabric-26.1" = _qBspN4pq;
+        "fabric-26.1.1" = _qBspN4pq;
+        "fabric-26.1.2" = _qBspN4pq;
+        "fabric-26.2" = _J5NXQBSX;
+        "fabric-26.3" = _oSHKkHC3;
+        "fabric-26.4" = _hKDtp0cm;
+        "fabric-26.4.1" = _hKDtp0cm;
         "quilt-1.20.1" = _nPNB4elY;
         "quilt-1.20.2" = _D3jzRaBv;
         "quilt-1.20.4" = _fcqotxpo;
@@ -509,11 +559,13 @@ let
         "quilt-1.21.9" = _dDjDMUSP;
         "quilt-1.21.10" = _dDjDMUSP;
         "quilt-1.21.11" = _dDjDMUSP;
-        "quilt-26.1" = _E31ki6Xd;
-        "quilt-26.1.1" = _E31ki6Xd;
-        "quilt-26.1.2" = _hmK2NdZT;
-        "quilt-26.2" = _R3Sestlb;
-        "quilt-26.3" = _ZcoTU1Mi;
+        "quilt-26.1" = _qBspN4pq;
+        "quilt-26.1.1" = _qBspN4pq;
+        "quilt-26.1.2" = _qBspN4pq;
+        "quilt-26.2" = _J5NXQBSX;
+        "quilt-26.3" = _oSHKkHC3;
+        "quilt-26.4" = _hKDtp0cm;
+        "quilt-26.4.1" = _hKDtp0cm;
         "pkg-1.0.0-mc1.20.1" = _eCYGSBv2;
         "pkg-1.0.0-mc1.20.2" = _QpDO2tsr;
         "pkg-1.0.0-mc1.20.4" = _2oGatucQ;
@@ -592,7 +644,15 @@ let
         "pkg-1.5.1-mc26.1" = _hmK2NdZT;
         "pkg-1.5.1-mc26.2" = _R3Sestlb;
         "pkg-1.5.1-mc26.3" = _ZcoTU1Mi;
-        "default" = _ZcoTU1Mi;
+        "pkg-1.5.2+mc26.1" = _iwAUoIkq;
+        "pkg-1.5.2+mc26.2" = _ySTxuc2S;
+        "pkg-1.5.2+mc26.3" = _Q4kLwsCD;
+        "pkg-1.5.2+mc26.4" = _ulWDePof;
+        "pkg-1.5.3+mc26.1" = _qBspN4pq;
+        "pkg-1.5.3+mc26.2" = _J5NXQBSX;
+        "pkg-1.5.3+mc26.3" = _oSHKkHC3;
+        "pkg-1.5.3+mc26.4" = _hKDtp0cm;
+        "default" = _hKDtp0cm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scoreboard-overhaul";

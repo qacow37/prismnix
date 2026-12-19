@@ -591,6 +591,16 @@ let
             "file" = "TC-Redstone-1.21.8-Neoforge-3.2.6.jar";
             "hash" = "sha512-58+7DhclrwVBh1SrOK1n0Cc8A+0TVypFVKxNFI0IH8UjNAAkiIgLDfU8ku5E2wyaAOjbRPCmU8RBJfkWK2FETw==";
         };
+        _UHkQxv7t = {
+            "id" = "UHkQxv7t";
+            "file" = "TC-Redstone-26.4.1-Fabric-3.2.6.jar";
+            "hash" = "sha512-9fMWr4UZu4QRHSSBzQG6Z9mjBJlJ+TSRgHI15xKwiLaWj8nyQb1Apq6A5AclqD2HySlTaKL7vg4kgyvdrlOp4Q==";
+        };
+        _9iOZwdz7 = {
+            "id" = "9iOZwdz7";
+            "file" = "TC-Redstone-26.4.1-Neoforge-3.2.6.jar";
+            "hash" = "sha512-40jryXFPvuGjO9fCbYLxPhXCWaF9FDazYuQijyWgV8UfgazASqjFuN5tEc0CihEjoDDKlwWSDDlKyenhIBdSjA==";
+        };
     in {
         "4rLyloVn" = _4rLyloVn;
         "I2ygV7SM" = _I2ygV7SM;
@@ -710,6 +720,8 @@ let
         "sSBNtsNX" = _sSBNtsNX;
         "zjyjb6PV" = _zjyjb6PV;
         "D1g0EPVo" = _D1g0EPVo;
+        "UHkQxv7t" = _UHkQxv7t;
+        "9iOZwdz7" = _9iOZwdz7;
         "forge-1.12.2" = _sVXqnQcf;
         "forge-1.13.2" = _d9vx5ont;
         "forge-1.14.4" = _UjUhMAyS;
@@ -753,6 +765,7 @@ let
         "fabric-1.21.10" = _aK3OYLQy;
         "fabric-26.2" = _DHyjc1Cc;
         "fabric-26.3" = _S4IHbRSw;
+        "fabric-26.4.1" = _UHkQxv7t;
         "neoforge-1.21.1" = _3yfasze8;
         "neoforge-1.21.10" = _QNvlsCut;
         "neoforge-1.21.11" = _eBKcK60w;
@@ -763,6 +776,7 @@ let
         "neoforge-1.21.5" = _iTxKDvvQ;
         "neoforge-26.2" = _QFaodmCu;
         "neoforge-26.3" = _sSBNtsNX;
+        "neoforge-26.4.1" = _9iOZwdz7;
         "pkg-3.1.2" = _hmylnag2;
         "pkg-3.1.3" = _C4C20qvY;
         "pkg-3.2.1" = _GL8cqUGV;
@@ -773,8 +787,8 @@ let
         "pkg-3.2.5.3" = _sVXqnQcf;
         "pkg-3.2.5.2" = _oq9tzD3c;
         "pkg-3.2.5.1" = _pspfox28;
-        "pkg-3.2.6" = _D1g0EPVo;
-        "default" = _D1g0EPVo;
+        "pkg-3.2.6" = _9iOZwdz7;
+        "default" = _9iOZwdz7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tc-wireless-redstone";

@@ -461,6 +461,31 @@ let
             "file" = "raritycore-1211.14.9.jar";
             "hash" = "sha512-2yAb2Ep7MBv/qQ4oqnJ4XF6LONijZwaLIrhyukAtp0GZ8qkVipUiVbUfwGEv7aEyVIiNnESWibU8/mVStCnFPA==";
         };
+        _dA8XYXNY = {
+            "id" = "dA8XYXNY";
+            "file" = "raritycore-1201.14.5.jar";
+            "hash" = "sha512-u6d/kCxkYNo7j0oxIukqRVhcTgX8CobZpXwji94QHmeLHajo7KKqhtLSOsdv/sdLdrq1d74iS19687tSy8wMqQ==";
+        };
+        _jRmdD2IQ = {
+            "id" = "jRmdD2IQ";
+            "file" = "raritycore-1211.14.10.jar";
+            "hash" = "sha512-QNfg97iaeE1hW/uM6lFxzz4IqahXQB1Y4VnS7h88N4PuYTmj2e1LrgOJc0adlpgD7m6wpx0afKNLTgWmktKcgQ==";
+        };
+        _WsLCu9NI = {
+            "id" = "WsLCu9NI";
+            "file" = "raritycore-12111.12.5.jar";
+            "hash" = "sha512-5++bx1ZuVtBniHGmNYMwuN8kwEfB5HSXApn45Xl10ViImOIivkUpB3KP3X7XcIz0o6tb6rWlkUTTjOxg2o5oiw==";
+        };
+        _7fTdUPOV = {
+            "id" = "7fTdUPOV";
+            "file" = "raritycore-2601.14.3.jar";
+            "hash" = "sha512-CIlEe6G7e6ZkD1dQVR337VzmCumW6QSRKrA62nF4KtJO+pbV09rYuQhYXFXTtU3wL1lksPmghQSTG1Or7o3tHQ==";
+        };
+        _SHF5HEYC = {
+            "id" = "SHF5HEYC";
+            "file" = "raritycore-2602.14.3.jar";
+            "hash" = "sha512-FnZkt/mBJoPcJAl8rWTvMjN1iuQC8aDhWqCqUzgM2s+Lx8k6NnT1M9ZL4gDKU8HxkIuzR+/nv5pFeoHtmTxQQQ==";
+        };
     in {
         "UW1jkcQW" = _UW1jkcQW;
         "UjO1rBQa" = _UjO1rBQa;
@@ -554,13 +579,18 @@ let
         "qN4xsHqz" = _qN4xsHqz;
         "8Ev0aIcR" = _8Ev0aIcR;
         "6XrVcpbV" = _6XrVcpbV;
-        "forge-1.20.1" = _8MY7jPO4;
-        "neoforge-1.21.1" = _6XrVcpbV;
-        "neoforge-1.21.11" = _xdMupbte;
-        "neoforge-26.1" = _qN4xsHqz;
-        "neoforge-26.1.1" = _qN4xsHqz;
-        "neoforge-26.1.2" = _qN4xsHqz;
-        "neoforge-26.2" = _8Ev0aIcR;
+        "dA8XYXNY" = _dA8XYXNY;
+        "jRmdD2IQ" = _jRmdD2IQ;
+        "WsLCu9NI" = _WsLCu9NI;
+        "7fTdUPOV" = _7fTdUPOV;
+        "SHF5HEYC" = _SHF5HEYC;
+        "forge-1.20.1" = _dA8XYXNY;
+        "neoforge-1.21.1" = _jRmdD2IQ;
+        "neoforge-1.21.11" = _WsLCu9NI;
+        "neoforge-26.1" = _7fTdUPOV;
+        "neoforge-26.1.1" = _7fTdUPOV;
+        "neoforge-26.1.2" = _7fTdUPOV;
+        "neoforge-26.2" = _SHF5HEYC;
         "pkg-1.0.0" = _UW1jkcQW;
         "pkg-1.1.0" = _UjO1rBQa;
         "pkg-1.2.0" = _DQHWz4yt;
@@ -653,7 +683,12 @@ let
         "pkg-2601.14.2" = _qN4xsHqz;
         "pkg-2602.14.2" = _8Ev0aIcR;
         "pkg-1211.14.9" = _6XrVcpbV;
-        "default" = _6XrVcpbV;
+        "pkg-1201.14.5" = _dA8XYXNY;
+        "pkg-1211.14.10" = _jRmdD2IQ;
+        "pkg-12111.12.5" = _WsLCu9NI;
+        "pkg-2601.14.3" = _7fTdUPOV;
+        "pkg-2602.14.3" = _SHF5HEYC;
+        "default" = _SHF5HEYC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "raritycore";

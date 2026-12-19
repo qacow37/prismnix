@@ -716,6 +716,11 @@ let
             "file" = "bclib-26.4.2.jar";
             "hash" = "sha512-EBzxIfHscYQd8JtJjweFER1SDrsh+o8leG1M/0DXRkfORofJ+1pQ3jQYG/HbTlk/qBnUEUPxSBNaiPtNkxeFOw==";
         };
+        _sKJ7z02D = {
+            "id" = "sKJ7z02D";
+            "file" = "bclib-26.4.4.jar";
+            "hash" = "sha512-8X6X9fjDICMj3irCcxThQHrnTzmyfELn+lwRDwdyxy1RBM6gy4Uc14laWRbThmmXMTCV0mwfH/wkkmxFdTseKw==";
+        };
     in {
         "khLZJo7j" = _khLZJo7j;
         "txoItQh7" = _txoItQh7;
@@ -860,6 +865,7 @@ let
         "nVhjYN8k" = _nVhjYN8k;
         "TPR7JYHZ" = _TPR7JYHZ;
         "E5wLnCMz" = _E5wLnCMz;
+        "sKJ7z02D" = _sKJ7z02D;
         "neoforge-1.21" = _Ye6oLivk;
         "neoforge-1.21.1" = _wuRioe9d;
         "neoforge-1.21.11" = _86mxHnqa;
@@ -877,7 +883,8 @@ let
         "fabric-26.1.2" = _G5BQcgKg;
         "fabric-26.2" = _nVhjYN8k;
         "fabric-26.3" = _TPR7JYHZ;
-        "fabric-26.4" = _fkEDpRCP;
+        "fabric-26.4" = _sKJ7z02D;
+        "fabric-26.4.1" = _sKJ7z02D;
         "quilt-1.21" = _Jzb8gP2D;
         "quilt-1.21.1" = _ryevODV0;
         "quilt-1.21.11" = _mrwoa0LK;
@@ -1027,7 +1034,8 @@ let
         "pkg-26.2.10-fabric" = _nVhjYN8k;
         "pkg-26.3.8-fabric" = _TPR7JYHZ;
         "pkg-26.4.2" = _E5wLnCMz;
-        "default" = _E5wLnCMz;
+        "pkg-26.4.4-fabric" = _sKJ7z02D;
+        "default" = _sKJ7z02D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bclib-neoforge";

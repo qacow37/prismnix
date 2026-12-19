@@ -246,6 +246,11 @@ let
             "file" = "Light and Shadow.zip";
             "hash" = "sha512-qm6ymF1zd3wQ2YQlgpAr9CyUckZgD2cS7zxlWxSXJogTP1SbKgC80SMWx82XfoRsHxNunZ3nMzvnlcrckX2OHg==";
         };
+        _Skvs3s65 = {
+            "id" = "Skvs3s65";
+            "file" = "Light and Shadow.zip";
+            "hash" = "sha512-eTNqR9iSYrifUFRRuAxyL/JmI+P/tVhvDDXl41CmnNoDHKt7WKeisfuL/cKi7+sjHvjFqH1dmG39edToOFgonw==";
+        };
     in {
         "Y8UJPbgB" = _Y8UJPbgB;
         "Zz4KnBrv" = _Zz4KnBrv;
@@ -296,9 +301,10 @@ let
         "in2KrD3L" = _in2KrD3L;
         "SuixojoL" = _SuixojoL;
         "ZfhQWwZD" = _ZfhQWwZD;
+        "Skvs3s65" = _Skvs3s65;
         "iris-26.1.2" = _CJHRL2xT;
         "iris-26.2" = _isuIeZkn;
-        "iris-26.3" = _ZfhQWwZD;
+        "iris-26.3" = _Skvs3s65;
         "pkg-1.0" = _Y8UJPbgB;
         "pkg-1.1" = _Zz4KnBrv;
         "pkg-1.2" = _bLMxTDs1;
@@ -348,7 +354,8 @@ let
         "pkg-4.9" = _in2KrD3L;
         "pkg-4.10" = _SuixojoL;
         "pkg-4.11" = _ZfhQWwZD;
-        "default" = _ZfhQWwZD;
+        "pkg-5.0" = _Skvs3s65;
+        "default" = _Skvs3s65;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "light-shadow";

@@ -96,6 +96,11 @@ let
             "file" = "LOUD-PACK-26.4.zip";
             "hash" = "sha512-5TpMPCOEY8j6zvHt1ioezkuwmFatxYE1KBA+2lk0BNdjmIHp915+CI91UbNHAvSSgyoTjpdqrX3HuyVd6UhrAg==";
         };
+        _cgWShFPj = {
+            "id" = "cgWShFPj";
+            "file" = "LOUD-PACK-26.4.1.zip";
+            "hash" = "sha512-VoLM6lK2Qle6zQSt+jFGO3sgODUBhkEiO9tRCyY43MVXfxcYHneGM/6obFpTjGZtyxeaFL6r3herQs/OF/IfTQ==";
+        };
     in {
         "QXLgcOiv" = _QXLgcOiv;
         "qSVQAToi" = _qSVQAToi;
@@ -116,6 +121,7 @@ let
         "hqRDG5Mb" = _hqRDG5Mb;
         "ldQ1rwmx" = _ldQ1rwmx;
         "T4lJfMwi" = _T4lJfMwi;
+        "cgWShFPj" = _cgWShFPj;
         "minecraft-1.20.1" = _QXLgcOiv;
         "minecraft-1.20.2" = _qSVQAToi;
         "minecraft-1.19" = _qc4aYLoz;
@@ -141,6 +147,7 @@ let
         "minecraft-26.3" = _hqRDG5Mb;
         "minecraft-26.4-snapshot-1" = _ldQ1rwmx;
         "minecraft-26.4" = _T4lJfMwi;
+        "minecraft-26.4.1" = _cgWShFPj;
         "pkg-v1.0" = _rxGWMWNo;
         "pkg-1.21.2-1.21.3" = _MLnWkJUt;
         "pkg-1.21.4" = _qM2EkaS9;
@@ -153,7 +160,8 @@ let
         "pkg-26.3" = _hqRDG5Mb;
         "pkg-26.4-snapshot-1" = _ldQ1rwmx;
         "pkg-26.4" = _T4lJfMwi;
-        "default" = _T4lJfMwi;
+        "pkg-26.4.1" = _cgWShFPj;
+        "default" = _cgWShFPj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "loud-pack";

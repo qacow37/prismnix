@@ -116,6 +116,11 @@ let
             "file" = "blossom-back-2.1.15+26.3.jar";
             "hash" = "sha512-KkkBiamrQjlhk5sjW3m5VoRjVtdJv5H9WsiXxsu5p8KNAhLExZRTIrvg/6L0o2nvvuMX56fSM2aQXU8cs6XatA==";
         };
+        _c5DN35y7 = {
+            "id" = "c5DN35y7";
+            "file" = "blossom-back-2.2.0+26.4.jar";
+            "hash" = "sha512-wKY3olMjbRgg4A6/tJh94klr05g2Io1plcpD0z0K1nllKKkZdbh7zMnNkfqreKmt/rz6hNkTGP3EGdo2OZfkqw==";
+        };
     in {
         "RvvtMZrD" = _RvvtMZrD;
         "8QLZXH3k" = _8QLZXH3k;
@@ -140,6 +145,7 @@ let
         "TT7np2Yi" = _TT7np2Yi;
         "Oxrw68z5" = _Oxrw68z5;
         "Dj7Bfr7c" = _Dj7Bfr7c;
+        "c5DN35y7" = _c5DN35y7;
         "fabric-1.19" = _KIdEZqrE;
         "fabric-1.19.1" = _KIdEZqrE;
         "fabric-1.19.2" = _KIdEZqrE;
@@ -166,6 +172,8 @@ let
         "fabric-26.1.2" = _TT7np2Yi;
         "fabric-26.2" = _Oxrw68z5;
         "fabric-26.3" = _Dj7Bfr7c;
+        "fabric-26.4" = _c5DN35y7;
+        "fabric-26.4.1" = _c5DN35y7;
         "quilt-1.19" = _KIdEZqrE;
         "quilt-1.19.1" = _KIdEZqrE;
         "quilt-1.19.2" = _KIdEZqrE;
@@ -192,6 +200,8 @@ let
         "quilt-26.1.2" = _TT7np2Yi;
         "quilt-26.2" = _Oxrw68z5;
         "quilt-26.3" = _Dj7Bfr7c;
+        "quilt-26.4" = _c5DN35y7;
+        "quilt-26.4.1" = _c5DN35y7;
         "pkg-2.0.0+1.19" = _RvvtMZrD;
         "pkg-2.0.1+1.19" = _8QLZXH3k;
         "pkg-2.0.2+1.19" = _ZhiSg6wS;
@@ -215,7 +225,8 @@ let
         "pkg-2.1.13+26.1" = _TT7np2Yi;
         "pkg-2.1.14+26.1" = _Oxrw68z5;
         "pkg-2.1.15+26.3" = _Dj7Bfr7c;
-        "default" = _Dj7Bfr7c;
+        "pkg-2.2.0+26.4" = _c5DN35y7;
+        "default" = _c5DN35y7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blossomback";

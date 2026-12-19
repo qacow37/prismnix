@@ -206,6 +206,11 @@ let
             "file" = "Vanilla Enchantment Plus-26.4-Fabric-1.00.jar";
             "hash" = "sha512-x0Rp5c1Uds5jV3IVxQdnk4/0dWB7MZhnRFK4M2uWuV1/OtmcH9w2sxxoQXedc5rR0sCP/rs3JJ7UxbICCi12gw==";
         };
+        _sBZrE6ij = {
+            "id" = "sBZrE6ij";
+            "file" = "Vanilla Enchantment Plus-1.12.2-Forge-1.00.jar";
+            "hash" = "sha512-6D1i0XUi3PEI4GWY0PpbeDcfHd4SkGnh5mEZ4rkwhiq6eO0zP01K8kTcA+FLXCNP1KnBIIjM3yEIN7uTaSnrWA==";
+        };
     in {
         "gGguYMUO" = _gGguYMUO;
         "qaWbpJzD" = _qaWbpJzD;
@@ -248,9 +253,11 @@ let
         "smKJmzOU" = _smKJmzOU;
         "v02ka5nG" = _v02ka5nG;
         "lMNs8pP3" = _lMNs8pP3;
+        "sBZrE6ij" = _sBZrE6ij;
         "forge-1.20.1" = _my0ZxxTj;
         "forge-1.21.1" = _DMwyZXJU;
         "forge-1.16.5" = _iLpUgsSO;
+        "forge-1.12.2" = _sBZrE6ij;
         "fabric-1.21.1" = _iF7dL2KQ;
         "fabric-1.21.4" = _kaPRggad;
         "fabric-1.21.8" = _HwciZrDs;
@@ -311,7 +318,8 @@ let
         "pkg-1.00-26.3-Fabric" = _smKJmzOU;
         "pkg-1.00-26.4-NeoForge" = _v02ka5nG;
         "pkg-1.00-26.4-Fabric" = _lMNs8pP3;
-        "default" = _lMNs8pP3;
+        "pkg-1.00-1.12.2-Forge" = _sBZrE6ij;
+        "default" = _sBZrE6ij;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanillaenchantmentplus";

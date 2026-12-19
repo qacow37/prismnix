@@ -366,6 +366,11 @@ let
             "file" = "FpsReducer2-forge-26.4-2.19.jar";
             "hash" = "sha512-XrXa8/SPCAOEBYGC2inGbmnsIcXUSVXLw4xElvFhAx7qhD1lQ41aBDsjEwrmBvexvwl8+annThVfh+EdwgP8FQ==";
         };
+        _tbhcybej = {
+            "id" = "tbhcybej";
+            "file" = "FpsReducer2-neoforge-26.4.1-2.19.1.jar";
+            "hash" = "sha512-9W7QwUl1sxD3D/eIPJp6y7tVzwan9E7QPGHvsS+aYAB94gwte6SA8lRcgQMeRO/2YfLi25urflPSuQhzb2n/XQ==";
+        };
     in {
         "KkQ36LBj" = _KkQ36LBj;
         "zbiYRGSH" = _zbiYRGSH;
@@ -440,6 +445,7 @@ let
         "Iwogb9y2" = _Iwogb9y2;
         "P5rB9cG4" = _P5rB9cG4;
         "aU7Ytbal" = _aU7Ytbal;
+        "tbhcybej" = _tbhcybej;
         "forge-1.7.10" = _KkQ36LBj;
         "forge-1.8.9" = _zbiYRGSH;
         "forge-1.9.4" = _ipev7TSy;
@@ -563,6 +569,7 @@ let
         "neoforge-26.2" = _iF2UNiJB;
         "neoforge-26.3" = _mJBGVGao;
         "neoforge-26.4" = _P5rB9cG4;
+        "neoforge-26.4.1" = _tbhcybej;
         "pkg-1.7.10-1.10.3" = _KkQ36LBj;
         "pkg-1.8.9-1.10.3" = _zbiYRGSH;
         "pkg-1.9.4-1.10.3" = _ipev7TSy;
@@ -605,7 +612,8 @@ let
         "pkg-26.2-2.17" = _cD8GnvUZ;
         "pkg-26.3-2.18" = _FKyHwlCe;
         "pkg-26.4-2.19" = _aU7Ytbal;
-        "default" = _aU7Ytbal;
+        "pkg-26.4.1-2.19.1" = _tbhcybej;
+        "default" = _tbhcybej;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fps-reducer";

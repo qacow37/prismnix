@@ -256,6 +256,11 @@ let
             "file" = "aprilfools-26.4.0-2.1.jar";
             "hash" = "sha512-OOubh9+m5vN8Ih7qNM8CUP3ZQ0fSZQ08aZORsIAO6rm60YIh3As7S8MaBe6SlpqmT3cEFUFHwIX2wCHRVVsfcw==";
         };
+        _8TYEmmi2 = {
+            "id" = "8TYEmmi2";
+            "file" = "aprilfools-26.4.1-2.1.jar";
+            "hash" = "sha512-3HozJ1INd5UeCNfR0/6bPM3sDsixifrjurTNapxZrPMe+x3PL6fX68r/wICkLQoT6zyWLnmo/t6HSwk9U8UyLw==";
+        };
     in {
         "5Igi0JHm" = _5Igi0JHm;
         "D4kRrgTB" = _D4kRrgTB;
@@ -308,6 +313,7 @@ let
         "fvCm7hID" = _fvCm7hID;
         "LQFw0LTa" = _LQFw0LTa;
         "yqRXlRk0" = _yqRXlRk0;
+        "8TYEmmi2" = _8TYEmmi2;
         "fabric-1.19.2" = _BxvVS6Ts;
         "fabric-1.20.1" = _KT71kJzY;
         "fabric-1.20.4" = _ph9DW3fM;
@@ -331,6 +337,7 @@ let
         "fabric-26.2" = _xnm7XiD3;
         "fabric-26.3" = _fvCm7hID;
         "fabric-26.4" = _yqRXlRk0;
+        "fabric-26.4.1" = _8TYEmmi2;
         "forge-1.19.2" = _BxvVS6Ts;
         "forge-1.20.1" = _KT71kJzY;
         "forge-1.20.4" = _ph9DW3fM;
@@ -352,6 +359,7 @@ let
         "forge-26.2" = _xnm7XiD3;
         "forge-26.3" = _fvCm7hID;
         "forge-26.4" = _yqRXlRk0;
+        "forge-26.4.1" = _8TYEmmi2;
         "quilt-1.19.2" = _BxvVS6Ts;
         "quilt-1.20.1" = _KT71kJzY;
         "quilt-1.20.4" = _ph9DW3fM;
@@ -375,6 +383,7 @@ let
         "quilt-26.2" = _xnm7XiD3;
         "quilt-26.3" = _fvCm7hID;
         "quilt-26.4" = _yqRXlRk0;
+        "quilt-26.4.1" = _8TYEmmi2;
         "neoforge-1.20.1" = _KT71kJzY;
         "neoforge-1.20.4" = _ph9DW3fM;
         "neoforge-1.20.5" = _aeSpfZVa;
@@ -397,6 +406,7 @@ let
         "neoforge-26.2" = _xnm7XiD3;
         "neoforge-26.3" = _fvCm7hID;
         "neoforge-26.4" = _yqRXlRk0;
+        "neoforge-26.4.1" = _8TYEmmi2;
         "pkg-1.19.2-1.0-fabric+forge" = _5Igi0JHm;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _D4kRrgTB;
         "pkg-1.20.4-1.0-fabric+forge+neo" = _cT4ON4h2;
@@ -448,7 +458,8 @@ let
         "pkg-26.3.0-2.1-fabric+forge+neo" = _fvCm7hID;
         "pkg-26.1.2-2.1-fabric+forge+neo" = _LQFw0LTa;
         "pkg-26.4.0-2.1-fabric+forge+neo" = _yqRXlRk0;
-        "default" = _yqRXlRk0;
+        "pkg-26.4.1-2.1-fabric+forge+neo" = _8TYEmmi2;
+        "default" = _8TYEmmi2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "april-fools";

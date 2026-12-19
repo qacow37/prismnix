@@ -56,6 +56,11 @@ let
             "file" = "immersivefixes-1.9.0.jar";
             "hash" = "sha512-ZA40qkqPXQ7uhlIlKaL7Jwly9HgvcOgnA3vfcr2jFQg7XNlorQFaI5TwS9m7oLqosxtueQlu+SrpsPpAkC/duA==";
         };
+        _XYhCt4ao = {
+            "id" = "XYhCt4ao";
+            "file" = "immersivefixes-1.10.0.jar";
+            "hash" = "sha512-qCdN5RFUfS6n2hDvYzwOZCLtPH3FkCPF7r+cCPhLsNoSPGp59gouRHuaswPHHfJAFnsdm7Gh1C75cC+eEmsVgg==";
+        };
     in {
         "EhWJgdpG" = _EhWJgdpG;
         "avsJloAN" = _avsJloAN;
@@ -68,7 +73,8 @@ let
         "I6VsWqb9" = _I6VsWqb9;
         "OaJlmGHG" = _OaJlmGHG;
         "cKoERECC" = _cKoERECC;
-        "forge-1.20.1" = _cKoERECC;
+        "XYhCt4ao" = _XYhCt4ao;
+        "forge-1.20.1" = _XYhCt4ao;
         "pkg-1.0.0" = _EhWJgdpG;
         "pkg-1.0.1" = _avsJloAN;
         "pkg-1.0.2" = _AiEGyJgq;
@@ -80,7 +86,8 @@ let
         "pkg-1.7.0" = _I6VsWqb9;
         "pkg-1.8.0" = _OaJlmGHG;
         "pkg-1.9.0" = _cKoERECC;
-        "default" = _cKoERECC;
+        "pkg-1.10.0" = _XYhCt4ao;
+        "default" = _XYhCt4ao;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-fixes";

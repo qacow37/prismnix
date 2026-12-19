@@ -51,6 +51,11 @@ let
             "file" = "create_flight_control-neoforge-0.8.5.jar";
             "hash" = "sha512-oFGYZQoimUlKwy+d3G7Ll86uQYArkMhkcWeu6cCnlsE4fu9eHbrtxNe006JUdC70WGZRRTHGyIBff4cmE7gHOg==";
         };
+        _lJTIUFFT = {
+            "id" = "lJTIUFFT";
+            "file" = "create_flight_control-neoforge-0.9.0.jar";
+            "hash" = "sha512-6C+zIkeG7oNS/yD+OZdGlK6l7LLk6et6kcq0K1o7S7v34YNOQSTuUkQko1ETEChpkvk/zyXnrpjLY14mnYHdFQ==";
+        };
     in {
         "4r8WDlOl" = _4r8WDlOl;
         "cNJQOC16" = _cNJQOC16;
@@ -62,7 +67,8 @@ let
         "FSr0O2k8" = _FSr0O2k8;
         "64FUKlgQ" = _64FUKlgQ;
         "7EiOHIDJ" = _7EiOHIDJ;
-        "neoforge-1.21.1" = _7EiOHIDJ;
+        "lJTIUFFT" = _lJTIUFFT;
+        "neoforge-1.21.1" = _lJTIUFFT;
         "neoforge-26.3" = _64FUKlgQ;
         "neoforge-26.2" = _64FUKlgQ;
         "neoforge-26.1.2" = _64FUKlgQ;
@@ -88,7 +94,8 @@ let
         "pkg-0.8.3" = _FSr0O2k8;
         "pkg-0.8.4b" = _64FUKlgQ;
         "pkg-0.8.5" = _7EiOHIDJ;
-        "default" = _7EiOHIDJ;
+        "pkg-0.9.0" = _lJTIUFFT;
+        "default" = _lJTIUFFT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-flight-control";

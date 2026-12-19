@@ -401,6 +401,11 @@ let
             "file" = "transcendingtrident-26.4.0-6.0.jar";
             "hash" = "sha512-/+oA2tRsD1+VGyoHK/tPTa602XAwzBSBuuyX20H+QqVHY5ez03NkhqkxjdFWRKhIv+bMriFs5QFcCS3sERgGXA==";
         };
+        _SWrk6Dkm = {
+            "id" = "SWrk6Dkm";
+            "file" = "transcendingtrident-26.4.1-6.0.jar";
+            "hash" = "sha512-LDfDGUrRZs2FUyZ943L1SrpT9d2PYZC8e/GvDzqmidGDVi+YbvFwplmXgvhNcS8CoiWTnfaDNMZWsPUfzonkqg==";
+        };
     in {
         "bpa58oNb" = _bpa58oNb;
         "3fQbwnjm" = _3fQbwnjm;
@@ -482,6 +487,7 @@ let
         "UkvW1vJi" = _UkvW1vJi;
         "9EmxSEaD" = _9EmxSEaD;
         "AxgAoyuN" = _AxgAoyuN;
+        "SWrk6Dkm" = _SWrk6Dkm;
         "fabric-1.16.5" = _QbuVMcmC;
         "fabric-1.18.2" = _V77WDvZK;
         "fabric-1.19.2" = _7NMtpx47;
@@ -512,6 +518,7 @@ let
         "fabric-26.2" = _MUZWf8Dn;
         "fabric-26.3" = _9EmxSEaD;
         "fabric-26.4" = _AxgAoyuN;
+        "fabric-26.4.1" = _SWrk6Dkm;
         "forge-1.16.5" = _viPFz83g;
         "forge-1.18.2" = _V77WDvZK;
         "forge-1.19.2" = _7NMtpx47;
@@ -540,6 +547,7 @@ let
         "forge-26.2" = _MUZWf8Dn;
         "forge-26.3" = _9EmxSEaD;
         "forge-26.4" = _AxgAoyuN;
+        "forge-26.4.1" = _SWrk6Dkm;
         "quilt-1.18.2" = _V77WDvZK;
         "quilt-1.19.2" = _7NMtpx47;
         "quilt-1.19.3" = _7lp9Mo5N;
@@ -569,6 +577,7 @@ let
         "quilt-26.2" = _MUZWf8Dn;
         "quilt-26.3" = _9EmxSEaD;
         "quilt-26.4" = _AxgAoyuN;
+        "quilt-26.4.1" = _SWrk6Dkm;
         "neoforge-1.20.2" = _493Br27c;
         "neoforge-1.20.1" = _PHJpHO0E;
         "neoforge-1.20.3" = _M8z84mX6;
@@ -593,6 +602,7 @@ let
         "neoforge-26.2" = _MUZWf8Dn;
         "neoforge-26.3" = _9EmxSEaD;
         "neoforge-26.4" = _AxgAoyuN;
+        "neoforge-26.4.1" = _SWrk6Dkm;
         "pkg-1.16.5-2.5-fabric" = _bpa58oNb;
         "pkg-1.18.2-2.5-fabric" = _3fQbwnjm;
         "pkg-1.19.2-2.7-fabric" = _nuoVbtac;
@@ -673,7 +683,8 @@ let
         "pkg-26.1.2-6.0-fabric+forge+neo" = _UkvW1vJi;
         "pkg-26.3.0-6.0-fabric+forge+neo" = _9EmxSEaD;
         "pkg-26.4.0-6.0-fabric+forge+neo" = _AxgAoyuN;
-        "default" = _AxgAoyuN;
+        "pkg-26.4.1-6.0-fabric+forge+neo" = _SWrk6Dkm;
+        "default" = _SWrk6Dkm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "transcending-trident";

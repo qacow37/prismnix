@@ -31,6 +31,16 @@ let
             "file" = "gunsandtargets-1.0.6.1.jar";
             "hash" = "sha512-zGE7X6aSCMWCDQi3DKl3ZU+BV18OkD6kV9MGjLy26N9dTGd7y7VaorOSRoCPxGWlVtZap7i1SJFYocpSoF4aIQ==";
         };
+        _psLkdXm6 = {
+            "id" = "psLkdXm6";
+            "file" = "gunsandtargets-1.0.7.jar";
+            "hash" = "sha512-NFavG7F6E/4QidMgbMaxwQA1k54uEB+jr14WiESD9WBMamrTfsFcXKgMV0TbOS+k1D7pbknqUjHcJThyhryy3Q==";
+        };
+        _bzrPdMbS = {
+            "id" = "bzrPdMbS";
+            "file" = "gunsandtargets-1.0.7.jar";
+            "hash" = "sha512-lmkkfk1iKTasBhi38Ze14rHzpZJW3Slcf0BsNz58i8IJtkwK8bEPoTnhshTsb7fuwn1Nk1YHvhmeLToZGDpGQQ==";
+        };
     in {
         "9nCeYtML" = _9nCeYtML;
         "5PhQFR9Y" = _5PhQFR9Y;
@@ -38,14 +48,18 @@ let
         "FdDDILLi" = _FdDDILLi;
         "itjhGJEn" = _itjhGJEn;
         "V5sMHqKJ" = _V5sMHqKJ;
-        "forge-1.20.1" = _V5sMHqKJ;
+        "psLkdXm6" = _psLkdXm6;
+        "bzrPdMbS" = _bzrPdMbS;
+        "forge-1.20.1" = _bzrPdMbS;
+        "neoforge-1.21.1" = _psLkdXm6;
         "pkg-1.0.0" = _9nCeYtML;
         "pkg-1.0.4" = _5PhQFR9Y;
         "pkg-1.0.5" = _GV2eBMlc;
         "pkg-1.0.5.1" = _FdDDILLi;
         "pkg-1.0.6" = _itjhGJEn;
         "pkg-1.0.6.1" = _V5sMHqKJ;
-        "default" = _V5sMHqKJ;
+        "pkg-1.0.7" = _bzrPdMbS;
+        "default" = _bzrPdMbS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-gunsandtargets";

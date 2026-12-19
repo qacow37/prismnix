@@ -336,6 +336,11 @@ let
             "file" = "moveminecarts-26.4.0-5.0.jar";
             "hash" = "sha512-ySk0OSrT/J7UHQrMquZA6Bj1rm4seNKvrPpOAEUIagqe93z7ua78HE/oDHEQixsvZqPEhMSDW4YsGkWQ+gpF0A==";
         };
+        _J0PPWedr = {
+            "id" = "J0PPWedr";
+            "file" = "moveminecarts-26.4.1-5.0.jar";
+            "hash" = "sha512-lzZKPc4E6HNVuw/Pcq07lx2o5FGtYSit3y0zFWFPavTgSFUnKhJGBft8ICIpFum1c8b7f4TplIA14iyeQnIehg==";
+        };
     in {
         "CUREhpme" = _CUREhpme;
         "HBIfuMW9" = _HBIfuMW9;
@@ -404,6 +409,7 @@ let
         "rabz2637" = _rabz2637;
         "dmgXYgzy" = _dmgXYgzy;
         "2SgoUEpA" = _2SgoUEpA;
+        "J0PPWedr" = _J0PPWedr;
         "forge-1.16.5" = _CUREhpme;
         "forge-1.18.2" = _pXxFOt7P;
         "forge-1.19.2" = _p2I9cmqL;
@@ -432,6 +438,7 @@ let
         "forge-26.2" = _opO4H9bH;
         "forge-26.3" = _dmgXYgzy;
         "forge-26.4" = _2SgoUEpA;
+        "forge-26.4.1" = _J0PPWedr;
         "fabric-1.18.2" = _pXxFOt7P;
         "fabric-1.19.2" = _p2I9cmqL;
         "fabric-1.19.3" = _OeSJcznR;
@@ -461,6 +468,7 @@ let
         "fabric-26.2" = _opO4H9bH;
         "fabric-26.3" = _dmgXYgzy;
         "fabric-26.4" = _2SgoUEpA;
+        "fabric-26.4.1" = _J0PPWedr;
         "quilt-1.18.2" = _pXxFOt7P;
         "quilt-1.19.2" = _p2I9cmqL;
         "quilt-1.19.3" = _OeSJcznR;
@@ -490,6 +498,7 @@ let
         "quilt-26.2" = _opO4H9bH;
         "quilt-26.3" = _dmgXYgzy;
         "quilt-26.4" = _2SgoUEpA;
+        "quilt-26.4.1" = _J0PPWedr;
         "neoforge-1.20.2" = _5lSvMIcx;
         "neoforge-1.20.1" = _7cVio91D;
         "neoforge-1.20.3" = _g7PnUuMK;
@@ -514,6 +523,7 @@ let
         "neoforge-26.2" = _opO4H9bH;
         "neoforge-26.3" = _dmgXYgzy;
         "neoforge-26.4" = _2SgoUEpA;
+        "neoforge-26.4.1" = _J0PPWedr;
         "pkg-1.16.5-1.7-forge" = _CUREhpme;
         "pkg-1.18.2-1.9-forge" = _HBIfuMW9;
         "pkg-1.19.2-2.0-forge" = _3429CIY6;
@@ -580,7 +590,8 @@ let
         "pkg-26.1.2-5.0-fabric+forge+neo" = _rabz2637;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _dmgXYgzy;
         "pkg-26.4.0-5.0-fabric+forge+neo" = _2SgoUEpA;
-        "default" = _2SgoUEpA;
+        "pkg-26.4.1-5.0-fabric+forge+neo" = _J0PPWedr;
+        "default" = _J0PPWedr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "move-minecarts";

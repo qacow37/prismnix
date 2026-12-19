@@ -101,6 +101,11 @@ let
             "file" = "ClearWaterLava-Fabric-26.3.jar";
             "hash" = "sha512-I+VR6gBIZEG+pON50MpUoYTqyyzeVnaO0j1806R1+MPZIUMO7+1SxspmfLZ5N0uh7LKBzvLUhcXaojsGT+nrug==";
         };
+        _vFvKDHwO = {
+            "id" = "vFvKDHwO";
+            "file" = "ClearWaterLava-Fabric-26.4.1.jar";
+            "hash" = "sha512-9o+2bFrZJiU6gXJ5DnycBReU0JFaIa/XnmLwv5D5YlqiqNlsPOZkzzdk5xLve+RLJsK9E7ElcMWbRQ8pv9p7Aw==";
+        };
     in {
         "ubouGeRA" = _ubouGeRA;
         "xgBkzUXP" = _xgBkzUXP;
@@ -122,6 +127,7 @@ let
         "D4XbtWOJ" = _D4XbtWOJ;
         "CfrLhK7U" = _CfrLhK7U;
         "SyWPkDxP" = _SyWPkDxP;
+        "vFvKDHwO" = _vFvKDHwO;
         "fabric-1.21.2" = _ubouGeRA;
         "fabric-1.21.3" = _ubouGeRA;
         "fabric-1.21.4" = _ubouGeRA;
@@ -151,6 +157,7 @@ let
         "fabric-26.1.2" = _D4XbtWOJ;
         "fabric-26.2" = _CfrLhK7U;
         "fabric-26.3" = _SyWPkDxP;
+        "fabric-26.4.1" = _vFvKDHwO;
         "forge-1.21.8" = _tiRI9lvq;
         "forge-1.21.7" = _jvk0UNAO;
         "forge-1.21.6" = _wz0plArl;
@@ -177,7 +184,8 @@ let
         "pkg-26.1.2_Fabric" = _D4XbtWOJ;
         "pkg-26.2_Fabric" = _CfrLhK7U;
         "pkg-26.3_Fabric" = _SyWPkDxP;
-        "default" = _SyWPkDxP;
+        "pkg-26.4.1_Fabric" = _vFvKDHwO;
+        "default" = _vFvKDHwO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clear-waterlavapowdersnow";

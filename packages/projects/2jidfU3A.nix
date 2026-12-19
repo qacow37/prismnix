@@ -291,6 +291,16 @@ let
             "file" = "regs-more-foods-1.5.2+26.3+mod.jar";
             "hash" = "sha512-WZ4jMZIlDPPgNCOrVocl7qA9q8lLHbcDoWwU9fsdfB5xrChIBDfzvt2/K+AY2yLe7eDg+9/NM1RknS8Erba/ww==";
         };
+        _WRKM3xMh = {
+            "id" = "WRKM3xMh";
+            "file" = "Reg's More Foods Datapack v1.5.3+26.3.zip";
+            "hash" = "sha512-yzwxwa8Og7WTT32l9V8cU8to96uc1DCwVmmTKUokgQNp56Ps568WLO23kQgb2Wy2MRaaAPkzn8OjXwKBK94Eow==";
+        };
+        _SDzYTx4X = {
+            "id" = "SDzYTx4X";
+            "file" = "regs-more-foods-1.5.3+26.3+mod.jar";
+            "hash" = "sha512-OEVJT6Ld6xqnXP/EyFX0d554tX0uDIK90xQmbHBijb/BjiJOhXiF9N9Poo9BgJ1jHBSGnnIa8zYOwzx36/nHZQ==";
+        };
     in {
         "UUfCOCwS" = _UUfCOCwS;
         "8mbr3lft" = _8mbr3lft;
@@ -350,6 +360,8 @@ let
         "q2lxipQn" = _q2lxipQn;
         "Ts1r8zla" = _Ts1r8zla;
         "ebuLruaV" = _ebuLruaV;
+        "WRKM3xMh" = _WRKM3xMh;
+        "SDzYTx4X" = _SDzYTx4X;
         "datapack-1.20.5-pre1" = _UUfCOCwS;
         "datapack-1.20.5-pre2" = _8mbr3lft;
         "datapack-1.20.5-pre3" = _Wt7VrG66;
@@ -375,7 +387,7 @@ let
         "datapack-26.1.1" = _Wnvy0q1V;
         "datapack-26.1.2" = _Wnvy0q1V;
         "datapack-26.2" = _lSGas04v;
-        "datapack-26.3" = _Ts1r8zla;
+        "datapack-26.3" = _WRKM3xMh;
         "fabric-24w13a" = _N2iKDBoJ;
         "fabric-1.20.5" = _1iAu8DKe;
         "fabric-1.20.6-rc1" = _1iAu8DKe;
@@ -396,7 +408,7 @@ let
         "fabric-26.1.1" = _yARCH7yx;
         "fabric-26.1.2" = _yARCH7yx;
         "fabric-26.2" = _q2lxipQn;
-        "fabric-26.3" = _ebuLruaV;
+        "fabric-26.3" = _SDzYTx4X;
         "quilt-1.20.5" = _1iAu8DKe;
         "quilt-1.20.6-rc1" = _1iAu8DKe;
         "quilt-1.20.6" = _1iAu8DKe;
@@ -433,7 +445,7 @@ let
         "forge-26.1.1" = _yARCH7yx;
         "forge-26.1.2" = _yARCH7yx;
         "forge-26.2" = _q2lxipQn;
-        "forge-26.3" = _ebuLruaV;
+        "forge-26.3" = _SDzYTx4X;
         "neoforge-1.21" = _VwIuEszQ;
         "neoforge-1.21.1" = _VwIuEszQ;
         "neoforge-1.21.2" = _wRWcWFVO;
@@ -450,7 +462,7 @@ let
         "neoforge-26.1.1" = _yARCH7yx;
         "neoforge-26.1.2" = _yARCH7yx;
         "neoforge-26.2" = _q2lxipQn;
-        "neoforge-26.3" = _ebuLruaV;
+        "neoforge-26.3" = _SDzYTx4X;
         "pkg-1.0.0-alpha" = _UUfCOCwS;
         "pkg-1.0.0-beta" = _8mbr3lft;
         "pkg-1.1.0-beta" = _Wt7VrG66;
@@ -509,7 +521,9 @@ let
         "pkg-1.5.1+26.2+mod" = _q2lxipQn;
         "pkg-1.5.2+26.3" = _Ts1r8zla;
         "pkg-1.5.2+26.3+mod" = _ebuLruaV;
-        "default" = _ebuLruaV;
+        "pkg-1.5.3+26.3" = _WRKM3xMh;
+        "pkg-1.5.3+26.3+mod" = _SDzYTx4X;
+        "default" = _SDzYTx4X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reg-more-foods";

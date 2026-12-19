@@ -336,6 +336,11 @@ let
             "file" = "topper-fabric-4.8.0.jar";
             "hash" = "sha512-UGcqiyCRSQNCdD8OYmgJ9MfhFF3cITpha1MjFsMXyk5H+bdn0WZOnkjizj1Omazw/9g1d+wTL06NHF/ISoCkww==";
         };
+        _y7BiZSM9 = {
+            "id" = "y7BiZSM9";
+            "file" = "topper-fabric-4.8.1.jar";
+            "hash" = "sha512-uEUf7UaUXgdDb8YQ+QUV8de4Me9AeBXpzpp1XoHuLLF6p9m2U7PJyvPi3KEUZlz7SMLJO6rWEsowwLDQf9fg8A==";
+        };
     in {
         "HHsdQV7C" = _HHsdQV7C;
         "DWkdw7n9" = _DWkdw7n9;
@@ -404,6 +409,7 @@ let
         "HTRMw9Sq" = _HTRMw9Sq;
         "4e0mGtzd" = _4e0mGtzd;
         "IUJ55mcz" = _IUJ55mcz;
+        "y7BiZSM9" = _y7BiZSM9;
         "bukkit-1.8" = _maqOJreU;
         "bukkit-1.8.1" = _maqOJreU;
         "bukkit-1.8.2" = _maqOJreU;
@@ -779,12 +785,14 @@ let
         "fabric-1.21.8" = _Tx1QunSG;
         "fabric-1.21.9" = _XCHWytTq;
         "fabric-1.21.10" = _XCHWytTq;
-        "fabric-1.21.11" = _IUJ55mcz;
-        "fabric-26.1" = _IUJ55mcz;
-        "fabric-26.1.1" = _IUJ55mcz;
-        "fabric-26.1.2" = _IUJ55mcz;
-        "fabric-26.2" = _IUJ55mcz;
-        "fabric-26.3" = _IUJ55mcz;
+        "fabric-1.21.11" = _y7BiZSM9;
+        "fabric-26.1" = _y7BiZSM9;
+        "fabric-26.1.1" = _y7BiZSM9;
+        "fabric-26.1.2" = _y7BiZSM9;
+        "fabric-26.2" = _y7BiZSM9;
+        "fabric-26.3" = _y7BiZSM9;
+        "fabric-26.4" = _y7BiZSM9;
+        "fabric-26.4.1" = _y7BiZSM9;
         "pkg-2.5.0" = _HHsdQV7C;
         "pkg-2.5.1" = _DWkdw7n9;
         "pkg-2.5.2" = _kA0Tziay;
@@ -827,7 +835,8 @@ let
         "pkg-4.7.1" = _UJOIaLm2;
         "pkg-4.7.2" = _4e0mGtzd;
         "pkg-4.8.0" = _IUJ55mcz;
-        "default" = _IUJ55mcz;
+        "pkg-4.8.1" = _y7BiZSM9;
+        "default" = _y7BiZSM9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "topper-lb";

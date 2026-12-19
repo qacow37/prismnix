@@ -41,6 +41,11 @@ let
             "file" = "forest-villages-1.0.jar";
             "hash" = "sha512-dgNqyM8W3HZli4BRg/eMq6vrxOOAFEsBQ+Ny1ZGWKEFBMGvSOPOt0Oihm8gO6eYjMwEva/tXJ/pE0NMx7TK4Lw==";
         };
+        _WJ0pwwcA = {
+            "id" = "WJ0pwwcA";
+            "file" = "forest-villages-1.0.jar";
+            "hash" = "sha512-D3NwIozsDvgk0Hy9kqTIvmJu44yoVWfTsoIN76rzufI2BtHJBW3uDw7xENOeP91KsyNCdj2y+0k41urrNAxaNw==";
+        };
     in {
         "G1JvjnU6" = _G1JvjnU6;
         "XMC8gm9E" = _XMC8gm9E;
@@ -50,6 +55,7 @@ let
         "M2kFq76x" = _M2kFq76x;
         "u6VtD659" = _u6VtD659;
         "A6QSCVXY" = _A6QSCVXY;
+        "WJ0pwwcA" = _WJ0pwwcA;
         "datapack-1.18.2" = _G1JvjnU6;
         "datapack-1.19" = _G1JvjnU6;
         "datapack-1.19.1" = _G1JvjnU6;
@@ -108,8 +114,9 @@ let
         "fabric-26.1" = _AQ0NTQDi;
         "fabric-26.1.1" = _AQ0NTQDi;
         "fabric-26.1.2" = _AQ0NTQDi;
-        "fabric-26.3" = _A6QSCVXY;
-        "fabric-26.4" = _A6QSCVXY;
+        "fabric-26.3" = _WJ0pwwcA;
+        "fabric-26.4" = _WJ0pwwcA;
+        "fabric-26.4.1" = _WJ0pwwcA;
         "forge-1.18.2" = _AQ0NTQDi;
         "forge-1.19" = _AQ0NTQDi;
         "forge-1.19.1" = _AQ0NTQDi;
@@ -138,8 +145,9 @@ let
         "forge-26.1" = _AQ0NTQDi;
         "forge-26.1.1" = _AQ0NTQDi;
         "forge-26.1.2" = _AQ0NTQDi;
-        "forge-26.3" = _A6QSCVXY;
-        "forge-26.4" = _A6QSCVXY;
+        "forge-26.3" = _WJ0pwwcA;
+        "forge-26.4" = _WJ0pwwcA;
+        "forge-26.4.1" = _WJ0pwwcA;
         "neoforge-1.18.2" = _AQ0NTQDi;
         "neoforge-1.19" = _AQ0NTQDi;
         "neoforge-1.19.1" = _AQ0NTQDi;
@@ -168,8 +176,9 @@ let
         "neoforge-26.1" = _AQ0NTQDi;
         "neoforge-26.1.1" = _AQ0NTQDi;
         "neoforge-26.1.2" = _AQ0NTQDi;
-        "neoforge-26.3" = _A6QSCVXY;
-        "neoforge-26.4" = _A6QSCVXY;
+        "neoforge-26.3" = _WJ0pwwcA;
+        "neoforge-26.4" = _WJ0pwwcA;
+        "neoforge-26.4.1" = _WJ0pwwcA;
         "quilt-1.18.2" = _AQ0NTQDi;
         "quilt-1.19" = _AQ0NTQDi;
         "quilt-1.19.1" = _AQ0NTQDi;
@@ -198,11 +207,12 @@ let
         "quilt-26.1" = _AQ0NTQDi;
         "quilt-26.1.1" = _AQ0NTQDi;
         "quilt-26.1.2" = _AQ0NTQDi;
-        "quilt-26.3" = _A6QSCVXY;
-        "quilt-26.4" = _A6QSCVXY;
+        "quilt-26.3" = _WJ0pwwcA;
+        "quilt-26.4" = _WJ0pwwcA;
+        "quilt-26.4.1" = _WJ0pwwcA;
         "pkg-1.0" = _M2kFq76x;
-        "pkg-1.0+mod" = _A6QSCVXY;
-        "default" = _A6QSCVXY;
+        "pkg-1.0+mod" = _WJ0pwwcA;
+        "default" = _WJ0pwwcA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forest-villages";

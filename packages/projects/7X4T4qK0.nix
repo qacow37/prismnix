@@ -2691,6 +2691,11 @@ let
             "file" = "angelblock-26.4-3.15.2-beta.jar";
             "hash" = "sha512-iUrfbqtsDdJRGJb19laVUCl+CKnJJClR4of70mM8qdjV5xSZCrzp2w2H3EwKWtLNmcQH8kWfUSB3XcWAWsR36w==";
         };
+        _hRRLqAzS = {
+            "id" = "hRRLqAzS";
+            "file" = "angelblock-26.4.1-3.15.2-beta.jar";
+            "hash" = "sha512-Eet9V6V6dI1/AvGXGgU+vhiSTh6zXkr0GUwmqYN4iSSl+g3CV/oBV0DbaSrEKrHMX9OwZxwtRai9Ar+eqoO8ig==";
+        };
     in {
         "XU4vhKxb" = _XU4vhKxb;
         "24sZAWEc" = _24sZAWEc;
@@ -3230,6 +3235,7 @@ let
         "fNVXI2Pi" = _fNVXI2Pi;
         "kO17YPrK" = _kO17YPrK;
         "uhyrHFff" = _uhyrHFff;
+        "hRRLqAzS" = _hRRLqAzS;
         "neoforge-1.21.4" = _GRCbjnPr;
         "neoforge-1.21.5" = _tK0BTyBs;
         "neoforge-1.21.1" = _lnVygLA8;
@@ -3245,7 +3251,8 @@ let
         "neoforge-26.1.2" = _kXirNu4Q;
         "neoforge-26.2" = _fNVXI2Pi;
         "neoforge-26.3" = _kO17YPrK;
-        "neoforge-26.4" = _uhyrHFff;
+        "neoforge-26.4" = _hRRLqAzS;
+        "neoforge-26.4.1" = _hRRLqAzS;
         "pkg-1.21.4-1.1.5" = _XU4vhKxb;
         "pkg-1.21.5-1.0.3-beta" = _24sZAWEc;
         "pkg-1.21.4-1.1.6" = _zSyCrZtf;
@@ -3784,7 +3791,8 @@ let
         "pkg-26.2-3.15.2" = _fNVXI2Pi;
         "pkg-26.3-3.15.2" = _kO17YPrK;
         "pkg-26.4-3.15.2-beta" = _uhyrHFff;
-        "default" = _uhyrHFff;
+        "pkg-26.4.1-3.15.2-beta" = _hRRLqAzS;
+        "default" = _hRRLqAzS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "angel-block-mod";

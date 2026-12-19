@@ -121,6 +121,11 @@ let
             "file" = "ArdaPaths-1.5.5.jar";
             "hash" = "sha512-zbHCWXfhjRqbd01H1BJ9F7muYVxHsAK28TE+y1vAls1yyy56gzMBjtmOT8FTt3mNBB/cHcyonXdZynsO9hl18A==";
         };
+        _VZTDK4pJ = {
+            "id" = "VZTDK4pJ";
+            "file" = "ArdaPaths-1.5.7.jar";
+            "hash" = "sha512-5kwQjyQ6cDlv4vmEOYJcxUB7S2BMazlpf0xyZGsrKpa4U9nuwh4/YglCSczjWp18vt13WAqt/REaRQooWpeo5g==";
+        };
     in {
         "kxenPwCL" = _kxenPwCL;
         "Rdx0rfoQ" = _Rdx0rfoQ;
@@ -146,8 +151,9 @@ let
         "caltBQOQ" = _caltBQOQ;
         "cHgYfP1W" = _cHgYfP1W;
         "cVxOBxu2" = _cVxOBxu2;
+        "VZTDK4pJ" = _VZTDK4pJ;
         "fabric-1.19.2" = _HEdvo8N2;
-        "fabric-1.20.1" = _cVxOBxu2;
+        "fabric-1.20.1" = _VZTDK4pJ;
         "fabric-1.21.1" = _UnyZXSgr;
         "fabric-26.1.2" = _cHgYfP1W;
         "fabric-26.2" = _cHgYfP1W;
@@ -176,7 +182,8 @@ let
         "pkg-1.5.4" = _caltBQOQ;
         "pkg-1.5.4+mc.26.1.2" = _cHgYfP1W;
         "pkg-1.5.5" = _cVxOBxu2;
-        "default" = _cVxOBxu2;
+        "pkg-1.5.7" = _VZTDK4pJ;
+        "default" = _VZTDK4pJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arda-paths";

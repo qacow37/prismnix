@@ -196,6 +196,11 @@ let
             "file" = "globalnarrationtoggle-26.4.0-1.5.jar";
             "hash" = "sha512-9Ljo0NPzH3zWNq78feHoEAKdTMS6A+qbqzAwAkhAbrQHa3jgGmLkU7QJmpefm2v2hwGy6uWrGkk4Xlex7XEeag==";
         };
+        _LwFEtkvi = {
+            "id" = "LwFEtkvi";
+            "file" = "globalnarrationtoggle-26.4.1-1.5.jar";
+            "hash" = "sha512-6KHoazOVc/419y8lMyWSzgcmwZSvAJuOXcfB8KhqpvrLcF/j7+SGTQuX9czO14eCWGNJlNsvejLTdH6bwjVCfA==";
+        };
     in {
         "PaHhf5jm" = _PaHhf5jm;
         "MHBLIKMB" = _MHBLIKMB;
@@ -236,6 +241,7 @@ let
         "Nyjou2o1" = _Nyjou2o1;
         "G9uPA0YE" = _G9uPA0YE;
         "p0t0R2Yi" = _p0t0R2Yi;
+        "LwFEtkvi" = _LwFEtkvi;
         "fabric-1.20.1" = _MHYIBPaa;
         "fabric-1.20.2" = _U666WiuH;
         "fabric-1.20.4" = _91NGEFiJ;
@@ -259,6 +265,7 @@ let
         "fabric-26.2" = _7x2Spd4c;
         "fabric-26.3" = _Nyjou2o1;
         "fabric-26.4" = _p0t0R2Yi;
+        "fabric-26.4.1" = _LwFEtkvi;
         "forge-1.20.1" = _MHYIBPaa;
         "forge-1.20.2" = _U666WiuH;
         "forge-1.20.4" = _91NGEFiJ;
@@ -280,6 +287,7 @@ let
         "forge-26.2" = _7x2Spd4c;
         "forge-26.3" = _Nyjou2o1;
         "forge-26.4" = _p0t0R2Yi;
+        "forge-26.4.1" = _LwFEtkvi;
         "neoforge-1.20.1" = _MHYIBPaa;
         "neoforge-1.20.2" = _U666WiuH;
         "neoforge-1.20.4" = _91NGEFiJ;
@@ -303,6 +311,7 @@ let
         "neoforge-26.2" = _7x2Spd4c;
         "neoforge-26.3" = _Nyjou2o1;
         "neoforge-26.4" = _p0t0R2Yi;
+        "neoforge-26.4.1" = _LwFEtkvi;
         "quilt-1.20.1" = _MHYIBPaa;
         "quilt-1.20.2" = _U666WiuH;
         "quilt-1.20.4" = _91NGEFiJ;
@@ -326,6 +335,7 @@ let
         "quilt-26.2" = _7x2Spd4c;
         "quilt-26.3" = _Nyjou2o1;
         "quilt-26.4" = _p0t0R2Yi;
+        "quilt-26.4.1" = _LwFEtkvi;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _PaHhf5jm;
         "pkg-1.20.2-1.0-fabric+forge+neo" = _MHBLIKMB;
         "pkg-1.20.4-1.0-fabric+forge+neo" = _TuziwefC;
@@ -365,7 +375,8 @@ let
         "pkg-26.3.0-1.5-fabric+forge+neo" = _Nyjou2o1;
         "pkg-26.1.2-1.5-fabric+forge+neo" = _G9uPA0YE;
         "pkg-26.4.0-1.5-fabric+forge+neo" = _p0t0R2Yi;
-        "default" = _p0t0R2Yi;
+        "pkg-26.4.1-1.5-fabric+forge+neo" = _LwFEtkvi;
+        "default" = _LwFEtkvi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "global-narration-toggle";

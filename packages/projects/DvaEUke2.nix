@@ -221,6 +221,21 @@ let
             "file" = "MCT-ImmersiveTechnology-1.21.1-3.0.0-b1520-alpha.jar";
             "hash" = "sha512-do+mzGWGbhHb8pSH0a3PM6jxaqhTvWoQKJIU3u+gLe03sZmL02vfcRWmHwFqGl3sbO2il0mOkoZEOgXMwXWXWA==";
         };
+        _Kt2aog8H = {
+            "id" = "Kt2aog8H";
+            "file" = "MCT-ImmersiveTechnology-1.12.2-1.11.220-release.jar";
+            "hash" = "sha512-Fj3btfTmJC6FmrtG7Xymx0VIYr4ak6fVzWj9VR0rDD05iINIpe1or+PLnZrP4sQys1PaaAhWFNzCsiu48Fyk+Q==";
+        };
+        _3Rcd8yxS = {
+            "id" = "3Rcd8yxS";
+            "file" = "MCT-ImmersiveTechnology-1.20.1-2.1.0-b7462-release.jar";
+            "hash" = "sha512-krERKXrVeuk3vxnbDK471gqdPHX/3cXFp8VetXMM48U+vggqr5JMB0vUrYeuorf1XmZFvtbywju6aQKrOrNodA==";
+        };
+        _i95P3KGh = {
+            "id" = "i95P3KGh";
+            "file" = "MCT-ImmersiveTechnology-1.21.1-3.0.0-b1527-alpha.jar";
+            "hash" = "sha512-ybTVX05sbG6Puhu0BmPP65ApC3+RN9W+9Xf8hPoYAdJGdBp0YpdNEVo/kDZeJ0jAp+1IywN/jQhQzw9sr+f+QA==";
+        };
     in {
         "tXe5H98I" = _tXe5H98I;
         "kgarTyrA" = _kgarTyrA;
@@ -266,9 +281,12 @@ let
         "TLXw2uee" = _TLXw2uee;
         "YdLOk1oE" = _YdLOk1oE;
         "NmVBn0kb" = _NmVBn0kb;
-        "forge-1.12.2" = _TLXw2uee;
-        "forge-1.20.1" = _YdLOk1oE;
-        "neoforge-1.21.1" = _NmVBn0kb;
+        "Kt2aog8H" = _Kt2aog8H;
+        "3Rcd8yxS" = _3Rcd8yxS;
+        "i95P3KGh" = _i95P3KGh;
+        "forge-1.12.2" = _Kt2aog8H;
+        "forge-1.20.1" = _3Rcd8yxS;
+        "neoforge-1.21.1" = _i95P3KGh;
         "pkg-1.8.94-release" = _tXe5H98I;
         "pkg-1.9.102-release" = _kgarTyrA;
         "pkg-2.0.1-b3911-beta" = _gOHmYHjA;
@@ -313,7 +331,10 @@ let
         "pkg-1.11.219-release" = _TLXw2uee;
         "pkg-2.1.0-b7457-release" = _YdLOk1oE;
         "pkg-3.0.0-b1520-alpha" = _NmVBn0kb;
-        "default" = _NmVBn0kb;
+        "pkg-1.11.220-release" = _Kt2aog8H;
+        "pkg-2.1.0-b7462-release" = _3Rcd8yxS;
+        "pkg-3.0.0-b1527-alpha" = _i95P3KGh;
+        "default" = _i95P3KGh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mct-immersive-technology";

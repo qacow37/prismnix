@@ -41,6 +41,11 @@ let
             "file" = "oblivion-1.1.3.jar";
             "hash" = "sha512-wOQQGXPSYxYWiwQRy9pjVDmDf6ujUK+mZs2OnxXUQLJiesEQuen5E1DaSwDbdSGjQ4gfTI99rhG0XJvfGgLjPg==";
         };
+        _hUz6TpZo = {
+            "id" = "hUz6TpZo";
+            "file" = "oblivion-1.1.4.jar";
+            "hash" = "sha512-Ni+U4wtNejzDl6Q715k6Lp/GqXN1P3n3V+LZck0BonncET9Amsxuse7syd1bB2HrVBtXBzniIorPunjcpVmBjw==";
+        };
     in {
         "Sh46wrYM" = _Sh46wrYM;
         "zT47qdic" = _zT47qdic;
@@ -50,7 +55,8 @@ let
         "cpvjShBH" = _cpvjShBH;
         "dqcC9hBx" = _dqcC9hBx;
         "dOWhOzhx" = _dOWhOzhx;
-        "fabric-1.21.1" = _dOWhOzhx;
+        "hUz6TpZo" = _hUz6TpZo;
+        "fabric-1.21.1" = _hUz6TpZo;
         "pkg-1.0.0" = _Sh46wrYM;
         "pkg-1.0.1+1.21.1" = _zT47qdic;
         "pkg-1.0.2+1.21.1" = _wEJi9yOr;
@@ -59,7 +65,8 @@ let
         "pkg-1.1.1+1.21.1" = _cpvjShBH;
         "pkg-1.1.2+1.21.1" = _dqcC9hBx;
         "pkg-1.1.3+1.21.1" = _dOWhOzhx;
-        "default" = _dOWhOzhx;
+        "pkg-1.1.4+1.21.1" = _hUz6TpZo;
+        "default" = _hUz6TpZo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "oblivion";

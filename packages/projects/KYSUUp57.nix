@@ -286,6 +286,11 @@ let
             "file" = "persistentinventorysearch-26.4.0-3.0.jar";
             "hash" = "sha512-gz71x0VECpu2C1eb97TLNszlfaCT/8b6kuF4TJ/UVQRAWrBLvKFwq1rAgiXjOUGonu8E5ZdFZrIcC58H1M+RCw==";
         };
+        _M2sRxd3x = {
+            "id" = "M2sRxd3x";
+            "file" = "persistentinventorysearch-26.4.1-3.0.jar";
+            "hash" = "sha512-Zb6AnnkJDZVQSUBcLpDl69/rvVXbMQmmiqXaFDND4cHoGKROGZmT857EwG+feJRTiap0FO0RRWrqQEjB2vqMNg==";
+        };
     in {
         "Rkw6SbPd" = _Rkw6SbPd;
         "ov3D4KLo" = _ov3D4KLo;
@@ -344,6 +349,7 @@ let
         "jEc3H16Q" = _jEc3H16Q;
         "64mUgD1n" = _64mUgD1n;
         "N2dmdLWF" = _N2dmdLWF;
+        "M2sRxd3x" = _M2sRxd3x;
         "fabric-1.18.2" = _gxj6B3m3;
         "fabric-1.19.2" = _SOPsabwC;
         "fabric-1.19.4" = _HpORgTLN;
@@ -371,6 +377,7 @@ let
         "fabric-26.2" = _4DbWWk5B;
         "fabric-26.3" = _64mUgD1n;
         "fabric-26.4" = _N2dmdLWF;
+        "fabric-26.4.1" = _M2sRxd3x;
         "forge-1.18.2" = _gxj6B3m3;
         "forge-1.19.2" = _SOPsabwC;
         "forge-1.19.4" = _HpORgTLN;
@@ -396,6 +403,7 @@ let
         "forge-26.2" = _4DbWWk5B;
         "forge-26.3" = _64mUgD1n;
         "forge-26.4" = _N2dmdLWF;
+        "forge-26.4.1" = _M2sRxd3x;
         "quilt-1.18.2" = _gxj6B3m3;
         "quilt-1.19.2" = _SOPsabwC;
         "quilt-1.19.4" = _HpORgTLN;
@@ -423,6 +431,7 @@ let
         "quilt-26.2" = _4DbWWk5B;
         "quilt-26.3" = _64mUgD1n;
         "quilt-26.4" = _N2dmdLWF;
+        "quilt-26.4.1" = _M2sRxd3x;
         "neoforge-1.20.2" = _LKwBWVNm;
         "neoforge-1.20.1" = _iPhS3DNa;
         "neoforge-1.20.3" = _fhfr3nPO;
@@ -447,6 +456,7 @@ let
         "neoforge-26.2" = _4DbWWk5B;
         "neoforge-26.3" = _64mUgD1n;
         "neoforge-26.4" = _N2dmdLWF;
+        "neoforge-26.4.1" = _M2sRxd3x;
         "pkg-1.18.2-1.0-forge+fabric" = _Rkw6SbPd;
         "pkg-1.19.2-1.0-forge+fabric" = _ov3D4KLo;
         "pkg-1.19.4-1.0-forge+fabric" = _HpORgTLN;
@@ -504,7 +514,8 @@ let
         "pkg-26.1.2-3.0-fabric+forge+neo" = _jEc3H16Q;
         "pkg-26.3.0-3.0-fabric+forge+neo" = _64mUgD1n;
         "pkg-26.4.0-3.0-fabric+forge+neo" = _N2dmdLWF;
-        "default" = _N2dmdLWF;
+        "pkg-26.4.1-3.0-fabric+forge+neo" = _M2sRxd3x;
+        "default" = _M2sRxd3x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "persistent-inventory-search";

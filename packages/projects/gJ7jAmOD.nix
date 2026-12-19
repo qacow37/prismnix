@@ -46,6 +46,11 @@ let
             "file" = "AlwaysSnow-1.0.5.jar";
             "hash" = "sha512-OxNSd5IVIRcD2C0/mY6zp6JT7h9hOLUum8YMoOKygZEb7l1yMFwY80ZJueYy8ruPFzhFgm7USN/e1rX7abTP1Q==";
         };
+        _wu4KZAy8 = {
+            "id" = "wu4KZAy8";
+            "file" = "AlwaysSnow-1.0.5.jar";
+            "hash" = "sha512-DjZjAJaNAfxskDz1QWOBKWOoNbd8OGwxRfsunDoYXO12yf3KC12d89/K8ZVBTQDuH40f7+Eikd3RBhSVuMRCfw==";
+        };
     in {
         "obqRCfOf" = _obqRCfOf;
         "C4IX9XFL" = _C4IX9XFL;
@@ -56,6 +61,7 @@ let
         "BrOeJqN2" = _BrOeJqN2;
         "RZ17pdLU" = _RZ17pdLU;
         "RnYHlScR" = _RnYHlScR;
+        "wu4KZAy8" = _wu4KZAy8;
         "fabric-1.20" = _obqRCfOf;
         "fabric-1.20.1" = _obqRCfOf;
         "fabric-1.20.2" = _obqRCfOf;
@@ -75,6 +81,8 @@ let
         "fabric-26.1.2" = _BrOeJqN2;
         "fabric-26.2" = _BrOeJqN2;
         "fabric-26.3" = _RnYHlScR;
+        "fabric-26.4.1" = _wu4KZAy8;
+        "fabric-26.4" = _wu4KZAy8;
         "quilt-1.20" = _obqRCfOf;
         "quilt-1.20.1" = _obqRCfOf;
         "quilt-1.20.2" = _obqRCfOf;
@@ -94,12 +102,14 @@ let
         "quilt-26.1.2" = _BrOeJqN2;
         "quilt-26.2" = _BrOeJqN2;
         "quilt-26.3" = _RZ17pdLU;
+        "quilt-26.4.1" = _wu4KZAy8;
+        "quilt-26.4" = _wu4KZAy8;
         "pkg-1.0.0" = _obqRCfOf;
         "pkg-1.0.2" = _OGGmfKBn;
         "pkg-1.0.3" = _BrOeJqN2;
         "pkg-1.0.4" = _RZ17pdLU;
-        "pkg-1.0.5" = _RnYHlScR;
-        "default" = _RnYHlScR;
+        "pkg-1.0.5" = _wu4KZAy8;
+        "default" = _wu4KZAy8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "always-snow";

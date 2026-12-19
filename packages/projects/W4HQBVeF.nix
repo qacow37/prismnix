@@ -416,6 +416,16 @@ let
             "file" = "nilcord-2.4.2.2+1.7.10+forge.jar";
             "hash" = "sha512-kFq+uItoON8Irwkvf2dr18zyiVWGhQyFgVeD+08HyOhjdPFyirKqDarBSgcFiwZFbcwfd9JAopL0ZXbBbfv9Lg==";
         };
+        _Pylm6TFR = {
+            "id" = "Pylm6TFR";
+            "file" = "nilcord-5.1+26.4+fabric.jar";
+            "hash" = "sha512-c9vruTCbaTYGnAB3JT0uW/lxL0Rur3xE3gK3IHo80Bd+/TgbEldESPTEhpnOiBVP1RgH4U92mCgo6XW38cDc9A==";
+        };
+        _1XnwER5L = {
+            "id" = "1XnwER5L";
+            "file" = "nilcord-5.1+26.4+neoforge.jar";
+            "hash" = "sha512-AKe5Gh3IheJUgCtaA0VlVWZozdoAkJocchYRjr3oWUBd+A5i01X6vZls4cOoaySJSWv+UDAXvahjd6hmF2g3pQ==";
+        };
     in {
         "g84ZLvmX" = _g84ZLvmX;
         "v3nDei0T" = _v3nDei0T;
@@ -500,6 +510,8 @@ let
         "umQm1moG" = _umQm1moG;
         "5KyWt2G8" = _5KyWt2G8;
         "pdLX8dx0" = _pdLX8dx0;
+        "Pylm6TFR" = _Pylm6TFR;
+        "1XnwER5L" = _1XnwER5L;
         "nilloader-1.4.7" = _lbat4KVA;
         "forge-1.7.10" = _pdLX8dx0;
         "forge-1.12.2" = _hZDnOp0r;
@@ -524,6 +536,8 @@ let
         "fabric-26.1.2" = _FTDuqMzn;
         "fabric-26.2" = _ofD6N4uU;
         "fabric-26.3" = _umQm1moG;
+        "fabric-26.4.1" = _Pylm6TFR;
+        "fabric-26.4" = _Pylm6TFR;
         "quilt-1.20" = _lLOOIpLC;
         "quilt-1.20.1" = _lLOOIpLC;
         "quilt-1.20.3" = _NYVZBfw1;
@@ -537,6 +551,8 @@ let
         "neoforge-26.1.1" = _eEqORsei;
         "neoforge-26.1.2" = _eEqORsei;
         "neoforge-26.2" = _2An2Emia;
+        "neoforge-26.4.1" = _1XnwER5L;
+        "neoforge-26.4" = _1XnwER5L;
         "pkg-2.1.0+1.4.7+nilloader" = _g84ZLvmX;
         "pkg-2.1.4+1.7.10+forge" = _v3nDei0T;
         "pkg-2.1.0+1.20.1+fabric" = _49wkHxGu;
@@ -620,7 +636,9 @@ let
         "pkg-5.1+26.3+fabric" = _umQm1moG;
         "pkg-5.1+1.21+fabric" = _5KyWt2G8;
         "pkg-2.4.2.2+1.7.10+forge" = _pdLX8dx0;
-        "default" = _pdLX8dx0;
+        "pkg-5.1+26.4+fabric" = _Pylm6TFR;
+        "pkg-5.1+26.4+neoforge" = _1XnwER5L;
+        "default" = _1XnwER5L;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nilcord";

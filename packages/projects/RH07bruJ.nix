@@ -316,6 +316,11 @@ let
             "file" = "alwaysawitherskull-26.4.0-3.7.jar";
             "hash" = "sha512-QRqh9zvCaMC46LTlxWlPP5crPOjnle9tdjJzi648524VgO9fsWJ1kSaERlUgznYj65jpAUZEy9sqkstyzi2yVw==";
         };
+        _H9DfCVr1 = {
+            "id" = "H9DfCVr1";
+            "file" = "alwaysawitherskull-26.4.1-3.7.jar";
+            "hash" = "sha512-UKSiQ2XWZMIlqzYb71SHRzcp8h9WS4Qgkp6EDHP1SEMmRvuG5blxgQWBC/WAwsZBKRQ/Xz897WGx6cu30lADmw==";
+        };
     in {
         "Ih9djoRd" = _Ih9djoRd;
         "GRgtnAj0" = _GRgtnAj0;
@@ -380,6 +385,7 @@ let
         "evLeKptG" = _evLeKptG;
         "x3CNaVyf" = _x3CNaVyf;
         "ICMAz1jZ" = _ICMAz1jZ;
+        "H9DfCVr1" = _H9DfCVr1;
         "fabric-1.16.5" = _jh4qR3xt;
         "fabric-1.18.2" = _Hv2qOJHQ;
         "fabric-1.19.2" = _xTugRJ4q;
@@ -410,6 +416,7 @@ let
         "fabric-26.2" = _f5Z8dAkF;
         "fabric-26.3" = _evLeKptG;
         "fabric-26.4" = _ICMAz1jZ;
+        "fabric-26.4.1" = _H9DfCVr1;
         "forge-1.16.5" = _aLa8UuEN;
         "forge-1.18.2" = _Hv2qOJHQ;
         "forge-1.19.2" = _xTugRJ4q;
@@ -438,6 +445,7 @@ let
         "forge-26.2" = _f5Z8dAkF;
         "forge-26.3" = _evLeKptG;
         "forge-26.4" = _ICMAz1jZ;
+        "forge-26.4.1" = _H9DfCVr1;
         "quilt-1.18.2" = _Hv2qOJHQ;
         "quilt-1.19.2" = _xTugRJ4q;
         "quilt-1.19.3" = _Wt1z7Tws;
@@ -467,6 +475,7 @@ let
         "quilt-26.2" = _f5Z8dAkF;
         "quilt-26.3" = _evLeKptG;
         "quilt-26.4" = _ICMAz1jZ;
+        "quilt-26.4.1" = _H9DfCVr1;
         "neoforge-1.20.2" = _ZVjpIAp0;
         "neoforge-1.20.1" = _JkdSDBgk;
         "neoforge-1.20.3" = _pobIeJRB;
@@ -491,6 +500,7 @@ let
         "neoforge-26.2" = _f5Z8dAkF;
         "neoforge-26.3" = _evLeKptG;
         "neoforge-26.4" = _ICMAz1jZ;
+        "neoforge-26.4.1" = _H9DfCVr1;
         "pkg-1.16.5-1.8-fabric" = _Ih9djoRd;
         "pkg-1.18.2-1.8-fabric" = _GRgtnAj0;
         "pkg-1.19.2-1.9-fabric" = _m1nKEU1d;
@@ -554,7 +564,8 @@ let
         "pkg-26.3.0-3.7-fabric+forge+neo" = _evLeKptG;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _x3CNaVyf;
         "pkg-26.4.0-3.7-fabric+forge+neo" = _ICMAz1jZ;
-        "default" = _ICMAz1jZ;
+        "pkg-26.4.1-3.7-fabric+forge+neo" = _H9DfCVr1;
+        "default" = _H9DfCVr1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "always-a-wither-skull";

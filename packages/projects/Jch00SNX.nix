@@ -321,6 +321,11 @@ let
             "file" = "surfacemushrooms-26.4.0-3.8.jar";
             "hash" = "sha512-RrxNZVMnykhz2WdmLZr76TxrC6QsMR+x0HXvY75WF64InQoSLSOuWeJi1f/uk1iYpd8jSf7R8okN61IGj/PUaw==";
         };
+        _idQv15or = {
+            "id" = "idQv15or";
+            "file" = "surfacemushrooms-26.4.1-3.8.jar";
+            "hash" = "sha512-PYWG24cwk/D35KlN7fquUMK0hqZSo1P54DM9m7y9DnQb3rLYHfkIxPYEmYGZSrmQwzEtUuEfVf/uMh1LsZ60+g==";
+        };
     in {
         "I8mpMZZ5" = _I8mpMZZ5;
         "3ZAvortp" = _3ZAvortp;
@@ -386,6 +391,7 @@ let
         "omw7ecIS" = _omw7ecIS;
         "eivWMLfH" = _eivWMLfH;
         "bD276Iiw" = _bD276Iiw;
+        "idQv15or" = _idQv15or;
         "fabric-1.16.5" = _jcWBOcRy;
         "fabric-1.18.2" = _naIWWATL;
         "fabric-1.19.2" = _xXoFyZ3c;
@@ -416,6 +422,7 @@ let
         "fabric-26.2" = _5iN5NJea;
         "fabric-26.3" = _omw7ecIS;
         "fabric-26.4" = _bD276Iiw;
+        "fabric-26.4.1" = _idQv15or;
         "forge-1.16.5" = _8l6S3I3G;
         "forge-1.18.2" = _naIWWATL;
         "forge-1.19.2" = _xXoFyZ3c;
@@ -444,6 +451,7 @@ let
         "forge-26.2" = _5iN5NJea;
         "forge-26.3" = _omw7ecIS;
         "forge-26.4" = _bD276Iiw;
+        "forge-26.4.1" = _idQv15or;
         "quilt-1.18.2" = _naIWWATL;
         "quilt-1.19.2" = _xXoFyZ3c;
         "quilt-1.19.3" = _219pDHra;
@@ -473,6 +481,7 @@ let
         "quilt-26.2" = _5iN5NJea;
         "quilt-26.3" = _omw7ecIS;
         "quilt-26.4" = _bD276Iiw;
+        "quilt-26.4.1" = _idQv15or;
         "neoforge-1.20.2" = _Orz6gZ5j;
         "neoforge-1.20.1" = _DWk5OEYb;
         "neoforge-1.20.3" = _hCX9QBYw;
@@ -497,6 +506,7 @@ let
         "neoforge-26.2" = _5iN5NJea;
         "neoforge-26.3" = _omw7ecIS;
         "neoforge-26.4" = _bD276Iiw;
+        "neoforge-26.4.1" = _idQv15or;
         "pkg-1.16.5-1.7-fabric" = _I8mpMZZ5;
         "pkg-1.18.2-1.7-fabric" = _3ZAvortp;
         "pkg-1.19.2-1.9-fabric" = _7TDedSJL;
@@ -561,7 +571,8 @@ let
         "pkg-26.3.0-3.8-fabric+forge+neo" = _omw7ecIS;
         "pkg-26.1.2-3.8-fabric+forge+neo" = _eivWMLfH;
         "pkg-26.4.0-3.8-fabric+forge+neo" = _bD276Iiw;
-        "default" = _bD276Iiw;
+        "pkg-26.4.1-3.8-fabric+forge+neo" = _idQv15or;
+        "default" = _idQv15or;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "surface-mushrooms";

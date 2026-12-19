@@ -806,6 +806,11 @@ let
             "file" = "enchancement-fabric-26.3-r5.jar";
             "hash" = "sha512-ExhrSulSEQJ8J1l5jexlch9h0gY63HaaaZcXH4a9nQPBqAVUe4VVZr+z4ij4nX2LeU8p4YZkQ9UlTeFlOqTFvg==";
         };
+        _b65krObO = {
+            "id" = "b65krObO";
+            "file" = "enchancement-fabric-26.3-r6.jar";
+            "hash" = "sha512-QSksqT5so7n1crL3dnccfPU1RgLCS6WP8PN8N5xnJcQavN/Xy2t83guy+Od+oPY8opYph6SNgm1+U2MDEDmhag==";
+        };
     in {
         "J3VF5aKI" = _J3VF5aKI;
         "VBmLq71s" = _VBmLq71s;
@@ -968,6 +973,7 @@ let
         "wsmJktf2" = _wsmJktf2;
         "3e6zkmGR" = _3e6zkmGR;
         "4PD6lbmt" = _4PD6lbmt;
+        "b65krObO" = _b65krObO;
         "fabric-1.18.2" = _J3VF5aKI;
         "fabric-1.19.2" = _OC5PAcny;
         "fabric-1.19.3" = _kCJ2DnM6;
@@ -989,7 +995,7 @@ let
         "fabric-26.1.1" = _wFJ2i2TB;
         "fabric-26.1.2" = _wFJ2i2TB;
         "fabric-26.2" = _mDrTesbt;
-        "fabric-26.3" = _4PD6lbmt;
+        "fabric-26.3" = _b65krObO;
         "quilt-1.18.2" = _J3VF5aKI;
         "quilt-1.19.2" = _OC5PAcny;
         "quilt-1.19.3" = _kCJ2DnM6;
@@ -1169,7 +1175,8 @@ let
         "pkg-26.1-r25" = _hKDMxxRR;
         "pkg-26.3-r4" = _wsmJktf2;
         "pkg-26.3-r5" = _4PD6lbmt;
-        "default" = _4PD6lbmt;
+        "pkg-26.3-r6" = _b65krObO;
+        "default" = _b65krObO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchancement";

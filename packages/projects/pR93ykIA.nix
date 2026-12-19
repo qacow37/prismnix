@@ -81,6 +81,11 @@ let
             "file" = "enderscape-polymer-patch-3.0.7.0+26.4.jar";
             "hash" = "sha512-7tqxg5O09AvtmHJ6M2MCFhVXGYjoAKRKrOQAYaj1ivWvRTSy8gL7nJjK7PVVgHU9UsrC5/yrnqCvIf9sNALAcA==";
         };
+        _WlUDstfc = {
+            "id" = "WlUDstfc";
+            "file" = "enderscape-polymer-patch-3.0.7.1+26.4.1.jar";
+            "hash" = "sha512-WbWWoWF04SsNqmdOF/dpQqOS08iizdBmEKF7PR9BLBC3KTS0luhPaTuzKfpLBawnfQkYbiwxBi3YacTrGtqbaA==";
+        };
     in {
         "vE08xbwr" = _vE08xbwr;
         "9BSOXN6O" = _9BSOXN6O;
@@ -98,6 +103,7 @@ let
         "tOGPcjq4" = _tOGPcjq4;
         "iDuGWP5Z" = _iDuGWP5Z;
         "919p4A1v" = _919p4A1v;
+        "WlUDstfc" = _WlUDstfc;
         "fabric-1.21.6" = _tAuVgMf4;
         "fabric-1.21.7" = _tAuVgMf4;
         "fabric-1.21.8" = _yXBbavhp;
@@ -106,6 +112,7 @@ let
         "fabric-26.2" = _tOGPcjq4;
         "fabric-26.3" = _iDuGWP5Z;
         "fabric-26.4" = _919p4A1v;
+        "fabric-26.4.1" = _WlUDstfc;
         "pkg-1.0.8.0+1.21.7" = _vE08xbwr;
         "pkg-1.0.8.1+1.21.7" = _9BSOXN6O;
         "pkg-1.0.8.2+1.21.7" = _tAuVgMf4;
@@ -122,7 +129,8 @@ let
         "pkg-3.0.1.1+26.2" = _tOGPcjq4;
         "pkg-3.0.3.0+26.3" = _iDuGWP5Z;
         "pkg-3.0.7.0+26.4" = _919p4A1v;
-        "default" = _919p4A1v;
+        "pkg-3.0.7.1+26.4.1" = _WlUDstfc;
+        "default" = _WlUDstfc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enderscape-polymer";

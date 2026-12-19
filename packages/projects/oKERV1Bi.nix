@@ -751,6 +751,16 @@ let
             "file" = "leashall-neoforge-26.4-1.5.1.jar";
             "hash" = "sha512-daJrHwg+28e4bY/LHhIwT+YbJWaGr7VMpkBfVQ8h3xNcO7hYK+ps/VT29Gbtq4VV1SfqRh+wSt4E7t5JxifUVA==";
         };
+        _NRoHfjjy = {
+            "id" = "NRoHfjjy";
+            "file" = "leashall-fabric-26.4.1-1.5.1.jar";
+            "hash" = "sha512-/ID8nhjQmxwMy0OP+HQlBpmId8LDUIa0H96iymO/UqnzKs+9mgSOShiFu8iobsiD2jT7kkeNuncZ52Ka3tPDaA==";
+        };
+        _RaBXaAIy = {
+            "id" = "RaBXaAIy";
+            "file" = "leashall-neoforge-26.4.1-1.5.1.jar";
+            "hash" = "sha512-WxJPwXK/f1A0n/MvB2kIF3wcRs7jwu/XmWLHldhhWvWdbIAkzkSuSoEf9T7/MzVHBrf/Z3ZL410ZIh+ipoVXQg==";
+        };
     in {
         "RfRAQmoW" = _RfRAQmoW;
         "IV7t8ZVg" = _IV7t8ZVg;
@@ -902,6 +912,8 @@ let
         "iNjr1VuN" = _iNjr1VuN;
         "1pJVjHz0" = _1pJVjHz0;
         "uzEAlDni" = _uzEAlDni;
+        "NRoHfjjy" = _NRoHfjjy;
+        "RaBXaAIy" = _RaBXaAIy;
         "forge-1.20.1" = _MCgSuKD4;
         "forge-1.19.2" = _FjMeVNub;
         "forge-1.21.1" = _K3SNsrT5;
@@ -914,6 +926,7 @@ let
         "neoforge-26.2" = _ZU5Q217t;
         "neoforge-26.3" = _iNjr1VuN;
         "neoforge-26.4" = _uzEAlDni;
+        "neoforge-26.4.1" = _RaBXaAIy;
         "fabric-1.21.11" = _hEHVqNsE;
         "fabric-1.21.1" = _c4xmgBCF;
         "fabric-1.20.1" = _SROJ586p;
@@ -924,6 +937,7 @@ let
         "fabric-26.3" = _RVDZ2zsG;
         "fabric-1.19.2" = _FJat44Na;
         "fabric-26.4" = _1pJVjHz0;
+        "fabric-26.4.1" = _NRoHfjjy;
         "pkg-1.0.0" = _gdSf47D2;
         "pkg-1.1.0" = _BL1DRzxN;
         "pkg-1.2.0" = _rWFALfn3;
@@ -937,8 +951,8 @@ let
         "pkg-1.3.4" = _KagRkL3S;
         "pkg-1.4.0" = _EYaqN1Ou;
         "pkg-1.5.0" = _I1rpn9pb;
-        "pkg-1.5.1" = _uzEAlDni;
-        "default" = _uzEAlDni;
+        "pkg-1.5.1" = _RaBXaAIy;
+        "default" = _RaBXaAIy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "leashall";

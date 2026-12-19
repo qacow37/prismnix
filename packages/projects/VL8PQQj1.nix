@@ -36,6 +36,11 @@ let
             "file" = "whostoppedthemusic-1.3.1.jar";
             "hash" = "sha512-UMO6Wx9+KiinHMGX5oqOFizpt1qLIIcowU1E64ZTlYM/jjyFguMu8+f4yREQHskkslArxKp3iujsck6tgb4d/w==";
         };
+        _o1AEGvyE = {
+            "id" = "o1AEGvyE";
+            "file" = "whostoppedthemusic-1.3.2.jar";
+            "hash" = "sha512-GQ4xgTfskfyYxvWVBUME7Q5znLGMOz5s5QGR3cBknwQm7ME8mr5K4W8YrjB+TuG4nVRiFLzgRgtTDPtShzeBsg==";
+        };
     in {
         "QHN2vc9e" = _QHN2vc9e;
         "B9FywhnW" = _B9FywhnW;
@@ -44,6 +49,7 @@ let
         "HgYTuuSA" = _HgYTuuSA;
         "jbaVwhLC" = _jbaVwhLC;
         "cTQOy4ME" = _cTQOy4ME;
+        "o1AEGvyE" = _o1AEGvyE;
         "fabric-1.21" = _QHN2vc9e;
         "fabric-1.21.1" = _QHN2vc9e;
         "fabric-1.21.2" = _QHN2vc9e;
@@ -56,12 +62,13 @@ let
         "fabric-1.21.9" = _QHN2vc9e;
         "fabric-1.21.10" = _QHN2vc9e;
         "fabric-1.21.11" = _QHN2vc9e;
-        "fabric-26.1.2" = _cTQOy4ME;
-        "fabric-26.2" = _cTQOy4ME;
-        "fabric-26.3" = _cTQOy4ME;
-        "fabric-26.1" = _cTQOy4ME;
-        "fabric-26.1.1" = _cTQOy4ME;
-        "fabric-26.4" = _cTQOy4ME;
+        "fabric-26.1.2" = _o1AEGvyE;
+        "fabric-26.2" = _o1AEGvyE;
+        "fabric-26.3" = _o1AEGvyE;
+        "fabric-26.1" = _o1AEGvyE;
+        "fabric-26.1.1" = _o1AEGvyE;
+        "fabric-26.4" = _o1AEGvyE;
+        "fabric-26.4.1" = _o1AEGvyE;
         "neoforge-1.21" = _QHN2vc9e;
         "neoforge-1.21.1" = _QHN2vc9e;
         "neoforge-1.21.2" = _QHN2vc9e;
@@ -74,12 +81,13 @@ let
         "neoforge-1.21.9" = _QHN2vc9e;
         "neoforge-1.21.10" = _QHN2vc9e;
         "neoforge-1.21.11" = _QHN2vc9e;
-        "neoforge-26.1" = _cTQOy4ME;
-        "neoforge-26.3" = _cTQOy4ME;
-        "neoforge-26.2" = _cTQOy4ME;
-        "neoforge-26.1.2" = _cTQOy4ME;
-        "neoforge-26.1.1" = _cTQOy4ME;
-        "neoforge-26.4" = _cTQOy4ME;
+        "neoforge-26.1" = _o1AEGvyE;
+        "neoforge-26.3" = _o1AEGvyE;
+        "neoforge-26.2" = _o1AEGvyE;
+        "neoforge-26.1.2" = _o1AEGvyE;
+        "neoforge-26.1.1" = _o1AEGvyE;
+        "neoforge-26.4" = _o1AEGvyE;
+        "neoforge-26.4.1" = _o1AEGvyE;
         "pkg-1.0.0" = _QHN2vc9e;
         "pkg-1.1.1" = _B9FywhnW;
         "pkg-1.1.2" = _3KTSeAhl;
@@ -87,7 +95,8 @@ let
         "pkg-1.2.0" = _HgYTuuSA;
         "pkg-1.3.0" = _jbaVwhLC;
         "pkg-1.3.1" = _cTQOy4ME;
-        "default" = _cTQOy4ME;
+        "pkg-1.3.2" = _o1AEGvyE;
+        "default" = _o1AEGvyE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "whostoppedthemusic";

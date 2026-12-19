@@ -191,6 +191,21 @@ let
             "file" = "light-level-2025-26.4.1-rc-2-1.jar";
             "hash" = "sha512-+5v7PpUXEGMbemJMzUP1WAANGcKBVrmWpIQc0lm0oGlUfuh7tzt1c6CTTZmVSVZuid9V2Bn/ANmqQv/hw8cWrA==";
         };
+        _eIt7ox5F = {
+            "id" = "eIt7ox5F";
+            "file" = "light-level-2025-26.4.1-rc-3-1.jar";
+            "hash" = "sha512-8y3WkUXoqyvckqvUtrYcHl8vJ9izdGsH35g6wpusz8j7Qg03HWs9kfsF74Q1zXowtYdPYF/2zKMJjP6/TVSGzA==";
+        };
+        _BHIcB1qu = {
+            "id" = "BHIcB1qu";
+            "file" = "light-level-2025-26.1.2-1.jar";
+            "hash" = "sha512-z4LZf5zV5WBPhSbWdCV/WtOqqdCjpR8Tt2vF31/E+J9qVj6Mf8+HeilgP+lEHea5rOArBkLrH53VhgJFO0FADw==";
+        };
+        _YIBdNPlb = {
+            "id" = "YIBdNPlb";
+            "file" = "light-level-2025-26.4.1-rc-4-1.jar";
+            "hash" = "sha512-lVcFyRKi55Xek94xRw1ZuSencdOpFI8OOCRKnWnerrgmN7scQo8qdpDp89lUFf5ZDPHl04bwCZh9UCM6XAVOvw==";
+        };
     in {
         "6XiZzpYs" = _6XiZzpYs;
         "VrfTZtTC" = _VrfTZtTC;
@@ -230,6 +245,9 @@ let
         "RDCsfluE" = _RDCsfluE;
         "Jx2390wm" = _Jx2390wm;
         "DeaDv1d9" = _DeaDv1d9;
+        "eIt7ox5F" = _eIt7ox5F;
+        "BHIcB1qu" = _BHIcB1qu;
+        "YIBdNPlb" = _YIBdNPlb;
         "fabric-1.21.5" = _T2fhxZmd;
         "fabric-25w15a" = _2QxHRMeX;
         "fabric-25w16a" = _bb2eTcJk;
@@ -256,6 +274,9 @@ let
         "fabric-26.4" = _RDCsfluE;
         "fabric-26.4.1-rc-1" = _Jx2390wm;
         "fabric-26.4.1-rc-2" = _DeaDv1d9;
+        "fabric-26.4.1-rc-3" = _eIt7ox5F;
+        "fabric-26.1.2" = _BHIcB1qu;
+        "fabric-26.4.1-rc-4" = _YIBdNPlb;
         "pkg-1.21.5-1" = _6XiZzpYs;
         "pkg-1.21.5-2" = _VrfTZtTC;
         "pkg-1.21.5-3" = _DP2Vgk4S;
@@ -294,7 +315,10 @@ let
         "pkg-26.4-final" = _RDCsfluE;
         "pkg-26.4.1-rc-1-final" = _Jx2390wm;
         "pkg-26.4.1-rc-2-final" = _DeaDv1d9;
-        "default" = _DeaDv1d9;
+        "pkg-26.4.1-rc-3-final" = _eIt7ox5F;
+        "pkg-26.1.2-final" = _BHIcB1qu;
+        "pkg-26.4.1-rc-4-final" = _YIBdNPlb;
+        "default" = _YIBdNPlb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "light-level-2025";

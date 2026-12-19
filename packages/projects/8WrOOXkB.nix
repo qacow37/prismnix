@@ -246,6 +246,11 @@ let
             "file" = "hdskins-fabric-2.0.2+26.4.jar";
             "hash" = "sha512-+bQLACBAxJo/c18GBO6R9yJtQ39Ti0TqQWE2OklJaNfCAnH6jG6JQzb5kwyfPbPSB5HeaIpfH27h2uGgwkGOfQ==";
         };
+        _16XjpjMi = {
+            "id" = "16XjpjMi";
+            "file" = "hdskins-fabric-2.0.2+26.4.1.jar";
+            "hash" = "sha512-UQfXoFyrhnRpqaoWeO4rRv14ExE5lXS9erh28+ojc2NtF2m4QRE0t/R4ZrtIqx99XGmRtwVDL96Sh4FPPc8Kew==";
+        };
     in {
         "d2nTLySI" = _d2nTLySI;
         "YjTBmJow" = _YjTBmJow;
@@ -296,6 +301,7 @@ let
         "sch0nib8" = _sch0nib8;
         "rTmeAoEX" = _rTmeAoEX;
         "N3XgxgSd" = _N3XgxgSd;
+        "16XjpjMi" = _16XjpjMi;
         "fabric-1.19.4" = _FHD41ktD;
         "fabric-1.20.4" = _QlwJhTyX;
         "fabric-1.20.5" = _95BShKf5;
@@ -324,7 +330,8 @@ let
         "fabric-1.17.1" = _Nccp5NP5;
         "fabric-1.16.5" = _4ljCNvLh;
         "fabric-1.15.2" = _sch0nib8;
-        "fabric-26.4" = _N3XgxgSd;
+        "fabric-26.4" = _16XjpjMi;
+        "fabric-26.4.1" = _16XjpjMi;
         "pkg-1.0.0" = _zGhzzboR;
         "pkg-2.0.0+26.2" = _8M3dEg3r;
         "pkg-2.0.0+26.3" = _Tq9ibWOQ;
@@ -366,7 +373,8 @@ let
         "pkg-2.0.1+1.15.2" = _sch0nib8;
         "pkg-2.0.1+26.4" = _rTmeAoEX;
         "pkg-2.0.2+26.4" = _N3XgxgSd;
-        "default" = _N3XgxgSd;
+        "pkg-2.0.2+26.4.1" = _16XjpjMi;
+        "default" = _16XjpjMi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hdskins";

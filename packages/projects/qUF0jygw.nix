@@ -301,6 +301,26 @@ let
             "file" = "emote-3.1.0.jar";
             "hash" = "sha512-zTJveyTqAwzE9ASatohYb14vXud7tx5QtF3Fc93hTEheNec5BTR4QKRhNp4+tyw4h8eua7MNAwh5OE8PKBi2pw==";
         };
+        _sKSSrMGY = {
+            "id" = "sKSSrMGY";
+            "file" = "emote-3.1.1.jar";
+            "hash" = "sha512-J+tUrpOYTKSjlcVODfKvngY63AiZpvx62P2ax0JCr4+AhuOdybTd3PnR3KIdUebIxFdpzNJ+aRqIWhNuWz24dg==";
+        };
+        _TN3FSSOQ = {
+            "id" = "TN3FSSOQ";
+            "file" = "emote-3.1.1.jar";
+            "hash" = "sha512-4D0AyBdOgfqGbGg/wWAS+ua5HqVDbxznEejqr2BB5fWmOzfeL9B93jqAsU9OPtO13jb6sqnMqY49+9eA+E5AJA==";
+        };
+        _7Wzgk5ZG = {
+            "id" = "7Wzgk5ZG";
+            "file" = "emote-3.1.1.jar";
+            "hash" = "sha512-JCTq61Ab9YNA5u6SX1hXxv+Yj/W37yBp2Whd7TVMPgYqMf+laPqkVsS4W7o1/RZhFh+eSL4vYwacbpDMJAixoQ==";
+        };
+        _IEMzHUwr = {
+            "id" = "IEMzHUwr";
+            "file" = "emote-3.1.1.jar";
+            "hash" = "sha512-kf8QTfmQSs+7t88SCwI9UywIEj7p/zFuhRmTZztR7QbAA2kYVmRntcsxnPYyG6PRXroVDKE5OYFX4UjiDY4SAA==";
+        };
     in {
         "ThqQJJm4" = _ThqQJJm4;
         "8ZNYVfCW" = _8ZNYVfCW;
@@ -362,10 +382,14 @@ let
         "EG1VKrdv" = _EG1VKrdv;
         "uQRx3xOg" = _uQRx3xOg;
         "djE5JDtI" = _djE5JDtI;
-        "fabric-26.1" = _pbQpy0Ig;
-        "fabric-26.1.1" = _pbQpy0Ig;
-        "fabric-26.1.2" = _pbQpy0Ig;
-        "fabric-26.2" = _EG1VKrdv;
+        "sKSSrMGY" = _sKSSrMGY;
+        "TN3FSSOQ" = _TN3FSSOQ;
+        "7Wzgk5ZG" = _7Wzgk5ZG;
+        "IEMzHUwr" = _IEMzHUwr;
+        "fabric-26.1" = _sKSSrMGY;
+        "fabric-26.1.1" = _sKSSrMGY;
+        "fabric-26.1.2" = _sKSSrMGY;
+        "fabric-26.2" = _TN3FSSOQ;
         "fabric-26.3-snapshot-1" = _5dM7ldQ1;
         "fabric-26.3-snapshot-2" = _5dM7ldQ1;
         "fabric-26.3-snapshot-3" = _5dM7ldQ1;
@@ -381,18 +405,30 @@ let
         "fabric-26.3-pre-3" = _gQKpc2VC;
         "fabric-26.3-rc-1" = _gQKpc2VC;
         "fabric-26.3-rc-2" = _gQKpc2VC;
-        "fabric-26.3" = _uQRx3xOg;
-        "fabric-26.1.1-rc-1" = _pbQpy0Ig;
-        "fabric-26.1.2-rc-1" = _pbQpy0Ig;
-        "fabric-26.4-snapshot-6" = _DNcXp5xQ;
-        "fabric-26.4-snapshot-10" = _xYPkvYPn;
-        "fabric-26.4-snapshot-9" = _xYPkvYPn;
-        "fabric-26.4-pre-1" = _djE5JDtI;
-        "fabric-26.4-pre-3" = _djE5JDtI;
-        "fabric-26.4-pre-2" = _djE5JDtI;
-        "fabric-26.4-rc-1" = _djE5JDtI;
-        "fabric-26.4" = _djE5JDtI;
-        "fabric-26.4-rc-2" = _djE5JDtI;
+        "fabric-26.3" = _7Wzgk5ZG;
+        "fabric-26.1.1-rc-1" = _sKSSrMGY;
+        "fabric-26.1.2-rc-1" = _sKSSrMGY;
+        "fabric-26.4-snapshot-6" = _IEMzHUwr;
+        "fabric-26.4-snapshot-10" = _IEMzHUwr;
+        "fabric-26.4-snapshot-9" = _IEMzHUwr;
+        "fabric-26.4-pre-1" = _IEMzHUwr;
+        "fabric-26.4-pre-3" = _IEMzHUwr;
+        "fabric-26.4-pre-2" = _IEMzHUwr;
+        "fabric-26.4-rc-1" = _IEMzHUwr;
+        "fabric-26.4" = _IEMzHUwr;
+        "fabric-26.4-rc-2" = _IEMzHUwr;
+        "fabric-26.4.1" = _IEMzHUwr;
+        "fabric-26.4.1-rc-4" = _IEMzHUwr;
+        "fabric-26.4.1-rc-3" = _IEMzHUwr;
+        "fabric-26.4.1-rc-2" = _IEMzHUwr;
+        "fabric-26.4.1-rc-1" = _IEMzHUwr;
+        "fabric-26.4-snapshot-8" = _IEMzHUwr;
+        "fabric-26.4-snapshot-7" = _IEMzHUwr;
+        "fabric-26.4-snapshot-5" = _IEMzHUwr;
+        "fabric-26.4-snapshot-4" = _IEMzHUwr;
+        "fabric-26.4-snapshot-3" = _IEMzHUwr;
+        "fabric-26.4-snapshot-2" = _IEMzHUwr;
+        "fabric-26.4-snapshot-1" = _IEMzHUwr;
         "pkg-0.1.0" = _ThqQJJm4;
         "pkg-0.2.0" = _8ZNYVfCW;
         "pkg-0.3.0" = _xi9NjsJs;
@@ -452,7 +488,11 @@ let
         "pkg-3.1.0+26.2" = _EG1VKrdv;
         "pkg-3.1.0+26.3" = _uQRx3xOg;
         "pkg-3.1.0+26.4" = _djE5JDtI;
-        "default" = _djE5JDtI;
+        "pkg-3.1.1+26.1" = _sKSSrMGY;
+        "pkg-3.1.1+26.2" = _TN3FSSOQ;
+        "pkg-3.1.1+26.3" = _7Wzgk5ZG;
+        "pkg-3.1.1+26.4.1" = _IEMzHUwr;
+        "default" = _IEMzHUwr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "emote";

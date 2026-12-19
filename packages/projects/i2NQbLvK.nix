@@ -361,6 +361,21 @@ let
             "file" = "apoli-1.150.1.jar";
             "hash" = "sha512-tSz4BbTyVpYJWQc4Om8mrvuninpKyqFBYMLaKPHnYKevc+Twyxha+BwE2IwMzqEsmnCW7M9NuWIB2B7GjXGhcQ==";
         };
+        _IIIPzLAD = {
+            "id" = "IIIPzLAD";
+            "file" = "apoli-1.158.0.jar";
+            "hash" = "sha512-nfTdiUvr4KecD+GzPp7lm1tLvCdgN3y0v2tG6Cu+za6qeD9UxEr+LAzVAj5Qz9SKk6/NwQxO++5ce4pTu9RfQA==";
+        };
+        _HWsUe7oE = {
+            "id" = "HWsUe7oE";
+            "file" = "apoli-1.158.0.jar";
+            "hash" = "sha512-fZG3DoYDKMK7FqbzPWPNi5XA+w8sklZ6BHHyiDxk9FXkhvr4wb9EImwDxfPqF+W6KRYRWp7RgfSpWDtTrJXF0g==";
+        };
+        _NE00Gisq = {
+            "id" = "NE00Gisq";
+            "file" = "apoli-1.158.0.jar";
+            "hash" = "sha512-HO/zSyhKF2LzcOdKFBWvFImCrmRRAXc81MnPvTRUpjg8WFcO+LnpKLmrgSejtKa5fo9uDLlKpqwDIIPzhE2wIg==";
+        };
     in {
         "Xpn3L2r7" = _Xpn3L2r7;
         "Z4JLv0MZ" = _Z4JLv0MZ;
@@ -434,9 +449,12 @@ let
         "HbOYUfrQ" = _HbOYUfrQ;
         "HHOU18tL" = _HHOU18tL;
         "fve0oXV1" = _fve0oXV1;
-        "fabric-1.20.1" = _HbOYUfrQ;
-        "fabric-1.21.1" = _HHOU18tL;
-        "neoforge-1.21.1" = _fve0oXV1;
+        "IIIPzLAD" = _IIIPzLAD;
+        "HWsUe7oE" = _HWsUe7oE;
+        "NE00Gisq" = _NE00Gisq;
+        "fabric-1.20.1" = _IIIPzLAD;
+        "fabric-1.21.1" = _HWsUe7oE;
+        "neoforge-1.21.1" = _NE00Gisq;
         "pkg-1.3.0" = _bQc7pAWy;
         "pkg-1.5.16" = _abqXJfc3;
         "pkg-1.6.0" = _6SX1Vcpj;
@@ -461,7 +479,8 @@ let
         "pkg-1.139.0" = _EogJPdki;
         "pkg-1.147.0" = _iM05gMGY;
         "pkg-1.150.1" = _fve0oXV1;
-        "default" = _fve0oXV1;
+        "pkg-1.158.0" = _NE00Gisq;
+        "default" = _NE00Gisq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "opoli";

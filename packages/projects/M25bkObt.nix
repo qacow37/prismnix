@@ -61,6 +61,46 @@ let
             "file" = "sodium_leaf_culling-2.0.0+26.1.2-fabric.jar";
             "hash" = "sha512-CYwalJuQky1Adfnm/FqVRW5b9Y3qn1sPsNXMKs5tEs5gdoUAA9Ffv90b1L05H2m2AqjYX8FtkTb3dwa7dWpzsQ==";
         };
+        _4FN7m9eA = {
+            "id" = "4FN7m9eA";
+            "file" = "sodium_leaf_culling-2.0.1+1.20.1-fabric.jar";
+            "hash" = "sha512-CL4z/a7CHkCu0ahJIP4kNL4FZzx45R7z8k/fquaBVflkwb3Vys/yoSv1cFLlplCmNz8kf3w9KQpU909Sanvm2A==";
+        };
+        _OQXBDCL7 = {
+            "id" = "OQXBDCL7";
+            "file" = "sodium_leaf_culling-2.0.1+1.21.1-fabric.jar";
+            "hash" = "sha512-3mwud1kFkeiYQhPI6Gm4Ck6Q9QJE3Ebakyab+jtMq3mUGAyBhJQc4gcYkBpsTfSGNk5jzpok4Io8WDT650MT8Q==";
+        };
+        _htPdtGjX = {
+            "id" = "htPdtGjX";
+            "file" = "sodium_leaf_culling-2.0.1+1.20.1-forge.jar";
+            "hash" = "sha512-ZJyFWiNOEeuzIb5lyO5Lc7eZlZfcKq1Pv2xbftXvly9EP5TynQTcfM5qe8kBZRMOiPfIA3WJVfWAQX6oRnQbkg==";
+        };
+        _fyG9sKaN = {
+            "id" = "fyG9sKaN";
+            "file" = "sodium_leaf_culling-2.0.1+26.1.2-neoforge.jar";
+            "hash" = "sha512-gQYQP+LPkR6/N86VV+JyMC8rJ6kbcodm9ifrW2go9+LmnG3sLscMjadqc0p1x2nKawbgUSZpc2E60r9AGrpzKg==";
+        };
+        _QaRFG2QB = {
+            "id" = "QaRFG2QB";
+            "file" = "sodium_leaf_culling-2.0.1+1.21.1-neoforge.jar";
+            "hash" = "sha512-twTV5HGmHo7DWzDMgfYP1vEfEOWSYhBN/TkLv8bW4vLhXRx37T448dk8LeUI11SjtFcd713oEzYi/VD88NIVyA==";
+        };
+        _vAX47IrP = {
+            "id" = "vAX47IrP";
+            "file" = "sodium_leaf_culling-2.0.1+26.1.2-fabric.jar";
+            "hash" = "sha512-UC3xYF0egyj4tETg5YGqq3rEFfApHNNkPlTX2J83s1/jf5is52gbmYB+OvWJaTG61MM51pJRGJIJFrzmw+Aodg==";
+        };
+        _pmmQZP2r = {
+            "id" = "pmmQZP2r";
+            "file" = "sodium_leaf_culling-2.0.1+26.4.1-fabric.jar";
+            "hash" = "sha512-fqfq+d5R1RnVOqvnapNVsFPpnovq+Uy0cUK/dTckBeJ/MqiTq7rCbKjt3gkfOfSTb8JL7wuXU7lxUV1YuqXTLQ==";
+        };
+        _YtgwFsaN = {
+            "id" = "YtgwFsaN";
+            "file" = "sodium_leaf_culling-2.0.1+26.4.1-neoforge.jar";
+            "hash" = "sha512-AJuheMxcPGZczdNpr2p/2nkYfpJdnNVCnfOO/3Z+XSolAfLtsptIZ93CnEB0qkRxrTXekIqpZnf2NVkeFBVSVA==";
+        };
     in {
         "63pMU2u6" = _63pMU2u6;
         "nYTeWG7l" = _nYTeWG7l;
@@ -74,14 +114,24 @@ let
         "PS0pj2bF" = _PS0pj2bF;
         "lyPjd2XN" = _lyPjd2XN;
         "sKzQPtcn" = _sKzQPtcn;
-        "neoforge-1.21.1" = _R0HN4YsJ;
-        "neoforge-26.1.2" = _bm2oG49j;
+        "4FN7m9eA" = _4FN7m9eA;
+        "OQXBDCL7" = _OQXBDCL7;
+        "htPdtGjX" = _htPdtGjX;
+        "fyG9sKaN" = _fyG9sKaN;
+        "QaRFG2QB" = _QaRFG2QB;
+        "vAX47IrP" = _vAX47IrP;
+        "pmmQZP2r" = _pmmQZP2r;
+        "YtgwFsaN" = _YtgwFsaN;
+        "neoforge-1.21.1" = _QaRFG2QB;
+        "neoforge-26.1.2" = _fyG9sKaN;
         "neoforge-26.4" = _PS0pj2bF;
-        "fabric-1.21.1" = _nbduC9aH;
-        "fabric-1.20.1" = _j43zwsa0;
+        "neoforge-26.4.1" = _YtgwFsaN;
+        "fabric-1.21.1" = _OQXBDCL7;
+        "fabric-1.20.1" = _4FN7m9eA;
         "fabric-26.4" = _lyPjd2XN;
-        "fabric-26.1.2" = _sKzQPtcn;
-        "forge-1.20.1" = _SdYmMiI0;
+        "fabric-26.1.2" = _vAX47IrP;
+        "fabric-26.4.1" = _pmmQZP2r;
+        "forge-1.20.1" = _htPdtGjX;
         "pkg-1.0.0" = _nYTeWG7l;
         "pkg-1.0.1" = _7zNT2jo4;
         "pkg-2.0.0+1.20.1-fabric" = _j43zwsa0;
@@ -92,7 +142,15 @@ let
         "pkg-2.0.0+26.4-neoforge" = _PS0pj2bF;
         "pkg-2.0.0+26.4-fabric" = _lyPjd2XN;
         "pkg-2.0.0+26.1.2-fabric" = _sKzQPtcn;
-        "default" = _sKzQPtcn;
+        "pkg-2.0.1+1.20.1-fabric" = _4FN7m9eA;
+        "pkg-2.0.1+1.21.1-fabric" = _OQXBDCL7;
+        "pkg-2.0.1+1.20.1-forge" = _htPdtGjX;
+        "pkg-2.0.1+26.1.2-neoforge" = _fyG9sKaN;
+        "pkg-2.0.1+1.21.1-neoforge" = _QaRFG2QB;
+        "pkg-2.0.1+26.1.2-fabric" = _vAX47IrP;
+        "pkg-2.0.1+26.4.1-fabric" = _pmmQZP2r;
+        "pkg-2.0.1+26.4.1-neoforge" = _YtgwFsaN;
+        "default" = _YtgwFsaN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sodiumleafculling";

@@ -561,6 +561,11 @@ let
             "file" = "nohostilesaroundcampfire-26.4.0-8.4.jar";
             "hash" = "sha512-Cl3QMTcw+LXhsJo5CGGWo2ZjuFBRt3iWRE52q9svhexCDKNsM3rzqyhYRB+V/zsUv1BiEiNIIeZWDTNC+5CMmw==";
         };
+        _ADgAvbVP = {
+            "id" = "ADgAvbVP";
+            "file" = "nohostilesaroundcampfire-26.4.1-8.4.jar";
+            "hash" = "sha512-IdNv2GN3fNhZPJhI4sBNQAh98cD7/EXl1PhXmfoTLVNRYiBc578NRS/AjWTtkxYIPjZqy3M8V3DwKEQAfl/ONQ==";
+        };
     in {
         "gI84Mxw3" = _gI84Mxw3;
         "9HOxJxjU" = _9HOxJxjU;
@@ -674,6 +679,7 @@ let
         "xPtpcTjA" = _xPtpcTjA;
         "IYGVw9kM" = _IYGVw9kM;
         "7uvE7r4s" = _7uvE7r4s;
+        "ADgAvbVP" = _ADgAvbVP;
         "fabric-1.16.5" = _7rfkTzEK;
         "fabric-1.18.2" = _KkqD6jwY;
         "fabric-1.19.2" = _1Mzo1WWs;
@@ -704,6 +710,7 @@ let
         "fabric-26.2" = _Euy9PqXs;
         "fabric-26.3" = _IYGVw9kM;
         "fabric-26.4" = _7uvE7r4s;
+        "fabric-26.4.1" = _ADgAvbVP;
         "forge-1.16.5" = _reNw3tsw;
         "forge-1.18.2" = _KkqD6jwY;
         "forge-1.19.2" = _1Mzo1WWs;
@@ -732,6 +739,7 @@ let
         "forge-26.2" = _Euy9PqXs;
         "forge-26.3" = _IYGVw9kM;
         "forge-26.4" = _7uvE7r4s;
+        "forge-26.4.1" = _ADgAvbVP;
         "quilt-1.18.2" = _KkqD6jwY;
         "quilt-1.19.2" = _1Mzo1WWs;
         "quilt-1.19.3" = _1EI96gUp;
@@ -761,6 +769,7 @@ let
         "quilt-26.2" = _Euy9PqXs;
         "quilt-26.3" = _IYGVw9kM;
         "quilt-26.4" = _7uvE7r4s;
+        "quilt-26.4.1" = _ADgAvbVP;
         "neoforge-1.20.2" = _Uzs5XrgI;
         "neoforge-1.20.1" = _g2I2kIbk;
         "neoforge-1.20.3" = _8XbW9oxu;
@@ -785,6 +794,7 @@ let
         "neoforge-26.2" = _Euy9PqXs;
         "neoforge-26.3" = _IYGVw9kM;
         "neoforge-26.4" = _7uvE7r4s;
+        "neoforge-26.4.1" = _ADgAvbVP;
         "pkg-1.16.5-4.5-fabric" = _gI84Mxw3;
         "pkg-1.18.2-4.5-fabric" = _9HOxJxjU;
         "pkg-1.19.2-4.5-fabric" = _PjAuDbww;
@@ -897,7 +907,8 @@ let
         "pkg-26.1.2-8.4-fabric+forge+neo" = _xPtpcTjA;
         "pkg-26.3.0-8.4-fabric+forge+neo" = _IYGVw9kM;
         "pkg-26.4.0-8.4-fabric+forge+neo" = _7uvE7r4s;
-        "default" = _7uvE7r4s;
+        "pkg-26.4.1-8.4-fabric+forge+neo" = _ADgAvbVP;
+        "default" = _ADgAvbVP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-hostiles-around-campfire";

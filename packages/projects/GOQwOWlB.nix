@@ -146,6 +146,26 @@ let
             "file" = "chisel-26.1.2.21.jar";
             "hash" = "sha512-aNpsIV1Pfi7XF5yATcarvoBSrY1szRk6XFOMqeJpQEfDZTKXHnFIOA8dsQxWuoamY3Sw5vWeRf3tZrJ3rOV3GA==";
         };
+        _pXxNi9H5 = {
+            "id" = "pXxNi9H5";
+            "file" = "chisel-26.1.2.22.jar";
+            "hash" = "sha512-KCGZxBBioCQvwVvkjZTQN0ff3EQxoPEKG5m+Cu+SWFOEmNnmeSIu3V+WdAzaptPJtCPzgEOsVPKZ/zKu+9DBaQ==";
+        };
+        _VIHt0Rvh = {
+            "id" = "VIHt0Rvh";
+            "file" = "chisel-26.2.0.3.jar";
+            "hash" = "sha512-cf6oR7AAKlGz9fMTxBUKKTtTfl92up9JUayYvqJnCxH7U5ODfJ0RhzJ6tLuGjnTtxf8EgCJo5TvQx23U2UQzuA==";
+        };
+        _ceakyR2m = {
+            "id" = "ceakyR2m";
+            "file" = "chisel-26.3.0.3.jar";
+            "hash" = "sha512-OJD9cpbx8MiwKAJiDfvDZwFHHreLFu9bsOGp87ZUTcX9pTFf64GEWLEllqA//DAR2Diys2hQUFufvdWTD+vCUw==";
+        };
+        _GHRV7KZE = {
+            "id" = "GHRV7KZE";
+            "file" = "chisel-1.21.1.4.jar";
+            "hash" = "sha512-iJlzLtyn0oKnrrAmvHVmmC87dcxihQnP72/L5JowWBUf0eVEXxBakwb2m1uSC163x3YU0WefSakYVwK07ImHiw==";
+        };
     in {
         "bFmy2Ppo" = _bFmy2Ppo;
         "sVdP2OwL" = _sVdP2OwL;
@@ -176,11 +196,15 @@ let
         "f8HYGyei" = _f8HYGyei;
         "mreupDjg" = _mreupDjg;
         "zUVU9IFZ" = _zUVU9IFZ;
+        "pXxNi9H5" = _pXxNi9H5;
+        "VIHt0Rvh" = _VIHt0Rvh;
+        "ceakyR2m" = _ceakyR2m;
+        "GHRV7KZE" = _GHRV7KZE;
         "neoforge-26.1" = _4pSTTTxI;
-        "neoforge-26.1.2" = _zUVU9IFZ;
-        "neoforge-1.21.1" = _87gGWn24;
-        "neoforge-26.2" = _f8HYGyei;
-        "neoforge-26.3" = _mreupDjg;
+        "neoforge-26.1.2" = _pXxNi9H5;
+        "neoforge-1.21.1" = _GHRV7KZE;
+        "neoforge-26.2" = _VIHt0Rvh;
+        "neoforge-26.3" = _ceakyR2m;
         "pkg-3.0.0" = _bFmy2Ppo;
         "pkg-3.0.1" = _sVdP2OwL;
         "pkg-3.0.2" = _qPk2aAI9;
@@ -210,7 +234,11 @@ let
         "pkg-26.2.0.2" = _f8HYGyei;
         "pkg-26.3.0.2" = _mreupDjg;
         "pkg-26.1.2.21" = _zUVU9IFZ;
-        "default" = _zUVU9IFZ;
+        "pkg-26.1.2.22" = _pXxNi9H5;
+        "pkg-26.2.0.3" = _VIHt0Rvh;
+        "pkg-26.3.0.3" = _ceakyR2m;
+        "pkg-1.21.1.4" = _GHRV7KZE;
+        "default" = _GHRV7KZE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chisel-3";

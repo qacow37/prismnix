@@ -51,6 +51,11 @@ let
             "file" = "plants-can-grow-in-trees-1.1-mc26.3-26.4.jar";
             "hash" = "sha512-A0dNAJAcMQ1Jnljp6+xfc4THhKNN5fWDGpkXjqClduKXwqpDOb+HbAVa57cRi0t2HdrR/f21a+YeJThJCjBHrg==";
         };
+        _iydBJKwu = {
+            "id" = "iydBJKwu";
+            "file" = "plants-can-grow-in-trees-1.1-mc26.3-26.4.jar";
+            "hash" = "sha512-GTBDx8AJWh88dPhbZZUbRnKcg6dcZXFWgqBD7ODro7i1kD97X0YvTh1F1YGfcZTXlx8QshyO09IGZCysBFQK/w==";
+        };
     in {
         "p2H3tulj" = _p2H3tulj;
         "JUErGoF6" = _JUErGoF6;
@@ -62,6 +67,7 @@ let
         "WAP7XImY" = _WAP7XImY;
         "4HWjLld8" = _4HWjLld8;
         "Dn9bNKPI" = _Dn9bNKPI;
+        "iydBJKwu" = _iydBJKwu;
         "datapack-26.1" = _YMkwnhQ6;
         "datapack-26.1-pre-1" = _r8ZfhaVh;
         "datapack-26.1-pre-2" = _r8ZfhaVh;
@@ -153,7 +159,7 @@ let
         "fabric-26.2-snapshot-6" = _ZPrSy08H;
         "fabric-26.2-snapshot-7" = _ZPrSy08H;
         "fabric-26.2-snapshot-8" = _ZPrSy08H;
-        "fabric-26.3" = _Dn9bNKPI;
+        "fabric-26.3" = _iydBJKwu;
         "fabric-26.4-snapshot-1" = _WAP7XImY;
         "fabric-26.4-snapshot-2" = _WAP7XImY;
         "fabric-26.4-snapshot-3" = _WAP7XImY;
@@ -161,7 +167,8 @@ let
         "fabric-26.4-snapshot-5" = _WAP7XImY;
         "fabric-26.4-snapshot-6" = _WAP7XImY;
         "fabric-26.4-snapshot-7" = _WAP7XImY;
-        "fabric-26.4" = _Dn9bNKPI;
+        "fabric-26.4" = _iydBJKwu;
+        "fabric-26.4.1" = _iydBJKwu;
         "forge-26.1" = _5RtNUVZA;
         "forge-26.1-pre-1" = _ZPrSy08H;
         "forge-26.1-pre-2" = _ZPrSy08H;
@@ -199,7 +206,7 @@ let
         "forge-26.2-snapshot-6" = _ZPrSy08H;
         "forge-26.2-snapshot-7" = _ZPrSy08H;
         "forge-26.2-snapshot-8" = _ZPrSy08H;
-        "forge-26.3" = _Dn9bNKPI;
+        "forge-26.3" = _iydBJKwu;
         "forge-26.4-snapshot-1" = _WAP7XImY;
         "forge-26.4-snapshot-2" = _WAP7XImY;
         "forge-26.4-snapshot-3" = _WAP7XImY;
@@ -207,7 +214,8 @@ let
         "forge-26.4-snapshot-5" = _WAP7XImY;
         "forge-26.4-snapshot-6" = _WAP7XImY;
         "forge-26.4-snapshot-7" = _WAP7XImY;
-        "forge-26.4" = _Dn9bNKPI;
+        "forge-26.4" = _iydBJKwu;
+        "forge-26.4.1" = _iydBJKwu;
         "neoforge-26.1" = _5RtNUVZA;
         "neoforge-26.1-pre-1" = _ZPrSy08H;
         "neoforge-26.1-pre-2" = _ZPrSy08H;
@@ -245,7 +253,7 @@ let
         "neoforge-26.2-snapshot-6" = _ZPrSy08H;
         "neoforge-26.2-snapshot-7" = _ZPrSy08H;
         "neoforge-26.2-snapshot-8" = _ZPrSy08H;
-        "neoforge-26.3" = _Dn9bNKPI;
+        "neoforge-26.3" = _iydBJKwu;
         "neoforge-26.4-snapshot-1" = _WAP7XImY;
         "neoforge-26.4-snapshot-2" = _WAP7XImY;
         "neoforge-26.4-snapshot-3" = _WAP7XImY;
@@ -253,7 +261,8 @@ let
         "neoforge-26.4-snapshot-5" = _WAP7XImY;
         "neoforge-26.4-snapshot-6" = _WAP7XImY;
         "neoforge-26.4-snapshot-7" = _WAP7XImY;
-        "neoforge-26.4" = _Dn9bNKPI;
+        "neoforge-26.4" = _iydBJKwu;
+        "neoforge-26.4.1" = _iydBJKwu;
         "quilt-26.1" = _5RtNUVZA;
         "quilt-26.1-pre-1" = _ZPrSy08H;
         "quilt-26.1-pre-2" = _ZPrSy08H;
@@ -291,7 +300,7 @@ let
         "quilt-26.2-snapshot-6" = _ZPrSy08H;
         "quilt-26.2-snapshot-7" = _ZPrSy08H;
         "quilt-26.2-snapshot-8" = _ZPrSy08H;
-        "quilt-26.3" = _Dn9bNKPI;
+        "quilt-26.3" = _iydBJKwu;
         "quilt-26.4-snapshot-1" = _WAP7XImY;
         "quilt-26.4-snapshot-2" = _WAP7XImY;
         "quilt-26.4-snapshot-3" = _WAP7XImY;
@@ -299,7 +308,8 @@ let
         "quilt-26.4-snapshot-5" = _WAP7XImY;
         "quilt-26.4-snapshot-6" = _WAP7XImY;
         "quilt-26.4-snapshot-7" = _WAP7XImY;
-        "quilt-26.4" = _Dn9bNKPI;
+        "quilt-26.4" = _iydBJKwu;
+        "quilt-26.4.1" = _iydBJKwu;
         "pkg-1.0" = _p2H3tulj;
         "pkg-1.0+mod" = _JUErGoF6;
         "pkg-1.0-26.2" = _r8ZfhaVh;
@@ -310,7 +320,8 @@ let
         "pkg-1.1-mc26.3-26.4-snapshots+mod" = _WAP7XImY;
         "pkg-1.1-mc26.3-26.4" = _4HWjLld8;
         "pkg-1.1-mc26.3-26.4+mod" = _Dn9bNKPI;
-        "default" = _Dn9bNKPI;
+        "pkg-1.1-mc26.3-26.4.1+mod" = _iydBJKwu;
+        "default" = _iydBJKwu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "plants-can-grow-in-trees";

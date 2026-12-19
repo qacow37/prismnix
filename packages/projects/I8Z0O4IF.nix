@@ -1206,6 +1206,46 @@ let
             "file" = "psycho_villagers-0.8.5.jar";
             "hash" = "sha512-wMQHbhnSYrHcp2cxeOGwEK76EDZvI8j8r8uYaxgPo8ImxvLqyzUOVlf2b/9UVReefJel4t/26IdHvzimGPqPvg==";
         };
+        _sSJORBoW = {
+            "id" = "sSJORBoW";
+            "file" = "psycho_villagers-0.8.6.jar";
+            "hash" = "sha512-29L0Z6sckOrE27MFHXQV/6JD/8lQ7QZQbD8vmVJ1QJOKex/cNjWMFNTOu6Xwe4tTbe1rRa1JPXBlj3E4hnJiTw==";
+        };
+        _kCtgG1dK = {
+            "id" = "kCtgG1dK";
+            "file" = "psycho_villagers-0.8.6.jar";
+            "hash" = "sha512-pT2ZlvMi60++SiMUpqPMWZh03eHPgpy9nHQzSqn3k7xy0qNOwkaGnAlYLLAB2rZxsV1IOo1yfyTPVkY35ctS3Q==";
+        };
+        _wcdmChQE = {
+            "id" = "wcdmChQE";
+            "file" = "psycho_villagers-0.8.6.jar";
+            "hash" = "sha512-AwEwVJiT8H2Bmt02nVVS4ysLVjzoD1Zyue6rlYMEpPBy4J85KsdcC69oeGf7SkQAd4ZC+Ws8cUYFwNQv33agqA==";
+        };
+        _Njkmf0kp = {
+            "id" = "Njkmf0kp";
+            "file" = "psycho_villagers-0.8.6.jar";
+            "hash" = "sha512-aufZiJFje6BgReDYNcQL96y76f7Wp/JtiFaKVPh1XC/Edp5ZbdWp/FD0tSCAZ49jUoVaEuG20P1CcesEstp+sA==";
+        };
+        _72bZnaPO = {
+            "id" = "72bZnaPO";
+            "file" = "psycho_villagers-0.8.6.jar";
+            "hash" = "sha512-q6gUL7bJ0hqqcx8ElSbCk+kMmFBVc3rfxRVn5q7iT29ssxnKZNMTdkqFi9ptePO1AJPvYEfkm2y2zPSJpGneHQ==";
+        };
+        _fu5LzHTx = {
+            "id" = "fu5LzHTx";
+            "file" = "psycho_villagers-0.8.6.jar";
+            "hash" = "sha512-Wt/gzyMiB/O0Q6ufDlvFD3ZKrQd2TA1UalxjOahha/1fvlYXChTMyToXhJ2w5Lp9TQSGvQbi6XRunxjZI9XPoQ==";
+        };
+        _QTfWNxUX = {
+            "id" = "QTfWNxUX";
+            "file" = "psycho_villagers-0.8.6.jar";
+            "hash" = "sha512-vylwK64qPo/pZy0zuahwNd1dv1Krqrh69xbWCs1sl1Ir87xhfxBKAfPQwIwG/ukMSNQn3ehG3U4Y7dlRP+J3Vw==";
+        };
+        _acCuRa2z = {
+            "id" = "acCuRa2z";
+            "file" = "psycho_villagers-0.8.6.jar";
+            "hash" = "sha512-Wm7tqRCJQEwSGg950kAIMUusKhGL2aa3b2ueLOEJxc8ac5m21BgyAPBYC58q+zy7ddyBmWlbfWZWz5DAWb3S0A==";
+        };
     in {
         "Dv0AFIVH" = _Dv0AFIVH;
         "Vvgklsx0" = _Vvgklsx0;
@@ -1448,22 +1488,30 @@ let
         "F4ddYYJ9" = _F4ddYYJ9;
         "5O5r7X3N" = _5O5r7X3N;
         "l0ndMIx7" = _l0ndMIx7;
-        "forge-1.20.1" = _Zu9uo3DP;
+        "sSJORBoW" = _sSJORBoW;
+        "kCtgG1dK" = _kCtgG1dK;
+        "wcdmChQE" = _wcdmChQE;
+        "Njkmf0kp" = _Njkmf0kp;
+        "72bZnaPO" = _72bZnaPO;
+        "fu5LzHTx" = _fu5LzHTx;
+        "QTfWNxUX" = _QTfWNxUX;
+        "acCuRa2z" = _acCuRa2z;
+        "forge-1.20.1" = _kCtgG1dK;
         "forge-1.20.2" = _Vvgklsx0;
         "forge-1.20.3" = _Vvgklsx0;
         "forge-1.20.4" = _Vvgklsx0;
         "forge-1.20.5" = _Vvgklsx0;
         "forge-1.20.6" = _Vvgklsx0;
-        "forge-1.19.2" = _BGHvlws1;
-        "neoforge-1.21.1" = _2LahY6dA;
-        "neoforge-26.3" = _5O5r7X3N;
-        "neoforge-26.1" = _bUQTD1FS;
-        "neoforge-26.1.1" = _bUQTD1FS;
-        "neoforge-26.1.2" = _bUQTD1FS;
-        "neoforge-26.2" = _F4ddYYJ9;
-        "neoforge-1.21.11" = _wPOJssug;
+        "forge-1.19.2" = _sSJORBoW;
+        "neoforge-1.21.1" = _wcdmChQE;
+        "neoforge-26.3" = _QTfWNxUX;
+        "neoforge-26.1" = _72bZnaPO;
+        "neoforge-26.1.1" = _72bZnaPO;
+        "neoforge-26.1.2" = _72bZnaPO;
+        "neoforge-26.2" = _fu5LzHTx;
+        "neoforge-1.21.11" = _Njkmf0kp;
         "neoforge-1.20.1" = _nMzkF42B;
-        "neoforge-26.4" = _l0ndMIx7;
+        "neoforge-26.4" = _acCuRa2z;
         "pkg-0.1.5-fix" = _Dv0AFIVH;
         "pkg-0.1.6" = _oDsg0dID;
         "pkg-0.1.7" = _nEn7bJ4U;
@@ -1532,7 +1580,8 @@ let
         "pkg-0.8.3-1" = _Vvi5Yv5M;
         "pkg-0.8.4" = _W5FIZdCZ;
         "pkg-0.8.5" = _l0ndMIx7;
-        "default" = _l0ndMIx7;
+        "pkg-0.8.6" = _acCuRa2z;
+        "default" = _acCuRa2z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "psycho-villagers";

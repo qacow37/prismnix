@@ -36,6 +36,11 @@ let
             "file" = "double-ender-chest-1.2.1.jar";
             "hash" = "sha512-EpbNV/iRiYIkZvd7ug8DrpJEBwa4zzXmf75fqvSbkyhVBIuwrMLUxhBeUJK/JZKx9AykGO9pN1rrVCx7W95CtQ==";
         };
+        _3ZCTTerP = {
+            "id" = "3ZCTTerP";
+            "file" = "DoubleEnderChest-1.2.1-26.4.1.jar";
+            "hash" = "sha512-RLIoGKO9CAoOIB6R7yCYZUEdrrrvCJZWD9ZSmagT6zkXoR4J2J6UhpDm3/r4WwfjwWDPNr7kK8t2SmsdFXf8mQ==";
+        };
     in {
         "YMvRqwlL" = _YMvRqwlL;
         "mu3GqVz9" = _mu3GqVz9;
@@ -44,15 +49,17 @@ let
         "bTCDZHO3" = _bTCDZHO3;
         "4f1Ima86" = _4f1Ima86;
         "NJKRP2dl" = _NJKRP2dl;
+        "3ZCTTerP" = _3ZCTTerP;
         "fabric-26.2" = _bTCDZHO3;
         "fabric-26.3" = _4f1Ima86;
         "fabric-26.4" = _NJKRP2dl;
+        "fabric-26.4.1" = _3ZCTTerP;
         "pkg-1.0.0" = _YMvRqwlL;
         "pkg-1.1.0" = _mu3GqVz9;
         "pkg-1.1.1" = _HFf9vNs0;
         "pkg-1.2.0" = _vZeRTL3I;
-        "pkg-1.2.1" = _NJKRP2dl;
-        "default" = _NJKRP2dl;
+        "pkg-1.2.1" = _3ZCTTerP;
+        "default" = _3ZCTTerP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "real-double-ender-chest";

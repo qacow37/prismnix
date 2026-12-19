@@ -366,6 +366,11 @@ let
             "file" = "morezombievillagers-26.4.0-3.9.jar";
             "hash" = "sha512-tq7iwj/hf2vcU9KHl2WhS2r+aV25gXdKls+s+0Mi+fFs54v3YVgZWZP15Wt3tunwrGtamJY6LJXMuPXUvZGFKw==";
         };
+        _UiU3Lxur = {
+            "id" = "UiU3Lxur";
+            "file" = "morezombievillagers-26.4.1-3.9.jar";
+            "hash" = "sha512-Ev/jEGfPJX/t09iKQcKmvI86vNJTHm99Y1dk9C6G4x/VkBaHq+g1YCseyf/LxTFVXsEchLMM3eg3p5kgT8gVJg==";
+        };
     in {
         "alwXpg0j" = _alwXpg0j;
         "STfrDJJw" = _STfrDJJw;
@@ -440,6 +445,7 @@ let
         "uaTHMFfY" = _uaTHMFfY;
         "Y6ACeIZD" = _Y6ACeIZD;
         "ea0hv2my" = _ea0hv2my;
+        "UiU3Lxur" = _UiU3Lxur;
         "fabric-1.16.5" = _m8fayEBm;
         "fabric-1.18.2" = _sdZA5nyz;
         "fabric-1.19.2" = _oBLqjy7n;
@@ -470,6 +476,7 @@ let
         "fabric-26.2" = _M9NXYU6W;
         "fabric-26.3" = _uaTHMFfY;
         "fabric-26.4" = _ea0hv2my;
+        "fabric-26.4.1" = _UiU3Lxur;
         "forge-1.16.5" = _YQsGv58r;
         "forge-1.18.2" = _sdZA5nyz;
         "forge-1.19.2" = _oBLqjy7n;
@@ -498,6 +505,7 @@ let
         "forge-26.2" = _M9NXYU6W;
         "forge-26.3" = _uaTHMFfY;
         "forge-26.4" = _ea0hv2my;
+        "forge-26.4.1" = _UiU3Lxur;
         "quilt-1.18.2" = _sdZA5nyz;
         "quilt-1.19.2" = _oBLqjy7n;
         "quilt-1.19.3" = _KfCASrVD;
@@ -527,6 +535,7 @@ let
         "quilt-26.2" = _M9NXYU6W;
         "quilt-26.3" = _uaTHMFfY;
         "quilt-26.4" = _ea0hv2my;
+        "quilt-26.4.1" = _UiU3Lxur;
         "neoforge-1.20.2" = _iyoXj2Pv;
         "neoforge-1.20.1" = _djAvXdtV;
         "neoforge-1.20.3" = _Jhklnjob;
@@ -551,6 +560,7 @@ let
         "neoforge-26.2" = _M9NXYU6W;
         "neoforge-26.3" = _uaTHMFfY;
         "neoforge-26.4" = _ea0hv2my;
+        "neoforge-26.4.1" = _UiU3Lxur;
         "pkg-1.16.5-1.9-fabric" = _alwXpg0j;
         "pkg-1.18.2-1.9-fabric" = _STfrDJJw;
         "pkg-1.19.2-2.0-fabric" = _vU64MsHG;
@@ -624,7 +634,8 @@ let
         "pkg-26.3.0-3.9-fabric+forge+neo" = _uaTHMFfY;
         "pkg-26.1.2-3.9-fabric+forge+neo" = _Y6ACeIZD;
         "pkg-26.4.0-3.9-fabric+forge+neo" = _ea0hv2my;
-        "default" = _ea0hv2my;
+        "pkg-26.4.1-3.9-fabric+forge+neo" = _UiU3Lxur;
+        "default" = _UiU3Lxur;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-zombie-villagers";

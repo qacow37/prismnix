@@ -401,6 +401,26 @@ let
             "file" = "horsepowered-26.3-3.11.14.jar";
             "hash" = "sha512-3Xm1OK2YCcpt397w4H+KBsX/CkaZxDD3crQs62Wf/VPkhhCZBesKvdGCFBfojg3rzXTLEO3PZaEyB5ccStwZ5A==";
         };
+        _I0tKwk3B = {
+            "id" = "I0tKwk3B";
+            "file" = "horsepowered-26.3-3.11.15.jar";
+            "hash" = "sha512-WJn+VuLJf4Mug7I1yiNdrq/SVfMMmOkDQvyZobWml8DNzeeC7UOrcIQXeLf43Qun6/7VZtQ4qHinwoxFVQp1RQ==";
+        };
+        _YpYqzIb9 = {
+            "id" = "YpYqzIb9";
+            "file" = "horsepowered-26.1.2-3.11.14.jar";
+            "hash" = "sha512-ryyFGglb5LnBv3blYRQ02rzTg8eiBgtR2mGMz7gXB4KAEjBCEKPGI5ah8Ug0EpX/gR2DYm/5Zcz+oVyupcIavg==";
+        };
+        _pBsVkHXt = {
+            "id" = "pBsVkHXt";
+            "file" = "horsepowered-2.7.13.jar";
+            "hash" = "sha512-chCf07C+039RYHAaAGXZWVFdWonATJ2CZgmqZT4wJbvSdr+6hRsAbmdTTtFFKUIBytv1cggxf0YM1dZZds1VBA==";
+        };
+        _KLLTOlb4 = {
+            "id" = "KLLTOlb4";
+            "file" = "horsepowered-1.20.1-1.8.10.jar";
+            "hash" = "sha512-hdwjGR7DAQQQxwzRm9o6vi3mMqJ3C+rBl6C14Tg+xYWrnZ0LlLv3RxzFIgZWVx8Yj8qO0+/8hi4l7M4pDhRUKg==";
+        };
     in {
         "5xscmv40" = _5xscmv40;
         "mhaDxp7D" = _mhaDxp7D;
@@ -482,11 +502,15 @@ let
         "X0ZI9DNg" = _X0ZI9DNg;
         "TcrOe30b" = _TcrOe30b;
         "GYdBJ95M" = _GYdBJ95M;
-        "forge-1.20.1" = _GQC2ixKB;
-        "neoforge-1.21.1" = _ZzH56WBr;
+        "I0tKwk3B" = _I0tKwk3B;
+        "YpYqzIb9" = _YpYqzIb9;
+        "pBsVkHXt" = _pBsVkHXt;
+        "KLLTOlb4" = _KLLTOlb4;
+        "forge-1.20.1" = _KLLTOlb4;
+        "neoforge-1.21.1" = _pBsVkHXt;
         "neoforge-26.1.1" = _GZznHXdD;
-        "neoforge-26.1.2" = _TcrOe30b;
-        "neoforge-26.3" = _GYdBJ95M;
+        "neoforge-26.1.2" = _YpYqzIb9;
+        "neoforge-26.3" = _I0tKwk3B;
         "pkg-1.0.0" = _5xscmv40;
         "pkg-2.0.0" = _mhaDxp7D;
         "pkg-26.1.1-3.1.2" = _Niv1XMTc;
@@ -566,7 +590,11 @@ let
         "pkg-26.3-3.11.13" = _X0ZI9DNg;
         "pkg-26.1.2-3.11.13" = _TcrOe30b;
         "pkg-26.3-3.11.14" = _GYdBJ95M;
-        "default" = _GYdBJ95M;
+        "pkg-26.3-3.11.15" = _I0tKwk3B;
+        "pkg-26.1.2-3.11.14" = _YpYqzIb9;
+        "pkg-2.7.13" = _pBsVkHXt;
+        "pkg-1.20.1-1.8.10" = _KLLTOlb4;
+        "default" = _KLLTOlb4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "horse-powered";

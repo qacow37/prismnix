@@ -156,6 +156,26 @@ let
             "file" = "shutterup-neoforge-1.21.1-1.2.1.jar";
             "hash" = "sha512-v6D0lGpL/Szgg2pbKni1jGcqhjBVUt58DTngFBfUIYGEE/0cOS0CsQRVwwns/IXSy5kium/AearWqj+UzBT5yA==";
         };
+        _lUqD1jzg = {
+            "id" = "lUqD1jzg";
+            "file" = "shutterup-fabric-1.20.1-1.2.2.jar";
+            "hash" = "sha512-iTE+82D9Ns9rJY/ndgJad7ZkzlNw0Kk+9ad4sz3DeA52kQcpLOY4H1c64UHkwKAaaP00MJhgakHDo7LBHE089w==";
+        };
+        _g5ELrqbW = {
+            "id" = "g5ELrqbW";
+            "file" = "shutterup-forge-1.20.1-1.2.2.jar";
+            "hash" = "sha512-wXUmG0OonF8+qjm9frv6ookJWtGgt0jGe3O/F3/zEdJ0RES9az82OhuaSbSX1k5ZUs0GCrZ5/yHgWv6aFw0YNQ==";
+        };
+        _FJmSy8rV = {
+            "id" = "FJmSy8rV";
+            "file" = "shutterup-fabric-1.21.1-1.2.2.jar";
+            "hash" = "sha512-EPaK3NuehE7iDHGkCO7g7ldihjelFEtYY+9VF1p2I2eZPo05Ynm2c1R8A8KcfzEywrR5DTWcODRS576w1s0FHw==";
+        };
+        _Iq3rZDKE = {
+            "id" = "Iq3rZDKE";
+            "file" = "shutterup-neoforge-1.21.1-1.2.2.jar";
+            "hash" = "sha512-BOfdQqCkbBxsHX93RQQ8Y7dqy1mBZ76hn2NgG9waa9d9rsm1if+XB/EnRSEjFBl4Y2gZp/GpiKkXPKXmn808QQ==";
+        };
     in {
         "nYxSz9QW" = _nYxSz9QW;
         "To769Jpm" = _To769Jpm;
@@ -188,10 +208,14 @@ let
         "iDv8pd0z" = _iDv8pd0z;
         "sgUHjSdD" = _sgUHjSdD;
         "TD1eSiAd" = _TD1eSiAd;
-        "fabric-1.21.1" = _sgUHjSdD;
-        "fabric-1.20.1" = _TlbQpWux;
-        "neoforge-1.21.1" = _TD1eSiAd;
-        "forge-1.20.1" = _iDv8pd0z;
+        "lUqD1jzg" = _lUqD1jzg;
+        "g5ELrqbW" = _g5ELrqbW;
+        "FJmSy8rV" = _FJmSy8rV;
+        "Iq3rZDKE" = _Iq3rZDKE;
+        "fabric-1.21.1" = _FJmSy8rV;
+        "fabric-1.20.1" = _lUqD1jzg;
+        "neoforge-1.21.1" = _Iq3rZDKE;
+        "forge-1.20.1" = _g5ELrqbW;
         "pkg-1.0.1" = _LB5vOL9R;
         "pkg-1.0.4" = _XgE9Fj24;
         "pkg-1.0.5" = _AeegYHoT;
@@ -203,7 +227,11 @@ let
         "pkg-1.2.1-1.20.1-forge" = _iDv8pd0z;
         "pkg-1.2.1-1.21.1-fabric" = _sgUHjSdD;
         "pkg-1.2.1-1.21.1-neoforge" = _TD1eSiAd;
-        "default" = _TD1eSiAd;
+        "pkg-1.2.2-1.20.1-fabric" = _lUqD1jzg;
+        "pkg-1.2.2-1.20.1-forge" = _g5ELrqbW;
+        "pkg-1.2.2-1.21.1-fabric" = _FJmSy8rV;
+        "pkg-1.2.2-1.21.1-neoforge" = _Iq3rZDKE;
+        "default" = _Iq3rZDKE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shutter-up";

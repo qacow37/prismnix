@@ -201,6 +201,16 @@ let
             "file" = "TimberReplant-5.3.0.jar";
             "hash" = "sha512-fQP5XTHvAN8te3Uzd12/qlPIXq+K8aJRuUmOuKQGsKxztcLagBUYpq4hwQ1JyyP1urZGp3y8o7LjSMHNzXQAAg==";
         };
+        _BdGQOdXZ = {
+            "id" = "BdGQOdXZ";
+            "file" = "TimberReplant-5.4.0.jar";
+            "hash" = "sha512-iiYqr7Rpssc1Jcd1BznZQlZZnyDofo1VvwCq2AshWmz+/XQR+GlGovqcee8R/aWxgwzeCp/Wqujn9WRvfPSmnw==";
+        };
+        _kYmdlWxv = {
+            "id" = "kYmdlWxv";
+            "file" = "TimberReplant-5.5.0.jar";
+            "hash" = "sha512-7PeeRfVDjrpHxgETzr0Lr51PsjSKXj7f663AcBIl1NJ1E8rtibmx+5tH2CZkm4sVHCFQv3SIKRdwsE36Yzhdaw==";
+        };
     in {
         "mKL4HPe3" = _mKL4HPe3;
         "8vHOCu9W" = _8vHOCu9W;
@@ -242,6 +252,8 @@ let
         "MA4td645" = _MA4td645;
         "UkpGQ7yh" = _UkpGQ7yh;
         "7NtLRLnD" = _7NtLRLnD;
+        "BdGQOdXZ" = _BdGQOdXZ;
+        "kYmdlWxv" = _kYmdlWxv;
         "forge-1.21" = _mKL4HPe3;
         "forge-1.20.1" = _87vcwepU;
         "forge-1.20.2" = _8vHOCu9W;
@@ -279,7 +291,9 @@ let
         "fabric-26.1.1" = _86oPSLxR;
         "fabric-26.1.2" = _86oPSLxR;
         "fabric-26.2" = _QUcbnHQX;
-        "fabric-26.3" = _MA4td645;
+        "fabric-26.3" = _BdGQOdXZ;
+        "fabric-26.4.1" = _kYmdlWxv;
+        "fabric-26.4" = _kYmdlWxv;
         "quilt-1.21.1" = _93RSoe3a;
         "quilt-1.21.2" = _93RSoe3a;
         "quilt-1.21.3" = _93RSoe3a;
@@ -294,7 +308,7 @@ let
         "quilt-1.19.3" = _J7A0wxJl;
         "quilt-1.19.4" = _J7A0wxJl;
         "quilt-1.21.11" = _Kx4qq8mm;
-        "quilt-26.3" = _MA4td645;
+        "quilt-26.3" = _BdGQOdXZ;
         "bukkit-1.20" = _FZBrpvMO;
         "bukkit-1.20.1" = _FZBrpvMO;
         "bukkit-1.20.2" = _FZBrpvMO;
@@ -437,7 +451,9 @@ let
         "pkg-5.1.0" = _MA4td645;
         "pkg-5.2.0" = _UkpGQ7yh;
         "pkg-5.3.0" = _7NtLRLnD;
-        "default" = _7NtLRLnD;
+        "pkg-5.4.0" = _BdGQOdXZ;
+        "pkg-5.5.0" = _kYmdlWxv;
+        "default" = _kYmdlWxv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "timberreplant";

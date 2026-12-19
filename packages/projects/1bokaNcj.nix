@@ -6516,6 +6516,11 @@ let
             "file" = "xaerominimap-neoforge-26.4-26.6.6.jar";
             "hash" = "sha512-mwG3jrx5DTPt4fwSw2I7FmAcoJ7a0rnvP+lxpULou0oocKD0aETi/a4lsjBUtSwS4LI3TD/qS4LumNd1MDSXkQ==";
         };
+        _4Ud4dilo = {
+            "id" = "4Ud4dilo";
+            "file" = "xaerominimap-forge-26.4-26.6.7.jar";
+            "hash" = "sha512-6pA8pZ0jsTr6CX/QQoMEOK6UQi6ddHYbwviOKGrs5/1v7rbIoM9GnUuxorJBsiljowi6RBt6oMrbBHAMm4yZmQ==";
+        };
     in {
         "w0s3P0Nx" = _w0s3P0Nx;
         "HuGurbB3" = _HuGurbB3;
@@ -7820,6 +7825,7 @@ let
         "PxGWoVBA" = _PxGWoVBA;
         "RtnsXSIr" = _RtnsXSIr;
         "FO6GtJ8x" = _FO6GtJ8x;
+        "4Ud4dilo" = _4Ud4dilo;
         "forge-1.7.10" = _EeB36MIM;
         "forge-1.8.9" = _ajhC0UFK;
         "forge-1.12.2" = _5RQMTvSN;
@@ -7855,7 +7861,7 @@ let
         "forge-26.1.2" = _lcFJeaWx;
         "forge-26.2" = _DC5rzFIK;
         "forge-26.3" = _laiSOREa;
-        "forge-26.4" = _pK2W5GqG;
+        "forge-26.4" = _4Ud4dilo;
         "fabric-1.16.2" = _L9dtgutr;
         "fabric-1.16.3" = _L9dtgutr;
         "fabric-1.16.4" = _L9dtgutr;
@@ -9255,7 +9261,8 @@ let
         "pkg-neoforge-26.4-26.6.5" = _PxGWoVBA;
         "pkg-fabric-26.4-26.6.4" = _RtnsXSIr;
         "pkg-neoforge-26.4-26.6.6" = _FO6GtJ8x;
-        "default" = _FO6GtJ8x;
+        "pkg-forge-26.4-26.6.7" = _4Ud4dilo;
+        "default" = _4Ud4dilo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaeros-minimap";

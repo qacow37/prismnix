@@ -646,6 +646,21 @@ let
             "file" = "limboapi-1.2.0.jar";
             "hash" = "sha512-6SQTcUwBo0IK73HpNQGRPCwqBdGMU093sIQJ17AafzzaOXVurRZG+C4OhPp8exdKNftCfyEQlT0hiEuv8gKUJg==";
         };
+        _vIkGxxMP = {
+            "id" = "vIkGxxMP";
+            "file" = "limboapi-1.2.0.jar";
+            "hash" = "sha512-Ob/uj4Yh9mWTfFc/RTKqFa9yXGQXqyqTKMsyV1J0CqGaHUyLsjyYivCZbJ8ZT1jNRvUAnFAn5nOHGEe7HqvekA==";
+        };
+        _NjBT3N3t = {
+            "id" = "NjBT3N3t";
+            "file" = "limboapi-1.2.0.jar";
+            "hash" = "sha512-ucMg+M7dLdDbTTOLOJKpikOyK9JABRuwe5uYUGg0lNMkIUaGWZ424s5QPGc3COtfBl4kwMeOictp2d6p7xeKQw==";
+        };
+        _H9AkaXHO = {
+            "id" = "H9AkaXHO";
+            "file" = "limboapi-1.2.0.jar";
+            "hash" = "sha512-6IY9MQLn7YCj860VF0q3O+aM+na8M46BuLr7mBP62uEOOJ/wrwrc7RVAi1lGed1Fw3XaXfn8QfK9NhjxbF6wHw==";
+        };
     in {
         "kAXjvSyA" = _kAXjvSyA;
         "jvOIhgiX" = _jvOIhgiX;
@@ -776,8 +791,11 @@ let
         "FTUmgXqI" = _FTUmgXqI;
         "AAxCdKua" = _AAxCdKua;
         "t3ubhGQB" = _t3ubhGQB;
+        "vIkGxxMP" = _vIkGxxMP;
+        "NjBT3N3t" = _NjBT3N3t;
+        "H9AkaXHO" = _H9AkaXHO;
         "velocity-1.19.3" = _yRzHH5NO;
-        "velocity-1.7.2" = _t3ubhGQB;
+        "velocity-1.7.2" = _H9AkaXHO;
         "pkg-1.0.7" = _kAXjvSyA;
         "pkg-1.0.8" = _jvOIhgiX;
         "pkg-1.0.9" = _pwxfdOes;
@@ -903,7 +921,10 @@ let
         "pkg-a8134b3" = _FTUmgXqI;
         "pkg-46ab1a3" = _AAxCdKua;
         "pkg-81c1d04" = _t3ubhGQB;
-        "default" = _t3ubhGQB;
+        "pkg-a965e7e" = _vIkGxxMP;
+        "pkg-de67779" = _NjBT3N3t;
+        "pkg-4ec8645" = _H9AkaXHO;
+        "default" = _H9AkaXHO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "limboapi";

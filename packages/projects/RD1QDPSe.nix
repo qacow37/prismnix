@@ -111,6 +111,16 @@ let
             "file" = "easy_commands-2.4.2-26.4+neoforge.jar";
             "hash" = "sha512-dCB7FId9o5CYBkWwndrZwO6F4sYWtscqL/oCHEDGPYkOqJDpDjex3Q3RCLgvULYWCFoqtG7VtpuK2+0CqvFV7g==";
         };
+        _vaka6K0E = {
+            "id" = "vaka6K0E";
+            "file" = "easy_commands-2.4.3-26.4.1+fabric.jar";
+            "hash" = "sha512-WLm5BvJJynFVoMGPpvVlnswEhV/z56MF9OSF3B5WEJWdOWc7ddISZU8JK9vHUoO64RVmbsuherCbwIkZ0Pz6EQ==";
+        };
+        _NGTPou3R = {
+            "id" = "NGTPou3R";
+            "file" = "easy_commands-2.4.3-26.4.1+neoforge.jar";
+            "hash" = "sha512-g6aB+SlUDlxxMcyveX5/vUUGXkqr47lJlJ+6J2loSAD8u3A1qw9KvQGXk526XdtufRdSUnzD6Z0drNsyCOA9QQ==";
+        };
     in {
         "HSFxsipH" = _HSFxsipH;
         "IdmZw0CX" = _IdmZw0CX;
@@ -134,18 +144,22 @@ let
         "trU7boB1" = _trU7boB1;
         "lJlU5zg8" = _lJlU5zg8;
         "aY2sPZfx" = _aY2sPZfx;
+        "vaka6K0E" = _vaka6K0E;
+        "NGTPou3R" = _NGTPou3R;
         "fabric-1.20.4" = _Yjvorqkm;
         "fabric-1.20.2" = _Yjvorqkm;
         "fabric-1.20.3" = _Yjvorqkm;
         "fabric-26.2" = _fOzdGo0I;
         "fabric-26.3" = _UHKKPWmD;
-        "fabric-26.4" = _lJlU5zg8;
+        "fabric-26.4" = _vaka6K0E;
+        "fabric-26.4.1" = _vaka6K0E;
         "quilt-1.20.2" = _Yjvorqkm;
         "quilt-1.20.3" = _Yjvorqkm;
         "quilt-1.20.4" = _Yjvorqkm;
         "neoforge-26.2" = _F0wCy1GL;
         "neoforge-26.3" = _trU7boB1;
-        "neoforge-26.4" = _aY2sPZfx;
+        "neoforge-26.4" = _NGTPou3R;
+        "neoforge-26.4.1" = _NGTPou3R;
         "pkg-1.0" = _HSFxsipH;
         "pkg-1.1.0" = _IdmZw0CX;
         "pkg-1.2.0" = _U78fdXtj;
@@ -168,7 +182,9 @@ let
         "pkg-2.4.1-26.3+neoforge" = _trU7boB1;
         "pkg-2.4.2-26.4+fabric" = _lJlU5zg8;
         "pkg-2.4.2-26.4+neoforge" = _aY2sPZfx;
-        "default" = _aY2sPZfx;
+        "pkg-2.4.3-26.4.1+fabric" = _vaka6K0E;
+        "pkg-2.4.3-26.4.1+neoforge" = _NGTPou3R;
+        "default" = _NGTPou3R;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fesuoy-easy-commands";

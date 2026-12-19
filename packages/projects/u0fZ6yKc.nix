@@ -56,6 +56,16 @@ let
             "file" = "clickthrough-26.3-neoforge-1.0.0.jar";
             "hash" = "sha512-9J0ZPtAOMZoAN2bcVkPtJxf5oQIlMQcOErgU/RK1iBYuCkt1Y3IUCoosZS8l9oDo/rmoy6f6O/qkMZbjciQa/Q==";
         };
+        _cv6kLkWc = {
+            "id" = "cv6kLkWc";
+            "file" = "clickthrough-26.4-neoforge-1.0.0.jar";
+            "hash" = "sha512-Bzk5BcpOkQ1Mc6FLhrWJqt+2NWey06v/dixqj+X1OkvonEr4dy75MEpSASiSUIgWQPH2BJF8rMc/SitUu9T0eg==";
+        };
+        _iQjACJb8 = {
+            "id" = "iQjACJb8";
+            "file" = "clickthrough-26.4-forge-1.0.0.jar";
+            "hash" = "sha512-qGPzK8iH5+NjNGPMI/jmPHOLYLs5EdPrrd2dl1r8os9fnyPpmffoQsvrQoto02wUVCMxQQbD0yPJONdrZ7xLEQ==";
+        };
     in {
         "TlwxRB7E" = _TlwxRB7E;
         "AO5xJzPS" = _AO5xJzPS;
@@ -68,6 +78,8 @@ let
         "383k3HNW" = _383k3HNW;
         "U5wQFYJn" = _U5wQFYJn;
         "gY67CAul" = _gY67CAul;
+        "cv6kLkWc" = _cv6kLkWc;
+        "iQjACJb8" = _iQjACJb8;
         "forge-1.19.2" = _TlwxRB7E;
         "forge-1.20" = _AO5xJzPS;
         "forge-1.20.1" = _AO5xJzPS;
@@ -93,6 +105,8 @@ let
         "forge-26.1.2" = _G8UOOEWC;
         "forge-26.2" = _GfPuwN4I;
         "forge-26.3" = _U5wQFYJn;
+        "forge-26.4.1" = _iQjACJb8;
+        "forge-26.4" = _iQjACJb8;
         "neoforge-1.20.2" = _GN7u2sDx;
         "neoforge-1.20.3" = _GN7u2sDx;
         "neoforge-1.20.4" = _GN7u2sDx;
@@ -115,9 +129,11 @@ let
         "neoforge-26.1.2" = _MeS09JgF;
         "neoforge-26.2" = _383k3HNW;
         "neoforge-26.3" = _gY67CAul;
+        "neoforge-26.4.1" = _cv6kLkWc;
+        "neoforge-26.4" = _cv6kLkWc;
         "pkg-1.0" = _TlwxRB7E;
-        "pkg-1.0.0" = _gY67CAul;
-        "default" = _gY67CAul;
+        "pkg-1.0.0" = _iQjACJb8;
+        "default" = _iQjACJb8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clickthrough-forge";

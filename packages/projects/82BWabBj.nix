@@ -151,6 +151,11 @@ let
             "file" = "enchantmentlevelcapindicator-26.4.0-2.0.jar";
             "hash" = "sha512-8EpEDRbc6KDE1EHBhW6OX/e0Wf/TP26nwiKTQxrqq66hbvb7Nn9rWgnBUkj1G6QzVZ+RVTfjPXWq7fDeAI2Bsw==";
         };
+        _FkVmJd6q = {
+            "id" = "FkVmJd6q";
+            "file" = "enchantmentlevelcapindicator-26.4.1-2.0.jar";
+            "hash" = "sha512-N5acDgFksZ47VIrxT+dqM4GRH4OkUNayDYwpS3bVP9KrfwnG+d7ei7v+2urA8/E7WoNjeWrPqU4jRXGysCVIww==";
+        };
     in {
         "aHwra3e6" = _aHwra3e6;
         "TE2C00d3" = _TE2C00d3;
@@ -182,6 +187,7 @@ let
         "MjrXMgo9" = _MjrXMgo9;
         "EVS97wj5" = _EVS97wj5;
         "abX25qhS" = _abX25qhS;
+        "FkVmJd6q" = _FkVmJd6q;
         "fabric-1.20.1" = _dzVc8lgQ;
         "fabric-1.21" = _m6uY5lhx;
         "fabric-1.21.1" = _m6uY5lhx;
@@ -199,6 +205,7 @@ let
         "fabric-26.2" = _8a0jJryO;
         "fabric-26.3" = _EVS97wj5;
         "fabric-26.4" = _abX25qhS;
+        "fabric-26.4.1" = _FkVmJd6q;
         "forge-1.20.1" = _dzVc8lgQ;
         "forge-1.21" = _m6uY5lhx;
         "forge-1.21.1" = _m6uY5lhx;
@@ -216,6 +223,7 @@ let
         "forge-26.2" = _8a0jJryO;
         "forge-26.3" = _EVS97wj5;
         "forge-26.4" = _abX25qhS;
+        "forge-26.4.1" = _FkVmJd6q;
         "neoforge-1.20.1" = _dzVc8lgQ;
         "neoforge-1.21" = _m6uY5lhx;
         "neoforge-1.21.1" = _m6uY5lhx;
@@ -233,6 +241,7 @@ let
         "neoforge-26.2" = _8a0jJryO;
         "neoforge-26.3" = _EVS97wj5;
         "neoforge-26.4" = _abX25qhS;
+        "neoforge-26.4.1" = _FkVmJd6q;
         "quilt-1.20.1" = _dzVc8lgQ;
         "quilt-1.21" = _m6uY5lhx;
         "quilt-1.21.1" = _m6uY5lhx;
@@ -250,6 +259,7 @@ let
         "quilt-26.2" = _8a0jJryO;
         "quilt-26.3" = _EVS97wj5;
         "quilt-26.4" = _abX25qhS;
+        "quilt-26.4.1" = _FkVmJd6q;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _aHwra3e6;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _TE2C00d3;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _SwdKo84S;
@@ -280,7 +290,8 @@ let
         "pkg-26.1.2-2.0-fabric+forge+neo" = _MjrXMgo9;
         "pkg-26.3.0-2.0-fabric+forge+neo" = _EVS97wj5;
         "pkg-26.4.0-2.0-fabric+forge+neo" = _abX25qhS;
-        "default" = _abX25qhS;
+        "pkg-26.4.1-2.0-fabric+forge+neo" = _FkVmJd6q;
+        "default" = _FkVmJd6q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-level-cap-indicator";

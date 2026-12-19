@@ -231,6 +231,11 @@ let
             "file" = "Hydro Reanimodel Pack 1.03.zip";
             "hash" = "sha512-TlqZwcbFTiQI32yGMNl0YM0bA9vThKRmgaYEFlz+HWllgOytooT0Qa4NPNsOlRqZ0JBlVc2+UTySpa9DTVPCsA==";
         };
+        _n0SN8c1i = {
+            "id" = "n0SN8c1i";
+            "file" = "Hydro Reanimodel Pack 1.04.zip";
+            "hash" = "sha512-64cfBaQSoLWMG5P+tl4BfdqVkeutmfEDGjekJTHkPbOqC/kZloWht2zyjbBzPxI1xEBGc7uF0G2REtWH1CLfBg==";
+        };
     in {
         "emz9ALpO" = _emz9ALpO;
         "drssTVTf" = _drssTVTf;
@@ -278,10 +283,11 @@ let
         "OHALi5nV" = _OHALi5nV;
         "y3uAbzsm" = _y3uAbzsm;
         "1mDSdPP7" = _1mDSdPP7;
+        "n0SN8c1i" = _n0SN8c1i;
         "datapack-1.20.1" = _emz9ALpO;
-        "datapack-1.21.1" = _1mDSdPP7;
+        "datapack-1.21.1" = _n0SN8c1i;
         "datapack-24w12a" = _OHALi5nV;
-        "minecraft-1.21.1" = _1mDSdPP7;
+        "minecraft-1.21.1" = _n0SN8c1i;
         "pkg-0.0.5" = _emz9ALpO;
         "pkg-0.0.6" = _drssTVTf;
         "pkg-0.0.7" = _7nr1hJTJ;
@@ -302,7 +308,8 @@ let
         "pkg-1.02" = _xNDcJiVo;
         "pkg-1.02a" = _y3uAbzsm;
         "pkg-1.03" = _1mDSdPP7;
-        "default" = _1mDSdPP7;
+        "pkg-1.04" = _n0SN8c1i;
+        "default" = _n0SN8c1i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hydro-reanimodel-pack";

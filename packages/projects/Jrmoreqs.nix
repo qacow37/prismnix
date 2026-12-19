@@ -1476,6 +1476,11 @@ let
             "file" = "AdvancedBackups-forge-1.12-3.7.2.jar";
             "hash" = "sha512-uSTBtqdXklc6SJxX8plG6yITlvsG1UJoQJfmutrtK0qprn24YdwmaObOy4lguUlEi5EgzKzdxr5i9yFEfyVj2A==";
         };
+        _r3aKiDj0 = {
+            "id" = "r3aKiDj0";
+            "file" = "AdvancedBackups-forge-1.12-3.7.3.jar";
+            "hash" = "sha512-hj5gLrpljp46SQHU+DKOBB23mVz60fgoYEqgZRq+DxCe4z0swTNy8tGOrRcHgg3mHRhOJyhXq2z9vix3nuNIfg==";
+        };
     in {
         "qqtc20zJ" = _qqtc20zJ;
         "y7szJxzx" = _y7szJxzx;
@@ -1772,8 +1777,9 @@ let
         "7sX6c8ib" = _7sX6c8ib;
         "kLUZZ2KH" = _kLUZZ2KH;
         "TGH8XYhm" = _TGH8XYhm;
+        "r3aKiDj0" = _r3aKiDj0;
         "forge-1.7.10" = _OUGtkaRl;
-        "forge-1.12.2" = _TGH8XYhm;
+        "forge-1.12.2" = _r3aKiDj0;
         "forge-1.16.4" = _IwtxWpUY;
         "forge-1.16.5" = _IwtxWpUY;
         "forge-1.18" = _PswmgaXc;
@@ -1871,7 +1877,8 @@ let
         "pkg-3.7" = _ZqBuLT2M;
         "pkg-3.7.1" = _kLUZZ2KH;
         "pkg-3.7.2" = _TGH8XYhm;
-        "default" = _TGH8XYhm;
+        "pkg-3.7.3" = _r3aKiDj0;
+        "default" = _r3aKiDj0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-backups";

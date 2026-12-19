@@ -176,6 +176,16 @@ let
             "file" = "andromeda-origins-1.4.89+1.21.1-fabric.jar";
             "hash" = "sha512-3sUEVD2C4cRsxQw61qcdBCd52HghMKgwnOzMiN4ttnUVYI2muV2h116NG68iDkZM1R9+oIn0FfAgQfECyiuKQg==";
         };
+        _FpXWtS0J = {
+            "id" = "FpXWtS0J";
+            "file" = "andromeda-origins-1.4.90+1.21.1-neoforge.jar";
+            "hash" = "sha512-LjMbcZDpXgojyktpp6Z5CYTf6P80IxX33//xJB9tjCOHNuWQoefBI9Me/rlktRDnCn0oMQhBGIrcJDyk9VyLbw==";
+        };
+        _LalcGqe2 = {
+            "id" = "LalcGqe2";
+            "file" = "andromeda-origins-1.4.90+1.21.1-fabric.jar";
+            "hash" = "sha512-bkAUsdfv6kxA5n30yQTSoAGKhIpESmEo5FACA+Zg0OGlwvYwCBipYH2qeo85eVc2Gfg+kNiQ8B/Om5ZYIIM53g==";
+        };
     in {
         "hQ3GH3yI" = _hQ3GH3yI;
         "knVeaI6N" = _knVeaI6N;
@@ -212,8 +222,10 @@ let
         "TVxHsfq1" = _TVxHsfq1;
         "PqjTeCfD" = _PqjTeCfD;
         "JuhNzkv2" = _JuhNzkv2;
-        "fabric-1.21.1" = _JuhNzkv2;
-        "neoforge-1.21.1" = _PqjTeCfD;
+        "FpXWtS0J" = _FpXWtS0J;
+        "LalcGqe2" = _LalcGqe2;
+        "fabric-1.21.1" = _LalcGqe2;
+        "neoforge-1.21.1" = _FpXWtS0J;
         "pkg-1.4.5" = _hQ3GH3yI;
         "pkg-1.4.7" = _knVeaI6N;
         "pkg-1.4.46" = _7NwEA3TB;
@@ -249,7 +261,9 @@ let
         "pkg-1.4.88+1.21.1-neoforge" = _TVxHsfq1;
         "pkg-1.4.89+1.21.1-neoforge" = _PqjTeCfD;
         "pkg-1.4.89+1.21.1-fabric" = _JuhNzkv2;
-        "default" = _JuhNzkv2;
+        "pkg-1.4.90+1.21.1-neoforge" = _FpXWtS0J;
+        "pkg-1.4.90+1.21.1-fabric" = _LalcGqe2;
+        "default" = _LalcGqe2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "andromeda-origins";

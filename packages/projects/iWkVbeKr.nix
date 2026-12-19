@@ -101,6 +101,11 @@ let
             "file" = "glideaway-1.12.0+26.4-rc-2.jar";
             "hash" = "sha512-pNWTWGMgjLNo4M7w/Mk5M0ecn7IQmkAXThaIh79Y17lYOaoC8reLcuremmZVveJWo26DIKrnfXvmjYwzhE7fwg==";
         };
+        _qb03QNRa = {
+            "id" = "qb03QNRa";
+            "file" = "glideaway-1.12.1+26.4.1.jar";
+            "hash" = "sha512-OEbecA8RNI7TLWiQmQA77qDem1AzRRtpRsCVeN1s6jU+HoG2Eik/ff4UOxkhttJhhL+Jg8GFv9RlmLG/C92AGg==";
+        };
     in {
         "jXRfaWdl" = _jXRfaWdl;
         "yQEvGIIm" = _yQEvGIIm;
@@ -122,6 +127,7 @@ let
         "zEJwe7El" = _zEJwe7El;
         "Z8AiDD6O" = _Z8AiDD6O;
         "AUBPrgBo" = _AUBPrgBo;
+        "qb03QNRa" = _qb03QNRa;
         "fabric-1.20.4" = _go1RyWf6;
         "fabric-1.20.6" = _vSjqavtj;
         "fabric-1.21" = _9CFg8MHM;
@@ -144,6 +150,8 @@ let
         "fabric-26.3-rc-1" = _Z8AiDD6O;
         "fabric-26.3" = _Z8AiDD6O;
         "fabric-26.4-rc-2" = _AUBPrgBo;
+        "fabric-26.4.1" = _qb03QNRa;
+        "fabric-26.4" = _qb03QNRa;
         "quilt-1.20.4" = _go1RyWf6;
         "quilt-1.20.6" = _vSjqavtj;
         "quilt-1.21" = _9CFg8MHM;
@@ -179,7 +187,8 @@ let
         "pkg-1.10.0+26.2" = _zEJwe7El;
         "pkg-1.11.0+26.3-rc-1" = _Z8AiDD6O;
         "pkg-1.12.0+26.4-rc-2" = _AUBPrgBo;
-        "default" = _AUBPrgBo;
+        "pkg-1.12.1+26.4.1" = _qb03QNRa;
+        "default" = _qb03QNRa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glide-away";

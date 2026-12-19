@@ -251,6 +251,16 @@ let
             "file" = "nocapes-fabric-1.104.1+26.3.jar";
             "hash" = "sha512-I8eq4NdBauYmXynFF3pu4vXpoei4rKcvxElozJt40/R5uPr3cp4XvIeIuhjKjSP3qVEuPIn1k4BVhJXkABuWjg==";
         };
+        _t7OHYSgZ = {
+            "id" = "t7OHYSgZ";
+            "file" = "nocapes-neoforge-1.104.2+26.3.jar";
+            "hash" = "sha512-e7pdV9IbFngV3SWMs4NT7/CEQuXyhglTQUkhWin2CpDU6WZlTBAjEmXexIigtnbFV9ni/PkrFWW5c5zBjyKQxA==";
+        };
+        _QFfDck96 = {
+            "id" = "QFfDck96";
+            "file" = "nocapes-fabric-1.104.2+26.3.jar";
+            "hash" = "sha512-JSV+TTI4zMERuidYgyfTR6MYC58D6vrF90pEHfgzQ/dLLvtICrIYSVbtmCPjD8iO8BR9Fz6DNBpfbfaPSSS5hQ==";
+        };
     in {
         "lHsHVB66" = _lHsHVB66;
         "d0UcvBGB" = _d0UcvBGB;
@@ -302,6 +312,8 @@ let
         "Hpe1FBj5" = _Hpe1FBj5;
         "LnGtm7pZ" = _LnGtm7pZ;
         "vIla95k8" = _vIla95k8;
+        "t7OHYSgZ" = _t7OHYSgZ;
+        "QFfDck96" = _QFfDck96;
         "neoforge-1.21" = _3Q2JanvV;
         "neoforge-1.21.1" = _3Q2JanvV;
         "neoforge-1.21.2" = _TZ2YaDSp;
@@ -318,7 +330,9 @@ let
         "neoforge-26.1.1" = _bbxlpFVr;
         "neoforge-26.1.2" = _bbxlpFVr;
         "neoforge-26.2" = _TEn46iZg;
-        "neoforge-26.3" = _LnGtm7pZ;
+        "neoforge-26.3" = _t7OHYSgZ;
+        "neoforge-26.4" = _t7OHYSgZ;
+        "neoforge-26.4.1" = _t7OHYSgZ;
         "fabric-1.21" = _lCqfYlYd;
         "fabric-1.21.1" = _lCqfYlYd;
         "fabric-1.21.2" = _g6UjMJWz;
@@ -335,7 +349,9 @@ let
         "fabric-26.1.1" = _mTEtREVw;
         "fabric-26.1.2" = _mTEtREVw;
         "fabric-26.2" = _Hpe1FBj5;
-        "fabric-26.3" = _vIla95k8;
+        "fabric-26.3" = _QFfDck96;
+        "fabric-26.4" = _QFfDck96;
+        "fabric-26.4.1" = _QFfDck96;
         "pkg-0.1.0" = _d0UcvBGB;
         "pkg-1.0.0+1.21" = _lT219Rui;
         "pkg-1.0.1+1.21" = _C471JzkL;
@@ -361,7 +377,8 @@ let
         "pkg-1.102.2+26.1.2" = _mTEtREVw;
         "pkg-1.103.2+26.2" = _Hpe1FBj5;
         "pkg-1.104.1+26.3" = _vIla95k8;
-        "default" = _vIla95k8;
+        "pkg-1.104.2+26.3" = _QFfDck96;
+        "default" = _QFfDck96;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nocapes";

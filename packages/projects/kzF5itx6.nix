@@ -391,6 +391,21 @@ let
             "file" = "voltaic-1.21.4-1.2.4.jar";
             "hash" = "sha512-Cx7tRu5P8YCpyKGhHryvH12DVWe6w5jaSUaum1fuRJ8N8zDv0REEGe3P2qzfA0G4NLHPXavRU0U7dNBJpvjzKw==";
         };
+        _kgAy2I37 = {
+            "id" = "kgAy2I37";
+            "file" = "voltaic-1.21.5-1.2.4.jar";
+            "hash" = "sha512-qQu5iGRV5Tm3TurXeZ5Vs8IBLZ2hUaRcBhttNRVfjQqmiUGr7sEvd2GBuq3/Wv0IlxkmTMU4hZKSPPqcb94k8Q==";
+        };
+        _po7XqcYO = {
+            "id" = "po7XqcYO";
+            "file" = "Voltaic-1.21.8-1.2.4.jar";
+            "hash" = "sha512-bIqktNdebO9cKJEJ9Yn25DA4ERxLhZ3t7CjAfSLY9GnN2YGgEqR7zJWoIs+QUiKzMK9c78Ar+ZwN4D0c9LtNuQ==";
+        };
+        _7COkEifG = {
+            "id" = "7COkEifG";
+            "file" = "Voltaic-1.21.11-1.2.4.jar";
+            "hash" = "sha512-ZAPNmzBJ/afUXtnO0IcINnq3eEr2MbnJZ77Zb/ShYlvxc5WjQeNa8sLTEXau8okmVQalnCKMMxwPrVhdNBSY1g==";
+        };
     in {
         "sIxdMAU1" = _sIxdMAU1;
         "35ZFz57S" = _35ZFz57S;
@@ -470,9 +485,15 @@ let
         "P6tIRDzD" = _P6tIRDzD;
         "VlNCJvAo" = _VlNCJvAo;
         "1oUwSWe1" = _1oUwSWe1;
+        "kgAy2I37" = _kgAy2I37;
+        "po7XqcYO" = _po7XqcYO;
+        "7COkEifG" = _7COkEifG;
         "neoforge-1.21.1" = _P6tIRDzD;
         "neoforge-1.20.1" = _VlNCJvAo;
         "neoforge-1.21.4" = _1oUwSWe1;
+        "neoforge-1.21.5" = _kgAy2I37;
+        "neoforge-1.21.8" = _po7XqcYO;
+        "neoforge-1.21.11" = _7COkEifG;
         "forge-1.20.1" = _VlNCJvAo;
         "forge-1.19.2" = _hcmjHpaC;
         "forge-1.18.2" = _EZ7BD2AL;
@@ -552,7 +573,10 @@ let
         "pkg-1.20.1-1.2.2" = _WYa7j7wZ;
         "pkg-1.21.1-1.2.4" = _1oUwSWe1;
         "pkg-1.20.1-1.2.4" = _VlNCJvAo;
-        "default" = _1oUwSWe1;
+        "pkg-1.21.5-1.2.4" = _kgAy2I37;
+        "pkg-1.21.8-1.2.4" = _po7XqcYO;
+        "pkg-1.21.11-1.2.4" = _7COkEifG;
+        "default" = _7COkEifG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voltaic";

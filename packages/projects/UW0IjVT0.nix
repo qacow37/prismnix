@@ -171,6 +171,21 @@ let
             "file" = "create_biotech-1.21.1-2.1.1.jar";
             "hash" = "sha512-Gl21+nTragXqJWBJ0op6iUDSYCXnx2WKGh+SF4dHK8KREJuQsq7z7p+O9Zphzo53ufUU6kOpfSD6W1sC3Eauiw==";
         };
+        _1QkDDvNW = {
+            "id" = "1QkDDvNW";
+            "file" = "create_biotech-1.21.1-2.2.0.jar";
+            "hash" = "sha512-U151H6AEnshR9LOLavmxt8o7nyDAlKNFFnzS/ziPnUeJjdwGIN6jiPm4mgiCrmQ71LC6P28WumnGor/XOr3DNQ==";
+        };
+        _F1fJHEI2 = {
+            "id" = "F1fJHEI2";
+            "file" = "create_biotech-1.21.1-2.2.1.jar";
+            "hash" = "sha512-UQ7zICWJU39FbPvBtr0GcoxHxiujNbwaEBAmcfw+gTvIZCuACynt0Az4GYNiezRJK3fJyu2QH6cqLs2Q3L0+Lw==";
+        };
+        _pH16U3hv = {
+            "id" = "pH16U3hv";
+            "file" = "create_biotech-1.21.1-2.2.1.1.jar";
+            "hash" = "sha512-DXbK72u+c+S3pKHOiUUdrSBLcg6d731CQTdecINVQcSielhw8sIeGqUDITIQo3MALncCCk64YdcS71h7cdSzoA==";
+        };
     in {
         "Qq2gSZRC" = _Qq2gSZRC;
         "b8cTREO2" = _b8cTREO2;
@@ -206,8 +221,11 @@ let
         "trH2kDWS" = _trH2kDWS;
         "LIzreJDJ" = _LIzreJDJ;
         "RL0TY54H" = _RL0TY54H;
+        "1QkDDvNW" = _1QkDDvNW;
+        "F1fJHEI2" = _F1fJHEI2;
+        "pH16U3hv" = _pH16U3hv;
         "forge-1.20.1" = _2xbUchfU;
-        "neoforge-1.21.1" = _RL0TY54H;
+        "neoforge-1.21.1" = _pH16U3hv;
         "pkg-0.1.0" = _Qq2gSZRC;
         "pkg-1.0.1" = _b8cTREO2;
         "pkg-1.0.2" = _agibO3N8;
@@ -234,7 +252,10 @@ let
         "pkg-2.0.1" = _trH2kDWS;
         "pkg-2.1.0" = _LIzreJDJ;
         "pkg-2.1.1" = _RL0TY54H;
-        "default" = _RL0TY54H;
+        "pkg-2.2.0" = _1QkDDvNW;
+        "pkg-2.2.1" = _F1fJHEI2;
+        "pkg-2.2.1.1" = _pH16U3hv;
+        "default" = _pH16U3hv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-biotech";

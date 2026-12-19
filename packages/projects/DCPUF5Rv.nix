@@ -671,6 +671,11 @@ let
             "file" = "car-neoforge-1.0.51+26.4.jar";
             "hash" = "sha512-er1G1+5FrQaBqmC26bEGt3ZZ7xD2PyIrPuC/XU/4gb69w/Qe7CivxLMMj5Y2r8U2As+RLQZ0cJjeXoi1Xs1o/g==";
         };
+        _D1QCMg2o = {
+            "id" = "D1QCMg2o";
+            "file" = "car-neoforge-1.0.52+26.4.1.jar";
+            "hash" = "sha512-DS6avQXrH+rI9ECGFAHAfW92/sb9nEhEEDdPR9LQDQ3TNFnaXFmD3ZWSTf8wjV/MTaD8LQJSAEBjWQbOVlbz6w==";
+        };
     in {
         "Fw9OEj33" = _Fw9OEj33;
         "tHEzBiGM" = _tHEzBiGM;
@@ -806,6 +811,7 @@ let
         "OQbj5KaW" = _OQbj5KaW;
         "cjUc0stg" = _cjUc0stg;
         "5jsBzckn" = _5jsBzckn;
+        "D1QCMg2o" = _D1QCMg2o;
         "forge-1.19" = _FsFTULi4;
         "forge-1.19.1" = _EMP6hR7d;
         "forge-1.19.2" = _6kWHaaua;
@@ -837,7 +843,8 @@ let
         "neoforge-26.1.2" = _sxRCYCZN;
         "neoforge-26.2" = _OQbj5KaW;
         "neoforge-26.3" = _cjUc0stg;
-        "neoforge-26.4" = _5jsBzckn;
+        "neoforge-26.4" = _D1QCMg2o;
+        "neoforge-26.4.1" = _D1QCMg2o;
         "pkg-forge-1.19-1.0.4" = _Fw9OEj33;
         "pkg-forge-1.19-1.0.5" = _tHEzBiGM;
         "pkg-forge-1.19-1.0.6" = _jJSn5bc1;
@@ -971,7 +978,8 @@ let
         "pkg-neoforge-1.0.51+26.2" = _OQbj5KaW;
         "pkg-neoforge-1.0.51+26.3" = _cjUc0stg;
         "pkg-neoforge-1.0.51+26.4" = _5jsBzckn;
-        "default" = _5jsBzckn;
+        "pkg-neoforge-1.0.52+26.4.1" = _D1QCMg2o;
+        "default" = _D1QCMg2o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ultimate-car-mod";

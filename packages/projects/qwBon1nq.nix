@@ -251,6 +251,36 @@ let
             "file" = "pocket-repose-1.5.5-1.21.1-neoforge.jar";
             "hash" = "sha512-NvfCdSkjZnWFNikEKiaXlZZPHL7tWcaxMheb1Ni1RPQkW0BXXHrZ60jjig7hrKcYaZpPniyuhsMRbgiZg5MmsQ==";
         };
+        _jQu8HNp6 = {
+            "id" = "jQu8HNp6";
+            "file" = "pocket-repose-1.5.6-1.20.1.jar";
+            "hash" = "sha512-SK2/hHJJ5MIaRz86w9e+XqyF/eQkMNgQiZSjHSaUXMvEO7Mbzwq4xTuXbTuUX/x+tdgjsAtI/qEb+0UGnVRSqg==";
+        };
+        _7UHjJkRK = {
+            "id" = "7UHjJkRK";
+            "file" = "pocket-repose-1.5.6-1.21.1.jar";
+            "hash" = "sha512-MT+0TMKiGFNvYxC552i5xRUACrPNF/JnPdnhczYtp/Z4tC4oRfBR6H2bhZkAubKHTX/mW7jHnexrn3kyL/upRw==";
+        };
+        _CVzrJ2Xq = {
+            "id" = "CVzrJ2Xq";
+            "file" = "pocket-repose-1.5.6-1.20.1-forge.jar";
+            "hash" = "sha512-hDhL9BkfSzwNZfHlxMg19KoRuJ6HDjJPufp1g1I27CbcEu9FFyHkuIknYqs3rIVy6DSFZf5/rFVvlYa0ky3hIw==";
+        };
+        _mB18oBjl = {
+            "id" = "mB18oBjl";
+            "file" = "pocket-repose-1.5.6-1.21.1-forge.jar";
+            "hash" = "sha512-NTfQX598Te32UrFFwKbPsDSHxLBWbhJkF16FB/2txZm2kIDAHgauQAODfCDbdpsSPzmqy9+FyiaEVL20R6XJxA==";
+        };
+        _qa3ZBE0l = {
+            "id" = "qa3ZBE0l";
+            "file" = "pocket-repose-1.5.6-1.20.1-neoforge.jar";
+            "hash" = "sha512-p2uO+YSxP9m7+8mGJzp3f8eM9cpWH2+V6yYqVIJLZlHO9dkMkMkc+uWxMH9sTnu3bxd/RCYqqITYnkc1Ucux1w==";
+        };
+        _HEvsWnSV = {
+            "id" = "HEvsWnSV";
+            "file" = "pocket-repose-1.5.6-1.21.1-neoforge.jar";
+            "hash" = "sha512-pl1BWHu30j9q5M3biRL75sbD94HI/Yunz7n9E3GVCzQnGyGBKUky1+tvMBhr0eEKgQPNGlkG6ASU7KDp/F8ehw==";
+        };
     in {
         "97d829LM" = _97d829LM;
         "ScKcYP3j" = _ScKcYP3j;
@@ -302,12 +332,18 @@ let
         "aPtb1R0g" = _aPtb1R0g;
         "DKgHUuQm" = _DKgHUuQm;
         "pzL3bTlI" = _pzL3bTlI;
-        "fabric-1.20.1" = _IRnpLKul;
-        "fabric-1.21.1" = _ejNuYCeN;
-        "forge-1.20.1" = _iKX8EhrG;
-        "forge-1.21.1" = _aPtb1R0g;
-        "neoforge-1.20.1" = _DKgHUuQm;
-        "neoforge-1.21.1" = _pzL3bTlI;
+        "jQu8HNp6" = _jQu8HNp6;
+        "7UHjJkRK" = _7UHjJkRK;
+        "CVzrJ2Xq" = _CVzrJ2Xq;
+        "mB18oBjl" = _mB18oBjl;
+        "qa3ZBE0l" = _qa3ZBE0l;
+        "HEvsWnSV" = _HEvsWnSV;
+        "fabric-1.20.1" = _jQu8HNp6;
+        "fabric-1.21.1" = _7UHjJkRK;
+        "forge-1.20.1" = _CVzrJ2Xq;
+        "forge-1.21.1" = _mB18oBjl;
+        "neoforge-1.20.1" = _qa3ZBE0l;
+        "neoforge-1.21.1" = _HEvsWnSV;
         "pkg-1.0.0" = _97d829LM;
         "pkg-1.1.0" = _ScKcYP3j;
         "pkg-1.1.1" = _tFnpKuKt;
@@ -358,7 +394,13 @@ let
         "pkg-1.5.5-1.21.1-forge" = _aPtb1R0g;
         "pkg-1.5.5-1.20.1-neoforge" = _DKgHUuQm;
         "pkg-1.5.5-1.21.1-neoforge" = _pzL3bTlI;
-        "default" = _pzL3bTlI;
+        "pkg-1.5.6-1.20.1-fabric" = _jQu8HNp6;
+        "pkg-1.5.6-1.21.1-fabric" = _7UHjJkRK;
+        "pkg-1.5.6-1.20.1-forge" = _CVzrJ2Xq;
+        "pkg-1.5.6-1.21.1-forge" = _mB18oBjl;
+        "pkg-1.5.6-1.20.1-neoforge" = _qa3ZBE0l;
+        "pkg-1.5.6-1.21.1-neoforge" = _HEvsWnSV;
+        "default" = _HEvsWnSV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pocket-repose";

@@ -211,6 +211,11 @@ let
             "file" = "easyelevators-26.4.0-2.0.jar";
             "hash" = "sha512-jIc5e90pIJZObLhZ5fiNVU1xFaqWwJQwgEtI4iloA79bHiMParbC4x/dDDmA9HqAlEJjctRkCkg2UeyBBY6yzA==";
         };
+        _cD2SljTk = {
+            "id" = "cD2SljTk";
+            "file" = "easyelevators-26.4.1-2.0.jar";
+            "hash" = "sha512-g1yxzHuB3NblrUQidBfOkkdWW4hF9x57eXDbIADYUC26snZgojxj4Hlsc5uWhtBFgP7eycMlGhbeNge/OLyYxw==";
+        };
     in {
         "hIoJOiof" = _hIoJOiof;
         "z5pkugnb" = _z5pkugnb;
@@ -254,6 +259,7 @@ let
         "xBNaWIly" = _xBNaWIly;
         "L9l8td1V" = _L9l8td1V;
         "iiGgwojj" = _iiGgwojj;
+        "cD2SljTk" = _cD2SljTk;
         "fabric-1.20.1" = _IyBjxM4w;
         "fabric-1.20.6" = _9It6wAhC;
         "fabric-1.21" = _LBKqjlns;
@@ -274,6 +280,7 @@ let
         "fabric-26.2" = _Axr1Yg9e;
         "fabric-26.3" = _L9l8td1V;
         "fabric-26.4" = _iiGgwojj;
+        "fabric-26.4.1" = _cD2SljTk;
         "forge-1.20.1" = _IyBjxM4w;
         "forge-1.20.6" = _9It6wAhC;
         "forge-1.21" = _LBKqjlns;
@@ -293,6 +300,7 @@ let
         "forge-26.2" = _Axr1Yg9e;
         "forge-26.3" = _L9l8td1V;
         "forge-26.4" = _iiGgwojj;
+        "forge-26.4.1" = _cD2SljTk;
         "neoforge-1.20.1" = _IyBjxM4w;
         "neoforge-1.20.6" = _9It6wAhC;
         "neoforge-1.21" = _LBKqjlns;
@@ -313,6 +321,7 @@ let
         "neoforge-26.2" = _Axr1Yg9e;
         "neoforge-26.3" = _L9l8td1V;
         "neoforge-26.4" = _iiGgwojj;
+        "neoforge-26.4.1" = _cD2SljTk;
         "quilt-1.20.1" = _IyBjxM4w;
         "quilt-1.20.6" = _9It6wAhC;
         "quilt-1.21" = _LBKqjlns;
@@ -333,6 +342,7 @@ let
         "quilt-26.2" = _Axr1Yg9e;
         "quilt-26.3" = _L9l8td1V;
         "quilt-26.4" = _iiGgwojj;
+        "quilt-26.4.1" = _cD2SljTk;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _hIoJOiof;
         "pkg-1.20.6-1.0-fabric+forge+neo" = _z5pkugnb;
         "pkg-1.21.0-1.0-fabric+forge+neo" = _WDMmYqzK;
@@ -375,7 +385,8 @@ let
         "pkg-26.1.2-2.0-fabric+forge+neo" = _xBNaWIly;
         "pkg-26.3.0-2.0-fabric+forge+neo" = _L9l8td1V;
         "pkg-26.4.0-2.0-fabric+forge+neo" = _iiGgwojj;
-        "default" = _iiGgwojj;
+        "pkg-26.4.1-2.0-fabric+forge+neo" = _cD2SljTk;
+        "default" = _cD2SljTk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-elevators";

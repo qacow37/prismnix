@@ -811,6 +811,21 @@ let
             "file" = "lavasand-26.4-neoforge-2.3.jar";
             "hash" = "sha512-iZW/6VGpO1nfuxvS9YmfhUDjWezAkJROJm5Y06hdQZ0SOevIBij/PZJmoFhqNBPBfZa+n/ePzl7JJQZmLJ7kcA==";
         };
+        _SvgCXtAf = {
+            "id" = "SvgCXtAf";
+            "file" = "lavasand-26.4.1-fabric-2.3.jar";
+            "hash" = "sha512-bWp8jaPkgOGqTEoAs4aKAWlilNzYuFdqXNO6JOwfRQaYE0qgcntZEIazLuFB//VYgSqtQVsLDbHrJr3VfU6YXw==";
+        };
+        _Pj8QNAT0 = {
+            "id" = "Pj8QNAT0";
+            "file" = "lavasand-26.4.1-forge-2.3.jar";
+            "hash" = "sha512-0fx60zTCTJtnJyQ7e74wzpQSHB49nGD1iKTbVBWoW77eUTYJO35fIRQfPhIhSiv5nbcJBcu8lWxkL0IdNDoZOQ==";
+        };
+        _XNam7hFo = {
+            "id" = "XNam7hFo";
+            "file" = "lavasand-26.4.1-neoforge-2.3.jar";
+            "hash" = "sha512-h2mmirbx9poi9/oX9+2EoxDDAs6HHRTmNcvLjr0THM/ZW7NO7dNNxy3IIta/Q4HB+8K8bEt2EHrqhn7O/ZDOLg==";
+        };
     in {
         "HNSrHlvY" = _HNSrHlvY;
         "qQXQlyml" = _qQXQlyml;
@@ -974,6 +989,9 @@ let
         "yGAtVqIl" = _yGAtVqIl;
         "NDdZQFcB" = _NDdZQFcB;
         "eZnAARrh" = _eZnAARrh;
+        "SvgCXtAf" = _SvgCXtAf;
+        "Pj8QNAT0" = _Pj8QNAT0;
+        "XNam7hFo" = _XNam7hFo;
         "forge-1.16.5" = _HNSrHlvY;
         "forge-1.18.2" = _xxWr6sRW;
         "forge-1.19" = _x4uOi5XZ;
@@ -1007,7 +1025,8 @@ let
         "forge-26.1.2" = _SYCk7rEw;
         "forge-26.2" = _rfeA6oPz;
         "forge-26.3" = _PxoNv7Er;
-        "forge-26.4" = _NDdZQFcB;
+        "forge-26.4" = _Pj8QNAT0;
+        "forge-26.4.1" = _Pj8QNAT0;
         "fabric-1.16.5" = _AhW1ENEh;
         "fabric-1.18.2" = _yE9wugWr;
         "fabric-1.19" = _3g45Q9aC;
@@ -1041,7 +1060,8 @@ let
         "fabric-26.1.2" = _U92lg0Gb;
         "fabric-26.2" = _i5Ffgdk2;
         "fabric-26.3" = _LCiw8xAq;
-        "fabric-26.4" = _yGAtVqIl;
+        "fabric-26.4" = _SvgCXtAf;
+        "fabric-26.4.1" = _SvgCXtAf;
         "quilt-1.16.5" = _AhW1ENEh;
         "quilt-1.18.2" = _yE9wugWr;
         "quilt-1.19" = _3g45Q9aC;
@@ -1075,7 +1095,8 @@ let
         "quilt-26.1.2" = _U92lg0Gb;
         "quilt-26.2" = _i5Ffgdk2;
         "quilt-26.3" = _LCiw8xAq;
-        "quilt-26.4" = _yGAtVqIl;
+        "quilt-26.4" = _SvgCXtAf;
+        "quilt-26.4.1" = _SvgCXtAf;
         "neoforge-1.20.4" = _kSHAzIEv;
         "neoforge-1.20.6" = _BMW246Q1;
         "neoforge-1.21" = _1nM0wrNw;
@@ -1098,7 +1119,8 @@ let
         "neoforge-26.1.2" = _79Hv0FPz;
         "neoforge-26.2" = _a7sGg2kG;
         "neoforge-26.3" = _7jvjjF5n;
-        "neoforge-26.4" = _eZnAARrh;
+        "neoforge-26.4" = _XNam7hFo;
+        "neoforge-26.4.1" = _XNam7hFo;
         "pkg-1.16.5-0-forge" = _HNSrHlvY;
         "pkg-1.18.2-0-forge" = _qQXQlyml;
         "pkg-1.19-0-forge" = _nw1NBjKo;
@@ -1260,7 +1282,10 @@ let
         "pkg-26.4-fabric-2.3" = _yGAtVqIl;
         "pkg-26.4-forge-2.3" = _NDdZQFcB;
         "pkg-26.4-neoforge-2.3" = _eZnAARrh;
-        "default" = _eZnAARrh;
+        "pkg-26.4.1-fabric-2.3" = _SvgCXtAf;
+        "pkg-26.4.1-forge-2.3" = _Pj8QNAT0;
+        "pkg-26.4.1-neoforge-2.3" = _XNam7hFo;
+        "default" = _XNam7hFo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lava-turns-sand-into-glass";

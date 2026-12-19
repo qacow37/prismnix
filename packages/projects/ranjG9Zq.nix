@@ -181,6 +181,26 @@ let
             "file" = "mountopacity-1.2.9+26.4-fabric.jar";
             "hash" = "sha512-JYG7ITEM4oKf0YxBX0J7PJ52CIJLonGooa3Oh7p0cX8eGypIa5N6OiB5+jq1/rbCXd4L9yCYtvHG8UzE120woA==";
         };
+        _Z3n746aT = {
+            "id" = "Z3n746aT";
+            "file" = "mountopacity-1.2.10+1.21.11-fabric.jar";
+            "hash" = "sha512-zbhcGUtn79PGlW6O/jJIdfkOYzqrkweeipDAz8qn2jrNtmjpdVvF4XooI5ceAPMvtEJqn4QgKIUVh0161RrcUQ==";
+        };
+        _hS53SAU9 = {
+            "id" = "hS53SAU9";
+            "file" = "mountopacity-1.2.10+26.2-fabric.jar";
+            "hash" = "sha512-pQYKQUHtfIzzeoSlma6uk6SIQBVCByyEsJSR5Ty53+ZwL+TUbN8WUrnSPRA8rrwa8PmfAoxOlBeCyWY0M4C95A==";
+        };
+        _jrrmIV79 = {
+            "id" = "jrrmIV79";
+            "file" = "mountopacity-1.2.10+26.3-fabric.jar";
+            "hash" = "sha512-I6SEGouv/rSypkc7t0IdCp3j2ZNeS+IpoKVbQ0dvSUUwtTAn6zut0ire38FaBvj0DT5gjLXqfCbTs6fjx40BEA==";
+        };
+        _mPgsYUlr = {
+            "id" = "mPgsYUlr";
+            "file" = "mountopacity-1.2.10+26.4-fabric.jar";
+            "hash" = "sha512-PM6CKxXLfLmT6KQF8W3vrwbjPmRcs+c1NgDHe59blRKq8bW8d8yucyS1jhCH20wZqGA+HI/Q7Goc66stfoE55g==";
+        };
     in {
         "4VADPsLX" = _4VADPsLX;
         "hQCMATZT" = _hQCMATZT;
@@ -218,6 +238,10 @@ let
         "ov0p3r9L" = _ov0p3r9L;
         "NWwLucpK" = _NWwLucpK;
         "74CcpRI9" = _74CcpRI9;
+        "Z3n746aT" = _Z3n746aT;
+        "hS53SAU9" = _hS53SAU9;
+        "jrrmIV79" = _jrrmIV79;
+        "mPgsYUlr" = _mPgsYUlr;
         "fabric-1.20.1" = _iKq22zu4;
         "fabric-1.20.3" = _iKq22zu4;
         "fabric-1.20.4" = _iKq22zu4;
@@ -229,13 +253,14 @@ let
         "fabric-1.21.5" = _lHuvDLej;
         "fabric-1.21.8" = _DrdccADX;
         "fabric-1.21.10" = _B1vDXG1r;
-        "fabric-1.21.11" = _pbhV1hU3;
-        "fabric-26.1" = _ov0p3r9L;
-        "fabric-26.1.1" = _ov0p3r9L;
-        "fabric-26.1.2" = _ov0p3r9L;
-        "fabric-26.2" = _ov0p3r9L;
-        "fabric-26.3" = _NWwLucpK;
-        "fabric-26.4" = _74CcpRI9;
+        "fabric-1.21.11" = _Z3n746aT;
+        "fabric-26.1" = _hS53SAU9;
+        "fabric-26.1.1" = _hS53SAU9;
+        "fabric-26.1.2" = _hS53SAU9;
+        "fabric-26.2" = _hS53SAU9;
+        "fabric-26.3" = _jrrmIV79;
+        "fabric-26.4" = _mPgsYUlr;
+        "fabric-26.4.1" = _mPgsYUlr;
         "neoforge-1.21.1" = _Al7hhcvZ;
         "neoforge-1.21.3" = _HVLs6mrx;
         "neoforge-1.21.4" = _HVLs6mrx;
@@ -260,7 +285,8 @@ let
         "pkg-1.2.7" = _pls82SmC;
         "pkg-1.2.8" = _pbhV1hU3;
         "pkg-1.2.9" = _74CcpRI9;
-        "default" = _74CcpRI9;
+        "pkg-1.2.10" = _mPgsYUlr;
+        "default" = _mPgsYUlr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mountopacity";

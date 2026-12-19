@@ -571,6 +571,26 @@ let
             "file" = "uilib-fabric-23.1.0.jar";
             "hash" = "sha512-NiMagqaMfv8p2BzDXV+cc2ITzbgBMGH4IzteujI3UjpX21Y/tNW58uzoUUdor5ZufJfb4QiHPAgxUohCo7Lgpw==";
         };
+        _6rCwyMcP = {
+            "id" = "6rCwyMcP";
+            "file" = "uilib-fabric-9.1.0.jar";
+            "hash" = "sha512-9WgF/RRaOf8w9CX7gce4JPhKh3nIJ0HM9xgdKu7Ks10u0VnjdZJy2A4YeQBaiuzTeiLHwVAklmy8K4PnvFgPVA==";
+        };
+        _b5rAkXjD = {
+            "id" = "b5rAkXjD";
+            "file" = "uilib-neoforge-9.1.0.jar";
+            "hash" = "sha512-dbo5eK3vnyu+uVxyDJHjutlBkj+JF1U4dRFqrZZeFULSlsZZQYiykaaYEnBXwOVtk8MKP8QwkP68uTtiW9wihQ==";
+        };
+        _uovciR51 = {
+            "id" = "uovciR51";
+            "file" = "uilib-fabric-2.0.0.jar";
+            "hash" = "sha512-Q7YH9Q5keUZpOnUA+u+bklPENqKSJT0spyIsbjfqHeoqJr924gclRS1dyYq5IuNTtUet5QNB3pPfp9BlfmygWg==";
+        };
+        _KDtjQQ7V = {
+            "id" = "KDtjQQ7V";
+            "file" = "uilib-forge-2.0.0.jar";
+            "hash" = "sha512-s6NEdiycjvcYgLj5cBtHEC+Fce5WeiWvR3BPpIiwNYNatPdNESpNsISqmi9QLC2xleKKRGGZ2r9Co1GNhe7Low==";
+        };
     in {
         "1TQznsJg" = _1TQznsJg;
         "kqyRbQ13" = _kqyRbQ13;
@@ -686,9 +706,13 @@ let
         "6y1v0HX1" = _6y1v0HX1;
         "YfNJzQ1w" = _YfNJzQ1w;
         "w3sz7Uas" = _w3sz7Uas;
-        "fabric-1.20.1" = _zTkzAdVf;
+        "6rCwyMcP" = _6rCwyMcP;
+        "b5rAkXjD" = _b5rAkXjD;
+        "uovciR51" = _uovciR51;
+        "KDtjQQ7V" = _KDtjQQ7V;
+        "fabric-1.20.1" = _uovciR51;
         "fabric-1.21" = _54ffhTnM;
-        "fabric-1.21.1" = _54ffhTnM;
+        "fabric-1.21.1" = _6rCwyMcP;
         "fabric-1.21.5" = _8BHvSuRd;
         "fabric-1.21.6" = _t31bjsvW;
         "fabric-1.21.7" = _t31bjsvW;
@@ -702,9 +726,9 @@ let
         "fabric-26.2" = _9n4snDWk;
         "fabric-26.3" = _6y1v0HX1;
         "fabric-26.4" = _w3sz7Uas;
-        "forge-1.20.1" = _GizE27iH;
+        "forge-1.20.1" = _KDtjQQ7V;
         "neoforge-1.21" = _XSWl7TVm;
-        "neoforge-1.21.1" = _XSWl7TVm;
+        "neoforge-1.21.1" = _b5rAkXjD;
         "neoforge-1.21.5" = _X0U6q4Pi;
         "neoforge-1.21.6" = _gNoAhxFl;
         "neoforge-1.21.7" = _gNoAhxFl;
@@ -775,7 +799,9 @@ let
         "pkg-22.1.0" = _OMczhnKu;
         "pkg-22.1.1" = _6y1v0HX1;
         "pkg-23.1.0" = _w3sz7Uas;
-        "default" = _w3sz7Uas;
+        "pkg-9.1.0" = _b5rAkXjD;
+        "pkg-2.0.0" = _KDtjQQ7V;
+        "default" = _KDtjQQ7V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ui-lib";

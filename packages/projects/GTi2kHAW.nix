@@ -1536,6 +1536,21 @@ let
             "file" = "structuredcrafting-26.4-neoforge-0.2.14-254.jar";
             "hash" = "sha512-mLqRG/yay5fHZ4yH0Pi8bvblzNmpWkCbv11cSqIENIFOEHKgn5O8VJeNkip2oW0X2yUOBumNqujCW04p2yD+tA==";
         };
+        _SuELL8Nl = {
+            "id" = "SuELL8Nl";
+            "file" = "structuredcrafting-26.4.1-fabric-0.2.14-257.jar";
+            "hash" = "sha512-anU3X3W3p5gEsWYyseHNXs424LPXERazCvkXL7tIaJlSrw809/TvtYb3d/pWd9kamlfjKv5tfoY909wlrqloDQ==";
+        };
+        _4fhLLciU = {
+            "id" = "4fhLLciU";
+            "file" = "structuredcrafting-26.4.1-forge-0.2.14-257.jar";
+            "hash" = "sha512-rrje/tuidfE8qzSGq1bIDxcP7a8OIa08/hR3bms8ItjkjAkMXyeluHkINTtakumkUXR01ANrYrSWNUxFKoiHTg==";
+        };
+        _vNlOGrjB = {
+            "id" = "vNlOGrjB";
+            "file" = "structuredcrafting-26.4.1-neoforge-0.2.14-257.jar";
+            "hash" = "sha512-8zOhXG2YImW63TzYtbAZ54Td1qVmejvKBssDBrjpLo6Q8nOvHjyruAQfjlAk2rnkhmcAqrOGktfvVz0AnE4jQQ==";
+        };
     in {
         "JLVi355r" = _JLVi355r;
         "eUGhOlYX" = _eUGhOlYX;
@@ -1844,6 +1859,9 @@ let
         "OK4uRCMq" = _OK4uRCMq;
         "NQiIZ8DS" = _NQiIZ8DS;
         "5zhqlr48" = _5zhqlr48;
+        "SuELL8Nl" = _SuELL8Nl;
+        "4fhLLciU" = _4fhLLciU;
+        "vNlOGrjB" = _vNlOGrjB;
         "forge-1.18.2" = _s6DKEb7f;
         "forge-1.19" = _UX9Vls25;
         "forge-1.19.2" = _aZ0kXlbh;
@@ -1862,6 +1880,7 @@ let
         "forge-26.2" = _Jz0UOeud;
         "forge-26.3" = _FMkYFLov;
         "forge-26.4" = _NQiIZ8DS;
+        "forge-26.4.1" = _4fhLLciU;
         "neoforge-1.20.4" = _6EUtPq3M;
         "neoforge-1.21" = _gZfw6FGL;
         "neoforge-1.21.1" = _dovYA9nA;
@@ -1876,6 +1895,7 @@ let
         "neoforge-26.2" = _Zc0VfLeE;
         "neoforge-26.3" = _7DIjvqme;
         "neoforge-26.4" = _5zhqlr48;
+        "neoforge-26.4.1" = _vNlOGrjB;
         "fabric-1.21.1" = _JUqhK14i;
         "fabric-1.21.4" = _K0kO4O4J;
         "fabric-1.21.6" = _lBAs42xN;
@@ -1888,6 +1908,7 @@ let
         "fabric-26.2" = _4BXODtYs;
         "fabric-26.3" = _yuGv6XHI;
         "fabric-26.4" = _OK4uRCMq;
+        "fabric-26.4.1" = _SuELL8Nl;
         "quilt-1.21.1" = _JUqhK14i;
         "quilt-1.21.4" = _K0kO4O4J;
         "quilt-1.21.6" = _lBAs42xN;
@@ -1900,6 +1921,7 @@ let
         "quilt-26.2" = _4BXODtYs;
         "quilt-26.3" = _yuGv6XHI;
         "quilt-26.4" = _OK4uRCMq;
+        "quilt-26.4.1" = _SuELL8Nl;
         "pkg-0.2.3" = _JLVi355r;
         "pkg-1.19-0.2.3" = _eUGhOlYX;
         "pkg-1.19-0.2.4" = _UX9Vls25;
@@ -2013,7 +2035,8 @@ let
         "pkg-26.3-0.2.14-248" = _7DIjvqme;
         "pkg-26.4-0.2.14-251" = _EgDeCNTi;
         "pkg-26.4-0.2.14-254" = _5zhqlr48;
-        "default" = _5zhqlr48;
+        "pkg-26.4.1-0.2.14-257" = _vNlOGrjB;
+        "default" = _vNlOGrjB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "structured-crafting";
