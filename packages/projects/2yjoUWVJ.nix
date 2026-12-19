@@ -336,6 +336,11 @@ let
             "file" = "Vanitas_104.0_1.5.zip";
             "hash" = "sha512-PHupUJdqN/swYUIpN/OcnSKCzle7j66vtKebVcNUf/dSweNwiNBDFAAKmqBEENYaHRp68JrJdA4I/hcQIIHquA==";
         };
+        _JzSZ6qwi = {
+            "id" = "JzSZ6qwi";
+            "file" = "Vanitas_104.0_1.6.zip";
+            "hash" = "sha512-h18rTt9a0EA1rKkUq68+2eaT2JfR3nTNeQnd9Aue4UM7j8jYAYY7NsFHe7AXyyF439KBhs80NWJ/3axyUSRqzg==";
+        };
     in {
         "i2Ub6R1a" = _i2Ub6R1a;
         "VBD9gSXh" = _VBD9gSXh;
@@ -404,6 +409,7 @@ let
         "125j1RrN" = _125j1RrN;
         "UsVLwE40" = _UsVLwE40;
         "nDfOVqMl" = _nDfOVqMl;
+        "JzSZ6qwi" = _JzSZ6qwi;
         "minecraft-1.6.1" = _tv6iZzqh;
         "minecraft-1.6.2" = _tv6iZzqh;
         "minecraft-1.6.4" = _tv6iZzqh;
@@ -461,7 +467,8 @@ let
         "minecraft-26.1.2" = _JvmxIxHS;
         "minecraft-26.2" = _125j1RrN;
         "minecraft-26.3" = _UsVLwE40;
-        "minecraft-26.4" = _nDfOVqMl;
+        "minecraft-26.4" = _JzSZ6qwi;
+        "minecraft-26.4.1" = _JzSZ6qwi;
         "pkg-0.1" = _rmZycRqZ;
         "pkg-0.2" = _ZyiaxJfx;
         "pkg-0.2.1" = _IBpgU5C7;
@@ -472,7 +479,8 @@ let
         "pkg-1.3" = _WCPqxZAn;
         "pkg-1.4" = _Oj8eEnd8;
         "pkg-1.5" = _nDfOVqMl;
-        "default" = _nDfOVqMl;
+        "pkg-1.6" = _JzSZ6qwi;
+        "default" = _JzSZ6qwi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanitas";

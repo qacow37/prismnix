@@ -2191,6 +2191,11 @@ let
             "file" = "minihud-fabric-26.4-0.42.0.jar";
             "hash" = "sha512-afBmpYUs0geQMpaVDom/cA636PTJSIvdsZQXdVhBtG+zP6MadDtPtWA88DRN30pb5vipphCeN+Nr/eoTZWpqSQ==";
         };
+        _4GFB5dNX = {
+            "id" = "4GFB5dNX";
+            "file" = "minihud-fabric-26.4.1-0.42.1.jar";
+            "hash" = "sha512-kd8wWdM1GL/6VJY6UlLqGYetgQOaXTdIfutVCmqioqEIatv2ComQGKree6/TUwOCmD+0rbVvwVdsoGzfNyWApQ==";
+        };
     in {
         "3HlbsRSK" = _3HlbsRSK;
         "14DzH1N6" = _14DzH1N6;
@@ -2630,6 +2635,7 @@ let
         "jL8mfKwK" = _jL8mfKwK;
         "lnMrr7fA" = _lnMrr7fA;
         "LPgdar0Y" = _LPgdar0Y;
+        "4GFB5dNX" = _4GFB5dNX;
         "forge-1.9" = _usdfZutZ;
         "forge-1.8.9" = _ZCirikWd;
         "forge-1.8" = _30D9M9E9;
@@ -2727,7 +2733,8 @@ let
         "fabric-26.1.2" = _jWQ2Lthl;
         "fabric-26.2" = _jL8mfKwK;
         "fabric-26.3" = _lnMrr7fA;
-        "fabric-26.4" = _LPgdar0Y;
+        "fabric-26.4" = _4GFB5dNX;
+        "fabric-26.4.1" = _4GFB5dNX;
         "ornithe-1.12.2" = _lG1Yn0gb;
         "pkg-0.1.0" = _5efJzUCt;
         "pkg-0.2.0" = _rcyw4PH1;
@@ -3112,7 +3119,8 @@ let
         "pkg-0.40.8" = _jL8mfKwK;
         "pkg-0.41.3" = _lnMrr7fA;
         "pkg-0.42.0" = _LPgdar0Y;
-        "default" = _LPgdar0Y;
+        "pkg-0.42.1" = _4GFB5dNX;
+        "default" = _4GFB5dNX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minihud";

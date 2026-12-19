@@ -91,6 +91,11 @@ let
             "file" = "LRT - Java Texture Pack - RT31.2 - 128x.zip";
             "hash" = "sha512-5aBZsyY36CO4nKG2+SsDoQphJGIMRRwEPsF3ytSwhb1lAgQqzVLz/1NLkFpfs0UhO3ptcdFVHBFOjFY2VJN46Q==";
         };
+        _sQe7Wpyn = {
+            "id" = "sQe7Wpyn";
+            "file" = "LRT - Java Texture Pack - RT32 - 128x.zip";
+            "hash" = "sha512-uFjNlHdWRQKYqj5kgQiqaU5lT7vMpahP+JuxebRfyhYonw0bvX8rRrjNUKYS41ue5XTQcqi0D4Tdv9XA2TOFlQ==";
+        };
     in {
         "iTvj1iw5" = _iTvj1iw5;
         "dCKvVRJc" = _dCKvVRJc;
@@ -110,6 +115,7 @@ let
         "alHBPxZS" = _alHBPxZS;
         "p7NIp4sl" = _p7NIp4sl;
         "n7ZU9C80" = _n7ZU9C80;
+        "sQe7Wpyn" = _sQe7Wpyn;
         "minecraft-1.14" = _vPw80oBR;
         "minecraft-1.14.1" = _vPw80oBR;
         "minecraft-1.14.2" = _vPw80oBR;
@@ -153,8 +159,8 @@ let
         "minecraft-1.21.9" = _n7ZU9C80;
         "minecraft-1.21.10" = _n7ZU9C80;
         "minecraft-1.21.11" = _n7ZU9C80;
-        "minecraft-26.1" = _n7ZU9C80;
-        "minecraft-26.1.1" = _n7ZU9C80;
+        "minecraft-26.1" = _sQe7Wpyn;
+        "minecraft-26.1.1" = _sQe7Wpyn;
         "minecraft-23w42a" = _n7ZU9C80;
         "minecraft-23w43a" = _n7ZU9C80;
         "minecraft-23w43b" = _n7ZU9C80;
@@ -195,9 +201,10 @@ let
         "minecraft-24w44a" = _n7ZU9C80;
         "minecraft-24w45a" = _n7ZU9C80;
         "minecraft-24w46a" = _n7ZU9C80;
-        "minecraft-26.1.2" = _n7ZU9C80;
-        "minecraft-26.2" = _n7ZU9C80;
-        "minecraft-26.3" = _n7ZU9C80;
+        "minecraft-26.1.2" = _sQe7Wpyn;
+        "minecraft-26.2" = _sQe7Wpyn;
+        "minecraft-26.3" = _sQe7Wpyn;
+        "minecraft-26.4" = _sQe7Wpyn;
         "pkg-RT15" = _iTvj1iw5;
         "pkg-RT21" = _dCKvVRJc;
         "pkg-RT22" = _rTVJcMhp;
@@ -216,7 +223,8 @@ let
         "pkg-RT31" = _alHBPxZS;
         "pkg-31.1" = _p7NIp4sl;
         "pkg-31.2" = _n7ZU9C80;
-        "default" = _n7ZU9C80;
+        "pkg-RT32" = _sQe7Wpyn;
+        "default" = _sQe7Wpyn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "legendary-rt-textures";

@@ -346,6 +346,11 @@ let
             "file" = "conduitspreventdrowned-26.4.0-4.1.jar";
             "hash" = "sha512-rrsXL0IqgAAL/rhUpRm40leEhNqK0NNyVXQ2E+FG0Xp0DbHcpDqV1TQYYQaYcImo1ByEMuEA0hHCxFFd4Oqcbw==";
         };
+        _tKiZD350 = {
+            "id" = "tKiZD350";
+            "file" = "conduitspreventdrowned-26.4.1-4.1.jar";
+            "hash" = "sha512-dx3yTEM6yeRn/ds9YB8fyi5csHsGo4fV5cIhlEP97OgJYpsBn0I8pLr972m8EoRvfHmIMFgX3qGeRaZypNuzXg==";
+        };
     in {
         "ZJhMynQ6" = _ZJhMynQ6;
         "Xj05PGIS" = _Xj05PGIS;
@@ -416,6 +421,7 @@ let
         "4Xpyx9Vp" = _4Xpyx9Vp;
         "LKY6WHB5" = _LKY6WHB5;
         "GqrgQ5L2" = _GqrgQ5L2;
+        "tKiZD350" = _tKiZD350;
         "fabric-1.16.5" = _Zvy4Ztk5;
         "fabric-1.18.2" = _vDfk1jJq;
         "fabric-1.19.2" = _k0gcwQ1G;
@@ -446,6 +452,7 @@ let
         "fabric-26.2" = _2q4u94cP;
         "fabric-26.3" = _4Xpyx9Vp;
         "fabric-26.4" = _GqrgQ5L2;
+        "fabric-26.4.1" = _tKiZD350;
         "forge-1.16.5" = _zs49r2BS;
         "forge-1.18.2" = _vDfk1jJq;
         "forge-1.19.2" = _k0gcwQ1G;
@@ -474,6 +481,7 @@ let
         "forge-26.2" = _2q4u94cP;
         "forge-26.3" = _4Xpyx9Vp;
         "forge-26.4" = _GqrgQ5L2;
+        "forge-26.4.1" = _tKiZD350;
         "quilt-1.18.2" = _vDfk1jJq;
         "quilt-1.19.2" = _k0gcwQ1G;
         "quilt-1.19.3" = _lNVdiVvs;
@@ -503,6 +511,7 @@ let
         "quilt-26.2" = _2q4u94cP;
         "quilt-26.3" = _4Xpyx9Vp;
         "quilt-26.4" = _GqrgQ5L2;
+        "quilt-26.4.1" = _tKiZD350;
         "neoforge-1.20.2" = _J3deG1b6;
         "neoforge-1.20.1" = _65wOxqgS;
         "neoforge-1.20.3" = _R8yMN3Tn;
@@ -527,6 +536,7 @@ let
         "neoforge-26.2" = _2q4u94cP;
         "neoforge-26.3" = _4Xpyx9Vp;
         "neoforge-26.4" = _GqrgQ5L2;
+        "neoforge-26.4.1" = _tKiZD350;
         "pkg-1.16.5-1.8-fabric" = _ZJhMynQ6;
         "pkg-1.18.2-1.8-fabric" = _Xj05PGIS;
         "pkg-1.19.2-1.9-fabric" = _vhC8sdTF;
@@ -596,7 +606,8 @@ let
         "pkg-26.3.0-4.1-fabric+forge+neo" = _4Xpyx9Vp;
         "pkg-26.1.2-4.1-fabric+forge+neo" = _LKY6WHB5;
         "pkg-26.4.0-4.1-fabric+forge+neo" = _GqrgQ5L2;
-        "default" = _GqrgQ5L2;
+        "pkg-26.4.1-4.1-fabric+forge+neo" = _tKiZD350;
+        "default" = _tKiZD350;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "conduits-prevent-drowned";

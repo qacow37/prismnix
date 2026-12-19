@@ -1416,6 +1416,11 @@ let
             "file" = "repurposed_structures-7.9.1+26.4-fabric.jar";
             "hash" = "sha512-TwTtmtbTgVKtfXHQbU/5FSx2ZbBNPLAQHe1jOY43jn4ZKXuNUGyM1oPkrAjyXysFy7pkkQ4IQgeoIk0fLGRpMA==";
         };
+        _Ml0e84Qu = {
+            "id" = "Ml0e84Qu";
+            "file" = "repurposed_structures-7.9.2+26.4-fabric.jar";
+            "hash" = "sha512-xO/Rmk9J6PxkSCMOqjsdtKKLbE5TjYzt4vMO5ORXY8QxKIUFmx8SFeXNDDT3dlpBzgcoaaNYSjNA3M67Ug7t0g==";
+        };
     in {
         "35dtx51R" = _35dtx51R;
         "E2iWqSXl" = _E2iWqSXl;
@@ -1700,6 +1705,7 @@ let
         "y2QCI8Uh" = _y2QCI8Uh;
         "nUOINRxH" = _nUOINRxH;
         "THPgJGuS" = _THPgJGuS;
+        "Ml0e84Qu" = _Ml0e84Qu;
         "fabric-1.16.5" = _5yP9SNTr;
         "fabric-1.17" = _F70cRVpm;
         "fabric-1.17.1" = _F70cRVpm;
@@ -1734,7 +1740,8 @@ let
         "fabric-26.1" = _qcp0GuuQ;
         "fabric-26.2" = _CrmgMIJp;
         "fabric-26.3" = _y2QCI8Uh;
-        "fabric-26.4" = _THPgJGuS;
+        "fabric-26.4" = _Ml0e84Qu;
+        "fabric-26.4.1" = _Ml0e84Qu;
         "quilt-1.19" = _dgE3oMcH;
         "quilt-1.19.1" = _dgE3oMcH;
         "quilt-1.19.2" = _TajvjPIp;
@@ -2025,7 +2032,8 @@ let
         "pkg-7.8.6+26.3-fabric" = _y2QCI8Uh;
         "pkg-7.9.0+26.4-fabric" = _nUOINRxH;
         "pkg-7.9.1+26.4-fabric" = _THPgJGuS;
-        "default" = _THPgJGuS;
+        "pkg-7.9.2+26.4-fabric" = _Ml0e84Qu;
+        "default" = _Ml0e84Qu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "repurposed-structures-fabric";

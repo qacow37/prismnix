@@ -246,6 +246,56 @@ let
             "file" = "baguettelib-26.4-NeoForge-2.0.8.jar";
             "hash" = "sha512-MUYWfc0dTPKJiF0ci6B5gK1plOx6p96+WRoxNq2W0DnkwjqpNu+S9Wp0OQ8iy5O1XylnLcFvlXdVlgWO1aSthA==";
         };
+        _vywXWLXw = {
+            "id" = "vywXWLXw";
+            "file" = "baguettelib-1.20.1-Forge-2.0.9.jar";
+            "hash" = "sha512-tJzVTF8bmb4qhN7trqR+h/mYuwCDZba8/alBE8M1EeW+ORl2Ueoc/6eA2fmXA0CzRN0o9QyWvrIpXnZp+RoFFg==";
+        };
+        _uo6luGMV = {
+            "id" = "uo6luGMV";
+            "file" = "baguettelib-1.21.1-NeoForge-2.0.9.jar";
+            "hash" = "sha512-lyPKq0G9CuYaGmh4U1MP91MwmbqdkG8T9JiecN2WlbwZ1aDcPWsYVYIDiGjIJSM1r1gzmPm0mqzjHCFa0rvZSA==";
+        };
+        _oevVboVu = {
+            "id" = "oevVboVu";
+            "file" = "baguettelib-26.1.2-Fabric-2.0.9.jar";
+            "hash" = "sha512-n2LSTB/uXWgN2ieM0081YzmTZfLJgpFcTUcNLWNFgcG7zUIJ4WGazTYDrA/qtwsv/C+gpGuJBuER64lslUdjgg==";
+        };
+        _DfbmH7SR = {
+            "id" = "DfbmH7SR";
+            "file" = "baguettelib-26.1.2-NeoForge-2.0.9.jar";
+            "hash" = "sha512-Y64QnCpp43LBkSq87DoC97iStdgeRKAZkF0n5BN0CcvTR6dDs+aLfHq52fdy/XxAeaBKBA09BTqiuEslFD7/vA==";
+        };
+        _U0st6iEJ = {
+            "id" = "U0st6iEJ";
+            "file" = "baguettelib-26.2-Fabric-2.0.9.jar";
+            "hash" = "sha512-335JvYSFRem2t+80LCz13J/yaKUt/3cKO0qF3F8nTZBfUcHLnTHuMwmF7MyBz35ooA6rc6pDD3R3Hh2bh/HWgA==";
+        };
+        _5QJZxqHX = {
+            "id" = "5QJZxqHX";
+            "file" = "baguettelib-26.2-NeoForge-2.0.9.jar";
+            "hash" = "sha512-MQ4lek09EXfMtUdDLlRIAP4JRzsq9Bsf0Qhj9L7B8/dHawKSZOfQaVHbqw1cA2ezCOSC8CdReDHb/hXrjoXQEw==";
+        };
+        _JRdDTG3M = {
+            "id" = "JRdDTG3M";
+            "file" = "baguettelib-26.3-Fabric-2.0.9.jar";
+            "hash" = "sha512-A1f7ADrXCt18TZU+33+APssNSYRakispoduO8kX8PzO5hQhGz3ek/r0YH8iLoGYkWpj5oTyEoRacBHpxeC4vCg==";
+        };
+        _PVSuLBkd = {
+            "id" = "PVSuLBkd";
+            "file" = "baguettelib-26.3-NeoForge-2.0.9.jar";
+            "hash" = "sha512-g+aii2bRSgoDD/aeT6jUJlflTJyuLXZYnahUo33TfGGmzvbnLCCutO6I711p54O+QQW81XNDFJ+7oDXuOUG3LQ==";
+        };
+        _92IBVUV2 = {
+            "id" = "92IBVUV2";
+            "file" = "baguettelib-26.4-Fabric-2.0.9.jar";
+            "hash" = "sha512-FtwCmOSTIBaSM7buTCzIRBrvATMPqhOAmvsdtXYTGFVi1j+1icpB3LrAwyqwdfrJtwHdfh7Fubsf8OtyRZ63aw==";
+        };
+        _6KYyVRCm = {
+            "id" = "6KYyVRCm";
+            "file" = "baguettelib-26.4-NeoForge-2.0.9.jar";
+            "hash" = "sha512-vtFhDrFncsylhuDvi0uH5LWqN9uyY+9Nh0rwdBei9ywD42Wtha5gEFtjXtjMjFCpP7E3yx00PnhUlweip1xEcQ==";
+        };
     in {
         "OLS1YT3J" = _OLS1YT3J;
         "u7WCvvxF" = _u7WCvvxF;
@@ -296,23 +346,35 @@ let
         "fr6x7Bfz" = _fr6x7Bfz;
         "9usmT9Ro" = _9usmT9Ro;
         "L3gU3SZp" = _L3gU3SZp;
-        "forge-1.20.1" = _mq1VyENB;
+        "vywXWLXw" = _vywXWLXw;
+        "uo6luGMV" = _uo6luGMV;
+        "oevVboVu" = _oevVboVu;
+        "DfbmH7SR" = _DfbmH7SR;
+        "U0st6iEJ" = _U0st6iEJ;
+        "5QJZxqHX" = _5QJZxqHX;
+        "JRdDTG3M" = _JRdDTG3M;
+        "PVSuLBkd" = _PVSuLBkd;
+        "92IBVUV2" = _92IBVUV2;
+        "6KYyVRCm" = _6KYyVRCm;
+        "forge-1.20.1" = _vywXWLXw;
         "forge-1.20.4" = _OLS1YT3J;
-        "neoforge-1.21.1" = _5RiJQA1Z;
+        "neoforge-1.21.1" = _uo6luGMV;
         "neoforge-26.1" = _oiD8SmLX;
-        "neoforge-26.1.2" = _cbReuxq7;
-        "neoforge-26.2" = _F7gQ6sVw;
+        "neoforge-26.1.2" = _DfbmH7SR;
+        "neoforge-26.2" = _5QJZxqHX;
         "neoforge-1.21.11" = _fr6x7Bfz;
-        "neoforge-26.3" = _QLhX7IND;
-        "neoforge-26.4" = _L3gU3SZp;
+        "neoforge-26.3" = _PVSuLBkd;
+        "neoforge-26.4" = _6KYyVRCm;
+        "neoforge-26.4.1" = _6KYyVRCm;
         "fabric-26.1" = _dQolM2m2;
-        "fabric-26.1.2" = _FlpOguZ2;
-        "fabric-26.2" = _fFGGMnVe;
+        "fabric-26.1.2" = _oevVboVu;
+        "fabric-26.2" = _U0st6iEJ;
         "fabric-1.20.1" = _rhenqSLs;
         "fabric-1.21.1" = _P6InKZFg;
         "fabric-1.21.11" = _bWUAYRgY;
-        "fabric-26.3" = _T7PHIuOE;
-        "fabric-26.4" = _9usmT9Ro;
+        "fabric-26.3" = _JRdDTG3M;
+        "fabric-26.4" = _92IBVUV2;
+        "fabric-26.4.1" = _92IBVUV2;
         "pkg-1.0.0" = _u7WCvvxF;
         "pkg-1.1.0" = _XAo01z2k;
         "pkg-1.1.1" = _zcwsIJEa;
@@ -328,7 +390,8 @@ let
         "pkg-2.0.6" = _OpiO7Pem;
         "pkg-2.0.7" = _EFYrU01l;
         "pkg-2.0.8" = _L3gU3SZp;
-        "default" = _L3gU3SZp;
+        "pkg-2.0.9" = _6KYyVRCm;
+        "default" = _6KYyVRCm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "baguettelib";

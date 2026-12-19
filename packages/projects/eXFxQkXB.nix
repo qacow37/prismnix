@@ -591,6 +591,11 @@ let
             "file" = "project-omnipotence-1.5.4-26.4.jar";
             "hash" = "sha512-PCEKSwIHLngSsRbuBpcXHnm27QGtco/l+/DBkvU1O944oPtr/xUjiSaBURZkyZekWQjU+AAUGCq+xenJqYDL8Q==";
         };
+        _kW0N9Yjf = {
+            "id" = "kW0N9Yjf";
+            "file" = "project-omnipotence-1.5.4-26.4.1.jar";
+            "hash" = "sha512-mi5Bsv9FE9yQIxz+c/S3x3ts23jOg4Mmxl0Kw2h48KvXRJxn06B4YqkfdZwdD8hxj4APvjHLd/ORV8p3/f5+Lg==";
+        };
     in {
         "OxEw8XSK" = _OxEw8XSK;
         "NHEWtQ7n" = _NHEWtQ7n;
@@ -710,6 +715,7 @@ let
         "a0HoSNEC" = _a0HoSNEC;
         "HVbnFU8x" = _HVbnFU8x;
         "kZenDWMk" = _kZenDWMk;
+        "kW0N9Yjf" = _kW0N9Yjf;
         "fabric-1.20" = _VxZArIYT;
         "fabric-1.20.1" = _VxZArIYT;
         "fabric-1.20.2" = _LiyA2XGR;
@@ -731,6 +737,7 @@ let
         "fabric-26.2" = _a0HoSNEC;
         "fabric-26.3" = _HVbnFU8x;
         "fabric-26.4" = _kZenDWMk;
+        "fabric-26.4.1" = _kW0N9Yjf;
         "forge-1.20" = _ECa58e4B;
         "forge-1.20.1" = _ECa58e4B;
         "forge-1.20.2" = _bUUu829c;
@@ -853,7 +860,8 @@ let
         "pkg-1.5.4-26.2" = _a0HoSNEC;
         "pkg-1.5.4-26.3" = _HVbnFU8x;
         "pkg-1.5.4-26.4" = _kZenDWMk;
-        "default" = _kZenDWMk;
+        "pkg-1.5.4-26.4.1" = _kW0N9Yjf;
+        "default" = _kW0N9Yjf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "project-omnipotence";

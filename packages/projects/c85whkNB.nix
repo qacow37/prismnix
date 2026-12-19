@@ -436,6 +436,11 @@ let
             "file" = "cyclepaintings-26.4.0-5.0.jar";
             "hash" = "sha512-sKiVx2Cy687SJ8DDF6FWNosHSu86E29RRr/OaO3foIb0Qjq3yrGydAmbCzZ1QcpebAJzHl5dJ1xELFaqwjH4ew==";
         };
+        _qbVjnqF0 = {
+            "id" = "qbVjnqF0";
+            "file" = "cyclepaintings-26.4.1-5.0.jar";
+            "hash" = "sha512-bgwT7vZTcWV4fxRdNRqJD/DOi+pbJwdpFepi5wt0HIs94y+OZUQyCHx3RQ+iqhK2vX6uGKwg13sok3HxQ1y6qQ==";
+        };
     in {
         "FMVL9nzk" = _FMVL9nzk;
         "YvEu7NGh" = _YvEu7NGh;
@@ -524,6 +529,7 @@ let
         "tj11w5nQ" = _tj11w5nQ;
         "Iwcg00oJ" = _Iwcg00oJ;
         "GfotRCBw" = _GfotRCBw;
+        "qbVjnqF0" = _qbVjnqF0;
         "fabric-1.16.5" = _heWAj8JG;
         "fabric-1.18.2" = _Lzbn96L0;
         "fabric-1.19.2" = _fFPVRVpy;
@@ -554,6 +560,7 @@ let
         "fabric-26.2" = _WNe9SMgd;
         "fabric-26.3" = _Iwcg00oJ;
         "fabric-26.4" = _GfotRCBw;
+        "fabric-26.4.1" = _qbVjnqF0;
         "forge-1.16.5" = _qhHNj0cB;
         "forge-1.18.2" = _Lzbn96L0;
         "forge-1.19.2" = _fFPVRVpy;
@@ -582,6 +589,7 @@ let
         "forge-26.2" = _WNe9SMgd;
         "forge-26.3" = _Iwcg00oJ;
         "forge-26.4" = _GfotRCBw;
+        "forge-26.4.1" = _qbVjnqF0;
         "quilt-1.18.2" = _Lzbn96L0;
         "quilt-1.19.2" = _fFPVRVpy;
         "quilt-1.19.3" = _ZwenlV2r;
@@ -611,6 +619,7 @@ let
         "quilt-26.2" = _WNe9SMgd;
         "quilt-26.3" = _Iwcg00oJ;
         "quilt-26.4" = _GfotRCBw;
+        "quilt-26.4.1" = _qbVjnqF0;
         "neoforge-1.20.2" = _W9EUideT;
         "neoforge-1.20.1" = _PIytoeGv;
         "neoforge-1.20.3" = _YEZVIEGK;
@@ -635,6 +644,7 @@ let
         "neoforge-26.2" = _WNe9SMgd;
         "neoforge-26.3" = _Iwcg00oJ;
         "neoforge-26.4" = _GfotRCBw;
+        "neoforge-26.4.1" = _qbVjnqF0;
         "pkg-1.16.5-2.5-fabric" = _FMVL9nzk;
         "pkg-1.18.2-2.5-fabric" = _YvEu7NGh;
         "pkg-1.19.2-2.6-fabric" = _7ReikXJ0;
@@ -722,7 +732,8 @@ let
         "pkg-26.1.2-5.0-fabric+forge+neo" = _tj11w5nQ;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _Iwcg00oJ;
         "pkg-26.4.0-5.0-fabric+forge+neo" = _GfotRCBw;
-        "default" = _GfotRCBw;
+        "pkg-26.4.1-5.0-fabric+forge+neo" = _qbVjnqF0;
+        "default" = _qbVjnqF0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cycle-paintings";

@@ -311,6 +311,21 @@ let
             "file" = "simple-world-downloader-neoforge-1.5.8+26.4.jar";
             "hash" = "sha512-4Jlkgh/YN92Ykbmm7J9Dxn6RbOtqPeJ0YQOZ17Kn/VS289OQkUiNwE7bHLtJoAOAu1O49KIHGnume/ZUzzp68A==";
         };
+        _Kf8jvI97 = {
+            "id" = "Kf8jvI97";
+            "file" = "simple-world-downloader-fabric-1.6.0+26.4.jar";
+            "hash" = "sha512-26N0mXqhDEMZNXKAzSU+337EmfeT62RCa56Pr9T91Kd/KKvDlfw3h2bXPS6ZFoYgtXpE31AU3qQ+o6JGmCpGqA==";
+        };
+        _SgZYiRUZ = {
+            "id" = "SgZYiRUZ";
+            "file" = "simple-world-downloader-neoforge-1.6.0+26.4.jar";
+            "hash" = "sha512-Qqhf8z5KZ+Rxf7nGgYQ9F3EAhNuwRqsT6vByfLnFZgCszpC8aJr25+C7m1Mn2noVEN1sPx80uNCbaa9Bwl9KRg==";
+        };
+        _TNV82EZd = {
+            "id" = "TNV82EZd";
+            "file" = "simple-world-downloader-forge-1.6.0+26.4.jar";
+            "hash" = "sha512-9+Z3tgCua9zhd3FlxSziVh6GT7HTJb2jIxYRQp9OQQn5jmUGjec8got/oq7fNHDp6PMuKZsGsiGp5SErtrc+UQ==";
+        };
     in {
         "sf385nKS" = _sf385nKS;
         "E8VwjjID" = _E8VwjjID;
@@ -374,6 +389,9 @@ let
         "R2iD9QFX" = _R2iD9QFX;
         "l80jhZ6Q" = _l80jhZ6Q;
         "b89fDw7t" = _b89fDw7t;
+        "Kf8jvI97" = _Kf8jvI97;
+        "SgZYiRUZ" = _SgZYiRUZ;
+        "TNV82EZd" = _TNV82EZd;
         "fabric-1.21.10" = _hf1qs30B;
         "fabric-1.21.9" = _3USGTzaE;
         "fabric-1.21.8" = _8AOJKAFu;
@@ -404,9 +422,15 @@ let
         "fabric-26.2" = _Vn8YdZVM;
         "fabric-26.3-rc-2" = _hqobyJD8;
         "fabric-26.3" = _ChRL7BKh;
-        "fabric-26.4" = _l80jhZ6Q;
+        "fabric-26.4" = _Kf8jvI97;
+        "fabric-26.4.1" = _Kf8jvI97;
         "neoforge-26.3" = _R2iD9QFX;
-        "neoforge-26.4" = _b89fDw7t;
+        "neoforge-26.4" = _SgZYiRUZ;
+        "neoforge-26.4.1" = _SgZYiRUZ;
+        "quilt-26.4.1" = _Kf8jvI97;
+        "quilt-26.4" = _Kf8jvI97;
+        "forge-26.4.1" = _TNV82EZd;
+        "forge-26.4" = _TNV82EZd;
         "pkg-1.0.0+1.21.10" = _sf385nKS;
         "pkg-1.0.0+1.21.9" = _E8VwjjID;
         "pkg-1.1.0+1.21.9" = _3USGTzaE;
@@ -464,7 +488,8 @@ let
         "pkg-1.5.7+26.3" = _kTJOcGRh;
         "pkg-1.5.8+26.3" = _R2iD9QFX;
         "pkg-1.5.8+26.4" = _b89fDw7t;
-        "default" = _b89fDw7t;
+        "pkg-1.6.0+26.4" = _TNV82EZd;
+        "default" = _TNV82EZd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-world-downloader";

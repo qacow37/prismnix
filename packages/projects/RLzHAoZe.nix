@@ -2771,6 +2771,11 @@ let
             "file" = "Resourcify (26.4-fabric)-1.8.8.jar";
             "hash" = "sha512-k+mSHbchQyD40x5fWJgu22unG2SCrHJ1DhfUwMBOXWxzkcO5tuHjIdPQSkOpoNh0zhLFjv/sdjYn/3AV2cYZZA==";
         };
+        _6Nr0XVOe = {
+            "id" = "6Nr0XVOe";
+            "file" = "Resourcify (26.4-neoforge)-1.8.8.jar";
+            "hash" = "sha512-kaQ3TUphZF7ARJzR2vjOklcu3KgHGJ271b341ue4HBcMgWrvWgTvaC9DddAL8D1RdqbxnPb6oOCCbfpCrgQkhA==";
+        };
     in {
         "ztRaXSvc" = _ztRaXSvc;
         "jgtjWz6E" = _jgtjWz6E;
@@ -3326,6 +3331,7 @@ let
         "np4s7Gsj" = _np4s7Gsj;
         "jOSph1PB" = _jOSph1PB;
         "YQCd65rx" = _YQCd65rx;
+        "6Nr0XVOe" = _6Nr0XVOe;
         "forge-1.8.9" = _9z1sC7BC;
         "forge-1.12.2" = _sl8MXedu;
         "forge-1.16" = _aD8XmRXj;
@@ -3447,6 +3453,8 @@ let
         "neoforge-26.1.2" = _E45mkfpw;
         "neoforge-26.2" = _pajnVYAc;
         "neoforge-26.3" = _np4s7Gsj;
+        "neoforge-26.4" = _6Nr0XVOe;
+        "neoforge-26.4.1" = _6Nr0XVOe;
         "pkg-1.0.0" = _IOJCoqKR;
         "pkg-1.0.1" = _PiKwfxXd;
         "pkg-1.1.0" = _lygqd0WO;
@@ -3489,8 +3497,8 @@ let
         "pkg-1.8.5" = _tWL8XHWU;
         "pkg-1.8.6" = _tQuFUT7L;
         "pkg-1.8.7" = _ol15YPGp;
-        "pkg-1.8.8" = _YQCd65rx;
-        "default" = _YQCd65rx;
+        "pkg-1.8.8" = _6Nr0XVOe;
+        "default" = _6Nr0XVOe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "resourcify";

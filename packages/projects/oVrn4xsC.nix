@@ -411,6 +411,11 @@ let
             "file" = "placeableblazerods-26.4.0-4.3.jar";
             "hash" = "sha512-ytGZMiV8h0+AbPXqRtzH2/mDTU2MzSnSkgpoMxHP541AcVJKsupRvoL/6Cc2v4NbdYPYPjr7cQvk3qBq/jb8zg==";
         };
+        _BBSbmphY = {
+            "id" = "BBSbmphY";
+            "file" = "placeableblazerods-26.4.1-4.3.jar";
+            "hash" = "sha512-nJr3USuizIE3hI3A7hZno+OGP1I/n/fD/KSvw2FW2pxlqPTsXxiF3/KOWcRYjwNMo5c4XPGqtTo8txr/b4WstA==";
+        };
     in {
         "q5sUhhA5" = _q5sUhhA5;
         "eaGWnOOi" = _eaGWnOOi;
@@ -494,6 +499,7 @@ let
         "djDvKr2C" = _djDvKr2C;
         "cL0HTOfl" = _cL0HTOfl;
         "Jwk65wGj" = _Jwk65wGj;
+        "BBSbmphY" = _BBSbmphY;
         "fabric-1.16.5" = _iwaBPUYJ;
         "fabric-1.18.2" = _FliOLGAT;
         "fabric-1.19.2" = _xYte9z3n;
@@ -524,6 +530,7 @@ let
         "fabric-26.2" = _EIJX5fi8;
         "fabric-26.3" = _djDvKr2C;
         "fabric-26.4" = _Jwk65wGj;
+        "fabric-26.4.1" = _BBSbmphY;
         "forge-1.16.5" = _yns77NPk;
         "forge-1.18.2" = _FliOLGAT;
         "forge-1.19.2" = _xYte9z3n;
@@ -552,6 +559,7 @@ let
         "forge-26.2" = _EIJX5fi8;
         "forge-26.3" = _djDvKr2C;
         "forge-26.4" = _Jwk65wGj;
+        "forge-26.4.1" = _BBSbmphY;
         "quilt-1.18.2" = _FliOLGAT;
         "quilt-1.19.2" = _xYte9z3n;
         "quilt-1.19.3" = _6sYR0xKi;
@@ -581,6 +589,7 @@ let
         "quilt-26.2" = _EIJX5fi8;
         "quilt-26.3" = _djDvKr2C;
         "quilt-26.4" = _Jwk65wGj;
+        "quilt-26.4.1" = _BBSbmphY;
         "neoforge-1.20.2" = _l9U2HNrG;
         "neoforge-1.20.1" = _S8Da0654;
         "neoforge-1.20.3" = _PcCYLiw7;
@@ -605,6 +614,7 @@ let
         "neoforge-26.2" = _EIJX5fi8;
         "neoforge-26.3" = _djDvKr2C;
         "neoforge-26.4" = _Jwk65wGj;
+        "neoforge-26.4.1" = _BBSbmphY;
         "pkg-1.16.5-1.6-fabric" = _q5sUhhA5;
         "pkg-1.18.2-1.6-fabric" = _eaGWnOOi;
         "pkg-1.19.2-1.8-fabric" = _7x85TJkA;
@@ -687,7 +697,8 @@ let
         "pkg-26.3.0-4.3-fabric+forge+neo" = _djDvKr2C;
         "pkg-26.1.2-4.3-fabric+forge+neo" = _cL0HTOfl;
         "pkg-26.4.0-4.3-fabric+forge+neo" = _Jwk65wGj;
-        "default" = _Jwk65wGj;
+        "pkg-26.4.1-4.3-fabric+forge+neo" = _BBSbmphY;
+        "default" = _BBSbmphY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "placeable-blaze-rods";

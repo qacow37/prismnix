@@ -261,6 +261,16 @@ let
             "file" = "horse-stats-vanilla-fabric-4.8.0+26.3.jar";
             "hash" = "sha512-F5Bm3rAf/WOKQkDhoXA9psSL01fB62pAYX3XUpMSn63Pn3LCHRa/bv/vSwJoqB0ailW0ai/N+Ccr/Gb7ldPGUA==";
         };
+        _qXZgRSB4 = {
+            "id" = "qXZgRSB4";
+            "file" = "horse-stats-vanilla-neoforge-4.8.0+26.4.jar";
+            "hash" = "sha512-kKEFiKCxm4I4C/hwIO81WXTepdHMeIc9A2rICBgZThaxOtiOwNxbktWaFJ5vEs8CmgNYD2kXPw/fvP7w3QT7Ug==";
+        };
+        _i5L5Gn05 = {
+            "id" = "i5L5Gn05";
+            "file" = "horse-stats-vanilla-fabric-4.8.0+26.4.jar";
+            "hash" = "sha512-y1xDO6WAMeUx3G6sG93H29mUueXnY4b2+e9Z/OVECBsn+DdvItWOZAsMW7kwvL3XIWZf1bZsOMRAs5yWyXx5dA==";
+        };
     in {
         "dNynywS2" = _dNynywS2;
         "JyM5Tqxc" = _JyM5Tqxc;
@@ -314,6 +324,8 @@ let
         "AnGpdjJ6" = _AnGpdjJ6;
         "ziQc7XsX" = _ziQc7XsX;
         "1AphsqIB" = _1AphsqIB;
+        "qXZgRSB4" = _qXZgRSB4;
+        "i5L5Gn05" = _i5L5Gn05;
         "fabric-1.16.5" = _JyM5Tqxc;
         "fabric-1.17-pre1" = _JNU6xXEr;
         "fabric-1.17-pre2" = _JNU6xXEr;
@@ -368,6 +380,7 @@ let
         "fabric-26.3" = _1AphsqIB;
         "fabric-1.18.1" = _OriNlZQd;
         "fabric-1.18.2" = _OriNlZQd;
+        "fabric-26.4" = _i5L5Gn05;
         "quilt-1.19.3" = _oM0TwEzG;
         "quilt-1.20.2" = _buEGMSPM;
         "quilt-1.20.3" = _24GeNJ5j;
@@ -390,11 +403,13 @@ let
         "quilt-26.1.2" = _8tPQkNiF;
         "quilt-26.2" = _bUyByoQ3;
         "quilt-26.3" = _1AphsqIB;
+        "quilt-26.4" = _i5L5Gn05;
         "neoforge-26.1" = _DMkmNY1a;
         "neoforge-26.1.1" = _DMkmNY1a;
         "neoforge-26.1.2" = _DMkmNY1a;
         "neoforge-26.2" = _9ER13CQq;
         "neoforge-26.3" = _ziQc7XsX;
+        "neoforge-26.4" = _qXZgRSB4;
         "pkg-4.1.6" = _dNynywS2;
         "pkg-4.1.7" = _JyM5Tqxc;
         "pkg-4.1.8" = _JNU6xXEr;
@@ -446,7 +461,9 @@ let
         "pkg-4.7.0+1.21.11" = _AnGpdjJ6;
         "pkg-4.8.0+26.3-neoforge" = _ziQc7XsX;
         "pkg-4.8.0+26.3-fabric" = _1AphsqIB;
-        "default" = _1AphsqIB;
+        "pkg-4.8.0+26.4-neoforge" = _qXZgRSB4;
+        "pkg-4.8.0+26.4-fabric" = _i5L5Gn05;
+        "default" = _i5L5Gn05;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "horsestatsvanilla";

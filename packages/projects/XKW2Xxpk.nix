@@ -321,6 +321,11 @@ let
             "file" = "creativeblockreplacer-26.4.0-3.0.jar";
             "hash" = "sha512-Zp0X9XoseXPYqCm4H8PPTQYY3QeZG4UOeGlh77z0mRly7e6J1VeZuIBYTcHHhmwLNiHpNPzERzCjD2oLlwv9pQ==";
         };
+        _lsM5zJqO = {
+            "id" = "lsM5zJqO";
+            "file" = "creativeblockreplacer-26.4.1-3.0.jar";
+            "hash" = "sha512-uEFRS3JJExMWiEi4I/BUp1ojEj0kR2LSs9hLQgZsfnDzqnn2zP8666L+JAGm6UTwJMstdoyyztbyMA6C3wll+g==";
+        };
     in {
         "BQLDWjkl" = _BQLDWjkl;
         "OcgVhsCf" = _OcgVhsCf;
@@ -386,6 +391,7 @@ let
         "krvfmSUD" = _krvfmSUD;
         "AbSf1BwS" = _AbSf1BwS;
         "gcjbafCS" = _gcjbafCS;
+        "lsM5zJqO" = _lsM5zJqO;
         "forge-1.16.5" = _BQLDWjkl;
         "forge-1.18.2" = _Qm3UT1Uy;
         "forge-1.19.2" = _IGQgz8dq;
@@ -414,6 +420,7 @@ let
         "forge-26.2" = _r8CKiDdY;
         "forge-26.3" = _AbSf1BwS;
         "forge-26.4" = _gcjbafCS;
+        "forge-26.4.1" = _lsM5zJqO;
         "fabric-1.18.2" = _Qm3UT1Uy;
         "fabric-1.19.2" = _IGQgz8dq;
         "fabric-1.19.3" = _imtN4iP7;
@@ -443,6 +450,7 @@ let
         "fabric-26.2" = _r8CKiDdY;
         "fabric-26.3" = _AbSf1BwS;
         "fabric-26.4" = _gcjbafCS;
+        "fabric-26.4.1" = _lsM5zJqO;
         "quilt-1.18.2" = _Qm3UT1Uy;
         "quilt-1.19.2" = _IGQgz8dq;
         "quilt-1.19.3" = _imtN4iP7;
@@ -472,6 +480,7 @@ let
         "quilt-26.2" = _r8CKiDdY;
         "quilt-26.3" = _AbSf1BwS;
         "quilt-26.4" = _gcjbafCS;
+        "quilt-26.4.1" = _lsM5zJqO;
         "neoforge-1.20.2" = _7p08SQPV;
         "neoforge-1.20.1" = _ovmRleZr;
         "neoforge-1.20.3" = _40g9nDg9;
@@ -496,6 +505,7 @@ let
         "neoforge-26.2" = _r8CKiDdY;
         "neoforge-26.3" = _AbSf1BwS;
         "neoforge-26.4" = _gcjbafCS;
+        "neoforge-26.4.1" = _lsM5zJqO;
         "pkg-1.16.5-1.5-forge" = _BQLDWjkl;
         "pkg-1.18.2-1.6-forge" = _OcgVhsCf;
         "pkg-1.19.2-1.7-forge" = _9zkqqAhT;
@@ -560,7 +570,8 @@ let
         "pkg-26.1.2-3.0-fabric+forge+neo" = _krvfmSUD;
         "pkg-26.3.0-3.0-fabric+forge+neo" = _AbSf1BwS;
         "pkg-26.4.0-3.0-fabric+forge+neo" = _gcjbafCS;
-        "default" = _gcjbafCS;
+        "pkg-26.4.1-3.0-fabric+forge+neo" = _lsM5zJqO;
+        "default" = _lsM5zJqO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "creative-block-replacer";

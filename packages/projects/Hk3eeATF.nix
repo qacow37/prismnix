@@ -126,6 +126,11 @@ let
             "file" = "armourbundles-1.10.0+26.3.jar";
             "hash" = "sha512-FesWPDjeG3olbmyDYfG6h9UvOgHB2R+5o4q7iEeibLFnd3LDVWRAUHmvxJIJatEZ342bZWzQSWOzFLhVewajUA==";
         };
+        _mkbEVhw2 = {
+            "id" = "mkbEVhw2";
+            "file" = "armourbundles-1.10.0+26.4.jar";
+            "hash" = "sha512-VdEW3tq2Vui0COAv5yqwyf/50WLsa74sY3zxzG91MkkBedsARyCfaEvEp5ZQQvjqa/OLDphgMHS/OTL5CHGkEw==";
+        };
     in {
         "yLvP23vh" = _yLvP23vh;
         "goQXCmr7" = _goQXCmr7;
@@ -152,6 +157,7 @@ let
         "jZR1je6x" = _jZR1je6x;
         "3FpQYzkT" = _3FpQYzkT;
         "3n0dsqXm" = _3n0dsqXm;
+        "mkbEVhw2" = _mkbEVhw2;
         "fabric-1.19" = _yLvP23vh;
         "fabric-1.19.1" = _yLvP23vh;
         "fabric-1.19.2" = _85yfCHqt;
@@ -173,6 +179,8 @@ let
         "fabric-26.1.2" = _jZR1je6x;
         "fabric-26.2" = _3FpQYzkT;
         "fabric-26.3" = _3n0dsqXm;
+        "fabric-26.4.1" = _mkbEVhw2;
+        "fabric-26.4" = _mkbEVhw2;
         "pkg-1.0.0" = _yLvP23vh;
         "pkg-1.1.0" = _goQXCmr7;
         "pkg-1.1.1" = _loAh7Q6N;
@@ -198,7 +206,8 @@ let
         "pkg-1.8.1+26.1" = _jZR1je6x;
         "pkg-1.9.0+26.2" = _3FpQYzkT;
         "pkg-1.10.0+26.3" = _3n0dsqXm;
-        "default" = _3n0dsqXm;
+        "pkg-1.10.0+26.4" = _mkbEVhw2;
+        "default" = _mkbEVhw2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armour-bundles";

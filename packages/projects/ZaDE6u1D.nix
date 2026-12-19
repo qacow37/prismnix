@@ -211,6 +211,16 @@ let
             "file" = "jump-delay-fix-2.0.0-mc1.20.0-1.20.1-neoforge.jar";
             "hash" = "sha512-/It+hckYzdAfpPx2l3gMZ0aRtUgY3NIpMe3E56BJ/N+70gYD98TiLUWbjNDKXYxVFsU7K9HpaniHxLwacaNHIQ==";
         };
+        _HbIKZSjG = {
+            "id" = "HbIKZSjG";
+            "file" = "jump-delay-fix-2.0.0-mc26.4.x-fabric.jar";
+            "hash" = "sha512-mi9u5JhMK0KR2S2jqNU6VgrNCdudNEN4FLBaoV1tKXEMMK4iQPkuGCVNZsK2wHgPEw5Yz6RkllNo7kbSS1XrNA==";
+        };
+        _JGzxzfod = {
+            "id" = "JGzxzfod";
+            "file" = "jump-delay-fix-2.0.0-mc26.4.x-neoforge.jar";
+            "hash" = "sha512-PjPEQva34rLxPgrLXikPhevqMcMLh8VIHwHh167eI/s8dqHBctqQQJpIPtCU/9XmHKnWmuJXXDOfjxnPA6RVzw==";
+        };
     in {
         "vlBd92nP" = _vlBd92nP;
         "3PNyw3Rw" = _3PNyw3Rw;
@@ -254,6 +264,8 @@ let
         "LQCNJH1R" = _LQCNJH1R;
         "HZ6S65WO" = _HZ6S65WO;
         "WIPboJcM" = _WIPboJcM;
+        "HbIKZSjG" = _HbIKZSjG;
+        "JGzxzfod" = _JGzxzfod;
         "fabric-1.21.9" = _aTArsPTj;
         "fabric-1.21.10" = _aTArsPTj;
         "fabric-1.21.11" = _aTArsPTj;
@@ -278,6 +290,8 @@ let
         "fabric-1.20.2" = _Hz2H7ra7;
         "fabric-1.20.1" = _HZ6S65WO;
         "fabric-1.20" = _HZ6S65WO;
+        "fabric-26.4.1" = _HbIKZSjG;
+        "fabric-26.4" = _HbIKZSjG;
         "neoforge-1.21.9" = _DBMpPOSd;
         "neoforge-1.21.10" = _DBMpPOSd;
         "neoforge-1.21.11" = _DBMpPOSd;
@@ -302,6 +316,8 @@ let
         "neoforge-1.20.2" = _LQCNJH1R;
         "neoforge-1.20.1" = _WIPboJcM;
         "neoforge-1.20" = _WIPboJcM;
+        "neoforge-26.4.1" = _JGzxzfod;
+        "neoforge-26.4" = _JGzxzfod;
         "pkg-1.0.0-fabric" = _vlBd92nP;
         "pkg-1.0.0-neoforge" = _3PNyw3Rw;
         "pkg-1.1.0-fabric" = _RvoP4Nhv;
@@ -344,7 +360,9 @@ let
         "pkg-2.0.0+mc1.20.2-1.20.4.neoforge" = _LQCNJH1R;
         "pkg-2.0.0+mc1.20.0-1.20.1.fabric" = _HZ6S65WO;
         "pkg-2.0.0+mc1.20.0-1.20.1.neoforge" = _WIPboJcM;
-        "default" = _WIPboJcM;
+        "pkg-2.0.0+mc26.4.x.fabric" = _HbIKZSjG;
+        "pkg-2.0.0+mc26.4.x.neoforge" = _JGzxzfod;
+        "default" = _JGzxzfod;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jump-delay-fix";

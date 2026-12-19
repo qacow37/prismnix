@@ -116,6 +116,11 @@ let
             "file" = "mazeworld-26.3-1.5.2.jar";
             "hash" = "sha512-nqepR6Iv+9Si8ji9bLxuLPdED0AvyYd/wfYUCm/pJUQyjExP7rjFYsN8xPmqjusqyXEUrUlXpc67MtHsp0tRCg==";
         };
+        _Rdx43hmD = {
+            "id" = "Rdx43hmD";
+            "file" = "mazeworld-26.4-1.5.3.jar";
+            "hash" = "sha512-9JqBZRQ5Is1fBufHJuLILpbfLVtuDbuwjMHLmzgCgPoUyZSvlul71ciclTG+oDGsg8xm8Vc87IHLJShHzNqM+w==";
+        };
     in {
         "WLcMTZbb" = _WLcMTZbb;
         "6mKstNL1" = _6mKstNL1;
@@ -140,6 +145,7 @@ let
         "aLEBJavx" = _aLEBJavx;
         "dxxIDtVm" = _dxxIDtVm;
         "HdT0EhNo" = _HdT0EhNo;
+        "Rdx43hmD" = _Rdx43hmD;
         "fabric-1.19.1" = _6mKstNL1;
         "fabric-1.19.2" = _6mKstNL1;
         "fabric-1.19.3" = _lzFP3N71;
@@ -165,6 +171,8 @@ let
         "fabric-26.1.2" = _ZWCw0tuB;
         "fabric-26.2" = _aLEBJavx;
         "fabric-26.3" = _HdT0EhNo;
+        "fabric-26.4" = _Rdx43hmD;
+        "fabric-26.4.1" = _Rdx43hmD;
         "pkg-1.0.0" = _WLcMTZbb;
         "pkg-1.1.0" = _6mKstNL1;
         "pkg-1.2.0" = _H5MMc2Jv;
@@ -188,7 +196,8 @@ let
         "pkg-1.5.0" = _aLEBJavx;
         "pkg-1.5.1" = _dxxIDtVm;
         "pkg-1.5.2" = _HdT0EhNo;
-        "default" = _HdT0EhNo;
+        "pkg-1.5.3" = _Rdx43hmD;
+        "default" = _Rdx43hmD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mazeworld";

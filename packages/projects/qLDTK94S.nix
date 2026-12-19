@@ -331,6 +331,11 @@ let
             "file" = "plane-neoforge-1.5.9+26.4.jar";
             "hash" = "sha512-vNDzoVHbp3Kwz86FaHOc2gARRvhlwfKzn9JLnqNQMBCPc42asu3S5eI+Vxg8mIgDwiHbPvDS5o+GCiIF/jtG2Q==";
         };
+        _oCkFzGY9 = {
+            "id" = "oCkFzGY9";
+            "file" = "plane-neoforge-1.5.10+26.4.1.jar";
+            "hash" = "sha512-JZvq/+UyNo4v8mpSne+AZMlcempZM9sr+kiO0uzLQf3z/qpDe+EUFB//TWwzD+iBekxO0LnnHoPLzl9j5l0xDw==";
+        };
     in {
         "fFh1bBu8" = _fFh1bBu8;
         "rET0kXga" = _rET0kXga;
@@ -398,6 +403,7 @@ let
         "g0DTZ73d" = _g0DTZ73d;
         "35Ay8N7l" = _35Ay8N7l;
         "uaujMesS" = _uaujMesS;
+        "oCkFzGY9" = _oCkFzGY9;
         "forge-1.19" = _SR00FNy1;
         "forge-1.19.1" = _jhNzlZbj;
         "forge-1.19.2" = _kZTOPQPY;
@@ -428,7 +434,8 @@ let
         "neoforge-26.1.2" = _WZJQKjwx;
         "neoforge-26.2" = _UceULyyK;
         "neoforge-26.3" = _35Ay8N7l;
-        "neoforge-26.4" = _uaujMesS;
+        "neoforge-26.4" = _oCkFzGY9;
+        "neoforge-26.4.1" = _oCkFzGY9;
         "pkg-forge-1.19-1.0.1" = _fFh1bBu8;
         "pkg-forge-1.19-1.0.2" = _rET0kXga;
         "pkg-forge-1.19-1.0.3" = _SR00FNy1;
@@ -494,7 +501,8 @@ let
         "pkg-neoforge-1.5.8+26.3" = _g0DTZ73d;
         "pkg-neoforge-1.5.9+26.3" = _35Ay8N7l;
         "pkg-neoforge-1.5.9+26.4" = _uaujMesS;
-        "default" = _uaujMesS;
+        "pkg-neoforge-1.5.10+26.4.1" = _oCkFzGY9;
+        "default" = _oCkFzGY9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ultimate-plane-mod";

@@ -386,6 +386,11 @@ let
             "file" = "smallernetherportals-26.4.0-4.2.jar";
             "hash" = "sha512-2G3WtrkwckxYoicP5NrUuKnJ1MqFNsO8yKOtugsCbFYYi1bqmmqD4MYRdTyniQNBHGCqEJEIDNFn8pUD+qfeAA==";
         };
+        _cXrqKMJR = {
+            "id" = "cXrqKMJR";
+            "file" = "smallernetherportals-26.4.1-4.2.jar";
+            "hash" = "sha512-R/eud7iB9RQIROJDIkbUhaOVnhfYHeKyFrFLyl6/frFjPr0vqbyvDxAPLW7vBZQ1ZsiAfVuG7etPX/g17zDZZQ==";
+        };
     in {
         "vFqXFlDj" = _vFqXFlDj;
         "UmOZKuED" = _UmOZKuED;
@@ -464,6 +469,7 @@ let
         "MnjKD0LL" = _MnjKD0LL;
         "rMqgCz3H" = _rMqgCz3H;
         "J4FVXIGo" = _J4FVXIGo;
+        "cXrqKMJR" = _cXrqKMJR;
         "fabric-1.16.5" = _Ci3bAzRx;
         "fabric-1.18.2" = _gTtqbVDP;
         "fabric-1.19.2" = _rHtuDJM0;
@@ -494,6 +500,7 @@ let
         "fabric-26.2" = _oAUXGGAc;
         "fabric-26.3" = _rMqgCz3H;
         "fabric-26.4" = _J4FVXIGo;
+        "fabric-26.4.1" = _cXrqKMJR;
         "forge-1.16.5" = _YoHT9l2S;
         "forge-1.18.2" = _gTtqbVDP;
         "forge-1.19.2" = _rHtuDJM0;
@@ -522,6 +529,7 @@ let
         "forge-26.2" = _oAUXGGAc;
         "forge-26.3" = _rMqgCz3H;
         "forge-26.4" = _J4FVXIGo;
+        "forge-26.4.1" = _cXrqKMJR;
         "quilt-1.18.2" = _gTtqbVDP;
         "quilt-1.19.2" = _rHtuDJM0;
         "quilt-1.19.3" = _LPqUBkoB;
@@ -551,6 +559,7 @@ let
         "quilt-26.2" = _oAUXGGAc;
         "quilt-26.3" = _rMqgCz3H;
         "quilt-26.4" = _J4FVXIGo;
+        "quilt-26.4.1" = _cXrqKMJR;
         "neoforge-1.20.2" = _4jiZPpoY;
         "neoforge-1.20.1" = _SIKvyy2P;
         "neoforge-1.20.3" = _pCcvLuQz;
@@ -575,6 +584,7 @@ let
         "neoforge-26.2" = _oAUXGGAc;
         "neoforge-26.3" = _rMqgCz3H;
         "neoforge-26.4" = _J4FVXIGo;
+        "neoforge-26.4.1" = _cXrqKMJR;
         "pkg-1.16.5-2.2-fabric" = _vFqXFlDj;
         "pkg-1.18.2-2.2-fabric" = _UmOZKuED;
         "pkg-1.19.2-2.4-fabric" = _GRbbffRI;
@@ -652,7 +662,8 @@ let
         "pkg-26.1.2-4.2-fabric+forge+neo" = _MnjKD0LL;
         "pkg-26.3.0-4.2-fabric+forge+neo" = _rMqgCz3H;
         "pkg-26.4.0-4.2-fabric+forge+neo" = _J4FVXIGo;
-        "default" = _J4FVXIGo;
+        "pkg-26.4.1-4.2-fabric+forge+neo" = _cXrqKMJR;
+        "default" = _cXrqKMJR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smaller-nether-portals";

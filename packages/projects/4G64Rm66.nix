@@ -41,6 +41,16 @@ let
             "file" = "manifestation-3.0.0.jar";
             "hash" = "sha512-5DPxRuQqYjX7ku9j9BOaUhhTIZzsdPyQFJnrvz/s5Vz/ZM+611KQ7j/q5a4D8nZURxnVnx5Ha9VcJj18FTnLIQ==";
         };
+        _9XE3Z4VI = {
+            "id" = "9XE3Z4VI";
+            "file" = "manifestation-3.0.1.jar";
+            "hash" = "sha512-FzDrMF8kshA/d3Wcwq2uQCwWYNnycAPWP4R8OEaud63iPE9i9hqEoY0oY0SkefKtxchbPyollM4aD8RqVxnfPg==";
+        };
+        _qscQc6JE = {
+            "id" = "qscQc6JE";
+            "file" = "manifestation-3.0.2.jar";
+            "hash" = "sha512-baIVF2MOcqr8sXKrNgM84F4hKBMcuZzFX/vxRVCfM/TdCW74N25x3nyDCv5nNg9s9fkRBp7YELKtGIIqr3MP9Q==";
+        };
     in {
         "1HTt5Aai" = _1HTt5Aai;
         "BEiWRZGb" = _BEiWRZGb;
@@ -50,7 +60,9 @@ let
         "D9yDGDDm" = _D9yDGDDm;
         "4niHlN89" = _4niHlN89;
         "gNs9vWqv" = _gNs9vWqv;
-        "fabric-1.20.1" = _gNs9vWqv;
+        "9XE3Z4VI" = _9XE3Z4VI;
+        "qscQc6JE" = _qscQc6JE;
+        "fabric-1.20.1" = _qscQc6JE;
         "pkg-2.1.1" = _1HTt5Aai;
         "pkg-2.1.5" = _BEiWRZGb;
         "pkg-2.1.6" = _x7NXzMx1;
@@ -59,7 +71,9 @@ let
         "pkg-2.2.1" = _D9yDGDDm;
         "pkg-2.2.2" = _4niHlN89;
         "pkg-3.0.0" = _gNs9vWqv;
-        "default" = _gNs9vWqv;
+        "pkg-3.0.1" = _9XE3Z4VI;
+        "pkg-3.0.2" = _qscQc6JE;
+        "default" = _qscQc6JE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hexintent";

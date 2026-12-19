@@ -231,6 +231,196 @@ let
             "file" = "throwabletorches-neoforge-26.4-1.1.1.jar";
             "hash" = "sha512-/mlZfJhuFUfaQLjUdvt+WSu56GzF89nYyntk5mBH9O4bvlAv8mI7RXZaEOiCrOozBLIhM1tAHgiUXloDMn3FqQ==";
         };
+        _uYJWv6Ao = {
+            "id" = "uYJWv6Ao";
+            "file" = "throwabletorches-neoforge-26.4-1.2.0.jar";
+            "hash" = "sha512-jSTIo80NxmdCzQHUDQ6tXFubkrrl8F/150LSmPPm4GkX04PgUGCxafAW7Lmm9s4t6WLQQ7P7lP8lnmtNY/qqdg==";
+        };
+        _MkVDqBJX = {
+            "id" = "MkVDqBJX";
+            "file" = "throwabletorches-neoforge-26.3-1.2.0.jar";
+            "hash" = "sha512-zLydybMyDyzMCadrcrzX5YdFPRtRhpnoz/KieKidoGsmtiApeE69SJyWzMkpjoDGpbeXA/DcIp3QPJtuNqzEUA==";
+        };
+        _sc9x12WR = {
+            "id" = "sc9x12WR";
+            "file" = "throwabletorches-neoforge-26.2-1.2.0.jar";
+            "hash" = "sha512-Dvo8xghDmTyq5pTLGvjnebRVxaa5eT4X4bkeM8/VLwIPQ3txm8WC3ztYZg7JukkKLtPC86r3dix6CQ9iMlGAtA==";
+        };
+        _5fG3D2HR = {
+            "id" = "5fG3D2HR";
+            "file" = "throwabletorches-neoforge-26.1.2-1.2.0.jar";
+            "hash" = "sha512-vyqpKrercs77Rm+HCsJJmC31kQOr5bIxl8pXAgyMGTC5w54AKP6fw7hcFVNGRwwRGlmuakyRHMVKqpq8eZSHNw==";
+        };
+        _OMoJM861 = {
+            "id" = "OMoJM861";
+            "file" = "throwabletorches-neoforge-1.21.11-1.2.0.jar";
+            "hash" = "sha512-PWL6d5n4LwsLJiOVR8/UuQiISyczhFgH6oJtFnJ9hw45lviwfTo6T1GxiBODx0B4JXr/Z2MasQKWSeOIzwyTig==";
+        };
+        _YyOxycNZ = {
+            "id" = "YyOxycNZ";
+            "file" = "throwabletorches-neoforge-1.21.1-1.2.0.jar";
+            "hash" = "sha512-SlxxbKDojwu7CGKmubji40KwlQWWl5miU5Kimet9bGByFcdudzAKnCpAf34N/1KX0DWfDOi2ruB0e7Gefs4v4A==";
+        };
+        _8z3sFLHm = {
+            "id" = "8z3sFLHm";
+            "file" = "throwabletorches-forge-1.21.11-1.2.0.jar";
+            "hash" = "sha512-5ZVB6HXu1022albPc1+4CePWz+URborcmLgYk/MJLy/0a3VuALmwoKFi2uNDL38jo+fTIwTvsOzCU9AR2kFsfA==";
+        };
+        _srdgwobF = {
+            "id" = "srdgwobF";
+            "file" = "throwabletorches-forge-1.21.1-1.2.0.jar";
+            "hash" = "sha512-kWgUIxashl+OEJ2+UXYVImYG+VPNZuVY8OscXpw6839S4qZMyyr7h3unFOIUhSCdFpQKqGzVovU3TABxeaCZTQ==";
+        };
+        _OwPdIhi3 = {
+            "id" = "OwPdIhi3";
+            "file" = "throwabletorches-forge-1.20.1-1.2.0.jar";
+            "hash" = "sha512-pItN6Tl+wR2xH1+9FfnscgKyEwGjNvfo+RVFnL0Awavz37M2w0vHHZ7VBqEWweLx+6uw4dp18vGrDWQ1FiXTgA==";
+        };
+        _lqHktRCJ = {
+            "id" = "lqHktRCJ";
+            "file" = "throwabletorches-forge-1.19.2-1.2.0.jar";
+            "hash" = "sha512-6uSBb8HRSMYKHFjSPYDZlimliQybLPnBqLiZcMtpLVjIl6wvR7pAWxdMBTJRPQF1DvTbxqh2zKP3lOWSDQXZpQ==";
+        };
+        _NQkF3Yi0 = {
+            "id" = "NQkF3Yi0";
+            "file" = "throwabletorches-fabric-26.4-1.2.0.jar";
+            "hash" = "sha512-XG/xY8z4UvrUdxxFZG8TIu/OAmtzUnaP61umYoR0PoejAyEt90JomL5o8t1xAYM9NOfKkIoDs+So6+pK10rRFg==";
+        };
+        _gXunOymX = {
+            "id" = "gXunOymX";
+            "file" = "throwabletorches-fabric-26.3-1.2.0.jar";
+            "hash" = "sha512-phdJM9uspdK1jLb46cUMUS7r83Uv1b0nOzRCFZ++gCffXU5H8+Uhrv3L0fmzbYfIhSQ3QQkF8H2CDU7JfsE2eA==";
+        };
+        _Ag2CJJWR = {
+            "id" = "Ag2CJJWR";
+            "file" = "throwabletorches-fabric-26.2-1.2.0.jar";
+            "hash" = "sha512-09nOyKeHvqrblMku8EG6+PstXjRLYDndHJqybNrVG37g3mRAbhdq/pj7MlvNGmU7uX9ot6qGdwBYJPjPdkIn8g==";
+        };
+        _mDnTr0ui = {
+            "id" = "mDnTr0ui";
+            "file" = "throwabletorches-fabric-26.1.2-1.2.0.jar";
+            "hash" = "sha512-bjgXPw/fCwCEFcYWuCy43xhuEdivsnuopksIGW+sSyy3BEP2//aHEggQ4wrQjpzHXm3hQqHBi2KFQazYrZgANQ==";
+        };
+        _5zunS4Pb = {
+            "id" = "5zunS4Pb";
+            "file" = "throwabletorches-fabric-1.21.11-1.2.0.jar";
+            "hash" = "sha512-XB4JfJd0U/Wsh9BLubAjAeW2WsT8D+Q1nI6jMYhSfU71GjwK8tRmDFKg7/8F3zoVNQoPFltGb0V3O6QB/kOHPw==";
+        };
+        _MGTb0Yl7 = {
+            "id" = "MGTb0Yl7";
+            "file" = "throwabletorches-fabric-1.21.1-1.2.0.jar";
+            "hash" = "sha512-bV8GucLsQzWoDWOP8jqg0MAuVva2VdEpmw06TOo0y84tZIEHs2eipdAfuwPejkFnNgk9qGcCEgUPGbG96LSRMA==";
+        };
+        _YO6Ou2mz = {
+            "id" = "YO6Ou2mz";
+            "file" = "throwabletorches-fabric-1.20.1-1.2.0.jar";
+            "hash" = "sha512-a91nVQjgT6H9UeYP3y99K2dnVUsK83FKhhou9NPHO6CZ4p9apRaCz2hu22PI1wtM9rxKyVoI0WeOsqf5QGQzkg==";
+        };
+        _mkDtHrc2 = {
+            "id" = "mkDtHrc2";
+            "file" = "throwabletorches-fabric-1.19.2-1.2.0.jar";
+            "hash" = "sha512-hTa8/77OnPb2lfNtJ//iZpX6HddbD3RI3ITehlPS6si6ZjqdpUbQwRfrGuvmgUpW4TKY5vWZO8ixl/J23TE6YQ==";
+        };
+        _Td2WElI7 = {
+            "id" = "Td2WElI7";
+            "file" = "throwabletorches-neoforge-26.4-1.2.1.jar";
+            "hash" = "sha512-nNgjrl1zovz+MxPU9SHGL2iKymQH3PgA2SzOcX3jEhbHReBNTnAm37J+XL78rxdBuMtHms/w/mFrhubJS0alUw==";
+        };
+        _wn6g4U40 = {
+            "id" = "wn6g4U40";
+            "file" = "throwabletorches-neoforge-26.3-1.2.1.jar";
+            "hash" = "sha512-8UtFATxxbzxCOx+t5zLb7PNOCRDka2ZbZkUnP3cebybDCdN3VJOx33LCSSz1JoVMWwxl/xXslt5pDeQ36MExWQ==";
+        };
+        _TmznGA2t = {
+            "id" = "TmznGA2t";
+            "file" = "throwabletorches-neoforge-26.2-1.2.1.jar";
+            "hash" = "sha512-Hbyy8u+8W9pMFzQD3QxZx6O0KnTEUgLcydAJ7xLIUJDO+PhpuBqFViTDGionecLGqN4NoN7Qlx+dYKvS9T/wxw==";
+        };
+        _ks4YEh05 = {
+            "id" = "ks4YEh05";
+            "file" = "throwabletorches-neoforge-26.1.2-1.2.1.jar";
+            "hash" = "sha512-Ef4Db+wvL34HLXzr/ikY+JcufNDjnrBlbRSlQ+hMAxzopi5uX1ilE+f/pSLRMT7n4RKt+/0j8hHVSjUmQnVz/A==";
+        };
+        _QB6vs8OF = {
+            "id" = "QB6vs8OF";
+            "file" = "throwabletorches-neoforge-1.21.11-1.2.1.jar";
+            "hash" = "sha512-pYHf+ECNMJRtEWSvH5Vd4tPyx86yfSPZmUW/5SzTU9avDq5XRvhGZll5Ok/y7S8lwdUOHWV807k6L9vjAvvYmw==";
+        };
+        _YWf43NEu = {
+            "id" = "YWf43NEu";
+            "file" = "throwabletorches-neoforge-1.21.1-1.2.1.jar";
+            "hash" = "sha512-ShtpEN7ZOCwgiRUfFD+0KahG8Ux/Weiqn7PwC+ycJL6N86qB4LF6LLT5aFjv7cFK0ssqtnDITNVP6OoD76RybQ==";
+        };
+        _IjwCwsQR = {
+            "id" = "IjwCwsQR";
+            "file" = "throwabletorches-forge-1.21.11-1.2.1.jar";
+            "hash" = "sha512-puuAfkQ7FrOi13EPDOh86YLXDXhy/hI1X+rSLAOiX6ebtdZr3SM4efvo6VqAcYPaCpk1W8WBhFDZynmimJua+g==";
+        };
+        _WCoRPHfe = {
+            "id" = "WCoRPHfe";
+            "file" = "throwabletorches-forge-1.21.1-1.2.1.jar";
+            "hash" = "sha512-WOKs1tYJxPAK/Yvt3e/ScRIIeO+AEDImlDPmq3355i3KI6tuJz3kRUL4Dqi1SA77zpNXvN5QqbmYDzTLyCYkCg==";
+        };
+        _a84vQhZG = {
+            "id" = "a84vQhZG";
+            "file" = "throwabletorches-forge-1.20.1-1.2.1.jar";
+            "hash" = "sha512-O3O03PBmFln/3pqNquM+/nIqrF+C4gd7mR6bjiBKiwf6+fRuT9iQigOYkFQRSbaUVhyVWdyzUlUO7/aItaEnMw==";
+        };
+        _l6f197lT = {
+            "id" = "l6f197lT";
+            "file" = "throwabletorches-forge-1.19.2-1.2.1.jar";
+            "hash" = "sha512-L/ukanBKhEULt/+iYWTvAXMS4cI5rG/wF0O5Ce3aIVTmmtpgiWTVB0DnIrwYQ30z1t4MbdtuLU/+B3gpIi4gXQ==";
+        };
+        _V0jW5nm8 = {
+            "id" = "V0jW5nm8";
+            "file" = "throwabletorches-fabric-26.4-1.2.1.jar";
+            "hash" = "sha512-i+KRSKZhmt8SB8C2o2WSKJeCJRRhaqhRaumnRqgMRD+oYL6Ljk7GdbU0J+nQRkvxQRez2fi0UaSgIfGF21klXA==";
+        };
+        _M6kwUT90 = {
+            "id" = "M6kwUT90";
+            "file" = "throwabletorches-fabric-26.3-1.2.1.jar";
+            "hash" = "sha512-BYn4naOxw3pQ1ZLvP5gD0mUpyCBtRIoqp2sOLH6dT+D03uDuOfdnIyxEtFkuaCcRDqqBhCBP7JmEBO3dVY4rMg==";
+        };
+        _D0WioJJQ = {
+            "id" = "D0WioJJQ";
+            "file" = "throwabletorches-fabric-26.2-1.2.1.jar";
+            "hash" = "sha512-m3b/dMNL8/kRixHTCaz78i2JXkmmP6QXqS0n58YbY6D2UeSJfqATfQA0os3vgxTnLaImjl5tLAXgAs0VU4YCzg==";
+        };
+        _QXTX5nOj = {
+            "id" = "QXTX5nOj";
+            "file" = "throwabletorches-fabric-26.1.2-1.2.1.jar";
+            "hash" = "sha512-6Jr+rPoBe97Y96p3ByHxDFlhRPzoHNeuhZIHb/UKQD8yQmsj9QNNGEUraEecIgK/rAKQ/7hz35SCpThzwd1cuA==";
+        };
+        _qFVPLQnu = {
+            "id" = "qFVPLQnu";
+            "file" = "throwabletorches-fabric-1.21.11-1.2.1.jar";
+            "hash" = "sha512-MPb/kuwJ2hLGw3c/zVF9JXNXOO5lsSKQkg0NdsDMSD/S8oOsmsuS5rpz6ZeVnCmdHWpocjSi6qwuvx4lphyKXg==";
+        };
+        _5PTt1mHc = {
+            "id" = "5PTt1mHc";
+            "file" = "throwabletorches-fabric-1.21.1-1.2.1.jar";
+            "hash" = "sha512-57NPT06D0uVdXA58wMkiDBsrbzACBg3NcbXR3SrheS38KyYgxYpqw+RpWHwKrqNV1kwehxYIGsDixUh6FBG/5A==";
+        };
+        _5bSGZJQJ = {
+            "id" = "5bSGZJQJ";
+            "file" = "throwabletorches-fabric-1.20.1-1.2.1.jar";
+            "hash" = "sha512-b4ud6N0YVn1yFfxvC/vHGHpqtP7nvkicPpzUajiHoQncVWetrcJ+CZR9CK2Z1Ek+S1bgO0lN5+MC9TrFDK2f/w==";
+        };
+        _W1VluOkx = {
+            "id" = "W1VluOkx";
+            "file" = "throwabletorches-fabric-1.19.2-1.2.1.jar";
+            "hash" = "sha512-2o7c52H/70VVJ346BbEFjqkh9KF32T4L4FjuSg5I2oBIIkG0qa+aRBVcQSpSBKBVfeBGnwarwFIqeWyu05rPWQ==";
+        };
+        _98Yd4EdD = {
+            "id" = "98Yd4EdD";
+            "file" = "throwabletorches-fabric-26.4.1-1.2.1.jar";
+            "hash" = "sha512-UZRsAbeboTsnT4dJEpjkUw5M/7mudKf0p/hmTZIwOD6R2l1d3d1aNmebM4YlRuNbrEkRHwj7XAWdW39/QagM7Q==";
+        };
+        _MdMGMvlZ = {
+            "id" = "MdMGMvlZ";
+            "file" = "throwabletorches-neoforge-26.4.1-1.2.1.jar";
+            "hash" = "sha512-Le6hs3ZWSlnShdiKf2D0T5Yzxdp+/Dwhu7OUyeWw+dz+Ih5CICAOoV+9tLzvQWoM8plZW57Ep1vzYqGTgArE3w==";
+        };
     in {
         "3BM69WcF" = _3BM69WcF;
         "YV1XnpeU" = _YV1XnpeU;
@@ -278,30 +468,72 @@ let
         "FjmJhVFT" = _FjmJhVFT;
         "KNm0hPk6" = _KNm0hPk6;
         "HnHaxoWU" = _HnHaxoWU;
-        "fabric-1.20.1" = _CkLCCpVg;
-        "fabric-1.21.1" = _SwVdESEK;
-        "fabric-1.21.11" = _5hgPu35q;
-        "fabric-26.1.2" = _baABRGFq;
+        "uYJWv6Ao" = _uYJWv6Ao;
+        "MkVDqBJX" = _MkVDqBJX;
+        "sc9x12WR" = _sc9x12WR;
+        "5fG3D2HR" = _5fG3D2HR;
+        "OMoJM861" = _OMoJM861;
+        "YyOxycNZ" = _YyOxycNZ;
+        "8z3sFLHm" = _8z3sFLHm;
+        "srdgwobF" = _srdgwobF;
+        "OwPdIhi3" = _OwPdIhi3;
+        "lqHktRCJ" = _lqHktRCJ;
+        "NQkF3Yi0" = _NQkF3Yi0;
+        "gXunOymX" = _gXunOymX;
+        "Ag2CJJWR" = _Ag2CJJWR;
+        "mDnTr0ui" = _mDnTr0ui;
+        "5zunS4Pb" = _5zunS4Pb;
+        "MGTb0Yl7" = _MGTb0Yl7;
+        "YO6Ou2mz" = _YO6Ou2mz;
+        "mkDtHrc2" = _mkDtHrc2;
+        "Td2WElI7" = _Td2WElI7;
+        "wn6g4U40" = _wn6g4U40;
+        "TmznGA2t" = _TmznGA2t;
+        "ks4YEh05" = _ks4YEh05;
+        "QB6vs8OF" = _QB6vs8OF;
+        "YWf43NEu" = _YWf43NEu;
+        "IjwCwsQR" = _IjwCwsQR;
+        "WCoRPHfe" = _WCoRPHfe;
+        "a84vQhZG" = _a84vQhZG;
+        "l6f197lT" = _l6f197lT;
+        "V0jW5nm8" = _V0jW5nm8;
+        "M6kwUT90" = _M6kwUT90;
+        "D0WioJJQ" = _D0WioJJQ;
+        "QXTX5nOj" = _QXTX5nOj;
+        "qFVPLQnu" = _qFVPLQnu;
+        "5PTt1mHc" = _5PTt1mHc;
+        "5bSGZJQJ" = _5bSGZJQJ;
+        "W1VluOkx" = _W1VluOkx;
+        "98Yd4EdD" = _98Yd4EdD;
+        "MdMGMvlZ" = _MdMGMvlZ;
+        "fabric-1.20.1" = _5bSGZJQJ;
+        "fabric-1.21.1" = _5PTt1mHc;
+        "fabric-1.21.11" = _qFVPLQnu;
+        "fabric-26.1.2" = _QXTX5nOj;
         "fabric-26.1" = _Zat1S50L;
-        "fabric-26.2" = _rQc8t6JE;
-        "fabric-1.19.2" = _ZnWNdLYh;
-        "fabric-26.3" = _GIBVGMyF;
-        "fabric-26.4" = _KNm0hPk6;
-        "forge-1.20.1" = _Ulb5G7Qq;
-        "forge-1.19.2" = _8kMK0fPh;
-        "forge-1.21.1" = _Orjkt30b;
-        "forge-1.21.11" = _dmdOwWZG;
-        "neoforge-1.21.1" = _cQ91DeVr;
-        "neoforge-1.21.11" = _K9GiBJKT;
-        "neoforge-26.1.2" = _8g6WCJmx;
+        "fabric-26.2" = _D0WioJJQ;
+        "fabric-1.19.2" = _W1VluOkx;
+        "fabric-26.3" = _M6kwUT90;
+        "fabric-26.4" = _V0jW5nm8;
+        "fabric-26.4.1" = _98Yd4EdD;
+        "forge-1.20.1" = _a84vQhZG;
+        "forge-1.19.2" = _l6f197lT;
+        "forge-1.21.1" = _WCoRPHfe;
+        "forge-1.21.11" = _IjwCwsQR;
+        "neoforge-1.21.1" = _YWf43NEu;
+        "neoforge-1.21.11" = _QB6vs8OF;
+        "neoforge-26.1.2" = _ks4YEh05;
         "neoforge-26.1" = _FuWfEhb2;
-        "neoforge-26.2" = _ERXaoyls;
-        "neoforge-26.3" = _FjmJhVFT;
-        "neoforge-26.4" = _HnHaxoWU;
+        "neoforge-26.2" = _TmznGA2t;
+        "neoforge-26.3" = _wn6g4U40;
+        "neoforge-26.4" = _Td2WElI7;
+        "neoforge-26.4.1" = _MdMGMvlZ;
         "pkg-1.0.0" = _B5PcxFwN;
         "pkg-1.1.0" = _cvP09vn6;
         "pkg-1.1.1" = _HnHaxoWU;
-        "default" = _HnHaxoWU;
+        "pkg-1.2.0" = _mkDtHrc2;
+        "pkg-1.2.1" = _MdMGMvlZ;
+        "default" = _MdMGMvlZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "throwabletorches";

@@ -66,6 +66,26 @@ let
             "file" = "devilmaycraft-0.2.0-fabric-26.4.jar";
             "hash" = "sha512-z7qo+7cEuxohpogUBIHEvlDoVwmmBAjBPCEDjjiNykArCEKFUwjGCgm/TJrUDHm2p2CLOuF/hlUDoG6c1MzhWg==";
         };
+        _R6sBVg65 = {
+            "id" = "R6sBVg65";
+            "file" = "devilmaycraft-0.3.0-alpha-fabric-26.4.jar";
+            "hash" = "sha512-WoDDsPrZOoUFKb3iO8TrbmQHpJdjlHkulJfeGJZiX9CWEqd6QUesuE5OcNMFvvRQ99lvz9Ilul9Xv6cp3Ea2Yw==";
+        };
+        _rUUiuloe = {
+            "id" = "rUUiuloe";
+            "file" = "devilmaycraft-0.3.0-alpha-fabric-26.4.1.jar";
+            "hash" = "sha512-5oPTMAxaBt23JmGCeYfRs1P7subj0SHgdIfdzWvf1FI6nCWWo5IavsjndwjCxjkmuKSDX5U/k/9ydS17cHOn9A==";
+        };
+        _Te8SwUua = {
+            "id" = "Te8SwUua";
+            "file" = "devilmaycraft-0.3.1-alpha-fabric-26.4.jar";
+            "hash" = "sha512-HDS8oVafjxWz7ttc/XJ4vresU0afsS764cqvILxQ4KXY3PlfEu3py4DPFXQ7V9ebEqpIuZ8lHRa8PKX/Ar1DaQ==";
+        };
+        _hZbiyyE8 = {
+            "id" = "hZbiyyE8";
+            "file" = "devilmaycraft-0.3.1-alpha-fabric-26.4.1.jar";
+            "hash" = "sha512-3+Ni2kxa1eJJMfM4miVtEePNh2OIz+C8DmzEdfJhxj9A6X+sGofbMkHQpncIDr0dtUGTNiHRMD1kvjoI3UjaHQ==";
+        };
     in {
         "eNpJaXpJ" = _eNpJaXpJ;
         "itV0j82m" = _itV0j82m;
@@ -80,9 +100,14 @@ let
         "XDEaMGBB" = _XDEaMGBB;
         "khIOPh2j" = _khIOPh2j;
         "7s9wHszt" = _7s9wHszt;
+        "R6sBVg65" = _R6sBVg65;
+        "rUUiuloe" = _rUUiuloe;
+        "Te8SwUua" = _Te8SwUua;
+        "hZbiyyE8" = _hZbiyyE8;
         "neoforge-1.21.4" = _khIOPh2j;
         "neoforge-1.21.1" = _khIOPh2j;
-        "fabric-26.4" = _7s9wHszt;
+        "fabric-26.4" = _Te8SwUua;
+        "fabric-26.4.1" = _hZbiyyE8;
         "pkg-0.1.2" = _eNpJaXpJ;
         "pkg-0.1.3" = _itV0j82m;
         "pkg-0.1.4_1" = _LsurI9nt;
@@ -96,7 +121,11 @@ let
         "pkg-0.1.9" = _XDEaMGBB;
         "pkg-0.1.9_1" = _khIOPh2j;
         "pkg-0.2.0" = _7s9wHszt;
-        "default" = _7s9wHszt;
+        "pkg-0.3.0" = _R6sBVg65;
+        "pkg-0.3.0-26.4.1" = _rUUiuloe;
+        "pkg-0.3.1-26.4" = _Te8SwUua;
+        "pkg-0.3.1-26.4.1" = _hZbiyyE8;
+        "default" = _hZbiyyE8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "devil-may-craft";

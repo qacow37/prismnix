@@ -56,6 +56,11 @@ let
             "file" = "Illogically Looping Lanterns.zip";
             "hash" = "sha512-nxenCQ3eL2XLYh0RDE+WEDHM284dYO8CQUD8pru1cBZtVpANUnEp3p1Uv8bg11B+AnvHP1bgq3xUSYhmv2OZaA==";
         };
+        _x5kgP7FZ = {
+            "id" = "x5kgP7FZ";
+            "file" = "Illogically Looping Lanterns.zip";
+            "hash" = "sha512-GNpBtw3iFk+i44/fQNfB2lQqi+VlpagnJJpv8iAaGR3IgIVEn7kcjPEtLt76vVDm5kz7/a35cxGJ0iYhx1gJmA==";
+        };
     in {
         "ejso8zsp" = _ejso8zsp;
         "qwjDFcVb" = _qwjDFcVb;
@@ -68,6 +73,7 @@ let
         "o7d8rVmR" = _o7d8rVmR;
         "fWhT0Uqr" = _fWhT0Uqr;
         "dOJvRspp" = _dOJvRspp;
+        "x5kgP7FZ" = _x5kgP7FZ;
         "minecraft-1.20" = _Hd5DE3Lo;
         "minecraft-1.20.1" = _Hd5DE3Lo;
         "minecraft-1.20.2" = _Hd5DE3Lo;
@@ -81,17 +87,19 @@ let
         "minecraft-1.21.3" = _Hd5DE3Lo;
         "minecraft-1.21.4" = _Hd5DE3Lo;
         "minecraft-1.21.5" = _Hd5DE3Lo;
-        "minecraft-1.21.6" = _dOJvRspp;
-        "minecraft-1.21.7" = _dOJvRspp;
-        "minecraft-1.21.8" = _dOJvRspp;
-        "minecraft-1.21.9" = _dOJvRspp;
-        "minecraft-1.21.10" = _dOJvRspp;
-        "minecraft-1.21.11" = _dOJvRspp;
-        "minecraft-26.1" = _dOJvRspp;
-        "minecraft-26.1.1" = _dOJvRspp;
-        "minecraft-26.1.2" = _dOJvRspp;
-        "minecraft-26.2" = _dOJvRspp;
-        "minecraft-26.3" = _dOJvRspp;
+        "minecraft-1.21.6" = _x5kgP7FZ;
+        "minecraft-1.21.7" = _x5kgP7FZ;
+        "minecraft-1.21.8" = _x5kgP7FZ;
+        "minecraft-1.21.9" = _x5kgP7FZ;
+        "minecraft-1.21.10" = _x5kgP7FZ;
+        "minecraft-1.21.11" = _x5kgP7FZ;
+        "minecraft-26.1" = _x5kgP7FZ;
+        "minecraft-26.1.1" = _x5kgP7FZ;
+        "minecraft-26.1.2" = _x5kgP7FZ;
+        "minecraft-26.2" = _x5kgP7FZ;
+        "minecraft-26.3" = _x5kgP7FZ;
+        "minecraft-26.4.1" = _x5kgP7FZ;
+        "minecraft-26.4" = _x5kgP7FZ;
         "pkg-1.0" = _ejso8zsp;
         "pkg-1.1" = _qwjDFcVb;
         "pkg-1.2" = _T546vVd5;
@@ -103,7 +111,8 @@ let
         "pkg-1.8" = _o7d8rVmR;
         "pkg-1.9" = _fWhT0Uqr;
         "pkg-2.0" = _dOJvRspp;
-        "default" = _dOJvRspp;
+        "pkg-2.1" = _x5kgP7FZ;
+        "default" = _x5kgP7FZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "illogically-looping-lanterns";

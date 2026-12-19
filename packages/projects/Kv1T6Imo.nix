@@ -116,6 +116,16 @@ let
             "file" = "contactquests-2.2.0-1.20.1.jar";
             "hash" = "sha512-QXXtQt0+pI85TUx/IT4Mf1EzM3eD1TxsyEPU6Kd+A0fvS3zV/iJW9W6lI5d4h/mcsqictdb1pQe+Kq93iKypug==";
         };
+        _cbMS0GFZ = {
+            "id" = "cbMS0GFZ";
+            "file" = "contactquests-2.2.1-1.21.1.jar";
+            "hash" = "sha512-PlLkjS6Gv6uU6ij8hwJtTRanlqCN+GJDpdUVgt/WVSAHDmPCABwVugA0Up9H/9+jRmWhQzfqVtplgAQ4Wh0c/g==";
+        };
+        _8gOl2uLz = {
+            "id" = "8gOl2uLz";
+            "file" = "contactquests-2.2.1-1.20.1.jar";
+            "hash" = "sha512-x4J8HmHzI86fDPyRkjN3/44UvoQvGnet6vaAI/aK76oeoAaiDGT5S4PlzZnC0oj0WFv262dpBOrj2jVzYjqrcA==";
+        };
     in {
         "pDeRcK6A" = _pDeRcK6A;
         "y2EWdfTj" = _y2EWdfTj;
@@ -140,9 +150,11 @@ let
         "MB72KO4K" = _MB72KO4K;
         "nojg3MLR" = _nojg3MLR;
         "dZXL4DBN" = _dZXL4DBN;
-        "forge-1.20.1" = _dZXL4DBN;
+        "cbMS0GFZ" = _cbMS0GFZ;
+        "8gOl2uLz" = _8gOl2uLz;
+        "forge-1.20.1" = _8gOl2uLz;
         "neoforge-1.21" = _kugafQf7;
-        "neoforge-1.21.1" = _nojg3MLR;
+        "neoforge-1.21.1" = _cbMS0GFZ;
         "pkg-v1.3-1.20.1" = _pDeRcK6A;
         "pkg-v1.3-1.21.1" = _y2EWdfTj;
         "pkg-v1.3.1-1.20.1" = _g4PODgHl;
@@ -166,7 +178,9 @@ let
         "pkg-2.1.7-1.20.1" = _MB72KO4K;
         "pkg-2.2.0-1.21.1" = _nojg3MLR;
         "pkg-2.2.0-1.20.1" = _dZXL4DBN;
-        "default" = _dZXL4DBN;
+        "pkg-2.2.1-1.21.1" = _cbMS0GFZ;
+        "pkg-2.2.1-1.20.1" = _8gOl2uLz;
+        "default" = _8gOl2uLz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "contactquests";

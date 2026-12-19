@@ -291,6 +291,16 @@ let
             "file" = "fixbookgui-fabric-2.3.0+mc1.20.1.jar";
             "hash" = "sha512-OT/esY+7mKVKuakkcrVQ9JTD3Mt+ih74t+FT+VFSCHjQgdbfA+7wCwAaixBZXP0LQZnNhqbBoeS29zikUC7jLA==";
         };
+        _xL36BjSU = {
+            "id" = "xL36BjSU";
+            "file" = "fixbookgui-neoforge-2.3.1+mc26.4.jar";
+            "hash" = "sha512-EGK7J7NXMB+9pQgqx0mp9NuZ8+51zyn9vfz1XX+prJRE3YugrX7joqjh4k2oogU9UWyNnZ7TE0dJ5aW2MZ3E7Q==";
+        };
+        _hnbFScu3 = {
+            "id" = "hnbFScu3";
+            "file" = "fixbookgui-fabric-2.3.1+mc26.4.jar";
+            "hash" = "sha512-JQ1usQlUfZM0/H1SmvHCjZV3UwQnhy1vBi6xZPvK7i7IuqoXb1MeGYHCjDZ0ZvkYDNG93uaSdg9dJso6vq2eUQ==";
+        };
     in {
         "bQvBI10z" = _bQvBI10z;
         "50JiM16v" = _50JiM16v;
@@ -350,6 +360,8 @@ let
         "arWCkoak" = _arWCkoak;
         "i8OM2b7a" = _i8OM2b7a;
         "Oi1QnGv5" = _Oi1QnGv5;
+        "xL36BjSU" = _xL36BjSU;
+        "hnbFScu3" = _hnbFScu3;
         "fabric-1.19.2" = _AYSscJAQ;
         "fabric-1.19.3" = _6UuVhbWx;
         "fabric-1.19.4" = _4Sj5vDyT;
@@ -373,6 +385,8 @@ let
         "fabric-26.1.2" = _2JmzmTsp;
         "fabric-26.2" = _DnyCBqO4;
         "fabric-26.3" = _HVlSwXx3;
+        "fabric-26.4.1" = _hnbFScu3;
+        "fabric-26.4" = _hnbFScu3;
         "neoforge-1.21" = _arWCkoak;
         "neoforge-1.21.1" = _arWCkoak;
         "neoforge-1.20.6" = _FN4QtfHT;
@@ -389,6 +403,8 @@ let
         "neoforge-26.1.2" = _VFwWUvFy;
         "neoforge-26.2" = _AEwCVYfe;
         "neoforge-26.3" = _i8OM2b7a;
+        "neoforge-26.4.1" = _xL36BjSU;
+        "neoforge-26.4" = _xL36BjSU;
         "pkg-1.0" = _50JiM16v;
         "pkg-1.1" = _6UuVhbWx;
         "pkg-1.2" = _RyLUdqzz;
@@ -436,7 +452,8 @@ let
         "pkg-2.1.0" = _DnyCBqO4;
         "pkg-2.2.0" = _i8OM2b7a;
         "pkg-2.3.0" = _Oi1QnGv5;
-        "default" = _Oi1QnGv5;
+        "pkg-2.3.1" = _hnbFScu3;
+        "default" = _hnbFScu3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fixbookgui";

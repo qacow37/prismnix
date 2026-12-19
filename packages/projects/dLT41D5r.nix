@@ -166,6 +166,46 @@ let
             "file" = "craftcorelib-neoforge-1.21.1-1.2.0.jar";
             "hash" = "sha512-eOchinr5eHM34q5htY4+qls5WRYq90InJakgv55se/b5N6a3cZmn8GJJar6GpiOc4pu6KY2PHYatIKJrqBGsrA==";
         };
+        _z4a9GxP2 = {
+            "id" = "z4a9GxP2";
+            "file" = "craftcorelib-fabric-26.3-1.2.0.jar";
+            "hash" = "sha512-n5ipYHxKfYSQ2Cw7D0mB3W4FEUvavH35/ZiExElp/xC0Zxm62mV2lD3MssH0fKb2YN5eP6dYWfW7SCnxdweyMQ==";
+        };
+        _dVARRK2k = {
+            "id" = "dVARRK2k";
+            "file" = "craftcorelib-neoforge-26.3-1.2.0.jar";
+            "hash" = "sha512-d4eAkHjnG/vOQBoUErg8yT8kd/pvoBUDN2WpbqFwQW8KcjI4ZqzsmTcu/oOzPMgGIiKNUQVV5g7VGS4ZXT0A5A==";
+        };
+        _oBLHbh0W = {
+            "id" = "oBLHbh0W";
+            "file" = "craftcorelib-fabric-26.4-1.2.0.jar";
+            "hash" = "sha512-a4CYh3ztq+Pl96cGIpJOB/DWD5qxavvu0pmlMjV1fIfMzQMtkWh+iisny8mkrs3qOXPjhPnVU4b8FiZur//Cjg==";
+        };
+        _bUFhcD8K = {
+            "id" = "bUFhcD8K";
+            "file" = "craftcorelib-neoforge-26.4-1.2.0.jar";
+            "hash" = "sha512-zihmnpZNqWmQhCyIg31DBkcptl1/l0uk2ggjzCJFqbB8LB7OUxLQanyyMysmEcoPjQuwFNFJGdy8vNw/+0eP1A==";
+        };
+        _S4mulYQU = {
+            "id" = "S4mulYQU";
+            "file" = "craftcorelib-fabric-26.3-1.2.1.jar";
+            "hash" = "sha512-Szt85pezytBwx7MO6XvOsxIfhQO536CfwfmkxbFFcZnIjMubzVt/pBPZ++RxfTz3FMVkXH+3oOZNouZfoJH5hQ==";
+        };
+        _LaWxPsLw = {
+            "id" = "LaWxPsLw";
+            "file" = "craftcorelib-neoforge-26.3-1.2.1.jar";
+            "hash" = "sha512-sYPhura2jg9UDuOUeVkmMy0deckZScpjDtiGggwF39vmSrwXJjU9riVCyLC8xTCBMc95m/EWCiqWOfxhH2omvw==";
+        };
+        _EmZJ6QTL = {
+            "id" = "EmZJ6QTL";
+            "file" = "craftcorelib-fabric-26.4-1.2.1.jar";
+            "hash" = "sha512-KsSbQRdDCRGsKbwGJek/+4AEP2wis5h3knDb+PL0D+bItdyBK8WmnqauS3Bk2E0Q4kkC5K1itISYrbiy+PyIlg==";
+        };
+        _8ufloFAs = {
+            "id" = "8ufloFAs";
+            "file" = "craftcorelib-neoforge-26.4-1.2.1.jar";
+            "hash" = "sha512-GiUh6gIzCG4VZYnRcW0QOt98xfuLye5xd0t0qMIdJeSot0uoUkgnuw8VpjWiEmJ7ati0n+kYep1aEIGOlgJcRA==";
+        };
     in {
         "bLaeKyju" = _bLaeKyju;
         "lxoD2FjY" = _lxoD2FjY;
@@ -200,16 +240,24 @@ let
         "FLrSWLX4" = _FLrSWLX4;
         "8hMJbuqS" = _8hMJbuqS;
         "YS1IwWIG" = _YS1IwWIG;
+        "z4a9GxP2" = _z4a9GxP2;
+        "dVARRK2k" = _dVARRK2k;
+        "oBLHbh0W" = _oBLHbh0W;
+        "bUFhcD8K" = _bUFhcD8K;
+        "S4mulYQU" = _S4mulYQU;
+        "LaWxPsLw" = _LaWxPsLw;
+        "EmZJ6QTL" = _EmZJ6QTL;
+        "8ufloFAs" = _8ufloFAs;
         "neoforge-1.21.1" = _YS1IwWIG;
         "neoforge-26.1.2" = _ptKRzapP;
         "neoforge-26.2" = _Shp4x2WN;
-        "neoforge-26.3" = _tVCE1QKW;
-        "neoforge-26.4" = _FLrSWLX4;
+        "neoforge-26.3" = _LaWxPsLw;
+        "neoforge-26.4" = _8ufloFAs;
         "fabric-1.21.1" = _8hMJbuqS;
         "fabric-26.1.2" = _IxFkvZj1;
         "fabric-26.2" = _DkzSKjAy;
-        "fabric-26.3" = _pXaTxD7s;
-        "fabric-26.4" = _YGMqo90z;
+        "fabric-26.3" = _S4mulYQU;
+        "fabric-26.4" = _EmZJ6QTL;
         "pkg-1.0" = _lxoD2FjY;
         "pkg-1.1.0" = _iOx9KSWW;
         "pkg-1.1.1" = _cqRWpBlp;
@@ -222,9 +270,11 @@ let
         "pkg-1.1.3+neoforge" = _sTrvvpys;
         "pkg-1.1.3.1+fabric" = _YGMqo90z;
         "pkg-1.1.3.1+neoforge" = _FLrSWLX4;
-        "pkg-1.2.0+fabric" = _8hMJbuqS;
-        "pkg-1.2.0+neoforge" = _YS1IwWIG;
-        "default" = _YS1IwWIG;
+        "pkg-1.2.0+fabric" = _oBLHbh0W;
+        "pkg-1.2.0+neoforge" = _bUFhcD8K;
+        "pkg-1.2.1+fabric" = _EmZJ6QTL;
+        "pkg-1.2.1+neoforge" = _8ufloFAs;
+        "default" = _8ufloFAs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftcorelib";

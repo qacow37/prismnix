@@ -196,6 +196,21 @@ let
             "file" = "fastchestrevived-neoforge-26.4-2.0.jar";
             "hash" = "sha512-lHbCdis/iX3JkRxvJHWNFigAIhPK3/GmtVNuebuPlV0Yfv1d9Sr5RLZT2DkSvAA+Rv1Q3TiwHTdafOyOQJdGoA==";
         };
+        _nkqj5nR1 = {
+            "id" = "nkqj5nR1";
+            "file" = "fastchestrevived-forge-26.4-2.0.1.jar";
+            "hash" = "sha512-h3JN3qW0c/FzR7UIDLu5MYt9Ul2AEXcUuAfRd2LRtGCNpY05d4LcNhqVcXlf5Sun5Mj0swNYyw21bWvEDk64xA==";
+        };
+        _w1D9rny6 = {
+            "id" = "w1D9rny6";
+            "file" = "fastchestrevived-fabric-26.4-2.0.1.jar";
+            "hash" = "sha512-5Dns+GNaHyNGSMOikzfF2Axe0umuBPQRI9hT7fT21/nFVse15OUdF7vun4e90u9skS7fE12Ya4ngKRWCy5Pnjw==";
+        };
+        _P34gKwBN = {
+            "id" = "P34gKwBN";
+            "file" = "fastchestrevived-neoforge-26.4-2.0.1.jar";
+            "hash" = "sha512-0ZgV4B/n4f8wgyNEowRxvm0PD7V1sODgjDjbzfr9GPGHoR11g8QdveK0MsHpGFFCUokgb8amnW9UFS5WQ3xWWg==";
+        };
     in {
         "8pL9fS9k" = _8pL9fS9k;
         "NYAf6CuM" = _NYAf6CuM;
@@ -236,6 +251,9 @@ let
         "usHy5cdw" = _usHy5cdw;
         "Wdpcq2ll" = _Wdpcq2ll;
         "SzcdPkjX" = _SzcdPkjX;
+        "nkqj5nR1" = _nkqj5nR1;
+        "w1D9rny6" = _w1D9rny6;
+        "P34gKwBN" = _P34gKwBN;
         "fabric-1.21" = _whh6e7PA;
         "fabric-1.21.1" = _whh6e7PA;
         "fabric-1.21.2" = _whh6e7PA;
@@ -276,7 +294,8 @@ let
         "fabric-26.1.2" = _xks3JyKf;
         "fabric-26.2" = _PDyZxhz4;
         "fabric-26.3" = _OG21BqsD;
-        "fabric-26.4" = _Wdpcq2ll;
+        "fabric-26.4" = _w1D9rny6;
+        "fabric-26.4.1" = _w1D9rny6;
         "forge-1.16.5" = _vnQOjdDR;
         "forge-1.17.1" = _6v2gXuXh;
         "forge-1.18.2" = _HN2Y7ryY;
@@ -303,6 +322,8 @@ let
         "forge-26.1.2" = _N9F5WOOK;
         "forge-26.2" = _tm908B4z;
         "forge-26.3" = _Jyy4Og76;
+        "forge-26.4" = _nkqj5nR1;
+        "forge-26.4.1" = _nkqj5nR1;
         "neoforge-1.20.2" = _3BVA7lv4;
         "neoforge-1.20.3" = _3BVA7lv4;
         "neoforge-1.20.4" = _3BVA7lv4;
@@ -325,7 +346,8 @@ let
         "neoforge-26.1.2" = _lhELRlrx;
         "neoforge-26.2" = _jMIeeeTm;
         "neoforge-26.3" = _usHy5cdw;
-        "neoforge-26.4" = _SzcdPkjX;
+        "neoforge-26.4" = _P34gKwBN;
+        "neoforge-26.4.1" = _P34gKwBN;
         "pkg-1.0" = _8pL9fS9k;
         "pkg-1.1" = _NYAf6CuM;
         "pkg-1.2" = _lf6YBPs5;
@@ -365,7 +387,10 @@ let
         "pkg-2.0+neoforge-26.3" = _usHy5cdw;
         "pkg-2.0+fabric-26.4" = _Wdpcq2ll;
         "pkg-2.0+neoforge-26.4" = _SzcdPkjX;
-        "default" = _SzcdPkjX;
+        "pkg-2.0.1+forge-26.4" = _nkqj5nR1;
+        "pkg-2.0.1+fabric-26.4" = _w1D9rny6;
+        "pkg-2.0.1+neoforge-26.4" = _P34gKwBN;
+        "default" = _P34gKwBN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fastchest-revived";

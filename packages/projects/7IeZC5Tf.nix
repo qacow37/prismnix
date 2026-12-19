@@ -311,6 +311,31 @@ let
             "file" = "spogtiers-0.4.1+26.4.jar";
             "hash" = "sha512-6NmMfIvA5dbu6l6OzWTs0h+svw8rHDmlb4YBWed6bFCq37KXiTqr8xbFllk9XQcL8eSqoZ+gtCbWib/Rl8s+tw==";
         };
+        _rLUF1ow4 = {
+            "id" = "rLUF1ow4";
+            "file" = "spogtiers-0.4.2+1.21.11.jar";
+            "hash" = "sha512-Fz87BnPN2a5K1a1gePw9IC4ElbjL+cfBM6gpoVNeXwywLGX3TTXgRaKpnlsXyrY7wWLr0LfbdsQXp/1QQq43YQ==";
+        };
+        _mN0DZO9x = {
+            "id" = "mN0DZO9x";
+            "file" = "spogtiers-0.4.2+26.1.2.jar";
+            "hash" = "sha512-hoIZjdOXAlYQc+CTAmMEF+XdfKspdQUj4j0Q9wz+NN6iNP/EXSnij7lXdgHifx+LyU5DYN13+pBepJIycCYWIw==";
+        };
+        _Y1bk0LO5 = {
+            "id" = "Y1bk0LO5";
+            "file" = "spogtiers-0.4.2+26.2.jar";
+            "hash" = "sha512-suaH1L5wozuNm/sWrlCxTPduUTJKFigvV9KG7bTofyUPe7Hltnoed3/sGBQZx/GLkfvU8S99Z2D5XDU84kTqkg==";
+        };
+        _klvFYTrF = {
+            "id" = "klvFYTrF";
+            "file" = "spogtiers-0.4.2+26.3.jar";
+            "hash" = "sha512-CEVz46hAKi4CTdiM/tsH/GmVG6M5Ap5KCDJZE+CqsDgAmp/sB3SLxDb4bBXyokP9LZgmTbj6KrJ7f8maTB94Rg==";
+        };
+        _wXZDQSC3 = {
+            "id" = "wXZDQSC3";
+            "file" = "spogtiers-0.4.2+26.4.jar";
+            "hash" = "sha512-ocBj3lCByTBC03xN4MKMr1RPuKRlyx77LWsw3ZmnG0ro7CyqmfcbkGwqPUOZOTeMoJ6Pt8XhKjnZc3N6K0f/+w==";
+        };
     in {
         "JTXz8eKg" = _JTXz8eKg;
         "8e9VnzEE" = _8e9VnzEE;
@@ -374,13 +399,19 @@ let
         "whSnnRX4" = _whSnnRX4;
         "SOmTpOPy" = _SOmTpOPy;
         "tiEFtKbv" = _tiEFtKbv;
-        "fabric-1.21.11" = _1vgaYvtC;
+        "rLUF1ow4" = _rLUF1ow4;
+        "mN0DZO9x" = _mN0DZO9x;
+        "Y1bk0LO5" = _Y1bk0LO5;
+        "klvFYTrF" = _klvFYTrF;
+        "wXZDQSC3" = _wXZDQSC3;
+        "fabric-1.21.11" = _rLUF1ow4;
         "fabric-26.1" = _hSCACNs8;
         "fabric-26.1.1" = _hSCACNs8;
-        "fabric-26.1.2" = _Qpdfzlhg;
-        "fabric-26.2" = _whSnnRX4;
-        "fabric-26.3" = _SOmTpOPy;
-        "fabric-26.4" = _tiEFtKbv;
+        "fabric-26.1.2" = _mN0DZO9x;
+        "fabric-26.2" = _Y1bk0LO5;
+        "fabric-26.3" = _klvFYTrF;
+        "fabric-26.4" = _wXZDQSC3;
+        "fabric-26.4.1" = _wXZDQSC3;
         "pkg-0.1.0+1.21.11" = _JTXz8eKg;
         "pkg-0.1.0+26.1.2" = _8e9VnzEE;
         "pkg-0.1.1+1.21.11" = _5c6wNn75;
@@ -443,7 +474,12 @@ let
         "pkg-0.4.1+26.2" = _whSnnRX4;
         "pkg-0.4.1+26.3" = _SOmTpOPy;
         "pkg-0.4.1+26.4" = _tiEFtKbv;
-        "default" = _tiEFtKbv;
+        "pkg-0.4.2+1.21.11" = _rLUF1ow4;
+        "pkg-0.4.2+26.1.2" = _mN0DZO9x;
+        "pkg-0.4.2+26.2" = _Y1bk0LO5;
+        "pkg-0.4.2+26.3" = _klvFYTrF;
+        "pkg-0.4.2+26.4" = _wXZDQSC3;
+        "default" = _wXZDQSC3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spogtiers";

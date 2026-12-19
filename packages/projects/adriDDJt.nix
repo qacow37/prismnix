@@ -1741,6 +1741,11 @@ let
             "file" = "inventory-item-groups-1.5.4+26.4.jar";
             "hash" = "sha512-+SYAPRpbs3HFaG/k5rD2ciHGEOY2dtMyxzKfMSiCJDPxlsFprYx05czj2bgr/n/gubvVL6QPCWxaUxnJz23o7A==";
         };
+        _fEuTJ5RL = {
+            "id" = "fEuTJ5RL";
+            "file" = "inventory-item-groups-1.6+26.4.jar";
+            "hash" = "sha512-L6fQ2C1CNCQ/xcSQDl4c/4lI0SPXIMFgSDG+Xa8Ts3MPPHBhpsEL5e/CHUscjG9LTL7gYxHJmhsOc5WjvGhcAQ==";
+        };
     in {
         "AaMzHCvR" = _AaMzHCvR;
         "BvCZr8V8" = _BvCZr8V8;
@@ -2090,6 +2095,7 @@ let
         "3mtjAIrF" = _3mtjAIrF;
         "No528bzu" = _No528bzu;
         "dFTACpd0" = _dFTACpd0;
+        "fEuTJ5RL" = _fEuTJ5RL;
         "neoforge-1.21" = _uAV1tYN5;
         "neoforge-1.21.1-rc1" = _uAV1tYN5;
         "neoforge-1.21.1" = _uAV1tYN5;
@@ -2156,7 +2162,8 @@ let
         "neoforge-1.21.4" = _OwZJebKQ;
         "neoforge-1.21.5" = _5GADLK3f;
         "neoforge-26.3" = _No528bzu;
-        "neoforge-26.4" = _dFTACpd0;
+        "neoforge-26.4" = _fEuTJ5RL;
+        "neoforge-26.4.1" = _fEuTJ5RL;
         "fabric-1.21.11" = _IWNHtnL2;
         "fabric-1.21" = _EXRQM3Qv;
         "fabric-1.21.1-rc1" = _EXRQM3Qv;
@@ -2279,7 +2286,8 @@ let
         "fabric-1.21.4" = _WvV3EnQs;
         "fabric-1.21.5" = _hnXnIUbN;
         "fabric-26.3" = _3mtjAIrF;
-        "fabric-26.4" = _dFTACpd0;
+        "fabric-26.4" = _fEuTJ5RL;
+        "fabric-26.4.1" = _fEuTJ5RL;
         "quilt-1.21.11" = _IWNHtnL2;
         "quilt-1.21" = _EXRQM3Qv;
         "quilt-1.21.1-rc1" = _EXRQM3Qv;
@@ -2402,7 +2410,8 @@ let
         "quilt-1.21.4" = _WvV3EnQs;
         "quilt-1.21.5" = _hnXnIUbN;
         "quilt-26.3" = _3mtjAIrF;
-        "quilt-26.4" = _dFTACpd0;
+        "quilt-26.4" = _fEuTJ5RL;
+        "quilt-26.4.1" = _fEuTJ5RL;
         "forge-1.20" = _CWHYlGNW;
         "forge-1.20.1-rc1" = _CWHYlGNW;
         "forge-1.20.1" = _CWHYlGNW;
@@ -2525,7 +2534,8 @@ let
         "forge-1.21.4" = _M75aJivi;
         "forge-1.21.5" = _BLXXe6YI;
         "forge-26.3" = _gOTTuhT3;
-        "forge-26.4" = _dFTACpd0;
+        "forge-26.4" = _fEuTJ5RL;
+        "forge-26.4.1" = _fEuTJ5RL;
         "pkg-1.0" = _5dH7XM1B;
         "pkg-1.1" = _cRm7fnbl;
         "pkg-1.2" = _TZ8nCSrQ;
@@ -2766,7 +2776,8 @@ let
         "pkg-1.5.3-fabric+26.3" = _3mtjAIrF;
         "pkg-1.5.3-neoforge+26.3" = _No528bzu;
         "pkg-1.5.4+26.4" = _dFTACpd0;
-        "default" = _dFTACpd0;
+        "pkg-1.6+26.4" = _fEuTJ5RL;
+        "default" = _fEuTJ5RL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "inventory-item-groups";

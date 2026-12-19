@@ -146,6 +146,11 @@ let
             "file" = "screenshotcompression-26.4.0-1.4.jar";
             "hash" = "sha512-6bKxwB1nw90iDQm12KCm+V7WUu6GHUAIoOWwWV178X3IJd1nppbdOj2ddes2Jq8+P3IYHBh9opWOrnnV6tqjcw==";
         };
+        _n8RpOnSH = {
+            "id" = "n8RpOnSH";
+            "file" = "screenshotcompression-26.4.1-1.4.jar";
+            "hash" = "sha512-gRQ3Bez20bQ5tsA51IerxbJVXji+bmgZeuBzaFQ210TQB2mXhQpvRFSCINGGzF0QSb2+oryoIRce5kW5XtaALA==";
+        };
     in {
         "Ki3amh1r" = _Ki3amh1r;
         "Y5ZuiHmx" = _Y5ZuiHmx;
@@ -176,6 +181,7 @@ let
         "VkAbVc4t" = _VkAbVc4t;
         "VjfUGkCL" = _VjfUGkCL;
         "u0vj4Ok7" = _u0vj4Ok7;
+        "n8RpOnSH" = _n8RpOnSH;
         "fabric-1.20.1" = _DpQ7G6xZ;
         "fabric-1.21" = _AYMUZYBV;
         "fabric-1.21.1" = _AYMUZYBV;
@@ -193,6 +199,7 @@ let
         "fabric-26.2" = _tEuyU2xg;
         "fabric-26.3" = _VkAbVc4t;
         "fabric-26.4" = _u0vj4Ok7;
+        "fabric-26.4.1" = _n8RpOnSH;
         "forge-1.20.1" = _DpQ7G6xZ;
         "forge-1.21" = _AYMUZYBV;
         "forge-1.21.1" = _AYMUZYBV;
@@ -210,6 +217,7 @@ let
         "forge-26.2" = _tEuyU2xg;
         "forge-26.3" = _VkAbVc4t;
         "forge-26.4" = _u0vj4Ok7;
+        "forge-26.4.1" = _n8RpOnSH;
         "neoforge-1.20.1" = _DpQ7G6xZ;
         "neoforge-1.21" = _AYMUZYBV;
         "neoforge-1.21.1" = _AYMUZYBV;
@@ -227,6 +235,7 @@ let
         "neoforge-26.2" = _tEuyU2xg;
         "neoforge-26.3" = _VkAbVc4t;
         "neoforge-26.4" = _u0vj4Ok7;
+        "neoforge-26.4.1" = _n8RpOnSH;
         "quilt-1.20.1" = _DpQ7G6xZ;
         "quilt-1.21" = _AYMUZYBV;
         "quilt-1.21.1" = _AYMUZYBV;
@@ -244,6 +253,7 @@ let
         "quilt-26.2" = _tEuyU2xg;
         "quilt-26.3" = _VkAbVc4t;
         "quilt-26.4" = _u0vj4Ok7;
+        "quilt-26.4.1" = _n8RpOnSH;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _Ki3amh1r;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _Y5ZuiHmx;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _c19KdII6;
@@ -273,7 +283,8 @@ let
         "pkg-26.3.0-1.4-fabric+forge+neo" = _VkAbVc4t;
         "pkg-26.1.2-1.4-fabric+forge+neo" = _VjfUGkCL;
         "pkg-26.4.0-1.4-fabric+forge+neo" = _u0vj4Ok7;
-        "default" = _u0vj4Ok7;
+        "pkg-26.4.1-1.4-fabric+forge+neo" = _n8RpOnSH;
+        "default" = _n8RpOnSH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "screenshot-compression";

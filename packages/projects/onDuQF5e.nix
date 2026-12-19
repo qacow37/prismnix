@@ -481,6 +481,16 @@ let
             "file" = "stylisheffects-v26.3.1-mc26.3.x+neoforge.jar";
             "hash" = "sha512-hKbdcbKR92xAZPKThXVjuK0SxyGnaRbDYbEawJoIPtE2o90KT14Vu0rRqRkprpkiHYUGehS2+b32Jt1tuxVPAg==";
         };
+        _Z7fO1pn1 = {
+            "id" = "Z7fO1pn1";
+            "file" = "stylisheffects-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-KMPrC90Ov7YwppPE8DUmV03VtN0KbENAvcdpwNKmULnJ02XDSzEp85EBoXCPFr7UoQ//hbow8+m7wva4ukP8xQ==";
+        };
+        _7WRAAH7X = {
+            "id" = "7WRAAH7X";
+            "file" = "stylisheffects-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-dRx9/5+2uQHEyHIGhqJj4Xs+1eFSN4jyy+UQ6/6Zu22jRC2bF5lleo6d/9mnB7VvjVFtJy/jnOLRuAfFf4QkgA==";
+        };
     in {
         "7EW4IWlP" = _7EW4IWlP;
         "27gRfcBr" = _27gRfcBr;
@@ -578,6 +588,8 @@ let
         "JZ7ISBr1" = _JZ7ISBr1;
         "bftt6HwB" = _bftt6HwB;
         "jEvDgemP" = _jEvDgemP;
+        "Z7fO1pn1" = _Z7fO1pn1;
+        "7WRAAH7X" = _7WRAAH7X;
         "forge-1.19" = _5ZnlgTbk;
         "forge-1.19.1" = _qfWCKyVW;
         "forge-1.19.2" = _4ku3sRk0;
@@ -608,6 +620,7 @@ let
         "fabric-26.1.2" = _UEByOxbh;
         "fabric-26.2" = _4N3i08sB;
         "fabric-26.3" = _bftt6HwB;
+        "fabric-26.4" = _7WRAAH7X;
         "neoforge-1.20.4" = _cFXLM0gf;
         "neoforge-1.21.1" = _MT3yeDds;
         "neoforge-1.21.3" = _oQ6L3ovQ;
@@ -623,6 +636,7 @@ let
         "neoforge-26.1.2" = _IcVIOcJb;
         "neoforge-26.2" = _w2Q5VCal;
         "neoforge-26.3" = _jEvDgemP;
+        "neoforge-26.4" = _Z7fO1pn1;
         "pkg-v4.0.0-1.19-Forge" = _7EW4IWlP;
         "pkg-v4.0.0-1.19-Fabric" = _27gRfcBr;
         "pkg-v4.0.1-1.19-Forge" = _5wzAPlqR;
@@ -703,7 +717,8 @@ let
         "pkg-v8.0.4-1.20.1-Fabric" = _aUmTwS8X;
         "pkg-26.3.0" = _JZ7ISBr1;
         "pkg-26.3.1" = _jEvDgemP;
-        "default" = _jEvDgemP;
+        "pkg-26.4.0" = _7WRAAH7X;
+        "default" = _7WRAAH7X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stylish-effects";

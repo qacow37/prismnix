@@ -86,6 +86,16 @@ let
             "file" = "createfactorycontroller-1.2.6-forge-1.20.1.jar";
             "hash" = "sha512-oNU+rYyKO5TJD2UbA/CrPvA+E04o9z+atp7ci62Sj/1vKiRn6zg5jhnAWkTaPszXX12KNaNet5YJzZL7FUvHwQ==";
         };
+        _lGkcVc5A = {
+            "id" = "lGkcVc5A";
+            "file" = "createfactorycontroller-1.3.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-nHyVgQYDiJ6n3CM5jLMDXI3U5yFI/r2Oli2/Owu+g7nSVWY1RJc8XZdSJkV+Hv3kb1B4Lo+k5I9EC8SXh6llig==";
+        };
+        _pHkvQSs4 = {
+            "id" = "pHkvQSs4";
+            "file" = "createfactorycontroller-1.3.0-forge-1.20.1.jar";
+            "hash" = "sha512-e3xKj7tcp0jQL0NL3+IDH3yP3F6IFqjWKFXai5Gwukrslhv66W6mi1tsPhkZ9g4tLUr+Q6dQAydVKZ/R518QuA==";
+        };
     in {
         "Gp7bTx3h" = _Gp7bTx3h;
         "4FIlusov" = _4FIlusov;
@@ -104,8 +114,10 @@ let
         "SB6GBBHW" = _SB6GBBHW;
         "AlJE32eC" = _AlJE32eC;
         "lrM2F33r" = _lrM2F33r;
-        "neoforge-1.21.1" = _6Yqv2cwr;
-        "forge-1.20.1" = _lrM2F33r;
+        "lGkcVc5A" = _lGkcVc5A;
+        "pHkvQSs4" = _pHkvQSs4;
+        "neoforge-1.21.1" = _lGkcVc5A;
+        "forge-1.20.1" = _pHkvQSs4;
         "pkg-0.1.1-alpha" = _Gp7bTx3h;
         "pkg-0.2.1-beta" = _4FIlusov;
         "pkg-1.0.0" = _coEiniTx;
@@ -123,7 +135,9 @@ let
         "pkg-1.2.4-forge-1.20.1" = _SB6GBBHW;
         "pkg-1.2.5-forge-1.20.1" = _AlJE32eC;
         "pkg-1.2.6-forge-1.20.1" = _lrM2F33r;
-        "default" = _lrM2F33r;
+        "pkg-1.3.0-neoforge-1.21.1" = _lGkcVc5A;
+        "pkg-1.3.0-forge-1.20.1" = _pHkvQSs4;
+        "default" = _pHkvQSs4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-factory-controller";

@@ -21,17 +21,24 @@ let
             "file" = "LegacyGuiBlur-6.3.7+mc1.8.9-fabric.jar";
             "hash" = "sha512-s/pS+MpSryxcdZWVVtt6iocdqYWiWRDfxbt121gix24A9V9Rgrz134y5EdPP7gxO2H1WqEtogVuYYideokhA1g==";
         };
+        _azzR8CPB = {
+            "id" = "azzR8CPB";
+            "file" = "LegacyGuiBlur-6.3.8+mc1.8.9-fabric.jar";
+            "hash" = "sha512-bDZ3osZWP8SpY96JIl/Z/yCTQxQjy7UkzluVyXzZnbkvWaCJb4Evo00YllgcKg8IPIU8A+HR5XoXTRMfx1VkmA==";
+        };
     in {
         "LHLRlSpv" = _LHLRlSpv;
         "bHRuBgnb" = _bHRuBgnb;
         "b6Zm6fQd" = _b6Zm6fQd;
         "pxmV1mh9" = _pxmV1mh9;
-        "ornithe-1.8.9" = _pxmV1mh9;
+        "azzR8CPB" = _azzR8CPB;
+        "ornithe-1.8.9" = _azzR8CPB;
         "pkg-6.3.3+mc1.8.9-fabric" = _LHLRlSpv;
         "pkg-6.3.5+mc1.8.9-fabric" = _bHRuBgnb;
         "pkg-6.3.6+mc1.8.9-fabric" = _b6Zm6fQd;
         "pkg-6.3.7+mc1.8.9-fabric" = _pxmV1mh9;
-        "default" = _pxmV1mh9;
+        "pkg-6.3.8+mc1.8.9-fabric" = _azzR8CPB;
+        "default" = _azzR8CPB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "legacy-gui-blur";

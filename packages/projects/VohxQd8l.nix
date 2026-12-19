@@ -36,6 +36,11 @@ let
             "file" = "enchantlimitremover-2.3.jar";
             "hash" = "sha512-Tf56M2GGErwTcXBjeKCHWXAEKhSfvD3WZC850TWSlR7+KTlt1DKl90v37PGyl+fYYphC92s5hQwB4aMFGoPXtQ==";
         };
+        _9LK4tVln = {
+            "id" = "9LK4tVln";
+            "file" = "enchantlimitremover-2.5.jar";
+            "hash" = "sha512-yebLWPIlsayok/8K6iun07ILC8O5sGx3wCWV0sTEV/izfS/ky7NQLLV4XSv28GuppU0DW0xrja91pAee2Dc6rg==";
+        };
     in {
         "m3pU3seO" = _m3pU3seO;
         "kwjnq0Mn" = _kwjnq0Mn;
@@ -44,15 +49,16 @@ let
         "bPv0PMaO" = _bPv0PMaO;
         "5JeuC4Eb" = _5JeuC4Eb;
         "MlKpyKdj" = _MlKpyKdj;
-        "paper-1.21.1" = _MlKpyKdj;
-        "paper-1.21" = _MlKpyKdj;
-        "paper-1.21.2" = _MlKpyKdj;
-        "paper-1.21.3" = _MlKpyKdj;
-        "paper-1.21.4" = _MlKpyKdj;
-        "paper-1.21.5" = _MlKpyKdj;
-        "paper-1.21.6" = _MlKpyKdj;
-        "paper-1.21.7" = _MlKpyKdj;
-        "paper-1.21.8" = _MlKpyKdj;
+        "9LK4tVln" = _9LK4tVln;
+        "paper-1.21.1" = _9LK4tVln;
+        "paper-1.21" = _9LK4tVln;
+        "paper-1.21.2" = _9LK4tVln;
+        "paper-1.21.3" = _9LK4tVln;
+        "paper-1.21.4" = _9LK4tVln;
+        "paper-1.21.5" = _9LK4tVln;
+        "paper-1.21.6" = _9LK4tVln;
+        "paper-1.21.7" = _9LK4tVln;
+        "paper-1.21.8" = _9LK4tVln;
         "paper-1.20" = _5JeuC4Eb;
         "paper-1.20.1" = _5JeuC4Eb;
         "paper-1.20.2" = _5JeuC4Eb;
@@ -60,13 +66,14 @@ let
         "paper-1.20.4" = _5JeuC4Eb;
         "paper-1.20.5" = _5JeuC4Eb;
         "paper-1.20.6" = _5JeuC4Eb;
-        "paper-1.21.9" = _MlKpyKdj;
-        "paper-1.21.10" = _MlKpyKdj;
-        "paper-1.21.11" = _MlKpyKdj;
-        "paper-26.1" = _MlKpyKdj;
-        "paper-26.1.1" = _MlKpyKdj;
-        "paper-26.1.2" = _MlKpyKdj;
-        "paper-26.2" = _MlKpyKdj;
+        "paper-1.21.9" = _9LK4tVln;
+        "paper-1.21.10" = _9LK4tVln;
+        "paper-1.21.11" = _9LK4tVln;
+        "paper-26.1" = _9LK4tVln;
+        "paper-26.1.1" = _9LK4tVln;
+        "paper-26.1.2" = _9LK4tVln;
+        "paper-26.2" = _9LK4tVln;
+        "paper-26.3" = _9LK4tVln;
         "pkg-1" = _m3pU3seO;
         "pkg-2.0" = _kwjnq0Mn;
         "pkg-2.1" = _JmdKctFA;
@@ -74,7 +81,8 @@ let
         "pkg-2.2.1" = _bPv0PMaO;
         "pkg-1.0" = _5JeuC4Eb;
         "pkg-2.3" = _MlKpyKdj;
-        "default" = _MlKpyKdj;
+        "pkg-2.5" = _9LK4tVln;
+        "default" = _9LK4tVln;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantlimitremover";

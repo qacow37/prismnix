@@ -171,6 +171,26 @@ let
             "file" = "JourneyMap-Teams-forge-1.20.1-1.3.1.jar";
             "hash" = "sha512-lRe9SWrj9DvibIVIyQEBUz5dANlyXhZnCqW8AwhMfBHwYWF35dLMDhOmMQ04CG8f1JpfQ4rUdMC8raR4CUftbw==";
         };
+        _qWNaHfCE = {
+            "id" = "qWNaHfCE";
+            "file" = "JourneyMap-Teams-fabric-26.4.1-1.3.1.jar";
+            "hash" = "sha512-YnJb9P4sWBqJSBAdMUJLyJZUBLzRJZsM7uy/2GjMDa0IPlJylIqC3zHPVV5nXn3Q2wLRIMVJKgCZ/2v/JBX1bA==";
+        };
+        _FCS7wTwA = {
+            "id" = "FCS7wTwA";
+            "file" = "JourneyMap-Teams-forge-26.4.1-1.3.1.jar";
+            "hash" = "sha512-RyIiKUbcYftDU5MnKVSb9btqYUnorwn5pw5jSO9G6J75fd1fv/xtW3l3zRmOZhXJhG+3Mx4XNtylcfqMg//5cQ==";
+        };
+        _qp5ULzv9 = {
+            "id" = "qp5ULzv9";
+            "file" = "JourneyMap-Teams-neoforge-26.4.1-1.3.1.jar";
+            "hash" = "sha512-REleFDDtCiJQYdTAtPe/2bvuIUQNRRPuU77vW+gKu2QobBGt5SpHYtjJips/0iBus0IY2OTR2VNk/DTEZz1ogg==";
+        };
+        _tzNksJTx = {
+            "id" = "tzNksJTx";
+            "file" = "JourneyMap-Teams-paper-26.4.1-1.3.1.jar";
+            "hash" = "sha512-upc7Z/1ug8B+/Qun28g9cjoUmc69E7jRBAjHMvjVGa3Aichu2mM+DmHplfAwbOmzH4DZ06lTRhcBwBqXq+pTdg==";
+        };
     in {
         "68688tyf" = _68688tyf;
         "xl4bszuY" = _xl4bszuY;
@@ -206,32 +226,41 @@ let
         "HbikVO9e" = _HbikVO9e;
         "FmK8wXsi" = _FmK8wXsi;
         "1cpYfZfI" = _1cpYfZfI;
+        "qWNaHfCE" = _qWNaHfCE;
+        "FCS7wTwA" = _FCS7wTwA;
+        "qp5ULzv9" = _qp5ULzv9;
+        "tzNksJTx" = _tzNksJTx;
         "fabric-1.19.2" = _68688tyf;
         "fabric-1.20.1" = _FmK8wXsi;
         "fabric-26.1.2" = _Qn9lQs3g;
         "fabric-1.21.1" = _3qeXrfug;
         "fabric-26.2" = _hfUjzXdr;
         "fabric-26.3" = _HbikVO9e;
+        "fabric-26.4.1" = _qWNaHfCE;
         "quilt-1.19.2" = _68688tyf;
         "quilt-1.20.1" = _FmK8wXsi;
         "quilt-26.1.2" = _Qn9lQs3g;
         "quilt-1.21.1" = _3qeXrfug;
         "quilt-26.2" = _hfUjzXdr;
         "quilt-26.3" = _HbikVO9e;
+        "quilt-26.4.1" = _qWNaHfCE;
         "forge-1.19.2" = _xl4bszuY;
         "forge-1.20.1" = _1cpYfZfI;
         "forge-26.1.2" = _oQpDv3wC;
         "forge-1.21.1" = _UHJdVbfm;
         "forge-26.2" = _YoOPELk0;
         "forge-26.3" = _bvv5YfF1;
+        "forge-26.4.1" = _FCS7wTwA;
         "neoforge-1.20.1" = _muDDSJmq;
         "neoforge-26.1.2" = _2UW4p5nG;
         "neoforge-1.21.1" = _okeLj2e7;
         "neoforge-26.2" = _M8NbYcKc;
         "neoforge-26.3" = _juhrE1dV;
+        "neoforge-26.4.1" = _qp5ULzv9;
         "paper-26.1.2" = _mloTP9Gz;
         "paper-26.2" = _99aAW151;
         "paper-26.3" = _lYP8N7ON;
+        "paper-26.4.1" = _tzNksJTx;
         "pkg-1.0.2" = _xl4bszuY;
         "pkg-1.1.0" = _2wlmcdKq;
         "pkg-1.1.1" = _L6cTSF8T;
@@ -261,7 +290,11 @@ let
         "pkg-26.3-1.3.1+fabric" = _HbikVO9e;
         "pkg-1.20.1-1.3.1+fabric" = _FmK8wXsi;
         "pkg-1.20.1-1.3.1+forge" = _1cpYfZfI;
-        "default" = _1cpYfZfI;
+        "pkg-26.4.1-1.3.1+fabric" = _qWNaHfCE;
+        "pkg-26.4.1-1.3.1+forge" = _FCS7wTwA;
+        "pkg-26.4.1-1.3.1+neoforge" = _qp5ULzv9;
+        "pkg-26.4.1-1.3.1+paper" = _tzNksJTx;
+        "default" = _tzNksJTx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "journeymap-teams";

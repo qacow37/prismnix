@@ -26,21 +26,28 @@ let
             "file" = "IsleofBerkXaero'sMinimapIcons-[2.0.1].zip";
             "hash" = "sha512-958lC7uVJmOH6WjJFWynWjwDjpYQFnRutcn8PQulD8uDoWw8m95+cFtZ5iqt7+IQkeM2snWt1KvGZ24ugjKgpA==";
         };
+        _pDWsiO81 = {
+            "id" = "pDWsiO81";
+            "file" = "IsleofBerkXaero'sMinimapIcons-[2.0.2].zip";
+            "hash" = "sha512-+G9kq6QzPYWbNzzTe8pvKM515+XTtSXl7CsMA8u81m1Rh6nudrsW4W3vmU6PPpehJnp7UbYq5xbNmgL7t6wugQ==";
+        };
     in {
         "E73PmCq6" = _E73PmCq6;
         "LDETqZYI" = _LDETqZYI;
         "za4CacBw" = _za4CacBw;
         "GznptTUt" = _GznptTUt;
         "Zd7THg83" = _Zd7THg83;
+        "pDWsiO81" = _pDWsiO81;
         "minecraft-1.18" = _za4CacBw;
         "minecraft-1.18.1" = _za4CacBw;
-        "minecraft-1.18.2" = _Zd7THg83;
+        "minecraft-1.18.2" = _pDWsiO81;
         "pkg-1.0.0" = _E73PmCq6;
         "pkg-1.0.1" = _LDETqZYI;
         "pkg-1.0.2" = _za4CacBw;
         "pkg-2.0.0" = _GznptTUt;
         "pkg-2.0.1" = _Zd7THg83;
-        "default" = _Zd7THg83;
+        "pkg-2.0.2" = _pDWsiO81;
+        "default" = _pDWsiO81;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "isle-of-berk-xaeros-minimap-icons";

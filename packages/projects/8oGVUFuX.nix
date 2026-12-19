@@ -741,6 +741,26 @@ let
             "file" = "grieflogger-fabric-23.1.0.jar";
             "hash" = "sha512-NoOANbgyBE8GgSKJg9NWRi0uruv+iMHCSLzNiwwgA4t9iDH6/TmzjfEnoYVVLYxGdr2DMkB8keX96fokRwUF+A==";
         };
+        _AyAeyIcQ = {
+            "id" = "AyAeyIcQ";
+            "file" = "grieflogger-forge-2.0.0.jar";
+            "hash" = "sha512-TFIkl9nr4WeSd9sEMQITZ/aQ2fJRNBJbgexSWn3kT5plJjc0UqIFMgkzZz6xm44KI81xUGAYhnysC7W9jraNcA==";
+        };
+        _ZspPZ7uJ = {
+            "id" = "ZspPZ7uJ";
+            "file" = "grieflogger-fabric-2.0.0.jar";
+            "hash" = "sha512-FZ/lQkhFnA8Bxt1XRSuAsX7oExQo1MQgu8a0OAIlsVJhAljej0e5913XgscUGsgoA5j1KWCcB1pWcrk/KYKU2A==";
+        };
+        _m3K6dDwL = {
+            "id" = "m3K6dDwL";
+            "file" = "grieflogger-fabric-9.1.0.jar";
+            "hash" = "sha512-mNJ6gJj3Yk8aREkL35367TJ785GltpG6xQYz97JVwcUq3iZSbIAUc1dlrYe/IdsiBLkwuMJxEXaucYLJ3WcCNw==";
+        };
+        _EF9RXu6O = {
+            "id" = "EF9RXu6O";
+            "file" = "grieflogger-neoforge-9.1.0.jar";
+            "hash" = "sha512-E8CGZtK2madMiW9ancsl5PrYupJzqU+Cqc0PQcH2AAu+WE4AurvDZ535ANlBz3fTG1PmmGD3NdFYRWWEEoGaig==";
+        };
     in {
         "8s3cBiAF" = _8s3cBiAF;
         "lu6vLTre" = _lu6vLTre;
@@ -890,11 +910,15 @@ let
         "BH1GaUDs" = _BH1GaUDs;
         "pQARt8y0" = _pQARt8y0;
         "PoB5nQUo" = _PoB5nQUo;
-        "fabric-1.20.1" = _hHiDy0Ap;
+        "AyAeyIcQ" = _AyAeyIcQ;
+        "ZspPZ7uJ" = _ZspPZ7uJ;
+        "m3K6dDwL" = _m3K6dDwL;
+        "EF9RXu6O" = _EF9RXu6O;
+        "fabric-1.20.1" = _ZspPZ7uJ;
         "fabric-1.19.2" = _QP2iiKe2;
         "fabric-1.20.6" = _p2dgvGhr;
         "fabric-1.21.4" = _8aAg6tyo;
-        "fabric-1.21.1" = _zPIDeXeI;
+        "fabric-1.21.1" = _m3K6dDwL;
         "fabric-1.21.5" = _o6zJ9ctJ;
         "fabric-1.21.6" = _WJSu6UwK;
         "fabric-1.21.7" = _WJSu6UwK;
@@ -906,11 +930,11 @@ let
         "fabric-26.2" = _eMRfcxPR;
         "fabric-26.3" = _utEjyMtw;
         "fabric-26.4" = _PoB5nQUo;
-        "forge-1.20.1" = _lXYmV1xl;
+        "forge-1.20.1" = _AyAeyIcQ;
         "forge-1.19.2" = _ayrZL1Bq;
         "neoforge-1.20.6" = _GNv8GEeI;
         "neoforge-1.21.4" = _N9PKngXe;
-        "neoforge-1.21.1" = _IrRNGJIR;
+        "neoforge-1.21.1" = _EF9RXu6O;
         "neoforge-1.21.5" = _4Xe23PAw;
         "neoforge-1.21.6" = _QKDUKDRk;
         "neoforge-1.21.7" = _QKDUKDRk;
@@ -992,7 +1016,9 @@ let
         "pkg-21.1.8" = _eMRfcxPR;
         "pkg-22.1.0" = _BH1GaUDs;
         "pkg-23.1.0" = _PoB5nQUo;
-        "default" = _PoB5nQUo;
+        "pkg-2.0.0" = _ZspPZ7uJ;
+        "pkg-9.1.0" = _EF9RXu6O;
+        "default" = _EF9RXu6O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "grieflogger";

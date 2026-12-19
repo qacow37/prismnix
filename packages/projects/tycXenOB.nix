@@ -1071,6 +1071,16 @@ let
             "file" = "hdr_mod-neoforge-3.2.7-26.3.jar";
             "hash" = "sha512-ZKNFpK9vpJENt/tvW4LVGqQslTgcJiJ7dIhKgobwBWMqlPcCpNpeXTtiuJuUBiGhWOMkrg3yD1zoHd3CI/kpFg==";
         };
+        _OvRejbTJ = {
+            "id" = "OvRejbTJ";
+            "file" = "hdr_mod-fabric-3.3.0-alpha.1-26.4.jar";
+            "hash" = "sha512-4YjTIINj6Q+JjgQZezM4cZ5vr/R6QTa7NWHoxXvlLESuBNGdISnumBel+GfVmRdclXn1+OALYJTHpWo1C6W94A==";
+        };
+        _q6EJWc2H = {
+            "id" = "q6EJWc2H";
+            "file" = "hdr_mod-neoforge-3.3.0-alpha.1-26.4.jar";
+            "hash" = "sha512-IGjjFrARqkJPtD8RjLhjazQCugl/RF+NRcbGJFyQkqSbk/35RwAhLsTrC0AX6ZmlbbX1W2SppiG9Nm7JCDU8CA==";
+        };
     in {
         "nsnt16fF" = _nsnt16fF;
         "lgRxUtfR" = _lgRxUtfR;
@@ -1286,6 +1296,8 @@ let
         "sCoamrHW" = _sCoamrHW;
         "IV6HUbOD" = _IV6HUbOD;
         "J0uXTZPm" = _J0uXTZPm;
+        "OvRejbTJ" = _OvRejbTJ;
+        "q6EJWc2H" = _q6EJWc2H;
         "fabric-1.21.11" = _qfYbKCJi;
         "fabric-1.21.9" = _dEdkMD6e;
         "fabric-1.21.10" = _bMtiRzsi;
@@ -1298,6 +1310,7 @@ let
         "fabric-26.1.2" = _ioXHMPbT;
         "fabric-26.2" = _XAtzQWJ1;
         "fabric-26.3" = _IV6HUbOD;
+        "fabric-26.4" = _OvRejbTJ;
         "neoforge-1.21.11" = _NVlfJpH4;
         "neoforge-1.21.10" = _KfFC7N63;
         "neoforge-1.21.1" = _ekkMvpQM;
@@ -1306,6 +1319,7 @@ let
         "neoforge-26.1.2" = _h0NO3E2R;
         "neoforge-26.2" = _vS5PR6ux;
         "neoforge-26.3" = _J0uXTZPm;
+        "neoforge-26.4" = _q6EJWc2H;
         "forge-1.20.1" = _waFqZxfE;
         "pkg-0.1.0" = _lgRxUtfR;
         "pkg-1.0.1-neoforge-1.21.11" = _Y1QoSmev;
@@ -1519,7 +1533,9 @@ let
         "pkg-3.2.6-26.3+neoforge" = _sCoamrHW;
         "pkg-3.2.7-26.3+fabric" = _IV6HUbOD;
         "pkg-3.2.7-26.3+neoforge" = _J0uXTZPm;
-        "default" = _J0uXTZPm;
+        "pkg-3.3.0-alpha.1-26.4+fabric" = _OvRejbTJ;
+        "pkg-3.3.0-alpha.1-26.4+neoforge" = _q6EJWc2H;
+        "default" = _q6EJWc2H;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rrtt217-s-hdr-mod";

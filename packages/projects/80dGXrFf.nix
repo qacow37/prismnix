@@ -171,6 +171,11 @@ let
             "file" = "Create_Russified-4.2.0-universal.zip";
             "hash" = "sha512-75dkUqSmOphnFrCayAhK8DvYfQZFrOM2wfNnrr8eHDcc1tnID9yfP6GjFJt+X64B/2ynfYWGBJGc6MjKCmBHoQ==";
         };
+        _k4DSIXg0 = {
+            "id" = "k4DSIXg0";
+            "file" = "RusCreate.zip";
+            "hash" = "sha512-mJIaP8xyzacOz3YXZU5MGGoZqdoPpfu8qB0VrKA7HK2C2T4w7KZBy01LBIOO7Pbtot6kPHYrXC4is2GI+kzT4A==";
+        };
     in {
         "VTBtZiGV" = _VTBtZiGV;
         "ZdKsnGHu" = _ZdKsnGHu;
@@ -206,11 +211,15 @@ let
         "sFbwIqzl" = _sFbwIqzl;
         "vEv6euRu" = _vEv6euRu;
         "eISJ8dZn" = _eISJ8dZn;
+        "k4DSIXg0" = _k4DSIXg0;
         "minecraft-1.21" = _8YkXp2cT;
-        "minecraft-1.21.1" = _eISJ8dZn;
-        "minecraft-26.1.2" = _eISJ8dZn;
-        "minecraft-26.2" = _eISJ8dZn;
-        "minecraft-26.3" = _eISJ8dZn;
+        "minecraft-1.21.1" = _k4DSIXg0;
+        "minecraft-26.1.2" = _k4DSIXg0;
+        "minecraft-26.2" = _k4DSIXg0;
+        "minecraft-26.3" = _k4DSIXg0;
+        "minecraft-26.1" = _k4DSIXg0;
+        "minecraft-26.1.1" = _k4DSIXg0;
+        "minecraft-26.4" = _k4DSIXg0;
         "pkg-0.4" = _VTBtZiGV;
         "pkg-0.5" = _ZdKsnGHu;
         "pkg-1.0" = _jjIYOQBP;
@@ -245,7 +254,8 @@ let
         "pkg-4.1.0" = _sFbwIqzl;
         "pkg-4.1.1" = _vEv6euRu;
         "pkg-4.2.0" = _eISJ8dZn;
-        "default" = _eISJ8dZn;
+        "pkg-5.00" = _k4DSIXg0;
+        "default" = _k4DSIXg0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-russified";

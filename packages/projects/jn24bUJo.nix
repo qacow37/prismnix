@@ -171,6 +171,16 @@ let
             "file" = "skeletonaifix-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-shlGO5dAVXl9wiQND1bDdfKPEMXyZ9FYzABcIq0IJ55iYip96h0wU/l58Ag4jqXHEQNTXhT0NVjKlx2fNY2yJw==";
         };
+        _DVrjgzQy = {
+            "id" = "DVrjgzQy";
+            "file" = "skeletonaifix-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-AFOArS3ntRGUadfIOZhHW4NLI+fN6EPGBhwFRBSBDx3th77AsUeuOtugXzSQQXUfqLq7fOhH3m1XmQGZUSwZkQ==";
+        };
+        _sRJyQppQ = {
+            "id" = "sRJyQppQ";
+            "file" = "skeletonaifix-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-D7DsTH9kZBuMFtz70SxU/Ni/dnXA4B7EUNlHoMhYHpiaGZAtGT3FeBXo3Abyc0PIpwQFe2SlRI1H4p4IOU8f8Q==";
+        };
     in {
         "Xgbwm5cs" = _Xgbwm5cs;
         "N09g6CIS" = _N09g6CIS;
@@ -206,6 +216,8 @@ let
         "7zsl5HWe" = _7zsl5HWe;
         "NPwALHEv" = _NPwALHEv;
         "ojeEps8f" = _ojeEps8f;
+        "DVrjgzQy" = _DVrjgzQy;
+        "sRJyQppQ" = _sRJyQppQ;
         "fabric-1.21.4" = _Xgbwm5cs;
         "fabric-1.21.5" = _lOf1wsDI;
         "fabric-1.21.1" = _5NhTkmKD;
@@ -221,6 +233,7 @@ let
         "fabric-26.1.2" = _LtSqON3b;
         "fabric-26.2" = _v3akWq27;
         "fabric-26.3" = _NPwALHEv;
+        "fabric-26.4" = _DVrjgzQy;
         "neoforge-1.21.4" = _N09g6CIS;
         "neoforge-1.21.5" = _gahNixe8;
         "neoforge-1.21.1" = _WXSwXmEX;
@@ -235,6 +248,7 @@ let
         "neoforge-26.1.2" = _FXL2p7Kq;
         "neoforge-26.2" = _7zsl5HWe;
         "neoforge-26.3" = _ojeEps8f;
+        "neoforge-26.4" = _sRJyQppQ;
         "forge-1.20.1" = _VMGmo5Si;
         "pkg-v21.4.0-1.21.4-Fabric" = _Xgbwm5cs;
         "pkg-v21.4.0-1.21.4-NeoForge" = _N09g6CIS;
@@ -262,7 +276,8 @@ let
         "pkg-26.1.0" = _LtSqON3b;
         "pkg-26.2.0" = _7zsl5HWe;
         "pkg-26.3.0" = _ojeEps8f;
-        "default" = _ojeEps8f;
+        "pkg-26.4.0" = _sRJyQppQ;
+        "default" = _sRJyQppQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skeleton-ai-fix";

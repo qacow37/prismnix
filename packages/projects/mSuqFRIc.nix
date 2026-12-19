@@ -121,6 +121,11 @@ let
             "file" = "playertrackingcompass-26.4.0-4.0.jar";
             "hash" = "sha512-34GfuewmritADCfZ3oJ1xrSqkTn7hKuoDyHvYk7lZLDN8mQ55StcNmJP9ifGlsU3Z5vJuOnjMp8jmya/4j/liA==";
         };
+        _menlHOf4 = {
+            "id" = "menlHOf4";
+            "file" = "playertrackingcompass-26.4.1-4.0.jar";
+            "hash" = "sha512-3nM+YMQtnN9wa3M7j4654JT0BPWULmRq4zoy6K+9bcKIUbMRl27sGSemKEuBS1r3sInjzmZ11E7mToZPv3E/pQ==";
+        };
     in {
         "1hbFSUSb" = _1hbFSUSb;
         "bnPUSuaf" = _bnPUSuaf;
@@ -146,6 +151,7 @@ let
         "pXjYWuag" = _pXjYWuag;
         "2uKvzX8m" = _2uKvzX8m;
         "lsO8SABq" = _lsO8SABq;
+        "menlHOf4" = _menlHOf4;
         "forge-1.16.5" = _1hbFSUSb;
         "forge-1.18.2" = _onngp4K9;
         "forge-1.19.2" = _LD27E4vo;
@@ -158,6 +164,7 @@ let
         "forge-26.1.2" = _pXjYWuag;
         "forge-26.3" = _2uKvzX8m;
         "forge-26.4" = _lsO8SABq;
+        "forge-26.4.1" = _menlHOf4;
         "fabric-1.18.2" = _onngp4K9;
         "fabric-1.19.2" = _LD27E4vo;
         "fabric-1.19.3" = _k3qyHk86;
@@ -169,6 +176,7 @@ let
         "fabric-26.1.2" = _pXjYWuag;
         "fabric-26.3" = _2uKvzX8m;
         "fabric-26.4" = _lsO8SABq;
+        "fabric-26.4.1" = _menlHOf4;
         "quilt-1.18.2" = _onngp4K9;
         "quilt-1.19.2" = _LD27E4vo;
         "quilt-1.19.3" = _k3qyHk86;
@@ -180,12 +188,14 @@ let
         "quilt-26.1.2" = _pXjYWuag;
         "quilt-26.3" = _2uKvzX8m;
         "quilt-26.4" = _lsO8SABq;
+        "quilt-26.4.1" = _menlHOf4;
         "neoforge-1.20.1" = _q7Zl7kYm;
         "neoforge-1.21" = _apv12bOB;
         "neoforge-1.21.1" = _apv12bOB;
         "neoforge-26.1.2" = _pXjYWuag;
         "neoforge-26.3" = _2uKvzX8m;
         "neoforge-26.4" = _lsO8SABq;
+        "neoforge-26.4.1" = _menlHOf4;
         "pkg-1.16.5-1.7-forge" = _1hbFSUSb;
         "pkg-1.18.2-1.9-forge" = _bnPUSuaf;
         "pkg-1.19.2-2.0-forge" = _IQF1ulrP;
@@ -210,7 +220,8 @@ let
         "pkg-26.1.2-4.0-fabric+forge+neo" = _pXjYWuag;
         "pkg-26.3.0-4.0-fabric+forge+neo" = _2uKvzX8m;
         "pkg-26.4.0-4.0-fabric+forge+neo" = _lsO8SABq;
-        "default" = _lsO8SABq;
+        "pkg-26.4.1-4.0-fabric+forge+neo" = _menlHOf4;
+        "default" = _menlHOf4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "player-tracking-compass";

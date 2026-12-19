@@ -781,6 +781,11 @@ let
             "file" = "commoncapabilities-26.4-neoforge-2.11.8-410.jar";
             "hash" = "sha512-WuDkI27uUJOPZdG68pfS66toSwfCUwSDF/0TroFAy5yFKZIbYx6ybPm9tXkRZFsqhw1VeTkdwyEXV5z3hYaUog==";
         };
+        _Q643EYFt = {
+            "id" = "Q643EYFt";
+            "file" = "commoncapabilities-26.4.1-neoforge-2.11.8-421.jar";
+            "hash" = "sha512-3rsrJ256Nhiep01LBY88cfk7kG/mBvayssiFrmBnNq0BYwADI5m+rCAla5veGTtIdr5yXL8dXkF/nvAKgwHQAA==";
+        };
     in {
         "v12QARWs" = _v12QARWs;
         "3OcGLGGI" = _3OcGLGGI;
@@ -938,6 +943,7 @@ let
         "nvwvh9mL" = _nvwvh9mL;
         "xZsvDgIn" = _xZsvDgIn;
         "aEwUdeul" = _aEwUdeul;
+        "Q643EYFt" = _Q643EYFt;
         "forge-1.18.2" = _1NcPejMt;
         "forge-1.19" = _TagTGPCV;
         "forge-1.19.2" = _kCgwp7ya;
@@ -958,6 +964,7 @@ let
         "neoforge-26.2" = _KOcIalPo;
         "neoforge-26.3" = _nvwvh9mL;
         "neoforge-26.4" = _aEwUdeul;
+        "neoforge-26.4.1" = _Q643EYFt;
         "pkg-2.8.2" = _v12QARWs;
         "pkg-1.19-2.8.2" = _3OcGLGGI;
         "pkg-1.19-2.8.3" = _TagTGPCV;
@@ -1114,7 +1121,8 @@ let
         "pkg-26.3-2.11.8-404" = _nvwvh9mL;
         "pkg-26.4-2.11.8-407" = _xZsvDgIn;
         "pkg-26.4-2.11.8-410" = _aEwUdeul;
-        "default" = _aEwUdeul;
+        "pkg-26.4.1-2.11.8-421" = _Q643EYFt;
+        "default" = _Q643EYFt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "common-capabilities";

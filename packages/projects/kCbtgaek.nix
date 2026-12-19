@@ -151,6 +151,11 @@ let
             "file" = "manual_labour-1.21.1-2.8.2.jar";
             "hash" = "sha512-C3KiAy4/qvXN4RbqAXstAa4327+OihNs//ufeP5O7HldTnVlGy5COyKEBICb4DkHUuRBMFMBf4o3vD4DO/fXmQ==";
         };
+        _JxKw4YPs = {
+            "id" = "JxKw4YPs";
+            "file" = "manual_labour-1.21.1-2.8.3.jar";
+            "hash" = "sha512-s2HNVRwsg0tSEMl4m0ToMxVo5CrMhOpbntj0HALvW3D37xVFNOZWbdMHOEDh4eyEUTe/q6YFEXzEhVfx6DdsYA==";
+        };
     in {
         "IO4PygcP" = _IO4PygcP;
         "a3matl2D" = _a3matl2D;
@@ -182,7 +187,8 @@ let
         "jtyBIkw8" = _jtyBIkw8;
         "stcrnSZa" = _stcrnSZa;
         "Xx34H4t5" = _Xx34H4t5;
-        "neoforge-1.21.1" = _Xx34H4t5;
+        "JxKw4YPs" = _JxKw4YPs;
+        "neoforge-1.21.1" = _JxKw4YPs;
         "pkg-1.0.0-1.21.1" = _IO4PygcP;
         "pkg-1.1.0-1.21.1" = _a3matl2D;
         "pkg-2.0.0-1.21.1" = _c5YN7W6n;
@@ -213,7 +219,8 @@ let
         "pkg-2.8.0-1.21.1" = _jtyBIkw8;
         "pkg-2.8.1-1.21.1" = _stcrnSZa;
         "pkg-2.8.2-1.21.1" = _Xx34H4t5;
-        "default" = _Xx34H4t5;
+        "pkg-2.8.3-1.21.1" = _JxKw4YPs;
+        "default" = _JxKw4YPs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "manual-labour";

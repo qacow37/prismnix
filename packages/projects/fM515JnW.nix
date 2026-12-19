@@ -1141,6 +1141,36 @@ let
             "file" = "AmbientSounds_FABRIC_v6.3.12_mc1.20.1.jar";
             "hash" = "sha512-6nezD4zNff+k6xr187aJD2yB5Q5BzXXlfc1xdKoNA9X9i5Sq1fiUUiRrI++uiRbQxMnE9ww29yt0lS/Kmtq9tg==";
         };
+        _hL2nbEDs = {
+            "id" = "hL2nbEDs";
+            "file" = "AmbientSounds_NEOFORGE_v6.4.0_mc26.4.jar";
+            "hash" = "sha512-wS570eRfswm84yz328nVvt4iZshWD8gbD7RrtiJhH2XaX5h2XG6UM/44D3ucoPDum85UOWHUE5aJwUbwBvSJ1w==";
+        };
+        _6UQAiPqn = {
+            "id" = "6UQAiPqn";
+            "file" = "AmbientSounds_FABRIC_v6.4.0_mc26.4.jar";
+            "hash" = "sha512-qtvYZCx/acwi+JmRrNBw1EvEIXTh3Lb7L4j8JWvaZ0DCywGe+oms0DPEhlY05O1ly3d3jex3fpQffSp59PogcQ==";
+        };
+        _GD4tf1mz = {
+            "id" = "GD4tf1mz";
+            "file" = "AmbientSounds_NEOFORGE_v6.4.0_mc1.21.1.jar";
+            "hash" = "sha512-h1qc8Ht5rHP2RZChn4uFLyLvdrBmjLNMghYy+M15j5bZC44CvYTPUJeOMoos/XCnlyeb3Hhc/uziGkvK8vimlg==";
+        };
+        _CDCvKpAl = {
+            "id" = "CDCvKpAl";
+            "file" = "AmbientSounds_FABRIC_v6.4.0_mc1.21.1.jar";
+            "hash" = "sha512-O7dHdVbewwOBpDK8giAxWTbrrFTvNo/QPrtUHstP2fTiuwtNIDEoTcs9xlbuK8saWvS9CJKFZJNSC2lUWOsH2w==";
+        };
+        _sppm54LG = {
+            "id" = "sppm54LG";
+            "file" = "AmbientSounds_FORGE_v6.4.0_mc1.20.1.jar";
+            "hash" = "sha512-5qUeEmqSG0/EWdUKuYQxOpzGst0XdRJskvgKpBev9Sm1WlQ6TXh3LoczBTGxJYjxgDKyjN0HthJZbdoMTtWrbA==";
+        };
+        _izPeso4e = {
+            "id" = "izPeso4e";
+            "file" = "AmbientSounds_FABRIC_v6.4.0_mc1.20.1.jar";
+            "hash" = "sha512-sWtq16okhAHKa8dN2CVPAuJUidBMPIdFtoIitxDQbiqo7F59m5p7QKf7tqEvg1TMT/aiMrKEDknmhXlXV9QheQ==";
+        };
     in {
         "BkXARkwZ" = _BkXARkwZ;
         "gFA6rBRh" = _gFA6rBRh;
@@ -1370,6 +1400,12 @@ let
         "gnuj8pkL" = _gnuj8pkL;
         "EzjT7FgT" = _EzjT7FgT;
         "1OMjnkjU" = _1OMjnkjU;
+        "hL2nbEDs" = _hL2nbEDs;
+        "6UQAiPqn" = _6UQAiPqn;
+        "GD4tf1mz" = _GD4tf1mz;
+        "CDCvKpAl" = _CDCvKpAl;
+        "sppm54LG" = _sppm54LG;
+        "izPeso4e" = _izPeso4e;
         "forge-1.12.2" = _BkXARkwZ;
         "forge-1.16.5" = _gFA6rBRh;
         "forge-1.17.1" = _2GbdNWGc;
@@ -1382,7 +1418,7 @@ let
         "forge-1.19.3" = _eB8o9LJz;
         "forge-1.19.4" = _S9iWVbEo;
         "forge-1.20" = _UhavHRSW;
-        "forge-1.20.1" = _EzjT7FgT;
+        "forge-1.20.1" = _sppm54LG;
         "forge-1.20.2" = _UhavHRSW;
         "fabric-1.18.2" = _mDsLRr3N;
         "fabric-1.19" = _HzAe7PdZ;
@@ -1391,12 +1427,12 @@ let
         "fabric-1.19.3" = _D8qFUFSe;
         "fabric-1.19.4" = _uQ9ET7hv;
         "fabric-1.20" = _ohMKnW3z;
-        "fabric-1.20.1" = _1OMjnkjU;
+        "fabric-1.20.1" = _izPeso4e;
         "fabric-1.20.2" = _Axhf30fN;
         "fabric-1.20.4" = _41K1ScgC;
         "fabric-1.20.6" = _eVwI6FD9;
         "fabric-1.21" = _TWIsleX6;
-        "fabric-1.21.1" = _g3Ckk4cz;
+        "fabric-1.21.1" = _CDCvKpAl;
         "fabric-1.21.3" = _rO9xTtUr;
         "fabric-1.21.4" = _qqQs6YzG;
         "fabric-1.21.5" = _nnNIkaxO;
@@ -1410,7 +1446,7 @@ let
         "fabric-26.1.2" = _DKPRMIAu;
         "fabric-26.2" = _jGlT0HRa;
         "fabric-26.3" = _LFUkYKC1;
-        "fabric-26.4" = _gnuj8pkL;
+        "fabric-26.4" = _6UQAiPqn;
         "neoforge-1.20" = _UhavHRSW;
         "neoforge-1.20.1" = _AuLdtrBY;
         "neoforge-1.20.2" = _UhavHRSW;
@@ -1419,7 +1455,7 @@ let
         "neoforge-1.18.2" = _zFY28Q2o;
         "neoforge-1.21" = _Y5HfsfYu;
         "neoforge-1.19.2" = _2z5buLUy;
-        "neoforge-1.21.1" = _pqik1GuX;
+        "neoforge-1.21.1" = _GD4tf1mz;
         "neoforge-1.21.3" = _vn2xV8Q2;
         "neoforge-1.21.4" = _6cKHw6QR;
         "neoforge-1.21.5" = _90TvQ7aR;
@@ -1432,7 +1468,7 @@ let
         "neoforge-26.1.2" = _8fcrHsji;
         "neoforge-26.2" = _odflTtI0;
         "neoforge-26.3" = _dCMudV9Z;
-        "neoforge-26.4" = _NmvOGHRE;
+        "neoforge-26.4" = _hL2nbEDs;
         "pkg-3.1.5" = _BkXARkwZ;
         "pkg-3.1.9" = _gFA6rBRh;
         "pkg-4.0.0" = _2GbdNWGc;
@@ -1501,7 +1537,8 @@ let
         "pkg-6.3.10" = _T9Nl4OKj;
         "pkg-6.3.11" = _uV2XdwOR;
         "pkg-6.3.12" = _1OMjnkjU;
-        "default" = _1OMjnkjU;
+        "pkg-6.4.0" = _izPeso4e;
+        "default" = _izPeso4e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ambientsounds";

@@ -171,6 +171,16 @@ let
             "file" = "mobcollisionoff-3.1.jar";
             "hash" = "sha512-KEf5QBaaY0JActSOp34POITz/jyx81u0r3tHA1SX7TFdaSuQzhkMLxj8qV9JpSXd4yJ/B0m/ozEly3tYBp7XcQ==";
         };
+        _p2k3A4fa = {
+            "id" = "p2k3A4fa";
+            "file" = "mobcollisionoff-3.2.jar";
+            "hash" = "sha512-lbW16jgB34vru6uGS9lZRycHeJvnsvwgVZraxumKAqcfnMq3vmOJxrDZSlZHHSC7jrjrAhr5alB8bK95UMeEtg==";
+        };
+        _AVHXLvcb = {
+            "id" = "AVHXLvcb";
+            "file" = "mobcollisionoff-3.2.jar";
+            "hash" = "sha512-bno7gpx2sTvyCfdB4o247jDdEg8xbIDMfn7uza1f4g0DqmQPcXzQ+dsakxGY/cNk/69ABeyGhwO6fCa1Gq/YqQ==";
+        };
     in {
         "cjt7qbSh" = _cjt7qbSh;
         "6jTXWzeF" = _6jTXWzeF;
@@ -206,6 +216,8 @@ let
         "BQsv2EcV" = _BQsv2EcV;
         "C8tUcDoE" = _C8tUcDoE;
         "DG2I9rm8" = _DG2I9rm8;
+        "p2k3A4fa" = _p2k3A4fa;
+        "AVHXLvcb" = _AVHXLvcb;
         "forge-1.20.1" = _Fd9YE6KF;
         "forge-1.20.2" = _Fd9YE6KF;
         "forge-1.20.3" = _Fd9YE6KF;
@@ -242,7 +254,7 @@ let
         "fabric-26.1.1" = _BQsv2EcV;
         "fabric-26.1.2" = _BQsv2EcV;
         "fabric-26.2" = _BQsv2EcV;
-        "fabric-26.3" = _DpWA2YRa;
+        "fabric-26.3" = _AVHXLvcb;
         "fabric-1.17.1" = _Dsuclydx;
         "fabric-1.17" = _Dsuclydx;
         "fabric-1.16.5" = _Dsuclydx;
@@ -257,7 +269,8 @@ let
         "fabric-1.18.2" = _y6xyvATr;
         "fabric-1.18.1" = _y6xyvATr;
         "fabric-1.18" = _y6xyvATr;
-        "fabric-26.4" = _C8tUcDoE;
+        "fabric-26.4" = _AVHXLvcb;
+        "fabric-26.4.1" = _AVHXLvcb;
         "neoforge-1.21" = _HugBViyB;
         "neoforge-1.21.1" = _HugBViyB;
         "neoforge-1.21.2" = _HugBViyB;
@@ -274,14 +287,15 @@ let
         "neoforge-26.1.1" = _HugBViyB;
         "neoforge-26.1.2" = _HugBViyB;
         "neoforge-26.2" = _HugBViyB;
-        "neoforge-26.3" = _mUjyEGWt;
-        "neoforge-26.4" = _DG2I9rm8;
+        "neoforge-26.3" = _p2k3A4fa;
+        "neoforge-26.4" = _p2k3A4fa;
+        "neoforge-26.4.1" = _p2k3A4fa;
         "pkg-1.0" = _cjt7qbSh;
         "pkg-2.0" = _S6BZMMSs;
         "pkg-3.0" = _zL9tyIq1;
         "pkg-3.1" = _DG2I9rm8;
-        "pkg-3.2" = _BQsv2EcV;
-        "default" = _DG2I9rm8;
+        "pkg-3.2" = _AVHXLvcb;
+        "default" = _AVHXLvcb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-collision-off";

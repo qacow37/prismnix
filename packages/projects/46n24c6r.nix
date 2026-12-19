@@ -126,6 +126,11 @@ let
             "file" = "nofog-fabric-26.3.jar";
             "hash" = "sha512-O90OucABdgoXM5+6cZK7j2MFfrq2TjCaf5B93Z3vDcxJfovCfIu+B+SRsBxis9oZc1mC1w0yDJnF4yhAxuxGVw==";
         };
+        _4vsUanom = {
+            "id" = "4vsUanom";
+            "file" = "nofog-fabric-26.4.1.jar";
+            "hash" = "sha512-Kgiuozh3SD4d1hYbNkvNavWpvqzCvbBPLzRB+SYVb5z4dJlTEEZC9jHV0GpDd6xqUOusLLiq+/a0tHxOOMc4vw==";
+        };
     in {
         "YUZI61qX" = _YUZI61qX;
         "TzIwjLHe" = _TzIwjLHe;
@@ -152,6 +157,7 @@ let
         "9YdlX4T7" = _9YdlX4T7;
         "GZ2Uiwgv" = _GZ2Uiwgv;
         "C8eOUsdr" = _C8eOUsdr;
+        "4vsUanom" = _4vsUanom;
         "fabric-1.21.2" = _YUZI61qX;
         "fabric-1.21.3" = _YUZI61qX;
         "fabric-1.21.4" = _YUZI61qX;
@@ -181,6 +187,7 @@ let
         "fabric-26.1.2" = _9YdlX4T7;
         "fabric-26.2" = _GZ2Uiwgv;
         "fabric-26.3" = _C8eOUsdr;
+        "fabric-26.4.1" = _4vsUanom;
         "forge-1.21.8" = _yTwCnqAE;
         "forge-1.21.7" = _qzp34X5o;
         "forge-1.21.6" = _uPsjxakY;
@@ -223,7 +230,8 @@ let
         "pkg-26.1.2_Fabric" = _9YdlX4T7;
         "pkg-26.2_Fabric" = _GZ2Uiwgv;
         "pkg-26.3_Fabric" = _C8eOUsdr;
-        "default" = _C8eOUsdr;
+        "pkg-26.4.1_Fabric" = _4vsUanom;
+        "default" = _4vsUanom;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clear-fog";

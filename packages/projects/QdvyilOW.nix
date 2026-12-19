@@ -56,6 +56,11 @@ let
             "file" = "neo_language_reload-5.0.2.jar";
             "hash" = "sha512-uXYLVqqXxZSgz2y3BPWhMGnXU8NEABIAu4jt36Yg6zEdKyeKvSe2yiYAwWKGYR+x+bcfS4OzIijst9GKnBYhrA==";
         };
+        _5z1posAr = {
+            "id" = "5z1posAr";
+            "file" = "neo_language_reload-6.0.0.jar";
+            "hash" = "sha512-4ewlbJd9YzibSmTFtq6319DM32SeFumWbNKHYQxjPKC99C7Tfi9X+cdRoFAKCaxJqVdlySLJb+nBgrl21WGUGw==";
+        };
     in {
         "wCCrujko" = _wCCrujko;
         "1J2UnAyq" = _1J2UnAyq;
@@ -68,6 +73,7 @@ let
         "1qYRJQcp" = _1qYRJQcp;
         "n1V77Ft1" = _n1V77Ft1;
         "bTqV3Uwg" = _bTqV3Uwg;
+        "5z1posAr" = _5z1posAr;
         "neoforge-1.21.1" = _5xtkKZiA;
         "neoforge-1.21.7" = _PweFCWuJ;
         "neoforge-1.21.6" = _PweFCWuJ;
@@ -78,6 +84,8 @@ let
         "neoforge-26.1" = _1qYRJQcp;
         "neoforge-26.2" = _n1V77Ft1;
         "neoforge-26.3" = _bTqV3Uwg;
+        "neoforge-26.4" = _5z1posAr;
+        "neoforge-26.4.1" = _5z1posAr;
         "pkg-1.0.0+neoforge" = _wCCrujko;
         "pkg-1.1.0+neoforge" = _1J2UnAyq;
         "pkg-2.0.0+neoforge" = _PweFCWuJ;
@@ -88,7 +96,8 @@ let
         "pkg-3.0.1+neoforge" = _1qYRJQcp;
         "pkg-4.0.0+neoforge" = _n1V77Ft1;
         "pkg-5.0.2+neoforge" = _bTqV3Uwg;
-        "default" = _bTqV3Uwg;
+        "pkg-6.0.0+neoforge" = _5z1posAr;
+        "default" = _5z1posAr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neo-language-reload";

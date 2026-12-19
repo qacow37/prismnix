@@ -496,6 +496,21 @@ let
             "file" = "ballistix-1.21.4-1.3.0.jar";
             "hash" = "sha512-aJai/Og2+nzMszR21kdKZ+p6qEcgz4OQPe6/da65sc+1h05PIzpzQXLxNnBEzUIQdDgGZUd0gIZa+2zpjA+iKg==";
         };
+        _kQzGID77 = {
+            "id" = "kQzGID77";
+            "file" = "ballistix-1.21.5-1.3.0.jar";
+            "hash" = "sha512-Jr3I1eCxGQlQUqAdK+ZxQOistUlQTEx9+v3MYeroUB5zfQNoeK8AQfMbqLRvKh3POmOCDS/qRa/idUmKtkkhqA==";
+        };
+        _9QDPrtN0 = {
+            "id" = "9QDPrtN0";
+            "file" = "ballistix-1.21.8-1.3.0.jar";
+            "hash" = "sha512-R2/BtSwSQtPuY66zkTMCNT+8/e5ZjhlLwOxZfYvDFmFQEsNtRkZBDPLv2zfYcw4D8FORKTXT+/I1r/IvxAQWlg==";
+        };
+        _KsbKrsna = {
+            "id" = "KsbKrsna";
+            "file" = "ballistix-1.21.11-1.3.0.jar";
+            "hash" = "sha512-/v1TDMuGsFskP6JAFm6lBIc74ju55jPWHfkQFeICLp26JWE0ISdEtOwfwCsNQS3KJX2DBlnIkPMq6pTycEy/gQ==";
+        };
     in {
         "ufszGaz5" = _ufszGaz5;
         "5C6nfUhv" = _5C6nfUhv;
@@ -596,6 +611,9 @@ let
         "z3ygpA8i" = _z3ygpA8i;
         "fhJCBC21" = _fhJCBC21;
         "tbYYDHQS" = _tbYYDHQS;
+        "kQzGID77" = _kQzGID77;
+        "9QDPrtN0" = _9QDPrtN0;
+        "KsbKrsna" = _KsbKrsna;
         "forge-1.16.5" = _sxaP4A47;
         "forge-1.17.1" = _5C6nfUhv;
         "forge-1.18.2" = _VeXINo7d;
@@ -604,6 +622,9 @@ let
         "neoforge-1.20.1" = _fhJCBC21;
         "neoforge-1.21.1" = _z3ygpA8i;
         "neoforge-1.21.4" = _tbYYDHQS;
+        "neoforge-1.21.5" = _kQzGID77;
+        "neoforge-1.21.8" = _9QDPrtN0;
+        "neoforge-1.21.11" = _KsbKrsna;
         "pkg-1.16.5-0.3.0-0" = _ufszGaz5;
         "pkg-1.17.1-0.3.1-0" = _5C6nfUhv;
         "pkg-1.18.2-0.5.3-3" = _AtWuk12X;
@@ -702,7 +723,10 @@ let
         "pkg-1.21.1-1.3.0" = _z3ygpA8i;
         "pkg-1.20.1-1.3.0" = _fhJCBC21;
         "pkg-1.21.4-1.3.0" = _tbYYDHQS;
-        "default" = _tbYYDHQS;
+        "pkg-1.21.5-1.3.0" = _kQzGID77;
+        "pkg-1.21.8-1.3.0" = _9QDPrtN0;
+        "pkg-1.21.11-1.3.0" = _KsbKrsna;
+        "default" = _KsbKrsna;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ballistix";

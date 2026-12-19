@@ -251,6 +251,16 @@ let
             "file" = "sodium_options_api-2.0.0+26.4-neoforge.jar";
             "hash" = "sha512-NZ8y1L5Vsc+bEBiuAoQ3w6QsPz7x5aLvW/CeTG5BR9qHmiRtyq9vHicbJ6lN0J4YZOZIvJQYAqjdvUyawbaxcA==";
         };
+        _cu8mo7w6 = {
+            "id" = "cu8mo7w6";
+            "file" = "sodium_options_api-2.0.1+26.4.1-neoforge.jar";
+            "hash" = "sha512-sjw/GkM6Dph8kx7ullpGAo+8nmvbSVcuTr+qWuaYbUn82Qd3bUDK9yUWPQf0E17WKEiwHRlBI+8kZ9z1MlhK5A==";
+        };
+        _RmPGTLMG = {
+            "id" = "RmPGTLMG";
+            "file" = "sodium_options_api-2.0.1+26.4.1-fabric.jar";
+            "hash" = "sha512-Qk+SIsnzfT729QoPXh+98ql1SmKST+5St+48vO4WjrnDneHIlMRwCsmtJDREfgZYjQgh0yBO/HURT0610m7KCw==";
+        };
     in {
         "3QRpcmup" = _3QRpcmup;
         "newXPTAb" = _newXPTAb;
@@ -302,6 +312,8 @@ let
         "TGgNEbWd" = _TGgNEbWd;
         "mkvdFezG" = _mkvdFezG;
         "aV168msh" = _aV168msh;
+        "cu8mo7w6" = _cu8mo7w6;
+        "RmPGTLMG" = _RmPGTLMG;
         "forge-1.20" = _d0EFLitO;
         "forge-1.20.1" = _mkvdFezG;
         "fabric-1.20" = _nww69hqs;
@@ -311,11 +323,13 @@ let
         "fabric-1.21.5" = _jF76bc57;
         "fabric-26.1.2" = _okxetYG4;
         "fabric-26.4" = _TGgNEbWd;
+        "fabric-26.4.1" = _RmPGTLMG;
         "neoforge-1.21.1" = _EAPDyOJZ;
         "neoforge-1.21.4" = _iHnIE3TX;
         "neoforge-1.21.5" = _Lx38JA4J;
         "neoforge-26.1.2" = _9NunHhNP;
         "neoforge-26.4" = _aV168msh;
+        "neoforge-26.4.1" = _cu8mo7w6;
         "pkg-1.0.0" = _iKsckq2S;
         "pkg-1.0.2" = _3G9Nkvuw;
         "pkg-1.0.3" = _UH3P7wPo;
@@ -345,7 +359,9 @@ let
         "pkg-2.0.0+26.4-fabric" = _TGgNEbWd;
         "pkg-2.0.0+1.20.1-forge" = _mkvdFezG;
         "pkg-2.0.0+26.4-neoforge" = _aV168msh;
-        "default" = _aV168msh;
+        "pkg-2.0.1+26.4.1-neoforge" = _cu8mo7w6;
+        "pkg-2.0.1+26.4.1-fabric" = _RmPGTLMG;
+        "default" = _RmPGTLMG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sodium-options-api";

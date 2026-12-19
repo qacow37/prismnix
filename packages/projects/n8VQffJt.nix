@@ -301,6 +301,26 @@ let
             "file" = "contentified-11.0.2.jar";
             "hash" = "sha512-6rhDYPNE7nqmQ1oGVy8a/bSpzUXV2MD6OPIBt91B28vgt5ADxbtDAQ/RQ9KkOt27q3/gUt28qI3fYuMgNUbP9w==";
         };
+        _8iqtIA1Y = {
+            "id" = "8iqtIA1Y";
+            "file" = "contentified-11.0.3.jar";
+            "hash" = "sha512-Nc+9/2XnV+faQXdYpex0UIbmQsAW1MhKJ2wtmLG2kLFxfUBGS6OBMuZ5VNQ/Bk+Hoj+6P8e77ZjwIPhGdfiUYQ==";
+        };
+        _EmJ65mJc = {
+            "id" = "EmJ65mJc";
+            "file" = "contentified-11.0.4.jar";
+            "hash" = "sha512-j6p7SrAm//4P1y7VfcsDmXJsx0qnwAqSFFrHeR8wQGgIPbIiSb+h8BTJ0URnW/aOi0phv0CfhyBof0PRt9+Ahw==";
+        };
+        _2NJdv1j5 = {
+            "id" = "2NJdv1j5";
+            "file" = "contentified-11.0.5.jar";
+            "hash" = "sha512-s40p6sC0Wr1Qi7CLsIlcTt9X498bsXWZXRJpyb9kpcP/37Nw/nXrg0JKfN9A+4wH0OGTAk1kkF5zvT8jvxcDlg==";
+        };
+        _ziIW4QUS = {
+            "id" = "ziIW4QUS";
+            "file" = "contentified-11.0.6.jar";
+            "hash" = "sha512-88qMalMS+ejBYbWLALIL5EZsM2K2ICfp8fP8V1d5hwFQKTqq/H/bCbLE+/WL5pON96Bc9tVosI7+QX0UfvG36g==";
+        };
     in {
         "Rbfsrfq5" = _Rbfsrfq5;
         "HzD5p7AV" = _HzD5p7AV;
@@ -362,6 +382,10 @@ let
         "TfBFgoHg" = _TfBFgoHg;
         "TqcfnoXl" = _TqcfnoXl;
         "kpU6Rq9j" = _kpU6Rq9j;
+        "8iqtIA1Y" = _8iqtIA1Y;
+        "EmJ65mJc" = _EmJ65mJc;
+        "2NJdv1j5" = _2NJdv1j5;
+        "ziIW4QUS" = _ziIW4QUS;
         "fabric-1.21.5" = _GjeIwIBj;
         "fabric-1.21.6" = _RYi8tQFg;
         "fabric-1.21.7" = _RYi8tQFg;
@@ -374,7 +398,8 @@ let
         "fabric-26.1.2" = _JnWqeFmG;
         "fabric-26.2" = _nGfy9ceF;
         "fabric-26.3" = _bdc0h1R7;
-        "fabric-26.4" = _kpU6Rq9j;
+        "fabric-26.4" = _ziIW4QUS;
+        "fabric-26.4.1" = _ziIW4QUS;
         "pkg-1.0.0" = _Rbfsrfq5;
         "pkg-1.1.0" = _HzD5p7AV;
         "pkg-1.2.0" = _UfIMEDPb;
@@ -435,7 +460,11 @@ let
         "pkg-11.0.0" = _TfBFgoHg;
         "pkg-11.0.1" = _TqcfnoXl;
         "pkg-11.0.2" = _kpU6Rq9j;
-        "default" = _kpU6Rq9j;
+        "pkg-11.0.3" = _8iqtIA1Y;
+        "pkg-11.0.4" = _EmJ65mJc;
+        "pkg-11.0.5" = _2NJdv1j5;
+        "pkg-11.0.6" = _ziIW4QUS;
+        "default" = _ziIW4QUS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "contentified";

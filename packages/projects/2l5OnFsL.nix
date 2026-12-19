@@ -46,6 +46,16 @@ let
             "file" = "createloveandwar-1.3.10-1.21.1.jar";
             "hash" = "sha512-Y6zkTAfuormEyjrk9zpvPCjDpI+zDZx6jx2ucA33r7g0OZZR1CNL2uPTy3WLYszKMqP0Rhow93GKL4QOC9UJTQ==";
         };
+        _SHMUMSZH = {
+            "id" = "SHMUMSZH";
+            "file" = "createloveandwar-1.3.11-1.21.1.jar";
+            "hash" = "sha512-mireM5/sSoWkzs9dTcWlawpFjcWyJXxwwW8caWQpB7OivXNPW3zLStzJxSlequOFIy3rzcUFQlGU+RwtbeRiSQ==";
+        };
+        _H3aDYWzi = {
+            "id" = "H3aDYWzi";
+            "file" = "createloveandwar-1.3.13-1.21.1.jar";
+            "hash" = "sha512-1oTzcLmqzgXMLMTwi5B5WYwAsO7jEOkYNRQ8G/6GGPyBpF3gHclsh0o/gWvjSUbCtdFp+69nj4dHrJ476y5vqQ==";
+        };
     in {
         "lPa6rkYW" = _lPa6rkYW;
         "P5UAZT1v" = _P5UAZT1v;
@@ -56,7 +66,9 @@ let
         "8q5BVtLQ" = _8q5BVtLQ;
         "iMPqZOtK" = _iMPqZOtK;
         "zBYoBfkE" = _zBYoBfkE;
-        "neoforge-1.21.1" = _zBYoBfkE;
+        "SHMUMSZH" = _SHMUMSZH;
+        "H3aDYWzi" = _H3aDYWzi;
+        "neoforge-1.21.1" = _H3aDYWzi;
         "pkg-1.0.0-alpha" = _lPa6rkYW;
         "pkg-1.0.8-alpha" = _P5UAZT1v;
         "pkg-1.0.9-beta" = _DYxeebsd;
@@ -66,7 +78,9 @@ let
         "pkg-1.3.5" = _8q5BVtLQ;
         "pkg-1.3.9" = _iMPqZOtK;
         "pkg-1.3.10" = _zBYoBfkE;
-        "default" = _zBYoBfkE;
+        "pkg-1.3.11" = _SHMUMSZH;
+        "pkg-1.3.13" = _H3aDYWzi;
+        "default" = _H3aDYWzi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-love-war-neoforge";

@@ -101,6 +101,26 @@ let
             "file" = "ec_ad-fabric-1.21.1-1.0.9.jar";
             "hash" = "sha512-ahUONgmB+TxTsNktbBUB0Q9RCdIkfCcs4JumMpJZ+GOyINTB7EYOzWl7jcXSX67O82izcVtimSRusaj4ji9pYA==";
         };
+        _WuIjLGxK = {
+            "id" = "WuIjLGxK";
+            "file" = "ec_ad-forge-1.20.1-1.0.9.jar";
+            "hash" = "sha512-iQ/KrOc8be1hk4cBo8aatwshxtalddQ9nETmCLq4QOPBv2Fhh9F0Hjs0rxWfGWPTwUOjZov9hwxmtq1wPDTaGQ==";
+        };
+        _ERCxIeam = {
+            "id" = "ERCxIeam";
+            "file" = "ec_ad-fabric-1.20.1-1.0.9.jar";
+            "hash" = "sha512-/1sv1oDZ62/xz4HGxByNKlOUvCg4vvji5xDGazbvGjMnU5TAxDov/iucBB67GP2wpUp7bfBq1PY5aa38b/fEKQ==";
+        };
+        _KRv9a1y2 = {
+            "id" = "KRv9a1y2";
+            "file" = "ec_ad-neoforge-1.21.1-1.0.10.jar";
+            "hash" = "sha512-875j8LQIz2mbJ92Zp0wRdVZ8t6vwm/QwSNNRnEQjYB9hsTGWAoqhF6aQy06GWVX0ru05msvSLWMuihAh5VU0Eg==";
+        };
+        _chdJJJVe = {
+            "id" = "chdJJJVe";
+            "file" = "ec_ad-fabric-1.21.1-1.0.10.jar";
+            "hash" = "sha512-VDIFxPHsmAC1lZYbORfJ/Q9mCEaaJpjT5c26GsZuMHgb6ZOsljNHURBarRXeDBqnbFlJCtd9p+0X140054Owjg==";
+        };
     in {
         "pR93LzYl" = _pR93LzYl;
         "Z1vwvcOv" = _Z1vwvcOv;
@@ -122,10 +142,14 @@ let
         "HAvmYmJD" = _HAvmYmJD;
         "H9Vsbz68" = _H9Vsbz68;
         "4WGdsQYo" = _4WGdsQYo;
-        "fabric-1.20.1" = _HAvmYmJD;
-        "fabric-1.21.1" = _4WGdsQYo;
-        "forge-1.20.1" = _67l77nqN;
-        "neoforge-1.21.1" = _H9Vsbz68;
+        "WuIjLGxK" = _WuIjLGxK;
+        "ERCxIeam" = _ERCxIeam;
+        "KRv9a1y2" = _KRv9a1y2;
+        "chdJJJVe" = _chdJJJVe;
+        "fabric-1.20.1" = _ERCxIeam;
+        "fabric-1.21.1" = _chdJJJVe;
+        "forge-1.20.1" = _WuIjLGxK;
+        "neoforge-1.21.1" = _KRv9a1y2;
         "pkg-1.0.2" = _Z1vwvcOv;
         "pkg-1.0.3" = _5oXw5S6t;
         "pkg-1.0.4" = _stGi5B1T;
@@ -133,8 +157,9 @@ let
         "pkg-1.0.6" = _89b8tSoe;
         "pkg-1.0.7" = _FP0fRFIF;
         "pkg-1.0.8" = _HAvmYmJD;
-        "pkg-1.0.9" = _4WGdsQYo;
-        "default" = _4WGdsQYo;
+        "pkg-1.0.9" = _ERCxIeam;
+        "pkg-1.0.10" = _chdJJJVe;
+        "default" = _chdJJJVe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "archies-dinosaurs";

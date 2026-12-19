@@ -51,6 +51,16 @@ let
             "file" = "armorplus-1.21.1-23.1.0-neo.jar";
             "hash" = "sha512-57yVKgznW/8tIROQTIDrhgXlinhzZFZBzHxxihP4kRBZdwP+Eo1XKPnaEs++SNOOgikwvCRxfPy62qeqfDkzcQ==";
         };
+        _PDSCSACP = {
+            "id" = "PDSCSACP";
+            "file" = "armorplus-1.21.1-23.1.1-neo.jar";
+            "hash" = "sha512-oirsILKIhHl8hQpSrYhMWZSgnUK2jaazc5ddUzXX/Y62fmf/7kS8vmoVdm/mY+4JK8GTNRTSuC/r1m+9H125Ug==";
+        };
+        _leBNnF8x = {
+            "id" = "leBNnF8x";
+            "file" = "armorplus-26.1.2-23.1.1-neo.jar";
+            "hash" = "sha512-DLLgX5VNbNsnhHze7TSKTwLDHKOAKW3OMZYsRaj//HgIbJuA4mVmjxqE38tgYyBLLwciv15k9ul0RO+VgaA/7A==";
+        };
     in {
         "jKc8WCL4" = _jKc8WCL4;
         "QAnoIC5r" = _QAnoIC5r;
@@ -62,11 +72,13 @@ let
         "KJwI4NXz" = _KJwI4NXz;
         "7KzXsvZe" = _7KzXsvZe;
         "3HPyAUBo" = _3HPyAUBo;
+        "PDSCSACP" = _PDSCSACP;
+        "leBNnF8x" = _leBNnF8x;
         "forge-1.16.5" = _QAnoIC5r;
         "forge-1.18.2" = _luH0kOcp;
         "forge-1.19.2" = _RBc8l8lz;
-        "neoforge-26.1.2" = _7KzXsvZe;
-        "neoforge-1.21.1" = _3HPyAUBo;
+        "neoforge-26.1.2" = _leBNnF8x;
+        "neoforge-1.21.1" = _PDSCSACP;
         "pkg-1.16.5-16.7.0" = _jKc8WCL4;
         "pkg-1.16.5-16.8.1" = _QAnoIC5r;
         "pkg-1.18.2-18.2.0" = _luH0kOcp;
@@ -77,7 +89,9 @@ let
         "pkg-1.21.1-23.0.1" = _KJwI4NXz;
         "pkg-26.1.2-23.1.0" = _7KzXsvZe;
         "pkg-1.21.1-23.1.0" = _3HPyAUBo;
-        "default" = _3HPyAUBo;
+        "pkg-1.21.1-23.1.1" = _PDSCSACP;
+        "pkg-26.1.2-23.1.1" = _leBNnF8x;
+        "default" = _leBNnF8x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armorplus";

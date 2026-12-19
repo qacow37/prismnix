@@ -126,6 +126,11 @@ let
             "file" = "moss-ruins-1.3.jar";
             "hash" = "sha512-rn5/Whzhm7zJ0jJaKZhGy6T2voOFqb0DqVwnESbh0Mu/ThqdVkRe/sPBVbhmKgD9H5zMzz70Y1VWlBzgkn2IBw==";
         };
+        _CbNdpJu8 = {
+            "id" = "CbNdpJu8";
+            "file" = "moss-ruins-1.3.jar";
+            "hash" = "sha512-XZgmEJSBF5yXPQdD6516cV613W4a2ibYs9FV8eBMjKfDAYJrrON37ACOmeF84rW9VJoHBGTZhZkJppfu06bK2g==";
+        };
     in {
         "uHOa3woL" = _uHOa3woL;
         "CisHrjDG" = _CisHrjDG;
@@ -152,6 +157,7 @@ let
         "8bbN4Siy" = _8bbN4Siy;
         "Vgikl8bV" = _Vgikl8bV;
         "AAlInXCN" = _AAlInXCN;
+        "CbNdpJu8" = _CbNdpJu8;
         "datapack-1.18.2" = _CisHrjDG;
         "datapack-1.19" = _CisHrjDG;
         "datapack-1.19.1" = _CisHrjDG;
@@ -203,8 +209,9 @@ let
         "fabric-26.1.1" = _Qr4xsPU0;
         "fabric-26.1.2" = _Qr4xsPU0;
         "fabric-26.2" = _Qr4xsPU0;
-        "fabric-26.3" = _AAlInXCN;
-        "fabric-26.4" = _AAlInXCN;
+        "fabric-26.3" = _CbNdpJu8;
+        "fabric-26.4" = _CbNdpJu8;
+        "fabric-26.4.1" = _CbNdpJu8;
         "forge-1.18.2" = _uVLmmln6;
         "forge-1.19" = _uVLmmln6;
         "forge-1.19.1" = _uVLmmln6;
@@ -230,8 +237,9 @@ let
         "forge-26.1.1" = _Qr4xsPU0;
         "forge-26.1.2" = _Qr4xsPU0;
         "forge-26.2" = _Qr4xsPU0;
-        "forge-26.3" = _AAlInXCN;
-        "forge-26.4" = _AAlInXCN;
+        "forge-26.3" = _CbNdpJu8;
+        "forge-26.4" = _CbNdpJu8;
+        "forge-26.4.1" = _CbNdpJu8;
         "quilt-1.18.2" = _uVLmmln6;
         "quilt-1.19" = _uVLmmln6;
         "quilt-1.19.1" = _uVLmmln6;
@@ -257,8 +265,9 @@ let
         "quilt-26.1.1" = _Qr4xsPU0;
         "quilt-26.1.2" = _Qr4xsPU0;
         "quilt-26.2" = _Qr4xsPU0;
-        "quilt-26.3" = _AAlInXCN;
-        "quilt-26.4" = _AAlInXCN;
+        "quilt-26.3" = _CbNdpJu8;
+        "quilt-26.4" = _CbNdpJu8;
+        "quilt-26.4.1" = _CbNdpJu8;
         "neoforge-1.21" = _Qr4xsPU0;
         "neoforge-1.21.1" = _Qr4xsPU0;
         "neoforge-1.21.2" = _Qr4xsPU0;
@@ -275,15 +284,16 @@ let
         "neoforge-26.1.1" = _Qr4xsPU0;
         "neoforge-26.1.2" = _Qr4xsPU0;
         "neoforge-26.2" = _Qr4xsPU0;
-        "neoforge-26.3" = _AAlInXCN;
-        "neoforge-26.4" = _AAlInXCN;
+        "neoforge-26.3" = _CbNdpJu8;
+        "neoforge-26.4" = _CbNdpJu8;
+        "neoforge-26.4.1" = _CbNdpJu8;
         "pkg-1" = _CisHrjDG;
         "pkg-1+mod" = _uVLmmln6;
         "pkg-1.23" = _Mn91VbCE;
         "pkg-1.23+mod" = _V4CnxotN;
         "pkg-1.3" = _cr8Wwx8z;
-        "pkg-1.3+mod" = _AAlInXCN;
-        "default" = _AAlInXCN;
+        "pkg-1.3+mod" = _CbNdpJu8;
+        "default" = _CbNdpJu8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moss-ruins";

@@ -151,6 +151,11 @@ let
             "file" = "vampirism_integrations-1.20.1-1.9.0-beta.1.jar";
             "hash" = "sha512-Cn4cVXq9Md3YV/9iLNrEnhHeIvMtYciqkCuQZjk1+tinSrDaMm2GkT6INSjM/PVJbdr74hqPXil3mb99tOcIJg==";
         };
+        _k6FODDAE = {
+            "id" = "k6FODDAE";
+            "file" = "VampirismIntegrations-26.1.2-2.0.0-alpha.1.jar";
+            "hash" = "sha512-fEVb+XS3pkla0O2KbF/R/jigU8z3LjNslDzcHFFQITm92Nh6MgeH76zWg2FmyYcziE28SdSpZr1Mist53IYI/A==";
+        };
     in {
         "GUFg9m4q" = _GUFg9m4q;
         "m8vmgbIi" = _m8vmgbIi;
@@ -182,6 +187,7 @@ let
         "lUZ3VFxN" = _lUZ3VFxN;
         "ua6OU2jv" = _ua6OU2jv;
         "vcA8lABo" = _vcA8lABo;
+        "k6FODDAE" = _k6FODDAE;
         "forge-1.16.4" = _GUFg9m4q;
         "forge-1.16.5" = _hwSFmm73;
         "forge-1.12.2" = _m8vmgbIi;
@@ -190,6 +196,7 @@ let
         "forge-1.19.3" = _NL4CDKWO;
         "forge-1.20.1" = _vcA8lABo;
         "neoforge-1.21.1" = _ua6OU2jv;
+        "neoforge-26.1.2" = _k6FODDAE;
         "pkg-1.16.4-1.5.0" = _GUFg9m4q;
         "pkg-1.12.2-1.3.0" = _m8vmgbIi;
         "pkg-1.16.5-1.5.1" = _qb9aknHS;
@@ -219,7 +226,8 @@ let
         "pkg-1.21.1-1.10.0" = _lUZ3VFxN;
         "pkg-1.21.1-1.10.2" = _ua6OU2jv;
         "pkg-1.20.1-1.9.0-beta.1" = _vcA8lABo;
-        "default" = _vcA8lABo;
+        "pkg-26.1.2-2.0.0-alpha.1" = _k6FODDAE;
+        "default" = _k6FODDAE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vampirism-integrations";

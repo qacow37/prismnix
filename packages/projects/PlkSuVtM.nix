@@ -821,6 +821,11 @@ let
             "file" = "HammerLib-1.21.1-21.1.41.jar";
             "hash" = "sha512-0y+FbCd/fKWczTtRCfersu8Htl+nlNHWG/t2XDDRgEvy8UPkPD4NAvQEzLgvtxrBT6ohq4bV5SgSSXBMOS1QOA==";
         };
+        _TDrbyAcG = {
+            "id" = "TDrbyAcG";
+            "file" = "HammerLib-1.21.1-21.1.43.jar";
+            "hash" = "sha512-IJa643UkE91HZPxyp7lX+lQf+7j9ocfey+zUiW+g+QGl+YI/KzgzFNqjVAhtI0qLme3xmCfalvsbkttU3nJLfw==";
+        };
     in {
         "Lq9syePn" = _Lq9syePn;
         "nuXjQg34" = _nuXjQg34;
@@ -986,6 +991,7 @@ let
         "2ITdP4Hl" = _2ITdP4Hl;
         "n1FYWdXm" = _n1FYWdXm;
         "N5q1vsQ0" = _N5q1vsQ0;
+        "TDrbyAcG" = _TDrbyAcG;
         "forge-1.12.2" = _B9uVCQjP;
         "forge-1.13.2" = _nuXjQg34;
         "forge-1.15.2" = _FP2R07jh;
@@ -1007,7 +1013,7 @@ let
         "neoforge-1.20.5" = _DW5avg5k;
         "neoforge-1.20.6" = _SZpLghJc;
         "neoforge-1.21" = _xUFPUf7h;
-        "neoforge-1.21.1" = _N5q1vsQ0;
+        "neoforge-1.21.1" = _TDrbyAcG;
         "neoforge-1.21.4" = _jJyTCy9F;
         "pkg-2.0.6.32" = _Lq9syePn;
         "pkg-2.1.2.1" = _nuXjQg34;
@@ -1172,7 +1178,8 @@ let
         "pkg-21.1.38" = _2ITdP4Hl;
         "pkg-21.1.40" = _n1FYWdXm;
         "pkg-21.1.41" = _N5q1vsQ0;
-        "default" = _N5q1vsQ0;
+        "pkg-21.1.43" = _TDrbyAcG;
+        "default" = _TDrbyAcG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hammer-lib";

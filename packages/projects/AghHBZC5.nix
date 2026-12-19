@@ -531,6 +531,16 @@ let
             "file" = "armor_hud-neoforge-3.5.2+26.1.2.jar";
             "hash" = "sha512-oshc7q5bX+4SOeLtZ0o7V45zfgXMhajh9Tj5Mago9V76/0Kr4pd1XIRG9JYdrMmL0XDFt1MM+26A5up1aHPAtw==";
         };
+        _KEk3qvP9 = {
+            "id" = "KEk3qvP9";
+            "file" = "armor_hud-neoforge-3.5.2+26.4.1.jar";
+            "hash" = "sha512-VjrEcdxPYswWRhwmfyLLAl/ace8euYWdFjHmjtVF1Pp15s9f1YFCWaOXZlTSopGrEFcyAFyvH1/sNvoRQJ6a4Q==";
+        };
+        _s11EsIqG = {
+            "id" = "s11EsIqG";
+            "file" = "armor_hud-fabric-3.5.2+26.4.1.jar";
+            "hash" = "sha512-M6iC572Sg6846XAse6AdmS5yMmzqYmi6pR4cLqGoWLEXbt8kE9SG37TrPG3ZM5fBmcfnMKgeA1N0+29sMgPyQA==";
+        };
     in {
         "Rf59vTv1" = _Rf59vTv1;
         "euUxMtnB" = _euUxMtnB;
@@ -638,6 +648,8 @@ let
         "l4RCkadk" = _l4RCkadk;
         "ZPwfd5Vw" = _ZPwfd5Vw;
         "ReplTSqz" = _ReplTSqz;
+        "KEk3qvP9" = _KEk3qvP9;
+        "s11EsIqG" = _s11EsIqG;
         "fabric-1.21" = _MiXxKtnY;
         "fabric-1.21.1" = _nR2gQI9s;
         "fabric-1.20.6" = _DV7Pv6yz;
@@ -663,6 +675,7 @@ let
         "fabric-1.20.2" = _ijNtTc5F;
         "fabric-26.3" = _3qKc6ctd;
         "fabric-26.4" = _i2j4iU1k;
+        "fabric-26.4.1" = _s11EsIqG;
         "neoforge-26.1.1" = _l4RCkadk;
         "neoforge-26.1" = _iOOfcH0l;
         "neoforge-1.21.8" = _goCciEKn;
@@ -686,6 +699,7 @@ let
         "neoforge-1.20.4" = _GK9tTpKN;
         "neoforge-26.3" = _ZPwfd5Vw;
         "neoforge-26.4" = _jmjKQ1xS;
+        "neoforge-26.4.1" = _KEk3qvP9;
         "forge-1.20.1" = _wZNJzhzC;
         "quilt-26.1.2" = _QtXJrDo4;
         "quilt-1.21.9" = _DDXbfP8k;
@@ -712,6 +726,7 @@ let
         "quilt-1.20.2" = _ijNtTc5F;
         "quilt-26.3" = _3qKc6ctd;
         "quilt-26.4" = _i2j4iU1k;
+        "quilt-26.4.1" = _s11EsIqG;
         "pkg-1.4" = _Rf59vTv1;
         "pkg-1.7" = _euUxMtnB;
         "pkg-1.8" = _xWYBkzfT;
@@ -818,7 +833,9 @@ let
         "pkg-3.5.2+26.1.1-neoforge" = _l4RCkadk;
         "pkg-3.5.2+26.3-neoforge" = _ZPwfd5Vw;
         "pkg-3.5.2+26.1.2-neoforge" = _ReplTSqz;
-        "default" = _ReplTSqz;
+        "pkg-3.5.2+26.4.1-neoforge" = _KEk3qvP9;
+        "pkg-3.5.2+26.4.1-fabric" = _s11EsIqG;
+        "default" = _s11EsIqG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-hud";

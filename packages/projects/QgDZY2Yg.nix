@@ -61,6 +61,16 @@ let
             "file" = "modelbrowser-1.5.1.jar";
             "hash" = "sha512-L4tljN1S0mwzi14ii9upkIaPD6q3V1ilpbDQtUzgpe5g/Z4izGVNns5TlMWh/yesC7KzG0ZpXJBP7OfOCUDYig==";
         };
+        _X0CiUpFl = {
+            "id" = "X0CiUpFl";
+            "file" = "modelbrowser-1.5.2.jar";
+            "hash" = "sha512-63fqm67OKsmqZsQlkyw723IbTDQ7WyeOlhFubebK8tMzkqmqq8M9ktdxqlIltmaDdLsGflWr/6WUdJO4HzaQCQ==";
+        };
+        _ZuFKPySj = {
+            "id" = "ZuFKPySj";
+            "file" = "modelbrowser-1.5.2.jar";
+            "hash" = "sha512-LMMCLZ0CtPrlNuyKNACpxdsag6sLXsEPaTd+ucMP2xICz/oMe60T5RVCox3CGpmUb+hKzxfJE3PgKP6VNrPy9g==";
+        };
     in {
         "4QGqS8fk" = _4QGqS8fk;
         "gYtsD9OG" = _gYtsD9OG;
@@ -74,13 +84,17 @@ let
         "bV8aCOa4" = _bV8aCOa4;
         "hfn55GDh" = _hfn55GDh;
         "79fgs9Hf" = _79fgs9Hf;
+        "X0CiUpFl" = _X0CiUpFl;
+        "ZuFKPySj" = _ZuFKPySj;
         "fabric-1.21.10" = _GffsQXPi;
         "fabric-1.21.11" = _sRYtnJzb;
         "fabric-26.1" = _fLjDYoxz;
         "fabric-26.1.1" = _fLjDYoxz;
         "fabric-26.1.2" = _fLjDYoxz;
         "fabric-26.2" = _hfn55GDh;
-        "fabric-26.3" = _79fgs9Hf;
+        "fabric-26.3" = _ZuFKPySj;
+        "fabric-26.4.1" = _X0CiUpFl;
+        "fabric-26.4" = _X0CiUpFl;
         "pkg-1.0.0" = _4QGqS8fk;
         "pkg-1.0.1" = _gYtsD9OG;
         "pkg-1.2.0" = _8hK4YlEg;
@@ -93,7 +107,8 @@ let
         "pkg-1.4.1-beta" = _bV8aCOa4;
         "pkg-1.5.0" = _hfn55GDh;
         "pkg-1.5.1" = _79fgs9Hf;
-        "default" = _79fgs9Hf;
+        "pkg-1.5.2" = _ZuFKPySj;
+        "default" = _ZuFKPySj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "model-browser";

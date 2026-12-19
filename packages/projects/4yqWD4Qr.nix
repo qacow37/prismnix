@@ -91,6 +91,11 @@ let
             "file" = "3D_Flowers_1.21.4_0.1.0.zip";
             "hash" = "sha512-t1WEvHnYWuFg7YFi6YWB4bvkK463BAzAr8hB1TFZv6efwibkF51SZtRyg8ZadKlgcr9Odoj6eY3L43J+BZuV/g==";
         };
+        _9GtAHEQa = {
+            "id" = "9GtAHEQa";
+            "file" = "3D_Flowers_1.21.5-26.4.1_0.1.0.zip";
+            "hash" = "sha512-+cPUEKtibcCtovrQgFoHH8DhGQ2j0F8lkbyQ67fMdzycTzaxmSGpgHt05VrHS6yYoIQ5s0pkoBYvPR5Zn1aV/w==";
+        };
     in {
         "djjq5Jhz" = _djjq5Jhz;
         "se8DNVPp" = _se8DNVPp;
@@ -110,6 +115,7 @@ let
         "5PZwValr" = _5PZwValr;
         "HBy01uMY" = _HBy01uMY;
         "NsZmaB6d" = _NsZmaB6d;
+        "9GtAHEQa" = _9GtAHEQa;
         "minecraft-1.11" = _djjq5Jhz;
         "minecraft-1.11.1" = _djjq5Jhz;
         "minecraft-1.11.2" = _djjq5Jhz;
@@ -185,8 +191,22 @@ let
         "minecraft-1.21.2" = _HBy01uMY;
         "minecraft-1.21.3" = _HBy01uMY;
         "minecraft-1.21.4" = _NsZmaB6d;
-        "pkg-0.1.0" = _NsZmaB6d;
-        "default" = _NsZmaB6d;
+        "minecraft-1.21.5" = _9GtAHEQa;
+        "minecraft-1.21.6" = _9GtAHEQa;
+        "minecraft-1.21.7" = _9GtAHEQa;
+        "minecraft-1.21.8" = _9GtAHEQa;
+        "minecraft-1.21.9" = _9GtAHEQa;
+        "minecraft-1.21.10" = _9GtAHEQa;
+        "minecraft-1.21.11" = _9GtAHEQa;
+        "minecraft-26.1" = _9GtAHEQa;
+        "minecraft-26.1.1" = _9GtAHEQa;
+        "minecraft-26.1.2" = _9GtAHEQa;
+        "minecraft-26.2" = _9GtAHEQa;
+        "minecraft-26.3" = _9GtAHEQa;
+        "minecraft-26.4" = _9GtAHEQa;
+        "minecraft-26.4.1" = _9GtAHEQa;
+        "pkg-0.1.0" = _9GtAHEQa;
+        "default" = _9GtAHEQa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flowers-3d";

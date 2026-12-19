@@ -166,6 +166,16 @@ let
             "file" = "BambooSignEditor-neoforge-1.1.0.jar";
             "hash" = "sha512-lh+O+MyerjEjkqkiUK1FAVwknoYT1+2Wu495x43bOrGMwiGLEBs28FXGpmOLbdUf7UcHefub9cweDbapAcQQ3A==";
         };
+        _fPIFursM = {
+            "id" = "fPIFursM";
+            "file" = "BambooSignEditor-fabric-1.1.1.jar";
+            "hash" = "sha512-F+UElgpPL1d7Xf4QblO6diePTSPNEjKjRYVlel9LIbTbSl8l4QNB1MZQLwzz0WUKHhmsVorRBj7qnjoNzx/knA==";
+        };
+        _2TLGBbCe = {
+            "id" = "2TLGBbCe";
+            "file" = "BambooSignEditor-neoforge-1.1.1.jar";
+            "hash" = "sha512-e4jL8zySi8btccyBWu9UWcHvDJAFcbtbmLx3x5dvop4G669guNxa1r79t+4ivsKw8/OJBfXMBMRTg517+O6++w==";
+        };
     in {
         "RQabZ0vQ" = _RQabZ0vQ;
         "j1O4MRrc" = _j1O4MRrc;
@@ -200,6 +210,8 @@ let
         "NjvA3yWH" = _NjvA3yWH;
         "gz5PQaMS" = _gz5PQaMS;
         "U45LmMb1" = _U45LmMb1;
+        "fPIFursM" = _fPIFursM;
+        "2TLGBbCe" = _2TLGBbCe;
         "fabric-1.19" = _RQabZ0vQ;
         "fabric-1.19.1" = _RQabZ0vQ;
         "fabric-1.19.2" = _RQabZ0vQ;
@@ -229,7 +241,8 @@ let
         "fabric-26.1.2" = _TfxsUROe;
         "fabric-26.2" = _QybPvYa2;
         "fabric-26.3" = _5yuVjeSH;
-        "fabric-26.4" = _gz5PQaMS;
+        "fabric-26.4" = _fPIFursM;
+        "fabric-26.4.1" = _fPIFursM;
         "quilt-1.19.3" = _upBsprcc;
         "quilt-1.19.4" = _j18JgCB3;
         "quilt-1.20" = _5olu081J;
@@ -241,7 +254,8 @@ let
         "neoforge-26.1.2" = _rsPBKKZ8;
         "neoforge-26.2" = _AsmHVEtb;
         "neoforge-26.3" = _NjvA3yWH;
-        "neoforge-26.4" = _U45LmMb1;
+        "neoforge-26.4" = _2TLGBbCe;
+        "neoforge-26.4.1" = _2TLGBbCe;
         "pkg-1.0.0" = _j1O4MRrc;
         "pkg-1.0.1" = _upBsprcc;
         "pkg-1.0.2" = _j18JgCB3;
@@ -265,7 +279,8 @@ let
         "pkg-1.0.21" = _mWc6ST7Y;
         "pkg-1.0.22" = _NjvA3yWH;
         "pkg-1.1.0" = _U45LmMb1;
-        "default" = _U45LmMb1;
+        "pkg-1.1.1" = _2TLGBbCe;
+        "default" = _2TLGBbCe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bamboo-sign-editor";

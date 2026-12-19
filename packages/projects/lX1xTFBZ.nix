@@ -211,6 +211,16 @@ let
             "file" = "distinctpotions-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-Ul/usfbweiyOTLDu+h2YysiGrux88/V1Nuh1KDIw8d44U4s5BYOms3cPOJLpQLPfHO39u412MRccOTJ4UWYdbw==";
         };
+        _be2f8lsz = {
+            "id" = "be2f8lsz";
+            "file" = "distinctpotions-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-wpqxy37/DWV1eaUkHsc2hddw3a34OLWvnG6qUN9iuU/ko5FGDRb2EaoYkg9rZv9W9LWiQd8lDXBga4kiz4nycA==";
+        };
+        _snOg6d4K = {
+            "id" = "snOg6d4K";
+            "file" = "distinctpotions-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-uoazDrTYtnULpT4CoU85IWrPTD+rkIpRSB84Cjc4Tz0vzys209H566QWqZEMFvms2qCcG8x7wvMITI6g+u8fnQ==";
+        };
     in {
         "gnVhWfSr" = _gnVhWfSr;
         "KoX8dTl6" = _KoX8dTl6;
@@ -254,6 +264,8 @@ let
         "Euk3324W" = _Euk3324W;
         "TNXA4jTa" = _TNXA4jTa;
         "kSMkBU22" = _kSMkBU22;
+        "be2f8lsz" = _be2f8lsz;
+        "snOg6d4K" = _snOg6d4K;
         "forge-1.19.2" = _YTlnTgRQ;
         "forge-1.19.3" = _OpSW99yr;
         "forge-1.19.4" = _vqKSnmQy;
@@ -276,6 +288,7 @@ let
         "fabric-26.1.2" = _KjrxEqrB;
         "fabric-26.2" = _1saUhOqJ;
         "fabric-26.3" = _TNXA4jTa;
+        "fabric-26.4" = _be2f8lsz;
         "neoforge-1.20.4" = _iKM7gUxY;
         "neoforge-1.21.1" = _Jya0J2fp;
         "neoforge-1.21.3" = _saWrB9IS;
@@ -287,6 +300,7 @@ let
         "neoforge-26.1.2" = _A7VNtU9Q;
         "neoforge-26.2" = _Euk3324W;
         "neoforge-26.3" = _kSMkBU22;
+        "neoforge-26.4" = _snOg6d4K;
         "pkg-v4.0.0-1.19.2-Forge" = _gnVhWfSr;
         "pkg-v4.0.0-1.19.2-Fabric" = _KoX8dTl6;
         "pkg-v4.0.1-1.19.2-Fabric" = _gqzfzmDn;
@@ -325,7 +339,8 @@ let
         "pkg-26.1.0" = _KjrxEqrB;
         "pkg-26.2.0" = _Euk3324W;
         "pkg-26.3.0" = _kSMkBU22;
-        "default" = _kSMkBU22;
+        "pkg-26.4.0" = _snOg6d4K;
+        "default" = _snOg6d4K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "distinct-potions";

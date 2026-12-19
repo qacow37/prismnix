@@ -131,6 +131,26 @@ let
             "file" = "necessities-fabric-23.1.0.jar";
             "hash" = "sha512-QbBGQdyGMAsaAqOYfJfQscP+gdPH1MxErYdvilg9hl6u0qKcnq3xKOyMKuBEgYLB/6RANnsGbNHVwsTRv1qwFA==";
         };
+        _5P2MVRHC = {
+            "id" = "5P2MVRHC";
+            "file" = "necessities-fabric-9.1.0.jar";
+            "hash" = "sha512-bMEUfmLM/APP5qyB6apnEamp9JHsqV+qhVJbvIfR78YHKqQ4BgxqlhvOjJV3zMk65lLQutYXdFtlafPMjH1dzA==";
+        };
+        _2k5RJpGM = {
+            "id" = "2k5RJpGM";
+            "file" = "necessities-neoforge-9.1.0.jar";
+            "hash" = "sha512-E/9A8o6iaaTSX/9Sup+lA/R6QcqTrNvIWnAoL0G/BOjTmJo2b/mvl5vtysjE6qTzc42zlR9NT7ZDYE3Az7tq6g==";
+        };
+        _oBn41Ola = {
+            "id" = "oBn41Ola";
+            "file" = "necessities-fabric-2.0.0.jar";
+            "hash" = "sha512-i+/Z6ermeY+HSCFnnDD0yXXe4Ov9AEn98vsa5mz9BkqWAkS2cd6S/cB/UQgmbBfjqDTDIWRl5o5xtfoYtSPpFA==";
+        };
+        _yQIDdRe8 = {
+            "id" = "yQIDdRe8";
+            "file" = "necessities-forge-2.0.0.jar";
+            "hash" = "sha512-TXPS7bvEvaRD5AleZJ6TDaJpaW5sJ6jLQAXPXk+zbulm6DsS1RMsXVzmNx+zV2YkcogIQCMhXogRghEw2RVjjw==";
+        };
     in {
         "BOpXuoOn" = _BOpXuoOn;
         "B00acsLE" = _B00acsLE;
@@ -158,8 +178,12 @@ let
         "Qw3fRgEb" = _Qw3fRgEb;
         "I4hGWLlD" = _I4hGWLlD;
         "Urk1cj5u" = _Urk1cj5u;
+        "5P2MVRHC" = _5P2MVRHC;
+        "2k5RJpGM" = _2k5RJpGM;
+        "oBn41Ola" = _oBn41Ola;
+        "yQIDdRe8" = _yQIDdRe8;
         "neoforge-1.21" = _Izp6Cvth;
-        "neoforge-1.21.1" = _Izp6Cvth;
+        "neoforge-1.21.1" = _2k5RJpGM;
         "neoforge-1.21.6" = _Mig3nSNp;
         "neoforge-1.21.7" = _Mig3nSNp;
         "neoforge-1.21.8" = _Mig3nSNp;
@@ -170,7 +194,7 @@ let
         "neoforge-26.3" = _U4ZutbgQ;
         "neoforge-26.4" = _I4hGWLlD;
         "fabric-1.21" = _jEEaS0NW;
-        "fabric-1.21.1" = _jEEaS0NW;
+        "fabric-1.21.1" = _5P2MVRHC;
         "fabric-1.21.6" = _8CrD308B;
         "fabric-1.21.7" = _8CrD308B;
         "fabric-1.21.8" = _8CrD308B;
@@ -180,6 +204,8 @@ let
         "fabric-26.2" = _5dyPYZyD;
         "fabric-26.3" = _Qw3fRgEb;
         "fabric-26.4" = _Urk1cj5u;
+        "fabric-1.20.1" = _oBn41Ola;
+        "forge-1.20.1" = _yQIDdRe8;
         "pkg-0.1-1.21" = _B00acsLE;
         "pkg-0.1.1-1.21" = _LxnsMUZF;
         "pkg-0.1.2-1.21" = _dLZYDJPt;
@@ -193,7 +219,9 @@ let
         "pkg-21.1.0" = _arasfJaR;
         "pkg-22.1.0" = _Qw3fRgEb;
         "pkg-23.1.0" = _Urk1cj5u;
-        "default" = _Urk1cj5u;
+        "pkg-9.1.0" = _2k5RJpGM;
+        "pkg-2.0.0" = _yQIDdRe8;
+        "default" = _yQIDdRe8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "necessities-mod";

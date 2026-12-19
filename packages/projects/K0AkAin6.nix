@@ -2561,6 +2561,16 @@ let
             "file" = "clientsort-fabric-3.105.0-beta.2+26.4.jar";
             "hash" = "sha512-s7Hjq70A2t0S/JVaSZak1ZvXDlwHLr/S4G7wYfusSFp+4JFVpPANSxoG0yYJ4MjjSeDzWCtHYHmp296pHgJR2g==";
         };
+        _R35Jq5H3 = {
+            "id" = "R35Jq5H3";
+            "file" = "clientsort-neoforge-3.106.0+26.4.1.jar";
+            "hash" = "sha512-OAR0+KB6oCPCU/n6UACFxvLb3JJ+lT4XyRVsfF9fAyE/kwrRjdz1hJEYYIZdfd+7IDcg7CWZwum+iMVXwfDHXQ==";
+        };
+        _XNG9jjKL = {
+            "id" = "XNG9jjKL";
+            "file" = "clientsort-fabric-3.106.0+26.4.1.jar";
+            "hash" = "sha512-ugj1zd5hvsJ7HFJPi705yDhtkD1rn+5LSodfSTNFNJABpaZCNZBvu22wIrjG3vfC41D9QAy5hs/+B63bzjL5UQ==";
+        };
     in {
         "Ca9Ew9Kl" = _Ca9Ew9Kl;
         "6lbEZbhC" = _6lbEZbhC;
@@ -3074,6 +3084,8 @@ let
         "VxwLwj21" = _VxwLwj21;
         "M9NpBaTr" = _M9NpBaTr;
         "rnr0Fg31" = _rnr0Fg31;
+        "R35Jq5H3" = _R35Jq5H3;
+        "XNG9jjKL" = _XNG9jjKL;
         "fabric-1.21" = _2gcFaqQd;
         "fabric-1.20.4" = _wxFGhChe;
         "fabric-1.20.6" = _7QlOJKBQ;
@@ -3105,7 +3117,8 @@ let
         "fabric-26.3-rc-3" = _ZBIfOq2Y;
         "fabric-26.3" = _UWMryUad;
         "fabric-26.4-rc-1" = _VxwLwj21;
-        "fabric-26.4" = _rnr0Fg31;
+        "fabric-26.4" = _XNG9jjKL;
+        "fabric-26.4.1" = _XNG9jjKL;
         "quilt-1.21" = _LaH60GTz;
         "quilt-1.20.4" = _wxFGhChe;
         "quilt-1.20.6" = _7QlOJKBQ;
@@ -3130,7 +3143,8 @@ let
         "neoforge-26.1.2" = _b9MDdbZk;
         "neoforge-26.2" = _IQBGhANQ;
         "neoforge-26.3" = _OOw4C9c1;
-        "neoforge-26.4" = _M9NpBaTr;
+        "neoforge-26.4" = _R35Jq5H3;
+        "neoforge-26.4.1" = _R35Jq5H3;
         "forge-1.20" = _Uy8cSq7u;
         "forge-1.20.1" = _QPYhscAG;
         "pkg-0.1.0" = _Ca9Ew9Kl;
@@ -3387,7 +3401,8 @@ let
         "pkg-3.104.1+26.3" = _OOw4C9c1;
         "pkg-3.105.0-beta.1+26.4-rc-1" = _VxwLwj21;
         "pkg-3.105.0-beta.2+26.4" = _rnr0Fg31;
-        "default" = _rnr0Fg31;
+        "pkg-3.106.0+26.4.1" = _XNG9jjKL;
+        "default" = _XNG9jjKL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clientsort";

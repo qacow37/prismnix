@@ -51,6 +51,11 @@ let
             "file" = "sauce-1.21.1-0.0.77.jar";
             "hash" = "sha512-2RG+gebgGvZ70NSSNpVET+9BsWUgSvtNmYbCT9kfAbdaDLrYqbMOquRyoffs6bGaX6GCGa1akqnzOm+XDDUoMg==";
         };
+        _U85deyhh = {
+            "id" = "U85deyhh";
+            "file" = "sauce-1.21.1-0.0.78.jar";
+            "hash" = "sha512-ZTGqQFmhdCop5BMf/KWTSuDSZx/Qogw+/kPBxCafq7RDI8IbLQ/ScTUc7b0juIUpA87+FHccSTF89sa7c2s49Q==";
+        };
     in {
         "1XG1tqtZ" = _1XG1tqtZ;
         "IpsHKx9x" = _IpsHKx9x;
@@ -62,8 +67,9 @@ let
         "jP4IZlhb" = _jP4IZlhb;
         "h2xTdDAG" = _h2xTdDAG;
         "FUPMz0sh" = _FUPMz0sh;
-        "neoforge-1.21" = _FUPMz0sh;
-        "neoforge-1.21.1" = _FUPMz0sh;
+        "U85deyhh" = _U85deyhh;
+        "neoforge-1.21" = _U85deyhh;
+        "neoforge-1.21.1" = _U85deyhh;
         "pkg-0.0.32" = _1XG1tqtZ;
         "pkg-0.0.42" = _IpsHKx9x;
         "pkg-0.0.47" = _Xt9kUIq8;
@@ -74,7 +80,8 @@ let
         "pkg-0.0.73" = _jP4IZlhb;
         "pkg-0.0.74" = _h2xTdDAG;
         "pkg-0.0.77" = _FUPMz0sh;
-        "default" = _FUPMz0sh;
+        "pkg-0.0.78" = _U85deyhh;
+        "default" = _U85deyhh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sauce-lib";

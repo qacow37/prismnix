@@ -1351,6 +1351,11 @@ let
             "file" = "cursors_extended-neoforge-4.2.1+26.4.jar";
             "hash" = "sha512-w4/Xs0YJ71hJ8PYKuXXL1outn0InYr3zSFmyef/RRPbrEG/69p1kJxne4PuCYfNjVjldfgF0z+QEKf1Q7CIJxw==";
         };
+        _dLGp1qKP = {
+            "id" = "dLGp1qKP";
+            "file" = "cursors_extended-fabric-4.2.1+26.4-1.jar";
+            "hash" = "sha512-0YsWsVb8GjTO7LfmAu8Q7JIjjTkUWcfr1JZBWWBw153KH2XE239nbCXVMESxekPH3uQQr+3tTA82SlcWgk+wKw==";
+        };
     in {
         "gTmyoA7q" = _gTmyoA7q;
         "qn0ZA9bw" = _qn0ZA9bw;
@@ -1622,6 +1627,7 @@ let
         "IFRI66DQ" = _IFRI66DQ;
         "VAq7QTS6" = _VAq7QTS6;
         "jomA0H6x" = _jomA0H6x;
+        "dLGp1qKP" = _dLGp1qKP;
         "fabric-1.21.4" = _V26RCLnT;
         "fabric-1.21" = _Vkzd4zW0;
         "fabric-1.21.1" = _F7TTv9rc;
@@ -1662,6 +1668,8 @@ let
         "fabric-26.3-rc-3" = _XKK8MXkR;
         "fabric-26.3" = _bNlPN1hT;
         "fabric-26.4-rc-1" = _VAq7QTS6;
+        "fabric-26.4" = _dLGp1qKP;
+        "fabric-26.4.1" = _dLGp1qKP;
         "neoforge-1.21.1" = _hOGb4sKV;
         "neoforge-1.21.2" = _ipvKh77d;
         "neoforge-1.21.3" = _ipvKh77d;
@@ -1878,7 +1886,8 @@ let
         "pkg-4.2.0+26.3" = _SthnroBs;
         "pkg-4.2.1+26.3" = _IFRI66DQ;
         "pkg-4.2.1+26.4" = _jomA0H6x;
-        "default" = _jomA0H6x;
+        "pkg-4.2.1+26.4-1" = _dLGp1qKP;
+        "default" = _dLGp1qKP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecraft-cursor";

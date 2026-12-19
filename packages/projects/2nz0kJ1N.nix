@@ -1331,6 +1331,11 @@ let
             "file" = "NoExpensive-26.4-1.11.1.jar";
             "hash" = "sha512-LlaKF9/d+atPAi4piIk3DVMcV7wDPfrvUkNBfse+LKNAtZQfmEyWbFgOyyAyWd3rIUyxIFTg1mZoxFHdEWa0hg==";
         };
+        _F5iWtKFB = {
+            "id" = "F5iWtKFB";
+            "file" = "NoExpensive-26.4.1-1.11.1.jar";
+            "hash" = "sha512-sGGRBg9A/mjlKvzTqmTbdOput/cc0dPjK1eGY7ycBEd4Xe4KngQ6SnCH3oeMpWLWtUlc0aYUkwD4EZugnzVokg==";
+        };
     in {
         "y4KxzyVD" = _y4KxzyVD;
         "amTjkSEC" = _amTjkSEC;
@@ -1598,6 +1603,7 @@ let
         "MvqlcuMN" = _MvqlcuMN;
         "fKmErG98" = _fKmErG98;
         "sm2QR1UL" = _sm2QR1UL;
+        "F5iWtKFB" = _F5iWtKFB;
         "fabric-1.18" = _nnBS8iyy;
         "fabric-1.18.1" = _nnBS8iyy;
         "fabric-1.18.2" = _XvSVbI2h;
@@ -1680,6 +1686,7 @@ let
         "fabric-26.3" = _fKmErG98;
         "fabric-26.1.2" = _qo0s9xK5;
         "fabric-26.4" = _sm2QR1UL;
+        "fabric-26.4.1" = _F5iWtKFB;
         "legacy-fabric-1.12.2" = _v3Czw9aF;
         "legacy-fabric-1.11.2" = _hjEz9Apg;
         "legacy-fabric-1.10.2" = _3Vh1wXpW;
@@ -1951,7 +1958,8 @@ let
         "pkg-26.2-1.11.1" = _MvqlcuMN;
         "pkg-26.3-1.11.1" = _fKmErG98;
         "pkg-26.4-1.11.1" = _sm2QR1UL;
-        "default" = _sm2QR1UL;
+        "pkg-26.4.1-1.11.1" = _F5iWtKFB;
+        "default" = _F5iWtKFB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "noexpensive";

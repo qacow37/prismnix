@@ -181,6 +181,11 @@ let
             "file" = "noanimaltemptdelay-26.4.0-1.3.jar";
             "hash" = "sha512-saRx2SHIkJus5MFquApKxTD4rvfL6XKeFb4MN4WaB17gHzKpL60T/b/dkq3wylqq4Pl1fM3x8CS1rJB67tpk6g==";
         };
+        _JZxdLsjx = {
+            "id" = "JZxdLsjx";
+            "file" = "noanimaltemptdelay-26.4.1-1.3.jar";
+            "hash" = "sha512-qA72r3mmr7hXGKhL5RoM2bArd3E3yEkKf/fZ9MN6/bZqqKdh2sr13tAto3Bmv/W7z3RXtaImheOmLdvzh6u+fw==";
+        };
     in {
         "jqbH18Ai" = _jqbH18Ai;
         "X85yfaC2" = _X85yfaC2;
@@ -218,6 +223,7 @@ let
         "m9DHzh44" = _m9DHzh44;
         "MZ7QWYtm" = _MZ7QWYtm;
         "fNo5dw4K" = _fNo5dw4K;
+        "JZxdLsjx" = _JZxdLsjx;
         "fabric-1.19.2" = _ixwY7M1D;
         "fabric-1.20.1" = _gdsiPjte;
         "fabric-1.20.2" = _uB7VlDKy;
@@ -242,6 +248,7 @@ let
         "fabric-26.2" = _LrKmEdRy;
         "fabric-26.3" = _m9DHzh44;
         "fabric-26.4" = _fNo5dw4K;
+        "fabric-26.4.1" = _JZxdLsjx;
         "forge-1.19.2" = _ixwY7M1D;
         "forge-1.20.1" = _gdsiPjte;
         "forge-1.20.2" = _uB7VlDKy;
@@ -264,6 +271,7 @@ let
         "forge-26.2" = _LrKmEdRy;
         "forge-26.3" = _m9DHzh44;
         "forge-26.4" = _fNo5dw4K;
+        "forge-26.4.1" = _JZxdLsjx;
         "quilt-1.19.2" = _ixwY7M1D;
         "quilt-1.20.1" = _gdsiPjte;
         "quilt-1.20.2" = _uB7VlDKy;
@@ -288,6 +296,7 @@ let
         "quilt-26.2" = _LrKmEdRy;
         "quilt-26.3" = _m9DHzh44;
         "quilt-26.4" = _fNo5dw4K;
+        "quilt-26.4.1" = _JZxdLsjx;
         "neoforge-1.20.1" = _gdsiPjte;
         "neoforge-1.20.2" = _uB7VlDKy;
         "neoforge-1.20.4" = _xR67JgVy;
@@ -311,6 +320,7 @@ let
         "neoforge-26.2" = _LrKmEdRy;
         "neoforge-26.3" = _m9DHzh44;
         "neoforge-26.4" = _fNo5dw4K;
+        "neoforge-26.4.1" = _JZxdLsjx;
         "pkg-1.19.2-1.0-fabric+forge+neo" = _jqbH18Ai;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _X85yfaC2;
         "pkg-1.20.2-1.0-fabric+forge+neo" = _E4PjoKq7;
@@ -347,7 +357,8 @@ let
         "pkg-26.3.0-1.3-fabric+forge+neo" = _m9DHzh44;
         "pkg-26.1.2-1.3-fabric+forge+neo" = _MZ7QWYtm;
         "pkg-26.4.0-1.3-fabric+forge+neo" = _fNo5dw4K;
-        "default" = _fNo5dw4K;
+        "pkg-26.4.1-1.3-fabric+forge+neo" = _JZxdLsjx;
+        "default" = _JZxdLsjx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-animal-tempt-delay";

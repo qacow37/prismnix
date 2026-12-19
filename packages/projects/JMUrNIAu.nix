@@ -311,6 +311,11 @@ let
             "file" = "configurablefurnaceburntime-26.4.0-2.6.jar";
             "hash" = "sha512-lbO9MrCagLniUazdkhHnSbi6MEQNK4165Mn4+11BQ/xFsBPY2z3BZWed0OKtPIRtLFOZe87xsM/geHwuxtCJzg==";
         };
+        _anpczBfX = {
+            "id" = "anpczBfX";
+            "file" = "configurablefurnaceburntime-26.4.1-2.6.jar";
+            "hash" = "sha512-6S0QCmSZrjVY7SM4ATdREkCFh5Qz7E4CrKsJCRAbFNoLfkObiBJzXeoQ2ykyj3/C79OcRfFbL8ho30foA4wEWg==";
+        };
     in {
         "UZjNa2XL" = _UZjNa2XL;
         "wCIwG192" = _wCIwG192;
@@ -374,6 +379,7 @@ let
         "HgLQvtrY" = _HgLQvtrY;
         "p2vPvlG6" = _p2vPvlG6;
         "75UxjeM6" = _75UxjeM6;
+        "anpczBfX" = _anpczBfX;
         "fabric-1.16.5" = _qcyuhs8T;
         "fabric-1.18.2" = _FpHkyjqc;
         "fabric-1.19.2" = _sYfoiCjI;
@@ -404,6 +410,7 @@ let
         "fabric-26.2" = _sALp6ZtF;
         "fabric-26.3" = _HgLQvtrY;
         "fabric-26.4" = _75UxjeM6;
+        "fabric-26.4.1" = _anpczBfX;
         "forge-1.16.5" = _lXe4PfnN;
         "forge-1.18.2" = _FpHkyjqc;
         "forge-1.19.2" = _sYfoiCjI;
@@ -432,6 +439,7 @@ let
         "forge-26.2" = _sALp6ZtF;
         "forge-26.3" = _HgLQvtrY;
         "forge-26.4" = _75UxjeM6;
+        "forge-26.4.1" = _anpczBfX;
         "quilt-1.18.2" = _FpHkyjqc;
         "quilt-1.19.2" = _sYfoiCjI;
         "quilt-1.19.3" = _eD0X93uy;
@@ -461,6 +469,7 @@ let
         "quilt-26.2" = _sALp6ZtF;
         "quilt-26.3" = _HgLQvtrY;
         "quilt-26.4" = _75UxjeM6;
+        "quilt-26.4.1" = _anpczBfX;
         "neoforge-1.20.2" = _irNOlEuK;
         "neoforge-1.20.1" = _wMWTKq97;
         "neoforge-1.20.3" = _7tsmwYxj;
@@ -485,6 +494,7 @@ let
         "neoforge-26.2" = _sALp6ZtF;
         "neoforge-26.3" = _HgLQvtrY;
         "neoforge-26.4" = _75UxjeM6;
+        "neoforge-26.4.1" = _anpczBfX;
         "pkg-1.16.5-1.4-fabric" = _UZjNa2XL;
         "pkg-1.18.2-1.4-fabric" = _wCIwG192;
         "pkg-1.19.2-1.5-fabric" = _PtggrDDv;
@@ -547,7 +557,8 @@ let
         "pkg-26.3.0-2.6-fabric+forge+neo" = _HgLQvtrY;
         "pkg-26.1.2-2.6-fabric+forge+neo" = _p2vPvlG6;
         "pkg-26.4.0-2.6-fabric+forge+neo" = _75UxjeM6;
-        "default" = _75UxjeM6;
+        "pkg-26.4.1-2.6-fabric+forge+neo" = _anpczBfX;
+        "default" = _anpczBfX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "configurable-furnace-burn-time";

@@ -91,6 +91,16 @@ let
             "file" = "WRF 64x 16_12_2026.zip";
             "hash" = "sha512-DjLJkEvwwb6Hz5xlMnDZeK6WvtwhssDY2+Jw7v0Kqg35WECBGP1qzGHrSWb2b0/juzUm0arAy4gL8iFIlWJ0Gg==";
         };
+        _tdHx7EG9 = {
+            "id" = "tdHx7EG9";
+            "file" = "WRF 64x 17_12_2026.zip";
+            "hash" = "sha512-9EIzhZPUl8hCxdfnTKC+OaT4iS8OIinvPOkVZR1IChbVACSbWRjHDOGB9y3Oxk7bQNSCvjFUW6Fy2ZLD5AV9AQ==";
+        };
+        _xtyf1EoR = {
+            "id" = "xtyf1EoR";
+            "file" = "WRF 64x 18_12_2026.zip";
+            "hash" = "sha512-5fHRGDtW3b/X2PJws3/bF6KnMhH37wPabT/EZnAamSIlUmG6b7dQkqacyQUoxvM1/YamhGAizV6dYuyZmtVa4w==";
+        };
     in {
         "DNvQZfBp" = _DNvQZfBp;
         "tnjOJf12" = _tnjOJf12;
@@ -110,12 +120,14 @@ let
         "iZ9tTQA7" = _iZ9tTQA7;
         "aJfGlT6E" = _aJfGlT6E;
         "is2WwGce" = _is2WwGce;
-        "minecraft-1.21.11" = _is2WwGce;
-        "minecraft-26.1" = _is2WwGce;
-        "minecraft-26.1.1" = _is2WwGce;
-        "minecraft-26.1.2" = _is2WwGce;
-        "minecraft-26.2" = _is2WwGce;
-        "minecraft-26.3" = _is2WwGce;
+        "tdHx7EG9" = _tdHx7EG9;
+        "xtyf1EoR" = _xtyf1EoR;
+        "minecraft-1.21.11" = _xtyf1EoR;
+        "minecraft-26.1" = _xtyf1EoR;
+        "minecraft-26.1.1" = _xtyf1EoR;
+        "minecraft-26.1.2" = _xtyf1EoR;
+        "minecraft-26.2" = _xtyf1EoR;
+        "minecraft-26.3" = _xtyf1EoR;
         "minecraft-24w18a" = _YD6qdlJO;
         "minecraft-24w19a" = _YD6qdlJO;
         "minecraft-24w19b" = _YD6qdlJO;
@@ -144,7 +156,8 @@ let
         "minecraft-1.21.8" = _YD6qdlJO;
         "minecraft-1.21.9" = _YD6qdlJO;
         "minecraft-1.21.10" = _YD6qdlJO;
-        "minecraft-26.4" = _is2WwGce;
+        "minecraft-26.4" = _xtyf1EoR;
+        "minecraft-26.4.1" = _xtyf1EoR;
         "pkg-22.10.2026" = _DNvQZfBp;
         "pkg-23.10.2026" = _tnjOJf12;
         "pkg-24.10.2026" = _cdQngooK;
@@ -163,7 +176,9 @@ let
         "pkg-13.12.2026" = _iZ9tTQA7;
         "pkg-14.12.2026" = _aJfGlT6E;
         "pkg-16.12.2026" = _is2WwGce;
-        "default" = _is2WwGce;
+        "pkg-17.12.2026" = _tdHx7EG9;
+        "pkg-18.12.2026" = _xtyf1EoR;
+        "default" = _xtyf1EoR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wrf";

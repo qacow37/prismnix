@@ -96,6 +96,11 @@ let
             "file" = "seaworthyboats-26.4.0-2.1.jar";
             "hash" = "sha512-isq5SwWsGoUEiEEldpfjjcIew846DK/oQ8Q1Nk5sAjMOEOygXAoQjnaG8BvyOpsMQMyFtEhyWLkNAx7e6V4O3A==";
         };
+        _IiPpenxn = {
+            "id" = "IiPpenxn";
+            "file" = "seaworthyboats-26.4.1-2.1.jar";
+            "hash" = "sha512-wQOo7fLRtFbBdIZzOiYeigXfa17HIU8W/eyLAuD/yIg19pEMPFo4Iq2FmPAfYjUTXpLsnSiVeSdIT+S0uTQZuA==";
+        };
     in {
         "FOQr380C" = _FOQr380C;
         "M6BYvAvV" = _M6BYvAvV;
@@ -116,6 +121,7 @@ let
         "xyjfVVeD" = _xyjfVVeD;
         "tbUzGrP3" = _tbUzGrP3;
         "lfE7ziZi" = _lfE7ziZi;
+        "IiPpenxn" = _IiPpenxn;
         "fabric-1.20.1" = _bJEPOi71;
         "fabric-1.21" = _tALMU0eA;
         "fabric-1.21.1" = _tALMU0eA;
@@ -123,6 +129,7 @@ let
         "fabric-26.3" = _tbUzGrP3;
         "fabric-26.1.2" = _xyjfVVeD;
         "fabric-26.4" = _lfE7ziZi;
+        "fabric-26.4.1" = _IiPpenxn;
         "forge-1.20.1" = _bJEPOi71;
         "forge-1.21" = _tALMU0eA;
         "forge-1.21.1" = _tALMU0eA;
@@ -130,6 +137,7 @@ let
         "forge-26.3" = _tbUzGrP3;
         "forge-26.1.2" = _xyjfVVeD;
         "forge-26.4" = _lfE7ziZi;
+        "forge-26.4.1" = _IiPpenxn;
         "neoforge-1.20.1" = _bJEPOi71;
         "neoforge-1.21" = _tALMU0eA;
         "neoforge-1.21.1" = _tALMU0eA;
@@ -137,6 +145,7 @@ let
         "neoforge-26.3" = _tbUzGrP3;
         "neoforge-26.1.2" = _xyjfVVeD;
         "neoforge-26.4" = _lfE7ziZi;
+        "neoforge-26.4.1" = _IiPpenxn;
         "quilt-1.20.1" = _bJEPOi71;
         "quilt-1.21" = _tALMU0eA;
         "quilt-1.21.1" = _tALMU0eA;
@@ -144,6 +153,7 @@ let
         "quilt-26.3" = _tbUzGrP3;
         "quilt-26.1.2" = _xyjfVVeD;
         "quilt-26.4" = _lfE7ziZi;
+        "quilt-26.4.1" = _IiPpenxn;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _FOQr380C;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _M6BYvAvV;
         "pkg-26.2.0-1.0-fabric+forge+neo" = _itVONbpc;
@@ -163,7 +173,8 @@ let
         "pkg-26.1.2-2.1-fabric+forge+neo" = _xyjfVVeD;
         "pkg-26.3.0-2.1-fabric+forge+neo" = _tbUzGrP3;
         "pkg-26.4.0-2.1-fabric+forge+neo" = _lfE7ziZi;
-        "default" = _lfE7ziZi;
+        "pkg-26.4.1-2.1-fabric+forge+neo" = _IiPpenxn;
+        "default" = _IiPpenxn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seaworthy-boats";

@@ -1281,6 +1281,11 @@ let
             "file" = "FallingTree-26.4-25.jar";
             "hash" = "sha512-j2Rv4LPI0OduYOluNePmOPtiGQ8uIAMGczFV8zWXQR4c4uqK1t0/3xoWi9ODD0RjLqlYZNLm5ssh4v2iec2GrA==";
         };
+        _8YOlhIMx = {
+            "id" = "8YOlhIMx";
+            "file" = "FallingTree-26.4.1-25.jar";
+            "hash" = "sha512-1Wk6lYsEmDN4QOCknjBIdMa3g3Z5fO0u+7KAT2HSSWYYDWC5h5Liaebv1Ukq5tN+QluUD2rXtlnLzaXqO5sdmA==";
+        };
     in {
         "ClS5aGDu" = _ClS5aGDu;
         "by7f3jqu" = _by7f3jqu;
@@ -1538,6 +1543,7 @@ let
         "8f8067Sq" = _8f8067Sq;
         "ew03LviA" = _ew03LviA;
         "H1fmWfMa" = _H1fmWfMa;
+        "8YOlhIMx" = _8YOlhIMx;
         "fabric-1.16.5" = _rK4GkUX6;
         "fabric-1.17" = _nDc9P6UR;
         "fabric-1.17.1" = _59SG26Fv;
@@ -1588,6 +1594,7 @@ let
         "fabric-26.2" = _6wMhF5Oq;
         "fabric-26.3" = _8f8067Sq;
         "fabric-26.4" = _H1fmWfMa;
+        "fabric-26.4.1" = _8YOlhIMx;
         "forge-1.16.5" = _rK4GkUX6;
         "forge-1.17.1" = _59SG26Fv;
         "forge-1.18" = _jHljfMeN;
@@ -1621,6 +1628,7 @@ let
         "forge-26.2" = _6wMhF5Oq;
         "forge-26.3" = _8f8067Sq;
         "forge-26.4" = _H1fmWfMa;
+        "forge-26.4.1" = _8YOlhIMx;
         "neoforge-1.20.6" = _9d55G3Q0;
         "neoforge-1.21" = _HQ8q2wyQ;
         "neoforge-1.21.1" = _wxGXaJMA;
@@ -1640,6 +1648,7 @@ let
         "neoforge-26.2" = _6wMhF5Oq;
         "neoforge-26.3" = _8f8067Sq;
         "neoforge-26.4" = _H1fmWfMa;
+        "neoforge-26.4.1" = _8YOlhIMx;
         "pkg-1.16.5-2.10.0-Fabric" = _ClS5aGDu;
         "pkg-1.16.5-2.10.0-Forge" = _by7f3jqu;
         "pkg-1.16.5-2.10.1-Forge" = _wYPHBZnq;
@@ -1896,7 +1905,8 @@ let
         "pkg-26.3-26.3.0.5" = _8f8067Sq;
         "pkg-26.4-26.4.0.1" = _ew03LviA;
         "pkg-26.4-26.4.0.2" = _H1fmWfMa;
-        "default" = _H1fmWfMa;
+        "pkg-26.4.1-26.4.1.1" = _8YOlhIMx;
+        "default" = _8YOlhIMx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fallingtree";

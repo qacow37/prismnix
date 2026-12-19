@@ -356,6 +356,11 @@ let
             "file" = "dismountentity-26.4.0-3.9.jar";
             "hash" = "sha512-Yy7d0wzbOuuN1v13HEkIyPGo0PmZWURs+leevQjCTiwKH84A6X/Kolc3noZZhgCPRFRJ504zeRRsqOQpyNQFWQ==";
         };
+        _Dkdo4Nix = {
+            "id" = "Dkdo4Nix";
+            "file" = "dismountentity-26.4.1-3.9.jar";
+            "hash" = "sha512-aGK/9N3XV2MLJDd4e5aIwdpZllehvqjRvfppOCNR96x6Q4ax7nbdA6kDDj/Qw0KqpiHGbvcJtzONdfLUxunYmg==";
+        };
     in {
         "zLTirM9z" = _zLTirM9z;
         "tQ468AmM" = _tQ468AmM;
@@ -428,6 +433,7 @@ let
         "7XobYDUR" = _7XobYDUR;
         "hQzCHy2e" = _hQzCHy2e;
         "fpuo8moF" = _fpuo8moF;
+        "Dkdo4Nix" = _Dkdo4Nix;
         "fabric-1.16.5" = _mPV1LSrH;
         "fabric-1.18.2" = _EpjQgMkL;
         "fabric-1.19.2" = _osu0fWd1;
@@ -458,6 +464,7 @@ let
         "fabric-26.2" = _lD4idqdE;
         "fabric-26.3" = _hQzCHy2e;
         "fabric-26.4" = _fpuo8moF;
+        "fabric-26.4.1" = _Dkdo4Nix;
         "forge-1.16.5" = _jl4qWxY5;
         "forge-1.18.2" = _EpjQgMkL;
         "forge-1.19.2" = _osu0fWd1;
@@ -486,6 +493,7 @@ let
         "forge-26.2" = _lD4idqdE;
         "forge-26.3" = _hQzCHy2e;
         "forge-26.4" = _fpuo8moF;
+        "forge-26.4.1" = _Dkdo4Nix;
         "quilt-1.18.2" = _EpjQgMkL;
         "quilt-1.19.2" = _osu0fWd1;
         "quilt-1.19.3" = _okc4YaJq;
@@ -515,6 +523,7 @@ let
         "quilt-26.2" = _lD4idqdE;
         "quilt-26.3" = _hQzCHy2e;
         "quilt-26.4" = _fpuo8moF;
+        "quilt-26.4.1" = _Dkdo4Nix;
         "neoforge-1.20.2" = _RNXZIVhg;
         "neoforge-1.20.1" = _OHga0wJ8;
         "neoforge-1.20.3" = _LHO8hOhH;
@@ -539,6 +548,7 @@ let
         "neoforge-26.2" = _lD4idqdE;
         "neoforge-26.3" = _hQzCHy2e;
         "neoforge-26.4" = _fpuo8moF;
+        "neoforge-26.4.1" = _Dkdo4Nix;
         "pkg-1.16.5-1.9-fabric" = _zLTirM9z;
         "pkg-1.18.2-1.9-fabric" = _tQ468AmM;
         "pkg-1.19.2-2.0-fabric" = _cr9nNE1E;
@@ -610,7 +620,8 @@ let
         "pkg-26.1.2-3.9-fabric+forge+neo" = _7XobYDUR;
         "pkg-26.3.0-3.9-fabric+forge+neo" = _hQzCHy2e;
         "pkg-26.4.0-3.9-fabric+forge+neo" = _fpuo8moF;
-        "default" = _fpuo8moF;
+        "pkg-26.4.1-3.9-fabric+forge+neo" = _Dkdo4Nix;
+        "default" = _Dkdo4Nix;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dismount-entity";

@@ -196,6 +196,11 @@ let
             "file" = "litematica-printer-26.4-3.2.3.jar";
             "hash" = "sha512-lIjdl9ZABGVTr2C4LVV1WPYTWtfjIxVsQojj0IE5sLy5ncdye9HH1E4mDyb5Aj6VPMOsBNcTvQiyi3lQVJV/nw==";
         };
+        _hTDboJIa = {
+            "id" = "hTDboJIa";
+            "file" = "litematica-printer-26.4.1-3.2.3.jar";
+            "hash" = "sha512-7Apdl3c/MyIdDHs8L1QaKuUc7/NpL1JJJ7h3iAx2w8G0nmOO3S7boBWX/YHuC0jkNsBwKWM3cI0rKfbGLCtdvg==";
+        };
     in {
         "x9MUxjhZ" = _x9MUxjhZ;
         "qtUmnZx6" = _qtUmnZx6;
@@ -236,6 +241,7 @@ let
         "puygNuXW" = _puygNuXW;
         "gnQ8CGTG" = _gnQ8CGTG;
         "vbH80yTd" = _vbH80yTd;
+        "hTDboJIa" = _hTDboJIa;
         "fabric-1.19.2" = _fvEboyZN;
         "fabric-1.17.1" = _qtUmnZx6;
         "fabric-1.18.2" = _O3vhaZM3;
@@ -267,7 +273,8 @@ let
         "fabric-26.1.2" = _clpyvKQr;
         "fabric-26.2" = _7l7ihnI0;
         "fabric-26.3" = _gnQ8CGTG;
-        "fabric-26.4" = _vbH80yTd;
+        "fabric-26.4" = _hTDboJIa;
+        "fabric-26.4.1" = _hTDboJIa;
         "pkg-2.5+1.19.2" = _x9MUxjhZ;
         "pkg-2.5+1.17.1" = _qtUmnZx6;
         "pkg-2.5+1.18.2" = _O3vhaZM3;
@@ -302,8 +309,8 @@ let
         "pkg-3.2.1+1.21.10" = _eATPpsEq;
         "pkg-3.2.1B+1.21.11" = _P4FcgXko;
         "pkg-3.2.2" = _puygNuXW;
-        "pkg-3.2.3" = _vbH80yTd;
-        "default" = _vbH80yTd;
+        "pkg-3.2.3" = _hTDboJIa;
+        "default" = _hTDboJIa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematica-printer";

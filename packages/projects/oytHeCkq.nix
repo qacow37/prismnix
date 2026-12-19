@@ -71,6 +71,46 @@ let
             "file" = "easydisenchanting-2.0.0+26.1.2-neoforge.jar";
             "hash" = "sha512-tumm+h8K14NyAMMp+sCeoBrxvF9osWecEC1b3UujCZiRLPdKLvgODXH/huUOLNAbe5nJfCcaXYjfp9yIui5ePg==";
         };
+        _d7gaFuTX = {
+            "id" = "d7gaFuTX";
+            "file" = "easydisenchanting-2.0.1+1.20.1-fabric.jar";
+            "hash" = "sha512-UC3ybp3GuuugVm1xnwsWLPdQpOGDJrwbwuXF3Qh3Bx29DNLHcksBNHuu2FohtZwnBT35o0JkeFlutgVcneo8ag==";
+        };
+        _O8379cCs = {
+            "id" = "O8379cCs";
+            "file" = "easydisenchanting-2.0.1+1.21.1-fabric.jar";
+            "hash" = "sha512-ml47xARhML36BoNmuwhnmEa56i5K+w8b4/51+W7Tzvs2ejSG+8+axCbpjviasmfUyh7/EmWy6xe3Vk3Ls/ZgXw==";
+        };
+        _Lxd0aPjm = {
+            "id" = "Lxd0aPjm";
+            "file" = "easydisenchanting-2.0.1+26.1.2-fabric.jar";
+            "hash" = "sha512-fta4ect2oF4YTWaYI0UM7gZn+CT4V8C4RbjjZru6LYFYn3z9jvXVONxnPA4qKYwPXcEAa0oElAN6MT+R95qLHQ==";
+        };
+        _8Rs9Ekmx = {
+            "id" = "8Rs9Ekmx";
+            "file" = "easydisenchanting-2.0.1+1.20.1-forge.jar";
+            "hash" = "sha512-7OBwH3eCdv+MC/1BygWnjopJI/g65DEgJjkoHT9I1BbNqSMz7IsYsCF/mEb4NqxQvbaP+Rl07x1/5UqVSlDJqQ==";
+        };
+        _Jodny8NS = {
+            "id" = "Jodny8NS";
+            "file" = "easydisenchanting-2.0.1+1.21.1-neoforge.jar";
+            "hash" = "sha512-5Z0vHKya8bkputzNLDcmAxZqDOohmDR91jEP0AZLuJCTG+rLpxe9BLhutNMzcwitgPyH7kLMfL7193uoK1p31Q==";
+        };
+        _96Z91nBt = {
+            "id" = "96Z91nBt";
+            "file" = "easydisenchanting-2.0.1+26.1.2-neoforge.jar";
+            "hash" = "sha512-aAPQXob8e+eKMT8/Xi1BUfMB4n0eWe7lDdZc1WC3nXBeU7HUOlXRjeqpFbJNFIXoJivg0NnRfeK3l/JFP+rAYg==";
+        };
+        _GbsTKOo0 = {
+            "id" = "GbsTKOo0";
+            "file" = "easydisenchanting-2.0.1+26.4.1-fabric.jar";
+            "hash" = "sha512-VifwBC5Iqp94zzKjJ/8ztuNQJvrVAdVdGDkB3uIwNlDVhSAPD2nVVo+Zziy0qGBQMCEIyIykbXT9Rgo3cGDhOg==";
+        };
+        _XDiQ0BHt = {
+            "id" = "XDiQ0BHt";
+            "file" = "easydisenchanting-2.0.1+26.4.1-neoforge.jar";
+            "hash" = "sha512-PDSQULst9PE4Ellxd9OTuZQ79lv1OneL2uOBA141RF4Z1GHQUhbK25JPz0zm2ppAEuGG+WpmaRFIbrxeIuDahw==";
+        };
     in {
         "DusvW4Bw" = _DusvW4Bw;
         "8cH3J0bX" = _8cH3J0bX;
@@ -86,18 +126,28 @@ let
         "xyxNDYRM" = _xyxNDYRM;
         "qjCFFewd" = _qjCFFewd;
         "3lju48yk" = _3lju48yk;
-        "neoforge-1.21.1" = _MeDQxbfQ;
+        "d7gaFuTX" = _d7gaFuTX;
+        "O8379cCs" = _O8379cCs;
+        "Lxd0aPjm" = _Lxd0aPjm;
+        "8Rs9Ekmx" = _8Rs9Ekmx;
+        "Jodny8NS" = _Jodny8NS;
+        "96Z91nBt" = _96Z91nBt;
+        "GbsTKOo0" = _GbsTKOo0;
+        "XDiQ0BHt" = _XDiQ0BHt;
+        "neoforge-1.21.1" = _Jodny8NS;
         "neoforge-26.4" = _eXL0kLOs;
-        "neoforge-26.1.2" = _3lju48yk;
+        "neoforge-26.1.2" = _96Z91nBt;
+        "neoforge-26.4.1" = _XDiQ0BHt;
         "forge-1.20" = _8cH3J0bX;
-        "forge-1.20.1" = _ggStwQ7X;
+        "forge-1.20.1" = _8Rs9Ekmx;
         "fabric-1.20" = _tbPH1uVk;
-        "fabric-1.20.1" = _ur9YBZ7Q;
+        "fabric-1.20.1" = _d7gaFuTX;
         "fabric-1.21.5" = _KPOo3M9z;
         "fabric-1.21.4" = _n18Z7Wqz;
-        "fabric-1.21.1" = _DM21yJVj;
+        "fabric-1.21.1" = _O8379cCs;
         "fabric-26.4" = _xyxNDYRM;
-        "fabric-26.1.2" = _qjCFFewd;
+        "fabric-26.1.2" = _Lxd0aPjm;
+        "fabric-26.4.1" = _GbsTKOo0;
         "pkg-neoforge-1.21.1-1.0.0" = _DusvW4Bw;
         "pkg-forge-1.20.1-1.0.0" = _8cH3J0bX;
         "pkg-fabric-1.20.1-1.0.0" = _tbPH1uVk;
@@ -112,7 +162,15 @@ let
         "pkg-2.0.0+26.4-fabric" = _xyxNDYRM;
         "pkg-2.0.0+26.1.2-fabric" = _qjCFFewd;
         "pkg-2.0.0+26.1.2-neoforge" = _3lju48yk;
-        "default" = _3lju48yk;
+        "pkg-2.0.1+1.20.1-fabric" = _d7gaFuTX;
+        "pkg-2.0.1+1.21.1-fabric" = _O8379cCs;
+        "pkg-2.0.1+26.1.2-fabric" = _Lxd0aPjm;
+        "pkg-2.0.1+1.20.1-forge" = _8Rs9Ekmx;
+        "pkg-2.0.1+1.21.1-neoforge" = _Jodny8NS;
+        "pkg-2.0.1+26.1.2-neoforge" = _96Z91nBt;
+        "pkg-2.0.1+26.4.1-fabric" = _GbsTKOo0;
+        "pkg-2.0.1+26.4.1-neoforge" = _XDiQ0BHt;
+        "default" = _XDiQ0BHt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-disenchanting";

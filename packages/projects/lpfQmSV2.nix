@@ -211,6 +211,16 @@ let
             "file" = "per-worlds-1.6.3-mc1.21.11-all.jar";
             "hash" = "sha512-8Jhb0hLXGqfEYzcNPFxRaybd3vHIHROs6GM2Bjyqrlt0roiFWPVPK/dZLpG7XEFyuvQ9AHBHU66BtiHCQil8+g==";
         };
+        _Jlw2wJ0g = {
+            "id" = "Jlw2wJ0g";
+            "file" = "per-worlds-1.7.0-all.jar";
+            "hash" = "sha512-oJXYBzx4dzKePM7H49lu9yJBO/RqF7VnOYoc14AO6EjxaRBKYGQBC4DpZTO+ONKXoKD02NqhSwNMn4Q9TKQqIg==";
+        };
+        _Sr5k4mMa = {
+            "id" = "Sr5k4mMa";
+            "file" = "per-worlds-1.7.1-all.jar";
+            "hash" = "sha512-TCYXs3JyQU0AMywa/qnTBV6vySXtyDKhVYXRGp+zNdXGGJMtrnO3bZQfTWAckLKxnhy34LzzRuRnO/e3FQa8MQ==";
+        };
     in {
         "WxNyZ0aA" = _WxNyZ0aA;
         "rLfUbC0c" = _rLfUbC0c;
@@ -254,6 +264,8 @@ let
         "qawnexIr" = _qawnexIr;
         "gPNfYHZh" = _gPNfYHZh;
         "XQDjPBwL" = _XQDjPBwL;
+        "Jlw2wJ0g" = _Jlw2wJ0g;
+        "Sr5k4mMa" = _Sr5k4mMa;
         "paper-1.21.4" = _aqOwUh8Q;
         "paper-1.21.5" = _OMcZ2039;
         "paper-1.21.6" = _OMcZ2039;
@@ -262,8 +274,13 @@ let
         "paper-1.21.9" = _sGM7GQxM;
         "paper-1.21.10" = _sGM7GQxM;
         "paper-1.21.11" = _XQDjPBwL;
-        "paper-26.1.2" = _gPNfYHZh;
-        "paper-26.2" = _gPNfYHZh;
+        "paper-26.1.2" = _Sr5k4mMa;
+        "paper-26.2" = _Sr5k4mMa;
+        "paper-26.4" = _Sr5k4mMa;
+        "paper-26.4.1" = _Sr5k4mMa;
+        "paper-26.1" = _Sr5k4mMa;
+        "paper-26.1.1" = _Sr5k4mMa;
+        "paper-26.3" = _Sr5k4mMa;
         "pkg-0.1.0" = _WxNyZ0aA;
         "pkg-0.2.0" = _rLfUbC0c;
         "pkg-0.2.1" = _dIm9G3fX;
@@ -306,7 +323,9 @@ let
         "pkg-1.6.2" = _qawnexIr;
         "pkg-1.6.3" = _gPNfYHZh;
         "pkg-1.6.3-mc1.21.11" = _XQDjPBwL;
-        "default" = _XQDjPBwL;
+        "pkg-1.7.0" = _Jlw2wJ0g;
+        "pkg-1.7.1" = _Sr5k4mMa;
+        "default" = _Sr5k4mMa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "perworlds";

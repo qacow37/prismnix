@@ -321,6 +321,31 @@ let
             "file" = "exotic_worlds-1.5.5+mc1.21.1.jar";
             "hash" = "sha512-Ii367g17BmkjzZDTpSsMq4934rLF/Ou2mg3LXLsN/h3o+3bLdGYk5ajWRQcFz/TVk5juil7bjZH0gU6uqWEQ5A==";
         };
+        _RNl6mDiV = {
+            "id" = "RNl6mDiV";
+            "file" = "exotic_worlds-1.6.2+mc26.4.1.jar";
+            "hash" = "sha512-q9zrCSoNthxFKQxLYm6EmXFkETI144dkAYwkwzJ4g73m34GRzdwh+Y+CMcU3yUPhFf4xVnNIXrGAQSqDeBGuVQ==";
+        };
+        _OzAfOPnY = {
+            "id" = "OzAfOPnY";
+            "file" = "exotic_worlds-1.6.2+mc26.3.jar";
+            "hash" = "sha512-sxJnC7gcrh7SAu/65CPrGfHnj+wmt9agTHtpzQqN+iDZCSul1xqCxrpkBOx3Tlc2qXTVFm47+AsMWwIleD2t4g==";
+        };
+        _K1A0fonU = {
+            "id" = "K1A0fonU";
+            "file" = "exotic_worlds-1.6.2+mc26.2.jar";
+            "hash" = "sha512-MMontDXIkQPODyC+AYmw75vQgfrUE3R/RhlMGa5KLnoutgr4LxqRKMBzUALxpdcbzdLWW6aXSTY3iuQ3AkCTBg==";
+        };
+        _ezAo0iHJ = {
+            "id" = "ezAo0iHJ";
+            "file" = "exotic_worlds-1.6.2+mc26.1.2.jar";
+            "hash" = "sha512-8H2OFCV2bNEVxr5VByQZMFahNB7mAmkNV09ZOFDvIB1eBXUk3rJus33S0j6ZiVMjHhwLzkzqhuFd3nuEYI55eQ==";
+        };
+        _XegqXT8U = {
+            "id" = "XegqXT8U";
+            "file" = "exotic_worlds-1.6.2+mc1.21.1.jar";
+            "hash" = "sha512-o1YUrZL47JA5V9ctgaSUs1d+s+PySbx/+iEzX8n/rB0kIYNVLjY2O7ljUKc6GOJ2efO2khtyHpU/95ejBzzyfA==";
+        };
     in {
         "KaolJ7QC" = _KaolJ7QC;
         "zpV8L06G" = _zpV8L06G;
@@ -386,14 +411,21 @@ let
         "zAt1X09B" = _zAt1X09B;
         "6AL34ZfV" = _6AL34ZfV;
         "BH9XbxvJ" = _BH9XbxvJ;
-        "neoforge-26.2" = _zAt1X09B;
-        "neoforge-26.1.2" = _6AL34ZfV;
-        "neoforge-1.21.1" = _BH9XbxvJ;
-        "neoforge-26.3" = _iXQHSRQp;
-        "fabric-26.2" = _zAt1X09B;
-        "fabric-26.1.2" = _6AL34ZfV;
-        "fabric-1.21.1" = _BH9XbxvJ;
-        "fabric-26.3" = _iXQHSRQp;
+        "RNl6mDiV" = _RNl6mDiV;
+        "OzAfOPnY" = _OzAfOPnY;
+        "K1A0fonU" = _K1A0fonU;
+        "ezAo0iHJ" = _ezAo0iHJ;
+        "XegqXT8U" = _XegqXT8U;
+        "neoforge-26.2" = _K1A0fonU;
+        "neoforge-26.1.2" = _ezAo0iHJ;
+        "neoforge-1.21.1" = _XegqXT8U;
+        "neoforge-26.3" = _OzAfOPnY;
+        "neoforge-26.4.1" = _RNl6mDiV;
+        "fabric-26.2" = _K1A0fonU;
+        "fabric-26.1.2" = _ezAo0iHJ;
+        "fabric-1.21.1" = _XegqXT8U;
+        "fabric-26.3" = _OzAfOPnY;
+        "fabric-26.4.1" = _RNl6mDiV;
         "pkg-neoforge-0.13.0+mc26.2" = _KaolJ7QC;
         "pkg-fabric-0.13.0+mc26.2" = _zpV8L06G;
         "pkg-neoforge-0.13.0+mc26.1.2" = _CmGx3Ns4;
@@ -458,7 +490,12 @@ let
         "pkg-1.5.5+mc26.2" = _zAt1X09B;
         "pkg-1.5.5+mc26.1.2" = _6AL34ZfV;
         "pkg-1.5.5+mc1.21.1" = _BH9XbxvJ;
-        "default" = _BH9XbxvJ;
+        "pkg-1.6.2+mc26.4.1" = _RNl6mDiV;
+        "pkg-1.6.2+mc26.3" = _OzAfOPnY;
+        "pkg-1.6.2+mc26.2" = _K1A0fonU;
+        "pkg-1.6.2+mc26.1.2" = _ezAo0iHJ;
+        "pkg-1.6.2+mc1.21.1" = _XegqXT8U;
+        "default" = _XegqXT8U;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exotic-worlds";

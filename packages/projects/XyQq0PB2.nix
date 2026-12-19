@@ -41,6 +41,11 @@ let
             "file" = "thicket-1.3.1-1.20.1.jar";
             "hash" = "sha512-PXt+pISBecRdcXqRn9DdXCRzPc4MzO4fwrK3Nml7uFV0ATr8D4X4uN9aHmiLgKFkpsRWSOFbgDSosLE+FZOAnQ==";
         };
+        _kTZWFBke = {
+            "id" = "kTZWFBke";
+            "file" = "thicket-1.4.0-1.20.1.jar";
+            "hash" = "sha512-vHJKokz6Anj3bXTaYsQ2+dZBNH6/rrWGCvJih7xB3u0/lrhc+pLxNZq6jXnb1d9EdemQCXx3fm4yj6dxvXjBWA==";
+        };
     in {
         "KJToL33h" = _KJToL33h;
         "MhKSmTHo" = _MhKSmTHo;
@@ -50,7 +55,8 @@ let
         "S0SI2xqA" = _S0SI2xqA;
         "rXvKqDNX" = _rXvKqDNX;
         "zunXaNi2" = _zunXaNi2;
-        "forge-1.20.1" = _zunXaNi2;
+        "kTZWFBke" = _kTZWFBke;
+        "forge-1.20.1" = _kTZWFBke;
         "pkg-1.1-1.20.1" = _KJToL33h;
         "pkg-2.0-1.20.1" = _MhKSmTHo;
         "pkg-2.1-1.20.1" = _slkAq8wi;
@@ -59,7 +65,8 @@ let
         "pkg-1.2.4-1.20.1" = _S0SI2xqA;
         "pkg-1.3.0-1.20.1" = _rXvKqDNX;
         "pkg-1.3.1-1.20.1" = _zunXaNi2;
-        "default" = _zunXaNi2;
+        "pkg-1.4.0-1.20.1" = _kTZWFBke;
+        "default" = _kTZWFBke;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thicket";

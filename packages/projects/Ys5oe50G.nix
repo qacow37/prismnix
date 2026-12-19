@@ -31,6 +31,11 @@ let
             "file" = "espiritual-magic-1.2.0+Fabric26.3.jar";
             "hash" = "sha512-jlRsRG90rEqaRcFiMsmKO5B0GsuECJn71oTkO6kVl/tN/TSIGL/SwwfrpjiU2QJfMn5RCGTkEa+jEbeStyijow==";
         };
+        _Hgx71ldX = {
+            "id" = "Hgx71ldX";
+            "file" = "espiritual-magic-1.3.0+Fabric26.3.jar";
+            "hash" = "sha512-Q2eN+e65+65I7Vy6ILuZKRLsUleJ0poOhLb1gG8Zpb8etb2SgZ7OQbl3/7d7pbpa+VIWD6olVFCgUJhv/hyIPg==";
+        };
     in {
         "8DDVDvYZ" = _8DDVDvYZ;
         "yowCKrRK" = _yowCKrRK;
@@ -38,15 +43,17 @@ let
         "cY2l9SRC" = _cY2l9SRC;
         "nIY7hH2N" = _nIY7hH2N;
         "YBWUo7mD" = _YBWUo7mD;
+        "Hgx71ldX" = _Hgx71ldX;
         "fabric-26.1.2" = _8DDVDvYZ;
-        "fabric-26.3" = _YBWUo7mD;
+        "fabric-26.3" = _Hgx71ldX;
         "pkg-1.0.0" = _8DDVDvYZ;
         "pkg-1.1.0" = _yowCKrRK;
         "pkg-1.1.1" = _4IEyIv5L;
         "pkg-1.1.2" = _cY2l9SRC;
         "pkg-1.1.3+Fabric26.3" = _nIY7hH2N;
         "pkg-1.2.0+Fabric26.3" = _YBWUo7mD;
-        "default" = _YBWUo7mD;
+        "pkg-1.3.0+Fabric26.3" = _Hgx71ldX;
+        "default" = _Hgx71ldX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spiritual-magic";

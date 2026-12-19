@@ -366,6 +366,11 @@ let
             "file" = "easyelytratakeoff-26.4.0-5.0.jar";
             "hash" = "sha512-qy2iVfd4byVI2gTsj742BaALHA1aCDHsjng1rskvIH7GHoxCldfUwWFgLBAHwInSEkeRvbx55HUVaKk2X5HUNA==";
         };
+        _WzeXJJQm = {
+            "id" = "WzeXJJQm";
+            "file" = "easyelytratakeoff-26.4.1-5.0.jar";
+            "hash" = "sha512-oOu4MFMZrvMHam+R/DNG59b+N4OY8OTs0R0zdD4tbBV4NKkRIwN1gO41Es6/D1sHtt4kIolFN9bpbQjPUCAefg==";
+        };
     in {
         "P6DHeDdg" = _P6DHeDdg;
         "UfoeFaFF" = _UfoeFaFF;
@@ -440,6 +445,7 @@ let
         "coFdxDjz" = _coFdxDjz;
         "qpuFzgoL" = _qpuFzgoL;
         "quJQBYUe" = _quJQBYUe;
+        "WzeXJJQm" = _WzeXJJQm;
         "fabric-1.16.5" = _IYZyrUbG;
         "fabric-1.18.2" = _1hUFUwXf;
         "fabric-1.19.2" = _aQHYS7BG;
@@ -470,6 +476,7 @@ let
         "fabric-26.2" = _aVAbTHly;
         "fabric-26.3" = _coFdxDjz;
         "fabric-26.4" = _quJQBYUe;
+        "fabric-26.4.1" = _WzeXJJQm;
         "forge-1.16.5" = _ibcNctOb;
         "forge-1.18.2" = _1hUFUwXf;
         "forge-1.19.2" = _aQHYS7BG;
@@ -498,6 +505,7 @@ let
         "forge-26.2" = _aVAbTHly;
         "forge-26.3" = _coFdxDjz;
         "forge-26.4" = _quJQBYUe;
+        "forge-26.4.1" = _WzeXJJQm;
         "quilt-1.18.2" = _1hUFUwXf;
         "quilt-1.19.2" = _aQHYS7BG;
         "quilt-1.19.3" = _Nw7fbsco;
@@ -527,6 +535,7 @@ let
         "quilt-26.2" = _aVAbTHly;
         "quilt-26.3" = _coFdxDjz;
         "quilt-26.4" = _quJQBYUe;
+        "quilt-26.4.1" = _WzeXJJQm;
         "neoforge-1.20.2" = _rTrEUuhN;
         "neoforge-1.20.1" = _4UwqelLV;
         "neoforge-1.20.3" = _8aabAiYa;
@@ -551,6 +560,7 @@ let
         "neoforge-26.2" = _aVAbTHly;
         "neoforge-26.3" = _coFdxDjz;
         "neoforge-26.4" = _quJQBYUe;
+        "neoforge-26.4.1" = _WzeXJJQm;
         "pkg-1.16.5-2.5-fabric" = _P6DHeDdg;
         "pkg-1.18.2-2.5-fabric" = _UfoeFaFF;
         "pkg-1.19.2-2.6-fabric" = _62jLbgvt;
@@ -624,7 +634,8 @@ let
         "pkg-26.3.0-5.0-fabric+forge+neo" = _coFdxDjz;
         "pkg-26.1.2-5.0-fabric+forge+neo" = _qpuFzgoL;
         "pkg-26.4.0-5.0-fabric+forge+neo" = _quJQBYUe;
-        "default" = _quJQBYUe;
+        "pkg-26.4.1-5.0-fabric+forge+neo" = _WzeXJJQm;
+        "default" = _WzeXJJQm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-elytra-takeoff";

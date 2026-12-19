@@ -191,6 +191,11 @@ let
             "file" = "jkbw.v1.2.3.For.MC26.3.zip";
             "hash" = "sha512-GXpqfOGgS13xK3G7KcXxVXrEaz9AmMkngbdkSc/Eu2wejnaDDmJuxD4+1mTVVFsOerfciMcYjYMR85IBfPZzbw==";
         };
+        _WUXQtlro = {
+            "id" = "WUXQtlro";
+            "file" = "jkbw.v1.2.4.For.MC26.3-26.4.x.zip";
+            "hash" = "sha512-0o3lvMXM7wC4yIpBSsnc+l+r7PfRYk13kqhoWDrJJO5/EERlwwLsFmII4KIzJD/0Q2X+HHB+z91b6/Xon3gZwg==";
+        };
     in {
         "xbMGwvK4" = _xbMGwvK4;
         "pOdqVXoz" = _pOdqVXoz;
@@ -230,6 +235,7 @@ let
         "chkg9tDE" = _chkg9tDE;
         "ILAxAUYv" = _ILAxAUYv;
         "BL1snYdj" = _BL1snYdj;
+        "WUXQtlro" = _WUXQtlro;
         "datapack-1.20.3" = _wWslb1zF;
         "datapack-1.20.4" = _wWslb1zF;
         "datapack-1.20" = _YB1uXeOc;
@@ -244,7 +250,9 @@ let
         "datapack-26.1.1" = _9phg4N3h;
         "datapack-26.1.2" = _9phg4N3h;
         "datapack-26.2" = _chkg9tDE;
-        "datapack-26.3" = _BL1snYdj;
+        "datapack-26.3" = _WUXQtlro;
+        "datapack-26.4.1" = _WUXQtlro;
+        "datapack-26.4" = _WUXQtlro;
         "fabric-1.20" = _72CHMhjO;
         "fabric-1.20.1" = _72CHMhjO;
         "fabric-1.21" = _UavsIcif;
@@ -335,7 +343,8 @@ let
         "pkg-1.2.2" = _chkg9tDE;
         "pkg-1.2.2+mod" = _ILAxAUYv;
         "pkg-1.2.3" = _BL1snYdj;
-        "default" = _BL1snYdj;
+        "pkg-1.2.4" = _WUXQtlro;
+        "default" = _WUXQtlro;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jkbw";

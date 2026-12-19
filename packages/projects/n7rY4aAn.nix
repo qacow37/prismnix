@@ -71,6 +71,26 @@ let
             "file" = "ocean_mermaid_statue-1.0.0 Neoforge 26.2.jar";
             "hash" = "sha512-2yHxBlQnf7MXN8IVJ7vN/6q0MTgXHLsyk73xYQacsIerFQ/+AVRH7JopolMp7zKHjVQB/yWFBdsTa+JsROQwbw==";
         };
+        _p75SJSAh = {
+            "id" = "p75SJSAh";
+            "file" = "ocean_mermaid_statue-1.0.0-fabric-26.3.jar";
+            "hash" = "sha512-aCIWv6IZVPdCounsmMk/1lwaFupexXyEyIwY/+8NrcARp9k2ExxeURNhaGsm2mPVhh8zqT4nl0SL4Y+15MEbQg==";
+        };
+        _q8QfFrdK = {
+            "id" = "q8QfFrdK";
+            "file" = "ocean_mermaid_statue-1.0.0-neoforge-26.3.jar";
+            "hash" = "sha512-ZvZjri8KMdni2Ld8VryckmsDVvP6Jc9TGBcvM5V2hJOVnG9Qf70P1W/pJ0d4076MW91OUndOf2Ot+OXkoT849Q==";
+        };
+        _X2xVApvl = {
+            "id" = "X2xVApvl";
+            "file" = "ocean_mermaid_statue-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-C3GP7DesiBXceZaO8fO9Fwt+buAkYWGK9cgJJkXYP/rR+QeCIkrDLNYEa6473uxxyperlGwXExS9Aa78MZiAzg==";
+        };
+        _zKTrK5vr = {
+            "id" = "zKTrK5vr";
+            "file" = "ocean_mermaid_statue-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-oSw7Wai1Tfv+ZYxLKETFEMrOg6AxxLMXfM8q4DZRfIyRVCkbhBYB8T3F7QdMGzYON4WpR450HzUeXGax1AbRmQ==";
+        };
     in {
         "IzmUmvWh" = _IzmUmvWh;
         "TZiakSv6" = _TZiakSv6;
@@ -86,6 +106,10 @@ let
         "WLP7mN6W" = _WLP7mN6W;
         "Xbpfg4mu" = _Xbpfg4mu;
         "yZRhuQQi" = _yZRhuQQi;
+        "p75SJSAh" = _p75SJSAh;
+        "q8QfFrdK" = _q8QfFrdK;
+        "X2xVApvl" = _X2xVApvl;
+        "zKTrK5vr" = _zKTrK5vr;
         "fabric-1.20.1" = _IzmUmvWh;
         "fabric-1.21.1" = _5ihq5VwC;
         "fabric-1.21.8" = _ZB6PzLKB;
@@ -95,6 +119,9 @@ let
         "fabric-26.1.1" = _SVn42wkC;
         "fabric-26.1.2" = _SVn42wkC;
         "fabric-26.2" = _Xbpfg4mu;
+        "fabric-26.3" = _p75SJSAh;
+        "fabric-26.4.1" = _X2xVApvl;
+        "fabric-26.4" = _X2xVApvl;
         "forge-1.20.1" = _TZiakSv6;
         "neoforge-1.21.1" = _eGoWQttk;
         "neoforge-1.21.8" = _dTM1ukqQ;
@@ -102,8 +129,11 @@ let
         "neoforge-1.21.11" = _SOp3mOp1;
         "neoforge-26.1.2" = _WLP7mN6W;
         "neoforge-26.2" = _yZRhuQQi;
-        "pkg-1.0.0" = _yZRhuQQi;
-        "default" = _yZRhuQQi;
+        "neoforge-26.3" = _q8QfFrdK;
+        "neoforge-26.4.1" = _zKTrK5vr;
+        "neoforge-26.4" = _zKTrK5vr;
+        "pkg-1.0.0" = _zKTrK5vr;
+        "default" = _zKTrK5vr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ocean-mermaid-statue";

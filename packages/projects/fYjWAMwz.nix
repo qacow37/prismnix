@@ -41,6 +41,11 @@ let
             "file" = "simple_blueprints-26.4-1.3.jar";
             "hash" = "sha512-8wm8EYM6fN3g2WjtH/27DHLeRi1JcD6UxXJ4/JwlPj+ktCRCMZkgzo7m+fUYACrHQXkV/7r48ZZM8pHC3Aj+MA==";
         };
+        _BCDSpbei = {
+            "id" = "BCDSpbei";
+            "file" = "simple_blueprints-26.4.1-1.3.jar";
+            "hash" = "sha512-xqvWwOEdWVHxfY0IIoYPn46ypd2tegBrBX7BrgUHVueuEA45Rxo3toxgZFlaaFKd274d2gueMbzUnHBRGrlNJA==";
+        };
     in {
         "O4GNbyBo" = _O4GNbyBo;
         "alhkyH8q" = _alhkyH8q;
@@ -50,6 +55,7 @@ let
         "V9DvhYUD" = _V9DvhYUD;
         "VNK0jOfH" = _VNK0jOfH;
         "y1jIIQZu" = _y1jIIQZu;
+        "BCDSpbei" = _BCDSpbei;
         "fabric-1.21.11" = _alhkyH8q;
         "fabric-26.1" = _ujUogmG1;
         "fabric-26.1.1" = _iX02eaoB;
@@ -57,6 +63,7 @@ let
         "fabric-26.2" = _V9DvhYUD;
         "fabric-26.3" = _VNK0jOfH;
         "fabric-26.4" = _y1jIIQZu;
+        "fabric-26.4.1" = _BCDSpbei;
         "pkg-1.21.11-1.0" = _O4GNbyBo;
         "pkg-1.21.11-1.0.1" = _alhkyH8q;
         "pkg-26.1-1.1" = _ujUogmG1;
@@ -65,7 +72,8 @@ let
         "pkg-26.2-1.2.1" = _V9DvhYUD;
         "pkg-26.3-1.2.2" = _VNK0jOfH;
         "pkg-26.4-1.3" = _y1jIIQZu;
-        "default" = _y1jIIQZu;
+        "pkg-26.4.1-1.3" = _BCDSpbei;
+        "default" = _BCDSpbei;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-blueprints";

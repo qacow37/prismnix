@@ -861,6 +861,26 @@ let
             "file" = "arc-neoforge-20.2.11.jar";
             "hash" = "sha512-Jx/z3sosCNCymBAJw9JI4vbhdym3+krIQL9fsKnG1aaH0hqNtyPa0OKwCzFNolfGogkvAFdDVpr4qvPHLHnv6g==";
         };
+        _aTEZFaOq = {
+            "id" = "aTEZFaOq";
+            "file" = "arc-neoforge-9.2.0.jar";
+            "hash" = "sha512-X6xqjV80wXxtB1hNA2v/C6+ho0eyxfxrJVVkTaDEt4qDG9mehjnqhKVyb4BaIbqj4hLnO85QaXh6bPP58tWW/w==";
+        };
+        _KS6NnP60 = {
+            "id" = "KS6NnP60";
+            "file" = "arc-fabric-9.2.0.jar";
+            "hash" = "sha512-+YDxRprKXz1pbDW8vJhtC9srq1r3S1SxgdhsyEnFIW4FIAZma1BwwmlY2Zqichg1AxXbDeI83vwq4KwBict5XA==";
+        };
+        _NE6Y9bUa = {
+            "id" = "NE6Y9bUa";
+            "file" = "arc-forge-2.0.0.jar";
+            "hash" = "sha512-URBMjt8MnD6+qd5852AHMOg66TAOtmEKouCkt0T1ykgBqVBC8NBoNarwFIqjNNVx9oh2oZaDqWPk/brB6EqJuQ==";
+        };
+        _MH66iu0u = {
+            "id" = "MH66iu0u";
+            "file" = "arc-fabric-2.0.0.jar";
+            "hash" = "sha512-CADqj+2yQNg1b89LAH6U9IRFPOcuC63GMB/tIbjMgf7KcaEU7YE/EFIL389vvxW8MJN8Cibfd+skvyVU1ZK8Fg==";
+        };
     in {
         "1CcWeACN" = _1CcWeACN;
         "D19wmC2N" = _D19wmC2N;
@@ -1034,12 +1054,16 @@ let
         "ZVVdCifk" = _ZVVdCifk;
         "Zhd3LSue" = _Zhd3LSue;
         "1jGYIE3O" = _1jGYIE3O;
+        "aTEZFaOq" = _aTEZFaOq;
+        "KS6NnP60" = _KS6NnP60;
+        "NE6Y9bUa" = _NE6Y9bUa;
+        "MH66iu0u" = _MH66iu0u;
         "forge-1.19.2" = _8i3L2pYj;
-        "forge-1.20.1" = _oLANnkRd;
+        "forge-1.20.1" = _NE6Y9bUa;
         "fabric-1.19.2" = _K9ggEfk3;
-        "fabric-1.20.1" = _xFVq4Vne;
+        "fabric-1.20.1" = _MH66iu0u;
         "fabric-1.21" = _dophvkyy;
-        "fabric-1.21.1" = _dophvkyy;
+        "fabric-1.21.1" = _KS6NnP60;
         "fabric-1.21.5" = _crN7T7nf;
         "fabric-1.21.6" = _AMF5Fb3D;
         "fabric-1.21.7" = _AMF5Fb3D;
@@ -1053,7 +1077,7 @@ let
         "fabric-26.3" = _iQC7gL5f;
         "fabric-26.4" = _f6oD6gqZ;
         "neoforge-1.21" = _gTreBhs6;
-        "neoforge-1.21.1" = _gTreBhs6;
+        "neoforge-1.21.1" = _aTEZFaOq;
         "neoforge-1.21.5" = _tymLok7X;
         "neoforge-1.21.6" = _kMCPKBny;
         "neoforge-1.21.7" = _kMCPKBny;
@@ -1152,7 +1176,9 @@ let
         "pkg-21.2.8" = _fNdb8MgC;
         "pkg-22.2.1" = _ZVVdCifk;
         "pkg-20.2.11" = _1jGYIE3O;
-        "default" = _1jGYIE3O;
+        "pkg-9.2.0" = _KS6NnP60;
+        "pkg-2.0.0" = _MH66iu0u;
+        "default" = _MH66iu0u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arc";

@@ -366,6 +366,11 @@ let
             "file" = "inventorytotem-26.4.0-3.7.jar";
             "hash" = "sha512-dl2BwjDR7XK/+HlUaQCZmBXFpfG8QEsZ8yUSpL/uiuL+UmRZtVQDqIHGWoxP/1TRliId2t19eqnl77k76XrWcg==";
         };
+        _XtFPvzcD = {
+            "id" = "XtFPvzcD";
+            "file" = "inventorytotem-26.4.1-3.7.jar";
+            "hash" = "sha512-ysxHAQbpOR5XXgbTdljf+8dh6slh/q6fBQIXmE622CaW0v0h/1uTmIhHInHksYLw13H5vgWVgiYjAooeNaw1PA==";
+        };
     in {
         "SCghXn4v" = _SCghXn4v;
         "C9Dv52X6" = _C9Dv52X6;
@@ -440,6 +445,7 @@ let
         "JEuwoHli" = _JEuwoHli;
         "Jba9tyve" = _Jba9tyve;
         "JOvVABBX" = _JOvVABBX;
+        "XtFPvzcD" = _XtFPvzcD;
         "fabric-1.16.5" = _Rxpi6JjT;
         "fabric-1.18.2" = _3spXy8yZ;
         "fabric-1.19.2" = _5e0vwBGg;
@@ -470,6 +476,7 @@ let
         "fabric-26.2" = _JCvJqP0b;
         "fabric-26.3" = _Jba9tyve;
         "fabric-26.4" = _JOvVABBX;
+        "fabric-26.4.1" = _XtFPvzcD;
         "forge-1.16.5" = _XEToLbwF;
         "forge-1.18.2" = _3spXy8yZ;
         "forge-1.19.2" = _5e0vwBGg;
@@ -498,6 +505,7 @@ let
         "forge-26.2" = _JCvJqP0b;
         "forge-26.3" = _Jba9tyve;
         "forge-26.4" = _JOvVABBX;
+        "forge-26.4.1" = _XtFPvzcD;
         "quilt-1.18.2" = _3spXy8yZ;
         "quilt-1.19.2" = _5e0vwBGg;
         "quilt-1.19.3" = _J63n9yyH;
@@ -527,6 +535,7 @@ let
         "quilt-26.2" = _JCvJqP0b;
         "quilt-26.3" = _Jba9tyve;
         "quilt-26.4" = _JOvVABBX;
+        "quilt-26.4.1" = _XtFPvzcD;
         "neoforge-1.20.2" = _sBHaeAe3;
         "neoforge-1.20.1" = _S2glce5V;
         "neoforge-1.20.3" = _puAk7CRD;
@@ -551,6 +560,7 @@ let
         "neoforge-26.2" = _JCvJqP0b;
         "neoforge-26.3" = _Jba9tyve;
         "neoforge-26.4" = _JOvVABBX;
+        "neoforge-26.4.1" = _XtFPvzcD;
         "pkg-1.16.5-1.9-fabric" = _SCghXn4v;
         "pkg-1.18.2-1.9-fabric" = _C9Dv52X6;
         "pkg-1.19.2-2.0-fabric" = _bip0qwX6;
@@ -624,7 +634,8 @@ let
         "pkg-26.1.2-3.7-fabric+forge+neo" = _JEuwoHli;
         "pkg-26.3.0-3.7-fabric+forge+neo" = _Jba9tyve;
         "pkg-26.4.0-3.7-fabric+forge+neo" = _JOvVABBX;
-        "default" = _JOvVABBX;
+        "pkg-26.4.1-3.7-fabric+forge+neo" = _XtFPvzcD;
+        "default" = _XtFPvzcD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "inventory-totem";

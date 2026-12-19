@@ -1466,6 +1466,21 @@ let
             "file" = "flopper-26.4-neoforge-1.1.9-280.jar";
             "hash" = "sha512-1kCYiDv/EM2KqkeEEAWRgpphEXALT8lNfVFaRJe19zVAGoOGRAPKwmU+FcACA+yanK67yYVm1Hrcrb5mLvCNfw==";
         };
+        _CNSI7696 = {
+            "id" = "CNSI7696";
+            "file" = "flopper-26.4.1-fabric-1.1.9-283.jar";
+            "hash" = "sha512-O2n3UEwkIvbFLwGuBmthbZcXG9X9WSnCPLpQ96fc6o6OwkHobwckR46U7mlxOmzDlcAp3HsXpDsll/gXVj1wFQ==";
+        };
+        _eisohjbn = {
+            "id" = "eisohjbn";
+            "file" = "flopper-26.4.1-forge-1.1.9-283.jar";
+            "hash" = "sha512-ipxje3kUNfq0P64+EZZUnvJ9GA28I1Fl6foCETvpqdqk7VopZx4j2lfOcoNGWUMQE46lg5pzUftaCyLhvjT0tQ==";
+        };
+        _C5PwyQqM = {
+            "id" = "C5PwyQqM";
+            "file" = "flopper-26.4.1-neoforge-1.1.9-283.jar";
+            "hash" = "sha512-54Ini3euynIq+X9z/qBij0MwD72GZNVCsZNgVoOEYMOUdSjjxzvfKPCKj8PGWprlCv8BryMff4N8Wf64ez0kpQ==";
+        };
     in {
         "aQbSoSP5" = _aQbSoSP5;
         "LflQRz6v" = _LflQRz6v;
@@ -1760,6 +1775,9 @@ let
         "a6AYiVY0" = _a6AYiVY0;
         "dMSeLzHh" = _dMSeLzHh;
         "kuALI2mm" = _kuALI2mm;
+        "CNSI7696" = _CNSI7696;
+        "eisohjbn" = _eisohjbn;
+        "C5PwyQqM" = _C5PwyQqM;
         "forge-1.18.2" = _aQbSoSP5;
         "forge-1.19" = _Gmu3Df2s;
         "forge-1.19.2" = _3j5oNzc2;
@@ -1778,6 +1796,7 @@ let
         "forge-26.2" = _mz7mxLrz;
         "forge-26.3" = _81VzRokd;
         "forge-26.4" = _dMSeLzHh;
+        "forge-26.4.1" = _eisohjbn;
         "neoforge-1.20.4" = _HE75NFpy;
         "neoforge-1.21" = _lgTOuBf4;
         "neoforge-1.21.1" = _u4DpKUtZ;
@@ -1792,6 +1811,7 @@ let
         "neoforge-26.2" = _bYYiK5zk;
         "neoforge-26.3" = _FrSey3f7;
         "neoforge-26.4" = _kuALI2mm;
+        "neoforge-26.4.1" = _C5PwyQqM;
         "fabric-1.21.1" = _kJgiTk8a;
         "fabric-1.21.4" = _YmDNkGcb;
         "fabric-1.21.6" = _ZYrsl8lT;
@@ -1804,6 +1824,7 @@ let
         "fabric-26.2" = _AJj2Mf5d;
         "fabric-26.3" = _EFQu4b6i;
         "fabric-26.4" = _a6AYiVY0;
+        "fabric-26.4.1" = _CNSI7696;
         "quilt-1.21.1" = _kJgiTk8a;
         "quilt-1.21.4" = _YmDNkGcb;
         "quilt-1.21.6" = _ZYrsl8lT;
@@ -1816,6 +1837,7 @@ let
         "quilt-26.2" = _AJj2Mf5d;
         "quilt-26.3" = _EFQu4b6i;
         "quilt-26.4" = _a6AYiVY0;
+        "quilt-26.4.1" = _CNSI7696;
         "pkg-1.1.2" = _aQbSoSP5;
         "pkg-1.19-1.1.2" = _LflQRz6v;
         "pkg-1.19-1.1.3" = _hfTd3wxv;
@@ -1915,7 +1937,8 @@ let
         "pkg-26.3-1.1.9-274" = _FrSey3f7;
         "pkg-26.4-1.1.9-277" = _pK3lyLum;
         "pkg-26.4-1.1.9-280" = _kuALI2mm;
-        "default" = _kuALI2mm;
+        "pkg-26.4.1-1.1.9-283" = _C5PwyQqM;
+        "default" = _C5PwyQqM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flopper";

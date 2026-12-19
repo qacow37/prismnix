@@ -376,6 +376,11 @@ let
             "file" = "alternativeworldsavelocation-26.4.0-3.9.jar";
             "hash" = "sha512-9aFyUMR463rUzMXgwpfDxtwO2nm2X/iUiJvxAHKxmJU5YHJsy9PnEZPcFFFY2vm1ILz0yGDL/kACX2JZGa2KYQ==";
         };
+        _DfFgFlrP = {
+            "id" = "DfFgFlrP";
+            "file" = "alternativeworldsavelocation-26.4.1-3.9.jar";
+            "hash" = "sha512-aSouoUH81uRur8a54U6x6nEu560Fa+EP13TsH34ML/cV/i9twIZBZz1BTPFJnGaE2H4rfTezVopMLULK1JYmrA==";
+        };
     in {
         "fqNGUxYq" = _fqNGUxYq;
         "jXdAhcXc" = _jXdAhcXc;
@@ -452,6 +457,7 @@ let
         "xwoLeAGh" = _xwoLeAGh;
         "Mj9qjV86" = _Mj9qjV86;
         "NwROGjnw" = _NwROGjnw;
+        "DfFgFlrP" = _DfFgFlrP;
         "fabric-1.16.5" = _2pjU7ebo;
         "fabric-1.18.2" = _RBYgbowx;
         "fabric-1.19.2" = _J64G0Kf7;
@@ -482,6 +488,7 @@ let
         "fabric-26.2" = _fxTCRSMd;
         "fabric-26.3" = _xwoLeAGh;
         "fabric-26.4" = _NwROGjnw;
+        "fabric-26.4.1" = _DfFgFlrP;
         "forge-1.16.5" = _kvZzwzBC;
         "forge-1.18.2" = _RBYgbowx;
         "forge-1.19.2" = _J64G0Kf7;
@@ -510,6 +517,7 @@ let
         "forge-26.2" = _fxTCRSMd;
         "forge-26.3" = _xwoLeAGh;
         "forge-26.4" = _NwROGjnw;
+        "forge-26.4.1" = _DfFgFlrP;
         "quilt-1.18.2" = _RBYgbowx;
         "quilt-1.19.2" = _J64G0Kf7;
         "quilt-1.19.3" = _jNwbJ5pU;
@@ -539,6 +547,7 @@ let
         "quilt-26.2" = _fxTCRSMd;
         "quilt-26.3" = _xwoLeAGh;
         "quilt-26.4" = _NwROGjnw;
+        "quilt-26.4.1" = _DfFgFlrP;
         "neoforge-1.20.2" = _U16MNmyg;
         "neoforge-1.20.1" = _rdF8HnBb;
         "neoforge-1.20.3" = _AtHZ0OuE;
@@ -563,6 +572,7 @@ let
         "neoforge-26.2" = _fxTCRSMd;
         "neoforge-26.3" = _xwoLeAGh;
         "neoforge-26.4" = _NwROGjnw;
+        "neoforge-26.4.1" = _DfFgFlrP;
         "pkg-1.16.5-1.5-fabric" = _fqNGUxYq;
         "pkg-1.18.2-1.5-fabric" = _jXdAhcXc;
         "pkg-1.19.2-1.7-fabric" = _SdJVMHrh;
@@ -638,7 +648,8 @@ let
         "pkg-26.3.0-3.9-fabric+forge+neo" = _xwoLeAGh;
         "pkg-26.1.2-3.9-fabric+forge+neo" = _Mj9qjV86;
         "pkg-26.4.0-3.9-fabric+forge+neo" = _NwROGjnw;
-        "default" = _NwROGjnw;
+        "pkg-26.4.1-3.9-fabric+forge+neo" = _DfFgFlrP;
+        "default" = _DfFgFlrP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "alternative-world-save-location";

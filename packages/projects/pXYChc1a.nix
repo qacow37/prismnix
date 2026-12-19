@@ -1201,6 +1201,21 @@ let
             "file" = "morediscs-26.4-neoforge-35.2.jar";
             "hash" = "sha512-lcCdEGfGTy07S4GxjpLE2HWpamirnauaKyn1Inv+FpFPtmRx3v8YAMrpN9ZjirWK17u+/L71RZ61N6ro1fwI1Q==";
         };
+        _8v0wTZEQ = {
+            "id" = "8v0wTZEQ";
+            "file" = "morediscs-26.4.1-fabric-35.2.jar";
+            "hash" = "sha512-1lsiMkW7/ll9tKJQGF05n13TA2ZbVlrGZ4wVyK9Ctjf2HviQIPuuJUeH2StzxDTgcsfCYW9+skjE+Gb3ty6mHQ==";
+        };
+        _smES8M2n = {
+            "id" = "smES8M2n";
+            "file" = "morediscs-26.4.1-forge-35.2.jar";
+            "hash" = "sha512-c6FWzTask2DxYzw6TsOqQ8wR1wx1a27fBzr4KP7eUyxkB3gdYjwZlK2tA4wkEGBZztZPoExAjVQN37ob975tVA==";
+        };
+        _WubVtWuJ = {
+            "id" = "WubVtWuJ";
+            "file" = "morediscs-26.4.1-neoforge-35.2.jar";
+            "hash" = "sha512-hbUkJaYt5+UOtBVFgPqT2nrYauVUTovIvqtDHp+BB33Jk8skF+wBmSDXeTFoGkWh8NSMdXw4Th5AOb3KyADj2g==";
+        };
     in {
         "zLRSc8ma" = _zLRSc8ma;
         "6XOMqoTB" = _6XOMqoTB;
@@ -1442,6 +1457,9 @@ let
         "uLdba0C4" = _uLdba0C4;
         "ud2UoB0i" = _ud2UoB0i;
         "2kMe1YDJ" = _2kMe1YDJ;
+        "8v0wTZEQ" = _8v0wTZEQ;
+        "smES8M2n" = _smES8M2n;
+        "WubVtWuJ" = _WubVtWuJ;
         "fabric-1.19.2" = _RmOLL2HB;
         "fabric-1.16.5" = _dItAyr3l;
         "fabric-1.17.1" = _PS9P5LEx;
@@ -1476,7 +1494,8 @@ let
         "fabric-26.1.2" = _gP5vgk0M;
         "fabric-26.2" = _QWoXQBYH;
         "fabric-26.3" = _F73f2c2N;
-        "fabric-26.4" = _uLdba0C4;
+        "fabric-26.4" = _8v0wTZEQ;
+        "fabric-26.4.1" = _8v0wTZEQ;
         "quilt-1.19.2" = _RmOLL2HB;
         "quilt-1.16.5" = _dItAyr3l;
         "quilt-1.17.1" = _PS9P5LEx;
@@ -1511,7 +1530,8 @@ let
         "quilt-26.1.2" = _gP5vgk0M;
         "quilt-26.2" = _QWoXQBYH;
         "quilt-26.3" = _F73f2c2N;
-        "quilt-26.4" = _uLdba0C4;
+        "quilt-26.4" = _8v0wTZEQ;
+        "quilt-26.4.1" = _8v0wTZEQ;
         "forge-1.16.5" = _Lfiw5ihH;
         "forge-1.17.1" = _Lu044g4W;
         "forge-1.18.2" = _f3zWQtJ1;
@@ -1547,7 +1567,8 @@ let
         "forge-26.1.2" = _K7NsRKDF;
         "forge-26.2" = _DqL75loA;
         "forge-26.3" = _XRFYtIuV;
-        "forge-26.4" = _ud2UoB0i;
+        "forge-26.4" = _smES8M2n;
+        "forge-26.4.1" = _smES8M2n;
         "neoforge-1.20.4" = _8TfccFsT;
         "neoforge-1.20.6" = _dP5CAO4o;
         "neoforge-1.21" = _c9hn75M4;
@@ -1570,7 +1591,8 @@ let
         "neoforge-26.1.2" = _xdL0BlDg;
         "neoforge-26.2" = _pm83tw6P;
         "neoforge-26.3" = _GqlPHllb;
-        "neoforge-26.4" = _2kMe1YDJ;
+        "neoforge-26.4" = _WubVtWuJ;
+        "neoforge-26.4.1" = _WubVtWuJ;
         "pkg-1.19.2-17" = _zLRSc8ma;
         "pkg-1.16.5-9" = _6XOMqoTB;
         "pkg-1.17.1-10" = _PS9P5LEx;
@@ -1808,7 +1830,10 @@ let
         "pkg-26.4-fabric-35.2" = _uLdba0C4;
         "pkg-26.4-forge-35.2" = _ud2UoB0i;
         "pkg-26.4-neoforge-35.2" = _2kMe1YDJ;
-        "default" = _2kMe1YDJ;
+        "pkg-26.4.1-fabric-35.2" = _8v0wTZEQ;
+        "pkg-26.4.1-forge-35.2" = _smES8M2n;
+        "pkg-26.4.1-neoforge-35.2" = _WubVtWuJ;
+        "default" = _WubVtWuJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-music-discs";

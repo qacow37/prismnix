@@ -371,6 +371,66 @@ let
             "file" = "cadeditor-neoforge-26.4-0.101.1.jar";
             "hash" = "sha512-zvxzsIq4NOXgcPwic/G7TlEzWkd1ozLxqJMwy44jPEYYhqDYUAyium1LmI+qrxssz0aPlT2tuuBbeZHBISfZIw==";
         };
+        _HJ20zjiU = {
+            "id" = "HJ20zjiU";
+            "file" = "cadeditor-fabric-26.1.2-0.101.2.jar";
+            "hash" = "sha512-y4TcQk4GzZnrQMEMXIBr6TKxt+lItEZRwsiDFYXBgabs8h3lmsTe+1KAFU5bHjKMlqqwyn6dDBeaOSj7/IHOsA==";
+        };
+        _LZcvQ6sW = {
+            "id" = "LZcvQ6sW";
+            "file" = "cadeditor-fabric-26.2-0.101.2.jar";
+            "hash" = "sha512-FRIe0sd23n2yNl6wmZqbhy7ibYeBkakAPqxEgrXJKdOJren4sba8jkVGmTRfk2aGjNZ0xVZbpxNu0SUYy05bkg==";
+        };
+        _wxk5CrBb = {
+            "id" = "wxk5CrBb";
+            "file" = "cadeditor-fabric-26.3-0.101.2.jar";
+            "hash" = "sha512-Z5RGqD9gwv3wImw9OvwF4fUTZXYVar5ltHwRQC9j9Dclk7la3X0lo8zOIsqffb643hiSZVpNKeB2UV5Hc4M8mQ==";
+        };
+        _OiwOLmi4 = {
+            "id" = "OiwOLmi4";
+            "file" = "cadeditor-fabric-26.4-0.101.2.jar";
+            "hash" = "sha512-StsOp+oMp8OBHGmXDebePc7w7d9DNFIJr8YPa0dNnjaMxEi6IzKoOhrVDoy2QaQ9dFwZDOpyhbXEGxdmvmvUqA==";
+        };
+        _3rHizony = {
+            "id" = "3rHizony";
+            "file" = "cadeditor-neoforge-26.1.2-0.101.2.jar";
+            "hash" = "sha512-ZIHdNEoxHr056d6lro4Gqrks+qgAv/VWJEqrXTPEDQLJT/Iku7DqA9I5xDSWQCvLsonQHeQLrGZhzwa9BsDVVQ==";
+        };
+        _mT3tCzfm = {
+            "id" = "mT3tCzfm";
+            "file" = "cadeditor-neoforge-26.2-0.101.2.jar";
+            "hash" = "sha512-0MBmNE7dGqVn5jj9QFCm9dz+VmcxUqIIbm5apRAguJDkpnq7l52MRnJ+cmM5qXqboJPVG6otPMtDhx1vLnChvA==";
+        };
+        _drmE5REC = {
+            "id" = "drmE5REC";
+            "file" = "cadeditor-neoforge-26.3-0.101.2.jar";
+            "hash" = "sha512-QjDZHbeJBEw6qAo070gjxVnyXitUoG9I+MalKdYY54TWBNcbc45Ct+2wCHhLPrHjYIz5nOzRnH4ozb9sSTuukQ==";
+        };
+        _UbwAWILS = {
+            "id" = "UbwAWILS";
+            "file" = "cadeditor-neoforge-26.4-0.101.2.jar";
+            "hash" = "sha512-K8r/JplGlIqk+4R/3xDB/06CcPz0T3kCRguTI5leUULpxq1VhLbcqikBJ703QaujVAB3YUvVN6zUHYeZOegxLQ==";
+        };
+        _vhfkP8pH = {
+            "id" = "vhfkP8pH";
+            "file" = "cadeditor-paper-26.1.2-0.101.2.jar";
+            "hash" = "sha512-irfaywWtvA2OldtMCSe5JhhE4Owo13C98zh799H0B03dLzwjGV5Uxe31HU0zfsUlz/JY9K2ji/Lj6A4ldchwZw==";
+        };
+        _2H0GxLWm = {
+            "id" = "2H0GxLWm";
+            "file" = "cadeditor-paper-26.2-0.101.2.jar";
+            "hash" = "sha512-Krl+RbE/Cw3c67WB4ZG7ufzTd02xrlbR7qDlGRQlciWwcXNyTA6oFsvVR5j7OSs2uU/Ple3A45KFVI4FxHjjGg==";
+        };
+        _fW53oQQF = {
+            "id" = "fW53oQQF";
+            "file" = "cadeditor-paper-26.3-0.101.2.jar";
+            "hash" = "sha512-bzEJl20Gcqix4i2n+AqVVRsjQluEsBvS8HmHpHbvUbQSXiM5kHTfXjg6BrNRxXUrnK1sTCghyvPEl6pzmwwejw==";
+        };
+        _kaqkVHHS = {
+            "id" = "kaqkVHHS";
+            "file" = "cadeditor-paper-26.4-0.101.2.jar";
+            "hash" = "sha512-J/GS5fHCEsrCGlrTjpyfHTv7AoCX0icz56Owwm21xlu7Cr4vcs7nj6SN/e94ZuJC9PS5qqTFH5wDt3N0YX0Ttw==";
+        };
     in {
         "zgw1MiTE" = _zgw1MiTE;
         "9FbPXuRY" = _9FbPXuRY;
@@ -446,30 +506,43 @@ let
         "StbscyG8" = _StbscyG8;
         "BUhma4B9" = _BUhma4B9;
         "g26ewReF" = _g26ewReF;
+        "HJ20zjiU" = _HJ20zjiU;
+        "LZcvQ6sW" = _LZcvQ6sW;
+        "wxk5CrBb" = _wxk5CrBb;
+        "OiwOLmi4" = _OiwOLmi4;
+        "3rHizony" = _3rHizony;
+        "mT3tCzfm" = _mT3tCzfm;
+        "drmE5REC" = _drmE5REC;
+        "UbwAWILS" = _UbwAWILS;
+        "vhfkP8pH" = _vhfkP8pH;
+        "2H0GxLWm" = _2H0GxLWm;
+        "fW53oQQF" = _fW53oQQF;
+        "kaqkVHHS" = _kaqkVHHS;
         "neoforge-1.21.1" = _5qgNO9fQ;
         "neoforge-1.21.4" = _LAjRGLSU;
         "neoforge-1.21.8" = _M06idNsk;
         "neoforge-1.21.10" = _OkRoN18G;
         "neoforge-1.21.11" = _leIdR9aF;
         "neoforge-26.1" = _AjuZ6AO4;
-        "neoforge-26.1.2" = _8rDUqndj;
-        "neoforge-26.2" = _StbscyG8;
-        "neoforge-26.3" = _BUhma4B9;
-        "neoforge-26.4" = _g26ewReF;
+        "neoforge-26.1.2" = _3rHizony;
+        "neoforge-26.2" = _mT3tCzfm;
+        "neoforge-26.3" = _drmE5REC;
+        "neoforge-26.4" = _UbwAWILS;
         "fabric-1.21.1" = _9zFqxgjW;
         "fabric-1.21.4" = _kBKQnT6q;
         "fabric-1.21.8" = _qEE09Gml;
         "fabric-1.21.10" = _O3RUYiPM;
         "fabric-1.21.11" = _ddluRldu;
         "fabric-26.1" = _GDY5dqHs;
-        "fabric-26.1.2" = _Wge9stuj;
-        "fabric-26.2" = _E2w3iE0G;
-        "fabric-26.3" = _JQtDPd0G;
-        "fabric-26.4" = _K73gy1pm;
+        "fabric-26.1.2" = _HJ20zjiU;
+        "fabric-26.2" = _LZcvQ6sW;
+        "fabric-26.3" = _wxk5CrBb;
+        "fabric-26.4" = _OiwOLmi4;
         "forge-1.21.11" = _leIdR9aF;
-        "paper-26.1.2" = _5sCB6aos;
-        "paper-26.2" = _rpSL4URZ;
-        "paper-26.3" = _peiOSEkw;
+        "paper-26.1.2" = _vhfkP8pH;
+        "paper-26.2" = _2H0GxLWm;
+        "paper-26.3" = _fW53oQQF;
+        "paper-26.4" = _kaqkVHHS;
         "pkg-0.0.1" = _9FbPXuRY;
         "pkg-0.0.2" = _vsmAb21N;
         "pkg-0.1.0-beta.1" = _BEGSJDUS;
@@ -518,7 +591,19 @@ let
         "pkg-0.101.1+neoforge-26.2" = _StbscyG8;
         "pkg-0.101.1+neoforge-26.3" = _BUhma4B9;
         "pkg-0.101.1+neoforge-26.4" = _g26ewReF;
-        "default" = _g26ewReF;
+        "pkg-0.101.2+fabric-26.1.2" = _HJ20zjiU;
+        "pkg-0.101.2+fabric-26.2" = _LZcvQ6sW;
+        "pkg-0.101.2+fabric-26.3" = _wxk5CrBb;
+        "pkg-0.101.2+fabric-26.4" = _OiwOLmi4;
+        "pkg-0.101.2+neoforge-26.1.2" = _3rHizony;
+        "pkg-0.101.2+neoforge-26.2" = _mT3tCzfm;
+        "pkg-0.101.2+neoforge-26.3" = _drmE5REC;
+        "pkg-0.101.2+neoforge-26.4" = _UbwAWILS;
+        "pkg-0.101.2+paper-26.1.2" = _vhfkP8pH;
+        "pkg-0.101.2+paper-26.2" = _2H0GxLWm;
+        "pkg-0.101.2+paper-26.3" = _fW53oQQF;
+        "pkg-0.101.2+paper-26.4" = _kaqkVHHS;
+        "default" = _kaqkVHHS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cad-editor";

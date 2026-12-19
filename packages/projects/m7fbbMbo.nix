@@ -151,6 +151,11 @@ let
             "file" = "wooltostring-v1.0.0-neoforge+26.3.jar";
             "hash" = "sha512-FgLiVVBceocGSKkbkfpQJJlEXYYQqMDSxf27deynri790sH4L9xY2TCnYT52ux3EmhC6AqP3XZsMwT1Ci59bfg==";
         };
+        _w1ffp5WK = {
+            "id" = "w1ffp5WK";
+            "file" = "wooltostring-fabric-1.0.2+26.4.1.jar";
+            "hash" = "sha512-ogFPWE5HvXgAO+1bqXGFv9+jPdgcUurw45dq/IbBo/hPALWQWRJrrZXsVRgaqUg6Ji2CDhYtvqirrCjBHHJeSg==";
+        };
     in {
         "93IQjR2j" = _93IQjR2j;
         "gsUB6nUc" = _gsUB6nUc;
@@ -182,6 +187,7 @@ let
         "J0DSaSae" = _J0DSaSae;
         "aAlPmTng" = _aAlPmTng;
         "hn0T6Kin" = _hn0T6Kin;
+        "w1ffp5WK" = _w1ffp5WK;
         "fabric-1.20.2" = _93IQjR2j;
         "fabric-23w42a" = _gsUB6nUc;
         "fabric-23w43a" = _AkulrrOh;
@@ -202,6 +208,7 @@ let
         "fabric-1.21.8" = _s7Xr5XGm;
         "fabric-1.21.10" = _Y8ZJimGw;
         "fabric-1.21.11" = _J0DSaSae;
+        "fabric-26.4.1" = _w1ffp5WK;
         "quilt-1.20" = _os3vf5tR;
         "quilt-1.20.1" = _AenCkb8a;
         "quilt-1.20.4" = _ngsqai7I;
@@ -231,7 +238,8 @@ let
         "pkg-1.1.8" = _sC3xNqBs;
         "pkg-1.0.0" = _hn0T6Kin;
         "pkg-1.0.1" = _aAlPmTng;
-        "default" = _hn0T6Kin;
+        "pkg-1.0.2" = _w1ffp5WK;
+        "default" = _w1ffp5WK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exlines-wool-to-string";

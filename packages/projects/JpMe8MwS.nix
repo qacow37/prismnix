@@ -316,6 +316,11 @@ let
             "file" = "teamchatmod-26.2+0.6.1-beta.jar";
             "hash" = "sha512-aoBbpk/AsmkpxrYYjEMDPl0GJQo5FCLEoKnWRA6n0+Foiq0G1jHerdd4UFlZN2iLdDDOfvhj/RW3YKeitlKpfQ==";
         };
+        _IDe3rGiD = {
+            "id" = "IDe3rGiD";
+            "file" = "teamchatmod-26.4+0.6.1-beta.jar";
+            "hash" = "sha512-Q3R4HrbUE9YFMhttlBLEvu6eAav3sYWq1ASrxw+vjJKbCPWgIbfd/AJm83RlMpTsPYHdPBU5JOBcaU8uytBq6g==";
+        };
     in {
         "zpkiWUF8" = _zpkiWUF8;
         "xhqIjZVQ" = _xhqIjZVQ;
@@ -380,6 +385,7 @@ let
         "VLnyedJO" = _VLnyedJO;
         "mIYBT6JP" = _mIYBT6JP;
         "jA3SGVUk" = _jA3SGVUk;
+        "IDe3rGiD" = _IDe3rGiD;
         "fabric-1.21" = _Gf0TGXsK;
         "fabric-1.21.1" = _Gf0TGXsK;
         "fabric-1.21.4" = _Gf0TGXsK;
@@ -404,6 +410,8 @@ let
         "fabric-26.1.2" = _mIYBT6JP;
         "fabric-26.2" = _jA3SGVUk;
         "fabric-26.3" = _jA3SGVUk;
+        "fabric-26.4.1" = _IDe3rGiD;
+        "fabric-26.4" = _IDe3rGiD;
         "pkg-1.21+0.1.0-alpha" = _zpkiWUF8;
         "pkg-1.21.1+0.1.0-alpha" = _xhqIjZVQ;
         "pkg-1.21.4+0.1.0-alpha" = _R8rKGz6r;
@@ -467,7 +475,8 @@ let
         "pkg-1.21.9+0.6.1-beta" = _VLnyedJO;
         "pkg-26.1+0.6.1-beta" = _mIYBT6JP;
         "pkg-26.2+0.6.1-beta" = _jA3SGVUk;
-        "default" = _jA3SGVUk;
+        "pkg-26.4+0.6.1-beta" = _IDe3rGiD;
+        "default" = _IDe3rGiD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "team-chat";

@@ -71,6 +71,11 @@ let
             "file" = "moarconcrete-neoforge-2.1.0-mc26.3-26.4.jar";
             "hash" = "sha512-GYkKFjZwpxIwaSzree6UMl2biYxGKs9/J4Bj9RJvQ/qHN9CesyPBT4Vn7HhVhEYURdwMwVkObZ0RxeCjkUhNyw==";
         };
+        _SQ5eovJy = {
+            "id" = "SQ5eovJy";
+            "file" = "moarconcrete-2.0.1+mc26.3.jar";
+            "hash" = "sha512-eZIMlPgNDnLgLTAUcQAGXqLLaQ1qOFvH37OefKul/L0bcaFzIW5BW5XPOOVnqyvsNCI9oglaM6t9e9JYaIZcCA==";
+        };
     in {
         "o1Fn2BFU" = _o1Fn2BFU;
         "6u0yGH1J" = _6u0yGH1J;
@@ -86,6 +91,7 @@ let
         "y85rPi5o" = _y85rPi5o;
         "aBtRxwqM" = _aBtRxwqM;
         "8Z7pYGxt" = _8Z7pYGxt;
+        "SQ5eovJy" = _SQ5eovJy;
         "fabric-1.21" = _hG50ZysI;
         "fabric-1.21.1" = _hG50ZysI;
         "fabric-1.21.2" = _PR1k3M6W;
@@ -102,8 +108,9 @@ let
         "fabric-26.1.1" = _qUY5VNEL;
         "fabric-26.1" = _qUY5VNEL;
         "fabric-26.2" = _2tTHooIt;
-        "fabric-26.3" = _ttEh4E8a;
-        "fabric-26.4" = _ttEh4E8a;
+        "fabric-26.3" = _SQ5eovJy;
+        "fabric-26.4" = _SQ5eovJy;
+        "fabric-26.4.1" = _SQ5eovJy;
         "neoforge-26.1.2" = _y85rPi5o;
         "neoforge-26.1.1" = _y85rPi5o;
         "neoforge-26.1" = _y85rPi5o;
@@ -124,7 +131,8 @@ let
         "pkg-2.1.0+mc26.1" = _y85rPi5o;
         "pkg-2.1.0+mc26.2" = _aBtRxwqM;
         "pkg-2.1.0+mc26.3" = _8Z7pYGxt;
-        "default" = _8Z7pYGxt;
+        "pkg-2.0.1+mc26.3" = _SQ5eovJy;
+        "default" = _SQ5eovJy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moar-concrete";

@@ -121,6 +121,11 @@ let
             "file" = "panda-anti-exploit-2.1.16+26.3.jar";
             "hash" = "sha512-G9pBeQRIVuNcu8D7pH5pGjtYyLjeKbjgoQA4MBtpA+TI+TWCqZqzesSVvDDnyED1LJdyOkYQPIo5pXd5/x3O4A==";
         };
+        _RnVTVCrZ = {
+            "id" = "RnVTVCrZ";
+            "file" = "panda-anti-exploit-2.1.17+26.3.jar";
+            "hash" = "sha512-SJYOnwVVtSQHZjJKvT5WHQI3QH7HzBcF0jz04nRlwKuZnqyL0OMlwgw1OnWBjz61D11JPOHRWpjisCtkgc+QqA==";
+        };
     in {
         "SYyHlghZ" = _SYyHlghZ;
         "mlIuYgS3" = _mlIuYgS3;
@@ -146,6 +151,7 @@ let
         "GeVvk8eW" = _GeVvk8eW;
         "60nC4cyb" = _60nC4cyb;
         "HDtoZUjv" = _HDtoZUjv;
+        "RnVTVCrZ" = _RnVTVCrZ;
         "fabric-1.21.4" = _mlIuYgS3;
         "fabric-1.21.5" = _nYZACmQZ;
         "fabric-1.21.6" = _twjE1tS6;
@@ -157,7 +163,7 @@ let
         "fabric-26.1.1" = _k0FpiNQ9;
         "fabric-26.1.2" = _k0FpiNQ9;
         "fabric-26.2" = _S1ZfMVpi;
-        "fabric-26.3" = _HDtoZUjv;
+        "fabric-26.3" = _RnVTVCrZ;
         "pkg-1.0.1_1.21.4" = _SYyHlghZ;
         "pkg-1.0.2_1.21.4" = _mlIuYgS3;
         "pkg-1.0.2_1.21.5" = _nYZACmQZ;
@@ -182,7 +188,8 @@ let
         "pkg-2.1.13+26.3" = _GeVvk8eW;
         "pkg-2.1.15+26.3" = _60nC4cyb;
         "pkg-2.1.16+26.3" = _HDtoZUjv;
-        "default" = _HDtoZUjv;
+        "pkg-2.1.17+26.3" = _RnVTVCrZ;
+        "default" = _RnVTVCrZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "panda-anti-exploit";

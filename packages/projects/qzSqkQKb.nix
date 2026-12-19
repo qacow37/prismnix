@@ -141,6 +141,21 @@ let
             "file" = "blastcraft-1.21.4-0.8.0.jar";
             "hash" = "sha512-/SA0wUeK+/bSE17MSENrEArC78Eq56WVveehVz+siTO77M8dYk38BsUj3BydVb0UJ6MY1wKagaxRPsb1U6879g==";
         };
+        _YQYVMWa3 = {
+            "id" = "YQYVMWa3";
+            "file" = "blastcraft-1.21.8-0.8.0.jar";
+            "hash" = "sha512-d7PZnH1TvbVXfJ7A/2GcPHkBa+T9rkYSv3ZgV9rU2bYZDQY9x6MOOkYimivFz7zPnXvl/XUBrYWgWCV3PfcGQA==";
+        };
+        _fNccdXzY = {
+            "id" = "fNccdXzY";
+            "file" = "blastcraft-1.21.11-0.8.0.jar";
+            "hash" = "sha512-H8eYpoKDdshVHjZ1pNOL6eSq2J4z2VUP32+Y8fgS/SouA/g20KZbS7WyMyC8ZkcJdYegSJF3bRS0ewtTU4Nnng==";
+        };
+        _iKzAsPYI = {
+            "id" = "iKzAsPYI";
+            "file" = "blastcraft-1.21.5-0.8.0.jar";
+            "hash" = "sha512-jKUh8kxb9VDXQHXxd5dhbcTVdFyC8pnW0HSb7aCKgXKD1w4HSx5xrw2OdXDeUMl7wBQxM5vuNPhQElzSFs9VkA==";
+        };
     in {
         "Eb37SyB9" = _Eb37SyB9;
         "sSE1ZwxS" = _sSE1ZwxS;
@@ -170,6 +185,9 @@ let
         "80eFBw5o" = _80eFBw5o;
         "YK74moRY" = _YK74moRY;
         "1Ue8KheH" = _1Ue8KheH;
+        "YQYVMWa3" = _YQYVMWa3;
+        "fNccdXzY" = _fNccdXzY;
+        "iKzAsPYI" = _iKzAsPYI;
         "forge-1.16.5" = _9k9uSmNC;
         "forge-1.17.1" = _sSE1ZwxS;
         "forge-1.18.2" = _8ZGPrA0L;
@@ -178,6 +196,9 @@ let
         "neoforge-1.20.1" = _YK74moRY;
         "neoforge-1.21.1" = _80eFBw5o;
         "neoforge-1.21.4" = _1Ue8KheH;
+        "neoforge-1.21.8" = _YQYVMWa3;
+        "neoforge-1.21.11" = _fNccdXzY;
+        "neoforge-1.21.5" = _iKzAsPYI;
         "pkg-1.16.5-0.2.0-0" = _Eb37SyB9;
         "pkg-1.17.1-0.2.1-0" = _sSE1ZwxS;
         "pkg-1.18.2-0.2.7-2" = _HNFucJYn;
@@ -206,7 +227,10 @@ let
         "pkg-1.21.1-0.8.0" = _80eFBw5o;
         "pkg-1.20.1-0.8.0" = _YK74moRY;
         "pkg-1.21.4-0.8.0" = _1Ue8KheH;
-        "default" = _1Ue8KheH;
+        "pkg-1.21.8-0.8.0" = _YQYVMWa3;
+        "pkg-1.21.11-0.8.0" = _fNccdXzY;
+        "pkg-1.21.5-0.8.0" = _iKzAsPYI;
+        "default" = _iKzAsPYI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blastcraft";

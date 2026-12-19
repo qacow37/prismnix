@@ -7656,6 +7656,31 @@ let
             "file" = "sophisticatedcore-26.2-1.5.46.2537.jar";
             "hash" = "sha512-QYGa4U48kgtFnz7FgtcVpNzWN1Kqx8ztSUObetidDFM/K/NCd/+aU04PkjdL48IHrOrToEeBCOMFr6v7M/D/Vw==";
         };
+        _unTlYZLX = {
+            "id" = "unTlYZLX";
+            "file" = "sophisticatedcore-26.2-1.5.50.2539.jar";
+            "hash" = "sha512-L4m6sCzbZ9ng3Xy7OAwV70lCY660orAJtoG9A+tmbx4ecOG+Fc8m7QZIwDQG0e2+SA13m97I0piTef+3d1BsZw==";
+        };
+        _FZLZkBSW = {
+            "id" = "FZLZkBSW";
+            "file" = "sophisticatedcore-26.3-1.5.52.2542.jar";
+            "hash" = "sha512-b9+wa7ugTU4Yhw6k/lu22euGAJZglgmNsy//fhBI8wqsENU1DVyobB2DtuPjpdCFBuuvCDMYqNVMlEKDvV/72w==";
+        };
+        _spl256Me = {
+            "id" = "spl256Me";
+            "file" = "sophisticatedcore-26.1.2-1.5.52.2540.jar";
+            "hash" = "sha512-6yk80GiQp+yrTldgBQjEnZYEqV2AODlTfoI7PjPIHwEPABhJ4W9sS/Pax//QoFvadhpST8Zk+BYdyGdC45dwAA==";
+        };
+        _ZEoB1nOm = {
+            "id" = "ZEoB1nOm";
+            "file" = "sophisticatedcore-1.20.1-1.5.49.2538.jar";
+            "hash" = "sha512-xronztfqjvdCWLBYbP8WrOytZ3uiaoPPvwa1p5zd2n5PdCkacBATwsGYpZ5BEqRkGKnbwF8+911J/ycwDKwBNQ==";
+        };
+        _MeaGiakb = {
+            "id" = "MeaGiakb";
+            "file" = "sophisticatedcore-1.21.1-1.5.51.2541.jar";
+            "hash" = "sha512-4SuIFbfynpF8E1VvioqthSy7lRJGOufCrFFxvOjUGTXHajnUUxpnyO4SukacK08hk0OyNj8WbPJFQO+Xsg1NJg==";
+        };
     in {
         "FQ8ZaES1" = _FQ8ZaES1;
         "utS0HjT3" = _utS0HjT3;
@@ -9188,12 +9213,17 @@ let
         "oqN7VOWT" = _oqN7VOWT;
         "8VFGxz5m" = _8VFGxz5m;
         "UAPQQX5L" = _UAPQQX5L;
-        "forge-1.20.1" = _dhjpc9g6;
+        "unTlYZLX" = _unTlYZLX;
+        "FZLZkBSW" = _FZLZkBSW;
+        "spl256Me" = _spl256Me;
+        "ZEoB1nOm" = _ZEoB1nOm;
+        "MeaGiakb" = _MeaGiakb;
+        "forge-1.20.1" = _ZEoB1nOm;
         "forge-1.19.2" = _LRDUyYPU;
         "forge-1.18.2" = _V4IQWqjA;
-        "neoforge-1.20.1" = _dhjpc9g6;
+        "neoforge-1.20.1" = _ZEoB1nOm;
         "neoforge-1.21" = _OZYFPweQ;
-        "neoforge-1.21.1" = _SK3rLYCp;
+        "neoforge-1.21.1" = _MeaGiakb;
         "neoforge-1.21.4" = _Y1qJG9xs;
         "neoforge-1.21.5" = _dCyifXzN;
         "neoforge-1.21.8" = _lV1SC54S;
@@ -9201,9 +9231,9 @@ let
         "neoforge-1.21.11" = _IkmqeDh0;
         "neoforge-26.1" = _vs1lexI2;
         "neoforge-26.1.1" = _vs1lexI2;
-        "neoforge-26.1.2" = _oqN7VOWT;
-        "neoforge-26.2" = _UAPQQX5L;
-        "neoforge-26.3" = _8VFGxz5m;
+        "neoforge-26.1.2" = _spl256Me;
+        "neoforge-26.2" = _unTlYZLX;
+        "neoforge-26.3" = _FZLZkBSW;
         "pkg-1.20.1-0.6.27.687" = _FQ8ZaES1;
         "pkg-1.21-0.6.36.688" = _utS0HjT3;
         "pkg-1.20.1-0.6.28.691" = _kBIcEE8L;
@@ -10732,7 +10762,12 @@ let
         "pkg-26.1.2-1.5.48.2536" = _oqN7VOWT;
         "pkg-26.3-1.5.48.2535" = _8VFGxz5m;
         "pkg-26.2-1.5.46.2537" = _UAPQQX5L;
-        "default" = _UAPQQX5L;
+        "pkg-26.2-1.5.50.2539" = _unTlYZLX;
+        "pkg-26.3-1.5.52.2542" = _FZLZkBSW;
+        "pkg-26.1.2-1.5.52.2540" = _spl256Me;
+        "pkg-1.20.1-1.5.49.2538" = _ZEoB1nOm;
+        "pkg-1.21.1-1.5.51.2541" = _MeaGiakb;
+        "default" = _MeaGiakb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-core";

@@ -131,6 +131,11 @@ let
             "file" = "oneworldfolder-1.1.4-26.3.jar";
             "hash" = "sha512-y93T44rVssKoxYtSXu1AUCAFRp+W8HAph7IXkNyKcRKiQGEQ5KhZ30oihbgbrbMDI5cfgsgmC5dPIhl3uX8KYQ==";
         };
+        _6yf3WyK4 = {
+            "id" = "6yf3WyK4";
+            "file" = "oneworldfolder-1.1.5-26.4.1.jar";
+            "hash" = "sha512-g6wT4qVwQDjj0SpRqaouyS7DOWro6YbJI+rj2ZuHhWWs04UzJwt1kUnzMRGP8Bn7xG3sg2IWq/zsGPj3egDlPg==";
+        };
     in {
         "FWDTR0Ff" = _FWDTR0Ff;
         "l5qqfnn2" = _l5qqfnn2;
@@ -158,6 +163,7 @@ let
         "P3WmKWRe" = _P3WmKWRe;
         "YTF5TYVL" = _YTF5TYVL;
         "T7GQjqQ8" = _T7GQjqQ8;
+        "6yf3WyK4" = _6yf3WyK4;
         "fabric-1.20.1" = _FWDTR0Ff;
         "fabric-1.20.2" = _l5qqfnn2;
         "fabric-1.20.4" = _YG3MppA0;
@@ -179,7 +185,8 @@ let
         "fabric-26.1.1" = _P3WmKWRe;
         "fabric-26.1.2" = _P3WmKWRe;
         "fabric-26.2" = _YTF5TYVL;
-        "fabric-26.3" = _T7GQjqQ8;
+        "fabric-26.3" = _6yf3WyK4;
+        "fabric-26.4.1" = _6yf3WyK4;
         "pkg-1.0.2" = _FWDTR0Ff;
         "pkg-1.0.3" = _l5qqfnn2;
         "pkg-1.0.4" = _BMY0KlEE;
@@ -201,7 +208,8 @@ let
         "pkg-1.1.2" = _SzguDt0V;
         "pkg-1.1.3" = _YTF5TYVL;
         "pkg-1.1.4" = _T7GQjqQ8;
-        "default" = _T7GQjqQ8;
+        "pkg-1.1.5" = _6yf3WyK4;
+        "default" = _6yf3WyK4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "one-world-folder";

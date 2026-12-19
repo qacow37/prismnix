@@ -66,6 +66,16 @@ let
             "file" = "commandblockstaff-0.5.0-neoforge.jar";
             "hash" = "sha512-B7nnkdmC8GRWIV/TTiQIbUj+8ahzF5gycBj81klMhqgnjuxLt40kNSyePldSkMh9I3D+KG9AxCq9fGh6sZpdPw==";
         };
+        _5fhu0l8h = {
+            "id" = "5fhu0l8h";
+            "file" = "commandblockstaff-0.5.5-fabric.jar";
+            "hash" = "sha512-nwfrK70MKsOCUdlTvifCC3vWVQM5/37JRP7krvBYGqvR8KD9J2s0Cvm8IN6Uhkf2S5tdIt6QM2buBGTyIQMTAQ==";
+        };
+        _AxrcpxXa = {
+            "id" = "AxrcpxXa";
+            "file" = "commandblockstaff-0.5.5-neoforge.jar";
+            "hash" = "sha512-eVDmE8eeEvylgW7C1CpHYjl/QzfV3J+PIaOAojU1fjMIs44khkjpuadJgw4lBnbLnY1qnHacWx+O05PrJKrHQA==";
+        };
     in {
         "IDTYTrqJ" = _IDTYTrqJ;
         "GOm2yKgk" = _GOm2yKgk;
@@ -80,10 +90,12 @@ let
         "HutHGGtk" = _HutHGGtk;
         "hmWFeKDP" = _hmWFeKDP;
         "vOYOvMz9" = _vOYOvMz9;
-        "fabric-1.21" = _hmWFeKDP;
-        "fabric-1.21.1" = _hmWFeKDP;
-        "neoforge-1.21" = _vOYOvMz9;
-        "neoforge-1.21.1" = _vOYOvMz9;
+        "5fhu0l8h" = _5fhu0l8h;
+        "AxrcpxXa" = _AxrcpxXa;
+        "fabric-1.21" = _5fhu0l8h;
+        "fabric-1.21.1" = _5fhu0l8h;
+        "neoforge-1.21" = _AxrcpxXa;
+        "neoforge-1.21.1" = _AxrcpxXa;
         "pkg-0.1.0" = _IDTYTrqJ;
         "pkg-0.2.0" = _h8pvKoPZ;
         "pkg-0.3.0" = _iJQjsJES;
@@ -91,7 +103,8 @@ let
         "pkg-0.4.5-dev1" = _2kQrvKtO;
         "pkg-0.4.5-dev2" = _HutHGGtk;
         "pkg-0.5.0" = _vOYOvMz9;
-        "default" = _vOYOvMz9;
+        "pkg-0.5.5" = _AxrcpxXa;
+        "default" = _AxrcpxXa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "command_block_staff_addon";

@@ -351,6 +351,56 @@ let
             "file" = "fiw-tools-neoforge-1.21.1-1.3.4.jar";
             "hash" = "sha512-dhxiEgkGJMxkWonSJjaEzKWenaYq0IVNxdgl5LhNY4LoBExCbNtEADFuABfIwRiSLZXI20sbxSYtOZtPTxt9Hw==";
         };
+        _HXt2H7KO = {
+            "id" = "HXt2H7KO";
+            "file" = "fiw-tools-fabric-26.3-1.3.5.jar";
+            "hash" = "sha512-5w23DobDu0nNptTYEJBcBdNsZCYqs2Oa+mzKEqXB9GAdgKWfIvMxQyTxzHxjJnFw5AIqTWl2iW3mJ4+i1nktrg==";
+        };
+        _fNkGMVzy = {
+            "id" = "fNkGMVzy";
+            "file" = "fiw-tools-neoforge-26.3-1.3.5.jar";
+            "hash" = "sha512-tXUzg1tgPOcOHO4mvlw2Ppw5Fm1rQNRWHr2SlQMaOBwaB9Q4Sis9bGtrGIVGgk5fyQjRkxs+I6Mvrt8cCCBXxg==";
+        };
+        _X6SQQcNF = {
+            "id" = "X6SQQcNF";
+            "file" = "fiw-tools-fabric-26.1.2-1.3.5.jar";
+            "hash" = "sha512-dm6jnMH3vWViTe2jotKnMDgfAJ9XsSJ04l4ykaDLrfBytugnQ6HyrS1aGYDUDFXsThnSMbheoDLeNIu0DdM5QA==";
+        };
+        _PWNe1WTy = {
+            "id" = "PWNe1WTy";
+            "file" = "fiw-tools-neoforge-26.1.2-1.3.5.jar";
+            "hash" = "sha512-UPuMnZaVhstuVzk88Oky4YruTGvgJ9VGe7oQTWa9PJTEpLFv3mq5Wq4RwdZuYfr3NpeExJUfCcDY6pzLJTnnhA==";
+        };
+        _ZvOi4Rqh = {
+            "id" = "ZvOi4Rqh";
+            "file" = "fiw-tools-fabric-1.21.11-1.3.5.jar";
+            "hash" = "sha512-SiHcVg1uzwR3ygjA6mqS5pa9FlxwF+tH77oNyM77ffgfGKExAdZYAe96wwxGsV3K7EgrcUSjGy/sKg5YQN8quQ==";
+        };
+        _MLIMB16f = {
+            "id" = "MLIMB16f";
+            "file" = "fiw-tools-neoforge-1.21.11-1.3.5.jar";
+            "hash" = "sha512-Ey6loYDk4SmDQG5KyYsBoyhu70Qa0NxK+Qts+yeX7w8MIflbQ++yZGz7L0WRbB+va14TR1Ylelohv3QVe/b0nQ==";
+        };
+        _g0YqcVKx = {
+            "id" = "g0YqcVKx";
+            "file" = "fiw-tools-fabric-1.21.8-1.3.5.jar";
+            "hash" = "sha512-jvft8M1OaQqCCjhHT1JWeVkdmehraAmKsnyfc5ecOKfYp2gVF5jbaIdcBFqJRIOGUGow4UuxfOop4Suk3fFuAg==";
+        };
+        _hDWc61ie = {
+            "id" = "hDWc61ie";
+            "file" = "fiw-tools-neoforge-1.21.8-1.3.5.jar";
+            "hash" = "sha512-3nSmpwRmSAiqQAd0M7PpN688UOUNAo3hXNFpXVWIxc+Ee+oHSkNMF9Q4HLStSYdoPwGfIf7H6aAuHX8oDRXh3g==";
+        };
+        _FOxcXDBP = {
+            "id" = "FOxcXDBP";
+            "file" = "fiw-tools-fabric-1.21.1-1.3.5.jar";
+            "hash" = "sha512-qFsbN/2fdA/FBnBaLMrMEIyY/P0ZFTbBsFR73BltweaAIy5Vd0pxHi148Acdxmm/059kJ+yiOVpJgZELVvqJng==";
+        };
+        _6F51K3Qx = {
+            "id" = "6F51K3Qx";
+            "file" = "fiw-tools-neoforge-1.21.1-1.3.5.jar";
+            "hash" = "sha512-NPL96hrB5tf87ovgJvOHFvao7eMfJ+h8W+9g9AsoMDJz6WLYkrxJ3/+1CGv6RJmbCDLlVFSCr1Aj1gCJT56V6Q==";
+        };
     in {
         "FH9UFXn0" = _FH9UFXn0;
         "Otu4hcJB" = _Otu4hcJB;
@@ -422,16 +472,26 @@ let
         "KisRGQBv" = _KisRGQBv;
         "Ne0IdLM0" = _Ne0IdLM0;
         "pDTNiBPa" = _pDTNiBPa;
-        "fabric-26.1.2" = _4dqYSkDm;
-        "fabric-1.21.11" = _sNZ2txCr;
-        "fabric-1.21.1" = _Ne0IdLM0;
-        "fabric-1.21.8" = _2FrhUqw7;
-        "fabric-26.3" = _aL6KgvYk;
-        "neoforge-1.21.11" = _wHRgTjIy;
-        "neoforge-1.21.1" = _pDTNiBPa;
-        "neoforge-1.21.8" = _KisRGQBv;
-        "neoforge-26.3" = _VcC3pGr5;
-        "neoforge-26.1.2" = _H9xhIYpm;
+        "HXt2H7KO" = _HXt2H7KO;
+        "fNkGMVzy" = _fNkGMVzy;
+        "X6SQQcNF" = _X6SQQcNF;
+        "PWNe1WTy" = _PWNe1WTy;
+        "ZvOi4Rqh" = _ZvOi4Rqh;
+        "MLIMB16f" = _MLIMB16f;
+        "g0YqcVKx" = _g0YqcVKx;
+        "hDWc61ie" = _hDWc61ie;
+        "FOxcXDBP" = _FOxcXDBP;
+        "6F51K3Qx" = _6F51K3Qx;
+        "fabric-26.1.2" = _X6SQQcNF;
+        "fabric-1.21.11" = _ZvOi4Rqh;
+        "fabric-1.21.1" = _FOxcXDBP;
+        "fabric-1.21.8" = _g0YqcVKx;
+        "fabric-26.3" = _HXt2H7KO;
+        "neoforge-1.21.11" = _MLIMB16f;
+        "neoforge-1.21.1" = _6F51K3Qx;
+        "neoforge-1.21.8" = _hDWc61ie;
+        "neoforge-26.3" = _fNkGMVzy;
+        "neoforge-26.1.2" = _PWNe1WTy;
         "pkg-1.0.0" = _Otu4hcJB;
         "pkg-1.0.1" = _c4M3TBUB;
         "pkg-1.0.2" = _moOIkvpW;
@@ -446,7 +506,8 @@ let
         "pkg-1.3.2" = _61iRpCID;
         "pkg-1.3.3" = _DtPS4VTV;
         "pkg-1.3.4" = _pDTNiBPa;
-        "default" = _pDTNiBPa;
+        "pkg-1.3.5" = _6F51K3Qx;
+        "default" = _6F51K3Qx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fiw-custom-items";

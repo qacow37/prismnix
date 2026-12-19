@@ -331,6 +331,16 @@ let
             "file" = "DragNs_Livestock_Overhaul-1.21.1-4.0.1.jar";
             "hash" = "sha512-rkeS8zaoUPJqhdWP9ifN3iDfjxzwZm2zIzzH+0Io3VIhvpxxs3BGZSHfmgZHeoY57cTYp/2hwmnCt8Di913dAw==";
         };
+        _tC0DBCeA = {
+            "id" = "tC0DBCeA";
+            "file" = "DragNs_Livestock_Overhaul-1.20.1-4.0.2.jar";
+            "hash" = "sha512-8f4VccL2OGc4phhcbqvcrM9J3FzANAX1XzB+0Vnf+jtWdIihSYN8Mgo/IVrMPaiOKDRM8frIRKIzzs8wklLTrw==";
+        };
+        _ho2tnioy = {
+            "id" = "ho2tnioy";
+            "file" = "DragNs_Livestock_Overhaul-1.21.1-4.0.2.jar";
+            "hash" = "sha512-Wlx1ViC08N8U7H1A1GHgoclNGJuh24whek6t7D6XGeT9lFc9aztzem/Hoaf6hI8+nkBDfhgarRkY+mrB2Kr63g==";
+        };
     in {
         "5WFU809a" = _5WFU809a;
         "S0qhRFOh" = _S0qhRFOh;
@@ -398,9 +408,11 @@ let
         "ptAyXl4H" = _ptAyXl4H;
         "wcXfrBBD" = _wcXfrBBD;
         "g3xQnOQG" = _g3xQnOQG;
+        "tC0DBCeA" = _tC0DBCeA;
+        "ho2tnioy" = _ho2tnioy;
         "forge-1.18.2" = _963G6fbc;
-        "forge-1.20.1" = _wcXfrBBD;
-        "neoforge-1.21.1" = _g3xQnOQG;
+        "forge-1.20.1" = _tC0DBCeA;
+        "neoforge-1.21.1" = _ho2tnioy;
         "pkg-1.18.2-1.0" = _5WFU809a;
         "pkg-1.18.2-1.0.1" = _S0qhRFOh;
         "pkg-1.18.2-1.1" = _J6LsgGXo;
@@ -463,7 +475,9 @@ let
         "pkg-4.0" = _ptAyXl4H;
         "pkg-4.0.1-1.20.1" = _wcXfrBBD;
         "pkg-4.0.1-1.21.1" = _g3xQnOQG;
-        "default" = _g3xQnOQG;
+        "pkg-4.0.2-1.20.1" = _tC0DBCeA;
+        "pkg-4.0.2-1.21.1" = _ho2tnioy;
+        "default" = _ho2tnioy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dragns-livestock-overhaul";

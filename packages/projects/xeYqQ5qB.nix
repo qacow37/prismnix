@@ -36,6 +36,11 @@ let
             "file" = "evil_beetroot-0.14.4.jar";
             "hash" = "sha512-Z1Ik19zA9skU2w84NdPEMiTd313YtDIvE74XQar/FCnx33qeurXL3KOUYYDpIu6+e6jfxs/yvUJcutakx72fMg==";
         };
+        _nzdOtXJ2 = {
+            "id" = "nzdOtXJ2";
+            "file" = "evil_beetroot-0.14.4.jar";
+            "hash" = "sha512-XKHrLTvQfLT9lO+0MyQopYuSdMK6AsKXNLrwMfNDvC3ufCDwAWiippGlVHe5koDZdZxA9td4/rOOc7GLk2pLtA==";
+        };
     in {
         "kr0levQN" = _kr0levQN;
         "VVQdKYQZ" = _VVQdKYQZ;
@@ -44,15 +49,17 @@ let
         "B1tZUuaG" = _B1tZUuaG;
         "EGyg2CU9" = _EGyg2CU9;
         "jzvMo76J" = _jzvMo76J;
+        "nzdOtXJ2" = _nzdOtXJ2;
         "fabric-1.20.1" = _jzvMo76J;
+        "forge-1.20.1" = _nzdOtXJ2;
         "pkg-0.4.1" = _kr0levQN;
         "pkg-0.4.2" = _VVQdKYQZ;
         "pkg-0.4.3" = _wYjJfn40;
         "pkg-0.12.1" = _KPQSJUjb;
         "pkg-0.12.2" = _B1tZUuaG;
         "pkg-0.14.1" = _EGyg2CU9;
-        "pkg-0.14.4" = _jzvMo76J;
-        "default" = _jzvMo76J;
+        "pkg-0.14.4" = _nzdOtXJ2;
+        "default" = _nzdOtXJ2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "evil-beetroot";

@@ -276,6 +276,16 @@ let
             "file" = "OverpoweredMending-26.3-25.jar";
             "hash" = "sha512-+GkvcpCHmWvbo1c/LTHRaGHGnS9ybKtqf+k96hjUBMHmNJIrzXehehgAwS4iEdgEBUNJZEsDwa2Ty3tIJnNh+Q==";
         };
+        _SacYjBxT = {
+            "id" = "SacYjBxT";
+            "file" = "OverpoweredMending-26.4-25.jar";
+            "hash" = "sha512-UeDFogj80iVSRKDO+M6/51yv40c/qPvtLZuTvYuW5RyL/1vwqy6SO/7c6abu42mWg3QtsHH7zlv+gV7BwZrZ1A==";
+        };
+        _cBDFgsIV = {
+            "id" = "cBDFgsIV";
+            "file" = "OverpoweredMending-26.4.1-25.jar";
+            "hash" = "sha512-x+DG5QVgRD9u8TF1fJVGW/N7USqBxVwz/e7Aen8HgyubP6cBYfKYEzePQ7CHCyzwEdLUntjXUcBzkQaWUOg8eQ==";
+        };
     in {
         "Ots4Ki7d" = _Ots4Ki7d;
         "lfPgjcbt" = _lfPgjcbt;
@@ -332,6 +342,8 @@ let
         "32N8i9vb" = _32N8i9vb;
         "sc1dp98d" = _sc1dp98d;
         "jDHxf2OB" = _jDHxf2OB;
+        "SacYjBxT" = _SacYjBxT;
+        "cBDFgsIV" = _cBDFgsIV;
         "fabric-1.16.5" = _Ots4Ki7d;
         "fabric-1.17" = _lfPgjcbt;
         "fabric-1.17.1" = _1Rbuydxb;
@@ -368,6 +380,8 @@ let
         "fabric-26.1.2" = _duOul2SE;
         "fabric-26.2" = _32N8i9vb;
         "fabric-26.3" = _jDHxf2OB;
+        "fabric-26.4" = _SacYjBxT;
+        "fabric-26.4.1" = _cBDFgsIV;
         "forge-1.16.5" = _Ots4Ki7d;
         "forge-1.17.1" = _1Rbuydxb;
         "forge-1.18" = _8Zn4Ne9V;
@@ -400,6 +414,8 @@ let
         "forge-26.1.2" = _duOul2SE;
         "forge-26.2" = _32N8i9vb;
         "forge-26.3" = _jDHxf2OB;
+        "forge-26.4" = _SacYjBxT;
+        "forge-26.4.1" = _cBDFgsIV;
         "neoforge-1.20.6" = _4fC9oeXi;
         "neoforge-1.21" = _t2WzDf61;
         "neoforge-1.21.1" = _IazMYtZP;
@@ -418,6 +434,8 @@ let
         "neoforge-26.1.2" = _duOul2SE;
         "neoforge-26.2" = _32N8i9vb;
         "neoforge-26.3" = _jDHxf2OB;
+        "neoforge-26.4" = _SacYjBxT;
+        "neoforge-26.4.1" = _cBDFgsIV;
         "pkg-1.16.5-2.2.3" = _Ots4Ki7d;
         "pkg-1.17-2.2.3" = _lfPgjcbt;
         "pkg-1.17.1-2.2.4" = _ZrM1DDGN;
@@ -473,7 +491,9 @@ let
         "pkg-26.2-26.2.0.2" = _32N8i9vb;
         "pkg-26.3-26.3.0.1" = _sc1dp98d;
         "pkg-26.3-26.3.0.2" = _jDHxf2OB;
-        "default" = _jDHxf2OB;
+        "pkg-26.4-26.4.0.1" = _SacYjBxT;
+        "pkg-26.4.1-26.4.1.1" = _cBDFgsIV;
+        "default" = _cBDFgsIV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "overpoweredmending";

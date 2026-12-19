@@ -526,6 +526,11 @@ let
             "file" = "smoothskies-2.12.3+26.4-fabric.jar";
             "hash" = "sha512-kr5LXYgscuHtgvtXn1YgEApMb02KndcGn+zJ09doQ0MSi5T80k7rv+AbIk+AYZMv+BlCE9vpWXqfTgtpsGepPg==";
         };
+        _wb1KUffr = {
+            "id" = "wb1KUffr";
+            "file" = "smoothskies-2.12.4+26.4-fabric.jar";
+            "hash" = "sha512-niFsJmoeuKVr3KvhiXFkHJTVvIfez4AEnlR/TW9p2yVSNMvatjuD7mnXI2C+QQi9d4B1nT8CbSB0+0PFUchFVg==";
+        };
     in {
         "cl8pu1uW" = _cl8pu1uW;
         "7ZqhEuGd" = _7ZqhEuGd;
@@ -632,6 +637,7 @@ let
         "cRBy7YQU" = _cRBy7YQU;
         "3WSoosE4" = _3WSoosE4;
         "si7xeipf" = _si7xeipf;
+        "wb1KUffr" = _wb1KUffr;
         "fabric-1.19" = _cl8pu1uW;
         "fabric-1.19.1" = _cl8pu1uW;
         "fabric-1.19.2" = _cl8pu1uW;
@@ -658,7 +664,8 @@ let
         "fabric-26.1.2" = _ZMvSQUef;
         "fabric-26.2" = _ZMvSQUef;
         "fabric-26.3" = _cRBy7YQU;
-        "fabric-26.4" = _si7xeipf;
+        "fabric-26.4" = _wb1KUffr;
+        "fabric-26.4.1" = _wb1KUffr;
         "neoforge-1.20.4" = _SEjuslOB;
         "neoforge-1.20.5" = _4EU0Smxx;
         "neoforge-1.20.6" = _4EU0Smxx;
@@ -701,7 +708,8 @@ let
         "pkg-2.12.1" = _uKs9UjND;
         "pkg-2.12.2" = _3WSoosE4;
         "pkg-2.12.3" = _si7xeipf;
-        "default" = _si7xeipf;
+        "pkg-2.12.4" = _wb1KUffr;
+        "default" = _wb1KUffr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-skies";

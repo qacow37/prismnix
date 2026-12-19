@@ -631,6 +631,21 @@ let
             "file" = "smooththirdpersoncamera-mc26.4-neoforge-2.0.0.jar";
             "hash" = "sha512-mD9DKfzVTns9pzTsEDnVFLCFjQp2HP9vulgPpKCyexEAf1NP9aL282QFPMTsEds0OU8HqnTwIhTYrBFSSVSocA==";
         };
+        _G3pzqLXl = {
+            "id" = "G3pzqLXl";
+            "file" = "smooththirdpersoncamera-mc26.4.1-fabric-2.0.0.jar";
+            "hash" = "sha512-YJFNRE+JThk/SEWfjmqQ74dIc5feRBeRtrWAUUtKLcntdTxtJ2V5MsdJKex0Xzn6tZ1Bb2IiT9dEzri19E/4fQ==";
+        };
+        _XRekmxDN = {
+            "id" = "XRekmxDN";
+            "file" = "smooththirdpersoncamera-mc26.4.1-neoforge-2.0.0.jar";
+            "hash" = "sha512-hthf4jbhh+2KcM08K93GzpQ+edZ+3KbMliJ2pE9pT/Bdl2UEWJAypstLJz6cw4o3GFn+DqIi++m/UHviBw2XEQ==";
+        };
+        _SRhaYAOv = {
+            "id" = "SRhaYAOv";
+            "file" = "smooththirdpersoncamera-mc26.4.1-forge-2.0.0.jar";
+            "hash" = "sha512-2VhPJnDZMmBCkcwUYkv+aF9EnR5jj0eUSVVVEET7nufaa2ZO/Ugldn6x9VuQou/E9oHZGntm+kvZnW1VkzPdzQ==";
+        };
     in {
         "k3714PG1" = _k3714PG1;
         "opDiu7JB" = _opDiu7JB;
@@ -758,6 +773,9 @@ let
         "Fcr2jWuj" = _Fcr2jWuj;
         "DpsNRGDF" = _DpsNRGDF;
         "qtbKCuIW" = _qtbKCuIW;
+        "G3pzqLXl" = _G3pzqLXl;
+        "XRekmxDN" = _XRekmxDN;
+        "SRhaYAOv" = _SRhaYAOv;
         "fabric-1.19.4" = _max4Sp0A;
         "fabric-1.20" = _Y71D0hug;
         "fabric-1.20.1" = _Y71D0hug;
@@ -825,6 +843,7 @@ let
         "fabric-26.4-pre-3" = _2KXYw12S;
         "fabric-26.4-rc-1" = _Fcr2jWuj;
         "fabric-26.4" = _DpsNRGDF;
+        "fabric-26.4.1" = _G3pzqLXl;
         "forge-1.21.1" = _TWbaDZqq;
         "forge-1.21.3" = _opDiu7JB;
         "forge-1.21.4" = _opDiu7JB;
@@ -850,6 +869,7 @@ let
         "forge-1.12.2" = _7CFxEZJ4;
         "forge-1.8.9" = _viVPWb3C;
         "forge-1.7.10" = _OU0CI9rt;
+        "forge-26.4.1" = _SRhaYAOv;
         "neoforge-1.21.11" = _JwlOn6eJ;
         "neoforge-1.20.1" = _zTw5i6JM;
         "neoforge-26.1" = _hbsFxeBG;
@@ -859,6 +879,7 @@ let
         "neoforge-26.2" = _D121RLKS;
         "neoforge-26.3" = _TYPerm5Z;
         "neoforge-26.4" = _qtbKCuIW;
+        "neoforge-26.4.1" = _XRekmxDN;
         "pkg-1.0.0" = _UAsIY6p5;
         "pkg-1.0.0-mc1.19.4-only" = _max4Sp0A;
         "pkg-1.0.0-mc1.20x" = _Y71D0hug;
@@ -968,7 +989,10 @@ let
         "pkg-26.12.04-mc26.4-rc-1" = _Fcr2jWuj;
         "pkg-2.0.0+mc26.4-fabric" = _DpsNRGDF;
         "pkg-2.0.0+mc26.4-neoforge" = _qtbKCuIW;
-        "default" = _qtbKCuIW;
+        "pkg-2.0.0+mc26.4.1-fabric" = _G3pzqLXl;
+        "pkg-2.0.0+mc26.4.1-neoforge" = _XRekmxDN;
+        "pkg-2.0.0+mc26.4.1-forge" = _SRhaYAOv;
+        "default" = _SRhaYAOv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smooth-third-person-camera";

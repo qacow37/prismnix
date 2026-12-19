@@ -211,6 +211,11 @@ let
             "file" = "CodeChickenCore-1.5.2.jar";
             "hash" = "sha512-77WOHXZkkvITHpGmD3aQUJF1sOfSQVvFwCTI5qFVT/ZHHSoaHJ5crNClDmxYoK32jaZIkvBnsR29Y+NbQLmqUQ==";
         };
+        _EoI1MIGm = {
+            "id" = "EoI1MIGm";
+            "file" = "CodeChickenCore-1.5.3.jar";
+            "hash" = "sha512-9R0Vbz88zi9Xx9DCn9JhTYpwpmiYUi0GcJk/ro9z6zgnajdZTFBZsS2fAaOL1UPRqr+pgrfpqXBgxDfyOE1JLg==";
+        };
     in {
         "xRBzYXTs" = _xRBzYXTs;
         "uK1V66Fl" = _uK1V66Fl;
@@ -254,7 +259,8 @@ let
         "gQwE492I" = _gQwE492I;
         "AWwV5YlZ" = _AWwV5YlZ;
         "VO8sncdi" = _VO8sncdi;
-        "forge-1.7.10" = _VO8sncdi;
+        "EoI1MIGm" = _EoI1MIGm;
+        "forge-1.7.10" = _EoI1MIGm;
         "pkg-1.1.6" = _xRBzYXTs;
         "pkg-1.1.11" = _uK1V66Fl;
         "pkg-1.1.12" = _Kkamxbzk;
@@ -297,7 +303,8 @@ let
         "pkg-1.5.1" = _gQwE492I;
         "pkg-1.4.24" = _AWwV5YlZ;
         "pkg-1.5.2" = _VO8sncdi;
-        "default" = _VO8sncdi;
+        "pkg-1.5.3" = _EoI1MIGm;
+        "default" = _EoI1MIGm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "codechickencore-unofficial";

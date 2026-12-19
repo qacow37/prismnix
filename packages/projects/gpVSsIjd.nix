@@ -781,6 +781,16 @@ let
             "file" = "H1-(1.20.x)(fabric).jar";
             "hash" = "sha512-5YoUtfFGULDwYdf2REheQRQ1TdLvMSsJ4GXM+6vLmXWp0AK1qYi810kEL7sLo1dScwWtXOAqVFGFtT5CBYNYTg==";
         };
+        _F0det3Lj = {
+            "id" = "F0det3Lj";
+            "file" = "H1-(1.21.x-1.21.8)(fabric).jar";
+            "hash" = "sha512-8Jjna3ryYjKPVyQatdA0rXTkXNy0/YHUYAGIXd8eNYbG2w5cfEHA1d21ppBeb7SUukhq8ZPu6kYVzucg5jR6nA==";
+        };
+        _5m1RteCw = {
+            "id" = "5m1RteCw";
+            "file" = "H1-(1.21.9-1.21.10)(fabric).jar";
+            "hash" = "sha512-Uyphnx15ouGsnUFjxUZRnPFPkLATGzMu0tgZSR9NCD2jiv6lJpCG1vHqM7gU+AYKnDnpdK1kSzlCu3C0hX5Tiw==";
+        };
     in {
         "yv9bdozo" = _yv9bdozo;
         "gHI2zu2w" = _gHI2zu2w;
@@ -938,6 +948,8 @@ let
         "3OFtorAG" = _3OFtorAG;
         "jAlCWiWS" = _jAlCWiWS;
         "3KAP7ZX2" = _3KAP7ZX2;
+        "F0det3Lj" = _F0det3Lj;
+        "5m1RteCw" = _5m1RteCw;
         "forge-1.21.5" = _NVHnXVwA;
         "forge-1.19.2" = _kf6daeUA;
         "forge-1.20" = _YlYnS7vv;
@@ -981,8 +993,8 @@ let
         "forge-1.12.2" = _zdUsRlHX;
         "fabric-1.20.1" = _3KAP7ZX2;
         "fabric-1.19.2" = _jAlCWiWS;
-        "fabric-1.21.5" = _unS2otqS;
-        "fabric-1.21.4" = _tttxk2Al;
+        "fabric-1.21.5" = _F0det3Lj;
+        "fabric-1.21.4" = _F0det3Lj;
         "fabric-1.18.2" = _3OFtorAG;
         "fabric-1.16.5" = _NXUbtrOR;
         "fabric-1.14.4" = _1ad4hdqb;
@@ -1008,6 +1020,15 @@ let
         "fabric-1.20.3" = _3KAP7ZX2;
         "fabric-1.20.2" = _3KAP7ZX2;
         "fabric-1.20" = _3KAP7ZX2;
+        "fabric-1.21.8" = _F0det3Lj;
+        "fabric-1.21.7" = _F0det3Lj;
+        "fabric-1.21.6" = _F0det3Lj;
+        "fabric-1.21.3" = _F0det3Lj;
+        "fabric-1.21.2" = _F0det3Lj;
+        "fabric-1.21.1" = _F0det3Lj;
+        "fabric-1.21" = _F0det3Lj;
+        "fabric-1.21.10" = _5m1RteCw;
+        "fabric-1.21.9" = _5m1RteCw;
         "neoforge-1.20.4" = _1UWD42vg;
         "neoforge-1.20.5" = _nH0ZcgFU;
         "neoforge-1.20.6" = _ZDO3n0XA;
@@ -1150,7 +1171,9 @@ let
         "pkg-H1-(1.18.x)(fabric)" = _3OFtorAG;
         "pkg-H1-(1.19.x)(fabric)" = _jAlCWiWS;
         "pkg-H1-(1.20.x)(fabric)" = _3KAP7ZX2;
-        "default" = _3KAP7ZX2;
+        "pkg-H1-(1.21.x-1.21.8)(fabric)" = _F0det3Lj;
+        "pkg-H1-(1.21.9-1.21.10)(fabric)" = _5m1RteCw;
+        "default" = _5m1RteCw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hidename";

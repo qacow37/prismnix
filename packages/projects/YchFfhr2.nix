@@ -41,6 +41,11 @@ let
             "file" = "totembar-1.0.3.jar";
             "hash" = "sha512-8Jzbau29F5VXszgXOCvMNcdMvjLuQKjrgZZDGhFHc5H8BLY/N+2ex8drKEvEtZYJpEaOk0sDtEokVmCgb26Dzg==";
         };
+        _TSJzimOR = {
+            "id" = "TSJzimOR";
+            "file" = "totembar-1.0.3+26.4.1.jar";
+            "hash" = "sha512-xaA0lQ3CQs/1U3nOI1covcF21CAFSCWhrQkufAacds3VSxfmFVI0CKvpiCEqW5tE/+vCPy9ao3beZ4UwMYgMQg==";
+        };
     in {
         "RpNkKWPx" = _RpNkKWPx;
         "CXQwSxPj" = _CXQwSxPj;
@@ -50,6 +55,7 @@ let
         "EtYiymM9" = _EtYiymM9;
         "kacK7jrK" = _kacK7jrK;
         "mjuRkvqt" = _mjuRkvqt;
+        "TSJzimOR" = _TSJzimOR;
         "fabric-1.21.5" = _wz7YfSUC;
         "fabric-1.21.6" = _BGlGXoHt;
         "fabric-1.21.7" = _BGlGXoHt;
@@ -67,11 +73,13 @@ let
         "fabric-26.1.1" = _kacK7jrK;
         "fabric-26.1.2" = _kacK7jrK;
         "fabric-26.3" = _mjuRkvqt;
+        "fabric-26.4.1" = _TSJzimOR;
+        "fabric-26.4" = _TSJzimOR;
         "pkg-1.0.0" = _RpNkKWPx;
         "pkg-1.0.1" = _CXQwSxPj;
         "pkg-1.0.2" = _jbVm9Q53;
-        "pkg-1.0.3" = _mjuRkvqt;
-        "default" = _mjuRkvqt;
+        "pkg-1.0.3" = _TSJzimOR;
+        "default" = _TSJzimOR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "totem-bar";

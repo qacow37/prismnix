@@ -181,6 +181,11 @@ let
             "file" = "MCEndgame-1.9.0+26.3.jar";
             "hash" = "sha512-DPv/zxaR33yA0n5ix3ORmdKd/sFSec/tkcxj4PA1XTObF4zHOMDBrL49KxebUjm+T4z2VFG+WPNpimdfB1BHYg==";
         };
+        _bAf7Wqe3 = {
+            "id" = "bAf7Wqe3";
+            "file" = "MCEndgame-1.9.0+26.4.jar";
+            "hash" = "sha512-zCRJIUIMKg8nxFu6cpcSnUTQUG+i/Cw9vK3cvSnheXeG8cvc+oWh8siQmKwMtbm1P+3kTQ38JPV/Lh2b9OGl+g==";
+        };
     in {
         "4WEpdj3o" = _4WEpdj3o;
         "bM4dFO4b" = _bM4dFO4b;
@@ -218,11 +223,13 @@ let
         "YQ5vjDDw" = _YQ5vjDDw;
         "pWK8998e" = _pWK8998e;
         "tkG2LlJM" = _tkG2LlJM;
+        "bAf7Wqe3" = _bAf7Wqe3;
         "fabric-1.21.11" = _n9FplqH9;
         "fabric-26.1.2" = _b2ZfopJP;
         "fabric-26.2" = _pWK8998e;
         "fabric-26.3" = _tkG2LlJM;
-        "fabric-26.4" = _YQ5vjDDw;
+        "fabric-26.4" = _bAf7Wqe3;
+        "fabric-26.4.1" = _bAf7Wqe3;
         "pkg-1.0.0+1.21.11" = _4WEpdj3o;
         "pkg-1.1.0+1.21.11" = _bM4dFO4b;
         "pkg-1.2.0+1.21.11" = _zCVwWQlV;
@@ -259,7 +266,8 @@ let
         "pkg-1.8.0+26.4" = _YQ5vjDDw;
         "pkg-1.8.2+26.2" = _pWK8998e;
         "pkg-1.9.0+26.3" = _tkG2LlJM;
-        "default" = _tkG2LlJM;
+        "pkg-1.9.0+26.4" = _bAf7Wqe3;
+        "default" = _bAf7Wqe3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mcendgame";

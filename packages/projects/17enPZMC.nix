@@ -461,6 +461,11 @@ let
             "file" = "randombonemealflowers-26.4.0-5.0.jar";
             "hash" = "sha512-LOMaZ7Xw6DS6pU/IOPumLCKCZbNvluj8jxHsKAHasygBrsA9dvklANhPmXEq/7bTTAgCcB5RmM+Vc6WkICZuaA==";
         };
+        _xF3xNFok = {
+            "id" = "xF3xNFok";
+            "file" = "randombonemealflowers-26.4.1-5.0.jar";
+            "hash" = "sha512-qfdRGur8PJ9QZadpMmxQGswxwzqX1Bu6CJItDvIZslwgi/1Wnhz73nQ0coSlRn5tCmf/ZfgylAA3qSgSD/qHEQ==";
+        };
     in {
         "5TkuKRc7" = _5TkuKRc7;
         "Lemq8ZHl" = _Lemq8ZHl;
@@ -554,6 +559,7 @@ let
         "F1jcQeC9" = _F1jcQeC9;
         "dG6DDJOg" = _dG6DDJOg;
         "P3eoSAOe" = _P3eoSAOe;
+        "xF3xNFok" = _xF3xNFok;
         "fabric-1.16.5" = _SyQ8H0Kd;
         "fabric-1.18.2" = _RjlbHmHt;
         "fabric-1.19.2" = _5Vr4aC6c;
@@ -584,6 +590,7 @@ let
         "fabric-26.2" = _4NVspEIs;
         "fabric-26.3" = _dG6DDJOg;
         "fabric-26.4" = _P3eoSAOe;
+        "fabric-26.4.1" = _xF3xNFok;
         "forge-1.16.5" = _mHa2AQ3i;
         "forge-1.18.2" = _RjlbHmHt;
         "forge-1.19.2" = _5Vr4aC6c;
@@ -612,6 +619,7 @@ let
         "forge-26.2" = _4NVspEIs;
         "forge-26.3" = _dG6DDJOg;
         "forge-26.4" = _P3eoSAOe;
+        "forge-26.4.1" = _xF3xNFok;
         "quilt-1.18.2" = _RjlbHmHt;
         "quilt-1.19.2" = _5Vr4aC6c;
         "quilt-1.19.3" = _mvy0Dj7e;
@@ -641,6 +649,7 @@ let
         "quilt-26.2" = _4NVspEIs;
         "quilt-26.3" = _dG6DDJOg;
         "quilt-26.4" = _P3eoSAOe;
+        "quilt-26.4.1" = _xF3xNFok;
         "neoforge-1.20.2" = _is4rc000;
         "neoforge-1.20.1" = _vL5YZNlJ;
         "neoforge-1.20.3" = _HYdNOmn3;
@@ -665,6 +674,7 @@ let
         "neoforge-26.2" = _4NVspEIs;
         "neoforge-26.3" = _dG6DDJOg;
         "neoforge-26.4" = _P3eoSAOe;
+        "neoforge-26.4.1" = _xF3xNFok;
         "pkg-1.16.5-2.0-fabric" = _5TkuKRc7;
         "pkg-1.18.2-2.0-fabric" = _Lemq8ZHl;
         "pkg-1.19.2-2.2-fabric" = _CinMoWjc;
@@ -757,7 +767,8 @@ let
         "pkg-26.1.2-5.0-fabric+forge+neo" = _F1jcQeC9;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _dG6DDJOg;
         "pkg-26.4.0-5.0-fabric+forge+neo" = _P3eoSAOe;
-        "default" = _P3eoSAOe;
+        "pkg-26.4.1-5.0-fabric+forge+neo" = _xF3xNFok;
+        "default" = _xF3xNFok;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "random-bone-meal-flowers";

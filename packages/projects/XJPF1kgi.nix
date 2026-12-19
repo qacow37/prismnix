@@ -81,6 +81,16 @@ let
             "file" = "azaleagrowthcontrol-v26.3.0-mc26.3.x+fabric.jar";
             "hash" = "sha512-K+pVZoK2gr0p9UVj3LqaPGltNDyWeEWgPp3i6RNKSmIit+b73zO+BqptMDQxf0NV1Gi1c0OHAOirQvm5sf0/hg==";
         };
+        _YzIvTgG0 = {
+            "id" = "YzIvTgG0";
+            "file" = "azaleagrowthcontrol-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-JLpOVek9o8ea2KaRQK1P8KWRM7N5Gc+haN0k8KWTM6+93FhN9nYYxPMcYpuUFh30d/vOHFst+KtDfipfK2zn+w==";
+        };
+        _Cdt7yBS0 = {
+            "id" = "Cdt7yBS0";
+            "file" = "azaleagrowthcontrol-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-sUZg0CeRIVBJfilq/t9a7Ij0VKDJ9e1ZQ96nPElBAa7kOibDcj8oKDhp1ukm5mNn2cDdZXA8YjhwE8MPvoxz8A==";
+        };
     in {
         "AmrutNNu" = _AmrutNNu;
         "wooJwmiS" = _wooJwmiS;
@@ -98,6 +108,8 @@ let
         "4uWvl73h" = _4uWvl73h;
         "k1vaujAv" = _k1vaujAv;
         "xcWpYpjh" = _xcWpYpjh;
+        "YzIvTgG0" = _YzIvTgG0;
+        "Cdt7yBS0" = _Cdt7yBS0;
         "fabric-1.21.10" = _AmrutNNu;
         "fabric-1.21.5" = _uCojuyZF;
         "fabric-1.21.8" = _bKaWQgFw;
@@ -108,6 +120,7 @@ let
         "fabric-1.21.1" = _G37yqOMd;
         "fabric-26.2" = _sceicd0S;
         "fabric-26.3" = _xcWpYpjh;
+        "fabric-26.4" = _YzIvTgG0;
         "neoforge-1.21.10" = _wooJwmiS;
         "neoforge-1.21.5" = _KItJwP5O;
         "neoforge-1.21.8" = _rutWXgG4;
@@ -118,6 +131,7 @@ let
         "neoforge-1.21.1" = _vYDrJny9;
         "neoforge-26.2" = _4uWvl73h;
         "neoforge-26.3" = _k1vaujAv;
+        "neoforge-26.4" = _Cdt7yBS0;
         "pkg-21.10.0" = _wooJwmiS;
         "pkg-v21.5.0-1.21.5-Fabric" = _uCojuyZF;
         "pkg-v21.5.0-1.21.5-NeoForge" = _KItJwP5O;
@@ -128,7 +142,8 @@ let
         "pkg-21.1.0" = _G37yqOMd;
         "pkg-26.2.0" = _4uWvl73h;
         "pkg-26.3.0" = _xcWpYpjh;
-        "default" = _xcWpYpjh;
+        "pkg-26.4.0" = _Cdt7yBS0;
+        "default" = _Cdt7yBS0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "azalea-growth-control";

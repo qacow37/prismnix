@@ -31,6 +31,21 @@ let
             "file" = "railwaysuntold_additions-neoforge-1.0.1a.jar";
             "hash" = "sha512-L8iN2pYVrVMwQipVb0L+MQqT31KHsJbcyOlTR8JLS7MJkm6muZaqsmf3SiLg/BbQnK32sElAiupmAvFECgjaeg==";
         };
+        _54ExzZLz = {
+            "id" = "54ExzZLz";
+            "file" = "railwaysuntold_additions-1.21.1-neoforge-1.1.1.jar";
+            "hash" = "sha512-OiY1jB+NPjAYvxeo/aX51fsBfKs9tSmwErxDQxy6qo97K1ZuhQZLCK/TfxmGXB8/uMjrXmijqU0QPrFb10DMCg==";
+        };
+        _QJx4Thoe = {
+            "id" = "QJx4Thoe";
+            "file" = "railwaysuntold_additions-1.20.1-forge-1.1.1.jar";
+            "hash" = "sha512-6g7LJPz/8pjp7my7WHREjVtMvHTQjR8BTmWfFBqPlQtxzZWg3I9WzlXT9pZfsUmyc9PzPUDqYXFTdmZmey8o2w==";
+        };
+        _3CsH7WPC = {
+            "id" = "3CsH7WPC";
+            "file" = "railwaysuntold_additions-1.20.1-fabric-1.1.1.jar";
+            "hash" = "sha512-rs1dsWeaZfgI/T+y6HhNxk6uJtNMJ+ECN/XC1FgCwbbMxEtv/7iugsw4ZzLiqmAnMnra6fB2gJVHh16/3lC3VQ==";
+        };
     in {
         "OCXCVU8x" = _OCXCVU8x;
         "2NR0Xkgu" = _2NR0Xkgu;
@@ -38,13 +53,22 @@ let
         "pKVShkku" = _pKVShkku;
         "t7maYWs1" = _t7maYWs1;
         "sB02MR6U" = _sB02MR6U;
-        "neoforge-1.21.1" = _sB02MR6U;
-        "forge-1.20.1" = _pKVShkku;
-        "fabric-1.20.1" = _t7maYWs1;
+        "54ExzZLz" = _54ExzZLz;
+        "QJx4Thoe" = _QJx4Thoe;
+        "3CsH7WPC" = _3CsH7WPC;
+        "neoforge-1.21.1" = _54ExzZLz;
+        "forge-1.20.1" = _QJx4Thoe;
+        "forge-1.20.6" = _QJx4Thoe;
+        "forge-1.20.5" = _QJx4Thoe;
+        "forge-1.20.4" = _QJx4Thoe;
+        "forge-1.20.3" = _QJx4Thoe;
+        "forge-1.20.2" = _QJx4Thoe;
+        "fabric-1.20.1" = _3CsH7WPC;
         "pkg-1.0.0" = _vmzWDAcc;
         "pkg-1.0.1" = _t7maYWs1;
         "pkg-1.0.1a" = _sB02MR6U;
-        "default" = _sB02MR6U;
+        "pkg-1.1.1" = _3CsH7WPC;
+        "default" = _3CsH7WPC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "railways-additions";

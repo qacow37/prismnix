@@ -161,6 +161,11 @@ let
             "file" = "more_sweet_treats-1.0.0-for-forge-26.3.jar";
             "hash" = "sha512-TwmnGAMDMqiK+gACacP0pIUn2kJgLDFnCBejZKCbrROoW4i6vJSJnwjB+x26/QjElJsmhYYoFCFB/TXIOcihEg==";
         };
+        _kz5JOK13 = {
+            "id" = "kz5JOK13";
+            "file" = "moresweettreats-1.0.0-for-fabric-26.4.1.jar";
+            "hash" = "sha512-qMoSYIDGo2qZkH44RuPPvvpFC3ICCDiw27Yo8l3IjRlkj+w3EIoxg5wksxUzZqCQHEdCDkzxgLAm0h0Osh0TSw==";
+        };
     in {
         "uaQSiu5Q" = _uaQSiu5Q;
         "FTlJrCUz" = _FTlJrCUz;
@@ -194,6 +199,7 @@ let
         "r24PBT4d" = _r24PBT4d;
         "dyKMzKlG" = _dyKMzKlG;
         "VQD4RtC1" = _VQD4RtC1;
+        "kz5JOK13" = _kz5JOK13;
         "forge-1.18.2" = _uaQSiu5Q;
         "forge-1.20.1" = _FTlJrCUz;
         "forge-1.16.5" = _3k44KFAS;
@@ -225,9 +231,10 @@ let
         "fabric-26.2" = _icH4WeCA;
         "fabric-26.3" = _zO5PQhez;
         "fabric-26.4" = _dyKMzKlG;
-        "pkg-1.0.0" = _VQD4RtC1;
+        "fabric-26.4.1" = _kz5JOK13;
+        "pkg-1.0.0" = _kz5JOK13;
         "pkg-1.0.0-beta" = _Co1JfQwK;
-        "default" = _VQD4RtC1;
+        "default" = _kz5JOK13;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-sweet-treats";

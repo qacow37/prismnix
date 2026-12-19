@@ -636,6 +636,11 @@ let
             "file" = "villagernames-26.4.0-9.0.jar";
             "hash" = "sha512-Hkt9rK3IQ0qDN/+N5i73q+71+jknjI1JARhkUwVRTbOcLq0YnZe07WP16PUMFcHDURdDFdC4cDXvZPf7dPe11w==";
         };
+        _Igr7WLV9 = {
+            "id" = "Igr7WLV9";
+            "file" = "villagernames-26.4.1-9.0.jar";
+            "hash" = "sha512-P6xY6ClDBsK3ZfXTDvekYjpj4JGXJyClsD2g0NWkF93JhIQ5P/F//LNLp2TXb0M+etdNguGPmKzUV9mCd4R8DQ==";
+        };
     in {
         "2TEWJRLg" = _2TEWJRLg;
         "k6DDc1t3" = _k6DDc1t3;
@@ -764,6 +769,7 @@ let
         "sDTLLi7I" = _sDTLLi7I;
         "CbGDDrh8" = _CbGDDrh8;
         "3grXvofP" = _3grXvofP;
+        "Igr7WLV9" = _Igr7WLV9;
         "fabric-1.16.5" = _qjKznvob;
         "fabric-1.18.2" = _KokAzmEH;
         "fabric-1.19.2" = _l7FEhHcU;
@@ -794,6 +800,7 @@ let
         "fabric-26.2" = _ZgdoFgaC;
         "fabric-26.3" = _CbGDDrh8;
         "fabric-26.4" = _3grXvofP;
+        "fabric-26.4.1" = _Igr7WLV9;
         "forge-1.16.5" = _zp0TD6tt;
         "forge-1.18.2" = _KokAzmEH;
         "forge-1.19.2" = _l7FEhHcU;
@@ -822,6 +829,7 @@ let
         "forge-26.2" = _ZgdoFgaC;
         "forge-26.3" = _CbGDDrh8;
         "forge-26.4" = _3grXvofP;
+        "forge-26.4.1" = _Igr7WLV9;
         "quilt-1.18.2" = _KokAzmEH;
         "quilt-1.19.2" = _l7FEhHcU;
         "quilt-1.19.3" = _E5ZhAXPi;
@@ -851,6 +859,7 @@ let
         "quilt-26.2" = _ZgdoFgaC;
         "quilt-26.3" = _CbGDDrh8;
         "quilt-26.4" = _3grXvofP;
+        "quilt-26.4.1" = _Igr7WLV9;
         "neoforge-1.20.2" = _QZhpUhof;
         "neoforge-1.20.1" = _H2laOFO6;
         "neoforge-1.20.3" = _zqs0WbUP;
@@ -875,6 +884,7 @@ let
         "neoforge-26.2" = _ZgdoFgaC;
         "neoforge-26.3" = _CbGDDrh8;
         "neoforge-26.4" = _3grXvofP;
+        "neoforge-26.4.1" = _Igr7WLV9;
         "pkg-1.16.5-3.8-fabric" = _2TEWJRLg;
         "pkg-1.18.2-3.8-fabric" = _k6DDc1t3;
         "pkg-1.19.2-4.0-fabric" = _OudsjF6Y;
@@ -1002,7 +1012,8 @@ let
         "pkg-26.1.2-9.0-fabric+forge+neo" = _sDTLLi7I;
         "pkg-26.3.0-9.0-fabric+forge+neo" = _CbGDDrh8;
         "pkg-26.4.0-9.0-fabric+forge+neo" = _3grXvofP;
-        "default" = _3grXvofP;
+        "pkg-26.4.1-9.0-fabric+forge+neo" = _Igr7WLV9;
+        "default" = _Igr7WLV9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-names-serilum";

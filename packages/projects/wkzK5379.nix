@@ -1046,6 +1046,11 @@ let
             "file" = "voxelmap-fabric-26.4-1.17.1.jar";
             "hash" = "sha512-rJdV6DoxYCOpFgCz7qsN/L4ZuOWXcq6pXsHoOxmaEioPvZOXWkokAHVg9Ep86TjsJYU6SOgdUv5sSiYpUKTzEQ==";
         };
+        _auimF5zg = {
+            "id" = "auimF5zg";
+            "file" = "voxelmap-fabric-26.4.1-1.17.1.jar";
+            "hash" = "sha512-hWcVbEdpTRyBqY/drZsHIzAVqRdw0VlhewWFS1DNX3jZm6IgN2mzoCemZlwAsYp/5yMP1Q1oPoTel1vmiEfQwA==";
+        };
     in {
         "YGYMnNRA" = _YGYMnNRA;
         "ZIM5SbqI" = _ZIM5SbqI;
@@ -1256,6 +1261,7 @@ let
         "FcY5JIWU" = _FcY5JIWU;
         "RsBqFuxB" = _RsBqFuxB;
         "mGQVTY54" = _mGQVTY54;
+        "auimF5zg" = _auimF5zg;
         "fabric-1.19.3" = _vQC7KfEO;
         "fabric-1.19.1" = _ZIM5SbqI;
         "fabric-1.19.2" = _qEpdEtmT;
@@ -1318,6 +1324,7 @@ let
         "fabric-26.4-rc-1" = _yZUltftI;
         "fabric-26.4-rc-2" = _zSTDnYv1;
         "fabric-26.4" = _mGQVTY54;
+        "fabric-26.4.1" = _auimF5zg;
         "quilt-1.21.2-rc2" = _URApHxUE;
         "quilt-1.21.2" = _GSnx2ui0;
         "quilt-1.21.3" = _GSnx2ui0;
@@ -1533,7 +1540,8 @@ let
         "pkg-26.2-1.17.1" = _JDE8VFTI;
         "pkg-26.3-1.17.1" = _FcY5JIWU;
         "pkg-26.4-1.17.1" = _mGQVTY54;
-        "default" = _mGQVTY54;
+        "pkg-26.4.1-1.17.1" = _auimF5zg;
+        "default" = _auimF5zg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voxelmap-updated";

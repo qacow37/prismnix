@@ -16,17 +16,23 @@ let
             "file" = "kacchi-1.21.1-3.0.0.jar";
             "hash" = "sha512-y+lOoeAyzhNezNrUjPfDUVH4x34vX3cmAu2xRVC0VTRylHj29wXlUcehS3Mm5bl22qTJzcPeMwfvGzgnpkQBZQ==";
         };
+        _WWnI3flL = {
+            "id" = "WWnI3flL";
+            "file" = "kacchi-1.21.1-4.1.0.jar";
+            "hash" = "sha512-pWk44Ykkp32lxbihWFFT1KoHDlNyZ36ih9sppy6RHB92rRHDcHuJN2kcXl52dNtyFQoL+Ihy0TvIQpzh5LL/BA==";
+        };
     in {
         "Lcpc2W56" = _Lcpc2W56;
         "fTnISns1" = _fTnISns1;
         "du4Ql5ts" = _du4Ql5ts;
+        "WWnI3flL" = _WWnI3flL;
         "forge-1.20.1" = _fTnISns1;
         "forge-1.20.2" = _fTnISns1;
         "forge-1.20.3" = _fTnISns1;
         "forge-1.20.4" = _fTnISns1;
         "forge-1.20.5" = _fTnISns1;
         "forge-1.20.6" = _fTnISns1;
-        "neoforge-1.21.1" = _du4Ql5ts;
+        "neoforge-1.21.1" = _WWnI3flL;
         "neoforge-1.21.2" = _du4Ql5ts;
         "neoforge-1.21.3" = _du4Ql5ts;
         "neoforge-1.21.4" = _du4Ql5ts;
@@ -40,7 +46,8 @@ let
         "pkg-1.0.0-1.20.1" = _Lcpc2W56;
         "pkg-2.0.0-1.20.1" = _fTnISns1;
         "pkg-1.21.1-3.0.0" = _du4Ql5ts;
-        "default" = _du4Ql5ts;
+        "pkg-1.21.1-4.1.0" = _WWnI3flL;
+        "default" = _WWnI3flL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "farmers-delight-kacchi";

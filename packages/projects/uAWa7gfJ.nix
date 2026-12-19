@@ -91,6 +91,16 @@ let
             "file" = "more-professions-1.5.3.jar";
             "hash" = "sha512-U4duGJIY2jRP9bCVaqQZo+eExmvsckkdU04imkXWJA+bXuM462W8e1FE5MzTVjk6aVf0UMLKB5fbzQYmsjX9nA==";
         };
+        _lnhFAwjn = {
+            "id" = "lnhFAwjn";
+            "file" = "More Professions (26.3+) [1.5.4].zip";
+            "hash" = "sha512-gvz7FuPWhLxWn6TaKPxZWQcLx56aYJYy7xcxu75Vp5yaHhS69DQCDJZayJLD6RiH+RQ3dFQGGg2Ws7tGL7/70A==";
+        };
+        _nUK4cEoq = {
+            "id" = "nUK4cEoq";
+            "file" = "more-professions-1.5.4.jar";
+            "hash" = "sha512-n0hEnM6EGP8RBTK3jOaMpsvRls0gCiqEM+hk+Hpuof7a7KKahHWJV3N8B22GQ9yGr+ZD+PrH92n4q4Jb07l2Fg==";
+        };
     in {
         "XZnyt0g9" = _XZnyt0g9;
         "wgq8Vhx6" = _wgq8Vhx6;
@@ -110,6 +120,8 @@ let
         "OIkK4XAo" = _OIkK4XAo;
         "bLA1aM3G" = _bLA1aM3G;
         "mRloF4dL" = _mRloF4dL;
+        "lnhFAwjn" = _lnhFAwjn;
+        "nUK4cEoq" = _nUK4cEoq;
         "datapack-1.21" = _bLA1aM3G;
         "datapack-1.21.1" = _bLA1aM3G;
         "datapack-1.21.2" = _bLA1aM3G;
@@ -126,6 +138,9 @@ let
         "datapack-26.1.1" = _bLA1aM3G;
         "datapack-26.1.2" = _bLA1aM3G;
         "datapack-26.2" = _bLA1aM3G;
+        "datapack-26.3" = _lnhFAwjn;
+        "datapack-26.4.1" = _lnhFAwjn;
+        "datapack-26.4" = _lnhFAwjn;
         "fabric-1.21" = _mRloF4dL;
         "fabric-1.21.1" = _mRloF4dL;
         "fabric-1.21.2" = _mRloF4dL;
@@ -142,6 +157,9 @@ let
         "fabric-26.1.1" = _mRloF4dL;
         "fabric-26.1.2" = _mRloF4dL;
         "fabric-26.2" = _mRloF4dL;
+        "fabric-26.3" = _nUK4cEoq;
+        "fabric-26.4.1" = _nUK4cEoq;
+        "fabric-26.4" = _nUK4cEoq;
         "forge-1.21" = _mRloF4dL;
         "forge-1.21.1" = _mRloF4dL;
         "forge-1.21.2" = _mRloF4dL;
@@ -158,6 +176,9 @@ let
         "forge-26.1.1" = _mRloF4dL;
         "forge-26.1.2" = _mRloF4dL;
         "forge-26.2" = _mRloF4dL;
+        "forge-26.3" = _nUK4cEoq;
+        "forge-26.4.1" = _nUK4cEoq;
+        "forge-26.4" = _nUK4cEoq;
         "neoforge-1.21" = _mRloF4dL;
         "neoforge-1.21.1" = _mRloF4dL;
         "neoforge-1.21.2" = _mRloF4dL;
@@ -174,6 +195,9 @@ let
         "neoforge-26.1.1" = _mRloF4dL;
         "neoforge-26.1.2" = _mRloF4dL;
         "neoforge-26.2" = _mRloF4dL;
+        "neoforge-26.3" = _nUK4cEoq;
+        "neoforge-26.4.1" = _nUK4cEoq;
+        "neoforge-26.4" = _nUK4cEoq;
         "quilt-1.21" = _mRloF4dL;
         "quilt-1.21.1" = _mRloF4dL;
         "quilt-1.21.2" = _mRloF4dL;
@@ -190,6 +214,9 @@ let
         "quilt-26.1.1" = _mRloF4dL;
         "quilt-26.1.2" = _mRloF4dL;
         "quilt-26.2" = _mRloF4dL;
+        "quilt-26.3" = _nUK4cEoq;
+        "quilt-26.4.1" = _nUK4cEoq;
+        "quilt-26.4" = _nUK4cEoq;
         "pkg-1.0.0" = _XZnyt0g9;
         "pkg-1.0.0+mod" = _wgq8Vhx6;
         "pkg-1.1.0" = _CPg4xcGE;
@@ -208,7 +235,9 @@ let
         "pkg-1.5.2+mod" = _OIkK4XAo;
         "pkg-1.5.3" = _bLA1aM3G;
         "pkg-1.5.3+mod" = _mRloF4dL;
-        "default" = _mRloF4dL;
+        "pkg-1.5.4" = _lnhFAwjn;
+        "pkg-1.5.4+mod" = _nUK4cEoq;
+        "default" = _nUK4cEoq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-professions";

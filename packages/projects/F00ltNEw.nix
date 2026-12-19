@@ -106,6 +106,16 @@ let
             "file" = "primitivestart-forge-1.20.1-20.1.2.jar";
             "hash" = "sha512-cwpDJN8X7ih3L5VdSWcHIjCcPfcVWQeHrVNhwDofzZEq9dFHR/sw2bALiafcdDGLk2CkCpil433JxDNH0fmltA==";
         };
+        _DjVls6dN = {
+            "id" = "DjVls6dN";
+            "file" = "primitivestart-forge-1.20.1-20.1.3.jar";
+            "hash" = "sha512-s/NjEXKH1WPyyr9eHxue01hoW3kUwrn+OomzpjOdKazR9P6nUVToGYLHx9Y4rk9NzNzr3KrqEfUfNGfw+8VVcg==";
+        };
+        _VmiRgiqP = {
+            "id" = "VmiRgiqP";
+            "file" = "primitivestart-fabric-1.20.1-20.1.3.jar";
+            "hash" = "sha512-nyrlzsc0DWe2pdYH3n40S8k7Dz69Wh58r9AnsNxzJMDy9y3YpeOPedGk1zbhiqfzNeOo+jSNjUp49oknx5Rn0Q==";
+        };
     in {
         "kXwEenEs" = _kXwEenEs;
         "BALieM0b" = _BALieM0b;
@@ -128,9 +138,11 @@ let
         "CeKwvOyV" = _CeKwvOyV;
         "Ju00agSU" = _Ju00agSU;
         "k0r8UHOh" = _k0r8UHOh;
+        "DjVls6dN" = _DjVls6dN;
+        "VmiRgiqP" = _VmiRgiqP;
         "forge-1.18.2" = _d4HGUdEN;
         "forge-1.19.2" = _5bkWVrUw;
-        "forge-1.20.1" = _k0r8UHOh;
+        "forge-1.20.1" = _DjVls6dN;
         "forge-26.1.1" = _Iddhwm8b;
         "forge-26.1.2" = _Iddhwm8b;
         "forge-26.3" = _ggsJJz09;
@@ -143,7 +155,7 @@ let
         "fabric-26.3" = _Y4qaT7Ju;
         "fabric-26.4" = _PErUyQlJ;
         "fabric-1.21.1" = _u9vXKaCS;
-        "fabric-1.20.1" = _Ju00agSU;
+        "fabric-1.20.1" = _VmiRgiqP;
         "neoforge-26.1" = _yuaqixSf;
         "neoforge-26.1.1" = _yuaqixSf;
         "neoforge-26.1.2" = _yuaqixSf;
@@ -151,7 +163,7 @@ let
         "neoforge-26.3" = _1oX3MpZq;
         "neoforge-26.4" = _LDqVFklf;
         "neoforge-1.21.1" = _CeKwvOyV;
-        "neoforge-1.20.1" = _k0r8UHOh;
+        "neoforge-1.20.1" = _DjVls6dN;
         "pkg-1.18.2-1.6.0" = _kXwEenEs;
         "pkg-1.19.2-1.6.0" = _BALieM0b;
         "pkg-1.18.2-1.9.2" = _d4HGUdEN;
@@ -173,7 +185,9 @@ let
         "pkg-21.1.1+neoforge-1.21.1" = _CeKwvOyV;
         "pkg-20.1.2+fabric-1.20.1" = _Ju00agSU;
         "pkg-20.1.2+forge-1.20.1" = _k0r8UHOh;
-        "default" = _k0r8UHOh;
+        "pkg-20.1.3+forge-1.20.1" = _DjVls6dN;
+        "pkg-20.1.3+fabric-1.20.1" = _VmiRgiqP;
+        "default" = _VmiRgiqP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "primitive-start";

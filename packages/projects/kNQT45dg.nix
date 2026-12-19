@@ -691,6 +691,16 @@ let
             "file" = "martinis-cutting-and-crafting-26.3+26.4.jar";
             "hash" = "sha512-xdTG41ZePsUAyiuFt1Ag9VOYlEkvc/csq2Ga5Ndym9jwO0/40pMFk909d6ondMpMdF2H83gvDuxZRgCHBnkVNA==";
         };
+        _dyRcq7l3 = {
+            "id" = "dyRcq7l3";
+            "file" = "Martini's_Cutting_and_Crafting_26.4_new.zip";
+            "hash" = "sha512-Tiy9Au0l8DnCEpcsbpnd+5hcn2AKoGDgzWHp9DV3ZmtkOW7oHcnoQszKyobAo1I5HL37Ifk/pazlVJbGON8xnA==";
+        };
+        _6oxpXKRk = {
+            "id" = "6oxpXKRk";
+            "file" = "martinis-cutting-and-crafting-26.3+26.4.1.jar";
+            "hash" = "sha512-hdxtLu+1WwKZ89dsYsmc3TX2JcNsiw88zNjW+WUVotdSXjvnuz2KRc2AVTVKpXqWGDA6dnIB8+yugJ/jXeMVYA==";
+        };
     in {
         "BPUpppit" = _BPUpppit;
         "FsmRW8QT" = _FsmRW8QT;
@@ -830,6 +840,8 @@ let
         "I7vzWLIx" = _I7vzWLIx;
         "wtcbyUGA" = _wtcbyUGA;
         "r8Iej6ZW" = _r8Iej6ZW;
+        "dyRcq7l3" = _dyRcq7l3;
+        "6oxpXKRk" = _6oxpXKRk;
         "datapack-24w44a" = _mA7zGzJc;
         "datapack-24w45a" = _mA7zGzJc;
         "datapack-24w46a" = _mA7zGzJc;
@@ -954,7 +966,7 @@ let
         "datapack-26.3-rc-1" = _rLQUsDko;
         "datapack-26.3-rc-2" = _rLQUsDko;
         "datapack-26.3-rc-3" = _rLQUsDko;
-        "datapack-26.3" = _wtcbyUGA;
+        "datapack-26.3" = _dyRcq7l3;
         "datapack-26.4-snapshot-1" = _wtcbyUGA;
         "datapack-26.4-snapshot-2" = _wtcbyUGA;
         "datapack-26.4-snapshot-3" = _wtcbyUGA;
@@ -969,8 +981,9 @@ let
         "datapack-26.4-pre-2" = _wtcbyUGA;
         "datapack-26.4-pre-3" = _wtcbyUGA;
         "datapack-26.4-rc-1" = _wtcbyUGA;
-        "datapack-26.4" = _wtcbyUGA;
+        "datapack-26.4" = _dyRcq7l3;
         "datapack-26.4-rc-2" = _wtcbyUGA;
+        "datapack-26.4.1" = _dyRcq7l3;
         "fabric-24w44a" = _kOLR9kbD;
         "fabric-24w45a" = _kOLR9kbD;
         "fabric-24w46a" = _kOLR9kbD;
@@ -1103,7 +1116,7 @@ let
         "fabric-26.3-rc-1" = _xgspSsdU;
         "fabric-26.3-rc-2" = _xgspSsdU;
         "fabric-26.3-rc-3" = _xgspSsdU;
-        "fabric-26.3" = _r8Iej6ZW;
+        "fabric-26.3" = _6oxpXKRk;
         "fabric-26.4-snapshot-1" = _r8Iej6ZW;
         "fabric-26.4-snapshot-2" = _r8Iej6ZW;
         "fabric-26.4-snapshot-3" = _r8Iej6ZW;
@@ -1118,8 +1131,9 @@ let
         "fabric-26.4-pre-2" = _r8Iej6ZW;
         "fabric-26.4-pre-3" = _r8Iej6ZW;
         "fabric-26.4-rc-1" = _r8Iej6ZW;
-        "fabric-26.4" = _r8Iej6ZW;
+        "fabric-26.4" = _6oxpXKRk;
         "fabric-26.4-rc-2" = _r8Iej6ZW;
+        "fabric-26.4.1" = _6oxpXKRk;
         "quilt-24w44a" = _kOLR9kbD;
         "quilt-24w45a" = _kOLR9kbD;
         "quilt-24w46a" = _kOLR9kbD;
@@ -1252,7 +1266,7 @@ let
         "quilt-26.3-rc-1" = _xgspSsdU;
         "quilt-26.3-rc-2" = _xgspSsdU;
         "quilt-26.3-rc-3" = _xgspSsdU;
-        "quilt-26.3" = _r8Iej6ZW;
+        "quilt-26.3" = _6oxpXKRk;
         "quilt-26.4-snapshot-1" = _r8Iej6ZW;
         "quilt-26.4-snapshot-2" = _r8Iej6ZW;
         "quilt-26.4-snapshot-3" = _r8Iej6ZW;
@@ -1267,8 +1281,9 @@ let
         "quilt-26.4-pre-2" = _r8Iej6ZW;
         "quilt-26.4-pre-3" = _r8Iej6ZW;
         "quilt-26.4-rc-1" = _r8Iej6ZW;
-        "quilt-26.4" = _r8Iej6ZW;
+        "quilt-26.4" = _6oxpXKRk;
         "quilt-26.4-rc-2" = _r8Iej6ZW;
+        "quilt-26.4.1" = _6oxpXKRk;
         "neoforge-1.21.3" = _kOLR9kbD;
         "neoforge-24w44a" = _kOLR9kbD;
         "neoforge-24w45a" = _kOLR9kbD;
@@ -1401,7 +1416,7 @@ let
         "neoforge-26.3-rc-1" = _xgspSsdU;
         "neoforge-26.3-rc-2" = _xgspSsdU;
         "neoforge-26.3-rc-3" = _xgspSsdU;
-        "neoforge-26.3" = _r8Iej6ZW;
+        "neoforge-26.3" = _6oxpXKRk;
         "neoforge-26.4-snapshot-1" = _r8Iej6ZW;
         "neoforge-26.4-snapshot-2" = _r8Iej6ZW;
         "neoforge-26.4-snapshot-3" = _r8Iej6ZW;
@@ -1416,8 +1431,9 @@ let
         "neoforge-26.4-pre-2" = _r8Iej6ZW;
         "neoforge-26.4-pre-3" = _r8Iej6ZW;
         "neoforge-26.4-rc-1" = _r8Iej6ZW;
-        "neoforge-26.4" = _r8Iej6ZW;
+        "neoforge-26.4" = _6oxpXKRk;
         "neoforge-26.4-rc-2" = _r8Iej6ZW;
+        "neoforge-26.4.1" = _6oxpXKRk;
         "forge-1.21.4" = _zvtvKto3;
         "forge-25w02a" = _zvtvKto3;
         "forge-25w03a" = _zvtvKto3;
@@ -1529,7 +1545,7 @@ let
         "forge-26.3-rc-1" = _xgspSsdU;
         "forge-26.3-rc-2" = _xgspSsdU;
         "forge-26.3-rc-3" = _xgspSsdU;
-        "forge-26.3" = _r8Iej6ZW;
+        "forge-26.3" = _6oxpXKRk;
         "forge-26.4-snapshot-1" = _r8Iej6ZW;
         "forge-26.4-snapshot-2" = _r8Iej6ZW;
         "forge-26.4-snapshot-3" = _r8Iej6ZW;
@@ -1544,8 +1560,9 @@ let
         "forge-26.4-pre-2" = _r8Iej6ZW;
         "forge-26.4-pre-3" = _r8Iej6ZW;
         "forge-26.4-rc-1" = _r8Iej6ZW;
-        "forge-26.4" = _r8Iej6ZW;
+        "forge-26.4" = _6oxpXKRk;
         "forge-26.4-rc-2" = _r8Iej6ZW;
+        "forge-26.4.1" = _6oxpXKRk;
         "pkg-0.0.1a" = _FsmRW8QT;
         "pkg-0.0.2a" = _pd7ggicO;
         "pkg-0.0.2a+mod" = _vvOjFWVs;
@@ -1645,7 +1662,9 @@ let
         "pkg-26.4-Snapshot-1+mod" = _qoRFAoJO;
         "pkg-26.3+26.4" = _wtcbyUGA;
         "pkg-26.3+26.4+mod" = _r8Iej6ZW;
-        "default" = _r8Iej6ZW;
+        "pkg-26.3+26.4.1" = _dyRcq7l3;
+        "pkg-26.3+26.4.1+mod" = _6oxpXKRk;
+        "default" = _6oxpXKRk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "martinis-cutting-and-crafting";
