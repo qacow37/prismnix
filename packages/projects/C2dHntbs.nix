@@ -196,6 +196,11 @@ let
             "file" = "ViScriptShop-forge-1.20.1-1.2.5.jar";
             "hash" = "sha512-BV3SB2bc8dOVGTLcHlI1G8Qny493veVGmlrV5GazbdotnWbGgStzB/dlOSnqaH6fLwHU1gItOfaYFkRZooSjyw==";
         };
+        _DdCohQOf = {
+            "id" = "DdCohQOf";
+            "file" = "ViScriptShop-neoforge-1.21.1-1.2.5fix.jar";
+            "hash" = "sha512-APXGDp3mfRl9BpZ5HU7yAtmiR9xfuoDtj/+NW4QLwtC4fA9qoO6Vbmm45RXhpOEDFPbJYMVf7UitCfOUM5EfqQ==";
+        };
     in {
         "xCUexekg" = _xCUexekg;
         "Xnv6zEl8" = _Xnv6zEl8;
@@ -236,7 +241,8 @@ let
         "nlvwEg8R" = _nlvwEg8R;
         "bNvtjLJs" = _bNvtjLJs;
         "CfMyHe2u" = _CfMyHe2u;
-        "neoforge-1.21.1" = _bNvtjLJs;
+        "DdCohQOf" = _DdCohQOf;
+        "neoforge-1.21.1" = _DdCohQOf;
         "neoforge-1.21" = _RMKmv1m0;
         "forge-1.20.1" = _CfMyHe2u;
         "pkg-1.0.0" = _xCUexekg;
@@ -278,7 +284,8 @@ let
         "pkg-1.2.4" = _nlvwEg8R;
         "pkg-1.2.5" = _bNvtjLJs;
         "pkg-forge-1.2.5" = _CfMyHe2u;
-        "default" = _CfMyHe2u;
+        "pkg-1.2.5fix" = _DdCohQOf;
+        "default" = _DdCohQOf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "viscriptshop";

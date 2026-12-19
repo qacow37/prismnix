@@ -226,6 +226,11 @@ let
             "file" = "servux-fabric-26.4-0.13.0.jar";
             "hash" = "sha512-qjxxFh+aclkBYkSzYSry2HzDNVy53woDeKuJZBGvWT8Sc32q0opTzdEdMCFn8TwoTqb02ZT6skz1eGb1E1dvQg==";
         };
+        _ktzhKzo4 = {
+            "id" = "ktzhKzo4";
+            "file" = "servux-fabric-26.4.1-0.13.1.jar";
+            "hash" = "sha512-Q/U+qLjMOAqax6driBa8nWvZ0ePsn8UHM35kOJ4kJKxISVOhOM5//bYJGNi0QMhiMLRjScqctr81i+jLoqq8bQ==";
+        };
     in {
         "XUdcqL9w" = _XUdcqL9w;
         "MA4L0jvm" = _MA4L0jvm;
@@ -272,6 +277,7 @@ let
         "6EDH2JNF" = _6EDH2JNF;
         "ugTgbDlF" = _ugTgbDlF;
         "jHHXo2hh" = _jHHXo2hh;
+        "ktzhKzo4" = _ktzhKzo4;
         "fabric-1.14.4" = _mDgqjDBQ;
         "fabric-1.15" = _mDgqjDBQ;
         "fabric-1.15.1" = _mDgqjDBQ;
@@ -316,7 +322,8 @@ let
         "fabric-1.21" = _MtgbQ59C;
         "fabric-1.21.1" = _MtgbQ59C;
         "fabric-26.3" = _ugTgbDlF;
-        "fabric-26.4" = _jHHXo2hh;
+        "fabric-26.4" = _ktzhKzo4;
+        "fabric-26.4.1" = _ktzhKzo4;
         "pkg-0.1.0" = _y3YGV2rC;
         "pkg-0.1.1" = _Ne0H7t2o;
         "pkg-0.1.2" = _S1VYQVna;
@@ -352,7 +359,8 @@ let
         "pkg-0.11.6" = _6EDH2JNF;
         "pkg-0.12.3" = _ugTgbDlF;
         "pkg-0.13.0" = _jHHXo2hh;
-        "default" = _jHHXo2hh;
+        "pkg-0.13.1" = _ktzhKzo4;
+        "default" = _ktzhKzo4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "servux";

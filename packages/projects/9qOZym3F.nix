@@ -26,12 +26,18 @@ let
             "file" = "practice-bot-by-cactuux-1.0.0+26.4-mod.jar";
             "hash" = "sha512-8cDlTQy8pKKd5+93QXDVOXKBZlKI9wRKZr3JyG5dWDVwmRIRO11kH6PQdSIt4ih0r4dpltBJGEbHblHURQjM1A==";
         };
+        _57T3XE7e = {
+            "id" = "57T3XE7e";
+            "file" = "practice-bot-by-cactuux-1.0.0+26.4.1.jar";
+            "hash" = "sha512-lICiuX9NNkuTvQrK5vl5v94K4Rus3j3QbayAT22lyeZsqz2Q9nbF5edQrYXGFuPFYxBIB/633a8QPVfyU4t/5A==";
+        };
     in {
         "cXXeiHJa" = _cXXeiHJa;
         "a1tiSAIU" = _a1tiSAIU;
         "CAbpaFud" = _CAbpaFud;
         "yjHg6xm8" = _yjHg6xm8;
         "VWAii0Bj" = _VWAii0Bj;
+        "57T3XE7e" = _57T3XE7e;
         "datapack-1.21.11" = _cXXeiHJa;
         "datapack-26.1" = _a1tiSAIU;
         "datapack-26.1.1" = _a1tiSAIU;
@@ -39,11 +45,13 @@ let
         "datapack-26.2" = _CAbpaFud;
         "fabric-1.21.11" = _yjHg6xm8;
         "fabric-26.4" = _VWAii0Bj;
+        "fabric-26.4.1" = _57T3XE7e;
         "pkg-1.21.11-1.0" = _yjHg6xm8;
         "pkg-26.1-1.0" = _a1tiSAIU;
         "pkg-26.2-1.0" = _CAbpaFud;
         "pkg-1.0.0+26.4-mod" = _VWAii0Bj;
-        "default" = _VWAii0Bj;
+        "pkg-1.0.0+26.4.1-mod" = _57T3XE7e;
+        "default" = _57T3XE7e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "practice-bot-by-cactuux";

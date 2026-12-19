@@ -301,6 +301,16 @@ let
             "file" = "shieldhider-fabric-1.19.2-1.3.0.jar";
             "hash" = "sha512-bsPqEU0pgxEjyo6mQWHMzj6OJwmmpzQAcKwQCSbzVqSmf3e8q0lOG+SSK/HNEdDpAzag2lGSinjixtLfSxID+Q==";
         };
+        _uOkZ4nGx = {
+            "id" = "uOkZ4nGx";
+            "file" = "shieldhider-fabric-26.4.1-1.3.0.jar";
+            "hash" = "sha512-NMXY/Vq03k3TI9cFsgt9s988Cwr/VQqJfb5215wsyX+aClTQtkFUnQgAikSFw3I4UzMecV8R8XWRs8xAORizpQ==";
+        };
+        _f5Ak943M = {
+            "id" = "f5Ak943M";
+            "file" = "shieldhider-neoforge-26.4.1-1.3.0.jar";
+            "hash" = "sha512-WC+Qo+SZttkhsM0U1+yHafvLiGUtRgRR0eza8PRNYv94dDo1J/XYwzp8wmaKxuYZqBe0Ik6Rg5oybdLyV79lUQ==";
+        };
     in {
         "XsBHs3nl" = _XsBHs3nl;
         "8nFmf3J9" = _8nFmf3J9;
@@ -362,6 +372,8 @@ let
         "K52Bapll" = _K52Bapll;
         "SaQ0l5bD" = _SaQ0l5bD;
         "O6FFEb9v" = _O6FFEb9v;
+        "uOkZ4nGx" = _uOkZ4nGx;
+        "f5Ak943M" = _f5Ak943M;
         "fabric-1.20.1" = _SaQ0l5bD;
         "fabric-1.21.1" = _K52Bapll;
         "fabric-1.21.11" = _XXBGAiQ8;
@@ -371,6 +383,7 @@ let
         "fabric-26.2" = _16G9ieLt;
         "fabric-1.19.2" = _O6FFEb9v;
         "fabric-26.4" = _IOJbCVVK;
+        "fabric-26.4.1" = _uOkZ4nGx;
         "forge-1.20.1" = _7oSb11l0;
         "forge-1.19.2" = _kNJ3DGlT;
         "forge-1.21.1" = _HwV1LtQ5;
@@ -382,11 +395,12 @@ let
         "neoforge-26.3" = _SrZIR9FF;
         "neoforge-26.2" = _LH4Zeimm;
         "neoforge-26.4" = _MthdfaSt;
+        "neoforge-26.4.1" = _f5Ak943M;
         "pkg-1.0.0" = _Qe9lEpCT;
         "pkg-1.1.0" = _2eURZaws;
         "pkg-1.2.0" = _Je04pnJH;
-        "pkg-1.3.0" = _O6FFEb9v;
-        "default" = _O6FFEb9v;
+        "pkg-1.3.0" = _f5Ak943M;
+        "default" = _f5Ak943M;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shieldhider";

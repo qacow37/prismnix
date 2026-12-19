@@ -371,6 +371,11 @@ let
             "file" = "erodingstoneentities-26.4.0-5.0.jar";
             "hash" = "sha512-C5216IYIG4kCfyDMyIDGjzW4kajzSgIben3xMdGxdv22LS4fQoawJ4HdAZsROD20lK7K1lrmC3L/M3YJHys82w==";
         };
+        _wle8IbdD = {
+            "id" = "wle8IbdD";
+            "file" = "erodingstoneentities-26.4.1-5.0.jar";
+            "hash" = "sha512-0Zj0o8t/FeE52QSkQlkHxZS57YSomLfzXuPhgOcmrYXGtks8m6niLVaRazu2suKVEQCxxoegQ15yJ+gZchuaVQ==";
+        };
     in {
         "heuEASNL" = _heuEASNL;
         "5pVDZLRM" = _5pVDZLRM;
@@ -446,6 +451,7 @@ let
         "nQPFbK20" = _nQPFbK20;
         "qsZC0g7X" = _qsZC0g7X;
         "NqQGR6wj" = _NqQGR6wj;
+        "wle8IbdD" = _wle8IbdD;
         "fabric-1.16.5" = _eigu2VSd;
         "fabric-1.18.2" = _eQAxARcx;
         "fabric-1.19.2" = _GyNqcUXo;
@@ -476,6 +482,7 @@ let
         "fabric-26.2" = _wj2xovce;
         "fabric-26.3" = _qsZC0g7X;
         "fabric-26.4" = _NqQGR6wj;
+        "fabric-26.4.1" = _wle8IbdD;
         "forge-1.16.5" = _n6UqU9Ok;
         "forge-1.18.2" = _eQAxARcx;
         "forge-1.19.2" = _GyNqcUXo;
@@ -504,6 +511,7 @@ let
         "forge-26.2" = _wj2xovce;
         "forge-26.3" = _qsZC0g7X;
         "forge-26.4" = _NqQGR6wj;
+        "forge-26.4.1" = _wle8IbdD;
         "quilt-1.18.2" = _eQAxARcx;
         "quilt-1.19.2" = _GyNqcUXo;
         "quilt-1.19.3" = _kCvXoSiz;
@@ -533,6 +541,7 @@ let
         "quilt-26.2" = _wj2xovce;
         "quilt-26.3" = _qsZC0g7X;
         "quilt-26.4" = _NqQGR6wj;
+        "quilt-26.4.1" = _wle8IbdD;
         "neoforge-1.20.2" = _wfZXJLlB;
         "neoforge-1.20.1" = _Btshzzyk;
         "neoforge-1.20.3" = _o683t1jj;
@@ -557,6 +566,7 @@ let
         "neoforge-26.2" = _wj2xovce;
         "neoforge-26.3" = _qsZC0g7X;
         "neoforge-26.4" = _NqQGR6wj;
+        "neoforge-26.4.1" = _wle8IbdD;
         "pkg-1.16.5-2.8-fabric" = _heuEASNL;
         "pkg-1.18.2-2.8-fabric" = _5pVDZLRM;
         "pkg-1.19.2-2.9-fabric" = _qdHHectz;
@@ -631,7 +641,8 @@ let
         "pkg-26.1.2-5.0-fabric+forge+neo" = _nQPFbK20;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _qsZC0g7X;
         "pkg-26.4.0-5.0-fabric+forge+neo" = _NqQGR6wj;
-        "default" = _NqQGR6wj;
+        "pkg-26.4.1-5.0-fabric+forge+neo" = _wle8IbdD;
+        "default" = _wle8IbdD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eroding-stone-entities";

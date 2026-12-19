@@ -226,6 +226,16 @@ let
             "file" = "early-game-shulker-22.0.jar";
             "hash" = "sha512-T6tLveoJsU9IzrwjMj5nl7/mDTuiBjXJarstow0Dc5/bPAsBBenQVgPBw9Qd7kTHs5Gys7ATIsh5Zykn7UY1EQ==";
         };
+        _aqEpPwOj = {
+            "id" = "aqEpPwOj";
+            "file" = "EarlyGameShulker.zip";
+            "hash" = "sha512-D3sMSTWInyA27ixLEjqj0looCZ4Uf1B3Ruou+iTmqJQzufyVKewF6XwevJP3bA28lmj3rf/JjCv0yN+qe5fkFQ==";
+        };
+        _qkP6xHL3 = {
+            "id" = "qkP6xHL3";
+            "file" = "early-game-shulker-23.0.jar";
+            "hash" = "sha512-E0c9nmiXp3STL1BuAz29yFQWoVo8Tt+0y8QbT6uLIl0knPL8mOrQ8OJkCC4pe5/E1pm35c+B9Bkwk4eS96GqKg==";
+        };
     in {
         "6IL9qWBV" = _6IL9qWBV;
         "2AVUYwNZ" = _2AVUYwNZ;
@@ -272,6 +282,8 @@ let
         "A1rBnBNa" = _A1rBnBNa;
         "jbStLdsH" = _jbStLdsH;
         "cohmJQhB" = _cohmJQhB;
+        "aqEpPwOj" = _aqEpPwOj;
+        "qkP6xHL3" = _qkP6xHL3;
         "datapack-1.13" = _6IL9qWBV;
         "datapack-1.13.1" = _6IL9qWBV;
         "datapack-1.13.2" = _6IL9qWBV;
@@ -324,6 +336,7 @@ let
         "datapack-26.2" = _98RlR4Vv;
         "datapack-26.3" = _2Ygbz9EH;
         "datapack-26.4" = _jbStLdsH;
+        "datapack-26.4.1" = _aqEpPwOj;
         "fabric-1.13" = _2AVUYwNZ;
         "fabric-1.13.1" = _2AVUYwNZ;
         "fabric-1.13.2" = _2AVUYwNZ;
@@ -376,6 +389,7 @@ let
         "fabric-26.2" = _eyOL5Jg3;
         "fabric-26.3" = _MClNGuqq;
         "fabric-26.4" = _cohmJQhB;
+        "fabric-26.4.1" = _qkP6xHL3;
         "forge-1.13" = _2AVUYwNZ;
         "forge-1.13.1" = _2AVUYwNZ;
         "forge-1.13.2" = _2AVUYwNZ;
@@ -431,6 +445,7 @@ let
         "forge-1.12.1" = _A1rBnBNa;
         "forge-1.12.2" = _A1rBnBNa;
         "forge-26.4" = _cohmJQhB;
+        "forge-26.4.1" = _qkP6xHL3;
         "neoforge-1.13" = _2AVUYwNZ;
         "neoforge-1.13.1" = _2AVUYwNZ;
         "neoforge-1.13.2" = _2AVUYwNZ;
@@ -483,6 +498,7 @@ let
         "neoforge-26.2" = _eyOL5Jg3;
         "neoforge-26.3" = _MClNGuqq;
         "neoforge-26.4" = _cohmJQhB;
+        "neoforge-26.4.1" = _qkP6xHL3;
         "quilt-1.13" = _2AVUYwNZ;
         "quilt-1.13.1" = _2AVUYwNZ;
         "quilt-1.13.2" = _2AVUYwNZ;
@@ -535,6 +551,7 @@ let
         "quilt-26.2" = _eyOL5Jg3;
         "quilt-26.3" = _MClNGuqq;
         "quilt-26.4" = _cohmJQhB;
+        "quilt-26.4.1" = _qkP6xHL3;
         "pkg-1.0" = _6IL9qWBV;
         "pkg-1.0+mod" = _2AVUYwNZ;
         "pkg-2.0" = _qog3Ti9K;
@@ -580,7 +597,9 @@ let
         "pkg-0.9+mod" = _A1rBnBNa;
         "pkg-22.0" = _jbStLdsH;
         "pkg-22.0+mod" = _cohmJQhB;
-        "default" = _cohmJQhB;
+        "pkg-23.0" = _aqEpPwOj;
+        "pkg-23.0+mod" = _qkP6xHL3;
+        "default" = _qkP6xHL3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "early-game-shulker";

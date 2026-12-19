@@ -66,6 +66,11 @@ let
             "file" = "shieldscaler-2.0.0.jar";
             "hash" = "sha512-9kP8pJ/wN+/PQvsdBZEfYUfEMknoq9Ivqu3w6e4Zwq5FT1EDjzKZH1MhNGRvBmZvMdfayy42p32vJe8BPj3dXA==";
         };
+        _wywfdP1e = {
+            "id" = "wywfdP1e";
+            "file" = "shieldscaler-2.0.0.jar";
+            "hash" = "sha512-OFvYh+CY4UFnx9dwG3GZrbFRJ9g11K95KQNqsKrXaCQGlUeh5CMWQY7qbQaSWg9ddV4d52M3+dequtYfcH/7lg==";
+        };
     in {
         "BQE2yEJq" = _BQE2yEJq;
         "59G2aqmM" = _59G2aqmM;
@@ -80,17 +85,19 @@ let
         "ej0j61QI" = _ej0j61QI;
         "Lwghbzgy" = _Lwghbzgy;
         "hJf9ppCM" = _hJf9ppCM;
+        "wywfdP1e" = _wywfdP1e;
         "fabric-1.21.11" = _MzIwm6OJ;
         "fabric-26.1" = _sD0wqtbe;
         "fabric-26.1.1" = _sD0wqtbe;
         "fabric-26.1.2" = _sD0wqtbe;
         "fabric-26.2" = _ej0j61QI;
         "fabric-26.3" = _Lwghbzgy;
-        "fabric-26.4" = _hJf9ppCM;
+        "fabric-26.4" = _wywfdP1e;
+        "fabric-26.4.1" = _wywfdP1e;
         "pkg-1.0.0" = _CJGETtJX;
         "pkg-1.1.0" = _LICSMCjB;
-        "pkg-2.0.0" = _hJf9ppCM;
-        "default" = _hJf9ppCM;
+        "pkg-2.0.0" = _wywfdP1e;
+        "default" = _wywfdP1e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shieldscaler";

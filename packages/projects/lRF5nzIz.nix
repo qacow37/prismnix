@@ -336,6 +336,11 @@ let
             "file" = "betterconduitplacement-26.4.0-3.6.jar";
             "hash" = "sha512-UATVAlHIXMPEKaHxGibVWEh0nNZ/7QdxvSZcldojW5Y5TIJNClOsqJqnnAWAYvRkD66r2fkc7o3xxm+lVnkQzg==";
         };
+        _J6xyWkEj = {
+            "id" = "J6xyWkEj";
+            "file" = "betterconduitplacement-26.4.1-3.6.jar";
+            "hash" = "sha512-0NgjqaGKsBzwlKeft8DDNdgvsB5IDZegSDmnhe/nwlcjaibofOM2wOFpAfZmsfP4zbWASL+fMq5mJ/0pXV6s8g==";
+        };
     in {
         "4Ubqpdlh" = _4Ubqpdlh;
         "Ryt97bUQ" = _Ryt97bUQ;
@@ -404,6 +409,7 @@ let
         "PXoSZ2LR" = _PXoSZ2LR;
         "mIs6UBMV" = _mIs6UBMV;
         "JVkK4ZKR" = _JVkK4ZKR;
+        "J6xyWkEj" = _J6xyWkEj;
         "fabric-1.16.5" = _BgT8Fl5f;
         "fabric-1.18.2" = _ffJLejsv;
         "fabric-1.19.2" = _MINTULDO;
@@ -434,6 +440,7 @@ let
         "fabric-26.2" = _sD1AyPUE;
         "fabric-26.3" = _PXoSZ2LR;
         "fabric-26.4" = _JVkK4ZKR;
+        "fabric-26.4.1" = _J6xyWkEj;
         "forge-1.16.5" = _HJEY6Uw1;
         "forge-1.18.2" = _ffJLejsv;
         "forge-1.19.2" = _MINTULDO;
@@ -462,6 +469,7 @@ let
         "forge-26.2" = _sD1AyPUE;
         "forge-26.3" = _PXoSZ2LR;
         "forge-26.4" = _JVkK4ZKR;
+        "forge-26.4.1" = _J6xyWkEj;
         "quilt-1.18.2" = _ffJLejsv;
         "quilt-1.19.2" = _MINTULDO;
         "quilt-1.19.3" = _YToyESmB;
@@ -491,6 +499,7 @@ let
         "quilt-26.2" = _sD1AyPUE;
         "quilt-26.3" = _PXoSZ2LR;
         "quilt-26.4" = _JVkK4ZKR;
+        "quilt-26.4.1" = _J6xyWkEj;
         "neoforge-1.20.2" = _Zh3QGWHn;
         "neoforge-1.20.1" = _506dq09z;
         "neoforge-1.20.3" = _7WW3kLhW;
@@ -515,6 +524,7 @@ let
         "neoforge-26.2" = _sD1AyPUE;
         "neoforge-26.3" = _PXoSZ2LR;
         "neoforge-26.4" = _JVkK4ZKR;
+        "neoforge-26.4.1" = _J6xyWkEj;
         "pkg-1.16.5-1.7-fabric" = _4Ubqpdlh;
         "pkg-1.18.2-1.7-fabric" = _Ryt97bUQ;
         "pkg-1.19.2-1.8-fabric" = _IFXC7r9r;
@@ -581,7 +591,8 @@ let
         "pkg-26.3.0-3.6-fabric+forge+neo" = _PXoSZ2LR;
         "pkg-26.1.2-3.6-fabric+forge+neo" = _mIs6UBMV;
         "pkg-26.4.0-3.6-fabric+forge+neo" = _JVkK4ZKR;
-        "default" = _JVkK4ZKR;
+        "pkg-26.4.1-3.6-fabric+forge+neo" = _J6xyWkEj;
+        "default" = _J6xyWkEj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-conduit-placement";

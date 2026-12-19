@@ -96,6 +96,51 @@ let
             "file" = "pulse_trims-1.0.2-neoforge-1.21.1.jar";
             "hash" = "sha512-GlNqLKiycPHsttj1+tRkgYwgRjVty03XT8tjW1moNc2s95u3H6z0RKdv9FptPAgPAEsavYbavVQrt5LOXXuMlw==";
         };
+        _JaGKjflJ = {
+            "id" = "JaGKjflJ";
+            "file" = "pulse_trims-2.0.0-forge-1.20.1.jar";
+            "hash" = "sha512-i03N/IVmbj76yHoHJg7tl67vaDC+tFMiPEYgRdL/NJ037JltWeicUUgxjCmxrwlZVXU4VLVZfcQywcOVydvL2A==";
+        };
+        _sDkDDC7L = {
+            "id" = "sDkDDC7L";
+            "file" = "pulse_trims-2.0.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-XMcSKmni+ZBwrLTG982T9NnYnsxbG6nqEUZXFPa/kZYmMHapVQ7nU2a08yV/akK03sThONTJLVXB5Fd/aEDLLQ==";
+        };
+        _Wp0nZIth = {
+            "id" = "Wp0nZIth";
+            "file" = "pulse-trims-2.0.0-fabric-1.20.1.jar";
+            "hash" = "sha512-1KFJ94k/cbNTsLBjsUkHB004s60rPrNbjptuJ0wFGGoxT4eYs+QXPY6EaW5Ejt58UUuFJKkCZ3Wc9Iez3ubbjQ==";
+        };
+        _V7LQ0hR1 = {
+            "id" = "V7LQ0hR1";
+            "file" = "pulse-trims-2.0.0-fabric-1.21.1.jar";
+            "hash" = "sha512-1qO/rWlzx8IOj9LTMP02tPlqQfByvTSXtdXoWcuYvAsrtSBjBUJ7hjhKdvoxyHNmBRKDtCz19+MURA4OTpQIAQ==";
+        };
+        _cleYjK31 = {
+            "id" = "cleYjK31";
+            "file" = "pulse-trims-2.0.0-fabric-1.21.11.jar";
+            "hash" = "sha512-sB6TYN8I28eToCLWWpF9EpNpoVeYMAiA2EwwmR7ZlfwADL9tNhPr3nKGzzdH/MWrBFVyPu4CpXb7pVHia4LyAA==";
+        };
+        _KozpZVga = {
+            "id" = "KozpZVga";
+            "file" = "pulse-trims-2.0.0-fabric-26.1.x.jar";
+            "hash" = "sha512-T0c11dSxXnI5W+AAEr2l6vkdxCfTcAR1V5ZNoLXGrvZ1M7dmmxv6XLxqG0JYjajxWfLHj4/OqGOYEEu4caMQEw==";
+        };
+        _Iv8WJv1m = {
+            "id" = "Iv8WJv1m";
+            "file" = "pulse-trims-2.0.0-fabric-26.2.jar";
+            "hash" = "sha512-HbXG4B9nJQQqFeugWF/P5kkEMb6jSXH/Q4PmxFU1K6NncgwO+lBMyG0IFQHrReG+hBNNbLYMX0kifbwfT9K+Rw==";
+        };
+        _ccGs0KLp = {
+            "id" = "ccGs0KLp";
+            "file" = "pulse-trims-2.0.0-fabric-26.3.jar";
+            "hash" = "sha512-4RnyBfvIKF4pFUvZT2lY+ZTbU9TXghWytPTRz9URvd1Hy48HwRLRdnZ4WC/ybXTB6DUYdeS/EIWf49pSvvjGoQ==";
+        };
+        _jfV8HTe6 = {
+            "id" = "jfV8HTe6";
+            "file" = "pulse-trims-2.0.0-fabric-26.4.x.jar";
+            "hash" = "sha512-04/6S63jNE1yn95JuKNBVs3cWPWegp/jOdN/GFK2T+buhNSqAR/KO6jZgtU5gUobAFTjjWqHNqAzHHtgSAW0pQ==";
+        };
     in {
         "ekIQcI9B" = _ekIQcI9B;
         "JXJB8o3Y" = _JXJB8o3Y;
@@ -116,21 +161,33 @@ let
         "hV9vDnL2" = _hV9vDnL2;
         "mAYejfR9" = _mAYejfR9;
         "X5uFBJGr" = _X5uFBJGr;
-        "fabric-1.20.1" = _h3lwDFkx;
-        "fabric-1.21.1" = _7eMd7e5t;
-        "fabric-1.21.11" = _1vPhdDe5;
-        "fabric-26.1" = _97myOygK;
-        "fabric-26.1.1" = _97myOygK;
-        "fabric-26.1.2" = _97myOygK;
-        "fabric-26.2" = _SdpzdPaT;
-        "fabric-26.3" = _hV9vDnL2;
-        "forge-1.20.1" = _mAYejfR9;
-        "neoforge-1.21.1" = _X5uFBJGr;
+        "JaGKjflJ" = _JaGKjflJ;
+        "sDkDDC7L" = _sDkDDC7L;
+        "Wp0nZIth" = _Wp0nZIth;
+        "V7LQ0hR1" = _V7LQ0hR1;
+        "cleYjK31" = _cleYjK31;
+        "KozpZVga" = _KozpZVga;
+        "Iv8WJv1m" = _Iv8WJv1m;
+        "ccGs0KLp" = _ccGs0KLp;
+        "jfV8HTe6" = _jfV8HTe6;
+        "fabric-1.20.1" = _Wp0nZIth;
+        "fabric-1.21.1" = _V7LQ0hR1;
+        "fabric-1.21.11" = _cleYjK31;
+        "fabric-26.1" = _KozpZVga;
+        "fabric-26.1.1" = _KozpZVga;
+        "fabric-26.1.2" = _KozpZVga;
+        "fabric-26.2" = _Iv8WJv1m;
+        "fabric-26.3" = _ccGs0KLp;
+        "fabric-26.4.1" = _jfV8HTe6;
+        "fabric-26.4" = _jfV8HTe6;
+        "forge-1.20.1" = _JaGKjflJ;
+        "neoforge-1.21.1" = _sDkDDC7L;
         "pkg-1.0.0" = _VpXwl06d;
         "pkg-1.0.1" = _lj3SSnlc;
         "pkg-1.0.2" = _X5uFBJGr;
         "pkg-1.0.3" = _hV9vDnL2;
-        "default" = _X5uFBJGr;
+        "pkg-2.0.0" = _jfV8HTe6;
+        "default" = _jfV8HTe6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pulse-trims";

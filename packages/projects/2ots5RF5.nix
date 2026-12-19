@@ -441,6 +441,11 @@ let
             "file" = "omegamute-26.4.0-5.1.jar";
             "hash" = "sha512-0Wnd7svVJLzRkhwQKlRx6f5JDSe2S2hcFzwI+BR28OQp6klrmPh3Rqtn8iLNjEsZ1KAj0egffLvseJoR9Muc4w==";
         };
+        _9vkflpld = {
+            "id" = "9vkflpld";
+            "file" = "omegamute-26.4.1-5.1.jar";
+            "hash" = "sha512-yNzUfJ1olDCBO4PtEvVIgqbVL6r/pEj3cRt5eRZbKjw/vPjsznH6hJIL54JyNwhHaCKwBCFHmcDwWYtyY4gzAg==";
+        };
     in {
         "5asAfFEi" = _5asAfFEi;
         "xsRsvhf4" = _xsRsvhf4;
@@ -530,6 +535,7 @@ let
         "yVTyPp6j" = _yVTyPp6j;
         "dIQJ7G45" = _dIQJ7G45;
         "no8D0vPO" = _no8D0vPO;
+        "9vkflpld" = _9vkflpld;
         "fabric-1.16.5" = _G9zY3DTh;
         "fabric-1.18.2" = _sfo78xEN;
         "fabric-1.19.2" = _QwuLGm8S;
@@ -560,6 +566,7 @@ let
         "fabric-26.2" = _v8urOygi;
         "fabric-26.3" = _dIQJ7G45;
         "fabric-26.4" = _no8D0vPO;
+        "fabric-26.4.1" = _9vkflpld;
         "forge-1.16.5" = _ihfcgxMy;
         "forge-1.18.2" = _sfo78xEN;
         "forge-1.19.2" = _QwuLGm8S;
@@ -588,6 +595,7 @@ let
         "forge-26.2" = _v8urOygi;
         "forge-26.3" = _dIQJ7G45;
         "forge-26.4" = _no8D0vPO;
+        "forge-26.4.1" = _9vkflpld;
         "quilt-1.18.2" = _sfo78xEN;
         "quilt-1.19.2" = _QwuLGm8S;
         "quilt-1.19.3" = _QpiA7MMm;
@@ -617,6 +625,7 @@ let
         "quilt-26.2" = _v8urOygi;
         "quilt-26.3" = _dIQJ7G45;
         "quilt-26.4" = _no8D0vPO;
+        "quilt-26.4.1" = _9vkflpld;
         "neoforge-1.20.2" = _xptBTC14;
         "neoforge-1.20.1" = _zwRxYhqT;
         "neoforge-1.20.3" = _tKqrfjrP;
@@ -641,6 +650,7 @@ let
         "neoforge-26.2" = _v8urOygi;
         "neoforge-26.3" = _dIQJ7G45;
         "neoforge-26.4" = _no8D0vPO;
+        "neoforge-26.4.1" = _9vkflpld;
         "pkg-1.16.5-2.4-fabric" = _5asAfFEi;
         "pkg-1.18.2-2.4-fabric" = _xsRsvhf4;
         "pkg-1.19.2-2.6-fabric" = _4Pp2NiCx;
@@ -728,7 +738,8 @@ let
         "pkg-26.1.2-5.1-fabric+forge+neo" = _yVTyPp6j;
         "pkg-26.3.0-5.1-fabric+forge+neo" = _dIQJ7G45;
         "pkg-26.4.0-5.1-fabric+forge+neo" = _no8D0vPO;
-        "default" = _no8D0vPO;
+        "pkg-26.4.1-5.1-fabric+forge+neo" = _9vkflpld;
+        "default" = _9vkflpld;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "omega-mute";

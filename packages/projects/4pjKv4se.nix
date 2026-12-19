@@ -51,6 +51,26 @@ let
             "file" = "Reach-Circles_1.21.10-1.4-RELEASE.jar";
             "hash" = "sha512-c5cQ70nl0doKSWCaWCSfmBIzr060uTnhgsVSJ8FjcoHTzP7/pLseWMgXKf5gEem3ZukQeXAIFZ2+QrzCA7eong==";
         };
+        _O2ejEbDU = {
+            "id" = "O2ejEbDU";
+            "file" = "reach-circles-26.1-1.4-RELEASE.jar";
+            "hash" = "sha512-hbQwa+gD6EAiEHflemRRT6q+xeGXA5Za2wvgoeU2vbclFck6KWcqIoEWAJxSo1ApacgC68sq9kPN8ANAFwlsYA==";
+        };
+        _jdWjj99h = {
+            "id" = "jdWjj99h";
+            "file" = "reach-circles-26.2-1.4-RELEASE.jar";
+            "hash" = "sha512-3rQfveVd6sxsSRgVKyJr8bU+T5MDH4V+KO/4oxgzSe1O+cUgd4WdLg37SYljnfvIRUmDvblfbRL7vP+Jgdr2Pw==";
+        };
+        _KfShL5mp = {
+            "id" = "KfShL5mp";
+            "file" = "reach-circles-26.3-1.4-RELEASE.jar";
+            "hash" = "sha512-Mh83ExMSkpJvmPKJ2EPIFr4pkvEB4vf721lXHUykgvjkng2Hoo3m/TaOgiZ5TQTVK18vMCwI8DJ352O5iSeYOw==";
+        };
+        _QXu36RGw = {
+            "id" = "QXu36RGw";
+            "file" = "reach-circles-26.4-1.4-RELEASE.jar";
+            "hash" = "sha512-N9oFDIUha4I/DlbILLtckjhhbOFVpOyaF36kX/W0dPuTlITLt1iO4KiUEiiI2c07Td1kn/Ev3h3VC3Mc2dFjrw==";
+        };
     in {
         "ozF16Bwt" = _ozF16Bwt;
         "33EE901A" = _33EE901A;
@@ -62,18 +82,29 @@ let
         "LEEbjdHm" = _LEEbjdHm;
         "KTK975rx" = _KTK975rx;
         "HIijp6DH" = _HIijp6DH;
+        "O2ejEbDU" = _O2ejEbDU;
+        "jdWjj99h" = _jdWjj99h;
+        "KfShL5mp" = _KfShL5mp;
+        "QXu36RGw" = _QXu36RGw;
         "fabric-1.21.4" = _h8mg53Mq;
         "fabric-1.21" = _p0GfPO68;
         "fabric-1.21.6" = _DMTJVd6O;
         "fabric-1.21.8" = _uMmukzBt;
         "fabric-1.21.10" = _HIijp6DH;
         "fabric-1.21.11" = _KTK975rx;
+        "fabric-26.1.2" = _O2ejEbDU;
+        "fabric-26.1.1" = _O2ejEbDU;
+        "fabric-26.1" = _O2ejEbDU;
+        "fabric-26.2" = _jdWjj99h;
+        "fabric-26.3" = _KfShL5mp;
+        "fabric-26.4.1" = _QXu36RGw;
+        "fabric-26.4" = _QXu36RGw;
         "pkg-1.0" = _ozF16Bwt;
         "pkg-1.1" = _33EE901A;
         "pkg-1.2" = _BPNOC71L;
         "pkg-1.3" = _LEEbjdHm;
-        "pkg-1.4" = _HIijp6DH;
-        "default" = _HIijp6DH;
+        "pkg-1.4" = _QXu36RGw;
+        "default" = _QXu36RGw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reach-circles";

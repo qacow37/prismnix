@@ -131,6 +131,11 @@ let
             "file" = "Limbo-2026.0.4-ALPHA-26.4.jar";
             "hash" = "sha512-IhQApYpYonQvP2l9NK8HlAFKx0HS+MLsIAFKkozmM1416SEH6LvbJ61cTuKchBIi+3Xm6r4p4IGtXOVxOQ7Akg==";
         };
+        _BO4Jgw0e = {
+            "id" = "BO4Jgw0e";
+            "file" = "Limbo-2026.0.5-ALPHA-26.4.1.jar";
+            "hash" = "sha512-yzdO0tt2g81neMIm8wOjSg3DhHr2xvW0XpwHpevCWNxxja0oa94zGOIRCuDX+Oq2IrA1jYdi83Mi8J7Ie807UQ==";
+        };
     in {
         "lccJKW8N" = _lccJKW8N;
         "CyeeodFn" = _CyeeodFn;
@@ -158,6 +163,7 @@ let
         "W9yOc4GR" = _W9yOc4GR;
         "t4FmKS67" = _t4FmKS67;
         "IcgFea3J" = _IcgFea3J;
+        "BO4Jgw0e" = _BO4Jgw0e;
         "java-agent-1.17.1" = _lccJKW8N;
         "java-agent-1.18" = _CyeeodFn;
         "java-agent-1.18.1" = _CyeeodFn;
@@ -192,6 +198,7 @@ let
         "java-agent-26.2" = _W9yOc4GR;
         "java-agent-26.3" = _t4FmKS67;
         "java-agent-26.4" = _IcgFea3J;
+        "java-agent-26.4.1" = _BO4Jgw0e;
         "pkg-0.6.4-ALPHA" = _lccJKW8N;
         "pkg-0.6.11-ALPHA" = _CyeeodFn;
         "pkg-0.6.15-ALPHA" = _PnlxPsWA;
@@ -215,7 +222,8 @@ let
         "pkg-2026.0.2-ALPHA" = _W9yOc4GR;
         "pkg-2026.0.3-ALPHA" = _t4FmKS67;
         "pkg-2026.0.4-ALPHA" = _IcgFea3J;
-        "default" = _IcgFea3J;
+        "pkg-2026.0.5-ALPHA" = _BO4Jgw0e;
+        "default" = _BO4Jgw0e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "limbo-server";

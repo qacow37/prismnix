@@ -121,6 +121,11 @@ let
             "file" = "trinketsandbaubles-1.4.1.jar";
             "hash" = "sha512-XFp4h0HcFuepCbOqi3oQ/FdXjKMm+GLznTiI5NU2l462QtbJKT240i+IyffBW3vq6nJlVTq6RSyn2h4wmd07EA==";
         };
+        _6GqgO9nM = {
+            "id" = "6GqgO9nM";
+            "file" = "trinketsandbaubles-1.4.2.jar";
+            "hash" = "sha512-L3fa3KjHSc3r1l9RWKDx49hZ/7SCuZm/N+CL48ibYBkt1W4lGN4lAryI5oFuJddjrvBOCEMWqd8OW2aQaLz2og==";
+        };
     in {
         "EVh9P8FF" = _EVh9P8FF;
         "NE9DKSEz" = _NE9DKSEz;
@@ -146,7 +151,8 @@ let
         "QKz0bInx" = _QKz0bInx;
         "WvdMpqaE" = _WvdMpqaE;
         "suFzNKq6" = _suFzNKq6;
-        "forge-1.20.1" = _suFzNKq6;
+        "6GqgO9nM" = _6GqgO9nM;
+        "forge-1.20.1" = _6GqgO9nM;
         "neoforge-1.21.1" = _2d6pRtJp;
         "pkg-1.1.2" = _EVh9P8FF;
         "pkg-1.2.0" = _2Xn5nKYt;
@@ -169,7 +175,8 @@ let
         "pkg-1.3.1" = _QKz0bInx;
         "pkg-1.4.0" = _WvdMpqaE;
         "pkg-1.4.1" = _suFzNKq6;
-        "default" = _suFzNKq6;
+        "pkg-1.4.2" = _6GqgO9nM;
+        "default" = _6GqgO9nM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trinkets-and-baubles-reforked";

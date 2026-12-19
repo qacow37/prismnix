@@ -3366,6 +3366,21 @@ let
             "file" = "integrateddynamics-1.21.1-neoforge-1.39.3-2526.jar";
             "hash" = "sha512-K5XCScYzPjHCcR51i4onc6aUyRGK6cAnmozE76z1m2yMLkmXwAy/xZR60Elt0/Et/TLhyJYIKG7H7xQk9gTCJA==";
         };
+        _XPMSTQ5n = {
+            "id" = "XPMSTQ5n";
+            "file" = "integrateddynamics-1.21.1-neoforge-1.39.3-2537.jar";
+            "hash" = "sha512-gHFTaD1PP7+Kdbm4r59jSzp277nkRbDQjXnYtxoNIdxVTOcqABhSxQ9jfasLJDymcd2ZpiMTfe4lTvOLOn7JDQ==";
+        };
+        _1JbW1PCb = {
+            "id" = "1JbW1PCb";
+            "file" = "integrateddynamics-26.4.1-neoforge-1.33.4-2544.jar";
+            "hash" = "sha512-mqpU8UFVG72nQgRxKoTTyh7nfYtpc97jmmPysDEiatXKPN7jtG3CpeDkzsZG033dL3DJpXQMbiqNu39ggmh/nw==";
+        };
+        _nZqVYRBQ = {
+            "id" = "nZqVYRBQ";
+            "file" = "integrateddynamics-26.4.1-neoforge-1.33.4-2547.jar";
+            "hash" = "sha512-grDJzaDyWhznTNEQgql+npVih+SAvTADGoGjrAfnCHuXpPZZdDhsNkRwhp/X0p2OtRUhjKeYDoswTqE79PIxdA==";
+        };
     in {
         "uoNGqKEf" = _uoNGqKEf;
         "RkIdm3Q5" = _RkIdm3Q5;
@@ -4040,6 +4055,9 @@ let
         "KS2HbDtd" = _KS2HbDtd;
         "PkqvIXd0" = _PkqvIXd0;
         "fhvaDLE2" = _fhvaDLE2;
+        "XPMSTQ5n" = _XPMSTQ5n;
+        "1JbW1PCb" = _1JbW1PCb;
+        "nZqVYRBQ" = _nZqVYRBQ;
         "forge-1.18.2" = _orW9jQa8;
         "forge-1.19" = _kRsde6xp;
         "forge-1.19.2" = _a7CDzUAl;
@@ -4048,7 +4066,7 @@ let
         "forge-1.20.1" = _mr4VKfPw;
         "neoforge-1.20.4" = _6VcBjsah;
         "neoforge-1.21" = _b8YCMqOp;
-        "neoforge-1.21.1" = _fhvaDLE2;
+        "neoforge-1.21.1" = _XPMSTQ5n;
         "neoforge-1.21.4" = _aKovvXY3;
         "neoforge-1.21.7" = _2928lRsl;
         "neoforge-1.21.8" = _JjQKiD4L;
@@ -4059,6 +4077,7 @@ let
         "neoforge-26.2" = _YU76Q1lX;
         "neoforge-26.3" = _UWD7Gtbo;
         "neoforge-26.4" = _KS2HbDtd;
+        "neoforge-26.4.1" = _nZqVYRBQ;
         "pkg-1.11.0" = _uoNGqKEf;
         "pkg-1.11.1" = _RkIdm3Q5;
         "pkg-1.18.2-1.11.2" = _N1O6AOgI;
@@ -4731,7 +4750,10 @@ let
         "pkg-26.4-1.33.4-2515" = _KS2HbDtd;
         "pkg-1.21.1-1.39.3" = _PkqvIXd0;
         "pkg-1.21.1-1.39.3-2526" = _fhvaDLE2;
-        "default" = _fhvaDLE2;
+        "pkg-1.21.1-1.39.3-2537" = _XPMSTQ5n;
+        "pkg-26.4.1-1.33.4-2544" = _1JbW1PCb;
+        "pkg-26.4.1-1.33.4-2547" = _nZqVYRBQ;
+        "default" = _nZqVYRBQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-dynamics";

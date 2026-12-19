@@ -811,6 +811,26 @@ let
             "file" = "largefluidtank-fabric-26.40.0.jar";
             "hash" = "sha512-mH/SfKJy87xZFCl3PCdktwIqpWjokEGlYckVCIaBto+TNR98dbKkmFVTyoDpsYrqotan4yjrvYvgOs1PCqeGvQ==";
         };
+        _KtXkppxF = {
+            "id" = "KtXkppxF";
+            "file" = "largefluidtank-neoforge-26.40.1.jar";
+            "hash" = "sha512-GkHLsNso7r+OYk3s31I8Eq2Ad5qbTocWVQb3aQ8Qg7+OYusyECyH+/JEngJRI4wKIP9nfpPV6yZhWkp6etcg6A==";
+        };
+        _2ucS9M8V = {
+            "id" = "2ucS9M8V";
+            "file" = "largefluidtank-fabric-26.40.1.jar";
+            "hash" = "sha512-xaWlcFV+xIw47iMS8EeRQlsaf9jIX0+xKOL2HDnakp/TNR17wxkI6fq/KP5tBXSngRw5LIXAcjWkgy2jyqMKcA==";
+        };
+        _LID4sp48 = {
+            "id" = "LID4sp48";
+            "file" = "largefluidtank-neoforge-26.41.2.jar";
+            "hash" = "sha512-+FFktPsE1Ah2qJ/GbeT31U2fijv9WZ+6BWGkjcGHJ7ox1y4zYI5AOJ2TRKDnjrESH1/MGgEf7wYLwcB7sZG1AQ==";
+        };
+        _bq5zUDdQ = {
+            "id" = "bq5zUDdQ";
+            "file" = "largefluidtank-fabric-26.41.2.jar";
+            "hash" = "sha512-Q23GF2wzUgHhwFKosKog0raVaworhq0uKCehxbO3Ptn7YaF9B2YY58hOru0WuJA+6sO8Qdo2qIMsvtMuPQJEuw==";
+        };
     in {
         "jn4tQYL1" = _jn4tQYL1;
         "GYXkC4Kg" = _GYXkC4Kg;
@@ -974,6 +994,10 @@ let
         "Yo3VeKNg" = _Yo3VeKNg;
         "w6nYgMJO" = _w6nYgMJO;
         "pWltllZe" = _pWltllZe;
+        "KtXkppxF" = _KtXkppxF;
+        "2ucS9M8V" = _2ucS9M8V;
+        "LID4sp48" = _LID4sp48;
+        "bq5zUDdQ" = _bq5zUDdQ;
         "fabric-1.19.4" = _kF9zphxS;
         "fabric-1.20.1" = _ovwod0Uq;
         "fabric-1.20.2" = _Py47UbdF;
@@ -993,7 +1017,8 @@ let
         "fabric-26.1.2" = _1QamGc2g;
         "fabric-26.2" = _Hu4rTHHF;
         "fabric-26.3" = _Yo3VeKNg;
-        "fabric-26.4" = _pWltllZe;
+        "fabric-26.4" = _2ucS9M8V;
+        "fabric-26.4.1" = _bq5zUDdQ;
         "forge-1.19.4" = _G9KwkQPB;
         "forge-1.20.1" = _RXUKseli;
         "forge-1.20.2" = _EPWczJbw;
@@ -1021,7 +1046,8 @@ let
         "neoforge-26.1.2" = _U1siSPCo;
         "neoforge-26.2" = _CJObir9h;
         "neoforge-26.3" = _8ou1GhAz;
-        "neoforge-26.4" = _w6nYgMJO;
+        "neoforge-26.4" = _KtXkppxF;
+        "neoforge-26.4.1" = _LID4sp48;
         "pkg-1.0.0" = _GYXkC4Kg;
         "pkg-1.0.1" = _G9KwkQPB;
         "pkg-20.1.0" = _MIObWun4;
@@ -1097,7 +1123,11 @@ let
         "pkg-26.30.4-fabric" = _Yo3VeKNg;
         "pkg-26.40.0-neoforge" = _w6nYgMJO;
         "pkg-26.40.0-fabric" = _pWltllZe;
-        "default" = _pWltllZe;
+        "pkg-26.40.1-neoforge" = _KtXkppxF;
+        "pkg-26.40.1-fabric" = _2ucS9M8V;
+        "pkg-26.41.2-neoforge" = _LID4sp48;
+        "pkg-26.41.2-fabric" = _bq5zUDdQ;
+        "default" = _bq5zUDdQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "large-fluid-tank";

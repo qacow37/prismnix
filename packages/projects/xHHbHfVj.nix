@@ -146,6 +146,11 @@ let
             "file" = "ancestralarchetypes-2.0.0+26.3-BETA.jar";
             "hash" = "sha512-Lj6wNw5cWaQGg7L5R23a6LLqJyuNE/ZxBzRR2A85Zaeac+reUqCRwAmCfygDmOby6eWMN1265K0hPVGDEJKDuw==";
         };
+        _v9u3dqkJ = {
+            "id" = "v9u3dqkJ";
+            "file" = "ancestralarchetypes-2.0.0+26.4.jar";
+            "hash" = "sha512-kLMlsjxdtDAQbucU/neba4d2HnuUG6IBs2iyCQKcPnHU/+fuTXUU19xQij777rwwR1mNTVmL1yDn8HiD9x9buQ==";
+        };
     in {
         "sLKuaPbe" = _sLKuaPbe;
         "nC6rrLAy" = _nC6rrLAy;
@@ -176,6 +181,7 @@ let
         "X94JMPrS" = _X94JMPrS;
         "tvuJq7xm" = _tvuJq7xm;
         "VE7IjPsa" = _VE7IjPsa;
+        "v9u3dqkJ" = _v9u3dqkJ;
         "fabric-1.21.4" = _vDMsCpHG;
         "fabric-1.21.5" = _1VLJMrkO;
         "fabric-1.21.8" = _1xfKhbQx;
@@ -186,6 +192,8 @@ let
         "fabric-26.1.2" = _NUysqqOj;
         "fabric-26.2" = _yPUvxepl;
         "fabric-26.3" = _VE7IjPsa;
+        "fabric-26.4.1" = _v9u3dqkJ;
+        "fabric-26.4" = _v9u3dqkJ;
         "pkg-1.0.0" = _sLKuaPbe;
         "pkg-1.0.1" = _nC6rrLAy;
         "pkg-1.0.2" = _QoKC7gN4;
@@ -215,7 +223,8 @@ let
         "pkg-1.5.1+26.3" = _X94JMPrS;
         "pkg-1.5.2+26.3" = _tvuJq7xm;
         "pkg-2.0.0+26.3-BETA" = _VE7IjPsa;
-        "default" = _VE7IjPsa;
+        "pkg-2.0.0+26.4" = _v9u3dqkJ;
+        "default" = _v9u3dqkJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ancestral-archetypes";

@@ -456,6 +456,16 @@ let
             "file" = "thematic-heroes-1.21.1-1.1.2.jar";
             "hash" = "sha512-AyglDI9MvSsM6mF029Qw52yWJ6InDh1rOADIL6csGjUF8SZrKzFm9R7trVIiZb5US3p3jgM5sqPdePwWkopKwA==";
         };
+        _4ATIFhOA = {
+            "id" = "4ATIFhOA";
+            "file" = "thematic-heroes-1.20.1-1.2.0.jar";
+            "hash" = "sha512-GSU0WRxijLpT8L699ZKu7UvrKGEsFz3OiGhuvRbtRacWImLtWt8Ej2/Co0T0zX1u39lJd3lDLVjTX4bOnkd5Qg==";
+        };
+        _cRaaEE00 = {
+            "id" = "cRaaEE00";
+            "file" = "thematic-heroes-1.21.1-1.2.0.jar";
+            "hash" = "sha512-F0uvv/rddli/zVCJa1FlPZe5laKdeeoBHSInoenfuN2+ZJcdbJnIPpKP8/VLSTTTjPZCqjq+6tUjOl22m3EZNg==";
+        };
     in {
         "IMNv1qnq" = _IMNv1qnq;
         "qktY3dn5" = _qktY3dn5;
@@ -548,16 +558,18 @@ let
         "1Z513ufz" = _1Z513ufz;
         "FEv4vsUe" = _FEv4vsUe;
         "XPP2UmRZ" = _XPP2UmRZ;
-        "fabric-1.20.1" = _FEv4vsUe;
+        "4ATIFhOA" = _4ATIFhOA;
+        "cRaaEE00" = _cRaaEE00;
+        "fabric-1.20.1" = _4ATIFhOA;
         "fabric-1.20.2" = _hv0E0Pmv;
         "fabric-1.20.4" = _BdSeae4H;
-        "fabric-1.20" = _FEv4vsUe;
-        "fabric-1.21" = _XPP2UmRZ;
-        "fabric-1.21.1" = _XPP2UmRZ;
-        "forge-1.20" = _FEv4vsUe;
-        "forge-1.20.1" = _FEv4vsUe;
-        "neoforge-1.21" = _XPP2UmRZ;
-        "neoforge-1.21.1" = _XPP2UmRZ;
+        "fabric-1.20" = _4ATIFhOA;
+        "fabric-1.21" = _cRaaEE00;
+        "fabric-1.21.1" = _cRaaEE00;
+        "forge-1.20" = _4ATIFhOA;
+        "forge-1.20.1" = _4ATIFhOA;
+        "neoforge-1.21" = _cRaaEE00;
+        "neoforge-1.21.1" = _cRaaEE00;
         "pkg-1.2.48-BETA" = _IMNv1qnq;
         "pkg-1.2.485-BETA" = _qktY3dn5;
         "pkg-1.2.486-BETA" = _rsxxEioc;
@@ -646,7 +658,9 @@ let
         "pkg-1.1.1+1.21.1" = _1Z513ufz;
         "pkg-1.1.2+1.20.1" = _FEv4vsUe;
         "pkg-1.1.2+1.21.1" = _XPP2UmRZ;
-        "default" = _XPP2UmRZ;
+        "pkg-1.2.0+1.20.1" = _4ATIFhOA;
+        "pkg-1.2.0+1.21.1" = _cRaaEE00;
+        "default" = _cRaaEE00;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thematic-superheroes";

@@ -76,6 +76,11 @@ let
             "file" = "lg-command-items-1.0.4.jar";
             "hash" = "sha512-vokO2WcUQ+DYalwfINdbPEdVtuWnP8BrpAf4gi88MaNyDvngdSb4rMbS3a69/53IoFEKaTVMC91erKXdMcyt2g==";
         };
+        _YLXQarG2 = {
+            "id" = "YLXQarG2";
+            "file" = "lg-command-items-1.0.4.jar";
+            "hash" = "sha512-+Upg0GF2jYVw9u1jXlFyGG3QPByEmyGgQYfol7/6BON2Nvafuv1Jc6G4XZ9wwt9tXg3PbMxL30WO7JZcCdZzUQ==";
+        };
     in {
         "voOsMeOL" = _voOsMeOL;
         "fCYq932T" = _fCYq932T;
@@ -92,6 +97,7 @@ let
         "Ib5VDfMV" = _Ib5VDfMV;
         "2wvV9fbW" = _2wvV9fbW;
         "eEqyQ1yE" = _eEqyQ1yE;
+        "YLXQarG2" = _YLXQarG2;
         "datapack-1.21.6" = _K52ObUv7;
         "datapack-1.21.7" = _K52ObUv7;
         "datapack-1.21.8" = _K52ObUv7;
@@ -113,7 +119,8 @@ let
         "fabric-26.1.1" = _LPvB0zEP;
         "fabric-26.1.2" = _LPvB0zEP;
         "fabric-26.3" = _Ib5VDfMV;
-        "fabric-26.4" = _eEqyQ1yE;
+        "fabric-26.4" = _YLXQarG2;
+        "fabric-26.4.1" = _YLXQarG2;
         "forge-1.21.6" = _LPvB0zEP;
         "forge-1.21.7" = _LPvB0zEP;
         "forge-1.21.8" = _LPvB0zEP;
@@ -124,7 +131,8 @@ let
         "forge-26.1.1" = _LPvB0zEP;
         "forge-26.1.2" = _LPvB0zEP;
         "forge-26.3" = _Ib5VDfMV;
-        "forge-26.4" = _eEqyQ1yE;
+        "forge-26.4" = _YLXQarG2;
+        "forge-26.4.1" = _YLXQarG2;
         "neoforge-1.21.6" = _LPvB0zEP;
         "neoforge-1.21.7" = _LPvB0zEP;
         "neoforge-1.21.8" = _LPvB0zEP;
@@ -135,7 +143,8 @@ let
         "neoforge-26.1.1" = _LPvB0zEP;
         "neoforge-26.1.2" = _LPvB0zEP;
         "neoforge-26.3" = _Ib5VDfMV;
-        "neoforge-26.4" = _eEqyQ1yE;
+        "neoforge-26.4" = _YLXQarG2;
+        "neoforge-26.4.1" = _YLXQarG2;
         "quilt-1.21.6" = _LPvB0zEP;
         "quilt-1.21.7" = _LPvB0zEP;
         "quilt-1.21.8" = _LPvB0zEP;
@@ -146,7 +155,8 @@ let
         "quilt-26.1.1" = _LPvB0zEP;
         "quilt-26.1.2" = _LPvB0zEP;
         "quilt-26.3" = _Ib5VDfMV;
-        "quilt-26.4" = _eEqyQ1yE;
+        "quilt-26.4" = _YLXQarG2;
+        "quilt-26.4.1" = _YLXQarG2;
         "pkg-1.0" = _voOsMeOL;
         "pkg-1.0+mod" = _fCYq932T;
         "pkg-1.0.1" = _f35dejmd;
@@ -156,8 +166,8 @@ let
         "pkg-1.0.3" = _K52ObUv7;
         "pkg-1.0.3+mod" = _LPvB0zEP;
         "pkg-1.0.4" = _2wvV9fbW;
-        "pkg-1.0.4+mod" = _eEqyQ1yE;
-        "default" = _eEqyQ1yE;
+        "pkg-1.0.4+mod" = _YLXQarG2;
+        "default" = _YLXQarG2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lg-command-items";

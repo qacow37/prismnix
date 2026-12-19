@@ -1071,6 +1071,11 @@ let
             "file" = "Bunny_Boots-121-0.jar";
             "hash" = "sha512-DXBkvsUazXXTO93dn8KISz+yxVyRlNA2AVa3i7zKviR+1WmDeJ23IeFpmBmcK4cutqU61yo+7NZNSJEo/WlNiQ==";
         };
+        _60oQxBXZ = {
+            "id" = "60oQxBXZ";
+            "file" = "Bunny_Boots-129-0.jar";
+            "hash" = "sha512-IJxqQbrmHMsGucnnThNw4oOKlCXv0GPn58M/zU13ib+OjAaAHrtkzwNLVYfipnc2L00HwkbK+eaDLc7vUbtheA==";
+        };
     in {
         "zwHS1xW4" = _zwHS1xW4;
         "Kez3XytJ" = _Kez3XytJ;
@@ -1286,6 +1291,7 @@ let
         "vI3i32KW" = _vI3i32KW;
         "xJg4rNFy" = _xJg4rNFy;
         "nLvbBenu" = _nLvbBenu;
+        "60oQxBXZ" = _60oQxBXZ;
         "fabric-1.21.11" = _81KCZJg9;
         "fabric-1.21.1" = _BrID6te8;
         "fabric-1.21" = _BrID6te8;
@@ -1337,6 +1343,7 @@ let
         "fabric-26.1.1" = _vI3i32KW;
         "fabric-26.1.2" = _vI3i32KW;
         "fabric-26.3" = _nLvbBenu;
+        "fabric-26.4" = _60oQxBXZ;
         "pkg-1.21.11" = _Kez3XytJ;
         "pkg-1.21.1" = _ABCatjaX;
         "pkg-1.21-1.21.1" = _pR0a5Ji2;
@@ -1545,7 +1552,8 @@ let
         "pkg-20261119192248-101-1" = _vI3i32KW;
         "pkg-20261119192251-107-1" = _xJg4rNFy;
         "pkg-20261119192254-121-0" = _nLvbBenu;
-        "default" = _nLvbBenu;
+        "pkg-20261218081231-129-0" = _60oQxBXZ;
+        "default" = _60oQxBXZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bunny-boots";

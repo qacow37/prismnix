@@ -1346,6 +1346,21 @@ let
             "file" = "integratedtunnels-26.4-neoforge-1.9.6-868.jar";
             "hash" = "sha512-38NN5/SY0QHjLZ++LRAIMLBpbaa2/V7jqLhmP+40MQCstBhrpkMhUQRZnpY8uJmSZtEm8pCWg5WR4dNtTBQ8AA==";
         };
+        _FN6Bctcq = {
+            "id" = "FN6Bctcq";
+            "file" = "integratedtunnels-1.21.1-neoforge-1.13.2-877.jar";
+            "hash" = "sha512-LHGi3zWYloYmRQwDszSN9wt7N7YaWZO1hl7iz1KViJtEdbebp31ny3/Hi62BA1WvwxrhBIdhvEO8hAb9DiflOw==";
+        };
+        _sgxrTfj6 = {
+            "id" = "sgxrTfj6";
+            "file" = "integratedtunnels-26.4.1-neoforge-1.9.6-881.jar";
+            "hash" = "sha512-ecuFoIcGdJAbxEZUJbmwnq2MAYqF/2EY2Kg35mqPph0tGT2yRNu8brDiIjcEA7I+QyEq4b69ZufspLqMcLgWfw==";
+        };
+        _6a8lXUda = {
+            "id" = "6a8lXUda";
+            "file" = "integratedtunnels-26.4.1-neoforge-1.9.6-884.jar";
+            "hash" = "sha512-scuJz7THkhWMaSJzYQS7EaUf9uRWb7lraPMwJouqTGS1RiHxUScCy/tb/7AK01QF8MU3MYqAxIFRyMJLSsgO1A==";
+        };
     in {
         "SeqgYOdy" = _SeqgYOdy;
         "E7ViBXqS" = _E7ViBXqS;
@@ -1616,6 +1631,9 @@ let
         "BLOnyKLH" = _BLOnyKLH;
         "zWf5iR29" = _zWf5iR29;
         "hPb9h7zk" = _hPb9h7zk;
+        "FN6Bctcq" = _FN6Bctcq;
+        "sgxrTfj6" = _sgxrTfj6;
+        "6a8lXUda" = _6a8lXUda;
         "forge-1.18.2" = _CU9WGzLL;
         "forge-1.19" = _StEraYdJ;
         "forge-1.19.2" = _kho0qY3z;
@@ -1624,7 +1642,7 @@ let
         "forge-1.20.1" = _VrhrbJY9;
         "neoforge-1.20.4" = _wf4L0lCu;
         "neoforge-1.21" = _INXSDfG9;
-        "neoforge-1.21.1" = _zWf5iR29;
+        "neoforge-1.21.1" = _FN6Bctcq;
         "neoforge-1.21.4" = _gdf33Ob5;
         "neoforge-1.21.8" = _6vqcgMlG;
         "neoforge-1.21.10" = _UFjIZL3p;
@@ -1634,6 +1652,7 @@ let
         "neoforge-26.2" = _8OraiiBt;
         "neoforge-26.3" = _nU9YHumb;
         "neoforge-26.4" = _hPb9h7zk;
+        "neoforge-26.4.1" = _6a8lXUda;
         "pkg-1.8.11" = _SeqgYOdy;
         "pkg-1.18.2-1.8.12" = _E7ViBXqS;
         "pkg-1.19-1.8.12" = _rvEF6hyi;
@@ -1902,7 +1921,10 @@ let
         "pkg-26.1.2-1.13.4" = _BLOnyKLH;
         "pkg-1.21.1-1.13.2" = _zWf5iR29;
         "pkg-26.4-1.9.6-868" = _hPb9h7zk;
-        "default" = _hPb9h7zk;
+        "pkg-1.21.1-1.13.2-877" = _FN6Bctcq;
+        "pkg-26.4.1-1.9.6-881" = _sgxrTfj6;
+        "pkg-26.4.1-1.9.6-884" = _6a8lXUda;
+        "default" = _6a8lXUda;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-tunnels";

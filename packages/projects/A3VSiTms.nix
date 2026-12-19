@@ -171,6 +171,26 @@ let
             "file" = "healthbars-v26.3.2-mc26.3.x+neoforge.jar";
             "hash" = "sha512-3LAwxTWfJBfICnq1ll/MRNn3WsY7VlzY/KYn6dB/CroHSCwbW8bFoZmMIIjdmQZVF0ykC0dk+jm6cNe5z7kUOQ==";
         };
+        _qiYs5MW3 = {
+            "id" = "qiYs5MW3";
+            "file" = "healthbars-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-zc9xxGrkJpO+nLNMFsnbHhxHqPyfEKdtI1ogWpXT2r8TiPtJEZIZu3Wg1kxOdpig+R4xM6vMiSutkFzDHqf7hQ==";
+        };
+        _tFEwCjRh = {
+            "id" = "tFEwCjRh";
+            "file" = "healthbars-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-iNhZIWxDrIDoYFxqoq5C04JuEJs2PXNPlUTCfusAD3tGj79d+JXNrPdWlv6ozNyxYdZ/5xelRqPj616Ne7O2Eg==";
+        };
+        _jWK96WDl = {
+            "id" = "jWK96WDl";
+            "file" = "healthbars-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-O5usjCigPvx12bkfSttJNp/TZyPibPYZmZMiAy8u0S6zqni3sSaajmFaij1obbg6ezJ5a4uXEOmKWYtpmABEZA==";
+        };
+        _XdiHXvUx = {
+            "id" = "XdiHXvUx";
+            "file" = "healthbars-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-rRunHhGP9eLODprXD0ReZbDEVMZSF1In33yFa6UmMBIROlzVy1nEOoLqW5KlFX+7bIP882DpdTTtKGEly+5iMQ==";
+        };
     in {
         "nqmM2pGZ" = _nqmM2pGZ;
         "VXPztNYG" = _VXPztNYG;
@@ -206,6 +226,10 @@ let
         "yFF7PsN7" = _yFF7PsN7;
         "O7mzTdHh" = _O7mzTdHh;
         "4w10fIEK" = _4w10fIEK;
+        "qiYs5MW3" = _qiYs5MW3;
+        "tFEwCjRh" = _tFEwCjRh;
+        "jWK96WDl" = _jWK96WDl;
+        "XdiHXvUx" = _XdiHXvUx;
         "fabric-1.21.10" = _nqmM2pGZ;
         "fabric-1.21.1" = _kZ3DKtOB;
         "fabric-1.21.3" = _djz5JFCM;
@@ -218,6 +242,7 @@ let
         "fabric-26.1.2" = _QJ22qt2G;
         "fabric-26.2" = _8jLxIDkB;
         "fabric-26.3" = _O7mzTdHh;
+        "fabric-26.4" = _XdiHXvUx;
         "neoforge-1.21.10" = _VXPztNYG;
         "neoforge-1.21.1" = _yFF7PsN7;
         "neoforge-1.21.3" = _t0NTEhYY;
@@ -230,6 +255,7 @@ let
         "neoforge-26.1.2" = _9kieVC23;
         "neoforge-26.2" = _gJo9BWzP;
         "neoforge-26.3" = _4w10fIEK;
+        "neoforge-26.4" = _jWK96WDl;
         "pkg-21.10.0" = _VXPztNYG;
         "pkg-v21.1.0-1.21.1-Fabric" = _GCCpR8oa;
         "pkg-v21.1.0-1.21.1-NeoForge" = _jbGgWqfc;
@@ -252,7 +278,9 @@ let
         "pkg-26.1.2" = _9kieVC23;
         "pkg-21.1.1" = _yFF7PsN7;
         "pkg-26.3.2" = _4w10fIEK;
-        "default" = _4w10fIEK;
+        "pkg-26.4.0" = _tFEwCjRh;
+        "pkg-26.4.1" = _XdiHXvUx;
+        "default" = _XdiHXvUx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "new-health-bars";

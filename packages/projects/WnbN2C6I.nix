@@ -111,6 +111,11 @@ let
             "file" = "durabilityviewer-fabric-26.4-1.13.1.jar";
             "hash" = "sha512-8hnu1xqGk0aV/ey91KFcw1tnjH3yZmDZjXUFojhL7GlxzWKV3NztwuGjpetIHVEet1CDYcxzUT0dhfrjVoh6Ww==";
         };
+        _osmQx4w2 = {
+            "id" = "osmQx4w2";
+            "file" = "durabilityviewer-fabric-26.4.1-1.13.1.jar";
+            "hash" = "sha512-He0yWa9oZcAsOmLT4dhJtrgG0ZbHVT9gLicmzFqSYGe7lr3P/GOULy3wd0uKnSAbOu8CbeQ9D78UsqUSUu7zFQ==";
+        };
     in {
         "Uj5ESliW" = _Uj5ESliW;
         "eiF7R4gI" = _eiF7R4gI;
@@ -134,6 +139,7 @@ let
         "O5JdOog5" = _O5JdOog5;
         "ORNZM2OS" = _ORNZM2OS;
         "p9rkyw8B" = _p9rkyw8B;
+        "osmQx4w2" = _osmQx4w2;
         "fabric-1.20" = _Uj5ESliW;
         "fabric-1.20.1" = _ehXw1ieC;
         "fabric-1.21" = _YXGYgrwl;
@@ -155,6 +161,7 @@ let
         "fabric-26.2" = _pVKqIYWy;
         "fabric-26.3" = _O5JdOog5;
         "fabric-26.4" = _p9rkyw8B;
+        "fabric-26.4.1" = _osmQx4w2;
         "quilt-1.21.2-rc2" = _82rLgxlj;
         "quilt-1.21.2" = _zqcFw1aE;
         "quilt-1.21.3" = _zqcFw1aE;
@@ -178,7 +185,8 @@ let
         "pkg-26.3-1.13.0" = _tShUun27;
         "pkg-26.3-1.13.1" = _O5JdOog5;
         "pkg-26.4-1.13.1" = _p9rkyw8B;
-        "default" = _p9rkyw8B;
+        "pkg-26.4.1-1.13.1" = _osmQx4w2;
+        "default" = _osmQx4w2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "durability-viewer-updated";

@@ -16,10 +16,16 @@ let
             "file" = "TellrawLogger-1.0.2.jar";
             "hash" = "sha512-bGdgzdAxdtDXDm5s92GnZtPsBWOsnu8AJ25hASG+uGYvWiRO2RDI3nZO2C/wge5RIitJFW7O0nrxIcxPWLoUxg==";
         };
+        _BOySrmJ4 = {
+            "id" = "BOySrmJ4";
+            "file" = "TellrawLogger-1.0.3.jar";
+            "hash" = "sha512-HND0ujAZ5rneeV/3bUdJRINTSTJYRLdCzX0oK6k5UPO068E22FciONEj4Ggaamo2R14R4D0ZSoWw5JQBvxBnrQ==";
+        };
     in {
         "B7fp5rl8" = _B7fp5rl8;
         "SK5uyH3L" = _SK5uyH3L;
         "UJ5W9EiC" = _UJ5W9EiC;
+        "BOySrmJ4" = _BOySrmJ4;
         "fabric-1.21.8" = _B7fp5rl8;
         "fabric-1.21.9" = _B7fp5rl8;
         "fabric-1.21.10" = _B7fp5rl8;
@@ -28,10 +34,13 @@ let
         "fabric-26.1.1" = _UJ5W9EiC;
         "fabric-26.1.2" = _UJ5W9EiC;
         "fabric-26.2" = _UJ5W9EiC;
+        "fabric-26.4.1" = _BOySrmJ4;
+        "fabric-26.4" = _BOySrmJ4;
         "pkg-1.0.0" = _B7fp5rl8;
         "pkg-1.0.1" = _SK5uyH3L;
         "pkg-1.0.2" = _UJ5W9EiC;
-        "default" = _UJ5W9EiC;
+        "pkg-1.0.3" = _BOySrmJ4;
+        "default" = _BOySrmJ4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tellraw-logger";

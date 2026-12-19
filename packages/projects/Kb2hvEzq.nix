@@ -411,6 +411,56 @@ let
             "file" = "simple-crosshair-editor-4.4.1-mc26.4.jar";
             "hash" = "sha512-rPe6atPsw+KOJjuav23/XBHQx3/uIe9Q+xaqC43/gFfvdUiFFbuYeQlfaSuGTLJM05JGEb09a5KXdA1aVTi/uA==";
         };
+        _QmA61vAh = {
+            "id" = "QmA61vAh";
+            "file" = "simple-crosshair-editor-fabric-4.4.4-mc1.21.11.jar";
+            "hash" = "sha512-mttVXYiN7B60hvdvfxu5e5Eq0Zv5/WUPYC/EnnltPe37AkeothFZj3lE3n3jR7AxxK+qStsoPc+oh4+TgIfFAw==";
+        };
+        _O6wKqKL9 = {
+            "id" = "O6wKqKL9";
+            "file" = "simple-crosshair-editor-neoforge-4.4.4-mc1.21.11.jar";
+            "hash" = "sha512-l4KySGTYkUkUeUYAEHRImu2dKMu92kWeLhzLcIMEAL9xnWWViLqxRXymFyz7MfQuUdVTtdG3ZBxzoeB8/yz/JQ==";
+        };
+        _FoHzdQM4 = {
+            "id" = "FoHzdQM4";
+            "file" = "simple-crosshair-editor-fabric-4.4.4-mc26.1.jar";
+            "hash" = "sha512-KWKwI4VeC1dsLZAGZ/sdAZcyRJEiN5pRz9McBKdnlaKIZp9HaYWQHBZtCQAdWkF8CLn3hpJd8y1txtgYzdvfHw==";
+        };
+        _ePBVujXS = {
+            "id" = "ePBVujXS";
+            "file" = "simple-crosshair-editor-neoforge-4.4.4-mc26.1.jar";
+            "hash" = "sha512-iuq6CucDc+CgL9w5D14s9vWhbqeFj1upj2g3lAV0RFOPUxKCUsarkzyhcUPiIA2qzxr55+XYYO89JZSda5dkQQ==";
+        };
+        _xHiw8zzh = {
+            "id" = "xHiw8zzh";
+            "file" = "simple-crosshair-editor-fabric-4.4.4-mc26.2.jar";
+            "hash" = "sha512-b6+6FSKqZ6Cley9Ak3ZOX5e2U4fARH0dqbWsAYyD4dD9zA9Oz0mov+IbvThSYS4aXByTyCn1j4Qv+fzkrYk3pA==";
+        };
+        _fqm92LQP = {
+            "id" = "fqm92LQP";
+            "file" = "simple-crosshair-editor-neoforge-4.4.4-mc26.2.jar";
+            "hash" = "sha512-sSJ8tqUdgeGHqJyuPdiXK52lV6F4vfTpAkyfzzR1DPBhBuIWICcO44PQz/w4gjsbKTZo0PqHvW9C1Y88lt/lRA==";
+        };
+        _aYphmtuA = {
+            "id" = "aYphmtuA";
+            "file" = "simple-crosshair-editor-fabric-4.4.4-mc26.3.jar";
+            "hash" = "sha512-LWUfX8ETsYoBXCWwGDuagOHrguHt4jjlhMyDN6iq/LccL1DpFRDv4EGn5Ny/4PNOws7kL1sw4eCrvCeTACmiTg==";
+        };
+        _cmLlcfU2 = {
+            "id" = "cmLlcfU2";
+            "file" = "simple-crosshair-editor-neoforge-4.4.4-mc26.3.jar";
+            "hash" = "sha512-Tht6xtel5xKzX6SN9PigtAz7ZDKxenqBNA/avffvG14wsW+1wMax5o9Ak8dk71sOY3v0QPsHPc3BxOK/pikwqA==";
+        };
+        _fH7AIB7g = {
+            "id" = "fH7AIB7g";
+            "file" = "simple-crosshair-editor-fabric-4.4.4-mc26.4.jar";
+            "hash" = "sha512-c3V2tuVN+X5vR7GN+8AVhD88bpnJbaK8eRzmQt77pMYyzDrQGM1DKhU8EH2YW1alpq1WNC34Y8gs3jFZZNX9tQ==";
+        };
+        _JFIHrCZS = {
+            "id" = "JFIHrCZS";
+            "file" = "simple-crosshair-editor-neoforge-4.4.4-mc26.4.jar";
+            "hash" = "sha512-8D+/EIDRj2RwjzqEXPujExa0Wgpj1zZUpX1fJXMCokWHTwQ4HKw+IeFaiOGsrwOvEBbSUoIMDKB8hPWQeXd8dw==";
+        };
     in {
         "PUAg70VB" = _PUAg70VB;
         "lyG2ntzf" = _lyG2ntzf;
@@ -494,14 +544,24 @@ let
         "Tk2CVMsP" = _Tk2CVMsP;
         "sz5jXP3P" = _sz5jXP3P;
         "dlnVLSM9" = _dlnVLSM9;
+        "QmA61vAh" = _QmA61vAh;
+        "O6wKqKL9" = _O6wKqKL9;
+        "FoHzdQM4" = _FoHzdQM4;
+        "ePBVujXS" = _ePBVujXS;
+        "xHiw8zzh" = _xHiw8zzh;
+        "fqm92LQP" = _fqm92LQP;
+        "aYphmtuA" = _aYphmtuA;
+        "cmLlcfU2" = _cmLlcfU2;
+        "fH7AIB7g" = _fH7AIB7g;
+        "JFIHrCZS" = _JFIHrCZS;
         "fabric-1.21" = _iOP8jRzg;
         "fabric-1.21.1" = _XHF65cMY;
         "fabric-1.21.4" = _9kAgyqnL;
         "fabric-1.21.10" = _lDvjNFMK;
-        "fabric-1.21.11" = _Py0685hb;
-        "fabric-26.1" = _gi8A48Bq;
-        "fabric-26.1.1" = _gi8A48Bq;
-        "fabric-26.1.2" = _gi8A48Bq;
+        "fabric-1.21.11" = _QmA61vAh;
+        "fabric-26.1" = _FoHzdQM4;
+        "fabric-26.1.1" = _FoHzdQM4;
+        "fabric-26.1.2" = _FoHzdQM4;
         "fabric-1.21.9" = _totXRBHg;
         "fabric-1.21.8" = _yqghM7Bm;
         "fabric-1.21.7" = _6pAs27lf;
@@ -509,7 +569,7 @@ let
         "fabric-1.21.5" = _yPQ2bUNL;
         "fabric-1.21.2" = _6sGY89Ja;
         "fabric-1.21.3" = _XtWfzATd;
-        "fabric-26.2" = _Tk2CVMsP;
+        "fabric-26.2" = _xHiw8zzh;
         "fabric-26.3-snapshot-1" = _HighvL1Y;
         "fabric-26.3-snapshot-2" = _HighvL1Y;
         "fabric-26.3-snapshot-3" = _HighvL1Y;
@@ -519,7 +579,7 @@ let
         "fabric-26.3-snapshot-7" = _HighvL1Y;
         "fabric-26.3-snapshot-8" = _HighvL1Y;
         "fabric-26.3-snapshot-9" = _HighvL1Y;
-        "fabric-26.3" = _sz5jXP3P;
+        "fabric-26.3" = _aYphmtuA;
         "fabric-26.4-snapshot-1" = _dlnVLSM9;
         "fabric-26.4-snapshot-2" = _dlnVLSM9;
         "fabric-26.4-snapshot-3" = _dlnVLSM9;
@@ -531,11 +591,20 @@ let
         "fabric-26.4-snapshot-9" = _dlnVLSM9;
         "fabric-26.4-snapshot-10" = _dlnVLSM9;
         "fabric-26.4-pre-1" = _dlnVLSM9;
-        "fabric-26.4" = _dlnVLSM9;
+        "fabric-26.4" = _fH7AIB7g;
         "fabric-26.4-rc-2" = _dlnVLSM9;
         "fabric-26.4-rc-1" = _dlnVLSM9;
         "fabric-26.4-pre-3" = _dlnVLSM9;
         "fabric-26.4-pre-2" = _dlnVLSM9;
+        "fabric-26.4.1" = _fH7AIB7g;
+        "neoforge-1.21.11" = _O6wKqKL9;
+        "neoforge-26.1" = _ePBVujXS;
+        "neoforge-26.1.1" = _ePBVujXS;
+        "neoforge-26.1.2" = _ePBVujXS;
+        "neoforge-26.2" = _fqm92LQP;
+        "neoforge-26.3" = _cmLlcfU2;
+        "neoforge-26.4" = _JFIHrCZS;
+        "neoforge-26.4.1" = _JFIHrCZS;
         "pkg-1.0.0.1.21" = _lyG2ntzf;
         "pkg-1.0.0.1.21.4" = _5Hc82ob5;
         "pkg-1.0.0.1.21.10" = _952TVzDY;
@@ -613,7 +682,17 @@ let
         "pkg-4.4.1-mc26.2" = _Tk2CVMsP;
         "pkg-4.4.1-mc26.3" = _sz5jXP3P;
         "pkg-4.4.1-mc26.4" = _dlnVLSM9;
-        "default" = _dlnVLSM9;
+        "pkg-4.4.4-mc1.21.11-fabric" = _QmA61vAh;
+        "pkg-4.4.4-mc1.21.11-neoforge" = _O6wKqKL9;
+        "pkg-4.4.4-mc26.1-fabric" = _FoHzdQM4;
+        "pkg-4.4.4-mc26.1-neoforge" = _ePBVujXS;
+        "pkg-4.4.4-mc26.2-fabric" = _xHiw8zzh;
+        "pkg-4.4.4-mc26.2-neoforge" = _fqm92LQP;
+        "pkg-4.4.4-mc26.3-fabric" = _aYphmtuA;
+        "pkg-4.4.4-mc26.3-neoforge" = _cmLlcfU2;
+        "pkg-4.4.4-mc26.4-fabric" = _fH7AIB7g;
+        "pkg-4.4.4-mc26.4-neoforge" = _JFIHrCZS;
+        "default" = _JFIHrCZS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-crosshair-editor";

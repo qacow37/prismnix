@@ -111,6 +111,11 @@ let
             "file" = "spookyjams-26.4.0-2.0.jar";
             "hash" = "sha512-1/EcEMg3Alwet0j/MiluJ4wew1b+dA9vK094NGqvs6swQOWEUWb9Am7+LRmRnkxbUHnnwj5gNZX0XPor30JoBg==";
         };
+        _UOkLkxWc = {
+            "id" = "UOkLkxWc";
+            "file" = "spookyjams-26.4.1-2.0.jar";
+            "hash" = "sha512-rRIsZyHY7KaFa8PpI77I4kwRawXOThXE+OSNmrMIoIlHpRsLEcHaBU6XoUx5p3RIK2L5CUGz5UjhItTLekiVpw==";
+        };
     in {
         "KzdJ9N7v" = _KzdJ9N7v;
         "gthyz5jF" = _gthyz5jF;
@@ -134,6 +139,7 @@ let
         "oz5MKSl0" = _oz5MKSl0;
         "sEMftiCt" = _sEMftiCt;
         "vHw1oJfn" = _vHw1oJfn;
+        "UOkLkxWc" = _UOkLkxWc;
         "fabric-1.20.1" = _QGw2k5B7;
         "fabric-1.21" = _FkeqJZDK;
         "fabric-1.21.1" = _FkeqJZDK;
@@ -145,6 +151,7 @@ let
         "fabric-26.2" = _MmIqWtdd;
         "fabric-26.3" = _oz5MKSl0;
         "fabric-26.4" = _vHw1oJfn;
+        "fabric-26.4.1" = _UOkLkxWc;
         "forge-1.20.1" = _QGw2k5B7;
         "forge-1.21" = _FkeqJZDK;
         "forge-1.21.1" = _FkeqJZDK;
@@ -156,6 +163,7 @@ let
         "forge-26.2" = _MmIqWtdd;
         "forge-26.3" = _oz5MKSl0;
         "forge-26.4" = _vHw1oJfn;
+        "forge-26.4.1" = _UOkLkxWc;
         "neoforge-1.20.1" = _QGw2k5B7;
         "neoforge-1.21" = _FkeqJZDK;
         "neoforge-1.21.1" = _FkeqJZDK;
@@ -167,6 +175,7 @@ let
         "neoforge-26.2" = _MmIqWtdd;
         "neoforge-26.3" = _oz5MKSl0;
         "neoforge-26.4" = _vHw1oJfn;
+        "neoforge-26.4.1" = _UOkLkxWc;
         "quilt-1.20.1" = _QGw2k5B7;
         "quilt-1.21" = _FkeqJZDK;
         "quilt-1.21.1" = _FkeqJZDK;
@@ -178,6 +187,7 @@ let
         "quilt-26.2" = _MmIqWtdd;
         "quilt-26.3" = _oz5MKSl0;
         "quilt-26.4" = _vHw1oJfn;
+        "quilt-26.4.1" = _UOkLkxWc;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _KzdJ9N7v;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _gthyz5jF;
         "pkg-1.21.10-1.0-fabric+forge+neo" = _Xf5Dflbt;
@@ -200,7 +210,8 @@ let
         "pkg-26.3.0-2.0-fabric+forge+neo" = _oz5MKSl0;
         "pkg-26.1.2-2.0-fabric+forge+neo" = _sEMftiCt;
         "pkg-26.4.0-2.0-fabric+forge+neo" = _vHw1oJfn;
-        "default" = _vHw1oJfn;
+        "pkg-26.4.1-2.0-fabric+forge+neo" = _UOkLkxWc;
+        "default" = _UOkLkxWc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spooky-jams";

@@ -81,6 +81,11 @@ let
             "file" = "nylon-0.13.6.jar";
             "hash" = "sha512-DpovHSV4JK5LQ9tu4GO6bzaH8FlHCmHpce2WLkjju81hfQWLfXR4okPgfZEUdBBPouxWsFnPMDrWtcdP51m/2w==";
         };
+        _9CTYzQcG = {
+            "id" = "9CTYzQcG";
+            "file" = "nylon-0.13.8.jar";
+            "hash" = "sha512-ye+8AkFNzvLImuUlKcRBB1L4PXKRicmeVmWbe/nSgr0O5URMAqxCb5E19s3O13Vr8N+bk5YQOXEUDoy9pbwbjA==";
+        };
     in {
         "8ZMbGuSr" = _8ZMbGuSr;
         "RClHQFuQ" = _RClHQFuQ;
@@ -98,6 +103,7 @@ let
         "w3kVwmJ7" = _w3kVwmJ7;
         "VrzNs2q8" = _VrzNs2q8;
         "TkptErFb" = _TkptErFb;
+        "9CTYzQcG" = _9CTYzQcG;
         "fabric-1.20.2" = _UrExGtZe;
         "fabric-1.20.3" = _UrExGtZe;
         "fabric-1.20.4" = _UrExGtZe;
@@ -117,6 +123,8 @@ let
         "fabric-26.1.1" = _VrzNs2q8;
         "fabric-26.1.2" = _VrzNs2q8;
         "fabric-26.2" = _TkptErFb;
+        "fabric-26.4.1" = _9CTYzQcG;
+        "fabric-26.4" = _9CTYzQcG;
         "pkg-0.9.10" = _8ZMbGuSr;
         "pkg-0.9.12" = _RClHQFuQ;
         "pkg-0.9.13" = _ip549ROM;
@@ -133,7 +141,8 @@ let
         "pkg-0.13.4" = _w3kVwmJ7;
         "pkg-0.13.5" = _VrzNs2q8;
         "pkg-0.13.6" = _TkptErFb;
-        "default" = _TkptErFb;
+        "pkg-0.13.8" = _9CTYzQcG;
+        "default" = _9CTYzQcG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nylon";

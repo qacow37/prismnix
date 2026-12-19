@@ -5366,6 +5366,16 @@ let
             "file" = "easy_npc_config_ui-forge-26.3-7.21.0.jar";
             "hash" = "sha512-GqjuD4HvZLErOTc1mAgCAs+5tbzlv7ZtGvsSNWtoNpY/2ilOXOdESM3gMjE+po4uwWIcprE5iM+I9Dzfs3Bqow==";
         };
+        _BsZ9Ga2x = {
+            "id" = "BsZ9Ga2x";
+            "file" = "easy_npc_config_ui-forge-1.20.1-7.23.0.jar";
+            "hash" = "sha512-E4Tqy+PF0GfqOhgdUXX6B+z8wKCApYEqvg5E5VsE9AjivEgOFGWjNIqpLyrFMVBirEtCNkjlMhIQy5fhY2aiJA==";
+        };
+        _U20JFOtV = {
+            "id" = "U20JFOtV";
+            "file" = "easy_npc_config_ui-fabric-1.20.1-7.23.0.jar";
+            "hash" = "sha512-nUDbEdM8QAURPAaUe0sdLLdJw8t0yMoRyZEboTBU/5iHscy0T0ou6Vd4Y7jzxCoBHXdswZN3nNBsDQY5+3dMDw==";
+        };
     in {
         "stBWRi4h" = _stBWRi4h;
         "ce62Rqzy" = _ce62Rqzy;
@@ -6440,9 +6450,11 @@ let
         "ZYJGmX9f" = _ZYJGmX9f;
         "9dortry3" = _9dortry3;
         "mYV9tYKg" = _mYV9tYKg;
+        "BsZ9Ga2x" = _BsZ9Ga2x;
+        "U20JFOtV" = _U20JFOtV;
         "forge-1.18.2" = _qXX5P5r5;
         "forge-1.19.2" = _jTao1buv;
-        "forge-1.20.1" = _7bJBNdF0;
+        "forge-1.20.1" = _BsZ9Ga2x;
         "forge-1.21.1" = _TTf7MKhf;
         "forge-1.21.3" = _NDMcptAq;
         "forge-1.21.4" = _ImANJsTv;
@@ -6456,7 +6468,7 @@ let
         "forge-26.3" = _mYV9tYKg;
         "fabric-1.18.2" = _cHbzB6Y1;
         "fabric-1.19.2" = _Udtf862R;
-        "fabric-1.20.1" = _50yytNgc;
+        "fabric-1.20.1" = _U20JFOtV;
         "fabric-1.21.1" = _tJ8FY6UV;
         "fabric-1.21.3" = _RUKvnVTa;
         "fabric-1.21.4" = _1xPzXRKa;
@@ -6470,7 +6482,7 @@ let
         "fabric-26.3" = _9dortry3;
         "quilt-1.18.2" = _cHbzB6Y1;
         "quilt-1.19.2" = _Udtf862R;
-        "quilt-1.20.1" = _50yytNgc;
+        "quilt-1.20.1" = _U20JFOtV;
         "quilt-1.21.1" = _tJ8FY6UV;
         "quilt-1.21.3" = _RUKvnVTa;
         "quilt-1.21.4" = _1xPzXRKa;
@@ -6482,7 +6494,7 @@ let
         "quilt-26.1.2" = _1PAih0oG;
         "quilt-26.2" = _VdX0qTa5;
         "quilt-26.3" = _9dortry3;
-        "neoforge-1.20.1" = _7bJBNdF0;
+        "neoforge-1.20.1" = _BsZ9Ga2x;
         "neoforge-1.21.1" = _2dV9SxLU;
         "neoforge-1.21.3" = _SUBHbcYW;
         "neoforge-1.21.4" = _t63i2aCz;
@@ -6592,7 +6604,8 @@ let
         "pkg-7.20.0" = _mbvPxbPb;
         "pkg-7.21.0" = _mYV9tYKg;
         "pkg-7.22.2" = _OcC0kgx3;
-        "default" = _mYV9tYKg;
+        "pkg-7.23.0" = _U20JFOtV;
+        "default" = _U20JFOtV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-npc-config-ui";

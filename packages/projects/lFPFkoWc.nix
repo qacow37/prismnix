@@ -136,6 +136,11 @@ let
             "file" = "chattingenthusiast-1.4.8.jar";
             "hash" = "sha512-w4RhpeLOEeQP+GDFF0A96hVSZoWa+pNHvxOaHEpV0pb0Fc69NX+s2qUTmsx5T4ZXYSB9yBdlJ5Tsu+0EYzcEiw==";
         };
+        _HiieYylG = {
+            "id" = "HiieYylG";
+            "file" = "chattingenthusiast-1.4.8.jar";
+            "hash" = "sha512-DINhkynGZo4FRm1htXfk07p8X36bzgHbhqft6VE7pKV0PSXORWZI5Ow30JDuW5SGoXyiIxGiKIK4cKTxxcN9Ng==";
+        };
     in {
         "Kh3xUGQ7" = _Kh3xUGQ7;
         "HlvLSWwS" = _HlvLSWwS;
@@ -164,6 +169,7 @@ let
         "i95zCXon" = _i95zCXon;
         "kOBSxl2E" = _kOBSxl2E;
         "84GcLZtx" = _84GcLZtx;
+        "HiieYylG" = _HiieYylG;
         "fabric-1.21.11" = _KVJhRIit;
         "fabric-1.21.9" = _JSKv6X2j;
         "fabric-1.21.10" = _JSKv6X2j;
@@ -172,6 +178,8 @@ let
         "fabric-26.1.2" = _i95zCXon;
         "fabric-26.2" = _kOBSxl2E;
         "fabric-26.3" = _84GcLZtx;
+        "fabric-26.4.1" = _HiieYylG;
+        "fabric-26.4" = _HiieYylG;
         "pkg-1.0.0" = _Kh3xUGQ7;
         "pkg-1.1.0" = _HlvLSWwS;
         "pkg-1.1.1" = _tJIRRsEL;
@@ -188,8 +196,8 @@ let
         "pkg-1.4.5" = _KVJhRIit;
         "pkg-1.4.6" = _hDEsY3wN;
         "pkg-1.4.7" = _kOBSxl2E;
-        "pkg-1.4.8" = _84GcLZtx;
-        "default" = _84GcLZtx;
+        "pkg-1.4.8" = _HiieYylG;
+        "default" = _HiieYylG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chattingenthusiast";

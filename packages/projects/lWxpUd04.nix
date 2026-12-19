@@ -1081,6 +1081,11 @@ let
             "file" = "industrialforegoing-26.1.2-3.7.4.jar";
             "hash" = "sha512-k7Si+0QOcyA5Mu6OhNhzgCSdwxXFts3aPHEd0/ZPErZKgwqwYNRZY8YBxbdlz6Idj+Cb/juioKWuI4Ts8lkABg==";
         };
+        _cvM7gwzL = {
+            "id" = "cvM7gwzL";
+            "file" = "industrialforegoing-26.1.2-3.7.5.jar";
+            "hash" = "sha512-70EcqxUMQu8qqD0Q/HuSUVpQ64S4K9dKoqHbmWcnrt6zZIgJsx2oMkjNdZPrZTSGnmOVN5JRs1MTDtyfbwR1aA==";
+        };
     in {
         "uQMXwRUQ" = _uQMXwRUQ;
         "W73vX2vm" = _W73vX2vm;
@@ -1298,6 +1303,7 @@ let
         "aqhqM3UL" = _aqhqM3UL;
         "pbwMDevX" = _pbwMDevX;
         "EFy5lA40" = _EFy5lA40;
+        "cvM7gwzL" = _cvM7gwzL;
         "forge-1.11.2" = _JJ3spJ5m;
         "forge-1.12" = _iBvhcxXv;
         "forge-1.12.1" = _iBvhcxXv;
@@ -1315,7 +1321,7 @@ let
         "forge-1.20.1" = _5AvbNHYU;
         "neoforge-1.21" = _6gPw1w5Z;
         "neoforge-1.21.1" = _6gPw1w5Z;
-        "neoforge-26.1.2" = _EFy5lA40;
+        "neoforge-26.1.2" = _cvM7gwzL;
         "pkg-0.1.0-BETA" = _uQMXwRUQ;
         "pkg-0.2.0-BETA" = _W73vX2vm;
         "pkg-0.2.0-BETA-6" = _K86YEZxx;
@@ -1531,7 +1537,8 @@ let
         "pkg-26.1.2-3.7.2" = _aqhqM3UL;
         "pkg-26.1.2-3.7.3" = _pbwMDevX;
         "pkg-26.1.2-3.7.4" = _EFy5lA40;
-        "default" = _EFy5lA40;
+        "pkg-26.1.2-3.7.5" = _cvM7gwzL;
+        "default" = _cvM7gwzL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "industrial-foregoing";

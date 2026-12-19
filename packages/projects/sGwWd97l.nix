@@ -901,6 +901,26 @@ let
             "file" = "HundredYearsWar-0.8.1r-fix1-1.21.1-neoforge.jar";
             "hash" = "sha512-ZPFU6iN/3zTmhX6igwYeTy9+xuxD5QKkDFSrNkfhN88b3eCcHpkIUmBvuGvfReIjxuUWNlXwWU3aYw7RD8WtQQ==";
         };
+        _AMsLtCWe = {
+            "id" = "AMsLtCWe";
+            "file" = "HundredYearsWar-0.8.1r-fix2-1.20.1-fabric.jar";
+            "hash" = "sha512-fAxnPpkKytjEKsTQ1wfYe1dZwaodrHfMXnH2cfI5LcgQN9GXpS+leR80pvuTuFGBmp7dGRUei1qiMh3S1UtlwQ==";
+        };
+        _GcvndRfE = {
+            "id" = "GcvndRfE";
+            "file" = "HundredYearsWar-0.8.1r-fix2-1.20.1-forge.jar";
+            "hash" = "sha512-J964yxCgIDdAdFST0kovDkS7vdyoTOUwOW3Gxb1YNXcrx+nljUVpBhYQBBcf0feuCIGyTG2puLr9Tzmb8OZtcg==";
+        };
+        _ZBlKuPJA = {
+            "id" = "ZBlKuPJA";
+            "file" = "HundredYearsWar-0.8.1r-fix2-1.21.1-fabric.jar";
+            "hash" = "sha512-eVGfaZHOq7JNGgu3od6VlNmhKnzt7amBIRLmReDk0oBfcBZmnTc82C1n+PhZm5nCKOi/VY8AvE9uTcNStThd7w==";
+        };
+        _y7c8GW5y = {
+            "id" = "y7c8GW5y";
+            "file" = "HundredYearsWar-0.8.1r-fix2-1.21.1-neoforge.jar";
+            "hash" = "sha512-mpob+35acForsO7ireHodwEmyKJFdrGlbppKJ/nYyvp+K+ROyI4nabV6YUKivG3u1BA/PE0ZVbQsUHnGo0sIVw==";
+        };
     in {
         "aFFrqHHJ" = _aFFrqHHJ;
         "4imQBZKn" = _4imQBZKn;
@@ -1082,10 +1102,14 @@ let
         "2t10muGp" = _2t10muGp;
         "IYtbU5Ut" = _IYtbU5Ut;
         "GoB8rluZ" = _GoB8rluZ;
-        "fabric-1.20.1" = _ZFlvU50L;
-        "fabric-1.21.1" = _IYtbU5Ut;
-        "forge-1.20.1" = _2t10muGp;
-        "neoforge-1.21.1" = _GoB8rluZ;
+        "AMsLtCWe" = _AMsLtCWe;
+        "GcvndRfE" = _GcvndRfE;
+        "ZBlKuPJA" = _ZBlKuPJA;
+        "y7c8GW5y" = _y7c8GW5y;
+        "fabric-1.20.1" = _AMsLtCWe;
+        "fabric-1.21.1" = _ZBlKuPJA;
+        "forge-1.20.1" = _GcvndRfE;
+        "neoforge-1.21.1" = _y7c8GW5y;
         "pkg-0.3.6b-1.20.1-fabric" = _aFFrqHHJ;
         "pkg-0.3.6b-1.20.1-forge" = _4imQBZKn;
         "pkg-0.3.6b-1.20.1-forge-hotfix1" = _X2JPxN78;
@@ -1263,7 +1287,11 @@ let
         "pkg-0.8.1r-fix1-1.20.1-forge" = _2t10muGp;
         "pkg-0.8.1r-fix1-1.21.1-fabric" = _IYtbU5Ut;
         "pkg-0.8.1r-fix1-1.21.1-neoforge" = _GoB8rluZ;
-        "default" = _GoB8rluZ;
+        "pkg-0.8.1r-fix2-1.20.1-fabric" = _AMsLtCWe;
+        "pkg-0.8.1r-fix2-1.20.1-forge" = _GcvndRfE;
+        "pkg-0.8.1r-fix2-1.21.1-fabric" = _ZBlKuPJA;
+        "pkg-0.8.1r-fix2-1.21.1-neoforge" = _y7c8GW5y;
+        "default" = _y7c8GW5y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hundred-years-warfare";

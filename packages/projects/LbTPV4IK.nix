@@ -471,6 +471,156 @@ let
             "file" = "cobbleapi-1.1.1.jar";
             "hash" = "sha512-ghgJBqyxYyPFPe/GqAB9Bgnz5Ov+69ym6VewFVz8K6L9xF1SF73LKW760xa8e9xuEEskgihWSbUrSK3dfVluhg==";
         };
+        _K7uvUYZu = {
+            "id" = "K7uvUYZu";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-+nZ/0gMW9SjZ5loVVPAyu5nbf72AwfSMfUgLO9WnVXS3aGsnaV9vpdnGGYCmw73v7DQ1jr9Q3nDNhkaoTdHjKw==";
+        };
+        _59cxrbG7 = {
+            "id" = "59cxrbG7";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-hZi/wqvHJogPETpX2CSdcIjE4lFUKU0VG8bvU48F/2cjnsTPV+cmrtJafMQ17ZF3OgUpWDtanZqdjXiKWRVEWA==";
+        };
+        _LrgTstMe = {
+            "id" = "LrgTstMe";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-R+gbr2QRuxSqJw51aneOKsSlNrXh2rc6Glt0GHbxe9sc7p9dAloWqMFugP7DvA2mJG/5OFXgDIVuGN+DAoEsLg==";
+        };
+        _3YRUEL2C = {
+            "id" = "3YRUEL2C";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-kMlDG/r7yRQR/6nVVDnM/9dnNwnSjSpp6F/zj+oJB8swnFJ/NABkx5Q5KZKUgAOtkw+lxr2U33rgUbGR1KR3dg==";
+        };
+        _2mEAUpuY = {
+            "id" = "2mEAUpuY";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-+TR1kahPS6vykp8ZNX8YRXkr+gOw/eSo2rhlgXa9sUMK3oQl4DysaX1t/tq5EZTY19tgQ8OtUnNz8s90pGZNSA==";
+        };
+        _2pSxeynU = {
+            "id" = "2pSxeynU";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-O3Re0bpBg5mgM0ulbMAlKaYsNFLKHcGUcYA/DKGbuzv6O870dHEuxG9VwhGWusbQ1M9g5gmI7N1PAC/Mm3Kezg==";
+        };
+        _LW2Gmmkt = {
+            "id" = "LW2Gmmkt";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-OJ6/lnD/TeYWf+yT0Lb7ZObVgZWS3mt5ytOPsjFKRq+ximSnmRzHjyjDU89vfnVY8oX2SinybuWIYLbsHFdU5g==";
+        };
+        _5T7Xh8rQ = {
+            "id" = "5T7Xh8rQ";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-dEtRvWyyF5FlKRz9b46kcFPEgPbPLJKlrhBpOYDenvP3SAXMzVZ/L5JrVcSwgLZS+bDaq6vk7R1vqZk4cqFEQw==";
+        };
+        _gBdtmGUc = {
+            "id" = "gBdtmGUc";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-ZeLUyJTdZoxhsIewgcZShEcaOOBrb6zl5Y5xxpUf0U04oTmmCSFao0m7CWuXeYOKgFms0ayeAe3CaGleQr0kRA==";
+        };
+        _IpmjSGko = {
+            "id" = "IpmjSGko";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-8pSqmTCBHK9A/2aS8NeIbaQjEZfjdvXGy90N/2NNvb7K8ojT7fPpDaXhuuNCEyEBHks19lzBgAFbgn7ffL2Nqw==";
+        };
+        _6nlXcizL = {
+            "id" = "6nlXcizL";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-cmPwdoe5Wx7UwIhen1M5cujv7jE661Eas/c4z9mEfN0fp63NMITaWwrdgCHmy5QPBLxttdvJVdKq/GGosngu+w==";
+        };
+        _kAdpIwch = {
+            "id" = "kAdpIwch";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-GuC4YqvP0yZmHfrCP9lb0weLY2/MRpocmkbWk2hWCI7Nf9T0+/dGyIvDLfgd5K7QyRNJSxRS4VYwGGmE9a3/9g==";
+        };
+        _Zh07aHBU = {
+            "id" = "Zh07aHBU";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-5bdpABYxG94fHUxZkhqNcpDq+T+0D5wsMlN6JU49MjwwlZagOe8HZ9H1TFpJdrlWxDBJJ9q0qYYncBny7PmIVA==";
+        };
+        _HDc54Zcj = {
+            "id" = "HDc54Zcj";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-GrSKxQ5C7ruR8KOBvgsZ/3+xBY4z+0ANxTV+ZQTcWoqmxmclgf9Djk10XHzkktcVybEnUUkhUo2o0VKHvamKQw==";
+        };
+        _VSLeKKW6 = {
+            "id" = "VSLeKKW6";
+            "file" = "cobbleapi-fabric-1.1.1.jar";
+            "hash" = "sha512-CFbaISJoVlzsAm+MR0wNaHPwZBmHClECyvciyhsS2WmcikQ4YEsRaJW1Wo84zhis6GapnCZJMTrzFzaDklDsaQ==";
+        };
+        _ef94YXwB = {
+            "id" = "ef94YXwB";
+            "file" = "cobbleapi-forge-1.1.1.jar";
+            "hash" = "sha512-RF+fQM51JxPpJ9URciCa/s0uTq5tchOt8MZz9K+RKF3iM4mXkPVM/vhd2L4uEm94ERYoyvvnBKy3V56bhLwfpw==";
+        };
+        _PLK9hvky = {
+            "id" = "PLK9hvky";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-1kSWYpkDqelHcwH9TfqGYu3Z7TCdkQkTz5UvwlDEoBpjd0ZwKzpPGJ2dKYIg1vDOtHrAeTvBhn2RXEx+NsNmaA==";
+        };
+        _EFhMyjxM = {
+            "id" = "EFhMyjxM";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-mNu3TbV3Wzjlo6wmLRf7lA/Hndfo9CGpE8Xk8mWsvwuK1GuIenhFTXi8gq2uJSwJCWLhBi7lCovj+BDWm+NKhg==";
+        };
+        _Pvd43t1O = {
+            "id" = "Pvd43t1O";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-iUlM3jBH3CrG94IwgvRD6OKeNESGjtbI+uGT1HRvMeFv2QtdXM/NqsLvkMuqAet7SmUuR3QmsOhycRDZdh5irA==";
+        };
+        _W5fPGehz = {
+            "id" = "W5fPGehz";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-TQitOTKfJwYA+EBRArc682nivojUpTDk9XaMc5HY6Qaj1mQvt+6SgRwC5BLiI91UrEkZnAczCgSwTL7Vz+ZN5Q==";
+        };
+        _RBP2x75p = {
+            "id" = "RBP2x75p";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-1MX/QISCQMsT6j9DLbWivBDCuxbq+4Fw8TqKceVMeVYwD8lrkxrXA643YjpURS6mso6imaq8QumMOwCyfFPrtw==";
+        };
+        _Kc6AQmxe = {
+            "id" = "Kc6AQmxe";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-fqV0iAzYXZx9Skx1BlzDSGl1JtnXLSYwniIbZDfldxPmyQ2AGA6fiIuLBIdN4sKv3ehhDWJlIPGbxe+VWjzuvQ==";
+        };
+        _uNccLgxT = {
+            "id" = "uNccLgxT";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-5Ozn/IxRzkll86iJdm163uFEg9aV6halvgkGNd60ZDOKghCXKliEQ4uINxBk3W4WCmeMTurG2xT4Bv5/kkUcoQ==";
+        };
+        _kYVnAGEi = {
+            "id" = "kYVnAGEi";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-vjhOmspm2unl16tf09ky/cp0Ixl2IQ9f/g2KqSzORayIQtkOlMlDF6BHDU//manW8LC7CHcP5v+EjbDjumyrfw==";
+        };
+        _fYFath21 = {
+            "id" = "fYFath21";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-Ceg3XmYKyDKeIe9s0XdqJDQTIyDnS36T4CUfe/PMxD0189xtEpR9dzNL4gggNF9Pph5cPxZPhc0rsbp15JkiOQ==";
+        };
+        _Kok9yddx = {
+            "id" = "Kok9yddx";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-w8buVqD9fTx+b9G/2FdBMTk3Uq30f/jD3HeRpWPopM/vkOpM++CkdKDBxGt6xAl5lm0/qUQ376Us74RoZLLTrQ==";
+        };
+        _QFcoymjS = {
+            "id" = "QFcoymjS";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-Tml0SajVnskvZ1+hqmt4gA2cuvTeEJXNUZGCxp1TudHwBjfU03+CKfnkpq9h5gSfpGMQbcLxOGwiNyB6n/MSQg==";
+        };
+        _1KnedPAJ = {
+            "id" = "1KnedPAJ";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-g46yPxEvupE+dk4DkN3VqYbojbTBl5tEfKXML6kIIhR0NLRMaKZ+GlyQ+fe5G3XWD8ulqWGn08W70NTIdumNtQ==";
+        };
+        _Z3HSR0YQ = {
+            "id" = "Z3HSR0YQ";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-Rr6+ebI14iHXPGMz9Y75UUDRDAIynjykwD1K79z6OOcnv5Irtl5pktwyAzwdyp79Z9+da5oMwQsodQtxTBFTMw==";
+        };
+        _5lsTMt0j = {
+            "id" = "5lsTMt0j";
+            "file" = "cobbleapi-neoforge-1.1.1.jar";
+            "hash" = "sha512-bGOredWwmMY+SMCi0vPxE/KjrZofFfAWEvznfoOh5R55P7WV1L2hoAw2bsyTVtzNDZxkxCrdooWdhaIdB0IuwA==";
+        };
     in {
         "QtaxzdfI" = _QtaxzdfI;
         "yENmEF8H" = _yENmEF8H;
@@ -566,25 +716,68 @@ let
         "8ZJu24Bm" = _8ZJu24Bm;
         "1oyUvtW7" = _1oyUvtW7;
         "rPi4OlQP" = _rPi4OlQP;
-        "neoforge-1.21.4" = _GOeH8zW4;
-        "neoforge-1.21.5" = _cmqOx11l;
-        "neoforge-1.21.6" = _fuFWRFst;
-        "neoforge-1.21.7" = _PExFOI1R;
-        "neoforge-1.21.8" = _uhkFYl66;
-        "neoforge-1.21.9" = _gXhMlEeq;
-        "neoforge-1.21.10" = _uUFbMgyY;
-        "neoforge-1.21.11" = _tviVXbQh;
+        "K7uvUYZu" = _K7uvUYZu;
+        "59cxrbG7" = _59cxrbG7;
+        "LrgTstMe" = _LrgTstMe;
+        "3YRUEL2C" = _3YRUEL2C;
+        "2mEAUpuY" = _2mEAUpuY;
+        "2pSxeynU" = _2pSxeynU;
+        "LW2Gmmkt" = _LW2Gmmkt;
+        "5T7Xh8rQ" = _5T7Xh8rQ;
+        "gBdtmGUc" = _gBdtmGUc;
+        "IpmjSGko" = _IpmjSGko;
+        "6nlXcizL" = _6nlXcizL;
+        "kAdpIwch" = _kAdpIwch;
+        "Zh07aHBU" = _Zh07aHBU;
+        "HDc54Zcj" = _HDc54Zcj;
+        "VSLeKKW6" = _VSLeKKW6;
+        "ef94YXwB" = _ef94YXwB;
+        "PLK9hvky" = _PLK9hvky;
+        "EFhMyjxM" = _EFhMyjxM;
+        "Pvd43t1O" = _Pvd43t1O;
+        "W5fPGehz" = _W5fPGehz;
+        "RBP2x75p" = _RBP2x75p;
+        "Kc6AQmxe" = _Kc6AQmxe;
+        "uNccLgxT" = _uNccLgxT;
+        "kYVnAGEi" = _kYVnAGEi;
+        "fYFath21" = _fYFath21;
+        "Kok9yddx" = _Kok9yddx;
+        "QFcoymjS" = _QFcoymjS;
+        "1KnedPAJ" = _1KnedPAJ;
+        "Z3HSR0YQ" = _Z3HSR0YQ;
+        "5lsTMt0j" = _5lsTMt0j;
+        "neoforge-1.21.4" = _W5fPGehz;
+        "neoforge-1.21.5" = _RBP2x75p;
+        "neoforge-1.21.6" = _Kc6AQmxe;
+        "neoforge-1.21.7" = _uNccLgxT;
+        "neoforge-1.21.8" = _kYVnAGEi;
+        "neoforge-1.21.9" = _fYFath21;
+        "neoforge-1.21.10" = _Kok9yddx;
+        "neoforge-1.21.11" = _QFcoymjS;
         "neoforge-26.1" = _DnAjSEH6;
         "neoforge-26.1.1" = _jOLFMxYx;
-        "neoforge-26.1.2" = _AUPvh5Hi;
-        "neoforge-26.2" = _oHduCnlU;
-        "neoforge-26.3" = _Md1TARSJ;
-        "fabric-1.21.1" = _xrmjvv1l;
-        "fabric-1.21.4" = _LLJcPdFK;
-        "fabric-1.21.8" = _H746LJ5k;
-        "fabric-1.21.11" = _8ZJu24Bm;
-        "fabric-26.1.2" = _1oyUvtW7;
-        "fabric-26.2" = _rPi4OlQP;
+        "neoforge-26.1.2" = _1KnedPAJ;
+        "neoforge-26.2" = _Z3HSR0YQ;
+        "neoforge-26.3" = _5lsTMt0j;
+        "neoforge-1.21.1" = _PLK9hvky;
+        "neoforge-1.21.2" = _EFhMyjxM;
+        "neoforge-1.21.3" = _Pvd43t1O;
+        "fabric-1.21.1" = _59cxrbG7;
+        "fabric-1.21.4" = _2mEAUpuY;
+        "fabric-1.21.8" = _gBdtmGUc;
+        "fabric-1.21.11" = _kAdpIwch;
+        "fabric-26.1.2" = _Zh07aHBU;
+        "fabric-26.2" = _HDc54Zcj;
+        "fabric-1.20.1" = _K7uvUYZu;
+        "fabric-1.21.2" = _LrgTstMe;
+        "fabric-1.21.3" = _3YRUEL2C;
+        "fabric-1.21.5" = _2pSxeynU;
+        "fabric-1.21.6" = _LW2Gmmkt;
+        "fabric-1.21.7" = _5T7Xh8rQ;
+        "fabric-1.21.9" = _IpmjSGko;
+        "fabric-1.21.10" = _6nlXcizL;
+        "fabric-26.3" = _VSLeKKW6;
+        "forge-1.20.1" = _ef94YXwB;
         "pkg-1.0.0" = _ITmA2IuK;
         "pkg-1.1.0" = _OclOO9ed;
         "pkg-1.2.0" = _sST9jME4;
@@ -595,8 +788,9 @@ let
         "pkg-1.5.2" = _4ehmUEz0;
         "pkg-1.5.3" = _FcTlhFLq;
         "pkg-1.1.1" = _SL7McyPm;
-        "pkg-2026.1" = _rPi4OlQP;
-        "default" = _rPi4OlQP;
+        "pkg-2026.1" = _LW2Gmmkt;
+        "pkg-2026.2" = _5lsTMt0j;
+        "default" = _5lsTMt0j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobbleapi";

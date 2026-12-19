@@ -211,6 +211,11 @@ let
             "file" = "adchimneys-26.4.0.0-neoforge-build.0094.jar";
             "hash" = "sha512-ZOwZlRSpqt0PY9npW6AbEkV44WoD+iOmdtCcVMcakd+3OCET4eW0QNqbdujvcbt03tTJpFGuxw+Ulbj0un1gDA==";
         };
+        _LZEOpYvh = {
+            "id" = "LZEOpYvh";
+            "file" = "adchimneys-26.4.0.0-forge-build.0108.jar";
+            "hash" = "sha512-QUSuskKYfOqmVll57hiDnCfc1ayF9aROKux88sFTq7bsQfIA4Yi++xu/eHSzASk4wAN4yxanfnp/nEf+Mrm3bQ==";
+        };
     in {
         "jvhEHBRv" = _jvhEHBRv;
         "DKAG5gSO" = _DKAG5gSO;
@@ -254,12 +259,14 @@ let
         "zGemnbDu" = _zGemnbDu;
         "vdQQO4iN" = _vdQQO4iN;
         "MkaIX7kj" = _MkaIX7kj;
+        "LZEOpYvh" = _LZEOpYvh;
         "fabric-26.2" = _OZURCoPq;
         "fabric-26.3" = _VpcvOCw3;
         "fabric-26.4" = _vdQQO4iN;
         "forge-26.2" = _wsGyIcEm;
         "forge-1.20.1" = _zGemnbDu;
         "forge-26.3" = _syoulFH7;
+        "forge-26.4" = _LZEOpYvh;
         "neoforge-26.2" = _CsaAlyxc;
         "neoforge-1.21.1" = _PVk4x3AZ;
         "neoforge-26.3" = _nGGi74WL;
@@ -289,8 +296,8 @@ let
         "pkg-10.1.35.0" = _cbTISzb8;
         "pkg-11.1.15.0" = _PVk4x3AZ;
         "pkg-10.1.36.0" = _zGemnbDu;
-        "pkg-26.4.0.0" = _MkaIX7kj;
-        "default" = _MkaIX7kj;
+        "pkg-26.4.0.0" = _LZEOpYvh;
+        "default" = _LZEOpYvh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-chimneys";

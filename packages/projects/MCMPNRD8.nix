@@ -76,6 +76,11 @@ let
             "file" = "rabbit-pathfinding-fix-1.5.0.jar";
             "hash" = "sha512-OfATHvs6QTpYEifKANInMMFeNZHbwkIUGM4QFYCJIKgqsbiiKAlTW/BmtgzA33VC/EzX2ySkzJHv6GPsmk95QQ==";
         };
+        _qEej7sr7 = {
+            "id" = "qEej7sr7";
+            "file" = "rabbit-pathfinding-fix-1.6.0.jar";
+            "hash" = "sha512-YugQDGYWhLikfB2gd4Jrj+DNWdJ71HYitv3RkzNZx06x4xnMMPG1bMb3OraSGwVY5AONkN9AI/Wx9B6CrZ65iw==";
+        };
     in {
         "suq0p1pB" = _suq0p1pB;
         "VcqtC8c0" = _VcqtC8c0;
@@ -92,6 +97,7 @@ let
         "rSLjtoFJ" = _rSLjtoFJ;
         "CtHieFzI" = _CtHieFzI;
         "HbmTEydW" = _HbmTEydW;
+        "qEej7sr7" = _qEej7sr7;
         "fabric-1.21" = _suq0p1pB;
         "fabric-1.21.1" = _suq0p1pB;
         "fabric-24w33a" = _suq0p1pB;
@@ -154,6 +160,7 @@ let
         "fabric-26.1.2" = _rSLjtoFJ;
         "fabric-26.2" = _CtHieFzI;
         "fabric-26.3" = _HbmTEydW;
+        "fabric-26.4" = _qEej7sr7;
         "pkg-1.0.0" = _suq0p1pB;
         "pkg-1.0.1" = _VcqtC8c0;
         "pkg-1.0.2" = _Qiiw5CIK;
@@ -169,7 +176,8 @@ let
         "pkg-1.3.0" = _rSLjtoFJ;
         "pkg-1.4.0" = _CtHieFzI;
         "pkg-1.5.0" = _HbmTEydW;
-        "default" = _HbmTEydW;
+        "pkg-1.6.0" = _qEej7sr7;
+        "default" = _qEej7sr7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rabbit-pathfinding-fix";

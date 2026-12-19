@@ -776,6 +776,76 @@ let
             "file" = "ParticleEffects-1.7.0+1.20.1+forge.jar";
             "hash" = "sha512-OONd27f8CxCPr8maY21rXsxNlK501F4Pc/nH8af3Y7rFiVP7Mqe4gmH0L0cBDe5IeNrJuFIMKTZ3b/0di03/fw==";
         };
+        _cLQBAvu6 = {
+            "id" = "cLQBAvu6";
+            "file" = "ParticleEffects-2.0.0+1.20.1+fabric.jar";
+            "hash" = "sha512-9x7HhNpqylcl1VaG5wrgCdNr55EA3LRrJJxKGx+uc23JlFjpj4SyXZrKHGcugyuD5ke5vxnaRNY2Po/yniPOMA==";
+        };
+        _KakIiZF3 = {
+            "id" = "KakIiZF3";
+            "file" = "ParticleEffects-2.0.0+1.21.1+fabric.jar";
+            "hash" = "sha512-inRhL6AjWpu5Tw5hjs7Bz0fBynrIMiwcSkWrVj9/EyQUJd5HMtsku5y4SPOaGZuIfMtUxArxtszgjo79dRzUQg==";
+        };
+        _r7dFloTe = {
+            "id" = "r7dFloTe";
+            "file" = "ParticleEffects-2.0.0+1.21.11+fabric.jar";
+            "hash" = "sha512-rk8BR+mpUEOuhiUiSv6/uWZM8c1cXVG5h0zzLpNXH47LadsII/DdnjlS4pIonHjCVd3d9Abh1l5CVnUBpzdCwg==";
+        };
+        _Ayq3xotY = {
+            "id" = "Ayq3xotY";
+            "file" = "ParticleEffects-2.0.0+26.1+fabric.jar";
+            "hash" = "sha512-vOTciTmrFxvOf3zWXsHJhO1jaR5RVR/LisExnN1/C2YdQYUbRSYOAzts4z5+pwgsQotxIq2Bs2hHrUMbJFh7bA==";
+        };
+        _NhTA7PXf = {
+            "id" = "NhTA7PXf";
+            "file" = "ParticleEffects-2.0.0+26.2+fabric.jar";
+            "hash" = "sha512-o+K5buR7ILWq3PyBxiU85v5E5jYLHdmNQGD/CtCV0Q0F/gtanDBO//QreV79fWjy4rLJrM53TZLcmrMiGzG3rg==";
+        };
+        _CK8T06aU = {
+            "id" = "CK8T06aU";
+            "file" = "ParticleEffects-2.0.0+26.3+fabric.jar";
+            "hash" = "sha512-yaVvHYm9+ySKC5qCdExlXKqsZ1jjp95HkHijLNaoNmxw2D6hrRM/l5f/AS6GNeV4dYjhVCVltDo/wCl39jKb7w==";
+        };
+        _UTadimLh = {
+            "id" = "UTadimLh";
+            "file" = "ParticleEffects-2.0.0+26.4+fabric.jar";
+            "hash" = "sha512-fu8C7D4O9ublp1cmuDu/2EUoVY7kVUcqvxhYNlYxgOZqr7ftpbXOncSQ7sN/I28usyOXtu2bg5RCw2TCHMeXiQ==";
+        };
+        _Xld1uLd9 = {
+            "id" = "Xld1uLd9";
+            "file" = "ParticleEffects-2.0.0+1.21.1+neoforge.jar";
+            "hash" = "sha512-q++BcUQIDeyRI3oY1hO7ZAk//ouRQ0RaiP3Updp54WanZ/xiLr1PzZHJq1qWH2qETMAMbC40UN0SP3/jY2rZSw==";
+        };
+        _pzPap1yk = {
+            "id" = "pzPap1yk";
+            "file" = "ParticleEffects-2.0.0+1.21.11+neoforge.jar";
+            "hash" = "sha512-woppZ06UODf5e5MbfTyaGqdg1yrks6UKY7QoOH1tzSEUhTC3CMEHXzadU4nny0nROw7v6m/BC1vynqu083SVHw==";
+        };
+        _8LSA9eoX = {
+            "id" = "8LSA9eoX";
+            "file" = "ParticleEffects-2.0.0+26.1+neoforge.jar";
+            "hash" = "sha512-1jehMgSapdo5RcmqSiGXorQvx262ZZqPRCNHbBZ8TKitSZu3qzRE284V60z2LtHSBVwkF/iQdUUzlauG4xN8Aw==";
+        };
+        _GxEjBrHu = {
+            "id" = "GxEjBrHu";
+            "file" = "ParticleEffects-2.0.0+26.2+neoforge.jar";
+            "hash" = "sha512-3rIIt9JdgxjK9GFpOaXJlhRrrhvxvdXKRbFc6eqqLRRe1HDBJKaKC+Kdvt3fBKIgE4Mf6o6WhExn6aqlARh5xg==";
+        };
+        _vbS1E58s = {
+            "id" = "vbS1E58s";
+            "file" = "ParticleEffects-2.0.0+26.3+neoforge.jar";
+            "hash" = "sha512-A8qTWdIs+2z3dj31IlncXULy6+iRaeG2NTVRIKT6Gy5ZMqS6T5JaBMaRe+YPR4LmJID/Yh4OdNxWw1CWBDbXQQ==";
+        };
+        _JJQTLvQ1 = {
+            "id" = "JJQTLvQ1";
+            "file" = "ParticleEffects-2.0.0+26.4+neoforge.jar";
+            "hash" = "sha512-dzeXlxrVR6E17EeaMkN6TdNqC5j+Fjq9HOLSqemTsngaNhAHvLSEYD+EIDApRsHm5/sHH72NdgtGWN89FECPvw==";
+        };
+        _3hoQL9IW = {
+            "id" = "3hoQL9IW";
+            "file" = "ParticleEffects-2.0.0+1.20.1+forge.jar";
+            "hash" = "sha512-byTeSoU0zpG2eNYSkl4zB2bXcDfjpkRG0S3FMv59lWFE4jFK6TLHv/U9H3vcbqgWAMTE/hkDkO2AqQvL7IR3/w==";
+        };
     in {
         "513zkfB0" = _513zkfB0;
         "6pOlaQZZ" = _6pOlaQZZ;
@@ -932,9 +1002,23 @@ let
         "cz03B4PW" = _cz03B4PW;
         "SOJZtCfc" = _SOJZtCfc;
         "Gl08WOEw" = _Gl08WOEw;
-        "fabric-1.20.1" = _otDOtdIm;
+        "cLQBAvu6" = _cLQBAvu6;
+        "KakIiZF3" = _KakIiZF3;
+        "r7dFloTe" = _r7dFloTe;
+        "Ayq3xotY" = _Ayq3xotY;
+        "NhTA7PXf" = _NhTA7PXf;
+        "CK8T06aU" = _CK8T06aU;
+        "UTadimLh" = _UTadimLh;
+        "Xld1uLd9" = _Xld1uLd9;
+        "pzPap1yk" = _pzPap1yk;
+        "8LSA9eoX" = _8LSA9eoX;
+        "GxEjBrHu" = _GxEjBrHu;
+        "vbS1E58s" = _vbS1E58s;
+        "JJQTLvQ1" = _JJQTLvQ1;
+        "3hoQL9IW" = _3hoQL9IW;
+        "fabric-1.20.1" = _cLQBAvu6;
         "fabric-1.21" = _SvgESKC1;
-        "fabric-1.21.1" = _3KUx8zcm;
+        "fabric-1.21.1" = _KakIiZF3;
         "fabric-1.21.2" = _qXH88H4J;
         "fabric-1.21.3" = _1LiQkgNU;
         "fabric-1.21.4" = _FpxlFJzz;
@@ -944,21 +1028,23 @@ let
         "fabric-1.21.8" = _jnGZyq0i;
         "fabric-1.21.9" = _2J64ebOT;
         "fabric-1.21.10" = _QSZHh6QN;
-        "fabric-1.21.11" = _Z5UDKkwO;
-        "fabric-26.1" = _xkTC5VrG;
-        "fabric-26.1.1" = _xkTC5VrG;
-        "fabric-26.1.2" = _xkTC5VrG;
-        "fabric-26.2" = _bcN6Jmyw;
-        "fabric-26.3" = _rJXGDwQ0;
-        "neoforge-1.21.1" = _Gl1GVtcP;
+        "fabric-1.21.11" = _r7dFloTe;
+        "fabric-26.1" = _Ayq3xotY;
+        "fabric-26.1.1" = _Ayq3xotY;
+        "fabric-26.1.2" = _Ayq3xotY;
+        "fabric-26.2" = _NhTA7PXf;
+        "fabric-26.3" = _CK8T06aU;
+        "fabric-26.4" = _UTadimLh;
+        "neoforge-1.21.1" = _Xld1uLd9;
         "neoforge-1.21.10" = _TydKJHxn;
-        "neoforge-1.21.11" = _7UYwQVty;
-        "neoforge-26.1" = _P7FB4646;
-        "neoforge-26.1.1" = _P7FB4646;
-        "neoforge-26.1.2" = _P7FB4646;
-        "neoforge-26.2" = _cz03B4PW;
-        "neoforge-26.3" = _SOJZtCfc;
-        "forge-1.20.1" = _Gl08WOEw;
+        "neoforge-1.21.11" = _pzPap1yk;
+        "neoforge-26.1" = _8LSA9eoX;
+        "neoforge-26.1.1" = _8LSA9eoX;
+        "neoforge-26.1.2" = _8LSA9eoX;
+        "neoforge-26.2" = _GxEjBrHu;
+        "neoforge-26.3" = _vbS1E58s;
+        "neoforge-26.4" = _JJQTLvQ1;
+        "forge-1.20.1" = _3hoQL9IW;
         "pkg-1.0.0+1.20.1" = _513zkfB0;
         "pkg-1.0.0+1.21" = _6pOlaQZZ;
         "pkg-1.0.1+1.21.2" = _MasHYMot;
@@ -1114,7 +1200,21 @@ let
         "pkg-1.7.0+26.2+neoforge" = _cz03B4PW;
         "pkg-1.7.0+26.3+neoforge" = _SOJZtCfc;
         "pkg-1.7.0+1.20.1+forge" = _Gl08WOEw;
-        "default" = _Gl08WOEw;
+        "pkg-2.0.0+1.20.1+fabric" = _cLQBAvu6;
+        "pkg-2.0.0+1.21.1+fabric" = _KakIiZF3;
+        "pkg-2.0.0+1.21.11+fabric" = _r7dFloTe;
+        "pkg-2.0.0+26.1+fabric" = _Ayq3xotY;
+        "pkg-2.0.0+26.2+fabric" = _NhTA7PXf;
+        "pkg-2.0.0+26.3+fabric" = _CK8T06aU;
+        "pkg-2.0.0+26.4+fabric" = _UTadimLh;
+        "pkg-2.0.0+1.21.1+neoforge" = _Xld1uLd9;
+        "pkg-2.0.0+1.21.11+neoforge" = _pzPap1yk;
+        "pkg-2.0.0+26.1+neoforge" = _8LSA9eoX;
+        "pkg-2.0.0+26.2+neoforge" = _GxEjBrHu;
+        "pkg-2.0.0+26.3+neoforge" = _vbS1E58s;
+        "pkg-2.0.0+26.4+neoforge" = _JJQTLvQ1;
+        "pkg-2.0.0+1.20.1+forge" = _3hoQL9IW;
+        "default" = _3hoQL9IW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "particle-effects";

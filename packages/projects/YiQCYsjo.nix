@@ -146,6 +146,16 @@ let
             "file" = "partycreepers-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-ZR6+eC0YHr9uxYWTNqpmQWUg8FaVKJeGA+Gjo6lYe1xrpgMLEdbxkIvcl/Ot5yj1eqN+hpQVB/Aefag9Typ1bQ==";
         };
+        _wEBWGqFo = {
+            "id" = "wEBWGqFo";
+            "file" = "partycreepers-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-OvXMaUtVcVrBwPsZLXQP3LJ0V4xMpWobI7OqCfKyIR5MisOt1+8QHAk4oApg1frDKiumHwSOcTBLFYISBw2S6Q==";
+        };
+        _C8DyXSEi = {
+            "id" = "C8DyXSEi";
+            "file" = "partycreepers-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-37o9waQegnnA88TeFW0uPI5fslJ+symeq5/utSmwzEET7K37gdvf1xb4cYWmm25h7fF8n5UOH8TVlSadMVstEA==";
+        };
     in {
         "iJsDOlAC" = _iJsDOlAC;
         "p2ROxHet" = _p2ROxHet;
@@ -176,6 +186,8 @@ let
         "nqA4sYAH" = _nqA4sYAH;
         "nWqk4jBd" = _nWqk4jBd;
         "Ihg0cQWR" = _Ihg0cQWR;
+        "wEBWGqFo" = _wEBWGqFo;
+        "C8DyXSEi" = _C8DyXSEi;
         "neoforge-1.21.10" = _YmKkOln9;
         "neoforge-1.20.4" = _8aSIdj8G;
         "neoforge-1.21.1" = _27FVftjr;
@@ -189,6 +201,7 @@ let
         "neoforge-26.1.2" = _IYhPZl5v;
         "neoforge-26.2" = _nqA4sYAH;
         "neoforge-26.3" = _Ihg0cQWR;
+        "neoforge-26.4" = _C8DyXSEi;
         "fabric-1.21.10" = _jixRcSxF;
         "fabric-1.20.4" = _QVvjk2GT;
         "fabric-1.21.1" = _JOJ2mX2z;
@@ -203,6 +216,7 @@ let
         "fabric-1.20.1" = _WhxXwkUr;
         "fabric-26.2" = _nC4nDOCL;
         "fabric-26.3" = _nWqk4jBd;
+        "fabric-26.4" = _wEBWGqFo;
         "forge-1.20.4" = _6kk1Xwbm;
         "forge-1.20.1" = _C9A7JIv8;
         "pkg-21.10.0" = _p2ROxHet;
@@ -228,7 +242,8 @@ let
         "pkg-v20.1.0-1.20.1-Forge" = _C9A7JIv8;
         "pkg-26.2.0" = _nqA4sYAH;
         "pkg-26.3.0" = _Ihg0cQWR;
-        "default" = _Ihg0cQWR;
+        "pkg-26.4.0" = _C8DyXSEi;
+        "default" = _C8DyXSEi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "party-creepers";

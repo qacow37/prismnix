@@ -386,6 +386,11 @@ let
             "file" = "mineralchance-26.4.0-5.0.jar";
             "hash" = "sha512-HGU6WICgjak2D37vTEpAYEFtBAqyXG0KhwjedITJON+6b2BAQNnxD5Qk+APIZJwuWCdUSZBD2/j6txl8kR6TjA==";
         };
+        _ScIAw0Xx = {
+            "id" = "ScIAw0Xx";
+            "file" = "mineralchance-26.4.1-5.0.jar";
+            "hash" = "sha512-urkjX4yAq0qsWnMCPdodlL+DNgji7YNsMEHWc5rjAFH7qxqipKLUvIijhmSS290bj7Iwq1r5Cm1WlVgxNi17vw==";
+        };
     in {
         "duTRNvgl" = _duTRNvgl;
         "OyFuF9w4" = _OyFuF9w4;
@@ -464,6 +469,7 @@ let
         "vs4e76VY" = _vs4e76VY;
         "c35hiMCc" = _c35hiMCc;
         "nvtswc4J" = _nvtswc4J;
+        "ScIAw0Xx" = _ScIAw0Xx;
         "fabric-1.16.5" = _CWQP5fB4;
         "fabric-1.18.2" = _CryUPMZp;
         "fabric-1.19.2" = _m4K6YcNy;
@@ -494,6 +500,7 @@ let
         "fabric-26.2" = _1ilR7xLq;
         "fabric-26.3" = _c35hiMCc;
         "fabric-26.4" = _nvtswc4J;
+        "fabric-26.4.1" = _ScIAw0Xx;
         "forge-1.16.5" = _APiu8GI6;
         "forge-1.18.2" = _CryUPMZp;
         "forge-1.19.2" = _m4K6YcNy;
@@ -522,6 +529,7 @@ let
         "forge-26.2" = _1ilR7xLq;
         "forge-26.3" = _c35hiMCc;
         "forge-26.4" = _nvtswc4J;
+        "forge-26.4.1" = _ScIAw0Xx;
         "quilt-1.18.2" = _CryUPMZp;
         "quilt-1.19.2" = _m4K6YcNy;
         "quilt-1.19.3" = _ZpR6nfV9;
@@ -551,6 +559,7 @@ let
         "quilt-26.2" = _1ilR7xLq;
         "quilt-26.3" = _c35hiMCc;
         "quilt-26.4" = _nvtswc4J;
+        "quilt-26.4.1" = _ScIAw0Xx;
         "neoforge-1.20.2" = _btVzZ00c;
         "neoforge-1.20.1" = _zR1wKZ2t;
         "neoforge-1.20.3" = _9yBKwkcB;
@@ -575,6 +584,7 @@ let
         "neoforge-26.2" = _1ilR7xLq;
         "neoforge-26.3" = _c35hiMCc;
         "neoforge-26.4" = _nvtswc4J;
+        "neoforge-26.4.1" = _ScIAw0Xx;
         "pkg-1.16.5-2.0-fabric" = _duTRNvgl;
         "pkg-1.18.2-2.0-fabric" = _OyFuF9w4;
         "pkg-1.19.2-2.1-fabric" = _ciYqEmJ3;
@@ -652,7 +662,8 @@ let
         "pkg-26.1.2-5.0-fabric+forge+neo" = _vs4e76VY;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _c35hiMCc;
         "pkg-26.4.0-5.0-fabric+forge+neo" = _nvtswc4J;
-        "default" = _nvtswc4J;
+        "pkg-26.4.1-5.0-fabric+forge+neo" = _ScIAw0Xx;
+        "default" = _ScIAw0Xx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mineral-chance";

@@ -226,6 +226,11 @@ let
             "file" = "thornybushprotection-26.4.0-1.7.jar";
             "hash" = "sha512-AXCvmDUOyO3PUyK8nqXCMb0EB3MclAdsLjTVfNLOr/r3t+c5wgU51gX4w9tkzGdKwMVJiqnqhJ/JCIqpA1FD4g==";
         };
+        _SgdeX7ml = {
+            "id" = "SgdeX7ml";
+            "file" = "thornybushprotection-26.4.1-1.7.jar";
+            "hash" = "sha512-b+LhZyvsRcOqUhQG+zuWJa7eKlgYHw8Bn6ApEikq/2tdEg4Au4za5gCmdceoy83NRQR/HEel/0Pq6kW1XnOK8Q==";
+        };
     in {
         "yXqVyf5w" = _yXqVyf5w;
         "iPS5XeM3" = _iPS5XeM3;
@@ -272,6 +277,7 @@ let
         "RhmGs2Mm" = _RhmGs2Mm;
         "8Fg4HG75" = _8Fg4HG75;
         "bJBE8qA6" = _bJBE8qA6;
+        "SgdeX7ml" = _SgdeX7ml;
         "fabric-1.19.2" = _85dqWjGV;
         "fabric-1.20.1" = _72vRclPW;
         "fabric-1.20.2" = _2uMBQzVu;
@@ -296,6 +302,7 @@ let
         "fabric-26.2" = _eSZR9kSG;
         "fabric-26.3" = _RhmGs2Mm;
         "fabric-26.4" = _bJBE8qA6;
+        "fabric-26.4.1" = _SgdeX7ml;
         "forge-1.19.2" = _85dqWjGV;
         "forge-1.20.1" = _72vRclPW;
         "forge-1.20.2" = _2uMBQzVu;
@@ -318,6 +325,7 @@ let
         "forge-26.2" = _eSZR9kSG;
         "forge-26.3" = _RhmGs2Mm;
         "forge-26.4" = _bJBE8qA6;
+        "forge-26.4.1" = _SgdeX7ml;
         "quilt-1.19.2" = _85dqWjGV;
         "quilt-1.20.1" = _72vRclPW;
         "quilt-1.20.2" = _2uMBQzVu;
@@ -342,6 +350,7 @@ let
         "quilt-26.2" = _eSZR9kSG;
         "quilt-26.3" = _RhmGs2Mm;
         "quilt-26.4" = _bJBE8qA6;
+        "quilt-26.4.1" = _SgdeX7ml;
         "neoforge-1.20.1" = _72vRclPW;
         "neoforge-1.20.2" = _2uMBQzVu;
         "neoforge-1.20.4" = _ahR5b6tQ;
@@ -365,6 +374,7 @@ let
         "neoforge-26.2" = _eSZR9kSG;
         "neoforge-26.3" = _RhmGs2Mm;
         "neoforge-26.4" = _bJBE8qA6;
+        "neoforge-26.4.1" = _SgdeX7ml;
         "pkg-1.19.2-1.0-fabric+forge+neo" = _yXqVyf5w;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _iPS5XeM3;
         "pkg-1.20.2-1.0-fabric+forge+neo" = _HorzjoD3;
@@ -410,7 +420,8 @@ let
         "pkg-26.3.0-1.7-fabric+forge+neo" = _RhmGs2Mm;
         "pkg-26.1.2-1.7-fabric+forge+neo" = _8Fg4HG75;
         "pkg-26.4.0-1.7-fabric+forge+neo" = _bJBE8qA6;
-        "default" = _bJBE8qA6;
+        "pkg-26.4.1-1.7-fabric+forge+neo" = _SgdeX7ml;
+        "default" = _SgdeX7ml;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thorny-bush-protection";

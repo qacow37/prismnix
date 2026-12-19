@@ -286,6 +286,11 @@ let
             "file" = "quicksaving-26.4.0-2.1.jar";
             "hash" = "sha512-cyFmJ+LoQxIrgvcrJs13NWeK/zgkldD1JCdvbXer/O0scIhO0gisXPWQR+f2iH5ntln24KMZ4FU9I/T5/f7GPA==";
         };
+        _yHNqZaAa = {
+            "id" = "yHNqZaAa";
+            "file" = "quicksaving-26.4.1-2.1.jar";
+            "hash" = "sha512-+2v7+3zB8rpbxMJPs7j0As5VCh4i7un3w0t2yirIk2rxtboZ70UqD0zSOb1XxLllpdZr2MGniOg2mFFoXaPRqw==";
+        };
     in {
         "WBPWMOPd" = _WBPWMOPd;
         "l10beSoK" = _l10beSoK;
@@ -344,6 +349,7 @@ let
         "Qtnihk5o" = _Qtnihk5o;
         "TnsPrLNI" = _TnsPrLNI;
         "yUXB7OEY" = _yUXB7OEY;
+        "yHNqZaAa" = _yHNqZaAa;
         "fabric-1.20.1" = _qQYW2baZ;
         "fabric-1.20.6" = _hcDrWB4d;
         "fabric-1.21" = _zDxbBcPd;
@@ -364,6 +370,7 @@ let
         "fabric-26.2" = _q2MnpeGt;
         "fabric-26.3" = _TnsPrLNI;
         "fabric-26.4" = _yUXB7OEY;
+        "fabric-26.4.1" = _yHNqZaAa;
         "forge-1.20.1" = _qQYW2baZ;
         "forge-1.20.6" = _hcDrWB4d;
         "forge-1.21" = _zDxbBcPd;
@@ -383,6 +390,7 @@ let
         "forge-26.2" = _q2MnpeGt;
         "forge-26.3" = _TnsPrLNI;
         "forge-26.4" = _yUXB7OEY;
+        "forge-26.4.1" = _yHNqZaAa;
         "neoforge-1.20.1" = _qQYW2baZ;
         "neoforge-1.20.6" = _hcDrWB4d;
         "neoforge-1.21" = _zDxbBcPd;
@@ -403,6 +411,7 @@ let
         "neoforge-26.2" = _q2MnpeGt;
         "neoforge-26.3" = _TnsPrLNI;
         "neoforge-26.4" = _yUXB7OEY;
+        "neoforge-26.4.1" = _yHNqZaAa;
         "quilt-1.20.1" = _qQYW2baZ;
         "quilt-1.20.6" = _hcDrWB4d;
         "quilt-1.21" = _zDxbBcPd;
@@ -423,6 +432,7 @@ let
         "quilt-26.2" = _q2MnpeGt;
         "quilt-26.3" = _TnsPrLNI;
         "quilt-26.4" = _yUXB7OEY;
+        "quilt-26.4.1" = _yHNqZaAa;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _WBPWMOPd;
         "pkg-1.20.6-1.0-fabric+forge+neo" = _l10beSoK;
         "pkg-1.21.0-1.0-fabric+forge+neo" = _HyrNw9zQ;
@@ -480,7 +490,8 @@ let
         "pkg-26.1.2-2.1-fabric+forge+neo" = _Qtnihk5o;
         "pkg-26.3.0-2.1-fabric+forge+neo" = _TnsPrLNI;
         "pkg-26.4.0-2.1-fabric+forge+neo" = _yUXB7OEY;
-        "default" = _yUXB7OEY;
+        "pkg-26.4.1-2.1-fabric+forge+neo" = _yHNqZaAa;
+        "default" = _yHNqZaAa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quicksaving";

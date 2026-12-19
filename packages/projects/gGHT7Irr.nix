@@ -561,6 +561,36 @@ let
             "file" = "notchcurrency-0.14.0+1.20.1-modrinth.jar";
             "hash" = "sha512-W/TEuUT4erWbjpUgO0MllQ+Y7QKaBco9n4mJH+5Xa5bos1MJmN930c7147eZDQw7QLlRGzVf3S7qrgtBnfMN1A==";
         };
+        _kRqtkbCF = {
+            "id" = "kRqtkbCF";
+            "file" = "notchcurrency-0.15.0+26.2-modrinth.jar";
+            "hash" = "sha512-4MBZA9iqvQ8eGk6Ej0tBux2lrLvs2ezBT3dPVY2Z2XVi8wo50dhI4QSF3IEs6DKwt5X9aFkgWDa7zEHxl9XbKA==";
+        };
+        _mCEFmOCT = {
+            "id" = "mCEFmOCT";
+            "file" = "notchcurrency-0.15.0+1.20.1-modrinth.jar";
+            "hash" = "sha512-IBd/Pvn2eVeRbkoWKgZV/7Gd3i8Me8u8j1zWOl/4zry51wDYzmCwS3EOWpVl6XX0ByLLpZS/OsV0Kjl5ql7EQQ==";
+        };
+        _PylT92aY = {
+            "id" = "PylT92aY";
+            "file" = "notchcurrency-0.15.0+26.1.2-modrinth.jar";
+            "hash" = "sha512-4rWa/1P1F1AAVBcxjy9ap8MPuFtdPtSI2Ag4wxM2t59Fbxl687KFP7Tff/++2D6IcnIBYlgG7omCq4kPUysDpA==";
+        };
+        _3IdwVMuN = {
+            "id" = "3IdwVMuN";
+            "file" = "notchcurrency-0.15.0+1.21.11-modrinth.jar";
+            "hash" = "sha512-3oq/K6lngqgMDJMhq5+nAYjazjvdcK1gEnoLOhf4cjRf2Ssca4EZTwiGgT+CM1EpaZNZnzWUHbtKm6iRDXNMog==";
+        };
+        _mukAWwiF = {
+            "id" = "mukAWwiF";
+            "file" = "notchcurrency-0.15.0+26.3-modrinth.jar";
+            "hash" = "sha512-y6TYRXXTb+WfT1puCiRnMR7ar4RRQZVWmPOSspF38w6otRPFRdTJjhvPCI17MbHPOCwJkJ8lIMOZjwACgWXOLg==";
+        };
+        _xrScXJgu = {
+            "id" = "xrScXJgu";
+            "file" = "notchcurrency-0.15.0+1.21.1-modrinth.jar";
+            "hash" = "sha512-jD+LVR0ZZWC9wKEtvugQMk5qciPM+icsiAzhJDAIM6nG3pvxFw7lDz2NKfdSMmf1P5DemO6+2zwMBgYFbfz2uA==";
+        };
     in {
         "14NTpB3h" = _14NTpB3h;
         "obO5DodW" = _obO5DodW;
@@ -674,12 +704,18 @@ let
         "nmRpTw6l" = _nmRpTw6l;
         "pm94xqyy" = _pm94xqyy;
         "c9wNDSj3" = _c9wNDSj3;
-        "fabric-1.20.1" = _c9wNDSj3;
-        "fabric-1.21.1" = _wJBFcIBP;
-        "fabric-26.1.2" = _LIf8XCKK;
-        "fabric-26.2" = _a0GyWeuL;
-        "fabric-1.21.11" = _pm94xqyy;
-        "fabric-26.3" = _nmRpTw6l;
+        "kRqtkbCF" = _kRqtkbCF;
+        "mCEFmOCT" = _mCEFmOCT;
+        "PylT92aY" = _PylT92aY;
+        "3IdwVMuN" = _3IdwVMuN;
+        "mukAWwiF" = _mukAWwiF;
+        "xrScXJgu" = _xrScXJgu;
+        "fabric-1.20.1" = _mCEFmOCT;
+        "fabric-1.21.1" = _xrScXJgu;
+        "fabric-26.1.2" = _PylT92aY;
+        "fabric-26.2" = _kRqtkbCF;
+        "fabric-1.21.11" = _3IdwVMuN;
+        "fabric-26.3" = _mukAWwiF;
         "pkg-0.1.0" = _14NTpB3h;
         "pkg-0.1.1" = _obO5DodW;
         "pkg-0.1.3" = _V1wN5j9o;
@@ -792,7 +828,13 @@ let
         "pkg-0.14.0+26.3" = _nmRpTw6l;
         "pkg-0.14.0+1.21.11" = _pm94xqyy;
         "pkg-0.14.0+1.20.1" = _c9wNDSj3;
-        "default" = _c9wNDSj3;
+        "pkg-0.15.0+26.2" = _kRqtkbCF;
+        "pkg-0.15.0+1.20.1" = _mCEFmOCT;
+        "pkg-0.15.0+26.1.2" = _PylT92aY;
+        "pkg-0.15.0+1.21.11" = _3IdwVMuN;
+        "pkg-0.15.0+26.3" = _mukAWwiF;
+        "pkg-0.15.0+1.21.1" = _xrScXJgu;
+        "default" = _xrScXJgu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "notches-currency";

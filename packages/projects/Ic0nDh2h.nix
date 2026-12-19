@@ -166,6 +166,26 @@ let
             "file" = "places-0.5.6-neoforge-1.21.1.jar";
             "hash" = "sha512-PTMW8VS9NVrcxFSMEGZPD7HhHoN1mIFAWDJ0zRK6qgBkPgKu7RspC090EyISYSrSJDka2Rj69msPZR18ssdpDw==";
         };
+        _6RfsVuyB = {
+            "id" = "6RfsVuyB";
+            "file" = "places-0.5.7-neoforge-1.21.1.jar";
+            "hash" = "sha512-lBIZe3/8qqDAPTGecV0cEI5rWgxmemYIFxK1RiNuiB0pz4GmFNkX1d+fQMQYeNf+Ei8WnNAH73o1OG6fQ9SHSg==";
+        };
+        _vOFentxz = {
+            "id" = "vOFentxz";
+            "file" = "places-0.5.8-neoforge-1.21.1.jar";
+            "hash" = "sha512-WwVY/sg1UAIb6516VOFj2C2j7s9cqFtij7oZoQDcScMMXDFZFyg0cPMYfPyfpysS1bwl783WyoBm8GaU9KqqIQ==";
+        };
+        _4lfz6kjc = {
+            "id" = "4lfz6kjc";
+            "file" = "places-0.5.8a-neoforge-1.21.1.jar";
+            "hash" = "sha512-xvUFk3t6seVGEEvAFMnVlypA7DXKiMMbhH7G35GcT/tBHYjP/eJA4pTNtPybRzmOMIaePte8ow1/y+y3OxLNNw==";
+        };
+        _Qja9vwbg = {
+            "id" = "Qja9vwbg";
+            "file" = "places-0.5.8b-neoforge-1.21.1.jar";
+            "hash" = "sha512-cEozI48/Z2nwvnW5vM4xBDqgSnHW4Fs8wdw5l4IWiqfCs1OoT5neR+Ae+oqCDRJnGtqCBTJ3KxP/8yunkhCbcg==";
+        };
     in {
         "aj5SFzAJ" = _aj5SFzAJ;
         "szX5Q8XT" = _szX5Q8XT;
@@ -200,8 +220,12 @@ let
         "QScrePLR" = _QScrePLR;
         "Qeq2ckbB" = _Qeq2ckbB;
         "7si5YVQD" = _7si5YVQD;
+        "6RfsVuyB" = _6RfsVuyB;
+        "vOFentxz" = _vOFentxz;
+        "4lfz6kjc" = _4lfz6kjc;
+        "Qja9vwbg" = _Qja9vwbg;
         "forge-1.20.1" = _EqSPx4YH;
-        "neoforge-1.21.1" = _7si5YVQD;
+        "neoforge-1.21.1" = _Qja9vwbg;
         "pkg-0.1.0" = _aj5SFzAJ;
         "pkg-0.1.1" = _szX5Q8XT;
         "pkg-0.1.2" = _5nrIxOmC;
@@ -234,7 +258,11 @@ let
         "pkg-0.5.4" = _QScrePLR;
         "pkg-0.5.5" = _Qeq2ckbB;
         "pkg-0.5.6" = _7si5YVQD;
-        "default" = _7si5YVQD;
+        "pkg-0.5.7" = _6RfsVuyB;
+        "pkg-0.5.8" = _vOFentxz;
+        "pkg-0.5.8a" = _4lfz6kjc;
+        "pkg-0.5.8b" = _Qja9vwbg;
+        "default" = _Qja9vwbg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "places";

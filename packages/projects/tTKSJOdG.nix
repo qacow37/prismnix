@@ -61,6 +61,16 @@ let
             "file" = "immersivedamageindicators-2.0.0+26.4-neoforge.jar";
             "hash" = "sha512-6bthZsT3xZnRk9qRjU98yXthhldzbQJSdd4lk/huzez3oe/r/s5r54BTPOo4YDRGlB/xjyS50lifwjlK1YNAHw==";
         };
+        _ewllUMOt = {
+            "id" = "ewllUMOt";
+            "file" = "immersivedamageindicators-2.0.1+26.4.1-neoforge.jar";
+            "hash" = "sha512-aY0bRP1gl1FyA+B8neW66CwZAZhhir/z+P+39HncwEJvUL1lGzzsiyJoswLiNDYAMYsTFyIMBZalhOQ9Lauijw==";
+        };
+        _UlD4xqAV = {
+            "id" = "UlD4xqAV";
+            "file" = "immersivedamageindicators-2.0.1+26.4.1-fabric.jar";
+            "hash" = "sha512-OAg/lFKOYdtDvFGK6o5/otqg3vkrb9JH29XeLWku9WrRnCdoKZl8FZ4JvuLfmXfEsK7wj6B9RYp4Oi2YflTjsg==";
+        };
     in {
         "pGTwkb3r" = _pGTwkb3r;
         "gZg7V1Sn" = _gZg7V1Sn;
@@ -74,9 +84,12 @@ let
         "Phkoc3KH" = _Phkoc3KH;
         "5gFldqgM" = _5gFldqgM;
         "JH1eWEk6" = _JH1eWEk6;
+        "ewllUMOt" = _ewllUMOt;
+        "UlD4xqAV" = _UlD4xqAV;
         "neoforge-1.21.1" = _Phkoc3KH;
         "neoforge-26.1.2" = _2Vv8a4XT;
         "neoforge-26.4" = _JH1eWEk6;
+        "neoforge-26.4.1" = _ewllUMOt;
         "forge-1.20" = _gZg7V1Sn;
         "forge-1.20.1" = _fnwmrsJV;
         "fabric-1.21.1" = _yvFM8eqD;
@@ -84,6 +97,7 @@ let
         "fabric-1.20.1" = _panGqALk;
         "fabric-26.4" = _ADNPCbnY;
         "fabric-26.1.2" = _5gFldqgM;
+        "fabric-26.4.1" = _UlD4xqAV;
         "pkg-neoforge-1.21.1-1.0.0" = _pGTwkb3r;
         "pkg-forge-1.20.1-1.0.0" = _gZg7V1Sn;
         "pkg-fabric-1.21.1-1.0.0" = _szHVCzy1;
@@ -96,7 +110,9 @@ let
         "pkg-2.0.0+1.21.1-neoforge" = _Phkoc3KH;
         "pkg-2.0.0+26.1.2-fabric" = _5gFldqgM;
         "pkg-2.0.0+26.4-neoforge" = _JH1eWEk6;
-        "default" = _JH1eWEk6;
+        "pkg-2.0.1+26.4.1-neoforge" = _ewllUMOt;
+        "pkg-2.0.1+26.4.1-fabric" = _UlD4xqAV;
+        "default" = _UlD4xqAV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-damage-indicators";

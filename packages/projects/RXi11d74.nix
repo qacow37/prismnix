@@ -36,6 +36,11 @@ let
             "file" = "ZickZackV4 - 1.6.zip";
             "hash" = "sha512-igeFudlH70U+c5HRejfuki40yrqV4ggqTaQtDOsBL2SbvYGcGDLiroPlfbkYKrXBz45RH6i1RF+zJ87qdYodrA==";
         };
+        _EuWZBCBO = {
+            "id" = "EuWZBCBO";
+            "file" = "ZickZackV4 - 1.7.zip";
+            "hash" = "sha512-dI29Q7RgfplqGjM1l1U8gR+N/R+xu79QbLFHADQD5pB5IkifBPPC5TdGQ+fVRYWbhsjKzxgiLhCVL9BtIXwxEQ==";
+        };
     in {
         "ivjf7M4g" = _ivjf7M4g;
         "Lhh9ZiC5" = _Lhh9ZiC5;
@@ -44,6 +49,7 @@ let
         "uaQd9j5c" = _uaQd9j5c;
         "n6cfCqNk" = _n6cfCqNk;
         "L7P2EwEn" = _L7P2EwEn;
+        "EuWZBCBO" = _EuWZBCBO;
         "minecraft-1.20.3" = _Lhh9ZiC5;
         "minecraft-1.20.4" = _Lhh9ZiC5;
         "minecraft-1.20.5" = _r6gm06nh;
@@ -57,14 +63,16 @@ let
         "minecraft-1.21.6" = _r6gm06nh;
         "minecraft-1.21.7" = _r6gm06nh;
         "minecraft-1.21.8" = _uaQd9j5c;
-        "minecraft-1.21.9" = _L7P2EwEn;
-        "minecraft-1.21.10" = _L7P2EwEn;
-        "minecraft-1.21.11" = _L7P2EwEn;
-        "minecraft-26.1" = _L7P2EwEn;
-        "minecraft-26.1.1" = _L7P2EwEn;
-        "minecraft-26.1.2" = _L7P2EwEn;
-        "minecraft-26.2" = _L7P2EwEn;
-        "minecraft-26.3" = _L7P2EwEn;
+        "minecraft-1.21.9" = _EuWZBCBO;
+        "minecraft-1.21.10" = _EuWZBCBO;
+        "minecraft-1.21.11" = _EuWZBCBO;
+        "minecraft-26.1" = _EuWZBCBO;
+        "minecraft-26.1.1" = _EuWZBCBO;
+        "minecraft-26.1.2" = _EuWZBCBO;
+        "minecraft-26.2" = _EuWZBCBO;
+        "minecraft-26.3" = _EuWZBCBO;
+        "minecraft-26.4" = _EuWZBCBO;
+        "minecraft-26.4.1" = _EuWZBCBO;
         "pkg-1.0" = _ivjf7M4g;
         "pkg-1.1" = _Lhh9ZiC5;
         "pkg-1.2" = _r6gm06nh;
@@ -72,7 +80,8 @@ let
         "pkg-1.4" = _uaQd9j5c;
         "pkg-1.5" = _n6cfCqNk;
         "pkg-1.6" = _L7P2EwEn;
-        "default" = _L7P2EwEn;
+        "pkg-1.7" = _EuWZBCBO;
+        "default" = _EuWZBCBO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zickzack-v4";

@@ -241,6 +241,26 @@ let
             "file" = "yamlconfig-neoforge-23.1.0.jar";
             "hash" = "sha512-JnbNkcGlZ/2U0h71Zz38WFfjO8Qcp7VqRkGZjiKbxGYj0J/L3t1FvKMMOFlLvR6tyqkSkQxoM2wKcK5HVuLUuQ==";
         };
+        _gk9rQDmP = {
+            "id" = "gk9rQDmP";
+            "file" = "yamlconfig-neoforge-9.1.0.jar";
+            "hash" = "sha512-y8rQ6VKooScyVG6BYiktFeqmO+6PRyWkT86Bk/BDd3DxwCI9GlxNnACuqMfEeUnIHy82hZ64Nvt2H1+nuTgvkw==";
+        };
+        _rEak43gp = {
+            "id" = "rEak43gp";
+            "file" = "yamlconfig-fabric-9.1.0.jar";
+            "hash" = "sha512-ofywa8Cfc50krNrK4CmMSSP5/xpSLqNL7i+2axWJkCGXmL/XZhMCMCjpIAv6qliUzx5et8A79oH5nqY5CEg5zA==";
+        };
+        _mV1J9sfl = {
+            "id" = "mV1J9sfl";
+            "file" = "yamlconfig-forge-2.0.0.jar";
+            "hash" = "sha512-Y7S/YQUQqBQqtv7dZY0yctSvaUfJUvQuqJdqiYhUKjUpBGiaLpG/TcWwnF2kqpPwTvnAkV5bp/X7h/QEV40oiQ==";
+        };
+        _Jrgo9m0Q = {
+            "id" = "Jrgo9m0Q";
+            "file" = "yamlconfig-fabric-2.0.0.jar";
+            "hash" = "sha512-iMxn5JWz2JHhliN8+Z7SlR1NVlGzvWpdA/wtd8Aia0R94YYDcufVGTd+vcXkckKgx3TEmcE+ZmPtaLTbIPg5OA==";
+        };
     in {
         "REPjjcMT" = _REPjjcMT;
         "JtVezp9z" = _JtVezp9z;
@@ -290,8 +310,12 @@ let
         "K26gsiaV" = _K26gsiaV;
         "dbmZBA9O" = _dbmZBA9O;
         "CX7uO0H1" = _CX7uO0H1;
+        "gk9rQDmP" = _gk9rQDmP;
+        "rEak43gp" = _rEak43gp;
+        "mV1J9sfl" = _mV1J9sfl;
+        "Jrgo9m0Q" = _Jrgo9m0Q;
         "fabric-1.21" = _ZkxIJR6Z;
-        "fabric-1.21.1" = _ZkxIJR6Z;
+        "fabric-1.21.1" = _rEak43gp;
         "fabric-1.21.5" = _vCie21NC;
         "fabric-1.21.6" = _q9ITs1Io;
         "fabric-1.21.7" = _q9ITs1Io;
@@ -304,8 +328,9 @@ let
         "fabric-26.2" = _LH2eYVtM;
         "fabric-26.3" = _pFyOXiS8;
         "fabric-26.4" = _dbmZBA9O;
+        "fabric-1.20.1" = _Jrgo9m0Q;
         "neoforge-1.21" = _KDUgkC1O;
-        "neoforge-1.21.1" = _KDUgkC1O;
+        "neoforge-1.21.1" = _gk9rQDmP;
         "neoforge-1.21.5" = _cA3AzDHx;
         "neoforge-1.21.6" = _n4ipgILd;
         "neoforge-1.21.7" = _n4ipgILd;
@@ -318,6 +343,7 @@ let
         "neoforge-26.2" = _ju3VMjkh;
         "neoforge-26.3" = _K26gsiaV;
         "neoforge-26.4" = _CX7uO0H1;
+        "forge-1.20.1" = _mV1J9sfl;
         "pkg-0.1-1.21" = _JtVezp9z;
         "pkg-1.0-1.21" = _2mVMPhCk;
         "pkg-1.0-1.21.5" = _wXHb1RnH;
@@ -342,7 +368,9 @@ let
         "pkg-22.1.0" = _Hex2qzTq;
         "pkg-22.1.1" = _K26gsiaV;
         "pkg-23.1.0" = _CX7uO0H1;
-        "default" = _CX7uO0H1;
+        "pkg-9.1.0" = _rEak43gp;
+        "pkg-2.0.0" = _Jrgo9m0Q;
+        "default" = _Jrgo9m0Q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yaml-config";

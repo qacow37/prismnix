@@ -286,6 +286,16 @@ let
             "file" = "reroll-trades-neoforge-3.2.0-26.3.jar";
             "hash" = "sha512-dzao2eEw4sLsi6nMYq2O06ksvmR75dqAiPzs9ENLe4xWzlGLNKsjs3U0BHRV76sd4Wtx74HQ1HbZUcEFbhYHZQ==";
         };
+        _qEFVCasr = {
+            "id" = "qEFVCasr";
+            "file" = "reroll-trades-fabric-3.3.1-26.4.jar";
+            "hash" = "sha512-ML7unwfl10A1wB7H9hW544/FMw+GByv4ykeAGUYgN/Ag9pjAAqanK+AbddlxEOw98NQk3j1WnMDej0SjnuqN1g==";
+        };
+        _Ajdek7e8 = {
+            "id" = "Ajdek7e8";
+            "file" = "reroll-trades-neoforge-3.3.1-26.4.jar";
+            "hash" = "sha512-adF9jESCbOxnmrU833+OXXHGhlP4BB4QYg3UVq3FlQCXUxifqy0i+nva+891a2tR5biiOPbt19PgtSl+hbh4sA==";
+        };
     in {
         "eofHPORU" = _eofHPORU;
         "8hxrVNLy" = _8hxrVNLy;
@@ -344,6 +354,8 @@ let
         "I7P0g8jJ" = _I7P0g8jJ;
         "4nNuRcQL" = _4nNuRcQL;
         "DyRpfe4S" = _DyRpfe4S;
+        "qEFVCasr" = _qEFVCasr;
+        "Ajdek7e8" = _Ajdek7e8;
         "fabric-1.21.11" = _hR3ktOfT;
         "fabric-1.21" = _Tus1nX1y;
         "fabric-1.21.1" = _Tus1nX1y;
@@ -361,6 +373,7 @@ let
         "fabric-26.1.2" = _iCC9hOIT;
         "fabric-26.2" = _drKqp5uJ;
         "fabric-26.3" = _4nNuRcQL;
+        "fabric-26.4" = _qEFVCasr;
         "neoforge-26.1" = _6fxSrVWm;
         "neoforge-1.21" = _UWFaVZW2;
         "neoforge-1.21.1" = _UWFaVZW2;
@@ -373,6 +386,7 @@ let
         "neoforge-26.1.2" = _6fxSrVWm;
         "neoforge-26.2" = _I7P0g8jJ;
         "neoforge-26.3" = _DyRpfe4S;
+        "neoforge-26.4" = _Ajdek7e8;
         "pkg-1.0.0" = _eofHPORU;
         "pkg-1.1.1+1.21.11" = _8hxrVNLy;
         "pkg-1.2.0+1.21.11" = _doNOnr40;
@@ -387,7 +401,8 @@ let
         "pkg-3.0.0" = _TzDMruZe;
         "pkg-3.1.0" = _GywcVF8X;
         "pkg-3.2.0" = _DyRpfe4S;
-        "default" = _DyRpfe4S;
+        "pkg-3.3.1" = _Ajdek7e8;
+        "default" = _Ajdek7e8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reroll-trades";

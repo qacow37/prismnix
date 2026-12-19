@@ -136,6 +136,16 @@ let
             "file" = "daffasarsenal-3.8.0.3_neoforge_neofix1.jar";
             "hash" = "sha512-bQdXQ7dGb1orb03sw8sXMBhuvGdcYe4QsBAd/cr5pmTw3YgmOWV9zcNpelu8Ckke2fvbsVAUwGZuC8RS7YzIHg==";
         };
+        _zbgx2s1C = {
+            "id" = "zbgx2s1C";
+            "file" = "daffas_arsenal-4.0.0_neoforge.jar";
+            "hash" = "sha512-gPTBshz/3uuLX3N69fMn/ISIGQGFKEo7U5OUWdlxOMFKqMdyvlDtGIAhXmQQsxyVGzlXfe2cJXIfNPo8HSTRDw==";
+        };
+        _323JeFx2 = {
+            "id" = "323JeFx2";
+            "file" = "daffas_arsenal-4.0.0.jar";
+            "hash" = "sha512-TiVNbwqm1WTeqtnP8lz6eIAjGMRNtbDuc7FcX+kNz9bE7NIbks8TrbiVqDBADqhMTZcZsXWm56cTZ6QvBvXN5w==";
+        };
     in {
         "fgnxKCS3" = _fgnxKCS3;
         "NFcGqKpj" = _NFcGqKpj;
@@ -164,8 +174,10 @@ let
         "4hBwXEsM" = _4hBwXEsM;
         "5v5IMF0U" = _5v5IMF0U;
         "2ljgpuYp" = _2ljgpuYp;
-        "forge-1.20.1" = _4hBwXEsM;
-        "neoforge-1.21.1" = _2ljgpuYp;
+        "zbgx2s1C" = _zbgx2s1C;
+        "323JeFx2" = _323JeFx2;
+        "forge-1.20.1" = _323JeFx2;
+        "neoforge-1.21.1" = _zbgx2s1C;
         "pkg-2.0" = _fgnxKCS3;
         "pkg-2.0.1" = _NFcGqKpj;
         "pkg-2.1.0" = _IeJ9Ksoy;
@@ -193,7 +205,9 @@ let
         "pkg-3.8.0.2" = _4hBwXEsM;
         "pkg-3.8.0.3_neoforge" = _5v5IMF0U;
         "pkg-3.8.0.3_neoforge_neofix1" = _2ljgpuYp;
-        "default" = _2ljgpuYp;
+        "pkg-4.0.0_neoforge" = _zbgx2s1C;
+        "pkg-4.0.0" = _323JeFx2;
+        "default" = _323JeFx2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "daffasarsenal";

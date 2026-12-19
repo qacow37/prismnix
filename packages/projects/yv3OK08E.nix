@@ -1706,6 +1706,11 @@ let
             "file" = "selfexpression-2.22a-forge-1.19.2.jar";
             "hash" = "sha512-12kVWh9faNGlNfvH1xf4ZbcKJyYWTo8CTrLsyQ180uPJW96QJ4J1qlZC5FIFlZqjy4ZHrBGJfbynHwOjC8QPsg==";
         };
+        _wnunTTHa = {
+            "id" = "wnunTTHa";
+            "file" = "selfexpression-2.22.0.jar";
+            "hash" = "sha512-6jHcwlSG60shuab5NOH+AU/Ke/v5umqfHu5n04LXDJHr1HWW3YZC4J/TK3AZHoTcLmWWn79npUREETbtQBvVrA==";
+        };
     in {
         "JD7x9Q8I" = _JD7x9Q8I;
         "8W4lUC2h" = _8W4lUC2h;
@@ -2048,6 +2053,7 @@ let
         "IvDzPYkm" = _IvDzPYkm;
         "6BSlumZg" = _6BSlumZg;
         "C1x55kVV" = _C1x55kVV;
+        "wnunTTHa" = _wnunTTHa;
         "forge-1.19.2" = _C1x55kVV;
         "forge-1.19.4" = _PpIjVLTV;
         "forge-1.20.1" = _t1IdM5fJ;
@@ -2061,6 +2067,7 @@ let
         "neoforge-1.21.3" = _u0ZbsQ7O;
         "neoforge-1.21.4" = _u0ZbsQ7O;
         "neoforge-1.21.5" = _u0ZbsQ7O;
+        "fabric-1.21.1" = _wnunTTHa;
         "pkg-1.5" = _JD7x9Q8I;
         "pkg-1.6" = _dqmZRJ8S;
         "pkg-1.7" = _NY2Alake;
@@ -2156,7 +2163,8 @@ let
         "pkg-2.21.4" = _u0ZbsQ7O;
         "pkg-2.22" = _Gh8xFrgV;
         "pkg-2.22a" = _C1x55kVV;
-        "default" = _C1x55kVV;
+        "pkg-2.22.0" = _wnunTTHa;
+        "default" = _wnunTTHa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "selfexpression";

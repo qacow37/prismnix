@@ -86,6 +86,16 @@ let
             "file" = "igleelib-1.21.1-1.2.7.jar";
             "hash" = "sha512-bN0XDX5tiAVsGLfkwe2/fsVp8RRsnQb3BrRwBsrRvHOnBEe4L/vlTLkY0IFC4K6J5YUiPbpu5H+UYS7cKwOnAg==";
         };
+        _qXLwqlp7 = {
+            "id" = "qXLwqlp7";
+            "file" = "Iglee's Library-1.20.1-1.2.7-fix1.jar";
+            "hash" = "sha512-gAuOqTuIWbxTLL0d6XIxxqIdOO1nadttjGmW0q65bFTqrDoS5SoUWoGcFEt2YcDfWgqcf+jD38hluVig3iyzdg==";
+        };
+        _UER0eP9I = {
+            "id" = "UER0eP9I";
+            "file" = "Iglee's Library-1.20.1-1.2.7-fix2.jar";
+            "hash" = "sha512-M856VxWTpu96hK+rexBg3zC70kvG7cyFSE7Lfts3rZK9iqadAqh3ktDoAfXyIVbqYoc1NX3peVMCufUKo+JGKA==";
+        };
     in {
         "gPjbsdBE" = _gPjbsdBE;
         "g1muy0q9" = _g1muy0q9;
@@ -104,10 +114,12 @@ let
         "BUvAqa78" = _BUvAqa78;
         "fVzB5eJ2" = _fVzB5eJ2;
         "5mObcFWo" = _5mObcFWo;
+        "qXLwqlp7" = _qXLwqlp7;
+        "UER0eP9I" = _UER0eP9I;
         "forge-1.16.5" = _LySZA1rP;
         "forge-1.18.2" = _6fRSHN2Z;
         "forge-1.19.2" = _sdmAFLmR;
-        "forge-1.20.1" = _fVzB5eJ2;
+        "forge-1.20.1" = _UER0eP9I;
         "neoforge-1.20.6" = _BUvAqa78;
         "neoforge-1.21" = _5mObcFWo;
         "neoforge-1.21.1" = _5mObcFWo;
@@ -127,7 +139,9 @@ let
         "pkg-1.20.1-1.2.5" = _G3jTxQvq;
         "pkg-1.20.6-1.2.5" = _BUvAqa78;
         "pkg-1.2.7" = _5mObcFWo;
-        "default" = _5mObcFWo;
+        "pkg-1.2.7-fix1" = _qXLwqlp7;
+        "pkg-1.2.7-fix2" = _UER0eP9I;
+        "default" = _UER0eP9I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iglee-library";

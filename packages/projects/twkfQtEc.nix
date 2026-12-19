@@ -6171,6 +6171,11 @@ let
             "file" = "moonlight-1.21.1-3.9.6-fabric.jar";
             "hash" = "sha512-Vm98KH7RQn3amBJeoQJDMtRLzyH41l0Syfe39E9SgtV7ht0em31fOJKazAv11fiiPmaK9auoG0Z6KIbLRqeB/A==";
         };
+        _BdcxYFB7 = {
+            "id" = "BdcxYFB7";
+            "file" = "moonlight-26.1.2-4.4.7-fabric.jar";
+            "hash" = "sha512-WmW8jPwDbR7qU8dOJrbvTG4TvhFMsSzg+zosGj+cR3HB5LoJwG+EbA7IVKYL7n4WysbC0PlYHOWVA/MDznCzLg==";
+        };
     in {
         "2vA7za0R" = _2vA7za0R;
         "HnzRVHve" = _HnzRVHve;
@@ -7406,6 +7411,7 @@ let
         "kqcyhFbH" = _kqcyhFbH;
         "RPo9xKin" = _RPo9xKin;
         "4g3zwMbd" = _4g3zwMbd;
+        "BdcxYFB7" = _BdcxYFB7;
         "forge-1.16.5" = _2vA7za0R;
         "forge-1.19.2" = _4R7I44b3;
         "forge-1.19.1" = _TdrX8qHu;
@@ -7426,7 +7432,7 @@ let
         "fabric-1.20.4" = _aeiy0BML;
         "fabric-1.21" = _Oseln6Nb;
         "fabric-1.21.1" = _4g3zwMbd;
-        "fabric-26.1.2" = _386IqyOd;
+        "fabric-26.1.2" = _BdcxYFB7;
         "neoforge-1.20.4" = _UnP0v4AC;
         "neoforge-1.20.1" = _rF6052yd;
         "neoforge-1.21" = _MLQQJoXC;
@@ -8448,7 +8454,8 @@ let
         "pkg-1.21.1-3.9.5" = _CJGi0ZRg;
         "pkg-26.1.2-4.4.5" = _kqcyhFbH;
         "pkg-1.21.1-3.9.6" = _4g3zwMbd;
-        "default" = _4g3zwMbd;
+        "pkg-26.1.2-4.4.7" = _BdcxYFB7;
+        "default" = _BdcxYFB7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moonlight";

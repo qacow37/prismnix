@@ -166,6 +166,26 @@ let
             "file" = "riverinjungle-neoforge-26.4-1.1.0.jar";
             "hash" = "sha512-5zZAprwGqFzBXEhV/1a7jSiqB23qpzNCdNlOF/s15N8vpvpeTAPD2ffNbk+PU49sgG/AWqQGuh7qEtIk36mgMw==";
         };
+        _T2ix5qn8 = {
+            "id" = "T2ix5qn8";
+            "file" = "riverinjungle-fabric-26.4.1-1.1.0.jar";
+            "hash" = "sha512-B099VoaC+4HiuCG3HzBixladWyQziVOPuD2aP+wAmO9z3gvgBgccmL0Gn4IpU9QVgkKLc2i4AD38ASxRRCRtLw==";
+        };
+        _ybQdrlud = {
+            "id" = "ybQdrlud";
+            "file" = "riverinjungle-neoforge-26.4.1-1.1.0.jar";
+            "hash" = "sha512-YeiUW2K6JObjxlSPrG8f+v/z5SlN/iPICR8cL+F16YfF94ZevyVFBTbAvC6makogYUSkQSXBaXKGDqe987spyA==";
+        };
+        _Y7HuWltb = {
+            "id" = "Y7HuWltb";
+            "file" = "riverinjungle-fabric-1.16.5-1.1.0.jar";
+            "hash" = "sha512-UY5FdJBx2HkXPlMCq9IRthizOmulvg7Dor/4bMYXYkkAmIv/VMNaO3KeRi3SYFFWdWKiKnI8l72kMuG5orKk7g==";
+        };
+        _5R53QZEk = {
+            "id" = "5R53QZEk";
+            "file" = "riverinjungle-forge-1.16.5-1.1.0.jar";
+            "hash" = "sha512-fX5VZ4/om1RnqK8p8ubhs0arUqO4vsJZa7ZQcBVi2EEc9ENTRZ7vkDqN0LJ1XOxCSuYW0jnONEv7cboFu14UYA==";
+        };
     in {
         "jYOaDGrr" = _jYOaDGrr;
         "bOvnrdE8" = _bOvnrdE8;
@@ -200,6 +220,10 @@ let
         "VIww4EKQ" = _VIww4EKQ;
         "1wxar20Q" = _1wxar20Q;
         "wiXtWOhF" = _wiXtWOhF;
+        "T2ix5qn8" = _T2ix5qn8;
+        "ybQdrlud" = _ybQdrlud;
+        "Y7HuWltb" = _Y7HuWltb;
+        "5R53QZEk" = _5R53QZEk;
         "fabric-1.20.1" = _bZTNDTv9;
         "fabric-1.21.1" = _E8eIsfqD;
         "fabric-1.21.11" = _Nm83wEci;
@@ -209,10 +233,13 @@ let
         "fabric-26.3" = _eSfElPYO;
         "fabric-1.19.2" = _OrUdhOOc;
         "fabric-26.4" = _1wxar20Q;
+        "fabric-26.4.1" = _T2ix5qn8;
+        "fabric-1.16.5" = _Y7HuWltb;
         "forge-1.19.2" = _xGMLjo02;
         "forge-1.20.1" = _rfy3eoKa;
         "forge-1.21.1" = _nNvJ1zbe;
         "forge-1.21.11" = _eoZ2YInB;
+        "forge-1.16.5" = _5R53QZEk;
         "neoforge-1.21.1" = _If4dBUJO;
         "neoforge-1.21.11" = _neZZUqA1;
         "neoforge-26.1" = _DubR3pOz;
@@ -220,9 +247,10 @@ let
         "neoforge-26.2" = _h02BpGNM;
         "neoforge-26.3" = _VIww4EKQ;
         "neoforge-26.4" = _wiXtWOhF;
+        "neoforge-26.4.1" = _ybQdrlud;
         "pkg-1.0.0" = _uEX83QZk;
-        "pkg-1.1.0" = _wiXtWOhF;
-        "default" = _wiXtWOhF;
+        "pkg-1.1.0" = _5R53QZEk;
+        "default" = _5R53QZEk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "riverinjungle";

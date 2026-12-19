@@ -1151,6 +1151,11 @@ let
             "file" = "feminine armor-63.zip";
             "hash" = "sha512-fmnJFQaJqA09RShHMvYFcL+Xgk8YOi5GXNbK7Mqu5p7u0MFbN/23RrWuVgsMUPcq9R9AqdMmaD8x7PQB6/CUDw==";
         };
+        _et305ZxT = {
+            "id" = "et305ZxT";
+            "file" = "feminine armor-104-0.zip";
+            "hash" = "sha512-loTMfb8JZkcGMA9KNSMTaHVHVh9517t95uj+giBr0ORvfpZ/mNPNKKqqczU3rY1oi8kHrCSQALPUSstpAq0OlA==";
+        };
     in {
         "6f2P43Nc" = _6f2P43Nc;
         "UL7qJ8L2" = _UL7qJ8L2;
@@ -1382,6 +1387,7 @@ let
         "Ca6Vaaoa" = _Ca6Vaaoa;
         "aPy3Q6uk" = _aPy3Q6uk;
         "hx6GRE6T" = _hx6GRE6T;
+        "et305ZxT" = _et305ZxT;
         "minecraft-26.2" = _v1Hk6M2O;
         "minecraft-1.21" = _fCUIZEUz;
         "minecraft-1.21.1" = _fCUIZEUz;
@@ -1473,6 +1479,7 @@ let
         "minecraft-1.20.3" = _r9m3mvqh;
         "minecraft-1.20.4" = _r9m3mvqh;
         "minecraft-1.17.1" = _EWmNxdym;
+        "minecraft-26.4" = _et305ZxT;
         "pkg-26.2" = _6f2P43Nc;
         "pkg-20260810170222" = _UL7qJ8L2;
         "pkg-20260815172711-1.21" = _OzjGR2mj;
@@ -1703,7 +1710,8 @@ let
         "pkg-20261021212612-64" = _Ca6Vaaoa;
         "pkg-20261022193130-46" = _aPy3Q6uk;
         "pkg-20261022193402-63" = _hx6GRE6T;
-        "default" = _hx6GRE6T;
+        "pkg-20261218080842-104-0" = _et305ZxT;
+        "default" = _et305ZxT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "feminine-armor";

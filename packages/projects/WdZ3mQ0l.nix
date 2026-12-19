@@ -31,6 +31,11 @@ let
             "file" = "fastclick-1.1.1+26.2.jar";
             "hash" = "sha512-qsGP9H42kt/GyVAhwPuigQRCJQastYMuLynnpuf5P3YhPjQRKKGS7Hh1g6tfEZruJm1eBbX6u9fLDb9aixvF4Q==";
         };
+        _cRuDtGau = {
+            "id" = "cRuDtGau";
+            "file" = "fastclick-1.1.1+26.3.jar";
+            "hash" = "sha512-bBOIItmHtepIp7Yoh5qLAkI8A+U4/7z2AMeU76G1Lnuavg0v5Mr/auv+t+4/pfS9Xwa9Sh+Ep+uz/g/7uCYGwQ==";
+        };
     in {
         "t6j1LMWu" = _t6j1LMWu;
         "3JY9OyyB" = _3JY9OyyB;
@@ -38,18 +43,23 @@ let
         "WOfDkSkO" = _WOfDkSkO;
         "pSTcQo5x" = _pSTcQo5x;
         "DnLxwFfX" = _DnLxwFfX;
+        "cRuDtGau" = _cRuDtGau;
         "fabric-1.21.11" = _WOfDkSkO;
         "fabric-26.1" = _pSTcQo5x;
         "fabric-26.1.1" = _pSTcQo5x;
         "fabric-26.1.2" = _pSTcQo5x;
         "fabric-26.2" = _DnLxwFfX;
+        "fabric-26.4.1" = _cRuDtGau;
+        "fabric-26.4" = _cRuDtGau;
+        "fabric-26.3" = _cRuDtGau;
         "pkg-1.0.0+1.21.11" = _t6j1LMWu;
         "pkg-1.1.0+1.21.11" = _3JY9OyyB;
         "pkg-1.1.0+26.1" = _EgpASb7F;
         "pkg-1.1.1+1.21.11" = _WOfDkSkO;
         "pkg-1.1.1+26.1" = _pSTcQo5x;
         "pkg-1.1.1+26.2" = _DnLxwFfX;
-        "default" = _DnLxwFfX;
+        "pkg-1.1.1+26.3" = _cRuDtGau;
+        "default" = _cRuDtGau;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fast-click";

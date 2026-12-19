@@ -261,6 +261,26 @@ let
             "file" = "pyrellium-0.5.0-1.21.1-neo.jar";
             "hash" = "sha512-PbJCv7BinJAYGaKRgVh6FaP73W/zt1LRtb4C6HUezkg20Mi3PnHfrafcj86PxunDz4uduNXkgmbEenRq46LteQ==";
         };
+        _vUWmPtbD = {
+            "id" = "vUWmPtbD";
+            "file" = "pyrellium-0.5.1-1.20.1.jar";
+            "hash" = "sha512-+KYXmwUbG1ItedrIk2JUzi9ucot1qF0nTiNMckM25TEvdGjLq7MfMKwwzaIKQu+VzI02l/zEMSPm6v4c/7PXkw==";
+        };
+        _LMWID2bc = {
+            "id" = "LMWID2bc";
+            "file" = "pyrellium-0.5.1-1.21.1.jar";
+            "hash" = "sha512-J6IyEBpiNkirtPpUUORNyAellkuN1HMmXvD3WXfiOlaeztYwL0wtTIqTgRUbgoatoRY1mQHpwC+J/rrUYUyaMA==";
+        };
+        _OQdN0C0x = {
+            "id" = "OQdN0C0x";
+            "file" = "pyrellium-0.5.1-1.21.11.jar";
+            "hash" = "sha512-CF63Ou8ePrNR1k6JSHaWUGECnToJm7ivWWbgnkhLO1qcgL/i/+12vLgn78uY6qAHs0h7ZkK4g90FZRb2NKSctw==";
+        };
+        _VrE3CyVP = {
+            "id" = "VrE3CyVP";
+            "file" = "pyrellium-0.5.1-1.21.1-neo.jar";
+            "hash" = "sha512-o1zxzbzgKfpcgUhYU31KxNT9MZnZ+7cZDAsRHMGNsLrwc0M5iBDqmRJ478fUEaGL+7jj/2SwR+TcA5kXwQpdSQ==";
+        };
     in {
         "O80cldRU" = _O80cldRU;
         "mGZ2bZKj" = _mGZ2bZKj;
@@ -314,12 +334,16 @@ let
         "WN55LnnA" = _WN55LnnA;
         "gHzyEm63" = _gHzyEm63;
         "9PQcdCoa" = _9PQcdCoa;
-        "fabric-1.20.1" = _83g3FWxl;
+        "vUWmPtbD" = _vUWmPtbD;
+        "LMWID2bc" = _LMWID2bc;
+        "OQdN0C0x" = _OQdN0C0x;
+        "VrE3CyVP" = _VrE3CyVP;
+        "fabric-1.20.1" = _vUWmPtbD;
         "fabric-1.20.2" = _nIElh6Nq;
         "fabric-1.20" = _KFELddCC;
-        "fabric-1.21.1" = _WN55LnnA;
-        "fabric-1.21.11" = _gHzyEm63;
-        "neoforge-1.21.1" = _9PQcdCoa;
+        "fabric-1.21.1" = _LMWID2bc;
+        "fabric-1.21.11" = _OQdN0C0x;
+        "neoforge-1.21.1" = _VrE3CyVP;
         "pkg-0.1.0" = _O80cldRU;
         "pkg-0.1.1" = _mGZ2bZKj;
         "pkg-0.1.2" = _KFELddCC;
@@ -372,7 +396,11 @@ let
         "pkg-0.5.0-1.21.1" = _WN55LnnA;
         "pkg-0.5.0-1.21.11" = _gHzyEm63;
         "pkg-0.5.0-1.21.1-neo" = _9PQcdCoa;
-        "default" = _9PQcdCoa;
+        "pkg-0.5.1-1.20.1" = _vUWmPtbD;
+        "pkg-0.5.1-1.21.1" = _LMWID2bc;
+        "pkg-0.5.1-1.21.11" = _OQdN0C0x;
+        "pkg-0.5.1-1.21.1-neo" = _VrE3CyVP;
+        "default" = _VrE3CyVP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pyrellium";

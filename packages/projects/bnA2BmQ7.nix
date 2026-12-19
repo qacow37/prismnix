@@ -106,6 +106,21 @@ let
             "file" = "elytra-chestplate-swapper-2.1.1-MC26.3-neoforge.jar";
             "hash" = "sha512-71ZhiiYJW78+6mRPeVWGJFN8cflJM31g7gKJOh4i9Mz38eu5ONn1WxAIYYg9Y26QhSnIHwSH3SSHcFI3paus4A==";
         };
+        _yFoIQqzM = {
+            "id" = "yFoIQqzM";
+            "file" = "elytra-chestplate-swapper-2.1.2-MC26.4-fabric.jar";
+            "hash" = "sha512-zpmTc89nZk79esaZmBPO+4R0FCaIhSoGFfLeWJI97bgSYq8yBtLPov3r+nzNuFnRm5OZZt7rTOWrt+tgoUPl7w==";
+        };
+        _BigYM7MD = {
+            "id" = "BigYM7MD";
+            "file" = "elytra-chestplate-swapper-2.1.2-MC26.4-forge.jar";
+            "hash" = "sha512-F1T/lFbDWOsLa8GiYDu55G2GOjgsfEN1z85T+uqD8If03vjYfcjoTMtf/x7HFGIdcYau+vggL5VjfvL4PnIVRQ==";
+        };
+        _Mvo1CCFm = {
+            "id" = "Mvo1CCFm";
+            "file" = "elytra-chestplate-swapper-2.1.2-MC26.4-neoforge.jar";
+            "hash" = "sha512-8OnchDMs3bB4et+cFPgE4zsiXitzlUAly5pkKK8lka5+2a1sNM4o3oHigwbVW+B9q7bsj1Cp0k7fq20uwM+9MQ==";
+        };
     in {
         "8gPVRPn4" = _8gPVRPn4;
         "KNIJoUBe" = _KNIJoUBe;
@@ -128,6 +143,9 @@ let
         "ufpfEvoe" = _ufpfEvoe;
         "wv9gqWjG" = _wv9gqWjG;
         "8GdxW2Oy" = _8GdxW2Oy;
+        "yFoIQqzM" = _yFoIQqzM;
+        "BigYM7MD" = _BigYM7MD;
+        "Mvo1CCFm" = _Mvo1CCFm;
         "fabric-1.21.7" = _8gPVRPn4;
         "fabric-1.21.6" = _KNIJoUBe;
         "fabric-1.21.5" = _s8aFahyN;
@@ -145,15 +163,19 @@ let
         "fabric-26.1.2" = _LMkAOvh5;
         "fabric-26.2" = _a7RbMiZ3;
         "fabric-26.3" = _aeL0Bu90;
+        "fabric-26.4" = _yFoIQqzM;
         "quilt-26.1" = _raIf7sPY;
         "quilt-26.1.1" = _cJFYlpnI;
         "quilt-26.1.2" = _LMkAOvh5;
         "quilt-26.2" = _a7RbMiZ3;
         "quilt-26.3" = _aeL0Bu90;
+        "quilt-26.4" = _yFoIQqzM;
         "neoforge-26.2" = _c8TmPqq2;
         "neoforge-26.3" = _8GdxW2Oy;
+        "neoforge-26.4" = _Mvo1CCFm;
         "forge-26.2" = _JYyvfr52;
         "forge-26.3" = _ufpfEvoe;
+        "forge-26.4" = _BigYM7MD;
         "pkg-2.0.0+1.21.7" = _8gPVRPn4;
         "pkg-2.0.0+1.21.6" = _KNIJoUBe;
         "pkg-2.0.0+1.21.5" = _s8aFahyN;
@@ -175,7 +197,10 @@ let
         "pkg-2.1.0+26.3-forge" = _ufpfEvoe;
         "pkg-2.1.0+26.3-neoforge" = _wv9gqWjG;
         "pkg-2.1.1+26.3-neoforge" = _8GdxW2Oy;
-        "default" = _8GdxW2Oy;
+        "pkg-2.1.2+26.4-fabric" = _yFoIQqzM;
+        "pkg-2.1.2+26.4-forge" = _BigYM7MD;
+        "pkg-2.1.2+26.4-neoforge" = _Mvo1CCFm;
+        "default" = _Mvo1CCFm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-chestplate-swapper";

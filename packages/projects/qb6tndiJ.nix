@@ -151,6 +151,21 @@ let
             "file" = "ImmersiveConvergence-1.21.1-2.0.0-b124-release.jar";
             "hash" = "sha512-8n4jZIJ4e9Yio1IWWTY7zmdYsnUfAjfTGfXescOqMrSigJHVIqHq+bQR3gH9ev0a84nuAwBHXF9LRBH2xON+YA==";
         };
+        _bnlkPB2R = {
+            "id" = "bnlkPB2R";
+            "file" = "ImmersiveConvergence-1.12.2-1.0.189-release.jar";
+            "hash" = "sha512-Yl5BqrYfgM5xZNGQIB/4UA582cKwDj4plagWcTeJvU2/UAjCxisBSnTFDAZqldvVhd+jVAVgIaK+n11TyeBAWw==";
+        };
+        _pzZFE1zY = {
+            "id" = "pzZFE1zY";
+            "file" = "ImmersiveConvergence-1.20.1-1.0.0-b101-release.jar";
+            "hash" = "sha512-1jlw3prOLL9tFsQLAtM3vDirNnWIjmZy8liIX1eLGV27PCo6ZOx83y7+WunzX0Seid2SQTkSens0L0kGVuhJQg==";
+        };
+        _bCe2mkfG = {
+            "id" = "bCe2mkfG";
+            "file" = "ImmersiveConvergence-1.21.1-2.0.0-b125-release.jar";
+            "hash" = "sha512-d2LtXEl9rSYdhrjznvz7jvG6O6yfFoDKkPr9bgfwrhsw5ftctSDv1IRCLOwXV+7MoVFVXnjXvXxMJ+lAL9a7BA==";
+        };
     in {
         "tB08ui56" = _tB08ui56;
         "GKcrOQRy" = _GKcrOQRy;
@@ -182,9 +197,12 @@ let
         "7e8RBj5E" = _7e8RBj5E;
         "knz21b7D" = _knz21b7D;
         "vPrsKDa3" = _vPrsKDa3;
-        "forge-1.20.1" = _knz21b7D;
-        "forge-1.12.2" = _7e8RBj5E;
-        "neoforge-1.21.1" = _vPrsKDa3;
+        "bnlkPB2R" = _bnlkPB2R;
+        "pzZFE1zY" = _pzZFE1zY;
+        "bCe2mkfG" = _bCe2mkfG;
+        "forge-1.20.1" = _pzZFE1zY;
+        "forge-1.12.2" = _bnlkPB2R;
+        "neoforge-1.21.1" = _bCe2mkfG;
         "pkg-1.0.0-b31-beta" = _tB08ui56;
         "pkg-2.0.0-b29-beta" = _GKcrOQRy;
         "pkg-1.0.104-release" = _7yW8wHQq;
@@ -215,7 +233,10 @@ let
         "pkg-1.0.187-release" = _7e8RBj5E;
         "pkg-1.0.0-b100-release" = _knz21b7D;
         "pkg-2.0.0-b124-release" = _vPrsKDa3;
-        "default" = _vPrsKDa3;
+        "pkg-1.0.189-release" = _bnlkPB2R;
+        "pkg-1.0.0-b101-release" = _pzZFE1zY;
+        "pkg-2.0.0-b125-release" = _bCe2mkfG;
+        "default" = _bCe2mkfG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-convergence";

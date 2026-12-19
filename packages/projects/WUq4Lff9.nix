@@ -296,6 +296,11 @@ let
             "file" = "Legacy-Modpack-Resources.zip";
             "hash" = "sha512-3g+S5Ikgmw0w16omJH15JTvCJWIsrggR9gQ+sg05mo9iQTLt6cA1CHlDrFbV4fV5FrgBaH2yzXxAG6WKLGOFzQ==";
         };
+        _ZeiSQWXb = {
+            "id" = "ZeiSQWXb";
+            "file" = "legacy-modpack-resources-7.1.0-26.1.2.zip";
+            "hash" = "sha512-QbCyqbeQjUuNXdvX0Kw1S1wrIgDvFbF2WSYIpQoliazxBnzueUEBCyyfu14DIT75+m5EGM5ZdGnXufkQZUgXmw==";
+        };
     in {
         "WnvDw0UN" = _WnvDw0UN;
         "UrxGHLLn" = _UrxGHLLn;
@@ -356,6 +361,7 @@ let
         "ZJu3wABe" = _ZJu3wABe;
         "ljc1GAUM" = _ljc1GAUM;
         "lMnNx0B4" = _lMnNx0B4;
+        "ZeiSQWXb" = _ZeiSQWXb;
         "minecraft-1.20.4" = _lMnNx0B4;
         "minecraft-1.20.5" = _lMnNx0B4;
         "minecraft-1.20.6" = _lMnNx0B4;
@@ -420,7 +426,7 @@ let
         "minecraft-24w44a" = _lMnNx0B4;
         "minecraft-24w45a" = _lMnNx0B4;
         "minecraft-24w46a" = _lMnNx0B4;
-        "minecraft-26.1.2" = _lMnNx0B4;
+        "minecraft-26.1.2" = _ZeiSQWXb;
         "minecraft-26.1" = _ljc1GAUM;
         "minecraft-26.1.1" = _ljc1GAUM;
         "pkg-0.1.0+mc1.20.4-6" = _WnvDw0UN;
@@ -475,7 +481,8 @@ let
         "pkg-7.0.0" = _ZJu3wABe;
         "pkg-7.0.1" = _ljc1GAUM;
         "pkg-7.0.2" = _lMnNx0B4;
-        "default" = _lMnNx0B4;
+        "pkg-7.1.0-26.1.2" = _ZeiSQWXb;
+        "default" = _ZeiSQWXb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "re-console-resources";

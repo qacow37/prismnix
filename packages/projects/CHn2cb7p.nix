@@ -116,6 +116,11 @@ let
             "file" = "Easy-freecam-3.0.2+26.4-neoforge.jar";
             "hash" = "sha512-Y7k+t/HiqbrVeqYtLTC1GDwZN2XmjQqHsXBY6KUscm19xi0AHhefurG3pHi0nC2/Dhc4sJDv2p7uih9Bv817lA==";
         };
+        _H3d8Ufpi = {
+            "id" = "H3d8Ufpi";
+            "file" = "Easy-freecam-3.0.2+26.4.1-fabric.jar";
+            "hash" = "sha512-m7rtzfR3iQPB+/15t69rfUN8G63/yGg09yM135JIYii7dAmcqwYNmuWKysdLC6oUwyUIqfX3CqHFO9DWzZwODA==";
+        };
     in {
         "eN8EcQ5Z" = _eN8EcQ5Z;
         "9MHNXpAl" = _9MHNXpAl;
@@ -140,6 +145,7 @@ let
         "V1yB783r" = _V1yB783r;
         "gtHRz9hy" = _gtHRz9hy;
         "QPWXXmLI" = _QPWXXmLI;
+        "H3d8Ufpi" = _H3d8Ufpi;
         "fabric-1.21.11" = _eN8EcQ5Z;
         "fabric-26.1" = _wvf1NPOF;
         "fabric-26.1.1" = _wWX2zEUB;
@@ -147,6 +153,7 @@ let
         "fabric-26.2" = _gG6J64nB;
         "fabric-26.3" = _KWoSHDyT;
         "fabric-26.4" = _gtHRz9hy;
+        "fabric-26.4.1" = _H3d8Ufpi;
         "neoforge-26.3" = _d1QLQhnx;
         "neoforge-26.4" = _QPWXXmLI;
         "quilt-26.3" = _2r25CSWk;
@@ -163,7 +170,8 @@ let
         "pkg-3.0+26.4" = _KKEdLj7h;
         "pkg-3.0.1+26.4" = _V1yB783r;
         "pkg-3.0.2+26.4" = _QPWXXmLI;
-        "default" = _QPWXXmLI;
+        "pkg-3.0.2+26.4.1" = _H3d8Ufpi;
+        "default" = _H3d8Ufpi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-freecam";

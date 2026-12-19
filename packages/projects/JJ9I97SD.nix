@@ -81,6 +81,26 @@ let
             "file" = "all-items-advancements-datapack-26.4.2.jar";
             "hash" = "sha512-B6ZOTC8hm3x0avVZ+knFExlm5Zh6onmvbtQxHgi6bA4QkLIZ0i+U8CYSGzw7tkqHELAO8Et9lWYl7QWziijXSg==";
         };
+        _IA8kq0xf = {
+            "id" = "IA8kq0xf";
+            "file" = "All Items Advancements 26.4.3 (MC 26.3).zip";
+            "hash" = "sha512-SYE9R0eEUEDEOGlylM5JTGnFhkJ0KWyFxPDlW1Tz4sAQGpLUGLSlLpS443Jih1rsNNvfx3H3dbVb6+fyfdvyOw==";
+        };
+        _E4lWqHHz = {
+            "id" = "E4lWqHHz";
+            "file" = "all-items-advancements-datapack-26.4.3.jar";
+            "hash" = "sha512-NjXoUGCcqOEvD1Iu3/Od3//82rEULAQEoxwll1voYZ77qShCS+GJX9tnDzLtf797Er/yDeAm83StJZVLA5g4ig==";
+        };
+        _42UNSOaM = {
+            "id" = "42UNSOaM";
+            "file" = "All Items Advancements 26.4.3.zip";
+            "hash" = "sha512-xj1tbgeD8Xy72g8d3f5rG3ua+UNeRn3JPmxmi+o84lbrdNB9hc3O2ijAQqX/X2aMEscaoDhecnTtCj1limkS5Q==";
+        };
+        _bJXzpdfY = {
+            "id" = "bJXzpdfY";
+            "file" = "all-items-advancements-datapack-26.4.3.jar";
+            "hash" = "sha512-xw6PLGGn3MNtXk+8EhsHbSRJ8Keac/dyWWlKpwqVui3G7CobitGCbqCeMWZlsQgxi4zKrCsTdDP/mmIyIS9N2A==";
+        };
     in {
         "aVRcZzRN" = _aVRcZzRN;
         "Jn1V3KYO" = _Jn1V3KYO;
@@ -98,6 +118,10 @@ let
         "t0tGSyzB" = _t0tGSyzB;
         "XnJ1SyXo" = _XnJ1SyXo;
         "R6xoctFE" = _R6xoctFE;
+        "IA8kq0xf" = _IA8kq0xf;
+        "E4lWqHHz" = _E4lWqHHz;
+        "42UNSOaM" = _42UNSOaM;
+        "bJXzpdfY" = _bJXzpdfY;
         "datapack-1.21.9" = _aVRcZzRN;
         "datapack-1.21.10" = _aVRcZzRN;
         "datapack-1.21.11" = _lQKmEh5W;
@@ -105,8 +129,9 @@ let
         "datapack-26.1.1" = _viXhdUmc;
         "datapack-26.1.2" = _viXhdUmc;
         "datapack-26.2" = _s0ShHa07;
-        "datapack-26.3" = _pV5GKNs3;
-        "datapack-26.4" = _XnJ1SyXo;
+        "datapack-26.3" = _IA8kq0xf;
+        "datapack-26.4" = _42UNSOaM;
+        "datapack-26.4.1" = _42UNSOaM;
         "fabric-1.21.9" = _Jn1V3KYO;
         "fabric-1.21.10" = _Jn1V3KYO;
         "fabric-1.21.11" = _si0FaZgW;
@@ -114,8 +139,9 @@ let
         "fabric-26.1.1" = _IAuRv83B;
         "fabric-26.1.2" = _IAuRv83B;
         "fabric-26.2" = _asQk0v57;
-        "fabric-26.3" = _t0tGSyzB;
-        "fabric-26.4" = _R6xoctFE;
+        "fabric-26.3" = _E4lWqHHz;
+        "fabric-26.4" = _bJXzpdfY;
+        "fabric-26.4.1" = _bJXzpdfY;
         "forge-1.21.9" = _Jn1V3KYO;
         "forge-1.21.10" = _Jn1V3KYO;
         "forge-1.21.11" = _si0FaZgW;
@@ -123,8 +149,9 @@ let
         "forge-26.1.1" = _IAuRv83B;
         "forge-26.1.2" = _IAuRv83B;
         "forge-26.2" = _asQk0v57;
-        "forge-26.3" = _t0tGSyzB;
-        "forge-26.4" = _R6xoctFE;
+        "forge-26.3" = _E4lWqHHz;
+        "forge-26.4" = _bJXzpdfY;
+        "forge-26.4.1" = _bJXzpdfY;
         "neoforge-1.21.9" = _Jn1V3KYO;
         "neoforge-1.21.10" = _Jn1V3KYO;
         "neoforge-1.21.11" = _si0FaZgW;
@@ -132,8 +159,9 @@ let
         "neoforge-26.1.1" = _IAuRv83B;
         "neoforge-26.1.2" = _IAuRv83B;
         "neoforge-26.2" = _asQk0v57;
-        "neoforge-26.3" = _t0tGSyzB;
-        "neoforge-26.4" = _R6xoctFE;
+        "neoforge-26.3" = _E4lWqHHz;
+        "neoforge-26.4" = _bJXzpdfY;
+        "neoforge-26.4.1" = _bJXzpdfY;
         "quilt-1.21.9" = _Jn1V3KYO;
         "quilt-1.21.10" = _Jn1V3KYO;
         "quilt-1.21.11" = _si0FaZgW;
@@ -141,8 +169,9 @@ let
         "quilt-26.1.1" = _IAuRv83B;
         "quilt-26.1.2" = _IAuRv83B;
         "quilt-26.2" = _asQk0v57;
-        "quilt-26.3" = _t0tGSyzB;
-        "quilt-26.4" = _R6xoctFE;
+        "quilt-26.3" = _E4lWqHHz;
+        "quilt-26.4" = _bJXzpdfY;
+        "quilt-26.4.1" = _bJXzpdfY;
         "pkg-26.1.0" = _aVRcZzRN;
         "pkg-26.1.0+mod" = _Jn1V3KYO;
         "pkg-26.1.1" = _Rx1FPAaW;
@@ -159,7 +188,9 @@ let
         "pkg-26.4.0+mod" = _t0tGSyzB;
         "pkg-26.4.2" = _XnJ1SyXo;
         "pkg-26.4.2+mod" = _R6xoctFE;
-        "default" = _R6xoctFE;
+        "pkg-26.4.3" = _42UNSOaM;
+        "pkg-26.4.3+mod" = _bJXzpdfY;
+        "default" = _bJXzpdfY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "all-items-advancements-datapack";

@@ -121,6 +121,31 @@ let
             "file" = "patisserie_delights-1.6.0-neoforge-26.3.jar";
             "hash" = "sha512-0p721wn9RYV0ypq/bBypnB6VhrjKpphC10M8zVLeP/1XGKvv37G0qfsFpoUwQXc9flu77UXUfABcEq/nQKaL6w==";
         };
+        _7kxJDevz = {
+            "id" = "7kxJDevz";
+            "file" = "patisserie_delights-1.6.1-forge-1.20.1.jar";
+            "hash" = "sha512-MKvwUwZMbOIJwG0E+oHOnGiYFNZiM/bswDXqRjWhDQQ2GNe4+XNGw0C7jxqTCGNsz4NIjj29f54d3cq+TEkBKA==";
+        };
+        _CfVAQ5GJ = {
+            "id" = "CfVAQ5GJ";
+            "file" = "patisserie_delights-1.6.1-neoforge-1.21.1.jar";
+            "hash" = "sha512-owCb8/J/fKtSy4RPQCtbDD8fyxtWlJaUbjjnw6i2BJig02Z4AEFRt3uMw5YpLZmIesdNNLfhKg+Vllr1ry7MPA==";
+        };
+        _bloEzuBp = {
+            "id" = "bloEzuBp";
+            "file" = "patisserie_delights-1.6.1-neoforge-26.1.2.jar";
+            "hash" = "sha512-HuhDRglLybmNIVfvHF1vO0ff0AfOuFtucELZXS2jZ2PzFJ7s6FGhZHQ2czXZhWVUHZ3FLNEo1IlyvTMwQoJ0eQ==";
+        };
+        _EHFy5L02 = {
+            "id" = "EHFy5L02";
+            "file" = "patisserie_delights-1.6.1-neoforge-26.3.jar";
+            "hash" = "sha512-Q9UAIBGRngXz278a68A0aBFISJKNbJzzlxGTKhbE50rxYfSKRR4f/LVp6RGr2J0w4q/RcJmCwooeN1IrM2ycng==";
+        };
+        _gLfh1ekh = {
+            "id" = "gLfh1ekh";
+            "file" = "patisserie_delights-1.6.1-fabric-26.4.jar";
+            "hash" = "sha512-EbcdDf7Hx7FBfJdUPwdYOnNLt+CZCQ4fjZTC3oPTpZkBsGwIp0pi5sXYQvhJcIekjgJ6+TH0hbA8Co1fKYchpw==";
+        };
     in {
         "p5jbi6Wi" = _p5jbi6Wi;
         "YMgkz4sO" = _YMgkz4sO;
@@ -146,19 +171,26 @@ let
         "qSUiodCL" = _qSUiodCL;
         "ZfXFewTe" = _ZfXFewTe;
         "8gDccdoc" = _8gDccdoc;
-        "forge-1.20.1" = _nYduXcGu;
+        "7kxJDevz" = _7kxJDevz;
+        "CfVAQ5GJ" = _CfVAQ5GJ;
+        "bloEzuBp" = _bloEzuBp;
+        "EHFy5L02" = _EHFy5L02;
+        "gLfh1ekh" = _gLfh1ekh;
+        "forge-1.20.1" = _7kxJDevz;
         "forge-1.19.4" = _ie3c3jJF;
         "forge-1.19.2" = _TaatUTRp;
-        "neoforge-1.21.1" = _r3pPbzQ9;
-        "neoforge-26.3" = _8gDccdoc;
-        "neoforge-26.1.2" = _qSUiodCL;
+        "neoforge-1.21.1" = _CfVAQ5GJ;
+        "neoforge-26.3" = _EHFy5L02;
+        "neoforge-26.1.2" = _bloEzuBp;
         "fabric-26.2" = _ZfXFewTe;
         "fabric-26.1.2" = _m4MmDaHO;
+        "fabric-26.4" = _gLfh1ekh;
         "pkg-1.0.0" = _oj7wCGjw;
         "pkg-1.4.0" = _XbbYWtAQ;
         "pkg-1.5.0" = _3uY3cu7S;
         "pkg-1.6.0" = _8gDccdoc;
-        "default" = _8gDccdoc;
+        "pkg-1.6.1" = _gLfh1ekh;
+        "default" = _gLfh1ekh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "patisserie-delights";

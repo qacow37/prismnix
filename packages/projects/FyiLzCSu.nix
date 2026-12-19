@@ -101,6 +101,16 @@ let
             "file" = "immersivetips-2.0.0+26.4-fabric.jar";
             "hash" = "sha512-IfDY9XCi+PPHc5sQ6OTAZRpu5VdlVG/wZEBj8Hc+4Knv2qB3KzMSIK9nxUOEIWZASGN1mBNDZV7PMERUWyy+8Q==";
         };
+        _qDYHMOBt = {
+            "id" = "qDYHMOBt";
+            "file" = "immersivetips-2.0.1+26.4.1-fabric.jar";
+            "hash" = "sha512-ULNOa55rzQrVBPaavpyclZkJ6DNKHRoXoiL/Bj2k1zRuSZ0gqymyhA+PVir9yt0Zx1dA2en5koCMclKYsC997A==";
+        };
+        _VKmg8CLM = {
+            "id" = "VKmg8CLM";
+            "file" = "immersivetips-2.0.1+26.4.1-neoforge.jar";
+            "hash" = "sha512-9Bn7gV7EBgjmoI1mloZi5fRycBZxztSKB12R9FA+YYgZRjwD0tTcepsywENwg/mq5tRoO6w90OsvYUL0hNpFZA==";
+        };
     in {
         "JXSRH5nt" = _JXSRH5nt;
         "CA1qJZxt" = _CA1qJZxt;
@@ -122,16 +132,20 @@ let
         "QKKcuZXX" = _QKKcuZXX;
         "qEpdrXk6" = _qEpdrXk6;
         "ygaIXcsM" = _ygaIXcsM;
+        "qDYHMOBt" = _qDYHMOBt;
+        "VKmg8CLM" = _VKmg8CLM;
         "fabric-1.21.1" = _w1jha5k2;
         "fabric-1.20" = _teQHaEwa;
         "fabric-1.20.1" = _w6Ulrb0m;
         "fabric-26.1.2" = _93P9QBNW;
         "fabric-26.4" = _ygaIXcsM;
+        "fabric-26.4.1" = _qDYHMOBt;
         "forge-1.20" = _xZGGSV3T;
         "forge-1.20.1" = _1c7cyjAW;
         "neoforge-1.21.1" = _q898yzJJ;
         "neoforge-26.1.2" = _QKKcuZXX;
         "neoforge-26.4" = _qEpdrXk6;
+        "neoforge-26.4.1" = _VKmg8CLM;
         "pkg-fabric-1.21.1-1.0.0" = _JXSRH5nt;
         "pkg-fabric-1.20.1-1.0.0" = _CA1qJZxt;
         "pkg-forge-1.20.1-1.0.0" = _xsh7KShE;
@@ -152,7 +166,9 @@ let
         "pkg-2.0.0+26.1.2-neoforge" = _QKKcuZXX;
         "pkg-2.0.0+26.4-neoforge" = _qEpdrXk6;
         "pkg-2.0.0+26.4-fabric" = _ygaIXcsM;
-        "default" = _ygaIXcsM;
+        "pkg-2.0.1+26.4.1-fabric" = _qDYHMOBt;
+        "pkg-2.0.1+26.4.1-neoforge" = _VKmg8CLM;
+        "default" = _VKmg8CLM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-tips";

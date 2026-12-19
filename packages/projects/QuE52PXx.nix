@@ -101,6 +101,11 @@ let
             "file" = "westerosblocks-2.7.7+mc1.21.1.jar";
             "hash" = "sha512-KIxHvtjF+AH2L+i9WT6QkXMs695MtnyQ/EDT7x5ruTij3vLr6h2MTDb749rmtOHGEksSs3YbkBl9NkFXNy2q2A==";
         };
+        _Tt5gimHc = {
+            "id" = "Tt5gimHc";
+            "file" = "westerosblocks-2.8.0+mc1.21.1.jar";
+            "hash" = "sha512-oXuwSn1Wd2GJJ3qdbz4uaNgKroD81/Wav76Y66Pu59Jh5E1ig4chQMVJLywn+b7fMaiKG7xHhAAQ2XKGcpFMxA==";
+        };
     in {
         "TKK0QodR" = _TKK0QodR;
         "G8vEgbOG" = _G8vEgbOG;
@@ -122,8 +127,9 @@ let
         "XhE3K6l9" = _XhE3K6l9;
         "786OTGzv" = _786OTGzv;
         "m5W317M4" = _m5W317M4;
+        "Tt5gimHc" = _Tt5gimHc;
         "forge-1.18.2" = _G8vEgbOG;
-        "fabric-1.21.1" = _m5W317M4;
+        "fabric-1.21.1" = _Tt5gimHc;
         "pkg-6.0.106" = _TKK0QodR;
         "pkg-1.18.2-6.0.306" = _G8vEgbOG;
         "pkg-2.3.7" = _MoslDein;
@@ -144,7 +150,8 @@ let
         "pkg-2.6.9" = _XhE3K6l9;
         "pkg-2.7.6+mc1.21.1" = _786OTGzv;
         "pkg-2.7.7+mc1.21.1" = _m5W317M4;
-        "default" = _m5W317M4;
+        "pkg-2.8.0+mc1.21.1" = _Tt5gimHc;
+        "default" = _Tt5gimHc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "westerosblocks";

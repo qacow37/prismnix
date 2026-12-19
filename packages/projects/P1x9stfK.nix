@@ -66,6 +66,26 @@ let
             "file" = "gianttorii-1.0.0 Neoforge 26.2.jar";
             "hash" = "sha512-IlNW4wEdiWsbpg6cr5cVlGKpjDL00g94ygu/3mPuZWELvt+LsKCgMUB3gRrMl1junhaH1DNkb8EkZboy05NJtA==";
         };
+        _sR0W1LNF = {
+            "id" = "sR0W1LNF";
+            "file" = "gianttorii-1.0.0-fabric-26.3.jar";
+            "hash" = "sha512-XpELVt8e5QqVoZ1tFQc90Q0qR+qlegll1wXkFfGLO/qX1KNt1tYlj/VDEkgn0gKRG4g4XF+7Qzn/re76OeWnXQ==";
+        };
+        _r015szdX = {
+            "id" = "r015szdX";
+            "file" = "gianttorii-1.0.0-neoforge-26.3.jar";
+            "hash" = "sha512-VW6eSeLfFPLWPlEpMgjFCHIo/d9g3VrXTmXMLoc+sDAJn0tixy7fBEaVZHbRczgi0YN3tAHQpfWuTAu/GoVIvA==";
+        };
+        _nFaENXiG = {
+            "id" = "nFaENXiG";
+            "file" = "gianttorii-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-KH1lYO+9BQTCOq4XE5gW2dnFRMl0RASaDsZPJB8pKgib/ky+Hu6r8UiMjy2NuyoAwWHkSLr8vLEBx0bVJbi69w==";
+        };
+        _BWXtPKSk = {
+            "id" = "BWXtPKSk";
+            "file" = "gianttorii-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-wQzvQwc5U+lW2O3k5ZhfGQxaHKLaLIYQ7ewm7ka9kCdCe7P5RyVEEEdlBBokKwwLW89fHLRy+ZLdh3zhkSVQ2w==";
+        };
     in {
         "cbVNjC21" = _cbVNjC21;
         "jX4kI4oo" = _jX4kI4oo;
@@ -80,6 +100,10 @@ let
         "vUbEpFIy" = _vUbEpFIy;
         "nv4XR97Y" = _nv4XR97Y;
         "mMJqO2XE" = _mMJqO2XE;
+        "sR0W1LNF" = _sR0W1LNF;
+        "r015szdX" = _r015szdX;
+        "nFaENXiG" = _nFaENXiG;
+        "BWXtPKSk" = _BWXtPKSk;
         "fabric-1.20.1" = _cbVNjC21;
         "fabric-1.21.8" = _H1WJGRPU;
         "fabric-1.21.9" = _H1WJGRPU;
@@ -90,6 +114,8 @@ let
         "fabric-26.1.2" = _WUFBpS3N;
         "fabric-1.21.1" = _vUbEpFIy;
         "fabric-26.2" = _nv4XR97Y;
+        "fabric-26.3" = _sR0W1LNF;
+        "fabric-26.4" = _nFaENXiG;
         "forge-1.20.1" = _jX4kI4oo;
         "neoforge-1.21.1" = _PfF03tLM;
         "neoforge-1.21.4" = _zU1Wv7TJ;
@@ -97,9 +123,11 @@ let
         "neoforge-1.21.11" = _35gh89Jt;
         "neoforge-26.1.2" = _iZX9agNf;
         "neoforge-26.2" = _mMJqO2XE;
-        "pkg-1.0.0" = _mMJqO2XE;
+        "neoforge-26.3" = _r015szdX;
+        "neoforge-26.4" = _BWXtPKSk;
+        "pkg-1.0.0" = _BWXtPKSk;
         "pkg-1.0.1" = _H1WJGRPU;
-        "default" = _mMJqO2XE;
+        "default" = _BWXtPKSk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "giant-torii";

@@ -91,6 +91,11 @@ let
             "file" = "piechart-2.0.2+26.4-neoforge.jar";
             "hash" = "sha512-gmMWgn3gIn4XAplNDj0LtCkpdjGKqYaLlnRwviLYL/2wZssSqwPX2+yr8Rw9iHelCLLO/lp/ddGDeGRUng2A0g==";
         };
+        _x2zuea01 = {
+            "id" = "x2zuea01";
+            "file" = "piechart-2.0.2+26.4.1-fabric.jar";
+            "hash" = "sha512-I3TxzMvTiRLLHztxzY7RN9Du6xiGUkpq5Z0YrkABMHsB5xbpwH5NT0VTd5ylHVykzbheOt0uPf3lS3RKDfb6qg==";
+        };
     in {
         "4VruRLiL" = _4VruRLiL;
         "IWtqs2zs" = _IWtqs2zs;
@@ -110,6 +115,7 @@ let
         "GNVYFjUc" = _GNVYFjUc;
         "U4a6cfNs" = _U4a6cfNs;
         "TuxEmrnX" = _TuxEmrnX;
+        "x2zuea01" = _x2zuea01;
         "fabric-1.21.11" = _4VruRLiL;
         "fabric-26.1" = _IWtqs2zs;
         "fabric-26.1.1" = _UI36XYW0;
@@ -117,6 +123,7 @@ let
         "fabric-26.2" = _oIdvrFmd;
         "fabric-26.3" = _8LJIU9rv;
         "fabric-26.4" = _U4a6cfNs;
+        "fabric-26.4.1" = _x2zuea01;
         "neoforge-26.3" = _5MXBWFvj;
         "neoforge-26.4" = _TuxEmrnX;
         "quilt-26.3" = _SHW4hnRX;
@@ -131,7 +138,8 @@ let
         "pkg-2.0+26.4" = _vzZi8T8H;
         "pkg-2.0.1+26.4" = _GNVYFjUc;
         "pkg-2.0.2+26.4" = _TuxEmrnX;
-        "default" = _TuxEmrnX;
+        "pkg-2.0.2+26.4.1" = _x2zuea01;
+        "default" = _x2zuea01;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "piechart";

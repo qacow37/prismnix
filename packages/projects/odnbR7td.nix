@@ -61,6 +61,16 @@ let
             "file" = "cc_compat-2.0.2.jar";
             "hash" = "sha512-HM5+VsHdrHDcqJjkWb5cTjMcFIhse0tYDCYGfwIeo6srGJ3hIb/2Ef9Zldq61gYmpXK1RibR2APx6x82qYI3Ig==";
         };
+        _7n3RQW4M = {
+            "id" = "7n3RQW4M";
+            "file" = "cc_compat-1.4.3.jar";
+            "hash" = "sha512-+fVay0K+Po4fUzR3IE0mkXlUBEMsOEkiYw42a3u/N3FSbekLjWknNvnGkEjABiEZjp4F3em5PE2iXGJyLFjgSQ==";
+        };
+        _EISOiu2K = {
+            "id" = "EISOiu2K";
+            "file" = "cc_compat-2.0.3.jar";
+            "hash" = "sha512-e0cB0MgEKrePqmit5XB5ejy/NuVr8xMH/2WqZoIelsehePwc43X1HmDCCNQMQ1seV3jXAiVDOk6W+XRvtAYoSg==";
+        };
     in {
         "dpv4oQzB" = _dpv4oQzB;
         "5UMikTzP" = _5UMikTzP;
@@ -74,8 +84,10 @@ let
         "fZiRZ9Kl" = _fZiRZ9Kl;
         "lyFf2AUT" = _lyFf2AUT;
         "gGFi2s3u" = _gGFi2s3u;
-        "forge-1.20.1" = _lyFf2AUT;
-        "neoforge-1.21.1" = _gGFi2s3u;
+        "7n3RQW4M" = _7n3RQW4M;
+        "EISOiu2K" = _EISOiu2K;
+        "forge-1.20.1" = _7n3RQW4M;
+        "neoforge-1.21.1" = _EISOiu2K;
         "pkg-1.0.0" = _dpv4oQzB;
         "pkg-1.1.0" = _5UMikTzP;
         "pkg-1.2.0" = _PNL2pPxu;
@@ -88,7 +100,9 @@ let
         "pkg-1.4.1a" = _fZiRZ9Kl;
         "pkg-1.4.2" = _lyFf2AUT;
         "pkg-2.0.2" = _gGFi2s3u;
-        "default" = _gGFi2s3u;
+        "pkg-1.4.3" = _7n3RQW4M;
+        "pkg-2.0.3" = _EISOiu2K;
+        "default" = _EISOiu2K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "caverns-chasms-ingot-compat";

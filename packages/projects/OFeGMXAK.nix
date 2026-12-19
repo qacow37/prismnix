@@ -16,16 +16,25 @@ let
             "file" = "10.1 Ranch Up! For LO 4.0.zip";
             "hash" = "sha512-ePGGgpWFNQvTSCzJMfhMtwl8ST01vgPqTIV84OuS+9khjK0CgC3iQJm1droLh+gaz57/sS+FA6Ct4456049VRQ==";
         };
+        _KKsYoFyp = {
+            "id" = "KKsYoFyp";
+            "file" = "Ranch Up! For (1.21.1) LO 4.0 .zip";
+            "hash" = "sha512-PSM3k9R3Iz8cFwh6qPFL2AMCTpi3cblCivPEbDeZ9D34G/yjrkKEQl43blR3EjsZiHJL2EIR2haqgVD/RqZodw==";
+        };
     in {
         "Tc6DNiBZ" = _Tc6DNiBZ;
         "7hwbzNua" = _7hwbzNua;
         "ObIdPHgj" = _ObIdPHgj;
+        "KKsYoFyp" = _KKsYoFyp;
         "minecraft-1.20" = _ObIdPHgj;
         "minecraft-1.20.1" = _ObIdPHgj;
+        "minecraft-1.21" = _KKsYoFyp;
+        "minecraft-1.21.1" = _KKsYoFyp;
         "pkg-7.2" = _Tc6DNiBZ;
         "pkg-8.1" = _7hwbzNua;
         "pkg-4.0" = _ObIdPHgj;
-        "default" = _ObIdPHgj;
+        "pkg-1.21.1" = _KKsYoFyp;
+        "default" = _KKsYoFyp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "farmlife-remastered";

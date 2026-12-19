@@ -571,6 +571,16 @@ let
             "file" = "nowplaying-neoforge-2.105.0+26.4.jar";
             "hash" = "sha512-kg9j9JsS32ONrOqg/sJ468qrDZ+lZUMN3pfm3dgJTRacs1y8dPgouNMX4tw1UkTyWqhk9uRVGmlcm3/MrD69Sw==";
         };
+        _tNS95uIS = {
+            "id" = "tNS95uIS";
+            "file" = "nowplaying-fabric-2.106.0+26.4.1.jar";
+            "hash" = "sha512-chZiz3Brw6X7XEhtNAs7gDRmzWZ/EvaGZiCoeunjcsEPklr8vcapJpJh0ISw+m1uacjTnXorfUV2aE8TGezZAw==";
+        };
+        _JoL5TRcO = {
+            "id" = "JoL5TRcO";
+            "file" = "nowplaying-neoforge-2.106.0+26.4.1.jar";
+            "hash" = "sha512-Z1ofhMdFvLAiRD6Yay+eW+YBvMxif7VcmGMyYKu63MFS7CPqvULP7H0Z7EVw1RvwRvBmz9q5v4Z4ZnyLNFM5Ug==";
+        };
     in {
         "8kxnJ0In" = _8kxnJ0In;
         "2f5TojZt" = _2f5TojZt;
@@ -686,6 +696,8 @@ let
         "ihPFyANP" = _ihPFyANP;
         "dpgPNm5k" = _dpgPNm5k;
         "65SwvC3o" = _65SwvC3o;
+        "tNS95uIS" = _tNS95uIS;
+        "JoL5TRcO" = _JoL5TRcO;
         "fabric-1.19" = _8kxnJ0In;
         "fabric-1.19.1" = _8kxnJ0In;
         "fabric-1.19.2" = _8kxnJ0In;
@@ -718,7 +730,8 @@ let
         "fabric-26.3-rc-2" = _zl2mmQGu;
         "fabric-26.3" = _n0MPbzxd;
         "fabric-26.4-rc-1" = _ihPFyANP;
-        "fabric-26.4" = _dpgPNm5k;
+        "fabric-26.4" = _tNS95uIS;
+        "fabric-26.4.1" = _tNS95uIS;
         "quilt-1.19" = _8kxnJ0In;
         "quilt-1.19.1" = _8kxnJ0In;
         "quilt-1.19.2" = _8kxnJ0In;
@@ -770,7 +783,8 @@ let
         "neoforge-26.1.2" = _UaFgXRiY;
         "neoforge-26.2" = _EoIWm1vU;
         "neoforge-26.3" = _eLpvqiQZ;
-        "neoforge-26.4" = _65SwvC3o;
+        "neoforge-26.4" = _JoL5TRcO;
+        "neoforge-26.4.1" = _JoL5TRcO;
         "pkg-1.4.2" = _2f5TojZt;
         "pkg-1.4.3" = _RsGf3iSX;
         "pkg-1.4.4-blanketcon" = _aJrIHaRL;
@@ -827,7 +841,8 @@ let
         "pkg-2.104.1+26.3" = _eLpvqiQZ;
         "pkg-2.105.0-beta.1+26.4-rc-1" = _ihPFyANP;
         "pkg-2.105.0+26.4" = _65SwvC3o;
-        "default" = _65SwvC3o;
+        "pkg-2.106.0+26.4.1" = _JoL5TRcO;
+        "default" = _JoL5TRcO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "now-playing";

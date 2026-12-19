@@ -416,6 +416,11 @@ let
             "file" = "difficultylock-26.4.0-5.3.jar";
             "hash" = "sha512-RrK3TJ6cSU81wk9h33nRb493QHYcT6Pp0Y91ITrhMlAk12rXFBoCYGqc87QrvsHIJ1vtDrlQFrZPIW1/Utt6cQ==";
         };
+        _lJeHhX87 = {
+            "id" = "lJeHhX87";
+            "file" = "difficultylock-26.4.1-5.3.jar";
+            "hash" = "sha512-FHCD04xPGjLCnskDXq6pjUUQVPvQfAjmV2xMcneaNpeZyhL/zdD+1/2DporGm7SHduf3sU71zToVWsXgGg4YlQ==";
+        };
     in {
         "SOiHrLDt" = _SOiHrLDt;
         "3JCKs5Su" = _3JCKs5Su;
@@ -500,6 +505,7 @@ let
         "aIqaI9g9" = _aIqaI9g9;
         "5m4MMnqQ" = _5m4MMnqQ;
         "Bb4k7kAS" = _Bb4k7kAS;
+        "lJeHhX87" = _lJeHhX87;
         "fabric-1.16.5" = _XscKjLut;
         "fabric-1.18.2" = _JFOOCFGZ;
         "fabric-1.19.2" = _3dEz2QBM;
@@ -530,6 +536,7 @@ let
         "fabric-26.2" = _f0kTHpOR;
         "fabric-26.3" = _5m4MMnqQ;
         "fabric-26.4" = _Bb4k7kAS;
+        "fabric-26.4.1" = _lJeHhX87;
         "forge-1.16.5" = _KQtqhQmj;
         "forge-1.18.2" = _JFOOCFGZ;
         "forge-1.19.2" = _3dEz2QBM;
@@ -558,6 +565,7 @@ let
         "forge-26.2" = _f0kTHpOR;
         "forge-26.3" = _5m4MMnqQ;
         "forge-26.4" = _Bb4k7kAS;
+        "forge-26.4.1" = _lJeHhX87;
         "quilt-1.18.2" = _JFOOCFGZ;
         "quilt-1.19.2" = _3dEz2QBM;
         "quilt-1.19.3" = _jPUlMuNE;
@@ -587,6 +595,7 @@ let
         "quilt-26.2" = _f0kTHpOR;
         "quilt-26.3" = _5m4MMnqQ;
         "quilt-26.4" = _Bb4k7kAS;
+        "quilt-26.4.1" = _lJeHhX87;
         "neoforge-1.20.2" = _VaRn03Ef;
         "neoforge-1.20.1" = _Tj25E9Ev;
         "neoforge-1.20.3" = _DB1ezpLn;
@@ -611,6 +620,7 @@ let
         "neoforge-26.2" = _f0kTHpOR;
         "neoforge-26.3" = _5m4MMnqQ;
         "neoforge-26.4" = _Bb4k7kAS;
+        "neoforge-26.4.1" = _lJeHhX87;
         "pkg-1.16.5-1.7-fabric" = _SOiHrLDt;
         "pkg-1.18.2-1.7-fabric" = _3JCKs5Su;
         "pkg-1.19.2-1.8-fabric" = _PyyuV91Z;
@@ -694,7 +704,8 @@ let
         "pkg-26.1.2-5.3-fabric+forge+neo" = _aIqaI9g9;
         "pkg-26.3.0-5.3-fabric+forge+neo" = _5m4MMnqQ;
         "pkg-26.4.0-5.3-fabric+forge+neo" = _Bb4k7kAS;
-        "default" = _Bb4k7kAS;
+        "pkg-26.4.1-5.3-fabric+forge+neo" = _lJeHhX87;
+        "default" = _lJeHhX87;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "difficulty-lock";

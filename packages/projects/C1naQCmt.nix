@@ -191,6 +191,36 @@ let
             "file" = "autotrade-fabric-26.3-0.0.18.jar";
             "hash" = "sha512-ggLbJAE4zRhZ7VYZH7IugmxBzAnGUgHHjIVGsX04wVktqqM4/62oCoAgAJxdHAMyUg+C2qlIK7PWn8Hsauy/8g==";
         };
+        _BMBVTKqV = {
+            "id" = "BMBVTKqV";
+            "file" = "autotrade-fabric-1.21.10-0.0.19.jar";
+            "hash" = "sha512-Dc1HIdTwcpb3cmkyTziAAGPg/txORtSkDwdA9nnJPspE3uurrhIjP4Tkl7m+V7UO7I7rm56PQwdoMFaHeVgW9w==";
+        };
+        _QgAdTRk7 = {
+            "id" = "QgAdTRk7";
+            "file" = "autotrade-fabric-1.21.11-0.0.19.jar";
+            "hash" = "sha512-Xpl6u2jhHJicxyL+tdy3HJtrGicxXvShQFvSLiDcgBZ0rR2Pop3POEkAWB9Zmv4E1O30DEhmH4kUKaRj+6o9lQ==";
+        };
+        _5SjoI2XE = {
+            "id" = "5SjoI2XE";
+            "file" = "autotrade-fabric-26.1.2-0.0.19.jar";
+            "hash" = "sha512-9nxq6H2dltnCwzJJ7iw1KsuvcqAJB7vXnH/OQOcUdTaF6jbPEgJQ8vq6t5hdOFpL0uoRW9t4UEr3sfmNO/f7JA==";
+        };
+        _ghecBJh1 = {
+            "id" = "ghecBJh1";
+            "file" = "autotrade-fabric-26.2-0.0.19.jar";
+            "hash" = "sha512-TrA6/M0UMjLOWZExuYtud+M55eiOZLa6w3lV9SADx5v0uRPIE2G0maaLL+Fwmpl5fFoe3mQTbdLuIswNuHI2Zw==";
+        };
+        _Qzigc3DX = {
+            "id" = "Qzigc3DX";
+            "file" = "autotrade-fabric-26.3-0.0.19.jar";
+            "hash" = "sha512-MK60I8qXuI2DRsSOtZ9U+VrE0cueck7e46gZqvLzEvRn/HLcgi7TCpyrw2cFkwAqNFZZu655HSNZuuuf59FpMA==";
+        };
+        _W2AVdppw = {
+            "id" = "W2AVdppw";
+            "file" = "autotrade-fabric-26.4.1-0.0.19.jar";
+            "hash" = "sha512-4xZD1glzLbMKxNaUSNdY5r+gvWcUfNJhhCZJNOsE5s53WNCOv65NKWJfBxIF+ZeQJay+hRNoxo64F2apKDhvAg==";
+        };
     in {
         "xjzkYZfH" = _xjzkYZfH;
         "lWNrpqDN" = _lWNrpqDN;
@@ -230,17 +260,24 @@ let
         "9eEkkZ1z" = _9eEkkZ1z;
         "2aDHSvCv" = _2aDHSvCv;
         "xD1JUFUh" = _xD1JUFUh;
+        "BMBVTKqV" = _BMBVTKqV;
+        "QgAdTRk7" = _QgAdTRk7;
+        "5SjoI2XE" = _5SjoI2XE;
+        "ghecBJh1" = _ghecBJh1;
+        "Qzigc3DX" = _Qzigc3DX;
+        "W2AVdppw" = _W2AVdppw;
         "fabric-1.20" = _e79PzG6A;
         "fabric-1.20.1" = _e79PzG6A;
         "fabric-1.20.2" = _QueBgK7V;
         "fabric-1.20.3" = _WragVyby;
         "fabric-1.20.4" = _WragVyby;
         "fabric-1.19.4" = _XyeQfdtX;
-        "fabric-1.21.11" = _jpvspwos;
-        "fabric-26.1.2" = _XR7eskx3;
-        "fabric-1.21.10" = _2aDHSvCv;
-        "fabric-26.2" = _9eEkkZ1z;
-        "fabric-26.3" = _xD1JUFUh;
+        "fabric-1.21.11" = _QgAdTRk7;
+        "fabric-26.1.2" = _5SjoI2XE;
+        "fabric-1.21.10" = _BMBVTKqV;
+        "fabric-26.2" = _ghecBJh1;
+        "fabric-26.3" = _Qzigc3DX;
+        "fabric-26.4.1" = _W2AVdppw;
         "pkg-0.0.1" = _xjzkYZfH;
         "pkg-0.0.2" = _lWNrpqDN;
         "pkg-0.0.3" = _ISitSSwM;
@@ -257,7 +294,8 @@ let
         "pkg-0.0.16" = _TWCshUuZ;
         "pkg-0.0.17" = _HUcjXwyD;
         "pkg-0.0.18" = _xD1JUFUh;
-        "default" = _xD1JUFUh;
+        "pkg-0.0.19" = _W2AVdppw;
+        "default" = _W2AVdppw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autotrade-fabric";

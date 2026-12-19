@@ -156,6 +156,11 @@ let
             "file" = "infinity-8.1.jar";
             "hash" = "sha512-P7KiC3itwQE5Ah/RKstGjDB7j09AXHBjX5DLWZfpLwnf1julrY3kZcMkon+BEhaLVUcOoWPESpkJ4KefWka4hw==";
         };
+        _Su6VVYdl = {
+            "id" = "Su6VVYdl";
+            "file" = "26.1.2-infinity-0.1.jar";
+            "hash" = "sha512-x1dducdfvrQWKYSK4WfvSJKSx1ZvlPm6NqqMhRf47HRJeefxn4Auj5sRvlexi4U25OxWI8HKykLiW/aOhQi/zQ==";
+        };
     in {
         "JAieLTIo" = _JAieLTIo;
         "1mQyC1Ry" = _1mQyC1Ry;
@@ -188,8 +193,10 @@ let
         "nS8BCt5J" = _nS8BCt5J;
         "rIdbxy8O" = _rIdbxy8O;
         "gZKWu7uz" = _gZKWu7uz;
+        "Su6VVYdl" = _Su6VVYdl;
         "forge-1.20.1" = _gZKWu7uz;
         "fabric-1.20.1" = _f8h8ZEhC;
+        "neoforge-26.1.2" = _Su6VVYdl;
         "pkg-0.1" = _JAieLTIo;
         "pkg-1.2" = _1mQyC1Ry;
         "pkg-1.3" = _jRlYsZTy;
@@ -221,7 +228,8 @@ let
         "pkg-7.3" = _nS8BCt5J;
         "pkg-8.0" = _rIdbxy8O;
         "pkg-8.1" = _gZKWu7uz;
-        "default" = _gZKWu7uz;
+        "pkg-26.1.2-0.1" = _Su6VVYdl;
+        "default" = _Su6VVYdl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pugmeowlas-infinity-stone-core";

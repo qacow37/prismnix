@@ -1086,6 +1086,16 @@ let
             "file" = "qualityofqueso-1.7.24_neoforge-mc26.4.jar";
             "hash" = "sha512-vdbr6GPjMP5oWiHukUdqMdDpLSK559TizIY/dgM4oOKZQzGFj+/JK8CeNBg2SbELatUG7wq4/Vy2S7mcf6PnzQ==";
         };
+        _u72a1bhE = {
+            "id" = "u72a1bhE";
+            "file" = "qualityofqueso-1.7.25_fabric-mc26.4.1.jar";
+            "hash" = "sha512-1WJrEn3HSkF/ss0tFBVYbI+SDf+q9FFKdmn4BEBKNQFxXTrmcssLPWi0gb8dssqVeVQPCneEKnMzcoETLpIPJQ==";
+        };
+        _CD1ryT9B = {
+            "id" = "CD1ryT9B";
+            "file" = "qualityofqueso-1.7.25_neoforge-mc26.4.1.jar";
+            "hash" = "sha512-S1XM0VxcUTfbnq798d2+YodDt40Tz7mNHM4RRs26xoK3K2uZPAq/NA+zTp/BP0wMnhK5YzFaAs97/rHLBztJuw==";
+        };
     in {
         "io7SAb4a" = _io7SAb4a;
         "4OWjBKEu" = _4OWjBKEu;
@@ -1304,6 +1314,8 @@ let
         "sn7YIeV0" = _sn7YIeV0;
         "BGyPL3C8" = _BGyPL3C8;
         "qleYB7dC" = _qleYB7dC;
+        "u72a1bhE" = _u72a1bhE;
+        "CD1ryT9B" = _CD1ryT9B;
         "fabric-1.21.5" = _X5fpCqAK;
         "fabric-1.21.2" = _TCTxaExk;
         "fabric-1.21.3" = _TCTxaExk;
@@ -1323,7 +1335,8 @@ let
         "fabric-1.20.1" = _9ETMyFCF;
         "fabric-26.2" = _sFOCDW8l;
         "fabric-26.3" = _GZDIDMrg;
-        "fabric-26.4" = _BGyPL3C8;
+        "fabric-26.4" = _u72a1bhE;
+        "fabric-26.4.1" = _u72a1bhE;
         "forge-1.20.1" = _bSQtDeje;
         "forge-1.21.1" = _Olp3KDgQ;
         "forge-1.21.4" = _vOC2Ls1r;
@@ -1342,7 +1355,8 @@ let
         "neoforge-1.21.11" = _bDaqFmZo;
         "neoforge-26.2" = _SKNfiUWE;
         "neoforge-26.3" = _tf1vvjN7;
-        "neoforge-26.4" = _qleYB7dC;
+        "neoforge-26.4" = _CD1ryT9B;
+        "neoforge-26.4.1" = _CD1ryT9B;
         "pkg-1.0" = _io7SAb4a;
         "pkg-1.0.1" = _4OWjBKEu;
         "pkg-1.0.2" = _xkPEOIie;
@@ -1414,7 +1428,8 @@ let
         "pkg-1.7.22" = _hlbrJxJF;
         "pkg-1.7.23" = _sn7YIeV0;
         "pkg-1.7.24" = _qleYB7dC;
-        "default" = _qleYB7dC;
+        "pkg-1.7.25" = _CD1ryT9B;
+        "default" = _CD1ryT9B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quality-of-queso";

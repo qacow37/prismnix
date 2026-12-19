@@ -61,6 +61,21 @@ let
             "file" = "animecharacters-neoforge-26.3-2.0.1.jar";
             "hash" = "sha512-YXolmwiahc/kh/o0olw3XJUDt3b6FTxEtXD8kZ2wo1ypRoJ26bN7nH5GGDNgPHZiOF4QDl66VW7PepHbCph30Q==";
         };
+        _evRnHJWE = {
+            "id" = "evRnHJWE";
+            "file" = "animecharacters-forge-1.20.1-2.0.2.jar";
+            "hash" = "sha512-osfsgiP+HZFm1+bqnlKOTqJYvGv4PGZgtM7IN3zP7EyTBBaf4v2Yb5B3aNTfD/du+HviwlzmkxOw4n742ayViw==";
+        };
+        _sx2tbqzO = {
+            "id" = "sx2tbqzO";
+            "file" = "animecharacters-neoforge-1.21.1-2.0.2.jar";
+            "hash" = "sha512-395i8wU/w9bIMomv1xzR30sQNfMYbvsm1Hpmix+68j8QPYLzQ28ebTTTlq2yUFI83YMyfXwL9Llw+G3EUJH/8g==";
+        };
+        _rRkpxhIR = {
+            "id" = "rRkpxhIR";
+            "file" = "animecharacters-neoforge-26.3-2.0.2.jar";
+            "hash" = "sha512-wM3SO/jqtmEs7WFVUpS4+GJKxJZ4rYM1nDQkKwihBHlKH7s/UM2dwreuRg2j4DNbyIHeNPsbLU6tDaFNAlGM4A==";
+        };
     in {
         "TX4yLTkx" = _TX4yLTkx;
         "4xtgFr3Y" = _4xtgFr3Y;
@@ -74,9 +89,12 @@ let
         "aTXMMbkQ" = _aTXMMbkQ;
         "e9l7ssL3" = _e9l7ssL3;
         "PHf6VHBo" = _PHf6VHBo;
-        "neoforge-1.21.1" = _aTXMMbkQ;
-        "neoforge-26.3" = _PHf6VHBo;
-        "forge-1.20.1" = _e9l7ssL3;
+        "evRnHJWE" = _evRnHJWE;
+        "sx2tbqzO" = _sx2tbqzO;
+        "rRkpxhIR" = _rRkpxhIR;
+        "neoforge-1.21.1" = _sx2tbqzO;
+        "neoforge-26.3" = _rRkpxhIR;
+        "forge-1.20.1" = _evRnHJWE;
         "pkg-1.0.0" = _TX4yLTkx;
         "pkg-1.0.1" = _4xtgFr3Y;
         "pkg-1.0.2" = _9vWGdain;
@@ -85,7 +103,8 @@ let
         "pkg-1.0.5" = _t3W5c8LD;
         "pkg-2.0.0" = _3M2mF4Pv;
         "pkg-2.0.1" = _PHf6VHBo;
-        "default" = _PHf6VHBo;
+        "pkg-2.0.2" = _rRkpxhIR;
+        "default" = _rRkpxhIR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anime-characters";

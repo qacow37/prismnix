@@ -16966,6 +16966,11 @@ let
             "file" = "wynntils-5.0.0-beta.3-fabric+MC-26.4.jar";
             "hash" = "sha512-J7BlalOY+eiwkcEK8CeNl1XiqiHM1HSyv4Cnhl6bCwR7By2cn2uvL7vrbD95V7vmOUVhx4pEVEVnzkuXBcjYSw==";
         };
+        _1qIeRHES = {
+            "id" = "1qIeRHES";
+            "file" = "wynntils-5.0.0-beta.4-fabric+MC-26.4.1.jar";
+            "hash" = "sha512-TvatWUVoT2RlWvI8mzAqmrkkmFPWk+Tl/k6hapWRQWyGN2U3l5l5aua3YvcN2XHymA4MjyDEE9vvl4jRVp3iRQ==";
+        };
     in {
         "bqlWhLUY" = _bqlWhLUY;
         "EhyKGtAM" = _EhyKGtAM;
@@ -20360,6 +20365,7 @@ let
         "tFktnDRc" = _tFktnDRc;
         "c70xdUis" = _c70xdUis;
         "A3hkdjfM" = _A3hkdjfM;
+        "1qIeRHES" = _1qIeRHES;
         "forge-1.12.2" = _42Q2H4Qu;
         "forge-1.20.2" = _ww1waI8Y;
         "forge-1.19.3" = _3cYPEina;
@@ -20371,7 +20377,8 @@ let
         "fabric-1.21.11" = _tFktnDRc;
         "fabric-1.19.3" = _wTEVmC4n;
         "fabric-1.19.4" = _qdw8rKjJ;
-        "fabric-26.4" = _A3hkdjfM;
+        "fabric-26.4" = _1qIeRHES;
+        "fabric-26.4.1" = _1qIeRHES;
         "neoforge-1.21" = _QJMkNR1I;
         "neoforge-1.21.1" = _QJMkNR1I;
         "neoforge-1.21.4" = _nLGKpG7x;
@@ -21669,7 +21676,8 @@ let
         "pkg-v5.0.0-beta.2" = _MfnJ8LG5;
         "pkg-v4.2.22" = _c70xdUis;
         "pkg-v5.0.0-beta.3" = _A3hkdjfM;
-        "default" = _A3hkdjfM;
+        "pkg-v5.0.0-beta.4" = _1qIeRHES;
+        "default" = _1qIeRHES;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynntils";

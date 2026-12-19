@@ -56,6 +56,11 @@ let
             "file" = "faster-ladders-1.0.jar";
             "hash" = "sha512-Rz3pFmtwH23CY4LxmDOSYH9bLQxKGMtouG+WnuN/7PzQTDJDVSeRNTVCr9ghK0Vf7eh9wHSVaJ4hEGfuqk4+Rg==";
         };
+        _ebnPrXqF = {
+            "id" = "ebnPrXqF";
+            "file" = "faster-ladders-1.0.jar";
+            "hash" = "sha512-Fx+AGJ2fAa7NXXUHFJiK20CS2UrZ6nL9XaAwxQMq87PIEDxhJ6GJ1eyxg+YobOSTTb2pQlTjkSLAX6QUegzLjg==";
+        };
     in {
         "IJYeRp2g" = _IJYeRp2g;
         "vT9JFnEX" = _vT9JFnEX;
@@ -68,6 +73,7 @@ let
         "WmfRo9E9" = _WmfRo9E9;
         "AIuJqAzP" = _AIuJqAzP;
         "MUUoSDt3" = _MUUoSDt3;
+        "ebnPrXqF" = _ebnPrXqF;
         "datapack-1.21.3" = _XbI1x2Ck;
         "datapack-1.21.4" = _XbI1x2Ck;
         "datapack-1.21.5" = _XbI1x2Ck;
@@ -95,7 +101,8 @@ let
         "fabric-26.1.1" = _jmHNaPD4;
         "fabric-26.1.2" = _jmHNaPD4;
         "fabric-26.3" = _WmfRo9E9;
-        "fabric-26.4" = _MUUoSDt3;
+        "fabric-26.4" = _ebnPrXqF;
+        "fabric-26.4.1" = _ebnPrXqF;
         "forge-1.21.3" = _jmHNaPD4;
         "forge-1.21.4" = _jmHNaPD4;
         "forge-1.21.5" = _jmHNaPD4;
@@ -109,7 +116,8 @@ let
         "forge-26.1.1" = _jmHNaPD4;
         "forge-26.1.2" = _jmHNaPD4;
         "forge-26.3" = _WmfRo9E9;
-        "forge-26.4" = _MUUoSDt3;
+        "forge-26.4" = _ebnPrXqF;
+        "forge-26.4.1" = _ebnPrXqF;
         "neoforge-1.21.3" = _jmHNaPD4;
         "neoforge-1.21.4" = _jmHNaPD4;
         "neoforge-1.21.5" = _jmHNaPD4;
@@ -123,7 +131,8 @@ let
         "neoforge-26.1.1" = _jmHNaPD4;
         "neoforge-26.1.2" = _jmHNaPD4;
         "neoforge-26.3" = _WmfRo9E9;
-        "neoforge-26.4" = _MUUoSDt3;
+        "neoforge-26.4" = _ebnPrXqF;
+        "neoforge-26.4.1" = _ebnPrXqF;
         "quilt-1.21.3" = _jmHNaPD4;
         "quilt-1.21.4" = _jmHNaPD4;
         "quilt-1.21.5" = _jmHNaPD4;
@@ -137,10 +146,11 @@ let
         "quilt-26.1.1" = _jmHNaPD4;
         "quilt-26.1.2" = _jmHNaPD4;
         "quilt-26.3" = _WmfRo9E9;
-        "quilt-26.4" = _MUUoSDt3;
+        "quilt-26.4" = _ebnPrXqF;
+        "quilt-26.4.1" = _ebnPrXqF;
         "pkg-1.0" = _AIuJqAzP;
-        "pkg-1.0+mod" = _MUUoSDt3;
-        "default" = _MUUoSDt3;
+        "pkg-1.0+mod" = _ebnPrXqF;
+        "default" = _ebnPrXqF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "faster-ladders";

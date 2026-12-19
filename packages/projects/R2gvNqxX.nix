@@ -51,6 +51,11 @@ let
             "file" = "not-enough-fps-26.4-1.1.3.jar";
             "hash" = "sha512-QdRzjzkjETfHUAJ5wSRkUTQV3gP32IMTgI0qokgfZ0QWnp0jT0mhJlp1Kibf9CIe/hWBwIdohqexXEbLuUmwYA==";
         };
+        _IntouQri = {
+            "id" = "IntouQri";
+            "file" = "not-enough-fps-26.4-1.1.4.jar";
+            "hash" = "sha512-C9Dve3jFVUHIRvcyl8LRF9/k1kiGvNGeNJf+KUAczvB9MTPjNtEE+VRs3nacLSerHVtypk0QRe4trKHrNwhduw==";
+        };
     in {
         "2uu4f6UY" = _2uu4f6UY;
         "SdnM4JMe" = _SdnM4JMe;
@@ -62,13 +67,15 @@ let
         "4pis1noT" = _4pis1noT;
         "pPasRPJC" = _pPasRPJC;
         "C2nIeZnh" = _C2nIeZnh;
+        "IntouQri" = _IntouQri;
         "fabric-1.21.11" = _wTsk4wN1;
         "fabric-26.1" = _DBo6qqSK;
         "fabric-26.1.1" = _DBo6qqSK;
         "fabric-26.1.2" = _DBo6qqSK;
         "fabric-26.2" = _DBo6qqSK;
         "fabric-26.3" = _pPasRPJC;
-        "fabric-26.4" = _C2nIeZnh;
+        "fabric-26.4" = _IntouQri;
+        "fabric-26.4.1" = _IntouQri;
         "pkg-1.21.11-1.0.0" = _2uu4f6UY;
         "pkg-1.21.11-1.0.1" = _SdnM4JMe;
         "pkg-1.21.11-1.0.2" = _wTsk4wN1;
@@ -79,7 +86,8 @@ let
         "pkg-26.3-1.1.1" = _4pis1noT;
         "pkg-26.3-1.1.2" = _pPasRPJC;
         "pkg-26.4-1.1.3" = _C2nIeZnh;
-        "default" = _C2nIeZnh;
+        "pkg-26.4-1.1.4" = _IntouQri;
+        "default" = _IntouQri;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "not-enough-framerate";

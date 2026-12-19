@@ -146,6 +146,11 @@ let
             "file" = "CommandPanels-4.2.5.jar";
             "hash" = "sha512-7InfaGLtSWcBkT6Qz2KahT7nzOx67xON3AoXZh+75G0BlFfGlAJdWX2JiMpPqyNnl3s3ONzRrO6IZRZk/fB1mg==";
         };
+        _ZbC5m5Dh = {
+            "id" = "ZbC5m5Dh";
+            "file" = "CommandPanels-4.2.6.jar";
+            "hash" = "sha512-eFSe78tmr95O4e2qgdVDG0t1opMKmHQRlt3RRtRgDod/nB1MPP+cWIBorbdtr9LIQv/qUlbPLHjlovQG1edyeA==";
+        };
     in {
         "s3vuN7p0" = _s3vuN7p0;
         "OwCZal1L" = _OwCZal1L;
@@ -176,6 +181,7 @@ let
         "gniMHDN8" = _gniMHDN8;
         "MKedFlgc" = _MKedFlgc;
         "pPFH50wN" = _pPFH50wN;
+        "ZbC5m5Dh" = _ZbC5m5Dh;
         "paper-1.21.8" = _XsA8LGOi;
         "paper-1.21.9" = _XsA8LGOi;
         "paper-1.21.10" = _XsA8LGOi;
@@ -186,6 +192,8 @@ let
         "paper-1.21.4" = _B0zH5Hgh;
         "paper-26.2" = _pPFH50wN;
         "paper-26.3" = _pPFH50wN;
+        "paper-26.4.1" = _ZbC5m5Dh;
+        "paper-26.4" = _ZbC5m5Dh;
         "folia-1.21.8" = _XsA8LGOi;
         "folia-1.21.9" = _XsA8LGOi;
         "folia-1.21.10" = _XsA8LGOi;
@@ -196,6 +204,8 @@ let
         "folia-1.21.4" = _B0zH5Hgh;
         "folia-26.2" = _pPFH50wN;
         "folia-26.3" = _pPFH50wN;
+        "folia-26.4.1" = _ZbC5m5Dh;
+        "folia-26.4" = _ZbC5m5Dh;
         "pkg-4.0.0" = _s3vuN7p0;
         "pkg-4.0.1" = _OwCZal1L;
         "pkg-4.0.2" = _evdlvXRO;
@@ -225,7 +235,8 @@ let
         "pkg-4.2.3" = _gniMHDN8;
         "pkg-4.2.4" = _MKedFlgc;
         "pkg-4.2.5" = _pPFH50wN;
-        "default" = _pPFH50wN;
+        "pkg-4.2.6" = _ZbC5m5Dh;
+        "default" = _ZbC5m5Dh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "commandpanels";

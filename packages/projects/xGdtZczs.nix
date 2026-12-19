@@ -1401,6 +1401,11 @@ let
             "file" = "polymer-bundled-0.19.0+26.4-rc-1.jar";
             "hash" = "sha512-pHfxQQ1vwAb+fO9bEyayAcQPISlmNpqJe0eT/Ie0g/r4btXPnq58mRpZ/RZKqOnVagck5i9F3tfyyglPu/j9VA==";
         };
+        _OquOpVc8 = {
+            "id" = "OquOpVc8";
+            "file" = "polymer-bundled-0.19.1+26.4.1.jar";
+            "hash" = "sha512-fmH2u3v6jALejSNIXevbGUPFiZ2/8AukccB2pxGHvHDNfK+U6GxNRFOAp6ty9Hfo6w9xX4/s9sD2MMjeEjTbDw==";
+        };
     in {
         "oZvr0rK9" = _oZvr0rK9;
         "FrSH2B1s" = _FrSH2B1s;
@@ -1682,6 +1687,7 @@ let
         "pA7tHJZE" = _pA7tHJZE;
         "frFCXC9H" = _frFCXC9H;
         "k0NmzRfw" = _k0NmzRfw;
+        "OquOpVc8" = _OquOpVc8;
         "fabric-1.18" = _XpDuDx0f;
         "fabric-1.18.1" = _bQxRi3F8;
         "fabric-1.18.2-rc1" = _erEsoJCX;
@@ -1748,6 +1754,8 @@ let
         "fabric-26.3-rc-1" = _QBYrHLvh;
         "fabric-26.3" = _frFCXC9H;
         "fabric-26.4-rc-1" = _k0NmzRfw;
+        "fabric-26.4.1" = _OquOpVc8;
+        "fabric-26.4" = _OquOpVc8;
         "quilt-1.18.2" = _tXOgXoX3;
         "quilt-1.19-pre4" = _hhzAeI1p;
         "quilt-1.19-pre5" = _FI9rJDPa;
@@ -2077,7 +2085,8 @@ let
         "pkg-0.18.7+26.3" = _pA7tHJZE;
         "pkg-0.18.8+26.3" = _frFCXC9H;
         "pkg-0.19.0+26.4-rc-1" = _k0NmzRfw;
-        "default" = _k0NmzRfw;
+        "pkg-0.19.1+26.4.1" = _OquOpVc8;
+        "default" = _OquOpVc8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polymer";

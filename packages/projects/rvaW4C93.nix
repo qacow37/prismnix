@@ -761,6 +761,41 @@ let
             "file" = "neovitae-26.3-1.1.56.jar";
             "hash" = "sha512-XL/x7HjP3vbXKW9NW9BCVGITeFjt62APcVo4eXbiTfPTTGLEpmKjl4XqIu/doKqfi+qMhTRPnaGa1u8Z9Vh6NQ==";
         };
+        _uq5tvZRh = {
+            "id" = "uq5tvZRh";
+            "file" = "neovitae-26.1.2-1.1.57.jar";
+            "hash" = "sha512-XoArgNk67qnZSUU0J6ZG/hQpkyhj5ofBrF0f98+EE51PrvP6f5PAYRTOXB9P9yFzXb4DfhyifUrfDbR5Q60ljw==";
+        };
+        _of39KgBn = {
+            "id" = "of39KgBn";
+            "file" = "neovitae-1.21.1-1.1.57.jar";
+            "hash" = "sha512-wyfiGCbG3DCGpOzmyBZ3RNMjKMrSSivHTh+MQzpHggU4B3CXD7USqLxkOihTPBK8A2x9pI8Nk02qno52mo3LFg==";
+        };
+        _vwL0uble = {
+            "id" = "vwL0uble";
+            "file" = "neovitae-26.3-1.1.57.jar";
+            "hash" = "sha512-P+dbt+ZiqSXplWumX2Bw+h0mKebw9D51qRznKLzJz8EN8KunXCi6Y8i0aOVwVONK4eHf1hJKYW4rOSKB8FZcJA==";
+        };
+        _iAAiSpNh = {
+            "id" = "iAAiSpNh";
+            "file" = "neovitae-1.21.1-1.1.58.jar";
+            "hash" = "sha512-F+RJqThoXrebmg2nyIogWD/MQEO/f1Wv1OKLjis78+59t6VI1yxXI8IbPQXeeiuLAtHy7v284tUSDwg/+VLmxA==";
+        };
+        _vpGCQXvv = {
+            "id" = "vpGCQXvv";
+            "file" = "neovitae-1.21.1-1.1.59.jar";
+            "hash" = "sha512-1aZ/A1Ihhbt0qvmMwZ/1Jnf6D5DAq+ExC1HUY99I+/l4wkCkczNi1pl+PUP57nIr0AiaILmhSWy+QLsyj892VQ==";
+        };
+        _hoEhYPu1 = {
+            "id" = "hoEhYPu1";
+            "file" = "neovitae-26.1.2-1.1.59.jar";
+            "hash" = "sha512-MkWBiu7LoRpSTQfyNJfGB2IHs3/X+uJlhdhKlJn4VcJbwcZlkiFxUUEqCBfAywn6AkIT0vZmxQ1WWTxcgF2rkA==";
+        };
+        _AOHKGFBH = {
+            "id" = "AOHKGFBH";
+            "file" = "neovitae-26.3-1.1.59.jar";
+            "hash" = "sha512-tlXdSJk3h7TIvvyXR0ZQFlSaNvaKEpPZp1AYC+HTQF0i5qdAgGtdzk9RNY7nl5seJ0/lQEChVIDo5EoqbyBR/g==";
+        };
     in {
         "BiznzMYW" = _BiznzMYW;
         "LnPRMiPL" = _LnPRMiPL;
@@ -914,9 +949,16 @@ let
         "ckeiAoVH" = _ckeiAoVH;
         "BbmpgYXw" = _BbmpgYXw;
         "cUeJqxDV" = _cUeJqxDV;
-        "neoforge-1.21.1" = _BbmpgYXw;
-        "neoforge-26.1.2" = _ckeiAoVH;
-        "neoforge-26.3" = _cUeJqxDV;
+        "uq5tvZRh" = _uq5tvZRh;
+        "of39KgBn" = _of39KgBn;
+        "vwL0uble" = _vwL0uble;
+        "iAAiSpNh" = _iAAiSpNh;
+        "vpGCQXvv" = _vpGCQXvv;
+        "hoEhYPu1" = _hoEhYPu1;
+        "AOHKGFBH" = _AOHKGFBH;
+        "neoforge-1.21.1" = _vpGCQXvv;
+        "neoforge-26.1.2" = _hoEhYPu1;
+        "neoforge-26.3" = _AOHKGFBH;
         "pkg-3.4.0-2-beta" = _BiznzMYW;
         "pkg-1.21.1-1.0.0" = _LnPRMiPL;
         "pkg-1.21.1-1.0.1" = _ZB23S51J;
@@ -1063,7 +1105,14 @@ let
         "pkg-26.1.2-1.1.55" = _ckeiAoVH;
         "pkg-1.21.1-1.1.55" = _BbmpgYXw;
         "pkg-26.3-1.1.56" = _cUeJqxDV;
-        "default" = _cUeJqxDV;
+        "pkg-26.1.2-1.1.57" = _uq5tvZRh;
+        "pkg-1.21.1-1.1.57" = _of39KgBn;
+        "pkg-26.3-1.1.57" = _vwL0uble;
+        "pkg-1.21.1-1.1.58" = _iAAiSpNh;
+        "pkg-1.21.1-1.1.59" = _vpGCQXvv;
+        "pkg-26.1.2-1.1.59" = _hoEhYPu1;
+        "pkg-26.3-1.1.59" = _AOHKGFBH;
+        "default" = _AOHKGFBH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neovitae";

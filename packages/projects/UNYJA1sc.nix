@@ -91,6 +91,11 @@ let
             "file" = "NoDarkness-Fabric-26.3.jar";
             "hash" = "sha512-9GAu2KLllhVZbNRw+RJ1+XiHoX/etMPFvGqg6eghu/Bavp0vI1g6tZsVgVdFQHrnFbCZM8TzvgKRnbC+bOSJjQ==";
         };
+        _OApbdsSm = {
+            "id" = "OApbdsSm";
+            "file" = "NoDarkness-Fabric-26.4.1.jar";
+            "hash" = "sha512-X/OK8c6THGTqUJg496kLIljaBp+uttviAa8u5nelpFoXjnS/tPuPYz9W7otQu2Ym1Q2KJRsJ7SfHX6O1bj/cuQ==";
+        };
     in {
         "pTR4jkOr" = _pTR4jkOr;
         "vZzbEhkV" = _vZzbEhkV;
@@ -110,6 +115,7 @@ let
         "Z1ui3xGu" = _Z1ui3xGu;
         "DNkgtrs0" = _DNkgtrs0;
         "fseAKshe" = _fseAKshe;
+        "OApbdsSm" = _OApbdsSm;
         "fabric-1.21.8" = _pTR4jkOr;
         "fabric-1.21.7" = _vZzbEhkV;
         "fabric-1.21.6" = _ZjPnWPDt;
@@ -132,6 +138,7 @@ let
         "fabric-26.1.2" = _Z1ui3xGu;
         "fabric-26.2" = _DNkgtrs0;
         "fabric-26.3" = _fseAKshe;
+        "fabric-26.4.1" = _OApbdsSm;
         "forge-1.21.6" = _vZ2bo13O;
         "forge-1.21.7" = _vZ2bo13O;
         "forge-1.21.8" = _vZ2bo13O;
@@ -158,7 +165,8 @@ let
         "pkg-26.1.2_Fabric" = _Z1ui3xGu;
         "pkg-26.2_Fabric" = _DNkgtrs0;
         "pkg-26.3_Fabric" = _fseAKshe;
-        "default" = _fseAKshe;
+        "pkg-26.4.1_Fabric" = _OApbdsSm;
+        "default" = _OApbdsSm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-darkness";

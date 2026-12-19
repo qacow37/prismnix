@@ -136,6 +136,11 @@ let
             "file" = "command-crafter-0.8.4+26.4.jar";
             "hash" = "sha512-adNMQgIa/j39NkoFm61hxj2re5eDTNtMdNB7EvzTMURV5axVv1RFDL/c4XBVaD0vIWEmz+qkxh5Gi+ouJey/bw==";
         };
+        _xdpWtg0W = {
+            "id" = "xdpWtg0W";
+            "file" = "command-crafter-0.8.5+26.4.jar";
+            "hash" = "sha512-ilfuW2fD559UFNrbalFx1WGYFNkNgRoeIdxNPpnVfWMs2QxqLwmHE1YKY/F0uXnNwjMhmY7yJmD7fh3mwWNQBw==";
+        };
     in {
         "YjlaTcvC" = _YjlaTcvC;
         "ipxFVsgc" = _ipxFVsgc;
@@ -164,6 +169,7 @@ let
         "ymaeAbuS" = _ymaeAbuS;
         "K5Gq7AAQ" = _K5Gq7AAQ;
         "AYgWq3Wb" = _AYgWq3Wb;
+        "xdpWtg0W" = _xdpWtg0W;
         "fabric-1.21.1" = _YjlaTcvC;
         "fabric-1.21.2" = _ipxFVsgc;
         "fabric-1.21.3" = _ipxFVsgc;
@@ -180,7 +186,8 @@ let
         "fabric-26.1.2" = _rlMtHjIF;
         "fabric-26.2" = _XXJ28DIR;
         "fabric-26.3" = _K5Gq7AAQ;
-        "fabric-26.4" = _AYgWq3Wb;
+        "fabric-26.4" = _xdpWtg0W;
+        "fabric-26.4.1" = _xdpWtg0W;
         "pkg-1.21.1-0.1.0" = _YjlaTcvC;
         "pkg-0.1.1" = _ipxFVsgc;
         "pkg-1.21.4-0.1.1" = _fMPvTfPj;
@@ -208,7 +215,8 @@ let
         "pkg-0.8.2+26.3" = _ymaeAbuS;
         "pkg-0.8.3+26.3" = _K5Gq7AAQ;
         "pkg-0.8.4+26.4" = _AYgWq3Wb;
-        "default" = _AYgWq3Wb;
+        "pkg-0.8.5+26.4" = _xdpWtg0W;
+        "default" = _xdpWtg0W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "commandcrafter";

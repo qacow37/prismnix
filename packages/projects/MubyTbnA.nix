@@ -186,6 +186,26 @@ let
             "file" = "FreedomChat-Paper-1.7.10.jar";
             "hash" = "sha512-VTKAj6TgipFWgy1URiQ1t/8FjQFZoU8XG78YmbFv+zXHTpjKnnyn/sQ9TntG+awYozhlM7jQsWy8FvsEipxH5A==";
         };
+        _xwdnCsj8 = {
+            "id" = "xwdnCsj8";
+            "file" = "FreedomChat-Fabric-1.7.11.jar";
+            "hash" = "sha512-xemBBc8B9PIMBCK7BqgEw/obWkYCRZHMFIv/90O4w1eM5Va3p+NI2UB4KPQ0btII1lHcHEq5nZ4jKZJMVEv6zA==";
+        };
+        _f3ECPGIy = {
+            "id" = "f3ECPGIy";
+            "file" = "FreedomChat-Paper-1.7.11.jar";
+            "hash" = "sha512-Ecukng7IP4uu7KB4Tj4CbqDEk7coLJUpmF6FrfyD9+dhPAR/ry0DupaZWDzVPObuUsJpYLJ5+dPZ8c+1bIyKnA==";
+        };
+        _qIKiHivt = {
+            "id" = "qIKiHivt";
+            "file" = "FreedomChat-Fabric-1.7.12.jar";
+            "hash" = "sha512-miKcrzYBRl5HA2/dH/sD/wkr+Bz3DTIN6SIvPte+Prv3zevSuAJ40PJ1568mUUNt5PS5om/qNTFkPqBWY1nwow==";
+        };
+        _aZLwxxrt = {
+            "id" = "aZLwxxrt";
+            "file" = "FreedomChat-Paper-1.7.12.jar";
+            "hash" = "sha512-ikR5PVCOPFxCEKYhNXtUdLq8R6oZ3LeHLV9B1KjMmfPXqSYTkhhR6ifBZUHxygwr86hwFnAa2XBcQ7Fkz9Pxmw==";
+        };
     in {
         "RDmHucSV" = _RDmHucSV;
         "JABDSiKs" = _JABDSiKs;
@@ -224,6 +244,10 @@ let
         "Pqu2VLTB" = _Pqu2VLTB;
         "EK8liTKu" = _EK8liTKu;
         "EizopLcV" = _EizopLcV;
+        "xwdnCsj8" = _xwdnCsj8;
+        "f3ECPGIy" = _f3ECPGIy;
+        "qIKiHivt" = _qIKiHivt;
+        "aZLwxxrt" = _aZLwxxrt;
         "bukkit-1.19.1" = _mmbAVHjw;
         "bukkit-1.19.2" = _mmbAVHjw;
         "bukkit-1.19.3" = _vJDS5g3Y;
@@ -251,6 +275,8 @@ let
         "paper-26.1.2" = _Z5DpEe3q;
         "paper-26.2" = _Pqu2VLTB;
         "paper-26.3" = _EizopLcV;
+        "paper-26.4" = _f3ECPGIy;
+        "paper-26.4.1" = _aZLwxxrt;
         "spigot-1.19.1" = _mmbAVHjw;
         "spigot-1.19.2" = _mmbAVHjw;
         "spigot-1.19.3" = _vJDS5g3Y;
@@ -275,6 +301,8 @@ let
         "folia-26.1.2" = _Z5DpEe3q;
         "folia-26.2" = _Pqu2VLTB;
         "folia-26.3" = _EizopLcV;
+        "folia-26.4" = _f3ECPGIy;
+        "folia-26.4.1" = _aZLwxxrt;
         "fabric-1.20.6" = _CNwh4el8;
         "fabric-1.21" = _o6KnfyQg;
         "fabric-1.21.3" = _GzTwUtAN;
@@ -291,6 +319,8 @@ let
         "fabric-26.1.2" = _YWnnUxCi;
         "fabric-26.2" = _QcN3Oyi6;
         "fabric-26.3" = _EK8liTKu;
+        "fabric-26.4" = _xwdnCsj8;
+        "fabric-26.4.1" = _qIKiHivt;
         "pkg-1.1.0" = _RDmHucSV;
         "pkg-1.2.0" = _JABDSiKs;
         "pkg-1.2.1" = _mmbAVHjw;
@@ -315,7 +345,9 @@ let
         "pkg-1.7.8" = _Z5DpEe3q;
         "pkg-1.7.9" = _Pqu2VLTB;
         "pkg-1.7.10" = _EizopLcV;
-        "default" = _EizopLcV;
+        "pkg-1.7.11" = _f3ECPGIy;
+        "pkg-1.7.12" = _aZLwxxrt;
+        "default" = _aZLwxxrt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "freedomchat";

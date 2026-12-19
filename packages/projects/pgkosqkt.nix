@@ -51,6 +51,11 @@ let
             "file" = "everchristmas-V1.4.jar";
             "hash" = "sha512-qXMgZ67m5VXbc4vpjqLd+qC7NIb8jXMLMuU9P+x2PUBg9g1grJh5TYI85cTTqIVaVxEVt14a0PqI4UZNOQI7PQ==";
         };
+        _hag9T7fA = {
+            "id" = "hag9T7fA";
+            "file" = "everchristmas-V1.4.jar";
+            "hash" = "sha512-MiGXEInRrJAYCFSRUN3RmjhSw2wwfiMv57Rx9JJiNgVeAmXG8XIq+qMLmAetP0AV66Qv36deVoKlaked5X6i2A==";
+        };
     in {
         "1S1xg5vo" = _1S1xg5vo;
         "oINlIj9u" = _oINlIj9u;
@@ -62,6 +67,7 @@ let
         "n9jB3iHP" = _n9jB3iHP;
         "lRS3TIVO" = _lRS3TIVO;
         "J9oudDxs" = _J9oudDxs;
+        "hag9T7fA" = _hag9T7fA;
         "datapack-1.21.9" = _QaZw0tL9;
         "datapack-1.21.10" = _QaZw0tL9;
         "datapack-25w41a" = _QaZw0tL9;
@@ -96,7 +102,7 @@ let
         "fabric-26.1.1" = _Qp1R7GMa;
         "fabric-26.1.2" = _Qp1R7GMa;
         "fabric-26.2" = _Qp1R7GMa;
-        "fabric-26.4" = _J9oudDxs;
+        "fabric-26.4" = _hag9T7fA;
         "fabric-26.3" = _n9jB3iHP;
         "forge-1.21.9" = _Qp1R7GMa;
         "forge-1.21.10" = _Qp1R7GMa;
@@ -114,7 +120,7 @@ let
         "forge-26.1.1" = _Qp1R7GMa;
         "forge-26.1.2" = _Qp1R7GMa;
         "forge-26.2" = _Qp1R7GMa;
-        "forge-26.4" = _J9oudDxs;
+        "forge-26.4" = _hag9T7fA;
         "forge-26.3" = _n9jB3iHP;
         "neoforge-1.21.9" = _Qp1R7GMa;
         "neoforge-1.21.10" = _Qp1R7GMa;
@@ -132,7 +138,7 @@ let
         "neoforge-26.1.1" = _Qp1R7GMa;
         "neoforge-26.1.2" = _Qp1R7GMa;
         "neoforge-26.2" = _Qp1R7GMa;
-        "neoforge-26.4" = _J9oudDxs;
+        "neoforge-26.4" = _hag9T7fA;
         "neoforge-26.3" = _n9jB3iHP;
         "quilt-1.21.9" = _Qp1R7GMa;
         "quilt-1.21.10" = _Qp1R7GMa;
@@ -150,7 +156,7 @@ let
         "quilt-26.1.1" = _Qp1R7GMa;
         "quilt-26.1.2" = _Qp1R7GMa;
         "quilt-26.2" = _Qp1R7GMa;
-        "quilt-26.4" = _J9oudDxs;
+        "quilt-26.4" = _hag9T7fA;
         "quilt-26.3" = _n9jB3iHP;
         "pkg-V1.0" = _1S1xg5vo;
         "pkg-V1.0+mod" = _oINlIj9u;
@@ -162,7 +168,8 @@ let
         "pkg-V1.3+mod" = _n9jB3iHP;
         "pkg-V1.4" = _lRS3TIVO;
         "pkg-V1.4+mod" = _J9oudDxs;
-        "default" = _J9oudDxs;
+        "pkg-V1.4+bugfix+mod" = _hag9T7fA;
+        "default" = _hag9T7fA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "everchristmas";

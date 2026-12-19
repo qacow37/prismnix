@@ -246,6 +246,11 @@ let
             "file" = "wunderlib-26.4.2.jar";
             "hash" = "sha512-+YjfeFuxsFTEPvJ1flb4MaicDNUdIR3piZhuOdKy5/Xklvq9VG7Yf905VYPVlSISh5LV2sZhGt05DUcpAJlEQg==";
         };
+        _brqJEMpu = {
+            "id" = "brqJEMpu";
+            "file" = "wunderlib-26.4.3.jar";
+            "hash" = "sha512-+Ek9LR8cLmq4PEorMLcqaT3JkNZ1fq9bvp/UkUli5uYX/GVzDQgm+NzfRFr7n6HN54RWrHc921uM29fNOEEn6w==";
+        };
     in {
         "gzkIe0y0" = _gzkIe0y0;
         "5db3GZzg" = _5db3GZzg;
@@ -296,6 +301,7 @@ let
         "TX9uQKoT" = _TX9uQKoT;
         "oCv6eNjw" = _oCv6eNjw;
         "NtCXD3tr" = _NtCXD3tr;
+        "brqJEMpu" = _brqJEMpu;
         "neoforge-1.21" = _irPnAejT;
         "neoforge-1.21.1" = _irPnAejT;
         "neoforge-1.21.11" = _x6h5KWsj;
@@ -313,7 +319,8 @@ let
         "fabric-26.1.2" = _nGC1lHxO;
         "fabric-26.2" = _nT7uFEx7;
         "fabric-26.3" = _TX9uQKoT;
-        "fabric-26.4" = _NtCXD3tr;
+        "fabric-26.4" = _brqJEMpu;
+        "fabric-26.4.1" = _brqJEMpu;
         "quilt-1.21" = _vZ89qSrz;
         "quilt-1.21.1" = _vZ89qSrz;
         "quilt-1.21.11" = _MqrlqvI4;
@@ -322,7 +329,8 @@ let
         "quilt-26.1.2" = _nGC1lHxO;
         "quilt-26.2" = _nT7uFEx7;
         "quilt-26.3" = _TX9uQKoT;
-        "quilt-26.4" = _NtCXD3tr;
+        "quilt-26.4" = _brqJEMpu;
+        "quilt-26.4.1" = _brqJEMpu;
         "pkg-21.0.9" = _gzkIe0y0;
         "pkg-21.0.10" = _5db3GZzg;
         "pkg-21.11.1" = _F8Dk3PU9;
@@ -371,7 +379,8 @@ let
         "pkg-26.3.3-fabric" = _TX9uQKoT;
         "pkg-26.3.3" = _oCv6eNjw;
         "pkg-26.4.2-fabric" = _NtCXD3tr;
-        "default" = _NtCXD3tr;
+        "pkg-26.4.3-fabric" = _brqJEMpu;
+        "default" = _brqJEMpu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wunderlib-neoforge";

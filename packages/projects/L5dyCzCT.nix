@@ -126,6 +126,11 @@ let
             "file" = "Fullbright-Fabric-26.3.jar";
             "hash" = "sha512-yMKvS79apl1XwgZXq8x8vFz7a42D3z4KylXjUeRvBShH9ipPwSNsyaR6tyZ5D4gSLj5uZNpPrrxPZ3P6jvI47g==";
         };
+        _3L1nAIJ9 = {
+            "id" = "3L1nAIJ9";
+            "file" = "Fullbright-Fabric-26.4.1.jar";
+            "hash" = "sha512-y5PngNP6Su/3yqf4jIKGgRMNCh8boFO6bFvtgvKfiU3+mwsGg/j2MKSUbC59QCo2orM1TyJAEspAf3tkbljiXA==";
+        };
     in {
         "BtCu6IpN" = _BtCu6IpN;
         "eQa8Acvf" = _eQa8Acvf;
@@ -152,6 +157,7 @@ let
         "UZ2XTxjy" = _UZ2XTxjy;
         "HlYJP6R0" = _HlYJP6R0;
         "OqY1604l" = _OqY1604l;
+        "3L1nAIJ9" = _3L1nAIJ9;
         "forge-1.20.1" = _BtCu6IpN;
         "forge-1.20.2" = _BtCu6IpN;
         "forge-1.20.3" = _BtCu6IpN;
@@ -195,6 +201,7 @@ let
         "fabric-26.1.2" = _UZ2XTxjy;
         "fabric-26.2" = _HlYJP6R0;
         "fabric-26.3" = _OqY1604l;
+        "fabric-26.4.1" = _3L1nAIJ9;
         "neoforge-1.21" = _uOXEAP0H;
         "neoforge-1.21.1" = _uOXEAP0H;
         "neoforge-1.21.2" = _uOXEAP0H;
@@ -228,7 +235,8 @@ let
         "pkg-26.1.2_Fabric" = _UZ2XTxjy;
         "pkg-26.2_Fabric" = _HlYJP6R0;
         "pkg-26.3_Fabric" = _OqY1604l;
-        "default" = _OqY1604l;
+        "pkg-26.4.1_Fabric" = _3L1nAIJ9;
+        "default" = _3L1nAIJ9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fullbright-forge";

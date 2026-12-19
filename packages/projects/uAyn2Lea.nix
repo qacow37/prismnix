@@ -26,19 +26,26 @@ let
             "file" = "attributeswap-26.4-v1.0.0.jar";
             "hash" = "sha512-oH2Rqm5aJ0eoDk7B9ygat75MN78dNh0FQIALii5Q6rwgjWOQC4yusbA+pcUDly2Y8udPL1/pt+tIddmS2caNuw==";
         };
+        _eOoiVCSF = {
+            "id" = "eOoiVCSF";
+            "file" = "attributeswap-26.4.1-v1.0.0.jar";
+            "hash" = "sha512-lYWUNwfWp52XFvoYAD7y4C/pJaC4Cu+FMN1jxRCgZOBnASslKegsdP+lpynsw2Wn+/5Rn1WbRsfwpPPzNOCrHg==";
+        };
     in {
         "QHpUoPeo" = _QHpUoPeo;
         "6qyl9BSi" = _6qyl9BSi;
         "zoqcH2k4" = _zoqcH2k4;
         "RWScN6YW" = _RWScN6YW;
         "IoF1Y3WB" = _IoF1Y3WB;
+        "eOoiVCSF" = _eOoiVCSF;
         "fabric-26.2" = _QHpUoPeo;
         "fabric-1.21.6" = _6qyl9BSi;
         "fabric-1.21.11" = _zoqcH2k4;
         "fabric-26.3" = _RWScN6YW;
-        "fabric-26.4" = _IoF1Y3WB;
-        "pkg-1.0.0" = _IoF1Y3WB;
-        "default" = _IoF1Y3WB;
+        "fabric-26.4" = _eOoiVCSF;
+        "fabric-26.4.1" = _eOoiVCSF;
+        "pkg-1.0.0" = _eOoiVCSF;
+        "default" = _eOoiVCSF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autoattributeswap";

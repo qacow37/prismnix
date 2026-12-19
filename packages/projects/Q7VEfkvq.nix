@@ -261,6 +261,16 @@ let
             "file" = "skyrecipes-0.6.3+26.3.jar";
             "hash" = "sha512-mdF0qTjF6XGgyAAv8jjg9aPG/DTzV3beL0QEgwEZSbdikYrVvqUnUmmeJUly2pQ6vO1K9JWkKDQIyVWc7DM5ZA==";
         };
+        _QIy1QLwA = {
+            "id" = "QIy1QLwA";
+            "file" = "skyrecipes-0.7.0+26.3.jar";
+            "hash" = "sha512-5x/wqyryu4cmNPxajogGNuQtxwhvfn9+C4b2hy8oLDpA70OOCvlNNvRQLBRcB+wksjbF/F0W+AltlaYC9vXg2A==";
+        };
+        _wrpjTUiF = {
+            "id" = "wrpjTUiF";
+            "file" = "skyrecipes-0.7.0+26.4.1.jar";
+            "hash" = "sha512-MuUb53tmGJYuzJj9IPWlkUQjPx/MV6brdASDgbi028qs5t4cgC47MP3cbCLBrpshqt1GML64Unnn00q1KR8cEg==";
+        };
     in {
         "WbrS3DNQ" = _WbrS3DNQ;
         "u3W1qY5A" = _u3W1qY5A;
@@ -314,11 +324,15 @@ let
         "PSyjv96Q" = _PSyjv96Q;
         "JQ0AMBt3" = _JQ0AMBt3;
         "NR8V9mIt" = _NR8V9mIt;
+        "QIy1QLwA" = _QIy1QLwA;
+        "wrpjTUiF" = _wrpjTUiF;
         "fabric-26.1" = _3oXGzOkQ;
         "fabric-26.1.1" = _3oXGzOkQ;
         "fabric-26.1.2" = _3oXGzOkQ;
         "fabric-26.2" = _JQ0AMBt3;
-        "fabric-26.3" = _NR8V9mIt;
+        "fabric-26.3" = _QIy1QLwA;
+        "fabric-26.4" = _wrpjTUiF;
+        "fabric-26.4.1" = _wrpjTUiF;
         "pkg-v0.1.0-mc26.1.2" = _WbrS3DNQ;
         "pkg-v0.2.0-mc26.1.2" = _u3W1qY5A;
         "pkg-v0.2.1-mc26.1.2" = _Dphii8pL;
@@ -371,7 +385,9 @@ let
         "pkg-v0.6.2-mc26.3" = _PSyjv96Q;
         "pkg-v0.6.3-mc26.2" = _JQ0AMBt3;
         "pkg-v0.6.3-mc26.3" = _NR8V9mIt;
-        "default" = _NR8V9mIt;
+        "pkg-v0.7.0-mc26.3" = _QIy1QLwA;
+        "pkg-v0.7.0-mc26.4.1" = _wrpjTUiF;
+        "default" = _wrpjTUiF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhanced-skyrecipes";

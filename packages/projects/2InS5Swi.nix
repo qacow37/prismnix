@@ -751,6 +751,26 @@ let
             "file" = "naraka-neoforge-26.4-1.1.6_1.jar";
             "hash" = "sha512-H0qLjuiv+CYtsmcgqPgZ0jKPGR1ejsEvNHD92Hcb1ZMCSWq8YRUkk/WDufFyyD2Mv5A5iTtcvB922883CIzkaw==";
         };
+        _He9w3Icz = {
+            "id" = "He9w3Icz";
+            "file" = "naraka-fabric-26.4-1.1.7.jar";
+            "hash" = "sha512-DSwDMvkxhnEEc1kE3BkxoY+GE5WC/xi7ME0UxysWM5Qcpy7Z4k7NJoCvDo/4tP1OQHzd13keAv8ABAwi51w2lw==";
+        };
+        _c4jp0b7F = {
+            "id" = "c4jp0b7F";
+            "file" = "naraka-neoforge-26.4-1.1.7.jar";
+            "hash" = "sha512-trC3WJ23+TC+qEo/A73NpOoSAHexWDVRKD974+YdVelY+LcZqs4NYj8q/6pdddn9CUovYrUZNw96OkcdwTE/+Q==";
+        };
+        _aztsFH2q = {
+            "id" = "aztsFH2q";
+            "file" = "naraka-neoforge-1.21.1-1.1.7.jar";
+            "hash" = "sha512-DAOHF7RzhStuyflVyjO2t4e1DYPFzktrl/sA9oA55MRCSYfP/P7uX8fXufZyJglp1z2vLstXvLIc1Lam9iocYQ==";
+        };
+        _TJRT9Etn = {
+            "id" = "TJRT9Etn";
+            "file" = "naraka-fabric-1.21.1-1.1.7.jar";
+            "hash" = "sha512-BcrrrD5tIvun03/juOm+iTiRe9azY++d0kdrttWu3e4ho1odnY+bOy6y90P88sanqVbIhHynB3lsiGFuOUwqqA==";
+        };
     in {
         "lzGNmAyp" = _lzGNmAyp;
         "HcOAzYFB" = _HcOAzYFB;
@@ -902,27 +922,31 @@ let
         "v4N7r19c" = _v4N7r19c;
         "M4dlQ5dI" = _M4dlQ5dI;
         "ROdJ8w8J" = _ROdJ8w8J;
+        "He9w3Icz" = _He9w3Icz;
+        "c4jp0b7F" = _c4jp0b7F;
+        "aztsFH2q" = _aztsFH2q;
+        "TJRT9Etn" = _TJRT9Etn;
         "neoforge-1.21.5" = _rvEUY8LW;
         "neoforge-1.21.9" = _VZJOLAx2;
         "neoforge-1.21.10" = _P8MTkoAg;
         "neoforge-1.21" = _hVWWLWfY;
-        "neoforge-1.21.1" = _iNYieXF3;
+        "neoforge-1.21.1" = _aztsFH2q;
         "neoforge-1.21.11" = _YNGgfxcR;
         "neoforge-26.2" = _kLgJYKix;
         "neoforge-26.1.2" = _eAX0mqwj;
         "neoforge-26.3" = _HVaiF9LJ;
-        "neoforge-26.4" = _ROdJ8w8J;
+        "neoforge-26.4" = _c4jp0b7F;
         "fabric-1.21.5" = _i9m6RL2s;
         "fabric-1.21.9" = _p7k1YSKF;
         "fabric-1.21.10" = _pNMPNPJW;
         "fabric-1.21" = _KDW55HTa;
-        "fabric-1.21.1" = _6djCT7GD;
+        "fabric-1.21.1" = _TJRT9Etn;
         "fabric-1.21.11" = _AqD2rbwu;
         "fabric-26.2" = _9mrxUQBT;
         "fabric-1.20.1" = _BcVEUNdc;
         "fabric-26.1.2" = _kwoREFZu;
         "fabric-26.3" = _btG71i5t;
-        "fabric-26.4" = _M4dlQ5dI;
+        "fabric-26.4" = _He9w3Icz;
         "forge-1.20.1" = _UDOSNmIz;
         "pkg-0.1-alpha" = _rvEUY8LW;
         "pkg-a4a3" = _XWdNuErp;
@@ -1016,7 +1040,11 @@ let
         "pkg-neoforge-26.4-1.1.6" = _v4N7r19c;
         "pkg-fabric-26.4-1.1.6_1" = _M4dlQ5dI;
         "pkg-neoforge-26.4-1.1.6_1" = _ROdJ8w8J;
-        "default" = _ROdJ8w8J;
+        "pkg-fabric-26.4-1.1.7" = _He9w3Icz;
+        "pkg-neoforge-26.4-1.1.7" = _c4jp0b7F;
+        "pkg-neoforge-1.21.1-1.1.7" = _aztsFH2q;
+        "pkg-fabric-1.21.1-1.1.7" = _TJRT9Etn;
+        "default" = _TJRT9Etn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "naraka";

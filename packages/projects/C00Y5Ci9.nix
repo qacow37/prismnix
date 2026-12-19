@@ -456,6 +456,11 @@ let
             "file" = "beautifiedchatserver-26.4.0-4.1.jar";
             "hash" = "sha512-rdEF03F3xIaxh5ZQNSjyPr86JqiFGObaeUKnKgS7tzGCYuP6YKNgRvpiwU8Viz++W1dbjomMIWd46tPJPIOF6Q==";
         };
+        _HVnZqQVp = {
+            "id" = "HVnZqQVp";
+            "file" = "beautifiedchatserver-26.4.1-4.1.jar";
+            "hash" = "sha512-S3r25a9IWwAWHiM2EqG69fxfkjs0CxL8PQOu0CW26UuitosadbL4YV4kg/nkbesdj8qOi7XbTLIPJzHXCkNdPQ==";
+        };
     in {
         "r3627QzD" = _r3627QzD;
         "6foJAL1A" = _6foJAL1A;
@@ -548,6 +553,7 @@ let
         "9xFKZHN9" = _9xFKZHN9;
         "GD3DDnaf" = _GD3DDnaf;
         "k3HFSEba" = _k3HFSEba;
+        "HVnZqQVp" = _HVnZqQVp;
         "fabric-1.16.5" = _SRbkjFBL;
         "fabric-1.18.2" = _RxLmAxhn;
         "fabric-1.19.2" = _DkiNatjd;
@@ -578,6 +584,7 @@ let
         "fabric-26.2" = _il9tzjvP;
         "fabric-26.3" = _GD3DDnaf;
         "fabric-26.4" = _k3HFSEba;
+        "fabric-26.4.1" = _HVnZqQVp;
         "forge-1.16.5" = _GWvYUbfj;
         "forge-1.18.2" = _RxLmAxhn;
         "forge-1.19.2" = _DkiNatjd;
@@ -606,6 +613,7 @@ let
         "forge-26.2" = _il9tzjvP;
         "forge-26.3" = _GD3DDnaf;
         "forge-26.4" = _k3HFSEba;
+        "forge-26.4.1" = _HVnZqQVp;
         "quilt-1.18.2" = _RxLmAxhn;
         "quilt-1.19.2" = _DkiNatjd;
         "quilt-1.19.3" = _1zRYvejz;
@@ -635,6 +643,7 @@ let
         "quilt-26.2" = _il9tzjvP;
         "quilt-26.3" = _GD3DDnaf;
         "quilt-26.4" = _k3HFSEba;
+        "quilt-26.4.1" = _HVnZqQVp;
         "neoforge-1.20.2" = _Er3S1lAY;
         "neoforge-1.20.1" = _Y31qBwv8;
         "neoforge-1.20.3" = _XS3djf7C;
@@ -659,6 +668,7 @@ let
         "neoforge-26.2" = _il9tzjvP;
         "neoforge-26.3" = _GD3DDnaf;
         "neoforge-26.4" = _k3HFSEba;
+        "neoforge-26.4.1" = _HVnZqQVp;
         "pkg-1.16.5-1.4-fabric" = _r3627QzD;
         "pkg-1.18.2-1.4-fabric" = _6foJAL1A;
         "pkg-1.16.5-1.0-forge" = _iugaKIG2;
@@ -750,7 +760,8 @@ let
         "pkg-26.1.2-4.1-fabric+forge+neo" = _9xFKZHN9;
         "pkg-26.3.0-4.1-fabric+forge+neo" = _GD3DDnaf;
         "pkg-26.4.0-4.1-fabric+forge+neo" = _k3HFSEba;
-        "default" = _k3HFSEba;
+        "pkg-26.4.1-4.1-fabric+forge+neo" = _HVnZqQVp;
+        "default" = _HVnZqQVp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "beautified-chat-server";

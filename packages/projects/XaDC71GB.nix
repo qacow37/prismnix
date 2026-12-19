@@ -2026,6 +2026,11 @@ let
             "file" = "lithostitched-2.0.8-fabric-26.4.jar";
             "hash" = "sha512-WZtLJcJwQlilt77Bv9ejDbmWlYYIbQJ/uF7aSP58CalZtQ0gYrTykK55IfBFb+j8Vhc5FWE/6Wgt5jad8x3B1w==";
         };
+        _SC8T9KPL = {
+            "id" = "SC8T9KPL";
+            "file" = "lithostitched-2.0.8-neoforge-26.4.jar";
+            "hash" = "sha512-p/gHEqHveerm++pEMAk01wKTM3fUu2sHj1kq4Lgl2ZbfJWQGhPZ6bouboELONBQBeCfY53xbdzo41gIOJxaLpw==";
+        };
     in {
         "8fRJMUtj" = _8fRJMUtj;
         "2GhadkWw" = _2GhadkWw;
@@ -2432,6 +2437,7 @@ let
         "Cuk0SODU" = _Cuk0SODU;
         "AEbkEkQG" = _AEbkEkQG;
         "aoNPsgHK" = _aoNPsgHK;
+        "SC8T9KPL" = _SC8T9KPL;
         "fabric-1.20.1" = _f9bClSa7;
         "fabric-1.20.2" = _6fbZrlp1;
         "fabric-1.20.3" = _lSEqJCDB;
@@ -2491,6 +2497,8 @@ let
         "neoforge-26.1.2" = _pLlJIqyp;
         "neoforge-26.2" = _UPpXQQpg;
         "neoforge-26.3" = _Cuk0SODU;
+        "neoforge-26.4" = _SC8T9KPL;
+        "neoforge-26.4.1" = _SC8T9KPL;
         "pkg-1.20.1-1.0.0" = _2GhadkWw;
         "pkg-1.20.2-1.0.0" = _ffxUpKO9;
         "pkg-1.0.0" = _1d7slIuK;
@@ -2767,7 +2775,8 @@ let
         "pkg-2.0.8-neoforge-26.3" = _Cuk0SODU;
         "pkg-2.0.8+beta1-fabric-26.4" = _AEbkEkQG;
         "pkg-2.0.8-fabric-26.4" = _aoNPsgHK;
-        "default" = _aoNPsgHK;
+        "pkg-2.0.8-neoforge-26.4" = _SC8T9KPL;
+        "default" = _SC8T9KPL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lithostitched";

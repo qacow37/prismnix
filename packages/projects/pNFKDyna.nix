@@ -201,6 +201,16 @@ let
             "file" = "scope-3.2.0+1.21.1-fabric.jar";
             "hash" = "sha512-VG/4FZL6gthQvuey/Qh9ZU+1l2Al3YYFwqhwuv1Jl63Q9ydSEZ9PvAWOnCtyMq7Bh4Pbcle/7pmemJwTZo2SZg==";
         };
+        _FDNdxeG0 = {
+            "id" = "FDNdxeG0";
+            "file" = "scope-3.2.1+26.4.1-fabric.jar";
+            "hash" = "sha512-c5RepGg/kfbEdXojSXBqKW9+/6edOQESh2+Lh35SdQetw+pckotS6uzMA+7wcjZPEviMJAeAr+xRe/iTNcs96A==";
+        };
+        _4bQgL4YQ = {
+            "id" = "4bQgL4YQ";
+            "file" = "scope-3.2.1+26.4.1-neoforge.jar";
+            "hash" = "sha512-WvYGTU7uZwXVQrfMvQLomcVXJ/ehFqSx5helom1a5bIIRib8QchLTpLDyXSyKua92gYrZsTxh+oUWdEeycnsVA==";
+        };
     in {
         "rv9AUoeC" = _rv9AUoeC;
         "fTSxFVkP" = _fTSxFVkP;
@@ -242,6 +252,8 @@ let
         "4U7XR0p7" = _4U7XR0p7;
         "cBZ1T0F5" = _cBZ1T0F5;
         "u6YlLZYw" = _u6YlLZYw;
+        "FDNdxeG0" = _FDNdxeG0;
+        "4bQgL4YQ" = _4bQgL4YQ;
         "fabric-1.19.2" = _LYuW6vK3;
         "fabric-1.19.3" = _brwt6EKD;
         "fabric-1.19.4" = _cgPTJT9M;
@@ -261,6 +273,7 @@ let
         "fabric-26.4-snapshot-10" = _ygWBfgSP;
         "fabric-26.1.1" = _B8RdlZKN;
         "fabric-26.1" = _B8RdlZKN;
+        "fabric-26.4.1" = _FDNdxeG0;
         "quilt-1.19.2" = _LYuW6vK3;
         "quilt-1.19.3" = _brwt6EKD;
         "quilt-1.19.4" = _cgPTJT9M;
@@ -277,6 +290,7 @@ let
         "neoforge-26.1" = _7t6SGyhE;
         "neoforge-1.21.1" = _cBZ1T0F5;
         "neoforge-1.21" = _cBZ1T0F5;
+        "neoforge-26.4.1" = _4bQgL4YQ;
         "pkg-1.0.0" = _rv9AUoeC;
         "pkg-1.1.0" = _fTSxFVkP;
         "pkg-1.1.1" = _gfh4D3qd;
@@ -315,7 +329,9 @@ let
         "pkg-3.2.0+1.21.11-fabric" = _4U7XR0p7;
         "pkg-3.2.0+1.21.1-neoforge" = _cBZ1T0F5;
         "pkg-3.2.0+1.21.1-fabric" = _u6YlLZYw;
-        "default" = _u6YlLZYw;
+        "pkg-3.2.1+26.4.1-fabric" = _FDNdxeG0;
+        "pkg-3.2.1+26.4.1-neoforge" = _4bQgL4YQ;
+        "default" = _4bQgL4YQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scope";

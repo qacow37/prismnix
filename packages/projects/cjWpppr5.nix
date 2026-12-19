@@ -301,6 +301,11 @@ let
             "file" = "wynnextras-0.20.1.jar";
             "hash" = "sha512-OYfy//QDfltarOzP1CA+FTOrkt5fsXFlRJC2itLCu1YcU1U1cZw4zh/7go+2chSrmX8PSmD2qAo8TFt3eobb5Q==";
         };
+        _cG87bKPX = {
+            "id" = "cG87bKPX";
+            "file" = "wynnextras-0.20.1-26.4-pre1.jar";
+            "hash" = "sha512-26sSi5HT/nGbHZlnYPYkcvQzKf3dnvdMLr6qmNQQErCj4pcw2PxTrpMYrdpre0XrG96pqDz6ph2QA1ocZOHxpA==";
+        };
     in {
         "p2xW6Me9" = _p2xW6Me9;
         "tpXx7SMM" = _tpXx7SMM;
@@ -362,8 +367,11 @@ let
         "VW3Djszz" = _VW3Djszz;
         "gziJPQ0y" = _gziJPQ0y;
         "kVherg6E" = _kVherg6E;
+        "cG87bKPX" = _cG87bKPX;
         "fabric-1.21.4" = _cWvzK35G;
         "fabric-1.21.11" = _kVherg6E;
+        "fabric-26.4.1" = _cG87bKPX;
+        "fabric-26.4" = _cG87bKPX;
         "pkg-0.0.1-Beta1" = _p2xW6Me9;
         "pkg-0.0.1-Beta1-HOTFIX2" = _tpXx7SMM;
         "pkg-0.0.1-Beta1-HOTFIX6" = _wKhV9qDL;
@@ -424,7 +432,8 @@ let
         "pkg-0.19.0" = _VW3Djszz;
         "pkg-0.20.0" = _gziJPQ0y;
         "pkg-0.20.1" = _kVherg6E;
-        "default" = _kVherg6E;
+        "pkg-0.20.1-26.4-pre1" = _cG87bKPX;
+        "default" = _cG87bKPX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynnextras";

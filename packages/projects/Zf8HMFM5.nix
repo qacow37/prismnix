@@ -141,6 +141,16 @@ let
             "file" = "satisfying_buttons-2.0.0+26.4-fabric.jar";
             "hash" = "sha512-jpeVBfp0GaLHPc9D+7LNI+JuIEIToNpeTQd5ZDlGIF2ee81GJZJE31lvlH50RFFmpSoDUh/REoWJ5x7LYXxTEA==";
         };
+        _oz4YPemo = {
+            "id" = "oz4YPemo";
+            "file" = "satisfying_buttons-2.0.1+26.4.1-neoforge.jar";
+            "hash" = "sha512-97BsCwIEHmQpWIG4/ju4edliYqizPP3xcQCt3f4FWQo/5imdYDunjW7pGfmTr3V0XWqiiXsi0pyYKEwCoodBzA==";
+        };
+        _bdicFkSs = {
+            "id" = "bdicFkSs";
+            "file" = "satisfying_buttons-2.0.1+26.4.1-fabric.jar";
+            "hash" = "sha512-c561zTf12aFC3PmUCKYhhEHSolcW3cA1orwCOst+jIcI0L3inFtu8Zv13g2u7G5QIpfSzgBfIb3HAy8uIP0q3Q==";
+        };
     in {
         "ZN4A2Qc5" = _ZN4A2Qc5;
         "Z8H2I2bG" = _Z8H2I2bG;
@@ -170,6 +180,8 @@ let
         "OHsRo4tR" = _OHsRo4tR;
         "tjo7d4JW" = _tjo7d4JW;
         "yIZJEQhS" = _yIZJEQhS;
+        "oz4YPemo" = _oz4YPemo;
+        "bdicFkSs" = _bdicFkSs;
         "fabric-1.19.2" = _ZN4A2Qc5;
         "fabric-1.18.2" = _zcRx0C7W;
         "fabric-1.20.1" = _JMy4MG0C;
@@ -177,6 +189,7 @@ let
         "fabric-1.20" = _QscaKxur;
         "fabric-26.1.2" = _OHsRo4tR;
         "fabric-26.4" = _yIZJEQhS;
+        "fabric-26.4.1" = _bdicFkSs;
         "forge-1.19.2" = _Z8H2I2bG;
         "forge-1.18.2" = _WYhhoJXQ;
         "forge-1.20.1" = _kjXQRprU;
@@ -184,6 +197,7 @@ let
         "neoforge-1.21.1" = _O49ffNlV;
         "neoforge-26.1.2" = _dEaeuAtW;
         "neoforge-26.4" = _tjo7d4JW;
+        "neoforge-26.4.1" = _oz4YPemo;
         "pkg-1.0.0-fabric-mc1.19.2" = _ZN4A2Qc5;
         "pkg-1.0.0-forge-mc1.19.2" = _Z8H2I2bG;
         "pkg-1.0.0-fabric-mc1.18.2" = _zcRx0C7W;
@@ -202,7 +216,9 @@ let
         "pkg-2.0.0+26.1.2-fabric" = _OHsRo4tR;
         "pkg-2.0.0+26.4-neoforge" = _tjo7d4JW;
         "pkg-2.0.0+26.4-fabric" = _yIZJEQhS;
-        "default" = _yIZJEQhS;
+        "pkg-2.0.1+26.4.1-neoforge" = _oz4YPemo;
+        "pkg-2.0.1+26.4.1-fabric" = _bdicFkSs;
+        "default" = _bdicFkSs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "satisfying-buttons";

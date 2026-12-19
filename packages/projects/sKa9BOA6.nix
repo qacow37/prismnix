@@ -276,6 +276,31 @@ let
             "file" = "CauldronConcretePowder_quilt_mod.jar";
             "hash" = "sha512-k/Nf6JoQmi3mBgcDIswK/sjyRISkxGGCMB0qRTm/syXwiLusTqiy9K0/JWgTloDPMZnVVtwLl+iT6rEHc6ud1w==";
         };
+        _28mv9CSz = {
+            "id" = "28mv9CSz";
+            "file" = "CauldronConcretePowder_datapack.zip";
+            "hash" = "sha512-hVyHsZ0BCJ3xrMlnWZNDxyULQf36vuZE/MY02LQ6t55YyHuIGCKwP/DI1jiIoeTgCx/GXsb4LwakS2IsKCbvIw==";
+        };
+        _nTuV8q41 = {
+            "id" = "nTuV8q41";
+            "file" = "CauldronConcretePowder_fabric_mod.jar";
+            "hash" = "sha512-4wwdmLopSoYFGEnL6lf9uWW4WkoDjR6nDx2M8cn92uisSUDaP1CvQ5/fgQ9csdL9hg4sGLEh6XnpgTb9PizKBA==";
+        };
+        _SG7KEGHA = {
+            "id" = "SG7KEGHA";
+            "file" = "CauldronConcretePowder_forge_mod.jar";
+            "hash" = "sha512-idNoESxShB0qzxoTqdNY40NXsc7g5MVC7jPvpAvyjPLsMvEdZYmZ/nWaNa6ZZ3Ven732SgLq/b1JRFPcbQ3WVQ==";
+        };
+        _2NMcBA9U = {
+            "id" = "2NMcBA9U";
+            "file" = "CauldronConcretePowder_neoforge_mod.jar";
+            "hash" = "sha512-6JhC1OLIzlm3KlV6xaLSjK1ov9HBrG/jCigFyVjzgXXjl7LSWo6oS+XPdfty8O+CRjLO5qjrnQFqq/OzHzcMlQ==";
+        };
+        _BeKHOtgU = {
+            "id" = "BeKHOtgU";
+            "file" = "CauldronConcretePowder_quilt_mod.jar";
+            "hash" = "sha512-64liV/67qt+Wm9ePToUFko9UEUG0ddoDOARogbfnE4qbqrPQO52IdfsBSVQiHus0dllyOnIEkCs8KF5c2KT7WA==";
+        };
     in {
         "txfPRpLE" = _txfPRpLE;
         "eGZKdF01" = _eGZKdF01;
@@ -332,6 +357,11 @@ let
         "Ts3SFffp" = _Ts3SFffp;
         "upqoYIDz" = _upqoYIDz;
         "dbvFRWeQ" = _dbvFRWeQ;
+        "28mv9CSz" = _28mv9CSz;
+        "nTuV8q41" = _nTuV8q41;
+        "SG7KEGHA" = _SG7KEGHA;
+        "2NMcBA9U" = _2NMcBA9U;
+        "BeKHOtgU" = _BeKHOtgU;
         "datapack-1.15" = _QaR8E7NL;
         "datapack-1.15.1" = _QaR8E7NL;
         "datapack-1.15.2" = _QaR8E7NL;
@@ -376,6 +406,8 @@ let
         "datapack-26.1.2" = _ztoPaANv;
         "datapack-26.2" = _ztoPaANv;
         "datapack-26.3" = _BWdpWVKa;
+        "datapack-26.4" = _28mv9CSz;
+        "datapack-26.4.1" = _28mv9CSz;
         "fabric-1.15" = _66W4Jlcx;
         "fabric-1.15.1" = _66W4Jlcx;
         "fabric-1.15.2" = _66W4Jlcx;
@@ -420,6 +452,8 @@ let
         "fabric-26.1.2" = _GFfht8Yt;
         "fabric-26.2" = _GFfht8Yt;
         "fabric-26.3" = _LTn67ddb;
+        "fabric-26.4" = _nTuV8q41;
+        "fabric-26.4.1" = _nTuV8q41;
         "forge-1.15" = _66W4Jlcx;
         "forge-1.15.1" = _66W4Jlcx;
         "forge-1.15.2" = _66W4Jlcx;
@@ -464,6 +498,8 @@ let
         "forge-26.1.2" = _oedGDP1F;
         "forge-26.2" = _oedGDP1F;
         "forge-26.3" = _Ts3SFffp;
+        "forge-26.4" = _SG7KEGHA;
+        "forge-26.4.1" = _SG7KEGHA;
         "quilt-1.15" = _66W4Jlcx;
         "quilt-1.15.1" = _66W4Jlcx;
         "quilt-1.15.2" = _66W4Jlcx;
@@ -508,6 +544,8 @@ let
         "quilt-26.1.2" = _1ch1nG5m;
         "quilt-26.2" = _1ch1nG5m;
         "quilt-26.3" = _dbvFRWeQ;
+        "quilt-26.4" = _BeKHOtgU;
+        "quilt-26.4.1" = _BeKHOtgU;
         "neoforge-1.21.2" = _M9Uz1A5j;
         "neoforge-1.21.3" = _M9Uz1A5j;
         "neoforge-1.21.4" = _M9Uz1A5j;
@@ -525,6 +563,8 @@ let
         "neoforge-26.1.2" = _hvK90eSi;
         "neoforge-26.2" = _hvK90eSi;
         "neoforge-26.3" = _upqoYIDz;
+        "neoforge-26.4" = _2NMcBA9U;
+        "neoforge-26.4.1" = _2NMcBA9U;
         "pkg-1.0.0" = _txfPRpLE;
         "pkg-1.0.0+mod" = _eGZKdF01;
         "pkg-1.0.0b" = _QaR8E7NL;
@@ -579,7 +619,12 @@ let
         "pkg-1.6.0+forge" = _Ts3SFffp;
         "pkg-1.6.0+neoforge" = _upqoYIDz;
         "pkg-1.6.0+quilt" = _dbvFRWeQ;
-        "default" = _dbvFRWeQ;
+        "pkg-1.6.1" = _28mv9CSz;
+        "pkg-1.6.1+fabric" = _nTuV8q41;
+        "pkg-1.6.1+forge" = _SG7KEGHA;
+        "pkg-1.6.1+neoforge" = _2NMcBA9U;
+        "pkg-1.6.1+quilt" = _BeKHOtgU;
+        "default" = _BeKHOtgU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cauldron-concrete-powder";

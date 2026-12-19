@@ -1256,6 +1256,11 @@ let
             "file" = "bagus_lib-26.4-29.4.0.jar";
             "hash" = "sha512-b8YaqUSbS6QhlcG91zqxg+0bYfQRLNKdbMsXlD7AjlPCG+MWUc3MD7ut6zcaxbk0if8zQGhYTScFkmkT7jsaxw==";
         };
+        _UEVDVx5g = {
+            "id" = "UEVDVx5g";
+            "file" = "bagus_lib-26.4.1-30.0.0.jar";
+            "hash" = "sha512-FBD5F9qBue3jfsyiLMcMAKoX7nfZrHsHlcRgRgbO1fh0dU0FaqMMvfBwKenUri8I8XQBX2JfF9nLCu13790nxQ==";
+        };
     in {
         "Hh01XuYV" = _Hh01XuYV;
         "b3CS9pTW" = _b3CS9pTW;
@@ -1508,6 +1513,7 @@ let
         "7vnprUww" = _7vnprUww;
         "9CtybIri" = _9CtybIri;
         "k7Obv8Ft" = _k7Obv8Ft;
+        "UEVDVx5g" = _UEVDVx5g;
         "forge-1.19.4" = _hLY9G3tt;
         "forge-1.20" = _9e0xLP7V;
         "forge-1.20.1" = _EutpppUn;
@@ -1547,6 +1553,7 @@ let
         "neoforge-26.2" = _i2gAtgcj;
         "neoforge-26.3" = _POMCx9Wb;
         "neoforge-26.4" = _k7Obv8Ft;
+        "neoforge-26.4.1" = _UEVDVx5g;
         "pkg-1.19.4-1.3.0" = _Hh01XuYV;
         "pkg-1.19.4-1.4.0" = _b3CS9pTW;
         "pkg-1.19.4-1.4.1" = _hLY9G3tt;
@@ -1797,7 +1804,8 @@ let
         "pkg-26.4-29.2.0" = _7vnprUww;
         "pkg-26.4-29.3.0" = _9CtybIri;
         "pkg-26.4-29.4.0" = _k7Obv8Ft;
-        "default" = _k7Obv8Ft;
+        "pkg-26.4.1-30.0.0" = _UEVDVx5g;
+        "default" = _UEVDVx5g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bagus-lib";

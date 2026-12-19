@@ -451,6 +451,21 @@ let
             "file" = "nuclearscience-1.21.4-0.10.0.jar";
             "hash" = "sha512-8HTLt6gSVX/3QN55j6Jwe0VHgBPwWYqSxhsYxbVHpLaoKdpk1FDCcbg4eK2SayEllZ+4Qd+GQgOcl7xduwtqIQ==";
         };
+        _8nPRUbP7 = {
+            "id" = "8nPRUbP7";
+            "file" = "nuclearscience-1.21.5-0.10.0.jar";
+            "hash" = "sha512-ncBOZdxtqI+QajUtZpZteWILnou6axe0yqlsCO6iF4FnwIBWIJzcD6yAzh4JM008TGz31o/sisV/w4ZgSi0xqQ==";
+        };
+        _o1bQgSwB = {
+            "id" = "o1bQgSwB";
+            "file" = "Nuclear-Science-1.21.8-0.10.0.jar";
+            "hash" = "sha512-FB+gxPYKY8dj9imlhZbZOi92fEmqOhSI20oB1xTaqhCqSXmeiwIVIUEM9nCPW4F03nHkasw/WktnQYk2ejSWkg==";
+        };
+        _2yA6AbM6 = {
+            "id" = "2yA6AbM6";
+            "file" = "Nuclear-Science-1.21.11-0.10.0.jar";
+            "hash" = "sha512-0JX7oRpzR3qE4yk8cUefGGEq7jUG+4/la92OS7v5YDZXInRXISOHDq2k+QcJGvvhnG6NGHEFJUB+g255uMjLPQ==";
+        };
     in {
         "cTfbjnVf" = _cTfbjnVf;
         "SZwXx2ZB" = _SZwXx2ZB;
@@ -542,6 +557,9 @@ let
         "WtWBhEGE" = _WtWBhEGE;
         "RsBgCmPp" = _RsBgCmPp;
         "dj9A8rIg" = _dj9A8rIg;
+        "8nPRUbP7" = _8nPRUbP7;
+        "o1bQgSwB" = _o1bQgSwB;
+        "2yA6AbM6" = _2yA6AbM6;
         "forge-1.16.5" = _AEStwqcW;
         "forge-1.17.1" = _SZwXx2ZB;
         "forge-1.18.2" = _tBaYQC0t;
@@ -550,6 +568,9 @@ let
         "neoforge-1.20.1" = _RsBgCmPp;
         "neoforge-1.21.1" = _WtWBhEGE;
         "neoforge-1.21.4" = _dj9A8rIg;
+        "neoforge-1.21.5" = _8nPRUbP7;
+        "neoforge-1.21.8" = _o1bQgSwB;
+        "neoforge-1.21.11" = _2yA6AbM6;
         "pkg-1.16.5-0.4.0-1" = _cTfbjnVf;
         "pkg-1.17.1-0.4.1-1" = _SZwXx2ZB;
         "pkg-1.18.2-0.4.8-11" = _9Yu8DMBZ;
@@ -640,7 +661,10 @@ let
         "pkg-1.21.1-0.10.0" = _WtWBhEGE;
         "pkg-1.20.1-0.10.0" = _RsBgCmPp;
         "pkg-1.21.4-0.10.0" = _dj9A8rIg;
-        "default" = _dj9A8rIg;
+        "pkg-1.21.5-0.10.0" = _8nPRUbP7;
+        "pkg-1.21.8-0.10.0" = _o1bQgSwB;
+        "pkg-1.21.11-0.10.0" = _2yA6AbM6;
+        "default" = _2yA6AbM6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nuclear-science";

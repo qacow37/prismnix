@@ -91,6 +91,11 @@ let
             "file" = "bluemap-banners-3.1.1.jar";
             "hash" = "sha512-zBtl2/8dAFEp16x7zpGtPZiSkdOIa1Xh7ih4lYc+8X1lBkwjpjqKgNP0kTvXF7VXFIfPiHFaqF0Q0i787Tjp/Q==";
         };
+        _4zRDHNqV = {
+            "id" = "4zRDHNqV";
+            "file" = "bluemap-banners-3.1.2.jar";
+            "hash" = "sha512-o0I6HCv2UJc95OuknBzfYOZWPOmADsG4JUJz1G3dRUbRbu9i2zkFreKOMX6kQUmfjOUJ7eDZwKwVVV2IqSxecQ==";
+        };
     in {
         "GPF9oarO" = _GPF9oarO;
         "P1xnb1iW" = _P1xnb1iW;
@@ -110,6 +115,7 @@ let
         "aSPznc8j" = _aSPznc8j;
         "rAfZ6Slg" = _rAfZ6Slg;
         "XDGGZwb7" = _XDGGZwb7;
+        "4zRDHNqV" = _4zRDHNqV;
         "fabric-1.21.1" = _GPF9oarO;
         "fabric-1.21.2" = _P1xnb1iW;
         "fabric-1.21.3" = _p5N1i1Zr;
@@ -127,6 +133,7 @@ let
         "fabric-26.2" = _aSPznc8j;
         "fabric-26.3" = _rAfZ6Slg;
         "fabric-26.4" = _XDGGZwb7;
+        "fabric-26.4.1" = _4zRDHNqV;
         "pkg-v2.0.0" = _GPF9oarO;
         "pkg-v2.0.1" = _P1xnb1iW;
         "pkg-v2.0.2" = _p5N1i1Zr;
@@ -145,7 +152,8 @@ let
         "pkg-v3.0.3" = _aSPznc8j;
         "pkg-v3.1.0" = _rAfZ6Slg;
         "pkg-v3.1.1" = _XDGGZwb7;
-        "default" = _XDGGZwb7;
+        "pkg-v3.1.2" = _4zRDHNqV;
+        "default" = _4zRDHNqV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bluemap-banners";

@@ -341,6 +341,11 @@ let
             "file" = "xtoxray-2026.34.jar";
             "hash" = "sha512-Nau4TXctNEZDQLwGRu1Wz+9OTHAmiyukBboNgipO7/4A7KEKGH3uwPEVsVKKHkBqOvkJxbrTyJQzwgPXsb6cAg==";
         };
+        _3KmlVBMF = {
+            "id" = "3KmlVBMF";
+            "file" = "xtoxray-2026.33.jar";
+            "hash" = "sha512-vtq06q+DkEOp1emWVEuBLLZsHoNKGlhUlzhAq3rMczDltjy+hYojKCh4GUl8awO7ZLp2nifL07v/snXD1/tLKQ==";
+        };
     in {
         "oP5DctBQ" = _oP5DctBQ;
         "bMcrXwai" = _bMcrXwai;
@@ -410,6 +415,7 @@ let
         "cWYTc9U5" = _cWYTc9U5;
         "QPfQ4B5V" = _QPfQ4B5V;
         "4uj8ZFCW" = _4uj8ZFCW;
+        "3KmlVBMF" = _3KmlVBMF;
         "fabric-26.1" = _QPfQ4B5V;
         "fabric-26.1.1" = _QPfQ4B5V;
         "fabric-26.1.2" = _QPfQ4B5V;
@@ -467,7 +473,8 @@ let
         "fabric-26.4-snapshot-4" = _QPfQ4B5V;
         "fabric-26.4-snapshot-7" = _QPfQ4B5V;
         "fabric-26.4-snapshot-6" = _QPfQ4B5V;
-        "fabric-26.4" = _4uj8ZFCW;
+        "fabric-26.4" = _3KmlVBMF;
+        "fabric-26.4.1" = _3KmlVBMF;
         "quilt-26.1.2" = _fjATlUij;
         "neoforge-26.1.2" = _Jq0Q7Dql;
         "neoforge-1.21.11" = _zGOUvwTB;
@@ -531,7 +538,8 @@ let
         "pkg-2026.31" = _cWYTc9U5;
         "pkg-2026.32" = _QPfQ4B5V;
         "pkg-2026.36" = _4uj8ZFCW;
-        "default" = _4uj8ZFCW;
+        "pkg-2026.33" = _3KmlVBMF;
+        "default" = _3KmlVBMF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "x-to-xray";

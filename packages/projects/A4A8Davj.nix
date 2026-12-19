@@ -61,6 +61,11 @@ let
             "file" = "JujutsuCraft-ver51-forge-1.20.1.jar";
             "hash" = "sha512-NUQFLVyKlW9p52rHSvamelgSHrDup/8Gllrda4tUK5jIf+nJyKS1UGvFatbWcrpfKjXm8ieO8cnb+MM/kudH3g==";
         };
+        _GHf9TFl1 = {
+            "id" = "GHf9TFl1";
+            "file" = "JujutsuCraft-ver52-forge-1.20.1.jar";
+            "hash" = "sha512-hnle+I3nlfUOvkNTZ3TUnLtgdRI6Mm9xZTT2UZILBUpsu4+8gr9RzmRNBd/T8Y4ChMqGhIBEhzMINky8F5S8uw==";
+        };
     in {
         "UsfAaPht" = _UsfAaPht;
         "WpUlQrxh" = _WpUlQrxh;
@@ -74,7 +79,8 @@ let
         "d6O9iWMs" = _d6O9iWMs;
         "WRDNzD03" = _WRDNzD03;
         "p0cObOLl" = _p0cObOLl;
-        "forge-1.20.1" = _p0cObOLl;
+        "GHf9TFl1" = _GHf9TFl1;
+        "forge-1.20.1" = _GHf9TFl1;
         "pkg-44.1" = _UsfAaPht;
         "pkg-44.3" = _WpUlQrxh;
         "pkg-45" = _QJDyDAVs;
@@ -87,7 +93,8 @@ let
         "pkg-50" = _d6O9iWMs;
         "pkg-50.1" = _WRDNzD03;
         "pkg-51" = _p0cObOLl;
-        "default" = _p0cObOLl;
+        "pkg-52" = _GHf9TFl1;
+        "default" = _GHf9TFl1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "orca-jujutsu-craft";

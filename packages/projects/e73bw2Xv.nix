@@ -111,6 +111,11 @@ let
             "file" = "blossom-ender-chest-2.0.17+26.3.jar";
             "hash" = "sha512-319tZEW+IIjElhJgVIc4j8wamTVvuPHdx6kOpo7yLGNrYGLe5aybIrwM1IPvpM8WgASBbdb4Nf3YHhFailh3kA==";
         };
+        _dt94cNGi = {
+            "id" = "dt94cNGi";
+            "file" = "blossom-ender-chest-2.1.0+26.4.jar";
+            "hash" = "sha512-3m60McwYevT9TeLHlKdbz8nOixFZs+AnRdDOy1enIxLtoB1JB7SpeByFcxRkTN6UwrlH2E45HTza6nMH76t0pg==";
+        };
     in {
         "z9OLKrC4" = _z9OLKrC4;
         "5f2lkqHR" = _5f2lkqHR;
@@ -134,6 +139,7 @@ let
         "snGDzQhH" = _snGDzQhH;
         "UHlHZuk0" = _UHlHZuk0;
         "opDWK8cn" = _opDWK8cn;
+        "dt94cNGi" = _dt94cNGi;
         "fabric-1.19.3" = _z9OLKrC4;
         "fabric-1.19.4" = _4KdM5vKk;
         "fabric-1.20" = _P3xW6TNS;
@@ -158,6 +164,8 @@ let
         "fabric-26.1.2" = _snGDzQhH;
         "fabric-26.2" = _UHlHZuk0;
         "fabric-26.3" = _opDWK8cn;
+        "fabric-26.4" = _dt94cNGi;
+        "fabric-26.4.1" = _dt94cNGi;
         "quilt-1.19.3" = _z9OLKrC4;
         "quilt-1.19.4" = _4KdM5vKk;
         "quilt-1.20" = _P3xW6TNS;
@@ -182,6 +190,8 @@ let
         "quilt-26.1.2" = _snGDzQhH;
         "quilt-26.2" = _UHlHZuk0;
         "quilt-26.3" = _opDWK8cn;
+        "quilt-26.4" = _dt94cNGi;
+        "quilt-26.4.1" = _dt94cNGi;
         "pkg-2.0.0+1.19.3" = _z9OLKrC4;
         "pkg-2.0.1+1.20" = _5f2lkqHR;
         "pkg-2.0.2+1.20" = _rZ4FnAHM;
@@ -201,7 +211,8 @@ let
         "pkg-2.0.15+26.1" = _snGDzQhH;
         "pkg-2.0.16+26.1" = _UHlHZuk0;
         "pkg-2.0.17+26.3" = _opDWK8cn;
-        "default" = _opDWK8cn;
+        "pkg-2.1.0+26.4" = _dt94cNGi;
+        "default" = _dt94cNGi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blossomenderchest";

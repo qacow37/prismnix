@@ -711,6 +711,11 @@ let
             "file" = "sleep-v4.5.2-paper.jar";
             "hash" = "sha512-TpbzoPX2prXtUNyjN3fMc6rDp8JtfzSWKyA2x3lN91X4AyQEI8uBj/R8JVIo5xdRD/uPzzKxoLmilvUeXluk5Q==";
         };
+        _ydLlaysc = {
+            "id" = "ydLlaysc";
+            "file" = "sleep-v4.5.2-paper.jar";
+            "hash" = "sha512-cQYC7ZNffAj6eTeqwHc/NoCOaP5Qj9FPtbjXgdQd1D60HKzZBGXYAQvaXs61ISbSlcETqmSjYd7ijHGFikilmA==";
+        };
     in {
         "xi1FgoXm" = _xi1FgoXm;
         "tc6sy4jH" = _tc6sy4jH;
@@ -854,6 +859,7 @@ let
         "VLuNTtf8" = _VLuNTtf8;
         "vYxwu1CD" = _vYxwu1CD;
         "GRcU1E2f" = _GRcU1E2f;
+        "ydLlaysc" = _ydLlaysc;
         "datapack-1.20.4" = _IiKEZZJ3;
         "datapack-1.20.5" = _vSIIAq02;
         "datapack-1.20.6" = _vSIIAq02;
@@ -981,24 +987,26 @@ let
         "neoforge-26.2" = _vYxwu1CD;
         "neoforge-26.3" = _vYxwu1CD;
         "neoforge-26.4" = _vYxwu1CD;
-        "paper-26.3" = _GRcU1E2f;
-        "paper-26.2" = _GRcU1E2f;
-        "paper-26.1.2" = _GRcU1E2f;
-        "paper-26.1.1" = _GRcU1E2f;
-        "paper-26.1" = _GRcU1E2f;
-        "paper-1.21.11" = _GRcU1E2f;
-        "paper-1.21.10" = _GRcU1E2f;
-        "paper-1.21.9" = _GRcU1E2f;
-        "paper-26.4" = _GRcU1E2f;
-        "purpur-26.3" = _GRcU1E2f;
-        "purpur-26.2" = _GRcU1E2f;
-        "purpur-26.1.2" = _GRcU1E2f;
-        "purpur-26.1.1" = _GRcU1E2f;
-        "purpur-26.1" = _GRcU1E2f;
-        "purpur-1.21.11" = _GRcU1E2f;
-        "purpur-1.21.10" = _GRcU1E2f;
-        "purpur-1.21.9" = _GRcU1E2f;
-        "purpur-26.4" = _GRcU1E2f;
+        "paper-26.3" = _ydLlaysc;
+        "paper-26.2" = _ydLlaysc;
+        "paper-26.1.2" = _ydLlaysc;
+        "paper-26.1.1" = _ydLlaysc;
+        "paper-26.1" = _ydLlaysc;
+        "paper-1.21.11" = _ydLlaysc;
+        "paper-1.21.10" = _ydLlaysc;
+        "paper-1.21.9" = _ydLlaysc;
+        "paper-26.4" = _ydLlaysc;
+        "paper-26.4.1" = _ydLlaysc;
+        "purpur-26.3" = _ydLlaysc;
+        "purpur-26.2" = _ydLlaysc;
+        "purpur-26.1.2" = _ydLlaysc;
+        "purpur-26.1.1" = _ydLlaysc;
+        "purpur-26.1" = _ydLlaysc;
+        "purpur-1.21.11" = _ydLlaysc;
+        "purpur-1.21.10" = _ydLlaysc;
+        "purpur-1.21.9" = _ydLlaysc;
+        "purpur-26.4" = _ydLlaysc;
+        "purpur-26.4.1" = _ydLlaysc;
         "pkg-v.0.1.0" = _xi1FgoXm;
         "pkg-v.0.1.0+mod" = _tc6sy4jH;
         "pkg-v.0.2.0" = _AxJiFOLe;
@@ -1128,7 +1136,8 @@ let
         "pkg-v4.5.2" = _VLuNTtf8;
         "pkg-v4.5.2+mod" = _vYxwu1CD;
         "pkg-v4.5.2+plugin" = _GRcU1E2f;
-        "default" = _GRcU1E2f;
+        "pkg-v4.5.2.1+plugin" = _ydLlaysc;
+        "default" = _ydLlaysc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sleep";

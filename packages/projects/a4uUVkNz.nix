@@ -246,6 +246,11 @@ let
             "file" = "stargate-1.12.6+26.4.jar";
             "hash" = "sha512-IXKGUukTGI1ewAoezMcy48WmM9CtPwCWsxyZr5djOK00LmDjBpao0yB/d+2e01PIc14x6kpvFgkmLyQNHRqJew==";
         };
+        _VfQpx3Zb = {
+            "id" = "VfQpx3Zb";
+            "file" = "stargate-1.12.7+26.4.1.jar";
+            "hash" = "sha512-oxILDN+qZVVWLpBBjlJh36rnk2iFNyhKiYhyHyxe/AiQT8o1nkOGHtrK3tVuL9W05HjRXKZ3g7apzIlfzqtQfw==";
+        };
     in {
         "V66FI8ps" = _V66FI8ps;
         "5fIqDjZB" = _5fIqDjZB;
@@ -296,6 +301,7 @@ let
         "nzGAJ5cC" = _nzGAJ5cC;
         "HfUN5NY7" = _HfUN5NY7;
         "YjooYxGA" = _YjooYxGA;
+        "VfQpx3Zb" = _VfQpx3Zb;
         "fabric-1.21.8" = _5fIqDjZB;
         "fabric-1.21.9-rc1" = _T1gWAozQ;
         "fabric-1.21.9" = _jco43iwM;
@@ -324,6 +330,7 @@ let
         "fabric-26.4-rc-1" = _nzGAJ5cC;
         "fabric-26.4-rc-2" = _HfUN5NY7;
         "fabric-26.4" = _YjooYxGA;
+        "fabric-26.4.1" = _VfQpx3Zb;
         "quilt-1.21.9-rc1" = _T1gWAozQ;
         "quilt-1.21.9" = _jco43iwM;
         "quilt-1.21.10" = _iboSKm0N;
@@ -350,6 +357,7 @@ let
         "quilt-26.4-rc-1" = _nzGAJ5cC;
         "quilt-26.4-rc-2" = _HfUN5NY7;
         "quilt-26.4" = _YjooYxGA;
+        "quilt-26.4.1" = _VfQpx3Zb;
         "pkg-1.0.0+1.21.8" = _5fIqDjZB;
         "pkg-1.2.0+1.21.9-rc1" = _T1gWAozQ;
         "pkg-1.2.1+1.21.9" = _9mBtyfrP;
@@ -398,7 +406,8 @@ let
         "pkg-1.12.4+26.4-rc-1" = _nzGAJ5cC;
         "pkg-1.12.5+26.4-rc-2" = _HfUN5NY7;
         "pkg-1.12.6+26.4" = _YjooYxGA;
-        "default" = _YjooYxGA;
+        "pkg-1.12.7+26.4.1" = _VfQpx3Zb;
+        "default" = _VfQpx3Zb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mc-stargate";

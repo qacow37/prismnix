@@ -36,6 +36,11 @@ let
             "file" = "Autumn Leaves.zip";
             "hash" = "sha512-+Jr0tgLdbzcysFKeGCpfGUVJLhqXkoHhzOMZMAmLq71ZMF/z7BObJuXpr9Jos7/PwhSMBaZGqX854CixPEsQMQ==";
         };
+        _hT42fwCG = {
+            "id" = "hT42fwCG";
+            "file" = "Autumn Leaves.zip";
+            "hash" = "sha512-gmR0MUZfyuJCblEoQNrLQ63+zAasDy0mHiN9dNwZK1nrb7x3yi9Fucw5ZnDiPFHixsXDPR/X8+yVqAAUcg2bSw==";
+        };
     in {
         "p8mTPzyJ" = _p8mTPzyJ;
         "HZA09qMl" = _HZA09qMl;
@@ -44,6 +49,7 @@ let
         "ANvLVGFu" = _ANvLVGFu;
         "MSXbHYXd" = _MSXbHYXd;
         "SF0eflBy" = _SF0eflBy;
+        "hT42fwCG" = _hT42fwCG;
         "minecraft-1.20" = _HZA09qMl;
         "minecraft-1.20.1" = _HZA09qMl;
         "minecraft-1.20.2" = _HZA09qMl;
@@ -54,18 +60,20 @@ let
         "minecraft-1.21" = _HZA09qMl;
         "minecraft-1.21.1" = _HZA09qMl;
         "minecraft-1.21.2" = _HZA09qMl;
-        "minecraft-1.21.5" = _SF0eflBy;
-        "minecraft-1.21.6" = _SF0eflBy;
-        "minecraft-1.21.7" = _SF0eflBy;
-        "minecraft-1.21.8" = _SF0eflBy;
-        "minecraft-1.21.9" = _SF0eflBy;
-        "minecraft-1.21.10" = _SF0eflBy;
-        "minecraft-1.21.11" = _SF0eflBy;
-        "minecraft-26.1" = _SF0eflBy;
-        "minecraft-26.1.1" = _SF0eflBy;
-        "minecraft-26.1.2" = _SF0eflBy;
-        "minecraft-26.2" = _SF0eflBy;
-        "minecraft-26.3" = _SF0eflBy;
+        "minecraft-1.21.5" = _hT42fwCG;
+        "minecraft-1.21.6" = _hT42fwCG;
+        "minecraft-1.21.7" = _hT42fwCG;
+        "minecraft-1.21.8" = _hT42fwCG;
+        "minecraft-1.21.9" = _hT42fwCG;
+        "minecraft-1.21.10" = _hT42fwCG;
+        "minecraft-1.21.11" = _hT42fwCG;
+        "minecraft-26.1" = _hT42fwCG;
+        "minecraft-26.1.1" = _hT42fwCG;
+        "minecraft-26.1.2" = _hT42fwCG;
+        "minecraft-26.2" = _hT42fwCG;
+        "minecraft-26.3" = _hT42fwCG;
+        "minecraft-26.4.1" = _hT42fwCG;
+        "minecraft-26.4" = _hT42fwCG;
         "pkg-1.0" = _p8mTPzyJ;
         "pkg-1.1" = _HZA09qMl;
         "pkg-1.2" = _Pj3v1mfC;
@@ -73,7 +81,8 @@ let
         "pkg-1.4" = _ANvLVGFu;
         "pkg-1.5" = _MSXbHYXd;
         "pkg-1.6" = _SF0eflBy;
-        "default" = _SF0eflBy;
+        "pkg-1.7" = _hT42fwCG;
+        "default" = _hT42fwCG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autumn-leaves";
