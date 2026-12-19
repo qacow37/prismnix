@@ -211,6 +211,26 @@ let
             "file" = "village-quest-2.6.5-mc26.3.jar";
             "hash" = "sha512-ioT/XVWdcbLJvKMOYRnJoG/tzHbSOArGJil+RJzVCtl1Fcnht/R6T2A+OAZccvzqwdj/gz34XhUwS+Yi/WJowg==";
         };
+        _rcijZjYa = {
+            "id" = "rcijZjYa";
+            "file" = "village-quest-2.7.0-mc26.4.jar";
+            "hash" = "sha512-Ir34fIdW2nx3LNV5bqAHLMtN7edyUEaFS9IIsKHedltMXCgr4KFSSq1sB+7bLbaQ6dRovLYwGVqCcZ+CJKFn4g==";
+        };
+        _nJNkdaiv = {
+            "id" = "nJNkdaiv";
+            "file" = "village-quest-2.7.0-mc26.3.jar";
+            "hash" = "sha512-vVb1d419UNeigFga51iaPN473At4nuutJApgycGvMYM+ZcPLCNRB11JZRQk1ZCPF5OzpYjs+rYYV52QKcyk23A==";
+        };
+        _jgdHsdgh = {
+            "id" = "jgdHsdgh";
+            "file" = "village-quest-2.7.0-mc26.2.jar";
+            "hash" = "sha512-SLY8CEuujeOI0rNr0HQMO8rGPaU+BJ+D5AnnpARUsVLAxWSTnVuIuAb7HWYDPhJxqEGaNe4aiim3z3kG/6gXZQ==";
+        };
+        _dLaxGifw = {
+            "id" = "dLaxGifw";
+            "file" = "village-quest-2.7.0-mc1.21.11.jar";
+            "hash" = "sha512-qgnq9NPKYz2KaYRo6pH4adAVVA0trerq5pDF0V5k2q1U+3xZ990yz6PxJX25U51XVztDjJOXbyZslEpQ7FREtg==";
+        };
     in {
         "DPj4uKXA" = _DPj4uKXA;
         "VxMCipTK" = _VxMCipTK;
@@ -254,10 +274,15 @@ let
         "95hgrlwE" = _95hgrlwE;
         "JNLJNWgF" = _JNLJNWgF;
         "g6eFNy3c" = _g6eFNy3c;
-        "fabric-1.21.11" = _95hgrlwE;
+        "rcijZjYa" = _rcijZjYa;
+        "nJNkdaiv" = _nJNkdaiv;
+        "jgdHsdgh" = _jgdHsdgh;
+        "dLaxGifw" = _dLaxGifw;
+        "fabric-1.21.11" = _dLaxGifw;
         "fabric-26.1.2" = _LnUo7IDC;
-        "fabric-26.2" = _JNLJNWgF;
-        "fabric-26.3" = _g6eFNy3c;
+        "fabric-26.2" = _jgdHsdgh;
+        "fabric-26.3" = _nJNkdaiv;
+        "fabric-26.4" = _rcijZjYa;
         "pkg-1.22.5" = _VxMCipTK;
         "pkg-1.22.6" = _f1sI0OsV;
         "pkg-1.22.7" = _MJEt7DjP;
@@ -277,7 +302,8 @@ let
         "pkg-2.6.3" = _Zlu0mPa3;
         "pkg-2.6.4" = _JXHcgtRo;
         "pkg-2.6.5" = _g6eFNy3c;
-        "default" = _g6eFNy3c;
+        "pkg-2.7.0" = _dLaxGifw;
+        "default" = _dLaxGifw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "village-quest";

@@ -456,6 +456,11 @@ let
             "file" = "guicompass-26.4.0-5.2.jar";
             "hash" = "sha512-j4VcKlYNA8n4yC04QXFh3UxMhffO2PV7k6wJk19zLNW9ljFgpPyrZZKTF2exnW51DRFpoQCKiZ0GyfzdsHg9zw==";
         };
+        _y7CIqsHu = {
+            "id" = "y7CIqsHu";
+            "file" = "guicompass-26.4.1-5.2.jar";
+            "hash" = "sha512-8wp5nE2hLQCONGwDC9wMFWToYEv05cUvbl89xQlncxGZdH0WuJp5b335LoPUDbzpomMA1UFK4LHBVbBVouoTYg==";
+        };
     in {
         "hkUj2ViG" = _hkUj2ViG;
         "YIfyoUkd" = _YIfyoUkd;
@@ -548,6 +553,7 @@ let
         "GQhKz14a" = _GQhKz14a;
         "xpF8GEMJ" = _xpF8GEMJ;
         "t8VyKCZE" = _t8VyKCZE;
+        "y7CIqsHu" = _y7CIqsHu;
         "fabric-1.16.5" = _f8myW7up;
         "fabric-1.18.2" = _hmdiIqRG;
         "fabric-1.19.2" = _Nxc497Z7;
@@ -578,6 +584,7 @@ let
         "fabric-26.2" = _wvWeUdw8;
         "fabric-26.3" = _xpF8GEMJ;
         "fabric-26.4" = _t8VyKCZE;
+        "fabric-26.4.1" = _y7CIqsHu;
         "forge-1.16.5" = _qwF07yAK;
         "forge-1.18.2" = _hmdiIqRG;
         "forge-1.19.2" = _Nxc497Z7;
@@ -606,6 +613,7 @@ let
         "forge-26.2" = _wvWeUdw8;
         "forge-26.3" = _xpF8GEMJ;
         "forge-26.4" = _t8VyKCZE;
+        "forge-26.4.1" = _y7CIqsHu;
         "quilt-1.18.2" = _hmdiIqRG;
         "quilt-1.19.2" = _Nxc497Z7;
         "quilt-1.19.3" = _koE7pMyL;
@@ -635,6 +643,7 @@ let
         "quilt-26.2" = _wvWeUdw8;
         "quilt-26.3" = _xpF8GEMJ;
         "quilt-26.4" = _t8VyKCZE;
+        "quilt-26.4.1" = _y7CIqsHu;
         "neoforge-1.20.2" = _GQUPZ02J;
         "neoforge-1.20.1" = _u5He0aoH;
         "neoforge-1.20.3" = _qo7U3Ign;
@@ -659,6 +668,7 @@ let
         "neoforge-26.2" = _wvWeUdw8;
         "neoforge-26.3" = _xpF8GEMJ;
         "neoforge-26.4" = _t8VyKCZE;
+        "neoforge-26.4.1" = _y7CIqsHu;
         "pkg-1.16.5-2.5-fabric" = _hkUj2ViG;
         "pkg-1.18.2-2.5-fabric" = _YIfyoUkd;
         "pkg-1.19.2-2.6-fabric" = _2VQu9sEo;
@@ -750,7 +760,8 @@ let
         "pkg-26.1.2-5.2-fabric+forge+neo" = _GQhKz14a;
         "pkg-26.3.0-5.2-fabric+forge+neo" = _xpF8GEMJ;
         "pkg-26.4.0-5.2-fabric+forge+neo" = _t8VyKCZE;
-        "default" = _t8VyKCZE;
+        "pkg-26.4.1-5.2-fabric+forge+neo" = _y7CIqsHu;
+        "default" = _y7CIqsHu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gui-compass";

@@ -3356,6 +3356,16 @@ let
             "file" = "tofucraft-26.4-29.1.0.0.jar";
             "hash" = "sha512-5gktHhSBEvdz4phO1llxDlWYXdvKAE2NerMZdhbthqacrzOmRLOE2JfoCzgly5BALvsNIVT2eN/8Q/a/nmGoeg==";
         };
+        _k03r7u8G = {
+            "id" = "k03r7u8G";
+            "file" = "tofucraft-26.4-29.1.1.0.jar";
+            "hash" = "sha512-La041o/GsvVu/y5C2lU2G/ucM4xS7IPPjgWb9IUH+UAsQ33oLtrowJZFqPTtb7+IjnHyrYTe2fXx2gdYHpPwXw==";
+        };
+        _cMdKhdmp = {
+            "id" = "cMdKhdmp";
+            "file" = "tofucraft-26.4-29.1.2.0.jar";
+            "hash" = "sha512-UtITS35xXMRttuWC2v27cCLzvJbjb9h6bSNXCVumPeBe4IiAyY8i+4/XaQl1Gs1RRaioqJ6IcN1X0uv6t+slTw==";
+        };
     in {
         "OF6fzUdX" = _OF6fzUdX;
         "7txqHZCY" = _7txqHZCY;
@@ -4028,6 +4038,8 @@ let
         "qhk1oUy4" = _qhk1oUy4;
         "zJhZ8lSn" = _zJhZ8lSn;
         "8riXOf7S" = _8riXOf7S;
+        "k03r7u8G" = _k03r7u8G;
+        "cMdKhdmp" = _cMdKhdmp;
         "forge-1.19.2" = _eUK2pr22;
         "forge-1.19.3" = _8IRIXH49;
         "forge-1.18.2" = _FgGfLtTy;
@@ -4063,7 +4075,8 @@ let
         "neoforge-26.1.2" = _rQmUcUaT;
         "neoforge-26.2" = _WwusEhqD;
         "neoforge-26.3" = _atIF3zgy;
-        "neoforge-26.4" = _8riXOf7S;
+        "neoforge-26.4" = _cMdKhdmp;
+        "neoforge-26.4.1" = _cMdKhdmp;
         "pkg-2.7.4.2" = _OF6fzUdX;
         "pkg-2.7.4.3" = _7txqHZCY;
         "pkg-2.7.5.0" = _JLOy0FLR;
@@ -4730,7 +4743,9 @@ let
         "pkg-26.4-29.0.3.0" = _qhk1oUy4;
         "pkg-26.4-29.0.4.0" = _zJhZ8lSn;
         "pkg-26.4-29.1.0.0" = _8riXOf7S;
-        "default" = _8riXOf7S;
+        "pkg-26.4-29.1.1.0" = _k03r7u8G;
+        "pkg-26.4-29.1.2.0" = _cMdKhdmp;
+        "default" = _cMdKhdmp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tofucraftreload";

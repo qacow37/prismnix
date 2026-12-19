@@ -151,6 +151,11 @@ let
             "file" = "bountifulbaubles-1.6.6.jar";
             "hash" = "sha512-zS29jfQX514H4eB4SMrTeVOEKGYr1pWWchvDxy8n5niOL9SUvWKsxwy/tHSIVPmzNAI775gxETPAJB0uLQJz7A==";
         };
+        _ZkOl9Srb = {
+            "id" = "ZkOl9Srb";
+            "file" = "bountifulbaubles-1.6.7.jar";
+            "hash" = "sha512-gTNu3nceqxPXkVNuSRZsSRZA58lIvq5DjL7DDykpVtalw1lTZsCo9oc5nv5hIcdM4vcOl/BalilK8jbYyjq75A==";
+        };
     in {
         "cWzt5Avm" = _cWzt5Avm;
         "PeB5bkhO" = _PeB5bkhO;
@@ -182,7 +187,8 @@ let
         "DuHybhCh" = _DuHybhCh;
         "mrKb1jK4" = _mrKb1jK4;
         "9wq4Sxna" = _9wq4Sxna;
-        "forge-1.20.1" = _9wq4Sxna;
+        "ZkOl9Srb" = _ZkOl9Srb;
+        "forge-1.20.1" = _ZkOl9Srb;
         "neoforge-1.21.1" = _mrKb1jK4;
         "pkg-1.4.4" = _cWzt5Avm;
         "pkg-1.1.5" = _PeB5bkhO;
@@ -214,7 +220,8 @@ let
         "pkg-1.6.5" = _DuHybhCh;
         "pkg-1.2.7" = _mrKb1jK4;
         "pkg-1.6.6" = _9wq4Sxna;
-        "default" = _9wq4Sxna;
+        "pkg-1.6.7" = _ZkOl9Srb;
+        "default" = _ZkOl9Srb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bountifulbaublesreforked";

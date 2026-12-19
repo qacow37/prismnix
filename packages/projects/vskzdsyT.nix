@@ -221,6 +221,16 @@ let
             "file" = "immersivelanterns-2.0.1+26.4-neoforge.jar";
             "hash" = "sha512-EluETIoRabgiLnMEcawlMGd/bNJ+TD189rwZ5dZuyqhn54bec/6G7/NXsrYDNd4/UyhM2lqnmraXwvYEpWTRKA==";
         };
+        _XjwY0j8r = {
+            "id" = "XjwY0j8r";
+            "file" = "immersivelanterns-2.0.2+26.4.1-fabric.jar";
+            "hash" = "sha512-EZRgC5+R9FrIitr7v8G93RtfAvhsyuF2groboYjfAAT19jEA2FubsyfqIM51iZaef/lX1RU0pL8ccJDwlkgP/Q==";
+        };
+        _Pbao4G8x = {
+            "id" = "Pbao4G8x";
+            "file" = "immersivelanterns-2.0.2+26.4.1-neoforge.jar";
+            "hash" = "sha512-eIEeGo+lScM8iUCvyvjjicyjBCqszT3UMgb6+jYhZCXTaUa75RelX8lkZYbqIxdLb10UJOUtwI2WgHCfyYwg9Q==";
+        };
     in {
         "Qbja1rPc" = _Qbja1rPc;
         "EZk2GKQ5" = _EZk2GKQ5;
@@ -266,6 +276,8 @@ let
         "RX8c80z5" = _RX8c80z5;
         "kCeiMTCd" = _kCeiMTCd;
         "UhnACiQc" = _UhnACiQc;
+        "XjwY0j8r" = _XjwY0j8r;
+        "Pbao4G8x" = _Pbao4G8x;
         "forge-1.20" = _bKAfmaXM;
         "forge-1.20.1" = _RX8c80z5;
         "fabric-1.21.1" = _LIt5mY4B;
@@ -273,9 +285,11 @@ let
         "fabric-1.20.1" = _F025HdSU;
         "fabric-26.1.2" = _rpxMWTmD;
         "fabric-26.4" = _kCeiMTCd;
+        "fabric-26.4.1" = _XjwY0j8r;
         "neoforge-1.21.1" = _4kormJCu;
         "neoforge-26.1.2" = _4cfClNFx;
         "neoforge-26.4" = _UhnACiQc;
+        "neoforge-26.4.1" = _Pbao4G8x;
         "pkg-1.0.0" = _c2AaCxb3;
         "pkg-1.0.1" = _zzcBM443;
         "pkg-1.0.2" = _zuwTMwS5;
@@ -299,7 +313,9 @@ let
         "pkg-2.0.1+1.20.1-forge" = _RX8c80z5;
         "pkg-2.0.1+26.4-fabric" = _kCeiMTCd;
         "pkg-2.0.1+26.4-neoforge" = _UhnACiQc;
-        "default" = _UhnACiQc;
+        "pkg-2.0.2+26.4.1-fabric" = _XjwY0j8r;
+        "pkg-2.0.2+26.4.1-neoforge" = _Pbao4G8x;
+        "default" = _Pbao4G8x;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-lanterns";

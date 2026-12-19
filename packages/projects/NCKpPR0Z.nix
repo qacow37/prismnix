@@ -841,6 +841,11 @@ let
             "file" = "Ecologics-NeoFab-26.4-2.8.1.jar";
             "hash" = "sha512-nKfNCk8ePcmRa4wyhZ/1ZSwP22C9L7LCe0cd130861lquydIb8MJ2AecFKaR74KhpEmYS5lUa1j7Do2oVkZ+/Q==";
         };
+        _XZRJidli = {
+            "id" = "XZRJidli";
+            "file" = "Ecologics-NeoFab-26.4.1-2.8.2.jar";
+            "hash" = "sha512-MjYweH7DRwEPazzE5AF4zxFuwS8Xxf/qloMcxCTXv1tMvHhtc6K4Tl++FmO1foFo/bhCbEjiKrbDW95QVKeubw==";
+        };
     in {
         "YX5CyxAZ" = _YX5CyxAZ;
         "3Zsi9mGq" = _3Zsi9mGq;
@@ -1010,6 +1015,7 @@ let
         "sZHbQbgI" = _sZHbQbgI;
         "PT62PeL1" = _PT62PeL1;
         "uV00gT20" = _uV00gT20;
+        "XZRJidli" = _XZRJidli;
         "forge-1.18.1" = _kC3xFh5w;
         "forge-1.18.2" = _soCWwgLU;
         "forge-1.19" = _n8IIJXsz;
@@ -1031,7 +1037,8 @@ let
         "fabric-26.1.2" = _jhxPJeqI;
         "fabric-26.2" = _2KWfjpJa;
         "fabric-26.3" = _sZHbQbgI;
-        "fabric-26.4" = _uV00gT20;
+        "fabric-26.4" = _XZRJidli;
+        "fabric-26.4.1" = _XZRJidli;
         "neoforge-1.21.1" = _2aCTaWD7;
         "neoforge-1.21.11" = _mFzOTs8D;
         "neoforge-26.1" = _jhxPJeqI;
@@ -1039,14 +1046,16 @@ let
         "neoforge-26.1.2" = _jhxPJeqI;
         "neoforge-26.2" = _2KWfjpJa;
         "neoforge-26.3" = _sZHbQbgI;
-        "neoforge-26.4" = _uV00gT20;
+        "neoforge-26.4" = _XZRJidli;
+        "neoforge-26.4.1" = _XZRJidli;
         "quilt-1.21.1" = _lJ28EmBM;
         "quilt-26.1.2" = _jhxPJeqI;
         "quilt-26.1.1" = _jhxPJeqI;
         "quilt-26.1" = _jhxPJeqI;
         "quilt-26.2" = _2KWfjpJa;
         "quilt-26.3" = _sZHbQbgI;
-        "quilt-26.4" = _uV00gT20;
+        "quilt-26.4" = _XZRJidli;
+        "quilt-26.4.1" = _XZRJidli;
         "pkg-1.1.0" = _YX5CyxAZ;
         "pkg-1.1.1" = _3Zsi9mGq;
         "pkg-1.1.2" = _s6BNZzVy;
@@ -1179,7 +1188,8 @@ let
         "pkg-2.7.5-NeoFab" = _sZHbQbgI;
         "pkg-2.8.0-NeoFab" = _PT62PeL1;
         "pkg-2.8.1-NeoFab" = _uV00gT20;
-        "default" = _uV00gT20;
+        "pkg-2.8.2-NeoFab" = _XZRJidli;
+        "default" = _XZRJidli;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ecologics";

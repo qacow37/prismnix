@@ -816,6 +816,26 @@ let
             "file" = "snowyspirit-26.1.2-3.3.1-fabric.jar";
             "hash" = "sha512-rETHWW4FUCnCwcSOgE+u9Fk3d7RikYtAHXszYrJhiioJl/svYfAr6pjvi/m3UtWSL1z+6yVfqiMTGrKbnq6pHA==";
         };
+        _7UZK0Q5Y = {
+            "id" = "7UZK0Q5Y";
+            "file" = "snowyspirit-26.1.2-3.3.2-fabric.jar";
+            "hash" = "sha512-SjAz1olXP4hqnhNGsWWMT6/LS1M4WtHJSZT9zJrQgyalJEpocsrjKDnVP6Fo1AsigxZyltGOynHuut+DgtC1Fw==";
+        };
+        _UQ3Kj2ZA = {
+            "id" = "UQ3Kj2ZA";
+            "file" = "snowyspirit-26.1.2-3.3.2-neoforge.jar";
+            "hash" = "sha512-kq9C57voua9+QuNR4198638HziUQbXIGPix6Z6cF31TlLWrwmlSgolVLg96aGCf2vDI3au2B2765A3yCitL8FQ==";
+        };
+        _XI32vd0j = {
+            "id" = "XI32vd0j";
+            "file" = "snowyspirit-1.21.1-3.2.3-fabric.jar";
+            "hash" = "sha512-BcyGZtGPkzAbcqyu8rorHNJCbwkyXz/di4ulFTOMAjai14LfgRYBT4dWEBfUHpSZTo7L9W7vPZR4nuuPPqbNqw==";
+        };
+        _MLvUdauJ = {
+            "id" = "MLvUdauJ";
+            "file" = "snowyspirit-1.21.1-3.2.3-neoforge.jar";
+            "hash" = "sha512-QbYYnfUtn5/dRYBvsz20D/l9iBBLhWS4PQFqj7S0kr0d9ruKFqnF+dWsPMftCb6BgC1Vsvq2TJ0VF//kMVdesA==";
+        };
     in {
         "DvuLtHIF" = _DvuLtHIF;
         "Ylwzu9Gx" = _Ylwzu9Gx;
@@ -980,6 +1000,10 @@ let
         "q0AhTNm5" = _q0AhTNm5;
         "pYbM6ucS" = _pYbM6ucS;
         "xqgQVA2T" = _xqgQVA2T;
+        "7UZK0Q5Y" = _7UZK0Q5Y;
+        "UQ3Kj2ZA" = _UQ3Kj2ZA;
+        "XI32vd0j" = _XI32vd0j;
+        "MLvUdauJ" = _MLvUdauJ;
         "forge-1.18" = _SntgLYbR;
         "forge-1.18.1" = _SntgLYbR;
         "forge-1.18.2" = _xVGHuOSz;
@@ -997,12 +1021,12 @@ let
         "fabric-1.20.1" = _i5YYwgT7;
         "fabric-1.20.4" = _7ceNjqvF;
         "fabric-1.21" = _VOsIx7Sx;
-        "fabric-1.21.1" = _pYbM6ucS;
-        "fabric-26.1.2" = _xqgQVA2T;
+        "fabric-1.21.1" = _XI32vd0j;
+        "fabric-26.1.2" = _7UZK0Q5Y;
         "neoforge-1.20.4" = _oFLSOtKt;
         "neoforge-1.21" = _Dfz6xp7W;
-        "neoforge-1.21.1" = _q0AhTNm5;
-        "neoforge-26.1.2" = _bDqyHuYN;
+        "neoforge-1.21.1" = _MLvUdauJ;
+        "neoforge-26.1.2" = _UQ3Kj2ZA;
         "pkg-0" = _DvuLtHIF;
         "pkg-1" = _Ylwzu9Gx;
         "pkg-2" = _pTWPDpCD;
@@ -1127,7 +1151,9 @@ let
         "pkg-26.1.2-3.3.0" = _PHYDOXaP;
         "pkg-1.21.1-3.2.2" = _pYbM6ucS;
         "pkg-26.1.2-3.3.1" = _xqgQVA2T;
-        "default" = _xqgQVA2T;
+        "pkg-26.1.2-3.3.2" = _UQ3Kj2ZA;
+        "pkg-1.21.1-3.2.3" = _MLvUdauJ;
+        "default" = _MLvUdauJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snowy-spirit";

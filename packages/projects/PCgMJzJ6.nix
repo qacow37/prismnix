@@ -66,6 +66,11 @@ let
             "file" = "dynamicappicon-26.3-0.2.10.jar";
             "hash" = "sha512-MO1KpNvvh6KdE6tMKzVHbymmdzJ1LTfJMtlKwTgfKhxKeS5p5eCr80ACZ46LLJPyxGfn+yReBZGaK77gb0owpA==";
         };
+        _ZVPwabK3 = {
+            "id" = "ZVPwabK3";
+            "file" = "dynamicappicon-26.4-0.2.11.jar";
+            "hash" = "sha512-773/HU/7l1sVM1FviEOHrCGHi8tKzHbk2eUubjHvYjvCrLSRn29UY3MDocJH4JDh8FqGoWea2zPklrf+xvVi1A==";
+        };
     in {
         "VmnUDrKi" = _VmnUDrKi;
         "UYjGOPO7" = _UYjGOPO7;
@@ -80,6 +85,7 @@ let
         "s9zzJcQG" = _s9zzJcQG;
         "KyKq6wjB" = _KyKq6wjB;
         "FKMnwvxp" = _FKMnwvxp;
+        "ZVPwabK3" = _ZVPwabK3;
         "fabric-1.19.4" = _UYjGOPO7;
         "fabric-1.20" = _7QNsygGS;
         "fabric-1.20.1" = _7QNsygGS;
@@ -102,6 +108,8 @@ let
         "fabric-26.1.2" = _s9zzJcQG;
         "fabric-26.2" = _KyKq6wjB;
         "fabric-26.3" = _FKMnwvxp;
+        "fabric-26.4" = _ZVPwabK3;
+        "fabric-26.4.1" = _ZVPwabK3;
         "pkg-0.1.0" = _VmnUDrKi;
         "pkg-0.1.1" = _UYjGOPO7;
         "pkg-0.2.0" = _bwrIGnma;
@@ -115,7 +123,8 @@ let
         "pkg-0.2.8" = _s9zzJcQG;
         "pkg-0.2.9" = _KyKq6wjB;
         "pkg-0.2.10" = _FKMnwvxp;
-        "default" = _FKMnwvxp;
+        "pkg-0.2.11" = _ZVPwabK3;
+        "default" = _ZVPwabK3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamic-app-icon";

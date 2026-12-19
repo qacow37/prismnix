@@ -341,6 +341,11 @@ let
             "file" = "audio_engine_tweaks-1.2.16+MC26.4 build 2.jar";
             "hash" = "sha512-M8zHY9R8/Um/g6EEfGr58fLgPycj5njtzJH/M/+fEF0J9db3ICvOA1WaNNMFRhEI+KBb/A025gknsmreFqnoGQ==";
         };
+        _LbPda5cU = {
+            "id" = "LbPda5cU";
+            "file" = "audio_engine_tweaks-1.2.16+MC26.4.1 build 2.jar";
+            "hash" = "sha512-CFIz431GvW6GWYPSb+ZrkS3k2rG8KsLrcpoj1vTqRkAV5Smw1B6jBjoSJbYnk8d7/0fyTJqcHgTdesyY/CMQJw==";
+        };
     in {
         "yVExnZd5" = _yVExnZd5;
         "nSqMP2cn" = _nSqMP2cn;
@@ -410,6 +415,7 @@ let
         "UZWLzPxG" = _UZWLzPxG;
         "PWMSA3RK" = _PWMSA3RK;
         "AReUlCXe" = _AReUlCXe;
+        "LbPda5cU" = _LbPda5cU;
         "fabric-1.17.1" = _wyWl0F0J;
         "fabric-1.18" = _wyWl0F0J;
         "fabric-1.18.1" = _wyWl0F0J;
@@ -493,6 +499,7 @@ let
         "fabric-26.4-pre-2" = _UZWLzPxG;
         "fabric-26.4-rc-1" = _PWMSA3RK;
         "fabric-26.4" = _AReUlCXe;
+        "fabric-26.4.1" = _LbPda5cU;
         "quilt-1.20.1" = _no8TEjJD;
         "quilt-1.20.2" = _ST7s4Way;
         "quilt-1.20.3" = _8y2TPNrt;
@@ -540,6 +547,7 @@ let
         "quilt-26.4-pre-2" = _UZWLzPxG;
         "quilt-26.4-rc-1" = _PWMSA3RK;
         "quilt-26.4" = _AReUlCXe;
+        "quilt-26.4.1" = _LbPda5cU;
         "pkg-1.0-pre-1.19" = _yVExnZd5;
         "pkg-1.0" = _nSqMP2cn;
         "pkg-1.1" = _jRtkrMLo;
@@ -567,8 +575,8 @@ let
         "pkg-1.2.14" = _d41OWdlk;
         "pkg-1.2.13" = _no8TEjJD;
         "pkg-1.2.15" = _YxNOZvPW;
-        "pkg-1.2.16" = _AReUlCXe;
-        "default" = _AReUlCXe;
+        "pkg-1.2.16" = _LbPda5cU;
+        "default" = _LbPda5cU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "audio-engine-tweaks";

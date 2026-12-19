@@ -96,6 +96,11 @@ let
             "file" = "quickexp-neoforge-1.0.0-mc26.3.jar";
             "hash" = "sha512-/6AbHfh4W97piJ3oquJGQ0b5Pok+eW+nnlybIAU/9VeojgG6IB2JPPxqsEZaIS0omhjoSPLeaORRk7kmJLjD7Q==";
         };
+        _nBDVDFQL = {
+            "id" = "nBDVDFQL";
+            "file" = "quickexp-26.4-1.2.0.jar";
+            "hash" = "sha512-dA2yxDrF+nSD3FsXCCaVJo/0BhQ+M/uA3Cm58Q7YmiiWtd8KGFsJiGzEFexhEBAlRShXQotas8Jg5ffWvwKl3w==";
+        };
     in {
         "qrZpwI9T" = _qrZpwI9T;
         "waBeE5mz" = _waBeE5mz;
@@ -116,6 +121,7 @@ let
         "EKGFkmuC" = _EKGFkmuC;
         "gquMcQHa" = _gquMcQHa;
         "DUiIjAL2" = _DUiIjAL2;
+        "nBDVDFQL" = _nBDVDFQL;
         "fabric-1.21.8" = _ANrXEga5;
         "fabric-1.21.9" = _ANrXEga5;
         "fabric-1.21.10" = _ANrXEga5;
@@ -144,6 +150,7 @@ let
         "fabric-26.1.2" = _5r01V9wX;
         "fabric-26.2" = _5r01V9wX;
         "fabric-26.3" = _gquMcQHa;
+        "fabric-26.4" = _nBDVDFQL;
         "forge-1.20.1" = _QXKiPeTd;
         "neoforge-1.21" = _Xge9O2BM;
         "neoforge-1.21.1" = _Xge9O2BM;
@@ -164,8 +171,8 @@ let
         "neoforge-26.3" = _DUiIjAL2;
         "pkg-1.0.0" = _DUiIjAL2;
         "pkg-1.1.0" = _Nh2Ek2Qr;
-        "pkg-1.2.0" = _gquMcQHa;
-        "default" = _DUiIjAL2;
+        "pkg-1.2.0" = _nBDVDFQL;
+        "default" = _nBDVDFQL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quick-exp";

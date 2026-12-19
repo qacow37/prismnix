@@ -186,6 +186,11 @@ let
             "file" = "Night Vision Shaders [Java] v. 1.0.37.zip";
             "hash" = "sha512-aHXC0bZXUn5pMK9fXF6q8I/XGcUqVpiV6y1FmN9WO4VKcE+3QiPuHAaDugG1VX+bAXRh1GklzVmznIyaaM8o7Q==";
         };
+        _LJZs4maY = {
+            "id" = "LJZs4maY";
+            "file" = "Night Vision Shaders [Java] v. 1.0.38.zip";
+            "hash" = "sha512-+3byQXUCu2BeBX/Aq1Y7Zv4UNXCy22bsEkLHNizVHdoAi8UU6JmW6NnmEstZES11dAhWmSkZWrDQCPP2z6iliw==";
+        };
     in {
         "qMuukFcr" = _qMuukFcr;
         "dGVfNhGf" = _dGVfNhGf;
@@ -224,6 +229,7 @@ let
         "NtPbUuWd" = _NtPbUuWd;
         "CNEYYN42" = _CNEYYN42;
         "c6SviNsR" = _c6SviNsR;
+        "LJZs4maY" = _LJZs4maY;
         "vanilla-1.20.1" = _qMuukFcr;
         "vanilla-1.20.2" = _qMuukFcr;
         "vanilla-1.20.3" = _qMuukFcr;
@@ -251,6 +257,7 @@ let
         "vanilla-26.1.2" = _NtPbUuWd;
         "vanilla-26.2" = _CNEYYN42;
         "vanilla-26.3" = _c6SviNsR;
+        "vanilla-26.4.1" = _LJZs4maY;
         "pkg-1.0.0" = _qMuukFcr;
         "pkg-1.0.2" = _dGVfNhGf;
         "pkg-1.0.3" = _ms3qF3Os;
@@ -288,7 +295,8 @@ let
         "pkg-1.0.35" = _NtPbUuWd;
         "pkg-1.0.36" = _CNEYYN42;
         "pkg-1.0.37" = _c6SviNsR;
-        "default" = _c6SviNsR;
+        "pkg-1.0.38" = _LJZs4maY;
+        "default" = _LJZs4maY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "night-vision-shaders";

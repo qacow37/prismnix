@@ -216,6 +216,11 @@ let
             "file" = "HardcoreLite-1.3.0-NeoForge-mc26.4.jar";
             "hash" = "sha512-NJAIsz8G9ewm+Ru+ODAf2IifOqjYQsOXfJG1T0LSI//+IiqFYvKwtVG5hTtQM5zdBm7CUUxapTEkOqI4z+BsBA==";
         };
+        _N2UrPaed = {
+            "id" = "N2UrPaed";
+            "file" = "HardcoreLite-1.3.0-NeoForge-mc1.21.11.jar";
+            "hash" = "sha512-ALWKFDT8aLWOu+yIedAkH82vMQ/s46x5uBOYulc2lF7HDJkWOCnNEZ7+15YlmX5oJvpQ5e24/pezABfTJgAx6Q==";
+        };
     in {
         "PFFyTfA4" = _PFFyTfA4;
         "7LJBlEjy" = _7LJBlEjy;
@@ -260,6 +265,7 @@ let
         "QCqGrCrf" = _QCqGrCrf;
         "66ty3kgh" = _66ty3kgh;
         "SRGqSvsc" = _SRGqSvsc;
+        "N2UrPaed" = _N2UrPaed;
         "forge-1.20.1" = _KhCCyO9t;
         "forge-1.19.2" = _QCqGrCrf;
         "forge-1.21" = _Cnv6qDns;
@@ -287,7 +293,7 @@ let
         "neoforge-1.21.8" = _Gkwk7q5o;
         "neoforge-1.21.9" = _Gkwk7q5o;
         "neoforge-1.21.10" = _Gkwk7q5o;
-        "neoforge-1.21.11" = _OVAhAu1q;
+        "neoforge-1.21.11" = _N2UrPaed;
         "neoforge-26.1" = _a2poUnry;
         "neoforge-26.1.1" = _a2poUnry;
         "neoforge-26.1.2" = _a2poUnry;
@@ -337,7 +343,8 @@ let
         "pkg-1.3.0-Forge-mc1.19.2" = _QCqGrCrf;
         "pkg-1.3.0-Fabric-mc26.4" = _66ty3kgh;
         "pkg-1.3.0-NeoForge-mc26.4" = _SRGqSvsc;
-        "default" = _SRGqSvsc;
+        "pkg-1.3.0-NeoForge-mc1.21.11" = _N2UrPaed;
+        "default" = _N2UrPaed;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hardcore-lite";

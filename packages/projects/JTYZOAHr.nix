@@ -96,6 +96,21 @@ let
             "file" = "ZReinforcedArmors-NeoForge-1.21.1-1.0.6.jar";
             "hash" = "sha512-Skj86ZXUd1VBrnVBg/235rEd9BXK6H01gSZYih6zoMTIflTE9X24lFa6sjJte9W0LKxPqp7sBfXdLXIPUNC3ZQ==";
         };
+        _8wLAI6F5 = {
+            "id" = "8wLAI6F5";
+            "file" = "ZReinforcedArmors-Fabric-1.21.1-1.0.1.jar";
+            "hash" = "sha512-wu0lWoBNZ23FcNxIWjchr1nY77EHdyvHB3K/vOoTUH34LMfekDHBfCKGs5gXSjrSp5ZUf98u8HjbxVJoloQFIQ==";
+        };
+        _5luKjvAI = {
+            "id" = "5luKjvAI";
+            "file" = "ZReinforcedArmors-Forge-1.20.1-2.0.1.jar";
+            "hash" = "sha512-1PU7xlFmlZaKCAiMVQAOjGQRb5v5oWoQXZzGzCWT7456ckcKKV60tH6E5OqNXtU9rBz70XwtDnoTjYjPIEVh6Q==";
+        };
+        _z391Uv23 = {
+            "id" = "z391Uv23";
+            "file" = "ZReinforcedArmors-NeoForge-1.21.1-1.0.7.jar";
+            "hash" = "sha512-2mFJtbxGKrW+bxqxqK9JT+35tPRd41nhBbk8wmpGxt8taJV6rSFZxNVmsV/4jVurwdpaupSjGqoPKHNAcjZI7A==";
+        };
     in {
         "XLuVg5ko" = _XLuVg5ko;
         "Ku1EdNnU" = _Ku1EdNnU;
@@ -116,21 +131,25 @@ let
         "xRF3ZQju" = _xRF3ZQju;
         "h6fPCu2A" = _h6fPCu2A;
         "9rsrPuTW" = _9rsrPuTW;
-        "forge-1.20.1" = _h6fPCu2A;
-        "neoforge-1.21.1" = _9rsrPuTW;
-        "fabric-1.21.1" = _xRF3ZQju;
+        "8wLAI6F5" = _8wLAI6F5;
+        "5luKjvAI" = _5luKjvAI;
+        "z391Uv23" = _z391Uv23;
+        "forge-1.20.1" = _5luKjvAI;
+        "neoforge-1.21.1" = _z391Uv23;
+        "fabric-1.21.1" = _8wLAI6F5;
         "pkg-1.0.0" = _xRF3ZQju;
-        "pkg-1.0.1" = _xsLJ8Wkx;
+        "pkg-1.0.1" = _8wLAI6F5;
         "pkg-1.0.2" = _kcJOUC11;
         "pkg-1.0.3" = _c9OFS7SR;
         "pkg-1.0.4" = _jvIszwwj;
         "pkg-1.0.5" = _I0M6kq6K;
         "pkg-1.0.6" = _9rsrPuTW;
-        "pkg-1.0.7" = _Tb5Z35WK;
+        "pkg-1.0.7" = _z391Uv23;
         "pkg-1.0.8" = _j9HQsc3f;
         "pkg-1.0.9" = _n6p39eyv;
         "pkg-2.0.0" = _h6fPCu2A;
-        "default" = _9rsrPuTW;
+        "pkg-2.0.1" = _5luKjvAI;
+        "default" = _z391Uv23;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zanders-reinforced-armors";

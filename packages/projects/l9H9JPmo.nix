@@ -106,6 +106,16 @@ let
             "file" = "mob_explosion_griefing-2.1.2+26.1-26.3.jar";
             "hash" = "sha512-mtFzXGKb6At+pSQKnFHejC9wY0b0lfWiJPJJp2UI3EGdwbpO7r6mrjaldoTpVhNvlI+QyEPTYUhptWaWnhnZpQ==";
         };
+        _XnsTLOxK = {
+            "id" = "XnsTLOxK";
+            "file" = "mob_explosion_griefing-2.1.3+26.3.jar";
+            "hash" = "sha512-84zp9LMFmtV4WiOSAzTv39D5Dse5vNTv26utsGNeww9JBJl6VBvFeMh/LyhtSq9vVx4LZeJR1CMu7B+0qMzUVQ==";
+        };
+        _7Va3gcMP = {
+            "id" = "7Va3gcMP";
+            "file" = "mob_explosion_griefing-2.1.4+26.4-26.4.1.jar";
+            "hash" = "sha512-q27BPQXvxMIvWWGcHC5PGhozmOQVx352pE3CCohhWfNiamNWT0p53J5AzMab/eb9qw5/F/yvlUtb2fc5vAZ7EQ==";
+        };
     in {
         "opP6vnmJ" = _opP6vnmJ;
         "VH92vo7b" = _VH92vo7b;
@@ -128,6 +138,8 @@ let
         "K3Z5JUpF" = _K3Z5JUpF;
         "vaVhmS4L" = _vaVhmS4L;
         "jmz3ZO8r" = _jmz3ZO8r;
+        "XnsTLOxK" = _XnsTLOxK;
+        "7Va3gcMP" = _7Va3gcMP;
         "fabric-1.19" = _opP6vnmJ;
         "fabric-1.19.1" = _opP6vnmJ;
         "fabric-1.19.2" = _opP6vnmJ;
@@ -165,7 +177,9 @@ let
         "fabric-26.1.1" = _jmz3ZO8r;
         "fabric-26.1.2" = _jmz3ZO8r;
         "fabric-26.2" = _jmz3ZO8r;
-        "fabric-26.3" = _jmz3ZO8r;
+        "fabric-26.3" = _XnsTLOxK;
+        "fabric-26.4.1" = _7Va3gcMP;
+        "fabric-26.4" = _7Va3gcMP;
         "quilt-1.20" = _K3Z5JUpF;
         "quilt-1.20.1" = _K3Z5JUpF;
         "quilt-1.20.2" = _K3Z5JUpF;
@@ -189,7 +203,9 @@ let
         "quilt-26.1.1" = _jmz3ZO8r;
         "quilt-26.1.2" = _jmz3ZO8r;
         "quilt-26.2" = _jmz3ZO8r;
-        "quilt-26.3" = _jmz3ZO8r;
+        "quilt-26.3" = _XnsTLOxK;
+        "quilt-26.4.1" = _7Va3gcMP;
+        "quilt-26.4" = _7Va3gcMP;
         "pkg-1.0.0" = _nzTPuNXl;
         "pkg-1.1.0" = _O8n8WMAF;
         "pkg-1.1.0+1.20.3-1.20.4" = _pHQVYqBN;
@@ -207,7 +223,9 @@ let
         "pkg-2.1.0+1.20-1.20.2" = _K3Z5JUpF;
         "pkg-2.1.1+26.1-26.2" = _vaVhmS4L;
         "pkg-2.1.2+26.1-26.3" = _jmz3ZO8r;
-        "default" = _jmz3ZO8r;
+        "pkg-2.1.3+26.3" = _XnsTLOxK;
+        "pkg-2.1.4+26.4-26.4.1" = _7Va3gcMP;
+        "default" = _7Va3gcMP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mobexplosiongriefinggamerule";

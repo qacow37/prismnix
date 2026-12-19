@@ -301,6 +301,11 @@ let
             "file" = "fallthroughslime-26.4.0-3.6.jar";
             "hash" = "sha512-RrATIeoQmfmNT7a6wfdZmIoAKTllEkNs7pe8JlrxQLpNkfIGdrLXdE9h745n/5r9JRDhoOwMk1rKr8Ib9MISRA==";
         };
+        _fRr7IUWX = {
+            "id" = "fRr7IUWX";
+            "file" = "fallthroughslime-26.4.1-3.6.jar";
+            "hash" = "sha512-uRxkR91HdCJ0Cyn5eBEqwRWQSEGZBH0GRNgpky4djTpbS7Yt/l0FVV7nVEkburWFq+gVYlPbUS0UwjuBSabdYA==";
+        };
     in {
         "sknRXzzq" = _sknRXzzq;
         "gNzSAUtK" = _gNzSAUtK;
@@ -362,6 +367,7 @@ let
         "uXdDvbV3" = _uXdDvbV3;
         "u45ffY0T" = _u45ffY0T;
         "qQRXK96X" = _qQRXK96X;
+        "fRr7IUWX" = _fRr7IUWX;
         "fabric-1.16.5" = _r4d9frKW;
         "fabric-1.18.2" = _Rmhj83V2;
         "fabric-1.19.2" = _vSN4kffL;
@@ -392,6 +398,7 @@ let
         "fabric-26.2" = _6Gxnoxrp;
         "fabric-26.3" = _uXdDvbV3;
         "fabric-26.4" = _qQRXK96X;
+        "fabric-26.4.1" = _fRr7IUWX;
         "forge-1.16.5" = _pCIzZqOI;
         "forge-1.18.2" = _Rmhj83V2;
         "forge-1.19.2" = _vSN4kffL;
@@ -420,6 +427,7 @@ let
         "forge-26.2" = _6Gxnoxrp;
         "forge-26.3" = _uXdDvbV3;
         "forge-26.4" = _qQRXK96X;
+        "forge-26.4.1" = _fRr7IUWX;
         "quilt-1.18.2" = _Rmhj83V2;
         "quilt-1.19.2" = _vSN4kffL;
         "quilt-1.19.3" = _EwRK6lOV;
@@ -449,6 +457,7 @@ let
         "quilt-26.2" = _6Gxnoxrp;
         "quilt-26.3" = _uXdDvbV3;
         "quilt-26.4" = _qQRXK96X;
+        "quilt-26.4.1" = _fRr7IUWX;
         "neoforge-1.20.2" = _jSnYBE2J;
         "neoforge-1.20.1" = _3BxBe4Nk;
         "neoforge-1.20.3" = _GzXfBfL4;
@@ -473,6 +482,7 @@ let
         "neoforge-26.2" = _6Gxnoxrp;
         "neoforge-26.3" = _uXdDvbV3;
         "neoforge-26.4" = _qQRXK96X;
+        "neoforge-26.4.1" = _fRr7IUWX;
         "pkg-1.16.5-1.8-fabric" = _sknRXzzq;
         "pkg-1.18.2-1.8-fabric" = _gNzSAUtK;
         "pkg-1.19.2-1.9-fabric" = _xrwVeXL9;
@@ -533,7 +543,8 @@ let
         "pkg-26.3.0-3.6-fabric+forge+neo" = _uXdDvbV3;
         "pkg-26.1.2-3.6-fabric+forge+neo" = _u45ffY0T;
         "pkg-26.4.0-3.6-fabric+forge+neo" = _qQRXK96X;
-        "default" = _qQRXK96X;
+        "pkg-26.4.1-3.6-fabric+forge+neo" = _fRr7IUWX;
+        "default" = _fRr7IUWX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fall-through-slime";

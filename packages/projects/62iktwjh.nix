@@ -226,6 +226,11 @@ let
             "file" = "nbteditor-2.0.14+26.3.jar";
             "hash" = "sha512-2/Z4HG5MAQHVY51gIFcJcHZNIWGOykZfx0aJIAL9WBBr2vN7pX/Wx8GiN9kCdZPATTT8kg5bW0VbYRcr7jEUXA==";
         };
+        _yeJFzVrV = {
+            "id" = "yeJFzVrV";
+            "file" = "nbteditor-2.0.14+26.4.jar";
+            "hash" = "sha512-tCccCHdtLz/lwtNPEkDfhOSoegIMN1srrKaX7uhKccpoZ41X4+X9l4WlrqLssYqNaQjzWVlE02G7UfYCaI8Amg==";
+        };
     in {
         "KM5XDZkO" = _KM5XDZkO;
         "5l8kpnsY" = _5l8kpnsY;
@@ -272,6 +277,7 @@ let
         "powBC6oY" = _powBC6oY;
         "IveOFROH" = _IveOFROH;
         "Cdv6Ee3F" = _Cdv6Ee3F;
+        "yeJFzVrV" = _yeJFzVrV;
         "fabric-1.21.11" = _LYNu3dqn;
         "fabric-26.1" = _powBC6oY;
         "fabric-26.1.1" = _powBC6oY;
@@ -279,6 +285,8 @@ let
         "fabric-1.21.10" = _xK7iNnnB;
         "fabric-26.2" = _IveOFROH;
         "fabric-26.3" = _Cdv6Ee3F;
+        "fabric-26.4.1" = _yeJFzVrV;
+        "fabric-26.4" = _yeJFzVrV;
         "pkg-2.0.3" = _KM5XDZkO;
         "pkg-2.0.4+1.21.11" = _5l8kpnsY;
         "pkg-2.0.5+1.21.11" = _bMjYSabg;
@@ -324,7 +332,8 @@ let
         "pkg-2.0.14+26.1.2" = _powBC6oY;
         "pkg-2.0.14+26.2" = _IveOFROH;
         "pkg-2.0.14+26.3" = _Cdv6Ee3F;
-        "default" = _Cdv6Ee3F;
+        "pkg-2.0.14+26.4" = _yeJFzVrV;
+        "default" = _yeJFzVrV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nbteditor-port";

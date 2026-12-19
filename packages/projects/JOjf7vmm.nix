@@ -76,6 +76,16 @@ let
             "file" = "MC-Chaos-Datapack-v1.7-Fabric.jar";
             "hash" = "sha512-MZhCj6UiE9ht924dC7AAR5Azh9uwXkPV/lnuu23RKkT+Mu7pFlevIt5Ic7OQAGLSw+4nhcLSCRsCnBnnXyv72A==";
         };
+        _qC7QsAEG = {
+            "id" = "qC7QsAEG";
+            "file" = "MC-Chaos-Datapack-v1.7.1.zip";
+            "hash" = "sha512-1P8eAkPNYFvIwWYcqHycdxbIqkq8Hypnh0Hh7oEphlrKbnPorKxRrdRSgpSPqJ8F9pbtWAn6a4be3Jrz7ff6gA==";
+        };
+        _Wyic678g = {
+            "id" = "Wyic678g";
+            "file" = "MC-Chaos-Datapack-v1.7.1-Fabric.jar";
+            "hash" = "sha512-W05+pusyCvpO3xgTrsAdIflMAY9hCRdd8GHKWh+PlmjmzouZrSNoo4JprlE5xWFumF3CJGAEFX2kp5tziGcfWQ==";
+        };
     in {
         "EjGVa6pg" = _EjGVa6pg;
         "eQFhUQFD" = _eQFhUQFD;
@@ -92,13 +102,17 @@ let
         "TGE1fsrR" = _TGE1fsrR;
         "hm9qnJOQ" = _hm9qnJOQ;
         "GyXJe49J" = _GyXJe49J;
+        "qC7QsAEG" = _qC7QsAEG;
+        "Wyic678g" = _Wyic678g;
         "datapack-1.21.6" = _eQFhUQFD;
         "datapack-1.21.10" = _QGwPTSqK;
         "datapack-1.21.9" = _QGwPTSqK;
         "datapack-1.21.11" = _DW9d4aNm;
         "datapack-26.3" = _TGE1fsrR;
-        "datapack-26.4" = _hm9qnJOQ;
-        "fabric-26.4" = _GyXJe49J;
+        "datapack-26.4" = _qC7QsAEG;
+        "datapack-26.4.1" = _qC7QsAEG;
+        "fabric-26.4" = _Wyic678g;
+        "fabric-26.4.1" = _Wyic678g;
         "pkg-v1.4" = _EjGVa6pg;
         "pkg-v1.4.1" = _eQFhUQFD;
         "pkg-v1.4.2" = _QGwPTSqK;
@@ -114,7 +128,9 @@ let
         "pkg-v1.6.7" = _TGE1fsrR;
         "pkg-v1.7" = _hm9qnJOQ;
         "pkg-v1.7-Fabric" = _GyXJe49J;
-        "default" = _GyXJe49J;
+        "pkg-v1.7.1" = _qC7QsAEG;
+        "pkg-v1.7.1-Fabric" = _Wyic678g;
+        "default" = _Wyic678g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minecraft-chaos-datapack";

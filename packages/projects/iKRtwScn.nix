@@ -331,6 +331,11 @@ let
             "file" = "despawningeggshatch-26.4.0-5.0.jar";
             "hash" = "sha512-MGMCyTFdA1pKEbAEtGrfwpTCa8OqnNx8QKmlJSrLAOkijrQU3x6ozn4DZo7RDIaLjfgaKuD2H0ca0G6rEn6CpQ==";
         };
+        _PwBvhqv1 = {
+            "id" = "PwBvhqv1";
+            "file" = "despawningeggshatch-26.4.1-5.0.jar";
+            "hash" = "sha512-tx/oMzkbtgoRGqS6OreB4xTnl22pTyIUV2YnL3nwPjFOIhBshJ5E/Ej2goVZ8MHPjEnTCa4Z88DogfvF9+xCNg==";
+        };
     in {
         "3G1UKFNE" = _3G1UKFNE;
         "MgdksrZZ" = _MgdksrZZ;
@@ -398,6 +403,7 @@ let
         "Jl6CBE95" = _Jl6CBE95;
         "xAKXQ8fv" = _xAKXQ8fv;
         "d1HPDR4i" = _d1HPDR4i;
+        "PwBvhqv1" = _PwBvhqv1;
         "fabric-1.16.5" = _ZhH1M91c;
         "fabric-1.18.2" = _L7qKaSRo;
         "fabric-1.19.2" = _OxJ3LkHD;
@@ -428,6 +434,7 @@ let
         "fabric-26.2" = _7QR7ko1N;
         "fabric-26.3" = _xAKXQ8fv;
         "fabric-26.4" = _d1HPDR4i;
+        "fabric-26.4.1" = _PwBvhqv1;
         "forge-1.16.5" = _reovHRWf;
         "forge-1.18.2" = _L7qKaSRo;
         "forge-1.19.2" = _OxJ3LkHD;
@@ -456,6 +463,7 @@ let
         "forge-26.2" = _7QR7ko1N;
         "forge-26.3" = _xAKXQ8fv;
         "forge-26.4" = _d1HPDR4i;
+        "forge-26.4.1" = _PwBvhqv1;
         "quilt-1.18.2" = _L7qKaSRo;
         "quilt-1.19.2" = _OxJ3LkHD;
         "quilt-1.19.3" = _CHIGXzXz;
@@ -485,6 +493,7 @@ let
         "quilt-26.2" = _7QR7ko1N;
         "quilt-26.3" = _xAKXQ8fv;
         "quilt-26.4" = _d1HPDR4i;
+        "quilt-26.4.1" = _PwBvhqv1;
         "neoforge-1.20.2" = _D911gG2P;
         "neoforge-1.20.1" = _rRzpOyys;
         "neoforge-1.20.3" = _zitebOP6;
@@ -509,6 +518,7 @@ let
         "neoforge-26.2" = _7QR7ko1N;
         "neoforge-26.3" = _xAKXQ8fv;
         "neoforge-26.4" = _d1HPDR4i;
+        "neoforge-26.4.1" = _PwBvhqv1;
         "pkg-1.16.5-2.7-fabric" = _3G1UKFNE;
         "pkg-1.18.2-2.7-fabric" = _MgdksrZZ;
         "pkg-1.19.2-2.8-fabric" = _hBfvlQD9;
@@ -575,7 +585,8 @@ let
         "pkg-26.1.2-5.0-fabric+forge+neo" = _Jl6CBE95;
         "pkg-26.3.0-5.0-fabric+forge+neo" = _xAKXQ8fv;
         "pkg-26.4.0-5.0-fabric+forge+neo" = _d1HPDR4i;
-        "default" = _d1HPDR4i;
+        "pkg-26.4.1-5.0-fabric+forge+neo" = _PwBvhqv1;
+        "default" = _PwBvhqv1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "despawning-eggs-hatch";

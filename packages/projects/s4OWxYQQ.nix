@@ -386,6 +386,16 @@ let
             "file" = "irons_spellbooks-1.21.1-3.16.4.jar";
             "hash" = "sha512-BTCZV+o/7jXDN7ABuKbZ1Fei0pnxw2qzdt4Y+uEKjXrmFoiwp0bd3hVme6tTJieZnnyK4UDyPpr3IcSg5kLZVw==";
         };
+        _ZRR0xe46 = {
+            "id" = "ZRR0xe46";
+            "file" = "irons_spellbooks-1.21.1-3.16.5.jar";
+            "hash" = "sha512-/I6xmO4HJ2VxmtUgpFMk68Nd8itjI9aJroFKAzlT3X7TeNpxNgX8aYrClizq1W9Y879dDh8OhmBMb6Qp/bf/7A==";
+        };
+        _4GspUk0R = {
+            "id" = "4GspUk0R";
+            "file" = "irons_spellbooks-1.20.1-3.16.5.jar";
+            "hash" = "sha512-omCrsD9HMNDw/4fqdGn8ECZ54uKh+y30eZ6EIjUqZDEIQwWCEAhVmyhfhDtTrQOw6ay5lwf3FIvW+QT/C2HS/A==";
+        };
     in {
         "AnHXUuLL" = _AnHXUuLL;
         "kKaesIoI" = _kKaesIoI;
@@ -464,13 +474,15 @@ let
         "slKLosTb" = _slKLosTb;
         "cBUZsds9" = _cBUZsds9;
         "Gzh2DpBL" = _Gzh2DpBL;
+        "ZRR0xe46" = _ZRR0xe46;
+        "4GspUk0R" = _4GspUk0R;
         "forge-1.19.2" = _vStuMBk4;
         "forge-1.18.2" = _EhvXZOsI;
-        "forge-1.20.1" = _cBUZsds9;
+        "forge-1.20.1" = _4GspUk0R;
         "neoforge-1.20.1" = _5N3s3wn6;
         "neoforge-1.19.2" = _NrxK8xqM;
         "neoforge-1.21" = _lWV4r0pV;
-        "neoforge-1.21.1" = _Gzh2DpBL;
+        "neoforge-1.21.1" = _ZRR0xe46;
         "pkg-1.1.3" = _AnHXUuLL;
         "pkg-1.19.2-1.1.4" = _kKaesIoI;
         "pkg-1.18.2-1.1.4" = _4exdsSoN;
@@ -548,7 +560,9 @@ let
         "pkg-1.21.1-3.16.3" = _slKLosTb;
         "pkg-1.20.1-3.16.4" = _cBUZsds9;
         "pkg-1.21.1-3.16.4" = _Gzh2DpBL;
-        "default" = _Gzh2DpBL;
+        "pkg-1.21.1-3.16.5" = _ZRR0xe46;
+        "pkg-1.20.1-3.16.5" = _4GspUk0R;
+        "default" = _4GspUk0R;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "irons-spells-n-spellbooks";

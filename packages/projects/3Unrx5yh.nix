@@ -196,6 +196,16 @@ let
             "file" = "lostsouls-1.20-4.1.7.jar";
             "hash" = "sha512-tUs4KQGzR7YDflW7LwYR/ISMdpIXdwpjGtQrxR7npgvjS96az5X8n4dJzbyYcr5lHCgkjg0hws/gPckoUDfRLQ==";
         };
+        _sXJH00Rc = {
+            "id" = "sXJH00Rc";
+            "file" = "lostsouls-1.20-4.1.8.jar";
+            "hash" = "sha512-lC+sz9MYX/gwXKZiPx4fLty6D4SO0LbOXntd83HuqjkOiByfqfX2yEHLm3T1bHf+YAt8ogjQJMflY+VTnixmow==";
+        };
+        _ogXCRRh0 = {
+            "id" = "ogXCRRh0";
+            "file" = "lostsouls-1.21-5.0.2.jar";
+            "hash" = "sha512-oxhwGXKpFV3AYI5Nt1rzGPbOeHq6oq8jfP85aPoK8daexq/HvHw7cz3mT4dRxmWDegDW91kD4Tqa1tAFCpHPEg==";
+        };
     in {
         "hCw742ys" = _hCw742ys;
         "2zapE0ML" = _2zapE0ML;
@@ -236,14 +246,16 @@ let
         "bKQM8Qaf" = _bKQM8Qaf;
         "Wy7VzpLb" = _Wy7VzpLb;
         "bAvI8nDc" = _bAvI8nDc;
+        "sXJH00Rc" = _sXJH00Rc;
+        "ogXCRRh0" = _ogXCRRh0;
         "forge-1.12" = _8YPgeIYh;
         "forge-1.12.1" = _134s8c5A;
         "forge-1.12.2" = _wh0WJ7Ln;
         "forge-1.18.2" = _Npng2lyk;
         "forge-1.19.2" = _6g57lEMg;
         "forge-1.19.3" = _ZBCtTft5;
-        "forge-1.20.1" = _bAvI8nDc;
-        "neoforge-1.21.1" = _Wy7VzpLb;
+        "forge-1.20.1" = _sXJH00Rc;
+        "neoforge-1.21.1" = _ogXCRRh0;
         "pkg-1.12-0.0.1beta" = _hCw742ys;
         "pkg-1.12-0.0.2beta" = _2zapE0ML;
         "pkg-1.12-1.0.0" = _8YPgeIYh;
@@ -281,7 +293,9 @@ let
         "pkg-1.20-4.1.6" = _bKQM8Qaf;
         "pkg-1.21-5.0.1" = _Wy7VzpLb;
         "pkg-1.20-4.1.7" = _bAvI8nDc;
-        "default" = _bAvI8nDc;
+        "pkg-1.20-4.1.8" = _sXJH00Rc;
+        "pkg-1.21-5.0.2" = _ogXCRRh0;
+        "default" = _ogXCRRh0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lost-souls";

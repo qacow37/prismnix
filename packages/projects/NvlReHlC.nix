@@ -261,6 +261,16 @@ let
             "file" = "arcanelanterns-v26.3.1-mc26.3.x+fabric.jar";
             "hash" = "sha512-qXIN3sm0v42MIe8qpIF1TyxOGg8Zyp+sHe13A3idf5zki4c1crlqxCm6Brw401f3X0SjFcM+ozY0A3Q1A3SyEw==";
         };
+        _BCCA3ZwK = {
+            "id" = "BCCA3ZwK";
+            "file" = "arcanelanterns-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-wTFYWjOgWVXfKfbS/idUxCFciC4aCBIq1nFbQMBBuhYM8ofit7vKwM7Txk588/do/H8Qa5cG5bh1U65BeEZ5bA==";
+        };
+        _HiY30UsC = {
+            "id" = "HiY30UsC";
+            "file" = "arcanelanterns-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-h84DVBabO1lIpZ00ma7pjaFBx5g1nYhqn73jZA4hW4nmo1q9INo98dll1+nixaHRa2jTzT4qcUFaGU0YvT1HxQ==";
+        };
     in {
         "b9MU8EMD" = _b9MU8EMD;
         "9vQ96dri" = _9vQ96dri;
@@ -314,6 +324,8 @@ let
         "CaMkYKXT" = _CaMkYKXT;
         "o6pca8ky" = _o6pca8ky;
         "Pq8SSaU0" = _Pq8SSaU0;
+        "BCCA3ZwK" = _BCCA3ZwK;
+        "HiY30UsC" = _HiY30UsC;
         "forge-1.19.2" = _b9MU8EMD;
         "forge-1.19.3" = _7ZgAqAeV;
         "forge-1.19.4" = _MMn2uXQe;
@@ -340,6 +352,7 @@ let
         "fabric-26.1.2" = _LElAN5fG;
         "fabric-26.2" = _j6polruZ;
         "fabric-26.3" = _Pq8SSaU0;
+        "fabric-26.4" = _HiY30UsC;
         "neoforge-1.20.4" = _Y1TZTEDB;
         "neoforge-1.21.1" = _NRXn1TLg;
         "neoforge-1.21.3" = _QvKGf0j0;
@@ -355,6 +368,7 @@ let
         "neoforge-26.1.2" = _guv2ye9z;
         "neoforge-26.2" = _K9ZIcuE6;
         "neoforge-26.3" = _o6pca8ky;
+        "neoforge-26.4" = _BCCA3ZwK;
         "pkg-v4.0.0-1.19.2-Forge" = _b9MU8EMD;
         "pkg-v4.0.0-1.19.2-Fabric" = _9vQ96dri;
         "pkg-v5.0.0-1.19.3-Fabric" = _HDzYIADk;
@@ -396,7 +410,8 @@ let
         "pkg-26.1.1" = _guv2ye9z;
         "pkg-26.3.0" = _CaMkYKXT;
         "pkg-26.3.1" = _Pq8SSaU0;
-        "default" = _Pq8SSaU0;
+        "pkg-26.4.0" = _HiY30UsC;
+        "default" = _HiY30UsC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arcane-lanterns";

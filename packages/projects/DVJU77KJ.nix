@@ -266,6 +266,11 @@ let
             "file" = "bedrock-bridging-1.2.jar";
             "hash" = "sha512-57bKd8xsP5Gfl5eJr2gOSWM7+gVyh/JOl+SIXZSX8frGgs9y8mfFOQsSPRomvqafWEHrfINyoOMQs/ei+PNS8A==";
         };
+        _5v4EQHiQ = {
+            "id" = "5v4EQHiQ";
+            "file" = "bedrock-bridging-1.2.jar";
+            "hash" = "sha512-Y4oOtrduYHx6dHmRMo1fSn2Ajn76oREoxPGlhQzqEUiN2WgHQrwhWmaeyDrMvLpuG5Jnq2qCOsodizoCwzauxQ==";
+        };
     in {
         "jj1sQCTX" = _jj1sQCTX;
         "N6mFxPYT" = _N6mFxPYT;
@@ -320,6 +325,7 @@ let
         "PpzI9IMm" = _PpzI9IMm;
         "JV6B0BW9" = _JV6B0BW9;
         "9oFdKrEH" = _9oFdKrEH;
+        "5v4EQHiQ" = _5v4EQHiQ;
         "datapack-1.20" = _jj1sQCTX;
         "datapack-1.20.1" = _jj1sQCTX;
         "datapack-1.20.2" = _GlYpsxEm;
@@ -367,9 +373,10 @@ let
         "fabric-26.1" = _PpzI9IMm;
         "fabric-26.1.1" = _PpzI9IMm;
         "fabric-26.1.2" = _PpzI9IMm;
-        "fabric-26.2" = _9oFdKrEH;
-        "fabric-26.4" = _9oFdKrEH;
-        "fabric-26.3" = _9oFdKrEH;
+        "fabric-26.2" = _5v4EQHiQ;
+        "fabric-26.4" = _5v4EQHiQ;
+        "fabric-26.3" = _5v4EQHiQ;
+        "fabric-26.4.1" = _5v4EQHiQ;
         "forge-1.20" = _N6mFxPYT;
         "forge-1.20.1" = _N6mFxPYT;
         "forge-1.20.2" = _9tujCWWG;
@@ -392,9 +399,10 @@ let
         "forge-26.1" = _PpzI9IMm;
         "forge-26.1.1" = _PpzI9IMm;
         "forge-26.1.2" = _PpzI9IMm;
-        "forge-26.2" = _9oFdKrEH;
-        "forge-26.4" = _9oFdKrEH;
-        "forge-26.3" = _9oFdKrEH;
+        "forge-26.2" = _5v4EQHiQ;
+        "forge-26.4" = _5v4EQHiQ;
+        "forge-26.3" = _5v4EQHiQ;
+        "forge-26.4.1" = _5v4EQHiQ;
         "neoforge-1.20" = _N6mFxPYT;
         "neoforge-1.20.1" = _N6mFxPYT;
         "neoforge-1.20.2" = _9tujCWWG;
@@ -417,9 +425,10 @@ let
         "neoforge-26.1" = _PpzI9IMm;
         "neoforge-26.1.1" = _PpzI9IMm;
         "neoforge-26.1.2" = _PpzI9IMm;
-        "neoforge-26.2" = _9oFdKrEH;
-        "neoforge-26.4" = _9oFdKrEH;
-        "neoforge-26.3" = _9oFdKrEH;
+        "neoforge-26.2" = _5v4EQHiQ;
+        "neoforge-26.4" = _5v4EQHiQ;
+        "neoforge-26.3" = _5v4EQHiQ;
+        "neoforge-26.4.1" = _5v4EQHiQ;
         "quilt-1.20" = _N6mFxPYT;
         "quilt-1.20.1" = _N6mFxPYT;
         "quilt-1.20.2" = _9tujCWWG;
@@ -442,9 +451,10 @@ let
         "quilt-26.1" = _PpzI9IMm;
         "quilt-26.1.1" = _PpzI9IMm;
         "quilt-26.1.2" = _PpzI9IMm;
-        "quilt-26.2" = _9oFdKrEH;
-        "quilt-26.4" = _9oFdKrEH;
-        "quilt-26.3" = _9oFdKrEH;
+        "quilt-26.2" = _5v4EQHiQ;
+        "quilt-26.4" = _5v4EQHiQ;
+        "quilt-26.3" = _5v4EQHiQ;
+        "quilt-26.4.1" = _5v4EQHiQ;
         "pkg-0.1" = _yfBRpUBC;
         "pkg-0.1+mod" = _pgv3IZIN;
         "pkg-0.2" = _doYxVEWu;
@@ -454,8 +464,8 @@ let
         "pkg-1.1" = _BHbay1xi;
         "pkg-1.1+mod" = _AdGDZQrV;
         "pkg-1.2" = _JV6B0BW9;
-        "pkg-1.2+mod" = _9oFdKrEH;
-        "default" = _9oFdKrEH;
+        "pkg-1.2+mod" = _5v4EQHiQ;
+        "default" = _5v4EQHiQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bedrock-bridging";

@@ -131,6 +131,31 @@ let
             "file" = "mca-ev-compat-26.3-5.0.0-beta.2.jar";
             "hash" = "sha512-pAO23z0QH8GYZbROW7/AocHkVyZtOjQ8NHZrct2ExUH9nQVZoLQEv8Ej3BpwiDrmWVQpnn8EBr60VOhhVcRIQg==";
         };
+        _vWRhZU1J = {
+            "id" = "vWRhZU1J";
+            "file" = "mca-ev-compat-26.3-5.0.0-beta.9.jar";
+            "hash" = "sha512-5fKQFHRbEWdPxHhx5KcgrZwjp4yTCGjfsv8+l40fBZc3/bxnMLQGdNjeT72USxUe1mNI8r+jTmd6K6xuXAthOw==";
+        };
+        _HrWt46Lb = {
+            "id" = "HrWt46Lb";
+            "file" = "mca-ev-compat-26.2-4.0.0-beta.10.jar";
+            "hash" = "sha512-fN7THdB94soqSVLpVlRRWxNeANMrs9NucI1xwEYvZ2D0I37ye/0od7aaGxx+nrtlXDbQ2jSPH98+1E3jtupksQ==";
+        };
+        _UxDdxg9L = {
+            "id" = "UxDdxg9L";
+            "file" = "mca-ev-compat-26.1.2-3.2.0-beta.9.jar";
+            "hash" = "sha512-VVMx0AF0qKPAHRleVjOIwWvEoEkS1+/vIOrG0jRNpEjVwYGMJ7rNREsbeUVhinxl+6wj6rapLwkh2F0yALSnLA==";
+        };
+        _YQLNcVUw = {
+            "id" = "YQLNcVUw";
+            "file" = "mca-ev-compat-1.21.1-2.3.1-beta.10.jar";
+            "hash" = "sha512-BScy9F/li9iKu1UK6K/dG1MmffeCPbtG4BbxivLSvL2VsSOp+cevYiaytx+eEnoFsq07iGB4MRgNxLwdYT9AJw==";
+        };
+        _KN4CpXq3 = {
+            "id" = "KN4CpXq3";
+            "file" = "mca-ev-compat-1.20.1-1.2.3-beta.5.jar";
+            "hash" = "sha512-FYio+DGguUc1BSaHDgqEWjF4hkHlcuUIjyA275HAQ/RqjxatItKCcv12bnaET/sILwyzHSVyCZ9EbzROU4ryAg==";
+        };
     in {
         "CHLYlFmg" = _CHLYlFmg;
         "zcUGc31f" = _zcUGc31f;
@@ -158,7 +183,12 @@ let
         "ql8VqBpf" = _ql8VqBpf;
         "vwpthx7o" = _vwpthx7o;
         "9DD24Z7f" = _9DD24Z7f;
-        "forge-1.20.1" = _PKekHdfr;
+        "vWRhZU1J" = _vWRhZU1J;
+        "HrWt46Lb" = _HrWt46Lb;
+        "UxDdxg9L" = _UxDdxg9L;
+        "YQLNcVUw" = _YQLNcVUw;
+        "KN4CpXq3" = _KN4CpXq3;
+        "forge-1.20.1" = _KN4CpXq3;
         "forge-1.16.5" = _hPQAxsoh;
         "forge-1.17.1" = _CpKIU6GG;
         "forge-1.18" = _pEABz2kd;
@@ -171,10 +201,10 @@ let
         "forge-1.19.4" = _yKXXJ85F;
         "forge-1.20" = _kG7x2CjQ;
         "forge-1.20.2" = _FdcBVRz2;
-        "neoforge-1.21.1" = _djVUfSJ8;
-        "neoforge-26.1.2" = _ql8VqBpf;
-        "neoforge-26.2" = _vwpthx7o;
-        "neoforge-26.3" = _9DD24Z7f;
+        "neoforge-1.21.1" = _YQLNcVUw;
+        "neoforge-26.1.2" = _UxDdxg9L;
+        "neoforge-26.2" = _HrWt46Lb;
+        "neoforge-26.3" = _vWRhZU1J;
         "pkg-1.0.0" = _CHLYlFmg;
         "pkg-2.0.0" = _zcUGc31f;
         "pkg-1.1.0" = _MqRtOqPK;
@@ -201,7 +231,12 @@ let
         "pkg-26.1.2-3.2.0" = _ql8VqBpf;
         "pkg-26.2-4.0.0-beta.3" = _vwpthx7o;
         "pkg-26.3-5.0.0-beta.2" = _9DD24Z7f;
-        "default" = _9DD24Z7f;
+        "pkg-26.3-5.0.0-beta.9" = _vWRhZU1J;
+        "pkg-26.2-4.0.0-beta.10" = _HrWt46Lb;
+        "pkg-26.1.2-3.2.0-beta.9" = _UxDdxg9L;
+        "pkg-1.21.1-2.3.1-beta.10" = _YQLNcVUw;
+        "pkg-1.20.1-1.2.3-beta.5" = _KN4CpXq3;
+        "default" = _KN4CpXq3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mca-reborn-x-easy-villagers-compat";

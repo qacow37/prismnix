@@ -411,6 +411,11 @@ let
             "file" = "configurableextramobdrops-26.4.0-4.1.jar";
             "hash" = "sha512-k/XPJuZX4PInPE4HISy8E2c9KXiEbJJkdy5UE5VBg6/6P1rGkquv314H1PTMBb/vWtadxB11dow7fbTYvvRSkw==";
         };
+        _8umrZvLz = {
+            "id" = "8umrZvLz";
+            "file" = "configurableextramobdrops-26.4.1-4.1.jar";
+            "hash" = "sha512-czLNb+1+5XYsADlT0yZbkhD/FPvcf67gpoK6PAAx5uDu5BzN/7VQL6Awz8S3vVRga8SOhCnsOTWyjhHNxJxCHQ==";
+        };
     in {
         "Mj6sldJ7" = _Mj6sldJ7;
         "ZzaFDpRs" = _ZzaFDpRs;
@@ -494,6 +499,7 @@ let
         "Pebpy5Zt" = _Pebpy5Zt;
         "Fm71T3FD" = _Fm71T3FD;
         "YPtbIiTG" = _YPtbIiTG;
+        "8umrZvLz" = _8umrZvLz;
         "fabric-1.16.5" = _BDCcbwG6;
         "fabric-1.18.2" = _xkrDIUeL;
         "fabric-1.19.2" = _nVq2NnXu;
@@ -524,6 +530,7 @@ let
         "fabric-26.2" = _DiB2bDK7;
         "fabric-26.3" = _Fm71T3FD;
         "fabric-26.4" = _YPtbIiTG;
+        "fabric-26.4.1" = _8umrZvLz;
         "forge-1.16.5" = _AWrwIVUT;
         "forge-1.18.2" = _xkrDIUeL;
         "forge-1.19.2" = _nVq2NnXu;
@@ -552,6 +559,7 @@ let
         "forge-26.2" = _DiB2bDK7;
         "forge-26.3" = _Fm71T3FD;
         "forge-26.4" = _YPtbIiTG;
+        "forge-26.4.1" = _8umrZvLz;
         "quilt-1.18.2" = _xkrDIUeL;
         "quilt-1.19.2" = _nVq2NnXu;
         "quilt-1.19.3" = _PplOVXSK;
@@ -581,6 +589,7 @@ let
         "quilt-26.2" = _DiB2bDK7;
         "quilt-26.3" = _Fm71T3FD;
         "quilt-26.4" = _YPtbIiTG;
+        "quilt-26.4.1" = _8umrZvLz;
         "neoforge-1.20.2" = _2THy6rch;
         "neoforge-1.20.1" = _Y6mxASx7;
         "neoforge-1.20.3" = _uZVOHQCZ;
@@ -605,6 +614,7 @@ let
         "neoforge-26.2" = _DiB2bDK7;
         "neoforge-26.3" = _Fm71T3FD;
         "neoforge-26.4" = _YPtbIiTG;
+        "neoforge-26.4.1" = _8umrZvLz;
         "pkg-1.16.5-2.2-fabric" = _Mj6sldJ7;
         "pkg-1.18.2-2.2-fabric" = _ZzaFDpRs;
         "pkg-1.19.2-2.3-fabric" = _eV6KBmtO;
@@ -687,7 +697,8 @@ let
         "pkg-26.1.2-4.1-fabric+forge+neo" = _Pebpy5Zt;
         "pkg-26.3.0-4.1-fabric+forge+neo" = _Fm71T3FD;
         "pkg-26.4.0-4.1-fabric+forge+neo" = _YPtbIiTG;
-        "default" = _YPtbIiTG;
+        "pkg-26.4.1-4.1-fabric+forge+neo" = _8umrZvLz;
+        "default" = _8umrZvLz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "configurable-extra-mob-drops";

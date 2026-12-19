@@ -111,6 +111,11 @@ let
             "file" = "armor_Hud-0.10-26.3.jar";
             "hash" = "sha512-rTS7Ex4Bp7DX1j1lR5h8IH5yUFdYA+221FPBzpCmtKEChPSRYMTE45bPzBKloRAIGQje3I2El9e6foAv5BrdDw==";
         };
+        _19n4Zdn3 = {
+            "id" = "19n4Zdn3";
+            "file" = "armor_Hud-0.10-26.4.jar";
+            "hash" = "sha512-dTrkeMhMrewxwAflEASoVvwZxrTaOIepAXCXs/rud9JMergjdkabjYFTT77mGIWBPnnb0Nnmljh22yXeC0M1Yw==";
+        };
     in {
         "W7yGd7RJ" = _W7yGd7RJ;
         "nhsSoC90" = _nhsSoC90;
@@ -134,6 +139,7 @@ let
         "bQltCeHj" = _bQltCeHj;
         "Ift7jjLK" = _Ift7jjLK;
         "OqsqQoGx" = _OqsqQoGx;
+        "19n4Zdn3" = _19n4Zdn3;
         "fabric-1.21.6" = _zy8poZRv;
         "fabric-1.21.7" = _zy8poZRv;
         "fabric-1.21.8" = _zy8poZRv;
@@ -147,6 +153,8 @@ let
         "fabric-26.1.2" = _yiUteFLW;
         "fabric-26.2" = _bQltCeHj;
         "fabric-26.3" = _OqsqQoGx;
+        "fabric-26.4" = _19n4Zdn3;
+        "fabric-26.4.1" = _19n4Zdn3;
         "pkg-0.1.0" = _W7yGd7RJ;
         "pkg-0.2.0" = _nhsSoC90;
         "pkg-0.3.0" = _cbQlpSCx;
@@ -163,8 +171,8 @@ let
         "pkg-0.8.1." = _l3QKJk1s;
         "pkg-0.9-Beta-PRE-RELEASE" = _4L4c6p2S;
         "pkg-0.9" = _Ift7jjLK;
-        "pkg-0.10" = _OqsqQoGx;
-        "default" = _OqsqQoGx;
+        "pkg-0.10" = _19n4Zdn3;
+        "default" = _19n4Zdn3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-hud-by-mcjunky33";

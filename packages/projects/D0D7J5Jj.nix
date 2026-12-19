@@ -166,6 +166,16 @@ let
             "file" = "coordshud-1.2.8-mc26.1.jar";
             "hash" = "sha512-ihBvzNxiulLrd395YlhrbfuuFvxC7UxTqZOFtRYyqvjeZUFQB2aup1NwoZkb63uITcLqicEtJvfE03V4FgsNAw==";
         };
+        _HLFK4NBK = {
+            "id" = "HLFK4NBK";
+            "file" = "coordshud-1.2.9+mc26.1.jar";
+            "hash" = "sha512-wuqojYPkYuCmCkhkO18GQvqKP0upD40dnYNE+2Vm925qTAYXnIGwDMvssRQ5qpwj6XXfNMGgtzD5lxhRydw/GQ==";
+        };
+        _yIFidz6B = {
+            "id" = "yIFidz6B";
+            "file" = "coordshud-1.2.9+mc26.4.jar";
+            "hash" = "sha512-Nd3poeyuXzBJ/vMzgVvHdUbJLRNMYzZhBzuqVkVAe/o6vOdSXqhN+VHBWLOf9AR0uanHO1hbk4zUjY2rzsx8LA==";
+        };
     in {
         "awFtyaMm" = _awFtyaMm;
         "Zndsvggp" = _Zndsvggp;
@@ -200,6 +210,8 @@ let
         "JzAwj9BR" = _JzAwj9BR;
         "qlx2hPDP" = _qlx2hPDP;
         "Cq1cSSdf" = _Cq1cSSdf;
+        "HLFK4NBK" = _HLFK4NBK;
+        "yIFidz6B" = _yIFidz6B;
         "fabric-1.20.4" = _Ucn6F0KQ;
         "fabric-1.20.5" = _2FMrFVJj;
         "fabric-1.20.6" = _2FMrFVJj;
@@ -215,10 +227,13 @@ let
         "fabric-1.21.9" = _JzAwj9BR;
         "fabric-1.21.10" = _JzAwj9BR;
         "fabric-1.21.11" = _JzAwj9BR;
-        "fabric-26.1" = _Cq1cSSdf;
-        "fabric-26.1.1" = _Cq1cSSdf;
-        "fabric-26.1.2" = _Cq1cSSdf;
-        "fabric-26.2" = _Cq1cSSdf;
+        "fabric-26.1" = _HLFK4NBK;
+        "fabric-26.1.1" = _HLFK4NBK;
+        "fabric-26.1.2" = _HLFK4NBK;
+        "fabric-26.2" = _HLFK4NBK;
+        "fabric-26.3" = _HLFK4NBK;
+        "fabric-26.4" = _yIFidz6B;
+        "fabric-26.4.1" = _yIFidz6B;
         "quilt-1.20.4" = _Ucn6F0KQ;
         "quilt-1.20.5" = _2FMrFVJj;
         "quilt-1.20.6" = _2FMrFVJj;
@@ -234,10 +249,13 @@ let
         "quilt-1.21.9" = _JzAwj9BR;
         "quilt-1.21.10" = _JzAwj9BR;
         "quilt-1.21.11" = _JzAwj9BR;
-        "quilt-26.1" = _Cq1cSSdf;
-        "quilt-26.1.1" = _Cq1cSSdf;
-        "quilt-26.1.2" = _Cq1cSSdf;
-        "quilt-26.2" = _Cq1cSSdf;
+        "quilt-26.1" = _HLFK4NBK;
+        "quilt-26.1.1" = _HLFK4NBK;
+        "quilt-26.1.2" = _HLFK4NBK;
+        "quilt-26.2" = _HLFK4NBK;
+        "quilt-26.3" = _HLFK4NBK;
+        "quilt-26.4" = _yIFidz6B;
+        "quilt-26.4.1" = _yIFidz6B;
         "pkg-1.0.0-mc1.20.4" = _awFtyaMm;
         "pkg-1.1.0-mc1.20.4" = _Zndsvggp;
         "pkg-1.1.0-mc1.20.5" = _b0aIpMxQ;
@@ -271,7 +289,9 @@ let
         "pkg-1.2.7-mc1.21.9" = _JzAwj9BR;
         "pkg-1.2.7-mc1.21.6" = _qlx2hPDP;
         "pkg-1.2.8-mc26.1" = _Cq1cSSdf;
-        "default" = _Cq1cSSdf;
+        "pkg-1.2.9+mc26.1" = _HLFK4NBK;
+        "pkg-1.2.9+mc26.4" = _yIFidz6B;
+        "default" = _yIFidz6B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coords-hud";

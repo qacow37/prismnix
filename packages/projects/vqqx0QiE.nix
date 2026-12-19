@@ -211,6 +211,46 @@ let
             "file" = "sodium_extras-2.0.0+26.4-neoforge.jar";
             "hash" = "sha512-5Ih2Yuyg/IB3vGHS/gCxQmHozg5inWi6h2Cbbv4q/QqdvKfGy/71zGtzrldsG8NKd/rc78uNcNptTglU3r4sSg==";
         };
+        _rswnGV1s = {
+            "id" = "rswnGV1s";
+            "file" = "sodium_extras-2.0.1+1.20.1-fabric.jar";
+            "hash" = "sha512-d6GX/PYWVwOc2EM7MKoyviZZQwhc561yZxh8dWIH8UWFrxjibTyLaF71fsIHCTe7vsK+sPJbEyQWb1nsP4VsXA==";
+        };
+        _4Cv5AktG = {
+            "id" = "4Cv5AktG";
+            "file" = "sodium_extras-2.0.1+1.20.1-forge.jar";
+            "hash" = "sha512-mviwPLPF4srUXslRf+4A58ON8dT2rS7yegKsuACvQA1IgZYGtNnRc5PhgIb/VDFnjAKR+7sLByTx9oDJHDylLQ==";
+        };
+        _y3Zq2Im9 = {
+            "id" = "y3Zq2Im9";
+            "file" = "sodium_extras-2.0.1+1.21.1-fabric.jar";
+            "hash" = "sha512-fQD0FfD6GulwJfrFg2cv5S/X8bQoob8C2waA9U2vDa8wkm6ZtZ3qNxrkfpohg9kTKwiw6+6LmuMnZlINZ8yW9w==";
+        };
+        _ll62idF0 = {
+            "id" = "ll62idF0";
+            "file" = "sodium_extras-2.0.1+1.21.1-neoforge.jar";
+            "hash" = "sha512-WKUIOujul31MyCIdlydliJQyxkGEpYO0NmT/kRdovi56hOrGVePmATfXTvonVAwbl0pHFmNGDM7Dw5M+ygu+kg==";
+        };
+        _DI2rbEXO = {
+            "id" = "DI2rbEXO";
+            "file" = "sodium_extras-2.0.1+26.1.2-fabric.jar";
+            "hash" = "sha512-WUy5kUoQ3HGw/lO6Ws1b2OH5Vw3f1IQcU9Zt6ATzspO98jKRUTHBD9xCfemx5/UkuJ88WyQvIwQzXRK9pq79uQ==";
+        };
+        _E7tLHElo = {
+            "id" = "E7tLHElo";
+            "file" = "sodium_extras-2.0.1+26.1.2-neoforge.jar";
+            "hash" = "sha512-8hlDlf7Yde6tIY7/5vNdw16usSkVUm5rXuTItYIlRF242kJPkWWtpAZtT/Y8dOckWl9CM3AIC5xprnhFpz87iQ==";
+        };
+        _4jGNU7gX = {
+            "id" = "4jGNU7gX";
+            "file" = "sodium_extras-2.0.1+26.4.1-neoforge.jar";
+            "hash" = "sha512-r4IuRxxbeIzD5vw1T/Y1xS8GIEFMVRm9CJe6gpuWQQUWjdF0A6yruxMRwTizleHsWaIhB1ejeLOiandb6X/UfA==";
+        };
+        _wRKGj8yq = {
+            "id" = "wRKGj8yq";
+            "file" = "sodium_extras-2.0.1+26.4.1-fabric.jar";
+            "hash" = "sha512-jdmvehA0VxbR5nS/A221C3BNca3agJt4JLH13OBkmxnpqD+8CZ/s8GuRUAttXumvWLAESUF0Cgzpfs0AEsnZQQ==";
+        };
     in {
         "Cm0TvMKe" = _Cm0TvMKe;
         "V3RQrNDi" = _V3RQrNDi;
@@ -254,20 +294,30 @@ let
         "qVY6z2GZ" = _qVY6z2GZ;
         "hzq22PNu" = _hzq22PNu;
         "BdVEbwP1" = _BdVEbwP1;
-        "neoforge-1.21.1" = _RQGEM3tb;
+        "rswnGV1s" = _rswnGV1s;
+        "4Cv5AktG" = _4Cv5AktG;
+        "y3Zq2Im9" = _y3Zq2Im9;
+        "ll62idF0" = _ll62idF0;
+        "DI2rbEXO" = _DI2rbEXO;
+        "E7tLHElo" = _E7tLHElo;
+        "4jGNU7gX" = _4jGNU7gX;
+        "wRKGj8yq" = _wRKGj8yq;
+        "neoforge-1.21.1" = _ll62idF0;
         "neoforge-1.21.4" = _eWNmCMGh;
         "neoforge-1.21.5" = _NqiMvVlc;
-        "neoforge-26.1.2" = _hzq22PNu;
+        "neoforge-26.1.2" = _E7tLHElo;
         "neoforge-26.4" = _BdVEbwP1;
-        "fabric-1.21.1" = _rsTaOeoL;
+        "neoforge-26.4.1" = _4jGNU7gX;
+        "fabric-1.21.1" = _y3Zq2Im9;
         "fabric-1.20" = _FdVKLVds;
-        "fabric-1.20.1" = _zHrg5o82;
+        "fabric-1.20.1" = _rswnGV1s;
         "fabric-1.21.4" = _YPgAqjpx;
         "fabric-1.21.5" = _EkG7CUlT;
         "fabric-26.4" = _LGy5t8XT;
-        "fabric-26.1.2" = _qVY6z2GZ;
+        "fabric-26.1.2" = _DI2rbEXO;
+        "fabric-26.4.1" = _wRKGj8yq;
         "forge-1.20" = _VNFB2Vgv;
-        "forge-1.20.1" = _xOS34uUU;
+        "forge-1.20.1" = _4Cv5AktG;
         "pkg-1.0.0" = _V3RQrNDi;
         "pkg-1.0.1" = _WgwlyWSe;
         "pkg-1.0.3" = _ozvzJdtZ;
@@ -294,7 +344,15 @@ let
         "pkg-2.0.0+26.1.2-fabric" = _qVY6z2GZ;
         "pkg-2.0.0+26.1.2-neoforge" = _hzq22PNu;
         "pkg-2.0.0+26.4-neoforge" = _BdVEbwP1;
-        "default" = _BdVEbwP1;
+        "pkg-2.0.1+1.20.1-fabric" = _rswnGV1s;
+        "pkg-2.0.1+1.20.1-forge" = _4Cv5AktG;
+        "pkg-2.0.1+1.21.1-fabric" = _y3Zq2Im9;
+        "pkg-2.0.1+1.21.1-neoforge" = _ll62idF0;
+        "pkg-2.0.1+26.1.2-fabric" = _DI2rbEXO;
+        "pkg-2.0.1+26.1.2-neoforge" = _E7tLHElo;
+        "pkg-2.0.1+26.4.1-neoforge" = _4jGNU7gX;
+        "pkg-2.0.1+26.4.1-fabric" = _wRKGj8yq;
+        "default" = _wRKGj8yq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sodium-extras";

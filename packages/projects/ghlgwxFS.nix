@@ -166,6 +166,36 @@ let
             "file" = "kurumamod-fabric-26.3-2.2.0.jar";
             "hash" = "sha512-ttOIB6JL4+9fvTwUxApsEGhXR27IN8MBkASvvUqPckuwUVutnCpesPeUBdUnzOj7zGNVqGeOlyN8A9i5Ri/2ug==";
         };
+        _VFKCzmAa = {
+            "id" = "VFKCzmAa";
+            "file" = "kurumamod-fabric-1.21.1-2.3.0.jar";
+            "hash" = "sha512-b5jplTpVzY6XAU5Pr78DivL+kLpQdv2rSeLZYBioxWmk5ueY7j72NrIz75IzzSGLqXk8Gam0qG/Z+U3EPj3Njg==";
+        };
+        _BeHzMtZD = {
+            "id" = "BeHzMtZD";
+            "file" = "kurumamod-forge-1.20.1-2.3.0.jar";
+            "hash" = "sha512-G2hJ8RpH4xuQFcxh+jVDTIxugDR8IaixfRc+gT/jcwourvncqlJf00NInpPdV8CNoGwFfLgvuESiXUGYMCH93g==";
+        };
+        _WBfl75o1 = {
+            "id" = "WBfl75o1";
+            "file" = "kurumamod-neoforge-1.21.1-2.3.0.jar";
+            "hash" = "sha512-U7eL5UUQm2NWRea7g2YE7NmbjNdginAygkS6IUrx0Sqq6D/lRholYX57oHI07+Lh+QkcL1B0MGBx1nyfhwaAKw==";
+        };
+        _NSIjUVdL = {
+            "id" = "NSIjUVdL";
+            "file" = "kurumamod-forge-26.3-2.3.0.jar";
+            "hash" = "sha512-85Wu6umadi0iOCwVR+ivu4nm+XuMHoCPlM85aq6BiDf+4cot6GkR+vtaOdQH1mjMiM5PwFwMuEnft6qxYnnk7A==";
+        };
+        _G5OPAxRg = {
+            "id" = "G5OPAxRg";
+            "file" = "kurumamod-fabric-26.3-2.3.0.jar";
+            "hash" = "sha512-i32uB6MF/n8CI72cjB/wlWqDsLVdQ50n+eKXsASmaYEJtHqffq1Vu+TrnudkTYqvSg/60yqdxnPHHUUuxY+BOA==";
+        };
+        _ZZzH9dXW = {
+            "id" = "ZZzH9dXW";
+            "file" = "kurumamod-neoforge-26.3-2.3.0.jar";
+            "hash" = "sha512-RtqB4MyACB8hllIQybN9i8FZO8eegBOXJU9pnymvC767jiwMsCo3qYtq1uM7KXUAJUru3sWEc0Wy8VeDvwi5tw==";
+        };
     in {
         "Agyy3TeE" = _Agyy3TeE;
         "FSs6HWke" = _FSs6HWke;
@@ -200,12 +230,18 @@ let
         "w4HYPJd0" = _w4HYPJd0;
         "dRlnwG5v" = _dRlnwG5v;
         "c2RkKn4m" = _c2RkKn4m;
-        "forge-1.20.1" = _sk2dTM94;
-        "forge-26.3" = _w4HYPJd0;
-        "neoforge-1.21.1" = _7VUx9RZm;
-        "neoforge-26.3" = _dRlnwG5v;
-        "fabric-1.21.1" = _3E1aXINC;
-        "fabric-26.3" = _c2RkKn4m;
+        "VFKCzmAa" = _VFKCzmAa;
+        "BeHzMtZD" = _BeHzMtZD;
+        "WBfl75o1" = _WBfl75o1;
+        "NSIjUVdL" = _NSIjUVdL;
+        "G5OPAxRg" = _G5OPAxRg;
+        "ZZzH9dXW" = _ZZzH9dXW;
+        "forge-1.20.1" = _BeHzMtZD;
+        "forge-26.3" = _NSIjUVdL;
+        "neoforge-1.21.1" = _WBfl75o1;
+        "neoforge-26.3" = _ZZzH9dXW;
+        "fabric-1.21.1" = _VFKCzmAa;
+        "fabric-26.3" = _G5OPAxRg;
         "pkg-1.1.0" = _Agyy3TeE;
         "pkg-1.2.0" = _FSs6HWke;
         "pkg-1.3.0" = _ovvtnzfo;
@@ -239,7 +275,13 @@ let
         "pkg-2.2.0-forge-26.3" = _w4HYPJd0;
         "pkg-2.2.0-neoforge-26.3" = _dRlnwG5v;
         "pkg-2.2.0-fabric-26.3" = _c2RkKn4m;
-        "default" = _c2RkKn4m;
+        "pkg-2.3.0-fabric" = _VFKCzmAa;
+        "pkg-2.3.0-forge" = _BeHzMtZD;
+        "pkg-2.3.0-neoforge" = _WBfl75o1;
+        "pkg-2.3.0-forge-26.3" = _NSIjUVdL;
+        "pkg-2.3.0-fabric-26.3" = _G5OPAxRg;
+        "pkg-2.3.0-neoforge-26.3" = _ZZzH9dXW;
+        "default" = _ZZzH9dXW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kuruma";

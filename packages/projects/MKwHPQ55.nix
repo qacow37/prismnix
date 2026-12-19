@@ -181,6 +181,16 @@ let
             "file" = "JustEnoughServerlessRecipes-fabric-26.3-0.1.1.0.jar";
             "hash" = "sha512-fHKoC5FIeJTDNGwrmLhNZotY8Y8O7yOjAJrMvhJG3H/k8IQNaBKXQ2h3DNWQGprkto+jlHv2PU39nGpCZE1h7Q==";
         };
+        _1yLV6iFP = {
+            "id" = "1yLV6iFP";
+            "file" = "JustEnoughServerlessRecipes-fabric-26.4-0.1.1.0.jar";
+            "hash" = "sha512-s5Ai8TIl6nUFlLZDgLUCLxnGHvQEln/BK7EabjK27Lhbd3fjt6uOZ4vLEc+6ljKgnK4shOHRPr+LkCHr3GeNfg==";
+        };
+        _z0cbjfZD = {
+            "id" = "z0cbjfZD";
+            "file" = "JustEnoughServerlessRecipes-neoforge-26.4-0.1.1.0.jar";
+            "hash" = "sha512-zQ9dQLPntTcwWZowoWs8ymdef7FpKJwlEX+kR6G1D0B8qZNePv8R9E+bBSl9kBoss36XR+uanXfSUanN1aEiAw==";
+        };
     in {
         "NJBFikcW" = _NJBFikcW;
         "pMjh2xn7" = _pMjh2xn7;
@@ -218,6 +228,8 @@ let
         "4adQ1GQv" = _4adQ1GQv;
         "tcJiR4zz" = _tcJiR4zz;
         "zAGHmf5D" = _zAGHmf5D;
+        "1yLV6iFP" = _1yLV6iFP;
+        "z0cbjfZD" = _z0cbjfZD;
         "fabric-26.1" = _6QpAa7Hj;
         "fabric-26.1.1" = _6QpAa7Hj;
         "fabric-26.1.2" = _yZjp1w0c;
@@ -227,6 +239,7 @@ let
         "fabric-1.21.11" = _ygA9MLJv;
         "fabric-26.2" = _U0BaDwMQ;
         "fabric-26.3" = _zAGHmf5D;
+        "fabric-26.4" = _1yLV6iFP;
         "neoforge-26.1" = _DmEVgz3Y;
         "neoforge-26.1.1" = _DmEVgz3Y;
         "neoforge-26.1.2" = _rnh329Ew;
@@ -241,6 +254,7 @@ let
         "neoforge-1.21.11" = _t70qTUQ3;
         "neoforge-26.2" = _Fh8u4Ltj;
         "neoforge-26.3" = _tcJiR4zz;
+        "neoforge-26.4" = _z0cbjfZD;
         "pkg-1.0.0" = _NJBFikcW;
         "pkg-1.1.0" = _aLtHu2BV;
         "pkg-1.1.1" = _UBwvOKbn;
@@ -249,8 +263,8 @@ let
         "pkg-1.2.2" = _iw30bMrk;
         "pkg-0.0.1.0" = _Fh8u4Ltj;
         "pkg-0.1.0.0" = _4adQ1GQv;
-        "pkg-0.1.1.0" = _zAGHmf5D;
-        "default" = _zAGHmf5D;
+        "pkg-0.1.1.0" = _z0cbjfZD;
+        "default" = _z0cbjfZD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-enough-serverless-recipes";

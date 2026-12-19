@@ -256,6 +256,11 @@ let
             "file" = "sleeping-bags-neoforge-1.0.11+26.4.jar";
             "hash" = "sha512-NRzEZitPof6ThK6Qrz7SGY0Wb1JIQ0DXfzhtLZA0/2cEmKpTavpj8b9OkHKGnA4VwSLt05mDKsEgkdcPaczm8Q==";
         };
+        _alMqmRv2 = {
+            "id" = "alMqmRv2";
+            "file" = "sleeping-bags-neoforge-1.0.12+26.4.1.jar";
+            "hash" = "sha512-kIUWYsORBuUQg6EEGT8zitQT1wZk99CRtz52NoOygPAqF0a4M3AbbsxHPugpgqQo0BjDe2uyMRW59zlnRPmLjA==";
+        };
     in {
         "DT3zeBaZ" = _DT3zeBaZ;
         "1eZpl9Wf" = _1eZpl9Wf;
@@ -308,6 +313,7 @@ let
         "sR450m5f" = _sR450m5f;
         "HnLIwBkM" = _HnLIwBkM;
         "62EVRlV1" = _62EVRlV1;
+        "alMqmRv2" = _alMqmRv2;
         "forge-1.19" = _1eZpl9Wf;
         "forge-1.19.1" = _6MNSl4aK;
         "forge-1.19.2" = _LFNWaysw;
@@ -337,7 +343,8 @@ let
         "neoforge-26.1.2" = _MMvZWN4b;
         "neoforge-26.2" = _e7FVBZn4;
         "neoforge-26.3" = _HnLIwBkM;
-        "neoforge-26.4" = _62EVRlV1;
+        "neoforge-26.4" = _alMqmRv2;
+        "neoforge-26.4.1" = _alMqmRv2;
         "pkg-forge-1.19-1.0.0" = _DT3zeBaZ;
         "pkg-forge-1.19-1.0.1" = _1eZpl9Wf;
         "pkg-forge-1.19.1-1.0.0" = _6MNSl4aK;
@@ -388,7 +395,8 @@ let
         "pkg-neoforge-1.0.10+26.3" = _sR450m5f;
         "pkg-neoforge-1.0.11+26.3" = _HnLIwBkM;
         "pkg-neoforge-1.0.11+26.4" = _62EVRlV1;
-        "default" = _62EVRlV1;
+        "pkg-neoforge-1.0.12+26.4.1" = _alMqmRv2;
+        "default" = _alMqmRv2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sleeping-bags";

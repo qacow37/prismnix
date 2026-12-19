@@ -1306,6 +1306,16 @@ let
             "file" = "sodium-extra-fabric-0.9.9+mc26.4.jar";
             "hash" = "sha512-av66Rij+vTBnfe2teKuluM8nUtpLU2MQeCirSLw62fICehvdR1uacs8xwd4pphKfwxeq2PsEcgZIMq4PW9Vo3w==";
         };
+        _OBGq7grV = {
+            "id" = "OBGq7grV";
+            "file" = "sodium-extra-neoforge-0.9.10+mc26.4.1.jar";
+            "hash" = "sha512-SYodfhKDvQG0FrHRPt8RZ3Ym7EW0rlydXL+oR9DX/XpgHXE9YIC0Bz3TzNL8acLKcKP+J32gzjujmhPYlhgKxA==";
+        };
+        _tYzJ2H4y = {
+            "id" = "tYzJ2H4y";
+            "file" = "sodium-extra-fabric-0.9.10+mc26.4.1.jar";
+            "hash" = "sha512-2t/cgTl/3xBahmYAIfYaDGH6krP/ykNTkmMmqWO+c8ooxDFTSMz6uVZTI1WW0Wsp9CkSp0A1v0wQnatPaGyTzA==";
+        };
     in {
         "uFWdXpRc" = _uFWdXpRc;
         "fQlbGqah" = _fQlbGqah;
@@ -1568,6 +1578,8 @@ let
         "GJbZiJmM" = _GJbZiJmM;
         "ceR790qs" = _ceR790qs;
         "ay38rG5p" = _ay38rG5p;
+        "OBGq7grV" = _OBGq7grV;
+        "tYzJ2H4y" = _tYzJ2H4y;
         "fabric-1.16.2" = _NjwlXlbU;
         "fabric-1.16.3" = _NjwlXlbU;
         "fabric-1.16.4" = _NjwlXlbU;
@@ -1608,6 +1620,7 @@ let
         "fabric-26.3" = _x7dhlTg5;
         "fabric-26.4-rc-2" = _QJNciwMZ;
         "fabric-26.4" = _ay38rG5p;
+        "fabric-26.4.1" = _tYzJ2H4y;
         "quilt-1.20.5" = _6ethXWmk;
         "quilt-1.20.6" = _6ethXWmk;
         "quilt-1.21" = _YIMd9YPH;
@@ -1639,6 +1652,7 @@ let
         "neoforge-26.2" = _QBzOKmhn;
         "neoforge-26.3" = _4fPK7F14;
         "neoforge-26.4" = _ceR790qs;
+        "neoforge-26.4.1" = _OBGq7grV;
         "pkg-0.1.0" = _uFWdXpRc;
         "pkg-0.2.0" = _fQlbGqah;
         "pkg-0.2.2" = _E1Chj4yH;
@@ -1900,7 +1914,9 @@ let
         "pkg-mc26.4-0.9.8+fabric" = _GJbZiJmM;
         "pkg-mc26.4-0.9.9+neoforge" = _ceR790qs;
         "pkg-mc26.4-0.9.9+fabric" = _ay38rG5p;
-        "default" = _ay38rG5p;
+        "pkg-mc26.4.1-0.9.10+neoforge" = _OBGq7grV;
+        "pkg-mc26.4.1-0.9.10+fabric" = _tYzJ2H4y;
+        "default" = _tYzJ2H4y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sodium-extra";

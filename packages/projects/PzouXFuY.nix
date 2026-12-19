@@ -141,6 +141,11 @@ let
             "file" = "create_better_motors-4.0.0.jar";
             "hash" = "sha512-rdt00CAUfPPcoZpwbOJMTAEM5as+DJzauvORBGjBt5Z8rRjkPZpGvH1ZJpBHM2kE82ijD7705dXNeVfRXACG1w==";
         };
+        _3cFrJkqb = {
+            "id" = "3cFrJkqb";
+            "file" = "create_better_motors-4.1.0.jar";
+            "hash" = "sha512-pN7GusyugKxFogyutY9cTpG3A9Hc0MKd6LlqJtuZ82RftRijueA9/fGgJlj4yWE4KZfH9lO52gGyhH3gXzXXcA==";
+        };
     in {
         "giGeWUQk" = _giGeWUQk;
         "qmzhzZNO" = _qmzhzZNO;
@@ -170,9 +175,10 @@ let
         "SKgXo9fH" = _SKgXo9fH;
         "8m3TFCvr" = _8m3TFCvr;
         "UL4a49P9" = _UL4a49P9;
+        "3cFrJkqb" = _3cFrJkqb;
         "forge-1.20.1" = _UL4a49P9;
         "neoforge-1.20.1" = _M7rSAuPR;
-        "neoforge-1.21.1" = _8m3TFCvr;
+        "neoforge-1.21.1" = _3cFrJkqb;
         "pkg-1.0.1" = _giGeWUQk;
         "pkg-1.0.2" = _qmzhzZNO;
         "pkg-1.0.4" = _80cAdzoS;
@@ -197,7 +203,8 @@ let
         "pkg-3.1.8" = _Va35bTdD;
         "pkg-3.1.9" = _SKgXo9fH;
         "pkg-4.0.0" = _UL4a49P9;
-        "default" = _UL4a49P9;
+        "pkg-v4.1.0+1.21.1-neoforge" = _3cFrJkqb;
+        "default" = _3cFrJkqb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-better-motors";

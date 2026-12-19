@@ -426,6 +426,21 @@ let
             "file" = "electrodynamics-1.21.4-1.1.1.jar";
             "hash" = "sha512-pdTnF9OZC2tKsOphw7i8xn0kD1UapM1sALEQkdlZDxw1agdjvaTUrJkKLB8y0xaR+ChuikBl/jOrjpzpZ1dtUA==";
         };
+        _RmXaF6Wz = {
+            "id" = "RmXaF6Wz";
+            "file" = "electrodynamics-1.21.5-1.1.1.jar";
+            "hash" = "sha512-kozJ5Va0t6blcFUVxSzqDaVexEodoNegjI/x4C7FkeCi2YuBLuhPdsUWxIs94hGRxy1pvBZoiz0+v8mBivW3WA==";
+        };
+        _DLVL71N8 = {
+            "id" = "DLVL71N8";
+            "file" = "Electrodynamics-1.21.8-1.1.1.jar";
+            "hash" = "sha512-WlHt/kI8hl2SK38rsj5fAkZ3IKJ8x1SwjmpGbWjS1hTN/bGaBIgTaRjCCsYDkV3cmenrfwkDNNAi/dLzxT6D2A==";
+        };
+        _pwWYkQAe = {
+            "id" = "pwWYkQAe";
+            "file" = "Electrodynamics-1.21.11-1.1.1.jar";
+            "hash" = "sha512-8IxCRUVJ2+EgQY7v0ofbb9tEctR64oO/pahh2wW4HlowyGdMaD4lUvKmAaOZev15AbLbgiwN+Pyjn8OfBPFBUw==";
+        };
     in {
         "VmXqBaON" = _VmXqBaON;
         "MHscCVOD" = _MHscCVOD;
@@ -512,6 +527,9 @@ let
         "NX8yAjYd" = _NX8yAjYd;
         "QUN7FYd7" = _QUN7FYd7;
         "DiahlX62" = _DiahlX62;
+        "RmXaF6Wz" = _RmXaF6Wz;
+        "DLVL71N8" = _DLVL71N8;
+        "pwWYkQAe" = _pwWYkQAe;
         "forge-1.19.2" = _SuiMXKAg;
         "forge-1.18.2" = _1BJo79gu;
         "forge-1.18.1" = _CbrG4S3u;
@@ -522,6 +540,9 @@ let
         "neoforge-1.20.1" = _QUN7FYd7;
         "neoforge-1.21.1" = _NX8yAjYd;
         "neoforge-1.21.4" = _DiahlX62;
+        "neoforge-1.21.5" = _RmXaF6Wz;
+        "neoforge-1.21.8" = _DLVL71N8;
+        "neoforge-1.21.11" = _pwWYkQAe;
         "pkg-1.19.2-0.8.0-5" = _VmXqBaON;
         "pkg-1.18.2-0.6.4-0" = _MHscCVOD;
         "pkg-1.18.1-0.6.2-4" = _CbrG4S3u;
@@ -607,7 +628,10 @@ let
         "pkg-1.21.1-1.1.1" = _NX8yAjYd;
         "pkg-1.20.1-1.1.1" = _QUN7FYd7;
         "pkg-1.21.4-1.1.1" = _DiahlX62;
-        "default" = _DiahlX62;
+        "pkg-1.21.5-1.1.1" = _RmXaF6Wz;
+        "pkg-1.21.8-1.1.1" = _DLVL71N8;
+        "pkg-1.21.11-1.1.1" = _pwWYkQAe;
+        "default" = _pwWYkQAe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "electrodynamics";

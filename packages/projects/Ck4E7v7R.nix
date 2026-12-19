@@ -521,6 +521,16 @@ let
             "file" = "guideme-26.4.1-alpha.jar";
             "hash" = "sha512-YBDXVPCQR7acC6cwUhAohHjMT3vEA8GowNnLaEZaYlx/lEU4TIbvED3ujQeTJcrpYRGUAvhQ13ybiMz6Hp2MLQ==";
         };
+        _SHty2SoG = {
+            "id" = "SHty2SoG";
+            "file" = "guideme-26.4.2-alpha.jar";
+            "hash" = "sha512-N0FqraD0u3UwYKLMEnpycgp/Wy4Vs9LITavxxpkMNC/n0oU9Rjq80jfK9mFpRj9KdeZbdETIy0EeiEDTM4rxZA==";
+        };
+        _KrYHL3VX = {
+            "id" = "KrYHL3VX";
+            "file" = "guideme-26.4.3-alpha.jar";
+            "hash" = "sha512-w+hJCdnZtENpy1zj/0pKJXJVehkSKaZBr9b8J8ZP+xeb+pgv8mj5akgWOegipb3yeISi5JbAFqk3PBX+5STkhQ==";
+        };
     in {
         "bk0EGcWt" = _bk0EGcWt;
         "xp5Eb3cc" = _xp5Eb3cc;
@@ -626,6 +636,8 @@ let
         "QeYKsstN" = _QeYKsstN;
         "fDhc3PEw" = _fDhc3PEw;
         "ThLXLrxP" = _ThLXLrxP;
+        "SHty2SoG" = _SHty2SoG;
+        "KrYHL3VX" = _KrYHL3VX;
         "neoforge-1.21.1" = _QeYKsstN;
         "neoforge-1.20.4" = _ReOCRQ9T;
         "neoforge-1.21.5" = _o5fVAod4;
@@ -661,8 +673,12 @@ let
         "neoforge-26.4-snapshot-4" = _fDhc3PEw;
         "neoforge-26.4-snapshot-5" = _fDhc3PEw;
         "neoforge-26.4-snapshot-6" = _fDhc3PEw;
-        "neoforge-26.4.1-rc-1" = _ThLXLrxP;
-        "neoforge-26.4" = _ThLXLrxP;
+        "neoforge-26.4.1-rc-1" = _SHty2SoG;
+        "neoforge-26.4" = _SHty2SoG;
+        "neoforge-26.4.1" = _KrYHL3VX;
+        "neoforge-26.4.1-rc-4" = _SHty2SoG;
+        "neoforge-26.4.1-rc-3" = _SHty2SoG;
+        "neoforge-26.4.1-rc-2" = _SHty2SoG;
         "forge-1.20.1" = _i7Tp1AHw;
         "pkg-1.0.0" = _xp5Eb3cc;
         "pkg-1.0.1" = _MFsx32k5;
@@ -767,7 +783,9 @@ let
         "pkg-21.1.22" = _QeYKsstN;
         "pkg-26.3.7-alpha" = _fDhc3PEw;
         "pkg-26.4.1-alpha" = _ThLXLrxP;
-        "default" = _ThLXLrxP;
+        "pkg-26.4.2-alpha" = _SHty2SoG;
+        "pkg-26.4.3-alpha" = _KrYHL3VX;
+        "default" = _KrYHL3VX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "guideme";

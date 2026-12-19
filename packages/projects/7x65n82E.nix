@@ -101,6 +101,21 @@ let
             "file" = "wikirenderer-2.6+26.3.jar";
             "hash" = "sha512-xwrsefntjhUTFx13DlG5WQFZ8lP9uP57I8xOfM5J3ZZnbOKgu/Yp8ZwxqY1yxqb6PPLL7Zl9m9sl9vsEXcw18A==";
         };
+        _gepwB8DU = {
+            "id" = "gepwB8DU";
+            "file" = "wikirenderer-2.5.4+26.2.jar";
+            "hash" = "sha512-he8FrAoRodfos+pxxkgY1EJbrPj7Qq+pFSVK/gMWrQTz5DvwgYkRZ358qJ6LNKhjc+pnGnSLZyUHF2vqS1Qygw==";
+        };
+        _jJFuZFUB = {
+            "id" = "jJFuZFUB";
+            "file" = "wikirenderer-2.6.1+26.3.jar";
+            "hash" = "sha512-9xm4kASZD/4NPBMmykuZUgCpFC7VYyCLKOl6PA1JZw0YnR8JjKSecNiUrcgfST1DCkz5AcuXKEA9hjkCJTldhA==";
+        };
+        _6BV6giM2 = {
+            "id" = "6BV6giM2";
+            "file" = "wikirenderer-2.6.1+26.4.jar";
+            "hash" = "sha512-SpsgMjA3WjgPLAOTZ7QLkyVw54G/pKQAPYlC23Cj0Y4UtCRCwiufkXpd38Ocw2+ACwcAHtyA1acbgSSutsCb7g==";
+        };
     in {
         "K5H6DtcY" = _K5H6DtcY;
         "myQwFyKH" = _myQwFyKH;
@@ -122,12 +137,17 @@ let
         "MXjSLOe1" = _MXjSLOe1;
         "UpmaR9Uw" = _UpmaR9Uw;
         "bLDOb9ya" = _bLDOb9ya;
+        "gepwB8DU" = _gepwB8DU;
+        "jJFuZFUB" = _jJFuZFUB;
+        "6BV6giM2" = _6BV6giM2;
         "fabric-1.21.11" = _yXYlFxGx;
         "fabric-26.1" = _MXjSLOe1;
         "fabric-26.1.1" = _MXjSLOe1;
         "fabric-26.1.2" = _MXjSLOe1;
-        "fabric-26.2" = _UpmaR9Uw;
-        "fabric-26.3" = _bLDOb9ya;
+        "fabric-26.2" = _gepwB8DU;
+        "fabric-26.3" = _jJFuZFUB;
+        "fabric-26.4.1" = _6BV6giM2;
+        "fabric-26.4" = _6BV6giM2;
         "pkg-2.1.7+1.21.11" = _K5H6DtcY;
         "pkg-2.2.3+1.21.11" = _myQwFyKH;
         "pkg-2.2.4+1.21.11" = _c2eMwhte;
@@ -148,7 +168,10 @@ let
         "pkg-2.5.3+26.1" = _MXjSLOe1;
         "pkg-2.5.3+26.2" = _UpmaR9Uw;
         "pkg-2.6+26.3" = _bLDOb9ya;
-        "default" = _bLDOb9ya;
+        "pkg-2.5.4+26.2" = _gepwB8DU;
+        "pkg-2.6.1+26.3" = _jJFuZFUB;
+        "pkg-2.6.1+26.4" = _6BV6giM2;
+        "default" = _6BV6giM2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wikirenderer";

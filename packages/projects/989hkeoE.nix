@@ -81,6 +81,11 @@ let
             "file" = "Randomly Rotated Flower Pots.zip";
             "hash" = "sha512-uEqW6f/ARL/u7NPfllLWy7AGs8JfRhJVPZ0ds5vT8dpLupyPRqCx18tSkzDZbA1CMUNeYbpwaZt0rTNDcAuaUQ==";
         };
+        _DjjSQc8K = {
+            "id" = "DjjSQc8K";
+            "file" = "Randomly Rotated Flower Pots.zip";
+            "hash" = "sha512-xlkXUryBUWGNAuYYARRGa79NQglIBfXZWzyajTQDd0pvA2qHrxxcnuOGiJNhi5M8lV4A+W5lpjen6ta+/gwPHA==";
+        };
     in {
         "VCkLfs7k" = _VCkLfs7k;
         "7nn1vgk5" = _7nn1vgk5;
@@ -98,6 +103,7 @@ let
         "U6dCXs9p" = _U6dCXs9p;
         "a3ILvARJ" = _a3ILvARJ;
         "MLt3mNyz" = _MLt3mNyz;
+        "DjjSQc8K" = _DjjSQc8K;
         "minecraft-1.8.9" = _VCkLfs7k;
         "minecraft-1.12.2" = _7nn1vgk5;
         "minecraft-1.15.2" = _gj7k65Jb;
@@ -117,17 +123,19 @@ let
         "minecraft-1.21.3" = _NWVlgNlJ;
         "minecraft-1.21.4" = _NWVlgNlJ;
         "minecraft-1.21.5" = _NWVlgNlJ;
-        "minecraft-1.21.6" = _MLt3mNyz;
-        "minecraft-1.21.7" = _MLt3mNyz;
-        "minecraft-1.21.8" = _MLt3mNyz;
-        "minecraft-1.21.9" = _MLt3mNyz;
-        "minecraft-1.21.10" = _MLt3mNyz;
-        "minecraft-1.21.11" = _MLt3mNyz;
-        "minecraft-26.1" = _MLt3mNyz;
-        "minecraft-26.1.1" = _MLt3mNyz;
-        "minecraft-26.1.2" = _MLt3mNyz;
-        "minecraft-26.2" = _MLt3mNyz;
-        "minecraft-26.3" = _MLt3mNyz;
+        "minecraft-1.21.6" = _DjjSQc8K;
+        "minecraft-1.21.7" = _DjjSQc8K;
+        "minecraft-1.21.8" = _DjjSQc8K;
+        "minecraft-1.21.9" = _DjjSQc8K;
+        "minecraft-1.21.10" = _DjjSQc8K;
+        "minecraft-1.21.11" = _DjjSQc8K;
+        "minecraft-26.1" = _DjjSQc8K;
+        "minecraft-26.1.1" = _DjjSQc8K;
+        "minecraft-26.1.2" = _DjjSQc8K;
+        "minecraft-26.2" = _DjjSQc8K;
+        "minecraft-26.3" = _DjjSQc8K;
+        "minecraft-26.4.1" = _DjjSQc8K;
+        "minecraft-26.4" = _DjjSQc8K;
         "pkg-1.0" = _pcPmUXc8;
         "pkg-1.1" = _WVkfXyWJ;
         "pkg-1.2" = _SLA5E5qJ;
@@ -138,7 +146,8 @@ let
         "pkg-1.7" = _U6dCXs9p;
         "pkg-1.8" = _a3ILvARJ;
         "pkg-1.9" = _MLt3mNyz;
-        "default" = _MLt3mNyz;
+        "pkg-2.0" = _DjjSQc8K;
+        "default" = _DjjSQc8K;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "randomlyrotatingflowerpots";

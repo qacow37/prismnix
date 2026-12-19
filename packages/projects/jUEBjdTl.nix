@@ -76,6 +76,11 @@ let
             "file" = "waterworks-1.2.5.jar";
             "hash" = "sha512-mB2DVIZvNqHO2wZBkMdQr3yEci7kyeUn0ouSXKnIjbhFW4HtH9D2XWn9bdlorCXNpj9Q4j8tnPibTY9gmrfehA==";
         };
+        _QC7murMF = {
+            "id" = "QC7murMF";
+            "file" = "waterworks-1.3.0.jar";
+            "hash" = "sha512-qXCt1K5GQbP3Ntn8dNIUaVNBzSqVCq+Lw/CAuEQMGx8AlvoOAZBtYwYAi2ewqmQz1cy0LSR4N4x3wAH/J78qwQ==";
+        };
     in {
         "Ixys9F5Z" = _Ixys9F5Z;
         "B39QSBhs" = _B39QSBhs;
@@ -92,7 +97,8 @@ let
         "zLEkb11R" = _zLEkb11R;
         "MQpv1wMD" = _MQpv1wMD;
         "teUxcw9Q" = _teUxcw9Q;
-        "neoforge-1.21.1" = _teUxcw9Q;
+        "QC7murMF" = _QC7murMF;
+        "neoforge-1.21.1" = _QC7murMF;
         "neoforge-1.21.2" = _B39QSBhs;
         "neoforge-1.21.3" = _B39QSBhs;
         "neoforge-1.21.4" = _B39QSBhs;
@@ -121,7 +127,8 @@ let
         "pkg-1.2.2" = _zLEkb11R;
         "pkg-1.2.2.1" = _MQpv1wMD;
         "pkg-1.3-Preview" = _teUxcw9Q;
-        "default" = _teUxcw9Q;
+        "pkg-1.3.0" = _QC7murMF;
+        "default" = _QC7murMF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "waterworks";

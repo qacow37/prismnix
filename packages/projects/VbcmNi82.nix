@@ -716,6 +716,21 @@ let
             "file" = "deactivateriptideflight-FORGE-1.3.0-26.4.jar";
             "hash" = "sha512-29id3hogf9uPw/oD7Kb18XjJXLI5WJvms7tsLUYACOZBnn20VM3ehY8M8G7G9tPCkyRImfnlA13wCP9tiY+Jiw==";
         };
+        _DvaCH5h4 = {
+            "id" = "DvaCH5h4";
+            "file" = "deactivateriptideflight-FABRIC-1.3.0-26.4.1.jar";
+            "hash" = "sha512-cO1cI1k9gk97NSbwQW28jci+OQO9olsQtxYO2YB0Hyf5Ti10F0c/2p88XOEsBKSfKV89bQ1xEsJMw8CGwzFTzg==";
+        };
+        _5NaK5ym1 = {
+            "id" = "5NaK5ym1";
+            "file" = "deactivateriptideflight-FORGE-1.3.0-26.4.1.jar";
+            "hash" = "sha512-5NNOfoflM7dfJbUkITrlD9NUdhrSoD7j4cWKnLjxziviABd9K7T64Oqk9zzlUWhsph9YzfKY785B42wPDJoFJg==";
+        };
+        _ASXmHDrS = {
+            "id" = "ASXmHDrS";
+            "file" = "deactivateriptideflight-NEOFORGE-1.3.0-26.4.1.jar";
+            "hash" = "sha512-F/yWk2vFWFo83VM0ezvmm4Oot2leY/RZeZmNvNlHi7RAO+k2n4xG/NR0QCEyof97Rw+NcPg57LWPKKfQ8ATLfA==";
+        };
     in {
         "kxrBny2b" = _kxrBny2b;
         "aQrKQqoP" = _aQrKQqoP;
@@ -860,6 +875,9 @@ let
         "7dSYkRBk" = _7dSYkRBk;
         "9HwQWXWJ" = _9HwQWXWJ;
         "Iq5i9kKT" = _Iq5i9kKT;
+        "DvaCH5h4" = _DvaCH5h4;
+        "5NaK5ym1" = _5NaK5ym1;
+        "ASXmHDrS" = _ASXmHDrS;
         "fabric-1.14" = _kxrBny2b;
         "fabric-1.14.1" = _kxrBny2b;
         "fabric-1.14.2" = _kxrBny2b;
@@ -901,6 +919,7 @@ let
         "fabric-26.2" = _kZJ50g5f;
         "fabric-26.3" = _Oww6Nqm3;
         "fabric-26.4" = _pW0qU8zu;
+        "fabric-26.4.1" = _DvaCH5h4;
         "forge-1.15.2" = _AqfuKnHc;
         "forge-1.16.2" = _VE3660Xm;
         "forge-1.16.3" = _GRXF6BdP;
@@ -931,6 +950,7 @@ let
         "forge-26.2" = _7GsZGTSz;
         "forge-26.3" = _hc90R4qk;
         "forge-26.4" = _Iq5i9kKT;
+        "forge-26.4.1" = _5NaK5ym1;
         "quilt-1.21" = _wqqDb1hB;
         "quilt-1.21.1" = _Bmbw2dwS;
         "quilt-1.21.4" = _LrH7bpQR;
@@ -944,6 +964,7 @@ let
         "quilt-26.2" = _kZJ50g5f;
         "quilt-26.3" = _Oww6Nqm3;
         "quilt-26.4" = _pW0qU8zu;
+        "quilt-26.4.1" = _DvaCH5h4;
         "neoforge-1.21" = _gHxOiKqM;
         "neoforge-1.21.1" = _dRHkpRJI;
         "neoforge-1.21.4" = _mc1L2Hvs;
@@ -957,6 +978,7 @@ let
         "neoforge-26.2" = _fqclNVRj;
         "neoforge-26.3" = _7dSYkRBk;
         "neoforge-26.4" = _9HwQWXWJ;
+        "neoforge-26.4.1" = _ASXmHDrS;
         "pkg-1.1.0-1.14.4" = _kxrBny2b;
         "pkg-1.1.0-1.15.2" = _aQrKQqoP;
         "pkg-1.1.0-1.16.5" = _NNovM6AP;
@@ -1071,7 +1093,10 @@ let
         "pkg-1.3.0+neoforge-26.3" = _7dSYkRBk;
         "pkg-1.3.0+neoforge-26.4" = _9HwQWXWJ;
         "pkg-1.3.0+forge-26.4" = _Iq5i9kKT;
-        "default" = _Iq5i9kKT;
+        "pkg-1.3.0+fabric-26.4.1" = _DvaCH5h4;
+        "pkg-1.3.0+forge-26.4.1" = _5NaK5ym1;
+        "pkg-1.3.0+neoforge-26.4.1" = _ASXmHDrS;
+        "default" = _ASXmHDrS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deactivate-riptide-flight";

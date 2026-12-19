@@ -596,6 +596,11 @@ let
             "file" = "useful-ores-fabric-2.2.2-26.4.jar";
             "hash" = "sha512-oUbs7p93/v23D2ylblX1Byqt3S+m06ih2FKWVG4Lsnf606uN0EEJrCrsb3/tfOLWCzyD0bIH+gcfHUbCfHrNeQ==";
         };
+        _cE37C5dj = {
+            "id" = "cE37C5dj";
+            "file" = "useful-ores-neoforge-2.2.2-26.4.1.jar";
+            "hash" = "sha512-GggYoPViusRcYc9xL6zZdNl3bJbt7yXyAFvr7D0qo33AVzRuWuAFatuRopsizTSjS+B8xY2djEws05p/09URSA==";
+        };
     in {
         "2aAegw9y" = _2aAegw9y;
         "rMpDJlbG" = _rMpDJlbG;
@@ -716,6 +721,7 @@ let
         "hlpD0dyx" = _hlpD0dyx;
         "5s5zAjaU" = _5s5zAjaU;
         "ayplo4WB" = _ayplo4WB;
+        "cE37C5dj" = _cE37C5dj;
         "neoforge-26.1.2" = _xSZVkzDx;
         "neoforge-26.2" = _d4zX8A9r;
         "neoforge-26.3" = _FHbztRvS;
@@ -730,6 +736,7 @@ let
         "neoforge-1.21" = _iw5pingq;
         "neoforge-1.21.1" = _iw5pingq;
         "neoforge-26.4" = _5s5zAjaU;
+        "neoforge-26.4.1" = _cE37C5dj;
         "fabric-26.1.2" = _Xuy10guh;
         "fabric-26.2" = _nOr4Q8xf;
         "fabric-26.3" = _hlpD0dyx;
@@ -807,7 +814,8 @@ let
         "pkg-2.2.2-26.2" = _nOr4Q8xf;
         "pkg-2.2.2-26.3" = _hlpD0dyx;
         "pkg-2.2.2-26.4" = _ayplo4WB;
-        "default" = _ayplo4WB;
+        "pkg-2.2.2-26.4.1" = _cE37C5dj;
+        "default" = _cE37C5dj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "useful-ores";

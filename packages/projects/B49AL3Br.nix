@@ -121,6 +121,16 @@ let
             "file" = "autohidehotbar-neoforge-3.1.1+26.4.jar";
             "hash" = "sha512-Q7zyP1dZmTikK6r/X3uSUyCcqBZXxxParIrC3xKaP3aa544NN8dyBxQ8zHCboTB4XY7/0LmAzQ87/btwkeq0wQ==";
         };
+        _69jrFYM8 = {
+            "id" = "69jrFYM8";
+            "file" = "autohidehotbar-fabric-3.1.2+26.4.1.jar";
+            "hash" = "sha512-87FfnJMBNxR+skzwpT5x1HDqk3HDCFeZQ8MPyUGpef44e0jVUomAizKarBAQGfWyOE3Z2Uq6NB6Fk5+HrmGoag==";
+        };
+        _DPxhhhDE = {
+            "id" = "DPxhhhDE";
+            "file" = "autohidehotbar-neoforge-3.1.2+26.4.1.jar";
+            "hash" = "sha512-XL0BTU73OKccQEDWp7z/7dakMJlvwWavQs0twNceD/HLO5iCqXAZLGaYovCeWtwFKizJgtp6qCSQW3uKJkqsRQ==";
+        };
     in {
         "yAH5GdQ9" = _yAH5GdQ9;
         "51Yb4LoC" = _51Yb4LoC;
@@ -146,18 +156,22 @@ let
         "FmcASlGp" = _FmcASlGp;
         "kH1qw6WA" = _kH1qw6WA;
         "qFIQcxVI" = _qFIQcxVI;
+        "69jrFYM8" = _69jrFYM8;
+        "DPxhhhDE" = _DPxhhhDE;
         "fabric-26.1" = _g1SFs8Ow;
         "fabric-26.1.1" = _g1SFs8Ow;
         "fabric-26.1.2" = _g1SFs8Ow;
         "fabric-26.2" = _OwAH0H0b;
         "fabric-26.3" = _Nrm6QdSp;
-        "fabric-26.4" = _kH1qw6WA;
+        "fabric-26.4" = _69jrFYM8;
+        "fabric-26.4.1" = _69jrFYM8;
         "neoforge-26.1" = _Nd1vAl4O;
         "neoforge-26.1.1" = _Nd1vAl4O;
         "neoforge-26.1.2" = _Nd1vAl4O;
         "neoforge-26.2" = _KpHUTtZW;
         "neoforge-26.3" = _FmcASlGp;
-        "neoforge-26.4" = _qFIQcxVI;
+        "neoforge-26.4" = _DPxhhhDE;
+        "neoforge-26.4.1" = _DPxhhhDE;
         "pkg-2.2.0" = _51Yb4LoC;
         "pkg-v2.2.1-fabric" = _D22UsyPg;
         "pkg-v2.2.1-neoforge" = _aKSdAQal;
@@ -181,7 +195,9 @@ let
         "pkg-v3.1.1+26.3-neoforge" = _FmcASlGp;
         "pkg-v3.1.1+26.4-fabric" = _kH1qw6WA;
         "pkg-v3.1.1+26.4-neoforge" = _qFIQcxVI;
-        "default" = _qFIQcxVI;
+        "pkg-v3.1.2+26.4-fabric" = _69jrFYM8;
+        "pkg-v3.1.2+26.4-neoforge" = _DPxhhhDE;
+        "default" = _DPxhhhDE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autohidehotbar";

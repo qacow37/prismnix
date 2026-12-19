@@ -1131,6 +1131,11 @@ let
             "file" = "PackagedAuto-1.21.1-4.0.8.23.jar";
             "hash" = "sha512-/pdJ5PM4DfMRcoVE/Nv7qqNqE7yCqoLpjLOG/DIK5RT5SZ2/b05Z+/83msfWjzEd4pn+Kvcxs6l2dLAfdWiy5A==";
         };
+        _IfaoOTvV = {
+            "id" = "IfaoOTvV";
+            "file" = "PackagedAuto-26.1.2-5.0.0.0.jar";
+            "hash" = "sha512-bP4DdjL3RFKE2Qy0BR9PGCcVfpYeI7Kopr+vbXuSRVi5mN+Ezz1983AC5iUhHmn7SeaJs3hVIExZ6tK0p5T21Q==";
+        };
     in {
         "V1aHxTtv" = _V1aHxTtv;
         "KD0OgaVp" = _KD0OgaVp;
@@ -1358,6 +1363,7 @@ let
         "9DzYDhI3" = _9DzYDhI3;
         "YM5LA6Kz" = _YM5LA6Kz;
         "g8IiDbDX" = _g8IiDbDX;
+        "IfaoOTvV" = _IfaoOTvV;
         "forge-1.12.2" = _HRi5CjWu;
         "forge-1.16.5" = _n47ieCox;
         "forge-1.18.2" = _4XElpwMt;
@@ -1367,6 +1373,7 @@ let
         "neoforge-1.20.4" = _znZ1EnZU;
         "neoforge-1.21" = _Sahlrdpm;
         "neoforge-1.21.1" = _g8IiDbDX;
+        "neoforge-26.1.2" = _IfaoOTvV;
         "pkg-1.12.2-1.0.10.38" = _V1aHxTtv;
         "pkg-1.16.5-2.0.5.27" = _KD0OgaVp;
         "pkg-1.18.2-3.1.6.31" = _qh8qOOk5;
@@ -1592,7 +1599,8 @@ let
         "pkg-1.20.1-3.4.15.47" = _9DzYDhI3;
         "pkg-1.21.1-4.0.8.22" = _YM5LA6Kz;
         "pkg-1.21.1-4.0.8.23" = _g8IiDbDX;
-        "default" = _g8IiDbDX;
+        "pkg-26.1.2-5.0.0.0" = _IfaoOTvV;
+        "default" = _IfaoOTvV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packagedauto";

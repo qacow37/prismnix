@@ -31,6 +31,11 @@ let
             "file" = "FastPackLoad-fabric-26.2-26.3-1.2.1.jar";
             "hash" = "sha512-jXT4mEiDFoE51ah/De4lEDqu9CFmkTMa9IOHDRKRcSyxhpTfBnOZblm2tLA7Wwc8qAJ5S/G3i05/JNXBHWEDpg==";
         };
+        _HdQ5cNoz = {
+            "id" = "HdQ5cNoz";
+            "file" = "FastPackLoad-fabric-26.2-26.4-1.2.2.jar";
+            "hash" = "sha512-N1DK3bGxIRhKttcIaHaBOZlQ4iMp87T7kj4R/gp/jfIEUxg9zq+3jDasxzrB2uWTWH5FTGd7sPqDo+qBqCw5/A==";
+        };
     in {
         "7pE1cTmE" = _7pE1cTmE;
         "f7Sln3Sj" = _f7Sln3Sj;
@@ -38,18 +43,22 @@ let
         "ATf2BrRB" = _ATf2BrRB;
         "r7IqVBqL" = _r7IqVBqL;
         "xzx9If5E" = _xzx9If5E;
+        "HdQ5cNoz" = _HdQ5cNoz;
         "fabric-1.21.10" = _JmyS4oIC;
         "fabric-1.21.11" = _JmyS4oIC;
         "fabric-26.1" = _ATf2BrRB;
         "fabric-26.1.1" = _ATf2BrRB;
         "fabric-26.1.2" = _ATf2BrRB;
-        "fabric-26.2" = _xzx9If5E;
-        "fabric-26.3" = _xzx9If5E;
+        "fabric-26.2" = _HdQ5cNoz;
+        "fabric-26.3" = _HdQ5cNoz;
+        "fabric-26.4.1" = _HdQ5cNoz;
+        "fabric-26.4" = _HdQ5cNoz;
         "pkg-1.0.0" = _7pE1cTmE;
         "pkg-1.1.0" = _f7Sln3Sj;
         "pkg-1.2.0" = _r7IqVBqL;
         "pkg-1.2.1" = _xzx9If5E;
-        "default" = _xzx9If5E;
+        "pkg-1.2.2" = _HdQ5cNoz;
+        "default" = _HdQ5cNoz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fastpackload";

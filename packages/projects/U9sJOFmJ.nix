@@ -61,6 +61,11 @@ let
             "file" = "atmospheric-1.21.1-7.1.0.jar";
             "hash" = "sha512-VWsctHGWq0sWwKdpMsh8W2NmnCaiOuweEY0AfYAWWvxXFGJBPoleygRNtqPPiNtLIMHguVEknbwvN9jivRzVMg==";
         };
+        _H4Dq95z7 = {
+            "id" = "H4Dq95z7";
+            "file" = "atmospheric-1.21.1-7.1.1.jar";
+            "hash" = "sha512-fxCb8UYWhcC2YkxtVR5adTZssHjIo1bqq342Po38JDWmOFBg+dsU5BZfv0Jwb6qkoM5CsnOCScHyBHmawvdWXA==";
+        };
     in {
         "ZdjW1o6v" = _ZdjW1o6v;
         "1cphrN4Y" = _1cphrN4Y;
@@ -74,12 +79,13 @@ let
         "cM6WtyUa" = _cM6WtyUa;
         "XIvPRE4O" = _XIvPRE4O;
         "byU9KfaK" = _byU9KfaK;
+        "H4Dq95z7" = _H4Dq95z7;
         "forge-1.16.5" = _ZdjW1o6v;
         "forge-1.18.2" = _1cphrN4Y;
         "forge-1.19.2" = _txvefAuz;
         "forge-1.20.1" = _B9fN8ZSq;
         "neoforge-1.20.1" = _B9fN8ZSq;
-        "neoforge-1.21.1" = _byU9KfaK;
+        "neoforge-1.21.1" = _H4Dq95z7;
         "pkg-3.1.1" = _ZdjW1o6v;
         "pkg-4.0.0" = _1cphrN4Y;
         "pkg-5.0.0" = _vEIX2xn5;
@@ -92,7 +98,8 @@ let
         "pkg-7.0.0" = _cM6WtyUa;
         "pkg-7.0.1" = _XIvPRE4O;
         "pkg-7.1.0" = _byU9KfaK;
-        "default" = _byU9KfaK;
+        "pkg-7.1.1" = _H4Dq95z7;
+        "default" = _H4Dq95z7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "atmospheric";

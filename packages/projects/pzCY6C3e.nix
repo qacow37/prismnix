@@ -311,6 +311,16 @@ let
             "file" = "mindfuldarkness-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-/Q/tDHc5fI0g10P7SgkuF9QHOdqJphnXQ2qAJl48sCc1IwMJONRKi185pisPDKHv0dWs2/c+UJfgV3deowfcgw==";
         };
+        _bxj9m5zH = {
+            "id" = "bxj9m5zH";
+            "file" = "mindfuldarkness-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-kGDnSrR9Vyla7imiNxLxhA6dCk/m4Ybm7JhGc6r9czGPZVoU1E6zY9GZUzDzpUL87qpJhdCeCOi1TRyDahHOYQ==";
+        };
+        _aPJprQct = {
+            "id" = "aPJprQct";
+            "file" = "mindfuldarkness-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-RKbknw2OKGMOiyi3MjmubAim071ndx14qhRXeJSyYgQxjKlWqMiNFwp9c2m2veaZY4AEj6quA3LTjvy6AL+SIg==";
+        };
     in {
         "HtkDyp2n" = _HtkDyp2n;
         "8FeCBhRQ" = _8FeCBhRQ;
@@ -374,6 +384,8 @@ let
         "AgnzB7Xb" = _AgnzB7Xb;
         "WtWyxcXv" = _WtWyxcXv;
         "jld9FC8M" = _jld9FC8M;
+        "bxj9m5zH" = _bxj9m5zH;
+        "aPJprQct" = _aPJprQct;
         "forge-1.19.2" = _e9dCKW7d;
         "forge-1.19.3" = _f18LnDAQ;
         "forge-1.19.4" = _SkN0nr9r;
@@ -397,6 +409,7 @@ let
         "fabric-26.1.2" = _PaFsVwE3;
         "fabric-26.2" = _AgnzB7Xb;
         "fabric-26.3" = _WtWyxcXv;
+        "fabric-26.4" = _bxj9m5zH;
         "neoforge-1.21.7" = _muOiDlm9;
         "neoforge-1.21.1" = _sGVDl8zH;
         "neoforge-1.21.8" = _YEt1yCtb;
@@ -408,6 +421,7 @@ let
         "neoforge-26.1.2" = _RlMYW4I8;
         "neoforge-26.2" = _ef2lXTH3;
         "neoforge-26.3" = _jld9FC8M;
+        "neoforge-26.4" = _aPJprQct;
         "pkg-v4.0.0-1.19.2-Forge" = _HtkDyp2n;
         "pkg-v4.0.0-1.19.2-Fabric" = _8FeCBhRQ;
         "pkg-v4.0.1-1.19.2-Fabric" = _YdZ7PrnU;
@@ -464,7 +478,8 @@ let
         "pkg-26.1.0" = _PaFsVwE3;
         "pkg-26.2.0" = _AgnzB7Xb;
         "pkg-26.3.0" = _jld9FC8M;
-        "default" = _jld9FC8M;
+        "pkg-26.4.0" = _aPJprQct;
+        "default" = _aPJprQct;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mindful-darkness";

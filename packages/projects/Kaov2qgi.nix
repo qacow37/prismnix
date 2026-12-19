@@ -1026,6 +1026,11 @@ let
             "file" = "easy-villagers-neoforge-1.1.49+26.4.jar";
             "hash" = "sha512-08psRwbxe2te3EMMjFIZ9hdbeOY1bOohzKk4urTBGj/1faMsXY1+6HeTGcZ/8g7EWhnmfRGs4vuIyqc6p0KUfw==";
         };
+        _ME0bERhl = {
+            "id" = "ME0bERhl";
+            "file" = "easy-villagers-neoforge-1.1.50+26.4.1.jar";
+            "hash" = "sha512-/EORDh0ERQcitOLTPFaVnRdbKPYlhMAUL8wJAl5oligzZf3IQCsgJzQKWv2yQsCX2QktyHUkj/gznZKWVLlv3g==";
+        };
     in {
         "hA2qKnx1" = _hA2qKnx1;
         "42xPmBfj" = _42xPmBfj;
@@ -1232,6 +1237,7 @@ let
         "b6BHxxuy" = _b6BHxxuy;
         "OrdSOsKe" = _OrdSOsKe;
         "7341v2RE" = _7341v2RE;
+        "ME0bERhl" = _ME0bERhl;
         "forge-1.19" = _SXzO9Mmg;
         "forge-1.19.1" = _dZDyMjTA;
         "forge-1.19.2" = _fT2nOKrM;
@@ -1265,7 +1271,8 @@ let
         "neoforge-26.1.2" = _EKDaA6hI;
         "neoforge-26.2" = _b6BHxxuy;
         "neoforge-26.3" = _OrdSOsKe;
-        "neoforge-26.4" = _7341v2RE;
+        "neoforge-26.4" = _ME0bERhl;
+        "neoforge-26.4.1" = _ME0bERhl;
         "pkg-forge-1.19-1.0.2" = _hA2qKnx1;
         "pkg-forge-1.19-1.0.3" = _42xPmBfj;
         "pkg-forge-1.19-1.0.4" = _z3Px6TJQ;
@@ -1471,7 +1478,8 @@ let
         "pkg-neoforge-1.1.49+26.2" = _b6BHxxuy;
         "pkg-neoforge-1.1.49+26.3" = _OrdSOsKe;
         "pkg-neoforge-1.1.49+26.4" = _7341v2RE;
-        "default" = _7341v2RE;
+        "pkg-neoforge-1.1.50+26.4.1" = _ME0bERhl;
+        "default" = _ME0bERhl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-villagers";

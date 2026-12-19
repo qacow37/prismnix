@@ -451,6 +451,11 @@ let
             "file" = "SuperEnchants-5.0.1.jar";
             "hash" = "sha512-RXPuNKJE7bCt1vj0xWR3OSR6zBSMkKYS7t75KQ7uBzQkBgEzRgY9Byt5JtOwerAEzMpiLT5bZR0F/oYBmcrZHw==";
         };
+        _w1irut0N = {
+            "id" = "w1irut0N";
+            "file" = "SuperEnchants-5.0.2.jar";
+            "hash" = "sha512-lu1owOe7b4tV7N57jva8sI9wwIqlSBiJmQ3FcFn77IYm8yQxhkBGH3fUuOGwDYeT9susQl7GN7TzGa4qYmdWiw==";
+        };
     in {
         "ZjUugsEv" = _ZjUugsEv;
         "FnH0Gi6G" = _FnH0Gi6G;
@@ -542,6 +547,7 @@ let
         "gXfQx3Zd" = _gXfQx3Zd;
         "yyrpEFah" = _yyrpEFah;
         "NXlbPNrj" = _NXlbPNrj;
+        "w1irut0N" = _w1irut0N;
         "bukkit-1.8" = _ZjUugsEv;
         "bukkit-1.8.8" = _ZjUugsEv;
         "bukkit-1.8.9" = _ZjUugsEv;
@@ -564,9 +570,10 @@ let
         "paper-26.1" = _gXfQx3Zd;
         "paper-26.1.1" = _gXfQx3Zd;
         "paper-26.1.2" = _gXfQx3Zd;
-        "paper-26.3" = _NXlbPNrj;
-        "paper-26.4" = _NXlbPNrj;
-        "paper-26.2" = _NXlbPNrj;
+        "paper-26.3" = _w1irut0N;
+        "paper-26.4" = _w1irut0N;
+        "paper-26.2" = _w1irut0N;
+        "paper-26.4.1" = _w1irut0N;
         "purpur-1.21" = _gXfQx3Zd;
         "purpur-1.21.1" = _gXfQx3Zd;
         "purpur-1.21.2" = _gXfQx3Zd;
@@ -582,7 +589,10 @@ let
         "purpur-26.1" = _gXfQx3Zd;
         "purpur-26.1.1" = _gXfQx3Zd;
         "purpur-26.1.2" = _gXfQx3Zd;
-        "purpur-26.3" = _yyrpEFah;
+        "purpur-26.3" = _w1irut0N;
+        "purpur-26.4.1" = _w1irut0N;
+        "purpur-26.4" = _w1irut0N;
+        "purpur-26.2" = _w1irut0N;
         "folia-1.21" = _gXfQx3Zd;
         "folia-1.21.1" = _gXfQx3Zd;
         "folia-1.21.2" = _gXfQx3Zd;
@@ -598,7 +608,10 @@ let
         "folia-26.1" = _gXfQx3Zd;
         "folia-26.1.1" = _gXfQx3Zd;
         "folia-26.1.2" = _gXfQx3Zd;
-        "folia-26.3" = _yyrpEFah;
+        "folia-26.3" = _w1irut0N;
+        "folia-26.4.1" = _w1irut0N;
+        "folia-26.4" = _w1irut0N;
+        "folia-26.2" = _w1irut0N;
         "pkg-0.0.3" = _ZjUugsEv;
         "pkg-0.1.0" = _FnH0Gi6G;
         "pkg-0.1.1" = _1RpBGvld;
@@ -689,7 +702,8 @@ let
         "pkg-4.6.2" = _gXfQx3Zd;
         "pkg-5.0.0" = _yyrpEFah;
         "pkg-5.0.1" = _NXlbPNrj;
-        "default" = _NXlbPNrj;
+        "pkg-5.0.2" = _w1irut0N;
+        "default" = _w1irut0N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "superenchants";

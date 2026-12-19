@@ -61,6 +61,11 @@ let
             "file" = "stringduperfix-1.11.jar";
             "hash" = "sha512-VXGlOU3w2SR8b8WDQ/zh/xUchVlrKGEg/de3x2A3sZYxmVdMcreEG40rIkprB4/lv8nqK7ZvABbiXSld3Jk91A==";
         };
+        _LSq2bjd3 = {
+            "id" = "LSq2bjd3";
+            "file" = "stringduperfix-1.12.jar";
+            "hash" = "sha512-rYrppPKD1FycjjVh8LVBNXJLhOSs8FJ200XC2Uo9DdmhIJRui0VxqLlsHFV0B6Wq4gNf9Ndc61P7OAYsUDy6/Q==";
+        };
     in {
         "SSsDhc2m" = _SSsDhc2m;
         "EoFOcSDE" = _EoFOcSDE;
@@ -74,6 +79,7 @@ let
         "Gepc42F0" = _Gepc42F0;
         "tUV01MIE" = _tUV01MIE;
         "XQmXsvFC" = _XQmXsvFC;
+        "LSq2bjd3" = _LSq2bjd3;
         "fabric-1.21.3" = _j8Z92xRp;
         "fabric-1.21.4" = _j8Z92xRp;
         "fabric-1.21.5" = _j8Z92xRp;
@@ -92,6 +98,7 @@ let
         "fabric-26.2" = _Gepc42F0;
         "fabric-26.3" = _tUV01MIE;
         "fabric-26.4" = _XQmXsvFC;
+        "fabric-26.4.1" = _LSq2bjd3;
         "pkg-1.0" = _SSsDhc2m;
         "pkg-1.1" = _EoFOcSDE;
         "pkg-1.2" = _Ew0uEgjj;
@@ -104,7 +111,8 @@ let
         "pkg-1.9" = _Gepc42F0;
         "pkg-1.10" = _tUV01MIE;
         "pkg-1.11" = _XQmXsvFC;
-        "default" = _XQmXsvFC;
+        "pkg-1.12" = _LSq2bjd3;
+        "default" = _LSq2bjd3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "string-duper-fix-remover";

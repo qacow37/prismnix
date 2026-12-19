@@ -326,6 +326,11 @@ let
             "file" = "[1.20.2]HUD_BW-5.0.1.jar";
             "hash" = "sha512-CP8QR16dUR0wU5ZY/IcbaI6c4SrW3uEAZAlBsSU84gI06jSWBViHIchB+2vx5Ww/KCCSrF/pu7avb5x4GrsIZw==";
         };
+        _q5fRN3yC = {
+            "id" = "q5fRN3yC";
+            "file" = "[1.20.1-beta]HUD_BW-5.0.1.jar";
+            "hash" = "sha512-wr/f3IOiu+vddKsRDu99L9svqgtLb/Znn3ujXqsUzZAe3NsCR255QQmI/2hyFTR4gZHuI6WBmWyEHeul3MzWoQ==";
+        };
     in {
         "Tj5QEUSf" = _Tj5QEUSf;
         "6m3hoabv" = _6m3hoabv;
@@ -392,6 +397,7 @@ let
         "B47WbBwT" = _B47WbBwT;
         "yb8UCXVU" = _yb8UCXVU;
         "4m4RrEwU" = _4m4RrEwU;
+        "q5fRN3yC" = _q5fRN3yC;
         "fabric-1.21.11" = _XbkML8Fi;
         "fabric-26.2" = _fJ6TDteW;
         "fabric-26.1" = _V0lGaPKU;
@@ -410,8 +416,8 @@ let
         "fabric-1.21.8" = _odlYT5Jg;
         "fabric-1.21.9" = _Q6StnyV3;
         "fabric-1.21.10" = _Q6StnyV3;
-        "fabric-1.20" = _3pqdLwQY;
-        "fabric-1.20.1" = _C8oYJ41L;
+        "fabric-1.20" = _q5fRN3yC;
+        "fabric-1.20.1" = _q5fRN3yC;
         "fabric-26.3" = _dhWOgcdP;
         "fabric-26.4" = _WZZQzlqr;
         "fabric-1.20.6" = _B47WbBwT;
@@ -442,8 +448,8 @@ let
         "pkg-4.2.0" = _IrHpM2mS;
         "pkg-5.0" = _M7QT0mZ0;
         "pkg-5.0.0" = _AJgJo4xL;
-        "pkg-5.0.1" = _4m4RrEwU;
-        "default" = _4m4RrEwU;
+        "pkg-5.0.1" = _q5fRN3yC;
+        "default" = _q5fRN3yC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hud-better-widgets";

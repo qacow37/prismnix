@@ -46,6 +46,11 @@ let
             "file" = "packbranding-1.4.0.jar";
             "hash" = "sha512-I7f+IEw2/gAaqLlOlJMgThdDWGQhGe9oxIgWwJzctHtd6kcKYigXWhcXfR6ssMDgLQ6B+UaiFZUgmJo6F6IgqQ==";
         };
+        _VsatLY0p = {
+            "id" = "VsatLY0p";
+            "file" = "packbranding-1.4.1.jar";
+            "hash" = "sha512-BSxe0Gl+l0a+sG37R+DL7ZTbJkg0LHxHgNcbKUrj/nLQ9QdAWkIwbtsW+5AcFie8a7/M3sTLU+iLo+YWcDfTqg==";
+        };
     in {
         "AzvHfe5F" = _AzvHfe5F;
         "6MXVDDG7" = _6MXVDDG7;
@@ -56,13 +61,15 @@ let
         "KNWlY7Zi" = _KNWlY7Zi;
         "7REXgZ4Y" = _7REXgZ4Y;
         "cT0djsHF" = _cT0djsHF;
+        "VsatLY0p" = _VsatLY0p;
         "fabric-1.21.11" = _eakFfvRG;
         "fabric-26.1" = _R87sHgY3;
         "fabric-26.1.1" = _R87sHgY3;
         "fabric-26.1.2" = _R87sHgY3;
         "fabric-26.2" = _KNWlY7Zi;
         "fabric-26.3" = _7REXgZ4Y;
-        "fabric-26.4" = _cT0djsHF;
+        "fabric-26.4" = _VsatLY0p;
+        "fabric-26.4.1" = _VsatLY0p;
         "pkg-1.0.1" = _AzvHfe5F;
         "pkg-1.0.2" = _6MXVDDG7;
         "pkg-1.0.3" = _eakFfvRG;
@@ -72,7 +79,8 @@ let
         "pkg-1.2.1" = _KNWlY7Zi;
         "pkg-1.3.0" = _7REXgZ4Y;
         "pkg-1.4.0" = _cT0djsHF;
-        "default" = _cT0djsHF;
+        "pkg-1.4.1" = _VsatLY0p;
+        "default" = _VsatLY0p;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packbranding";

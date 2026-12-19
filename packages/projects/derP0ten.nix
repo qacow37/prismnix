@@ -581,6 +581,16 @@ let
             "file" = "mutantmonsters-v26.1.4-mc26.1.x+neoforge.jar";
             "hash" = "sha512-Yyu0F2m/wIkv37iCkSoOVTlltnuKwbZODuUZ5PPr/jW67L1J3rndkh9Vakvr05W3esh27Fxy8lVb2sUq0nWnDw==";
         };
+        _AThy72ja = {
+            "id" = "AThy72ja";
+            "file" = "mutantmonsters-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-r3eayZgQQpOLQWzySTB/WJCBmnfJiWSavSgsiMgn4bqYzPzEIBdwDMFq1rc9k9xYrxruW7KqE00FTueS+xhrKw==";
+        };
+        _OjpBhP0E = {
+            "id" = "OjpBhP0E";
+            "file" = "mutantmonsters-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-Jp/5MrMaL0fQ6yNqsWMmpRoa98UEnB+VC4C2UdmDlx46cEu8ktAXREVY7+ZkNwuqk/fK0IaOEV7k11E9afsy/w==";
+        };
     in {
         "VOGopAdT" = _VOGopAdT;
         "NaotWuPF" = _NaotWuPF;
@@ -698,6 +708,8 @@ let
         "fAKDGHWi" = _fAKDGHWi;
         "NfS5L8cE" = _NfS5L8cE;
         "A4cD87Kn" = _A4cD87Kn;
+        "AThy72ja" = _AThy72ja;
+        "OjpBhP0E" = _OjpBhP0E;
         "forge-1.19.2" = _CkbS2PLp;
         "forge-1.19.3" = _XchdLX69;
         "forge-1.19.4" = _Cot0bkQN;
@@ -726,6 +738,7 @@ let
         "fabric-26.1.2" = _NfS5L8cE;
         "fabric-26.2" = _mFqyzWcy;
         "fabric-26.3" = _fAKDGHWi;
+        "fabric-26.4" = _OjpBhP0E;
         "neoforge-1.20.4" = _JldxXKol;
         "neoforge-1.21.1" = _dauEcrnZ;
         "neoforge-1.21.3" = _pSDRT3P4;
@@ -741,6 +754,7 @@ let
         "neoforge-26.1.2" = _A4cD87Kn;
         "neoforge-26.2" = _aONBGhgK;
         "neoforge-26.3" = _CcOMG5j5;
+        "neoforge-26.4" = _AThy72ja;
         "pkg-v4.0.1-1.19.2-Forge" = _VOGopAdT;
         "pkg-v4.0.1-1.19.2-Fabric" = _NaotWuPF;
         "pkg-v4.0.2-1.19.2-Fabric" = _7JFsl0a5;
@@ -835,7 +849,8 @@ let
         "pkg-26.3.2" = _fs31oU9q;
         "pkg-26.3.3" = _fAKDGHWi;
         "pkg-26.1.4" = _A4cD87Kn;
-        "default" = _A4cD87Kn;
+        "pkg-26.4.0" = _OjpBhP0E;
+        "default" = _OjpBhP0E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mutant-monsters";

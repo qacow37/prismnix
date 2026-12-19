@@ -381,6 +381,31 @@ let
             "file" = "mebahel-creatures-draugr-3.0.27-fabric-1.20.1.jar";
             "hash" = "sha512-kCX8HHOz1Ht7AeC9lYV09tDOWeqbwMepn6AMr3asyyr+DHG24iw7gbfISnarHimJwADEf8zjg3yKXgnnrObIFw==";
         };
+        _iThBCXme = {
+            "id" = "iThBCXme";
+            "file" = "mebahel-creatures-draugr-4.0.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-Wypvmu/g4HQLWU1Ww0vjE4lJOEROU5uKoyqbf462yqAaMJaDTXZPfpBTZLZ7XUjvV1UEbPMPN5lrAku1gnwFAA==";
+        };
+        _wgUbzLrX = {
+            "id" = "wgUbzLrX";
+            "file" = "mebahel-creatures-draugr-4.0.0-forge-1.21.1.jar";
+            "hash" = "sha512-HE44VExVK8bFwkoeiZQq66rh8AOoK8MXybqIAh5kUZZGpV0Ls53y9vUNdFluQ/Rnt8MXOFnOwvydBdkIqF0DzA==";
+        };
+        _vW4jPchT = {
+            "id" = "vW4jPchT";
+            "file" = "mebahel-creatures-draugr-4.0.0-forge-1.20.1.jar";
+            "hash" = "sha512-UCKMO9wRtOM/606mR4dvhpiNYAvpBBcZJdmLGeO0HwC54+JwvtYJzdJQ+DmJrGfKZfN7lJkjbN9PJr651Q0FFQ==";
+        };
+        _e8BKoGXq = {
+            "id" = "e8BKoGXq";
+            "file" = "mebahel-creatures-draugr-4.0.0-fabric-1.21.1.jar";
+            "hash" = "sha512-kLRkAlWlUiLcSnV52AVD5kItDx4ulbFCkcW4nEjOT+uf9G/6wH9yT/Iu8dmYcB4U8I21YAZUZCkk6LGTrCFWSg==";
+        };
+        _IB3j2ZEx = {
+            "id" = "IB3j2ZEx";
+            "file" = "mebahel-creatures-draugr-4.0.0-fabric-1.20.1.jar";
+            "hash" = "sha512-bC+9wIkC2+/MGXWtaNTUF8Y8JH5bT7XFCWjqj1fP/FTDxjXGO1R6aLDqfjKVPG53a65wqeCA9QnQhSgiTiTo6Q==";
+        };
     in {
         "mp0mIpSv" = _mp0mIpSv;
         "WofyJ6YI" = _WofyJ6YI;
@@ -458,18 +483,23 @@ let
         "J8el6ouM" = _J8el6ouM;
         "BRP4e1x2" = _BRP4e1x2;
         "lUB8tkAA" = _lUB8tkAA;
-        "fabric-1.20" = _lUB8tkAA;
-        "fabric-1.20.1" = _lUB8tkAA;
-        "fabric-1.21.1" = _BRP4e1x2;
-        "fabric-1.21" = _BRP4e1x2;
-        "forge-1.20" = _AysnU4NI;
-        "forge-1.20.1" = _AysnU4NI;
-        "forge-1.21.1" = _Zrz0U2XT;
-        "forge-1.21" = _Zrz0U2XT;
+        "iThBCXme" = _iThBCXme;
+        "wgUbzLrX" = _wgUbzLrX;
+        "vW4jPchT" = _vW4jPchT;
+        "e8BKoGXq" = _e8BKoGXq;
+        "IB3j2ZEx" = _IB3j2ZEx;
+        "fabric-1.20" = _IB3j2ZEx;
+        "fabric-1.20.1" = _IB3j2ZEx;
+        "fabric-1.21.1" = _e8BKoGXq;
+        "fabric-1.21" = _e8BKoGXq;
+        "forge-1.20" = _vW4jPchT;
+        "forge-1.20.1" = _vW4jPchT;
+        "forge-1.21.1" = _wgUbzLrX;
+        "forge-1.21" = _wgUbzLrX;
         "neoforge-1.20" = _2pkArFNW;
         "neoforge-1.20.1" = _2pkArFNW;
-        "neoforge-1.21.1" = _J8el6ouM;
-        "neoforge-1.21" = _J8el6ouM;
+        "neoforge-1.21.1" = _iThBCXme;
+        "neoforge-1.21" = _iThBCXme;
         "quilt-1.20" = _lUB8tkAA;
         "quilt-1.20.1" = _lUB8tkAA;
         "quilt-1.21.1" = _BRP4e1x2;
@@ -545,7 +575,12 @@ let
         "pkg-3.0.27-forge-1.20.1" = _AysnU4NI;
         "pkg-3.0.27-forge-1.21.1" = _Zrz0U2XT;
         "pkg-3.0.27-neoforge-1.21.1" = _J8el6ouM;
-        "default" = _lUB8tkAA;
+        "pkg-4.0.0-neoforge-1.21.1" = _iThBCXme;
+        "pkg-4.0.0-forge-1.21.1" = _wgUbzLrX;
+        "pkg-4.0.0-forge-1.20.1" = _vW4jPchT;
+        "pkg-4.0.0-fabric-1.21.1" = _e8BKoGXq;
+        "pkg-4.0.0-fabric-1.20.1" = _IB3j2ZEx;
+        "default" = _IB3j2ZEx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mebahels-creatures-draugr";

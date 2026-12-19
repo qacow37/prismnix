@@ -411,6 +411,11 @@ let
             "file" = "infinitetrading-26.4.0-6.0.jar";
             "hash" = "sha512-JkFQKWJOWg7Lg364SEOgWi6WJ3AenyUNmO7d5DNcbAVpfWXogokcQZQFnqn4ovbHMJoH91jzyAH0KX1Tqi0pXA==";
         };
+        _WXuFr1bB = {
+            "id" = "WXuFr1bB";
+            "file" = "infinitetrading-26.4.1-6.0.jar";
+            "hash" = "sha512-pxJbV99xmeXB3LW+9Z3v9YrBRicJl64vyU+4WF5e9CFGNJ5iObhTqpcJY9jMH9Dr4lGt2NWUu9T10nNQ2hdRyQ==";
+        };
     in {
         "maYnOCd0" = _maYnOCd0;
         "pYuRIcYd" = _pYuRIcYd;
@@ -494,6 +499,7 @@ let
         "8oN61WxC" = _8oN61WxC;
         "nIxF5ljJ" = _nIxF5ljJ;
         "E2ccCbLn" = _E2ccCbLn;
+        "WXuFr1bB" = _WXuFr1bB;
         "fabric-1.16.5" = _MkUyfmpm;
         "fabric-1.18.2" = _VQwGRe7K;
         "fabric-1.19.2" = _jCV5QRSF;
@@ -524,6 +530,7 @@ let
         "fabric-26.2" = _ArV1lrsc;
         "fabric-26.3" = _8oN61WxC;
         "fabric-26.4" = _E2ccCbLn;
+        "fabric-26.4.1" = _WXuFr1bB;
         "forge-1.16.5" = _poOpv8qP;
         "forge-1.18.2" = _VQwGRe7K;
         "forge-1.19.2" = _jCV5QRSF;
@@ -552,6 +559,7 @@ let
         "forge-26.2" = _ArV1lrsc;
         "forge-26.3" = _8oN61WxC;
         "forge-26.4" = _E2ccCbLn;
+        "forge-26.4.1" = _WXuFr1bB;
         "quilt-1.18.2" = _VQwGRe7K;
         "quilt-1.19.2" = _jCV5QRSF;
         "quilt-1.19.3" = _hRxtOvfa;
@@ -581,6 +589,7 @@ let
         "quilt-26.2" = _ArV1lrsc;
         "quilt-26.3" = _8oN61WxC;
         "quilt-26.4" = _E2ccCbLn;
+        "quilt-26.4.1" = _WXuFr1bB;
         "neoforge-1.20.2" = _MIgj0QJI;
         "neoforge-1.20.1" = _mtBSYCGz;
         "neoforge-1.20.3" = _QwmKdApH;
@@ -605,6 +614,7 @@ let
         "neoforge-26.2" = _ArV1lrsc;
         "neoforge-26.3" = _8oN61WxC;
         "neoforge-26.4" = _E2ccCbLn;
+        "neoforge-26.4.1" = _WXuFr1bB;
         "pkg-1.16.5-2.4-fabric" = _maYnOCd0;
         "pkg-1.18.2-2.4-fabric" = _pYuRIcYd;
         "pkg-1.19.2-2.5-fabric" = _lZv1uEX9;
@@ -687,7 +697,8 @@ let
         "pkg-26.3.0-6.0-fabric+forge+neo" = _8oN61WxC;
         "pkg-26.1.2-6.0-fabric+forge+neo" = _nIxF5ljJ;
         "pkg-26.4.0-6.0-fabric+forge+neo" = _E2ccCbLn;
-        "default" = _E2ccCbLn;
+        "pkg-26.4.1-6.0-fabric+forge+neo" = _WXuFr1bB;
+        "default" = _WXuFr1bB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "infinite-trading";

@@ -231,6 +231,16 @@ let
             "file" = "leavemybarsalone-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-jIvC9d8YlJFKPf8kRoFmfqX+iRdZAexeXDOQKair885DnO/rY7270sW1tq5HlP8vai4U/2OveC4DRd8heta8PQ==";
         };
+        _JLnOzttp = {
+            "id" = "JLnOzttp";
+            "file" = "leavemybarsalone-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-w5g9gIPUhYaFB47c8XQI721//ApSwoQMHUJwamc7VweD4staCVXSFwmPN78Zkeu0AWGYOOBNe+IINbrQf/2iEw==";
+        };
+        _f1dsGTWq = {
+            "id" = "f1dsGTWq";
+            "file" = "leavemybarsalone-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-K388lM6snQUR6BXJOO2dUuC0ddJqdEat0OWY6/psMjNs682uOV/1Ovqzi3kPAxZLv0sKdqEVV1WSji3eUevgKQ==";
+        };
     in {
         "5ZVGevBq" = _5ZVGevBq;
         "tKsIKH5k" = _tKsIKH5k;
@@ -278,6 +288,8 @@ let
         "8xoAPNDL" = _8xoAPNDL;
         "536Rcc1N" = _536Rcc1N;
         "bPpk7PnO" = _bPpk7PnO;
+        "JLnOzttp" = _JLnOzttp;
+        "f1dsGTWq" = _f1dsGTWq;
         "forge-1.19.2" = _5ZVGevBq;
         "forge-1.19.3" = _Y2bJJseT;
         "forge-1.19.4" = _ky9czhBW;
@@ -306,6 +318,7 @@ let
         "fabric-26.1.2" = _juW8kakA;
         "fabric-26.2" = _8xoAPNDL;
         "fabric-26.3" = _536Rcc1N;
+        "fabric-26.4" = _JLnOzttp;
         "neoforge-1.20.4" = _U6QaV0Gd;
         "neoforge-1.21.1" = _27kYf7JI;
         "neoforge-1.21.3" = _LgLbLLui;
@@ -321,6 +334,7 @@ let
         "neoforge-26.1.2" = _GMW8DNh9;
         "neoforge-26.2" = _ki6Upjtw;
         "neoforge-26.3" = _bPpk7PnO;
+        "neoforge-26.4" = _f1dsGTWq;
         "pkg-v4.0.0-1.19.2-Forge" = _5ZVGevBq;
         "pkg-v4.0.0-1.19.2-Fabric" = _tKsIKH5k;
         "pkg-v5.0.0-1.19.3-Fabric" = _EOgwCGZY;
@@ -361,7 +375,8 @@ let
         "pkg-26.1.0" = _juW8kakA;
         "pkg-26.2.0" = _8xoAPNDL;
         "pkg-26.3.0" = _bPpk7PnO;
-        "default" = _bPpk7PnO;
+        "pkg-26.4.0" = _f1dsGTWq;
+        "default" = _f1dsGTWq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "leave-my-bars-alone";

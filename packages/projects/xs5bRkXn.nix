@@ -191,6 +191,56 @@ let
             "file" = "screenshot-manager-enhanced-3.0.0-1.21.11.jar";
             "hash" = "sha512-cCVNuXnKnYBIKeEM+qgm41GEmvnNWatPPiUSPzubb5PL3IC/oSpdKN/IwSnX1dcBBQeuBu8WmNdhwzZyGhb86w==";
         };
+        _mlWjkAsz = {
+            "id" = "mlWjkAsz";
+            "file" = "screenshot-manager-enhanced-4.0.0-26.3.jar";
+            "hash" = "sha512-0d/lrXuaHcXubu8Y7QO60B3SvTEXpJZ7GNlZoKrjAylRJV2a0YQK6DU+J8BuRbUkOLDG/u0Ernz7D4oLzlLtqg==";
+        };
+        _1sJwcykw = {
+            "id" = "1sJwcykw";
+            "file" = "screenshot-manager-enhanced-neoforge-4.0.0-26.3.jar";
+            "hash" = "sha512-leFhDbasYm61GMrHBxI7ujfgW2NaQ9gTR0KytrF8Sgp7HnccZ3xrnWAdDpUgw2AQGOUqoib9VG/1C7Wd6o7Pcg==";
+        };
+        _tZPXYLxC = {
+            "id" = "tZPXYLxC";
+            "file" = "screenshot-manager-enhanced-4.0.0-26.1.2.jar";
+            "hash" = "sha512-hLmJhbePLjS5VfW7uq3eTvFCYahVBJ3E9/C7u7+/XaVf8aw6omcfz53YK9S3Ufx8tFEUJ3eUAp9cHGwoD/1Cug==";
+        };
+        _auXTgHUR = {
+            "id" = "auXTgHUR";
+            "file" = "screenshot-manager-enhanced-neoforge-4.0.0-26.1.2.jar";
+            "hash" = "sha512-YVVrrLCZem/vTNZ/j77k3CG3BCfe6IKlvE6FX3cLo7j0go161GJI313zvP33/CvuZ1cnMh0UmU+keyJTv+mIVw==";
+        };
+        _IKs0tEPD = {
+            "id" = "IKs0tEPD";
+            "file" = "screenshot-manager-enhanced-4.0.0-26.4.jar";
+            "hash" = "sha512-kah8P2P2/2Os1Mup4LVg+ijjyoyIqj3DvMHxD1F6LLW3oVk3QbU5bKf7jZwmrFLo0XnIaqSwPQTSzYISltDW4g==";
+        };
+        _75OzpgJN = {
+            "id" = "75OzpgJN";
+            "file" = "screenshot-manager-enhanced-neoforge-4.0.0-26.4.jar";
+            "hash" = "sha512-DWA7p7mAMmxbvMe33LmjE7EkYkECnS4j9KZqF+UDnDLnUNQNzMnLiNpwDiG5ONDuRSlbo5RN0Oa4nckh6DR80A==";
+        };
+        _qrmqmjUp = {
+            "id" = "qrmqmjUp";
+            "file" = "screenshot-manager-enhanced-4.0.0-26.2.jar";
+            "hash" = "sha512-bZ39+vLp4276YUNrErii0b5gr2W+48jXbbhvKiOSDeWsYG2EC3I0PDm73ZXWkRw7zmUSObZKthQliX0J3TEtKw==";
+        };
+        _zQiEHl52 = {
+            "id" = "zQiEHl52";
+            "file" = "screenshot-manager-enhanced-neoforge-4.0.0-26.2.jar";
+            "hash" = "sha512-wqPOVCLjXdMpyKRK+0jQfjWn0gzsRJOCn8MaEv1w871H57awwCwANjV8aFab8m3f5azCP16tjeg/vVVe4FOJHQ==";
+        };
+        _3xqS0jwv = {
+            "id" = "3xqS0jwv";
+            "file" = "screenshot-manager-enhanced-4.0.0-1.21.11.jar";
+            "hash" = "sha512-gCnAokPgpGSYni02AAwlCgLG9UsyEcjfKoR2nN2s3iKllLHlMhaEXXX6+qTES7TblvhIR6cMxqAjszQUJHi3kg==";
+        };
+        _bpj1HI01 = {
+            "id" = "bpj1HI01";
+            "file" = "screenshot-manager-enhanced-neoforge-4.0.0-1.21.11.jar";
+            "hash" = "sha512-b6v0rHYxrTfImFWPl4pjSiqkmifCl0SYir2YfPjKzedAzhlWy0kZkIzpoXcHSJnZjQ3YVA9pBGdMxraNagnWYA==";
+        };
     in {
         "LfTJUh5v" = _LfTJUh5v;
         "pMOCDrQV" = _pMOCDrQV;
@@ -230,8 +280,18 @@ let
         "hhUgoTKD" = _hhUgoTKD;
         "H22prvSW" = _H22prvSW;
         "TwMFqMzl" = _TwMFqMzl;
+        "mlWjkAsz" = _mlWjkAsz;
+        "1sJwcykw" = _1sJwcykw;
+        "tZPXYLxC" = _tZPXYLxC;
+        "auXTgHUR" = _auXTgHUR;
+        "IKs0tEPD" = _IKs0tEPD;
+        "75OzpgJN" = _75OzpgJN;
+        "qrmqmjUp" = _qrmqmjUp;
+        "zQiEHl52" = _zQiEHl52;
+        "3xqS0jwv" = _3xqS0jwv;
+        "bpj1HI01" = _bpj1HI01;
         "fabric-1.21.10" = _8e9MekPG;
-        "fabric-1.21.11" = _TwMFqMzl;
+        "fabric-1.21.11" = _3xqS0jwv;
         "fabric-1.21.8" = _twuEa2GH;
         "fabric-1.21.5" = _Fjqkbc4q;
         "fabric-1.21.4" = _425lwc82;
@@ -239,8 +299,15 @@ let
         "fabric-1.21.1" = _wVBGj1T7;
         "fabric-1.20.5" = _W95ITTJg;
         "fabric-1.20.6" = _W95ITTJg;
-        "fabric-26.1.2" = _hhUgoTKD;
-        "fabric-26.2" = _H22prvSW;
+        "fabric-26.1.2" = _tZPXYLxC;
+        "fabric-26.2" = _qrmqmjUp;
+        "fabric-26.3" = _mlWjkAsz;
+        "fabric-26.4" = _IKs0tEPD;
+        "neoforge-26.3" = _1sJwcykw;
+        "neoforge-26.1.2" = _auXTgHUR;
+        "neoforge-26.4" = _75OzpgJN;
+        "neoforge-26.2" = _zQiEHl52;
+        "neoforge-1.21.11" = _bpj1HI01;
         "pkg-1.0.0" = _LfTJUh5v;
         "pkg-1.1.0-1.21.11" = _pMOCDrQV;
         "pkg-1.1.0-1.21.10" = _MLYgFFZe;
@@ -279,7 +346,17 @@ let
         "pkg-v3.0.0+26.1.2" = _hhUgoTKD;
         "pkg-v3.0.0+26.2" = _H22prvSW;
         "pkg-v3.0.0+1.21.11" = _TwMFqMzl;
-        "default" = _TwMFqMzl;
+        "pkg-v4.0.0+26.3-fabric" = _mlWjkAsz;
+        "pkg-v4.0.0+26.3-neoforge" = _1sJwcykw;
+        "pkg-v4.0.0+26.1.2-fabric" = _tZPXYLxC;
+        "pkg-v4.0.0+26.1.2-neoforge" = _auXTgHUR;
+        "pkg-v4.0.0+26.4-fabric" = _IKs0tEPD;
+        "pkg-v4.0.0+26.4-neoforge" = _75OzpgJN;
+        "pkg-v4.0.0+26.2-fabric" = _qrmqmjUp;
+        "pkg-v4.0.0+26.2-neoforge" = _zQiEHl52;
+        "pkg-v4.0.0+1.21.11-fabric" = _3xqS0jwv;
+        "pkg-v4.0.0+1.21.11-neoforge" = _bpj1HI01;
+        "default" = _bpj1HI01;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "screenshot-manager-enhanced";

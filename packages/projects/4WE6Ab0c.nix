@@ -281,6 +281,16 @@ let
             "file" = "delta_force_skills-2.0.6.jar";
             "hash" = "sha512-UWeSNLNc6BBMdtdeLbq0Il1fRkvoJ0C+oh3WLXoIAw7MFMn8lpGSKPPes097gThYVxjbKZH7CJVPGtIT8KX/vw==";
         };
+        _RLqlv52D = {
+            "id" = "RLqlv52D";
+            "file" = "delta_force_skills-2.0.18.jar";
+            "hash" = "sha512-CZZTjjQy8QK+zsc1Qg5shwaf84Fcrhw3gVGR5mLIQsrGbymJvoB8GZ6Uo6E/deL69tZyas3OS2EOHUYNU1AntA==";
+        };
+        _Wt0vSiOL = {
+            "id" = "Wt0vSiOL";
+            "file" = "delta_force_skills-2.0.18.jar";
+            "hash" = "sha512-vhITUjDHZ2WTeW4F0YCuDNaPUDqi2cSDdSXco1YKGCiXCcd+2GoYd+8T1b+g6VZi3LUCmGyY8/AkL3si6gQZ5Q==";
+        };
     in {
         "Vr7fglsf" = _Vr7fglsf;
         "N1BdvURd" = _N1BdvURd;
@@ -338,9 +348,11 @@ let
         "Rdp3pdCw" = _Rdp3pdCw;
         "kxlGT1ml" = _kxlGT1ml;
         "1iPm1ejd" = _1iPm1ejd;
-        "forge-1.20.1" = _1iPm1ejd;
+        "RLqlv52D" = _RLqlv52D;
+        "Wt0vSiOL" = _Wt0vSiOL;
+        "forge-1.20.1" = _RLqlv52D;
         "forge-1.19.2" = _4aMQKmyB;
-        "neoforge-1.21.1" = _kxlGT1ml;
+        "neoforge-1.21.1" = _Wt0vSiOL;
         "pkg-1.5.10" = _Vr7fglsf;
         "pkg-1.5.12" = _PyPm2CpE;
         "pkg-1.5.13" = _ocF7yPds;
@@ -366,7 +378,8 @@ let
         "pkg-2.0.0" = _uXlMYvVz;
         "pkg-2.0.3" = _Rdp3pdCw;
         "pkg-2.0.6" = _1iPm1ejd;
-        "default" = _1iPm1ejd;
+        "pkg-2.0.18" = _Wt0vSiOL;
+        "default" = _Wt0vSiOL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "delta_force_skills";

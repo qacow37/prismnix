@@ -106,6 +106,41 @@ let
             "file" = "aerodynamics4mc-content-0.2.3-neoforge+1.21.11.jar";
             "hash" = "sha512-gF2Tp7dlI14HGWeMIp4sH+nX9T1/NYW71QyLP+qdnnw1jL7h1NWzPjeB+1JQG4GmzEQzABtPvY48LQfsXOos7w==";
         };
+        _r16bdDg6 = {
+            "id" = "r16bdDg6";
+            "file" = "aerodynamics4mc-1.0.0-neoforge+1.21.1.jar";
+            "hash" = "sha512-Q6waXoieHnAoySm6enLSHjqDH1ntAi6HQUQNnPpiLBcHroemmhM/WI5dD8r9Wv0CvkVgWplcG/gRg+YL+O7AZQ==";
+        };
+        _ypXhAcSD = {
+            "id" = "ypXhAcSD";
+            "file" = "aerodynamics4mc-1.0.0-neoforge+1.21.11.jar";
+            "hash" = "sha512-dxhr3DjLCI7HWk6hmeOKRmN4muSZLZ8QK/27XkwvGPFZ8oKPOjh3vCTLwgV5ipPCoQnwusmdCKYDseXTroYzng==";
+        };
+        _l96tOEOY = {
+            "id" = "l96tOEOY";
+            "file" = "aerodynamics4mc-1.0.0-fabric+1.21.11.jar";
+            "hash" = "sha512-fUag6eufAnY0S9gIfIZ5jyVHHFyBclV/WyUsryv+BYsGPliBxx5lpFQ6LChZts2pGTPte5fKn4DTJxOSIWW0AA==";
+        };
+        _uaOvRvnQ = {
+            "id" = "uaOvRvnQ";
+            "file" = "aerodynamics4mc-content-1.0.0-fabric+1.21.11.jar";
+            "hash" = "sha512-4XLRSw3aT3Wp+DwgSEh7GXf4ROIzqA67lbmZ+uZEVKgzJniJEmIQbzVUAvsTKja9AbdUhslxxbyS6WN3tNwZ4g==";
+        };
+        _EpEIScr3 = {
+            "id" = "EpEIScr3";
+            "file" = "aerodynamics4mc-content-1.0.0-neoforge+1.21.1.jar";
+            "hash" = "sha512-9cHrIBimqN+BAN7S48tgHjwWyUyn/1KrpS2+me7Rs74B2i8ET6RtK9/TQHKgRwAOuV/cBLiB31Jsq34NOOv/uQ==";
+        };
+        _3LZG8lPz = {
+            "id" = "3LZG8lPz";
+            "file" = "aerodynamics4mc-content-1.0.0-neoforge+1.21.11.jar";
+            "hash" = "sha512-gPuK6DDRyua2clPWeWxbF+CjQl+9zkosuwZoJGrKqf5pChJAYqSEG8qif3OSBtZhmu2QOJbYHjsc2myuGtscGg==";
+        };
+        _pCgSWbEY = {
+            "id" = "pCgSWbEY";
+            "file" = "aerodynamics4mc-compat-create-aeronautics-1.0.0-neoforge+1.21.1.jar";
+            "hash" = "sha512-ZiXKob5wjapK9nB1sML8kFkR0DngfAKBKHGEcNau10cKSTklsKgSm+ZQnKbkjFuiGVJGCFA0DRijwwX6AObEWQ==";
+        };
     in {
         "fGqkrCPs" = _fGqkrCPs;
         "cIysS8uI" = _cIysS8uI;
@@ -128,9 +163,16 @@ let
         "iPS59rRg" = _iPS59rRg;
         "urnceHNU" = _urnceHNU;
         "CsgSEEpv" = _CsgSEEpv;
-        "fabric-1.21.11" = _iPS59rRg;
-        "neoforge-1.21.11" = _CsgSEEpv;
-        "neoforge-1.21.1" = _urnceHNU;
+        "r16bdDg6" = _r16bdDg6;
+        "ypXhAcSD" = _ypXhAcSD;
+        "l96tOEOY" = _l96tOEOY;
+        "uaOvRvnQ" = _uaOvRvnQ;
+        "EpEIScr3" = _EpEIScr3;
+        "3LZG8lPz" = _3LZG8lPz;
+        "pCgSWbEY" = _pCgSWbEY;
+        "fabric-1.21.11" = _uaOvRvnQ;
+        "neoforge-1.21.11" = _3LZG8lPz;
+        "neoforge-1.21.1" = _pCgSWbEY;
         "pkg-0.1.0-alpha.1" = _fGqkrCPs;
         "pkg-0.1.1-alpha.1" = _avtXlMmj;
         "pkg-0.2" = _KH5ipOzD;
@@ -140,7 +182,10 @@ let
         "pkg-0.2.3" = _Wj16LQcR;
         "pkg-0.2.3-Aeronaustics-Compat" = _JYRJotUs;
         "pkg-0.2.3-Content" = _CsgSEEpv;
-        "default" = _CsgSEEpv;
+        "pkg-1.0.0" = _l96tOEOY;
+        "pkg-1.0.0-Content" = _3LZG8lPz;
+        "pkg-1.0.0-Aeronaustics-Compat" = _pCgSWbEY;
+        "default" = _pCgSWbEY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aerodynamics4mc";

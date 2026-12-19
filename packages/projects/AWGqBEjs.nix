@@ -176,6 +176,16 @@ let
             "file" = "mine-mine-no-mi-1.21.1-0.11.0.jar";
             "hash" = "sha512-gP+xvcrK50LzkApbNoD5vrvVKpo3GvEaf1MTBHAoIZe5QstGijjWKKwLIbLC+sZW3bFD5+jDNdGbwZkqVs/Eaw==";
         };
+        _rut1piq8 = {
+            "id" = "rut1piq8";
+            "file" = "mine-mine-no-mi-1.20.1-0.11.7.jar";
+            "hash" = "sha512-I3HXFvHehsTqxM6Jb5IReYioI0/5h8+ZvwrpnSgXlAfb0wB1/q1kV/+xuZ5rrn89zJbStedYPgWpc+vuB6/Kcw==";
+        };
+        _YYu5SAp0 = {
+            "id" = "YYu5SAp0";
+            "file" = "mine-mine-no-mi-1.21.1-0.11.1.jar";
+            "hash" = "sha512-oiFBHYM+q6pGjbJb/zYElDmulCxkWXAI3QsVa/5XnOCAq7H0e9bvQbc/gzVMTZTXV+VVCCqfoKLUgzOPfiShFA==";
+        };
     in {
         "eCqd0PhR" = _eCqd0PhR;
         "LCXB02zJ" = _LCXB02zJ;
@@ -212,11 +222,13 @@ let
         "1DaNAiSW" = _1DaNAiSW;
         "iEsz9XTH" = _iEsz9XTH;
         "3jLjYn9Z" = _3jLjYn9Z;
+        "rut1piq8" = _rut1piq8;
+        "YYu5SAp0" = _YYu5SAp0;
         "forge-1.15.2" = _2Ci8dV9s;
         "forge-1.16.5" = _1DaNAiSW;
-        "forge-1.20.1" = _iEsz9XTH;
+        "forge-1.20.1" = _rut1piq8;
         "modloader-b1.7.3" = _WVLTBIeM;
-        "neoforge-1.21.1" = _3jLjYn9Z;
+        "neoforge-1.21.1" = _YYu5SAp0;
         "pkg-0.7.1" = _eCqd0PhR;
         "pkg-0.7.2" = _LCXB02zJ;
         "pkg-0.7.3" = _lGtWPHJo;
@@ -252,7 +264,9 @@ let
         "pkg-1.16.5-0.10.12" = _1DaNAiSW;
         "pkg-1.20.1-0.11.6" = _iEsz9XTH;
         "pkg-1.21.1-0.11.0" = _3jLjYn9Z;
-        "default" = _3jLjYn9Z;
+        "pkg-1.20.1-0.11.7" = _rut1piq8;
+        "pkg-1.21.1-0.11.1" = _YYu5SAp0;
+        "default" = _YYu5SAp0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mine-mine-no-mi";

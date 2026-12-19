@@ -141,6 +141,21 @@ let
             "file" = "itemcounts-1.6.1+mc26.1.jar";
             "hash" = "sha512-2Ww00PALY1w0XznWKckKv0ys4L/CZrnsc3mGE93N4pE4na6fEZIDXG2SgSQmUAa84+/Nl1ajvJp6Cz+ubLqLWg==";
         };
+        _yQFTHWTs = {
+            "id" = "yQFTHWTs";
+            "file" = "itemcounts-1.6.1+mc26.2.jar";
+            "hash" = "sha512-FK18PIaQbhUGdJX1+3TZ1FtpJbor4JfMRpeV2gG8B3kxdjvUSfoD7HNcUc+obevPC1KEM/8TxPVLFoqOr0Ll/w==";
+        };
+        _WUfimivJ = {
+            "id" = "WUfimivJ";
+            "file" = "itemcounts-1.6.1+mc26.3.jar";
+            "hash" = "sha512-cR2TX4yyZlyHSyqQnusvHd1VZdXarnRjvL4oZivVdmnWVN6GvoaKM6A6jRVypB7eYgRepfnBSW2raS5y0byEWw==";
+        };
+        _wINFylSd = {
+            "id" = "wINFylSd";
+            "file" = "itemcounts-1.6.1+mc26.4.jar";
+            "hash" = "sha512-dejX6qsP0wcRwBxktO+nl3o7Z5kNab+y4MtSkUQwgBMJJhFNlK83xT1WRm97B/UrM8E58a1DTOF61s1+HnRQAw==";
+        };
     in {
         "9uUg1x65" = _9uUg1x65;
         "TKdiKwU2" = _TKdiKwU2;
@@ -170,6 +185,9 @@ let
         "z5poSBvU" = _z5poSBvU;
         "FcYrwY4D" = _FcYrwY4D;
         "MsJ7GrZu" = _MsJ7GrZu;
+        "yQFTHWTs" = _yQFTHWTs;
+        "WUfimivJ" = _WUfimivJ;
+        "wINFylSd" = _wINFylSd;
         "fabric-1.18" = _ghnJENco;
         "fabric-1.18.1" = _ghnJENco;
         "fabric-1.18.2" = _ghnJENco;
@@ -200,6 +218,9 @@ let
         "fabric-26.1" = _MsJ7GrZu;
         "fabric-26.1.1" = _MsJ7GrZu;
         "fabric-26.1.2" = _MsJ7GrZu;
+        "fabric-26.2" = _yQFTHWTs;
+        "fabric-26.3" = _WUfimivJ;
+        "fabric-26.4" = _wINFylSd;
         "pkg-1.5.0+mc1.18.1" = _9uUg1x65;
         "pkg-1.5.0+mc1.19.2" = _TKdiKwU2;
         "pkg-1.5.0+mc1.19.3" = _6xU2fbYx;
@@ -228,7 +249,10 @@ let
         "pkg-1.6.1+mc1.21.6" = _z5poSBvU;
         "pkg-1.6.1+mc1.21.9" = _FcYrwY4D;
         "pkg-1.6.1+mc26.1" = _MsJ7GrZu;
-        "default" = _MsJ7GrZu;
+        "pkg-1.6.1+mc26.2" = _yQFTHWTs;
+        "pkg-1.6.1+mc26.3" = _WUfimivJ;
+        "pkg-1.6.1+mc26.4" = _wINFylSd;
+        "default" = _wINFylSd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "item-counts";

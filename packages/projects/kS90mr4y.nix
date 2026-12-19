@@ -111,6 +111,21 @@ let
             "file" = "create-better-villagers-2.0.0.jar";
             "hash" = "sha512-LSaKAInbmQjO7uzXWQ6OXotKR0rgxze3afypTzsCWDfhWcYAHg4DrIw8yHfH37VPuyol7B2bJZx1LvH+1WT7WA==";
         };
+        _IiXuyPIv = {
+            "id" = "IiXuyPIv";
+            "file" = "create_better_villagers-forge-1.20.1-2.1.1.jar";
+            "hash" = "sha512-KQ8thRzg06xQFONhZK4mUN6nfL8L1H2pB5eAXHMmyQoCK4LbqmtBXOLMEhA3B3uUDrwm0G+YJVnviYsvkCHIhQ==";
+        };
+        _c5dTveZ5 = {
+            "id" = "c5dTveZ5";
+            "file" = "create_better_villagers-fabric-1.20.1-2.1.1.jar";
+            "hash" = "sha512-9fISjkKulnRSmb+yq/KPlEmvQffzHTG6XqIoh5HtZhezXvslSBBXamNKPxMsQA6wiWBZA7/7JcnHqUS6UqQMmw==";
+        };
+        _Z9J4wDiu = {
+            "id" = "Z9J4wDiu";
+            "file" = "create_better_villagers-neoforge-1.21.1-2.1.1.jar";
+            "hash" = "sha512-1PmfeqxF22tJf62nXbHrk91QW2RnnMo8t5wkXyPIN7rg78V5yYmmISYsMg5afH2toVQQPbfwYAVj/zKBjDxVhA==";
+        };
     in {
         "GqTuRJQJ" = _GqTuRJQJ;
         "qJoggyMn" = _qJoggyMn;
@@ -134,7 +149,10 @@ let
         "82P3Yf7d" = _82P3Yf7d;
         "TXkrwOJQ" = _TXkrwOJQ;
         "MKMNR5J8" = _MKMNR5J8;
-        "forge-1.20.1" = _82P3Yf7d;
+        "IiXuyPIv" = _IiXuyPIv;
+        "c5dTveZ5" = _c5dTveZ5;
+        "Z9J4wDiu" = _Z9J4wDiu;
+        "forge-1.20.1" = _IiXuyPIv;
         "forge-1.20.2" = _iQC7rez9;
         "forge-1.20.3" = _iQC7rez9;
         "forge-1.20.4" = _iQC7rez9;
@@ -142,8 +160,8 @@ let
         "forge-1.20.6" = _iQC7rez9;
         "neoforge-1.20.1" = _WReJaYjg;
         "neoforge-1.21" = _KsOkwnqy;
-        "neoforge-1.21.1" = _TXkrwOJQ;
-        "fabric-1.20.1" = _MKMNR5J8;
+        "neoforge-1.21.1" = _Z9J4wDiu;
+        "fabric-1.20.1" = _c5dTveZ5;
         "pkg-1.20.1.h" = _GqTuRJQJ;
         "pkg-1.2.1.i" = _qJoggyMn;
         "pkg-1.2.1.j" = _zHDxDGRL;
@@ -163,7 +181,10 @@ let
         "pkg-1.3.1" = _6EMn5wBD;
         "pkg-1.3.2" = _TXkrwOJQ;
         "pkg-2.0.0" = _MKMNR5J8;
-        "default" = _MKMNR5J8;
+        "pkg-v2.1.1+1.20.1-forge" = _IiXuyPIv;
+        "pkg-v2.1.1+1.20.1-fabric" = _c5dTveZ5;
+        "pkg-v2.1.1+1.21.1-neoforge" = _Z9J4wDiu;
+        "default" = _Z9J4wDiu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-better-villagers";

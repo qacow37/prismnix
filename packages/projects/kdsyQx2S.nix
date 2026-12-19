@@ -151,6 +151,21 @@ let
             "file" = "CraftableSaddle-fabric-26.4-2.4.2.jar";
             "hash" = "sha512-NHKqHnkHT37lEuJyYKXZDlpkM/eA38Iz06hQxdCPdFQdyzHJX7W8lRb778A7vxZEwA9orv37STULtUGbja6Fkg==";
         };
+        _uuv2SfPW = {
+            "id" = "uuv2SfPW";
+            "file" = "CraftableSaddle-forge-26.4.1-2.4.3.jar";
+            "hash" = "sha512-ASeVN3Vh4RMrZ9Gqx5v9GPU+Sqd8c216x0MQjS6nwnvGUwcX7OirxbzsaaHy0KIWERkYKPMAp77rQv6EOb80gw==";
+        };
+        _5v4oMHel = {
+            "id" = "5v4oMHel";
+            "file" = "CraftableSaddle-neoforge-26.4.1-2.4.3.jar";
+            "hash" = "sha512-8S1Sd+G+P2jC/Oo3/NpiKNmBM9g6arpngXW9JAqaZKhEbdFPVLO0i0YW78fAQp2hGi0OUGtEsmaHZY/5rz6tpg==";
+        };
+        _GJL2SZ3W = {
+            "id" = "GJL2SZ3W";
+            "file" = "CraftableSaddle-fabric-26.4.1-2.4.3.jar";
+            "hash" = "sha512-zVn60T1focdl8ZtgjAheJRh03HuU9aMGRZoOZ3AhAqUHrjDSJT6x5B5WfiY4F4pZ/62TWN7/vzh1NTnz9ek4SQ==";
+        };
     in {
         "ZLOYzBqp" = _ZLOYzBqp;
         "5HX9KR25" = _5HX9KR25;
@@ -182,6 +197,9 @@ let
         "C9431460" = _C9431460;
         "Jk4jhktU" = _Jk4jhktU;
         "74GE5Jxz" = _74GE5Jxz;
+        "uuv2SfPW" = _uuv2SfPW;
+        "5v4oMHel" = _5v4oMHel;
+        "GJL2SZ3W" = _GJL2SZ3W;
         "fabric-1.20.2" = _ZLOYzBqp;
         "fabric-1.20.4" = _Gan3VylN;
         "fabric-1.21" = _SgUiK7fF;
@@ -193,6 +211,7 @@ let
         "fabric-26.1.2" = _h4IIbVhE;
         "fabric-26.3" = _VD7Lzn4e;
         "fabric-26.4" = _74GE5Jxz;
+        "fabric-26.4.1" = _GJL2SZ3W;
         "forge-1.20.2" = _5HX9KR25;
         "forge-1.20.4" = _GaNoazAP;
         "forge-1.21" = _dDGwkgeX;
@@ -204,6 +223,7 @@ let
         "forge-26.1.2" = _c4XIgKQE;
         "forge-26.3" = _HcruhIPM;
         "forge-26.4" = _C9431460;
+        "forge-26.4.1" = _uuv2SfPW;
         "neoforge-1.20.4" = _s1w4C2qk;
         "neoforge-1.21" = _BE8NIFRL;
         "neoforge-1.21.1" = _pdwce4YN;
@@ -212,6 +232,7 @@ let
         "neoforge-1.21.11" = _r6uDXJxQ;
         "neoforge-26.3" = _mGbj5Zsx;
         "neoforge-26.4" = _Jk4jhktU;
+        "neoforge-26.4.1" = _5v4oMHel;
         "pkg-1.6.5" = _ZLOYzBqp;
         "pkg-2.2.2" = _5HX9KR25;
         "pkg-2.2.3" = _GaNoazAP;
@@ -234,7 +255,8 @@ let
         "pkg-2.4.0" = _h4IIbVhE;
         "pkg-2.4.1" = _VD7Lzn4e;
         "pkg-2.4.2" = _74GE5Jxz;
-        "default" = _74GE5Jxz;
+        "pkg-2.4.3" = _GJL2SZ3W;
+        "default" = _GJL2SZ3W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-craft-saddles";

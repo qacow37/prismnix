@@ -351,6 +351,11 @@ let
             "file" = "vanilla_degus-26.3-v2.0.1-forge.jar";
             "hash" = "sha512-TpqY+v2cbXe+H9hyHkhwSrRaLCV3UMaMW1YlnGzwSH4i/cLEVcwrysT2YRQXFTwL6ZBbagg/6o2geH2kdoHvTA==";
         };
+        _A3BErKJK = {
+            "id" = "A3BErKJK";
+            "file" = "vanilla_degus-26.3-v2.0.1-neoforge.jar";
+            "hash" = "sha512-ICW7kYJLTCUGaIDadWXbbMTJJyIlRw5AuKhLkteGLDrcATlkXJzzfw9tQqIIhy1LX1RlVx+/4mDVx2rSvjj0Yw==";
+        };
     in {
         "RcfVjmLx" = _RcfVjmLx;
         "JE7ryMUA" = _JE7ryMUA;
@@ -422,6 +427,7 @@ let
         "XZo3pEUu" = _XZo3pEUu;
         "gyXqDIdc" = _gyXqDIdc;
         "qrWovqXY" = _qrWovqXY;
+        "A3BErKJK" = _A3BErKJK;
         "fabric-1.21.11" = _G5iYIuua;
         "fabric-26.1" = _cAwX2S2b;
         "fabric-26.1.1" = _cAwX2S2b;
@@ -501,7 +507,7 @@ let
         "neoforge-1.21.10" = _al2ycSYk;
         "neoforge-26.1.2" = _s6m7DJ5G;
         "neoforge-26.2" = _7M3bL49X;
-        "neoforge-26.3" = _ZRNJlQMb;
+        "neoforge-26.3" = _A3BErKJK;
         "pkg-1.5.3" = _al2ycSYk;
         "pkg-1.6.0" = _G5iYIuua;
         "pkg-1.6.1" = _vm7uhWba;
@@ -516,8 +522,8 @@ let
         "pkg-1.5.0" = _ZFlLRvr0;
         "pkg-1.7.0" = _r1a2On9n;
         "pkg-2.0.0" = _XZo3pEUu;
-        "pkg-2.0.1" = _qrWovqXY;
-        "default" = _qrWovqXY;
+        "pkg-2.0.1" = _A3BErKJK;
+        "default" = _A3BErKJK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-degus";

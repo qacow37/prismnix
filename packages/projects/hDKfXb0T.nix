@@ -301,6 +301,11 @@ let
             "file" = "zombieproofdoors-26.4.0-3.6.jar";
             "hash" = "sha512-71l9sWWs7lViOsrY+HoAR+HXUJaDyzLHMpZubNmfavUJiX4JNQAwC7+laX6HI5s7ful8wHoKtTDWG3wdvnMnpA==";
         };
+        _Nt2noB0w = {
+            "id" = "Nt2noB0w";
+            "file" = "zombieproofdoors-26.4.1-3.6.jar";
+            "hash" = "sha512-n8YeZjS3i0+Ls6ATzHHNgOMaSBc9c0rOA6scOAmegj1BtG0MmEpnpJrYXG9mKwZnR7i+izcyV8EPTv/oFvXD+g==";
+        };
     in {
         "V2VWjHuc" = _V2VWjHuc;
         "TU0FwDFl" = _TU0FwDFl;
@@ -362,6 +367,7 @@ let
         "ONtNsJ7x" = _ONtNsJ7x;
         "1G0gkuwL" = _1G0gkuwL;
         "qFpeMFhE" = _qFpeMFhE;
+        "Nt2noB0w" = _Nt2noB0w;
         "fabric-1.16.5" = _U7xUIOuW;
         "fabric-1.18.2" = _8evp8zUf;
         "fabric-1.19.2" = _BC6szLH2;
@@ -392,6 +398,7 @@ let
         "fabric-26.2" = _4snd54Ix;
         "fabric-26.3" = _ONtNsJ7x;
         "fabric-26.4" = _qFpeMFhE;
+        "fabric-26.4.1" = _Nt2noB0w;
         "forge-1.16.5" = _l5o4MYZs;
         "forge-1.18.2" = _8evp8zUf;
         "forge-1.19.2" = _BC6szLH2;
@@ -420,6 +427,7 @@ let
         "forge-26.2" = _4snd54Ix;
         "forge-26.3" = _ONtNsJ7x;
         "forge-26.4" = _qFpeMFhE;
+        "forge-26.4.1" = _Nt2noB0w;
         "quilt-1.18.2" = _8evp8zUf;
         "quilt-1.19.2" = _BC6szLH2;
         "quilt-1.19.3" = _mcm6O0ZI;
@@ -449,6 +457,7 @@ let
         "quilt-26.2" = _4snd54Ix;
         "quilt-26.3" = _ONtNsJ7x;
         "quilt-26.4" = _qFpeMFhE;
+        "quilt-26.4.1" = _Nt2noB0w;
         "neoforge-1.20.2" = _7LLnDRDL;
         "neoforge-1.20.1" = _Ws1Hn62N;
         "neoforge-1.20.3" = _HEoZauoQ;
@@ -473,6 +482,7 @@ let
         "neoforge-26.2" = _4snd54Ix;
         "neoforge-26.3" = _ONtNsJ7x;
         "neoforge-26.4" = _qFpeMFhE;
+        "neoforge-26.4.1" = _Nt2noB0w;
         "pkg-1.16.5-1.7-fabric" = _V2VWjHuc;
         "pkg-1.18.2-1.7-fabric" = _TU0FwDFl;
         "pkg-1.19.2-1.9-fabric" = _RuNiaJgZ;
@@ -533,7 +543,8 @@ let
         "pkg-26.3.0-3.6-fabric+forge+neo" = _ONtNsJ7x;
         "pkg-26.1.2-3.6-fabric+forge+neo" = _1G0gkuwL;
         "pkg-26.4.0-3.6-fabric+forge+neo" = _qFpeMFhE;
-        "default" = _qFpeMFhE;
+        "pkg-26.4.1-3.6-fabric+forge+neo" = _Nt2noB0w;
+        "default" = _Nt2noB0w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zombie-proof-doors";

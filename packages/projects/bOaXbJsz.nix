@@ -21,26 +21,45 @@ let
             "file" = "create-wrencheable-planes-2.0-1.21-datapack.jar";
             "hash" = "sha512-40lpYFGECUMGGFnuWXdFdQ9lijVaWYBNwwu7kBTNvwb2qp0EHKX0pC6EKBp79U6qBaAAENcmDkosyVQjf+djuQ==";
         };
+        _igX9PC85 = {
+            "id" = "igX9PC85";
+            "file" = "WrencheablePlanes3.0.zip";
+            "hash" = "sha512-i18ay25D1lXteP2wBHCvmfpotX8FRf9uesT+QtCLM0IhX42Kp7bOYfXCVlzT6DzRQLmq7DQNnBIPSmjeUFcG/Q==";
+        };
+        _mSSYkm6B = {
+            "id" = "mSSYkm6B";
+            "file" = "create-wrencheable-planes-3.0-1.12.1-datapack.jar";
+            "hash" = "sha512-6Y5e50Xh+BOdmgd0MVgy+dyDqEVmpxBDNJXa8SHG0xNlyZudySpZjJYFG5oBoutoA3sWaHRbPGGWhx84Wd+LZA==";
+        };
     in {
         "rIfwenSa" = _rIfwenSa;
         "fpNsAwRp" = _fpNsAwRp;
         "MpAlfcAT" = _MpAlfcAT;
         "ipm6qRyb" = _ipm6qRyb;
-        "datapack-1.21.1" = _rIfwenSa;
+        "igX9PC85" = _igX9PC85;
+        "mSSYkm6B" = _mSSYkm6B;
+        "datapack-1.21.1" = _igX9PC85;
         "datapack-1.20.1" = _MpAlfcAT;
-        "fabric-1.21.1" = _fpNsAwRp;
+        "datapack-1.21" = _igX9PC85;
+        "fabric-1.21.1" = _mSSYkm6B;
         "fabric-1.20.1" = _ipm6qRyb;
-        "forge-1.21.1" = _fpNsAwRp;
+        "fabric-1.21" = _mSSYkm6B;
+        "forge-1.21.1" = _mSSYkm6B;
         "forge-1.20.1" = _ipm6qRyb;
-        "neoforge-1.21.1" = _fpNsAwRp;
+        "forge-1.21" = _mSSYkm6B;
+        "neoforge-1.21.1" = _mSSYkm6B;
         "neoforge-1.20.1" = _ipm6qRyb;
-        "quilt-1.21.1" = _fpNsAwRp;
+        "neoforge-1.21" = _mSSYkm6B;
+        "quilt-1.21.1" = _mSSYkm6B;
         "quilt-1.20.1" = _ipm6qRyb;
+        "quilt-1.21" = _mSSYkm6B;
         "pkg-2.0-1.21.1-datapack" = _rIfwenSa;
         "pkg-2.0-1.21.1-mod" = _fpNsAwRp;
         "pkg-2.0-1.20.1-datapack" = _MpAlfcAT;
         "pkg-2.0-1.20.1-mod" = _ipm6qRyb;
-        "default" = _ipm6qRyb;
+        "pkg-3.0-1.21.1-datapack" = _igX9PC85;
+        "pkg-3.0-1.21.1-mod" = _mSSYkm6B;
+        "default" = _mSSYkm6B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-wrencheable-planes";

@@ -171,6 +171,46 @@ let
             "file" = "villager-lock-neoforge-26.1-1.4.0.jar";
             "hash" = "sha512-f9N1ofQ/w0iNAYLBxlrNdM/7nQQ2mTs3TA+y3ai+/vRmNRb62WaksNRKzXwXZ+dn/FhgsJogU9n9Jp5zOOXHzw==";
         };
+        _QR5xa1W2 = {
+            "id" = "QR5xa1W2";
+            "file" = "villager-lock-fabric-26.2-1.4.1.jar";
+            "hash" = "sha512-bEK7p0mb2tOCJ2dJTf41ns16BysU5DUrC0RrxBtox2svUW9QVJgcdSPrC3YY3N8RsgxI4Vf7h5oVeBp1AezlOA==";
+        };
+        _b3QjKSjd = {
+            "id" = "b3QjKSjd";
+            "file" = "villager-lock-fabric-26.3-1.4.1.jar";
+            "hash" = "sha512-JSKwbQpKFbIjLmizqwjsLO0dmDDA3Y293SMUJTSDHJSQP4GvrpZNluoh6H7LIx26mH08eGxnmsLc2t9e/znOhw==";
+        };
+        _lOkywovZ = {
+            "id" = "lOkywovZ";
+            "file" = "villager-lock-fabric-26.1-1.4.1.jar";
+            "hash" = "sha512-QGhVv/fDGdGRXnWRkR3g7HMxG00Tj0MWhMA7Pk4FygT9Ur05Rp7p74qDxNg4j3O/abmeBKw/CSoXp8b+xrtJXQ==";
+        };
+        _wVE9gvFt = {
+            "id" = "wVE9gvFt";
+            "file" = "villager-lock-neoforge-26.2-1.4.1.jar";
+            "hash" = "sha512-pdbw7faQivIpZ1xiVw2BChtprYbTHQQXGeaQTPALDyRCGmt1hvsbx+JGtSy9x3TDTYex7XE1YcWoh+5InELOoA==";
+        };
+        _yVNVqriS = {
+            "id" = "yVNVqriS";
+            "file" = "villager-lock-neoforge-26.4-1.4.1.jar";
+            "hash" = "sha512-/9p/A8I6v7eoJnXNHeQEZW2YhVru7v7t+yLc24h3xjdEctv8GASwsYtrBPcbZQJOr7+ujm5jdA9v4tDklw7wYQ==";
+        };
+        _Gk5O82Mh = {
+            "id" = "Gk5O82Mh";
+            "file" = "villager-lock-neoforge-26.3-1.4.1.jar";
+            "hash" = "sha512-A4SNyMyQbKbW8B2oepGMwy7qsIGbWTXNlLlUZXPdRqse+JbT+fUJbSgkmov91dwpSErj8c1OaAmqZAzYxhd2uQ==";
+        };
+        _K0pvv1CB = {
+            "id" = "K0pvv1CB";
+            "file" = "villager-lock-fabric-26.4-1.4.1.jar";
+            "hash" = "sha512-KZEGtLspwkGPpxhalS4OYiH4PAci94lLC+D1ahZmm4OdNNeYu4o023JzDIzvC8BcPmfJ8aV7YPyHAw/BATaDhw==";
+        };
+        _ZRXJFMO4 = {
+            "id" = "ZRXJFMO4";
+            "file" = "villager-lock-neoforge-26.1-1.4.1.jar";
+            "hash" = "sha512-0HiWkWh4Y+8VC/yuNtonsn3WJD342ma1M4m1OK6Hjlda8gYaA1xO3ZhY4BVOM692vUcpL35JgCPUcxRjBY+CNg==";
+        };
     in {
         "1ELXGteB" = _1ELXGteB;
         "RcMB78Dl" = _RcMB78Dl;
@@ -206,19 +246,29 @@ let
         "6YWde0J1" = _6YWde0J1;
         "dwpcDqt4" = _dwpcDqt4;
         "ctm7qPdi" = _ctm7qPdi;
+        "QR5xa1W2" = _QR5xa1W2;
+        "b3QjKSjd" = _b3QjKSjd;
+        "lOkywovZ" = _lOkywovZ;
+        "wVE9gvFt" = _wVE9gvFt;
+        "yVNVqriS" = _yVNVqriS;
+        "Gk5O82Mh" = _Gk5O82Mh;
+        "K0pvv1CB" = _K0pvv1CB;
+        "ZRXJFMO4" = _ZRXJFMO4;
         "fabric-1.21.11" = _1ELXGteB;
-        "fabric-26.1" = _mb4N98T3;
-        "fabric-26.1.1" = _mb4N98T3;
-        "fabric-26.1.2" = _mb4N98T3;
-        "fabric-26.2" = _WY6ARp69;
-        "fabric-26.3" = _8JGwdVBu;
-        "fabric-26.4" = _h6M7h9J6;
-        "neoforge-26.2" = _6YWde0J1;
-        "neoforge-26.3" = _dwpcDqt4;
-        "neoforge-26.1" = _ctm7qPdi;
-        "neoforge-26.1.1" = _ctm7qPdi;
-        "neoforge-26.1.2" = _ctm7qPdi;
-        "neoforge-26.4" = _KTyGafN2;
+        "fabric-26.1" = _lOkywovZ;
+        "fabric-26.1.1" = _lOkywovZ;
+        "fabric-26.1.2" = _lOkywovZ;
+        "fabric-26.2" = _QR5xa1W2;
+        "fabric-26.3" = _b3QjKSjd;
+        "fabric-26.4" = _K0pvv1CB;
+        "fabric-26.4.1" = _K0pvv1CB;
+        "neoforge-26.2" = _wVE9gvFt;
+        "neoforge-26.3" = _Gk5O82Mh;
+        "neoforge-26.1" = _ZRXJFMO4;
+        "neoforge-26.1.1" = _ZRXJFMO4;
+        "neoforge-26.1.2" = _ZRXJFMO4;
+        "neoforge-26.4" = _yVNVqriS;
+        "neoforge-26.4.1" = _yVNVqriS;
         "pkg-v1.0.0+1.21.11" = _1ELXGteB;
         "pkg-v1.0.1+26.1" = _RcMB78Dl;
         "pkg-v1.0.1+26.2" = _H4yc3TGB;
@@ -238,7 +288,11 @@ let
         "pkg-v1.4.0+26.1" = _ctm7qPdi;
         "pkg-v1.4.0+26.3" = _dwpcDqt4;
         "pkg-v1.4.0+26.2" = _6YWde0J1;
-        "default" = _ctm7qPdi;
+        "pkg-v1.4.1+26.2" = _wVE9gvFt;
+        "pkg-v1.4.1+26.3" = _Gk5O82Mh;
+        "pkg-v1.4.1+26.1" = _ZRXJFMO4;
+        "pkg-v1.4.1+26.4" = _K0pvv1CB;
+        "default" = _ZRXJFMO4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villagerlock";

@@ -261,6 +261,11 @@ let
             "file" = "ScalableLux-neoforge-mc26.4-0.3.0-alpha.0.19-all.jar";
             "hash" = "sha512-TMWVxiTbrtjrqI5TS3vKEcoDchkA3jkQCqdKTX9Knzu9Kv2likbBdKMXhqgDsACFZJ4vd0SC34ORmx/1eZlCYw==";
         };
+        _L9ECf5wf = {
+            "id" = "L9ECf5wf";
+            "file" = "ScalableLux-fabric-mc26.4.1-0.3.0-alpha.0.11-all.jar";
+            "hash" = "sha512-cfFf4voSJymKU8DIRPzgNLNVzRAcje4O3BEbWJ4e2HajtxASdnsUrO22KUK0VFjRJLf6KuRTPEGYUADv/6Lq8w==";
+        };
     in {
         "V7KCULea" = _V7KCULea;
         "yGBzVpiV" = _yGBzVpiV;
@@ -314,6 +319,7 @@ let
         "6mvBLkEo" = _6mvBLkEo;
         "819FoL1q" = _819FoL1q;
         "uQTdWoC1" = _uQTdWoC1;
+        "L9ECf5wf" = _L9ECf5wf;
         "fabric-1.21" = _Oh80nTJ5;
         "fabric-1.21.1" = _AodeMVa6;
         "fabric-1.21.2" = _otxwJ9w3;
@@ -342,6 +348,7 @@ let
         "fabric-26.4-rc-1" = _6mvBLkEo;
         "fabric-26.4-rc-2" = _6mvBLkEo;
         "fabric-26.4" = _819FoL1q;
+        "fabric-26.4.1" = _L9ECf5wf;
         "neoforge-1.21.1" = _9KuFoPhC;
         "neoforge-1.21.5" = _5BWDA5mK;
         "neoforge-1.21.8" = _3omiNULV;
@@ -406,7 +413,8 @@ let
         "pkg-0.3.0-alpha.0.9+26.4-rc-1" = _6mvBLkEo;
         "pkg-0.3.0-alpha.0.10+26.4" = _819FoL1q;
         "pkg-0.3.0-alpha.0.19+26.4" = _uQTdWoC1;
-        "default" = _uQTdWoC1;
+        "pkg-0.3.0-alpha.0.11+26.4.1" = _L9ECf5wf;
+        "default" = _L9ECf5wf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scalablelux";

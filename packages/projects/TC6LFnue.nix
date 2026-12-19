@@ -1501,6 +1501,21 @@ let
             "file" = "energeticsheep-26.4-neoforge-1.2.0-297.jar";
             "hash" = "sha512-VBBTAX7KkxzyE8Mw4xbp7viMZbt6e75zoXXugshhmE2GfjujI+3njASA2QWoNc2+1Pqe4esr1lWZAsHdEZDYKQ==";
         };
+        _7QWEbrBo = {
+            "id" = "7QWEbrBo";
+            "file" = "energeticsheep-26.4.1-fabric-1.2.0-300.jar";
+            "hash" = "sha512-iqIYyirungsHtscmTdl9m+AydQz8gGMprvogA9frd/fiBPludQb2GWjaJZfVFaak7Mds/9WcV6eeLvKevkvvvA==";
+        };
+        _2C8XQRG2 = {
+            "id" = "2C8XQRG2";
+            "file" = "energeticsheep-26.4.1-forge-1.2.0-300.jar";
+            "hash" = "sha512-ZI7IUMBemvqPqfULVdKsqcarQumUmJzd1GP2AoqoVrD49pTuRQX0pyyExqLabrOWlVtiJn4ZqYQOGwI4rYPwFg==";
+        };
+        _HkCecAwM = {
+            "id" = "HkCecAwM";
+            "file" = "energeticsheep-26.4.1-neoforge-1.2.0-300.jar";
+            "hash" = "sha512-7qibeyqD8bT834om764Uq4T3ktfEFJ+zBcZzN8i/A1NhIhhGEfqTPTxrb1CpJJ2U62iw1/PPyZH0uQy6rmlChg==";
+        };
     in {
         "zPPom6H2" = _zPPom6H2;
         "HHEXwaJB" = _HHEXwaJB;
@@ -1802,6 +1817,9 @@ let
         "f8c7nPaP" = _f8c7nPaP;
         "y21pae1G" = _y21pae1G;
         "ITef4BT1" = _ITef4BT1;
+        "7QWEbrBo" = _7QWEbrBo;
+        "2C8XQRG2" = _2C8XQRG2;
+        "HkCecAwM" = _HkCecAwM;
         "forge-1.18.2" = _VWmlOiw9;
         "forge-1.19" = _BIoZbAIS;
         "forge-1.19.2" = _fgVphD0J;
@@ -1819,6 +1837,7 @@ let
         "forge-26.2" = _fEhIPn9z;
         "forge-26.3" = _HO57ZCwi;
         "forge-26.4" = _f8c7nPaP;
+        "forge-26.4.1" = _2C8XQRG2;
         "neoforge-1.20.4" = _jxpOxnol;
         "neoforge-1.21" = _kaxcbZlz;
         "neoforge-1.21.1" = _S1Aq7n7o;
@@ -1832,6 +1851,7 @@ let
         "neoforge-26.2" = _yEapaKnr;
         "neoforge-26.3" = _EjhHks14;
         "neoforge-26.4" = _ITef4BT1;
+        "neoforge-26.4.1" = _HkCecAwM;
         "fabric-1.21.1" = _vaTl0XaP;
         "fabric-1.21.4" = _9rE2cuZw;
         "fabric-1.21.7" = _NZcPTeE0;
@@ -1843,6 +1863,7 @@ let
         "fabric-26.2" = _6HYzW3L3;
         "fabric-26.3" = _O2n1Hnxk;
         "fabric-26.4" = _y21pae1G;
+        "fabric-26.4.1" = _7QWEbrBo;
         "quilt-1.21.1" = _vaTl0XaP;
         "quilt-1.21.4" = _9rE2cuZw;
         "quilt-1.21.7" = _NZcPTeE0;
@@ -1854,6 +1875,7 @@ let
         "quilt-26.2" = _6HYzW3L3;
         "quilt-26.3" = _O2n1Hnxk;
         "quilt-26.4" = _y21pae1G;
+        "quilt-26.4.1" = _7QWEbrBo;
         "pkg-1.1.8" = _zPPom6H2;
         "pkg-1.19-1.1.8" = _HHEXwaJB;
         "pkg-1.19-1.1.9" = _BIoZbAIS;
@@ -1968,7 +1990,8 @@ let
         "pkg-26.1.2-1.2.1" = _uRKXwNTe;
         "pkg-1.21.1-1.1.19" = _vaTl0XaP;
         "pkg-26.4-1.2.0-297" = _ITef4BT1;
-        "default" = _ITef4BT1;
+        "pkg-26.4.1-1.2.0-300" = _HkCecAwM;
+        "default" = _HkCecAwM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "energetic-sheep";

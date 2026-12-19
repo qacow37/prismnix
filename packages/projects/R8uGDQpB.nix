@@ -826,6 +826,11 @@ let
             "file" = "worldweaver-26.4.2.jar";
             "hash" = "sha512-wGxP7iYiC6t1aNsO5q+5h6U1Fu7kc/O71i5pL9xruH1viBuJl2ChHmyJB5Ly7aU6/fAZOngcfy+r51M4pQQ80Q==";
         };
+        _6olrdcCK = {
+            "id" = "6olrdcCK";
+            "file" = "worldweaver-26.4.4.jar";
+            "hash" = "sha512-fmwn/RUU7LvW0tWHG8xIAWgCgnNa/dMn/6BdlIdnxZiY6Hhym3aPY5zlkVGIHjMtjukWQrQ+5LtuZ33W/eXXKA==";
+        };
     in {
         "b5oHgO1t" = _b5oHgO1t;
         "nAsLkO2i" = _nAsLkO2i;
@@ -992,6 +997,7 @@ let
         "VatUDJLo" = _VatUDJLo;
         "A6hUrtwl" = _A6hUrtwl;
         "JxFtStPw" = _JxFtStPw;
+        "6olrdcCK" = _6olrdcCK;
         "neoforge-1.21" = _OgiL2RzS;
         "neoforge-1.21.1" = _Vo5Z2GLO;
         "neoforge-1.21.11" = _SGOUSGQP;
@@ -1009,7 +1015,8 @@ let
         "fabric-26.1.2" = _9WHuleQK;
         "fabric-26.2" = _7AorexC3;
         "fabric-26.3" = _pt8FMPUw;
-        "fabric-26.4" = _A6hUrtwl;
+        "fabric-26.4" = _6olrdcCK;
+        "fabric-26.4.1" = _6olrdcCK;
         "quilt-1.21" = _m6x1g1nI;
         "quilt-1.21.1" = _m6x1g1nI;
         "quilt-1.21.11" = _qxtV1yLF;
@@ -1018,7 +1025,8 @@ let
         "quilt-26.1.2" = _9WHuleQK;
         "quilt-26.2" = _7AorexC3;
         "quilt-26.3" = _pt8FMPUw;
-        "quilt-26.4" = _A6hUrtwl;
+        "quilt-26.4" = _6olrdcCK;
+        "quilt-26.4.1" = _6olrdcCK;
         "pkg-21.0.14" = _b5oHgO1t;
         "pkg-21.0.15" = _nAsLkO2i;
         "pkg-21.0.16" = _xYmfRZPm;
@@ -1183,7 +1191,8 @@ let
         "pkg-26.4.2-fabric" = _VatUDJLo;
         "pkg-26.4.3-fabric" = _A6hUrtwl;
         "pkg-26.4.2" = _JxFtStPw;
-        "default" = _JxFtStPw;
+        "pkg-26.4.4-fabric" = _6olrdcCK;
+        "default" = _6olrdcCK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "worldweaver-neoforge";

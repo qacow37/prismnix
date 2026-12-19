@@ -81,6 +81,11 @@ let
             "file" = "quickleafdecay-mc26.4-1.0.2.jar";
             "hash" = "sha512-vawqvMtvQXZpY35L7gFi/NHWHzQi4SelUOGOoj0l0M6WSYqgQiMkqNC04Ec5u/XBcjmL3gFLQo/lX1yK11cULQ==";
         };
+        _fWXeqv08 = {
+            "id" = "fWXeqv08";
+            "file" = "quickleafdecay-mc26.4.1-1.1.1.jar";
+            "hash" = "sha512-AMGerLJBg1/EBw50cfI3vOFxLtc5LnUyH65XXZWs8CLJeAgDHS9ixr84ssS1z4FjpmzWIN+ap0LMmOU+olxrCA==";
+        };
     in {
         "Hhlv4NSX" = _Hhlv4NSX;
         "WfCRTdGF" = _WfCRTdGF;
@@ -98,6 +103,7 @@ let
         "NRd8xgUY" = _NRd8xgUY;
         "B0BtOiFi" = _B0BtOiFi;
         "1qWAzd8v" = _1qWAzd8v;
+        "fWXeqv08" = _fWXeqv08;
         "fabric-1.20.4" = _Hhlv4NSX;
         "fabric-1.20.5" = _Hhlv4NSX;
         "fabric-1.20.6" = _Hhlv4NSX;
@@ -115,6 +121,7 @@ let
         "fabric-26.2" = _GNAB0Vml;
         "fabric-26.3" = _B0BtOiFi;
         "fabric-26.4" = _1qWAzd8v;
+        "fabric-26.4.1" = _fWXeqv08;
         "quilt-1.21" = _VNzCv91q;
         "quilt-1.21.1" = _VNzCv91q;
         "quilt-1.21.9" = _v3qas6oD;
@@ -136,7 +143,8 @@ let
         "pkg-1.0.0" = _NRd8xgUY;
         "pkg-1.0.1" = _B0BtOiFi;
         "pkg-1.0.2" = _1qWAzd8v;
-        "default" = _1qWAzd8v;
+        "pkg-1.1.1" = _fWXeqv08;
+        "default" = _fWXeqv08;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quickleafdecay";

@@ -106,6 +106,11 @@ let
             "file" = "perspektive-1.4.8.jar";
             "hash" = "sha512-E2LdF5ASBogRq3orG/3UyrRwDqwefT/MFfiQRE096BF+IynoOKjCxsue/VvHYN8piaH2viqYFAKRDtPxdic6ig==";
         };
+        _vu0H3F3c = {
+            "id" = "vu0H3F3c";
+            "file" = "perspektive-1.4.9.jar";
+            "hash" = "sha512-knh93neniu4MWd3cnDHX7Z2TaPOZWUCU80rkJU2+0AXK/++Wq+cV1nO2GbEU6AK73eWw44wj83Z+M9hpv8IGSQ==";
+        };
     in {
         "HOHsqFot" = _HOHsqFot;
         "NJKhUcqv" = _NJKhUcqv;
@@ -128,6 +133,7 @@ let
         "3kqrQoJ9" = _3kqrQoJ9;
         "htShlaRK" = _htShlaRK;
         "2Qj8MMwX" = _2Qj8MMwX;
+        "vu0H3F3c" = _vu0H3F3c;
         "fabric-1.17" = _HOHsqFot;
         "fabric-1.17.1" = _HOHsqFot;
         "fabric-1.18" = _3oklLMFA;
@@ -162,6 +168,8 @@ let
         "fabric-26.1.2" = _3kqrQoJ9;
         "fabric-26.2" = _2Qj8MMwX;
         "fabric-26.3" = _2Qj8MMwX;
+        "fabric-26.4.1" = _vu0H3F3c;
+        "fabric-26.4" = _vu0H3F3c;
         "quilt-1.18" = _3oklLMFA;
         "quilt-1.18.1" = _3oklLMFA;
         "quilt-1.18.2" = _3oklLMFA;
@@ -212,7 +220,8 @@ let
         "pkg-1.4.6" = _3kqrQoJ9;
         "pkg-1.4.7" = _htShlaRK;
         "pkg-1.4.8" = _2Qj8MMwX;
-        "default" = _2Qj8MMwX;
+        "pkg-1.4.9" = _vu0H3F3c;
+        "default" = _vu0H3F3c;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "perspektive";

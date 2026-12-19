@@ -131,6 +131,11 @@ let
             "file" = "InfiniteZoom-Fabric-26.3.jar";
             "hash" = "sha512-IwBSoccVKii17RTPSZauzU9SDcJRN+3iorrNe0Ev+QnMTVccvAeVcXh/YMKhCmYar/UguAV/GoYZc4sehlYLpA==";
         };
+        _Eeq3fdAV = {
+            "id" = "Eeq3fdAV";
+            "file" = "InfiniteZoom-Fabric-26.4.1.jar";
+            "hash" = "sha512-80hTg1ibyEr0HahAIgyY1e6vWfXyNUOeZNTEQYHLVT8iEhfBynzf7Y+7PA0pxw9RTJe9ad9LF+s6ptr8N0KDww==";
+        };
     in {
         "z4CGWWpW" = _z4CGWWpW;
         "loiEGeNA" = _loiEGeNA;
@@ -158,6 +163,7 @@ let
         "3YQK8M2X" = _3YQK8M2X;
         "SLbs9rO7" = _SLbs9rO7;
         "DgWU0qYN" = _DgWU0qYN;
+        "Eeq3fdAV" = _Eeq3fdAV;
         "forge-1.20.1" = _z4CGWWpW;
         "forge-1.20.2" = _z4CGWWpW;
         "forge-1.20.3" = _z4CGWWpW;
@@ -191,6 +197,7 @@ let
         "fabric-26.1.2" = _3YQK8M2X;
         "fabric-26.2" = _SLbs9rO7;
         "fabric-26.3" = _DgWU0qYN;
+        "fabric-26.4.1" = _Eeq3fdAV;
         "neoforge-1.21" = _Gzv8BCi6;
         "neoforge-1.21.1" = _Gzv8BCi6;
         "neoforge-1.21.2" = _HW3LJkZb;
@@ -218,7 +225,8 @@ let
         "pkg-26.1.2_Fabric" = _3YQK8M2X;
         "pkg-26.2_Fabric" = _SLbs9rO7;
         "pkg-26.3_Fabric" = _DgWU0qYN;
-        "default" = _DgWU0qYN;
+        "pkg-26.4.1_Fabric" = _Eeq3fdAV;
+        "default" = _Eeq3fdAV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "infinite-zoom";

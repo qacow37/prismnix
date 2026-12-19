@@ -221,6 +221,26 @@ let
             "file" = "PartyHUD-fabric-1.21.1_v1.0.0.jar";
             "hash" = "sha512-mzRVyQBqnZaLQ9S0BQYdGfHDVbaS8Ekf4mRf36bT8CgCQ/YVYlNEZQFDjfAIGEr1bVXD5PaiVyI1LifibbIUUA==";
         };
+        _4F00M2TU = {
+            "id" = "4F00M2TU";
+            "file" = "PartyHUD-fabric-26.4_v1.0.0.jar";
+            "hash" = "sha512-Rmy61J3zu6flAKLzkx7Qv0da317KLkE4IrZk6GWQCo6jR1P5nFNXfihUT+XyfnMzybHlK+9OlbnBSe5Wc8oAkw==";
+        };
+        _dKQ2zJke = {
+            "id" = "dKQ2zJke";
+            "file" = "PartyHUD-neo-26.2_v1.0.0.jar";
+            "hash" = "sha512-OUtMuU2yQi3TdlRD3P8M8jc7ACcr/Xf9BzPruhVl+GKm1ZX8mU/jj5vCs/xb7zX7OeXqw2ulwwAzbgOpeoYNSA==";
+        };
+        _7nFTvIJN = {
+            "id" = "7nFTvIJN";
+            "file" = "PartyHUD-neo-26.3_v1.0.0.jar";
+            "hash" = "sha512-6Iy8Rhx5NGl+gSDkswsSCrvc0gBrn0oPgaTUCbgtJ5FiYPHYSmFN+Sq+0jcz7SN9qUVWcWUvNDvwcA2HlTCCHg==";
+        };
+        _5YjmidtW = {
+            "id" = "5YjmidtW";
+            "file" = "PartyHUD-neo-26.1.2_v1.5.0.jar";
+            "hash" = "sha512-bYp2YdGrekUdhveJcKlaJ8t+ecP/A7r9gmd2UhoFn3878fZ9I3WH+vT1bzIAKXBbOUAs5bqCuLYPur6qvUn5iw==";
+        };
     in {
         "F6JXuBRB" = _F6JXuBRB;
         "QBN3xdgR" = _QBN3xdgR;
@@ -266,14 +286,21 @@ let
         "b6BJogAi" = _b6BJogAi;
         "lyiEEeQc" = _lyiEEeQc;
         "h2wlA6BX" = _h2wlA6BX;
+        "4F00M2TU" = _4F00M2TU;
+        "dKQ2zJke" = _dKQ2zJke;
+        "7nFTvIJN" = _7nFTvIJN;
+        "5YjmidtW" = _5YjmidtW;
         "forge-1.20.1" = _nrjDfF6o;
         "neoforge-1.21.1" = _b6BJogAi;
-        "neoforge-26.1.2" = _6ifMxkzP;
+        "neoforge-26.1.2" = _5YjmidtW;
         "neoforge-26.1" = _fw88HRC3;
         "neoforge-26.1.1" = _fw88HRC3;
         "neoforge-26.4" = _lyiEEeQc;
+        "neoforge-26.2" = _dKQ2zJke;
+        "neoforge-26.3" = _7nFTvIJN;
         "fabric-1.21.1" = _h2wlA6BX;
-        "pkg-1.0.0" = _h2wlA6BX;
+        "fabric-26.4" = _4F00M2TU;
+        "pkg-1.0.0" = _7nFTvIJN;
         "pkg-1.0.1" = _PdpkZD6G;
         "pkg-1.0.2" = _8QWbvz5a;
         "pkg-1.0.3" = _1k3MKtGL;
@@ -303,7 +330,8 @@ let
         "pkg-2.0.8" = _nrjDfF6o;
         "pkg-1.4.1" = _6ifMxkzP;
         "pkg-2.1.0" = _b6BJogAi;
-        "default" = _h2wlA6BX;
+        "pkg-1.5.0" = _5YjmidtW;
+        "default" = _5YjmidtW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "party-hud";

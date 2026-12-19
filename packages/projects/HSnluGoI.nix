@@ -211,6 +211,51 @@ let
             "file" = "EasySaplings-fabric-26.4-1.3.5.jar";
             "hash" = "sha512-c1oqK9PvcLhd74Csx9XXjmEXnA/y0HJdozqdy58kXClxXOBDOdKDdB58Rdgghg/b0FYTVVPSlu5bw3sxCa31vA==";
         };
+        _4o3pYTLb = {
+            "id" = "4o3pYTLb";
+            "file" = "EasySaplings-forge-26.2-1.3.6.jar";
+            "hash" = "sha512-pSkgsqRXFyvlN6rawHifYh2qUMJFWuAdyLIt0BbPTRL4ZZduWntrif5+0vBtP87Ig4odEdkSMd7POjQ7sRjgEg==";
+        };
+        _4u6zyh6f = {
+            "id" = "4u6zyh6f";
+            "file" = "EasySaplings-neoforge-26.2-1.3.6.jar";
+            "hash" = "sha512-rquJWBGk+mrRU5PVxsEVxugPl4rzXHx7JCJ4tHwul+LcBkJvH/c3v1iuU9I5OovHePMk2Eix2C/EOhpyRegU1w==";
+        };
+        _Jtu8NBpE = {
+            "id" = "Jtu8NBpE";
+            "file" = "EasySaplings-fabric-26.2-1.3.6.jar";
+            "hash" = "sha512-+6xoXWD21qh7C6LxndjWXC6ANvaxiSsblqpb5dUqdZY2OMtifvZDyKC59WkRH1DCeSnGLXjbaYEVMCQktN8sQA==";
+        };
+        _NZlULC2z = {
+            "id" = "NZlULC2z";
+            "file" = "EasySaplings-forge-26.3-1.3.6.jar";
+            "hash" = "sha512-+6YDMyb1kzdq/7pVUD6bkAEcTavIOMHrvCq4Lgqsw6VftA5g62ABnntf0EnJ/dfKGL6D5J6Y7i0wDnrDLoyFPg==";
+        };
+        _qECOVazl = {
+            "id" = "qECOVazl";
+            "file" = "EasySaplings-neoforge-26.3-1.3.6.jar";
+            "hash" = "sha512-X9wFxobJbzr1nIxY25E37HzqOKRILbniW7Pwtju0KcuiPGpSmSCdhquMkgc4pXn7fgcuRWYMBvWONIq+HngoQw==";
+        };
+        _gEBhGsGe = {
+            "id" = "gEBhGsGe";
+            "file" = "EasySaplings-fabric-26.3-1.3.6.jar";
+            "hash" = "sha512-xpTPsgZYiBsuzQx6WQ3i34P3T+7I/GRptp2y8iIQ0a+NtYjdgIAS2IePXP9Am+GJhOoDLRxfbX+iPN52wrNSgg==";
+        };
+        _i4R4GiCN = {
+            "id" = "i4R4GiCN";
+            "file" = "EasySaplings-forge-26.4-1.3.6.jar";
+            "hash" = "sha512-BqTmbzI9pvOF4C/G4kx+3cPtGIQIUJ5e27WiZB+/FR9+BA4T35AvutBQHBKEyftCb9/t+Wv5F8vBeYUKMXfQAg==";
+        };
+        _JYYfSjW7 = {
+            "id" = "JYYfSjW7";
+            "file" = "EasySaplings-neoforge-26.4-1.3.6.jar";
+            "hash" = "sha512-xoOpCzMnnhUW2tAvbfIkRiP7XFCI5L0cDTxAur68qJUnncCAcdQX82kDWdI4CrS1Y4BItI7lsgyWJj1tDlOHnw==";
+        };
+        _s2RIzJyY = {
+            "id" = "s2RIzJyY";
+            "file" = "EasySaplings-fabric-26.4-1.3.6.jar";
+            "hash" = "sha512-SzPdCnbV2FjdkGC15yMVK02FuXK+BEQubqlA7yWHqrhnKgBiW+JtGL3HihFcOIU5qozE9sgVlrL3UtlUtzw+xg==";
+        };
     in {
         "W83UUtCk" = _W83UUtCk;
         "lrHOHRv6" = _lrHOHRv6;
@@ -254,6 +299,15 @@ let
         "k6fEJEcW" = _k6fEJEcW;
         "Dn3p0wfY" = _Dn3p0wfY;
         "lMj90bSt" = _lMj90bSt;
+        "4o3pYTLb" = _4o3pYTLb;
+        "4u6zyh6f" = _4u6zyh6f;
+        "Jtu8NBpE" = _Jtu8NBpE;
+        "NZlULC2z" = _NZlULC2z;
+        "qECOVazl" = _qECOVazl;
+        "gEBhGsGe" = _gEBhGsGe;
+        "i4R4GiCN" = _i4R4GiCN;
+        "JYYfSjW7" = _JYYfSjW7;
+        "s2RIzJyY" = _s2RIzJyY;
         "fabric-1.20.2" = _W83UUtCk;
         "fabric-1.20.4" = _58G81Brc;
         "fabric-1.21" = _y7g1fTKY;
@@ -263,9 +317,10 @@ let
         "fabric-1.21.10" = _CcZ1xUfP;
         "fabric-1.21.11" = _JI2NLuS9;
         "fabric-26.1.2" = _9Kgh0DJn;
-        "fabric-26.3" = _G3Qvu85g;
+        "fabric-26.3" = _gEBhGsGe;
         "fabric-1.20.1" = _4F1z70Q0;
-        "fabric-26.4" = _lMj90bSt;
+        "fabric-26.4" = _s2RIzJyY;
+        "fabric-26.2" = _Jtu8NBpE;
         "forge-1.20.2" = _8jHCjnNi;
         "forge-1.20.4" = _IehHQTBz;
         "forge-1.21" = _n4DWUbxL;
@@ -275,9 +330,10 @@ let
         "forge-1.21.10" = _i2E7g0Ce;
         "forge-1.21.11" = _kcRT3zVx;
         "forge-26.1.2" = _UdH7zW6A;
-        "forge-26.3" = _mICIK2ux;
+        "forge-26.3" = _NZlULC2z;
         "forge-1.20.1" = _rpM6OmVQ;
-        "forge-26.4" = _k6fEJEcW;
+        "forge-26.4" = _i4R4GiCN;
+        "forge-26.2" = _4o3pYTLb;
         "neoforge-1.20.4" = _xKnbemlr;
         "neoforge-1.21" = _JYtoFrtv;
         "neoforge-1.21.1" = _KJZVIAOq;
@@ -285,8 +341,9 @@ let
         "neoforge-1.21.10" = _d4basRXN;
         "neoforge-1.21.11" = _ooNiaO8v;
         "neoforge-26.1.2" = _iViAbwHQ;
-        "neoforge-26.3" = _goxHzXPq;
-        "neoforge-26.4" = _Dn3p0wfY;
+        "neoforge-26.3" = _qECOVazl;
+        "neoforge-26.4" = _JYYfSjW7;
+        "neoforge-26.2" = _4u6zyh6f;
         "pkg-1.0.3" = _W83UUtCk;
         "pkg-1.1.2" = _lrHOHRv6;
         "pkg-1.1.3" = _8jHCjnNi;
@@ -313,7 +370,8 @@ let
         "pkg-1.3.2" = _RnkrvM9h;
         "pkg-1.3.4" = _gS4KHr20;
         "pkg-1.3.5" = _lMj90bSt;
-        "default" = _lMj90bSt;
+        "pkg-1.3.6" = _s2RIzJyY;
+        "default" = _s2RIzJyY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftable-saplings";

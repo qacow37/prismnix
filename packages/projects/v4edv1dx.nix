@@ -81,6 +81,11 @@ let
             "file" = "Accurate_textures_26.3.zip";
             "hash" = "sha512-kxpjD1SVwmXjDgU7MTc/2KMPqLL4dvn3U/kApVfJni9wUajNuf7RloJyLvRuXh0NxAn1V5+ULBYSX8hWsYcmnw==";
         };
+        _BlLsDB3b = {
+            "id" = "BlLsDB3b";
+            "file" = "Accurate_textures_26.4.zip";
+            "hash" = "sha512-JnK+EEfabR9NGzWcHQwNBaH2sMMHCyaMnqFRMraQ+cHtHnjTcWvtVlELjlExyLjYr7A9AHFjqY7UppMEoS3e2g==";
+        };
     in {
         "zi11bAv1" = _zi11bAv1;
         "ZXQdmmk8" = _ZXQdmmk8;
@@ -98,6 +103,7 @@ let
         "1H8mjng2" = _1H8mjng2;
         "2VeMPS3M" = _2VeMPS3M;
         "jp8Fuhb2" = _jp8Fuhb2;
+        "BlLsDB3b" = _BlLsDB3b;
         "minecraft-1.17" = _QxE64juv;
         "minecraft-1.17.1" = _QxE64juv;
         "minecraft-1.18" = _QxE64juv;
@@ -268,14 +274,16 @@ let
         "minecraft-1.21.6" = _QxE64juv;
         "minecraft-1.21.7" = _QxE64juv;
         "minecraft-1.21.8" = _QxE64juv;
-        "minecraft-1.21.9" = _jp8Fuhb2;
-        "minecraft-1.21.10" = _jp8Fuhb2;
-        "minecraft-1.21.11" = _jp8Fuhb2;
-        "minecraft-26.1" = _jp8Fuhb2;
-        "minecraft-26.1.1" = _jp8Fuhb2;
-        "minecraft-26.1.2" = _jp8Fuhb2;
-        "minecraft-26.2" = _jp8Fuhb2;
-        "minecraft-26.3" = _jp8Fuhb2;
+        "minecraft-1.21.9" = _BlLsDB3b;
+        "minecraft-1.21.10" = _BlLsDB3b;
+        "minecraft-1.21.11" = _BlLsDB3b;
+        "minecraft-26.1" = _BlLsDB3b;
+        "minecraft-26.1.1" = _BlLsDB3b;
+        "minecraft-26.1.2" = _BlLsDB3b;
+        "minecraft-26.2" = _BlLsDB3b;
+        "minecraft-26.3" = _BlLsDB3b;
+        "minecraft-26.4.1" = _BlLsDB3b;
+        "minecraft-26.4" = _BlLsDB3b;
         "pkg-1.20.v4" = _zi11bAv1;
         "pkg-1.20v5" = _ZXQdmmk8;
         "pkg-1.20v6" = _p6GxSZwt;
@@ -291,7 +299,8 @@ let
         "pkg-26.1.2" = _AniXCFax;
         "pkg-26.2" = _2VeMPS3M;
         "pkg-26.3" = _jp8Fuhb2;
-        "default" = _jp8Fuhb2;
+        "pkg-26.4" = _BlLsDB3b;
+        "default" = _BlLsDB3b;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "accurate-textures";

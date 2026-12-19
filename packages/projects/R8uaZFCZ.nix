@@ -41,6 +41,11 @@ let
             "file" = "floatingcandles-26.3-1.4.0.jar";
             "hash" = "sha512-IYfJUntnrf2fG3AzrRrhPIuLH25vebkYcD/9fuqutRDVNaoqPjiRfiUopOPyvXHkBb684Jdtl7mg0ccvwqLD6g==";
         };
+        _6utoH3Y7 = {
+            "id" = "6utoH3Y7";
+            "file" = "floatingcandles-26.4-1.5.0.jar";
+            "hash" = "sha512-/3OU/1ZzMKyM3zKofQxYp90IDA14VHik2TYBqUcLLs0wO8EVKLQhIk6tLjsWXg/ytcglm/lU73Znecf1OH+Lqw==";
+        };
     in {
         "ONSz6q3F" = _ONSz6q3F;
         "Ow14ZkCN" = _Ow14ZkCN;
@@ -50,6 +55,7 @@ let
         "U3BpJlnW" = _U3BpJlnW;
         "wCycfIjs" = _wCycfIjs;
         "5ASpCD3B" = _5ASpCD3B;
+        "6utoH3Y7" = _6utoH3Y7;
         "fabric-1.21.5" = _ONSz6q3F;
         "fabric-1.21.6" = _Ow14ZkCN;
         "fabric-1.21.7" = _k0XmQGpG;
@@ -60,6 +66,7 @@ let
         "fabric-26.1.2" = _U3BpJlnW;
         "fabric-26.2" = _wCycfIjs;
         "fabric-26.3" = _5ASpCD3B;
+        "fabric-26.4" = _6utoH3Y7;
         "pkg-1.0.0" = _ONSz6q3F;
         "pkg-1.0.1" = _Ow14ZkCN;
         "pkg-1.0.2" = _k0XmQGpG;
@@ -68,7 +75,8 @@ let
         "pkg-1.2.0" = _U3BpJlnW;
         "pkg-1.3.0" = _wCycfIjs;
         "pkg-1.4.0" = _5ASpCD3B;
-        "default" = _5ASpCD3B;
+        "pkg-1.5.0" = _6utoH3Y7;
+        "default" = _6utoH3Y7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "floating-candles";

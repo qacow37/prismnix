@@ -256,6 +256,11 @@ let
             "file" = "music-fabric_26.4.jar";
             "hash" = "sha512-67JXQ9Q6uYdx/FFpj3cFN/T9/XYoH+tqh94xNAkXQxQwxtZb36y+mNC1WlItg/9ESYsUY/ccJU9zWAmrqXkcuA==";
         };
+        _valtEO09 = {
+            "id" = "valtEO09";
+            "file" = "music-fabric_26.4.1.jar";
+            "hash" = "sha512-XcmMkQYP/OvDAFm4KZO5l4AP8kguHOVnWnSQta3AyQfqkZ5G3hou4K6LB0t7BIx2xCidJ/8xD+pvRxqWdhKANA==";
+        };
     in {
         "eEoozbrE" = _eEoozbrE;
         "HvLNZ0Mr" = _HvLNZ0Mr;
@@ -308,6 +313,7 @@ let
         "P1ENFNb6" = _P1ENFNb6;
         "l8ywFb2W" = _l8ywFb2W;
         "EEwZANn0" = _EEwZANn0;
+        "valtEO09" = _valtEO09;
         "fabric-1.21" = _HXeilRH4;
         "fabric-1.21.1" = _aAGbjPEL;
         "fabric-1.21.2" = _PuRob1ep;
@@ -326,10 +332,11 @@ let
         "fabric-26.2" = _P1ENFNb6;
         "fabric-26.3" = _l8ywFb2W;
         "fabric-26.4" = _EEwZANn0;
+        "fabric-26.4.1" = _valtEO09;
         "pkg-1.0.0" = _oDZgZnKl;
         "pkg-1.0.1" = _aA75bgDJ;
-        "pkg-1.1.1" = _EEwZANn0;
-        "default" = _EEwZANn0;
+        "pkg-1.1.1" = _valtEO09;
+        "default" = _valtEO09;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-voice-chat-music-addon";

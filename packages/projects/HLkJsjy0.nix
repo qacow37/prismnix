@@ -166,6 +166,11 @@ let
             "file" = "tweaks-3.5.1-all.jar";
             "hash" = "sha512-halqLNMXm7o97uqhLhuoxqiXynvlafrUaUO007exWpZMIaXVefy8xHAyApTj/pWooIDGqA9XhOIytQ1+3AJ1gg==";
         };
+        _UnwazeEN = {
+            "id" = "UnwazeEN";
+            "file" = "tweaks-3.5.2-bundle.jar";
+            "hash" = "sha512-DZGSc5b8rPo7Ir8WNBF548G86YBXml1xEKjNyuzNf6mwp4TDhQF+FY3qfv8LyaVIQlhbYaAJsKCI0H7l9+wVjQ==";
+        };
     in {
         "4FHXme5W" = _4FHXme5W;
         "IeOAj1s2" = _IeOAj1s2;
@@ -200,6 +205,7 @@ let
         "64X3aNbU" = _64X3aNbU;
         "gF0vJXU3" = _gF0vJXU3;
         "tHh5UQPJ" = _tHh5UQPJ;
+        "UnwazeEN" = _UnwazeEN;
         "folia-1.20.6" = _IeOAj1s2;
         "folia-1.21" = _EZtvLHGc;
         "folia-1.21.1" = _aJ3gngh7;
@@ -211,11 +217,13 @@ let
         "folia-1.21.8" = _7duUSVa5;
         "folia-1.21.9" = _7duUSVa5;
         "folia-1.21.10" = _7duUSVa5;
-        "folia-1.21.11" = _tHh5UQPJ;
-        "folia-26.1" = _tHh5UQPJ;
-        "folia-26.1.1" = _tHh5UQPJ;
-        "folia-26.1.2" = _tHh5UQPJ;
-        "folia-26.2" = _tHh5UQPJ;
+        "folia-1.21.11" = _UnwazeEN;
+        "folia-26.1" = _UnwazeEN;
+        "folia-26.1.1" = _UnwazeEN;
+        "folia-26.1.2" = _UnwazeEN;
+        "folia-26.2" = _UnwazeEN;
+        "folia-26.3" = _UnwazeEN;
+        "folia-26.4" = _UnwazeEN;
         "paper-1.20.6" = _IeOAj1s2;
         "paper-1.21" = _EZtvLHGc;
         "paper-1.21.1" = _aJ3gngh7;
@@ -227,11 +235,13 @@ let
         "paper-1.21.8" = _7duUSVa5;
         "paper-1.21.9" = _7duUSVa5;
         "paper-1.21.10" = _7duUSVa5;
-        "paper-1.21.11" = _tHh5UQPJ;
-        "paper-26.1" = _tHh5UQPJ;
-        "paper-26.1.1" = _tHh5UQPJ;
-        "paper-26.1.2" = _tHh5UQPJ;
-        "paper-26.2" = _tHh5UQPJ;
+        "paper-1.21.11" = _UnwazeEN;
+        "paper-26.1" = _UnwazeEN;
+        "paper-26.1.1" = _UnwazeEN;
+        "paper-26.1.2" = _UnwazeEN;
+        "paper-26.2" = _UnwazeEN;
+        "paper-26.3" = _UnwazeEN;
+        "paper-26.4" = _UnwazeEN;
         "pkg-2.1.1" = _4FHXme5W;
         "pkg-2.1.2" = _IeOAj1s2;
         "pkg-2.1.3" = _etOqmQDq;
@@ -265,7 +275,8 @@ let
         "pkg-3.4.0" = _64X3aNbU;
         "pkg-3.5.0" = _gF0vJXU3;
         "pkg-3.5.1" = _tHh5UQPJ;
-        "default" = _tHh5UQPJ;
+        "pkg-3.5.2" = _UnwazeEN;
+        "default" = _UnwazeEN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tweaks-1";

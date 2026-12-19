@@ -41,6 +41,16 @@ let
             "file" = "villager-vanity-1.0.1.jar";
             "hash" = "sha512-7LIzI5sT47JFILDCTX/XYkkczgD1SPcGEoXcKK2nphTxLibr07mJA4CK0NB8C2thGrQiMUzVSFw0908UE3hMlA==";
         };
+        _PkWCIsbD = {
+            "id" = "PkWCIsbD";
+            "file" = "VillagerVanity_v1.1.0_data_pack.zip";
+            "hash" = "sha512-mFheiDGY0u2ilXKwq6S5puz29O9REYqTyn+ubDUnJmS2kcwdn1dlnTs30BfQxCuwBEW+EcEP2Teia4CXHUTYRQ==";
+        };
+        _AQUwrz7i = {
+            "id" = "AQUwrz7i";
+            "file" = "villager-vanity-1.1.0.jar";
+            "hash" = "sha512-7GqmW32BJHbHxIltyeFpsa3Q6vKiVWcUoYrK8pnhhJLh6ZkHDVP40yqVeIJ/2BoH72C/5R+SDQOZj+ulehfkhg==";
+        };
     in {
         "1MBY7VFj" = _1MBY7VFj;
         "zXQgpZIs" = _zXQgpZIs;
@@ -50,6 +60,8 @@ let
         "tApCBKcy" = _tApCBKcy;
         "7rMAVQKQ" = _7rMAVQKQ;
         "6ltL45Nt" = _6ltL45Nt;
+        "PkWCIsbD" = _PkWCIsbD;
+        "AQUwrz7i" = _AQUwrz7i;
         "datapack-1.21.5" = _3UyVzBcU;
         "datapack-1.21.6" = _3UyVzBcU;
         "datapack-1.21.7" = _3UyVzBcU;
@@ -61,7 +73,9 @@ let
         "datapack-26.1.1" = _jtOY3LiC;
         "datapack-26.1.2" = _jtOY3LiC;
         "datapack-26.2" = _jtOY3LiC;
-        "datapack-26.3" = _7rMAVQKQ;
+        "datapack-26.3" = _PkWCIsbD;
+        "datapack-26.4.1" = _PkWCIsbD;
+        "datapack-26.4" = _PkWCIsbD;
         "fabric-1.21.5" = _5gpEmvo0;
         "fabric-1.21.6" = _5gpEmvo0;
         "fabric-1.21.7" = _5gpEmvo0;
@@ -73,7 +87,9 @@ let
         "fabric-26.1.1" = _tApCBKcy;
         "fabric-26.1.2" = _tApCBKcy;
         "fabric-26.2" = _tApCBKcy;
-        "fabric-26.3" = _6ltL45Nt;
+        "fabric-26.3" = _AQUwrz7i;
+        "fabric-26.4.1" = _AQUwrz7i;
+        "fabric-26.4" = _AQUwrz7i;
         "forge-1.21.5" = _5gpEmvo0;
         "forge-1.21.6" = _5gpEmvo0;
         "forge-1.21.7" = _5gpEmvo0;
@@ -85,7 +101,9 @@ let
         "forge-26.1.1" = _tApCBKcy;
         "forge-26.1.2" = _tApCBKcy;
         "forge-26.2" = _tApCBKcy;
-        "forge-26.3" = _6ltL45Nt;
+        "forge-26.3" = _AQUwrz7i;
+        "forge-26.4.1" = _AQUwrz7i;
+        "forge-26.4" = _AQUwrz7i;
         "neoforge-1.21.5" = _5gpEmvo0;
         "neoforge-1.21.6" = _5gpEmvo0;
         "neoforge-1.21.7" = _5gpEmvo0;
@@ -97,7 +115,9 @@ let
         "neoforge-26.1.1" = _tApCBKcy;
         "neoforge-26.1.2" = _tApCBKcy;
         "neoforge-26.2" = _tApCBKcy;
-        "neoforge-26.3" = _6ltL45Nt;
+        "neoforge-26.3" = _AQUwrz7i;
+        "neoforge-26.4.1" = _AQUwrz7i;
+        "neoforge-26.4" = _AQUwrz7i;
         "quilt-1.21.5" = _5gpEmvo0;
         "quilt-1.21.6" = _5gpEmvo0;
         "quilt-1.21.7" = _5gpEmvo0;
@@ -109,7 +129,9 @@ let
         "quilt-26.1.1" = _tApCBKcy;
         "quilt-26.1.2" = _tApCBKcy;
         "quilt-26.2" = _tApCBKcy;
-        "quilt-26.3" = _6ltL45Nt;
+        "quilt-26.3" = _AQUwrz7i;
+        "quilt-26.4.1" = _AQUwrz7i;
+        "quilt-26.4" = _AQUwrz7i;
         "pkg-0.1.0" = _1MBY7VFj;
         "pkg-0.1.0+mod" = _zXQgpZIs;
         "pkg-0.2.0" = _3UyVzBcU;
@@ -118,7 +140,9 @@ let
         "pkg-1.0.0+mod" = _tApCBKcy;
         "pkg-1.0.1" = _7rMAVQKQ;
         "pkg-1.0.1+mod" = _6ltL45Nt;
-        "default" = _6ltL45Nt;
+        "pkg-1.1.0" = _PkWCIsbD;
+        "pkg-1.1.0+mod" = _AQUwrz7i;
+        "default" = _AQUwrz7i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-vanity";

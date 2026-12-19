@@ -646,6 +646,11 @@ let
             "file" = "mineconf-26.4-1.2.2.jar";
             "hash" = "sha512-H1Y55ToDaMVvPd412/Kk9M0dRTRoZaCmUcaWYNmHydH9BT0XtF14tpXo9rj3fvr7gilZOQtDP54kmjXvAZxrmg==";
         };
+        _NaW30PDR = {
+            "id" = "NaW30PDR";
+            "file" = "mineconf-26.4.1-1.2.2.jar";
+            "hash" = "sha512-l3PYFkYNZpBucrnlByxQBdHPG/7TOIYxbSr2cvEMHf537/rqiekAdPnGcAV0uH1Bb59HvtHw7DS70a7oRhtcng==";
+        };
     in {
         "2aTg5JSP" = _2aTg5JSP;
         "n66bgpoy" = _n66bgpoy;
@@ -776,6 +781,7 @@ let
         "gcDsSNkC" = _gcDsSNkC;
         "sHrMe4Ho" = _sHrMe4Ho;
         "E5O7ulq1" = _E5O7ulq1;
+        "NaW30PDR" = _NaW30PDR;
         "fabric-1.16.5" = _IChKmpUS;
         "fabric-1.17.1" = _fUQ7eSRj;
         "fabric-1.19.4" = _oBvg7N9y;
@@ -795,6 +801,7 @@ let
         "fabric-26.3" = _sHrMe4Ho;
         "fabric-26.1.2" = _dk7DUCDs;
         "fabric-26.4" = _E5O7ulq1;
+        "fabric-26.4.1" = _NaW30PDR;
         "legacy-fabric-1.8.9" = _5jQnlyC4;
         "legacy-fabric-1.7.10" = _Zg1b9YyN;
         "legacy-fabric-1.9.4" = _yGDNN6TI;
@@ -930,7 +937,8 @@ let
         "pkg-26.2-1.2.1" = _gcDsSNkC;
         "pkg-26.3-1.2.1" = _sHrMe4Ho;
         "pkg-26.4-1.2.2" = _E5O7ulq1;
-        "default" = _E5O7ulq1;
+        "pkg-26.4.1-1.2.2" = _NaW30PDR;
+        "default" = _NaW30PDR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mineconf";

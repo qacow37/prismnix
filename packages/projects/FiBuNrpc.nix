@@ -41,6 +41,11 @@ let
             "file" = "browsermod-0.1-26.3.jar";
             "hash" = "sha512-AQah/0hnV3XOi0T/Bpk3EIjfib6WYme0sJ04plwNYQjz328/oMNSMJ8mQVs43C2uoJRDrjKQLyD9J6sVKfrsew==";
         };
+        _oJ7lYQEd = {
+            "id" = "oJ7lYQEd";
+            "file" = "BrowserMod26.4-0.1.jar";
+            "hash" = "sha512-YqZRIzAzsfzj9nKkBrBKkFTwT8laUlQ7UwnV3NAaS34e6YkKhfznoYyDdFHqCTcGuOgF81WOm5STzkHYVALJfA==";
+        };
     in {
         "6PmG4Bpa" = _6PmG4Bpa;
         "iGBSaEyv" = _iGBSaEyv;
@@ -50,12 +55,14 @@ let
         "67F5USJ3" = _67F5USJ3;
         "GGTwieY4" = _GGTwieY4;
         "GLnY3Ynl" = _GLnY3Ynl;
+        "oJ7lYQEd" = _oJ7lYQEd;
         "fabric-1.21.10" = _6PmG4Bpa;
         "fabric-1.21.11" = _KwpAln5b;
         "fabric-26.1.1" = _CBQtGluP;
         "fabric-26.1.2" = _CBQtGluP;
         "fabric-26.2" = _GGTwieY4;
         "fabric-26.3" = _GLnY3Ynl;
+        "fabric-26.4" = _oJ7lYQEd;
         "pkg-0.1" = _iGBSaEyv;
         "pkg-0.2" = _KwpAln5b;
         "pkg-0.2-26.1.1" = _qoADcouh;
@@ -63,7 +70,8 @@ let
         "pkg-0.4-26.2" = _67F5USJ3;
         "pkg-0.1-26.2" = _GGTwieY4;
         "pkg-0.1-26.3" = _GLnY3Ynl;
-        "default" = _GLnY3Ynl;
+        "pkg-0.1-26.4" = _oJ7lYQEd;
+        "default" = _oJ7lYQEd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "browsermod";

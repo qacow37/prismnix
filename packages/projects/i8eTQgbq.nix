@@ -146,6 +146,11 @@ let
             "file" = "through_the_lilypads_gently--mc26.3--nf--1.3.2.jar";
             "hash" = "sha512-nRrs6xCqrGg13+6jkBOmo7DR64prQqPeRGciEsqTnMmw9f/0UT7ULRSGwf9hGv+OEIJf+cwnRwsJggt50V/BGQ==";
         };
+        _yeQeDoRZ = {
+            "id" = "yeQeDoRZ";
+            "file" = "through_the_lilypads_gently--mc26.4--fab--1.3.1.jar";
+            "hash" = "sha512-ZGK4GfuEgluJbPUhZDndcAWJgcu5nCgk42ZT9Hl+B52s6jh2eOK1MMFf6aAoM3MO745Eo2Ia/gLph/9DUbte4w==";
+        };
     in {
         "eIO3LaOh" = _eIO3LaOh;
         "6GDNEcoR" = _6GDNEcoR;
@@ -176,6 +181,7 @@ let
         "H5yxbt5f" = _H5yxbt5f;
         "oo4sCNp0" = _oo4sCNp0;
         "yyPGTjWn" = _yyPGTjWn;
+        "yeQeDoRZ" = _yeQeDoRZ;
         "fabric-1.20.1" = _YK7vK1pB;
         "fabric-1.19.2" = _6GDNEcoR;
         "fabric-1.20.2" = _nhCBeHuA;
@@ -194,6 +200,8 @@ let
         "fabric-26.1.2" = _RpXkhHzC;
         "fabric-26.2" = _H5yxbt5f;
         "fabric-26.3" = _oo4sCNp0;
+        "fabric-26.4.1" = _yeQeDoRZ;
+        "fabric-26.4" = _yeQeDoRZ;
         "quilt-1.20.1" = _nhCBeHuA;
         "quilt-1.19.2" = _6GDNEcoR;
         "quilt-1.20.2" = _nhCBeHuA;
@@ -216,9 +224,9 @@ let
         "pkg-1.2.1" = _TbykkLWw;
         "pkg-1.2.2" = _s2TDF12W;
         "pkg-1.2.3" = _d7bFC8AY;
-        "pkg-1.3.1" = _oo4sCNp0;
+        "pkg-1.3.1" = _yeQeDoRZ;
         "pkg-1.3.2" = _yyPGTjWn;
-        "default" = _yyPGTjWn;
+        "default" = _yeQeDoRZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "through-the-lily-pads-gently";

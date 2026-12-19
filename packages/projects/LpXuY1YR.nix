@@ -511,6 +511,16 @@ let
             "file" = "skyblock_enhancements-1.2.1+26.2.jar";
             "hash" = "sha512-ENF6D3WWBj77x04fnkMSD2/uShAZdPV2PWBDX0Sgj4SHA8rIaqs1V+ZooLDPe/ERHlRzBneMtDC2Z2SDI07jeg==";
         };
+        _ac1lJVw5 = {
+            "id" = "ac1lJVw5";
+            "file" = "skyblock_enhancements-2.0.0+26.3.jar";
+            "hash" = "sha512-Ssa0V8IZO0cpcFxXNT3wPNTC/B8ipHqlOMufu77JXc55nQWqucJEtvtqQ438i2NC63K4b0JkytUNIAk5jGAv/A==";
+        };
+        _1cP684DX = {
+            "id" = "1cP684DX";
+            "file" = "skyblock_enhancements-2.0.0+26.4.1.jar";
+            "hash" = "sha512-5B9tXZrzXROg9ldcba7lwa0pXVG/nh+QLXJkhApkRvLRGOlouNImpBfgHlQhl++mHPA/wOSfDwXJkzx4eU/+vg==";
+        };
     in {
         "vBLnFN9j" = _vBLnFN9j;
         "xyKNqfrZ" = _xyKNqfrZ;
@@ -614,12 +624,17 @@ let
         "JFr12XBj" = _JFr12XBj;
         "iGdDhzsX" = _iGdDhzsX;
         "ppxYzCbw" = _ppxYzCbw;
+        "ac1lJVw5" = _ac1lJVw5;
+        "1cP684DX" = _1cP684DX;
         "fabric-1.21.10" = _8hTaNY9w;
         "fabric-1.21.11" = _tPGtR6ZS;
         "fabric-26.1" = _JFr12XBj;
         "fabric-26.1.1" = _JFr12XBj;
         "fabric-26.1.2" = _JFr12XBj;
         "fabric-26.2" = _ppxYzCbw;
+        "fabric-26.3" = _ac1lJVw5;
+        "fabric-26.4" = _1cP684DX;
+        "fabric-26.4.1" = _1cP684DX;
         "pkg-0.1.0" = _xyKNqfrZ;
         "pkg-0.2.0" = _vnsSP8xt;
         "pkg-0.3.0" = _u2EAwzzQ;
@@ -695,7 +710,9 @@ let
         "pkg-v1.1.12-mc26.1.2" = _JFr12XBj;
         "pkg-v1.2.0-mc26.2" = _iGdDhzsX;
         "pkg-v1.2.1-mc26.2" = _ppxYzCbw;
-        "default" = _ppxYzCbw;
+        "pkg-v2.0.0-mc26.3" = _ac1lJVw5;
+        "pkg-v2.0.0-mc26.4.1" = _1cP684DX;
+        "default" = _1cP684DX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblock-enhancements";

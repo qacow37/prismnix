@@ -391,6 +391,11 @@ let
             "file" = "easy-piglins-neoforge-1.1.9+26.4.jar";
             "hash" = "sha512-xIvXdxbrvmC2IWi1WqlQ9VnPLUg1pG6PffQ/SviZG7MfxTmedR4gIp7VQKNQIHVBiTZ/UscUmSZazayHkVIcKg==";
         };
+        _Z2nMnhAB = {
+            "id" = "Z2nMnhAB";
+            "file" = "easy-piglins-neoforge-1.1.10+26.4.1.jar";
+            "hash" = "sha512-8VzY4HP6+NybXo/Nl27gu4rpmzXT5CDBWskeU4cEAAoqXdppC0EqR8AZ5V3Wf9yYAawpKMDXOUvyU0fPIxOG6w==";
+        };
     in {
         "JZn4MKpp" = _JZn4MKpp;
         "nyxHpLyY" = _nyxHpLyY;
@@ -470,6 +475,7 @@ let
         "QKXy8aiO" = _QKXy8aiO;
         "Xsph9Iv5" = _Xsph9Iv5;
         "7p2IVwOL" = _7p2IVwOL;
+        "Z2nMnhAB" = _Z2nMnhAB;
         "forge-1.19" = _aazBoPfX;
         "forge-1.19.1" = _ftymE4tl;
         "forge-1.19.2" = _erNoK6yU;
@@ -500,7 +506,8 @@ let
         "neoforge-26.1.2" = _9GV0rBB6;
         "neoforge-26.2" = _QKXy8aiO;
         "neoforge-26.3" = _Xsph9Iv5;
-        "neoforge-26.4" = _7p2IVwOL;
+        "neoforge-26.4" = _Z2nMnhAB;
+        "neoforge-26.4.1" = _Z2nMnhAB;
         "pkg-forge-1.19-1.0.0" = _JZn4MKpp;
         "pkg-forge-1.19-1.0.1" = _nyxHpLyY;
         "pkg-forge-1.19-1.0.2" = _V52XeCv9;
@@ -578,7 +585,8 @@ let
         "pkg-neoforge-1.1.9+26.2" = _QKXy8aiO;
         "pkg-neoforge-1.1.9+26.3" = _Xsph9Iv5;
         "pkg-neoforge-1.1.9+26.4" = _7p2IVwOL;
-        "default" = _7p2IVwOL;
+        "pkg-neoforge-1.1.10+26.4.1" = _Z2nMnhAB;
+        "default" = _Z2nMnhAB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-piglins";

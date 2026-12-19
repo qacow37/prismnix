@@ -86,6 +86,11 @@ let
             "file" = "moborigins-1.11.2.jar";
             "hash" = "sha512-s3EVFQqCDIMrgtflNi09OFj2cMe9dYu+s8HJlBiQ1urWGTLabUbOjmx8fVGq5Kkm4rJCXoMW31f3ArtAJ0obDA==";
         };
+        _ZCfbHz29 = {
+            "id" = "ZCfbHz29";
+            "file" = "moborigins-1.12.jar";
+            "hash" = "sha512-aT0nssgAMdNj+ZkqGnqdS2hnrYC15vcF4IODPc60qm9A1iPozH54a+Cjs9gRLMR/JejL5Ojw7+yb+HEYXkZEgg==";
+        };
     in {
         "eSaKfqZq" = _eSaKfqZq;
         "99yAfBrO" = _99yAfBrO;
@@ -104,6 +109,7 @@ let
         "DSb8jYfE" = _DSb8jYfE;
         "ax5KXVHy" = _ax5KXVHy;
         "6hdXUaKR" = _6hdXUaKR;
+        "ZCfbHz29" = _ZCfbHz29;
         "fabric-1.16.5" = _RH1aCTbd;
         "fabric-1.17" = _Drf8Yvyx;
         "fabric-1.17.1" = _D5uEYZMF;
@@ -117,6 +123,7 @@ let
         "fabric-1.19.4" = _DSb8jYfE;
         "fabric-1.20.1" = _ax5KXVHy;
         "fabric-1.20.2" = _6hdXUaKR;
+        "fabric-1.21.1" = _ZCfbHz29;
         "quilt-1.19" = _yAa0tLfw;
         "quilt-1.19.1" = _yAa0tLfw;
         "quilt-1.19.2" = _zDxQx8lV;
@@ -124,6 +131,7 @@ let
         "quilt-1.19.4" = _DSb8jYfE;
         "quilt-1.20.1" = _ax5KXVHy;
         "quilt-1.20.2" = _6hdXUaKR;
+        "quilt-1.21.1" = _ZCfbHz29;
         "pkg-v1.0.0" = _eSaKfqZq;
         "pkg-v1.1.0" = _99yAfBrO;
         "pkg-v1.2.0" = _UbALF0gb;
@@ -141,7 +149,8 @@ let
         "pkg-1.11.0" = _DSb8jYfE;
         "pkg-1.11.1" = _ax5KXVHy;
         "pkg-1.11.2" = _6hdXUaKR;
-        "default" = _6hdXUaKR;
+        "pkg-1.12" = _ZCfbHz29;
+        "default" = _ZCfbHz29;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moborigins";

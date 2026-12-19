@@ -36,6 +36,11 @@ let
             "file" = "toggle_toggle_sneak-1.1.jar";
             "hash" = "sha512-AbLzoULb5mnZsFMeF6/YRTKwNCdD57mWUDzibcjZW2qTPJxAp5Bf2eGgph8qJRSX1TnEh5CrZKB3r4XXS5VhRg==";
         };
+        _uWSx5L5o = {
+            "id" = "uWSx5L5o";
+            "file" = "toggle_toggle_sneak-1.1.jar";
+            "hash" = "sha512-+lXM9aBUpD1YsQ8VdqLVHVsg3DcgQK51iBsanWp5w5CI3dqwxmeefTv/XhdYw2dloi5ox/gtYwxLacvnJ9rsuA==";
+        };
     in {
         "8DFhgbDL" = _8DFhgbDL;
         "G1whA8ZM" = _G1whA8ZM;
@@ -44,6 +49,7 @@ let
         "bAO6SNuA" = _bAO6SNuA;
         "CzwD6xgY" = _CzwD6xgY;
         "HBgMVS50" = _HBgMVS50;
+        "uWSx5L5o" = _uWSx5L5o;
         "fabric-1.21.1" = _WWQh04eL;
         "fabric-1.21.4" = _WWQh04eL;
         "fabric-1.21" = _WWQh04eL;
@@ -61,9 +67,11 @@ let
         "fabric-26.1.2" = _bAO6SNuA;
         "fabric-26.2" = _CzwD6xgY;
         "fabric-26.3" = _HBgMVS50;
+        "fabric-26.4.1" = _uWSx5L5o;
+        "fabric-26.4" = _uWSx5L5o;
         "pkg-1.0" = _G1whA8ZM;
-        "pkg-1.1.0" = _HBgMVS50;
-        "default" = _HBgMVS50;
+        "pkg-1.1.0" = _uWSx5L5o;
+        "default" = _uWSx5L5o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "toggle-toggle-sneak";

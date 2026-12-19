@@ -171,6 +171,11 @@ let
             "file" = "coreshader-devtools-1.3.29.jar";
             "hash" = "sha512-Hr6f1TFY+T7sPlMDCbpH2b+bGyfvjJDmKRafY8TYXK/ZYCE33cLPliQzLi6ACO4AhuKJQhUga8GWGQnAIw0lzg==";
         };
+        _ROw6Dvu7 = {
+            "id" = "ROw6Dvu7";
+            "file" = "coreshader-devtools-1.3.30.jar";
+            "hash" = "sha512-E34IMJvL5e7XMN+EZOomgMmvqHy3EavgxN5DtUA1xRhN+O5TlRI+yTiFA9maBKGC3owTHb/TUstxDR5TdGvWkA==";
+        };
     in {
         "X31SVO8e" = _X31SVO8e;
         "e5gXZH7P" = _e5gXZH7P;
@@ -206,6 +211,7 @@ let
         "Ym8RH2tR" = _Ym8RH2tR;
         "YNdpHj1t" = _YNdpHj1t;
         "vHIK7Pi6" = _vHIK7Pi6;
+        "ROw6Dvu7" = _ROw6Dvu7;
         "fabric-26.2-snapshot-1" = _e5gXZH7P;
         "fabric-26.2-snapshot-6" = _O0iHcZOB;
         "fabric-26.2-snapshot-7" = _Fzo9TP3o;
@@ -233,6 +239,7 @@ let
         "fabric-26.4-pre-2" = _Ym8RH2tR;
         "fabric-26.4-rc-1" = _YNdpHj1t;
         "fabric-26.4.1-rc-1" = _vHIK7Pi6;
+        "fabric-26.4.1" = _ROw6Dvu7;
         "pkg-1.0.0" = _X31SVO8e;
         "pkg-1.1.0" = _e5gXZH7P;
         "pkg-1.1.1" = _O0iHcZOB;
@@ -267,7 +274,8 @@ let
         "pkg-1.3.27" = _Ym8RH2tR;
         "pkg-1.3.28" = _YNdpHj1t;
         "pkg-1.3.29" = _vHIK7Pi6;
-        "default" = _vHIK7Pi6;
+        "pkg-1.3.30" = _ROw6Dvu7;
+        "default" = _ROw6Dvu7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shader-devtools";

@@ -2576,6 +2576,16 @@ let
             "file" = "chatnotify-fabric-3.105.0-beta.3+26.4.jar";
             "hash" = "sha512-8EP74gh4TwFq7CnLwJH34A5fZEFoQdReHoVy4Vlw2jxMtnHZuSA/uqiFyL9+O7HxeG1BSKsTNbVnogOiyb2hew==";
         };
+        _QQ1wflx2 = {
+            "id" = "QQ1wflx2";
+            "file" = "chatnotify-fabric-3.106.0+26.4.1.jar";
+            "hash" = "sha512-hhXntrQikM72Cg2cBgHPesO4NcIkk8yMTl9gus7wdH++bXNu4HCaOrjyEFr/qzzwT/XnG5n1RDVUm5UBXg2CPg==";
+        };
+        _8eeGgEqG = {
+            "id" = "8eeGgEqG";
+            "file" = "chatnotify-neoforge-3.106.0+26.4.1.jar";
+            "hash" = "sha512-XXVu6gQ+UyAgum+qTBZi+rElAF1TW1dZL+gF8OVM1zjow+X2CmfvUuOtkvCpM95EhKPGqbMwsAufFKOBTChzoA==";
+        };
     in {
         "DpA7h1fc" = _DpA7h1fc;
         "m9I3HUG4" = _m9I3HUG4;
@@ -3092,6 +3102,8 @@ let
         "cStqtsZQ" = _cStqtsZQ;
         "4b0FWdLC" = _4b0FWdLC;
         "HzPfaZn6" = _HzPfaZn6;
+        "QQ1wflx2" = _QQ1wflx2;
+        "8eeGgEqG" = _8eeGgEqG;
         "fabric-1.19.3" = _DpA7h1fc;
         "fabric-1.19.4" = _m9I3HUG4;
         "fabric-1.20" = _vfXo8Wvn;
@@ -3128,7 +3140,8 @@ let
         "fabric-26.3-rc-3" = _wifhQgWZ;
         "fabric-26.3" = _oYrMD9JE;
         "fabric-26.4-rc-1" = _cStqtsZQ;
-        "fabric-26.4" = _HzPfaZn6;
+        "fabric-26.4" = _QQ1wflx2;
+        "fabric-26.4.1" = _QQ1wflx2;
         "forge-1.20" = _BNXgwjM1;
         "forge-1.20.1" = _SQJ0f4Ql;
         "forge-1.20.2" = _ep9MdlI4;
@@ -3157,7 +3170,8 @@ let
         "neoforge-26.1.2" = _cjfweHP7;
         "neoforge-26.2" = _WD2yRsn3;
         "neoforge-26.3" = _TAFDq37U;
-        "neoforge-26.4" = _4b0FWdLC;
+        "neoforge-26.4" = _8eeGgEqG;
+        "neoforge-26.4.1" = _8eeGgEqG;
         "quilt-1.20" = _uADDpUT1;
         "quilt-1.20.1" = _uADDpUT1;
         "quilt-1.20.2" = _oOVmniml;
@@ -3398,7 +3412,8 @@ let
         "pkg-3.105.0-beta.1+26.4-rc-1" = _4Z49UT7D;
         "pkg-3.105.0-beta.2+26.4-rc-1" = _cStqtsZQ;
         "pkg-3.105.0-beta.3+26.4" = _HzPfaZn6;
-        "default" = _HzPfaZn6;
+        "pkg-3.106.0+26.4.1" = _8eeGgEqG;
+        "default" = _8eeGgEqG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chatnotify";

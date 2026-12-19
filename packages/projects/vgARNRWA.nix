@@ -56,6 +56,16 @@ let
             "file" = "rarityglow-neoforge-26.2-1.1.8.jar";
             "hash" = "sha512-7ZQ//KpeJFE19quUmyTcKGazxEUM7EKRYomI1Yp5Kh87Czc0lDFDVV4q07pd84JshQPFnTvbBy6gittbSpz0fw==";
         };
+        _fNtK0fZa = {
+            "id" = "fNtK0fZa";
+            "file" = "rarityglow-neoforge-26.4-1.1.8.jar";
+            "hash" = "sha512-PXpAHj6PYZLUpkZZbZ10caKiGxX18TUePKaPF4pJ8M7rXMI1xqTpKjiOSZZWoXGiQcURV3+W4xcDui+KPiE0qw==";
+        };
+        _LtKC9iId = {
+            "id" = "LtKC9iId";
+            "file" = "rarityglow-fabric-26.4-1.1.8.jar";
+            "hash" = "sha512-3AQTHXVkcJzck/R/ZTFD0Vn4bozX+Wm8KAiLpw+T7LvgD7fW4aAGVw5xODQ0qMv5bU8J8I6iucAVf6U+bga4Cg==";
+        };
     in {
         "FbVjyraG" = _FbVjyraG;
         "cituapml" = _cituapml;
@@ -68,14 +78,18 @@ let
         "Urn5qjmb" = _Urn5qjmb;
         "qpjlKFvI" = _qpjlKFvI;
         "Y8xZoM0S" = _Y8xZoM0S;
+        "fNtK0fZa" = _fNtK0fZa;
+        "LtKC9iId" = _LtKC9iId;
         "fabric-1.21.11" = _FbVjyraG;
         "fabric-26.1" = _sV8Bnk3Y;
         "fabric-26.1.1" = _sV8Bnk3Y;
         "fabric-26.1.2" = _sV8Bnk3Y;
         "fabric-26.2" = _qpjlKFvI;
         "fabric-26.3" = _JNQPrfqi;
+        "fabric-26.4" = _LtKC9iId;
         "neoforge-26.3" = _Urn5qjmb;
         "neoforge-26.2" = _Y8xZoM0S;
+        "neoforge-26.4" = _fNtK0fZa;
         "pkg-1.0.0" = _FbVjyraG;
         "pkg-1.1.0" = _cituapml;
         "pkg-1.1.1" = _HabjowWo;
@@ -84,8 +98,8 @@ let
         "pkg-1.1.5" = _HdzJECWI;
         "pkg-1.1.6" = _OWNwvJ2Q;
         "pkg-1.1.7" = _Urn5qjmb;
-        "pkg-1.1.8" = _Y8xZoM0S;
-        "default" = _Y8xZoM0S;
+        "pkg-1.1.8" = _LtKC9iId;
+        "default" = _LtKC9iId;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rarityglow";

@@ -61,6 +61,16 @@ let
             "file" = "CobbleGacha-Expanded-NeoForge-4.3.jar";
             "hash" = "sha512-xC9fGCJ6QTn71Spdb8wVZiqdKG/Ylt0Z4EeEDVulzJNKwoBwpBZyE4+cJcg9nrdZfL7VwtRUJy3Kc8TC4OXLpg==";
         };
+        _QG50MGng = {
+            "id" = "QG50MGng";
+            "file" = "Gacha-Time-neoforge-1.0.jar";
+            "hash" = "sha512-rq8utSRgG1Wb44XvZkBNE541VmxGEiY3n1SUXs5C6WiCmV9N7sWHrTZ6uU+BOY9ON3zA+l0RoZxeltQx9/Ga7Q==";
+        };
+        _SPrM3uIo = {
+            "id" = "SPrM3uIo";
+            "file" = "Gacha-Time-Fabric-1.0.jar";
+            "hash" = "sha512-hZdSwbMroXpxRY/lvqE9z9f7r2XS0b/Hf6RO+7UIwhz1rBfFH3ITbcHM+fI5Mzm5Qe0DS+k/u4tB7LbORXBjIA==";
+        };
     in {
         "FsBpD4zv" = _FsBpD4zv;
         "6H9PEKBF" = _6H9PEKBF;
@@ -74,15 +84,18 @@ let
         "CGN4JQBy" = _CGN4JQBy;
         "C0qhJkLy" = _C0qhJkLy;
         "GM8y01yE" = _GM8y01yE;
-        "fabric-1.21.1" = _C0qhJkLy;
-        "neoforge-1.21.1" = _GM8y01yE;
+        "QG50MGng" = _QG50MGng;
+        "SPrM3uIo" = _SPrM3uIo;
+        "fabric-1.21.1" = _SPrM3uIo;
+        "neoforge-1.21.1" = _QG50MGng;
         "pkg-3.0" = _6H9PEKBF;
         "pkg-3.1" = _ZSPAvJvT;
         "pkg-4.0" = _23m4qu8A;
         "pkg-4.0.2" = _bmXcYdxO;
         "pkg-4.0.3" = _CGN4JQBy;
         "pkg-4.3" = _GM8y01yE;
-        "default" = _GM8y01yE;
+        "pkg-1.0" = _SPrM3uIo;
+        "default" = _SPrM3uIo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblegacha-expanded-cobblemon-gacha-system";

@@ -291,6 +291,16 @@ let
             "file" = "deathfinder-v26.3.0-mc26.3.x+fabric.jar";
             "hash" = "sha512-tfkatSFClj/D0mXQpQXhvf66ZavBByb7SHWYu1idhCOEJvL2BHC77n9NS6CMe4OHWXF4KimUSGYuag3p86PSZw==";
         };
+        _ZgWdGGT4 = {
+            "id" = "ZgWdGGT4";
+            "file" = "deathfinder-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-4me6OE/Tl0+Wdl3hijeIKo4p1c/B3bxqc8Yf5eLgXD67rRTwcNgAslMg33gavpyx7X+QB3ZAsRDakDnCXgvXnQ==";
+        };
+        _MxQY2tpi = {
+            "id" = "MxQY2tpi";
+            "file" = "deathfinder-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-xAJezlgxypPZFvqDR822X4XCPHwSvFH9AUu+2AZ4hTJi430t6C3JigFmLn1srlabp/M2W/iWZM75VQdzyrv6og==";
+        };
     in {
         "U2IgpWHC" = _U2IgpWHC;
         "dsYg97xu" = _dsYg97xu;
@@ -350,6 +360,8 @@ let
         "5GzZQzoI" = _5GzZQzoI;
         "Lv6wY6HE" = _Lv6wY6HE;
         "vzCvRIGU" = _vzCvRIGU;
+        "ZgWdGGT4" = _ZgWdGGT4;
+        "MxQY2tpi" = _MxQY2tpi;
         "fabric-1.19.1" = _xOSPnZoF;
         "fabric-1.19.2" = _DrNpSo6o;
         "fabric-1.19.3" = _N2QoLPCC;
@@ -372,6 +384,7 @@ let
         "fabric-26.1.2" = _JQ9BUgH7;
         "fabric-26.2" = _VFvoONj1;
         "fabric-26.3" = _vzCvRIGU;
+        "fabric-26.4" = _MxQY2tpi;
         "forge-1.19.1" = _VTsDHt0B;
         "forge-1.19.2" = _TIjwq9Vb;
         "forge-1.19.3" = _TnuJ4AKo;
@@ -395,6 +408,7 @@ let
         "neoforge-26.1.2" = _YuvOD6me;
         "neoforge-26.2" = _coLZY2yK;
         "neoforge-26.3" = _Lv6wY6HE;
+        "neoforge-26.4" = _ZgWdGGT4;
         "pkg-v4.0.0-1.19.1-Fabric" = _U2IgpWHC;
         "pkg-v4.0.0-1.19.1-Forge" = _dsYg97xu;
         "pkg-v4.1.0-1.19.2-Forge" = _VTsDHt0B;
@@ -444,7 +458,8 @@ let
         "pkg-26.2.0" = _coLZY2yK;
         "pkg-21.1.2" = _5GzZQzoI;
         "pkg-26.3.0" = _vzCvRIGU;
-        "default" = _vzCvRIGU;
+        "pkg-26.4.0" = _MxQY2tpi;
+        "default" = _MxQY2tpi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "death-finder";

@@ -51,6 +51,11 @@ let
             "file" = "cobblemon-infinite-stamina-1.4.jar";
             "hash" = "sha512-MDu6xWlv4kAWvHawMBGMHPTtXLK/ZO9wYakyQPFgBZXSUBEoxvKuvk3PEq3aPPKGCAlEoKu6O+i8s6gEEPTjVQ==";
         };
+        _L8DsT1wQ = {
+            "id" = "L8DsT1wQ";
+            "file" = "cobblemon-infinite-stamina-2.0.jar";
+            "hash" = "sha512-Qq+rZYiGoyPfae/5h4i/xGx8CU84m8Ml1X4u2g18BxdJMtfkrERmOTGEILvJLNDdnViRdfXaM1fyPhg6nk91LQ==";
+        };
     in {
         "8LcJ1sCP" = _8LcJ1sCP;
         "B3SbEyNv" = _B3SbEyNv;
@@ -62,15 +67,17 @@ let
         "7GUbqFDZ" = _7GUbqFDZ;
         "SaBxpAvJ" = _SaBxpAvJ;
         "NTQ8NjIL" = _NTQ8NjIL;
+        "L8DsT1wQ" = _L8DsT1wQ;
         "datapack-1.21.1" = _SaBxpAvJ;
-        "fabric-1.21.1" = _NTQ8NjIL;
-        "neoforge-1.21.1" = _NTQ8NjIL;
+        "fabric-1.21.1" = _L8DsT1wQ;
+        "neoforge-1.21.1" = _L8DsT1wQ;
         "pkg-1.0" = _B3SbEyNv;
         "pkg-1.1" = _raK1xmdt;
         "pkg-1.2" = _raAoiCDc;
         "pkg-1.3" = _7GUbqFDZ;
         "pkg-1.4" = _NTQ8NjIL;
-        "default" = _NTQ8NjIL;
+        "pkg-2.0" = _L8DsT1wQ;
+        "default" = _L8DsT1wQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-infinite-stamina";

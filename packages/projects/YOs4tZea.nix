@@ -316,6 +316,51 @@ let
             "file" = "xercapaint-26.3-1.0.0.jar";
             "hash" = "sha512-9+QCQDl4NQMaJfRSXOVV+ZJEhmtTnW1D2hyV/o3wRC3PXtszw30dEcghoQ6pjIXvpWmFpv12S0pNdCUzZw9jfQ==";
         };
+        _D9osFpip = {
+            "id" = "D9osFpip";
+            "file" = "xercapaint-26.3-2.0.0.jar";
+            "hash" = "sha512-FFnlC4bSdm5oIGdX5995nXdbEqXX7iEgn+OhezkW6CAbWEdND9aYzmcMJKYY5vadCKiv//Yn05/IxrAXphWK3A==";
+        };
+        _TojEIf4u = {
+            "id" = "TojEIf4u";
+            "file" = "xercapaint-26.2-2.0.0.jar";
+            "hash" = "sha512-qtALP+YLJ2RNG9xS6U9ZEaUq2nyjhKOIf9aLnb8Dm3Ef4sRFF8iM5/bNRFfj5SCUa5T/3+po1cGMN2GK/HcuDA==";
+        };
+        _yTNU1L27 = {
+            "id" = "yTNU1L27";
+            "file" = "xercapaint-26.1.2-2.0.0.jar";
+            "hash" = "sha512-TRUndCVX1Rfy/cei9hvPg3LXrn5DT8N0wNKTwb5ujiQ5s5a0u181ZNKqe0hQ/YIdWWE5w/XBpQdEaMO8EJqyPg==";
+        };
+        _VQDoVps7 = {
+            "id" = "VQDoVps7";
+            "file" = "xercapaint-neoforge-26.1.2-2.0.0.jar";
+            "hash" = "sha512-sXX7YP+p2uBhXIT4Rwn7ZtisDNj+Bv5m3oXEHqBVzX5NVbxoLwvJ8qGdewUXQ8rYLOi2iYBAH/fXPhqw3JyF2w==";
+        };
+        _NP9ltfsX = {
+            "id" = "NP9ltfsX";
+            "file" = "xercapaint-1.21.11-2.0.0.jar";
+            "hash" = "sha512-euvntSgBRg5EZS84BdcjLvPg3CCUOpw/uvxj5eDDgaq4hwSs9AYskvwl2GYVsxFCaOopCK5B8LQy+AZe4zyUTQ==";
+        };
+        _yWvMQALT = {
+            "id" = "yWvMQALT";
+            "file" = "xercapaint-1.21.1-3.0.0.jar";
+            "hash" = "sha512-EDwqFuBpamCf4ajaLu1QOVGQ2y/W3FIDvdLfIXLfjbcPATDd6HLlKaljP7L5cwhio5qp0Q1GEi46iZL3wuDSVg==";
+        };
+        _V6xYiN2f = {
+            "id" = "V6xYiN2f";
+            "file" = "xercapaint-neoforge-1.21.1-3.0.0.jar";
+            "hash" = "sha512-F8nOvKeEE0hqMfnxXmDt0j19AyA/julvW4oY7lVVuoWCzKBOZkhFVwRFJgRR1FkvptZ6HhoSOCq+xIRsP/7jCQ==";
+        };
+        _Ej7WgzKp = {
+            "id" = "Ej7WgzKp";
+            "file" = "xercapaint-fabric-1.20.1-3.0.0.jar";
+            "hash" = "sha512-jcBT8SQwW1uINtYHdjT3qjxdjVm4lWCznDcFYygVZsYSH2368sQJ6Uu/mmK9WPgCklH30KKkWcZdu5Tl6rWHxw==";
+        };
+        _xE7FXVIA = {
+            "id" = "xE7FXVIA";
+            "file" = "xercapaint-1.20.1-3.0.0.jar";
+            "hash" = "sha512-GDSURpNHOxQTYn/QDxO+GYfGOXHf2sr2rqUKYmgVN1pxTR977YOUfFQyiSs0vJBVxb7Z2SONvr+fsCIW8s/utA==";
+        };
     in {
         "a9v9DVrs" = _a9v9DVrs;
         "U8oZPM2i" = _U8oZPM2i;
@@ -380,6 +425,15 @@ let
         "sQ8nlGG3" = _sQ8nlGG3;
         "ocYGoMzg" = _ocYGoMzg;
         "b3mmPssP" = _b3mmPssP;
+        "D9osFpip" = _D9osFpip;
+        "TojEIf4u" = _TojEIf4u;
+        "yTNU1L27" = _yTNU1L27;
+        "VQDoVps7" = _VQDoVps7;
+        "NP9ltfsX" = _NP9ltfsX;
+        "yWvMQALT" = _yWvMQALT;
+        "V6xYiN2f" = _V6xYiN2f;
+        "Ej7WgzKp" = _Ej7WgzKp;
+        "xE7FXVIA" = _xE7FXVIA;
         "forge-1.12.2" = _a9v9DVrs;
         "forge-1.14.4" = _U8oZPM2i;
         "forge-1.15.2" = _1MjMd5JQ;
@@ -390,27 +444,27 @@ let
         "forge-1.19.2" = _OPV3tCmc;
         "forge-1.19.3" = _iE9ThHSF;
         "forge-1.19.4" = _Tf8lENNS;
-        "forge-1.20.1" = _lK1v231e;
+        "forge-1.20.1" = _xE7FXVIA;
         "fabric-1.18.2" = _TxXppIhr;
         "fabric-1.19.2" = _qFVE2XIB;
         "fabric-1.19.3" = _Al6EDIfj;
         "fabric-1.19.4" = _gKleHSgv;
-        "fabric-1.20.1" = _ocYGoMzg;
+        "fabric-1.20.1" = _Ej7WgzKp;
         "fabric-1.20.2" = _uBEbmUA6;
         "fabric-1.20.4" = _QcZyBQCW;
         "fabric-1.20.6" = _FFkXsuHY;
-        "fabric-1.21.1" = _oXzSEW2K;
+        "fabric-1.21.1" = _yWvMQALT;
         "fabric-1.21.3" = _78NMpzH5;
         "fabric-1.21.4" = _NvWiN2lp;
         "fabric-1.21.5" = _zX6GeoOz;
         "fabric-1.21.8" = _msanydjP;
         "fabric-1.21.10" = _EaWv7NyH;
-        "fabric-1.21.11" = _TgH7cIOE;
-        "fabric-26.1.2" = _8VlCPGQ1;
-        "fabric-26.2" = _GMbSzBYK;
-        "fabric-26.3" = _b3mmPssP;
-        "neoforge-26.1.2" = _sQ8nlGG3;
-        "neoforge-1.21.1" = _73U02HbA;
+        "fabric-1.21.11" = _NP9ltfsX;
+        "fabric-26.1.2" = _yTNU1L27;
+        "fabric-26.2" = _TojEIf4u;
+        "fabric-26.3" = _D9osFpip;
+        "neoforge-26.1.2" = _VQDoVps7;
+        "neoforge-1.21.1" = _V6xYiN2f;
         "pkg-1.12.2-1.3" = _a9v9DVrs;
         "pkg-1.14.4-1.2" = _U8oZPM2i;
         "pkg-1.15.2-3.3" = _1MjMd5JQ;
@@ -460,7 +514,13 @@ let
         "pkg-26.1.2-1.0.1" = _sQ8nlGG3;
         "pkg-1.20.1-2.0.1" = _ocYGoMzg;
         "pkg-26.3-1.0.0" = _b3mmPssP;
-        "default" = _b3mmPssP;
+        "pkg-26.3-2.0.0" = _D9osFpip;
+        "pkg-26.2-2.0.0" = _TojEIf4u;
+        "pkg-26.1.2-2.0.0" = _VQDoVps7;
+        "pkg-1.21.11-2.0.0" = _NP9ltfsX;
+        "pkg-1.21.1-3.0.0" = _V6xYiN2f;
+        "pkg-1.20.1-3.0.0" = _xE7FXVIA;
+        "default" = _xE7FXVIA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "joy-of-painting";

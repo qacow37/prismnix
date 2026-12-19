@@ -346,6 +346,21 @@ let
             "file" = "antiblocksrechiseled-forge-26.4.1.1.jar";
             "hash" = "sha512-5kfPajWsbUhimAgEq+8xGLJwANT5qX9tcri7rkk3CM+kmi2YaCjX2HiCvXsnzosVY1E1X/Cn+YZUN1RTMKppXQ==";
         };
+        _tjFe4eEl = {
+            "id" = "tjFe4eEl";
+            "file" = "antiblocksrechiseled-fabric-26.4.1.2.jar";
+            "hash" = "sha512-e+lgi7zmsP0KRn0rKVdtHRA0zLlG+kCqfWzc8RVrwzXzeeLR+bD1M8mty146+/CeCF8xmOeQb/ebCz9exkD6GA==";
+        };
+        _JFXx9GSC = {
+            "id" = "JFXx9GSC";
+            "file" = "antiblocksrechiseled-neo-26.4.1.2.jar";
+            "hash" = "sha512-40g3fmWtX7ig/YSuACY+9rN1zGk4QnAumnbEbwS5ZxuSc4qfnPYMpjsUvzFDkV6pZ/CBGESATXyEAMh925BFxA==";
+        };
+        _rlVAPXBV = {
+            "id" = "rlVAPXBV";
+            "file" = "antiblocksrechiseled-forge-26.4.1.2.jar";
+            "hash" = "sha512-0t7fehVEQEtmPAWCs9hHHrV270aaOB2UuNCySWXzApTYexXbnK7r6gQqi4Dzi5MjICPxQJlxUVRXe0j3JQB/5g==";
+        };
     in {
         "hfJpQQ6C" = _hfJpQQ6C;
         "aj7xrMCZ" = _aj7xrMCZ;
@@ -416,6 +431,9 @@ let
         "2YNRBPpF" = _2YNRBPpF;
         "uDfeH7DY" = _uDfeH7DY;
         "zzx2mIWl" = _zzx2mIWl;
+        "tjFe4eEl" = _tjFe4eEl;
+        "JFXx9GSC" = _JFXx9GSC;
+        "rlVAPXBV" = _rlVAPXBV;
         "forge-1.20.1" = _T8ekM3pE;
         "forge-1.20.2" = _sB8qRRpO;
         "forge-1.20.3" = _R8AAL5QA;
@@ -429,7 +447,8 @@ let
         "forge-26.1.2" = _GKBsjbEn;
         "forge-26.2" = _OlFxTjgj;
         "forge-26.3" = _hH4S3p1x;
-        "forge-26.4" = _zzx2mIWl;
+        "forge-26.4" = _rlVAPXBV;
+        "forge-26.4.1" = _rlVAPXBV;
         "fabric-1.20.1" = _aj7xrMCZ;
         "fabric-1.20.2" = _BaMHzeUX;
         "fabric-1.20.3" = _eDULSFwj;
@@ -444,7 +463,8 @@ let
         "fabric-26.1.2" = _4tukU9Bd;
         "fabric-26.2" = _SaVNMp9k;
         "fabric-26.3" = _QHGI3J8K;
-        "fabric-26.4" = _uDfeH7DY;
+        "fabric-26.4" = _tjFe4eEl;
+        "fabric-26.4.1" = _tjFe4eEl;
         "neoforge-1.20.4" = _yyPNN4da;
         "neoforge-1.20.6" = _DzmNIJlN;
         "neoforge-1.20.3" = _Wv6YYIw2;
@@ -461,7 +481,8 @@ let
         "neoforge-26.1.2" = _yrg7O2Is;
         "neoforge-26.2" = _RQFqBv3I;
         "neoforge-26.3" = _sNvLsXC9;
-        "neoforge-26.4" = _2YNRBPpF;
+        "neoforge-26.4" = _JFXx9GSC;
+        "neoforge-26.4.1" = _JFXx9GSC;
         "pkg-0.4.2" = _aj7xrMCZ;
         "pkg-0.5.1" = _sxNk1SBp;
         "pkg-0.6.1" = _6xv8Sh9k;
@@ -499,7 +520,8 @@ let
         "pkg-26.2.1.1" = _OlFxTjgj;
         "pkg-26.3.1.1" = _hH4S3p1x;
         "pkg-26.4.1.1" = _zzx2mIWl;
-        "default" = _zzx2mIWl;
+        "pkg-26.4.1.2" = _rlVAPXBV;
+        "default" = _rlVAPXBV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "antiblocksrechiseled";

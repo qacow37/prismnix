@@ -76,6 +76,11 @@ let
             "file" = "passwords-2.6.3.jar";
             "hash" = "sha512-8nP9WnH6VFZ8ws4Uu09qaPhs5o5iQtgG+6BNemQK28cAhx35fd/fZ/ewIUI0RKd5DDJF/4KeLYNWSCEdedY6Yg==";
         };
+        _nC5pJwS6 = {
+            "id" = "nC5pJwS6";
+            "file" = "passwords-2.6.4-all.jar";
+            "hash" = "sha512-2VU4kJ2lwAv7CxOx1i4Nnc/5Z9m+UZBfaffRSrsdcUzpXd76oY6BDZzPhIViz/vxAvrwWfHnLZpY1hSryokOCw==";
+        };
     in {
         "lKjd8apn" = _lKjd8apn;
         "UYARWfab" = _UYARWfab;
@@ -92,6 +97,7 @@ let
         "9QJPGjgJ" = _9QJPGjgJ;
         "MRc808GW" = _MRc808GW;
         "3MSSyegi" = _3MSSyegi;
+        "nC5pJwS6" = _nC5pJwS6;
         "bukkit-1.21" = _30qb3BVn;
         "bukkit-1.21.1" = _30qb3BVn;
         "bukkit-1.21.2" = _30qb3BVn;
@@ -112,8 +118,8 @@ let
         "paper-26.1" = _3MSSyegi;
         "paper-26.1.1" = _3MSSyegi;
         "paper-26.1.2" = _3MSSyegi;
-        "paper-26.2" = _3MSSyegi;
-        "paper-26.3" = _3MSSyegi;
+        "paper-26.2" = _nC5pJwS6;
+        "paper-26.3" = _nC5pJwS6;
         "spigot-1.21" = _30qb3BVn;
         "spigot-1.21.1" = _30qb3BVn;
         "spigot-1.21.2" = _30qb3BVn;
@@ -156,7 +162,8 @@ let
         "pkg-2.6.1" = _9QJPGjgJ;
         "pkg-2.6.2" = _MRc808GW;
         "pkg-2.6.3" = _3MSSyegi;
-        "default" = _3MSSyegi;
+        "pkg-2.6.4" = _nC5pJwS6;
+        "default" = _nC5pJwS6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "passwords";

@@ -5241,6 +5241,16 @@ let
             "file" = "easy_npc-forge-26.3-7.21.0.jar";
             "hash" = "sha512-EjQNt2B+0zp/S/fXrzx1gVQDDuBeRSUhJN59Y+5eef+wSp7as5euOOppo7vpuf1OwYO4cSKwe2LUv87PpGuU/Q==";
         };
+        _qHgzXuCh = {
+            "id" = "qHgzXuCh";
+            "file" = "easy_npc-forge-1.20.1-7.23.0.jar";
+            "hash" = "sha512-8YlEHy4TWKaPftdoFFt+he2d4iLja7ib58LXIduDVtH35FmLDRNYICF41EGi52NUIb/wk0av7CJiZK38DyqOpQ==";
+        };
+        _8CV5OkGY = {
+            "id" = "8CV5OkGY";
+            "file" = "easy_npc-fabric-1.20.1-7.23.0.jar";
+            "hash" = "sha512-EPP2Div1v05lM7fLHxiXNOq0FHfUC/o4T3uthkDGl5OZfVxPKixN1QBdfIUqYv09oPwuEI/MmhvWkiBFir8NrQ==";
+        };
     in {
         "FK1MtEx5" = _FK1MtEx5;
         "9kGwVEV2" = _9kGwVEV2;
@@ -6290,7 +6300,9 @@ let
         "eel9aqI2" = _eel9aqI2;
         "uJZv4fq0" = _uJZv4fq0;
         "PQWLcCZB" = _PQWLcCZB;
-        "fabric-1.20.1" = _eg2Lfzmp;
+        "qHgzXuCh" = _qHgzXuCh;
+        "8CV5OkGY" = _8CV5OkGY;
+        "fabric-1.20.1" = _8CV5OkGY;
         "fabric-1.21.1" = _sjXFjTMw;
         "fabric-1.21.3" = _47Jm5Iws;
         "fabric-1.21.4" = _ifuyXdOQ;
@@ -6302,7 +6314,7 @@ let
         "fabric-26.1.2" = _U2gIC03l;
         "fabric-26.2" = _Ndvj2vSL;
         "fabric-26.3" = _eel9aqI2;
-        "quilt-1.20.1" = _eg2Lfzmp;
+        "quilt-1.20.1" = _8CV5OkGY;
         "quilt-1.21.1" = _sjXFjTMw;
         "quilt-1.21.3" = _47Jm5Iws;
         "quilt-1.21.4" = _ifuyXdOQ;
@@ -6314,7 +6326,7 @@ let
         "quilt-26.1.2" = _U2gIC03l;
         "quilt-26.2" = _Ndvj2vSL;
         "quilt-26.3" = _eel9aqI2;
-        "forge-1.20.1" = _rJ6HFKom;
+        "forge-1.20.1" = _qHgzXuCh;
         "forge-1.21.1" = _F8l7MXCp;
         "forge-1.21.3" = _gSX6KZeK;
         "forge-1.21.4" = _TjnTcBk2;
@@ -6332,7 +6344,7 @@ let
         "neoforge-1.21.5" = _5hXZxEjO;
         "neoforge-1.21.8" = _mXqg0SJz;
         "neoforge-1.21.10" = _NOALPKbm;
-        "neoforge-1.20.1" = _rJ6HFKom;
+        "neoforge-1.20.1" = _qHgzXuCh;
         "neoforge-1.21.11" = _iqAmmeaa;
         "neoforge-26.1.1" = _h1Pc6iWF;
         "neoforge-26.1.2" = _UnrdOcdc;
@@ -6432,7 +6444,8 @@ let
         "pkg-7.20.0" = _ad0VezBr;
         "pkg-7.21.0" = _PQWLcCZB;
         "pkg-7.22.2" = _9m3g6HfR;
-        "default" = _PQWLcCZB;
+        "pkg-7.23.0" = _8CV5OkGY;
+        "default" = _8CV5OkGY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-npc-core";

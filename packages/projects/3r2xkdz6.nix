@@ -11,13 +11,19 @@ let
             "file" = "cobblemon-pinkanislands-1.0.jar";
             "hash" = "sha512-W2abikF64WqHGTp3re86A6S04NpAOMBrD2k8yPW4AVrLd4e4KdH4oGsr9e8PdHmW/qiBn5Ns+ECFAPC8lmaw7Q==";
         };
+        _p6phKPKm = {
+            "id" = "p6phKPKm";
+            "file" = "cobblemon-pinkanislands-2.0.0.jar";
+            "hash" = "sha512-8XehGCUMCFjoGm+9yjZwg9Hs7vtdU6JN5hP+k7dUeYViTmbzrunkGC39CJS1kRaSx92LEqb0izxWcqqZRyvDzw==";
+        };
     in {
         "yo2Tgymq" = _yo2Tgymq;
         "PmPgPPIY" = _PmPgPPIY;
+        "p6phKPKm" = _p6phKPKm;
         "datapack-1.20.1" = _yo2Tgymq;
         "datapack-1.21.1" = _yo2Tgymq;
         "fabric-1.20.1" = _PmPgPPIY;
-        "fabric-1.21.1" = _PmPgPPIY;
+        "fabric-1.21.1" = _p6phKPKm;
         "forge-1.20.1" = _PmPgPPIY;
         "forge-1.21.1" = _PmPgPPIY;
         "neoforge-1.20.1" = _PmPgPPIY;
@@ -26,7 +32,8 @@ let
         "quilt-1.21.1" = _PmPgPPIY;
         "pkg-1.0" = _yo2Tgymq;
         "pkg-1.0+mod" = _PmPgPPIY;
-        "default" = _PmPgPPIY;
+        "pkg-2.0.0" = _p6phKPKm;
+        "default" = _p6phKPKm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-pinkanislands";

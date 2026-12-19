@@ -131,6 +131,16 @@ let
             "file" = "vehicleupgrade-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-CBdig5QDndSeh5FuQ2ECefiFZlAxnpaJaKyVdmuFtMjQc6655DMp2NukIGjMuXT8bk4o+Oow8/C1yun3iGzazw==";
         };
+        _5DGekJnH = {
+            "id" = "5DGekJnH";
+            "file" = "vehicleupgrade-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-uxwnQ2UZ/lPoR4Iayww5i30j8PGesuDKYKPL7UUZMHDhwRpfikK+HTtdLmMGo0SqdvismtNN4klJaCMj61cu3Q==";
+        };
+        _jdbjAHJq = {
+            "id" = "jdbjAHJq";
+            "file" = "vehicleupgrade-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-ujrmoS6GkZaQPFq57tFQPuVxlzGkCf1syyUiFqUlEyxiFOiGrZ8lKl9cbDlhCgoQX2zlXFnOMGd59W5n8pdLXA==";
+        };
     in {
         "3fwzdgYs" = _3fwzdgYs;
         "no0LDfFp" = _no0LDfFp;
@@ -158,6 +168,8 @@ let
         "tZsT42yC" = _tZsT42yC;
         "5wSEzC2h" = _5wSEzC2h;
         "Cc0HpCf0" = _Cc0HpCf0;
+        "5DGekJnH" = _5DGekJnH;
+        "jdbjAHJq" = _jdbjAHJq;
         "neoforge-1.21.10" = _BVPJczrC;
         "neoforge-1.21.8" = _VaPSjkV2;
         "neoforge-1.21.11" = _ElUh38mZ;
@@ -167,6 +179,7 @@ let
         "neoforge-1.21.1" = _mMtnnwMX;
         "neoforge-26.2" = _tZsT42yC;
         "neoforge-26.3" = _Cc0HpCf0;
+        "neoforge-26.4" = _5DGekJnH;
         "fabric-1.21.10" = _GKoKTEBe;
         "fabric-1.21.8" = _lw0zXBJb;
         "fabric-1.21.11" = _Ih7oa6na;
@@ -176,6 +189,7 @@ let
         "fabric-1.21.1" = _EO213Qot;
         "fabric-26.2" = _Rb4bgnhi;
         "fabric-26.3" = _5wSEzC2h;
+        "fabric-26.4" = _jdbjAHJq;
         "pkg-21.10.0" = _no0LDfFp;
         "pkg-v21.8.0-1.21.8-Fabric" = _Hku4mFny;
         "pkg-v21.8.0-1.21.8-NeoForge" = _DK7NTjA3;
@@ -191,7 +205,8 @@ let
         "pkg-21.1.0" = _mMtnnwMX;
         "pkg-26.2.0" = _tZsT42yC;
         "pkg-26.3.0" = _Cc0HpCf0;
-        "default" = _Cc0HpCf0;
+        "pkg-26.4.0" = _jdbjAHJq;
+        "default" = _jdbjAHJq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vehicle-upgrade";

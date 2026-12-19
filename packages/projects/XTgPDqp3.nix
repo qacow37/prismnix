@@ -216,6 +216,31 @@ let
             "file" = "MoreApples_quilt_mod.jar";
             "hash" = "sha512-DP4Nt8M01rKOqgjJhrUv16anxVpoBsd7dogsuWtnOWrHDdHW9N4mCT6Wy2xX51W2PPHI7MrJggxw1BfMyh00sA==";
         };
+        _9JhxndIW = {
+            "id" = "9JhxndIW";
+            "file" = "MoreApples_datapack.zip";
+            "hash" = "sha512-b14rABsewxw8au43cgfimNiRWUxzc7tVo0xCkRiLHSK40iZqSy/DABh1B9GJpKIPvJlbxm/BoTs4FSGKjYkjGg==";
+        };
+        _AwAjLcnJ = {
+            "id" = "AwAjLcnJ";
+            "file" = "MoreApples_fabric_mod.jar";
+            "hash" = "sha512-SZ20VF7ESscr7tH9RTxy14u1+WoT54uwZNU6uHzP5n9CytCH16mom7Y6vTaLw3aSJpPRZ3jInXhuytcH206nXg==";
+        };
+        _ut0lglZk = {
+            "id" = "ut0lglZk";
+            "file" = "MoreApples_forge_mod.jar";
+            "hash" = "sha512-CtXU4ltHrX6Etzin9Otjsp0RLCx5HfEGjHO8Lunzm77brdzYo6+J2N482SM7AGhatNyov2bj6wiX4F81VN4YQg==";
+        };
+        _P6XevcYt = {
+            "id" = "P6XevcYt";
+            "file" = "MoreApples_neoforge_mod.jar";
+            "hash" = "sha512-RCnjxSbC8Q0LA9iJ/bU17nOcQFgst8sUzqwl6jaH4oGTNARngxqJ6SrCjx96osNq5SAmt1kTS1CYwxpaeV3buA==";
+        };
+        _lISB3Mwl = {
+            "id" = "lISB3Mwl";
+            "file" = "MoreApples_quilt_mod.jar";
+            "hash" = "sha512-m4Qutwq+YMjHvxxVkJW7fI+W6izuMatRka+K7iGLhXVu0i3pIXugFTmnpRoAla/KD6w9z707gu+qcfnwiJQ+lw==";
+        };
     in {
         "z55jnHYn" = _z55jnHYn;
         "5a7aCwCf" = _5a7aCwCf;
@@ -260,6 +285,11 @@ let
         "a7mEeEc2" = _a7mEeEc2;
         "pTzVrUdp" = _pTzVrUdp;
         "znxbD2QT" = _znxbD2QT;
+        "9JhxndIW" = _9JhxndIW;
+        "AwAjLcnJ" = _AwAjLcnJ;
+        "ut0lglZk" = _ut0lglZk;
+        "P6XevcYt" = _P6XevcYt;
+        "lISB3Mwl" = _lISB3Mwl;
         "datapack-1.16" = _z55jnHYn;
         "datapack-1.16.1" = _z55jnHYn;
         "datapack-1.16.2" = _z55jnHYn;
@@ -299,6 +329,8 @@ let
         "datapack-26.1.1" = _s3Ge5vEY;
         "datapack-26.1.2" = _s3Ge5vEY;
         "datapack-26.3" = _RKv3a0jF;
+        "datapack-26.4" = _9JhxndIW;
+        "datapack-26.4.1" = _9JhxndIW;
         "fabric-1.16" = _5a7aCwCf;
         "fabric-1.16.1" = _5a7aCwCf;
         "fabric-1.16.2" = _5a7aCwCf;
@@ -338,6 +370,8 @@ let
         "fabric-26.1.1" = _NEKPKbdQ;
         "fabric-26.1.2" = _NEKPKbdQ;
         "fabric-26.3" = _5GOqqd2a;
+        "fabric-26.4" = _AwAjLcnJ;
+        "fabric-26.4.1" = _AwAjLcnJ;
         "forge-1.16" = _5a7aCwCf;
         "forge-1.16.1" = _5a7aCwCf;
         "forge-1.16.2" = _5a7aCwCf;
@@ -377,6 +411,8 @@ let
         "forge-26.1.1" = _ZBjbk0PB;
         "forge-26.1.2" = _ZBjbk0PB;
         "forge-26.3" = _a7mEeEc2;
+        "forge-26.4" = _ut0lglZk;
+        "forge-26.4.1" = _ut0lglZk;
         "quilt-1.16" = _5a7aCwCf;
         "quilt-1.16.1" = _5a7aCwCf;
         "quilt-1.16.2" = _5a7aCwCf;
@@ -416,6 +452,8 @@ let
         "quilt-26.1.1" = _TZym5rR0;
         "quilt-26.1.2" = _TZym5rR0;
         "quilt-26.3" = _znxbD2QT;
+        "quilt-26.4" = _lISB3Mwl;
+        "quilt-26.4.1" = _lISB3Mwl;
         "neoforge-1.21.5" = _ptjVmogF;
         "neoforge-1.21.2" = _whWikiId;
         "neoforge-1.21.3" = _whWikiId;
@@ -430,6 +468,8 @@ let
         "neoforge-26.1.1" = _ptjVmogF;
         "neoforge-26.1.2" = _ptjVmogF;
         "neoforge-26.3" = _pTzVrUdp;
+        "neoforge-26.4" = _P6XevcYt;
+        "neoforge-26.4.1" = _P6XevcYt;
         "pkg-1.0.0" = _z55jnHYn;
         "pkg-1.0.0+mod" = _5a7aCwCf;
         "pkg-1.1.0" = _1IA0BZT7;
@@ -472,7 +512,12 @@ let
         "pkg-1.3.4+forge" = _a7mEeEc2;
         "pkg-1.3.4+neoforge" = _pTzVrUdp;
         "pkg-1.3.4+quilt" = _znxbD2QT;
-        "default" = _znxbD2QT;
+        "pkg-1.3.5" = _9JhxndIW;
+        "pkg-1.3.5+fabric" = _AwAjLcnJ;
+        "pkg-1.3.5+forge" = _ut0lglZk;
+        "pkg-1.3.5+neoforge" = _P6XevcYt;
+        "pkg-1.3.5+quilt" = _lISB3Mwl;
+        "default" = _lISB3Mwl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-apples";

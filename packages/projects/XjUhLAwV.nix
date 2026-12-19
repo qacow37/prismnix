@@ -101,6 +101,31 @@ let
             "file" = "invistags-mc26.3-1.3.1.jar";
             "hash" = "sha512-lv3iwzbvCCl8YD0qK48eDeeZWUXZ8vq0TERtkdiN1+9Q7wFat3my5z+P11U3acpvwd5D9k8xGf9xoCsPTrCqcw==";
         };
+        _p5f7VKtc = {
+            "id" = "p5f7VKtc";
+            "file" = "invistags-mc1.21.11-1.3.2.jar";
+            "hash" = "sha512-Ma3TtZUy44j4aR+7yg9Xvn/XTpolW9B5f3vIldv402nigOh7oxMTAGIvka4DLvUspd0v+JPCOqloURK57w6WDQ==";
+        };
+        _UYvTNYqZ = {
+            "id" = "UYvTNYqZ";
+            "file" = "invistags-mc26.1.2-1.3.2.jar";
+            "hash" = "sha512-sAiqgjrD7qJ3GTOq6VDoYCZySh2FOwUE+HbCVu0E5sLOr5VEjZidddYTyEOTXA+pcWUx64cfC9r6LMxVCEAAzA==";
+        };
+        _V0sxXwkm = {
+            "id" = "V0sxXwkm";
+            "file" = "invistags-mc26.2-1.3.2.jar";
+            "hash" = "sha512-ZbCq4+gR3q3iptrlbCd95D3grPaXMYHLAaxEJ9Ttw3hCB1rmkHTMVt4PXmRlYg+elSge2QJC5ZF58ZCScamg0w==";
+        };
+        _19CIsBrJ = {
+            "id" = "19CIsBrJ";
+            "file" = "invistags-mc26.3-1.3.2.jar";
+            "hash" = "sha512-x+j3hZWLWOpVtTPDJAeT+vbXvWks6XfCaYlqvqOShl+bX/weTtSgKlaWcTCXcbENbFNl6ViNrBP4NpEe12w6+g==";
+        };
+        _C3teh3hW = {
+            "id" = "C3teh3hW";
+            "file" = "invistags-mc26.4-1.3.2.jar";
+            "hash" = "sha512-H7mjQALfGyUl9R/17Xksc/SJ6D10IPjqMnltGIm3ddWT6N4MTNlDbak5agfFfZRuoMYZL8ON7+ckEV4X/48uwQ==";
+        };
     in {
         "J4PmyPoI" = _J4PmyPoI;
         "IezUKbsc" = _IezUKbsc;
@@ -122,13 +147,19 @@ let
         "VVmnGwS4" = _VVmnGwS4;
         "IApbJl4y" = _IApbJl4y;
         "fhqQAG8m" = _fhqQAG8m;
-        "fabric-1.21.11" = _eMt39izZ;
-        "fabric-26.2" = _IApbJl4y;
-        "fabric-26.1" = _VVmnGwS4;
-        "fabric-26.1.1" = _VVmnGwS4;
-        "fabric-26.1.2" = _VVmnGwS4;
+        "p5f7VKtc" = _p5f7VKtc;
+        "UYvTNYqZ" = _UYvTNYqZ;
+        "V0sxXwkm" = _V0sxXwkm;
+        "19CIsBrJ" = _19CIsBrJ;
+        "C3teh3hW" = _C3teh3hW;
+        "fabric-1.21.11" = _p5f7VKtc;
+        "fabric-26.2" = _V0sxXwkm;
+        "fabric-26.1" = _UYvTNYqZ;
+        "fabric-26.1.1" = _UYvTNYqZ;
+        "fabric-26.1.2" = _UYvTNYqZ;
         "fabric-1.20.4" = _eEyWMsHb;
-        "fabric-26.3" = _fhqQAG8m;
+        "fabric-26.3" = _19CIsBrJ;
+        "fabric-26.4" = _C3teh3hW;
         "pkg-1.0-1.21.11" = _J4PmyPoI;
         "pkg-1.0+26.2" = _IezUKbsc;
         "pkg-1.0+26.1.x" = _ZKI5rnjh;
@@ -149,7 +180,12 @@ let
         "pkg-1.3.1+26.1.x" = _VVmnGwS4;
         "pkg-1.3.1+26.2" = _IApbJl4y;
         "pkg-1.3.1+26.3" = _fhqQAG8m;
-        "default" = _fhqQAG8m;
+        "pkg-1.3.2+1.21.11" = _p5f7VKtc;
+        "pkg-1.3.2+26.1.x" = _UYvTNYqZ;
+        "pkg-1.3.2+26.2" = _V0sxXwkm;
+        "pkg-1.3.2+26.3" = _19CIsBrJ;
+        "pkg-1.3.2+26.4" = _C3teh3hW;
+        "default" = _C3teh3hW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "invistags";

@@ -1741,6 +1741,16 @@ let
             "file" = "Jade-1.20.1-Forge-11.13.4.jar";
             "hash" = "sha512-YUETYuwdmIG8xc4j9pdSx1MaQaNMWJfkhZ5uExQFfJMBbRDJZcQ6ElmArJx3cjTL4v/owdQ3Ux28G0hZg6mFZw==";
         };
+        _TGzBmrcQ = {
+            "id" = "TGzBmrcQ";
+            "file" = "Jade-mc26.4-NeoForge-26.4.3.jar";
+            "hash" = "sha512-4tKefsF41hdKo/sER9JezVE0mVqKNBMpEVU2HSEk/GFS5oGvAw5kcKaBRgBt0N++9GZNVZQkX77pqSaQJ1ilHw==";
+        };
+        _cyoM09gp = {
+            "id" = "cyoM09gp";
+            "file" = "Jade-mc26.4-Fabric-26.4.3.jar";
+            "hash" = "sha512-GdkmOZsDLq9IEo8KsWNhRl1Me4N02r0aO+6u0RXGhLm1WA8PMcx3d6lgOeuv3I0cGDyVYCIzF7YKP8Q5tLRNXg==";
+        };
     in {
         "q4ZaJMOV" = _q4ZaJMOV;
         "okzqmJFR" = _okzqmJFR;
@@ -2090,6 +2100,8 @@ let
         "HIAiPuI0" = _HIAiPuI0;
         "kLlEF7fh" = _kLlEF7fh;
         "Fsg63VLw" = _Fsg63VLw;
+        "TGzBmrcQ" = _TGzBmrcQ;
+        "cyoM09gp" = _cyoM09gp;
         "fabric-1.19.1" = _ZASePpsm;
         "fabric-1.19.2" = _ZASePpsm;
         "fabric-1.18.2" = _MSJGBHIo;
@@ -2162,7 +2174,8 @@ let
         "fabric-26.3-rc-3" = _vdhnGNqO;
         "fabric-26.3" = _71CTWqdE;
         "fabric-26.4-rc-1" = _8qATC514;
-        "fabric-26.4" = _kLlEF7fh;
+        "fabric-26.4" = _cyoM09gp;
+        "fabric-26.4.1" = _cyoM09gp;
         "forge-1.19.1" = _kp0HjPre;
         "forge-1.19.2" = _kp0HjPre;
         "forge-1.18.2" = _L2um3gq1;
@@ -2218,7 +2231,8 @@ let
         "quilt-26.2" = _ue8CO97w;
         "quilt-26.3" = _71CTWqdE;
         "quilt-26.4-rc-1" = _8qATC514;
-        "quilt-26.4" = _kLlEF7fh;
+        "quilt-26.4" = _cyoM09gp;
+        "quilt-26.4.1" = _cyoM09gp;
         "neoforge-1.20.2" = _soTdTMDe;
         "neoforge-1.20.4" = _9rrZAORZ;
         "neoforge-1.20.5" = _5JH8igBc;
@@ -2245,7 +2259,8 @@ let
         "neoforge-26.1.2" = _Pr1h4azo;
         "neoforge-26.2" = _GBES6etT;
         "neoforge-26.3" = _dVB8U7Td;
-        "neoforge-26.4" = _HIAiPuI0;
+        "neoforge-26.4" = _TGzBmrcQ;
+        "neoforge-26.4.1" = _TGzBmrcQ;
         "pkg-8.6.3" = _okzqmJFR;
         "pkg-5.99.10" = _O39MFDEw;
         "pkg-5.2.6" = _8DsBPWqM;
@@ -2567,7 +2582,9 @@ let
         "pkg-26.4.2+neoforge" = _HIAiPuI0;
         "pkg-26.4.2+fabric" = _kLlEF7fh;
         "pkg-11.13.4+forge" = _Fsg63VLw;
-        "default" = _Fsg63VLw;
+        "pkg-26.4.3+neoforge" = _TGzBmrcQ;
+        "pkg-26.4.3+fabric" = _cyoM09gp;
+        "default" = _cyoM09gp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jade";

@@ -96,6 +96,11 @@ let
             "file" = "dimension_parasite-1.1.1-forge-1.20.1.jar";
             "hash" = "sha512-VpdOL6W0SFTvd0VPbxgjHFvLeEl4rvCXgBGSMgNzValb/QtAgTdxj4TDkpncoXD8w1JgZRiCMzWeaMlhU4iQsg==";
         };
+        _aZfI5U4w = {
+            "id" = "aZfI5U4w";
+            "file" = "dimension_parasite-1.1.2-forge-1.20.1.jar";
+            "hash" = "sha512-CUqA4PLAyhwtTZDFXxA2a+8Cnn6ZVvIeqheYBVUB7TaPGyTNYxev/4Gu0rxCNsolCFRQXLSo9QQWuQut8KcDug==";
+        };
     in {
         "O7VGr32A" = _O7VGr32A;
         "CvEfhgqJ" = _CvEfhgqJ;
@@ -116,7 +121,8 @@ let
         "3JyOr8h5" = _3JyOr8h5;
         "IQxsbsUo" = _IQxsbsUo;
         "IfwRAqD2" = _IfwRAqD2;
-        "forge-1.20.1" = _IfwRAqD2;
+        "aZfI5U4w" = _aZfI5U4w;
+        "forge-1.20.1" = _aZfI5U4w;
         "pkg-1.0.12" = _O7VGr32A;
         "pkg-1.0.13" = _CvEfhgqJ;
         "pkg-1.0.14" = _gJgrlekW;
@@ -136,7 +142,8 @@ let
         "pkg-1.1.02" = _3JyOr8h5;
         "pkg-1.1.04" = _IQxsbsUo;
         "pkg-1.1.1" = _IfwRAqD2;
-        "default" = _IfwRAqD2;
+        "pkg-1.1.2" = _aZfI5U4w;
+        "default" = _aZfI5U4w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dimension-parasite";

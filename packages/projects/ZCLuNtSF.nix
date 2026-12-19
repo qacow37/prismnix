@@ -81,6 +81,26 @@ let
             "file" = "stonecuttingupgrade-v26.3.1-mc26.3.x+neoforge.jar";
             "hash" = "sha512-zsATMA762eB+1FJkBi2Vpe6uKNbzg4scJ9rzdAotuYIoovx2eRQx/RuEznOvrCH1VAXuDwaTDL6UdYv5lvLV3Q==";
         };
+        _fqdkt2HD = {
+            "id" = "fqdkt2HD";
+            "file" = "stonecuttingupgrade-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-dehoZZ0NM9LtFpk+wyQDkLb05ZtG/Z3t2KwlQFeY3Thnyzl0kOD3r8bXnH2+H+YkdavfJeFHj3Wt1N1WpvqkRw==";
+        };
+        _uL38EJdA = {
+            "id" = "uL38EJdA";
+            "file" = "stonecuttingupgrade-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-vlBzisEeqW5eiP3Y/ffJrEQQr2CfgQ2t4Hixw2gRlMw+gXQr7cDIJhQPOH79O8CDN9F4F7DTpFMIb87fhoFAWg==";
+        };
+        _dCFeAm7C = {
+            "id" = "dCFeAm7C";
+            "file" = "stonecuttingupgrade-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-DALgAi1YEKlyh9ecaumnHUjUD1dmhmHbkYJrj3SJZEgqoXriCSmM7/5r7O67pe74wrr9pRQFrslSEvuaNuWfOg==";
+        };
+        _8VQy2X2q = {
+            "id" = "8VQy2X2q";
+            "file" = "stonecuttingupgrade-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-FVlbEdOOV6uuTy5YpPwac1GKCi/1hVvPTXPKPnAxqr0blBpoWGzfYnyiC0gJGb9OqENyv7CNCHne3rGl7gi08A==";
+        };
     in {
         "7D8L3BP9" = _7D8L3BP9;
         "qup2px4D" = _qup2px4D;
@@ -98,6 +118,10 @@ let
         "LAjbljLO" = _LAjbljLO;
         "hMJyDZjP" = _hMJyDZjP;
         "OsWDyYuU" = _OsWDyYuU;
+        "fqdkt2HD" = _fqdkt2HD;
+        "uL38EJdA" = _uL38EJdA;
+        "dCFeAm7C" = _dCFeAm7C;
+        "8VQy2X2q" = _8VQy2X2q;
         "neoforge-1.21.11" = _rqTsXnxY;
         "neoforge-26.1" = _RAVuh7wv;
         "neoforge-26.1.1" = _RAVuh7wv;
@@ -105,6 +129,7 @@ let
         "neoforge-26.2" = _OosIyG2K;
         "neoforge-1.21.1" = _4bT8M2ti;
         "neoforge-26.3" = _OsWDyYuU;
+        "neoforge-26.4" = _8VQy2X2q;
         "fabric-1.21.11" = _Q3gsNwn9;
         "fabric-26.1" = _hvhTRRqT;
         "fabric-26.1.1" = _hvhTRRqT;
@@ -112,6 +137,7 @@ let
         "fabric-26.2" = _qHenKuWz;
         "fabric-1.21.1" = _oiwUyEC6;
         "fabric-26.3" = _hMJyDZjP;
+        "fabric-26.4" = _dCFeAm7C;
         "pkg-21.11.0" = _qup2px4D;
         "pkg-26.1.0" = _XGnRHv6b;
         "pkg-21.11.1" = _Q3gsNwn9;
@@ -120,7 +146,9 @@ let
         "pkg-21.1.0" = _4bT8M2ti;
         "pkg-26.3.0" = _LAjbljLO;
         "pkg-26.3.1" = _OsWDyYuU;
-        "default" = _OsWDyYuU;
+        "pkg-26.4.0" = _uL38EJdA;
+        "pkg-26.4.1" = _8VQy2X2q;
+        "default" = _8VQy2X2q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stonecutting-upgrade";

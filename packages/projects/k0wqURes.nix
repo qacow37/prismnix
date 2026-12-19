@@ -121,6 +121,16 @@ let
             "file" = "enchantmentswitch-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-J3Cv4HMwUzONr28MYFEkN924lSEvdXp4vQCDCWOaq10URrPa2frGXEocmp50x7JsNK8IJqi5O0nGk1seMpfEdg==";
         };
+        _caQHAI1J = {
+            "id" = "caQHAI1J";
+            "file" = "enchantmentswitch-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-WvOs23Q9xd7SJGLfGF7f6s+i5i5b9nNfo9PVx7ueqtaOmHKWfmpWVCcb10uVUQBU4YRxrMriz1S5vJPv69i12A==";
+        };
+        _ABqM6qz6 = {
+            "id" = "ABqM6qz6";
+            "file" = "enchantmentswitch-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-pqSoDZR6bm7FrlsW9/ghhUFK8x0QyzvT0fwhoD0Zg78/tmQ8qqYiKngvOOyUF7RRfog6rmI8+E0GStbOKjrhHA==";
+        };
     in {
         "qdhV9T5a" = _qdhV9T5a;
         "FBaQXlpn" = _FBaQXlpn;
@@ -146,6 +156,8 @@ let
         "lrjy4anY" = _lrjy4anY;
         "lEX4PgtV" = _lEX4PgtV;
         "6Uuet7Cl" = _6Uuet7Cl;
+        "caQHAI1J" = _caQHAI1J;
+        "ABqM6qz6" = _ABqM6qz6;
         "fabric-1.21.10" = _yo3SaxdZ;
         "fabric-1.21.1" = _dEhVZpVB;
         "fabric-1.21.3" = _osQMd9Te;
@@ -158,6 +170,7 @@ let
         "fabric-26.1.2" = _c5vT9qLa;
         "fabric-26.2" = _FYO4y2BO;
         "fabric-26.3" = _lEX4PgtV;
+        "fabric-26.4" = _ABqM6qz6;
         "neoforge-1.21.10" = _89JP59AL;
         "neoforge-1.21.1" = _G3XYA6Dk;
         "neoforge-1.21.3" = _RhPHjFX7;
@@ -170,6 +183,7 @@ let
         "neoforge-26.1.2" = _AxDJGyxz;
         "neoforge-26.2" = _lrjy4anY;
         "neoforge-26.3" = _6Uuet7Cl;
+        "neoforge-26.4" = _caQHAI1J;
         "pkg-21.10.0" = _FBaQXlpn;
         "pkg-v21.1.0-1.21.1-Fabric" = _dEhVZpVB;
         "pkg-v21.1.0-1.21.1-NeoForge" = _G3XYA6Dk;
@@ -187,7 +201,8 @@ let
         "pkg-26.1.0" = _AxDJGyxz;
         "pkg-26.2.0" = _lrjy4anY;
         "pkg-26.3.0" = _6Uuet7Cl;
-        "default" = _6Uuet7Cl;
+        "pkg-26.4.0" = _ABqM6qz6;
+        "default" = _ABqM6qz6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-switch";

@@ -456,6 +456,11 @@ let
             "file" = "integratedrest-1.21.1-neoforge-1.1.16.jar";
             "hash" = "sha512-LHGeVsjxKSkvCUildUr0JAji+QlNSnUnQzT8/cV24naciNpDYo71n4dnwdTai8icwN5rLmfx/jLYjYTyxfkwsg==";
         };
+        _oTEyvcEB = {
+            "id" = "oTEyvcEB";
+            "file" = "integratedrest-26.4.1-neoforge-1.1.15-240.jar";
+            "hash" = "sha512-00KEruf4pZJa4apQonXdkIIqn2NrsN/U6uhycreD3Y+nm/GbZJjXXmV/0DaC21UpbRnPx7sozptiFHbh2FSnxQ==";
+        };
     in {
         "T4cLoKO5" = _T4cLoKO5;
         "VllEbp8z" = _VllEbp8z;
@@ -548,6 +553,7 @@ let
         "hypVXWJ1" = _hypVXWJ1;
         "KMjv5cz3" = _KMjv5cz3;
         "Dnkw0FYI" = _Dnkw0FYI;
+        "oTEyvcEB" = _oTEyvcEB;
         "forge-1.18.2" = _4D35R7tr;
         "forge-1.19" = _o4VByKVQ;
         "forge-1.19.2" = _E1UdKHZk;
@@ -566,6 +572,7 @@ let
         "neoforge-26.2" = _u5RteJo3;
         "neoforge-26.3" = _OuoUDYpy;
         "neoforge-26.4" = _KMjv5cz3;
+        "neoforge-26.4.1" = _oTEyvcEB;
         "pkg-1.1.5" = _T4cLoKO5;
         "pkg-1.19-1.1.5" = _VllEbp8z;
         "pkg-1.19-1.1.6" = _o4VByKVQ;
@@ -657,7 +664,8 @@ let
         "pkg-26.1.2-1.1.16" = _hypVXWJ1;
         "pkg-26.4-1.1.15-237" = _KMjv5cz3;
         "pkg-1.21.1-1.1.16" = _Dnkw0FYI;
-        "default" = _Dnkw0FYI;
+        "pkg-26.4.1-1.1.15-240" = _oTEyvcEB;
+        "default" = _oTEyvcEB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-rest";
