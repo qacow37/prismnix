@@ -51,6 +51,11 @@ let
             "file" = "autoswap-26.1.jar";
             "hash" = "sha512-OKV1HAMzFuNbif6/NNzkY4X3ZORjqQxOVDhsRXgo9MqWW30sNzLUWJFA98Os9+M+DAaXeCpdD4e8jRNhFakmRg==";
         };
+        _eOEPLble = {
+            "id" = "eOEPLble";
+            "file" = "autoswap-1.21.jar";
+            "hash" = "sha512-cWIwULnNEARJn8ZpZUx9GQSrul3Ro+sEsTYf6nMPCTVIKW/T2DqsaV8ME0Qm6KoDAJnbFFf3Q1cbb9aAOp+H0A==";
+        };
     in {
         "K1q4Xz0e" = _K1q4Xz0e;
         "bc9ZCRNx" = _bc9ZCRNx;
@@ -62,18 +67,19 @@ let
         "gRVUEeBL" = _gRVUEeBL;
         "Kwr58coc" = _Kwr58coc;
         "qWidQIx6" = _qWidQIx6;
+        "eOEPLble" = _eOEPLble;
         "fabric-1.21.4" = _ceXXGnq7;
         "fabric-1.21.11" = _Kwr58coc;
         "fabric-26.1" = _qWidQIx6;
-        "fabric-1.21" = _hmOnYAkn;
+        "fabric-1.21" = _eOEPLble;
         "fabric-1.21.8" = _gRVUEeBL;
         "pkg-1.0.0" = _K1q4Xz0e;
         "pkg-1.21.11" = _Kwr58coc;
         "pkg-26.1" = _qWidQIx6;
         "pkg-1.21.4" = _ceXXGnq7;
-        "pkg-1.21" = _hmOnYAkn;
+        "pkg-1.21" = _eOEPLble;
         "pkg-1.21.8" = _gRVUEeBL;
-        "default" = _qWidQIx6;
+        "default" = _eOEPLble;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autoswap-qol";

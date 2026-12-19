@@ -136,6 +136,11 @@ let
             "file" = "HBM-NTM-Reforged-1.0.7.jar";
             "hash" = "sha512-XPzyMW8m1F91c6flTptdff7vysSu4f1HGw2tfvPu6lz8mj8xL2doG0b49ZKIfBOUK25q0DROhKLeX6TnD+6r9g==";
         };
+        _DuUng63E = {
+            "id" = "DuUng63E";
+            "file" = "HBM-NTM-Reforged-1.0.8.jar";
+            "hash" = "sha512-5aL0MXDSnaFyAuSkZlCUnAlHX2SP5KOoEP4MlzNY33iU3xuISm2r6Nz3hjjivILxLjeB7OJuS84S+SOfi5+YoQ==";
+        };
     in {
         "AHNsP7YE" = _AHNsP7YE;
         "R3QxVBjk" = _R3QxVBjk;
@@ -164,7 +169,8 @@ let
         "8K4ts4sv" = _8K4ts4sv;
         "yBWt1aTn" = _yBWt1aTn;
         "bOqdPWDU" = _bOqdPWDU;
-        "forge-1.12.2" = _bOqdPWDU;
+        "DuUng63E" = _DuUng63E;
+        "forge-1.12.2" = _DuUng63E;
         "pkg-0.8.1" = _AHNsP7YE;
         "pkg-0.8.2" = _R3QxVBjk;
         "pkg-0.8.3" = _jRUnZjwL;
@@ -192,7 +198,8 @@ let
         "pkg-1.0.5" = _8K4ts4sv;
         "pkg-1.0.6" = _yBWt1aTn;
         "pkg-1.0.7" = _bOqdPWDU;
-        "default" = _bOqdPWDU;
+        "pkg-1.0.8" = _DuUng63E;
+        "default" = _DuUng63E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hbm-ntm-reforged";

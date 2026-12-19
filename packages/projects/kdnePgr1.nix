@@ -491,6 +491,21 @@ let
             "file" = "better_mcdonalds_mod-fabric-5.0.6+26.4.jar";
             "hash" = "sha512-v6r3LvXc3+dKUqdluaquHTDITV+icftVyLWhLXyd3F1uMIDLW3OGe2jHBWCaM8CZwWIu98kEkCCLlH8Ba0NlAA==";
         };
+        _RLAvU1Ke = {
+            "id" = "RLAvU1Ke";
+            "file" = "better_mcdonalds_mod-forge-5.0.6+1.21.1.jar";
+            "hash" = "sha512-iAl70mJg2icp7RDRXG7zDG/Y6k5Gl8WTf3fmGUHIFMm2mzG7HbU3tNL7E9C7f4Ob/N3sZdb/yyc4Byu7dzfUNA==";
+        };
+        _fPcsn2XB = {
+            "id" = "fPcsn2XB";
+            "file" = "better_mcdonalds_mod-neoforge-5.0.6+1.21.1.jar";
+            "hash" = "sha512-FyRBbx6t0Yy/s1QLP4dQcTrqFpA9ElI6NZz3vo/HRe098KasCSMq1VtC3b2kIYgJWb2Jwwrq1WBjn7hItshB2w==";
+        };
+        _MPUxQcTi = {
+            "id" = "MPUxQcTi";
+            "file" = "better_mcdonalds_mod-fabric-5.0.6+1.21.1.jar";
+            "hash" = "sha512-spf7+U045MqjR2Hz1d5U+2wCxNXLrg5cZQFOgAFtAPCHE/JuB3bZ/ZHBkPEzk+3YeoZ4Z/Z8Cog8u6mjyK/KrQ==";
+        };
     in {
         "Qm1tNuxj" = _Qm1tNuxj;
         "UWTglEvU" = _UWTglEvU;
@@ -590,14 +605,17 @@ let
         "y7MmMSDD" = _y7MmMSDD;
         "q2cdqWXg" = _q2cdqWXg;
         "L82QR7D9" = _L82QR7D9;
+        "RLAvU1Ke" = _RLAvU1Ke;
+        "fPcsn2XB" = _fPcsn2XB;
+        "MPUxQcTi" = _MPUxQcTi;
         "forge-1.20.1" = _OPE6wJ3Q;
         "forge-1.20.4" = _hONwN3JO;
-        "forge-1.21.1" = _TmRVcY6h;
+        "forge-1.21.1" = _RLAvU1Ke;
         "fabric-1.20.1" = _YSF3KFGd;
         "fabric-1.20.4" = _r2LMxyYr;
         "fabric-1.20.6" = _zKm02fxT;
         "fabric-1.21" = _TBdoclWu;
-        "fabric-1.21.1" = _KxZNfWCE;
+        "fabric-1.21.1" = _MPUxQcTi;
         "fabric-1.21.3" = _U6V6zOOs;
         "fabric-1.21.4" = _ljHZlv99;
         "fabric-1.21.5" = _F4BtGDW0;
@@ -617,7 +635,7 @@ let
         "neoforge-1.20.4" = _IfqGNvxt;
         "neoforge-1.20.6" = _uYmcQEIE;
         "neoforge-1.21" = _ZfblhjBq;
-        "neoforge-1.21.1" = _Z8IOKdSD;
+        "neoforge-1.21.1" = _fPcsn2XB;
         "neoforge-1.21.3" = _7Mnt7xGj;
         "neoforge-1.21.4" = _ZyRetIgl;
         "neoforge-1.21.5" = _5oKNJ97h;
@@ -681,7 +699,8 @@ let
         "pkg-5.0.5+1.21.1" = _Z8IOKdSD;
         "pkg-5.0.6+26.3" = _y7MmMSDD;
         "pkg-5.0.6+26.4" = _L82QR7D9;
-        "default" = _L82QR7D9;
+        "pkg-5.0.6+1.21.1" = _MPUxQcTi;
+        "default" = _MPUxQcTi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-mcdonalds-mod";

@@ -96,6 +96,21 @@ let
             "file" = "Fast_Food_1.21.5_0.2.0.zip";
             "hash" = "sha512-F35UcPCe/1IFWJT4mplMkMp3gLW3OPOZU/nH9IsshaXBYZBTPlUGfdIFAMH7aZE2Pq31iqb0hg/dr3QmObM6ug==";
         };
+        _fasW2diY = {
+            "id" = "fasW2diY";
+            "file" = "Fast_Food_1.8-1.8.9_0.2.0.zip";
+            "hash" = "sha512-Cizw787Fm+joyHDhcClwWQ6G4dAHGzRtLeMtsVquzmtECrm2Gl3bm7v/3vjSGrTzH24IF7CwNXKeNbC/Gc3lcA==";
+        };
+        _T9Z0PmYb = {
+            "id" = "T9Z0PmYb";
+            "file" = "Fast_Food_1.9-1.10.2_0.2.0.zip";
+            "hash" = "sha512-C0X5k5rVnN7nHW1wZBdp3VVGm/lK9lN5af/74NNH8voShXDeXeFc60aNIFevwwOXR2oV8Fo/nT8z21hvwj9qeA==";
+        };
+        _JfbOgXhm = {
+            "id" = "JfbOgXhm";
+            "file" = "Fast_Food_1.21.6-26.4.1_0.2.0.zip";
+            "hash" = "sha512-Paixu66bLaD9LpU1gNWg9uFeaaqCTEoYexlZmVnqCjkGCpyMthxW9rRD0gw1w2jzQ81PR5fxgLZJvtsFmSSWWg==";
+        };
     in {
         "PQqAwXxb" = _PQqAwXxb;
         "4LDPII3U" = _4LDPII3U;
@@ -116,6 +131,9 @@ let
         "mVGUUNcv" = _mVGUUNcv;
         "mqFapY83" = _mqFapY83;
         "qzUR2Egy" = _qzUR2Egy;
+        "fasW2diY" = _fasW2diY;
+        "T9Z0PmYb" = _T9Z0PmYb;
+        "JfbOgXhm" = _JfbOgXhm;
         "minecraft-1.20.2" = _k9EKQcLK;
         "minecraft-1.16.2" = _qqL144Tf;
         "minecraft-1.16.3" = _qqL144Tf;
@@ -162,9 +180,40 @@ let
         "minecraft-1.21.3" = _mVGUUNcv;
         "minecraft-1.21.4" = _mqFapY83;
         "minecraft-1.21.5" = _qzUR2Egy;
+        "minecraft-1.8" = _fasW2diY;
+        "minecraft-1.8.1" = _fasW2diY;
+        "minecraft-1.8.2" = _fasW2diY;
+        "minecraft-1.8.3" = _fasW2diY;
+        "minecraft-1.8.4" = _fasW2diY;
+        "minecraft-1.8.5" = _fasW2diY;
+        "minecraft-1.8.6" = _fasW2diY;
+        "minecraft-1.8.7" = _fasW2diY;
+        "minecraft-1.8.8" = _fasW2diY;
+        "minecraft-1.8.9" = _fasW2diY;
+        "minecraft-1.9" = _T9Z0PmYb;
+        "minecraft-1.9.1" = _T9Z0PmYb;
+        "minecraft-1.9.2" = _T9Z0PmYb;
+        "minecraft-1.9.3" = _T9Z0PmYb;
+        "minecraft-1.9.4" = _T9Z0PmYb;
+        "minecraft-1.10" = _T9Z0PmYb;
+        "minecraft-1.10.1" = _T9Z0PmYb;
+        "minecraft-1.10.2" = _T9Z0PmYb;
+        "minecraft-1.21.6" = _JfbOgXhm;
+        "minecraft-1.21.7" = _JfbOgXhm;
+        "minecraft-1.21.8" = _JfbOgXhm;
+        "minecraft-1.21.9" = _JfbOgXhm;
+        "minecraft-1.21.10" = _JfbOgXhm;
+        "minecraft-1.21.11" = _JfbOgXhm;
+        "minecraft-26.1" = _JfbOgXhm;
+        "minecraft-26.1.1" = _JfbOgXhm;
+        "minecraft-26.1.2" = _JfbOgXhm;
+        "minecraft-26.2" = _JfbOgXhm;
+        "minecraft-26.3" = _JfbOgXhm;
+        "minecraft-26.4" = _JfbOgXhm;
+        "minecraft-26.4.1" = _JfbOgXhm;
         "pkg-0.1.0" = _4LDPII3U;
-        "pkg-0.2.0" = _qzUR2Egy;
-        "default" = _qzUR2Egy;
+        "pkg-0.2.0" = _JfbOgXhm;
+        "default" = _JfbOgXhm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fast-food";

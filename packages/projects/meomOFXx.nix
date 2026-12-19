@@ -66,6 +66,11 @@ let
             "file" = "sunflowerdelight-1.21.1-1.0.2n.jar";
             "hash" = "sha512-gasQUtoeGaT6jTojRXwGpWmHXdvjE9nLMmiZzCxC3tUBlXI8lMDFuzmokHd8x4Mg0F5Ctz0w3uPUGYeAC06uLg==";
         };
+        _PoLDY88t = {
+            "id" = "PoLDY88t";
+            "file" = "sunflowerdelight-1.21.1-1.0.2.1n.jar";
+            "hash" = "sha512-XBK0oMK3yZOHI3egrEoAnwskkNgQdI/L/yYaTcVLZHVW18t2STIrv7EStj5HkZRXRpwwg1Z9+HP0EWi/yZDiBQ==";
+        };
     in {
         "QP9jAGzL" = _QP9jAGzL;
         "SHQYLri0" = _SHQYLri0;
@@ -80,8 +85,9 @@ let
         "BjmskG0B" = _BjmskG0B;
         "v48ZRt5P" = _v48ZRt5P;
         "f4DimHhG" = _f4DimHhG;
+        "PoLDY88t" = _PoLDY88t;
         "forge-1.20.1" = _vwyShvwJ;
-        "neoforge-1.21.1" = _f4DimHhG;
+        "neoforge-1.21.1" = _PoLDY88t;
         "pkg-1.0.0" = _QP9jAGzL;
         "pkg-1.0.1" = _SHQYLri0;
         "pkg-1.0.2" = _yYN2zmxC;
@@ -94,7 +100,8 @@ let
         "pkg-1.0.0n" = _BjmskG0B;
         "pkg-1.0.1n" = _v48ZRt5P;
         "pkg-1.0.2n" = _f4DimHhG;
-        "default" = _f4DimHhG;
+        "pkg-1.0.2.1n" = _PoLDY88t;
+        "default" = _PoLDY88t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sunflower-delight";

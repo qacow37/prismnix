@@ -2041,6 +2041,16 @@ let
             "file" = "better-clouds-1.16.0-beta.5+26.4-neoforge.jar";
             "hash" = "sha512-0m9nnvYn0QkrsziDNRJTb/uabB6M8h5qU8Oo7jsk9t9iAT91vcGfkFxkAkeFJpb6Y0QCCawIZffb+p6XasF1EA==";
         };
+        _Cppm6gJi = {
+            "id" = "Cppm6gJi";
+            "file" = "better-clouds-1.16.0-beta.6+26.4-neoforge.jar";
+            "hash" = "sha512-vrEKjlrAJ76NafqSCGxKVlxIpVHWw2MBqMfS6EV7M093n8i5poV1cEVpi9im2f0IiCs8HtE2jw4BmSUbWxrYfQ==";
+        };
+        _ATUkGOAd = {
+            "id" = "ATUkGOAd";
+            "file" = "better-clouds-1.16.0-beta.6+26.4-fabric.jar";
+            "hash" = "sha512-x4gUpqVnEKAzD28xZLFFr+xQQXJ6mBdYqzcav4LHUHEHnMOVssIh1yqaCsvEr7NuJgfX3uZJk+Z6VebSe9+BcA==";
+        };
     in {
         "2P4z29Lc" = _2P4z29Lc;
         "f4jg6EtK" = _f4jg6EtK;
@@ -2450,6 +2460,8 @@ let
         "2z9uOBVK" = _2z9uOBVK;
         "eJCSWdrb" = _eJCSWdrb;
         "Trkak63B" = _Trkak63B;
+        "Cppm6gJi" = _Cppm6gJi;
+        "ATUkGOAd" = _ATUkGOAd;
         "fabric-1.18.1" = _2EEKJCHK;
         "fabric-1.17.1" = _W1j4ucem;
         "fabric-1.18" = _2EEKJCHK;
@@ -2479,7 +2491,7 @@ let
         "fabric-26.1.2" = _Jf0v8y9Y;
         "fabric-26.2" = _6hLnIcGQ;
         "fabric-26.3" = _naDsko0N;
-        "fabric-26.4" = _eJCSWdrb;
+        "fabric-26.4" = _ATUkGOAd;
         "neoforge-1.21" = _UvRCtZxT;
         "neoforge-1.20.6" = _UrxGCQBN;
         "neoforge-1.20.4" = _MzeesNiG;
@@ -2497,7 +2509,7 @@ let
         "neoforge-26.1.2" = _nNnnD5Om;
         "neoforge-26.2" = _HLg3L2FJ;
         "neoforge-26.3" = _V702CpDF;
-        "neoforge-26.4" = _Trkak63B;
+        "neoforge-26.4" = _Cppm6gJi;
         "forge-1.20" = _hQgUzZa4;
         "forge-1.20.1" = _hQgUzZa4;
         "forge-1.21" = _ucwzanPQ;
@@ -2880,7 +2892,8 @@ let
         "pkg-1.16.0-beta.3" = _6Yz8Vcoa;
         "pkg-1.16.0-beta.4" = _2z9uOBVK;
         "pkg-1.16.0-beta.5" = _Trkak63B;
-        "default" = _Trkak63B;
+        "pkg-1.16.0-beta.6" = _ATUkGOAd;
+        "default" = _ATUkGOAd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-clouds";

@@ -11,13 +11,20 @@ let
             "file" = "Sirdoof-1.7.jar";
             "hash" = "sha512-jDevWlOb9p4+6PgpabcZJD1dlqJQq96iMfv/u1N/o9nUuMpHeFUvan6ZqXuurKE2MYwAY9fB/4Prh1y1ljz8zw==";
         };
+        _dyZHYTbO = {
+            "id" = "dyZHYTbO";
+            "file" = "Sirdoof-1.8.jar";
+            "hash" = "sha512-6KS5h2ItjB8gwgUZ+dUc11jBXBoLDHSevCveLRttq8iOeSsjiJtDIirbM85nRR65EFnyTBJ9VzY8W1r9GF/CTQ==";
+        };
     in {
         "RbsTQ6YG" = _RbsTQ6YG;
         "B556ZfJ5" = _B556ZfJ5;
-        "fabric-1.21.1" = _B556ZfJ5;
+        "dyZHYTbO" = _dyZHYTbO;
+        "fabric-1.21.1" = _dyZHYTbO;
         "pkg-1.6.1" = _RbsTQ6YG;
         "pkg-1.7" = _B556ZfJ5;
-        "default" = _B556ZfJ5;
+        "pkg-1.8" = _dyZHYTbO;
+        "default" = _dyZHYTbO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sirdoof";

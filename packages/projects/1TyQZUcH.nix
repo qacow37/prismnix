@@ -146,6 +146,11 @@ let
             "file" = "boggedspawn-26.4.0-1.4.jar";
             "hash" = "sha512-VRmEwcBwY3X+0cB2eILdyPmfqB2smFqVuqeP/nffWsd2zjnHnw0WJFApMsyhfEk29c+wtlP4wID9eMXsY0GwEg==";
         };
+        _YIbXWugM = {
+            "id" = "YIbXWugM";
+            "file" = "boggedspawn-26.4.1-1.4.jar";
+            "hash" = "sha512-tD7hEqwXpNN6PCJOxdCuUrWbuEQgKJhmfCT+LAQxnKbtLcAQ1QqiZmV5qhSoe13/A1PXZLn9IoA3tu9GwSCQsQ==";
+        };
     in {
         "sry9jAql" = _sry9jAql;
         "6pVQi7RQ" = _6pVQi7RQ;
@@ -176,6 +181,7 @@ let
         "JtKcGfiQ" = _JtKcGfiQ;
         "lU1JqYeb" = _lU1JqYeb;
         "9Cee4Ces" = _9Cee4Ces;
+        "YIbXWugM" = _YIbXWugM;
         "fabric-1.21" = _yb9QeTNh;
         "fabric-1.21.1" = _yb9QeTNh;
         "fabric-1.21.2" = _AWYcCHOX;
@@ -194,6 +200,7 @@ let
         "fabric-26.2" = _YTCh9slU;
         "fabric-26.3" = _JtKcGfiQ;
         "fabric-26.4" = _9Cee4Ces;
+        "fabric-26.4.1" = _YIbXWugM;
         "forge-1.21" = _yb9QeTNh;
         "forge-1.21.1" = _yb9QeTNh;
         "forge-1.21.3" = _dlE6K7Di;
@@ -211,6 +218,7 @@ let
         "forge-26.2" = _YTCh9slU;
         "forge-26.3" = _JtKcGfiQ;
         "forge-26.4" = _9Cee4Ces;
+        "forge-26.4.1" = _YIbXWugM;
         "neoforge-1.21" = _yb9QeTNh;
         "neoforge-1.21.1" = _yb9QeTNh;
         "neoforge-1.21.2" = _AWYcCHOX;
@@ -229,6 +237,7 @@ let
         "neoforge-26.2" = _YTCh9slU;
         "neoforge-26.3" = _JtKcGfiQ;
         "neoforge-26.4" = _9Cee4Ces;
+        "neoforge-26.4.1" = _YIbXWugM;
         "quilt-1.21" = _yb9QeTNh;
         "quilt-1.21.1" = _yb9QeTNh;
         "quilt-1.21.2" = _AWYcCHOX;
@@ -247,6 +256,7 @@ let
         "quilt-26.2" = _YTCh9slU;
         "quilt-26.3" = _JtKcGfiQ;
         "quilt-26.4" = _9Cee4Ces;
+        "quilt-26.4.1" = _YIbXWugM;
         "pkg-1.21.0-1.0-fabric+forge+neo" = _sry9jAql;
         "pkg-1.21.0-1.1-fabric+forge+neo" = _6pVQi7RQ;
         "pkg-1.21.1-1.1-fabric+forge+neo" = _3GfUGxPO;
@@ -276,7 +286,8 @@ let
         "pkg-26.3.0-1.4-fabric+forge+neo" = _JtKcGfiQ;
         "pkg-26.1.2-1.4-fabric+forge+neo" = _lU1JqYeb;
         "pkg-26.4.0-1.4-fabric+forge+neo" = _9Cee4Ces;
-        "default" = _9Cee4Ces;
+        "pkg-26.4.1-1.4-fabric+forge+neo" = _YIbXWugM;
+        "default" = _YIbXWugM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bogged-spawn";

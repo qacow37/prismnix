@@ -226,6 +226,21 @@ let
             "file" = "highly_customizable_damage_numbers-neoforge-1.21.10-1.2.1.jar";
             "hash" = "sha512-sksyWD8d1tTazhLaROE6ljDbU0F1VpufezeN9KcLcJjmRiRx8sgNGJBLOAj+6AZ1TT+vAKlfmPuKmSzOQ1yheA==";
         };
+        _4lUXjGIa = {
+            "id" = "4lUXjGIa";
+            "file" = "highly_customizable_damage_numbers-forge-1.21.1-1.2.1.jar";
+            "hash" = "sha512-2wOY9ngWcp1aOvSJVkq+XQd+JstGgTL7kAfYgVnx4Ld7ic/h15PkRysX9mvie19/8ucsRi4yVPQjP+/vDN94Lg==";
+        };
+        _WruKXwgT = {
+            "id" = "WruKXwgT";
+            "file" = "highly_customizable_damage_numbers-fabric-1.21.1-1.2.1.jar";
+            "hash" = "sha512-iwubpIRfm9ELYFF1OWjFH6v5Zx4SMhClz1sCUvY4HgPKpjp5cfxDsd7FpNhnkdCF1QNZdd4shv/3rr6i68pOBg==";
+        };
+        _plPqFhSS = {
+            "id" = "plPqFhSS";
+            "file" = "highly_customizable_damage_numbers-neoforge-1.21.1-1.2.1.jar";
+            "hash" = "sha512-b0j30GQjmYtLAul3sOv9iZM2yAab4vwRFdYZMbMbSA/YQflZSg/FBJyXCfU7X0KtYFAC2Xnk/B+4fHhVnOWKnA==";
+        };
     in {
         "8PILrdAp" = _8PILrdAp;
         "nLbvIsaS" = _nLbvIsaS;
@@ -272,8 +287,11 @@ let
         "f2jJneWd" = _f2jJneWd;
         "EGp8Vkve" = _EGp8Vkve;
         "f1IUILkV" = _f1IUILkV;
-        "fabric-1.21" = _l8pkbdLI;
-        "fabric-1.21.1" = _l8pkbdLI;
+        "4lUXjGIa" = _4lUXjGIa;
+        "WruKXwgT" = _WruKXwgT;
+        "plPqFhSS" = _plPqFhSS;
+        "fabric-1.21" = _WruKXwgT;
+        "fabric-1.21.1" = _WruKXwgT;
         "fabric-1.21.2" = _JsScXgeP;
         "fabric-1.21.3" = _JsScXgeP;
         "fabric-1.21.4" = _FaQkwUAc;
@@ -291,8 +309,8 @@ let
         "fabric-1.20.1" = _V1ka5QKr;
         "fabric-26.2" = _2lCbtNGL;
         "fabric-26.3" = _btbovpTm;
-        "forge-1.21" = _RT2IdwQO;
-        "forge-1.21.1" = _RT2IdwQO;
+        "forge-1.21" = _4lUXjGIa;
+        "forge-1.21.1" = _4lUXjGIa;
         "forge-1.21.4" = _aepZ6L0Y;
         "forge-1.21.5" = _mrdayVuR;
         "forge-1.21.6" = _4zWt2Ubg;
@@ -303,8 +321,8 @@ let
         "forge-1.21.11" = _oKB0zU6c;
         "forge-1.20" = _mc8Q1wPF;
         "forge-1.20.1" = _mc8Q1wPF;
-        "neoforge-1.21" = _rsTVs2KV;
-        "neoforge-1.21.1" = _rsTVs2KV;
+        "neoforge-1.21" = _plPqFhSS;
+        "neoforge-1.21.1" = _plPqFhSS;
         "neoforge-1.21.2" = _Q1oTqfae;
         "neoforge-1.21.3" = _Q1oTqfae;
         "neoforge-1.21.4" = _GltInibz;
@@ -340,7 +358,8 @@ let
         "pkg-v1.2.1+mc26.1.x" = _LJDj9u1Q;
         "pkg-v1.2.1+mc1.21.11" = _Hutq2zwz;
         "pkg-v1.2.1+mc1.21.10" = _f1IUILkV;
-        "default" = _f1IUILkV;
+        "pkg-v1.2.1+mc1.21.1" = _plPqFhSS;
+        "default" = _plPqFhSS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hicudan";

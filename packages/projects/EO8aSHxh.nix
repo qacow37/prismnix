@@ -436,6 +436,16 @@ let
             "file" = "eureka-1201-1.6.4.jar";
             "hash" = "sha512-bgdJ5IZzqwIFJ6BMGSktKM5cpIM7sduGCsQixYlO/2OVQCP3fSOhuofoPN/KkX1HBE1WdBhvkNnvLFv9jjc0xA==";
         };
+        _bXKVOaJC = {
+            "id" = "bXKVOaJC";
+            "file" = "eureka-1201-1.7.0.jar";
+            "hash" = "sha512-6SLwA7L5NP9DDYTH28hrVKQ+fTK79lwfs4eiWUJKh1Ni018xGsDl4lwXWgztzxUGoL9mtbwRoIUcOoGE09c9Xg==";
+        };
+        _7wGdKm4q = {
+            "id" = "7wGdKm4q";
+            "file" = "eureka-1201-1.7.0.jar";
+            "hash" = "sha512-0GbU9SYgL9n7ZoSQZ7RyKrWTbuwMy54YCP/NbBvhZToEbUbdtbf3gguQvvXbVKpQaPgD2/oho7h0T1XEJBKsTA==";
+        };
     in {
         "4iigJLOg" = _4iigJLOg;
         "GrKPsmh4" = _GrKPsmh4;
@@ -524,14 +534,16 @@ let
         "w2tkVjFR" = _w2tkVjFR;
         "Vim9JR4p" = _Vim9JR4p;
         "J1B6BA08" = _J1B6BA08;
+        "bXKVOaJC" = _bXKVOaJC;
+        "7wGdKm4q" = _7wGdKm4q;
         "fabric-1.16.5" = _nqpsFEww;
         "fabric-1.18.2" = _Z78UhkVg;
         "fabric-1.19.2" = _63yF415H;
-        "fabric-1.20.1" = _Vim9JR4p;
+        "fabric-1.20.1" = _bXKVOaJC;
         "forge-1.16.5" = _btYrFzgl;
         "forge-1.18.2" = _t74lDHyg;
         "forge-1.19.2" = _afuKYGOT;
-        "forge-1.20.1" = _J1B6BA08;
+        "forge-1.20.1" = _7wGdKm4q;
         "pkg-fabric-1.16.5-eureka-v1.0-alpha0" = _4iigJLOg;
         "pkg-1.16.5-fabric-1.0.0-alpha1" = _GrKPsmh4;
         "pkg-1.16.5-forge-1.0.0-alpha1" = _VbuY8zfn;
@@ -619,7 +631,9 @@ let
         "pkg-1.20.1-forge-1.6.3" = _w2tkVjFR;
         "pkg-1.20.1-fabric-1.6.4" = _Vim9JR4p;
         "pkg-1.20.1-forge-1.6.4" = _J1B6BA08;
-        "default" = _J1B6BA08;
+        "pkg-1.20.1-fabric-1.7.0" = _bXKVOaJC;
+        "pkg-1.20.1-forge-1.7.0" = _7wGdKm4q;
+        "default" = _7wGdKm4q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eureka";

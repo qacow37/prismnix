@@ -46,6 +46,11 @@ let
             "file" = "wynncraft-spell-caster-2.2.8.jar";
             "hash" = "sha512-swrK2dc+E5nn9KZI76oE8lIWz822AK6QzkVtA3nZmoqvx5MtF6vwe27n95ZTt4gyQsDMxNy+DgVldBDbD72zxg==";
         };
+        _dFi5vtXb = {
+            "id" = "dFi5vtXb";
+            "file" = "wynncraft-spell-caster-2.2.8+26.4.jar";
+            "hash" = "sha512-5Ow23yjEyWEp/AhXcD5xzDJ/7D7vbE5kTeyT6vWrYB7PDaC5OseBJGOpQVL/My+EVTNvVZr1yYOV15gPTyAHYQ==";
+        };
     in {
         "u2wkPDw6" = _u2wkPDw6;
         "186I528H" = _186I528H;
@@ -56,6 +61,7 @@ let
         "8xSBMNvn" = _8xSBMNvn;
         "uS7dPML9" = _uS7dPML9;
         "uek1HIry" = _uek1HIry;
+        "dFi5vtXb" = _dFi5vtXb;
         "fabric-1.20.2" = _186I528H;
         "fabric-1.21" = _uS7dPML9;
         "fabric-1.21.1" = _uS7dPML9;
@@ -69,6 +75,8 @@ let
         "fabric-1.21.9" = _uek1HIry;
         "fabric-1.21.10" = _uek1HIry;
         "fabric-1.21.11" = _uek1HIry;
+        "fabric-26.4.1" = _dFi5vtXb;
+        "fabric-26.4" = _dFi5vtXb;
         "pkg-2.1.0" = _u2wkPDw6;
         "pkg-2.2.0" = _186I528H;
         "pkg-2.2.1" = _VJjk6R0Q;
@@ -78,7 +86,8 @@ let
         "pkg-2.2.6" = _8xSBMNvn;
         "pkg-2.2.7" = _uS7dPML9;
         "pkg-2.2.8" = _uek1HIry;
-        "default" = _uek1HIry;
+        "pkg-2.2.8+26.4" = _dFi5vtXb;
+        "default" = _dFi5vtXb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wynncraft-spell-caster";

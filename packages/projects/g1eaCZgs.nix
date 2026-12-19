@@ -291,6 +291,16 @@ let
             "file" = "airhop-v26.3.0-mc26.3.x+fabric.jar";
             "hash" = "sha512-YDKTbt2Le+AmHMG78TZkc+8fqpw72XnvGUn0rZ7SCCH/U0gZqKA++zeiXK4qEHggAM5lhAn8irrNLj7lpjXmkA==";
         };
+        _TRthmX4u = {
+            "id" = "TRthmX4u";
+            "file" = "airhop-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-lCCpqU+klfW0stEFXcjn1l+mDGXME7I3sT53wz43Rc25yrh2xOB1Y7INrAQCBVbUHTO82hPBiuzKMvmlu5xwGQ==";
+        };
+        _U6QlDFq8 = {
+            "id" = "U6QlDFq8";
+            "file" = "airhop-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-ptRmO+B5Vfc/RXbB5IwPLIUo8uC3lwhZEMzo5iNx1DqGr7joqxWZmlggkVWv/CyhdIjLCfZ5rRqE0ke4/7Ia0Q==";
+        };
     in {
         "MzFskdjq" = _MzFskdjq;
         "1p8mny3g" = _1p8mny3g;
@@ -350,6 +360,8 @@ let
         "mjfFWxl0" = _mjfFWxl0;
         "IEIb7X1y" = _IEIb7X1y;
         "FKZMojmF" = _FKZMojmF;
+        "TRthmX4u" = _TRthmX4u;
+        "U6QlDFq8" = _U6QlDFq8;
         "forge-1.19" = _MzFskdjq;
         "forge-1.19.1" = _TNX3OWP4;
         "forge-1.19.2" = _OmsqC7z6;
@@ -383,6 +395,7 @@ let
         "fabric-26.1.2" = _NdqWfW44;
         "fabric-26.2" = _bJNC19tg;
         "fabric-26.3" = _FKZMojmF;
+        "fabric-26.4" = _TRthmX4u;
         "neoforge-1.20.4" = _fEy47br4;
         "neoforge-1.21.1" = _jKt2foO0;
         "neoforge-1.21.3" = _7ZaxunmW;
@@ -399,6 +412,7 @@ let
         "neoforge-26.1.2" = _2WQ2uNX1;
         "neoforge-26.2" = _mjfFWxl0;
         "neoforge-26.3" = _IEIb7X1y;
+        "neoforge-26.4" = _U6QlDFq8;
         "pkg-v4.0.0-1.19-Forge" = _MzFskdjq;
         "pkg-v4.0.0-1.19-Fabric" = _1p8mny3g;
         "pkg-v4.1.0-1.19.1-Forge" = _4yWRBEdi;
@@ -451,7 +465,8 @@ let
         "pkg-26.1.0" = _2WQ2uNX1;
         "pkg-26.2.0" = _mjfFWxl0;
         "pkg-26.3.0" = _FKZMojmF;
-        "default" = _FKZMojmF;
+        "pkg-26.4.0" = _U6QlDFq8;
+        "default" = _U6QlDFq8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "air-hop";

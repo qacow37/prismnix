@@ -91,6 +91,16 @@ let
             "file" = "deployer-1.2.0.jar";
             "hash" = "sha512-nLud+yH4fXsoDpgs5xFGnWtd02TCBSApty5LscwfwqixIOpd8nYc4eR83qw7XKuhZ12tRWEuzFAR7BderdOSnA==";
         };
+        _iMXXuMxZ = {
+            "id" = "iMXXuMxZ";
+            "file" = "deployer-1.3.0.jar";
+            "hash" = "sha512-wQwB4UgqV16KEBuIOZkcRMQOBA43kOA4+FgHreosSx6J5QNKRwmymBqI4qZaZNttmmC5BQ80AAL+/5Ro3bfnYg==";
+        };
+        _sJV60roi = {
+            "id" = "sJV60roi";
+            "file" = "deployer-1.3.0.jar";
+            "hash" = "sha512-y4wOI0sm2temqKotspFNxawbZTTgRGPUXIdLLmDZBSwlgf4jGgnWNURDmUj9D3odEYqNC9pLg1DioHxwW6qlXA==";
+        };
     in {
         "WoGx4A2D" = _WoGx4A2D;
         "KZbI3j23" = _KZbI3j23;
@@ -110,8 +120,10 @@ let
         "pG9oVIdY" = _pG9oVIdY;
         "XbXzZKZG" = _XbXzZKZG;
         "ZjTgmU8M" = _ZjTgmU8M;
-        "neoforge-1.21.1" = _XbXzZKZG;
-        "forge-1.20.1" = _ZjTgmU8M;
+        "iMXXuMxZ" = _iMXXuMxZ;
+        "sJV60roi" = _sJV60roi;
+        "neoforge-1.21.1" = _sJV60roi;
+        "forge-1.20.1" = _iMXXuMxZ;
         "pkg-0.0.4" = _WoGx4A2D;
         "pkg-0.0.5" = _KZbI3j23;
         "pkg-0.0.6" = _sOuZJgPW;
@@ -128,7 +140,8 @@ let
         "pkg-1.1.0" = _Ft787w8j;
         "pkg-1.1.1" = _pG9oVIdY;
         "pkg-1.2.0" = _ZjTgmU8M;
-        "default" = _ZjTgmU8M;
+        "pkg-1.3.0" = _sJV60roi;
+        "default" = _sJV60roi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "deployer";

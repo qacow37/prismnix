@@ -136,6 +136,26 @@ let
             "file" = "thematic-neoforge-1.21.1-1.7.2.jar";
             "hash" = "sha512-L7/5H7Y3RDZXlU0VkN/KYyk5qV0J/p8UfvS5QMUpdxVQ1MmJrWJ7VXtbCAEg78BOZlBYgYFC/SOvCtT+c0DRuQ==";
         };
+        _ZBeYJZVI = {
+            "id" = "ZBeYJZVI";
+            "file" = "thematic-fabric-1.20.1-1.8.0.jar";
+            "hash" = "sha512-l4b/2kItw9n7DcQOwD310XZcfeHTZi2mh5LpvqWJWKBJWZp7ZP8ak2L9j05SOrvGQnqxBavfVTXx0bbOUA7hPg==";
+        };
+        _JWeKTZO0 = {
+            "id" = "JWeKTZO0";
+            "file" = "thematic-forge-1.20.1-1.8.0.jar";
+            "hash" = "sha512-p8ajikSuOTjH2tkkOOSYVxYcUqeK+FRzkqbuR6ypLgpwoq25TxfdKUoGMigAdxZ2Tm8gQntNtDyJvkBWbCpVQA==";
+        };
+        _ZN8yLzy7 = {
+            "id" = "ZN8yLzy7";
+            "file" = "thematic-fabric-1.21.1-1.8.0.jar";
+            "hash" = "sha512-/sx/PKtvPB0H2P7Kc5xrg0LOusLtrRSbF4kGrWWTeKB8vtiTeNag+WEC+puvd7d9Sy4MniWVMmB8P1Tz6Cm8tA==";
+        };
+        _6AOZcy13 = {
+            "id" = "6AOZcy13";
+            "file" = "thematic-neoforge-1.21.1-1.8.0.jar";
+            "hash" = "sha512-2R3eqG6t8SWs068i1dEoWCQHGYxetuAnwMS38zSUCqvCw35MGeV2IArluJd/WIjzIXCUeGW47L1h12W4+9+dzQ==";
+        };
     in {
         "5EfO5Vv6" = _5EfO5Vv6;
         "o859vzlR" = _o859vzlR;
@@ -164,14 +184,18 @@ let
         "IxogD51z" = _IxogD51z;
         "CGTbJMfu" = _CGTbJMfu;
         "I4VsEOvU" = _I4VsEOvU;
-        "fabric-1.20.1" = _vGZ6xlVQ;
-        "fabric-1.20" = _vGZ6xlVQ;
-        "fabric-1.21" = _CGTbJMfu;
-        "fabric-1.21.1" = _CGTbJMfu;
-        "forge-1.20" = _IxogD51z;
-        "forge-1.20.1" = _IxogD51z;
-        "neoforge-1.21" = _I4VsEOvU;
-        "neoforge-1.21.1" = _I4VsEOvU;
+        "ZBeYJZVI" = _ZBeYJZVI;
+        "JWeKTZO0" = _JWeKTZO0;
+        "ZN8yLzy7" = _ZN8yLzy7;
+        "6AOZcy13" = _6AOZcy13;
+        "fabric-1.20.1" = _ZBeYJZVI;
+        "fabric-1.20" = _ZBeYJZVI;
+        "fabric-1.21" = _ZN8yLzy7;
+        "fabric-1.21.1" = _ZN8yLzy7;
+        "forge-1.20" = _JWeKTZO0;
+        "forge-1.20.1" = _JWeKTZO0;
+        "neoforge-1.21" = _6AOZcy13;
+        "neoforge-1.21.1" = _6AOZcy13;
         "pkg-1.5.4" = _5EfO5Vv6;
         "pkg-1.5.5" = _o859vzlR;
         "pkg-1.5.7" = _gF2AlGoM;
@@ -199,7 +223,11 @@ let
         "pkg-1.7.2+1.20.1-forge" = _IxogD51z;
         "pkg-1.7.2+1.21.1-fabric" = _CGTbJMfu;
         "pkg-1.7.2+1.21.1-neoforge" = _I4VsEOvU;
-        "default" = _I4VsEOvU;
+        "pkg-1.8.0+1.20.1-fabric" = _ZBeYJZVI;
+        "pkg-1.8.0+1.20.1-forge" = _JWeKTZO0;
+        "pkg-1.8.0+1.21.1-fabric" = _ZN8yLzy7;
+        "pkg-1.8.0+1.21.1-neoforge" = _6AOZcy13;
+        "default" = _6AOZcy13;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "thematic-api";

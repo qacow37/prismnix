@@ -256,6 +256,16 @@ let
             "file" = "daynap-neoforge-26.4-1.1.1.jar";
             "hash" = "sha512-Q839r+Gx1eUj53qveatJ5cZBmorqtTFRgcrYPf/yBFUd6fwjGwYMJqOY1k41U/RnF1Hhm0lA9F1i0fzLiZK7JA==";
         };
+        _uAlRVB6P = {
+            "id" = "uAlRVB6P";
+            "file" = "daynap-fabric-26.4.1-1.1.1.jar";
+            "hash" = "sha512-aDJ3OLMGDQezVdzkSZlihrMfhPZ+REr58si6qxbKi2/HM7wBoszuSRzrpCj3n3VA+G9Bm32uaznajiVGwy4eKg==";
+        };
+        _i9CCy8o5 = {
+            "id" = "i9CCy8o5";
+            "file" = "daynap-neoforge-26.4.1-1.1.1.jar";
+            "hash" = "sha512-TLjp0kz6OsdfvF2oIM06uI2oCDdb8I1brkO1X2SqZwsS81ZihtC3A8upryZ8aux04x6FRH2z8MgGVA4M6MUBWA==";
+        };
     in {
         "UmKXweNE" = _UmKXweNE;
         "x6jo5SY9" = _x6jo5SY9;
@@ -308,6 +318,8 @@ let
         "GDewgw9h" = _GDewgw9h;
         "I4WQQVOF" = _I4WQQVOF;
         "67xdURbF" = _67xdURbF;
+        "uAlRVB6P" = _uAlRVB6P;
+        "i9CCy8o5" = _i9CCy8o5;
         "neoforge-1.21.11" = _Z0MJLlCk;
         "neoforge-1.21.1" = _Q3x2OxN6;
         "neoforge-26.1" = _jczVeYbh;
@@ -316,6 +328,7 @@ let
         "neoforge-26.2" = _IhX4ewPW;
         "neoforge-26.3" = _GDewgw9h;
         "neoforge-26.4" = _67xdURbF;
+        "neoforge-26.4.1" = _i9CCy8o5;
         "forge-1.20.1" = _ZZytqkz2;
         "forge-1.19.2" = _387C7ThZ;
         "forge-1.21.1" = _i5gnVnBF;
@@ -330,10 +343,11 @@ let
         "fabric-26.3" = _AupwDp5N;
         "fabric-1.19.2" = _uHfboa27;
         "fabric-26.4" = _I4WQQVOF;
+        "fabric-26.4.1" = _uAlRVB6P;
         "pkg-1.0.0" = _FGpjJQZd;
         "pkg-1.1.0" = _7pK19Aym;
-        "pkg-1.1.1" = _67xdURbF;
-        "default" = _67xdURbF;
+        "pkg-1.1.1" = _i9CCy8o5;
+        "default" = _i9CCy8o5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "daynap";

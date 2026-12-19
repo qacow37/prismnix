@@ -461,6 +461,11 @@ let
             "file" = "villagespawnpoint-26.4.0-6.1.jar";
             "hash" = "sha512-XLMBfipHoRhwpU4i6dTDxk1GZfqd+46nSxyJNUY2vB/iGAU/N0bdZDN9W3v0vqdOFAIEbw5aK9nxmfUqCCJzBQ==";
         };
+        _CUn73LfX = {
+            "id" = "CUn73LfX";
+            "file" = "villagespawnpoint-26.4.1-6.1.jar";
+            "hash" = "sha512-LOBF6jjzK5gPp1SDTQUjjhoF0tlPBmqCNn2WrwN+ngwI0xfAeiSm5gR3MF0CSFg1j4aod/GqLYzGXk+0ySNtNw==";
+        };
     in {
         "WHzZSLKD" = _WHzZSLKD;
         "8QEXEhTX" = _8QEXEhTX;
@@ -554,6 +559,7 @@ let
         "JXsOoHkw" = _JXsOoHkw;
         "qN0iRYt3" = _qN0iRYt3;
         "Tgx7w2Qi" = _Tgx7w2Qi;
+        "CUn73LfX" = _CUn73LfX;
         "fabric-1.16.5" = _HVDv199h;
         "fabric-1.18.2" = _dpemVPW1;
         "fabric-1.19.2" = _aJ2VCyjt;
@@ -584,6 +590,7 @@ let
         "fabric-26.2" = _3LOoYK3m;
         "fabric-26.3" = _qN0iRYt3;
         "fabric-26.4" = _Tgx7w2Qi;
+        "fabric-26.4.1" = _CUn73LfX;
         "forge-1.16.5" = _diXdQb8P;
         "forge-1.18.2" = _dpemVPW1;
         "forge-1.19.2" = _aJ2VCyjt;
@@ -612,6 +619,7 @@ let
         "forge-26.2" = _3LOoYK3m;
         "forge-26.3" = _qN0iRYt3;
         "forge-26.4" = _Tgx7w2Qi;
+        "forge-26.4.1" = _CUn73LfX;
         "quilt-1.18.2" = _dpemVPW1;
         "quilt-1.19.2" = _aJ2VCyjt;
         "quilt-1.19.3" = _LYLsMVCc;
@@ -641,6 +649,7 @@ let
         "quilt-26.2" = _3LOoYK3m;
         "quilt-26.3" = _qN0iRYt3;
         "quilt-26.4" = _Tgx7w2Qi;
+        "quilt-26.4.1" = _CUn73LfX;
         "neoforge-1.20.2" = _UE9lBWoG;
         "neoforge-1.20.1" = _kDb477uz;
         "neoforge-1.20.3" = _QTJDhTKc;
@@ -665,6 +674,7 @@ let
         "neoforge-26.2" = _3LOoYK3m;
         "neoforge-26.3" = _qN0iRYt3;
         "neoforge-26.4" = _Tgx7w2Qi;
+        "neoforge-26.4.1" = _CUn73LfX;
         "pkg-1.16.5-2.5-fabric" = _WHzZSLKD;
         "pkg-1.18.2-2.5-fabric" = _8QEXEhTX;
         "pkg-1.19.2-2.5-fabric" = _N0LXLVGI;
@@ -757,7 +767,8 @@ let
         "pkg-26.1.2-6.1-fabric+forge+neo" = _JXsOoHkw;
         "pkg-26.3.0-6.1-fabric+forge+neo" = _qN0iRYt3;
         "pkg-26.4.0-6.1-fabric+forge+neo" = _Tgx7w2Qi;
-        "default" = _Tgx7w2Qi;
+        "pkg-26.4.1-6.1-fabric+forge+neo" = _CUn73LfX;
+        "default" = _CUn73LfX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "village-spawn-point";

@@ -306,6 +306,16 @@ let
             "file" = "betteranimationscollection-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-8ZYBk8Jx9oEH+HUznYVKC443mT140kcJbF9JXFYjhpAuMytYrpEdP0li2S3E15Vn6q6DtaMKi5tlvKKeHj8k6g==";
         };
+        _5a8vUtaf = {
+            "id" = "5a8vUtaf";
+            "file" = "betteranimationscollection-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-Z8+Azso4Z392azzMUIs8DyuTIttosbFCHnDOleGTJirl9WnrZHzmbv1JzqsgrO5n8kPq6Cw7X5ypMI1xQnP3Pg==";
+        };
+        _zziZmdn1 = {
+            "id" = "zziZmdn1";
+            "file" = "betteranimationscollection-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-sSh5y/U24cA5O1LitakcXZ5aM9OKk2wBJUGfAz4As6LjDMnI3i52NJCbrRkd5wxzJwFaPwk+GMZgjCxF7Wabwg==";
+        };
     in {
         "eD22DTTC" = _eD22DTTC;
         "LCZWEmKu" = _LCZWEmKu;
@@ -368,6 +378,8 @@ let
         "DzpmIn6r" = _DzpmIn6r;
         "E801ZfV3" = _E801ZfV3;
         "8lTxJ3mR" = _8lTxJ3mR;
+        "5a8vUtaf" = _5a8vUtaf;
+        "zziZmdn1" = _zziZmdn1;
         "forge-1.19.2" = _Hf33v5Jd;
         "forge-1.19.3" = _4C4VggVc;
         "forge-1.19.4" = _cxuYKRSc;
@@ -398,6 +410,7 @@ let
         "fabric-26.1.2" = _OP9prFVJ;
         "fabric-26.2" = _8j8HCP0X;
         "fabric-26.3" = _E801ZfV3;
+        "fabric-26.4" = _zziZmdn1;
         "neoforge-1.20.4" = _WzdlD1lh;
         "neoforge-1.21" = _TkBeLVd3;
         "neoforge-1.21.1" = _3sJ71XQz;
@@ -415,6 +428,7 @@ let
         "neoforge-26.1.2" = _uaOB5SeH;
         "neoforge-26.2" = _DzpmIn6r;
         "neoforge-26.3" = _8lTxJ3mR;
+        "neoforge-26.4" = _5a8vUtaf;
         "pkg-v4.0.0-1.19.2-Forge" = _eD22DTTC;
         "pkg-v4.0.0-1.19.2-Fabric" = _LCZWEmKu;
         "pkg-v4.0.1-1.19.2-Forge" = _xwaxrw7s;
@@ -469,7 +483,8 @@ let
         "pkg-26.1.0" = _OP9prFVJ;
         "pkg-26.2.0" = _DzpmIn6r;
         "pkg-26.3.0" = _8lTxJ3mR;
-        "default" = _8lTxJ3mR;
+        "pkg-26.4.0" = _zziZmdn1;
+        "default" = _zziZmdn1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-animations-collection";

@@ -1701,6 +1701,31 @@ let
             "file" = "EclipticSeasons-26.1.2-neoforge-0.15.6.1.jar";
             "hash" = "sha512-JUutwO8IS7IIiaF83IiC8o6WLzEayjCCgj+NzHPYMT6D8k0EdPTiQcKtlheQrG9xfglVUuY7yc7s+QqA4hyQTA==";
         };
+        _YFkzvC50 = {
+            "id" = "YFkzvC50";
+            "file" = "EclipticSeasons-1.21.1-neoforge-0.15.6.2.jar";
+            "hash" = "sha512-viMWtN8EjRjEZ3aR4VcHvJK62ljBowVHelcaj8fdrejzr9mYiO+rWnkW0qpr9q7YmKF9rHyEP/mGeO+aEpgUeg==";
+        };
+        _WI4JAIRH = {
+            "id" = "WI4JAIRH";
+            "file" = "EclipticSeasons-26.3-neoforge-0.15.6.2.jar";
+            "hash" = "sha512-D3/6VXPMfYQiaCBg1xQcxrTPRXfsywQaLosa8iAULaa+8+hSOI2bYcjDcIWZtxquYaKHmBhGeINWtEeE3LEdeQ==";
+        };
+        _11wqL7Uq = {
+            "id" = "11wqL7Uq";
+            "file" = "EclipticSeasons-26.1.2-neoforge-0.15.6.2.jar";
+            "hash" = "sha512-EarjtYHB3o3Ym3rXLhp6ZEYzuEwWIVUg8acRGPipvdk6Z3XnwU7vHYw03SSDZM3c28nhONmSd/1s2d/mJYm8kg==";
+        };
+        _fLePAtnk = {
+            "id" = "fLePAtnk";
+            "file" = "EclipticSeasons-26.2-neoforge-0.15.6.2.jar";
+            "hash" = "sha512-vxzyeKIl2KIv4CaUEIjZSy1cKvJHOqmoDIcDoSA3og80YhXJnV3mX05R0dK6dhsYd2TIde2/gxbBA44mVU+yAg==";
+        };
+        _TfrLk7Hn = {
+            "id" = "TfrLk7Hn";
+            "file" = "Ecliptic-Seasons-1.20.1-forge-0.15.6.2-all.jar";
+            "hash" = "sha512-zF2H1VMSvSm3/xuIuJvDlmFz9RZUAwFleck/28miDXcShlA+c3GObl4PYDouFlqyssPKi/mIbS5UGyDTX4PoNw==";
+        };
     in {
         "eNDTi1Uc" = _eNDTi1Uc;
         "68Dkgrmp" = _68Dkgrmp;
@@ -2042,13 +2067,18 @@ let
         "7bKfmSg1" = _7bKfmSg1;
         "qBrjIWN1" = _qBrjIWN1;
         "5DLqFdmP" = _5DLqFdmP;
+        "YFkzvC50" = _YFkzvC50;
+        "WI4JAIRH" = _WI4JAIRH;
+        "11wqL7Uq" = _11wqL7Uq;
+        "fLePAtnk" = _fLePAtnk;
+        "TfrLk7Hn" = _TfrLk7Hn;
         "neoforge-26.1" = _M60AKc2f;
-        "neoforge-1.21.1" = _JRqz1ooR;
+        "neoforge-1.21.1" = _YFkzvC50;
         "neoforge-26.1.1" = _8yGqVA39;
-        "neoforge-26.1.2" = _5DLqFdmP;
-        "neoforge-26.2" = _qBrjIWN1;
-        "neoforge-26.3" = _7bKfmSg1;
-        "forge-1.20.1" = _UT0g5jJj;
+        "neoforge-26.1.2" = _11wqL7Uq;
+        "neoforge-26.2" = _fLePAtnk;
+        "neoforge-26.3" = _WI4JAIRH;
+        "forge-1.20.1" = _TfrLk7Hn;
         "pkg-0.12.99-alpha-2" = _eNDTi1Uc;
         "pkg-0.12.18.7" = _G4OHOTAz;
         "pkg-0.13.0-beta-1" = _WUqdB61p;
@@ -2195,7 +2225,8 @@ let
         "pkg-0.15.6" = _i7LAJqYh;
         "pkg-0.15.6.0.1" = _JRqz1ooR;
         "pkg-0.15.6.1" = _5DLqFdmP;
-        "default" = _5DLqFdmP;
+        "pkg-0.15.6.2" = _TfrLk7Hn;
+        "default" = _TfrLk7Hn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ecliptic-seasons";

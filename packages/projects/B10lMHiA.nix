@@ -321,6 +321,11 @@ let
             "file" = "mooshroomtweaks-26.4.0-3.7.jar";
             "hash" = "sha512-e19FOh/O9tJC8j1263aK4VIoXb3l8o0Xs3lMO9lySgD9FscINjP7Y9QKWz0Xo0HmTdXST2DkzNdpRkyZD7tkrA==";
         };
+        _3UI0RJkR = {
+            "id" = "3UI0RJkR";
+            "file" = "mooshroomtweaks-26.4.1-3.7.jar";
+            "hash" = "sha512-BKOQTPIxCnc5W0CYYyQ0ahoRkDqP8Tjs9lj2ITEKHbxa6x42W+shRb6fwhRLZEqvXfQQwHpWWqzbA3J5P8mSlw==";
+        };
     in {
         "SShz2eVo" = _SShz2eVo;
         "OdPIM8JJ" = _OdPIM8JJ;
@@ -386,6 +391,7 @@ let
         "jotH2thj" = _jotH2thj;
         "19cygywl" = _19cygywl;
         "Qah6liyC" = _Qah6liyC;
+        "3UI0RJkR" = _3UI0RJkR;
         "fabric-1.16.5" = _v6idF0rQ;
         "fabric-1.18.2" = _LbEMCG83;
         "fabric-1.19.2" = _k4pokyHv;
@@ -416,6 +422,7 @@ let
         "fabric-26.2" = _k6nUoG2N;
         "fabric-26.3" = _jotH2thj;
         "fabric-26.4" = _Qah6liyC;
+        "fabric-26.4.1" = _3UI0RJkR;
         "forge-1.16.5" = _U1LEaVig;
         "forge-1.18.2" = _LbEMCG83;
         "forge-1.19.2" = _k4pokyHv;
@@ -444,6 +451,7 @@ let
         "forge-26.2" = _k6nUoG2N;
         "forge-26.3" = _jotH2thj;
         "forge-26.4" = _Qah6liyC;
+        "forge-26.4.1" = _3UI0RJkR;
         "quilt-1.18.2" = _LbEMCG83;
         "quilt-1.19.2" = _k4pokyHv;
         "quilt-1.19.3" = _r1M9yRM4;
@@ -473,6 +481,7 @@ let
         "quilt-26.2" = _k6nUoG2N;
         "quilt-26.3" = _jotH2thj;
         "quilt-26.4" = _Qah6liyC;
+        "quilt-26.4.1" = _3UI0RJkR;
         "neoforge-1.20.2" = _BseMK7yZ;
         "neoforge-1.20.1" = _jSNwoW5p;
         "neoforge-1.20.3" = _AAcaxQED;
@@ -497,6 +506,7 @@ let
         "neoforge-26.2" = _k6nUoG2N;
         "neoforge-26.3" = _jotH2thj;
         "neoforge-26.4" = _Qah6liyC;
+        "neoforge-26.4.1" = _3UI0RJkR;
         "pkg-1.16.5-2.0-fabric" = _SShz2eVo;
         "pkg-1.18.2-2.0-fabric" = _OdPIM8JJ;
         "pkg-1.19.2-2.1-fabric" = _oX7W4FYE;
@@ -561,7 +571,8 @@ let
         "pkg-26.3.0-3.7-fabric+forge+neo" = _jotH2thj;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _19cygywl;
         "pkg-26.4.0-3.7-fabric+forge+neo" = _Qah6liyC;
-        "default" = _Qah6liyC;
+        "pkg-26.4.1-3.7-fabric+forge+neo" = _3UI0RJkR;
+        "default" = _3UI0RJkR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mooshroom-tweaks";

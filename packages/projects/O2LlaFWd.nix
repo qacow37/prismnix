@@ -241,6 +241,11 @@ let
             "file" = "Hudifyy.jar";
             "hash" = "sha512-GMgId//ZaCw3Dg8kxPzbggPhHMh9IKQ1zpFBm3sElEeXADkvdL72mXVgIFG2/mS0a93kULdx+qINnhw12h0VOA==";
         };
+        _maSob9ng = {
+            "id" = "maSob9ng";
+            "file" = "Hudifyy.jar";
+            "hash" = "sha512-PJfy+vwlkvoP4DEPjgsLeFgwrXS9TC5Exsn0JiLnO96Y07rJZnqQENpNov3DyXppqNrwmi3gU1BRS9S8Vq1mgA==";
+        };
     in {
         "ljsM5ckO" = _ljsM5ckO;
         "8RcvE3qL" = _8RcvE3qL;
@@ -290,6 +295,7 @@ let
         "lf104Str" = _lf104Str;
         "1DF5u82i" = _1DF5u82i;
         "LtiXOWnI" = _LtiXOWnI;
+        "maSob9ng" = _maSob9ng;
         "fabric-1.21.11" = _AnKfm9e3;
         "fabric-26.2" = _R6KPchKV;
         "fabric-26.3" = _SVpCWlQc;
@@ -333,11 +339,12 @@ let
         "fabric-1.15" = _lf104Str;
         "fabric-1.15.1" = _1DF5u82i;
         "fabric-1.15.2" = _LtiXOWnI;
+        "fabric-26.4" = _maSob9ng;
         "pkg-1.0.0" = _ljsM5ckO;
         "pkg-1.2.0" = _8RcvE3qL;
         "pkg-1.3.0" = _dDaghn7G;
-        "pkg-1.4.0" = _LtiXOWnI;
-        "default" = _LtiXOWnI;
+        "pkg-1.4.0" = _maSob9ng;
+        "default" = _maSob9ng;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hudifyy";

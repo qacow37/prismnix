@@ -576,6 +576,11 @@ let
             "file" = "doubledoors-26.4.0-7.5.jar";
             "hash" = "sha512-xhMPdBLxqBE4V9Rx9319mNdXAqLsD5E7rHreKloIjLkDbKwuVemaPusjb3P/BfyroAF8na3BnURkhxv4gjc3eQ==";
         };
+        _kmdFAiTT = {
+            "id" = "kmdFAiTT";
+            "file" = "doubledoors-26.4.1-7.5.jar";
+            "hash" = "sha512-EpPZv5We0/EApp/ckMbkjCN/wZnBggf2GhniowIoTrGLgF6PQTE1THCJynGf8NJ4aqXIPQq4kcxWcfhIXosIog==";
+        };
     in {
         "uMtSqq25" = _uMtSqq25;
         "1cCIpEN2" = _1cCIpEN2;
@@ -692,6 +697,7 @@ let
         "KicqUZ57" = _KicqUZ57;
         "UZ7rDjP8" = _UZ7rDjP8;
         "O14t404P" = _O14t404P;
+        "kmdFAiTT" = _kmdFAiTT;
         "fabric-1.16.5" = _Kz8m9noN;
         "fabric-1.18.2" = _gD1pxTeg;
         "fabric-1.19.2" = _IX1EaUNx;
@@ -722,6 +728,7 @@ let
         "fabric-26.2" = _SNHMzqfS;
         "fabric-26.3" = _KicqUZ57;
         "fabric-26.4" = _O14t404P;
+        "fabric-26.4.1" = _kmdFAiTT;
         "forge-1.16.5" = _RBmJ0sL5;
         "forge-1.18.2" = _gD1pxTeg;
         "forge-1.19.2" = _IX1EaUNx;
@@ -750,6 +757,7 @@ let
         "forge-26.2" = _SNHMzqfS;
         "forge-26.3" = _KicqUZ57;
         "forge-26.4" = _O14t404P;
+        "forge-26.4.1" = _kmdFAiTT;
         "quilt-1.18.2" = _gD1pxTeg;
         "quilt-1.19.2" = _IX1EaUNx;
         "quilt-1.19.3" = _5GzifXEr;
@@ -779,6 +787,7 @@ let
         "quilt-26.2" = _SNHMzqfS;
         "quilt-26.3" = _KicqUZ57;
         "quilt-26.4" = _O14t404P;
+        "quilt-26.4.1" = _kmdFAiTT;
         "neoforge-1.20.2" = _sI6nU1bI;
         "neoforge-1.20.1" = _C5MJRKmD;
         "neoforge-1.20.3" = _cOJlU2VV;
@@ -803,6 +812,7 @@ let
         "neoforge-26.2" = _SNHMzqfS;
         "neoforge-26.3" = _KicqUZ57;
         "neoforge-26.4" = _O14t404P;
+        "neoforge-26.4.1" = _kmdFAiTT;
         "pkg-1.16.5-3.6-fabric" = _uMtSqq25;
         "pkg-1.18.2-3.6-fabric" = _1cCIpEN2;
         "pkg-1.19.2-3.7-fabric" = _ZMeDH05m;
@@ -918,7 +928,8 @@ let
         "pkg-26.3.0-7.5-fabric+forge+neo" = _KicqUZ57;
         "pkg-26.1.2-7.5-fabric+forge+neo" = _UZ7rDjP8;
         "pkg-26.4.0-7.5-fabric+forge+neo" = _O14t404P;
-        "default" = _O14t404P;
+        "pkg-26.4.1-7.5-fabric+forge+neo" = _kmdFAiTT;
+        "default" = _kmdFAiTT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "double-doors";

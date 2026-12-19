@@ -1206,6 +1206,16 @@ let
             "file" = "commandkeys-neoforge-3.105.0-beta.3+26.4.jar";
             "hash" = "sha512-F3/soVV8RwcOjg827amkNF1bx4dZtcFrrpSGPj56Rg56JUco23o+Dk2r7geCx5hRjQFhH1x1Bd0Ia81TKFOTMg==";
         };
+        _Zg7T2K7z = {
+            "id" = "Zg7T2K7z";
+            "file" = "commandkeys-fabric-3.106.0+26.4.1.jar";
+            "hash" = "sha512-mwM5fBdrhw+n03ndaiTQ5F0qtm+Ncao1gf+U0/Lz9Yp8e7q2Xs4vefEuqk1Nzl87cf05CnzWSvtca6O8BNmj6A==";
+        };
+        _Hxr9PilQ = {
+            "id" = "Hxr9PilQ";
+            "file" = "commandkeys-neoforge-3.106.0+26.4.1.jar";
+            "hash" = "sha512-Rz9cPjQlH5sSw/JEkGUAFoL1oOs4Hz3KlRtyrOXx4MwjQ0/T+sTwjNze7zx4Mf0dSzneOixQHVPjpcBSorsklg==";
+        };
     in {
         "ZP8TffDN" = _ZP8TffDN;
         "jcAyUJzB" = _jcAyUJzB;
@@ -1448,6 +1458,8 @@ let
         "TMB3Hf2Z" = _TMB3Hf2Z;
         "KdF2fWq2" = _KdF2fWq2;
         "bs95csG3" = _bs95csG3;
+        "Zg7T2K7z" = _Zg7T2K7z;
+        "Hxr9PilQ" = _Hxr9PilQ;
         "fabric-1.19.3" = _ZP8TffDN;
         "fabric-1.19.4" = _jcAyUJzB;
         "fabric-1.20" = _Stbv4d97;
@@ -1484,7 +1496,8 @@ let
         "fabric-26.3-rc-3" = _avXFKdmr;
         "fabric-26.3" = _97cz67i3;
         "fabric-26.4-rc-1" = _TMB3Hf2Z;
-        "fabric-26.4" = _KdF2fWq2;
+        "fabric-26.4" = _Zg7T2K7z;
+        "fabric-26.4.1" = _Zg7T2K7z;
         "quilt-1.20" = _XtEGQ7pY;
         "quilt-1.20.1" = _XtEGQ7pY;
         "quilt-1.20.2" = _hzJeIlSk;
@@ -1521,7 +1534,8 @@ let
         "neoforge-26.1.2" = _88cpRMRE;
         "neoforge-26.2" = _G717UTbz;
         "neoforge-26.3" = _AAJH1xtb;
-        "neoforge-26.4" = _bs95csG3;
+        "neoforge-26.4" = _Hxr9PilQ;
+        "neoforge-26.4.1" = _Hxr9PilQ;
         "pkg-1.0.1+mc1.19.3" = _ZP8TffDN;
         "pkg-1.0.1+mc1.19.4" = _jcAyUJzB;
         "pkg-1.1.0-beta.01" = _EYFLcITi;
@@ -1627,7 +1641,8 @@ let
         "pkg-3.105.0-beta.1+26.4-rc-1" = _Iy4HEVqu;
         "pkg-3.105.0-beta.2+26.4-rc-1" = _TMB3Hf2Z;
         "pkg-3.105.0-beta.3+26.4" = _bs95csG3;
-        "default" = _bs95csG3;
+        "pkg-3.106.0+26.4.1" = _Hxr9PilQ;
+        "default" = _Hxr9PilQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "commandkeys";

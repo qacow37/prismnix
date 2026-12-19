@@ -41,6 +41,11 @@ let
             "file" = "better-dappled-forest-1.0.jar";
             "hash" = "sha512-hBHr3IGzG/wq6UEj85UXBQ4rZS7F3R2NY3lUBtv2qunMfIFT+UllYDmQqV1a0nmdGMfT8+HTDAcjqhkd8bCM0A==";
         };
+        _jbba2u5t = {
+            "id" = "jbba2u5t";
+            "file" = "better-dappled-forest-1.0.jar";
+            "hash" = "sha512-6es5NqS+3UToXt/2Ix/B+ZE1zQO9WPGnXGVqoK6Cni170l6fXvCf34fEleGK/tiyF/eTKeYL+/g99BVTRUJ34Q==";
+        };
     in {
         "Nj6Elxr5" = _Nj6Elxr5;
         "8kRrOUMB" = _8kRrOUMB;
@@ -50,6 +55,7 @@ let
         "4ND9yO2w" = _4ND9yO2w;
         "oUTkP7qH" = _oUTkP7qH;
         "TDaocdvd" = _TDaocdvd;
+        "jbba2u5t" = _jbba2u5t;
         "datapack-26.3-snapshot-1" = _Nj6Elxr5;
         "datapack-26.3-snapshot-2" = _Nj6Elxr5;
         "datapack-26.3-snapshot-3" = _Nj6Elxr5;
@@ -75,8 +81,9 @@ let
         "fabric-26.3-pre-3" = _a8nxbNfU;
         "fabric-26.3-rc-1" = _a8nxbNfU;
         "fabric-26.3-rc-2" = _a8nxbNfU;
-        "fabric-26.3" = _TDaocdvd;
-        "fabric-26.4" = _TDaocdvd;
+        "fabric-26.3" = _jbba2u5t;
+        "fabric-26.4" = _jbba2u5t;
+        "fabric-26.4.1" = _jbba2u5t;
         "forge-26.3-snapshot-7" = _a8nxbNfU;
         "forge-26.3-snapshot-8" = _a8nxbNfU;
         "forge-26.3-snapshot-9" = _a8nxbNfU;
@@ -92,8 +99,9 @@ let
         "forge-26.3-pre-3" = _a8nxbNfU;
         "forge-26.3-rc-1" = _a8nxbNfU;
         "forge-26.3-rc-2" = _a8nxbNfU;
-        "forge-26.3" = _TDaocdvd;
-        "forge-26.4" = _TDaocdvd;
+        "forge-26.3" = _jbba2u5t;
+        "forge-26.4" = _jbba2u5t;
+        "forge-26.4.1" = _jbba2u5t;
         "neoforge-26.3-snapshot-7" = _a8nxbNfU;
         "neoforge-26.3-snapshot-8" = _a8nxbNfU;
         "neoforge-26.3-snapshot-9" = _a8nxbNfU;
@@ -109,8 +117,9 @@ let
         "neoforge-26.3-pre-3" = _a8nxbNfU;
         "neoforge-26.3-rc-1" = _a8nxbNfU;
         "neoforge-26.3-rc-2" = _a8nxbNfU;
-        "neoforge-26.3" = _TDaocdvd;
-        "neoforge-26.4" = _TDaocdvd;
+        "neoforge-26.3" = _jbba2u5t;
+        "neoforge-26.4" = _jbba2u5t;
+        "neoforge-26.4.1" = _jbba2u5t;
         "quilt-26.3-snapshot-7" = _a8nxbNfU;
         "quilt-26.3-snapshot-8" = _a8nxbNfU;
         "quilt-26.3-snapshot-9" = _a8nxbNfU;
@@ -126,11 +135,12 @@ let
         "quilt-26.3-pre-3" = _a8nxbNfU;
         "quilt-26.3-rc-1" = _a8nxbNfU;
         "quilt-26.3-rc-2" = _a8nxbNfU;
-        "quilt-26.3" = _TDaocdvd;
-        "quilt-26.4" = _TDaocdvd;
+        "quilt-26.3" = _jbba2u5t;
+        "quilt-26.4" = _jbba2u5t;
+        "quilt-26.4.1" = _jbba2u5t;
         "pkg-1.0" = _4ND9yO2w;
-        "pkg-1.0+mod" = _TDaocdvd;
-        "default" = _TDaocdvd;
+        "pkg-1.0+mod" = _jbba2u5t;
+        "default" = _jbba2u5t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-dappled-forest";

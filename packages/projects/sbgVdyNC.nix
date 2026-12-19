@@ -61,6 +61,11 @@ let
             "file" = "rewardclaim-2.6.0.jar";
             "hash" = "sha512-kp1OsUp4lekdfiC9ERM9udFSW8JdiDcaHkC67tLPAbz4GpYeIvy3W6yA8gaSU5M07q24hFmb/gArXpvVcnaCug==";
         };
+        _Hq6I2KDJ = {
+            "id" = "Hq6I2KDJ";
+            "file" = "rewardclaim-2.7.0.jar";
+            "hash" = "sha512-C2aKeLsyZIjG357etORvzeTPXikW3nhOQN00E8G7+3rlEXzaPd4INUHroi9gk5Zo32eyh/ClCgkFVMB8q425WA==";
+        };
     in {
         "UXnMtYTj" = _UXnMtYTj;
         "jpYofKmf" = _jpYofKmf;
@@ -74,6 +79,7 @@ let
         "892qTcZg" = _892qTcZg;
         "HsebVYKj" = _HsebVYKj;
         "w2hmrhFv" = _w2hmrhFv;
+        "Hq6I2KDJ" = _Hq6I2KDJ;
         "forge-1.8.9" = _3AYgtAoe;
         "fabric-1.21.5" = _jFOBDAj0;
         "fabric-1.21.6" = _MpedbzKm;
@@ -87,6 +93,8 @@ let
         "fabric-26.1.2" = _892qTcZg;
         "fabric-26.2" = _HsebVYKj;
         "fabric-26.3" = _w2hmrhFv;
+        "fabric-26.4.1" = _Hq6I2KDJ;
+        "fabric-26.4" = _Hq6I2KDJ;
         "pkg-1.0.5" = _UXnMtYTj;
         "pkg-1.0.6" = _jpYofKmf;
         "pkg-1.0.7" = _3AYgtAoe;
@@ -99,7 +107,8 @@ let
         "pkg-2.4.0" = _892qTcZg;
         "pkg-2.5.0" = _HsebVYKj;
         "pkg-2.6.0" = _w2hmrhFv;
-        "default" = _w2hmrhFv;
+        "pkg-2.7.0" = _Hq6I2KDJ;
+        "default" = _Hq6I2KDJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reward-claim";

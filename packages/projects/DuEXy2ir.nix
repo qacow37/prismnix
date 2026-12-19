@@ -66,6 +66,11 @@ let
             "file" = "better-with-aether-1.1.1.jar";
             "hash" = "sha512-AkZ/KZ5ldsmRGmYU4HRRcbNT8PjOJT+3HoMsENqJIZkmXB6z6pnfxhY8KAogECwZIg9OD4R8+JBK9oiL6w3D2A==";
         };
+        _XuoAdia1 = {
+            "id" = "XuoAdia1";
+            "file" = "better-with-aether-1.1.2.jar";
+            "hash" = "sha512-lCqVjJNp5hMUry381MWBn9dx+7aQOoAZIby+xZKeSkWLQZxAUG/mKMBWs8mSgWtPu5Mx1dYfJygDjThhYOnNuA==";
+        };
     in {
         "9UE9Lmn2" = _9UE9Lmn2;
         "T340Jipb" = _T340Jipb;
@@ -80,7 +85,8 @@ let
         "PUkK5bYh" = _PUkK5bYh;
         "HqjqIwlQ" = _HqjqIwlQ;
         "ivC0qJwg" = _ivC0qJwg;
-        "bta-babric-b1.7.3" = _ivC0qJwg;
+        "XuoAdia1" = _XuoAdia1;
+        "bta-babric-b1.7.3" = _XuoAdia1;
         "pkg-0.9.0+7.3_04" = _9UE9Lmn2;
         "pkg-0.10.0+7.3_04" = _T340Jipb;
         "pkg-0.11.0+7.3_04" = _lNJ0HUvf;
@@ -94,7 +100,8 @@ let
         "pkg-1.0.3+7.3_04" = _PUkK5bYh;
         "pkg-1.1.0+8.0.1" = _HqjqIwlQ;
         "pkg-1.1.1+8.0.1" = _ivC0qJwg;
-        "default" = _ivC0qJwg;
+        "pkg-1.1.2+8.0.1" = _XuoAdia1;
+        "default" = _XuoAdia1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-with-aether-bta";

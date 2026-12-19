@@ -46,6 +46,11 @@ let
             "file" = "Withered Hearts-2.1.0-universal.jar";
             "hash" = "sha512-ljuJQ/+6j2JJtDj7KnLHgGOPdBmwzlr1YAvZySn2zLJKGPiJWvPh6SSoTuo7oKt7RbEMjMmcLS70PvFEreTBSw==";
         };
+        _kXxY4hIj = {
+            "id" = "kXxY4hIj";
+            "file" = "Withered Hearts-2.2.0-universal.jar";
+            "hash" = "sha512-oR7IiP1xFKTSu3vSbxoejvJ34SyYSOSSTkduEM5pHkXRzIBT0BUK3/roWb3R2olZHM0YDnG49ZLrj7PeSJ5mNg==";
+        };
     in {
         "XbjcGEDA" = _XbjcGEDA;
         "rYNnLqfv" = _rYNnLqfv;
@@ -56,6 +61,7 @@ let
         "PaKBTHFc" = _PaKBTHFc;
         "cSPIz20Y" = _cSPIz20Y;
         "MaZkcTUY" = _MaZkcTUY;
+        "kXxY4hIj" = _kXxY4hIj;
         "fabric-1.21" = _XbjcGEDA;
         "fabric-1.21.1" = _XbjcGEDA;
         "fabric-1.21.2" = _bzkQ6dGj;
@@ -72,10 +78,14 @@ let
         "fabric-26.1.1" = _cSPIz20Y;
         "fabric-26.1.2" = _cSPIz20Y;
         "fabric-26.2" = _MaZkcTUY;
+        "fabric-26.4.1" = _kXxY4hIj;
+        "fabric-26.4" = _kXxY4hIj;
         "neoforge-26.1" = _cSPIz20Y;
         "neoforge-26.1.1" = _cSPIz20Y;
         "neoforge-26.1.2" = _cSPIz20Y;
         "neoforge-26.2" = _MaZkcTUY;
+        "neoforge-26.4.1" = _kXxY4hIj;
+        "neoforge-26.4" = _kXxY4hIj;
         "pkg-0.0.1" = _rYNnLqfv;
         "pkg-0.0.2" = _Ar2cODDV;
         "pkg-0.0.3" = _LuGNV4eP;
@@ -83,7 +93,8 @@ let
         "pkg-1.0.0" = _PaKBTHFc;
         "pkg-2.0.0" = _cSPIz20Y;
         "pkg-2.1.0" = _MaZkcTUY;
-        "default" = _MaZkcTUY;
+        "pkg-2.2.0" = _kXxY4hIj;
+        "default" = _kXxY4hIj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "withered-hearts";

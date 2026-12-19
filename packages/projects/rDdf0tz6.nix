@@ -386,6 +386,11 @@ let
             "file" = "worlds-2.3.8+26.4.jar";
             "hash" = "sha512-LiKiSDMvIMYT8fg4HDhbBg8urLqFnl/0mynZDe2VcLGEdHGPla1M3tkjO+ali7fVr1z8w1BuJQgUOozcE4Auzw==";
         };
+        _xzXDzzZ6 = {
+            "id" = "xzXDzzZ6";
+            "file" = "worlds-2.3.9+26.4.1.jar";
+            "hash" = "sha512-abqahZWHmGYKHqVQX98Wybr9wLEEXVLKXGfUNVrB0LVFfBA/Xu3Iv9V0OKK2U9h6/EqKtuMdZ+65lmph42grUQ==";
+        };
     in {
         "XRgtHUlZ" = _XRgtHUlZ;
         "eO0YNKNJ" = _eO0YNKNJ;
@@ -464,6 +469,7 @@ let
         "DNZ32RnN" = _DNZ32RnN;
         "bVeuiDTS" = _bVeuiDTS;
         "Xtvt1cUI" = _Xtvt1cUI;
+        "xzXDzzZ6" = _xzXDzzZ6;
         "fabric-1.21.8" = _VSRbEanA;
         "fabric-1.21.9-pre4" = _7f1gxtX8;
         "fabric-1.21.9-rc1" = _uRHzR9it;
@@ -498,6 +504,7 @@ let
         "fabric-26.4-rc-1" = _DNZ32RnN;
         "fabric-26.4-rc-2" = _bVeuiDTS;
         "fabric-26.4" = _Xtvt1cUI;
+        "fabric-26.4.1" = _xzXDzzZ6;
         "quilt-1.21.8" = _BZdGNkOW;
         "quilt-1.21.9-rc1" = _uRHzR9it;
         "quilt-1.21.9" = _ELw61ho3;
@@ -531,6 +538,7 @@ let
         "quilt-26.4-rc-1" = _DNZ32RnN;
         "quilt-26.4-rc-2" = _bVeuiDTS;
         "quilt-26.4" = _Xtvt1cUI;
+        "quilt-26.4.1" = _xzXDzzZ6;
         "pkg-1.0.0+1.21.8" = _eO0YNKNJ;
         "pkg-1.0.1+1.21.8" = _IFZe1J2Q;
         "pkg-1.1.0+1.21.8" = _BZdGNkOW;
@@ -606,7 +614,8 @@ let
         "pkg-2.3.6+26.4-rc-1" = _DNZ32RnN;
         "pkg-2.3.7+26.4-rc-2" = _bVeuiDTS;
         "pkg-2.3.8+26.4" = _Xtvt1cUI;
-        "default" = _Xtvt1cUI;
+        "pkg-2.3.9+26.4.1" = _xzXDzzZ6;
+        "default" = _xzXDzzZ6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mc-worlds";

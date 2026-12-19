@@ -351,6 +351,16 @@ let
             "file" = "better-snowy-biome-v2.6.jar";
             "hash" = "sha512-75H9AHp/1QNQkqvo3YoBK4vs1S1D9w57hHd7hOQLK3ap57U6cDpyRQyAn6QcwHnZOhXU30v3YPS8+ajQ41TyMg==";
         };
+        _ztgfpCwK = {
+            "id" = "ztgfpCwK";
+            "file" = "snowy-biomes-enhanced-26.4-v2.6.zip";
+            "hash" = "sha512-rJYonSdncChFXmeIEwoYDsGNGhi07CiFlmGhR9dHIg9QW8C/syhnQFvC5ChV0Rc7gi1/57daos9CVPXbjBqHQg==";
+        };
+        _L47Cm2st = {
+            "id" = "L47Cm2st";
+            "file" = "better-snowy-biome-2.6.jar";
+            "hash" = "sha512-XZ4JhyjOiua8zCpRRsAzJjyo4cga0PVCgaXnr5mzDOm50uGJ/x+kDAwXhI2eEI+bLjAJWk6AEqnV5SuxGGd80A==";
+        };
     in {
         "c4FfxNyE" = _c4FfxNyE;
         "LoZJU0jO" = _LoZJU0jO;
@@ -422,6 +432,8 @@ let
         "nNvA1Koy" = _nNvA1Koy;
         "rie7w8zD" = _rie7w8zD;
         "2h5DV1cc" = _2h5DV1cc;
+        "ztgfpCwK" = _ztgfpCwK;
+        "L47Cm2st" = _L47Cm2st;
         "datapack-1.21" = _15JALG4C;
         "datapack-1.21.1" = _15JALG4C;
         "datapack-1.21.2" = _15JALG4C;
@@ -447,6 +459,8 @@ let
         "datapack-26.1.2" = _YaetaHTo;
         "datapack-26.2" = _DPlCxfEh;
         "datapack-26.3" = _rie7w8zD;
+        "datapack-26.4.1" = _ztgfpCwK;
+        "datapack-26.4" = _ztgfpCwK;
         "fabric-1.21" = _YuViVhAw;
         "fabric-1.21.1" = _YuViVhAw;
         "fabric-1.21.4" = _YuViVhAw;
@@ -472,6 +486,8 @@ let
         "fabric-26.1.2" = _WE47RQy3;
         "fabric-26.2" = _nNvA1Koy;
         "fabric-26.3" = _2h5DV1cc;
+        "fabric-26.4.1" = _L47Cm2st;
+        "fabric-26.4" = _L47Cm2st;
         "forge-1.21" = _YuViVhAw;
         "forge-1.21.1" = _YuViVhAw;
         "forge-1.21.4" = _YuViVhAw;
@@ -496,6 +512,8 @@ let
         "forge-26.1.2" = _WE47RQy3;
         "forge-26.2" = _nNvA1Koy;
         "forge-26.3" = _2h5DV1cc;
+        "forge-26.4.1" = _L47Cm2st;
+        "forge-26.4" = _L47Cm2st;
         "neoforge-1.21.4" = _YuViVhAw;
         "neoforge-1.21.2" = _YuViVhAw;
         "neoforge-1.21.3" = _YuViVhAw;
@@ -521,6 +539,8 @@ let
         "neoforge-26.1.2" = _WE47RQy3;
         "neoforge-26.2" = _nNvA1Koy;
         "neoforge-26.3" = _2h5DV1cc;
+        "neoforge-26.4.1" = _L47Cm2st;
+        "neoforge-26.4" = _L47Cm2st;
         "quilt-1.21" = _YuViVhAw;
         "quilt-1.21.1" = _YuViVhAw;
         "quilt-1.21.2" = _YuViVhAw;
@@ -545,6 +565,8 @@ let
         "quilt-26.1.2" = _WE47RQy3;
         "quilt-26.2" = _nNvA1Koy;
         "quilt-26.3" = _2h5DV1cc;
+        "quilt-26.4.1" = _L47Cm2st;
+        "quilt-26.4" = _L47Cm2st;
         "pkg-v0.1-dp" = _sU5Hvr7Q;
         "pkg-v0.1-mod" = _PHxxj1J8;
         "pkg-v0.1-Mod" = _xNt73EhJ;
@@ -569,7 +591,9 @@ let
         "pkg-2.5.1+mod" = _nNvA1Koy;
         "pkg-v2.6" = _rie7w8zD;
         "pkg-v2.6+mod" = _2h5DV1cc;
-        "default" = _2h5DV1cc;
+        "pkg-2.6" = _ztgfpCwK;
+        "pkg-2.6+mod" = _L47Cm2st;
+        "default" = _L47Cm2st;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-snowy-biome";

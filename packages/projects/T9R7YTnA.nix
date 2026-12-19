@@ -331,6 +331,16 @@ let
             "file" = "totemcounter-neoforge-1.14.0+mc26.3.jar";
             "hash" = "sha512-qfyN2CEtNjPJ7mS84YoosiPaE10HIVCmJbcagBRvPgqYx4s63kq0BBsKx7tn+4CZg/GwgnyW03ECysj4sXqpTA==";
         };
+        _euyzCT8P = {
+            "id" = "euyzCT8P";
+            "file" = "totemcounter-fabric-1.15.0+mc26.4.jar";
+            "hash" = "sha512-IjCxZ9Bp68seMYOc8Nps0N3UOQN2/pODy0cMUGSs8/kInW4byHZfhUTBqLO3xm0+KY8R9HAKTEIzmtKZeGaeDA==";
+        };
+        _t7nSeVAQ = {
+            "id" = "t7nSeVAQ";
+            "file" = "totemcounter-neoforge-1.15.0+mc26.4.jar";
+            "hash" = "sha512-zyE8CNN0/30vAzobK8r/nzLXoyu5iB4rJTGmrdRKhNPGitY02zDnBwmXu+WPXonor47IEJyAgXvXlZQqinaYHQ==";
+        };
     in {
         "NOgQdCUN" = _NOgQdCUN;
         "9IYfGCrF" = _9IYfGCrF;
@@ -398,6 +408,8 @@ let
         "HxTUEO26" = _HxTUEO26;
         "5ntZQO4t" = _5ntZQO4t;
         "eXobzW8X" = _eXobzW8X;
+        "euyzCT8P" = _euyzCT8P;
+        "t7nSeVAQ" = _t7nSeVAQ;
         "fabric-1.18.2" = _xzgMqaDb;
         "fabric-1.19.2" = _pmkQHWV3;
         "fabric-1.17.1" = _IEewQlWF;
@@ -430,6 +442,7 @@ let
         "fabric-26.1.2" = _o3pTGeZr;
         "fabric-26.2" = _IzNlEaJq;
         "fabric-26.3" = _5ntZQO4t;
+        "fabric-26.4" = _euyzCT8P;
         "quilt-1.18.2" = _xzgMqaDb;
         "quilt-1.19.2" = _pmkQHWV3;
         "quilt-1.17.1" = _IEewQlWF;
@@ -462,11 +475,13 @@ let
         "quilt-26.1.2" = _o3pTGeZr;
         "quilt-26.2" = _IzNlEaJq;
         "quilt-26.3" = _5ntZQO4t;
+        "quilt-26.4" = _euyzCT8P;
         "neoforge-26.1" = _KNfUGtjK;
         "neoforge-26.1.1" = _KNfUGtjK;
         "neoforge-26.1.2" = _KNfUGtjK;
         "neoforge-26.2" = _HxTUEO26;
         "neoforge-26.3" = _eXobzW8X;
+        "neoforge-26.4" = _t7nSeVAQ;
         "pkg-1.0.0+mc1.18.2" = _NOgQdCUN;
         "pkg-1.0.0+mc1.19.2" = _9IYfGCrF;
         "pkg-1.0.0+mc1.17.1" = _IEewQlWF;
@@ -533,7 +548,9 @@ let
         "pkg-1.13.0+mc26.2-neoforge" = _HxTUEO26;
         "pkg-1.14.0+mc26.3-fabric" = _5ntZQO4t;
         "pkg-1.14.0+mc26.3-neoforge" = _eXobzW8X;
-        "default" = _eXobzW8X;
+        "pkg-1.15.0+mc26.4-fabric" = _euyzCT8P;
+        "pkg-1.15.0+mc26.4-neoforge" = _t7nSeVAQ;
+        "default" = _t7nSeVAQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "totemcounter";

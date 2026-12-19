@@ -536,6 +536,11 @@ let
             "file" = "stackrefill-26.4.0-6.2.jar";
             "hash" = "sha512-HmLLSsd4IT/3iL+o+LPCbIRzvCbe6qXCSbxk3DAaOepuh3LMEZ6LlHg/3mhqS7b/18XaWW7LLgtMJtKE3syNPw==";
         };
+        _GxiSVCdg = {
+            "id" = "GxiSVCdg";
+            "file" = "stackrefill-26.4.1-6.2.jar";
+            "hash" = "sha512-sdMZqPDcml9dLsoovGrGCY3nyIqUNPhVFfcWmAA9qib/dSH8U66+I3p8gHC9D3XwjyShKVxT7iPfEJrdzMGTzA==";
+        };
     in {
         "j2ygmTZn" = _j2ygmTZn;
         "goiT00Ue" = _goiT00Ue;
@@ -644,6 +649,7 @@ let
         "2ApxamAM" = _2ApxamAM;
         "ILSMdZFa" = _ILSMdZFa;
         "i1fux9tR" = _i1fux9tR;
+        "GxiSVCdg" = _GxiSVCdg;
         "fabric-1.16.5" = _YVRFiuhz;
         "fabric-1.18.2" = _zMCHDEgL;
         "fabric-1.19.2" = _MDA9IAE3;
@@ -674,6 +680,7 @@ let
         "fabric-26.2" = _aQLdKfan;
         "fabric-26.3" = _2ApxamAM;
         "fabric-26.4" = _i1fux9tR;
+        "fabric-26.4.1" = _GxiSVCdg;
         "forge-1.16.5" = _dwjOn0So;
         "forge-1.18.2" = _zMCHDEgL;
         "forge-1.19.2" = _MDA9IAE3;
@@ -702,6 +709,7 @@ let
         "forge-26.2" = _aQLdKfan;
         "forge-26.3" = _2ApxamAM;
         "forge-26.4" = _i1fux9tR;
+        "forge-26.4.1" = _GxiSVCdg;
         "quilt-1.18.2" = _zMCHDEgL;
         "quilt-1.19.2" = _MDA9IAE3;
         "quilt-1.19.3" = _GYmS7YaK;
@@ -731,6 +739,7 @@ let
         "quilt-26.2" = _aQLdKfan;
         "quilt-26.3" = _2ApxamAM;
         "quilt-26.4" = _i1fux9tR;
+        "quilt-26.4.1" = _GxiSVCdg;
         "neoforge-1.20.2" = _IHdwcPL2;
         "neoforge-1.20.1" = _EduDelTF;
         "neoforge-1.20.3" = _l9srzQAp;
@@ -755,6 +764,7 @@ let
         "neoforge-26.2" = _aQLdKfan;
         "neoforge-26.3" = _2ApxamAM;
         "neoforge-26.4" = _i1fux9tR;
+        "neoforge-26.4.1" = _GxiSVCdg;
         "pkg-1.16.5-2.4-fabric" = _j2ygmTZn;
         "pkg-1.18.2-2.4-fabric" = _goiT00Ue;
         "pkg-1.19.2-2.6-fabric" = _JqLnWiOK;
@@ -862,7 +872,8 @@ let
         "pkg-26.3.0-6.2-fabric+forge+neo" = _2ApxamAM;
         "pkg-26.1.2-6.2-fabric+forge+neo" = _ILSMdZFa;
         "pkg-26.4.0-6.2-fabric+forge+neo" = _i1fux9tR;
-        "default" = _i1fux9tR;
+        "pkg-26.4.1-6.2-fabric+forge+neo" = _GxiSVCdg;
+        "default" = _GxiSVCdg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stack-refill";

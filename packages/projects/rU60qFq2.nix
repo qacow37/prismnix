@@ -311,6 +311,26 @@ let
             "file" = "itemrestrictions-fabric-20.1.4.jar";
             "hash" = "sha512-dhTFQg+8msLx1HiZvLKsJyMuZAEW/Dr9NFhQL6JUzIza7H+y27IKyHPBZ9DySOVGuOypmUtwSyMIEEKgLgMqjw==";
         };
+        _FThybfWx = {
+            "id" = "FThybfWx";
+            "file" = "itemrestrictions-fabric-9.1.0.jar";
+            "hash" = "sha512-Jgxwr1CeiK9bKkwHlnI2hBuQE7wdjXr7GrPghiwNk0A7F63co2q2mL+nVkJ8sGTVtLCY/vSHlzciiBTTMSnj8w==";
+        };
+        _AqvG0cAU = {
+            "id" = "AqvG0cAU";
+            "file" = "itemrestrictions-neoforge-9.1.0.jar";
+            "hash" = "sha512-XlOZgaq2PALieq4H1ZiLxVz3r6GsHgrDAraprubO3iqT64J7rXgVsxubxPAFoTSy428Pmk0hEgFdRRNdOhqFpw==";
+        };
+        _gmovPWFD = {
+            "id" = "gmovPWFD";
+            "file" = "itemrestrictions-forge-2.0.0.jar";
+            "hash" = "sha512-vkXIef/aajkMYZ9f0HYAG7PsAvFfN4Xf4zYwyLBtqkMxSix9zgbC4YJMkqhKb9DwLitrJvJO+6DN+m/vQsfO+w==";
+        };
+        _htob8ZK3 = {
+            "id" = "htob8ZK3";
+            "file" = "itemrestrictions-fabric-2.0.0.jar";
+            "hash" = "sha512-w5k/jmddIUdicT5ag1q3ct1WVx/cmq3d6rNljHnIzzI4KcGcSF2pJeOCzM1ViWxOQY8vVp8zDPB5eQ+z//c1RQ==";
+        };
     in {
         "5zK1ByVT" = _5zK1ByVT;
         "StIiDQS9" = _StIiDQS9;
@@ -374,9 +394,13 @@ let
         "v1yN4hhD" = _v1yN4hhD;
         "IEs17e2h" = _IEs17e2h;
         "jqFSIwUr" = _jqFSIwUr;
-        "fabric-1.20.1" = _x2b2rkZD;
+        "FThybfWx" = _FThybfWx;
+        "AqvG0cAU" = _AqvG0cAU;
+        "gmovPWFD" = _gmovPWFD;
+        "htob8ZK3" = _htob8ZK3;
+        "fabric-1.20.1" = _htob8ZK3;
         "fabric-1.21" = _2UCGjLwS;
-        "fabric-1.21.1" = _2UCGjLwS;
+        "fabric-1.21.1" = _FThybfWx;
         "fabric-1.21.5" = _g4R4qMgj;
         "fabric-1.21.6" = _OAVxwYWS;
         "fabric-1.21.7" = _OAVxwYWS;
@@ -390,9 +414,9 @@ let
         "fabric-26.2" = _HMCf2mYT;
         "fabric-26.3" = _N2cxiT0g;
         "fabric-26.4" = _SmXH1Q6U;
-        "forge-1.20.1" = _bKb3JgIY;
+        "forge-1.20.1" = _gmovPWFD;
         "neoforge-1.21" = _8928VcTu;
-        "neoforge-1.21.1" = _8928VcTu;
+        "neoforge-1.21.1" = _AqvG0cAU;
         "neoforge-1.21.5" = _CSdvGFeW;
         "neoforge-1.21.6" = _VTqqB6Vc;
         "neoforge-1.21.7" = _VTqqB6Vc;
@@ -437,7 +461,9 @@ let
         "pkg-22.1.1" = _N2cxiT0g;
         "pkg-23.1.0" = _v1yN4hhD;
         "pkg-20.1.4" = _jqFSIwUr;
-        "default" = _jqFSIwUr;
+        "pkg-9.1.0" = _AqvG0cAU;
+        "pkg-2.0.0" = _htob8ZK3;
+        "default" = _htob8ZK3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "item-restrictions";

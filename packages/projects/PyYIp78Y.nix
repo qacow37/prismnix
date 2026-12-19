@@ -101,6 +101,16 @@ let
             "file" = "(FORGE) EssentialHomes 26.4.jar";
             "hash" = "sha512-W26GkvgJYfsiz3G5dowz5zcPl0MnmM2ypQZukye7oP0rVeGsjt6+8JhTz54zN5PUxtPEtk/3Ar+lmoWoiS3WnQ==";
         };
+        _VuVJeE5p = {
+            "id" = "VuVJeE5p";
+            "file" = "(FABRIC) EssentialHomes 26.4.1.jar";
+            "hash" = "sha512-xbc5/h9dDqffmhcD/W5ZDVK735n37NwQBeSGftjdRws7/cD/Kd0qr9YXOX9mecO2hHKRdAz0FokZ2LhuDlegcA==";
+        };
+        _6fKZLjcP = {
+            "id" = "6fKZLjcP";
+            "file" = "(FORGE) EssentialHomes 26.4.1.jar";
+            "hash" = "sha512-HmwhSQk6XL9I4MoNPYXL1+1DCxhH+loR+lyU3nQ0D9YJwobnPcM38KoGaBf3Wt26iS8M5pYBFymznq5zVnHr+A==";
+        };
     in {
         "X7TNerVp" = _X7TNerVp;
         "ZKmpyu74" = _ZKmpyu74;
@@ -122,6 +132,8 @@ let
         "NbbjwbUV" = _NbbjwbUV;
         "WZtsqBmx" = _WZtsqBmx;
         "oCyQJvOE" = _oCyQJvOE;
+        "VuVJeE5p" = _VuVJeE5p;
+        "6fKZLjcP" = _6fKZLjcP;
         "fabric-1.21.11" = _X7TNerVp;
         "fabric-26.1" = _9D2ptEys;
         "fabric-26.1.1" = _i46LIYvX;
@@ -129,6 +141,7 @@ let
         "fabric-26.2" = _NzJGFc4M;
         "fabric-26.3" = _sZSAwX0p;
         "fabric-26.4" = _WZtsqBmx;
+        "fabric-26.4.1" = _VuVJeE5p;
         "forge-1.21.11" = _ZKmpyu74;
         "forge-26.1" = _wzcHtQOe;
         "forge-26.1.1" = _rm8dSyX1;
@@ -136,6 +149,7 @@ let
         "forge-26.2" = _EMByBSoo;
         "forge-26.3" = _NbbjwbUV;
         "forge-26.4" = _oCyQJvOE;
+        "forge-26.4.1" = _6fKZLjcP;
         "pkg-1.21.11" = _ZKmpyu74;
         "pkg-26.1" = _9D2ptEys;
         "pkg-26.1.1" = _rm8dSyX1;
@@ -143,7 +157,8 @@ let
         "pkg-26.2" = _EMByBSoo;
         "pkg-26.3" = _NbbjwbUV;
         "pkg-26.4" = _oCyQJvOE;
-        "default" = _oCyQJvOE;
+        "pkg-26.4.1" = _6fKZLjcP;
+        "default" = _6fKZLjcP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "essentialhomes";

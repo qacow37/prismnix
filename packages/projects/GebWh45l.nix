@@ -646,6 +646,36 @@ let
             "file" = "cobblemonraiddens-neoforge-0.14.7+1.21.1.jar";
             "hash" = "sha512-IEfbce+g0fx68gHl4ikJL/rhF7t8s1JB7anwL1vzCsWpY0WcqcaYWSWT5KfKBJgQXwFem2G3aXJSw91wcNmmlQ==";
         };
+        _pJFqoejE = {
+            "id" = "pJFqoejE";
+            "file" = "cobblemonraiddens-fabric-0.14.8+1.21.1.jar";
+            "hash" = "sha512-bwbaBxwRzB5Hy0/7d6Xxtu0OiJsmgCIJysZAC0/31hVtKuDoRLlxIb/77VXHeIkfSe6kwgwP27M74/TjQVt92Q==";
+        };
+        _BHQojttm = {
+            "id" = "BHQojttm";
+            "file" = "cobblemonraiddens-neoforge-0.14.8+1.21.1.jar";
+            "hash" = "sha512-Uoa3QmVP9OgZQc5F0jGN2Xf5SeXVTFr+OoP3rORckR/9uQbPddxQFQCVu5TzVpNKuyMeRQu4spyHc6MO60l98g==";
+        };
+        _WCnrKeT5 = {
+            "id" = "WCnrKeT5";
+            "file" = "cobblemonraiddens-fabric-0.14.9+1.21.1.jar";
+            "hash" = "sha512-vDPAKEAwj8UuZ83vGkmI4e3aapIgpGjmCfkL7d00JTdcN3871vUYOZFbAM2/1CMJx+aU7/ncq8xJM38D+h23OQ==";
+        };
+        _xvDv3zLZ = {
+            "id" = "xvDv3zLZ";
+            "file" = "cobblemonraiddens-neoforge-0.14.9+1.21.1.jar";
+            "hash" = "sha512-vcTiX62Gs1qa7eFBl+WqQ3+ETpdazVKSjjEP3l8GLBl/q2dS6+vfTbwaLyE5p97InMigSkMl6amWofCg0VATdw==";
+        };
+        _kuEb2i3g = {
+            "id" = "kuEb2i3g";
+            "file" = "cobblemonraiddens-fabric-0.14.10+1.21.1.jar";
+            "hash" = "sha512-GFwSZYOwjPy5lUXcxWG3X5P7NALKjHn+szqxIyD3CHaQQYhMf/ylmgGnJFTKwSHgQJCx1EMS1ooh1jW0cWYS1g==";
+        };
+        _cnqj4y3V = {
+            "id" = "cnqj4y3V";
+            "file" = "cobblemonraiddens-neoforge-0.14.10+1.21.1.jar";
+            "hash" = "sha512-ZKnkHS11Lg8RkEyveBIfdmlRAOmmRTWF8e84mNU5BPdVRMp2rBnPyt2d9vEMDXW4A7MmFXgcboHX5sdurVSOTg==";
+        };
     in {
         "TA26XHgo" = _TA26XHgo;
         "FuKSO9xD" = _FuKSO9xD;
@@ -776,8 +806,14 @@ let
         "9cI6nT0B" = _9cI6nT0B;
         "oXoTfJXD" = _oXoTfJXD;
         "vIaL66Tk" = _vIaL66Tk;
-        "fabric-1.21.1" = _oXoTfJXD;
-        "neoforge-1.21.1" = _vIaL66Tk;
+        "pJFqoejE" = _pJFqoejE;
+        "BHQojttm" = _BHQojttm;
+        "WCnrKeT5" = _WCnrKeT5;
+        "xvDv3zLZ" = _xvDv3zLZ;
+        "kuEb2i3g" = _kuEb2i3g;
+        "cnqj4y3V" = _cnqj4y3V;
+        "fabric-1.21.1" = _kuEb2i3g;
+        "neoforge-1.21.1" = _cnqj4y3V;
         "pkg-0.3.0+1.21.1" = _FuKSO9xD;
         "pkg-0.3.2+1.21.1" = _c1ptr2i7;
         "pkg-0.3.3+1.21.1" = _a2v4f4w2;
@@ -843,7 +879,10 @@ let
         "pkg-0.14.5+1.21.1" = _X1aeTglu;
         "pkg-0.14.6+1.21.1" = _9cI6nT0B;
         "pkg-0.14.7+1.21.1" = _vIaL66Tk;
-        "default" = _vIaL66Tk;
+        "pkg-0.14.8+1.21.1" = _BHQojttm;
+        "pkg-0.14.9+1.21.1" = _xvDv3zLZ;
+        "pkg-0.14.10+1.21.1" = _cnqj4y3V;
+        "default" = _cnqj4y3V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemonraiddens";

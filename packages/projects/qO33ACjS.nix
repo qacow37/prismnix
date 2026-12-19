@@ -471,6 +471,11 @@ let
             "file" = "PackagedExCrafting-1.21.1-4.0.0.12.jar";
             "hash" = "sha512-t34IDF/rsX89jZ4hzo05lX2dGRXWpx4vNgLl4x+55FJI8vk60aeyRr6oE7jdbaTH4CvkRDN1kRrRQkPh+np69g==";
         };
+        _lWOfr9J8 = {
+            "id" = "lWOfr9J8";
+            "file" = "PackagedExCrafting-26.1.2-5.0.0.0.jar";
+            "hash" = "sha512-OrideujyV1tmZmUgK27rI9uzfz/qUAE+WgtKUFY5Mg0fnMxdrWta+dyfcudtRGYhr6ebgH7wsynnc6X64BNbPg==";
+        };
     in {
         "XBI4v3j6" = _XBI4v3j6;
         "oHi6gXxT" = _oHi6gXxT;
@@ -566,6 +571,7 @@ let
         "3UJwYlDz" = _3UJwYlDz;
         "TMAFuEFt" = _TMAFuEFt;
         "7Foyrsn8" = _7Foyrsn8;
+        "lWOfr9J8" = _lWOfr9J8;
         "forge-1.12.2" = _TfIb0to4;
         "forge-1.16.5" = _IWLEzSGA;
         "forge-1.18.2" = _UoMQdmha;
@@ -573,6 +579,7 @@ let
         "forge-1.20.1" = _TMAFuEFt;
         "neoforge-1.20.1" = _TMAFuEFt;
         "neoforge-1.21.1" = _7Foyrsn8;
+        "neoforge-26.1.2" = _lWOfr9J8;
         "pkg-1.12.2-1.0.2.16" = _XBI4v3j6;
         "pkg-1.16.5-2.0.0.17" = _oHi6gXxT;
         "pkg-1.18.2-3.1.0.17" = _sqFUilsc;
@@ -667,7 +674,8 @@ let
         "pkg-1.19.2-3.2.1.30" = _3UJwYlDz;
         "pkg-1.20.1-3.4.0.22" = _TMAFuEFt;
         "pkg-1.21.1-4.0.0.12" = _7Foyrsn8;
-        "default" = _7Foyrsn8;
+        "pkg-26.1.2-5.0.0.0" = _lWOfr9J8;
+        "default" = _lWOfr9J8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "packagedexcrafting";

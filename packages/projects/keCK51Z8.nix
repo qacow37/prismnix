@@ -141,6 +141,16 @@ let
             "file" = "wild-animals-2.2.jar";
             "hash" = "sha512-zWAR4gBo4A16RJ24eQTvedhbWRFkd5POsHV569WdMpq4WoClxQ8wLDC0asihmHytMsu6bXIvrSszzWvpEfYNgg==";
         };
+        _UNS9CegP = {
+            "id" = "UNS9CegP";
+            "file" = "Wild Animals.zip";
+            "hash" = "sha512-zybZUDqKFFNo/i38++zbBFQ8Sg79HAv7Fv8h8dPHMVqZn9d3JLGfp0VXDO8hKvs6iEE4BSWwxFPrWOA2gu090w==";
+        };
+        _fcURJYpG = {
+            "id" = "fcURJYpG";
+            "file" = "wild-animals-2.3.jar";
+            "hash" = "sha512-pDvZAIMllUCakI1ifE9X7Y24Qzw5CYzk6yB2/6S01JapUrp/u4Umo7NFa5fmggfYP2Vx+FaNUEeRlU0HzkuGXg==";
+        };
     in {
         "T0NQdXqo" = _T0NQdXqo;
         "eW6QQjXk" = _eW6QQjXk;
@@ -170,6 +180,8 @@ let
         "SrpJ5kAK" = _SrpJ5kAK;
         "S0WZx90U" = _S0WZx90U;
         "mxccgYpC" = _mxccgYpC;
+        "UNS9CegP" = _UNS9CegP;
+        "fcURJYpG" = _fcURJYpG;
         "datapack-1.21.6" = _7wlKAYCg;
         "datapack-1.21.7" = _7wlKAYCg;
         "datapack-1.21.8" = _7wlKAYCg;
@@ -188,6 +200,9 @@ let
         "datapack-26.1.2" = _7wlKAYCg;
         "datapack-26.2" = _7wlKAYCg;
         "datapack-26.3-pre-2" = _S0WZx90U;
+        "datapack-26.3" = _UNS9CegP;
+        "datapack-26.4" = _UNS9CegP;
+        "datapack-26.4.1" = _UNS9CegP;
         "fabric-1.21.6" = _SrpJ5kAK;
         "fabric-1.21.7" = _SrpJ5kAK;
         "fabric-1.21.8" = _SrpJ5kAK;
@@ -206,6 +221,9 @@ let
         "fabric-26.1.2" = _SrpJ5kAK;
         "fabric-26.2" = _SrpJ5kAK;
         "fabric-26.3-pre-2" = _mxccgYpC;
+        "fabric-26.3" = _fcURJYpG;
+        "fabric-26.4" = _fcURJYpG;
+        "fabric-26.4.1" = _fcURJYpG;
         "forge-1.21.6" = _SrpJ5kAK;
         "forge-1.21.7" = _SrpJ5kAK;
         "forge-1.21.8" = _SrpJ5kAK;
@@ -224,6 +242,9 @@ let
         "forge-26.1.2" = _SrpJ5kAK;
         "forge-26.2" = _SrpJ5kAK;
         "forge-26.3-pre-2" = _mxccgYpC;
+        "forge-26.3" = _fcURJYpG;
+        "forge-26.4" = _fcURJYpG;
+        "forge-26.4.1" = _fcURJYpG;
         "neoforge-1.21.6" = _SrpJ5kAK;
         "neoforge-1.21.7" = _SrpJ5kAK;
         "neoforge-1.21.8" = _SrpJ5kAK;
@@ -242,6 +263,9 @@ let
         "neoforge-26.1.2" = _SrpJ5kAK;
         "neoforge-26.2" = _SrpJ5kAK;
         "neoforge-26.3-pre-2" = _mxccgYpC;
+        "neoforge-26.3" = _fcURJYpG;
+        "neoforge-26.4" = _fcURJYpG;
+        "neoforge-26.4.1" = _fcURJYpG;
         "quilt-1.21.6" = _SrpJ5kAK;
         "quilt-1.21.7" = _SrpJ5kAK;
         "quilt-1.21.8" = _SrpJ5kAK;
@@ -260,6 +284,9 @@ let
         "quilt-26.1.2" = _SrpJ5kAK;
         "quilt-26.2" = _SrpJ5kAK;
         "quilt-26.3-pre-2" = _mxccgYpC;
+        "quilt-26.3" = _fcURJYpG;
+        "quilt-26.4" = _fcURJYpG;
+        "quilt-26.4.1" = _fcURJYpG;
         "pkg-1.0" = _T0NQdXqo;
         "pkg-1.0+mod" = _eW6QQjXk;
         "pkg-1.1" = _ZciJk8nY;
@@ -286,7 +313,9 @@ let
         "pkg-2.1+mod" = _uljGV6PK;
         "pkg-2.2" = _S0WZx90U;
         "pkg-2.2+mod" = _mxccgYpC;
-        "default" = _mxccgYpC;
+        "pkg-2.3" = _UNS9CegP;
+        "pkg-2.3+mod" = _fcURJYpG;
+        "default" = _fcURJYpG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wild-animals";

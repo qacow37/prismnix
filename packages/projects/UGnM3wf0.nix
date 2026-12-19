@@ -86,6 +86,21 @@ let
             "file" = "extendedtools-1.21.4-0.7.3.jar";
             "hash" = "sha512-wZuu7joAw6nY9xuzCATqYjRIoAcJCXZWf7YGuol2x9NUzdD5MRNCOhQuNim0wt+t0FG447GYdUY99WIhxHgzjQ==";
         };
+        _HG7IWgym = {
+            "id" = "HG7IWgym";
+            "file" = "extendedtools-1.21.5-0.7.3.jar";
+            "hash" = "sha512-SYhoGn3l1jJWh7AC60j2cuxa1XwjxIgE9KsOVbeTi4X0loP0L/DCFQzpfMpfm/EoQ91JbAPQxDAHQhrepk4g5Q==";
+        };
+        _6cOKn9R9 = {
+            "id" = "6cOKn9R9";
+            "file" = "extendedtools-1.21.8-0.7.3.jar";
+            "hash" = "sha512-VY8ATHgsaUarJ9rzsldlHjs7Nx1bJwba511QpxevRNHcHS6MoqPBkXc2wf/kffnUhXiuved8IV9LAm0T9Aan2g==";
+        };
+        _JWAcrX6D = {
+            "id" = "JWAcrX6D";
+            "file" = "extendedtools-1.21.11-0.7.3.jar";
+            "hash" = "sha512-zajCOMyOG01tE5QVodee0go/HqYWoUr/ml8kISpV8rsv9hBXafbrtZOY2L3XFVQIXhoYwHI7dk645p4i3UiF8Q==";
+        };
     in {
         "HSdJD5Ea" = _HSdJD5Ea;
         "u1fAydk0" = _u1fAydk0;
@@ -104,6 +119,9 @@ let
         "2SO1tvjQ" = _2SO1tvjQ;
         "HDiLltOZ" = _HDiLltOZ;
         "mBj3oFbC" = _mBj3oFbC;
+        "HG7IWgym" = _HG7IWgym;
+        "6cOKn9R9" = _6cOKn9R9;
+        "JWAcrX6D" = _JWAcrX6D;
         "forge-1.16.5" = _w4IlrED5;
         "forge-1.17.1" = _u1fAydk0;
         "forge-1.18.2" = _SJ7IibuY;
@@ -112,6 +130,9 @@ let
         "neoforge-1.20.1" = _2SO1tvjQ;
         "neoforge-1.21.1" = _G1R8Q7SQ;
         "neoforge-1.21.4" = _mBj3oFbC;
+        "neoforge-1.21.5" = _HG7IWgym;
+        "neoforge-1.21.8" = _6cOKn9R9;
+        "neoforge-1.21.11" = _JWAcrX6D;
         "pkg-1.16.5-0.3.0" = _HSdJD5Ea;
         "pkg-1.17.1-0.3.0-0" = _u1fAydk0;
         "pkg-0.3.6-1" = _SJ7IibuY;
@@ -128,7 +149,10 @@ let
         "pkg-1.20.1-0.7.3" = _2SO1tvjQ;
         "pkg-1.19.2-0.7.3" = _HDiLltOZ;
         "pkg-1.21.4-0.7.3" = _mBj3oFbC;
-        "default" = _mBj3oFbC;
+        "pkg-1.21.5-0.7.3" = _HG7IWgym;
+        "pkg-1.21.8-0.7.3" = _6cOKn9R9;
+        "pkg-1.21.11-0.7.3" = _JWAcrX6D;
+        "default" = _JWAcrX6D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extended-tools";

@@ -116,6 +116,11 @@ let
             "file" = "simpleshulkerpreview-2.6.0-mc26.3.jar";
             "hash" = "sha512-W9scGj2tN2OryFsbOmmRxrvWmtLeiByh7pvXtN9kgQ+y+UFbxj6HzfJo6VKOi9iYjTxtz4bS6zXDBbXKzkB6Qg==";
         };
+        _J0UlWTob = {
+            "id" = "J0UlWTob";
+            "file" = "simpleshulkerpreview-2.6.0-mc26.4-fabric-neoforge.jar";
+            "hash" = "sha512-HvZAXs1RuyEHtBWsE5fir7KCjSfUMyT3Zwa0goGPdWLPhzW1BCAnIR5Li2CgnC0ByFx3jRvcBUEBP1Hib2JwEA==";
+        };
     in {
         "rF6wEYyf" = _rF6wEYyf;
         "rx6mkCc7" = _rx6mkCc7;
@@ -140,6 +145,7 @@ let
         "fNFUUH3e" = _fNFUUH3e;
         "i6tHSfQC" = _i6tHSfQC;
         "GjXndeAt" = _GjXndeAt;
+        "J0UlWTob" = _J0UlWTob;
         "fabric-1.19" = _Tiq7I8ZI;
         "fabric-1.19.1-pre1" = _rF6wEYyf;
         "fabric-1.19.1-rc1" = _rF6wEYyf;
@@ -180,6 +186,10 @@ let
         "fabric-26.1.2" = _i6tHSfQC;
         "fabric-26.2" = _i6tHSfQC;
         "fabric-26.3" = _GjXndeAt;
+        "fabric-26.4.1" = _J0UlWTob;
+        "fabric-26.4" = _J0UlWTob;
+        "neoforge-26.4.1" = _J0UlWTob;
+        "neoforge-26.4" = _J0UlWTob;
         "pkg-1.19-v1.1" = _rF6wEYyf;
         "pkg-1.19-v1.2" = _rx6mkCc7;
         "pkg-1.19-v1.3" = _2c7KzFVR;
@@ -202,7 +212,8 @@ let
         "pkg-2.4.11-mc1.21.11" = _fNFUUH3e;
         "pkg-2.5.0" = _i6tHSfQC;
         "pkg-2.6.0-mc26.3" = _GjXndeAt;
-        "default" = _GjXndeAt;
+        "pkg-2.6.0-mc26.4" = _J0UlWTob;
+        "default" = _J0UlWTob;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-shulker-preview";

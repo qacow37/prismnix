@@ -51,6 +51,11 @@ let
             "file" = "renice-shot-1.4.0+mc26.4.1.jar";
             "hash" = "sha512-Bqs1auOUDT0e3f/ssPGHSxqsTpknRHPExPd3Fyij70so39DY5l+coPffqgcfvOFwgkrUWKbMxD2J903Y8v0e0g==";
         };
+        _DxbYga3g = {
+            "id" = "DxbYga3g";
+            "file" = "renice-shot-1.4.1+mc26.4.1.jar";
+            "hash" = "sha512-u8kCU0Fb6qfcc8Tnnb4UimQSxF66DnveQPY62PnyFJ2hQBe6pJIEu3gYUMlGRRF+vCNAndxu5GLoIuS70UQkRQ==";
+        };
     in {
         "Grf7gEu1" = _Grf7gEu1;
         "1BmBiiHH" = _1BmBiiHH;
@@ -62,6 +67,7 @@ let
         "hKgAIkda" = _hKgAIkda;
         "EYKzALDH" = _EYKzALDH;
         "G5g5KIUO" = _G5g5KIUO;
+        "DxbYga3g" = _DxbYga3g;
         "fabric-26.2" = _roOTvshj;
         "fabric-26.3-rc-1" = _1BmBiiHH;
         "fabric-26.3-rc-2" = _V2M5d2I9;
@@ -72,6 +78,7 @@ let
         "fabric-26.4-snapshot-3" = _hKgAIkda;
         "fabric-26.4" = _EYKzALDH;
         "fabric-26.4.1-rc-1" = _G5g5KIUO;
+        "fabric-26.4.1" = _DxbYga3g;
         "pkg-1.0.0+mc26.2" = _Grf7gEu1;
         "pkg-1.1.0+mc26.3-rc-1" = _1BmBiiHH;
         "pkg-1.1.0+mc26.3-rc-2" = _V2M5d2I9;
@@ -82,7 +89,8 @@ let
         "pkg-1.3.0+mc26.4" = _hKgAIkda;
         "pkg-1.3.1+mc26.4" = _EYKzALDH;
         "pkg-1.4.0+mc26.4.1" = _G5g5KIUO;
-        "default" = _G5g5KIUO;
+        "pkg-1.4.1+mc26.4.1" = _DxbYga3g;
+        "default" = _DxbYga3g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "renice-shot";

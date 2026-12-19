@@ -221,6 +221,46 @@ let
             "file" = "immersivemessages-2.0.0+26.1.2-fabric.jar";
             "hash" = "sha512-UrDz9dZFoO3tqcSxQUJ5yHUCMI//sIirTJTvCYzYK3LMVlxXIbGNVzP3hKmSm5mKvn1KPRDi/UBKukPPLGybpA==";
         };
+        _Qu9NFnME = {
+            "id" = "Qu9NFnME";
+            "file" = "immersivemessages-2.0.1+1.20.1-forge.jar";
+            "hash" = "sha512-LX7AzASa92KwuWyqUx1aIUSSRqGGQ5C6BTxbRZYsWdXCcbIC/uvwE4b7OwM8GG5PXD3OOzytKiA4zQcOyk1e+w==";
+        };
+        _BfOAzd8l = {
+            "id" = "BfOAzd8l";
+            "file" = "immersivemessages-2.0.1+26.1.2-fabric.jar";
+            "hash" = "sha512-UdoJPK7wgRCGIAISfnFKagNP7/DovgYpZamVPjvFdQyNYnrvApDjOT1t4LPy67W/jVAf0w9WCfyqjJ+pNswGtg==";
+        };
+        _VOgWM0nE = {
+            "id" = "VOgWM0nE";
+            "file" = "immersivemessages-2.0.1+1.20.1-fabric.jar";
+            "hash" = "sha512-ZCyg/hXAbUaluDf0oUKWUGayISDSCf+YtWnllQQQI6UybubrznyzoaKGe6kjuQqOFrSgRhNZ0joesdx6dPu1kg==";
+        };
+        _bxtxXoGx = {
+            "id" = "bxtxXoGx";
+            "file" = "immersivemessages-2.0.1+1.21.1-fabric.jar";
+            "hash" = "sha512-VdJ7swGeN0Lj1dtg5/RdW3ogA+9iKT6tuFqDhyWaR5ugZqZ5SeiFtK6qsFKfSv45tJAtQS3rql4IX6jNIN5mXg==";
+        };
+        _73ZZt86U = {
+            "id" = "73ZZt86U";
+            "file" = "immersivemessages-2.0.1+26.1.2-neoforge.jar";
+            "hash" = "sha512-1QoUMP8fWmRPM4L45gep5sJ5p3V//W4KRRiZ+TivE2vv1N1dhol6thpLkKqsG+6BhFb250zaV7NcsEwWgU60rg==";
+        };
+        _BrZZPKyp = {
+            "id" = "BrZZPKyp";
+            "file" = "immersivemessages-2.0.1+1.21.1-neoforge.jar";
+            "hash" = "sha512-B0iXicngJSIOK78d+lTJNAd2kHTi30HhEC/dHyVAoBhoP2UW0JRlQAhRHtSKD7Z6Fcn34CLluHrPbY2t6q0lUQ==";
+        };
+        _3mO7A6oj = {
+            "id" = "3mO7A6oj";
+            "file" = "immersivemessages-2.0.1+26.4.1-neoforge.jar";
+            "hash" = "sha512-z0gNy2T4zjaSbAJ1aNuAdwXweLeGv8TEh6oMx1BvELR5yw0Fr3z51jNsAKKIL65gwzlBxfDKIZeTqOEnu5/shQ==";
+        };
+        _11NpLFD1 = {
+            "id" = "11NpLFD1";
+            "file" = "immersivemessages-2.0.1+26.4.1-fabric.jar";
+            "hash" = "sha512-2ki/bFRvfkrMoaQlDpkCuaA6iG+4GT6BtRh51Fg30NvsNO3hyuaJzkgP5eQMf3ZFR1Mtwe0bV/C3fWbpydZKog==";
+        };
     in {
         "tZnTih2A" = _tZnTih2A;
         "Ff7HoQD9" = _Ff7HoQD9;
@@ -266,16 +306,26 @@ let
         "MVeUxErp" = _MVeUxErp;
         "8oEIhzlU" = _8oEIhzlU;
         "XXNsVFht" = _XXNsVFht;
+        "Qu9NFnME" = _Qu9NFnME;
+        "BfOAzd8l" = _BfOAzd8l;
+        "VOgWM0nE" = _VOgWM0nE;
+        "bxtxXoGx" = _bxtxXoGx;
+        "73ZZt86U" = _73ZZt86U;
+        "BrZZPKyp" = _BrZZPKyp;
+        "3mO7A6oj" = _3mO7A6oj;
+        "11NpLFD1" = _11NpLFD1;
         "forge-1.20" = _4JWF2yfv;
-        "forge-1.20.1" = _P1vggnqs;
-        "neoforge-1.21.1" = _lBc23PZr;
-        "neoforge-26.1.2" = _bmdLbG6w;
+        "forge-1.20.1" = _Qu9NFnME;
+        "neoforge-1.21.1" = _BrZZPKyp;
+        "neoforge-26.1.2" = _73ZZt86U;
         "neoforge-26.4" = _MVeUxErp;
-        "fabric-1.21.1" = _UVwKFQ9J;
+        "neoforge-26.4.1" = _3mO7A6oj;
+        "fabric-1.21.1" = _bxtxXoGx;
         "fabric-1.20" = _WEpkwUwg;
-        "fabric-1.20.1" = _8oEIhzlU;
+        "fabric-1.20.1" = _VOgWM0nE;
         "fabric-26.4" = _yru7KLUu;
-        "fabric-26.1.2" = _XXNsVFht;
+        "fabric-26.1.2" = _BfOAzd8l;
+        "fabric-26.4.1" = _11NpLFD1;
         "pkg-1.0.4" = _kFZo3h8N;
         "pkg-1.0.5" = _RjmKgw28;
         "pkg-1.0.6" = _YNvvdg8G;
@@ -296,7 +346,15 @@ let
         "pkg-2.0.0+26.4-neoforge" = _MVeUxErp;
         "pkg-2.0.0+1.20.1-fabric" = _8oEIhzlU;
         "pkg-2.0.0+26.1.2-fabric" = _XXNsVFht;
-        "default" = _XXNsVFht;
+        "pkg-2.0.1+1.20.1-forge" = _Qu9NFnME;
+        "pkg-2.0.1+26.1.2-fabric" = _BfOAzd8l;
+        "pkg-2.0.1+1.20.1-fabric" = _VOgWM0nE;
+        "pkg-2.0.1+1.21.1-fabric" = _bxtxXoGx;
+        "pkg-2.0.1+26.1.2-neoforge" = _73ZZt86U;
+        "pkg-2.0.1+1.21.1-neoforge" = _BrZZPKyp;
+        "pkg-2.0.1+26.4.1-neoforge" = _3mO7A6oj;
+        "pkg-2.0.1+26.4.1-fabric" = _11NpLFD1;
+        "default" = _11NpLFD1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immersive-messages-api";

@@ -21,17 +21,24 @@ let
             "file" = "ars_lumos-1.3.0.jar";
             "hash" = "sha512-tElJVEuyoLlHU5tKIbC70PJyH4hTH0+oji3v7ZmCuW+p/eLw6EdJmyazo3xoIQl/SzLUott0QoffvgYVliF8Xw==";
         };
+        _cVZE4Zvc = {
+            "id" = "cVZE4Zvc";
+            "file" = "ars_lumos-1.4.0.jar";
+            "hash" = "sha512-Iz9+FeTcax7EDvLiqqiIQeSnbzNXxCF59hOBRDHjT3KJRTKe8nujBDNDhwUSszcm+FFrfXdiXgnEf0LracCH/w==";
+        };
     in {
         "zDviabDZ" = _zDviabDZ;
         "r7NGvlCg" = _r7NGvlCg;
         "zr2nomBZ" = _zr2nomBZ;
         "iRNe5FSM" = _iRNe5FSM;
-        "neoforge-1.21.1" = _iRNe5FSM;
+        "cVZE4Zvc" = _cVZE4Zvc;
+        "neoforge-1.21.1" = _cVZE4Zvc;
         "pkg-1.0.0" = _zDviabDZ;
         "pkg-1.1.0" = _r7NGvlCg;
         "pkg-1.2.0" = _zr2nomBZ;
         "pkg-1.3.0" = _iRNe5FSM;
-        "default" = _iRNe5FSM;
+        "pkg-1.4.0" = _cVZE4Zvc;
+        "default" = _cVZE4Zvc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ars-lumos";

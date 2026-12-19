@@ -181,6 +181,11 @@ let
             "file" = "wanderingtradermayleave-26.4.0-2.1.jar";
             "hash" = "sha512-9usxUVmldWmBDX/pJzSHS+gPdS/mg94qedKmmhiFM9Jkiuj9iKAWW3Up0ROcRVwdg4Obe4nI0ec80cWAbJoULQ==";
         };
+        _r8HOk3Ga = {
+            "id" = "r8HOk3Ga";
+            "file" = "wanderingtradermayleave-26.4.1-2.1.jar";
+            "hash" = "sha512-bwT3nPFJ8HFlOGvcMcOQnlWP6LvQF3Ukq/lIDOptkKDHUFzgN0mZ7x1GKfkYho4aOUdKkuqxa7Bgyswaei+FeQ==";
+        };
     in {
         "8HdEkBiZ" = _8HdEkBiZ;
         "TBtu4bND" = _TBtu4bND;
@@ -218,6 +223,7 @@ let
         "TWBPYEyd" = _TWBPYEyd;
         "dmXzrRDZ" = _dmXzrRDZ;
         "HtGn0InB" = _HtGn0InB;
+        "r8HOk3Ga" = _r8HOk3Ga;
         "fabric-1.20.1" = _UmqcYEJy;
         "fabric-1.21" = _NV3YPMc2;
         "fabric-1.21.1" = _NV3YPMc2;
@@ -235,6 +241,7 @@ let
         "fabric-26.2" = _a3GSyTbJ;
         "fabric-26.3" = _dmXzrRDZ;
         "fabric-26.4" = _HtGn0InB;
+        "fabric-26.4.1" = _r8HOk3Ga;
         "forge-1.20.1" = _UmqcYEJy;
         "forge-1.21" = _NV3YPMc2;
         "forge-1.21.1" = _NV3YPMc2;
@@ -252,6 +259,7 @@ let
         "forge-26.2" = _a3GSyTbJ;
         "forge-26.3" = _dmXzrRDZ;
         "forge-26.4" = _HtGn0InB;
+        "forge-26.4.1" = _r8HOk3Ga;
         "neoforge-1.20.1" = _UmqcYEJy;
         "neoforge-1.21" = _NV3YPMc2;
         "neoforge-1.21.1" = _NV3YPMc2;
@@ -269,6 +277,7 @@ let
         "neoforge-26.2" = _a3GSyTbJ;
         "neoforge-26.3" = _dmXzrRDZ;
         "neoforge-26.4" = _HtGn0InB;
+        "neoforge-26.4.1" = _r8HOk3Ga;
         "quilt-1.20.1" = _UmqcYEJy;
         "quilt-1.21" = _NV3YPMc2;
         "quilt-1.21.1" = _NV3YPMc2;
@@ -286,6 +295,7 @@ let
         "quilt-26.2" = _a3GSyTbJ;
         "quilt-26.3" = _dmXzrRDZ;
         "quilt-26.4" = _HtGn0InB;
+        "quilt-26.4.1" = _r8HOk3Ga;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _8HdEkBiZ;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _TBtu4bND;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _ziAXaFy8;
@@ -322,7 +332,8 @@ let
         "pkg-26.1.2-2.1-fabric+forge+neo" = _TWBPYEyd;
         "pkg-26.3.0-2.1-fabric+forge+neo" = _dmXzrRDZ;
         "pkg-26.4.0-2.1-fabric+forge+neo" = _HtGn0InB;
-        "default" = _HtGn0InB;
+        "pkg-26.4.1-2.1-fabric+forge+neo" = _r8HOk3Ga;
+        "default" = _r8HOk3Ga;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wandering-trader-may-leave";

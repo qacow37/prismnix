@@ -261,6 +261,11 @@ let
             "file" = "shape-shifter-curse-addon-8.1.1.jar";
             "hash" = "sha512-kvZHsRtciiSPz3sqECnQWWbx9fJvocJVtDoPFD27cRbxZETxOOsRMrSz1TnDZtrom5paK/RbnbMeBTh3bbNKsQ==";
         };
+        _ADPEfFlt = {
+            "id" = "ADPEfFlt";
+            "file" = "shape-shifter-curse-addon-8.1.1+1.21.1.jar";
+            "hash" = "sha512-0bxlf5pDzOmpz/uRIqGUxVpcwLgEs14AXBvI4X8FYOrzAXRHY3DdIfkb9V4AvssnhZqzZ/mfE30b9/inj/Z1HA==";
+        };
     in {
         "LworypNJ" = _LworypNJ;
         "zWsJexDC" = _zWsJexDC;
@@ -314,9 +319,10 @@ let
         "Iz95NbKE" = _Iz95NbKE;
         "HfDO30do" = _HfDO30do;
         "s7V3Aipj" = _s7V3Aipj;
+        "ADPEfFlt" = _ADPEfFlt;
         "fabric-1.20.1" = _s7V3Aipj;
-        "fabric-1.21.1" = _Iz95NbKE;
-        "neoforge-1.21.1" = _Iz95NbKE;
+        "fabric-1.21.1" = _ADPEfFlt;
+        "neoforge-1.21.1" = _ADPEfFlt;
         "pkg-1.0.0" = _LworypNJ;
         "pkg-1.1.3" = _zWsJexDC;
         "pkg-1.1.3.1" = _b3HreUln;
@@ -369,7 +375,8 @@ let
         "pkg-8.0.1-dev.216+1.21.1" = _Iz95NbKE;
         "pkg-8.1.0" = _HfDO30do;
         "pkg-8.1.1" = _s7V3Aipj;
-        "default" = _s7V3Aipj;
+        "pkg-8.1.1+1.21.1" = _ADPEfFlt;
+        "default" = _ADPEfFlt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shape-shifter-curse-addon";

@@ -191,6 +191,16 @@ let
             "file" = "convenienteffects-v26.3.0-mc26.3.x+neoforge.jar";
             "hash" = "sha512-yYq2H6Cp/SiAqGyAER+++TRP6UugQDLy6YUYWarWg6EhRYa6rMB3HAjctT5ialSxu6BQJgbliJPSOoPKNN9zmw==";
         };
+        _251RTtee = {
+            "id" = "251RTtee";
+            "file" = "convenienteffects-v26.4.0-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-28sPGvttIali6aRyUPm1n94xpVfC4wxRjdZCt0KMssL5UM31N3QQrtm5HwO3Rywv7kqtTanRKHIJycoidlyPhA==";
+        };
+        _c1wQ781A = {
+            "id" = "c1wQ781A";
+            "file" = "convenienteffects-v26.4.0-mc26.4.x+fabric.jar";
+            "hash" = "sha512-GJ5Yo4hWmxLssd3fug6YmZJ+OPW6YBbr9BScq4a1kdPkbai+2JKp+k9B81S75JBh8gVQuSVyWIm/IKV3hEfANw==";
+        };
     in {
         "nMvBG6Pi" = _nMvBG6Pi;
         "EPOV6j9i" = _EPOV6j9i;
@@ -230,6 +240,8 @@ let
         "DEkTaTc2" = _DEkTaTc2;
         "XBT22iTe" = _XBT22iTe;
         "3yvFvSJs" = _3yvFvSJs;
+        "251RTtee" = _251RTtee;
+        "c1wQ781A" = _c1wQ781A;
         "fabric-1.21.1" = _K61EOYd0;
         "fabric-1.21.3" = _bGTM9IRO;
         "fabric-1.21.4" = _Qxf0s8Be;
@@ -245,6 +257,7 @@ let
         "fabric-1.20.1" = _1nkoCICi;
         "fabric-26.2" = _DEkTaTc2;
         "fabric-26.3" = _XBT22iTe;
+        "fabric-26.4" = _c1wQ781A;
         "neoforge-1.21.1" = _FpdaIV35;
         "neoforge-1.21.3" = _G0zK0WRV;
         "neoforge-1.21.4" = _Q9DGEcGo;
@@ -259,6 +272,7 @@ let
         "neoforge-26.1.2" = _1XWEYiDS;
         "neoforge-26.2" = _STYQMPwb;
         "neoforge-26.3" = _3yvFvSJs;
+        "neoforge-26.4" = _251RTtee;
         "forge-1.20.1" = _iwYxR2dv;
         "pkg-v21.1.0-1.21.1-Fabric" = _nMvBG6Pi;
         "pkg-v21.1.0-1.21.1-NeoForge" = _EPOV6j9i;
@@ -290,7 +304,8 @@ let
         "pkg-v20.1.0-1.20.1-Forge" = _iwYxR2dv;
         "pkg-26.2.0" = _DEkTaTc2;
         "pkg-26.3.0" = _3yvFvSJs;
-        "default" = _3yvFvSJs;
+        "pkg-26.4.0" = _c1wQ781A;
+        "default" = _c1wQ781A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "convenient-effects";

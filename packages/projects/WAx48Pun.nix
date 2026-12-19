@@ -246,6 +246,86 @@ let
             "file" = "better-party-x-xaeros-world-map-neoforge-26.3-1.0.3.jar";
             "hash" = "sha512-LJgNESkmr41bITXbmdW++MfzhmcY9RbTpfVXg/ippQjBMPr7c0BjeXkTkGGcO6lcZZjoUYQI6RvqGlEph9bUlg==";
         };
+        _RplrTN9i = {
+            "id" = "RplrTN9i";
+            "file" = "better-party-x-xaeros-world-map-fabric-26.4-1.0.4.jar";
+            "hash" = "sha512-NJH/FgtcEd8S0sPyPUxhDQ13neyIkb55UCEmm3GbBFlolH8y43BR6Zm9++UejWa65zkGEFWLElRsdXfpBmrEEQ==";
+        };
+        _xvpd814u = {
+            "id" = "xvpd814u";
+            "file" = "better-party-x-xaeros-world-map-fabric-26.3-1.0.4.jar";
+            "hash" = "sha512-NR9G1IDrVsp2yTSZBVBN+E86qA9Wdd/V1uMcfVbeObzVUXooYnjL95ddFTu3sy2BvYbUl4tlbAfAb3TD7muC/g==";
+        };
+        _kbqtRbXE = {
+            "id" = "kbqtRbXE";
+            "file" = "better-party-x-xaeros-world-map-fabric-26.2-1.0.4.jar";
+            "hash" = "sha512-6xoImJymYdO81GGTe+LgRvwo0vlptZthjBfyk9H5zPHoCjnHr/JQWTvIiNewoeeWA6PYw/39VzjcoZKC3Y2j0w==";
+        };
+        _CAMHGWAZ = {
+            "id" = "CAMHGWAZ";
+            "file" = "better-party-x-xaeros-world-map-fabric-26.1-1.0.4.jar";
+            "hash" = "sha512-IUbjf2w9D//j439EWuWqbUQVOTUsjqj2sM9g8TpME9eOzCo6zgfIYwNC/uitjwjP7GlEhy9SdsTwI4DhccAGvA==";
+        };
+        _nOAv2Xcu = {
+            "id" = "nOAv2Xcu";
+            "file" = "better-party-x-xaeros-world-map-fabric-1.21.1-1.0.4.jar";
+            "hash" = "sha512-RfJkSLqANcFvgybJ2UarQKJSDrNzLiHwCkt0uRNYeAPOrHL8SEsfcr66LBkvatxskuC1hQxqI3wjJVEQMP2Ovw==";
+        };
+        _c6snA7T7 = {
+            "id" = "c6snA7T7";
+            "file" = "better-party-x-xaeros-world-map-fabric-1.20.1-1.0.4.jar";
+            "hash" = "sha512-QGr1OpK+3uBcrrn/D369wyL0vtroDn6FEv1fyIDHWwCX8hs8A30VSjRPlXFKO9l/7Wl3yoY4jKDBESe0HH+Yyg==";
+        };
+        _n9ZQb6Kt = {
+            "id" = "n9ZQb6Kt";
+            "file" = "better-party-x-xaeros-world-map-forge-26.3-1.0.4.jar";
+            "hash" = "sha512-z3oiq59PNX+ubLld1tqRIBvFDUYVI/Li8BGpSn3XjrRx1Zi9XQIJWk3GMdMdD+x/ay6MQeUY2WzZ7pynlJWOmA==";
+        };
+        _ObUSSX1v = {
+            "id" = "ObUSSX1v";
+            "file" = "better-party-x-xaeros-world-map-forge-26.2-1.0.4.jar";
+            "hash" = "sha512-q1cPY/NeMtPITD5nbSIaGDKnFc1WslyLNKheaAYOBpjknbRthD2LfUbIWcIfPQRW2w7/iH/Con3wxQSXLsfRHg==";
+        };
+        _PS60q1Zk = {
+            "id" = "PS60q1Zk";
+            "file" = "better-party-x-xaeros-world-map-forge-26.1.2-1.0.4.jar";
+            "hash" = "sha512-+0G/x24Blu0TEjd5R6P5LNZfD7o956HtjYTlqTqrsGEbTxluvf61pm0NABSJD9j1Kktc/j2wNeEM3YsM6zrvbw==";
+        };
+        _gyJJywdV = {
+            "id" = "gyJJywdV";
+            "file" = "better-party-x-xaeros-world-map-forge-1.21.1-1.0.4.jar";
+            "hash" = "sha512-1+PzGRQeDJ2epCkyfAxOKZRtSPS+6v48zOmbNdsz3zlEUpStq4AbHbwfZQ7vXWNJ2mu/qbsCNXicHygRW8+7RA==";
+        };
+        _gDy8IR2j = {
+            "id" = "gDy8IR2j";
+            "file" = "better-party-x-xaeros-world-map-forge-1.20.1-1.0.4.jar";
+            "hash" = "sha512-EvV1YNyjD8bfUSgX2+mC5s9OaimQzOt5K6/99uorMqj/wEOEl4pcU38a5cofF6JHdLGXOyx/0/WxDlo15Aq5mg==";
+        };
+        _vQocc5Op = {
+            "id" = "vQocc5Op";
+            "file" = "better-party-x-xaeros-world-map-neoforge-26.4-1.0.4.jar";
+            "hash" = "sha512-Bv2TbBWDzB/w+5TRIwSIdp5bmaJ2km4MVCgD8Bh9s+bKrmVEjZZKsFlgcxEehfyaQnHFbdKoUEqd0Q4oRfFK2g==";
+        };
+        _S3hM9eoo = {
+            "id" = "S3hM9eoo";
+            "file" = "better-party-x-xaeros-world-map-neoforge-26.3-1.0.4.jar";
+            "hash" = "sha512-MbMbvFIg3fRw/dgyWNfRrcp1JwO6uipV7ItVjg1rmvr6ysUmOQ8RusKjBcQ/ePxUgJTnY7S+qFJOTl4F08cD6Q==";
+        };
+        _YPP8RGdK = {
+            "id" = "YPP8RGdK";
+            "file" = "better-party-x-xaeros-world-map-neoforge-26.2-1.0.4.jar";
+            "hash" = "sha512-4yVjCXkwClFif/JKlNXMwfKvC7atv0MlBie4X2QxO2GuyWrgmnJFgpUeYa/VaVHR+jTGYcNmmo/vaOhvCv3zUA==";
+        };
+        _OL6LTUNQ = {
+            "id" = "OL6LTUNQ";
+            "file" = "better-party-x-xaeros-world-map-neoforge-26.1.2-1.0.4.jar";
+            "hash" = "sha512-j641wa9AM7gfx1K6ghi5EgYmj2LK8It/sx1kTOlSUpnr7FY/txIpK1QlT/7bgd7oWnLGXVa56LivmZH6QTc3PA==";
+        };
+        _rJsnlKEx = {
+            "id" = "rJsnlKEx";
+            "file" = "better-party-x-xaeros-world-map-neoforge-1.21.1-1.0.4.jar";
+            "hash" = "sha512-bqbLqVxiFHVSWv5CtZK5C1p3aFZ+00M8BeQfhmHdBQd1D0UWlu4pdCwrAN72DzR5Bd8z4pBttqf87u3LDQaQWQ==";
+        };
     in {
         "ewCOih9p" = _ewCOih9p;
         "PHWu5Zma" = _PHWu5Zma;
@@ -296,27 +376,46 @@ let
         "kNAxHyRx" = _kNAxHyRx;
         "laKl5Rku" = _laKl5Rku;
         "JF1fGFO5" = _JF1fGFO5;
-        "neoforge-26.2" = _laKl5Rku;
-        "neoforge-1.21.1" = _EmwIrcjW;
-        "neoforge-26.1.2" = _kNAxHyRx;
-        "neoforge-26.3" = _JF1fGFO5;
-        "forge-26.2" = _GTybeChc;
-        "forge-26.1.2" = _7FP5SLr0;
-        "forge-1.21.1" = _JVEUOXF8;
-        "forge-1.20.1" = _uWwGozBI;
-        "forge-26.3" = _oTC0iGDN;
-        "fabric-26.2" = _5iYlvYMm;
-        "fabric-26.1" = _2BdUoTsX;
-        "fabric-26.1.1" = _2BdUoTsX;
-        "fabric-26.1.2" = _2BdUoTsX;
-        "fabric-1.21.1" = _tORdeuFu;
-        "fabric-1.20.1" = _wCgJSUlR;
-        "fabric-26.3" = _K9jAOSzo;
+        "RplrTN9i" = _RplrTN9i;
+        "xvpd814u" = _xvpd814u;
+        "kbqtRbXE" = _kbqtRbXE;
+        "CAMHGWAZ" = _CAMHGWAZ;
+        "nOAv2Xcu" = _nOAv2Xcu;
+        "c6snA7T7" = _c6snA7T7;
+        "n9ZQb6Kt" = _n9ZQb6Kt;
+        "ObUSSX1v" = _ObUSSX1v;
+        "PS60q1Zk" = _PS60q1Zk;
+        "gyJJywdV" = _gyJJywdV;
+        "gDy8IR2j" = _gDy8IR2j;
+        "vQocc5Op" = _vQocc5Op;
+        "S3hM9eoo" = _S3hM9eoo;
+        "YPP8RGdK" = _YPP8RGdK;
+        "OL6LTUNQ" = _OL6LTUNQ;
+        "rJsnlKEx" = _rJsnlKEx;
+        "neoforge-26.2" = _YPP8RGdK;
+        "neoforge-1.21.1" = _rJsnlKEx;
+        "neoforge-26.1.2" = _OL6LTUNQ;
+        "neoforge-26.3" = _S3hM9eoo;
+        "neoforge-26.4" = _vQocc5Op;
+        "forge-26.2" = _ObUSSX1v;
+        "forge-26.1.2" = _PS60q1Zk;
+        "forge-1.21.1" = _gyJJywdV;
+        "forge-1.20.1" = _gDy8IR2j;
+        "forge-26.3" = _n9ZQb6Kt;
+        "fabric-26.2" = _kbqtRbXE;
+        "fabric-26.1" = _CAMHGWAZ;
+        "fabric-26.1.1" = _CAMHGWAZ;
+        "fabric-26.1.2" = _CAMHGWAZ;
+        "fabric-1.21.1" = _nOAv2Xcu;
+        "fabric-1.20.1" = _c6snA7T7;
+        "fabric-26.3" = _xvpd814u;
+        "fabric-26.4" = _RplrTN9i;
         "pkg-1.0.0" = _hBGojQvm;
         "pkg-1.0.1" = _ZinIVRn2;
         "pkg-1.0.2" = _5PbF1gyQ;
         "pkg-1.0.3" = _JF1fGFO5;
-        "default" = _JF1fGFO5;
+        "pkg-1.0.4" = _rJsnlKEx;
+        "default" = _rJsnlKEx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-party-x-xaeros-world-map";

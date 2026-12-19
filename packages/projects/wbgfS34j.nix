@@ -216,6 +216,11 @@ let
             "file" = "FramedBlocks-10.6.3.jar";
             "hash" = "sha512-LulONZHksRfU3OzlPkEXiPiaHnUoZ69U/1bp2sI5GjoWY0iUMP5wbeggFTvfGub9obwB/gUO9Ths8B/B2blpFw==";
         };
+        _F1SeKa4u = {
+            "id" = "F1SeKa4u";
+            "file" = "FramedBlocks-11.4.1.jar";
+            "hash" = "sha512-0jkt3hVMNy8oq7nQ3ipLv07EBVvRZ/Qjbl0Zoykrcv7nKSbLgWTvaiXAIJuITYp4k9tVQY05/dE+YresZ0G87w==";
+        };
     in {
         "Df87ktRk" = _Df87ktRk;
         "6mUloCsT" = _6mUloCsT;
@@ -260,6 +265,7 @@ let
         "7q0O68ub" = _7q0O68ub;
         "HKuGyb68" = _HKuGyb68;
         "5g0Yxvfb" = _5g0Yxvfb;
+        "F1SeKa4u" = _F1SeKa4u;
         "forge-1.16.5" = _Df87ktRk;
         "forge-1.18.2" = _6mUloCsT;
         "forge-1.19.2" = _6MJCf25K;
@@ -269,7 +275,7 @@ let
         "neoforge-1.21.1" = _5g0Yxvfb;
         "neoforge-26.1" = _pg1vcaRM;
         "neoforge-26.1.1" = _CNDyv3iO;
-        "neoforge-26.1.2" = _HKuGyb68;
+        "neoforge-26.1.2" = _F1SeKa4u;
         "pkg-2.16.3" = _Df87ktRk;
         "pkg-5.11.5" = _6mUloCsT;
         "pkg-6.8.6" = _6MJCf25K;
@@ -313,7 +319,8 @@ let
         "pkg-11.3.3" = _7q0O68ub;
         "pkg-11.4.0" = _HKuGyb68;
         "pkg-10.6.3" = _5g0Yxvfb;
-        "default" = _5g0Yxvfb;
+        "pkg-11.4.1" = _F1SeKa4u;
+        "default" = _F1SeKa4u;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "framedblocks";

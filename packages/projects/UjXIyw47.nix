@@ -316,6 +316,11 @@ let
             "file" = "shulkerdropstwo-26.4.0-3.7.jar";
             "hash" = "sha512-Y6DcX4gh3VEYSNCHfbpTyuTdsPwzG6cGEdYoQ0fyHoVA1dr+l0pXN3W7MsM6h9vhczp3cbwcBxZDvSyios1NXA==";
         };
+        _KPy0BzAI = {
+            "id" = "KPy0BzAI";
+            "file" = "shulkerdropstwo-26.4.1-3.7.jar";
+            "hash" = "sha512-QW8ZzCE15snh6nl+SXiOmKzBXUW6BYUOS30ABoS3FW53dOprswgwF07NMGXSwCrjaCK125X+zVlyvQQI6WwJdg==";
+        };
     in {
         "zFO8e7wM" = _zFO8e7wM;
         "zAwwPQ51" = _zAwwPQ51;
@@ -380,6 +385,7 @@ let
         "uQVlHLmU" = _uQVlHLmU;
         "KL6A4nyT" = _KL6A4nyT;
         "eHeTehnZ" = _eHeTehnZ;
+        "KPy0BzAI" = _KPy0BzAI;
         "fabric-1.16.5" = _x8jPV8fi;
         "fabric-1.18.2" = _zFrpQMw1;
         "fabric-1.19.2" = _nDp6glu3;
@@ -410,6 +416,7 @@ let
         "fabric-26.2" = _x00LITGR;
         "fabric-26.3" = _uQVlHLmU;
         "fabric-26.4" = _eHeTehnZ;
+        "fabric-26.4.1" = _KPy0BzAI;
         "forge-1.16.5" = _XsxJXK2n;
         "forge-1.18.2" = _zFrpQMw1;
         "forge-1.19.2" = _nDp6glu3;
@@ -438,6 +445,7 @@ let
         "forge-26.2" = _x00LITGR;
         "forge-26.3" = _uQVlHLmU;
         "forge-26.4" = _eHeTehnZ;
+        "forge-26.4.1" = _KPy0BzAI;
         "quilt-1.18.2" = _zFrpQMw1;
         "quilt-1.19.2" = _nDp6glu3;
         "quilt-1.19.3" = _oJQCCfSG;
@@ -467,6 +475,7 @@ let
         "quilt-26.2" = _x00LITGR;
         "quilt-26.3" = _uQVlHLmU;
         "quilt-26.4" = _eHeTehnZ;
+        "quilt-26.4.1" = _KPy0BzAI;
         "neoforge-1.20.2" = _rgu59rCE;
         "neoforge-1.20.1" = _f1Ka0jpA;
         "neoforge-1.20.3" = _ASVLBAKR;
@@ -491,6 +500,7 @@ let
         "neoforge-26.2" = _x00LITGR;
         "neoforge-26.3" = _uQVlHLmU;
         "neoforge-26.4" = _eHeTehnZ;
+        "neoforge-26.4.1" = _KPy0BzAI;
         "pkg-1.16.5-2.1-fabric" = _zFO8e7wM;
         "pkg-1.18.2-2.1-fabric" = _zAwwPQ51;
         "pkg-1.19.2-2.3-fabric" = _IeM9S5Tw;
@@ -554,7 +564,8 @@ let
         "pkg-26.3.0-3.7-fabric+forge+neo" = _uQVlHLmU;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _KL6A4nyT;
         "pkg-26.4.0-3.7-fabric+forge+neo" = _eHeTehnZ;
-        "default" = _eHeTehnZ;
+        "pkg-26.4.1-3.7-fabric+forge+neo" = _KPy0BzAI;
+        "default" = _KPy0BzAI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shulker-drops-two";

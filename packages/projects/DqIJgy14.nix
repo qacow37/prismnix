@@ -311,6 +311,11 @@ let
             "file" = "bouncierbeds-26.4.0-2.6.jar";
             "hash" = "sha512-O4aNEgHT43C4AkbQk9IxCHALe4cvAQfjKA7hjX+GGPhRvbYys1T1K+9XotVxkr6Kd1cA3JMyFOiAns4pQIVmAQ==";
         };
+        _mx7pVz8B = {
+            "id" = "mx7pVz8B";
+            "file" = "bouncierbeds-26.4.1-2.6.jar";
+            "hash" = "sha512-py1vTcDUemvuy6l+9EBDOKkGG7DaKhScGr5fNI0PE8nopZYlu0NvJc9iuN7puLIaCp17/0iV/Rnl1Bo2X6GiFw==";
+        };
     in {
         "fEEjXzvD" = _fEEjXzvD;
         "ORanJWGb" = _ORanJWGb;
@@ -374,6 +379,7 @@ let
         "SbFLlDE6" = _SbFLlDE6;
         "6dfZ5BNH" = _6dfZ5BNH;
         "8ju2pYFD" = _8ju2pYFD;
+        "mx7pVz8B" = _mx7pVz8B;
         "fabric-1.16.5" = _slyQnjvB;
         "fabric-1.18.2" = _wjOY3wFW;
         "fabric-1.19.2" = _agkRydNp;
@@ -404,6 +410,7 @@ let
         "fabric-26.2" = _vqJUgIch;
         "fabric-26.3" = _SbFLlDE6;
         "fabric-26.4" = _8ju2pYFD;
+        "fabric-26.4.1" = _mx7pVz8B;
         "forge-1.16.5" = _FXCKSWY3;
         "forge-1.18.2" = _wjOY3wFW;
         "forge-1.19.2" = _agkRydNp;
@@ -432,6 +439,7 @@ let
         "forge-26.2" = _vqJUgIch;
         "forge-26.3" = _SbFLlDE6;
         "forge-26.4" = _8ju2pYFD;
+        "forge-26.4.1" = _mx7pVz8B;
         "quilt-1.18.2" = _wjOY3wFW;
         "quilt-1.19.2" = _agkRydNp;
         "quilt-1.19.3" = _d5c8zhOZ;
@@ -461,6 +469,7 @@ let
         "quilt-26.2" = _vqJUgIch;
         "quilt-26.3" = _SbFLlDE6;
         "quilt-26.4" = _8ju2pYFD;
+        "quilt-26.4.1" = _mx7pVz8B;
         "neoforge-1.20.2" = _L4cgSpqV;
         "neoforge-1.20.1" = _ilrpslhP;
         "neoforge-1.20.3" = _qt204cxV;
@@ -485,6 +494,7 @@ let
         "neoforge-26.2" = _vqJUgIch;
         "neoforge-26.3" = _SbFLlDE6;
         "neoforge-26.4" = _8ju2pYFD;
+        "neoforge-26.4.1" = _mx7pVz8B;
         "pkg-1.16.5-1.4-fabric" = _fEEjXzvD;
         "pkg-1.18.2-1.4-fabric" = _ORanJWGb;
         "pkg-1.19.2-1.5-fabric" = _N82rZ902;
@@ -547,7 +557,8 @@ let
         "pkg-26.3.0-2.6-fabric+forge+neo" = _SbFLlDE6;
         "pkg-26.1.2-2.6-fabric+forge+neo" = _6dfZ5BNH;
         "pkg-26.4.0-2.6-fabric+forge+neo" = _8ju2pYFD;
-        "default" = _8ju2pYFD;
+        "pkg-26.4.1-2.6-fabric+forge+neo" = _mx7pVz8B;
+        "default" = _mx7pVz8B;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bouncier-beds";

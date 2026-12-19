@@ -501,6 +501,11 @@ let
             "file" = "camera-neoforge-1.1.11+26.4.jar";
             "hash" = "sha512-YInjIPyYdmgxOzt4DQEXENHG7TWW5TLw4PZ5cCShS3DYs3azv++5Z45pseb48GqCzRAoob9mMyRxrrpFpcfhqA==";
         };
+        _hiTrjcxI = {
+            "id" = "hiTrjcxI";
+            "file" = "camera-neoforge-1.1.12+26.4.1.jar";
+            "hash" = "sha512-xctcfOhCgP2k8Dd0iJw3y/etEpgbOYynv1Ci6iMro3J3KDqs/G2Wk4myzLqpI4I5g+UYS4sqc+0Fmaj3rKggvg==";
+        };
     in {
         "uz5YoD2L" = _uz5YoD2L;
         "Yq0N89iQ" = _Yq0N89iQ;
@@ -602,6 +607,7 @@ let
         "OQnOAb0w" = _OQnOAb0w;
         "fYABoziv" = _fYABoziv;
         "kEG7qMSW" = _kEG7qMSW;
+        "hiTrjcxI" = _hiTrjcxI;
         "forge-1.19" = _9FyJYfi5;
         "forge-1.19.1" = _yBpL5DFm;
         "forge-1.19.2" = _pvvy7VBU;
@@ -635,7 +641,8 @@ let
         "neoforge-26.1.2" = _6i8hzXoA;
         "neoforge-26.2" = _OQnOAb0w;
         "neoforge-26.3" = _fYABoziv;
-        "neoforge-26.4" = _kEG7qMSW;
+        "neoforge-26.4" = _hiTrjcxI;
+        "neoforge-26.4.1" = _hiTrjcxI;
         "pkg-forge-1.19-1.0.2" = _uz5YoD2L;
         "pkg-forge-1.19-1.0.3" = _Yq0N89iQ;
         "pkg-forge-1.19-1.0.4" = _Dq5KUxuI;
@@ -728,7 +735,8 @@ let
         "pkg-neoforge-1.1.11+26.2" = _OQnOAb0w;
         "pkg-neoforge-1.1.11+26.3" = _fYABoziv;
         "pkg-neoforge-1.1.11+26.4" = _kEG7qMSW;
-        "default" = _kEG7qMSW;
+        "pkg-neoforge-1.1.12+26.4.1" = _hiTrjcxI;
+        "default" = _hiTrjcxI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "camera-mod";

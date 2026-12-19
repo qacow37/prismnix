@@ -126,6 +126,16 @@ let
             "file" = "Insights-6.23.0.jar";
             "hash" = "sha512-K559P3OdrriCQa5Li6nAchNIc6j6YtnuGrXD7MLKKyuzgexS5eDL+XnuUUSm3pAYGlLgD+AJhNAJTu8Jwxy9NQ==";
         };
+        _43StSJzT = {
+            "id" = "43StSJzT";
+            "file" = "Insights-6.23.1.jar";
+            "hash" = "sha512-unH6sFnpo5f/s6a/Br8UWcv3iqa7MgacGlNI/IIN9LIgeqJk0pIRjQ8UaAUpbYJYNuGSabTSsYFg8zgfP22J8g==";
+        };
+        _oFgvIm04 = {
+            "id" = "oFgvIm04";
+            "file" = "Insights-6.24.0.jar";
+            "hash" = "sha512-lfJUi2jQNgB3rIH/chP1zG5yLPLzhAqskYhxgqQ/tHrpyiQ6LiQzekFSSfk0ZUWtnXGwJPvTazt6I0tiws5N6A==";
+        };
     in {
         "WVjgJNji" = _WVjgJNji;
         "SMpOIgvv" = _SMpOIgvv;
@@ -152,6 +162,8 @@ let
         "aXXWeiID" = _aXXWeiID;
         "LmwpPjFI" = _LmwpPjFI;
         "WgFfLAUj" = _WgFfLAUj;
+        "43StSJzT" = _43StSJzT;
+        "oFgvIm04" = _oFgvIm04;
         "paper-1.19.1" = _GyrrJOtv;
         "paper-1.19.2" = _GyrrJOtv;
         "paper-1.19" = _GyrrJOtv;
@@ -170,7 +182,9 @@ let
         "paper-1.21.11" = _LmwpPjFI;
         "paper-26.1.2" = _LmwpPjFI;
         "paper-26.2" = _LmwpPjFI;
-        "paper-26.3" = _WgFfLAUj;
+        "paper-26.3" = _43StSJzT;
+        "paper-26.4" = _oFgvIm04;
+        "paper-26.4.1" = _oFgvIm04;
         "purpur-1.19.1" = _GyrrJOtv;
         "purpur-1.19.2" = _GyrrJOtv;
         "purpur-1.19" = _GyrrJOtv;
@@ -189,12 +203,16 @@ let
         "purpur-1.21.11" = _LmwpPjFI;
         "purpur-26.1.2" = _LmwpPjFI;
         "purpur-26.2" = _LmwpPjFI;
-        "purpur-26.3" = _WgFfLAUj;
+        "purpur-26.3" = _43StSJzT;
+        "purpur-26.4" = _oFgvIm04;
+        "purpur-26.4.1" = _oFgvIm04;
         "folia-1.21.10" = _JT79aP96;
         "folia-1.21.11" = _LmwpPjFI;
         "folia-26.1.2" = _LmwpPjFI;
         "folia-26.2" = _LmwpPjFI;
-        "folia-26.3" = _WgFfLAUj;
+        "folia-26.3" = _43StSJzT;
+        "folia-26.4" = _oFgvIm04;
+        "folia-26.4.1" = _oFgvIm04;
         "pkg-6.13.0" = _WVjgJNji;
         "pkg-6.14.0" = _SMpOIgvv;
         "pkg-6.14.1" = _sf57uVUH;
@@ -219,7 +237,9 @@ let
         "pkg-6.22.2" = _aXXWeiID;
         "pkg-6.22.3" = _LmwpPjFI;
         "pkg-6.23.0" = _WgFfLAUj;
-        "default" = _WgFfLAUj;
+        "pkg-6.23.1" = _43StSJzT;
+        "pkg-6.24.0" = _oFgvIm04;
+        "default" = _oFgvIm04;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "insights";

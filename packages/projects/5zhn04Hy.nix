@@ -206,6 +206,11 @@ let
             "file" = "Opticores-v1.1.2.3+26.x-fabric.jar";
             "hash" = "sha512-VprU/UEe0o2J82nFIpP2leSGF+Ek6ZJmKmznJ/52hzhtNnoKflwLT5cBwOf/5CaI5H3kleBGBYTFwIaxbU6cIg==";
         };
+        _ZTgQjSk8 = {
+            "id" = "ZTgQjSk8";
+            "file" = "Opticores-v1.1.2.4+26.x-fabric.jar";
+            "hash" = "sha512-QFcM1cKJPn+51j3JUVHXan2Cagksvq/RMpiDzeAZdoPzjfKhEBUtROQbnXeSvTqrYF2neOw98W21tErn4fq5uQ==";
+        };
     in {
         "ASCVXdTN" = _ASCVXdTN;
         "xt4XTsZc" = _xt4XTsZc;
@@ -248,6 +253,7 @@ let
         "EalvuRNs" = _EalvuRNs;
         "sbdTwFjU" = _sbdTwFjU;
         "gjkSs3cB" = _gjkSs3cB;
+        "ZTgQjSk8" = _ZTgQjSk8;
         "neoforge-1.21.1" = _sdoLjZoP;
         "neoforge-1.21.2" = _sdoLjZoP;
         "neoforge-1.21.3" = _sdoLjZoP;
@@ -292,18 +298,19 @@ let
         "fabric-1.21.9" = _tpXamHyq;
         "fabric-1.21.10" = _tpXamHyq;
         "fabric-1.21.11" = _tpXamHyq;
-        "fabric-26.1" = _gjkSs3cB;
-        "fabric-26.1.1" = _gjkSs3cB;
-        "fabric-26.1.2" = _gjkSs3cB;
-        "fabric-26.2" = _gjkSs3cB;
-        "fabric-26.3" = _gjkSs3cB;
+        "fabric-26.1" = _ZTgQjSk8;
+        "fabric-26.1.1" = _ZTgQjSk8;
+        "fabric-26.1.2" = _ZTgQjSk8;
+        "fabric-26.2" = _ZTgQjSk8;
+        "fabric-26.3" = _ZTgQjSk8;
         "fabric-1.20.1" = _79B2RlvL;
         "fabric-1.20.2" = _79B2RlvL;
         "fabric-1.20.3" = _79B2RlvL;
         "fabric-1.20.4" = _79B2RlvL;
         "fabric-1.20.5" = _79B2RlvL;
         "fabric-1.20.6" = _79B2RlvL;
-        "fabric-26.4" = _gjkSs3cB;
+        "fabric-26.4" = _ZTgQjSk8;
+        "fabric-26.4.1" = _ZTgQjSk8;
         "pkg-1.0.0" = _ASCVXdTN;
         "pkg-1.0.1" = _xt4XTsZc;
         "pkg-1.0.2" = _r8jyZzgf;
@@ -333,7 +340,8 @@ let
         "pkg-v1.1.3.0+26.x-alpha.2-fabric" = _EalvuRNs;
         "pkg-1.2.0+26.x-neoforge" = _sbdTwFjU;
         "pkg-v1.1.2.3+26.x-fabric" = _gjkSs3cB;
-        "default" = _gjkSs3cB;
+        "pkg-v1.1.2.4+26.x-fabric" = _ZTgQjSk8;
+        "default" = _ZTgQjSk8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "opticores";

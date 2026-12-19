@@ -66,6 +66,11 @@ let
             "file" = "FancyNpcsModel-1.2.0+13.jar";
             "hash" = "sha512-mX+6sMA6qzccUfYl291slVBYhPDeCIXMlZOjvrc/JOrcPB+qJEhMPaAQd1sF6AO6xd+WCCsT5kojGtcDV5MsBw==";
         };
+        _GhiDs5ks = {
+            "id" = "GhiDs5ks";
+            "file" = "FancyNpcsModel-1.2.0+14.jar";
+            "hash" = "sha512-3TwiYpb/QE4Mms27WqUqv3iJzEtxh2WsCIvQS9ZTjklZskgogKJwWK5Om6eObvkqHUXanivr8bpkfih4g0qydQ==";
+        };
     in {
         "ZNnDvMcm" = _ZNnDvMcm;
         "vM6S9FWX" = _vM6S9FWX;
@@ -80,12 +85,15 @@ let
         "sSs8xy4n" = _sSs8xy4n;
         "Ro2iHFHr" = _Ro2iHFHr;
         "bUV8TtFp" = _bUV8TtFp;
+        "GhiDs5ks" = _GhiDs5ks;
         "folia-26.1.2" = _ujt5spFO;
         "folia-26.2" = _Ro2iHFHr;
         "folia-26.3" = _bUV8TtFp;
+        "folia-26.4.1" = _GhiDs5ks;
         "paper-26.1.2" = _ujt5spFO;
         "paper-26.2" = _Ro2iHFHr;
         "paper-26.3" = _bUV8TtFp;
+        "paper-26.4.1" = _GhiDs5ks;
         "pkg-0.0.1+3" = _ZNnDvMcm;
         "pkg-0.0.1+4" = _vM6S9FWX;
         "pkg-0.0.1+5" = _uIg9zrSz;
@@ -99,7 +107,8 @@ let
         "pkg-1.2.0" = _sSs8xy4n;
         "pkg-1.2.0+11" = _Ro2iHFHr;
         "pkg-1.2.0+13" = _bUV8TtFp;
-        "default" = _bUV8TtFp;
+        "pkg-1.2.0+14" = _GhiDs5ks;
+        "default" = _GhiDs5ks;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancynpcscustommodels";

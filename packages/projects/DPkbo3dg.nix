@@ -331,6 +331,11 @@ let
             "file" = "dragondropselytra-26.4.0-3.7.jar";
             "hash" = "sha512-2dSMWM/uYWsVc2usUbqwdW/ssINiwwR/02faowexbFOslIAZiRAe+u6PTC3FsMkkXqJXSzGUuvGyMdsTlJgClA==";
         };
+        _L95muCp8 = {
+            "id" = "L95muCp8";
+            "file" = "dragondropselytra-26.4.1-3.7.jar";
+            "hash" = "sha512-eTOYL2k2LLqd4tH3c2DYBHAbf/zgKhRdvZrmyTUtJCubBibKi1B/i5dbOFtEvsVYWom2SGaAfwcRCXrBNNXNTQ==";
+        };
     in {
         "QAwErNSR" = _QAwErNSR;
         "a4rID9G0" = _a4rID9G0;
@@ -398,6 +403,7 @@ let
         "O4utKM2i" = _O4utKM2i;
         "Oq82bGLP" = _Oq82bGLP;
         "tjzq1d4h" = _tjzq1d4h;
+        "L95muCp8" = _L95muCp8;
         "fabric-1.16.5" = _Wp4Z1Yo7;
         "fabric-1.18.2" = _XSYau9jZ;
         "fabric-1.19.2" = _iqH582EL;
@@ -428,6 +434,7 @@ let
         "fabric-26.2" = _27rLrwFe;
         "fabric-26.3" = _O4utKM2i;
         "fabric-26.4" = _tjzq1d4h;
+        "fabric-26.4.1" = _L95muCp8;
         "forge-1.16.5" = _2Em9SOE2;
         "forge-1.18.2" = _XSYau9jZ;
         "forge-1.19.2" = _iqH582EL;
@@ -456,6 +463,7 @@ let
         "forge-26.2" = _27rLrwFe;
         "forge-26.3" = _O4utKM2i;
         "forge-26.4" = _tjzq1d4h;
+        "forge-26.4.1" = _L95muCp8;
         "quilt-1.18.2" = _XSYau9jZ;
         "quilt-1.19.2" = _iqH582EL;
         "quilt-1.19.3" = _rblmPR4N;
@@ -485,6 +493,7 @@ let
         "quilt-26.2" = _27rLrwFe;
         "quilt-26.3" = _O4utKM2i;
         "quilt-26.4" = _tjzq1d4h;
+        "quilt-26.4.1" = _L95muCp8;
         "neoforge-1.20.2" = _RMit1Ay1;
         "neoforge-1.20.1" = _eELGbE4W;
         "neoforge-1.20.3" = _80N5oW0w;
@@ -509,6 +518,7 @@ let
         "neoforge-26.2" = _27rLrwFe;
         "neoforge-26.3" = _O4utKM2i;
         "neoforge-26.4" = _tjzq1d4h;
+        "neoforge-26.4.1" = _L95muCp8;
         "pkg-1.16.5-1.8-fabric" = _QAwErNSR;
         "pkg-1.18.2-1.8-fabric" = _a4rID9G0;
         "pkg-1.19.2-1.9-fabric" = _ZDMiRueu;
@@ -575,7 +585,8 @@ let
         "pkg-26.3.0-3.7-fabric+forge+neo" = _O4utKM2i;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _Oq82bGLP;
         "pkg-26.4.0-3.7-fabric+forge+neo" = _tjzq1d4h;
-        "default" = _tjzq1d4h;
+        "pkg-26.4.1-3.7-fabric+forge+neo" = _L95muCp8;
+        "default" = _L95muCp8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dragon-drops-elytra";

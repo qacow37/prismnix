@@ -1591,6 +1591,166 @@ let
             "file" = "ExtraBiomes-forge-v3.20.0-beta-3-1.20.1.jar";
             "hash" = "sha512-O37+OPZlt1y+0qhBm55F8adPdHxnzgApjoHWNCt4wjPtu9EgyS5FHrDbOMoDqkl5Vfu6KfxzGasdScWFruYbyA==";
         };
+        _GptBCe8t = {
+            "id" = "GptBCe8t";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-26.4.jar";
+            "hash" = "sha512-ZbWoW7p6zMJ1wQgNvB1NW/DDaniIdRfvMHXrOvE4TL+f53dZTkIsfXmUuuOJD4DSg6z9aps8k+XQ4Sq4Zf0F4g==";
+        };
+        _EGkdeorE = {
+            "id" = "EGkdeorE";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-26.4.jar";
+            "hash" = "sha512-MF/1Uyrmb/VfZxHS16ktrGwGoWJ2UasS4ePCPArOvNxatYubL0srcjwl/iXriS6wt8yzABd8ssN8yby/m2sUtQ==";
+        };
+        _PeGJRXRc = {
+            "id" = "PeGJRXRc";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-26.3.jar";
+            "hash" = "sha512-tuCoUNEcQZceVKpu3BS+uqM/pz3MY2QBYeG46WhaMHZPgVDql/s5f4328Z+Lom8UX9IiIUQEJVhZqYJ5MBtOPQ==";
+        };
+        _uky9VQ1y = {
+            "id" = "uky9VQ1y";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-26.3.jar";
+            "hash" = "sha512-x+cej64o4fjPIgDgRNP+JsHhh/qTf++82CUTHiI0SEFreokXKmHZr1fxQonpVh2c6IlNjAOsbQRP3QBuRk4Muw==";
+        };
+        _SRuXRUvm = {
+            "id" = "SRuXRUvm";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-26.2.jar";
+            "hash" = "sha512-Ux3V4f1MmzTEGxhwr7zXJb9mYYuM/3tR1HUb79VJO4M1Sc9wMsw42IIZWdE7vyzMkAm1u+9LKAIkNFu6MNDlJA==";
+        };
+        _cQZSW2FS = {
+            "id" = "cQZSW2FS";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-26.2.jar";
+            "hash" = "sha512-gDEHv+Bo2YYy6h+xQcT2TbuJwFTTtqWnTkX4umgIyfRWxwHgmMlwf+Bw/qZPTk3eYwH8q06QFYdXtWuGsBZ+bg==";
+        };
+        _XuYC6tUT = {
+            "id" = "XuYC6tUT";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-26.1.2.jar";
+            "hash" = "sha512-AuZBB8+tOdC6veCXwA7MHJGo77jSMbPgwmEIJi1YxxeosVqhvI55Yy3G2vt5Nmz6pqa3+ey+3zElRyF1RnPuAA==";
+        };
+        _TozyhRym = {
+            "id" = "TozyhRym";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-26.1.2.jar";
+            "hash" = "sha512-ZJj9/+h3rZgDstzPLL7ZkeJ7oIGFAuBWLwki6e0Y8ktHospXs/xbsonV0SA/lOqyRmgXn70BJXUncDbCaz4aAQ==";
+        };
+        _6DoTXv7G = {
+            "id" = "6DoTXv7G";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-1.21.11.jar";
+            "hash" = "sha512-Lh9uKNh8YqP5V00Suh1dzHS5apzsqqjBE0aQMFkTklXxyMm/dbEAPdt2DxfYBw0w3XrmOziWoI9i+QsS5c7pbw==";
+        };
+        _GVjIqjoZ = {
+            "id" = "GVjIqjoZ";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.21.11.jar";
+            "hash" = "sha512-lMSssRCKE7uRaKM8THANMtyNPXuKXiL4nu5c8oBWztPWlLrUTYwpk51yilypCX19Ziv202ZYqJ72vxDUn1p1hw==";
+        };
+        _BhRS5bvR = {
+            "id" = "BhRS5bvR";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-1.21.10.jar";
+            "hash" = "sha512-kOYA7g1+/D5IOOqln+g+6Udp/AjvmYa7JpHp+bs8WLzJ3mJHkVPXzByS0NG0BPqRTIXqf19u0WofUGxZjSIwMQ==";
+        };
+        _o0Ec1fwq = {
+            "id" = "o0Ec1fwq";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.21.10.jar";
+            "hash" = "sha512-Kxt5DswNyC/jQlxpf5gxfQYO2BCx/B87Ol5pukxt1XntaCvmFaG5nedfxVMb3nyXWPNAlJ91HjQCzFCDJI1jNQ==";
+        };
+        _tXG7JcIy = {
+            "id" = "tXG7JcIy";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.21.8.jar";
+            "hash" = "sha512-eynp0mz4a6Kf7kIFurSyhVIWOnnFBvPixPQzRodDLVyTvgTJTWpftClxHUYtjtEdXFa76t9GoH7QfcOGnAlQQg==";
+        };
+        _k1h1Pmc0 = {
+            "id" = "k1h1Pmc0";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-1.21.8.jar";
+            "hash" = "sha512-jpkMavLCONhlFNa/RO2FCemhxYsN9HpmicGO5G2GUcoLF69KvXcJIuyrSMHFFKcmizV6T3LkznOoaA0Xx0BW3A==";
+        };
+        _JmDM70Kd = {
+            "id" = "JmDM70Kd";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-1.21.5.jar";
+            "hash" = "sha512-YLcMpSn8rLO8oyrUEY+v2x6PohjbwWnh6kjpKfeFm3tphhsO38WeB6cX6XUkcBkfuP0NsBi8L8UNkTK9yYIS8Q==";
+        };
+        _mwfUzQB2 = {
+            "id" = "mwfUzQB2";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.21.5.jar";
+            "hash" = "sha512-a5pndSvQoJPofazPio5bLieGN3jEqa57TEUlBILjgYw33E370o3yamz+KM2d7AOqcuQIn2X3DxnpLxjEqtF+yA==";
+        };
+        _hU95v9cX = {
+            "id" = "hU95v9cX";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.21.4.jar";
+            "hash" = "sha512-5y0PJR+SIiru84WKxfpF5hBI6LwNTjSZpL1juSAPaOnGngtLV0A5lUAJUO8jeomI0DtfSxhVFUZ56xLfXZAlhQ==";
+        };
+        _ztbX4vUP = {
+            "id" = "ztbX4vUP";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-1.21.4.jar";
+            "hash" = "sha512-t0BZGfltQWpfIZxzwVDC3+/dCBXRh/L+8bKkEucaYhToPhea+sMpnr7Tlv6CfsRulotZYqS/tXr6V+i8C9Ur1Q==";
+        };
+        _baRrDVEY = {
+            "id" = "baRrDVEY";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-1.21.3.jar";
+            "hash" = "sha512-5m3MKhtgmDUP4QPOkg8oTXBY/xKz9bqD95cIDXWIv9JcvzbbZM7M6PIMZc6WNWIG/ROWk3nkKuIH56f0AZHLsA==";
+        };
+        _nn8Jgnsh = {
+            "id" = "nn8Jgnsh";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.21.3.jar";
+            "hash" = "sha512-yaLbBzjYmYD6KYYgeu/0B6A5xzpX0lsEAZzCU8wi0K2KvLMQo3ks6/I4T0LPGhOME8iRnzobzKdOtzzN68GQwQ==";
+        };
+        _qH39gYns = {
+            "id" = "qH39gYns";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-1.21.1.jar";
+            "hash" = "sha512-VwWZy1isl+e4MMzWRUjfjXr3N8SRVBmFSj+nTcHxA4TFQ1HBXwz8X3Gdd6vPovYRCmTWTquE2iE/NcWXJqfIbg==";
+        };
+        _nzqsOSXI = {
+            "id" = "nzqsOSXI";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.21.1.jar";
+            "hash" = "sha512-IaXrr+ALgBeRc86PnI9w+WeKD4t45No+hC3NYs3w8AFordxywIAweQO+uVBin2GCgAFgoFGgTJr4ycoVO3fmBA==";
+        };
+        _1aUEMmQm = {
+            "id" = "1aUEMmQm";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.21.1.jar";
+            "hash" = "sha512-IaXrr+ALgBeRc86PnI9w+WeKD4t45No+hC3NYs3w8AFordxywIAweQO+uVBin2GCgAFgoFGgTJr4ycoVO3fmBA==";
+        };
+        _y567rzMV = {
+            "id" = "y567rzMV";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.20.6.jar";
+            "hash" = "sha512-12k1Qeo4qw6iAK9sie4wqfcgnM3l5TpZ8wuaH5+Eq0QS3a9AJ4yBN2tosLmEpYI/b9mxQXS5ukDwwmGmsZ3NJw==";
+        };
+        _fKfI8miQ = {
+            "id" = "fKfI8miQ";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-1.20.6.jar";
+            "hash" = "sha512-oy267NG7rI1d1i1FNLknoo7uo23W8tlkFXkpa9biCOhAGX0ZvWROV75AHXehZweCvBbJ6/aQycYhn787hspX6A==";
+        };
+        _L4RqUhpS = {
+            "id" = "L4RqUhpS";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-1.20.4.jar";
+            "hash" = "sha512-jIq777GfrAmO8GeujvPyBlgj16EQ7oTyan68eU02D9zg5swYabVxbwqBb6ayOrdhQp9vszhNtqZxVJlgv+2MoQ==";
+        };
+        _2Tvd5ohy = {
+            "id" = "2Tvd5ohy";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.20.4.jar";
+            "hash" = "sha512-vM0SbnjO9srThe5lNgG0TXlwtPqx/dlmLz7naerozYv86AHAbJXdh/ks4zV+1tQNnsT4bkIScmMz9xwSUZgkhA==";
+        };
+        _OIiydZag = {
+            "id" = "OIiydZag";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-1.20.2.jar";
+            "hash" = "sha512-oCqGpfUpEG2hWGkaFIqVCjfLIj6SmpsUClzq1VrMCA39TlBgGUjh0ql1FxgmUepX1Ex0aHhmf3ri43UboBLkMA==";
+        };
+        _49vcdzh9 = {
+            "id" = "49vcdzh9";
+            "file" = "ExtraBiomes-forge-v3.20.0-beta-4-1.20.2.jar";
+            "hash" = "sha512-Q2UMIZvxWnv5Y2yAWkYJvJ9W5+Yqjs5IfzVVxrHhVZMvUqB2W/l+Qxd14XvjrpoKCEEPC8y9DL3MWUISKZrqsg==";
+        };
+        _MUZCK9CT = {
+            "id" = "MUZCK9CT";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.20.2.jar";
+            "hash" = "sha512-D3lDtGoBBqjfVclwEid/CBoAApMQqKc3kzHwYuOjStWx7odaW7faL7OSLR6puFJ6Nbqs83ZDCVT67IamQQrxKg==";
+        };
+        _gI2YHVLK = {
+            "id" = "gI2YHVLK";
+            "file" = "ExtraBiomes-forge-v3.20.0-beta-4-1.20.1.jar";
+            "hash" = "sha512-KvVQIe+Z4CUWlm4n5G1MAZ8+/GdN7kuI7sol8vDLRAHwVBhYhR9iURdtThdahOueujcOPuHZ0lAQYoG9kZ6K7g==";
+        };
+        _f6PKAXcg = {
+            "id" = "f6PKAXcg";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.20.1.jar";
+            "hash" = "sha512-sb3U/hKGoKB3XB2ZheAYQrZqdfDDyfNYaGPnqRjF2nJIySNCbIv0Iw2GS2BuLR0xc7rzEL9uljYgR88WyiysWQ==";
+        };
     in {
         "oP4TnWxb" = _oP4TnWxb;
         "C8yp10tx" = _C8yp10tx;
@@ -1910,37 +2070,69 @@ let
         "9qlDI83H" = _9qlDI83H;
         "cPWVxEfg" = _cPWVxEfg;
         "ChI3zt4Z" = _ChI3zt4Z;
-        "forge-1.20.1" = _ChI3zt4Z;
-        "forge-1.20.2" = _SVPII9LE;
-        "fabric-1.20.1" = _cPWVxEfg;
-        "fabric-1.20.2" = _9qlDI83H;
-        "fabric-1.20.4" = _ad8BsADg;
-        "fabric-1.21.1" = _dDMIjsF2;
-        "fabric-1.20.6" = _aQinaR2U;
-        "fabric-1.21.3" = _FfPx5osE;
-        "fabric-1.21.4" = _QxOZSff3;
-        "fabric-1.21.5" = _vyOeUALA;
-        "fabric-1.21.8" = _lLAbhLQ8;
-        "fabric-1.21.10" = _nXFC26Rf;
-        "fabric-1.21.11" = _96BPR3pS;
-        "fabric-26.1.2" = _pwY9ZiHO;
-        "fabric-26.2" = _mODe1ucO;
-        "fabric-26.3" = _fZK3AKDU;
-        "fabric-26.4" = _RNYQGtjW;
-        "neoforge-1.20.2" = _QeFog216;
-        "neoforge-1.20.4" = _Mzfed2q6;
-        "neoforge-1.21.1" = _C3UxgR25;
-        "neoforge-1.20.6" = _4cLk1Vaq;
-        "neoforge-1.21.3" = _U2Yl1YWw;
-        "neoforge-1.21.4" = _hmQBu6y9;
-        "neoforge-1.21.5" = _A5kQgumo;
-        "neoforge-1.21.8" = _Z6T1dFCm;
-        "neoforge-1.21.10" = _ei5ZiZAm;
-        "neoforge-1.21.11" = _jSoxT4Ud;
-        "neoforge-26.1.2" = _WywIczOL;
-        "neoforge-26.2" = _Ig8xj6ad;
-        "neoforge-26.3" = _1nX26mtY;
-        "neoforge-26.4" = _J9OB7VfR;
+        "GptBCe8t" = _GptBCe8t;
+        "EGkdeorE" = _EGkdeorE;
+        "PeGJRXRc" = _PeGJRXRc;
+        "uky9VQ1y" = _uky9VQ1y;
+        "SRuXRUvm" = _SRuXRUvm;
+        "cQZSW2FS" = _cQZSW2FS;
+        "XuYC6tUT" = _XuYC6tUT;
+        "TozyhRym" = _TozyhRym;
+        "6DoTXv7G" = _6DoTXv7G;
+        "GVjIqjoZ" = _GVjIqjoZ;
+        "BhRS5bvR" = _BhRS5bvR;
+        "o0Ec1fwq" = _o0Ec1fwq;
+        "tXG7JcIy" = _tXG7JcIy;
+        "k1h1Pmc0" = _k1h1Pmc0;
+        "JmDM70Kd" = _JmDM70Kd;
+        "mwfUzQB2" = _mwfUzQB2;
+        "hU95v9cX" = _hU95v9cX;
+        "ztbX4vUP" = _ztbX4vUP;
+        "baRrDVEY" = _baRrDVEY;
+        "nn8Jgnsh" = _nn8Jgnsh;
+        "qH39gYns" = _qH39gYns;
+        "nzqsOSXI" = _nzqsOSXI;
+        "1aUEMmQm" = _1aUEMmQm;
+        "y567rzMV" = _y567rzMV;
+        "fKfI8miQ" = _fKfI8miQ;
+        "L4RqUhpS" = _L4RqUhpS;
+        "2Tvd5ohy" = _2Tvd5ohy;
+        "OIiydZag" = _OIiydZag;
+        "49vcdzh9" = _49vcdzh9;
+        "MUZCK9CT" = _MUZCK9CT;
+        "gI2YHVLK" = _gI2YHVLK;
+        "f6PKAXcg" = _f6PKAXcg;
+        "forge-1.20.1" = _gI2YHVLK;
+        "forge-1.20.2" = _49vcdzh9;
+        "fabric-1.20.1" = _f6PKAXcg;
+        "fabric-1.20.2" = _MUZCK9CT;
+        "fabric-1.20.4" = _2Tvd5ohy;
+        "fabric-1.21.1" = _1aUEMmQm;
+        "fabric-1.20.6" = _y567rzMV;
+        "fabric-1.21.3" = _nn8Jgnsh;
+        "fabric-1.21.4" = _hU95v9cX;
+        "fabric-1.21.5" = _mwfUzQB2;
+        "fabric-1.21.8" = _tXG7JcIy;
+        "fabric-1.21.10" = _o0Ec1fwq;
+        "fabric-1.21.11" = _GVjIqjoZ;
+        "fabric-26.1.2" = _TozyhRym;
+        "fabric-26.2" = _cQZSW2FS;
+        "fabric-26.3" = _uky9VQ1y;
+        "fabric-26.4" = _GptBCe8t;
+        "neoforge-1.20.2" = _OIiydZag;
+        "neoforge-1.20.4" = _L4RqUhpS;
+        "neoforge-1.21.1" = _qH39gYns;
+        "neoforge-1.20.6" = _fKfI8miQ;
+        "neoforge-1.21.3" = _baRrDVEY;
+        "neoforge-1.21.4" = _ztbX4vUP;
+        "neoforge-1.21.5" = _JmDM70Kd;
+        "neoforge-1.21.8" = _k1h1Pmc0;
+        "neoforge-1.21.10" = _BhRS5bvR;
+        "neoforge-1.21.11" = _6DoTXv7G;
+        "neoforge-26.1.2" = _XuYC6tUT;
+        "neoforge-26.2" = _SRuXRUvm;
+        "neoforge-26.3" = _PeGJRXRc;
+        "neoforge-26.4" = _EGkdeorE;
         "pkg-Java-3.10.0-beta-1" = _C8yp10tx;
         "pkg-Java-3.10.0-beta-2" = _OOVFUpb4;
         "pkg-Java-3.10.0-beta-3" = _MW3YpwLh;
@@ -1959,7 +2151,8 @@ let
         "pkg-3.20.0-beta-1" = _rlus69Hj;
         "pkg-3.20.0-beta-2" = _XRLIa5ZS;
         "pkg-3.20.0-beta-3" = _ChI3zt4Z;
-        "default" = _ChI3zt4Z;
+        "pkg-3.20.0-beta-4" = _f6PKAXcg;
+        "default" = _f6PKAXcg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extrabiome";

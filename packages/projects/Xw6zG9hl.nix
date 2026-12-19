@@ -246,6 +246,21 @@ let
             "file" = "GeOre-26.4-10.0.1.jar";
             "hash" = "sha512-yxsQWraFGLprKhXvSTnjlp/VlbpWCitFVNZ+cDmmVglHIql5+2cFLz2kSin80rrppwspot80s77EkGRW8fetxA==";
         };
+        _ZS8atvPG = {
+            "id" = "ZS8atvPG";
+            "file" = "GeOre-26.3-9.0.1.jar";
+            "hash" = "sha512-PAZmbHqyImxHDgHfHWjEx3xZwg3b6hWkl2b0MDPfvGFdPL8KJ6V7ccwbTC7KFqRiBGXRZxWKulBBw0TSe9CSwQ==";
+        };
+        _gQZlBRLS = {
+            "id" = "gQZlBRLS";
+            "file" = "GeOre-26.4.1-10.0.2.jar";
+            "hash" = "sha512-JXcfSwoRF3RVfQ4JIF6bhrOHLZrypia3SAeuN/w2la5pk6Moif1zONXHtMQ1P//39N9HMld+VNcMCG2SYg54Cg==";
+        };
+        _UncaN1hM = {
+            "id" = "UncaN1hM";
+            "file" = "GeOre-26.1.2-8.1.1.jar";
+            "hash" = "sha512-jsfIM0V/ABiUzyQeV+Gg901U+kOAZcC3iej+UFeZj/LaKAfRSEh3e6E8U17tEpxVfXVey4stKudju76JXUTPfQ==";
+        };
     in {
         "PntlZxjb" = _PntlZxjb;
         "14CF7A6D" = _14CF7A6D;
@@ -296,6 +311,9 @@ let
         "Kq33EMpo" = _Kq33EMpo;
         "89AY9B6j" = _89AY9B6j;
         "T7Y4QGDq" = _T7Y4QGDq;
+        "ZS8atvPG" = _ZS8atvPG;
+        "gQZlBRLS" = _gQZlBRLS;
+        "UncaN1hM" = _UncaN1hM;
         "forge-1.18.2" = _4Uz81xFx;
         "forge-1.17.1" = _14CF7A6D;
         "forge-1.19" = _ihsiN5tb;
@@ -313,9 +331,10 @@ let
         "neoforge-1.20.1" = _JmMbrAU3;
         "neoforge-1.21.11" = _K5xDsRYS;
         "neoforge-26.1" = _hZ5tkb9Y;
-        "neoforge-26.1.2" = _Pwl7e857;
-        "neoforge-26.3" = _Kq33EMpo;
+        "neoforge-26.1.2" = _UncaN1hM;
+        "neoforge-26.3" = _ZS8atvPG;
         "neoforge-26.4" = _T7Y4QGDq;
+        "neoforge-26.4.1" = _gQZlBRLS;
         "pkg-1.3.0" = _PntlZxjb;
         "pkg-1.0.0" = _14CF7A6D;
         "pkg-2.0.0.0" = _7fBeEjpE;
@@ -363,7 +382,10 @@ let
         "pkg-9.0.0" = _Kq33EMpo;
         "pkg-10.0.0" = _89AY9B6j;
         "pkg-10.0.1" = _T7Y4QGDq;
-        "default" = _T7Y4QGDq;
+        "pkg-9.0.1" = _ZS8atvPG;
+        "pkg-10.0.2" = _gQZlBRLS;
+        "pkg-8.1.1" = _UncaN1hM;
+        "default" = _UncaN1hM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "geore";

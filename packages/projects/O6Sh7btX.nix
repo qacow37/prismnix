@@ -286,6 +286,11 @@ let
             "file" = "grabbymobs-26.4.0-2.0.jar";
             "hash" = "sha512-oNtLH/l2619YP0lwCkUUnW/r1jGfyjp8g69QTQKdetu+0GwlbxqF7T1G/Z+X26bVk4kgYBwAKn3uk9Khv7w+jQ==";
         };
+        _USFI9Dmb = {
+            "id" = "USFI9Dmb";
+            "file" = "grabbymobs-26.4.1-2.0.jar";
+            "hash" = "sha512-tPun3X1CAJkEZfmtRfj/JTU7YOwaHRG8sz3sNFMI9euPowQltgHQmRsMODsQ+pAU9cyl1r6QwOsYtugV00mdmg==";
+        };
     in {
         "9KZOsGqG" = _9KZOsGqG;
         "sFH1Kmp5" = _sFH1Kmp5;
@@ -344,6 +349,7 @@ let
         "xwxafGEX" = _xwxafGEX;
         "Gec9jPcz" = _Gec9jPcz;
         "zp1k0m6u" = _zp1k0m6u;
+        "USFI9Dmb" = _USFI9Dmb;
         "fabric-1.18.2" = _lw1XCltR;
         "fabric-1.19.2" = _je0ZXW6Z;
         "fabric-1.19.4" = _8Osi2zXN;
@@ -371,6 +377,7 @@ let
         "fabric-26.2" = _Qnxf8SIJ;
         "fabric-26.3" = _Gec9jPcz;
         "fabric-26.4" = _zp1k0m6u;
+        "fabric-26.4.1" = _USFI9Dmb;
         "forge-1.18.2" = _lw1XCltR;
         "forge-1.19.2" = _je0ZXW6Z;
         "forge-1.19.4" = _8Osi2zXN;
@@ -396,6 +403,7 @@ let
         "forge-26.2" = _Qnxf8SIJ;
         "forge-26.3" = _Gec9jPcz;
         "forge-26.4" = _zp1k0m6u;
+        "forge-26.4.1" = _USFI9Dmb;
         "quilt-1.18.2" = _lw1XCltR;
         "quilt-1.19.2" = _je0ZXW6Z;
         "quilt-1.19.4" = _8Osi2zXN;
@@ -423,6 +431,7 @@ let
         "quilt-26.2" = _Qnxf8SIJ;
         "quilt-26.3" = _Gec9jPcz;
         "quilt-26.4" = _zp1k0m6u;
+        "quilt-26.4.1" = _USFI9Dmb;
         "neoforge-1.20.2" = _IAgVSUlX;
         "neoforge-1.20.1" = _O9WV8VCn;
         "neoforge-1.20.3" = _Tiu8tcMe;
@@ -447,6 +456,7 @@ let
         "neoforge-26.2" = _Qnxf8SIJ;
         "neoforge-26.3" = _Gec9jPcz;
         "neoforge-26.4" = _zp1k0m6u;
+        "neoforge-26.4.1" = _USFI9Dmb;
         "pkg-1.18.2-1.0-forge+fabric" = _9KZOsGqG;
         "pkg-1.19.2-1.0-forge+fabric" = _sFH1Kmp5;
         "pkg-1.19.4-1.0-forge+fabric" = _vKAt1yXK;
@@ -504,7 +514,8 @@ let
         "pkg-26.1.2-2.0-fabric+forge+neo" = _xwxafGEX;
         "pkg-26.3.0-2.0-fabric+forge+neo" = _Gec9jPcz;
         "pkg-26.4.0-2.0-fabric+forge+neo" = _zp1k0m6u;
-        "default" = _zp1k0m6u;
+        "pkg-26.4.1-2.0-fabric+forge+neo" = _USFI9Dmb;
+        "default" = _USFI9Dmb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "grabby-mobs";

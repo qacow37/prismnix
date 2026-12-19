@@ -36,6 +36,11 @@ let
             "file" = "delightful_fares-1.1.3-neoforge-1.21.1.jar";
             "hash" = "sha512-WrPrvpLV/U8O+gjvfkxpihdulft4/91zyHUB5PHn5o3HyEEzY4t5pcgwEJyZ+ETlEH7NiY3mcyM5pQx+1KBV5A==";
         };
+        _zoo9bTGS = {
+            "id" = "zoo9bTGS";
+            "file" = "delightful_fares-1.1.4-neoforge-1.21.1.jar";
+            "hash" = "sha512-vcBSupx/7k5v6ztbwwXn101y9XpQeUx8vf9joxR207g29sP2c6ni2EzG5YJ7tjgaAJtk4rIDbYDLw2ZjnfPZwA==";
+        };
     in {
         "kbJtQbN4" = _kbJtQbN4;
         "2N7kLEo2" = _2N7kLEo2;
@@ -44,7 +49,8 @@ let
         "b7DDeNUQ" = _b7DDeNUQ;
         "8F0o6IO9" = _8F0o6IO9;
         "MvrSPN3D" = _MvrSPN3D;
-        "neoforge-1.21.1" = _MvrSPN3D;
+        "zoo9bTGS" = _zoo9bTGS;
+        "neoforge-1.21.1" = _zoo9bTGS;
         "pkg-1.0.0" = _kbJtQbN4;
         "pkg-1.0.1" = _2N7kLEo2;
         "pkg-1.0.2" = _izfpHcRI;
@@ -52,7 +58,8 @@ let
         "pkg-1.1.1" = _b7DDeNUQ;
         "pkg-1.1.2" = _8F0o6IO9;
         "pkg-1.1.3" = _MvrSPN3D;
-        "default" = _MvrSPN3D;
+        "pkg-1.1.4" = _zoo9bTGS;
+        "default" = _zoo9bTGS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "delightful-fares";

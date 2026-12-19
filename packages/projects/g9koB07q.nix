@@ -46,6 +46,11 @@ let
             "file" = "bits_n_tracks-3.2.0-alpha.69.jar";
             "hash" = "sha512-H/AlnpqjHz0tMC3FDBvZuIAAScV95yJ7VvdG/3ISQJXFZ73RfiUo63srAqb0Pjw4P1QbqxLtAE64EpPaiGvLTQ==";
         };
+        _PYoQLNvS = {
+            "id" = "PYoQLNvS";
+            "file" = "bits_n_tracks-3.2.0-alpha.70.jar";
+            "hash" = "sha512-r8ww6yFc56Y7iixl+QRzSGLV5o4x927phJmCOQoJBzTtrcW/lkcZoPh6Mm7VvxgbnndT+pAWTtUSG/yrRQVJhA==";
+        };
     in {
         "3db44CKX" = _3db44CKX;
         "duEsSo9r" = _duEsSo9r;
@@ -56,7 +61,8 @@ let
         "8PAIGbq2" = _8PAIGbq2;
         "tLjuPKdl" = _tLjuPKdl;
         "Zae28fXF" = _Zae28fXF;
-        "neoforge-1.21.1" = _Zae28fXF;
+        "PYoQLNvS" = _PYoQLNvS;
+        "neoforge-1.21.1" = _PYoQLNvS;
         "pkg-2.0.0" = _3db44CKX;
         "pkg-2.1.0" = _duEsSo9r;
         "pkg-3.0.0" = _pN60Hfff;
@@ -66,7 +72,8 @@ let
         "pkg-3.0.4" = _8PAIGbq2;
         "pkg-3.1.0" = _tLjuPKdl;
         "pkg-3.2.0-alpha.69" = _Zae28fXF;
-        "default" = _Zae28fXF;
+        "pkg-3.2.0-alpha.70" = _PYoQLNvS;
+        "default" = _PYoQLNvS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bits-n-tracks-ce";

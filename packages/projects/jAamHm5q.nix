@@ -251,6 +251,16 @@ let
             "file" = "fasterladderclimbing-neoforge-26.4-1.2.0.jar";
             "hash" = "sha512-V0422IMy4rYYuvNyokssAMgB+1zPvNJZ6i8v2lYHoe1taybxL91HaTk/77U50tFq5nYQ8oud+eZ0EUm5EuCyrw==";
         };
+        _7KCh9Xn7 = {
+            "id" = "7KCh9Xn7";
+            "file" = "fasterladderclimbing-fabric-26.4.1-1.2.0.jar";
+            "hash" = "sha512-424xcFgI5uM1jxC8nyfpcztLCsc6BuEFppEV8uRkp6ue+OPJTRjn/K3FC1zIG+pFUlviVoWS0u1lDZr2bN/oYw==";
+        };
+        _aLcVOh3f = {
+            "id" = "aLcVOh3f";
+            "file" = "fasterladderclimbing-neoforge-26.4.1-1.2.0.jar";
+            "hash" = "sha512-wptrZaJxFe9HZIMKDHrLFnglihmtzO+KQnXXb6Zj2VEqDeGpLZ0c63CO1/FR0YFp2/C1YxarwWBl7UCJMCgVMA==";
+        };
     in {
         "3lGnOlAh" = _3lGnOlAh;
         "Eme25tvE" = _Eme25tvE;
@@ -302,6 +312,8 @@ let
         "AZZGF8iU" = _AZZGF8iU;
         "K8IyCLDr" = _K8IyCLDr;
         "NXsZANLq" = _NXsZANLq;
+        "7KCh9Xn7" = _7KCh9Xn7;
+        "aLcVOh3f" = _aLcVOh3f;
         "fabric-1.20.1" = _zkuwuYXo;
         "fabric-1.21.1" = _5Sw9BJpd;
         "fabric-1.21.11" = _MUXe29fF;
@@ -312,6 +324,7 @@ let
         "fabric-26.3" = _np5OLTbR;
         "fabric-1.19.2" = _PXTT1Kw3;
         "fabric-26.4" = _K8IyCLDr;
+        "fabric-26.4.1" = _7KCh9Xn7;
         "forge-1.20.1" = _HAcHLpiF;
         "forge-1.19.2" = _dUnAFcvN;
         "forge-1.21.1" = _abAUBfyi;
@@ -324,10 +337,11 @@ let
         "neoforge-26.2" = _ZGx8hW12;
         "neoforge-26.3" = _AZZGF8iU;
         "neoforge-26.4" = _NXsZANLq;
+        "neoforge-26.4.1" = _aLcVOh3f;
         "pkg-1.0.0" = _dC44XRo1;
         "pkg-1.1.0" = _jgHOAIaA;
-        "pkg-1.2.0" = _NXsZANLq;
-        "default" = _NXsZANLq;
+        "pkg-1.2.0" = _aLcVOh3f;
+        "default" = _aLcVOh3f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fasterladderclimbing";

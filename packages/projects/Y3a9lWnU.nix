@@ -111,6 +111,11 @@ let
             "file" = "adlods-26.4.0.0-neoforge-build.0094.jar";
             "hash" = "sha512-zhPyaZ4YVTeAvtSqi0smfxBYfxMh5ZYEjjNT5K+SSNVUeAML8Oo5kS76thJCZ/IRh+uFOv2EMBUniFqiQOO+bg==";
         };
+        _OETdgpVY = {
+            "id" = "OETdgpVY";
+            "file" = "adlods-26.4.0.0-forge-build.0108.jar";
+            "hash" = "sha512-tOYYG6IRBzpvH+dhv0xJzxaGaZPAxXGcwrRkadiDT6S7vVrBL0y4kc1A0vBG1qqfvpGOWQtUdX64aXtTFxT0sA==";
+        };
     in {
         "emX9Y0Y0" = _emX9Y0Y0;
         "cUYRXb3F" = _cUYRXb3F;
@@ -134,6 +139,7 @@ let
         "C5jWqrnx" = _C5jWqrnx;
         "ZT67ASaV" = _ZT67ASaV;
         "x9wafgxq" = _x9wafgxq;
+        "OETdgpVY" = _OETdgpVY;
         "fabric-26.2" = _sVvMPF4Z;
         "fabric-26.3" = _dEq4HE20;
         "fabric-26.4" = _ZT67ASaV;
@@ -144,6 +150,7 @@ let
         "forge-26.2" = _I3IKQVEu;
         "forge-1.20.1" = _C5jWqrnx;
         "forge-26.3" = _EKiYr49C;
+        "forge-26.4" = _OETdgpVY;
         "pkg-26.2.0.0" = _j8QyLNQo;
         "pkg-9.1.5.0" = _Ar1bvUTQ;
         "pkg-26.2.0.1" = _fl3fYO8V;
@@ -156,8 +163,8 @@ let
         "pkg-26.3.0.1" = _CbM5a8pV;
         "pkg-9.1.7.1" = _7lChYQyN;
         "pkg-8.1.12.1" = _C5jWqrnx;
-        "pkg-26.4.0.0" = _x9wafgxq;
-        "default" = _x9wafgxq;
+        "pkg-26.4.0.0" = _OETdgpVY;
+        "default" = _OETdgpVY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "large-ore-deposits";

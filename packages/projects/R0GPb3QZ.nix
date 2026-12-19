@@ -161,6 +161,11 @@ let
             "file" = "guieffecttimer-26.4.0-1.4.jar";
             "hash" = "sha512-DUEhPnkDCuzfUbiVjfI/At7ePgc9oPoDZIaevRTfmUW3pwAbNRlZQ347DUFlERSOOsdj/nvawMqx606dhhmTkw==";
         };
+        _GSkY3t87 = {
+            "id" = "GSkY3t87";
+            "file" = "guieffecttimer-26.4.1-1.4.jar";
+            "hash" = "sha512-WRPNXRgYe+IYB7iehm/Sxnk+vFV7cJ8zQ2xRS1XA1/qW1ReKGN/2rVsiUY16NqB1JeqLoBjbbUEQZVt3wxK8Qg==";
+        };
     in {
         "61sKzomI" = _61sKzomI;
         "W2YC5G0x" = _W2YC5G0x;
@@ -194,6 +199,7 @@ let
         "3Yj8c7PF" = _3Yj8c7PF;
         "myQ7GEdv" = _myQ7GEdv;
         "NfabG8y1" = _NfabG8y1;
+        "GSkY3t87" = _GSkY3t87;
         "fabric-1.20.1" = _SX6VvRXw;
         "fabric-1.21" = _SayoO76n;
         "fabric-1.21.1" = _SayoO76n;
@@ -211,6 +217,7 @@ let
         "fabric-26.2" = _3Yj8c7PF;
         "fabric-26.3" = _myQ7GEdv;
         "fabric-26.4" = _NfabG8y1;
+        "fabric-26.4.1" = _GSkY3t87;
         "forge-1.20.1" = _SX6VvRXw;
         "forge-1.21" = _SayoO76n;
         "forge-1.21.1" = _SayoO76n;
@@ -228,6 +235,7 @@ let
         "forge-26.2" = _3Yj8c7PF;
         "forge-26.3" = _myQ7GEdv;
         "forge-26.4" = _NfabG8y1;
+        "forge-26.4.1" = _GSkY3t87;
         "neoforge-1.20.1" = _SX6VvRXw;
         "neoforge-1.21" = _SayoO76n;
         "neoforge-1.21.1" = _SayoO76n;
@@ -245,6 +253,7 @@ let
         "neoforge-26.2" = _3Yj8c7PF;
         "neoforge-26.3" = _myQ7GEdv;
         "neoforge-26.4" = _NfabG8y1;
+        "neoforge-26.4.1" = _GSkY3t87;
         "quilt-1.20.1" = _SX6VvRXw;
         "quilt-1.21" = _SayoO76n;
         "quilt-1.21.1" = _SayoO76n;
@@ -262,6 +271,7 @@ let
         "quilt-26.2" = _3Yj8c7PF;
         "quilt-26.3" = _myQ7GEdv;
         "quilt-26.4" = _NfabG8y1;
+        "quilt-26.4.1" = _GSkY3t87;
         "pkg-1.20.1-1.0-fabric+forge+neo" = _61sKzomI;
         "pkg-1.21.1-1.0-fabric+forge+neo" = _W2YC5G0x;
         "pkg-1.21.4-1.0-fabric+forge+neo" = _3LQQNnXm;
@@ -294,7 +304,8 @@ let
         "pkg-26.2.0-1.4-fabric+forge+neo" = _3Yj8c7PF;
         "pkg-26.3.0-1.4-fabric+forge+neo" = _myQ7GEdv;
         "pkg-26.4.0-1.4-fabric+forge+neo" = _NfabG8y1;
-        "default" = _NfabG8y1;
+        "pkg-26.4.1-1.4-fabric+forge+neo" = _GSkY3t87;
+        "default" = _GSkY3t87;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gui-effect-timer";

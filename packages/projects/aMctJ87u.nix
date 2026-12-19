@@ -111,6 +111,46 @@ let
             "file" = "miningspeedtooltips-2.0.1+26.1.2-fabric.jar";
             "hash" = "sha512-NVBJ5bvPysNAtvjqY5DDaFgtOD62oHBR08LgOdjhioi7XsArZAcEevkzZe8wcCpd/iCsP0njOyKrL68ICE29pw==";
         };
+        _cWLzU9aj = {
+            "id" = "cWLzU9aj";
+            "file" = "miningspeedtooltips-2.0.2+1.20.1-forge.jar";
+            "hash" = "sha512-X0l+05I63ystHqsJZFNaLXzwIS7oO+auOH/CWpuSU5Ayz9d0QLqpNCpKt1f7Z6yak0DIZzESJgHK7vv79CrZAA==";
+        };
+        _bPZStnTD = {
+            "id" = "bPZStnTD";
+            "file" = "miningspeedtooltips-2.0.2+1.20.1-fabric.jar";
+            "hash" = "sha512-zGiUO1rcF6pBCT9nvkMVPHEpSLZmobXl65QcQVPz9uhrNzUrsoYHqz0u2gY/huR26QF5fGRsO1avrW3AT0XniA==";
+        };
+        _ga5WpnK0 = {
+            "id" = "ga5WpnK0";
+            "file" = "miningspeedtooltips-2.0.2+1.21.1-fabric.jar";
+            "hash" = "sha512-mNvpJI3vZpwEy3M8Jqm9sAXEd/BdXd+PAY/DTYRsKBzwtPauKNPM2KgoRFIA4TFaxj0yzHVH9084C8zBEWzQ1w==";
+        };
+        _kbOzZywT = {
+            "id" = "kbOzZywT";
+            "file" = "miningspeedtooltips-2.0.2+26.1.2-fabric.jar";
+            "hash" = "sha512-hedtMuC+kXZTzhevtsMRICWEZlK0jf4d+JI0+Vg1UBrgA4OuS0CUdb1qkJBpOQHp3rT9i2XL14jFSAlFslaF9A==";
+        };
+        _Qyb6qZsT = {
+            "id" = "Qyb6qZsT";
+            "file" = "miningspeedtooltips-2.0.2+26.1.2-neoforge.jar";
+            "hash" = "sha512-IWzGTTuV7OlTFi0nHjJDb0YOZewyZueWOb1NSZumD8WuOdW3hIYqTWpWEq0jYVYlQHknTwco3+2HzOx+X4Tk3Q==";
+        };
+        _HVAc8C7y = {
+            "id" = "HVAc8C7y";
+            "file" = "miningspeedtooltips-2.0.2+1.21.1-neoforge.jar";
+            "hash" = "sha512-H28CV6+So4UNnQeGtIF9qNuNqxBylg5/QuCA/2pQ4Cqw/TPkOE3dZHe01aVm8yGNrIbdiLbh7RYKxv3stDC6Ew==";
+        };
+        _EYEE1Fa7 = {
+            "id" = "EYEE1Fa7";
+            "file" = "miningspeedtooltips-2.0.2+26.4.1-fabric.jar";
+            "hash" = "sha512-j29Tf/TnRctfaevAWYQCfp1uBisgTTL0cyCdTXoghLSZ3HJEROjmXgyEsSpPPAfEEnALdVuDCNJo/N34uBNhtw==";
+        };
+        _EhbGCTIA = {
+            "id" = "EhbGCTIA";
+            "file" = "miningspeedtooltips-2.0.2+26.4.1-neoforge.jar";
+            "hash" = "sha512-k6sRhLEP+vB8SufVye4vL3tNO6fSGHHDsidz2RuqTEHbBvmFC64AsDOd9t8o/rtVBg2kpL8G8DGQsOcrc+VmCw==";
+        };
     in {
         "P3hegEWT" = _P3hegEWT;
         "eB3mS3AK" = _eB3mS3AK;
@@ -134,18 +174,28 @@ let
         "K78oHcf4" = _K78oHcf4;
         "XXGYL1iH" = _XXGYL1iH;
         "hUJVMayW" = _hUJVMayW;
-        "neoforge-1.21.1" = _K78oHcf4;
-        "neoforge-26.1.2" = _ZKYzFPEJ;
+        "cWLzU9aj" = _cWLzU9aj;
+        "bPZStnTD" = _bPZStnTD;
+        "ga5WpnK0" = _ga5WpnK0;
+        "kbOzZywT" = _kbOzZywT;
+        "Qyb6qZsT" = _Qyb6qZsT;
+        "HVAc8C7y" = _HVAc8C7y;
+        "EYEE1Fa7" = _EYEE1Fa7;
+        "EhbGCTIA" = _EhbGCTIA;
+        "neoforge-1.21.1" = _HVAc8C7y;
+        "neoforge-26.1.2" = _Qyb6qZsT;
         "neoforge-26.4" = _XXGYL1iH;
+        "neoforge-26.4.1" = _EhbGCTIA;
         "forge-1.20" = _eB3mS3AK;
-        "forge-1.20.1" = _BrQXaGsN;
-        "fabric-1.21.1" = _yIWoxqJv;
+        "forge-1.20.1" = _cWLzU9aj;
+        "fabric-1.21.1" = _ga5WpnK0;
         "fabric-1.20" = _UKdoZQiw;
-        "fabric-1.20.1" = _mW1Aud6j;
+        "fabric-1.20.1" = _bPZStnTD;
         "fabric-1.21.5" = _nlSR4qUG;
         "fabric-1.21.4" = _gXJ32y50;
         "fabric-26.4" = _WSdJnrya;
-        "fabric-26.1.2" = _hUJVMayW;
+        "fabric-26.1.2" = _kbOzZywT;
+        "fabric-26.4.1" = _EYEE1Fa7;
         "pkg-neoforge-1.21.1-1.0.0" = _P3hegEWT;
         "pkg-forge-1.20.1-1.0.0" = _eB3mS3AK;
         "pkg-fabric-1.21.1-1.0.0" = _MiByGiNa;
@@ -168,7 +218,15 @@ let
         "pkg-2.0.1+1.21.1-neoforge" = _K78oHcf4;
         "pkg-2.0.1+26.4-neoforge" = _XXGYL1iH;
         "pkg-2.0.1+26.1.2-fabric" = _hUJVMayW;
-        "default" = _hUJVMayW;
+        "pkg-2.0.2+1.20.1-forge" = _cWLzU9aj;
+        "pkg-2.0.2+1.20.1-fabric" = _bPZStnTD;
+        "pkg-2.0.2+1.21.1-fabric" = _ga5WpnK0;
+        "pkg-2.0.2+26.1.2-fabric" = _kbOzZywT;
+        "pkg-2.0.2+26.1.2-neoforge" = _Qyb6qZsT;
+        "pkg-2.0.2+1.21.1-neoforge" = _HVAc8C7y;
+        "pkg-2.0.2+26.4.1-fabric" = _EYEE1Fa7;
+        "pkg-2.0.2+26.4.1-neoforge" = _EhbGCTIA;
+        "default" = _EhbGCTIA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mining-speed-tooltips";

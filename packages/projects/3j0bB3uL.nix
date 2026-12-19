@@ -171,6 +171,21 @@ let
             "file" = "forgeshot-neoforge-26.3-2.0.jar";
             "hash" = "sha512-3fqSDvA0Yva/hD6aVyC8tuHmEWPSCjwn3/VnSNdK/dIn1vnoBc7RORS0DZmNuQSYKaFHlAk5cJj3BGeBCyqhgA==";
         };
+        _ZqV5wf4o = {
+            "id" = "ZqV5wf4o";
+            "file" = "forgeshot-forge-26.4-2.0.jar";
+            "hash" = "sha512-1DLD1dNqgDbpqnH8dkqCbd+XDJwUGhm21+XAllvM+iPhC313k06DrNAC+BUsNNCDmdyaqBx0E+mAnPnNRpMj3w==";
+        };
+        _2jJ4fB5c = {
+            "id" = "2jJ4fB5c";
+            "file" = "forgeshot-forge-26.4-2.0.jar";
+            "hash" = "sha512-1DLD1dNqgDbpqnH8dkqCbd+XDJwUGhm21+XAllvM+iPhC313k06DrNAC+BUsNNCDmdyaqBx0E+mAnPnNRpMj3w==";
+        };
+        _LWYoa1KK = {
+            "id" = "LWYoa1KK";
+            "file" = "forgeshot-neoforge-26.4-2.0.jar";
+            "hash" = "sha512-MLflXqKTIZ5tbbLIAbGR783EwJOCJpgi5t6OG1YNbQWVjPIbbITniBmU2EdIfkLqUo9LkDedjBw07xjRGv26pA==";
+        };
     in {
         "4mHtKPuw" = _4mHtKPuw;
         "IKMO0iSQ" = _IKMO0iSQ;
@@ -206,6 +221,9 @@ let
         "dweoVzKe" = _dweoVzKe;
         "PLealLPU" = _PLealLPU;
         "QLPcMjSY" = _QLPcMjSY;
+        "ZqV5wf4o" = _ZqV5wf4o;
+        "2jJ4fB5c" = _2jJ4fB5c;
+        "LWYoa1KK" = _LWYoa1KK;
         "forge-1.19.2" = _4mHtKPuw;
         "forge-1.19.3" = _4mHtKPuw;
         "forge-1.19.4" = _4mHtKPuw;
@@ -229,6 +247,7 @@ let
         "forge-26.1.2" = _z8hSsCCR;
         "forge-26.2" = _Stfe03ab;
         "forge-26.3" = _PLealLPU;
+        "forge-26.4" = _2jJ4fB5c;
         "neoforge-1.21" = _C1zEqNER;
         "neoforge-1.21.1" = _8jisLNKN;
         "neoforge-1.21.4" = _2AFPwMuK;
@@ -244,6 +263,7 @@ let
         "neoforge-26.1.2" = _cwoUWwXz;
         "neoforge-26.2" = _dweoVzKe;
         "neoforge-26.3" = _QLPcMjSY;
+        "neoforge-26.4" = _LWYoa1KK;
         "pkg-1.0" = _IKMO0iSQ;
         "pkg-1.21-2.0" = _B263LefH;
         "pkg-1.21.1-2.0" = _8jisLNKN;
@@ -260,7 +280,8 @@ let
         "pkg-26.1.2-2.0" = _cwoUWwXz;
         "pkg-26.2-2.0" = _dweoVzKe;
         "pkg-26.3-2.0" = _QLPcMjSY;
-        "default" = _QLPcMjSY;
+        "pkg-26.4-2.0" = _LWYoa1KK;
+        "default" = _LWYoa1KK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "forgeshot";

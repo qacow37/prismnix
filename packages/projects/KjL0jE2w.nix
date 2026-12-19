@@ -851,6 +851,36 @@ let
             "file" = "EnhancedVisuals_FABRIC_v1.8.36_mc26.4.jar";
             "hash" = "sha512-68fdT0FfK9DPPqP+XHfpWLz2efkfmVEzuinJRIm3GVLiGwX/4F/KMaxxmreqWDJMknMi32U+P1TOEOwUfR1HIw==";
         };
+        _lKwnf2Qq = {
+            "id" = "lKwnf2Qq";
+            "file" = "EnhancedVisuals_NEOFORGE_v1.8.36_mc1.21.1.jar";
+            "hash" = "sha512-x4glBdWwWGSZinNkvI2IrqWjr+Cgd7SEV2wA6P9Bk3+PErHKIxcqVV9VY/jx1XNdgDrUAKCi/l5NxVLD8Y+VZw==";
+        };
+        _6vaRaTV8 = {
+            "id" = "6vaRaTV8";
+            "file" = "EnhancedVisuals_FABRIC_v1.8.36_mc1.21.1.jar";
+            "hash" = "sha512-Tbbfbq8XwNUU+VOUkamwSNzt4mEFDvdIRIeyAOUVwjLtW14C9sHga+Avo+CDVl2VKMFxAiAMnkyGnuI574pCDg==";
+        };
+        _jhqZmDiY = {
+            "id" = "jhqZmDiY";
+            "file" = "EnhancedVisuals_FABRIC_v1.8.36_mc1.20.1.jar";
+            "hash" = "sha512-cyRUGA4stFnQgeA7EvZuX5DuXdOXfwDwUgT30r3ak+2IEWvobTbmjtsvZKEVUWsJ9AAi4ReWma6XuKfx6uq/OA==";
+        };
+        _F2I0Dyaq = {
+            "id" = "F2I0Dyaq";
+            "file" = "EnhancedVisuals_FORGE_v1.8.36_mc1.20.1.jar";
+            "hash" = "sha512-ek9xFfyTA7MYRsoFOSMTaqB8a+/o8XMh/oMbloc8ghy26vw0eBOafFruN7P5PvQEguq/ElZmvVGz0GUTO8vhqg==";
+        };
+        _hGqJ17cB = {
+            "id" = "hGqJ17cB";
+            "file" = "EnhancedVisuals_NEOFORGE_v1.8.37_mc26.4.jar";
+            "hash" = "sha512-BI3q3wo8rHgscqOBB6zrPKCcHNAjATRtkHzhqRFGHXXebRzFUuCGrMnji6+Yc9gqrn/0CwWrlaKccQnEnQIoIg==";
+        };
+        _2KxJrTdE = {
+            "id" = "2KxJrTdE";
+            "file" = "EnhancedVisuals_FABRIC_v1.8.37_mc26.4.jar";
+            "hash" = "sha512-oAEbfdFwia8HZUN9K+ZGvyYbj1/mMJ53Pt/gfGt37F4LTwkv1xWZ/2vGg2TVns32wqbzXTmAGNLQh7B60QAOeQ==";
+        };
     in {
         "56osy0w0" = _56osy0w0;
         "LaJaz3m1" = _LaJaz3m1;
@@ -1022,6 +1052,12 @@ let
         "QAs0zq0J" = _QAs0zq0J;
         "c0wmqrg0" = _c0wmqrg0;
         "n4ETDwMb" = _n4ETDwMb;
+        "lKwnf2Qq" = _lKwnf2Qq;
+        "6vaRaTV8" = _6vaRaTV8;
+        "jhqZmDiY" = _jhqZmDiY;
+        "F2I0Dyaq" = _F2I0Dyaq;
+        "hGqJ17cB" = _hGqJ17cB;
+        "2KxJrTdE" = _2KxJrTdE;
         "fabric-1.18.2" = _56osy0w0;
         "fabric-1.19" = _1isLcGHP;
         "fabric-1.19.1" = _1isLcGHP;
@@ -1029,12 +1065,12 @@ let
         "fabric-1.19.3" = _ChraMfke;
         "fabric-1.19.4" = _Kp2DNhap;
         "fabric-1.20" = _kiIKJMZ6;
-        "fabric-1.20.1" = _GceYOI4a;
+        "fabric-1.20.1" = _jhqZmDiY;
         "fabric-1.20.2" = _vVIRvlrW;
         "fabric-1.20.4" = _ecxIXp7u;
         "fabric-1.20.6" = _6ZENgZOT;
         "fabric-1.21" = _cUpDhzdD;
-        "fabric-1.21.1" = _WTPVKIiC;
+        "fabric-1.21.1" = _6vaRaTV8;
         "fabric-1.21.4" = _2HAAAG2J;
         "fabric-1.21.8" = _BkWE9zxU;
         "fabric-1.21.5" = _eCBEP3Oh;
@@ -1045,7 +1081,7 @@ let
         "fabric-26.1.2" = _meJoKC9o;
         "fabric-26.2" = _pT0049E2;
         "fabric-26.3" = _QAs0zq0J;
-        "fabric-26.4" = _n4ETDwMb;
+        "fabric-26.4" = _2KxJrTdE;
         "forge-1.18.2" = _1YukMFyA;
         "forge-1.19" = _M60M1NWo;
         "forge-1.19.1" = _M60M1NWo;
@@ -1053,7 +1089,7 @@ let
         "forge-1.19.3" = _agawrAkh;
         "forge-1.19.4" = _TMq866o1;
         "forge-1.20" = _n3CzY6Cf;
-        "forge-1.20.1" = _VTt8f9Ot;
+        "forge-1.20.1" = _F2I0Dyaq;
         "forge-1.20.2" = _2S7gmbjG;
         "neoforge-1.20" = _n3CzY6Cf;
         "neoforge-1.20.1" = _W2ikYrjK;
@@ -1062,7 +1098,7 @@ let
         "neoforge-1.18.2" = _1YukMFyA;
         "neoforge-1.21" = _Lvl2ZpsR;
         "neoforge-1.19.2" = _HSY5hGbS;
-        "neoforge-1.21.1" = _gBfHa5Px;
+        "neoforge-1.21.1" = _lKwnf2Qq;
         "neoforge-1.21.4" = _dcq6vYxR;
         "neoforge-1.21.8" = _HLH2GwwQ;
         "neoforge-1.21.5" = _HJRgjcI9;
@@ -1073,7 +1109,7 @@ let
         "neoforge-26.1.2" = _C1XajVZN;
         "neoforge-26.2" = _7z428eWB;
         "neoforge-26.3" = _eMjWSIiR;
-        "neoforge-26.4" = _c0wmqrg0;
+        "neoforge-26.4" = _hGqJ17cB;
         "pkg-1.5.5" = _LaJaz3m1;
         "pkg-1.5.8" = _Hqt74bBA;
         "pkg-1.5.9" = _M60M1NWo;
@@ -1125,8 +1161,9 @@ let
         "pkg-1.8.32" = _nf9HATCf;
         "pkg-1.8.34" = _cbyVPPLd;
         "pkg-1.8.35" = _VTt8f9Ot;
-        "pkg-1.8.36" = _n4ETDwMb;
-        "default" = _n4ETDwMb;
+        "pkg-1.8.36" = _F2I0Dyaq;
+        "pkg-1.8.37" = _2KxJrTdE;
+        "default" = _2KxJrTdE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhancedvisuals";

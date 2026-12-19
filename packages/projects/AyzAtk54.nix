@@ -346,6 +346,11 @@ let
             "file" = "recipecommands-26.4.0-3.8.jar";
             "hash" = "sha512-5QsCoQcpn8OmvmET7DKaZe7U4QhtT83HO1VAv/U4uWActpSL9LT51dZdABQPc5p1fex4Pi8T/dJszrSJBWvxIw==";
         };
+        _Zj0TEv6I = {
+            "id" = "Zj0TEv6I";
+            "file" = "recipecommands-26.4.1-3.8.jar";
+            "hash" = "sha512-oy9BlsW77Iy8GVHpEkJPXSZSxGlbl/3Z73TvanJ0keZw3OTSXncdQ6EkiI31V0SYRLv+6sklvN87GQDzW49QZg==";
+        };
     in {
         "Ztcb5Lvz" = _Ztcb5Lvz;
         "MTeVLTOm" = _MTeVLTOm;
@@ -416,6 +421,7 @@ let
         "nXujsKBC" = _nXujsKBC;
         "yO2SpHb2" = _yO2SpHb2;
         "bGPtw0Xi" = _bGPtw0Xi;
+        "Zj0TEv6I" = _Zj0TEv6I;
         "fabric-1.16.5" = _vOWOA7k6;
         "fabric-1.18.2" = _bpiPuqlu;
         "fabric-1.19.2" = _bTRBYI4X;
@@ -446,6 +452,7 @@ let
         "fabric-26.2" = _FtnaVDky;
         "fabric-26.3" = _nXujsKBC;
         "fabric-26.4" = _bGPtw0Xi;
+        "fabric-26.4.1" = _Zj0TEv6I;
         "forge-1.16.5" = _dMkV2UML;
         "forge-1.18.2" = _bpiPuqlu;
         "forge-1.19.2" = _bTRBYI4X;
@@ -474,6 +481,7 @@ let
         "forge-26.2" = _FtnaVDky;
         "forge-26.3" = _nXujsKBC;
         "forge-26.4" = _bGPtw0Xi;
+        "forge-26.4.1" = _Zj0TEv6I;
         "quilt-1.18.2" = _bpiPuqlu;
         "quilt-1.19.2" = _bTRBYI4X;
         "quilt-1.19.3" = _Sv6TakbP;
@@ -503,6 +511,7 @@ let
         "quilt-26.2" = _FtnaVDky;
         "quilt-26.3" = _nXujsKBC;
         "quilt-26.4" = _bGPtw0Xi;
+        "quilt-26.4.1" = _Zj0TEv6I;
         "neoforge-1.20.2" = _ysRTGgCY;
         "neoforge-1.20.1" = _fttwVPpW;
         "neoforge-1.20.3" = _Gb62rwZk;
@@ -527,6 +536,7 @@ let
         "neoforge-26.2" = _FtnaVDky;
         "neoforge-26.3" = _nXujsKBC;
         "neoforge-26.4" = _bGPtw0Xi;
+        "neoforge-26.4.1" = _Zj0TEv6I;
         "pkg-1.16.5-1.8-fabric" = _Ztcb5Lvz;
         "pkg-1.18.2-1.8-fabric" = _MTeVLTOm;
         "pkg-1.19.2-2.0-fabric" = _BYC7X1uq;
@@ -596,7 +606,8 @@ let
         "pkg-26.3.0-3.8-fabric+forge+neo" = _nXujsKBC;
         "pkg-26.1.2-3.8-fabric+forge+neo" = _yO2SpHb2;
         "pkg-26.4.0-3.8-fabric+forge+neo" = _bGPtw0Xi;
-        "default" = _bGPtw0Xi;
+        "pkg-26.4.1-3.8-fabric+forge+neo" = _Zj0TEv6I;
+        "default" = _Zj0TEv6I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "recipe-commands";

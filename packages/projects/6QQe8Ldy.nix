@@ -2826,6 +2826,16 @@ let
             "file" = "hodgepodge-2.8.26.jar";
             "hash" = "sha512-wg+8kN6jOZLorlsyEm/SKJAdxg9CDcVCLJelLw/K+6mGIznTBa8NY1khmz27zTYtGKNAHiHDGfG8BLqbcHutgQ==";
         };
+        _DHjU30Qx = {
+            "id" = "DHjU30Qx";
+            "file" = "hodgepodge-2.8.27.jar";
+            "hash" = "sha512-G76itlBOb0MGiNlGUSL4Sewv4bsTQKF//maV+yuucDj7h73/nQiG8+gLslmBVsNp9zVYB9vEfGFeLjUhBY/JAQ==";
+        };
+        _hy3dCA4N = {
+            "id" = "hy3dCA4N";
+            "file" = "hodgepodge-2.8.28.jar";
+            "hash" = "sha512-lALbF1e3J/EleXbo55K1YVPl3nxLqEKXsqknqr6x0Yw5dpgC8cfnA9zSmvnGC3Fma35lJPtN2W1Got+I9Fwokg==";
+        };
     in {
         "hXRM2ICI" = _hXRM2ICI;
         "gLPkAGq1" = _gLPkAGq1;
@@ -3392,7 +3402,9 @@ let
         "daQC9742" = _daQC9742;
         "EuckXqXh" = _EuckXqXh;
         "EPaEG81a" = _EPaEG81a;
-        "forge-1.7.10" = _EPaEG81a;
+        "DHjU30Qx" = _DHjU30Qx;
+        "hy3dCA4N" = _hy3dCA4N;
+        "forge-1.7.10" = _hy3dCA4N;
         "pkg-2.0.1" = _hXRM2ICI;
         "pkg-2.0.2" = _gLPkAGq1;
         "pkg-2.0.3" = _dIGGZkfj;
@@ -3953,7 +3965,9 @@ let
         "pkg-2.7.229" = _daQC9742;
         "pkg-2.8.25" = _EuckXqXh;
         "pkg-2.8.26" = _EPaEG81a;
-        "default" = _EPaEG81a;
+        "pkg-2.8.27" = _DHjU30Qx;
+        "pkg-2.8.28" = _hy3dCA4N;
+        "default" = _hy3dCA4N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hodgepodge";

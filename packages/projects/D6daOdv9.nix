@@ -31,6 +31,11 @@ let
             "file" = "repackaged-0.3.0.jar";
             "hash" = "sha512-MCAj73iHw7KUN9yZeyCx2TpMtyp9cxiF4fKP8e3kJagXX5D4/g01wT+NpDLLPqyGkhIQ5oC3x8VjpS/bfwfBbQ==";
         };
+        _fgjURqOM = {
+            "id" = "fgjURqOM";
+            "file" = "repackaged-0.3.1.jar";
+            "hash" = "sha512-DUlUprLK4d/XuGECoFEAD3gmTEpVWWA8MD/S2RbQVc7Sa3bVlXQFcu7DrT7VRYX8md8Q7MaD/IeykzQYFHXQ1A==";
+        };
     in {
         "DtHgL4HW" = _DtHgL4HW;
         "e31XFmAs" = _e31XFmAs;
@@ -38,13 +43,15 @@ let
         "REUippNr" = _REUippNr;
         "lJfe97fA" = _lJfe97fA;
         "GjJSHctd" = _GjJSHctd;
+        "fgjURqOM" = _fgjURqOM;
         "neoforge-1.21.1" = _lJfe97fA;
-        "forge-1.20.1" = _GjJSHctd;
+        "forge-1.20.1" = _fgjURqOM;
         "pkg-0.0.7" = _DtHgL4HW;
         "pkg-0.1.0" = _e31XFmAs;
         "pkg-0.2.0" = _REUippNr;
         "pkg-0.3.0" = _GjJSHctd;
-        "default" = _GjJSHctd;
+        "pkg-0.3.1" = _fgjURqOM;
+        "default" = _fgjURqOM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "repackaged";

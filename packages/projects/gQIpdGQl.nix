@@ -96,6 +96,11 @@ let
             "file" = "fancy-door-anim-1.0.3.jar";
             "hash" = "sha512-FHHkAG+MsUHRm3Shoy+tvwxa52BB21ko5yFxXuJNUYQgebxi4xY/xossGF4W1b9sBAkWnnCtFuz12CXK+hT22A==";
         };
+        _btO8FN9g = {
+            "id" = "btO8FN9g";
+            "file" = "fancy-door-anim-1.4.3.jar";
+            "hash" = "sha512-NWjHvLrQqnzVvuFwEmGWiU/42R5f2BbkibI0TW1gYaqbhmaewUOAWW11AkxjKUQ4m9DYZrnM1nN1gitLNCpF6A==";
+        };
     in {
         "D2NEZcqV" = _D2NEZcqV;
         "TGS4Fitd" = _TGS4Fitd;
@@ -116,6 +121,7 @@ let
         "mgDZtwPB" = _mgDZtwPB;
         "edndyLAk" = _edndyLAk;
         "j6nqpF3v" = _j6nqpF3v;
+        "btO8FN9g" = _btO8FN9g;
         "fabric-1.21.8" = _V3a7HCMh;
         "fabric-1.21.9" = _mliMZrvq;
         "fabric-1.21.10" = _mliMZrvq;
@@ -138,6 +144,8 @@ let
         "fabric-26.1.2" = _4fTVTEAu;
         "fabric-26.2" = _mgDZtwPB;
         "fabric-26.3" = _edndyLAk;
+        "fabric-26.4.1" = _btO8FN9g;
+        "fabric-26.4" = _btO8FN9g;
         "pkg-1.0" = _TGS4Fitd;
         "pkg-1.1.0" = _cy0TZ85X;
         "pkg-1.1.1" = _mliMZrvq;
@@ -149,7 +157,8 @@ let
         "pkg-1.4.1" = _mgDZtwPB;
         "pkg-1.4.2" = _edndyLAk;
         "pkg-1.0.3.1" = _j6nqpF3v;
-        "default" = _j6nqpF3v;
+        "pkg-1.4.3" = _btO8FN9g;
+        "default" = _btO8FN9g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancy-door-animations";

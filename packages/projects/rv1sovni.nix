@@ -46,6 +46,11 @@ let
             "file" = "woodworks-1.21.1-4.1.0.jar";
             "hash" = "sha512-URtCl2OdCCyz0DjhuEgR16bdpF4oN1t26KxXsZ7YVyxVa69CilQ06PS3Ed1o9fG1l7ORS1rZ8wEzzF7UJPEMWw==";
         };
+        _3OhqHUED = {
+            "id" = "3OhqHUED";
+            "file" = "woodworks-1.21.1-4.1.1.jar";
+            "hash" = "sha512-Zzjd+jFg1Gk5JDQeuDdPUz3pNxTGUIfRh8TuS8dYy2jvxxnfthPdKqQBYvvFSJKgFYcHvshdsdvlwVnvIcreJg==";
+        };
     in {
         "5w1bbT5o" = _5w1bbT5o;
         "prgM2znB" = _prgM2znB;
@@ -56,11 +61,12 @@ let
         "Z6hTcIv9" = _Z6hTcIv9;
         "aJd8UVN0" = _aJd8UVN0;
         "tPrvRGNt" = _tPrvRGNt;
+        "3OhqHUED" = _3OhqHUED;
         "forge-1.18.2" = _5w1bbT5o;
         "forge-1.19.2" = _prgM2znB;
         "forge-1.20.1" = _236Amnif;
         "neoforge-1.20.1" = _236Amnif;
-        "neoforge-1.21.1" = _tPrvRGNt;
+        "neoforge-1.21.1" = _3OhqHUED;
         "pkg-1.2.1" = _5w1bbT5o;
         "pkg-2.2.2" = _prgM2znB;
         "pkg-3.0.0" = _sWSUyVeA;
@@ -70,7 +76,8 @@ let
         "pkg-4.0.1" = _Z6hTcIv9;
         "pkg-4.0.2" = _aJd8UVN0;
         "pkg-4.1.0" = _tPrvRGNt;
-        "default" = _tPrvRGNt;
+        "pkg-4.1.1" = _3OhqHUED;
+        "default" = _3OhqHUED;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "woodworks";

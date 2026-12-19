@@ -496,6 +496,11 @@ let
             "file" = "appleskin-fabric-mc26.3-3.0.10.jar";
             "hash" = "sha512-F9JXr0GbdTCqhhfC6MDku/q8+IjyZlV5DgGI55V+C82TH4X5pMaf0n6Ine5Qgs97K4dBoUpu1EJenvS/4TqLjA==";
         };
+        _isur8gjV = {
+            "id" = "isur8gjV";
+            "file" = "appleskin-fabric-mc26.4-3.0.10.jar";
+            "hash" = "sha512-OFoBQvr1jzeoyCHOMWalJOwh5rhvxZzaAqFCyrm39UIG3dxZCC+VJDKXJ9VvU3T3sslu7dFAmeZCtSWlPOyCEg==";
+        };
     in {
         "tqCi5b3L" = _tqCi5b3L;
         "cLs3ccZw" = _cLs3ccZw;
@@ -596,6 +601,7 @@ let
         "uo5bAN1Y" = _uo5bAN1Y;
         "6vok7cLb" = _6vok7cLb;
         "PHjDtQay" = _PHjDtQay;
+        "isur8gjV" = _isur8gjV;
         "fabric-1.17.1" = _3hKtTn8d;
         "fabric-1.16.4" = _cLs3ccZw;
         "fabric-1.16.5" = _8N1HVFeQ;
@@ -634,6 +640,8 @@ let
         "fabric-26.1.2" = _zLlqqiTA;
         "fabric-26.2" = _uo5bAN1Y;
         "fabric-26.3" = _PHjDtQay;
+        "fabric-26.4.1" = _isur8gjV;
+        "fabric-26.4" = _isur8gjV;
         "forge-1.17.1" = _I5z4tUkM;
         "forge-1.16.4" = _633NTwhH;
         "forge-1.16.5" = _633NTwhH;
@@ -765,7 +773,8 @@ let
         "pkg-3.0.10+mc26.1.2" = _zLlqqiTA;
         "pkg-3.0.10+mc26.2" = _uo5bAN1Y;
         "pkg-3.0.10+mc26.3" = _PHjDtQay;
-        "default" = _PHjDtQay;
+        "pkg-3.0.10+mc26.4" = _isur8gjV;
+        "default" = _isur8gjV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "appleskin";

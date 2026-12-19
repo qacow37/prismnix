@@ -281,6 +281,11 @@ let
             "file" = "onlyzoom-1.2.4-[26.3-26.4]-neoforge.jar";
             "hash" = "sha512-x4rCaRnstIntanPunSwuR4IYrDZDCKHiQNB7zcq5TB8jcijCBBs4AsKf2IHlqKsS/mm0q7GEVmtXvaUSuuPuPQ==";
         };
+        _luO7CPY0 = {
+            "id" = "luO7CPY0";
+            "file" = "OnlyZoom-1.2.4-[26.3-26.4]-forge.jar";
+            "hash" = "sha512-LMAS3KY8cvdwTZfoV5zhHr2dcW1PeCZKF6aHspPX0hP/418VoglGbz/zVPdu+9+jO2UaCUfsLK/o3tZ8hb7xkw==";
+        };
     in {
         "XzHVJ1Ua" = _XzHVJ1Ua;
         "jQ9MNy9O" = _jQ9MNy9O;
@@ -338,6 +343,7 @@ let
         "XIQDPago" = _XIQDPago;
         "1monBFDj" = _1monBFDj;
         "hm1PGnq4" = _hm1PGnq4;
+        "luO7CPY0" = _luO7CPY0;
         "forge-1.14.4" = _PQWBHPBm;
         "forge-1.15" = _PQWBHPBm;
         "forge-1.15.1" = _PQWBHPBm;
@@ -378,7 +384,7 @@ let
         "forge-26.1.1" = _gGUz3SvL;
         "forge-26.1.2" = _gGUz3SvL;
         "forge-26.2" = _gGUz3SvL;
-        "forge-26.3" = _hi3sZcxf;
+        "forge-26.3" = _luO7CPY0;
         "forge-1.8.9" = _1monBFDj;
         "forge-1.9" = _1monBFDj;
         "forge-1.9.1" = _1monBFDj;
@@ -394,6 +400,7 @@ let
         "forge-1.12" = _1monBFDj;
         "forge-1.12.1" = _1monBFDj;
         "forge-1.12.2" = _1monBFDj;
+        "forge-26.4" = _luO7CPY0;
         "fabric-1.14.4" = _GfWk99nw;
         "fabric-1.15" = _GfWk99nw;
         "fabric-1.15.1" = _GfWk99nw;
@@ -1113,8 +1120,8 @@ let
         "pkg-1.2.1" = _Qzdp4c6X;
         "pkg-1.2.2" = _hi3sZcxf;
         "pkg-1.2.3" = _1monBFDj;
-        "pkg-1.2.4" = _hm1PGnq4;
-        "default" = _hm1PGnq4;
+        "pkg-1.2.4" = _luO7CPY0;
+        "default" = _luO7CPY0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "onlyzoom";

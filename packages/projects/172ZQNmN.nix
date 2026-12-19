@@ -356,6 +356,11 @@ let
             "file" = "rainbegoneritual-26.4.0-4.1.jar";
             "hash" = "sha512-PdA952fkYipHJzDfhcltYmpXBcHbElQAqQBPVX3EbPrtUIUBJbK6AhrS5YFpRXEZtaQm8FC1tTbJqZGYAkYcPg==";
         };
+        _TLzWiL4q = {
+            "id" = "TLzWiL4q";
+            "file" = "rainbegoneritual-26.4.1-4.1.jar";
+            "hash" = "sha512-egk0WsVHnpS4Qw88x2QKhz74oAY06SUPYT2DdGDntTRXubr2CmRh5RINeieYSjIoyGlgpZjeq9EjAoxTdVWiwA==";
+        };
     in {
         "M1az58d3" = _M1az58d3;
         "lkPPxxaE" = _lkPPxxaE;
@@ -428,6 +433,7 @@ let
         "jhDZS6Zr" = _jhDZS6Zr;
         "JiffeyEt" = _JiffeyEt;
         "ls9HEkAW" = _ls9HEkAW;
+        "TLzWiL4q" = _TLzWiL4q;
         "fabric-1.16.5" = _FpzCMEcf;
         "fabric-1.18.2" = _bGZuTMrr;
         "fabric-1.19.2" = _IpZBayGf;
@@ -458,6 +464,7 @@ let
         "fabric-26.2" = _j18dx537;
         "fabric-26.3" = _JiffeyEt;
         "fabric-26.4" = _ls9HEkAW;
+        "fabric-26.4.1" = _TLzWiL4q;
         "forge-1.16.5" = _2AYb2V6Z;
         "forge-1.18.2" = _bGZuTMrr;
         "forge-1.19.2" = _IpZBayGf;
@@ -486,6 +493,7 @@ let
         "forge-26.2" = _j18dx537;
         "forge-26.3" = _JiffeyEt;
         "forge-26.4" = _ls9HEkAW;
+        "forge-26.4.1" = _TLzWiL4q;
         "quilt-1.18.2" = _bGZuTMrr;
         "quilt-1.19.2" = _IpZBayGf;
         "quilt-1.19.3" = _Lhl3iUyC;
@@ -515,6 +523,7 @@ let
         "quilt-26.2" = _j18dx537;
         "quilt-26.3" = _JiffeyEt;
         "quilt-26.4" = _ls9HEkAW;
+        "quilt-26.4.1" = _TLzWiL4q;
         "neoforge-1.20.2" = _SlxChDId;
         "neoforge-1.20.1" = _khOqqfLL;
         "neoforge-1.20.3" = _BO3I9EUq;
@@ -539,6 +548,7 @@ let
         "neoforge-26.2" = _j18dx537;
         "neoforge-26.3" = _JiffeyEt;
         "neoforge-26.4" = _ls9HEkAW;
+        "neoforge-26.4.1" = _TLzWiL4q;
         "pkg-1.16.5-2.1-fabric" = _M1az58d3;
         "pkg-1.18.2-2.1-fabric" = _lkPPxxaE;
         "pkg-1.19.2-2.3-fabric" = _u2HXs4Ee;
@@ -610,7 +620,8 @@ let
         "pkg-26.1.2-4.1-fabric+forge+neo" = _jhDZS6Zr;
         "pkg-26.3.0-4.1-fabric+forge+neo" = _JiffeyEt;
         "pkg-26.4.0-4.1-fabric+forge+neo" = _ls9HEkAW;
-        "default" = _ls9HEkAW;
+        "pkg-26.4.1-4.1-fabric+forge+neo" = _TLzWiL4q;
+        "default" = _TLzWiL4q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rain-be-gone-ritual";

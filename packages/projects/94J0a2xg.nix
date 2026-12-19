@@ -206,6 +206,26 @@ let
             "file" = "Xeno-0.2.7+mc26.3(release-neoforge).jar";
             "hash" = "sha512-g8KoUM+DmUdD+83xliyT0UsyiDK8sO9L80qw9baxvRBJr89nps5k3K1lodnOuG691s/thJYdRq+Tls7xaZ0/ng==";
         };
+        _DhV0SYnB = {
+            "id" = "DhV0SYnB";
+            "file" = "Xeno-0.2.7+mc26.4(release-fabric).jar";
+            "hash" = "sha512-2PaSdQAUFr4oO0N7yOEz8C8z27cC1fCF2B8sbIqI+pWcjH/BGPF7QgDcxf7+K7m5aCCAxd7NZ9uOUCtDztNo6w==";
+        };
+        _3u1223lL = {
+            "id" = "3u1223lL";
+            "file" = "Xeno-0.2.7+mc26.4(release-neoforge).jar";
+            "hash" = "sha512-g8KoUM+DmUdD+83xliyT0UsyiDK8sO9L80qw9baxvRBJr89nps5k3K1lodnOuG691s/thJYdRq+Tls7xaZ0/ng==";
+        };
+        _ngZOXdpa = {
+            "id" = "ngZOXdpa";
+            "file" = "Xeno-0.2.8+mc26.4.1(release-fabric).jar";
+            "hash" = "sha512-NgYVCoQtQSttb6Xu7YzvW2QmhYrCkZiyaAWg8jiyE2v28xO8ltUMrsd17h7Hxbh2KwQmW53ShOPO1o/J5exY4A==";
+        };
+        _bZGfADKR = {
+            "id" = "bZGfADKR";
+            "file" = "Xeno-0.2.8+mc26.4.1(release-neoforge).jar";
+            "hash" = "sha512-E+6A5zjFaNogUIFlaS6cBJKqyFlEzOZY/zbWbZWrZ+CLUrXprGtssLwvF7H3gF3TqDSvQ5/o6lr2Q6+Rt5rdiQ==";
+        };
     in {
         "qhXBXczg" = _qhXBXczg;
         "iBpPMhGD" = _iBpPMhGD;
@@ -248,12 +268,18 @@ let
         "zIScUFCc" = _zIScUFCc;
         "7qW6ZQjT" = _7qW6ZQjT;
         "ho9cE4Wi" = _ho9cE4Wi;
+        "DhV0SYnB" = _DhV0SYnB;
+        "3u1223lL" = _3u1223lL;
+        "ngZOXdpa" = _ngZOXdpa;
+        "bZGfADKR" = _bZGfADKR;
         "fabric-26.2" = _MT82GTCA;
         "fabric-26.3" = _KGqsFhua;
-        "fabric-26.4" = _7qW6ZQjT;
+        "fabric-26.4" = _DhV0SYnB;
+        "fabric-26.4.1" = _ngZOXdpa;
         "neoforge-26.2" = _dhgBrQUa;
         "neoforge-26.3" = _zIScUFCc;
-        "neoforge-26.4" = _ho9cE4Wi;
+        "neoforge-26.4" = _3u1223lL;
+        "neoforge-26.4.1" = _bZGfADKR;
         "pkg-2.4.0" = _qhXBXczg;
         "pkg-2.5.0" = _iBpPMhGD;
         "pkg-2.6.0" = _ShJmdtX2;
@@ -279,8 +305,9 @@ let
         "pkg-0.2.4" = _tu8KRUfh;
         "pkg-0.2.5" = _Fo4b6o52;
         "pkg-0.2.6" = _zIScUFCc;
-        "pkg-0.2.7" = _ho9cE4Wi;
-        "default" = _ho9cE4Wi;
+        "pkg-0.2.7" = _3u1223lL;
+        "pkg-0.2.8" = _bZGfADKR;
+        "default" = _bZGfADKR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xeno";

@@ -316,6 +316,11 @@ let
             "file" = "cryingghasts-26.4.0-3.7.jar";
             "hash" = "sha512-//56BmpgC9UN6Hdnfsu/Ij/al7iZymwidEGa/6tReGP8QABgT0hsozXRWKxKpHnKSHWHc1KtnhN0d/yyuS9nmw==";
         };
+        _mHh2froi = {
+            "id" = "mHh2froi";
+            "file" = "cryingghasts-26.4.1-3.7.jar";
+            "hash" = "sha512-/ZP7jseDUBmqGu40yKMCfO6hWPiFKbSRJwt2iQdZMB9TrkKjTXannab0jczF1fBUPabHUCKjz0tObmLbSlE5VQ==";
+        };
     in {
         "jSaJI5M9" = _jSaJI5M9;
         "NQh3jZDs" = _NQh3jZDs;
@@ -380,6 +385,7 @@ let
         "Xv3fMaXI" = _Xv3fMaXI;
         "56oyyWjb" = _56oyyWjb;
         "IcN40ovt" = _IcN40ovt;
+        "mHh2froi" = _mHh2froi;
         "fabric-1.16.5" = _mO9clHEr;
         "fabric-1.18.2" = _5bS2BH1g;
         "fabric-1.19.2" = _t5GaQTsF;
@@ -410,6 +416,7 @@ let
         "fabric-26.2" = _h4C7hKaP;
         "fabric-26.3" = _Xv3fMaXI;
         "fabric-26.4" = _IcN40ovt;
+        "fabric-26.4.1" = _mHh2froi;
         "forge-1.16.5" = _FTmCV2bk;
         "forge-1.18.2" = _5bS2BH1g;
         "forge-1.19.2" = _t5GaQTsF;
@@ -438,6 +445,7 @@ let
         "forge-26.2" = _h4C7hKaP;
         "forge-26.3" = _Xv3fMaXI;
         "forge-26.4" = _IcN40ovt;
+        "forge-26.4.1" = _mHh2froi;
         "quilt-1.18.2" = _5bS2BH1g;
         "quilt-1.19.2" = _t5GaQTsF;
         "quilt-1.19.3" = _Kq6QCFP6;
@@ -467,6 +475,7 @@ let
         "quilt-26.2" = _h4C7hKaP;
         "quilt-26.3" = _Xv3fMaXI;
         "quilt-26.4" = _IcN40ovt;
+        "quilt-26.4.1" = _mHh2froi;
         "neoforge-1.20.2" = _WrTQ7P3W;
         "neoforge-1.20.1" = _TecVLzqi;
         "neoforge-1.20.3" = _3fUx2zuU;
@@ -491,6 +500,7 @@ let
         "neoforge-26.2" = _h4C7hKaP;
         "neoforge-26.3" = _Xv3fMaXI;
         "neoforge-26.4" = _IcN40ovt;
+        "neoforge-26.4.1" = _mHh2froi;
         "pkg-1.16.5-1.8-fabric" = _jSaJI5M9;
         "pkg-1.18.2-1.8-fabric" = _NQh3jZDs;
         "pkg-1.19.2-1.9-fabric" = _sSAbAEbN;
@@ -554,7 +564,8 @@ let
         "pkg-26.3.0-3.7-fabric+forge+neo" = _Xv3fMaXI;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _56oyyWjb;
         "pkg-26.4.0-3.7-fabric+forge+neo" = _IcN40ovt;
-        "default" = _IcN40ovt;
+        "pkg-26.4.1-3.7-fabric+forge+neo" = _mHh2froi;
+        "default" = _mHh2froi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crying-ghasts";

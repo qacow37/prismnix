@@ -191,6 +191,11 @@ let
             "file" = "notlag-mc26.4-4.0.7.jar";
             "hash" = "sha512-qeO1laegTSzmSvj4r3IItT+1Mt3gEoFhUOItVKXE+lIuwwjbWGySuvv9JgJmDRn9pwl5ZJEBYEuATjb+UxQAaA==";
         };
+        _F2KzFAj6 = {
+            "id" = "F2KzFAj6";
+            "file" = "notlag-mc26.4.1-4.0.8.jar";
+            "hash" = "sha512-7XyN0AlbmZP5G19cDaXZuv30u4SPEux6ITAGYrswlLGddszMpuG7xBI+riKQ4/6BRGfYKYfXsqtu8hQkvhrBKA==";
+        };
     in {
         "D15Az5VZ" = _D15Az5VZ;
         "41ti1fQO" = _41ti1fQO;
@@ -230,6 +235,7 @@ let
         "OMq8DIrF" = _OMq8DIrF;
         "cMQcuSqo" = _cMQcuSqo;
         "t4i9m4kO" = _t4i9m4kO;
+        "F2KzFAj6" = _F2KzFAj6;
         "fabric-1.21.4" = _41ti1fQO;
         "fabric-1.21.11" = _yL0V0hJI;
         "fabric-1.21.10" = _9tnjqXk4;
@@ -237,6 +243,7 @@ let
         "fabric-26.2" = _AM7yXVCo;
         "fabric-26.3" = _cMQcuSqo;
         "fabric-26.4" = _t4i9m4kO;
+        "fabric-26.4.1" = _F2KzFAj6;
         "forge-1.8.9" = _s3f2SFKT;
         "pkg-1.0.0" = _RCc3QN8S;
         "pkg-beta-1" = _41ti1fQO;
@@ -272,7 +279,8 @@ let
         "pkg-4.0.5" = _OMq8DIrF;
         "pkg-4.0.6" = _cMQcuSqo;
         "pkg-4.0.7" = _t4i9m4kO;
-        "default" = _t4i9m4kO;
+        "pkg-4.0.8" = _F2KzFAj6;
+        "default" = _F2KzFAj6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "!lag";

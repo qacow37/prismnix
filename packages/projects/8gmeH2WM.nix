@@ -121,6 +121,16 @@ let
             "file" = "Beyond_Adventures-Fabric-1.1.9.jar";
             "hash" = "sha512-vFcoz6dvqwzN+GzY51DcGmpB7PuREbUXAR8iKjHoDCyS7RaRGyRPcSC56aXce5HPvsTN98aVZKeJCsijET6frw==";
         };
+        _4eH1i8sj = {
+            "id" = "4eH1i8sj";
+            "file" = "Beyond_Adventures-Fabric-1.2.0.jar";
+            "hash" = "sha512-14mtOnTpstPhsENUeH5ZYn7Av07APdsf9UKg9fBzgyWnRlEbCGPKDUwNXTN5s0irXmNSQMl8jPMiGRMccQyDYA==";
+        };
+        _ua0UAvPt = {
+            "id" = "ua0UAvPt";
+            "file" = "Beyond_Adventures-Neoforge-1.2.0.jar";
+            "hash" = "sha512-2Rvj7xv781/41N3cH1jpuVP5Ztdo8mc1jEpbuAN+1oIH40RE3Ji/DAoWJ3W4tSwZ6RVgVKSuoz+6czQuCPZ5HA==";
+        };
     in {
         "O8DmwPeY" = _O8DmwPeY;
         "ETvHLfE0" = _ETvHLfE0;
@@ -146,8 +156,10 @@ let
         "BsfTB3Ap" = _BsfTB3Ap;
         "Ybm5N8pk" = _Ybm5N8pk;
         "vlT8ltbo" = _vlT8ltbo;
-        "fabric-1.21.1" = _vlT8ltbo;
-        "neoforge-1.21.1" = _Ybm5N8pk;
+        "4eH1i8sj" = _4eH1i8sj;
+        "ua0UAvPt" = _ua0UAvPt;
+        "fabric-1.21.1" = _4eH1i8sj;
+        "neoforge-1.21.1" = _ua0UAvPt;
         "pkg-1.0.0" = _ETvHLfE0;
         "pkg-1.0.5" = _Si50on2r;
         "pkg-1.0.6" = _KUwPkUEW;
@@ -161,7 +173,8 @@ let
         "pkg-1.1.7" = _DKTIhAxb;
         "pkg-1.1.8" = _BsfTB3Ap;
         "pkg-1.1.9" = _vlT8ltbo;
-        "default" = _vlT8ltbo;
+        "pkg-1.2.0" = _ua0UAvPt;
+        "default" = _ua0UAvPt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tensura_beyond_adventures";

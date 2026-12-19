@@ -306,6 +306,11 @@ let
             "file" = "icepreventscropgrowth-26.4.0-3.7.jar";
             "hash" = "sha512-NBTGqv8d5316Q8s5pEgsgf/Pn/m1IQ8Et2/zDGXdBddcmQ4+Wo9szwEsKJSQXzSCvWYGjS64wl4RtCD7xtffhw==";
         };
+        _kjJsKyPD = {
+            "id" = "kjJsKyPD";
+            "file" = "icepreventscropgrowth-26.4.1-3.7.jar";
+            "hash" = "sha512-Q9PdGQPdwJr+bMkLBpZyV2nAEYPKJb/j3dDSX/ZcwB0v0Amlzh5IZ8rebqjTtl+jA8rKKKEelZ/F3WZKOo1u5g==";
+        };
     in {
         "3h3GwMiU" = _3h3GwMiU;
         "AaGZMU5u" = _AaGZMU5u;
@@ -368,6 +373,7 @@ let
         "IkHVBBXg" = _IkHVBBXg;
         "p2QyxknU" = _p2QyxknU;
         "hbwOhsPu" = _hbwOhsPu;
+        "kjJsKyPD" = _kjJsKyPD;
         "fabric-1.16.5" = _V9Nnp4OQ;
         "fabric-1.18.2" = _3uRkdTrA;
         "fabric-1.19.2" = _4DjoH1Kn;
@@ -398,6 +404,7 @@ let
         "fabric-26.2" = _nuZSWZb3;
         "fabric-26.3" = _IkHVBBXg;
         "fabric-26.4" = _hbwOhsPu;
+        "fabric-26.4.1" = _kjJsKyPD;
         "forge-1.16.5" = _3t4BrBbu;
         "forge-1.18.2" = _3uRkdTrA;
         "forge-1.19.2" = _4DjoH1Kn;
@@ -426,6 +433,7 @@ let
         "forge-26.2" = _nuZSWZb3;
         "forge-26.3" = _IkHVBBXg;
         "forge-26.4" = _hbwOhsPu;
+        "forge-26.4.1" = _kjJsKyPD;
         "quilt-1.18.2" = _3uRkdTrA;
         "quilt-1.19.2" = _4DjoH1Kn;
         "quilt-1.19.3" = _u6DXR1RU;
@@ -455,6 +463,7 @@ let
         "quilt-26.2" = _nuZSWZb3;
         "quilt-26.3" = _IkHVBBXg;
         "quilt-26.4" = _hbwOhsPu;
+        "quilt-26.4.1" = _kjJsKyPD;
         "neoforge-1.20.2" = _ve5n5KlY;
         "neoforge-1.20.1" = _GPvLLq3b;
         "neoforge-1.20.3" = _eqY36eQI;
@@ -479,6 +488,7 @@ let
         "neoforge-26.2" = _nuZSWZb3;
         "neoforge-26.3" = _IkHVBBXg;
         "neoforge-26.4" = _hbwOhsPu;
+        "neoforge-26.4.1" = _kjJsKyPD;
         "pkg-1.16.5-1.8-fabric" = _3h3GwMiU;
         "pkg-1.18.2-1.8-fabric" = _AaGZMU5u;
         "pkg-1.19.2-1.9-fabric" = _wTEqrJES;
@@ -540,7 +550,8 @@ let
         "pkg-26.3.0-3.7-fabric+forge+neo" = _IkHVBBXg;
         "pkg-26.1.2-3.7-fabric+forge+neo" = _p2QyxknU;
         "pkg-26.4.0-3.7-fabric+forge+neo" = _hbwOhsPu;
-        "default" = _hbwOhsPu;
+        "pkg-26.4.1-3.7-fabric+forge+neo" = _kjJsKyPD;
+        "default" = _kjJsKyPD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ice-prevents-crop-growth";

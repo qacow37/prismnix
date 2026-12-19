@@ -5996,6 +5996,11 @@ let
             "file" = "xaeroworldmap-neoforge-26.4-1.47.7.jar";
             "hash" = "sha512-fqY51SSyaUDUtqKRplW+uYeSZELPAeP2t9QI1th1SE3ohT8cb4qVf/u2C92O43KHKEH0FvSrPYWaovDc/7mOVQ==";
         };
+        _7rjpkVme = {
+            "id" = "7rjpkVme";
+            "file" = "xaeroworldmap-forge-26.4-1.47.8.jar";
+            "hash" = "sha512-YUmIxCiy0lI7+H5Nq/jElN6dSSmT6tdGDp8ZbLM297JvbNk3zc+NZDg7Aimc9T95027D8cJQKeucDCzKVfNRng==";
+        };
     in {
         "sjR1qU6w" = _sjR1qU6w;
         "5uRQHkZl" = _5uRQHkZl;
@@ -7196,6 +7201,7 @@ let
         "nU9NvqdF" = _nU9NvqdF;
         "b2k8JmOb" = _b2k8JmOb;
         "5GkMVEEm" = _5GkMVEEm;
+        "7rjpkVme" = _7rjpkVme;
         "forge-1.7.10" = _p1yJWyyU;
         "forge-1.8.9" = _HQ3gb7de;
         "forge-1.12.2" = _qRwIl1WB;
@@ -7231,7 +7237,7 @@ let
         "forge-26.1.2" = _CwI3CHfO;
         "forge-26.2" = _USYvYRtu;
         "forge-26.3" = _O2GupzH8;
-        "forge-26.4" = _CDK4IO2A;
+        "forge-26.4" = _7rjpkVme;
         "fabric-1.16.2" = _FhAykprY;
         "fabric-1.16.3" = _FhAykprY;
         "fabric-1.16.4" = _FhAykprY;
@@ -8546,7 +8552,8 @@ let
         "pkg-neoforge-26.4-1.47.6" = _nU9NvqdF;
         "pkg-fabric-26.4-1.47.5" = _b2k8JmOb;
         "pkg-neoforge-26.4-1.47.7" = _5GkMVEEm;
-        "default" = _5GkMVEEm;
+        "pkg-forge-26.4-1.47.8" = _7rjpkVme;
+        "default" = _7rjpkVme;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaeros-world-map";

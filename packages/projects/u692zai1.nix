@@ -286,6 +286,11 @@ let
             "file" = "villagebellrecipe-26.4.0-3.8.jar";
             "hash" = "sha512-cxJ90hEBAjoTve7DzzKcRZIiR620ywhkmUTeUGnnt/1EYUb40UEvf3rAY2a6OWKwouIrgsO52y1dykHabdyRRA==";
         };
+        _PVH0fPyy = {
+            "id" = "PVH0fPyy";
+            "file" = "villagebellrecipe-26.4.1-3.8.jar";
+            "hash" = "sha512-4zUYU6ql6s/l/ftb7c4LgseyC7ZWskBLoIAjOnKOSyKKRO5J1K6Z8gaLlbDbfkTz2CIaCmxSCt1cVmqwhmcChQ==";
+        };
     in {
         "24BfmQwW" = _24BfmQwW;
         "f4hYhyKL" = _f4hYhyKL;
@@ -344,6 +349,7 @@ let
         "ExnLKtZ2" = _ExnLKtZ2;
         "Ysblsvnf" = _Ysblsvnf;
         "8alqAyi9" = _8alqAyi9;
+        "PVH0fPyy" = _PVH0fPyy;
         "fabric-1.16.5" = _J4rKSHWX;
         "fabric-1.18.2" = _pBBCZuaa;
         "fabric-1.19.2" = _7ZjN0KEz;
@@ -374,6 +380,7 @@ let
         "fabric-26.2" = _gp7AZ5j4;
         "fabric-26.3" = _ExnLKtZ2;
         "fabric-26.4" = _8alqAyi9;
+        "fabric-26.4.1" = _PVH0fPyy;
         "forge-1.16.5" = _UgXEwOPV;
         "forge-1.18.2" = _pBBCZuaa;
         "forge-1.19.2" = _7ZjN0KEz;
@@ -402,6 +409,7 @@ let
         "forge-26.2" = _gp7AZ5j4;
         "forge-26.3" = _ExnLKtZ2;
         "forge-26.4" = _8alqAyi9;
+        "forge-26.4.1" = _PVH0fPyy;
         "quilt-1.18.2" = _pBBCZuaa;
         "quilt-1.19.2" = _7ZjN0KEz;
         "quilt-1.19.3" = _POfJc3Mr;
@@ -431,6 +439,7 @@ let
         "quilt-26.2" = _gp7AZ5j4;
         "quilt-26.3" = _ExnLKtZ2;
         "quilt-26.4" = _8alqAyi9;
+        "quilt-26.4.1" = _PVH0fPyy;
         "neoforge-1.20.1" = _1BBc0bIC;
         "neoforge-1.20.2" = _OY849PgN;
         "neoforge-1.20.3" = _ORcnvsNq;
@@ -455,6 +464,7 @@ let
         "neoforge-26.2" = _gp7AZ5j4;
         "neoforge-26.3" = _ExnLKtZ2;
         "neoforge-26.4" = _8alqAyi9;
+        "neoforge-26.4.1" = _PVH0fPyy;
         "pkg-1.16.5-1.7-fabric" = _24BfmQwW;
         "pkg-1.18.2-1.7-fabric" = _f4hYhyKL;
         "pkg-1.19.2-1.9-fabric" = _VZtMCqkc;
@@ -512,7 +522,8 @@ let
         "pkg-26.3.0-3.8-fabric+forge+neo" = _ExnLKtZ2;
         "pkg-26.1.2-3.8-fabric+forge+neo" = _Ysblsvnf;
         "pkg-26.4.0-3.8-fabric+forge+neo" = _8alqAyi9;
-        "default" = _8alqAyi9;
+        "pkg-26.4.1-3.8-fabric+forge+neo" = _PVH0fPyy;
+        "default" = _PVH0fPyy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "village-bell-recipe";

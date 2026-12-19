@@ -191,6 +191,21 @@ let
             "file" = "modularforcefields-1.21.4-0.6.1.jar";
             "hash" = "sha512-LsE9EpsuYIztASHyS1n87QwcPwL3/EptqFW7m8VJTztf4q/QIj7Roo/gIir8t1XAVyGAE7I5AbD6YZs0HO9Dpg==";
         };
+        _4O5azfdl = {
+            "id" = "4O5azfdl";
+            "file" = "modularforcefields-1.21.5-0.6.1.jar";
+            "hash" = "sha512-kzamoLnqb+J7E4TIFYC8qK7L1lM8Xg7tqB5Tzl85hSksfpeVY3KXkbv6uruHwIvQgf6t6LPIhxfpWV00z5J6Dg==";
+        };
+        _kOI6XTju = {
+            "id" = "kOI6XTju";
+            "file" = "Modular-Forcefields-1.21.8-0.6.1.jar";
+            "hash" = "sha512-mwUKSGi6T2PPrVxNdcDnwk/tT6lNiZ9f7XmDQIcN8G4wfieGLZY9mTANC5s2U2Fxm3tJulPUKzwNiT2Jb7Dc+w==";
+        };
+        _BmfizEJO = {
+            "id" = "BmfizEJO";
+            "file" = "Modular-Forcefields-1.21.11-0.6.1.jar";
+            "hash" = "sha512-yudqky7WKgBNZdnvwqkMVqCwAmVyEPJHpfPqwOGI1N70Eyq9VSfiSymz4jKF44yukEVd/md/GxmxS19gYk8Cqg==";
+        };
     in {
         "B5e85MbN" = _B5e85MbN;
         "wxxGUJhb" = _wxxGUJhb;
@@ -230,12 +245,18 @@ let
         "GgVHkwAY" = _GgVHkwAY;
         "w0mlEwtY" = _w0mlEwtY;
         "lkK7XIek" = _lkK7XIek;
+        "4O5azfdl" = _4O5azfdl;
+        "kOI6XTju" = _kOI6XTju;
+        "BmfizEJO" = _BmfizEJO;
         "forge-1.19.2" = _bz85UHEl;
         "forge-1.18.2" = _7dvmfaHe;
         "forge-1.20.1" = _w0mlEwtY;
         "neoforge-1.20.1" = _w0mlEwtY;
         "neoforge-1.21.1" = _GgVHkwAY;
         "neoforge-1.21.4" = _lkK7XIek;
+        "neoforge-1.21.5" = _4O5azfdl;
+        "neoforge-1.21.8" = _kOI6XTju;
+        "neoforge-1.21.11" = _BmfizEJO;
         "pkg-1.19.2-0.1.2-1" = _B5e85MbN;
         "pkg-1.18.2-0.0.1-3" = _wxxGUJhb;
         "pkg-1.20.1-0.2.0-0" = _6u6T1rUJ;
@@ -274,7 +295,10 @@ let
         "pkg-1.21.1-0.6.1" = _GgVHkwAY;
         "pkg-1.20.1-0.6.1" = _w0mlEwtY;
         "pkg-1.21.4-0.6.1" = _lkK7XIek;
-        "default" = _lkK7XIek;
+        "pkg-1.21.5-0.6.1" = _4O5azfdl;
+        "pkg-1.21.8-0.6.1" = _kOI6XTju;
+        "pkg-1.21.11-0.6.1" = _BmfizEJO;
+        "default" = _BmfizEJO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modular-force-field-systems";

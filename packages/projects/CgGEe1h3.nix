@@ -7356,6 +7356,16 @@ let
             "file" = "easy_npc_bundle-fabric-26.3-7.21.0.jar";
             "hash" = "sha512-g0938aVPzn22eU+MwhrjZc5xLrGS1PFHtw3TsVoMs2KInREgItFRuWh/UnAOUs10aX6zvc/TOsTVtwK04XXyng==";
         };
+        _L6cwZLX4 = {
+            "id" = "L6cwZLX4";
+            "file" = "easy_npc_bundle-fabric-1.20.1-7.23.0.jar";
+            "hash" = "sha512-MW327i2HvTjmiadsD3Nc20cSGS6or/kHCNuGIDrYi7qPAx8b4PJboWoIisAVRTl02Gk5YCxlpavG0Z3zc4+OLA==";
+        };
+        _FHlRFkGW = {
+            "id" = "FHlRFkGW";
+            "file" = "easy_npc_bundle-forge-1.20.1-7.23.0.jar";
+            "hash" = "sha512-TiyNw4IoG7VCyu8OnINq4DhsJ7hiO6soq0udDk/9bxwCl3Gi1DYGLtv8tr9l748VHR4+2J41fC6Eh32Tq2jK7Q==";
+        };
     in {
         "olSyC8Nx" = _olSyC8Nx;
         "k7Lc6QCh" = _k7Lc6QCh;
@@ -8828,13 +8838,15 @@ let
         "1LRIkO1z" = _1LRIkO1z;
         "CmBFhruA" = _CmBFhruA;
         "goLrzAK7" = _goLrzAK7;
+        "L6cwZLX4" = _L6cwZLX4;
+        "FHlRFkGW" = _FHlRFkGW;
         "forge-1.18.2" = _3MIEgvkC;
         "forge-1.19" = _omDYKynJ;
         "forge-1.19.2" = _ITkN5laJ;
         "forge-1.19.3" = _cFuu1l6Y;
         "forge-1.19.4" = _ISfe3TXZ;
         "forge-1.20" = _ARyl09qk;
-        "forge-1.20.1" = _C8ot6jfT;
+        "forge-1.20.1" = _FHlRFkGW;
         "forge-1.20.2" = _9XlTYRPW;
         "forge-1.20.4" = _VYqmKOPk;
         "forge-1.20.6" = _uVqJXIWJ;
@@ -8850,7 +8862,7 @@ let
         "forge-26.1.2" = _l8uuvhcr;
         "forge-26.2" = _1NIFu1Hi;
         "forge-26.3" = _CmBFhruA;
-        "neoforge-1.20.1" = _C8ot6jfT;
+        "neoforge-1.20.1" = _FHlRFkGW;
         "neoforge-1.20.2" = _IBLZM1S3;
         "neoforge-1.20.4" = _63BbCIKT;
         "neoforge-1.20.6" = _Fg3sGqNH;
@@ -8868,7 +8880,7 @@ let
         "neoforge-26.3" = _1LRIkO1z;
         "fabric-1.18.2" = _Iqp9w6xK;
         "fabric-1.19.2" = _kLsxTcv2;
-        "fabric-1.20.1" = _NQX6rbpn;
+        "fabric-1.20.1" = _L6cwZLX4;
         "fabric-1.20.2" = _VIVAUxLQ;
         "fabric-1.20.4" = _AbGsnvYw;
         "fabric-1.20.6" = _jeDr6CYN;
@@ -8886,7 +8898,7 @@ let
         "fabric-26.3" = _goLrzAK7;
         "quilt-1.18.2" = _Iqp9w6xK;
         "quilt-1.19.2" = _kLsxTcv2;
-        "quilt-1.20.1" = _NQX6rbpn;
+        "quilt-1.20.1" = _L6cwZLX4;
         "quilt-1.20.2" = _VIVAUxLQ;
         "quilt-1.20.4" = _AbGsnvYw;
         "quilt-1.20.6" = _jeDr6CYN;
@@ -9048,7 +9060,8 @@ let
         "pkg-7.20.0" = _yL1oBdhE;
         "pkg-7.21.0" = _goLrzAK7;
         "pkg-7.22.2" = _l8uuvhcr;
-        "default" = _goLrzAK7;
+        "pkg-7.23.0" = _FHlRFkGW;
+        "default" = _FHlRFkGW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-npc";

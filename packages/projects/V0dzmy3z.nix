@@ -41,6 +41,11 @@ let
             "file" = "HealthIndicators-fabric-26.3-1.jar";
             "hash" = "sha512-NB8WrsY43rmez9a4fa+Q6QGMnO5gpM2GrUKrXfzayRAYUq4zawY40nuQfCZAkycZqNv7GlsLkQ8xa6Zeum6Tcw==";
         };
+        _g7QSAasV = {
+            "id" = "g7QSAasV";
+            "file" = "HealthIndicators-fabric-26.4-1.jar";
+            "hash" = "sha512-BLl+jMl7oKC7D1nVtZ0w2WQShHggWQLU7/6GuIT2vGq4IBsF6FWyz35XR0zIBULTR0ePXLzx84YMksWoXhQlag==";
+        };
     in {
         "UVprvPHK" = _UVprvPHK;
         "q0jAxgST" = _q0jAxgST;
@@ -50,16 +55,20 @@ let
         "VDz8ftnd" = _VDz8ftnd;
         "uFaKg9Ir" = _uFaKg9Ir;
         "vhLn78AF" = _vhLn78AF;
+        "g7QSAasV" = _g7QSAasV;
         "fabric-1.21.11" = _VDz8ftnd;
         "fabric-26.2" = _uFaKg9Ir;
         "fabric-26.3" = _vhLn78AF;
+        "fabric-26.4.1" = _g7QSAasV;
+        "fabric-26.4" = _g7QSAasV;
         "pkg-21.11.1" = _q0jAxgST;
         "pkg-21.11.2" = _espwLgK6;
         "pkg-21.11.3" = _qkUoYJb7;
         "pkg-21.11.4" = _VDz8ftnd;
         "pkg-26.2-1" = _uFaKg9Ir;
         "pkg-26.3-1" = _vhLn78AF;
-        "default" = _vhLn78AF;
+        "pkg-26.4-1" = _g7QSAasV;
+        "default" = _g7QSAasV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "health-indicators-fairplay";

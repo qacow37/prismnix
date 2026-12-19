@@ -146,6 +146,11 @@ let
             "file" = "cobbletcg-1.7.4.jar";
             "hash" = "sha512-tSTPUY6511tCzD4KqhiTAFAAs2GfDPz9MsgSuguJonZWSI/AO11psz29IbO4hM+BftPpV2nvamGHlodvCrDE7Q==";
         };
+        _3SCulH1I = {
+            "id" = "3SCulH1I";
+            "file" = "cobbletcg-1.7.5.jar";
+            "hash" = "sha512-dN4lpn7C+4sDUj/uzT2FlXoU56KBVNxR0Kf3hi2P/KMmrReJ8PghEvPMmW2C+olr9sONJgTH8tHv2+3FGJiUTQ==";
+        };
     in {
         "dhjoa37o" = _dhjoa37o;
         "9EAi5D6H" = _9EAi5D6H;
@@ -176,7 +181,8 @@ let
         "v4APZ4JR" = _v4APZ4JR;
         "7EwSsakw" = _7EwSsakw;
         "WuMbMCV4" = _WuMbMCV4;
-        "fabric-1.21.1" = _WuMbMCV4;
+        "3SCulH1I" = _3SCulH1I;
+        "fabric-1.21.1" = _3SCulH1I;
         "pkg-CobbleTCG-0.9.3" = _dhjoa37o;
         "pkg-CobbleTCG-0.9.4" = _9EAi5D6H;
         "pkg-CobbleTCG-0.9.7" = _Us1MOcJj;
@@ -206,7 +212,8 @@ let
         "pkg-ScalperTCG-1.7.2" = _v4APZ4JR;
         "pkg-ScalperTCG-1.7.3" = _7EwSsakw;
         "pkg-ScalperTCG-1.7.4" = _WuMbMCV4;
-        "default" = _WuMbMCV4;
+        "pkg-ScalperTCG-1.7.5" = _3SCulH1I;
+        "default" = _3SCulH1I;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobbletcg";

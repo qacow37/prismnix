@@ -396,6 +396,11 @@ let
             "file" = "peterwolfs-planes-1.7.1.jar";
             "hash" = "sha512-1sczos/VYgmkHyfgekVtLmj9b6R9OM0cDpatL70ka6htBCPEXHU8p8DtPQ+bGsgs5zK6ty5unnJ9TZUQAPvHdg==";
         };
+        _eGDpU5Z0 = {
+            "id" = "eGDpU5Z0";
+            "file" = "peterwolfs-planes-1.7.2+26.4.1.jar";
+            "hash" = "sha512-mhTpegeIpgbB5Jx9EEG6l83kkjomzbTgkf5N6AOatx2iQBm1l4hpU747UNbxJlvqwzjd9z9RwBkJZynW8vIZ4w==";
+        };
     in {
         "6OqpVcaN" = _6OqpVcaN;
         "3YfYzkYE" = _3YfYzkYE;
@@ -476,11 +481,13 @@ let
         "da3LnIkE" = _da3LnIkE;
         "m0kM1K4r" = _m0kM1K4r;
         "yhRQqQMb" = _yhRQqQMb;
+        "eGDpU5Z0" = _eGDpU5Z0;
         "fabric-26.2" = _ytGzF2f5;
         "fabric-1.21.11" = _Tcs7Pqm5;
         "fabric-26.3" = _yhRQqQMb;
         "fabric-1.20.1" = _hzb8lOi1;
         "fabric-1.21.1" = _AOmADauT;
+        "fabric-26.4.1" = _eGDpU5Z0;
         "neoforge-26.2" = _j1jVwBcE;
         "neoforge-26.3" = _ShInP9Rz;
         "neoforge-1.21.11" = _AwbRyWET;
@@ -536,7 +543,8 @@ let
         "pkg-1.6.2" = _da3LnIkE;
         "pkg-1.7.0" = _m0kM1K4r;
         "pkg-1.7.1" = _yhRQqQMb;
-        "default" = _yhRQqQMb;
+        "pkg-1.7.2+26.4.1" = _eGDpU5Z0;
+        "default" = _eGDpU5Z0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "peterwolfs-planes";

@@ -76,6 +76,11 @@ let
             "file" = "colorfulpipes-2.4.5.jar";
             "hash" = "sha512-sCaGUaKqs2DFdiZTVDG8KTOZkTlndYRey8qPA3brLxSWarzl/kOnyhHfid/wxLQx0EVnh7BUp2jC4pMs3mE2XA==";
         };
+        _eYgbemlq = {
+            "id" = "eYgbemlq";
+            "file" = "colorfulpipes-2.4.5-fix1.jar";
+            "hash" = "sha512-gUvHrbw2+dtncSOpWfCEl0S2iKaESYaUbYq20o+hfUHbUyCj5+PJTXq/x15WC7U2cZVXqgWaNN/fBH5ffW/Quw==";
+        };
     in {
         "URQy80Hp" = _URQy80Hp;
         "X6Mpwd6R" = _X6Mpwd6R;
@@ -92,8 +97,9 @@ let
         "dQ3na0PQ" = _dQ3na0PQ;
         "UfbDsBTb" = _UfbDsBTb;
         "3YuG5qaC" = _3YuG5qaC;
+        "eYgbemlq" = _eYgbemlq;
         "fabric-1.20.1" = _UYkUJlHT;
-        "neoforge-1.21.1" = _3YuG5qaC;
+        "neoforge-1.21.1" = _eYgbemlq;
         "pkg-2.0.1" = _X6Mpwd6R;
         "pkg-2.1.0" = _Q9rIBU0Y;
         "pkg-2.2.0" = _HlE9ZFoH;
@@ -105,7 +111,8 @@ let
         "pkg-2.4.3" = _dQ3na0PQ;
         "pkg-2.4.4" = _UfbDsBTb;
         "pkg-2.4.5" = _3YuG5qaC;
-        "default" = _3YuG5qaC;
+        "pkg-2.4.5-fix1" = _eYgbemlq;
+        "default" = _eYgbemlq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-colorful-pipes";

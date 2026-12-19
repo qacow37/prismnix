@@ -526,6 +526,16 @@ let
             "file" = "SBO-0.8.1-beta.9+26.3-fabric.jar";
             "hash" = "sha512-HrdSJZZhv/SDwL9TkiAFxCy6hPvfDinOqzHt0gNMPxWpHA22KCQ5QKjbnnUvIk3ooQzF+fQboeLSQIvtB2buSA==";
         };
+        _WU4EUiGu = {
+            "id" = "WU4EUiGu";
+            "file" = "SBO-0.8.1+26.2-fabric.jar";
+            "hash" = "sha512-FFSCVfk/I/Z8EjALuO8bO4w5f6t1z8TIubK8fVYmVa796SoeqzwjjIT9rZLWhBtAkgwvH6T/e0bZ1P9eezG4RQ==";
+        };
+        _jg3prI30 = {
+            "id" = "jg3prI30";
+            "file" = "SBO-0.8.1+26.3-fabric.jar";
+            "hash" = "sha512-rdLsKMKF41JnCckjwGKPFQSTmcH0dabaXskOkyKnA1FDq0n3cOdaoHPppZhQU9tIWFKH4Zab80nZ9/hols/bRA==";
+        };
     in {
         "iTmJSP8c" = _iTmJSP8c;
         "cx9WG89Z" = _cx9WG89Z;
@@ -632,6 +642,8 @@ let
         "hErmSsKR" = _hErmSsKR;
         "5ct3yDrh" = _5ct3yDrh;
         "dFxX7vXK" = _dFxX7vXK;
+        "WU4EUiGu" = _WU4EUiGu;
+        "jg3prI30" = _jg3prI30;
         "fabric-1.21.5" = _aqgOE9q4;
         "fabric-1.21.7" = _a4L52wAT;
         "fabric-1.21.8" = _a4L52wAT;
@@ -640,8 +652,8 @@ let
         "fabric-26.1" = _vJwDPdbI;
         "fabric-26.1.1" = _vJwDPdbI;
         "fabric-26.1.2" = _vJwDPdbI;
-        "fabric-26.2" = _5ct3yDrh;
-        "fabric-26.3" = _dFxX7vXK;
+        "fabric-26.2" = _WU4EUiGu;
+        "fabric-26.3" = _jg3prI30;
         "pkg-beta0.0.1" = _iTmJSP8c;
         "pkg-beta0.0.2" = _cx9WG89Z;
         "pkg-beta0.0.3" = _UqLhP62Y;
@@ -744,7 +756,9 @@ let
         "pkg-0.8.1-beta.8-26.3" = _hErmSsKR;
         "pkg-0.8.1-beta.9-26.2" = _5ct3yDrh;
         "pkg-0.8.1-beta.9-26.3" = _dFxX7vXK;
-        "default" = _dFxX7vXK;
+        "pkg-0.8.1-26.2" = _WU4EUiGu;
+        "pkg-0.8.1-26.3" = _jg3prI30;
+        "default" = _jg3prI30;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblock-overhaul";

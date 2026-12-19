@@ -131,6 +131,11 @@ let
             "file" = "campfirecreations-1.0.2-for-fabric-26.4.jar";
             "hash" = "sha512-SylzAwnCiHcrnV09NfyJfUdk3L5OLnEhXreuVSoiuZhKLL9Z3TLH09c5LkHkLurkkpuBCo8jjF+euvQZqwX9rg==";
         };
+        _Eb6Mg7Kr = {
+            "id" = "Eb6Mg7Kr";
+            "file" = "campfirecreations-1.0.2-for-fabric-26.4.1.jar";
+            "hash" = "sha512-U5dYXh7Yc9DAPpDes9kbvY+nRMntgoVyyYmI7drECVh/oGTANv/W590zV2xiwURQNPcqtKmt8mvj0INy2ElUkQ==";
+        };
     in {
         "xxSGu2Ki" = _xxSGu2Ki;
         "5eI9YFfj" = _5eI9YFfj;
@@ -158,6 +163,7 @@ let
         "SJBit8yU" = _SJBit8yU;
         "UKOBNNqH" = _UKOBNNqH;
         "UKFuwPxt" = _UKFuwPxt;
+        "Eb6Mg7Kr" = _Eb6Mg7Kr;
         "forge-1.20.1" = _xxSGu2Ki;
         "forge-1.18.2" = _64RcCbXC;
         "forge-1.16.5" = _FRmISCwU;
@@ -184,9 +190,10 @@ let
         "fabric-26.2" = _83IVN7O4;
         "fabric-26.3" = _lee7IoPv;
         "fabric-26.4" = _UKFuwPxt;
+        "fabric-26.4.1" = _Eb6Mg7Kr;
         "pkg-1.0.1" = _SJBit8yU;
-        "pkg-1.0.2" = _UKFuwPxt;
-        "default" = _UKFuwPxt;
+        "pkg-1.0.2" = _Eb6Mg7Kr;
+        "default" = _Eb6Mg7Kr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "campfire-creations";

@@ -846,6 +846,16 @@ let
             "file" = "SimpleSorterR-1.21.1-Sophisticated-Edition-3.6.4.jar";
             "hash" = "sha512-56zdzArd6oKLc/GgnLLiNfFJ5q6rqLNTx11bH4FVIoWqkGYET1G8TqFqZwQs60Jcc69RIEpbTP+1AYGk1lWf0A==";
         };
+        _mbYqRreD = {
+            "id" = "mbYqRreD";
+            "file" = "SimpleSorterR-neoforge-26.4.1-3.6.4.jar";
+            "hash" = "sha512-FQNjFPlW/wHtYG5SXcpI9GtHPmvsQGBMgZjr60AvkCRwta9xg/SZbgq5hClryy3N/eDra3TWIWlBogCO7rXeAA==";
+        };
+        _24at98ZO = {
+            "id" = "24at98ZO";
+            "file" = "SimpleSorterR-fabric-26.4.1-3.6.4.jar";
+            "hash" = "sha512-MtX5O9sDff1dmAO/mqLon38t0URtbUK4fZ14/LPB4/ZDwQhp/rsBGzzfjLjKH1ALx+rVWHaS3WWLiDSSEgZLpQ==";
+        };
     in {
         "NYgBeRwM" = _NYgBeRwM;
         "5U1bDvEF" = _5U1bDvEF;
@@ -1016,6 +1026,8 @@ let
         "UXmySp78" = _UXmySp78;
         "hmXdVHMl" = _hmXdVHMl;
         "XwPryKQR" = _XwPryKQR;
+        "mbYqRreD" = _mbYqRreD;
+        "24at98ZO" = _24at98ZO;
         "fabric-1.21.1" = _ypzsAVlf;
         "fabric-1.21.11" = _Yqco0KQ0;
         "fabric-1.21" = _ypzsAVlf;
@@ -1048,6 +1060,7 @@ let
         "fabric-26.2" = _sgw31sJC;
         "fabric-26.3-snapshot-4" = _kx0hAnsf;
         "fabric-26.3" = _GYoZFdtj;
+        "fabric-26.4.1" = _24at98ZO;
         "forge-1.20.1" = _h8xEpj5T;
         "forge-1.21" = _qzBKZoV7;
         "forge-1.20" = _3NKWWXxw;
@@ -1065,6 +1078,7 @@ let
         "neoforge-26.2" = _H2QfuDyN;
         "neoforge-26.3" = _SxusHiub;
         "neoforge-1.20" = _3NKWWXxw;
+        "neoforge-26.4.1" = _mbYqRreD;
         "pkg-1.0.0" = _1ZLx9LiC;
         "pkg-SimplesorterR" = _5bdBoywa;
         "pkg-2.0.0" = _DV6uLN1R;
@@ -1082,8 +1096,8 @@ let
         "pkg-3.6.2" = _DYanvVhu;
         "pkg-3.6.3" = _HMl5Fbe0;
         "pkg-SimpleSorterR-Sophisticated-Edit" = _XwPryKQR;
-        "pkg-3.6.4" = _obtSIYVh;
-        "default" = _XwPryKQR;
+        "pkg-3.6.4" = _24at98ZO;
+        "default" = _24at98ZO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplesorterr";

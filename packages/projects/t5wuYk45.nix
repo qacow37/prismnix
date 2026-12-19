@@ -2281,6 +2281,11 @@ let
             "file" = "tweakeroo-fabric-26.4-0.31.1.jar";
             "hash" = "sha512-RcWbxaLpF73GB2f5hpAYvuGQtBUY85YpyZo4qYISuWwj8O6Hq0jov11dVOs6K/DTrXc4OrmWMesTDMceiyy3OA==";
         };
+        _LLXaatVp = {
+            "id" = "LLXaatVp";
+            "file" = "tweakeroo-fabric-26.4.1-0.31.2.jar";
+            "hash" = "sha512-hKRdgcxYV4c51UHN7gpg7V4M6D49fR1zuYuUwtL17qaGqN1+b+8NIlMIFGifQ1LnQSabVZ/+Z2rhPJlgEk04Jw==";
+        };
     in {
         "RXKGmB1u" = _RXKGmB1u;
         "fDKNCcH7" = _fDKNCcH7;
@@ -2738,6 +2743,7 @@ let
         "LNlRchs3" = _LNlRchs3;
         "AjxhQesT" = _AjxhQesT;
         "735prV7V" = _735prV7V;
+        "LLXaatVp" = _LLXaatVp;
         "liteloader-1.12" = _sdsOOl0h;
         "liteloader-1.12.2" = _p5k63uHm;
         "liteloader-1.12.1" = _1UjDReAU;
@@ -2820,7 +2826,8 @@ let
         "fabric-26.1.2" = _SrsmejtG;
         "fabric-26.2" = _BHkDij3z;
         "fabric-26.3" = _LNlRchs3;
-        "fabric-26.4" = _735prV7V;
+        "fabric-26.4" = _LLXaatVp;
+        "fabric-26.4.1" = _LLXaatVp;
         "forge-1.12.2" = _4cMyhs2o;
         "ornithe-1.12.2" = _S5EtBWlf;
         "pkg-0.1.0" = _fDKNCcH7;
@@ -3244,7 +3251,8 @@ let
         "pkg-0.29.6" = _BHkDij3z;
         "pkg-0.30.2" = _LNlRchs3;
         "pkg-0.31.1" = _735prV7V;
-        "default" = _735prV7V;
+        "pkg-0.31.2" = _LLXaatVp;
+        "default" = _LLXaatVp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tweakeroo";

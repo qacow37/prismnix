@@ -376,6 +376,16 @@ let
             "file" = "AttributeCore-forge-1.20.1_v2.4.15.jar";
             "hash" = "sha512-94YKyvPeQEzp3I075MoU8venu+yxaPdGp9biTmmYObLJc6sD6Oy4MYA4t8yGNvcw4H2SQ8bywBrtZm47G31olA==";
         };
+        _Ej8OvPuf = {
+            "id" = "Ej8OvPuf";
+            "file" = "AttributeCore-forge-1.20.1_v2.5.0.jar";
+            "hash" = "sha512-J5kkuHxfKZuh9nzVyRX2aMYu/1QZXB8iaJmYSBPw5VTcoOza1zD0sBqsFaPRXl3cxDCTgO2LvEDTiOs0LgV45A==";
+        };
+        _3HwpXuEH = {
+            "id" = "3HwpXuEH";
+            "file" = "AttributeCore-neo-1.21.1_v2.5.0.jar";
+            "hash" = "sha512-HFqnvZ5n/k1R2jDrW8puYQeWGoWgnwkp/0uJTp13CIiNSvE1zD694+13eXWtNabMKrGeDO2bif9+j3CDemz9/A==";
+        };
     in {
         "hKiUj93o" = _hKiUj93o;
         "zMOQ1Ny3" = _zMOQ1Ny3;
@@ -452,8 +462,10 @@ let
         "g2tOWutI" = _g2tOWutI;
         "ktopNtVe" = _ktopNtVe;
         "hTVybOam" = _hTVybOam;
-        "forge-1.20.1" = _hTVybOam;
-        "neoforge-1.21.1" = _g2tOWutI;
+        "Ej8OvPuf" = _Ej8OvPuf;
+        "3HwpXuEH" = _3HwpXuEH;
+        "forge-1.20.1" = _Ej8OvPuf;
+        "neoforge-1.21.1" = _3HwpXuEH;
         "pkg-1.0.0" = _XaSvo30v;
         "pkg-1.0.1" = _GJmphLnf;
         "pkg-1.0.2" = _XSUVheMc;
@@ -517,7 +529,8 @@ let
         "pkg-2.4.13" = _F3DvTIv5;
         "pkg-2.4.14" = _ktopNtVe;
         "pkg-2.4.15" = _hTVybOam;
-        "default" = _hTVybOam;
+        "pkg-2.5.0" = _3HwpXuEH;
+        "default" = _3HwpXuEH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xp-attribute-core";

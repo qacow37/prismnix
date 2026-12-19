@@ -301,6 +301,11 @@ let
             "file" = "softerhaybales-26.4.0-3.6.jar";
             "hash" = "sha512-MJdX5qDS9Qlesz78Z6UqsYgpnXehVU9sbU2AjXQUGcw0CUisctf4clSv9dg2GVoT7x8TKhdDGxIghqzzAtIICw==";
         };
+        _QQz5pz5w = {
+            "id" = "QQz5pz5w";
+            "file" = "softerhaybales-26.4.1-3.6.jar";
+            "hash" = "sha512-j/AXy36NiRK7s5R3zYwv3TCUwCxjfOV6We0utakSvTtbzHZU9inytUO82hBo3Y7ixu4Cm2cAfblizH3ofIaJEw==";
+        };
     in {
         "ImEFFzs3" = _ImEFFzs3;
         "v0AQN6yX" = _v0AQN6yX;
@@ -362,6 +367,7 @@ let
         "fEpQZvli" = _fEpQZvli;
         "mD2chHcx" = _mD2chHcx;
         "oAtpC3ZR" = _oAtpC3ZR;
+        "QQz5pz5w" = _QQz5pz5w;
         "fabric-1.16.5" = _HqZRct9Z;
         "fabric-1.18.2" = _TNaAGChO;
         "fabric-1.19.2" = _7MFcBayp;
@@ -392,6 +398,7 @@ let
         "fabric-26.2" = _ipzfJMSN;
         "fabric-26.3" = _fEpQZvli;
         "fabric-26.4" = _oAtpC3ZR;
+        "fabric-26.4.1" = _QQz5pz5w;
         "forge-1.16.5" = _pMqPfeFq;
         "forge-1.18.2" = _TNaAGChO;
         "forge-1.19.2" = _7MFcBayp;
@@ -420,6 +427,7 @@ let
         "forge-26.2" = _ipzfJMSN;
         "forge-26.3" = _fEpQZvli;
         "forge-26.4" = _oAtpC3ZR;
+        "forge-26.4.1" = _QQz5pz5w;
         "quilt-1.18.2" = _TNaAGChO;
         "quilt-1.19.2" = _7MFcBayp;
         "quilt-1.19.3" = _ljxri3sC;
@@ -449,6 +457,7 @@ let
         "quilt-26.2" = _ipzfJMSN;
         "quilt-26.3" = _fEpQZvli;
         "quilt-26.4" = _oAtpC3ZR;
+        "quilt-26.4.1" = _QQz5pz5w;
         "neoforge-1.20.2" = _CjuZWt6O;
         "neoforge-1.20.1" = _5OdPNI1q;
         "neoforge-1.20.3" = _VoBiGV5R;
@@ -473,6 +482,7 @@ let
         "neoforge-26.2" = _ipzfJMSN;
         "neoforge-26.3" = _fEpQZvli;
         "neoforge-26.4" = _oAtpC3ZR;
+        "neoforge-26.4.1" = _QQz5pz5w;
         "pkg-1.16.5-1.9-fabric" = _ImEFFzs3;
         "pkg-1.18.2-1.9-fabric" = _v0AQN6yX;
         "pkg-1.19.2-2.1-fabric" = _1tdLqnWT;
@@ -533,7 +543,8 @@ let
         "pkg-26.3.0-3.6-fabric+forge+neo" = _fEpQZvli;
         "pkg-26.1.2-3.6-fabric+forge+neo" = _mD2chHcx;
         "pkg-26.4.0-3.6-fabric+forge+neo" = _oAtpC3ZR;
-        "default" = _oAtpC3ZR;
+        "pkg-26.4.1-3.6-fabric+forge+neo" = _QQz5pz5w;
+        "default" = _QQz5pz5w;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "softer-hay-bales";

@@ -61,6 +61,11 @@ let
             "file" = "sharedinv-1.2.4+1.20.1.jar";
             "hash" = "sha512-DQ2Qwrr8Nx3d5IrsWV/v3cjbGchpShr5XgZ49os2CqJN+7VIUJewh9Jol/o5E0lNOGVTe+8NUXA1VnARY1C3kQ==";
         };
+        _aWiNw5Gn = {
+            "id" = "aWiNw5Gn";
+            "file" = "sharedinv-1.2.4+26.4.jar";
+            "hash" = "sha512-YKe/Jwp626I6AZhNba7lieiw+g+lpG288GprKWqtyAyyfwAGHgU6Uglfgiy1sI5UDaUYcOvf8vIvXvYCwwXLOw==";
+        };
     in {
         "SKvFCgdD" = _SKvFCgdD;
         "CbTpsmUs" = _CbTpsmUs;
@@ -74,6 +79,7 @@ let
         "dWbgTFSO" = _dWbgTFSO;
         "iZUteHK4" = _iZUteHK4;
         "bVUTUjHP" = _bVUTUjHP;
+        "aWiNw5Gn" = _aWiNw5Gn;
         "fabric-1.21.4" = _XFlgkgyM;
         "fabric-1.21.5" = _zedaAH8F;
         "fabric-1.21.8" = _lx1ivNQH;
@@ -85,6 +91,8 @@ let
         "fabric-26.2" = _dWbgTFSO;
         "fabric-26.3" = _iZUteHK4;
         "fabric-1.20.1" = _bVUTUjHP;
+        "fabric-26.4.1" = _aWiNw5Gn;
+        "fabric-26.4" = _aWiNw5Gn;
         "pkg-1.1.2" = _SKvFCgdD;
         "pkg-1.2.0" = _CbTpsmUs;
         "pkg-1.2.1" = _XFlgkgyM;
@@ -97,7 +105,8 @@ let
         "pkg-1.2.3+26.2" = _dWbgTFSO;
         "pkg-1.2.4" = _iZUteHK4;
         "pkg-1.2.4+1.20.1" = _bVUTUjHP;
-        "default" = _bVUTUjHP;
+        "pkg-1.2.4+26.4" = _aWiNw5Gn;
+        "default" = _aWiNw5Gn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sharedinv";

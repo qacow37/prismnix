@@ -201,6 +201,11 @@ let
             "file" = "FlowFont_69.0-104.0_1.5.zip";
             "hash" = "sha512-jZgfpiWpdV7g2mP3XcqB9X97eGXiJk0sznk49z/V3N5iS3gNjNQMsAKvqlkmEP5djNm2vBjO0gFSRK8jWxPmwA==";
         };
+        _q1Mkq2If = {
+            "id" = "q1Mkq2If";
+            "file" = "FlowFont_69.0-104.0_1.6.zip";
+            "hash" = "sha512-Q8yqKD/8L8yoMu9QeNEphNNAm0nJcurGGFySkE9kloOhxA4ILkG7Atr4ye1bu2U08jz3djtDIX5Hfa32ZyAz8A==";
+        };
     in {
         "bwGFmKJD" = _bwGFmKJD;
         "YH3FcCsj" = _YH3FcCsj;
@@ -242,6 +247,7 @@ let
         "5gLGdCu1" = _5gLGdCu1;
         "U07CQQvu" = _U07CQQvu;
         "qxuFicHE" = _qxuFicHE;
+        "q1Mkq2If" = _q1Mkq2If;
         "minecraft-1.20" = _YDKDl6g5;
         "minecraft-1.20.1" = _YDKDl6g5;
         "minecraft-1.20.2" = _RMU0eehu;
@@ -258,15 +264,16 @@ let
         "minecraft-1.21.6" = _iFkj2SSU;
         "minecraft-1.21.7" = _2RDPba2X;
         "minecraft-1.21.8" = _2RDPba2X;
-        "minecraft-1.21.9" = _qxuFicHE;
-        "minecraft-1.21.10" = _qxuFicHE;
-        "minecraft-1.21.11" = _qxuFicHE;
-        "minecraft-26.1" = _qxuFicHE;
-        "minecraft-26.1.1" = _qxuFicHE;
-        "minecraft-26.1.2" = _qxuFicHE;
-        "minecraft-26.2" = _qxuFicHE;
-        "minecraft-26.3" = _qxuFicHE;
-        "minecraft-26.4" = _qxuFicHE;
+        "minecraft-1.21.9" = _q1Mkq2If;
+        "minecraft-1.21.10" = _q1Mkq2If;
+        "minecraft-1.21.11" = _q1Mkq2If;
+        "minecraft-26.1" = _q1Mkq2If;
+        "minecraft-26.1.1" = _q1Mkq2If;
+        "minecraft-26.1.2" = _q1Mkq2If;
+        "minecraft-26.2" = _q1Mkq2If;
+        "minecraft-26.3" = _q1Mkq2If;
+        "minecraft-26.4" = _q1Mkq2If;
+        "minecraft-26.4.1" = _q1Mkq2If;
         "pkg-0.1" = _ZIU3e1KU;
         "pkg-0.2" = _KR9ZJfXE;
         "pkg-1.0" = _9KhhNzci;
@@ -275,7 +282,8 @@ let
         "pkg-1.3" = _5gLGdCu1;
         "pkg-1.4" = _U07CQQvu;
         "pkg-1.5" = _qxuFicHE;
-        "default" = _qxuFicHE;
+        "pkg-1.6" = _q1Mkq2If;
+        "default" = _q1Mkq2If;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flowfont";

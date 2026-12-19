@@ -541,6 +541,11 @@ let
             "file" = "silent-gear-1.21.1-neoforge-4.2.7.jar";
             "hash" = "sha512-QWaLq/m6sCW6YusikLF9v2Vdp26UM08cu4wcwtSGdzSfxlen1jXQLuUzLleMBnJe01n7yyuGa5umoc8StVdBCQ==";
         };
+        _H6O0cjdY = {
+            "id" = "H6O0cjdY";
+            "file" = "silent-gear-1.20.1-3.6.9.jar";
+            "hash" = "sha512-me4EhRsXNISf2hRYPl1rWIONCE2jKb07WaCKqISFsxYlM1P/6JOz/BBYa8cH4dP9mmt1zj9a89IXBzNxoSvKsw==";
+        };
     in {
         "I444dSdt" = _I444dSdt;
         "FKArUzOk" = _FKArUzOk;
@@ -650,8 +655,9 @@ let
         "Ig4hHe94" = _Ig4hHe94;
         "Ea8O7atP" = _Ea8O7atP;
         "wahfTeHJ" = _wahfTeHJ;
+        "H6O0cjdY" = _H6O0cjdY;
         "forge-1.19.4" = _FKArUzOk;
-        "forge-1.20.1" = _NjDT4pK1;
+        "forge-1.20.1" = _H6O0cjdY;
         "forge-1.20" = _MacSMl0V;
         "forge-1.12.2" = _2cKKuqNq;
         "forge-1.13.2" = _A9Eik4Ie;
@@ -769,7 +775,8 @@ let
         "pkg-4.5.0" = _Ig4hHe94;
         "pkg-26.4-4.5.1" = _Ea8O7atP;
         "pkg-1.21.1-4.2.7" = _wahfTeHJ;
-        "default" = _wahfTeHJ;
+        "pkg-1.20.1-3.6.9" = _H6O0cjdY;
+        "default" = _H6O0cjdY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silent-gear";

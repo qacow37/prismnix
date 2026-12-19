@@ -51,6 +51,16 @@ let
             "file" = "SNR.FLY-STABLE-1.5.jar";
             "hash" = "sha512-fXVgJ8JYPoj4DECD4sGtg1dIEbAoLKkqKeJAfHXFex4J9WeVvUaiFX+cloVjpL1wgfy1oGxcpK9R3g30U+0c6Q==";
         };
+        _r2CCmgB4 = {
+            "id" = "r2CCmgB4";
+            "file" = "SNR.FLY-STABLE-1.5.1.jar";
+            "hash" = "sha512-MUkRUEtoRc6YBGE/EGYeTIISC592U+wZ1UaDf6A+oPXgZPZKrQRVWe9B5J1rpGRmA0Le4XYX2emlDb/F+XDmYg==";
+        };
+        _KkCs6rFq = {
+            "id" = "KkCs6rFq";
+            "file" = "SNR.FLY-STABLE-1.6.jar";
+            "hash" = "sha512-nMU9mqcbdkBbuz0VuF+9MX4huLRz5g4vsJbMp+Tm6xtJNtsV8DvEcqgovyCC3Q+xpr3szSW03+pHHnjOnuX0hw==";
+        };
     in {
         "O5isgfoX" = _O5isgfoX;
         "Z0KLlixa" = _Z0KLlixa;
@@ -62,8 +72,11 @@ let
         "ZqbPMWuf" = _ZqbPMWuf;
         "TOvV3nUU" = _TOvV3nUU;
         "CCVrN2ut" = _CCVrN2ut;
+        "r2CCmgB4" = _r2CCmgB4;
+        "KkCs6rFq" = _KkCs6rFq;
         "fabric-26.2" = _TOvV3nUU;
-        "fabric-26.3" = _CCVrN2ut;
+        "fabric-26.3" = _r2CCmgB4;
+        "fabric-26.4" = _KkCs6rFq;
         "pkg-1.7.2" = _O5isgfoX;
         "pkg-1.7.2-beta-3" = _Z0KLlixa;
         "pkg-SNR.FLY-STABLE-1.0.1" = _K4oQfESB;
@@ -74,7 +87,9 @@ let
         "pkg-SNR.FLY-STABLE-1.3" = _ZqbPMWuf;
         "pkg-SNR.FLY-STABLE-1.4" = _TOvV3nUU;
         "pkg-SNR.FLY-STABLE-1.5" = _CCVrN2ut;
-        "default" = _CCVrN2ut;
+        "pkg-SNR.FLY-STABLE-1.5.1" = _r2CCmgB4;
+        "pkg-SNR.B-STABLE-1.6" = _KkCs6rFq;
+        "default" = _KkCs6rFq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-steam-n-rails-continued";

@@ -346,6 +346,11 @@ let
             "file" = "biggerspongeabsorptionradius-26.4.0-3.8.jar";
             "hash" = "sha512-/gDAio+zREv1Iru4Nfwt2dJzr5Jof+YRdzh2xW1A+J5d1pDpVok8ebMdSzd2jnaCf3KgyojsKXqtprDKL4Avzw==";
         };
+        _Dy8EzIxa = {
+            "id" = "Dy8EzIxa";
+            "file" = "biggerspongeabsorptionradius-26.4.1-3.8.jar";
+            "hash" = "sha512-CKNAJVeRRh/GFFCYQ8cTz3oly0r0acMTSLfTHe19l4i5lcjBRgf12VOmFIZYemEl58++5AmD5J5hRxKIMBgg3A==";
+        };
     in {
         "DZEhNppi" = _DZEhNppi;
         "6PeAKJDr" = _6PeAKJDr;
@@ -416,6 +421,7 @@ let
         "3IKr48hR" = _3IKr48hR;
         "jEVichCa" = _jEVichCa;
         "zjMjD3W6" = _zjMjD3W6;
+        "Dy8EzIxa" = _Dy8EzIxa;
         "fabric-1.16.5" = _mcKln5Py;
         "fabric-1.18.2" = _gQy5DKEU;
         "fabric-1.19.2" = _P6jDUvJE;
@@ -446,6 +452,7 @@ let
         "fabric-26.2" = _yd6KozWq;
         "fabric-26.3" = _3IKr48hR;
         "fabric-26.4" = _zjMjD3W6;
+        "fabric-26.4.1" = _Dy8EzIxa;
         "forge-1.16.5" = _V1cEiNbL;
         "forge-1.18.2" = _gQy5DKEU;
         "forge-1.19.2" = _P6jDUvJE;
@@ -474,6 +481,7 @@ let
         "forge-26.2" = _yd6KozWq;
         "forge-26.3" = _3IKr48hR;
         "forge-26.4" = _zjMjD3W6;
+        "forge-26.4.1" = _Dy8EzIxa;
         "quilt-1.18.2" = _gQy5DKEU;
         "quilt-1.19.2" = _P6jDUvJE;
         "quilt-1.19.3" = _gVsNA5LD;
@@ -503,6 +511,7 @@ let
         "quilt-26.2" = _yd6KozWq;
         "quilt-26.3" = _3IKr48hR;
         "quilt-26.4" = _zjMjD3W6;
+        "quilt-26.4.1" = _Dy8EzIxa;
         "neoforge-1.20.2" = _CktwrUJV;
         "neoforge-1.20.1" = _vhFcQn3S;
         "neoforge-1.20.3" = _NydNvPOk;
@@ -527,6 +536,7 @@ let
         "neoforge-26.2" = _yd6KozWq;
         "neoforge-26.3" = _3IKr48hR;
         "neoforge-26.4" = _zjMjD3W6;
+        "neoforge-26.4.1" = _Dy8EzIxa;
         "pkg-1.16.5-2.4-fabric" = _DZEhNppi;
         "pkg-1.18.2-2.4-fabric" = _6PeAKJDr;
         "pkg-1.19.2-2.5-fabric" = _v5sedBtQ;
@@ -594,7 +604,8 @@ let
         "pkg-26.3.0-3.8-fabric+forge+neo" = _3IKr48hR;
         "pkg-26.1.2-3.8-fabric+forge+neo" = _jEVichCa;
         "pkg-26.4.0-3.8-fabric+forge+neo" = _zjMjD3W6;
-        "default" = _zjMjD3W6;
+        "pkg-26.4.1-3.8-fabric+forge+neo" = _Dy8EzIxa;
+        "default" = _Dy8EzIxa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bigger-sponge-absorption-radius";

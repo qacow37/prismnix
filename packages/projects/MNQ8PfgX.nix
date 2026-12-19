@@ -336,6 +336,11 @@ let
             "file" = "LightAura-Fabric-9.0.0.jar";
             "hash" = "sha512-ZSDig7wnhVYe5u8U+1WWa99JLFWGG92IR1hn9Aok0W0ur1ZlJPRs8GcF59r9x3QEIwSWsHP+C5TKod7U1T1WJg==";
         };
+        _RvIuesM0 = {
+            "id" = "RvIuesM0";
+            "file" = "LightAura-9.0.1.jar";
+            "hash" = "sha512-3C585kgh2xb5AwMcbzhcKqpA+xznyHgoxdn6bbBGOXuMWS0CtqGaPBxI+GvHrngSkVqd3LIziXExYgq2/wbxRg==";
+        };
     in {
         "j7DHcoc1" = _j7DHcoc1;
         "Ht5AapNa" = _Ht5AapNa;
@@ -404,6 +409,7 @@ let
         "oX74iTG7" = _oX74iTG7;
         "v5iwhGSg" = _v5iwhGSg;
         "9ncMAWup" = _9ncMAWup;
+        "RvIuesM0" = _RvIuesM0;
         "forge-1.20.6" = _V6ByzxEj;
         "forge-1.21" = _4fN6rdI8;
         "forge-1.21.1" = _4fN6rdI8;
@@ -432,6 +438,8 @@ let
         "forge-26.1.1" = _zHY1oDqO;
         "forge-26.1.2" = _zHY1oDqO;
         "forge-26.3" = _oX74iTG7;
+        "forge-26.4.1" = _RvIuesM0;
+        "forge-26.4" = _RvIuesM0;
         "fabric-1.20.1" = _M8RtEcAn;
         "fabric-1.20.2" = _FKCIRtN4;
         "fabric-1.20.3" = _FKCIRtN4;
@@ -563,7 +571,8 @@ let
         "pkg-8.9.8" = _oX74iTG7;
         "pkg-8.9.9" = _v5iwhGSg;
         "pkg-9.0.0" = _9ncMAWup;
-        "default" = _9ncMAWup;
+        "pkg-9.0.1" = _RvIuesM0;
+        "default" = _RvIuesM0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lightaura";

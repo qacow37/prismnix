@@ -381,6 +381,11 @@ let
             "file" = "enchantingcommands-26.4.0-3.8.jar";
             "hash" = "sha512-RlE0HuhWsF6G5ZJNN/g1FpqaljP2WVm58ftjBLvfuFXntA4dAVCeapKRipk1WmGb7G7YdQ2V0B8HDTrzfYPllw==";
         };
+        _4fNDmF9Z = {
+            "id" = "4fNDmF9Z";
+            "file" = "enchantingcommands-26.4.1-3.8.jar";
+            "hash" = "sha512-mIfJLf+IEz+3Xc75yEsOZQ9VfqjRufvdX7EDMPnqJ/fUHLa6MVCqgp7g2x4l/C0Qv2ZW3Lb9Bpy3dHN3a3lBRQ==";
+        };
     in {
         "cjAOYCkU" = _cjAOYCkU;
         "L9Zch9Ym" = _L9Zch9Ym;
@@ -458,6 +463,7 @@ let
         "ITQXemvY" = _ITQXemvY;
         "llrx9ZdG" = _llrx9ZdG;
         "ClnzRE43" = _ClnzRE43;
+        "4fNDmF9Z" = _4fNDmF9Z;
         "fabric-1.16.5" = _3tVkwZ6z;
         "fabric-1.18.2" = _3Fo7Iy1o;
         "fabric-1.19.2" = _ZWXDHA4R;
@@ -488,6 +494,7 @@ let
         "fabric-26.2" = _U8W2Q5GP;
         "fabric-26.3" = _ITQXemvY;
         "fabric-26.4" = _ClnzRE43;
+        "fabric-26.4.1" = _4fNDmF9Z;
         "forge-1.16.5" = _j8O7ycLq;
         "forge-1.18.2" = _3Fo7Iy1o;
         "forge-1.19.2" = _ZWXDHA4R;
@@ -516,6 +523,7 @@ let
         "forge-26.2" = _U8W2Q5GP;
         "forge-26.3" = _ITQXemvY;
         "forge-26.4" = _ClnzRE43;
+        "forge-26.4.1" = _4fNDmF9Z;
         "quilt-1.18.2" = _3Fo7Iy1o;
         "quilt-1.19.2" = _ZWXDHA4R;
         "quilt-1.19.3" = _oJkWu9Om;
@@ -545,6 +553,7 @@ let
         "quilt-26.2" = _U8W2Q5GP;
         "quilt-26.3" = _ITQXemvY;
         "quilt-26.4" = _ClnzRE43;
+        "quilt-26.4.1" = _4fNDmF9Z;
         "neoforge-1.20.2" = _6i9Q6T3v;
         "neoforge-1.20.1" = _EGmM8Ni7;
         "neoforge-1.20.3" = _suu47La4;
@@ -569,6 +578,7 @@ let
         "neoforge-26.2" = _U8W2Q5GP;
         "neoforge-26.3" = _ITQXemvY;
         "neoforge-26.4" = _ClnzRE43;
+        "neoforge-26.4.1" = _4fNDmF9Z;
         "pkg-1.16.5-2.3-fabric" = _cjAOYCkU;
         "pkg-1.18.2-2.3-fabric" = _L9Zch9Ym;
         "pkg-1.19.2-2.4-fabric" = _c042JTQm;
@@ -645,7 +655,8 @@ let
         "pkg-26.3.0-3.8-fabric+forge+neo" = _ITQXemvY;
         "pkg-26.1.2-3.8-fabric+forge+neo" = _llrx9ZdG;
         "pkg-26.4.0-3.8-fabric+forge+neo" = _ClnzRE43;
-        "default" = _ClnzRE43;
+        "pkg-26.4.1-3.8-fabric+forge+neo" = _4fNDmF9Z;
+        "default" = _4fNDmF9Z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchanting-commands";

@@ -591,6 +591,16 @@ let
             "file" = "Nether-Descent-NeoForge-1.0.16-mc1.21.1.jar";
             "hash" = "sha512-5y2SOgAOX5rQqTkcX+sOQ6LQjF7mgfFQTPLS+T957TsXKgrvoejRcoE8ugGIAJxDSY/q1AF2HFl5S/BtrOIQmg==";
         };
+        _Q5yIkZf8 = {
+            "id" = "Q5yIkZf8";
+            "file" = "Nether-Descent-Fabric-1.0.16-mc1.20.1.jar";
+            "hash" = "sha512-jp6Cbb0tmZVu4Ysllv8q25HhnVhO+Y9GzHG+xPsPDDqd/54FEOg5yqAKFgFHh8rgRyj7K9tU1aYH1Cc/Wge8GA==";
+        };
+        _Ch6OVu7J = {
+            "id" = "Ch6OVu7J";
+            "file" = "Nether-Descent-Forge-1.0.16-mc1.20.1.jar";
+            "hash" = "sha512-paUF5Zf0TLlaNwtnIHhCsn6B4K6N8AC2mDYavCn/6tt3uldSWTq7FeMPTivu6AtYe+ViZriRv/ec1bmP78mzfg==";
+        };
     in {
         "Tf5o8U5i" = _Tf5o8U5i;
         "Q89sbHlo" = _Q89sbHlo;
@@ -710,20 +720,22 @@ let
         "zbx2CiX0" = _zbx2CiX0;
         "nzHX8ETM" = _nzHX8ETM;
         "xlLR50cI" = _xlLR50cI;
+        "Q5yIkZf8" = _Q5yIkZf8;
+        "Ch6OVu7J" = _Ch6OVu7J;
         "fabric-1.21.1" = _zbx2CiX0;
-        "fabric-1.20.1" = _TFrKuEIM;
+        "fabric-1.20.1" = _Q5yIkZf8;
         "fabric-1.21.4" = _v8b8tgLE;
         "fabric-1.21.11" = _T3Kg24G7;
         "fabric-26.1.2" = _aMOWG7BI;
         "fabric-26.2" = _CYlhILNC;
         "quilt-1.21.1" = _zbx2CiX0;
-        "quilt-1.20.1" = _TFrKuEIM;
+        "quilt-1.20.1" = _Q5yIkZf8;
         "quilt-1.21.4" = _v8b8tgLE;
         "quilt-1.21.11" = _T3Kg24G7;
         "quilt-26.1.2" = _aMOWG7BI;
         "quilt-26.2" = _CYlhILNC;
         "forge-1.21.1" = _nzHX8ETM;
-        "forge-1.20.1" = _d599P5lS;
+        "forge-1.20.1" = _Ch6OVu7J;
         "forge-1.21.4" = _dUKWRAU9;
         "forge-1.21.11" = _XAVFk4nV;
         "forge-26.1.2" = _hRtUrIQd;
@@ -851,7 +863,9 @@ let
         "pkg-1.0.16-Fabric-mc1.21.1" = _zbx2CiX0;
         "pkg-1.0.16-Forge-mc1.21.1" = _nzHX8ETM;
         "pkg-1.0.16-NeoForge-mc1.21.1" = _xlLR50cI;
-        "default" = _xlLR50cI;
+        "pkg-1.0.16-Fabric-mc1.20.1" = _Q5yIkZf8;
+        "pkg-1.0.16-Forge-mc1.20.1" = _Ch6OVu7J;
+        "default" = _Ch6OVu7J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nether-descent";

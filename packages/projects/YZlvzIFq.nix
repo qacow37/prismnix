@@ -666,6 +666,21 @@ let
             "file" = "roomfortwo-neoforge-26.1.2-0.3.2.jar";
             "hash" = "sha512-ugBPnrnR5zEHEYtKrw3fmfpW1WEprQLfs7c4HFA0JYyhyrBuBne/GhN09w2huo/WLFLOhVcDdBQk+A4Cu1HDxg==";
         };
+        _YnYlkznQ = {
+            "id" = "YnYlkznQ";
+            "file" = "roomfortwo-fabric-26.4.1-0.3.2.jar";
+            "hash" = "sha512-lGxQUR94eZrE2buSfv17Lld8bnn2PlixA3P5VO1zUILoOVMvtvyTGc5pB5EJ9o6m3CObYCc3OkyScsSQ7o+Z9g==";
+        };
+        _GDpt55Qy = {
+            "id" = "GDpt55Qy";
+            "file" = "roomfortwo-forge-26.4.1-0.3.2.jar";
+            "hash" = "sha512-jiX3k+1tT2mD70MhSrCYNqoMM8l29WDrH4+4kfNjgHK3t1/D17s7CLvefum+kDGBxvGe1+zKMvgbKqNsaPYJ1g==";
+        };
+        _q9TlElhs = {
+            "id" = "q9TlElhs";
+            "file" = "roomfortwo-neoforge-26.4.1-0.3.2.jar";
+            "hash" = "sha512-0mMFICErNWaHkQ+oodtpYG1e/GS4OaWsozsLryxJIBnZKX/C4N9ykkKCV+cekRvi0o3IEWWX1r/b+o2rfH4ywg==";
+        };
     in {
         "BvOIeMun" = _BvOIeMun;
         "ai7W19Qk" = _ai7W19Qk;
@@ -800,6 +815,9 @@ let
         "cVPiAqM8" = _cVPiAqM8;
         "X52dIPDY" = _X52dIPDY;
         "lcxxLOIY" = _lcxxLOIY;
+        "YnYlkznQ" = _YnYlkznQ;
+        "GDpt55Qy" = _GDpt55Qy;
+        "q9TlElhs" = _q9TlElhs;
         "fabric-26.1" = _cVPiAqM8;
         "fabric-26.1.1" = _cVPiAqM8;
         "fabric-26.1.2" = _cVPiAqM8;
@@ -817,6 +835,8 @@ let
         "fabric-1.19.2" = _gtnVe1k6;
         "fabric-26.3" = _tGgCNi18;
         "fabric-1.18.2" = _W9327tBR;
+        "fabric-26.4.1" = _YnYlkznQ;
+        "fabric-26.4" = _YnYlkznQ;
         "forge-26.1" = _X52dIPDY;
         "forge-26.1.1" = _X52dIPDY;
         "forge-26.1.2" = _X52dIPDY;
@@ -835,6 +855,8 @@ let
         "forge-1.19.1" = _sXQuAwks;
         "forge-1.19.2" = _sXQuAwks;
         "forge-26.3" = _DOhu0Awq;
+        "forge-26.4.1" = _GDpt55Qy;
+        "forge-26.4" = _GDpt55Qy;
         "neoforge-26.1" = _lcxxLOIY;
         "neoforge-26.1.1" = _lcxxLOIY;
         "neoforge-26.1.2" = _lcxxLOIY;
@@ -847,6 +869,8 @@ let
         "neoforge-26.2" = _ywnUeau6;
         "neoforge-1.21.4" = _mGCEE1C1;
         "neoforge-26.3" = _XMPMRJ5Z;
+        "neoforge-26.4.1" = _q9TlElhs;
+        "neoforge-26.4" = _q9TlElhs;
         "pkg-0.0.1" = _Rv7LgVnf;
         "pkg-0.0.2" = _7lTI7y8Z;
         "pkg-0.0.3" = _4X8Gdban;
@@ -855,8 +879,8 @@ let
         "pkg-0.2.0" = _pizN6IUM;
         "pkg-0.3.0" = _8W5G4tLQ;
         "pkg-0.3.1" = _Qh5ZNpTF;
-        "pkg-0.3.2" = _lcxxLOIY;
-        "default" = _lcxxLOIY;
+        "pkg-0.3.2" = _q9TlElhs;
+        "default" = _q9TlElhs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "room-for-two";

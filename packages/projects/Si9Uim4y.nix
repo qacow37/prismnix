@@ -391,6 +391,11 @@ let
             "file" = "DetailArmorBarReconstructed-5.3.3-beta.1-26.4-rc-1-fabric.jar";
             "hash" = "sha512-OVh6FIZkzUZVdbt7iyh/87+2dO8L4ixUwrdN6Hi7/Vm2RGPYo+cfGSxDDd1IydHHGMwNlpXJDxaaDkdhpjNUhg==";
         };
+        _9DS8HsVJ = {
+            "id" = "9DS8HsVJ";
+            "file" = "DetailArmorBarReconstructed-5.3.3-beta.1-26.4.1-fabric.jar";
+            "hash" = "sha512-5QRzI+CgNfQ4RbK3BGTZbDdjdu9GfDFvIIzSscvCug7x8nooW4iovKC05sthfayL45tYYrRFGjnnL6+CEXmeiA==";
+        };
     in {
         "SUwF00A4" = _SUwF00A4;
         "qyngBZL0" = _qyngBZL0;
@@ -470,6 +475,7 @@ let
         "zHPoTe12" = _zHPoTe12;
         "9ZjO36sq" = _9ZjO36sq;
         "msgDMTJi" = _msgDMTJi;
+        "9DS8HsVJ" = _9DS8HsVJ;
         "fabric-1.21.5" = _XuMHXLZJ;
         "fabric-1.21.6" = _RIz58xSo;
         "fabric-1.21.7" = _RIz58xSo;
@@ -531,6 +537,8 @@ let
         "fabric-26.4-snapshot-2" = _UTWbh8F4;
         "fabric-26.4-snapshot-6" = _9ZjO36sq;
         "fabric-26.4-rc-1" = _msgDMTJi;
+        "fabric-26.4.1" = _9DS8HsVJ;
+        "fabric-26.4" = _9DS8HsVJ;
         "neoforge-1.21" = _PyPjybBB;
         "neoforge-1.21.1" = _PyPjybBB;
         "neoforge-1.21.9" = _KZIPIcsB;
@@ -633,7 +641,8 @@ let
         "pkg-5.3.3-beta.1-26.3-neoforge" = _zHPoTe12;
         "pkg-5.3.3-beta.1-26.4-snap-6-fabric" = _9ZjO36sq;
         "pkg-5.3.3-beta.1-26.4-rc-1-fabric" = _msgDMTJi;
-        "default" = _msgDMTJi;
+        "pkg-5.3.3-beta.1-26.4.1-fabric" = _9DS8HsVJ;
+        "default" = _9DS8HsVJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "detail-armor-bar-reconstructed";
